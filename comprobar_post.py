@@ -249,7 +249,12 @@ def duplicado(p, texto=None, cola=None):
             continue
         if o.get("id") == p.get("repuesto_de"):
             continue
-        if _picks_txt(o.get("texto")) != mios and not (mi_firma and firma(o.get("texto")) == mi_firma):
+        # 28/11: con «sel» en los dos, manda la selección: «Más de 1,5 goles en la 2.ª parte @1,53» del Hamburgo y del
+        # Madrid tenían la misma línea de pick y el del Madrid no salió (habría sido verde)
+        if p.get("sel") and o.get("sel"):
+            if set(p["sel"]) != set(o["sel"]):
+                continue
+        elif _picks_txt(o.get("texto")) != mios and not (mi_firma and firma(o.get("texto")) == mi_firma):
             continue
         salio = ({"telegram"} if o.get("enviado") else set()) | {k for k, v in (o.get("redes") or {}).items() if v}
         salio = {"instagram" if k.startswith("instagram") else k for k in salio}
