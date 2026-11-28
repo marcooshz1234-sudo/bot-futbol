@@ -2747,6 +2747,13 @@
       "telegram"
     ],
     "enviado": "2026-11-28T23:16",
-    "mensaje_id": 672
+    "mensaje_id": 672,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
