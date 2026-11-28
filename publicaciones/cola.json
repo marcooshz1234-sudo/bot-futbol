@@ -2661,7 +2661,14 @@
     "resultado": "verde",
     "verde_de": "2026-11-28-pick-seguro-2",
     "enviado": "2026-11-28T22:34",
-    "mensaje_id": 669
+    "mensaje_id": 669,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-11-28-verde-auto-2026-11-28-loca-th-1640-escudos",
@@ -2689,6 +2696,13 @@
     "verde_de": "2026-11-28-loca-th-2020-hora",
     "solo_en": [
       "threads"
-    ]
+    ],
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "17872680648658392"
+    }
   }
 ]
