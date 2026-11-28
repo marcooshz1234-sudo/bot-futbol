@@ -182,6 +182,14 @@
    "t": "🔁 28/11: el mismo pronóstico en 4 posts (estrella-1575231, loca-th-1420-escudos, loca-th-1620-duelo, loca-th-1700-x100)"
   },
   {
+   "clave": "repe-2026-11-28-1550211|Total - Away|Over 0.5",
+   "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0500-x50, loca-th-1700-x100)"
+  },
+  {
+   "clave": "repe-2026-11-28-1570463|Both Teams Score|Yes",
+   "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos)"
+  },
+  {
    "clave": "repe-2026-11-28-1557483|Total - Away|Over 0.5",
    "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-0500-x50)"
   },
@@ -190,16 +198,12 @@
    "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-lista-ambos, loca-th-0020-x100)"
   },
   {
-   "clave": "repe-2026-11-28-1570463|Both Teams Score|Yes",
-   "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos)"
-  },
-  {
-   "clave": "repe-2026-11-28-1550211|Total - Away|Over 0.5",
-   "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0500-x50, loca-th-1700-x100)"
-  },
-  {
    "clave": "repe-2026-11-28-1570470|Results/Both Teams Score|Home/Yes",
    "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-noche-2130-ganaambos, loca-th-0040-ganaambos, loca-th-2000-x50)"
+  },
+  {
+   "clave": "repe-2026-11-28-1550214|Both Teams Score|Yes",
+   "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1700-x100)"
   },
   {
    "clave": "repe-2026-11-28-1550211|Both Teams Score|Yes",
@@ -208,10 +212,6 @@
   {
    "clave": "repe-2026-11-28-1552831|Both Teams Score|Yes",
    "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
-  },
-  {
-   "clave": "repe-2026-11-28-1550214|Both Teams Score|Yes",
-   "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1700-x100)"
   },
   {
    "clave": "repe-2026-11-28-1552832|Both Teams Score|Yes",
@@ -246,20 +246,20 @@
    "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-0500-x50, loca-th-1700-x100, loca-th-1900-x100)"
   },
   {
-   "clave": "repe-2026-11-28-1552832|Total - Home|Over 0.5",
-   "t": "🔁 28/11: el mismo pronóstico en 4 posts (loca-th-0600-hora, escalera, combi-500, loca-th-2020-hora)"
+   "clave": "repe-2026-11-28-1552834|Double Chance|Draw/Away",
+   "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-0600-hora, loca-th-1820-x500, loca-th-2000-x50)"
   },
   {
    "clave": "repe-2026-11-28-1552835|Home Player Shots|Achraf Hakimi - 2",
    "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-0600-hora, loca-th-1740-x50, loca-th-2000-x50)"
   },
   {
-   "clave": "repe-2026-11-28-1552831|Away Player Shots|Gessime Yassine - 2",
-   "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-0600-hora, loca-th-1640-escudos, loca-th-2020-hora)"
+   "clave": "repe-2026-11-28-1552832|Total - Home|Over 0.5",
+   "t": "🔁 28/11: el mismo pronóstico en 4 posts (loca-th-0600-hora, escalera, combi-500, loca-th-2020-hora)"
   },
   {
-   "clave": "repe-2026-11-28-1552834|Double Chance|Draw/Away",
-   "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-0600-hora, loca-th-1820-x500, loca-th-2000-x50)"
+   "clave": "repe-2026-11-28-1552831|Away Player Shots|Gessime Yassine - 2",
+   "t": "🔁 28/11: el mismo pronóstico en 3 posts (loca-th-0600-hora, loca-th-1640-escudos, loca-th-2020-hora)"
   },
   {
    "clave": "repe-2026-11-28-1552832|Double Chance|Home/Draw",
@@ -318,7 +318,7 @@
    "t": "📉 Quedan 0 de 7500 peticiones a la API de fútbol hoy: si se acaban, el bot no tendrá cuotas ni resultados hasta mañana"
   }
  ],
- "revisado": "2026-11-28T23:42",
+ "revisado": "2026-11-28T23:53",
  "historial": [
   {
    "hora": "2026-11-28T23:21",
