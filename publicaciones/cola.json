@@ -2662,5 +2662,33 @@
     "verde_de": "2026-11-28-pick-seguro-2",
     "enviado": "2026-11-28T22:34",
     "mensaje_id": 669
+  },
+  {
+    "id": "2026-11-28-verde-auto-2026-11-28-loca-th-1640-escudos",
+    "fecha": "2026-11-28T23:10",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Gessime Yassine: 2+ tiros\n✅ Ambos marcan en Le Havre–Strasbourg\n✅ Más de 1,5 goles en la 2ª parte del Le Havre–Strasbourg\n\n📈 Cuota @3,38\n\nOtra más pa' la saca familia 😎",
+    "foto": "publicaciones/media/2026-11-28-verde-auto-2026-11-28-loca-th-1640-escudos.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-11-28-loca-th-1640-escudos",
+    "requiere_ok": true,
+    "aviso": "💚 ¡VERDE! Te lo paso porque lleva varias patas del mismo partido y su cuota no está confirmada. Sale cuando le des a Publicar.",
+    "solo_redes": true
+  },
+  {
+    "id": "2026-11-28-verde-auto-2026-11-28-loca-th-2020-hora",
+    "fecha": "2026-11-28T23:10",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Milutin Osmajic: 2+ tiros\n✅ Gessime Yassine: 2+ tiros\n✅ Le Mans marca\n✅ Nice marca en las dos partes\n✅ Lorient hace más de 2,5 córners\n\n📈 Cuota @18,97\n\nA cobrar señores 🤑",
+    "foto": "publicaciones/media/2026-11-28-verde-auto-2026-11-28-loca-th-2020-hora.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-11-28-loca-th-2020-hora",
+    "solo_en": [
+      "threads"
+    ]
   }
 ]
