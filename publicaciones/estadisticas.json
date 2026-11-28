@@ -1,29 +1,29 @@
 {
- "actualizado": "2026-11-28 23:53",
+ "actualizado": "2026-11-29 00:04",
  "redes": {
   "instagram": {
    "seguidores": 59,
-   "hoy": 1,
+   "hoy": 0,
    "serie": [
-    54,
     54,
     55,
     57,
     58,
     58,
+    59,
     59
    ]
   },
   "threads": {
    "seguidores": 4319,
-   "hoy": 25,
+   "hoy": 0,
    "serie": [
-    3714,
     3742,
     3790,
     4020,
     4195,
     4294,
+    4319,
     4319
    ]
   },
@@ -42,29 +42,29 @@
   },
   "telegram": {
    "seguidores": 556,
-   "hoy": 3,
+   "hoy": 0,
    "serie": [
-    506,
     506,
     514,
     527,
     539,
     553,
+    556,
     556
    ]
   }
  },
  "total": 4935,
- "total_hoy": 29,
+ "total_hoy": 0,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "00:00",
+  "hora": "01:00",
   "dia": "2026-11-29",
-  "titulo": "Laliga - ganadores"
+  "titulo": "Premier league - ganadores"
  },
  "ayer": {
-  "aciertos": 6,
-  "total": 12
+  "aciertos": 11,
+  "total": 19
  },
  "escalera": {
   "dia": 1,
@@ -287,6 +287,12 @@
    "telegram": 553
   },
   "2026-11-28": {
+   "instagram": 59,
+   "threads": 4319,
+   "facebook": 1,
+   "telegram": 556
+  },
+  "2026-11-29": {
    "instagram": 59,
    "threads": 4319,
    "facebook": 1,

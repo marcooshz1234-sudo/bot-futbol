@@ -7601,5 +7601,393 @@
     0.99
    ]
   ]
+ },
+ {
+  "id": "2026-11-29-loca-th-0400-duelo",
+  "fecha": "2026-11-29T04:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1552829|Home Player Shots|Romain Faivre - 2",
+   "1552829|Away Player Shots|Amine Gouiri - 3"
+  ],
+  "cuotas": [
+   1.62,
+   1.44
+  ],
+  "real": 2.38,
+  "multiplicando": 2.333,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-11-29-loca-th-0800-escudos",
+  "fecha": "2026-11-29T08:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1550215|Both Teams Score|Yes",
+   "1550215|Home Player Shots|Jurgen Ekkelenkamp - 2",
+   "1550215|To Win Either Half|Away"
+  ],
+  "cuotas": [
+   1.57,
+   1.62,
+   1.67
+  ],
+  "real": 4.34,
+  "multiplicando": 4.247,
+  "aj": 0.9148975759270017,
+  "parejas": [
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-11-29-loca-th-1000-tiros",
+  "fecha": "2026-11-29T10:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575232|Player Fouls Committed|Robin Fellhauer - 1",
+   "1575232|Player Fouls Committed|Fisnik Asllani - 1",
+   "1575232|Away Player Shots|Anton Kade - 3",
+   "1575232|Home Player Shots|Alexander Prass - 2",
+   "1575232|Away Player Shots|Anton Kade - 4"
+  ],
+  "cuotas": [
+   1.5,
+   1.44,
+   1.83,
+   1.53,
+   3.25
+  ],
+  "real": 17.82,
+  "multiplicando": 19.655,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-11-29-loca-th-1100-escudos",
+  "fecha": "2026-11-29T11:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557479|Player Fouls Committed|Mohamed Belloumi - 1",
+   "1557479|Total - Away|Over 0.5",
+   "1557479|To Win Either Half|Away"
+  ],
+  "cuotas": [
+   1.4,
+   1.4,
+   2.25
+  ],
+  "real": 3.64,
+  "multiplicando": 4.41,
+  "aj": 0.6831912510447544,
+  "parejas": [
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-11-29-loca-th-1300-escudos",
+  "fecha": "2026-11-29T13:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557477|Home Player Shots|Declan Rice - 1",
+   "1557477|Away Player Shots|Erling Haaland - 3",
+   "1557477|To Win Either Half|Home",
+   "1557477|Home Player Shots|Noni Madueke - 2",
+   "1557477|Both Teams Score|Yes",
+   "1557477|Anytime Goal Scorer|Erling Haaland"
+  ],
+  "cuotas": [
+   1.4,
+   1.53,
+   1.53,
+   1.53,
+   1.62,
+   2.3
+  ],
+  "real": 9.53,
+  "multiplicando": 18.683,
+  "aj": 0.935136781744685,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "jugador+resultado/contrario",
+    1.0
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "goleador+resultado/partido",
+    0.9
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "goleador+goles/partido",
+    0.88
+   ]
+  ]
+ },
+ {
+  "id": "2026-11-29-loca-th-1420-escudos",
+  "fecha": "2026-11-29T14:20",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1570464|Away Player Shots|Tajon Buchanan - 2",
+   "1570464|To Win Either Half|Away",
+   "1570464|Goals Over/Under - Second Half|Over 1.5",
+   "1570464|Total - Away|Over 1.5"
+  ],
+  "cuotas": [
+   1.53,
+   1.73,
+   1.83,
+   2.1
+  ],
+  "real": 5.92,
+  "multiplicando": 10.172,
+  "aj": 0.43611666469685256,
+  "parejas": [
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ]
+  ]
+ },
+ {
+  "id": "2026-11-29-loca-th-1440-escudos",
+  "fecha": "2026-11-29T14:40",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575232|Player Fouls Committed|Robin Fellhauer - 1",
+   "1575232|Player Fouls Committed|Fisnik Asllani - 1",
+   "1575232|Goals Over/Under - Second Half|Over 1.5",
+   "1575232|Double Chance|Draw/Away"
+  ],
+  "cuotas": [
+   1.5,
+   1.44,
+   1.5,
+   2.1
+  ],
+  "real": 8.81,
+  "multiplicando": 6.804,
+  "aj": 1.091880450593804,
+  "parejas": [
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-11-29-loca-th-1520-duelo",
+  "fecha": "2026-11-29T15:20",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557477|Home Player Shots|Noni Madueke - 2",
+   "1557477|Away Player Shots|Erling Haaland - 3"
+  ],
+  "cuotas": [
+   1.53,
+   1.53
+  ],
+  "real": 2.39,
+  "multiplicando": 2.341,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-11-29-loca-th-1640-escudos",
+  "fecha": "2026-11-29T16:40",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1570471|Away Player Shots|Lucas Stassin - 2",
+   "1570471|Both Teams Score|Yes",
+   "1570471|Goals Over/Under - Second Half|Over 1.5",
+   "1570471|To Win Either Half|Away"
+  ],
+  "cuotas": [
+   1.5,
+   1.62,
+   1.91,
+   2.0
+  ],
+  "real": 7.51,
+  "multiplicando": 9.283,
+  "aj": 0.649682568288173,
+  "parejas": [
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
+ },
+ {
+  "id": "2026-11-29-loca-th-1840-tiros",
+  "fecha": "2026-11-29T18:40",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575230|Away Player Shots|Ibrahim Maza - 2",
+   "1575230|Away Player Shots|Patrik Schick - 3",
+   "1575230|Away Player Shots|Patrik Schick - 4"
+  ],
+  "cuotas": [
+   1.67,
+   1.73,
+   2.75
+  ],
+  "real": 7.25,
+  "multiplicando": 7.945,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ]
+  ]
  }
 ]

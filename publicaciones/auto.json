@@ -19045,5 +19045,838 @@
     "cuotas": [
       1.36
     ]
+  },
+  {
+    "id": "2026-11-29-loca-th-0020-x100",
+    "fecha": "2026-11-29T00:20",
+    "texto": "🤑💸 LA CENTENARIA x85,43 🤑💸\n\n🇮🇹 Udinese–Fiorentina 12:30\n⚔️ Ambos marcan\n🇮🇹 Sassuolo–Napoli 15:00\n⚔️ Ambos marcan\n🇩🇪 SC Freiburg–RB Leipzig 15:30\n🦵 Yannick Engelhardt comete 2+ faltas · 🏆 RB Leipzig gana una parte\n🇫🇷 Toulouse–Rennes 17:15\n🏆 Toulouse gana una parte\n🇩🇪 Borussia Dortmund–Bayer Leverkusen 19:30\n💨 Felix Nmecha: 2+ tiros\n🇫🇷 Lyon–Monaco 20:45\n🏆 Lyon gana una parte\n🇪🇸 Real Sociedad–Sevilla 21:00\n🤝 Sevilla o empate\n\n🎯 CUOTA 85,43 aprox. 💎 10€ → 854€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1550215|Both Teams Score|Yes",
+      "1550213|Both Teams Score|Yes",
+      "1575233|Player Fouls Committed|Yannick Engelhardt - 2",
+      "1575233|To Win Either Half|Away",
+      "1552836|To Win Either Half|Home",
+      "1575230|Home Player Shots|Felix Nmecha - 2",
+      "1552833|To Win Either Half|Home",
+      "1570471|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.57,
+      1.62,
+      2.0,
+      1.67,
+      1.67,
+      1.91,
+      1.73,
+      1.7
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 85.43,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-0040-ganaambos",
+    "fecha": "2026-11-29T00:40",
+    "texto": "⚽🏆 GANA Y AMBOS MARCAN ⚽🏆\n\n🇮🇹 Udinese – Fiorentina · 12:30\n⚔️ Gana Fiorentina y ambos marcan\n\n🇫🇷 Auxerre – Marseille · 15:00\n⚔️ Gana Marseille y ambos marcan\n\n🇫🇷 Toulouse – Rennes · 17:15\n⚔️ Gana Toulouse y ambos marcan\n\n🇪🇸 Real Sociedad – Sevilla · 21:00\n⚔️ Gana Real Sociedad y ambos marcan\n\n🎯 CUOTA 224 💎 · 10€ → 2.240€\n\n🔥 Goles y victoria: así nos gusta 🔥",
+    "sel": [
+      "1550215|Results/Both Teams Score|Away/Yes",
+      "1552829|Results/Both Teams Score|Away/Yes",
+      "1552836|Results/Both Teams Score|Home/Yes",
+      "1570471|Results/Both Teams Score|Home/Yes"
+    ],
+    "cuotas": [
+      4.0,
+      3.5,
+      4.0,
+      4.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 224.0,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "ganadores_img": {
+      "titulo": "GANA Y AMBOS MARCAN",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/502.png",
+          "nombre": "Fiorentina",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/81.png",
+          "nombre": "Marseille",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/96.png",
+          "nombre": "Toulouse",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/548.png",
+          "nombre": "Real Sociedad",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
+  },
+  {
+    "id": "2026-11-29-loca-th-0300-lista-ambos",
+    "fecha": "2026-11-29T03:00",
+    "texto": "⚽ AMBOS MARCAN HOY ⚽\n\n1. 🇮🇹 Sassuolo–Napoli ➜ Ambos marcan @1,62\n2. 🇪🇸 Deportivo La Coruna–Barcelona ➜ Ambos marcan @1,57\n3. 🇫🇷 Toulouse–Rennes ➜ Ambos marcan @1,57\n4. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal–Manchester City ➜ Ambos marcan @1,62\n5. 🇮🇹 AS Roma–Monza ➜ Ambos marcan @1,80\n6. 🇪🇸 Real Sociedad–Sevilla ➜ Ambos marcan @1,62\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1550213|Both Teams Score|Yes",
+      "1570465|Both Teams Score|Yes",
+      "1552836|Both Teams Score|Yes",
+      "1557477|Both Teams Score|Yes",
+      "1550207|Both Teams Score|Yes",
+      "1570471|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.62,
+      1.57,
+      1.57,
+      1.62,
+      1.8,
+      1.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-0400-duelo",
+    "fecha": "2026-11-29T04:00",
+    "texto": "⚔️ EL DUELO DE TIROS ⚔️\n\n⭐ Auxerre vs Marseille · 15:00\n\n💨 Romain Faivre: 2+ tiros (Auxerre)\n💨 Amine Gouiri: 3+ tiros (Marseille)\n\n🎯 CUOTA 2,38 aprox. 💎 · 10€ → 23,80€\n\n👇 ¿Quién dispara más? 👇",
+    "sel": [
+      "1552829|Home Player Shots|Romain Faivre - 2",
+      "1552829|Away Player Shots|Amine Gouiri - 3"
+    ],
+    "cuotas": [
+      1.62,
+      1.44
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 2.38,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-11-29-loca-th-0600-hora",
+    "fecha": "2026-11-29T06:00",
+    "texto": "⏰ TODO A LAS 15:05 ⏰\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Fulham – Bournemouth ➜ ✅ 🤝 Bournemouth o empate\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace – Hull City ➜ ✅ 🦵 Mohamed Belloumi comete 1+ faltas\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton – Newcastle ➜ ✅ 🏹 Harvey Barnes: 2+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Sunderland – Tottenham ➜ ✅ 🏹 Mohammed Kudus: 2+ tiros\n\n🎯 CUOTA 4,57 💎 · 10€ → 45,70€\n\n⏳ Todo se decide a la vez 🔥",
+    "sel": [
+      "1557478|Away Player Shots|Harvey Barnes - 2",
+      "1557479|Player Fouls Committed|Mohamed Belloumi - 1",
+      "1557481|Double Chance|Draw/Away",
+      "1557486|Away Player Shots|Mohammed Kudus - 2"
+    ],
+    "cuotas": [
+      1.44,
+      1.4,
+      1.4,
+      1.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 4.57,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-0700-tapados",
+    "fecha": "2026-11-29T07:00",
+    "texto": "🫣 LA DE LOS TAPADOS 🫣\n\nHoy vamos con los que nadie ve 👀\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Sunderland – Tottenham ➜ 🛡️ Sunderland o empate @1,80\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace – Hull City ➜ 🛡️ Hull City o empate @1,91\n🇩🇪 1899 Hoffenheim – FC Augsburg ➜ 🛡️ FC Augsburg o empate @2,10\n🇪🇸 Real Sociedad – Sevilla ➜ 🛡️ Sevilla o empate @1,70\n\n🎯 CUOTA 12,27 💎 · 10€ → 123€\n\n🤫 Si sale esta, nos retiramos 🤫",
+    "sel": [
+      "1557479|Double Chance|Draw/Away",
+      "1557486|Double Chance|Home/Draw",
+      "1575232|Double Chance|Draw/Away",
+      "1570471|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.91,
+      1.8,
+      2.1,
+      1.7
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 12.27,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "ganadores_img": {
+      "titulo": "LA DE LOS TAPADOS",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/64.png",
+          "nombre": "Hull City",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/746.png",
+          "nombre": "Sunderland",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/170.png",
+          "nombre": "FC Augsburg",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/536.png",
+          "nombre": "Sevilla",
+          "pick": "O EMPATE",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
+  },
+  {
+    "id": "2026-11-29-loca-th-0800-escudos",
+    "fecha": "2026-11-29T08:00",
+    "texto": "💥 COMBI UDINESE – FIORENTINA 💥\n\n⭐ Udinese vs Fiorentina · 12:30\n\n✅ 🔁 Ambos marcan\n✅ 🎳 Jurgen Ekkelenkamp: 2+ tiros\n✅ 🦁 Fiorentina gana una parte\n\n🎯 CUOTA 4,34 aprox. 💎 10€ → 43,40€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550215|Both Teams Score|Yes",
+      "1550215|Home Player Shots|Jurgen Ekkelenkamp - 2",
+      "1550215|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      1.57,
+      1.62,
+      1.67
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Udinese",
+      "visitante": "Fiorentina",
+      "id_l": 494,
+      "id_v": 502,
+      "logo_l": "https://media.api-sports.io/football/teams/494.png",
+      "logo_v": "https://media.api-sports.io/football/teams/502.png",
+      "fecha": "2026-11-29T12:30",
+      "liga": "Serie A"
+    },
+    "cuota_total": 4.34,
+    "cuota_calculada": true,
+    "cuota_bet365": 4.34,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-0900-x500",
+    "fecha": "2026-11-29T09:00",
+    "texto": "🎰 COMBI x52,07 🎰\n\n🇫🇷 Auxerre–Marseille 15:00\n👑 Gana el Marseille\n🇩🇪 SC Freiburg–RB Leipzig 15:30\n🦵 Yannick Engelhardt comete 2+ faltas\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal–Manchester City 17:30\n👑 Gana el Arsenal\n🇪🇸 Celta Vigo–Villarreal 18:30\n👑 Celta Vigo gana una parte\n🇩🇪 Borussia Dortmund–Bayer Leverkusen 19:30\n🏹 Felix Nmecha: 2+ tiros\n🇫🇷 Lyon–Monaco 20:45\n👑 Monaco gana una parte\n\n🎯 CUOTA 52,07 💎 10€ → 521€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1552829|Match Winner|Away",
+      "1575233|Player Fouls Committed|Yannick Engelhardt - 2",
+      "1557477|Match Winner|Home",
+      "1570464|To Win Either Half|Home",
+      "1575230|Home Player Shots|Felix Nmecha - 2",
+      "1552833|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      1.95,
+      2.0,
+      2.0,
+      1.83,
+      1.91,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 52.07,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-11-29-loca-th-0920-lista-corners",
+    "fecha": "2026-11-29T09:20",
+    "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton–Liverpool ➜ Liverpool más córners @1,53\n2. 🇫🇷 Auxerre–Marseille ➜ Marseille más córners @1,57\n3. 🇮🇹 Sassuolo–Napoli ➜ Sassuolo más de 3,5 córners @1,73\n4. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Fulham–Bournemouth ➜ Bournemouth más de 4,5 córners @1,73\n5. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace–Hull City ➜ Hull City más de 3,5 córners @1,62\n6. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal–Manchester City ➜ +9,5 córners @1,83\n7. 🇩🇪 1899 Hoffenheim–FC Augsburg ➜ FC Augsburg más de 3,5 córners @1,67\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1557480|Corners 1x2|Away",
+      "1550213|Home Corners Over/Under|Over 3.5",
+      "1552829|Corners 1x2|Away",
+      "1557479|Away Corners Over/Under|Over 3.5",
+      "1557481|Away Corners Over/Under|Over 4.5",
+      "1557477|Corners Over Under|Over 9.5",
+      "1575232|Away Corners Over/Under|Over 3.5"
+    ],
+    "cuotas": [
+      1.53,
+      1.73,
+      1.57,
+      1.62,
+      1.73,
+      1.83,
+      1.67
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-1000-tiros",
+    "fecha": "2026-11-29T10:00",
+    "texto": "🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs FC AUGSBURG 🎯\n\n⭐ 1899 Hoffenheim – FC Augsburg · 17:30\n🦵 Robin Fellhauer comete 1+ faltas\n🦵 Fisnik Asllani comete 1+ faltas\n🎯 Anton Kade: 3+ tiros\n🎯 Alexander Prass: 2+ tiros\n🎯 Anton Kade: 4+ tiros\n\n🎯 CUOTA 17,82 aprox. 💎 · 10€ → 178€\n\n🔥 Sin alineaciones aún: van los fijos 🔥",
+    "sel": [
+      "1575232|Player Fouls Committed|Robin Fellhauer - 1",
+      "1575232|Player Fouls Committed|Fisnik Asllani - 1",
+      "1575232|Away Player Shots|Anton Kade - 3",
+      "1575232|Home Player Shots|Alexander Prass - 2",
+      "1575232|Away Player Shots|Anton Kade - 4"
+    ],
+    "cuotas": [
+      1.5,
+      1.44,
+      1.83,
+      1.53,
+      3.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 17.82,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-1100-escudos",
+    "fecha": "2026-11-29T11:00",
+    "texto": "💥 COMBI CRYSTAL PALACE – HULL CITY 💥\n\n⭐ Crystal Palace vs Hull City · 15:05\n\n✅ 🦵 Mohamed Belloumi comete 1+ faltas\n✅ ☄️ Hull City marca\n✅ 💪 Hull City gana una parte\n\n🎯 CUOTA 3,64 aprox. 💎 10€ → 36,40€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1557479|Player Fouls Committed|Mohamed Belloumi - 1",
+      "1557479|Total - Away|Over 0.5",
+      "1557479|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      1.4,
+      1.4,
+      2.25
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Crystal Palace",
+      "visitante": "Hull City",
+      "id_l": 52,
+      "id_v": 64,
+      "logo_l": "https://media.api-sports.io/football/teams/52.png",
+      "logo_v": "https://media.api-sports.io/football/teams/64.png",
+      "fecha": "2026-11-29T15:05",
+      "liga": "Premier League"
+    },
+    "cuota_total": 3.64,
+    "cuota_calculada": true,
+    "cuota_bet365": 3.64,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-1300-escudos",
+    "fecha": "2026-11-29T13:00",
+    "texto": "🔥 COMBI ARSENAL – MANCHESTER CITY 🔥\n\n⭐ Arsenal vs Manchester City · 17:30\n\n🏹 Declan Rice: 1+ tiros\n🏹 Erling Haaland: 3+ tiros\n⚡ Arsenal gana una parte\n🏹 Noni Madueke: 2+ tiros\n↔️ Ambos marcan\n🚀 Erling Haaland marca\n\n🎯 CUOTA 9,53 aprox. 💎 10€ → 95,30€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1557477|Home Player Shots|Declan Rice - 1",
+      "1557477|Away Player Shots|Erling Haaland - 3",
+      "1557477|To Win Either Half|Home",
+      "1557477|Home Player Shots|Noni Madueke - 2",
+      "1557477|Both Teams Score|Yes",
+      "1557477|Anytime Goal Scorer|Erling Haaland"
+    ],
+    "cuotas": [
+      1.4,
+      1.53,
+      1.53,
+      1.53,
+      1.62,
+      2.3
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Arsenal",
+      "visitante": "Manchester City",
+      "id_l": 42,
+      "id_v": 50,
+      "logo_l": "https://media.api-sports.io/football/teams/42.png",
+      "logo_v": "https://media.api-sports.io/football/teams/50.png",
+      "fecha": "2026-11-29T17:30",
+      "liga": "Premier League"
+    },
+    "cuota_total": 9.53,
+    "cuota_calculada": true,
+    "cuota_bet365": 9.53,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-11-29-loca-th-1420-escudos",
+    "fecha": "2026-11-29T14:20",
+    "texto": "💥 COMBI CELTA VIGO – VILLARREAL 💥\n\n⭐ Celta Vigo vs Villarreal · 18:30\n\n✅ 💨 Tajon Buchanan: 2+ tiros\n✅ 🦁 Villarreal gana una parte\n✅ 🔥 +1,5 goles en la 2ª parte del Celta Vigo–Villarreal\n✅ 💥 Villarreal marca 2+\n\n🎯 CUOTA 5,92 aprox. 💎 10€ → 59,20€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570464|Away Player Shots|Tajon Buchanan - 2",
+      "1570464|To Win Either Half|Away",
+      "1570464|Goals Over/Under - Second Half|Over 1.5",
+      "1570464|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.53,
+      1.73,
+      1.83,
+      2.1
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Celta Vigo",
+      "visitante": "Villarreal",
+      "id_l": 538,
+      "id_v": 533,
+      "logo_l": "https://media.api-sports.io/football/teams/538.png",
+      "logo_v": "https://media.api-sports.io/football/teams/533.png",
+      "fecha": "2026-11-29T18:30",
+      "liga": "La Liga"
+    },
+    "cuota_total": 5.92,
+    "cuota_calculada": true,
+    "cuota_bet365": 5.92,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-1440-escudos",
+    "fecha": "2026-11-29T14:40",
+    "texto": "🚨 COMBI 1899 HOFFENHEIM – FC AUGSBURG 🚨\n\n⭐ 1899 Hoffenheim vs FC Augsburg · 17:30\n\n🦵 Robin Fellhauer comete 1+ faltas\n🦵 Fisnik Asllani comete 1+ faltas\n💣 +1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg\n🔒 FC Augsburg o empate\n\n🎯 CUOTA 8,81 aprox. 💎 10€ → 88,10€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575232|Player Fouls Committed|Robin Fellhauer - 1",
+      "1575232|Player Fouls Committed|Fisnik Asllani - 1",
+      "1575232|Goals Over/Under - Second Half|Over 1.5",
+      "1575232|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.5,
+      1.44,
+      1.5,
+      2.1
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "1899 Hoffenheim",
+      "visitante": "FC Augsburg",
+      "id_l": 167,
+      "id_v": 170,
+      "logo_l": "https://media.api-sports.io/football/teams/167.png",
+      "logo_v": "https://media.api-sports.io/football/teams/170.png",
+      "fecha": "2026-11-29T17:30",
+      "liga": "Bundesliga"
+    },
+    "cuota_total": 8.81,
+    "cuota_calculada": true,
+    "cuota_bet365": 8.81,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-1500-lista-ambos",
+    "fecha": "2026-11-29T15:00",
+    "texto": "⚽ AMBOS MARCAN HOY ⚽\n\n1. 🇪🇸 Deportivo La Coruna–Barcelona ➜ Ambos marcan @1,57\n2. 🇫🇷 Toulouse–Rennes ➜ Ambos marcan @1,57\n3. 🇮🇹 AS Roma–Monza ➜ Ambos marcan @1,80\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1570465|Both Teams Score|Yes",
+      "1552836|Both Teams Score|Yes",
+      "1550207|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.57,
+      1.57,
+      1.8
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-1520-duelo",
+    "fecha": "2026-11-29T15:20",
+    "texto": "🤺 EL DUELO DE TIROS 🤺\n\n⭐ Arsenal vs Manchester City · 17:30\n\n🎳 Noni Madueke: 2+ tiros (Arsenal)\n🎳 Erling Haaland: 3+ tiros (Manchester City)\n\n🎯 CUOTA 2,39 aprox. 💎 · 10€ → 23,90€\n\n👇 ¿Quién dispara más? 👇",
+    "sel": [
+      "1557477|Home Player Shots|Noni Madueke - 2",
+      "1557477|Away Player Shots|Erling Haaland - 3"
+    ],
+    "cuotas": [
+      1.53,
+      1.53
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 2.39,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-11-29-loca-th-1640-escudos",
+    "fecha": "2026-11-29T16:40",
+    "texto": "🚨 COMBI REAL SOCIEDAD – SEVILLA 🚨\n\n⭐ Real Sociedad vs Sevilla · 21:00\n\n✅ 🎯 Lucas Stassin: 2+ tiros\n✅ ⚽ Ambos marcan\n✅ 🔥 +1,5 goles en la 2ª parte del Real Sociedad–Sevilla\n✅ 🥇 Sevilla gana una parte\n\n🎯 CUOTA 7,51 aprox. 💎 10€ → 75,10€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570471|Away Player Shots|Lucas Stassin - 2",
+      "1570471|Both Teams Score|Yes",
+      "1570471|Goals Over/Under - Second Half|Over 1.5",
+      "1570471|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      1.5,
+      1.62,
+      1.91,
+      2.0
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Real Sociedad",
+      "visitante": "Sevilla",
+      "id_l": 548,
+      "id_v": 536,
+      "logo_l": "https://media.api-sports.io/football/teams/548.png",
+      "logo_v": "https://media.api-sports.io/football/teams/536.png",
+      "fecha": "2026-11-29T21:00",
+      "liga": "La Liga"
+    },
+    "cuota_total": 7.51,
+    "cuota_calculada": true,
+    "cuota_bet365": 7.51,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-1720-lista-corners",
+    "fecha": "2026-11-29T17:20",
+    "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n1. 🇮🇹 AS Roma–Monza ➜ Monza más de 2,5 córners @1,80\n2. 🇪🇸 Celta Vigo–Villarreal ➜ +8,5 córners @1,73\n3. 🇩🇪 Borussia Dortmund–Bayer Leverkusen ➜ Bayer Leverkusen más de 3,5 córners @1,67\n4. 🇪🇸 Real Sociedad–Sevilla ➜ Sevilla más de 3,5 córners @1,73\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1550207|Away Corners Over/Under|Over 2.5",
+      "1570464|Corners Over Under|Over 8.5",
+      "1575230|Away Corners Over/Under|Over 3.5",
+      "1570471|Away Corners Over/Under|Over 3.5"
+    ],
+    "cuotas": [
+      1.8,
+      1.73,
+      1.67,
+      1.73
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-1740-x500",
+    "fecha": "2026-11-29T17:40",
+    "texto": "🤑 COMBI x140 🤑\n\n🇮🇹 AS Roma–Monza 18:00\n✅ 💨 Jay Robinson: 2+ tiros\n🇪🇸 Celta Vigo–Villarreal 18:30\n✅ 💥 Villarreal marca 2+\n🇩🇪 Borussia Dortmund–Bayer Leverkusen 19:30\n✅ 💥 Patrik Schick marca\n🇮🇹 Como–Juventus 20:45\n✅ 💣 +1,5 goles en la 2ª parte del Como–Juventus\n🇫🇷 Lyon–Monaco 20:45\n✅ 🌀 Monaco más de 4,5 córners · ✅ 🏆 Monaco gana una parte\n🇪🇸 Real Sociedad–Sevilla 21:00\n✅ 💣 +1,5 goles en la 2ª parte del Real Sociedad–Sevilla\n\n🎯 CUOTA 140 aprox. 💎 10€ → 1.395€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1550207|Away Player Shots|Jay Robinson - 2",
+      "1570464|Total - Away|Over 1.5",
+      "1575230|Anytime Goal Scorer|Patrik Schick",
+      "1550209|Goals Over/Under - Second Half|Over 1.5",
+      "1552833|Away Corners Over/Under|Over 4.5",
+      "1552833|To Win Either Half|Away",
+      "1570471|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      2.0,
+      2.1,
+      2.2,
+      2.0,
+      1.91,
+      1.91,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 140.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-1800-lista-corners",
+    "fecha": "2026-11-29T18:00",
+    "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n1. 🇪🇸 Celta Vigo–Villarreal ➜ +8,5 córners @1,73\n2. 🇩🇪 Borussia Dortmund–Bayer Leverkusen ➜ Bayer Leverkusen más de 3,5 córners @1,67\n3. 🇪🇸 Real Sociedad–Sevilla ➜ Sevilla más de 3,5 córners @1,73\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1570464|Corners Over Under|Over 8.5",
+      "1575230|Away Corners Over/Under|Over 3.5",
+      "1570471|Away Corners Over/Under|Over 3.5"
+    ],
+    "cuotas": [
+      1.73,
+      1.67,
+      1.73
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-11-29-loca-th-1820-x100",
+    "fecha": "2026-11-29T18:20",
+    "texto": "🎰 COMBI POR 119 🎰\n\n🇩🇪 Borussia Dortmund–Bayer Leverkusen 19:30\n✅ 💨 Ibrahim Maza: 2+ tiros · ✅ 📐 Bayer Leverkusen más de 3,5 córners\n🇮🇹 Como–Juventus 20:45\n✅ 💣 +1,5 goles en la 2ª parte del Como–Juventus · ✅ 🏆 Gana el Juventus\n🇫🇷 Lyon–Monaco 20:45\n✅ 🧱 Monaco o empate\n🇪🇸 Real Sociedad–Sevilla 21:00\n✅ 🏆 Sevilla gana una parte · ✅ 💣 +1,5 goles en la 2ª parte del Real Sociedad–Sevilla\n\n🎯 CUOTA 119 aprox. 💎 10€ → 1.192€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1575230|Away Player Shots|Ibrahim Maza - 2",
+      "1575230|Away Corners Over/Under|Over 3.5",
+      "1550209|Goals Over/Under - Second Half|Over 1.5",
+      "1550209|Match Winner|Away",
+      "1552833|Double Chance|Draw/Away",
+      "1570471|To Win Either Half|Away",
+      "1570471|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.67,
+      1.67,
+      2.0,
+      3.8,
+      1.57,
+      2.0,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 119.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-1840-tiros",
+    "fecha": "2026-11-29T18:40",
+    "texto": "🎯 COMBI DE TIROS · BORUSSIA DORTMUND vs BAYER LEVERKUSEN 🎯\n\n⭐ Borussia Dortmund – Bayer Leverkusen · 19:30\n💨 Ibrahim Maza: 2+ tiros\n💨 Patrik Schick: 3+ tiros\n💨 Patrik Schick: 4+ tiros\n\n🎯 CUOTA 7,25 aprox. 💎 · 10€ → 72,50€\n\n🔥 Sin alineaciones aún: van los fijos 🔥",
+    "sel": [
+      "1575230|Away Player Shots|Ibrahim Maza - 2",
+      "1575230|Away Player Shots|Patrik Schick - 3",
+      "1575230|Away Player Shots|Patrik Schick - 4"
+    ],
+    "cuotas": [
+      1.67,
+      1.73,
+      2.75
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 7.25,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-1920-x100",
+    "fecha": "2026-11-29T19:20",
+    "texto": "🧨 COMBI POR 78,16 🧨\n\n🇮🇹 Como–Juventus 20:45\n✅ 🔥 +1,5 goles en la 2ª parte del Como–Juventus · ✅ 🏆 Gana el Juventus\n🇫🇷 Lyon–Monaco 20:45\n✅ 🔒 Monaco o empate · ✅ 🌀 Monaco más de 4,5 córners\n🇪🇸 Real Sociedad–Sevilla 21:00\n✅ 🌀 Sevilla más de 3,5 córners · ✅ 🔒 Sevilla o empate\n\n🎯 CUOTA 78,16 aprox. 💎 10€ → 782€\n✅ 🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1550209|Goals Over/Under - Second Half|Over 1.5",
+      "1550209|Match Winner|Away",
+      "1552833|Double Chance|Draw/Away",
+      "1552833|Away Corners Over/Under|Over 4.5",
+      "1570471|Away Corners Over/Under|Over 3.5",
+      "1570471|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      2.0,
+      3.8,
+      1.57,
+      1.91,
+      1.73,
+      1.7
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 78.16,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-11-29-loca-th-1940-x500",
+    "fecha": "2026-11-29T19:40",
+    "texto": "🤑 LA LOCURA DE x217 🤑\n\n🇮🇹 Como–Juventus 20:45\n📐 Juventus más de 4,5 córners · 🏆 Gana el Juventus\n🇫🇷 Lyon–Monaco 20:45\n📐 Monaco más córners · 🏆 Monaco gana una parte · ⚽ Monaco marca 2+\n🇪🇸 Real Sociedad–Sevilla 21:00\n🏆 Sevilla gana una parte · ⚽ Sevilla marca 2+\n\n🎯 CUOTA 217 aprox. 💎 10€ → 2.174€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1550209|Away Corners Over/Under|Over 4.5",
+      "1550209|Match Winner|Away",
+      "1552833|Corners 1x2|Away",
+      "1552833|To Win Either Half|Away",
+      "1552833|Total - Away|Over 1.5",
+      "1570471|To Win Either Half|Away",
+      "1570471|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      2.2,
+      3.8,
+      2.3,
+      1.91,
+      2.62,
+      2.0,
+      2.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 217.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-11-29-loca-th-2020-x100",
+    "fecha": "2026-11-29T20:20",
+    "texto": "🤑 LA CENTENARIA x39,99 🤑\n\n🇮🇹 Como–Juventus 20:45\n✅ 🏳️ Juventus más de 4,5 córners\n🇫🇷 Lyon–Monaco 20:45\n✅ 🛡️ Monaco o empate · ✅ 🏳️ Monaco más córners\n🇪🇸 Real Sociedad–Sevilla 21:00\n✅ 🏆 Gana el Sevilla · ✅ 💥 Sevilla marca 2+\n\n🎯 CUOTA 39,99 aprox. 💎 10€ → 400€\n✅ 🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1550209|Away Corners Over/Under|Over 4.5",
+      "1552833|Double Chance|Draw/Away",
+      "1552833|Corners 1x2|Away",
+      "1570471|Match Winner|Away",
+      "1570471|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      2.2,
+      1.57,
+      2.3,
+      3.25,
+      2.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 39.99,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
