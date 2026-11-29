@@ -4157,14 +4157,14 @@
   },
   "2026-11-29": {
     "dia": "2026-11-29",
-    "total": 6,
+    "total": 7,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 6,
+      "pendiente": 7,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 6
+      "sin_resolver": 7
     },
     "combis": [
       {
@@ -4202,13 +4202,19 @@
         "titulo": "⚽ AMBOS MARCAN HOY ⚽",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-11-29-loca-th-0400-duelo",
+        "titulo": "⚔️ EL DUELO DE TIROS ⚔️",
+        "estado": "pendiente",
+        "cuota": 2.38
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 34
+      "total": 36
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 7 sin resolver"
   }
 }
