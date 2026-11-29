@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29 10:26",
+ "actualizado": "2026-11-29 10:37",
  "redes": {
   "instagram": {
    "seguidores": 58,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4344,
-   "hoy": 25,
+   "seguidores": 4345,
+   "hoy": 26,
    "serie": [
     3742,
     3790,
@@ -24,7 +24,7 @@
     4195,
     4294,
     4319,
-    4344
+    4345
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 4963,
- "total_hoy": 28,
+ "total": 4964,
+ "total_hoy": 29,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "10:30",
+  "hora": "11:00",
   "dia": "2026-11-29",
-  "titulo": "Os dejo el pick, familia"
+  "titulo": "Reto escalera · día 2/7"
  },
  "ayer": {
   "aciertos": 16,
@@ -294,7 +294,7 @@
   },
   "2026-11-29": {
    "instagram": 58,
-   "threads": 4344,
+   "threads": 4345,
    "facebook": 1,
    "telegram": 560
   }
