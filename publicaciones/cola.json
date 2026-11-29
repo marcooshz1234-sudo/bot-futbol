@@ -2937,5 +2937,16 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-11-29-verde-auto-2026-11-29-pick-extra-osasuna",
+    "fecha": "2026-11-29T15:42",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Osasuna marca\n\n📈 Cuota @1,50",
+    "foto": "publicaciones/media/2026-11-29-verde-auto-2026-11-29-pick-extra-osasuna.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-11-29-pick-extra-osasuna"
   }
 ]
