@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29 08:55",
+ "actualizado": "2026-11-29 09:06",
  "redes": {
   "instagram": {
    "seguidores": 58,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4341,
-   "hoy": 22,
+   "seguidores": 4342,
+   "hoy": 23,
    "serie": [
     3742,
     3790,
@@ -24,7 +24,7 @@
     4195,
     4294,
     4319,
-    4341
+    4342
    ]
   },
   "facebook": {
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 558,
-   "hoy": 2,
+   "seguidores": 559,
+   "hoy": 3,
    "serie": [
     506,
     514,
@@ -50,17 +50,17 @@
     539,
     553,
     556,
-    558
+    559
    ]
   }
  },
- "total": 4958,
- "total_hoy": 23,
+ "total": 4960,
+ "total_hoy": 25,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "09:00",
+  "hora": "09:20",
   "dia": "2026-11-29",
-  "titulo": "Combi x52,07"
+  "titulo": "Córners del día"
  },
  "ayer": {
   "aciertos": 16,
@@ -294,9 +294,9 @@
   },
   "2026-11-29": {
    "instagram": 58,
-   "threads": 4341,
+   "threads": 4342,
    "facebook": 1,
-   "telegram": 558
+   "telegram": 559
   }
  },
  "tipos_instagram": {
