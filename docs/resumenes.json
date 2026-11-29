@@ -4157,14 +4157,14 @@
   },
   "2026-11-29": {
     "dia": "2026-11-29",
-    "total": 33,
+    "total": 34,
     "cuentas": {
       "verde": 7,
       "rojo": 14,
-      "pendiente": 12,
+      "pendiente": 13,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 12
+      "sin_resolver": 13
     },
     "combis": [
       {
@@ -4364,13 +4364,19 @@
         "titulo": "🎯 COMBI DE TIROS · BORUSSIA DORTMUND vs BAYER LEVERKUSEN 🎯",
         "estado": "pendiente",
         "cuota": 7.25
+      },
+      {
+        "id": "2026-11-29-estrella-1575230",
+        "titulo": "Hoy hay partidazo: Borussia Dortmund 🆚 Bayer Leverkusen 🇩🇪⭐",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 28,
       "rojo": 21,
-      "total": 97
+      "total": 101
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 7 DE 21 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ ⚽ AMBOS MARCAN HOY ⚽\n✅ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38\n❌ ⏰ TODO A LAS 15:05 ⏰ · 4,57\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 12,27\n❌ 💥 COMBI UDINESE – FIORENTINA 💥 · 4,34\n⏳ 🎰 COMBI x52,07 🎰 · 52,07 · pendiente\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n⏳ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs FC AUGSBURG 🎯 · 17,82 · pendiente\n✅ Deportivo La Coruna marca · 1,50\n❌ 🪜 Reto escalera · Día 2/7\n❌ 💥 COMBI CRYSTAL PALACE – HULL CITY 💥 · 3,64\n✅ Osasuna marca · 1,50\n❌ Gana el Brighton · 1,55\n⏳ 🔥 COMBI ARSENAL – MANCHESTER CITY 🔥 · 9,53 · pendiente\n✅ AS Roma marca 3 o más · 1,67\n❌ Combi de 3 picks\n⏳ 💥 COMBI CELTA VIGO – VILLARREAL 💥 · 5,92 · pendiente\n✅ Más de 2,5 goles · 1,50\n⏳ 🚨 COMBI 1899 HOFFENHEIM – FC AUGSBURG 🚨 · 8,81 · pendiente\n⏳ Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg · 1,44 · pendiente\n✅ 🤺 EL DUELO DE TIROS 🤺 · 2,39\n⏳ Arsenal hace más tiros a puerta · 1,67 · pendiente\n✅ Otro que nos gusta 🔥 · 1,44\n⏳ 🚨 COMBI REAL SOCIEDAD – SEVILLA 🚨 · 7,51 · pendiente\n⏳ Hoy hay partidazo: Arsenal 🆚 Manchester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · pendiente\n⏳ 🤑 COMBI x140 🤑 · pendiente\n⏳ 🎰 COMBI POR 119 🎰 · pendiente\n⏳ 🎯 COMBI DE TIROS · BORUSSIA DORTMUND vs BAYER LEVERKUSEN 🎯 · 7,25 · pendiente\n\n✅ 7 acertadas · ❌ 14 falladas · ⏳ 12 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 7 DE 21 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ ⚽ AMBOS MARCAN HOY ⚽\n✅ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38\n❌ ⏰ TODO A LAS 15:05 ⏰ · 4,57\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 12,27\n❌ 💥 COMBI UDINESE – FIORENTINA 💥 · 4,34\n⏳ 🎰 COMBI x52,07 🎰 · 52,07 · pendiente\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n⏳ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs FC AUGSBURG 🎯 · 17,82 · pendiente\n✅ Deportivo La Coruna marca · 1,50\n❌ 🪜 Reto escalera · Día 2/7\n❌ 💥 COMBI CRYSTAL PALACE – HULL CITY 💥 · 3,64\n✅ Osasuna marca · 1,50\n❌ Gana el Brighton · 1,55\n⏳ 🔥 COMBI ARSENAL – MANCHESTER CITY 🔥 · 9,53 · pendiente\n✅ AS Roma marca 3 o más · 1,67\n❌ Combi de 3 picks\n⏳ 💥 COMBI CELTA VIGO – VILLARREAL 💥 · 5,92 · pendiente\n✅ Más de 2,5 goles · 1,50\n⏳ 🚨 COMBI 1899 HOFFENHEIM – FC AUGSBURG 🚨 · 8,81 · pendiente\n⏳ Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg · 1,44 · pendiente\n✅ 🤺 EL DUELO DE TIROS 🤺 · 2,39\n⏳ Arsenal hace más tiros a puerta · 1,67 · pendiente\n✅ Otro que nos gusta 🔥 · 1,44\n⏳ 🚨 COMBI REAL SOCIEDAD – SEVILLA 🚨 · 7,51 · pendiente\n⏳ Hoy hay partidazo: Arsenal 🆚 Manchester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · pendiente\n⏳ 🤑 COMBI x140 🤑 · pendiente\n⏳ 🎰 COMBI POR 119 🎰 · pendiente\n⏳ 🎯 COMBI DE TIROS · BORUSSIA DORTMUND vs BAYER LEVERKUSEN 🎯 · 7,25 · pendiente\n⏳ Hoy hay partidazo: Borussia Dortmund 🆚 Bayer Leverkusen 🇩🇪⭐ · pendiente\n\n✅ 7 acertadas · ❌ 14 falladas · ⏳ 13 sin resolver"
   }
 }
