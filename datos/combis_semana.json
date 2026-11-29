@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-29",
- "generado": "2026-11-29T09:18+01:00",
+ "generado": "2026-11-29T09:48+01:00",
  "rango": [
   "2026-11-29",
   "2026-12-02"
@@ -592,38 +592,6 @@
    "cuota": 2.27
   },
   {
-   "equipo": "Hull City",
-   "liga": "Premier League",
-   "partido": "Crystal Palace–Hull City",
-   "hora": "2026-11-29T15:05",
-   "logo": "https://media.api-sports.io/football/teams/64.png",
-   "patas": [
-    {
-     "sel": "1557479|Player Fouls Committed|Matt Crooks - 2",
-     "texto": "Matt Crooks: comete 2+ faltas",
-     "cuota": 1.62,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 3,08 por 90' (2-3-2-3)",
-     "nota": 1.0688,
-     "equipo": "Hull City",
-     "lado": "V",
-     "partido": "Crystal Palace–Hull City",
-     "hora": "2026-11-29T15:05"
-    },
-    {
-     "sel": "1557479|Away Corners Over/Under|Over 3.5",
-     "texto": "Hull City: más de 3,5 córners",
-     "cuota": 1.62,
-     "p": 0.781,
-     "dato": "Hull City saca 5,0 córners y el rival concede 5,7",
-     "nota": 0.8890963967783261,
-     "partido": "Crystal Palace–Hull City",
-     "hora": "2026-11-29T15:05"
-    }
-   ],
-   "cuota": 2.62
-  },
-  {
    "equipo": "Tottenham",
    "liga": "Premier League",
    "partido": "Sunderland–Tottenham",
@@ -913,19 +881,9 @@
      "nota": 0.9402781117062012,
      "partido": "Sassuolo–Napoli",
      "hora": "2026-11-29T15:00"
-    },
-    {
-     "sel": "1550213|Home Corners Over/Under|Over 3.5",
-     "texto": "Sassuolo: más de 3,5 córners",
-     "cuota": 1.73,
-     "p": 0.713,
-     "dato": "Sassuolo saca 4,0 córners y el rival concede 5,7",
-     "nota": 0.784273824618047,
-     "partido": "Sassuolo–Napoli",
-     "hora": "2026-11-29T15:00"
     }
    ],
-   "cuota": 4.36
+   "cuota": 2.52
   },
   {
    "equipo": "Monza",
@@ -1101,37 +1059,6 @@
     }
    ],
    "cuota": 3.67
-  },
-  {
-   "equipo": "FC Augsburg",
-   "liga": "Bundesliga",
-   "partido": "1899 Hoffenheim–FC Augsburg",
-   "hora": "2026-11-29T17:30",
-   "logo": "https://media.api-sports.io/football/teams/170.png",
-   "patas": [
-    {
-     "sel": "1575232|Away Corners Over/Under|Over 3.5",
-     "texto": "FC Augsburg: más de 3,5 córners",
-     "cuota": 1.67,
-     "p": 0.735,
-     "dato": "FC Augsburg saca 5,2 córners y el rival concede 4,8",
-     "nota": 0.8146774454293412,
-     "partido": "1899 Hoffenheim–FC Augsburg",
-     "hora": "2026-11-29T17:30"
-    },
-    {
-     "sel": "1575232|Away Player Shots Total|Over 12.5",
-     "texto": "FC Augsburg: más de 12,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (7-12-29-25-19-15-13-22)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "1899 Hoffenheim–FC Augsburg",
-     "hora": "2026-11-29T17:30"
-    }
-   ],
-   "cuota": 3.01
   },
   {
    "equipo": "Borussia Dortmund",
@@ -1335,6 +1262,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/64.png"
     },
     {
+     "sel": "1557486|Player Fouls Committed|Mateus Fernandes - 2",
+     "texto": "Mateus Fernandes: comete 2+ faltas",
+     "cuota": 1.62,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 2,40 por 90' (3-3-2-2-0-3)",
+     "nota": 0.9240000000000002,
+     "equipo": "Tottenham",
+     "lado": "V",
+     "partido": "Sunderland–Tottenham",
+     "hora": "2026-11-29T15:05",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/746.png",
+     "logo_v": "https://media.api-sports.io/football/teams/47.png"
+    },
+    {
      "sel": "1557478|Goalkeeper Saves|Bart Verbruggen - 2",
      "texto": "Bart Verbruggen: 2+ paradas",
      "cuota": 1.5,
@@ -1391,19 +1333,6 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/96.png",
      "logo_v": "https://media.api-sports.io/football/teams/94.png"
-    },
-    {
-     "sel": "1575232|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.5,
-     "p": 0.804,
-     "dato": "3,0 goles de media en las segundas partes de los dos",
-     "nota": 0.9066834288232388,
-     "partido": "1899 Hoffenheim–FC Augsburg",
-     "hora": "2026-11-29T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png"
     },
     {
      "sel": "1557477|Goalkeeper Saves|Gianluigi Donnarumma - 2",
@@ -1479,7 +1408,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
     }
    ],
-   "cuota": 291.84,
+   "cuota": 315.19,
    "prob": 0.095
   },
   {
@@ -2055,6 +1984,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
+     "sel": "1557481|Home Corners Over/Under|Over 4.5",
+     "texto": "Fulham: más de 4,5 córners",
+     "cuota": 1.67,
+     "p": 0.701,
+     "dato": "Fulham saca 6,9 córners y el rival concede 4,9",
+     "nota": 0.7529501162924278,
+     "partido": "Fulham–Bournemouth",
+     "hora": "2026-11-29T15:05",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/36.png",
+     "logo_v": "https://media.api-sports.io/football/teams/35.png"
+    },
+    {
      "sel": "1575233|Player Fouls Committed|Willi Orban - 1",
      "texto": "Willi Orban: comete 1+ falta",
      "cuota": 1.67,
@@ -2114,20 +2056,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
-     "sel": "1575232|Both Teams Score|Yes",
-     "texto": "Ambos marcan (1899 Hoffenheim–FC Augsburg)",
-     "cuota": 1.33,
-     "p": 0.753,
-     "dato": "marcan los dos en el 75% y el 83% de sus partidos",
-     "nota": 0.753,
-     "partido": "1899 Hoffenheim–FC Augsburg",
-     "hora": "2026-11-29T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png",
-     "solo_todo": true
-    },
-    {
      "sel": "1550207|Total - Away|Over 0.5",
      "texto": "Monza marca",
      "cuota": 1.73,
@@ -2184,8 +2112,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
     }
    ],
-   "cuota": 386.94,
-   "prob": 0.056
+   "cuota": 485.85,
+   "prob": 0.052
   },
   {
    "clave": "todo-2026-11-29-3",
@@ -2237,6 +2165,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/492.png"
     },
     {
+     "sel": "1557481|Player Fouls Committed|Adam Smith - 1",
+     "texto": "Adam Smith: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (1-1-2-2-1-0)",
+     "nota": 0.9000000000000001,
+     "equipo": "Bournemouth",
+     "lado": "V",
+     "partido": "Fulham–Bournemouth",
+     "hora": "2026-11-29T15:05",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/36.png",
+     "logo_v": "https://media.api-sports.io/football/teams/35.png"
+    },
+    {
      "sel": "1557486|Away Player Shots|Omar Marmoush - 2",
      "texto": "Omar Marmoush: 2+ remates",
      "cuota": 1.4,
@@ -2252,12 +2195,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/47.png"
     },
     {
-     "sel": "1557479|Away Corners Over/Under|Over 3.5",
-     "texto": "Hull City: más de 3,5 córners",
+     "sel": "1557479|Player Fouls Committed|Oscar Mingueza - 1",
+     "texto": "Oscar Mingueza: comete 1+ falta",
      "cuota": 1.62,
-     "p": 0.781,
-     "dato": "Hull City saca 5,0 córners y el rival concede 5,7",
-     "nota": 0.8890963967783261,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 2,01 por 90' (1-0-1-4-3)",
+     "nota": 0.8593571428571429,
+     "equipo": "Crystal Palace",
+     "lado": "L",
      "partido": "Crystal Palace–Hull City",
      "hora": "2026-11-29T15:05",
      "liga": "Premier League",
@@ -2308,14 +2253,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
-     "sel": "1557477|Away Player Shots|Elliot Anderson - 1",
-     "texto": "Elliot Anderson: 1+ remate",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-1-0-1-2-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Manchester City",
-     "lado": "V",
+     "sel": "1557477|Player Fouls Committed|Ezri Konsa - 1",
+     "texto": "Ezri Konsa: comete 1+ falta",
+     "cuota": 1.67,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (2-1-1-1-2-1)",
+     "nota": 1.0808,
+     "equipo": "Arsenal",
+     "lado": "L",
      "partido": "Arsenal–Manchester City",
      "hora": "2026-11-29T17:30",
      "liga": "Premier League",
@@ -2323,12 +2268,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
-     "sel": "1575232|Away Corners Over/Under|Over 3.5",
-     "texto": "FC Augsburg: más de 3,5 córners",
-     "cuota": 1.67,
-     "p": 0.735,
-     "dato": "FC Augsburg saca 5,2 córners y el rival concede 4,8",
-     "nota": 0.8146774454293412,
+     "sel": "1575232|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.5,
+     "p": 0.804,
+     "dato": "3,0 goles de media en las segundas partes de los dos",
+     "nota": 0.9066834288232388,
      "partido": "1899 Hoffenheim–FC Augsburg",
      "hora": "2026-11-29T17:30",
      "liga": "Bundesliga",
@@ -2336,12 +2281,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/170.png"
     },
     {
-     "sel": "1550207|Home Team Total Cards|Over 0.5",
-     "texto": "AS Roma ve más de 0,5 tarjetas",
-     "cuota": 1.44,
-     "p": 0.808,
-     "dato": "AS Roma ve 1,2 amarillas por partido",
-     "nota": 0.8776741571723029,
+     "sel": "1550207|Away Corners Over/Under|Over 2.5",
+     "texto": "Monza: más de 2,5 córners",
+     "cuota": 1.8,
+     "p": 0.769,
+     "dato": "Monza saca 4,6 córners y el rival concede 3,5",
+     "nota": 0.901350340310982,
      "partido": "AS Roma–Monza",
      "hora": "2026-11-29T18:00",
      "liga": "Serie A",
@@ -2364,21 +2309,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
-     "sel": "1575230|Player Fouls Committed|Malik Tillman - 1",
-     "texto": "Malik Tillman: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,27 por 90' (1-1-1-1)",
-     "nota": 1.0015999999999998,
-     "equipo": "Bayer Leverkusen",
-     "lado": "V",
-     "partido": "Borussia Dortmund–Bayer Leverkusen",
-     "hora": "2026-11-29T19:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/165.png",
-     "logo_v": "https://media.api-sports.io/football/teams/168.png"
-    },
-    {
      "sel": "1550209|Total - Away|Over 0.5",
      "texto": "Juventus marca",
      "cuota": 1.4,
@@ -2392,8 +2322,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
     }
    ],
-   "cuota": 396.73,
-   "prob": 0.032
+   "cuota": 506.44,
+   "prob": 0.033
   },
   {
    "clave": "todo-2026-12-02",
