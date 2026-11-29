@@ -75,6 +75,14 @@ def elegir_pool_(fecha, prob_min, comb_min, relajado=False):
     limite = (datetime.now(MADRID) + timedelta(minutes=40)).strftime("%Y-%m-%dT%H:%M")
     pausadas = PAUSADAS.get(fecha, ())
     cand, solas, mismos = [], [], {}
+    # 29/11: fuera los partidos que ya tienen pick en Telegram ese día (publicado o programado a mano): el «Everton
+    # marca» de las 11:30 no salió porque la escalera, elegida después, llevaba el mismo pick. En el último recurso
+    # (relajado) solo se evita la misma selección
+    try:
+        ya_tg = {s_ for s_, n_ in C.ya_publicadas(fecha, excluir=f"{fecha}-escalera", red="telegram").items() if n_}
+    except Exception:
+        ya_tg = set()
+    partidos_tg = {s_.split("|")[0] for s_ in ya_tg}
     for f in C.EXTRA.glob("*.json"):
         ex = leer(f) or {}
         pa = ex.get("partido")
@@ -83,6 +91,8 @@ def elegir_pool_(fecha, prob_min, comb_min, relajado=False):
         ya = False
         for p in C.pool_partido(ex, hist, ap):
             k = f"{p['mercado']}|{p['opcion']}"
+            if f"{p['partido_id']}|{k}" in ya_tg or (not relajado and str(p["partido_id"]) in partidos_tg):
+                continue
             if any(x in k for x in FUERA) or p["fecha"] <= limite \
                     or p.get("estimada") or C.suelto_no(p) or not (relajado or C.fijisimo(p)) \
                     or p.get("liga_id") in pausadas or es_sin_empate(p["mercado"], p["opcion"]) \

@@ -46,7 +46,9 @@ class TestVigilante(unittest.TestCase):
         self.assertNotIn("publicado", self.revisar([p], caido=lambda p: "partido 1 ya terminado"))
 
     def test_no_salio_en_redes(self):
-        self.assertIn("redes", self.revisar([post(1, "2026-11-12T11:00", enviado="x", redes={"threads": "1"})]))
+        dos = ["1|Match Winner|Home", "2|Match Winner|Home"]   # 29/11: una combi (los picks sueltos solo van a Telegram)
+        self.assertIn("redes", self.revisar([post(1, "2026-11-12T11:00", enviado="x", redes={"threads": "1"}, sel=dos)]))
+        self.assertEqual(self.revisar([post(1, "2026-11-12T11:00", enviado="x", redes={"threads": "1"})]), [])
         # sin Instagram a propósito, o pendiente de OK: no es un fallo
         self.assertEqual(self.revisar([post(1, "2026-11-12T11:00", redes={"threads": "1"}, sin_instagram=True, enviado="x")]), [])
         self.assertEqual(self.revisar([post(1, "2026-11-12T11:00", requiere_ok=True)]), [])

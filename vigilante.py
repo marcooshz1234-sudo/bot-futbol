@@ -101,6 +101,12 @@ def revisar(ahora=None):
         if p.get("directo") and ahora - timedelta(hours=6) <= t <= ahora - timedelta(minutes=20) and not partido_caido(p):
             r, err = p.get("redes") or {}, p.get("errores_redes") or {}
             solo = p.get("solo_en")
+            try:   # 29/11: los picks sueltos y los aciertos solo van a Telegram (16/11): no es un fallo, no se avisa
+                import redes as R
+                if R.pick_suelto(p) or R.resultado_sin_cuoton(p):
+                    solo = ["telegram"]
+            except Exception:
+                pass
             faltan = [red for red in ("threads", "instagram")
                       if (not solo or red in solo) and not (red == "instagram" and p.get("sin_instagram"))
                       and (red not in r or (r.get(red) is None and err.get(red)))]
