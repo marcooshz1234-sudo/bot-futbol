@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-29",
- "generado": "2026-11-29T11:55+01:00",
+ "generado": "2026-11-29T12:26+01:00",
  "rango": [
   "2026-11-29",
   "2026-12-02"
@@ -207,16 +207,6 @@
      "hora": "2026-11-29T14:00"
     },
     {
-     "sel": "1570472|Total - Away|Over 0.5",
-     "texto": "Osasuna marca",
-     "cuota": 1.5,
-     "p": 0.782,
-     "dato": "marca 1,9 por partido y el rival encaja 2,0",
-     "nota": 0.8692453263268294,
-     "partido": "Valencia–Osasuna",
-     "hora": "2026-11-29T14:00"
-    },
-    {
      "sel": "1570472|Away Player Shots|Lucas Torro - 1",
      "texto": "Lucas Torro: 1+ remate",
      "cuota": 1.57,
@@ -239,7 +229,7 @@
      "hora": "2026-11-29T14:00"
     }
    ],
-   "cuota": 5.9
+   "cuota": 3.93
   },
   {
    "equipo": "Celta Vigo",
@@ -1215,6 +1205,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
+     "sel": "1557481|Home Corners Over/Under|Over 4.5",
+     "texto": "Fulham: más de 4,5 córners",
+     "cuota": 1.67,
+     "p": 0.701,
+     "dato": "Fulham saca 6,9 córners y el rival concede 4,9",
+     "nota": 0.7529501162924278,
+     "partido": "Fulham–Bournemouth",
+     "hora": "2026-11-29T15:05",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/36.png",
+     "logo_v": "https://media.api-sports.io/football/teams/35.png"
+    },
+    {
      "sel": "1575233|Goals Over/Under|Over 2.5",
      "texto": "Más de 2,5 goles",
      "cuota": 1.5,
@@ -1256,19 +1259,6 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/96.png",
      "logo_v": "https://media.api-sports.io/football/teams/94.png"
-    },
-    {
-     "sel": "1575232|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.5,
-     "p": 0.804,
-     "dato": "3,0 goles de media en las segundas partes de los dos",
-     "nota": 0.9066834288232388,
-     "partido": "1899 Hoffenheim–FC Augsburg",
-     "hora": "2026-11-29T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png"
     },
     {
      "sel": "1557477|Goalkeeper Saves|Gianluigi Donnarumma - 2",
@@ -1344,26 +1334,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
     }
    ],
-   "cuota": 395.38,
-   "prob": 0.081
+   "cuota": 440.19,
+   "prob": 0.071
   },
   {
    "patas": [
-    {
-     "sel": "1550215|Player Fouls Committed|Radu Dragusin - 1",
-     "texto": "Radu Dragusin: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,50 por 90' (2-1-1-2-1-2)",
-     "nota": 1.0015999999999998,
-     "equipo": "Fiorentina",
-     "lado": "V",
-     "partido": "Udinese–Fiorentina",
-     "hora": "2026-11-29T12:30",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/494.png",
-     "logo_v": "https://media.api-sports.io/football/teams/502.png"
-    },
     {
      "sel": "1570472|Player Fouls Committed|Abel Bretones - 1",
      "texto": "Abel Bretones: comete 1+ falta",
@@ -1378,6 +1353,21 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/532.png",
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
+    },
+    {
+     "sel": "1550213|Player Fouls Committed|Kevin De Bruyne - 1",
+     "texto": "Kevin De Bruyne: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "Napoli",
+     "lado": "V",
+     "partido": "Sassuolo–Napoli",
+     "hora": "2026-11-29T15:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/488.png",
+     "logo_v": "https://media.api-sports.io/football/teams/492.png"
     },
     {
      "sel": "1575233|Away Player Shots|Brajan Gruda - 2",
@@ -1483,8 +1473,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
     }
    ],
-   "cuota": 33.23,
-   "prob": 0.289,
+   "cuota": 35.3,
+   "prob": 0.263,
    "clave": "dia-2026-11-29-a",
    "titulo": "📅 La del domingo · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -1492,21 +1482,6 @@
   },
   {
    "patas": [
-    {
-     "sel": "1550213|Player Fouls Committed|Kevin De Bruyne - 1",
-     "texto": "Kevin De Bruyne: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
-     "nota": 0.9060000000000001,
-     "equipo": "Napoli",
-     "lado": "V",
-     "partido": "Sassuolo–Napoli",
-     "hora": "2026-11-29T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/488.png",
-     "logo_v": "https://media.api-sports.io/football/teams/492.png"
-    },
     {
      "sel": "1552829|Home Team Total Cards|Over 1.5",
      "texto": "Auxerre ve 2 o más tarjetas",
@@ -1623,10 +1598,24 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/80.png",
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
+    },
+    {
+     "sel": "1570471|Home Team Total Cards|Over 1.5",
+     "texto": "Real Sociedad ve 2 o más tarjetas",
+     "cuota": 1.5,
+     "p": 0.596,
+     "dato": "1,9 tarjetas de media para Real Sociedad en este cruce",
+     "nota": 0.596,
+     "partido": "Real Sociedad–Sevilla",
+     "hora": "2026-11-29T21:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/548.png",
+     "logo_v": "https://media.api-sports.io/football/teams/536.png",
+     "solo_todo": true
     }
    ],
-   "cuota": 32.48,
-   "prob": 0.096,
+   "cuota": 31.84,
+   "prob": 0.071,
    "clave": "dia-2026-11-29-b",
    "titulo": "📅 La del domingo · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -1761,113 +1750,20 @@
    "liga": "Varias"
   },
   {
-   "patas": [
-    {
-     "sel": "1550215|Home Team Total Cards|Over 1.5",
-     "texto": "Udinese ve 2 o más tarjetas",
-     "cuota": 1.57,
-     "p": 0.59,
-     "dato": "2,0 tarjetas de media para Udinese en este cruce",
-     "partido": "Udinese–Fiorentina",
-     "hora": "2026-11-29T12:30",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/494.png",
-     "logo_v": "https://media.api-sports.io/football/teams/502.png"
-    },
-    {
-     "sel": "1552829|Home Team Total Cards|Over 1.5",
-     "texto": "Auxerre ve 2 o más tarjetas",
-     "cuota": 1.53,
-     "p": 0.597,
-     "dato": "2,0 tarjetas de media para Auxerre en este cruce",
-     "partido": "Auxerre–Marseille",
-     "hora": "2026-11-29T15:00",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/108.png",
-     "logo_v": "https://media.api-sports.io/football/teams/81.png"
-    },
-    {
-     "sel": "1557478|Home Team Total Cards|Over 1.5",
-     "texto": "Brighton ve 2 o más tarjetas",
-     "cuota": 1.53,
-     "p": 0.604,
-     "dato": "2,0 tarjetas de media para Brighton en este cruce",
-     "partido": "Brighton–Newcastle",
-     "hora": "2026-11-29T15:05",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/51.png",
-     "logo_v": "https://media.api-sports.io/football/teams/34.png"
-    },
-    {
-     "sel": "1575232|Home Team Total Cards|Over 1.5",
-     "texto": "1899 Hoffenheim ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.624,
-     "dato": "2,1 tarjetas de media para 1899 Hoffenheim en este cruce",
-     "partido": "1899 Hoffenheim–FC Augsburg",
-     "hora": "2026-11-29T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png"
-    },
-    {
-     "sel": "1550209|Away Team Total Cards|Over 1.5",
-     "texto": "Juventus ve 2 o más tarjetas",
-     "cuota": 1.57,
-     "p": 0.582,
-     "dato": "1,9 tarjetas de media para Juventus en este cruce",
-     "partido": "Como–Juventus",
-     "hora": "2026-11-29T20:45",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/895.png",
-     "logo_v": "https://media.api-sports.io/football/teams/496.png"
-    },
-    {
-     "sel": "1570471|Home Team Total Cards|Over 1.5",
-     "texto": "Real Sociedad ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.596,
-     "dato": "1,9 tarjetas de media para Real Sociedad en este cruce",
-     "partido": "Real Sociedad–Sevilla",
-     "hora": "2026-11-29T21:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/548.png",
-     "logo_v": "https://media.api-sports.io/football/teams/536.png"
-    }
-   ],
-   "cuota": 12.98,
-   "prob": 0.046,
-   "clave": "tema-2026-11-29-tarjetas",
-   "titulo": "🟨 Tarjetas · domingo",
-   "expl": "Equipos y partidos con tarjetas · @10-15",
-   "liga": "Varias"
-  },
-  {
    "clave": "todo-2026-11-29-2",
    "titulo": "📅 Todo el domingo · 2",
    "expl": "Una pata de cada partido del domingo 29 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550215|Total ShotOnGoal|Over 8.5",
-     "texto": "Más de 8,5 remates a puerta en el partido",
-     "cuota": 1.67,
-     "p": 0.74,
-     "dato": "10,7 remates a puerta de media entre los dos",
-     "nota": 0.8244232830327423,
-     "partido": "Udinese–Fiorentina",
-     "hora": "2026-11-29T12:30",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/494.png",
-     "logo_v": "https://media.api-sports.io/football/teams/502.png"
-    },
-    {
-     "sel": "1570472|Total - Away|Over 0.5",
-     "texto": "Osasuna marca",
-     "cuota": 1.5,
-     "p": 0.782,
-     "dato": "marca 1,9 por partido y el rival encaja 2,0",
-     "nota": 0.8692453263268294,
+     "sel": "1570472|Away Player Shots|Lucas Torro - 1",
+     "texto": "Lucas Torro: 1+ remate",
+     "cuota": 1.57,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 1,64 por 90' (1-0-1-1-5)",
+     "nota": 0.8502500000000002,
+     "equipo": "Osasuna",
+     "lado": "V",
      "partido": "Valencia–Osasuna",
      "hora": "2026-11-29T14:00",
      "liga": "LaLiga",
@@ -1905,19 +1801,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/64.png"
     },
     {
-     "sel": "1557486|Away Player Shots|Omar Marmoush - 2",
-     "texto": "Omar Marmoush: 2+ remates",
-     "cuota": 1.4,
+     "sel": "1557481|Player Fouls Committed|Adam Smith - 1",
+     "texto": "Adam Smith: comete 1+ falta",
+     "cuota": 1.5,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,66 por 90' (3-0-2-3-4-2)",
-     "nota": 0.84,
-     "equipo": "Tottenham",
+     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (1-1-2-2-1-0)",
+     "nota": 0.9000000000000001,
+     "equipo": "Bournemouth",
      "lado": "V",
-     "partido": "Sunderland–Tottenham",
+     "partido": "Fulham–Bournemouth",
      "hora": "2026-11-29T15:05",
      "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/746.png",
-     "logo_v": "https://media.api-sports.io/football/teams/47.png"
+     "logo_l": "https://media.api-sports.io/football/teams/36.png",
+     "logo_v": "https://media.api-sports.io/football/teams/35.png"
     },
     {
      "sel": "1557478|Player Fouls Committed|Maxim De Cuyper - 1",
@@ -1994,12 +1890,26 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
-     "sel": "1550207|Total - Away|Over 0.5",
-     "texto": "Monza marca",
-     "cuota": 1.73,
-     "p": 0.85,
-     "dato": "marca 1,3 por partido y el rival encaja 1,1",
-     "nota": 1.0395372104538978,
+     "sel": "1575232|Away Player Shots Total|Over 12.5",
+     "texto": "FC Augsburg: más de 12,5 remates",
+     "cuota": 1.8,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (7-12-29-25-19-15-13-22)",
+     "nota": 0.7699999999999999,
+     "lado": "V",
+     "partido": "1899 Hoffenheim–FC Augsburg",
+     "hora": "2026-11-29T17:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/167.png",
+     "logo_v": "https://media.api-sports.io/football/teams/170.png"
+    },
+    {
+     "sel": "1550207|Away Corners Over/Under|Over 2.5",
+     "texto": "Monza: más de 2,5 córners",
+     "cuota": 1.8,
+     "p": 0.769,
+     "dato": "Monza saca 4,6 córners y el rival concede 3,5",
+     "nota": 0.901350340310982,
      "partido": "AS Roma–Monza",
      "hora": "2026-11-29T18:00",
      "liga": "Serie A",
@@ -2050,8 +1960,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
     }
    ],
-   "cuota": 462.04,
-   "prob": 0.055
+   "cuota": 581.08,
+   "prob": 0.046
   },
   {
    "clave": "todo-2026-11-29-3",
@@ -2060,29 +1970,12 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550215|Player Fouls Committed|Radu Dragusin - 1",
-     "texto": "Radu Dragusin: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,50 por 90' (2-1-1-2-1-2)",
-     "nota": 1.0015999999999998,
-     "equipo": "Fiorentina",
-     "lado": "V",
-     "partido": "Udinese–Fiorentina",
-     "hora": "2026-11-29T12:30",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/494.png",
-     "logo_v": "https://media.api-sports.io/football/teams/502.png"
-    },
-    {
-     "sel": "1570472|Away Player Shots|Lucas Torro - 1",
-     "texto": "Lucas Torro: 1+ remate",
-     "cuota": 1.57,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 1,64 por 90' (1-0-1-1-5)",
-     "nota": 0.8502500000000002,
-     "equipo": "Osasuna",
-     "lado": "V",
+     "sel": "1570472|Goals Over/Under|Over 1.5",
+     "texto": "Más de 1,5 goles",
+     "cuota": 1.4,
+     "p": 0.717,
+     "dato": "más de 1,5 goles en el 57% y el 100% de sus partidos",
+     "nota": 0.6989950084096318,
      "partido": "Valencia–Osasuna",
      "hora": "2026-11-29T14:00",
      "liga": "LaLiga",
@@ -2105,6 +1998,36 @@
      "logo_v": "https://media.api-sports.io/football/teams/492.png"
     },
     {
+     "sel": "1557481|Player Fouls Committed|Oscar Bobb - 1",
+     "texto": "Oscar Bobb: comete 1+ falta",
+     "cuota": 1.8,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (0-1-2-1-1-1)",
+     "nota": 0.96,
+     "equipo": "Fulham",
+     "lado": "L",
+     "partido": "Fulham–Bournemouth",
+     "hora": "2026-11-29T15:05",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/36.png",
+     "logo_v": "https://media.api-sports.io/football/teams/35.png"
+    },
+    {
+     "sel": "1557486|Away Player Shots|Omar Marmoush - 2",
+     "texto": "Omar Marmoush: 2+ remates",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 2,66 por 90' (3-0-2-3-4-2)",
+     "nota": 0.84,
+     "equipo": "Tottenham",
+     "lado": "V",
+     "partido": "Sunderland–Tottenham",
+     "hora": "2026-11-29T15:05",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/746.png",
+     "logo_v": "https://media.api-sports.io/football/teams/47.png"
+    },
+    {
      "sel": "1557479|Player Fouls Committed|Oscar Mingueza - 1",
      "texto": "Oscar Mingueza: comete 1+ falta",
      "cuota": 1.62,
@@ -2120,21 +2043,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/64.png"
     },
     {
-     "sel": "1557486|Home Player Shots|Thomas Meunier - 1",
-     "texto": "Thomas Meunier: 1+ remate",
-     "cuota": 1.8,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 0,90 por 90' (1-1-1-1-0)",
-     "nota": 0.8921428571428572,
-     "equipo": "Sunderland",
-     "lado": "L",
-     "partido": "Sunderland–Tottenham",
-     "hora": "2026-11-29T15:05",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/746.png",
-     "logo_v": "https://media.api-sports.io/football/teams/47.png"
-    },
-    {
      "sel": "1557478|Total - Away|Over 0.5",
      "texto": "Newcastle marca",
      "cuota": 1.44,
@@ -2146,19 +2054,6 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/51.png",
      "logo_v": "https://media.api-sports.io/football/teams/34.png"
-    },
-    {
-     "sel": "1557481|Home Corners Over/Under|Over 4.5",
-     "texto": "Fulham: más de 4,5 córners",
-     "cuota": 1.67,
-     "p": 0.701,
-     "dato": "Fulham saca 6,9 córners y el rival concede 4,9",
-     "nota": 0.7529501162924278,
-     "partido": "Fulham–Bournemouth",
-     "hora": "2026-11-29T15:05",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/36.png",
-     "logo_v": "https://media.api-sports.io/football/teams/35.png"
     },
     {
      "sel": "1575233|Player Fouls Committed|Willi Orban - 1",
@@ -2205,14 +2100,25 @@
      "logo_v": "https://media.api-sports.io/football/teams/94.png"
     },
     {
-     "sel": "1557477|Player Fouls Committed|Ezri Konsa - 1",
-     "texto": "Ezri Konsa: comete 1+ falta",
+     "sel": "1575232|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.5,
+     "p": 0.804,
+     "dato": "3,0 goles de media en las segundas partes de los dos",
+     "nota": 0.9066834288232388,
+     "partido": "1899 Hoffenheim–FC Augsburg",
+     "hora": "2026-11-29T17:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/167.png",
+     "logo_v": "https://media.api-sports.io/football/teams/170.png"
+    },
+    {
+     "sel": "1557477|Shots.1x2|Home",
+     "texto": "Arsenal remata más que el rival",
      "cuota": 1.67,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (2-1-1-1-2-1)",
-     "nota": 1.0808,
-     "equipo": "Arsenal",
-     "lado": "L",
+     "p": 0.737,
+     "dato": "14,9 remates de Arsenal contra 11,2 del rival",
+     "nota": 0.8190233394208453,
      "partido": "Arsenal–Manchester City",
      "hora": "2026-11-29T17:30",
      "liga": "Premier League",
@@ -2220,12 +2126,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
-     "sel": "1550207|Home Team Total Cards|Over 0.5",
-     "texto": "AS Roma ve más de 0,5 tarjetas",
-     "cuota": 1.44,
-     "p": 0.808,
-     "dato": "AS Roma ve 1,2 amarillas por partido",
-     "nota": 0.8776741571723029,
+     "sel": "1550207|Total - Away|Over 0.5",
+     "texto": "Monza marca",
+     "cuota": 1.73,
+     "p": 0.85,
+     "dato": "marca 1,3 por partido y el rival encaja 1,1",
+     "nota": 1.0395372104538978,
      "partido": "AS Roma–Monza",
      "hora": "2026-11-29T18:00",
      "liga": "Serie A",
@@ -2233,14 +2139,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/1579.png"
     },
     {
-     "sel": "1570464|Player Fouls Committed|Renato Veiga - 1",
-     "texto": "Renato Veiga: comete 1+ falta",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,50 por 90' (2-1-2-0-2-2)",
-     "nota": 0.9240000000000002,
-     "equipo": "Villarreal",
-     "lado": "V",
+     "sel": "1570464|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners",
+     "cuota": 1.73,
+     "p": 0.7,
+     "dato": "10,3 córners de media en los partidos de los dos",
+     "nota": 0.7593665817063652,
      "partido": "Celta Vigo–Villarreal",
      "hora": "2026-11-29T18:30",
      "liga": "LaLiga",
@@ -2261,8 +2165,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
     }
    ],
-   "cuota": 687.98,
-   "prob": 0.035
+   "cuota": 687.32,
+   "prob": 0.027
   },
   {
    "clave": "todo-2026-12-02",

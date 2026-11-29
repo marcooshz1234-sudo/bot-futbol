@@ -5517,5 +5517,25 @@
    2,
    3
   ]
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/115",
+  "dia": "2026-11-29",
+  "local": "Everton",
+  "visitante": "Liverpool",
+  "partido_id": 1557480,
+  "texto": "Gana el Liverpool",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 1.95,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "cuota_bet365": 1.7,
+   "prob_cuota": 0.513
+  }
  }
 ]
