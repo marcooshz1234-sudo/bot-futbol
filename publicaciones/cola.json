@@ -3213,6 +3213,13 @@
     "requiere_ok": true,
     "sin_instagram": true,
     "enviado": "2026-11-29T19:52",
-    "mensaje_id": 688
+    "mensaje_id": 688,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]

@@ -1,8 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-08-combi-loca|1570443|Away Player Shots|Lamine Yamal - 3|Rodri",
-  "clave|2026-11-08-combi-loca|1575216|To Win Either Half|Home|Vincenzo Grifo",
-  "clave|2026-11-08-combi-multi|1552814|Total - Home|Over 0.5|Adil Bourabaa",
   "clave|2026-11-08-combi-multi|1575216|Match Winner|Home|Vincenzo Grifo",
   "clave|2026-11-08-combi-multi|1575538|Total - Home|Over 0.5|Eddy Doue",
   "clave|2026-11-08-combi-multi|1575541|Total - Home|Over 0.5|Tamás Nikitscher",
@@ -477,10 +474,13 @@
   "clave|2026-11-29-loca-th-1520-duelo|1557477|Home Player Shots|Noni Madueke - 2|Declan Rice",
   "clave|2026-11-29-loca-th-1520-duelo|1557477|Home Player Shots|Noni Madueke - 2|Viktor Gyökeres",
   "clave|2026-11-29-loca-th-1740-x500|1575230|Anytime Goal Scorer|Patrik Schick|M. Tillman",
+  "clave|2026-11-29-loca-th-1820-x100|1550209|Match Winner|Away|Douglas Luiz",
   "clave|2026-11-29-loca-th-1820-x100|1575230|Away Player Shots|Ibrahim Maza - 2|M. Tillman",
   "clave|2026-11-29-loca-th-1840-tiros|1575230|Away Player Shots|Ibrahim Maza - 2|M. Tillman",
   "clave|2026-11-29-loca-th-1840-tiros|1575230|Away Player Shots|Patrik Schick - 3|M. Tillman",
   "clave|2026-11-29-loca-th-1840-tiros|1575230|Away Player Shots|Patrik Schick - 4|M. Tillman",
+  "clave|2026-11-29-loca-th-1920-x100|1550209|Match Winner|Away|Douglas Luiz",
+  "clave|2026-11-29-loca-th-1940-x500|1550209|Match Winner|Away|Douglas Luiz",
   "clave|2026-11-29-loca-th-noche-2330-escudos|1575233|Home Player Shots|Igor Matanovic - 3|V. Grifo",
   "clave|2026-11-29-pick-extra-arsenal|1557477|ShotOnTarget 1x2|Home|Declan Rice",
   "clave|2026-11-29-pick-extra-arsenal|1557477|ShotOnTarget 1x2|Home|Viktor Gyökeres",
@@ -7250,16 +7250,294 @@
    }
   },
   "1552833": {
-   "hora": "2026-11-29T20:08:34.631658+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-29T20:21:04.817123+01:00",
+   "xi": [
+    "D. Greif",
+    "R. Kluivert",
+    "F. Bacher",
+    "M. Niakhaté",
+    "Z. Athekame",
+    "T. Tessmann",
+    "C. Tolisso",
+    "Abner",
+    "E. Nuamah",
+    "K. Merah",
+    "Keito Nakamura",
+    "L. Hrádecký",
+    "J. Teze",
+    "E. Dier",
+    "Sadibou Sané",
+    "Vanderson",
+    "L. Camara",
+    "D. Zakaria",
+    "C. Mawissa Elebi",
+    "T. Minamino",
+    "M. Abline",
+    "F. Balogun"
+   ],
+   "banquillo": [
+    "N. Tagliafico",
+    "Steeve Kango",
+    "K. Boudache",
+    "R. Descamps",
+    "Alejandro Gomes Rodriguez",
+    "A. Hamdani",
+    "R. Himbert",
+    "N. Kamara",
+    "N. Nartey",
+    "I. Touré",
+    "Flávio Nazinho",
+    "Ilies Belmokhtar",
+    "S. Benzahra",
+    "M. Biereth",
+    "M. Detourbet",
+    "E. Diop",
+    "A. Soubeir",
+    "J. Stawiecki"
+   ],
+   "equipos": {
+    "80": [
+     {
+      "n": "D. Greif",
+      "pos": "G"
+     },
+     {
+      "n": "R. Kluivert",
+      "pos": "D"
+     },
+     {
+      "n": "F. Bacher",
+      "pos": "D"
+     },
+     {
+      "n": "M. Niakhaté",
+      "pos": "D"
+     },
+     {
+      "n": "Z. Athekame",
+      "pos": "M"
+     },
+     {
+      "n": "T. Tessmann",
+      "pos": "M"
+     },
+     {
+      "n": "C. Tolisso",
+      "pos": "M"
+     },
+     {
+      "n": "Abner",
+      "pos": "M"
+     },
+     {
+      "n": "E. Nuamah",
+      "pos": "F"
+     },
+     {
+      "n": "K. Merah",
+      "pos": "F"
+     },
+     {
+      "n": "Keito Nakamura",
+      "pos": "F"
+     }
+    ],
+    "91": [
+     {
+      "n": "L. Hrádecký",
+      "pos": "G"
+     },
+     {
+      "n": "J. Teze",
+      "pos": "D"
+     },
+     {
+      "n": "E. Dier",
+      "pos": "D"
+     },
+     {
+      "n": "Sadibou Sané",
+      "pos": "D"
+     },
+     {
+      "n": "Vanderson",
+      "pos": "M"
+     },
+     {
+      "n": "L. Camara",
+      "pos": "M"
+     },
+     {
+      "n": "D. Zakaria",
+      "pos": "M"
+     },
+     {
+      "n": "C. Mawissa Elebi",
+      "pos": "M"
+     },
+     {
+      "n": "T. Minamino",
+      "pos": "M"
+     },
+     {
+      "n": "M. Abline",
+      "pos": "M"
+     },
+     {
+      "n": "F. Balogun",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1550209": {
-   "hora": "2026-11-29T20:08:34.631658+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-29T20:21:04.817123+01:00",
+   "xi": [
+    "J. Butez",
+    "Yan Couto",
+    "Jacobo Ramón Naveros",
+    "T. Chalobah",
+    "Álex Valle",
+    "Luis Milla",
+    "M. Perrone",
+    "L. da Cunha",
+    "N. Paz",
+    "M. Baturina",
+    "T. Douvikas",
+    "G. Vicario",
+    "P. Kalulu",
+    "Bremer",
+    "J. Lucumí",
+    "Z. Çelik",
+    "P. Sarr",
+    "T. Koopmeiners",
+    "A. Cambiaso",
+    "W. McKennie",
+    "R. Kolo Muani",
+    "N. Woltemade"
+   ],
+   "banquillo": [
+    "Assane Diao",
+    "M. Vigorito",
+    "I. Smolčić",
+    "Robert Sánchez",
+    "S. Ricci",
+    "M. Liberali",
+    "A. Lahdo",
+    "J. Addai",
+    "M. Caqueret",
+    "A. Dossena",
+    "E. Goldaniga",
+    "Kaiki",
+    "M. Kempf",
+    "Matteo Papaccioli",
+    "J. Ekhator",
+    "Francisco Conceição",
+    "Kerim-Sam Alajbegović",
+    "F. Gatti",
+    "L. Kelly",
+    "Neto",
+    "C. Pinsoglio",
+    "D. Rugani",
+    "Douglas Luiz",
+    "E. Zhegrova",
+    "J. Cabal",
+    "J. Boga"
+   ],
+   "equipos": {
+    "895": [
+     {
+      "n": "J. Butez",
+      "pos": "G"
+     },
+     {
+      "n": "Yan Couto",
+      "pos": "D"
+     },
+     {
+      "n": "Jacobo Ramón Naveros",
+      "pos": "D"
+     },
+     {
+      "n": "T. Chalobah",
+      "pos": "D"
+     },
+     {
+      "n": "Álex Valle",
+      "pos": "D"
+     },
+     {
+      "n": "Luis Milla",
+      "pos": "M"
+     },
+     {
+      "n": "M. Perrone",
+      "pos": "M"
+     },
+     {
+      "n": "L. da Cunha",
+      "pos": "M"
+     },
+     {
+      "n": "N. Paz",
+      "pos": "M"
+     },
+     {
+      "n": "M. Baturina",
+      "pos": "M"
+     },
+     {
+      "n": "T. Douvikas",
+      "pos": "F"
+     }
+    ],
+    "496": [
+     {
+      "n": "G. Vicario",
+      "pos": "G"
+     },
+     {
+      "n": "P. Kalulu",
+      "pos": "D"
+     },
+     {
+      "n": "Bremer",
+      "pos": "D"
+     },
+     {
+      "n": "J. Lucumí",
+      "pos": "D"
+     },
+     {
+      "n": "Z. Çelik",
+      "pos": "M"
+     },
+     {
+      "n": "P. Sarr",
+      "pos": "M"
+     },
+     {
+      "n": "T. Koopmeiners",
+      "pos": "M"
+     },
+     {
+      "n": "A. Cambiaso",
+      "pos": "M"
+     },
+     {
+      "n": "W. McKennie",
+      "pos": "M"
+     },
+     {
+      "n": "R. Kolo Muani",
+      "pos": "F"
+     },
+     {
+      "n": "N. Woltemade",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570471": {
    "hora": "2026-11-29T20:14:55.952958+01:00",
