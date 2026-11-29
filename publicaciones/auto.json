@@ -18524,8 +18524,8 @@
       "1570464|Total - Away|Over 1.5"
     ],
     "cuotas": [
-      1.53,
-      1.73,
+      1.5,
+      1.8,
       1.83,
       2.1
     ],
@@ -18546,7 +18546,8 @@
     "cuota_bet365": 5.92,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-11-29T12:53"
   },
   {
     "id": "2026-11-29-loca-th-1440-escudos",
