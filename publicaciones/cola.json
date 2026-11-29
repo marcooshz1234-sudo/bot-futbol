@@ -3097,5 +3097,19 @@
     "requiere_ok": true,
     "aviso": "💚 ¡VERDE! Te lo paso porque lleva varias patas del mismo partido y su cuota no está confirmada. Sale cuando le des a Publicar.",
     "solo_redes": true
+  },
+  {
+    "id": "2026-11-29-verde-auto-2026-11-29-loca-th-1520-duelo",
+    "fecha": "2026-11-29T18:37",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Noni Madueke: 2+ tiros\n✅ Erling Haaland: 3+ tiros\n\n📈 Cuota @2,39\n\nA cobrar señores 🤑",
+    "foto": "publicaciones/media/2026-11-29-verde-auto-2026-11-29-loca-th-1520-duelo.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-11-29-loca-th-1520-duelo",
+    "solo_en": [
+      "threads"
+    ]
   }
 ]
