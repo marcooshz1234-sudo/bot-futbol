@@ -82,7 +82,7 @@
    "justa": 2.09,
    "ev": 0.006,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Lyon",
@@ -130,7 +130,7 @@
   }
  ],
  "ultima": {
-  "hora": "2026-11-29T16:09",
+  "hora": "2026-11-29T16:29",
   "revisadas": 0,
   "mejor": null
  },
