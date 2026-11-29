@@ -1,7 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-05-marcos-dieces-anderlecht|1636208|Match Winner|Home|C. Pulišić",
-  "clave|2026-11-05-marcos-dieces-anderlecht|1636208|Match Winner|Home|Diego Moreira",
   "clave|2026-11-05-marcos-dieces-anderlecht|1636219|Match Winner|Away|Douglas Luiz",
   "clave|2026-11-05-marcos-dieces-anderlecht|1636319|Match Winner|Home|Carlos Soler",
   "clave|2026-11-05-marcos-dieces-anderlecht|1636319|Match Winner|Home|L. Sučić",
@@ -482,6 +480,8 @@
   "clave|2026-11-28-pick-seguro-4|1557483|Match Winner|Home|A. Stach",
   "clave|2026-11-28-pick-seguro|1570469|Total - Home|Over 0.5|Carlos Dotor",
   "clave|2026-11-28-picks-manana|1570469|Away Player Shots|Nico Williams - 2|Robert Navarro",
+  "clave|2026-11-29-combi-tres|1550213|Total - Home|Over 0.5|D. Bakola",
+  "clave|2026-11-29-escalera|1550213|Total - Home|Over 0.5|D. Bakola",
   "clave|2026-11-29-ganadores-laliga|1570472|Match Winner|Home|A. Danjuma",
   "clave|2026-11-29-loca-th-0800-escudos|1550215|Home Player Shots|Jurgen Ekkelenkamp - 2|G. Chakvetadze",
   "clave|2026-11-29-loca-th-0800-escudos|1550215|Home Player Shots|Jurgen Ekkelenkamp - 2|K. Davis",
@@ -5397,16 +5397,291 @@
    }
   },
   "1552829": {
-   "hora": "2026-11-29T14:29:52.174653+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-29T14:40:23.146071+01:00",
+   "xi": [
+    "P. Nardi",
+    "T. Siwe",
+    "S. Diomandé",
+    "A. Tuanzebe",
+    "M. Senaya",
+    "N. Ahamada",
+    "P. Ekwah",
+    "F. Oppegård",
+    "R. Faivre",
+    "K. Danois",
+    "C. Archer",
+    "J. de Lange",
+    "T. Weah",
+    "C. Egan-Riley",
+    "N. Aguerd",
+    "U. Garcia",
+    "P. Højbjerg",
+    "T. Nnadi",
+    "Igor Paixão",
+    "H. Abdelli",
+    "A. Harit",
+    "A. Gouiri"
+   ],
+   "banquillo": [
+    "R. Labeau Lascary",
+    "R. Mandengue",
+    "Youssef Khoudda",
+    "M. Diop",
+    "C. Akpa",
+    "L. Dioubate",
+    "C. Makosso",
+    "A. Piedfort",
+    "Aristide Zossou",
+    "A. Gomes",
+    "K. Bezahaf",
+    "K. Abdallah",
+    "Nouhoum Kamissoko",
+    "B. Meité",
+    "E. Mbondo",
+    "U. Lamare El Kadmiri",
+    "N. Maupay",
+    "T. Vermot"
+   ],
+   "equipos": {
+    "108": [
+     {
+      "n": "P. Nardi",
+      "pos": "G"
+     },
+     {
+      "n": "T. Siwe",
+      "pos": "D"
+     },
+     {
+      "n": "S. Diomandé",
+      "pos": "D"
+     },
+     {
+      "n": "A. Tuanzebe",
+      "pos": "D"
+     },
+     {
+      "n": "M. Senaya",
+      "pos": "M"
+     },
+     {
+      "n": "N. Ahamada",
+      "pos": "M"
+     },
+     {
+      "n": "P. Ekwah",
+      "pos": "M"
+     },
+     {
+      "n": "F. Oppegård",
+      "pos": "M"
+     },
+     {
+      "n": "R. Faivre",
+      "pos": "M"
+     },
+     {
+      "n": "K. Danois",
+      "pos": "M"
+     },
+     {
+      "n": "C. Archer",
+      "pos": "F"
+     }
+    ],
+    "81": [
+     {
+      "n": "J. de Lange",
+      "pos": "G"
+     },
+     {
+      "n": "T. Weah",
+      "pos": "D"
+     },
+     {
+      "n": "C. Egan-Riley",
+      "pos": "D"
+     },
+     {
+      "n": "N. Aguerd",
+      "pos": "D"
+     },
+     {
+      "n": "U. Garcia",
+      "pos": "D"
+     },
+     {
+      "n": "P. Højbjerg",
+      "pos": "M"
+     },
+     {
+      "n": "T. Nnadi",
+      "pos": "M"
+     },
+     {
+      "n": "Igor Paixão",
+      "pos": "M"
+     },
+     {
+      "n": "H. Abdelli",
+      "pos": "M"
+     },
+     {
+      "n": "A. Harit",
+      "pos": "M"
+     },
+     {
+      "n": "A. Gouiri",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1550213": {
-   "hora": "2026-11-29T14:29:52.174653+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-29T14:40:23.146071+01:00",
+   "xi": [
+    "A. Murić",
+    "S. Walukiewicz",
+    "J. Idzes",
+    "D. Ćaleta-Car",
+    "J. Doig",
+    "K. Thorstvedt",
+    "N. Matić",
+    "I. Sulemana",
+    "D. Berardi",
+    "K. Bowie",
+    "A. Laurienté",
+    "V. Milinković-Savić",
+    "L. Spinazzola",
+    "S. Beukema",
+    "Amir Rrahmani",
+    "M. Olivera",
+    "A. Zambo Anguissa",
+    "B. Gilmour",
+    "S. McTominay",
+    "M. Politano",
+    "R. Højlund",
+    "N. Lang"
+   ],
+   "banquillo": [
+    "D. Bakola",
+    "S. Turati",
+    "I. Van der Brempt",
+    "C. Volpato",
+    "G. Satalino",
+    "Fali Candé",
+    "S. Cinquegrano",
+    "B. Domínguez",
+    "S. Esposito",
+    "A. Ghion",
+    "L. Lipani",
+    "Rafael Obrador",
+    "C. Odenthal",
+    "E. Pieragnolo",
+    "N. Pierini",
+    "Rafa Marín",
+    "Luca Marianucci",
+    "L. Lucca",
+    "Giovane",
+    "C. Favasuli",
+    "David Neres",
+    "N. Contini",
+    "C. Pugliese"
+   ],
+   "equipos": {
+    "488": [
+     {
+      "n": "A. Murić",
+      "pos": "G"
+     },
+     {
+      "n": "S. Walukiewicz",
+      "pos": "D"
+     },
+     {
+      "n": "J. Idzes",
+      "pos": "D"
+     },
+     {
+      "n": "D. Ćaleta-Car",
+      "pos": "D"
+     },
+     {
+      "n": "J. Doig",
+      "pos": "D"
+     },
+     {
+      "n": "K. Thorstvedt",
+      "pos": "M"
+     },
+     {
+      "n": "N. Matić",
+      "pos": "M"
+     },
+     {
+      "n": "I. Sulemana",
+      "pos": "M"
+     },
+     {
+      "n": "D. Berardi",
+      "pos": "F"
+     },
+     {
+      "n": "K. Bowie",
+      "pos": "F"
+     },
+     {
+      "n": "A. Laurienté",
+      "pos": "F"
+     }
+    ],
+    "492": [
+     {
+      "n": "V. Milinković-Savić",
+      "pos": "G"
+     },
+     {
+      "n": "L. Spinazzola",
+      "pos": "D"
+     },
+     {
+      "n": "S. Beukema",
+      "pos": "D"
+     },
+     {
+      "n": "Amir Rrahmani",
+      "pos": "D"
+     },
+     {
+      "n": "M. Olivera",
+      "pos": "D"
+     },
+     {
+      "n": "A. Zambo Anguissa",
+      "pos": "M"
+     },
+     {
+      "n": "B. Gilmour",
+      "pos": "M"
+     },
+     {
+      "n": "S. McTominay",
+      "pos": "M"
+     },
+     {
+      "n": "M. Politano",
+      "pos": "F"
+     },
+     {
+      "n": "R. Højlund",
+      "pos": "F"
+     },
+     {
+      "n": "N. Lang",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1557478": {
    "hora": "2026-11-29T14:34:56.000201+01:00",
@@ -5433,7 +5708,13 @@
    "equipos": {}
   },
   "1575233": {
-   "hora": "2026-11-29T14:29:52.174653+01:00",
+   "hora": "2026-11-29T14:40:23.146071+01:00",
+   "xi": [],
+   "banquillo": [],
+   "equipos": {}
+  },
+  "1570465": {
+   "hora": "2026-11-29T14:40:23.146071+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
