@@ -2850,5 +2850,35 @@
     "cuota_calculada": true,
     "cuotas_revisadas": "2026-11-29T10:58",
     "alineacion_ok": true
+  },
+  {
+    "id": "2026-11-29-pick-extra-friburgo",
+    "fecha": "2026-11-29T14:30",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1575233|Goals Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "nota": "29/11 13:10 Marcos: «sí» a cambiar Celta o empate y Sunderland marca por estos",
+    "texto": "Vamos con otro pick, familia 👇\n\n🇩🇪 Friburgo – RB Leipzig · 15:30\n\n🍀 Más de 2,5 goles @1,50\n\n👨‍💻 Ha pasado en el 89% de los partidos del Friburgo.\n👨‍💻 Y en el 78% de los del RB Leipzig.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀"
+  },
+  {
+    "id": "2026-11-29-pick-extra-tamari",
+    "fecha": "2026-11-29T16:15",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1552836|Away Player Shots|Mousa Tamari - 2"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "nota": "29/11 13:10 Marcos: «sí» a cambiar Celta o empate y Sunderland marca por estos",
+    "texto": "Otro que nos gusta 🔥\n\n🇫🇷 Toulouse – Rennes · 17:15\n\n🍀 Tamari: 2+ remates @1,44\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 2,82 remates por 90 minutos.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀"
   }
 ]
