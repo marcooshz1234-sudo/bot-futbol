@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-29",
- "generado": "2026-11-29T12:26+01:00",
+ "generado": "2026-11-29T12:58+01:00",
  "rango": [
   "2026-11-29",
   "2026-12-02"
@@ -1306,21 +1306,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
-     "sel": "1550209|Player Fouls Committed|Kerim Alajbegovic - 1",
-     "texto": "Kerim Alajbegovic: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,38 por 90' (1-1-2-1)",
-     "nota": 0.976,
-     "equipo": "Juventus",
-     "lado": "V",
-     "partido": "Como–Juventus",
-     "hora": "2026-11-29T20:45",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/895.png",
-     "logo_v": "https://media.api-sports.io/football/teams/496.png"
-    },
-    {
      "sel": "1552833|Shots.1x2|Home",
      "texto": "Lyon remata más que el rival",
      "cuota": 1.62,
@@ -1332,10 +1317,23 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/80.png",
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
+    },
+    {
+     "sel": "1550209|Total - Away|Over 0.5",
+     "texto": "Juventus marca",
+     "cuota": 1.4,
+     "p": 0.745,
+     "dato": "marca 1,5 por partido y el rival encaja 0,4",
+     "nota": 0.7459663399452572,
+     "partido": "Como–Juventus",
+     "hora": "2026-11-29T20:45",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/895.png",
+     "logo_v": "https://media.api-sports.io/football/teams/496.png"
     }
    ],
    "cuota": 440.19,
-   "prob": 0.071
+   "prob": 0.06
   },
   {
    "patas": [
@@ -1831,14 +1829,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
-     "sel": "1575233|Away Player Shots|Brajan Gruda - 2",
-     "texto": "Brajan Gruda: 2+ remates",
-     "cuota": 1.57,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,80 por 90' (3-2-2-4-2-2)",
-     "nota": 1.0568000000000002,
-     "equipo": "RB Leipzig",
-     "lado": "V",
+     "sel": "1575233|Double Chance|Home/Draw",
+     "texto": "SC Freiburg o empate",
+     "cuota": 1.53,
+     "p": 0.763,
+     "dato": "SC Freiburg: VVVDV en sus últimos 5",
+     "nota": 0.8400821857490631,
      "partido": "SC Freiburg–RB Leipzig",
      "hora": "2026-11-29T15:30",
      "liga": "Bundesliga",
@@ -1932,14 +1928,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
-     "sel": "1550209|Player Fouls Committed|Jacobo Ramon - 1",
-     "texto": "Jacobo Ramon: comete 1+ falta",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,05 por 90' (1-1-2-0-1-1)",
-     "nota": 0.934,
-     "equipo": "Como",
-     "lado": "L",
+     "sel": "1550209|Player Fouls Committed|Kerim Alajbegovic - 1",
+     "texto": "Kerim Alajbegovic: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 1,38 por 90' (1-1-2-1)",
+     "nota": 0.976,
+     "equipo": "Juventus",
+     "lado": "V",
      "partido": "Como–Juventus",
      "hora": "2026-11-29T20:45",
      "liga": "Serie A",
@@ -1960,8 +1956,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
     }
    ],
-   "cuota": 581.08,
-   "prob": 0.046
+   "cuota": 474.72,
+   "prob": 0.044
   },
   {
    "clave": "todo-2026-11-29-3",
@@ -2013,21 +2009,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/35.png"
     },
     {
-     "sel": "1557486|Away Player Shots|Omar Marmoush - 2",
-     "texto": "Omar Marmoush: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,66 por 90' (3-0-2-3-4-2)",
-     "nota": 0.84,
-     "equipo": "Tottenham",
-     "lado": "V",
-     "partido": "Sunderland–Tottenham",
-     "hora": "2026-11-29T15:05",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/746.png",
-     "logo_v": "https://media.api-sports.io/football/teams/47.png"
-    },
-    {
      "sel": "1557479|Player Fouls Committed|Oscar Mingueza - 1",
      "texto": "Oscar Mingueza: comete 1+ falta",
      "cuota": 1.62,
@@ -2056,12 +2037,26 @@
      "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
-     "sel": "1575233|Player Fouls Committed|Willi Orban - 1",
-     "texto": "Willi Orban: comete 1+ falta",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (1-2-2-1-0-2)",
-     "nota": 0.934,
+     "sel": "1557486|Away Player Shots Total|Over 12.5",
+     "texto": "Tottenham: más de 12,5 remates",
+     "cuota": 1.8,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (17-20-12-16-15-34-7-18)",
+     "nota": 0.7699999999999999,
+     "lado": "V",
+     "partido": "Sunderland–Tottenham",
+     "hora": "2026-11-29T15:05",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/746.png",
+     "logo_v": "https://media.api-sports.io/football/teams/47.png"
+    },
+    {
+     "sel": "1575233|Away Player Shots|Brajan Gruda - 2",
+     "texto": "Brajan Gruda: 2+ remates",
+     "cuota": 1.57,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 2,80 por 90' (3-2-2-4-2-2)",
+     "nota": 1.0568000000000002,
      "equipo": "RB Leipzig",
      "lado": "V",
      "partido": "SC Freiburg–RB Leipzig",
@@ -2100,6 +2095,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/94.png"
     },
     {
+     "sel": "1557477|Player Fouls Committed|Ezri Konsa - 1",
+     "texto": "Ezri Konsa: comete 1+ falta",
+     "cuota": 1.67,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (2-1-1-1-2-1)",
+     "nota": 1.0808,
+     "equipo": "Arsenal",
+     "lado": "L",
+     "partido": "Arsenal–Manchester City",
+     "hora": "2026-11-29T17:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/42.png",
+     "logo_v": "https://media.api-sports.io/football/teams/50.png"
+    },
+    {
      "sel": "1575232|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte",
      "cuota": 1.5,
@@ -2111,19 +2121,6 @@
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/167.png",
      "logo_v": "https://media.api-sports.io/football/teams/170.png"
-    },
-    {
-     "sel": "1557477|Shots.1x2|Home",
-     "texto": "Arsenal remata más que el rival",
-     "cuota": 1.67,
-     "p": 0.737,
-     "dato": "14,9 remates de Arsenal contra 11,2 del rival",
-     "nota": 0.8190233394208453,
-     "partido": "Arsenal–Manchester City",
-     "hora": "2026-11-29T17:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/42.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
      "sel": "1550207|Total - Away|Over 0.5",
@@ -2152,12 +2149,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
-     "sel": "1550209|Total - Away|Over 0.5",
-     "texto": "Juventus marca",
-     "cuota": 1.4,
-     "p": 0.745,
-     "dato": "marca 1,5 por partido y el rival encaja 0,4",
-     "nota": 0.7459663399452572,
+     "sel": "1550209|Player Fouls Committed|Jacobo Ramon - 1",
+     "texto": "Jacobo Ramon: comete 1+ falta",
+     "cuota": 1.67,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,05 por 90' (1-1-2-0-1-1)",
+     "nota": 0.934,
+     "equipo": "Como",
+     "lado": "L",
      "partido": "Como–Juventus",
      "hora": "2026-11-29T20:45",
      "liga": "Serie A",
@@ -2165,8 +2164,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
     }
    ],
-   "cuota": 687.32,
-   "prob": 0.027
+   "cuota": 991.01,
+   "prob": 0.034
   },
   {
    "clave": "todo-2026-12-02",
