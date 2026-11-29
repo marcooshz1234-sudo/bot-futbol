@@ -502,147 +502,6 @@
   "mis|2026-11-05-marcos-crear-goles-120|1636250|Home Player Shots On Target Total|Camilo Duran - 1"
  ],
  "alineaciones": {
-  "1575237": {
-   "hora": "2026-11-27T20:05:42.078902+01:00",
-   "xi": [
-    "K. Hein",
-    "Arthur",
-    "A. Pieper",
-    "M. Friedl",
-    "O. Deman",
-    "L. Reis",
-    "Y. Regeer",
-    "E. Dinkçi",
-    "Chuky San José",
-    "P. Erevbenagie",
-    "N. Füllkrug",
-    "D. Batz",
-    "K. Diks",
-    "P. Sander",
-    "F. Chiarodia",
-    "J. Scally",
-    "Z. Uno",
-    "F. Neuhaus",
-    "J. Castrop",
-    "F. Honorat",
-    "W. Mohya",
-    "S. Machino"
-   ],
-   "banquillo": [
-    "S. Lynen",
-    "O. Wójcik",
-    "M. Weiser",
-    "C. Itten",
-    "A. Schlager",
-    "Mick Schmetgens",
-    "D. Soylu",
-    "Dariusz Stalmach",
-    "N. Stark",
-    "F. Fleck",
-    "D. Herold",
-    "K. Itakura",
-    "T. Kleindienst",
-    "N. Kühn",
-    "I. Lidberg",
-    "M. Nguefack",
-    "M. Nicolas",
-    "K. Stöger"
-   ],
-   "equipos": {
-    "162": [
-     {
-      "n": "K. Hein",
-      "pos": "G"
-     },
-     {
-      "n": "Arthur",
-      "pos": "D"
-     },
-     {
-      "n": "A. Pieper",
-      "pos": "D"
-     },
-     {
-      "n": "M. Friedl",
-      "pos": "D"
-     },
-     {
-      "n": "O. Deman",
-      "pos": "D"
-     },
-     {
-      "n": "L. Reis",
-      "pos": "M"
-     },
-     {
-      "n": "Y. Regeer",
-      "pos": "M"
-     },
-     {
-      "n": "E. Dinkçi",
-      "pos": "M"
-     },
-     {
-      "n": "Chuky San José",
-      "pos": "M"
-     },
-     {
-      "n": "P. Erevbenagie",
-      "pos": "M"
-     },
-     {
-      "n": "N. Füllkrug",
-      "pos": "F"
-     }
-    ],
-    "163": [
-     {
-      "n": "D. Batz",
-      "pos": "G"
-     },
-     {
-      "n": "K. Diks",
-      "pos": "D"
-     },
-     {
-      "n": "P. Sander",
-      "pos": "D"
-     },
-     {
-      "n": "F. Chiarodia",
-      "pos": "D"
-     },
-     {
-      "n": "J. Scally",
-      "pos": "M"
-     },
-     {
-      "n": "Z. Uno",
-      "pos": "M"
-     },
-     {
-      "n": "F. Neuhaus",
-      "pos": "M"
-     },
-     {
-      "n": "J. Castrop",
-      "pos": "M"
-     },
-     {
-      "n": "F. Honorat",
-      "pos": "M"
-     },
-     {
-      "n": "W. Mohya",
-      "pos": "M"
-     },
-     {
-      "n": "S. Machino",
-      "pos": "F"
-     }
-    ]
-   }
-  },
   "1550216": {
    "hora": "2026-11-27T20:22:10.339962+01:00",
    "xi": [
@@ -7391,13 +7250,13 @@
    }
   },
   "1552833": {
-   "hora": "2026-11-29T19:57:34.318956+01:00",
+   "hora": "2026-11-29T20:08:34.631658+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1550209": {
-   "hora": "2026-11-29T19:57:34.318956+01:00",
+   "hora": "2026-11-29T20:08:34.631658+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
