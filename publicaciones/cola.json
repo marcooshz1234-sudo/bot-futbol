@@ -3064,5 +3064,17 @@
     "verde_de": "2026-11-29-pick-extra-friburgo",
     "enviado": "2026-11-29T17:08",
     "mensaje_id": 685
+  },
+  {
+    "id": "2026-11-29-rojo-auto-2026-11-29-pick-seguro-3",
+    "fecha": "2026-11-29T17:18",
+    "texto": "Hoy no ha podido ser ❌\n\n❌ Gana el Brighton (Brighton – Newcastle 0–1)\n\nAquí se marcan también los fallos. Mañana volvemos con todo 💪",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "rojo",
+    "rojo_de": "2026-11-29-pick-seguro-3",
+    "requiere_ok": true,
+    "sin_instagram": true
   }
 ]
