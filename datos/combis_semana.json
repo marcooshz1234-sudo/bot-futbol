@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-29",
- "generado": "2026-11-29T19:49+01:00",
+ "generado": "2026-11-29T20:19+01:00",
  "rango": [
   "2026-11-29",
   "2026-12-02"
@@ -335,38 +335,6 @@
     }
    ],
    "cuota": 2.07
-  },
-  {
-   "equipo": "Juventus",
-   "liga": "Serie A",
-   "partido": "Como–Juventus",
-   "hora": "2026-11-29T20:45",
-   "logo": "https://media.api-sports.io/football/teams/496.png",
-   "patas": [
-    {
-     "sel": "1550209|Player Fouls Committed|Kerim Alajbegovic - 1",
-     "texto": "Kerim Alajbegovic: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,38 por 90' (1-1-2-1)",
-     "nota": 0.976,
-     "equipo": "Juventus",
-     "lado": "V",
-     "partido": "Como–Juventus",
-     "hora": "2026-11-29T20:45"
-    },
-    {
-     "sel": "1550209|Total - Away|Over 0.5",
-     "texto": "Juventus marca",
-     "cuota": 1.4,
-     "p": 0.745,
-     "dato": "marca 1,5 por partido y el rival encaja 0,4",
-     "nota": 0.7459663399452572,
-     "partido": "Como–Juventus",
-     "hora": "2026-11-29T20:45"
-    }
-   ],
-   "cuota": 1.96
   },
   {
    "equipo": "Cagliari",
