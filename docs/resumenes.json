@@ -4149,7 +4149,7 @@
       }
     ],
     "picks": {
-      "verde": 54,
+      "verde": 55,
       "rojo": 52,
       "total": 122
     },
@@ -4161,8 +4161,8 @@
     "cuentas": {
       "verde": 3,
       "rojo": 6,
-      "pendiente": 15,
-      "sin_datos": 6,
+      "pendiente": 11,
+      "sin_datos": 10,
       "no_jugo": 0,
       "sin_resolver": 21
     },
@@ -4212,13 +4212,13 @@
       {
         "id": "2026-11-29-loca-th-0600-hora",
         "titulo": "⏰ TODO A LAS 15:05 ⏰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 4.57
       },
       {
         "id": "2026-11-29-loca-th-0700-tapados",
         "titulo": "🫣 LA DE LOS TAPADOS 🫣",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 12.27
       },
       {
@@ -4260,7 +4260,7 @@
       {
         "id": "2026-11-29-loca-th-1100-escudos",
         "titulo": "💥 COMBI CRYSTAL PALACE – HULL CITY 💥",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 3.64
       },
       {
@@ -4272,7 +4272,7 @@
       {
         "id": "2026-11-29-pick-seguro-3",
         "titulo": "Gana el Brighton",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.55
       },
       {
@@ -4349,10 +4349,10 @@
       }
     ],
     "picks": {
-      "verde": 9,
+      "verde": 7,
       "rojo": 7,
-      "total": 87
+      "total": 84
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 3 DE 9 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❔ ⚽ AMBOS MARCAN HOY ⚽ · faltan datos\n❔ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38 · faltan datos\n⏳ ⏰ TODO A LAS 15:05 ⏰ · 4,57 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 12,27 · pendiente\n❌ 💥 COMBI UDINESE – FIORENTINA 💥 · 4,34\n❔ 🎰 COMBI x52,07 🎰 · 52,07 · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n⏳ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs FC AUGSBURG 🎯 · 17,82 · pendiente\n✅ Deportivo La Coruna marca · 1,50\n❔ 🪜 Reto escalera · Día 2/7 · faltan datos\n⏳ 💥 COMBI CRYSTAL PALACE – HULL CITY 💥 · 3,64 · pendiente\n✅ Osasuna marca · 1,50\n⏳ Gana el Brighton · 1,55 · pendiente\n⏳ 🔥 COMBI ARSENAL – MANCHESTER CITY 🔥 · 9,53 · pendiente\n⏳ AS Roma marca 3 o más · 1,67 · pendiente\n❔ Combi de 3 picks · faltan datos\n⏳ 💥 COMBI CELTA VIGO – VILLARREAL 💥 · 5,92 · pendiente\n✅ Más de 2,5 goles · 1,50\n⏳ 🚨 COMBI 1899 HOFFENHEIM – FC AUGSBURG 🚨 · 8,81 · pendiente\n⏳ Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg · 1,44 · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,39 · pendiente\n⏳ Arsenal hace más tiros a puerta · 1,67 · pendiente\n⏳ Otro que nos gusta 🔥 · 1,44 · pendiente\n⏳ 🚨 COMBI REAL SOCIEDAD – SEVILLA 🚨 · 7,51 · pendiente\n⏳ Hoy hay partidazo: Arsenal 🆚 Manchester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · pendiente\n\n✅ 3 acertadas · ❌ 6 falladas · ⏳ 21 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 3 DE 9 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❔ ⚽ AMBOS MARCAN HOY ⚽ · faltan datos\n❔ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38 · faltan datos\n❔ ⏰ TODO A LAS 15:05 ⏰ · 4,57 · faltan datos\n❔ 🫣 LA DE LOS TAPADOS 🫣 · 12,27 · faltan datos\n❌ 💥 COMBI UDINESE – FIORENTINA 💥 · 4,34\n❔ 🎰 COMBI x52,07 🎰 · 52,07 · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n⏳ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs FC AUGSBURG 🎯 · 17,82 · pendiente\n✅ Deportivo La Coruna marca · 1,50\n❔ 🪜 Reto escalera · Día 2/7 · faltan datos\n❔ 💥 COMBI CRYSTAL PALACE – HULL CITY 💥 · 3,64 · faltan datos\n✅ Osasuna marca · 1,50\n❔ Gana el Brighton · 1,55 · faltan datos\n⏳ 🔥 COMBI ARSENAL – MANCHESTER CITY 🔥 · 9,53 · pendiente\n⏳ AS Roma marca 3 o más · 1,67 · pendiente\n❔ Combi de 3 picks · faltan datos\n⏳ 💥 COMBI CELTA VIGO – VILLARREAL 💥 · 5,92 · pendiente\n✅ Más de 2,5 goles · 1,50\n⏳ 🚨 COMBI 1899 HOFFENHEIM – FC AUGSBURG 🚨 · 8,81 · pendiente\n⏳ Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg · 1,44 · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,39 · pendiente\n⏳ Arsenal hace más tiros a puerta · 1,67 · pendiente\n⏳ Otro que nos gusta 🔥 · 1,44 · pendiente\n⏳ 🚨 COMBI REAL SOCIEDAD – SEVILLA 🚨 · 7,51 · pendiente\n⏳ Hoy hay partidazo: Arsenal 🆚 Manchester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · pendiente\n\n✅ 3 acertadas · ❌ 6 falladas · ⏳ 21 sin resolver"
   }
 }
