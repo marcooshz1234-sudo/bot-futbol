@@ -1,7 +1,6 @@
 {
  "informe": "2026-11-29",
  "vistos": {
-  "regla-formato-2026-11-28-picks-manana": "2026-11-26T11:00",
   "escalera-2026-11-26": "2026-11-26T12:04",
   "redes-2026-11-26-lista-europa-1-threads-instagram": "2026-11-26T12:24",
   "redes-2026-11-26-pick-seguro-4-threads-instagram": "2026-11-26T13:57",
@@ -185,10 +184,6 @@
    "t": "📉 Sin «cuotas» (la app no lo sigue y no saldría su verde): Vamos con otro pick, familia 👇"
   },
   {
-   "clave": "redes-2026-11-29-pick-seguro-threads-instagram",
-   "t": "⏰ No ha salido en threads ni instagram (10:30): Os dejo el pick, familia 👇"
-  },
-  {
    "clave": "cuotamov-2026-11-29-loca-th-1300-escudos-1557477|Home Player Shots|Noni Madueke - 2",
    "t": "📉 Arsenal–Manchester City Noni Madueke - 2: la cuota ha pasado de 1.53 a 1.30 (-15%) desde que se hizo «🔥 COMBI ARSENAL – MANCHESTER CITY 🔥» (13:00). Suele haber una noticia detrás"
   },
@@ -201,24 +196,20 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (pick-extra-everton, escalera, combi-partido-1557480)"
   },
   {
-   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
+   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
    "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
-   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
+   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
    "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
    "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
@@ -227,6 +218,10 @@
   {
    "clave": "repe-2026-11-29-1550213|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0300-lista-ambos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1575233|Player Fouls Committed|Yannick Engelhardt - 2",
@@ -289,15 +284,11 @@
    "t": "📰 Lyon–Monaco: «Monaco viaja a Lyon con bajas y dudas sobre Paris Brunner» (Tu Futbolero) · tenemos 5 post(s) de este partido: loca-th-1740-x500, loca-th-1820-x100, loca-th-1920-x100, loca-th-1940-x500, loca-th-2020-x100"
   },
   {
-   "clave": "regla-orden-2026-11-29-escalera",
-   "t": "📏 Regla (orden): patas no ordenadas por hora de inicio (02/11) · «🪜 Reto escalera · Día 2/7» (11:00)"
-  },
-  {
    "clave": "regla-escudos-2026-11-30-estrella-1550208",
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Home Corners Over/Under|Over 2.5 · «Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐» (20:10)"
   }
  ],
- "revisado": "2026-11-29T10:57",
+ "revisado": "2026-11-29T11:08",
  "historial": [
   {
    "hora": "2026-11-29T10:57",
