@@ -19163,7 +19163,7 @@
       1.62,
       1.57,
       1.57,
-      1.62,
+      1.57,
       1.8,
       1.62
     ],
@@ -19176,7 +19176,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-11-29T01:30"
   },
   {
     "id": "2026-11-29-loca-th-0400-duelo",
