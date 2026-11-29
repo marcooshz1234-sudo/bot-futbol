@@ -162,11 +162,24 @@
   "repe-2026-11-30-1550212|Goals Over/Under - Second Half|Over 1.5": "2026-11-29T20:04",
   "repe-2026-11-30-1575547|Goals Over/Under - Second Half|Over 1.5": "2026-11-29T20:04",
   "repe-2026-11-30-1550208|Home Corners Over/Under|Over 2.5": "2026-11-29T20:04",
-  "repe-2026-11-30-1570467|Both Teams Score|Yes": "2026-11-29T20:04"
+  "repe-2026-11-30-1570467|Both Teams Score|Yes": "2026-11-29T20:04",
+  "cuotamov-2026-11-30-loca-th-noche-2300-reto-1575547|Double Chance|Draw/Away": "2026-11-29T21:39"
  },
  "abiertos": [
   {
+   "clave": "cuotamov-2026-11-30-loca-th-noche-2300-reto-1575547|Double Chance|Draw/Away",
+   "t": "📉 Benfica–Famalicao Draw/Away: la cuota ha pasado de 5.50 a 4.50 (-18%) desde que se hizo «💶 RETO: DE 1€ A 2.002€ 💶» (23:00). Suele haber una noticia detrás"
+  },
+  {
+   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
+  },
+  {
    "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
@@ -174,12 +187,8 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
   },
   {
-   "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
+   "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
@@ -188,10 +197,6 @@
   {
    "clave": "repe-2026-11-29-1550213|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0300-lista-ambos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1575233|Player Fouls Committed|Yannick Engelhardt - 2",
@@ -226,12 +231,12 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1740-x500, loca-th-1820-x100, loca-th-1920-x100)"
   },
   {
-   "clave": "repe-2026-11-29-1552833|Double Chance|Draw/Away",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1820-x100, loca-th-1920-x100, loca-th-2020-x100)"
-  },
-  {
    "clave": "repe-2026-11-29-1550209|Match Winner|Away",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1820-x100, loca-th-1920-x100, loca-th-1940-x500)"
+  },
+  {
+   "clave": "repe-2026-11-29-1552833|Double Chance|Draw/Away",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1820-x100, loca-th-1920-x100, loca-th-2020-x100)"
   },
   {
    "clave": "repe-2026-11-30-1550208|Total - Home|Over 0.5",
@@ -258,8 +263,13 @@
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Home Corners Over/Under|Over 2.5 · «Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐» (20:10)"
   }
  ],
- "revisado": "2026-11-29T21:27",
+ "revisado": "2026-11-29T21:39",
  "historial": [
+  {
+   "hora": "2026-11-29T21:39",
+   "t": "📉 Benfica–Famalicao Draw/Away: la cuota ha pasado de 5.50 a 4.50 (-18%) desde que se hizo «💶 RETO: DE 1€ A 2.002€ 💶» (23:00). Suele haber una noticia detrás",
+   "k": "cuotamov-2026-11-30-loca-th-noche-2300-reto-1575547|Double Chance|Draw/Away"
+  },
   {
    "hora": "2026-11-29T20:04",
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (pick-seguro, estrella-1550208, loca-th-noche-2200-x50)",
@@ -554,11 +564,6 @@
    "hora": "2026-11-28T21:40",
    "t": "📰 Lyon–Monaco: «Monaco viaja a Lyon con bajas y dudas sobre Paris Brunner» (Tu Futbolero) · tenemos 1 post(s) de este partido: ganadores-resto",
    "k": "prensa-1552833-b702042b"
-  },
-  {
-   "hora": "2026-11-28T21:09",
-   "t": "📉 Quedan 495 de 7500 peticiones a la API de fútbol hoy: si se acaban, el bot no tendrá cuotas ni resultados hasta mañana",
-   "k": "api-2026-11-28"
   }
  ]
 }
