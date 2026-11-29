@@ -71,7 +71,7 @@
    "justa": 2.07,
    "ev": 0.014,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Lyon",
@@ -82,7 +82,7 @@
    "justa": 1.74,
    "ev": 0.008,
    "fuente": "las otras casas",
-   "edad_h": 3.3
+   "edad_h": 3.7
   },
   {
    "local": "1899 Hoffenheim",
@@ -93,7 +93,7 @@
    "justa": 2.1,
    "ev": -0.001,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Lyon",
@@ -104,7 +104,7 @@
    "justa": 2.21,
    "ev": -0.006,
    "fuente": "las otras casas",
-   "edad_h": 3.3
+   "edad_h": 3.7
   },
   {
    "local": "Real Sociedad",
@@ -115,7 +115,7 @@
    "justa": 1.81,
    "ev": -0.007,
    "fuente": "las otras casas",
-   "edad_h": 3.3
+   "edad_h": 3.7
   },
   {
    "local": "Toulouse",
@@ -126,7 +126,7 @@
    "justa": 1.93,
    "ev": -0.013,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Deportivo La Coruna",
@@ -137,22 +137,22 @@
    "justa": 1.73,
    "ev": -0.015,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
-   "local": "Granada CF",
-   "visitante": "AD Ceuta FC",
-   "inicio": "2026-11-29T14:00",
-   "texto": "AD Ceuta FC marca",
-   "cuota": 1.53,
-   "justa": 1.56,
-   "ev": -0.018,
+   "local": "Juventus U23",
+   "visitante": "Dolomiti Bellunesi",
+   "inicio": "2026-11-29T14:30",
+   "texto": "Dolomiti Bellunesi marca",
+   "cuota": 1.67,
+   "justa": 1.7,
+   "ev": -0.017,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-11-29T11:39",
+  "hora": "2026-11-29T12:00",
   "revisadas": 0,
   "mejor": null
  },
