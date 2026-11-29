@@ -24438,14 +24438,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/1932",
-   "fecha": "2026-11-28T20:00",
-   "texto": "Pfffff",
-   "foto": true,
-   "visto": "2026-11-28T20:08",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_1932.jpg"
-  },
-  {
    "id": "-1004443249454/1931",
    "fecha": "2026-11-28T20:00",
    "texto": "Abri cashhhh",
@@ -26022,6 +26014,14 @@
    "foto": true,
    "visto": "2026-11-29T20:20",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2127.jpg"
+  },
+  {
+   "id": "-1004443249454/2134",
+   "fecha": "2026-11-29T20:20",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T20:33",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2134.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
@@ -26873,6 +26873,28 @@
    "texto": "👀🤷🏻‍♂️",
    "foto": false,
    "visto": "2026-11-29T19:35"
+  },
+  {
+   "id": "-1002685171001/11236",
+   "fecha": "2026-11-29T20:22",
+   "texto": "VAMOS CON ESTA COMBINADA💪🏽⬇️",
+   "foto": false,
+   "visto": "2026-11-29T20:33"
+  },
+  {
+   "id": "-1002685171001/11235",
+   "fecha": "2026-11-29T20:22",
+   "texto": "➡️REAL SOCIEDAD GANARÁ CUALQUIER MITAD\n\n➡️ORRI STEINN OSKARSSON 1+REMATES A PUERTA\n\n📊CUOTA 2.00\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-11-29T20:33",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11235.jpg"
+  },
+  {
+   "id": "-1002685171001/11237",
+   "fecha": "2026-11-29T20:27",
+   "texto": "CUOTA 6.50\n\nhttps://www.threads.com/share/BATJpPaRy3",
+   "foto": false,
+   "visto": "2026-11-29T20:33"
   }
  ]
 }
