@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29 14:25",
+ "actualizado": "2026-11-29 14:35",
  "redes": {
   "instagram": {
    "seguidores": 58,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 562,
-   "hoy": 6,
+   "seguidores": 563,
+   "hoy": 7,
    "serie": [
     506,
     514,
@@ -50,17 +50,17 @@
     539,
     553,
     556,
-    562
+    563
    ]
   }
  },
- "total": 4968,
- "total_hoy": 33,
+ "total": 4969,
+ "total_hoy": 34,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "14:30",
+  "hora": "14:40",
   "dia": "2026-11-29",
-  "titulo": "Vamos con otro pick, familia"
+  "titulo": "Combi 1899 hoffenheim – fc augsburg"
  },
  "ayer": {
   "aciertos": 16,
@@ -296,7 +296,7 @@
    "instagram": 58,
    "threads": 4347,
    "facebook": 1,
-   "telegram": 562
+   "telegram": 563
   }
  },
  "tipos_instagram": {
