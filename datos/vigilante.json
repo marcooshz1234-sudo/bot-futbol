@@ -164,19 +164,15 @@
  },
  "abiertos": [
   {
-   "clave": "foto-2026-11-29-verde-auto-2026-11-29-pick-seguro-4",
-   "t": "🖼️ Sale a las 19:08 y su foto no está hecha (o es vieja): PARA DENTRO SEÑORES ✅🤑"
-  },
-  {
-   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
+   "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
-   "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
+   "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
@@ -184,16 +180,16 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
   },
   {
-   "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
+   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
    "clave": "repe-2026-11-29-1550213|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0300-lista-ambos)"
   },
   {
-   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1575233|Player Fouls Committed|Yannick Engelhardt - 2",
@@ -208,12 +204,12 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-0900-x500, loca-th-1740-x500, loca-th-1940-x500)"
   },
   {
-   "clave": "repe-2026-11-29-1570471|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1740-x500, loca-th-1820-x100)"
-  },
-  {
    "clave": "repe-2026-11-29-1570471|To Win Either Half|Away",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1820-x100, loca-th-1940-x500)"
+  },
+  {
+   "clave": "repe-2026-11-29-1570471|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1740-x500, loca-th-1820-x100)"
   },
   {
    "clave": "repe-2026-11-29-1570471|Away Corners Over/Under|Over 3.5",
@@ -244,7 +240,7 @@
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Home Corners Over/Under|Over 2.5 · «Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐» (20:10)"
   }
  ],
- "revisado": "2026-11-29T19:01",
+ "revisado": "2026-11-29T19:11",
  "historial": [
   {
    "hora": "2026-11-29T19:01",

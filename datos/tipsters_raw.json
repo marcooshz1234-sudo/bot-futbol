@@ -1245,14 +1245,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47412",
-   "fecha": "2026-11-22T21:42",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-22T21:46",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47412.jpg"
-  },
-  {
    "id": "-1001468963672/47416",
    "fecha": "2026-11-22T22:13",
    "texto": "",
@@ -2728,6 +2720,13 @@
    "foto": true,
    "visto": "2026-11-29T18:58",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47629.jpg"
+  },
+  {
+   "id": "-1001468963672/47630",
+   "fecha": "2026-11-29T18:59",
+   "texto": "👆🏼✅Nueva info clavada de altísimo valor.\n\n¡De verdad valoren! Somos el primer canal en compartir todo.\n\n🗓️ PRONÓSTICOS FIN DE SEMANA\n\n✅ Gol del Forest + Más 3 Tarjetas  \n✅ ÉLITE PÉREZ || 17ª EDICIÓN \n✅ LIVE \n✅ Málaga - Más de 3 Córners  \n🔻 Real Madrid \n✅ Deportivo - Más 2 córners + Tarjeta\n⏳ ÉLITE PÉREZ || 18ª EDICIÓN \n\n📈 ¡TENEMOS PENDIENTE LA EDICIÓN! \n#TEAMPEREZ sigue intratable.",
+   "foto": false,
+   "visto": "2026-11-29T19:11"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -24368,64 +24367,33 @@
    "foto": true,
    "visto": "2026-11-29T14:16",
    "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5477.jpg"
+  },
+  {
+   "id": "-1002192352571/5478",
+   "fecha": "2026-11-29T19:00",
+   "texto": "Al minuto 13 solo quedaba la falta de Raphinha…",
+   "foto": true,
+   "visto": "2026-11-29T19:11",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5478.jpg"
+  },
+  {
+   "id": "-1002192352571/5480",
+   "fecha": "2026-11-29T19:02",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T19:11",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5480.jpg"
+  },
+  {
+   "id": "-1002192352571/5479",
+   "fecha": "2026-11-29T19:02",
+   "texto": "Como-Juventus\n\nCuota 3.75 y 26\n\nLa Cuota 3.75 se dio tanto en el último partido que ambos fueron titulares como en el último H2H\n\nLa Cuota 26 se dio en el último H2H",
+   "foto": true,
+   "visto": "2026-11-29T19:11",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5479.jpg"
   }
  ],
  "Messi apuestas": [
-  {
-   "id": "-1004443249454/1895",
-   "fecha": "2026-11-28T18:11",
-   "texto": "Comparto totalmente lo de mi hermano @NacheloAkd , dejo el mensaje para que todos lean y hagan caso a esto, no es una boludes la ludopatia, controlense, no apuesten por necesidad",
-   "foto": true,
-   "visto": "2026-11-28T18:16",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_1895.jpg"
-  },
-  {
-   "id": "-1004443249454/1896",
-   "fecha": "2026-11-28T18:51",
-   "texto": "Mira como arranco esto",
-   "foto": true,
-   "visto": "2026-11-28T18:59",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_1896.jpg"
-  },
-  {
-   "id": "-1004443249454/1897",
-   "fecha": "2026-11-28T18:52",
-   "texto": "Jujuuu se pico todo",
-   "foto": false,
-   "visto": "2026-11-28T18:59"
-  },
-  {
-   "id": "-1004443249454/1898",
-   "fecha": "2026-11-28T18:55",
-   "texto": "Ayay lo que puede ser esto",
-   "foto": true,
-   "visto": "2026-11-28T18:59",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_1898.jpg"
-  },
-  {
-   "id": "-1004443249454/1899",
-   "fecha": "2026-11-28T18:57",
-   "texto": "Baena por favor vos no",
-   "foto": true,
-   "visto": "2026-11-28T18:59",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_1899.jpg"
-  },
-  {
-   "id": "-1004443249454/1900",
-   "fecha": "2026-11-28T18:59",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-28T18:59",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_1900.jpg"
-  },
-  {
-   "id": "-1004443249454/1901",
-   "fecha": "2026-11-28T19:00",
-   "texto": "Pushh",
-   "foto": true,
-   "visto": "2026-11-28T19:12",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_1901.jpg"
-  },
   {
    "id": "-1004443249454/1902",
    "fecha": "2026-11-28T19:01",
@@ -25949,6 +25917,60 @@
    "foto": true,
    "visto": "2026-11-29T18:58",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2097.jpg"
+  },
+  {
+   "id": "-1004443249454/2098",
+   "fecha": "2026-11-29T18:58",
+   "texto": "Me fui aca",
+   "foto": true,
+   "visto": "2026-11-29T19:11",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2098.jpg"
+  },
+  {
+   "id": "-1004443249454/2099",
+   "fecha": "2026-11-29T19:00",
+   "texto": "Atajadas",
+   "foto": true,
+   "visto": "2026-11-29T19:11",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2099.jpg"
+  },
+  {
+   "id": "-1004443249454/2100",
+   "fecha": "2026-11-29T19:04",
+   "texto": "Esta es 21 2 ojo",
+   "foto": true,
+   "visto": "2026-11-29T19:11",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2100.jpg"
+  },
+  {
+   "id": "-1004443249454/2101",
+   "fecha": "2026-11-29T19:07",
+   "texto": "2 atajadas del que tiene uno menos y e sverde",
+   "foto": true,
+   "visto": "2026-11-29T19:11",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2101.jpg"
+  },
+  {
+   "id": "-1004443249454/2102",
+   "fecha": "2026-11-29T19:09",
+   "texto": "ribeiro 2 tiros",
+   "foto": false,
+   "visto": "2026-11-29T19:11"
+  },
+  {
+   "id": "-1004443249454/2104",
+   "fecha": "2026-11-29T19:10",
+   "texto": "La cabra siempre",
+   "foto": true,
+   "visto": "2026-11-29T19:11",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2104.jpg"
+  },
+  {
+   "id": "-1004443249454/2103",
+   "fecha": "2026-11-29T19:10",
+   "texto": "no eran tan dificil grego",
+   "foto": false,
+   "visto": "2026-11-29T19:11"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
@@ -26764,6 +26786,28 @@
    "texto": "VAMOS CON MÁS?🔥",
    "foto": false,
    "visto": "2026-11-29T18:23"
+  },
+  {
+   "id": "-1002685171001/11230",
+   "fecha": "2026-11-29T19:02",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-11-29T19:11"
+  },
+  {
+   "id": "-1002685171001/11231",
+   "fecha": "2026-11-29T19:04",
+   "texto": "TODO EL MUNDO A REVENTAR EL THREADS❤️💪🏽\n\nhttps://www.threads.com/share/BAen6FuyjP",
+   "foto": true,
+   "visto": "2026-11-29T19:11",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11231.jpg"
+  },
+  {
+   "id": "-1002685171001/11232",
+   "fecha": "2026-11-29T19:05",
+   "texto": "SEÑORES, QUIERO VER A TODOS DEJANDO UN COMENTARIO EN EL THREADS❤️💪🏽",
+   "foto": false,
+   "visto": "2026-11-29T19:11"
   }
  ]
 }
