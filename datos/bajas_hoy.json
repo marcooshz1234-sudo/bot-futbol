@@ -15978,6 +15978,12 @@
    },
    {
     "equipo": 207,
+    "jugador": "A. Alarcon",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 207,
     "jugador": "A. Engwanda",
     "tipo": "Missing Fixture",
     "motivo": "Hamstring Injury"
@@ -16005,6 +16011,12 @@
     "jugador": "K. Paredes",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 207,
+    "jugador": "J. van Overeem",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
    }
   ],
   "1550215": [
@@ -16085,9 +16097,9 @@
    },
    {
     "equipo": 76,
-    "jugador": "Ronald",
-    "tipo": "Questionable",
-    "motivo": "Hamstring Injury"
+    "jugador": "M. Stamenic",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
    },
    {
     "equipo": 76,
@@ -16198,6 +16210,12 @@
    },
    {
     "equipo": 532,
+    "jugador": "R. Sato",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 532,
     "jugador": "J. Vazquez",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
@@ -16232,12 +16250,6 @@
   "1608384": [],
   "1608385": [],
   "1552829": [
-   {
-    "equipo": 108,
-    "jugador": "C. Akpa",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive"
-   },
    {
     "equipo": 108,
     "jugador": "A. Diousse",
@@ -16438,6 +16450,12 @@
    },
    {
     "equipo": 205,
+    "jugador": "M. Branderhorst",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 205,
     "jugador": "E. Michut",
     "tipo": "Missing Fixture",
     "motivo": "Inactive"
@@ -16456,6 +16474,12 @@
    },
    {
     "equipo": 205,
+    "jugador": "L. Zeefuik",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 205,
     "jugador": "Y. Oukili",
     "tipo": "Questionable",
     "motivo": "Inactive"
@@ -16463,7 +16487,7 @@
    {
     "equipo": 210,
     "jugador": "H. Petrov",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Inactive"
    }
   ],
@@ -17281,12 +17305,6 @@
   "1550209": [
    {
     "equipo": 895,
-    "jugador": "M. Caqueret",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 895,
     "jugador": "M. Kean",
     "tipo": "Missing Fixture",
     "motivo": "Leg Injury"
@@ -17296,18 +17314,6 @@
     "jugador": "J. Rodriguez",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 895,
-    "jugador": "J. Addai",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 895,
-    "jugador": "A. Diao",
-    "tipo": "Questionable",
-    "motivo": "Thigh Injury"
    },
    {
     "equipo": 496,
@@ -17338,12 +17344,6 @@
     "jugador": "K. Yildiz",
     "tipo": "Missing Fixture",
     "motivo": "Foot Injury"
-   },
-   {
-    "equipo": 496,
-    "jugador": "J. Ekhator",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
    },
    {
     "equipo": 496,
@@ -17399,7 +17399,7 @@
    }
   ]
  },
- "ultima": "2026-11-29T06:59:32.314739+01:00",
+ "ultima": "2026-11-29T07:33:49.836817+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

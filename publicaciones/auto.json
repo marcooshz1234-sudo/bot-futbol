@@ -19343,9 +19343,9 @@
     "cuotas": [
       1.95,
       2.0,
-      2.0,
-      1.83,
       1.91,
+      1.8,
+      1.73,
       1.91
     ],
     "solo_en": [
@@ -19357,7 +19357,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-11-29T07:33"
   },
   {
     "id": "2026-11-29-loca-th-0920-lista-corners",
