@@ -1,6 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-07-ganadores-win-2|1570004|Match Winner|Home|David González",
   "clave|2026-11-07-ganadores-win-2|1575214|Match Winner|Home|A. Stiller",
   "clave|2026-11-07-ganadores-win|1550187|Match Winner|Home|N. Pisilli",
   "clave|2026-11-07-ganadores-win|1557457|Match Winner|Home|E. Eze",
@@ -464,6 +463,7 @@
   "clave|2026-11-29-loca-th-0800-escudos|1550215|Home Player Shots|Jurgen Ekkelenkamp - 2|K. Davis",
   "clave|2026-11-29-loca-th-0900-x500|1557477|Match Winner|Home|Declan Rice",
   "clave|2026-11-29-loca-th-0900-x500|1557477|Match Winner|Home|Viktor Gyökeres",
+  "clave|2026-11-29-loca-th-0900-x500|1570464|To Win Either Half|Home|Pablo Durán",
   "clave|2026-11-29-loca-th-1000-tiros|1575232|Away Player Shots|Anton Kade - 3|A. Ibrahimović",
   "clave|2026-11-29-loca-th-1000-tiros|1575232|Away Player Shots|Anton Kade - 4|A. Ibrahimović",
   "clave|2026-11-29-loca-th-1000-tiros|1575232|Home Player Shots|Alexander Prass - 2|A. Hložek",
@@ -7104,10 +7104,150 @@
    }
   },
   "1570464": {
-   "hora": "2026-11-29T17:52:32.761754+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-29T18:02:57.738063+01:00",
+   "xi": [
+    "I. Radu",
+    "Álvaro Núñez",
+    "S. Cáceres",
+    "Marcos Alonso",
+    "Javi Rueda",
+    "I. Moriba",
+    "Andrés Antañón",
+    "Javi Galán",
+    "Hugo Álvarez",
+    "Ferran Jutglà",
+    "W. Swedberg",
+    "P. Gulácsi",
+    "A. Freeman",
+    "Logan Costa",
+    "Renato Veiga",
+    "Carlos Romero",
+    "T. Buchanan",
+    "C. Macia",
+    "P. Gueye",
+    "Santi Comesaña",
+    "G. Mikautadze",
+    "T. Oluwaseyi"
+   ],
+   "banquillo": [
+    "C. Starfelt",
+    "C. Driouech",
+    "Ángel Arcos",
+    "Iago Aspas",
+    "A. Bayındır",
+    "H. Burcio",
+    "Sergio Carreira",
+    "Pablo Durán",
+    "J. El Abdellaoui",
+    "Aleix Febas",
+    "Borja Iglesias",
+    "Javi Rodríguez",
+    "Sergio Barrera Martín",
+    "César Bonafé",
+    "Sergi Cardona",
+    "Rubén Gómez",
+    "Alberto Moleiro",
+    "Gerard Moreno",
+    "S. Mouriño",
+    "N. Pépé",
+    "Luíz Júnior",
+    "C. Tidiane Thiam",
+    "Ayoze Pérez"
+   ],
+   "equipos": {
+    "538": [
+     {
+      "n": "I. Radu",
+      "pos": "G"
+     },
+     {
+      "n": "Álvaro Núñez",
+      "pos": "D"
+     },
+     {
+      "n": "S. Cáceres",
+      "pos": "D"
+     },
+     {
+      "n": "Marcos Alonso",
+      "pos": "D"
+     },
+     {
+      "n": "Javi Rueda",
+      "pos": "M"
+     },
+     {
+      "n": "I. Moriba",
+      "pos": "M"
+     },
+     {
+      "n": "Andrés Antañón",
+      "pos": "M"
+     },
+     {
+      "n": "Javi Galán",
+      "pos": "M"
+     },
+     {
+      "n": "Hugo Álvarez",
+      "pos": "F"
+     },
+     {
+      "n": "Ferran Jutglà",
+      "pos": "F"
+     },
+     {
+      "n": "W. Swedberg",
+      "pos": "F"
+     }
+    ],
+    "533": [
+     {
+      "n": "P. Gulácsi",
+      "pos": "G"
+     },
+     {
+      "n": "A. Freeman",
+      "pos": "D"
+     },
+     {
+      "n": "Logan Costa",
+      "pos": "D"
+     },
+     {
+      "n": "Renato Veiga",
+      "pos": "D"
+     },
+     {
+      "n": "Carlos Romero",
+      "pos": "D"
+     },
+     {
+      "n": "T. Buchanan",
+      "pos": "M"
+     },
+     {
+      "n": "C. Macia",
+      "pos": "M"
+     },
+     {
+      "n": "P. Gueye",
+      "pos": "M"
+     },
+     {
+      "n": "Santi Comesaña",
+      "pos": "M"
+     },
+     {
+      "n": "G. Mikautadze",
+      "pos": "F"
+     },
+     {
+      "n": "T. Oluwaseyi",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1575230": {
    "hora": "2026-11-29T17:57:47.750232+01:00",
