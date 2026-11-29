@@ -173,23 +173,11 @@
    "t": "📉 Borussia Dortmund–Bayer Leverkusen Jarell Quansah - 1: la cuota ha pasado de 1.91 a 1.57 (-18%) desde que se hizo «Hoy hay partidazo: Borussia Dortmund 🆚 Bayer Leverkusen 🇩🇪⭐» (18:55). Suele haber una noticia detrás"
   },
   {
-   "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
+   "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
-   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1550213|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0300-lista-ambos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
+   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
@@ -197,8 +185,20 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
+   "clave": "repe-2026-11-29-1550213|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0300-lista-ambos)"
+  },
+  {
    "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1575233|Player Fouls Committed|Yannick Engelhardt - 2",
@@ -225,24 +225,24 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1820-x100, loca-th-1940-x500)"
   },
   {
-   "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1820-x100)"
-  },
-  {
    "clave": "repe-2026-11-29-1570471|Away Corners Over/Under|Over 3.5",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1920-x100)"
+  },
+  {
+   "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1820-x100)"
   },
   {
    "clave": "repe-2026-11-29-1550209|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1740-x500, loca-th-1820-x100, loca-th-1920-x100)"
   },
   {
-   "clave": "repe-2026-11-29-1552833|Double Chance|Draw/Away",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1820-x100, loca-th-1920-x100, loca-th-2020-x100)"
-  },
-  {
    "clave": "repe-2026-11-29-1550209|Match Winner|Away",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1820-x100, loca-th-1920-x100, loca-th-1940-x500)"
+  },
+  {
+   "clave": "repe-2026-11-29-1552833|Double Chance|Draw/Away",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1820-x100, loca-th-1920-x100, loca-th-2020-x100)"
   },
   {
    "clave": "prensa-1550207-GustavoVarela",
@@ -257,7 +257,7 @@
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Home Corners Over/Under|Over 2.5 · «Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐» (20:10)"
   }
  ],
- "revisado": "2026-11-29T16:09",
+ "revisado": "2026-11-29T16:19",
  "historial": [
   {
    "hora": "2026-11-29T14:25",
