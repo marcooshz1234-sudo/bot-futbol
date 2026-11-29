@@ -746,6 +746,40 @@ def suelto_no(p):
     return False
 
 
+def dato_flojo(p):
+    """29/11 (Marcos: «revisa el de mañana y probamos»): en Telegram, listón alto. Los sueltos acertaron el 59 % la
+    semana del 23/11 (con @1,50 hace falta un 67 %); fallaron los de dato flojo (Celta 5/10, Sunderland 6/10, Arsenal
+    6/10) y los de faltas de jugadores que no las hacen (Kluivert, Huijsen). Ahora:
+    - el dato propio (el 1.º «a/b» del detalle: el equipo del pick o el «cumple a/b» del jugador) en 7 de 10 o más;
+    - faltas de jugador: 1,8 por 90' o más para 1+, y 2,8 para 2+;
+    - si trae «frecuencia», del 70 % o más.
+    Se apaga con «liston_alto»: false en publicaciones/control.json."""
+    try:
+        import ajustes as AJ
+        if AJ._control().get("liston_alto") is False:
+            return False
+    except Exception:
+        pass
+    det = str(p.get("detalle") or p.get("dato") or "")
+    fr = re.findall(r"(\d+)/(\d+)", det)
+    if fr:
+        a, b = int(fr[0][0]), int(fr[0][1])
+        if b and a / b < 0.70:
+            return True
+    f = p.get("frecuencia")
+    if isinstance(f, (int, float)) and f < 0.70:
+        return True
+    if p.get("mercado") == "Player Fouls Committed":
+        m = re.search(r"(\d+[,.]\d+) por 90", det)
+        try:
+            n = int(str(p.get("opcion", "")).rsplit("-", 1)[-1].strip())
+        except ValueError:
+            n = 1
+        if m and float(m.group(1).replace(",", ".")) < (1.8 if n <= 1 else 2.8):
+            return True
+    return False
+
+
 def tarjetas_altas(p):
     """03/11 (Marcos): «ambos reciben tarjeta en vez de tantas veces más de 4 tarjetas»: fuera las líneas de más de 3,5."""
     if p["mercado"] != "Cards Over/Under" or not str(p["opcion"]).startswith("Over"):
@@ -1954,7 +1988,7 @@ def pick_extra(pools, dia, hh_mm, hechos, ya=(), usados=(), relajado=0):
             and (not _excluido(p) or (_solo_pick(p) and p["prob_aprendida"] >= SEGURO["prob_solo_pick"]))
             and p["prob_aprendida"] >= SEGURO["prob_min"] - EXTRA_PICKS["relajo_prob"] * int(relajado)
             and (relajado < 2 or p["prob_aprendida"] * p["cuota"] >= 0.95)
-            and not suelto_no(p) and not p.get("estimada") and (relajado or fijisimo(p))
+            and not suelto_no(p) and not dato_flojo(p) and not p.get("estimada") and (relajado or fijisimo(p))
             and datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID) >= hora + timedelta(hours=1)
             and not choca(f"{p['partido_id']}|{p['mercado']}|{p['opcion']}", otras)]
     if not cand:
@@ -2017,7 +2051,7 @@ def pick_seguro(pools, dia, segundo=False, ya=()):
                 if lo <= p["cuota"] <= hi and p["partido_id"] != otro and (p["partido_id"], p["mercado"], p["opcion"]) not in ya
                 and tipo_pick(p) not in SEGURO["no_tipos"] and (tipo_pick(p) != tipo_otro or not distinto)
                 and (not _excluido(p) or (_solo_pick(p) and p["prob_aprendida"] >= max(prob_min, SEGURO["prob_solo_pick"])))
-                and p["prob_aprendida"] >= prob_min and not suelto_no(p) and not p.get("estimada") and (fijisimo(p) or not fijo)
+                and p["prob_aprendida"] >= prob_min and not suelto_no(p) and not dato_flojo(p) and not p.get("estimada") and (fijisimo(p) or not fijo)
                 and liga_conocida(p.get("liga_id"), p.get("partido_id"))   # 20/11: nada de partidos raros en Telegram
                 and datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID) >= hora + timedelta(hours=1)]
     cand = buscar(lo, hi, SEGURO["prob_min"])
