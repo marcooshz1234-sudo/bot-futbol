@@ -20520,8 +20520,8 @@
       1.67,
       1.73,
       1.7,
-      1.62,
-      2.75,
+      1.57,
+      2.62,
       1.67,
       2.1
     ],
@@ -20534,7 +20534,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-11-30T00:02"
   },
   {
     "id": "2026-11-30-loca-th-0100-lista-corners",
