@@ -3258,5 +3258,47 @@
     ],
     "enviado": "2026-11-29T23:15",
     "mensaje_id": 689
+  },
+  {
+    "id": "2026-11-29-casi-auto-2026-11-29-loca-th-1740-x500",
+    "fecha": "2026-11-29T23:18",
+    "texto": "😱 SE NOS ESCAPÓ POR UNA 😱\n\n💎 Combi x123,43 · 6 de 7 ✅\n❌ Solo falló: Monaco hace más de 4,5 córners\n\n🔥 La próxima entra. ¿Os subís? 👇",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "casi",
+    "casi_de": "2026-11-29-loca-th-1740-x500",
+    "requiere_ok": true,
+    "solo_en": [
+      "threads"
+    ]
+  },
+  {
+    "id": "2026-11-29-casi-auto-2026-11-29-loca-th-1820-x100",
+    "fecha": "2026-11-29T23:18",
+    "texto": "😱 SE NOS ESCAPÓ POR UNA 😱\n\n💎 Combi x126,56 · 6 de 7 ✅\n❌ Solo falló: Gana el Juventus\n\n🔥 La próxima entra. ¿Os subís? 👇",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "casi",
+    "casi_de": "2026-11-29-loca-th-1820-x100",
+    "requiere_ok": true,
+    "solo_en": [
+      "threads"
+    ]
+  },
+  {
+    "id": "2026-11-29-casi-auto-2026-11-29-loca-th-2020-x100",
+    "fecha": "2026-11-29T23:18",
+    "texto": "😱 SE NOS ESCAPÓ POR UNA 😱\n\n💎 Combi x73,06 · 4 de 5 ✅\n❌ Solo falló: Juventus hace más de 4,5 córners\n\n🔥 La próxima entra. ¿Os subís? 👇",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "casi",
+    "casi_de": "2026-11-29-loca-th-2020-x100",
+    "requiere_ok": true,
+    "solo_en": [
+      "threads"
+    ]
   }
 ]
