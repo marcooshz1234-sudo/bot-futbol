@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29 13:23",
+ "actualizado": "2026-11-29 13:33",
  "redes": {
   "instagram": {
    "seguidores": 58,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4349,
-   "hoy": 30,
+   "seguidores": 4350,
+   "hoy": 31,
    "serie": [
     3742,
     3790,
@@ -24,7 +24,7 @@
     4195,
     4294,
     4319,
-    4349
+    4350
    ]
   },
   "facebook": {
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 561,
-   "hoy": 5,
+   "seguidores": 562,
+   "hoy": 6,
    "serie": [
     506,
     514,
@@ -50,17 +50,17 @@
     539,
     553,
     556,
-    561
+    562
    ]
   }
  },
- "total": 4969,
- "total_hoy": 34,
+ "total": 4971,
+ "total_hoy": 36,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "13:30",
+  "hora": "14:00",
   "dia": "2026-11-29",
-  "titulo": "Pick que nos gusta mucho para hoy"
+  "titulo": "Os dejo la combi del sassuolo – napoli"
  },
  "ayer": {
   "aciertos": 16,
@@ -294,9 +294,9 @@
   },
   "2026-11-29": {
    "instagram": 58,
-   "threads": 4349,
+   "threads": 4350,
    "facebook": 1,
-   "telegram": 561
+   "telegram": 562
   }
  },
  "tipos_instagram": {
