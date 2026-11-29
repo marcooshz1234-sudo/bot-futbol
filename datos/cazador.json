@@ -71,7 +71,7 @@
    "justa": 1.77,
    "ev": 0.016,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Lyon",
@@ -82,7 +82,7 @@
    "justa": 1.68,
    "ev": -0.007,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Almeria",
@@ -93,7 +93,7 @@
    "justa": 1.93,
    "ev": -0.009,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Almeria",
@@ -104,7 +104,7 @@
    "justa": 1.6,
    "ev": -0.018,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Lyon",
@@ -115,11 +115,11 @@
    "justa": 2.14,
    "ev": -0.018,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   }
  ],
  "ultima": {
-  "hora": "2026-11-29T17:40",
+  "hora": "2026-11-29T18:02",
   "revisadas": 0,
   "mejor": null
  },
