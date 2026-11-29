@@ -161,9 +161,14 @@
   "regla-escudos-2026-11-30-estrella-1550208": "2026-11-29T08:45",
   "redes-2026-11-29-pick-seguro-threads-instagram": "2026-11-29T10:57",
   "prensa-1557486-7438b772": "2026-11-29T11:18",
-  "prensa-1557477-90293565": "2026-11-29T11:18"
+  "prensa-1557477-90293565": "2026-11-29T11:18",
+  "redes-2026-11-29-pick-extra-osasuna-threads-instagram": "2026-11-29T12:22"
  },
  "abiertos": [
+  {
+   "clave": "redes-2026-11-29-pick-extra-osasuna-threads-instagram",
+   "t": "⏰ No ha salido en threads ni instagram (12:00): Vamos con otro pick, familia 👇"
+  },
   {
    "clave": "cuotas-2026-11-29-pick-extra-sunderland",
    "t": "📉 Sin «cuotas» (la app no lo sigue y no saldría su verde): Vamos con otro pick, familia 👇"
@@ -181,6 +186,14 @@
    "t": "📉 Arsenal–Manchester City Noni Madueke - 2: la cuota ha pasado de 1.53 a 1.30 (-15%) desde que se hizo «🤺 EL DUELO DE TIROS 🤺» (15:20). Suele haber una noticia detrás"
   },
   {
+   "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+  },
+  {
    "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
   },
@@ -189,24 +202,16 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
   },
   {
+   "clave": "repe-2026-11-29-1550213|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0300-lista-ambos)"
+  },
+  {
    "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
    "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1550213|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0300-lista-ambos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
    "clave": "repe-2026-11-29-1575233|Player Fouls Committed|Yannick Engelhardt - 2",
@@ -233,12 +238,12 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1740-x500, loca-th-1820-x100)"
   },
   {
-   "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1820-x100)"
-  },
-  {
    "clave": "repe-2026-11-29-1570471|Away Corners Over/Under|Over 3.5",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1920-x100)"
+  },
+  {
+   "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1820-x100)"
   },
   {
    "clave": "repe-2026-11-29-1550209|Goals Over/Under - Second Half|Over 1.5",
@@ -269,8 +274,13 @@
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Home Corners Over/Under|Over 2.5 · «Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐» (20:10)"
   }
  ],
- "revisado": "2026-11-29T12:11",
+ "revisado": "2026-11-29T12:22",
  "historial": [
+  {
+   "hora": "2026-11-29T12:22",
+   "t": "⏰ No ha salido en threads ni instagram (12:00): Vamos con otro pick, familia 👇",
+   "k": "redes-2026-11-29-pick-extra-osasuna-threads-instagram"
+  },
   {
    "hora": "2026-11-29T11:18",
    "t": "📰 Sunderland–Tottenham: «Duro golpe para el Tottenham: su fichaje de 85 millones de libras estará hasta 80 días de baja» (Lente Desportiva) · tenemos 1 post(s) de este partido: pick-extra-sunderland",
@@ -565,11 +575,6 @@
    "hora": "2026-11-28T09:04",
    "t": "📰 Everton–Liverpool: «Buenas noticias para el Liverpool: Iraola confirma que la lesión de Víctor Muñoz no es grave y que podría ser » (COPE) · tenemos 2 post(s) de este partido: pick-extra-everton, ganadores-premier",
    "k": "prensa-1557480-9a74f824"
-  },
-  {
-   "hora": "2026-11-28T09:04",
-   "t": "📰 Valencia–Osasuna: «Guido Rodríguez sufre molestias físicas y es duda en el Valencia para recibir a Osasuna» (Tribuna.com) · tenemos 2 post(s) de este partido: pick-extra-osasuna, ganadores-laliga",
-   "k": "prensa-1570472-f48912da"
   }
  ]
 }

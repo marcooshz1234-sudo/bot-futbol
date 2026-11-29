@@ -63,17 +63,6 @@
  },
  "top": [
   {
-   "local": "1899 Hoffenheim",
-   "visitante": "FC Augsburg",
-   "inicio": "2026-11-29T17:30",
-   "texto": "FC Augsburg marca 2 o más",
-   "cuota": 2.1,
-   "justa": 2.07,
-   "ev": 0.014,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
-  },
-  {
    "local": "Lyon",
    "visitante": "Monaco",
    "inicio": "2026-11-29T20:45",
@@ -82,18 +71,18 @@
    "justa": 1.74,
    "ev": 0.008,
    "fuente": "las otras casas",
-   "edad_h": 3.7
+   "edad_h": 4.0
   },
   {
    "local": "1899 Hoffenheim",
    "visitante": "FC Augsburg",
    "inicio": "2026-11-29T17:30",
-   "texto": "FC Augsburg o empate",
+   "texto": "FC Augsburg marca 2 o más",
    "cuota": 2.1,
-   "justa": 2.1,
-   "ev": -0.001,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "justa": 2.09,
+   "ev": 0.003,
+   "fuente": "las otras casas",
+   "edad_h": 4.0
   },
   {
    "local": "Lyon",
@@ -104,7 +93,7 @@
    "justa": 2.21,
    "ev": -0.006,
    "fuente": "las otras casas",
-   "edad_h": 3.7
+   "edad_h": 4.0
   },
   {
    "local": "Real Sociedad",
@@ -115,29 +104,7 @@
    "justa": 1.81,
    "ev": -0.007,
    "fuente": "las otras casas",
-   "edad_h": 3.7
-  },
-  {
-   "local": "Toulouse",
-   "visitante": "Rennes",
-   "inicio": "2026-11-29T17:15",
-   "texto": "Toulouse marca 2 o más",
-   "cuota": 1.91,
-   "justa": 1.93,
-   "ev": -0.013,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
-  },
-  {
-   "local": "Deportivo La Coruna",
-   "visitante": "Barcelona",
-   "inicio": "2026-11-29T16:15",
-   "texto": "Ambos marcan en Deportivo La Coruna–Barcelona",
-   "cuota": 1.7,
-   "justa": 1.73,
-   "ev": -0.015,
-   "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 4.0
   },
   {
    "local": "Juventus U23",
@@ -149,10 +116,43 @@
    "ev": -0.017,
    "fuente": "Pinnacle",
    "edad_h": 0.0
+  },
+  {
+   "local": "Sunderland",
+   "visitante": "Tottenham",
+   "inicio": "2026-11-29T15:05",
+   "texto": "Ambos marcan en Sunderland–Tottenham",
+   "cuota": 1.91,
+   "justa": 1.94,
+   "ev": -0.017,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Granada CF",
+   "visitante": "AD Ceuta FC",
+   "inicio": "2026-11-29T14:00",
+   "texto": "AD Ceuta FC marca",
+   "cuota": 1.53,
+   "justa": 1.56,
+   "ev": -0.018,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Hobro",
+   "visitante": "FC Fredericia",
+   "inicio": "2026-11-29T14:00",
+   "texto": "FC Fredericia marca 2 o más",
+   "cuota": 1.4,
+   "justa": 1.43,
+   "ev": -0.019,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-11-29T12:00",
+  "hora": "2026-11-29T12:22",
   "revisadas": 0,
   "mejor": null
  },
