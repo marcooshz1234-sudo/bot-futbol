@@ -18217,7 +18217,7 @@
     "cuotas": [
       1.95,
       2.0,
-      1.91,
+      1.95,
       1.8,
       1.73,
       1.91
@@ -18232,7 +18232,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": true,
-    "cuotas_revisadas": "2026-11-29T07:33"
+    "cuotas_revisadas": "2026-11-29T08:44"
   },
   {
     "id": "2026-11-29-loca-th-0920-lista-corners",
@@ -18253,7 +18253,7 @@
       1.57,
       1.62,
       1.73,
-      1.83,
+      1.88,
       1.67
     ],
     "solo_en": [
@@ -18265,7 +18265,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-11-29T08:44"
   },
   {
     "id": "2026-11-29-loca-th-1000-tiros",

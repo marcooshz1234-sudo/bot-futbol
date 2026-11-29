@@ -63,15 +63,48 @@
  },
  "top": [
   {
+   "local": "Lyon",
+   "visitante": "Monaco",
+   "inicio": "2026-11-29T20:45",
+   "texto": "Ambos marcan en Lyon–Monaco",
+   "cuota": 1.75,
+   "justa": 1.74,
+   "ev": 0.008,
+   "fuente": "las otras casas",
+   "edad_h": 0.4
+  },
+  {
    "local": "1899 Hoffenheim",
    "visitante": "FC Augsburg",
    "inicio": "2026-11-29T17:30",
    "texto": "FC Augsburg marca 2 o más",
    "cuota": 2.1,
-   "justa": 2.08,
-   "ev": 0.012,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "justa": 2.09,
+   "ev": 0.003,
+   "fuente": "las otras casas",
+   "edad_h": 0.4
+  },
+  {
+   "local": "Lyon",
+   "visitante": "Monaco",
+   "inicio": "2026-11-29T20:45",
+   "texto": "Lyon marca 2 o más",
+   "cuota": 2.2,
+   "justa": 2.21,
+   "ev": -0.006,
+   "fuente": "las otras casas",
+   "edad_h": 0.4
+  },
+  {
+   "local": "Real Sociedad",
+   "visitante": "Sevilla",
+   "inicio": "2026-11-29T21:00",
+   "texto": "Sevilla o empate",
+   "cuota": 1.8,
+   "justa": 1.81,
+   "ev": -0.007,
+   "fuente": "las otras casas",
+   "edad_h": 0.4
   },
   {
    "local": "Swansea",
@@ -80,13 +113,13 @@
    "texto": "Cardiff marca 2 o más",
    "cuota": 2.2,
    "justa": 2.24,
-   "ev": -0.016,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "ev": -0.019,
+   "fuente": "las otras casas",
+   "edad_h": 0.4
   }
  ],
  "ultima": {
-  "hora": "2026-11-29T08:14",
+  "hora": "2026-11-29T08:45",
   "revisadas": 0,
   "mejor": null
  },
