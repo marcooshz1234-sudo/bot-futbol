@@ -18855,9 +18855,9 @@
       "1575230|Away Player Shots|Patrik Schick - 4"
     ],
     "cuotas": [
+      1.57,
       1.67,
-      1.73,
-      2.75
+      2.5
     ],
     "solo_en": [
       "threads"
@@ -18868,7 +18868,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-11-29T17:13"
   },
   {
     "id": "2026-11-29-estrella-1575230",
