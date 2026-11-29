@@ -96,17 +96,6 @@
    "edad_h": 0.0
   },
   {
-   "local": "Lyon",
-   "visitante": "Monaco",
-   "inicio": "2026-11-29T20:45",
-   "texto": "Lyon marca 2 o más",
-   "cuota": 2.1,
-   "justa": 2.14,
-   "ev": -0.018,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
    "local": "Almeria",
    "visitante": "Sporting Gijon",
    "inicio": "2026-11-29T21:00",
@@ -116,10 +105,21 @@
    "ev": -0.018,
    "fuente": "Pinnacle",
    "edad_h": 0.0
+  },
+  {
+   "local": "Lyon",
+   "visitante": "Monaco",
+   "inicio": "2026-11-29T20:45",
+   "texto": "Lyon marca 2 o más",
+   "cuota": 2.1,
+   "justa": 2.14,
+   "ev": -0.018,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-11-29T17:12",
+  "hora": "2026-11-29T17:40",
   "revisadas": 0,
   "mejor": null
  },
