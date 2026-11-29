@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29 03:58",
+ "actualizado": "2026-11-29 04:08",
  "redes": {
   "instagram": {
    "seguidores": 58,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4327,
-   "hoy": 8,
+   "seguidores": 4329,
+   "hoy": 10,
    "serie": [
     3742,
     3790,
@@ -24,7 +24,7 @@
     4195,
     4294,
     4319,
-    4327
+    4329
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 4944,
- "total_hoy": 9,
+ "total": 4946,
+ "total_hoy": 11,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "04:00",
+  "hora": "06:00",
   "dia": "2026-11-29",
-  "titulo": "El duelo de tiros"
+  "titulo": "Todo a las 1505"
  },
  "ayer": {
   "aciertos": 11,
@@ -294,7 +294,7 @@
   },
   "2026-11-29": {
    "instagram": 58,
-   "threads": 4327,
+   "threads": 4329,
    "facebook": 1,
    "telegram": 558
   }
