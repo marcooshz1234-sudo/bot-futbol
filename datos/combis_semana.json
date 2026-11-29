@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-29",
- "generado": "2026-11-29T18:46+01:00",
+ "generado": "2026-11-29T19:17+01:00",
  "rango": [
   "2026-11-29",
   "2026-12-02"
@@ -399,86 +399,6 @@
     }
    ],
    "cuota": 2.2
-  },
-  {
-   "equipo": "Borussia Dortmund",
-   "liga": "Bundesliga",
-   "partido": "Borussia Dortmund–Bayer Leverkusen",
-   "hora": "2026-11-29T19:30",
-   "logo": "https://media.api-sports.io/football/teams/165.png",
-   "patas": [
-    {
-     "sel": "1575230|Player Fouls Committed|Kouakou Gadou - 1",
-     "texto": "Kouakou Gadou: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,35 por 90' (1-1-2-1)",
-     "nota": 1.0472,
-     "equipo": "Borussia Dortmund",
-     "lado": "L",
-     "partido": "Borussia Dortmund–Bayer Leverkusen",
-     "hora": "2026-11-29T19:30"
-    },
-    {
-     "sel": "1575230|Player Fouls Committed|Waldemar Anton - 1",
-     "texto": "Waldemar Anton: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,69 por 90' (3-1-2-2-2-0)",
-     "nota": 0.9060000000000001,
-     "equipo": "Borussia Dortmund",
-     "lado": "L",
-     "partido": "Borussia Dortmund–Bayer Leverkusen",
-     "hora": "2026-11-29T19:30"
-    }
-   ],
-   "cuota": 2.34
-  },
-  {
-   "equipo": "Bayer Leverkusen",
-   "liga": "Bundesliga",
-   "partido": "Borussia Dortmund–Bayer Leverkusen",
-   "hora": "2026-11-29T19:30",
-   "logo": "https://media.api-sports.io/football/teams/168.png",
-   "patas": [
-    {
-     "sel": "1575230|Player Fouls Committed|Malik Tillman - 1",
-     "texto": "Malik Tillman: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,27 por 90' (1-1-1-1)",
-     "nota": 1.0015999999999998,
-     "equipo": "Bayer Leverkusen",
-     "lado": "V",
-     "partido": "Borussia Dortmund–Bayer Leverkusen",
-     "hora": "2026-11-29T19:30"
-    },
-    {
-     "sel": "1575230|Away Player Shots|Afonso Moreira - 2",
-     "texto": "Afonso Moreira: 2+ remates",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,18 por 90' (2-0-4-6-2-4)",
-     "nota": 0.9460000000000001,
-     "equipo": "Bayer Leverkusen",
-     "lado": "V",
-     "partido": "Borussia Dortmund–Bayer Leverkusen",
-     "hora": "2026-11-29T19:30"
-    },
-    {
-     "sel": "1575230|Player Fouls Committed|Ibrahim Maza - 1",
-     "texto": "Ibrahim Maza: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (3-1-0-1-1-1)",
-     "nota": 0.84,
-     "equipo": "Bayer Leverkusen",
-     "lado": "V",
-     "partido": "Borussia Dortmund–Bayer Leverkusen",
-     "hora": "2026-11-29T19:30"
-    }
-   ],
-   "cuota": 3.49
   }
  ],
  "destacadas": [
