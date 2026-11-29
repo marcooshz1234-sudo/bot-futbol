@@ -3243,5 +3243,18 @@
       "threads": "17909352579669915",
       "threads_enlace": "18106682285565887"
     }
+  },
+  {
+    "id": "2026-11-29-balance-auto",
+    "fecha": "2026-11-29T23:15",
+    "texto": "📊 RESUMEN DEL DOMINGO 🍀\n\n✅ 5 de 9 picks en verde\n\n😤 Se nos escaparon:\n🔸 Arsenal hace más tiros a puerta @1,67 · Arsenal 2–2 Manchester City\n🔸 Combi de 2 (se cayó por: Sassuolo marca) · Sassuolo 0–0 Napoli\n🔸 Gana el Brighton @1,55 · Brighton 0–1 Newcastle\n🔸 Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg @1,44 · 1899 Hoffenheim 0–4 FC Augsburg\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-11-29-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
