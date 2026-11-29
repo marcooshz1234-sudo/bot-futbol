@@ -3012,5 +3012,44 @@
       "threads": "18356205616281503",
       "threads_enlace": "18132223717842764"
     }
+  },
+  {
+    "id": "2026-11-29-estrella-1557477",
+    "fecha": "2026-11-29T17:00",
+    "texto": "Hoy hay partidazo: Arsenal 🆚 Manchester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (17:30) 🔥\n\n🍀 Gabriel Magalhaes comete 1+ faltas\n🍀 Declan Rice: 1+ tiros\n🍀 Enzo Fernandez: 1+ tiros\n🍀 Erling Haaland: 3+ tiros\n🍀 Arsenal marca 2 o más\n\n📈 Cuota @7,06 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557477|Player Fouls Committed|Gabriel Magalhaes - 1",
+      "1557477|Home Player Shots|Declan Rice - 1",
+      "1557477|Away Player Shots|Enzo Fernandez - 1",
+      "1557477|Away Player Shots|Erling Haaland - 3",
+      "1557477|Total - Home|Over 1.5"
+    ],
+    "cuotas": [
+      1.3,
+      1.4,
+      1.33,
+      1.53,
+      1.8
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Arsenal",
+      "visitante": "Manchester City",
+      "id_l": 42,
+      "id_v": 50,
+      "logo_l": "https://media.api-sports.io/football/teams/42.png",
+      "logo_v": "https://media.api-sports.io/football/teams/50.png",
+      "fecha": "2026-11-29T17:30",
+      "liga": "Premier"
+    },
+    "solo_redes": true,
+    "cuota_total": 6.26,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-11-29T15:29",
+    "alineacion_ok": true,
+    "caducada": "no titular: Declan Rice"
   }
 ]
