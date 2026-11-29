@@ -19099,7 +19099,7 @@
     ],
     "cuotas": [
       1.5,
-      1.5,
+      1.44,
       1.62,
       2.1
     ],
@@ -19120,7 +19120,8 @@
       "liga": "La Liga"
     },
     "cuota_total": 5.73,
-    "cuota_calculada": true
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-11-29T22:01"
   },
   {
     "id": "2026-11-30-ganadores-resto",
