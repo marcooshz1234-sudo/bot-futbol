@@ -68,14 +68,14 @@
    "inicio": "2026-11-29T13:00",
    "texto": "Cardiff marca 2 o más",
    "cuota": 2.2,
-   "justa": 2.22,
-   "ev": -0.01,
+   "justa": 2.24,
+   "ev": -0.016,
    "fuente": "Pinnacle",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-11-29T06:53",
+  "hora": "2026-11-29T07:13",
   "revisadas": 0,
   "mejor": null
  },
