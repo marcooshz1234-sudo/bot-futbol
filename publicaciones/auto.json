@@ -18765,8 +18765,8 @@
       "1570471|Goals Over/Under - Second Half|Over 1.5"
     ],
     "cuotas": [
-      2.0,
-      2.1,
+      1.83,
+      2.2,
       2.2,
       2.0,
       1.91,
@@ -18782,7 +18782,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-11-29T16:10"
   },
   {
     "id": "2026-11-29-loca-th-1800-lista-corners",

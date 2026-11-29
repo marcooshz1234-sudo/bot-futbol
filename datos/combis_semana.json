@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-29",
- "generado": "2026-11-29T15:39+01:00",
+ "generado": "2026-11-29T16:11+01:00",
  "rango": [
   "2026-11-29",
   "2026-12-02"
@@ -777,21 +777,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570465|Away Player Shots|Lamine Yamal - 5",
-     "texto": "Lamine Yamal: 5+ remates",
-     "cuota": 1.73,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 6,35 por 90' (5-6-6-5-6-9)",
-     "nota": 1.0952,
-     "equipo": "Barcelona",
-     "lado": "V",
-     "partido": "Deportivo La Coruna–Barcelona",
-     "hora": "2026-11-29T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/544.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
-    {
      "sel": "1552836|Away Player Shots|Mahdi Camara - 1",
      "texto": "Mahdi Camara: 1+ remate",
      "cuota": 1.5,
@@ -835,12 +820,14 @@
      "solo_todo": true
     },
     {
-     "sel": "1550207|Total - Away|Over 0.5",
-     "texto": "Monza marca",
-     "cuota": 1.73,
-     "p": 0.85,
-     "dato": "marca 1,3 por partido y el rival encaja 1,1",
-     "nota": 1.0395372104538978,
+     "sel": "1550207|Away Player Shots|Samuele Birindelli - 1",
+     "texto": "Samuele Birindelli: 1+ remate",
+     "cuota": 1.5,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (1-1-1-1-2-2)",
+     "nota": 1.04,
+     "equipo": "Monza",
+     "lado": "V",
      "partido": "AS Roma–Monza",
      "hora": "2026-11-29T18:00",
      "liga": "Serie A",
@@ -918,26 +905,11 @@
      "solo_todo": true
     }
    ],
-   "cuota": 87.54,
-   "prob": 0.121
+   "cuota": 43.88,
+   "prob": 0.142
   },
   {
    "patas": [
-    {
-     "sel": "1570465|Player Fouls Committed|Luismi Cruz - 1",
-     "texto": "Luismi Cruz: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,00 por 90' (3-1-2-1-0-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Deportivo La Coruna",
-     "lado": "L",
-     "partido": "Deportivo La Coruna–Barcelona",
-     "hora": "2026-11-29T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/544.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
     {
      "sel": "1552836|Away Player Shots|Mahdi Camara - 1",
      "texto": "Mahdi Camara: 1+ remate",
@@ -1054,10 +1026,24 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/80.png",
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
+    },
+    {
+     "sel": "1570471|Home Team Total Cards|Over 1.5",
+     "texto": "Real Sociedad ve 2 o más tarjetas",
+     "cuota": 1.5,
+     "p": 0.596,
+     "dato": "1,9 tarjetas de media para Real Sociedad en este cruce",
+     "nota": 0.596,
+     "partido": "Real Sociedad–Sevilla",
+     "hora": "2026-11-29T21:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/548.png",
+     "logo_v": "https://media.api-sports.io/football/teams/536.png",
+     "solo_todo": true
     }
    ],
-   "cuota": 32.11,
-   "prob": 0.161,
+   "cuota": 31.48,
+   "prob": 0.12,
    "clave": "dia-2026-11-29-a",
    "titulo": "📅 La del domingo · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -1102,6 +1088,21 @@
      "p": 0.808,
      "dato": "AS Roma ve 1,2 amarillas por partido",
      "nota": 0.8776741571723029,
+     "partido": "AS Roma–Monza",
+     "hora": "2026-11-29T18:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/497.png",
+     "logo_v": "https://media.api-sports.io/football/teams/1579.png"
+    },
+    {
+     "sel": "1550207|Away Player Shots|Gustavo Varela - 2",
+     "texto": "Gustavo Varela: 2+ remates",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,52 por 90' (2-2-6-1-5-4)",
+     "nota": 0.9060000000000001,
+     "equipo": "Monza",
+     "lado": "V",
      "partido": "AS Roma–Monza",
      "hora": "2026-11-29T18:00",
      "liga": "Serie A",
@@ -1180,24 +1181,10 @@
      "liga": "Serie A",
      "logo_l": "https://media.api-sports.io/football/teams/895.png",
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
-    },
-    {
-     "sel": "1570471|Home Team Total Cards|Over 1.5",
-     "texto": "Real Sociedad ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.596,
-     "dato": "1,9 tarjetas de media para Real Sociedad en este cruce",
-     "nota": 0.596,
-     "partido": "Real Sociedad–Sevilla",
-     "hora": "2026-11-29T21:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/548.png",
-     "logo_v": "https://media.api-sports.io/football/teams/536.png",
-     "solo_todo": true
     }
    ],
-   "cuota": 32.75,
-   "prob": 0.109,
+   "cuota": 33.41,
+   "prob": 0.146,
    "clave": "dia-2026-11-29-b",
    "titulo": "📅 La del domingo · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -1205,64 +1192,6 @@
   },
   {
    "patas": [
-    {
-     "sel": "1570465|Results/Both Teams Score|Away/Yes",
-     "texto": "Gana Barcelona y ambos marcan",
-     "cuota": 2.05,
-     "p": 0.414,
-     "dato": "Barcelona: VVDVV en sus últimos 5 · se esperan 1,3-2,4 goles",
-     "partido": "Deportivo La Coruna–Barcelona",
-     "hora": "2026-11-29T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/544.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
-    {
-     "sel": "1575232|Results/Both Teams Score|Home/Yes",
-     "texto": "Gana 1899 Hoffenheim y ambos marcan",
-     "cuota": 2.5,
-     "p": 0.363,
-     "dato": "1899 Hoffenheim: VVVVD en sus últimos 5 · se esperan 2,4-2,2 goles",
-     "partido": "1899 Hoffenheim–FC Augsburg",
-     "hora": "2026-11-29T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png"
-    },
-    {
-     "sel": "1550207|Results/Both Teams Score|Home/Yes",
-     "texto": "Gana AS Roma y ambos marcan",
-     "cuota": 2.38,
-     "p": 0.399,
-     "dato": "AS Roma: VVVVD en sus últimos 5 · se esperan 2,6-1,2 goles",
-     "partido": "AS Roma–Monza",
-     "hora": "2026-11-29T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/497.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1579.png"
-    }
-   ],
-   "cuota": 12.2,
-   "prob": 0.06,
-   "clave": "tema-2026-11-29-gana_btts",
-   "titulo": "⚽🏆 Gana y ambos marcan · domingo",
-   "expl": "El favorito gana y marcan los dos · @10-15",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1570465|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Deportivo La Coruna–Barcelona)",
-     "cuota": 1.57,
-     "p": 0.668,
-     "dato": "marcan los dos en el 83% y el 78% de sus partidos",
-     "partido": "Deportivo La Coruna–Barcelona",
-     "hora": "2026-11-29T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/544.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
     {
      "sel": "1552836|Both Teams Score|Yes",
      "texto": "Ambos marcan (Toulouse–Rennes)",
@@ -1286,6 +1215,18 @@
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/167.png",
      "logo_v": "https://media.api-sports.io/football/teams/170.png"
+    },
+    {
+     "sel": "1550207|Both Teams Score|Yes",
+     "texto": "Ambos marcan (AS Roma–Monza)",
+     "cuota": 1.8,
+     "p": 0.594,
+     "dato": "marcan los dos en el 50% y el 86% de sus partidos",
+     "partido": "AS Roma–Monza",
+     "hora": "2026-11-29T18:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/497.png",
+     "logo_v": "https://media.api-sports.io/football/teams/1579.png"
     },
     {
      "sel": "1570464|Both Teams Score|Yes",
@@ -1324,8 +1265,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/536.png"
     }
    ],
-   "cuota": 12.01,
-   "prob": 0.07,
+   "cuota": 13.77,
+   "prob": 0.062,
    "clave": "tema-2026-11-29-btts",
    "titulo": "⚽⚽ Ambos marcan · domingo",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -1337,21 +1278,6 @@
    "expl": "Una pata de cada partido del domingo 29 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1570465|Player Fouls Committed|Luismi Cruz - 1",
-     "texto": "Luismi Cruz: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,00 por 90' (3-1-2-1-0-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Deportivo La Coruna",
-     "lado": "L",
-     "partido": "Deportivo La Coruna–Barcelona",
-     "hora": "2026-11-29T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/544.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
     {
      "sel": "1552836|Away Player Shots|Mousa Tamari - 2",
      "texto": "Mousa Tamari: 2+ remates",
@@ -1368,14 +1294,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/94.png"
     },
     {
-     "sel": "1557477|Away Player Shots|Elliot Anderson - 1",
-     "texto": "Elliot Anderson: 1+ remate",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-1-0-1-2-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Manchester City",
-     "lado": "V",
+     "sel": "1557477|Player Fouls Committed|Ezri Konsa - 1",
+     "texto": "Ezri Konsa: comete 1+ falta",
+     "cuota": 1.67,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (2-1-1-1-2-1)",
+     "nota": 1.0808,
+     "equipo": "Arsenal",
+     "lado": "L",
      "partido": "Arsenal–Manchester City",
      "hora": "2026-11-29T17:30",
      "liga": "Premier League",
@@ -1397,12 +1323,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/170.png"
     },
     {
-     "sel": "1550207|Home Team Total Cards|Over 0.5",
-     "texto": "AS Roma ve más de 0,5 tarjetas",
-     "cuota": 1.44,
-     "p": 0.808,
-     "dato": "AS Roma ve 1,2 amarillas por partido",
-     "nota": 0.8776741571723029,
+     "sel": "1550207|Total - Away|Over 0.5",
+     "texto": "Monza marca",
+     "cuota": 1.73,
+     "p": 0.85,
+     "dato": "marca 1,3 por partido y el rival encaja 1,1",
+     "nota": 1.0395372104538978,
      "partido": "AS Roma–Monza",
      "hora": "2026-11-29T18:00",
      "liga": "Serie A",
@@ -1424,12 +1350,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
-     "sel": "1575230|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.5,
-     "p": 0.715,
-     "dato": "más de 2,5 goles en el 75% y el 78% de sus partidos",
-     "nota": 0.75212362459824,
+     "sel": "1575230|Away Player Shots|Ibrahim Maza - 2",
+     "texto": "Ibrahim Maza: 2+ remates",
+     "cuota": 1.67,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 2,82 por 90' (3-3-3-4-1-2)",
+     "nota": 0.934,
+     "equipo": "Bayer Leverkusen",
+     "lado": "V",
      "partido": "Borussia Dortmund–Bayer Leverkusen",
      "hora": "2026-11-29T19:30",
      "liga": "Bundesliga",
@@ -1479,8 +1407,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 79.52,
-   "prob": 0.053
+   "cuota": 75.87,
+   "prob": 0.085
   },
   {
    "clave": "todo-2026-11-29-3",
@@ -1488,21 +1416,6 @@
    "expl": "Una pata de cada partido del domingo 29 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1570465|Away Player Shots|Lamine Yamal - 5",
-     "texto": "Lamine Yamal: 5+ remates",
-     "cuota": 1.73,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 6,35 por 90' (5-6-6-5-6-9)",
-     "nota": 1.0952,
-     "equipo": "Barcelona",
-     "lado": "V",
-     "partido": "Deportivo La Coruna–Barcelona",
-     "hora": "2026-11-29T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/544.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
     {
      "sel": "1552836|Away Player Shots Total|Over 12.5",
      "texto": "Rennes: más de 12,5 remates",
@@ -1518,14 +1431,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/94.png"
     },
     {
-     "sel": "1557477|Player Fouls Committed|Ezri Konsa - 1",
-     "texto": "Ezri Konsa: comete 1+ falta",
-     "cuota": 1.67,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (2-1-1-1-2-1)",
-     "nota": 1.0808,
-     "equipo": "Arsenal",
-     "lado": "L",
+     "sel": "1557477|Player Fouls Committed|Marc Guehi - 1",
+     "texto": "Marc Guehi: comete 1+ falta",
+     "cuota": 1.62,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (2-2-0-1-2-1)",
+     "nota": 0.9240000000000002,
+     "equipo": "Manchester City",
+     "lado": "V",
      "partido": "Arsenal–Manchester City",
      "hora": "2026-11-29T17:30",
      "liga": "Premier League",
@@ -1547,12 +1460,12 @@
      "solo_todo": true
     },
     {
-     "sel": "1550207|Away Player Shots|Samuele Birindelli - 1",
-     "texto": "Samuele Birindelli: 1+ remate",
-     "cuota": 1.5,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (1-1-1-1-2-2)",
-     "nota": 1.04,
+     "sel": "1550207|Away Player Shots|Gustavo Varela - 2",
+     "texto": "Gustavo Varela: 2+ remates",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,52 por 90' (2-2-6-1-5-4)",
+     "nota": 0.9060000000000001,
      "equipo": "Monza",
      "lado": "V",
      "partido": "AS Roma–Monza",
@@ -1562,14 +1475,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/1579.png"
     },
     {
-     "sel": "1570464|Player Fouls Committed|Tajon Buchanan - 1",
-     "texto": "Tajon Buchanan: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,05 por 90' (1-1-2-3)",
-     "nota": 1.0015999999999998,
-     "equipo": "Villarreal",
-     "lado": "V",
+     "sel": "1570464|Home Player Shots|Angel Arcos - 1",
+     "texto": "Angel Arcos: 1+ remate",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,85 por 90' (3-0-2-1-1-3)",
+     "nota": 0.9060000000000001,
+     "equipo": "Celta Vigo",
+     "lado": "L",
      "partido": "Celta Vigo–Villarreal",
      "hora": "2026-11-29T18:30",
      "liga": "LaLiga",
@@ -1633,8 +1546,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 94.74,
-   "prob": 0.059
+   "cuota": 57.57,
+   "prob": 0.051
   },
   {
    "clave": "todo-2026-12-02",
