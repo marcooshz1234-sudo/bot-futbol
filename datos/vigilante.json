@@ -182,20 +182,8 @@
    "t": "📉 Sin «cuotas» (la app no lo sigue y no saldría su verde): Vamos con otro pick, familia 👇"
   },
   {
-   "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
-  },
-  {
    "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
@@ -203,6 +191,18 @@
   },
   {
    "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
@@ -230,32 +230,32 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-0900-x500, loca-th-1740-x500, loca-th-1940-x500)"
   },
   {
-   "clave": "repe-2026-11-29-1570471|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1740-x500, loca-th-1820-x100)"
-  },
-  {
    "clave": "repe-2026-11-29-1570471|To Win Either Half|Away",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1820-x100, loca-th-1940-x500)"
   },
   {
-   "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1820-x100)"
+   "clave": "repe-2026-11-29-1570471|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1740-x500, loca-th-1820-x100)"
   },
   {
    "clave": "repe-2026-11-29-1570471|Away Corners Over/Under|Over 3.5",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1920-x100)"
   },
   {
+   "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1820-x100)"
+  },
+  {
    "clave": "repe-2026-11-29-1550209|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1740-x500, loca-th-1820-x100, loca-th-1920-x100)"
   },
   {
-   "clave": "repe-2026-11-29-1552833|Double Chance|Draw/Away",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1820-x100, loca-th-1920-x100, loca-th-2020-x100)"
-  },
-  {
    "clave": "repe-2026-11-29-1550209|Match Winner|Away",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1820-x100, loca-th-1920-x100, loca-th-1940-x500)"
+  },
+  {
+   "clave": "repe-2026-11-29-1552833|Double Chance|Draw/Away",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1820-x100, loca-th-1920-x100, loca-th-2020-x100)"
   },
   {
    "clave": "prensa-1557480-9a74f824",
@@ -266,20 +266,12 @@
    "t": "📰 Sunderland–Tottenham: «El brasileño Savio, baja de larga duración en el Tottenham» (www.abc.com.py) · tenemos 4 post(s) de este partido: pick-extra-sunderland, combi-tres, loca-th-0600-hora, loca-th-0700-tapados"
   },
   {
-   "clave": "prensa-1570464-MOlise",
-   "t": "📰 Celta Vigo–Villarreal: «Crisis de lesiones del Bayern se agrava: Olise se suma a Kane en la lista de bajas en el ataque» (Independent en Español) · tenemos 6 post(s) de este partido: pick-extra-celta, loca-th-0900-x500, loca-th-1420-escudos, loca-th-1720-lista-corners, loca-th-1740-x500, loca-th-1800-lista-corners"
-  },
-  {
    "clave": "prensa-1557477-4abc1a08",
    "t": "📰 Arsenal–Manchester City: «Arsenal recibe al Manchester City con seis puntos de ventaja y la duda de David Raya» (https://fomoera.com/) · tenemos 7 post(s) de este partido: pick-extra-arsenal, estrella-1557477, loca-th-0300-lista-ambos, loca-th-0900-x500, loca-th-0920-lista-corners, loca-th-1300-escudos, loca-th-1520-duelo"
   },
   {
    "clave": "prensa-1550213-1b4154d2",
    "t": "📰 Sassuolo–Napoli: «Vasilije Adzic, operado de la rodilla: baja para el Sassuolo» (Tu Futbolero) · tenemos 4 post(s) de este partido: ganadores-resto, combi-partido-1550213, loca-th-0300-lista-ambos, loca-th-0920-lista-corners"
-  },
-  {
-   "clave": "prensa-1552836-1ca87f4d",
-   "t": "📰 Toulouse–Rennes: «Brice Samba, en duda ante el Toulouse por dolor de cadera» (Tu Futbolero) · tenemos 3 post(s) de este partido: ganadores-resto, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos"
   },
   {
    "clave": "prensa-1552836-54f76fc2",
@@ -306,15 +298,15 @@
    "t": "📰 Lyon–Monaco: «Monaco viaja a Lyon con bajas y dudas sobre Paris Brunner» (Tu Futbolero) · tenemos 7 post(s) de este partido: ganadores-resto, loca-th-0900-x500, loca-th-1740-x500, loca-th-1820-x100, loca-th-1920-x100, loca-th-1940-x500, loca-th-2020-x100"
   },
   {
-   "clave": "bucle-cuotas_frescas-2026112901",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
+   "clave": "bucle-directo-2026112901",
+   "t": "🔧 El paso «directo» del bot ha fallado 6 veces en la última hora"
   },
   {
-   "clave": "bucle-directo-2026112901",
-   "t": "🔧 El paso «directo» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-cuotas_frescas-2026112901",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 3 veces en la última hora"
   }
  ],
- "revisado": "2026-11-29T01:04",
+ "revisado": "2026-11-29T01:15",
  "historial": [
   {
    "hora": "2026-11-29T01:04",
