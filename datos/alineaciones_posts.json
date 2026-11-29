@@ -1,6 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-05-marcos-dieces-anderlecht|1636319|Match Winner|Home|L. Sučić",
   "clave|2026-11-05-marcos-dieces-anderlecht|1636337|Match Winner|Away|Evanilson",
   "clave|2026-11-05-marcos-dieces-braga-empate|1636319|Match Winner|Home|Carlos Soler",
   "clave|2026-11-05-marcos-dieces-braga-empate|1636319|Match Winner|Home|L. Sučić",
@@ -485,6 +484,7 @@
   "clave|2026-11-29-loca-th-0600-hora|1557478|Away Player Shots|Harvey Barnes - 2|J. Murphy",
   "clave|2026-11-29-loca-th-0800-escudos|1550215|Home Player Shots|Jurgen Ekkelenkamp - 2|G. Chakvetadze",
   "clave|2026-11-29-loca-th-0800-escudos|1550215|Home Player Shots|Jurgen Ekkelenkamp - 2|K. Davis",
+  "clave|2026-11-29-loca-th-noche-2330-escudos|1575233|Home Player Shots|Igor Matanovic - 3|V. Grifo",
   "clave|2026-11-29-pick-extra-osasuna|1570472|Total - Away|Over 0.5|Rubén García",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
@@ -6248,13 +6248,148 @@
    }
   },
   "1575233": {
-   "hora": "2026-11-29T14:49:09.051744+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-29T15:01:49.499003+01:00",
+   "xi": [
+    "M. Backhaus",
+    "L. Kübler",
+    "M. Ginter",
+    "P. Lienhart",
+    "P. Treu",
+    "M. Eggestein",
+    "Y. Engelhardt",
+    "J. Beste",
+    "Y. Suzuki",
+    "D. Scherhant",
+    "I. Matanović",
+    "M. Vandevoordt",
+    "B. Henrichs",
+    "W. Orbán",
+    "M. Estève",
+    "D. Raum",
+    "N. El Aynaoui",
+    "E. Banzuzi",
+    "B. Gruda",
+    "C. Nkunku",
+    "A. Nusa",
+    "Rômulo"
+   ],
+   "banquillo": [
+    "K. Goto",
+    "V. Grifo",
+    "C. Günter",
+    "L. Höler",
+    "Cyriaque Kalou Irié",
+    "A. Jung",
+    "F. Müller",
+    "M. Rosenfelder",
+    "R. Yamamoto",
+    "N. Seiwald",
+    "R. Reitz",
+    "Ø. Nyland",
+    "A. MaksimoviÄ",
+    "A. Koné",
+    "T. Gomis",
+    "Max Finkgräfe",
+    "C. Baumgartner",
+    "R. Baku"
+   ],
+   "equipos": {
+    "160": [
+     {
+      "n": "M. Backhaus",
+      "pos": "G"
+     },
+     {
+      "n": "L. Kübler",
+      "pos": "D"
+     },
+     {
+      "n": "M. Ginter",
+      "pos": "D"
+     },
+     {
+      "n": "P. Lienhart",
+      "pos": "D"
+     },
+     {
+      "n": "P. Treu",
+      "pos": "D"
+     },
+     {
+      "n": "M. Eggestein",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Engelhardt",
+      "pos": "M"
+     },
+     {
+      "n": "J. Beste",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Suzuki",
+      "pos": "M"
+     },
+     {
+      "n": "D. Scherhant",
+      "pos": "M"
+     },
+     {
+      "n": "I. Matanović",
+      "pos": "F"
+     }
+    ],
+    "173": [
+     {
+      "n": "M. Vandevoordt",
+      "pos": "G"
+     },
+     {
+      "n": "B. Henrichs",
+      "pos": "D"
+     },
+     {
+      "n": "W. Orbán",
+      "pos": "D"
+     },
+     {
+      "n": "M. Estève",
+      "pos": "D"
+     },
+     {
+      "n": "D. Raum",
+      "pos": "D"
+     },
+     {
+      "n": "N. El Aynaoui",
+      "pos": "M"
+     },
+     {
+      "n": "E. Banzuzi",
+      "pos": "M"
+     },
+     {
+      "n": "B. Gruda",
+      "pos": "M"
+     },
+     {
+      "n": "C. Nkunku",
+      "pos": "M"
+     },
+     {
+      "n": "A. Nusa",
+      "pos": "M"
+     },
+     {
+      "n": "Rômulo",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570465": {
-   "hora": "2026-11-29T14:49:09.051744+01:00",
+   "hora": "2026-11-29T15:01:49.499003+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
