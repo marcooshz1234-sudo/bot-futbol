@@ -1,37 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-05-marcos-dieces-braga-empate|1636448|Match Winner|Away|J. Brandt",
-  "clave|2026-11-05-marcos-dieces-braga-empate|1636456|Match Winner|Home|L. Camara",
-  "clave|2026-11-05-marcos-dieces-favoritos|1636208|Match Winner|Home|C. Pulišić",
-  "clave|2026-11-05-marcos-dieces-favoritos|1636208|Match Winner|Home|Diego Moreira",
-  "clave|2026-11-05-marcos-dieces-favoritos|1636219|Match Winner|Away|Douglas Luiz",
-  "clave|2026-11-05-marcos-dieces-favoritos|1636319|Match Winner|Home|Carlos Soler",
-  "clave|2026-11-05-marcos-dieces-favoritos|1636319|Match Winner|Home|L. Sučić",
-  "clave|2026-11-05-marcos-dieces-favoritos|1636337|Match Winner|Away|Evanilson",
-  "clave|2026-11-05-marcos-dieces-favoritos|1636465|Match Winner|Home|Etienne Camara",
-  "clave|2026-11-06-ganadores-win|1552216|Match Winner|Away|Thijs Oosting",
-  "clave|2026-11-06-ganadores-win|1575539|Match Winner|Home|Marcos Peña",
-  "clave|2026-11-07-combi-500|1575214|Home Player Shots On Target Total|Ermedin Demirovic - 1|A. Stiller",
-  "clave|2026-11-07-combi-loca|1550187|Home Player Shots On Target Total|Matias Soule - 1|N. Pisilli",
-  "clave|2026-11-07-combi-loca|1552811|Home Player Shots On Target Total|Cameron Archer - 1|K. Danois",
-  "clave|2026-11-07-combi-multi|1550187|Match Winner|Home|N. Pisilli",
-  "clave|2026-11-07-combi-multi|1552811|Home Player Shots On Target Total|Cameron Archer - 1|K. Danois",
-  "clave|2026-11-07-combi-multi|1563260|Total - Home|Over 0.5|H. Kyprianou",
-  "clave|2026-11-07-combi-multi|1563260|Total - Home|Over 0.5|M. Boadu",
-  "clave|2026-11-07-combi-partido-1550187|1550187|Home Player Shots On Target Total|Matias Soule - 1|N. Pisilli",
-  "clave|2026-11-07-combi-partido-1550187|1550187|Match Winner|Home|N. Pisilli",
-  "clave|2026-11-07-combi-partido-1557457|1557457|Total - Home|Over 1.5|E. Eze",
-  "clave|2026-11-07-combi-partido-1557457|1557457|Total - Home|Over 1.5|V. Gyökeres",
-  "clave|2026-11-07-combi-partido-1570005|1570005|Match Winner|Away|Alberto Reina",
-  "clave|2026-11-07-combi-partido-1575212|1575212|Match Winner|Home|S. Guirassy",
-  "clave|2026-11-07-combi-tres|1550187|Match Winner|Home|N. Pisilli",
-  "clave|2026-11-07-combi-tres|1563251|Home Player Shots On Target Total|Jay Stansfield - 1|A. Priske",
-  "clave|2026-11-07-escalera|1550195|Match Winner|Home|C. Adams",
-  "clave|2026-11-07-escalera|1550195|Match Winner|Home|R. Mandragora",
-  "clave|2026-11-07-estrella-1557457|1557457|Away Player Shots|Mohamed Belloumi - 1|M. Belloumi",
-  "clave|2026-11-07-estrella-1557457|1557457|Total - Away|Over 0.5|M. Belloumi",
-  "clave|2026-11-07-ganadores-win-2|1563252|Match Winner|Away|Pablo",
-  "clave|2026-11-07-ganadores-win-2|1563260|Match Winner|Away|W. Lankshear",
   "clave|2026-11-07-ganadores-win-2|1570004|Match Winner|Home|David González",
   "clave|2026-11-07-ganadores-win-2|1575214|Match Winner|Home|A. Stiller",
   "clave|2026-11-07-ganadores-win|1550187|Match Winner|Home|N. Pisilli",
@@ -477,13 +445,45 @@
   "clave|2026-11-29-combi-tres|1550213|Total - Home|Over 0.5|D. Bakola",
   "clave|2026-11-29-combi-tres|1570465|Total - Home|Over 0.5|Mario Soriano",
   "clave|2026-11-29-escalera|1550213|Total - Home|Over 0.5|D. Bakola",
+  "clave|2026-11-29-estrella-1557477|1557477|Away Player Shots|Enzo Fernandez - 1|P. Foden",
+  "clave|2026-11-29-estrella-1557477|1557477|Away Player Shots|Enzo Fernandez - 1|Rayan Cherki",
+  "clave|2026-11-29-estrella-1557477|1557477|Away Player Shots|Erling Haaland - 3|P. Foden",
+  "clave|2026-11-29-estrella-1557477|1557477|Away Player Shots|Erling Haaland - 3|Rayan Cherki",
+  "clave|2026-11-29-estrella-1557477|1557477|Home Player Shots|Declan Rice - 1|Declan Rice",
+  "clave|2026-11-29-estrella-1557477|1557477|Home Player Shots|Declan Rice - 1|Viktor Gyökeres",
+  "clave|2026-11-29-estrella-1557477|1557477|Total - Home|Over 1.5|Declan Rice",
+  "clave|2026-11-29-estrella-1557477|1557477|Total - Home|Over 1.5|Viktor Gyökeres",
   "clave|2026-11-29-ganadores-laliga|1570465|Match Winner|Away|Fermín",
   "clave|2026-11-29-ganadores-laliga|1570472|Match Winner|Home|A. Danjuma",
+  "clave|2026-11-29-ganadores-premier|1557477|Match Winner|Home|Declan Rice",
+  "clave|2026-11-29-ganadores-premier|1557477|Match Winner|Home|Viktor Gyökeres",
   "clave|2026-11-29-ganadores-premier|1557479|Match Winner|Home|J. Mateta",
+  "clave|2026-11-29-ganadores-resto|1575232|Match Winner|Home|A. Hložek",
   "clave|2026-11-29-loca-th-0600-hora|1557478|Away Player Shots|Harvey Barnes - 2|J. Murphy",
   "clave|2026-11-29-loca-th-0800-escudos|1550215|Home Player Shots|Jurgen Ekkelenkamp - 2|G. Chakvetadze",
   "clave|2026-11-29-loca-th-0800-escudos|1550215|Home Player Shots|Jurgen Ekkelenkamp - 2|K. Davis",
+  "clave|2026-11-29-loca-th-0900-x500|1557477|Match Winner|Home|Declan Rice",
+  "clave|2026-11-29-loca-th-0900-x500|1557477|Match Winner|Home|Viktor Gyökeres",
+  "clave|2026-11-29-loca-th-1000-tiros|1575232|Away Player Shots|Anton Kade - 3|A. Ibrahimović",
+  "clave|2026-11-29-loca-th-1000-tiros|1575232|Away Player Shots|Anton Kade - 4|A. Ibrahimović",
+  "clave|2026-11-29-loca-th-1000-tiros|1575232|Home Player Shots|Alexander Prass - 2|A. Hložek",
+  "clave|2026-11-29-loca-th-1300-escudos|1557477|Anytime Goal Scorer|Erling Haaland|P. Foden",
+  "clave|2026-11-29-loca-th-1300-escudos|1557477|Anytime Goal Scorer|Erling Haaland|Rayan Cherki",
+  "clave|2026-11-29-loca-th-1300-escudos|1557477|Away Player Shots|Erling Haaland - 3|P. Foden",
+  "clave|2026-11-29-loca-th-1300-escudos|1557477|Away Player Shots|Erling Haaland - 3|Rayan Cherki",
+  "clave|2026-11-29-loca-th-1300-escudos|1557477|Home Player Shots|Declan Rice - 1|Declan Rice",
+  "clave|2026-11-29-loca-th-1300-escudos|1557477|Home Player Shots|Declan Rice - 1|Viktor Gyökeres",
+  "clave|2026-11-29-loca-th-1300-escudos|1557477|Home Player Shots|Noni Madueke - 2|Declan Rice",
+  "clave|2026-11-29-loca-th-1300-escudos|1557477|Home Player Shots|Noni Madueke - 2|Viktor Gyökeres",
+  "clave|2026-11-29-loca-th-1300-escudos|1557477|To Win Either Half|Home|Declan Rice",
+  "clave|2026-11-29-loca-th-1300-escudos|1557477|To Win Either Half|Home|Viktor Gyökeres",
+  "clave|2026-11-29-loca-th-1520-duelo|1557477|Away Player Shots|Erling Haaland - 3|P. Foden",
+  "clave|2026-11-29-loca-th-1520-duelo|1557477|Away Player Shots|Erling Haaland - 3|Rayan Cherki",
+  "clave|2026-11-29-loca-th-1520-duelo|1557477|Home Player Shots|Noni Madueke - 2|Declan Rice",
+  "clave|2026-11-29-loca-th-1520-duelo|1557477|Home Player Shots|Noni Madueke - 2|Viktor Gyökeres",
   "clave|2026-11-29-loca-th-noche-2330-escudos|1575233|Home Player Shots|Igor Matanovic - 3|V. Grifo",
+  "clave|2026-11-29-pick-extra-arsenal|1557477|ShotOnTarget 1x2|Home|Declan Rice",
+  "clave|2026-11-29-pick-extra-arsenal|1557477|ShotOnTarget 1x2|Home|Viktor Gyökeres",
   "clave|2026-11-29-pick-extra-osasuna|1570472|Total - Away|Over 0.5|Rubén García",
   "clave|2026-11-29-pick-seguro|1570465|Total - Home|Over 0.5|Mario Soriano",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
@@ -6676,16 +6676,286 @@
    }
   },
   "1575232": {
-   "hora": "2026-11-29T16:55:39.778891+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-29T17:08:05.785437+01:00",
+   "xi": [
+    "O. Baumann",
+    "V. Coufal",
+    "K. Machida",
+    "M. Rots",
+    "B. Conté",
+    "P. Wimmer",
+    "L. Avdullahu",
+    "A. Prass",
+    "A. Daghim",
+    "T. Lemperle",
+    "A. Kramarić",
+    "F. Dahmen",
+    "Abdulay Bah",
+    "Y. Keitel",
+    "C. Brackelmann",
+    "M. Wolf",
+    "R. Fellhauer",
+    "F. Rieder",
+    "Hennes Behrens",
+    "A. Kade",
+    "A. Claude-Maurice",
+    "M. Gregoritsch"
+   ],
+   "banquillo": [
+    "F. Asllani",
+    "Natnael Abraha",
+    "A. Hložek",
+    "Cajetan Benjamin Lenz",
+    "K. Gjasula",
+    "Bernardo",
+    "V. Lässig",
+    "Max Moerstedt",
+    "L. Philipp",
+    "Loris Husic",
+    "A. Ibrahimović",
+    "M. Kömür",
+    "N. Labrović",
+    "U. Ogundu",
+    "Rodrigo Ribeiro",
+    "T. Schnitzer",
+    "Seol Young-Woo",
+    "K. Suso"
+   ],
+   "equipos": {
+    "167": [
+     {
+      "n": "O. Baumann",
+      "pos": "G"
+     },
+     {
+      "n": "V. Coufal",
+      "pos": "D"
+     },
+     {
+      "n": "K. Machida",
+      "pos": "D"
+     },
+     {
+      "n": "M. Rots",
+      "pos": "D"
+     },
+     {
+      "n": "B. Conté",
+      "pos": "M"
+     },
+     {
+      "n": "P. Wimmer",
+      "pos": "M"
+     },
+     {
+      "n": "L. Avdullahu",
+      "pos": "M"
+     },
+     {
+      "n": "A. Prass",
+      "pos": "M"
+     },
+     {
+      "n": "A. Daghim",
+      "pos": "M"
+     },
+     {
+      "n": "T. Lemperle",
+      "pos": "F"
+     },
+     {
+      "n": "A. Kramarić",
+      "pos": "F"
+     }
+    ],
+    "170": [
+     {
+      "n": "F. Dahmen",
+      "pos": "G"
+     },
+     {
+      "n": "Abdulay Bah",
+      "pos": "D"
+     },
+     {
+      "n": "Y. Keitel",
+      "pos": "D"
+     },
+     {
+      "n": "C. Brackelmann",
+      "pos": "D"
+     },
+     {
+      "n": "M. Wolf",
+      "pos": "M"
+     },
+     {
+      "n": "R. Fellhauer",
+      "pos": "M"
+     },
+     {
+      "n": "F. Rieder",
+      "pos": "M"
+     },
+     {
+      "n": "Hennes Behrens",
+      "pos": "M"
+     },
+     {
+      "n": "A. Kade",
+      "pos": "M"
+     },
+     {
+      "n": "A. Claude-Maurice",
+      "pos": "M"
+     },
+     {
+      "n": "M. Gregoritsch",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1557477": {
-   "hora": "2026-11-29T16:55:39.778891+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-29T17:08:05.785437+01:00",
+   "xi": [
+    "David Raya",
+    "J. Timber",
+    "E. Konsa",
+    "Gabriel Magalhães",
+    "R. Calafiori",
+    "Bruno Guimarães",
+    "Mikel Merino",
+    "N. Madueke",
+    "M. Ødegaard",
+    "C. Tzolis",
+    "K. Havertz",
+    "G. Donnarumma",
+    "Matheus Nunes",
+    "A. Khusanov",
+    "M. Guéhi",
+    "J. Gvardiol",
+    "E. Anderson",
+    "A. Bouaddi",
+    "I. Ndiaye",
+    "E. Fernández",
+    "J. Doku",
+    "E. Haaland"
+   ],
+   "banquillo": [
+    "M. Dowman",
+    "E. Eze",
+    "M. Lewis-Skelly",
+    "P. Hincapié",
+    "B. White",
+    "Cristhian Mosquera",
+    "W. Saliba",
+    "Kepa",
+    "V. Gyökeres",
+    "G. Rulli",
+    "Rúben Dias",
+    "N. O&apos;Reilly",
+    "R. Lewis",
+    "M. Kovačić",
+    "Allan",
+    "P. Foden",
+    "F. Samba",
+    "Vitor Nunes"
+   ],
+   "equipos": {
+    "42": [
+     {
+      "n": "David Raya",
+      "pos": "G"
+     },
+     {
+      "n": "J. Timber",
+      "pos": "D"
+     },
+     {
+      "n": "E. Konsa",
+      "pos": "D"
+     },
+     {
+      "n": "Gabriel Magalhães",
+      "pos": "D"
+     },
+     {
+      "n": "R. Calafiori",
+      "pos": "D"
+     },
+     {
+      "n": "Bruno Guimarães",
+      "pos": "M"
+     },
+     {
+      "n": "Mikel Merino",
+      "pos": "M"
+     },
+     {
+      "n": "N. Madueke",
+      "pos": "M"
+     },
+     {
+      "n": "M. Ødegaard",
+      "pos": "M"
+     },
+     {
+      "n": "C. Tzolis",
+      "pos": "M"
+     },
+     {
+      "n": "K. Havertz",
+      "pos": "F"
+     }
+    ],
+    "50": [
+     {
+      "n": "G. Donnarumma",
+      "pos": "G"
+     },
+     {
+      "n": "Matheus Nunes",
+      "pos": "D"
+     },
+     {
+      "n": "A. Khusanov",
+      "pos": "D"
+     },
+     {
+      "n": "M. Guéhi",
+      "pos": "D"
+     },
+     {
+      "n": "J. Gvardiol",
+      "pos": "D"
+     },
+     {
+      "n": "E. Anderson",
+      "pos": "M"
+     },
+     {
+      "n": "A. Bouaddi",
+      "pos": "M"
+     },
+     {
+      "n": "I. Ndiaye",
+      "pos": "M"
+     },
+     {
+      "n": "E. Fernández",
+      "pos": "M"
+     },
+     {
+      "n": "J. Doku",
+      "pos": "M"
+     },
+     {
+      "n": "E. Haaland",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1550207": {
    "hora": "2026-11-29T17:02:34.898615+01:00",
@@ -6694,7 +6964,7 @@
    "equipos": {}
   },
   "1570464": {
-   "hora": "2026-11-29T16:55:39.778891+01:00",
+   "hora": "2026-11-29T17:08:05.785437+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
