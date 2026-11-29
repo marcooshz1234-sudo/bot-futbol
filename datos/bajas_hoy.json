@@ -16521,6 +16521,12 @@
    },
    {
     "equipo": 36,
+    "jugador": "O. Bobb",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 36,
     "jugador": "B. Lecomte",
     "tipo": "Missing Fixture",
     "motivo": "Achilles Tendon Injury"
@@ -17219,6 +17225,12 @@
    },
    {
     "equipo": 80,
+    "jugador": "J. Duranville",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 80,
     "jugador": "C. Mata",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
@@ -17387,7 +17399,7 @@
    }
   ]
  },
- "ultima": "2026-11-29T09:51:05.581786+01:00",
+ "ultima": "2026-11-29T10:21:36.408110+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
