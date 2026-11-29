@@ -1008,5 +1008,9 @@
     "enviado": "2026-11-28T18:00",
     "mensaje_id": 666,
     "foto_tg": "publicaciones/media/2026-11-28-pick-seguro-2.tg.jpg"
+  },
+  "2026-11-29-pick-seguro": {
+    "enviado": "2026-11-29T10:30",
+    "mensaje_id": 674
   }
 }
