@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-29",
- "generado": "2026-11-29T05:59+01:00",
+ "generado": "2026-11-29T06:30+01:00",
  "rango": [
   "2026-11-29",
   "2026-12-02"
@@ -674,21 +674,9 @@
      "nota": 0.8890963967783261,
      "partido": "Crystal Palace–Hull City",
      "hora": "2026-11-29T15:05"
-    },
-    {
-     "sel": "1557479|Player Fouls Committed|Mohamed Belloumi - 1",
-     "texto": "Mohamed Belloumi: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,48 por 90' (2-1-0-1-3-1)",
-     "nota": 0.84,
-     "equipo": "Hull City",
-     "lado": "V",
-     "partido": "Crystal Palace–Hull City",
-     "hora": "2026-11-29T15:05"
     }
    ],
-   "cuota": 3.67
+   "cuota": 2.62
   },
   {
    "equipo": "Sunderland",
@@ -1759,14 +1747,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
-     "sel": "1557479|Player Fouls Committed|Mohamed Belloumi - 1",
-     "texto": "Mohamed Belloumi: comete 1+ falta",
+     "sel": "1557479|Player Fouls Committed|Anan Khalaili - 1",
+     "texto": "Anan Khalaili: comete 1+ falta",
      "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,48 por 90' (2-1-0-1-3-1)",
+     "dato": "cumple 5/6 siendo titular · 1,03 por 90' (0-1-1-1-1-2)",
      "nota": 0.84,
-     "equipo": "Hull City",
-     "lado": "V",
+     "equipo": "Crystal Palace",
+     "lado": "L",
      "partido": "Crystal Palace–Hull City",
      "hora": "2026-11-29T15:05",
      "liga": "Premier League",
@@ -2028,14 +2016,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/492.png"
     },
     {
-     "sel": "1557479|Player Fouls Committed|Mohamed Belloumi - 1",
-     "texto": "Mohamed Belloumi: comete 1+ falta",
+     "sel": "1557479|Player Fouls Committed|Anan Khalaili - 1",
+     "texto": "Anan Khalaili: comete 1+ falta",
      "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,48 por 90' (2-1-0-1-3-1)",
+     "dato": "cumple 5/6 siendo titular · 1,03 por 90' (0-1-1-1-1-2)",
      "nota": 0.84,
-     "equipo": "Hull City",
-     "lado": "V",
+     "equipo": "Crystal Palace",
+     "lado": "L",
      "partido": "Crystal Palace–Hull City",
      "hora": "2026-11-29T15:05",
      "liga": "Premier League",
@@ -2225,32 +2213,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     },
     {
-     "sel": "1550213|Total - Home|Over 0.5",
-     "texto": "Sassuolo marca",
-     "cuota": 1.4,
-     "p": 0.859,
-     "dato": "marca 1,8 por partido y el rival encaja 1,9",
-     "nota": 0.9402781117062012,
+     "sel": "1550213|Player Fouls Committed|Kevin De Bruyne - 1",
+     "texto": "Kevin De Bruyne: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "Napoli",
+     "lado": "V",
      "partido": "Sassuolo–Napoli",
      "hora": "2026-11-29T15:00",
      "liga": "Serie A",
      "logo_l": "https://media.api-sports.io/football/teams/488.png",
      "logo_v": "https://media.api-sports.io/football/teams/492.png"
-    },
-    {
-     "sel": "1557479|Player Fouls Committed|Anan Khalaili - 1",
-     "texto": "Anan Khalaili: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,03 por 90' (0-1-1-1-1-2)",
-     "nota": 0.84,
-     "equipo": "Crystal Palace",
-     "lado": "L",
-     "partido": "Crystal Palace–Hull City",
-     "hora": "2026-11-29T15:05",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/52.png",
-     "logo_v": "https://media.api-sports.io/football/teams/64.png"
     },
     {
      "sel": "1557481|Away Player Shots|Evanilson - 2",
@@ -2280,6 +2255,19 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/51.png",
      "logo_v": "https://media.api-sports.io/football/teams/34.png"
+    },
+    {
+     "sel": "1557479|Away Corners Over/Under|Over 3.5",
+     "texto": "Hull City: más de 3,5 córners",
+     "cuota": 1.62,
+     "p": 0.781,
+     "dato": "Hull City saca 5,0 córners y el rival concede 5,7",
+     "nota": 0.8890963967783261,
+     "partido": "Crystal Palace–Hull City",
+     "hora": "2026-11-29T15:05",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/52.png",
+     "logo_v": "https://media.api-sports.io/football/teams/64.png"
     },
     {
      "sel": "1557486|Home Player Shots|Thomas Meunier - 1",
@@ -2340,6 +2328,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/94.png"
     },
     {
+     "sel": "1575232|Both Teams Score|Yes",
+     "texto": "Ambos marcan (1899 Hoffenheim–FC Augsburg)",
+     "cuota": 1.33,
+     "p": 0.753,
+     "dato": "marcan los dos en el 75% y el 83% de sus partidos",
+     "nota": 0.753,
+     "partido": "1899 Hoffenheim–FC Augsburg",
+     "hora": "2026-11-29T17:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/167.png",
+     "logo_v": "https://media.api-sports.io/football/teams/170.png",
+     "solo_todo": true
+    },
+    {
      "sel": "1557477|Shots.1x2|Home",
      "texto": "Arsenal remata más que el rival",
      "cuota": 1.8,
@@ -2351,19 +2353,6 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/42.png",
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    },
-    {
-     "sel": "1575232|Away Corners Over/Under|Over 3.5",
-     "texto": "FC Augsburg: más de 3,5 córners",
-     "cuota": 1.67,
-     "p": 0.735,
-     "dato": "FC Augsburg saca 5,2 córners y el rival concede 4,8",
-     "nota": 0.8146774454293412,
-     "partido": "1899 Hoffenheim–FC Augsburg",
-     "hora": "2026-11-29T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png"
     },
     {
      "sel": "1550207|Player Fouls Committed|Andrea Carboni - 1",
@@ -2396,8 +2385,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     }
    ],
-   "cuota": 453.9,
-   "prob": 0.032
+   "cuota": 457.13,
+   "prob": 0.03
   },
   {
    "clave": "todo-2026-12-02",

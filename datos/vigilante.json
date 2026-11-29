@@ -1,8 +1,6 @@
 {
  "informe": "2026-11-28",
  "vistos": {
-  "prensa-1636277-1f3125c8": "2026-11-26T06:25",
-  "prensa-1636402-5763efbf": "2026-11-26T06:25",
   "cuotamov-2026-11-26-loca-th-1000-tiros-1636410|Away Player Shots|Daouda Weidmann - 2": "2026-11-26T08:36",
   "regla-formato-2026-11-28-picks-manana": "2026-11-26T11:00",
   "escalera-2026-11-26": "2026-11-26T12:04",
@@ -183,7 +181,15 @@
    "t": "📉 Sin «cuotas» (la app no lo sigue y no saldría su verde): Vamos con otro pick, familia 👇"
   },
   {
-   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
+   "clave": "cuotamov-2026-11-29-loca-th-1300-escudos-1557477|Home Player Shots|Noni Madueke - 2",
+   "t": "📉 Arsenal–Manchester City Noni Madueke - 2: la cuota ha pasado de 1.53 a 1.30 (-15%) desde que se hizo «🔥 COMBI ARSENAL – MANCHESTER CITY 🔥» (13:00). Suele haber una noticia detrás"
+  },
+  {
+   "clave": "cuotamov-2026-11-29-loca-th-1520-duelo-1557477|Home Player Shots|Noni Madueke - 2",
+   "t": "📉 Arsenal–Manchester City Noni Madueke - 2: la cuota ha pasado de 1.53 a 1.30 (-15%) desde que se hizo «🤺 EL DUELO DE TIROS 🤺» (15:20). Suele haber una noticia detrás"
+  },
+  {
+   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
@@ -191,24 +197,24 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
-   "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
-  },
-  {
    "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
   },
   {
-   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
+   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1550213|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0300-lista-ambos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1575233|Player Fouls Committed|Yannick Engelhardt - 2",
@@ -231,20 +237,20 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-0900-x500, loca-th-1740-x500, loca-th-1940-x500)"
   },
   {
-   "clave": "repe-2026-11-29-1570471|To Win Either Half|Away",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1820-x100, loca-th-1940-x500)"
-  },
-  {
    "clave": "repe-2026-11-29-1570471|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1740-x500, loca-th-1820-x100)"
   },
   {
-   "clave": "repe-2026-11-29-1570471|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1920-x100)"
+   "clave": "repe-2026-11-29-1570471|To Win Either Half|Away",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1820-x100, loca-th-1940-x500)"
   },
   {
    "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1820-x100)"
+  },
+  {
+   "clave": "repe-2026-11-29-1570471|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1920-x100)"
   },
   {
    "clave": "repe-2026-11-29-1550209|Goals Over/Under - Second Half|Over 1.5",
@@ -283,7 +289,7 @@
    "t": "📰 Toulouse–Rennes: «Rennes sumido en crisis total mientras Haise pierde el control del vestuario» (懂球帝) · tenemos 1 post(s) de este partido: loca-th-1500-lista-ambos"
   }
  ],
- "revisado": "2026-11-29T06:21",
+ "revisado": "2026-11-29T06:32",
  "historial": [
   {
    "hora": "2026-11-29T05:50",
