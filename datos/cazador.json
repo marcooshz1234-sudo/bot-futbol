@@ -63,17 +63,6 @@
  },
  "top": [
   {
-   "local": "1899 Hoffenheim",
-   "visitante": "FC Augsburg",
-   "inicio": "2026-11-29T17:30",
-   "texto": "FC Augsburg marca 2 o más",
-   "cuota": 2.1,
-   "justa": 2.08,
-   "ev": 0.012,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
    "local": "Swansea",
    "visitante": "Cardiff",
    "inicio": "2026-11-29T13:00",
@@ -82,11 +71,11 @@
    "justa": 2.24,
    "ev": -0.016,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-11-29T07:34",
+  "hora": "2026-11-29T07:54",
   "revisadas": 0,
   "mejor": null
  },
