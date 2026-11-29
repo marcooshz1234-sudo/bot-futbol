@@ -4157,14 +4157,14 @@
   },
   "2026-11-29": {
     "dia": "2026-11-29",
-    "total": 10,
+    "total": 11,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 10,
+      "pendiente": 11,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 10
+      "sin_resolver": 11
     },
     "combis": [
       {
@@ -4226,13 +4226,19 @@
         "titulo": "💥 COMBI UDINESE – FIORENTINA 💥",
         "estado": "pendiente",
         "cuota": 4.34
+      },
+      {
+        "id": "2026-11-29-loca-th-0900-x500",
+        "titulo": "🎰 COMBI x52,07 🎰",
+        "estado": "pendiente",
+        "cuota": 52.07
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 45
+      "total": 47
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38 · pendiente\n⏳ ⏰ TODO A LAS 15:05 ⏰ · 4,57 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 12,27 · pendiente\n⏳ 💥 COMBI UDINESE – FIORENTINA 💥 · 4,34 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 10 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38 · pendiente\n⏳ ⏰ TODO A LAS 15:05 ⏰ · 4,57 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 12,27 · pendiente\n⏳ 💥 COMBI UDINESE – FIORENTINA 💥 · 4,34 · pendiente\n⏳ 🎰 COMBI x52,07 🎰 · 52,07 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 11 sin resolver"
   }
 }
