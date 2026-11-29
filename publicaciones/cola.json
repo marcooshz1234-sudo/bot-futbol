@@ -3257,7 +3257,14 @@
       "telegram"
     ],
     "enviado": "2026-11-29T23:15",
-    "mensaje_id": 689
+    "mensaje_id": 689,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-11-29-casi-auto-2026-11-29-loca-th-1740-x500",
