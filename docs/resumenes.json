@@ -1,108 +1,4 @@
 {
-  "2026-10-31": {
-    "dia": "2026-10-31",
-    "total": 14,
-    "cuentas": {
-      "verde": 1,
-      "rojo": 13,
-      "pendiente": 0,
-      "sin_datos": 0,
-      "no_jugo": 0,
-      "sin_resolver": 0
-    },
-    "combis": [
-      {
-        "id": "2026-10-31-combi-partido-1557450",
-        "titulo": "✅ COMBI LOCAS | PREMIER",
-        "estado": "rojo",
-        "cuota": 9.44
-      },
-      {
-        "id": "2026-10-31-combi-partido-1570439",
-        "titulo": "✅ COMBI LOCAS | LALIGA",
-        "estado": "rojo",
-        "cuota": 8.74
-      },
-      {
-        "id": "2026-10-31-escalera",
-        "titulo": "🪜 RETO ESCALERA · DÍA 2/7 · x2,21 🍀",
-        "estado": "rojo",
-        "cuota": 2.21
-      },
-      {
-        "id": "2026-10-31-combi-500",
-        "titulo": "🧮 COMBILOCAS — ¡DE 1€ A 500€! x703,82 🧮",
-        "estado": "rojo",
-        "cuota": 703.82
-      },
-      {
-        "id": "2026-10-31-combi-tres",
-        "titulo": "🔥⚽ COMBILOCAS — ¡COMBI DEL SÁBADO x3,75! 🍀",
-        "estado": "verde",
-        "cuota": 3.75
-      },
-      {
-        "id": "2026-10-31-combi-partido-1575204",
-        "titulo": "✅ COMBI LOCAS | BUNDESLIGA",
-        "estado": "rojo",
-        "cuota": 9.57
-      },
-      {
-        "id": "2026-10-31-combi-partido-1557454",
-        "titulo": "✅ COMBI LOCAS | PREMIER",
-        "estado": "rojo",
-        "cuota": 7.5
-      },
-      {
-        "id": "2026-10-31-combi-loca",
-        "titulo": "🤪🔥 COMBILOCAS — ¡LA LOCA DEL SÁBADO x7,11! 🤪",
-        "estado": "rojo",
-        "cuota": 7.11
-      },
-      {
-        "id": "2026-10-31-combi-partido-1550186",
-        "titulo": "✅ COMBI LOCAS | SERIE A",
-        "estado": "rojo",
-        "cuota": 9.34
-      },
-      {
-        "id": "2026-10-31-combi-partido-1557456",
-        "titulo": "✅ COMBI LOCAS | PREMIER",
-        "estado": "rojo",
-        "cuota": 7.1
-      },
-      {
-        "id": "2026-10-31-combi-partido-1575203",
-        "titulo": "✅ COMBI LOCAS | BUNDESLIGA",
-        "estado": "rojo",
-        "cuota": 7.28
-      },
-      {
-        "id": "2026-10-31-combi-partido-1550177",
-        "titulo": "✅ COMBI LOCAS | SERIE A",
-        "estado": "rojo",
-        "cuota": 9.29
-      },
-      {
-        "id": "2026-10-31-combi-partido-1570434",
-        "titulo": "✅ COMBI LOCAS | LALIGA",
-        "estado": "rojo",
-        "cuota": 8.19
-      },
-      {
-        "id": "2026-10-31-combi-partido-1552210",
-        "titulo": "✅ COMBI LOCAS | EREDIVISIE",
-        "estado": "rojo",
-        "cuota": 8.43
-      }
-    ],
-    "picks": {
-      "verde": 47,
-      "rojo": 35,
-      "total": 85
-    },
-    "texto": "📊 BALANCE DEL SÁBADO: 1 DE 14 EN VERDE 📊\n\n❌ ✅ COMBI LOCAS | PREMIER · 9,44\n❌ ✅ COMBI LOCAS | LALIGA · 8,74\n❌ 🪜 RETO ESCALERA · DÍA 2/7 · x2,21 🍀 · 2,21\n❌ 🧮 COMBILOCAS — ¡DE 1€ A 500€! x703,82 🧮 · 703,82\n✅ 🔥⚽ COMBILOCAS — ¡COMBI DEL SÁBADO x3,75! 🍀 · 3,75\n❌ ✅ COMBI LOCAS | BUNDESLIGA · 9,57\n❌ ✅ COMBI LOCAS | PREMIER · 7,50\n❌ 🤪🔥 COMBILOCAS — ¡LA LOCA DEL SÁBADO x7,11! 🤪 · 7,11\n❌ ✅ COMBI LOCAS | SERIE A · 9,34\n❌ ✅ COMBI LOCAS | PREMIER · 7,10\n❌ ✅ COMBI LOCAS | BUNDESLIGA · 7,28\n❌ ✅ COMBI LOCAS | SERIE A · 9,29\n❌ ✅ COMBI LOCAS | LALIGA · 8,19\n❌ ✅ COMBI LOCAS | EREDIVISIE · 8,43\n\n✅ 1 acertadas · ❌ 13 falladas · ⏳ 0 sin resolver"
-  },
   "2026-11-01": {
     "dia": "2026-11-01",
     "total": 11,
@@ -4432,5 +4328,31 @@
       "total": 129
     },
     "texto": "📊 BALANCE DEL DOMINGO: 8 DE 36 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ ⚽ AMBOS MARCAN HOY ⚽\n✅ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38\n❌ ⏰ TODO A LAS 15:05 ⏰ · 4,57\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 12,27\n❌ 💥 COMBI UDINESE – FIORENTINA 💥 · 4,34\n❌ 🎰 COMBI x52,07 🎰 · 52,07\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs FC AUGSBURG 🎯 · 17,82\n✅ Deportivo La Coruna marca · 1,50\n❌ 🪜 Reto escalera · Día 2/7\n❌ 💥 COMBI CRYSTAL PALACE – HULL CITY 💥 · 3,64\n✅ Osasuna marca · 1,50\n❌ Gana el Brighton · 1,55\n❌ 🔥 COMBI ARSENAL – MANCHESTER CITY 🔥 · 9,53\n✅ AS Roma marca 3 o más · 1,67\n❌ Combi de 3 picks\n❌ 💥 COMBI CELTA VIGO – VILLARREAL 💥 · 5,92\n✅ Más de 2,5 goles · 1,50\n❌ 🚨 COMBI 1899 HOFFENHEIM – FC AUGSBURG 🚨 · 8,81\n❌ Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg · 1,44\n✅ 🤺 EL DUELO DE TIROS 🤺 · 2,39\n❌ Arsenal hace más tiros a puerta · 1,67\n✅ Otro que nos gusta 🔥 · 1,44\n❌ 🚨 COMBI REAL SOCIEDAD – SEVILLA 🚨 · 7,51\n⏳ Hoy hay partidazo: Arsenal 🆚 Manchester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · pendiente\n❌ 🤑 COMBI x140 🤑\n❌ 🎰 COMBI POR 119 🎰\n✅ 🎯 COMBI DE TIROS · BORUSSIA DORTMUND vs BAYER LEVERKUSEN 🎯 · 7,25\n❌ Hoy hay partidazo: Borussia Dortmund 🆚 Bayer Leverkusen 🇩🇪⭐\n❌ 🧨 COMBI POR 78,16 🧨 · 78,16\n❌ 🤑 LA LOCURA DE x217 🤑\n❌ 🤑 LA CENTENARIA x39,99 🤑 · 39,99\n⏳ 🧨 LA CENTENARIA x55,41 🧨 · 55,41 · pendiente\n⏳ 🚩 CÓRNERS DE MAÑANA 🚩 · pendiente\n⏳ 💰🚀 COMBI x63,60 💰🚀 · 63,60 · pendiente\n⏳ 🤑💸 LA LOCURA DE x570 🤑💸 · pendiente\n⏳ 💶 RETO: DE 1€ A 2.002€ 💶 · 2,00 · pendiente\n⏳ 💥 COMBI ESPANYOL – GETAFE 💥 · 5,73 · pendiente\n\n✅ 8 acertadas · ❌ 28 falladas · ⏳ 7 sin resolver"
+  },
+  "2026-11-30": {
+    "dia": "2026-11-30",
+    "total": 1,
+    "cuentas": {
+      "verde": 0,
+      "rojo": 0,
+      "pendiente": 1,
+      "sin_datos": 0,
+      "no_jugo": 0,
+      "sin_resolver": 1
+    },
+    "combis": [
+      {
+        "id": "2026-11-30-ganadores-resto",
+        "titulo": "🏆 PARTIDOS DE HOY - GANADORES",
+        "estado": "pendiente",
+        "cuota": null
+      }
+    ],
+    "picks": {
+      "verde": 0,
+      "rojo": 0,
+      "total": 4
+    },
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
   }
 }

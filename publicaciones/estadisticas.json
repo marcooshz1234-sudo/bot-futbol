@@ -1,30 +1,30 @@
 {
- "actualizado": "2026-11-29 23:50",
+ "actualizado": "2026-11-30 00:01",
  "redes": {
   "instagram": {
    "seguidores": 59,
    "hoy": 0,
    "serie": [
-    54,
     55,
     57,
     58,
     58,
     59,
+    59,
     59
    ]
   },
   "threads": {
-   "seguidores": 4353,
-   "hoy": 34,
+   "seguidores": 4354,
+   "hoy": 1,
    "serie": [
-    3742,
     3790,
     4020,
     4195,
     4294,
     4319,
-    4353
+    4353,
+    4354
    ]
   },
   "facebook": {
@@ -42,29 +42,29 @@
   },
   "telegram": {
    "seguidores": 562,
-   "hoy": 6,
+   "hoy": 0,
    "serie": [
-    506,
     514,
     527,
     539,
     553,
     556,
+    562,
     562
    ]
   }
  },
- "total": 4975,
- "total_hoy": 40,
+ "total": 4976,
+ "total_hoy": 1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "00:00",
+  "hora": "11:00",
   "dia": "2026-11-30",
-  "titulo": "Partidos de hoy - ganadores"
+  "titulo": "Reto escalera · día 1/7"
  },
  "ayer": {
-  "aciertos": 16,
-  "total": 26
+  "aciertos": 14,
+  "total": 16
  },
  "escalera": {
   "dia": 1,
@@ -295,6 +295,12 @@
   "2026-11-29": {
    "instagram": 59,
    "threads": 4353,
+   "facebook": 1,
+   "telegram": 562
+  },
+  "2026-11-30": {
+   "instagram": 59,
+   "threads": 4354,
    "facebook": 1,
    "telegram": 562
   }
