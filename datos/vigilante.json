@@ -159,9 +159,22 @@
   "prohibido-2026-11-29-pick-extra-friburgo": "2026-11-29T13:13",
   "redes-2026-11-29-combi-tres-threads-instagram": "2026-11-29T13:52",
   "cuotamov-2026-11-29-loca-th-1440-escudos-1575232|Player Fouls Committed|Robin Fellhauer - 1": "2026-11-29T13:52",
-  "cuotamov-2026-11-29-estrella-1575230-1575230|Away Player Shots|Jarell Quansah - 1": "2026-11-29T14:25"
+  "cuotamov-2026-11-29-estrella-1575230-1575230|Away Player Shots|Jarell Quansah - 1": "2026-11-29T14:25",
+  "foto-2026-11-29-verde-auto-2026-11-29-pick-seguro-4": "2026-11-29T19:01"
  },
  "abiertos": [
+  {
+   "clave": "foto-2026-11-29-verde-auto-2026-11-29-pick-seguro-4",
+   "t": "🖼️ Sale a las 19:08 y su foto no está hecha (o es vieja): PARA DENTRO SEÑORES ✅🤑"
+  },
+  {
+   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+  },
   {
    "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
@@ -179,15 +192,7 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0300-lista-ambos)"
   },
   {
-   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
-  },
-  {
    "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
@@ -211,12 +216,12 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1820-x100, loca-th-1940-x500)"
   },
   {
-   "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1820-x100)"
-  },
-  {
    "clave": "repe-2026-11-29-1570471|Away Corners Over/Under|Over 3.5",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1920-x100)"
+  },
+  {
+   "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1820-x100)"
   },
   {
    "clave": "repe-2026-11-29-1550209|Goals Over/Under - Second Half|Over 1.5",
@@ -239,8 +244,13 @@
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Home Corners Over/Under|Over 2.5 · «Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐» (20:10)"
   }
  ],
- "revisado": "2026-11-29T18:52",
+ "revisado": "2026-11-29T19:01",
  "historial": [
+  {
+   "hora": "2026-11-29T19:01",
+   "t": "🖼️ Sale a las 19:08 y su foto no está hecha (o es vieja): PARA DENTRO SEÑORES ✅🤑",
+   "k": "foto-2026-11-29-verde-auto-2026-11-29-pick-seguro-4"
+  },
   {
    "hora": "2026-11-29T14:25",
    "t": "📉 Borussia Dortmund–Bayer Leverkusen Jarell Quansah - 1: la cuota ha pasado de 1.91 a 1.57 (-18%) desde que se hizo «Hoy hay partidazo: Borussia Dortmund 🆚 Bayer Leverkusen 🇩🇪⭐» (18:55). Suele haber una noticia detrás",
@@ -535,11 +545,6 @@
    "hora": "2026-11-28T13:51",
    "t": "⏰ No ha salido en threads ni instagram (13:30): Pick que nos gusta mucho para hoy 👀",
    "k": "redes-2026-11-28-pick-seguro-4-threads-instagram"
-  },
-  {
-   "hora": "2026-11-28T13:51",
-   "t": "⏰ No ha salido en threads ni instagram (13:30): Vamos con la combi del sábado familia 🔥",
-   "k": "redes-2026-11-28-combi-tres-threads-instagram"
   }
  ]
 }

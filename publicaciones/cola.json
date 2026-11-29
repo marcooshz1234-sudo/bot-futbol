@@ -3129,7 +3129,16 @@
     "directo": true,
     "facebook": "foto",
     "resultado": "verde",
-    "verde_de": "2026-11-29-pick-extra-tamari"
+    "verde_de": "2026-11-29-pick-extra-tamari",
+    "enviado": "2026-11-29T19:01",
+    "mensaje_id": 686,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-11-29-verde-auto-2026-11-29-pick-seguro-4",
@@ -3141,5 +3150,46 @@
     "facebook": "foto",
     "resultado": "verde",
     "verde_de": "2026-11-29-pick-seguro-4"
+  },
+  {
+    "id": "2026-11-29-estrella-1575230",
+    "fecha": "2026-11-29T19:00",
+    "texto": "Hoy hay partidazo: Borussia Dortmund 🆚 Bayer Leverkusen 🇩🇪⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (19:30) 🔥\n\n🍀 Jobe Bellingham comete 1+ faltas\n🍀 Patrik Schick: 2+ tiros\n🍀 Jarell Quansah: 1+ tiros\n🍀 Bayer Leverkusen o empate\n\n📈 Cuota @4,86 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575230|Player Fouls Committed|Jobe Bellingham - 1",
+      "1575230|Away Player Shots|Patrik Schick - 2",
+      "1575230|Away Player Shots|Jarell Quansah - 1",
+      "1575230|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.33,
+      1.22,
+      1.57,
+      1.7
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Borussia Dortmund",
+      "visitante": "Bayer Leverkusen",
+      "id_l": 165,
+      "id_v": 168,
+      "logo_l": "https://media.api-sports.io/football/teams/165.png",
+      "logo_v": "https://media.api-sports.io/football/teams/168.png",
+      "fecha": "2026-11-29T19:30",
+      "liga": "Bundesliga"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.73,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-11-29T17:29",
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado"
+    }
   }
 ]
