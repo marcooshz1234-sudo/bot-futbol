@@ -196,18 +196,6 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (pick-extra-everton, escalera, combi-partido-1557480)"
   },
   {
-   "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
-  },
-  {
    "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
   },
@@ -216,11 +204,23 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0300-lista-ambos)"
   },
   {
+   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
+  },
+  {
    "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
-   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
+   "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
@@ -272,12 +272,12 @@
    "t": "📰 Arsenal–Manchester City: «Arsenal recibe al Manchester City con seis puntos de ventaja y la duda de David Raya» (https://fomoera.com/) · tenemos 4 post(s) de este partido: pick-extra-arsenal, loca-th-1300-escudos, loca-th-1520-duelo, estrella-1557477"
   },
   {
-   "clave": "prensa-1575232-2b2075e7",
-   "t": "📰 1899 Hoffenheim–FC Augsburg: «Hoffenheim-Augsburg: el Hoffenheim llega con seis bajas» (Tu Futbolero) · tenemos 3 post(s) de este partido: loca-th-1000-tiros, loca-th-1440-escudos, pick-seguro-5"
-  },
-  {
    "clave": "prensa-1550207-GustavoVarela",
    "t": "📰 AS Roma–Monza: «Gustavo Varela descarta la opción de dejar ahora el Monza» (Diario AS) · tenemos 4 post(s) de este partido: pick-seguro-4, loca-th-1500-lista-ambos, loca-th-1720-lista-corners, loca-th-1740-x500"
+  },
+  {
+   "clave": "prensa-1575232-2b2075e7",
+   "t": "📰 1899 Hoffenheim–FC Augsburg: «Hoffenheim-Augsburg: el Hoffenheim llega con seis bajas» (Tu Futbolero) · tenemos 2 post(s) de este partido: loca-th-1440-escudos, pick-seguro-5"
   },
   {
    "clave": "prensa-1552833-b702042b",
@@ -292,7 +292,7 @@
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Home Corners Over/Under|Over 2.5 · «Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐» (20:10)"
   }
  ],
- "revisado": "2026-11-29T09:56",
+ "revisado": "2026-11-29T10:07",
  "historial": [
   {
    "hora": "2026-11-29T08:45",

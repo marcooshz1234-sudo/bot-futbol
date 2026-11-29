@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29 09:56",
+ "actualizado": "2026-11-29 10:07",
  "redes": {
   "instagram": {
    "seguidores": 58,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 559,
-   "hoy": 3,
+   "seguidores": 560,
+   "hoy": 4,
    "serie": [
     506,
     514,
@@ -50,17 +50,17 @@
     539,
     553,
     556,
-    559
+    560
    ]
   }
  },
- "total": 4961,
- "total_hoy": 26,
+ "total": 4962,
+ "total_hoy": 27,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "10:00",
+  "hora": "10:30",
   "dia": "2026-11-29",
-  "titulo": "Combi de tiros · 1899 hoffenheim vs fc"
+  "titulo": "Os dejo el pick, familia"
  },
  "ayer": {
   "aciertos": 16,
@@ -296,7 +296,7 @@
    "instagram": 58,
    "threads": 4343,
    "facebook": 1,
-   "telegram": 559
+   "telegram": 560
   }
  },
  "tipos_instagram": {
