@@ -156,7 +156,8 @@
   "prensa-1552836-1ca87f4d": "2026-11-29T01:04",
   "bucle-cuotas_frescas-2026112901": "2026-11-29T01:04",
   "bucle-directo-2026112901": "2026-11-29T01:04",
-  "prensa-1550209-FerNiño": "2026-11-29T02:56"
+  "prensa-1550209-FerNiño": "2026-11-29T02:56",
+  "prensa-1552829-d8ab2f8b": "2026-11-29T03:58"
  },
  "abiertos": [
   {
@@ -180,12 +181,8 @@
    "t": "📉 Sin «cuotas» (la app no lo sigue y no saldría su verde): Vamos con otro pick, familia 👇"
   },
   {
-   "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+   "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
@@ -200,12 +197,16 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0300-lista-ambos)"
   },
   {
+   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+  },
+  {
    "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
   },
   {
-   "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
+   "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1575233|Player Fouls Committed|Yannick Engelhardt - 2",
@@ -228,12 +229,12 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-0900-x500, loca-th-1740-x500, loca-th-1940-x500)"
   },
   {
-   "clave": "repe-2026-11-29-1570471|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1740-x500, loca-th-1820-x100)"
-  },
-  {
    "clave": "repe-2026-11-29-1570471|To Win Either Half|Away",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1820-x100, loca-th-1940-x500)"
+  },
+  {
+   "clave": "repe-2026-11-29-1570471|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1740-x500, loca-th-1820-x100)"
   },
   {
    "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
@@ -272,6 +273,10 @@
    "t": "📰 AS Roma–Monza: «Gustavo Varela descarta la opción de dejar ahora el Monza» (Diario AS) · tenemos 4 post(s) de este partido: pick-seguro-4, loca-th-1500-lista-ambos, loca-th-1720-lista-corners, loca-th-1740-x500"
   },
   {
+   "clave": "prensa-1552829-d8ab2f8b",
+   "t": "📰 Auxerre–Marseille: «Lamine Sy, al menos seis semanas de baja por menisco en el Auxerre» (Tu Futbolero) · tenemos 3 post(s) de este partido: loca-th-0400-duelo, loca-th-0900-x500, loca-th-0920-lista-corners"
+  },
+  {
    "clave": "prensa-1575232-2b2075e7",
    "t": "📰 1899 Hoffenheim–FC Augsburg: «Hoffenheim-Augsburg: el Hoffenheim llega con seis bajas» (Tu Futbolero) · tenemos 4 post(s) de este partido: loca-th-0700-tapados, loca-th-0920-lista-corners, loca-th-1000-tiros, loca-th-1440-escudos"
   },
@@ -282,18 +287,15 @@
   {
    "clave": "prensa-1552836-54f76fc2",
    "t": "📰 Toulouse–Rennes: «Rennes sumido en crisis total mientras Haise pierde el control del vestuario» (懂球帝) · tenemos 1 post(s) de este partido: loca-th-1500-lista-ambos"
-  },
-  {
-   "clave": "prensa-1550209-36b723e4",
-   "t": "📰 Como–Juventus: «Juventus, Chiellini: «Las bajas de Locatelli y Yildiz nos obligaron a buscar nuevos equilibrios también fuera » (Goal.com) · tenemos 5 post(s) de este partido: loca-th-1740-x500, loca-th-1820-x100, loca-th-1920-x100, loca-th-1940-x500, loca-th-2020-x100"
-  },
-  {
-   "clave": "prensa-1550209-7bfbcfcd",
-   "t": "📰 Como–Juventus: «Claudio Palma no duda al elegir a Zampedri como el mejor 9 del fútbol chileno: “Y eso que no tiene un gran ...» (RedGol) · tenemos 5 post(s) de este partido: loca-th-1740-x500, loca-th-1820-x100, loca-th-1920-x100, loca-th-1940-x500, loca-th-2020-x100"
   }
  ],
- "revisado": "2026-11-29T03:47",
+ "revisado": "2026-11-29T03:58",
  "historial": [
+  {
+   "hora": "2026-11-29T03:58",
+   "t": "📰 Auxerre–Marseille: «Lamine Sy, al menos seis semanas de baja por menisco en el Auxerre» (Tu Futbolero) · tenemos 3 post(s) de este partido: loca-th-0400-duelo, loca-th-0900-x500, loca-th-0920-lista-corners",
+   "k": "prensa-1552829-d8ab2f8b"
+  },
   {
    "hora": "2026-11-29T02:56",
    "t": "📰 Como–Juventus: «Futbolista de talla baja es cargado como si fuera un niño tras desatarse una pelea en el Mundial» (LatinUS) · tenemos 5 post(s) de este partido: loca-th-1740-x500, loca-th-1820-x100, loca-th-1920-x100, loca-th-1940-x500, loca-th-2020-x100",
@@ -588,11 +590,6 @@
    "hora": "2026-11-28T09:04",
    "t": "📰 Sassuolo–Napoli: «Vasilije Adzic, operado de la rodilla: baja para el Sassuolo» (Tu Futbolero) · tenemos 2 post(s) de este partido: ganadores-resto, combi-partido-1550213",
    "k": "prensa-1550213-1b4154d2"
-  },
-  {
-   "hora": "2026-11-28T09:04",
-   "t": "⭐ Como–Juventus: «Futbolista de talla baja es cargado como si fuera un niño tras desatarse una pelea en el Mundial» (LatinUS). «🏆 PARTIDOS DE HOY - GANADORES» (02:00) va a favor de ese equipo: te propongo quitarlo",
-   "k": "estrella-2026-11-29-ganadores-resto-FerNiño"
   }
  ]
 }
