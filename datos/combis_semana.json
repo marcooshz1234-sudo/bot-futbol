@@ -1,9 +1,9 @@
 {
- "dia": "2026-11-29",
- "generado": "2026-11-29T23:54+01:00",
+ "dia": "2026-11-30",
+ "generado": "2026-11-30T00:26+01:00",
  "rango": [
-  "2026-11-29",
-  "2026-12-02"
+  "2026-11-30",
+  "2026-12-03"
  ],
  "combis": [
   {
@@ -547,6 +547,38 @@
     }
    ],
    "cuota": 2.07
+  },
+  {
+   "equipo": "Sassuolo",
+   "liga": "Coppa Italia",
+   "partido": "Juventus–Sassuolo",
+   "hora": "2026-12-03T21:00",
+   "logo": "https://media.api-sports.io/football/teams/488.png",
+   "patas": [
+    {
+     "sel": "1638134|Away Player Shots|Darryl Bakola - 1",
+     "texto": "Darryl Bakola: 1+ remate",
+     "cuota": 1.62,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (2-1-0-1-1-1)",
+     "nota": 0.9240000000000002,
+     "equipo": "Sassuolo",
+     "lado": "V",
+     "partido": "Juventus–Sassuolo",
+     "hora": "2026-12-03T21:00"
+    },
+    {
+     "sel": "1638134|Away Corners Over/Under|Over 2.5",
+     "texto": "Sassuolo: más de 2,5 córners",
+     "cuota": 1.67,
+     "p": 0.723,
+     "dato": "Sassuolo saca 4,2 córners y el rival concede 3,3",
+     "nota": 0.7925794064231931,
+     "partido": "Juventus–Sassuolo",
+     "hora": "2026-12-03T21:00"
+    }
+   ],
+   "cuota": 2.71
   }
  ],
  "destacadas": [
