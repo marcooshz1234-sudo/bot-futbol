@@ -157,7 +157,9 @@
   "bucle-cuotas_frescas-2026112901": "2026-11-29T01:04",
   "bucle-directo-2026112901": "2026-11-29T01:04",
   "prensa-1550209-FerNiño": "2026-11-29T02:56",
-  "prensa-1552829-d8ab2f8b": "2026-11-29T03:58"
+  "prensa-1552829-d8ab2f8b": "2026-11-29T03:58",
+  "cuotamov-2026-11-29-loca-th-1300-escudos-1557477|Home Player Shots|Noni Madueke - 2": "2026-11-29T05:50",
+  "cuotamov-2026-11-29-loca-th-1520-duelo-1557477|Home Player Shots|Noni Madueke - 2": "2026-11-29T05:50"
  },
  "abiertos": [
   {
@@ -181,12 +183,12 @@
    "t": "📉 Sin «cuotas» (la app no lo sigue y no saldría su verde): Vamos con otro pick, familia 👇"
   },
   {
-   "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
+   "clave": "cuotamov-2026-11-29-loca-th-1300-escudos-1557477|Home Player Shots|Noni Madueke - 2",
+   "t": "📉 Arsenal–Manchester City Noni Madueke - 2: la cuota ha pasado de 1.53 a 1.30 (-15%) desde que se hizo «🔥 COMBI ARSENAL – MANCHESTER CITY 🔥» (13:00). Suele haber una noticia detrás"
   },
   {
-   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+   "clave": "cuotamov-2026-11-29-loca-th-1520-duelo-1557477|Home Player Shots|Noni Madueke - 2",
+   "t": "📉 Arsenal–Manchester City Noni Madueke - 2: la cuota ha pasado de 1.53 a 1.30 (-15%) desde que se hizo «🤺 EL DUELO DE TIROS 🤺» (15:20). Suele haber una noticia detrás"
   },
   {
    "clave": "repe-2026-11-29-1550213|Both Teams Score|Yes",
@@ -197,16 +199,24 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
+   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+  },
+  {
    "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
   },
   {
-   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+   "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
    "clave": "repe-2026-11-29-1575233|Player Fouls Committed|Yannick Engelhardt - 2",
@@ -237,12 +247,12 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1820-x100, loca-th-1940-x500)"
   },
   {
-   "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1820-x100)"
-  },
-  {
    "clave": "repe-2026-11-29-1570471|Away Corners Over/Under|Over 3.5",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1920-x100)"
+  },
+  {
+   "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1820-x100)"
   },
   {
    "clave": "repe-2026-11-29-1550209|Goals Over/Under - Second Half|Over 1.5",
@@ -255,10 +265,6 @@
   {
    "clave": "repe-2026-11-29-1550209|Match Winner|Away",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1820-x100, loca-th-1920-x100, loca-th-1940-x500)"
-  },
-  {
-   "clave": "prensa-1557480-9a74f824",
-   "t": "📰 Everton–Liverpool: «Buenas noticias para el Liverpool: Iraola confirma que la lesión de Víctor Muñoz no es grave y que podría ser » (COPE) · tenemos 2 post(s) de este partido: pick-extra-everton, loca-th-0920-lista-corners"
   },
   {
    "clave": "prensa-1557486-a95fd1b2",
@@ -285,8 +291,18 @@
    "t": "📰 Toulouse–Rennes: «Rennes sumido en crisis total mientras Haise pierde el control del vestuario» (懂球帝) · tenemos 1 post(s) de este partido: loca-th-1500-lista-ambos"
   }
  ],
- "revisado": "2026-11-29T05:40",
+ "revisado": "2026-11-29T05:50",
  "historial": [
+  {
+   "hora": "2026-11-29T05:50",
+   "t": "📉 Arsenal–Manchester City Noni Madueke - 2: la cuota ha pasado de 1.53 a 1.30 (-15%) desde que se hizo «🔥 COMBI ARSENAL – MANCHESTER CITY 🔥» (13:00). Suele haber una noticia detrás",
+   "k": "cuotamov-2026-11-29-loca-th-1300-escudos-1557477|Home Player Shots|Noni Madueke - 2"
+  },
+  {
+   "hora": "2026-11-29T05:50",
+   "t": "📉 Arsenal–Manchester City Noni Madueke - 2: la cuota ha pasado de 1.53 a 1.30 (-15%) desde que se hizo «🤺 EL DUELO DE TIROS 🤺» (15:20). Suele haber una noticia detrás",
+   "k": "cuotamov-2026-11-29-loca-th-1520-duelo-1557477|Home Player Shots|Noni Madueke - 2"
+  },
   {
    "hora": "2026-11-29T03:58",
    "t": "📰 Auxerre–Marseille: «Lamine Sy, al menos seis semanas de baja por menisco en el Auxerre» (Tu Futbolero) · tenemos 3 post(s) de este partido: loca-th-0400-duelo, loca-th-0900-x500, loca-th-0920-lista-corners",
@@ -576,16 +592,6 @@
    "hora": "2026-11-28T09:04",
    "t": "📰 Real Sociedad–Sevilla: «La Real Sociedad tiene 24 horas para quejarse a UEFA y Aperribay puede ser sancionado» (Mundo Deportivo) · tenemos 1 post(s) de este partido: ganadores-laliga",
    "k": "prensa-1570471-872b0204"
-  },
-  {
-   "hora": "2026-11-28T09:04",
-   "t": "📰 Udinese–Fiorentina: «Udinese: Piotrowski y Palma, en duda por molestias musculares» (Tu Futbolero) · tenemos 1 post(s) de este partido: ganadores-resto",
-   "k": "prensa-1550215-d783a32d"
-  },
-  {
-   "hora": "2026-11-28T09:04",
-   "t": "📰 Sassuolo–Napoli: «Vasilije Adzic, operado de la rodilla: baja para el Sassuolo» (Tu Futbolero) · tenemos 2 post(s) de este partido: ganadores-resto, combi-partido-1550213",
-   "k": "prensa-1550213-1b4154d2"
   }
  ]
 }
