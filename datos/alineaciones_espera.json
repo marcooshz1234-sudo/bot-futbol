@@ -43,7 +43,7 @@
   "1557485": "2026-11-27T20:31:59.348700+01:00",
   "1575235": "2026-11-28T15:01:41.625878+01:00",
   "1575231": "2026-11-28T18:00:36.582760+01:00",
-  "1557480": "2026-11-29T12:28:29.083497+01:00"
+  "1557480": "2026-11-29T12:31:23.739102+01:00"
  },
  "xi": {
   "1528984": {
@@ -1463,6 +1463,72 @@
     "Tiago Tomás",
     "Timothy Chandler",
     "Y. Spalt"
+   ]
+  },
+  "1557480": {
+   "xi": [
+    "J. Pickford",
+    "J. O&apos;Brien",
+    "M. Keane",
+    "J. Branthwaite",
+    "V. Mykolenko",
+    "H. Hackney",
+    "J. Garner",
+    "T. Dibling",
+    "K. Dewsbury-Hall",
+    "J. Grealish",
+    "T. Barry",
+    "Alisson Becker",
+    "J. Frimpong",
+    "J. Jacquet",
+    "V. van Dijk",
+    "M. Kerkez",
+    "D. Szoboszlai",
+    "A. Mac Allister",
+    "B. Barcola",
+    "F. Wirtz",
+    "R. Ngumoha",
+    "A. Isak"
+   ],
+   "no_titulares": [
+    "A. Maitland-Niles",
+    "Ainsley Maitland-Niles",
+    "B. Graham",
+    "B. Johnson",
+    "Braiden Graham",
+    "Brennan Johnson",
+    "C. Alcaraz",
+    "C. Gakpo",
+    "C. Nørgaard",
+    "Carlos Alcaraz",
+    "Christian Nørgaard",
+    "F. Chiesa",
+    "F. Woodman",
+    "G. Mamardashvili",
+    "H. Armstrong",
+    "Harrison Armstrong",
+    "J. Danns",
+    "J. Gomez",
+    "J. McConnell",
+    "J. Tarkowski",
+    "Jake O'Brien",
+    "James Tarkowski",
+    "K. Tsimikas",
+    "L. Chambers",
+    "L. Koumas",
+    "M. Laffey",
+    "M. Röhl",
+    "M. Travers",
+    "Mark Travers",
+    "Merlin Röhl",
+    "R. Araújo",
+    "R. Gravenberch",
+    "T. King",
+    "T. Nyoni",
+    "Tom King",
+    "Tyrique George",
+    "Víctor Muñoz",
+    "W. Endo"
    ]
   }
  }

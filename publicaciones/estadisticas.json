@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29 12:22",
+ "actualizado": "2026-11-29 12:32",
  "redes": {
   "instagram": {
    "seguidores": 58,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4347,
-   "hoy": 28,
+   "seguidores": 4349,
+   "hoy": 30,
    "serie": [
     3742,
     3790,
@@ -24,7 +24,7 @@
     4195,
     4294,
     4319,
-    4347
+    4349
    ]
   },
   "facebook": {
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 560,
-   "hoy": 4,
+   "seguidores": 561,
+   "hoy": 5,
    "serie": [
     506,
     514,
@@ -50,17 +50,17 @@
     539,
     553,
     556,
-    560
+    561
    ]
   }
  },
- "total": 4966,
- "total_hoy": 31,
+ "total": 4969,
+ "total_hoy": 34,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:25",
+  "hora": "13:00",
   "dia": "2026-11-29",
-  "titulo": "Os dejo la combi del everton – liverpo"
+  "titulo": "Combi arsenal – manchester city"
  },
  "ayer": {
   "aciertos": 16,
@@ -294,9 +294,9 @@
   },
   "2026-11-29": {
    "instagram": 58,
-   "threads": 4347,
+   "threads": 4349,
    "facebook": 1,
-   "telegram": 560
+   "telegram": 561
   }
  },
  "tipos_instagram": {
