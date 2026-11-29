@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29 22:27",
+ "actualizado": "2026-11-29 22:38",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4350,
-   "hoy": 31,
+   "seguidores": 4352,
+   "hoy": 33,
    "serie": [
     3742,
     3790,
@@ -24,7 +24,7 @@
     4195,
     4294,
     4319,
-    4350
+    4352
    ]
   },
   "facebook": {
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 562,
-   "hoy": 6,
+   "seguidores": 563,
+   "hoy": 7,
    "serie": [
     506,
     514,
@@ -50,17 +50,17 @@
     539,
     553,
     556,
-    562
+    563
    ]
   }
  },
- "total": 4972,
- "total_hoy": 37,
+ "total": 4975,
+ "total_hoy": 40,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "22:30",
+  "hora": "23:00",
   "dia": "2026-11-29",
-  "titulo": "La locura de x570"
+  "titulo": "Reto de 1 a 2.002"
  },
  "ayer": {
   "aciertos": 16,
@@ -294,9 +294,9 @@
   },
   "2026-11-29": {
    "instagram": 59,
-   "threads": 4350,
+   "threads": 4352,
    "facebook": 1,
-   "telegram": 562
+   "telegram": 563
   }
  },
  "tipos_instagram": {
