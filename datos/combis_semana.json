@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-29",
- "generado": "2026-11-29T10:53+01:00",
+ "generado": "2026-11-29T11:24+01:00",
  "rango": [
   "2026-11-29",
   "2026-12-02"
@@ -822,38 +822,6 @@
    "cuota": 2.07
   },
   {
-   "equipo": "Sassuolo",
-   "liga": "Serie A",
-   "partido": "Sassuolo–Napoli",
-   "hora": "2026-11-29T15:00",
-   "logo": "https://media.api-sports.io/football/teams/488.png",
-   "patas": [
-    {
-     "sel": "1550213|Home Player Shots|Darryl Bakola - 1",
-     "texto": "Darryl Bakola: 1+ remate",
-     "cuota": 1.8,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (2-1-0-1-1-1)",
-     "nota": 0.96,
-     "equipo": "Sassuolo",
-     "lado": "L",
-     "partido": "Sassuolo–Napoli",
-     "hora": "2026-11-29T15:00"
-    },
-    {
-     "sel": "1550213|Total - Home|Over 0.5",
-     "texto": "Sassuolo marca",
-     "cuota": 1.4,
-     "p": 0.859,
-     "dato": "marca 1,8 por partido y el rival encaja 1,9",
-     "nota": 0.9402781117062012,
-     "partido": "Sassuolo–Napoli",
-     "hora": "2026-11-29T15:00"
-    }
-   ],
-   "cuota": 2.52
-  },
-  {
    "equipo": "Monza",
    "liga": "Serie A",
    "partido": "AS Roma–Monza",
@@ -1172,21 +1140,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550215|Player Fouls Committed|Radu Dragusin - 1",
-     "texto": "Radu Dragusin: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,50 por 90' (2-1-1-2-1-2)",
-     "nota": 1.0015999999999998,
-     "equipo": "Fiorentina",
-     "lado": "V",
-     "partido": "Udinese–Fiorentina",
-     "hora": "2026-11-29T12:30",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/494.png",
-     "logo_v": "https://media.api-sports.io/football/teams/502.png"
-    },
-    {
      "sel": "1570472|Player Fouls Committed|Abel Bretones - 1",
      "texto": "Abel Bretones: comete 1+ falta",
      "cuota": 1.5,
@@ -1202,12 +1155,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     },
     {
-     "sel": "1550213|Total - Home|Over 0.5",
-     "texto": "Sassuolo marca",
-     "cuota": 1.4,
-     "p": 0.859,
-     "dato": "marca 1,8 por partido y el rival encaja 1,9",
-     "nota": 0.9402781117062012,
+     "sel": "1550213|Player Fouls Committed|Kevin De Bruyne - 1",
+     "texto": "Kevin De Bruyne: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "Napoli",
+     "lado": "V",
      "partido": "Sassuolo–Napoli",
      "hora": "2026-11-29T15:00",
      "liga": "Serie A",
@@ -1303,6 +1258,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/94.png"
     },
     {
+     "sel": "1575232|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.5,
+     "p": 0.804,
+     "dato": "3,0 goles de media en las segundas partes de los dos",
+     "nota": 0.9066834288232388,
+     "partido": "1899 Hoffenheim–FC Augsburg",
+     "hora": "2026-11-29T17:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/167.png",
+     "logo_v": "https://media.api-sports.io/football/teams/170.png"
+    },
+    {
      "sel": "1557477|Goalkeeper Saves|Gianluigi Donnarumma - 2",
      "texto": "Gianluigi Donnarumma: 2+ paradas",
      "cuota": 1.53,
@@ -1376,8 +1344,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
     }
    ],
-   "cuota": 347.31,
-   "prob": 0.096
+   "cuota": 395.38,
+   "prob": 0.081
   },
   {
    "patas": [
@@ -1412,19 +1380,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     },
     {
-     "sel": "1550213|Total - Home|Over 0.5",
-     "texto": "Sassuolo marca",
-     "cuota": 1.4,
-     "p": 0.859,
-     "dato": "marca 1,8 por partido y el rival encaja 1,9",
-     "nota": 0.9402781117062012,
-     "partido": "Sassuolo–Napoli",
-     "hora": "2026-11-29T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/488.png",
-     "logo_v": "https://media.api-sports.io/football/teams/492.png"
-    },
-    {
      "sel": "1575233|Away Player Shots|Brajan Gruda - 2",
      "texto": "Brajan Gruda: 2+ remates",
      "cuota": 1.57,
@@ -1453,6 +1408,19 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/96.png",
      "logo_v": "https://media.api-sports.io/football/teams/94.png"
+    },
+    {
+     "sel": "1575232|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.5,
+     "p": 0.804,
+     "dato": "3,0 goles de media en las segundas partes de los dos",
+     "nota": 0.9066834288232388,
+     "partido": "1899 Hoffenheim–FC Augsburg",
+     "hora": "2026-11-29T17:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/167.png",
+     "logo_v": "https://media.api-sports.io/football/teams/170.png"
     },
     {
      "sel": "1550207|Away Player Shots|Samuele Birindelli - 1",
@@ -1515,8 +1483,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
     }
    ],
-   "cuota": 31.01,
-   "prob": 0.309,
+   "cuota": 33.23,
+   "prob": 0.289,
    "clave": "dia-2026-11-29-a",
    "titulo": "📅 La del domingo · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -1524,6 +1492,21 @@
   },
   {
    "patas": [
+    {
+     "sel": "1550213|Player Fouls Committed|Kevin De Bruyne - 1",
+     "texto": "Kevin De Bruyne: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "Napoli",
+     "lado": "V",
+     "partido": "Sassuolo–Napoli",
+     "hora": "2026-11-29T15:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/488.png",
+     "logo_v": "https://media.api-sports.io/football/teams/492.png"
+    },
     {
      "sel": "1552829|Home Team Total Cards|Over 1.5",
      "texto": "Auxerre ve 2 o más tarjetas",
@@ -1614,19 +1597,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
-     "sel": "1575232|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.5,
-     "p": 0.804,
-     "dato": "3,0 goles de media en las segundas partes de los dos",
-     "nota": 0.9066834288232388,
-     "partido": "1899 Hoffenheim–FC Augsburg",
-     "hora": "2026-11-29T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png"
-    },
-    {
      "sel": "1557477|Away Player Shots|Elliot Anderson - 1",
      "texto": "Elliot Anderson: 1+ remate",
      "cuota": 1.53,
@@ -1655,7 +1625,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
     }
    ],
-   "cuota": 31.84,
+   "cuota": 32.48,
    "prob": 0.096,
    "clave": "dia-2026-11-29-b",
    "titulo": "📅 La del domingo · B",
@@ -1905,14 +1875,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     },
     {
-     "sel": "1550213|Player Fouls Committed|Kevin De Bruyne - 1",
-     "texto": "Kevin De Bruyne: comete 1+ falta",
-     "cuota": 1.53,
+     "sel": "1550213|Home Player Shots|Darryl Bakola - 1",
+     "texto": "Darryl Bakola: 1+ remate",
+     "cuota": 1.8,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
-     "nota": 0.9060000000000001,
-     "equipo": "Napoli",
-     "lado": "V",
+     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (2-1-0-1-1-1)",
+     "nota": 0.96,
+     "equipo": "Sassuolo",
+     "lado": "L",
      "partido": "Sassuolo–Napoli",
      "hora": "2026-11-29T15:00",
      "liga": "Serie A",
@@ -2080,7 +2050,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
     }
    ],
-   "cuota": 392.73,
+   "cuota": 462.04,
    "prob": 0.055
   },
   {
@@ -2090,14 +2060,14 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550215|Player Fouls Committed|Enzo Ebosse - 1",
-     "texto": "Enzo Ebosse: comete 1+ falta",
+     "sel": "1550215|Player Fouls Committed|Radu Dragusin - 1",
+     "texto": "Radu Dragusin: comete 1+ falta",
      "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,28 por 90' (1-1-0-1-2-2)",
-     "nota": 0.864,
-     "equipo": "Udinese",
-     "lado": "L",
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,50 por 90' (2-1-1-2-1-2)",
+     "nota": 1.0015999999999998,
+     "equipo": "Fiorentina",
+     "lado": "V",
      "partido": "Udinese–Fiorentina",
      "hora": "2026-11-29T12:30",
      "liga": "Serie A",
@@ -2120,14 +2090,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     },
     {
-     "sel": "1550213|Home Player Shots|Darryl Bakola - 1",
-     "texto": "Darryl Bakola: 1+ remate",
-     "cuota": 1.8,
+     "sel": "1550213|Player Fouls Committed|Kevin De Bruyne - 1",
+     "texto": "Kevin De Bruyne: comete 1+ falta",
+     "cuota": 1.53,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (2-1-0-1-1-1)",
-     "nota": 0.96,
-     "equipo": "Sassuolo",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "Napoli",
+     "lado": "V",
      "partido": "Sassuolo–Napoli",
      "hora": "2026-11-29T15:00",
      "liga": "Serie A",
@@ -2291,8 +2261,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
     }
    ],
-   "cuota": 809.39,
-   "prob": 0.031
+   "cuota": 687.98,
+   "prob": 0.035
   },
   {
    "clave": "todo-2026-12-02",
