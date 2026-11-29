@@ -160,15 +160,20 @@
   "redes-2026-11-29-combi-tres-threads-instagram": "2026-11-29T13:52",
   "cuotamov-2026-11-29-loca-th-1440-escudos-1575232|Player Fouls Committed|Robin Fellhauer - 1": "2026-11-29T13:52",
   "cuotamov-2026-11-29-estrella-1575230-1575230|Away Player Shots|Jarell Quansah - 1": "2026-11-29T14:25",
-  "foto-2026-11-29-verde-auto-2026-11-29-pick-seguro-4": "2026-11-29T19:01"
+  "foto-2026-11-29-verde-auto-2026-11-29-pick-seguro-4": "2026-11-29T19:01",
+  "repe-2026-11-30-1550208|Total - Home|Over 0.5": "2026-11-29T20:04",
+  "repe-2026-11-30-1550212|Goals Over/Under - Second Half|Over 1.5": "2026-11-29T20:04",
+  "repe-2026-11-30-1575547|Goals Over/Under - Second Half|Over 1.5": "2026-11-29T20:04",
+  "repe-2026-11-30-1550208|Home Corners Over/Under|Over 2.5": "2026-11-29T20:04",
+  "repe-2026-11-30-1570467|Both Teams Score|Yes": "2026-11-29T20:04"
  },
  "abiertos": [
   {
-   "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
+   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
-   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
+   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
@@ -176,7 +181,11 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
   },
   {
-   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
+   "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1570465|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
@@ -186,10 +195,6 @@
   {
    "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1575233|Player Fouls Committed|Yannick Engelhardt - 2",
@@ -204,32 +209,52 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-0900-x500, loca-th-1740-x500, loca-th-1940-x500)"
   },
   {
-   "clave": "repe-2026-11-29-1570471|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1740-x500, loca-th-1820-x100)"
-  },
-  {
    "clave": "repe-2026-11-29-1570471|To Win Either Half|Away",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1820-x100, loca-th-1940-x500)"
   },
   {
-   "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1820-x100)"
+   "clave": "repe-2026-11-29-1570471|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1740-x500, loca-th-1820-x100)"
   },
   {
    "clave": "repe-2026-11-29-1570471|Away Corners Over/Under|Over 3.5",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1920-x100)"
   },
   {
+   "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1820-x100)"
+  },
+  {
    "clave": "repe-2026-11-29-1550209|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1740-x500, loca-th-1820-x100, loca-th-1920-x100)"
+  },
+  {
+   "clave": "repe-2026-11-29-1552833|Double Chance|Draw/Away",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1820-x100, loca-th-1920-x100, loca-th-2020-x100)"
   },
   {
    "clave": "repe-2026-11-29-1550209|Match Winner|Away",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1820-x100, loca-th-1920-x100, loca-th-1940-x500)"
   },
   {
-   "clave": "repe-2026-11-29-1552833|Double Chance|Draw/Away",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1820-x100, loca-th-1920-x100, loca-th-2020-x100)"
+   "clave": "repe-2026-11-30-1550208|Total - Home|Over 0.5",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (pick-seguro, estrella-1550208, loca-th-noche-2200-x50)"
+  },
+  {
+   "clave": "repe-2026-11-30-1550212|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (pick-seguro-3, estrella-1550212, loca-th-noche-2100-x100)"
+  },
+  {
+   "clave": "repe-2026-11-30-1575547|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (combi-tres, loca-th-noche-2100-x100, loca-th-noche-2200-x50)"
+  },
+  {
+   "clave": "repe-2026-11-30-1550208|Home Corners Over/Under|Over 2.5",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (estrella-1550208, loca-th-noche-2100-x100, loca-th-noche-2130-lista-corners)"
+  },
+  {
+   "clave": "repe-2026-11-30-1570467|Both Teams Score|Yes",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-reto, loca-th-noche-2330-escudos)"
   },
   {
    "clave": "prensa-1552833-b702042b",
@@ -240,8 +265,33 @@
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Home Corners Over/Under|Over 2.5 · «Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐» (20:10)"
   }
  ],
- "revisado": "2026-11-29T19:53",
+ "revisado": "2026-11-29T20:04",
  "historial": [
+  {
+   "hora": "2026-11-29T20:04",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (pick-seguro, estrella-1550208, loca-th-noche-2200-x50)",
+   "k": "repe-2026-11-30-1550208|Total - Home|Over 0.5"
+  },
+  {
+   "hora": "2026-11-29T20:04",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (pick-seguro-3, estrella-1550212, loca-th-noche-2100-x100)",
+   "k": "repe-2026-11-30-1550212|Goals Over/Under - Second Half|Over 1.5"
+  },
+  {
+   "hora": "2026-11-29T20:04",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (combi-tres, loca-th-noche-2100-x100, loca-th-noche-2200-x50)",
+   "k": "repe-2026-11-30-1575547|Goals Over/Under - Second Half|Over 1.5"
+  },
+  {
+   "hora": "2026-11-29T20:04",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (estrella-1550208, loca-th-noche-2100-x100, loca-th-noche-2130-lista-corners)",
+   "k": "repe-2026-11-30-1550208|Home Corners Over/Under|Over 2.5"
+  },
+  {
+   "hora": "2026-11-29T20:04",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-reto, loca-th-noche-2330-escudos)",
+   "k": "repe-2026-11-30-1570467|Both Teams Score|Yes"
+  },
   {
    "hora": "2026-11-29T19:01",
    "t": "🖼️ Sale a las 19:08 y su foto no está hecha (o es vieja): PARA DENTRO SEÑORES ✅🤑",
@@ -516,31 +566,6 @@
    "hora": "2026-11-28T21:09",
    "t": "📉 Quedan 495 de 7500 peticiones a la API de fútbol hoy: si se acaban, el bot no tendrá cuotas ni resultados hasta mañana",
    "k": "api-2026-11-28"
-  },
-  {
-   "hora": "2026-11-28T18:11",
-   "t": "📉 Le Havre–Strasbourg Josh Maja: la cuota ha pasado de 2.40 a 3.10 (+29%) desde que se hizo «🤑 COMBI POR 245 🤑» (19:00). Suele haber una noticia detrás",
-   "k": "cuotamov-2026-11-28-loca-th-1900-x100-1552831|Anytime Goal Scorer|Josh Maja"
-  },
-  {
-   "hora": "2026-11-28T17:29",
-   "t": "⏰ No ha salido en threads ni instagram (17:06): PARA DENTRO SEÑORES ✅🤑",
-   "k": "redes-2026-11-28-verde-auto-2026-11-28-pick-seguro-4-threads-instagram"
-  },
-  {
-   "hora": "2026-11-28T17:16",
-   "t": "🖼️ Sale a las 17:18 y su foto no está hecha (o es vieja): PARA DENTRO SEÑORES ✅🤑",
-   "k": "foto-2026-11-28-verde-auto-2026-11-28-pick-extra-frosinone"
-  },
-  {
-   "hora": "2026-11-28T17:16",
-   "t": "🖼️ Sale a las 17:28 y su foto no está hecha (o es vieja): PARA DENTRO SEÑORES ✅🤑",
-   "k": "foto-2026-11-28-verde-auto-2026-11-28-pick-seguro"
-  },
-  {
-   "hora": "2026-11-28T13:51",
-   "t": "⏰ No ha salido en threads ni instagram (13:30): Pick que nos gusta mucho para hoy 👀",
-   "k": "redes-2026-11-28-pick-seguro-4-threads-instagram"
   }
  ]
 }
