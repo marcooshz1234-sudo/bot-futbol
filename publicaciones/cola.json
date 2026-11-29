@@ -3063,7 +3063,14 @@
     "resultado": "verde",
     "verde_de": "2026-11-29-pick-extra-friburgo",
     "enviado": "2026-11-29T17:08",
-    "mensaje_id": 685
+    "mensaje_id": 685,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-11-29-rojo-auto-2026-11-29-pick-seguro-3",
