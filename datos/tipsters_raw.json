@@ -16263,20 +16263,6 @@
  ],
  "STAKE REAL | JB APUESTAS": [
   {
-   "id": "-1001938149766/12981",
-   "fecha": "2026-11-23T22:21",
-   "texto": "Os lo digo mil veces no hay nadie como tispter mejor que yo, nadie….",
-   "foto": false,
-   "visto": "2026-11-23T22:32"
-  },
-  {
-   "id": "-1001938149766/12980",
-   "fecha": "2026-11-23T22:21",
-   "texto": "….",
-   "foto": false,
-   "visto": "2026-11-23T22:32"
-  },
-  {
    "id": "-1001938149766/12983",
    "fecha": "2026-11-23T22:22",
    "texto": "",
@@ -17762,24 +17748,24 @@
    "texto": "✅",
    "foto": false,
    "visto": "2026-11-29T21:33"
+  },
+  {
+   "id": "-1001938149766/13181",
+   "fecha": "2026-11-29T21:38",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T21:43",
+   "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13181.jpg"
+  },
+  {
+   "id": "-1001938149766/13182",
+   "fecha": "2026-11-29T21:39",
+   "texto": "👆 Vamos con este cuoton para acabar la semana, que tiene un valor muy top y análisis",
+   "foto": false,
+   "visto": "2026-11-29T21:43"
   }
  ],
  "ENZO TIPSTER🇦🇷": [
-  {
-   "id": "-1002819019921/6747",
-   "fecha": "2026-11-14T22:05",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-14T22:22"
-  },
-  {
-   "id": "-1002819019921/6749",
-   "fecha": "2026-11-14T22:06",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-14T22:22",
-   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__6749.jpg"
-  },
   {
    "id": "-1002819019921/6750",
    "fecha": "2026-11-14T22:07",
@@ -19260,6 +19246,22 @@
    "foto": true,
    "visto": "2026-11-29T19:46",
    "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__6956.jpg"
+  },
+  {
+   "id": "-1002819019921/6957",
+   "fecha": "2026-11-29T21:34",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T21:43",
+   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__6957.jpg"
+  },
+  {
+   "id": "-1002819019921/6958",
+   "fecha": "2026-11-29T21:35",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T21:43",
+   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__6958.jpg"
   }
  ],
  "Rayan Stakes Daily": [
