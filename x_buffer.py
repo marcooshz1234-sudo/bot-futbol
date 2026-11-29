@@ -72,10 +72,35 @@ def a_x(texto, limite=280):
     t = "\n".join(L).strip()
     if peso(t) <= limite:
         return [t]
-    a, b = [], []
-    for x in L:
-        (a if not b and peso("\n".join(a + [x])) <= limite - 10 else b).append(x)
-    return ["\n".join(a).strip(), "\n".join(b).strip()]
+    return trocear([t], limite)
+
+
+def trocear(textos, limite=280):
+    """29/11: cada post del hilo cabe en X (antes el 2.º podía pasar de 280 y Buffer lo rechazaba: «Thread item 2
+    exceeds the 280 character limit»). Corta por líneas y, si una línea sola no cabe, la corta a lo bruto."""
+    out = []
+    for t in textos:
+        if peso(t) <= limite:
+            out.append(t)
+            continue
+        trozo = []
+        for x in t.split("\n"):
+            while peso(x) > limite - 10:
+                n = len(x)
+                while n and peso(x[:n]) > limite - 10:
+                    n -= 1
+                if trozo:
+                    out.append("\n".join(trozo).strip())
+                    trozo = []
+                out.append(x[:n].strip())
+                x = x[n:]
+            if trozo and peso("\n".join(trozo + [x])) > limite - 10:
+                out.append("\n".join(trozo).strip())
+                trozo = []
+            trozo.append(x)
+        if "\n".join(trozo).strip():
+            out.append("\n".join(trozo).strip())
+    return [x for x in out if x]
 
 
 def texto_threads(p):
@@ -104,6 +129,9 @@ def candidatos(posts, estado, control, ahora):
     out = []
     for p in sorted(posts, key=lambda x: x.get("fecha") or ""):
         if not (p.get("redes") or {}).get("threads") or p["id"] in hechos:
+            continue
+        fallo = (estado.get("fallos") or {}).get(p["id"]) or {}
+        if fallo and not REINTENTAR.search(fallo.get("error", "")):   # 29/11: un post que Buffer rechaza no se reintenta cada vuelta
             continue
         if not (desde <= (p.get("fecha") or "") <= ya):
             continue
@@ -164,6 +192,19 @@ def pedir(token, query):
         return {"errors": [{"message": f"HTTP {e.code}: {e.read().decode()[:300]}"}]}
 
 
+PAUSA_429_H = 2
+REINTENTAR = re.compile(r"429|RATE_LIMIT|queue", re.I)
+
+
+def es_429(r):
+    return "HTTP 429" in json.dumps(r.get("errors") or "") or "RATE_LIMIT" in json.dumps(r)
+
+
+def pausar(estado, ahora):
+    estado["pausa_hasta"] = (ahora + timedelta(hours=PAUSA_429_H)).strftime("%Y-%m-%dT%H:%M")
+    print("x_buffer: límite de Buffer (429): pausa hasta", estado["pausa_hasta"])
+
+
 def canal_x(token, estado):
     if estado.get("canal"):
         return estado["canal"]
@@ -193,6 +234,11 @@ def main(ahora=None):
     ahora = ahora or datetime.now(MADRID)
     estado = leer(DATOS / ESTADO_F, {}) or {}
     control = leer(RAIZ / "publicaciones" / "control.json", {}) or {}
+    # 29/11: desde el 24/11 Buffer respondía «HTTP 429 Too many requests» y el bucle reintentaba cada minuto, así que
+    # el límite nunca se recuperaba y en X no salía nada. Tras un 429, X descansa PAUSA_429_H horas
+    if (estado.get("pausa_hasta") or "") > ahora.strftime("%Y-%m-%dT%H:%M"):
+        print("x_buffer: en pausa por límite de Buffer hasta", estado["pausa_hasta"])
+        return 0
     if not estado.get("canal"):   # 19/11: se comprueba la conexión en cuanto hay clave (sin publicar nada)
         canal = canal_x(token, estado)
         estado["conexion"] = {"cuando": ahora.strftime("%Y-%m-%dT%H:%M"),
@@ -215,6 +261,10 @@ def main(ahora=None):
             if ((r.get("data") or {}).get("createPost") or {}).get("post"):
                 estado.setdefault("directo", {})[hoy] = ahora.strftime("%Y-%m-%dT%H:%M")
                 print("x_buffer: directo de la escalera subido")
+            elif es_429(r):
+                pausar(estado, ahora)
+                escribir(DATOS / ESTADO_F, estado)
+                return 0
             escribir(DATOS / ESTADO_F, estado)
     if not lista:
         return 0
@@ -226,6 +276,7 @@ def main(ahora=None):
             textos = x_extra.transformar(p, textos, ahora, esc)
             if peso(textos[0]) > 280:
                 textos = a_x(textos[0]) + textos[1:]
+        textos = trocear(textos)
         r = pedir(token, mutacion(entrada(canal, textos, foto_threads(p), ahora + timedelta(minutes=1))))
         res = (r.get("data") or {}).get("createPost") or {}
         if res.get("post"):
@@ -241,7 +292,11 @@ def main(ahora=None):
                 continue
             estado.setdefault("fallos", {})[p["id"]] = {"cuando": ahora.strftime("%Y-%m-%dT%H:%M"), "error": msg}
             print("x_buffer: FALLO", p["id"], msg)
-            break   # p. ej. la cola de Buffer llena: se reintenta en la próxima vuelta
+            if es_429(r):
+                pausar(estado, ahora)
+            if REINTENTAR.search(msg):
+                break   # límite o cola de Buffer llena: se reintenta más tarde
+            continue   # 29/11: otro error (p. ej. texto rechazado): se apunta y se sigue con el resto
     escribir(DATOS / ESTADO_F, estado)
     return 0
 
