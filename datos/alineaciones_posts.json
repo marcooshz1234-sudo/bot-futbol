@@ -1,7 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-05-marcos-crear-tarjetas-217|1636208|Match Winner|Home|Diego Moreira",
-  "clave|2026-11-05-marcos-crear-tarjetas-217|1636337|Match Winner|Away|Evanilson",
   "clave|2026-11-05-marcos-crear-tarjetas-98|1636208|Match Winner|Home|C. Pulišić",
   "clave|2026-11-05-marcos-crear-tarjetas-98|1636208|Match Winner|Home|Diego Moreira",
   "clave|2026-11-05-marcos-dieces-anderlecht|1636208|Match Winner|Home|C. Pulišić",
@@ -486,6 +484,8 @@
   "clave|2026-11-28-pick-seguro-4|1557483|Match Winner|Home|A. Stach",
   "clave|2026-11-28-pick-seguro|1570469|Total - Home|Over 0.5|Carlos Dotor",
   "clave|2026-11-28-picks-manana|1570469|Away Player Shots|Nico Williams - 2|Robert Navarro",
+  "clave|2026-11-29-loca-th-0800-escudos|1550215|Home Player Shots|Jurgen Ekkelenkamp - 2|G. Chakvetadze",
+  "clave|2026-11-29-loca-th-0800-escudos|1550215|Home Player Shots|Jurgen Ekkelenkamp - 2|K. Davis",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -4964,13 +4964,153 @@
    }
   },
   "1550215": {
-   "hora": "2026-11-29T11:51:37.772260+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-29T12:02:44.752097+01:00",
+   "xi": [
+    "M. Okoye",
+    "J. Abankwah",
+    "C. Kabasele",
+    "O. Solet",
+    "M. Vojvoda",
+    "J. Karlström",
+    "Oier Zarraga",
+    "H. Kamara",
+    "S. Lovrić",
+    "J. Ekkelenkamp",
+    "N. Zaniolo",
+    "David de Gea",
+    "Álex Jiménez",
+    "R. Drăgușin",
+    "L. Ranieri",
+    "João Mário",
+    "C. Ndour",
+    "N. Fagioli",
+    "M. Brescianini",
+    "Franco Mastantuono",
+    "Mateo Pellegrino",
+    "A. Njie"
+   ],
+   "banquillo": [
+    "J. Arizala",
+    "A. Zanoli",
+    "V. Bayo",
+    "G. Chakvetadze",
+    "Unai Gómez",
+    "L. JovanoviÄ",
+    "L. Miller",
+    "B. Mrozek",
+    "D. Padelli",
+    "M. Palma",
+    "G. Vinciati",
+    "D. Alaba",
+    "Dodô",
+    "A. Atta",
+    "Beto",
+    "O. Christensen",
+    "W. Gnonto",
+    "C. Inao OulaÃ¯",
+    "L. Lezzerini",
+    "Pote",
+    "N. Turnone",
+    "Valde",
+    "B. Mazzeo"
+   ],
+   "equipos": {
+    "494": [
+     {
+      "n": "M. Okoye",
+      "pos": "G"
+     },
+     {
+      "n": "J. Abankwah",
+      "pos": "D"
+     },
+     {
+      "n": "C. Kabasele",
+      "pos": "D"
+     },
+     {
+      "n": "O. Solet",
+      "pos": "D"
+     },
+     {
+      "n": "M. Vojvoda",
+      "pos": "M"
+     },
+     {
+      "n": "J. Karlström",
+      "pos": "M"
+     },
+     {
+      "n": "Oier Zarraga",
+      "pos": "M"
+     },
+     {
+      "n": "H. Kamara",
+      "pos": "M"
+     },
+     {
+      "n": "S. Lovrić",
+      "pos": "M"
+     },
+     {
+      "n": "J. Ekkelenkamp",
+      "pos": "M"
+     },
+     {
+      "n": "N. Zaniolo",
+      "pos": "F"
+     }
+    ],
+    "502": [
+     {
+      "n": "David de Gea",
+      "pos": "G"
+     },
+     {
+      "n": "Álex Jiménez",
+      "pos": "D"
+     },
+     {
+      "n": "R. Drăgușin",
+      "pos": "D"
+     },
+     {
+      "n": "L. Ranieri",
+      "pos": "D"
+     },
+     {
+      "n": "João Mário",
+      "pos": "D"
+     },
+     {
+      "n": "C. Ndour",
+      "pos": "M"
+     },
+     {
+      "n": "N. Fagioli",
+      "pos": "M"
+     },
+     {
+      "n": "M. Brescianini",
+      "pos": "M"
+     },
+     {
+      "n": "Franco Mastantuono",
+      "pos": "F"
+     },
+     {
+      "n": "Mateo Pellegrino",
+      "pos": "F"
+     },
+     {
+      "n": "A. Njie",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1557480": {
-   "hora": "2026-11-29T11:51:37.772260+01:00",
+   "hora": "2026-11-29T12:02:44.752097+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
