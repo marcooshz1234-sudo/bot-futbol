@@ -11794,13 +11794,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16514",
-   "fecha": "2026-11-20T22:45",
-   "texto": "✅",
-   "foto": false,
-   "visto": "2026-11-20T22:46"
-  },
-  {
    "id": "-1001393609245/16517",
    "fecha": "2026-11-20T22:48",
    "texto": "",
@@ -13284,6 +13277,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-11-29T17:42"
+  },
+  {
+   "id": "-1001393609245/16719",
+   "fecha": "2026-11-29T17:46",
+   "texto": "ÚLTIMOS MINUTOS PARA ENTRAR 🔒",
+   "foto": false,
+   "visto": "2026-11-29T17:52"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -20308,6 +20308,13 @@
    "foto": true,
    "visto": "2026-11-29T16:56",
    "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__120.jpg"
+  },
+  {
+   "id": "-1003548284566/121",
+   "fecha": "2026-11-29T17:44",
+   "texto": "0 REMATES DE GORDON, IMPRESIONANTE… 🙃",
+   "foto": false,
+   "visto": "2026-11-29T17:52"
   }
  ],
  "OC TIPSTER": [
@@ -24336,22 +24343,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/1870",
-   "fecha": "2026-11-28T17:28",
-   "texto": "Y este cash de polla",
-   "foto": true,
-   "visto": "2026-11-28T17:39",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_1870.jpg"
-  },
-  {
-   "id": "-1004443249454/1872",
-   "fecha": "2026-11-28T17:44",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/hBsz7",
-   "foto": true,
-   "visto": "2026-11-28T17:49",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_1872.jpg"
-  },
-  {
    "id": "-1004443249454/1871",
    "fecha": "2026-11-28T17:44",
    "texto": "14:30",
@@ -25912,6 +25903,22 @@
    "foto": true,
    "visto": "2026-11-29T17:18",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2071.jpg"
+  },
+  {
+   "id": "-1004443249454/2074",
+   "fecha": "2026-11-29T17:50",
+   "texto": "Push dale roja al hoffe",
+   "foto": true,
+   "visto": "2026-11-29T17:52",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2074.jpg"
+  },
+  {
+   "id": "-1004443249454/2075",
+   "fecha": "2026-11-29T17:51",
+   "texto": "Push",
+   "foto": true,
+   "visto": "2026-11-29T17:52",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2075.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
