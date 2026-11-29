@@ -18588,7 +18588,7 @@
   {
     "id": "2026-11-29-pick-seguro-5",
     "fecha": "2026-11-29T15:00",
-    "texto": "Vamos con el pick de hoy familia 🔥\n📈 De las que hemos estudiado bien\n\n🇩🇪 1899 Hoffenheim – FC Augsburg · 17:30\n\n🍀 Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg @1,50\n\n👨‍💻 Los partidos del 1899 Hoffenheim llevan 2,5 goles de media (últimos 8).\n👨‍💻 Los partidos del FC Augsburg llevan 4,8 goles de media (últimos 8).\n\n📊 Historial: 22 de 31 en verde · +10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con el pick de hoy familia 🔥\n📈 De las que hemos estudiado bien\n\n🇩🇪 1899 Hoffenheim – FC Augsburg · 17:30\n\n🍀 Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg @1,44\n\n👨‍💻 Los partidos del 1899 Hoffenheim llevan 2,5 goles de media (últimos 8).\n👨‍💻 Los partidos del FC Augsburg llevan 4,8 goles de media (últimos 8).\n\n📊 Historial: 22 de 31 en verde · +10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -18596,8 +18596,9 @@
       "1575232|Goals Over/Under - Second Half|Over 1.5"
     ],
     "cuotas": [
-      1.5
-    ]
+      1.44
+    ],
+    "cuotas_revisadas": "2026-11-29T13:31"
   },
   {
     "id": "2026-11-29-loca-th-1500-lista-ambos",
@@ -18609,9 +18610,9 @@
       "1550207|Both Teams Score|Yes"
     ],
     "cuotas": [
-      1.57,
-      1.57,
-      1.8
+      1.7,
+      1.5,
+      1.7
     ],
     "solo_en": [
       "threads"
@@ -18622,7 +18623,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-11-29T13:31"
   },
   {
     "id": "2026-11-29-loca-th-1520-duelo",
