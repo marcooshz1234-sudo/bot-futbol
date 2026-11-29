@@ -1245,21 +1245,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47399",
-   "fecha": "2026-11-21T23:09",
-   "texto": "🔻 Le roban un córner al Madrid, en especial a mi amigo Cucurella.",
-   "foto": false,
-   "visto": "2026-11-21T23:50"
-  },
-  {
-   "id": "-1001468963672/47401",
-   "fecha": "2026-11-21T23:14",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-21T23:50",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47401.jpg"
-  },
-  {
    "id": "-1001468963672/47400",
    "fecha": "2026-11-21T23:14",
    "texto": "",
@@ -2729,6 +2714,20 @@
    "texto": "",
    "foto": false,
    "visto": "2026-11-29T09:58"
+  },
+  {
+   "id": "-1001468963672/47614",
+   "fecha": "2026-11-29T11:27",
+   "texto": "🤣 Tenemos un CANAL ultra VOX. \nSois de MANO DURA. \n¿Quién creéis que voto yo?",
+   "foto": false,
+   "visto": "2026-11-29T11:28"
+  },
+  {
+   "id": "-1001468963672/47615",
+   "fecha": "2026-11-29T11:28",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-11-29T11:28"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -10300,20 +10299,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/44941",
-   "fecha": "2026-11-10T11:19",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-10T16:47"
-  },
-  {
-   "id": "-1001299202120/44940",
-   "fecha": "2026-11-10T11:19",
-   "texto": "BUENOS DÍAS AMIGOS 🔥\n😉 Atentos ⚽️ vamos a darle a la Copa\n\n🍀 Leganés marca +1.5 Gol y Gol 1ªMitad\n👉 Juegan en su campo , rotaran muchísimo pero la diferencia de nivel es tremenda !",
-   "foto": false,
-   "visto": "2026-11-10T16:47"
-  },
-  {
    "id": "-1001299202120/44939",
    "fecha": "2026-11-10T11:19",
    "texto": "",
@@ -11791,6 +11776,21 @@
    "texto": "¡ Buenos Días ! 🥤\n👀 Ayer liadas de Betis y Madrid en casa \n¡ VENÍAMOS ON FIRE ! 🔥 \n\n✅ MyMatch Madrid \n✅ Betis + Como \n✅ Barcelona marca +3.5 Goles\n✅ Barcelona marca +2.5 Goles \n✖️ MyMatch Madrid\n✖️ MyMatch Betis\n✅ Goles Murcia B - Castellón B\n✅ Goles Pontevedra B - Céltiga \n\n👉Empezamos ya a darle ⚽️ Atentos !",
    "foto": false,
    "visto": "2026-11-29T09:58"
+  },
+  {
+   "id": "-1001299202120/45155",
+   "fecha": "2026-11-29T11:19",
+   "texto": "VAMOS A DARLE ⚽️ Empieza pronto\n🍀 Sporting Gijón B HA\n\nRealizada AQUÍ 🔞 Responsabilidad\nLlevaremos más 😎🔥 Muy atentos !",
+   "foto": false,
+   "visto": "2026-11-29T11:28"
+  },
+  {
+   "id": "-1001299202120/45154",
+   "fecha": "2026-11-29T11:19",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T11:28",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45154.jpg"
   }
  ],
  "PABLO ANALISTA": [
@@ -21469,14 +21469,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196488",
-   "fecha": "2026-11-25T14:12",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-25T14:15",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196488.jpg"
-  },
-  {
    "id": "-1001233274610/196487",
    "fecha": "2026-11-25T14:12",
    "texto": "",
@@ -22951,6 +22943,13 @@
    "texto": "🎯La Jornada de Players Championship incluye:\n\n▪️STAKAZO 10 TOP ☑️\n▪️STAKAZO 10 TOP ☑️\n▪️STAKAZO 10 TOP ☑️\n▪️CUOTÓN 5.00 PREMIUM 📊\n\nOs sale cada Stakazo por solo 2.50€ 💯 \n\nhttps://store.kunfupay.com/cobrich/9xtWJjWR",
    "foto": false,
    "visto": "2026-11-29T09:35"
+  },
+  {
+   "id": "-1001233274610/196694",
+   "fecha": "2026-11-29T11:25",
+   "texto": "Entrad todos, hoy se va a liar 💯",
+   "foto": false,
+   "visto": "2026-11-29T11:28"
   }
  ],
  "Pick Maestro": [
