@@ -18985,9 +18985,9 @@
     ],
     "cuotas": [
       2.2,
-      1.57,
+      1.62,
       2.3,
-      3.25,
+      3.3,
       2.62
     ],
     "solo_en": [
@@ -18999,7 +18999,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-11-29T18:53"
   },
   {
     "id": "2026-11-30-ganadores-resto",
