@@ -1245,21 +1245,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47404",
-   "fecha": "2026-11-22T10:48",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-22T12:37",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47404.jpg"
-  },
-  {
-   "id": "-1001468963672/47408",
-   "fecha": "2026-11-22T13:02",
-   "texto": "🧠 STAKE 5 (Invertimos 5%)\n🎁 BONO DE 100€ GRATIS AQUI 🚀\n🔞Apuesta responsable",
-   "foto": false,
-   "visto": "2026-11-22T13:14"
-  },
-  {
    "id": "-1001468963672/47407",
    "fecha": "2026-11-22T13:02",
    "texto": "",
@@ -2728,6 +2713,21 @@
    "foto": true,
    "visto": "2026-11-29T13:07",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47618.jpg"
+  },
+  {
+   "id": "-1001468963672/47621",
+   "fecha": "2026-11-29T14:09",
+   "texto": "🧠 STAKE 1 (Invertimos 1%)\n🎁 BONO DE 100€ GRATIS AQUI 🚀\n🔞Apuesta responsable",
+   "foto": false,
+   "visto": "2026-11-29T14:16"
+  },
+  {
+   "id": "-1001468963672/47620",
+   "fecha": "2026-11-29T14:09",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T14:16",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47620.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -10300,20 +10300,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/44946",
-   "fecha": "2026-11-10T18:31",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-10T18:52"
-  },
-  {
-   "id": "-1001299202120/44947",
-   "fecha": "2026-11-10T21:41",
-   "texto": "¡ La Copa es difícil ! \nLeganés andando , no quiso apretar \n\nSemana con poco fútbol bueno 😉 seguiremos rascando antes del finde 🔥",
-   "foto": false,
-   "visto": "2026-11-10T22:03"
-  },
-  {
    "id": "-1001299202120/44950",
    "fecha": "2026-11-11T11:30",
    "texto": "🔥🔥 Vamos a por más ! ⚽️\n\n🍀 Albacete no pierde \n🍀 +1.5 Goles Rep Checa - España \n🍀 Montenegro \n\nHoy ojo a LIVE 3ªDIV , mañana llevaremos esa y es posible ir con otra !",
@@ -11792,6 +11778,21 @@
    "texto": "Otra para hoy 😉 LALIGA 🔥\n🍀 MyMatch Depor - Barcelona \n\nVoy a estar pendiente de todo y ver el Celta VS Villarreal en Balaídos ⚽️ VAYA DÍA DE FÚTBOL",
    "foto": false,
    "visto": "2026-11-29T13:42"
+  },
+  {
+   "id": "-1001299202120/45162",
+   "fecha": "2026-11-29T14:16",
+   "texto": "LIVE LA LIGA 🔥 Valencia - Osasuna\n🍀 Menos 2.5 Goles ⚽️\n\nResponsabilidad",
+   "foto": false,
+   "visto": "2026-11-29T14:16"
+  },
+  {
+   "id": "-1001299202120/45161",
+   "fecha": "2026-11-29T14:16",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T14:16",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45161.jpg"
   }
  ],
  "PABLO ANALISTA": [
@@ -24245,6 +24246,14 @@
    "texto": "ÚLTIMAS 2 Y BORRO",
    "foto": false,
    "visto": "2026-11-29T14:06"
+  },
+  {
+   "id": "-1002192352571/5477",
+   "fecha": "2026-11-29T14:10",
+   "texto": "https://x.com/icardipicks/status/2126989953943155164?a=YGFZN3nBNyHY30a0flk&s=46",
+   "foto": true,
+   "visto": "2026-11-29T14:16",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5477.jpg"
   }
  ],
  "Messi apuestas": [
@@ -26530,6 +26539,20 @@
    "texto": "",
    "foto": false,
    "visto": "2026-11-29T13:07"
+  },
+  {
+   "id": "-1002685171001/11214",
+   "fecha": "2026-11-29T14:11",
+   "texto": "Buenos días familia☀️\n\nAnoche se nos escaparon los 2 pronósticos de NBA \nBane y wagner venían cumpliendo en todos los partidos y ayer pechearon\nEn cuanto a Miller, deberían de investigarle 33 minutos jugados 4 puntos y un porcentaje de 1/14 tiros de campo…\n\nPor otro lado, marcamos en verde las 2 escaleras y nos llevamos un buen beneficio al bolsillo🪜✅✅✅\n\nVAMOS A POR EL DÍA DE HOY🔥",
+   "foto": false,
+   "visto": "2026-11-29T14:16"
+  },
+  {
+   "id": "-1002685171001/11216",
+   "fecha": "2026-11-29T14:16",
+   "texto": "EMPEZAMOS CON ESTOS💪🏽⬇️",
+   "foto": false,
+   "visto": "2026-11-29T14:16"
   }
  ]
 }
