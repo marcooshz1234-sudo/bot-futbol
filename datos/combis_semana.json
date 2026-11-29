@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-29",
- "generado": "2026-11-29T00:50+01:00",
+ "generado": "2026-11-29T01:20+01:00",
  "rango": [
   "2026-11-29",
   "2026-12-02"
@@ -36,18 +36,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/64.png"
     },
     {
-     "sel": "1557478|Match Winner|Home",
-     "texto": "Gana Brighton",
-     "cuota": 1.57,
-     "p": 0.886,
-     "dato": "Brighton: VVVVV en sus últimos 5",
-     "nota": 1.0673103716238233,
-     "partido": "Brighton–Newcastle",
-     "hora": "2026-11-29T15:05",
-     "logo_l": "https://media.api-sports.io/football/teams/51.png",
-     "logo_v": "https://media.api-sports.io/football/teams/34.png"
-    },
-    {
      "sel": "1557481|Player Fouls Committed|Oscar Bobb - 1",
      "texto": "Oscar Bobb: comete 1+ falta",
      "cuota": 1.8,
@@ -60,6 +48,19 @@
      "hora": "2026-11-29T15:05",
      "logo_l": "https://media.api-sports.io/football/teams/36.png",
      "logo_v": "https://media.api-sports.io/football/teams/35.png"
+    },
+    {
+     "sel": "1557478|Away Player Shots Total|Over 9.5",
+     "texto": "Newcastle: más de 9,5 remates",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "ha superado la línea en 7 de sus últimos 8 (12-19-16-10-28-17-9-12)",
+     "nota": 0.9460000000000001,
+     "lado": "V",
+     "partido": "Brighton–Newcastle",
+     "hora": "2026-11-29T15:05",
+     "logo_l": "https://media.api-sports.io/football/teams/51.png",
+     "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
      "sel": "1557486|Player Fouls Committed|Mateus Fernandes - 2",
@@ -89,8 +90,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 17.96,
-   "media": 1.0033530560829305,
+   "cuota": 19.79,
+   "media": 0.9831346608122932,
    "dia": "2026-11-29"
   },
   {
@@ -544,16 +545,6 @@
    "logo": "https://media.api-sports.io/football/teams/51.png",
    "patas": [
     {
-     "sel": "1557478|Match Winner|Home",
-     "texto": "Gana Brighton",
-     "cuota": 1.57,
-     "p": 0.886,
-     "dato": "Brighton: VVVVV en sus últimos 5",
-     "nota": 1.0673103716238233,
-     "partido": "Brighton–Newcastle",
-     "hora": "2026-11-29T15:05"
-    },
-    {
      "sel": "1557478|Player Fouls Committed|Maxim De Cuyper - 1",
      "texto": "Maxim De Cuyper: comete 1+ falta",
      "cuota": 1.44,
@@ -588,7 +579,7 @@
      "hora": "2026-11-29T15:05"
     }
    ],
-   "cuota": 4.88
+   "cuota": 3.11
   },
   {
    "equipo": "Newcastle",
@@ -1583,6 +1574,19 @@
   {
    "patas": [
     {
+     "sel": "1557480|Total - Home|Over 0.5",
+     "texto": "Everton marca",
+     "cuota": 1.4,
+     "p": 0.816,
+     "dato": "marca 1,7 por partido y el rival encaja 1,2",
+     "nota": 0.867507964873759,
+     "partido": "Everton–Liverpool",
+     "hora": "2026-11-29T13:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/45.png",
+     "logo_v": "https://media.api-sports.io/football/teams/40.png"
+    },
+    {
      "sel": "1570472|Player Fouls Committed|Abel Bretones - 1",
      "texto": "Abel Bretones: comete 1+ falta",
      "cuota": 1.5,
@@ -1609,19 +1613,6 @@
      "liga": "Serie A",
      "logo_l": "https://media.api-sports.io/football/teams/488.png",
      "logo_v": "https://media.api-sports.io/football/teams/492.png"
-    },
-    {
-     "sel": "1557478|Match Winner|Home",
-     "texto": "Gana Brighton",
-     "cuota": 1.57,
-     "p": 0.886,
-     "dato": "Brighton: VVVVV en sus últimos 5",
-     "nota": 1.0673103716238233,
-     "partido": "Brighton–Newcastle",
-     "hora": "2026-11-29T15:05",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/51.png",
-     "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
      "sel": "1575233|Away Player Shots|Brajan Gruda - 2",
@@ -1714,8 +1705,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
     }
    ],
-   "cuota": 33.81,
-   "prob": 0.311,
+   "cuota": 30.15,
+   "prob": 0.286,
    "clave": "dia-2026-11-29-a",
    "titulo": "📅 La del domingo · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -1738,19 +1729,6 @@
      "solo_todo": true
     },
     {
-     "sel": "1557480|Total - Home|Over 0.5",
-     "texto": "Everton marca",
-     "cuota": 1.4,
-     "p": 0.816,
-     "dato": "marca 1,7 por partido y el rival encaja 1,2",
-     "nota": 0.867507964873759,
-     "partido": "Everton–Liverpool",
-     "hora": "2026-11-29T13:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/45.png",
-     "logo_v": "https://media.api-sports.io/football/teams/40.png"
-    },
-    {
      "sel": "1557481|Player Fouls Committed|Adam Smith - 1",
      "texto": "Adam Smith: comete 1+ falta",
      "cuota": 1.5,
@@ -1764,6 +1742,21 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/36.png",
      "logo_v": "https://media.api-sports.io/football/teams/35.png"
+    },
+    {
+     "sel": "1557478|Player Fouls Committed|Maxim De Cuyper - 1",
+     "texto": "Maxim De Cuyper: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,39 por 90' (1-1-1-1-0-4)",
+     "nota": 0.864,
+     "equipo": "Brighton",
+     "lado": "L",
+     "partido": "Brighton–Newcastle",
+     "hora": "2026-11-29T15:05",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/51.png",
+     "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
      "sel": "1557479|Player Fouls Committed|Mohamed Belloumi - 1",
@@ -1852,8 +1845,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
     }
    ],
-   "cuota": 31.77,
-   "prob": 0.097,
+   "cuota": 32.67,
+   "prob": 0.095,
    "clave": "dia-2026-11-29-b",
    "titulo": "📅 La del domingo · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2035,19 +2028,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/492.png"
     },
     {
-     "sel": "1557478|Match Winner|Home",
-     "texto": "Gana Brighton",
-     "cuota": 1.57,
-     "p": 0.886,
-     "dato": "Brighton: VVVVV en sus últimos 5",
-     "nota": 1.0673103716238233,
-     "partido": "Brighton–Newcastle",
-     "hora": "2026-11-29T15:05",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/51.png",
-     "logo_v": "https://media.api-sports.io/football/teams/34.png"
-    },
-    {
      "sel": "1557479|Player Fouls Committed|Mohamed Belloumi - 1",
      "texto": "Mohamed Belloumi: comete 1+ falta",
      "cuota": 1.4,
@@ -2091,6 +2071,21 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/36.png",
      "logo_v": "https://media.api-sports.io/football/teams/35.png"
+    },
+    {
+     "sel": "1557478|Player Fouls Committed|Maxim De Cuyper - 1",
+     "texto": "Maxim De Cuyper: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,39 por 90' (1-1-1-1-0-4)",
+     "nota": 0.864,
+     "equipo": "Brighton",
+     "lado": "L",
+     "partido": "Brighton–Newcastle",
+     "hora": "2026-11-29T15:05",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/51.png",
+     "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
      "sel": "1575233|Player Fouls Committed|Willi Orban - 1",
@@ -2194,8 +2189,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
     }
    ],
-   "cuota": 498.58,
-   "prob": 0.045
+   "cuota": 457.3,
+   "prob": 0.041
   },
   {
    "clave": "todo-2026-11-29-3",
@@ -2258,21 +2253,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/64.png"
     },
     {
-     "sel": "1557478|Player Fouls Committed|Maxim De Cuyper - 1",
-     "texto": "Maxim De Cuyper: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,39 por 90' (1-1-1-1-0-4)",
-     "nota": 0.864,
-     "equipo": "Brighton",
-     "lado": "L",
-     "partido": "Brighton–Newcastle",
-     "hora": "2026-11-29T15:05",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/51.png",
-     "logo_v": "https://media.api-sports.io/football/teams/34.png"
-    },
-    {
      "sel": "1557481|Away Player Shots|Evanilson - 2",
      "texto": "Evanilson: 2+ remates",
      "cuota": 1.4,
@@ -2286,6 +2266,20 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/36.png",
      "logo_v": "https://media.api-sports.io/football/teams/35.png"
+    },
+    {
+     "sel": "1557478|Away Player Shots Total|Over 9.5",
+     "texto": "Newcastle: más de 9,5 remates",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "ha superado la línea en 7 de sus últimos 8 (12-19-16-10-28-17-9-12)",
+     "nota": 0.9460000000000001,
+     "lado": "V",
+     "partido": "Brighton–Newcastle",
+     "hora": "2026-11-29T15:05",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/51.png",
+     "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
      "sel": "1557486|Home Player Shots|Thomas Meunier - 1",
@@ -2402,7 +2396,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     }
    ],
-   "cuota": 377.81,
+   "cuota": 453.9,
    "prob": 0.032
   },
   {
