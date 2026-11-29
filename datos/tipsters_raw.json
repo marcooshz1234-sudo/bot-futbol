@@ -1245,13 +1245,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47406",
-   "fecha": "2026-11-22T13:02",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-22T13:14"
-  },
-  {
    "id": "-1001468963672/47409",
    "fecha": "2026-11-22T13:04",
    "texto": "",
@@ -2727,6 +2720,13 @@
    "texto": "⏰… ¡Esto empieza en menos de 30 minutos!",
    "foto": false,
    "visto": "2026-11-29T15:58"
+  },
+  {
+   "id": "-1001468963672/47623",
+   "fecha": "2026-11-29T16:40",
+   "texto": "✅ Deportivo Más 0 tarjetas \nPendiente Córners",
+   "foto": false,
+   "visto": "2026-11-29T16:45"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -5074,36 +5074,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/101172",
-   "fecha": "2026-11-26T18:27",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-26T18:34"
-  },
-  {
-   "id": "-1001550157115/101174",
-   "fecha": "2026-11-26T18:28",
-   "texto": "🎮 PRONOSTICO GRATUITO. \n🗣 Más de 2.5 goles en el partido.\nℹ️ STAKE 3 👉 CUOTA @1.50\n🇪🇺 Europa League  ⏰ 21:00h\n🎁 Realiza tu apuesta aqui y consigue TU BONO GRATIS!\n🔞 ¡Juego con responsabilidad!",
-   "foto": false,
-   "visto": "2026-11-26T18:34"
-  },
-  {
-   "id": "-1001550157115/101175",
-   "fecha": "2026-11-26T18:29",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-26T18:34",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101175.jpg"
-  },
-  {
-   "id": "-1001550157115/101178",
-   "fecha": "2026-11-26T20:42",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-26T20:47",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101178.jpg"
-  },
-  {
    "id": "-1001550157115/101177",
    "fecha": "2026-11-26T20:42",
    "texto": "📈🤯 Se nos escapa la primera free del día y de que manera señores… Partido muy abierto, con muchas idas y venidas, incluso con goles anulados… Hoy no quiso entrar… Vamos a por más!!",
@@ -6567,6 +6537,36 @@
    "texto": "",
    "foto": false,
    "visto": "2026-11-29T16:11"
+  },
+  {
+   "id": "-1001550157115/101380",
+   "fecha": "2026-11-29T16:42",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-11-29T16:45"
+  },
+  {
+   "id": "-1001550157115/101382",
+   "fecha": "2026-11-29T16:43",
+   "texto": "🎮 PRONOSTICO GRATUITO. \n🗣 Más de 2.5 goles en el partido.\nℹ️ STAKE 3 👉 CUOTA @1.57\n🇫🇷 Ligue 1  ⏰ 17:15h\n🎁 Realiza tu apuesta aqui y consigue TU BONO GRATIS!\n🔞 ¡Juego con responsabilidad!",
+   "foto": false,
+   "visto": "2026-11-29T16:45"
+  },
+  {
+   "id": "-1001550157115/101381",
+   "fecha": "2026-11-29T16:43",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T16:45",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101381.jpg"
+  },
+  {
+   "id": "-1001550157115/101383",
+   "fecha": "2026-11-29T16:44",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T16:45",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101383.jpg"
   }
  ],
  "MisterBasquet 🏀": [
@@ -10298,21 +10298,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/44953",
-   "fecha": "2026-11-11T19:22",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-11T19:28",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_44953.jpg"
-  },
-  {
-   "id": "-1001299202120/44952",
-   "fecha": "2026-11-11T19:22",
-   "texto": "VAMOS CON UNA EN DIRECTO ⏺\n⚽️ 2ªRFEF 🍀 MyMatch Castellon B\n\nCuota inflada por los goles que meten los niños siempre 👉 Hoy lo veo más igualado !\n\n😍 En Premium ya pillamos Manacor",
-   "foto": false,
-   "visto": "2026-11-11T19:28"
-  },
-  {
    "id": "-1001299202120/44951",
    "fecha": "2026-11-11T19:22",
    "texto": "",
@@ -11790,6 +11775,21 @@
    "texto": "A cobrar en Mestalla 😬\nEse gol anulado nos puso los huevos arriba \n\n✅✅ Menos 2.5 Goles \nAtentos , viene tarde guapísima de fútbol",
    "foto": false,
    "visto": "2026-11-29T16:11"
+  },
+  {
+   "id": "-1001299202120/45166",
+   "fecha": "2026-11-29T16:39",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T16:45",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45166.jpg"
+  },
+  {
+   "id": "-1001299202120/45167",
+   "fecha": "2026-11-29T16:40",
+   "texto": "Vamos con otra ⚽️\n🍀 Más 4.5 Gol Depor - Barça ( LIVE )\n🍀 Más 1.5 Gol Celta - Villarreal\n\nArriba el MyMatch Barça lo tenemos casi pagado por si queréis cerrar 🔥🤑",
+   "foto": false,
+   "visto": "2026-11-29T16:45"
   }
  ],
  "PABLO ANALISTA": [
@@ -16265,13 +16265,6 @@
  ],
  "STAKE REAL | JB APUESTAS": [
   {
-   "id": "-1001938149766/12971",
-   "fecha": "2026-11-23T14:59",
-   "texto": "Abro plazas en breve",
-   "foto": false,
-   "visto": "2026-11-23T15:11"
-  },
-  {
    "id": "-1001938149766/12973",
    "fecha": "2026-11-23T15:00",
    "texto": "🇦🇷 STAKE 10 NEWELL @1,80 🏷\n\nQué deciros de la apuesta de hoy, es una cuota @1,80 y la veo tan segura que le estoy entrando con el 10% de mi capital. 💰\n\n¿QUÉ INCLUYE EL GRUPO?\n\n• Apuesta de mayor confianza de esta semana 📊\n\n💳 PRECIO NORMAL: 19,99€\n🎁 PRECIO LOWCOST HOY: 12,00€😳\n\n➡️ Mi mejor apuesta y del equipo que mejor se me da a precio lowcost, el que no entre hoy directamente es que no sé qué hace en el canal. 🤷🏻‍♂️\n \n💳 https://jbapuestas.tipsterpage.com/zwBwBu8c",
@@ -17762,6 +17755,14 @@
    "texto": "ÚLTIMA PLAZA Y CIERTO STAKAZO 30 ‼️‼️",
    "foto": false,
    "visto": "2026-11-29T15:25"
+  },
+  {
+   "id": "-1001938149766/13173",
+   "fecha": "2026-11-29T16:35",
+   "texto": "🔴Vamos con esta apuesta en LIVE",
+   "foto": true,
+   "visto": "2026-11-29T16:45",
+   "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13173.jpg"
   }
  ],
  "ENZO TIPSTER🇦🇷": [
@@ -21549,43 +21550,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196495",
-   "fecha": "2026-11-25T15:20",
-   "texto": "¡TENEMOS TAMBIEN JORNADA DE NBA! 🏀🇺🇸\n\nYa sabéis que esto es lo que nos está salvando cada dia, es donde mas dinero estamos ganando y es donde mas tiempo estamos dedicando a analizar 😁",
-   "foto": false,
-   "visto": "2026-11-25T15:31"
-  },
-  {
-   "id": "-1001233274610/196496",
-   "fecha": "2026-11-25T15:42",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-25T15:44"
-  },
-  {
-   "id": "-1001233274610/196497",
-   "fecha": "2026-11-25T15:56",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-25T16:04",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196497.jpg"
-  },
-  {
-   "id": "-1001233274610/196498",
-   "fecha": "2026-11-25T15:57",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-25T16:04",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196498.jpg"
-  },
-  {
-   "id": "-1001233274610/196499",
-   "fecha": "2026-11-25T16:00",
-   "texto": "¡MI STAKAZO 10 CHAMPIONS! 🏆\n\n⚽️🇪🇺 Futbol - Champions League:\n\n💶 Karim Adeyemi hace Mas 1.5 remates a puerta\n\n📃 El Barça juega contra Sabah, uno de los peores equipos de toda la competición y nisiquiera juegan hoy en su estadio. Hoy no juega Lamine y Adeyemi tiene que adueñarse de ese extremo derecho, 2 tiros a puerta contra este equipo debería ser un verde.",
-   "foto": false,
-   "visto": "2026-11-25T16:04"
-  },
-  {
    "id": "-1001233274610/196500",
    "fecha": "2026-11-25T17:03",
    "texto": "",
@@ -23030,6 +22994,44 @@
    "foto": true,
    "visto": "2026-11-29T15:46",
    "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196701.jpg"
+  },
+  {
+   "id": "-1001233274610/196704",
+   "fecha": "2026-11-29T16:40",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-11-29T16:45"
+  },
+  {
+   "id": "-1001233274610/196703",
+   "fecha": "2026-11-29T16:40",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T16:45",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196703.jpg"
+  },
+  {
+   "id": "-1001233274610/196706",
+   "fecha": "2026-11-29T16:41",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T16:45",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196706.jpg"
+  },
+  {
+   "id": "-1001233274610/196705",
+   "fecha": "2026-11-29T16:41",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T16:45",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196705.jpg"
+  },
+  {
+   "id": "-1001233274610/196707",
+   "fecha": "2026-11-29T16:43",
+   "texto": "¡EL STAKAZO 10 NBA DE LA NOCHE! 🏆\n\n🏀🇺🇸 Baloncesto - Estados Unidos, NBA:\n\n💶 Wembanyama coge 13 o mas rebotes\n\n📃 Wemby viene cumpliendo esta línea con una facilidad pasmosa. En sus últimos partidos 18 - 16 y 16 rebotes, literalmente siendo el único encargado de rebotear de todo el equipo. Hoy se enfrentan a los Celtics, una máquina de producir tiros (Tatum, George, Pritchard...) y creo que que el valor de los 13 rebotes de Wembanyama es extremadamente alto 🔝",
+   "foto": false,
+   "visto": "2026-11-29T16:45"
   }
  ],
  "Pick Maestro": [
@@ -24304,30 +24306,6 @@
   }
  ],
  "Messi apuestas": [
-  {
-   "id": "-1004443249454/1853",
-   "fecha": "2026-11-28T08:40",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-28T08:48",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_1853.jpg"
-  },
-  {
-   "id": "-1004443249454/1856",
-   "fecha": "2026-11-28T08:43",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/h9lRz",
-   "foto": true,
-   "visto": "2026-11-28T08:48",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_1856.jpg"
-  },
-  {
-   "id": "-1004443249454/1855",
-   "fecha": "2026-11-28T08:43",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-28T08:48",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_1855.jpg"
-  },
   {
    "id": "-1004443249454/1857",
    "fecha": "2026-11-28T14:53",
@@ -25880,6 +25858,30 @@
    "texto": "2 mas negro",
    "foto": false,
    "visto": "2026-11-29T16:21"
+  },
+  {
+   "id": "-1004443249454/2058",
+   "fecha": "2026-11-29T16:36",
+   "texto": "La\nBomba que era esto",
+   "foto": true,
+   "visto": "2026-11-29T16:45",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2058.jpg"
+  },
+  {
+   "id": "-1004443249454/2060",
+   "fecha": "2026-11-29T16:44",
+   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/hDwDh",
+   "foto": true,
+   "visto": "2026-11-29T16:45",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2060.jpg"
+  },
+  {
+   "id": "-1004443249454/2059",
+   "fecha": "2026-11-29T16:44",
+   "texto": "Bombazo",
+   "foto": true,
+   "visto": "2026-11-29T16:45",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2059.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
