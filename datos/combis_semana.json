@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-29",
- "generado": "2026-11-29T13:29+01:00",
+ "generado": "2026-11-29T14:04+01:00",
  "rango": [
   "2026-11-29",
   "2026-12-02"
@@ -187,50 +187,6 @@
   }
  ],
  "equipos": [
-  {
-   "equipo": "Osasuna",
-   "liga": "LaLiga",
-   "partido": "Valencia–Osasuna",
-   "hora": "2026-11-29T14:00",
-   "logo": "https://media.api-sports.io/football/teams/727.png",
-   "patas": [
-    {
-     "sel": "1570472|Player Fouls Committed|Abel Bretones - 1",
-     "texto": "Abel Bretones: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,17 por 90' (1-1-1-1-2-1)",
-     "nota": 1.04,
-     "equipo": "Osasuna",
-     "lado": "V",
-     "partido": "Valencia–Osasuna",
-     "hora": "2026-11-29T14:00"
-    },
-    {
-     "sel": "1570472|Away Player Shots|Lucas Torro - 1",
-     "texto": "Lucas Torro: 1+ remate",
-     "cuota": 1.57,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 1,64 por 90' (1-0-1-1-5)",
-     "nota": 0.8502500000000002,
-     "equipo": "Osasuna",
-     "lado": "V",
-     "partido": "Valencia–Osasuna",
-     "hora": "2026-11-29T14:00"
-    },
-    {
-     "sel": "1570472|Double Chance|Draw/Away",
-     "texto": "Osasuna o empate",
-     "cuota": 1.67,
-     "p": 0.683,
-     "dato": "Osasuna: DVDDD en sus últimos 5",
-     "nota": 0.7196410930320893,
-     "partido": "Valencia–Osasuna",
-     "hora": "2026-11-29T14:00"
-    }
-   ],
-   "cuota": 3.93
-  },
   {
    "equipo": "Celta Vigo",
    "liga": "LaLiga",
@@ -1130,21 +1086,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570472|Player Fouls Committed|Abel Bretones - 1",
-     "texto": "Abel Bretones: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,17 por 90' (1-1-1-1-2-1)",
-     "nota": 1.04,
-     "equipo": "Osasuna",
-     "lado": "V",
-     "partido": "Valencia–Osasuna",
-     "hora": "2026-11-29T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/532.png",
-     "logo_v": "https://media.api-sports.io/football/teams/727.png"
-    },
-    {
      "sel": "1550213|Player Fouls Committed|Kevin De Bruyne - 1",
      "texto": "Kevin De Bruyne: comete 1+ falta",
      "cuota": 1.53,
@@ -1276,6 +1217,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
+     "sel": "1575232|Away Player Shots Total|Over 12.5",
+     "texto": "FC Augsburg: más de 12,5 remates",
+     "cuota": 1.8,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (7-12-29-25-19-15-13-22)",
+     "nota": 0.7699999999999999,
+     "lado": "V",
+     "partido": "1899 Hoffenheim–FC Augsburg",
+     "hora": "2026-11-29T17:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/167.png",
+     "logo_v": "https://media.api-sports.io/football/teams/170.png"
+    },
+    {
      "sel": "1550207|Away Player Shots|Samuele Birindelli - 1",
      "texto": "Samuele Birindelli: 1+ remate",
      "cuota": 1.5,
@@ -1332,26 +1287,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
     }
    ],
-   "cuota": 440.19,
-   "prob": 0.06
+   "cuota": 528.22,
+   "prob": 0.048
   },
   {
    "patas": [
-    {
-     "sel": "1570472|Player Fouls Committed|Abel Bretones - 1",
-     "texto": "Abel Bretones: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,17 por 90' (1-1-1-1-2-1)",
-     "nota": 1.04,
-     "equipo": "Osasuna",
-     "lado": "V",
-     "partido": "Valencia–Osasuna",
-     "hora": "2026-11-29T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/532.png",
-     "logo_v": "https://media.api-sports.io/football/teams/727.png"
-    },
     {
      "sel": "1550213|Player Fouls Committed|Kevin De Bruyne - 1",
      "texto": "Kevin De Bruyne: comete 1+ falta",
@@ -1366,6 +1306,21 @@
      "liga": "Serie A",
      "logo_l": "https://media.api-sports.io/football/teams/488.png",
      "logo_v": "https://media.api-sports.io/football/teams/492.png"
+    },
+    {
+     "sel": "1557481|Player Fouls Committed|Adam Smith - 1",
+     "texto": "Adam Smith: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (1-1-2-2-1-0)",
+     "nota": 0.9000000000000001,
+     "equipo": "Bournemouth",
+     "lado": "V",
+     "partido": "Fulham–Bournemouth",
+     "hora": "2026-11-29T15:05",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/36.png",
+     "logo_v": "https://media.api-sports.io/football/teams/35.png"
     },
     {
      "sel": "1575233|Away Player Shots|Brajan Gruda - 2",
@@ -1472,7 +1427,7 @@
     }
    ],
    "cuota": 35.3,
-   "prob": 0.263,
+   "prob": 0.239,
    "clave": "dia-2026-11-29-a",
    "titulo": "📅 La del domingo · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -1493,21 +1448,6 @@
      "logo_l": "https://media.api-sports.io/football/teams/108.png",
      "logo_v": "https://media.api-sports.io/football/teams/81.png",
      "solo_todo": true
-    },
-    {
-     "sel": "1557481|Player Fouls Committed|Adam Smith - 1",
-     "texto": "Adam Smith: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (1-1-2-2-1-0)",
-     "nota": 0.9000000000000001,
-     "equipo": "Bournemouth",
-     "lado": "V",
-     "partido": "Fulham–Bournemouth",
-     "hora": "2026-11-29T15:05",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/36.png",
-     "logo_v": "https://media.api-sports.io/football/teams/35.png"
     },
     {
      "sel": "1557478|Player Fouls Committed|Maxim De Cuyper - 1",
@@ -1585,6 +1525,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
+     "sel": "1570464|Player Fouls Committed|Alvaro Nunez - 1",
+     "texto": "Alvaro Nunez: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,04 por 90' (1-1-1-1-1)",
+     "nota": 1.04,
+     "equipo": "Celta Vigo",
+     "lado": "L",
+     "partido": "Celta Vigo–Villarreal",
+     "hora": "2026-11-29T18:30",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/538.png",
+     "logo_v": "https://media.api-sports.io/football/teams/533.png"
+    },
+    {
      "sel": "1552833|Goals Over/Under First Half|Over 0.5",
      "texto": "Gol en la 1ª parte",
      "cuota": 1.4,
@@ -1613,7 +1568,7 @@
     }
    ],
    "cuota": 31.84,
-   "prob": 0.071,
+   "prob": 0.078,
    "clave": "dia-2026-11-29-b",
    "titulo": "📅 La del domingo · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -1754,21 +1709,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570472|Away Player Shots|Lucas Torro - 1",
-     "texto": "Lucas Torro: 1+ remate",
-     "cuota": 1.57,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 1,64 por 90' (1-0-1-1-5)",
-     "nota": 0.8502500000000002,
-     "equipo": "Osasuna",
-     "lado": "V",
-     "partido": "Valencia–Osasuna",
-     "hora": "2026-11-29T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/532.png",
-     "logo_v": "https://media.api-sports.io/football/teams/727.png"
-    },
-    {
      "sel": "1550213|Home Player Shots|Darryl Bakola - 1",
      "texto": "Darryl Bakola: 1+ remate",
      "cuota": 1.8,
@@ -1829,6 +1769,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
+     "sel": "1557486|Away Player Shots Total|Over 12.5",
+     "texto": "Tottenham: más de 12,5 remates",
+     "cuota": 1.8,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (17-20-12-16-15-34-7-18)",
+     "nota": 0.7699999999999999,
+     "lado": "V",
+     "partido": "Sunderland–Tottenham",
+     "hora": "2026-11-29T15:05",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/746.png",
+     "logo_v": "https://media.api-sports.io/football/teams/47.png"
+    },
+    {
      "sel": "1575233|Double Chance|Home/Draw",
      "texto": "SC Freiburg o empate",
      "cuota": 1.53,
@@ -1886,13 +1840,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
-     "sel": "1575232|Away Player Shots Total|Over 12.5",
-     "texto": "FC Augsburg: más de 12,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (7-12-29-25-19-15-13-22)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
+     "sel": "1575232|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.5,
+     "p": 0.804,
+     "dato": "3,0 goles de media en las segundas partes de los dos",
+     "nota": 0.9066834288232388,
      "partido": "1899 Hoffenheim–FC Augsburg",
      "hora": "2026-11-29T17:30",
      "liga": "Bundesliga",
@@ -1956,8 +1909,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
     }
    ],
-   "cuota": 474.72,
-   "prob": 0.044
+   "cuota": 453.55,
+   "prob": 0.046
   },
   {
    "clave": "todo-2026-11-29-3",
@@ -1965,19 +1918,6 @@
    "expl": "Una pata de cada partido del domingo 29 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1570472|Goals Over/Under|Over 1.5",
-     "texto": "Más de 1,5 goles",
-     "cuota": 1.4,
-     "p": 0.717,
-     "dato": "más de 1,5 goles en el 57% y el 100% de sus partidos",
-     "nota": 0.6989950084096318,
-     "partido": "Valencia–Osasuna",
-     "hora": "2026-11-29T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/532.png",
-     "logo_v": "https://media.api-sports.io/football/teams/727.png"
-    },
     {
      "sel": "1550213|Player Fouls Committed|Kevin De Bruyne - 1",
      "texto": "Kevin De Bruyne: comete 1+ falta",
@@ -2009,6 +1949,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/35.png"
     },
     {
+     "sel": "1557486|Away Player Shots|Omar Marmoush - 2",
+     "texto": "Omar Marmoush: 2+ remates",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 2,66 por 90' (3-0-2-3-4-2)",
+     "nota": 0.84,
+     "equipo": "Tottenham",
+     "lado": "V",
+     "partido": "Sunderland–Tottenham",
+     "hora": "2026-11-29T15:05",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/746.png",
+     "logo_v": "https://media.api-sports.io/football/teams/47.png"
+    },
+    {
      "sel": "1557479|Player Fouls Committed|Oscar Mingueza - 1",
      "texto": "Oscar Mingueza: comete 1+ falta",
      "cuota": 1.62,
@@ -2035,20 +1990,6 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/51.png",
      "logo_v": "https://media.api-sports.io/football/teams/34.png"
-    },
-    {
-     "sel": "1557486|Away Player Shots Total|Over 12.5",
-     "texto": "Tottenham: más de 12,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (17-20-12-16-15-34-7-18)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Sunderland–Tottenham",
-     "hora": "2026-11-29T15:05",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/746.png",
-     "logo_v": "https://media.api-sports.io/football/teams/47.png"
     },
     {
      "sel": "1575233|Away Player Shots|Brajan Gruda - 2",
@@ -2095,32 +2036,31 @@
      "logo_v": "https://media.api-sports.io/football/teams/94.png"
     },
     {
-     "sel": "1557477|Player Fouls Committed|Ezri Konsa - 1",
-     "texto": "Ezri Konsa: comete 1+ falta",
+     "sel": "1575232|Both Teams Score|Yes",
+     "texto": "Ambos marcan (1899 Hoffenheim–FC Augsburg)",
+     "cuota": 1.33,
+     "p": 0.753,
+     "dato": "marcan los dos en el 75% y el 83% de sus partidos",
+     "nota": 0.753,
+     "partido": "1899 Hoffenheim–FC Augsburg",
+     "hora": "2026-11-29T17:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/167.png",
+     "logo_v": "https://media.api-sports.io/football/teams/170.png",
+     "solo_todo": true
+    },
+    {
+     "sel": "1557477|Shots.1x2|Home",
+     "texto": "Arsenal remata más que el rival",
      "cuota": 1.67,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (2-1-1-1-2-1)",
-     "nota": 1.0808,
-     "equipo": "Arsenal",
-     "lado": "L",
+     "p": 0.737,
+     "dato": "14,9 remates de Arsenal contra 11,2 del rival",
+     "nota": 0.8190233394208453,
      "partido": "Arsenal–Manchester City",
      "hora": "2026-11-29T17:30",
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/42.png",
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    },
-    {
-     "sel": "1575232|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.5,
-     "p": 0.804,
-     "dato": "3,0 goles de media en las segundas partes de los dos",
-     "nota": 0.9066834288232388,
-     "partido": "1899 Hoffenheim–FC Augsburg",
-     "hora": "2026-11-29T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png"
     },
     {
      "sel": "1550207|Total - Away|Over 0.5",
@@ -2149,6 +2089,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
+     "sel": "1575230|Away Corners Over/Under|Over 3.5",
+     "texto": "Bayer Leverkusen: más de 3,5 córners",
+     "cuota": 1.67,
+     "p": 0.698,
+     "dato": "Bayer Leverkusen saca 5,9 córners y el rival concede 3,6",
+     "nota": 0.7470399544561573,
+     "partido": "Borussia Dortmund–Bayer Leverkusen",
+     "hora": "2026-11-29T19:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/165.png",
+     "logo_v": "https://media.api-sports.io/football/teams/168.png"
+    },
+    {
      "sel": "1550209|Player Fouls Committed|Jacobo Ramon - 1",
      "texto": "Jacobo Ramon: comete 1+ falta",
      "cuota": 1.67,
@@ -2164,8 +2117,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
     }
    ],
-   "cuota": 991.01,
-   "prob": 0.034
+   "cuota": 815.23,
+   "prob": 0.029
   },
   {
    "clave": "todo-2026-12-02",
