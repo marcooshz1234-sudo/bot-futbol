@@ -4157,14 +4157,14 @@
   },
   "2026-11-29": {
     "dia": "2026-11-29",
-    "total": 18,
+    "total": 19,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 18,
+      "pendiente": 19,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 18
+      "sin_resolver": 19
     },
     "combis": [
       {
@@ -4274,13 +4274,19 @@
         "titulo": "Gana el Brighton",
         "estado": "pendiente",
         "cuota": 1.55
+      },
+      {
+        "id": "2026-11-29-loca-th-1300-escudos",
+        "titulo": "🔥 COMBI ARSENAL – MANCHESTER CITY 🔥",
+        "estado": "pendiente",
+        "cuota": 9.53
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 65
+      "total": 70
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38 · pendiente\n⏳ ⏰ TODO A LAS 15:05 ⏰ · 4,57 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 12,27 · pendiente\n⏳ 💥 COMBI UDINESE – FIORENTINA 💥 · 4,34 · pendiente\n⏳ 🎰 COMBI x52,07 🎰 · 52,07 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs FC AUGSBURG 🎯 · 17,82 · pendiente\n⏳ Deportivo La Coruna marca · 1,50 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ 💥 COMBI CRYSTAL PALACE – HULL CITY 💥 · 3,64 · pendiente\n⏳ Osasuna marca · 1,50 · pendiente\n⏳ Gana el Brighton · 1,55 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 18 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38 · pendiente\n⏳ ⏰ TODO A LAS 15:05 ⏰ · 4,57 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 12,27 · pendiente\n⏳ 💥 COMBI UDINESE – FIORENTINA 💥 · 4,34 · pendiente\n⏳ 🎰 COMBI x52,07 🎰 · 52,07 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs FC AUGSBURG 🎯 · 17,82 · pendiente\n⏳ Deportivo La Coruna marca · 1,50 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ 💥 COMBI CRYSTAL PALACE – HULL CITY 💥 · 3,64 · pendiente\n⏳ Osasuna marca · 1,50 · pendiente\n⏳ Gana el Brighton · 1,55 · pendiente\n⏳ 🔥 COMBI ARSENAL – MANCHESTER CITY 🔥 · 9,53 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 19 sin resolver"
   }
 }
