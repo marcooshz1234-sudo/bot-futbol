@@ -1,8 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-05-marcos-dieces-anderlecht|1636337|Match Winner|Away|Evanilson",
-  "clave|2026-11-05-marcos-dieces-braga-empate|1636319|Match Winner|Home|Carlos Soler",
-  "clave|2026-11-05-marcos-dieces-braga-empate|1636319|Match Winner|Home|L. Sučić",
   "clave|2026-11-05-marcos-dieces-braga-empate|1636448|Match Winner|Away|J. Brandt",
   "clave|2026-11-05-marcos-dieces-braga-empate|1636456|Match Winner|Home|L. Camara",
   "clave|2026-11-05-marcos-dieces-favoritos|1636208|Match Winner|Home|C. Pulišić",
@@ -478,7 +475,9 @@
   "clave|2026-11-28-pick-seguro|1570469|Total - Home|Over 0.5|Carlos Dotor",
   "clave|2026-11-28-picks-manana|1570469|Away Player Shots|Nico Williams - 2|Robert Navarro",
   "clave|2026-11-29-combi-tres|1550213|Total - Home|Over 0.5|D. Bakola",
+  "clave|2026-11-29-combi-tres|1570465|Total - Home|Over 0.5|Mario Soriano",
   "clave|2026-11-29-escalera|1550213|Total - Home|Over 0.5|D. Bakola",
+  "clave|2026-11-29-ganadores-laliga|1570465|Match Winner|Away|Fermín",
   "clave|2026-11-29-ganadores-laliga|1570472|Match Winner|Home|A. Danjuma",
   "clave|2026-11-29-ganadores-premier|1557479|Match Winner|Home|J. Mateta",
   "clave|2026-11-29-loca-th-0600-hora|1557478|Away Player Shots|Harvey Barnes - 2|J. Murphy",
@@ -486,6 +485,7 @@
   "clave|2026-11-29-loca-th-0800-escudos|1550215|Home Player Shots|Jurgen Ekkelenkamp - 2|K. Davis",
   "clave|2026-11-29-loca-th-noche-2330-escudos|1575233|Home Player Shots|Igor Matanovic - 3|V. Grifo",
   "clave|2026-11-29-pick-extra-osasuna|1570472|Total - Away|Over 0.5|Rubén García",
+  "clave|2026-11-29-pick-seguro|1570465|Total - Home|Over 0.5|Mario Soriano",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -6389,10 +6389,150 @@
    }
   },
   "1570465": {
-   "hora": "2026-11-29T15:36:00.540365+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-29T15:46:08.437777+01:00",
+   "xi": [
+    "Leo Román",
+    "Adrià Alti",
+    "Miguel Loureiro",
+    "J. Giménez",
+    "David Mella",
+    "L. Amatucci",
+    "Marc Casadó",
+    "Peke",
+    "G. Quagliata",
+    "B. Nsongo",
+    "P. Aubameyang",
+    "Joan García",
+    "Eric García",
+    "Pau Cubarsí Paredes",
+    "Gerard Martín",
+    "João Cancelo",
+    "Pedri",
+    "F. de Jong",
+    "Dani Olmo",
+    "Lamine Yamal",
+    "Raphinha",
+    "A. Gordon"
+   ],
+   "banquillo": [
+    "Jonathan Asp Jensen",
+    "L. Noubi",
+    "Riki Rodríguez",
+    "Mario Soriano",
+    "Adama Traoré",
+    "Diego Villares",
+    "Arnau Comas",
+    "Luismi Cruz",
+    "Z. Eddahchouri",
+    "Angeliño",
+    "Álvaro Fernández",
+    "Ximo Navarro",
+    "W. Szczęsny",
+    "Rodri",
+    "D. Livaković",
+    "J. Koundé",
+    "O. Goren",
+    "Gavi",
+    "Gabriel Jesus",
+    "B. Farinas",
+    "A. Christensen",
+    "A. Campos",
+    "K. Adeyemi"
+   ],
+   "equipos": {
+    "544": [
+     {
+      "n": "Leo Román",
+      "pos": "G"
+     },
+     {
+      "n": "Adrià Alti",
+      "pos": "D"
+     },
+     {
+      "n": "Miguel Loureiro",
+      "pos": "D"
+     },
+     {
+      "n": "J. Giménez",
+      "pos": "D"
+     },
+     {
+      "n": "David Mella",
+      "pos": "M"
+     },
+     {
+      "n": "L. Amatucci",
+      "pos": "M"
+     },
+     {
+      "n": "Marc Casadó",
+      "pos": "M"
+     },
+     {
+      "n": "Peke",
+      "pos": "M"
+     },
+     {
+      "n": "G. Quagliata",
+      "pos": "M"
+     },
+     {
+      "n": "B. Nsongo",
+      "pos": "F"
+     },
+     {
+      "n": "P. Aubameyang",
+      "pos": "F"
+     }
+    ],
+    "529": [
+     {
+      "n": "Joan García",
+      "pos": "G"
+     },
+     {
+      "n": "Eric García",
+      "pos": "D"
+     },
+     {
+      "n": "Pau Cubarsí Paredes",
+      "pos": "D"
+     },
+     {
+      "n": "Gerard Martín",
+      "pos": "D"
+     },
+     {
+      "n": "João Cancelo",
+      "pos": "D"
+     },
+     {
+      "n": "Pedri",
+      "pos": "M"
+     },
+     {
+      "n": "F. de Jong",
+      "pos": "M"
+     },
+     {
+      "n": "Dani Olmo",
+      "pos": "M"
+     },
+     {
+      "n": "Lamine Yamal",
+      "pos": "F"
+     },
+     {
+      "n": "Raphinha",
+      "pos": "F"
+     },
+     {
+      "n": "A. Gordon",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1552836": {
    "hora": "2026-11-29T15:40:54.627095+01:00",

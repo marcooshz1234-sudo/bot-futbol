@@ -85,15 +85,15 @@
    "edad_h": 0.0
   },
   {
-   "local": "Almeria",
-   "visitante": "Sporting Gijon",
-   "inicio": "2026-11-29T21:00",
-   "texto": "Ambos marcan en Almeria–Sporting Gijon",
-   "cuota": 1.8,
-   "justa": 1.77,
-   "ev": 0.016,
+   "local": "Lyon",
+   "visitante": "Monaco",
+   "inicio": "2026-11-29T20:45",
+   "texto": "Ambos marcan en Lyon–Monaco",
+   "cuota": 1.75,
+   "justa": 1.74,
+   "ev": 0.008,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 7.4
   },
   {
    "local": "1899 Hoffenheim",
@@ -107,52 +107,30 @@
    "edad_h": 0.0
   },
   {
-   "local": "GIL Vicente",
-   "visitante": "Estoril",
-   "inicio": "2026-11-29T19:00",
-   "texto": "Gana el GIL Vicente",
-   "cuota": 1.8,
-   "justa": 1.81,
-   "ev": -0.003,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Lyon",
-   "visitante": "Monaco",
-   "inicio": "2026-11-29T20:45",
-   "texto": "Ambos marcan en Lyon–Monaco",
-   "cuota": 1.67,
-   "justa": 1.68,
-   "ev": -0.007,
-   "fuente": "las otras casas",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Almeria",
-   "visitante": "Sporting Gijon",
-   "inicio": "2026-11-29T21:00",
-   "texto": "Más de 1,5 goles en la 2ª parte del Almeria–Sporting Gijon",
-   "cuota": 1.91,
-   "justa": 1.93,
-   "ev": -0.009,
-   "fuente": "las otras casas",
-   "edad_h": 0.3
-  },
-  {
    "local": "Lyon",
    "visitante": "Monaco",
    "inicio": "2026-11-29T20:45",
    "texto": "Lyon marca 2 o más",
-   "cuota": 2.1,
-   "justa": 2.14,
-   "ev": -0.018,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "cuota": 2.2,
+   "justa": 2.21,
+   "ev": -0.006,
+   "fuente": "las otras casas",
+   "edad_h": 7.4
+  },
+  {
+   "local": "Real Sociedad",
+   "visitante": "Sevilla",
+   "inicio": "2026-11-29T21:00",
+   "texto": "Sevilla o empate",
+   "cuota": 1.8,
+   "justa": 1.81,
+   "ev": -0.007,
+   "fuente": "las otras casas",
+   "edad_h": 7.4
   }
  ],
  "ultima": {
-  "hora": "2026-11-29T15:26",
+  "hora": "2026-11-29T15:47",
   "revisadas": 0,
   "mejor": null
  },
