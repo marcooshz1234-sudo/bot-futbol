@@ -2882,5 +2882,50 @@
     ],
     "nota": "29/11 13:10 Marcos: «sí» a cambiar Celta o empate y Sunderland marca por estos",
     "texto": "Otro que nos gusta 🔥\n\n🇫🇷 Toulouse – Rennes · 17:15\n\n🍀 Tamari: 2+ remates @1,44\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 2,82 remates por 90 minutos.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀"
+  },
+  {
+    "id": "2026-11-29-pick-tip-1",
+    "fecha": "2026-11-29T13:46",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n📋 Números en la mano antes de meterla\n\n🍀 Barcelona gana la 1ª parte @1,60\n\n⚽ Deportivo La Coruña – Barcelona · hoy 16:15\n\n👨‍💻 El Barça suele salir fuerte y marca pronto fuera de casa\n👨‍💻 Mucha diferencia de plantilla para ir por delante al descanso",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-11-29-pick-tip-2",
+    "fecha": "2026-11-29T13:46",
+    "texto": "Este nos encanta para hoy 🔥\n🧠 Esta va con cabeza: analizada\n\n🍀 Ambos marcan: Sí @1,56\n\n⚽ Arsenal – Manchester City · hoy 17:30\n\n👨‍💻 Dos ataques de primer nivel que generan ocasiones contra cualquiera\n👨‍💻 En un partido grande ninguno se va a encerrar del todo",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-11-29-pick-tip-3",
+    "fecha": "2026-11-29T13:46",
+    "texto": "Este nos encanta para hoy 🔥\n📊 Con datos detrás, nada de corazonadas\n\n🍀 Crear apuesta: Depor +2 córners y +0 tarjetas @1,66\n\n⚽ Deportivo La Coruña – Barcelona · hoy 16:15\n\n👨‍💻 El Depor en casa ante un rival superior tendrá que defender mucho y verá alguna amarilla casi seguro\n👨‍💻 Con Riazor detrás buscará llegar arriba y sacar algún córner",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   }
 ]

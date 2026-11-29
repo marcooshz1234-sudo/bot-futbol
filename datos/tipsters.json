@@ -5537,5 +5537,80 @@
    "cuota_bet365": 1.7,
    "prob_cuota": 0.513
   }
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/47618",
+  "dia": "2026-11-29",
+  "hora": "16:15",
+  "local": "Deportivo La Coruña",
+  "visitante": "Barcelona",
+  "texto": "Crear apuesta: Depor +2 córners y +0 tarjetas",
+  "mercado": "Crear apuesta",
+  "opcion": "Depor más de 2 córners + Depor más de 0 tarjetas",
+  "cuota": 1.66,
+  "stake": null,
+  "combinada": "perez-47618",
+  "argumento": [
+   "El Depor en casa ante un rival superior tendrá que defender mucho y verá alguna amarilla casi seguro",
+   "Con Riazor detrás buscará llegar arriba y sacar algún córner"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "MAX ANALISTA",
+  "fuente": "-1002181392017/15651",
+  "dia": "2026-11-29",
+  "hora": "16:15",
+  "local": "Deportivo La Coruña",
+  "visitante": "Barcelona",
+  "texto": "Barcelona gana la 1ª parte",
+  "mercado": "First Half Winner",
+  "opcion": "Away",
+  "cuota": 1.6,
+  "stake": null,
+  "argumento": [
+   "El Barça suele salir fuerte y marca pronto fuera de casa",
+   "Mucha diferencia de plantilla para ir por delante al descanso"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TipsPro",
+  "fuente": "-1001262785423/10243",
+  "dia": "2026-11-29",
+  "hora": "17:30",
+  "local": "Arsenal",
+  "visitante": "Manchester City",
+  "texto": "Ambos marcan: Sí",
+  "mercado": "Both Teams Score",
+  "opcion": "Yes",
+  "cuota": 1.56,
+  "stake": null,
+  "argumento": [
+   "Dos ataques de primer nivel que generan ocasiones contra cualquiera",
+   "En un partido grande ninguno se va a encerrar del todo"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5249",
+  "dia": "2026-11-29",
+  "hora": "16:15",
+  "local": "Deportivo La Coruña",
+  "visitante": "Barcelona",
+  "texto": "Crear apuesta (aumentada): ambos marcan, Barça marca en las dos partes, Aubameyang 1+ tiro a puerta, Gordon 1+ tiro a puerta, Quagliata 2+ faltas",
+  "mercado": "Crear apuesta",
+  "opcion": "Ambos marcan + Barça marca en ambas mitades + Aubameyang 1+ tiro a puerta + Gordon 1+ tiro a puerta + Quagliata 2+ faltas",
+  "cuota": 7.0,
+  "stake": null,
+  "combinada": "oc-5249",
+  "argumento": [
+   "La defensa del Barça llega con ausencias y al Depor en casa le cuesta poco marcar",
+   "El Barça mete muchos goles fuera y suele hacerlo en las dos partes",
+   "Quagliata tendrá que frenar a Lamine, así que lo normal es que haga faltas"
+  ],
+  "argumento_propio": true
  }
 ]
