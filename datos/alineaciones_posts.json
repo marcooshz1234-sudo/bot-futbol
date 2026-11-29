@@ -6958,10 +6958,150 @@
    }
   },
   "1550207": {
-   "hora": "2026-11-29T17:23:37.010426+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-29T17:34:57.434919+01:00",
+   "xi": [
+    "M. Svilar",
+    "L. Balerdi",
+    "E. Ndicka",
+    "Hermoso",
+    "E. Lulli",
+    "B. Cristante",
+    "M. Koné",
+    "Wesley",
+    "M. Soulé",
+    "Rodrigo Mora",
+    "D. Malen",
+    "D. Thiam",
+    "E. Kouadio",
+    "S. Goglichidze",
+    "A. Carboni",
+    "S. Birindelli",
+    "L. Colombo",
+    "M. Pessina",
+    "Ricardo Mangas",
+    "Dany Mota",
+    "Jay Robinson",
+    "Gustavo Varela"
+   ],
+   "banquillo": [
+    "N. Pisilli",
+    "S. Castro",
+    "G. De Marzi",
+    "M. de Roon",
+    "P. Dybala",
+    "D. Ghilardi",
+    "P. Gollini",
+    "K. Koulierakis",
+    "G. Mancini",
+    "N. Molina",
+    "A. Colpani",
+    "P. Cutrone",
+    "L. Lucchesi",
+    "M. Mout",
+    "M. Ondoa",
+    "A. Strajnar",
+    "N. Törnqvist",
+    "I. Touré",
+    "E. Zeballos",
+    "J. Ziółkowski",
+    "E. Akinsanmiro",
+    "V. Antov",
+    "A. Bakoune"
+   ],
+   "equipos": {
+    "497": [
+     {
+      "n": "M. Svilar",
+      "pos": "G"
+     },
+     {
+      "n": "L. Balerdi",
+      "pos": "D"
+     },
+     {
+      "n": "E. Ndicka",
+      "pos": "D"
+     },
+     {
+      "n": "Hermoso",
+      "pos": "D"
+     },
+     {
+      "n": "E. Lulli",
+      "pos": "M"
+     },
+     {
+      "n": "B. Cristante",
+      "pos": "M"
+     },
+     {
+      "n": "M. Koné",
+      "pos": "M"
+     },
+     {
+      "n": "Wesley",
+      "pos": "M"
+     },
+     {
+      "n": "M. Soulé",
+      "pos": "M"
+     },
+     {
+      "n": "Rodrigo Mora",
+      "pos": "M"
+     },
+     {
+      "n": "D. Malen",
+      "pos": "F"
+     }
+    ],
+    "1579": [
+     {
+      "n": "D. Thiam",
+      "pos": "G"
+     },
+     {
+      "n": "E. Kouadio",
+      "pos": "D"
+     },
+     {
+      "n": "S. Goglichidze",
+      "pos": "D"
+     },
+     {
+      "n": "A. Carboni",
+      "pos": "D"
+     },
+     {
+      "n": "S. Birindelli",
+      "pos": "M"
+     },
+     {
+      "n": "L. Colombo",
+      "pos": "M"
+     },
+     {
+      "n": "M. Pessina",
+      "pos": "M"
+     },
+     {
+      "n": "Ricardo Mangas",
+      "pos": "M"
+     },
+     {
+      "n": "Dany Mota",
+      "pos": "M"
+     },
+     {
+      "n": "Jay Robinson",
+      "pos": "M"
+     },
+     {
+      "n": "Gustavo Varela",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570464": {
    "hora": "2026-11-29T17:29:34.735423+01:00",
