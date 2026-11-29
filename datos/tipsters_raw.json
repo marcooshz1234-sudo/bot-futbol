@@ -24445,14 +24445,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/1942",
-   "fecha": "2026-11-28T20:11",
-   "texto": "Yo esta la cashie pero esta a un tiro del de abajo",
-   "foto": true,
-   "visto": "2026-11-28T20:18",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_1942.jpg"
-  },
-  {
    "id": "-1004443249454/1943",
    "fecha": "2026-11-28T20:12",
    "texto": "Que ses verde porfavor",
@@ -26028,6 +26020,14 @@
    "foto": true,
    "visto": "2026-11-29T21:54",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2144.jpg"
+  },
+  {
+   "id": "-1004443249454/2145",
+   "fecha": "2026-11-29T21:59",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T22:05",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2145.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
