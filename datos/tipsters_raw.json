@@ -11795,20 +11795,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16497",
-   "fecha": "2026-11-20T01:37",
-   "texto": "ÚLTIMAS EDICIONES 111/120 ✅\n\n13/13 EN NOVIEMBRE ✅",
-   "foto": false,
-   "visto": "2026-11-20T01:46"
-  },
-  {
-   "id": "-1001393609245/16499",
-   "fecha": "2026-11-20T02:04",
-   "texto": "YA EN DIRECTO EN TWITCH 🎮\n\nA VIBRAR LA GRATUITAAAAAAA\n\nhttps://www.twitch.tv/pabloanalista",
-   "foto": false,
-   "visto": "2026-11-20T02:20"
-  },
-  {
    "id": "-1001393609245/16498",
    "fecha": "2026-11-20T02:04",
    "texto": "",
@@ -13280,6 +13266,21 @@
    "texto": "",
    "foto": false,
    "visto": "2026-11-28T23:57"
+  },
+  {
+   "id": "-1001393609245/16701",
+   "fecha": "2026-11-29T03:44",
+   "texto": "✅",
+   "foto": false,
+   "visto": "2026-11-29T03:51"
+  },
+  {
+   "id": "-1001393609245/16702",
+   "fecha": "2026-11-29T03:45",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T03:51",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16702.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -21428,21 +21429,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196481",
-   "fecha": "2026-11-25T11:55",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-25T12:04"
-  },
-  {
-   "id": "-1001233274610/196480",
-   "fecha": "2026-11-25T11:55",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-25T12:04",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196480.jpg"
-  },
-  {
    "id": "-1001233274610/196483",
    "fecha": "2026-11-25T11:57",
    "texto": "",
@@ -22910,6 +22896,21 @@
    "texto": "Se viene.",
    "foto": false,
    "visto": "2026-11-29T03:25"
+  },
+  {
+   "id": "-1001233274610/196688",
+   "fecha": "2026-11-29T03:45",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T03:51",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196688.jpg"
+  },
+  {
+   "id": "-1001233274610/196689",
+   "fecha": "2026-11-29T03:46",
+   "texto": "¡CUOTÓN 3.00 NBA ACERTADO! 🏆✅\n\n👑 Soy el mejor en la NBA, esto está siendo una auténtica barbaridad. Estamos todavía en el 3er Cuarto y Zubac lleva ya 14 rebotes... 😅✅\n\n👀 Ganar mas fácil es imposible 🤷‍♂️",
+   "foto": false,
+   "visto": "2026-11-29T03:51"
   }
  ],
  "Pick Maestro": [
@@ -26371,6 +26372,30 @@
    "texto": "PROBAMOS CON ESTA ESCALERA🪜⬇️\n\nhttps://www.threads.com/share/BBVRtEo14Z",
    "foto": false,
    "visto": "2026-11-29T01:23"
+  },
+  {
+   "id": "-1002685171001/11212",
+   "fecha": "2026-11-29T03:50",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T03:51",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11212.jpg"
+  },
+  {
+   "id": "-1002685171001/11211",
+   "fecha": "2026-11-29T03:50",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T03:51",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11211.jpg"
+  },
+  {
+   "id": "-1002685171001/11210",
+   "fecha": "2026-11-29T03:50",
+   "texto": "🪜✅✅✅\n\nhttps://www.threads.com/share/BAU5K3p8yA",
+   "foto": true,
+   "visto": "2026-11-29T03:51",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11210.jpg"
   }
  ]
 }
