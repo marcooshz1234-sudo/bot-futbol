@@ -18956,7 +18956,7 @@
       3.9,
       2.3,
       1.91,
-      2.5,
+      2.38,
       2.0,
       2.62
     ],
@@ -18970,7 +18970,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": true,
-    "cuotas_revisadas": "2026-11-29T18:14"
+    "cuotas_revisadas": "2026-11-29T19:27"
   },
   {
     "id": "2026-11-29-loca-th-2020-x100",
@@ -18985,7 +18985,7 @@
     ],
     "cuotas": [
       2.2,
-      1.62,
+      1.67,
       2.3,
       3.3,
       2.62
@@ -19000,7 +19000,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-11-29T18:53"
+    "cuotas_revisadas": "2026-11-29T19:27"
   },
   {
     "id": "2026-11-30-ganadores-resto",
