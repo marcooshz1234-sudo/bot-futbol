@@ -17175,15 +17175,15 @@
    },
    {
     "equipo": 413,
-    "jugador": "P. Sandler",
+    "jugador": "P. Schuurs",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive"
+    "motivo": "Injury"
    },
    {
     "equipo": 413,
-    "jugador": "P. Schuurs",
+    "jugador": "P. Sandler",
     "tipo": "Questionable",
-    "motivo": "Injury"
+    "motivo": "Inactive"
    },
    {
     "equipo": 415,
@@ -17399,7 +17399,7 @@
    }
   ]
  },
- "ultima": "2026-11-29T08:44:42.322297+01:00",
+ "ultima": "2026-11-29T09:16:58.569672+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
