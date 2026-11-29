@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-29",
- "generado": "2026-11-29T18:16+01:00",
+ "generado": "2026-11-29T18:46+01:00",
  "rango": [
   "2026-11-29",
   "2026-12-02"
@@ -466,19 +466,19 @@
      "hora": "2026-11-29T19:30"
     },
     {
-     "sel": "1575230|Away Player Shots|Ibrahim Maza - 2",
-     "texto": "Ibrahim Maza: 2+ remates",
-     "cuota": 1.67,
+     "sel": "1575230|Player Fouls Committed|Ibrahim Maza - 1",
+     "texto": "Ibrahim Maza: comete 1+ falta",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,82 por 90' (3-3-3-4-1-2)",
-     "nota": 0.934,
+     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (3-1-0-1-1-1)",
+     "nota": 0.84,
      "equipo": "Bayer Leverkusen",
      "lado": "V",
      "partido": "Borussia Dortmund–Bayer Leverkusen",
      "hora": "2026-11-29T19:30"
     }
    ],
-   "cuota": 4.16
+   "cuota": 3.49
   }
  ],
  "destacadas": [
