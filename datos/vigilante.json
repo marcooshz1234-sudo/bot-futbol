@@ -162,17 +162,10 @@
   "prensa-1557486-7438b772": "2026-11-29T11:18",
   "prensa-1557477-90293565": "2026-11-29T11:18",
   "redes-2026-11-29-pick-extra-osasuna-threads-instagram": "2026-11-29T12:22",
-  "redes-2026-11-29-combi-partido-1557480-threads-instagram": "2026-11-29T12:53"
+  "redes-2026-11-29-combi-partido-1557480-threads-instagram": "2026-11-29T12:53",
+  "prohibido-2026-11-29-pick-extra-friburgo": "2026-11-29T13:13"
  },
  "abiertos": [
-  {
-   "clave": "cuotas-2026-11-29-pick-extra-sunderland",
-   "t": "📉 Sin «cuotas» (la app no lo sigue y no saldría su verde): Vamos con otro pick, familia 👇"
-  },
-  {
-   "clave": "cuotas-2026-11-29-pick-extra-celta",
-   "t": "📉 Sin «cuotas» (la app no lo sigue y no saldría su verde): Vamos con otro pick, familia 👇"
-  },
   {
    "clave": "cuotas-2026-11-29-pick-extra-arsenal",
    "t": "📉 Sin «cuotas» (la app no lo sigue y no saldría su verde): Vamos con otro pick, familia 👇"
@@ -182,8 +175,20 @@
    "t": "⏰ No ha salido en threads ni instagram (12:31): Os dejo la combi del Everton – Liverpool 🏴󠁧󠁢󠁥󠁮󠁧󠁿🔥"
   },
   {
+   "clave": "prohibido-2026-11-29-pick-extra-friburgo",
+   "t": "🚫 Lleva un mercado prohibido (Goals Over/Under|Over 2.5): Vamos con otro pick, familia 👇"
+  },
+  {
    "clave": "cuotamov-2026-11-29-loca-th-1520-duelo-1557477|Home Player Shots|Noni Madueke - 2",
    "t": "📉 Arsenal–Manchester City Noni Madueke - 2: la cuota ha pasado de 1.53 a 1.30 (-15%) desde que se hizo «🤺 EL DUELO DE TIROS 🤺» (15:20). Suele haber una noticia detrás"
+  },
+  {
+   "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
+  },
+  {
+   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
@@ -198,20 +203,12 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
-   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
+   "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1550213|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0300-lista-ambos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1300-escudos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1575233|Player Fouls Committed|Yannick Engelhardt - 2",
@@ -238,12 +235,12 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1640-escudos, loca-th-1820-x100, loca-th-1940-x500)"
   },
   {
-   "clave": "repe-2026-11-29-1570471|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1920-x100)"
-  },
-  {
    "clave": "repe-2026-11-29-1575230|Away Corners Over/Under|Over 3.5",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1820-x100)"
+  },
+  {
+   "clave": "repe-2026-11-29-1570471|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-1720-lista-corners, loca-th-1800-lista-corners, loca-th-1920-x100)"
   },
   {
    "clave": "repe-2026-11-29-1550209|Goals Over/Under - Second Half|Over 1.5",
@@ -274,8 +271,13 @@
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Home Corners Over/Under|Over 2.5 · «Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐» (20:10)"
   }
  ],
- "revisado": "2026-11-29T13:03",
+ "revisado": "2026-11-29T13:13",
  "historial": [
+  {
+   "hora": "2026-11-29T13:13",
+   "t": "🚫 Lleva un mercado prohibido (Goals Over/Under|Over 2.5): Vamos con otro pick, familia 👇",
+   "k": "prohibido-2026-11-29-pick-extra-friburgo"
+  },
   {
    "hora": "2026-11-29T12:53",
    "t": "⏰ No ha salido en threads ni instagram (12:31): Os dejo la combi del Everton – Liverpool 🏴󠁧󠁢󠁥󠁮󠁧󠁿🔥",
@@ -570,11 +572,6 @@
    "hora": "2026-11-28T11:27",
    "t": "⏰ No ha salido en threads ni instagram (11:00): 🔥 COMBI MALAGA – ATHLETIC CLUB 🔥",
    "k": "redes-2026-11-28-loca-th-1100-escudos-threads-instagram"
-  },
-  {
-   "hora": "2026-11-28T10:57",
-   "t": "⏰ No ha salido en threads ni instagram (10:30): Vamos con el pick de hoy familia 🔥",
-   "k": "redes-2026-11-28-pick-seguro-threads-instagram"
   }
  ]
 }
