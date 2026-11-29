@@ -20257,9 +20257,9 @@
       1.67,
       1.7,
       1.53,
+      1.44,
       1.5,
-      1.5,
-      1.91,
+      2.1,
       1.67
     ],
     "origen": "threads_locas",
@@ -20271,7 +20271,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-11-29T20:32"
   },
   {
     "id": "2026-11-30-loca-th-noche-2230-x500",
