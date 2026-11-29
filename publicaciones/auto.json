@@ -18825,11 +18825,11 @@
       "1570471|Goals Over/Under - Second Half|Over 1.5"
     ],
     "cuotas": [
-      1.67,
+      1.57,
       1.67,
       2.0,
-      3.8,
-      1.57,
+      3.9,
+      1.62,
       2.0,
       1.91
     ],
@@ -18842,7 +18842,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-11-29T16:55"
   },
   {
     "id": "2026-11-29-loca-th-1840-tiros",

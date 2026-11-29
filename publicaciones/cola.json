@@ -2982,6 +2982,27 @@
     "resultado": "verde",
     "verde_de": "2026-11-29-pick-seguro",
     "enviado": "2026-11-29T16:50",
-    "mensaje_id": 684
+    "mensaje_id": 684,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
+    "id": "2026-11-29-verde-auto-2026-11-29-loca-th-noche-2230-duelo",
+    "fecha": "2026-11-29T16:56",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Romain Faivre: 2+ tiros\n✅ Amine Gouiri: 3+ tiros\n\n📈 Cuota @2,38",
+    "foto": "publicaciones/media/2026-11-29-verde-auto-2026-11-29-loca-th-noche-2230-duelo.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-11-29-loca-th-noche-2230-duelo",
+    "solo_en": [
+      "threads"
+    ]
   }
 ]

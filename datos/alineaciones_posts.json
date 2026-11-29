@@ -6535,25 +6535,166 @@
    }
   },
   "1552836": {
-   "hora": "2026-11-29T16:43:15.357004+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-29T16:55:39.778891+01:00",
+   "xi": [
+    "G. Restes",
+    "I. Diallo",
+    "M. McKenzie",
+    "R. Nicolaisen",
+    "C. Tapé",
+    "T. Jørgensen",
+    "C. Cásseres",
+    "N. Sigur",
+    "S. Oppong",
+    "J. Russell-Rowe",
+    "C. Tengstedt",
+    "Kilian Belazzoug",
+    "Q. Merlin",
+    "A. Ait Boudlal",
+    "H. Do Marcolino",
+    "A. Rouault",
+    "M. Nagida",
+    "S. Szymański",
+    "V. Rongier",
+    "Mousa Tamari",
+    "B. Dia",
+    "E. Lepaul"
+   ],
+   "banquillo": [
+    "M. Amougou",
+    "Y. Azizi",
+    "A. Dønnum",
+    "S. Hidalgo",
+    "S. Koumbassa",
+    "M. Niflore",
+    "N. Schmidt",
+    "Julián Vignolo",
+    "A. Vossah",
+    "I. Soumaré",
+    "L. Blas",
+    "P. Frankowski",
+    "Elias Legendre Quiñonez",
+    "N. Lemaître",
+    "Eliezer Mayenda",
+    "A. Nordin",
+    "Gonçalo Oliveira",
+    "B. Reynolds"
+   ],
+   "equipos": {
+    "96": [
+     {
+      "n": "G. Restes",
+      "pos": "G"
+     },
+     {
+      "n": "I. Diallo",
+      "pos": "D"
+     },
+     {
+      "n": "M. McKenzie",
+      "pos": "D"
+     },
+     {
+      "n": "R. Nicolaisen",
+      "pos": "D"
+     },
+     {
+      "n": "C. Tapé",
+      "pos": "D"
+     },
+     {
+      "n": "T. Jørgensen",
+      "pos": "M"
+     },
+     {
+      "n": "C. Cásseres",
+      "pos": "M"
+     },
+     {
+      "n": "N. Sigur",
+      "pos": "M"
+     },
+     {
+      "n": "S. Oppong",
+      "pos": "M"
+     },
+     {
+      "n": "J. Russell-Rowe",
+      "pos": "F"
+     },
+     {
+      "n": "C. Tengstedt",
+      "pos": "F"
+     }
+    ],
+    "94": [
+     {
+      "n": "Kilian Belazzoug",
+      "pos": "G"
+     },
+     {
+      "n": "Q. Merlin",
+      "pos": "D"
+     },
+     {
+      "n": "A. Ait Boudlal",
+      "pos": "D"
+     },
+     {
+      "n": "H. Do Marcolino",
+      "pos": "D"
+     },
+     {
+      "n": "A. Rouault",
+      "pos": "D"
+     },
+     {
+      "n": "M. Nagida",
+      "pos": "D"
+     },
+     {
+      "n": "S. Szymański",
+      "pos": "M"
+     },
+     {
+      "n": "V. Rongier",
+      "pos": "M"
+     },
+     {
+      "n": "Mousa Tamari",
+      "pos": "M"
+     },
+     {
+      "n": "B. Dia",
+      "pos": "F"
+     },
+     {
+      "n": "E. Lepaul",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1575232": {
-   "hora": "2026-11-29T16:43:15.357004+01:00",
+   "hora": "2026-11-29T16:55:39.778891+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1557477": {
-   "hora": "2026-11-29T16:43:15.357004+01:00",
+   "hora": "2026-11-29T16:55:39.778891+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1550207": {
    "hora": "2026-11-29T16:48:31.017598+01:00",
+   "xi": [],
+   "banquillo": [],
+   "equipos": {}
+  },
+  "1570464": {
+   "hora": "2026-11-29T16:55:39.778891+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
