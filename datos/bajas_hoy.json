@@ -16203,12 +16203,6 @@
     "motivo": "Muscle Injury"
    },
    {
-    "equipo": 532,
-    "jugador": "G. Rodriguez",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
-   },
-   {
     "equipo": 727,
     "jugador": "A. Bretones",
     "tipo": "Missing Fixture",
@@ -16285,6 +16279,12 @@
     "jugador": "Emerson",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 81,
+    "jugador": "G. Kondogbia",
+    "tipo": "Questionable",
+    "motivo": "Tendon Injury"
    }
   ],
   "1552237": [
@@ -16381,18 +16381,6 @@
     "motivo": "Knee Injury"
    },
    {
-    "equipo": 488,
-    "jugador": "C. Volpato",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 488,
-    "jugador": "D. Bakola",
-    "tipo": "Questionable",
-    "motivo": "Injury"
-   },
-   {
     "equipo": 492,
     "jugador": "Alisson Santos",
     "tipo": "Missing Fixture",
@@ -16409,6 +16397,12 @@
     "jugador": "A. Buongiorno",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 492,
+    "jugador": "K. De Bruyne",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
    },
    {
     "equipo": 492,
@@ -16433,12 +16427,6 @@
     "jugador": "A. Vergara",
     "tipo": "Missing Fixture",
     "motivo": "Injury"
-   },
-   {
-    "equipo": 492,
-    "jugador": "K. De Bruyne",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
    }
   ],
   "1552241": [
@@ -16800,9 +16788,9 @@
    },
    {
     "equipo": 529,
-    "jugador": "A. Christensen",
+    "jugador": "M. Bernal",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
+    "motivo": "Injury"
    },
    {
     "equipo": 529,
@@ -16815,12 +16803,6 @@
     "jugador": "F. Lopez",
     "tipo": "Missing Fixture",
     "motivo": "Red Card"
-   },
-   {
-    "equipo": 529,
-    "jugador": "M. Bernal",
-    "tipo": "Questionable",
-    "motivo": "Injury"
    }
   ],
   "1552242": [
@@ -16844,21 +16826,9 @@
    },
    {
     "equipo": 201,
-    "jugador": "E. Dijkstra",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive"
-   },
-   {
-    "equipo": 201,
     "jugador": "J. Hornkamp",
     "tipo": "Missing Fixture",
     "motivo": "Injury"
-   },
-   {
-    "equipo": 201,
-    "jugador": "M. Meerdink",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive"
    },
    {
     "equipo": 201,
@@ -16934,12 +16904,6 @@
   "1557477": [
    {
     "equipo": 42,
-    "jugador": "D. Raya",
-    "tipo": "Missing Fixture",
-    "motivo": "Shoulder Injury"
-   },
-   {
-    "equipo": 42,
     "jugador": "B. Saka",
     "tipo": "Missing Fixture",
     "motivo": "Thigh Injury"
@@ -16949,6 +16913,12 @@
     "jugador": "M. Zubimendi",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 42,
+    "jugador": "D. Raya",
+    "tipo": "Questionable",
+    "motivo": "Shoulder Injury"
    },
    {
     "equipo": 50,
@@ -17371,6 +17341,12 @@
    },
    {
     "equipo": 496,
+    "jugador": "J. Ekhator",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 496,
     "jugador": "N. Gonzalez",
     "tipo": "Questionable",
     "motivo": "Calf Injury"
@@ -17379,12 +17355,6 @@
   "1570037": [],
   "1575549": [],
   "1570471": [
-   {
-    "equipo": 548,
-    "jugador": "J. Aramburu",
-    "tipo": "Missing Fixture",
-    "motivo": "Hip Injury"
-   },
    {
     "equipo": 548,
     "jugador": "A. Barrenetxea",
@@ -17402,12 +17372,6 @@
     "jugador": "A. Odriozola",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 548,
-    "jugador": "L. Astiazaran",
-    "tipo": "Questionable",
-    "motivo": "Knock"
    },
    {
     "equipo": 536,
@@ -17435,7 +17399,7 @@
    }
   ]
  },
- "ultima": "2026-11-29T00:27:51.761272+01:00",
+ "ultima": "2026-11-29T01:03:40.318844+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

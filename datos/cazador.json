@@ -63,19 +63,30 @@
  },
  "top": [
   {
-   "local": "Swansea",
-   "visitante": "Cardiff",
+   "local": "Everton",
+   "visitante": "Liverpool",
    "inicio": "2026-11-29T13:00",
-   "texto": "Cardiff marca 2 o más",
-   "cuota": 2.2,
-   "justa": 2.24,
-   "ev": -0.019,
-   "fuente": "las otras casas",
-   "edad_h": 3.8
+   "texto": "Liverpool marca 2 o más",
+   "cuota": 1.67,
+   "justa": 1.68,
+   "ev": -0.006,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Everton",
+   "visitante": "Liverpool",
+   "inicio": "2026-11-29T13:00",
+   "texto": "Everton marca",
+   "cuota": 1.4,
+   "justa": 1.42,
+   "ev": -0.016,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-11-29T00:44",
+  "hora": "2026-11-29T01:04",
   "revisadas": 0,
   "mejor": null
  },
