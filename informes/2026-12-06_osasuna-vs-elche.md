@@ -1,10 +1,10 @@
 # Osasuna – Elche
 **LaLiga** · Regular Season - 15 · 06/12/2026 14:00 (hora España) · Estadio El Sadar
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
-_Actualizadas: 28/11 21:01_
+_Actualizadas: 29/11 21:31_
 
 - **1X2:** 1 **2.05**  ·  X **3.30**  ·  2 **3.40**
 - **Doble oportunidad:** 1X **1.30**  ·  12 **1.33**  ·  X2 **1.73**
@@ -51,52 +51,52 @@ _Actualizadas: 28/11 21:01_
 ## Estadísticas de equipo
 | | Osasuna (total) | Osasuna en casa | Elche (total) | Elche fuera |
 |---|---|---|---|---|
-| Partidos analizados | 14 | 7 | 15 | 8 |
-| Forma (últimos 5) | VEDVD | VEVED | DEDDV | EVVEV |
-| Balance | 5V 3E 6D | 3V 3E 1D | 3V 5E 7D | 3V 4E 1D |
-| Goles a favor / partido | 1,36 | 0,86 | 1,33 | 1,75 |
-| Goles en contra / partido | 1,64 | 0,57 | 1,67 | 1,00 |
-| Goles a favor 1ª parte | 0,57 | 0,57 | 0,40 | 0,62 |
-| Goles a favor 2ª parte | 0,79 | 0,29 | 0,93 | 1,12 |
-| Goles en contra 1ª parte | 0,64 | 0,29 | 0,93 | 0,62 |
+| Partidos analizados | 15 | 7 | 15 | 8 |
+| Forma (últimos 5) | EVEDV | VEVED | DEDDV | EVVEV |
+| Balance | 5V 4E 6D | 3V 3E 1D | 3V 5E 7D | 3V 4E 1D |
+| Goles a favor / partido | 1,33 | 0,86 | 1,33 | 1,75 |
+| Goles en contra / partido | 1,60 | 0,57 | 1,67 | 1,00 |
+| Goles a favor 1ª parte | 0,53 | 0,57 | 0,40 | 0,62 |
+| Goles a favor 2ª parte | 0,80 | 0,29 | 0,93 | 1,12 |
+| Goles en contra 1ª parte | 0,60 | 0,29 | 0,93 | 0,62 |
 | Goles en contra 2ª parte | 1,00 | 0,29 | 0,73 | 0,38 |
-| Más de 1,5 goles | 79% | 57% | 80% | 88% |
-| Más de 2,5 goles | 43% | 0% | 53% | 50% |
-| Más de 3,5 goles | 29% | 0% | 47% | 38% |
-| Ambos marcan | 43% | 29% | 60% | 75% |
-| Portería a cero | 36% | 57% | 20% | 25% |
-| Se queda sin marcar | 29% | 29% | 33% | 12% |
-| xG a favor | 1,40 | 1,38 | 1,16 | 1,15 |
-| xG en contra | 1,50 | 1,09 | 1,76 | 1,48 |
-| Tiros / partido | 11,2 | 13,0 | 11,3 | 9,7 |
-| Tiros a puerta / partido | 3,8 | 4,3 | 4,1 | 4,6 |
-| Tiros recibidos | 13,5 | 11,0 | 14,8 | 17,0 |
-| Tiros a puerta recibidos | 4,1 | 1,7 | 4,5 | 4,3 |
+| Más de 1,5 goles | 80% | 57% | 80% | 88% |
+| Más de 2,5 goles | 40% | 0% | 53% | 50% |
+| Más de 3,5 goles | 27% | 0% | 47% | 38% |
+| Ambos marcan | 47% | 29% | 60% | 75% |
+| Portería a cero | 33% | 57% | 20% | 25% |
+| Se queda sin marcar | 27% | 29% | 33% | 12% |
+| xG a favor | 1,37 | 1,38 | 1,16 | 1,15 |
+| xG en contra | 1,44 | 1,09 | 1,76 | 1,48 |
+| Tiros / partido | 11,4 | 13,0 | 11,3 | 9,7 |
+| Tiros a puerta / partido | 3,9 | 4,3 | 4,1 | 4,6 |
+| Tiros recibidos | 13,4 | 11,0 | 14,8 | 17,0 |
+| Tiros a puerta recibidos | 4,0 | 1,7 | 4,5 | 4,3 |
 | Posesión media % | 46 | 46 | 51 | 46 |
-| Córners a favor | 3,7 | 4,9 | 4,6 | 4,1 |
-| Córners en contra | 4,9 | 3,4 | 4,4 | 5,0 |
+| Córners a favor | 3,8 | 4,9 | 4,6 | 4,1 |
+| Córners en contra | 5,0 | 3,4 | 4,4 | 5,0 |
 | Córners a favor 1ª parte | 1,6 | 2,4 | 1,6 | 1,0 |
 | Córners a favor 2ª parte | 2,1 | 2,4 | 3,0 | 3,1 |
-| Córners totales del partido | 8,6 | 8,3 | 9,0 | 9,1 |
-| Córners totales 1ª parte | 4,0 | 4,4 | 3,9 | 3,6 |
-| Córners totales 2ª parte | 4,6 | 3,9 | 5,1 | 5,6 |
-| Más de 8,5 córners | 46% | 43% | 29% | 29% |
-| Más de 9,5 córners | 46% | 43% | 29% | 29% |
-| Más de 10,5 córners | 31% | 29% | 29% | 29% |
-| Faltas cometidas | 14,4 | 16,0 | 12,9 | 11,7 |
+| Córners totales del partido | 8,8 | 8,3 | 9,0 | 9,1 |
+| Córners totales 1ª parte | 3,9 | 4,4 | 3,9 | 3,6 |
+| Córners totales 2ª parte | 4,9 | 3,9 | 5,1 | 5,6 |
+| Más de 8,5 córners | 50% | 43% | 29% | 29% |
+| Más de 9,5 córners | 50% | 43% | 29% | 29% |
+| Más de 10,5 córners | 36% | 29% | 29% | 29% |
+| Faltas cometidas | 14,5 | 16,0 | 12,9 | 11,7 |
 | Faltas recibidas | 11,4 | 13,3 | 13,1 | 14,3 |
-| Amarillas propias | 2,7 | 2,7 | 2,6 | 2,3 |
-| Amarillas del rival | 1,5 | 2,0 | 2,1 | 2,6 |
-| Rojas / partido | 0,08 | 0,14 | 0,07 | 0,14 |
+| Amarillas propias | 2,6 | 2,7 | 2,6 | 2,3 |
+| Amarillas del rival | 1,6 | 2,0 | 2,1 | 2,6 |
+| Rojas / partido | 0,07 | 0,14 | 0,07 | 0,14 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Osasuna | Recibe Osasuna | Tarjetas Osasuna | Goles Elche | Recibe Elche | Tarjetas Elche |
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 3 | 1 | 0 | 5 | 2 |
-| 16-30' | 3 | 4 | 6 | 4 | 4 | 3 |
+| 16-30' | 3 | 4 | 7 | 4 | 4 | 3 |
 | 31-45' | 3 | 2 | 6 | 2 | 5 | 7 |
-| 46-60' | 6 | 4 | 4 | 3 | 0 | 5 |
-| 61-75' | 2 | 4 | 6 | 5 | 4 | 10 |
+| 46-60' | 6 | 4 | 5 | 3 | 0 | 5 |
+| 61-75' | 3 | 5 | 6 | 5 | 4 | 10 |
 | 76-90' | 3 | 6 | 15 | 6 | 7 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -115,36 +115,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Osasuna
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | LaLiga | Valencia 1-1 Osasuna | fuera | 5-6 | 13 (5) - 13 (3) | 2-3 |
 | 2026-11-22 | LaLiga | Osasuna 1-0 Malaga | casa | 4-1 | 11 (2) - 5 (0) | 2-0 |
 | 2026-11-07 | LaLiga | Osasuna 1-1 Athletic Club | casa | 6-4 | 17 (5) - 16 (4) | 3-1 |
 | 2026-11-02 | LaLiga | Deportivo La Coruna 2-1 Osasuna | fuera | 2-8 | 11 (2) - 18 (7) | 4-0 |
 | 2026-10-29 | Copa del Rey | Atletico Calatayud 0-6 Osasuna | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-10-26 | LaLiga | Sevilla 2-0 Osasuna | fuera | 4-7 | 10 (2) - 17 (7) | 2-1 |
-| 2026-10-18 | LaLiga | Osasuna 2-0 Racing Santander | casa | 7-4 | 20 (7) - 9 (1) | 2-3 |
 
 ## Jugadores de Osasuna
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| A. Budimir | F | 14 | 1102 | 9 | 0 | 35 | 2,5 | 18 | 1,3 | 20 | 21 | 1,5 | 2 | 0 |
 | Catena | D | 12 | 1080 | 1 | 1 | 4 | 0,3 | 3 | 0,2 | 18 | 6 | 0,5 | 3 | 1 |
-| A. Budimir | F | 13 | 1016 | 9 | 0 | 34 | 2,6 | 18 | 1,4 | 19 | 20 | 1,5 | 2 | 0 |
+| Moncayola | M | 14 | 1058 | 0 | 0 | 2 | 0,1 | 2 | 0,1 | 15 | 5 | 0,4 | 4 | 0 |
 | Abel Bretones | D | 12 | 979 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 16 | 7 | 0,6 | 3 | 0 |
-| Moncayola | M | 13 | 972 | 0 | 0 | 2 | 0,2 | 2 | 0,2 | 14 | 5 | 0,4 | 4 | 0 |
-| Rubén García | M | 13 | 772 | 0 | 1 | 12 | 0,9 | 5 | 0,4 | 14 | 7 | 0,5 | 1 | 0 |
-| Moi Gómez | M | 10 | 716 | 0 | 2 | 4 | 0,4 | 1 | 0,1 | 11 | 19 | 1,9 | 1 | 0 |
-| Iker Muñoz | M | 11 | 674 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 16 | 13 | 1,2 | 2 | 0 |
+| Rubén García | M | 14 | 804 | 1 | 1 | 14 | 1,0 | 6 | 0,4 | 15 | 7 | 0,5 | 1 | 0 |
+| Moi Gómez | M | 11 | 802 | 0 | 2 | 5 | 0,5 | 1 | 0,1 | 13 | 20 | 1,8 | 2 | 0 |
+| F. Boyomo | D | 9 | 741 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 7 | 1 | 0,1 | 0 | 0 |
+| Sergio Herrera | G | 8 | 720 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,2 | 2 | 0 |
+| Iker Muñoz | M | 12 | 678 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 16 | 13 | 1,1 | 2 | 0 |
 | Íñigo Arguibide | D | 11 | 666 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 10 | 8 | 0,7 | 0 | 0 |
-| F. Boyomo | D | 8 | 651 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 5 | 1 | 0,1 | 0 | 0 |
-| Sergio Herrera | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,3 | 2 | 0 |
+| Jonathan Dubasin | M | 13 | 557 | 0 | 0 | 9 | 0,7 | 5 | 0,4 | 8 | 4 | 0,3 | 1 | 0 |
+| Lucas Torró | M | 11 | 544 | 0 | 0 | 8 | 0,7 | 0 | 0,0 | 9 | 6 | 0,5 | 1 | 0 |
+| V. Rosier | D | 7 | 541 | 0 | 1 | 3 | 0,4 | 0 | 0,0 | 10 | 4 | 0,6 | 3 | 0 |
 | Aitor Fernández | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Lucas Torró | M | 10 | 525 | 0 | 0 | 8 | 0,8 | 0 | 0,0 | 8 | 6 | 0,6 | 1 | 0 |
-| Jonathan Dubasin | F | 12 | 499 | 0 | 0 | 9 | 0,8 | 5 | 0,4 | 7 | 3 | 0,2 | 1 | 0 |
-| Raúl García | F | 13 | 490 | 1 | 1 | 14 | 1,1 | 6 | 0,5 | 3 | 10 | 0,8 | 2 | 0 |
-| V. Rosier | D | 6 | 451 | 0 | 1 | 3 | 0,5 | 0 | 0,0 | 9 | 4 | 0,7 | 3 | 0 |
-| Asier Osambela | M | 11 | 444 | 1 | 0 | 4 | 0,4 | 1 | 0,1 | 13 | 2 | 0,2 | 2 | 0 |
-| Raul Moro | F | 10 | 374 | 0 | 0 | 5 | 0,5 | 1 | 0,1 | 1 | 1 | 0,1 | 0 | 0 |
+| Raúl García | F | 14 | 494 | 1 | 1 | 15 | 1,1 | 6 | 0,4 | 3 | 10 | 0,7 | 2 | 0 |
+| Raul Moro | M | 11 | 464 | 0 | 1 | 7 | 0,6 | 3 | 0,3 | 1 | 1 | 0,1 | 0 | 0 |
+| Asier Osambela | M | 12 | 448 | 1 | 0 | 4 | 0,3 | 1 | 0,1 | 14 | 2 | 0,2 | 2 | 0 |
 | Kike Barja | M | 10 | 324 | 1 | 0 | 7 | 0,7 | 2 | 0,2 | 5 | 5 | 0,5 | 4 | 0 |
-| Aimar Oroz | M | 4 | 216 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 3 | 7 | 1,8 | 0 | 0 |
-| Rockson Yeboah | D | 3 | 210 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 1 | 0,3 | 1 | 0 |
+| Aimar Oroz | M | 5 | 287 | 0 | 0 | 5 | 1,0 | 1 | 0,2 | 6 | 9 | 1,8 | 1 | 0 |
+| Diego Rico | D | 4 | 281 | 0 | 0 | 2 | 0,5 | 0 | 0,0 | 6 | 10 | 2,5 | 0 | 0 |
 
 ## Últimos partidos de Elche
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

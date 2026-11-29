@@ -1,7 +1,7 @@
 # Treviso – Arzignano Valchiampo
 **Serie C** · Girone A - 17 · 06/12/2026 12:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Treviso (total) | Treviso en casa | Arzignano Valchiampo (total) | Arzignano Valchiampo fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 8 | 15 | 8 |
-| Forma (últimos 5) | VDVDV | VVVDE | DVDEV | DDEDV |
-| Balance | 7V 4E 4D | 5V 2E 1D | 7V 3E 5D | 2V 2E 4D |
-| Goles a favor / partido | 1,00 | 1,00 | 1,53 | 1,25 |
-| Goles en contra / partido | 0,80 | 0,38 | 1,27 | 1,38 |
-| Goles a favor 1ª parte | 0,40 | 0,38 | 0,73 | 0,62 |
-| Goles a favor 2ª parte | 0,60 | 0,62 | 0,80 | 0,62 |
-| Goles en contra 1ª parte | 0,20 | 0,12 | 0,40 | 0,62 |
-| Goles en contra 2ª parte | 0,60 | 0,25 | 0,87 | 0,75 |
-| Más de 1,5 goles | 53% | 38% | 80% | 75% |
-| Más de 2,5 goles | 33% | 25% | 67% | 62% |
-| Más de 3,5 goles | 7% | 0% | 27% | 25% |
-| Ambos marcan | 33% | 25% | 67% | 62% |
-| Portería a cero | 47% | 62% | 27% | 25% |
-| Se queda sin marcar | 33% | 38% | 13% | 25% |
+| Partidos analizados | 16 | 8 | 16 | 8 |
+| Forma (últimos 5) | EVDVD | VVVDE | VDVDE | DDEDV |
+| Balance | 7V 5E 4D | 5V 2E 1D | 8V 3E 5D | 2V 2E 4D |
+| Goles a favor / partido | 1,12 | 1,00 | 1,50 | 1,25 |
+| Goles en contra / partido | 0,94 | 0,38 | 1,19 | 1,38 |
+| Goles a favor 1ª parte | 0,50 | 0,38 | 0,75 | 0,62 |
+| Goles a favor 2ª parte | 0,62 | 0,62 | 0,75 | 0,62 |
+| Goles en contra 1ª parte | 0,38 | 0,12 | 0,38 | 0,62 |
+| Goles en contra 2ª parte | 0,56 | 0,25 | 0,81 | 0,75 |
+| Más de 1,5 goles | 56% | 38% | 75% | 75% |
+| Más de 2,5 goles | 38% | 25% | 62% | 62% |
+| Más de 3,5 goles | 12% | 0% | 25% | 25% |
+| Ambos marcan | 38% | 25% | 62% | 62% |
+| Portería a cero | 44% | 62% | 31% | 25% |
+| Se queda sin marcar | 31% | 38% | 12% | 25% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -50,12 +50,12 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Treviso | Recibe Treviso | Tarjetas Treviso | Goles Arzignano Valchiampo | Recibe Arzignano Valchiampo | Tarjetas Arzignano Valchiampo |
 |---|---|---|---|---|---|---|
-| 1-15' | 1 | 1 | 2 | 3 | 2 | 1 |
-| 16-30' | 2 | 1 | 1 | 3 | 1 | 3 |
-| 31-45' | 3 | 1 | 7 | 5 | 3 | 4 |
+| 1-15' | 2 | 2 | 2 | 3 | 2 | 1 |
+| 16-30' | 3 | 2 | 1 | 4 | 1 | 3 |
+| 31-45' | 3 | 2 | 7 | 5 | 3 | 5 |
 | 46-60' | 3 | 3 | 6 | 4 | 5 | 4 |
-| 61-75' | 1 | 4 | 10 | 3 | 2 | 5 |
-| 76-90' | 5 | 2 | 8 | 5 | 6 | 6 |
+| 61-75' | 1 | 4 | 11 | 3 | 2 | 5 |
+| 76-90' | 6 | 2 | 8 | 5 | 6 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -68,12 +68,12 @@ _Sin precedentes recientes._
 ## Últimos partidos de Treviso
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Serie C | Albinoleffe 3-3 Treviso | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-21 | Serie C | Treviso 1-0 Pergolettese | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Serie C | Juventus U23 3-0 Treviso | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-08 | Serie C | Treviso 2-0 Novara | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-01 | Serie C | Cittadella 1-0 Treviso | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-10-24 | Serie C | Treviso 2-1 Dolomiti Bellunesi | casa | –-– | – (–) - – (–) | –-– |
-| 2026-10-17 | Serie C | Folgore Caratese 0-2 Treviso | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Treviso
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
@@ -82,12 +82,12 @@ _Sin precedentes recientes._
 ## Últimos partidos de Arzignano Valchiampo
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Serie C | Arzignano Valchiampo 1-0 Trento | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-21 | Serie C | Folgore Caratese 2-1 Arzignano Valchiampo | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-14 | Serie C | Arzignano Valchiampo 3-2 Alcione | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-06 | Serie C | Union Brescia 3-2 Arzignano Valchiampo | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-01 | Serie C | Lumezzane 1-1 Arzignano Valchiampo | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-10-25 | Serie C | Arzignano Valchiampo 2-0 Novara | casa | –-– | – (–) - – (–) | –-– |
-| 2026-10-19 | Serie C | Cittadella 1-0 Arzignano Valchiampo | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Arzignano Valchiampo
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

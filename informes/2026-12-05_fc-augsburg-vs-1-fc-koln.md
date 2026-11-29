@@ -1,7 +1,7 @@
 # FC Augsburg – 1. FC Köln
 **Bundesliga** · Regular Season - 12 · 05/12/2026 15:30 (hora España) · WWK Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 08:21_
@@ -61,51 +61,51 @@ _Actualizadas: 29/11 08:21_
 ## Estadísticas de equipo
 | | FC Augsburg (total) | FC Augsburg en casa | 1. FC Köln (total) | 1. FC Köln fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 6 | 13 | 6 |
-| Forma (últimos 5) | VDDVE | VDEEE | VEDEV | EEDDD |
-| Balance | 5V 3E 4D | 2V 3E 1D | 5V 4E 4D | 1V 2E 3D |
-| Goles a favor / partido | 2,42 | 2,00 | 1,77 | 1,00 |
-| Goles en contra / partido | 1,92 | 1,33 | 1,23 | 1,67 |
-| Goles a favor 1ª parte | 0,83 | 0,83 | 0,54 | 0,17 |
-| Goles a favor 2ª parte | 1,58 | 1,17 | 1,23 | 0,83 |
-| Goles en contra 1ª parte | 0,75 | 0,17 | 0,62 | 0,83 |
-| Goles en contra 2ª parte | 1,17 | 1,17 | 0,62 | 0,83 |
+| Partidos analizados | 13 | 6 | 13 | 6 |
+| Forma (últimos 5) | VVDDV | VDEEE | VEDEV | EEDDD |
+| Balance | 6V 3E 4D | 2V 3E 1D | 5V 4E 4D | 1V 2E 3D |
+| Goles a favor / partido | 2,54 | 2,00 | 1,77 | 1,00 |
+| Goles en contra / partido | 1,77 | 1,33 | 1,23 | 1,67 |
+| Goles a favor 1ª parte | 1,08 | 0,83 | 0,54 | 0,17 |
+| Goles a favor 2ª parte | 1,46 | 1,17 | 1,23 | 0,83 |
+| Goles en contra 1ª parte | 0,69 | 0,17 | 0,62 | 0,83 |
+| Goles en contra 2ª parte | 1,08 | 1,17 | 0,62 | 0,83 |
 | Más de 1,5 goles | 100% | 100% | 85% | 83% |
-| Más de 2,5 goles | 83% | 83% | 62% | 50% |
-| Más de 3,5 goles | 67% | 50% | 31% | 17% |
-| Ambos marcan | 83% | 83% | 69% | 83% |
-| Portería a cero | 17% | 17% | 23% | 0% |
+| Más de 2,5 goles | 85% | 83% | 62% | 50% |
+| Más de 3,5 goles | 69% | 50% | 31% | 17% |
+| Ambos marcan | 77% | 83% | 69% | 83% |
+| Portería a cero | 23% | 17% | 23% | 0% |
 | Se queda sin marcar | 0% | 0% | 15% | 17% |
-| xG a favor | 2,17 | 2,37 | 1,80 | 1,66 |
-| xG en contra | 2,26 | 2,27 | 1,55 | 1,75 |
-| Tiros / partido | 17,6 | 17,7 | 14,7 | 13,3 |
-| Tiros a puerta / partido | 7,1 | 7,0 | 5,3 | 4,2 |
-| Tiros recibidos | 17,0 | 15,7 | 14,6 | 13,5 |
-| Tiros a puerta recibidos | 5,9 | 4,5 | 4,8 | 4,5 |
-| Posesión media % | 46 | 48 | 50 | 52 |
-| Córners a favor | 5,1 | 5,0 | 4,8 | 4,5 |
-| Córners en contra | 4,7 | 4,8 | 5,8 | 5,3 |
-| Córners a favor 1ª parte | 2,6 | 2,5 | 2,5 | 2,3 |
+| xG a favor | 2,15 | 2,37 | 1,80 | 1,66 |
+| xG en contra | 2,18 | 2,27 | 1,55 | 1,75 |
+| Tiros / partido | 17,7 | 17,7 | 14,7 | 13,3 |
+| Tiros a puerta / partido | 7,2 | 7,0 | 5,3 | 4,2 |
+| Tiros recibidos | 16,7 | 15,7 | 14,6 | 13,5 |
+| Tiros a puerta recibidos | 5,8 | 4,5 | 4,8 | 4,5 |
+| Posesión media % | 47 | 48 | 50 | 52 |
+| Córners a favor | 5,2 | 5,0 | 4,8 | 4,5 |
+| Córners en contra | 4,9 | 4,8 | 5,8 | 5,3 |
+| Córners a favor 1ª parte | 2,7 | 2,5 | 2,5 | 2,3 |
 | Córners a favor 2ª parte | 2,5 | 2,5 | 2,4 | 2,2 |
-| Córners totales del partido | 9,8 | 9,8 | 10,6 | 9,8 |
-| Córners totales 1ª parte | 4,8 | 5,0 | 5,2 | 5,0 |
-| Córners totales 2ª parte | 5,0 | 4,8 | 5,4 | 4,8 |
-| Más de 8,5 córners | 50% | 50% | 62% | 50% |
-| Más de 9,5 córners | 50% | 50% | 62% | 50% |
-| Más de 10,5 córners | 50% | 50% | 46% | 17% |
-| Faltas cometidas | 9,8 | 8,0 | 9,3 | 9,7 |
+| Córners totales del partido | 10,2 | 9,8 | 10,6 | 9,8 |
+| Córners totales 1ª parte | 5,0 | 5,0 | 5,2 | 5,0 |
+| Córners totales 2ª parte | 5,2 | 4,8 | 5,4 | 4,8 |
+| Más de 8,5 córners | 54% | 50% | 62% | 50% |
+| Más de 9,5 córners | 54% | 50% | 62% | 50% |
+| Más de 10,5 córners | 54% | 50% | 46% | 17% |
+| Faltas cometidas | 10,0 | 8,0 | 9,3 | 9,7 |
 | Faltas recibidas | 9,8 | 9,3 | 11,2 | 8,8 |
 | Amarillas propias | 1,5 | 1,0 | 2,1 | 2,3 |
-| Amarillas del rival | 1,8 | 1,7 | 2,2 | 1,7 |
+| Amarillas del rival | 1,7 | 1,7 | 2,2 | 1,7 |
 | Rojas / partido | 0,08 | 0,17 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles FC Augsburg | Recibe FC Augsburg | Tarjetas FC Augsburg | Goles 1. FC Köln | Recibe 1. FC Köln | Tarjetas 1. FC Köln |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 3 | 1 | 3 | 2 | 1 |
-| 16-30' | 5 | 3 | 3 | 2 | 2 | 0 |
-| 31-45' | 2 | 3 | 7 | 2 | 4 | 5 |
-| 46-60' | 7 | 4 | 2 | 3 | 2 | 7 |
+| 1-15' | 4 | 3 | 1 | 3 | 2 | 1 |
+| 16-30' | 6 | 3 | 4 | 2 | 2 | 0 |
+| 31-45' | 4 | 3 | 7 | 2 | 4 | 5 |
+| 46-60' | 7 | 4 | 3 | 3 | 2 | 7 |
 | 61-75' | 5 | 4 | 4 | 5 | 3 | 4 |
 | 76-90' | 8 | 6 | 3 | 8 | 3 | 10 |
 
@@ -125,36 +125,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de FC Augsburg
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Bundesliga | 1899 Hoffenheim 0-4 FC Augsburg | fuera | 7-8 | 19 (8) - 13 (4) | 2-0 |
 | 2026-11-22 | Bundesliga | FC Augsburg 3-1 FSV Mainz 05 | casa | 6-0 | 22 (9) - 7 (4) | 1-3 |
 | 2026-11-07 | Bundesliga | RB Leipzig 5-2 FC Augsburg | fuera | 2-2 | 13 (8) - 17 (7) | 2-1 |
 | 2026-10-31 | Bundesliga | FC Augsburg 1-2 SC Freiburg | casa | 1-2 | 15 (5) - 10 (2) | 0-3 |
 | 2026-10-27 | DFB-Pokal | SG Sonnenhof Grossaspach 2-4 FC Augsburg | fuera | 5-2 | 19 (9) - 11 (4) | 1-2 |
 | 2026-10-24 | Bundesliga | FC Augsburg 1-1 Union Berlin | casa | 5-1 | 25 (5) - 6 (1) | 0-3 |
-| 2026-10-17 | Bundesliga | SV Elversberg 4-3 FC Augsburg | fuera | 12-4 | 29 (8) - 19 (8) | 3-4 |
 
 ## Jugadores de FC Augsburg
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| F. Dahmen | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
-| Hennes Behrens | M | 12 | 1080 | 0 | 5 | 3 | 0,2 | 0 | 0,0 | 8 | 20 | 1,7 | 1 | 0 |
-| F. Rieder | M | 12 | 1057 | 2 | 5 | 17 | 1,4 | 6 | 0,5 | 18 | 14 | 1,2 | 1 | 0 |
+| F. Dahmen | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
+| Hennes Behrens | M | 13 | 1155 | 0 | 5 | 3 | 0,2 | 0 | 0,0 | 9 | 22 | 1,7 | 2 | 0 |
+| F. Rieder | M | 13 | 1147 | 3 | 6 | 19 | 1,5 | 7 | 0,5 | 19 | 15 | 1,2 | 1 | 0 |
+| R. Fellhauer | M | 13 | 1026 | 3 | 1 | 13 | 1,0 | 7 | 0,5 | 20 | 9 | 0,7 | 2 | 0 |
 | C. Matsima | D | 11 | 990 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 3 | 3 | 0,3 | 1 | 0 |
-| R. Fellhauer | M | 12 | 936 | 3 | 1 | 12 | 1,0 | 6 | 0,5 | 18 | 9 | 0,8 | 2 | 0 |
 | H. Massengo | M | 11 | 895 | 1 | 1 | 3 | 0,3 | 1 | 0,1 | 9 | 9 | 0,8 | 2 | 0 |
-| M. Gregoritsch | F | 11 | 678 | 7 | 1 | 27 | 2,5 | 18 | 1,6 | 5 | 5 | 0,5 | 0 | 0 |
-| A. Kade | M | 9 | 618 | 4 | 1 | 32 | 3,6 | 14 | 1,6 | 5 | 5 | 0,6 | 0 | 0 |
-| M. Wolf | M | 9 | 599 | 0 | 0 | 8 | 0,9 | 5 | 0,6 | 5 | 6 | 0,7 | 0 | 0 |
-| C. Brackelmann | D | 7 | 538 | 1 | 0 | 5 | 0,7 | 3 | 0,4 | 8 | 3 | 0,4 | 0 | 0 |
-| A. Ibrahimović | M | 9 | 527 | 1 | 1 | 19 | 2,1 | 11 | 1,2 | 3 | 6 | 0,7 | 1 | 0 |
+| M. Gregoritsch | F | 12 | 735 | 7 | 1 | 28 | 2,3 | 18 | 1,5 | 5 | 5 | 0,4 | 0 | 0 |
+| A. Kade | M | 10 | 708 | 4 | 1 | 37 | 3,7 | 17 | 1,7 | 6 | 5 | 0,5 | 0 | 0 |
+| M. Wolf | M | 10 | 689 | 1 | 0 | 9 | 0,9 | 6 | 0,6 | 5 | 6 | 0,6 | 0 | 0 |
+| C. Brackelmann | D | 8 | 622 | 1 | 0 | 6 | 0,8 | 3 | 0,4 | 9 | 5 | 0,6 | 0 | 0 |
+| A. Ibrahimović | M | 10 | 560 | 1 | 1 | 22 | 2,2 | 11 | 1,1 | 4 | 6 | 0,6 | 1 | 0 |
+| Y. Keitel | D | 9 | 518 | 1 | 0 | 4 | 0,4 | 2 | 0,2 | 4 | 0 | 0,0 | 0 | 0 |
 | Noahkai Banks | D | 5 | 450 | 0 | 0 | 2 | 0,4 | 0 | 0,0 | 8 | 3 | 0,6 | 2 | 0 |
-| Y. Keitel | D | 8 | 428 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 4 | 0 | 0,0 | 0 | 0 |
-| Rodrigo Ribeiro | F | 11 | 372 | 4 | 1 | 13 | 1,2 | 4 | 0,4 | 5 | 1 | 0,1 | 2 | 0 |
-| Abdulay Bah | D | 5 | 370 | 1 | 0 | 7 | 1,4 | 2 | 0,4 | 6 | 2 | 0,4 | 0 | 1 |
+| Abdulay Bah | D | 6 | 415 | 2 | 0 | 8 | 1,3 | 3 | 0,5 | 7 | 2 | 0,3 | 1 | 1 |
+| Rodrigo Ribeiro | F | 12 | 405 | 4 | 1 | 15 | 1,2 | 4 | 0,3 | 6 | 2 | 0,2 | 2 | 0 |
 | J. Gouweleeuw | D | 9 | 339 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 3 | 0,3 | 1 | 0 |
+| A. Claude-Maurice | M | 7 | 271 | 1 | 2 | 6 | 0,9 | 2 | 0,3 | 5 | 11 | 1,6 | 0 | 0 |
 | M. Kömür | M | 12 | 241 | 1 | 0 | 8 | 0,7 | 5 | 0,4 | 2 | 6 | 0,5 | 0 | 0 |
-| A. Claude-Maurice | M | 6 | 214 | 1 | 1 | 6 | 1,0 | 2 | 0,3 | 3 | 7 | 1,2 | 0 | 0 |
-| Seol Young-Woo | D | 8 | 208 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 3 | 0 | 0,0 | 0 | 0 |
-| T. Schnitzer | D | 3 | 110 | 0 | 0 | 2 | 0,7 | 1 | 0,3 | 1 | 2 | 0,7 | 0 | 0 |
+| Seol Young-Woo | D | 9 | 214 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 3 | 0 | 0,0 | 0 | 0 |
+| T. Schnitzer | M | 4 | 155 | 0 | 0 | 3 | 0,8 | 1 | 0,2 | 2 | 2 | 0,5 | 0 | 0 |
 
 ## Últimos partidos de 1. FC Köln
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

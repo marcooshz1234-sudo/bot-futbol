@@ -5565,7 +5565,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.602
-  }
+  },
+  "estado": null,
+  "marcador": [
+   1,
+   5
+  ]
  },
  {
   "tipster": "MAX ANALISTA",
@@ -5589,7 +5594,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.5,
    "prob_cuota": 0.625
-  }
+  },
+  "estado": null,
+  "marcador": [
+   1,
+   5
+  ]
  },
  {
   "tipster": "TipsPro",
@@ -5613,7 +5623,12 @@
    "liga": "Premier League",
    "cuota_bet365": 1.57,
    "prob_cuota": 0.641
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   2
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -5638,7 +5653,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.143
-  }
+  },
+  "estado": null,
+  "marcador": [
+   1,
+   5
+  ]
  },
  {
   "tipster": "ENZO TIPSTER🇦🇷",
@@ -5658,6 +5678,11 @@
    "liga": "Serie A",
    "cuota_bet365": 1.75,
    "prob_cuota": 0.5
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   0,
+   0
+  ]
  }
 ]

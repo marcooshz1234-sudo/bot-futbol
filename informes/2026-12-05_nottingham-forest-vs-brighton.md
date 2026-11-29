@@ -1,7 +1,7 @@
 # Nottingham Forest – Brighton
 **Premier League** · Regular Season - 14 · 05/12/2026 18:30 (hora España) · City Ground
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Nottingham Forest (total) | Nottingham Forest en casa | Brighton (total) | Brighton fuera |
 |---|---|---|---|---|
-| Partidos analizados | 13 | 7 | 19 | 11 |
-| Forma (últimos 5) | VDVDE | VVDDE | VDVVV | DVVED |
-| Balance | 3V 3E 7D | 2V 1E 4D | 12V 4E 3D | 5V 3E 3D |
-| Goles a favor / partido | 0,92 | 0,86 | 2,32 | 1,55 |
-| Goles en contra / partido | 1,46 | 1,14 | 0,68 | 1,09 |
-| Goles a favor 1ª parte | 0,46 | 0,43 | 1,21 | 0,45 |
-| Goles a favor 2ª parte | 0,46 | 0,43 | 1,11 | 1,09 |
-| Goles en contra 1ª parte | 0,46 | 0,00 | 0,47 | 0,73 |
-| Goles en contra 2ª parte | 1,00 | 1,14 | 0,21 | 0,36 |
-| Más de 1,5 goles | 69% | 43% | 79% | 64% |
-| Más de 2,5 goles | 38% | 29% | 53% | 36% |
-| Más de 3,5 goles | 31% | 29% | 47% | 36% |
-| Ambos marcan | 46% | 29% | 21% | 27% |
-| Portería a cero | 8% | 14% | 68% | 55% |
-| Se queda sin marcar | 54% | 71% | 21% | 36% |
-| xG a favor | 1,59 | 1,06 | 2,08 | 1,68 |
-| xG en contra | 1,39 | 1,31 | 1,10 | 1,28 |
-| Tiros / partido | 15,3 | 13,0 | 19,1 | 16,7 |
-| Tiros a puerta / partido | 3,6 | 3,4 | 5,8 | 4,7 |
-| Tiros recibidos | 10,8 | 10,7 | 9,7 | 12,2 |
+| Partidos analizados | 13 | 7 | 20 | 11 |
+| Forma (últimos 5) | VDVDE | VVDDE | DVDVV | DVVED |
+| Balance | 3V 3E 7D | 2V 1E 4D | 12V 4E 4D | 5V 3E 3D |
+| Goles a favor / partido | 0,92 | 0,86 | 2,20 | 1,55 |
+| Goles en contra / partido | 1,46 | 1,14 | 0,70 | 1,09 |
+| Goles a favor 1ª parte | 0,46 | 0,43 | 1,15 | 0,45 |
+| Goles a favor 2ª parte | 0,46 | 0,43 | 1,05 | 1,09 |
+| Goles en contra 1ª parte | 0,46 | 0,00 | 0,50 | 0,73 |
+| Goles en contra 2ª parte | 1,00 | 1,14 | 0,20 | 0,36 |
+| Más de 1,5 goles | 69% | 43% | 75% | 64% |
+| Más de 2,5 goles | 38% | 29% | 50% | 36% |
+| Más de 3,5 goles | 31% | 29% | 45% | 36% |
+| Ambos marcan | 46% | 29% | 20% | 27% |
+| Portería a cero | 8% | 14% | 65% | 55% |
+| Se queda sin marcar | 54% | 71% | 25% | 36% |
+| xG a favor | 1,59 | 1,06 | 2,06 | 1,68 |
+| xG en contra | 1,39 | 1,31 | 1,09 | 1,28 |
+| Tiros / partido | 15,3 | 13,0 | 19,4 | 16,7 |
+| Tiros a puerta / partido | 3,6 | 3,4 | 5,9 | 4,7 |
+| Tiros recibidos | 10,8 | 10,7 | 9,5 | 12,2 |
 | Tiros a puerta recibidos | 3,5 | 2,7 | 3,0 | 4,2 |
 | Posesión media % | 45 | 41 | 63 | 60 |
-| Córners a favor | 4,1 | 3,7 | 6,1 | 5,0 |
-| Córners en contra | 4,2 | 4,4 | 3,8 | 4,5 |
-| Córners a favor 1ª parte | 1,8 | 1,7 | 2,8 | 2,5 |
-| Córners a favor 2ª parte | 2,2 | 2,0 | 3,3 | 2,5 |
-| Córners totales del partido | 8,2 | 8,1 | 9,9 | 9,5 |
-| Córners totales 1ª parte | 4,1 | 3,7 | 4,4 | 4,6 |
+| Córners a favor | 4,1 | 3,7 | 6,0 | 5,0 |
+| Córners en contra | 4,2 | 4,4 | 3,9 | 4,5 |
+| Córners a favor 1ª parte | 1,8 | 1,7 | 2,7 | 2,5 |
+| Córners a favor 2ª parte | 2,2 | 2,0 | 3,2 | 2,5 |
+| Córners totales del partido | 8,2 | 8,1 | 9,8 | 9,5 |
+| Córners totales 1ª parte | 4,1 | 3,7 | 4,3 | 4,6 |
 | Córners totales 2ª parte | 4,2 | 4,4 | 5,5 | 4,9 |
-| Más de 8,5 córners | 38% | 43% | 63% | 55% |
-| Más de 9,5 córners | 38% | 43% | 58% | 55% |
-| Más de 10,5 córners | 23% | 29% | 37% | 27% |
-| Faltas cometidas | 14,2 | 15,1 | 13,3 | 14,0 |
-| Faltas recibidas | 10,7 | 10,9 | 8,4 | 7,5 |
+| Más de 8,5 córners | 38% | 43% | 60% | 55% |
+| Más de 9,5 córners | 38% | 43% | 55% | 55% |
+| Más de 10,5 córners | 23% | 29% | 35% | 27% |
+| Faltas cometidas | 14,2 | 15,1 | 13,4 | 14,0 |
+| Faltas recibidas | 10,7 | 10,9 | 8,6 | 7,5 |
 | Amarillas propias | 2,5 | 2,4 | 2,2 | 2,3 |
-| Amarillas del rival | 1,6 | 1,4 | 1,2 | 0,8 |
-| Rojas / partido | 0,00 | 0,00 | 0,11 | 0,18 |
+| Amarillas del rival | 1,6 | 1,4 | 1,4 | 0,8 |
+| Rojas / partido | 0,00 | 0,00 | 0,10 | 0,18 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Nottingham Forest | Recibe Nottingham Forest | Tarjetas Nottingham Forest | Goles Brighton | Recibe Brighton | Tarjetas Brighton |
 |---|---|---|---|---|---|---|
-| 1-15' | 4 | 0 | 0 | 7 | 5 | 3 |
+| 1-15' | 4 | 0 | 0 | 7 | 6 | 3 |
 | 16-30' | 2 | 2 | 2 | 4 | 2 | 4 |
-| 31-45' | 0 | 4 | 5 | 12 | 2 | 8 |
-| 46-60' | 2 | 6 | 8 | 6 | 0 | 9 |
+| 31-45' | 0 | 4 | 5 | 12 | 2 | 9 |
+| 46-60' | 2 | 6 | 8 | 6 | 0 | 11 |
 | 61-75' | 3 | 2 | 6 | 9 | 2 | 7 |
-| 76-90' | 1 | 5 | 12 | 6 | 2 | 14 |
+| 76-90' | 1 | 5 | 12 | 6 | 2 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -108,33 +108,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Brighton
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Premier League | Brighton 0-1 Newcastle | casa | 3-5 | 26 (8) - 6 (2) | 3-4 |
 | 2026-11-26 | Conference League | Brighton 4-0 Universitatea Craiova | casa | 9-0 | 27 (10) - 4 (2) | 2-2 |
 | 2026-11-22 | Premier League | Hull City 2-0 Brighton | fuera | 4-3 | 15 (8) - 11 (5) | 2-2 |
 | 2026-11-08 | Premier League | Brighton 2-0 Brentford | casa | 7-3 | 20 (6) - 5 (0) | 4-2 |
 | 2026-11-05 | Conference League | Getafe 0-1 Brighton | fuera | 5-5 | 15 (3) - 8 (4) | 4-1 |
 | 2026-10-31 | Premier League | Manchester City 0-1 Brighton | fuera | 2-8 | 7 (3) - 21 (6) | 3-0 |
-| 2026-10-28 | Carabao Cup | Manchester City 2-2 Brighton | fuera | 7-3 | 17 (6) - 13 (3) | 3-1 |
 
 ## Jugadores de Brighton
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| P. Groß | M | 19 | 1598 | 5 | 4 | 28 | 1,5 | 11 | 0,6 | 21 | 4 | 0,2 | 4 | 0 |
-| B. Verbruggen | G | 16 | 1436 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| O. Boscagli | D | 18 | 1387 | 1 | 1 | 9 | 0,5 | 3 | 0,2 | 15 | 13 | 0,7 | 4 | 0 |
-| L. Vušković | D | 18 | 1384 | 1 | 1 | 21 | 1,2 | 4 | 0,2 | 24 | 20 | 1,1 | 2 | 0 |
-| Y. Ayari | M | 18 | 1285 | 3 | 0 | 34 | 1,9 | 11 | 0,6 | 11 | 14 | 0,8 | 3 | 0 |
-| D. Gómez | M | 16 | 1211 | 2 | 2 | 32 | 2,0 | 13 | 0,8 | 18 | 4 | 0,2 | 0 | 0 |
-| M. De Cuyper | D | 18 | 1143 | 5 | 4 | 18 | 1,0 | 6 | 0,3 | 18 | 13 | 0,7 | 4 | 0 |
-| C. Kostoulas | F | 15 | 1038 | 6 | 3 | 41 | 2,7 | 15 | 1,0 | 19 | 13 | 0,9 | 1 | 0 |
+| P. Groß | M | 20 | 1688 | 5 | 4 | 32 | 1,6 | 12 | 0,6 | 22 | 4 | 0,2 | 4 | 0 |
+| B. Verbruggen | G | 17 | 1526 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| O. Boscagli | D | 19 | 1432 | 1 | 1 | 9 | 0,5 | 3 | 0,2 | 16 | 13 | 0,7 | 5 | 0 |
+| L. Vušković | D | 19 | 1428 | 1 | 1 | 23 | 1,2 | 4 | 0,2 | 25 | 22 | 1,2 | 2 | 0 |
+| Y. Ayari | M | 19 | 1375 | 3 | 0 | 36 | 1,9 | 12 | 0,6 | 13 | 16 | 0,8 | 3 | 0 |
+| D. Gómez | M | 17 | 1278 | 2 | 2 | 37 | 2,2 | 14 | 0,8 | 20 | 4 | 0,2 | 0 | 0 |
+| M. De Cuyper | M | 19 | 1233 | 5 | 4 | 21 | 1,1 | 6 | 0,3 | 18 | 14 | 0,7 | 4 | 0 |
+| C. Kostoulas | F | 16 | 1061 | 6 | 3 | 41 | 2,6 | 15 | 0,9 | 20 | 13 | 0,8 | 2 | 0 |
 | Costinha | D | 17 | 986 | 0 | 1 | 10 | 0,6 | 2 | 0,1 | 16 | 7 | 0,4 | 5 | 1 |
 | L. Dunk | D | 14 | 979 | 1 | 0 | 3 | 0,2 | 2 | 0,1 | 9 | 6 | 0,4 | 3 | 0 |
 | M. Yalcouyé | M | 17 | 826 | 4 | 0 | 13 | 0,8 | 7 | 0,4 | 13 | 15 | 0,9 | 0 | 0 |
-| F. Kadıoğlu | D | 11 | 723 | 0 | 1 | 8 | 0,7 | 2 | 0,2 | 3 | 8 | 0,7 | 2 | 0 |
-| José María Andrés Baixauli | M | 11 | 695 | 1 | 1 | 6 | 0,5 | 1 | 0,1 | 20 | 5 | 0,5 | 5 | 0 |
-| G. Rutter | F | 14 | 661 | 3 | 4 | 24 | 1,7 | 12 | 0,9 | 12 | 5 | 0,4 | 1 | 0 |
+| F. Kadıoğlu | D | 12 | 790 | 0 | 1 | 8 | 0,7 | 2 | 0,2 | 3 | 10 | 0,8 | 2 | 0 |
+| José María Andrés Baixauli | M | 12 | 785 | 1 | 1 | 6 | 0,5 | 1 | 0,1 | 23 | 6 | 0,5 | 5 | 0 |
+| G. Rutter | F | 15 | 751 | 3 | 4 | 31 | 2,1 | 16 | 1,1 | 13 | 7 | 0,5 | 1 | 0 |
 | J. Hinshelwood | M | 12 | 574 | 4 | 1 | 22 | 1,8 | 10 | 0,8 | 9 | 5 | 0,4 | 0 | 0 |
-| M. Svoboda | D | 7 | 453 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 8 | 0 | 0,0 | 2 | 0 |
-| I. Osman | F | 10 | 397 | 2 | 3 | 15 | 1,5 | 4 | 0,4 | 8 | 4 | 0,4 | 0 | 0 |
+| M. Svoboda | D | 8 | 543 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 10 | 2 | 0,2 | 2 | 0 |
+| I. Osman | F | 11 | 409 | 2 | 3 | 15 | 1,4 | 4 | 0,4 | 8 | 4 | 0,4 | 0 | 0 |
+| M. Wieffer | M | 8 | 406 | 1 | 0 | 8 | 1,0 | 1 | 0,1 | 6 | 5 | 0,6 | 2 | 0 |
+| P. Struijk | D | 8 | 399 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 7 | 3 | 0,4 | 2 | 1 |
 | M. O&apos;Riley | F | 9 | 384 | 1 | 0 | 8 | 0,9 | 3 | 0,3 | 1 | 4 | 0,4 | 0 | 0 |
-| M. Wieffer | M | 7 | 373 | 1 | 0 | 7 | 1,0 | 1 | 0,1 | 6 | 5 | 0,7 | 2 | 0 |
-| Jaouen Hadjam | M | 7 | 366 | 1 | 2 | 4 | 0,6 | 2 | 0,3 | 6 | 1 | 0,1 | 2 | 0 |

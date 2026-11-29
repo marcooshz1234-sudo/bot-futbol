@@ -1,7 +1,7 @@
 # Bayer Leverkusen – Borussia Mönchengladbach
 **Bundesliga** · Regular Season - 12 · 05/12/2026 15:30 (hora España) · BayArena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 08:21_
@@ -65,53 +65,53 @@ _Actualizadas: 29/11 08:21_
 ## Estadísticas de equipo
 | | Bayer Leverkusen (total) | Bayer Leverkusen en casa | Borussia Mönchengladbach (total) | Borussia Mönchengladbach fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 8 | 13 | 7 |
-| Forma (últimos 5) | VVVDD | VDDVV | EDDEV | EDVDD |
-| Balance | 12V 1E 4D | 6V 0E 2D | 3V 2E 8D | 2V 1E 4D |
-| Goles a favor / partido | 2,53 | 2,62 | 1,69 | 1,86 |
-| Goles en contra / partido | 1,18 | 1,00 | 2,23 | 2,57 |
-| Goles a favor 1ª parte | 1,18 | 1,00 | 0,77 | 0,86 |
-| Goles a favor 2ª parte | 1,35 | 1,62 | 0,92 | 1,00 |
-| Goles en contra 1ª parte | 0,53 | 0,62 | 0,85 | 1,00 |
-| Goles en contra 2ª parte | 0,65 | 0,38 | 1,38 | 1,57 |
+| Partidos analizados | 18 | 8 | 13 | 7 |
+| Forma (últimos 5) | VVVVD | VDDVV | EDDEV | EDVDD |
+| Balance | 13V 1E 4D | 6V 0E 2D | 3V 2E 8D | 2V 1E 4D |
+| Goles a favor / partido | 2,50 | 2,62 | 1,69 | 1,86 |
+| Goles en contra / partido | 1,17 | 1,00 | 2,23 | 2,57 |
+| Goles a favor 1ª parte | 1,11 | 1,00 | 0,77 | 0,86 |
+| Goles a favor 2ª parte | 1,39 | 1,62 | 0,92 | 1,00 |
+| Goles en contra 1ª parte | 0,56 | 0,62 | 0,85 | 1,00 |
+| Goles en contra 2ª parte | 0,61 | 0,38 | 1,38 | 1,57 |
 | Más de 1,5 goles | 94% | 88% | 85% | 100% |
-| Más de 2,5 goles | 71% | 62% | 77% | 100% |
-| Más de 3,5 goles | 53% | 50% | 54% | 71% |
-| Ambos marcan | 41% | 38% | 54% | 57% |
-| Portería a cero | 47% | 50% | 23% | 14% |
-| Se queda sin marcar | 12% | 12% | 31% | 29% |
-| xG a favor | 2,36 | 2,39 | 1,55 | 1,69 |
-| xG en contra | 1,35 | 1,15 | 1,99 | 2,23 |
-| Tiros / partido | 18,8 | 18,4 | 15,5 | 17,3 |
+| Más de 2,5 goles | 72% | 62% | 77% | 100% |
+| Más de 3,5 goles | 50% | 50% | 54% | 71% |
+| Ambos marcan | 44% | 38% | 54% | 57% |
+| Portería a cero | 44% | 50% | 23% | 14% |
+| Se queda sin marcar | 11% | 12% | 31% | 29% |
+| xG a favor | 2,38 | 2,39 | 1,55 | 1,69 |
+| xG en contra | 1,33 | 1,15 | 1,99 | 2,23 |
+| Tiros / partido | 19,2 | 18,4 | 15,5 | 17,3 |
 | Tiros a puerta / partido | 7,1 | 7,5 | 5,2 | 6,0 |
-| Tiros recibidos | 10,6 | 8,6 | 16,0 | 17,1 |
+| Tiros recibidos | 10,7 | 8,6 | 16,0 | 17,1 |
 | Tiros a puerta recibidos | 3,4 | 2,6 | 6,8 | 7,1 |
 | Posesión media % | 60 | 58 | 46 | 47 |
-| Córners a favor | 7,2 | 8,6 | 5,2 | 4,9 |
-| Córners en contra | 3,5 | 2,9 | 5,5 | 5,4 |
+| Córners a favor | 7,1 | 8,6 | 5,2 | 4,9 |
+| Córners en contra | 3,4 | 2,9 | 5,5 | 5,4 |
 | Córners a favor 1ª parte | 3,1 | 3,6 | 2,7 | 2,7 |
-| Córners a favor 2ª parte | 4,1 | 5,0 | 2,5 | 2,1 |
-| Córners totales del partido | 10,6 | 11,5 | 10,8 | 10,3 |
-| Córners totales 1ª parte | 5,1 | 5,0 | 4,9 | 4,7 |
-| Córners totales 2ª parte | 5,5 | 6,5 | 5,8 | 5,6 |
-| Más de 8,5 córners | 53% | 62% | 77% | 71% |
-| Más de 9,5 córners | 47% | 62% | 62% | 57% |
-| Más de 10,5 córners | 47% | 62% | 54% | 57% |
-| Faltas cometidas | 11,5 | 11,0 | 13,4 | 14,0 |
+| Córners a favor 2ª parte | 4,0 | 5,0 | 2,5 | 2,1 |
+| Córners totales del partido | 10,4 | 11,5 | 10,8 | 10,3 |
+| Córners totales 1ª parte | 5,0 | 5,0 | 4,9 | 4,7 |
+| Córners totales 2ª parte | 5,4 | 6,5 | 5,8 | 5,6 |
+| Más de 8,5 córners | 50% | 62% | 77% | 71% |
+| Más de 9,5 córners | 44% | 62% | 62% | 57% |
+| Más de 10,5 córners | 44% | 62% | 54% | 57% |
+| Faltas cometidas | 11,2 | 11,0 | 13,4 | 14,0 |
 | Faltas recibidas | 10,5 | 9,5 | 9,1 | 7,9 |
-| Amarillas propias | 1,9 | 1,6 | 2,5 | 2,3 |
+| Amarillas propias | 1,8 | 1,6 | 2,5 | 2,3 |
 | Amarillas del rival | 2,1 | 1,8 | 1,5 | 1,1 |
 | Rojas / partido | 0,00 | 0,00 | 0,23 | 0,29 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Bayer Leverkusen | Recibe Bayer Leverkusen | Tarjetas Bayer Leverkusen | Goles Borussia Mönchengladbach | Recibe Borussia Mönchengladbach | Tarjetas Borussia Mönchengladbach |
 |---|---|---|---|---|---|---|
-| 1-15' | 7 | 5 | 2 | 3 | 3 | 2 |
+| 1-15' | 7 | 6 | 3 | 3 | 3 | 2 |
 | 16-30' | 5 | 2 | 3 | 3 | 6 | 2 |
 | 31-45' | 8 | 2 | 4 | 4 | 2 | 10 |
 | 46-60' | 8 | 4 | 7 | 7 | 3 | 8 |
-| 61-75' | 5 | 1 | 5 | 3 | 4 | 2 |
-| 76-90' | 10 | 6 | 14 | 2 | 11 | 12 |
+| 61-75' | 6 | 1 | 5 | 3 | 4 | 2 |
+| 76-90' | 11 | 6 | 14 | 2 | 11 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -129,35 +129,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Bayer Leverkusen
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Bundesliga | Borussia Dortmund 1-2 Bayer Leverkusen | fuera | 5-2 | 25 (7) - 13 (4) | 1-2 |
 | 2026-11-26 | Europa League | Dinamo Zagreb 0-2 Bayer Leverkusen | fuera | 6-6 | 9 (2) - 14 (3) | 1-3 |
 | 2026-11-21 | Bundesliga | Bayer Leverkusen 4-0 SC Paderborn 07 | casa | 8-3 | 20 (10) - 8 (1) | 2-0 |
 | 2026-11-08 | Bundesliga | 1. FC Köln 1-2 Bayer Leverkusen | fuera | 6-2 | 14 (8) - 12 (6) | 5-6 |
 | 2026-11-05 | Europa League | Bayer Leverkusen 0-1 Marseille | casa | 6-2 | 10 (3) - 8 (2) | 1-3 |
 | 2026-10-31 | Bundesliga | Bayer Leverkusen 2-4 VfB Stuttgart | casa | 12-3 | 24 (8) - 15 (7) | 4-4 |
-| 2026-10-28 | DFB-Pokal | Bayer Leverkusen 5-2 1. FC Nürnberg | casa | 13-3 | 25 (10) - 5 (3) | 2-1 |
 
 ## Jugadores de Bayer Leverkusen
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Aleix García | M | 17 | 1489 | 1 | 5 | 19 | 1,1 | 6 | 0,4 | 5 | 5 | 0,3 | 3 | 0 |
-| E. Tapsoba | D | 17 | 1370 | 2 | 1 | 12 | 0,7 | 5 | 0,3 | 7 | 6 | 0,4 | 2 | 0 |
-| Miguel Gutiérrez | D | 16 | 1326 | 1 | 4 | 10 | 0,6 | 4 | 0,2 | 14 | 11 | 0,7 | 3 | 0 |
-| M. Flekken | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| P. Schick | F | 17 | 1228 | 13 | 2 | 52 | 3,1 | 26 | 1,5 | 13 | 15 | 0,9 | 1 | 0 |
-| F. Medina | D | 16 | 1190 | 2 | 0 | 10 | 0,6 | 6 | 0,4 | 16 | 8 | 0,5 | 4 | 0 |
-| I. Maza | M | 15 | 1158 | 4 | 4 | 31 | 2,1 | 9 | 0,6 | 21 | 21 | 1,4 | 3 | 0 |
-| J. Quansah | D | 16 | 1131 | 2 | 1 | 18 | 1,1 | 4 | 0,2 | 16 | 12 | 0,8 | 2 | 0 |
-| Afonso Moreira | M | 16 | 1045 | 2 | 4 | 34 | 2,1 | 18 | 1,1 | 12 | 19 | 1,2 | 2 | 0 |
-| E. Fernández | M | 16 | 1007 | 2 | 0 | 9 | 0,6 | 4 | 0,2 | 16 | 23 | 1,4 | 5 | 0 |
-| M. Tillman | M | 16 | 847 | 2 | 3 | 12 | 0,8 | 6 | 0,4 | 12 | 19 | 1,2 | 0 | 0 |
+| Aleix García | M | 18 | 1579 | 1 | 6 | 19 | 1,1 | 6 | 0,3 | 5 | 6 | 0,3 | 4 | 0 |
+| E. Tapsoba | D | 18 | 1460 | 2 | 1 | 12 | 0,7 | 5 | 0,3 | 9 | 7 | 0,4 | 2 | 0 |
+| Miguel Gutiérrez | D | 17 | 1416 | 1 | 4 | 11 | 0,6 | 4 | 0,2 | 15 | 11 | 0,6 | 3 | 0 |
+| M. Flekken | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| P. Schick | F | 18 | 1316 | 14 | 2 | 57 | 3,2 | 28 | 1,6 | 13 | 16 | 0,9 | 1 | 0 |
+| F. Medina | D | 17 | 1280 | 2 | 0 | 10 | 0,6 | 6 | 0,4 | 18 | 9 | 0,5 | 4 | 0 |
+| I. Maza | M | 16 | 1246 | 4 | 4 | 37 | 2,3 | 10 | 0,6 | 21 | 25 | 1,6 | 3 | 0 |
+| J. Quansah | D | 17 | 1221 | 2 | 1 | 19 | 1,1 | 4 | 0,2 | 16 | 12 | 0,7 | 2 | 0 |
+| Afonso Moreira | M | 17 | 1121 | 2 | 4 | 35 | 2,1 | 19 | 1,1 | 12 | 21 | 1,2 | 2 | 0 |
+| E. Fernández | M | 17 | 1097 | 3 | 0 | 11 | 0,6 | 5 | 0,3 | 17 | 23 | 1,4 | 5 | 0 |
+| M. Tillman | M | 17 | 861 | 2 | 3 | 13 | 0,8 | 6 | 0,4 | 12 | 20 | 1,2 | 0 | 0 |
+| M. Diaby | F | 12 | 648 | 1 | 1 | 12 | 1,0 | 3 | 0,2 | 7 | 2 | 0,2 | 1 | 0 |
 | L. Badé | D | 10 | 626 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 14 | 1 | 0,1 | 2 | 0 |
-| M. Diaby | M | 11 | 619 | 1 | 1 | 9 | 0,8 | 2 | 0,2 | 7 | 2 | 0,2 | 1 | 0 |
 | Lucas Vázquez | M | 11 | 587 | 2 | 0 | 6 | 0,5 | 3 | 0,3 | 9 | 12 | 1,1 | 1 | 0 |
 | R. Andrich | M | 12 | 520 | 1 | 0 | 8 | 0,7 | 4 | 0,3 | 13 | 4 | 0,3 | 1 | 0 |
-| N. Tella | F | 9 | 379 | 1 | 2 | 17 | 1,9 | 7 | 0,8 | 6 | 7 | 0,8 | 0 | 0 |
+| N. Tella | M | 10 | 440 | 1 | 2 | 22 | 2,2 | 8 | 0,8 | 7 | 7 | 0,7 | 0 | 0 |
 | J. Hofmann | M | 11 | 365 | 3 | 0 | 11 | 1,0 | 7 | 0,6 | 2 | 1 | 0,1 | 1 | 0 |
 | J. Blaswich | G | 3 | 270 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,7 | 0 | 0 |
-| Christian Kofane | F | 8 | 227 | 3 | 0 | 13 | 1,6 | 5 | 0,6 | 8 | 1 | 0,1 | 0 | 0 |
+| Christian Kofane | F | 9 | 229 | 3 | 0 | 13 | 1,4 | 5 | 0,6 | 8 | 1 | 0,1 | 0 | 0 |
 | M. Terrier | F | 4 | 117 | 0 | 0 | 5 | 1,2 | 3 | 0,8 | 2 | 0 | 0,0 | 0 | 0 |
 
 ## Últimos partidos de Borussia Mönchengladbach

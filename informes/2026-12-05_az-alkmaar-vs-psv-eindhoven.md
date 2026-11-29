@@ -1,7 +1,7 @@
 # AZ Alkmaar – PSV Eindhoven
 **Eredivisie** · Regular Season - 15 · 05/12/2026 20:00 (hora España) · AFAS Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 08:22_
@@ -62,41 +62,41 @@ _Actualizadas: 29/11 08:22_
 ## Estadísticas de equipo
 | | AZ Alkmaar (total) | AZ Alkmaar en casa | PSV Eindhoven (total) | PSV Eindhoven fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 19 | 10 |
-| Forma (últimos 5) | VVVDD | VDDVV | VDVVD | DVVVD |
-| Balance | 11V 2E 5D | 5V 1E 2D | 11V 3E 5D | 6V 0E 4D |
-| Goles a favor / partido | 2,22 | 2,00 | 2,74 | 2,50 |
-| Goles en contra / partido | 1,28 | 1,38 | 1,32 | 1,70 |
-| Goles a favor 1ª parte | 0,61 | 0,62 | 1,37 | 1,50 |
-| Goles a favor 2ª parte | 1,61 | 1,38 | 1,37 | 1,00 |
-| Goles en contra 1ª parte | 0,72 | 0,50 | 0,47 | 0,40 |
-| Goles en contra 2ª parte | 0,56 | 0,88 | 0,84 | 1,30 |
-| Más de 1,5 goles | 83% | 88% | 89% | 80% |
-| Más de 2,5 goles | 56% | 50% | 74% | 80% |
-| Más de 3,5 goles | 44% | 25% | 58% | 60% |
-| Ambos marcan | 56% | 62% | 74% | 80% |
-| Portería a cero | 22% | 25% | 21% | 10% |
-| Se queda sin marcar | 22% | 12% | 5% | 10% |
-| xG a favor | 2,08 | 2,52 | 2,32 | 2,09 |
-| xG en contra | 1,30 | 1,20 | 1,49 | 1,57 |
-| Tiros / partido | 16,7 | 17,1 | 18,3 | 16,0 |
-| Tiros a puerta / partido | 6,1 | 5,6 | 6,2 | 5,5 |
+| Partidos analizados | 19 | 8 | 19 | 10 |
+| Forma (últimos 5) | EVVVD | VDDVV | VDVVD | DVVVD |
+| Balance | 11V 3E 5D | 5V 1E 2D | 11V 3E 5D | 6V 0E 4D |
+| Goles a favor / partido | 2,16 | 2,00 | 2,74 | 2,50 |
+| Goles en contra / partido | 1,26 | 1,38 | 1,32 | 1,70 |
+| Goles a favor 1ª parte | 0,58 | 0,62 | 1,37 | 1,50 |
+| Goles a favor 2ª parte | 1,58 | 1,38 | 1,37 | 1,00 |
+| Goles en contra 1ª parte | 0,74 | 0,50 | 0,47 | 0,40 |
+| Goles en contra 2ª parte | 0,53 | 0,88 | 0,84 | 1,30 |
+| Más de 1,5 goles | 84% | 88% | 89% | 80% |
+| Más de 2,5 goles | 53% | 50% | 74% | 80% |
+| Más de 3,5 goles | 42% | 25% | 58% | 60% |
+| Ambos marcan | 58% | 62% | 74% | 80% |
+| Portería a cero | 21% | 25% | 21% | 10% |
+| Se queda sin marcar | 21% | 12% | 5% | 10% |
+| xG a favor | 2,04 | 2,52 | 2,32 | 2,09 |
+| xG en contra | 1,29 | 1,20 | 1,49 | 1,57 |
+| Tiros / partido | 17,0 | 17,1 | 18,3 | 16,0 |
+| Tiros a puerta / partido | 6,0 | 5,6 | 6,2 | 5,5 |
 | Tiros recibidos | 10,6 | 8,9 | 12,2 | 13,8 |
 | Tiros a puerta recibidos | 3,4 | 3,0 | 4,8 | 4,5 |
 | Posesión media % | 58 | 57 | 59 | 55 |
-| Córners a favor | 6,3 | 6,5 | 5,9 | 4,8 |
-| Córners en contra | 3,7 | 3,0 | 3,5 | 2,9 |
+| Córners a favor | 6,6 | 6,5 | 5,9 | 4,8 |
+| Córners en contra | 3,6 | 3,0 | 3,5 | 2,9 |
 | Córners a favor 1ª parte | 2,4 | 2,5 | 2,7 | 2,2 |
-| Córners a favor 2ª parte | 3,9 | 4,0 | 3,3 | 2,6 |
-| Córners totales del partido | 10,1 | 9,5 | 9,4 | 7,7 |
+| Córners a favor 2ª parte | 4,2 | 4,0 | 3,3 | 2,6 |
+| Córners totales del partido | 10,2 | 9,5 | 9,4 | 7,7 |
 | Córners totales 1ª parte | 4,1 | 3,8 | 3,9 | 3,2 |
-| Córners totales 2ª parte | 6,0 | 5,8 | 5,5 | 4,5 |
-| Más de 8,5 córners | 67% | 50% | 58% | 30% |
-| Más de 9,5 córners | 44% | 38% | 53% | 30% |
-| Más de 10,5 córners | 44% | 38% | 47% | 30% |
-| Faltas cometidas | 12,2 | 11,9 | 10,5 | 10,7 |
-| Faltas recibidas | 12,9 | 13,2 | 9,3 | 11,0 |
-| Amarillas propias | 1,6 | 1,2 | 1,6 | 2,0 |
+| Córners totales 2ª parte | 6,2 | 5,8 | 5,5 | 4,5 |
+| Más de 8,5 córners | 68% | 50% | 58% | 30% |
+| Más de 9,5 córners | 47% | 38% | 53% | 30% |
+| Más de 10,5 córners | 47% | 38% | 47% | 30% |
+| Faltas cometidas | 12,0 | 11,9 | 10,5 | 10,7 |
+| Faltas recibidas | 12,5 | 13,2 | 9,3 | 11,0 |
+| Amarillas propias | 1,5 | 1,2 | 1,6 | 2,0 |
 | Amarillas del rival | 1,7 | 1,6 | 2,2 | 2,3 |
 | Rojas / partido | 0,00 | 0,00 | 0,05 | 0,10 |
 
@@ -104,11 +104,11 @@ _Actualizadas: 29/11 08:22_
 | Tramo | Goles AZ Alkmaar | Recibe AZ Alkmaar | Tarjetas AZ Alkmaar | Goles PSV Eindhoven | Recibe PSV Eindhoven | Tarjetas PSV Eindhoven |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 6 | 3 | 7 | 4 | 2 |
-| 16-30' | 5 | 5 | 4 | 10 | 2 | 3 |
-| 31-45' | 3 | 2 | 3 | 9 | 3 | 8 |
+| 16-30' | 5 | 5 | 5 | 10 | 2 | 3 |
+| 31-45' | 3 | 3 | 3 | 9 | 3 | 8 |
 | 46-60' | 8 | 4 | 5 | 9 | 5 | 4 |
 | 61-75' | 8 | 2 | 5 | 5 | 4 | 10 |
-| 76-90' | 13 | 4 | 8 | 12 | 7 | 5 |
+| 76-90' | 14 | 4 | 8 | 12 | 7 | 5 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -126,35 +126,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de AZ Alkmaar
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Eredivisie | PEC Zwolle 1-1 AZ Alkmaar | fuera | 11-2 | 23 (5) - 10 (3) | 1-2 |
 | 2026-11-26 | Europa League | Sparta Praha 2-4 AZ Alkmaar | fuera | 0-2 | 18 (6) - 19 (5) | 3-1 |
 | 2026-11-22 | Eredivisie | Sparta Rotterdam 1-5 AZ Alkmaar | fuera | 4-5 | 14 (8) - 11 (2) | 1-3 |
 | 2026-11-08 | Eredivisie | AZ Alkmaar 4-3 Groningen | casa | 7-0 | 19 (5) - 9 (5) | 1-2 |
 | 2026-11-05 | Europa League | AZ Alkmaar 1-2 Juventus | casa | 4-2 | 18 (3) - 9 (3) | 1-3 |
 | 2026-10-31 | Eredivisie | Ajax 1-0 AZ Alkmaar | fuera | 8-1 | 19 (5) - 9 (2) | 2-1 |
-| 2026-10-25 | Eredivisie | AZ Alkmaar 0-2 Twente | casa | 3-6 | 13 (5) - 16 (5) | 3-1 |
 
 ## Jugadores de AZ Alkmaar
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| J. De Busser | G | 18 | 1620 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,3 | 0 | 0 |
-| P. Koopmeiners | M | 18 | 1615 | 3 | 1 | 21 | 1,2 | 8 | 0,4 | 35 | 12 | 0,7 | 3 | 0 |
-| R. Daal | F | 18 | 1402 | 7 | 5 | 33 | 1,8 | 18 | 1,0 | 8 | 30 | 1,7 | 3 | 0 |
-| M. Meerdink | F | 17 | 1291 | 9 | 3 | 43 | 2,5 | 21 | 1,2 | 27 | 23 | 1,4 | 0 | 0 |
-| W. Goes | D | 16 | 1278 | 0 | 1 | 7 | 0,4 | 0 | 0,0 | 13 | 16 | 1,0 | 2 | 0 |
-| D. Kwakman | M | 17 | 1250 | 2 | 2 | 21 | 1,2 | 7 | 0,4 | 10 | 31 | 1,8 | 0 | 0 |
-| E. Dijkstra | D | 15 | 1185 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 5 | 13 | 0,9 | 1 | 0 |
+| J. De Busser | G | 19 | 1710 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,3 | 0 | 0 |
+| P. Koopmeiners | M | 19 | 1705 | 3 | 1 | 21 | 1,1 | 8 | 0,4 | 35 | 12 | 0,6 | 3 | 0 |
+| R. Daal | M | 19 | 1492 | 7 | 5 | 37 | 1,9 | 18 | 0,9 | 9 | 30 | 1,6 | 3 | 0 |
+| M. Meerdink | F | 18 | 1381 | 9 | 3 | 45 | 2,5 | 21 | 1,2 | 29 | 24 | 1,3 | 0 | 0 |
+| D. Kwakman | M | 18 | 1340 | 2 | 2 | 22 | 1,2 | 7 | 0,4 | 10 | 31 | 1,7 | 0 | 0 |
+| W. Goes | D | 17 | 1323 | 0 | 1 | 8 | 0,5 | 0 | 0,0 | 14 | 17 | 1,0 | 3 | 0 |
+| E. Dijkstra | D | 16 | 1263 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 6 | 14 | 0,9 | 1 | 0 |
+| M. Chávez | D | 16 | 1181 | 3 | 5 | 13 | 0,8 | 8 | 0,5 | 17 | 15 | 0,9 | 1 | 0 |
 | L. Schouten | D | 14 | 1181 | 1 | 0 | 8 | 0,6 | 1 | 0,1 | 17 | 6 | 0,4 | 2 | 0 |
-| M. Chávez | D | 15 | 1103 | 3 | 5 | 12 | 0,8 | 7 | 0,5 | 17 | 13 | 0,9 | 1 | 0 |
-| C. Stengs | F | 17 | 801 | 2 | 3 | 14 | 0,8 | 6 | 0,4 | 14 | 6 | 0,4 | 1 | 0 |
+| C. Stengs | M | 18 | 835 | 2 | 3 | 15 | 0,8 | 6 | 0,3 | 14 | 6 | 0,3 | 1 | 0 |
+| A. Oufkir | M | 18 | 722 | 5 | 0 | 21 | 1,2 | 12 | 0,7 | 19 | 12 | 0,7 | 7 | 0 |
+| V. Byskov | M | 14 | 704 | 1 | 3 | 19 | 1,4 | 8 | 0,6 | 3 | 11 | 0,8 | 0 | 0 |
+| W. Hoedt | D | 9 | 693 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 11 | 6 | 0,7 | 2 | 0 |
 | Weslley Patati | M | 13 | 663 | 3 | 1 | 24 | 1,8 | 9 | 0,7 | 15 | 15 | 1,2 | 3 | 0 |
-| V. Byskov | M | 13 | 648 | 1 | 3 | 17 | 1,3 | 6 | 0,5 | 3 | 11 | 0,8 | 0 | 0 |
-| A. Oufkir | F | 17 | 632 | 5 | 0 | 18 | 1,1 | 11 | 0,6 | 18 | 12 | 0,7 | 7 | 0 |
-| W. Hoedt | D | 8 | 615 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 9 | 5 | 0,6 | 2 | 0 |
-| J. Clasie | M | 12 | 592 | 1 | 0 | 5 | 0,4 | 1 | 0,1 | 2 | 0 | 0,0 | 0 | 0 |
-| M. de Wit | D | 10 | 524 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 6 | 3 | 0,3 | 1 | 0 |
+| J. Clasie | M | 13 | 637 | 2 | 0 | 8 | 0,6 | 2 | 0,2 | 2 | 0 | 0,0 | 0 | 0 |
+| M. de Wit | D | 11 | 536 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 6 | 3 | 0,3 | 1 | 0 |
 | K. Smit | M | 8 | 459 | 0 | 2 | 9 | 1,1 | 2 | 0,2 | 8 | 4 | 0,5 | 0 | 0 |
-| B. Kovacs | F | 9 | 302 | 0 | 0 | 13 | 1,4 | 2 | 0,2 | 4 | 10 | 1,1 | 0 | 0 |
-| D. Kasius | D | 8 | 249 | 0 | 0 | 5 | 0,6 | 1 | 0,1 | 1 | 2 | 0,2 | 1 | 0 |
+| B. Kovacs | F | 10 | 314 | 0 | 1 | 16 | 1,6 | 2 | 0,2 | 4 | 10 | 1,0 | 0 | 0 |
+| D. Kasius | D | 9 | 261 | 0 | 0 | 6 | 0,7 | 1 | 0,1 | 1 | 2 | 0,2 | 1 | 0 |
 | S. Maikuma | D | 9 | 200 | 1 | 1 | 2 | 0,2 | 2 | 0,2 | 5 | 4 | 0,4 | 1 | 0 |
 
 ## Últimos partidos de PSV Eindhoven

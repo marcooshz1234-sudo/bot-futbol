@@ -1,10 +1,10 @@
 # Alaves – Espanyol
 **LaLiga** · Regular Season - 15 · 04/12/2026 21:00 (hora España) · Estadio Mendizorrotza
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
-_Actualizadas: 28/11 08:45_
+_Actualizadas: 29/11 21:30_
 
 - **1X2:** 1 **1.90**  ·  X **3.40**  ·  2 **3.90**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.30**  ·  X2 **1.91**

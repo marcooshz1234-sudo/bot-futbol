@@ -1,10 +1,10 @@
 # Athletic Club – Real Madrid
 **LaLiga** · Regular Season - 15 · 06/12/2026 16:15 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
-_Actualizadas: 28/11 21:02_
+_Actualizadas: 29/11 21:31_
 
 - **1X2:** 1 **4.75**  ·  X **4.00**  ·  2 **1.62**
 - **Doble oportunidad:** 1X **2.25**  ·  12 **1.22**  ·  X2 **1.18**
@@ -14,7 +14,7 @@ _Actualizadas: 28/11 21:02_
     - 2,5: más **1.53** · menos **2.50**
     - 3,5: más **2.30** · menos **1.62**
     - 4,5: más **4.00** · menos **1.25**
-    - 5,5: más **8.00** · menos **1.08**
+    - 5,5: más **7.00** · menos **1.10**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.20** · menos **1.62**

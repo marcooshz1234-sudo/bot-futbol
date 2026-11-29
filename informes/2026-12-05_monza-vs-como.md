@@ -1,7 +1,7 @@
 # Monza – Como
 **Serie A** · Regular Season - 14 · 05/12/2026 15:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 08:21_
@@ -62,53 +62,53 @@ _Actualizadas: 29/11 08:21_
 ## Estadísticas de equipo
 | | Monza (total) | Monza en casa | Como (total) | Como fuera |
 |---|---|---|---|---|
-| Partidos analizados | 14 | 7 | 17 | 9 |
-| Forma (últimos 5) | VDDDD | VDDVV | VVDVV | DVVVD |
-| Balance | 5V 1E 8D | 4V 0E 3D | 12V 2E 3D | 5V 1E 3D |
-| Goles a favor / partido | 1,71 | 2,14 | 2,35 | 2,67 |
-| Goles en contra / partido | 1,79 | 1,29 | 0,94 | 1,44 |
-| Goles a favor 1ª parte | 0,79 | 0,86 | 1,00 | 1,22 |
-| Goles a favor 2ª parte | 0,93 | 1,29 | 1,35 | 1,44 |
-| Goles en contra 1ª parte | 0,86 | 0,57 | 0,59 | 1,11 |
+| Partidos analizados | 15 | 7 | 17 | 9 |
+| Forma (últimos 5) | DVDDD | VDDVV | VVDVV | DVVVD |
+| Balance | 5V 1E 9D | 4V 0E 3D | 12V 2E 3D | 5V 1E 3D |
+| Goles a favor / partido | 1,60 | 2,14 | 2,35 | 2,67 |
+| Goles en contra / partido | 1,93 | 1,29 | 0,94 | 1,44 |
+| Goles a favor 1ª parte | 0,73 | 0,86 | 1,00 | 1,22 |
+| Goles a favor 2ª parte | 0,87 | 1,29 | 1,35 | 1,44 |
+| Goles en contra 1ª parte | 1,00 | 0,57 | 0,59 | 1,11 |
 | Goles en contra 2ª parte | 0,93 | 0,71 | 0,35 | 0,33 |
-| Más de 1,5 goles | 86% | 86% | 82% | 100% |
-| Más de 2,5 goles | 79% | 86% | 53% | 67% |
-| Más de 3,5 goles | 50% | 43% | 41% | 56% |
-| Ambos marcan | 64% | 43% | 59% | 78% |
-| Portería a cero | 29% | 43% | 29% | 0% |
-| Se queda sin marcar | 7% | 14% | 18% | 22% |
-| xG a favor | 1,60 | 1,54 | 1,85 | 1,80 |
-| xG en contra | 1,43 | 1,52 | 1,14 | 1,47 |
+| Más de 1,5 goles | 87% | 86% | 82% | 100% |
+| Más de 2,5 goles | 80% | 86% | 53% | 67% |
+| Más de 3,5 goles | 53% | 43% | 41% | 56% |
+| Ambos marcan | 60% | 43% | 59% | 78% |
+| Portería a cero | 27% | 43% | 29% | 0% |
+| Se queda sin marcar | 13% | 14% | 18% | 22% |
+| xG a favor | 1,55 | 1,54 | 1,85 | 1,80 |
+| xG en contra | 1,58 | 1,52 | 1,14 | 1,47 |
 | Tiros / partido | 14,4 | 16,1 | 16,9 | 17,3 |
-| Tiros a puerta / partido | 5,6 | 5,6 | 6,1 | 6,7 |
-| Tiros recibidos | 13,4 | 14,3 | 12,0 | 14,6 |
-| Tiros a puerta recibidos | 5,1 | 6,0 | 3,3 | 4,1 |
+| Tiros a puerta / partido | 5,5 | 5,6 | 6,1 | 6,7 |
+| Tiros recibidos | 13,7 | 14,3 | 12,0 | 14,6 |
+| Tiros a puerta recibidos | 5,3 | 6,0 | 3,3 | 4,1 |
 | Posesión media % | 45 | 45 | 60 | 59 |
-| Córners a favor | 4,4 | 4,1 | 5,0 | 5,3 |
-| Córners en contra | 4,5 | 3,9 | 4,1 | 5,0 |
-| Córners a favor 1ª parte | 2,1 | 2,3 | 2,6 | 2,8 |
-| Córners a favor 2ª parte | 2,3 | 1,9 | 2,4 | 2,6 |
-| Córners totales del partido | 8,9 | 8,0 | 9,1 | 10,3 |
-| Córners totales 1ª parte | 4,1 | 4,3 | 4,2 | 4,6 |
+| Córners a favor | 4,3 | 4,1 | 5,0 | 5,3 |
+| Córners en contra | 4,4 | 3,9 | 4,1 | 5,0 |
+| Córners a favor 1ª parte | 1,9 | 2,3 | 2,6 | 2,8 |
+| Córners a favor 2ª parte | 2,4 | 1,9 | 2,4 | 2,6 |
+| Córners totales del partido | 8,7 | 8,0 | 9,1 | 10,3 |
+| Córners totales 1ª parte | 4,0 | 4,3 | 4,2 | 4,6 |
 | Córners totales 2ª parte | 4,7 | 3,7 | 4,8 | 5,8 |
-| Más de 8,5 córners | 57% | 57% | 59% | 78% |
-| Más de 9,5 córners | 36% | 29% | 41% | 56% |
-| Más de 10,5 córners | 21% | 14% | 29% | 44% |
-| Faltas cometidas | 11,8 | 11,1 | 9,2 | 9,0 |
-| Faltas recibidas | 11,1 | 10,3 | 11,6 | 13,0 |
-| Amarillas propias | 1,6 | 1,9 | 1,2 | 1,0 |
-| Amarillas del rival | 1,6 | 1,1 | 1,9 | 1,9 |
+| Más de 8,5 córners | 53% | 57% | 59% | 78% |
+| Más de 9,5 córners | 33% | 29% | 41% | 56% |
+| Más de 10,5 córners | 20% | 14% | 29% | 44% |
+| Faltas cometidas | 11,5 | 11,1 | 9,2 | 9,0 |
+| Faltas recibidas | 11,0 | 10,3 | 11,6 | 13,0 |
+| Amarillas propias | 1,5 | 1,9 | 1,2 | 1,0 |
+| Amarillas del rival | 1,7 | 1,1 | 1,9 | 1,9 |
 | Rojas / partido | 0,07 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Monza | Recibe Monza | Tarjetas Monza | Goles Como | Recibe Como | Tarjetas Como |
 |---|---|---|---|---|---|---|
-| 1-15' | 1 | 5 | 4 | 3 | 2 | 1 |
-| 16-30' | 3 | 2 | 2 | 6 | 6 | 1 |
-| 31-45' | 8 | 5 | 2 | 8 | 2 | 4 |
+| 1-15' | 1 | 6 | 4 | 3 | 2 | 1 |
+| 16-30' | 3 | 3 | 2 | 6 | 6 | 1 |
+| 31-45' | 8 | 6 | 2 | 8 | 2 | 4 |
 | 46-60' | 7 | 6 | 4 | 12 | 2 | 4 |
-| 61-75' | 3 | 5 | 3 | 2 | 1 | 3 |
-| 76-90' | 3 | 3 | 11 | 9 | 3 | 7 |
+| 61-75' | 3 | 5 | 4 | 2 | 1 | 3 |
+| 76-90' | 3 | 4 | 11 | 9 | 3 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -126,32 +126,32 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Monza
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Serie A | AS Roma 4-0 Monza | fuera | 4-3 | 15 (3) - 19 (8) | 1-2 |
 | 2026-11-23 | Serie A | Monza 3-0 Fiorentina | casa | 3-7 | 13 (5) - 17 (8) | 0-1 |
 | 2026-11-08 | Serie A | Monza 0-1 Atalanta | casa | 7-2 | 22 (7) - 13 (7) | 4-2 |
 | 2026-10-31 | Serie A | Bologna 2-1 Monza | fuera | 2-5 | 6 (4) - 10 (5) | 3-4 |
 | 2026-10-28 | Serie A | Monza 1-4 Napoli | casa | 2-2 | 12 (5) - 16 (7) | 3-0 |
 | 2026-10-23 | Serie A | Torino 3-2 Monza | fuera | 4-3 | 7 (3) - 17 (7) | 0-1 |
-| 2026-10-19 | Serie A | Monza 4-0 Cagliari | casa | 2-7 | 14 (6) - 16 (5) | 1-2 |
 
 ## Jugadores de Monza
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Ricardo Mangas | M | 14 | 1141 | 1 | 2 | 12 | 0,9 | 5 | 0,4 | 13 | 15 | 1,1 | 1 | 0 |
-| S. Birindelli | M | 13 | 1073 | 0 | 2 | 15 | 1,2 | 8 | 0,6 | 11 | 13 | 1,0 | 2 | 0 |
-| Gustavo Varela | F | 12 | 1021 | 13 | 1 | 32 | 2,7 | 18 | 1,5 | 8 | 8 | 0,7 | 1 | 0 |
-| E. Kouadio | D | 13 | 1019 | 1 | 0 | 5 | 0,4 | 4 | 0,3 | 15 | 1 | 0,1 | 3 | 0 |
-| A. Carboni | D | 12 | 916 | 0 | 0 | 5 | 0,4 | 2 | 0,2 | 14 | 3 | 0,2 | 2 | 0 |
-| L. Lucchesi | D | 13 | 875 | 0 | 0 | 6 | 0,5 | 4 | 0,3 | 18 | 6 | 0,5 | 3 | 1 |
+| Ricardo Mangas | M | 15 | 1231 | 1 | 2 | 12 | 0,8 | 5 | 0,3 | 13 | 15 | 1,0 | 1 | 0 |
+| S. Birindelli | M | 14 | 1157 | 0 | 2 | 17 | 1,2 | 8 | 0,6 | 12 | 13 | 0,9 | 2 | 0 |
+| Gustavo Varela | F | 13 | 1111 | 13 | 1 | 36 | 2,8 | 19 | 1,5 | 8 | 10 | 0,8 | 1 | 0 |
+| E. Kouadio | D | 14 | 1109 | 1 | 0 | 5 | 0,4 | 4 | 0,3 | 16 | 1 | 0,1 | 3 | 0 |
+| A. Carboni | D | 13 | 984 | 0 | 0 | 5 | 0,4 | 2 | 0,2 | 15 | 3 | 0,2 | 3 | 0 |
+| L. Lucchesi | D | 14 | 897 | 0 | 0 | 6 | 0,4 | 4 | 0,3 | 18 | 7 | 0,5 | 3 | 1 |
 | E. Akinsanmiro | M | 11 | 792 | 0 | 1 | 3 | 0,3 | 0 | 0,0 | 9 | 14 | 1,3 | 0 | 0 |
-| Jay Robinson | F | 11 | 722 | 3 | 1 | 17 | 1,5 | 9 | 0,8 | 7 | 16 | 1,5 | 0 | 0 |
-| M. Ondoa | M | 10 | 632 | 0 | 1 | 6 | 0,6 | 2 | 0,2 | 11 | 4 | 0,4 | 1 | 0 |
+| Jay Robinson | M | 12 | 791 | 3 | 1 | 17 | 1,4 | 9 | 0,8 | 9 | 17 | 1,4 | 0 | 0 |
+| M. Ondoa | M | 11 | 638 | 0 | 1 | 6 | 0,5 | 2 | 0,2 | 11 | 4 | 0,4 | 1 | 0 |
+| D. Thiam | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
 | N. Törnqvist | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| S. Goglichidze | D | 7 | 549 | 1 | 0 | 3 | 0,4 | 1 | 0,1 | 6 | 9 | 1,3 | 1 | 0 |
-| D. Thiam | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
-| Dany Mota | F | 10 | 477 | 1 | 2 | 18 | 1,8 | 8 | 0,8 | 5 | 8 | 0,8 | 0 | 0 |
+| S. Goglichidze | D | 8 | 601 | 1 | 0 | 3 | 0,4 | 1 | 0,1 | 8 | 9 | 1,1 | 1 | 0 |
+| Dany Mota | M | 11 | 567 | 1 | 2 | 20 | 1,8 | 8 | 0,7 | 6 | 11 | 1,0 | 0 | 0 |
 | M. Folorunsho | M | 8 | 477 | 0 | 0 | 5 | 0,6 | 0 | 0,0 | 6 | 13 | 1,6 | 3 | 0 |
+| L. Colombo | M | 6 | 448 | 0 | 0 | 6 | 1,0 | 1 | 0,2 | 8 | 2 | 0,3 | 3 | 0 |
 | A. Bakoune | D | 10 | 405 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 9 | 2 | 0,2 | 0 | 0 |
-| L. Colombo | M | 5 | 364 | 0 | 0 | 4 | 0,8 | 0 | 0,0 | 8 | 2 | 0,4 | 3 | 0 |
 | A. Colpani | M | 9 | 360 | 1 | 0 | 12 | 1,3 | 7 | 0,8 | 3 | 5 | 0,6 | 1 | 0 |
 | M. Mout | M | 9 | 346 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 2 | 5 | 0,6 | 0 | 0 |
 | P. Cutrone | F | 9 | 341 | 0 | 2 | 14 | 1,6 | 6 | 0,7 | 5 | 5 | 0,6 | 0 | 0 |

@@ -1,61 +1,111 @@
 # Bristol City – Swansea
 **Championship** · Regular Season - 19 · 05/12/2026 13:30 (hora España) · Ashton Gate Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 29/11 21:30_
+
+- **1X2:** 1 **2.50**  ·  X **3.30**  ·  2 **2.60**
+- **Doble oportunidad:** 1X **1.50**  ·  12 **1.33**  ·  X2 **1.50**
+- **Ambos marcan:** Sí **1.73**  ·  No **2.00**
+- **Goles más/menos:**
+    - 0,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.30** · menos **3.50**
+    - 2,5: más **1.91** · menos **1.91**
+    - 3,5: más **3.40** · menos **1.33**
+    - 4,5: más **6.50** · menos **1.11**
+    - 5,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del local:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.38** · menos **1.53**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del visitante:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Córners más/menos:**
+    - 9,5: más **1.67** · menos **2.10**
+    - 10: más **1.92** · menos **1.88**
+- **Córners 1X2:** 1 **1.80**  ·  X **8.00**  ·  2 **2.30**
+- **1X2 descanso:** 1 **3.20**  ·  X **2.20**  ·  2 **3.25**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **1.80**  ·  2 **1.83**
+- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **4.00**
+- **Win Both Halves:** 1 **9.00**  ·  2 **10.00**
+- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.00**  ·  Home/No **4.33**  ·  Draw/No **10.00**  ·  Away/No **4.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.38**
+- **Home Corners Over/Under:**
+    - 5,5: más **2.10** · menos **1.67**
+- **Away Corners Over/Under:**
+    - 4,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.75**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.88**  ·  Menos de 4.5 **1.92**
+- **Away Player Shots On Target Total:** Adam Idah **6.50**  ·  Zan Vipotnik **9.00**  ·  Tomi Horvat **34.00**  ·  Jason Knight **34.00**  ·  Ben Cabango **19.00**  ·  Lorent Tolaj **19.00**  ·  Elijah Just **29.00**  ·  Melker Widell **29.00**  ·  Rio Cardines **81.00**  ·  Joseph Opoku **29.00**  ·  Filip Lissah **19.00**  ·  Gibson Yah **17.00**  ·  Lisav Eissat **15.00**  ·  Elijah Adebayo **7.00**  ·  Jed Wallace **51.00**  ·  Sam Bell **29.00**  ·  Scott Twine **34.00**  ·  Yu Hirakawa **34.00**  ·  Joe Williams **81.00**  ·  Luke McNally **13.00**  ·  Rob Dickie **21.00**  ·  Cameron Pring **26.00**  ·  Robert Atkinson **13.00**  ·  George Tanner **126.00**  ·  Jay Fulton **51.00**  ·  Josh Tymon **67.00**  ·  Josh Key **51.00**  ·  Adam Randell **81.00**  ·  Ji-Sung Eom **29.00**  ·  Baptista Goncalo Franco **51.00**  ·  Dominic Ballard **11.00**  ·  Moussa Yeo **26.00**  ·  Marko Stamenic **41.00**  ·  Stephen Welsh **26.00**  ·  Brian De Keersmaecker **41.00**  ·  Noah Eile **19.00**  ·  Stephen Eustaquio **29.00**  ·  Sam Greenwood **29.00**  ·  Carter Heywood **15.00**  ·  Ross Stewart **11.00**  ·  Tiago Parente **51.00**  ·  Jeremy Monga **41.00**  ·  Jenson Seelt **19.00**  ·  Ronald Martins **21.00**
+- **Home Player Shots:** Lorent Tolaj - 1 **1.04**  ·  Dominic Ballard - 1 **1.02**  ·  Sam Greenwood - 1 **1.07**  ·  Scott Twine - 1 **1.07**  ·  Sam Bell - 1 **1.10**  ·  Tomi Horvat - 1 **1.11**  ·  Jed Wallace - 1 **1.33**  ·  Yu Hirakawa - 1 **1.11**  ·  Jason Knight - 1 **1.57**  ·  Rio Cardines - 1 **1.80**  ·  Rob Dickie - 1 **1.83**  ·  Adam Randell - 1 **1.67**  ·  Joe Williams - 1 **1.67**  ·  Lisav Eissat - 1 **1.80**  ·  Luke McNally - 1 **1.83**  ·  Cameron Pring - 1 **1.83**  ·  Robert Atkinson - 1 **1.83**  ·  George Tanner - 1 **2.25**  ·  Gibson Yah - 1 **1.57**  ·  Noah Eile - 1 **2.25**  ·  Lorent Tolaj - 2 **1.22**  ·  Dominic Ballard - 2 **1.17**  ·  Sam Greenwood - 2 **1.36**  ·  Scott Twine - 2 **1.36**  ·  Sam Bell - 2 **1.44**  ·  Tomi Horvat - 2 **1.53**  ·  Jed Wallace - 2 **2.38**  ·  Yu Hirakawa - 2 **1.53**  ·  Jason Knight - 2 **3.50**  ·  Rio Cardines - 2 **4.33**  ·  Rob Dickie - 2 **5.00**  ·  Adam Randell - 2 **4.00**  ·  Joe Williams - 2 **4.00**  ·  Lisav Eissat - 2 **4.33**  ·  Luke McNally - 2 **5.00**  ·  Cameron Pring - 2 **5.00**  ·  Robert Atkinson - 2 **5.00**  ·  George Tanner - 2 **8.00**  ·  Gibson Yah - 2 **3.50**  ·  Noah Eile - 2 **8.00**  ·  Lorent Tolaj - 3 **1.67**  ·  Dominic Ballard - 3 **1.50**  ·  Sam Greenwood - 3 **2.00**  ·  Scott Twine - 3 **2.00**  ·  Sam Bell - 3 **2.25**  ·  Tomi Horvat - 3 **2.50**  ·  Jed Wallace - 3 **5.50**  ·  Yu Hirakawa - 3 **2.50**  ·  Jason Knight - 3 **10.00**  ·  Rio Cardines - 3 **13.00**  ·  Rob Dickie - 3 **15.00**  ·  Adam Randell - 3 **11.00**  ·  Joe Williams - 3 **11.00**  ·  Lisav Eissat - 3 **13.00**  ·  Luke McNally - 3 **15.00**  ·  Cameron Pring - 3 **15.00**  ·  Robert Atkinson - 3 **15.00**  ·  George Tanner - 3 **21.00**  ·  Gibson Yah - 3 **10.00**  ·  Noah Eile - 3 **21.00**  ·  Lorent Tolaj - 4 **2.62**  ·  Dominic Ballard - 4 **2.20**  ·  Sam Greenwood - 4 **3.50**  ·  Scott Twine - 4 **3.50**  ·  Sam Bell - 4 **4.00**  ·  Tomi Horvat - 4 **4.50**  ·  Jed Wallace - 4 **13.00**  ·  Yu Hirakawa - 4 **4.50**  ·  Jason Knight - 4 **21.00**  ·  Lorent Tolaj - 5 **4.50**  ·  Dominic Ballard - 5 **3.50**  ·  Sam Greenwood - 5 **6.50**  ·  Scott Twine - 5 **6.50**  ·  Sam Bell - 5 **9.00**  ·  Tomi Horvat - 5 **10.00**  ·  Jed Wallace - 5 **21.00**  ·  Yu Hirakawa - 5 **10.00**  ·  Lorent Tolaj - 6 **9.00**  ·  Dominic Ballard - 6 **6.50**  ·  Sam Greenwood - 6 **13.00**  ·  Scott Twine - 6 **13.00**  ·  Sam Bell - 6 **17.00**  ·  Tomi Horvat - 6 **21.00**  ·  Yu Hirakawa - 6 **21.00**  ·  Lorent Tolaj - 7 **17.00**  ·  Dominic Ballard - 7 **13.00**  ·  Sam Greenwood - 7 **21.00**  ·  Scott Twine - 7 **21.00**  ·  Dominic Ballard - 8 **21.00**  ·  Elijah Adebayo - 1 **1.05**  ·  Brian De Keersmaecker - 1 **1.33**  ·  Elijah Adebayo - 2 **1.28**  ·  Brian De Keersmaecker - 2 **2.38**  ·  Elijah Adebayo - 3 **1.80**  ·  Brian De Keersmaecker - 3 **5.50**  ·  Elijah Adebayo - 4 **3.00**  ·  Brian De Keersmaecker - 4 **13.00**  ·  Elijah Adebayo - 5 **5.50**  ·  Brian De Keersmaecker - 5 **21.00**  ·  Elijah Adebayo - 6 **10.00**  ·  Elijah Adebayo - 7 **19.00**  ·  Gibson Yah - 4 **21.00**
+- **Away Player Shots:** Adam Idah - 1 **1.04**  ·  Zan Vipotnik - 1 **1.04**  ·  Ross Stewart - 1 **1.07**  ·  Moussa Yeo - 1 **1.06**  ·  Elijah Just - 1 **1.07**  ·  Ronald Martins - 1 **1.04**  ·  Ji-Sung Eom - 1 **1.10**  ·  Joseph Opoku - 1 **1.10**  ·  Melker Widell - 1 **1.20**  ·  Baptista Goncalo Franco - 1 **1.36**  ·  Josh Tymon - 1 **1.57**  ·  Jay Fulton - 1 **1.83**  ·  Marko Stamenic - 1 **1.67**  ·  Carter Heywood - 1 **1.83**  ·  Filip Lissah - 1 **2.25**  ·  Ben Cabango - 1 **2.10**  ·  Josh Key - 1 **2.20**  ·  Tiago Parente - 1 **2.25**  ·  Stephen Welsh - 1 **2.62**  ·  Adam Idah - 2 **1.22**  ·  Zan Vipotnik - 2 **1.22**  ·  Ross Stewart - 2 **1.36**  ·  Moussa Yeo - 2 **1.30**  ·  Elijah Just - 2 **1.36**  ·  Ronald Martins - 2 **1.25**  ·  Ji-Sung Eom - 2 **1.44**  ·  Joseph Opoku - 2 **1.44**  ·  Melker Widell - 2 **1.83**  ·  Baptista Goncalo Franco - 2 **2.62**  ·  Josh Tymon - 2 **3.50**  ·  Jay Fulton - 2 **5.00**  ·  Marko Stamenic - 2 **4.00**  ·  Carter Heywood - 2 **5.00**  ·  Filip Lissah - 2 **8.00**  ·  Ben Cabango - 2 **6.50**  ·  Josh Key - 2 **6.50**  ·  Tiago Parente - 2 **8.00**  ·  Stephen Welsh - 2 **10.00**  ·  Adam Idah - 3 **1.67**  ·  Zan Vipotnik - 3 **1.67**  ·  Ross Stewart - 3 **2.00**  ·  Moussa Yeo - 3 **1.83**  ·  Elijah Just - 3 **2.00**  ·  Ronald Martins - 3 **1.67**  ·  Ji-Sung Eom - 3 **2.25**  ·  Joseph Opoku - 3 **2.25**  ·  Melker Widell - 3 **3.75**  ·  Baptista Goncalo Franco - 3 **6.00**  ·  Josh Tymon - 3 **10.00**  ·  Jay Fulton - 3 **15.00**  ·  Marko Stamenic - 3 **11.00**  ·  Carter Heywood - 3 **15.00**  ·  Filip Lissah - 3 **21.00**  ·  Ben Cabango - 3 **21.00**  ·  Josh Key - 3 **21.00**  ·  Tiago Parente - 3 **21.00**  ·  Adam Idah - 4 **2.62**  ·  Zan Vipotnik - 4 **2.62**  ·  Ross Stewart - 4 **3.50**  ·  Moussa Yeo - 4 **3.25**  ·  Elijah Just - 4 **3.50**  ·  Ronald Martins - 4 **2.62**  ·  Ji-Sung Eom - 4 **4.00**  ·  Joseph Opoku - 4 **4.00**  ·  Melker Widell - 4 **8.00**  ·  Baptista Goncalo Franco - 4 **15.00**  ·  Josh Tymon - 4 **21.00**  ·  Adam Idah - 5 **4.50**  ·  Zan Vipotnik - 5 **4.50**  ·  Ross Stewart - 5 **6.50**  ·  Moussa Yeo - 5 **5.50**  ·  Elijah Just - 5 **6.50**  ·  Ronald Martins - 5 **4.50**  ·  Ji-Sung Eom - 5 **9.00**  ·  Joseph Opoku - 5 **9.00**  ·  Melker Widell - 5 **17.00**  ·  Adam Idah - 6 **9.00**  ·  Zan Vipotnik - 6 **9.00**  ·  Ross Stewart - 6 **13.00**  ·  Moussa Yeo - 6 **11.00**  ·  Elijah Just - 6 **13.00**  ·  Ronald Martins - 6 **9.00**  ·  Ji-Sung Eom - 6 **17.00**  ·  Joseph Opoku - 6 **17.00**  ·  Adam Idah - 7 **17.00**  ·  Zan Vipotnik - 7 **17.00**  ·  Stephen Eustaquio - 1 **1.40**  ·  Stephen Eustaquio - 2 **2.62**  ·  Stephen Eustaquio - 3 **6.00**  ·  Stephen Eustaquio - 4 **15.00**  ·  Jenson Seelt - 1 **2.25**  ·  Jenson Seelt - 2 **8.00**  ·  Jenson Seelt - 3 **21.00**  ·  Jeremy Monga - 1 **1.17**  ·  Jeremy Monga - 2 **1.73**  ·  Jeremy Monga - 3 **3.25**  ·  Jeremy Monga - 4 **6.50**  ·  Jeremy Monga - 5 **15.00**  ·  Thomas Woodward - 1 **1.11**  ·  Thomas Woodward - 2 **1.50**  ·  Thomas Woodward - 3 **2.50**  ·  Thomas Woodward - 4 **4.50**  ·  Thomas Woodward - 5 **10.00**  ·  Thomas Woodward - 6 **19.00**  ·  Moussa Yeo - 7 **21.00**  ·  Ross Stewart - 7 **21.00**  ·  Elijah Just - 7 **21.00**  ·  Ronald Martins - 7 **17.00**  ·  Tom Iorpenda - 1 **1.57**  ·  Tom Iorpenda - 2 **3.50**  ·  Tom Iorpenda - 3 **10.00**  ·  Tom Iorpenda - 4 **21.00**
+- **Anytime Goal Scorer:** Adam Idah **2.75**  ·  Zan Vipotnik **2.75**  ·  Tomi Horvat **4.00**  ·  Jason Knight **8.00**  ·  Ben Cabango **15.00**  ·  Lorent Tolaj **2.75**  ·  Tom Iorpenda **8.00**  ·  Elijah Just **3.75**  ·  Melker Widell **5.00**  ·  Rio Cardines **10.00**  ·  Joseph Opoku **3.75**  ·  Filip Lissah **13.00**  ·  Gibson Yah **8.00**  ·  Lisav Eissat **10.00**  ·  Elijah Adebayo **3.00**  ·  Jed Wallace **6.00**  ·  Sam Bell **3.75**  ·  Scott Twine **3.75**  ·  Yu Hirakawa **4.00**  ·  Joe Williams **9.00**  ·  Luke McNally **11.00**  ·  Rob Dickie **11.00**  ·  Cameron Pring **11.00**  ·  Robert Atkinson **11.00**  ·  George Tanner **13.00**  ·  Jay Fulton **11.00**  ·  Josh Tymon **11.00**  ·  Josh Key **13.00**  ·  Adam Randell **9.00**  ·  Ji-Sung Eom **3.75**  ·  Baptista Goncalo Franco **7.50**  ·  Dominic Ballard **2.40**  ·  Moussa Yeo **4.00**  ·  Marko Stamenic **9.00**  ·  Stephen Welsh **19.00**  ·  Brian De Keersmaecker **6.00**  ·  Noah Eile **13.00**  ·  Stephen Eustaquio **6.50**  ·  Sam Greenwood **3.40**  ·  Thomas Woodward **4.00**  ·  Carter Heywood **11.00**  ·  Ross Stewart **3.40**  ·  Tiago Parente **13.00**  ·  Jeremy Monga **5.00**  ·  Jenson Seelt **13.00**  ·  Ronald Martins **3.50**
+- **Player to Score or Assist:** Adam Idah **2.20**  ·  Zan Vipotnik **2.25**  ·  Tomi Horvat **2.50**  ·  Jason Knight **4.50**  ·  Ben Cabango **10.00**  ·  Lorent Tolaj **2.10**  ·  Tom Iorpenda **4.00**  ·  Elijah Just **2.30**  ·  Melker Widell **3.00**  ·  Rio Cardines **3.20**  ·  Joseph Opoku **2.40**  ·  Filip Lissah **8.50**  ·  Gibson Yah **4.75**  ·  Lisav Eissat **6.00**  ·  Elijah Adebayo **2.50**  ·  Jed Wallace **3.00**  ·  Sam Bell **2.60**  ·  Scott Twine **2.30**  ·  Yu Hirakawa **2.60**  ·  Joe Williams **3.60**  ·  Luke McNally **7.00**  ·  Rob Dickie **8.00**  ·  Cameron Pring **4.33**  ·  Robert Atkinson **8.00**  ·  George Tanner **7.50**  ·  Jay Fulton **6.00**  ·  Josh Tymon **3.25**  ·  Josh Key **5.50**  ·  Adam Randell **4.75**  ·  Ji-Sung Eom **2.62**  ·  Baptista Goncalo Franco **3.75**  ·  Dominic Ballard **2.10**  ·  Moussa Yeo **2.62**  ·  Marko Stamenic **4.00**  ·  Stephen Welsh **10.00**  ·  Brian De Keersmaecker **2.88**  ·  Noah Eile **7.00**  ·  Stephen Eustaquio **3.75**  ·  Sam Greenwood **2.25**  ·  Thomas Woodward **2.60**  ·  Carter Heywood **6.50**  ·  Ross Stewart **2.62**  ·  Tiago Parente **5.50**  ·  Jeremy Monga **3.00**  ·  Jenson Seelt **8.50**  ·  Ronald Martins **2.40**
 
 ## Estadísticas de equipo
 | | Bristol City (total) | Bristol City en casa | Swansea (total) | Swansea fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 10 | 18 | 9 |
-| Forma (últimos 5) | DEDDD | EDDDD | DEDDV | DDDDV |
-| Balance | 5V 4E 10D | 2V 1E 7D | 8V 3E 7D | 4V 0E 5D |
-| Goles a favor / partido | 0,89 | 0,50 | 1,39 | 1,33 |
-| Goles en contra / partido | 1,53 | 1,50 | 1,28 | 1,89 |
-| Goles a favor 1ª parte | 0,37 | 0,30 | 0,72 | 0,44 |
-| Goles a favor 2ª parte | 0,53 | 0,20 | 0,67 | 0,89 |
-| Goles en contra 1ª parte | 0,53 | 0,50 | 0,89 | 1,22 |
-| Goles en contra 2ª parte | 1,00 | 1,00 | 0,39 | 0,67 |
-| Más de 1,5 goles | 63% | 50% | 72% | 89% |
-| Más de 2,5 goles | 42% | 30% | 67% | 89% |
-| Más de 3,5 goles | 26% | 10% | 33% | 33% |
-| Ambos marcan | 47% | 30% | 50% | 67% |
-| Portería a cero | 11% | 10% | 33% | 22% |
-| Se queda sin marcar | 47% | 60% | 28% | 11% |
-| xG a favor | 1,27 | 1,11 | 1,47 | 1,27 |
-| xG en contra | 1,49 | 1,49 | 1,65 | 1,86 |
-| Tiros / partido | 13,6 | 14,1 | 11,7 | 10,7 |
-| Tiros a puerta / partido | 4,3 | 4,2 | 4,3 | 3,9 |
-| Tiros recibidos | 12,7 | 12,8 | 12,0 | 12,8 |
-| Tiros a puerta recibidos | 3,5 | 3,4 | 3,9 | 4,3 |
-| Posesión media % | 45 | 51 | 58 | 55 |
-| Córners a favor | 5,6 | 6,4 | 4,0 | 4,0 |
+| Partidos analizados | 19 | 10 | 19 | 9 |
+| Forma (últimos 5) | DEDDD | EDDDD | VDEDD | DDDDV |
+| Balance | 5V 4E 10D | 2V 1E 7D | 9V 3E 7D | 4V 0E 5D |
+| Goles a favor / partido | 0,89 | 0,50 | 1,47 | 1,33 |
+| Goles en contra / partido | 1,53 | 1,50 | 1,21 | 1,89 |
+| Goles a favor 1ª parte | 0,37 | 0,30 | 0,74 | 0,44 |
+| Goles a favor 2ª parte | 0,53 | 0,20 | 0,74 | 0,89 |
+| Goles en contra 1ª parte | 0,53 | 0,50 | 0,84 | 1,22 |
+| Goles en contra 2ª parte | 1,00 | 1,00 | 0,37 | 0,67 |
+| Más de 1,5 goles | 63% | 50% | 74% | 89% |
+| Más de 2,5 goles | 42% | 30% | 68% | 89% |
+| Más de 3,5 goles | 26% | 10% | 32% | 33% |
+| Ambos marcan | 47% | 30% | 47% | 67% |
+| Portería a cero | 11% | 10% | 37% | 22% |
+| Se queda sin marcar | 47% | 60% | 26% | 11% |
+| xG a favor | 1,27 | 1,11 | 1,57 | 1,27 |
+| xG en contra | 1,49 | 1,49 | 1,60 | 1,86 |
+| Tiros / partido | 13,6 | 14,1 | 12,5 | 10,7 |
+| Tiros a puerta / partido | 4,3 | 4,2 | 4,5 | 3,9 |
+| Tiros recibidos | 12,7 | 12,8 | 12,2 | 12,8 |
+| Tiros a puerta recibidos | 3,5 | 3,4 | 3,8 | 4,3 |
+| Posesión media % | 45 | 51 | 57 | 55 |
+| Córners a favor | 5,6 | 6,4 | 4,4 | 4,0 |
 | Córners en contra | 6,0 | 5,6 | 4,8 | 6,1 |
-| Córners a favor 1ª parte | 2,6 | 2,9 | 1,7 | 1,6 |
-| Córners a favor 2ª parte | 3,0 | 3,5 | 2,3 | 2,4 |
-| Córners totales del partido | 11,6 | 12,0 | 8,8 | 10,1 |
-| Córners totales 1ª parte | 5,6 | 5,6 | 3,5 | 3,8 |
-| Córners totales 2ª parte | 6,0 | 6,4 | 5,3 | 6,3 |
-| Más de 8,5 córners | 74% | 70% | 61% | 78% |
-| Más de 9,5 córners | 74% | 70% | 39% | 67% |
-| Más de 10,5 córners | 63% | 70% | 28% | 56% |
+| Córners a favor 1ª parte | 2,6 | 2,9 | 1,9 | 1,6 |
+| Córners a favor 2ª parte | 3,0 | 3,5 | 2,4 | 2,4 |
+| Córners totales del partido | 11,6 | 12,0 | 9,2 | 10,1 |
+| Córners totales 1ª parte | 5,6 | 5,6 | 3,8 | 3,8 |
+| Córners totales 2ª parte | 6,0 | 6,4 | 5,4 | 6,3 |
+| Más de 8,5 córners | 74% | 70% | 63% | 78% |
+| Más de 9,5 córners | 74% | 70% | 42% | 67% |
+| Más de 10,5 córners | 63% | 70% | 32% | 56% |
 | Faltas cometidas | 10,7 | 10,3 | 10,3 | 10,6 |
-| Faltas recibidas | 10,6 | 10,9 | 11,7 | 11,4 |
+| Faltas recibidas | 10,6 | 10,9 | 11,6 | 11,4 |
 | Amarillas propias | 1,2 | 1,3 | 1,7 | 1,8 |
 | Amarillas del rival | 1,7 | 1,9 | 1,7 | 1,9 |
-| Rojas / partido | 0,11 | 0,10 | 0,06 | 0,11 |
+| Rojas / partido | 0,11 | 0,10 | 0,05 | 0,11 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Bristol City | Recibe Bristol City | Tarjetas Bristol City | Goles Swansea | Recibe Swansea | Tarjetas Swansea |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 3 | 2 | 4 | 7 | 2 |
+| 1-15' | 2 | 3 | 2 | 5 | 7 | 2 |
 | 16-30' | 1 | 2 | 3 | 4 | 2 | 4 |
 | 31-45' | 4 | 5 | 7 | 5 | 7 | 3 |
-| 46-60' | 2 | 9 | 4 | 6 | 2 | 7 |
-| 61-75' | 1 | 2 | 3 | 3 | 0 | 7 |
-| 76-90' | 7 | 8 | 7 | 3 | 5 | 10 |
+| 46-60' | 2 | 9 | 4 | 7 | 2 | 7 |
+| 61-75' | 1 | 2 | 3 | 4 | 0 | 8 |
+| 76-90' | 7 | 8 | 7 | 3 | 5 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -107,33 +157,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Swansea
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Championship | Swansea 3-0 Cardiff | casa | 11-6 | 27 (7) - 16 (2) | 2-1 |
 | 2026-11-24 | Championship | Middlesbrough 2-1 Swansea | fuera | 2-3 | 7 (3) - 18 (7) | 2-2 |
 | 2026-11-21 | Championship | Swansea 2-2 West Brom | casa | 1-8 | 12 (6) - 20 (8) | 5-3 |
 | 2026-11-07 | Championship | Birmingham 2-1 Swansea | fuera | 5-8 | 8 (3) - 21 (8) | 2-2 |
 | 2026-11-03 | Championship | Portsmouth 3-1 Swansea | fuera | 5-5 | 9 (3) - 13 (5) | 0-2 |
 | 2026-10-31 | Championship | Swansea 4-0 Blackburn | casa | 1-2 | 20 (9) - 7 (2) | 0-1 |
-| 2026-10-24 | Championship | QPR 5-0 Swansea | fuera | 8-6 | 8 (3) - 12 (5) | 3-2 |
 
 ## Jugadores de Swansea
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| L. Vigouroux | G | 18 | 1626 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 8 | 0,4 | 1 | 0 |
-| J. Tymon | D | 17 | 1518 | 0 | 3 | 0 | 0,0 | 0 | 0,0 | 9 | 13 | 0,8 | 2 | 0 |
-| F. Lissah | D | 17 | 1353 | 1 | 1 | 4 | 0,2 | 2 | 0,1 | 24 | 23 | 1,4 | 6 | 0 |
-| B. Cabango | D | 16 | 1346 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 9 | 9 | 0,6 | 2 | 0 |
-| S. Welsh | D | 16 | 1234 | 0 | 1 | 2 | 0,1 | 0 | 0,0 | 4 | 16 | 1,0 | 1 | 0 |
+| L. Vigouroux | G | 19 | 1716 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 8 | 0,4 | 1 | 0 |
+| J. Tymon | D | 18 | 1608 | 0 | 3 | 0 | 0,0 | 0 | 0,0 | 9 | 13 | 0,7 | 2 | 0 |
+| F. Lissah | D | 18 | 1443 | 1 | 2 | 5 | 0,3 | 2 | 0,1 | 25 | 26 | 1,4 | 6 | 0 |
+| B. Cabango | D | 17 | 1436 | 1 | 0 | 9 | 0,5 | 4 | 0,2 | 9 | 10 | 0,6 | 2 | 0 |
+| S. Welsh | D | 17 | 1297 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 4 | 16 | 0,9 | 1 | 0 |
+| J. Fulton | M | 18 | 1122 | 0 | 1 | 3 | 0,2 | 2 | 0,1 | 17 | 9 | 0,5 | 5 | 0 |
 | M. Stamenić | M | 15 | 1071 | 0 | 0 | 7 | 0,5 | 2 | 0,1 | 16 | 13 | 0,9 | 2 | 1 |
-| J. Fulton | M | 17 | 1032 | 0 | 0 | 2 | 0,1 | 2 | 0,1 | 14 | 9 | 0,5 | 4 | 0 |
-| M. Widell | M | 18 | 979 | 0 | 2 | 17 | 0,9 | 7 | 0,4 | 13 | 26 | 1,4 | 2 | 0 |
-| A. Idah | F | 16 | 946 | 4 | 1 | 25 | 1,6 | 12 | 0,8 | 9 | 8 | 0,5 | 1 | 0 |
+| M. Widell | M | 19 | 1059 | 0 | 2 | 19 | 1,0 | 7 | 0,4 | 15 | 26 | 1,4 | 2 | 0 |
+| A. Idah | F | 17 | 960 | 4 | 1 | 25 | 1,5 | 12 | 0,7 | 9 | 8 | 0,5 | 1 | 0 |
 | M. Yeo | F | 14 | 943 | 4 | 0 | 16 | 1,1 | 10 | 0,7 | 10 | 8 | 0,6 | 1 | 0 |
-| E. Just | M | 17 | 908 | 1 | 1 | 13 | 0,8 | 5 | 0,3 | 15 | 13 | 0,8 | 2 | 0 |
+| E. Just | F | 18 | 918 | 1 | 1 | 13 | 0,7 | 5 | 0,3 | 16 | 13 | 0,7 | 2 | 0 |
+| S. Eustáquio | M | 12 | 770 | 2 | 1 | 7 | 0,6 | 4 | 0,3 | 8 | 6 | 0,5 | 2 | 0 |
+| Eom Ji-Sung | F | 15 | 715 | 2 | 4 | 16 | 1,1 | 7 | 0,5 | 1 | 16 | 1,1 | 0 | 0 |
 | Joseph Opoku | F | 11 | 700 | 2 | 1 | 10 | 0,9 | 6 | 0,5 | 27 | 5 | 0,5 | 1 | 0 |
-| S. Eustáquio | M | 11 | 680 | 2 | 1 | 6 | 0,5 | 4 | 0,4 | 6 | 6 | 0,5 | 2 | 0 |
-| Eom Ji-Sung | F | 14 | 639 | 2 | 4 | 12 | 0,9 | 7 | 0,5 | 0 | 14 | 1,0 | 0 | 0 |
-| J. Key | D | 12 | 574 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 6 | 8 | 0,7 | 0 | 0 |
-| Z. Vipotnik | F | 18 | 572 | 3 | 1 | 16 | 0,9 | 9 | 0,5 | 3 | 7 | 0,4 | 0 | 0 |
+| J. Key | D | 13 | 601 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 6 | 8 | 0,6 | 0 | 0 |
+| Z. Vipotnik | F | 19 | 599 | 4 | 1 | 19 | 1,0 | 11 | 0,6 | 3 | 9 | 0,5 | 1 | 0 |
+| Joseph Okopu | F | 7 | 455 | 3 | 1 | 14 | 2,0 | 4 | 0,6 | 4 | 1 | 0,1 | 1 | 0 |
 | Gonçalo Franco | M | 9 | 447 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 6 | 4 | 0,4 | 0 | 0 |
-| Joseph Okopu | F | 6 | 374 | 2 | 1 | 8 | 1,3 | 3 | 0,5 | 4 | 1 | 0,2 | 1 | 0 |
 | J. Seelt | D | 7 | 331 | 0 | 0 | 4 | 0,6 | 1 | 0,1 | 0 | 4 | 0,6 | 0 | 0 |
-| Ronald | D | 6 | 216 | 2 | 1 | 6 | 1,0 | 3 | 0,5 | 2 | 3 | 0,5 | 1 | 0 |
+| R. Stewart | F | 7 | 263 | 1 | 1 | 10 | 1,4 | 3 | 0,4 | 5 | 7 | 1,0 | 1 | 0 |

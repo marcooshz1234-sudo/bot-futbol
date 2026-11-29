@@ -1,7 +1,7 @@
 # Villarreal – Real Sociedad
 **LaLiga** · Regular Season - 15 · 05/12/2026 18:30 (hora España) · Estadio de la Ceramica
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 08:22_
@@ -53,53 +53,53 @@ _Actualizadas: 29/11 08:22_
 ## Estadísticas de equipo
 | | Villarreal (total) | Villarreal en casa | Real Sociedad (total) | Real Sociedad fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 8 | 18 | 10 |
-| Forma (últimos 5) | VDVDD | VDDEV | DDVED | DDDVV |
-| Balance | 7V 3E 9D | 3V 1E 4D | 8V 3E 7D | 4V 1E 5D |
-| Goles a favor / partido | 1,74 | 1,38 | 1,83 | 2,30 |
-| Goles en contra / partido | 1,68 | 1,75 | 1,61 | 1,90 |
-| Goles a favor 1ª parte | 0,79 | 0,62 | 0,94 | 1,10 |
+| Partidos analizados | 20 | 8 | 18 | 10 |
+| Forma (últimos 5) | VVDVD | VDDEV | DDVED | DDDVV |
+| Balance | 8V 3E 9D | 3V 1E 4D | 8V 3E 7D | 4V 1E 5D |
+| Goles a favor / partido | 1,75 | 1,38 | 1,83 | 2,30 |
+| Goles en contra / partido | 1,65 | 1,75 | 1,61 | 1,90 |
+| Goles a favor 1ª parte | 0,80 | 0,62 | 0,94 | 1,10 |
 | Goles a favor 2ª parte | 0,95 | 0,75 | 0,89 | 1,20 |
-| Goles en contra 1ª parte | 0,84 | 1,12 | 0,50 | 0,50 |
-| Goles en contra 2ª parte | 0,84 | 0,62 | 1,11 | 1,40 |
-| Más de 1,5 goles | 74% | 75% | 83% | 90% |
-| Más de 2,5 goles | 68% | 62% | 72% | 80% |
-| Más de 3,5 goles | 58% | 50% | 39% | 60% |
-| Ambos marcan | 58% | 50% | 72% | 80% |
-| Portería a cero | 21% | 25% | 17% | 10% |
-| Se queda sin marcar | 26% | 38% | 17% | 10% |
-| xG a favor | 1,68 | 1,87 | 1,63 | 1,78 |
-| xG en contra | 1,49 | 1,31 | 1,93 | 2,43 |
-| Tiros / partido | 15,0 | 17,2 | 15,2 | 16,0 |
-| Tiros a puerta / partido | 5,3 | 5,5 | 5,1 | 5,5 |
-| Tiros recibidos | 13,7 | 11,8 | 14,4 | 16,8 |
+| Goles en contra 1ª parte | 0,85 | 1,12 | 0,50 | 0,50 |
+| Goles en contra 2ª parte | 0,80 | 0,62 | 1,11 | 1,40 |
+| Más de 1,5 goles | 75% | 75% | 83% | 90% |
+| Más de 2,5 goles | 70% | 62% | 72% | 80% |
+| Más de 3,5 goles | 55% | 50% | 39% | 60% |
+| Ambos marcan | 60% | 50% | 72% | 80% |
+| Portería a cero | 20% | 25% | 17% | 10% |
+| Se queda sin marcar | 25% | 38% | 17% | 10% |
+| xG a favor | 1,65 | 1,87 | 1,63 | 1,78 |
+| xG en contra | 1,46 | 1,31 | 1,93 | 2,43 |
+| Tiros / partido | 14,5 | 17,2 | 15,2 | 16,0 |
+| Tiros a puerta / partido | 5,1 | 5,5 | 5,1 | 5,5 |
+| Tiros recibidos | 13,6 | 11,8 | 14,4 | 16,8 |
 | Tiros a puerta recibidos | 4,3 | 4,5 | 5,0 | 6,1 |
 | Posesión media % | 55 | 58 | 53 | 54 |
-| Córners a favor | 5,9 | 6,9 | 6,7 | 6,3 |
-| Córners en contra | 5,8 | 3,8 | 4,6 | 4,6 |
-| Córners a favor 1ª parte | 3,4 | 3,9 | 3,2 | 2,8 |
-| Córners a favor 2ª parte | 2,5 | 3,0 | 3,6 | 3,5 |
-| Córners totales del partido | 11,7 | 10,6 | 11,3 | 10,9 |
-| Córners totales 1ª parte | 6,2 | 6,0 | 5,2 | 4,9 |
-| Córners totales 2ª parte | 5,4 | 4,6 | 6,2 | 6,0 |
-| Más de 8,5 córners | 78% | 62% | 83% | 80% |
-| Más de 9,5 córners | 72% | 62% | 67% | 50% |
-| Más de 10,5 córners | 61% | 50% | 61% | 50% |
-| Faltas cometidas | 11,7 | 11,2 | 12,4 | 10,1 |
-| Faltas recibidas | 12,1 | 10,5 | 10,3 | 9,5 |
-| Amarillas propias | 2,4 | 2,1 | 2,2 | 2,3 |
+| Córners a favor | 5,7 | 6,9 | 6,7 | 6,3 |
+| Córners en contra | 5,6 | 3,8 | 4,6 | 4,6 |
+| Córners a favor 1ª parte | 3,3 | 3,9 | 3,2 | 2,8 |
+| Córners a favor 2ª parte | 2,4 | 3,0 | 3,6 | 3,5 |
+| Córners totales del partido | 11,3 | 10,6 | 11,3 | 10,9 |
+| Córners totales 1ª parte | 6,1 | 6,0 | 5,2 | 4,9 |
+| Córners totales 2ª parte | 5,3 | 4,6 | 6,2 | 6,0 |
+| Más de 8,5 córners | 74% | 62% | 83% | 80% |
+| Más de 9,5 córners | 68% | 62% | 67% | 50% |
+| Más de 10,5 córners | 58% | 50% | 61% | 50% |
+| Faltas cometidas | 11,9 | 11,2 | 12,4 | 10,1 |
+| Faltas recibidas | 12,2 | 10,5 | 10,3 | 9,5 |
+| Amarillas propias | 2,6 | 2,1 | 2,2 | 2,3 |
 | Amarillas del rival | 2,3 | 2,0 | 2,4 | 2,2 |
 | Rojas / partido | 0,11 | 0,00 | 0,22 | 0,30 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Villarreal | Recibe Villarreal | Tarjetas Villarreal | Goles Real Sociedad | Recibe Real Sociedad | Tarjetas Real Sociedad |
 |---|---|---|---|---|---|---|
-| 1-15' | 4 | 5 | 3 | 4 | 4 | 1 |
-| 16-30' | 6 | 2 | 1 | 8 | 2 | 5 |
-| 31-45' | 5 | 9 | 10 | 5 | 3 | 4 |
-| 46-60' | 4 | 4 | 8 | 5 | 4 | 6 |
-| 61-75' | 5 | 5 | 6 | 7 | 9 | 18 |
-| 76-90' | 9 | 7 | 19 | 4 | 7 | 12 |
+| 1-15' | 5 | 5 | 4 | 4 | 4 | 1 |
+| 16-30' | 6 | 3 | 1 | 8 | 2 | 5 |
+| 31-45' | 5 | 9 | 11 | 5 | 3 | 4 |
+| 46-60' | 5 | 4 | 8 | 5 | 4 | 6 |
+| 61-75' | 5 | 5 | 7 | 7 | 9 | 18 |
+| 76-90' | 9 | 7 | 22 | 4 | 7 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -117,36 +117,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Villarreal
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | LaLiga | Celta Vigo 1-2 Villarreal | fuera | 2-3 | 5 (2) - 11 (3) | 6-1 |
 | 2026-11-25 | Champions League | Slavia Praha 0-1 Villarreal | fuera | 0-13 | 7 (5) - 13 (1) | 4-2 |
 | 2026-11-22 | LaLiga | Barcelona 3-2 Villarreal | fuera | 0-10 | 4 (2) - 30 (9) | 4-2 |
 | 2026-11-08 | LaLiga | Villarreal 2-0 Getafe | casa | 9-4 | 22 (7) - 9 (1) | 2-2 |
 | 2026-11-03 | Champions League | Villarreal 0-6 Paris Saint Germain | casa | 4-8 | 14 (2) - 22 (12) | 4-1 |
 | 2026-10-30 | LaLiga | Villarreal 0-1 Espanyol | casa | 7-3 | 14 (4) - 5 (3) | 3-3 |
-| 2026-10-27 | Copa del Rey | Manacor 0-5 Villarreal | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Villarreal
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Renato Veiga | D | 17 | 1530 | 0 | 1 | 6 | 0,4 | 0 | 0,0 | 14 | 2 | 0,1 | 5 | 0 |
-| P. Gueye | M | 17 | 1343 | 3 | 0 | 25 | 1,5 | 9 | 0,5 | 17 | 37 | 2,2 | 2 | 1 |
-| P. Gulácsi | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Alberto Moleiro | M | 18 | 1037 | 2 | 5 | 22 | 1,2 | 8 | 0,4 | 11 | 5 | 0,3 | 3 | 0 |
-| S. Mouriño | D | 15 | 1035 | 2 | 0 | 8 | 0,5 | 6 | 0,4 | 23 | 10 | 0,7 | 5 | 0 |
-| T. Buchanan | M | 15 | 1026 | 3 | 0 | 30 | 2,0 | 13 | 0,9 | 15 | 31 | 2,1 | 4 | 0 |
-| Santi Comesaña | M | 17 | 1024 | 0 | 0 | 2 | 0,1 | 2 | 0,1 | 27 | 11 | 0,6 | 4 | 0 |
-| G. Mikautadze | F | 18 | 1005 | 5 | 2 | 28 | 1,6 | 17 | 0,9 | 5 | 14 | 0,8 | 1 | 0 |
-| A. Freeman | D | 17 | 906 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 6 | 13 | 0,8 | 2 | 0 |
-| Ayoze Pérez | F | 17 | 842 | 1 | 6 | 16 | 0,9 | 9 | 0,5 | 11 | 17 | 1,0 | 1 | 0 |
-| Sergi Cardona | D | 13 | 815 | 1 | 1 | 6 | 0,5 | 2 | 0,2 | 15 | 14 | 1,1 | 4 | 0 |
+| Renato Veiga | D | 18 | 1581 | 0 | 1 | 6 | 0,3 | 0 | 0,0 | 15 | 2 | 0,1 | 5 | 0 |
+| P. Gueye | M | 18 | 1433 | 3 | 0 | 26 | 1,4 | 9 | 0,5 | 20 | 40 | 2,2 | 3 | 1 |
+| P. Gulácsi | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| T. Buchanan | F | 16 | 1112 | 3 | 0 | 31 | 1,9 | 13 | 0,8 | 16 | 32 | 2,0 | 4 | 0 |
+| Santi Comesaña | M | 18 | 1098 | 0 | 1 | 2 | 0,1 | 2 | 0,1 | 29 | 11 | 0,6 | 5 | 0 |
+| G. Mikautadze | F | 19 | 1079 | 7 | 2 | 30 | 1,6 | 19 | 1,0 | 6 | 16 | 0,8 | 2 | 0 |
+| S. Mouriño | D | 16 | 1074 | 2 | 0 | 8 | 0,5 | 6 | 0,4 | 25 | 11 | 0,7 | 6 | 0 |
+| Alberto Moleiro | M | 19 | 1053 | 2 | 5 | 23 | 1,2 | 8 | 0,4 | 11 | 5 | 0,3 | 3 | 0 |
+| A. Freeman | D | 18 | 996 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 7 | 13 | 0,7 | 2 | 0 |
+| Carlos Romero | D | 13 | 851 | 1 | 0 | 6 | 0,5 | 2 | 0,2 | 5 | 10 | 0,8 | 3 | 0 |
+| Ayoze Pérez | F | 18 | 846 | 1 | 6 | 16 | 0,9 | 9 | 0,5 | 12 | 18 | 1,0 | 2 | 0 |
+| Sergi Cardona | D | 14 | 831 | 1 | 1 | 6 | 0,4 | 2 | 0,1 | 16 | 15 | 1,1 | 4 | 0 |
 | Pau Navarro | D | 11 | 796 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 10 | 3 | 0,3 | 2 | 1 |
-| Carlos Romero | D | 12 | 761 | 1 | 0 | 6 | 0,5 | 2 | 0,2 | 5 | 9 | 0,8 | 3 | 0 |
+| C. Macia | M | 12 | 653 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 11 | 6 | 0,5 | 2 | 0 |
+| T. Oluwaseyi | F | 14 | 640 | 3 | 0 | 16 | 1,1 | 8 | 0,6 | 9 | 5 | 0,4 | 0 | 0 |
 | N. Pépé | F | 11 | 599 | 2 | 1 | 15 | 1,4 | 9 | 0,8 | 2 | 6 | 0,5 | 1 | 0 |
-| C. Macia | M | 11 | 563 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 9 | 5 | 0,5 | 1 | 0 |
-| T. Oluwaseyi | F | 13 | 554 | 3 | 0 | 16 | 1,2 | 8 | 0,6 | 9 | 3 | 0,2 | 0 | 0 |
 | N. Saliba | M | 10 | 554 | 0 | 1 | 6 | 0,6 | 1 | 0,1 | 11 | 10 | 1,0 | 1 | 0 |
 | Luíz Júnior | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
 | J. Foyth | D | 8 | 539 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 5 | 3 | 0,4 | 3 | 0 |
-| Gerard Moreno | F | 13 | 522 | 2 | 1 | 11 | 0,8 | 3 | 0,2 | 6 | 4 | 0,3 | 0 | 0 |
+| Gerard Moreno | F | 14 | 526 | 2 | 1 | 11 | 0,8 | 3 | 0,2 | 6 | 4 | 0,3 | 0 | 0 |
 
 ## Últimos partidos de Real Sociedad
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

@@ -1,7 +1,7 @@
 # Vejle – Hobro
 **1. Division** · Regular Season - 17 · 06/12/2026 14:00 (hora España) · Vejle Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Vejle (total) | Vejle en casa | Hobro (total) | Hobro fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 8 | 15 | 7 |
-| Forma (últimos 5) | EVVEE | VVEDV | EDEED | EEDDD |
-| Balance | 8V 7E 1D | 5V 2E 1D | 4V 5E 6D | 2V 2E 3D |
-| Goles a favor / partido | 1,81 | 2,25 | 1,13 | 1,29 |
-| Goles en contra / partido | 1,12 | 1,38 | 1,67 | 2,14 |
-| Goles a favor 1ª parte | 0,81 | 1,12 | 0,40 | 0,57 |
-| Goles a favor 2ª parte | 1,00 | 1,12 | 0,73 | 0,71 |
-| Goles en contra 1ª parte | 0,50 | 0,50 | 1,07 | 1,29 |
-| Goles en contra 2ª parte | 0,62 | 0,88 | 0,60 | 0,86 |
-| Más de 1,5 goles | 62% | 62% | 80% | 100% |
-| Más de 2,5 goles | 50% | 62% | 60% | 71% |
-| Más de 3,5 goles | 44% | 50% | 27% | 29% |
-| Ambos marcan | 56% | 62% | 73% | 86% |
-| Portería a cero | 44% | 38% | 13% | 0% |
-| Se queda sin marcar | 19% | 12% | 20% | 14% |
+| Partidos analizados | 16 | 8 | 16 | 7 |
+| Forma (últimos 5) | EVVEE | VVEDV | DEDEE | EEDDD |
+| Balance | 8V 7E 1D | 5V 2E 1D | 4V 5E 7D | 2V 2E 3D |
+| Goles a favor / partido | 1,81 | 2,25 | 1,06 | 1,29 |
+| Goles en contra / partido | 1,12 | 1,38 | 1,88 | 2,14 |
+| Goles a favor 1ª parte | 0,81 | 1,12 | 0,38 | 0,57 |
+| Goles a favor 2ª parte | 1,00 | 1,12 | 0,69 | 0,71 |
+| Goles en contra 1ª parte | 0,50 | 0,50 | 1,19 | 1,29 |
+| Goles en contra 2ª parte | 0,62 | 0,88 | 0,69 | 0,86 |
+| Más de 1,5 goles | 62% | 62% | 81% | 100% |
+| Más de 2,5 goles | 50% | 62% | 62% | 71% |
+| Más de 3,5 goles | 44% | 50% | 31% | 29% |
+| Ambos marcan | 56% | 62% | 69% | 86% |
+| Portería a cero | 44% | 38% | 12% | 0% |
+| Se queda sin marcar | 19% | 12% | 25% | 14% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -51,11 +51,11 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 | Tramo | Goles Vejle | Recibe Vejle | Tarjetas Vejle | Goles Hobro | Recibe Hobro | Tarjetas Hobro |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 3 | 2 | 3 | 5 | 3 |
-| 16-30' | 6 | 1 | 1 | 2 | 6 | 4 |
-| 31-45' | 4 | 4 | 3 | 1 | 5 | 4 |
+| 16-30' | 6 | 1 | 1 | 2 | 8 | 4 |
+| 31-45' | 4 | 4 | 3 | 1 | 6 | 4 |
 | 46-60' | 6 | 3 | 3 | 3 | 4 | 3 |
-| 61-75' | 2 | 3 | 4 | 3 | 2 | 9 |
-| 76-90' | 8 | 4 | 4 | 5 | 3 | 8 |
+| 61-75' | 2 | 3 | 4 | 3 | 4 | 9 |
+| 76-90' | 8 | 4 | 4 | 5 | 3 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -86,12 +86,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Hobro
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | 1. Division | Hobro 0-5 FC Fredericia | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-20 | 1. Division | Aarhus Fremad 1-1 Hobro | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-07 | 1. Division | Hobro 0-1 Esbjerg | casa | –-– | – (–) - – (–) | –-– |
 | 2026-10-30 | 1. Division | Aalborg 1-1 Hobro | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-10-23 | 1. Division | Hobro 2-2 Vendsyssel FF | casa | –-– | – (–) - – (–) | –-– |
 | 2026-10-17 | 1. Division | FC Fredericia 3-0 Hobro | fuera | –-– | – (–) - – (–) | –-– |
-| 2026-10-10 | 1. Division | Hobro 1-1 Kolding IF | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Hobro
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

@@ -1,20 +1,20 @@
 # Academica – Torreense
 **Segunda Liga** · Regular Season - 12 · 30/11/2026 19:00 (hora España) · Estádio Cidade de Coimbra
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
-_Actualizadas: 29/11 08:20_
+_Actualizadas: 29/11 21:28_
 
 - **1X2:** 1 **2.55**  ·  X **3.10**  ·  2 **2.55**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.44**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 0,5: más **1.06** · menos **10.00**
+    - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.28** · menos **3.50**
     - 2,5: más **1.95** · menos **1.85**
-    - 3,5: más **3.40** · menos **1.30**
-    - 4,5: más **7.00** · menos **1.10**
+    - 3,5: más **3.25** · menos **1.33**
+    - 4,5: más **6.50** · menos **1.11**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.40** · menos **2.75**
     - 1,5: más **2.75** · menos **1.40**
@@ -29,7 +29,7 @@ _Actualizadas: 29/11 08:20_
     - 2,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
     - 9: más **1.90** · menos **1.90**
-    - 9,5: más **2.10** · menos **1.67**
+    - 9,5: más **1.80** · menos **1.91**
 - **Córners 1X2:** 1 **1.73**  ·  X **8.00**  ·  2 **2.40**
 - **1X2 descanso:** 1 **3.25**  ·  X **2.20**  ·  2 **3.25**
 - **Goals Over/Under - Second Half:**
@@ -48,7 +48,8 @@ _Actualizadas: 29/11 08:20_
     - 4,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
     - 3,5: más **1.62** · menos **2.20**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.80**  ·  Menos de 4 **2.00**
+    - 4,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.20**  ·  Menos de 4 **2.38**
 
 ## Estadísticas de equipo
 | | Academica (total) | Academica en casa | Torreense (total) | Torreense fuera |

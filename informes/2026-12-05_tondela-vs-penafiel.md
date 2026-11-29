@@ -1,7 +1,7 @@
 # Tondela – Penafiel
 **Segunda Liga** · Regular Season - 13 · 05/12/2026 12:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,52 +9,52 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Tondela (total) | Tondela en casa | Penafiel (total) | Penafiel fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 7 | 13 | 6 |
-| Forma (últimos 5) | EVVEV | VVVVV | DVVVD | VVVVV |
-| Balance | 9V 2E 4D | 6V 0E 1D | 8V 1E 4D | 5V 1E 0D |
-| Goles a favor / partido | 1,87 | 1,86 | 1,92 | 2,67 |
-| Goles en contra / partido | 0,93 | 0,71 | 1,08 | 1,17 |
-| Goles a favor 1ª parte | 0,93 | 0,86 | 1,00 | 1,50 |
-| Goles a favor 2ª parte | 0,93 | 1,00 | 0,92 | 1,17 |
-| Goles en contra 1ª parte | 0,40 | 0,43 | 0,38 | 0,33 |
-| Goles en contra 2ª parte | 0,53 | 0,29 | 0,69 | 0,83 |
-| Más de 1,5 goles | 87% | 86% | 77% | 100% |
-| Más de 2,5 goles | 40% | 43% | 69% | 100% |
-| Más de 3,5 goles | 20% | 14% | 31% | 50% |
-| Ambos marcan | 47% | 29% | 62% | 83% |
-| Portería a cero | 33% | 57% | 23% | 17% |
-| Se queda sin marcar | 20% | 14% | 15% | 0% |
+| Partidos analizados | 15 | 7 | 14 | 6 |
+| Forma (últimos 5) | EVVEV | VVVVV | EDVVV | VVVVV |
+| Balance | 9V 2E 4D | 6V 0E 1D | 8V 2E 4D | 5V 1E 0D |
+| Goles a favor / partido | 1,87 | 1,86 | 1,79 | 2,67 |
+| Goles en contra / partido | 0,93 | 0,71 | 1,00 | 1,17 |
+| Goles a favor 1ª parte | 0,93 | 0,86 | 0,93 | 1,50 |
+| Goles a favor 2ª parte | 0,93 | 1,00 | 0,86 | 1,17 |
+| Goles en contra 1ª parte | 0,40 | 0,43 | 0,36 | 0,33 |
+| Goles en contra 2ª parte | 0,53 | 0,29 | 0,64 | 0,83 |
+| Más de 1,5 goles | 87% | 86% | 71% | 100% |
+| Más de 2,5 goles | 40% | 43% | 64% | 100% |
+| Más de 3,5 goles | 20% | 14% | 29% | 50% |
+| Ambos marcan | 47% | 29% | 57% | 83% |
+| Portería a cero | 33% | 57% | 29% | 17% |
+| Se queda sin marcar | 20% | 14% | 21% | 0% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
-| Tiros / partido | 13,4 | 15,3 | 17,2 | 11,0 |
-| Tiros a puerta / partido | 4,2 | 5,0 | 7,5 | 4,0 |
-| Tiros recibidos | 8,0 | 8,3 | 9,5 | 11,0 |
+| Tiros / partido | 13,4 | 15,3 | 15,4 | 11,0 |
+| Tiros a puerta / partido | 4,2 | 5,0 | 6,8 | 4,0 |
+| Tiros recibidos | 8,0 | 8,3 | 10,2 | 11,0 |
 | Tiros a puerta recibidos | 2,4 | 2,0 | 4,2 | 5,0 |
-| Posesión media % | 53 | 57 | 52 | 48 |
-| Córners a favor | 2,2 | 3,8 | 1,7 | 0,5 |
-| Córners en contra | 1,8 | 2,0 | 2,0 | 2,0 |
+| Posesión media % | 53 | 57 | 50 | 48 |
+| Córners a favor | 2,2 | 3,8 | 1,6 | 0,5 |
+| Córners en contra | 1,8 | 2,0 | 2,1 | 2,0 |
 | Córners a favor 1ª parte | 1,4 | 2,6 | 0,9 | 0,2 |
-| Córners a favor 2ª parte | 0,8 | 1,2 | 0,8 | 0,2 |
+| Córners a favor 2ª parte | 0,8 | 1,2 | 0,7 | 0,2 |
 | Córners totales del partido | 4,0 | 5,8 | 3,7 | 2,5 |
-| Córners totales 1ª parte | 2,3 | 3,6 | 1,8 | 1,2 |
-| Córners totales 2ª parte | 1,7 | 2,2 | 1,9 | 1,2 |
-| Más de 8,5 córners | 25% | 40% | 22% | 25% |
-| Más de 9,5 córners | 25% | 40% | 22% | 25% |
+| Córners totales 1ª parte | 2,3 | 3,6 | 1,7 | 1,2 |
+| Córners totales 2ª parte | 1,7 | 2,2 | 2,0 | 1,2 |
+| Más de 8,5 córners | 25% | 40% | 20% | 25% |
+| Más de 9,5 córners | 25% | 40% | 20% | 25% |
 | Más de 10,5 córners | 17% | 20% | 0% | 0% |
 | Faltas cometidas | 15,0 | 15,0 | – | – |
 | Faltas recibidas | 12,0 | 12,0 | – | – |
 | Amarillas propias | 2,6 | 2,8 | 2,4 | 1,5 |
-| Amarillas del rival | 2,2 | 2,2 | 2,7 | 2,8 |
-| Rojas / partido | 0,25 | 0,40 | 0,33 | 0,00 |
+| Amarillas del rival | 2,2 | 2,2 | 2,8 | 2,8 |
+| Rojas / partido | 0,25 | 0,40 | 0,30 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Tondela | Recibe Tondela | Tarjetas Tondela | Goles Penafiel | Recibe Penafiel | Tarjetas Penafiel |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 2 | 4 | 5 | 2 | 1 |
-| 16-30' | 7 | 3 | 6 | 4 | 0 | 4 |
+| 16-30' | 7 | 3 | 6 | 4 | 0 | 5 |
 | 31-45' | 3 | 1 | 13 | 4 | 3 | 5 |
 | 46-60' | 3 | 4 | 5 | 4 | 2 | 5 |
-| 61-75' | 3 | 1 | 9 | 3 | 3 | 8 |
+| 61-75' | 3 | 1 | 9 | 3 | 3 | 9 |
 | 76-90' | 8 | 3 | 13 | 5 | 4 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -103,12 +103,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Penafiel
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Segunda Liga | Penafiel 0-0 Benfica B | casa | 1-3 | 8 (4) - 13 (4) | 2-4 |
 | 2026-11-15 | Segunda Liga | Penafiel 1-2 Lusitânia Lourosa | casa | 2-5 | 18 (9) - 11 (8) | 3-2 |
 | 2026-11-07 | Segunda Liga | Chaves 2-3 Penafiel | fuera | 2-8 | 11 (4) - 11 (5) | 1-1 |
 | 2026-11-02 | Segunda Liga | Penafiel 1-0 Feirense | casa | 3-3 | 10 (5) - 6 (1) | 4-4 |
 | 2026-10-24 | Segunda Liga | Farense 1-4 Penafiel | fuera | –-– | – (–) - – (–) | 1-4 |
 | 2026-10-17 | Taça de Portugal | Penafiel 0-1 Leça | casa | –-– | – (–) - – (–) | –-– |
-| 2026-10-09 | Segunda Liga | Penafiel 1-2 AVS | casa | 8-2 | 30 (12) - 10 (3) | 1-4 |
 
 ## Jugadores de Penafiel
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

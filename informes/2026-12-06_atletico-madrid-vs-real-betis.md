@@ -1,7 +1,7 @@
 # Atletico Madrid – Real Betis
 **LaLiga** · Regular Season - 15 · 06/12/2026 21:00 (hora España) · Metropolitano Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 08:23_

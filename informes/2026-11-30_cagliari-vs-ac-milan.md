@@ -1,10 +1,10 @@
 # Cagliari – AC Milan
 **Serie A** · Regular Season - 13 · 30/11/2026 20:45 (hora España) · Unipol Domus
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
-_Actualizadas: 29/11 08:20_
+_Actualizadas: 29/11 21:29_
 
 - **1X2:** 1 **5.00**  ·  X **3.75**  ·  2 **1.70**
 - **Doble oportunidad:** 1X **2.10**  ·  12 **1.25**  ·  X2 **1.17**

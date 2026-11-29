@@ -1,7 +1,7 @@
 # Folgore Caratese – Albinoleffe
 **Serie C** · Girone A - 17 · 06/12/2026 14:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Folgore Caratese (total) | Folgore Caratese en casa | Albinoleffe (total) | Albinoleffe fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 8 | 15 | 8 |
-| Forma (últimos 5) | VEEDE | VEDDD | VDDVE | VDEDV |
-| Balance | 2V 6E 7D | 1V 2E 5D | 5V 5E 5D | 4V 2E 2D |
-| Goles a favor / partido | 1,00 | 0,88 | 1,80 | 2,25 |
-| Goles en contra / partido | 1,60 | 1,88 | 1,47 | 1,38 |
-| Goles a favor 1ª parte | 0,53 | 0,38 | 0,87 | 1,25 |
-| Goles a favor 2ª parte | 0,47 | 0,50 | 0,93 | 1,00 |
-| Goles en contra 1ª parte | 0,53 | 0,62 | 0,60 | 0,62 |
-| Goles en contra 2ª parte | 1,07 | 1,25 | 0,87 | 0,75 |
-| Más de 1,5 goles | 73% | 88% | 80% | 75% |
-| Más de 2,5 goles | 60% | 62% | 67% | 75% |
-| Más de 3,5 goles | 33% | 25% | 33% | 38% |
-| Ambos marcan | 60% | 62% | 80% | 75% |
-| Portería a cero | 13% | 12% | 13% | 25% |
-| Se queda sin marcar | 40% | 38% | 20% | 25% |
+| Partidos analizados | 16 | 8 | 16 | 8 |
+| Forma (últimos 5) | DVEED | VEDDD | EVDDV | VDEDV |
+| Balance | 2V 6E 8D | 1V 2E 5D | 5V 6E 5D | 4V 2E 2D |
+| Goles a favor / partido | 0,94 | 0,88 | 1,88 | 2,25 |
+| Goles en contra / partido | 1,56 | 1,88 | 1,56 | 1,38 |
+| Goles a favor 1ª parte | 0,50 | 0,38 | 1,00 | 1,25 |
+| Goles a favor 2ª parte | 0,44 | 0,50 | 0,88 | 1,00 |
+| Goles en contra 1ª parte | 0,56 | 0,62 | 0,69 | 0,62 |
+| Goles en contra 2ª parte | 1,00 | 1,25 | 0,88 | 0,75 |
+| Más de 1,5 goles | 69% | 88% | 81% | 75% |
+| Más de 2,5 goles | 56% | 62% | 69% | 75% |
+| Más de 3,5 goles | 31% | 25% | 38% | 38% |
+| Ambos marcan | 56% | 62% | 81% | 75% |
+| Portería a cero | 12% | 12% | 12% | 25% |
+| Se queda sin marcar | 44% | 38% | 19% | 25% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -50,12 +50,12 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Folgore Caratese | Recibe Folgore Caratese | Tarjetas Folgore Caratese | Goles Albinoleffe | Recibe Albinoleffe | Tarjetas Albinoleffe |
 |---|---|---|---|---|---|---|
-| 1-15' | 4 | 1 | 1 | 4 | 3 | 1 |
-| 16-30' | 2 | 3 | 5 | 4 | 1 | 1 |
-| 31-45' | 2 | 4 | 12 | 5 | 5 | 0 |
-| 46-60' | 2 | 3 | 8 | 7 | 5 | 6 |
-| 61-75' | 1 | 4 | 8 | 4 | 2 | 3 |
-| 76-90' | 4 | 9 | 14 | 3 | 6 | 12 |
+| 1-15' | 4 | 1 | 1 | 5 | 4 | 1 |
+| 16-30' | 2 | 3 | 5 | 5 | 2 | 1 |
+| 31-45' | 2 | 5 | 12 | 6 | 5 | 0 |
+| 46-60' | 2 | 3 | 9 | 7 | 5 | 6 |
+| 61-75' | 1 | 4 | 8 | 4 | 2 | 4 |
+| 76-90' | 4 | 9 | 15 | 3 | 7 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -68,12 +68,12 @@ _Sin precedentes recientes._
 ## Últimos partidos de Folgore Caratese
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Serie C | Renate 1-0 Folgore Caratese | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-21 | Serie C | Folgore Caratese 2-1 Arzignano Valchiampo | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Serie C | Cittadella 2-2 Folgore Caratese | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-08 | Serie C | Folgore Caratese 0-0 Athletic Carpi | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-01 | Serie C | Folgore Caratese 0-4 Union Brescia | casa | –-– | – (–) - – (–) | –-– |
 | 2026-10-25 | Serie C | Lecco 2-2 Folgore Caratese | fuera | –-– | – (–) - – (–) | –-– |
-| 2026-10-17 | Serie C | Folgore Caratese 0-2 Treviso | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Folgore Caratese
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
@@ -82,12 +82,12 @@ _Sin precedentes recientes._
 ## Últimos partidos de Albinoleffe
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Serie C | Albinoleffe 3-3 Treviso | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-22 | Serie C | Desenzano Calvina 1-6 Albinoleffe | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-14 | Serie C | Albinoleffe 1-2 Union Brescia | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-07 | Serie C | Trento 2-1 Albinoleffe | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-10-30 | Serie C | Albinoleffe 3-2 Pergolettese | casa | –-– | – (–) - – (–) | –-– |
 | 2026-10-25 | Serie C | Renate 0-0 Albinoleffe | fuera | –-– | – (–) - – (–) | –-– |
-| 2026-10-18 | Serie C | Albinoleffe 2-2 Novara | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Albinoleffe
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

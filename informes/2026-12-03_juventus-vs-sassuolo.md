@@ -1,12 +1,12 @@
 # Juventus – Sassuolo
 **Coppa Italia** · Round of 16 · 03/12/2026 21:00 (hora España) · Allianz Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
-_Actualizadas: 28/11 08:45_
+_Actualizadas: 29/11 21:30_
 
-- **1X2:** 1 **1.33**  ·  X **4.75**  ·  2 **8.00**
+- **1X2:** 1 **1.30**  ·  X **5.00**  ·  2 **10.00**
 - **Ambos marcan:** Sí **1.91**  ·  No **1.91**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
@@ -20,73 +20,78 @@ _Actualizadas: 28/11 08:45_
     - 2,5: más **5.00** · menos **1.17**
     - 3,5: más **13.00** · menos **1.04**
 - **Goles del local:**
-    - 0,5: más **1.07** · menos **9.00**
+    - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.36** · menos **3.00**
     - 2,5: más **2.10** · menos **1.67**
-    - 3,5: más **4.00** · menos **1.22**
-    - 4,5: más **9.00** · menos **1.07**
+    - 3,5: más **3.75** · menos **1.25**
+    - 4,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
     - 0,5: más **1.73** · menos **2.00**
-    - 1,5: más **4.50** · menos **1.18**
+    - 1,5: más **5.00** · menos **1.17**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.85** · menos **1.95**
 - **Córners 1X2:** 1 **1.22**  ·  X **11.00**  ·  2 **5.00**
-- **1X2 descanso:** 1 **1.73**  ·  X **2.75**  ·  2 **7.50**
+- **1X2 descanso:** 1 **1.73**  ·  X **2.75**  ·  2 **8.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
     - 1,5: más **1.73** · menos **2.00**
     - 2,5: más **3.40** · menos **1.30**
     - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
-- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
-- **To Win Either Half:** 1 **1.18**  ·  2 **3.75**
-- **To Score In Both Halves By Teams:** 1 **1.91**  ·  2 **8.00**
-- **Win Both Halves:** 1 **2.75**  ·  2 **34.00**
-- **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **6.00**  ·  Away/Yes **15.00**  ·  Home/No **2.25**  ·  Draw/No **15.00**  ·  Away/No **15.00**
+- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
+- **To Win Either Half:** 1 **1.17**  ·  2 **4.00**
+- **To Score In Both Halves By Teams:** 1 **1.83**  ·  2 **9.00**
+- **Win Both Halves:** 1 **2.75**  ·  2 **41.00**
+- **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **6.00**  ·  Away/Yes **17.00**  ·  Home/No **2.20**  ·  Draw/No **15.00**  ·  Away/No **17.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **4.33**  ·  u/yes 2.5 **10.00**  ·  u/no 2.5 **3.00**
 - **Home Corners Over/Under:**
     - 6,5: más **1.91** · menos **1.80**
 - **Away Corners Over/Under:**
     - 2,5: más **1.67** · menos **2.10**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.88**  ·  Más de 4.5 **1.90**  ·  Menos de 4.5 **1.90**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.88**  ·  Exactamente 5 **5.50**  ·  Más de 5 **2.75**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.90**  ·  Menos de 4.5 **1.90**
+- **Away Player Shots On Target Total:** Edon Zhegrova **26.00**  ·  Randal Kolo Muani **10.00**  ·  Rafael Obrador **151.00**  ·  Kristian Thorstvedt **41.00**  ·  Jhon Lucumi **12.00**  ·  Bremer **13.00**  ·  Stefano Turco **26.00**  ·  Zeki Celik **51.00**  ·  Duje Caleta-Car **26.00**  ·  Jay Idzes **21.00**  ·  Nemanja Matic **51.00**  ·  Jeremie Boga **19.00**  ·  Domenico Berardi **41.00**  ·  Douglas Luiz **26.00**  ·  Nicholas Pierini **51.00**  ·  Armand Lauriente **51.00**  ·  Cristian Volpato **67.00**  ·  Josh Doig **101.00**  ·  Andrea Ghion **81.00**  ·  Luca Lipani **51.00**  ·  Edoardo Pieragnolo **126.00**  ·  Cas Odenthal **29.00**  ·  Ignace van der Brempt **151.00**  ·  Kieron Bowie **21.00**  ·  Daniele Rugani **15.00**  ·  Laurs Skjellerup **26.00**  ·  Benjamin Dominguez **51.00**  ·  Simone Cinquegrano **126.00**  ·  Gabriel Kulla **26.00**  ·  Destiny Elimoghale **7.50**  ·  Darryl Bakola **41.00**  ·  Kerim Alajbegovic **12.00**  ·  Lloyd Kelly **23.00**  ·  Pape Sarr **23.00**  ·  Nick Woltemade **4.50**  ·  Sebastiano Esposito **23.00**  ·  Andrea Cambiaso **51.00**  ·  Federico Gatti **10.00**  ·  Juan Cabal **21.00**  ·  Teun Koopmeiners **34.00**  ·  Weston McKennie **6.00**  ·  Francisco Conceicao **21.00**  ·  Sebastian Walukiewicz **34.00**  ·  Pierre Kalulu Kyatengwa **19.00**  ·  Ibrahim Sulemana **51.00**  ·  Jeff Ekhator **11.00**  ·  Augusto Owusu **15.00**  ·  Fali Cande **17.00**
+- **Home Player Shots:** Nick Woltemade - 1 **1.01**  ·  Pape Sarr - 1 **1.17**  ·  Nick Woltemade - 2 **1.11**  ·  Pape Sarr - 2 **1.73**  ·  Nick Woltemade - 3 **1.36**  ·  Pape Sarr - 3 **3.25**  ·  Nick Woltemade - 4 **1.83**  ·  Pape Sarr - 4 **6.50**  ·  Nick Woltemade - 5 **2.75**  ·  Nick Woltemade - 6 **4.50**  ·  Nick Woltemade - 7 **9.00**  ·  Jeff Ekhator - 1 **1.01**  ·  Randal Kolo Muani - 1 **1.01**  ·  Francisco Conceicao - 1 **1.01**  ·  Teun Koopmeiners - 1 **1.10**  ·  Weston McKennie - 1 **1.04**  ·  Douglas Luiz - 1 **1.02**  ·  Andrea Cambiaso - 1 **1.22**  ·  Juan Cabal - 1 **1.40**  ·  Jhon Lucumi - 1 **1.50**  ·  Lloyd Kelly - 1 **1.50**  ·  Zeki Celik - 1 **1.44**  ·  Daniele Rugani - 1 **1.44**  ·  Federico Gatti - 1 **1.44**  ·  Bremer - 1 **1.44**  ·  Pierre Kalulu Kyatengwa - 1 **1.62**  ·  Kerim Alajbegovic - 2 **1.08**  ·  Edon Zhegrova - 2 **1.06**  ·  Jeff Ekhator - 2 **1.08**  ·  Jeremie Boga - 2 **1.07**  ·  Randal Kolo Muani - 2 **1.11**  ·  Francisco Conceicao - 2 **1.12**  ·  Teun Koopmeiners - 2 **1.44**  ·  Weston McKennie - 2 **1.20**  ·  Douglas Luiz - 2 **1.17**  ·  Andrea Cambiaso - 2 **1.91**  ·  Juan Cabal - 2 **2.62**  ·  Jhon Lucumi - 2 **3.00**  ·  Lloyd Kelly - 2 **3.00**  ·  Zeki Celik - 2 **3.00**  ·  Daniele Rugani - 2 **3.00**  ·  Federico Gatti - 2 **3.00**  ·  Bremer - 2 **3.00**  ·  Pierre Kalulu Kyatengwa - 2 **3.75**  ·  Kerim Alajbegovic - 3 **1.28**  ·  Edon Zhegrova - 3 **1.22**  ·  Jeff Ekhator - 3 **1.28**  ·  Jeremie Boga - 3 **1.25**  ·  Randal Kolo Muani - 3 **1.36**  ·  Francisco Conceicao - 3 **1.36**  ·  Teun Koopmeiners - 3 **2.25**  ·  Weston McKennie - 3 **1.62**  ·  Douglas Luiz - 3 **1.50**  ·  Andrea Cambiaso - 3 **3.75**  ·  Juan Cabal - 3 **6.00**  ·  Jhon Lucumi - 3 **8.00**  ·  Lloyd Kelly - 3 **8.00**  ·  Zeki Celik - 3 **7.00**  ·  Daniele Rugani - 3 **7.00**  ·  Federico Gatti - 3 **7.00**  ·  Bremer - 3 **7.00**  ·  Pierre Kalulu Kyatengwa - 3 **11.00**  ·  Kerim Alajbegovic - 4 **1.67**  ·  Edon Zhegrova - 4 **1.53**  ·  Jeff Ekhator - 4 **1.67**  ·  Jeremie Boga - 4 **1.57**  ·  Randal Kolo Muani - 4 **1.83**  ·  Francisco Conceicao - 4 **1.83**  ·  Teun Koopmeiners - 4 **4.00**  ·  Weston McKennie - 4 **2.50**  ·  Douglas Luiz - 4 **2.20**  ·  Andrea Cambiaso - 4 **8.00**  ·  Juan Cabal - 4 **15.00**  ·  Jhon Lucumi - 4 **19.00**  ·  Lloyd Kelly - 4 **19.00**  ·  Zeki Celik - 4 **19.00**  ·  Daniele Rugani - 4 **19.00**  ·  Federico Gatti - 4 **19.00**  ·  Bremer - 4 **19.00**  ·  Kerim Alajbegovic - 5 **2.50**  ·  Edon Zhegrova - 5 **2.10**  ·  Jeff Ekhator - 5 **2.50**  ·  Jeremie Boga - 5 **2.20**  ·  Randal Kolo Muani - 5 **2.75**  ·  Francisco Conceicao - 5 **3.00**  ·  Teun Koopmeiners - 5 **9.00**  ·  Weston McKennie - 5 **4.33**  ·  Douglas Luiz - 5 **3.50**  ·  Andrea Cambiaso - 5 **19.00**  ·  Kerim Alajbegovic - 6 **4.00**  ·  Edon Zhegrova - 6 **3.25**  ·  Jeff Ekhator - 6 **4.00**  ·  Jeremie Boga - 6 **3.50**  ·  Randal Kolo Muani - 6 **4.50**  ·  Francisco Conceicao - 6 **5.00**  ·  Teun Koopmeiners - 6 **17.00**  ·  Weston McKennie - 6 **8.00**  ·  Douglas Luiz - 6 **6.00**  ·  Kerim Alajbegovic - 7 **7.00**  ·  Edon Zhegrova - 7 **5.50**  ·  Jeff Ekhator - 7 **7.00**  ·  Jeremie Boga - 7 **5.50**  ·  Randal Kolo Muani - 7 **9.00**  ·  Francisco Conceicao - 7 **9.00**  ·  Weston McKennie - 7 **15.00**  ·  Kerim Alajbegovic - 8 **13.00**  ·  Edon Zhegrova - 8 **10.00**  ·  Jeff Ekhator - 8 **13.00**  ·  Jeremie Boga - 8 **10.00**  ·  Randal Kolo Muani - 8 **15.00**  ·  Francisco Conceicao - 8 **17.00**  ·  Weston McKennie - 8 **21.00**  ·  Kerim Alajbegovic - 9 **21.00**  ·  Edon Zhegrova - 9 **17.00**  ·  Jeff Ekhator - 9 **21.00**  ·  Jeremie Boga - 9 **19.00**  ·  Randal Kolo Muani - 9 **21.00**  ·  Kerim Alajbegovic - 1 **1.01**  ·  Pierre Kalulu Kyatengwa - 4 **21.00**  ·  Pape Sarr - 5 **15.00**  ·  Edon Zhegrova - 10 **21.00**  ·  Nick Woltemade - 8 **15.00**  ·  Augusto Owusu - 1 **1.17**  ·  Filippo Pagnucco - 1 **1.02**  ·  Augusto Owusu - 2 **1.67**  ·  Filippo Pagnucco - 2 **1.17**  ·  Augusto Owusu - 3 **3.00**  ·  Filippo Pagnucco - 3 **1.50**  ·  Augusto Owusu - 4 **6.00**  ·  Filippo Pagnucco - 4 **2.20**  ·  Augusto Owusu - 5 **13.00**  ·  Filippo Pagnucco - 5 **3.50**  ·  Augusto Owusu - 6 **21.00**  ·  Filippo Pagnucco - 6 **6.00**  ·  Francisco Conceicao - 9 **21.00**  ·  Nick Woltemade - 9 **21.00**  ·  Filippo Pagnucco - 7 **11.00**  ·  Douglas Luiz - 7 **11.00**  ·  Antonio Merola - 1 **1.05**  ·  Antonio Merola - 2 **1.28**  ·  Antonio Merola - 3 **1.80**  ·  Antonio Merola - 4 **2.75**  ·  Antonio Merola - 5 **5.00**  ·  Antonio Merola - 6 **10.00**  ·  Douglas Luiz - 8 **21.00**  ·  Arman Durmisi - 1 **1.02**  ·  Destiny Elimoghale - 1 **1.05**  ·  Arman Durmisi - 2 **1.14**  ·  Destiny Elimoghale - 2 **1.28**  ·  Arman Durmisi - 3 **1.44**  ·  Destiny Elimoghale - 3 **1.80**  ·  Arman Durmisi - 4 **2.00**  ·  Destiny Elimoghale - 4 **3.00**  ·  Arman Durmisi - 5 **3.25**  ·  Destiny Elimoghale - 5 **5.50**  ·  Arman Durmisi - 6 **5.50**  ·  Destiny Elimoghale - 6 **10.00**  ·  Arman Durmisi - 7 **10.00**  ·  Antonio Merola - 7 **19.00**  ·  Destiny Elimoghale - 7 **19.00**  ·  Arman Durmisi - 8 **19.00**  ·  Filippo Pagnucco - 8 **21.00**  ·  Stefano Turco - 1 **1.05**  ·  Stefano Turco - 2 **1.28**  ·  Stefano Turco - 3 **1.80**  ·  Stefano Turco - 4 **2.75**  ·  Stefano Turco - 5 **5.00**  ·  Stefano Turco - 6 **10.00**  ·  Stefano Turco - 7 **19.00**
+- **Away Player Shots:** Duje Caleta-Car - 1 **2.62**  ·  Duje Caleta-Car - 2 **9.00**  ·  Duje Caleta-Car - 3 **21.00**  ·  Ignace Van der Brempt - 1 **2.62**  ·  Ignace Van der Brempt - 2 **9.00**  ·  Ignace Van der Brempt - 3 **21.00**  ·  Ibrahim Sulemana - 1 **2.25**  ·  Ibrahim Sulemana - 2 **8.00**  ·  Ibrahim Sulemana - 3 **21.00**  ·  Sebastiano Esposito - 1 **1.11**  ·  Sebastiano Esposito - 2 **1.50**  ·  Sebastiano Esposito - 3 **2.50**  ·  Sebastiano Esposito - 4 **4.50**  ·  Sebastiano Esposito - 5 **10.00**  ·  Sebastiano Esposito - 6 **19.00**  ·  Domenico Berardi - 1 **1.08**  ·  Armand Lauriente - 1 **1.12**  ·  Kieron Bowie - 1 **1.17**  ·  Benjamin Dominguez - 1 **1.33**  ·  Gabriel Kulla - 1 **1.25**  ·  Kristian Thorstvedt - 1 **1.40**  ·  Cristian Volpato - 1 **1.36**  ·  Nicholas Pierini - 1 **1.25**  ·  Darryl Bakola - 1 **1.62**  ·  Josh Doig - 1 **2.00**  ·  Luca Lipani - 1 **1.73**  ·  Andrea Ghion - 1 **1.73**  ·  Edoardo Pieragnolo - 1 **2.00**  ·  Simone Cinquegrano - 1 **2.25**  ·  Rafael Obrador - 1 **2.20**  ·  Jay Idzes - 1 **2.62**  ·  Nemanja Matic - 1 **2.62**  ·  Cas Odenthal - 1 **2.62**  ·  Sebastian Walukiewicz - 1 **2.75**  ·  Domenico Berardi - 2 **1.44**  ·  Armand Lauriente - 2 **1.62**  ·  Kieron Bowie - 2 **1.67**  ·  Benjamin Dominguez - 2 **2.38**  ·  Gabriel Kulla - 2 **2.10**  ·  Kristian Thorstvedt - 2 **2.62**  ·  Cristian Volpato - 2 **2.50**  ·  Nicholas Pierini - 2 **2.10**  ·  Darryl Bakola - 2 **3.75**  ·  Josh Doig - 2 **6.00**  ·  Luca Lipani - 2 **4.33**  ·  Andrea Ghion - 2 **4.00**  ·  Edoardo Pieragnolo - 2 **5.50**  ·  Simone Cinquegrano - 2 **8.00**  ·  Rafael Obrador - 2 **7.00**  ·  Jay Idzes - 2 **9.00**  ·  Nemanja Matic - 2 **9.00**  ·  Cas Odenthal - 2 **10.00**  ·  Sebastian Walukiewicz - 2 **10.00**  ·  Domenico Berardi - 3 **2.20**  ·  Armand Lauriente - 3 **2.75**  ·  Kieron Bowie - 3 **3.00**  ·  Benjamin Dominguez - 3 **5.50**  ·  Gabriel Kulla - 3 **4.33**  ·  Kristian Thorstvedt - 3 **6.00**  ·  Cristian Volpato - 3 **5.50**  ·  Nicholas Pierini - 3 **4.33**  ·  Darryl Bakola - 3 **11.00**  ·  Josh Doig - 3 **19.00**  ·  Luca Lipani - 3 **13.00**  ·  Andrea Ghion - 3 **11.00**  ·  Edoardo Pieragnolo - 3 **17.00**  ·  Simone Cinquegrano - 3 **21.00**  ·  Rafael Obrador - 3 **21.00**  ·  Jay Idzes - 3 **21.00**  ·  Nemanja Matic - 3 **21.00**  ·  Domenico Berardi - 4 **4.00**  ·  Armand Lauriente - 4 **5.50**  ·  Kieron Bowie - 4 **6.00**  ·  Benjamin Dominguez - 4 **13.00**  ·  Gabriel Kulla - 4 **10.00**  ·  Kristian Thorstvedt - 4 **15.00**  ·  Cristian Volpato - 4 **15.00**  ·  Nicholas Pierini - 4 **10.00**  ·  Darryl Bakola - 4 **21.00**  ·  Domenico Berardi - 5 **8.00**  ·  Armand Lauriente - 5 **11.00**  ·  Kieron Bowie - 5 **13.00**  ·  Benjamin Dominguez - 5 **21.00**  ·  Gabriel Kulla - 5 **21.00**  ·  Nicholas Pierini - 5 **21.00**  ·  Domenico Berardi - 6 **17.00**  ·  Armand Lauriente - 6 **21.00**  ·  Kieron Bowie - 6 **21.00**  ·  Laurs Skjellerup - 1 **1.25**  ·  Laurs Skjellerup - 2 **2.10**  ·  Laurs Skjellerup - 3 **4.33**  ·  Laurs Skjellerup - 4 **10.00**  ·  Laurs Skjellerup - 5 **21.00**  ·  Fali Cande - 1 **2.25**  ·  Fali Cande - 2 **8.00**  ·  Fali Cande - 3 **21.00**
+- **Anytime Goal Scorer:** Edon Zhegrova **2.30**  ·  Randal Kolo Muani **2.10**  ·  Rafael Obrador **17.00**  ·  Kristian Thorstvedt **7.00**  ·  Jhon Lucumi **8.50**  ·  Bremer **7.00**  ·  Stefano Turco **3.00**  ·  Zeki Celik **8.50**  ·  Duje Caleta-Car **17.00**  ·  Jay Idzes **17.00**  ·  Nemanja Matic **17.00**  ·  Jeremie Boga **2.00**  ·  Domenico Berardi **5.00**  ·  Douglas Luiz **3.00**  ·  Nicholas Pierini **5.50**  ·  Armand Lauriente **5.50**  ·  Cristian Volpato **7.00**  ·  Josh Doig **13.00**  ·  Andrea Ghion **11.00**  ·  Luca Lipani **11.00**  ·  Edoardo Pieragnolo **13.00**  ·  Cas Odenthal **21.00**  ·  Ignace van der Brempt **17.00**  ·  Kieron Bowie **4.50**  ·  Daniele Rugani **7.00**  ·  Laurs Skjellerup **5.50**  ·  Benjamin Dominguez **6.50**  ·  Simone Cinquegrano **13.00**  ·  Arman Durmisi **2.30**  ·  Gabriel Kulla **5.50**  ·  Destiny Elimoghale **3.00**  ·  Darryl Bakola **8.50**  ·  Antonio Merola **3.00**  ·  Kerim Alajbegovic **2.30**  ·  Lloyd Kelly **8.50**  ·  Pape Sarr **5.00**  ·  Nick Woltemade **2.10**  ·  Sebastiano Esposito **4.50**  ·  Andrea Cambiaso **5.50**  ·  Federico Gatti **7.00**  ·  Juan Cabal **7.00**  ·  Teun Koopmeiners **3.75**  ·  Weston McKennie **3.00**  ·  Francisco Conceicao **2.40**  ·  Sebastian Walukiewicz **23.00**  ·  Pierre Kalulu Kyatengwa **8.50**  ·  Ibrahim Sulemana **13.00**  ·  Jeff Ekhator **2.30**  ·  Filippo Pagnucco **2.40**  ·  Augusto Owusu **4.50**  ·  Fali Cande **13.00**
+- **Player to Score or Assist:** Edon Zhegrova **1.67**  ·  Randal Kolo Muani **1.73**  ·  Rafael Obrador **8.00**  ·  Kristian Thorstvedt **4.75**  ·  Jhon Lucumi **5.50**  ·  Bremer **5.50**  ·  Stefano Turco **2.00**  ·  Zeki Celik **3.20**  ·  Duje Caleta-Car **11.00**  ·  Jay Idzes **11.00**  ·  Nemanja Matic **9.00**  ·  Jeremie Boga **1.50**  ·  Domenico Berardi **3.00**  ·  Douglas Luiz **2.00**  ·  Nicholas Pierini **4.33**  ·  Armand Lauriente **3.40**  ·  Cristian Volpato **4.00**  ·  Josh Doig **7.50**  ·  Andrea Ghion **8.00**  ·  Luca Lipani **5.50**  ·  Edoardo Pieragnolo **7.00**  ·  Cas Odenthal **15.00**  ·  Ignace van der Brempt **7.00**  ·  Kieron Bowie **3.40**  ·  Daniele Rugani **5.50**  ·  Laurs Skjellerup **4.00**  ·  Benjamin Dominguez **4.33**  ·  Simone Cinquegrano **5.50**  ·  Arman Durmisi **1.62**  ·  Gabriel Kulla **4.00**  ·  Destiny Elimoghale **2.00**  ·  Darryl Bakola **5.00**  ·  Antonio Merola **1.83**  ·  Kerim Alajbegovic **1.62**  ·  Lloyd Kelly **4.33**  ·  Pape Sarr **2.88**  ·  Nick Woltemade **1.62**  ·  Sebastiano Esposito **2.88**  ·  Andrea Cambiaso **2.75**  ·  Federico Gatti **5.00**  ·  Juan Cabal **4.33**  ·  Teun Koopmeiners **2.10**  ·  Weston McKennie **2.00**  ·  Francisco Conceicao **1.53**  ·  Sebastian Walukiewicz **13.00**  ·  Pierre Kalulu Kyatengwa **4.75**  ·  Ibrahim Sulemana **7.00**  ·  Jeff Ekhator **1.67**  ·  Filippo Pagnucco **1.53**  ·  Augusto Owusu **2.30**  ·  Fali Cande **11.00**
 
 ## Estadísticas de equipo
 | | Juventus (total) | Juventus en casa | Sassuolo (total) | Sassuolo fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 9 | 14 | 6 |
-| Forma (últimos 5) | VVEVV | VVVED | DDDDD | DDDDE |
-| Balance | 10V 4E 3D | 6V 2E 1D | 3V 3E 8D | 0V 1E 5D |
-| Goles a favor / partido | 2,00 | 2,44 | 1,43 | 1,00 |
-| Goles en contra / partido | 1,00 | 0,78 | 2,29 | 2,50 |
-| Goles a favor 1ª parte | 0,76 | 0,78 | 0,71 | 0,50 |
-| Goles a favor 2ª parte | 1,24 | 1,67 | 0,71 | 0,50 |
-| Goles en contra 1ª parte | 0,53 | 0,44 | 1,07 | 1,00 |
-| Goles en contra 2ª parte | 0,47 | 0,33 | 1,21 | 1,50 |
-| Más de 1,5 goles | 94% | 100% | 100% | 100% |
-| Más de 2,5 goles | 53% | 56% | 71% | 83% |
-| Más de 3,5 goles | 35% | 44% | 36% | 33% |
-| Ambos marcan | 47% | 33% | 71% | 67% |
-| Portería a cero | 41% | 56% | 7% | 0% |
-| Se queda sin marcar | 12% | 11% | 21% | 33% |
-| xG a favor | 1,57 | 1,55 | 1,31 | 1,38 |
-| xG en contra | 0,94 | 0,70 | 1,95 | 1,92 |
-| Tiros / partido | 15,9 | 15,1 | 13,5 | 14,0 |
-| Tiros a puerta / partido | 5,5 | 5,6 | 4,8 | 4,8 |
-| Tiros recibidos | 11,3 | 9,8 | 15,6 | 18,8 |
-| Tiros a puerta recibidos | 3,0 | 2,7 | 6,6 | 7,2 |
-| Posesión media % | 56 | 54 | 49 | 47 |
-| Córners a favor | 7,1 | 6,2 | 4,1 | 4,2 |
-| Córners en contra | 3,5 | 3,3 | 5,6 | 7,3 |
-| Córners a favor 1ª parte | 3,9 | 3,4 | 1,6 | 2,3 |
-| Córners a favor 2ª parte | 3,2 | 2,8 | 2,4 | 1,8 |
-| Córners totales del partido | 10,5 | 9,6 | 9,7 | 11,5 |
-| Córners totales 1ª parte | 5,2 | 5,1 | 4,4 | 5,3 |
-| Córners totales 2ª parte | 5,3 | 4,4 | 5,4 | 6,2 |
-| Más de 8,5 córners | 65% | 56% | 57% | 83% |
-| Más de 9,5 córners | 53% | 44% | 43% | 67% |
-| Más de 10,5 córners | 47% | 44% | 36% | 50% |
+| Partidos analizados | 17 | 9 | 15 | 6 |
+| Forma (últimos 5) | VVEVV | VVVED | EDDDD | DDDDE |
+| Balance | 10V 4E 3D | 6V 2E 1D | 3V 4E 8D | 0V 1E 5D |
+| Goles a favor / partido | 2,00 | 2,44 | 1,33 | 1,00 |
+| Goles en contra / partido | 1,00 | 0,78 | 2,13 | 2,50 |
+| Goles a favor 1ª parte | 0,76 | 0,78 | 0,67 | 0,50 |
+| Goles a favor 2ª parte | 1,24 | 1,67 | 0,67 | 0,50 |
+| Goles en contra 1ª parte | 0,53 | 0,44 | 1,00 | 1,00 |
+| Goles en contra 2ª parte | 0,47 | 0,33 | 1,13 | 1,50 |
+| Más de 1,5 goles | 94% | 100% | 93% | 100% |
+| Más de 2,5 goles | 53% | 56% | 67% | 83% |
+| Más de 3,5 goles | 35% | 44% | 33% | 33% |
+| Ambos marcan | 47% | 33% | 67% | 67% |
+| Portería a cero | 41% | 56% | 13% | 0% |
+| Se queda sin marcar | 12% | 11% | 27% | 33% |
+| xG a favor | 1,57 | 1,55 | 1,28 | 1,38 |
+| xG en contra | 0,94 | 0,70 | 1,93 | 1,92 |
+| Tiros / partido | 15,9 | 15,1 | 13,3 | 14,0 |
+| Tiros a puerta / partido | 5,5 | 5,6 | 4,5 | 4,8 |
+| Tiros recibidos | 11,3 | 9,8 | 16,0 | 18,8 |
+| Tiros a puerta recibidos | 3,0 | 2,7 | 6,7 | 7,2 |
+| Posesión media % | 56 | 54 | 48 | 47 |
+| Córners a favor | 7,1 | 6,2 | 3,9 | 4,2 |
+| Córners en contra | 3,5 | 3,3 | 5,9 | 7,3 |
+| Córners a favor 1ª parte | 3,9 | 3,4 | 1,5 | 2,3 |
+| Córners a favor 2ª parte | 3,2 | 2,8 | 2,3 | 1,8 |
+| Córners totales del partido | 10,5 | 9,6 | 9,8 | 11,5 |
+| Córners totales 1ª parte | 5,2 | 5,1 | 4,3 | 5,3 |
+| Córners totales 2ª parte | 5,3 | 4,4 | 5,5 | 6,2 |
+| Más de 8,5 córners | 65% | 56% | 60% | 83% |
+| Más de 9,5 córners | 53% | 44% | 47% | 67% |
+| Más de 10,5 córners | 47% | 44% | 40% | 50% |
 | Faltas cometidas | 12,8 | 11,2 | 9,9 | 9,7 |
-| Faltas recibidas | 10,7 | 10,6 | 12,2 | 11,8 |
+| Faltas recibidas | 10,7 | 10,6 | 11,9 | 11,8 |
 | Amarillas propias | 1,4 | 1,1 | 1,3 | 0,8 |
 | Amarillas del rival | 1,5 | 1,7 | 1,7 | 1,5 |
 | Rojas / partido | 0,00 | 0,00 | 0,07 | 0,00 |
@@ -96,8 +101,8 @@ _Actualizadas: 28/11 08:45_
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 4 | 2 | 3 | 4 | 0 |
 | 16-30' | 5 | 3 | 7 | 2 | 6 | 0 |
-| 31-45' | 6 | 2 | 1 | 5 | 5 | 3 |
-| 46-60' | 3 | 1 | 5 | 2 | 8 | 4 |
+| 31-45' | 6 | 2 | 1 | 5 | 5 | 4 |
+| 46-60' | 3 | 1 | 5 | 2 | 8 | 5 |
 | 61-75' | 9 | 3 | 4 | 4 | 4 | 6 |
 | 76-90' | 9 | 4 | 6 | 4 | 5 | 6 |
 
@@ -151,28 +156,28 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Sassuolo
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Serie A | Sassuolo 0-0 Napoli | casa | 1-10 | 11 (1) - 21 (8) | 2-1 |
 | 2026-11-22 | Serie A | Sassuolo 0-2 Genoa | casa | 5-3 | 25 (7) - 11 (5) | 1-0 |
 | 2026-11-07 | Serie A | AS Roma 3-0 Sassuolo | fuera | 1-12 | 6 (1) - 28 (9) | 0-0 |
 | 2026-11-02 | Serie A | Sassuolo 2-4 Fiorentina | casa | 5-3 | 7 (2) - 15 (6) | 2-3 |
 | 2026-10-27 | Serie A | Sassuolo 2-6 Lazio | casa | 2-1 | 9 (1) - 16 (8) | 1-1 |
 | 2026-10-24 | Serie A | Como 2-0 Sassuolo | fuera | 4-6 | 7 (0) - 14 (6) | 2-2 |
-| 2026-10-16 | Serie A | Frosinone 4-2 Sassuolo | fuera | 4-5 | 14 (6) - 21 (10) | 1-0 |
 
 ## Jugadores de Sassuolo
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| A. Laurienté | F | 14 | 1116 | 2 | 1 | 37 | 2,6 | 12 | 0,9 | 11 | 22 | 1,6 | 1 | 0 |
-| J. Doig | D | 13 | 949 | 1 | 1 | 5 | 0,4 | 1 | 0,1 | 5 | 4 | 0,3 | 0 | 0 |
-| A. Murić | G | 10 | 900 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
-| N. Matić | M | 12 | 886 | 0 | 2 | 4 | 0,3 | 1 | 0,1 | 4 | 9 | 0,8 | 1 | 0 |
+| A. Laurienté | F | 15 | 1193 | 2 | 1 | 40 | 2,7 | 12 | 0,8 | 12 | 23 | 1,5 | 1 | 0 |
+| J. Doig | D | 14 | 1014 | 1 | 1 | 7 | 0,5 | 1 | 0,1 | 5 | 4 | 0,3 | 0 | 0 |
+| A. Murić | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
+| N. Matić | M | 13 | 976 | 0 | 2 | 4 | 0,3 | 1 | 0,1 | 7 | 9 | 0,7 | 2 | 0 |
+| D. Berardi | F | 12 | 835 | 2 | 0 | 18 | 1,5 | 12 | 1,0 | 8 | 17 | 1,4 | 2 | 0 |
+| K. Bowie | F | 15 | 805 | 1 | 0 | 19 | 1,3 | 6 | 0,4 | 14 | 19 | 1,3 | 1 | 0 |
 | S. Cinquegrano | M | 12 | 792 | 0 | 2 | 8 | 0,7 | 3 | 0,2 | 13 | 10 | 0,8 | 1 | 0 |
-| D. Bakola | M | 11 | 757 | 0 | 3 | 9 | 0,8 | 4 | 0,4 | 5 | 17 | 1,5 | 0 | 0 |
-| D. Berardi | F | 11 | 745 | 2 | 0 | 18 | 1,6 | 12 | 1,1 | 7 | 16 | 1,5 | 2 | 0 |
-| K. Bowie | F | 14 | 741 | 1 | 0 | 17 | 1,2 | 6 | 0,4 | 13 | 18 | 1,3 | 1 | 0 |
-| K. Thorstvedt | M | 11 | 589 | 1 | 0 | 11 | 1,0 | 6 | 0,5 | 7 | 14 | 1,3 | 1 | 1 |
-| S. Esposito | F | 10 | 564 | 2 | 1 | 5 | 0,5 | 3 | 0,3 | 12 | 13 | 1,3 | 0 | 0 |
-| D. Ćaleta-Car | D | 7 | 540 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 6 | 1 | 0,1 | 0 | 0 |
-| J. Idzes | D | 6 | 531 | 0 | 0 | 3 | 0,5 | 0 | 0,0 | 8 | 4 | 0,7 | 1 | 0 |
+| D. Bakola | M | 12 | 777 | 0 | 3 | 10 | 0,8 | 5 | 0,4 | 5 | 18 | 1,5 | 0 | 0 |
+| K. Thorstvedt | M | 12 | 679 | 1 | 0 | 12 | 1,0 | 6 | 0,5 | 9 | 15 | 1,2 | 1 | 1 |
+| D. Ćaleta-Car | D | 8 | 630 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 6 | 1 | 0,1 | 0 | 0 |
+| J. Idzes | D | 7 | 621 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 9 | 4 | 0,6 | 2 | 0 |
+| S. Esposito | F | 11 | 590 | 2 | 1 | 7 | 0,6 | 3 | 0,3 | 12 | 14 | 1,3 | 0 | 0 |
 | Vasilije Adžić | M | 10 | 519 | 4 | 1 | 8 | 0,8 | 6 | 0,6 | 7 | 1 | 0,1 | 0 | 0 |
 | C. Odenthal | D | 6 | 514 | 2 | 0 | 5 | 0,8 | 2 | 0,3 | 3 | 3 | 0,5 | 0 | 0 |
 | Fedde Leysen | D | 7 | 492 | 0 | 1 | 2 | 0,3 | 0 | 0,0 | 5 | 1 | 0,1 | 1 | 0 |
@@ -180,4 +185,4 @@ _Sin bajas comunicadas por ahora._
 | L. Lipani | M | 11 | 397 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 5 | 1 | 0,1 | 2 | 0 |
 | S. Turati | G | 4 | 360 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 1 | 0 |
 | C. Volpato | M | 7 | 359 | 2 | 0 | 5 | 0,7 | 5 | 0,7 | 4 | 6 | 0,9 | 1 | 0 |
-| Rafael Obrador | M | 7 | 276 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 2 | 0,3 | 0 | 0 |
+| S. Walukiewicz | D | 5 | 355 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 1 | 2 | 0,4 | 0 | 0 |

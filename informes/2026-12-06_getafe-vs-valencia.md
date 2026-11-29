@@ -1,10 +1,10 @@
 # Getafe – Valencia
 **LaLiga** · Regular Season - 15 · 06/12/2026 18:30 (hora España) · Coliseum
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
-_Actualizadas: 28/11 21:02_
+_Actualizadas: 29/11 21:32_
 
 - **1X2:** 1 **2.35**  ·  X **2.90**  ·  2 **3.30**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.40**  ·  X2 **1.57**
@@ -48,53 +48,53 @@ _Actualizadas: 28/11 21:02_
 ## Estadísticas de equipo
 | | Getafe (total) | Getafe en casa | Valencia (total) | Valencia fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 10 | 14 | 7 |
-| Forma (últimos 5) | DDDDV | DDVDE | VVDVD | VVVEV |
-| Balance | 5V 4E 11D | 4V 3E 3D | 4V 3E 7D | 4V 1E 2D |
+| Partidos analizados | 20 | 10 | 15 | 7 |
+| Forma (últimos 5) | DDDDV | DDVDE | EVVDV | VVVEV |
+| Balance | 5V 4E 11D | 4V 3E 3D | 4V 4E 7D | 4V 1E 2D |
 | Goles a favor / partido | 0,90 | 1,30 | 1,07 | 1,71 |
-| Goles en contra / partido | 1,70 | 1,40 | 1,43 | 0,86 |
-| Goles a favor 1ª parte | 0,25 | 0,30 | 0,57 | 1,00 |
-| Goles a favor 2ª parte | 0,65 | 1,00 | 0,50 | 0,71 |
-| Goles en contra 1ª parte | 0,85 | 0,80 | 0,57 | 0,43 |
-| Goles en contra 2ª parte | 0,85 | 0,60 | 0,86 | 0,43 |
-| Más de 1,5 goles | 70% | 70% | 50% | 43% |
-| Más de 2,5 goles | 45% | 40% | 50% | 43% |
-| Más de 3,5 goles | 25% | 30% | 36% | 43% |
-| Ambos marcan | 45% | 60% | 29% | 29% |
-| Portería a cero | 10% | 20% | 43% | 57% |
-| Se queda sin marcar | 45% | 20% | 43% | 14% |
-| xG a favor | 0,84 | 0,97 | 0,96 | 0,95 |
-| xG en contra | 1,59 | 1,59 | 1,49 | 1,12 |
-| Tiros / partido | 11,5 | 13,3 | 9,9 | 8,5 |
+| Goles en contra / partido | 1,70 | 1,40 | 1,40 | 0,86 |
+| Goles a favor 1ª parte | 0,25 | 0,30 | 0,53 | 1,00 |
+| Goles a favor 2ª parte | 0,65 | 1,00 | 0,53 | 0,71 |
+| Goles en contra 1ª parte | 0,85 | 0,80 | 0,53 | 0,43 |
+| Goles en contra 2ª parte | 0,85 | 0,60 | 0,87 | 0,43 |
+| Más de 1,5 goles | 70% | 70% | 53% | 43% |
+| Más de 2,5 goles | 45% | 40% | 47% | 43% |
+| Más de 3,5 goles | 25% | 30% | 33% | 43% |
+| Ambos marcan | 45% | 60% | 33% | 29% |
+| Portería a cero | 10% | 20% | 40% | 57% |
+| Se queda sin marcar | 45% | 20% | 40% | 14% |
+| xG a favor | 0,84 | 0,97 | 0,94 | 0,95 |
+| xG en contra | 1,59 | 1,59 | 1,45 | 1,12 |
+| Tiros / partido | 11,5 | 13,3 | 10,1 | 8,5 |
 | Tiros a puerta / partido | 3,2 | 4,0 | 2,8 | 2,3 |
-| Tiros recibidos | 14,5 | 12,7 | 16,2 | 16,0 |
+| Tiros recibidos | 14,5 | 12,7 | 16,0 | 16,0 |
 | Tiros a puerta recibidos | 4,8 | 4,1 | 5,2 | 5,0 |
-| Posesión media % | 42 | 42 | 43 | 47 |
-| Córners a favor | 4,4 | 4,9 | 3,9 | 4,0 |
+| Posesión media % | 42 | 42 | 44 | 47 |
+| Córners a favor | 4,4 | 4,9 | 4,1 | 4,0 |
 | Córners en contra | 5,0 | 5,4 | 5,2 | 5,8 |
 | Córners a favor 1ª parte | 2,1 | 2,5 | 1,5 | 1,8 |
-| Córners a favor 2ª parte | 2,4 | 2,4 | 2,4 | 2,2 |
-| Córners totales del partido | 9,4 | 10,3 | 9,2 | 9,8 |
-| Córners totales 1ª parte | 4,2 | 4,7 | 4,5 | 5,0 |
-| Córners totales 2ª parte | 5,3 | 5,6 | 4,6 | 4,8 |
-| Más de 8,5 córners | 53% | 70% | 54% | 67% |
-| Más de 9,5 córners | 47% | 60% | 54% | 67% |
-| Más de 10,5 córners | 37% | 40% | 31% | 33% |
-| Faltas cometidas | 14,1 | 12,4 | 13,4 | 12,2 |
-| Faltas recibidas | 13,3 | 13,8 | 10,7 | 10,8 |
-| Amarillas propias | 3,1 | 2,8 | 2,3 | 2,2 |
+| Córners a favor 2ª parte | 2,4 | 2,4 | 2,6 | 2,2 |
+| Córners totales del partido | 9,4 | 10,3 | 9,3 | 9,8 |
+| Córners totales 1ª parte | 4,2 | 4,7 | 4,4 | 5,0 |
+| Córners totales 2ª parte | 5,3 | 5,6 | 4,9 | 4,8 |
+| Más de 8,5 córners | 53% | 70% | 57% | 67% |
+| Más de 9,5 córners | 47% | 60% | 57% | 67% |
+| Más de 10,5 córners | 37% | 40% | 36% | 33% |
+| Faltas cometidas | 14,1 | 12,4 | 13,2 | 12,2 |
+| Faltas recibidas | 13,3 | 13,8 | 11,1 | 10,8 |
+| Amarillas propias | 3,1 | 2,8 | 2,4 | 2,2 |
 | Amarillas del rival | 2,6 | 2,7 | 2,4 | 2,0 |
-| Rojas / partido | 0,42 | 0,40 | 0,15 | 0,00 |
+| Rojas / partido | 0,42 | 0,40 | 0,14 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Getafe | Recibe Getafe | Tarjetas Getafe | Goles Valencia | Recibe Valencia | Tarjetas Valencia |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 6 | 4 | 3 | 2 | 3 |
+| 1-15' | 2 | 6 | 4 | 3 | 2 | 4 |
 | 16-30' | 1 | 7 | 9 | 3 | 4 | 5 |
-| 31-45' | 2 | 4 | 13 | 2 | 2 | 6 |
+| 31-45' | 2 | 4 | 13 | 2 | 2 | 7 |
 | 46-60' | 1 | 4 | 12 | 2 | 3 | 5 |
-| 61-75' | 6 | 4 | 15 | 3 | 2 | 6 |
-| 76-90' | 6 | 9 | 17 | 2 | 7 | 11 |
+| 61-75' | 6 | 4 | 15 | 4 | 3 | 7 |
+| 76-90' | 6 | 9 | 17 | 2 | 7 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -146,33 +146,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Valencia
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | LaLiga | Valencia 1-1 Osasuna | casa | 6-5 | 13 (3) - 13 (5) | 3-2 |
 | 2026-11-21 | LaLiga | Rayo Vallecano 0-1 Valencia | fuera | 5-8 | 11 (2) - 21 (5) | 1-2 |
 | 2026-11-10 | Copa del Rey | Tavernes 0-6 Valencia | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-07 | LaLiga | Valencia 0-3 Real Madrid | casa | 2-5 | 4 (2) - 19 (11) | 4-3 |
 | 2026-11-01 | LaLiga | Elche 0-1 Valencia | fuera | 2-6 | 5 (3) - 16 (3) | 2-3 |
 | 2026-10-24 | LaLiga | Valencia 1-2 Villarreal | casa | 6-9 | 9 (5) - 19 (3) | 3-3 |
-| 2026-10-17 | LaLiga | Valencia 0-0 Athletic Club | casa | 2-6 | 16 (3) - 9 (2) | 3-3 |
 
 ## Jugadores de Valencia
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| S. Dimitrievski | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 2 | 0 |
-| Pepelu | M | 13 | 1108 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 13 | 6 | 0,5 | 3 | 0 |
-| Javi Guerra | F | 13 | 1063 | 0 | 3 | 13 | 1,0 | 3 | 0,2 | 17 | 13 | 1,0 | 3 | 0 |
-| A. Danjuma | F | 12 | 929 | 0 | 1 | 17 | 1,4 | 7 | 0,6 | 9 | 11 | 0,9 | 0 | 0 |
-| G. Rodríguez | M | 10 | 819 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 18 | 17 | 1,7 | 4 | 0 |
+| S. Dimitrievski | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 2 | 0 |
+| Pepelu | M | 14 | 1198 | 1 | 0 | 6 | 0,4 | 1 | 0,1 | 14 | 7 | 0,5 | 3 | 0 |
+| Javi Guerra | F | 14 | 1153 | 0 | 3 | 14 | 1,0 | 3 | 0,2 | 17 | 15 | 1,1 | 3 | 0 |
+| A. Danjuma | F | 13 | 961 | 0 | 1 | 19 | 1,5 | 8 | 0,6 | 9 | 11 | 0,8 | 0 | 0 |
+| G. Rodríguez | M | 11 | 887 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 19 | 20 | 1,8 | 5 | 0 |
+| José Gayà | D | 11 | 884 | 0 | 0 | 5 | 0,5 | 2 | 0,2 | 11 | 10 | 0,9 | 1 | 1 |
+| César Tárrega | D | 11 | 870 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 16 | 5 | 0,5 | 2 | 0 |
 | Pablo Maffeo | D | 12 | 797 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 16 | 11 | 0,9 | 4 | 0 |
-| José Gayà | D | 10 | 794 | 0 | 0 | 5 | 0,5 | 2 | 0,2 | 11 | 6 | 0,6 | 1 | 1 |
-| César Tárrega | D | 10 | 780 | 0 | 0 | 5 | 0,5 | 1 | 0,1 | 13 | 4 | 0,4 | 1 | 0 |
 | F. Ugrinic | M | 13 | 648 | 0 | 0 | 5 | 0,4 | 3 | 0,2 | 8 | 12 | 0,9 | 0 | 0 |
+| Arnau Martínez | D | 10 | 568 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 5 | 3 | 0,3 | 1 | 0 |
+| Luis Rioja | M | 10 | 520 | 1 | 0 | 3 | 0,3 | 1 | 0,1 | 0 | 3 | 0,3 | 2 | 0 |
 | J. de Haas | D | 7 | 503 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 6 | 2 | 0,3 | 2 | 0 |
-| Arnau Martínez | D | 9 | 478 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 3 | 3 | 0,3 | 1 | 0 |
-| Luis Rioja | M | 9 | 462 | 1 | 0 | 3 | 0,3 | 1 | 0,1 | 0 | 3 | 0,3 | 1 | 0 |
-| Hugo Duro | F | 11 | 436 | 0 | 1 | 6 | 0,5 | 0 | 0,0 | 5 | 11 | 1,0 | 0 | 0 |
+| Hugo Duro | F | 12 | 458 | 1 | 1 | 7 | 0,6 | 1 | 0,1 | 5 | 12 | 1,0 | 0 | 0 |
+| U. Sadiq | F | 7 | 415 | 2 | 0 | 9 | 1,3 | 7 | 1,0 | 12 | 4 | 0,6 | 0 | 0 |
+| David Otorbi | F | 10 | 374 | 1 | 1 | 7 | 0,7 | 2 | 0,2 | 3 | 5 | 0,5 | 0 | 0 |
 | Jesús Vázquez | D | 10 | 374 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 8 | 10 | 1,0 | 0 | 0 |
 | Aaron Mayol | M | 5 | 355 | 1 | 0 | 3 | 0,6 | 2 | 0,4 | 9 | 2 | 0,4 | 1 | 0 |
-| David Otorbi | M | 9 | 352 | 1 | 0 | 6 | 0,7 | 2 | 0,2 | 2 | 5 | 0,6 | 0 | 0 |
 | M. Diakhaby | D | 7 | 351 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 1 | 0,1 | 2 | 0 |
-| U. Sadiq | F | 6 | 329 | 2 | 0 | 8 | 1,3 | 6 | 1,0 | 10 | 2 | 0,3 | 0 | 0 |
+| Dani Raba | M | 7 | 325 | 1 | 0 | 7 | 1,0 | 1 | 0,1 | 11 | 11 | 1,6 | 3 | 0 |
 | Ryunosuke Sato | M | 5 | 297 | 0 | 0 | 2 | 0,4 | 1 | 0,2 | 4 | 1 | 0,2 | 2 | 0 |
-| Dani Raba | M | 6 | 257 | 1 | 0 | 5 | 0,8 | 1 | 0,2 | 10 | 10 | 1,7 | 3 | 0 |

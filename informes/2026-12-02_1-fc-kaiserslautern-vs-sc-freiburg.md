@@ -1,20 +1,20 @@
 # 1. FC Kaiserslautern – SC Freiburg
 **DFB-Pokal** · Round of 16 · 02/12/2026 18:00 (hora España) · Fritz Walter Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
-_Actualizadas: 28/11 08:44_
+_Actualizadas: 29/11 21:29_
 
-- **1X2:** 1 **4.75**  ·  X **4.33**  ·  2 **1.55**
+- **1X2:** 1 **5.50**  ·  X **4.33**  ·  2 **1.53**
 - **Doble oportunidad:** 1X **2.38**  ·  12 **1.20**  ·  X2 **1.18**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 1,5: más **1.14** · menos **5.50**
     - 2,5: más **1.50** · menos **2.50**
-    - 3,5: más **2.20** · menos **1.62**
+    - 3,5: más **2.25** · menos **1.57**
     - 4,5: más **3.75** · menos **1.25**
-    - 5,5: más **7.00** · menos **1.10**
+    - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.20** · menos **1.62**
@@ -33,11 +33,12 @@ _Actualizadas: 28/11 08:44_
 - **Córners más/menos:**
     - 9,5: más **1.73** · menos **2.00**
     - 10: más **1.98** · menos **1.82**
+- **Córners 1X2:** 1 **3.10**  ·  X **9.00**  ·  2 **1.44**
 - **1X2 descanso:** 1 **5.00**  ·  X **2.60**  ·  2 **2.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**
-    - 1,5: más **1.67** · menos **2.10**
-    - 2,5: más **3.25** · menos **1.33**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
     - 3,5: más **7.00** · menos **1.10**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
 - **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
@@ -50,7 +51,7 @@ _Actualizadas: 28/11 08:44_
     - 3,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
     - 5,5: más **1.80** · menos **1.91**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.85**  ·  Menos de 4.5 **1.95**
 - **Away Player Shots On Target Total:** Yuito Suzuki **21.00**  ·  Kelven Frees **21.00**  ·  Milos Lukovic **15.00**  ·  Erencan Yardimci **11.00**  ·  Rihito Yamamoto **41.00**  ·  Lucas Holer **8.00**  ·  Mergim Berisha **19.00**  ·  Derry Scherhant **12.00**  ·  Lukas Kubler **29.00**  ·  Christian Gunter **67.00**  ·  Yannick Engelhardt **51.00**  ·  Berkay Yilmaz **67.00**  ·  Jan-Niklas Beste **23.00**  ·  Rouven Tarnutzer **29.00**  ·  Mateo Zelic **9.50**  ·  Igor Matanovic **7.00**  ·  Philipp Treu **67.00**  ·  Anthony Jung **23.00**  ·  Bruno Ogbus **17.00**  ·  Jordy Makengo **101.00**  ·  Matthias Ginter **9.50**  ·  Max Rosenfelder **12.00**  ·  Maximilian Eggestein **34.00**  ·  Patrick Osterhage **41.00**  ·  Philipp Lienhart **12.00**  ·  Vincenzo Grifo **21.00**  ·  Cyriaque Irie **10.00**  ·  Keisuke Goto **12.00**
 - **Home Player Shots:** Milos Lukovic - 1 **1.10**  ·  Milos Lukovic - 2 **1.44**  ·  Milos Lukovic - 3 **2.25**  ·  Milos Lukovic - 4 **4.00**  ·  Milos Lukovic - 5 **9.00**  ·  Milos Lukovic - 6 **17.00**  ·  Mario Sauer - 1 **1.11**  ·  Mario Sauer - 2 **1.53**  ·  Mario Sauer - 3 **2.50**  ·  Mario Sauer - 4 **4.50**  ·  Mario Sauer - 5 **10.00**  ·  Erencan Yardimci - 1 **1.06**  ·  Ivan Prtajin - 1 **1.06**  ·  Mergim Berisha - 1 **1.10**  ·  Thierry Fidjeu-Tazemeta - 1 **1.10**  ·  Marlon Ritter - 1 **1.18**  ·  Ibrahim Kanate - 1 **1.18**  ·  Titus Henseler - 1 **1.18**  ·  Ben Jungfleisch - 1 **1.25**  ·  Naatan Skytta - 1 **1.33**  ·  Erik Muller - 1 **1.44**  ·  Semih Sahin - 1 **1.57**  ·  Alex Murphy - 1 **1.57**  ·  David Schramm - 1 **1.57**  ·  Jacob Rasmussen - 1 **1.73**  ·  Paul Joly - 1 **1.80**  ·  Dion Hofmeister - 1 **2.00**  ·  Fabian Kunze - 1 **2.00**  ·  Jan Elvedi - 1 **2.00**  ·  Kelven Frees - 1 **2.00**  ·  Maxwell Gyamfi - 1 **2.00**  ·  Mika Haas - 1 **2.00**  ·  Samet Acar - 1 **2.00**  ·  Simon Asta - 1 **2.00**  ·  Leon Robinson - 1 **2.38**  ·  Erencan Yardimci - 2 **1.33**  ·  Ivan Prtajin - 2 **1.33**  ·  Mergim Berisha - 2 **1.44**  ·  Thierry Fidjeu-Tazemeta - 2 **1.44**  ·  Marlon Ritter - 2 **1.80**  ·  Ibrahim Kanate - 2 **1.80**  ·  Titus Henseler - 2 **1.80**  ·  Ben Jungfleisch - 2 **2.10**  ·  Naatan Skytta - 2 **2.38**  ·  Erik Muller - 2 **3.00**  ·  Semih Sahin - 2 **3.50**  ·  Alex Murphy - 2 **3.50**  ·  David Schramm - 2 **3.50**  ·  Jacob Rasmussen - 2 **4.33**  ·  Paul Joly - 2 **4.33**  ·  Dion Hofmeister - 2 **5.50**  ·  Fabian Kunze - 2 **5.50**  ·  Jan Elvedi - 2 **5.50**  ·  Kelven Frees - 2 **5.50**  ·  Maxwell Gyamfi - 2 **5.50**  ·  Mika Haas - 2 **5.50**  ·  Samet Acar - 2 **5.50**  ·  Simon Asta - 2 **5.50**  ·  Leon Robinson - 2 **8.00**  ·  Erencan Yardimci - 3 **1.91**  ·  Ivan Prtajin - 3 **1.91**  ·  Mergim Berisha - 3 **2.25**  ·  Thierry Fidjeu-Tazemeta - 3 **2.25**  ·  Marlon Ritter - 3 **3.40**  ·  Ibrahim Kanate - 3 **3.40**  ·  Titus Henseler - 3 **3.40**  ·  Ben Jungfleisch - 3 **4.33**  ·  Naatan Skytta - 3 **5.50**  ·  Erik Muller - 3 **7.00**  ·  Semih Sahin - 3 **10.00**  ·  Alex Murphy - 3 **10.00**  ·  David Schramm - 3 **10.00**  ·  Jacob Rasmussen - 3 **13.00**  ·  Paul Joly - 3 **13.00**  ·  Dion Hofmeister - 3 **17.00**  ·  Fabian Kunze - 3 **17.00**  ·  Jan Elvedi - 3 **17.00**  ·  Kelven Frees - 3 **17.00**  ·  Maxwell Gyamfi - 3 **17.00**  ·  Mika Haas - 3 **17.00**  ·  Samet Acar - 3 **17.00**  ·  Simon Asta - 3 **17.00**  ·  Leon Robinson - 3 **21.00**  ·  Erencan Yardimci - 4 **3.40**  ·  Ivan Prtajin - 4 **3.40**  ·  Mergim Berisha - 4 **4.00**  ·  Thierry Fidjeu-Tazemeta - 4 **4.00**  ·  Marlon Ritter - 4 **7.00**  ·  Ibrahim Kanate - 4 **7.00**  ·  Titus Henseler - 4 **7.00**  ·  Ben Jungfleisch - 4 **10.00**  ·  Naatan Skytta - 4 **13.00**  ·  Erik Muller - 4 **19.00**  ·  Semih Sahin - 4 **21.00**  ·  Alex Murphy - 4 **21.00**  ·  David Schramm - 4 **21.00**  ·  Erencan Yardimci - 5 **6.00**  ·  Ivan Prtajin - 5 **6.00**  ·  Mergim Berisha - 5 **9.00**  ·  Thierry Fidjeu-Tazemeta - 5 **8.00**  ·  Marlon Ritter - 5 **15.00**  ·  Ibrahim Kanate - 5 **15.00**  ·  Titus Henseler - 5 **15.00**  ·  Ben Jungfleisch - 5 **21.00**  ·  Erencan Yardimci - 6 **13.00**  ·  Ivan Prtajin - 6 **13.00**  ·  Mergim Berisha - 6 **17.00**  ·  Thierry Fidjeu-Tazemeta - 6 **17.00**  ·  Mario Sauer - 6 **19.00**  ·  Marlon Ritter - 6 **21.00**  ·  Ibrahim Kanate - 6 **21.00**  ·  Titus Henseler - 6 **21.00**  ·  Erencan Yardimci - 7 **21.00**  ·  Ivan Prtajin - 7 **21.00**
 - **Away Player Shots:** Vincenzo Grifo - 1 **1.01**  ·  Igor Matanovic - 1 **1.01**  ·  Keisuke Goto - 1 **1.04**  ·  Yuito Suzuki - 1 **1.01**  ·  Jan-Niklas Beste - 1 **1.02**  ·  Lucas Holer - 1 **1.02**  ·  Derry Scherhant - 1 **1.02**  ·  Cyriaque Irie - 1 **1.06**  ·  Maximilian Eggestein - 1 **1.08**  ·  Rouven Tarnutzer - 1 **1.05**  ·  Patrick Osterhage - 1 **1.08**  ·  Rihito Yamamoto - 1 **1.11**  ·  Lukas Kubler - 1 **1.18**  ·  Philipp Treu - 1 **1.30**  ·  Christian Gunter - 1 **1.36**  ·  Yannick Engelhardt - 1 **1.40**  ·  Berkay Yilmaz - 1 **1.44**  ·  Bruno Ogbus - 1 **1.44**  ·  Matthias Ginter - 1 **1.33**  ·  Max Rosenfelder - 1 **1.67**  ·  Philipp Lienhart - 1 **1.44**  ·  Anthony Jung - 1 **1.80**  ·  Jordy Makengo - 1 **1.80**  ·  Vincenzo Grifo - 2 **1.07**  ·  Igor Matanovic - 2 **1.08**  ·  Keisuke Goto - 2 **1.20**  ·  Yuito Suzuki - 2 **1.10**  ·  Jan-Niklas Beste - 2 **1.12**  ·  Lucas Holer - 2 **1.14**  ·  Derry Scherhant - 2 **1.14**  ·  Cyriaque Irie - 2 **1.30**  ·  Maximilian Eggestein - 2 **1.40**  ·  Rouven Tarnutzer - 2 **1.28**  ·  Patrick Osterhage - 2 **1.44**  ·  Rihito Yamamoto - 2 **1.53**  ·  Lukas Kubler - 2 **1.80**  ·  Philipp Treu - 2 **2.25**  ·  Christian Gunter - 2 **2.50**  ·  Yannick Engelhardt - 2 **2.62**  ·  Berkay Yilmaz - 2 **3.00**  ·  Bruno Ogbus - 2 **3.00**  ·  Matthias Ginter - 2 **2.38**  ·  Max Rosenfelder - 2 **4.00**  ·  Philipp Lienhart - 2 **3.00**  ·  Anthony Jung - 2 **4.33**  ·  Jordy Makengo - 2 **4.33**  ·  Vincenzo Grifo - 3 **1.25**  ·  Igor Matanovic - 3 **1.28**  ·  Keisuke Goto - 3 **1.62**  ·  Yuito Suzuki - 3 **1.33**  ·  Jan-Niklas Beste - 3 **1.40**  ·  Lucas Holer - 3 **1.44**  ·  Derry Scherhant - 3 **1.44**  ·  Cyriaque Irie - 3 **1.83**  ·  Maximilian Eggestein - 3 **2.20**  ·  Rouven Tarnutzer - 3 **1.83**  ·  Patrick Osterhage - 3 **2.25**  ·  Rihito Yamamoto - 3 **2.50**  ·  Lukas Kubler - 3 **3.40**  ·  Philipp Treu - 3 **5.00**  ·  Christian Gunter - 3 **5.50**  ·  Yannick Engelhardt - 3 **6.00**  ·  Berkay Yilmaz - 3 **7.00**  ·  Bruno Ogbus - 3 **7.00**  ·  Matthias Ginter - 3 **5.50**  ·  Max Rosenfelder - 3 **11.00**  ·  Philipp Lienhart - 3 **7.00**  ·  Anthony Jung - 3 **13.00**  ·  Jordy Makengo - 3 **13.00**  ·  Vincenzo Grifo - 4 **1.62**  ·  Igor Matanovic - 4 **1.73**  ·  Keisuke Goto - 4 **2.50**  ·  Yuito Suzuki - 4 **1.80**  ·  Jan-Niklas Beste - 4 **1.91**  ·  Lucas Holer - 4 **2.00**  ·  Derry Scherhant - 4 **2.10**  ·  Cyriaque Irie - 4 **3.00**  ·  Maximilian Eggestein - 4 **3.75**  ·  Rouven Tarnutzer - 4 **3.00**  ·  Patrick Osterhage - 4 **4.00**  ·  Rihito Yamamoto - 4 **4.50**  ·  Lukas Kubler - 4 **7.00**  ·  Philipp Treu - 4 **11.00**  ·  Christian Gunter - 4 **15.00**  ·  Yannick Engelhardt - 4 **15.00**  ·  Vincenzo Grifo - 5 **2.25**  ·  Igor Matanovic - 5 **2.50**  ·  Keisuke Goto - 5 **4.00**  ·  Yuito Suzuki - 5 **2.62**  ·  Jan-Niklas Beste - 5 **3.00**  ·  Lucas Holer - 5 **3.40**  ·  Derry Scherhant - 5 **3.40**  ·  Cyriaque Irie - 5 **5.50**  ·  Maximilian Eggestein - 5 **8.00**  ·  Rouven Tarnutzer - 5 **5.50**  ·  Patrick Osterhage - 5 **8.00**  ·  Rihito Yamamoto - 5 **10.00**  ·  Vincenzo Grifo - 6 **3.50**  ·  Igor Matanovic - 6 **4.00**  ·  Keisuke Goto - 6 **8.00**  ·  Yuito Suzuki - 6 **4.33**  ·  Jan-Niklas Beste - 6 **5.00**  ·  Lucas Holer - 6 **5.50**  ·  Derry Scherhant - 6 **6.00**  ·  Cyriaque Irie - 6 **11.00**  ·  Maximilian Eggestein - 6 **15.00**  ·  Rouven Tarnutzer - 6 **11.00**  ·  Vincenzo Grifo - 7 **6.00**  ·  Igor Matanovic - 7 **7.00**  ·  Keisuke Goto - 7 **15.00**  ·  Yuito Suzuki - 7 **8.00**  ·  Jan-Niklas Beste - 7 **10.00**  ·  Lucas Holer - 7 **11.00**  ·  Vincenzo Grifo - 8 **11.00**  ·  Igor Matanovic - 8 **13.00**  ·  Keisuke Goto - 8 **21.00**  ·  Yuito Suzuki - 8 **15.00**  ·  Vincenzo Grifo - 9 **19.00**  ·  Derry Scherhant - 7 **11.00**  ·  Matthias Ginter - 4 **13.00**  ·  Bruno Ogbus - 4 **19.00**  ·  Max Rosenfelder - 4 **21.00**  ·  Berkay Yilmaz - 4 **19.00**  ·  Philipp Lienhart - 4 **19.00**  ·  Cyriaque Irie - 7 **21.00**  ·  Jan-Niklas Beste - 8 **17.00**  ·  Derry Scherhant - 8 **21.00**  ·  Lucas Holer - 8 **19.00**  ·  Lukas Kubler - 5 **15.00**  ·  Patrick Osterhage - 6 **17.00**  ·  Igor Matanovic - 9 **21.00**  ·  Philipp Treu - 5 **21.00**  ·  Matthias Ginter - 5 **21.00**  ·  Rihito Yamamoto - 6 **21.00**  ·  Yuito Suzuki - 9 **21.00**  ·  Lukas Kubler - 6 **21.00**  ·  Patrick Osterhage - 7 **21.00**  ·  Maximilian Eggestein - 7 **21.00**  ·  Jan-Niklas Beste - 9 **21.00**  ·  Mateo Zelic - 2 **1.28**  ·  Mateo Zelic - 1 **1.05**  ·  Mateo Zelic - 3 **1.80**  ·  Mateo Zelic - 4 **3.00**  ·  Mateo Zelic - 5 **5.50**  ·  Mateo Zelic - 6 **10.00**  ·  Mateo Zelic - 7 **19.00**  ·  Rouven Tarnutzer - 7 **21.00**
@@ -59,53 +60,53 @@ _Actualizadas: 28/11 08:44_
 ## Estadísticas de equipo
 | | 1. FC Kaiserslautern (total) | 1. FC Kaiserslautern en casa | SC Freiburg (total) | SC Freiburg fuera |
 |---|---|---|---|---|
-| Partidos analizados | 0 | 0 | 18 | 9 |
-| Forma (últimos 5) |  |  | VVVVV | VVVDD |
-| Balance | 0V 0E 0D | 0V 0E 0D | 14V 1E 3D | 6V 1E 2D |
-| Goles a favor / partido | – | – | 2,33 | 1,78 |
-| Goles en contra / partido | – | – | 1,17 | 1,11 |
-| Goles a favor 1ª parte | – | – | 0,83 | 0,67 |
-| Goles a favor 2ª parte | – | – | 1,50 | 1,11 |
-| Goles en contra 1ª parte | – | – | 0,72 | 0,67 |
-| Goles en contra 2ª parte | – | – | 0,44 | 0,44 |
-| Más de 1,5 goles | – | – | 83% | 67% |
-| Más de 2,5 goles | – | – | 78% | 67% |
-| Más de 3,5 goles | – | – | 50% | 33% |
-| Ambos marcan | – | – | 67% | 56% |
-| Portería a cero | – | – | 28% | 33% |
-| Se queda sin marcar | – | – | 6% | 11% |
-| xG a favor | – | – | 1,72 | 1,38 |
-| xG en contra | – | – | 1,21 | 1,44 |
-| Tiros / partido | – | – | 16,9 | 15,0 |
-| Tiros a puerta / partido | – | – | 5,7 | 4,8 |
-| Tiros recibidos | – | – | 9,2 | 10,7 |
-| Tiros a puerta recibidos | – | – | 2,9 | 3,3 |
+| Partidos analizados | 0 | 0 | 19 | 9 |
+| Forma (últimos 5) |  |  | EVVVV | VVVDD |
+| Balance | 0V 0E 0D | 0V 0E 0D | 14V 2E 3D | 6V 1E 2D |
+| Goles a favor / partido | – | – | 2,32 | 1,78 |
+| Goles en contra / partido | – | – | 1,21 | 1,11 |
+| Goles a favor 1ª parte | – | – | 0,89 | 0,67 |
+| Goles a favor 2ª parte | – | – | 1,42 | 1,11 |
+| Goles en contra 1ª parte | – | – | 0,68 | 0,67 |
+| Goles en contra 2ª parte | – | – | 0,53 | 0,44 |
+| Más de 1,5 goles | – | – | 84% | 67% |
+| Más de 2,5 goles | – | – | 79% | 67% |
+| Más de 3,5 goles | – | – | 53% | 33% |
+| Ambos marcan | – | – | 68% | 56% |
+| Portería a cero | – | – | 26% | 33% |
+| Se queda sin marcar | – | – | 5% | 11% |
+| xG a favor | – | – | 1,75 | 1,38 |
+| xG en contra | – | – | 1,25 | 1,44 |
+| Tiros / partido | – | – | 16,7 | 15,0 |
+| Tiros a puerta / partido | – | – | 5,5 | 4,8 |
+| Tiros recibidos | – | – | 9,5 | 10,7 |
+| Tiros a puerta recibidos | – | – | 3,1 | 3,3 |
 | Posesión media % | – | – | 52 | 49 |
-| Córners a favor | – | – | 5,5 | 5,4 |
+| Córners a favor | – | – | 5,4 | 5,4 |
 | Córners en contra | – | – | 3,2 | 3,9 |
 | Córners a favor 1ª parte | – | – | 2,7 | 2,8 |
-| Córners a favor 2ª parte | – | – | 2,8 | 2,7 |
-| Córners totales del partido | – | – | 8,7 | 9,3 |
-| Córners totales 1ª parte | – | – | 4,4 | 5,1 |
+| Córners a favor 2ª parte | – | – | 2,7 | 2,7 |
+| Córners totales del partido | – | – | 8,6 | 9,3 |
+| Córners totales 1ª parte | – | – | 4,5 | 5,1 |
 | Córners totales 2ª parte | – | – | 4,2 | 4,2 |
-| Más de 8,5 córners | – | – | 50% | 56% |
-| Más de 9,5 córners | – | – | 33% | 44% |
-| Más de 10,5 córners | – | – | 22% | 22% |
-| Faltas cometidas | – | – | 10,6 | 10,7 |
-| Faltas recibidas | – | – | 13,2 | 12,4 |
-| Amarillas propias | – | – | 1,9 | 2,0 |
-| Amarillas del rival | – | – | 1,8 | 1,6 |
-| Rojas / partido | – | – | 0,06 | 0,00 |
+| Más de 8,5 córners | – | – | 47% | 56% |
+| Más de 9,5 córners | – | – | 32% | 44% |
+| Más de 10,5 córners | – | – | 21% | 22% |
+| Faltas cometidas | – | – | 10,5 | 10,7 |
+| Faltas recibidas | – | – | 13,3 | 12,4 |
+| Amarillas propias | – | – | 1,8 | 2,0 |
+| Amarillas del rival | – | – | 1,9 | 1,6 |
+| Rojas / partido | – | – | 0,05 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles 1. FC Kaiserslautern | Recibe 1. FC Kaiserslautern | Tarjetas 1. FC Kaiserslautern | Goles SC Freiburg | Recibe SC Freiburg | Tarjetas SC Freiburg |
 |---|---|---|---|---|---|---|
-| 1-15' | 0 | 0 | 0 | 7 | 3 | 1 |
+| 1-15' | 0 | 0 | 0 | 8 | 3 | 1 |
 | 16-30' | 0 | 0 | 0 | 6 | 6 | 3 |
-| 31-45' | 0 | 0 | 0 | 2 | 4 | 7 |
-| 46-60' | 0 | 0 | 0 | 6 | 0 | 8 |
+| 31-45' | 0 | 0 | 0 | 3 | 4 | 7 |
+| 46-60' | 0 | 0 | 0 | 6 | 1 | 8 |
 | 61-75' | 0 | 0 | 0 | 9 | 1 | 5 |
-| 76-90' | 0 | 0 | 0 | 12 | 7 | 12 |
+| 76-90' | 0 | 0 | 0 | 12 | 8 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -131,33 +132,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de SC Freiburg
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Bundesliga | SC Freiburg 2-2 RB Leipzig | casa | 4-4 | 13 (3) - 16 (6) | 0-3 |
 | 2026-11-26 | Conference League | SC Freiburg 2-1 Twente | casa | 2-2 | 15 (4) - 10 (5) | 4-3 |
 | 2026-11-21 | Bundesliga | SV Elversberg 0-1 SC Freiburg | fuera | 3-5 | 9 (1) - 10 (2) | 3-0 |
 | 2026-11-08 | Bundesliga | SC Freiburg 2-0 Union Berlin | casa | 5-1 | 20 (9) - 4 (0) | 2-2 |
 | 2026-11-05 | Conference League | Trabzonspor 0-1 SC Freiburg | fuera | 4-6 | 12 (5) - 15 (2) | 3-2 |
 | 2026-10-31 | Bundesliga | FC Augsburg 1-2 SC Freiburg | fuera | 2-1 | 10 (2) - 15 (5) | 3-0 |
-| 2026-10-28 | DFB-Pokal | SC Freiburg 3-2 VfL Wolfsburg | casa | 7-2 | 17 (3) - 6 (2) | 2-3 |
 
 ## Jugadores de SC Freiburg
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M. Eggestein | M | 18 | 1620 | 4 | 1 | 20 | 1,1 | 8 | 0,4 | 10 | 12 | 0,7 | 4 | 0 |
-| M. Ginter | D | 18 | 1608 | 2 | 3 | 25 | 1,4 | 8 | 0,4 | 7 | 24 | 1,3 | 2 | 0 |
-| M. Backhaus | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
+| M. Eggestein | M | 19 | 1710 | 5 | 1 | 21 | 1,1 | 9 | 0,5 | 10 | 13 | 0,7 | 4 | 0 |
+| M. Ginter | D | 19 | 1698 | 2 | 3 | 25 | 1,3 | 8 | 0,4 | 7 | 25 | 1,3 | 2 | 0 |
+| M. Backhaus | G | 18 | 1620 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
+| I. Matanović | F | 19 | 1335 | 10 | 3 | 51 | 2,7 | 27 | 1,4 | 20 | 34 | 1,8 | 2 | 0 |
+| Y. Engelhardt | M | 16 | 1308 | 2 | 1 | 13 | 0,8 | 4 | 0,2 | 27 | 18 | 1,1 | 4 | 0 |
 | J. Makengo | D | 16 | 1277 | 1 | 2 | 6 | 0,4 | 3 | 0,2 | 15 | 21 | 1,3 | 1 | 0 |
-| I. Matanović | F | 18 | 1265 | 9 | 3 | 48 | 2,7 | 26 | 1,4 | 20 | 33 | 1,8 | 2 | 0 |
-| Y. Engelhardt | M | 15 | 1218 | 2 | 1 | 13 | 0,9 | 4 | 0,3 | 25 | 16 | 1,1 | 4 | 0 |
-| Y. Suzuki | M | 17 | 1150 | 5 | 1 | 20 | 1,2 | 11 | 0,6 | 13 | 13 | 0,8 | 5 | 1 |
-| P. Lienhart | D | 17 | 1137 | 0 | 1 | 4 | 0,2 | 0 | 0,0 | 8 | 12 | 0,7 | 2 | 0 |
-| D. Scherhant | F | 16 | 1011 | 3 | 6 | 22 | 1,4 | 11 | 0,7 | 19 | 17 | 1,1 | 0 | 0 |
-| J. Beste | M | 16 | 1008 | 1 | 2 | 12 | 0,8 | 2 | 0,1 | 6 | 16 | 1,0 | 4 | 0 |
-| P. Treu | D | 15 | 957 | 0 | 1 | 4 | 0,3 | 2 | 0,1 | 8 | 18 | 1,2 | 1 | 0 |
-| L. Kübler | D | 14 | 724 | 2 | 1 | 10 | 0,7 | 3 | 0,2 | 12 | 9 | 0,6 | 0 | 0 |
+| Y. Suzuki | M | 18 | 1228 | 5 | 1 | 23 | 1,3 | 12 | 0,7 | 14 | 15 | 0,8 | 5 | 1 |
+| P. Lienhart | D | 18 | 1227 | 0 | 1 | 5 | 0,3 | 0 | 0,0 | 8 | 12 | 0,7 | 2 | 0 |
+| D. Scherhant | M | 17 | 1101 | 3 | 7 | 26 | 1,5 | 11 | 0,6 | 22 | 17 | 1,0 | 0 | 0 |
+| J. Beste | M | 17 | 1092 | 1 | 2 | 13 | 0,8 | 2 | 0,1 | 6 | 19 | 1,1 | 4 | 0 |
+| P. Treu | D | 16 | 1047 | 0 | 1 | 4 | 0,2 | 2 | 0,1 | 8 | 22 | 1,4 | 1 | 0 |
+| L. Kübler | D | 15 | 802 | 2 | 1 | 10 | 0,7 | 3 | 0,2 | 14 | 9 | 0,6 | 0 | 0 |
 | V. Grifo | M | 17 | 630 | 1 | 4 | 16 | 0,9 | 8 | 0,5 | 1 | 2 | 0,1 | 1 | 0 |
-| Cyriaque Kalou Irié | M | 15 | 558 | 3 | 1 | 21 | 1,4 | 6 | 0,4 | 14 | 5 | 0,3 | 1 | 0 |
-| L. Höler | F | 14 | 506 | 1 | 0 | 15 | 1,1 | 4 | 0,3 | 7 | 6 | 0,4 | 3 | 0 |
-| M. Rosenfelder | D | 9 | 497 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 8 | 0,9 | 0 | 0 |
+| Cyriaque Kalou Irié | F | 16 | 564 | 3 | 1 | 21 | 1,3 | 6 | 0,4 | 15 | 5 | 0,3 | 1 | 0 |
+| L. Höler | F | 15 | 526 | 1 | 0 | 15 | 1,0 | 4 | 0,3 | 8 | 6 | 0,4 | 3 | 0 |
+| M. Rosenfelder | D | 10 | 509 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 8 | 0,8 | 0 | 0 |
 | P. Osterhage | M | 6 | 341 | 0 | 1 | 4 | 0,7 | 1 | 0,2 | 7 | 5 | 0,8 | 2 | 0 |
-| K. Goto | F | 15 | 327 | 5 | 0 | 7 | 0,5 | 5 | 0,3 | 11 | 8 | 0,5 | 1 | 0 |
+| K. Goto | F | 16 | 339 | 5 | 0 | 7 | 0,4 | 5 | 0,3 | 11 | 8 | 0,5 | 1 | 0 |
 | C. Günter | D | 5 | 315 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 1 | 0 |
 | F. Müller | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |

@@ -1,7 +1,7 @@
 # FC Fredericia – Hvidovre
 **1. Division** · Regular Season - 17 · 06/12/2026 15:00 (hora España) · Monjasa Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | FC Fredericia (total) | FC Fredericia en casa | Hvidovre (total) | Hvidovre fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 8 | 16 | 8 |
-| Forma (últimos 5) | VDVDV | VVVEV | VEVEE | EEVVV |
-| Balance | 7V 5E 3D | 5V 3E 0D | 10V 6E 0D | 5V 3E 0D |
-| Goles a favor / partido | 1,67 | 2,12 | 1,88 | 1,75 |
-| Goles en contra / partido | 0,73 | 0,62 | 0,94 | 0,75 |
-| Goles a favor 1ª parte | 0,73 | 1,00 | 0,81 | 0,50 |
-| Goles a favor 2ª parte | 0,93 | 1,12 | 1,06 | 1,25 |
-| Goles en contra 1ª parte | 0,33 | 0,50 | 0,31 | 0,12 |
-| Goles en contra 2ª parte | 0,40 | 0,12 | 0,62 | 0,62 |
-| Más de 1,5 goles | 73% | 75% | 88% | 88% |
-| Más de 2,5 goles | 53% | 62% | 62% | 38% |
-| Más de 3,5 goles | 20% | 38% | 31% | 25% |
-| Ambos marcan | 47% | 50% | 75% | 75% |
-| Portería a cero | 47% | 50% | 25% | 25% |
-| Se queda sin marcar | 20% | 12% | 0% | 0% |
+| Partidos analizados | 16 | 8 | 16 | 8 |
+| Forma (últimos 5) | VVDVD | VVVEV | VEVEE | EEVVV |
+| Balance | 8V 5E 3D | 5V 3E 0D | 10V 6E 0D | 5V 3E 0D |
+| Goles a favor / partido | 1,88 | 2,12 | 1,88 | 1,75 |
+| Goles en contra / partido | 0,69 | 0,62 | 0,94 | 0,75 |
+| Goles a favor 1ª parte | 0,88 | 1,00 | 0,81 | 0,50 |
+| Goles a favor 2ª parte | 1,00 | 1,12 | 1,06 | 1,25 |
+| Goles en contra 1ª parte | 0,31 | 0,50 | 0,31 | 0,12 |
+| Goles en contra 2ª parte | 0,38 | 0,12 | 0,62 | 0,62 |
+| Más de 1,5 goles | 75% | 75% | 88% | 88% |
+| Más de 2,5 goles | 56% | 62% | 62% | 38% |
+| Más de 3,5 goles | 25% | 38% | 31% | 25% |
+| Ambos marcan | 44% | 50% | 75% | 75% |
+| Portería a cero | 50% | 50% | 25% | 25% |
+| Se queda sin marcar | 19% | 12% | 0% | 0% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -51,10 +51,10 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 | Tramo | Goles FC Fredericia | Recibe FC Fredericia | Tarjetas FC Fredericia | Goles Hvidovre | Recibe Hvidovre | Tarjetas Hvidovre |
 |---|---|---|---|---|---|---|
 | 1-15' | 6 | 2 | 1 | 6 | 1 | 1 |
-| 16-30' | 2 | 3 | 2 | 3 | 2 | 2 |
-| 31-45' | 3 | 0 | 2 | 4 | 2 | 2 |
-| 46-60' | 6 | 1 | 8 | 5 | 3 | 2 |
-| 61-75' | 6 | 2 | 3 | 6 | 2 | 2 |
+| 16-30' | 4 | 3 | 2 | 3 | 2 | 2 |
+| 31-45' | 4 | 0 | 2 | 4 | 2 | 2 |
+| 46-60' | 6 | 1 | 9 | 5 | 3 | 2 |
+| 61-75' | 8 | 2 | 3 | 6 | 2 | 2 |
 | 76-90' | 2 | 3 | 4 | 6 | 5 | 14 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -73,12 +73,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de FC Fredericia
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | 1. Division | Hobro 0-5 FC Fredericia | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-19 | 1. Division | FC Fredericia 4-1 Hillerød | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-06 | 1. Division | Vejle 1-0 FC Fredericia | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-10-31 | 1. Division | FC Fredericia 3-1 AB Copenhagen | casa | –-– | – (–) - – (–) | –-– |
 | 2026-10-24 | 1. Division | Esbjerg 2-1 FC Fredericia | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-10-17 | 1. Division | FC Fredericia 3-0 Hobro | casa | –-– | – (–) - – (–) | –-– |
-| 2026-10-10 | 1. Division | Hillerød 0-2 FC Fredericia | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de FC Fredericia
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

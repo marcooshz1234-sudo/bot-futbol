@@ -1,10 +1,10 @@
 # Universitatea Craiova – Dinamo Bucuresti
 **Liga I** · Regular Season - 17 · 30/11/2026 19:00 (hora España) · Stadionul Ion Oblemenco
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
-_Actualizadas: 29/11 08:20_
+_Actualizadas: 29/11 21:28_
 
 - **1X2:** 1 **1.67**  ·  X **3.40**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.10**
@@ -21,22 +21,22 @@ _Actualizadas: 29/11 08:20_
     - 2,5: más **8.00** · menos **1.08**
 - **Goles del local:**
     - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
-    - 3,5: más **8.00** · menos **1.08**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
 - **Goles del visitante:**
-    - 0,5: más **1.53** · menos **2.38**
+    - 0,5: más **1.57** · menos **2.25**
     - 1,5: más **3.75** · menos **1.25**
-    - 2,5: más **11.00** · menos **1.05**
+    - 2,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
     - 8,5: más **1.83** · menos **1.83**
-- **Córners 1X2:** 1 **1.73**  ·  X **7.50**  ·  2 **2.50**
+- **Córners 1X2:** 1 **1.67**  ·  X **7.50**  ·  2 **2.50**
 - **1X2 descanso:** 1 **2.30**  ·  X **2.20**  ·  2 **5.00**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.22** · menos **4.00**
+    - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.10** · menos **1.67**
-    - 2,5: más **4.50** · menos **1.18**
-    - 3,5: más **11.00** · menos **1.05**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
 - **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
 - **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
 - **To Win Either Half:** 1 **1.40**  ·  2 **2.62**

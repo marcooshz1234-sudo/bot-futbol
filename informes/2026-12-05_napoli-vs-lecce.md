@@ -1,7 +1,7 @@
 # Napoli – Lecce
 **Serie A** · Regular Season - 14 · 05/12/2026 20:45 (hora España) · Stadio Diego Armando Maradona
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 08:22_
@@ -60,43 +60,43 @@ _Actualizadas: 29/11 08:22_
 ## Estadísticas de equipo
 | | Napoli (total) | Napoli en casa | Lecce (total) | Lecce fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 8 | 13 | 8 |
-| Forma (últimos 5) | EVEDD | VEEVV | DEDDD | DEDVD |
-| Balance | 6V 4E 7D | 4V 2E 2D | 3V 1E 9D | 2V 1E 5D |
-| Goles a favor / partido | 1,59 | 1,75 | 0,92 | 0,88 |
-| Goles en contra / partido | 1,59 | 1,25 | 2,08 | 1,88 |
-| Goles a favor 1ª parte | 0,59 | 0,75 | 0,46 | 0,25 |
-| Goles a favor 2ª parte | 1,00 | 1,00 | 0,46 | 0,62 |
-| Goles en contra 1ª parte | 0,47 | 0,50 | 1,23 | 0,88 |
-| Goles en contra 2ª parte | 1,12 | 0,75 | 0,85 | 1,00 |
-| Más de 1,5 goles | 76% | 62% | 92% | 88% |
-| Más de 2,5 goles | 53% | 50% | 62% | 50% |
-| Más de 3,5 goles | 41% | 25% | 23% | 12% |
-| Ambos marcan | 59% | 50% | 38% | 25% |
-| Portería a cero | 24% | 38% | 15% | 25% |
-| Se queda sin marcar | 18% | 12% | 46% | 50% |
+| Partidos analizados | 18 | 8 | 13 | 8 |
+| Forma (últimos 5) | EEVED | VEEVV | DEDDD | DEDVD |
+| Balance | 6V 5E 7D | 4V 2E 2D | 3V 1E 9D | 2V 1E 5D |
+| Goles a favor / partido | 1,50 | 1,75 | 0,92 | 0,88 |
+| Goles en contra / partido | 1,50 | 1,25 | 2,08 | 1,88 |
+| Goles a favor 1ª parte | 0,56 | 0,75 | 0,46 | 0,25 |
+| Goles a favor 2ª parte | 0,94 | 1,00 | 0,46 | 0,62 |
+| Goles en contra 1ª parte | 0,44 | 0,50 | 1,23 | 0,88 |
+| Goles en contra 2ª parte | 1,06 | 0,75 | 0,85 | 1,00 |
+| Más de 1,5 goles | 72% | 62% | 92% | 88% |
+| Más de 2,5 goles | 50% | 50% | 62% | 50% |
+| Más de 3,5 goles | 39% | 25% | 23% | 12% |
+| Ambos marcan | 56% | 50% | 38% | 25% |
+| Portería a cero | 28% | 38% | 15% | 25% |
+| Se queda sin marcar | 22% | 12% | 46% | 50% |
 | xG a favor | 1,58 | 1,76 | 1,27 | 1,37 |
-| xG en contra | 1,53 | 1,57 | 1,87 | 1,71 |
-| Tiros / partido | 14,4 | 15,0 | 12,4 | 11,8 |
-| Tiros a puerta / partido | 5,6 | 6,1 | 4,5 | 4,5 |
-| Tiros recibidos | 16,5 | 16,9 | 14,2 | 15,1 |
-| Tiros a puerta recibidos | 4,6 | 4,4 | 5,7 | 5,6 |
+| xG en contra | 1,49 | 1,57 | 1,87 | 1,71 |
+| Tiros / partido | 14,8 | 15,0 | 12,4 | 11,8 |
+| Tiros a puerta / partido | 5,7 | 6,1 | 4,5 | 4,5 |
+| Tiros recibidos | 16,2 | 16,9 | 14,2 | 15,1 |
+| Tiros a puerta recibidos | 4,4 | 4,4 | 5,7 | 5,6 |
 | Posesión media % | 50 | 47 | 42 | 40 |
-| Córners a favor | 4,7 | 4,5 | 4,7 | 4,2 |
-| Córners en contra | 5,6 | 5,5 | 4,3 | 5,0 |
+| Córners a favor | 5,0 | 4,5 | 4,7 | 4,2 |
+| Córners en contra | 5,3 | 5,5 | 4,3 | 5,0 |
 | Córners a favor 1ª parte | 2,3 | 1,9 | 2,0 | 1,9 |
-| Córners a favor 2ª parte | 2,4 | 2,6 | 2,7 | 2,4 |
+| Córners a favor 2ª parte | 2,7 | 2,6 | 2,7 | 2,4 |
 | Córners totales del partido | 10,3 | 10,0 | 9,0 | 9,2 |
-| Córners totales 1ª parte | 5,2 | 4,6 | 3,8 | 4,2 |
-| Córners totales 2ª parte | 5,1 | 5,4 | 5,2 | 5,0 |
-| Más de 8,5 córners | 76% | 75% | 62% | 62% |
-| Más de 9,5 córners | 65% | 62% | 46% | 50% |
-| Más de 10,5 córners | 35% | 38% | 31% | 38% |
+| Córners totales 1ª parte | 5,1 | 4,6 | 3,8 | 4,2 |
+| Córners totales 2ª parte | 5,3 | 5,4 | 5,2 | 5,0 |
+| Más de 8,5 córners | 78% | 75% | 62% | 62% |
+| Más de 9,5 córners | 67% | 62% | 46% | 50% |
+| Más de 10,5 córners | 39% | 38% | 31% | 38% |
 | Faltas cometidas | 9,6 | 10,2 | 13,5 | 13,2 |
 | Faltas recibidas | 9,1 | 9,1 | 10,0 | 10,0 |
-| Amarillas propias | 1,5 | 1,8 | 1,8 | 1,9 |
-| Amarillas del rival | 1,5 | 1,0 | 0,7 | 0,6 |
-| Rojas / partido | 0,12 | 0,00 | 0,08 | 0,00 |
+| Amarillas propias | 1,4 | 1,8 | 1,8 | 1,9 |
+| Amarillas del rival | 1,6 | 1,0 | 0,7 | 0,6 |
+| Rojas / partido | 0,11 | 0,00 | 0,08 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Napoli | Recibe Napoli | Tarjetas Napoli | Goles Lecce | Recibe Lecce | Tarjetas Lecce |
@@ -106,7 +106,7 @@ _Actualizadas: 29/11 08:22_
 | 31-45' | 3 | 2 | 7 | 2 | 3 | 7 |
 | 46-60' | 6 | 3 | 5 | 1 | 2 | 5 |
 | 61-75' | 5 | 7 | 4 | 2 | 6 | 2 |
-| 76-90' | 6 | 9 | 10 | 3 | 3 | 10 |
+| 76-90' | 6 | 9 | 11 | 3 | 3 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -124,35 +124,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Napoli
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Serie A | Sassuolo 0-0 Napoli | fuera | 10-1 | 21 (8) - 11 (1) | 1-2 |
 | 2026-11-24 | Champions League | Manchester City 2-2 Napoli | fuera | 2-8 | 8 (3) - 14 (5) | 0-1 |
 | 2026-11-21 | Serie A | Napoli 1-0 Torino | casa | 8-5 | 22 (10) - 12 (2) | 2-1 |
 | 2026-11-08 | Serie A | Napoli 1-1 Lazio | casa | 6-6 | 15 (6) - 15 (6) | 3-1 |
 | 2026-11-04 | Champions League | FC Porto 4-1 Napoli | fuera | 5-5 | 11 (6) - 19 (8) | 4-1 |
 | 2026-11-01 | Serie A | Juventus 2-0 Napoli | fuera | 4-13 | 8 (1) - 18 (4) | 1-3 |
-| 2026-10-28 | Serie A | Monza 1-4 Napoli | fuera | 2-2 | 16 (7) - 12 (5) | 0-3 |
 
 ## Jugadores de Napoli
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Amir Rrahmani | D | 16 | 1343 | 1 | 1 | 8 | 0,5 | 3 | 0,2 | 16 | 10 | 0,6 | 2 | 0 |
+| Amir Rrahmani | D | 17 | 1433 | 1 | 1 | 11 | 0,6 | 5 | 0,3 | 17 | 10 | 0,6 | 2 | 0 |
+| R. Højlund | F | 17 | 1291 | 4 | 0 | 34 | 2,0 | 14 | 0,8 | 10 | 16 | 0,9 | 0 | 0 |
 | Rafa Marín | D | 15 | 1289 | 1 | 0 | 7 | 0,5 | 1 | 0,1 | 23 | 8 | 0,5 | 3 | 1 |
-| Rasmus Højlund | F | 16 | 1208 | 4 | 0 | 32 | 2,0 | 14 | 0,9 | 10 | 15 | 0,9 | 0 | 0 |
 | Kevin De Bruyne | M | 17 | 1135 | 4 | 2 | 15 | 0,9 | 7 | 0,4 | 14 | 15 | 0,9 | 1 | 0 |
+| S. McTominay | M | 14 | 1128 | 6 | 0 | 41 | 2,9 | 15 | 1,1 | 9 | 12 | 0,9 | 1 | 0 |
 | G. Di Lorenzo | D | 13 | 1115 | 0 | 2 | 6 | 0,5 | 3 | 0,2 | 7 | 12 | 0,9 | 3 | 0 |
-| Scott McTominay | M | 13 | 1038 | 6 | 0 | 37 | 2,8 | 15 | 1,2 | 8 | 9 | 0,7 | 1 | 0 |
-| Matteo Politano | M | 17 | 1023 | 3 | 4 | 16 | 0,9 | 13 | 0,8 | 6 | 11 | 0,6 | 1 | 0 |
-| Billy Gilmour | M | 13 | 876 | 1 | 1 | 5 | 0,4 | 1 | 0,1 | 7 | 7 | 0,5 | 3 | 0 |
+| M. Politano | F | 18 | 1085 | 3 | 4 | 19 | 1,1 | 13 | 0,7 | 6 | 11 | 0,6 | 1 | 0 |
+| B. Gilmour | M | 14 | 966 | 1 | 1 | 7 | 0,5 | 3 | 0,2 | 8 | 9 | 0,6 | 3 | 0 |
+| N. Lang | F | 15 | 930 | 2 | 2 | 26 | 1,7 | 15 | 1,0 | 7 | 7 | 0,5 | 2 | 0 |
 | A. Meret | G | 10 | 855 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
-| Noa Lang | M | 14 | 840 | 2 | 2 | 23 | 1,6 | 13 | 0,9 | 7 | 6 | 0,4 | 2 | 0 |
+| L. Spinazzola | D | 12 | 817 | 0 | 2 | 5 | 0,4 | 2 | 0,2 | 6 | 2 | 0,2 | 0 | 0 |
+| A. Zambo Anguissa | M | 13 | 803 | 1 | 0 | 7 | 0,5 | 2 | 0,2 | 10 | 6 | 0,5 | 3 | 0 |
+| M. Olivera | D | 14 | 798 | 0 | 1 | 10 | 0,7 | 2 | 0,1 | 13 | 5 | 0,4 | 0 | 0 |
+| V. Milinković-Savić | G | 9 | 758 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | S. Lobotka | M | 12 | 753 | 1 | 0 | 4 | 0,3 | 3 | 0,2 | 4 | 15 | 1,2 | 0 | 0 |
-| Mathías Olivera | D | 13 | 736 | 0 | 1 | 10 | 0,8 | 2 | 0,2 | 12 | 5 | 0,4 | 0 | 0 |
-| Leonardo Spinazzola | D | 11 | 727 | 0 | 2 | 5 | 0,5 | 2 | 0,2 | 5 | 2 | 0,2 | 0 | 0 |
-| Frank Anguissa | M | 12 | 726 | 1 | 0 | 6 | 0,5 | 2 | 0,2 | 9 | 6 | 0,5 | 3 | 0 |
-| Vanja Milinković-Savić | G | 8 | 668 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Sam Beukema | D | 8 | 476 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 4 | 1 | 0,1 | 0 | 0 |
+| S. Beukema | D | 9 | 566 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 4 | 1 | 0,1 | 0 | 0 |
 | A. Vergara | M | 10 | 394 | 1 | 1 | 2 | 0,2 | 2 | 0,2 | 5 | 4 | 0,4 | 3 | 0 |
+| L. Lucca | F | 14 | 332 | 0 | 0 | 11 | 0,8 | 4 | 0,3 | 9 | 6 | 0,4 | 1 | 0 |
 | B. Badiashile | D | 5 | 332 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 6 | 2 | 0,4 | 1 | 0 |
-| L. Lucca | F | 13 | 325 | 0 | 0 | 10 | 0,8 | 3 | 0,2 | 9 | 6 | 0,5 | 1 | 0 |
 | Alisson Santos | F | 5 | 274 | 0 | 0 | 7 | 1,4 | 4 | 0,8 | 0 | 2 | 0,4 | 0 | 0 |
 
 ## Últimos partidos de Lecce

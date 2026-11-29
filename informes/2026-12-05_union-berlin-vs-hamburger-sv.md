@@ -1,7 +1,7 @@
 # Union Berlin – Hamburger SV
 **Bundesliga** · Regular Season - 12 · 05/12/2026 15:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 08:21_

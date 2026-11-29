@@ -1,7 +1,7 @@
 # Cardiff – Lincoln
 **Championship** · Regular Season - 19 · 05/12/2026 16:00 (hora España) · Cardiff City Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 08:22_
@@ -50,40 +50,40 @@ _Actualizadas: 29/11 08:22_
 ## Estadísticas de equipo
 | | Cardiff (total) | Cardiff en casa | Lincoln (total) | Lincoln fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 11 | 21 | 12 |
-| Forma (últimos 5) | DDVED | DVEVV | EDDDD | DDDED |
-| Balance | 5V 6E 8D | 5V 4E 2D | 6V 4E 11D | 5V 1E 6D |
-| Goles a favor / partido | 1,68 | 2,27 | 1,00 | 1,08 |
-| Goles en contra / partido | 1,95 | 1,91 | 1,76 | 1,67 |
-| Goles a favor 1ª parte | 1,00 | 1,36 | 0,48 | 0,58 |
-| Goles a favor 2ª parte | 0,68 | 0,91 | 0,52 | 0,50 |
+| Partidos analizados | 20 | 11 | 21 | 12 |
+| Forma (últimos 5) | DDDVE | DVEVV | EDDDD | DDDED |
+| Balance | 5V 6E 9D | 5V 4E 2D | 6V 4E 11D | 5V 1E 6D |
+| Goles a favor / partido | 1,60 | 2,27 | 1,00 | 1,08 |
+| Goles en contra / partido | 2,00 | 1,91 | 1,76 | 1,67 |
+| Goles a favor 1ª parte | 0,95 | 1,36 | 0,48 | 0,58 |
+| Goles a favor 2ª parte | 0,65 | 0,91 | 0,52 | 0,50 |
 | Goles en contra 1ª parte | 0,95 | 1,00 | 0,62 | 0,58 |
-| Goles en contra 2ª parte | 1,00 | 0,91 | 1,14 | 1,08 |
-| Más de 1,5 goles | 89% | 91% | 67% | 67% |
-| Más de 2,5 goles | 74% | 73% | 62% | 67% |
-| Más de 3,5 goles | 47% | 64% | 38% | 33% |
-| Ambos marcan | 74% | 82% | 48% | 42% |
+| Goles en contra 2ª parte | 1,05 | 0,91 | 1,14 | 1,08 |
+| Más de 1,5 goles | 90% | 91% | 67% | 67% |
+| Más de 2,5 goles | 75% | 73% | 62% | 67% |
+| Más de 3,5 goles | 45% | 64% | 38% | 33% |
+| Ambos marcan | 70% | 82% | 48% | 42% |
 | Portería a cero | 5% | 9% | 24% | 25% |
-| Se queda sin marcar | 21% | 9% | 38% | 33% |
-| xG a favor | 1,84 | 2,37 | 1,17 | 0,83 |
-| xG en contra | 1,75 | 1,59 | 1,56 | 1,70 |
+| Se queda sin marcar | 25% | 9% | 38% | 33% |
+| xG a favor | 1,78 | 2,37 | 1,17 | 0,83 |
+| xG en contra | 1,82 | 1,59 | 1,56 | 1,70 |
 | Tiros / partido | 16,0 | 18,3 | 11,7 | 9,5 |
-| Tiros a puerta / partido | 5,8 | 6,3 | 3,2 | 2,8 |
-| Tiros recibidos | 14,7 | 12,3 | 17,0 | 18,7 |
-| Tiros a puerta recibidos | 5,3 | 4,7 | 5,2 | 5,4 |
-| Posesión media % | 61 | 62 | 39 | 37 |
+| Tiros a puerta / partido | 5,6 | 6,3 | 3,2 | 2,8 |
+| Tiros recibidos | 15,3 | 12,3 | 17,0 | 18,7 |
+| Tiros a puerta recibidos | 5,4 | 4,7 | 5,2 | 5,4 |
+| Posesión media % | 60 | 62 | 39 | 37 |
 | Córners a favor | 6,2 | 6,5 | 3,5 | 3,0 |
-| Córners en contra | 5,1 | 4,3 | 7,1 | 8,2 |
-| Córners a favor 1ª parte | 2,9 | 3,5 | 1,9 | 1,7 |
-| Córners a favor 2ª parte | 3,3 | 3,1 | 1,6 | 1,3 |
-| Córners totales del partido | 11,3 | 10,8 | 10,6 | 11,2 |
-| Córners totales 1ª parte | 5,0 | 5,5 | 5,2 | 5,8 |
-| Córners totales 2ª parte | 6,3 | 5,4 | 5,4 | 5,5 |
-| Más de 8,5 córners | 68% | 64% | 71% | 75% |
-| Más de 9,5 córners | 63% | 55% | 67% | 67% |
-| Más de 10,5 córners | 58% | 45% | 52% | 50% |
+| Córners en contra | 5,4 | 4,3 | 7,1 | 8,2 |
+| Córners a favor 1ª parte | 3,0 | 3,5 | 1,9 | 1,7 |
+| Córners a favor 2ª parte | 3,2 | 3,1 | 1,6 | 1,3 |
+| Córners totales del partido | 11,6 | 10,8 | 10,6 | 11,2 |
+| Córners totales 1ª parte | 5,2 | 5,5 | 5,2 | 5,8 |
+| Córners totales 2ª parte | 6,4 | 5,4 | 5,4 | 5,5 |
+| Más de 8,5 córners | 70% | 64% | 71% | 75% |
+| Más de 9,5 córners | 65% | 55% | 67% | 67% |
+| Más de 10,5 córners | 60% | 45% | 52% | 50% |
 | Faltas cometidas | 10,0 | 9,3 | 12,0 | 12,0 |
-| Faltas recibidas | 13,6 | 13,9 | 11,3 | 11,3 |
+| Faltas recibidas | 13,4 | 13,9 | 11,3 | 11,3 |
 | Amarillas propias | 1,8 | 1,9 | 2,2 | 2,5 |
 | Amarillas del rival | 2,0 | 2,0 | 1,9 | 2,2 |
 | Rojas / partido | 0,05 | 0,00 | 0,14 | 0,08 |
@@ -91,11 +91,11 @@ _Actualizadas: 29/11 08:22_
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Cardiff | Recibe Cardiff | Tarjetas Cardiff | Goles Lincoln | Recibe Lincoln | Tarjetas Lincoln |
 |---|---|---|---|---|---|---|
-| 1-15' | 4 | 7 | 2 | 3 | 5 | 4 |
+| 1-15' | 4 | 8 | 2 | 3 | 5 | 4 |
 | 16-30' | 4 | 7 | 4 | 2 | 2 | 9 |
 | 31-45' | 11 | 4 | 6 | 5 | 6 | 12 |
-| 46-60' | 2 | 7 | 7 | 5 | 8 | 5 |
-| 61-75' | 5 | 8 | 1 | 3 | 6 | 9 |
+| 46-60' | 2 | 8 | 8 | 5 | 8 | 5 |
+| 61-75' | 5 | 9 | 1 | 3 | 6 | 9 |
 | 76-90' | 6 | 4 | 17 | 3 | 10 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -110,31 +110,31 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Cardiff
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Championship | Swansea 3-0 Cardiff | fuera | 6-11 | 16 (2) - 27 (7) | 1-2 |
 | 2026-11-24 | Championship | Cardiff 0-4 Preston | casa | 8-8 | 15 (5) - 15 (6) | 2-0 |
 | 2026-11-21 | Championship | Norwich 2-1 Cardiff | fuera | 3-8 | 15 (3) - 22 (4) | 1-1 |
 | 2026-11-07 | Championship | Cardiff 5-4 Burnley | casa | 5-6 | 25 (11) - 15 (8) | 4-3 |
 | 2026-11-04 | Championship | Cardiff 3-3 West Ham | casa | 4-6 | 7 (4) - 18 (10) | 0-3 |
 | 2026-10-31 | Championship | Wolves 3-0 Cardiff | fuera | 5-3 | 13 (9) - 13 (4) | 2-4 |
-| 2026-10-24 | Championship | Cardiff 1-0 Birmingham | casa | 3-3 | 16 (4) - 7 (2) | 1-2 |
 
 ## Jugadores de Cardiff
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| N. Trott | G | 19 | 1710 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 6 | 0,3 | 0 | 0 |
-| A. Robertson | M | 19 | 1676 | 1 | 2 | 14 | 0,7 | 7 | 0,4 | 11 | 26 | 1,4 | 4 | 0 |
-| J. Bagan | D | 18 | 1599 | 0 | 1 | 5 | 0,3 | 3 | 0,2 | 17 | 9 | 0,5 | 6 | 0 |
-| J. Moylan | M | 19 | 1511 | 11 | 3 | 46 | 2,4 | 23 | 1,2 | 15 | 32 | 1,7 | 2 | 0 |
+| N. Trott | G | 20 | 1800 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 6 | 0,3 | 0 | 0 |
+| A. Robertson | M | 20 | 1766 | 1 | 2 | 15 | 0,8 | 7 | 0,3 | 11 | 29 | 1,4 | 4 | 0 |
+| J. Bagan | D | 19 | 1689 | 0 | 1 | 5 | 0,3 | 3 | 0,2 | 17 | 10 | 0,5 | 6 | 0 |
+| J. Moylan | M | 20 | 1601 | 11 | 3 | 49 | 2,5 | 24 | 1,2 | 17 | 33 | 1,6 | 2 | 0 |
+| O. Tanner | M | 19 | 1478 | 3 | 4 | 35 | 1,8 | 12 | 0,6 | 14 | 6 | 0,3 | 3 | 0 |
 | P. Ng | D | 16 | 1422 | 1 | 1 | 14 | 0,9 | 4 | 0,2 | 19 | 32 | 2,0 | 5 | 0 |
-| O. Tanner | M | 18 | 1405 | 3 | 4 | 34 | 1,9 | 12 | 0,7 | 14 | 6 | 0,3 | 3 | 0 |
-| Y. Salech | F | 16 | 1290 | 9 | 2 | 45 | 2,8 | 26 | 1,6 | 20 | 10 | 0,6 | 2 | 0 |
-| C. Willock | M | 19 | 1072 | 0 | 2 | 7 | 0,4 | 4 | 0,2 | 4 | 18 | 0,9 | 0 | 0 |
-| Cian Ashford | M | 19 | 1019 | 2 | 4 | 21 | 1,1 | 9 | 0,5 | 5 | 14 | 0,7 | 1 | 0 |
+| Y. Salech | F | 17 | 1380 | 9 | 2 | 46 | 2,7 | 27 | 1,6 | 21 | 10 | 0,6 | 2 | 0 |
+| C. Willock | M | 20 | 1089 | 0 | 2 | 7 | 0,3 | 4 | 0,2 | 4 | 18 | 0,9 | 0 | 0 |
+| Cian Ashford | F | 20 | 1050 | 2 | 4 | 22 | 1,1 | 9 | 0,5 | 5 | 15 | 0,8 | 1 | 0 |
+| J. Colwill | M | 20 | 984 | 1 | 0 | 18 | 0,9 | 4 | 0,2 | 22 | 41 | 2,0 | 3 | 0 |
 | G. Osho | D | 11 | 975 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 5 | 7 | 0,6 | 0 | 1 |
-| J. Colwill | M | 19 | 925 | 1 | 0 | 15 | 0,8 | 4 | 0,2 | 21 | 40 | 2,1 | 3 | 0 |
-| K. Bielik | D | 10 | 804 | 0 | 0 | 4 | 0,4 | 3 | 0,3 | 11 | 10 | 1,0 | 4 | 0 |
-| R. Colwill | M | 11 | 684 | 1 | 3 | 15 | 1,4 | 6 | 0,5 | 15 | 15 | 1,4 | 4 | 0 |
-| C. Scanlon | D | 16 | 625 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 5 | 9 | 0,6 | 0 | 0 |
-| W. Fish | D | 8 | 610 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 5 | 1 | 0,1 | 0 | 0 |
+| K. Bielik | D | 11 | 894 | 0 | 0 | 5 | 0,5 | 3 | 0,3 | 15 | 10 | 0,9 | 4 | 0 |
+| R. Colwill | M | 12 | 774 | 1 | 3 | 17 | 1,4 | 6 | 0,5 | 16 | 17 | 1,4 | 4 | 0 |
+| C. Scanlon | D | 17 | 715 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 6 | 10 | 0,6 | 1 | 0 |
+| W. Fish | D | 9 | 700 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 5 | 1 | 0,1 | 0 | 0 |
 | R. Kpakio | D | 13 | 560 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 10 | 9 | 0,7 | 0 | 0 |
 | D. Turnbull | M | 13 | 406 | 0 | 1 | 7 | 0,5 | 2 | 0,2 | 6 | 4 | 0,3 | 0 | 0 |
 | I. Davies | F | 10 | 203 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 4 | 2 | 0,2 | 1 | 0 |

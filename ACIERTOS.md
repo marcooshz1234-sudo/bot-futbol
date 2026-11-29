@@ -1,18 +1,18 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 678 · aciertos: 421 (62%) · beneficio a 1 € por pick: -70.13 €
+Picks ya jugados: 694 · aciertos: 435 (63%) · beneficio a 1 € por pick: -64.82 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
-| goles | 159 | 245 | 65% | -19.87 € |
-| jugador | 140 | 217 | 65% | -23.57 € |
-| resultado | 87 | 139 | 63% | -6.41 € |
-| tarjetas | 17 | 31 | 55% | -4.11 € |
+| goles | 162 | 248 | 65% | -17.97 € |
+| jugador | 144 | 221 | 65% | -22.41 € |
+| resultado | 92 | 144 | 64% | -3.36 € |
+| tarjetas | 18 | 32 | 56% | -3.58 € |
 | tiros | 7 | 13 | 54% | -1.07 € |
-| corners | 10 | 25 | 40% | -8.54 € |
-| fueras de juego | 1 | 6 | 17% | -4.56 € |
+| corners | 11 | 27 | 41% | -8.87 € |
+| fueras de juego | 1 | 7 | 14% | -5.56 € |
 | tiros a puerta | 0 | 2 | 0% | -2.00 € |
 
 ## Por mercado (mín. 3 picks)
@@ -21,24 +21,24 @@ Picks ya jugados: 678 · aciertos: 421 (62%) · beneficio a 1 € por pick: -70.
 |---|---|---|---|
 | Player Fouls Committed · Jayden Bogle - 1 | 3 | 3 | 100% |
 | Player Fouls Committed · James Hill - 1 | 3 | 3 | 100% |
-| To Win Either Half · Home | 11 | 13 | 85% |
+| To Win Either Half · Home | 12 | 14 | 86% |
 | Goals Over/Under · Over 1.5 | 33 | 42 | 79% |
+| Double Chance · Home/Draw | 15 | 20 | 75% |
 | Goals Over/Under · Over 2.5 | 15 | 20 | 75% |
-| Double Chance · Home/Draw | 14 | 19 | 74% |
+| Goals Over/Under - Second Half · Over 1.5 | 14 | 19 | 74% |
+| Home Team Total Cards · Over 1.5 | 13 | 18 | 72% |
 | Double Chance · Home/Away | 17 | 24 | 71% |
-| Goals Over/Under - Second Half · Over 1.5 | 12 | 17 | 71% |
-| Home Team Total Cards · Over 1.5 | 12 | 17 | 71% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
+| Match Winner · Home | 18 | 27 | 67% |
 | Total - Home · Over 1.5 | 4 | 6 | 67% |
 | Away Player Shots · Nicolo Barella - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Radu Dragusin - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Evanilson - 1 | 2 | 3 | 67% |
-| Match Winner · Home | 16 | 25 | 64% |
-| Total - Home · Over 0.5 | 12 | 19 | 63% |
-| Match Winner · Away | 10 | 16 | 62% |
+| Total - Home · Over 0.5 | 13 | 20 | 65% |
+| Match Winner · Away | 11 | 17 | 65% |
+| Away Corners Over/Under · Over 3.5 | 5 | 8 | 62% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
 | Shots.1x2 · Away | 4 | 7 | 57% |
-| Away Corners Over/Under · Over 3.5 | 4 | 7 | 57% |
 | Total - Away · Over 0.5 | 28 | 50 | 56% |
 | Both Teams Score · Yes | 12 | 23 | 52% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
@@ -48,11 +48,29 @@ Picks ya jugados: 678 · aciertos: 421 (62%) · beneficio a 1 € por pick: -70.
 | Away Team Total Cards · Over 1.5 | 2 | 6 | 33% |
 | Total Shots · Over 26.5 | 1 | 3 | 33% |
 | Player Fouls Committed · Koki Machida - 1 | 1 | 3 | 33% |
-| Offsides Away Total · Over 0.5 | 1 | 3 | 33% |
 | Away Corners Over/Under · Over 2.5 | 2 | 7 | 29% |
 | Home Team Total Cards · Over 0.5 | 1 | 4 | 25% |
+| Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
+
+### 2026-11-29 · 14/16
+- ✅ Thierno Barry: 2+ tiros · 1.33 (1-1)
+- ✅ Alexis Mac Allister: 1+ tiros · 1.25 (1-1)
+- ✅ Granada CF gana alguna de las dos partes · 1.33 (3-1)
+- ✅ Gana el Granada CF · 1.57 (3-1)
+- ✅ Scott McTominay: 2+ tiros · 1.25 (0-0)
+- ❌ Marseille hace más córners · 1.57 (0-2)
+- ✅ Gana el Marseille · 1.91 (0-2)
+- ✅ Brighton ve más de 1,5 tarjetas · 1.53 (0-1)
+- ✅ Más de 1,5 goles en la 2ª parte del SC Freiburg–RB Leipzig · 1.67 (2-2)
+- ✅ Deportivo La Coruna marca · 1.50 (1-5)
+- ✅ Sebastian Szymanski: 1+ tiros · 1.33 (3-2)
+- ✅ Toulouse o empate · 1.44 (3-2)
+- ❌ Manchester City hace más de 0,5 fueras de juego · 1.50 (2-2)
+- ✅ Más de 1,5 goles en la 2ª parte del Cadiz–Cordoba · 1.73 (1-3)
+- ✅ Gana el GIL Vicente · 1.80 (4-1)
+- ✅ Bayer Leverkusen hace más de 3,5 córners · 1.67 (1-2)
 
 ### 2026-11-28 · 16/26
 - ✅ Gana el Blackburn · 1.80 (1-0)
@@ -119,26 +137,4 @@ Picks ya jugados: 678 · aciertos: 421 (62%) · beneficio a 1 € por pick: -70.
 ### 2026-11-23 · 2/2
 - ✅ Gana el Almeria · 1.90 (2-3)
 - ✅ Thierno Barry: 2+ tiros · 1.25 (4-0)
-
-### 2026-11-22 · 12/20
-- ❌ Juventus ve más de 0,5 tarjetas · 1.50 (4-0)
-- ✅ Ambos marcan en Burnley–Blackburn · 1.67 (2-2)
-- ✅ Gana el Cordoba · 2.00 (3-0)
-- ✅ Cordoba gana alguna de las dos partes · 1.50 (3-0)
-- ✅ Más de 1,5 goles en la 2ª parte del Cordoba–Oviedo · 1.80 (3-0)
-- ✅ Oviedo hace más de 3,5 córners · 1.73 (3-0)
-- ✅ Villarreal ve más de 1,5 tarjetas · 1.50 (3-2)
-- ❌ Ambos marcan en Ajax–ADO Den Haag · 1.75 (3-0)
-- ❌ ADO Den Haag marca · 1.62 (3-0)
-- ✅ Bologna gana alguna de las dos partes · 1.44 (1-1)
-- ❌ Gana el Bologna · 1.70 (1-1)
-- ❌ Federico Bernardeschi: 1+ tiros a puerta · 1.33 (1-1)
-- ✅ Junior Messias comete 1+ faltas · 1.91 (0-2)
-- ❌ Gana el Vizela · 1.90 (2-2)
-- ✅ Más de 1,5 goles en la 2ª parte del FC Augsburg–FSV Mainz 05 · 1.57 (3-1)
-- ❌ Sporting Gijon gana alguna de las dos partes · 1.62 (0-2)
-- ✅ Gana el Liverpool · 1.67 (4-0)
-- ✅ Más de 1,5 goles en la 2ª parte del Werder Bremen–Hamburger SV · 1.73 (4-0)
-- ❌ AC Milan ve más de 1,5 tarjetas · 1.73 (5-1)
-- ✅ Osasuna ve más de 1,5 tarjetas · 1.62 (1-0)
 

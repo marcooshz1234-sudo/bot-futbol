@@ -1,7 +1,7 @@
 # PRO Vercelli – Lumezzane
 **Serie C** · Girone A - 17 · 04/12/2026 20:30 (hora España) · Stadio Silvio Piola
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | PRO Vercelli (total) | PRO Vercelli en casa | Lumezzane (total) | Lumezzane fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 8 | 16 | 8 |
-| Forma (últimos 5) | EEVEV | EVVDV | EDDVE | DVDDE |
-| Balance | 4V 6E 5D | 4V 3E 1D | 4V 5E 7D | 2V 1E 5D |
-| Goles a favor / partido | 1,07 | 1,62 | 1,06 | 0,75 |
-| Goles en contra / partido | 1,53 | 1,50 | 1,38 | 1,38 |
-| Goles a favor 1ª parte | 0,47 | 0,88 | 0,75 | 0,50 |
-| Goles a favor 2ª parte | 0,60 | 0,75 | 0,31 | 0,25 |
-| Goles en contra 1ª parte | 0,53 | 0,38 | 0,62 | 0,50 |
-| Goles en contra 2ª parte | 1,00 | 1,12 | 0,75 | 0,88 |
-| Más de 1,5 goles | 80% | 88% | 69% | 62% |
-| Más de 2,5 goles | 40% | 50% | 56% | 50% |
-| Más de 3,5 goles | 27% | 38% | 25% | 12% |
-| Ambos marcan | 53% | 62% | 62% | 50% |
-| Portería a cero | 20% | 25% | 25% | 25% |
-| Se queda sin marcar | 33% | 12% | 25% | 38% |
+| Partidos analizados | 16 | 8 | 16 | 8 |
+| Forma (últimos 5) | EEEVE | EVVDV | EDDVE | DVDDE |
+| Balance | 4V 7E 5D | 4V 3E 1D | 4V 5E 7D | 2V 1E 5D |
+| Goles a favor / partido | 1,00 | 1,62 | 1,06 | 0,75 |
+| Goles en contra / partido | 1,44 | 1,50 | 1,38 | 1,38 |
+| Goles a favor 1ª parte | 0,44 | 0,88 | 0,75 | 0,50 |
+| Goles a favor 2ª parte | 0,56 | 0,75 | 0,31 | 0,25 |
+| Goles en contra 1ª parte | 0,50 | 0,38 | 0,62 | 0,50 |
+| Goles en contra 2ª parte | 0,94 | 1,12 | 0,75 | 0,88 |
+| Más de 1,5 goles | 75% | 88% | 69% | 62% |
+| Más de 2,5 goles | 38% | 50% | 56% | 50% |
+| Más de 3,5 goles | 25% | 38% | 25% | 12% |
+| Ambos marcan | 50% | 62% | 62% | 50% |
+| Portería a cero | 25% | 25% | 25% | 25% |
+| Se queda sin marcar | 38% | 12% | 25% | 38% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -53,7 +53,7 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 | 1-15' | 1 | 4 | 2 | 3 | 5 | 2 |
 | 16-30' | 2 | 1 | 2 | 2 | 3 | 6 |
 | 31-45' | 4 | 3 | 4 | 7 | 2 | 2 |
-| 46-60' | 2 | 4 | 8 | 1 | 3 | 8 |
+| 46-60' | 2 | 4 | 9 | 1 | 3 | 8 |
 | 61-75' | 5 | 4 | 4 | 1 | 3 | 9 |
 | 76-90' | 2 | 7 | 9 | 3 | 6 | 16 |
 
@@ -73,12 +73,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de PRO Vercelli
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Serie C | Cittadella 0-0 PRO Vercelli | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-22 | Serie C | PRO Vercelli 1-1 Novara | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Serie C | Pergolettese 0-0 PRO Vercelli | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-07 | Serie C | PRO Vercelli 4-2 Dolomiti Bellunesi | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-02 | Serie C | Juventus U23 1-1 PRO Vercelli | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-10-25 | Serie C | PRO Vercelli 2-1 Ospitaletto | casa | –-– | – (–) - – (–) | –-– |
-| 2026-10-16 | Serie C | PRO Vercelli 0-5 Lecco | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de PRO Vercelli
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

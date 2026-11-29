@@ -1,7 +1,7 @@
 # Fortuna Sittard – Twente
 **KNVB Beker** · Round of 32 · 02/12/2026 21:00 (hora España) · Fortuna Sittard Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Fortuna Sittard (total) | Fortuna Sittard en casa | Twente (total) | Twente fuera |
 |---|---|---|---|---|
-| Partidos analizados | 14 | 6 | 23 | 11 |
-| Forma (últimos 5) | VEEEV | EVEDD | DVEVV | DVVVE |
-| Balance | 6V 6E 2D | 2V 2E 2D | 13V 5E 5D | 5V 4E 2D |
-| Goles a favor / partido | 1,64 | 1,33 | 2,48 | 2,91 |
-| Goles en contra / partido | 1,57 | 1,83 | 1,13 | 1,27 |
-| Goles a favor 1ª parte | 0,79 | 0,83 | 0,83 | 1,18 |
-| Goles a favor 2ª parte | 0,86 | 0,50 | 1,65 | 1,73 |
-| Goles en contra 1ª parte | 0,57 | 0,83 | 0,52 | 0,55 |
-| Goles en contra 2ª parte | 1,00 | 1,00 | 0,61 | 0,73 |
-| Más de 1,5 goles | 79% | 83% | 83% | 91% |
-| Más de 2,5 goles | 57% | 50% | 70% | 73% |
-| Más de 3,5 goles | 57% | 50% | 52% | 64% |
-| Ambos marcan | 71% | 67% | 65% | 73% |
-| Portería a cero | 21% | 17% | 26% | 18% |
-| Se queda sin marcar | 7% | 17% | 9% | 9% |
-| xG a favor | 1,02 | 1,11 | 2,61 | 2,66 |
-| xG en contra | 1,98 | 2,24 | 0,80 | 0,96 |
-| Tiros / partido | 10,3 | 10,0 | 21,9 | 20,1 |
-| Tiros a puerta / partido | 4,2 | 4,5 | 7,7 | 7,5 |
-| Tiros recibidos | 18,1 | 17,3 | 9,3 | 10,8 |
-| Tiros a puerta recibidos | 6,1 | 7,3 | 3,3 | 3,6 |
-| Posesión media % | 37 | 38 | 63 | 61 |
-| Córners a favor | 3,0 | 4,3 | 7,1 | 7,0 |
-| Córners en contra | 7,7 | 8,0 | 2,7 | 2,7 |
+| Partidos analizados | 15 | 7 | 23 | 11 |
+| Forma (últimos 5) | DVEEE | DEVED | DVEVV | DVVVE |
+| Balance | 6V 6E 3D | 2V 2E 3D | 13V 5E 5D | 5V 4E 2D |
+| Goles a favor / partido | 1,60 | 1,29 | 2,48 | 2,91 |
+| Goles en contra / partido | 1,60 | 1,86 | 1,13 | 1,27 |
+| Goles a favor 1ª parte | 0,73 | 0,71 | 0,83 | 1,18 |
+| Goles a favor 2ª parte | 0,87 | 0,57 | 1,65 | 1,73 |
+| Goles en contra 1ª parte | 0,53 | 0,71 | 0,52 | 0,55 |
+| Goles en contra 2ª parte | 1,07 | 1,14 | 0,61 | 0,73 |
+| Más de 1,5 goles | 80% | 86% | 83% | 91% |
+| Más de 2,5 goles | 60% | 57% | 70% | 73% |
+| Más de 3,5 goles | 53% | 43% | 52% | 64% |
+| Ambos marcan | 73% | 71% | 65% | 73% |
+| Portería a cero | 20% | 14% | 26% | 18% |
+| Se queda sin marcar | 7% | 14% | 9% | 9% |
+| xG a favor | 1,06 | 1,18 | 2,61 | 2,66 |
+| xG en contra | 2,01 | 2,27 | 0,80 | 0,96 |
+| Tiros / partido | 10,6 | 10,7 | 21,9 | 20,1 |
+| Tiros a puerta / partido | 4,1 | 4,3 | 7,7 | 7,5 |
+| Tiros recibidos | 18,3 | 18,0 | 9,3 | 10,8 |
+| Tiros a puerta recibidos | 6,1 | 7,1 | 3,3 | 3,6 |
+| Posesión media % | 36 | 37 | 63 | 61 |
+| Córners a favor | 3,1 | 4,4 | 7,1 | 7,0 |
+| Córners en contra | 7,7 | 7,9 | 2,7 | 2,7 |
 | Córners a favor 1ª parte | 1,1 | 1,3 | 3,5 | 3,9 |
-| Córners a favor 2ª parte | 1,8 | 3,0 | 3,7 | 3,1 |
-| Córners totales del partido | 10,7 | 12,3 | 9,8 | 9,7 |
-| Córners totales 1ª parte | 4,4 | 5,0 | 4,8 | 5,0 |
-| Córners totales 2ª parte | 5,9 | 7,3 | 5,0 | 4,7 |
-| Más de 8,5 córners | 71% | 83% | 70% | 73% |
-| Más de 9,5 córners | 57% | 83% | 52% | 55% |
-| Más de 10,5 córners | 57% | 83% | 43% | 36% |
-| Faltas cometidas | 12,1 | 10,7 | 11,6 | 13,1 |
-| Faltas recibidas | 11,7 | 13,3 | 10,2 | 9,8 |
-| Amarillas propias | 1,6 | 0,8 | 1,4 | 1,5 |
-| Amarillas del rival | 1,6 | 2,2 | 1,9 | 1,8 |
-| Rojas / partido | 0,07 | 0,17 | 0,04 | 0,09 |
+| Córners a favor 2ª parte | 1,9 | 3,1 | 3,7 | 3,1 |
+| Córners totales del partido | 10,8 | 12,3 | 9,8 | 9,7 |
+| Córners totales 1ª parte | 4,4 | 4,9 | 4,8 | 5,0 |
+| Córners totales 2ª parte | 6,1 | 7,4 | 5,0 | 4,7 |
+| Más de 8,5 córners | 73% | 86% | 70% | 73% |
+| Más de 9,5 córners | 60% | 86% | 52% | 55% |
+| Más de 10,5 córners | 60% | 86% | 43% | 36% |
+| Faltas cometidas | 12,1 | 10,9 | 11,6 | 13,1 |
+| Faltas recibidas | 11,7 | 13,0 | 10,2 | 9,8 |
+| Amarillas propias | 1,6 | 0,9 | 1,4 | 1,5 |
+| Amarillas del rival | 1,5 | 1,9 | 1,9 | 1,8 |
+| Rojas / partido | 0,07 | 0,14 | 0,04 | 0,09 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Fortuna Sittard | Recibe Fortuna Sittard | Tarjetas Fortuna Sittard | Goles Twente | Recibe Twente | Tarjetas Twente |
 |---|---|---|---|---|---|---|
 | 1-15' | 5 | 1 | 3 | 6 | 4 | 1 |
-| 16-30' | 3 | 3 | 2 | 5 | 6 | 5 |
+| 16-30' | 3 | 3 | 3 | 5 | 6 | 5 |
 | 31-45' | 3 | 4 | 4 | 8 | 2 | 8 |
-| 46-60' | 3 | 4 | 3 | 8 | 7 | 5 |
+| 46-60' | 4 | 4 | 3 | 8 | 7 | 5 |
 | 61-75' | 4 | 3 | 4 | 11 | 3 | 4 |
-| 76-90' | 5 | 7 | 8 | 19 | 4 | 11 |
+| 76-90' | 5 | 9 | 8 | 19 | 4 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -73,36 +73,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Fortuna Sittard
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Eredivisie | Fortuna Sittard 1-2 Heerenveen | casa | 5-7 | 15 (3) - 22 (6) | 1-0 |
 | 2026-11-22 | Eredivisie | GO Ahead Eagles 0-1 Fortuna Sittard | fuera | 1-13 | 12 (2) - 21 (10) | 2-2 |
 | 2026-11-07 | Eredivisie | Fortuna Sittard 2-2 Telstar | casa | 4-4 | 10 (4) - 14 (8) | 2-3 |
 | 2026-10-31 | Eredivisie | Feyenoord 1-1 Fortuna Sittard | fuera | 1-6 | 11 (3) - 15 (6) | 1-0 |
 | 2026-10-28 | KNVB Beker | Sparta Rotterdam 2-2 Fortuna Sittard | fuera | 9-5 | 14 (5) - 19 (5) | 3-1 |
 | 2026-10-25 | Eredivisie | Fortuna Sittard 1-0 Excelsior | casa | 7-4 | 7 (5) - 6 (2) | 2-1 |
-| 2026-10-18 | Eredivisie | NEC Nijmegen 2-2 Fortuna Sittard | fuera | 0-13 | 5 (3) - 24 (7) | 2-0 |
 
 ## Jugadores de Fortuna Sittard
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Justin Quincy Hubner | D | 14 | 1290 | 0 | 0 | 5 | 0,4 | 3 | 0,2 | 11 | 9 | 0,6 | 3 | 0 |
-| P. Brittijn | M | 14 | 1271 | 2 | 0 | 7 | 0,5 | 3 | 0,2 | 7 | 10 | 0,7 | 1 | 0 |
+| Justin Quincy Hubner | D | 15 | 1380 | 1 | 0 | 9 | 0,6 | 4 | 0,3 | 11 | 10 | 0,7 | 3 | 0 |
+| P. Brittijn | M | 15 | 1316 | 2 | 0 | 7 | 0,5 | 3 | 0,2 | 7 | 10 | 0,7 | 1 | 0 |
 | M. Branderhorst | G | 13 | 1200 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,3 | 0 | 0 |
-| Ivo Pinto | D | 13 | 1060 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 9 | 5 | 0,4 | 1 | 0 |
-| Shiloh Kiesar ’t Zand | M | 13 | 1001 | 2 | 1 | 15 | 1,2 | 9 | 0,7 | 17 | 17 | 1,3 | 4 | 0 |
-| S. van Ottele | D | 14 | 941 | 0 | 1 | 4 | 0,3 | 2 | 0,1 | 7 | 10 | 0,7 | 1 | 0 |
-| J. Dahlhaus | D | 12 | 877 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 15 | 6 | 0,5 | 1 | 0 |
-| A. Descotte | F | 13 | 867 | 6 | 0 | 19 | 1,5 | 12 | 0,9 | 16 | 12 | 0,9 | 0 | 0 |
-| M. Ihattaren | M | 12 | 856 | 4 | 4 | 15 | 1,2 | 8 | 0,7 | 7 | 7 | 0,6 | 1 | 0 |
-| Rodrigo Guth | D | 11 | 801 | 1 | 1 | 4 | 0,4 | 1 | 0,1 | 10 | 1 | 0,1 | 2 | 0 |
+| Ivo Pinto | M | 14 | 1150 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 11 | 5 | 0,4 | 1 | 0 |
+| Shiloh Kiesar ’t Zand | M | 14 | 1091 | 2 | 2 | 17 | 1,2 | 9 | 0,6 | 18 | 19 | 1,4 | 4 | 0 |
+| S. van Ottele | D | 15 | 1031 | 0 | 1 | 4 | 0,3 | 2 | 0,1 | 8 | 11 | 0,7 | 1 | 0 |
+| J. Dahlhaus | M | 13 | 967 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 18 | 8 | 0,6 | 1 | 0 |
+| A. Descotte | F | 14 | 957 | 6 | 0 | 21 | 1,5 | 13 | 0,9 | 17 | 13 | 0,9 | 0 | 0 |
+| M. Ihattaren | M | 13 | 940 | 4 | 4 | 17 | 1,3 | 8 | 0,6 | 7 | 9 | 0,7 | 1 | 0 |
+| Rodrigo Guth | D | 12 | 891 | 1 | 1 | 5 | 0,4 | 1 | 0,1 | 10 | 1 | 0,1 | 2 | 0 |
 | É. Michut | M | 10 | 786 | 1 | 2 | 9 | 0,9 | 4 | 0,4 | 8 | 30 | 3,0 | 1 | 0 |
 | L. Zeefuik | F | 11 | 767 | 4 | 1 | 14 | 1,3 | 6 | 0,5 | 21 | 15 | 1,4 | 3 | 0 |
-| S. Wylin | D | 9 | 409 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 6 | 2 | 0,2 | 0 | 0 |
-| K. Peterson | F | 8 | 396 | 1 | 1 | 6 | 0,8 | 3 | 0,4 | 2 | 9 | 1,1 | 0 | 0 |
+| K. Peterson | M | 9 | 464 | 1 | 1 | 8 | 0,9 | 4 | 0,4 | 4 | 11 | 1,2 | 1 | 0 |
+| S. Wylin | D | 10 | 415 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 7 | 2 | 0,2 | 0 | 0 |
 | O. Romeny | F | 6 | 360 | 1 | 0 | 8 | 1,3 | 6 | 1,0 | 5 | 6 | 1,0 | 0 | 1 |
 | N. de Groot | D | 11 | 282 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 5 | 0,5 | 1 | 0 |
+| S. Simons | M | 8 | 263 | 0 | 1 | 4 | 0,5 | 1 | 0,1 | 8 | 6 | 0,8 | 2 | 0 |
 | Y. Oukili | M | 6 | 246 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 4 | 3 | 0,5 | 0 | 0 |
-| S. Simons | F | 7 | 241 | 0 | 1 | 3 | 0,4 | 1 | 0,1 | 7 | 6 | 0,9 | 2 | 0 |
-| Iván Márquez | D | 5 | 150 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 3 | 1 | 0,2 | 1 | 0 |
-| D. Sinkgraven | D | 5 | 140 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 1 | 0,2 | 1 | 0 |
+| Iván Márquez | D | 6 | 195 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 3 | 1 | 0,2 | 1 | 0 |
+| L. Koopmans | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,5 | 0 | 0 |
 
 ## Últimos partidos de Twente
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29 08:27",
+ "generado": "2026-11-29 21:34",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -7,838 +7,6 @@
   "ultimos_partidos": 10
  },
  "dias": {
-  "2026-11-29": {
-   "picks": [
-    {
-     "partido_id": 1570041,
-     "fecha": "2026-11-29T14:00",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Granada CF",
-     "visitante": "AD Ceuta FC",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Granada CF gana alguna de las dos partes",
-     "cuota": 1.33,
-     "frecuencia": 0.9,
-     "ventaja": 0.148,
-     "detalle": "Granada CF 9/10 · AD Ceuta FC 9/10",
-     "valor_mercado": 0.0,
-     "movimiento": 0.023,
-     "cuota_inicial": 1.3,
-     "arbitro": "Damaso Arcediano Monescillo",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      5,
-      22,
-      22
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.773
-    },
-    {
-     "partido_id": 1575550,
-     "fecha": "2026-11-29T19:00",
-     "competicion": "Primeira Liga",
-     "liga_id": 94,
-     "local": "GIL Vicente",
-     "visitante": "Estoril",
-     "mercado": "Match Winner",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Gana el GIL Vicente",
-     "cuota": 1.8,
-     "frecuencia": 0.65,
-     "ventaja": 0.094,
-     "detalle": "GIL Vicente 5/10 · Estoril 8/10",
-     "valor_mercado": -0.016,
-     "movimiento": -0.027,
-     "cuota_inicial": 1.85,
-     "arbitro": "Anzhony Rodrigues",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      7,
-      18,
-      18
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.646
-    },
-    {
-     "partido_id": 1570465,
-     "fecha": "2026-11-29T16:15",
-     "competicion": "LaLiga",
-     "liga_id": 140,
-     "local": "Deportivo La Coruna",
-     "visitante": "Barcelona",
-     "mercado": "Total - Home",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Deportivo La Coruna marca",
-     "cuota": 1.5,
-     "frecuencia": 0.75,
-     "ventaja": 0.083,
-     "detalle": "Deportivo La Coruna 7/10 · Barcelona (en contra) 8/10",
-     "valor_mercado": -0.045,
-     "movimiento": 0.0,
-     "cuota_inicial": 1.5,
-     "arbitro": "Isidro Diaz de Mera Escuderos",
-     "arbitro_tarjetas": null,
-     "prob_xg": 0.744,
-     "xg_esperado": 3.33,
-     "posiciones": [
-      12,
-      1,
-      20
-     ],
-     "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.693
-    },
-    {
-     "partido_id": 1570041,
-     "fecha": "2026-11-29T14:00",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Granada CF",
-     "visitante": "AD Ceuta FC",
-     "mercado": "Match Winner",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Gana el Granada CF",
-     "cuota": 1.57,
-     "frecuencia": 0.7,
-     "ventaja": 0.063,
-     "detalle": "Granada CF 7/10 · AD Ceuta FC 7/10",
-     "valor_mercado": 0.0,
-     "movimiento": 0.026,
-     "cuota_inicial": 1.53,
-     "arbitro": "Damaso Arcediano Monescillo",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      5,
-      22,
-      22
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.652
-    },
-    {
-     "partido_id": 1570038,
-     "fecha": "2026-11-29T18:30",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Cadiz",
-     "visitante": "Cordoba",
-     "mercado": "Goals Over/Under - Second Half",
-     "opcion": "Over 1.5",
-     "tipo": "goles",
-     "texto": "Más de 1,5 goles en la 2ª parte del Cadiz–Cordoba",
-     "cuota": 1.73,
-     "frecuencia": 0.75,
-     "ventaja": 0.172,
-     "detalle": "Cadiz 7/10 · Cordoba 8/10",
-     "valor_mercado": 0.018,
-     "arbitro": "Gorka Etayo Herrera",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      18,
-      9,
-      22
-     ],
-     "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.595
-    },
-    {
-     "partido_id": 1557478,
-     "fecha": "2026-11-29T15:05",
-     "competicion": "Premier",
-     "liga_id": 39,
-     "local": "Brighton",
-     "visitante": "Newcastle",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 1.5",
-     "tipo": "tarjetas",
-     "texto": "Brighton ve más de 1,5 tarjetas",
-     "cuota": 1.53,
-     "frecuencia": 0.75,
-     "ventaja": 0.096,
-     "detalle": "Brighton 8/10 · Newcastle (en contra) 7/10",
-     "valor_mercado": 0.02,
-     "movimiento": -0.025,
-     "cuota_inicial": 1.57,
-     "arbitro": "Simon Hooper",
-     "arbitro_tarjetas": 4.0,
-     "posiciones": [
-      2,
-      13,
-      20
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.587
-    },
-    {
-     "partido_id": 1570471,
-     "fecha": "2026-11-29T21:00",
-     "competicion": "LaLiga",
-     "liga_id": 140,
-     "local": "Real Sociedad",
-     "visitante": "Sevilla",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 1.5",
-     "tipo": "tarjetas",
-     "texto": "Real Sociedad ve más de 1,5 tarjetas",
-     "cuota": 1.5,
-     "frecuencia": 0.842,
-     "ventaja": 0.175,
-     "detalle": "Real Sociedad 8/10 · Sevilla (en contra) 8/9",
-     "valor_mercado": -0.045,
-     "arbitro": "Carlos Muñiz Muñoz",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      5,
-      9,
-      20
-     ],
-     "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.633
-    },
-    {
-     "partido_id": 1575233,
-     "fecha": "2026-11-29T15:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "SC Freiburg",
-     "visitante": "RB Leipzig",
-     "mercado": "Goals Over/Under - Second Half",
-     "opcion": "Over 1.5",
-     "tipo": "goles",
-     "texto": "Más de 1,5 goles en la 2ª parte del SC Freiburg–RB Leipzig",
-     "cuota": 1.67,
-     "frecuencia": 0.75,
-     "ventaja": 0.151,
-     "detalle": "SC Freiburg 7/10 · RB Leipzig 8/10",
-     "valor_mercado": -0.018,
-     "movimiento": 0.031,
-     "cuota_inicial": 1.62,
-     "arbitro": "Robin Braun",
-     "arbitro_tarjetas": 3.0,
-     "posiciones": [
-      3,
-      4,
-      18
-     ],
-     "contexto": "total_igualado_arriba",
-     "prob_aprendida": 0.602
-    },
-    {
-     "partido_id": 1552829,
-     "fecha": "2026-11-29T15:00",
-     "competicion": "Ligue 1",
-     "liga_id": 61,
-     "local": "Auxerre",
-     "visitante": "Marseille",
-     "mercado": "Match Winner",
-     "opcion": "Away",
-     "tipo": "resultado",
-     "texto": "Gana el Marseille",
-     "cuota": 1.91,
-     "frecuencia": 0.65,
-     "ventaja": 0.126,
-     "detalle": "Auxerre 5/10 · Marseille 8/10",
-     "valor_mercado": -0.021,
-     "movimiento": 0.044,
-     "cuota_inicial": 1.83,
-     "arbitro": "Francois Letexier",
-     "arbitro_tarjetas": 2.0,
-     "posiciones": [
-      15,
-      7,
-      18
-     ],
-     "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.531
-    },
-    {
-     "partido_id": 1552829,
-     "fecha": "2026-11-29T15:00",
-     "competicion": "Ligue 1",
-     "liga_id": 61,
-     "local": "Auxerre",
-     "visitante": "Marseille",
-     "mercado": "Corners 1x2",
-     "opcion": "Away",
-     "tipo": "corners",
-     "texto": "Marseille hace más córners",
-     "cuota": 1.57,
-     "frecuencia": 0.75,
-     "ventaja": 0.113,
-     "detalle": "Auxerre 8/10 · Marseille 7/10",
-     "valor_mercado": 0.0,
-     "arbitro": "Francois Letexier",
-     "arbitro_tarjetas": 2.0,
-     "posiciones": [
-      15,
-      7,
-      18
-     ],
-     "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.438
-    }
-   ],
-   "mejores_por_partido": [
-    {
-     "partido_id": 1570041,
-     "fecha": "2026-11-29T14:00",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Granada CF",
-     "visitante": "AD Ceuta FC",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Granada CF gana alguna de las dos partes",
-     "cuota": 1.33,
-     "frecuencia": 0.9,
-     "ventaja": 0.148,
-     "detalle": "Granada CF 9/10 · AD Ceuta FC 9/10",
-     "valor_mercado": 0.0,
-     "movimiento": 0.023,
-     "cuota_inicial": 1.3,
-     "arbitro": "Damaso Arcediano Monescillo",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      5,
-      22,
-      22
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.773
-    },
-    {
-     "partido_id": 1575550,
-     "fecha": "2026-11-29T19:00",
-     "competicion": "Primeira Liga",
-     "liga_id": 94,
-     "local": "GIL Vicente",
-     "visitante": "Estoril",
-     "mercado": "Match Winner",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Gana el GIL Vicente",
-     "cuota": 1.8,
-     "frecuencia": 0.65,
-     "ventaja": 0.094,
-     "detalle": "GIL Vicente 5/10 · Estoril 8/10",
-     "valor_mercado": -0.016,
-     "movimiento": -0.027,
-     "cuota_inicial": 1.85,
-     "arbitro": "Anzhony Rodrigues",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      7,
-      18,
-      18
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.646
-    },
-    {
-     "partido_id": 1570465,
-     "fecha": "2026-11-29T16:15",
-     "competicion": "LaLiga",
-     "liga_id": 140,
-     "local": "Deportivo La Coruna",
-     "visitante": "Barcelona",
-     "mercado": "Total - Home",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Deportivo La Coruna marca",
-     "cuota": 1.5,
-     "frecuencia": 0.75,
-     "ventaja": 0.083,
-     "detalle": "Deportivo La Coruna 7/10 · Barcelona (en contra) 8/10",
-     "valor_mercado": -0.045,
-     "movimiento": 0.0,
-     "cuota_inicial": 1.5,
-     "arbitro": "Isidro Diaz de Mera Escuderos",
-     "arbitro_tarjetas": null,
-     "prob_xg": 0.744,
-     "xg_esperado": 3.33,
-     "posiciones": [
-      12,
-      1,
-      20
-     ],
-     "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.693
-    },
-    {
-     "partido_id": 1570038,
-     "fecha": "2026-11-29T18:30",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Cadiz",
-     "visitante": "Cordoba",
-     "mercado": "Goals Over/Under - Second Half",
-     "opcion": "Over 1.5",
-     "tipo": "goles",
-     "texto": "Más de 1,5 goles en la 2ª parte del Cadiz–Cordoba",
-     "cuota": 1.73,
-     "frecuencia": 0.75,
-     "ventaja": 0.172,
-     "detalle": "Cadiz 7/10 · Cordoba 8/10",
-     "valor_mercado": 0.018,
-     "arbitro": "Gorka Etayo Herrera",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      18,
-      9,
-      22
-     ],
-     "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.595
-    },
-    {
-     "partido_id": 1557478,
-     "fecha": "2026-11-29T15:05",
-     "competicion": "Premier",
-     "liga_id": 39,
-     "local": "Brighton",
-     "visitante": "Newcastle",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 1.5",
-     "tipo": "tarjetas",
-     "texto": "Brighton ve más de 1,5 tarjetas",
-     "cuota": 1.53,
-     "frecuencia": 0.75,
-     "ventaja": 0.096,
-     "detalle": "Brighton 8/10 · Newcastle (en contra) 7/10",
-     "valor_mercado": 0.02,
-     "movimiento": -0.025,
-     "cuota_inicial": 1.57,
-     "arbitro": "Simon Hooper",
-     "arbitro_tarjetas": 4.0,
-     "posiciones": [
-      2,
-      13,
-      20
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.587
-    },
-    {
-     "partido_id": 1570471,
-     "fecha": "2026-11-29T21:00",
-     "competicion": "LaLiga",
-     "liga_id": 140,
-     "local": "Real Sociedad",
-     "visitante": "Sevilla",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 1.5",
-     "tipo": "tarjetas",
-     "texto": "Real Sociedad ve más de 1,5 tarjetas",
-     "cuota": 1.5,
-     "frecuencia": 0.842,
-     "ventaja": 0.175,
-     "detalle": "Real Sociedad 8/10 · Sevilla (en contra) 8/9",
-     "valor_mercado": -0.045,
-     "arbitro": "Carlos Muñiz Muñoz",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      5,
-      9,
-      20
-     ],
-     "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.633
-    },
-    {
-     "partido_id": 1575233,
-     "fecha": "2026-11-29T15:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "SC Freiburg",
-     "visitante": "RB Leipzig",
-     "mercado": "Goals Over/Under - Second Half",
-     "opcion": "Over 1.5",
-     "tipo": "goles",
-     "texto": "Más de 1,5 goles en la 2ª parte del SC Freiburg–RB Leipzig",
-     "cuota": 1.67,
-     "frecuencia": 0.75,
-     "ventaja": 0.151,
-     "detalle": "SC Freiburg 7/10 · RB Leipzig 8/10",
-     "valor_mercado": -0.018,
-     "movimiento": 0.031,
-     "cuota_inicial": 1.62,
-     "arbitro": "Robin Braun",
-     "arbitro_tarjetas": 3.0,
-     "posiciones": [
-      3,
-      4,
-      18
-     ],
-     "contexto": "total_igualado_arriba",
-     "prob_aprendida": 0.602
-    },
-    {
-     "partido_id": 1552829,
-     "fecha": "2026-11-29T15:00",
-     "competicion": "Ligue 1",
-     "liga_id": 61,
-     "local": "Auxerre",
-     "visitante": "Marseille",
-     "mercado": "Match Winner",
-     "opcion": "Away",
-     "tipo": "resultado",
-     "texto": "Gana el Marseille",
-     "cuota": 1.91,
-     "frecuencia": 0.65,
-     "ventaja": 0.126,
-     "detalle": "Auxerre 5/10 · Marseille 8/10",
-     "valor_mercado": -0.021,
-     "movimiento": 0.044,
-     "cuota_inicial": 1.83,
-     "arbitro": "Francois Letexier",
-     "arbitro_tarjetas": 2.0,
-     "posiciones": [
-      15,
-      7,
-      18
-     ],
-     "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.531
-    }
-   ],
-   "combis": {
-    "segura": null,
-    "cuota_3": {
-     "picks": [
-      {
-       "partido_id": 1570041,
-       "fecha": "2026-11-29T14:00",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Granada CF",
-       "visitante": "AD Ceuta FC",
-       "mercado": "To Win Either Half",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Granada CF gana alguna de las dos partes",
-       "cuota": 1.33,
-       "frecuencia": 0.9,
-       "ventaja": 0.148,
-       "detalle": "Granada CF 9/10 · AD Ceuta FC 9/10",
-       "valor_mercado": 0.0,
-       "movimiento": 0.023,
-       "cuota_inicial": 1.3,
-       "arbitro": "Damaso Arcediano Monescillo",
-       "arbitro_tarjetas": null,
-       "posiciones": [
-        5,
-        22,
-        22
-       ],
-       "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.773
-      },
-      {
-       "partido_id": 1570465,
-       "fecha": "2026-11-29T16:15",
-       "competicion": "LaLiga",
-       "liga_id": 140,
-       "local": "Deportivo La Coruna",
-       "visitante": "Barcelona",
-       "mercado": "Total - Home",
-       "opcion": "Over 0.5",
-       "tipo": "goles",
-       "texto": "Deportivo La Coruna marca",
-       "cuota": 1.5,
-       "frecuencia": 0.75,
-       "ventaja": 0.083,
-       "detalle": "Deportivo La Coruna 7/10 · Barcelona (en contra) 8/10",
-       "valor_mercado": -0.045,
-       "movimiento": 0.0,
-       "cuota_inicial": 1.5,
-       "arbitro": "Isidro Diaz de Mera Escuderos",
-       "arbitro_tarjetas": null,
-       "prob_xg": 0.744,
-       "xg_esperado": 3.33,
-       "posiciones": [
-        12,
-        1,
-        20
-       ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.693
-      },
-      {
-       "partido_id": 1557478,
-       "fecha": "2026-11-29T15:05",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Brighton",
-       "visitante": "Newcastle",
-       "mercado": "Home Team Total Cards",
-       "opcion": "Over 1.5",
-       "tipo": "tarjetas",
-       "texto": "Brighton ve más de 1,5 tarjetas",
-       "cuota": 1.53,
-       "frecuencia": 0.75,
-       "ventaja": 0.096,
-       "detalle": "Brighton 8/10 · Newcastle (en contra) 7/10",
-       "valor_mercado": 0.02,
-       "movimiento": -0.025,
-       "cuota_inicial": 1.57,
-       "arbitro": "Simon Hooper",
-       "arbitro_tarjetas": 4.0,
-       "posiciones": [
-        2,
-        13,
-        20
-       ],
-       "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.587
-      }
-     ],
-     "cuota": 3.05
-    },
-    "loca": {
-     "picks": [
-      {
-       "partido_id": 1575550,
-       "fecha": "2026-11-29T19:00",
-       "competicion": "Primeira Liga",
-       "liga_id": 94,
-       "local": "GIL Vicente",
-       "visitante": "Estoril",
-       "mercado": "Match Winner",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Gana el GIL Vicente",
-       "cuota": 1.8,
-       "frecuencia": 0.65,
-       "ventaja": 0.094,
-       "detalle": "GIL Vicente 5/10 · Estoril 8/10",
-       "valor_mercado": -0.016,
-       "movimiento": -0.027,
-       "cuota_inicial": 1.85,
-       "arbitro": "Anzhony Rodrigues",
-       "arbitro_tarjetas": null,
-       "posiciones": [
-        7,
-        18,
-        18
-       ],
-       "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.646
-      },
-      {
-       "partido_id": 1570038,
-       "fecha": "2026-11-29T18:30",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Cadiz",
-       "visitante": "Cordoba",
-       "mercado": "Goals Over/Under - Second Half",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Más de 1,5 goles en la 2ª parte del Cadiz–Cordoba",
-       "cuota": 1.73,
-       "frecuencia": 0.75,
-       "ventaja": 0.172,
-       "detalle": "Cadiz 7/10 · Cordoba 8/10",
-       "valor_mercado": 0.018,
-       "arbitro": "Gorka Etayo Herrera",
-       "arbitro_tarjetas": null,
-       "posiciones": [
-        18,
-        9,
-        22
-       ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.595
-      },
-      {
-       "partido_id": 1570471,
-       "fecha": "2026-11-29T21:00",
-       "competicion": "LaLiga",
-       "liga_id": 140,
-       "local": "Real Sociedad",
-       "visitante": "Sevilla",
-       "mercado": "Home Team Total Cards",
-       "opcion": "Over 1.5",
-       "tipo": "tarjetas",
-       "texto": "Real Sociedad ve más de 1,5 tarjetas",
-       "cuota": 1.5,
-       "frecuencia": 0.842,
-       "ventaja": 0.175,
-       "detalle": "Real Sociedad 8/10 · Sevilla (en contra) 8/9",
-       "valor_mercado": -0.045,
-       "arbitro": "Carlos Muñiz Muñoz",
-       "arbitro_tarjetas": null,
-       "posiciones": [
-        5,
-        9,
-        20
-       ],
-       "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.633
-      },
-      {
-       "partido_id": 1575233,
-       "fecha": "2026-11-29T15:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "SC Freiburg",
-       "visitante": "RB Leipzig",
-       "mercado": "Goals Over/Under - Second Half",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Más de 1,5 goles en la 2ª parte del SC Freiburg–RB Leipzig",
-       "cuota": 1.67,
-       "frecuencia": 0.75,
-       "ventaja": 0.151,
-       "detalle": "SC Freiburg 7/10 · RB Leipzig 8/10",
-       "valor_mercado": -0.018,
-       "movimiento": 0.031,
-       "cuota_inicial": 1.62,
-       "arbitro": "Robin Braun",
-       "arbitro_tarjetas": 3.0,
-       "posiciones": [
-        3,
-        4,
-        18
-       ],
-       "contexto": "total_igualado_arriba",
-       "prob_aprendida": 0.602
-      },
-      {
-       "partido_id": 1552829,
-       "fecha": "2026-11-29T15:00",
-       "competicion": "Ligue 1",
-       "liga_id": 61,
-       "local": "Auxerre",
-       "visitante": "Marseille",
-       "mercado": "Match Winner",
-       "opcion": "Away",
-       "tipo": "resultado",
-       "texto": "Gana el Marseille",
-       "cuota": 1.91,
-       "frecuencia": 0.65,
-       "ventaja": 0.126,
-       "detalle": "Auxerre 5/10 · Marseille 8/10",
-       "valor_mercado": -0.021,
-       "movimiento": 0.044,
-       "cuota_inicial": 1.83,
-       "arbitro": "Francois Letexier",
-       "arbitro_tarjetas": 2.0,
-       "posiciones": [
-        15,
-        7,
-        18
-       ],
-       "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.531
-      }
-     ],
-     "cuota": 14.9
-    },
-    "doble": null
-   },
-   "estilos": {
-    "atreve": {
-     "picks": [
-      {
-       "partido_id": 1550213,
-       "fecha": "2026-11-29T15:00",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Sassuolo",
-       "visitante": "Napoli",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 3.5",
-       "tipo": "corners",
-       "texto": "Sassuolo hace más de 3,5 córners",
-       "cuota": 1.73,
-       "frecuencia": 0.7,
-       "ventaja": 0.122,
-       "detalle": "Sassuolo 6/10 · Napoli (en contra) 8/10",
-       "valor_mercado": 0.116,
-       "movimiento": -0.039,
-       "cuota_inicial": 1.8,
-       "arbitro": "Marco Guida",
-       "arbitro_tarjetas": 3.7,
-       "posiciones": [
-        17,
-        9,
-        20
-       ],
-       "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.563
-      },
-      {
-       "partido_id": 1557486,
-       "fecha": "2026-11-29T15:05",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Sunderland",
-       "visitante": "Tottenham",
-       "mercado": "Double Chance",
-       "opcion": "Home/Draw",
-       "tipo": "resultado",
-       "texto": "Sunderland o empate",
-       "cuota": 1.83,
-       "frecuencia": 0.65,
-       "ventaja": 0.104,
-       "detalle": "Sunderland 7/10 · Tottenham 6/10",
-       "valor_mercado": 0.0,
-       "movimiento": 0.096,
-       "cuota_inicial": 1.67,
-       "arbitro": "Peter Bankes",
-       "arbitro_tarjetas": 5.0,
-       "posiciones": [
-        18,
-        10,
-        20
-       ],
-       "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.639
-      },
-      {
-       "partido_id": 1550207,
-       "fecha": "2026-11-29T18:00",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "AS Roma",
-       "visitante": "Monza",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en AS Roma–Monza",
-       "cuota": 1.8,
-       "frecuencia": 0.7,
-       "ventaja": 0.144,
-       "detalle": "AS Roma 7/10 · Monza 7/10",
-       "valor_mercado": -0.006,
-       "arbitro": "Guiseppe Collu",
-       "arbitro_tarjetas": null,
-       "prob_xg": 0.711,
-       "xg_esperado": 3.81,
-       "posiciones": [
-        3,
-        14,
-        20
-       ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.611
-      }
-     ],
-     "cuota": 5.7
-    }
-   },
-   "combis_partido": []
-  },
   "2026-11-30": {
    "picks": [
     {
@@ -867,7 +35,7 @@
       22
      ],
      "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.575
+     "prob_aprendida": 0.581
     },
     {
      "partido_id": 1570045,
@@ -891,7 +59,7 @@
       22
      ],
      "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.483
+     "prob_aprendida": 0.488
     },
     {
      "partido_id": 1575548,
@@ -908,7 +76,7 @@
      "frecuencia": 0.882,
      "ventaja": 0.101,
      "detalle": "Casa Pia 7/8 · SC Braga 8/9",
-     "valor_mercado": 0.0,
+     "valor_mercado": 0.008,
      "arbitro": "Antonio Nobre",
      "arbitro_tarjetas": 3.8,
      "posiciones": [
@@ -917,7 +85,7 @@
       18
      ],
      "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.521
+     "prob_aprendida": 0.528
     }
    ],
    "mejores_por_partido": [
@@ -947,7 +115,7 @@
       22
      ],
      "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.575
+     "prob_aprendida": 0.581
     },
     {
      "partido_id": 1575548,
@@ -964,7 +132,7 @@
      "frecuencia": 0.882,
      "ventaja": 0.101,
      "detalle": "Casa Pia 7/8 · SC Braga 8/9",
-     "valor_mercado": 0.0,
+     "valor_mercado": 0.008,
      "arbitro": "Antonio Nobre",
      "arbitro_tarjetas": 3.8,
      "posiciones": [
@@ -973,7 +141,7 @@
       18
      ],
      "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.521
+     "prob_aprendida": 0.528
     }
    ],
    "combis": {
@@ -1007,7 +175,7 @@
         22
        ],
        "contexto": "total_lejos_abajo",
-       "prob_aprendida": 0.59
+       "prob_aprendida": 0.597
       },
       {
        "partido_id": 1576539,
@@ -1027,12 +195,339 @@
        "valor_mercado": 0.018,
        "arbitro": "da Silva Pinto",
        "arbitro_tarjetas": null,
-       "prob_aprendida": 0.585
+       "prob_aprendida": 0.592
       }
      ],
      "cuota": 3.17,
      "titulo": "⚽ LUNES DE GOLES",
      "tema": "goles"
+    }
+   },
+   "combis_partido": []
+  },
+  "2026-12-02": {
+   "picks": [
+    {
+     "partido_id": 1570561,
+     "fecha": "2026-12-02T19:00",
+     "competicion": "LaLiga",
+     "liga_id": 140,
+     "local": "Real Sociedad",
+     "visitante": "Real Madrid",
+     "mercado": "Total - Home",
+     "opcion": "Over 0.5",
+     "tipo": "goles",
+     "texto": "Real Sociedad marca",
+     "cuota": 1.33,
+     "frecuencia": 0.9,
+     "ventaja": 0.148,
+     "detalle": "Real Sociedad 10/10 · Real Madrid (en contra) 8/10",
+     "valor_mercado": 0.0,
+     "movimiento": 0.0,
+     "cuota_inicial": 1.33,
+     "prob_xg": 0.817,
+     "xg_esperado": 4.22,
+     "posiciones": [
+      5,
+      3,
+      20
+     ],
+     "contexto": "peor_igualado_arriba",
+     "prob_aprendida": 0.754
+    },
+    {
+     "partido_id": 1557487,
+     "fecha": "2026-12-02T21:15",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Aston Villa",
+     "visitante": "Everton",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 3.5",
+     "tipo": "corners",
+     "texto": "Everton hace más de 3,5 córners",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "Aston Villa (en contra) 9/10 · Everton 7/10",
+     "valor_mercado": 0.106,
+     "posiciones": [
+      13,
+      10,
+      20
+     ],
+     "contexto": "mejor_igualado_medio",
+     "prob_aprendida": 0.436
+    },
+    {
+     "partido_id": 1557492,
+     "fecha": "2026-12-02T20:30",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Hull City",
+     "visitante": "Nottingham Forest",
+     "mercado": "Shots.1x2",
+     "opcion": "Away",
+     "tipo": "tiros",
+     "texto": "Nottingham Forest hace más tiros",
+     "cuota": 1.4,
+     "frecuencia": 0.75,
+     "ventaja": 0.036,
+     "detalle": "Hull City 7/10 · Nottingham Forest 8/10",
+     "posiciones": [
+      9,
+      14,
+      20
+     ],
+     "contexto": "total_lejos_medio",
+     "prob_aprendida": 0.432
+    }
+   ],
+   "mejores_por_partido": [
+    {
+     "partido_id": 1570561,
+     "fecha": "2026-12-02T19:00",
+     "competicion": "LaLiga",
+     "liga_id": 140,
+     "local": "Real Sociedad",
+     "visitante": "Real Madrid",
+     "mercado": "Total - Home",
+     "opcion": "Over 0.5",
+     "tipo": "goles",
+     "texto": "Real Sociedad marca",
+     "cuota": 1.33,
+     "frecuencia": 0.9,
+     "ventaja": 0.148,
+     "detalle": "Real Sociedad 10/10 · Real Madrid (en contra) 8/10",
+     "valor_mercado": 0.0,
+     "movimiento": 0.0,
+     "cuota_inicial": 1.33,
+     "prob_xg": 0.817,
+     "xg_esperado": 4.22,
+     "posiciones": [
+      5,
+      3,
+      20
+     ],
+     "contexto": "peor_igualado_arriba",
+     "prob_aprendida": 0.754
+    },
+    {
+     "partido_id": 1557487,
+     "fecha": "2026-12-02T21:15",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Aston Villa",
+     "visitante": "Everton",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 3.5",
+     "tipo": "corners",
+     "texto": "Everton hace más de 3,5 córners",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "Aston Villa (en contra) 9/10 · Everton 7/10",
+     "valor_mercado": 0.106,
+     "posiciones": [
+      13,
+      10,
+      20
+     ],
+     "contexto": "mejor_igualado_medio",
+     "prob_aprendida": 0.436
+    },
+    {
+     "partido_id": 1557492,
+     "fecha": "2026-12-02T20:30",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Hull City",
+     "visitante": "Nottingham Forest",
+     "mercado": "Shots.1x2",
+     "opcion": "Away",
+     "tipo": "tiros",
+     "texto": "Nottingham Forest hace más tiros",
+     "cuota": 1.4,
+     "frecuencia": 0.75,
+     "ventaja": 0.036,
+     "detalle": "Hull City 7/10 · Nottingham Forest 8/10",
+     "posiciones": [
+      9,
+      14,
+      20
+     ],
+     "contexto": "total_lejos_medio",
+     "prob_aprendida": 0.432
+    }
+   ],
+   "combis": {
+    "segura": null,
+    "cuota_3": {
+     "picks": [
+      {
+       "partido_id": 1570561,
+       "fecha": "2026-12-02T19:00",
+       "competicion": "LaLiga",
+       "liga_id": 140,
+       "local": "Real Sociedad",
+       "visitante": "Real Madrid",
+       "mercado": "Total - Home",
+       "opcion": "Over 0.5",
+       "tipo": "goles",
+       "texto": "Real Sociedad marca",
+       "cuota": 1.33,
+       "frecuencia": 0.9,
+       "ventaja": 0.148,
+       "detalle": "Real Sociedad 10/10 · Real Madrid (en contra) 8/10",
+       "valor_mercado": 0.0,
+       "movimiento": 0.0,
+       "cuota_inicial": 1.33,
+       "prob_xg": 0.817,
+       "xg_esperado": 4.22,
+       "posiciones": [
+        5,
+        3,
+        20
+       ],
+       "contexto": "peor_igualado_arriba",
+       "prob_aprendida": 0.754
+      },
+      {
+       "partido_id": 1557487,
+       "fecha": "2026-12-02T21:15",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Aston Villa",
+       "visitante": "Everton",
+       "mercado": "Away Corners Over/Under",
+       "opcion": "Over 3.5",
+       "tipo": "corners",
+       "texto": "Everton hace más de 3,5 córners",
+       "cuota": 1.67,
+       "frecuencia": 0.8,
+       "ventaja": 0.201,
+       "detalle": "Aston Villa (en contra) 9/10 · Everton 7/10",
+       "valor_mercado": 0.106,
+       "posiciones": [
+        13,
+        10,
+        20
+       ],
+       "contexto": "mejor_igualado_medio",
+       "prob_aprendida": 0.436
+      },
+      {
+       "partido_id": 1557492,
+       "fecha": "2026-12-02T20:30",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Hull City",
+       "visitante": "Nottingham Forest",
+       "mercado": "Shots.1x2",
+       "opcion": "Away",
+       "tipo": "tiros",
+       "texto": "Nottingham Forest hace más tiros",
+       "cuota": 1.4,
+       "frecuencia": 0.75,
+       "ventaja": 0.036,
+       "detalle": "Hull City 7/10 · Nottingham Forest 8/10",
+       "posiciones": [
+        9,
+        14,
+        20
+       ],
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.432
+      }
+     ],
+     "cuota": 3.11
+    },
+    "loca": null,
+    "doble": null
+   },
+   "estilos": {
+    "liga": {
+     "picks": [
+      {
+       "partido_id": 1557492,
+       "fecha": "2026-12-02T20:30",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Hull City",
+       "visitante": "Nottingham Forest",
+       "mercado": "Double Chance",
+       "opcion": "Home/Draw",
+       "tipo": "resultado",
+       "texto": "Hull City o empate",
+       "cuota": 1.91,
+       "frecuencia": 0.65,
+       "ventaja": 0.126,
+       "detalle": "Hull City 6/10 · Nottingham Forest 7/10",
+       "valor_mercado": 0.021,
+       "movimiento": 0.061,
+       "cuota_inicial": 1.8,
+       "posiciones": [
+        9,
+        14,
+        20
+       ],
+       "contexto": "mejor_lejos_medio",
+       "prob_aprendida": 0.638
+      },
+      {
+       "partido_id": 1557494,
+       "fecha": "2026-12-02T20:30",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Manchester City",
+       "visitante": "Leeds",
+       "mercado": "Double Chance",
+       "opcion": "Draw/Away",
+       "tipo": "resultado",
+       "texto": "Leeds o empate",
+       "cuota": 2.2,
+       "frecuencia": 0.7,
+       "ventaja": 0.245,
+       "detalle": "Manchester City 7/10 · Leeds 7/10",
+       "valor_mercado": -0.035,
+       "movimiento": -0.076,
+       "cuota_inicial": 2.38,
+       "posiciones": [
+        2,
+        7,
+        20
+       ],
+       "contexto": "peor_lejos_arriba",
+       "prob_aprendida": 0.557
+      },
+      {
+       "partido_id": 1557490,
+       "fecha": "2026-12-02T20:30",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Chelsea",
+       "visitante": "Crystal Palace",
+       "mercado": "Goals Over/Under - Second Half",
+       "opcion": "Over 1.5",
+       "tipo": "goles",
+       "texto": "Más de 1,5 goles en la 2ª parte del Chelsea–Crystal Palace",
+       "cuota": 1.73,
+       "frecuencia": 0.65,
+       "ventaja": 0.072,
+       "detalle": "Chelsea 7/10 · Crystal Palace 6/10",
+       "valor_mercado": 0.0,
+       "posiciones": [
+        11,
+        20,
+        20
+       ],
+       "contexto": "total_lejos_abajo",
+       "prob_aprendida": 0.588
+      }
+     ],
+     "cuota": 7.27,
+     "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 COMBI PREMIER",
+     "liga": "Premier"
     }
    },
    "combis_partido": []
@@ -1051,11 +546,11 @@
      "tipo": "corners",
      "texto": "Sassuolo hace más de 2,5 córners",
      "cuota": 1.67,
-     "frecuencia": 0.8,
-     "ventaja": 0.201,
-     "detalle": "Juventus (en contra) 8/10 · Sassuolo 8/10",
+     "frecuencia": 0.75,
+     "ventaja": 0.151,
+     "detalle": "Juventus (en contra) 8/10 · Sassuolo 7/10",
      "valor_mercado": 0.031,
-     "prob_aprendida": 0.439
+     "prob_aprendida": 0.437
     }
    ],
    "mejores_por_partido": [
@@ -1071,11 +566,73 @@
      "tipo": "corners",
      "texto": "Sassuolo hace más de 2,5 córners",
      "cuota": 1.67,
-     "frecuencia": 0.8,
-     "ventaja": 0.201,
-     "detalle": "Juventus (en contra) 8/10 · Sassuolo 8/10",
+     "frecuencia": 0.75,
+     "ventaja": 0.151,
+     "detalle": "Juventus (en contra) 8/10 · Sassuolo 7/10",
      "valor_mercado": 0.031,
-     "prob_aprendida": 0.439
+     "prob_aprendida": 0.437
+    }
+   ],
+   "combis": {
+    "segura": null,
+    "cuota_3": null,
+    "loca": null,
+    "doble": null
+   },
+   "estilos": {},
+   "combis_partido": []
+  },
+  "2026-12-04": {
+   "picks": [
+    {
+     "partido_id": 1563307,
+     "fecha": "2026-12-04T21:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Sheffield Utd",
+     "visitante": "West Ham",
+     "mercado": "Double Chance",
+     "opcion": "Home/Draw",
+     "tipo": "resultado",
+     "texto": "Sheffield Utd o empate",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Sheffield Utd 8/10 · West Ham 7/10",
+     "valor_mercado": 0.091,
+     "posiciones": [
+      11,
+      10,
+      24
+     ],
+     "contexto": "peor_igualado_medio",
+     "prob_aprendida": 0.644
+    }
+   ],
+   "mejores_por_partido": [
+    {
+     "partido_id": 1563307,
+     "fecha": "2026-12-04T21:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Sheffield Utd",
+     "visitante": "West Ham",
+     "mercado": "Double Chance",
+     "opcion": "Home/Draw",
+     "tipo": "resultado",
+     "texto": "Sheffield Utd o empate",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Sheffield Utd 8/10 · West Ham 7/10",
+     "valor_mercado": 0.091,
+     "posiciones": [
+      11,
+      10,
+      24
+     ],
+     "contexto": "peor_igualado_medio",
+     "prob_aprendida": 0.644
     }
    ],
    "combis": {
@@ -1090,32 +647,6 @@
   "2026-12-05": {
    "picks": [
     {
-     "partido_id": 1552251,
-     "fecha": "2026-12-05T16:30",
-     "competicion": "Eredivisie",
-     "liga_id": 88,
-     "local": "Willem II",
-     "visitante": "Feyenoord",
-     "mercado": "Total - Home",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Willem II marca",
-     "cuota": 1.73,
-     "frecuencia": 0.85,
-     "ventaja": 0.272,
-     "detalle": "Willem II 8/10 · Feyenoord (en contra) 9/10",
-     "valor_mercado": 0.036,
-     "prob_xg": 0.699,
-     "xg_esperado": 3.08,
-     "posiciones": [
-      18,
-      5,
-      18
-     ],
-     "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.631
-    },
-    {
      "partido_id": 1575240,
      "fecha": "2026-12-05T15:30",
      "competicion": "Bundesliga",
@@ -1127,41 +658,67 @@
      "tipo": "resultado",
      "texto": "Gana el RB Leipzig",
      "cuota": 1.57,
-     "frecuencia": 0.7,
-     "ventaja": 0.063,
-     "detalle": "RB Leipzig 7/10 · FSV Mainz 05 7/10",
+     "frecuencia": 0.65,
+     "ventaja": 0.013,
+     "detalle": "RB Leipzig 6/10 · FSV Mainz 05 7/10",
      "valor_mercado": 0.006,
      "posiciones": [
       4,
-      11,
+      12,
       18
      ],
      "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.647
+     "prob_aprendida": 0.658
     },
     {
-     "partido_id": 1557500,
-     "fecha": "2026-12-05T13:30",
-     "competicion": "Premier",
-     "liga_id": 39,
-     "local": "Chelsea",
-     "visitante": "Liverpool",
-     "mercado": "Match Winner",
-     "opcion": "Away",
-     "tipo": "resultado",
-     "texto": "Gana el Liverpool",
-     "cuota": 2.0,
-     "frecuencia": 0.6,
-     "ventaja": 0.1,
-     "detalle": "Chelsea 5/10 · Liverpool 7/10",
-     "valor_mercado": -0.048,
+     "partido_id": 1552251,
+     "fecha": "2026-12-05T16:30",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Willem II",
+     "visitante": "Feyenoord",
+     "mercado": "Both Teams Score",
+     "opcion": "Yes",
+     "tipo": "goles",
+     "texto": "Ambos marcan en Willem II–Feyenoord",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Willem II 8/10 · Feyenoord 7/10",
+     "valor_mercado": 0.059,
+     "prob_xg": 0.566,
+     "xg_esperado": 2.91,
      "posiciones": [
-      8,
-      4,
-      20
+      18,
+      6,
+      18
      ],
-     "contexto": "mejor_igualado_arriba",
-     "prob_aprendida": 0.516
+     "contexto": "total_abismo_medio",
+     "prob_aprendida": 0.564
+    },
+    {
+     "partido_id": 1552248,
+     "fecha": "2026-12-05T21:00",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Fortuna Sittard",
+     "visitante": "PEC Zwolle",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 9.5",
+     "tipo": "corners",
+     "texto": "Más de 9,5 córners en Fortuna Sittard–PEC Zwolle",
+     "cuota": 1.67,
+     "frecuencia": 0.75,
+     "ventaja": 0.151,
+     "detalle": "Fortuna Sittard 7/10 · PEC Zwolle 8/10",
+     "valor_mercado": 0.0,
+     "posiciones": [
+      7,
+      12,
+      18
+     ],
+     "contexto": "total_lejos_medio",
+     "prob_aprendida": 0.51
     },
     {
      "partido_id": 1575241,
@@ -1175,9 +732,9 @@
      "tipo": "corners",
      "texto": "Borussia Mönchengladbach hace más de 2,5 córners",
      "cuota": 1.73,
-     "frecuencia": 0.8,
-     "ventaja": 0.222,
-     "detalle": "Bayer Leverkusen (en contra) 8/10 · Borussia Mönchengladbach 8/10",
+     "frecuencia": 0.75,
+     "ventaja": 0.172,
+     "detalle": "Bayer Leverkusen (en contra) 7/10 · Borussia Mönchengladbach 8/10",
      "valor_mercado": 0.0,
      "posiciones": [
       5,
@@ -1185,7 +742,31 @@
       18
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.466
+     "prob_aprendida": 0.467
+    },
+    {
+     "partido_id": 1552248,
+     "fecha": "2026-12-05T21:00",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Fortuna Sittard",
+     "visitante": "PEC Zwolle",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "PEC Zwolle hace más de 4,5 córners",
+     "cuota": 1.8,
+     "frecuencia": 0.8,
+     "ventaja": 0.244,
+     "detalle": "Fortuna Sittard (en contra) 8/10 · PEC Zwolle 8/10",
+     "valor_mercado": 0.0,
+     "posiciones": [
+      7,
+      12,
+      18
+     ],
+     "contexto": "peor_lejos_medio",
+     "prob_aprendida": 0.439
     },
     {
      "partido_id": 1575240,
@@ -1205,64 +786,38 @@
      "valor_mercado": 0.0,
      "posiciones": [
       4,
-      11,
-      18
-     ],
-     "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.446
-    },
-    {
-     "partido_id": 1552248,
-     "fecha": "2026-12-05T21:00",
-     "competicion": "Eredivisie",
-     "liga_id": 88,
-     "local": "Fortuna Sittard",
-     "visitante": "PEC Zwolle",
-     "mercado": "Away Corners Over/Under",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "PEC Zwolle hace más de 4,5 córners",
-     "cuota": 1.8,
-     "frecuencia": 0.75,
-     "ventaja": 0.194,
-     "detalle": "Fortuna Sittard (en contra) 7/10 · PEC Zwolle 8/10",
-     "valor_mercado": 0.0,
-     "posiciones": [
-      7,
       12,
       18
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.428
+     "prob_aprendida": 0.453
+    },
+    {
+     "partido_id": 1563306,
+     "fecha": "2026-12-05T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Portsmouth",
+     "visitante": "West Brom",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "West Brom hace más de 4,5 córners",
+     "cuota": 1.73,
+     "frecuencia": 0.75,
+     "ventaja": 0.172,
+     "detalle": "Portsmouth (en contra) 7/10 · West Brom 8/10",
+     "valor_mercado": 0.0,
+     "posiciones": [
+      13,
+      4,
+      24
+     ],
+     "contexto": "mejor_lejos_medio",
+     "prob_aprendida": 0.441
     }
    ],
    "mejores_por_partido": [
-    {
-     "partido_id": 1552251,
-     "fecha": "2026-12-05T16:30",
-     "competicion": "Eredivisie",
-     "liga_id": 88,
-     "local": "Willem II",
-     "visitante": "Feyenoord",
-     "mercado": "Total - Home",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Willem II marca",
-     "cuota": 1.73,
-     "frecuencia": 0.85,
-     "ventaja": 0.272,
-     "detalle": "Willem II 8/10 · Feyenoord (en contra) 9/10",
-     "valor_mercado": 0.036,
-     "prob_xg": 0.699,
-     "xg_esperado": 3.08,
-     "posiciones": [
-      18,
-      5,
-      18
-     ],
-     "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.631
-    },
     {
      "partido_id": 1575240,
      "fecha": "2026-12-05T15:30",
@@ -1275,41 +830,67 @@
      "tipo": "resultado",
      "texto": "Gana el RB Leipzig",
      "cuota": 1.57,
-     "frecuencia": 0.7,
-     "ventaja": 0.063,
-     "detalle": "RB Leipzig 7/10 · FSV Mainz 05 7/10",
+     "frecuencia": 0.65,
+     "ventaja": 0.013,
+     "detalle": "RB Leipzig 6/10 · FSV Mainz 05 7/10",
      "valor_mercado": 0.006,
      "posiciones": [
       4,
-      11,
+      12,
       18
      ],
      "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.647
+     "prob_aprendida": 0.658
     },
     {
-     "partido_id": 1557500,
-     "fecha": "2026-12-05T13:30",
-     "competicion": "Premier",
-     "liga_id": 39,
-     "local": "Chelsea",
-     "visitante": "Liverpool",
-     "mercado": "Match Winner",
-     "opcion": "Away",
-     "tipo": "resultado",
-     "texto": "Gana el Liverpool",
-     "cuota": 2.0,
-     "frecuencia": 0.6,
-     "ventaja": 0.1,
-     "detalle": "Chelsea 5/10 · Liverpool 7/10",
-     "valor_mercado": -0.048,
+     "partido_id": 1552251,
+     "fecha": "2026-12-05T16:30",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Willem II",
+     "visitante": "Feyenoord",
+     "mercado": "Both Teams Score",
+     "opcion": "Yes",
+     "tipo": "goles",
+     "texto": "Ambos marcan en Willem II–Feyenoord",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Willem II 8/10 · Feyenoord 7/10",
+     "valor_mercado": 0.059,
+     "prob_xg": 0.566,
+     "xg_esperado": 2.91,
      "posiciones": [
-      8,
-      4,
-      20
+      18,
+      6,
+      18
      ],
-     "contexto": "mejor_igualado_arriba",
-     "prob_aprendida": 0.516
+     "contexto": "total_abismo_medio",
+     "prob_aprendida": 0.564
+    },
+    {
+     "partido_id": 1552248,
+     "fecha": "2026-12-05T21:00",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Fortuna Sittard",
+     "visitante": "PEC Zwolle",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 9.5",
+     "tipo": "corners",
+     "texto": "Más de 9,5 córners en Fortuna Sittard–PEC Zwolle",
+     "cuota": 1.67,
+     "frecuencia": 0.75,
+     "ventaja": 0.151,
+     "detalle": "Fortuna Sittard 7/10 · PEC Zwolle 8/10",
+     "valor_mercado": 0.0,
+     "posiciones": [
+      7,
+      12,
+      18
+     ],
+     "contexto": "total_lejos_medio",
+     "prob_aprendida": 0.51
     },
     {
      "partido_id": 1575241,
@@ -1323,9 +904,9 @@
      "tipo": "corners",
      "texto": "Borussia Mönchengladbach hace más de 2,5 córners",
      "cuota": 1.73,
-     "frecuencia": 0.8,
-     "ventaja": 0.222,
-     "detalle": "Bayer Leverkusen (en contra) 8/10 · Borussia Mönchengladbach 8/10",
+     "frecuencia": 0.75,
+     "ventaja": 0.172,
+     "detalle": "Bayer Leverkusen (en contra) 7/10 · Borussia Mönchengladbach 8/10",
      "valor_mercado": 0.0,
      "posiciones": [
       5,
@@ -1333,31 +914,31 @@
       18
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.466
+     "prob_aprendida": 0.467
     },
     {
-     "partido_id": 1552248,
-     "fecha": "2026-12-05T21:00",
-     "competicion": "Eredivisie",
-     "liga_id": 88,
-     "local": "Fortuna Sittard",
-     "visitante": "PEC Zwolle",
+     "partido_id": 1563306,
+     "fecha": "2026-12-05T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Portsmouth",
+     "visitante": "West Brom",
      "mercado": "Away Corners Over/Under",
      "opcion": "Over 4.5",
      "tipo": "corners",
-     "texto": "PEC Zwolle hace más de 4,5 córners",
-     "cuota": 1.8,
+     "texto": "West Brom hace más de 4,5 córners",
+     "cuota": 1.73,
      "frecuencia": 0.75,
-     "ventaja": 0.194,
-     "detalle": "Fortuna Sittard (en contra) 7/10 · PEC Zwolle 8/10",
+     "ventaja": 0.172,
+     "detalle": "Portsmouth (en contra) 7/10 · West Brom 8/10",
      "valor_mercado": 0.0,
      "posiciones": [
-      7,
-      12,
-      18
+      13,
+      4,
+      24
      ],
-     "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.428
+     "contexto": "mejor_lejos_medio",
+     "prob_aprendida": 0.441
     }
    ],
    "combis": {
@@ -1365,32 +946,6 @@
     "cuota_3": null,
     "loca": {
      "picks": [
-      {
-       "partido_id": 1552251,
-       "fecha": "2026-12-05T16:30",
-       "competicion": "Eredivisie",
-       "liga_id": 88,
-       "local": "Willem II",
-       "visitante": "Feyenoord",
-       "mercado": "Total - Home",
-       "opcion": "Over 0.5",
-       "tipo": "goles",
-       "texto": "Willem II marca",
-       "cuota": 1.73,
-       "frecuencia": 0.85,
-       "ventaja": 0.272,
-       "detalle": "Willem II 8/10 · Feyenoord (en contra) 9/10",
-       "valor_mercado": 0.036,
-       "prob_xg": 0.699,
-       "xg_esperado": 3.08,
-       "posiciones": [
-        18,
-        5,
-        18
-       ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.631
-      },
       {
        "partido_id": 1575240,
        "fecha": "2026-12-05T15:30",
@@ -1403,41 +958,67 @@
        "tipo": "resultado",
        "texto": "Gana el RB Leipzig",
        "cuota": 1.57,
-       "frecuencia": 0.7,
-       "ventaja": 0.063,
-       "detalle": "RB Leipzig 7/10 · FSV Mainz 05 7/10",
+       "frecuencia": 0.65,
+       "ventaja": 0.013,
+       "detalle": "RB Leipzig 6/10 · FSV Mainz 05 7/10",
        "valor_mercado": 0.006,
        "posiciones": [
         4,
-        11,
+        12,
         18
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.647
+       "prob_aprendida": 0.658
       },
       {
-       "partido_id": 1557500,
-       "fecha": "2026-12-05T13:30",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Chelsea",
-       "visitante": "Liverpool",
-       "mercado": "Match Winner",
-       "opcion": "Away",
-       "tipo": "resultado",
-       "texto": "Gana el Liverpool",
-       "cuota": 2.0,
-       "frecuencia": 0.6,
-       "ventaja": 0.1,
-       "detalle": "Chelsea 5/10 · Liverpool 7/10",
-       "valor_mercado": -0.048,
+       "partido_id": 1552251,
+       "fecha": "2026-12-05T16:30",
+       "competicion": "Eredivisie",
+       "liga_id": 88,
+       "local": "Willem II",
+       "visitante": "Feyenoord",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Willem II–Feyenoord",
+       "cuota": 1.8,
+       "frecuencia": 0.75,
+       "ventaja": 0.194,
+       "detalle": "Willem II 8/10 · Feyenoord 7/10",
+       "valor_mercado": 0.059,
+       "prob_xg": 0.566,
+       "xg_esperado": 2.91,
        "posiciones": [
-        8,
-        4,
-        20
+        18,
+        6,
+        18
        ],
-       "contexto": "mejor_igualado_arriba",
-       "prob_aprendida": 0.516
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.564
+      },
+      {
+       "partido_id": 1552248,
+       "fecha": "2026-12-05T21:00",
+       "competicion": "Eredivisie",
+       "liga_id": 88,
+       "local": "Fortuna Sittard",
+       "visitante": "PEC Zwolle",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 9.5",
+       "tipo": "corners",
+       "texto": "Más de 9,5 córners en Fortuna Sittard–PEC Zwolle",
+       "cuota": 1.67,
+       "frecuencia": 0.75,
+       "ventaja": 0.151,
+       "detalle": "Fortuna Sittard 7/10 · PEC Zwolle 8/10",
+       "valor_mercado": 0.0,
+       "posiciones": [
+        7,
+        12,
+        18
+       ],
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.51
       },
       {
        "partido_id": 1575241,
@@ -1451,9 +1032,9 @@
        "tipo": "corners",
        "texto": "Borussia Mönchengladbach hace más de 2,5 córners",
        "cuota": 1.73,
-       "frecuencia": 0.8,
-       "ventaja": 0.222,
-       "detalle": "Bayer Leverkusen (en contra) 8/10 · Borussia Mönchengladbach 8/10",
+       "frecuencia": 0.75,
+       "ventaja": 0.172,
+       "detalle": "Bayer Leverkusen (en contra) 7/10 · Borussia Mönchengladbach 8/10",
        "valor_mercado": 0.0,
        "posiciones": [
         5,
@@ -1461,38 +1042,174 @@
         18
        ],
        "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.466
+       "prob_aprendida": 0.467
       },
       {
-       "partido_id": 1552248,
-       "fecha": "2026-12-05T21:00",
-       "competicion": "Eredivisie",
-       "liga_id": 88,
-       "local": "Fortuna Sittard",
-       "visitante": "PEC Zwolle",
+       "partido_id": 1563306,
+       "fecha": "2026-12-05T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Portsmouth",
+       "visitante": "West Brom",
        "mercado": "Away Corners Over/Under",
        "opcion": "Over 4.5",
        "tipo": "corners",
-       "texto": "PEC Zwolle hace más de 4,5 córners",
-       "cuota": 1.8,
+       "texto": "West Brom hace más de 4,5 córners",
+       "cuota": 1.73,
        "frecuencia": 0.75,
-       "ventaja": 0.194,
-       "detalle": "Fortuna Sittard (en contra) 7/10 · PEC Zwolle 8/10",
+       "ventaja": 0.172,
+       "detalle": "Portsmouth (en contra) 7/10 · West Brom 8/10",
        "valor_mercado": 0.0,
        "posiciones": [
-        7,
-        12,
-        18
+        13,
+        4,
+        24
        ],
-       "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.428
+       "contexto": "mejor_lejos_medio",
+       "prob_aprendida": 0.441
       }
      ],
-     "cuota": 16.92
+     "cuota": 14.12
     },
     "doble": null
    },
    "estilos": {
+    "tema": {
+     "picks": [
+      {
+       "partido_id": 1563299,
+       "fecha": "2026-12-05T13:30",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Bolton",
+       "visitante": "Blackburn",
+       "mercado": "Match Winner",
+       "opcion": "Away",
+       "tipo": "resultado",
+       "texto": "Gana el Blackburn",
+       "cuota": 2.55,
+       "frecuencia": 0.6,
+       "ventaja": 0.208,
+       "detalle": "Bolton 5/10 · Blackburn 7/10",
+       "valor_mercado": -0.052,
+       "posiciones": [
+        15,
+        9,
+        24
+       ],
+       "contexto": "mejor_lejos_medio",
+       "prob_aprendida": 0.543
+      },
+      {
+       "partido_id": 1550225,
+       "fecha": "2026-12-05T20:45",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Napoli",
+       "visitante": "Lecce",
+       "mercado": "Away Corners Over/Under",
+       "opcion": "Over 3.5",
+       "tipo": "corners",
+       "texto": "Lecce hace más de 3,5 córners",
+       "cuota": 2.25,
+       "frecuencia": 0.7,
+       "ventaja": 0.256,
+       "detalle": "Napoli (en contra) 7/10 · Lecce 7/10",
+       "valor_mercado": 0.0,
+       "posiciones": [
+        8,
+        15,
+        20
+       ],
+       "contexto": "peor_lejos_medio",
+       "prob_aprendida": 0.455
+      }
+     ],
+     "cuota": 5.74,
+     "titulo": "✈️ SÁBADO DE LOS DE FUERA",
+     "tema": "fuera"
+    },
+    "liga": {
+     "picks": [
+      {
+       "partido_id": 1563308,
+       "fecha": "2026-12-05T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Stoke City",
+       "visitante": "QPR",
+       "mercado": "To Win Either Half",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Stoke City gana alguna de las dos partes",
+       "cuota": 1.8,
+       "frecuencia": 0.65,
+       "ventaja": 0.094,
+       "detalle": "Stoke City 7/10 · QPR 6/10",
+       "valor_mercado": 0.029,
+       "posiciones": [
+        5,
+        8,
+        24
+       ],
+       "contexto": "mejor_igualado_arriba",
+       "prob_aprendida": 0.629
+      },
+      {
+       "partido_id": 1563306,
+       "fecha": "2026-12-05T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Portsmouth",
+       "visitante": "West Brom",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Portsmouth–West Brom",
+       "cuota": 1.73,
+       "frecuencia": 0.65,
+       "ventaja": 0.072,
+       "detalle": "Portsmouth 6/10 · West Brom 7/10",
+       "valor_mercado": -0.028,
+       "prob_xg": 0.53,
+       "xg_esperado": 2.95,
+       "posiciones": [
+        13,
+        4,
+        24
+       ],
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.618
+      },
+      {
+       "partido_id": 1563303,
+       "fecha": "2026-12-05T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Charlton",
+       "visitante": "Birmingham",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 3.5",
+       "tipo": "corners",
+       "texto": "Charlton hace más de 3,5 córners",
+       "cuota": 1.83,
+       "frecuencia": 0.65,
+       "ventaja": 0.104,
+       "detalle": "Charlton 7/10 · Birmingham (en contra) 6/10",
+       "valor_mercado": 0.0,
+       "posiciones": [
+        16,
+        6,
+        24
+       ],
+       "contexto": "peor_lejos_medio",
+       "prob_aprendida": 0.588
+      }
+     ],
+     "cuota": 5.7,
+     "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 COMBI CHAMPIONSHIP",
+     "liga": "Championship"
+    },
     "atreve": {
      "picks": [
       {
@@ -1507,21 +1224,45 @@
        "tipo": "goles",
        "texto": "Ambos marcan en Barcelona–Celta Vigo",
        "cuota": 1.8,
-       "frecuencia": 0.7,
-       "ventaja": 0.144,
-       "detalle": "Barcelona 8/10 · Celta Vigo 6/10",
+       "frecuencia": 0.75,
+       "ventaja": 0.194,
+       "detalle": "Barcelona 9/10 · Celta Vigo 6/10",
        "valor_mercado": -0.032,
        "movimiento": -0.058,
        "cuota_inicial": 1.91,
-       "prob_xg": 0.665,
-       "xg_esperado": 3.46,
+       "prob_xg": 0.668,
+       "xg_esperado": 3.47,
        "posiciones": [
         1,
         15,
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.635
+       "prob_aprendida": 0.646
+      },
+      {
+       "partido_id": 1550224,
+       "fecha": "2026-12-05T15:00",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Monza",
+       "visitante": "Como",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 3.5",
+       "tipo": "corners",
+       "texto": "Monza hace más de 3,5 córners",
+       "cuota": 2.1,
+       "frecuencia": 0.65,
+       "ventaja": 0.174,
+       "detalle": "Monza 6/10 · Como (en contra) 7/10",
+       "valor_mercado": 0.0,
+       "posiciones": [
+        14,
+        5,
+        20
+       ],
+       "contexto": "peor_lejos_medio",
+       "prob_aprendida": 0.599
       },
       {
        "partido_id": 1575245,
@@ -1541,67 +1282,17 @@
        "valor_mercado": -0.052,
        "posiciones": [
         17,
-        13,
+        14,
         18
        ],
-       "contexto": "total_lejos_abajo",
-       "prob_aprendida": 0.628
-      },
-      {
-       "partido_id": 1552837,
-       "fecha": "2026-12-05T20:45",
-       "competicion": "Ligue 1",
-       "liga_id": 61,
-       "local": "Lens",
-       "visitante": "Le Havre",
-       "mercado": "Away Corners Over/Under",
-       "opcion": "Over 3.5",
-       "tipo": "corners",
-       "texto": "Le Havre hace más de 3,5 córners",
-       "cuota": 2.0,
-       "frecuencia": 0.7,
-       "ventaja": 0.2,
-       "detalle": "Lens (en contra) 6/10 · Le Havre 8/10",
-       "valor_mercado": 0.0,
-       "posiciones": [
-        8,
-        18,
-        18
-       ],
-       "contexto": "peor_abismo_abajo",
-       "prob_aprendida": 0.452
+       "contexto": "total_igualado_abajo",
+       "prob_aprendida": 0.637
       }
      ],
-     "cuota": 6.59
+     "cuota": 6.92
     },
     "500": {
      "picks": [
-      {
-       "partido_id": 1552251,
-       "fecha": "2026-12-05T16:30",
-       "competicion": "Eredivisie",
-       "liga_id": 88,
-       "local": "Willem II",
-       "visitante": "Feyenoord",
-       "mercado": "Total - Home",
-       "opcion": "Over 0.5",
-       "tipo": "goles",
-       "texto": "Willem II marca",
-       "cuota": 1.73,
-       "frecuencia": 0.85,
-       "ventaja": 0.272,
-       "detalle": "Willem II 8/10 · Feyenoord (en contra) 9/10",
-       "valor_mercado": 0.036,
-       "prob_xg": 0.699,
-       "xg_esperado": 3.08,
-       "posiciones": [
-        18,
-        5,
-        18
-       ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.631
-      },
       {
        "partido_id": 1575242,
        "fecha": "2026-12-05T15:30",
@@ -1624,7 +1315,7 @@
         18
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.658
+       "prob_aprendida": 0.673
       },
       {
        "partido_id": 1570476,
@@ -1638,21 +1329,45 @@
        "tipo": "goles",
        "texto": "Ambos marcan en Barcelona–Celta Vigo",
        "cuota": 1.8,
-       "frecuencia": 0.7,
-       "ventaja": 0.144,
-       "detalle": "Barcelona 8/10 · Celta Vigo 6/10",
+       "frecuencia": 0.75,
+       "ventaja": 0.194,
+       "detalle": "Barcelona 9/10 · Celta Vigo 6/10",
        "valor_mercado": -0.032,
        "movimiento": -0.058,
        "cuota_inicial": 1.91,
-       "prob_xg": 0.665,
-       "xg_esperado": 3.46,
+       "prob_xg": 0.668,
+       "xg_esperado": 3.47,
        "posiciones": [
         1,
         15,
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.635
+       "prob_aprendida": 0.646
+      },
+      {
+       "partido_id": 1563308,
+       "fecha": "2026-12-05T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Stoke City",
+       "visitante": "QPR",
+       "mercado": "To Win Either Half",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Stoke City gana alguna de las dos partes",
+       "cuota": 1.8,
+       "frecuencia": 0.65,
+       "ventaja": 0.094,
+       "detalle": "Stoke City 7/10 · QPR 6/10",
+       "valor_mercado": 0.029,
+       "posiciones": [
+        5,
+        8,
+        24
+       ],
+       "contexto": "mejor_igualado_arriba",
+       "prob_aprendida": 0.629
       },
       {
        "partido_id": 1575240,
@@ -1666,17 +1381,43 @@
        "tipo": "resultado",
        "texto": "Gana el RB Leipzig",
        "cuota": 1.57,
-       "frecuencia": 0.7,
-       "ventaja": 0.063,
-       "detalle": "RB Leipzig 7/10 · FSV Mainz 05 7/10",
+       "frecuencia": 0.65,
+       "ventaja": 0.013,
+       "detalle": "RB Leipzig 6/10 · FSV Mainz 05 7/10",
        "valor_mercado": 0.006,
        "posiciones": [
         4,
-        11,
+        12,
         18
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.647
+       "prob_aprendida": 0.658
+      },
+      {
+       "partido_id": 1550224,
+       "fecha": "2026-12-05T15:00",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Monza",
+       "visitante": "Como",
+       "mercado": "Total - Home",
+       "opcion": "Over 0.5",
+       "tipo": "goles",
+       "texto": "Monza marca",
+       "cuota": 1.44,
+       "frecuencia": 0.7,
+       "ventaja": 0.006,
+       "detalle": "Monza 8/10 · Como (en contra) 6/10",
+       "valor_mercado": -0.04,
+       "prob_xg": 0.667,
+       "xg_esperado": 2.97,
+       "posiciones": [
+        14,
+        5,
+        20
+       ],
+       "contexto": "peor_lejos_medio",
+       "prob_aprendida": 0.698
       },
       {
        "partido_id": 1575245,
@@ -1696,11 +1437,11 @@
        "valor_mercado": -0.052,
        "posiciones": [
         17,
-        13,
+        14,
         18
        ],
-       "contexto": "total_lejos_abajo",
-       "prob_aprendida": 0.628
+       "contexto": "total_igualado_abajo",
+       "prob_aprendida": 0.637
       },
       {
        "partido_id": 1570479,
@@ -1720,11 +1461,11 @@
        "valor_mercado": -0.034,
        "posiciones": [
         6,
-        12,
+        13,
         20
        ],
        "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.625
+       "prob_aprendida": 0.635
       },
       {
        "partido_id": 1552838,
@@ -1738,71 +1479,93 @@
        "tipo": "goles",
        "texto": "Ambos marcan en Lille–Auxerre",
        "cuota": 1.95,
-       "frecuencia": 0.7,
-       "ventaja": 0.187,
-       "detalle": "Lille 6/10 · Auxerre 8/10",
+       "frecuencia": 0.65,
+       "ventaja": 0.137,
+       "detalle": "Lille 6/10 · Auxerre 7/10",
        "valor_mercado": 0.037,
-       "prob_xg": 0.524,
+       "prob_xg": 0.521,
        "xg_esperado": 2.6,
        "posiciones": [
-        4,
-        15,
+        5,
+        16,
         18
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.558
+       "prob_aprendida": 0.567
       },
       {
-       "partido_id": 1552837,
-       "fecha": "2026-12-05T20:45",
-       "competicion": "Ligue 1",
-       "liga_id": 61,
-       "local": "Lens",
-       "visitante": "Le Havre",
+       "partido_id": 1563306,
+       "fecha": "2026-12-05T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Portsmouth",
+       "visitante": "West Brom",
        "mercado": "Both Teams Score",
        "opcion": "Yes",
        "tipo": "goles",
-       "texto": "Ambos marcan en Lens–Le Havre",
-       "cuota": 1.75,
-       "frecuencia": 0.7,
-       "ventaja": 0.129,
-       "detalle": "Lens 7/10 · Le Havre 7/10",
-       "valor_mercado": 0.036,
-       "movimiento": 0.029,
-       "cuota_inicial": 1.7,
-       "prob_xg": 0.697,
-       "xg_esperado": 3.63,
+       "texto": "Ambos marcan en Portsmouth–West Brom",
+       "cuota": 1.73,
+       "frecuencia": 0.65,
+       "ventaja": 0.072,
+       "detalle": "Portsmouth 6/10 · West Brom 7/10",
+       "valor_mercado": -0.028,
+       "prob_xg": 0.53,
+       "xg_esperado": 2.95,
        "posiciones": [
-        8,
-        18,
-        18
+        13,
+        4,
+        24
        ],
-       "contexto": "total_abismo_abajo",
-       "prob_aprendida": 0.583
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.618
       },
       {
-       "partido_id": 1557500,
-       "fecha": "2026-12-05T13:30",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Chelsea",
-       "visitante": "Liverpool",
-       "mercado": "Match Winner",
-       "opcion": "Away",
-       "tipo": "resultado",
-       "texto": "Gana el Liverpool",
-       "cuota": 2.0,
-       "frecuencia": 0.6,
-       "ventaja": 0.1,
-       "detalle": "Chelsea 5/10 · Liverpool 7/10",
-       "valor_mercado": -0.048,
+       "partido_id": 1563303,
+       "fecha": "2026-12-05T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Charlton",
+       "visitante": "Birmingham",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 3.5",
+       "tipo": "corners",
+       "texto": "Charlton hace más de 3,5 córners",
+       "cuota": 1.83,
+       "frecuencia": 0.65,
+       "ventaja": 0.104,
+       "detalle": "Charlton 7/10 · Birmingham (en contra) 6/10",
+       "valor_mercado": 0.0,
+       "posiciones": [
+        16,
+        6,
+        24
+       ],
+       "contexto": "peor_lejos_medio",
+       "prob_aprendida": 0.588
+      },
+      {
+       "partido_id": 1575244,
+       "fecha": "2026-12-05T15:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "FC Augsburg",
+       "visitante": "1. FC Köln",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "FC Augsburg hace más de 4,5 córners",
+       "cuota": 1.73,
+       "frecuencia": 0.65,
+       "ventaja": 0.072,
+       "detalle": "FC Augsburg 6/10 · 1. FC Köln (en contra) 7/10",
+       "valor_mercado": 0.036,
        "posiciones": [
         8,
-        4,
-        20
+        10,
+        18
        ],
-       "contexto": "mejor_igualado_arriba",
-       "prob_aprendida": 0.516
+       "contexto": "mejor_igualado_medio",
+       "prob_aprendida": 0.564
       },
       {
        "partido_id": 1552248,
@@ -1816,9 +1579,9 @@
        "tipo": "corners",
        "texto": "Más de 9,5 córners en Fortuna Sittard–PEC Zwolle",
        "cuota": 1.67,
-       "frecuencia": 0.7,
-       "ventaja": 0.101,
-       "detalle": "Fortuna Sittard 6/10 · PEC Zwolle 8/10",
+       "frecuencia": 0.75,
+       "ventaja": 0.151,
+       "detalle": "Fortuna Sittard 7/10 · PEC Zwolle 8/10",
        "valor_mercado": 0.0,
        "posiciones": [
         7,
@@ -1826,34 +1589,10 @@
         18
        ],
        "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.502
-      },
-      {
-       "partido_id": 1575241,
-       "fecha": "2026-12-05T15:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "Bayer Leverkusen",
-       "visitante": "Borussia Mönchengladbach",
-       "mercado": "Away Corners Over/Under",
-       "opcion": "Over 2.5",
-       "tipo": "corners",
-       "texto": "Borussia Mönchengladbach hace más de 2,5 córners",
-       "cuota": 1.73,
-       "frecuencia": 0.8,
-       "ventaja": 0.222,
-       "detalle": "Bayer Leverkusen (en contra) 8/10 · Borussia Mönchengladbach 8/10",
-       "valor_mercado": 0.0,
-       "posiciones": [
-        5,
-        18,
-        18
-       ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.466
+       "prob_aprendida": 0.51
       }
      ],
-     "cuota": 479.16
+     "cuota": 649.38
     }
    },
    "combis_partido": []
@@ -1882,7 +1621,7 @@
       20
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.726
+     "prob_aprendida": 0.746
     },
     {
      "partido_id": 1550223,
@@ -1906,7 +1645,7 @@
       20
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.69
+     "prob_aprendida": 0.709
     },
     {
      "partido_id": 1550223,
@@ -1932,7 +1671,7 @@
       20
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.63
+     "prob_aprendida": 0.649
     },
     {
      "partido_id": 1550223,
@@ -1956,7 +1695,7 @@
       20
      ],
      "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.599
+     "prob_aprendida": 0.607
     }
    ],
    "mejores_por_partido": [
@@ -1982,7 +1721,7 @@
       20
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.726
+     "prob_aprendida": 0.746
     }
    ],
    "combis": {
@@ -2016,7 +1755,7 @@
         20
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.726
+       "prob_aprendida": 0.746
       },
       {
        "partido_id": 1550221,
@@ -2040,7 +1779,7 @@
         20
        ],
        "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.624
+       "prob_aprendida": 0.639
       },
       {
        "partido_id": 1550217,
@@ -2060,11 +1799,11 @@
        "valor_mercado": -0.021,
        "posiciones": [
         4,
-        18,
+        19,
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.616
+       "prob_aprendida": 0.628
       }
      ],
      "cuota": 4.56,
@@ -2095,7 +1834,7 @@
         20
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.69
+       "prob_aprendida": 0.709
       },
       {
        "partido_id": 1570474,
@@ -2119,36 +1858,34 @@
         20
        ],
        "contexto": "total_igualado_arriba",
-       "prob_aprendida": 0.626
+       "prob_aprendida": 0.636
       },
       {
-       "partido_id": 1550217,
-       "fecha": "2026-12-06T20:45",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "AC Milan",
-       "visitante": "Parma",
-       "mercado": "Total - Away",
-       "opcion": "Over 0.5",
-       "tipo": "goles",
-       "texto": "Parma marca",
-       "cuota": 2.0,
-       "frecuencia": 0.7,
-       "ventaja": 0.2,
-       "detalle": "AC Milan (en contra) 8/10 · Parma 6/10",
-       "valor_mercado": -0.061,
-       "prob_xg": 0.766,
-       "xg_esperado": 3.4,
+       "partido_id": 1575246,
+       "fecha": "2026-12-06T15:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "FC Schalke 04",
+       "visitante": "Borussia Dortmund",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 3.5",
+       "tipo": "corners",
+       "texto": "FC Schalke 04 hace más de 3,5 córners",
+       "cuota": 1.83,
+       "frecuencia": 0.75,
+       "ventaja": 0.204,
+       "detalle": "FC Schalke 04 7/10 · Borussia Dortmund (en contra) 8/10",
+       "valor_mercado": 0.04,
        "posiciones": [
-        4,
-        18,
-        20
+        16,
+        1,
+        18
        ],
        "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.573
+       "prob_aprendida": 0.585
       }
      ],
-     "cuota": 6.33
+     "cuota": 5.79
     }
    },
    "combis_partido": []
