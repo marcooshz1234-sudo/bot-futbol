@@ -1,6 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-08-combi-multi|1575216|Match Winner|Home|Vincenzo Grifo",
   "clave|2026-11-08-combi-multi|1575538|Total - Home|Over 0.5|Eddy Doue",
   "clave|2026-11-08-combi-multi|1575541|Total - Home|Over 0.5|Tamás Nikitscher",
   "clave|2026-11-08-combi-partido-1550193|1550193|Away Player Shots|Gustav Isaksen - 2|M. Zaccagni",
@@ -445,6 +444,7 @@
   "clave|2026-11-29-estrella-1575230|1575230|Away Player Shots|Jarell Quansah - 1|M. Tillman",
   "clave|2026-11-29-estrella-1575230|1575230|Away Player Shots|Patrik Schick - 2|M. Tillman",
   "clave|2026-11-29-ganadores-laliga|1570465|Match Winner|Away|Fermín",
+  "clave|2026-11-29-ganadores-laliga|1570471|Match Winner|Home|Mikel Oyarzabal",
   "clave|2026-11-29-ganadores-laliga|1570472|Match Winner|Home|A. Danjuma",
   "clave|2026-11-29-ganadores-premier|1557477|Match Winner|Home|Declan Rice",
   "clave|2026-11-29-ganadores-premier|1557477|Match Winner|Home|Viktor Gyökeres",
@@ -7249,10 +7249,150 @@
    }
   },
   "1570471": {
-   "hora": "2026-11-29T20:26:55.223211+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-29T20:37:21.197969+01:00",
+   "xi": [
+    "Álex Remiro",
+    "J. Aramburu",
+    "Jon Martín",
+    "M. Sarr",
+    "Sergio Gómez",
+    "T. Kubo",
+    "Jon Gorrotxategi",
+    "Carlos Soler",
+    "Gonçalo Guedes",
+    "L. Sučić",
+    "O. Óskarsson",
+    "O. Vlachodimos",
+    "Juan Iglesias",
+    "Andrés Castrín",
+    "Kike Salas",
+    "G. Suazo",
+    "L. Agoumé",
+    "Y. Fofana",
+    "R. Vargas",
+    "Jon Guridi",
+    "Félix Correia",
+    "L. Stassin"
+   ],
+   "banquillo": [
+    "Héctor Fort",
+    "A. Zakharyan",
+    "K. Kita",
+    "A. Lebarbier",
+    "Pablo Marín",
+    "Unai Marrero",
+    "Aihen Muñoz",
+    "J. Ochieng",
+    "Mikel Oyarzabal",
+    "Jon Pacheco",
+    "Beñat Turrientes",
+    "Dani Díaz",
+    "R. Ure",
+    "Fran González",
+    "Marc Scuri Martí",
+    "A. Sangante",
+    "Isaac",
+    "Peque Fernández",
+    "G. Kochorashvili",
+    "C. Ejuke",
+    "Julio Díaz del Romo",
+    "Fábio Cardoso",
+    "Manu Bueno"
+   ],
+   "equipos": {
+    "548": [
+     {
+      "n": "Álex Remiro",
+      "pos": "G"
+     },
+     {
+      "n": "J. Aramburu",
+      "pos": "D"
+     },
+     {
+      "n": "Jon Martín",
+      "pos": "D"
+     },
+     {
+      "n": "M. Sarr",
+      "pos": "D"
+     },
+     {
+      "n": "Sergio Gómez",
+      "pos": "D"
+     },
+     {
+      "n": "T. Kubo",
+      "pos": "M"
+     },
+     {
+      "n": "Jon Gorrotxategi",
+      "pos": "M"
+     },
+     {
+      "n": "Carlos Soler",
+      "pos": "M"
+     },
+     {
+      "n": "Gonçalo Guedes",
+      "pos": "M"
+     },
+     {
+      "n": "L. Sučić",
+      "pos": "F"
+     },
+     {
+      "n": "O. Óskarsson",
+      "pos": "F"
+     }
+    ],
+    "536": [
+     {
+      "n": "O. Vlachodimos",
+      "pos": "G"
+     },
+     {
+      "n": "Juan Iglesias",
+      "pos": "D"
+     },
+     {
+      "n": "Andrés Castrín",
+      "pos": "D"
+     },
+     {
+      "n": "Kike Salas",
+      "pos": "D"
+     },
+     {
+      "n": "G. Suazo",
+      "pos": "D"
+     },
+     {
+      "n": "L. Agoumé",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Fofana",
+      "pos": "M"
+     },
+     {
+      "n": "R. Vargas",
+      "pos": "M"
+     },
+     {
+      "n": "Jon Guridi",
+      "pos": "M"
+     },
+     {
+      "n": "Félix Correia",
+      "pos": "M"
+     },
+     {
+      "n": "L. Stassin",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
