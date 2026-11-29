@@ -71,18 +71,7 @@
    "justa": 1.77,
    "ev": 0.016,
    "fuente": "las otras casas",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Lyon",
-   "visitante": "Monaco",
-   "inicio": "2026-11-29T20:45",
-   "texto": "Ambos marcan en Lyon–Monaco",
-   "cuota": 1.67,
-   "justa": 1.68,
-   "ev": -0.007,
-   "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Almeria",
@@ -93,18 +82,7 @@
    "justa": 1.93,
    "ev": -0.009,
    "fuente": "las otras casas",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Lyon",
-   "visitante": "Monaco",
-   "inicio": "2026-11-29T20:45",
-   "texto": "Lyon marca 2 o más",
-   "cuota": 2.1,
-   "justa": 2.14,
-   "ev": -0.018,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Almeria",
@@ -115,11 +93,11 @@
    "justa": 1.6,
    "ev": -0.018,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-11-29T18:52",
+  "hora": "2026-11-29T19:22",
   "revisadas": 0,
   "mejor": null
  },
