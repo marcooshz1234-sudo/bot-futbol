@@ -11795,35 +11795,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16498",
-   "fecha": "2026-11-20T02:04",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-20T02:20"
-  },
-  {
-   "id": "-1001393609245/16500",
-   "fecha": "2026-11-20T04:09",
-   "texto": "✅🏀✅🏀✅🏀✅🏀✅🏀✅",
-   "foto": false,
-   "visto": "2026-11-20T04:17"
-  },
-  {
-   "id": "-1001393609245/16502",
-   "fecha": "2026-11-20T04:32",
-   "texto": "✅🏀✅🏀✅🏀✅🏀✅🏀✅",
-   "foto": false,
-   "visto": "2026-11-20T04:41"
-  },
-  {
-   "id": "-1001393609245/16501",
-   "fecha": "2026-11-20T04:32",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-20T04:41",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16501.jpg"
-  },
-  {
    "id": "-1001393609245/16504",
    "fecha": "2026-11-20T04:35",
    "texto": "MIS ÚLTIMAS APUESTAS 13/14 ✅",
@@ -13281,6 +13252,36 @@
    "foto": true,
    "visto": "2026-11-29T03:51",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16702.jpg"
+  },
+  {
+   "id": "-1001393609245/16703",
+   "fecha": "2026-11-29T04:55",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T04:58",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16703.jpg"
+  },
+  {
+   "id": "-1001393609245/16706",
+   "fecha": "2026-11-29T04:56",
+   "texto": "VALENCIA VS OSASUNA 🇪🇸🇪🇸",
+   "foto": false,
+   "visto": "2026-11-29T04:58"
+  },
+  {
+   "id": "-1001393609245/16705",
+   "fecha": "2026-11-29T04:56",
+   "texto": "23/23 EDICIONES EN NOVIEMBRE ✅",
+   "foto": false,
+   "visto": "2026-11-29T04:58"
+  },
+  {
+   "id": "-1001393609245/16704",
+   "fecha": "2026-11-29T04:56",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T04:58",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16704.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
