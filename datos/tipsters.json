@@ -5536,7 +5536,12 @@
    "liga": "Premier League",
    "cuota_bet365": 1.7,
    "prob_cuota": 0.513
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   1,
+   1
+  ]
  },
  {
   "tipster": "Tipster Pérez",
@@ -5555,7 +5560,12 @@
    "El Depor en casa ante un rival superior tendrá que defender mucho y verá alguna amarilla casi seguro",
    "Con Riazor detrás buscará llegar arriba y sacar algún córner"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570465,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.602
+  }
  },
  {
   "tipster": "MAX ANALISTA",
@@ -5573,7 +5583,13 @@
    "El Barça suele salir fuerte y marca pronto fuera de casa",
    "Mucha diferencia de plantilla para ir por delante al descanso"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570465,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.5,
+   "prob_cuota": 0.625
+  }
  },
  {
   "tipster": "TipsPro",
@@ -5591,7 +5607,13 @@
    "Dos ataques de primer nivel que generan ocasiones contra cualquiera",
    "En un partido grande ninguno se va a encerrar del todo"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1557477,
+  "analisis": {
+   "liga": "Premier League",
+   "cuota_bet365": 1.57,
+   "prob_cuota": 0.641
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -5611,6 +5633,31 @@
    "El Barça mete muchos goles fuera y suele hacerlo en las dos partes",
    "Quagliata tendrá que frenar a Lamine, así que lo normal es que haga faltas"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570465,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.143
+  }
+ },
+ {
+  "tipster": "ENZO TIPSTER🇦🇷",
+  "fuente": "-1002819019921/6944",
+  "dia": "2026-11-29",
+  "local": "Sassuolo",
+  "visitante": "Napoli",
+  "partido_id": 1550213,
+  "texto": "Gana el Napoli",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 2.0,
+  "stake": 2,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Serie A",
+   "cuota_bet365": 1.75,
+   "prob_cuota": 0.5
+  }
  }
 ]
