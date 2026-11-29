@@ -4160,11 +4160,11 @@
     "total": 25,
     "cuentas": {
       "verde": 0,
-      "rojo": 4,
-      "pendiente": 18,
-      "sin_datos": 3,
+      "rojo": 5,
+      "pendiente": 20,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 21
+      "sin_resolver": 20
     },
     "combis": [
       {
@@ -4188,7 +4188,7 @@
       {
         "id": "2026-11-29-ganadores-premier",
         "titulo": "🏆 PREMIER LEAGUE - GANADORES",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -4236,7 +4236,7 @@
       {
         "id": "2026-11-29-loca-th-0920-lista-corners",
         "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": null
       },
       {
@@ -4254,7 +4254,7 @@
       {
         "id": "2026-11-29-escalera",
         "titulo": "🪜 Reto escalera · Día 2/7",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": null
       },
       {
@@ -4319,10 +4319,10 @@
       }
     ],
     "picks": {
-      "verde": 0,
-      "rojo": 5,
+      "verde": 2,
+      "rojo": 6,
       "total": 79
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 4 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n❌ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆\n❔ 🏆 PREMIER LEAGUE - GANADORES · faltan datos\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38 · pendiente\n⏳ ⏰ TODO A LAS 15:05 ⏰ · 4,57 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 12,27 · pendiente\n❌ 💥 COMBI UDINESE – FIORENTINA 💥 · 4,34\n⏳ 🎰 COMBI x52,07 🎰 · 52,07 · pendiente\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n⏳ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs FC AUGSBURG 🎯 · 17,82 · pendiente\n⏳ Deportivo La Coruna marca · 1,50 · pendiente\n❔ 🪜 Reto escalera · Día 2/7 · faltan datos\n⏳ 💥 COMBI CRYSTAL PALACE – HULL CITY 💥 · 3,64 · pendiente\n⏳ Osasuna marca · 1,50 · pendiente\n⏳ Gana el Brighton · 1,55 · pendiente\n⏳ 🔥 COMBI ARSENAL – MANCHESTER CITY 🔥 · 9,53 · pendiente\n⏳ AS Roma marca 3 o más · 1,67 · pendiente\n⏳ Combi de 3 picks · pendiente\n⏳ 💥 COMBI CELTA VIGO – VILLARREAL 💥 · 5,92 · pendiente\n⏳ Más de 2,5 goles · 1,50 · pendiente\n⏳ 🚨 COMBI 1899 HOFFENHEIM – FC AUGSBURG 🚨 · 8,81 · pendiente\n⏳ Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg · 1,44 · pendiente\n\n✅ 0 acertadas · ❌ 4 falladas · ⏳ 21 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 5 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n❌ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38 · pendiente\n⏳ ⏰ TODO A LAS 15:05 ⏰ · 4,57 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 12,27 · pendiente\n❌ 💥 COMBI UDINESE – FIORENTINA 💥 · 4,34\n⏳ 🎰 COMBI x52,07 🎰 · 52,07 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs FC AUGSBURG 🎯 · 17,82 · pendiente\n⏳ Deportivo La Coruna marca · 1,50 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ 💥 COMBI CRYSTAL PALACE – HULL CITY 💥 · 3,64 · pendiente\n⏳ Osasuna marca · 1,50 · pendiente\n⏳ Gana el Brighton · 1,55 · pendiente\n⏳ 🔥 COMBI ARSENAL – MANCHESTER CITY 🔥 · 9,53 · pendiente\n⏳ AS Roma marca 3 o más · 1,67 · pendiente\n⏳ Combi de 3 picks · pendiente\n⏳ 💥 COMBI CELTA VIGO – VILLARREAL 💥 · 5,92 · pendiente\n⏳ Más de 2,5 goles · 1,50 · pendiente\n⏳ 🚨 COMBI 1899 HOFFENHEIM – FC AUGSBURG 🚨 · 8,81 · pendiente\n⏳ Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg · 1,44 · pendiente\n\n✅ 0 acertadas · ❌ 5 falladas · ⏳ 20 sin resolver"
   }
 }
