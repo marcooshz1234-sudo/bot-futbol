@@ -18953,10 +18953,10 @@
     ],
     "cuotas": [
       2.2,
-      3.8,
+      3.9,
       2.3,
       1.91,
-      2.62,
+      2.5,
       2.0,
       2.62
     ],
@@ -18969,7 +18969,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-11-29T18:14"
   },
   {
     "id": "2026-11-29-loca-th-2020-x100",
