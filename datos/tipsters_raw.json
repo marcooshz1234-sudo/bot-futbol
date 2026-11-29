@@ -1245,14 +1245,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47400",
-   "fecha": "2026-11-21T23:14",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-21T23:50",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47400.jpg"
-  },
-  {
    "id": "-1001468963672/47402",
    "fecha": "2026-11-21T23:16",
    "texto": "✅ Premium del Fin de Semana\nMañana continuamos, aquí tenéis una foto que me han obligado, típica que te obliga tu novia, en fin. Fin de semana de POST-PARÓN selecciones.",
@@ -2728,6 +2720,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-11-29T11:28"
+  },
+  {
+   "id": "-1001468963672/47616",
+   "fecha": "2026-11-29T12:51",
+   "texto": "📨 30 votos más y os digo mi VOTO y apuesta gratuita.",
+   "foto": false,
+   "visto": "2026-11-29T12:54"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -10296,22 +10295,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/44939",
-   "fecha": "2026-11-10T11:19",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-10T16:47",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_44939.jpg"
-  },
-  {
-   "id": "-1001299202120/44943",
-   "fecha": "2026-11-10T12:48",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-10T16:47",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_44943.jpg"
-  },
-  {
    "id": "-1001299202120/44942",
    "fecha": "2026-11-10T12:48",
    "texto": "😍 COMBI LOCURA TIPS ❤️ cuota 19\n\n⚽️ INSIDER  🍀 +2.5 Trival Valderas - Lega\n⚽️ @tipsanalistas\n🎾 @tipsanalistastenis\n🏀 @analistasnba\n🏀 MisterBasquet\n⚽️ TipsPro \n🎾 Insidertenis\n\nNos juntamos todos para vivir esta locura",
@@ -11788,6 +11771,21 @@
    "foto": true,
    "visto": "2026-11-29T11:28",
    "foto_ruta": "datos/tipsters_fotos/INSIDER_45154.jpg"
+  },
+  {
+   "id": "-1001299202120/45157",
+   "fecha": "2026-11-29T12:46",
+   "texto": "Vamos con otra 🔥🔥 está en directo \nEstoy siguiendo todo , Domingo caliente 😬",
+   "foto": false,
+   "visto": "2026-11-29T12:54"
+  },
+  {
+   "id": "-1001299202120/45156",
+   "fecha": "2026-11-29T12:46",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T12:54",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45156.jpg"
   }
  ],
  "PABLO ANALISTA": [
@@ -16259,22 +16257,6 @@
  ],
  "STAKE REAL | JB APUESTAS": [
   {
-   "id": "-1001938149766/12964",
-   "fecha": "2026-11-23T01:51",
-   "texto": "🔴Vamos con esta apuesta en LIVE",
-   "foto": true,
-   "visto": "2026-11-23T02:01",
-   "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_12964.jpg"
-  },
-  {
-   "id": "-1001938149766/12966",
-   "fecha": "2026-11-23T14:01",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-23T14:02",
-   "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_12966.jpg"
-  },
-  {
    "id": "-1001938149766/12965",
    "fecha": "2026-11-23T14:01",
    "texto": "✅",
@@ -17757,6 +17739,21 @@
    "foto": true,
    "visto": "2026-11-29T10:20",
    "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13164.jpg"
+  },
+  {
+   "id": "-1001938149766/13165",
+   "fecha": "2026-11-29T12:49",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-29T12:54",
+   "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13165.jpg"
+  },
+  {
+   "id": "-1001938149766/13166",
+   "fecha": "2026-11-29T12:50",
+   "texto": "👆 Todo listo para el día de hoy queréis otra oferta BLACKFRIDAY?",
+   "foto": false,
+   "visto": "2026-11-29T12:54"
   }
  ],
  "ENZO TIPSTER🇦🇷": [
