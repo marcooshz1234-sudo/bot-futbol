@@ -1,7 +1,7 @@
 # Estac Troyes – Lyon
 **Ligue 1** · Regular Season - 13 · 06/12/2026 15:00 (hora España) · Stade de l'Aube
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
 _Actualizadas: 28/11 21:02_
@@ -51,52 +51,52 @@ _Actualizadas: 28/11 21:02_
 ## Estadísticas de equipo
 | | Estac Troyes (total) | Estac Troyes en casa | Lyon (total) | Lyon fuera |
 |---|---|---|---|---|
-| Partidos analizados | 11 | 6 | 20 | 11 |
-| Forma (últimos 5) | VDVED | VVDDD | EVDEV | VDEDD |
-| Balance | 3V 2E 6D | 2V 1E 3D | 9V 5E 6D | 3V 3E 5D |
-| Goles a favor / partido | 0,91 | 1,33 | 1,40 | 0,82 |
-| Goles en contra / partido | 1,64 | 2,00 | 1,05 | 1,27 |
-| Goles a favor 1ª parte | 0,55 | 0,67 | 0,75 | 0,45 |
-| Goles a favor 2ª parte | 0,36 | 0,67 | 0,65 | 0,36 |
-| Goles en contra 1ª parte | 0,73 | 0,83 | 0,40 | 0,36 |
-| Goles en contra 2ª parte | 0,91 | 1,17 | 0,65 | 0,91 |
-| Más de 1,5 goles | 73% | 83% | 85% | 82% |
-| Más de 2,5 goles | 36% | 50% | 50% | 36% |
-| Más de 3,5 goles | 27% | 50% | 15% | 0% |
-| Ambos marcan | 36% | 50% | 50% | 45% |
-| Portería a cero | 27% | 33% | 35% | 27% |
-| Se queda sin marcar | 55% | 33% | 25% | 36% |
-| xG a favor | 1,36 | 1,73 | 1,38 | 0,82 |
-| xG en contra | 1,47 | 1,39 | 1,28 | 1,49 |
-| Tiros / partido | 13,6 | 16,0 | 13,1 | 10,2 |
-| Tiros a puerta / partido | 3,6 | 5,2 | 5,2 | 4,3 |
-| Tiros recibidos | 10,8 | 9,5 | 12,3 | 13,5 |
-| Tiros a puerta recibidos | 4,2 | 3,5 | 4,5 | 5,4 |
-| Posesión media % | 38 | 42 | 53 | 50 |
-| Córners a favor | 5,8 | 6,7 | 5,3 | 5,4 |
-| Córners en contra | 2,5 | 1,8 | 5,5 | 5,7 |
-| Córners a favor 1ª parte | 2,8 | 3,0 | 2,6 | 2,2 |
-| Córners a favor 2ª parte | 3,0 | 3,7 | 2,7 | 3,2 |
-| Córners totales del partido | 8,3 | 8,5 | 10,8 | 11,1 |
-| Córners totales 1ª parte | 4,5 | 4,5 | 5,6 | 5,6 |
+| Partidos analizados | 12 | 6 | 20 | 11 |
+| Forma (últimos 5) | DVDVE | VVDDD | EVDEV | VDEDD |
+| Balance | 3V 2E 7D | 2V 1E 3D | 9V 5E 6D | 3V 3E 5D |
+| Goles a favor / partido | 0,92 | 1,33 | 1,40 | 0,82 |
+| Goles en contra / partido | 1,83 | 2,00 | 1,05 | 1,27 |
+| Goles a favor 1ª parte | 0,58 | 0,67 | 0,75 | 0,45 |
+| Goles a favor 2ª parte | 0,33 | 0,67 | 0,65 | 0,36 |
+| Goles en contra 1ª parte | 0,83 | 0,83 | 0,40 | 0,36 |
+| Goles en contra 2ª parte | 1,00 | 1,17 | 0,65 | 0,91 |
+| Más de 1,5 goles | 75% | 83% | 85% | 82% |
+| Más de 2,5 goles | 42% | 50% | 50% | 36% |
+| Más de 3,5 goles | 33% | 50% | 15% | 0% |
+| Ambos marcan | 42% | 50% | 50% | 45% |
+| Portería a cero | 25% | 33% | 35% | 27% |
+| Se queda sin marcar | 50% | 33% | 25% | 36% |
+| xG a favor | 1,33 | 1,73 | 1,38 | 0,82 |
+| xG en contra | 1,59 | 1,39 | 1,28 | 1,49 |
+| Tiros / partido | 13,5 | 16,0 | 13,1 | 10,2 |
+| Tiros a puerta / partido | 3,5 | 5,2 | 5,2 | 4,3 |
+| Tiros recibidos | 11,3 | 9,5 | 12,3 | 13,5 |
+| Tiros a puerta recibidos | 4,4 | 3,5 | 4,5 | 5,4 |
+| Posesión media % | 39 | 42 | 53 | 50 |
+| Córners a favor | 5,9 | 6,7 | 5,3 | 5,4 |
+| Córners en contra | 2,8 | 1,8 | 5,5 | 5,7 |
+| Córners a favor 1ª parte | 3,0 | 3,0 | 2,6 | 2,2 |
+| Córners a favor 2ª parte | 2,9 | 3,7 | 2,7 | 3,2 |
+| Córners totales del partido | 8,8 | 8,5 | 10,8 | 11,1 |
+| Córners totales 1ª parte | 5,0 | 4,5 | 5,6 | 5,6 |
 | Córners totales 2ª parte | 3,8 | 4,0 | 5,2 | 5,5 |
-| Más de 8,5 córners | 36% | 50% | 75% | 82% |
-| Más de 9,5 córners | 27% | 33% | 70% | 73% |
-| Más de 10,5 córners | 18% | 17% | 55% | 64% |
-| Faltas cometidas | 12,9 | 12,5 | 11,2 | 11,3 |
-| Faltas recibidas | 13,9 | 15,7 | 13,8 | 14,8 |
-| Amarillas propias | 1,8 | 2,3 | 1,3 | 1,5 |
-| Amarillas del rival | 2,1 | 2,0 | 1,9 | 1,5 |
+| Más de 8,5 córners | 42% | 50% | 75% | 82% |
+| Más de 9,5 córners | 33% | 33% | 70% | 73% |
+| Más de 10,5 córners | 25% | 17% | 55% | 64% |
+| Faltas cometidas | 12,6 | 12,5 | 11,2 | 11,3 |
+| Faltas recibidas | 13,8 | 15,7 | 13,8 | 14,8 |
+| Amarillas propias | 1,7 | 2,3 | 1,3 | 1,5 |
+| Amarillas del rival | 2,0 | 2,0 | 1,9 | 1,5 |
 | Rojas / partido | 0,00 | 0,00 | 0,05 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Estac Troyes | Recibe Estac Troyes | Tarjetas Estac Troyes | Goles Lyon | Recibe Lyon | Tarjetas Lyon |
 |---|---|---|---|---|---|---|
-| 1-15' | 1 | 2 | 0 | 3 | 0 | 1 |
-| 16-30' | 3 | 1 | 2 | 4 | 5 | 2 |
-| 31-45' | 2 | 5 | 5 | 8 | 3 | 4 |
+| 1-15' | 1 | 3 | 0 | 3 | 0 | 1 |
+| 16-30' | 4 | 1 | 2 | 4 | 5 | 2 |
+| 31-45' | 2 | 6 | 5 | 8 | 3 | 4 |
 | 46-60' | 0 | 5 | 3 | 3 | 3 | 6 |
-| 61-75' | 2 | 0 | 3 | 4 | 5 | 5 |
+| 61-75' | 2 | 2 | 3 | 4 | 5 | 5 |
 | 76-90' | 2 | 5 | 7 | 6 | 5 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -115,34 +115,34 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Estac Troyes
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-28 | Ligue 1 | Nice 4-1 Estac Troyes | fuera | 7-7 | 12 (2) - 17 (7) | 0-1 |
 | 2026-11-20 | Ligue 1 | Estac Troyes 3-1 Le Havre | casa | 7-0 | 19 (7) - 7 (2) | 2-3 |
 | 2026-11-07 | Ligue 1 | Paris Saint Germain 1-0 Estac Troyes | fuera | 1-6 | 8 (3) - 15 (7) | 2-1 |
 | 2026-10-31 | Ligue 1 | Estac Troyes 2-0 Le Mans | casa | 4-2 | 14 (8) - 3 (1) | 3-4 |
 | 2026-10-25 | Ligue 1 | Toulouse 0-0 Estac Troyes | fuera | 2-4 | 8 (0) - 7 (3) | 2-6 |
 | 2026-10-17 | Ligue 1 | Estac Troyes 1-3 Lens | casa | 6-4 | 12 (5) - 13 (3) | 2-2 |
-| 2026-10-11 | Ligue 1 | Estac Troyes 0-2 Marseille | casa | 6-3 | 15 (3) - 5 (2) | 4-1 |
 
 ## Jugadores de Estac Troyes
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| A. Monfray | D | 11 | 990 | 0 | 0 | 7 | 0,6 | 2 | 0,2 | 5 | 7 | 0,6 | 0 | 0 |
-| M. Diop | M | 11 | 909 | 1 | 0 | 11 | 1,0 | 2 | 0,2 | 7 | 18 | 1,6 | 1 | 0 |
+| A. Monfray | D | 12 | 1080 | 0 | 0 | 8 | 0,7 | 2 | 0,2 | 5 | 7 | 0,6 | 0 | 0 |
+| M. Diop | M | 12 | 987 | 2 | 0 | 14 | 1,2 | 3 | 0,2 | 9 | 20 | 1,7 | 1 | 0 |
+| A. Mille | M | 12 | 983 | 3 | 1 | 15 | 1,2 | 5 | 0,4 | 26 | 10 | 0,8 | 3 | 0 |
 | M. Diaz | D | 10 | 900 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 14 | 5 | 0,5 | 5 | 0 |
-| A. Mille | M | 11 | 893 | 3 | 1 | 15 | 1,4 | 5 | 0,5 | 24 | 8 | 0,7 | 3 | 0 |
-| D. Karim | M | 10 | 804 | 0 | 0 | 7 | 0,7 | 2 | 0,2 | 20 | 10 | 1,0 | 2 | 0 |
-| L. Maronnier | D | 10 | 722 | 1 | 0 | 4 | 0,4 | 1 | 0,1 | 11 | 8 | 0,8 | 1 | 0 |
-| M. Ifnaoui | M | 8 | 655 | 0 | 0 | 4 | 0,5 | 0 | 0,0 | 1 | 9 | 1,1 | 0 | 0 |
+| D. Karim | M | 11 | 891 | 0 | 0 | 7 | 0,6 | 2 | 0,2 | 21 | 13 | 1,2 | 2 | 0 |
+| L. Maronnier | D | 11 | 812 | 1 | 0 | 4 | 0,4 | 1 | 0,1 | 11 | 9 | 0,8 | 1 | 0 |
+| M. Ifnaoui | M | 9 | 721 | 0 | 0 | 5 | 0,6 | 0 | 0,0 | 1 | 10 | 1,1 | 0 | 0 |
+| R. Ripart | F | 12 | 644 | 2 | 0 | 20 | 1,7 | 9 | 0,8 | 9 | 16 | 1,3 | 1 | 0 |
+| A. Ouzenadji | D | 7 | 630 | 0 | 2 | 2 | 0,3 | 0 | 0,0 | 5 | 19 | 2,7 | 0 | 0 |
 | Patrick Beach | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,1 | 1 | 0 |
-| R. Ripart | F | 11 | 620 | 2 | 0 | 19 | 1,7 | 9 | 0,8 | 8 | 15 | 1,4 | 1 | 0 |
-| A. Ouzenadji | D | 6 | 540 | 0 | 2 | 2 | 0,3 | 0 | 0,0 | 5 | 17 | 2,8 | 0 | 0 |
-| K. Diawara | M | 11 | 531 | 0 | 2 | 6 | 0,5 | 4 | 0,4 | 4 | 10 | 0,9 | 0 | 0 |
-| J. Le Douaron | F | 9 | 419 | 1 | 0 | 14 | 1,6 | 3 | 0,3 | 11 | 14 | 1,6 | 1 | 0 |
-| H. Picard | M | 9 | 378 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 5 | 3 | 0,3 | 0 | 0 |
-| I. Gomis | M | 10 | 366 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 8 | 7 | 0,7 | 1 | 0 |
-| H. Konaté | G | 4 | 360 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
+| K. Diawara | M | 12 | 609 | 0 | 3 | 8 | 0,7 | 4 | 0,3 | 5 | 11 | 0,9 | 0 | 0 |
+| J. Le Douaron | F | 10 | 485 | 1 | 0 | 16 | 1,6 | 4 | 0,4 | 11 | 14 | 1,4 | 1 | 0 |
+| H. Konaté | G | 5 | 450 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
+| H. Picard | M | 10 | 402 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 5 | 3 | 0,3 | 0 | 0 |
+| I. Gomis | M | 11 | 378 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 9 | 7 | 0,6 | 1 | 0 |
 | P. Gozzi | D | 4 | 310 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 4 | 2 | 0,5 | 1 | 0 |
 | T. Nkada | F | 9 | 298 | 1 | 1 | 12 | 1,3 | 4 | 0,4 | 3 | 4 | 0,4 | 1 | 0 |
-| I. Boura | D | 3 | 187 | 1 | 0 | 3 | 1,0 | 3 | 1,0 | 3 | 0 | 0,0 | 2 | 0 |
+| I. Boura | D | 4 | 277 | 1 | 0 | 4 | 1,0 | 3 | 0,8 | 3 | 0 | 0,0 | 2 | 0 |
 | Noah Donkor | D | 5 | 177 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 5 | 2 | 0,4 | 0 | 0 |
 | Y. Titi | D | 3 | 117 | 0 | 0 | 3 | 1,0 | 0 | 0,0 | 1 | 1 | 0,3 | 0 | 0 |
 

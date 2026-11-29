@@ -1,10 +1,10 @@
 # Villarreal – Real Sociedad
 **LaLiga** · Regular Season - 15 · 05/12/2026 18:30 (hora España) · Estadio de la Ceramica
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
-_Actualizadas: 27/11 22:17_
+_Actualizadas: 29/11 08:22_
 
 - **1X2:** 1 **1.70**  ·  X **4.00**  ·  2 **4.10**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.22**  ·  X2 **2.10**

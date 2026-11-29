@@ -1,7 +1,7 @@
 # FC Schalke 04 – Borussia Dortmund
 **Bundesliga** · Regular Season - 12 · 06/12/2026 15:30 (hora España) · Veltins Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
 _Actualizadas: 28/11 21:02_

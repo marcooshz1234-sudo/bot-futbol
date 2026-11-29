@@ -1,10 +1,10 @@
 # Juventus U23 – Dolomiti Bellunesi
 **Serie C** · Girone A - 16 · 29/11/2026 14:30 (hora España) · Stadio Giuseppe Moccagatta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
-_Actualizadas: 28/11 20:58_
+_Actualizadas: 29/11 08:20_
 
 - **1X2:** 1 **1.57**  ·  X **3.50**  ·  2 **5.25**
 - **Doble oportunidad:** 1X **1.11**  ·  12 **1.22**  ·  X2 **2.15**
@@ -12,7 +12,7 @@ _Actualizadas: 28/11 20:58_
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **8.50**
     - 1,5: más **1.25** · menos **3.75**
-    - 2,5: más **1.80** · menos **2.00**
+    - 2,5: más **1.85** · menos **1.95**
     - 3,5: más **3.00** · menos **1.36**
     - 4,5: más **5.50** · menos **1.12**
     - 5,5: más **9.00** · menos **1.04**
@@ -45,6 +45,7 @@ _Actualizadas: 28/11 20:58_
 - **Win Both Halves:** 1 **4.00**  ·  2 **21.00**
 - **Results/Both Teams Score:** Home/Yes **3.60**  ·  Draw/Yes **5.00**  ·  Away/Yes **11.00**  ·  Home/No **2.62**  ·  Draw/No **11.00**  ·  Away/No **10.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.50**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.50**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
 
 ## Estadísticas de equipo
 | | Juventus U23 (total) | Juventus U23 en casa | Dolomiti Bellunesi (total) | Dolomiti Bellunesi fuera |

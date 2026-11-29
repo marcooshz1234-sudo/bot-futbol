@@ -14311,7 +14311,8 @@
   "movimiento": null,
   "ventaja": 0.194,
   "prob_aprendida": 0.603,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-3"
  },
  "1550202|To Win Either Half|Home": {
   "partido_id": 1550202,
@@ -14492,7 +14493,8 @@
   "movimiento": -0.092,
   "ventaja": 0.113,
   "prob_aprendida": 0.657,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-2"
  },
  "1552234|Double Chance|Home/Draw": {
   "partido_id": 1552234,
@@ -14514,7 +14516,8 @@
   "movimiento": null,
   "ventaja": 0.183,
   "prob_aprendida": 0.668,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-2"
  },
  "1552835|Home Player Shots|Achraf Hakimi - 2": {
   "partido_id": 1552835,
@@ -14536,7 +14539,8 @@
   "movimiento": 0.026,
   "ventaja": 0.263,
   "prob_aprendida": 0.583,
-  "acierto": null
+  "acierto": false,
+  "marcador": "2-0"
  },
  "1552831|Away Player Shots|Dario Essugo - 1": {
   "partido_id": 1552831,
@@ -14783,10 +14787,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.0,
+  "valor_mercado": -0.016,
   "movimiento": -0.027,
   "ventaja": 0.094,
-  "prob_aprendida": 0.64,
+  "prob_aprendida": 0.646,
   "acierto": null
  },
  "1552239|Away Player Shots|Daouda Weidmann - 2": {
@@ -14900,7 +14904,8 @@
   "movimiento": -0.122,
   "ventaja": 0.135,
   "prob_aprendida": 0.634,
-  "acierto": null
+  "acierto": false,
+  "marcador": "2-2"
  },
  "1575231|Total Corners (1st Half)|Over 4.5": {
   "partido_id": 1575231,
@@ -14964,10 +14969,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.013,
+  "valor_mercado": -0.045,
   "movimiento": 0.0,
   "ventaja": 0.083,
-  "prob_aprendida": 0.668,
+  "prob_aprendida": 0.693,
   "acierto": null
  },
  "1552237|Away Player Shots|Jorthy Mokio - 1": {
@@ -15034,7 +15039,8 @@
   "movimiento": -0.039,
   "ventaja": 0.022,
   "prob_aprendida": 0.618,
-  "acierto": null
+  "acierto": true,
+  "marcador": "3-1"
  },
  "1636252|Away Player Shots|Orri Steinn Oskarsson - 2": {
   "partido_id": 1636252,
@@ -15147,7 +15153,7 @@
   "valor_mercado": 0.0,
   "movimiento": 0.023,
   "ventaja": 0.148,
-  "prob_aprendida": 0.779,
+  "prob_aprendida": 0.773,
   "acierto": null
  },
  "1570038|Goals Over/Under - Second Half|Over 1.5": {
@@ -15169,7 +15175,7 @@
   "valor_mercado": 0.018,
   "movimiento": null,
   "ventaja": 0.172,
-  "prob_aprendida": 0.59,
+  "prob_aprendida": 0.595,
   "acierto": null
  },
  "1570045|Both Teams Score|Yes": {
@@ -15182,16 +15188,16 @@
   "opcion": "Yes",
   "tipo": "goles",
   "texto": "Ambos marcan en Oviedo–Celta de Vigo II",
-  "cuota": 1.73,
+  "cuota": 1.8,
   "frecuencia": 0.8,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.012,
-  "movimiento": 0.0,
-  "ventaja": 0.222,
-  "prob_aprendida": 0.595,
+  "valor_mercado": 0.053,
+  "movimiento": 0.04,
+  "ventaja": 0.244,
+  "prob_aprendida": 0.575,
   "acierto": null
  },
  "1552836|Away Player Shots|Sebastian Szymanski - 1": {
@@ -15232,10 +15238,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.018,
+  "valor_mercado": 0.024,
   "movimiento": null,
   "ventaja": 0.211,
-  "prob_aprendida": 0.503,
+  "prob_aprendida": 0.483,
   "acierto": null
  },
  "1575548|Corners 1x2|Away": {
@@ -15257,7 +15263,7 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.101,
-  "prob_aprendida": 0.519,
+  "prob_aprendida": 0.521,
   "acierto": null
  },
  "1563285|Double Chance|Home/Draw": {
@@ -15574,10 +15580,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.026,
+  "valor_mercado": 0.0,
   "movimiento": 0.026,
   "ventaja": 0.063,
-  "prob_aprendida": 0.643,
+  "prob_aprendida": 0.652,
   "acierto": null
  },
  "1575233|Goals Over/Under - Second Half|Over 1.5": {
@@ -15596,10 +15602,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.012,
+  "valor_mercado": -0.018,
   "movimiento": 0.031,
   "ventaja": 0.151,
-  "prob_aprendida": 0.603,
+  "prob_aprendida": 0.602,
   "acierto": null
  },
  "1550213|Away Player Shots|Scott McTominay - 2": {
@@ -15665,7 +15671,7 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.113,
-  "prob_aprendida": 0.442,
+  "prob_aprendida": 0.438,
   "acierto": null
  },
  "1550208|Total - Home|Over 0.5": {
@@ -15745,16 +15751,16 @@
   "opcion": "Over 1.5",
   "tipo": "tarjetas",
   "texto": "Brighton ve más de 1,5 tarjetas",
-  "cuota": 1.57,
+  "cuota": 1.53,
   "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.026,
-  "movimiento": null,
-  "ventaja": 0.113,
-  "prob_aprendida": 0.559,
+  "valor_mercado": 0.02,
+  "movimiento": -0.025,
+  "ventaja": 0.096,
+  "prob_aprendida": 0.587,
   "acierto": null
  },
  "1575235|Goals Over/Under - Second Half|Over 1.5": {
@@ -15790,16 +15796,16 @@
   "opcion": "Away",
   "tipo": "resultado",
   "texto": "Gana el Marseille",
-  "cuota": 1.95,
+  "cuota": 1.91,
   "frecuencia": 0.65,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.025,
-  "movimiento": 0.066,
-  "ventaja": 0.137,
-  "prob_aprendida": 0.543,
+  "valor_mercado": -0.021,
+  "movimiento": 0.044,
+  "ventaja": 0.126,
+  "prob_aprendida": 0.531,
   "acierto": null
  },
  "1552251|Total - Home|Over 0.5": {
@@ -15818,10 +15824,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.048,
+  "valor_mercado": 0.036,
   "movimiento": null,
   "ventaja": 0.272,
-  "prob_aprendida": 0.627,
+  "prob_aprendida": 0.631,
   "acierto": null
  },
  "1575240|Match Winner|Home": {
@@ -15840,10 +15846,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.0,
+  "valor_mercado": 0.006,
   "movimiento": null,
   "ventaja": 0.063,
-  "prob_aprendida": 0.641,
+  "prob_aprendida": 0.647,
   "acierto": null
  },
  "1575244|Home Player Shots|Anton Kade - 2": {
@@ -15910,7 +15916,8 @@
   "movimiento": 0.042,
   "ventaja": 0.083,
   "prob_aprendida": 0.668,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-1"
  },
  "1575231|Away Team Total Cards|Over 1.5": {
   "partido_id": 1575231,
@@ -15999,7 +16006,7 @@
   "valor_mercado": 0.031,
   "movimiento": null,
   "ventaja": 0.201,
-  "prob_aprendida": 0.44,
+  "prob_aprendida": 0.439,
   "acierto": null
  },
  "1550223|To Win Either Half|Home": {
@@ -16021,7 +16028,7 @@
   "valor_mercado": -0.007,
   "movimiento": null,
   "ventaja": 0.206,
-  "prob_aprendida": 0.731,
+  "prob_aprendida": 0.726,
   "acierto": null
  },
  "1550223|Match Winner|Home": {
@@ -16043,7 +16050,7 @@
   "valor_mercado": -0.042,
   "movimiento": null,
   "ventaja": 0.154,
-  "prob_aprendida": 0.689,
+  "prob_aprendida": 0.69,
   "acierto": null
  },
  "1550223|Total - Home|Over 1.5": {
@@ -16065,7 +16072,7 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.201,
-  "prob_aprendida": 0.622,
+  "prob_aprendida": 0.63,
   "acierto": null
  },
  "1550223|Goals Over/Under - Second Half|Over 1.5": {
@@ -16087,7 +16094,117 @@
   "valor_mercado": -0.017,
   "movimiento": null,
   "ventaja": 0.172,
-  "prob_aprendida": 0.594,
+  "prob_aprendida": 0.599,
+  "acierto": null
+ },
+ "1570471|Home Team Total Cards|Over 1.5": {
+  "partido_id": 1570471,
+  "fecha": "2026-11-29T21:00",
+  "competicion": "LaLiga",
+  "local": "Real Sociedad",
+  "visitante": "Sevilla",
+  "mercado": "Home Team Total Cards",
+  "opcion": "Over 1.5",
+  "tipo": "tarjetas",
+  "texto": "Real Sociedad ve más de 1,5 tarjetas",
+  "cuota": 1.5,
+  "frecuencia": 0.842,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": -0.045,
+  "movimiento": null,
+  "ventaja": 0.175,
+  "prob_aprendida": 0.633,
+  "acierto": null
+ },
+ "1557500|Match Winner|Away": {
+  "partido_id": 1557500,
+  "fecha": "2026-12-05T13:30",
+  "competicion": "Premier",
+  "local": "Chelsea",
+  "visitante": "Liverpool",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "tipo": "resultado",
+  "texto": "Gana el Liverpool",
+  "cuota": 2.0,
+  "frecuencia": 0.6,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": -0.048,
+  "movimiento": null,
+  "ventaja": 0.1,
+  "prob_aprendida": 0.516,
+  "acierto": null
+ },
+ "1575241|Away Corners Over/Under|Over 2.5": {
+  "partido_id": 1575241,
+  "fecha": "2026-12-05T15:30",
+  "competicion": "Bundesliga",
+  "local": "Bayer Leverkusen",
+  "visitante": "Borussia Mönchengladbach",
+  "mercado": "Away Corners Over/Under",
+  "opcion": "Over 2.5",
+  "tipo": "corners",
+  "texto": "Borussia Mönchengladbach hace más de 2,5 córners",
+  "cuota": 1.73,
+  "frecuencia": 0.8,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.0,
+  "movimiento": null,
+  "ventaja": 0.222,
+  "prob_aprendida": 0.466,
+  "acierto": null
+ },
+ "1575240|Away Corners Over/Under|Over 3.5": {
+  "partido_id": 1575240,
+  "fecha": "2026-12-05T15:30",
+  "competicion": "Bundesliga",
+  "local": "RB Leipzig",
+  "visitante": "FSV Mainz 05",
+  "mercado": "Away Corners Over/Under",
+  "opcion": "Over 3.5",
+  "tipo": "corners",
+  "texto": "FSV Mainz 05 hace más de 3,5 córners",
+  "cuota": 1.67,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.0,
+  "movimiento": null,
+  "ventaja": 0.151,
+  "prob_aprendida": 0.446,
+  "acierto": null
+ },
+ "1552248|Away Corners Over/Under|Over 4.5": {
+  "partido_id": 1552248,
+  "fecha": "2026-12-05T21:00",
+  "competicion": "Eredivisie",
+  "local": "Fortuna Sittard",
+  "visitante": "PEC Zwolle",
+  "mercado": "Away Corners Over/Under",
+  "opcion": "Over 4.5",
+  "tipo": "corners",
+  "texto": "PEC Zwolle hace más de 4,5 córners",
+  "cuota": 1.8,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.0,
+  "movimiento": null,
+  "ventaja": 0.194,
+  "prob_aprendida": 0.428,
   "acierto": null
  }
 }

@@ -1,14 +1,14 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 671 · aciertos: 416 (62%) · beneficio a 1 € por pick: -71.23 €
+Picks ya jugados: 678 · aciertos: 421 (62%) · beneficio a 1 € por pick: -70.13 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
-| jugador | 140 | 216 | 65% | -22.57 € |
-| goles | 157 | 243 | 65% | -21.17 € |
-| resultado | 84 | 135 | 62% | -7.21 € |
+| goles | 159 | 245 | 65% | -19.87 € |
+| jugador | 140 | 217 | 65% | -23.57 € |
+| resultado | 87 | 139 | 63% | -6.41 € |
 | tarjetas | 17 | 31 | 55% | -4.11 € |
 | tiros | 7 | 13 | 54% | -1.07 € |
 | corners | 10 | 25 | 40% | -8.54 € |
@@ -21,21 +21,21 @@ Picks ya jugados: 671 · aciertos: 416 (62%) · beneficio a 1 € por pick: -71.
 |---|---|---|---|
 | Player Fouls Committed · Jayden Bogle - 1 | 3 | 3 | 100% |
 | Player Fouls Committed · James Hill - 1 | 3 | 3 | 100% |
-| To Win Either Half · Home | 10 | 12 | 83% |
+| To Win Either Half · Home | 11 | 13 | 85% |
 | Goals Over/Under · Over 1.5 | 33 | 42 | 79% |
 | Goals Over/Under · Over 2.5 | 15 | 20 | 75% |
-| Double Chance · Home/Draw | 13 | 18 | 72% |
+| Double Chance · Home/Draw | 14 | 19 | 74% |
 | Double Chance · Home/Away | 17 | 24 | 71% |
+| Goals Over/Under - Second Half · Over 1.5 | 12 | 17 | 71% |
 | Home Team Total Cards · Over 1.5 | 12 | 17 | 71% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
-| Goals Over/Under - Second Half · Over 1.5 | 11 | 16 | 69% |
 | Total - Home · Over 1.5 | 4 | 6 | 67% |
 | Away Player Shots · Nicolo Barella - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Radu Dragusin - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Evanilson - 1 | 2 | 3 | 67% |
-| Match Winner · Home | 15 | 23 | 65% |
+| Match Winner · Home | 16 | 25 | 64% |
+| Total - Home · Over 0.5 | 12 | 19 | 63% |
 | Match Winner · Away | 10 | 16 | 62% |
-| Total - Home · Over 0.5 | 11 | 18 | 61% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
 | Shots.1x2 · Away | 4 | 7 | 57% |
 | Away Corners Over/Under · Over 3.5 | 4 | 7 | 57% |
@@ -54,7 +54,7 @@ Picks ya jugados: 671 · aciertos: 416 (62%) · beneficio a 1 € por pick: -71.
 
 ## Últimos días
 
-### 2026-11-28 · 11/19
+### 2026-11-28 · 16/26
 - ✅ Gana el Blackburn · 1.80 (1-0)
 - ✅ Rafiki Said: 2+ tiros · 1.28 (0-0)
 - ✅ Más de 1,5 goles en la 2ª parte del FSV Mainz 05–Union Berlin · 1.73 (2-1)
@@ -74,6 +74,13 @@ Picks ya jugados: 671 · aciertos: 416 (62%) · beneficio a 1 € por pick: -71.
 - ❌ Eintracht Frankfurt ve más de 1,5 tarjetas · 1.53 (2-2)
 - ✅ Aston Villa hace más de 0,5 fueras de juego · 1.44 (2-2)
 - ✅ Csikszereda hace más de 1,5 córners · 1.53 (2-0)
+- ✅ Más de 1,5 goles en la 2ª parte del Le Havre–Strasbourg · 1.80 (1-3)
+- ❌ Achraf Hakimi: 2+ tiros · 1.57 (2-0)
+- ✅ Le Mans marca · 1.50 (2-1)
+- ✅ Cambuur gana alguna de las dos partes · 1.57 (2-2)
+- ✅ Cambuur o empate · 1.50 (2-2)
+- ❌ Gana el Cambuur · 2.15 (2-2)
+- ✅ Gana el Valladolid · 1.73 (3-1)
 
 ### 2026-11-27 · 6/12
 - ❌ Gana el Petrolul Ploiesti · 2.10 (0-1)

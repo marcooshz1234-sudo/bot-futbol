@@ -1,7 +1,7 @@
 # Telstar – Groningen
 **Eredivisie** · Regular Season - 15 · 04/12/2026 20:00 (hora España) · BUKO Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
 _Actualizadas: 28/11 08:45_

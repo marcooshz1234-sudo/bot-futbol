@@ -1,10 +1,10 @@
 # Oţelul – Uta Arad
 **Liga I** · Regular Season - 17 · 29/11/2026 14:00 (hora España) · Stadionul Otelul
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
-_Actualizadas: 28/11 20:58_
+_Actualizadas: 29/11 08:19_
 
 - **1X2:** 1 **2.30**  ·  X **3.10**  ·  2 **2.88**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.33**  ·  X2 **1.53**

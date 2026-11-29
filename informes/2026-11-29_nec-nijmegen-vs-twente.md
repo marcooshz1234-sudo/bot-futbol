@@ -1,12 +1,12 @@
 # NEC Nijmegen – Twente
 **Eredivisie** · Regular Season - 14 · 29/11/2026 20:00 (hora España) · Stadion de Goffert
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
-_Actualizadas: 28/11 20:59_
+_Actualizadas: 29/11 08:20_
 
-- **1X2:** 1 **4.50**  ·  X **3.80**  ·  2 **1.75**
+- **1X2:** 1 **4.50**  ·  X **3.90**  ·  2 **1.73**
 - **Doble oportunidad:** 1X **2.00**  ·  12 **1.25**  ·  X2 **1.18**
 - **Ambos marcan:** Sí **1.40**  ·  No **2.75**
 - **Goles más/menos:**

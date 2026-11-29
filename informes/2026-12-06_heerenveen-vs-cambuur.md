@@ -1,7 +1,7 @@
 # Heerenveen – Cambuur
 **Eredivisie** · Regular Season - 15 · 06/12/2026 12:15 (hora España) · Abe Lenstra Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
 _Actualizadas: 28/11 21:01_
@@ -52,52 +52,52 @@ _Actualizadas: 28/11 21:01_
 ## Estadísticas de equipo
 | | Heerenveen (total) | Heerenveen en casa | Cambuur (total) | Cambuur fuera |
 |---|---|---|---|---|
-| Partidos analizados | 14 | 7 | 14 | 7 |
-| Forma (últimos 5) | VVVVV | VVVED | VDVVV | VVVVE |
-| Balance | 8V 3E 3D | 4V 1E 2D | 6V 3E 5D | 4V 2E 1D |
-| Goles a favor / partido | 2,07 | 1,86 | 2,14 | 2,29 |
+| Partidos analizados | 14 | 7 | 15 | 7 |
+| Forma (últimos 5) | VVVVV | VVVED | EVDVV | VVVVE |
+| Balance | 8V 3E 3D | 4V 1E 2D | 6V 4E 5D | 4V 2E 1D |
+| Goles a favor / partido | 2,07 | 1,86 | 2,13 | 2,29 |
 | Goles en contra / partido | 1,21 | 1,14 | 2,07 | 1,29 |
 | Goles a favor 1ª parte | 0,64 | 0,57 | 1,00 | 1,00 |
-| Goles a favor 2ª parte | 1,43 | 1,29 | 1,14 | 1,29 |
-| Goles en contra 1ª parte | 0,43 | 0,43 | 1,07 | 0,29 |
-| Goles en contra 2ª parte | 0,79 | 0,71 | 1,00 | 1,00 |
+| Goles a favor 2ª parte | 1,43 | 1,29 | 1,13 | 1,29 |
+| Goles en contra 1ª parte | 0,43 | 0,43 | 1,00 | 0,29 |
+| Goles en contra 2ª parte | 0,79 | 0,71 | 1,07 | 1,00 |
 | Más de 1,5 goles | 79% | 57% | 93% | 86% |
-| Más de 2,5 goles | 57% | 43% | 79% | 57% |
-| Más de 3,5 goles | 57% | 43% | 71% | 57% |
-| Ambos marcan | 43% | 29% | 64% | 71% |
-| Portería a cero | 43% | 57% | 29% | 29% |
+| Más de 2,5 goles | 57% | 43% | 80% | 57% |
+| Más de 3,5 goles | 57% | 43% | 73% | 57% |
+| Ambos marcan | 43% | 29% | 67% | 71% |
+| Portería a cero | 43% | 57% | 27% | 29% |
 | Se queda sin marcar | 21% | 29% | 7% | 0% |
-| xG a favor | 1,58 | 1,50 | 1,43 | 1,54 |
-| xG en contra | 1,49 | 1,19 | 1,80 | 1,61 |
-| Tiros / partido | 14,5 | 14,6 | 12,8 | 13,8 |
-| Tiros a puerta / partido | 5,8 | 5,4 | 5,2 | 6,0 |
-| Tiros recibidos | 15,1 | 14,3 | 14,2 | 14,7 |
-| Tiros a puerta recibidos | 3,9 | 3,7 | 5,5 | 5,5 |
+| xG a favor | 1,58 | 1,50 | 1,45 | 1,54 |
+| xG en contra | 1,49 | 1,19 | 1,74 | 1,61 |
+| Tiros / partido | 14,5 | 14,6 | 13,1 | 13,8 |
+| Tiros a puerta / partido | 5,8 | 5,4 | 5,1 | 6,0 |
+| Tiros recibidos | 15,1 | 14,3 | 14,1 | 14,7 |
+| Tiros a puerta recibidos | 3,9 | 3,7 | 5,4 | 5,5 |
 | Posesión media % | 53 | 52 | 46 | 50 |
 | Córners a favor | 4,6 | 4,9 | 3,8 | 4,0 |
-| Córners en contra | 4,9 | 4,1 | 5,5 | 6,2 |
-| Córners a favor 1ª parte | 2,3 | 2,3 | 1,6 | 2,0 |
-| Córners a favor 2ª parte | 2,3 | 2,6 | 2,2 | 2,0 |
-| Córners totales del partido | 9,4 | 9,0 | 9,2 | 10,2 |
-| Córners totales 1ª parte | 4,4 | 3,7 | 3,8 | 4,8 |
+| Córners en contra | 4,9 | 4,1 | 5,2 | 6,2 |
+| Córners a favor 1ª parte | 2,3 | 2,3 | 1,5 | 2,0 |
+| Córners a favor 2ª parte | 2,3 | 2,6 | 2,3 | 2,0 |
+| Córners totales del partido | 9,4 | 9,0 | 9,0 | 10,2 |
+| Córners totales 1ª parte | 4,4 | 3,7 | 3,6 | 4,8 |
 | Córners totales 2ª parte | 5,1 | 5,3 | 5,4 | 5,3 |
-| Más de 8,5 córners | 57% | 43% | 69% | 67% |
-| Más de 9,5 córners | 43% | 43% | 38% | 50% |
-| Más de 10,5 córners | 29% | 43% | 31% | 33% |
+| Más de 8,5 córners | 57% | 43% | 64% | 67% |
+| Más de 9,5 córners | 43% | 43% | 36% | 50% |
+| Más de 10,5 córners | 29% | 43% | 29% | 33% |
 | Faltas cometidas | 8,1 | 8,6 | 12,0 | 13,7 |
-| Faltas recibidas | 11,6 | 9,3 | 14,7 | 15,3 |
-| Amarillas propias | 1,1 | 1,4 | 1,8 | 2,3 |
-| Amarillas del rival | 1,4 | 1,3 | 1,8 | 2,2 |
-| Rojas / partido | 0,00 | 0,00 | 0,08 | 0,00 |
+| Faltas recibidas | 11,6 | 9,3 | 14,5 | 15,3 |
+| Amarillas propias | 1,1 | 1,4 | 1,7 | 2,3 |
+| Amarillas del rival | 1,4 | 1,3 | 1,7 | 2,2 |
+| Rojas / partido | 0,00 | 0,00 | 0,07 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Heerenveen | Recibe Heerenveen | Tarjetas Heerenveen | Goles Cambuur | Recibe Cambuur | Tarjetas Cambuur |
 |---|---|---|---|---|---|---|
 | 1-15' | 1 | 2 | 1 | 6 | 4 | 0 |
-| 16-30' | 4 | 2 | 1 | 4 | 7 | 3 |
+| 16-30' | 4 | 2 | 1 | 5 | 7 | 3 |
 | 31-45' | 4 | 2 | 3 | 4 | 4 | 4 |
-| 46-60' | 5 | 3 | 3 | 5 | 2 | 5 |
-| 61-75' | 8 | 6 | 5 | 2 | 3 | 7 |
+| 46-60' | 5 | 3 | 3 | 6 | 3 | 5 |
+| 61-75' | 8 | 6 | 5 | 2 | 4 | 7 |
 | 76-90' | 7 | 2 | 4 | 9 | 9 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -150,32 +150,32 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Cambuur
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-28 | Eredivisie | Cambuur 2-2 Sparta Rotterdam | casa | 4-2 | 17 (3) - 14 (5) | 0-0 |
 | 2026-11-21 | Eredivisie | Utrecht 2-3 Cambuur | fuera | 3-3 | 16 (8) - 17 (10) | 3-2 |
 | 2026-11-08 | Eredivisie | Cambuur 2-5 PSV Eindhoven | casa | 1-1 | 10 (3) - 16 (7) | 3-2 |
 | 2026-10-31 | Eredivisie | Cambuur 4-0 GO Ahead Eagles | casa | 7-2 | 15 (7) - 10 (1) | 2-1 |
 | 2026-10-27 | KNVB Beker | Kloetinge 0-2 Cambuur | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-10-24 | Eredivisie | Willem II 1-6 Cambuur | fuera | 4-13 | 19 (11) - 11 (2) | 0-2 |
-| 2026-10-18 | Eredivisie | Cambuur 2-2 AZ Alkmaar | casa | 3-6 | 11 (6) - 7 (4) | 2-2 |
 
 ## Jugadores de Cambuur
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| T. Jansen | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,5 | 1 | 0 |
-| N. Souren | M | 13 | 1158 | 1 | 1 | 6 | 0,5 | 4 | 0,3 | 11 | 12 | 0,9 | 3 | 0 |
-| R. El Arguioui | M | 13 | 1130 | 6 | 4 | 33 | 2,5 | 15 | 1,2 | 12 | 10 | 0,8 | 2 | 0 |
-| I. Baouf | D | 13 | 1122 | 2 | 0 | 12 | 0,9 | 7 | 0,5 | 14 | 14 | 1,1 | 1 | 0 |
-| I. Hamache | F | 13 | 1012 | 6 | 3 | 20 | 1,5 | 12 | 0,9 | 3 | 9 | 0,7 | 0 | 0 |
-| M. Costarelli | D | 13 | 930 | 1 | 2 | 8 | 0,6 | 3 | 0,2 | 13 | 14 | 1,1 | 2 | 0 |
-| B. van Duijl | D | 10 | 875 | 1 | 2 | 3 | 0,3 | 1 | 0,1 | 8 | 9 | 0,9 | 1 | 0 |
-| D. Bouah | D | 10 | 658 | 0 | 1 | 8 | 0,8 | 0 | 0,0 | 12 | 18 | 1,8 | 2 | 1 |
-| N. Binder | F | 11 | 644 | 6 | 2 | 12 | 1,1 | 7 | 0,6 | 11 | 12 | 1,1 | 1 | 0 |
-| M. Maertens | M | 9 | 558 | 0 | 0 | 9 | 1,0 | 3 | 0,3 | 24 | 28 | 3,1 | 3 | 0 |
-| S. Bouhoudane | F | 12 | 484 | 0 | 3 | 9 | 0,8 | 2 | 0,2 | 4 | 2 | 0,2 | 1 | 0 |
+| T. Jansen | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,4 | 1 | 0 |
+| N. Souren | M | 14 | 1232 | 1 | 1 | 6 | 0,4 | 4 | 0,3 | 12 | 12 | 0,9 | 3 | 0 |
+| I. Baouf | D | 14 | 1212 | 2 | 0 | 14 | 1,0 | 7 | 0,5 | 15 | 14 | 1,0 | 1 | 0 |
+| R. El Arguioui | M | 14 | 1204 | 7 | 4 | 36 | 2,6 | 16 | 1,1 | 13 | 12 | 0,9 | 2 | 0 |
+| I. Hamache | M | 14 | 1102 | 7 | 4 | 21 | 1,5 | 13 | 0,9 | 3 | 11 | 0,8 | 0 | 0 |
+| M. Costarelli | D | 14 | 1020 | 1 | 3 | 9 | 0,6 | 3 | 0,2 | 13 | 15 | 1,1 | 2 | 0 |
+| B. van Duijl | D | 11 | 965 | 1 | 2 | 3 | 0,3 | 1 | 0,1 | 11 | 9 | 0,8 | 1 | 0 |
+| D. Bouah | D | 11 | 748 | 0 | 1 | 9 | 0,8 | 1 | 0,1 | 16 | 19 | 1,7 | 2 | 1 |
+| N. Binder | F | 12 | 733 | 6 | 2 | 14 | 1,2 | 7 | 0,6 | 11 | 13 | 1,1 | 1 | 0 |
+| M. Maertens | M | 10 | 612 | 0 | 0 | 10 | 1,0 | 3 | 0,3 | 25 | 29 | 2,9 | 3 | 0 |
+| J. Çeka | M | 8 | 551 | 2 | 2 | 14 | 1,8 | 6 | 0,8 | 8 | 13 | 1,6 | 1 | 0 |
+| S. Bouhoudane | F | 13 | 500 | 0 | 3 | 9 | 0,7 | 2 | 0,2 | 4 | 3 | 0,2 | 1 | 0 |
 | J. Amofa | D | 8 | 465 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 9 | 8 | 1,0 | 0 | 0 |
-| J. Çeka | F | 7 | 462 | 2 | 2 | 11 | 1,6 | 6 | 0,9 | 8 | 10 | 1,4 | 1 | 0 |
-| Iwan Henstra | F | 11 | 439 | 2 | 0 | 9 | 0,8 | 4 | 0,4 | 4 | 5 | 0,5 | 1 | 0 |
+| Iwan Henstra | F | 12 | 455 | 2 | 0 | 10 | 0,8 | 4 | 0,3 | 4 | 5 | 0,4 | 1 | 0 |
 | L. Jetten | D | 6 | 351 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 1 | 6 | 1,0 | 1 | 0 |
-| F. Kvam | F | 8 | 346 | 1 | 0 | 5 | 0,6 | 3 | 0,4 | 4 | 7 | 0,9 | 0 | 0 |
+| F. Kvam | F | 9 | 347 | 1 | 0 | 5 | 0,6 | 3 | 0,3 | 4 | 7 | 0,8 | 0 | 0 |
 | S. Vink | F | 9 | 261 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 3 | 2 | 0,2 | 0 | 0 |
 | R. Mulders | D | 7 | 197 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 6 | 0,9 | 1 | 0 |
 | W. Kooistra | F | 6 | 197 | 0 | 1 | 1 | 0,2 | 1 | 0,2 | 5 | 2 | 0,3 | 1 | 0 |

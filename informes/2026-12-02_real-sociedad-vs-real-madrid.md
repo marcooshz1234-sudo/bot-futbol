@@ -1,7 +1,7 @@
 # Real Sociedad – Real Madrid
 **LaLiga** · Regular Season - 23 · 02/12/2026 19:00 (hora España) · Anoeta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
 _Actualizadas: 28/11 08:44_
@@ -63,53 +63,53 @@ _Actualizadas: 28/11 08:44_
 ## Estadísticas de equipo
 | | Real Sociedad (total) | Real Sociedad en casa | Real Madrid (total) | Real Madrid fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 18 | 9 |
-| Forma (últimos 5) | DDVED | VEVVD | VVVVV | VVVVV |
-| Balance | 8V 3E 7D | 4V 2E 2D | 16V 0E 2D | 7V 0E 2D |
-| Goles a favor / partido | 1,83 | 1,25 | 2,83 | 2,33 |
-| Goles en contra / partido | 1,61 | 1,25 | 1,06 | 1,33 |
-| Goles a favor 1ª parte | 0,94 | 0,75 | 1,28 | 1,22 |
-| Goles a favor 2ª parte | 0,89 | 0,50 | 1,56 | 1,11 |
-| Goles en contra 1ª parte | 0,50 | 0,50 | 0,33 | 0,33 |
-| Goles en contra 2ª parte | 1,11 | 0,75 | 0,72 | 1,00 |
+| Partidos analizados | 18 | 8 | 19 | 9 |
+| Forma (últimos 5) | DDVED | VEVVD | DVVVV | VVVVV |
+| Balance | 8V 3E 7D | 4V 2E 2D | 16V 0E 3D | 7V 0E 2D |
+| Goles a favor / partido | 1,83 | 1,25 | 2,74 | 2,33 |
+| Goles en contra / partido | 1,61 | 1,25 | 1,11 | 1,33 |
+| Goles a favor 1ª parte | 0,94 | 0,75 | 1,21 | 1,22 |
+| Goles a favor 2ª parte | 0,89 | 0,50 | 1,53 | 1,11 |
+| Goles en contra 1ª parte | 0,50 | 0,50 | 0,37 | 0,33 |
+| Goles en contra 2ª parte | 1,11 | 0,75 | 0,74 | 1,00 |
 | Más de 1,5 goles | 83% | 75% | 89% | 89% |
 | Más de 2,5 goles | 72% | 62% | 89% | 89% |
-| Más de 3,5 goles | 39% | 12% | 50% | 33% |
-| Ambos marcan | 72% | 62% | 72% | 67% |
-| Portería a cero | 17% | 25% | 22% | 22% |
-| Se queda sin marcar | 17% | 25% | 6% | 11% |
-| xG a favor | 1,63 | 1,43 | 2,65 | 2,54 |
-| xG en contra | 1,93 | 1,22 | 1,16 | 1,15 |
-| Tiros / partido | 15,2 | 14,2 | 18,2 | 17,8 |
+| Más de 3,5 goles | 39% | 12% | 47% | 33% |
+| Ambos marcan | 72% | 62% | 74% | 67% |
+| Portería a cero | 17% | 25% | 21% | 22% |
+| Se queda sin marcar | 17% | 25% | 5% | 11% |
+| xG a favor | 1,63 | 1,43 | 2,62 | 2,54 |
+| xG en contra | 1,93 | 1,22 | 1,17 | 1,15 |
+| Tiros / partido | 15,2 | 14,2 | 18,5 | 17,8 |
 | Tiros a puerta / partido | 5,1 | 4,6 | 7,6 | 6,9 |
-| Tiros recibidos | 14,4 | 11,5 | 12,2 | 11,3 |
-| Tiros a puerta recibidos | 5,0 | 3,6 | 4,4 | 4,6 |
-| Posesión media % | 53 | 51 | 54 | 53 |
-| Córners a favor | 6,7 | 7,2 | 6,3 | 6,3 |
-| Córners en contra | 4,6 | 4,6 | 3,7 | 3,1 |
-| Córners a favor 1ª parte | 3,2 | 3,6 | 3,0 | 3,4 |
-| Córners a favor 2ª parte | 3,6 | 3,6 | 3,3 | 2,9 |
-| Córners totales del partido | 11,3 | 11,9 | 10,1 | 9,4 |
-| Córners totales 1ª parte | 5,2 | 5,5 | 4,4 | 4,8 |
-| Córners totales 2ª parte | 6,2 | 6,4 | 5,6 | 4,7 |
-| Más de 8,5 córners | 83% | 88% | 56% | 44% |
-| Más de 9,5 córners | 67% | 88% | 56% | 44% |
-| Más de 10,5 córners | 61% | 75% | 50% | 33% |
+| Tiros recibidos | 14,4 | 11,5 | 12,0 | 11,3 |
+| Tiros a puerta recibidos | 5,0 | 3,6 | 4,3 | 4,6 |
+| Posesión media % | 53 | 51 | 55 | 53 |
+| Córners a favor | 6,7 | 7,2 | 6,7 | 6,3 |
+| Córners en contra | 4,6 | 4,6 | 3,6 | 3,1 |
+| Córners a favor 1ª parte | 3,2 | 3,6 | 3,1 | 3,4 |
+| Córners a favor 2ª parte | 3,6 | 3,6 | 3,6 | 2,9 |
+| Córners totales del partido | 11,3 | 11,9 | 10,3 | 9,4 |
+| Córners totales 1ª parte | 5,2 | 5,5 | 4,5 | 4,8 |
+| Córners totales 2ª parte | 6,2 | 6,4 | 5,8 | 4,7 |
+| Más de 8,5 córners | 83% | 88% | 58% | 44% |
+| Más de 9,5 córners | 67% | 88% | 58% | 44% |
+| Más de 10,5 córners | 61% | 75% | 53% | 33% |
 | Faltas cometidas | 12,4 | 15,4 | 8,9 | 9,2 |
-| Faltas recibidas | 10,3 | 11,4 | 13,7 | 16,1 |
+| Faltas recibidas | 10,3 | 11,4 | 13,6 | 16,1 |
 | Amarillas propias | 2,2 | 2,0 | 1,8 | 1,9 |
-| Amarillas del rival | 2,4 | 2,8 | 2,4 | 3,0 |
-| Rojas / partido | 0,22 | 0,12 | 0,11 | 0,11 |
+| Amarillas del rival | 2,4 | 2,8 | 2,5 | 3,0 |
+| Rojas / partido | 0,22 | 0,12 | 0,16 | 0,11 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Real Sociedad | Recibe Real Sociedad | Tarjetas Real Sociedad | Goles Real Madrid | Recibe Real Madrid | Tarjetas Real Madrid |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 4 | 1 | 4 | 2 | 2 |
-| 16-30' | 8 | 2 | 5 | 10 | 2 | 3 |
-| 31-45' | 5 | 3 | 4 | 9 | 2 | 4 |
+| 16-30' | 8 | 2 | 5 | 10 | 3 | 3 |
+| 31-45' | 5 | 3 | 4 | 9 | 2 | 5 |
 | 46-60' | 5 | 4 | 6 | 4 | 5 | 4 |
-| 61-75' | 7 | 9 | 18 | 6 | 3 | 7 |
-| 76-90' | 4 | 7 | 12 | 18 | 5 | 15 |
+| 61-75' | 7 | 9 | 18 | 7 | 4 | 9 |
+| 76-90' | 4 | 7 | 12 | 18 | 5 | 17 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -161,33 +161,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Real Madrid
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-28 | LaLiga | Real Madrid 1-2 Alaves | casa | 13-1 | 24 (7) - 8 (2) | 2-3 |
 | 2026-11-24 | Champions League | Real Madrid 5-1 PSV Eindhoven | casa | 4-1 | 20 (7) - 10 (1) | 3-1 |
 | 2026-11-21 | LaLiga | Real Madrid 2-1 Celta Vigo | casa | 8-3 | 24 (7) - 8 (4) | 1-2 |
 | 2026-11-07 | LaLiga | Valencia 0-3 Real Madrid | fuera | 5-2 | 19 (11) - 4 (2) | 3-4 |
 | 2026-11-04 | Champions League | AEK Athens FC 2-3 Real Madrid | fuera | 7-0 | 24 (8) - 9 (5) | 1-1 |
 | 2026-11-01 | LaLiga | Racing Santander 0-3 Real Madrid | fuera | 6-4 | 22 (7) - 10 (1) | 0-2 |
-| 2026-10-25 | LaLiga | Barcelona 1-2 Real Madrid | fuera | 6-6 | 10 (5) - 18 (6) | 3-3 |
 
 ## Jugadores de Real Madrid
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Kylian Mbappé | F | 18 | 1602 | 18 | 5 | 81 | 4,5 | 49 | 2,7 | 9 | 31 | 1,7 | 3 | 0 |
-| Thibaut Courtois | G | 17 | 1522 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| Jude Bellingham | M | 18 | 1438 | 7 | 3 | 36 | 2,0 | 19 | 1,1 | 13 | 47 | 2,6 | 2 | 0 |
-| Federico Valverde | D | 17 | 1299 | 4 | 2 | 14 | 0,8 | 7 | 0,4 | 8 | 5 | 0,3 | 0 | 0 |
-| Ibrahima Konaté | D | 15 | 1297 | 0 | 0 | 7 | 0,5 | 1 | 0,1 | 15 | 5 | 0,3 | 4 | 0 |
-| Marc Cucurella | D | 18 | 1219 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 19 | 10 | 0,6 | 1 | 0 |
-| Dean Huijsen | D | 14 | 1169 | 0 | 0 | 7 | 0,5 | 3 | 0,2 | 13 | 11 | 0,8 | 2 | 1 |
-| Yan Diomande | F | 18 | 1045 | 4 | 4 | 21 | 1,2 | 6 | 0,3 | 12 | 21 | 1,2 | 2 | 0 |
-| Arda Güler | M | 16 | 1017 | 4 | 8 | 31 | 1,9 | 16 | 1,0 | 6 | 24 | 1,5 | 1 | 0 |
-| Vinícius Júnior | F | 14 | 997 | 1 | 3 | 29 | 2,1 | 10 | 0,7 | 11 | 31 | 2,2 | 2 | 1 |
-| Bernardo Silva | M | 15 | 860 | 1 | 1 | 5 | 0,3 | 2 | 0,1 | 11 | 11 | 0,7 | 0 | 0 |
-| Aurélien Tchouaméni | M | 11 | 754 | 0 | 1 | 6 | 0,5 | 2 | 0,2 | 6 | 5 | 0,5 | 3 | 0 |
+| Kylian Mbappé | F | 19 | 1692 | 19 | 5 | 86 | 4,5 | 53 | 2,8 | 10 | 32 | 1,7 | 3 | 0 |
+| T. Courtois | G | 18 | 1612 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| J. Bellingham | M | 19 | 1526 | 7 | 4 | 41 | 2,2 | 19 | 1,0 | 15 | 48 | 2,5 | 2 | 1 |
+| F. Valverde | D | 18 | 1389 | 4 | 2 | 17 | 0,9 | 7 | 0,4 | 8 | 7 | 0,4 | 0 | 0 |
+| I. Konaté | D | 16 | 1387 | 0 | 0 | 7 | 0,4 | 1 | 0,1 | 16 | 6 | 0,4 | 5 | 0 |
+| Marc Cucurella | D | 19 | 1309 | 0 | 1 | 4 | 0,2 | 1 | 0,1 | 21 | 10 | 0,5 | 1 | 0 |
+| D. Huijsen | D | 15 | 1259 | 0 | 0 | 7 | 0,5 | 3 | 0,2 | 13 | 13 | 0,9 | 2 | 1 |
+| Y. Diomande | F | 19 | 1090 | 4 | 4 | 21 | 1,1 | 6 | 0,3 | 12 | 23 | 1,2 | 2 | 0 |
+| Vinícius Júnior | M | 15 | 1087 | 1 | 3 | 33 | 2,2 | 11 | 0,7 | 13 | 32 | 2,1 | 2 | 1 |
+| A. Güler | M | 17 | 1077 | 4 | 8 | 31 | 1,8 | 16 | 0,9 | 6 | 24 | 1,4 | 1 | 0 |
+| Bernardo Silva | M | 16 | 905 | 1 | 1 | 6 | 0,4 | 2 | 0,1 | 12 | 11 | 0,7 | 1 | 0 |
+| A. Tchouaméni | M | 12 | 799 | 0 | 1 | 7 | 0,6 | 3 | 0,2 | 6 | 5 | 0,4 | 3 | 0 |
 | D. Dumfries | D | 11 | 694 | 0 | 1 | 5 | 0,5 | 3 | 0,3 | 5 | 4 | 0,4 | 1 | 0 |
 | Antonio Rüdiger | D | 8 | 621 | 2 | 0 | 3 | 0,4 | 3 | 0,4 | 5 | 5 | 0,6 | 2 | 0 |
 | Eduardo Camavinga | M | 15 | 565 | 0 | 1 | 2 | 0,1 | 1 | 0,1 | 17 | 13 | 0,9 | 3 | 0 |
 | T. Alexander-Arnold | D | 9 | 492 | 0 | 1 | 4 | 0,4 | 1 | 0,1 | 0 | 1 | 0,1 | 0 | 0 |
 | Álvaro Fernández | D | 10 | 406 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 5 | 4 | 0,4 | 3 | 0 |
-| Brahim Díaz | M | 10 | 251 | 0 | 3 | 4 | 0,4 | 0 | 0,0 | 1 | 5 | 0,5 | 0 | 0 |
+| Brahim Díaz | M | 11 | 296 | 0 | 3 | 4 | 0,4 | 0 | 0,0 | 1 | 6 | 0,5 | 0 | 0 |
 | Endrick | F | 8 | 165 | 1 | 0 | 10 | 1,2 | 5 | 0,6 | 1 | 2 | 0,2 | 0 | 0 |
 | Éder Militão | D | 3 | 145 | 0 | 0 | 2 | 0,7 | 1 | 0,3 | 2 | 2 | 0,7 | 0 | 0 |

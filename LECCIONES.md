@@ -1,5 +1,50 @@
 # Lecciones del bot
 
+## 2026-11-28
+
+```
+🧠 LECCIONES DEL 28/11
+Picks del bot: 16 ✅ · 10 ❌ · 1 sin resultado
+
+❌ Lo que falló en lo publicado:
+• 1. FC Köln hace más de 5,5 córners → 5 de 6 córners
+• Achraf Hakimi: 2+ tiros → 0 de 2 tiros
+• Alaves hace más de 2,5 córners → 1 de 3 córners
+• Alex Berenguer comete 1+ faltas → 0 de 1 falta
+• Ambos marcan en Eibar–Burgos → 1 de 2 equipos que marcan
+• Ambos marcan en Hamburger SV–Bayern München → 0 de 2 equipos que marcan
+• Ambos marcan en Inter–Genoa → 1 de 2 equipos que marcan
+• Ambos marcan en Leeds–Coventry → 1 de 2 equipos que marcan
+• Ambos marcan en Paris Saint Germain–Lorient → 1 de 2 equipos que marcan
+• Ambos marcan en Real Betis–Rayo Vallecano → 1 de 2 equipos que marcan
+• Amine Sbai: 2+ tiros → 0 de 2 tiros
+• Angers o empate → Marcador: 2–5
+• Coventry marca → 0 de 1 gol
+• David Wolfe comete 1+ faltas → 0 de 1 falta
+• Dean Huijsen comete 1+ faltas → 0 de 1 falta
+
+❌ Fallos de los picks del bot y por qué:
+• Más de 1,5 goles en la 2ª parte del Ipswich–Aston Villa — partido cerrado (2-2): faltó 1 gol en la 2ª parte
+• Santiago Castaneda: 1+ tiros — jugó 90′ e hizo 0 (necesitaba 1)
+• Gana el Aston Villa — resultado 2-2
+• Achraf Hakimi: 2+ tiros — jugó 90′ e hizo 0 (necesitaba 2)
+• Gana el Cambuur — resultado 2-2
+• West Ham ve más de 1,5 tarjetas — no llegó a la línea (1-0)
+• Portsmouth ve más de 1,5 tarjetas — no llegó a la línea (1-0)
+• Ospitaletto marca — Ospitaletto no marcó lo esperado (0-0)
+• Más de 1,5 goles en la 2ª parte del Hamburger SV–Bayern München — partido cerrado (0-0): faltó 2 goles en la 2ª parte
+• Eintracht Frankfurt ve más de 1,5 tarjetas — no llegó a la línea (2-2)
+
+⚠️ Partidos donde cayeron varios picks a la vez (van ligados, no conviene meter dos del mismo partido en distintas combis): Ipswich–Aston Villa
+
+📐 Modelo: 421/678 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 70% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬆️ premio mercado Goals Over/Under - Second Half|Over 1.5: 12/17 (+3 pts)
+⬆️ premio liga Segunda: 25/34 (+3 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-11-27
 
 ```

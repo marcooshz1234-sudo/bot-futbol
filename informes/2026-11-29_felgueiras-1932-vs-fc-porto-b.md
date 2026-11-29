@@ -1,10 +1,10 @@
 # Felgueiras 1932 – FC Porto B
 **Segunda Liga** · Regular Season - 12 · 29/11/2026 15:00 (hora España) · Estadio Dr. Machado de Matos
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
-_Actualizadas: 28/11 20:58_
+_Actualizadas: 29/11 08:20_
 
 - **1X2:** 1 **1.80**  ·  X **3.25**  ·  2 **4.00**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.30**  ·  X2 **1.83**
@@ -29,7 +29,7 @@ _Actualizadas: 28/11 20:58_
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
-    - 9,5: más **1.80** · menos **1.91**
+    - 9,5: más **1.82** · menos **1.98**
 - **Córners 1X2:** 1 **1.40**  ·  X **9.00**  ·  2 **3.50**
 - **1X2 descanso:** 1 **2.50**  ·  X **2.10**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**

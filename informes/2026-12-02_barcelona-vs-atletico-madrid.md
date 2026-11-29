@@ -1,7 +1,7 @@
 # Barcelona – Atletico Madrid
 **LaLiga** · Regular Season - 23 · 02/12/2026 21:30 (hora España) · Camp Nou
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
 _Actualizadas: 28/11 08:45_

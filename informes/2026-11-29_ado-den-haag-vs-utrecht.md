@@ -1,12 +1,12 @@
 # ADO Den Haag – Utrecht
 **Eredivisie** · Regular Season - 14 · 29/11/2026 12:15 (hora España) · Bingoal Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
-_Actualizadas: 28/11 20:58_
+_Actualizadas: 29/11 08:19_
 
-- **1X2:** 1 **2.70**  ·  X **3.60**  ·  2 **2.40**
+- **1X2:** 1 **2.80**  ·  X **3.60**  ·  2 **2.30**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.28**  ·  X2 **1.44**
 - **Ambos marcan:** Sí **1.50**  ·  No **2.50**
 - **Goles más/menos:**
@@ -111,7 +111,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **ADO Den Haag:** L. Reischl (baja, Groin Injury); M. Waem (baja, Red Card)
-**Utrecht:** A. Engwanda (baja, Hamstring Injury); V. Jensen (baja, Knee Injury); M. Jonathans (baja, Knee Injury); N. Ohio (baja, Knee Injury); K. Paredes (baja, Knee Injury)
+**Utrecht:** A. Alarcon (baja, Inactive); A. Engwanda (baja, Hamstring Injury); V. Jensen (baja, Knee Injury); M. Jonathans (baja, Knee Injury); N. Ohio (baja, Knee Injury); K. Paredes (baja, Knee Injury); J. van Overeem (duda, Inactive)
 
 ## Enfrentamientos directos recientes
 - 2021-04-04 · Eredivisie: ADO Den Haag 1-4 Utrecht

@@ -38,12 +38,12 @@
    "nivel": 4,
    "liga": "Segunda División RFEF - Group 2",
    "ultimos": [
+    "E",
     "D",
     "E",
     "V",
     "V",
-    "D",
-    "E"
+    "D"
    ]
   },
   "visitante": {
@@ -71,12 +71,12 @@
    "nivel": 3,
    "liga": "Primera División RFEF - Group 2",
    "ultimos": [
+    "V",
     "D",
     "D",
     "D",
     "V",
-    "V",
-    "E"
+    "V"
    ]
   },
   "visitante": {
@@ -84,11 +84,11 @@
    "nivel": 2,
    "liga": "Segunda División",
    "ultimos": [
+    "D",
     "V",
     "V",
     "D",
     "D",
-    "V",
     "V"
    ]
   },
@@ -104,8 +104,8 @@
    "nivel": 2,
    "liga": "Segunda División",
    "ultimos": [
-    "D",
     "V",
+    "D",
     "V",
     "V",
     "V",
@@ -118,8 +118,8 @@
    "liga": "Segunda División",
    "ultimos": [
     "V",
-    "D",
     "V",
+    "D",
     "V",
     "V",
     "V"
@@ -138,8 +138,8 @@
    "liga": "Primera División RFEF - Group 1",
    "ultimos": [
     "V",
+    "V",
     "D",
-    "E",
     "E",
     "E",
     "E"
@@ -152,9 +152,9 @@
    "ultimos": [
     "D",
     "D",
+    "D",
     "E",
     "V",
-    "D",
     "D"
    ]
   },
@@ -170,12 +170,12 @@
    "nivel": 3,
    "liga": "Primera División RFEF - Group 2",
    "ultimos": [
-    "V",
     "D",
     "V",
     "D",
     "V",
-    "D"
+    "D",
+    "V"
    ]
   },
   "visitante": {
@@ -183,12 +183,12 @@
    "nivel": 1,
    "liga": "La Liga",
    "ultimos": [
+    "V",
     "D",
     "D",
     "V",
     "V",
-    "D",
-    "E"
+    "D"
    ]
   },
   "sede": "Nou Sardenya Municipal Stadium",
@@ -204,11 +204,11 @@
    "liga": "Segunda División RFEF - Group 5",
    "ultimos": [
     "V",
+    "V",
     "E",
     "V",
     "V",
-    "E",
-    "D"
+    "E"
    ]
   },
   "visitante": {
@@ -216,12 +216,12 @@
    "nivel": 1,
    "liga": "La Liga",
    "ultimos": [
+    "V",
     "D",
     "E",
     "V",
     "V",
-    "V",
-    "D"
+    "V"
    ]
   },
   "sede": "Nuevo Estadio Los Pajaritos",
@@ -239,8 +239,8 @@
     "V",
     "V",
     "V",
+    "V",
     "E",
-    "D",
     "D"
    ]
   },
@@ -249,12 +249,12 @@
    "nivel": 1,
    "liga": "La Liga",
    "ultimos": [
+    "D",
     "E",
     "D",
     "D",
     "V",
-    "V",
-    "E"
+    "V"
    ]
   },
   "sede": "Estadio Municipal Cartagonova",
@@ -269,12 +269,12 @@
    "nivel": 4,
    "liga": "Segunda División RFEF - Group 1",
    "ultimos": [
+    "E",
     "V",
     "D",
     "E",
     "D",
-    "V",
-    "D"
+    "V"
    ]
   },
   "visitante": {
@@ -284,10 +284,10 @@
    "ultimos": [
     "V",
     "V",
+    "V",
     "E",
     "D",
-    "E",
-    "D"
+    "E"
    ]
   },
   "sede": "Estadio El Malecon",
@@ -302,10 +302,10 @@
    "nivel": 3,
    "liga": "Primera División RFEF - Group 1",
    "ultimos": [
-    "D",
-    "D",
-    "D",
     "V",
+    "D",
+    "D",
+    "D",
     "V",
     "V"
    ]
@@ -315,12 +315,12 @@
    "nivel": 1,
    "liga": "La Liga",
    "ultimos": [
+    "D",
     "V",
     "E",
     "V",
     "V",
-    "D",
-    "V"
+    "D"
    ]
   },
   "sede": "Estadio Francisco de la Hera",
@@ -328,5 +328,401 @@
   "local_fuera_de_su_campo": false,
   "en_campo_visitante": false,
   "aplazamientos": 1
+ },
+ "1651665": {
+  "local": {
+   "nombre": "AD Ceuta FC",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "V",
+    "D"
+   ]
+  },
+  "visitante": {
+   "nombre": "Cadiz",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "V",
+    "E",
+    "D",
+    "D",
+    "V",
+    "V"
+   ]
+  },
+  "sede": "Estadio Municipal Alfonso Murube",
+  "estadio_local": "Estadio Municipal Alfonso Murube",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 1
+ },
+ "1651679": {
+  "local": {
+   "nombre": "Sant Andreu",
+   "nivel": 3,
+   "liga": "Primera División RFEF - Group 2",
+   "ultimos": [
+    "D",
+    "V",
+    "E",
+    "V",
+    "E",
+    "D"
+   ]
+  },
+  "visitante": {
+   "nombre": "Eibar",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "V",
+    "D",
+    "E",
+    "V",
+    "E",
+    "D"
+   ]
+  },
+  "sede": null,
+  "estadio_local": "Camp Municipal Narcís Sala",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 1
+ },
+ "1651674": {
+  "local": {
+   "nombre": "Portugalete",
+   "nivel": 4,
+   "liga": "Segunda División RFEF - Group 1",
+   "ultimos": [
+    "E",
+    "D",
+    "E",
+    "V",
+    "V",
+    "E"
+   ]
+  },
+  "visitante": {
+   "nombre": "Deportivo La Coruna",
+   "nivel": 1,
+   "liga": "La Liga",
+   "ultimos": [
+    "D",
+    "E",
+    "V",
+    "V",
+    "D",
+    "E"
+   ]
+  },
+  "sede": null,
+  "estadio_local": "Estadio La Florida",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 1
+ },
+ "1651657": {
+  "local": {
+   "nombre": "Almeria",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "V",
+    "V",
+    "V",
+    "E",
+    "V",
+    "E"
+   ]
+  },
+  "visitante": {
+   "nombre": "Granada CF",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "E",
+    "V",
+    "V",
+    "V",
+    "V",
+    "V"
+   ]
+  },
+  "sede": null,
+  "estadio_local": "Power Horse Stadium – Estadio de los Juegos Mediterráneos",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 1
+ },
+ "1651666": {
+  "local": {
+   "nombre": "Cultural Leonesa",
+   "nivel": 3,
+   "liga": "Primera División RFEF - Group 1",
+   "ultimos": [
+    "D",
+    "V",
+    "D",
+    "E",
+    "D",
+    "V"
+   ]
+  },
+  "visitante": {
+   "nombre": "Castellón",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "V",
+    "V",
+    "E",
+    "V",
+    "V",
+    "V"
+   ]
+  },
+  "sede": null,
+  "estadio_local": "Estadio Municipal Reino de León",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 1
+ },
+ "1651671": {
+  "local": {
+   "nombre": "Mirandes",
+   "nivel": 3,
+   "liga": "Primera División RFEF - Group 1",
+   "ultimos": [
+    "D",
+    "V",
+    "D",
+    "V",
+    "E",
+    "V"
+   ]
+  },
+  "visitante": {
+   "nombre": "Leganes",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "E",
+    "V",
+    "V",
+    "V",
+    "D",
+    "D"
+   ]
+  },
+  "sede": "Estadio Municipal de Anduva",
+  "estadio_local": "Estadio Municipal de Anduva",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 1
+ },
+ "1651682": {
+  "local": {
+   "nombre": "Zamora",
+   "nivel": 3,
+   "liga": "Primera División RFEF - Group 1",
+   "ultimos": [
+    "V",
+    "D",
+    "E",
+    "D",
+    "D",
+    "V"
+   ]
+  },
+  "visitante": {
+   "nombre": "Valladolid",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "V",
+    "E",
+    "D",
+    "E",
+    "V",
+    "V"
+   ]
+  },
+  "sede": "Estadio Ruta de la Plata",
+  "estadio_local": "Estadio Ruta de la Plata",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 1
+ },
+ "1651678": {
+  "local": {
+   "nombre": "Sabadell",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "E",
+    "E",
+    "V",
+    "D",
+    "E",
+    "D"
+   ]
+  },
+  "visitante": {
+   "nombre": "Sporting Gijon",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "D",
+    "E",
+    "D",
+    "V",
+    "V",
+    "D"
+   ]
+  },
+  "sede": "Estadi de la Nova Creu Alta",
+  "estadio_local": "Estadi de la Nova Creu Alta",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 1
+ },
+ "1651667": {
+  "local": {
+   "nombre": "Eldense",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "V",
+    "D",
+    "V",
+    "D",
+    "D",
+    "V"
+   ]
+  },
+  "visitante": {
+   "nombre": "Tenerife",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "D",
+    "E",
+    "V",
+    "V",
+    "E",
+    "E"
+   ]
+  },
+  "sede": "Estadio Nuevo Pepico Amat",
+  "estadio_local": "Estadio Municipal Nuevo Pepico Amat",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 1
+ },
+ "1651675": {
+  "local": {
+   "nombre": "Rayo Majadahonda",
+   "nivel": 3,
+   "liga": "Primera División RFEF - Group 2",
+   "ultimos": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "V",
+    "V"
+   ]
+  },
+  "visitante": {
+   "nombre": "Mallorca",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "E",
+    "V",
+    "E",
+    "V",
+    "E",
+    "E"
+   ]
+  },
+  "sede": "Estadio Cerro del Espino",
+  "estadio_local": "Miniestadio Cerro del Espino",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 0
+ },
+ "1651680": {
+  "local": {
+   "nombre": "Sestao River",
+   "nivel": 4,
+   "liga": "Segunda División RFEF - Group 1",
+   "ultimos": [
+    "E",
+    "V",
+    "E",
+    "V",
+    "V",
+    "V"
+   ]
+  },
+  "visitante": {
+   "nombre": "Villarreal",
+   "nivel": 1,
+   "liga": "La Liga",
+   "ultimos": [
+    "V",
+    "D",
+    "V",
+    "D",
+    "D",
+    "V"
+   ]
+  },
+  "sede": "Estadio Las Llanas",
+  "estadio_local": "Estadio Las Llanas",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 0
+ },
+ "1651660": {
+  "local": {
+   "nombre": "Arosa",
+   "nivel": 4,
+   "liga": "Segunda División RFEF - Group 1",
+   "ultimos": [
+    "V",
+    "E",
+    "E",
+    "D",
+    "E",
+    "V"
+   ]
+  },
+  "visitante": {
+   "nombre": "Celta Vigo",
+   "nivel": 1,
+   "liga": "La Liga",
+   "ultimos": [
+    "D",
+    "D",
+    "V",
+    "E",
+    "D",
+    "D"
+   ]
+  },
+  "sede": null,
+  "estadio_local": "Estadio A Lomba",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 0
  }
 }

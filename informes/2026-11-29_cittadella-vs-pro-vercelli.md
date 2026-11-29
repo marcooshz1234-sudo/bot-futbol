@@ -1,10 +1,10 @@
 # Cittadella – PRO Vercelli
 **Serie C** · Girone A - 16 · 29/11/2026 14:30 (hora España) · Stadio Pier Cesare Tombolato
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
-_Actualizadas: 28/11 20:58_
+_Actualizadas: 29/11 08:20_
 
 - **1X2:** 1 **1.33**  ·  X **4.33**  ·  2 **7.50**
 - **Doble oportunidad:** 1X **1.06**  ·  12 **1.14**  ·  X2 **2.88**
@@ -31,6 +31,7 @@ _Actualizadas: 28/11 20:58_
     - 1,5: más **5.00** · menos **1.14**
 - **Córners más/menos:**
     - 8,5: más **1.73** · menos **2.00**
+    - 9: más **1.98** · menos **1.82**
 - **1X2 descanso:** 1 **1.80**  ·  X **2.40**  ·  2 **7.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
@@ -44,7 +45,7 @@ _Actualizadas: 28/11 20:58_
 - **Win Both Halves:** 1 **3.25**  ·  2 **34.00**
 - **Results/Both Teams Score:** Home/Yes **3.25**  ·  Draw/Yes **6.50**  ·  Away/Yes **13.00**  ·  Home/No **2.10**  ·  Draw/No **12.00**  ·  Away/No **15.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **4.50**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **2.50**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.20**  ·  Menos de 4 **2.30**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.40**
 
 ## Estadísticas de equipo
 | | Cittadella (total) | Cittadella en casa | PRO Vercelli (total) | PRO Vercelli fuera |

@@ -1,10 +1,10 @@
 # Rapid – FC Botosani
 **Liga I** · Regular Season - 17 · 29/11/2026 19:00 (hora España) · Superbet Arena - Giulesti
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
-_Actualizadas: 28/11 20:59_
+_Actualizadas: 29/11 08:20_
 
 - **1X2:** 1 **1.53**  ·  X **3.80**  ·  2 **5.25**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.22**  ·  X2 **2.25**
@@ -13,10 +13,10 @@ _Actualizadas: 28/11 20:59_
     - 1,5: más **1.18** · menos **4.50**
     - 2,5: más **1.62** · menos **2.25**
     - 3,5: más **2.50** · menos **1.50**
-    - 4,5: más **4.50** · menos **1.18**
+    - 4,5: más **4.33** · menos **1.20**
     - 5,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.30** · menos **3.40**
+    - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**

@@ -1,10 +1,10 @@
 # Academica – Torreense
 **Segunda Liga** · Regular Season - 12 · 30/11/2026 19:00 (hora España) · Estádio Cidade de Coimbra
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
-_Actualizadas: 28/11 20:59_
+_Actualizadas: 29/11 08:20_
 
 - **1X2:** 1 **2.55**  ·  X **3.10**  ·  2 **2.55**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.44**
@@ -48,7 +48,7 @@ _Actualizadas: 28/11 20:59_
     - 4,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
     - 3,5: más **1.62** · menos **2.20**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.20**  ·  Menos de 4 **2.38**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.80**  ·  Menos de 4 **2.00**
 
 ## Estadísticas de equipo
 | | Academica (total) | Academica en casa | Torreense (total) | Torreense fuera |

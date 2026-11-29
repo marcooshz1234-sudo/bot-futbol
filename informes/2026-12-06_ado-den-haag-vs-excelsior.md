@@ -1,7 +1,7 @@
 # ADO Den Haag – Excelsior
 **Eredivisie** · Regular Season - 15 · 06/12/2026 16:45 (hora España) · WerkTalent Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
 _Actualizadas: 28/11 21:02_

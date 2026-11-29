@@ -5117,7 +5117,12 @@
   "analisis": {
    "liga": "Ligue 1",
    "prob_cuota": 0.781
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   0
+  ]
  },
  {
   "tipster": "MAX ANALISTA",

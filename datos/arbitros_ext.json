@@ -180,11 +180,10 @@
  },
  "Francois Letexier": {
   "tarjetas": [
-   1,
-   0,
-   8
+   3,
+   1
   ],
-  "act": "2026-11-21"
+  "act": "2026-11-29"
  },
  "Irfan Peljto": {
   "tarjetas": [
@@ -675,6 +674,7 @@
  },
  "Marco Di Bello": {
   "tarjetas": [
+   3,
    0,
    1,
    3,
@@ -683,7 +683,7 @@
    5,
    8
   ],
-  "act": "2026-11-21"
+  "act": "2026-11-29"
  },
  "Daniele Doveri": {
   "tarjetas": [
@@ -1198,5 +1198,18 @@
    2
   ],
   "act": "2026-11-28"
+ },
+ "Isidro Diaz de Mera Escuderos": {
+  "tarjetas": [
+   6,
+   4,
+   3,
+   4,
+   5,
+   8,
+   2,
+   6
+  ],
+  "act": "2026-11-29"
  }
 }

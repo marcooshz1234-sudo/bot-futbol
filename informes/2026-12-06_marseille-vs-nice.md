@@ -1,7 +1,7 @@
 # Marseille – Nice
 **Ligue 1** · Regular Season - 13 · 06/12/2026 20:45 (hora España) · Orange Vélodrome
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
 _Actualizadas: 28/11 21:02_
@@ -50,52 +50,52 @@ _Actualizadas: 28/11 21:02_
 ## Estadísticas de equipo
 | | Marseille (total) | Marseille en casa | Nice (total) | Nice fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 8 | 11 | 5 |
-| Forma (últimos 5) | VDVVV | VDVVD | DVVVD | VVDDD |
-| Balance | 8V 0E 8D | 4V 0E 4D | 5V 2E 4D | 2V 0E 3D |
-| Goles a favor / partido | 1,69 | 2,00 | 1,55 | 1,00 |
-| Goles en contra / partido | 1,44 | 1,50 | 1,36 | 1,40 |
-| Goles a favor 1ª parte | 0,75 | 1,00 | 0,82 | 0,40 |
-| Goles a favor 2ª parte | 0,94 | 1,00 | 0,73 | 0,60 |
-| Goles en contra 1ª parte | 0,50 | 0,38 | 0,82 | 0,80 |
-| Goles en contra 2ª parte | 0,94 | 1,12 | 0,55 | 0,60 |
-| Más de 1,5 goles | 69% | 75% | 82% | 80% |
-| Más de 2,5 goles | 50% | 62% | 64% | 60% |
-| Más de 3,5 goles | 38% | 50% | 18% | 0% |
-| Ambos marcan | 44% | 50% | 64% | 40% |
-| Portería a cero | 31% | 38% | 18% | 20% |
-| Se queda sin marcar | 25% | 12% | 27% | 40% |
-| xG a favor | 1,54 | 1,53 | 1,37 | 1,16 |
-| xG en contra | 1,92 | 2,19 | 1,67 | 1,80 |
-| Tiros / partido | 12,6 | 12,2 | 11,6 | 12,8 |
-| Tiros a puerta / partido | 4,2 | 5,0 | 4,3 | 4,6 |
+| Partidos analizados | 16 | 8 | 12 | 5 |
+| Forma (últimos 5) | VDVVV | VDVVD | VDVVV | VVDDD |
+| Balance | 8V 0E 8D | 4V 0E 4D | 6V 2E 4D | 2V 0E 3D |
+| Goles a favor / partido | 1,69 | 2,00 | 1,75 | 1,00 |
+| Goles en contra / partido | 1,44 | 1,50 | 1,33 | 1,40 |
+| Goles a favor 1ª parte | 0,75 | 1,00 | 0,92 | 0,40 |
+| Goles a favor 2ª parte | 0,94 | 1,00 | 0,83 | 0,60 |
+| Goles en contra 1ª parte | 0,50 | 0,38 | 0,83 | 0,80 |
+| Goles en contra 2ª parte | 0,94 | 1,12 | 0,50 | 0,60 |
+| Más de 1,5 goles | 69% | 75% | 83% | 80% |
+| Más de 2,5 goles | 50% | 62% | 67% | 60% |
+| Más de 3,5 goles | 38% | 50% | 25% | 0% |
+| Ambos marcan | 44% | 50% | 67% | 40% |
+| Portería a cero | 31% | 38% | 17% | 20% |
+| Se queda sin marcar | 25% | 12% | 25% | 40% |
+| xG a favor | 1,54 | 1,53 | 1,50 | 1,16 |
+| xG en contra | 1,92 | 2,19 | 1,61 | 1,80 |
+| Tiros / partido | 12,6 | 12,2 | 12,1 | 12,8 |
+| Tiros a puerta / partido | 4,2 | 5,0 | 4,5 | 4,6 |
 | Tiros recibidos | 14,8 | 15,6 | 12,8 | 11,8 |
-| Tiros a puerta recibidos | 5,4 | 5,9 | 5,1 | 5,2 |
-| Posesión media % | 55 | 53 | 51 | 55 |
-| Córners a favor | 4,2 | 4,1 | 5,1 | 6,4 |
-| Córners en contra | 3,8 | 3,6 | 3,8 | 3,0 |
-| Córners a favor 1ª parte | 2,5 | 2,5 | 2,0 | 1,8 |
-| Córners a favor 2ª parte | 1,8 | 1,6 | 3,1 | 4,6 |
-| Córners totales del partido | 8,0 | 7,8 | 8,9 | 9,4 |
-| Córners totales 1ª parte | 4,4 | 4,2 | 3,6 | 2,6 |
-| Córners totales 2ª parte | 3,6 | 3,5 | 5,3 | 6,8 |
-| Más de 8,5 córners | 38% | 38% | 64% | 80% |
-| Más de 9,5 córners | 25% | 25% | 64% | 80% |
-| Más de 10,5 córners | 6% | 0% | 27% | 20% |
-| Faltas cometidas | 11,3 | 11,2 | 9,6 | 9,8 |
-| Faltas recibidas | 12,1 | 11,1 | 9,5 | 9,2 |
-| Amarillas propias | 1,8 | 1,8 | 2,3 | 2,4 |
-| Amarillas del rival | 2,1 | 2,1 | 1,3 | 1,4 |
+| Tiros a puerta recibidos | 5,4 | 5,9 | 4,8 | 5,2 |
+| Posesión media % | 55 | 53 | 52 | 55 |
+| Córners a favor | 4,2 | 4,1 | 5,2 | 6,4 |
+| Córners en contra | 3,8 | 3,6 | 4,1 | 3,0 |
+| Córners a favor 1ª parte | 2,5 | 2,5 | 2,3 | 1,8 |
+| Córners a favor 2ª parte | 1,8 | 1,6 | 2,9 | 4,6 |
+| Córners totales del partido | 8,0 | 7,8 | 9,3 | 9,4 |
+| Córners totales 1ª parte | 4,4 | 4,2 | 4,2 | 2,6 |
+| Córners totales 2ª parte | 3,6 | 3,5 | 5,1 | 6,8 |
+| Más de 8,5 córners | 38% | 38% | 67% | 80% |
+| Más de 9,5 córners | 25% | 25% | 67% | 80% |
+| Más de 10,5 córners | 6% | 0% | 33% | 20% |
+| Faltas cometidas | 11,3 | 11,2 | 9,9 | 9,8 |
+| Faltas recibidas | 12,1 | 11,1 | 9,4 | 9,2 |
+| Amarillas propias | 1,8 | 1,8 | 2,2 | 2,4 |
+| Amarillas del rival | 2,1 | 2,1 | 1,2 | 1,4 |
 | Rojas / partido | 0,06 | 0,12 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Marseille | Recibe Marseille | Tarjetas Marseille | Goles Nice | Recibe Nice | Tarjetas Nice |
 |---|---|---|---|---|---|---|
-| 1-15' | 4 | 5 | 0 | 3 | 3 | 2 |
-| 16-30' | 3 | 2 | 1 | 2 | 1 | 1 |
-| 31-45' | 5 | 1 | 7 | 4 | 5 | 2 |
-| 46-60' | 6 | 4 | 1 | 1 | 2 | 4 |
-| 61-75' | 2 | 4 | 5 | 3 | 1 | 8 |
+| 1-15' | 4 | 5 | 0 | 4 | 3 | 2 |
+| 16-30' | 3 | 2 | 1 | 2 | 2 | 1 |
+| 31-45' | 5 | 1 | 7 | 5 | 5 | 2 |
+| 46-60' | 6 | 4 | 1 | 1 | 2 | 5 |
+| 61-75' | 2 | 4 | 5 | 5 | 1 | 8 |
 | 76-90' | 7 | 7 | 16 | 4 | 3 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -148,33 +148,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Nice
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-28 | Ligue 1 | Nice 4-1 Estac Troyes | casa | 7-7 | 17 (7) - 12 (2) | 1-0 |
 | 2026-11-21 | Ligue 1 | Nice 2-3 Paris Saint Germain | casa | 1-5 | 4 (3) - 14 (5) | 2-0 |
 | 2026-11-08 | Ligue 1 | Angers 0-2 Nice | fuera | 4-6 | 16 (8) - 12 (4) | 1-3 |
 | 2026-10-30 | Ligue 1 | Nice 5-2 Rennes | casa | 4-7 | 17 (8) - 18 (9) | 4-3 |
 | 2026-10-23 | Ligue 1 | Stade Brestois 29 1-2 Nice | fuera | 7-3 | 9 (2) - 13 (7) | 5-3 |
 | 2026-10-18 | Ligue 1 | Lyon 2-1 Nice | fuera | 9-1 | 12 (5) - 8 (4) | 4-0 |
-| 2026-10-11 | Ligue 1 | Nice 2-1 Strasbourg | casa | 2-3 | 11 (6) - 11 (3) | 1-1 |
 
 ## Jugadores de Nice
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Y. Diouf | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,2 | 1 | 0 |
-| Y. Ndayishimiye | D | 11 | 958 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 6 | 6 | 0,5 | 3 | 0 |
-| J. Clauss | M | 11 | 927 | 3 | 3 | 16 | 1,5 | 8 | 0,7 | 3 | 4 | 0,4 | 0 | 0 |
+| Y. Diouf | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,2 | 1 | 0 |
+| Y. Ndayishimiye | D | 12 | 1048 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 6 | 6 | 0,5 | 3 | 0 |
+| J. Clauss | M | 12 | 1017 | 3 | 4 | 18 | 1,5 | 9 | 0,8 | 4 | 4 | 0,3 | 0 | 0 |
+| E. Wahi | F | 11 | 854 | 9 | 2 | 25 | 2,3 | 16 | 1,5 | 2 | 14 | 1,3 | 4 | 0 |
+| N. Nkounkou | M | 10 | 837 | 0 | 2 | 9 | 0,9 | 4 | 0,4 | 13 | 4 | 0,4 | 2 | 0 |
+| Mohamed Abdelmonem | D | 11 | 827 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 9 | 10 | 0,9 | 3 | 0 |
 | X. Mandza Tsiendi | D | 10 | 826 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 5 | 3 | 0,3 | 1 | 0 |
-| E. Wahi | F | 10 | 772 | 6 | 2 | 20 | 2,0 | 12 | 1,2 | 2 | 14 | 1,4 | 4 | 0 |
-| N. Nkounkou | M | 9 | 763 | 0 | 0 | 7 | 0,8 | 4 | 0,4 | 12 | 4 | 0,4 | 2 | 0 |
-| Mohamed Abdelmonem | D | 10 | 737 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 10 | 1,0 | 3 | 0 |
-| M. Amoura | M | 9 | 691 | 3 | 2 | 18 | 2,0 | 7 | 0,8 | 11 | 3 | 0,3 | 3 | 0 |
-| G. Hein | M | 11 | 684 | 0 | 3 | 5 | 0,5 | 3 | 0,3 | 3 | 4 | 0,4 | 0 | 0 |
-| A. Witsel | M | 9 | 667 | 0 | 0 | 6 | 0,7 | 2 | 0,2 | 2 | 9 | 1,0 | 0 | 0 |
-| D. Coulibaly | M | 10 | 642 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 11 | 7 | 0,7 | 1 | 0 |
-| S. Diop | M | 11 | 517 | 2 | 3 | 7 | 0,6 | 4 | 0,4 | 6 | 5 | 0,5 | 2 | 0 |
-| H. Boudaoui | M | 7 | 508 | 0 | 0 | 6 | 0,9 | 0 | 0,0 | 13 | 10 | 1,4 | 1 | 0 |
-| A. Seidu | D | 5 | 311 | 0 | 0 | 2 | 0,4 | 0 | 0,0 | 4 | 6 | 1,2 | 1 | 0 |
-| N. Ngoumou | F | 8 | 188 | 0 | 0 | 4 | 0,5 | 2 | 0,2 | 0 | 2 | 0,2 | 0 | 0 |
+| M. Amoura | M | 10 | 752 | 3 | 3 | 20 | 2,0 | 7 | 0,7 | 12 | 3 | 0,3 | 3 | 0 |
+| A. Witsel | M | 10 | 741 | 0 | 0 | 6 | 0,6 | 2 | 0,2 | 2 | 9 | 0,9 | 0 | 0 |
+| G. Hein | M | 12 | 713 | 0 | 3 | 5 | 0,4 | 3 | 0,2 | 3 | 5 | 0,4 | 0 | 0 |
+| D. Coulibaly | M | 11 | 658 | 0 | 0 | 5 | 0,5 | 2 | 0,2 | 11 | 7 | 0,6 | 1 | 0 |
+| H. Boudaoui | M | 8 | 598 | 0 | 0 | 7 | 0,9 | 0 | 0,0 | 15 | 14 | 1,8 | 1 | 0 |
+| S. Diop | M | 12 | 591 | 2 | 3 | 9 | 0,8 | 5 | 0,4 | 8 | 6 | 0,5 | 3 | 0 |
+| A. Seidu | D | 6 | 401 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 5 | 8 | 1,3 | 1 | 0 |
+| N. Ngoumou | F | 9 | 196 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 0 | 2 | 0,2 | 0 | 0 |
 | Melvin Bard | M | 2 | 172 | 0 | 0 | 1 | 0,5 | 0 | 0,0 | 1 | 2 | 1,0 | 0 | 0 |
 | Antoine Mendy | D | 3 | 124 | 0 | 0 | 1 | 0,3 | 0 | 0,0 | 1 | 2 | 0,7 | 0 | 0 |
 | Everton Pereira | M | 3 | 115 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 2 | 0,7 | 0 | 0 |
-| A. Abdi | D | 4 | 71 | 1 | 0 | 2 | 0,5 | 1 | 0,2 | 2 | 1 | 0,2 | 0 | 0 |
-| Zoumana Diallo | F | 1 | 60 | 0 | 0 | 1 | 1,0 | 0 | 0,0 | 3 | 0 | 0,0 | 1 | 0 |
+| A. Abdi | D | 5 | 87 | 1 | 0 | 2 | 0,4 | 1 | 0,2 | 3 | 1 | 0,2 | 0 | 0 |
+| M. Sanson | M | 5 | 74 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 4 | 2 | 0,4 | 0 | 0 |

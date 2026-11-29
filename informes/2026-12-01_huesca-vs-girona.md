@@ -1,7 +1,7 @@
 # Huesca – Girona
 **Copa del Rey** · Round of 64 · 01/12/2026 19:30 (hora España) · Estadio El Alcoraz
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

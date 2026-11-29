@@ -1,7 +1,7 @@
 # Genoa – Torino
 **Serie A** · Regular Season - 14 · 06/12/2026 12:30 (hora España) · Stadio Luigi Ferraris
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 28/11 21:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 08:23._
 
 ## Cuotas Bet365
 _Actualizadas: 28/11 21:01_
@@ -43,41 +43,41 @@ _Actualizadas: 28/11 21:01_
 ## Estadísticas de equipo
 | | Genoa (total) | Genoa en casa | Torino (total) | Torino fuera |
 |---|---|---|---|---|
-| Partidos analizados | 14 | 9 | 15 | 6 |
-| Forma (últimos 5) | VDVVV | DVVVV | DDEDD | DDVEV |
-| Balance | 7V 1E 6D | 5V 1E 3D | 5V 2E 8D | 2V 1E 3D |
-| Goles a favor / partido | 1,29 | 1,44 | 1,13 | 1,17 |
-| Goles en contra / partido | 1,21 | 1,22 | 1,40 | 1,17 |
-| Goles a favor 1ª parte | 0,86 | 0,89 | 0,47 | 0,50 |
-| Goles a favor 2ª parte | 0,43 | 0,56 | 0,67 | 0,67 |
-| Goles en contra 1ª parte | 0,71 | 0,78 | 0,47 | 0,33 |
-| Goles en contra 2ª parte | 0,50 | 0,44 | 0,93 | 0,83 |
-| Más de 1,5 goles | 79% | 78% | 80% | 83% |
-| Más de 2,5 goles | 43% | 44% | 53% | 50% |
-| Más de 3,5 goles | 14% | 22% | 13% | 0% |
-| Ambos marcan | 50% | 56% | 60% | 50% |
-| Portería a cero | 29% | 33% | 13% | 17% |
-| Se queda sin marcar | 21% | 11% | 27% | 33% |
+| Partidos analizados | 15 | 9 | 15 | 6 |
+| Forma (últimos 5) | DVDVV | DVVVV | DDEDD | DDVEV |
+| Balance | 7V 1E 7D | 5V 1E 3D | 5V 2E 8D | 2V 1E 3D |
+| Goles a favor / partido | 1,20 | 1,44 | 1,13 | 1,17 |
+| Goles en contra / partido | 1,40 | 1,22 | 1,40 | 1,17 |
+| Goles a favor 1ª parte | 0,80 | 0,89 | 0,47 | 0,50 |
+| Goles a favor 2ª parte | 0,40 | 0,56 | 0,67 | 0,67 |
+| Goles en contra 1ª parte | 0,87 | 0,78 | 0,47 | 0,33 |
+| Goles en contra 2ª parte | 0,53 | 0,44 | 0,93 | 0,83 |
+| Más de 1,5 goles | 80% | 78% | 80% | 83% |
+| Más de 2,5 goles | 47% | 44% | 53% | 50% |
+| Más de 3,5 goles | 20% | 22% | 13% | 0% |
+| Ambos marcan | 47% | 56% | 60% | 50% |
+| Portería a cero | 27% | 33% | 13% | 17% |
+| Se queda sin marcar | 27% | 11% | 27% | 33% |
 | xG a favor | 1,04 | 1,06 | 1,17 | 0,97 |
-| xG en contra | 1,30 | 1,30 | 1,50 | 1,62 |
-| Tiros / partido | 13,6 | 15,3 | 11,3 | 10,7 |
+| xG en contra | 1,38 | 1,30 | 1,50 | 1,62 |
+| Tiros / partido | 13,5 | 15,3 | 11,3 | 10,7 |
 | Tiros a puerta / partido | 3,9 | 4,4 | 3,5 | 3,2 |
 | Tiros recibidos | 14,7 | 14,2 | 15,8 | 18,5 |
 | Tiros a puerta recibidos | 4,3 | 4,1 | 5,0 | 6,7 |
-| Posesión media % | 43 | 42 | 51 | 54 |
-| Córners a favor | 4,7 | 5,6 | 4,1 | 4,7 |
-| Córners en contra | 4,9 | 5,1 | 5,2 | 4,8 |
-| Córners a favor 1ª parte | 2,4 | 2,9 | 2,1 | 2,7 |
-| Córners a favor 2ª parte | 2,4 | 2,7 | 2,1 | 2,0 |
-| Córners totales del partido | 9,6 | 10,7 | 9,3 | 9,5 |
-| Córners totales 1ª parte | 4,1 | 4,8 | 4,6 | 4,3 |
-| Córners totales 2ª parte | 5,4 | 5,9 | 4,7 | 5,2 |
-| Más de 8,5 córners | 57% | 78% | 47% | 33% |
-| Más de 9,5 córners | 43% | 67% | 33% | 33% |
-| Más de 10,5 córners | 29% | 44% | 33% | 33% |
-| Faltas cometidas | 9,8 | 10,2 | 10,8 | 11,2 |
-| Faltas recibidas | 11,4 | 9,4 | 11,7 | 12,8 |
-| Amarillas propias | 1,8 | 1,8 | 0,9 | 1,7 |
+| Posesión media % | 42 | 42 | 51 | 54 |
+| Córners a favor | 4,9 | 5,6 | 4,1 | 4,7 |
+| Córners en contra | 4,8 | 5,1 | 5,2 | 4,8 |
+| Córners a favor 1ª parte | 2,5 | 2,9 | 2,1 | 2,7 |
+| Córners a favor 2ª parte | 2,3 | 2,7 | 2,1 | 2,0 |
+| Córners totales del partido | 9,7 | 10,7 | 9,3 | 9,5 |
+| Córners totales 1ª parte | 4,4 | 4,8 | 4,6 | 4,3 |
+| Córners totales 2ª parte | 5,3 | 5,9 | 4,7 | 5,2 |
+| Más de 8,5 córners | 60% | 78% | 47% | 33% |
+| Más de 9,5 córners | 47% | 67% | 33% | 33% |
+| Más de 10,5 córners | 33% | 44% | 33% | 33% |
+| Faltas cometidas | 9,4 | 10,2 | 10,8 | 11,2 |
+| Faltas recibidas | 11,1 | 9,4 | 11,7 | 12,8 |
+| Amarillas propias | 1,7 | 1,8 | 0,9 | 1,7 |
 | Amarillas del rival | 1,6 | 1,4 | 1,2 | 1,5 |
 | Rojas / partido | 0,07 | 0,11 | 0,00 | 0,00 |
 
@@ -85,10 +85,10 @@ _Actualizadas: 28/11 21:01_
 | Tramo | Goles Genoa | Recibe Genoa | Tarjetas Genoa | Goles Torino | Recibe Torino | Tarjetas Torino |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 2 | 4 | 2 | 1 | 0 |
-| 16-30' | 5 | 5 | 0 | 2 | 0 | 3 |
-| 31-45' | 3 | 3 | 2 | 3 | 7 | 4 |
-| 46-60' | 1 | 1 | 5 | 1 | 3 | 1 |
-| 61-75' | 2 | 2 | 5 | 6 | 4 | 4 |
+| 16-30' | 5 | 6 | 0 | 2 | 0 | 3 |
+| 31-45' | 3 | 5 | 2 | 3 | 7 | 4 |
+| 46-60' | 1 | 2 | 5 | 1 | 3 | 1 |
+| 61-75' | 2 | 2 | 6 | 6 | 4 | 4 |
 | 76-90' | 3 | 4 | 10 | 4 | 7 | 2 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -107,36 +107,36 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Genoa
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-28 | Serie A | Inter 4-0 Genoa | fuera | 7-4 | 11 (3) - 15 (4) | 1-2 |
 | 2026-11-22 | Serie A | Sassuolo 0-2 Genoa | fuera | 3-5 | 11 (5) - 25 (7) | 0-1 |
 | 2026-11-08 | Serie A | Genoa 1-2 AC Milan | casa | 3-0 | 17 (5) - 6 (2) | 2-4 |
 | 2026-11-01 | Serie A | Lecce 1-2 Genoa | fuera | 3-6 | 13 (3) - 18 (7) | 1-2 |
 | 2026-10-28 | Serie A | Genoa 2-0 Juventus | casa | 6-9 | 14 (2) - 17 (4) | 0-1 |
 | 2026-10-25 | Serie A | Genoa 1-0 Venezia | casa | 2-10 | 7 (4) - 19 (5) | 1-0 |
-| 2026-10-17 | Serie A | AS Roma 2-0 Genoa | fuera | 3-5 | 9 (1) - 15 (5) | 3-2 |
 
 ## Jugadores de Genoa
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| J. Bijlow | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| J. Bijlow | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| A. Marcandalli | D | 15 | 1177 | 1 | 0 | 6 | 0,4 | 1 | 0,1 | 12 | 6 | 0,4 | 3 | 0 |
+| M. Ellertsson | M | 14 | 1172 | 2 | 1 | 9 | 0,6 | 3 | 0,2 | 12 | 16 | 1,1 | 2 | 0 |
+| J. Vásquez | D | 14 | 1161 | 2 | 0 | 11 | 0,8 | 3 | 0,2 | 8 | 11 | 0,8 | 4 | 1 |
 | L. Østigård | D | 13 | 1101 | 0 | 0 | 9 | 0,7 | 5 | 0,4 | 11 | 10 | 0,8 | 5 | 0 |
-| M. Ellertsson | M | 13 | 1090 | 2 | 1 | 7 | 0,5 | 3 | 0,2 | 12 | 14 | 1,1 | 2 | 0 |
-| A. Marcandalli | D | 14 | 1087 | 1 | 0 | 5 | 0,4 | 1 | 0,1 | 11 | 5 | 0,4 | 2 | 0 |
-| J. Vásquez | D | 13 | 1071 | 2 | 0 | 10 | 0,8 | 3 | 0,2 | 7 | 11 | 0,8 | 4 | 1 |
-| M. Frendrup | M | 12 | 948 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 7 | 7 | 0,6 | 0 | 0 |
-| M. Osmajić | F | 11 | 908 | 6 | 1 | 19 | 1,7 | 8 | 0,7 | 10 | 17 | 1,5 | 0 | 0 |
-| Vítinha | F | 13 | 688 | 0 | 0 | 20 | 1,5 | 7 | 0,5 | 5 | 11 | 0,8 | 1 | 0 |
-| Junior Messias | M | 13 | 677 | 2 | 1 | 12 | 0,9 | 5 | 0,4 | 8 | 22 | 1,7 | 0 | 0 |
+| M. Frendrup | M | 13 | 982 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 7 | 7 | 0,5 | 0 | 0 |
+| M. Osmajić | F | 12 | 974 | 6 | 1 | 21 | 1,8 | 10 | 0,8 | 11 | 17 | 1,4 | 0 | 0 |
+| Junior Messias | M | 14 | 733 | 2 | 1 | 14 | 1,0 | 5 | 0,4 | 8 | 23 | 1,6 | 0 | 0 |
+| Vítinha | F | 14 | 722 | 0 | 0 | 20 | 1,4 | 7 | 0,5 | 5 | 11 | 0,8 | 1 | 0 |
 | T. Baldanzi | M | 10 | 630 | 2 | 2 | 16 | 1,6 | 4 | 0,4 | 8 | 4 | 0,4 | 0 | 0 |
-| K. Ehizibue | M | 8 | 504 | 1 | 0 | 4 | 0,5 | 1 | 0,1 | 7 | 7 | 0,9 | 2 | 0 |
+| K. Ehizibue | M | 9 | 594 | 1 | 0 | 4 | 0,4 | 1 | 0,1 | 7 | 7 | 0,8 | 2 | 0 |
+| S. Wiafe | M | 10 | 555 | 0 | 1 | 11 | 1,1 | 3 | 0,3 | 10 | 3 | 0,3 | 1 | 0 |
+| H. Traorè | M | 8 | 503 | 0 | 1 | 4 | 0,5 | 0 | 0,0 | 6 | 4 | 0,5 | 2 | 0 |
 | L. Colombo | F | 12 | 477 | 1 | 2 | 9 | 0,8 | 5 | 0,4 | 10 | 11 | 0,9 | 0 | 0 |
-| S. Wiafe | M | 9 | 465 | 0 | 1 | 9 | 1,0 | 2 | 0,2 | 10 | 3 | 0,3 | 1 | 0 |
-| H. Traorè | M | 7 | 447 | 0 | 1 | 4 | 0,6 | 0 | 0,0 | 6 | 3 | 0,4 | 2 | 0 |
+| S. Otoa | D | 7 | 435 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 6 | 5 | 0,7 | 2 | 0 |
 | D. Sow | M | 8 | 372 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 4 | 5 | 0,6 | 1 | 0 |
 | Alexsandro Amorim | M | 9 | 368 | 0 | 0 | 4 | 0,4 | 3 | 0,3 | 2 | 4 | 0,4 | 1 | 0 |
 | S. El Shaarawy | F | 8 | 361 | 0 | 2 | 10 | 1,2 | 2 | 0,2 | 3 | 4 | 0,5 | 0 | 0 |
-| S. Otoa | D | 6 | 345 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 5 | 4 | 0,7 | 2 | 0 |
+| M. Mitaj | M | 5 | 302 | 0 | 1 | 5 | 1,0 | 2 | 0,4 | 0 | 0 | 0,0 | 0 | 0 |
 | Brooke Norton-Cuffy | M | 3 | 270 | 0 | 1 | 3 | 1,0 | 1 | 0,3 | 0 | 1 | 0,3 | 0 | 0 |
-| D. Puczka | D | 6 | 240 | 0 | 1 | 1 | 0,2 | 0 | 0,0 | 2 | 1 | 0,2 | 0 | 0 |
 
 ## Últimos partidos de Torino
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
