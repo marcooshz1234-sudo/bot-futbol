@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-29",
- "generado": "2026-11-29T20:51+01:00",
+ "generado": "2026-11-29T21:21+01:00",
  "rango": [
   "2026-11-29",
   "2026-12-02"
@@ -335,38 +335,6 @@
     }
    ],
    "cuota": 2.07
-  },
-  {
-   "equipo": "Cagliari",
-   "liga": "Serie A",
-   "partido": "Cagliari–AC Milan",
-   "hora": "2026-11-30T20:45",
-   "logo": "https://media.api-sports.io/football/teams/490.png",
-   "patas": [
-    {
-     "sel": "1550208|Home Corners Over/Under|Over 2.5",
-     "texto": "Cagliari: más de 2,5 córners",
-     "cuota": 1.57,
-     "p": 0.776,
-     "dato": "Cagliari saca 4,1 córners y el rival concede 4,1",
-     "nota": 0.8714920433780974,
-     "partido": "Cagliari–AC Milan",
-     "hora": "2026-11-30T20:45"
-    },
-    {
-     "sel": "1550208|Player Fouls Committed|Paul Mendy - 2",
-     "texto": "Paul Mendy: comete 2+ faltas",
-     "cuota": 1.4,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,41 por 90' (1-2-2-3-2)",
-     "nota": 0.7792857142857144,
-     "equipo": "Cagliari",
-     "lado": "L",
-     "partido": "Cagliari–AC Milan",
-     "hora": "2026-11-30T20:45"
-    }
-   ],
-   "cuota": 2.2
   }
  ],
  "destacadas": [

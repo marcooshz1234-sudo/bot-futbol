@@ -24445,14 +24445,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/1934",
-   "fecha": "2026-11-28T20:02",
-   "texto": "Todas asi",
-   "foto": true,
-   "visto": "2026-11-28T20:08",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_1934.jpg"
-  },
-  {
    "id": "-1004443249454/1935",
    "fecha": "2026-11-28T20:03",
    "texto": "",
@@ -26029,6 +26021,13 @@
    "foto": true,
    "visto": "2026-11-29T21:08",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2136.jpg"
+  },
+  {
+   "id": "-1004443249454/2137",
+   "fecha": "2026-11-29T21:11",
+   "texto": "yo si un pelotudo se hace echar a los 5min no puedo hacer mas nada",
+   "foto": false,
+   "visto": "2026-11-29T21:18"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
