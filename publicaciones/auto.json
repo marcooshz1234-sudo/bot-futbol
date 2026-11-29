@@ -19306,7 +19306,7 @@
     ],
     "cuotas": [
       1.57,
-      1.62,
+      1.44,
       1.67
     ],
     "solo_redes": true,
@@ -19326,7 +19326,8 @@
     "cuota_bet365": 4.34,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-11-29T07:38"
   },
   {
     "id": "2026-11-29-loca-th-0900-x500",
