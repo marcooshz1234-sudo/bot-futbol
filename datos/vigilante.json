@@ -167,12 +167,8 @@
  },
  "abiertos": [
   {
-   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
-  },
-  {
-   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
+   "clave": "repe-2026-11-29-1550213|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0300-lista-ambos)"
   },
   {
    "clave": "repe-2026-11-29-1557477|Both Teams Score|Yes",
@@ -183,16 +179,20 @@
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
+   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+  },
+  {
    "clave": "repe-2026-11-29-1570471|Both Teams Score|Yes",
    "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1640-escudos)"
   },
   {
-   "clave": "repe-2026-11-29-1550213|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0300-lista-ambos)"
+   "clave": "repe-2026-11-29-1550207|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
   },
   {
-   "clave": "repe-2026-11-29-1552836|Both Teams Score|Yes",
-   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0300-lista-ambos, loca-th-1500-lista-ambos)"
+   "clave": "repe-2026-11-29-1550215|Both Teams Score|Yes",
+   "t": "🔁 29/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0800-escudos)"
   },
   {
    "clave": "repe-2026-11-29-1575233|Player Fouls Committed|Yannick Engelhardt - 2",
@@ -255,15 +255,11 @@
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-reto, loca-th-noche-2330-escudos)"
   },
   {
-   "clave": "prensa-1552833-b702042b",
-   "t": "📰 Lyon–Monaco: «Monaco viaja a Lyon con bajas y dudas sobre Paris Brunner» (Tu Futbolero) · tenemos 1 post(s) de este partido: loca-th-2020-x100"
-  },
-  {
    "clave": "regla-escudos-2026-11-30-estrella-1550208",
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Home Corners Over/Under|Over 2.5 · «Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐» (20:10)"
   }
  ],
- "revisado": "2026-11-29T20:13",
+ "revisado": "2026-11-29T20:24",
  "historial": [
   {
    "hora": "2026-11-29T20:04",
