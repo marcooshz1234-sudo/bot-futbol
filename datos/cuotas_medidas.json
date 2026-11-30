@@ -8023,5 +8023,33 @@
     0.99
    ]
   ]
+ },
+ {
+  "id": "2026-12-01-loca-th-noche-2330-escudos",
+  "fecha": "2026-11-30T23:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557491|Both Teams Score|Yes",
+   "1557491|Away Player Shots|Julio Enciso - 3",
+   "1557491|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.57,
+   1.67,
+   1.83
+  ],
+  "real": 4.02,
+  "multiplicando": 4.798,
+  "aj": 0.729726437711346,
+  "parejas": [
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
  }
 ]
