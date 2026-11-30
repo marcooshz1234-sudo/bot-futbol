@@ -17591,9 +17591,56 @@
   "1651669": [],
   "1651656": [],
   "1651673": [],
-  "1648187": []
+  "1648187": [],
+  "1651663": [],
+  "1651672": [],
+  "1651664": [],
+  "1648353": [],
+  "1557491": [
+   {
+    "equipo": 1346,
+    "jugador": "A. Amenda",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 1346,
+    "jugador": "T. Awoniyi",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 1346,
+    "jugador": "J. Eccles",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 1346,
+    "jugador": "L. Woolfenden",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 1346,
+    "jugador": "H. Wright",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 1346,
+    "jugador": "C. Yirenkyi",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   }
+  ],
+  "1651681": [],
+  "1639884": [],
+  "1648352": [],
+  "1651668": [],
+  "1648186": []
  },
- "ultima": "2026-11-30T14:44:36.304580+01:00",
+ "ultima": "2026-11-30T15:17:20.313887+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
