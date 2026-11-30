@@ -3580,5 +3580,29 @@
     "verde_de": "2026-11-30-pick-extra-espanyol-remates",
     "enviado": "2026-11-30T23:14",
     "mensaje_id": 696
+  },
+  {
+    "id": "2026-11-30-verde-auto-2026-11-30-pick-extra-benfica",
+    "fecha": "2026-11-30T23:27",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Más de 2,5 goles\n\n📈 Cuota @1,44",
+    "foto": "publicaciones/media/2026-11-30-verde-auto-2026-11-30-pick-extra-benfica.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-11-30-pick-extra-benfica"
+  },
+  {
+    "id": "2026-11-30-balance-auto",
+    "fecha": "2026-11-30T23:27",
+    "texto": "📊 RESUMEN DEL LUNES 🍀\n\n✅ 2 de 3 picks en verde\n\n😤 Se nos escaparon:\n🔸 Combi de 2 (se cayó por: Cagliari marca) · Cagliari 0–1 AC Milan\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-11-30-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
