@@ -31748,10 +31748,10 @@
      "867": [],
      "499": []
     },
-    "prob_aprendida": 0.709,
+    "prob_aprendida": 0.71,
     "prob_bet365": 0.6988057880877978,
-    "prob_tipo": 0.8190897809100659,
-    "prob_sin_calibrar": 0.7100715181385778
+    "prob_tipo": 0.8215989821121175,
+    "prob_sin_calibrar": 0.7104804675812374
    },
    {
     "partido_id": 1550208,
@@ -31779,10 +31779,10 @@
       "L. Modrić"
      ]
     },
-    "prob_aprendida": 0.682,
+    "prob_aprendida": 0.681,
     "prob_bet365": 0.6132589765454988,
     "prob_tipo": 0.8182329345124559,
-    "prob_sin_calibrar": 0.6825649515640876
+    "prob_sin_calibrar": 0.6821079454134645
    }
   ],
   "hora": null,

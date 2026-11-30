@@ -1,10 +1,46 @@
 # Numancia – Athletic Club
 **Copa del Rey** · Round of 64 · 01/12/2026 21:00 (hora España) · Nuevo Estadio Los Pajaritos
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 30/11 09:11_
+
+- **1X2:** 1 **6.25**  ·  X **6.00**  ·  2 **1.30**
+- **Doble oportunidad:** 1X **3.25**  ·  12 **1.11**  ·  X2 **1.11**
+- **Ambos marcan:** Sí **1.95**  ·  No **1.80**
+- **Goles más/menos:**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.53** · menos **2.40**
+    - 3,5: más **2.38** · menos **1.53**
+    - 4,5: más **4.00** · menos **1.22**
+    - 5,5: más **9.00** · menos **1.07**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+- **Goles del local:**
+    - 0,5: más **1.73** · menos **2.00**
+    - 1,5: más **4.50** · menos **1.18**
+- **Goles del visitante:**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.40** · menos **2.75**
+    - 2,5: más **2.20** · menos **1.62**
+    - 3,5: más **4.00** · menos **1.22**
+    - 4,5: más **9.00** · menos **1.07**
+- **1X2 descanso:** 1 **8.00**  ·  X **2.62**  ·  2 **1.73**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **9.00** · menos **1.07**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **4.00**  ·  2 **1.17**
+- **To Score In Both Halves By Teams:** 1 **9.00**  ·  2 **1.91**
+- **Win Both Halves:** 1 **34.00**  ·  2 **2.75**
+- **Results/Both Teams Score:** Home/Yes **12.00**  ·  Draw/Yes **8.00**  ·  Away/Yes **3.00**  ·  Home/No **13.00**  ·  Draw/No **19.00**  ·  Away/No **2.20**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **4.00**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **2.75**
 
 ## Estadísticas de equipo
 | | Numancia (total) | Numancia en casa | Athletic Club (total) | Athletic Club fuera |

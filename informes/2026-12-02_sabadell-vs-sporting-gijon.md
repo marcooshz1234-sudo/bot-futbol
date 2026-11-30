@@ -1,59 +1,89 @@
 # Sabadell – Sporting Gijon
 **Copa del Rey** · Round of 64 · 02/12/2026 20:00 (hora España) · Estadi de la Nova Creu Alta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 30/11 09:11_
+
+- **1X2:** 1 **2.40**  ·  X **3.00**  ·  2 **2.75**
+- **Doble oportunidad:** 1X **1.36**  ·  12 **1.33**  ·  X2 **1.50**
+- **Ambos marcan:** Sí **1.91**  ·  No **1.91**
+- **Goles más/menos:**
+    - 0,5: más **1.07** · menos **8.50**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.15** · menos **1.67**
+    - 3,5: más **3.75** · menos **1.25**
+    - 4,5: más **9.00** · menos **1.07**
+- **Goles del local:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
+- **Goles del visitante:**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **8.00** · menos **1.08**
+- **1X2 descanso:** 1 **3.20**  ·  X **2.10**  ·  2 **3.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **1.80**  ·  2 **1.91**
+- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **4.50**
+- **Win Both Halves:** 1 **9.00**  ·  2 **11.00**
+- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.00**  ·  Home/No **4.00**  ·  Draw/No **8.50**  ·  Away/No **4.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.10**
 
 ## Estadísticas de equipo
 | | Sabadell (total) | Sabadell en casa | Sporting Gijon (total) | Sporting Gijon fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 7 | 16 | 8 |
-| Forma (últimos 5) | EEVDE | EEEEV | DEDVV | EVVDV |
-| Balance | 5V 8E 4D | 3V 4E 0D | 8V 2E 6D | 5V 1E 2D |
-| Goles a favor / partido | 0,94 | 1,29 | 1,19 | 1,50 |
-| Goles en contra / partido | 0,82 | 0,71 | 1,25 | 1,25 |
-| Goles a favor 1ª parte | 0,53 | 0,57 | 0,44 | 0,38 |
-| Goles a favor 2ª parte | 0,41 | 0,71 | 0,75 | 1,12 |
-| Goles en contra 1ª parte | 0,59 | 0,29 | 0,56 | 0,50 |
-| Goles en contra 2ª parte | 0,24 | 0,43 | 0,69 | 0,75 |
-| Más de 1,5 goles | 59% | 57% | 69% | 75% |
-| Más de 2,5 goles | 29% | 29% | 44% | 50% |
-| Más de 3,5 goles | 12% | 29% | 31% | 50% |
-| Ambos marcan | 41% | 57% | 38% | 38% |
-| Portería a cero | 41% | 43% | 31% | 38% |
-| Se queda sin marcar | 47% | 29% | 38% | 25% |
-| xG a favor | 1,18 | 1,27 | 1,28 | 1,23 |
-| xG en contra | 1,00 | 1,04 | 1,24 | 1,36 |
-| Tiros / partido | 14,3 | 16,4 | 12,4 | 11,0 |
-| Tiros a puerta / partido | 3,6 | 5,3 | 4,3 | 3,4 |
-| Tiros recibidos | 10,0 | 9,9 | 12,1 | 13,3 |
-| Tiros a puerta recibidos | 3,1 | 2,1 | 4,0 | 4,3 |
-| Posesión media % | 45 | 49 | 51 | 48 |
+| Partidos analizados | 17 | 7 | 17 | 9 |
+| Forma (últimos 5) | EEVDE | EEEEV | DDEDV | DEVVD |
+| Balance | 5V 8E 4D | 3V 4E 0D | 8V 2E 7D | 5V 1E 3D |
+| Goles a favor / partido | 0,94 | 1,29 | 1,12 | 1,33 |
+| Goles en contra / partido | 0,82 | 0,71 | 1,24 | 1,22 |
+| Goles a favor 1ª parte | 0,53 | 0,57 | 0,41 | 0,33 |
+| Goles a favor 2ª parte | 0,41 | 0,71 | 0,71 | 1,00 |
+| Goles en contra 1ª parte | 0,59 | 0,29 | 0,59 | 0,56 |
+| Goles en contra 2ª parte | 0,24 | 0,43 | 0,65 | 0,67 |
+| Más de 1,5 goles | 59% | 57% | 65% | 67% |
+| Más de 2,5 goles | 29% | 29% | 41% | 44% |
+| Más de 3,5 goles | 12% | 29% | 29% | 44% |
+| Ambos marcan | 41% | 57% | 35% | 33% |
+| Portería a cero | 41% | 43% | 29% | 33% |
+| Se queda sin marcar | 47% | 29% | 41% | 33% |
+| xG a favor | 1,18 | 1,27 | 1,23 | 1,13 |
+| xG en contra | 1,00 | 1,04 | 1,18 | 1,22 |
+| Tiros / partido | 14,3 | 16,4 | 12,1 | 10,6 |
+| Tiros a puerta / partido | 3,6 | 5,3 | 4,2 | 3,4 |
+| Tiros recibidos | 10,0 | 9,9 | 11,9 | 12,8 |
+| Tiros a puerta recibidos | 3,1 | 2,1 | 3,9 | 4,1 |
+| Posesión media % | 45 | 49 | 50 | 47 |
 | Córners a favor | 5,6 | 5,9 | 3,8 | 3,4 |
-| Córners en contra | 3,5 | 2,7 | 4,9 | 5,0 |
+| Córners en contra | 3,5 | 2,7 | 4,7 | 4,7 |
 | Córners a favor 1ª parte | 3,0 | 3,3 | 1,7 | 1,8 |
-| Córners a favor 2ª parte | 2,6 | 2,6 | 2,1 | 1,6 |
-| Córners totales del partido | 9,1 | 8,6 | 8,7 | 8,4 |
-| Córners totales 1ª parte | 4,6 | 4,1 | 4,2 | 4,0 |
-| Córners totales 2ª parte | 4,5 | 4,4 | 4,4 | 4,4 |
-| Más de 8,5 córners | 56% | 43% | 50% | 62% |
-| Más de 9,5 córners | 44% | 29% | 31% | 38% |
-| Más de 10,5 córners | 31% | 29% | 31% | 38% |
-| Faltas cometidas | 17,1 | 17,3 | 11,9 | 11,4 |
-| Faltas recibidas | 10,2 | 10,9 | 13,3 | 12,9 |
+| Córners a favor 2ª parte | 2,6 | 2,6 | 2,1 | 1,7 |
+| Córners totales del partido | 9,1 | 8,6 | 8,5 | 8,1 |
+| Córners totales 1ª parte | 4,6 | 4,1 | 4,1 | 3,8 |
+| Córners totales 2ª parte | 4,5 | 4,4 | 4,4 | 4,3 |
+| Más de 8,5 córners | 56% | 43% | 47% | 56% |
+| Más de 9,5 córners | 44% | 29% | 29% | 33% |
+| Más de 10,5 córners | 31% | 29% | 29% | 33% |
+| Faltas cometidas | 17,1 | 17,3 | 12,4 | 12,5 |
+| Faltas recibidas | 10,2 | 10,9 | 13,2 | 12,8 |
 | Amarillas propias | 2,9 | 3,1 | 2,7 | 2,8 |
 | Amarillas del rival | 2,5 | 3,3 | 2,4 | 2,1 |
-| Rojas / partido | 0,12 | 0,00 | 0,19 | 0,25 |
+| Rojas / partido | 0,12 | 0,00 | 0,18 | 0,22 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Sabadell | Recibe Sabadell | Tarjetas Sabadell | Goles Sporting Gijon | Recibe Sporting Gijon | Tarjetas Sporting Gijon |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 4 | 6 | 3 | 4 | 2 |
-| 16-30' | 4 | 2 | 5 | 2 | 2 | 6 |
-| 31-45' | 2 | 4 | 12 | 2 | 3 | 9 |
-| 46-60' | 2 | 1 | 10 | 2 | 4 | 10 |
+| 16-30' | 4 | 2 | 5 | 2 | 3 | 7 |
+| 31-45' | 2 | 4 | 12 | 2 | 3 | 10 |
+| 46-60' | 2 | 1 | 10 | 2 | 4 | 12 |
 | 61-75' | 0 | 2 | 5 | 5 | 0 | 9 |
 | 76-90' | 5 | 1 | 12 | 5 | 7 | 13 |
 
@@ -104,33 +134,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Sporting Gijon
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Segunda División | Almeria 1-0 Sporting Gijon | fuera | 4-2 | 8 (3) - 9 (3) | 3-2 |
 | 2026-11-22 | Segunda División | Sporting Gijon 0-2 Las Palmas | casa | 3-5 | 12 (4) - 13 (6) | 5-4 |
 | 2026-11-14 | Segunda División | Real Sociedad II 2-2 Sporting Gijon | fuera | 6-6 | 13 (4) - 18 (4) | 2-2 |
 | 2026-11-08 | Segunda División | Sporting Gijon 1-2 Valladolid | casa | 9-6 | 21 (6) - 15 (6) | 4-3 |
 | 2026-11-01 | Segunda División | AD Ceuta FC 0-2 Sporting Gijon | fuera | 3-6 | 20 (8) - 14 (5) | 2-6 |
 | 2026-10-29 | Copa del Rey | Guijuelo 1-3 Sporting Gijon | fuera | –-– | – (–) - – (–) | 0-1 |
-| 2026-10-25 | Segunda División | Castellón 4-0 Sporting Gijon | fuera | 3-2 | 8 (3) - 14 (6) | 2-1 |
 
 ## Jugadores de Sporting Gijon
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Rubén Yáñez | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
+| Rubén Yáñez | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
 | Guille Rosas | D | 15 | 1333 | 3 | 1 | 15 | 1,0 | 8 | 0,5 | 11 | 5 | 0,3 | 5 | 0 |
-| Álex Corredera | M | 14 | 1231 | 1 | 2 | 8 | 0,6 | 5 | 0,4 | 14 | 27 | 1,9 | 1 | 1 |
-| Andrés Cuenca | D | 14 | 1135 | 0 | 2 | 8 | 0,6 | 1 | 0,1 | 24 | 6 | 0,4 | 2 | 0 |
+| Álex Corredera | M | 15 | 1300 | 1 | 2 | 8 | 0,5 | 5 | 0,3 | 16 | 29 | 1,9 | 2 | 1 |
+| Andrés Cuenca | D | 15 | 1225 | 0 | 2 | 8 | 0,5 | 1 | 0,1 | 25 | 6 | 0,4 | 2 | 0 |
+| J. Otero | M | 12 | 927 | 1 | 1 | 19 | 1,6 | 8 | 0,7 | 16 | 22 | 1,8 | 1 | 1 |
 | Aimar Duñabeitia | D | 11 | 887 | 2 | 0 | 8 | 0,7 | 3 | 0,3 | 6 | 11 | 1,0 | 3 | 0 |
-| J. Otero | F | 11 | 837 | 1 | 1 | 16 | 1,5 | 6 | 0,5 | 16 | 21 | 1,9 | 1 | 1 |
+| Jorge Sáenz | D | 9 | 810 | 0 | 0 | 6 | 0,7 | 2 | 0,2 | 15 | 13 | 1,4 | 2 | 0 |
 | César Gelabert | F | 10 | 805 | 1 | 0 | 9 | 0,9 | 3 | 0,3 | 6 | 9 | 0,9 | 1 | 1 |
-| Jorge Sáenz | D | 8 | 720 | 0 | 0 | 6 | 0,8 | 2 | 0,2 | 10 | 10 | 1,2 | 2 | 0 |
+| Gaspar Campos | F | 11 | 726 | 0 | 1 | 15 | 1,4 | 7 | 0,6 | 15 | 9 | 0,8 | 4 | 0 |
+| N. Iosifov | M | 11 | 720 | 1 | 2 | 7 | 0,6 | 4 | 0,4 | 7 | 20 | 1,8 | 1 | 0 |
 | Pablo Vázquez | D | 8 | 695 | 0 | 0 | 9 | 1,1 | 2 | 0,2 | 6 | 2 | 0,2 | 3 | 0 |
-| N. Iosifov | M | 10 | 651 | 1 | 2 | 7 | 0,7 | 4 | 0,4 | 6 | 18 | 1,8 | 1 | 0 |
-| Gaspar Campos | F | 10 | 643 | 0 | 1 | 13 | 1,3 | 7 | 0,7 | 13 | 9 | 0,9 | 3 | 0 |
-| A. Sarco | F | 12 | 560 | 3 | 0 | 16 | 1,3 | 6 | 0,5 | 6 | 12 | 1,0 | 1 | 0 |
+| A. Sarco | F | 13 | 576 | 3 | 0 | 16 | 1,2 | 6 | 0,5 | 7 | 12 | 0,9 | 1 | 0 |
+| Nacho Martín | M | 10 | 544 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 9 | 7 | 0,7 | 2 | 0 |
 | M. Rodriguez | M | 7 | 535 | 0 | 0 | 4 | 0,6 | 2 | 0,3 | 6 | 1 | 0,1 | 3 | 0 |
-| Nacho Martín | M | 9 | 470 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 9 | 7 | 0,8 | 2 | 0 |
-| Enol Prendes | M | 8 | 430 | 0 | 0 | 6 | 0,8 | 1 | 0,1 | 3 | 15 | 1,9 | 1 | 0 |
+| E. Gularte | D | 6 | 467 | 0 | 0 | 3 | 0,5 | 0 | 0,0 | 8 | 3 | 0,5 | 1 | 0 |
+| Enol Prendes | F | 9 | 451 | 0 | 0 | 6 | 0,7 | 1 | 0,1 | 3 | 15 | 1,7 | 1 | 0 |
 | Pablo García | M | 12 | 396 | 1 | 1 | 1 | 0,1 | 1 | 0,1 | 2 | 1 | 0,1 | 1 | 0 |
-| E. Gularte | D | 5 | 377 | 0 | 0 | 3 | 0,6 | 0 | 0,0 | 6 | 3 | 0,6 | 1 | 0 |
-| Diego Matabuena Álvarez |  | 5 | 244 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 3 | 5 | 1,0 | 0 | 0 |
-| Hugo Guillamón | M | 6 | 221 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 7 | 1,2 | 3 | 0 |
-| Konrad de la Fuente | M | 5 | 214 | 0 | 0 | 2 | 0,4 | 1 | 0,2 | 5 | 2 | 0,4 | 0 | 0 |
+| Diego Matabuena Álvarez |  | 6 | 260 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 4 | 6 | 1,0 | 0 | 0 |
+| Hugo Guillamón | M | 7 | 242 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 6 | 7 | 1,0 | 3 | 0 |
+| A. Ferrari | F | 4 | 230 | 0 | 0 | 9 | 2,2 | 3 | 0,8 | 7 | 4 | 1,0 | 2 | 0 |

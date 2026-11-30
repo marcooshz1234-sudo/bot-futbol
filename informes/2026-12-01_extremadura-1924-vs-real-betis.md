@@ -1,10 +1,56 @@
 # Extremadura 1924 – Real Betis
 **Copa del Rey** · Round of 64 · 01/12/2026 21:00 (hora España) · Estadio Francisco de la Hera
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 30/11 09:11_
+
+- **1X2:** 1 **6.50**  ·  X **5.50**  ·  2 **1.33**
+- **Doble oportunidad:** 1X **3.25**  ·  12 **1.14**  ·  X2 **1.11**
+- **Ambos marcan:** Sí **1.91**  ·  No **1.91**
+- **Goles más/menos:**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.53** · menos **2.40**
+    - 3,5: más **2.25** · menos **1.57**
+    - 4,5: más **4.00** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.67** · menos **2.10**
+    - 1,5: más **4.33** · menos **1.20**
+- **Goles del visitante:**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.40** · menos **2.75**
+    - 2,5: más **2.20** · menos **1.62**
+    - 3,5: más **4.00** · menos **1.22**
+    - 4,5: más **9.00** · menos **1.07**
+- **Córners más/menos:**
+    - 9,5: más **1.73** · menos **2.00**
+    - 10: más **1.95** · menos **1.85**
+- **Córners 1X2:** 1 **3.40**  ·  X **9.00**  ·  2 **1.40**
+- **1X2 descanso:** 1 **7.50**  ·  X **2.62**  ·  2 **1.73**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
+- **To Win Either Half:** 1 **3.75**  ·  2 **1.18**
+- **To Score In Both Halves By Teams:** 1 **8.00**  ·  2 **1.91**
+- **Win Both Halves:** 1 **29.00**  ·  2 **3.00**
+- **Results/Both Teams Score:** Home/Yes **12.00**  ·  Draw/Yes **7.00**  ·  Away/Yes **2.88**  ·  Home/No **13.00**  ·  Draw/No **19.00**  ·  Away/No **2.25**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **4.50**  ·  u/yes 2.5 **11.00**  ·  u/no 2.5 **2.88**
+- **Home Corners Over/Under:**
+    - 3,5: más **1.80** · menos **1.91**
+- **Away Corners Over/Under:**
+    - 5,5: más **1.67** · menos **2.10**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.95**  ·  Más de 4.5 **1.80**  ·  Menos de 4.5 **2.00**
 
 ## Estadísticas de equipo
 | | Extremadura 1924 (total) | Extremadura 1924 en casa | Real Betis (total) | Real Betis fuera |

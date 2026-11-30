@@ -1,7 +1,7 @@
 # Juventus – Udinese
 **Serie A** · Regular Season - 14 · 06/12/2026 18:00 (hora España) · Allianz Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 21:32_
@@ -58,53 +58,53 @@ _Actualizadas: 29/11 21:32_
 ## Estadísticas de equipo
 | | Juventus (total) | Juventus en casa | Udinese (total) | Udinese fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 9 | 15 | 6 |
-| Forma (últimos 5) | VVEVV | VVVED | VEDDE | EDEDD |
-| Balance | 10V 4E 3D | 6V 2E 1D | 4V 3E 8D | 1V 2E 3D |
-| Goles a favor / partido | 2,00 | 2,44 | 1,13 | 1,50 |
-| Goles en contra / partido | 1,00 | 0,78 | 1,80 | 2,00 |
-| Goles a favor 1ª parte | 0,76 | 0,78 | 0,67 | 1,00 |
-| Goles a favor 2ª parte | 1,24 | 1,67 | 0,47 | 0,50 |
-| Goles en contra 1ª parte | 0,53 | 0,44 | 0,87 | 0,83 |
-| Goles en contra 2ª parte | 0,47 | 0,33 | 0,93 | 1,17 |
+| Partidos analizados | 18 | 9 | 15 | 6 |
+| Forma (últimos 5) | DVVEV | VVVED | VEDDE | EDEDD |
+| Balance | 10V 4E 4D | 6V 2E 1D | 4V 3E 8D | 1V 2E 3D |
+| Goles a favor / partido | 1,89 | 2,44 | 1,13 | 1,50 |
+| Goles en contra / partido | 1,11 | 0,78 | 1,80 | 2,00 |
+| Goles a favor 1ª parte | 0,72 | 0,78 | 0,67 | 1,00 |
+| Goles a favor 2ª parte | 1,17 | 1,67 | 0,47 | 0,50 |
+| Goles en contra 1ª parte | 0,56 | 0,44 | 0,87 | 0,83 |
+| Goles en contra 2ª parte | 0,56 | 0,33 | 0,93 | 1,17 |
 | Más de 1,5 goles | 94% | 100% | 73% | 83% |
-| Más de 2,5 goles | 53% | 56% | 53% | 67% |
-| Más de 3,5 goles | 35% | 44% | 20% | 33% |
-| Ambos marcan | 47% | 33% | 60% | 83% |
-| Portería a cero | 41% | 56% | 20% | 17% |
-| Se queda sin marcar | 12% | 11% | 27% | 17% |
-| xG a favor | 1,57 | 1,55 | 1,20 | 1,13 |
-| xG en contra | 0,94 | 0,70 | 2,03 | 2,00 |
-| Tiros / partido | 15,9 | 15,1 | 14,1 | 12,8 |
-| Tiros a puerta / partido | 5,5 | 5,6 | 4,4 | 4,0 |
-| Tiros recibidos | 11,3 | 9,8 | 14,3 | 15,8 |
-| Tiros a puerta recibidos | 3,0 | 2,7 | 5,3 | 5,2 |
-| Posesión media % | 56 | 54 | 49 | 51 |
-| Córners a favor | 7,1 | 6,2 | 4,5 | 4,0 |
-| Córners en contra | 3,5 | 3,3 | 4,9 | 5,2 |
-| Córners a favor 1ª parte | 3,9 | 3,4 | 1,8 | 2,0 |
+| Más de 2,5 goles | 56% | 56% | 53% | 67% |
+| Más de 3,5 goles | 33% | 44% | 20% | 33% |
+| Ambos marcan | 44% | 33% | 60% | 83% |
+| Portería a cero | 39% | 56% | 20% | 17% |
+| Se queda sin marcar | 17% | 11% | 27% | 17% |
+| xG a favor | 1,51 | 1,55 | 1,20 | 1,13 |
+| xG en contra | 0,97 | 0,70 | 2,03 | 2,00 |
+| Tiros / partido | 15,4 | 15,1 | 14,1 | 12,8 |
+| Tiros a puerta / partido | 5,3 | 5,6 | 4,4 | 4,0 |
+| Tiros recibidos | 11,7 | 9,8 | 14,3 | 15,8 |
+| Tiros a puerta recibidos | 3,3 | 2,7 | 5,3 | 5,2 |
+| Posesión media % | 54 | 54 | 49 | 51 |
+| Córners a favor | 6,8 | 6,2 | 4,5 | 4,0 |
+| Córners en contra | 3,9 | 3,3 | 4,9 | 5,2 |
+| Córners a favor 1ª parte | 3,7 | 3,4 | 1,8 | 2,0 |
 | Córners a favor 2ª parte | 3,2 | 2,8 | 2,7 | 2,0 |
-| Córners totales del partido | 10,5 | 9,6 | 9,4 | 9,2 |
-| Córners totales 1ª parte | 5,2 | 5,1 | 3,8 | 3,8 |
-| Córners totales 2ª parte | 5,3 | 4,4 | 5,6 | 5,3 |
-| Más de 8,5 córners | 65% | 56% | 67% | 67% |
-| Más de 9,5 córners | 53% | 44% | 53% | 50% |
-| Más de 10,5 córners | 47% | 44% | 33% | 33% |
-| Faltas cometidas | 12,8 | 11,2 | 11,5 | 10,3 |
-| Faltas recibidas | 10,7 | 10,6 | 10,1 | 9,8 |
-| Amarillas propias | 1,4 | 1,1 | 1,7 | 1,2 |
-| Amarillas del rival | 1,5 | 1,7 | 0,7 | 0,8 |
-| Rojas / partido | 0,00 | 0,00 | 0,00 | 0,00 |
+| Córners totales del partido | 10,7 | 9,6 | 9,4 | 9,2 |
+| Córners totales 1ª parte | 5,1 | 5,1 | 3,8 | 3,8 |
+| Córners totales 2ª parte | 5,6 | 4,4 | 5,6 | 5,3 |
+| Más de 8,5 córners | 67% | 56% | 67% | 67% |
+| Más de 9,5 córners | 56% | 44% | 53% | 50% |
+| Más de 10,5 córners | 50% | 44% | 33% | 33% |
+| Faltas cometidas | 12,4 | 11,2 | 11,5 | 10,3 |
+| Faltas recibidas | 10,6 | 10,6 | 10,1 | 9,8 |
+| Amarillas propias | 1,3 | 1,1 | 1,7 | 1,2 |
+| Amarillas del rival | 1,6 | 1,7 | 0,7 | 0,8 |
+| Rojas / partido | 0,06 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Juventus | Recibe Juventus | Tarjetas Juventus | Goles Udinese | Recibe Udinese | Tarjetas Udinese |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 4 | 2 | 2 | 4 | 4 |
+| 1-15' | 2 | 4 | 3 | 2 | 4 | 4 |
 | 16-30' | 5 | 3 | 7 | 2 | 1 | 4 |
-| 31-45' | 6 | 2 | 1 | 6 | 8 | 8 |
+| 31-45' | 6 | 3 | 1 | 6 | 8 | 8 |
 | 46-60' | 3 | 1 | 5 | 4 | 4 | 2 |
-| 61-75' | 9 | 3 | 4 | 1 | 6 | 2 |
-| 76-90' | 9 | 4 | 6 | 2 | 4 | 6 |
+| 61-75' | 9 | 4 | 4 | 1 | 6 | 2 |
+| 76-90' | 9 | 5 | 6 | 2 | 4 | 6 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -122,36 +122,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Juventus
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Serie A | Como 3-0 Juventus | fuera | 3-11 | 6 (1) - 18 (8) | 0-2 |
 | 2026-11-26 | Europa League | Juventus 4-1 Omonia Nicosia | casa | 5-3 | 23 (9) - 13 (5) | 1-2 |
 | 2026-11-22 | Serie A | Juventus 4-0 Venezia | casa | 5-2 | 12 (8) - 13 (1) | 0-0 |
 | 2026-11-08 | Serie A | Fiorentina 2-2 Juventus | fuera | 12-5 | 18 (6) - 22 (6) | 3-1 |
 | 2026-11-05 | Europa League | AZ Alkmaar 1-2 Juventus | fuera | 2-4 | 9 (3) - 18 (3) | 3-1 |
 | 2026-11-01 | Serie A | Juventus 2-0 Napoli | casa | 13-4 | 18 (4) - 8 (1) | 3-1 |
-| 2026-10-28 | Serie A | Genoa 2-0 Juventus | fuera | 9-6 | 17 (4) - 14 (2) | 1-0 |
 
 ## Jugadores de Juventus
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| G. Vicario | G | 15 | 1349 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| P. Kalulu | D | 15 | 1305 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 9 | 6 | 0,4 | 0 | 0 |
-| R. Kolo Muani | F | 17 | 1234 | 5 | 4 | 23 | 1,4 | 9 | 0,5 | 25 | 21 | 1,2 | 1 | 0 |
-| Bremer | D | 16 | 1231 | 3 | 0 | 13 | 0,8 | 4 | 0,2 | 16 | 4 | 0,2 | 1 | 0 |
+| G. Vicario | G | 16 | 1439 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| P. Kalulu | D | 16 | 1386 | 0 | 0 | 4 | 0,2 | 1 | 0,1 | 10 | 6 | 0,4 | 0 | 0 |
+| Bremer | D | 17 | 1321 | 3 | 0 | 14 | 0,8 | 4 | 0,2 | 16 | 4 | 0,2 | 1 | 0 |
+| R. Kolo Muani | F | 18 | 1239 | 5 | 4 | 23 | 1,3 | 9 | 0,5 | 25 | 22 | 1,2 | 1 | 1 |
 | Douglas Luiz | M | 17 | 1191 | 1 | 2 | 19 | 1,1 | 6 | 0,4 | 23 | 19 | 1,1 | 3 | 0 |
-| J. Lucumí | D | 15 | 1097 | 0 | 1 | 5 | 0,3 | 1 | 0,1 | 7 | 1 | 0,1 | 5 | 0 |
-| W. McKennie | M | 13 | 967 | 1 | 1 | 7 | 0,5 | 2 | 0,2 | 7 | 4 | 0,3 | 0 | 0 |
-| Z. Çelik | D | 12 | 847 | 2 | 1 | 3 | 0,2 | 2 | 0,2 | 8 | 4 | 0,3 | 1 | 0 |
-| T. Koopmeiners | M | 16 | 835 | 3 | 1 | 12 | 0,8 | 6 | 0,4 | 16 | 11 | 0,7 | 0 | 0 |
-| N. Woltemade | F | 15 | 819 | 5 | 3 | 27 | 1,8 | 10 | 0,7 | 15 | 24 | 1,6 | 0 | 0 |
-| P. Sarr | M | 11 | 712 | 0 | 0 | 9 | 0,8 | 2 | 0,2 | 12 | 4 | 0,4 | 0 | 0 |
-| Kerim-Sam Alajbegović | M | 15 | 711 | 2 | 1 | 23 | 1,5 | 9 | 0,6 | 9 | 8 | 0,5 | 1 | 0 |
-| Francisco Conceição | M | 10 | 611 | 2 | 3 | 24 | 2,4 | 11 | 1,1 | 13 | 11 | 1,1 | 1 | 0 |
-| F. Gatti | D | 11 | 600 | 1 | 1 | 9 | 0,8 | 3 | 0,3 | 11 | 6 | 0,5 | 2 | 0 |
+| J. Lucumí | D | 16 | 1187 | 0 | 1 | 5 | 0,3 | 1 | 0,1 | 7 | 2 | 0,1 | 5 | 0 |
+| W. McKennie | M | 14 | 1057 | 1 | 1 | 7 | 0,5 | 2 | 0,1 | 7 | 5 | 0,4 | 0 | 0 |
+| Z. Çelik | M | 13 | 936 | 2 | 1 | 3 | 0,2 | 2 | 0,2 | 10 | 5 | 0,4 | 1 | 0 |
+| T. Koopmeiners | M | 17 | 925 | 3 | 1 | 13 | 0,8 | 7 | 0,4 | 16 | 11 | 0,6 | 0 | 0 |
+| N. Woltemade | F | 16 | 889 | 5 | 3 | 28 | 1,8 | 10 | 0,6 | 15 | 25 | 1,6 | 0 | 0 |
+| P. Sarr | M | 12 | 782 | 0 | 0 | 9 | 0,8 | 2 | 0,2 | 12 | 4 | 0,3 | 0 | 0 |
+| Kerim-Sam Alajbegović | F | 16 | 731 | 2 | 1 | 24 | 1,5 | 9 | 0,6 | 9 | 8 | 0,5 | 1 | 0 |
+| Francisco Conceição | F | 11 | 631 | 2 | 3 | 25 | 2,3 | 11 | 1,0 | 13 | 12 | 1,1 | 1 | 0 |
+| A. Cambiaso | M | 13 | 623 | 1 | 3 | 7 | 0,5 | 3 | 0,2 | 9 | 7 | 0,5 | 2 | 0 |
+| F. Gatti | D | 12 | 601 | 1 | 1 | 9 | 0,8 | 3 | 0,2 | 11 | 6 | 0,5 | 2 | 0 |
 | L. Kelly | D | 10 | 589 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 7 | 5 | 0,5 | 1 | 0 |
-| A. Cambiaso | M | 12 | 553 | 1 | 3 | 7 | 0,6 | 3 | 0,2 | 8 | 6 | 0,5 | 2 | 0 |
 | N. González | F | 9 | 472 | 2 | 0 | 13 | 1,4 | 5 | 0,6 | 8 | 14 | 1,6 | 0 | 0 |
 | J. Boga | M | 12 | 371 | 2 | 0 | 9 | 0,8 | 3 | 0,2 | 4 | 9 | 0,8 | 0 | 0 |
+| J. Cabal | D | 8 | 349 | 1 | 0 | 6 | 0,8 | 4 | 0,5 | 4 | 1 | 0,1 | 2 | 0 |
 | E. Zhegrova | M | 10 | 345 | 2 | 3 | 16 | 1,6 | 10 | 1,0 | 4 | 2 | 0,2 | 1 | 0 |
-| J. Cabal | M | 7 | 340 | 1 | 0 | 6 | 0,9 | 4 | 0,6 | 4 | 1 | 0,1 | 2 | 0 |
 
 ## Últimos partidos de Udinese
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

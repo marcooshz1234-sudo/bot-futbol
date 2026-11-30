@@ -1,7 +1,7 @@
 # Sheffield Utd – West Ham
 **Championship** · Regular Season - 19 · 04/12/2026 21:00 (hora España) · Bramall Lane
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 21:30_

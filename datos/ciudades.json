@@ -1228,5 +1228,41 @@
   40.20686,
   -8.41996
  ],
- "Cagliari|Italy": null
+ "Cagliari|Italy": null,
+ "Huesca|Spain": [
+  42.13615,
+  -0.4087
+ ],
+ "Kiel|Germany": [
+  54.32133,
+  10.13489
+ ],
+ "Almendralejo|Spain": [
+  38.68316,
+  -6.40747
+ ],
+ "Soria|Spain": [
+  41.76401,
+  -2.46883
+ ],
+ "Antequera|Spain": [
+  37.01938,
+  -4.56123
+ ],
+ "Ponferrada|Spain": [
+  42.54664,
+  -6.59619
+ ],
+ "Waalwijk|Netherlands": [
+  51.6825,
+  5.07083
+ ],
+ "Tilburg|Netherlands": [
+  51.55551,
+  5.0913
+ ],
+ "Torrelavega|Spain": [
+  43.34943,
+  -4.04785
+ ]
 }

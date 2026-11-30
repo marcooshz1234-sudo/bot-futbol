@@ -1,10 +1,47 @@
 # Portugalete – Deportivo La Coruna
 **Copa del Rey** · Round of 64 · 02/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 30/11 09:11_
+
+- **1X2:** 1 **7.00**  ·  X **6.00**  ·  2 **1.28**
+- **Doble oportunidad:** 1X **3.50**  ·  12 **1.12**  ·  X2 **1.10**
+- **Ambos marcan:** Sí **2.00**  ·  No **1.75**
+- **Goles más/menos:**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.53** · menos **2.40**
+    - 3,5: más **2.38** · menos **1.53**
+    - 4,5: más **4.00** · menos **1.22**
+    - 5,5: más **9.00** · menos **1.07**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
+- **Goles del local:**
+    - 0,5: más **1.80** · menos **1.91**
+    - 1,5: más **5.00** · menos **1.17**
+- **Goles del visitante:**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.10** · menos **1.67**
+    - 3,5: más **3.75** · menos **1.25**
+    - 4,5: más **8.00** · menos **1.08**
+- **1X2 descanso:** 1 **8.50**  ·  X **2.75**  ·  2 **1.67**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **9.00** · menos **1.07**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **4.33**  ·  2 **1.17**
+- **To Score In Both Halves By Teams:** 1 **10.00**  ·  2 **1.83**
+- **Win Both Halves:** 1 **41.00**  ·  2 **2.62**
+- **Results/Both Teams Score:** Home/Yes **13.00**  ·  Draw/Yes **8.00**  ·  Away/Yes **3.00**  ·  Home/No **13.00**  ·  Draw/No **19.00**  ·  Away/No **2.10**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **4.00**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **2.75**
 
 ## Estadísticas de equipo
 | | Portugalete (total) | Portugalete en casa | Deportivo La Coruna (total) | Deportivo La Coruna fuera |

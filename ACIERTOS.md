@@ -1,15 +1,15 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 694 · aciertos: 435 (63%) · beneficio a 1 € por pick: -64.82 €
+Picks ya jugados: 696 · aciertos: 435 (62%) · beneficio a 1 € por pick: -66.82 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
 | goles | 162 | 248 | 65% | -17.97 € |
-| jugador | 144 | 221 | 65% | -22.41 € |
+| jugador | 144 | 222 | 65% | -23.41 € |
 | resultado | 92 | 144 | 64% | -3.36 € |
-| tarjetas | 18 | 32 | 56% | -3.58 € |
+| tarjetas | 18 | 33 | 55% | -4.58 € |
 | tiros | 7 | 13 | 54% | -1.07 € |
 | corners | 11 | 27 | 41% | -8.87 € |
 | fueras de juego | 1 | 7 | 14% | -5.56 € |
@@ -26,9 +26,9 @@ Picks ya jugados: 694 · aciertos: 435 (63%) · beneficio a 1 € por pick: -64.
 | Double Chance · Home/Draw | 15 | 20 | 75% |
 | Goals Over/Under · Over 2.5 | 15 | 20 | 75% |
 | Goals Over/Under - Second Half · Over 1.5 | 14 | 19 | 74% |
-| Home Team Total Cards · Over 1.5 | 13 | 18 | 72% |
 | Double Chance · Home/Away | 17 | 24 | 71% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
+| Home Team Total Cards · Over 1.5 | 13 | 19 | 68% |
 | Match Winner · Home | 18 | 27 | 67% |
 | Total - Home · Over 1.5 | 4 | 6 | 67% |
 | Away Player Shots · Nicolo Barella - 1 | 2 | 3 | 67% |
@@ -54,7 +54,7 @@ Picks ya jugados: 694 · aciertos: 435 (63%) · beneficio a 1 € por pick: -64.
 
 ## Últimos días
 
-### 2026-11-29 · 14/16
+### 2026-11-29 · 14/18
 - ✅ Thierno Barry: 2+ tiros · 1.33 (1-1)
 - ✅ Alexis Mac Allister: 1+ tiros · 1.25 (1-1)
 - ✅ Granada CF gana alguna de las dos partes · 1.33 (3-1)
@@ -71,6 +71,8 @@ Picks ya jugados: 694 · aciertos: 435 (63%) · beneficio a 1 € por pick: -64.
 - ✅ Más de 1,5 goles en la 2ª parte del Cadiz–Cordoba · 1.73 (1-3)
 - ✅ Gana el GIL Vicente · 1.80 (4-1)
 - ✅ Bayer Leverkusen hace más de 3,5 córners · 1.67 (1-2)
+- ❌ Daouda Weidmann: 2+ tiros · 1.30 (0-1)
+- ❌ Real Sociedad ve más de 1,5 tarjetas · 1.50 (2-4)
 
 ### 2026-11-28 · 16/26
 - ✅ Gana el Blackburn · 1.80 (1-0)

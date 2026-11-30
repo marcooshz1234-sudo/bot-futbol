@@ -1,7 +1,7 @@
 # Estac Troyes – Lyon
 **Ligue 1** · Regular Season - 13 · 06/12/2026 15:00 (hora España) · Stade de l'Aube
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 21:31_
@@ -60,40 +60,40 @@ _Actualizadas: 29/11 21:31_
 ## Estadísticas de equipo
 | | Estac Troyes (total) | Estac Troyes en casa | Lyon (total) | Lyon fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 6 | 20 | 11 |
-| Forma (últimos 5) | DVDVE | VVDDD | EVDEV | VDEDD |
-| Balance | 3V 2E 7D | 2V 1E 3D | 9V 5E 6D | 3V 3E 5D |
-| Goles a favor / partido | 0,92 | 1,33 | 1,40 | 0,82 |
-| Goles en contra / partido | 1,83 | 2,00 | 1,05 | 1,27 |
-| Goles a favor 1ª parte | 0,58 | 0,67 | 0,75 | 0,45 |
-| Goles a favor 2ª parte | 0,33 | 0,67 | 0,65 | 0,36 |
-| Goles en contra 1ª parte | 0,83 | 0,83 | 0,40 | 0,36 |
-| Goles en contra 2ª parte | 1,00 | 1,17 | 0,65 | 0,91 |
-| Más de 1,5 goles | 75% | 83% | 85% | 82% |
-| Más de 2,5 goles | 42% | 50% | 50% | 36% |
-| Más de 3,5 goles | 33% | 50% | 15% | 0% |
-| Ambos marcan | 42% | 50% | 50% | 45% |
-| Portería a cero | 25% | 33% | 35% | 27% |
-| Se queda sin marcar | 50% | 33% | 25% | 36% |
-| xG a favor | 1,33 | 1,73 | 1,38 | 0,82 |
-| xG en contra | 1,59 | 1,39 | 1,28 | 1,49 |
-| Tiros / partido | 13,5 | 16,0 | 13,1 | 10,2 |
-| Tiros a puerta / partido | 3,5 | 5,2 | 5,2 | 4,3 |
-| Tiros recibidos | 11,3 | 9,5 | 12,3 | 13,5 |
-| Tiros a puerta recibidos | 4,4 | 3,5 | 4,5 | 5,4 |
+| Partidos analizados | 12 | 6 | 21 | 11 |
+| Forma (últimos 5) | DVDVE | VVDDD | DEVDE | VDEDD |
+| Balance | 3V 2E 7D | 2V 1E 3D | 9V 5E 7D | 3V 3E 5D |
+| Goles a favor / partido | 0,92 | 1,33 | 1,38 | 0,82 |
+| Goles en contra / partido | 1,83 | 2,00 | 1,14 | 1,27 |
+| Goles a favor 1ª parte | 0,58 | 0,67 | 0,76 | 0,45 |
+| Goles a favor 2ª parte | 0,33 | 0,67 | 0,62 | 0,36 |
+| Goles en contra 1ª parte | 0,83 | 0,83 | 0,43 | 0,36 |
+| Goles en contra 2ª parte | 1,00 | 1,17 | 0,71 | 0,91 |
+| Más de 1,5 goles | 75% | 83% | 86% | 82% |
+| Más de 2,5 goles | 42% | 50% | 52% | 36% |
+| Más de 3,5 goles | 33% | 50% | 19% | 0% |
+| Ambos marcan | 42% | 50% | 52% | 45% |
+| Portería a cero | 25% | 33% | 33% | 27% |
+| Se queda sin marcar | 50% | 33% | 24% | 36% |
+| xG a favor | 1,33 | 1,73 | 1,36 | 0,82 |
+| xG en contra | 1,59 | 1,39 | 1,34 | 1,49 |
+| Tiros / partido | 13,5 | 16,0 | 13,0 | 10,2 |
+| Tiros a puerta / partido | 3,5 | 5,2 | 5,1 | 4,3 |
+| Tiros recibidos | 11,3 | 9,5 | 12,4 | 13,5 |
+| Tiros a puerta recibidos | 4,4 | 3,5 | 4,6 | 5,4 |
 | Posesión media % | 39 | 42 | 53 | 50 |
-| Córners a favor | 5,9 | 6,7 | 5,3 | 5,4 |
-| Córners en contra | 2,8 | 1,8 | 5,5 | 5,7 |
+| Córners a favor | 5,9 | 6,7 | 5,1 | 5,4 |
+| Córners en contra | 2,8 | 1,8 | 5,4 | 5,7 |
 | Córners a favor 1ª parte | 3,0 | 3,0 | 2,6 | 2,2 |
-| Córners a favor 2ª parte | 2,9 | 3,7 | 2,7 | 3,2 |
-| Córners totales del partido | 8,8 | 8,5 | 10,8 | 11,1 |
-| Córners totales 1ª parte | 5,0 | 4,5 | 5,6 | 5,6 |
-| Córners totales 2ª parte | 3,8 | 4,0 | 5,2 | 5,5 |
-| Más de 8,5 córners | 42% | 50% | 75% | 82% |
-| Más de 9,5 córners | 33% | 33% | 70% | 73% |
-| Más de 10,5 córners | 25% | 17% | 55% | 64% |
-| Faltas cometidas | 12,6 | 12,5 | 11,2 | 11,3 |
-| Faltas recibidas | 13,8 | 15,7 | 13,8 | 14,8 |
+| Córners a favor 2ª parte | 2,9 | 3,7 | 2,6 | 3,2 |
+| Córners totales del partido | 8,8 | 8,5 | 10,5 | 11,1 |
+| Córners totales 1ª parte | 5,0 | 4,5 | 5,4 | 5,6 |
+| Córners totales 2ª parte | 3,8 | 4,0 | 5,1 | 5,5 |
+| Más de 8,5 córners | 42% | 50% | 71% | 82% |
+| Más de 9,5 córners | 33% | 33% | 67% | 73% |
+| Más de 10,5 córners | 25% | 17% | 52% | 64% |
+| Faltas cometidas | 12,6 | 12,5 | 11,5 | 11,3 |
+| Faltas recibidas | 13,8 | 15,7 | 13,5 | 14,8 |
 | Amarillas propias | 1,7 | 2,3 | 1,3 | 1,5 |
 | Amarillas del rival | 2,0 | 2,0 | 1,9 | 1,5 |
 | Rojas / partido | 0,00 | 0,00 | 0,05 | 0,00 |
@@ -101,12 +101,12 @@ _Actualizadas: 29/11 21:31_
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Estac Troyes | Recibe Estac Troyes | Tarjetas Estac Troyes | Goles Lyon | Recibe Lyon | Tarjetas Lyon |
 |---|---|---|---|---|---|---|
-| 1-15' | 1 | 3 | 0 | 3 | 0 | 1 |
-| 16-30' | 4 | 1 | 2 | 4 | 5 | 2 |
+| 1-15' | 1 | 3 | 0 | 4 | 0 | 1 |
+| 16-30' | 4 | 1 | 2 | 4 | 6 | 2 |
 | 31-45' | 2 | 6 | 5 | 8 | 3 | 4 |
 | 46-60' | 0 | 5 | 3 | 3 | 3 | 6 |
-| 61-75' | 2 | 2 | 3 | 4 | 5 | 5 |
-| 76-90' | 2 | 5 | 7 | 6 | 5 | 10 |
+| 61-75' | 2 | 2 | 3 | 4 | 6 | 6 |
+| 76-90' | 2 | 5 | 7 | 6 | 6 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -158,32 +158,32 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Lyon
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Ligue 1 | Lyon 1-3 Monaco | casa | 1-3 | 13 (2) - 15 (6) | 2-2 |
 | 2026-11-26 | Europa League | Lyon 0-0 Lillestrom | casa | 9-6 | 22 (7) - 10 (1) | 2-2 |
 | 2026-11-21 | Ligue 1 | Lille 0-1 Lyon | fuera | 7-7 | 9 (6) - 14 (5) | 1-0 |
 | 2026-11-08 | Ligue 1 | Stade Brestois 29 2-0 Lyon | fuera | 8-1 | 10 (2) - 13 (6) | 2-1 |
 | 2026-11-05 | Europa League | Real Sociedad 1-1 Lyon | fuera | 6-5 | 12 (4) - 11 (4) | 4-3 |
 | 2026-11-01 | Ligue 1 | Lyon 2-0 Angers | casa | 4-3 | 21 (5) - 8 (2) | 0-1 |
-| 2026-10-26 | Ligue 1 | Paris Saint Germain 2-0 Lyon | fuera | 4-7 | 8 (5) - 17 (10) | 1-2 |
 
 ## Jugadores de Lyon
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| D. Greif | G | 17 | 1534 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,3 | 1 | 0 |
-| C. Tolisso | M | 20 | 1489 | 4 | 5 | 31 | 1,6 | 19 | 0,9 | 19 | 37 | 1,9 | 2 | 0 |
-| Abner | D | 16 | 1259 | 0 | 0 | 7 | 0,4 | 1 | 0,1 | 15 | 6 | 0,4 | 3 | 0 |
-| Z. Athekame | D | 15 | 1210 | 2 | 3 | 9 | 0,6 | 5 | 0,3 | 15 | 19 | 1,3 | 2 | 0 |
-| F. Bacher | D | 15 | 1181 | 1 | 1 | 10 | 0,7 | 3 | 0,2 | 12 | 8 | 0,5 | 1 | 0 |
-| M. Niakhaté | D | 14 | 1174 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 23 | 7 | 0,5 | 3 | 0 |
-| T. Tessmann | M | 19 | 1116 | 1 | 1 | 10 | 0,5 | 3 | 0,2 | 7 | 8 | 0,4 | 1 | 0 |
+| D. Greif | G | 18 | 1624 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,3 | 1 | 0 |
+| C. Tolisso | M | 21 | 1579 | 4 | 5 | 32 | 1,5 | 19 | 0,9 | 19 | 39 | 1,9 | 2 | 0 |
+| Abner | M | 17 | 1349 | 0 | 1 | 9 | 0,5 | 1 | 0,1 | 17 | 6 | 0,4 | 3 | 0 |
+| Z. Athekame | M | 16 | 1300 | 2 | 3 | 10 | 0,6 | 6 | 0,4 | 19 | 19 | 1,2 | 2 | 0 |
+| M. Niakhaté | D | 15 | 1264 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 24 | 7 | 0,5 | 3 | 0 |
+| F. Bacher | D | 16 | 1260 | 1 | 1 | 11 | 0,7 | 3 | 0,2 | 13 | 8 | 0,5 | 1 | 0 |
+| T. Tessmann | M | 20 | 1206 | 1 | 1 | 12 | 0,6 | 3 | 0,1 | 7 | 9 | 0,5 | 1 | 0 |
+| R. Kluivert | D | 16 | 1117 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 20 | 4 | 0,2 | 0 | 0 |
 | T. Morton | M | 14 | 1097 | 1 | 0 | 8 | 0,6 | 4 | 0,3 | 8 | 12 | 0,9 | 1 | 0 |
-| R. Kluivert | D | 15 | 1027 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 17 | 4 | 0,3 | 0 | 0 |
-| E. Nuamah | F | 16 | 989 | 6 | 1 | 26 | 1,6 | 15 | 0,9 | 9 | 23 | 1,4 | 1 | 0 |
+| E. Nuamah | F | 17 | 1062 | 6 | 1 | 26 | 1,5 | 15 | 0,9 | 11 | 24 | 1,4 | 2 | 0 |
 | M. Bidstrup | M | 16 | 903 | 1 | 0 | 6 | 0,4 | 1 | 0,1 | 12 | 8 | 0,5 | 0 | 0 |
+| K. Boudache | F | 20 | 841 | 0 | 0 | 19 | 0,9 | 6 | 0,3 | 10 | 24 | 1,2 | 3 | 0 |
 | L. Openda | F | 11 | 832 | 2 | 1 | 25 | 2,3 | 13 | 1,2 | 18 | 21 | 1,9 | 2 | 0 |
-| K. Boudache | F | 19 | 824 | 0 | 0 | 18 | 0,9 | 6 | 0,3 | 9 | 24 | 1,3 | 2 | 0 |
-| Keito Nakamura | F | 12 | 697 | 1 | 2 | 14 | 1,2 | 6 | 0,5 | 6 | 7 | 0,6 | 1 | 1 |
-| N. Nartey | M | 16 | 649 | 2 | 0 | 7 | 0,4 | 4 | 0,2 | 8 | 11 | 0,7 | 2 | 0 |
-| K. Merah | M | 11 | 569 | 1 | 0 | 8 | 0,7 | 1 | 0,1 | 6 | 7 | 0,6 | 0 | 0 |
+| Keito Nakamura | F | 13 | 783 | 2 | 2 | 16 | 1,2 | 7 | 0,5 | 6 | 8 | 0,6 | 1 | 1 |
+| N. Nartey | M | 17 | 653 | 2 | 0 | 8 | 0,5 | 4 | 0,2 | 9 | 11 | 0,6 | 2 | 0 |
+| K. Merah | F | 12 | 642 | 1 | 0 | 9 | 0,8 | 1 | 0,1 | 9 | 9 | 0,8 | 0 | 0 |
 | Clinton Mata | D | 7 | 483 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,9 | 0 | 0 |
 | Pavel Šulc | F | 10 | 476 | 2 | 3 | 6 | 0,6 | 5 | 0,5 | 5 | 5 | 0,5 | 1 | 0 |
 | J. Duranville | F | 9 | 365 | 0 | 0 | 6 | 0,7 | 2 | 0,2 | 5 | 7 | 0,8 | 1 | 0 |

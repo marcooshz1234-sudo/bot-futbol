@@ -1,7 +1,7 @@
 # Toulouse – Paris Saint Germain
 **Ligue 1** · Regular Season - 13 · 04/12/2026 20:45 (hora España) · Stadium de Toulouse
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 21:30_

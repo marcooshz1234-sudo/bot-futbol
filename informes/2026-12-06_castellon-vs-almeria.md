@@ -1,7 +1,7 @@
 # Castellón – Almeria
 **Segunda División** · Regular Season - 17 · 06/12/2026 16:15 (hora España) · Estadio Municipal de Castalia
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,49 +9,49 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Castellón (total) | Castellón en casa | Almeria (total) | Almeria fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 6 | 16 | 9 |
-| Forma (últimos 5) | EVVEV | VVEVV | VVVEV | VVEVV |
-| Balance | 11V 4E 1D | 4V 2E 0D | 12V 2E 2D | 6V 1E 2D |
-| Goles a favor / partido | 1,81 | 2,33 | 1,94 | 1,56 |
-| Goles en contra / partido | 0,31 | 0,17 | 0,88 | 0,89 |
+| Partidos analizados | 16 | 6 | 17 | 9 |
+| Forma (últimos 5) | EVVEV | VVEVV | VVVVE | VVEVV |
+| Balance | 11V 4E 1D | 4V 2E 0D | 13V 2E 2D | 6V 1E 2D |
+| Goles a favor / partido | 1,81 | 2,33 | 1,88 | 1,56 |
+| Goles en contra / partido | 0,31 | 0,17 | 0,82 | 0,89 |
 | Goles a favor 1ª parte | 0,94 | 1,17 | 1,12 | 0,67 |
-| Goles a favor 2ª parte | 0,88 | 1,17 | 0,81 | 0,89 |
-| Goles en contra 1ª parte | 0,19 | 0,00 | 0,31 | 0,33 |
-| Goles en contra 2ª parte | 0,12 | 0,17 | 0,56 | 0,56 |
-| Más de 1,5 goles | 69% | 83% | 75% | 56% |
-| Más de 2,5 goles | 38% | 33% | 56% | 33% |
-| Más de 3,5 goles | 12% | 33% | 25% | 22% |
-| Ambos marcan | 25% | 17% | 50% | 44% |
-| Portería a cero | 69% | 83% | 38% | 33% |
+| Goles a favor 2ª parte | 0,88 | 1,17 | 0,76 | 0,89 |
+| Goles en contra 1ª parte | 0,19 | 0,00 | 0,29 | 0,33 |
+| Goles en contra 2ª parte | 0,12 | 0,17 | 0,53 | 0,56 |
+| Más de 1,5 goles | 69% | 83% | 71% | 56% |
+| Más de 2,5 goles | 38% | 33% | 53% | 33% |
+| Más de 3,5 goles | 12% | 33% | 24% | 22% |
+| Ambos marcan | 25% | 17% | 47% | 44% |
+| Portería a cero | 69% | 83% | 41% | 33% |
 | Se queda sin marcar | 19% | 17% | 12% | 22% |
-| xG a favor | 1,83 | 1,83 | 1,44 | 1,35 |
-| xG en contra | 1,02 | 1,15 | 1,50 | 1,83 |
-| Tiros / partido | 13,7 | 13,0 | 12,2 | 10,1 |
-| Tiros a puerta / partido | 4,5 | 4,2 | 4,3 | 3,0 |
-| Tiros recibidos | 9,1 | 9,0 | 14,7 | 17,6 |
-| Tiros a puerta recibidos | 2,9 | 2,5 | 4,1 | 4,8 |
-| Posesión media % | 61 | 62 | 53 | 51 |
-| Córners a favor | 4,9 | 4,3 | 3,6 | 2,8 |
-| Córners en contra | 3,2 | 3,7 | 6,1 | 6,9 |
-| Córners a favor 1ª parte | 2,1 | 1,7 | 1,5 | 0,8 |
+| xG a favor | 1,83 | 1,83 | 1,37 | 1,35 |
+| xG en contra | 1,02 | 1,15 | 1,43 | 1,83 |
+| Tiros / partido | 13,7 | 13,0 | 12,0 | 10,1 |
+| Tiros a puerta / partido | 4,5 | 4,2 | 4,2 | 3,0 |
+| Tiros recibidos | 9,1 | 9,0 | 14,3 | 17,6 |
+| Tiros a puerta recibidos | 2,9 | 2,5 | 4,0 | 4,8 |
+| Posesión media % | 61 | 62 | 54 | 51 |
+| Córners a favor | 4,9 | 4,3 | 3,5 | 2,8 |
+| Córners en contra | 3,2 | 3,7 | 5,9 | 6,9 |
+| Córners a favor 1ª parte | 2,1 | 1,7 | 1,4 | 0,8 |
 | Córners a favor 2ª parte | 2,8 | 2,7 | 2,1 | 2,0 |
-| Córners totales del partido | 8,1 | 8,0 | 9,7 | 9,6 |
-| Córners totales 1ª parte | 3,8 | 3,8 | 3,9 | 3,9 |
-| Córners totales 2ª parte | 4,3 | 4,2 | 5,7 | 5,8 |
-| Más de 8,5 córners | 50% | 50% | 60% | 62% |
-| Más de 9,5 córners | 44% | 50% | 47% | 38% |
-| Más de 10,5 córners | 25% | 0% | 47% | 38% |
+| Córners totales del partido | 8,1 | 8,0 | 9,4 | 9,6 |
+| Córners totales 1ª parte | 3,8 | 3,8 | 3,8 | 3,9 |
+| Córners totales 2ª parte | 4,3 | 4,2 | 5,6 | 5,8 |
+| Más de 8,5 córners | 50% | 50% | 56% | 62% |
+| Más de 9,5 córners | 44% | 50% | 44% | 38% |
+| Más de 10,5 córners | 25% | 0% | 44% | 38% |
 | Faltas cometidas | 11,8 | 11,2 | 12,7 | 12,9 |
-| Faltas recibidas | 13,9 | 12,8 | 14,7 | 15,4 |
+| Faltas recibidas | 13,9 | 12,8 | 15,0 | 15,4 |
 | Amarillas propias | 2,1 | 1,5 | 2,1 | 2,6 |
-| Amarillas del rival | 3,2 | 2,8 | 3,5 | 3,9 |
-| Rojas / partido | 0,19 | 0,00 | 0,07 | 0,12 |
+| Amarillas del rival | 3,2 | 2,8 | 3,4 | 3,9 |
+| Rojas / partido | 0,19 | 0,00 | 0,06 | 0,12 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Castellón | Recibe Castellón | Tarjetas Castellón | Goles Almeria | Recibe Almeria | Tarjetas Almeria |
 |---|---|---|---|---|---|---|
 | 1-15' | 6 | 2 | 0 | 4 | 0 | 1 |
-| 16-30' | 6 | 0 | 1 | 7 | 1 | 0 |
+| 16-30' | 6 | 0 | 1 | 8 | 1 | 2 |
 | 31-45' | 3 | 1 | 5 | 7 | 4 | 12 |
 | 46-60' | 5 | 1 | 13 | 4 | 2 | 4 |
 | 61-75' | 4 | 0 | 2 | 4 | 1 | 5 |
@@ -107,33 +107,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Almeria
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Segunda División | Almeria 1-0 Sporting Gijon | casa | 2-4 | 9 (3) - 8 (3) | 2-3 |
 | 2026-11-23 | Segunda División | AD Ceuta FC 2-3 Almeria | fuera | 3-9 | 14 (6) - 18 (7) | 3-4 |
 | 2026-11-14 | Segunda División | Almeria 2-1 FC Andorra | casa | 0-6 | 5 (4) - 16 (5) | 1-2 |
 | 2026-11-08 | Segunda División | Girona 0-1 Almeria | fuera | 2-7 | 12 (3) - 16 (3) | 3-5 |
 | 2026-10-31 | Segunda División | Eibar 1-1 Almeria | fuera | 3-5 | 13 (3) - 20 (4) | 3-3 |
 | 2026-10-27 | Copa del Rey | Castellonense 1-2 Almeria | fuera | –-– | – (–) - – (–) | –-– |
-| 2026-10-24 | Segunda División | Almeria 2-2 Oviedo | casa | 4-7 | 7 (3) - 20 (8) | 2-5 |
 
 ## Jugadores de Almeria
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Andrés Fernández | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
-| F. Bonini | D | 15 | 1350 | 1 | 0 | 4 | 0,3 | 1 | 0,1 | 12 | 5 | 0,3 | 3 | 0 |
-| Miguel de la Fuente | F | 15 | 1185 | 9 | 1 | 33 | 2,2 | 17 | 1,1 | 21 | 38 | 2,5 | 0 | 0 |
-| Javi Muñoz | M | 12 | 1034 | 2 | 4 | 8 | 0,7 | 3 | 0,2 | 16 | 5 | 0,4 | 3 | 0 |
+| Andrés Fernández | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
+| F. Bonini | D | 16 | 1440 | 1 | 0 | 4 | 0,2 | 1 | 0,1 | 12 | 5 | 0,3 | 3 | 0 |
+| Miguel de la Fuente | F | 16 | 1275 | 9 | 1 | 35 | 2,2 | 17 | 1,1 | 23 | 42 | 2,6 | 0 | 0 |
+| Javi Muñoz | M | 13 | 1122 | 2 | 4 | 9 | 0,7 | 4 | 0,3 | 16 | 6 | 0,5 | 3 | 0 |
+| Sergio Arribas | M | 13 | 1011 | 5 | 4 | 21 | 1,6 | 9 | 0,7 | 9 | 31 | 2,4 | 0 | 0 |
+| Quim Junyent | M | 15 | 1003 | 2 | 2 | 5 | 0,3 | 5 | 0,3 | 15 | 27 | 1,8 | 2 | 1 |
 | S. Džodić | M | 12 | 988 | 1 | 1 | 15 | 1,2 | 2 | 0,2 | 18 | 14 | 1,2 | 5 | 0 |
-| Sergio Arribas | M | 12 | 921 | 5 | 3 | 20 | 1,7 | 9 | 0,8 | 8 | 29 | 2,4 | 0 | 0 |
-| Quim Junyent | M | 14 | 913 | 1 | 2 | 4 | 0,3 | 4 | 0,3 | 13 | 25 | 1,8 | 2 | 1 |
-| B. Cipenga | M | 13 | 903 | 3 | 4 | 15 | 1,2 | 5 | 0,4 | 12 | 14 | 1,1 | 1 | 0 |
-| Álex Muñoz | D | 15 | 829 | 0 | 2 | 3 | 0,2 | 0 | 0,0 | 14 | 7 | 0,5 | 3 | 0 |
-| Marcos Luna | D | 14 | 822 | 0 | 2 | 4 | 0,3 | 0 | 0,0 | 16 | 7 | 0,5 | 5 | 0 |
-| Jorge Pulido | D | 9 | 699 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 3 | 4 | 0,4 | 1 | 0 |
-| Chumi | D | 7 | 571 | 1 | 0 | 2 | 0,3 | 1 | 0,1 | 6 | 0 | 0,0 | 0 | 0 |
-| Leonardo Lelo |  | 9 | 545 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 5 | 8 | 0,9 | 0 | 0 |
+| B. Cipenga | M | 14 | 981 | 3 | 4 | 16 | 1,1 | 5 | 0,4 | 16 | 15 | 1,1 | 2 | 0 |
+| Marcos Luna | D | 15 | 900 | 0 | 2 | 4 | 0,3 | 0 | 0,0 | 17 | 10 | 0,7 | 6 | 0 |
+| Álex Muñoz | D | 16 | 831 | 0 | 2 | 3 | 0,2 | 0 | 0,0 | 14 | 7 | 0,4 | 3 | 0 |
+| Jorge Pulido | D | 10 | 768 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 3 | 6 | 0,6 | 1 | 0 |
+| Leonardo Lelo | D | 10 | 633 | 0 | 0 | 5 | 0,5 | 1 | 0,1 | 5 | 9 | 0,9 | 0 | 0 |
+| Chumi | D | 8 | 592 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 6 | 0 | 0,0 | 0 | 0 |
+| Mikel Vesga | M | 12 | 526 | 0 | 0 | 4 | 0,3 | 2 | 0,2 | 12 | 8 | 0,7 | 1 | 0 |
+| D. Chirino | D | 11 | 510 | 1 | 0 | 5 | 0,5 | 3 | 0,3 | 9 | 9 | 0,8 | 0 | 0 |
 | Adri Embarba | M | 9 | 509 | 0 | 0 | 13 | 1,4 | 4 | 0,4 | 7 | 6 | 0,7 | 2 | 0 |
-| D. Chirino | D | 10 | 498 | 1 | 0 | 4 | 0,4 | 2 | 0,2 | 9 | 8 | 0,8 | 0 | 0 |
-| Mikel Vesga |  | 11 | 436 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 11 | 7 | 0,6 | 1 | 0 |
 | Nicolás Melamed | M | 7 | 322 | 2 | 1 | 9 | 1,3 | 5 | 0,7 | 6 | 6 | 0,9 | 2 | 0 |
 | Léo Baptistão | F | 12 | 280 | 1 | 1 | 11 | 0,9 | 4 | 0,3 | 4 | 7 | 0,6 | 1 | 0 |
 | Rodrigo Ely | D | 2 | 170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 1 | 0,5 | 1 | 0 |
-| Gui | M | 5 | 156 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 3 | 6 | 1,2 | 0 | 0 |
+| Jon Morcillo | F | 7 | 166 | 0 | 0 | 2 | 0,3 | 1 | 0,1 | 1 | 1 | 0,1 | 0 | 0 |

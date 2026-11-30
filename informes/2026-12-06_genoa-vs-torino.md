@@ -1,7 +1,7 @@
 # Genoa – Torino
 **Serie A** · Regular Season - 14 · 06/12/2026 12:30 (hora España) · Stadio Luigi Ferraris
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 21:31_

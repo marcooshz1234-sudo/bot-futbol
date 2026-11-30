@@ -1,5 +1,42 @@
 # Lecciones del bot
 
+## 2026-11-29
+
+```
+🧠 LECCIONES DEL 29/11
+Picks del bot: 14 ✅ · 4 ❌ · 1 sin resultado
+
+❌ Lo que falló en lo publicado:
+• Ambos marcan en AS Roma–Monza → 1 de 2 equipos que marcan
+• Ambos marcan en Sassuolo–Napoli → 0 de 2 equipos que marcan
+• Ambos marcan en Udinese–Fiorentina → 1 de 2 equipos que marcan
+• Arsenal gana alguna de las dos partes → Marcador: 2–2
+• Arsenal hace más tiros a puerta → Tiros a puerta: 5 – 5
+• Bournemouth hace más de 4,5 córners → 2 de 5 córners
+• Celta Vigo gana alguna de las dos partes → Marcador: 1–2
+• Fiorentina gana alguna de las dos partes → Marcador: 1–0
+• Fisnik Asllani comete 1+ faltas → 0 de 1 falta
+• Gana el 1899 Hoffenheim → Marcador: 0–4
+• Gana el Arsenal → Marcador: 2–2
+• Gana el Borussia Dortmund → Marcador: 1–2
+• Gana el Brighton → Marcador: 0–1
+• Gana el Crystal Palace → Marcador: 2–3
+• Gana el Fiorentina y ambos marcan → Marcador: 1–0
+
+❌ Fallos de los picks del bot y por qué:
+• Daouda Weidmann: 2+ tiros — jugó 30′ e hizo 1 (necesitaba 2)
+• Manchester City hace más de 0,5 fueras de juego — no llegó a la línea (2-2)
+• Marseille hace más córners — no llegó a la línea (0-2)
+• Real Sociedad ve más de 1,5 tarjetas — no llegó a la línea (2-4)
+
+📐 Modelo: 435/696 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 70% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo tipo tarjetas: 18/33 (-10 pts)
+⬆️ premio mercado de casas: bet365 paga menos: 48/70 (+4 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-11-28
 
 ```

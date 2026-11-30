@@ -18,11 +18,7 @@
    "puesto": 11,
    "de": 18
   },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 3.7,
-   "temperatura": 11.9
-  }
+  "tiempo": null
  },
  "1550212": {
   "local": {
@@ -43,10 +39,44 @@
    "puesto": 12,
    "de": 20
   },
+  "tiempo": null
+ },
+ "1651669": {
+  "local": {
+   "nombre": "Huesca",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Girona",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null
+  },
+  "tiempo": null
+ },
+ "1648356": {
+  "local": {
+   "nombre": "Holstein Kiel",
+   "dias_desde": 33,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "1. FC Köln",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null
+  },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.9,
-   "temperatura": 9.7
+   "viento_kmh": 13.3,
+   "temperatura": 4.6
   }
  },
  "1570045": {
@@ -70,8 +100,92 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 1.1,
-   "temperatura": 10.2
+   "viento_kmh": 0.7,
+   "temperatura": 9.6
+  }
+ },
+ "1651663": {
+  "local": {
+   "nombre": "Extremadura 1924",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Real Betis",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 3.3,
+   "temperatura": 9.5
+  }
+ },
+ "1651672": {
+  "local": {
+   "nombre": "Numancia",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Athletic Club",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 2.7,
+   "temperatura": 2.7
+  }
+ },
+ "1651656": {
+  "local": {
+   "nombre": "Albacete",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Las Palmas",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 3.4,
+   "temperatura": 9.3
+  }
+ },
+ "1651659": {
+  "local": {
+   "nombre": "Antequera",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Levante",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 6.6,
+   "temperatura": 11.5
   }
  },
  "1570467": {
@@ -95,8 +209,155 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.2,
-   "temperatura": 9.3
+   "viento_kmh": 1.5,
+   "temperatura": 8.7
+  },
+  "cuotas": {
+   "Home": [
+    2.1,
+    1.91
+   ]
+  }
+ },
+ "1651673": {
+  "local": {
+   "nombre": "Ponferradina",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "FC Andorra",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 6.1,
+   "temperatura": 7.4
+  }
+ },
+ "1651664": {
+  "local": {
+   "nombre": "Europa Fc",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Rayo Vallecano",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 4.4,
+   "temperatura": 11.3
+  }
+ },
+ "1648353": {
+  "local": {
+   "nombre": "Borussia Mönchengladbach",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "SV Darmstadt 98",
+   "dias_desde": 35,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 13.3,
+   "temperatura": 2.6
+  }
+ },
+ "1648201": {
+  "local": {
+   "nombre": "Waalwijk",
+   "dias_desde": null,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Cambuur",
+   "dias_desde": 2,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 19.1,
+   "temperatura": 5.2
+  }
+ },
+ "1557491": {
+  "local": {
+   "nombre": "Coventry",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null,
+   "puesto": 14,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Ipswich",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null,
+   "puesto": 15,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 23.8,
+   "temperatura": 13.9
+  },
+  "arbitro": {
+   "nombre": "Andrew Kitchen",
+   "partidos": 10,
+   "tarjetas": 3.6
+  },
+  "cuotas": {
+   "Home": [
+    2.2,
+    2.38
+   ]
+  }
+ },
+ "1648187": {
+  "local": {
+   "nombre": "Willem II",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Excelsior",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 14.8,
+   "temperatura": 5.2
   }
  },
  "1575548": {
@@ -124,6 +385,27 @@
    "tarjetas": 3.8
   }
  },
+ "1651681": {
+  "local": {
+   "nombre": "Gimnástica Torrelavega",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Alaves",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 1.9,
+   "temperatura": 10.6
+  }
+ },
  "1565318": {
   "local": {
    "nombre": "Universitatea Craiova",
@@ -145,8 +427,29 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.8,
-   "temperatura": -5.2
+   "viento_kmh": 4.0,
+   "temperatura": -4.6
+  }
+ },
+ "1639884": {
+  "local": {
+   "nombre": "Inter",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Genoa",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 1.9,
+   "temperatura": 3.2
   }
  },
  "1576539": {
@@ -170,8 +473,77 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.5,
-   "temperatura": 13.0
+   "viento_kmh": 2.1,
+   "temperatura": 13.7
+  }
+ },
+ "1648358": {
+  "local": {
+   "nombre": "VfB Stuttgart",
+   "dias_desde": 2,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Dynamo Dresden",
+   "dias_desde": 34,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 4.0,
+   "temperatura": 5.2
+  }
+ },
+ "1648352": {
+  "local": {
+   "nombre": "Bayern München",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 2,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Hertha BSC",
+   "dias_desde": null,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 3.4,
+   "temperatura": -0.1
+  },
+  "cuotas": {
+   "Home": [
+    1.14,
+    1.3
+   ]
+  }
+ },
+ "1651677": {
+  "local": {
+   "nombre": "Reddis",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Racing Santander",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 3.2,
+   "temperatura": 12.0
   }
  },
  "1550208": {
@@ -190,8 +562,50 @@
    "ultimo_europa": "Europa League",
    "dias_hasta": 6,
    "siguiente_europa": null,
-   "puesto": 4,
+   "puesto": 5,
    "de": 20
+  }
+ },
+ "1651668": {
+  "local": {
+   "nombre": "FC Cartagena",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Elche",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 4.3,
+   "temperatura": 13.7
+  }
+ },
+ "1648186": {
+  "local": {
+   "nombre": "GO Ahead Eagles",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "FC OSS",
+   "dias_desde": 34,
+   "ultimo_europa": null,
+   "dias_hasta": null,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 20.2,
+   "temperatura": 4.3
   }
  }
 }

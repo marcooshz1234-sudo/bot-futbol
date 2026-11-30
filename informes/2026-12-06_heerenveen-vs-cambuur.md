@@ -1,7 +1,7 @@
 # Heerenveen – Cambuur
 **Eredivisie** · Regular Season - 15 · 06/12/2026 12:15 (hora España) · Abe Lenstra Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
 
 ## Cuotas Bet365
 _Actualizadas: 29/11 21:31_

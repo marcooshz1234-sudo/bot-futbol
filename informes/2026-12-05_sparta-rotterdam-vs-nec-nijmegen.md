@@ -1,10 +1,10 @@
 # Sparta Rotterdam – NEC Nijmegen
 **Eredivisie** · Regular Season - 15 · 05/12/2026 18:45 (hora España) · Sparta Stadion Het Kasteel
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
 
 ## Cuotas Bet365
-_Actualizadas: 29/11 08:22_
+_Actualizadas: 30/11 09:13_
 
 - **1X2:** 1 **2.55**  ·  X **3.75**  ·  2 **2.45**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.25**  ·  X2 **1.50**
@@ -61,53 +61,53 @@ _Actualizadas: 29/11 08:22_
 ## Estadísticas de equipo
 | | Sparta Rotterdam (total) | Sparta Rotterdam en casa | NEC Nijmegen (total) | NEC Nijmegen fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 8 | 22 | 10 |
-| Forma (últimos 5) | EDDVE | DEDVD | VDVVD | VDVED |
-| Balance | 3V 5E 7D | 1V 3E 4D | 7V 7E 8D | 4V 2E 4D |
-| Goles a favor / partido | 1,73 | 1,50 | 1,59 | 1,50 |
-| Goles en contra / partido | 2,53 | 2,62 | 1,91 | 1,90 |
-| Goles a favor 1ª parte | 0,73 | 0,75 | 0,55 | 0,80 |
-| Goles a favor 2ª parte | 1,00 | 0,75 | 1,05 | 0,70 |
-| Goles en contra 1ª parte | 1,07 | 1,12 | 1,14 | 1,00 |
-| Goles en contra 2ª parte | 1,47 | 1,50 | 0,77 | 0,90 |
-| Más de 1,5 goles | 93% | 88% | 91% | 80% |
-| Más de 2,5 goles | 93% | 88% | 77% | 70% |
-| Más de 3,5 goles | 80% | 75% | 59% | 50% |
-| Ambos marcan | 87% | 75% | 77% | 50% |
-| Portería a cero | 0% | 0% | 5% | 10% |
-| Se queda sin marcar | 13% | 25% | 23% | 50% |
+| Partidos analizados | 15 | 8 | 23 | 10 |
+| Forma (últimos 5) | EDDVE | DEDVD | DVDVV | VDVED |
+| Balance | 3V 5E 7D | 1V 3E 4D | 7V 7E 9D | 4V 2E 4D |
+| Goles a favor / partido | 1,73 | 1,50 | 1,52 | 1,50 |
+| Goles en contra / partido | 2,53 | 2,62 | 1,87 | 1,90 |
+| Goles a favor 1ª parte | 0,73 | 0,75 | 0,52 | 0,80 |
+| Goles a favor 2ª parte | 1,00 | 0,75 | 1,00 | 0,70 |
+| Goles en contra 1ª parte | 1,07 | 1,12 | 1,13 | 1,00 |
+| Goles en contra 2ª parte | 1,47 | 1,50 | 0,74 | 0,90 |
+| Más de 1,5 goles | 93% | 88% | 87% | 80% |
+| Más de 2,5 goles | 93% | 88% | 74% | 70% |
+| Más de 3,5 goles | 80% | 75% | 57% | 50% |
+| Ambos marcan | 87% | 75% | 74% | 50% |
+| Portería a cero | 0% | 0% | 4% | 10% |
+| Se queda sin marcar | 13% | 25% | 26% | 50% |
 | xG a favor | 1,77 | 1,58 | 1,78 | 1,69 |
-| xG en contra | 1,86 | 1,83 | 1,81 | 2,07 |
-| Tiros / partido | 14,1 | 14,9 | 15,6 | 12,6 |
-| Tiros a puerta / partido | 4,9 | 4,1 | 5,1 | 4,0 |
+| xG en contra | 1,86 | 1,83 | 1,77 | 2,07 |
+| Tiros / partido | 14,1 | 14,9 | 15,5 | 12,6 |
+| Tiros a puerta / partido | 4,9 | 4,1 | 5,0 | 4,0 |
 | Tiros recibidos | 16,7 | 16,6 | 12,1 | 13,6 |
 | Tiros a puerta recibidos | 5,9 | 5,8 | 4,6 | 5,4 |
 | Posesión media % | 46 | 50 | 55 | 49 |
-| Córners a favor | 5,6 | 5,8 | 5,1 | 4,0 |
-| Córners en contra | 5,9 | 5,9 | 3,2 | 3,7 |
+| Córners a favor | 5,6 | 5,8 | 5,0 | 4,0 |
+| Córners en contra | 5,9 | 5,9 | 3,3 | 3,7 |
 | Córners a favor 1ª parte | 2,4 | 2,2 | 2,1 | 1,6 |
 | Córners a favor 2ª parte | 3,0 | 3,1 | 3,0 | 2,4 |
 | Córners totales del partido | 11,5 | 11,6 | 8,3 | 7,7 |
-| Córners totales 1ª parte | 5,9 | 6,1 | 3,6 | 3,5 |
+| Córners totales 1ª parte | 5,9 | 6,1 | 3,7 | 3,5 |
 | Córners totales 2ª parte | 5,3 | 4,9 | 4,6 | 4,2 |
-| Más de 8,5 córners | 80% | 75% | 41% | 40% |
-| Más de 9,5 córners | 60% | 50% | 32% | 30% |
-| Más de 10,5 córners | 53% | 50% | 32% | 30% |
-| Faltas cometidas | 11,1 | 12,1 | 12,1 | 13,6 |
+| Más de 8,5 córners | 80% | 75% | 39% | 40% |
+| Más de 9,5 córners | 60% | 50% | 30% | 30% |
+| Más de 10,5 córners | 53% | 50% | 30% | 30% |
+| Faltas cometidas | 11,1 | 12,1 | 12,2 | 13,6 |
 | Faltas recibidas | 10,9 | 11,8 | 12,3 | 11,6 |
-| Amarillas propias | 1,5 | 1,8 | 1,6 | 2,1 |
+| Amarillas propias | 1,5 | 1,8 | 1,7 | 2,1 |
 | Amarillas del rival | 1,3 | 1,6 | 1,8 | 1,5 |
-| Rojas / partido | 0,07 | 0,12 | 0,05 | 0,10 |
+| Rojas / partido | 0,07 | 0,12 | 0,09 | 0,10 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Sparta Rotterdam | Recibe Sparta Rotterdam | Tarjetas Sparta Rotterdam | Goles NEC Nijmegen | Recibe NEC Nijmegen | Tarjetas NEC Nijmegen |
 |---|---|---|---|---|---|---|
 | 1-15' | 5 | 1 | 1 | 3 | 6 | 4 |
-| 16-30' | 3 | 11 | 3 | 5 | 7 | 2 |
-| 31-45' | 3 | 4 | 3 | 4 | 12 | 9 |
+| 16-30' | 3 | 11 | 3 | 5 | 7 | 4 |
+| 31-45' | 3 | 4 | 3 | 4 | 13 | 9 |
 | 46-60' | 6 | 8 | 4 | 6 | 6 | 3 |
-| 61-75' | 4 | 7 | 6 | 7 | 8 | 5 |
-| 76-90' | 5 | 7 | 9 | 10 | 3 | 14 |
+| 61-75' | 4 | 7 | 6 | 7 | 8 | 6 |
+| 76-90' | 5 | 7 | 9 | 10 | 3 | 16 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -159,33 +159,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de NEC Nijmegen
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Eredivisie | NEC Nijmegen 0-1 Twente | casa | 4-4 | 14 (3) - 12 (4) | 3-2 |
 | 2026-11-26 | Europa League | NEC Nijmegen 3-1 Rennes | casa | 1-5 | 16 (4) - 21 (8) | 3-3 |
 | 2026-11-21 | Eredivisie | NEC Nijmegen 1-4 PSV Eindhoven | casa | 5-3 | 13 (8) - 16 (4) | 2-3 |
 | 2026-11-08 | Eredivisie | Utrecht 2-3 NEC Nijmegen | fuera | 8-3 | 16 (7) - 16 (5) | 3-2 |
 | 2026-11-05 | Europa League | NEC Nijmegen 3-1 Omonia Nicosia | casa | 5-2 | 19 (9) - 6 (3) | 1-0 |
 | 2026-10-31 | Eredivisie | Heerenveen 1-0 NEC Nijmegen | fuera | 7-5 | 21 (2) - 8 (2) | 3-3 |
-| 2026-10-25 | Eredivisie | NEC Nijmegen 2-2 Groningen | casa | 11-2 | 22 (9) - 9 (3) | 0-3 |
 
 ## Jugadores de NEC Nijmegen
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| N. Lebreton | M | 22 | 1781 | 2 | 1 | 35 | 1,6 | 8 | 0,4 | 25 | 47 | 2,1 | 5 | 0 |
-| T. Chery | M | 20 | 1695 | 7 | 3 | 51 | 2,5 | 25 | 1,2 | 7 | 11 | 0,6 | 0 | 0 |
-| D. Nejašmić | M | 20 | 1695 | 1 | 2 | 11 | 0,6 | 6 | 0,3 | 11 | 17 | 0,8 | 0 | 0 |
-| B. Linssen | F | 21 | 1650 | 8 | 0 | 41 | 2,0 | 17 | 0,8 | 39 | 7 | 0,3 | 3 | 0 |
-| G. Crettaz | G | 19 | 1608 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 3 | 0,2 | 0 | 1 |
+| N. Lebreton | M | 23 | 1858 | 2 | 1 | 37 | 1,6 | 8 | 0,3 | 28 | 47 | 2,0 | 6 | 0 |
+| T. Chery | M | 21 | 1785 | 7 | 3 | 54 | 2,6 | 25 | 1,2 | 7 | 11 | 0,5 | 0 | 0 |
+| D. Nejašmić | M | 21 | 1772 | 1 | 2 | 11 | 0,5 | 6 | 0,3 | 11 | 19 | 0,9 | 0 | 0 |
+| B. Linssen | F | 22 | 1740 | 8 | 0 | 44 | 2,0 | 18 | 0,8 | 43 | 7 | 0,3 | 3 | 1 |
+| G. Crettaz | G | 20 | 1698 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 4 | 0,2 | 0 | 1 |
+| Clement Bischoff | M | 21 | 1521 | 5 | 2 | 27 | 1,3 | 7 | 0,3 | 12 | 37 | 1,8 | 5 | 0 |
 | T. Storm | D | 19 | 1472 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 21 | 11 | 0,6 | 3 | 0 |
-| Clement Bischoff | M | 20 | 1431 | 5 | 2 | 25 | 1,2 | 7 | 0,3 | 11 | 36 | 1,8 | 4 | 0 |
-| D. Tadić | M | 17 | 1368 | 2 | 4 | 17 | 1,0 | 9 | 0,5 | 9 | 11 | 0,6 | 1 | 0 |
-| Deveron Fonville | D | 15 | 1210 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 19 | 15 | 1,0 | 1 | 0 |
-| Jamiro Monteiro | M | 18 | 867 | 0 | 0 | 12 | 0,7 | 7 | 0,4 | 22 | 11 | 0,6 | 3 | 0 |
-| A. Kaplan | D | 10 | 719 | 0 | 0 | 12 | 1,2 | 3 | 0,3 | 9 | 16 | 1,6 | 1 | 0 |
+| D. Tadić | M | 18 | 1458 | 2 | 4 | 17 | 0,9 | 9 | 0,5 | 11 | 12 | 0,7 | 1 | 0 |
+| Deveron Fonville | D | 16 | 1300 | 0 | 1 | 4 | 0,2 | 1 | 0,1 | 20 | 15 | 0,9 | 1 | 0 |
+| Jamiro Monteiro | M | 19 | 880 | 0 | 0 | 14 | 0,7 | 8 | 0,4 | 23 | 11 | 0,6 | 3 | 0 |
+| A. Kaplan | D | 11 | 809 | 0 | 0 | 12 | 1,1 | 3 | 0,3 | 11 | 22 | 2,0 | 2 | 0 |
 | Kevin Kers | F | 16 | 700 | 2 | 0 | 18 | 1,1 | 4 | 0,2 | 11 | 9 | 0,6 | 1 | 0 |
 | Gabriel Brás | D | 11 | 670 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 8 | 7 | 0,6 | 1 | 0 |
 | P. Schuurs | D | 12 | 500 | 2 | 2 | 7 | 0,6 | 4 | 0,3 | 6 | 0 | 0,0 | 0 | 0 |
+| W. Willumsson | M | 15 | 454 | 1 | 1 | 8 | 0,5 | 2 | 0,1 | 5 | 7 | 0,5 | 3 | 0 |
 | Brayann Pereira | D | 7 | 454 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 8 | 8 | 1,1 | 3 | 0 |
-| Adam Tahaui | F | 10 | 420 | 2 | 0 | 8 | 0,8 | 3 | 0,3 | 2 | 6 | 0,6 | 0 | 0 |
-| D. Geiger | M | 10 | 412 | 0 | 1 | 4 | 0,4 | 2 | 0,2 | 10 | 6 | 0,6 | 0 | 0 |
+| Adam Tahaui | F | 11 | 433 | 2 | 0 | 8 | 0,7 | 3 | 0,3 | 2 | 6 | 0,5 | 0 | 0 |
+| D. Geiger | M | 11 | 425 | 0 | 1 | 4 | 0,4 | 2 | 0,2 | 10 | 6 | 0,5 | 0 | 0 |
 | Nikolas Polster | G | 5 | 400 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,4 | 0 | 0 |
 | K. Sierhuis | F | 14 | 394 | 2 | 1 | 20 | 1,4 | 7 | 0,5 | 3 | 5 | 0,4 | 1 | 0 |
-| W. Willumsson | M | 14 | 377 | 1 | 1 | 7 | 0,5 | 1 | 0,1 | 5 | 5 | 0,4 | 3 | 0 |

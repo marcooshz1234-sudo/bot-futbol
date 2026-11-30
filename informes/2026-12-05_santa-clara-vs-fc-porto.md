@@ -1,7 +1,7 @@
 # Santa Clara – FC Porto
 **Primeira Liga** · Regular Season - 13 · 05/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 29/11 21:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,52 +9,52 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Santa Clara (total) | Santa Clara en casa | FC Porto (total) | FC Porto fuera |
 |---|---|---|---|---|
-| Partidos analizados | 13 | 6 | 17 | 8 |
-| Forma (últimos 5) | VDVDD | DDEVV | VEVVV | VVVDV |
-| Balance | 7V 3E 3D | 2V 2E 2D | 13V 1E 3D | 7V 0E 1D |
+| Partidos analizados | 13 | 6 | 18 | 8 |
+| Forma (últimos 5) | VDVDD | DDEVV | VVEVV | VVVDV |
+| Balance | 7V 3E 3D | 2V 2E 2D | 14V 1E 3D | 7V 0E 1D |
 | Goles a favor / partido | 1,54 | 1,50 | 2,06 | 2,12 |
-| Goles en contra / partido | 0,85 | 1,00 | 0,76 | 0,75 |
-| Goles a favor 1ª parte | 0,92 | 1,00 | 0,88 | 1,00 |
-| Goles a favor 2ª parte | 0,62 | 0,50 | 1,18 | 1,12 |
-| Goles en contra 1ª parte | 0,23 | 0,33 | 0,24 | 0,25 |
-| Goles en contra 2ª parte | 0,62 | 0,67 | 0,53 | 0,50 |
-| Más de 1,5 goles | 69% | 67% | 82% | 75% |
-| Más de 2,5 goles | 46% | 67% | 53% | 62% |
-| Más de 3,5 goles | 23% | 33% | 29% | 25% |
-| Ambos marcan | 46% | 50% | 47% | 50% |
-| Portería a cero | 54% | 50% | 41% | 50% |
-| Se queda sin marcar | 8% | 17% | 12% | 0% |
+| Goles en contra / partido | 0,85 | 1,00 | 0,72 | 0,75 |
+| Goles a favor 1ª parte | 0,92 | 1,00 | 0,94 | 1,00 |
+| Goles a favor 2ª parte | 0,62 | 0,50 | 1,11 | 1,12 |
+| Goles en contra 1ª parte | 0,23 | 0,33 | 0,22 | 0,25 |
+| Goles en contra 2ª parte | 0,62 | 0,67 | 0,50 | 0,50 |
+| Más de 1,5 goles | 69% | 67% | 83% | 75% |
+| Más de 2,5 goles | 46% | 67% | 50% | 62% |
+| Más de 3,5 goles | 23% | 33% | 28% | 25% |
+| Ambos marcan | 46% | 50% | 44% | 50% |
+| Portería a cero | 54% | 50% | 44% | 50% |
+| Se queda sin marcar | 8% | 17% | 11% | 0% |
 | xG a favor | 1,18 | 1,39 | 1,89 | 1,60 |
-| xG en contra | 0,94 | 1,02 | 1,09 | 0,91 |
+| xG en contra | 0,94 | 1,02 | 1,07 | 0,91 |
 | Tiros / partido | 12,4 | 13,2 | 14,8 | 12,4 |
-| Tiros a puerta / partido | 3,5 | 3,7 | 5,6 | 4,8 |
-| Tiros recibidos | 10,9 | 11,3 | 12,6 | 13,5 |
+| Tiros a puerta / partido | 3,5 | 3,7 | 5,7 | 4,8 |
+| Tiros recibidos | 10,9 | 11,3 | 12,3 | 13,5 |
 | Tiros a puerta recibidos | 2,9 | 3,0 | 3,9 | 4,1 |
-| Posesión media % | 46 | 47 | 52 | 52 |
-| Córners a favor | 3,4 | 3,5 | 5,6 | 5,1 |
+| Posesión media % | 46 | 47 | 50 | 52 |
+| Córners a favor | 3,4 | 3,5 | 5,4 | 5,1 |
 | Córners en contra | 4,9 | 5,3 | 3,9 | 4,2 |
-| Córners a favor 1ª parte | 1,8 | 2,2 | 2,9 | 2,6 |
-| Córners a favor 2ª parte | 1,6 | 1,3 | 2,6 | 2,5 |
-| Córners totales del partido | 8,3 | 8,8 | 9,4 | 9,4 |
-| Córners totales 1ª parte | 3,8 | 4,7 | 4,6 | 4,2 |
+| Córners a favor 1ª parte | 1,8 | 2,2 | 2,8 | 2,6 |
+| Córners a favor 2ª parte | 1,6 | 1,3 | 2,5 | 2,5 |
+| Córners totales del partido | 8,3 | 8,8 | 9,2 | 9,4 |
+| Córners totales 1ª parte | 3,8 | 4,7 | 4,4 | 4,2 |
 | Córners totales 2ª parte | 4,5 | 4,2 | 4,8 | 5,1 |
-| Más de 8,5 córners | 54% | 67% | 56% | 62% |
-| Más de 9,5 córners | 54% | 67% | 50% | 50% |
-| Más de 10,5 córners | 15% | 0% | 38% | 50% |
-| Faltas cometidas | 15,0 | 14,3 | 12,8 | 13,8 |
-| Faltas recibidas | 13,4 | 13,2 | 11,4 | 12,0 |
-| Amarillas propias | 2,7 | 2,7 | 1,4 | 1,9 |
-| Amarillas del rival | 2,3 | 2,7 | 2,1 | 1,6 |
+| Más de 8,5 córners | 54% | 67% | 53% | 62% |
+| Más de 9,5 córners | 54% | 67% | 47% | 50% |
+| Más de 10,5 córners | 15% | 0% | 35% | 50% |
+| Faltas cometidas | 15,0 | 14,3 | 13,0 | 13,8 |
+| Faltas recibidas | 13,4 | 13,2 | 11,5 | 12,0 |
+| Amarillas propias | 2,7 | 2,7 | 1,5 | 1,9 |
+| Amarillas del rival | 2,3 | 2,7 | 2,0 | 1,6 |
 | Rojas / partido | 0,15 | 0,17 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Santa Clara | Recibe Santa Clara | Tarjetas Santa Clara | Goles FC Porto | Recibe FC Porto | Tarjetas FC Porto |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 0 | 1 | 6 | 0 | 2 |
-| 16-30' | 5 | 0 | 4 | 1 | 2 | 1 |
+| 1-15' | 3 | 0 | 1 | 7 | 0 | 2 |
+| 16-30' | 5 | 0 | 4 | 2 | 2 | 1 |
 | 31-45' | 4 | 3 | 11 | 8 | 2 | 8 |
-| 46-60' | 3 | 2 | 3 | 5 | 5 | 3 |
-| 61-75' | 2 | 3 | 7 | 8 | 1 | 4 |
+| 46-60' | 3 | 2 | 3 | 5 | 5 | 4 |
+| 61-75' | 2 | 3 | 7 | 8 | 1 | 5 |
 | 76-90' | 3 | 3 | 19 | 7 | 3 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -107,33 +107,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de FC Porto
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Primeira Liga | FC Porto 2-0 Sporting CP | casa | 2-4 | 16 (7) - 8 (3) | 2-1 |
 | 2026-11-24 | Champions League | Feyenoord 0-1 FC Porto | fuera | 4-8 | 9 (3) - 21 (7) | 4-2 |
 | 2026-11-20 | Taça de Portugal | FC Porto 1-1 Paredes | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-08 | Primeira Liga | Vitória SC 1-2 FC Porto | fuera | 5-4 | 12 (4) - 16 (6) | 4-2 |
 | 2026-11-04 | Champions League | FC Porto 4-1 Napoli | casa | 5-5 | 19 (8) - 11 (6) | 1-4 |
 | 2026-10-31 | Primeira Liga | FC Porto 4-0 Estoril | casa | 8-0 | 24 (11) - 7 (0) | 1-0 |
-| 2026-10-24 | Primeira Liga | GIL Vicente 0-1 FC Porto | fuera | 8-3 | 12 (4) - 10 (2) | 1-0 |
 
 ## Jugadores de FC Porto
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Diogo Costa | G | 16 | 1445 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Jakub Kiwior | D | 16 | 1445 | 2 | 1 | 7 | 0,4 | 3 | 0,2 | 16 | 7 | 0,4 | 2 | 0 |
-| Pepê | F | 16 | 1368 | 0 | 7 | 15 | 0,9 | 4 | 0,2 | 12 | 20 | 1,2 | 1 | 0 |
-| Pablo Rosario | M | 16 | 1292 | 0 | 1 | 11 | 0,7 | 4 | 0,2 | 23 | 17 | 1,1 | 4 | 0 |
-| Victor Froholdt | M | 14 | 1215 | 3 | 0 | 14 | 1,0 | 8 | 0,6 | 22 | 13 | 0,9 | 1 | 0 |
-| Alberto Costa | D | 15 | 1178 | 0 | 1 | 14 | 0,9 | 5 | 0,3 | 25 | 19 | 1,3 | 1 | 0 |
-| Jan Bednarek | D | 14 | 1178 | 2 | 0 | 11 | 0,8 | 4 | 0,3 | 11 | 6 | 0,4 | 1 | 0 |
-| Gabri Veiga | M | 16 | 1083 | 7 | 5 | 28 | 1,8 | 12 | 0,8 | 18 | 22 | 1,4 | 2 | 0 |
-| André Silva | F | 15 | 887 | 4 | 2 | 21 | 1,4 | 9 | 0,6 | 10 | 16 | 1,1 | 1 | 0 |
-| Zaidu Sanusi | D | 10 | 700 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 5 | 5 | 0,5 | 0 | 0 |
-| William Gomes | F | 10 | 616 | 2 | 2 | 15 | 1,5 | 8 | 0,8 | 9 | 11 | 1,1 | 0 | 0 |
-| Borja Sainz | F | 15 | 599 | 6 | 1 | 19 | 1,3 | 12 | 0,8 | 10 | 8 | 0,5 | 1 | 0 |
-| Martim Fernandes | D | 10 | 498 | 1 | 0 | 3 | 0,3 | 1 | 0,1 | 3 | 7 | 0,7 | 0 | 0 |
+| Diogo Costa | G | 17 | 1535 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| J. Kiwior | D | 17 | 1535 | 2 | 1 | 8 | 0,5 | 3 | 0,2 | 16 | 7 | 0,4 | 2 | 0 |
+| Pepê Aquino | F | 17 | 1452 | 0 | 7 | 18 | 1,1 | 4 | 0,2 | 14 | 20 | 1,2 | 1 | 0 |
+| P. Rosario | M | 17 | 1382 | 0 | 1 | 11 | 0,6 | 4 | 0,2 | 23 | 20 | 1,2 | 4 | 0 |
+| Victor Mow Froholdt | M | 15 | 1305 | 3 | 1 | 14 | 0,9 | 8 | 0,5 | 23 | 14 | 0,9 | 1 | 0 |
+| Alberto Baio | D | 16 | 1268 | 0 | 2 | 15 | 0,9 | 5 | 0,3 | 26 | 22 | 1,4 | 1 | 0 |
+| J. Bednarek | D | 15 | 1268 | 2 | 0 | 12 | 0,8 | 4 | 0,3 | 15 | 6 | 0,4 | 2 | 0 |
+| Gabri Veiga | M | 17 | 1158 | 8 | 5 | 32 | 1,9 | 15 | 0,9 | 19 | 25 | 1,5 | 2 | 0 |
+| André Silva | F | 16 | 902 | 4 | 2 | 21 | 1,3 | 9 | 0,6 | 10 | 16 | 1,0 | 1 | 0 |
+| Z. Sanusi | D | 11 | 775 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 5 | 0,5 | 1 | 0 |
+| William | F | 11 | 683 | 2 | 2 | 17 | 1,5 | 9 | 0,8 | 10 | 12 | 1,1 | 0 | 0 |
+| Borja Sainz | F | 16 | 605 | 6 | 1 | 19 | 1,2 | 12 | 0,8 | 10 | 8 | 0,5 | 1 | 0 |
+| Martim Fernandes | D | 11 | 513 | 1 | 0 | 3 | 0,3 | 1 | 0,1 | 3 | 7 | 0,6 | 0 | 0 |
 | Hwang In-beom | M | 14 | 459 | 1 | 2 | 3 | 0,2 | 1 | 0,1 | 8 | 5 | 0,4 | 3 | 0 |
+| Samu | F | 10 | 421 | 3 | 0 | 13 | 1,3 | 7 | 0,7 | 6 | 6 | 0,6 | 0 | 0 |
 | Francisco Moura | D | 6 | 372 | 0 | 0 | 2 | 0,3 | 2 | 0,3 | 7 | 2 | 0,3 | 1 | 0 |
-| A. Varela | M | 9 | 355 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 7 | 4 | 0,4 | 3 | 0 |
-| Samu Aghehowa | F | 9 | 346 | 2 | 0 | 10 | 1,1 | 5 | 0,6 | 4 | 6 | 0,7 | 0 | 0 |
+| A. Varela | M | 10 | 370 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 7 | 5 | 0,5 | 3 | 0 |
 | N. Pérez | D | 8 | 262 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 3 | 1 | 0,1 | 0 | 0 |
+| O. Pietuszewski | F | 6 | 201 | 1 | 0 | 10 | 1,7 | 3 | 0,5 | 4 | 9 | 1,5 | 1 | 0 |
 | Santiago Giménez | F | 8 | 179 | 1 | 1 | 10 | 1,2 | 7 | 0,9 | 4 | 4 | 0,5 | 1 | 0 |
-| Oskar Pietuszewski | F | 5 | 178 | 1 | 0 | 9 | 1,8 | 2 | 0,4 | 2 | 9 | 1,8 | 1 | 0 |
