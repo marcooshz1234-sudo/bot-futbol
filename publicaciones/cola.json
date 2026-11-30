@@ -3567,5 +3567,18 @@
     "cuota_calculada": true,
     "cuotas_revisadas": "2026-11-30T19:13",
     "alineacion_ok": true
+  },
+  {
+    "id": "2026-11-30-verde-auto-2026-11-30-pick-extra-espanyol-remates",
+    "fecha": "2026-11-30T23:14",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ El Espanyol remata más que el Getafe\n\n📈 Cuota @1,44",
+    "foto": "publicaciones/media/2026-11-30-verde-auto-2026-11-30-pick-extra-espanyol-remates.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-11-30-pick-extra-espanyol-remates",
+    "enviado": "2026-11-30T23:14",
+    "mensaje_id": 696
   }
 ]
