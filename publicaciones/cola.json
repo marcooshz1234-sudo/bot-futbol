@@ -3402,5 +3402,46 @@
     "origen": "claude",
     "directo": true,
     "nota": "30/11 15:55 Marcos: «vale» a los 3 picks (Espanyol marca, Espanyol remata más, +2,5 Benfica–Famalicão)"
+  },
+  {
+    "id": "2026-11-30-estrella-1550212",
+    "fecha": "2026-11-30T18:01",
+    "texto": "Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n\nVamos con la combi del partido estrella (18:30) 🔥\n\n🍀 Jamil Siebert comete 1+ faltas\n🍀 Nicola Zalewski comete 1+ faltas\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Atalanta hace más tiros a puerta\n\n📈 Cuota @4,54 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550212|Player Fouls Committed|Jamil Siebert - 1",
+      "1550212|Player Fouls Committed|Nicola Zalewski - 1",
+      "1550212|Goals Over/Under - Second Half|Over 1.5",
+      "1550212|ShotOnTarget 1x2|Away"
+    ],
+    "cuotas": [
+      1.33,
+      1.36,
+      1.8,
+      1.57
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Lecce",
+      "visitante": "Atalanta",
+      "id_l": 867,
+      "id_v": 499,
+      "logo_l": "https://media.api-sports.io/football/teams/867.png",
+      "logo_v": "https://media.api-sports.io/football/teams/499.png",
+      "fecha": "2026-11-30T18:30",
+      "liga": "Serie A"
+    },
+    "solo_redes": true,
+    "cuota_total": 5.88,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-11-30T16:27",
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado"
+    }
   }
 ]
