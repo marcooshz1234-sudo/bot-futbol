@@ -1533,6 +1533,8 @@ def del_dia(dia, hist=None, ap=None, guardar=False):
             for nivel in (1, 2):
                 if not r and 1 + len(hechos) < EXTRA_PICKS["minimo_tg"]:
                     r = pick_extra(sin_choques(pools_pick), dia, hora_x, hechos, ya=ya_x, usados=list(usos), relajado=nivel)
+            if not r and len(hechos) < EXTRA_PICKS["minimo_duro"]:   # 30/11: mínimo 5 sueltos siempre
+                r = pick_extra(pools_pick, dia, hora_x, hechos, ya=ya_x, usados=list(usos), relajado=3)
             res[f"seguro{n}"] = r
             if r:
                 hechos.append(r[0])
@@ -1947,7 +1949,12 @@ def minimo_diario():
 # flojo: nivel 1 sin «fijísimo» y 5 puntos menos de probabilidad; nivel 2, 10 puntos menos, de @1,40 a @1,80 y sin
 # mala cuota (prob × cuota ≥ 0,95).
 EXTRA_PICKS = {"horas": ((12, 30), (13, 30), (15, 0), (16, 30), (17, 15), (19, 0), (20, 0), (21, 0)), "castigo_tipo_hoy": 0.05,
-               "minimo_tg": 7, "relajo_prob": 0.05}
+               "minimo_tg": 7, "relajo_prob": 0.05, "minimo_duro": 5}
+# 30/11 (Marcos: «mínimo siempre 5 picks al día… es imposible que no pueda sacar 5, aunque haya solo 2 partidos»):
+# si con los niveles 1 y 2 no se llega a 5 sueltos, nivel 3 («rescate»): hasta 2 picks por partido si son de tipo
+# distinto (nunca dos de goles/resultado, como al publicar), probabilidad ≥ 0,50 y prob × cuota ≥ 0,90, de @1,35 a
+# @1,80, también remates de equipo, y el dato propio en 6 de 10 o más (en vez del listón de 7). Tarjetas, nunca.
+RESCATE = {"prob_min": 0.50, "valor_min": 0.85, "cuota": (1.35, 1.80), "dato_min": 0.60, "por_partido": 2}
 
 
 # 21/11 (Marcos: «mayormente de la Española»): un pick de LaLiga cuenta 6 puntos de probabilidad más al elegir
@@ -1975,6 +1982,8 @@ def pick_extra(pools, dia, hh_mm, hechos, ya=(), usados=(), relajado=0):
         pass
     if relajado >= 2:   # 20/11: para llegar a 7 picks: de @1,40 a @1,80 (máximo de pata)
         lo, hi = min(lo, 1.40), 1.80
+    if relajado >= 3:
+        lo, hi = RESCATE["cuota"]
     hora = datetime.fromisoformat(dia).replace(tzinfo=MADRID, hour=hh, minute=mm)
     clave = lambda p: (int(p["partido_id"]), p["mercado"], p["opcion"])
     ya = {(int(a), b, c_) for a, b, c_ in ya} | {clave(p) for p in hechos}
@@ -1982,6 +1991,8 @@ def pick_extra(pools, dia, hh_mm, hechos, ya=(), usados=(), relajado=0):
     # 27/11: un partido, un pick al día en Telegram también al generar (el sábado iban «Gana el Nice» y «Nice marca 2+»;
     # al publicar, el 2.º se habría caído y el día se quedaba con uno menos)
     partidos_ya = {int(a) for a, _, _ in ya} | {int(p["partido_id"]) for p in hechos}
+    if relajado >= 3:
+        return _rescate(pools, hora, ya, hechos, otras, lo, hi, dia)
     cand = [p for pool in pools for p in pool
             if lo <= p["cuota"] <= hi and clave(p) not in ya and tipo_pick(p) not in SEGURO["no_tipos"]
             and int(p["partido_id"]) not in partidos_ya
@@ -2000,6 +2011,148 @@ def pick_extra(pools, dia, hh_mm, hechos, ya=(), usados=(), relajado=0):
         castigo = EXTRA_PICKS["castigo_tipo_hoy"] * hoy.count(t) + (SEGURO["castigo_jugador"] if t == "jugador" else 0)
         castigo -= espana_extra(p, dia)
         return (round(p["prob_aprendida"] - castigo, 2), p["prob_aprendida"] * p["cuota"])
+    return max(cand, key=nota), hora
+
+
+
+def _de_goles(m):
+    import publicar_telegram as PT
+    return m in PT.GOLES_RESULTADO
+
+
+def _dato_propio(p):
+    fr = re.findall(r"(\d+)/(\d+)", str(p.get("detalle") or p.get("dato") or ""))
+    return int(fr[0][0]) / int(fr[0][1]) if fr and int(fr[0][1]) else None
+
+
+def pool_crudo(dia):
+    """30/11 (mínimo 5): para el rescate, el pool de cada partido del día ANTES de los filtros finos (Pinnacle, «gana
+    sin motivo», motivación): con 2 partidos el pool filtrado se queda en 0-3 patas. Los filtros del rescate (prob,
+    valor, dato propio, nunca tarjetas) siguen aplicándose."""
+    try:
+        import picks as P
+        hist, ap = P.historial(), leer(DATOS / "aprendizaje.json", {}) or {}
+    except Exception:
+        return []
+    out = []
+    for f in EXTRA.glob("*.json"):
+        try:
+            ex = json.loads(f.read_text())
+            pa = ex.get("partido") or {}
+            if str(pa.get("fixture", {}).get("date", ""))[:10] != dia:
+                continue
+            out += [p for p in _pool_partido(ex, hist, ap) if not gana_sin_motivo(ex, p)
+                    and not (partido_flojo_de_goles(ex) and es_mas_goles(p))]
+        except Exception:
+            continue
+    return out
+
+
+RACHA_JUG = re.compile(r"cumple (\d+)/(\d+) siendo titular · (\d+[,.]\d+) por 90")
+RACHA_EQ = re.compile(r"ha superado la línea en (\d+) de sus últimos (\d+)")
+
+
+def pool_rachas(dia):
+    """30/11 (mínimo 5 picks): para el rescate, también las patas con racha de datos/combis_semana.json (las de la
+    app): remates/faltas de jugador «cumple 5/6 siendo titular» (5 de 6 o más) y líneas de equipo «ha superado la
+    línea en 7 de sus últimos 8» (75 % o más). Nunca tarjetas ni jugadores de baja."""
+    from bot import leer
+    try:
+        d = leer(DATOS / "combis_semana.json", {}) or {}
+        bajas = json.dumps(leer(DATOS / "bajas_hoy.json", {}) or {}, ensure_ascii=False)
+    except Exception:
+        return []
+    vistas, out = set(), []
+
+    def walk(x):
+        if isinstance(x, dict):
+            if "sel" in x and "partido" in x:
+                patas.append(x)
+            for v in x.values():
+                walk(v)
+        elif isinstance(x, list):
+            for v in x:
+                walk(v)
+    patas = []
+    walk(d)
+    import picks as P
+    for x in patas:
+        sel_, hora, dato = x.get("sel", ""), str(x.get("hora", "")), str(x.get("dato", ""))
+        if sel_ in vistas or hora[:10] != dia or sel_.count("|") != 2 or "Card" in sel_:
+            continue
+        vistas.add(sel_)
+        fid, m, o = sel_.split("|")
+        mj, me = RACHA_JUG.search(dato), RACHA_EQ.search(dato)
+        if mj:
+            a, b, por90 = int(mj.group(1)), int(mj.group(2)), float(mj.group(3).replace(",", "."))
+            jugador = o.rsplit(" - ", 1)[0]
+            if b < 5 or a / b < 0.8 or (jugador and jugador in bajas):
+                continue
+            motivos = [f"Lo ha conseguido en {a} de sus últimos {b} partidos de titular.",
+                       f"Promedia {num_es(por90)} por 90 minutos."]
+            prob = 0.9 * a / b
+        elif me:
+            a, b = int(me.group(1)), int(me.group(2))
+            if b < 6 or a / b < 0.75:
+                continue
+            motivos = [f"Lo ha superado en {a} de sus últimos {b} partidos."]
+            prob = 0.9 * a / b
+        else:
+            continue
+        loc, _, vis = str(x.get("partido", "")).partition("–")
+        try:
+            ex = json.loads((EXTRA / f"{fid}.json").read_text())
+            lg = ex["partido"]["league"]["id"]
+            comp, liga = P.COMPETICION.get(lg, ex["partido"]["league"]["name"]), lg
+        except Exception:
+            continue   # sin el partido en nuestros datos, no
+        q = {"partido_id": int(fid), "mercado": m, "opcion": o, "cuota": float(x.get("cuota") or 0),
+             "fecha": hora[:16], "texto": x.get("texto", ""), "detalle": dato, "motivos_fijos": motivos,
+             "prob_aprendida": round(prob, 3), "local": loc.strip(), "visitante": vis.strip(),
+             "competicion": comp, "liga_id": liga, "racha": True}
+        if dato_flojo(dict(q, detalle=dato)):   # faltas con menos de 1,8 por 90', etc.
+            continue
+        out.append(q)
+    return out
+
+
+def num_es(x):
+    return f"{x:.2f}".replace(".", ",")
+
+
+def _rescate(pools, hora, ya, hechos, otras, lo, hi, dia):
+    """30/11: nivel 3 para llegar al mínimo de 5 picks sueltos (ver RESCATE)."""
+    from plantillas import choca
+    clave = lambda p: (int(p["partido_id"]), p["mercado"], p["opcion"])
+    por_partido = {}
+    for a, m, _ in set(ya) | {clave(q) for q in hechos}:   # sin contar dos veces lo que está en las dos listas
+        por_partido.setdefault(int(a), []).append(m)
+    cand = []
+    for pool in list(pools) + [pool_rachas(dia), pool_crudo(dia)]:
+        for p in pool:
+            pid = int(p["partido_id"])
+            mios = por_partido.get(pid, [])
+            dp = _dato_propio(p)
+            if not (lo <= p["cuota"] <= hi) or clave(p) in ya or tipo_pick(p) == "tarjetas" or "Card" in p["mercado"]:
+                continue
+            if len(mios) >= RESCATE["por_partido"] or (_de_goles(p["mercado"]) and any(_de_goles(m) for m in mios)):
+                continue
+            if p["prob_aprendida"] < RESCATE["prob_min"] or p["prob_aprendida"] * p["cuota"] < RESCATE["valor_min"]:
+                continue
+            if suelto_no(p) or p.get("estimada") or (dp is not None and dp < RESCATE["dato_min"]):
+                continue
+            if _excluido(p) and not _solo_pick(p):
+                continue
+            if datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID) < hora + timedelta(hours=1):
+                continue
+            if choca(f"{p['partido_id']}|{p['mercado']}|{p['opcion']}", otras):
+                continue
+            cand.append(p)
+    if not cand:
+        return None
+    hoy = [tipo_pick(q) for q in hechos]
+    nota = lambda p: (round(p["prob_aprendida"] - 0.05 * hoy.count(tipo_pick(p)) + espana_extra(p, dia)
+                            - 0.04 * len(por_partido.get(int(p["partido_id"]), [])), 3), p["prob_aprendida"] * p["cuota"])
     return max(cand, key=nota), hora
 
 

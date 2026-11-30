@@ -349,6 +349,8 @@ def texto_seguro(p, dia=""):
         motivos = [m for m in motivos if not re.search(r"\([A-ZÁÉÍÓÚ][^()]{3,40}\)\s*$", m)]
         if saludo == "Vamos con el pick de hoy familia 🔥":   # 12/11: el de siempre → variado (si Marcos no puso otro)
             saludo = SALUDOS_PICK[sum(map(ord, f"{dia}{p.get('partido_id')}")) % len(SALUDOS_PICK)]
+        if p.get("motivos_fijos"):   # 30/11: picks de racha (rescate del mínimo de 5): su dato, tal cual
+            motivos = list(p["motivos_fijos"])
         if not con_razones:
             motivos = []
         lineas = [saludo, "",
