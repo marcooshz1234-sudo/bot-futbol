@@ -5684,5 +5684,24 @@
    0,
    0
   ]
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/101413",
+  "dia": "2026-11-30",
+  "hora": "17:00",
+  "local": "Goztepe",
+  "visitante": "Trabzonspor",
+  "texto": "Ambos equipos marcan",
+  "mercado": "Both Teams Score",
+  "opcion": "Yes",
+  "cuota": 1.53,
+  "stake": 3,
+  "argumento": [
+   "El Trabzonspor tiene pegada fuera: ronda casi dos goles por partido",
+   "El Göztepe también ve puerta con regularidad en casa, por encima de un gol por partido",
+   "Dos equipos con gol en la Süper Lig hacen pensar que los dos marcarán"
+  ],
+  "argumento_propio": true
  }
 ]

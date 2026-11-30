@@ -3341,5 +3341,20 @@
     },
     "caducada": true,
     "nota": " · caducada sola: 60 min sin aprobar"
+  },
+  {
+    "id": "2026-11-30-pick-tip-1",
+    "fecha": "2026-11-30T13:43",
+    "texto": "Pick que no podía faltar hoy ⚽\n\n🍀 Ambos equipos marcan @1,53\n\n⚽ Goztepe – Trabzonspor · hoy 17:00\n\n👨‍💻 El Trabzonspor tiene pegada fuera: ronda casi dos goles por partido\n👨‍💻 El Göztepe también ve puerta con regularidad en casa, por encima de un gol por partido\n👨‍💻 Dos equipos con gol en la Süper Lig hacen pensar que los dos marcarán\n\n🧠 Stake 3/10",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   }
 ]
