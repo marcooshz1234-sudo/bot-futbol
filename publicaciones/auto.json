@@ -20612,7 +20612,7 @@
       2.62,
       2.38,
       2.0,
-      2.62
+      2.5
     ],
     "solo_en": [
       "threads"
@@ -20623,7 +20623,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-11-30T02:53"
   },
   {
     "id": "2026-11-30-loca-th-0400-reto",
