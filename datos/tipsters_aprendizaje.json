@@ -63,6 +63,15 @@
    "resueltos_con_cuota": 10,
    "prob_cuota": 4.813
   },
+  "MERIDIANPICKS 🌐": {
+   "n": 12,
+   "verdes": 3,
+   "rojos": 5,
+   "nulos": 0,
+   "unidades": -0.25,
+   "resueltos_con_cuota": 4,
+   "prob_cuota": 2.093
+  },
   "TipsPro🤙": {
    "n": 10,
    "verdes": 8,
@@ -71,15 +80,6 @@
    "unidades": 2.65,
    "resueltos_con_cuota": 6,
    "prob_cuota": 4.206
-  },
-  "MERIDIANPICKS 🌐": {
-   "n": 10,
-   "verdes": 3,
-   "rojos": 5,
-   "nulos": 0,
-   "unidades": -0.25,
-   "resueltos_con_cuota": 4,
-   "prob_cuota": 2.093
   },
   "OC TIPSTER": {
    "n": 10,
@@ -213,7 +213,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 34,
+   "n": 35,
    "verdes": 21,
    "rojos": 8,
    "nulos": 0,
@@ -257,6 +257,15 @@
    "resueltos_con_cuota": 5,
    "prob_cuota": 2.689
   },
+  "Double Chance Home/Draw": {
+   "n": 8,
+   "verdes": 5,
+   "rojos": 2,
+   "nulos": 0,
+   "unidades": 0.54,
+   "resueltos_con_cuota": 4,
+   "prob_cuota": 2.885
+  },
   "Both Teams Score Yes": {
    "n": 8,
    "verdes": 6,
@@ -265,15 +274,6 @@
    "unidades": 3.66,
    "resueltos_con_cuota": 5,
    "prob_cuota": 2.966
-  },
-  "Double Chance Home/Draw": {
-   "n": 7,
-   "verdes": 5,
-   "rojos": 2,
-   "nulos": 0,
-   "unidades": 0.54,
-   "resueltos_con_cuota": 4,
-   "prob_cuota": 2.885
   },
   "Total - Home Over 1.5": {
    "n": 7,
@@ -1013,6 +1013,13 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.621
   },
+  "Espanyol": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
   "Celta Vigo": {
    "n": 1,
    "verdes": 1,
@@ -1368,7 +1375,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 126,
+   "n": 128,
    "verdes": 62,
    "rojos": 23,
    "nulos": 0,
@@ -1460,7 +1467,7 @@
    "prob_cuota": 23.543
   },
   "1,80-2,20": {
-   "n": 34,
+   "n": 36,
    "verdes": 13,
    "rojos": 7,
    "nulos": 0,
@@ -1514,7 +1521,7 @@
    "prob_cuota": 7.233
   },
   "La Liga": {
-   "n": 19,
+   "n": 21,
    "verdes": 4,
    "rojos": 3,
    "nulos": 0,
@@ -1622,7 +1629,7 @@
    "prob_cuota": 26.835
   },
   "local": {
-   "n": 56,
+   "n": 58,
    "verdes": 30,
    "rojos": 17,
    "nulos": 0,
@@ -1642,7 +1649,7 @@
  },
  "por_que": {
   "—": {
-   "n": 143,
+   "n": 145,
    "verdes": 44,
    "rojos": 31,
    "nulos": 0,
@@ -1716,7 +1723,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 212,
+   "n": 214,
    "verdes": 86,
    "rojos": 41,
    "nulos": 0,

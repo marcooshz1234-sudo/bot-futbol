@@ -5861,5 +5861,45 @@
    "cuota_bet365": 1.75,
    "prob_cuota": 0.5
   }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/136",
+  "dia": "2026-11-30",
+  "local": "Espanyol",
+  "visitante": "Getafe",
+  "partido_id": 1570467,
+  "texto": "Espanyol o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.95,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.22,
+   "prob_cuota": 0.513
+  }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/136",
+  "dia": "2026-11-30",
+  "local": "Espanyol",
+  "visitante": "Getafe",
+  "partido_id": 1570467,
+  "texto": "Gana el Espanyol",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.95,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 2.1,
+   "prob_cuota": 0.513
+  }
  }
 ]
