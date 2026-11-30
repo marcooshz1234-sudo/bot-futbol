@@ -17473,15 +17473,9 @@
    },
    {
     "equipo": 546,
-    "jugador": "A. Abqar",
+    "jugador": "D. Carvajal",
     "tipo": "Missing Fixture",
-    "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 546,
-    "jugador": "S. Boselli",
-    "tipo": "Missing Fixture",
-    "motivo": "Leg Injury"
+    "motivo": "Muscle Injury"
    },
    {
     "equipo": 546,
@@ -17500,12 +17494,6 @@
     "jugador": "C. Uche",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 546,
-    "jugador": "D. Carvajal",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
    }
   ],
   "1575548": [],
@@ -17646,7 +17634,7 @@
   "1651668": [],
   "1648186": []
  },
- "ultima": "2026-11-30T18:37:07.298699+01:00",
+ "ultima": "2026-11-30T19:07:57.905431+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

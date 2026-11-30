@@ -95,15 +95,15 @@
    "visitante": "SC Braga",
    "inicio": "2026-11-30T21:15",
    "texto": "Gana el SC Braga",
-   "cuota": 1.48,
+   "cuota": 1.5,
    "justa": 1.5,
-   "ev": -0.016,
+   "ev": -0.003,
    "fuente": "Pinnacle",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-11-30T18:48",
+  "hora": "2026-11-30T19:09",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1575547,
