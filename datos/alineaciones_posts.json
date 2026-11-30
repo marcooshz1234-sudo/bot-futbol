@@ -1,12 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-08-combi-partido-1552221|1552221|Home Player Shots On Target Total|Jacob Trenskow - 1|Ringo Meerveld",
-  "clave|2026-11-08-combi-partido-1552221|1552221|Home Player Shots|Maxence Rivera - 2|Ringo Meerveld",
-  "clave|2026-11-08-combi-partido-1570011|1570011|Total - Away|Over 0.5|Aingeru Olabarrieta",
-  "clave|2026-11-08-combi-partido-1575538|1575538|Total - Home|Over 0.5|Eddy Doue",
-  "clave|2026-11-08-estrella-1570443|1570443|Away Player Shots|Anthony Gordon - 2|Rodri",
-  "clave|2026-11-08-estrella-1570443|1570443|Away Player Shots|Lamine Yamal - 3|Rodri",
-  "clave|2026-11-08-ganadores-win-2|1552814|Match Winner|Away|Paris Brunner",
   "clave|2026-11-08-ganadores-win-2|1570443|Match Winner|Away|Rodri",
   "clave|2026-11-08-ganadores-win-2|1575215|Match Winner|Home|A. Hložek",
   "clave|2026-11-08-ganadores-win|1557459|Match Winner|Away|T. Nyoni",
@@ -483,8 +476,15 @@
   "clave|2026-11-29-pick-seguro|1570465|Total - Home|Over 0.5|Mario Soriano",
   "clave|2026-11-30-combi-tres|1550212|Total - Home|Over 0.5|K. N’Dri",
   "clave|2026-11-30-escalera|1550212|Total - Home|Over 0.5|K. N’Dri",
+  "clave|2026-11-30-ganadores-resto|1550208|Match Winner|Away|L. Modrić",
+  "clave|2026-11-30-loca-th-0030-x100|1550208|Match Winner|Away|L. Modrić",
+  "clave|2026-11-30-loca-th-0030-x100|1550208|Total - Away|Over 1.5|L. Modrić",
+  "clave|2026-11-30-loca-th-0200-x50|1550208|Match Winner|Away|L. Modrić",
+  "clave|2026-11-30-loca-th-0200-x50|1550208|Total - Away|Over 1.5|L. Modrić",
   "clave|2026-11-30-loca-th-0300-x500|1550212|Match Winner|Home|K. N’Dri",
   "clave|2026-11-30-loca-th-0500-x100|1550212|Match Winner|Home|K. N’Dri",
+  "clave|2026-11-30-loca-th-noche-2100-x100|1550208|Total - Away|Over 1.5|L. Modrić",
+  "clave|2026-11-30-loca-th-noche-2200-x50|1550208|Match Winner|Away|L. Modrić",
   "clave|2026-11-30-loca-th-noche-2300-reto|1550212|Match Winner|Home|K. N’Dri",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
@@ -502,718 +502,6 @@
   "mis|2026-11-05-marcos-crear-goles-120|1636250|Home Player Shots On Target Total|Camilo Duran - 1"
  ],
  "alineaciones": {
-  "1552831": {
-   "hora": "2026-11-28T20:20:39.231231+01:00",
-   "xi": [
-    "A. Bodart",
-    "A. Seko",
-    "J. Mwanga",
-    "A. Touba",
-    "D. Ouziad",
-    "K. Mizuta",
-    "A. Richardson",
-    "E. Jelert",
-    "Hakim Dongopandji",
-    "M. Samatta",
-    "J. Maja",
-    "F. Jörgensen",
-    "L. Høgsberg",
-    "I. Doukouré",
-    "Abdoul Karim Coulibaly",
-    "M. Del Blanco",
-    "S. El Mourabet",
-    "P. Diop",
-    "Gessime Yassine",
-    "S. Nanasi",
-    "M. Godo",
-    "C. Harder"
-   ],
-   "banquillo": [
-    "I. Bouneb",
-    "R. Fofana",
-    "G. Gallon",
-    "R. Ndiaye",
-    "S. Nakamura",
-    "Lamine N'Diaye",
-    "V. Sasso",
-    "J. Tincres",
-    "G. Zohouri",
-    "M. Piekutowski",
-    "J. Ortega",
-    "Tyrese Noubissie",
-    "Diogo Sousa",
-    "O. Kellyman",
-    "B. Brantlind",
-    "Y. Becker",
-    "S. Amo-Ameyaw",
-    "G. Reyna"
-   ],
-   "equipos": {
-    "111": [
-     {
-      "n": "A. Bodart",
-      "pos": "G"
-     },
-     {
-      "n": "A. Seko",
-      "pos": "D"
-     },
-     {
-      "n": "J. Mwanga",
-      "pos": "D"
-     },
-     {
-      "n": "A. Touba",
-      "pos": "D"
-     },
-     {
-      "n": "D. Ouziad",
-      "pos": "M"
-     },
-     {
-      "n": "K. Mizuta",
-      "pos": "M"
-     },
-     {
-      "n": "A. Richardson",
-      "pos": "M"
-     },
-     {
-      "n": "E. Jelert",
-      "pos": "M"
-     },
-     {
-      "n": "Hakim Dongopandji",
-      "pos": "M"
-     },
-     {
-      "n": "M. Samatta",
-      "pos": "M"
-     },
-     {
-      "n": "J. Maja",
-      "pos": "F"
-     }
-    ],
-    "95": [
-     {
-      "n": "F. Jörgensen",
-      "pos": "G"
-     },
-     {
-      "n": "L. Høgsberg",
-      "pos": "D"
-     },
-     {
-      "n": "I. Doukouré",
-      "pos": "D"
-     },
-     {
-      "n": "Abdoul Karim Coulibaly",
-      "pos": "D"
-     },
-     {
-      "n": "M. Del Blanco",
-      "pos": "D"
-     },
-     {
-      "n": "S. El Mourabet",
-      "pos": "M"
-     },
-     {
-      "n": "P. Diop",
-      "pos": "M"
-     },
-     {
-      "n": "Gessime Yassine",
-      "pos": "M"
-     },
-     {
-      "n": "S. Nanasi",
-      "pos": "M"
-     },
-     {
-      "n": "M. Godo",
-      "pos": "M"
-     },
-     {
-      "n": "C. Harder",
-      "pos": "F"
-     }
-    ]
-   }
-  },
-  "1552835": {
-   "hora": "2026-11-28T20:20:39.231231+01:00",
-   "xi": [
-    "M. Safonov",
-    "A. Hakimi",
-    "Marquinhos",
-    "W. Pacho",
-    "L. Hernández",
-    "W. Zaïre-Emery",
-    "Vitinha",
-    "Pedro Fernández",
-    "Senny Mayulu",
-    "O. Dembélé",
-    "M. Godts",
-    "Y. Mvogo",
-    "N. Adjei",
-    "M. Talbi",
-    "N. Obaretin",
-    "D. Sylla",
-    "N. Cadiou",
-    "A. Avom",
-    "K. Kouassi",
-    "J. Makengo",
-    "S. Faye",
-    "M. Kone"
-   ],
-   "banquillo": [
-    "M. Akliouche",
-    "L. Chevalier",
-    "L. Digne",
-    "João Neves",
-    "Beraldo",
-    "Quentin Ndjantou Mbitcha",
-    "Fabián Ruiz",
-    "Ferran Torres",
-    "I. Zabarnyi",
-    "N. Mbamba",
-    "T. Le Bris",
-    "S. Kuzmić",
-    "B. Kamara",
-    "A. Georgen",
-    "G. Bernardeau",
-    "I. Baldé",
-    "A. Tosin",
-    "F. Mendy"
-   ],
-   "equipos": {
-    "85": [
-     {
-      "n": "M. Safonov",
-      "pos": "G"
-     },
-     {
-      "n": "A. Hakimi",
-      "pos": "D"
-     },
-     {
-      "n": "Marquinhos",
-      "pos": "D"
-     },
-     {
-      "n": "W. Pacho",
-      "pos": "D"
-     },
-     {
-      "n": "L. Hernández",
-      "pos": "D"
-     },
-     {
-      "n": "W. Zaïre-Emery",
-      "pos": "M"
-     },
-     {
-      "n": "Vitinha",
-      "pos": "M"
-     },
-     {
-      "n": "Pedro Fernández",
-      "pos": "M"
-     },
-     {
-      "n": "Senny Mayulu",
-      "pos": "F"
-     },
-     {
-      "n": "O. Dembélé",
-      "pos": "F"
-     },
-     {
-      "n": "M. Godts",
-      "pos": "F"
-     }
-    ],
-    "97": [
-     {
-      "n": "Y. Mvogo",
-      "pos": "G"
-     },
-     {
-      "n": "N. Adjei",
-      "pos": "D"
-     },
-     {
-      "n": "M. Talbi",
-      "pos": "D"
-     },
-     {
-      "n": "N. Obaretin",
-      "pos": "D"
-     },
-     {
-      "n": "D. Sylla",
-      "pos": "M"
-     },
-     {
-      "n": "N. Cadiou",
-      "pos": "M"
-     },
-     {
-      "n": "A. Avom",
-      "pos": "M"
-     },
-     {
-      "n": "K. Kouassi",
-      "pos": "M"
-     },
-     {
-      "n": "J. Makengo",
-      "pos": "M"
-     },
-     {
-      "n": "S. Faye",
-      "pos": "M"
-     },
-     {
-      "n": "M. Kone",
-      "pos": "F"
-     }
-    ]
-   }
-  },
-  "1550211": {
-   "hora": "2026-11-28T20:20:39.231231+01:00",
-   "xi": [
-    "I. Provedel",
-    "Y. Bisseck",
-    "M. Akanji",
-    "Carlos Augusto",
-    "A. Diouf",
-    "N. Barella",
-    "C. Jones",
-    "P. Sučić",
-    "F. Dimarco",
-    "M. Thuram",
-    "Lautaro Martínez",
-    "J. Bijlow",
-    "A. Marcandalli",
-    "S. Otoa",
-    "J. Vásquez",
-    "K. Ehizibue",
-    "S. Wiafe",
-    "H. Traorè",
-    "M. Mitaj",
-    "Junior Messias",
-    "M. Ellertsson",
-    "M. Osmajić"
-   ],
-   "banquillo": [
-    "R. Di Gennaro",
-    "P. Zieliński",
-    "F. Esposito",
-    "M. Lavelli",
-    "Luis Henrique",
-    "H. Mkhitaryan",
-    "B. Pavard",
-    "D. Spence",
-    "A. Stanković",
-    "J. Stones",
-    "A. Taho",
-    "L. Bovio",
-    "Vítinha",
-    "Alexsandro Amorim",
-    "C. Drameh",
-    "S. El Shaarawy",
-    "L. Venturino",
-    "F. Stolz",
-    "D. Sow",
-    "D. Sommariva",
-    "S. Sabelli",
-    "D. Puczka",
-    "E. Meichtry",
-    "E. Havel",
-    "M. Frendrup",
-    "M. Doucoure"
-   ],
-   "equipos": {
-    "505": [
-     {
-      "n": "I. Provedel",
-      "pos": "G"
-     },
-     {
-      "n": "Y. Bisseck",
-      "pos": "D"
-     },
-     {
-      "n": "M. Akanji",
-      "pos": "D"
-     },
-     {
-      "n": "Carlos Augusto",
-      "pos": "D"
-     },
-     {
-      "n": "A. Diouf",
-      "pos": "M"
-     },
-     {
-      "n": "N. Barella",
-      "pos": "M"
-     },
-     {
-      "n": "C. Jones",
-      "pos": "M"
-     },
-     {
-      "n": "P. Sučić",
-      "pos": "M"
-     },
-     {
-      "n": "F. Dimarco",
-      "pos": "M"
-     },
-     {
-      "n": "M. Thuram",
-      "pos": "F"
-     },
-     {
-      "n": "Lautaro Martínez",
-      "pos": "F"
-     }
-    ],
-    "495": [
-     {
-      "n": "J. Bijlow",
-      "pos": "G"
-     },
-     {
-      "n": "A. Marcandalli",
-      "pos": "D"
-     },
-     {
-      "n": "S. Otoa",
-      "pos": "D"
-     },
-     {
-      "n": "J. Vásquez",
-      "pos": "D"
-     },
-     {
-      "n": "K. Ehizibue",
-      "pos": "M"
-     },
-     {
-      "n": "S. Wiafe",
-      "pos": "M"
-     },
-     {
-      "n": "H. Traorè",
-      "pos": "M"
-     },
-     {
-      "n": "M. Mitaj",
-      "pos": "M"
-     },
-     {
-      "n": "Junior Messias",
-      "pos": "M"
-     },
-     {
-      "n": "M. Ellertsson",
-      "pos": "M"
-     },
-     {
-      "n": "M. Osmajić",
-      "pos": "F"
-     }
-    ]
-   }
-  },
-  "1552834": {
-   "hora": "2026-11-28T20:20:39.231231+01:00",
-   "xi": [
-    "Y. Diouf",
-    "A. Seidu",
-    "Y. Ndayishimiye",
-    "Mohamed Abdelmonem",
-    "J. Clauss",
-    "A. Witsel",
-    "H. Boudaoui",
-    "N. Nkounkou",
-    "S. Diop",
-    "M. Amoura",
-    "E. Wahi",
-    "H. Konaté",
-    "L. Maronnier",
-    "A. Monfray",
-    "I. Boura",
-    "A. Ouzenadji",
-    "D. Karim",
-    "M. Ifnaoui",
-    "A. Mille",
-    "M. Diop",
-    "K. Diawara",
-    "J. Le Douaron"
-   ],
-   "banquillo": [
-    "D. Coulibaly",
-    "T. Boulhendi",
-    "A. Abdi",
-    "G. Hein",
-    "I. Jansson",
-    "H. Koutoune",
-    "X. Mandza Tsiendi",
-    "N. Ngoumou",
-    "M. Sanson",
-    "H. Picard",
-    "A. Phliponeau",
-    "T. Nkada",
-    "I. Gomis",
-    "M. Diaz",
-    "Enisio Carneiro",
-    "P. Beach",
-    "R. Ripart"
-   ],
-   "equipos": {
-    "84": [
-     {
-      "n": "Y. Diouf",
-      "pos": "G"
-     },
-     {
-      "n": "A. Seidu",
-      "pos": "D"
-     },
-     {
-      "n": "Y. Ndayishimiye",
-      "pos": "D"
-     },
-     {
-      "n": "Mohamed Abdelmonem",
-      "pos": "D"
-     },
-     {
-      "n": "J. Clauss",
-      "pos": "M"
-     },
-     {
-      "n": "A. Witsel",
-      "pos": "M"
-     },
-     {
-      "n": "H. Boudaoui",
-      "pos": "M"
-     },
-     {
-      "n": "N. Nkounkou",
-      "pos": "M"
-     },
-     {
-      "n": "S. Diop",
-      "pos": "M"
-     },
-     {
-      "n": "M. Amoura",
-      "pos": "M"
-     },
-     {
-      "n": "E. Wahi",
-      "pos": "F"
-     }
-    ],
-    "110": [
-     {
-      "n": "H. Konaté",
-      "pos": "G"
-     },
-     {
-      "n": "L. Maronnier",
-      "pos": "D"
-     },
-     {
-      "n": "A. Monfray",
-      "pos": "D"
-     },
-     {
-      "n": "I. Boura",
-      "pos": "D"
-     },
-     {
-      "n": "A. Ouzenadji",
-      "pos": "D"
-     },
-     {
-      "n": "D. Karim",
-      "pos": "M"
-     },
-     {
-      "n": "M. Ifnaoui",
-      "pos": "M"
-     },
-     {
-      "n": "A. Mille",
-      "pos": "M"
-     },
-     {
-      "n": "M. Diop",
-      "pos": "M"
-     },
-     {
-      "n": "K. Diawara",
-      "pos": "M"
-     },
-     {
-      "n": "J. Le Douaron",
-      "pos": "F"
-     }
-    ]
-   }
-  },
-  "1552832": {
-   "hora": "2026-11-28T20:20:39.231231+01:00",
-   "xi": [
-    "N. Kocik",
-    "R. Bamba",
-    "S. Yohou",
-    "H. Voyer",
-    "L. Bretelle",
-    "L. Buadés",
-    "D. Traoré",
-    "J. Vercruysse",
-    "L. Calodat",
-    "L. Mafouta",
-    "D. Guèye",
-    "B. Özer",
-    "M. Goffi",
-    "N. Ngoy",
-    "I. Cossier",
-    "R. Perraud",
-    "H. Haraldsson",
-    "N. Bentaleb",
-    "B. André",
-    "E. Mbappé",
-    "A. Ueda",
-    "S. Diaoune"
-   ],
-   "banquillo": [
-    "N. Boissé",
-    "E. Colas",
-    "W. Harhouz",
-    "E. Hatfout",
-    "Adnane Kharroubi",
-    "Y. Larouci",
-    "A. Lauray",
-    "A. Rabillard",
-    "Raúl Torrente",
-    "Alexsandro Ribeiro",
-    "C. Verdonk",
-    "D. Bakwa",
-    "G. Perrin",
-    "N. Mukau",
-    "M. Kjærgaard",
-    "O. Giroud",
-    "O. Gill",
-    "B. Önal"
-   ],
-   "equipos": {
-    "1298": [
-     {
-      "n": "N. Kocik",
-      "pos": "G"
-     },
-     {
-      "n": "R. Bamba",
-      "pos": "D"
-     },
-     {
-      "n": "S. Yohou",
-      "pos": "D"
-     },
-     {
-      "n": "H. Voyer",
-      "pos": "D"
-     },
-     {
-      "n": "L. Bretelle",
-      "pos": "M"
-     },
-     {
-      "n": "L. Buadés",
-      "pos": "M"
-     },
-     {
-      "n": "D. Traoré",
-      "pos": "M"
-     },
-     {
-      "n": "J. Vercruysse",
-      "pos": "M"
-     },
-     {
-      "n": "L. Calodat",
-      "pos": "M"
-     },
-     {
-      "n": "L. Mafouta",
-      "pos": "F"
-     },
-     {
-      "n": "D. Guèye",
-      "pos": "F"
-     }
-    ],
-    "79": [
-     {
-      "n": "B. Özer",
-      "pos": "G"
-     },
-     {
-      "n": "M. Goffi",
-      "pos": "D"
-     },
-     {
-      "n": "N. Ngoy",
-      "pos": "D"
-     },
-     {
-      "n": "I. Cossier",
-      "pos": "D"
-     },
-     {
-      "n": "R. Perraud",
-      "pos": "D"
-     },
-     {
-      "n": "H. Haraldsson",
-      "pos": "M"
-     },
-     {
-      "n": "N. Bentaleb",
-      "pos": "M"
-     },
-     {
-      "n": "B. André",
-      "pos": "M"
-     },
-     {
-      "n": "E. Mbappé",
-      "pos": "F"
-     },
-     {
-      "n": "A. Ueda",
-      "pos": "F"
-     },
-     {
-      "n": "S. Diaoune",
-      "pos": "F"
-     }
-    ]
-   }
-  },
   "1570470": {
    "hora": "2026-11-28T20:31:25.805742+01:00",
    "xi": [
@@ -4662,10 +3950,155 @@
    }
   },
   "1550208": {
-   "hora": "2026-11-30T20:10:07.927892+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-30T20:21:04.102061+01:00",
+   "xi": [
+    "E. Caprile",
+    "Zé Pedro",
+    "R. Kofler",
+    "J. Rodríguez",
+    "A. Fadera",
+    "A. Romano",
+    "H. Winks",
+    "M. Adopo",
+    "A. Obert",
+    "D. Maldini",
+    "P. Mendy",
+    "M. Maignan",
+    "Mario Gila",
+    "K. De Winter",
+    "S. Bocoum",
+    "O. Hutchinson",
+    "A. Jashari",
+    "Y. Musah",
+    "Diego Moreira",
+    "A. Rabiot",
+    "C. Pulišić",
+    "Gonçalo Ramos"
+   ],
+   "banquillo": [
+    "J. Fazzini",
+    "Y. Trepy",
+    "Ivan Stoyanov Sulev",
+    "Y. Sugawara",
+    "A. Sherri",
+    "B. Radunović",
+    "M&apos;Bala Nzola",
+    "Y. Massolin",
+    "G. Aurelio",
+    "R. Ciervo",
+    "A. Deiola",
+    "R. Gagliardini",
+    "Riyad Idrissi",
+    "Kevin Carlos",
+    "N. Grandu",
+    "V. Vladimirov",
+    "F. Camarda",
+    "A. Cissè",
+    "L. Torriani",
+    "F. Tomori",
+    "F. Terracciano",
+    "M. Pittarella",
+    "L. Ossola",
+    "P. Estupiñán",
+    "C. Comotto",
+    "Fabio Pandolfi",
+    "E. Borsani",
+    "N. Perera"
+   ],
+   "equipos": {
+    "490": [
+     {
+      "n": "E. Caprile",
+      "pos": "G"
+     },
+     {
+      "n": "Zé Pedro",
+      "pos": "D"
+     },
+     {
+      "n": "R. Kofler",
+      "pos": "D"
+     },
+     {
+      "n": "J. Rodríguez",
+      "pos": "D"
+     },
+     {
+      "n": "A. Fadera",
+      "pos": "M"
+     },
+     {
+      "n": "A. Romano",
+      "pos": "M"
+     },
+     {
+      "n": "H. Winks",
+      "pos": "M"
+     },
+     {
+      "n": "M. Adopo",
+      "pos": "M"
+     },
+     {
+      "n": "A. Obert",
+      "pos": "M"
+     },
+     {
+      "n": "D. Maldini",
+      "pos": "F"
+     },
+     {
+      "n": "P. Mendy",
+      "pos": "F"
+     }
+    ],
+    "489": [
+     {
+      "n": "M. Maignan",
+      "pos": "G"
+     },
+     {
+      "n": "Mario Gila",
+      "pos": "D"
+     },
+     {
+      "n": "K. De Winter",
+      "pos": "D"
+     },
+     {
+      "n": "S. Bocoum",
+      "pos": "D"
+     },
+     {
+      "n": "O. Hutchinson",
+      "pos": "M"
+     },
+     {
+      "n": "A. Jashari",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Musah",
+      "pos": "M"
+     },
+     {
+      "n": "Diego Moreira",
+      "pos": "M"
+     },
+     {
+      "n": "A. Rabiot",
+      "pos": "M"
+     },
+     {
+      "n": "C. Pulišić",
+      "pos": "M"
+     },
+     {
+      "n": "Gonçalo Ramos",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570467": {
    "hora": "2026-11-30T20:15:17.642969+01:00",
