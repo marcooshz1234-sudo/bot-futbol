@@ -78,10 +78,21 @@
    "ev": 0.292,
    "fuente": "Pinnacle",
    "edad_h": 0.0
+  },
+  {
+   "local": "Universitatea Craiova",
+   "visitante": "Dinamo Bucuresti",
+   "inicio": "2026-11-30T19:00",
+   "texto": "Dinamo Bucuresti o empate",
+   "cuota": 2.0,
+   "justa": 2.03,
+   "ev": -0.015,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-11-30T11:57",
+  "hora": "2026-11-30T12:17",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1575547,
