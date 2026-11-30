@@ -1,9 +1,9 @@
 {
- "dia": "2026-11-30",
- "generado": "2026-11-30T23:54+01:00",
+ "dia": "2026-12-01",
+ "generado": "2026-12-01T00:25+01:00",
  "rango": [
-  "2026-11-30",
-  "2026-12-03"
+  "2026-12-01",
+  "2026-12-04"
  ],
  "combis": [
   {
@@ -846,6 +846,70 @@
     }
    ],
    "cuota": 2.1
+  },
+  {
+   "equipo": "Bologna",
+   "liga": "Serie A",
+   "partido": "Bologna–AS Roma",
+   "hora": "2026-12-04T20:45",
+   "logo": "https://media.api-sports.io/football/teams/500.png",
+   "patas": [
+    {
+     "sel": "1550218|Home Player Shots|Tommaso Pobega - 1",
+     "texto": "Tommaso Pobega: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 1,88 por 90' (1-1-1-3)",
+     "nota": 0.976,
+     "equipo": "Bologna",
+     "lado": "L",
+     "partido": "Bologna–AS Roma",
+     "hora": "2026-12-04T20:45"
+    },
+    {
+     "sel": "1550218|Total - Home|Over 0.5",
+     "texto": "Bologna marca",
+     "cuota": 1.4,
+     "p": 0.772,
+     "dato": "marca 1,2 por partido y el rival encaja 1,3",
+     "nota": 0.7919709226688384,
+     "partido": "Bologna–AS Roma",
+     "hora": "2026-12-04T20:45"
+    }
+   ],
+   "cuota": 1.96
+  },
+  {
+   "equipo": "Paris Saint Germain",
+   "liga": "Ligue 1",
+   "partido": "Toulouse–Paris Saint Germain",
+   "hora": "2026-12-04T20:45",
+   "logo": "https://media.api-sports.io/football/teams/85.png",
+   "patas": [
+    {
+     "sel": "1552844|Match Winner|Away",
+     "texto": "Gana Paris Saint Germain",
+     "cuota": 1.5,
+     "p": 0.785,
+     "dato": "Paris Saint Germain: VVVVV en sus últimos 5",
+     "nota": 0.873284198528079,
+     "partido": "Toulouse–Paris Saint Germain",
+     "hora": "2026-12-04T20:45"
+    },
+    {
+     "sel": "1552844|Away Player Shots|Achraf Hakimi - 2",
+     "texto": "Achraf Hakimi: 2+ remates",
+     "cuota": 1.62,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 2,22 por 90' (1-2-2-2-3)",
+     "nota": 0.8593571428571429,
+     "equipo": "Paris Saint Germain",
+     "lado": "V",
+     "partido": "Toulouse–Paris Saint Germain",
+     "hora": "2026-12-04T20:45"
+    }
+   ],
+   "cuota": 2.43
   },
   {
    "equipo": "Zamora",
