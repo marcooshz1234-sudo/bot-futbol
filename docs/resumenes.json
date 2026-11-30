@@ -4331,14 +4331,14 @@
   },
   "2026-11-30": {
     "dia": "2026-11-30",
-    "total": 18,
+    "total": 19,
     "cuentas": {
       "verde": 2,
       "rojo": 11,
-      "pendiente": 5,
+      "pendiente": 6,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -4448,6 +4448,12 @@
         "titulo": "🧨 COMBI POR 162 🧨",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-01-loca-th-noche-2330-escudos",
+        "titulo": "🔥 COMBI COVENTRY – IPSWICH 🔥",
+        "estado": "pendiente",
+        "cuota": 4.02
       }
     ],
     "picks": {
@@ -4455,6 +4461,6 @@
       "rojo": 23,
       "total": 57
     },
-    "texto": "📊 BALANCE DEL LUNES: 2 DE 13 EN VERDE 📊\n\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 LA DE x34,01 🧨 · 34,01\n❌ 🤑 COMBI x549 🤑\n❌ 💶 RETO: DE 1€ A 744€ 💶\n❌ 🧨 LA CENTENARIA x60,64 🧨 · 60,64\n❌ 🎰 LA DE x104 🎰\n❌ 🪜 Reto escalera · Día 1/7\n❌ 🤑 LA LOCURA DE x661 🤑\n❌ Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n✅ Otro que nos gusta 🔥 · 1,44\n✅ El Espanyol remata más que el Getafe · 1,44\n⏳ 🤑💸 LA CENTENARIA x90,97 🤑💸 · 90,97 · pendiente\n⏳ 🎰 LA DE x106 🎰 · pendiente\n⏳ 🧨 COMBI x1.310 🧨 · 1,31 · pendiente\n⏳ 💶 RETO: DE 1€ A 5.901€ 💶 · 5,90 · pendiente\n⏳ 🧨 COMBI POR 162 🧨 · pendiente\n\n✅ 2 acertadas · ❌ 11 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 2 DE 13 EN VERDE 📊\n\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 LA DE x34,01 🧨 · 34,01\n❌ 🤑 COMBI x549 🤑\n❌ 💶 RETO: DE 1€ A 744€ 💶\n❌ 🧨 LA CENTENARIA x60,64 🧨 · 60,64\n❌ 🎰 LA DE x104 🎰\n❌ 🪜 Reto escalera · Día 1/7\n❌ 🤑 LA LOCURA DE x661 🤑\n❌ Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n✅ Otro que nos gusta 🔥 · 1,44\n✅ El Espanyol remata más que el Getafe · 1,44\n⏳ 🤑💸 LA CENTENARIA x90,97 🤑💸 · 90,97 · pendiente\n⏳ 🎰 LA DE x106 🎰 · pendiente\n⏳ 🧨 COMBI x1.310 🧨 · 1,31 · pendiente\n⏳ 💶 RETO: DE 1€ A 5.901€ 💶 · 5,90 · pendiente\n⏳ 🧨 COMBI POR 162 🧨 · pendiente\n⏳ 🔥 COMBI COVENTRY – IPSWICH 🔥 · 4,02 · pendiente\n\n✅ 2 acertadas · ❌ 11 falladas · ⏳ 6 sin resolver"
   }
 }
