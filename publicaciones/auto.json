@@ -19462,7 +19462,7 @@
   {
     "id": "2026-11-30-estrella-1550212",
     "fecha": "2026-11-30T17:55",
-    "texto": "Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n\nVamos con la combi del partido estrella (18:30) 🔥\n\n🍀 Jamil Siebert comete 1+ faltas\n🍀 Nicola Zalewski comete 1+ faltas\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Atalanta hace más tiros a puerta\n\n📈 Cuota @5,88 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n\nVamos con la combi del partido estrella (18:30) 🔥\n\n🍀 Jamil Siebert comete 1+ faltas\n🍀 Nicola Zalewski comete 1+ faltas\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Atalanta hace más tiros a puerta\n\n📈 Cuota @4,54 aprox.\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -19473,7 +19473,7 @@
       "1550212|ShotOnTarget 1x2|Away"
     ],
     "cuotas": [
-      1.44,
+      1.33,
       1.36,
       1.8,
       1.57
@@ -19491,7 +19491,8 @@
     },
     "solo_redes": true,
     "cuota_total": 5.88,
-    "cuota_calculada": true
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-11-30T16:27"
   },
   {
     "id": "2026-11-30-estrella-1550208",
