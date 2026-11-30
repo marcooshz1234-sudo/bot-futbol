@@ -17511,28 +17511,10 @@
     "motivo": "Knee Injury"
    },
    {
-    "equipo": 490,
-    "jugador": "H. Winks",
-    "tipo": "Missing Fixture",
-    "motivo": "Back Injury"
-   },
-   {
-    "equipo": 490,
-    "jugador": "Y. Mina",
-    "tipo": "Questionable",
-    "motivo": "Thigh Injury"
-   },
-   {
     "equipo": 489,
     "jugador": "D. Bartesaghi",
     "tipo": "Missing Fixture",
     "motivo": "Leg Injury"
-   },
-   {
-    "equipo": 489,
-    "jugador": "F. Camarda",
-    "tipo": "Missing Fixture",
-    "motivo": "Ankle Injury"
    },
    {
     "equipo": 489,
@@ -17634,7 +17616,7 @@
   "1651668": [],
   "1648186": []
  },
- "ultima": "2026-11-30T19:42:49.886788+01:00",
+ "ultima": "2026-11-30T20:15:19.471773+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

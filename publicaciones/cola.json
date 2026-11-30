@@ -3404,7 +3404,10 @@
     "foto": null,
     "origen": "claude",
     "directo": true,
-    "nota": "30/11 15:55 Marcos: «vale» a los 3 picks (Espanyol marca, Espanyol remata más, +2,5 Benfica–Famalicão)"
+    "nota": "30/11 15:55 Marcos: «vale» a los 3 picks (Espanyol marca, Espanyol remata más, +2,5 Benfica–Famalicão)",
+    "foto_tg": "publicaciones/media/2026-11-30-pick-extra-espanyol-remates.tg.jpg",
+    "enviado": "2026-11-30T20:15",
+    "mensaje_id": 695
   },
   {
     "id": "2026-11-30-estrella-1550212",
@@ -3521,5 +3524,41 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-11-30-estrella-1550208",
+    "fecha": "2026-11-30T20:15",
+    "texto": "Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐\n\nVamos con la combi del partido estrella (20:45) 🔥\n\n🍀 Paul Mendy comete 2+ faltas\n🍀 Alessandro Romano: 1+ tiros\n🍀 Cagliari marca\n🍀 Cagliari hace más de 2,5 córners\n\n📈 Cuota @4,18 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550208|Player Fouls Committed|Paul Mendy - 2",
+      "1550208|Home Player Shots|Alessandro Romano - 1",
+      "1550208|Total - Home|Over 0.5",
+      "1550208|Home Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.44,
+      1.5,
+      1.57
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Cagliari",
+      "visitante": "AC Milan",
+      "id_l": 490,
+      "id_v": 489,
+      "logo_l": "https://media.api-sports.io/football/teams/490.png",
+      "logo_v": "https://media.api-sports.io/football/teams/489.png",
+      "fecha": "2026-11-30T20:45",
+      "liga": "Serie A"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.06,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-11-30T19:13",
+    "alineacion_ok": true
   }
 ]

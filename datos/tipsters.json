@@ -5841,5 +5841,25 @@
    "prob_pinnacle": 0.614,
    "valor_pinnacle": 0.124
   }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/135",
+  "dia": "2026-11-30",
+  "local": "Cagliari",
+  "visitante": "AC Milan",
+  "partido_id": 1550208,
+  "texto": "Gana el AC Milan",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 2.0,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Serie A",
+   "cuota_bet365": 1.75,
+   "prob_cuota": 0.5
+  }
  }
 ]

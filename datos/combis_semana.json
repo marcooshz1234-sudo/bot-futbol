@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-30",
- "generado": "2026-11-30T19:43+01:00",
+ "generado": "2026-11-30T20:15+01:00",
  "rango": [
   "2026-11-30",
   "2026-12-03"
@@ -273,38 +273,6 @@
   }
  ],
  "equipos": [
-  {
-   "equipo": "Espanyol",
-   "liga": "LaLiga",
-   "partido": "Espanyol–Getafe",
-   "hora": "2026-11-30T21:00",
-   "logo": "https://media.api-sports.io/football/teams/540.png",
-   "patas": [
-    {
-     "sel": "1570467|Shots.1x2|Home",
-     "texto": "Espanyol remata más que el rival",
-     "cuota": 1.44,
-     "p": 0.806,
-     "dato": "14,8 remates de Espanyol contra 10,1 del rival",
-     "nota": 0.8744334892294799,
-     "partido": "Espanyol–Getafe",
-     "hora": "2026-11-30T21:00"
-    },
-    {
-     "sel": "1570467|Player Fouls Committed|Leandro Cabrera - 1",
-     "texto": "Leandro Cabrera: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,42 por 90' (3-1-2-1-0-2)",
-     "nota": 0.864,
-     "equipo": "Espanyol",
-     "lado": "L",
-     "partido": "Espanyol–Getafe",
-     "hora": "2026-11-30T21:00"
-    }
-   ],
-   "cuota": 2.07
-  },
   {
    "equipo": "Real Madrid",
    "liga": "LaLiga",
