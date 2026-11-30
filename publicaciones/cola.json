@@ -3590,7 +3590,9 @@
     "directo": true,
     "facebook": "foto",
     "resultado": "verde",
-    "verde_de": "2026-11-30-pick-extra-benfica"
+    "verde_de": "2026-11-30-pick-extra-benfica",
+    "enviado": "2026-11-30T23:28",
+    "mensaje_id": 697
   },
   {
     "id": "2026-11-30-balance-auto",
@@ -3603,6 +3605,8 @@
     "sin_instagram": true,
     "solo_en": [
       "telegram"
-    ]
+    ],
+    "enviado": "2026-11-30T23:28",
+    "mensaje_id": 698
   }
 ]
