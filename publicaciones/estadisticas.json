@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01 00:05",
+ "actualizado": "2026-12-01 00:16",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4430,
-   "hoy": 0,
+   "seguidores": 4431,
+   "hoy": 1,
    "serie": [
     4020,
     4195,
@@ -24,7 +24,7 @@
     4319,
     4353,
     4430,
-    4430
+    4431
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5059,
- "total_hoy": 0,
+ "total": 5060,
+ "total_hoy": 1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "01:00",
+  "hora": "00:30",
   "dia": "2026-12-01",
-  "titulo": "Partidos de hoy - ganadores"
+  "titulo": "Combi por 118"
  },
  "ayer": null,
  "escalera": {
@@ -303,7 +303,7 @@
   },
   "2026-12-01": {
    "instagram": 59,
-   "threads": 4430,
+   "threads": 4431,
    "facebook": 1,
    "telegram": 569
   }
