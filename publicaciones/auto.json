@@ -21109,12 +21109,12 @@
       "1639884|Total - Away|Over 1.5"
     ],
     "cuotas": [
-      2.1,
-      2.8,
+      1.91,
+      3.4,
       2.38,
       2.25,
-      3.5,
-      2.2,
+      3.6,
+      1.83,
       2.0,
       5.5
     ],
@@ -21127,7 +21127,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-11-30T21:01"
   },
   {
     "id": "2026-12-01-loca-th-noche-2300-x100",
