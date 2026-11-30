@@ -4057,8 +4057,8 @@
     "cuentas": {
       "verde": 8,
       "rojo": 30,
-      "pendiente": 5,
-      "sin_datos": 0,
+      "pendiente": 3,
+      "sin_datos": 2,
       "no_jugo": 0,
       "sin_resolver": 5
     },
@@ -4300,13 +4300,13 @@
       {
         "id": "2026-11-30-loca-th-noche-2200-x50",
         "titulo": "💰🚀 COMBI x63,60 💰🚀",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 63.6
       },
       {
         "id": "2026-11-30-loca-th-noche-2230-x500",
         "titulo": "🤑💸 LA LOCURA DE x570 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4327,7 +4327,7 @@
       "rojo": 46,
       "total": 129
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 8 DE 38 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ ⚽ AMBOS MARCAN HOY ⚽\n✅ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38\n❌ ⏰ TODO A LAS 15:05 ⏰ · 4,57\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 12,27\n❌ 💥 COMBI UDINESE – FIORENTINA 💥 · 4,34\n❌ 🎰 COMBI x52,07 🎰 · 52,07\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs FC AUGSBURG 🎯 · 17,82\n✅ Deportivo La Coruna marca · 1,50\n❌ 🪜 Reto escalera · Día 2/7\n❌ 💥 COMBI CRYSTAL PALACE – HULL CITY 💥 · 3,64\n✅ Osasuna marca · 1,50\n❌ Gana el Brighton · 1,55\n❌ 🔥 COMBI ARSENAL – MANCHESTER CITY 🔥 · 9,53\n✅ AS Roma marca 3 o más · 1,67\n❌ Combi de 3 picks\n❌ 💥 COMBI CELTA VIGO – VILLARREAL 💥 · 5,92\n✅ Más de 2,5 goles · 1,50\n❌ 🚨 COMBI 1899 HOFFENHEIM – FC AUGSBURG 🚨 · 8,81\n❌ Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg · 1,44\n✅ 🤺 EL DUELO DE TIROS 🤺 · 2,39\n❌ Arsenal hace más tiros a puerta · 1,67\n✅ Otro que nos gusta 🔥 · 1,44\n❌ 🚨 COMBI REAL SOCIEDAD – SEVILLA 🚨 · 7,51\n⏳ Hoy hay partidazo: Arsenal 🆚 Manchester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · pendiente\n❌ 🤑 COMBI x140 🤑\n❌ 🎰 COMBI POR 119 🎰\n✅ 🎯 COMBI DE TIROS · BORUSSIA DORTMUND vs BAYER LEVERKUSEN 🎯 · 7,25\n❌ Hoy hay partidazo: Borussia Dortmund 🆚 Bayer Leverkusen 🇩🇪⭐\n❌ 🧨 COMBI POR 78,16 🧨 · 78,16\n❌ 🤑 LA LOCURA DE x217 🤑\n❌ 🤑 LA CENTENARIA x39,99 🤑 · 39,99\n❌ 🧨 LA CENTENARIA x55,41 🧨 · 55,41\n⏳ 🚩 CÓRNERS DE MAÑANA 🚩 · pendiente\n⏳ 💰🚀 COMBI x63,60 💰🚀 · 63,60 · pendiente\n⏳ 🤑💸 LA LOCURA DE x570 🤑💸 · pendiente\n❌ 💶 RETO: DE 1€ A 2.002€ 💶 · 2,00\n⏳ 💥 COMBI ESPANYOL – GETAFE 💥 · 5,73 · pendiente\n\n✅ 8 acertadas · ❌ 30 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 8 DE 38 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🤑💸 LA CENTENARIA x85,43 🤑💸 · 85,43\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ ⚽ AMBOS MARCAN HOY ⚽\n✅ ⚔️ EL DUELO DE TIROS ⚔️ · 2,38\n❌ ⏰ TODO A LAS 15:05 ⏰ · 4,57\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 12,27\n❌ 💥 COMBI UDINESE – FIORENTINA 💥 · 4,34\n❌ 🎰 COMBI x52,07 🎰 · 52,07\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs FC AUGSBURG 🎯 · 17,82\n✅ Deportivo La Coruna marca · 1,50\n❌ 🪜 Reto escalera · Día 2/7\n❌ 💥 COMBI CRYSTAL PALACE – HULL CITY 💥 · 3,64\n✅ Osasuna marca · 1,50\n❌ Gana el Brighton · 1,55\n❌ 🔥 COMBI ARSENAL – MANCHESTER CITY 🔥 · 9,53\n✅ AS Roma marca 3 o más · 1,67\n❌ Combi de 3 picks\n❌ 💥 COMBI CELTA VIGO – VILLARREAL 💥 · 5,92\n✅ Más de 2,5 goles · 1,50\n❌ 🚨 COMBI 1899 HOFFENHEIM – FC AUGSBURG 🚨 · 8,81\n❌ Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–FC Augsburg · 1,44\n✅ 🤺 EL DUELO DE TIROS 🤺 · 2,39\n❌ Arsenal hace más tiros a puerta · 1,67\n✅ Otro que nos gusta 🔥 · 1,44\n❌ 🚨 COMBI REAL SOCIEDAD – SEVILLA 🚨 · 7,51\n⏳ Hoy hay partidazo: Arsenal 🆚 Manchester City 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · pendiente\n❌ 🤑 COMBI x140 🤑\n❌ 🎰 COMBI POR 119 🎰\n✅ 🎯 COMBI DE TIROS · BORUSSIA DORTMUND vs BAYER LEVERKUSEN 🎯 · 7,25\n❌ Hoy hay partidazo: Borussia Dortmund 🆚 Bayer Leverkusen 🇩🇪⭐\n❌ 🧨 COMBI POR 78,16 🧨 · 78,16\n❌ 🤑 LA LOCURA DE x217 🤑\n❌ 🤑 LA CENTENARIA x39,99 🤑 · 39,99\n❌ 🧨 LA CENTENARIA x55,41 🧨 · 55,41\n⏳ 🚩 CÓRNERS DE MAÑANA 🚩 · pendiente\n❔ 💰🚀 COMBI x63,60 💰🚀 · 63,60 · faltan datos\n❔ 🤑💸 LA LOCURA DE x570 🤑💸 · faltan datos\n❌ 💶 RETO: DE 1€ A 2.002€ 💶 · 2,00\n⏳ 💥 COMBI ESPANYOL – GETAFE 💥 · 5,73 · pendiente\n\n✅ 8 acertadas · ❌ 30 falladas · ⏳ 5 sin resolver"
   },
   "2026-11-30": {
     "dia": "2026-11-30",
@@ -4335,8 +4335,8 @@
     "cuentas": {
       "verde": 0,
       "rojo": 4,
-      "pendiente": 13,
-      "sin_datos": 0,
+      "pendiente": 6,
+      "sin_datos": 7,
       "no_jugo": 0,
       "sin_resolver": 13
     },
@@ -4344,19 +4344,19 @@
       {
         "id": "2026-11-30-ganadores-resto",
         "titulo": "🏆 PARTIDOS DE HOY - GANADORES",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-11-30-loca-th-0030-x100",
         "titulo": "💰🚀 LA CENTENARIA x73,18 💰🚀",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 73.18
       },
       {
         "id": "2026-11-30-loca-th-0100-lista-corners",
         "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4374,7 +4374,7 @@
       {
         "id": "2026-11-30-loca-th-0400-reto",
         "titulo": "💶 RETO: DE 1€ A 744€ 💶",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4386,19 +4386,19 @@
       {
         "id": "2026-11-30-loca-th-0600-x50",
         "titulo": "🎰 LA DE x104 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-11-30-escalera",
         "titulo": "🪜 Reto escalera · Día 1/7",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-11-30-loca-th-1730-x500",
         "titulo": "🤑 LA LOCURA DE x661 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4449,6 +4449,6 @@
       "rojo": 3,
       "total": 56
     },
-    "texto": "📊 BALANCE DEL LUNES: 0 DE 4 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n❌ 🧨 LA DE x34,01 🧨 · 34,01\n❌ 🤑 COMBI x549 🤑\n⏳ 💶 RETO: DE 1€ A 744€ 💶 · pendiente\n❌ 🧨 LA CENTENARIA x60,64 🧨 · 60,64\n⏳ 🎰 LA DE x104 🎰 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🤑 LA LOCURA DE x661 🤑 · pendiente\n❌ Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n⏳ Otro que nos gusta 🔥 · 1,44 · pendiente\n⏳ El Espanyol remata más que el Getafe · 1,44 · pendiente\n⏳ 🤑💸 LA CENTENARIA x90,97 🤑💸 · 90,97 · pendiente\n⏳ 🎰 LA DE x106 🎰 · pendiente\n⏳ 🧨 COMBI x1.310 🧨 · 1,31 · pendiente\n⏳ 💶 RETO: DE 1€ A 5.901€ 💶 · 5,90 · pendiente\n\n✅ 0 acertadas · ❌ 4 falladas · ⏳ 13 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 4 EN VERDE 📊\n\n❔ 🏆 PARTIDOS DE HOY - GANADORES · faltan datos\n❔ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18 · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n❌ 🧨 LA DE x34,01 🧨 · 34,01\n❌ 🤑 COMBI x549 🤑\n❔ 💶 RETO: DE 1€ A 744€ 💶 · faltan datos\n❌ 🧨 LA CENTENARIA x60,64 🧨 · 60,64\n❔ 🎰 LA DE x104 🎰 · faltan datos\n❔ 🪜 Reto escalera · Día 1/7 · faltan datos\n❔ 🤑 LA LOCURA DE x661 🤑 · faltan datos\n❌ Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n⏳ Otro que nos gusta 🔥 · 1,44 · pendiente\n⏳ El Espanyol remata más que el Getafe · 1,44 · pendiente\n⏳ 🤑💸 LA CENTENARIA x90,97 🤑💸 · 90,97 · pendiente\n⏳ 🎰 LA DE x106 🎰 · pendiente\n⏳ 🧨 COMBI x1.310 🧨 · 1,31 · pendiente\n⏳ 💶 RETO: DE 1€ A 5.901€ 💶 · 5,90 · pendiente\n\n✅ 0 acertadas · ❌ 4 falladas · ⏳ 13 sin resolver"
   }
 }
