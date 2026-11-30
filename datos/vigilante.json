@@ -1,7 +1,6 @@
 {
  "informe": "2026-11-29",
  "vistos": {
-  "prensa-1570463-563db32c": "2026-11-27T06:50",
   "redes-2026-11-27-combi-tres-threads-instagram": "2026-11-27T13:54",
   "prensa-1552835-ccf05ebd": "2026-11-27T15:18",
   "prensa-1570042-ac07c526": "2026-11-27T15:18",
@@ -170,14 +169,6 @@
  },
  "abiertos": [
   {
-   "clave": "repe-2026-11-30-1550212|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, estrella-1550212, loca-th-0200-x50)"
-  },
-  {
-   "clave": "repe-2026-11-30-1570467|Both Teams Score|Yes",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-reto, loca-th-noche-2330-escudos)"
-  },
-  {
    "clave": "repe-2026-11-30-1570467|To Win Either Half|Home",
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100)"
   },
@@ -186,24 +177,28 @@
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, combi-tres)"
   },
   {
-   "clave": "repe-2026-11-30-1550208|Home Corners Over/Under|Over 2.5",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, estrella-1550208, loca-th-0100-lista-corners)"
-  },
-  {
    "clave": "repe-2026-11-30-1550212|Total - Away|Over 1.5",
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-0030-x100)"
   },
   {
-   "clave": "repe-2026-11-30-1575547|Away Corners Over/Under|Over 2.5",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0100-lista-corners)"
+   "clave": "repe-2026-11-30-1550212|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, estrella-1550212, loca-th-0200-x50)"
+  },
+  {
+   "clave": "repe-2026-11-30-1570467|Both Teams Score|Yes",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-reto, loca-th-noche-2330-escudos)"
   },
   {
    "clave": "repe-2026-11-30-1550208|Total - Away|Over 1.5",
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0200-x50)"
   },
   {
-   "clave": "repe-2026-11-30-1550208|Total - Home|Over 0.5",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, escalera, estrella-1550208)"
+   "clave": "repe-2026-11-30-1550208|Home Corners Over/Under|Over 2.5",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, estrella-1550208, loca-th-0100-lista-corners)"
+  },
+  {
+   "clave": "repe-2026-11-30-1575547|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0100-lista-corners)"
   },
   {
    "clave": "repe-2026-11-30-1570467|Away Player Shots|Martin Satriano - 2",
@@ -214,16 +209,24 @@
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-0030-x100, loca-th-0200-x50)"
   },
   {
-   "clave": "repe-2026-11-30-1575547|Total - Away|Over 0.5",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2230-x500, loca-th-0030-x100)"
+   "clave": "repe-2026-11-30-1550208|Total - Home|Over 0.5",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, escalera, estrella-1550208)"
   },
   {
    "clave": "repe-2026-11-30-1550212|Home Corners Over/Under|Over 4.5",
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2230-x500, loca-th-0600-x50)"
   },
   {
+   "clave": "repe-2026-11-30-1575547|Total - Away|Over 0.5",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2230-x500, loca-th-0030-x100)"
+  },
+  {
    "clave": "repe-2026-11-30-1570467|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0200-x50, loca-th-0300-x500)"
+  },
+  {
+   "clave": "repe-2026-11-30-1550208|To Win Either Half|Home",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2300-reto, loca-th-0300-x500)"
   },
   {
    "clave": "repe-2026-11-30-1570467|Away Corners Over/Under|Over 4.5",
@@ -238,16 +241,12 @@
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2300-reto, loca-th-0300-x500)"
   },
   {
-   "clave": "repe-2026-11-30-1550208|To Win Either Half|Home",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2300-reto, loca-th-0300-x500)"
+   "clave": "repe-2026-11-30-1570467|Away Player Shots|Martin Satriano - 3",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2300-reto, loca-th-0300-x500, loca-th-0400-reto)"
   },
   {
    "clave": "repe-2026-11-30-1550212|Match Winner|Home",
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2300-reto, loca-th-0300-x500, loca-th-0500-x100)"
-  },
-  {
-   "clave": "repe-2026-11-30-1570467|Away Player Shots|Martin Satriano - 3",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2300-reto, loca-th-0300-x500, loca-th-0400-reto)"
   },
   {
    "clave": "repe-2026-11-30-1570467|Corners Over Under|Over 9.5",
@@ -262,7 +261,7 @@
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Home Corners Over/Under|Over 2.5 · «Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐» (20:10)"
   }
  ],
- "revisado": "2026-11-30T06:40",
+ "revisado": "2026-11-30T06:51",
  "historial": [
   {
    "hora": "2026-11-30T03:46",
