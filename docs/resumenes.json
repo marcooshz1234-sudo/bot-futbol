@@ -4331,14 +4331,14 @@
   },
   "2026-11-30": {
     "dia": "2026-11-30",
-    "total": 4,
+    "total": 5,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 4,
+      "pendiente": 5,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 4
+      "sin_resolver": 5
     },
     "combis": [
       {
@@ -4364,13 +4364,19 @@
         "titulo": "🧨 LA DE x34,01 🧨",
         "estado": "pendiente",
         "cuota": 34.01
+      },
+      {
+        "id": "2026-11-30-loca-th-0300-x500",
+        "titulo": "🤑 COMBI x549 🤑",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 16
+      "total": 21
     },
-    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 LA DE x34,01 🧨 · 34,01 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 LA DE x34,01 🧨 · 34,01 · pendiente\n⏳ 🤑 COMBI x549 🤑 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
   }
 }
