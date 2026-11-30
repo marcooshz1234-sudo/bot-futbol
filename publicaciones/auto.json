@@ -20644,7 +20644,7 @@
       2.0,
       2.62,
       5.5,
-      8.0
+      6.0
     ],
     "solo_en": [
       "threads"
@@ -20656,7 +20656,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-11-30T02:30"
+    "cuotas_revisadas": "2026-11-30T03:39"
   },
   {
     "id": "2026-11-30-loca-th-0500-x100",
