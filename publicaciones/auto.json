@@ -19444,8 +19444,8 @@
       2.2,
       6.0,
       2.1,
-      4.0,
-      5.5
+      3.8,
+      4.5
     ],
     "solo_en": [
       "threads"
@@ -19456,7 +19456,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-11-30T16:04"
   },
   {
     "id": "2026-11-30-estrella-1550212",
