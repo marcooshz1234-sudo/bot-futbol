@@ -19650,7 +19650,7 @@
       1.28,
       1.3,
       1.45,
-      1.25
+      1.22
     ],
     "ganadores_img": {
       "titulo": "PARTIDOS DE HOY",
@@ -19690,7 +19690,8 @@
         }
       ],
       "lema": "¿TODO VERDE HOY?"
-    }
+    },
+    "cuotas_revisadas": "2026-11-30T23:34"
   },
   {
     "id": "2026-12-01-pick-seguro",
