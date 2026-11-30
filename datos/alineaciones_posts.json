@@ -1,10 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-12-pick-seguro|1644370|Match Winner|Away|Víctor Valverde",
-  "clave|2026-11-12-pick-th-2|1644363|Total - Away|Over 2.5|Isco",
-  "clave|2026-11-13-combi-multi|1528967|Total - Home|Over 1.5|Stanislav Lobotka",
-  "clave|2026-11-13-combi-multi|1528967|Total - Home|Over 1.5|Tomáš Suslov",
-  "clave|2026-11-13-ganadores-nations|1528967|Match Winner|Home|Stanislav Lobotka",
   "clave|2026-11-13-ganadores-nations|1528967|Match Winner|Home|Tomáš Suslov",
   "clave|2026-11-14-boleto-personal-2|1528973|Total - Home|Over 0.5|Khvicha Kvaratskhelia",
   "clave|2026-11-14-boleto-personal-2|1528976|Match Winner|Home|Patrick Wimmer",
@@ -465,6 +460,7 @@
   "clave|2026-11-30-loca-th-0030-x100|1550208|Total - Away|Over 1.5|L. Modrić",
   "clave|2026-11-30-loca-th-0030-x100|1570467|Anytime Goal Scorer|Roberto Fernandez|Edu Expósito",
   "clave|2026-11-30-loca-th-0030-x100|1570467|To Win Either Half|Home|Edu Expósito",
+  "clave|2026-11-30-loca-th-0030-x100|1575547|Total - Away|Over 0.5|Marcos Peña",
   "clave|2026-11-30-loca-th-0200-x50|1550208|Match Winner|Away|L. Modrić",
   "clave|2026-11-30-loca-th-0200-x50|1550208|Total - Away|Over 1.5|L. Modrić",
   "clave|2026-11-30-loca-th-0200-x50|1570467|Away Player Shots|Martin Satriano - 2|Iván Azón",
@@ -472,6 +468,8 @@
   "clave|2026-11-30-loca-th-0300-x500|1570467|Away Player Shots|Martin Satriano - 3|Iván Azón",
   "clave|2026-11-30-loca-th-0400-reto|1570467|Anytime Goal Scorer|Roberto Fernandez|Edu Expósito",
   "clave|2026-11-30-loca-th-0400-reto|1570467|Away Player Shots|Martin Satriano - 3|Iván Azón",
+  "clave|2026-11-30-loca-th-0400-reto|1575547|To Win Either Half|Away|Marcos Peña",
+  "clave|2026-11-30-loca-th-0400-reto|1575547|Total - Away|Over 1.5|Marcos Peña",
   "clave|2026-11-30-loca-th-0500-x100|1550212|Match Winner|Home|K. N’Dri",
   "clave|2026-11-30-loca-th-0500-x100|1570467|Total - Away|Over 1.5|Iván Azón",
   "clave|2026-11-30-loca-th-0600-x50|1570467|Total - Away|Over 1.5|Iván Azón",
@@ -480,7 +478,9 @@
   "clave|2026-11-30-loca-th-noche-2100-x100|1570467|To Win Either Half|Home|Edu Expósito",
   "clave|2026-11-30-loca-th-noche-2200-x50|1550208|Match Winner|Away|L. Modrić",
   "clave|2026-11-30-loca-th-noche-2200-x50|1570467|Away Player Shots|Martin Satriano - 2|Iván Azón",
+  "clave|2026-11-30-loca-th-noche-2200-x50|1575547|Total - Away|Over 0.5|Marcos Peña",
   "clave|2026-11-30-loca-th-noche-2230-x500|1570467|Anytime Goal Scorer|Roberto Fernandez|Edu Expósito",
+  "clave|2026-11-30-loca-th-noche-2230-x500|1575547|Total - Away|Over 0.5|Marcos Peña",
   "clave|2026-11-30-loca-th-noche-2300-reto|1550212|Match Winner|Home|K. N’Dri",
   "clave|2026-11-30-loca-th-noche-2300-reto|1570467|Away Player Shots|Martin Satriano - 3|Iván Azón",
   "clave|2026-11-30-loca-th-noche-2330-escudos|1570467|Away Player Shots|Martin Satriano - 2|Iván Azón",
@@ -3811,10 +3811,151 @@
    }
   },
   "1575547": {
-   "hora": "2026-11-30T20:37:03.062207+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-11-30T20:49:54.346932+01:00",
+   "xi": [
+    "A. Trubin",
+    "A. Bah",
+    "Tomás Araújo",
+    "C. Lenglet",
+    "S. Dahl",
+    "H. Sudakov",
+    "João Palhinha",
+    "G. Prestianni",
+    "C. Echeverri",
+    "A. Schjelderup",
+    "V. Pavlidis",
+    "L. Carević",
+    "Rodrigo Pinheiro",
+    "F. van Breemen",
+    "Víctor Rofino",
+    "Pedro Francisco",
+    "T. van de Looi",
+    "Mathias De Amorim",
+    "R. Beney",
+    "Pedro Santos",
+    "Sorriso",
+    "G. Koutsias"
+   ],
+   "banquillo": [
+    "F. Aursnes",
+    "A. Cabral",
+    "Daniel Banjaqui",
+    "A. Circati",
+    "J. Durán",
+    "S. El Karouani",
+    "Tiago Freitas",
+    "J. Kamiński",
+    "D. Lukebakio",
+    "Manu",
+    "Rafa",
+    "Samuel Soares",
+    "I. Zlobin",
+    "Tamás Szücs",
+    "P. Salas",
+    "L. Realpe",
+    "Marcos Peña",
+    "Paulo Moreira",
+    "Gil Dias",
+    "Gustavo Garcia",
+    "Gabriel Cabral",
+    "Juvenal Correia",
+    "U. Abubakar",
+    "Óscar Aranda"
+   ],
+   "equipos": {
+    "211": [
+     {
+      "n": "A. Trubin",
+      "pos": "G"
+     },
+     {
+      "n": "A. Bah",
+      "pos": "D"
+     },
+     {
+      "n": "Tomás Araújo",
+      "pos": "D"
+     },
+     {
+      "n": "C. Lenglet",
+      "pos": "D"
+     },
+     {
+      "n": "S. Dahl",
+      "pos": "M"
+     },
+     {
+      "n": "H. Sudakov",
+      "pos": "M"
+     },
+     {
+      "n": "João Palhinha",
+      "pos": "M"
+     },
+     {
+      "n": "G. Prestianni",
+      "pos": "F"
+     },
+     {
+      "n": "C. Echeverri",
+      "pos": "M"
+     },
+     {
+      "n": "A. Schjelderup",
+      "pos": "F"
+     },
+     {
+      "n": "V. Pavlidis",
+      "pos": "F"
+     }
+    ],
+    "242": [
+     {
+      "n": "L. Carević",
+      "pos": "G"
+     },
+     {
+      "n": "Rodrigo Pinheiro",
+      "pos": "D"
+     },
+     {
+      "n": "F. van Breemen",
+      "pos": "D"
+     },
+     {
+      "n": "Víctor Rofino",
+      "pos": "D"
+     },
+     {
+      "n": "Pedro Francisco",
+      "pos": "D"
+     },
+     {
+      "n": "T. van de Looi",
+      "pos": "M"
+     },
+     {
+      "n": "Mathias De Amorim",
+      "pos": "M"
+     },
+     {
+      "n": "R. Beney",
+      "pos": "F"
+     },
+     {
+      "n": "Pedro Santos",
+      "pos": "F"
+     },
+     {
+      "n": "Sorriso",
+      "pos": "F"
+     },
+     {
+      "n": "G. Koutsias",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
