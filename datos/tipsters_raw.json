@@ -1245,13 +1245,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47417",
-   "fecha": "2026-11-22T22:14",
-   "texto": "✅✅✅✅\n\n¡ASÍ SE TIRA UN STAKE 5, REGALO! \nEs brutal el regalo de esta cuota, no tenía sentido. En 30 minutos lo cobramos, es increíble que gran lectura donde apenas sufrimos. Muy contento por el análisis, demostrando una vez más que somos lo mejor del sector. ¡Seguimos trabajando!",
-   "foto": false,
-   "visto": "2026-11-22T22:23"
-  },
-  {
    "id": "-1001468963672/47418",
    "fecha": "2026-11-22T23:16",
    "texto": "",
@@ -2727,6 +2720,13 @@
    "foto": true,
    "visto": "2026-11-30T11:55",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47631.jpg"
+  },
+  {
+   "id": "-1001468963672/47632",
+   "fecha": "2026-11-30T11:56",
+   "texto": "Lo hemos conseguido, solo pido que ahora el PP y VOX den la talla y cumpla con el PUEBLO.",
+   "foto": false,
+   "visto": "2026-11-30T12:06"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -5074,37 +5074,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/101206",
-   "fecha": "2026-11-27T11:02",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-27T11:06"
-  },
-  {
-   "id": "-1001550157115/101209",
-   "fecha": "2026-11-27T11:04",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-27T11:06",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101209.jpg"
-  },
-  {
-   "id": "-1001550157115/101208",
-   "fecha": "2026-11-27T11:04",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-27T11:06",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101208.jpg"
-  },
-  {
-   "id": "-1001550157115/101211",
-   "fecha": "2026-11-27T11:05",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-27T11:06",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101211.jpg"
-  },
-  {
    "id": "-1001550157115/101210",
    "fecha": "2026-11-27T11:05",
    "texto": "✅✅✅✅\n\nVEEEERDAZO DESDE FRANCIA! EN ESTA COMPETICIÓN LOS DATOS SON MUY BUENOS! Lo demuestro con números chavales, aquí nada de palabras vacías, podéis deslizar y ver cada día la manera de trabajar que tenemos. Enhorabuena a todos los que lo cogisteis! Desde ya trabajando para el jornadon que se viene! 💚🔥",
@@ -6565,6 +6534,36 @@
    "texto": "",
    "foto": false,
    "visto": "2026-11-30T11:55"
+  },
+  {
+   "id": "-1001550157115/101414",
+   "fecha": "2026-11-30T11:56",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-30T12:06",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101414.jpg"
+  },
+  {
+   "id": "-1001550157115/101413",
+   "fecha": "2026-11-30T11:56",
+   "texto": "🎮 PRONOSTICO GRATUITO. \n🗣 Ambos equipos anotan gol. \nℹ️ STAKE 3 👉 CUOTA @1.53\n🇹🇷 Super Lig  ⏰ 17:00h\n🎁 Realiza tu apuesta aqui y consigue TU BONO GRATIS!\n🔞 ¡Juego con responsabilidad!",
+   "foto": false,
+   "visto": "2026-11-30T12:06"
+  },
+  {
+   "id": "-1001550157115/101412",
+   "fecha": "2026-11-30T11:56",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-30T12:06",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101412.jpg"
+  },
+  {
+   "id": "-1001550157115/101415",
+   "fecha": "2026-11-30T11:59",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-11-30T12:06"
   }
  ],
  "MisterBasquet 🏀": [
