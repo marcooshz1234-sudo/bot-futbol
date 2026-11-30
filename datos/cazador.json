@@ -59,13 +59,56 @@
    "cuota": 1.95,
    "ev": 0.106,
    "post": "2026-11-23-cuotaza-1608377-181ed6"
+  },
+  "1575547|Both Teams Score|Yes": {
+   "dia": "2026-11-30",
+   "cuota": 2.05,
+   "ev": 0.292,
+   "post": "2026-11-30-cuotaza-1575547-b0121c"
   }
  },
- "top": [],
+ "top": [
+  {
+   "local": "Benfica",
+   "visitante": "Famalicao",
+   "inicio": "2026-11-30T21:15",
+   "texto": "Ambos marcan en Benfica–Famalicao",
+   "cuota": 2.05,
+   "justa": 1.59,
+   "ev": 0.292,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Casa Pia",
+   "visitante": "SC Braga",
+   "inicio": "2026-11-30T21:15",
+   "texto": "Gana el SC Braga",
+   "cuota": 1.48,
+   "justa": 1.5,
+   "ev": -0.016,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  }
+ ],
  "ultima": {
-  "hora": "2026-11-30T09:24",
-  "revisadas": 0,
-  "mejor": null
+  "hora": "2026-11-30T09:53",
+  "revisadas": 1,
+  "mejor": {
+   "partido_id": 1575547,
+   "local": "Benfica",
+   "visitante": "Famalicao",
+   "inicio": "2026-11-30T21:15",
+   "liga": "Primeira Liga",
+   "mercado": "Both Teams Score",
+   "opcion": "Yes",
+   "cuota": 2.05,
+   "justa": 1.59,
+   "ev": 0.292,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0,
+   "texto": "Ambos marcan en Benfica–Famalicao"
+  }
  },
  "historial": [
   {
@@ -107,6 +150,10 @@
   {
    "hora": "2026-11-23T09:00",
    "t": "Lumezzane o empate @1,95 (justa 1,76, +11%)"
+  },
+  {
+   "hora": "2026-11-30T09:53",
+   "t": "Ambos marcan en Benfica–Famalicao @2,05 (justa 1,59, +29%)"
   }
  ]
 }
