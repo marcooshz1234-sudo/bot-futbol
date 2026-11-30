@@ -20641,8 +20641,8 @@
       4.5,
       2.38,
       2.0,
-      2.75,
-      6.0,
+      2.62,
+      5.5,
       8.0
     ],
     "solo_en": [
@@ -20654,7 +20654,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-11-30T02:30"
   },
   {
     "id": "2026-11-30-loca-th-0500-x100",
