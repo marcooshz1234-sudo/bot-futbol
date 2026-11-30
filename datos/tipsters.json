@@ -5703,5 +5703,96 @@
    "Dos equipos con gol en la Süper Lig hacen pensar que los dos marcarán"
   ],
   "argumento_propio": true
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/47634",
+  "dia": "2026-11-30",
+  "hora": "21:00",
+  "local": "Espanyol",
+  "visitante": "Getafe",
+  "texto": "Espanyol ganará cualquier mitad",
+  "mercado": "Ganará cualquier mitad",
+  "opcion": "Espanyol",
+  "cuota": 1.61,
+  "stake": null,
+  "argumento": [
+   "El Espanyol juega en casa ante un Getafe que llega en mala racha",
+   "Al Getafe le cuesta mucho marcar últimamente, así que basta con que el Espanyol gane una de las dos partes"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "PABLO ANALISTA",
+  "fuente": "-1001393609245/16729",
+  "dia": "2026-11-30",
+  "hora": "21:00",
+  "local": "Espanyol",
+  "visitante": "Getafe",
+  "texto": "Espanyol ganará cualquier mitad",
+  "mercado": "Ganará cualquier mitad",
+  "opcion": "Espanyol",
+  "cuota": 1.61,
+  "stake": null,
+  "argumento": [
+   "El Getafe ha perdido cuatro de sus cinco últimos partidos",
+   "Lleva cuatro partidos seguidos sin marcar, y al Espanyol le vale con ganar una sola mitad en casa"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "STAKE REAL | JB APUESTAS",
+  "fuente": "-1001938149766/13194",
+  "dia": "2026-11-30",
+  "hora": "21:00",
+  "local": "Espanyol",
+  "visitante": "Getafe",
+  "texto": "Crear apuesta: Espanyol o Getafe (sin empate) + Espanyol más de 10.5 remates",
+  "mercado": "Crear apuesta",
+  "opcion": "Espanyol o Getafe (doble oportunidad 12) + Espanyol más de 10.5 remates",
+  "cuota": 1.68,
+  "stake": null,
+  "combinada": "jb-13194",
+  "argumento": [
+   "El Espanyol, en casa, debería llevar el peso del partido y acumular disparos",
+   "Un Getafe en mala racha tendrá que arriesgar, lo que hace menos probable el empate"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️",
+  "fuente": "-1002181392017/15674",
+  "dia": "2026-11-30",
+  "hora": "20:45",
+  "local": "Cagliari",
+  "visitante": "Milan",
+  "texto": "Más de 2.5 tarjetas",
+  "mercado": "Total tarjetas",
+  "opcion": "Más de 2.5",
+  "cuota": 1.6,
+  "stake": null,
+  "argumento": [
+   "El Cagliari en casa juega con intensidad y muchas faltas ante equipos superiores",
+   "La línea de tres tarjetas es baja para un partido de Serie A con tanta tensión"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "ENZO TIPSTER🇦🇷",
+  "fuente": "-1002819019921/6970",
+  "dia": "2026-11-30",
+  "hora": "20:45",
+  "local": "Cagliari",
+  "visitante": "Milan",
+  "texto": "Más de 7.5 tiros a puerta en el partido",
+  "mercado": "Total tiros a puerta",
+  "opcion": "Más de 7.5",
+  "cuota": 1.5,
+  "stake": null,
+  "argumento": [
+   "El Milan genera mucho y suele chutar entre los tres palos con frecuencia",
+   "El Cagliari en casa también busca la portería, así que entre los dos se pueden pasar de ocho"
+  ],
+  "argumento_propio": true
  }
 ]
