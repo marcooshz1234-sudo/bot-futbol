@@ -21661,28 +21661,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196509",
-   "fecha": "2026-11-25T19:21",
-   "texto": "2",
-   "foto": false,
-   "visto": "2026-11-25T19:22"
-  },
-  {
-   "id": "-1001233274610/196511",
-   "fecha": "2026-11-25T19:31",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-25T19:32",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196511.jpg"
-  },
-  {
-   "id": "-1001233274610/196512",
-   "fecha": "2026-11-25T19:34",
-   "texto": "¡CUOTÓN 4.25 GRATIS CHAMPIONS! ⚽️🇪🇺\n\n💶 Christiansen hace 1 o mas remates a puerta\n\n💶 Alex Baena hace 2 o mas remates a puerta",
-   "foto": false,
-   "visto": "2026-11-25T19:43"
-  },
-  {
    "id": "-1001233274610/196513",
    "fecha": "2026-11-25T20:37",
    "texto": "",
@@ -23143,6 +23121,29 @@
    "foto": true,
    "visto": "2026-11-30T01:01",
    "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196717.jpg"
+  },
+  {
+   "id": "-1001233274610/196720",
+   "fecha": "2026-11-30T01:01",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-30T01:11",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196720.jpg"
+  },
+  {
+   "id": "-1001233274610/196719",
+   "fecha": "2026-11-30T01:01",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-30T01:11",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196719.jpg"
+  },
+  {
+   "id": "-1001233274610/196718",
+   "fecha": "2026-11-30T01:01",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-11-30T01:11"
   }
  ],
  "Pick Maestro": [
