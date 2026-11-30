@@ -4331,14 +4331,14 @@
   },
   "2026-11-30": {
     "dia": "2026-11-30",
-    "total": 10,
+    "total": 11,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 10,
+      "pendiente": 11,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 10
+      "sin_resolver": 11
     },
     "combis": [
       {
@@ -4400,13 +4400,19 @@
         "titulo": "🤑 LA LOCURA DE x661 🤑",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-11-30-estrella-1550212",
+        "titulo": "Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 33
+      "total": 36
     },
-    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 LA DE x34,01 🧨 · 34,01 · pendiente\n⏳ 🤑 COMBI x549 🤑 · pendiente\n⏳ 💶 RETO: DE 1€ A 744€ 💶 · pendiente\n⏳ 🧨 LA CENTENARIA x60,64 🧨 · 60,64 · pendiente\n⏳ 🎰 LA DE x104 🎰 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🤑 LA LOCURA DE x661 🤑 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 10 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 LA DE x34,01 🧨 · 34,01 · pendiente\n⏳ 🤑 COMBI x549 🤑 · pendiente\n⏳ 💶 RETO: DE 1€ A 744€ 💶 · pendiente\n⏳ 🧨 LA CENTENARIA x60,64 🧨 · 60,64 · pendiente\n⏳ 🎰 LA DE x104 🎰 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🤑 LA LOCURA DE x661 🤑 · pendiente\n⏳ Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 11 sin resolver"
   }
 }
