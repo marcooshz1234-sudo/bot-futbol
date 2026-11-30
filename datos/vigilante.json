@@ -1,8 +1,6 @@
 {
  "informe": "2026-11-30",
  "vistos": {
-  "prensa-1552835-ccf05ebd": "2026-11-27T15:18",
-  "prensa-1570042-ac07c526": "2026-11-27T15:18",
   "prensa-1575235-MOlise": "2026-11-27T16:19",
   "prensa-1570046-MiguelGutiérrez": "2026-11-27T18:12",
   "prensa-1563293-f1a697a8": "2026-11-27T20:04",
@@ -182,12 +180,16 @@
    "t": "📉 Benfica–Famalicao Draw/Away: la cuota ha pasado de 5.50 a 4.50 (-18%) desde que se hizo «🤑 LA LOCURA DE x661 🤑» (17:30). Suele haber una noticia detrás"
   },
   {
-   "clave": "repe-2026-11-30-1570467|Both Teams Score|Yes",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-reto, loca-th-noche-2330-escudos)"
+   "clave": "repe-2026-11-30-1550212|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0200-x50, estrella-1550212)"
   },
   {
-   "clave": "repe-2026-11-30-1570467|To Win Either Half|Home",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100)"
+   "clave": "repe-2026-11-30-1550208|Total - Away|Over 1.5",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0200-x50)"
+  },
+  {
+   "clave": "repe-2026-11-30-1570467|Both Teams Score|Yes",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-reto, loca-th-noche-2330-escudos)"
   },
   {
    "clave": "repe-2026-11-30-1550208|Home Corners Over/Under|Over 2.5",
@@ -198,16 +200,12 @@
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0100-lista-corners)"
   },
   {
-   "clave": "repe-2026-11-30-1550212|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0200-x50, estrella-1550212)"
-  },
-  {
-   "clave": "repe-2026-11-30-1550208|Total - Away|Over 1.5",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0200-x50)"
-  },
-  {
    "clave": "repe-2026-11-30-1550212|Total - Away|Over 1.5",
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-0030-x100)"
+  },
+  {
+   "clave": "repe-2026-11-30-1570467|To Win Either Half|Home",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-11-30-1550208|Match Winner|Away",
@@ -230,7 +228,19 @@
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2330-escudos, loca-th-0200-x50)"
   },
   {
+   "clave": "repe-2026-11-30-1570467|Anytime Goal Scorer|Roberto Fernandez",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0030-x100, loca-th-0400-reto)"
+  },
+  {
    "clave": "repe-2026-11-30-1550208|To Win Either Half|Home",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2300-reto, loca-th-0300-x500)"
+  },
+  {
+   "clave": "repe-2026-11-30-1570467|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0200-x50, loca-th-0300-x500)"
+  },
+  {
+   "clave": "repe-2026-11-30-1550208|To Score In Both Halves By Teams|Away",
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2300-reto, loca-th-0300-x500)"
   },
   {
@@ -238,23 +248,7 @@
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0500-x100, loca-th-1730-x500)"
   },
   {
-   "clave": "repe-2026-11-30-1550208|To Score In Both Halves By Teams|Away",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2300-reto, loca-th-0300-x500)"
-  },
-  {
-   "clave": "repe-2026-11-30-1570467|Anytime Goal Scorer|Roberto Fernandez",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0030-x100, loca-th-0400-reto)"
-  },
-  {
-   "clave": "repe-2026-11-30-1570467|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0200-x50, loca-th-0300-x500)"
-  },
-  {
    "clave": "repe-2026-11-30-1570467|Corners Over Under|Over 9.5",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2300-reto, loca-th-0300-x500, loca-th-0400-reto)"
-  },
-  {
-   "clave": "repe-2026-11-30-1570467|Away Player Shots|Martin Satriano - 3",
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2300-reto, loca-th-0300-x500, loca-th-0400-reto)"
   },
   {
@@ -262,19 +256,19 @@
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2300-reto, loca-th-0300-x500, loca-th-0500-x100)"
   },
   {
-   "clave": "repe-2026-11-30-1550212|Corners Over Under|Over 9.5",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0100-lista-corners, loca-th-0500-x100)"
+   "clave": "repe-2026-11-30-1570467|Away Player Shots|Martin Satriano - 3",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2300-reto, loca-th-0300-x500, loca-th-0400-reto)"
   },
   {
-   "clave": "prensa-1570467-7d59fd23",
-   "t": "📰 Espanyol–Getafe: «El Espanyol busca consolidar su reacción ante un Getafe en horas bajas» (Tribuna.com) · tenemos 1 post(s) de este partido: loca-th-1730-x500"
+   "clave": "repe-2026-11-30-1550212|Corners Over Under|Over 9.5",
+   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0100-lista-corners, loca-th-0500-x100)"
   },
   {
    "clave": "regla-escudos-2026-11-30-estrella-1550208",
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Home Corners Over/Under|Over 2.5 · «Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐» (20:10)"
   }
  ],
- "revisado": "2026-11-30T15:12",
+ "revisado": "2026-11-30T15:23",
  "historial": [
   {
    "hora": "2026-11-30T15:12",
