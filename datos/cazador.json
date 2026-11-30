@@ -77,7 +77,7 @@
    "justa": 1.59,
    "ev": 0.292,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Espanyol",
@@ -88,7 +88,7 @@
    "justa": 1.63,
    "ev": 0.026,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Casa Pia",
@@ -99,11 +99,11 @@
    "justa": 1.5,
    "ev": -0.016,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-11-30T17:24",
+  "hora": "2026-11-30T17:45",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1575547,
@@ -117,7 +117,7 @@
    "justa": 1.59,
    "ev": 0.292,
    "fuente": "Pinnacle",
-   "edad_h": 0.0,
+   "edad_h": 0.3,
    "texto": "Ambos marcan en Benfica–Famalicao"
   }
  },
