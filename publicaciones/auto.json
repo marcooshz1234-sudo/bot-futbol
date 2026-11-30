@@ -21144,10 +21144,10 @@
     ],
     "cuotas": [
       2.0,
-      1.73,
+      1.57,
       1.83,
       2.38,
-      2.2,
+      1.83,
       4.5
     ],
     "origen": "threads_locas",
@@ -21159,7 +21159,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-11-30T21:31"
   },
   {
     "id": "2026-12-01-loca-th-noche-2330-escudos",

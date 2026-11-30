@@ -4331,14 +4331,14 @@
   },
   "2026-11-30": {
     "dia": "2026-11-30",
-    "total": 14,
+    "total": 15,
     "cuentas": {
       "verde": 0,
       "rojo": 4,
-      "pendiente": 10,
+      "pendiente": 11,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 10
+      "sin_resolver": 11
     },
     "combis": [
       {
@@ -4424,13 +4424,19 @@
         "titulo": "🤑💸 LA CENTENARIA x90,97 🤑💸",
         "estado": "pendiente",
         "cuota": 90.97
+      },
+      {
+        "id": "2026-12-01-loca-th-noche-2130-x50",
+        "titulo": "🎰 LA DE x106 🎰",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 8,
       "rojo": 3,
-      "total": 44
+      "total": 46
     },
-    "texto": "📊 BALANCE DEL LUNES: 0 DE 4 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n❌ 🧨 LA DE x34,01 🧨 · 34,01\n❌ 🤑 COMBI x549 🤑\n⏳ 💶 RETO: DE 1€ A 744€ 💶 · pendiente\n❌ 🧨 LA CENTENARIA x60,64 🧨 · 60,64\n⏳ 🎰 LA DE x104 🎰 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🤑 LA LOCURA DE x661 🤑 · pendiente\n❌ Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n⏳ Otro que nos gusta 🔥 · 1,44 · pendiente\n⏳ El Espanyol remata más que el Getafe · 1,44 · pendiente\n⏳ 🤑💸 LA CENTENARIA x90,97 🤑💸 · 90,97 · pendiente\n\n✅ 0 acertadas · ❌ 4 falladas · ⏳ 10 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 4 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n❌ 🧨 LA DE x34,01 🧨 · 34,01\n❌ 🤑 COMBI x549 🤑\n⏳ 💶 RETO: DE 1€ A 744€ 💶 · pendiente\n❌ 🧨 LA CENTENARIA x60,64 🧨 · 60,64\n⏳ 🎰 LA DE x104 🎰 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🤑 LA LOCURA DE x661 🤑 · pendiente\n❌ Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n⏳ Otro que nos gusta 🔥 · 1,44 · pendiente\n⏳ El Espanyol remata más que el Getafe · 1,44 · pendiente\n⏳ 🤑💸 LA CENTENARIA x90,97 🤑💸 · 90,97 · pendiente\n⏳ 🎰 LA DE x106 🎰 · pendiente\n\n✅ 0 acertadas · ❌ 4 falladas · ⏳ 11 sin resolver"
   }
 }
