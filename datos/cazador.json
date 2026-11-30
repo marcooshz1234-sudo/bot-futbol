@@ -77,7 +77,18 @@
    "justa": 1.59,
    "ev": 0.292,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
+  },
+  {
+   "local": "Antequera",
+   "visitante": "Levante",
+   "inicio": "2026-12-01T19:00",
+   "texto": "Antequera marca",
+   "cuota": 1.53,
+   "justa": 1.52,
+   "ev": 0.004,
+   "fuente": "las otras casas",
+   "edad_h": 4.1
   },
   {
    "local": "Universitatea Craiova",
@@ -88,11 +99,22 @@
    "justa": 2.03,
    "ev": -0.015,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
+  },
+  {
+   "local": "Reddis",
+   "visitante": "Racing Santander",
+   "inicio": "2026-12-01T19:00",
+   "texto": "Gana el Racing Santander",
+   "cuota": 1.4,
+   "justa": 1.43,
+   "ev": -0.02,
+   "fuente": "las otras casas",
+   "edad_h": 4.1
   }
  ],
  "ultima": {
-  "hora": "2026-11-30T12:58",
+  "hora": "2026-11-30T13:19",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1575547,
@@ -106,7 +128,7 @@
    "justa": 1.59,
    "ev": 0.292,
    "fuente": "Pinnacle",
-   "edad_h": 0.0,
+   "edad_h": 0.4,
    "texto": "Ambos marcan en Benfica–Famalicao"
   }
  },
