@@ -5720,7 +5720,12 @@
    "El Espanyol juega en casa ante un Getafe que llega en mala racha",
    "Al Getafe le cuesta mucho marcar últimamente, así que basta con que el Espanyol gane una de las dos partes"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570467,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.621
+  }
  },
  {
   "tipster": "PABLO ANALISTA",
@@ -5738,7 +5743,12 @@
    "El Getafe ha perdido cuatro de sus cinco últimos partidos",
    "Lleva cuatro partidos seguidos sin marcar, y al Espanyol le vale con ganar una sola mitad en casa"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570467,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.621
+  }
  },
  {
   "tipster": "STAKE REAL | JB APUESTAS",
@@ -5757,7 +5767,12 @@
    "El Espanyol, en casa, debería llevar el peso del partido y acumular disparos",
    "Un Getafe en mala racha tendrá que arriesgar, lo que hace menos probable el empate"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570467,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.595
+  }
  },
  {
   "tipster": "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️",
@@ -5775,7 +5790,12 @@
    "El Cagliari en casa juega con intensidad y muchas faltas ante equipos superiores",
    "La línea de tres tarjetas es baja para un partido de Serie A con tanta tensión"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1550208,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.625
+  }
  },
  {
   "tipster": "ENZO TIPSTER🇦🇷",
@@ -5793,6 +5813,33 @@
    "El Milan genera mucho y suele chutar entre los tres palos con frecuencia",
    "El Cagliari en casa también busca la portería, así que entre los dos se pueden pasar de ocho"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1550208,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.667
+  }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/134",
+  "dia": "2026-11-30",
+  "local": "Oviedo",
+  "visitante": "Celta de Vigo II",
+  "partido_id": 1570045,
+  "texto": "Gana el Oviedo",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.83,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Segunda División",
+   "cuota_bet365": 1.57,
+   "prob_cuota": 0.546,
+   "prob_pinnacle": 0.614,
+   "valor_pinnacle": 0.124
+  }
  }
 ]
