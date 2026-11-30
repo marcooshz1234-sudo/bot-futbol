@@ -4331,14 +4331,14 @@
   },
   "2026-11-30": {
     "dia": "2026-11-30",
-    "total": 15,
+    "total": 16,
     "cuentas": {
       "verde": 0,
       "rojo": 4,
-      "pendiente": 11,
+      "pendiente": 12,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 11
+      "sin_resolver": 12
     },
     "combis": [
       {
@@ -4430,13 +4430,19 @@
         "titulo": "🎰 LA DE x106 🎰",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-01-loca-th-noche-2200-x500",
+        "titulo": "🧨 COMBI x1.310 🧨",
+        "estado": "pendiente",
+        "cuota": 1.31
       }
     ],
     "picks": {
       "verde": 9,
       "rojo": 3,
-      "total": 46
+      "total": 52
     },
-    "texto": "📊 BALANCE DEL LUNES: 0 DE 4 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n❌ 🧨 LA DE x34,01 🧨 · 34,01\n❌ 🤑 COMBI x549 🤑\n⏳ 💶 RETO: DE 1€ A 744€ 💶 · pendiente\n❌ 🧨 LA CENTENARIA x60,64 🧨 · 60,64\n⏳ 🎰 LA DE x104 🎰 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🤑 LA LOCURA DE x661 🤑 · pendiente\n❌ Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n⏳ Otro que nos gusta 🔥 · 1,44 · pendiente\n⏳ El Espanyol remata más que el Getafe · 1,44 · pendiente\n⏳ 🤑💸 LA CENTENARIA x90,97 🤑💸 · 90,97 · pendiente\n⏳ 🎰 LA DE x106 🎰 · pendiente\n\n✅ 0 acertadas · ❌ 4 falladas · ⏳ 11 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 4 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n❌ 🧨 LA DE x34,01 🧨 · 34,01\n❌ 🤑 COMBI x549 🤑\n⏳ 💶 RETO: DE 1€ A 744€ 💶 · pendiente\n❌ 🧨 LA CENTENARIA x60,64 🧨 · 60,64\n⏳ 🎰 LA DE x104 🎰 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🤑 LA LOCURA DE x661 🤑 · pendiente\n❌ Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n⏳ Otro que nos gusta 🔥 · 1,44 · pendiente\n⏳ El Espanyol remata más que el Getafe · 1,44 · pendiente\n⏳ 🤑💸 LA CENTENARIA x90,97 🤑💸 · 90,97 · pendiente\n⏳ 🎰 LA DE x106 🎰 · pendiente\n⏳ 🧨 COMBI x1.310 🧨 · 1,31 · pendiente\n\n✅ 0 acertadas · ❌ 4 falladas · ⏳ 12 sin resolver"
   }
 }
