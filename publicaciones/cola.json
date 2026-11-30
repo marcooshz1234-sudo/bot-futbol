@@ -3338,6 +3338,8 @@
       "fuente": "Pinnacle",
       "edad_h": 0.0,
       "texto": "Ambos marcan en Benfica–Famalicao"
-    }
+    },
+    "caducada": true,
+    "nota": " · caducada sola: 60 min sin aprobar"
   }
 ]
