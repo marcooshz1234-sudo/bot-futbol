@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-11-30 23:55",
+ "actualizado": "2026-12-01 00:05",
  "redes": {
   "instagram": {
    "seguidores": 59,
    "hoy": 0,
    "serie": [
-    55,
     57,
     58,
     58,
+    59,
     59,
     59,
     59
@@ -16,14 +16,14 @@
   },
   "threads": {
    "seguidores": 4430,
-   "hoy": 77,
+   "hoy": 0,
    "serie": [
-    3790,
     4020,
     4195,
     4294,
     4319,
     4353,
+    4430,
     4430
    ]
   },
@@ -42,30 +42,27 @@
   },
   "telegram": {
    "seguidores": 569,
-   "hoy": 7,
+   "hoy": 0,
    "serie": [
-    514,
     527,
     539,
     553,
     556,
     562,
+    569,
     569
    ]
   }
  },
  "total": 5059,
- "total_hoy": 84,
+ "total_hoy": 0,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "00:00",
+  "hora": "01:00",
   "dia": "2026-12-01",
-  "titulo": "Copa del rey - ganadores"
+  "titulo": "Partidos de hoy - ganadores"
  },
- "ayer": {
-  "aciertos": 14,
-  "total": 18
- },
+ "ayer": null,
  "escalera": {
   "dia": 1,
   "de": 7,
@@ -303,11 +300,17 @@
    "threads": 4430,
    "facebook": 1,
    "telegram": 569
+  },
+  "2026-12-01": {
+   "instagram": 59,
+   "threads": 4430,
+   "facebook": 1,
+   "telegram": 569
   }
  },
  "tipos_instagram": {
   "Otros (reel)": {
-   "posts": 41,
+   "posts": 42,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -317,7 +320,7 @@
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
-   "posts": 5,
+   "posts": 4,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
