@@ -21661,13 +21661,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196508",
-   "fecha": "2026-11-25T19:19",
-   "texto": "3",
-   "foto": false,
-   "visto": "2026-11-25T19:22"
-  },
-  {
    "id": "-1001233274610/196509",
    "fecha": "2026-11-25T19:21",
    "texto": "2",
@@ -23142,6 +23135,14 @@
    "texto": "¡Tenéis 10 minutos para entrar! 🚨\n\nCuesta solo 1 euro. Aprovechad 🏆\n\nhttps://store.kunfupay.com/cobrich/GqrnLjUW",
    "foto": false,
    "visto": "2026-11-30T00:48"
+  },
+  {
+   "id": "-1001233274610/196717",
+   "fecha": "2026-11-30T00:58",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-11-30T01:01",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196717.jpg"
   }
  ],
  "Pick Maestro": [
