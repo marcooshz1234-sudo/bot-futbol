@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01 20:05",
+ "actualizado": "2026-12-01 20:15",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4435,
-   "hoy": 5,
+   "seguidores": 4436,
+   "hoy": 6,
    "serie": [
     4020,
     4195,
@@ -24,7 +24,7 @@
     4319,
     4353,
     4430,
-    4435
+    4436
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5070,
- "total_hoy": 11,
+ "total": 5071,
+ "total_hoy": 12,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "00:00",
-  "dia": "2026-12-02",
-  "titulo": "Premier league - ganadores"
+  "hora": "21:00",
+  "dia": "2026-12-01",
+  "titulo": "La centenaria x16,46"
  },
  "ayer": {
   "aciertos": 3,
@@ -306,7 +306,7 @@
   },
   "2026-12-01": {
    "instagram": 59,
-   "threads": 4435,
+   "threads": 4436,
    "facebook": 1,
    "telegram": 575
   }
