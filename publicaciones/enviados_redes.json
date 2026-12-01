@@ -5428,5 +5428,21 @@
    "instagram_story": null,
    "facebook": null
   }
+ },
+ "2026-12-01-pick-seguro-4": {
+  "redes": {
+   "threads": null,
+   "instagram": null,
+   "instagram_reel": null,
+   "instagram_story": null,
+   "facebook": null
+  }
+ },
+ "2026-12-01-combi-tres": {
+  "redes": {
+   "instagram_reel": null,
+   "threads": "18497896315129506",
+   "instagram": "18364793104301704"
+  }
  }
 }
