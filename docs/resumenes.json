@@ -4381,12 +4381,12 @@
     "dia": "2026-12-01",
     "total": 23,
     "cuentas": {
-      "verde": 1,
+      "verde": 2,
       "rojo": 9,
-      "pendiente": 11,
+      "pendiente": 10,
       "sin_datos": 2,
       "no_jugo": 0,
-      "sin_resolver": 13
+      "sin_resolver": 12
     },
     "combis": [
       {
@@ -4494,7 +4494,7 @@
       {
         "id": "2026-12-01-pick-seguro-6",
         "titulo": "Gana el Alaves",
-        "estado": "pendiente",
+        "estado": "verde",
         "cuota": 1.38
       },
       {
@@ -4529,10 +4529,10 @@
       }
     ],
     "picks": {
-      "verde": 15,
+      "verde": 17,
       "rojo": 5,
       "total": 56
     },
-    "texto": "📊 BALANCE DEL MARTES: 1 DE 10 EN VERDE 📊\n\n❌ 🏆 COPA DEL REY - GANADORES\n❔ 🎰 COMBI POR 118 🎰 · faltan datos\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n❔ 💰🚀 LA DE x53,12 💰🚀 · 53,12 · faltan datos\n⏳ 🤑💸 LA LOCURA DE x351 🤑💸 · pendiente\n❌ 🤑💸 COMBI POR 102 🤑💸\n❌ 💰🚀 COMBI x31,98 💰🚀 · 31,98\n❌ 🤑💸 COMBI x1.440 🤑💸 · 1,44\n❌ 🤑💸 COMBI x428 🤑💸\n❌ 💶 RETO: DE 1€ A 1.118€ 💶 · 1,12\n❌ Gana el Levante · 1,70\n✅ 🪜 Reto escalera · Día 1/7\n⏳ Genoa: más de 6,5 remates · 1,67 · pendiente\n⏳ Leif Davis: 1+ remate · 1,80 · pendiente\n❌ Vamos con la combi del martes familia 🔥\n❌ 🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x24,12! 🍀\n⏳ Athletic Club marca 2 o más · 1,44 · pendiente\n⏳ Gana el Alaves · 1,38 · pendiente\n⏳ Más de 1,5 goles en Arosa–Celta Vigo · 1,50 · pendiente\n⏳ 💰🚀 LA CENTENARIA x16,46 💰🚀 · 16,46 · pendiente\n⏳ Gana el Barcelona · 1,38 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n⏳ 🤑 LA DE x35,19 🤑 · 35,19 · pendiente\n\n✅ 1 acertadas · ❌ 9 falladas · ⏳ 13 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 2 DE 11 EN VERDE 📊\n\n❌ 🏆 COPA DEL REY - GANADORES\n❔ 🎰 COMBI POR 118 🎰 · faltan datos\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n❔ 💰🚀 LA DE x53,12 💰🚀 · 53,12 · faltan datos\n⏳ 🤑💸 LA LOCURA DE x351 🤑💸 · pendiente\n❌ 🤑💸 COMBI POR 102 🤑💸\n❌ 💰🚀 COMBI x31,98 💰🚀 · 31,98\n❌ 🤑💸 COMBI x1.440 🤑💸 · 1,44\n❌ 🤑💸 COMBI x428 🤑💸\n❌ 💶 RETO: DE 1€ A 1.118€ 💶 · 1,12\n❌ Gana el Levante · 1,70\n✅ 🪜 Reto escalera · Día 1/7\n⏳ Genoa: más de 6,5 remates · 1,67 · pendiente\n⏳ Leif Davis: 1+ remate · 1,80 · pendiente\n❌ Vamos con la combi del martes familia 🔥\n❌ 🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x24,12! 🍀\n⏳ Athletic Club marca 2 o más · 1,44 · pendiente\n✅ Gana el Alaves · 1,38\n⏳ Más de 1,5 goles en Arosa–Celta Vigo · 1,50 · pendiente\n⏳ 💰🚀 LA CENTENARIA x16,46 💰🚀 · 16,46 · pendiente\n⏳ Gana el Barcelona · 1,38 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n⏳ 🤑 LA DE x35,19 🤑 · 35,19 · pendiente\n\n✅ 2 acertadas · ❌ 9 falladas · ⏳ 12 sin resolver"
   }
 }
