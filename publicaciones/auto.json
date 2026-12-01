@@ -21644,7 +21644,7 @@
       "1557494|Player Fouls Committed|Abduqodir Khusanov - 1"
     ],
     "cuotas": [
-      1.44,
+      1.33,
       1.4,
       1.53,
       1.62
@@ -21658,7 +21658,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-01T21:31"
   },
   {
     "id": "2026-12-02-loca-th-noche-2330-escudos",
