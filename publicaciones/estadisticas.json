@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01 00:56",
+ "actualizado": "2026-12-01 01:07",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 569,
-   "hoy": 0,
+   "seguidores": 570,
+   "hoy": 1,
    "serie": [
     527,
     539,
@@ -50,17 +50,17 @@
     556,
     562,
     569,
-    569
+    570
    ]
   }
  },
- "total": 5060,
- "total_hoy": 1,
+ "total": 5061,
+ "total_hoy": 2,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "01:00",
+  "hora": "02:00",
   "dia": "2026-12-01",
-  "titulo": "Partidos de hoy - ganadores"
+  "titulo": "La de x53,12"
  },
  "ayer": null,
  "escalera": {
@@ -305,7 +305,7 @@
    "instagram": 59,
    "threads": 4431,
    "facebook": 1,
-   "telegram": 569
+   "telegram": 570
   }
  },
  "tipos_instagram": {
