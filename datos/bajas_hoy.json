@@ -18030,6 +18030,12 @@
    },
    {
     "equipo": 51,
+    "jugador": "L. Dunk",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 51,
     "jugador": "E. Ferguson",
     "tipo": "Missing Fixture",
     "motivo": "Ankle Injury"
@@ -18039,6 +18045,18 @@
     "jugador": "K. Mitoma",
     "tipo": "Missing Fixture",
     "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "M. O'Riley",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "S. Tzimas",
+    "tipo": "Missing Fixture",
+    "motivo": "Lacking Match Fitness"
    },
    {
     "equipo": 51,
@@ -18054,13 +18072,7 @@
    },
    {
     "equipo": 51,
-    "jugador": "L. Dunk",
-    "tipo": "Questionable",
-    "motivo": "Injury"
-   },
-   {
-    "equipo": 51,
-    "jugador": "M. O'Riley",
+    "jugador": "J. Hadjam",
     "tipo": "Questionable",
     "motivo": "Ankle Injury"
    },
@@ -18203,7 +18215,7 @@
    }
   ]
  },
- "ultima": "2026-12-01T17:46:51.421772+01:00",
+ "ultima": "2026-12-01T18:17:36.285330+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
