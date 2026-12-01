@@ -1245,20 +1245,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47436",
-   "fecha": "2026-11-23T11:16",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-23T11:24"
-  },
-  {
-   "id": "-1001468963672/47437",
-   "fecha": "2026-11-23T11:31",
-   "texto": "🫂… ¡vamos a por una semana muy cargada!",
-   "foto": false,
-   "visto": "2026-11-23T11:36"
-  },
-  {
    "id": "-1001468963672/47438",
    "fecha": "2026-11-23T14:16",
    "texto": "",
@@ -2725,6 +2711,21 @@
    "texto": "",
    "foto": false,
    "visto": "2026-11-30T23:27"
+  },
+  {
+   "id": "-1001468963672/47648",
+   "fecha": "2026-12-01T09:56",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-01T10:00",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47648.jpg"
+  },
+  {
+   "id": "-1001468963672/47649",
+   "fecha": "2026-12-01T09:58",
+   "texto": "🗓️ Empieza el último mes del año y quiero recibirlo con la mejor energía, con ilusión, fuerza y mentalidad positiva. \n\n🫶 Quiero cerrar diciembre por todo lo alto. Conseguir un año de 11 de 12 meses ganando.\n\nQue diciembre venga cargado de oportunidades, buenas apuestas, y motivos para vibrar alto.\n\n ¡Vamos a por el último empujón!",
+   "foto": false,
+   "visto": "2026-12-01T10:00"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
