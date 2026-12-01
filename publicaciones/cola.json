@@ -3669,5 +3669,22 @@
       "threads": "18168773662495909",
       "instagram": "18120040883521483"
     }
+  },
+  {
+    "id": "2026-12-01-combi-larga-b",
+    "fecha": "2026-12-01T12:32",
+    "texto": "💣 SEGUNDA COMBI LARGA DEL DÍA · 8 PARTIDOS 💣\n\n➡️ 🇩🇪 Holstein Kiel — BTTS\n➡️ 🇪🇸 Levante — Win\n➡️ 🇪🇸 Girona — Win\n➡️ 🇳🇱 Willem II — BTTS\n➡️ 🇩🇪 Borussia Mönchengladbach — Ambos tarjeta\n➡️ 🇪🇸 Rayo Vallecano — X2\n➡️ 🇪🇸 Alaves — Win\n➡️ 🇮🇹 Inter — Win\n\n📈 Cuota @23,10 aprox.\n💶 10€ → 231€\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "texto_threads": "💣 SEGUNDA COMBI LARGA DEL DÍA · 8 PARTIDOS 💣\n\n➡️ 🇩🇪 Holstein Kiel — BTTS\n➡️ 🇪🇸 Levante — Win\n➡️ 🇪🇸 Girona — Win\n➡️ 🇳🇱 Willem II — BTTS\n➡️ 🇩🇪 Borussia Mönchengladbach — Ambos tarjeta\n➡️ 🇪🇸 Rayo Vallecano — X2\n➡️ 🇪🇸 Alaves — Win\n➡️ 🇮🇹 Inter — Win\n\n📈 Cuota @23,10 aprox.\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "solo_en": [
+      "threads",
+      "instagram"
+    ],
+    "sel": [],
+    "cuotas": [],
+    "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
+    "nota": "patas: 1648356|Both Teams Score|Yes · 1651659|Match Winner|Away · 1651669|Match Winner|Away · 1648187|Both Teams Score|Yes · 1648353|Ambos tarjeta|Sí · 1651664|Double Chance|Draw/Away · 1651681|Match Winner|Away · 1639884|Match Winner|Home"
   }
 ]
