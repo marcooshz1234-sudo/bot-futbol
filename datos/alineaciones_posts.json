@@ -1,30 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-14-boleto-personal-2|1528976|Match Winner|Home|Patrick Wimmer",
-  "clave|2026-11-14-boleto-personal|1528977|To Win Either Half|Away|P. Zieliński",
-  "clave|2026-11-14-ganadores-nations|1528976|Match Winner|Home|Patrick Wimmer",
-  "clave|2026-11-14-ganadores-nations|1528977|Match Winner|Away|P. Zieliński",
-  "clave|2026-11-15-ganadores-nations|1528980|Match Winner|Away|E. Muçi",
-  "clave|2026-11-15-ganadores-nations|1528981|Match Winner|Home|A. Marhiev",
-  "clave|2026-11-16-boleto-propia-th-2|1545652|Match Winner|Home|Z. Amdouni",
-  "clave|2026-11-16-boleto-propia-th|1545652|Match Winner|Home|Z. Amdouni",
-  "clave|2026-11-16-ganadores-nations-texto|1545652|Match Winner|Home|Z. Amdouni",
-  "clave|2026-11-16-ganadores-nations|1545652|Match Winner|Home|Z. Amdouni",
-  "clave|2026-11-16-loca-th-0400-x100|1545652|Home Player Shots|Dan Ndoye - 3|Z. Amdouni",
-  "clave|2026-11-16-loca-th-0700-duelo|1570014|Away Player Shots|Angel Arcos - 2|A. Kibet",
-  "clave|2026-11-16-loca-th-0800-x50|1528991|Away Player Shots|Mihajlo Cvetkovic - 2|D. Tadić",
-  "clave|2026-11-16-loca-th-0800-x50|1528991|Total - Away|Over 0.5|D. Tadić",
-  "clave|2026-11-16-loca-th-0800-x50|1545652|Home Player Shots|Breel Embolo - 3|Z. Amdouni",
-  "clave|2026-11-16-loca-th-1000-x500|1545652|Home Player Shots|Granit Xhaka - 2|Z. Amdouni",
-  "clave|2026-11-16-loca-th-1000-x500|1570014|Away Player Shots|Hugo Lopez - 3|A. Kibet",
-  "clave|2026-11-16-loca-th-1300-reto|1570014|To Win Either Half|Away|A. Kibet",
-  "clave|2026-11-16-loca-th-1500-duelo|1570014|Away Player Shots|Angel Arcos - 2|A. Kibet",
-  "clave|2026-11-16-loca-th-1630-escudos|1570014|Total - Away|Over 0.5|A. Kibet",
-  "clave|2026-11-16-loca-th-1630-x1000-b|1528991|Away Player Shots|Aleksandar Mitrovic - 3|D. Tadić",
-  "clave|2026-11-16-loca-th-1630-x1000-b|1545652|Home Player Shots|Cedric Itten - 4|Z. Amdouni",
-  "clave|2026-11-16-loca-th-1730-escudos|1545652|Home Player Shots|Dan Ndoye - 3|Z. Amdouni",
-  "clave|2026-11-16-loca-th-1830-hora|1545652|Home Player Shots|Remo Freuler - 1|Z. Amdouni",
-  "clave|2026-11-16-loca-th-1900-x50|1528991|Total - Away|Over 0.5|D. Tadić",
   "clave|2026-11-16-loca-th-1900-x50|1545652|Home Player Shots|Zeki Amdouni - 3|Z. Amdouni",
   "clave|2026-11-17-ganadores-nations-2|1528992|Match Winner|Away|João Félix",
   "clave|2026-11-17-ganadores-nations-2|1528994|Match Winner|Home|O. Ocheretko",
@@ -486,6 +461,31 @@
   "clave|2026-11-30-pick-extra-espanyol-remates|1570467|Shots.1x2|Home|Edu Expósito",
   "clave|2026-12-01-ganadores-copa|1651669|Match Winner|Away|V. Vanat",
   "clave|2026-12-01-ganadores-resto|1648358|Match Winner|Home|D. Undav",
+  "clave|2026-12-01-loca-th-0030-x100|1651656|To Win Either Half|Home|Antonio Pacheco",
+  "clave|2026-12-01-loca-th-0030-x100|1651656|To Win Either Half|Home|Víctor Valverde",
+  "clave|2026-12-01-loca-th-0200-x50|1651656|To Win Either Half|Away|E. Loiodice",
+  "clave|2026-12-01-loca-th-0200-x50|1651656|To Win Either Half|Away|Iván Jaime",
+  "clave|2026-12-01-loca-th-0200-x50|1651656|To Win Either Half|Away|Manu Fuster",
+  "clave|2026-12-01-loca-th-0400-x100|1651656|Match Winner|Away|E. Loiodice",
+  "clave|2026-12-01-loca-th-0400-x100|1651656|Match Winner|Away|Iván Jaime",
+  "clave|2026-12-01-loca-th-0400-x100|1651656|Match Winner|Away|Manu Fuster",
+  "clave|2026-12-01-loca-th-noche-2100-x100|1651656|To Win Either Half|Home|Antonio Pacheco",
+  "clave|2026-12-01-loca-th-noche-2100-x100|1651656|To Win Either Half|Home|Víctor Valverde",
+  "clave|2026-12-01-loca-th-noche-2130-x50|1651656|To Win Either Half|Away|E. Loiodice",
+  "clave|2026-12-01-loca-th-noche-2130-x50|1651656|To Win Either Half|Away|Iván Jaime",
+  "clave|2026-12-01-loca-th-noche-2130-x50|1651656|To Win Either Half|Away|Manu Fuster",
+  "clave|2026-12-01-loca-th-noche-2200-x500|1651656|To Win Either Half|Away|E. Loiodice",
+  "clave|2026-12-01-loca-th-noche-2200-x500|1651656|To Win Either Half|Away|Iván Jaime",
+  "clave|2026-12-01-loca-th-noche-2200-x500|1651656|To Win Either Half|Away|Manu Fuster",
+  "clave|2026-12-01-loca-th-noche-2200-x500|1651656|Total - Home|Over 1.5|Antonio Pacheco",
+  "clave|2026-12-01-loca-th-noche-2200-x500|1651656|Total - Home|Over 1.5|Víctor Valverde",
+  "clave|2026-12-01-loca-th-noche-2230-reto|1651656|Match Winner|Away|E. Loiodice",
+  "clave|2026-12-01-loca-th-noche-2230-reto|1651656|Match Winner|Away|Iván Jaime",
+  "clave|2026-12-01-loca-th-noche-2230-reto|1651656|Match Winner|Away|Manu Fuster",
+  "clave|2026-12-01-loca-th-noche-2230-reto|1651656|Total - Home|Over 1.5|Antonio Pacheco",
+  "clave|2026-12-01-loca-th-noche-2230-reto|1651656|Total - Home|Over 1.5|Víctor Valverde",
+  "clave|2026-12-01-loca-th-noche-2300-x100|1651656|To Win Either Half|Home|Antonio Pacheco",
+  "clave|2026-12-01-loca-th-noche-2300-x100|1651656|To Win Either Half|Home|Víctor Valverde",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -1971,19 +1971,156 @@
    }
   },
   "1651656": {
-   "hora": "2026-12-01T19:35:42.031325+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-01T19:43:55.256293+01:00",
+   "xi": [
+    "Carlos Marín",
+    "Lorenzo Aguado",
+    "Pepe Sánchez",
+    "Antonio Velilla Miro",
+    "Daniel Bernabeu",
+    "Munir El Haddadi",
+    "Javi Villar",
+    "Agustín Albarracín",
+    "Miguel Belem",
+    "Alex Rubio",
+    "Mario Soberón",
+    "Adrián Suárez",
+    "Andrés Rodríguez",
+    "Alex Suárez",
+    "Giovanni Bonfanti",
+    "Adrián Rodríguez",
+    "Elias Romero",
+    "Iñaki González",
+    "Mateo Acimovic",
+    "Iván Medina",
+    "Jefté Betancor",
+    "Jeremía Recoba"
+   ],
+   "banquillo": [
+    "Diego Mariño",
+    "Carlos Neva",
+    "Jota Domingo",
+    "Álvaro Pastor Castilla",
+    "Antonio Pacheco",
+    "Capi",
+    "Sergio Ortuño",
+    "Rober González",
+    "Fabio Garcia",
+    "Jorge Valverde",
+    "José Antonio Caro",
+    "Juanma Herzog",
+    "Valentin Pezzolesi",
+    "Nicholas Opoku",
+    "Marvin Park",
+    "Taisei Miyashiro",
+    "Manuel Fuster",
+    "Sergio Ruiz",
+    "Ale García",
+    "Kirian Rodríguez"
+   ],
+   "equipos": {
+    "722": [
+     {
+      "n": "Carlos Marín",
+      "pos": "G"
+     },
+     {
+      "n": "Lorenzo Aguado",
+      "pos": "D"
+     },
+     {
+      "n": "Pepe Sánchez",
+      "pos": "D"
+     },
+     {
+      "n": "Antonio Velilla Miro",
+      "pos": "D"
+     },
+     {
+      "n": "Daniel Bernabeu",
+      "pos": "D"
+     },
+     {
+      "n": "Munir El Haddadi",
+      "pos": "M"
+     },
+     {
+      "n": "Javi Villar",
+      "pos": "M"
+     },
+     {
+      "n": "Agustín Albarracín",
+      "pos": "F"
+     },
+     {
+      "n": "Miguel Belem",
+      "pos": "D"
+     },
+     {
+      "n": "Alex Rubio",
+      "pos": "F"
+     },
+     {
+      "n": "Mario Soberón",
+      "pos": "F"
+     }
+    ],
+    "534": [
+     {
+      "n": "Adrián Suárez",
+      "pos": "G"
+     },
+     {
+      "n": "Andrés Rodríguez",
+      "pos": "D"
+     },
+     {
+      "n": "Alex Suárez",
+      "pos": "D"
+     },
+     {
+      "n": "Giovanni Bonfanti",
+      "pos": "D"
+     },
+     {
+      "n": "Adrián Rodríguez",
+      "pos": "D"
+     },
+     {
+      "n": "Elias Romero",
+      "pos": "F"
+     },
+     {
+      "n": "Iñaki González",
+      "pos": "M"
+     },
+     {
+      "n": "Mateo Acimovic",
+      "pos": "M"
+     },
+     {
+      "n": "Iván Medina",
+      "pos": "F"
+     },
+     {
+      "n": "Jefté Betancor",
+      "pos": "F"
+     },
+     {
+      "n": "Jeremía Recoba",
+      "pos": "M"
+     }
+    ]
+   }
   },
   "1648352": {
-   "hora": "2026-12-01T19:35:42.031325+01:00",
+   "hora": "2026-12-01T19:43:55.256293+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1648353": {
-   "hora": "2026-12-01T19:35:42.031325+01:00",
+   "hora": "2026-12-01T19:43:55.256293+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
