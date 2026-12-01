@@ -45,6 +45,15 @@
    "resueltos_con_cuota": 10,
    "prob_cuota": 7.743
   },
+  "MERIDIANPICKS 🌐": {
+   "n": 13,
+   "verdes": 5,
+   "rojos": 7,
+   "nulos": 0,
+   "unidades": -0.3,
+   "resueltos_con_cuota": 8,
+   "prob_cuota": 4.165
+  },
   "TRADER FOOTBALL || FREE": {
    "n": 12,
    "verdes": 3,
@@ -62,15 +71,6 @@
    "unidades": 2.7,
    "resueltos_con_cuota": 10,
    "prob_cuota": 4.813
-  },
-  "MERIDIANPICKS 🌐": {
-   "n": 12,
-   "verdes": 5,
-   "rojos": 7,
-   "nulos": 0,
-   "unidades": -0.3,
-   "resueltos_con_cuota": 8,
-   "prob_cuota": 4.165
   },
   "TipsPro🤙": {
    "n": 10,
@@ -213,7 +213,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 36,
+   "n": 37,
    "verdes": 21,
    "rojos": 10,
    "nulos": 0,
@@ -1391,11 +1391,18 @@
    "unidades": 1.0,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.5
+  },
+  "VfB Stuttgart": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 129,
+   "n": 130,
    "verdes": 64,
    "rojos": 25,
    "nulos": 0,
@@ -1487,7 +1494,7 @@
    "prob_cuota": 23.543
   },
   "1,80-2,20": {
-   "n": 36,
+   "n": 37,
    "verdes": 15,
    "rojos": 9,
    "nulos": 0,
@@ -1612,6 +1619,13 @@
    "resueltos_con_cuota": 3,
    "prob_cuota": 1.923
   },
+  "DFB Pokal": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
   "Serie C - Girone A": {
    "n": 1,
    "verdes": 0,
@@ -1643,13 +1657,6 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
-  },
-  "DFB Pokal": {
-   "n": 1,
-   "verdes": 0,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.0
   }
  },
  "lado": {
@@ -1663,7 +1670,7 @@
    "prob_cuota": 26.835
   },
   "local": {
-   "n": 59,
+   "n": 60,
    "verdes": 31,
    "rojos": 19,
    "nulos": 0,
@@ -1683,7 +1690,7 @@
  },
  "por_que": {
   "—": {
-   "n": 148,
+   "n": 149,
    "verdes": 46,
    "rojos": 33,
    "nulos": 0,
@@ -1757,7 +1764,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 217,
+   "n": 218,
    "verdes": 88,
    "rojos": 42,
    "nulos": 0,

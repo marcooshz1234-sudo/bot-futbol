@@ -6013,5 +6013,25 @@
    "cuota_bet365": 1.33,
    "prob_cuota": 0.769
   }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/148",
+  "dia": "2026-12-01",
+  "local": "VfB Stuttgart",
+  "visitante": "Dynamo Dresden",
+  "partido_id": 1648358,
+  "texto": "Gana el VfB Stuttgart",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.86,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "DFB Pokal",
+   "cuota_bet365": 1.25,
+   "prob_cuota": 0.538
+  }
  }
 ]
