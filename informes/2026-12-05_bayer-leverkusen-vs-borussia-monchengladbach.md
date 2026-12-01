@@ -1,7 +1,7 @@
 # Bayer Leverkusen – Borussia Mönchengladbach
 **Bundesliga** · Regular Season - 12 · 05/12/2026 15:30 (hora España) · BayArena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
 _Actualizadas: 30/11 09:12_

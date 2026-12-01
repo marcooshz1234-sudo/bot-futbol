@@ -1,56 +1,57 @@
 # Albacete – Las Palmas
 **Copa del Rey** · Round of 64 · 01/12/2026 20:00 (hora España) · Estadio Carlos Belmonte
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
-_Actualizadas: 30/11 09:11_
+_Actualizadas: 01/12 02:56_
 
-- **1X2:** 1 **2.35**  ·  X **3.20**  ·  2 **2.80**
-- **Doble oportunidad:** 1X **1.36**  ·  12 **1.33**  ·  X2 **1.53**
-- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
+- **1X2:** 1 **2.10**  ·  X **3.30**  ·  2 **3.50**
+- **Doble oportunidad:** 1X **1.30**  ·  12 **1.36**  ·  X2 **1.67**
+- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **12.00**
-    - 1,5: más **1.25** · menos **3.75**
-    - 2,5: más **1.80** · menos **2.00**
-    - 3,5: más **3.00** · menos **1.36**
-    - 4,5: más **5.50** · menos **1.14**
-    - 5,5: más **11.00** · menos **1.05**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.70** · menos **2.10**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **6.50** · menos **1.11**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
 - **Goles del local:**
-    - 0,5: más **1.22** · menos **4.00**
-    - 1,5: más **2.10** · menos **1.67**
-    - 2,5: más **4.50** · menos **1.18**
-    - 3,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**
     - 0,5: más **1.30** · menos **3.40**
-    - 1,5: más **2.38** · menos **1.53**
+    - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
     - 9,5: más **1.73** · menos **2.00**
     - 10: más **1.95** · menos **1.85**
-- **Córners 1X2:** 1 **1.73**  ·  X **8.00**  ·  2 **2.40**
-- **1X2 descanso:** 1 **3.00**  ·  X **2.25**  ·  2 **3.40**
+- **Córners 1X2:** 1 **1.73**  ·  X **8.00**  ·  2 **2.38**
+- **1X2 descanso:** 1 **2.62**  ·  X **2.30**  ·  2 **3.60**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.20** · menos **4.33**
-    - 1,5: más **1.91** · menos **1.80**
-    - 2,5: más **4.00** · menos **1.22**
-    - 3,5: más **11.00** · menos **1.05**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
-- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
-- **To Win Either Half:** 1 **1.73**  ·  2 **1.83**
-- **To Score In Both Halves By Teams:** 1 **3.40**  ·  2 **3.75**
-- **Win Both Halves:** 1 **8.00**  ·  2 **10.00**
-- **Results/Both Teams Score:** Home/Yes **4.50**  ·  Draw/Yes **4.00**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **12.00**  ·  Away/No **5.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.60**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **1.57**  ·  2 **2.00**
+- **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **3.75**
+- **Win Both Halves:** 1 **6.50**  ·  2 **11.00**
+- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **4.00**  ·  Away/Yes **6.00**  ·  Home/No **4.33**  ·  Draw/No **13.00**  ·  Away/No **7.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.88**
 - **Home Corners Over/Under:**
     - 5,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
     - 4,5: más **1.91** · menos **1.80**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.75**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.88**  ·  Menos de 4.5 **1.92**
+- **Anytime Goal Scorer:** Agustin Albarracin **3.00**  ·  Edward Cedeno **7.50**  ·  Adrian Rodriguez **11.00**  ·  Jeremia Recoba **3.75**  ·  Daniel Bernabeu **11.00**  ·  Mario Soberon **1.95**  ·  Marmol Lluis Lopez **11.00**  ·  Jose Corpas **3.10**  ·  Antonio Puertas **2.50**  ·  Sergio Ortuno **5.00**  ·  Fran Gamez **11.00**  ·  Higinio Marin **2.25**  ·  Agustin Medina **3.10**  ·  Antonio Pacheco **5.00**  ·  Javi Villar **5.50**  ·  Adrian Vazquez **9.50**  ·  Carlos Neva **9.50**  ·  Sergio Ruiz **6.00**  ·  Aboubacar Bassinga **6.00**  ·  Jorge Cruz **3.00**  ·  Rodriguez Jese **2.88**  ·  Ale Garcia **3.75**  ·  Adam Arvelo **5.50**  ·  Victor Valverde **4.00**  ·  Inaki Gonzalez **6.00**  ·  Antono Velilla **7.50**  ·  Andres Rodriguez **13.00**  ·  Taisei Miyashiro **2.62**  ·  Diego Rodriguez **4.00**  ·  Roberto Gonzalez **3.10**  ·  Jefte Betancor **2.50**  ·  Giovanni Bonfanti **11.00**  ·  Sandro Ramirez **2.62**  ·  Kirian Rodriguez **5.00**  ·  Alex Suarez **11.00**  ·  Vicente Vidal **7.50**  ·  Jesus Vallejo **13.00**  ·  Nicholas Opoku **9.50**  ·  El Haddadi Munir **2.40**  ·  Ivan Medina **5.00**  ·  Victor San Bartolome **3.10**  ·  Alex Rubio **2.25**  ·  Ivan Jaime **4.33**  ·  Rafa Cruz **3.00**  ·  Samuel Obeng **2.40**  ·  Mateo Acimovic **4.33**  ·  Fabio Garcia-Moreno **2.25**  ·  Enzo Loiodice **7.00**  ·  Juan Herzog **17.00**  ·  Tomas Ingles **2.50**  ·  Aidan Perez **9.50**  ·  Rachid Saiah **11.00**  ·  Antonio Moreno **6.00**  ·  Aimar Dominguez **8.50**  ·  Jeredian Mendez **5.50**  ·  Valentin Pezzolesi **8.50**  ·  Hugo Martinez Capi **4.33**  ·  Manuel Fuster **4.00**  ·  Marvin Park **11.00**  ·  Enrique Clemente **9.50**  ·  Victor Viti Rozada **8.50**  ·  Lorenzo Aguado **9.50**  ·  Sergio Viera **6.00**  ·  Pepe Sanchez **13.00**  ·  Joaquin Domingo **7.50**  ·  Elias Romero **2.25**  ·  Javier Moreno **11.00**
 
 ## Estadísticas de equipo
 | | Albacete (total) | Albacete en casa | Las Palmas (total) | Las Palmas fuera |

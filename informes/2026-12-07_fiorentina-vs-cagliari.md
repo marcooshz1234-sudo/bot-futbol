@@ -1,10 +1,10 @@
 # Fiorentina – Cagliari
 **Serie A** · Regular Season - 14 · 07/12/2026 20:45 (hora España) · Stadio Artemio Franchi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
-_Actualizadas: 29/11 21:32_
+_Actualizadas: 01/12 02:58_
 
 - **1X2:** 1 **1.62**  ·  X **3.75**  ·  2 **5.50**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.25**  ·  X2 **2.25**
@@ -60,40 +60,40 @@ _Actualizadas: 29/11 21:32_
 ## Estadísticas de equipo
 | | Fiorentina (total) | Fiorentina en casa | Cagliari (total) | Cagliari fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 8 | 14 | 7 |
-| Forma (últimos 5) | DDEVE | EEDEV | DVDDD | DDDDV |
-| Balance | 4V 3E 8D | 2V 3E 3D | 6V 1E 7D | 3V 0E 4D |
-| Goles a favor / partido | 1,60 | 1,75 | 0,86 | 1,00 |
-| Goles en contra / partido | 2,00 | 1,75 | 1,36 | 1,86 |
-| Goles a favor 1ª parte | 0,53 | 0,62 | 0,50 | 0,43 |
-| Goles a favor 2ª parte | 1,07 | 1,12 | 0,36 | 0,57 |
-| Goles en contra 1ª parte | 0,93 | 0,88 | 0,57 | 0,86 |
-| Goles en contra 2ª parte | 1,07 | 0,88 | 0,79 | 1,00 |
-| Más de 1,5 goles | 93% | 100% | 57% | 71% |
-| Más de 2,5 goles | 87% | 88% | 36% | 57% |
-| Más de 3,5 goles | 47% | 50% | 14% | 29% |
-| Ambos marcan | 67% | 75% | 36% | 43% |
-| Portería a cero | 7% | 12% | 36% | 29% |
-| Se queda sin marcar | 27% | 12% | 29% | 29% |
-| xG a favor | 1,57 | 1,81 | 1,15 | 1,40 |
-| xG en contra | 1,51 | 1,38 | 1,80 | 1,64 |
-| Tiros / partido | 15,8 | 18,8 | 11,1 | 10,6 |
+| Partidos analizados | 15 | 8 | 15 | 7 |
+| Forma (últimos 5) | DDEVE | EEDEV | DDVDD | DDDDV |
+| Balance | 4V 3E 8D | 2V 3E 3D | 6V 1E 8D | 3V 0E 4D |
+| Goles a favor / partido | 1,60 | 1,75 | 0,80 | 1,00 |
+| Goles en contra / partido | 2,00 | 1,75 | 1,33 | 1,86 |
+| Goles a favor 1ª parte | 0,53 | 0,62 | 0,47 | 0,43 |
+| Goles a favor 2ª parte | 1,07 | 1,12 | 0,33 | 0,57 |
+| Goles en contra 1ª parte | 0,93 | 0,88 | 0,60 | 0,86 |
+| Goles en contra 2ª parte | 1,07 | 0,88 | 0,73 | 1,00 |
+| Más de 1,5 goles | 93% | 100% | 53% | 71% |
+| Más de 2,5 goles | 87% | 88% | 33% | 57% |
+| Más de 3,5 goles | 47% | 50% | 13% | 29% |
+| Ambos marcan | 67% | 75% | 33% | 43% |
+| Portería a cero | 7% | 12% | 33% | 29% |
+| Se queda sin marcar | 27% | 12% | 33% | 29% |
+| xG a favor | 1,57 | 1,81 | 1,11 | 1,40 |
+| xG en contra | 1,51 | 1,38 | 1,75 | 1,64 |
+| Tiros / partido | 15,8 | 18,8 | 11,2 | 10,6 |
 | Tiros a puerta / partido | 5,4 | 5,6 | 3,7 | 4,1 |
-| Tiros recibidos | 13,4 | 12,1 | 17,5 | 16,6 |
-| Tiros a puerta recibidos | 5,0 | 4,8 | 5,5 | 5,0 |
-| Posesión media % | 47 | 48 | 42 | 41 |
-| Córners a favor | 4,8 | 5,8 | 3,9 | 3,6 |
-| Córners en contra | 4,2 | 4,9 | 5,8 | 5,1 |
-| Córners a favor 1ª parte | 2,1 | 2,4 | 1,3 | 1,0 |
-| Córners a favor 2ª parte | 2,7 | 3,4 | 2,6 | 2,6 |
+| Tiros recibidos | 13,4 | 12,1 | 17,3 | 16,6 |
+| Tiros a puerta recibidos | 5,0 | 4,8 | 5,4 | 5,0 |
+| Posesión media % | 47 | 48 | 43 | 41 |
+| Córners a favor | 4,8 | 5,8 | 3,7 | 3,6 |
+| Córners en contra | 4,2 | 4,9 | 5,9 | 5,1 |
+| Córners a favor 1ª parte | 2,1 | 2,4 | 1,2 | 1,0 |
+| Córners a favor 2ª parte | 2,7 | 3,4 | 2,5 | 2,6 |
 | Córners totales del partido | 9,0 | 10,6 | 9,6 | 8,7 |
-| Córners totales 1ª parte | 3,9 | 4,9 | 3,4 | 3,1 |
-| Córners totales 2ª parte | 5,1 | 5,8 | 6,2 | 5,6 |
-| Más de 8,5 córners | 47% | 75% | 50% | 43% |
-| Más de 9,5 córners | 33% | 50% | 43% | 29% |
-| Más de 10,5 córners | 20% | 38% | 36% | 29% |
-| Faltas cometidas | 12,0 | 12,5 | 12,5 | 12,6 |
-| Faltas recibidas | 12,3 | 12,8 | 9,5 | 8,0 |
+| Córners totales 1ª parte | 3,9 | 4,9 | 3,5 | 3,1 |
+| Córners totales 2ª parte | 5,1 | 5,8 | 6,1 | 5,6 |
+| Más de 8,5 córners | 47% | 75% | 53% | 43% |
+| Más de 9,5 córners | 33% | 50% | 40% | 29% |
+| Más de 10,5 córners | 20% | 38% | 33% | 29% |
+| Faltas cometidas | 12,0 | 12,5 | 12,3 | 12,6 |
+| Faltas recibidas | 12,3 | 12,8 | 9,6 | 8,0 |
 | Amarillas propias | 2,0 | 1,9 | 1,5 | 1,0 |
 | Amarillas del rival | 1,7 | 1,8 | 1,2 | 0,6 |
 | Rojas / partido | 0,00 | 0,00 | 0,07 | 0,14 |
@@ -101,12 +101,12 @@ _Actualizadas: 29/11 21:32_
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Fiorentina | Recibe Fiorentina | Tarjetas Fiorentina | Goles Cagliari | Recibe Cagliari | Tarjetas Cagliari |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 3 | 3 | 1 | 2 | 1 |
+| 1-15' | 2 | 3 | 3 | 1 | 3 | 2 |
 | 16-30' | 2 | 5 | 4 | 5 | 3 | 0 |
 | 31-45' | 4 | 6 | 3 | 1 | 3 | 2 |
 | 46-60' | 7 | 6 | 6 | 2 | 3 | 4 |
 | 61-75' | 5 | 5 | 7 | 1 | 1 | 4 |
-| 76-90' | 4 | 5 | 7 | 2 | 7 | 13 |
+| 76-90' | 4 | 5 | 7 | 2 | 7 | 14 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -159,33 +159,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Cagliari
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | Serie A | Cagliari 0-1 AC Milan | casa | 2-7 | 13 (3) - 14 (4) | 2-1 |
 | 2026-11-21 | Serie A | Como 2-0 Cagliari | fuera | 3-3 | 6 (1) - 10 (6) | 0-0 |
 | 2026-11-07 | Serie A | Cagliari 1-0 Frosinone | casa | 3-13 | 14 (4) - 29 (9) | 3-3 |
 | 2026-11-01 | Serie A | Lazio 2-1 Cagliari | fuera | 2-2 | 9 (3) - 11 (4) | 2-1 |
 | 2026-10-27 | Serie A | AS Roma 4-2 Cagliari | fuera | 8-7 | 19 (8) - 20 (8) | 1-0 |
 | 2026-10-24 | Serie A | Cagliari 0-2 Bologna | casa | 1-6 | 4 (1) - 10 (5) | 3-1 |
-| 2026-10-19 | Serie A | Monza 4-0 Cagliari | fuera | 7-2 | 16 (5) - 14 (6) | 2-1 |
 
 ## Jugadores de Cagliari
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| A. Romano | M | 14 | 1184 | 1 | 0 | 16 | 1,1 | 8 | 0,6 | 20 | 11 | 0,8 | 0 | 0 |
-| E. Caprile | G | 13 | 1180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
-| M. Adopo | M | 14 | 1166 | 1 | 2 | 10 | 0,7 | 6 | 0,4 | 14 | 6 | 0,4 | 1 | 0 |
-| A. Obert | M | 13 | 1126 | 0 | 1 | 4 | 0,3 | 2 | 0,2 | 10 | 7 | 0,5 | 0 | 1 |
-| J. Rodríguez | D | 14 | 1120 | 0 | 0 | 7 | 0,5 | 2 | 0,1 | 15 | 6 | 0,4 | 2 | 0 |
-| Zé Pedro | D | 13 | 1066 | 0 | 0 | 5 | 0,4 | 0 | 0,0 | 11 | 2 | 0,2 | 3 | 0 |
-| A. Deiola | D | 14 | 981 | 1 | 0 | 9 | 0,6 | 1 | 0,1 | 11 | 4 | 0,3 | 3 | 0 |
-| P. Mendy | F | 14 | 927 | 2 | 2 | 21 | 1,5 | 8 | 0,6 | 25 | 13 | 0,9 | 0 | 0 |
-| D. Maldini | F | 14 | 867 | 5 | 0 | 15 | 1,1 | 6 | 0,4 | 9 | 16 | 1,1 | 1 | 0 |
-| H. Winks | M | 10 | 798 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 12 | 7 | 0,7 | 1 | 0 |
-| J. Fazzini | M | 10 | 561 | 0 | 1 | 8 | 0,8 | 1 | 0,1 | 7 | 7 | 0,7 | 3 | 0 |
-| R. Kofler | D | 8 | 442 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 1 | 3 | 0,4 | 0 | 0 |
-| A. Fadera | F | 11 | 390 | 0 | 2 | 8 | 0,7 | 2 | 0,2 | 9 | 13 | 1,2 | 1 | 0 |
+| E. Caprile | G | 14 | 1270 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| A. Romano | M | 15 | 1258 | 1 | 0 | 16 | 1,1 | 8 | 0,5 | 21 | 11 | 0,7 | 0 | 0 |
+| M. Adopo | M | 15 | 1256 | 1 | 2 | 10 | 0,7 | 6 | 0,4 | 14 | 6 | 0,4 | 1 | 0 |
+| A. Obert | M | 14 | 1216 | 0 | 1 | 6 | 0,4 | 2 | 0,1 | 10 | 8 | 0,6 | 0 | 1 |
+| J. Rodríguez | D | 15 | 1210 | 0 | 0 | 7 | 0,5 | 2 | 0,1 | 15 | 6 | 0,4 | 2 | 0 |
+| Zé Pedro | D | 14 | 1140 | 0 | 0 | 5 | 0,4 | 0 | 0,0 | 11 | 2 | 0,1 | 3 | 0 |
+| A. Deiola | M | 15 | 1034 | 1 | 0 | 11 | 0,7 | 1 | 0,1 | 12 | 5 | 0,3 | 3 | 0 |
+| P. Mendy | F | 15 | 1017 | 2 | 2 | 25 | 1,7 | 9 | 0,6 | 28 | 16 | 1,1 | 0 | 0 |
+| D. Maldini | F | 15 | 925 | 5 | 0 | 17 | 1,1 | 7 | 0,5 | 10 | 16 | 1,1 | 2 | 0 |
+| H. Winks | M | 11 | 888 | 0 | 0 | 4 | 0,4 | 3 | 0,3 | 12 | 8 | 0,7 | 1 | 0 |
+| J. Fazzini | M | 11 | 577 | 0 | 1 | 8 | 0,7 | 1 | 0,1 | 7 | 7 | 0,6 | 3 | 0 |
+| R. Kofler | D | 9 | 479 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 1 | 3 | 0,3 | 0 | 0 |
+| A. Fadera | M | 12 | 449 | 0 | 2 | 9 | 0,8 | 2 | 0,2 | 11 | 15 | 1,2 | 1 | 0 |
 | Y. Mina | D | 4 | 360 | 0 | 0 | 3 | 0,8 | 1 | 0,2 | 3 | 3 | 0,8 | 0 | 0 |
+| M&apos;Bala Nzola | F | 6 | 243 | 2 | 0 | 7 | 1,2 | 3 | 0,5 | 5 | 5 | 0,8 | 0 | 0 |
 | Y. Sugawara | M | 6 | 231 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 2 | 2 | 0,3 | 0 | 0 |
-| M&apos;Bala Nzola | F | 5 | 227 | 2 | 0 | 7 | 1,4 | 3 | 0,6 | 5 | 4 | 0,8 | 0 | 0 |
+| N. Grandu | M | 3 | 174 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 2 | 0,7 | 2 | 0 |
+| Y. Trepy | F | 6 | 166 | 0 | 0 | 7 | 1,2 | 3 | 0,5 | 3 | 2 | 0,3 | 0 | 0 |
 | Y. Massolin | M | 4 | 158 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 3 | 0,8 | 0 | 0 |
 | Kevin Carlos | F | 7 | 147 | 0 | 0 | 4 | 0,6 | 2 | 0,3 | 2 | 3 | 0,4 | 1 | 0 |
-| N. Grandu | M | 2 | 143 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 1,0 | 1 | 0 |
-| Y. Trepy | F | 5 | 134 | 0 | 0 | 6 | 1,2 | 3 | 0,6 | 3 | 2 | 0,4 | 0 | 0 |

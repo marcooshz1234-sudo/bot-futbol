@@ -1,10 +1,10 @@
 # Venezia – Sassuolo
 **Serie A** · Regular Season - 14 · 07/12/2026 18:30 (hora España) · Stadio Pierluigi Penzo
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
-_Actualizadas: 29/11 21:32_
+_Actualizadas: 01/12 02:58_
 
 - **1X2:** 1 **2.15**  ·  X **3.50**  ·  2 **3.10**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.28**  ·  X2 **1.67**
@@ -12,7 +12,7 @@ _Actualizadas: 29/11 21:32_
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.33**
-    - 2,5: más **1.67** · menos **2.20**
+    - 2,5: más **1.73** · menos **2.10**
     - 3,5: más **2.75** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
     - 5,5: más **10.00** · menos **1.06**

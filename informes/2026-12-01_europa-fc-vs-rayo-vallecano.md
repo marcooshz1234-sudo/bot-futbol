@@ -1,55 +1,56 @@
 # Europa Fc – Rayo Vallecano
 **Copa del Rey** · Round of 64 · 01/12/2026 21:00 (hora España) · Nou Sardenya Municipal Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
-_Actualizadas: 30/11 09:11_
+_Actualizadas: 01/12 02:56_
 
-- **1X2:** 1 **4.50**  ·  X **3.80**  ·  2 **1.57**
-- **Doble oportunidad:** 1X **2.20**  ·  12 **1.22**  ·  X2 **1.17**
-- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
+- **1X2:** 1 **4.20**  ·  X **3.90**  ·  2 **1.75**
+- **Doble oportunidad:** 1X **2.00**  ·  12 **1.25**  ·  X2 **1.22**
+- **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.22** · menos **4.00**
+    - 1,5: más **1.20** · menos **4.33**
     - 2,5: más **1.70** · menos **2.10**
-    - 3,5: más **2.75** · menos **1.40**
+    - 3,5: más **2.62** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
     - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.33** · menos **3.25**
+    - 0,5: más **1.30** · menos **3.40**
     - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.00** · menos **1.12**
 - **Goles del local:**
-    - 0,5: más **1.50** · menos **2.50**
-    - 1,5: más **3.50** · menos **1.28**
-    - 2,5: más **11.00** · menos **1.05**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
 - **Goles del visitante:**
-    - 0,5: más **1.12** · menos **6.00**
-    - 1,5: más **1.67** · menos **2.10**
-    - 2,5: más **3.00** · menos **1.36**
-    - 3,5: más **6.50** · menos **1.11**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **7.00** · menos **1.10**
 - **Córners más/menos:**
     - 9,5: más **1.73** · menos **2.00**
     - 10: más **1.98** · menos **1.82**
-- **1X2 descanso:** 1 **5.50**  ·  X **2.38**  ·  2 **2.10**
+- **Córners 1X2:** 1 **2.50**  ·  X **8.00**  ·  2 **1.67**
+- **1X2 descanso:** 1 **4.50**  ·  X **2.38**  ·  2 **2.30**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **1.91** · menos **1.80**
     - 2,5: más **4.00** · menos **1.22**
     - 3,5: más **10.00** · menos **1.06**
-- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
-- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
-- **To Win Either Half:** 1 **2.62**  ·  2 **1.36**
-- **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **2.50**
-- **Win Both Halves:** 1 **19.00**  ·  2 **4.33**
-- **Results/Both Teams Score:** Home/Yes **8.50**  ·  Draw/Yes **5.00**  ·  Away/Yes **3.40**  ·  Home/No **9.00**  ·  Draw/No **13.00**  ·  Away/No **2.75**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **2.60**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **2.50**  ·  2 **1.40**
+- **To Score In Both Halves By Teams:** 1 **5.00**  ·  2 **2.62**
+- **Win Both Halves:** 1 **17.00**  ·  2 **5.00**
+- **Results/Both Teams Score:** Home/Yes **7.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **3.40**  ·  Home/No **9.00**  ·  Draw/No **13.00**  ·  Away/No **3.25**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.75**
 - **Home Corners Over/Under:**
     - 4,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
     - 5,5: más **2.00** · menos **1.73**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.75**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.85**  ·  Menos de 4.5 **1.95**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.75**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.88**  ·  Menos de 4.5 **1.92**
 
 ## Estadísticas de equipo
 | | Europa Fc (total) | Europa Fc en casa | Rayo Vallecano (total) | Rayo Vallecano fuera |

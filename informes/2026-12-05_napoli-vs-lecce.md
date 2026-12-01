@@ -1,7 +1,7 @@
 # Napoli – Lecce
 **Serie A** · Regular Season - 14 · 05/12/2026 20:45 (hora España) · Stadio Diego Armando Maradona
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
 _Actualizadas: 30/11 09:13_
@@ -59,53 +59,53 @@ _Actualizadas: 30/11 09:13_
 ## Estadísticas de equipo
 | | Napoli (total) | Napoli en casa | Lecce (total) | Lecce fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 13 | 8 |
-| Forma (últimos 5) | EEVED | VEEVV | DEDDD | DEDVD |
-| Balance | 6V 5E 7D | 4V 2E 2D | 3V 1E 9D | 2V 1E 5D |
-| Goles a favor / partido | 1,50 | 1,75 | 0,92 | 0,88 |
-| Goles en contra / partido | 1,50 | 1,25 | 2,08 | 1,88 |
-| Goles a favor 1ª parte | 0,56 | 0,75 | 0,46 | 0,25 |
-| Goles a favor 2ª parte | 0,94 | 1,00 | 0,46 | 0,62 |
-| Goles en contra 1ª parte | 0,44 | 0,50 | 1,23 | 0,88 |
-| Goles en contra 2ª parte | 1,06 | 0,75 | 0,85 | 1,00 |
-| Más de 1,5 goles | 72% | 62% | 92% | 88% |
-| Más de 2,5 goles | 50% | 50% | 62% | 50% |
-| Más de 3,5 goles | 39% | 25% | 23% | 12% |
-| Ambos marcan | 56% | 50% | 38% | 25% |
-| Portería a cero | 28% | 38% | 15% | 25% |
-| Se queda sin marcar | 22% | 12% | 46% | 50% |
-| xG a favor | 1,58 | 1,76 | 1,27 | 1,37 |
+| Partidos analizados | 18 | 8 | 14 | 8 |
+| Forma (últimos 5) | EEVED | VEEVV | DDEDD | DEDVD |
+| Balance | 6V 5E 7D | 4V 2E 2D | 3V 1E 10D | 2V 1E 5D |
+| Goles a favor / partido | 1,50 | 1,75 | 0,93 | 0,88 |
+| Goles en contra / partido | 1,50 | 1,25 | 2,07 | 1,88 |
+| Goles a favor 1ª parte | 0,56 | 0,75 | 0,50 | 0,25 |
+| Goles a favor 2ª parte | 0,94 | 1,00 | 0,43 | 0,62 |
+| Goles en contra 1ª parte | 0,44 | 0,50 | 1,29 | 0,88 |
+| Goles en contra 2ª parte | 1,06 | 0,75 | 0,79 | 1,00 |
+| Más de 1,5 goles | 72% | 62% | 93% | 88% |
+| Más de 2,5 goles | 50% | 50% | 64% | 50% |
+| Más de 3,5 goles | 39% | 25% | 21% | 12% |
+| Ambos marcan | 56% | 50% | 43% | 25% |
+| Portería a cero | 28% | 38% | 14% | 25% |
+| Se queda sin marcar | 22% | 12% | 43% | 50% |
+| xG a favor | 1,58 | 1,76 | 1,30 | 1,37 |
 | xG en contra | 1,49 | 1,57 | 1,87 | 1,71 |
-| Tiros / partido | 14,8 | 15,0 | 12,4 | 11,8 |
-| Tiros a puerta / partido | 5,7 | 6,1 | 4,5 | 4,5 |
-| Tiros recibidos | 16,2 | 16,9 | 14,2 | 15,1 |
-| Tiros a puerta recibidos | 4,4 | 4,4 | 5,7 | 5,6 |
+| Tiros / partido | 14,8 | 15,0 | 12,9 | 11,8 |
+| Tiros a puerta / partido | 5,7 | 6,1 | 4,7 | 4,5 |
+| Tiros recibidos | 16,2 | 16,9 | 13,8 | 15,1 |
+| Tiros a puerta recibidos | 4,4 | 4,4 | 5,6 | 5,6 |
 | Posesión media % | 50 | 47 | 42 | 40 |
-| Córners a favor | 5,0 | 4,5 | 4,7 | 4,2 |
-| Córners en contra | 5,3 | 5,5 | 4,3 | 5,0 |
-| Córners a favor 1ª parte | 2,3 | 1,9 | 2,0 | 1,9 |
-| Córners a favor 2ª parte | 2,7 | 2,6 | 2,7 | 2,4 |
-| Córners totales del partido | 10,3 | 10,0 | 9,0 | 9,2 |
-| Córners totales 1ª parte | 5,1 | 4,6 | 3,8 | 4,2 |
+| Córners a favor | 5,0 | 4,5 | 5,1 | 4,2 |
+| Córners en contra | 5,3 | 5,5 | 4,1 | 5,0 |
+| Córners a favor 1ª parte | 2,3 | 1,9 | 2,3 | 1,9 |
+| Córners a favor 2ª parte | 2,7 | 2,6 | 2,8 | 2,4 |
+| Córners totales del partido | 10,3 | 10,0 | 9,2 | 9,2 |
+| Córners totales 1ª parte | 5,1 | 4,6 | 4,0 | 4,2 |
 | Córners totales 2ª parte | 5,3 | 5,4 | 5,2 | 5,0 |
-| Más de 8,5 córners | 78% | 75% | 62% | 62% |
-| Más de 9,5 córners | 67% | 62% | 46% | 50% |
-| Más de 10,5 córners | 39% | 38% | 31% | 38% |
-| Faltas cometidas | 9,6 | 10,2 | 13,5 | 13,2 |
+| Más de 8,5 córners | 78% | 75% | 64% | 62% |
+| Más de 9,5 córners | 67% | 62% | 50% | 50% |
+| Más de 10,5 córners | 39% | 38% | 36% | 38% |
+| Faltas cometidas | 9,6 | 10,2 | 13,4 | 13,2 |
 | Faltas recibidas | 9,1 | 9,1 | 10,0 | 10,0 |
-| Amarillas propias | 1,4 | 1,8 | 1,8 | 1,9 |
+| Amarillas propias | 1,4 | 1,8 | 1,9 | 1,9 |
 | Amarillas del rival | 1,6 | 1,0 | 0,7 | 0,6 |
-| Rojas / partido | 0,11 | 0,00 | 0,08 | 0,00 |
+| Rojas / partido | 0,11 | 0,00 | 0,07 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Napoli | Recibe Napoli | Tarjetas Napoli | Goles Lecce | Recibe Lecce | Tarjetas Lecce |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 1 | 2 | 3 | 4 | 2 |
+| 1-15' | 3 | 1 | 2 | 4 | 6 | 2 |
 | 16-30' | 4 | 5 | 1 | 1 | 9 | 0 |
 | 31-45' | 3 | 2 | 7 | 2 | 3 | 7 |
 | 46-60' | 6 | 3 | 5 | 1 | 2 | 5 |
-| 61-75' | 5 | 7 | 4 | 2 | 6 | 2 |
-| 76-90' | 6 | 9 | 11 | 3 | 3 | 10 |
+| 61-75' | 5 | 7 | 4 | 2 | 6 | 4 |
+| 76-90' | 6 | 9 | 11 | 3 | 3 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -157,31 +157,31 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Lecce
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | Serie A | Lecce 1-2 Atalanta | casa | 10-2 | 20 (8) - 8 (4) | 3-1 |
 | 2026-11-21 | Serie A | Lazio 3-0 Lecce | fuera | 3-9 | 10 (2) - 10 (6) | 2-1 |
 | 2026-11-07 | Serie A | Torino 1-1 Lecce | fuera | 5-4 | 6 (2) - 10 (3) | 2-0 |
 | 2026-11-01 | Serie A | Lecce 1-2 Genoa | casa | 6-3 | 18 (7) - 13 (3) | 2-1 |
 | 2026-10-29 | Serie A | Frosinone 5-1 Lecce | fuera | 3-10 | 15 (6) - 26 (9) | 3-0 |
 | 2026-10-25 | Serie A | Lecce 0-2 Juventus | casa | 5-3 | 16 (4) - 8 (2) | 1-0 |
-| 2026-10-18 | Serie A | Udinese 0-3 Lecce | fuera | 4-1 | 17 (11) - 14 (2) | 0-1 |
 
 ## Jugadores de Lecce
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Danilo Veiga | D | 13 | 1170 | 0 | 2 | 1 | 0,1 | 0 | 0,0 | 15 | 17 | 1,3 | 4 | 0 |
-| W. Falcone | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 1 | 0 |
-| A. Gallo | D | 12 | 1035 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 1 | 0 | 0,0 | 0 | 0 |
+| W. Falcone | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
+| Danilo Veiga | D | 14 | 1260 | 0 | 2 | 2 | 0,1 | 0 | 0,0 | 16 | 19 | 1,4 | 5 | 0 |
+| A. Gallo | D | 13 | 1125 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 1 | 0 | 0,0 | 0 | 0 |
 | Tiago Gabriel | D | 12 | 931 | 2 | 1 | 10 | 0,8 | 2 | 0,2 | 11 | 12 | 1,0 | 1 | 0 |
-| O. Ngom | M | 13 | 860 | 0 | 0 | 9 | 0,7 | 4 | 0,3 | 18 | 5 | 0,4 | 2 | 0 |
-| Y. Maleh | M | 13 | 842 | 1 | 0 | 11 | 0,8 | 2 | 0,2 | 12 | 10 | 0,8 | 2 | 0 |
-| J. Siebert | D | 12 | 800 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 15 | 5 | 0,4 | 4 | 0 |
-| L. Coulibaly | M | 10 | 773 | 2 | 2 | 7 | 0,7 | 4 | 0,4 | 8 | 16 | 1,6 | 1 | 0 |
-| Kialonda Gaspar | D | 8 | 696 | 1 | 0 | 5 | 0,6 | 4 | 0,5 | 9 | 6 | 0,8 | 3 | 1 |
-| K. N’Dri | F | 13 | 693 | 2 | 0 | 19 | 1,5 | 10 | 0,8 | 12 | 16 | 1,2 | 1 | 0 |
-| A. Ahmed Fatah | F | 11 | 545 | 1 | 0 | 11 | 1,0 | 4 | 0,4 | 9 | 9 | 0,8 | 1 | 0 |
+| O. Ngom | M | 14 | 922 | 0 | 0 | 9 | 0,6 | 4 | 0,3 | 19 | 5 | 0,4 | 2 | 0 |
+| J. Siebert | D | 13 | 890 | 1 | 0 | 7 | 0,5 | 1 | 0,1 | 16 | 5 | 0,4 | 4 | 0 |
+| Y. Maleh | M | 14 | 870 | 1 | 0 | 11 | 0,8 | 2 | 0,1 | 13 | 11 | 0,8 | 2 | 0 |
+| L. Coulibaly | M | 11 | 863 | 2 | 2 | 9 | 0,8 | 6 | 0,5 | 8 | 20 | 1,8 | 1 | 0 |
+| Kialonda Gaspar | D | 9 | 786 | 1 | 0 | 7 | 0,8 | 5 | 0,6 | 10 | 7 | 0,8 | 4 | 1 |
+| K. N’Dri | F | 14 | 751 | 2 | 0 | 21 | 1,5 | 12 | 0,9 | 14 | 16 | 1,1 | 1 | 0 |
+| A. Ahmed Fatah | M | 12 | 577 | 1 | 0 | 12 | 1,0 | 5 | 0,4 | 10 | 9 | 0,8 | 1 | 0 |
+| W. Geubbels | F | 9 | 548 | 0 | 0 | 20 | 2,2 | 7 | 0,8 | 10 | 2 | 0,2 | 0 | 0 |
 | Santiago Pierotti | F | 8 | 527 | 0 | 0 | 3 | 0,4 | 2 | 0,2 | 11 | 1 | 0,1 | 0 | 0 |
-| N. Štulić | F | 11 | 494 | 0 | 0 | 11 | 1,0 | 4 | 0,4 | 9 | 4 | 0,4 | 0 | 0 |
-| W. Geubbels | F | 8 | 458 | 0 | 0 | 17 | 2,1 | 7 | 0,9 | 10 | 2 | 0,2 | 0 | 0 |
-| Joël Monteiro | F | 9 | 432 | 1 | 0 | 8 | 0,9 | 4 | 0,4 | 8 | 1 | 0,1 | 0 | 0 |
+| N. Štulić | F | 12 | 514 | 0 | 0 | 11 | 0,9 | 4 | 0,3 | 10 | 4 | 0,3 | 0 | 0 |
+| Joël Monteiro | F | 10 | 502 | 1 | 0 | 9 | 0,9 | 4 | 0,4 | 12 | 1 | 0,1 | 1 | 0 |
 | M. Kaba | M | 9 | 304 | 0 | 0 | 5 | 0,6 | 1 | 0,1 | 4 | 4 | 0,4 | 1 | 0 |
 | Paco Esteban | F | 9 | 277 | 0 | 0 | 8 | 0,9 | 3 | 0,3 | 8 | 7 | 0,8 | 1 | 0 |
 | Ivan Ilić | M | 5 | 256 | 0 | 2 | 2 | 0,4 | 0 | 0,0 | 3 | 1 | 0,2 | 2 | 0 |

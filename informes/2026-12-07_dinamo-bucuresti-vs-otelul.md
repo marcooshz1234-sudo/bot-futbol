@@ -1,7 +1,7 @@
 # Dinamo Bucuresti – Oţelul
 **Liga I** · Regular Season - 18 · 07/12/2026 19:00 (hora España) · Arena Nationala
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,40 +9,40 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Dinamo Bucuresti (total) | Dinamo Bucuresti en casa | Oţelul (total) | Oţelul fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 8 | 17 | 8 |
-| Forma (últimos 5) | DDVEV | DVVVV | VDEED | DEDDD |
-| Balance | 10V 3E 3D | 7V 0E 1D | 3V 7E 7D | 0V 3E 5D |
-| Goles a favor / partido | 2,00 | 2,62 | 1,18 | 1,25 |
-| Goles en contra / partido | 0,75 | 0,50 | 1,53 | 2,12 |
-| Goles a favor 1ª parte | 0,88 | 1,00 | 0,41 | 0,50 |
+| Partidos analizados | 17 | 8 | 17 | 8 |
+| Forma (últimos 5) | DDDVE | DVVVV | VDEED | DEDDD |
+| Balance | 10V 3E 4D | 7V 0E 1D | 3V 7E 7D | 0V 3E 5D |
+| Goles a favor / partido | 1,94 | 2,62 | 1,18 | 1,25 |
+| Goles en contra / partido | 0,88 | 0,50 | 1,53 | 2,12 |
+| Goles a favor 1ª parte | 0,82 | 1,00 | 0,41 | 0,50 |
 | Goles a favor 2ª parte | 1,12 | 1,62 | 0,76 | 0,75 |
-| Goles en contra 1ª parte | 0,38 | 0,12 | 0,65 | 1,12 |
-| Goles en contra 2ª parte | 0,38 | 0,38 | 0,88 | 1,00 |
-| Más de 1,5 goles | 81% | 88% | 71% | 75% |
-| Más de 2,5 goles | 50% | 62% | 41% | 62% |
-| Más de 3,5 goles | 31% | 38% | 29% | 50% |
-| Ambos marcan | 50% | 38% | 65% | 62% |
-| Portería a cero | 38% | 50% | 12% | 0% |
+| Goles en contra 1ª parte | 0,47 | 0,12 | 0,65 | 1,12 |
+| Goles en contra 2ª parte | 0,41 | 0,38 | 0,88 | 1,00 |
+| Más de 1,5 goles | 82% | 88% | 71% | 75% |
+| Más de 2,5 goles | 53% | 62% | 41% | 62% |
+| Más de 3,5 goles | 35% | 38% | 29% | 50% |
+| Ambos marcan | 53% | 38% | 65% | 62% |
+| Portería a cero | 35% | 50% | 12% | 0% |
 | Se queda sin marcar | 12% | 12% | 24% | 38% |
 | xG a favor | 2,22 | 2,86 | 1,51 | 0,77 |
 | xG en contra | 0,86 | 0,67 | 1,68 | 1,86 |
-| Tiros / partido | 18,8 | 19,1 | 13,8 | 10,9 |
-| Tiros a puerta / partido | 5,6 | 6,4 | 4,4 | 3,4 |
+| Tiros / partido | 18,5 | 19,1 | 13,8 | 10,9 |
+| Tiros a puerta / partido | 5,4 | 6,4 | 4,4 | 3,4 |
 | Tiros recibidos | 9,9 | 9,8 | 13,6 | 14,2 |
-| Tiros a puerta recibidos | 3,6 | 3,5 | 4,2 | 4,5 |
+| Tiros a puerta recibidos | 3,7 | 3,5 | 4,2 | 4,5 |
 | Posesión media % | 58 | 54 | 53 | 51 |
-| Córners a favor | 6,2 | 6,6 | 4,7 | 4,2 |
-| Córners en contra | 3,5 | 3,1 | 4,5 | 4,8 |
-| Córners a favor 1ª parte | 3,1 | 3,1 | 1,9 | 1,2 |
+| Córners a favor | 6,1 | 6,6 | 4,7 | 4,2 |
+| Córners en contra | 3,4 | 3,1 | 4,5 | 4,8 |
+| Córners a favor 1ª parte | 2,9 | 3,1 | 1,9 | 1,2 |
 | Córners a favor 2ª parte | 3,2 | 3,5 | 2,8 | 3,0 |
-| Córners totales del partido | 9,8 | 9,8 | 9,2 | 9,0 |
-| Córners totales 1ª parte | 4,9 | 4,6 | 4,8 | 3,8 |
+| Córners totales del partido | 9,5 | 9,8 | 9,2 | 9,0 |
+| Córners totales 1ª parte | 4,7 | 4,6 | 4,8 | 3,8 |
 | Córners totales 2ª parte | 4,8 | 5,1 | 4,4 | 5,2 |
-| Más de 8,5 córners | 81% | 88% | 71% | 75% |
-| Más de 9,5 córners | 44% | 38% | 35% | 25% |
-| Más de 10,5 córners | 38% | 38% | 29% | 25% |
-| Faltas cometidas | 11,0 | 11,4 | 11,9 | 14,2 |
-| Faltas recibidas | 11,1 | 9,5 | 13,3 | 12,1 |
+| Más de 8,5 córners | 76% | 88% | 71% | 75% |
+| Más de 9,5 córners | 41% | 38% | 35% | 25% |
+| Más de 10,5 córners | 35% | 38% | 29% | 25% |
+| Faltas cometidas | 10,9 | 11,4 | 11,9 | 14,2 |
+| Faltas recibidas | 11,4 | 9,5 | 13,3 | 12,1 |
 | Amarillas propias | 2,6 | 3,0 | 2,2 | 2,6 |
 | Amarillas del rival | 2,5 | 2,5 | 2,6 | 2,2 |
 | Rojas / partido | 0,12 | 0,25 | 0,29 | 0,50 |
@@ -50,12 +50,12 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Dinamo Bucuresti | Recibe Dinamo Bucuresti | Tarjetas Dinamo Bucuresti | Goles Oţelul | Recibe Oţelul | Tarjetas Oţelul |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 2 | 2 | 2 | 3 | 3 |
-| 16-30' | 3 | 1 | 3 | 3 | 3 | 5 |
+| 1-15' | 2 | 3 | 3 | 2 | 3 | 3 |
+| 16-30' | 3 | 2 | 3 | 3 | 3 | 5 |
 | 31-45' | 9 | 3 | 9 | 2 | 5 | 7 |
-| 46-60' | 4 | 1 | 6 | 3 | 4 | 5 |
-| 61-75' | 4 | 2 | 12 | 5 | 6 | 8 |
-| 76-90' | 10 | 3 | 12 | 5 | 5 | 15 |
+| 46-60' | 4 | 2 | 6 | 3 | 4 | 5 |
+| 61-75' | 4 | 2 | 13 | 5 | 6 | 8 |
+| 76-90' | 11 | 3 | 12 | 5 | 5 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -73,35 +73,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Dinamo Bucuresti
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | Liga I | Universitatea Craiova 3-1 Dinamo Bucuresti | fuera | 4-1 | 14 (2) - 10 (6) | 2-2 |
 | 2026-11-21 | Liga I | Dinamo Bucuresti 0-1 Petrolul Ploiesti | casa | 10-1 | 19 (2) - 8 (3) | 4-2 |
 | 2026-11-06 | Liga I | Arges Pitesti 2-1 Dinamo Bucuresti | fuera | 7-6 | 20 (5) - 8 (3) | 1-5 |
 | 2026-11-01 | Liga I | Dinamo Bucuresti 2-0 Uta Arad | casa | 7-2 | 17 (4) - 13 (4) | 2-3 |
 | 2026-10-25 | Liga I | CFR 1907 Cluj 2-2 Dinamo Bucuresti | fuera | 9-4 | 24 (7) - 10 (4) | 4-4 |
 | 2026-10-16 | Liga I | Dinamo Bucuresti 2-0 FC Botosani | casa | 7-4 | 24 (7) - 7 (2) | 3-4 |
-| 2026-10-09 | Liga I | Sepsi OSK Sfantu Gheorghe 0-2 Dinamo Bucuresti | fuera | 8-3 | 15 (6) - 14 (4) | 1-3 |
 
 ## Jugadores de Dinamo Bucuresti
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Alaa Bellaarouch | G | 16 | 1444 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 3 | 0 |
-| Raul Opruț | D | 16 | 1433 | 0 | 0 | 9 | 0,6 | 1 | 0,1 | 14 | 13 | 0,8 | 3 | 0 |
-| Alberto Soro | M | 16 | 1383 | 4 | 4 | 21 | 1,3 | 9 | 0,6 | 12 | 17 | 1,1 | 3 | 0 |
-| Nikita Stoinov | D | 15 | 1354 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 6 | 14 | 0,9 | 1 | 0 |
-| Martín Pascual | D | 15 | 1323 | 5 | 0 | 19 | 1,3 | 8 | 0,5 | 23 | 16 | 1,1 | 4 | 0 |
-| Cătălin Cîrjan | M | 15 | 1299 | 4 | 2 | 26 | 1,7 | 10 | 0,7 | 21 | 9 | 0,6 | 4 | 1 |
-| Danny Armstrong | M | 16 | 1272 | 6 | 10 | 35 | 2,2 | 18 | 1,1 | 8 | 22 | 1,4 | 3 | 0 |
+| Raul Opruț | D | 17 | 1523 | 0 | 0 | 9 | 0,5 | 1 | 0,1 | 15 | 13 | 0,8 | 4 | 0 |
+| Alaa Bellaarouch | G | 17 | 1507 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 3 | 0 |
+| Alberto Soro | M | 17 | 1473 | 4 | 4 | 21 | 1,2 | 9 | 0,5 | 12 | 18 | 1,1 | 3 | 0 |
+| Nikita Stoinov | D | 16 | 1444 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 6 | 15 | 0,9 | 1 | 0 |
+| Martín Pascual | D | 16 | 1413 | 5 | 0 | 20 | 1,2 | 8 | 0,5 | 25 | 16 | 1,0 | 4 | 0 |
+| Cătălin Cîrjan | M | 16 | 1389 | 4 | 2 | 26 | 1,6 | 10 | 0,6 | 21 | 9 | 0,6 | 4 | 1 |
+| Danny Armstrong | M | 17 | 1317 | 6 | 10 | 35 | 2,1 | 18 | 1,1 | 10 | 23 | 1,4 | 4 | 0 |
+| Andrei Mărginean | M | 15 | 1285 | 1 | 0 | 21 | 1,4 | 4 | 0,3 | 21 | 9 | 0,6 | 3 | 0 |
 | David Irimia | D | 15 | 1226 | 0 | 1 | 4 | 0,3 | 1 | 0,1 | 20 | 10 | 0,7 | 3 | 0 |
-| Andrei Mărginean | M | 14 | 1195 | 1 | 0 | 20 | 1,4 | 3 | 0,2 | 21 | 9 | 0,6 | 3 | 0 |
-| Mamoudou Karamoko | F | 13 | 768 | 2 | 2 | 26 | 2,0 | 11 | 0,8 | 5 | 17 | 1,3 | 0 | 0 |
-| Dean Zandbergen | F | 9 | 695 | 2 | 1 | 22 | 2,4 | 9 | 1,0 | 14 | 4 | 0,4 | 1 | 0 |
-| Alexandru Musi | M | 10 | 524 | 2 | 0 | 14 | 1,4 | 5 | 0,5 | 7 | 8 | 0,8 | 3 | 1 |
+| Mamoudou Karamoko | F | 14 | 832 | 2 | 2 | 27 | 1,9 | 11 | 0,8 | 5 | 20 | 1,4 | 0 | 0 |
+| Dean Zandbergen | F | 10 | 721 | 3 | 1 | 24 | 2,4 | 10 | 1,0 | 14 | 5 | 0,5 | 1 | 0 |
+| Alexandru Musi | F | 11 | 588 | 2 | 0 | 15 | 1,4 | 5 | 0,5 | 8 | 9 | 0,8 | 3 | 1 |
+| Diogo Pinto | M | 10 | 398 | 2 | 0 | 9 | 0,9 | 4 | 0,4 | 3 | 6 | 0,6 | 1 | 0 |
 | Alexandru Pop | M | 8 | 380 | 1 | 1 | 6 | 0,8 | 5 | 0,6 | 5 | 7 | 0,9 | 0 | 0 |
-| Diogo Pinto | M | 9 | 372 | 2 | 0 | 8 | 0,9 | 4 | 0,4 | 3 | 4 | 0,4 | 1 | 0 |
 | Matthias Verreth | M | 9 | 334 | 0 | 0 | 5 | 0,6 | 2 | 0,2 | 2 | 1 | 0,1 | 0 | 0 |
-| Oliver Hintsa | F | 12 | 243 | 1 | 3 | 2 | 0,2 | 1 | 0,1 | 3 | 4 | 0,3 | 1 | 0 |
+| Oliver Hintsa | F | 13 | 288 | 1 | 3 | 4 | 0,3 | 1 | 0,1 | 4 | 4 | 0,3 | 1 | 0 |
+| Ianis Tarbă | F | 13 | 184 | 0 | 3 | 7 | 0,5 | 1 | 0,1 | 6 | 8 | 0,6 | 2 | 0 |
+| Darío Benavides | D | 10 | 177 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 6 | 0,6 | 0 | 0 |
 | Imran Fetai | D | 4 | 176 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 1 | 0 |
-| Ianis Tarbă | F | 12 | 158 | 0 | 2 | 6 | 0,5 | 1 | 0,1 | 5 | 7 | 0,6 | 2 | 0 |
-| Darío Benavides | D | 9 | 113 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
 | Adrian Mazilu | F | 6 | 91 | 1 | 0 | 3 | 0,5 | 2 | 0,3 | 4 | 0 | 0,0 | 2 | 0 |
 
 ## Últimos partidos de Oţelul

@@ -19413,23 +19413,6 @@
     ]
   },
   {
-    "id": "2026-11-30-combi-tres",
-    "fecha": "2026-11-30T13:30",
-    "texto": "Vamos con la combi del lunes familia 🔥\n\n🇮🇹 Lecce marca\n🇮🇹 Cagliari ve más de 1,5 tarjetas\n\n📈 Cuota @2,45",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550212|Total - Home|Over 0.5",
-      "1550208|Home Team Total Cards|Over 1.5"
-    ],
-    "cuotas": [
-      1.36,
-      1.8
-    ],
-    "solo_redes": true
-  },
-  {
     "id": "2026-11-30-loca-th-1730-x500",
     "fecha": "2026-11-30T17:30",
     "texto": "🤑 LA LOCURA DE x661 🤑\n\n🇮🇹 Lecce–Atalanta 18:30\n🏳️ Lecce más córners\n🇮🇹 Cagliari–AC Milan 20:45\n📈 Cagliari marca en las dos partes\n🇪🇸 Espanyol–Getafe 21:00\n🏳️ Getafe más de 4,5 córners · ⚡ Gana el Getafe\n🇵🇹 Benfica–Famalicao 21:15\n🤝 Famalicao o empate\n\n🎯 CUOTA 661 aprox. 💎 10€ → 6.607€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
@@ -19495,39 +19478,206 @@
     "cuotas_revisadas": "2026-11-30T16:27"
   },
   {
-    "id": "2026-11-30-estrella-1550208",
-    "fecha": "2026-11-30T20:10",
-    "texto": "Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐\n\nVamos con la combi del partido estrella (20:45) 🔥\n\n🍀 Paul Mendy comete 2+ faltas\n🍀 Alessandro Romano: 1+ tiros\n🍀 Cagliari marca\n🍀 Cagliari hace más de 2,5 córners\n\n📈 Cuota @4,18 aprox.\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
+    "id": "2026-12-01-loca-th-noche-2100-x100",
+    "fecha": "2026-11-30T21:00",
+    "texto": "🤑💸 LA CENTENARIA x90,97 🤑💸\n\n🇩🇪 Holstein Kiel–1. FC Köln 18:00\n✅ 🚀 Said El Mala marca\n🇪🇸 Albacete–Las Palmas 20:00\n✅ 👑 Albacete gana una parte · ✅ 🚩 Albacete más córners\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n✅ ⚔️ Ambos marcan · ✅ 💨 Julio Enciso: 3+ tiros\n🇮🇹 Inter–Genoa 21:00\n✅ 👑 Genoa gana una parte\n\n🎯 CUOTA 90,97 aprox. 💎 10€ → 910€\n💚 ¡A POR EL VERDE! 💚",
     "sel": [
-      "1550208|Player Fouls Committed|Paul Mendy - 2",
-      "1550208|Home Player Shots|Alessandro Romano - 1",
-      "1550208|Total - Home|Over 0.5",
-      "1550208|Home Corners Over/Under|Over 2.5"
+      "1648356|Anytime Goal Scorer|Said El Mala",
+      "1651656|To Win Either Half|Home",
+      "1651656|Corners 1x2|Home",
+      "1557491|Both Teams Score|Yes",
+      "1557491|Away Player Shots|Julio Enciso - 3",
+      "1639884|To Win Either Half|Away"
     ],
     "cuotas": [
-      1.4,
-      1.44,
-      1.5,
-      1.57
+      2.3,
+      1.57,
+      1.73,
+      1.53,
+      1.67,
+      4.5
     ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Cagliari",
-      "visitante": "AC Milan",
-      "id_l": 490,
-      "id_v": 489,
-      "logo_l": "https://media.api-sports.io/football/teams/490.png",
-      "logo_v": "https://media.api-sports.io/football/teams/489.png",
-      "fecha": "2026-11-30T20:45",
-      "liga": "Serie A"
-    },
+    "origen": "threads_locas",
+    "cuota_bet365": 90.97,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-11-30T20:04"
+  },
+  {
+    "id": "2026-12-01-loca-th-noche-2130-x50",
+    "fecha": "2026-11-30T21:30",
+    "texto": "🎰 LA DE x106 🎰\n\n🇩🇪 Holstein Kiel–1. FC Köln 18:00\n💥 Said El Mala marca\n🇪🇸 Albacete–Las Palmas 20:00\n👑 Las Palmas gana una parte · 📐 Las Palmas más de 4,5 córners\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n🔁 Ambos marcan · 🎯 Julio Enciso: 3+ tiros\n🇮🇹 Inter–Genoa 21:00\n👑 Genoa gana una parte\n\n🎯 CUOTA 106 aprox. 💎 10€ → 1.062€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1648356|Anytime Goal Scorer|Said El Mala",
+      "1651656|To Win Either Half|Away",
+      "1651656|Away Corners Over/Under|Over 4.5",
+      "1557491|Both Teams Score|Yes",
+      "1557491|Away Player Shots|Julio Enciso - 3",
+      "1639884|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      2.3,
+      2.0,
+      1.91,
+      1.53,
+      1.67,
+      4.5
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 106.0,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-11-30T20:04"
+  },
+  {
+    "id": "2026-12-01-loca-th-noche-2200-x500",
+    "fecha": "2026-11-30T22:00",
+    "texto": "🧨 COMBI x1.310 🧨\n\n🇩🇪 Holstein Kiel–1. FC Köln 18:00\n✅ 🎯 Said El Mala marca\n🇪🇸 Albacete–Las Palmas 20:00\n✅ 👑 Las Palmas gana una parte · ✅ 🎯 Albacete marca 2+\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n✅ 🎳 Julio Enciso: 4+ tiros · ✅ 🌋 +1,5 goles en la 2ª parte del Coventry–Ipswich · ✅ 🎯 Ipswich marca 2+\n🇮🇹 Inter–Genoa 21:00\n✅ 🎳 Milutin Osmajic: 2+ tiros · ✅ 🎯 Genoa marca 2+\n\n🎯 CUOTA 1.310 aprox. 💎 10€ → 13.096€\n✅ 🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1648356|Anytime Goal Scorer|Said El Mala",
+      "1651656|To Win Either Half|Away",
+      "1651656|Total - Home|Over 1.5",
+      "1557491|Away Player Shots|Julio Enciso - 4",
+      "1557491|Goals Over/Under - Second Half|Over 1.5",
+      "1557491|Total - Away|Over 1.5",
+      "1639884|Away Player Shots|Milutin Osmajic - 2",
+      "1639884|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      2.3,
+      2.0,
+      1.91,
+      2.62,
+      1.83,
+      2.25,
+      1.83,
+      5.5
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 1310.0,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-11-30T20:31"
+  },
+  {
+    "id": "2026-12-01-loca-th-noche-2230-reto",
+    "fecha": "2026-11-30T22:30",
+    "texto": "💶 RETO: DE 1€ A 5.901€ 💶\n\n🇪🇸 Albacete–Las Palmas 20:00\n🥅 Albacete marca 2+ · 💪 Gana el Las Palmas\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n💪 Gana el Coventry · 🥅 Ipswich marca 2+ · 🥅 Jack Rudoni marca\n🇮🇹 Inter–Genoa 21:00\n💨 Milutin Osmajic: 2+ tiros · 🚩 Genoa más de 2,5 córners · 🥅 Genoa marca 2+\n\n🎯 CUOTA 5.901 aprox. 💎 1€ → 5.901€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1651656|Total - Home|Over 1.5",
+      "1651656|Match Winner|Away",
+      "1557491|Match Winner|Home",
+      "1557491|Total - Away|Over 1.5",
+      "1557491|Anytime Goal Scorer|Jack Rudoni",
+      "1639884|Away Player Shots|Milutin Osmajic - 2",
+      "1639884|Away Corners Over/Under|Over 2.5",
+      "1639884|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.83,
+      3.5,
+      2.38,
+      2.25,
+      3.6,
+      1.83,
+      2.0,
+      5.5
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 5901.0,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-11-30T22:13"
+  },
+  {
+    "id": "2026-12-01-loca-th-noche-2300-x100",
+    "fecha": "2026-11-30T23:00",
+    "texto": "🧨 COMBI POR 162 🧨\n\n🇪🇸 Albacete–Las Palmas 20:00\n✅ 🚩 Albacete más de 5,5 córners · ✅ 👑 Albacete gana una parte\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n✅ 🌋 +1,5 goles en la 2ª parte del Coventry–Ipswich · ✅ 👑 Gana el Coventry\n🇮🇹 Inter–Genoa 21:00\n✅ 💨 Milutin Osmajic: 2+ tiros · ✅ 👑 Genoa gana una parte\n\n🎯 CUOTA 162 aprox. 💎 10€ → 1.619€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1651656|Home Corners Over/Under|Over 5.5",
+      "1651656|To Win Either Half|Home",
+      "1557491|Goals Over/Under - Second Half|Over 1.5",
+      "1557491|Match Winner|Home",
+      "1639884|Away Player Shots|Milutin Osmajic - 2",
+      "1639884|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      2.0,
+      1.57,
+      1.83,
+      2.38,
+      1.83,
+      4.5
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 162.0,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-11-30T21:31"
+  },
+  {
+    "id": "2026-12-01-loca-th-noche-2330-escudos",
+    "fecha": "2026-11-30T23:30",
+    "texto": "🔥 COMBI COVENTRY – IPSWICH 🔥\n\n⭐ Coventry vs Ipswich · 21:00\n\n⚔️ Ambos marcan\n🏹 Julio Enciso: 3+ tiros\n💣 +1,5 goles en la 2ª parte del Coventry–Ipswich\n\n🎯 CUOTA 4,02 aprox. 💎 10€ → 40,20€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1557491|Both Teams Score|Yes",
+      "1557491|Away Player Shots|Julio Enciso - 3",
+      "1557491|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.57,
+      1.67,
+      1.83
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 4.02,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
     "solo_redes": true,
-    "cuota_total": 4.06,
+    "tarjeta": {
+      "local": "Coventry",
+      "visitante": "Ipswich",
+      "id_l": 1346,
+      "id_v": 57,
+      "logo_l": "https://media.api-sports.io/football/teams/1346.png",
+      "logo_v": "https://media.api-sports.io/football/teams/57.png",
+      "fecha": "2026-12-01T21:00",
+      "liga": "Premier League"
+    },
+    "cuota_total": 4.02,
     "cuota_calculada": true,
-    "cuotas_revisadas": "2026-11-30T19:13"
+    "cuotas_revisadas": "2026-11-30T23:18"
   },
   {
     "id": "2026-12-01-ganadores-copa",
@@ -19632,6 +19782,36 @@
     "cuotas_revisadas": "2026-11-30T22:32"
   },
   {
+    "id": "2026-12-01-loca-th-0030-x100",
+    "fecha": "2026-12-01T00:30",
+    "texto": "🎰 COMBI POR 118 🎰\n\n🇪🇸 Albacete–Las Palmas 20:00\n✅ 📐 Albacete más córners · ✅ 👑 Albacete gana una parte\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n✅ 🔫 Julio Enciso: 4+ tiros · ✅ 👑 Gana el Coventry\n🇮🇹 Inter–Genoa 21:00\n✅ 💥 Genoa marca 2+\n\n🎯 CUOTA 118 aprox. 💎 10€ → 1.177€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1651656|Corners 1x2|Home",
+      "1651656|To Win Either Half|Home",
+      "1557491|Away Player Shots|Julio Enciso - 4",
+      "1557491|Match Winner|Home",
+      "1639884|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.73,
+      1.57,
+      2.62,
+      2.38,
+      5.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 118.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-01T00:09"
+  },
+  {
     "id": "2026-12-01-ganadores-resto",
     "fecha": "2026-12-01T01:00",
     "texto": "🏆 PARTIDOS DE HOY - GANADORES\n\n1. 🇩🇪 Stuttgart - Win\n2. 🇩🇪 Bayern - Win\n3. 🇩🇪 Borussia Mönchengladbach - Win\n4. 🇮🇹 Inter - Win\n\n🍀 ¿TODO VERDE HOY? 👀💚",
@@ -19694,87 +19874,323 @@
     "cuotas_revisadas": "2026-11-30T23:34"
   },
   {
+    "id": "2026-12-01-loca-th-0200-x50",
+    "fecha": "2026-12-01T02:00",
+    "texto": "💰🚀 LA DE x53,12 💰🚀\n\n🇪🇸 Albacete–Las Palmas 20:00\n📐 Albacete más de 5,5 córners · 🦁 Las Palmas gana una parte\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n🚀 Ipswich marca 2+ · 🚀 Jack Rudoni marca\n🇮🇹 Inter–Genoa 21:00\n📐 Genoa más de 2,5 córners\n\n🎯 CUOTA 53,12 aprox. 💎 10€ → 531€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1651656|Home Corners Over/Under|Over 5.5",
+      "1651656|To Win Either Half|Away",
+      "1557491|Total - Away|Over 1.5",
+      "1557491|Anytime Goal Scorer|Jack Rudoni",
+      "1639884|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      2.0,
+      2.1,
+      2.25,
+      3.6,
+      2.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 53.12,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-01T01:18"
+  },
+  {
+    "id": "2026-12-01-loca-th-0400-x100",
+    "fecha": "2026-12-01T04:00",
+    "texto": "🤑💸 COMBI POR 102 🤑💸\n\n🇪🇸 Albacete–Las Palmas 20:00\n📐 Albacete más córners · 🦁 Gana el Las Palmas\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n📈 Coventry marca en las dos partes · ⚽ Jack Rudoni marca\n🇮🇹 Inter–Genoa 21:00\n📐 Genoa más de 2,5 córners\n\n🎯 CUOTA 102 aprox. 💎 10€ → 1.016€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1651656|Corners 1x2|Home",
+      "1651656|Match Winner|Away",
+      "1557491|To Score In Both Halves By Teams|Home",
+      "1557491|Anytime Goal Scorer|Jack Rudoni",
+      "1639884|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.73,
+      3.5,
+      3.25,
+      3.6,
+      2.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 102.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-01T02:32"
+  },
+  {
+    "id": "2026-12-01-loca-th-0500-x50",
+    "fecha": "2026-12-01T05:00",
+    "texto": "💰🚀 COMBI x31,98 💰🚀\n\n🇪🇸 Albacete–Las Palmas 20:00\n✅ 🚩 Las Palmas más de 4,5 córners · ✅ ⚽ Gana el Las Palmas y ambos marcan\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n✅ 🔥 Coventry marca en las dos partes\n\n🎯 CUOTA 31,98 aprox. 💎 10€ → 320€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1651656|Away Corners Over/Under|Over 4.5",
+      "1651656|Results/Both Teams Score|Away/Yes",
+      "1557491|To Score In Both Halves By Teams|Home"
+    ],
+    "cuotas": [
+      1.91,
+      5.5,
+      3.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 31.98,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-01-loca-th-0600-x500",
+    "fecha": "2026-12-01T06:00",
+    "texto": "🤑💸 COMBI x1.440 🤑💸\n\n🇪🇸 Albacete–Las Palmas 20:00\n🌀 Albacete más de 5,5 córners · 🔁 Gana el Las Palmas y ambos marcan\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n🔥 Ipswich marca en las dos partes · 🔁 Gana el Coventry y ambos marcan\n🇮🇹 Inter–Genoa 21:00\n🌀 Genoa más córners\n\n🎯 CUOTA 1.440 aprox. 💎 10€ → 14.399€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1651656|Home Corners Over/Under|Over 5.5",
+      "1651656|Results/Both Teams Score|Away/Yes",
+      "1557491|To Score In Both Halves By Teams|Away",
+      "1557491|Results/Both Teams Score|Home/Yes",
+      "1639884|Corners 1x2|Away"
+    ],
+    "cuotas": [
+      2.0,
+      5.5,
+      3.5,
+      4.0,
+      6.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 1440.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-01-loca-th-0700-x1000",
+    "fecha": "2026-12-01T07:00",
+    "texto": "🤑💸 COMBI x428 🤑💸\n\n🇪🇸 Albacete–Las Palmas 20:00\n✅ ⚡ Albacete gana las dos partes\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n✅ 📈 Ipswich marca en las dos partes · ✅ ↔️ Gana el Ipswich y ambos marcan\n🇮🇹 Inter–Genoa 21:00\n✅ 🚩 Genoa más córners\n\n🎯 CUOTA 428 aprox. 💎 10€ → 4.283€\n✅ 🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1651656|Win Both Halves|Home",
+      "1557491|To Score In Both Halves By Teams|Away",
+      "1557491|Results/Both Teams Score|Away/Yes",
+      "1639884|Corners 1x2|Away"
+    ],
+    "cuotas": [
+      8.0,
+      3.5,
+      5.0,
+      6.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 428.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-01-loca-th-1000-reto",
+    "fecha": "2026-12-01T10:00",
+    "texto": "💶 RETO: DE 1€ A 1.118€ 💶\n\n🇪🇸 Albacete–Las Palmas 20:00\n🦁 Albacete gana las dos partes\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n💣 Ipswich marca en las dos partes · ⚔️ Gana el Coventry y ambos marcan\n🇮🇹 Inter–Genoa 21:00\n🏳️ Genoa más córners\n\n🎯 CUOTA 1.118 aprox. 💎 1€ → 1.118€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1651656|Win Both Halves|Home",
+      "1557491|To Score In Both Halves By Teams|Away",
+      "1557491|Results/Both Teams Score|Home/Yes",
+      "1639884|Corners 1x2|Away"
+    ],
+    "cuotas": [
+      8.0,
+      3.5,
+      4.0,
+      6.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 1118.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
     "id": "2026-12-01-pick-seguro",
     "fecha": "2026-12-01T10:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n📋 Números en la mano antes de meterla\n\n🇪🇸 Europa Fc – Rayo Vallecano · 21:00\n\n🍀 Gana el Rayo Vallecano @1,57\n\n👨‍💻 2 categorías de diferencia: el Rayo Vallecano juega en Primera y el Europa Fc en Primera Federación\n👨‍💻 El partido ya se ha aplazado una vez\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n📋 Números en la mano antes de meterla\n\n🇪🇸 Antequera – Levante · 19:00\n\n🍀 Gana el Levante @1,62\n\n👨‍💻 2 categorías de diferencia: el Levante juega en Primera y el Antequera en Primera Federación\n👨‍💻 El Antequera llega lanzado: 4 victorias en sus últimos 6\n👨‍💻 El partido ya se ha aplazado una vez\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1651664|Match Winner|Away"
+      "1651659|Match Winner|Away"
     ],
     "cuotas": [
-      1.57
+      1.62
+    ]
+  },
+  {
+    "id": "2026-12-01-escalera",
+    "fecha": "2026-12-01T11:00",
+    "texto": "🪜 Reto escalera · Día 1/7\n\nAyer no salió el día 1. Borrón y cuenta nueva: otra vez desde 20€ 💪\n\n🇪🇸 Ambos marcan en Extremadura 1924–Real Betis\n\n📈 Cuota @1,80\n💶 20,00€ → 36,00€\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1651663|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.8
+    ]
+  },
+  {
+    "id": "2026-12-01-pick-seguro-3",
+    "fecha": "2026-12-01T12:30",
+    "texto": "Vamos con otro pick 🍀\n📋 Números en la mano antes de meterla\n\n🇮🇹 Inter – Genoa · 21:00\n\n🍀 Genoa: más de 6,5 remates @1,67\n🧠 Stake 4/10\n\n👨‍💻 Lo ha superado en 8 de sus últimos 8 partidos.\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1639884|Away Player Shots Total|Over 6.5"
+    ],
+    "cuotas": [
+      1.67
+    ]
+  },
+  {
+    "id": "2026-12-01-pick-seguro-4",
+    "fecha": "2026-12-01T13:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry – Ipswich · 21:00\n\n🍀 Leif Davis: 1+ remate @1,62\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,17 por 90 minutos.\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557491|Away Player Shots|Leif Davis - 1"
+    ],
+    "cuotas": [
+      1.62
     ]
   },
   {
     "id": "2026-12-01-combi-tres",
     "fecha": "2026-12-01T13:30",
-    "texto": "Vamos con la combi del martes familia 🔥\n🧠 Esta va con cabeza: analizada\n\n🇪🇸 Gana el Racing Santander\n🇪🇸 Huesca marca\n🇪🇸 Europa Fc marca\n\n📈 Cuota @3,21\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con la combi del martes familia 🔥\n🧠 Esta va con cabeza: analizada\n\n🇪🇸 Gana el Racing Santander\n🇩🇪 Bayern München ve más de 0,5 tarjetas\n\n📈 Cuota @2,52\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
       "1651677|Match Winner|Away",
-      "1651669|Total - Home|Over 0.5",
-      "1651664|Total - Home|Over 0.5"
+      "1648352|Home Team Total Cards|Over 0.5"
     ],
     "cuotas": [
       1.4,
-      1.53,
-      1.5
+      1.8
     ],
     "solo_redes": true
   },
   {
     "id": "2026-12-01-combi-multi",
     "fecha": "2026-12-01T14:30",
-    "texto": "🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x16,94! 🍀\n🍿 Para darle emoción al día, con calma en el stake\n\n🇪🇸 Levante marca 2 o más\n🇪🇸 Racing Santander marca 2 o más\n🇪🇸 Girona gana alguna de las dos partes\n🇪🇸 Real Betis marca 2 o más\n🇪🇸 Athletic Club marca 2 o más\n🇪🇸 Alaves marca 2 o más\n🇪🇸 Europa Fc marca\n🇪🇸 Elche gana alguna de las dos partes",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1651659|Total - Away|Over 1.5",
-      "1651677|Total - Away|Over 1.5",
-      "1651669|To Win Either Half|Away",
-      "1651663|Total - Away|Over 1.5",
-      "1651672|Total - Away|Over 1.5",
-      "1651681|Total - Away|Over 1.5",
-      "1651664|Total - Home|Over 0.5",
-      "1651668|To Win Either Half|Away"
-    ],
-    "cuotas": [
-      1.4,
-      1.4,
-      1.4,
-      1.4,
-      1.4,
-      1.4,
-      1.5,
-      1.5
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-01-combi-loca",
-    "fecha": "2026-12-01T16:00",
-    "texto": "Y para los valientes, la loca del martes 🤪🔥\n🎉 Esta es por diversión: stake mínimo 🤏\n\n🇪🇸 Gana el Racing Santander\n🇪🇸 Ambos marcan en Antequera–Levante\n🇪🇸 FC Cartagena o empate\n🇪🇸 Ambos marcan en Europa Fc–Rayo Vallecano\n\n📈 Cuota @6,82\n\n🔔 Activad las notificaciones 👀",
+    "texto": "🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x23,21! 🍀\n🍿 Para darle emoción al día, con calma en el stake\n\n🇪🇸 Gana el Racing Santander\n🇪🇸 Antequera marca\n🇪🇸 Huesca marca\n🇩🇪 Bayern München ve más de 0,5 tarjetas\n🇪🇸 Athletic Club marca 2 o más\n🇪🇸 Europa Fc marca\n🇪🇸 Alaves marca 2 o más\n🇪🇸 Ambos marcan en FC Cartagena–Elche",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
       "1651677|Match Winner|Away",
-      "1651659|Both Teams Score|Yes",
-      "1651668|Double Chance|Home/Draw",
-      "1651664|Both Teams Score|Yes"
+      "1651659|Total - Home|Over 0.5",
+      "1651669|Total - Home|Over 0.5",
+      "1648352|Home Team Total Cards|Over 0.5",
+      "1651672|Total - Away|Over 1.5",
+      "1651664|Total - Home|Over 0.5",
+      "1651681|Total - Away|Over 1.5",
+      "1651668|Both Teams Score|Yes"
     ],
     "cuotas": [
       1.4,
+      1.44,
+      1.44,
+      1.8,
+      1.4,
+      1.44,
+      1.44,
+      1.53
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-01-pick-seguro-5",
+    "fecha": "2026-12-01T15:00",
+    "texto": "Vamos con el pick de hoy familia 🔥\n📋 Números en la mano antes de meterla\n\n🇪🇸 Numancia – Athletic Club · 21:00\n\n🍀 Athletic Club marca 2 o más @1,40\n🧠 Stake 3/10\n\n👨‍💻 3 categorías de diferencia: el Athletic Club juega en Primera y el Numancia en Segunda Federación\n👨‍💻 Los partidos del Athletic Club llevan 3,5 goles de media (últimos 8).\n👨‍💻 El Numancia llega lanzado: 4 victorias en sus últimos 6\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1651672|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.4
+    ]
+  },
+  {
+    "id": "2026-12-01-combi-loca",
+    "fecha": "2026-12-01T16:00",
+    "texto": "Y para los valientes, la loca del martes 🤪🔥\n🎉 Esta es por diversión: stake mínimo 🤏\n\n🇪🇸 Ambos marcan en Antequera–Levante\n🇪🇸 Gana el Alaves\n🇪🇸 Gana el Rayo Vallecano\n🇪🇸 Ambos marcan en Extremadura 1924–Real Betis\n\n📈 Cuota @7,04\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1651659|Both Teams Score|Yes",
+      "1651681|Match Winner|Away",
+      "1651664|Match Winner|Away",
+      "1651663|Both Teams Score|Yes"
+    ],
+    "cuotas": [
       1.62,
-      1.67,
+      1.38,
+      1.75,
       1.8
     ],
     "solo_redes": true
+  },
+  {
+    "id": "2026-12-01-pick-seguro-6",
+    "fecha": "2026-12-01T16:30",
+    "texto": "Vamos con el pick de hoy familia 🔥\n📋 Números en la mano antes de meterla\n\n🇪🇸 Gimnástica Torrelavega – Alaves · 21:00\n\n🍀 Gana el Alaves @1,38\n🧠 Stake 3/10\n\n👨‍💻 3 categorías de diferencia: el Alaves juega en Primera y el Gimnástica Torrelavega en Segunda Federación\n👨‍💻 El Alaves ha ganado 3 de sus últimos 5 partidos.\n👨‍💻 El partido ya se ha aplazado una vez\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1651681|Match Winner|Away"
+    ],
+    "cuotas": [
+      1.38
+    ]
   },
   {
     "id": "2026-12-02-ganadores-premier",
@@ -19796,14 +20212,14 @@
       "1557495|Match Winner|Home"
     ],
     "cuotas": [
-      1.53,
+      1.57,
       1.33,
-      1.67,
+      1.62,
+      1.91,
+      1.91,
       1.95,
-      1.91,
-      1.91,
       2.15,
-      2.25
+      2.3
     ],
     "ganadores_img": {
       "titulo": "PREMIER LEAGUE",
@@ -19892,23 +20308,65 @@
     ]
   },
   {
+    "id": "2026-12-02-pick-seguro-3",
+    "fecha": "2026-12-02T12:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇪🇸 Real Sociedad – Real Madrid · 19:00\n\n🍀 Kylian Mbappe: 5+ remates @1,62\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 5,42 por 90 minutos.\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570561|Away Player Shots|Kylian Mbappe - 5"
+    ],
+    "cuotas": [
+      1.62
+    ]
+  },
+  {
+    "id": "2026-12-02-pick-seguro-4",
+    "fecha": "2026-12-02T13:30",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇪🇸 Barcelona – Atletico Madrid · 21:30\n\n🍀 Marc Bernal: 1+ remate @1,53\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,47 por 90 minutos.\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570555|Home Player Shots|Marc Bernal - 1"
+    ],
+    "cuotas": [
+      1.53
+    ]
+  },
+  {
     "id": "2026-12-02-combi-tres",
     "fecha": "2026-12-02T13:30",
-    "texto": "Vamos con la combi del miércoles familia 🔥\n📈 De las que hemos estudiado bien\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Gana el Liverpool\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Manchester City–Leeds\n\n📈 Cuota @3,45\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con la combi del miércoles familia 🔥\n📈 De las que hemos estudiado bien\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Gana el Liverpool\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford marca\n\n📈 Cuota @2,68\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
       "1557493|Match Winner|Home",
       "1557492|Total - Home|Over 0.5",
-      "1557494|Goals Over/Under - Second Half|Over 1.5"
+      "1557489|Total - Home|Over 0.5"
     ],
     "cuotas": [
       1.33,
       1.44,
-      1.8
+      1.4
     ],
     "solo_redes": true
+  },
+  {
+    "id": "2026-12-02-pick-seguro-5",
+    "fecha": "2026-12-02T15:00",
+    "texto": "Vamos con otro pick 🍀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bournemouth – Brighton · 21:15\n\n🍀 Brighton: más de 12,5 remates @1,73\n🧠 Stake 4/10\n\n👨‍💻 Lo ha superado en 7 de sus últimos 8 partidos.\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557488|Away Player Shots Total|Over 12.5"
+    ],
+    "cuotas": [
+      1.73
+    ]
   },
   {
     "id": "2026-12-02-pick-seguro-2",
@@ -19925,85 +20383,101 @@
     ]
   },
   {
-    "id": "2026-12-02-estrella-1557494",
-    "fecha": "2026-12-02T19:55",
-    "texto": "Hoy hay partidazo: Manchester City 🆚 Leeds 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (20:30) 🔥\n\n🍀 Elliot Anderson comete 1+ faltas\n🍀 Abduqodir Khusanov comete 1+ faltas\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Ao Tanaka: 1+ tiros\n\n📈 Cuota @5,94 aprox.\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557494|Player Fouls Committed|Elliot Anderson - 1",
-      "1557494|Player Fouls Committed|Abduqodir Khusanov - 1",
-      "1557494|Goals Over/Under - Second Half|Over 1.5",
-      "1557494|Away Player Shots|Ao Tanaka - 1"
-    ],
-    "cuotas": [
-      1.28,
-      1.62,
-      1.8,
-      1.5
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Manchester City",
-      "visitante": "Leeds",
-      "id_l": 50,
-      "id_v": 63,
-      "logo_l": "https://media.api-sports.io/football/teams/50.png",
-      "logo_v": "https://media.api-sports.io/football/teams/63.png",
-      "fecha": "2026-12-02T20:30",
-      "liga": "Premier"
-    },
-    "solo_redes": true,
-    "cuota_total": 5.94,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-02-estrella-1557489",
+    "id": "2026-12-02-estrella-1557495",
     "fecha": "2026-12-02T20:40",
-    "texto": "Hoy hay partidazo: Brentford 🆚 Arsenal 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (21:15) 🔥\n\n🍀 Noni Madueke: 2+ tiros\n🍀 Jaidon Anthony comete 1+ faltas\n🍀 Brentford marca\n🍀 Arsenal hace más tiros\n\n📈 Cuota @5,31 aprox.",
+    "texto": "Hoy hay partidazo: Newcastle 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (21:15) 🔥\n\n🍀 Dan Burn: 1+ tiros\n🍀 Kobbie Mainoo: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Newcastle o empate\n\n📈 Cuota @6,35 aprox.\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557489|Away Player Shots|Noni Madueke - 2",
-      "1557489|Player Fouls Committed|Jaidon Anthony - 1",
-      "1557489|Total - Home|Over 0.5",
-      "1557489|Shots.1x2|Away"
+      "1557495|Home Player Shots|Dan Burn - 1",
+      "1557495|Away Player Shots|Kobbie Mainoo - 1",
+      "1557495|Goals Over/Under - Second Half|Over 1.5",
+      "1557495|Double Chance|Home/Draw"
     ],
     "cuotas": [
+      1.67,
       1.53,
-      1.4,
-      1.4,
-      1.67
+      1.67,
+      1.4
     ],
     "espera_alineacion": true,
     "tarjeta": {
-      "local": "Brentford",
-      "visitante": "Arsenal",
-      "id_l": 55,
-      "id_v": 42,
-      "logo_l": "https://media.api-sports.io/football/teams/55.png",
-      "logo_v": "https://media.api-sports.io/football/teams/42.png",
+      "local": "Newcastle",
+      "visitante": "Manchester United",
+      "id_l": 34,
+      "id_v": 33,
+      "logo_l": "https://media.api-sports.io/football/teams/34.png",
+      "logo_v": "https://media.api-sports.io/football/teams/33.png",
       "fecha": "2026-12-02T21:15",
       "liga": "Premier"
     },
     "solo_redes": true,
-    "cuota_total": 5.31,
+    "cuota_total": 6.35,
     "cuota_calculada": true
   },
   {
-    "id": "2026-12-03-pick-seguro",
-    "fecha": "2026-12-03T10:30",
-    "texto": "Vamos con el pick de hoy familia 🔥\n\n🇮🇹 Juventus – Sassuolo · 21:00\n\n🍀 Juventus marca 2 o más @1,36\n\n👨‍💻 Los partidos del Juventus llevan 3,1 goles de media (últimos 8).\n👨‍💻 Los partidos del Sassuolo llevan 3,6 goles de media (últimos 8).\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "id": "2026-12-02-estrella-1570555",
+    "fecha": "2026-12-02T20:55",
+    "texto": "Hoy hay partidazo: Barcelona 🆚 Atletico Madrid 🇪🇸⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (21:30) 🔥\n\n🍀 Giuliano Simeone comete 1+ faltas\n🍀 Anthony Gordon comete 1+ faltas\n🍀 Julian Alvarez: 2+ tiros\n🍀 Lamine Yamal: 4+ tiros\n🍀 Atletico Madrid marca\n\n📈 Cuota @5,50 aprox.",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1638134|Total - Home|Over 1.5"
+      "1570555|Player Fouls Committed|Giuliano Simeone - 1",
+      "1570555|Player Fouls Committed|Anthony Gordon - 1",
+      "1570555|Away Player Shots|Julian Alvarez - 2",
+      "1570555|Home Player Shots|Lamine Yamal - 4",
+      "1570555|Total - Away|Over 0.5"
     ],
     "cuotas": [
+      1.44,
+      1.5,
+      1.36,
+      1.44,
       1.36
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Barcelona",
+      "visitante": "Atletico Madrid",
+      "id_l": 529,
+      "id_v": 530,
+      "logo_l": "https://media.api-sports.io/football/teams/529.png",
+      "logo_v": "https://media.api-sports.io/football/teams/530.png",
+      "fecha": "2026-12-02T21:30",
+      "liga": "LaLiga"
+    },
+    "solo_redes": true,
+    "cuota_total": 5.5,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-03-pick-seguro-3",
+    "fecha": "2026-12-03T12:30",
+    "texto": "Vamos con el pick de hoy familia 🔥\n\n🇮🇹 Juventus – Sassuolo · 21:00\n\n🍀 Darryl Bakola: 1+ remate @1,62\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,02 por 90 minutos.\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1638134|Away Player Shots|Darryl Bakola - 1"
+    ],
+    "cuotas": [
+      1.62
+    ]
+  },
+  {
+    "id": "2026-12-03-pick-seguro-4",
+    "fecha": "2026-12-03T13:30",
+    "texto": "Vamos con el pick de hoy familia 🔥\n\n🇮🇹 Juventus – Sassuolo · 21:00\n\n🍀 Más de 1,5 goles en la 2ª parte del Juventus–Sassuolo @1,73\n\n👨‍💻 Los partidos del Juventus llevan 3,1 goles de media (últimos 8).\n👨‍💻 Los partidos del Sassuolo llevan 3,6 goles de media (últimos 8).\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1638134|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.73
     ]
   },
   {
@@ -20023,7 +20497,7 @@
     ],
     "cuotas": [
       1.18,
-      1.8,
+      1.67,
       1.5,
       1.9
     ],
@@ -20070,7 +20544,7 @@
   {
     "id": "2026-12-04-pick-seguro",
     "fecha": "2026-12-04T10:30",
-    "texto": "Os dejo el pick, familia 👇\n\n🇮🇹 Bologna – AS Roma · 20:45\n\n🍀 Bologna marca @1,40\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Bologna llevan 2,9 goles de media (últimos 8).\n👨‍💻 Los partidos del AS Roma llevan 5,1 goles de media (últimos 8).\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
+    "texto": "Os dejo el pick, familia 👇\n\n🇮🇹 Bologna – AS Roma · 20:45\n\n🍀 Bologna marca @1,44\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Bologna llevan 2,9 goles de media (últimos 8).\n👨‍💻 Los partidos del AS Roma llevan 5,1 goles de media (últimos 8).\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -20078,13 +20552,41 @@
       "1550218|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.4
+      1.44
+    ]
+  },
+  {
+    "id": "2026-12-04-pick-seguro-3",
+    "fecha": "2026-12-04T12:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇫🇷 Toulouse – Paris Saint Germain · 20:45\n\n🍀 Achraf Hakimi: 2+ remates @1,62\n🧠 Stake 3/10\n\n👨‍💻 Lo ha conseguido en 4 de sus últimos 5 partidos de titular.\n👨‍💻 Promedia 2,22 por 90 minutos.\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552844|Away Player Shots|Achraf Hakimi - 2"
+    ],
+    "cuotas": [
+      1.62
+    ]
+  },
+  {
+    "id": "2026-12-04-pick-seguro-4",
+    "fecha": "2026-12-04T13:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇫🇷 Toulouse – Paris Saint Germain · 20:45\n\n🍀 Toulouse marca @1,44\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Toulouse llevan 3,1 goles de media (últimos 8).\n👨‍💻 Los partidos del Paris Saint Germain llevan 4,0 goles de media (últimos 8).\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552844|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.44
     ]
   },
   {
     "id": "2026-12-04-combi-tres",
     "fecha": "2026-12-04T13:30",
-    "texto": "Vamos con la combi del viernes familia 🔥\n\n🇮🇹 Bologna marca\n🇫🇷 Más de 1,5 goles en la 2ª parte del Toulouse–Paris Saint Germain\n\n📈 Cuota @2,34",
+    "texto": "Vamos con la combi del viernes familia 🔥\n\n🇮🇹 Bologna marca\n🇫🇷 Más de 1,5 goles en la 2ª parte del Toulouse–Paris Saint Germain\n\n📈 Cuota @2,40",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -20093,10 +20595,38 @@
       "1552844|Goals Over/Under - Second Half|Over 1.5"
     ],
     "cuotas": [
-      1.4,
+      1.44,
       1.67
     ],
     "solo_redes": true
+  },
+  {
+    "id": "2026-12-04-pick-seguro-5",
+    "fecha": "2026-12-04T15:00",
+    "texto": "Vamos con el pick de hoy familia 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Sheffield Utd – West Ham · 21:00\n\n🍀 Sheffield Utd o empate @1,80\n\n👨‍💻 El West Ham solo ha ganado 1 de sus últimos 5.\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1563307|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.8
+    ]
+  },
+  {
+    "id": "2026-12-04-pick-seguro-6",
+    "fecha": "2026-12-04T16:30",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇩🇪 Bayern München – SC Paderborn 07 · 20:30\n\n🍀 Bayern München marca en las dos partes @1,50\n\n👨‍💻 El Bayern München no ha perdido en casa en sus últimos 6 partidos (3V 3E).\n👨‍💻 El Bayern München va 2º y el SC Paderborn 07 11º en la liga.\n👨‍💻 Los partidos del Bayern München llevan 3,1 goles de media (últimos 8).\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575239|To Score In Both Halves By Teams|Home"
+    ],
+    "cuotas": [
+      1.5
+    ]
   },
   {
     "id": "2026-12-04-estrella-1552844",
@@ -20423,30 +20953,30 @@
   {
     "id": "2026-12-05-combi-500",
     "fecha": "2026-12-05T12:00",
-    "texto": "Vamos con la combi del día familia 🔥\n\n🇪🇸 Más de 1,5 goles en la 2ª parte del Racing Santander–Deportivo La Coruna\n🇩🇪 Gana el RB Leipzig\n🇩🇪 Más de 1,5 goles en la 2ª parte del Union Berlin–Hamburger SV\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Stoke City gana alguna de las dos partes\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Charlton hace más de 3,5 córners\n🇫🇷 Ambos marcan en Lille–Auxerre\n🇮🇹 Más de 5 córners en la 1ª parte en Frosinone–Inter\n🇫🇷 Ambos marcan en Lens–Le Havre\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford marca 2 o más\n🇪🇸 Ambos marcan en Barcelona–Celta Vigo\n\n📈 Cuota @531,41\n\n🔔 Activad las notificaciones 👀\n\nℹ️ No hace falta coger todos los picks: es info de los que hemos analizado entre todos los partidos. Quédate con los que más te gusten 👌",
+    "texto": "Vamos con la combi del día familia 🔥\n\n🇩🇪 Gana el RB Leipzig\n🇩🇪 Más de 1,5 goles en la 2ª parte del Union Berlin–Hamburger SV\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Stoke City gana alguna de las dos partes\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Charlton hace más de 3,5 córners\n🇵🇹 Nacional marca\n🇮🇹 Más de 5 córners en la 1ª parte en Frosinone–Inter\n🇵🇹 Santa Clara marca\n🇫🇷 Ambos marcan en Lens–Le Havre\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford marca 2 o más\n🇪🇸 Ambos marcan en Barcelona–Celta Vigo\n\n📈 Cuota @517,64\n\n🔔 Activad las notificaciones 👀\n\nℹ️ No hace falta coger todos los picks: es info de los que hemos analizado entre todos los partidos. Quédate con los que más te gusten 👌",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1570479|Goals Over/Under - Second Half|Over 1.5",
       "1575240|Match Winner|Home",
       "1575245|Goals Over/Under - Second Half|Over 1.5",
       "1563308|To Win Either Half|Home",
       "1563303|Home Corners Over/Under|Over 3.5",
-      "1552838|Both Teams Score|Yes",
+      "1575559|Total - Home|Over 0.5",
       "1550220|Total Corners (1st Half)|Over 5",
+      "1575561|Total - Home|Over 0.5",
       "1552837|Both Teams Score|Yes",
       "1557499|Total - Home|Over 1.5",
       "1570476|Both Teams Score|Yes"
     ],
     "cuotas": [
-      1.73,
       1.55,
       1.83,
-      1.8,
+      1.73,
       1.83,
-      1.91,
+      1.83,
       2.5,
+      1.83,
       1.7,
       2.25,
       1.8
@@ -20518,19 +21048,33 @@
   {
     "id": "2026-12-05-combi-tres",
     "fecha": "2026-12-05T13:30",
-    "texto": "Vamos con la combi del sábado familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇮🇹 Monza marca\n🇪🇸 Gana el Villarreal\n\n📈 Cuota @2,59",
+    "texto": "Vamos con la combi del sábado familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇩🇪 Gana el RB Leipzig\n🇪🇸 Gana el Villarreal\n\n📈 Cuota @2,68",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550224|Total - Home|Over 0.5",
+      "1575240|Match Winner|Home",
       "1570482|Match Winner|Home"
     ],
     "cuotas": [
-      1.5,
+      1.55,
       1.73
     ],
     "solo_redes": true
+  },
+  {
+    "id": "2026-12-05-pick-seguro-5",
+    "fecha": "2026-12-05T15:00",
+    "texto": "Vamos con el pick de hoy familia 🔥\n📈 De las que hemos estudiado bien\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Portsmouth – West Brom · 16:00\n\n🍀 Portsmouth marca @1,44\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Portsmouth llevan 2,0 goles de media (últimos 8).\n👨‍💻 Los partidos del West Brom llevan 3,1 goles de media (últimos 8).\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1563306|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.44
+    ]
   },
   {
     "id": "2026-12-05-estrella-1557497",
@@ -20565,6 +21109,20 @@
     "cuota_calculada": true
   },
   {
+    "id": "2026-12-05-pick-seguro-6",
+    "fecha": "2026-12-05T16:30",
+    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🇪🇸 Villarreal – Real Sociedad · 18:30\n\n🍀 Gana el Villarreal @1,73\n\n👨‍💻 El Villarreal ha ganado 3 de sus últimos 5 partidos.\n👨‍💻 El Real Sociedad solo ha ganado 1 de sus últimos 5.\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570482|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.73
+    ]
+  },
+  {
     "id": "2026-12-05-combi-partido-1575243",
     "fecha": "2026-12-05T17:55",
     "texto": "Os dejo la combi del Eintracht Frankfurt – Werder Bremen 🇩🇪🔥\n\n🍀 Eintracht Frankfurt marca 2 o más\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Fares Chaibi: 2+ tiros\n🍀 Eintracht Frankfurt o empate\n\n📈 Cuota @3,65 aprox.\n\n🔔 Activad las notificaciones 👀",
@@ -20597,20 +21155,6 @@
     "solo_redes": true,
     "cuota_total": 3.65,
     "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-05-pick-seguro-2",
-    "fecha": "2026-12-05T18:00",
-    "texto": "Vamos con el pick de hoy familia 🔥\n\n🇪🇸 Barcelona – Celta Vigo · 21:00\n\n🍀 Más de 1,5 goles en la 2ª parte del Barcelona–Celta Vigo @1,36\n\n👨‍💻 Los partidos del Barcelona llevan 4,8 goles de media (últimos 8).\n👨‍💻 Los partidos del Celta Vigo llevan 2,5 goles de media (últimos 8).\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570476|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.36
-    ]
   },
   {
     "id": "2026-12-05-combi-partido-1557499",
@@ -20767,14 +21311,14 @@
       "1552839|Match Winner|Home"
     ],
     "cuotas": [
-      2.25,
+      2.2,
       1.83,
       1.85,
       1.67,
-      1.85,
+      1.9,
       1.83,
-      1.38,
-      1.22,
+      1.44,
+      1.2,
       1.9
     ],
     "ganadores_img": {
@@ -20860,20 +21404,6 @@
   {
     "id": "2026-12-06-pick-seguro",
     "fecha": "2026-12-06T10:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Esta va con cabeza: analizada\n\n🇮🇹 Lazio – Atalanta · 15:00\n\n🍀 Lazio marca 2 o más @1,67\n\n👨‍💻 El Lazio va 1º y el Atalanta 12º en la liga.\n👨‍💻 Los partidos del Lazio llevan 3,6 goles de media (últimos 8).\n👨‍💻 Los partidos del Atalanta llevan 4,1 goles de media (últimos 8).\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550223|Total - Home|Over 1.5"
-    ],
-    "cuotas": [
-      1.67
-    ]
-  },
-  {
-    "id": "2026-12-06-pick-seguro-3",
-    "fecha": "2026-12-06T12:30",
     "texto": "Vamos con otro pick 🍀\n🧠 Esta va con cabeza: analizada\n\n🇪🇸 Athletic Club – Real Madrid · 16:15\n\n🍀 Athletic Club marca @1,40\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Athletic Club llevan 3,5 goles de media (últimos 8).\n👨‍💻 Los partidos del Real Madrid llevan 3,9 goles de media (últimos 8).\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
@@ -20883,6 +21413,20 @@
     ],
     "cuotas": [
       1.4
+    ]
+  },
+  {
+    "id": "2026-12-06-pick-seguro-3",
+    "fecha": "2026-12-06T12:30",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Esta va con cabeza: analizada\n\n🇮🇹 Lazio – Atalanta · 15:00\n\n🍀 Lazio marca 2 o más @1,67\n\n👨‍💻 El Lazio va 1º y el Atalanta 10º en la liga.\n👨‍💻 Los partidos del Lazio llevan 3,6 goles de media (últimos 8).\n👨‍💻 Los partidos del Atalanta llevan 4,2 goles de media (últimos 8).\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550223|Total - Home|Over 1.5"
+    ],
+    "cuotas": [
+      1.67
     ]
   },
   {
@@ -20902,56 +21446,40 @@
   {
     "id": "2026-12-06-combi-tres",
     "fecha": "2026-12-06T13:30",
-    "texto": "Vamos con la combi del domingo familia 🔥\n📊 Con datos detrás, nada de corazonadas\n\n🇮🇹 Lazio marca 2 o más\n🇮🇹 Juventus marca 2 o más\n\n📈 Cuota @2,50\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con la combi del domingo familia 🔥\n📊 Con datos detrás, nada de corazonadas\n\n🇪🇸 Athletic Club marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham marca\n🇮🇹 Gana el Juventus\n\n📈 Cuota @2,90\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550223|Total - Home|Over 1.5",
-      "1550222|Total - Home|Over 1.5"
+      "1570474|Total - Home|Over 0.5",
+      "1557506|Total - Home|Over 0.5",
+      "1550222|Match Winner|Home"
     ],
     "cuotas": [
-      1.67,
-      1.5
+      1.4,
+      1.44,
+      1.44
     ],
     "solo_redes": true
   },
   {
-    "id": "2026-12-06-estrella-1575246",
-    "fecha": "2026-12-06T14:55",
-    "texto": "Hoy hay partidazo: FC Schalke 04 🆚 Borussia Dortmund 🇩🇪⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (15:30) 🔥\n\n🍀 Felix Nmecha: 2+ tiros\n🍀 Gana el Borussia Dortmund\n🍀 Borussia Dortmund marca 2 o más\n\n📈 Cuota @2,73 aprox.",
+    "id": "2026-12-06-pick-seguro-5",
+    "fecha": "2026-12-06T15:00",
+    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Esta va con cabeza: analizada\n\n🇮🇹 Juventus – Udinese · 18:00\n\n🍀 Juventus marca 2 o más @1,53\n\n👨‍💻 El Juventus va 7º y el Udinese 16º en la liga.\n👨‍💻 Los partidos del Juventus llevan 3,1 goles de media (últimos 8).\n👨‍💻 Los partidos del Udinese llevan 2,6 goles de media (últimos 8).\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1575246|Away Player Shots|Felix Nmecha - 2",
-      "1575246|Match Winner|Away",
-      "1575246|Total - Away|Over 1.5"
+      "1550222|Total - Home|Over 1.5"
     ],
     "cuotas": [
-      1.62,
-      1.67,
-      1.62
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "FC Schalke 04",
-      "visitante": "Borussia Dortmund",
-      "id_l": 174,
-      "id_v": 165,
-      "logo_l": "https://media.api-sports.io/football/teams/174.png",
-      "logo_v": "https://media.api-sports.io/football/teams/165.png",
-      "fecha": "2026-12-06T15:30",
-      "liga": "Bundesliga"
-    },
-    "solo_redes": true,
-    "cuota_total": 2.73,
-    "cuota_calculada": true
+      1.53
+    ]
   },
   {
     "id": "2026-12-06-estrella-1550222",
     "fecha": "2026-12-06T17:25",
-    "texto": "Hoy hay partidazo: Juventus 🆚 Udinese 🇮🇹⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (18:00) 🔥\n\n🍀 Oumar Solet: 1+ tiros\n🍀 Bremer: 1+ tiros\n🍀 Gana el Juventus\n🍀 Juventus marca 2 o más\n\n📈 Cuota @4,94 aprox.",
+    "texto": "Hoy hay partidazo: Juventus 🆚 Udinese 🇮🇹⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (18:00) 🔥\n\n🍀 Oumar Solet: 1+ tiros\n🍀 Bremer: 1+ tiros\n🍀 Gana el Juventus\n🍀 Juventus marca 2 o más\n\n📈 Cuota @5,11 aprox.",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -20964,8 +21492,8 @@
     "cuotas": [
       1.91,
       1.62,
-      1.38,
-      1.5
+      1.44,
+      1.53
     ],
     "espera_alineacion": true,
     "tarjeta": {
@@ -20979,453 +21507,7 @@
       "liga": "Serie A"
     },
     "solo_redes": true,
-    "cuota_total": 4.94,
+    "cuota_total": 5.11,
     "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-06-pick-seguro-2",
-    "fecha": "2026-12-06T18:00",
-    "texto": "Pick de hoy, con datos detrás 📊\n\n🇮🇹 AC Milan – Parma · 20:45\n\n🍀 AC Milan marca 2 o más @1,36\n\n👨‍💻 El AC Milan va 5º y el Parma 19º en la liga.\n👨‍💻 Los partidos del AC Milan llevan 4,0 goles de media (últimos 8).\n👨‍💻 Los partidos del Parma llevan 3,0 goles de media (últimos 8).\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550217|Total - Home|Over 1.5"
-    ],
-    "cuotas": [
-      1.36
-    ]
-  },
-  {
-    "id": "2026-12-01-loca-th-noche-2100-x100",
-    "fecha": "2026-11-30T21:00",
-    "texto": "🤑💸 LA CENTENARIA x90,97 🤑💸\n\n🇩🇪 Holstein Kiel–1. FC Köln 18:00\n✅ 🚀 Said El Mala marca\n🇪🇸 Albacete–Las Palmas 20:00\n✅ 👑 Albacete gana una parte · ✅ 🚩 Albacete más córners\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n✅ ⚔️ Ambos marcan · ✅ 💨 Julio Enciso: 3+ tiros\n🇮🇹 Inter–Genoa 21:00\n✅ 👑 Genoa gana una parte\n\n🎯 CUOTA 90,97 aprox. 💎 10€ → 910€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1648356|Anytime Goal Scorer|Said El Mala",
-      "1651656|To Win Either Half|Home",
-      "1651656|Corners 1x2|Home",
-      "1557491|Both Teams Score|Yes",
-      "1557491|Away Player Shots|Julio Enciso - 3",
-      "1639884|To Win Either Half|Away"
-    ],
-    "cuotas": [
-      2.3,
-      1.57,
-      1.73,
-      1.53,
-      1.67,
-      4.5
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 90.97,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "solo_en": [
-      "threads"
-    ],
-    "sin_foto": true,
-    "sin_porque": true,
-    "cuotas_revisadas": "2026-11-30T20:04"
-  },
-  {
-    "id": "2026-12-01-loca-th-noche-2130-x50",
-    "fecha": "2026-11-30T21:30",
-    "texto": "🎰 LA DE x106 🎰\n\n🇩🇪 Holstein Kiel–1. FC Köln 18:00\n💥 Said El Mala marca\n🇪🇸 Albacete–Las Palmas 20:00\n👑 Las Palmas gana una parte · 📐 Las Palmas más de 4,5 córners\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n🔁 Ambos marcan · 🎯 Julio Enciso: 3+ tiros\n🇮🇹 Inter–Genoa 21:00\n👑 Genoa gana una parte\n\n🎯 CUOTA 106 aprox. 💎 10€ → 1.062€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
-    "sel": [
-      "1648356|Anytime Goal Scorer|Said El Mala",
-      "1651656|To Win Either Half|Away",
-      "1651656|Away Corners Over/Under|Over 4.5",
-      "1557491|Both Teams Score|Yes",
-      "1557491|Away Player Shots|Julio Enciso - 3",
-      "1639884|To Win Either Half|Away"
-    ],
-    "cuotas": [
-      2.3,
-      2.0,
-      1.91,
-      1.53,
-      1.67,
-      4.5
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 106.0,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "solo_en": [
-      "threads"
-    ],
-    "sin_foto": true,
-    "sin_porque": true,
-    "cuotas_revisadas": "2026-11-30T20:04"
-  },
-  {
-    "id": "2026-12-01-loca-th-noche-2200-x500",
-    "fecha": "2026-11-30T22:00",
-    "texto": "🧨 COMBI x1.310 🧨\n\n🇩🇪 Holstein Kiel–1. FC Köln 18:00\n✅ 🎯 Said El Mala marca\n🇪🇸 Albacete–Las Palmas 20:00\n✅ 👑 Las Palmas gana una parte · ✅ 🎯 Albacete marca 2+\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n✅ 🎳 Julio Enciso: 4+ tiros · ✅ 🌋 +1,5 goles en la 2ª parte del Coventry–Ipswich · ✅ 🎯 Ipswich marca 2+\n🇮🇹 Inter–Genoa 21:00\n✅ 🎳 Milutin Osmajic: 2+ tiros · ✅ 🎯 Genoa marca 2+\n\n🎯 CUOTA 1.310 aprox. 💎 10€ → 13.096€\n✅ 🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1648356|Anytime Goal Scorer|Said El Mala",
-      "1651656|To Win Either Half|Away",
-      "1651656|Total - Home|Over 1.5",
-      "1557491|Away Player Shots|Julio Enciso - 4",
-      "1557491|Goals Over/Under - Second Half|Over 1.5",
-      "1557491|Total - Away|Over 1.5",
-      "1639884|Away Player Shots|Milutin Osmajic - 2",
-      "1639884|Total - Away|Over 1.5"
-    ],
-    "cuotas": [
-      2.3,
-      2.0,
-      1.91,
-      2.62,
-      1.83,
-      2.25,
-      1.83,
-      5.5
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 1310.0,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "solo_en": [
-      "threads"
-    ],
-    "sin_foto": true,
-    "sin_porque": true,
-    "cuotas_revisadas": "2026-11-30T20:31"
-  },
-  {
-    "id": "2026-12-01-loca-th-noche-2230-reto",
-    "fecha": "2026-11-30T22:30",
-    "texto": "💶 RETO: DE 1€ A 5.901€ 💶\n\n🇪🇸 Albacete–Las Palmas 20:00\n🥅 Albacete marca 2+ · 💪 Gana el Las Palmas\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n💪 Gana el Coventry · 🥅 Ipswich marca 2+ · 🥅 Jack Rudoni marca\n🇮🇹 Inter–Genoa 21:00\n💨 Milutin Osmajic: 2+ tiros · 🚩 Genoa más de 2,5 córners · 🥅 Genoa marca 2+\n\n🎯 CUOTA 5.901 aprox. 💎 1€ → 5.901€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1651656|Total - Home|Over 1.5",
-      "1651656|Match Winner|Away",
-      "1557491|Match Winner|Home",
-      "1557491|Total - Away|Over 1.5",
-      "1557491|Anytime Goal Scorer|Jack Rudoni",
-      "1639884|Away Player Shots|Milutin Osmajic - 2",
-      "1639884|Away Corners Over/Under|Over 2.5",
-      "1639884|Total - Away|Over 1.5"
-    ],
-    "cuotas": [
-      1.83,
-      3.5,
-      2.38,
-      2.25,
-      3.6,
-      1.83,
-      2.0,
-      5.5
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 5901.0,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true,
-    "solo_en": [
-      "threads"
-    ],
-    "sin_foto": true,
-    "sin_porque": true,
-    "cuotas_revisadas": "2026-11-30T22:13"
-  },
-  {
-    "id": "2026-12-01-loca-th-noche-2300-x100",
-    "fecha": "2026-11-30T23:00",
-    "texto": "🧨 COMBI POR 162 🧨\n\n🇪🇸 Albacete–Las Palmas 20:00\n✅ 🚩 Albacete más de 5,5 córners · ✅ 👑 Albacete gana una parte\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n✅ 🌋 +1,5 goles en la 2ª parte del Coventry–Ipswich · ✅ 👑 Gana el Coventry\n🇮🇹 Inter–Genoa 21:00\n✅ 💨 Milutin Osmajic: 2+ tiros · ✅ 👑 Genoa gana una parte\n\n🎯 CUOTA 162 aprox. 💎 10€ → 1.619€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1651656|Home Corners Over/Under|Over 5.5",
-      "1651656|To Win Either Half|Home",
-      "1557491|Goals Over/Under - Second Half|Over 1.5",
-      "1557491|Match Winner|Home",
-      "1639884|Away Player Shots|Milutin Osmajic - 2",
-      "1639884|To Win Either Half|Away"
-    ],
-    "cuotas": [
-      2.0,
-      1.57,
-      1.83,
-      2.38,
-      1.83,
-      4.5
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 162.0,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "solo_en": [
-      "threads"
-    ],
-    "sin_foto": true,
-    "sin_porque": true,
-    "cuotas_revisadas": "2026-11-30T21:31"
-  },
-  {
-    "id": "2026-12-01-loca-th-noche-2330-escudos",
-    "fecha": "2026-11-30T23:30",
-    "texto": "🔥 COMBI COVENTRY – IPSWICH 🔥\n\n⭐ Coventry vs Ipswich · 21:00\n\n⚔️ Ambos marcan\n🏹 Julio Enciso: 3+ tiros\n💣 +1,5 goles en la 2ª parte del Coventry–Ipswich\n\n🎯 CUOTA 4,02 aprox. 💎 10€ → 40,20€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1557491|Both Teams Score|Yes",
-      "1557491|Away Player Shots|Julio Enciso - 3",
-      "1557491|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.57,
-      1.67,
-      1.83
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 4.02,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "solo_redes": true,
-    "tarjeta": {
-      "local": "Coventry",
-      "visitante": "Ipswich",
-      "id_l": 1346,
-      "id_v": 57,
-      "logo_l": "https://media.api-sports.io/football/teams/1346.png",
-      "logo_v": "https://media.api-sports.io/football/teams/57.png",
-      "fecha": "2026-12-01T21:00",
-      "liga": "Premier League"
-    },
-    "cuota_total": 4.02,
-    "cuota_calculada": true,
-    "cuotas_revisadas": "2026-11-30T23:18"
-  },
-  {
-    "id": "2026-12-01-loca-th-0030-x100",
-    "fecha": "2026-12-01T00:30",
-    "texto": "🎰 COMBI POR 118 🎰\n\n🇪🇸 Albacete–Las Palmas 20:00\n✅ 📐 Albacete más córners · ✅ 👑 Albacete gana una parte\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n✅ 🔫 Julio Enciso: 4+ tiros · ✅ 👑 Gana el Coventry\n🇮🇹 Inter–Genoa 21:00\n✅ 💥 Genoa marca 2+\n\n🎯 CUOTA 118 aprox. 💎 10€ → 1.177€\n👇 ¿Cuál quitaríais? 👇",
-    "sel": [
-      "1651656|Corners 1x2|Home",
-      "1651656|To Win Either Half|Home",
-      "1557491|Away Player Shots|Julio Enciso - 4",
-      "1557491|Match Winner|Home",
-      "1639884|Total - Away|Over 1.5"
-    ],
-    "cuotas": [
-      1.73,
-      1.57,
-      2.62,
-      2.38,
-      5.5
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 118.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-01T00:09"
-  },
-  {
-    "id": "2026-12-01-loca-th-0200-x50",
-    "fecha": "2026-12-01T02:00",
-    "texto": "💰🚀 LA DE x53,12 💰🚀\n\n🇪🇸 Albacete–Las Palmas 20:00\n📐 Albacete más de 5,5 córners · 🦁 Las Palmas gana una parte\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n🚀 Ipswich marca 2+ · 🚀 Jack Rudoni marca\n🇮🇹 Inter–Genoa 21:00\n📐 Genoa más de 2,5 córners\n\n🎯 CUOTA 53,12 aprox. 💎 10€ → 531€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1651656|Home Corners Over/Under|Over 5.5",
-      "1651656|To Win Either Half|Away",
-      "1557491|Total - Away|Over 1.5",
-      "1557491|Anytime Goal Scorer|Jack Rudoni",
-      "1639884|Away Corners Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      2.0,
-      2.1,
-      2.25,
-      3.6,
-      2.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 53.12,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-01T01:18"
-  },
-  {
-    "id": "2026-12-01-loca-th-0300-x500",
-    "fecha": "2026-12-01T03:00",
-    "texto": "🤑💸 LA LOCURA DE x351 🤑💸\n\n🇪🇸 Albacete–Las Palmas 20:00\n✅ 🚩 Las Palmas más de 4,5 córners · ✅ 💥 Albacete marca 2+ · ✅ 👑 Gana el Las Palmas\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n✅ 💨 Julio Enciso: 4+ tiros · ✅ ⏱️ Coventry marca en las dos partes · ✅ ⚔️ Gana el Coventry y ambos marcan\n\n🎯 CUOTA 351 aprox. 💎 10€ → 3.510€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
-    "sel": [
-      "1651656|Away Corners Over/Under|Over 4.5",
-      "1651656|Total - Home|Over 1.5",
-      "1651656|Match Winner|Away",
-      "1557491|Away Player Shots|Julio Enciso - 4",
-      "1557491|To Score In Both Halves By Teams|Home",
-      "1557491|Results/Both Teams Score|Home/Yes"
-    ],
-    "cuotas": [
-      1.91,
-      1.83,
-      3.5,
-      2.62,
-      3.25,
-      4.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 351.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-01T02:25"
-  },
-  {
-    "id": "2026-12-01-loca-th-0400-x100",
-    "fecha": "2026-12-01T04:00",
-    "texto": "🤑💸 COMBI POR 102 🤑💸\n\n🇪🇸 Albacete–Las Palmas 20:00\n📐 Albacete más córners · 🦁 Gana el Las Palmas\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n📈 Coventry marca en las dos partes · ⚽ Jack Rudoni marca\n🇮🇹 Inter–Genoa 21:00\n📐 Genoa más de 2,5 córners\n\n🎯 CUOTA 102 aprox. 💎 10€ → 1.016€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1651656|Corners 1x2|Home",
-      "1651656|Match Winner|Away",
-      "1557491|To Score In Both Halves By Teams|Home",
-      "1557491|Anytime Goal Scorer|Jack Rudoni",
-      "1639884|Away Corners Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.73,
-      3.5,
-      3.25,
-      3.6,
-      2.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 102.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true,
-    "cuotas_revisadas": "2026-12-01T02:32"
-  },
-  {
-    "id": "2026-12-01-loca-th-0500-x50",
-    "fecha": "2026-12-01T05:00",
-    "texto": "💰🚀 COMBI x31,98 💰🚀\n\n🇪🇸 Albacete–Las Palmas 20:00\n✅ 🚩 Las Palmas más de 4,5 córners · ✅ ⚽ Gana el Las Palmas y ambos marcan\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n✅ 🔥 Coventry marca en las dos partes\n\n🎯 CUOTA 31,98 aprox. 💎 10€ → 320€\n👇 ¿Cuál quitaríais? 👇",
-    "sel": [
-      "1651656|Away Corners Over/Under|Over 4.5",
-      "1651656|Results/Both Teams Score|Away/Yes",
-      "1557491|To Score In Both Halves By Teams|Home"
-    ],
-    "cuotas": [
-      1.91,
-      5.5,
-      3.25
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 31.98,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-01-loca-th-0600-x500",
-    "fecha": "2026-12-01T06:00",
-    "texto": "🤑💸 COMBI x1.440 🤑💸\n\n🇪🇸 Albacete–Las Palmas 20:00\n🌀 Albacete más de 5,5 córners · 🔁 Gana el Las Palmas y ambos marcan\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n🔥 Ipswich marca en las dos partes · 🔁 Gana el Coventry y ambos marcan\n🇮🇹 Inter–Genoa 21:00\n🌀 Genoa más córners\n\n🎯 CUOTA 1.440 aprox. 💎 10€ → 14.399€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
-    "sel": [
-      "1651656|Home Corners Over/Under|Over 5.5",
-      "1651656|Results/Both Teams Score|Away/Yes",
-      "1557491|To Score In Both Halves By Teams|Away",
-      "1557491|Results/Both Teams Score|Home/Yes",
-      "1639884|Corners 1x2|Away"
-    ],
-    "cuotas": [
-      2.0,
-      5.5,
-      3.5,
-      4.0,
-      6.5
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 1440.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-01-loca-th-0700-x1000",
-    "fecha": "2026-12-01T07:00",
-    "texto": "🤑💸 COMBI x428 🤑💸\n\n🇪🇸 Albacete–Las Palmas 20:00\n✅ ⚡ Albacete gana las dos partes\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n✅ 📈 Ipswich marca en las dos partes · ✅ ↔️ Gana el Ipswich y ambos marcan\n🇮🇹 Inter–Genoa 21:00\n✅ 🚩 Genoa más córners\n\n🎯 CUOTA 428 aprox. 💎 10€ → 4.283€\n✅ 🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1651656|Win Both Halves|Home",
-      "1557491|To Score In Both Halves By Teams|Away",
-      "1557491|Results/Both Teams Score|Away/Yes",
-      "1639884|Corners 1x2|Away"
-    ],
-    "cuotas": [
-      8.0,
-      3.5,
-      5.0,
-      6.5
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 428.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-01-loca-th-1000-reto",
-    "fecha": "2026-12-01T10:00",
-    "texto": "💶 RETO: DE 1€ A 1.118€ 💶\n\n🇪🇸 Albacete–Las Palmas 20:00\n🦁 Albacete gana las dos partes\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Coventry–Ipswich 21:00\n💣 Ipswich marca en las dos partes · ⚔️ Gana el Coventry y ambos marcan\n🇮🇹 Inter–Genoa 21:00\n🏳️ Genoa más córners\n\n🎯 CUOTA 1.118 aprox. 💎 1€ → 1.118€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1651656|Win Both Halves|Home",
-      "1557491|To Score In Both Halves By Teams|Away",
-      "1557491|Results/Both Teams Score|Home/Yes",
-      "1639884|Corners 1x2|Away"
-    ],
-    "cuotas": [
-      8.0,
-      3.5,
-      4.0,
-      6.5
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 1118.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
   }
 ]

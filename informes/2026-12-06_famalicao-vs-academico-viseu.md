@@ -1,7 +1,7 @@
 # Famalicao – Academico Viseu
 **Primeira Liga** · Regular Season - 13 · 06/12/2026 21:30 (hora España) · Estadio Municipal de Famalicao
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Famalicao (total) | Famalicao en casa | Academico Viseu (total) | Academico Viseu fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 5 | 13 | 7 |
-| Forma (últimos 5) | VDVDD | VDEED | DDVVD | DVDVV |
-| Balance | 3V 4E 5D | 1V 2E 2D | 6V 2E 5D | 3V 2E 2D |
-| Goles a favor / partido | 1,25 | 0,80 | 1,23 | 1,29 |
-| Goles en contra / partido | 1,25 | 1,40 | 1,23 | 1,00 |
-| Goles a favor 1ª parte | 0,58 | 0,40 | 0,54 | 0,86 |
-| Goles a favor 2ª parte | 0,67 | 0,40 | 0,69 | 0,43 |
-| Goles en contra 1ª parte | 0,33 | 0,40 | 0,54 | 0,14 |
-| Goles en contra 2ª parte | 0,92 | 1,00 | 0,69 | 0,86 |
-| Más de 1,5 goles | 67% | 60% | 69% | 57% |
-| Más de 2,5 goles | 50% | 40% | 62% | 43% |
-| Más de 3,5 goles | 33% | 20% | 15% | 29% |
-| Ambos marcan | 42% | 60% | 54% | 43% |
-| Portería a cero | 33% | 40% | 15% | 29% |
-| Se queda sin marcar | 33% | 20% | 31% | 29% |
-| xG a favor | 0,93 | 0,50 | 1,21 | 1,22 |
-| xG en contra | 1,27 | 1,50 | 1,66 | 1,78 |
-| Tiros / partido | 10,0 | 10,6 | 11,0 | 9,0 |
-| Tiros a puerta / partido | 3,4 | 2,8 | 3,8 | 4,0 |
-| Tiros recibidos | 11,5 | 10,6 | 17,7 | 22,3 |
-| Tiros a puerta recibidos | 3,3 | 3,6 | 5,4 | 5,7 |
-| Posesión media % | 51 | 55 | 46 | 40 |
-| Córners a favor | 5,3 | 6,4 | 3,5 | 2,3 |
-| Córners en contra | 4,0 | 2,6 | 5,7 | 7,2 |
-| Córners a favor 1ª parte | 2,8 | 3,8 | 1,8 | 1,7 |
+| Partidos analizados | 13 | 5 | 13 | 7 |
+| Forma (últimos 5) | DVDVD | VDEED | DDVVD | DVDVV |
+| Balance | 3V 4E 6D | 1V 2E 2D | 6V 2E 5D | 3V 2E 2D |
+| Goles a favor / partido | 1,15 | 0,80 | 1,23 | 1,29 |
+| Goles en contra / partido | 1,46 | 1,40 | 1,23 | 1,00 |
+| Goles a favor 1ª parte | 0,54 | 0,40 | 0,54 | 0,86 |
+| Goles a favor 2ª parte | 0,62 | 0,40 | 0,69 | 0,43 |
+| Goles en contra 1ª parte | 0,38 | 0,40 | 0,54 | 0,14 |
+| Goles en contra 2ª parte | 1,08 | 1,00 | 0,69 | 0,86 |
+| Más de 1,5 goles | 69% | 60% | 69% | 57% |
+| Más de 2,5 goles | 54% | 40% | 62% | 43% |
+| Más de 3,5 goles | 38% | 20% | 15% | 29% |
+| Ambos marcan | 38% | 60% | 54% | 43% |
+| Portería a cero | 31% | 40% | 15% | 29% |
+| Se queda sin marcar | 38% | 20% | 31% | 29% |
+| xG a favor | 0,92 | 0,50 | 1,21 | 1,22 |
+| xG en contra | 1,50 | 1,50 | 1,66 | 1,78 |
+| Tiros / partido | 9,7 | 10,6 | 11,0 | 9,0 |
+| Tiros a puerta / partido | 3,2 | 2,8 | 3,8 | 4,0 |
+| Tiros recibidos | 12,6 | 10,6 | 17,7 | 22,3 |
+| Tiros a puerta recibidos | 3,7 | 3,6 | 5,4 | 5,7 |
+| Posesión media % | 50 | 55 | 46 | 40 |
+| Córners a favor | 5,1 | 6,4 | 3,5 | 2,3 |
+| Córners en contra | 4,4 | 2,6 | 5,7 | 7,2 |
+| Córners a favor 1ª parte | 2,6 | 3,8 | 1,8 | 1,7 |
 | Córners a favor 2ª parte | 2,5 | 2,6 | 1,8 | 0,7 |
-| Córners totales del partido | 9,3 | 9,0 | 9,2 | 9,5 |
-| Córners totales 1ª parte | 4,8 | 5,0 | 4,9 | 6,5 |
-| Córners totales 2ª parte | 4,5 | 4,0 | 4,2 | 3,0 |
-| Más de 8,5 córners | 64% | 60% | 58% | 67% |
-| Más de 9,5 córners | 55% | 40% | 50% | 50% |
-| Más de 10,5 córners | 27% | 40% | 42% | 33% |
+| Córners totales del partido | 9,5 | 9,0 | 9,2 | 9,5 |
+| Córners totales 1ª parte | 4,9 | 5,0 | 4,9 | 6,5 |
+| Córners totales 2ª parte | 4,6 | 4,0 | 4,2 | 3,0 |
+| Más de 8,5 córners | 67% | 60% | 58% | 67% |
+| Más de 9,5 córners | 58% | 40% | 50% | 50% |
+| Más de 10,5 córners | 33% | 40% | 42% | 33% |
 | Faltas cometidas | 11,5 | 10,8 | 12,7 | 11,8 |
-| Faltas recibidas | 16,6 | 17,6 | 12,8 | 12,0 |
+| Faltas recibidas | 16,0 | 17,6 | 12,8 | 12,0 |
 | Amarillas propias | 2,1 | 2,0 | 2,8 | 3,8 |
-| Amarillas del rival | 2,8 | 3,0 | 1,8 | 1,8 |
-| Rojas / partido | 0,18 | 0,20 | 0,00 | 0,00 |
+| Amarillas del rival | 2,6 | 3,0 | 1,8 | 1,8 |
+| Rojas / partido | 0,17 | 0,20 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Famalicao | Recibe Famalicao | Tarjetas Famalicao | Goles Academico Viseu | Recibe Academico Viseu | Tarjetas Academico Viseu |
 |---|---|---|---|---|---|---|
-| 1-15' | 4 | 1 | 2 | 2 | 3 | 7 |
+| 1-15' | 4 | 2 | 2 | 2 | 3 | 7 |
 | 16-30' | 0 | 2 | 2 | 4 | 1 | 2 |
 | 31-45' | 3 | 1 | 3 | 1 | 3 | 4 |
-| 46-60' | 1 | 3 | 3 | 2 | 2 | 4 |
-| 61-75' | 1 | 3 | 7 | 3 | 4 | 7 |
-| 76-90' | 6 | 5 | 13 | 4 | 3 | 14 |
+| 46-60' | 1 | 3 | 4 | 2 | 2 | 4 |
+| 61-75' | 1 | 5 | 8 | 3 | 4 | 7 |
+| 76-90' | 6 | 6 | 13 | 4 | 3 | 14 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -73,36 +73,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Famalicao
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | Primeira Liga | Benfica 4-0 Famalicao | fuera | 3-9 | 6 (1) - 24 (8) | 2-0 |
 | 2026-11-06 | Primeira Liga | Famalicao 1-0 Arouca | casa | 9-2 | 14 (5) - 7 (3) | 2-3 |
 | 2026-11-01 | Primeira Liga | SC Braga 3-0 Famalicao | fuera | 1-7 | 4 (1) - 15 (4) | 3-5 |
 | 2026-10-25 | Primeira Liga | Rio Ave 0-4 Famalicao | fuera | 2-4 | 12 (5) - 7 (2) | 0-3 |
 | 2026-10-18 | Taça de Portugal | Paredes 1-0 Famalicao | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-10-12 | Primeira Liga | Famalicao 1-4 Alverca | casa | 8-3 | 13 (2) - 14 (5) | 3-2 |
-| 2026-09-19 | Primeira Liga | Nacional 0-4 Famalicao | fuera | 3-7 | 12 (7) - 12 (3) | 3-3 |
 
 ## Jugadores de Famalicao
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| L. Carević | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| Mathias De Amorim | M | 11 | 977 | 0 | 3 | 6 | 0,5 | 0 | 0,0 | 21 | 32 | 2,9 | 3 | 0 |
-| Sorriso | M | 11 | 877 | 2 | 2 | 14 | 1,3 | 7 | 0,6 | 6 | 28 | 2,5 | 2 | 0 |
-| Rodrigo Pinheiro | D | 10 | 873 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 11 | 16 | 1,6 | 1 | 1 |
-| G. Koutsias | F | 11 | 857 | 5 | 0 | 13 | 1,2 | 8 | 0,7 | 7 | 9 | 0,8 | 0 | 0 |
-| F. van Breemen | D | 9 | 765 | 1 | 0 | 4 | 0,4 | 1 | 0,1 | 11 | 9 | 1,0 | 3 | 0 |
-| Pedro Francisco | D | 10 | 718 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 4 | 11 | 1,1 | 2 | 0 |
+| L. Carević | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Mathias De Amorim | M | 12 | 1063 | 0 | 3 | 6 | 0,5 | 0 | 0,0 | 22 | 35 | 2,9 | 3 | 0 |
+| Rodrigo Pinheiro | D | 11 | 963 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 15 | 16 | 1,5 | 2 | 1 |
+| Sorriso | M | 12 | 944 | 2 | 2 | 14 | 1,2 | 7 | 0,6 | 8 | 28 | 2,3 | 2 | 0 |
+| G. Koutsias | F | 12 | 934 | 5 | 0 | 14 | 1,2 | 8 | 0,7 | 7 | 10 | 0,8 | 0 | 0 |
+| F. van Breemen | D | 10 | 855 | 1 | 0 | 5 | 0,5 | 1 | 0,1 | 11 | 9 | 0,9 | 3 | 0 |
+| Pedro Francisco | D | 11 | 808 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 5 | 12 | 1,1 | 2 | 0 |
+| T. van de Looi | M | 8 | 648 | 0 | 0 | 6 | 0,8 | 1 | 0,1 | 7 | 3 | 0,4 | 0 | 0 |
 | L. Realpe | D | 8 | 646 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 6 | 4 | 0,5 | 1 | 0 |
-| T. van de Looi | M | 7 | 558 | 0 | 0 | 5 | 0,7 | 1 | 0,1 | 7 | 3 | 0,4 | 0 | 0 |
-| Víctor Rofino | D | 6 | 540 | 1 | 0 | 1 | 0,2 | 1 | 0,2 | 4 | 2 | 0,3 | 2 | 0 |
-| Gil Dias | F | 10 | 496 | 0 | 1 | 3 | 0,3 | 1 | 0,1 | 7 | 6 | 0,6 | 1 | 0 |
-| R. Beney | M | 9 | 417 | 1 | 0 | 8 | 0,9 | 5 | 0,6 | 10 | 8 | 0,9 | 1 | 1 |
-| Pedro Santos | M | 9 | 412 | 1 | 1 | 3 | 0,3 | 1 | 0,1 | 8 | 12 | 1,3 | 1 | 0 |
+| Víctor Rofino | D | 7 | 630 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 5 | 2 | 0,3 | 2 | 0 |
+| Gil Dias | F | 11 | 519 | 0 | 1 | 4 | 0,4 | 1 | 0,1 | 7 | 6 | 0,5 | 1 | 0 |
+| R. Beney | M | 10 | 484 | 1 | 0 | 8 | 0,8 | 5 | 0,5 | 10 | 9 | 0,9 | 1 | 1 |
+| Pedro Santos | M | 10 | 479 | 1 | 1 | 4 | 0,4 | 2 | 0,2 | 11 | 13 | 1,3 | 2 | 0 |
 | Marcos Peña | M | 6 | 402 | 0 | 1 | 3 | 0,5 | 1 | 0,2 | 3 | 2 | 0,3 | 1 | 0 |
-| Tamás Szücs | M | 6 | 338 | 0 | 0 | 4 | 0,7 | 0 | 0,0 | 1 | 5 | 0,8 | 0 | 0 |
-| Paulo Moreira | M | 5 | 273 | 1 | 0 | 2 | 0,4 | 1 | 0,2 | 6 | 8 | 1,6 | 1 | 0 |
+| Tamás Szücs | M | 7 | 342 | 0 | 0 | 4 | 0,6 | 0 | 0,0 | 1 | 5 | 0,7 | 0 | 0 |
+| Paulo Moreira | M | 6 | 296 | 1 | 0 | 2 | 0,3 | 1 | 0,2 | 6 | 9 | 1,5 | 1 | 0 |
 | Gustavo Garcia | D | 4 | 252 | 0 | 0 | 2 | 0,5 | 0 | 0,0 | 1 | 2 | 0,5 | 0 | 0 |
-| Óscar Aranda | F | 10 | 195 | 2 | 1 | 10 | 1,0 | 6 | 0,6 | 2 | 10 | 1,0 | 2 | 0 |
+| Óscar Aranda | F | 11 | 218 | 2 | 1 | 11 | 1,0 | 6 | 0,5 | 2 | 10 | 0,9 | 2 | 0 |
 | U. Abubakar | F | 7 | 98 | 0 | 0 | 5 | 0,7 | 2 | 0,3 | 4 | 4 | 0,6 | 0 | 0 |
-| Leny Meyer | D | 4 | 91 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 1 | 0,2 | 1 | 0 |
+| P. Salas | F | 5 | 92 | 0 | 0 | 2 | 0,4 | 1 | 0,2 | 4 | 3 | 0,6 | 0 | 0 |
 
 ## Últimos partidos de Academico Viseu
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

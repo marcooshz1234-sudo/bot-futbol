@@ -1,5 +1,40 @@
 # Lecciones del bot
 
+## 2026-11-30
+
+```
+🧠 LECCIONES DEL 30/11
+Picks del bot: 3 ✅ · 1 ❌
+
+❌ Lo que falló en lo publicado:
+• AC Milan gana las dos partes → Marcador: 0–1
+• AC Milan marca 2 o más → 1 de 2 goles
+• AC Milan marca en las dos partes → Marcador: 0–1
+• Atalanta hace más tiros a puerta → Tiros a puerta: 8 – 4
+• Cagliari gana alguna de las dos partes → Marcador: 0–1
+• Cagliari hace más córners → Córners: 2 – 7
+• Cagliari hace más de 2,5 córners → 2 de 3 córners
+• Cagliari marca en las dos partes → Marcador: 0–1
+• Cagliari marca → 0 de 1 gol
+• Espanyol gana alguna de las dos partes → Marcador: 0–0
+• Famalicao gana alguna de las dos partes → Marcador: 4–0
+• Famalicao marca 2 o más → 0 de 2 goles
+• Famalicao marca → 0 de 1 gol
+• Famalicao o empate → Marcador: 4–0
+• Gana el Espanyol → Marcador: 0–0
+
+❌ Fallos de los picks del bot y por qué:
+• Cagliari marca — Cagliari no marcó lo esperado (0-1)
+
+📐 Modelo: 438/700 aciertos reales (63%) frente al 71% que prometían las estadísticas y el 70% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo tipo corners: 13/29 (-7 pts)
+⬆️ premio liga Segunda: 30/39 (+6 pts)
+⬇️ castigo mercado Total - Home|Over 0.5: 13/21 (-4 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-11-29
 
 ```

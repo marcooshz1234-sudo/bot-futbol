@@ -1,47 +1,46 @@
 # Portugalete – Deportivo La Coruna
 **Copa del Rey** · Round of 64 · 02/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
-_Actualizadas: 30/11 09:11_
+_Actualizadas: 01/12 02:56_
 
-- **1X2:** 1 **7.00**  ·  X **6.00**  ·  2 **1.28**
-- **Doble oportunidad:** 1X **3.50**  ·  12 **1.12**  ·  X2 **1.10**
-- **Ambos marcan:** Sí **2.00**  ·  No **1.75**
+- **1X2:** 1 **6.50**  ·  X **5.00**  ·  2 **1.40**
+- **Doble oportunidad:** 1X **2.75**  ·  12 **1.17**  ·  X2 **1.11**
+- **Ambos marcan:** Sí **1.95**  ·  No **1.80**
 - **Goles más/menos:**
-    - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.53** · menos **2.40**
-    - 3,5: más **2.38** · menos **1.53**
-    - 4,5: más **4.00** · menos **1.22**
-    - 5,5: más **9.00** · menos **1.07**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.65** · menos **2.20**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.20** · menos **1.62**
-    - 2,5: más **5.00** · menos **1.17**
-    - 3,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.38** · menos **1.53**
+    - 2,5: más **6.00** · menos **1.12**
 - **Goles del local:**
-    - 0,5: más **1.80** · menos **1.91**
-    - 1,5: más **5.00** · menos **1.17**
+    - 0,5: más **1.67** · menos **2.10**
+    - 1,5: más **4.33** · menos **1.20**
 - **Goles del visitante:**
-    - 0,5: más **1.07** · menos **9.00**
-    - 1,5: más **1.36** · menos **3.00**
-    - 2,5: más **2.10** · menos **1.67**
-    - 3,5: más **3.75** · menos **1.25**
-    - 4,5: más **8.00** · menos **1.08**
-- **1X2 descanso:** 1 **8.50**  ·  X **2.75**  ·  2 **1.67**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.50** · menos **2.50**
+    - 2,5: más **2.50** · menos **1.50**
+    - 3,5: más **5.00** · menos **1.17**
+    - 4,5: más **11.00** · menos **1.05**
+- **1X2 descanso:** 1 **7.00**  ·  X **2.50**  ·  2 **1.91**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
-    - 3,5: más **9.00** · menos **1.07**
-- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
-- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
-- **To Win Either Half:** 1 **4.33**  ·  2 **1.17**
-- **To Score In Both Halves By Teams:** 1 **10.00**  ·  2 **1.83**
-- **Win Both Halves:** 1 **41.00**  ·  2 **2.62**
-- **Results/Both Teams Score:** Home/Yes **13.00**  ·  Draw/Yes **8.00**  ·  Away/Yes **3.00**  ·  Home/No **13.00**  ·  Draw/No **19.00**  ·  Away/No **2.10**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **4.00**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **2.75**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
+- **To Win Either Half:** 1 **3.50**  ·  2 **1.25**
+- **To Score In Both Halves By Teams:** 1 **8.00**  ·  2 **2.20**
+- **Win Both Halves:** 1 **29.00**  ·  2 **3.40**
+- **Results/Both Teams Score:** Home/Yes **11.00**  ·  Draw/Yes **6.50**  ·  Away/Yes **3.10**  ·  Home/No **11.00**  ·  Draw/No **15.00**  ·  Away/No **2.38**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **10.00**  ·  u/no 2.5 **2.62**
 
 ## Estadísticas de equipo
 | | Portugalete (total) | Portugalete en casa | Deportivo La Coruna (total) | Deportivo La Coruna fuera |

@@ -1,10 +1,52 @@
 # GO Ahead Eagles – FC OSS
 **KNVB Beker** · Round of 32 · 01/12/2026 21:00 (hora España) · De Adelaarshorst
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 01/12 02:56_
+
+- **1X2:** 1 **1.17**  ·  X **7.00**  ·  2 **13.00**
+- **Doble oportunidad:** 1X **1.04**  ·  12 **1.10**  ·  X2 **5.00**
+- **Ambos marcan:** Sí **1.91**  ·  No **1.80**
+- **Goles más/menos:**
+    - 1,5: más **1.10** · menos **7.00**
+    - 2,5: más **1.33** · menos **3.40**
+    - 3,5: más **1.83** · menos **1.83**
+    - 4,5: más **2.75** · menos **1.40**
+    - 5,5: más **5.00** · menos **1.17**
+    - 6,5: más **10.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **10.00** · menos **1.06**
+- **Goles del local:**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.62** · menos **2.20**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **4.50** · menos **1.18**
+    - 5,5: más **10.00** · menos **1.06**
+- **Goles del visitante:**
+    - 0,5: más **1.83** · menos **1.83**
+    - 1,5: más **5.50** · menos **1.14**
+- **Córners más/menos:**
+    - 11,5: más **2.00** · menos **1.80**
+- **1X2 descanso:** 1 **1.50**  ·  X **3.25**  ·  2 **11.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.53** · menos **2.38**
+    - 2,5: más **2.62** · menos **1.44**
+    - 3,5: más **5.50** · menos **1.14**
+    - 4,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **1.10**  ·  2 **5.50**
+- **To Score In Both Halves By Teams:** 1 **1.57**  ·  2 **10.00**
+- **Win Both Halves:** 1 **2.10**  ·  2 **51.00**
+- **Results/Both Teams Score:** Home/Yes **2.50**  ·  Draw/Yes **8.50**  ·  Away/Yes **21.00**  ·  Home/No **2.00**  ·  Draw/No **23.00**  ·  Away/No **26.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **3.10**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **3.75**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **1.95**  ·  Menos de 5 **2.60**  ·  Más de 5.5 **2.00**  ·  Menos de 5.5 **1.80**
 
 ## Estadísticas de equipo
 | | GO Ahead Eagles (total) | GO Ahead Eagles en casa | FC OSS (total) | FC OSS fuera |

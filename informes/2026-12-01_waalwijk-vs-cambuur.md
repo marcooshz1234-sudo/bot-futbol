@@ -1,10 +1,53 @@
 # Waalwijk – Cambuur
 **KNVB Beker** · Round of 32 · 01/12/2026 18:45 (hora España) · Mandemakers Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 01/12 02:55_
+
+- **1X2:** 1 **3.00**  ·  X **3.70**  ·  2 **2.15**
+- **Doble oportunidad:** 1X **1.70**  ·  12 **1.28**  ·  X2 **1.36**
+- **Ambos marcan:** Sí **1.36**  ·  No **3.00**
+- **Goles más/menos:**
+    - 1,5: más **1.11** · menos **6.50**
+    - 2,5: más **1.40** · menos **2.88**
+    - 3,5: más **1.91** · menos **1.80**
+    - 4,5: más **3.25** · menos **1.33**
+    - 5,5: más **6.00** · menos **1.12**
+    - 6,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
+- **Goles del visitante:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **7.00** · menos **1.10**
+- **Córners más/menos:**
+    - 10: más **1.90** · menos **1.90**
+    - 10,5: más **2.10** · menos **1.67**
+- **1X2 descanso:** 1 **3.25**  ·  X **2.60**  ·  2 **2.60**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Both Teams Score - First Half:** Sí **3.25**  ·  No **1.33**
+- **Both Teams To Score - Second Half:** Sí **2.25**  ·  No **1.57**
+- **To Win Either Half:** 1 **1.83**  ·  2 **1.57**
+- **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **2.50**
+- **Win Both Halves:** 1 **10.00**  ·  2 **6.50**
+- **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.00**  ·  Away/Yes **3.25**  ·  Home/No **8.00**  ·  Draw/No **21.00**  ·  Away/No **5.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.57**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **4.00**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.85**  ·  Menos de 4.5 **1.95**
 
 ## Estadísticas de equipo
 | | Waalwijk (total) | Waalwijk en casa | Cambuur (total) | Cambuur fuera |

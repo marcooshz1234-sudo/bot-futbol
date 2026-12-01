@@ -1,19 +1,19 @@
 # FC Schalke 04 – Borussia Dortmund
 **Bundesliga** · Regular Season - 12 · 06/12/2026 15:30 (hora España) · Veltins Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
-_Actualizadas: 29/11 21:31_
+_Actualizadas: 01/12 02:58_
 
 - **1X2:** 1 **4.33**  ·  X **4.10**  ·  2 **1.67**
 - **Doble oportunidad:** 1X **2.15**  ·  12 **1.22**  ·  X2 **1.20**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
-    - 1,5: más **1.20** · menos **4.50**
-    - 2,5: más **1.62** · menos **2.30**
-    - 3,5: más **2.50** · menos **1.53**
-    - 4,5: más **4.50** · menos **1.20**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.57** · menos **2.38**
+    - 3,5: más **2.38** · menos **1.57**
+    - 4,5: más **4.33** · menos **1.22**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**

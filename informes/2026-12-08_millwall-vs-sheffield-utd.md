@@ -1,0 +1,139 @@
+# Millwall – Sheffield Utd
+**Championship** · Regular Season - 20 · 08/12/2026 20:45 (hora España) · The Den
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
+
+## Cuotas Bet365
+_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+
+## Estadísticas de equipo
+| | Millwall (total) | Millwall en casa | Sheffield Utd (total) | Sheffield Utd fuera |
+|---|---|---|---|---|
+| Partidos analizados | 21 | 10 | 21 | 12 |
+| Forma (últimos 5) | DDDDD | DDVED | EEVDV | EDVVD |
+| Balance | 6V 4E 11D | 3V 2E 5D | 9V 6E 6D | 5V 3E 4D |
+| Goles a favor / partido | 1,24 | 1,50 | 1,52 | 1,50 |
+| Goles en contra / partido | 1,57 | 1,20 | 1,10 | 1,25 |
+| Goles a favor 1ª parte | 0,62 | 0,70 | 0,86 | 1,00 |
+| Goles a favor 2ª parte | 0,62 | 0,80 | 0,67 | 0,50 |
+| Goles en contra 1ª parte | 0,62 | 0,40 | 0,52 | 0,50 |
+| Goles en contra 2ª parte | 0,95 | 0,80 | 0,57 | 0,75 |
+| Más de 1,5 goles | 71% | 60% | 71% | 75% |
+| Más de 2,5 goles | 62% | 60% | 57% | 67% |
+| Más de 3,5 goles | 33% | 40% | 29% | 25% |
+| Ambos marcan | 43% | 30% | 57% | 67% |
+| Portería a cero | 24% | 20% | 33% | 25% |
+| Se queda sin marcar | 33% | 50% | 19% | 17% |
+| xG a favor | 1,70 | 1,93 | 1,25 | 1,14 |
+| xG en contra | 1,40 | 1,28 | 1,27 | 1,23 |
+| Tiros / partido | 12,8 | 13,3 | 12,3 | 12,2 |
+| Tiros a puerta / partido | 3,7 | 4,5 | 4,5 | 3,9 |
+| Tiros recibidos | 14,8 | 14,7 | 12,6 | 12,7 |
+| Tiros a puerta recibidos | 4,2 | 4,3 | 3,8 | 3,9 |
+| Posesión media % | 47 | 45 | 47 | 44 |
+| Córners a favor | 4,8 | 5,8 | 4,1 | 3,8 |
+| Córners en contra | 6,4 | 6,6 | 5,6 | 6,3 |
+| Córners a favor 1ª parte | 2,0 | 3,0 | 1,6 | 1,5 |
+| Córners a favor 2ª parte | 2,8 | 2,8 | 2,6 | 2,2 |
+| Córners totales del partido | 11,2 | 12,4 | 9,8 | 10,1 |
+| Córners totales 1ª parte | 5,0 | 5,4 | 4,6 | 4,6 |
+| Córners totales 2ª parte | 6,2 | 7,0 | 5,2 | 5,5 |
+| Más de 8,5 córners | 71% | 90% | 67% | 67% |
+| Más de 9,5 córners | 62% | 80% | 48% | 42% |
+| Más de 10,5 córners | 57% | 80% | 29% | 25% |
+| Faltas cometidas | 12,6 | 12,9 | 10,9 | 10,9 |
+| Faltas recibidas | 9,7 | 10,9 | 13,4 | 12,6 |
+| Amarillas propias | 2,0 | 2,4 | 1,8 | 1,4 |
+| Amarillas del rival | 1,8 | 2,2 | 2,2 | 2,0 |
+| Rojas / partido | 0,10 | 0,20 | 0,10 | 0,17 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Millwall | Recibe Millwall | Tarjetas Millwall | Goles Sheffield Utd | Recibe Sheffield Utd | Tarjetas Sheffield Utd |
+|---|---|---|---|---|---|---|
+| 1-15' | 6 | 3 | 3 | 8 | 6 | 6 |
+| 16-30' | 3 | 5 | 6 | 5 | 1 | 2 |
+| 31-45' | 4 | 5 | 9 | 5 | 4 | 6 |
+| 46-60' | 4 | 6 | 6 | 3 | 3 | 9 |
+| 61-75' | 1 | 4 | 7 | 4 | 3 | 11 |
+| 76-90' | 8 | 10 | 13 | 7 | 6 | 7 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-01-31 · Championship: Millwall 1-1 Sheffield Utd
+- 2025-08-23 · Championship: Sheffield Utd 0-1 Millwall
+- 2025-04-08 · Championship: Sheffield Utd 0-1 Millwall
+- 2024-12-11 · Championship: Millwall 0-1 Sheffield Utd
+- 2023-02-18 · Championship: Millwall 3-2 Sheffield Utd
+- 2023-01-07 · FA Cup: Millwall 0-2 Sheffield Utd
+
+## Últimos partidos de Millwall
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-11-28 | Championship | Millwall 0-1 Burnley | casa | 10-6 | 18 (4) - 10 (6) | 2-3 |
+| 2026-11-25 | Championship | Stoke City 2-1 Millwall | fuera | 5-2 | 14 (4) - 20 (6) | 4-1 |
+| 2026-11-21 | Championship | Millwall 0-1 QPR | casa | 3-12 | 4 (1) - 31 (7) | 4-1 |
+| 2026-11-07 | Championship | West Brom 3-0 Millwall | fuera | 4-7 | 6 (2) - 18 (6) | 2-1 |
+| 2026-11-03 | Championship | Birmingham 3-0 Millwall | fuera | 2-6 | 15 (2) - 19 (8) | 1-1 |
+| 2026-10-31 | Championship | Millwall 4-1 Derby | casa | 4-5 | 22 (9) - 13 (4) | 3-2 |
+
+## Jugadores de Millwall
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| J. Cooper | D | 21 | 1887 | 3 | 2 | 15 | 0,7 | 5 | 0,2 | 22 | 16 | 0,8 | 3 | 0 |
+| C. Taylor | D | 20 | 1805 | 2 | 2 | 21 | 1,1 | 8 | 0,4 | 9 | 12 | 0,6 | 1 | 0 |
+| C. Neghli | M | 21 | 1771 | 3 | 3 | 24 | 1,1 | 8 | 0,4 | 18 | 7 | 0,3 | 2 | 0 |
+| Zak Norton Sturge | D | 19 | 1480 | 0 | 1 | 5 | 0,3 | 0 | 0,0 | 22 | 19 | 1,0 | 4 | 1 |
+| Jenson Metcalfe | M | 20 | 1460 | 1 | 2 | 12 | 0,6 | 2 | 0,1 | 35 | 31 | 1,6 | 6 | 1 |
+| L. Dykes | F | 20 | 1303 | 4 | 2 | 28 | 1,4 | 9 | 0,5 | 26 | 8 | 0,4 | 4 | 0 |
+| M. Sykes | D | 18 | 1061 | 2 | 0 | 12 | 0,7 | 5 | 0,3 | 5 | 5 | 0,3 | 3 | 0 |
+| D. Mazou-Sacko | M | 14 | 1028 | 0 | 0 | 10 | 0,7 | 3 | 0,2 | 22 | 7 | 0,5 | 6 | 0 |
+| M. Crocombe | G | 11 | 945 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| K. Lisbie | M | 15 | 898 | 3 | 0 | 28 | 1,9 | 11 | 0,7 | 11 | 18 | 1,2 | 3 | 0 |
+| J. Osei-Tutu | D | 13 | 850 | 0 | 0 | 3 | 0,2 | 2 | 0,2 | 11 | 16 | 1,2 | 2 | 0 |
+| T. Arconte | F | 14 | 783 | 3 | 0 | 15 | 1,1 | 5 | 0,4 | 4 | 12 | 0,9 | 1 | 0 |
+| L. Cundle | M | 16 | 767 | 3 | 1 | 9 | 0,6 | 7 | 0,4 | 4 | 3 | 0,2 | 0 | 0 |
+| L. Jensen | G | 6 | 545 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| D. Kelly | M | 16 | 543 | 0 | 0 | 9 | 0,6 | 1 | 0,1 | 10 | 5 | 0,3 | 1 | 0 |
+| C. De Norre | M | 7 | 494 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 1 | 0,1 | 1 | 0 |
+| J. Coburn | F | 8 | 483 | 2 | 0 | 10 | 1,2 | 5 | 0,6 | 11 | 11 | 1,4 | 1 | 0 |
+| F. Marschall | G | 5 | 405 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
+| E. Baggott | D | 9 | 348 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 3 | 3 | 0,3 | 0 | 0 |
+| R. Leonard | D | 6 | 289 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 6 | 2 | 0,3 | 1 | 0 |
+
+## Últimos partidos de Sheffield Utd
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-11-28 | Championship | QPR 1-1 Sheffield Utd | fuera | 4-10 | 9 (3) - 11 (3) | 2-2 |
+| 2026-11-24 | Championship | Sheffield Utd 1-1 Southampton | casa | 9-6 | 20 (7) - 11 (3) | 3-3 |
+| 2026-11-21 | Championship | Sheffield Utd 4-0 Watford | casa | 3-1 | 12 (9) - 7 (3) | 6-7 |
+| 2026-11-07 | Championship | Charlton 2-1 Sheffield Utd | fuera | 6-1 | 13 (7) - 9 (2) | 1-4 |
+| 2026-11-03 | Championship | Preston 2-3 Sheffield Utd | fuera | 3-3 | 18 (5) - 6 (2) | 0-1 |
+| 2026-10-30 | Championship | Sheffield Utd 1-0 Wrexham | casa | 7-0 | 13 (4) - 9 (1) | 2-1 |
+
+## Jugadores de Sheffield Utd
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| M. Cooper | G | 20 | 1800 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 8 | 0,4 | 0 | 0 |
+| J. Tanganga | D | 19 | 1710 | 2 | 0 | 12 | 0,6 | 5 | 0,3 | 12 | 18 | 0,9 | 5 | 0 |
+| Sydie Peck | M | 20 | 1569 | 6 | 3 | 31 | 1,6 | 17 | 0,8 | 21 | 25 | 1,2 | 4 | 0 |
+| L. Kitching | D | 13 | 1170 | 0 | 0 | 9 | 0,7 | 2 | 0,2 | 19 | 2 | 0,2 | 7 | 0 |
+| M. McGuinness | D | 16 | 1142 | 1 | 0 | 8 | 0,5 | 1 | 0,1 | 10 | 9 | 0,6 | 1 | 0 |
+| T. Cannon | F | 19 | 1132 | 4 | 0 | 27 | 1,4 | 11 | 0,6 | 15 | 8 | 0,4 | 1 | 0 |
+| R. Donovan | M | 19 | 1129 | 2 | 3 | 21 | 1,1 | 10 | 0,5 | 23 | 39 | 2,1 | 3 | 0 |
+| B. Brereton | M | 16 | 1120 | 3 | 2 | 18 | 1,1 | 10 | 0,6 | 13 | 17 | 1,1 | 1 | 0 |
+| H. Choudhury | D | 14 | 1042 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 9 | 4 | 0,3 | 2 | 1 |
+| P. Bamford | F | 16 | 995 | 7 | 2 | 21 | 1,3 | 10 | 0,6 | 14 | 12 | 0,8 | 1 | 0 |
+| H. Burrows | D | 11 | 867 | 0 | 2 | 9 | 0,8 | 4 | 0,4 | 7 | 11 | 1,0 | 1 | 0 |
+| K. Phillips | M | 14 | 837 | 1 | 2 | 7 | 0,5 | 3 | 0,2 | 16 | 15 | 1,1 | 2 | 1 |
+| O. Arblaster | M | 19 | 835 | 1 | 0 | 6 | 0,3 | 1 | 0,1 | 4 | 14 | 0,7 | 2 | 0 |
+| T. Chong | F | 13 | 791 | 1 | 2 | 11 | 0,8 | 4 | 0,3 | 7 | 21 | 1,6 | 0 | 0 |
+| S. McCallum | D | 14 | 784 | 0 | 2 | 6 | 0,4 | 2 | 0,1 | 8 | 24 | 1,7 | 3 | 0 |
+| J. Rothwell | M | 10 | 592 | 0 | 3 | 8 | 0,8 | 1 | 0,1 | 4 | 1 | 0,1 | 0 | 0 |
+| J. Ayew | F | 11 | 514 | 2 | 1 | 12 | 1,1 | 6 | 0,5 | 9 | 13 | 1,2 | 1 | 0 |
+| Rhys Norrington-Davies | M | 10 | 458 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 9 | 3 | 0,3 | 3 | 0 |
+| T. Campbell | F | 15 | 421 | 0 | 1 | 8 | 0,5 | 3 | 0,2 | 11 | 0 | 0,0 | 0 | 0 |
+| Callum O'Hare | M | 5 | 391 | 2 | 0 | 3 | 0,6 | 2 | 0,4 | 1 | 15 | 3,0 | 0 | 0 |

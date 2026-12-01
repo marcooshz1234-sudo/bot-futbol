@@ -1,17 +1,17 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 696 · aciertos: 435 (62%) · beneficio a 1 € por pick: -66.82 €
+Picks ya jugados: 700 · aciertos: 438 (63%) · beneficio a 1 € por pick: -66.01 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
-| goles | 162 | 248 | 65% | -17.97 € |
+| goles | 163 | 250 | 65% | -18.17 € |
 | jugador | 144 | 222 | 65% | -23.41 € |
 | resultado | 92 | 144 | 64% | -3.36 € |
 | tarjetas | 18 | 33 | 55% | -4.58 € |
 | tiros | 7 | 13 | 54% | -1.07 € |
-| corners | 11 | 27 | 41% | -8.87 € |
+| corners | 13 | 29 | 45% | -7.86 € |
 | fueras de juego | 1 | 7 | 14% | -5.56 € |
 | tiros a puerta | 0 | 2 | 0% | -2.00 € |
 
@@ -34,25 +34,33 @@ Picks ya jugados: 696 · aciertos: 435 (62%) · beneficio a 1 € por pick: -66.
 | Away Player Shots · Nicolo Barella - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Radu Dragusin - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Evanilson - 1 | 2 | 3 | 67% |
-| Total - Home · Over 0.5 | 13 | 20 | 65% |
+| Corners 1x2 · Away | 2 | 3 | 67% |
 | Match Winner · Away | 11 | 17 | 65% |
 | Away Corners Over/Under · Over 3.5 | 5 | 8 | 62% |
+| Total - Home · Over 0.5 | 13 | 21 | 62% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
 | Shots.1x2 · Away | 4 | 7 | 57% |
 | Total - Away · Over 0.5 | 28 | 50 | 56% |
-| Both Teams Score · Yes | 12 | 23 | 52% |
+| Both Teams Score · Yes | 13 | 24 | 54% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
 | To Win Either Half · Away | 6 | 13 | 46% |
 | Double Chance · Draw/Away | 13 | 29 | 45% |
 | Total Goals/Both Teams To Score · o/yes 2.5 | 3 | 8 | 38% |
 | Away Team Total Cards · Over 1.5 | 2 | 6 | 33% |
 | Total Shots · Over 26.5 | 1 | 3 | 33% |
+| Corners Over Under · Over 9.5 | 1 | 3 | 33% |
 | Player Fouls Committed · Koki Machida - 1 | 1 | 3 | 33% |
 | Away Corners Over/Under · Over 2.5 | 2 | 7 | 29% |
 | Home Team Total Cards · Over 0.5 | 1 | 4 | 25% |
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
+
+### 2026-11-30 · 3/4
+- ✅ Ambos marcan en Oviedo–Celta de Vigo II · 1.80 (2-2)
+- ✅ Más de 9,5 córners en Oviedo–Celta de Vigo II · 1.73 (2-2)
+- ❌ Cagliari marca · 1.53 (0-1)
+- ✅ SC Braga hace más córners · 1.28 (1-1)
 
 ### 2026-11-29 · 14/18
 - ✅ Thierno Barry: 2+ tiros · 1.33 (1-1)
@@ -135,8 +143,4 @@ Picks ya jugados: 696 · aciertos: 435 (62%) · beneficio a 1 € por pick: -66.
 ### 2026-11-24 · 1/2
 - ❌ Manchester City hace más de 0,5 fueras de juego · 1.53 (2-2)
 - ✅ Lens hace más de 3,5 córners · 1.62 (3-1)
-
-### 2026-11-23 · 2/2
-- ✅ Gana el Almeria · 1.90 (2-3)
-- ✅ Thierno Barry: 2+ tiros · 1.25 (4-0)
 

@@ -1,10 +1,10 @@
 # ADO Den Haag – Excelsior
 **Eredivisie** · Regular Season - 15 · 06/12/2026 16:45 (hora España) · WerkTalent Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
-_Actualizadas: 29/11 21:31_
+_Actualizadas: 01/12 02:58_
 
 - **1X2:** 1 **2.10**  ·  X **3.70**  ·  2 **3.10**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.28**  ·  X2 **1.70**
@@ -29,7 +29,7 @@ _Actualizadas: 29/11 21:31_
     - 1,5: más **2.25** · menos **1.57**
     - 2,5: más **5.50** · menos **1.14**
 - **Córners más/menos:**
-    - 9,5: más **1.90** · menos **1.90**
+    - 9,5: más **1.83** · menos **1.83**
 - **Córners 1X2:** 1 **1.62**  ·  X **8.00**  ·  2 **2.75**
 - **1X2 descanso:** 1 **2.62**  ·  X **2.38**  ·  2 **3.50**
 - **Goals Over/Under - Second Half:**

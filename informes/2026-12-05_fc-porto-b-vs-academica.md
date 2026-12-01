@@ -1,7 +1,7 @@
 # FC Porto B – Academica
 **Segunda Liga** · Regular Season - 13 · 05/12/2026 12:00 (hora España) · Estadio Luis Filipe Menezes
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | FC Porto B (total) | FC Porto B en casa | Academica (total) | Academica fuera |
 |---|---|---|---|---|
-| Partidos analizados | 11 | 5 | 14 | 8 |
-| Forma (últimos 5) | EDDEV | DEEDD | VEEDV | VEDVV |
-| Balance | 2V 3E 6D | 0V 2E 3D | 8V 2E 4D | 5V 1E 2D |
-| Goles a favor / partido | 1,00 | 0,80 | 1,79 | 2,00 |
-| Goles en contra / partido | 1,91 | 2,00 | 1,21 | 1,12 |
-| Goles a favor 1ª parte | 0,55 | 0,60 | 0,86 | 0,88 |
-| Goles a favor 2ª parte | 0,45 | 0,20 | 0,93 | 1,12 |
-| Goles en contra 1ª parte | 0,82 | 0,80 | 0,57 | 0,50 |
-| Goles en contra 2ª parte | 1,09 | 1,20 | 0,64 | 0,62 |
-| Más de 1,5 goles | 82% | 80% | 86% | 88% |
-| Más de 2,5 goles | 64% | 60% | 57% | 62% |
-| Más de 3,5 goles | 27% | 40% | 36% | 38% |
-| Ambos marcan | 55% | 60% | 50% | 62% |
-| Portería a cero | 9% | 0% | 36% | 38% |
-| Se queda sin marcar | 36% | 40% | 21% | 12% |
+| Partidos analizados | 11 | 5 | 15 | 8 |
+| Forma (últimos 5) | EDDEV | DEEDD | EVEED | VEDVV |
+| Balance | 2V 3E 6D | 0V 2E 3D | 8V 3E 4D | 5V 1E 2D |
+| Goles a favor / partido | 1,00 | 0,80 | 1,67 | 2,00 |
+| Goles en contra / partido | 1,91 | 2,00 | 1,13 | 1,12 |
+| Goles a favor 1ª parte | 0,55 | 0,60 | 0,80 | 0,88 |
+| Goles a favor 2ª parte | 0,45 | 0,20 | 0,87 | 1,12 |
+| Goles en contra 1ª parte | 0,82 | 0,80 | 0,53 | 0,50 |
+| Goles en contra 2ª parte | 1,09 | 1,20 | 0,60 | 0,62 |
+| Más de 1,5 goles | 82% | 80% | 80% | 88% |
+| Más de 2,5 goles | 64% | 60% | 53% | 62% |
+| Más de 3,5 goles | 27% | 40% | 33% | 38% |
+| Ambos marcan | 55% | 60% | 47% | 62% |
+| Portería a cero | 9% | 0% | 40% | 38% |
+| Se queda sin marcar | 36% | 40% | 27% | 12% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
-| Tiros / partido | 8,8 | 10,0 | 9,8 | 10,7 |
-| Tiros a puerta / partido | 5,0 | 4,0 | 3,2 | 3,3 |
-| Tiros recibidos | 16,6 | 16,0 | 17,0 | 17,0 |
-| Tiros a puerta recibidos | 6,4 | 6,5 | 5,5 | 5,7 |
-| Posesión media % | 43 | 38 | 40 | 39 |
-| Córners a favor | 1,3 | 1,6 | 1,5 | 2,4 |
-| Córners en contra | 4,7 | 2,8 | 2,7 | 4,4 |
-| Córners a favor 1ª parte | 0,6 | 0,8 | 0,6 | 1,2 |
-| Córners a favor 2ª parte | 0,7 | 0,8 | 0,9 | 1,2 |
-| Córners totales del partido | 6,0 | 4,4 | 4,3 | 6,8 |
-| Córners totales 1ª parte | 3,2 | 2,6 | 1,5 | 2,6 |
-| Córners totales 2ª parte | 2,8 | 1,8 | 2,7 | 4,2 |
-| Más de 8,5 córners | 40% | 20% | 27% | 40% |
-| Más de 9,5 córners | 40% | 20% | 27% | 40% |
-| Más de 10,5 córners | 40% | 20% | 27% | 40% |
+| Tiros / partido | 8,8 | 10,0 | 12,2 | 10,7 |
+| Tiros a puerta / partido | 5,0 | 4,0 | 3,6 | 3,3 |
+| Tiros recibidos | 16,6 | 16,0 | 16,8 | 17,0 |
+| Tiros a puerta recibidos | 6,4 | 6,5 | 5,8 | 5,7 |
+| Posesión media % | 43 | 38 | 43 | 39 |
+| Córners a favor | 1,3 | 1,6 | 2,0 | 2,4 |
+| Córners en contra | 4,7 | 2,8 | 3,2 | 4,4 |
+| Córners a favor 1ª parte | 0,6 | 0,8 | 0,7 | 1,2 |
+| Córners a favor 2ª parte | 0,7 | 0,8 | 1,3 | 1,2 |
+| Córners totales del partido | 6,0 | 4,4 | 5,2 | 6,8 |
+| Córners totales 1ª parte | 3,2 | 2,6 | 2,0 | 2,6 |
+| Córners totales 2ª parte | 2,8 | 1,8 | 3,2 | 4,2 |
+| Más de 8,5 córners | 40% | 20% | 33% | 40% |
+| Más de 9,5 córners | 40% | 20% | 33% | 40% |
+| Más de 10,5 córners | 40% | 20% | 33% | 40% |
 | Faltas cometidas | – | – | 17,0 | 17,0 |
 | Faltas recibidas | – | – | 12,0 | 12,0 |
-| Amarillas propias | 3,3 | 3,4 | 1,8 | 2,0 |
-| Amarillas del rival | 3,2 | 2,6 | 2,3 | 2,6 |
-| Rojas / partido | 0,00 | 0,00 | 0,18 | 0,20 |
+| Amarillas propias | 3,3 | 3,4 | 2,2 | 2,0 |
+| Amarillas del rival | 3,2 | 2,6 | 2,2 | 2,6 |
+| Rojas / partido | 0,00 | 0,00 | 0,25 | 0,20 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles FC Porto B | Recibe FC Porto B | Tarjetas FC Porto B | Goles Academica | Recibe Academica | Tarjetas Academica |
 |---|---|---|---|---|---|---|
 | 1-15' | 0 | 2 | 2 | 4 | 2 | 1 |
 | 16-30' | 3 | 5 | 1 | 2 | 4 | 3 |
-| 31-45' | 3 | 2 | 7 | 6 | 2 | 9 |
+| 31-45' | 3 | 2 | 7 | 6 | 2 | 11 |
 | 46-60' | 1 | 4 | 5 | 5 | 3 | 5 |
-| 61-75' | 2 | 1 | 3 | 2 | 3 | 7 |
-| 76-90' | 2 | 7 | 16 | 6 | 3 | 7 |
+| 61-75' | 2 | 1 | 3 | 2 | 3 | 9 |
+| 76-90' | 2 | 7 | 16 | 6 | 3 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -86,12 +86,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Academica
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | Segunda Liga | Academica 0-0 Torreense | casa | 7-8 | 22 (5) - 16 (7) | 7-1 |
 | 2026-11-22 | Taça de Portugal | Sanjoanense 1-2 Academica | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Segunda Liga | Portimonense 0-0 Academica | fuera | 1-13 | 6 (1) - 21 (8) | 2-4 |
 | 2026-11-07 | Segunda Liga | Academica 1-1 Amarante | casa | 5-8 | 7 (3) - 17 (5) | 1-3 |
 | 2026-11-01 | Segunda Liga | Vizela 2-1 Academica | fuera | 6-1 | 10 (3) - 12 (5) | 2-1 |
 | 2026-10-24 | Segunda Liga | Academica 4-0 Leixoes | casa | –-– | – (–) - – (–) | 2-2 |
-| 2026-10-17 | Taça de Portugal | Academica 3-2 Amarante | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Academica
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

@@ -5725,7 +5725,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.621
-  }
+  },
+  "estado": null,
+  "marcador": [
+   0,
+   0
+  ]
  },
  {
   "tipster": "PABLO ANALISTA",
@@ -5748,7 +5753,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.621
-  }
+  },
+  "estado": null,
+  "marcador": [
+   0,
+   0
+  ]
  },
  {
   "tipster": "STAKE REAL | JB APUESTAS",
@@ -5772,7 +5782,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.595
-  }
+  },
+  "estado": null,
+  "marcador": [
+   0,
+   0
+  ]
  },
  {
   "tipster": "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️",
@@ -5795,7 +5810,12 @@
   "analisis": {
    "liga": "Serie A",
    "prob_cuota": 0.625
-  }
+  },
+  "estado": null,
+  "marcador": [
+   0,
+   1
+  ]
  },
  {
   "tipster": "ENZO TIPSTER🇦🇷",
@@ -5818,7 +5838,12 @@
   "analisis": {
    "liga": "Serie A",
    "prob_cuota": 0.667
-  }
+  },
+  "estado": null,
+  "marcador": [
+   0,
+   1
+  ]
  },
  {
   "tipster": "MERIDIANPICKS 🌐",
@@ -5840,7 +5865,12 @@
    "prob_cuota": 0.546,
    "prob_pinnacle": 0.614,
    "valor_pinnacle": 0.124
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   2,
+   2
+  ]
  },
  {
   "tipster": "MERIDIANPICKS 🌐",
@@ -5860,7 +5890,12 @@
    "liga": "Serie A",
    "cuota_bet365": 1.75,
    "prob_cuota": 0.5
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   0,
+   1
+  ]
  },
  {
   "tipster": "MERIDIANPICKS 🌐",
@@ -5880,7 +5915,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.22,
    "prob_cuota": 0.513
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   0,
+   0
+  ]
  },
  {
   "tipster": "MERIDIANPICKS 🌐",
@@ -5900,6 +5940,11 @@
    "liga": "La Liga",
    "cuota_bet365": 2.1,
    "prob_cuota": 0.513
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   0,
+   0
+  ]
  }
 ]

@@ -1,14 +1,14 @@
 # FC Cartagena – Elche
 **Copa del Rey** · Round of 64 · 01/12/2026 21:00 (hora España) · Estadio Municipal Cartagonova
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
-_Actualizadas: 30/11 09:11_
+_Actualizadas: 01/12 02:56_
 
-- **1X2:** 1 **3.60**  ·  X **3.25**  ·  2 **1.90**
-- **Doble oportunidad:** 1X **1.67**  ·  12 **1.30**  ·  X2 **1.30**
-- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **1X2:** 1 **3.40**  ·  X **3.40**  ·  2 **2.10**
+- **Doble oportunidad:** 1X **1.70**  ·  12 **1.30**  ·  X2 **1.30**
+- **Ambos marcan:** Sí **1.53**  ·  No **2.38**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.18** · menos **4.50**
@@ -21,34 +21,35 @@ _Actualizadas: 30/11 09:11_
     - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **6.00** · menos **1.12**
 - **Goles del local:**
-    - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **7.00** · menos **1.10**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
 - **Goles del visitante:**
-    - 0,5: más **1.14** · menos **5.50**
-    - 1,5: más **1.73** · menos **2.00**
-    - 2,5: más **3.40** · menos **1.30**
-    - 3,5: más **8.00** · menos **1.08**
-- **Córners más/menos:**
-    - 9,5: más **2.00** · menos **1.73**
-- **Córners 1X2:** 1 **2.10**  ·  X **8.00**  ·  2 **1.91**
-- **1X2 descanso:** 1 **4.00**  ·  X **2.38**  ·  2 **2.50**
-- **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
+- **Córners más/menos:**
+    - 9,5: más **2.02** · menos **1.78**
+- **Córners 1X2:** 1 **2.10**  ·  X **8.00**  ·  2 **1.91**
+- **1X2 descanso:** 1 **3.60**  ·  X **2.38**  ·  2 **2.60**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **9.00** · menos **1.07**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
 - **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
-- **To Win Either Half:** 1 **2.20**  ·  2 **1.50**
-- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **2.62**
-- **Win Both Halves:** 1 **13.00**  ·  2 **5.50**
-- **Results/Both Teams Score:** Home/Yes **6.50**  ·  Draw/Yes **4.00**  ·  Away/Yes **3.50**  ·  Home/No **8.00**  ·  Draw/No **13.00**  ·  Away/No **3.75**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **3.00**
+- **To Win Either Half:** 1 **2.00**  ·  2 **1.57**
+- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **2.75**
+- **Win Both Halves:** 1 **11.00**  ·  2 **6.50**
+- **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.00**  ·  Away/Yes **3.75**  ·  Home/No **7.00**  ·  Draw/No **13.00**  ·  Away/No **4.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **3.00**
 - **Home Corners Over/Under:**
     - 4,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
     - 4,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
 
 ## Estadísticas de equipo
 | | FC Cartagena (total) | FC Cartagena en casa | Elche (total) | Elche fuera |

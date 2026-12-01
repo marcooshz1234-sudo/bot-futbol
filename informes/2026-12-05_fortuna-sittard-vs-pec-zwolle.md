@@ -1,7 +1,7 @@
 # Fortuna Sittard – PEC Zwolle
 **Eredivisie** · Regular Season - 15 · 05/12/2026 21:00 (hora España) · Fortuna Sittard Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
 _Actualizadas: 30/11 09:13_

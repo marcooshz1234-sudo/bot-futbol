@@ -455,9 +455,10 @@
  },
  "Darren England": {
   "tarjetas": [
+   3,
    4
   ],
-  "act": "2026-11-19"
+  "act": "2026-12-01"
  },
  "Bastein Dechepy": {
   "tarjetas": [
@@ -1236,5 +1237,29 @@
    5
   ],
   "act": "2026-11-30"
+ },
+ "Craig Pawson": {
+  "tarjetas": [
+   2
+  ],
+  "act": "2026-12-01"
+ },
+ "Valerio Crezzini": {
+  "tarjetas": [
+   4,
+   6,
+   2,
+   4,
+   4,
+   3,
+   0
+  ],
+  "act": "2026-12-01"
+ },
+ "Thomas Bramall": {
+  "tarjetas": [
+   4
+  ],
+  "act": "2026-12-01"
  }
 }

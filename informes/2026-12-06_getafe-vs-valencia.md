@@ -1,20 +1,20 @@
 # Getafe – Valencia
 **LaLiga** · Regular Season - 15 · 06/12/2026 18:30 (hora España) · Coliseum
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
-_Actualizadas: 29/11 21:32_
+_Actualizadas: 01/12 02:58_
 
 - **1X2:** 1 **2.35**  ·  X **2.90**  ·  2 **3.30**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.40**  ·  X2 **1.57**
 - **Ambos marcan:** Sí **2.10**  ·  No **1.67**
 - **Goles más/menos:**
-    - 0,5: más **1.11** · menos **6.50**
+    - 0,5: más **1.12** · menos **6.00**
     - 1,5: más **1.53** · menos **2.50**
-    - 2,5: más **2.62** · menos **1.50**
+    - 2,5: más **2.75** · menos **1.44**
     - 3,5: más **5.00** · menos **1.17**
-    - 4,5: más **11.00** · menos **1.05**
+    - 4,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.57** · menos **2.25**
     - 1,5: más **3.75** · menos **1.25**
@@ -48,53 +48,53 @@ _Actualizadas: 29/11 21:32_
 ## Estadísticas de equipo
 | | Getafe (total) | Getafe en casa | Valencia (total) | Valencia fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 10 | 15 | 7 |
-| Forma (últimos 5) | DDDDV | DDVDE | EVVDV | VVVEV |
-| Balance | 5V 4E 11D | 4V 3E 3D | 4V 4E 7D | 4V 1E 2D |
-| Goles a favor / partido | 0,90 | 1,30 | 1,07 | 1,71 |
-| Goles en contra / partido | 1,70 | 1,40 | 1,40 | 0,86 |
-| Goles a favor 1ª parte | 0,25 | 0,30 | 0,53 | 1,00 |
-| Goles a favor 2ª parte | 0,65 | 1,00 | 0,53 | 0,71 |
-| Goles en contra 1ª parte | 0,85 | 0,80 | 0,53 | 0,43 |
-| Goles en contra 2ª parte | 0,85 | 0,60 | 0,87 | 0,43 |
-| Más de 1,5 goles | 70% | 70% | 53% | 43% |
-| Más de 2,5 goles | 45% | 40% | 47% | 43% |
-| Más de 3,5 goles | 25% | 30% | 33% | 43% |
-| Ambos marcan | 45% | 60% | 33% | 29% |
-| Portería a cero | 10% | 20% | 40% | 57% |
-| Se queda sin marcar | 45% | 20% | 40% | 14% |
-| xG a favor | 0,84 | 0,97 | 0,94 | 0,95 |
-| xG en contra | 1,59 | 1,59 | 1,45 | 1,12 |
-| Tiros / partido | 11,5 | 13,3 | 10,1 | 8,5 |
-| Tiros a puerta / partido | 3,2 | 4,0 | 2,8 | 2,3 |
-| Tiros recibidos | 14,5 | 12,7 | 16,0 | 16,0 |
+| Partidos analizados | 21 | 10 | 15 | 7 |
+| Forma (últimos 5) | EDDDD | DDVDE | EVVDV | VVVEV |
+| Balance | 5V 5E 11D | 4V 3E 3D | 4V 4E 7D | 4V 1E 2D |
+| Goles a favor / partido | 0,86 | 1,30 | 1,07 | 1,71 |
+| Goles en contra / partido | 1,62 | 1,40 | 1,40 | 0,86 |
+| Goles a favor 1ª parte | 0,24 | 0,30 | 0,53 | 1,00 |
+| Goles a favor 2ª parte | 0,62 | 1,00 | 0,53 | 0,71 |
+| Goles en contra 1ª parte | 0,81 | 0,80 | 0,53 | 0,43 |
+| Goles en contra 2ª parte | 0,81 | 0,60 | 0,87 | 0,43 |
+| Más de 1,5 goles | 67% | 70% | 53% | 43% |
+| Más de 2,5 goles | 43% | 40% | 47% | 43% |
+| Más de 3,5 goles | 24% | 30% | 33% | 43% |
+| Ambos marcan | 43% | 60% | 33% | 29% |
+| Portería a cero | 14% | 20% | 40% | 57% |
+| Se queda sin marcar | 48% | 20% | 40% | 14% |
+| xG a favor | 0,82 | 0,97 | 0,94 | 0,95 |
+| xG en contra | 1,58 | 1,59 | 1,45 | 1,12 |
+| Tiros / partido | 11,4 | 13,3 | 10,1 | 8,5 |
+| Tiros a puerta / partido | 3,1 | 4,0 | 2,8 | 2,3 |
+| Tiros recibidos | 14,3 | 12,7 | 16,0 | 16,0 |
 | Tiros a puerta recibidos | 4,8 | 4,1 | 5,2 | 5,0 |
-| Posesión media % | 42 | 42 | 44 | 47 |
-| Córners a favor | 4,4 | 4,9 | 4,1 | 4,0 |
+| Posesión media % | 41 | 42 | 44 | 47 |
+| Córners a favor | 4,3 | 4,9 | 4,1 | 4,0 |
 | Córners en contra | 5,0 | 5,4 | 5,2 | 5,8 |
-| Córners a favor 1ª parte | 2,1 | 2,5 | 1,5 | 1,8 |
+| Córners a favor 1ª parte | 1,9 | 2,5 | 1,5 | 1,8 |
 | Córners a favor 2ª parte | 2,4 | 2,4 | 2,6 | 2,2 |
-| Córners totales del partido | 9,4 | 10,3 | 9,3 | 9,8 |
-| Córners totales 1ª parte | 4,2 | 4,7 | 4,4 | 5,0 |
+| Córners totales del partido | 9,3 | 10,3 | 9,3 | 9,8 |
+| Córners totales 1ª parte | 4,0 | 4,7 | 4,4 | 5,0 |
 | Córners totales 2ª parte | 5,3 | 5,6 | 4,9 | 4,8 |
-| Más de 8,5 córners | 53% | 70% | 57% | 67% |
-| Más de 9,5 córners | 47% | 60% | 57% | 67% |
-| Más de 10,5 córners | 37% | 40% | 36% | 33% |
-| Faltas cometidas | 14,1 | 12,4 | 13,2 | 12,2 |
-| Faltas recibidas | 13,3 | 13,8 | 11,1 | 10,8 |
-| Amarillas propias | 3,1 | 2,8 | 2,4 | 2,2 |
-| Amarillas del rival | 2,6 | 2,7 | 2,4 | 2,0 |
-| Rojas / partido | 0,42 | 0,40 | 0,14 | 0,00 |
+| Más de 8,5 córners | 50% | 70% | 57% | 67% |
+| Más de 9,5 córners | 45% | 60% | 57% | 67% |
+| Más de 10,5 córners | 35% | 40% | 36% | 33% |
+| Faltas cometidas | 14,3 | 12,4 | 13,2 | 12,2 |
+| Faltas recibidas | 13,2 | 13,8 | 11,1 | 10,8 |
+| Amarillas propias | 3,0 | 2,8 | 2,4 | 2,2 |
+| Amarillas del rival | 2,5 | 2,7 | 2,4 | 2,0 |
+| Rojas / partido | 0,40 | 0,40 | 0,14 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Getafe | Recibe Getafe | Tarjetas Getafe | Goles Valencia | Recibe Valencia | Tarjetas Valencia |
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 6 | 4 | 3 | 2 | 4 |
 | 16-30' | 1 | 7 | 9 | 3 | 4 | 5 |
-| 31-45' | 2 | 4 | 13 | 2 | 2 | 7 |
-| 46-60' | 1 | 4 | 12 | 2 | 3 | 5 |
+| 31-45' | 2 | 4 | 14 | 2 | 2 | 7 |
+| 46-60' | 1 | 4 | 13 | 2 | 3 | 5 |
 | 61-75' | 6 | 4 | 15 | 4 | 3 | 7 |
-| 76-90' | 6 | 9 | 17 | 2 | 7 | 12 |
+| 76-90' | 6 | 9 | 18 | 2 | 7 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -112,32 +112,32 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Getafe
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | LaLiga | Espanyol 0-0 Getafe | fuera | 3-4 | 11 (3) - 12 (3) | 3-2 |
 | 2026-11-26 | Conference League | FC Iberia 1999 1-0 Getafe | fuera | 5-3 | 18 (5) - 12 (6) | 3-2 |
 | 2026-11-22 | LaLiga | Getafe 0-3 Atletico Madrid | casa | 2-7 | 11 (1) - 20 (10) | 2-2 |
 | 2026-11-08 | LaLiga | Villarreal 2-0 Getafe | fuera | 4-9 | 9 (1) - 22 (7) | 2-2 |
 | 2026-11-05 | Conference League | Getafe 0-1 Brighton | casa | 5-5 | 8 (4) - 15 (3) | 1-4 |
 | 2026-11-01 | LaLiga | Getafe 3-1 Sevilla | casa | 2-2 | 11 (5) - 12 (4) | 2-4 |
-| 2026-10-29 | Copa del Rey | Lebrijana 2-3 Getafe | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Getafe
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| David Soria | G | 19 | 1702 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
+| David Soria | G | 20 | 1792 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,1 | 0 | 0 |
+| M. Satriano | F | 20 | 1546 | 3 | 4 | 42 | 2,1 | 15 | 0,8 | 23 | 42 | 2,1 | 2 | 0 |
 | D. Dakonam | D | 18 | 1516 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 17 | 11 | 0,6 | 4 | 2 |
-| M. Satriano | F | 19 | 1456 | 3 | 4 | 38 | 2,0 | 15 | 0,8 | 21 | 42 | 2,2 | 1 | 0 |
-| Ramón Terrats | M | 18 | 1295 | 1 | 0 | 31 | 1,7 | 7 | 0,4 | 18 | 44 | 2,4 | 5 | 0 |
-| J. Mojica | M | 16 | 1230 | 1 | 1 | 8 | 0,5 | 2 | 0,1 | 11 | 17 | 1,1 | 7 | 0 |
-| Andrés García | D | 18 | 1197 | 1 | 1 | 12 | 0,7 | 3 | 0,2 | 13 | 8 | 0,4 | 1 | 0 |
-| E. Ünal | F | 17 | 1148 | 4 | 1 | 19 | 1,1 | 8 | 0,5 | 17 | 21 | 1,2 | 3 | 0 |
-| N. Gudelj | M | 14 | 1131 | 1 | 0 | 13 | 0,9 | 3 | 0,2 | 24 | 5 | 0,4 | 5 | 0 |
-| O. Mangala | M | 14 | 1026 | 1 | 0 | 4 | 0,3 | 1 | 0,1 | 25 | 11 | 0,8 | 2 | 1 |
-| Francho Serrano | M | 17 | 1026 | 0 | 1 | 7 | 0,4 | 2 | 0,1 | 8 | 8 | 0,5 | 2 | 0 |
-| Z. Romero | D | 11 | 869 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 7 | 10 | 0,9 | 3 | 1 |
+| Ramón Terrats | M | 19 | 1385 | 1 | 0 | 31 | 1,6 | 7 | 0,4 | 20 | 46 | 2,4 | 5 | 0 |
+| J. Mojica | D | 17 | 1320 | 1 | 1 | 8 | 0,5 | 2 | 0,1 | 11 | 19 | 1,1 | 7 | 0 |
+| Andrés García | D | 19 | 1287 | 1 | 1 | 13 | 0,7 | 3 | 0,2 | 15 | 8 | 0,4 | 2 | 0 |
+| N. Gudelj | D | 15 | 1221 | 1 | 0 | 13 | 0,9 | 3 | 0,2 | 26 | 6 | 0,4 | 5 | 0 |
+| E. Ünal | F | 18 | 1218 | 4 | 1 | 20 | 1,1 | 9 | 0,5 | 18 | 23 | 1,3 | 3 | 0 |
+| O. Mangala | M | 15 | 1116 | 1 | 0 | 6 | 0,4 | 2 | 0,1 | 27 | 12 | 0,8 | 3 | 1 |
+| Francho Serrano | M | 18 | 1046 | 0 | 1 | 7 | 0,4 | 2 | 0,1 | 9 | 8 | 0,4 | 2 | 0 |
+| Z. Romero | D | 12 | 959 | 0 | 0 | 4 | 0,3 | 2 | 0,2 | 8 | 11 | 0,9 | 3 | 1 |
+| Mario Martín | M | 14 | 845 | 0 | 0 | 10 | 0,7 | 2 | 0,1 | 25 | 13 | 0,9 | 6 | 2 |
 | Kiko Femenía | D | 15 | 783 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 9 | 3 | 0,2 | 3 | 1 |
-| Mario Martín | M | 13 | 775 | 0 | 0 | 9 | 0,7 | 2 | 0,2 | 23 | 13 | 1,0 | 6 | 2 |
-| Iván Azón | F | 11 | 648 | 2 | 1 | 20 | 1,8 | 10 | 0,9 | 10 | 10 | 0,9 | 1 | 0 |
+| Iván Azón | F | 12 | 668 | 2 | 1 | 20 | 1,7 | 10 | 0,8 | 10 | 11 | 0,9 | 1 | 0 |
+| S. Boselli | D | 12 | 530 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 17 | 6 | 0,5 | 2 | 0 |
 | J. Valou | D | 7 | 459 | 0 | 0 | 4 | 0,6 | 0 | 0,0 | 3 | 1 | 0,1 | 0 | 0 |
-| S. Boselli | D | 11 | 440 | 0 | 0 | 5 | 0,5 | 1 | 0,1 | 12 | 4 | 0,4 | 2 | 0 |
 | Davinchi | D | 12 | 351 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 10 | 3 | 0,2 | 4 | 0 |
 | Borja Mayoral | F | 11 | 315 | 1 | 0 | 3 | 0,3 | 2 | 0,2 | 4 | 5 | 0,5 | 3 | 0 |
 | Abdel Abqar | D | 6 | 315 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 5 | 0,8 | 2 | 1 |

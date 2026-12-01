@@ -1,40 +1,53 @@
 # Sabadell – Sporting Gijon
 **Copa del Rey** · Round of 64 · 02/12/2026 20:00 (hora España) · Estadi de la Nova Creu Alta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
-_Actualizadas: 30/11 09:11_
+_Actualizadas: 01/12 02:56_
 
-- **1X2:** 1 **2.40**  ·  X **3.00**  ·  2 **2.75**
-- **Doble oportunidad:** 1X **1.36**  ·  12 **1.33**  ·  X2 **1.50**
+- **1X2:** 1 **2.20**  ·  X **3.10**  ·  2 **3.50**
+- **Doble oportunidad:** 1X **1.28**  ·  12 **1.36**  ·  X2 **1.67**
 - **Ambos marcan:** Sí **1.91**  ·  No **1.91**
 - **Goles más/menos:**
-    - 0,5: más **1.07** · menos **8.50**
+    - 0,5: más **1.08** · menos **8.00**
     - 1,5: más **1.36** · menos **3.00**
     - 2,5: más **2.15** · menos **1.67**
     - 3,5: más **3.75** · menos **1.25**
     - 4,5: más **9.00** · menos **1.07**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
 - **Goles del local:**
-    - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **6.50** · menos **1.11**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
 - **Goles del visitante:**
-    - 0,5: más **1.36** · menos **3.00**
-    - 1,5: más **2.75** · menos **1.40**
-    - 2,5: más **8.00** · menos **1.08**
-- **1X2 descanso:** 1 **3.20**  ·  X **2.10**  ·  2 **3.50**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
+- **Córners más/menos:**
+    - 9,5: más **2.00** · menos **1.80**
+- **Córners 1X2:** 1 **1.67**  ·  X **8.00**  ·  2 **2.60**
+- **1X2 descanso:** 1 **2.88**  ·  X **2.10**  ·  2 **4.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.25** · menos **1.57**
     - 2,5: más **5.50** · menos **1.14**
 - **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
 - **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
-- **To Win Either Half:** 1 **1.80**  ·  2 **1.91**
-- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **4.50**
-- **Win Both Halves:** 1 **9.00**  ·  2 **11.00**
-- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.00**  ·  Home/No **4.00**  ·  Draw/No **8.50**  ·  Away/No **4.50**
+- **To Win Either Half:** 1 **1.67**  ·  2 **2.10**
+- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **5.00**
+- **Win Both Halves:** 1 **8.00**  ·  2 **13.00**
+- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **7.00**  ·  Home/No **3.75**  ·  Draw/No **8.00**  ·  Away/No **5.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.10**
+- **Home Corners Over/Under:**
+    - 4,5: más **1.62** · menos **2.20**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.62** · menos **2.20**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.50**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
+- **Anytime Goal Scorer:** Aimar Dunabeitia **15.00**  ·  Gaspar Campos **5.50**  ·  Juan Otero **2.75**  ·  Cesar Gelabert **4.00**  ·  Ignacio Martin **8.00**  ·  Iker Martinez **11.00**  ·  Guillermo Rosas **13.00**  ·  Diego Sanchez **19.00**  ·  Gaston Valles **2.75**  ·  Alex Corredera **8.00**  ·  Yanis Rahmani **3.25**  ·  Antonio Casas **3.25**  ·  Nikolay Obolskiy **2.50**  ·  Pablo Vazquez **11.00**  ·  Edgar Gonzalez **13.00**  ·  Gonzalo Pipa **11.00**  ·  Javi Lopez **4.00**  ·  Riera Pere Pons **5.50**  ·  Konrad de la Fuente **4.33**  ·  Enol Prendes **3.60**  ·  Alejo Sarco **4.00**  ·  Patrick Nuamah **5.50**  ·  Hugo Guillamon **13.00**  ·  Andres Cuenca **15.00**  ·  Manu Rodriguez **5.50**  ·  Jorge Saenz **15.00**  ·  Emanuel Gularte **11.00**  ·  Nicholas Gioacchini **2.75**  ·  Miguel Conde **3.25**  ·  Diego Matabuena **5.50**  ·  Nikita Iosifov **4.75**  ·  Genar Fornes **8.00**  ·  Quim Utges **2.75**  ·  Ton Ripoll **5.00**  ·  Alain Ribeiro **5.50**  ·  Quadri Liameed **6.50**  ·  Eneko Aguilar **7.00**  ·  Albert Orriols **8.50**  ·  Oscar Sanz **9.50**  ·  Arthur Bonaldo **11.00**  ·  Juan Cervera **11.00**  ·  Miki Codina **11.00**  ·  Christian Ferreres **3.25**  ·  Bruno Rubio **4.75**  ·  Angel Baena **4.75**  ·  Hudson Davis **13.00**  ·  Yussif Owusu **8.50**  ·  Mamadou Loum **11.00**  ·  Andrés Ferrari **3.25**  ·  Pablo Carrasco Garcia **13.00**  ·  Jose Luis Catala **11.00**  ·  Joel Priego **3.25**  ·  Xavi Moreno **4.00**
 
 ## Estadísticas de equipo
 | | Sabadell (total) | Sabadell en casa | Sporting Gijon (total) | Sporting Gijon fuera |

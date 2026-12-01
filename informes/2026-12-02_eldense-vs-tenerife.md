@@ -1,46 +1,53 @@
 # Eldense – Tenerife
 **Copa del Rey** · Round of 64 · 02/12/2026 20:00 (hora España) · Estadio Nuevo Pepico Amat
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
-_Actualizadas: 30/11 09:11_
+_Actualizadas: 01/12 02:56_
 
-- **1X2:** 1 **2.10**  ·  X **3.20**  ·  2 **3.30**
-- **Doble oportunidad:** 1X **1.33**  ·  12 **1.36**  ·  X2 **1.70**
-- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
+- **1X2:** 1 **2.40**  ·  X **2.90**  ·  2 **3.25**
+- **Doble oportunidad:** 1X **1.33**  ·  12 **1.40**  ·  X2 **1.53**
+- **Ambos marcan:** Sí **1.95**  ·  No **1.80**
 - **Goles más/menos:**
-    - 0,5: más **1.07** · menos **9.00**
-    - 1,5: más **1.33** · menos **3.25**
-    - 2,5: más **2.05** · menos **1.75**
-    - 3,5: más **3.50** · menos **1.28**
-    - 4,5: más **8.00** · menos **1.08**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.40** · menos **2.75**
+    - 2,5: más **2.35** · menos **1.57**
+    - 3,5: más **4.33** · menos **1.20**
+    - 4,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.40** · menos **2.75**
-    - 1,5: más **3.00** · menos **1.36**
-    - 2,5: más **8.00** · menos **1.08**
+    - 0,5: más **1.50** · menos **2.50**
+    - 1,5: más **3.40** · menos **1.30**
+    - 2,5: más **10.00** · menos **1.06**
 - **Goles del local:**
-    - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.20** · menos **1.62**
-    - 2,5: más **5.00** · menos **1.17**
-    - 3,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
 - **Goles del visitante:**
     - 0,5: más **1.44** · menos **2.62**
-    - 1,5: más **3.25** · menos **1.33**
-    - 2,5: más **9.00** · menos **1.07**
-- **1X2 descanso:** 1 **2.75**  ·  X **2.10**  ·  2 **4.00**
+    - 1,5: más **3.40** · menos **1.30**
+    - 2,5: más **10.00** · menos **1.06**
+- **Córners más/menos:**
+    - 9,5: más **1.98** · menos **1.82**
+- **Córners 1X2:** 1 **1.80**  ·  X **8.00**  ·  2 **2.38**
+- **1X2 descanso:** 1 **3.10**  ·  X **2.00**  ·  2 **3.75**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.20** · menos **1.62**
-    - 2,5: más **5.00** · menos **1.17**
-    - 3,5: más **13.00** · menos **1.04**
-- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
-- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
-- **To Win Either Half:** 1 **1.62**  ·  2 **2.20**
-- **To Score In Both Halves By Teams:** 1 **3.50**  ·  2 **5.00**
-- **Win Both Halves:** 1 **7.00**  ·  2 **13.00**
-- **Results/Both Teams Score:** Home/Yes **4.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **7.00**  ·  Home/No **3.50**  ·  Draw/No **9.00**  ·  Away/No **6.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.25**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
+- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
+- **To Win Either Half:** 1 **1.80**  ·  2 **2.10**
+- **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **5.50**
+- **Win Both Halves:** 1 **9.00**  ·  2 **13.00**
+- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **7.50**  ·  Home/No **3.75**  ·  Draw/No **7.00**  ·  Away/No **5.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.75**  ·  o/no 2.5 **12.00**  ·  u/yes 2.5 **5.50**  ·  u/no 2.5 **2.00**
+- **Home Corners Over/Under:**
+    - 4,5: más **1.67** · menos **2.10**
+- **Away Corners Over/Under:**
+    - 4,5: más **2.10** · menos **1.67**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
+- **Anytime Goal Scorer:** Jorge Moreno **13.00**  ·  Enric Gallego **2.75**  ·  Waldo Rubio **5.00**  ·  Daniel Fernandez **6.00**  ·  Cesar Alvarez **13.00**  ·  David Rodriguez Ramos **13.00**  ·  Jose Leon **15.00**  ·  Ivan Chapela **4.00**  ·  Marc Mateu **13.00**  ·  Chavez Fidel **4.50**  ·  Gerard Valentin **6.00**  ·  Jordi Martin **8.00**  ·  Nacho Gil **4.75**  ·  Martin Pecar **5.00**  ·  Grant-Leon Ranos **4.00**  ·  Anes Krdzalic **9.00**  ·  Roko Jureskin **13.00**  ·  Jesus Clemente **8.00**  ·  Manuel Nieto **2.75**  ·  Alejandro Ibarrondo **6.50**  ·  Jesus Alvarez Aguado **10.00**  ·  Victor Moreno **3.75**  ·  Christian Gomis **4.00**  ·  Javier Olaizola **9.00**  ·  Antonio David **9.00**  ·  Mauro Pitton **6.50**  ·  Anthony Landazuri **13.00**  ·  Carlos Guirao **11.00**  ·  Javi Martinez **5.00**  ·  Roberto Lopez **5.00**  ·  Floris Smand **11.00**  ·  David Rodriguez **8.00**  ·  David Ruiz **7.50**  ·  Baba Diocou **5.00**  ·  Neal Viereck **10.00**  ·  Jorge Rastrojo **3.20**  ·  Marcos Bustillo **7.50**  ·  Mariano Carmona **3.20**  ·  Guillermo Macho **9.00**  ·  Borja Calvo **8.00**  ·  Noel Lopez **4.75**  ·  Juanjo Sanchez **8.00**  ·  Dinis Rodrigues **2.75**  ·  Iker Carbonell **11.00**  ·  Cristian Amarillo **5.00**  ·  Pau Cabanes **2.62**  ·  Justin Smith **5.00**  ·  Fabricio **8.00**  ·  Alex Serradell **13.00**  ·  Juan Larios **6.50**  ·  Julien Yanda **10.00**  ·  Iker Ortega **15.00**  ·  Aingeru Olabarrieta **3.50**
 
 ## Estadísticas de equipo
 | | Eldense (total) | Eldense en casa | Tenerife (total) | Tenerife fuera |

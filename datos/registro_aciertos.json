@@ -15206,7 +15206,8 @@
   "movimiento": 0.04,
   "ventaja": 0.244,
   "prob_aprendida": 0.582,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-2"
  },
  "1552836|Away Player Shots|Sebastian Szymanski - 1": {
   "partido_id": 1552836,
@@ -15251,7 +15252,8 @@
   "movimiento": null,
   "ventaja": 0.211,
   "prob_aprendida": 0.488,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-2"
  },
  "1575548|Corners 1x2|Away": {
   "partido_id": 1575548,
@@ -15273,7 +15275,8 @@
   "movimiento": null,
   "ventaja": 0.101,
   "prob_aprendida": 0.525,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-1"
  },
  "1563285|Double Chance|Home/Draw": {
   "partido_id": 1563285,
@@ -15709,7 +15712,8 @@
   "movimiento": 0.02,
   "ventaja": 0.096,
   "prob_aprendida": 0.683,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-1"
  },
  "1552844|Away Player Shots|Fabian Ruiz - 1": {
   "partido_id": 1552844,
@@ -15866,7 +15870,7 @@
   "valor_mercado": -0.013,
   "movimiento": -0.013,
   "ventaja": 0.005,
-  "prob_aprendida": 0.656,
+  "prob_aprendida": 0.65,
   "acierto": null
  },
  "1575244|Home Player Shots|Anton Kade - 2": {
@@ -16037,15 +16041,15 @@
   "tipo": "resultado",
   "texto": "Lazio gana alguna de las dos partes",
   "cuota": 1.44,
-  "frecuencia": 0.9,
+  "frecuencia": 0.85,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
   "valor_mercado": -0.007,
   "movimiento": null,
-  "ventaja": 0.206,
-  "prob_aprendida": 0.748,
+  "ventaja": 0.156,
+  "prob_aprendida": 0.698,
   "acierto": null
  },
  "1550223|Match Winner|Home": {
@@ -16064,10 +16068,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.042,
+  "valor_mercado": -0.052,
   "movimiento": null,
   "ventaja": 0.154,
-  "prob_aprendida": 0.704,
+  "prob_aprendida": 0.693,
   "acierto": null
  },
  "1550223|Total - Home|Over 1.5": {
@@ -16089,7 +16093,7 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.201,
-  "prob_aprendida": 0.648,
+  "prob_aprendida": 0.634,
   "acierto": null
  },
  "1550223|Goals Over/Under - Second Half|Over 1.5": {
@@ -16111,7 +16115,7 @@
   "valor_mercado": -0.017,
   "movimiento": null,
   "ventaja": 0.172,
-  "prob_aprendida": 0.608,
+  "prob_aprendida": 0.609,
   "acierto": null
  },
  "1570471|Home Team Total Cards|Over 1.5": {
@@ -16178,7 +16182,7 @@
   "valor_mercado": 0.024,
   "movimiento": null,
   "ventaja": 0.172,
-  "prob_aprendida": 0.44,
+  "prob_aprendida": 0.454,
   "acierto": null
  },
  "1575240|Away Corners Over/Under|Over 3.5": {
@@ -16200,7 +16204,7 @@
   "valor_mercado": 0.044,
   "movimiento": null,
   "ventaja": 0.151,
-  "prob_aprendida": 0.426,
+  "prob_aprendida": 0.438,
   "acierto": null
  },
  "1552248|Away Corners Over/Under|Over 4.5": {
@@ -16222,7 +16226,7 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.244,
-  "prob_aprendida": 0.439,
+  "prob_aprendida": 0.45,
   "acierto": null
  },
  "1570561|Total - Home|Over 0.5": {
@@ -16263,10 +16267,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.073,
+  "valor_mercado": 0.066,
   "movimiento": -0.03,
   "ventaja": 0.183,
-  "prob_aprendida": 0.434,
+  "prob_aprendida": 0.45,
   "acierto": null
  },
  "1557492|Shots.1x2|Away": {
@@ -16288,7 +16292,7 @@
   "valor_mercado": null,
   "movimiento": null,
   "ventaja": 0.036,
-  "prob_aprendida": 0.431,
+  "prob_aprendida": 0.433,
   "acierto": null
  },
  "1563307|Double Chance|Home/Draw": {
@@ -16310,7 +16314,7 @@
   "valor_mercado": 0.091,
   "movimiento": null,
   "ventaja": 0.194,
-  "prob_aprendida": 0.643,
+  "prob_aprendida": 0.648,
   "acierto": null
  },
  "1552251|Both Teams Score|Yes": {
@@ -16332,7 +16336,7 @@
   "valor_mercado": 0.029,
   "movimiento": null,
   "ventaja": 0.194,
-  "prob_aprendida": 0.565,
+  "prob_aprendida": 0.574,
   "acierto": null
  },
  "1552248|Corners Over Under|Over 9.5": {
@@ -16354,7 +16358,7 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.151,
-  "prob_aprendida": 0.509,
+  "prob_aprendida": 0.524,
   "acierto": null
  },
  "1563306|Away Corners Over/Under|Over 4.5": {
@@ -16376,7 +16380,7 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.172,
-  "prob_aprendida": 0.44,
+  "prob_aprendida": 0.451,
   "acierto": null
  },
  "1570476|Total - Away|Over 0.5": {
@@ -16398,7 +16402,95 @@
   "valor_mercado": -0.028,
   "movimiento": -0.039,
   "ventaja": 0.222,
-  "prob_aprendida": 0.582,
+  "prob_aprendida": 0.58,
+  "acierto": null
+ },
+ "1648355|Home Team Total Cards|Over 1.5": {
+  "partido_id": 1648355,
+  "fecha": "2026-12-02T20:45",
+  "competicion": "DFB-Pokal",
+  "local": "Eintracht Frankfurt",
+  "visitante": "Borussia Dortmund",
+  "mercado": "Home Team Total Cards",
+  "opcion": "Over 1.5",
+  "tipo": "tarjetas",
+  "texto": "Eintracht Frankfurt ve más de 1,5 tarjetas",
+  "cuota": 1.5,
+  "frecuencia": 0.842,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": null,
+  "movimiento": null,
+  "ventaja": 0.175,
+  "prob_aprendida": 0.535,
+  "acierto": null
+ },
+ "1557496|Away Team Total Cards|Over 1.5": {
+  "partido_id": 1557496,
+  "fecha": "2026-12-03T21:00",
+  "competicion": "Premier",
+  "local": "Tottenham",
+  "visitante": "Fulham",
+  "mercado": "Away Team Total Cards",
+  "opcion": "Over 1.5",
+  "tipo": "tarjetas",
+  "texto": "Fulham ve más de 1,5 tarjetas",
+  "cuota": 1.5,
+  "frecuencia": 0.8,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.079,
+  "movimiento": null,
+  "ventaja": 0.133,
+  "prob_aprendida": 0.476,
+  "acierto": null
+ },
+ "1563303|Match Winner|Away": {
+  "partido_id": 1563303,
+  "fecha": "2026-12-05T16:00",
+  "competicion": "Championship",
+  "local": "Charlton",
+  "visitante": "Birmingham",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "tipo": "resultado",
+  "texto": "Gana el Birmingham",
+  "cuota": 1.9,
+  "frecuencia": 0.65,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": -0.021,
+  "movimiento": 0.098,
+  "ventaja": 0.124,
+  "prob_aprendida": 0.543,
+  "acierto": null
+ },
+ "1550223|Total Corners (1st Half)|Over 4": {
+  "partido_id": 1550223,
+  "fecha": "2026-12-06T15:00",
+  "competicion": "Serie A",
+  "local": "Lazio",
+  "visitante": "Atalanta",
+  "mercado": "Total Corners (1st Half)",
+  "opcion": "Over 4",
+  "tipo": "corners",
+  "texto": "Más de 4 córners en la 1ª parte en Lazio–Atalanta",
+  "cuota": 1.78,
+  "frecuencia": 0.85,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": null,
+  "movimiento": -0.152,
+  "ventaja": 0.288,
+  "prob_aprendida": 0.491,
   "acierto": null
  }
 }

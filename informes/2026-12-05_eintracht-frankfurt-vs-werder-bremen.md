@@ -1,7 +1,7 @@
 # Eintracht Frankfurt – Werder Bremen
 **Bundesliga** · Regular Season - 12 · 05/12/2026 18:30 (hora España) · Deutsche Bank Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
 _Actualizadas: 30/11 09:13_

@@ -1,7 +1,7 @@
 # Barcelona – Celta Vigo
 **LaLiga** · Regular Season - 15 · 05/12/2026 21:00 (hora España) · Camp Nou
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
 _Actualizadas: 30/11 09:13_

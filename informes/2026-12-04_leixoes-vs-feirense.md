@@ -1,10 +1,27 @@
 # Leixoes – Feirense
 **Segunda Liga** · Regular Season - 13 · 04/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 01/12 02:57_
+
+- **1X2:** 1 **1.67**  ·  X **3.40**  ·  2 **4.50**
+- **Ambos marcan:** Sí **2.00**  ·  No **1.73**
+- **Goles más/menos:**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.33** · menos **3.25**
+    - 2,5: más **2.05** · menos **1.75**
+    - 3,5: más **3.75** · menos **1.25**
+    - 4,5: más **8.00** · menos **1.08**
+- **1X2 descanso:** 1 **2.30**  ·  X **2.20**  ·  2 **5.50**
+- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **1.40**  ·  2 **2.75**
+- **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **7.00**
+- **Win Both Halves:** 1 **5.00**  ·  2 **21.00**
+- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **10.00**  ·  Home/No **2.62**  ·  Draw/No **9.00**  ·  Away/No **8.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.20**
 
 ## Estadísticas de equipo
 | | Leixoes (total) | Leixoes en casa | Feirense (total) | Feirense fuera |

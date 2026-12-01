@@ -1,7 +1,7 @@
 # Frosinone – Inter
 **Serie A** · Regular Season - 14 · 05/12/2026 18:00 (hora España) · Stadio Benito Stirpe
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 30/11 09:14._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
 
 ## Cuotas Bet365
 _Actualizadas: 30/11 09:13_
