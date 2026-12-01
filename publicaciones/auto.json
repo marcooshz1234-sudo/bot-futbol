@@ -21718,11 +21718,11 @@
     "cuotas": [
       1.73,
       1.75,
-      1.73,
+      1.8,
       1.95,
       1.83,
       1.67,
-      1.67
+      1.73
     ],
     "solo_en": [
       "threads"
@@ -21733,7 +21733,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-02T00:06"
   },
   {
     "id": "2026-12-02-loca-th-0100-lista-ambos",
@@ -21747,7 +21748,7 @@
     "cuotas": [
       1.44,
       1.75,
-      1.62
+      1.67
     ],
     "solo_en": [
       "threads"
@@ -21758,7 +21759,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-02T00:06"
   },
   {
     "id": "2026-12-02-loca-th-0200-duelo",
