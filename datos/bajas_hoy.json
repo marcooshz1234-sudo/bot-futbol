@@ -17612,9 +17612,68 @@
   "1648351": [],
   "1648357": [],
   "1648195": [],
-  "1651665": []
+  "1651665": [],
+  "1651674": [],
+  "1576531": [],
+  "1570561": [
+   {
+    "equipo": 548,
+    "jugador": "J. Aramburu",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 548,
+    "jugador": "A. Barrenetxea",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 548,
+    "jugador": "Y. Herrera",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 548,
+    "jugador": "A. Odriozola",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 548,
+    "jugador": "I. Zubeldia",
+    "tipo": "Questionable",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 541,
+    "jugador": "R. Asencio",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Leg"
+   },
+   {
+    "equipo": 541,
+    "jugador": "J. Bellingham",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 541,
+    "jugador": "Endrick",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 541,
+    "jugador": "Rodrygo",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   }
+  ],
+  "1651679": []
  },
- "ultima": "2026-12-01T12:53:33.172395+01:00",
+ "ultima": "2026-12-01T13:25:03.570386+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
