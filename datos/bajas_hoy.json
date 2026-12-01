@@ -17638,13 +17638,7 @@
     "equipo": 548,
     "jugador": "A. Odriozola",
     "tipo": "Missing Fixture",
-    "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 548,
-    "jugador": "I. Zubeldia",
-    "tipo": "Questionable",
-    "motivo": "Illness"
+    "motivo": "Knee Injury - ACL"
    },
    {
     "equipo": 541,
@@ -17668,7 +17662,7 @@
     "equipo": 541,
     "jugador": "Rodrygo",
     "tipo": "Missing Fixture",
-    "motivo": "Knee Injury"
+    "motivo": "Knee Injury - ACL"
    }
   ],
   "1651679": [],
@@ -18095,7 +18089,7 @@
     "equipo": 529,
     "jugador": "R. Bardghji",
     "tipo": "Missing Fixture",
-    "motivo": "Knee Injury"
+    "motivo": "Knee Injury - ACL"
    },
    {
     "equipo": 529,
@@ -18120,12 +18114,6 @@
     "jugador": "F. Lopez",
     "tipo": "Missing Fixture",
     "motivo": "Red Card"
-   },
-   {
-    "equipo": 529,
-    "jugador": "A. Christensen",
-    "tipo": "Questionable",
-    "motivo": "Elbow Injury"
    },
    {
     "equipo": 530,
@@ -18215,7 +18203,7 @@
    }
   ]
  },
- "ultima": "2026-12-01T18:53:05.618207+01:00",
+ "ultima": "2026-12-01T19:24:35.667614+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
