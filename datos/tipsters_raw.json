@@ -21795,21 +21795,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196582",
-   "fecha": "2026-11-26T22:34",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-26T22:34",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196582.jpg"
-  },
-  {
-   "id": "-1001233274610/196581",
-   "fecha": "2026-11-26T22:34",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-26T22:34"
-  },
-  {
    "id": "-1001233274610/196580",
    "fecha": "2026-11-26T22:34",
    "texto": "",
@@ -23283,6 +23268,21 @@
    "texto": "Se trata de un suceso que hoy mismo se ha cumplido en solo 2 minutos de partido...\n\nMañana va a ocurrir otra vez 🤩",
    "foto": false,
    "visto": "2026-12-01T04:05"
+  },
+  {
+   "id": "-1001233274610/196787",
+   "fecha": "2026-12-01T08:05",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-01T08:16",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196787.jpg"
+  },
+  {
+   "id": "-1001233274610/196788",
+   "fecha": "2026-12-01T08:09",
+   "texto": "ES UN CUOTÓN 1.80 QUE POR ESTADÍSTICA DEBE SER ✅",
+   "foto": false,
+   "visto": "2026-12-01T08:16"
   }
  ],
  "Pick Maestro": [
