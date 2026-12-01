@@ -100,21 +100,10 @@
    "ev": -0.014,
    "fuente": "Pinnacle",
    "edad_h": 0.0
-  },
-  {
-   "local": "Gimnástica Torrelavega",
-   "visitante": "Alaves",
-   "inicio": "2026-12-01T21:00",
-   "texto": "Ambos marcan en Gimnástica Torrelavega–Alaves",
-   "cuota": 1.95,
-   "justa": 1.98,
-   "ev": -0.015,
-   "fuente": "las otras casas",
-   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-01T14:26",
+  "hora": "2026-12-01T14:47",
   "revisadas": 0,
   "mejor": null
  },
