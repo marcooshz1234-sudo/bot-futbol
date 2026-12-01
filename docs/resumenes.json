@@ -4249,8 +4249,8 @@
     "cuentas": {
       "verde": 2,
       "rojo": 11,
-      "pendiente": 6,
-      "sin_datos": 0,
+      "pendiente": 1,
+      "sin_datos": 5,
       "no_jugo": 0,
       "sin_resolver": 6
     },
@@ -4336,31 +4336,31 @@
       {
         "id": "2026-12-01-loca-th-noche-2100-x100",
         "titulo": "🤑💸 LA CENTENARIA x90,97 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 90.97
       },
       {
         "id": "2026-12-01-loca-th-noche-2130-x50",
         "titulo": "🎰 LA DE x106 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-01-loca-th-noche-2200-x500",
         "titulo": "🧨 COMBI x1.310 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.31
       },
       {
         "id": "2026-12-01-loca-th-noche-2230-reto",
         "titulo": "💶 RETO: DE 1€ A 5.901€ 💶",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 5.901
       },
       {
         "id": "2026-12-01-loca-th-noche-2300-x100",
         "titulo": "🧨 COMBI POR 162 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4371,11 +4371,11 @@
       }
     ],
     "picks": {
-      "verde": 19,
+      "verde": 18,
       "rojo": 23,
       "total": 57
     },
-    "texto": "📊 BALANCE DEL LUNES: 2 DE 13 EN VERDE 📊\n\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 LA DE x34,01 🧨 · 34,01\n❌ 🤑 COMBI x549 🤑\n❌ 💶 RETO: DE 1€ A 744€ 💶\n❌ 🧨 LA CENTENARIA x60,64 🧨 · 60,64\n❌ 🎰 LA DE x104 🎰\n❌ 🪜 Reto escalera · Día 1/7\n❌ 🤑 LA LOCURA DE x661 🤑\n❌ Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n✅ Otro que nos gusta 🔥 · 1,44\n✅ El Espanyol remata más que el Getafe · 1,44\n⏳ 🤑💸 LA CENTENARIA x90,97 🤑💸 · 90,97 · pendiente\n⏳ 🎰 LA DE x106 🎰 · pendiente\n⏳ 🧨 COMBI x1.310 🧨 · 1,31 · pendiente\n⏳ 💶 RETO: DE 1€ A 5.901€ 💶 · 5,90 · pendiente\n⏳ 🧨 COMBI POR 162 🧨 · pendiente\n⏳ 🔥 COMBI COVENTRY – IPSWICH 🔥 · 4,02 · pendiente\n\n✅ 2 acertadas · ❌ 11 falladas · ⏳ 6 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 2 DE 13 EN VERDE 📊\n\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💰🚀 LA CENTENARIA x73,18 💰🚀 · 73,18\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 LA DE x34,01 🧨 · 34,01\n❌ 🤑 COMBI x549 🤑\n❌ 💶 RETO: DE 1€ A 744€ 💶\n❌ 🧨 LA CENTENARIA x60,64 🧨 · 60,64\n❌ 🎰 LA DE x104 🎰\n❌ 🪜 Reto escalera · Día 1/7\n❌ 🤑 LA LOCURA DE x661 🤑\n❌ Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n✅ Otro que nos gusta 🔥 · 1,44\n✅ El Espanyol remata más que el Getafe · 1,44\n❔ 🤑💸 LA CENTENARIA x90,97 🤑💸 · 90,97 · faltan datos\n❔ 🎰 LA DE x106 🎰 · faltan datos\n❔ 🧨 COMBI x1.310 🧨 · 1,31 · faltan datos\n❔ 💶 RETO: DE 1€ A 5.901€ 💶 · 5,90 · faltan datos\n❔ 🧨 COMBI POR 162 🧨 · faltan datos\n⏳ 🔥 COMBI COVENTRY – IPSWICH 🔥 · 4,02 · pendiente\n\n✅ 2 acertadas · ❌ 11 falladas · ⏳ 6 sin resolver"
   },
   "2026-12-01": {
     "dia": "2026-12-01",
@@ -4383,8 +4383,8 @@
     "cuentas": {
       "verde": 1,
       "rojo": 4,
-      "pendiente": 17,
-      "sin_datos": 0,
+      "pendiente": 10,
+      "sin_datos": 7,
       "no_jugo": 0,
       "sin_resolver": 17
     },
@@ -4398,7 +4398,7 @@
       {
         "id": "2026-12-01-loca-th-0030-x100",
         "titulo": "🎰 COMBI POR 118 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4410,7 +4410,7 @@
       {
         "id": "2026-12-01-loca-th-0200-x50",
         "titulo": "💰🚀 LA DE x53,12 💰🚀",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 53.12
       },
       {
@@ -4422,31 +4422,31 @@
       {
         "id": "2026-12-01-loca-th-0400-x100",
         "titulo": "🤑💸 COMBI POR 102 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-01-loca-th-0500-x50",
         "titulo": "💰🚀 COMBI x31,98 💰🚀",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 31.98
       },
       {
         "id": "2026-12-01-loca-th-0600-x500",
         "titulo": "🤑💸 COMBI x1.440 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.44
       },
       {
         "id": "2026-12-01-loca-th-0700-x1000",
         "titulo": "🤑💸 COMBI x428 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-01-loca-th-1000-reto",
         "titulo": "💶 RETO: DE 1€ A 1.118€ 💶",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.118
       },
       {
@@ -4527,6 +4527,6 @@
       "rojo": 2,
       "total": 50
     },
-    "texto": "📊 BALANCE DEL MARTES: 1 DE 5 EN VERDE 📊\n\n❌ 🏆 COPA DEL REY - GANADORES\n⏳ 🎰 COMBI POR 118 🎰 · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA DE x53,12 💰🚀 · 53,12 · pendiente\n⏳ 🤑💸 LA LOCURA DE x351 🤑💸 · pendiente\n⏳ 🤑💸 COMBI POR 102 🤑💸 · pendiente\n⏳ 💰🚀 COMBI x31,98 💰🚀 · 31,98 · pendiente\n⏳ 🤑💸 COMBI x1.440 🤑💸 · 1,44 · pendiente\n⏳ 🤑💸 COMBI x428 🤑💸 · pendiente\n⏳ 💶 RETO: DE 1€ A 1.118€ 💶 · 1,12 · pendiente\n❌ Gana el Levante · 1,70\n✅ 🪜 Reto escalera · Día 1/7\n⏳ Genoa: más de 6,5 remates · 1,67 · pendiente\n⏳ Leif Davis: 1+ remate · 1,80 · pendiente\n❌ Vamos con la combi del martes familia 🔥\n❌ 🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x24,12! 🍀\n⏳ Athletic Club marca 2 o más · 1,44 · pendiente\n⏳ Gana el Alaves · 1,38 · pendiente\n⏳ Más de 1,5 goles en Arosa–Celta Vigo · 1,50 · pendiente\n⏳ 💰🚀 LA CENTENARIA x16,46 💰🚀 · 16,46 · pendiente\n⏳ Gana el Barcelona · 1,38 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n\n✅ 1 acertadas · ❌ 4 falladas · ⏳ 17 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 1 DE 5 EN VERDE 📊\n\n❌ 🏆 COPA DEL REY - GANADORES\n❔ 🎰 COMBI POR 118 🎰 · faltan datos\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n❔ 💰🚀 LA DE x53,12 💰🚀 · 53,12 · faltan datos\n⏳ 🤑💸 LA LOCURA DE x351 🤑💸 · pendiente\n❔ 🤑💸 COMBI POR 102 🤑💸 · faltan datos\n❔ 💰🚀 COMBI x31,98 💰🚀 · 31,98 · faltan datos\n❔ 🤑💸 COMBI x1.440 🤑💸 · 1,44 · faltan datos\n❔ 🤑💸 COMBI x428 🤑💸 · faltan datos\n❔ 💶 RETO: DE 1€ A 1.118€ 💶 · 1,12 · faltan datos\n❌ Gana el Levante · 1,70\n✅ 🪜 Reto escalera · Día 1/7\n⏳ Genoa: más de 6,5 remates · 1,67 · pendiente\n⏳ Leif Davis: 1+ remate · 1,80 · pendiente\n❌ Vamos con la combi del martes familia 🔥\n❌ 🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x24,12! 🍀\n⏳ Athletic Club marca 2 o más · 1,44 · pendiente\n⏳ Gana el Alaves · 1,38 · pendiente\n⏳ Más de 1,5 goles en Arosa–Celta Vigo · 1,50 · pendiente\n⏳ 💰🚀 LA CENTENARIA x16,46 💰🚀 · 16,46 · pendiente\n⏳ Gana el Barcelona · 1,38 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n\n✅ 1 acertadas · ❌ 4 falladas · ⏳ 17 sin resolver"
   }
 }

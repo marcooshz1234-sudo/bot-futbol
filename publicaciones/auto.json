@@ -21619,7 +21619,7 @@
       1.62,
       1.73,
       1.83,
-      1.67
+      1.73
     ],
     "origen": "threads_locas",
     "cuota_bet365": 35.19,
@@ -21631,7 +21631,7 @@
     ],
     "sin_foto": true,
     "sin_porque": true,
-    "cuotas_revisadas": "2026-12-01T21:53"
+    "cuotas_revisadas": "2026-12-01T22:04"
   },
   {
     "id": "2026-12-02-loca-th-noche-2300-hora",
@@ -21674,12 +21674,12 @@
       "1570561|Results/Both Teams Score|Away/Yes"
     ],
     "cuotas": [
+      1.53,
       1.4,
-      1.4,
-      1.44,
       1.44,
       1.5,
-      2.3
+      1.5,
+      2.4
     ],
     "origen": "threads_locas",
     "cuota_bet365": 5.42,
@@ -21698,6 +21698,7 @@
       "liga": "La Liga"
     },
     "cuota_total": 5.42,
-    "cuota_calculada": true
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-01T22:04"
   }
 ]
