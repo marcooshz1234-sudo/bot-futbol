@@ -1,13 +1,22 @@
 {
  "tipster": {
   "Tipster Pérez": {
-   "n": 21,
+   "n": 22,
    "verdes": 6,
    "rojos": 5,
    "nulos": 0,
    "unidades": -2.2,
    "resueltos_con_cuota": 11,
    "prob_cuota": 7.856
+  },
+  "TRADER FOOTBALL || FREE👨🏼‍💻": {
+   "n": 21,
+   "verdes": 12,
+   "rojos": 4,
+   "nulos": 0,
+   "unidades": 3.03,
+   "resueltos_con_cuota": 16,
+   "prob_cuota": 10.254
   },
   "Lafiebredelpick": {
    "n": 20,
@@ -17,15 +26,6 @@
    "unidades": -0.53,
    "resueltos_con_cuota": 3,
    "prob_cuota": 2.453
-  },
-  "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 20,
-   "verdes": 12,
-   "rojos": 4,
-   "nulos": 0,
-   "unidades": 3.03,
-   "resueltos_con_cuota": 16,
-   "prob_cuota": 10.254
   },
   "TipsAnalistas": {
    "n": 17,
@@ -91,7 +91,7 @@
    "prob_cuota": 1.169
   },
   "ICARDI | PICKS": {
-   "n": 9,
+   "n": 10,
    "verdes": 0,
    "rojos": 1,
    "nulos": 0,
@@ -213,7 +213,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 35,
+   "n": 36,
    "verdes": 21,
    "rojos": 10,
    "nulos": 0,
@@ -893,11 +893,25 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Crear apuesta Levante se clasifica + Más de 1.5 goles": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Lautaro Martínez 2+ remates a puerta + Milutin Osmajic 1+ remates a puerta": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "equipo": {
   "—": {
-   "n": 141,
+   "n": 143,
    "verdes": 46,
    "rojos": 20,
    "nulos": 0,
@@ -924,7 +938,7 @@
    "prob_cuota": 1.63
   },
   "Bayern München": {
-   "n": 4,
+   "n": 5,
    "verdes": 0,
    "rojos": 4,
    "nulos": 0,
@@ -1381,7 +1395,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 128,
+   "n": 129,
    "verdes": 64,
    "rojos": 25,
    "nulos": 0,
@@ -1390,7 +1404,7 @@
    "prob_cuota": 41.564
   },
   "goles": {
-   "n": 55,
+   "n": 57,
    "verdes": 18,
    "rojos": 11,
    "nulos": 0,
@@ -1399,7 +1413,7 @@
    "prob_cuota": 20.502
   },
   "casa/fuera": {
-   "n": 52,
+   "n": 53,
    "verdes": 16,
    "rojos": 10,
    "nulos": 0,
@@ -1417,7 +1431,7 @@
    "prob_cuota": 6.241
   },
   "motivación": {
-   "n": 17,
+   "n": 18,
    "verdes": 7,
    "rojos": 5,
    "nulos": 0,
@@ -1426,7 +1440,7 @@
    "prob_cuota": 6.779
   },
   "clasificación": {
-   "n": 15,
+   "n": 16,
    "verdes": 5,
    "rojos": 7,
    "nulos": 0,
@@ -1435,7 +1449,7 @@
    "prob_cuota": 5.714
   },
   "bajas": {
-   "n": 13,
+   "n": 14,
    "verdes": 2,
    "rojos": 6,
    "nulos": 0,
@@ -1444,7 +1458,7 @@
    "prob_cuota": 4.617
   },
   "categoría": {
-   "n": 7,
+   "n": 8,
    "verdes": 3,
    "rojos": 4,
    "nulos": 0,
@@ -1455,7 +1469,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 88,
+   "n": 89,
    "verdes": 36,
    "rojos": 20,
    "nulos": 0,
@@ -1464,7 +1478,7 @@
    "prob_cuota": 35.387
   },
   "<1,50": {
-   "n": 41,
+   "n": 42,
    "verdes": 23,
    "rojos": 6,
    "nulos": 0,
@@ -1489,7 +1503,7 @@
    "unidades": 0.0
   },
   ">2,20": {
-   "n": 26,
+   "n": 27,
    "verdes": 4,
    "rojos": 3,
    "nulos": 0,
@@ -1571,6 +1585,15 @@
    "resueltos_con_cuota": 6,
    "prob_cuota": 3.467
   },
+  "Copa del Rey": {
+   "n": 6,
+   "verdes": 3,
+   "rojos": 2,
+   "nulos": 0,
+   "unidades": -0.64,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 3.596
+  },
   "Serie A": {
    "n": 6,
    "verdes": 2,
@@ -1579,15 +1602,6 @@
    "unidades": 0.66,
    "resueltos_con_cuota": 3,
    "prob_cuota": 1.602
-  },
-  "Copa del Rey": {
-   "n": 5,
-   "verdes": 3,
-   "rojos": 2,
-   "nulos": 0,
-   "unidades": -0.64,
-   "resueltos_con_cuota": 5,
-   "prob_cuota": 3.596
   },
   "Premier League": {
    "n": 4,
@@ -1622,11 +1636,25 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Coppa Italia": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "DFB Pokal": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "lado": {
   "partido": {
-   "n": 121,
+   "n": 123,
    "verdes": 35,
    "rojos": 14,
    "nulos": 0,
@@ -1635,7 +1663,7 @@
    "prob_cuota": 26.835
   },
   "local": {
-   "n": 58,
+   "n": 59,
    "verdes": 31,
    "rojos": 19,
    "nulos": 0,
@@ -1655,7 +1683,7 @@
  },
  "por_que": {
   "—": {
-   "n": 145,
+   "n": 148,
    "verdes": 46,
    "rojos": 33,
    "nulos": 0,
@@ -1729,7 +1757,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 214,
+   "n": 217,
    "verdes": 88,
    "rojos": 42,
    "nulos": 0,
