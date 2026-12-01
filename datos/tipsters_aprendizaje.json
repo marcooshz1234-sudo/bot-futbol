@@ -159,7 +159,7 @@
    "prob_cuota": 1.509
   },
   "PABLO ANALISTA": {
-   "n": 4,
+   "n": 5,
    "verdes": 2,
    "rojos": 1,
    "nulos": 0,
@@ -220,7 +220,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 38,
+   "n": 39,
    "verdes": 22,
    "rojos": 10,
    "nulos": 0,
@@ -1055,6 +1055,13 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.621
   },
+  "Barcelona": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
   "Espanyol": {
    "n": 2,
    "verdes": 1,
@@ -1386,13 +1393,6 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.513
   },
-  "Barcelona": {
-   "n": 1,
-   "verdes": 0,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.0
-  },
   "Napoli": {
    "n": 1,
    "verdes": 0,
@@ -1439,7 +1439,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 134,
+   "n": 135,
    "verdes": 65,
    "rojos": 25,
    "nulos": 0,
@@ -1513,7 +1513,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 93,
+   "n": 94,
    "verdes": 36,
    "rojos": 20,
    "nulos": 0,
@@ -1585,7 +1585,7 @@
    "prob_cuota": 7.233
   },
   "La Liga": {
-   "n": 21,
+   "n": 22,
    "verdes": 5,
    "rojos": 4,
    "nulos": 0,
@@ -1709,7 +1709,7 @@
    "prob_cuota": 26.835
   },
   "local": {
-   "n": 61,
+   "n": 62,
    "verdes": 32,
    "rojos": 19,
    "nulos": 0,
@@ -1729,7 +1729,7 @@
  },
  "por_que": {
   "—": {
-   "n": 156,
+   "n": 157,
    "verdes": 47,
    "rojos": 33,
    "nulos": 0,
@@ -1803,7 +1803,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 224,
+   "n": 225,
    "verdes": 89,
    "rojos": 42,
    "nulos": 0,

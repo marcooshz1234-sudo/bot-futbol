@@ -3785,5 +3785,22 @@
     "rojo_de": "2026-12-01-pick-seguro",
     "requiere_ok": true,
     "sin_instagram": true
+  },
+  {
+    "id": "2026-12-02-pick-tip-2",
+    "fecha": "2026-12-01T21:29",
+    "texto": "Pick que no podía faltar hoy ⚽\n📋 Números en la mano antes de meterla\n\n🍀 Gana el Barcelona @1,38\n\n⚽ Barcelona – Atletico Madrid · mañana 21:30",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [
+      "1570555|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.38
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)"
   }
 ]

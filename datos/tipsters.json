@@ -5969,7 +5969,12 @@
   "analisis": {
    "liga": "Copa del Rey",
    "prob_cuota": 0.617
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   0
+  ]
  },
  {
   "tipster": "ICARDI | PICKS",
@@ -6192,6 +6197,26 @@
    "liga": "Copa del Rey",
    "cuota_bet365": 1.33,
    "prob_cuota": 0.5
+  }
+ },
+ {
+  "tipster": "PABLO ANALISTA",
+  "fuente": "-1001393609245/16767",
+  "dia": "2026-12-02",
+  "local": "Barcelona",
+  "visitante": "Atletico Madrid",
+  "partido_id": 1570555,
+  "texto": "Gana el Barcelona",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.64,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.4,
+   "prob_cuota": 0.61
   }
  }
 ]
