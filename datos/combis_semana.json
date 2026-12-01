@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-01",
- "generado": "2026-12-01T13:20+01:00",
+ "generado": "2026-12-01T13:51+01:00",
  "rango": [
   "2026-12-01",
   "2026-12-04"
@@ -1221,21 +1221,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/728.png"
     },
     {
-     "sel": "1557491|Away Player Shots|Leif Davis - 1",
-     "texto": "Leif Davis: 1+ remate",
-     "cuota": 1.8,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (2-1-2-1-1-0)",
-     "nota": 0.96,
-     "equipo": "Ipswich",
-     "lado": "V",
-     "partido": "Coventry–Ipswich",
-     "hora": "2026-12-01T21:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/1346.png",
-     "logo_v": "https://media.api-sports.io/football/teams/57.png"
-    },
-    {
      "sel": "1639884|Player Fouls Committed|Milutin Osmajic - 1",
      "texto": "Milutin Osmajic: comete 1+ falta",
      "cuota": 1.44,
@@ -1275,10 +1260,24 @@
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/24612.png",
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
+    },
+    {
+     "sel": "1557491|Away Team Total Cards|Over 1.5",
+     "texto": "Ipswich ve 2 o más tarjetas",
+     "cuota": 1.5,
+     "p": 0.624,
+     "dato": "2,1 tarjetas de media para Ipswich en este cruce",
+     "nota": 0.624,
+     "partido": "Coventry–Ipswich",
+     "hora": "2026-12-01T21:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/1346.png",
+     "logo_v": "https://media.api-sports.io/football/teams/57.png",
+     "solo_todo": true
     }
    ],
-   "cuota": 100.59,
-   "prob": 0.065
+   "cuota": 83.83,
+   "prob": 0.051
   },
   {
    "clave": "todo-2026-12-01-2",
@@ -1406,22 +1405,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     },
     {
-     "sel": "1557491|Away Team Total Cards|Over 1.5",
-     "texto": "Ipswich ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.624,
-     "dato": "2,1 tarjetas de media para Ipswich en este cruce",
-     "nota": 0.624,
+     "sel": "1557491|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.73,
+     "p": 0.699,
+     "dato": "más de 2,5 goles en el 71% y el 67% de sus partidos",
+     "nota": 0.7582615959827844,
      "partido": "Coventry–Ipswich",
      "hora": "2026-12-01T21:00",
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/1346.png",
-     "logo_v": "https://media.api-sports.io/football/teams/57.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/57.png"
     }
    ],
-   "cuota": 100.71,
-   "prob": 0.051
+   "cuota": 116.15,
+   "prob": 0.057
   },
   {
    "clave": "todo-2026-12-01-3",
@@ -1549,22 +1547,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     },
     {
-     "sel": "1557491|Away Team Total Cards|Over 1.5",
-     "texto": "Ipswich ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.624,
-     "dato": "2,1 tarjetas de media para Ipswich en este cruce",
-     "nota": 0.624,
+     "sel": "1557491|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.73,
+     "p": 0.699,
+     "dato": "más de 2,5 goles en el 71% y el 67% de sus partidos",
+     "nota": 0.7582615959827844,
      "partido": "Coventry–Ipswich",
      "hora": "2026-12-01T21:00",
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/1346.png",
-     "logo_v": "https://media.api-sports.io/football/teams/57.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/57.png"
     }
    ],
-   "cuota": 100.71,
-   "prob": 0.051
+   "cuota": 116.15,
+   "prob": 0.057
   },
   {
    "clave": "todo-2026-12-02",
