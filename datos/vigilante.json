@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-01",
  "vistos": {
-  "foto-2026-11-28-verde-auto-2026-11-28-pick-extra-frosinone": "2026-11-28T17:16",
-  "foto-2026-11-28-verde-auto-2026-11-28-pick-seguro": "2026-11-28T17:16",
   "redes-2026-11-28-verde-auto-2026-11-28-pick-seguro-4-threads-instagram": "2026-11-28T17:29",
   "cuotamov-2026-11-28-loca-th-1900-x100-1552831|Anytime Goal Scorer|Josh Maja": "2026-11-28T18:11",
   "api-2026-11-28": "2026-11-28T21:09",
@@ -141,7 +139,8 @@
   "prensa-1570555-687780be": "2026-12-01T03:21",
   "prensa-1639884-12a84a22": "2026-12-01T06:58",
   "prensa-1570555-06e79334": "2026-12-01T15:31",
-  "redes-2026-12-01-combi-loca-threads-instagram": "2026-12-01T16:29"
+  "redes-2026-12-01-combi-loca-threads-instagram": "2026-12-01T16:29",
+  "prensa-1557488-3543d0db": "2026-12-01T17:23"
  },
  "abiertos": [
   {
@@ -157,8 +156,8 @@
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x100)"
   },
   {
-   "clave": "repe-2026-12-01-1651656|To Win Either Half|Home",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0030-x100)"
+   "clave": "repe-2026-12-01-1648356|Anytime Goal Scorer|Said El Mala",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2200-x500)"
   },
   {
    "clave": "repe-2026-12-01-1557491|Both Teams Score|Yes",
@@ -169,64 +168,73 @@
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2330-escudos)"
   },
   {
-   "clave": "repe-2026-12-01-1648356|Anytime Goal Scorer|Said El Mala",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2200-x500)"
-  },
-  {
    "clave": "repe-2026-12-01-1639884|To Win Either Half|Away",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2300-x100)"
+  },
+  {
+   "clave": "repe-2026-12-01-1651656|To Win Either Half|Home",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-01-1651656|To Win Either Half|Away",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x50, loca-th-noche-2200-x500, loca-th-0200-x50)"
   },
   {
-   "clave": "repe-2026-12-01-1557491|Total - Away|Over 1.5",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-0200-x50)"
-  },
-  {
-   "clave": "repe-2026-12-01-1557491|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2300-x100, loca-th-noche-2330-escudos)"
+   "clave": "repe-2026-12-01-1639884|Total - Away|Over 1.5",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-01-1639884|Away Player Shots|Milutin Osmajic - 2",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-noche-2300-x100)"
   },
   {
-   "clave": "repe-2026-12-01-1639884|Total - Away|Over 1.5",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-0030-x100)"
+   "clave": "repe-2026-12-01-1557491|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2300-x100, loca-th-noche-2330-escudos)"
   },
   {
-   "clave": "repe-2026-12-01-1639884|Away Corners Over/Under|Over 2.5",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-reto, loca-th-0200-x50, loca-th-0400-x100)"
-  },
-  {
-   "clave": "repe-2026-12-01-1557491|Anytime Goal Scorer|Jack Rudoni",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-reto, loca-th-0200-x50, loca-th-0400-x100)"
+   "clave": "repe-2026-12-01-1557491|Total - Away|Over 1.5",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-0200-x50)"
   },
   {
    "clave": "repe-2026-12-01-1557491|Match Winner|Home",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-reto, loca-th-noche-2300-x100, loca-th-0030-x100)"
   },
   {
-   "clave": "repe-2026-12-01-1651656|Home Corners Over/Under|Over 5.5",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-x100, loca-th-0200-x50, loca-th-0600-x500)"
+   "clave": "repe-2026-12-01-1557491|Anytime Goal Scorer|Jack Rudoni",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-reto, loca-th-0200-x50, loca-th-0400-x100)"
   },
   {
-   "clave": "repe-2026-12-01-1639884|Corners 1x2|Away",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0700-x1000, loca-th-1000-reto)"
+   "clave": "repe-2026-12-01-1639884|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-reto, loca-th-0200-x50, loca-th-0400-x100)"
+  },
+  {
+   "clave": "repe-2026-12-01-1651656|Home Corners Over/Under|Over 5.5",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-x100, loca-th-0200-x50, loca-th-0600-x500)"
   },
   {
    "clave": "repe-2026-12-01-1557491|To Score In Both Halves By Teams|Away",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0700-x1000, loca-th-1000-reto)"
   },
   {
+   "clave": "repe-2026-12-01-1639884|Corners 1x2|Away",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0700-x1000, loca-th-1000-reto)"
+  },
+  {
+   "clave": "prensa-1557488-3543d0db",
+   "t": "📰 Bournemouth–Brighton: «Luka Vušković: regreso al Brighton tras lesión de tobillo» (KarloBag.eu) · tenemos 2 post(s) de este partido: ganadores-premier, pick-seguro-5"
+  },
+  {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-01T17:10",
+ "revisado": "2026-12-01T17:23",
  "historial": [
+  {
+   "hora": "2026-12-01T17:23",
+   "t": "📰 Bournemouth–Brighton: «Luka Vušković: regreso al Brighton tras lesión de tobillo» (KarloBag.eu) · tenemos 2 post(s) de este partido: ganadores-premier, pick-seguro-5",
+   "k": "prensa-1557488-3543d0db"
+  },
   {
    "hora": "2026-12-01T16:29",
    "t": "⏰ No ha salido en threads ni instagram (16:00): Y para los valientes, la loca del martes 🤪🔥",
@@ -521,11 +529,6 @@
    "hora": "2026-11-30T00:01",
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2330-escudos, loca-th-0030-x100)",
    "k": "repe-2026-11-30-1570467|To Win Either Half|Home"
-  },
-  {
-   "hora": "2026-11-30T00:01",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0200-x50)",
-   "k": "repe-2026-11-30-1550208|Total - Away|Over 1.5"
   }
  ]
 }
