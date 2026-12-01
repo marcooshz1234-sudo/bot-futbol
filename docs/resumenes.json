@@ -4383,8 +4383,8 @@
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 18,
-      "sin_datos": 0,
+      "pendiente": 15,
+      "sin_datos": 3,
       "no_jugo": 0,
       "sin_resolver": 18
     },
@@ -4392,7 +4392,7 @@
       {
         "id": "2026-12-01-ganadores-copa",
         "titulo": "🏆 COPA DEL REY - GANADORES",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4452,7 +4452,7 @@
       {
         "id": "2026-12-01-pick-seguro",
         "titulo": "Gana el Levante",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.7
       },
       {
@@ -4482,7 +4482,7 @@
       {
         "id": "2026-12-01-combi-multi",
         "titulo": "🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x24,12! 🍀",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4499,10 +4499,10 @@
       }
     ],
     "picks": {
-      "verde": 3,
+      "verde": 2,
       "rojo": 0,
       "total": 41
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 COPA DEL REY - GANADORES · pendiente\n⏳ 🎰 COMBI POR 118 🎰 · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA DE x53,12 💰🚀 · 53,12 · pendiente\n⏳ 🤑💸 LA LOCURA DE x351 🤑💸 · pendiente\n⏳ 🤑💸 COMBI POR 102 🤑💸 · pendiente\n⏳ 💰🚀 COMBI x31,98 💰🚀 · 31,98 · pendiente\n⏳ 🤑💸 COMBI x1.440 🤑💸 · 1,44 · pendiente\n⏳ 🤑💸 COMBI x428 🤑💸 · pendiente\n⏳ 💶 RETO: DE 1€ A 1.118€ 💶 · 1,12 · pendiente\n⏳ Gana el Levante · 1,70 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Genoa: más de 6,5 remates · 1,67 · pendiente\n⏳ Leif Davis: 1+ remate · 1,80 · pendiente\n⏳ Vamos con la combi del martes familia 🔥 · pendiente\n⏳ 🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x24,12! 🍀 · pendiente\n⏳ Athletic Club marca 2 o más · 1,44 · pendiente\n⏳ Gana el Alaves · 1,38 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 18 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n❔ 🏆 COPA DEL REY - GANADORES · faltan datos\n⏳ 🎰 COMBI POR 118 🎰 · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA DE x53,12 💰🚀 · 53,12 · pendiente\n⏳ 🤑💸 LA LOCURA DE x351 🤑💸 · pendiente\n⏳ 🤑💸 COMBI POR 102 🤑💸 · pendiente\n⏳ 💰🚀 COMBI x31,98 💰🚀 · 31,98 · pendiente\n⏳ 🤑💸 COMBI x1.440 🤑💸 · 1,44 · pendiente\n⏳ 🤑💸 COMBI x428 🤑💸 · pendiente\n⏳ 💶 RETO: DE 1€ A 1.118€ 💶 · 1,12 · pendiente\n❔ Gana el Levante · 1,70 · faltan datos\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Genoa: más de 6,5 remates · 1,67 · pendiente\n⏳ Leif Davis: 1+ remate · 1,80 · pendiente\n⏳ Vamos con la combi del martes familia 🔥 · pendiente\n❔ 🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x24,12! 🍀 · faltan datos\n⏳ Athletic Club marca 2 o más · 1,44 · pendiente\n⏳ Gana el Alaves · 1,38 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 18 sin resolver"
   }
 }
