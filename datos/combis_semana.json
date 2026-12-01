@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-01",
- "generado": "2026-12-01T03:01+01:00",
+ "generado": "2026-12-01T03:33+01:00",
  "rango": [
   "2026-12-01",
   "2026-12-04"
@@ -12,10 +12,10 @@
     {
      "sel": "1651677|Total - Home|Over 0.5",
      "texto": "Reddis marca",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "p": 0.857,
      "dato": "marca 0,0 por partido y el rival encaja 2,5",
-     "nota": 1.0152944688022802,
+     "nota": 1.0061595167708821,
      "partido": "Reddis–Racing Santander",
      "hora": "2026-12-01T19:00",
      "logo_l": "https://media.api-sports.io/football/teams/22136.png",
@@ -24,10 +24,10 @@
     {
      "sel": "1651659|Total - Home|Over 0.5",
      "texto": "Antequera marca",
-     "cuota": 1.53,
+     "cuota": 1.44,
      "p": 0.732,
      "dato": "marca 0,0 por partido y el rival encaja 1,2",
-     "nota": 0.7866317893319911,
+     "nota": 0.7476751714736684,
      "partido": "Antequera–Levante",
      "hora": "2026-12-01T19:00",
      "logo_l": "https://media.api-sports.io/football/teams/9742.png",
@@ -36,34 +36,46 @@
     {
      "sel": "1651669|Total - Home|Over 0.5",
      "texto": "Huesca marca",
-     "cuota": 1.53,
+     "cuota": 1.44,
      "p": 0.714,
      "dato": "marca 0,0 por partido y el rival encaja 1,1",
-     "nota": 0.7549080011534209,
+     "nota": 0.7167602050900193,
      "partido": "Huesca–Girona",
      "hora": "2026-12-01T19:30",
      "logo_l": "https://media.api-sports.io/football/teams/726.png",
      "logo_v": "https://media.api-sports.io/football/teams/547.png"
     },
     {
-     "sel": "1651672|Total - Home|Over 0.5",
-     "texto": "Numancia marca",
-     "cuota": 1.73,
-     "p": 0.945,
-     "dato": "marca 3,0 por partido y el rival encaja 1,4",
-     "nota": 1.217214347963307,
+     "sel": "1651672|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.8,
+     "p": 0.83,
+     "dato": "3,2 goles de media en las segundas partes de los dos",
+     "nota": 1.017187450437023,
      "partido": "Numancia–Athletic Club",
      "hora": "2026-12-01T21:00",
      "logo_l": "https://media.api-sports.io/football/teams/717.png",
      "logo_v": "https://media.api-sports.io/football/teams/531.png"
     },
     {
+     "sel": "1651681|Total - Home|Over 0.5",
+     "texto": "Gimnástica Torrelavega marca",
+     "cuota": 1.8,
+     "p": 0.778,
+     "dato": "marca 0,0 por partido y el rival encaja 1,6",
+     "nota": 0.917384837088206,
+     "partido": "Gimnástica Torrelavega–Alaves",
+     "hora": "2026-12-01T21:00",
+     "logo_l": "https://media.api-sports.io/football/teams/5264.png",
+     "logo_v": "https://media.api-sports.io/football/teams/542.png"
+    },
+    {
      "sel": "1651664|Total - Home|Over 0.5",
      "texto": "Europa Fc marca",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "p": 0.816,
      "dato": "marca 0,0 por partido y el rival encaja 2,0",
-     "nota": 0.928105488974988,
+     "nota": 0.8916236805925596,
      "partido": "Europa Fc–Rayo Vallecano",
      "hora": "2026-12-01T21:00",
      "logo_l": "https://media.api-sports.io/football/teams/593.png",
@@ -82,22 +94,22 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 15.93,
-   "media": 0.9194897142824363,
+   "cuota": 24.72,
+   "media": 0.8730821501315699,
    "dia": "2026-12-01"
   },
   {
    "liga": "Premier League",
    "patas": [
     {
-     "sel": "1557492|Player Fouls Committed|Nikola Milenkovic - 1",
-     "texto": "Nikola Milenkovic: comete 1+ falta",
-     "cuota": 1.73,
+     "sel": "1557492|Player Fouls Committed|Matt Crooks - 2",
+     "texto": "Matt Crooks: comete 2+ faltas",
+     "cuota": 1.67,
      "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,50 por 90' (3-1-1-1)",
-     "nota": 1.0952,
-     "equipo": "Nottingham Forest",
-     "lado": "V",
+     "dato": "cumple 4/4 siendo titular · 3,08 por 90' (2-3-2-3)",
+     "nota": 1.0808,
+     "equipo": "Hull City",
+     "lado": "L",
      "partido": "Hull City–Nottingham Forest",
      "hora": "2026-12-02T20:30",
      "logo_l": "https://media.api-sports.io/football/teams/64.png",
@@ -106,10 +118,10 @@
     {
      "sel": "1557493|Goalkeeper Saves|Alisson Becker - 2",
      "texto": "Alisson Becker: 2+ paradas",
-     "cuota": 1.53,
+     "cuota": 1.5,
      "p": 0.88,
      "dato": "cumple 6/6 siendo titular · 3,83 por 90' (2-3-6-4-5-3)",
-     "nota": 1.0472,
+     "nota": 1.04,
      "equipo": "Liverpool",
      "lado": "L",
      "partido": "Liverpool–Sunderland",
@@ -160,35 +172,36 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
-     "sel": "1557488|Away Player Shots Total|Over 12.5",
-     "texto": "Brighton: más de 12,5 remates",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "ha superado la línea en 7 de sus últimos 8 (17-17-7-15-20-15-27-26)",
-     "nota": 0.9460000000000001,
-     "lado": "V",
-     "partido": "Bournemouth–Brighton",
-     "hora": "2026-12-02T21:15",
-     "logo_l": "https://media.api-sports.io/football/teams/35.png",
-     "logo_v": "https://media.api-sports.io/football/teams/51.png"
-    },
-    {
      "sel": "1557495|Home Player Shots|Lewis Hall - 1",
      "texto": "Lewis Hall: 1+ remate",
-     "cuota": 1.62,
+     "cuota": 1.57,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 1,19 por 90' (1-1-2-2-0-1)",
-     "nota": 0.9240000000000002,
+     "nota": 0.9140000000000001,
      "equipo": "Newcastle",
      "lado": "L",
      "partido": "Newcastle–Manchester United",
      "hora": "2026-12-02T21:15",
      "logo_l": "https://media.api-sports.io/football/teams/34.png",
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
+    },
+    {
+     "sel": "1557488|Player Fouls Committed|Adam Smith - 1",
+     "texto": "Adam Smith: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (1-1-2-2-1-0)",
+     "nota": 0.9000000000000001,
+     "equipo": "Bournemouth",
+     "lado": "L",
+     "partido": "Bournemouth–Brighton",
+     "hora": "2026-12-02T21:15",
+     "logo_l": "https://media.api-sports.io/football/teams/35.png",
+     "logo_v": "https://media.api-sports.io/football/teams/51.png"
     }
    ],
-   "cuota": 28.04,
-   "media": 0.9983428571428572,
+   "cuota": 22.3,
+   "media": 0.9872571428571428,
    "dia": "2026-12-02"
   },
   {
@@ -197,10 +210,10 @@
     {
      "sel": "1651665|Double Chance|Draw/Away",
      "texto": "Cadiz o empate",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "p": 0.726,
      "dato": "Cadiz: VEDVD en sus últimos 5",
-     "nota": 0.7710963716255566,
+     "nota": 0.7373061481119755,
      "partido": "AD Ceuta FC–Cadiz",
      "hora": "2026-12-02T18:30",
      "logo_l": "https://media.api-sports.io/football/teams/10139.png",
@@ -209,50 +222,62 @@
     {
      "sel": "1651674|Total - Home|Over 0.5",
      "texto": "Portugalete marca",
-     "cuota": 1.8,
+     "cuota": 1.67,
      "p": 0.749,
      "dato": "marca 0,0 por partido y el rival encaja 1,4",
-     "nota": 0.8635027343872472,
+     "nota": 0.840803956631894,
      "partido": "Portugalete–Deportivo La Coruna",
      "hora": "2026-12-02T19:00",
      "logo_l": "https://media.api-sports.io/football/teams/9408.png",
      "logo_v": "https://media.api-sports.io/football/teams/544.png"
     },
     {
-     "sel": "1651671|Double Chance|Home/Draw",
-     "texto": "Mirandes o empate",
-     "cuota": 1.57,
-     "p": 0.794,
-     "dato": "Mirandes:  en sus últimos 5",
-     "nota": 0.9039194364118563,
-     "partido": "Mirandes–Leganes",
+     "sel": "1651667|Goals Over/Under|Over 1.5",
+     "texto": "Más de 1,5 goles",
+     "cuota": 1.4,
+     "p": 0.869,
+     "dato": "más de 1,5 goles en el 88% y el 100% de sus partidos",
+     "nota": 0.9565182597782316,
+     "partido": "Eldense–Tenerife",
      "hora": "2026-12-02T20:00",
-     "logo_l": "https://media.api-sports.io/football/teams/799.png",
-     "logo_v": "https://media.api-sports.io/football/teams/537.png"
+     "logo_l": "https://media.api-sports.io/football/teams/9692.png",
+     "logo_v": "https://media.api-sports.io/football/teams/719.png"
     },
     {
      "sel": "1651682|Double Chance|Home/Draw",
      "texto": "Zamora o empate",
-     "cuota": 1.67,
+     "cuota": 1.73,
      "p": 0.755,
      "dato": "Zamora:  en sus últimos 5",
-     "nota": 0.851093789663688,
+     "nota": 0.8617383747808055,
      "partido": "Zamora–Valladolid",
      "hora": "2026-12-02T20:00",
      "logo_l": "https://media.api-sports.io/football/teams/9418.png",
      "logo_v": "https://media.api-sports.io/football/teams/720.png"
     },
     {
-     "sel": "1651667|Total - Away|Over 0.5",
-     "texto": "Tenerife marca",
+     "sel": "1651671|Double Chance|Home/Draw",
+     "texto": "Mirandes o empate",
      "cuota": 1.44,
-     "p": 0.756,
-     "dato": "marca 1,6 por partido y el rival encaja 1,2",
-     "nota": 0.7882207869473692,
-     "partido": "Eldense–Tenerife",
+     "p": 0.794,
+     "dato": "Mirandes:  en sus últimos 5",
+     "nota": 0.8542865157582032,
+     "partido": "Mirandes–Leganes",
      "hora": "2026-12-02T20:00",
-     "logo_l": "https://media.api-sports.io/football/teams/9692.png",
-     "logo_v": "https://media.api-sports.io/football/teams/719.png"
+     "logo_l": "https://media.api-sports.io/football/teams/799.png",
+     "logo_v": "https://media.api-sports.io/football/teams/537.png"
+    },
+    {
+     "sel": "1651678|Corners 1x2|Home",
+     "texto": "Sabadell saca más córners",
+     "cuota": 1.67,
+     "p": 0.728,
+     "dato": "5,3 córners de Sabadell contra 3,0 del rival",
+     "nota": 0.8016557962487826,
+     "partido": "Sabadell–Sporting Gijon",
+     "hora": "2026-12-02T20:00",
+     "logo_l": "https://media.api-sports.io/football/teams/9593.png",
+     "logo_v": "https://media.api-sports.io/football/teams/731.png"
     },
     {
      "sel": "1651657|Total - Away|Over 0.5",
@@ -267,12 +292,44 @@
      "logo_v": "https://media.api-sports.io/football/teams/715.png"
     }
    ],
-   "cuota": 14.27,
-   "media": 0.8195609052533855,
+   "cuota": 19.61,
+   "media": 0.8274059091134983,
    "dia": "2026-12-02"
   }
  ],
  "equipos": [
+  {
+   "equipo": "Real Sociedad",
+   "liga": "LaLiga",
+   "partido": "Real Sociedad–Real Madrid",
+   "hora": "2026-12-02T19:00",
+   "logo": "https://media.api-sports.io/football/teams/548.png",
+   "patas": [
+    {
+     "sel": "1570561|Home Player Shots|Goncalo Guedes - 2",
+     "texto": "Goncalo Guedes: 2+ remates",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,32 por 90' (4-1-2-6-3-2)",
+     "nota": 0.84,
+     "equipo": "Real Sociedad",
+     "lado": "L",
+     "partido": "Real Sociedad–Real Madrid",
+     "hora": "2026-12-02T19:00"
+    },
+    {
+     "sel": "1570561|Home Corners Over/Under|Over 3.5",
+     "texto": "Real Sociedad: más de 3,5 córners",
+     "cuota": 1.67,
+     "p": 0.721,
+     "dato": "Real Sociedad saca 6,7 córners y el rival concede 3,1",
+     "nota": 0.7884020867795394,
+     "partido": "Real Sociedad–Real Madrid",
+     "hora": "2026-12-02T19:00"
+    }
+   ],
+   "cuota": 2.34
+  },
   {
    "equipo": "Real Madrid",
    "liga": "LaLiga",
@@ -280,18 +337,6 @@
    "hora": "2026-12-02T19:00",
    "logo": "https://media.api-sports.io/football/teams/541.png",
    "patas": [
-    {
-     "sel": "1570561|Away Player Shots|Kylian Mbappe - 5",
-     "texto": "Kylian Mbappe: 5+ remates",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 5,42 por 90' (7-6-5-4-5-5)",
-     "nota": 0.9240000000000002,
-     "equipo": "Real Madrid",
-     "lado": "V",
-     "partido": "Real Sociedad–Real Madrid",
-     "hora": "2026-12-02T19:00"
-    },
     {
      "sel": "1570561|Player Fouls Committed|Dean Huijsen - 1",
      "texto": "Dean Huijsen: comete 1+ falta",
@@ -307,49 +352,15 @@
     {
      "sel": "1570561|Match Winner|Away",
      "texto": "Gana Real Madrid",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "p": 0.759,
      "dato": "Real Madrid: VVVVV en sus últimos 5",
-     "nota": 0.7703313577896458,
+     "nota": 0.7935117267048182,
      "partido": "Real Sociedad–Real Madrid",
      "hora": "2026-12-02T19:00"
     }
    ],
-   "cuota": 3.47
-  },
-  {
-   "equipo": "Barcelona",
-   "liga": "LaLiga",
-   "partido": "Barcelona–Atletico Madrid",
-   "hora": "2026-12-02T21:30",
-   "logo": "https://media.api-sports.io/football/teams/529.png",
-   "patas": [
-    {
-     "sel": "1570555|Home Player Shots|Lamine Yamal - 5",
-     "texto": "Lamine Yamal: 5+ remates",
-     "cuota": 1.73,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 6,35 por 90' (6-6-5-6-9-5)",
-     "nota": 1.0952,
-     "equipo": "Barcelona",
-     "lado": "L",
-     "partido": "Barcelona–Atletico Madrid",
-     "hora": "2026-12-02T21:30"
-    },
-    {
-     "sel": "1570555|Home Player Shots|Marc Bernal - 1",
-     "texto": "Marc Bernal: 1+ remate",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Barcelona",
-     "lado": "L",
-     "partido": "Barcelona–Atletico Madrid",
-     "hora": "2026-12-02T21:30"
-    }
-   ],
-   "cuota": 2.65
+   "cuota": 2.2
   },
   {
    "equipo": "Atletico Madrid",
@@ -358,6 +369,18 @@
    "hora": "2026-12-02T21:30",
    "logo": "https://media.api-sports.io/football/teams/530.png",
    "patas": [
+    {
+     "sel": "1570555|Away Player Shots|David Hancko - 1",
+     "texto": "David Hancko: 1+ remate",
+     "cuota": 1.67,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-1-1-2-0)",
+     "nota": 0.934,
+     "equipo": "Atletico Madrid",
+     "lado": "V",
+     "partido": "Barcelona–Atletico Madrid",
+     "hora": "2026-12-02T21:30"
+    },
     {
      "sel": "1570555|Player Fouls Committed|Marc Pubill - 1",
      "texto": "Marc Pubill: comete 1+ falta",
@@ -382,7 +405,7 @@
      "hora": "2026-12-02T21:30"
     }
    ],
-   "cuota": 2.49
+   "cuota": 4.16
   },
   {
    "equipo": "Sunderland",
@@ -404,10 +427,10 @@
     {
      "sel": "1557493|Away Player Shots|Jules Ahoka - 1",
      "texto": "Jules Ahoka: 1+ remate",
-     "cuota": 1.57,
+     "cuota": 1.67,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 1,34 por 90' (3-2-1-0-1-1)",
-     "nota": 0.9140000000000001,
+     "nota": 0.934,
      "equipo": "Sunderland",
      "lado": "V",
      "partido": "Liverpool–Sunderland",
@@ -436,7 +459,7 @@
      "hora": "2026-12-02T20:30"
     }
    ],
-   "cuota": 6.16
+   "cuota": 6.55
   },
   {
    "equipo": "Chelsea",
@@ -538,19 +561,31 @@
      "hora": "2026-12-02T20:30"
     },
     {
+     "sel": "1557494|Home Player Shots|Elliot Anderson - 1",
+     "texto": "Elliot Anderson: 1+ remate",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-1-0-1-2-2)",
+     "nota": 0.9000000000000001,
+     "equipo": "Manchester City",
+     "lado": "L",
+     "partido": "Manchester City–Leeds",
+     "hora": "2026-12-02T20:30"
+    },
+    {
      "sel": "1557494|Goalkeeper Saves|Gianluigi Donnarumma - 2",
      "texto": "Gianluigi Donnarumma: 2+ paradas",
-     "cuota": 1.62,
+     "cuota": 1.57,
      "p": 0.764,
      "dato": "cumple 4/5 siendo titular · 4,06 por 90' (6-2-7-4-1)",
-     "nota": 0.8593571428571429,
+     "nota": 0.8502500000000002,
      "equipo": "Manchester City",
      "lado": "L",
      "partido": "Manchester City–Leeds",
      "hora": "2026-12-02T20:30"
     }
    ],
-   "cuota": 3.47
+   "cuota": 5.04
   },
   {
    "equipo": "Hull City",
@@ -568,16 +603,6 @@
      "nota": 1.0808,
      "equipo": "Hull City",
      "lado": "L",
-     "partido": "Hull City–Nottingham Forest",
-     "hora": "2026-12-02T20:30"
-    },
-    {
-     "sel": "1557492|Double Chance|Home/Draw",
-     "texto": "Hull City o empate",
-     "cuota": 1.8,
-     "p": 0.794,
-     "dato": "Hull City: VEEEE en sus últimos 5",
-     "nota": 0.9482359998255738,
      "partido": "Hull City–Nottingham Forest",
      "hora": "2026-12-02T20:30"
     },
@@ -604,7 +629,7 @@
      "hora": "2026-12-02T20:30"
     }
    ],
-   "cuota": 6.23
+   "cuota": 3.46
   },
   {
    "equipo": "Nottingham Forest",
@@ -614,24 +639,24 @@
    "logo": "https://media.api-sports.io/football/teams/65.png",
    "patas": [
     {
-     "sel": "1557492|Player Fouls Committed|Nikola Milenkovic - 1",
-     "texto": "Nikola Milenkovic: comete 1+ falta",
-     "cuota": 1.73,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,50 por 90' (3-1-1-1)",
-     "nota": 1.0952,
-     "equipo": "Nottingham Forest",
-     "lado": "V",
-     "partido": "Hull City–Nottingham Forest",
-     "hora": "2026-12-02T20:30"
-    },
-    {
      "sel": "1557492|Player Fouls Committed|Ola Aina - 1",
      "texto": "Ola Aina: comete 1+ falta",
      "cuota": 1.57,
      "p": 0.88,
      "dato": "cumple 5/5 siendo titular · 1,37 por 90' (1-1-2-1-1)",
      "nota": 1.0568000000000002,
+     "equipo": "Nottingham Forest",
+     "lado": "V",
+     "partido": "Hull City–Nottingham Forest",
+     "hora": "2026-12-02T20:30"
+    },
+    {
+     "sel": "1557492|Player Fouls Committed|Nikola Milenkovic - 1",
+     "texto": "Nikola Milenkovic: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 1,50 por 90' (3-1-1-1)",
+     "nota": 0.976,
      "equipo": "Nottingham Forest",
      "lado": "V",
      "partido": "Hull City–Nottingham Forest",
@@ -660,7 +685,7 @@
      "hora": "2026-12-02T20:30"
     }
    ],
-   "cuota": 5.97
+   "cuota": 4.83
   },
   {
    "equipo": "Newcastle",
@@ -672,10 +697,10 @@
     {
      "sel": "1557495|Home Player Shots|Lewis Hall - 1",
      "texto": "Lewis Hall: 1+ remate",
-     "cuota": 1.62,
+     "cuota": 1.57,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 1,19 por 90' (1-1-2-2-0-1)",
-     "nota": 0.9240000000000002,
+     "nota": 0.9140000000000001,
      "equipo": "Newcastle",
      "lado": "L",
      "partido": "Newcastle–Manchester United",
@@ -702,7 +727,7 @@
      "hora": "2026-12-02T21:15"
     }
    ],
-   "cuota": 3.4
+   "cuota": 3.3
   },
   {
    "equipo": "Bournemouth",
@@ -744,17 +769,6 @@
    "logo": "https://media.api-sports.io/football/teams/51.png",
    "patas": [
     {
-     "sel": "1557488|Away Player Shots Total|Over 12.5",
-     "texto": "Brighton: más de 12,5 remates",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "ha superado la línea en 7 de sus últimos 8 (17-17-7-15-20-15-27-26)",
-     "nota": 0.9460000000000001,
-     "lado": "V",
-     "partido": "Bournemouth–Brighton",
-     "hora": "2026-12-02T21:15"
-    },
-    {
      "sel": "1557488|Player Fouls Committed|Maxim De Cuyper - 1",
      "texto": "Maxim De Cuyper: comete 1+ falta",
      "cuota": 1.44,
@@ -765,9 +779,21 @@
      "lado": "V",
      "partido": "Bournemouth–Brighton",
      "hora": "2026-12-02T21:15"
+    },
+    {
+     "sel": "1557488|Goalkeeper Saves|Bart Verbruggen - 2",
+     "texto": "Bart Verbruggen: 2+ paradas",
+     "cuota": 1.57,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 3,23 por 90' (1-5-2-4-4)",
+     "nota": 0.8502500000000002,
+     "equipo": "Brighton",
+     "lado": "V",
+     "partido": "Bournemouth–Brighton",
+     "hora": "2026-12-02T21:15"
     }
    ],
-   "cuota": 2.49
+   "cuota": 2.26
   },
   {
    "equipo": "Brentford",
@@ -833,19 +859,86 @@
      "hora": "2026-12-02T21:15"
     },
     {
-     "sel": "1557489|Player Fouls Committed|Mikel Merino - 1",
-     "texto": "Mikel Merino: comete 1+ falta",
-     "cuota": 1.4,
+     "sel": "1557489|Away Player Shots|Mikel Merino - 2",
+     "texto": "Mikel Merino: 2+ remates",
+     "cuota": 1.53,
      "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 1,90 por 90' (2-4-1-0-1)",
-     "nota": 0.7792857142857144,
+     "dato": "cumple 4/5 siendo titular · 3,10 por 90' (2-1-2-5-3)",
+     "nota": 0.8429642857142858,
      "equipo": "Arsenal",
      "lado": "V",
      "partido": "Brentford–Arsenal",
      "hora": "2026-12-02T21:15"
     }
    ],
-   "cuota": 2.1
+   "cuota": 2.29
+  },
+  {
+   "equipo": "Tottenham",
+   "liga": "Premier League",
+   "partido": "Tottenham–Fulham",
+   "hora": "2026-12-03T21:00",
+   "logo": "https://media.api-sports.io/football/teams/47.png",
+   "patas": [
+    {
+     "sel": "1557496|Home Player Shots|Jan Paul van Hecke - 1",
+     "texto": "Jan Paul van Hecke: 1+ remate",
+     "cuota": 1.62,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (2-1-1-2-1-0)",
+     "nota": 0.9240000000000002,
+     "equipo": "Tottenham",
+     "lado": "L",
+     "partido": "Tottenham–Fulham",
+     "hora": "2026-12-03T21:00"
+    },
+    {
+     "sel": "1557496|Player Fouls Committed|Pedro Porro - 1",
+     "texto": "Pedro Porro: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 2,06 por 90' (1-0-3-2-4-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "Tottenham",
+     "lado": "L",
+     "partido": "Tottenham–Fulham",
+     "hora": "2026-12-03T21:00"
+    }
+   ],
+   "cuota": 2.48
+  },
+  {
+   "equipo": "Fulham",
+   "liga": "Premier League",
+   "partido": "Tottenham–Fulham",
+   "hora": "2026-12-03T21:00",
+   "logo": "https://media.api-sports.io/football/teams/36.png",
+   "patas": [
+    {
+     "sel": "1557496|Player Fouls Committed|Oscar Bobb - 1",
+     "texto": "Oscar Bobb: comete 1+ falta",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (0-1-2-1-1-1)",
+     "nota": 0.9460000000000001,
+     "equipo": "Fulham",
+     "lado": "V",
+     "partido": "Tottenham–Fulham",
+     "hora": "2026-12-03T21:00"
+    },
+    {
+     "sel": "1557496|Away Player Shots Total|Over 10.5",
+     "texto": "Fulham: más de 10,5 remates",
+     "cuota": 1.8,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (13-18-12-14-14-11-5-8)",
+     "nota": 0.7699999999999999,
+     "lado": "V",
+     "partido": "Tottenham–Fulham",
+     "hora": "2026-12-03T21:00"
+    }
+   ],
+   "cuota": 3.11
   },
   {
    "equipo": "Bologna",
@@ -869,15 +962,15 @@
     {
      "sel": "1550218|Total - Home|Over 0.5",
      "texto": "Bologna marca",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "p": 0.772,
      "dato": "marca 1,2 por partido y el rival encaja 1,3",
-     "nota": 0.7919709226688384,
+     "nota": 0.8154058747002365,
      "partido": "Bologna–AS Roma",
      "hora": "2026-12-04T20:45"
     }
    ],
-   "cuota": 1.96
+   "cuota": 2.02
   },
   {
    "equipo": "Paris Saint Germain",
@@ -921,10 +1014,10 @@
     {
      "sel": "1651682|Double Chance|Home/Draw",
      "texto": "Zamora o empate",
-     "cuota": 1.67,
+     "cuota": 1.73,
      "p": 0.755,
      "dato": "Zamora:  en sus últimos 5",
-     "nota": 0.851093789663688,
+     "nota": 0.8617383747808055,
      "partido": "Zamora–Valladolid",
      "hora": "2026-12-02T20:00"
     },
@@ -939,7 +1032,7 @@
      "hora": "2026-12-02T20:00"
     }
    ],
-   "cuota": 2.34
+   "cuota": 2.42
   },
   {
    "equipo": "Genoa",
@@ -973,6 +1066,40 @@
     }
    ],
    "cuota": 2.4
+  },
+  {
+   "equipo": "Juventus",
+   "liga": "Coppa Italia",
+   "partido": "Juventus–Sassuolo",
+   "hora": "2026-12-03T21:00",
+   "logo": "https://media.api-sports.io/football/teams/496.png",
+   "patas": [
+    {
+     "sel": "1638134|Player Fouls Committed|Kerim Alajbegovic - 1",
+     "texto": "Kerim Alajbegovic: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 1,38 por 90' (1-1-2-1)",
+     "nota": 0.976,
+     "equipo": "Juventus",
+     "lado": "L",
+     "partido": "Juventus–Sassuolo",
+     "hora": "2026-12-03T21:00"
+    },
+    {
+     "sel": "1638134|Home Player Shots|Bremer - 1",
+     "texto": "Bremer: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (1-2-2-1-0-1)",
+     "nota": 0.864,
+     "equipo": "Juventus",
+     "lado": "L",
+     "partido": "Juventus–Sassuolo",
+     "hora": "2026-12-03T21:00"
+    }
+   ],
+   "cuota": 2.02
   },
   {
    "equipo": "Sassuolo",
@@ -1017,10 +1144,10 @@
     {
      "sel": "1651677|Total - Home|Over 0.5",
      "texto": "Reddis marca",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "p": 0.857,
      "dato": "marca 0,0 por partido y el rival encaja 2,5",
-     "nota": 1.0152944688022802,
+     "nota": 1.0061595167708821,
      "partido": "Reddis–Racing Santander",
      "hora": "2026-12-01T19:00",
      "liga": "Copa del Rey",
@@ -1030,10 +1157,10 @@
     {
      "sel": "1651659|Total - Home|Over 0.5",
      "texto": "Antequera marca",
-     "cuota": 1.53,
+     "cuota": 1.44,
      "p": 0.732,
      "dato": "marca 0,0 por partido y el rival encaja 1,2",
-     "nota": 0.7866317893319911,
+     "nota": 0.7476751714736684,
      "partido": "Antequera–Levante",
      "hora": "2026-12-01T19:00",
      "liga": "Copa del Rey",
@@ -1043,10 +1170,10 @@
     {
      "sel": "1651669|Total - Home|Over 0.5",
      "texto": "Huesca marca",
-     "cuota": 1.53,
+     "cuota": 1.44,
      "p": 0.714,
      "dato": "marca 0,0 por partido y el rival encaja 1,1",
-     "nota": 0.7549080011534209,
+     "nota": 0.7167602050900193,
      "partido": "Huesca–Girona",
      "hora": "2026-12-01T19:30",
      "liga": "Copa del Rey",
@@ -1056,29 +1183,16 @@
     {
      "sel": "1651656|Both Teams Score|Yes",
      "texto": "Ambos marcan (Albacete–Las Palmas)",
-     "cuota": 1.62,
-     "p": 0.575,
+     "cuota": 1.57,
+     "p": 0.584,
      "dato": "marcan los dos en el 50% y el 56% de sus partidos",
-     "nota": 0.575,
+     "nota": 0.584,
      "partido": "Albacete–Las Palmas",
      "hora": "2026-12-01T20:00",
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/722.png",
      "logo_v": "https://media.api-sports.io/football/teams/534.png",
      "solo_todo": true
-    },
-    {
-     "sel": "1651672|Total - Home|Over 0.5",
-     "texto": "Numancia marca",
-     "cuota": 1.73,
-     "p": 0.945,
-     "dato": "marca 3,0 por partido y el rival encaja 1,4",
-     "nota": 1.217214347963307,
-     "partido": "Numancia–Athletic Club",
-     "hora": "2026-12-01T21:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/717.png",
-     "logo_v": "https://media.api-sports.io/football/teams/531.png"
     },
     {
      "sel": "1639884|Away Player Shots Total|Over 6.5",
@@ -1095,12 +1209,25 @@
      "logo_v": "https://media.api-sports.io/football/teams/495.png"
     },
     {
+     "sel": "1651672|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.8,
+     "p": 0.83,
+     "dato": "3,2 goles de media en las segundas partes de los dos",
+     "nota": 1.017187450437023,
+     "partido": "Numancia–Athletic Club",
+     "hora": "2026-12-01T21:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/717.png",
+     "logo_v": "https://media.api-sports.io/football/teams/531.png"
+    },
+    {
      "sel": "1651664|Total - Home|Over 0.5",
      "texto": "Europa Fc marca",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "p": 0.816,
      "dato": "marca 0,0 por partido y el rival encaja 2,0",
-     "nota": 0.928105488974988,
+     "nota": 0.8916236805925596,
      "partido": "Europa Fc–Rayo Vallecano",
      "hora": "2026-12-01T21:00",
      "liga": "Copa del Rey",
@@ -1110,10 +1237,10 @@
     {
      "sel": "1557491|Away Player Shots|Leif Davis - 1",
      "texto": "Leif Davis: 1+ remate",
-     "cuota": 1.62,
+     "cuota": 1.8,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 1,17 por 90' (2-1-2-1-1-0)",
-     "nota": 0.9240000000000002,
+     "nota": 0.96,
      "equipo": "Ipswich",
      "lado": "V",
      "partido": "Coventry–Ipswich",
@@ -1121,6 +1248,19 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/1346.png",
      "logo_v": "https://media.api-sports.io/football/teams/57.png"
+    },
+    {
+     "sel": "1651681|Total - Home|Over 0.5",
+     "texto": "Gimnástica Torrelavega marca",
+     "cuota": 1.8,
+     "p": 0.778,
+     "dato": "marca 0,0 por partido y el rival encaja 1,6",
+     "nota": 0.917384837088206,
+     "partido": "Gimnástica Torrelavega–Alaves",
+     "hora": "2026-12-01T21:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/5264.png",
+     "logo_v": "https://media.api-sports.io/football/teams/542.png"
     },
     {
      "sel": "1651663|Total - Home|Over 0.5",
@@ -1136,8 +1276,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 69.8,
-   "prob": 0.105
+   "cuota": 116.66,
+   "prob": 0.073
   },
   {
    "clave": "todo-2026-12-01-2",
@@ -1148,10 +1288,10 @@
     {
      "sel": "1651677|Total - Home|Over 0.5",
      "texto": "Reddis marca",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "p": 0.857,
      "dato": "marca 0,0 por partido y el rival encaja 2,5",
-     "nota": 1.0152944688022802,
+     "nota": 1.0061595167708821,
      "partido": "Reddis–Racing Santander",
      "hora": "2026-12-01T19:00",
      "liga": "Copa del Rey",
@@ -1161,10 +1301,10 @@
     {
      "sel": "1651659|Total - Home|Over 0.5",
      "texto": "Antequera marca",
-     "cuota": 1.53,
+     "cuota": 1.44,
      "p": 0.732,
      "dato": "marca 0,0 por partido y el rival encaja 1,2",
-     "nota": 0.7866317893319911,
+     "nota": 0.7476751714736684,
      "partido": "Antequera–Levante",
      "hora": "2026-12-01T19:00",
      "liga": "Copa del Rey",
@@ -1174,10 +1314,10 @@
     {
      "sel": "1651669|Total - Home|Over 0.5",
      "texto": "Huesca marca",
-     "cuota": 1.53,
+     "cuota": 1.44,
      "p": 0.714,
      "dato": "marca 0,0 por partido y el rival encaja 1,1",
-     "nota": 0.7549080011534209,
+     "nota": 0.7167602050900193,
      "partido": "Huesca–Girona",
      "hora": "2026-12-01T19:30",
      "liga": "Copa del Rey",
@@ -1187,10 +1327,10 @@
     {
      "sel": "1651656|Both Teams Score|Yes",
      "texto": "Ambos marcan (Albacete–Las Palmas)",
-     "cuota": 1.62,
-     "p": 0.575,
+     "cuota": 1.57,
+     "p": 0.584,
      "dato": "marcan los dos en el 50% y el 56% de sus partidos",
-     "nota": 0.575,
+     "nota": 0.584,
      "partido": "Albacete–Las Palmas",
      "hora": "2026-12-01T20:00",
      "liga": "Copa del Rey",
@@ -1214,10 +1354,10 @@
     {
      "sel": "1651664|Total - Home|Over 0.5",
      "texto": "Europa Fc marca",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "p": 0.816,
      "dato": "marca 0,0 por partido y el rival encaja 2,0",
-     "nota": 0.928105488974988,
+     "nota": 0.8916236805925596,
      "partido": "Europa Fc–Rayo Vallecano",
      "hora": "2026-12-01T21:00",
      "liga": "Copa del Rey",
@@ -1238,6 +1378,19 @@
      "liga": "Coppa Italia",
      "logo_l": "https://media.api-sports.io/football/teams/505.png",
      "logo_v": "https://media.api-sports.io/football/teams/495.png"
+    },
+    {
+     "sel": "1651681|Total - Home|Over 0.5",
+     "texto": "Gimnástica Torrelavega marca",
+     "cuota": 1.8,
+     "p": 0.778,
+     "dato": "marca 0,0 por partido y el rival encaja 1,6",
+     "nota": 0.917384837088206,
+     "partido": "Gimnástica Torrelavega–Alaves",
+     "hora": "2026-12-01T21:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/5264.png",
+     "logo_v": "https://media.api-sports.io/football/teams/542.png"
     },
     {
      "sel": "1651663|Total - Home|Over 0.5",
@@ -1267,8 +1420,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 57.99,
-   "prob": 0.064
+   "cuota": 83.83,
+   "prob": 0.051
   },
   {
    "clave": "todo-2026-12-01-3",
@@ -1279,10 +1432,10 @@
     {
      "sel": "1651677|Total - Home|Over 0.5",
      "texto": "Reddis marca",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "p": 0.857,
      "dato": "marca 0,0 por partido y el rival encaja 2,5",
-     "nota": 1.0152944688022802,
+     "nota": 1.0061595167708821,
      "partido": "Reddis–Racing Santander",
      "hora": "2026-12-01T19:00",
      "liga": "Copa del Rey",
@@ -1292,10 +1445,10 @@
     {
      "sel": "1651659|Total - Home|Over 0.5",
      "texto": "Antequera marca",
-     "cuota": 1.53,
+     "cuota": 1.44,
      "p": 0.732,
      "dato": "marca 0,0 por partido y el rival encaja 1,2",
-     "nota": 0.7866317893319911,
+     "nota": 0.7476751714736684,
      "partido": "Antequera–Levante",
      "hora": "2026-12-01T19:00",
      "liga": "Copa del Rey",
@@ -1305,10 +1458,10 @@
     {
      "sel": "1651669|Total - Home|Over 0.5",
      "texto": "Huesca marca",
-     "cuota": 1.53,
+     "cuota": 1.44,
      "p": 0.714,
      "dato": "marca 0,0 por partido y el rival encaja 1,1",
-     "nota": 0.7549080011534209,
+     "nota": 0.7167602050900193,
      "partido": "Huesca–Girona",
      "hora": "2026-12-01T19:30",
      "liga": "Copa del Rey",
@@ -1318,10 +1471,10 @@
     {
      "sel": "1651656|Both Teams Score|Yes",
      "texto": "Ambos marcan (Albacete–Las Palmas)",
-     "cuota": 1.62,
-     "p": 0.575,
+     "cuota": 1.57,
+     "p": 0.584,
      "dato": "marcan los dos en el 50% y el 56% de sus partidos",
-     "nota": 0.575,
+     "nota": 0.584,
      "partido": "Albacete–Las Palmas",
      "hora": "2026-12-01T20:00",
      "liga": "Copa del Rey",
@@ -1330,12 +1483,12 @@
      "solo_todo": true
     },
     {
-     "sel": "1651672|Total - Home|Over 0.5",
-     "texto": "Numancia marca",
-     "cuota": 1.73,
-     "p": 0.945,
-     "dato": "marca 3,0 por partido y el rival encaja 1,4",
-     "nota": 1.217214347963307,
+     "sel": "1651672|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.8,
+     "p": 0.83,
+     "dato": "3,2 goles de media en las segundas partes de los dos",
+     "nota": 1.017187450437023,
      "partido": "Numancia–Athletic Club",
      "hora": "2026-12-01T21:00",
      "liga": "Copa del Rey",
@@ -1345,10 +1498,10 @@
     {
      "sel": "1651664|Total - Home|Over 0.5",
      "texto": "Europa Fc marca",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "p": 0.816,
      "dato": "marca 0,0 por partido y el rival encaja 2,0",
-     "nota": 0.928105488974988,
+     "nota": 0.8916236805925596,
      "partido": "Europa Fc–Rayo Vallecano",
      "hora": "2026-12-01T21:00",
      "liga": "Copa del Rey",
@@ -1356,19 +1509,32 @@
      "logo_v": "https://media.api-sports.io/football/teams/728.png"
     },
     {
-     "sel": "1639884|Home Player Shots|Lautaro Martinez - 4",
-     "texto": "Lautaro Martinez: 4+ remates",
+     "sel": "1639884|Player Fouls Committed|Milutin Osmajic - 1",
+     "texto": "Milutin Osmajic: comete 1+ falta",
      "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 5,41 por 90' (7-4-3-5-8)",
-     "nota": 0.8025714285714286,
-     "equipo": "Inter",
-     "lado": "L",
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,27 por 90' (1-3-1-1-1-0)",
+     "nota": 0.864,
+     "equipo": "Genoa",
+     "lado": "V",
      "partido": "Inter–Genoa",
      "hora": "2026-12-01T21:00",
      "liga": "Coppa Italia",
      "logo_l": "https://media.api-sports.io/football/teams/505.png",
      "logo_v": "https://media.api-sports.io/football/teams/495.png"
+    },
+    {
+     "sel": "1651681|Total - Home|Over 0.5",
+     "texto": "Gimnástica Torrelavega marca",
+     "cuota": 1.8,
+     "p": 0.778,
+     "dato": "marca 0,0 por partido y el rival encaja 1,6",
+     "nota": 0.917384837088206,
+     "partido": "Gimnástica Torrelavega–Alaves",
+     "hora": "2026-12-01T21:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/5264.png",
+     "logo_v": "https://media.api-sports.io/football/teams/542.png"
     },
     {
      "sel": "1651663|Total - Home|Over 0.5",
@@ -1384,21 +1550,22 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     },
     {
-     "sel": "1557491|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.67,
-     "p": 0.699,
-     "dato": "más de 2,5 goles en el 71% y el 67% de sus partidos",
-     "nota": 0.7492815166908361,
+     "sel": "1557491|Away Team Total Cards|Over 1.5",
+     "texto": "Ipswich ve 2 o más tarjetas",
+     "cuota": 1.5,
+     "p": 0.624,
+     "dato": "2,1 tarjetas de media para Ipswich en este cruce",
+     "nota": 0.624,
      "partido": "Coventry–Ipswich",
      "hora": "2026-12-01T21:00",
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/1346.png",
-     "logo_v": "https://media.api-sports.io/football/teams/57.png"
+     "logo_v": "https://media.api-sports.io/football/teams/57.png",
+     "solo_todo": true
     }
    ],
-   "cuota": 62.05,
-   "prob": 0.078
+   "cuota": 83.83,
+   "prob": 0.051
   },
   {
    "clave": "todo-2026-12-02",
@@ -1407,38 +1574,14 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1651665|Double Chance|Draw/Away",
-     "texto": "Cadiz o empate",
-     "cuota": 1.5,
-     "p": 0.726,
-     "dato": "Cadiz: VEDVD en sus últimos 5",
-     "nota": 0.7710963716255566,
-     "partido": "AD Ceuta FC–Cadiz",
-     "hora": "2026-12-02T18:30",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/10139.png",
-     "logo_v": "https://media.api-sports.io/football/teams/724.png"
-    },
-    {
-     "sel": "1651674|Total - Home|Over 0.5",
-     "texto": "Portugalete marca",
-     "cuota": 1.8,
-     "p": 0.749,
-     "dato": "marca 0,0 por partido y el rival encaja 1,4",
-     "nota": 0.8635027343872472,
-     "partido": "Portugalete–Deportivo La Coruna",
-     "hora": "2026-12-02T19:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/9408.png",
-     "logo_v": "https://media.api-sports.io/football/teams/544.png"
-    },
-    {
-     "sel": "1570561|Home Corners Over/Under|Over 3.5",
-     "texto": "Real Sociedad: más de 3,5 córners",
-     "cuota": 1.67,
-     "p": 0.721,
-     "dato": "Real Sociedad saca 6,7 córners y el rival concede 3,1",
-     "nota": 0.7884020867795394,
+     "sel": "1570561|Player Fouls Committed|Dean Huijsen - 1",
+     "texto": "Dean Huijsen: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
+     "nota": 0.9060000000000001,
+     "equipo": "Real Madrid",
+     "lado": "V",
      "partido": "Real Sociedad–Real Madrid",
      "hora": "2026-12-02T19:00",
      "liga": "LaLiga",
@@ -1446,25 +1589,25 @@
      "logo_v": "https://media.api-sports.io/football/teams/541.png"
     },
     {
-     "sel": "1651671|Double Chance|Home/Draw",
-     "texto": "Mirandes o empate",
-     "cuota": 1.57,
-     "p": 0.794,
-     "dato": "Mirandes:  en sus últimos 5",
-     "nota": 0.9039194364118563,
-     "partido": "Mirandes–Leganes",
-     "hora": "2026-12-02T20:00",
+     "sel": "1651674|Total - Home|Over 0.5",
+     "texto": "Portugalete marca",
+     "cuota": 1.67,
+     "p": 0.749,
+     "dato": "marca 0,0 por partido y el rival encaja 1,4",
+     "nota": 0.840803956631894,
+     "partido": "Portugalete–Deportivo La Coruna",
+     "hora": "2026-12-02T19:00",
      "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/799.png",
-     "logo_v": "https://media.api-sports.io/football/teams/537.png"
+     "logo_l": "https://media.api-sports.io/football/teams/9408.png",
+     "logo_v": "https://media.api-sports.io/football/teams/544.png"
     },
     {
-     "sel": "1651667|Total - Away|Over 0.5",
-     "texto": "Tenerife marca",
-     "cuota": 1.44,
-     "p": 0.756,
-     "dato": "marca 1,6 por partido y el rival encaja 1,2",
-     "nota": 0.7882207869473692,
+     "sel": "1651667|Goals Over/Under|Over 1.5",
+     "texto": "Más de 1,5 goles",
+     "cuota": 1.4,
+     "p": 0.869,
+     "dato": "más de 1,5 goles en el 88% y el 100% de sus partidos",
+     "nota": 0.9565182597782316,
      "partido": "Eldense–Tenerife",
      "hora": "2026-12-02T20:00",
      "liga": "Copa del Rey",
@@ -1472,12 +1615,25 @@
      "logo_v": "https://media.api-sports.io/football/teams/719.png"
     },
     {
+     "sel": "1651671|Double Chance|Home/Draw",
+     "texto": "Mirandes o empate",
+     "cuota": 1.44,
+     "p": 0.794,
+     "dato": "Mirandes:  en sus últimos 5",
+     "nota": 0.8542865157582032,
+     "partido": "Mirandes–Leganes",
+     "hora": "2026-12-02T20:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/799.png",
+     "logo_v": "https://media.api-sports.io/football/teams/537.png"
+    },
+    {
      "sel": "1651682|Double Chance|Home/Draw",
      "texto": "Zamora o empate",
-     "cuota": 1.67,
+     "cuota": 1.73,
      "p": 0.755,
      "dato": "Zamora:  en sus últimos 5",
-     "nota": 0.851093789663688,
+     "nota": 0.8617383747808055,
      "partido": "Zamora–Valladolid",
      "hora": "2026-12-02T20:00",
      "liga": "Copa del Rey",
@@ -1498,27 +1654,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/715.png"
     },
     {
-     "sel": "1557494|Player Fouls Committed|Nico O'Reilly - 1",
-     "texto": "Nico O'Reilly: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,39 por 90' (1-1-2-1-1-1)",
-     "nota": 0.976,
-     "equipo": "Manchester City",
-     "lado": "L",
-     "partido": "Manchester City–Leeds",
-     "hora": "2026-12-02T20:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/63.png"
-    },
-    {
      "sel": "1557493|Goalkeeper Saves|Alisson Becker - 2",
      "texto": "Alisson Becker: 2+ paradas",
-     "cuota": 1.53,
+     "cuota": 1.5,
      "p": 0.88,
      "dato": "cumple 6/6 siendo titular · 3,83 por 90' (2-3-6-4-5-3)",
-     "nota": 1.0472,
+     "nota": 1.04,
      "equipo": "Liverpool",
      "lado": "L",
      "partido": "Liverpool–Sunderland",
@@ -1541,19 +1682,34 @@
      "logo_v": "https://media.api-sports.io/football/teams/65.png"
     },
     {
-     "sel": "1557490|Away Player Shots|Quinten Timber - 1",
-     "texto": "Quinten Timber: 1+ remate",
-     "cuota": 1.53,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 1,05 por 90' (1-2-1-1-0)",
-     "nota": 0.8429642857142858,
-     "equipo": "Crystal Palace",
-     "lado": "V",
+     "sel": "1557490|Player Fouls Committed|Cole Palmer - 1",
+     "texto": "Cole Palmer: comete 1+ falta",
+     "cuota": 1.8,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,34 por 90' (1-2-0-1-2-2)",
+     "nota": 0.96,
+     "equipo": "Chelsea",
+     "lado": "L",
      "partido": "Chelsea–Crystal Palace",
      "hora": "2026-12-02T20:30",
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/49.png",
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
+    },
+    {
+     "sel": "1557494|Goalkeeper Saves|Gianluigi Donnarumma - 2",
+     "texto": "Gianluigi Donnarumma: 2+ paradas",
+     "cuota": 1.57,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 4,06 por 90' (6-2-7-4-1)",
+     "nota": 0.8502500000000002,
+     "equipo": "Manchester City",
+     "lado": "L",
+     "partido": "Manchester City–Leeds",
+     "hora": "2026-12-02T20:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/50.png",
+     "logo_v": "https://media.api-sports.io/football/teams/63.png"
     },
     {
      "sel": "1637926|Away Corners Over/Under|Over 1.5",
@@ -1567,6 +1723,21 @@
      "liga": "Coppa Italia",
      "logo_l": "https://media.api-sports.io/football/teams/895.png",
      "logo_v": "https://media.api-sports.io/football/teams/520.png"
+    },
+    {
+     "sel": "1557495|Home Player Shots|Lewis Hall - 1",
+     "texto": "Lewis Hall: 1+ remate",
+     "cuota": 1.57,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,19 por 90' (1-1-2-2-0-1)",
+     "nota": 0.9140000000000001,
+     "equipo": "Newcastle",
+     "lado": "L",
+     "partido": "Newcastle–Manchester United",
+     "hora": "2026-12-02T21:15",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/34.png",
+     "logo_v": "https://media.api-sports.io/football/teams/33.png"
     },
     {
      "sel": "1557488|Player Fouls Committed|Adam Smith - 1",
@@ -1586,10 +1757,10 @@
     {
      "sel": "1557487|Home Player Shots|Alysson Edward - 2",
      "texto": "Alysson Edward: 2+ remates",
-     "cuota": 1.57,
+     "cuota": 1.4,
      "p": 0.764,
      "dato": "cumple 4/5 siendo titular · 2,68 por 90' (3-1-3-2-2)",
-     "nota": 0.8502500000000002,
+     "nota": 0.7792857142857144,
      "equipo": "Aston Villa",
      "lado": "L",
      "partido": "Aston Villa–Everton",
@@ -1599,8 +1770,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/45.png"
     }
    ],
-   "cuota": 445.52,
-   "prob": 0.041
+   "cuota": 422.31,
+   "prob": 0.052
   },
   {
    "patas": [
@@ -1620,25 +1791,25 @@
      "logo_v": "https://media.api-sports.io/football/teams/541.png"
     },
     {
-     "sel": "1651671|Double Chance|Home/Draw",
-     "texto": "Mirandes o empate",
-     "cuota": 1.57,
-     "p": 0.794,
-     "dato": "Mirandes:  en sus últimos 5",
-     "nota": 0.9039194364118563,
-     "partido": "Mirandes–Leganes",
+     "sel": "1651667|Goals Over/Under|Over 1.5",
+     "texto": "Más de 1,5 goles",
+     "cuota": 1.4,
+     "p": 0.869,
+     "dato": "más de 1,5 goles en el 88% y el 100% de sus partidos",
+     "nota": 0.9565182597782316,
+     "partido": "Eldense–Tenerife",
      "hora": "2026-12-02T20:00",
      "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/799.png",
-     "logo_v": "https://media.api-sports.io/football/teams/537.png"
+     "logo_l": "https://media.api-sports.io/football/teams/9692.png",
+     "logo_v": "https://media.api-sports.io/football/teams/719.png"
     },
     {
      "sel": "1557493|Goalkeeper Saves|Alisson Becker - 2",
      "texto": "Alisson Becker: 2+ paradas",
-     "cuota": 1.53,
+     "cuota": 1.5,
      "p": 0.88,
      "dato": "cumple 6/6 siendo titular · 3,83 por 90' (2-3-6-4-5-3)",
-     "nota": 1.0472,
+     "nota": 1.04,
      "equipo": "Liverpool",
      "lado": "L",
      "partido": "Liverpool–Sunderland",
@@ -1663,12 +1834,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/63.png"
     },
     {
-     "sel": "1557492|Player Fouls Committed|Ola Aina - 1",
-     "texto": "Ola Aina: comete 1+ falta",
-     "cuota": 1.57,
+     "sel": "1557492|Player Fouls Committed|Nikola Milenkovic - 1",
+     "texto": "Nikola Milenkovic: comete 1+ falta",
+     "cuota": 1.4,
      "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,37 por 90' (1-1-2-1-1)",
-     "nota": 1.0568000000000002,
+     "dato": "cumple 4/4 siendo titular · 1,50 por 90' (3-1-1-1)",
+     "nota": 0.976,
      "equipo": "Nottingham Forest",
      "lado": "V",
      "partido": "Hull City–Nottingham Forest",
@@ -1706,29 +1877,29 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
-     "sel": "1557488|Player Fouls Committed|Adam Smith - 1",
-     "texto": "Adam Smith: comete 1+ falta",
-     "cuota": 1.5,
+     "sel": "1557495|Home Player Shots|Lewis Hall - 1",
+     "texto": "Lewis Hall: 1+ remate",
+     "cuota": 1.57,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (1-1-2-2-1-0)",
-     "nota": 0.9000000000000001,
-     "equipo": "Bournemouth",
+     "dato": "cumple 5/6 siendo titular · 1,19 por 90' (1-1-2-2-0-1)",
+     "nota": 0.9140000000000001,
+     "equipo": "Newcastle",
      "lado": "L",
-     "partido": "Bournemouth–Brighton",
+     "partido": "Newcastle–Manchester United",
      "hora": "2026-12-02T21:15",
      "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/35.png",
-     "logo_v": "https://media.api-sports.io/football/teams/51.png"
+     "logo_l": "https://media.api-sports.io/football/teams/34.png",
+     "logo_v": "https://media.api-sports.io/football/teams/33.png"
     },
     {
-     "sel": "1570555|Player Fouls Committed|Marc Pubill - 1",
-     "texto": "Marc Pubill: comete 1+ falta",
+     "sel": "1570555|Home Player Shots|Lamine Yamal - 4",
+     "texto": "Lamine Yamal: 4+ remates",
      "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (0-1-1-1-2-1)",
-     "nota": 0.864,
-     "equipo": "Atletico Madrid",
-     "lado": "V",
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 6,35 por 90' (6-6-5-6-9-5)",
+     "nota": 1.0015999999999998,
+     "equipo": "Barcelona",
+     "lado": "L",
      "partido": "Barcelona–Atletico Madrid",
      "hora": "2026-12-02T21:30",
      "liga": "LaLiga",
@@ -1736,8 +1907,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 38.35,
-   "prob": 0.201,
+   "cuota": 31.29,
+   "prob": 0.241,
    "clave": "dia-2026-12-02-a",
    "titulo": "📅 La del miércoles · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -1748,10 +1919,10 @@
     {
      "sel": "1651665|Double Chance|Draw/Away",
      "texto": "Cadiz o empate",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "p": 0.726,
      "dato": "Cadiz: VEDVD en sus últimos 5",
-     "nota": 0.7710963716255566,
+     "nota": 0.7373061481119755,
      "partido": "AD Ceuta FC–Cadiz",
      "hora": "2026-12-02T18:30",
      "liga": "Copa del Rey",
@@ -1759,17 +1930,32 @@
      "logo_v": "https://media.api-sports.io/football/teams/724.png"
     },
     {
-     "sel": "1651667|Total - Away|Over 0.5",
-     "texto": "Tenerife marca",
+     "sel": "1570561|Home Player Shots|Goncalo Guedes - 2",
+     "texto": "Goncalo Guedes: 2+ remates",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,32 por 90' (4-1-2-6-3-2)",
+     "nota": 0.84,
+     "equipo": "Real Sociedad",
+     "lado": "L",
+     "partido": "Real Sociedad–Real Madrid",
+     "hora": "2026-12-02T19:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/548.png",
+     "logo_v": "https://media.api-sports.io/football/teams/541.png"
+    },
+    {
+     "sel": "1651671|Double Chance|Home/Draw",
+     "texto": "Mirandes o empate",
      "cuota": 1.44,
-     "p": 0.756,
-     "dato": "marca 1,6 por partido y el rival encaja 1,2",
-     "nota": 0.7882207869473692,
-     "partido": "Eldense–Tenerife",
+     "p": 0.794,
+     "dato": "Mirandes:  en sus últimos 5",
+     "nota": 0.8542865157582032,
+     "partido": "Mirandes–Leganes",
      "hora": "2026-12-02T20:00",
      "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/9692.png",
-     "logo_v": "https://media.api-sports.io/football/teams/719.png"
+     "logo_l": "https://media.api-sports.io/football/teams/799.png",
+     "logo_v": "https://media.api-sports.io/football/teams/537.png"
     },
     {
      "sel": "1651657|Total - Away|Over 0.5",
@@ -1798,12 +1984,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/720.png"
     },
     {
-     "sel": "1557492|Shots.1x2|Away",
-     "texto": "Nottingham Forest remata más que el rival",
-     "cuota": 1.4,
-     "p": 0.864,
-     "dato": "16,8 remates de Nottingham Forest contra 10,5 del rival",
-     "nota": 0.9485139274508103,
+     "sel": "1557492|Player Fouls Committed|Ola Aina - 1",
+     "texto": "Ola Aina: comete 1+ falta",
+     "cuota": 1.57,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,37 por 90' (1-1-2-1-1)",
+     "nota": 1.0568000000000002,
+     "equipo": "Nottingham Forest",
+     "lado": "V",
      "partido": "Hull City–Nottingham Forest",
      "hora": "2026-12-02T20:30",
      "liga": "Premier League",
@@ -1826,38 +2014,27 @@
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
     },
     {
-     "sel": "1557494|Total - Away|Over 0.5",
-     "texto": "Leeds marca",
-     "cuota": 1.4,
-     "p": 0.766,
-     "dato": "marca 1,5 por partido y el rival encaja 1,6",
-     "nota": 0.782522101664552,
-     "partido": "Manchester City–Leeds",
-     "hora": "2026-12-02T20:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/63.png"
-    },
-    {
-     "sel": "1557495|Double Chance|Home/Draw",
-     "texto": "Newcastle o empate",
-     "cuota": 1.4,
-     "p": 0.765,
-     "dato": "Newcastle: EDDVE en sus últimos 5",
-     "nota": 0.7812863765789093,
-     "partido": "Newcastle–Manchester United",
+     "sel": "1557488|Player Fouls Committed|Adam Smith - 1",
+     "texto": "Adam Smith: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (1-1-2-2-1-0)",
+     "nota": 0.9000000000000001,
+     "equipo": "Bournemouth",
+     "lado": "L",
+     "partido": "Bournemouth–Brighton",
      "hora": "2026-12-02T21:15",
      "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/34.png",
-     "logo_v": "https://media.api-sports.io/football/teams/33.png"
+     "logo_l": "https://media.api-sports.io/football/teams/35.png",
+     "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
      "sel": "1557487|Home Player Shots|Alysson Edward - 2",
      "texto": "Alysson Edward: 2+ remates",
-     "cuota": 1.57,
+     "cuota": 1.4,
      "p": 0.764,
      "dato": "cumple 4/5 siendo titular · 2,68 por 90' (3-1-3-2-2)",
-     "nota": 0.8502500000000002,
+     "nota": 0.7792857142857144,
      "equipo": "Aston Villa",
      "lado": "L",
      "partido": "Aston Villa–Everton",
@@ -1882,8 +2059,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     }
    ],
-   "cuota": 38.3,
-   "prob": 0.081,
+   "cuota": 39.4,
+   "prob": 0.094,
    "clave": "dia-2026-12-02-b",
    "titulo": "📅 La del miércoles · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -1894,8 +2071,8 @@
     {
      "sel": "1570561|Results/Both Teams Score|Away/Yes",
      "texto": "Gana Real Madrid y ambos marcan",
-     "cuota": 2.25,
-     "p": 0.355,
+     "cuota": 2.3,
+     "p": 0.35,
      "dato": "Real Madrid: VVVVV en sus últimos 5 · se esperan 1,3-1,9 goles",
      "partido": "Real Sociedad–Real Madrid",
      "hora": "2026-12-02T19:00",
@@ -1906,8 +2083,8 @@
     {
      "sel": "1557490|Results/Both Teams Score|Home/Yes",
      "texto": "Gana Chelsea y ambos marcan",
-     "cuota": 2.75,
-     "p": 0.36,
+     "cuota": 2.88,
+     "p": 0.352,
      "dato": "Chelsea: DVDVE en sus últimos 5 · se esperan 2,4-1,5 goles",
      "partido": "Chelsea–Crystal Palace",
      "hora": "2026-12-02T20:30",
@@ -1928,8 +2105,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 13.92,
-   "prob": 0.051,
+   "cuota": 14.9,
+   "prob": 0.049,
    "clave": "tema-2026-12-02-gana_btts",
    "titulo": "⚽🏆 Gana y ambos marcan · miércoles",
    "expl": "El favorito gana y marcan los dos · @10-15",
@@ -2024,14 +2201,14 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570561|Player Fouls Committed|Dean Huijsen - 1",
-     "texto": "Dean Huijsen: comete 1+ falta",
-     "cuota": 1.53,
+     "sel": "1570561|Home Player Shots|Goncalo Guedes - 2",
+     "texto": "Goncalo Guedes: 2+ remates",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
-     "nota": 0.9060000000000001,
-     "equipo": "Real Madrid",
-     "lado": "V",
+     "dato": "cumple 5/6 siendo titular · 3,32 por 90' (4-1-2-6-3-2)",
+     "nota": 0.84,
+     "equipo": "Real Sociedad",
+     "lado": "L",
      "partido": "Real Sociedad–Real Madrid",
      "hora": "2026-12-02T19:00",
      "liga": "LaLiga",
@@ -2041,10 +2218,10 @@
     {
      "sel": "1651674|Total - Home|Over 0.5",
      "texto": "Portugalete marca",
-     "cuota": 1.8,
+     "cuota": 1.67,
      "p": 0.749,
      "dato": "marca 0,0 por partido y el rival encaja 1,4",
-     "nota": 0.8635027343872472,
+     "nota": 0.840803956631894,
      "partido": "Portugalete–Deportivo La Coruna",
      "hora": "2026-12-02T19:00",
      "liga": "Copa del Rey",
@@ -2054,10 +2231,10 @@
     {
      "sel": "1651671|Double Chance|Home/Draw",
      "texto": "Mirandes o empate",
-     "cuota": 1.57,
+     "cuota": 1.44,
      "p": 0.794,
      "dato": "Mirandes:  en sus últimos 5",
-     "nota": 0.9039194364118563,
+     "nota": 0.8542865157582032,
      "partido": "Mirandes–Leganes",
      "hora": "2026-12-02T20:00",
      "liga": "Copa del Rey",
@@ -2065,12 +2242,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/537.png"
     },
     {
-     "sel": "1651667|Goals Over/Under First Half|Over 0.5",
-     "texto": "Gol en la 1ª parte",
-     "cuota": 1.4,
-     "p": 0.747,
-     "dato": "1,4 goles de media en las primeras partes de los dos",
-     "nota": 0.750172687131931,
+     "sel": "1651667|Total - Away|Over 0.5",
+     "texto": "Tenerife marca",
+     "cuota": 1.44,
+     "p": 0.756,
+     "dato": "marca 1,6 por partido y el rival encaja 1,2",
+     "nota": 0.7882207869473692,
      "partido": "Eldense–Tenerife",
      "hora": "2026-12-02T20:00",
      "liga": "Copa del Rey",
@@ -2104,12 +2281,25 @@
      "logo_v": "https://media.api-sports.io/football/teams/720.png"
     },
     {
+     "sel": "1651678|Corners 1x2|Home",
+     "texto": "Sabadell saca más córners",
+     "cuota": 1.67,
+     "p": 0.728,
+     "dato": "5,3 córners de Sabadell contra 3,0 del rival",
+     "nota": 0.8016557962487826,
+     "partido": "Sabadell–Sporting Gijon",
+     "hora": "2026-12-02T20:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/9593.png",
+     "logo_v": "https://media.api-sports.io/football/teams/731.png"
+    },
+    {
      "sel": "1557492|Player Fouls Committed|Nikola Milenkovic - 1",
      "texto": "Nikola Milenkovic: comete 1+ falta",
-     "cuota": 1.73,
+     "cuota": 1.4,
      "p": 0.88,
      "dato": "cumple 4/4 siendo titular · 1,50 por 90' (3-1-1-1)",
-     "nota": 1.0952,
+     "nota": 0.976,
      "equipo": "Nottingham Forest",
      "lado": "V",
      "partido": "Hull City–Nottingham Forest",
@@ -2132,27 +2322,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
     },
     {
-     "sel": "1557494|Player Fouls Committed|Ruben Dias - 1",
-     "texto": "Ruben Dias: comete 1+ falta",
-     "cuota": 1.53,
+     "sel": "1557490|Player Fouls Committed|Joao Pedro - 1",
+     "texto": "Joao Pedro: comete 1+ falta",
+     "cuota": 1.57,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,03 por 90' (2-3-0-1-4-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Manchester City",
-     "lado": "L",
-     "partido": "Manchester City–Leeds",
-     "hora": "2026-12-02T20:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/63.png"
-    },
-    {
-     "sel": "1557490|Player Fouls Committed|Cole Palmer - 1",
-     "texto": "Cole Palmer: comete 1+ falta",
-     "cuota": 1.8,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,34 por 90' (1-2-0-1-2-2)",
-     "nota": 0.96,
+     "dato": "cumple 5/6 siendo titular · 1,21 por 90' (1-1-2-1-0-2)",
+     "nota": 0.9140000000000001,
      "equipo": "Chelsea",
      "lado": "L",
      "partido": "Chelsea–Crystal Palace",
@@ -2162,12 +2337,27 @@
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
-     "sel": "1637926|Away Corners Over/Under|Over 1.5",
-     "texto": "Cremonese: más de 1,5 córners",
-     "cuota": 1.73,
-     "p": 0.989,
-     "dato": "Cremonese saca 10,0 córners y el rival concede 3,0",
-     "nota": 1.2979706442882262,
+     "sel": "1557494|Home Player Shots|Elliot Anderson - 1",
+     "texto": "Elliot Anderson: 1+ remate",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-1-0-1-2-2)",
+     "nota": 0.9000000000000001,
+     "equipo": "Manchester City",
+     "lado": "L",
+     "partido": "Manchester City–Leeds",
+     "hora": "2026-12-02T20:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/50.png",
+     "logo_v": "https://media.api-sports.io/football/teams/63.png"
+    },
+    {
+     "sel": "1637926|Home Corners Over/Under|Over 5.5",
+     "texto": "Como: más de 5,5 córners",
+     "cuota": 1.67,
+     "p": 0.775,
+     "dato": "Como saca 5,3 córners y el rival concede 10,0",
+     "nota": 0.8873196562601617,
      "partido": "Como–Cremonese",
      "hora": "2026-12-02T21:00",
      "liga": "Coppa Italia",
@@ -2190,21 +2380,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
-     "sel": "1557495|Home Player Shots|Lewis Hall - 1",
-     "texto": "Lewis Hall: 1+ remate",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,19 por 90' (1-1-2-2-0-1)",
-     "nota": 0.9240000000000002,
-     "equipo": "Newcastle",
-     "lado": "L",
-     "partido": "Newcastle–Manchester United",
-     "hora": "2026-12-02T21:15",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/34.png",
-     "logo_v": "https://media.api-sports.io/football/teams/33.png"
-    },
-    {
      "sel": "1557489|Home Player Shots|Mikkel Damsgaard - 1",
      "texto": "Mikkel Damsgaard: 1+ remate",
      "cuota": 1.44,
@@ -2220,8 +2395,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     }
    ],
-   "cuota": 532.18,
-   "prob": 0.047
+   "cuota": 293.51,
+   "prob": 0.034
   },
   {
    "clave": "todo-2026-12-02-3",
@@ -2230,14 +2405,12 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570561|Away Player Shots|Kylian Mbappe - 5",
-     "texto": "Kylian Mbappe: 5+ remates",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 5,42 por 90' (7-6-5-4-5-5)",
-     "nota": 0.9240000000000002,
-     "equipo": "Real Madrid",
-     "lado": "V",
+     "sel": "1570561|Match Winner|Away",
+     "texto": "Gana Real Madrid",
+     "cuota": 1.44,
+     "p": 0.759,
+     "dato": "Real Madrid: VVVVV en sus últimos 5",
+     "nota": 0.7935117267048182,
      "partido": "Real Sociedad–Real Madrid",
      "hora": "2026-12-02T19:00",
      "liga": "LaLiga",
@@ -2247,10 +2420,10 @@
     {
      "sel": "1651674|Total - Home|Over 0.5",
      "texto": "Portugalete marca",
-     "cuota": 1.8,
+     "cuota": 1.67,
      "p": 0.749,
      "dato": "marca 0,0 por partido y el rival encaja 1,4",
-     "nota": 0.8635027343872472,
+     "nota": 0.840803956631894,
      "partido": "Portugalete–Deportivo La Coruna",
      "hora": "2026-12-02T19:00",
      "liga": "Copa del Rey",
@@ -2260,10 +2433,10 @@
     {
      "sel": "1651671|Double Chance|Home/Draw",
      "texto": "Mirandes o empate",
-     "cuota": 1.57,
+     "cuota": 1.44,
      "p": 0.794,
      "dato": "Mirandes:  en sus últimos 5",
-     "nota": 0.9039194364118563,
+     "nota": 0.8542865157582032,
      "partido": "Mirandes–Leganes",
      "hora": "2026-12-02T20:00",
      "liga": "Copa del Rey",
@@ -2273,15 +2446,28 @@
     {
      "sel": "1651682|Double Chance|Home/Draw",
      "texto": "Zamora o empate",
-     "cuota": 1.67,
+     "cuota": 1.73,
      "p": 0.755,
      "dato": "Zamora:  en sus últimos 5",
-     "nota": 0.851093789663688,
+     "nota": 0.8617383747808055,
      "partido": "Zamora–Valladolid",
      "hora": "2026-12-02T20:00",
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/9418.png",
      "logo_v": "https://media.api-sports.io/football/teams/720.png"
+    },
+    {
+     "sel": "1651667|Goals Over/Under First Half|Over 0.5",
+     "texto": "Gol en la 1ª parte",
+     "cuota": 1.5,
+     "p": 0.747,
+     "dato": "1,4 goles de media en las primeras partes de los dos",
+     "nota": 0.8075307073416937,
+     "partido": "Eldense–Tenerife",
+     "hora": "2026-12-02T20:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/9692.png",
+     "logo_v": "https://media.api-sports.io/football/teams/719.png"
     },
     {
      "sel": "1651657|Total - Away|Over 0.5",
@@ -2297,12 +2483,27 @@
      "logo_v": "https://media.api-sports.io/football/teams/715.png"
     },
     {
-     "sel": "1557490|Player Fouls Committed|Joao Pedro - 1",
-     "texto": "Joao Pedro: comete 1+ falta",
-     "cuota": 1.57,
+     "sel": "1557494|Player Fouls Committed|Nico O'Reilly - 1",
+     "texto": "Nico O'Reilly: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,39 por 90' (1-1-2-1-1-1)",
+     "nota": 0.976,
+     "equipo": "Manchester City",
+     "lado": "L",
+     "partido": "Manchester City–Leeds",
+     "hora": "2026-12-02T20:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/50.png",
+     "logo_v": "https://media.api-sports.io/football/teams/63.png"
+    },
+    {
+     "sel": "1557490|Player Fouls Committed|Pedro Neto - 1",
+     "texto": "Pedro Neto: comete 1+ falta",
+     "cuota": 1.62,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,21 por 90' (1-1-2-1-0-2)",
-     "nota": 0.9140000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (1-0-1-1-3-1)",
+     "nota": 0.9240000000000002,
      "equipo": "Chelsea",
      "lado": "L",
      "partido": "Chelsea–Crystal Palace",
@@ -2342,21 +2543,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
     },
     {
-     "sel": "1557494|Goalkeeper Saves|Gianluigi Donnarumma - 2",
-     "texto": "Gianluigi Donnarumma: 2+ paradas",
-     "cuota": 1.62,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 4,06 por 90' (6-2-7-4-1)",
-     "nota": 0.8593571428571429,
-     "equipo": "Manchester City",
-     "lado": "L",
-     "partido": "Manchester City–Leeds",
-     "hora": "2026-12-02T20:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/63.png"
-    },
-    {
      "sel": "1637926|Away Corners Over/Under|Over 1.5",
      "texto": "Cremonese: más de 1,5 córners",
      "cuota": 1.73,
@@ -2385,12 +2571,13 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
-     "sel": "1557488|Away Player Shots Total|Over 12.5",
-     "texto": "Brighton: más de 12,5 remates",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "ha superado la línea en 7 de sus últimos 8 (17-17-7-15-20-15-27-26)",
-     "nota": 0.9460000000000001,
+     "sel": "1557488|Goalkeeper Saves|Bart Verbruggen - 2",
+     "texto": "Bart Verbruggen: 2+ paradas",
+     "cuota": 1.57,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 3,23 por 90' (1-5-2-4-4)",
+     "nota": 0.8502500000000002,
+     "equipo": "Brighton",
      "lado": "V",
      "partido": "Bournemouth–Brighton",
      "hora": "2026-12-02T21:15",
@@ -2399,25 +2586,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
-     "sel": "1557487|Away Corners Over/Under|Over 3.5",
-     "texto": "Everton: más de 3,5 córners",
-     "cuota": 1.62,
-     "p": 0.698,
-     "dato": "Everton saca 5,0 córners y el rival concede 4,5",
-     "nota": 0.7395870940412234,
-     "partido": "Aston Villa–Everton",
-     "hora": "2026-12-02T21:15",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/66.png",
-     "logo_v": "https://media.api-sports.io/football/teams/45.png"
-    },
-    {
-     "sel": "1570555|Home Player Shots|Lamine Yamal - 5",
-     "texto": "Lamine Yamal: 5+ remates",
-     "cuota": 1.73,
+     "sel": "1570555|Home Player Shots|Lamine Yamal - 4",
+     "texto": "Lamine Yamal: 4+ remates",
+     "cuota": 1.44,
      "p": 0.88,
      "dato": "cumple 6/6 siendo titular · 6,35 por 90' (6-6-5-6-9-5)",
-     "nota": 1.0952,
+     "nota": 1.0015999999999998,
      "equipo": "Barcelona",
      "lado": "L",
      "partido": "Barcelona–Atletico Madrid",
@@ -2427,8 +2601,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 671.35,
-   "prob": 0.045
+   "cuota": 328.1,
+   "prob": 0.05
   }
  ],
  "otras_ligas": false,
