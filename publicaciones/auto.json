@@ -21614,7 +21614,7 @@
     ],
     "cuotas": [
       1.5,
-      1.83,
+      1.8,
       1.95,
       1.62,
       1.67,
@@ -21630,7 +21630,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-01T21:00"
   },
   {
     "id": "2026-12-02-loca-th-noche-2300-hora",
