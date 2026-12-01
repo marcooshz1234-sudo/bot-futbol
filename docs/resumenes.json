@@ -4379,14 +4379,14 @@
   },
   "2026-12-01": {
     "dia": "2026-12-01",
-    "total": 10,
+    "total": 11,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 10,
+      "pendiente": 11,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 10
+      "sin_resolver": 11
     },
     "combis": [
       {
@@ -4448,6 +4448,12 @@
         "titulo": "💶 RETO: DE 1€ A 1.118€ 💶",
         "estado": "pendiente",
         "cuota": 1.118
+      },
+      {
+        "id": "2026-12-01-pick-seguro",
+        "titulo": "Gana el Levante",
+        "estado": "pendiente",
+        "cuota": 1.7
       }
     ],
     "picks": {
@@ -4455,6 +4461,6 @@
       "rojo": 0,
       "total": 31
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 COPA DEL REY - GANADORES · pendiente\n⏳ 🎰 COMBI POR 118 🎰 · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA DE x53,12 💰🚀 · 53,12 · pendiente\n⏳ 🤑💸 LA LOCURA DE x351 🤑💸 · pendiente\n⏳ 🤑💸 COMBI POR 102 🤑💸 · pendiente\n⏳ 💰🚀 COMBI x31,98 💰🚀 · 31,98 · pendiente\n⏳ 🤑💸 COMBI x1.440 🤑💸 · 1,44 · pendiente\n⏳ 🤑💸 COMBI x428 🤑💸 · pendiente\n⏳ 💶 RETO: DE 1€ A 1.118€ 💶 · 1,12 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 10 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 COPA DEL REY - GANADORES · pendiente\n⏳ 🎰 COMBI POR 118 🎰 · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA DE x53,12 💰🚀 · 53,12 · pendiente\n⏳ 🤑💸 LA LOCURA DE x351 🤑💸 · pendiente\n⏳ 🤑💸 COMBI POR 102 🤑💸 · pendiente\n⏳ 💰🚀 COMBI x31,98 💰🚀 · 31,98 · pendiente\n⏳ 🤑💸 COMBI x1.440 🤑💸 · 1,44 · pendiente\n⏳ 🤑💸 COMBI x428 🤑💸 · pendiente\n⏳ 💶 RETO: DE 1€ A 1.118€ 💶 · 1,12 · pendiente\n⏳ Gana el Levante · 1,70 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 11 sin resolver"
   }
 }
