@@ -69,17 +69,6 @@
  },
  "top": [
   {
-   "local": "Numancia",
-   "visitante": "Athletic Club",
-   "inicio": "2026-12-01T21:00",
-   "texto": "Numancia marca",
-   "cuota": 2.1,
-   "justa": 1.99,
-   "ev": 0.053,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
    "local": "Inter",
    "visitante": "Genoa",
    "inicio": "2026-12-01T21:00",
@@ -88,7 +77,7 @@
    "justa": 2.18,
    "ev": 0.009,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Ponferradina",
@@ -99,7 +88,7 @@
    "justa": 1.52,
    "ev": 0.005,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Willem II",
@@ -110,7 +99,7 @@
    "justa": 1.79,
    "ev": 0.004,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Antequera",
@@ -121,7 +110,7 @@
    "justa": 1.5,
    "ev": 0.0,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Antequera",
@@ -132,7 +121,7 @@
    "justa": 2.07,
    "ev": -0.011,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Europa Fc",
@@ -143,22 +132,11 @@
    "justa": 1.64,
    "ev": -0.013,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Extremadura 1924",
-   "visitante": "Real Betis",
-   "inicio": "2026-12-01T21:00",
-   "texto": "Extremadura 1924 marca",
-   "cuota": 1.73,
-   "justa": 1.75,
-   "ev": -0.013,
-   "fuente": "Pinnacle",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-01T17:44",
+  "hora": "2026-12-01T18:12",
   "revisadas": 0,
   "mejor": null
  },
