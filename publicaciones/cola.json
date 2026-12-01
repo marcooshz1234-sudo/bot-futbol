@@ -3845,6 +3845,13 @@
     "resultado": "verde",
     "verde_de": "2026-12-01-pick-seguro-6",
     "enviado": "2026-12-01T22:47",
-    "mensaje_id": 709
+    "mensaje_id": 709,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
