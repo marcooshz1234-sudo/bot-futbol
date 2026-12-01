@@ -20000,8 +20000,8 @@
       "1639884|Corners 1x2|Away"
     ],
     "cuotas": [
-      8.0,
-      3.5,
+      6.5,
+      3.75,
       5.0,
       6.5
     ],
@@ -20014,7 +20014,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-01T05:33"
   },
   {
     "id": "2026-12-01-loca-th-1000-reto",

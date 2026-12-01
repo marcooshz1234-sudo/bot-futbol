@@ -77,7 +77,7 @@
    "justa": 1.75,
    "ev": -0.01,
    "fuente": "las otras casas",
-   "edad_h": 2.3
+   "edad_h": 2.6
   },
   {
    "local": "Europa Fc",
@@ -88,7 +88,7 @@
    "justa": 1.77,
    "ev": -0.012,
    "fuente": "Pinnacle",
-   "edad_h": 2.3
+   "edad_h": 2.6
   },
   {
    "local": "FC Cartagena",
@@ -99,11 +99,11 @@
    "justa": 2.14,
    "ev": -0.018,
    "fuente": "Pinnacle",
-   "edad_h": 2.3
+   "edad_h": 2.6
   }
  ],
  "ultima": {
-  "hora": "2026-12-01T05:13",
+  "hora": "2026-12-01T05:34",
   "revisadas": 0,
   "mejor": null
  },
