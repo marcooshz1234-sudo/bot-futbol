@@ -147,32 +147,37 @@
   "repe-2026-12-01-1639884|Corners 1x2|Away": "2026-12-01T00:05",
   "prensa-1651659-71f06ca2": "2026-12-01T00:05",
   "claves-2026-12-01": "2026-12-01T00:05",
-  "prensa-1557493-9e0c75db": "2026-12-01T00:38"
+  "prensa-1557493-9e0c75db": "2026-12-01T00:38",
+  "cuotamov-2026-12-01-loca-th-0300-x500-1651656|Match Winner|Away": "2026-12-01T01:38"
  },
  "abiertos": [
   {
-   "clave": "repe-2026-12-01-1651656|To Win Either Half|Home",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0030-x100)"
-  },
-  {
-   "clave": "repe-2026-12-01-1651656|Corners 1x2|Home",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x100)"
-  },
-  {
-   "clave": "repe-2026-12-01-1648356|Anytime Goal Scorer|Said El Mala",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2200-x500)"
-  },
-  {
-   "clave": "repe-2026-12-01-1639884|To Win Either Half|Away",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2300-x100)"
+   "clave": "cuotamov-2026-12-01-loca-th-0300-x500-1651656|Match Winner|Away",
+   "t": "📉 Albacete–Las Palmas Away: la cuota ha pasado de 3.50 a 2.80 (-20%) desde que se hizo «🤑💸 LA LOCURA DE x351 🤑💸» (03:00). Suele haber una noticia detrás"
   },
   {
    "clave": "repe-2026-12-01-1557491|Both Teams Score|Yes",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2330-escudos)"
   },
   {
+   "clave": "repe-2026-12-01-1639884|To Win Either Half|Away",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2300-x100)"
+  },
+  {
    "clave": "repe-2026-12-01-1557491|Away Player Shots|Julio Enciso - 3",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2330-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-01-1648356|Anytime Goal Scorer|Said El Mala",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2200-x500)"
+  },
+  {
+   "clave": "repe-2026-12-01-1651656|Corners 1x2|Home",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x100)"
+  },
+  {
+   "clave": "repe-2026-12-01-1651656|To Win Either Half|Home",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-01-1651656|To Win Either Half|Away",
@@ -183,63 +188,63 @@
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x50, loca-th-0300-x500, loca-th-0500-x50)"
   },
   {
-   "clave": "repe-2026-12-01-1557491|Total - Away|Over 1.5",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-0200-x50)"
+   "clave": "repe-2026-12-01-1651656|Total - Home|Over 1.5",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-0300-x500)"
   },
   {
    "clave": "repe-2026-12-01-1557491|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2300-x100, loca-th-noche-2330-escudos)"
   },
   {
-   "clave": "repe-2026-12-01-1557491|Away Player Shots|Julio Enciso - 4",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-0030-x100, loca-th-0300-x500)"
+   "clave": "repe-2026-12-01-1639884|Total - Away|Over 1.5",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-01-1639884|Away Player Shots|Milutin Osmajic - 2",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-noche-2300-x100)"
   },
   {
-   "clave": "repe-2026-12-01-1651656|Total - Home|Over 1.5",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-0300-x500)"
+   "clave": "repe-2026-12-01-1557491|Total - Away|Over 1.5",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-0200-x50)"
   },
   {
-   "clave": "repe-2026-12-01-1639884|Total - Away|Over 1.5",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-0030-x100)"
-  },
-  {
-   "clave": "repe-2026-12-01-1557491|Anytime Goal Scorer|Jack Rudoni",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-reto, loca-th-0200-x50, loca-th-0400-x100)"
+   "clave": "repe-2026-12-01-1557491|Away Player Shots|Julio Enciso - 4",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-0030-x100, loca-th-0300-x500)"
   },
   {
    "clave": "repe-2026-12-01-1651656|Match Winner|Away",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-reto, loca-th-0300-x500, loca-th-0400-x100)"
   },
   {
-   "clave": "repe-2026-12-01-1557491|Match Winner|Home",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-reto, loca-th-noche-2300-x100, loca-th-0030-x100)"
+   "clave": "repe-2026-12-01-1557491|Anytime Goal Scorer|Jack Rudoni",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-reto, loca-th-0200-x50, loca-th-0400-x100)"
   },
   {
    "clave": "repe-2026-12-01-1639884|Away Corners Over/Under|Over 2.5",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-reto, loca-th-0200-x50, loca-th-0400-x100)"
   },
   {
-   "clave": "repe-2026-12-01-1651656|Home Corners Over/Under|Over 5.5",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-x100, loca-th-0200-x50, loca-th-0600-x500)"
+   "clave": "repe-2026-12-01-1557491|Match Winner|Home",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-reto, loca-th-noche-2300-x100, loca-th-0030-x100)"
   },
   {
-   "clave": "repe-2026-12-01-1557491|To Score In Both Halves By Teams|Home",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0400-x100, loca-th-0500-x50)"
+   "clave": "repe-2026-12-01-1651656|Home Corners Over/Under|Over 5.5",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-x100, loca-th-0200-x50, loca-th-0600-x500)"
   },
   {
    "clave": "repe-2026-12-01-1557491|Results/Both Teams Score|Home/Yes",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0600-x500, loca-th-1000-reto)"
   },
   {
-   "clave": "repe-2026-12-01-1639884|Corners 1x2|Away",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0700-x1000, loca-th-1000-reto)"
+   "clave": "repe-2026-12-01-1557491|To Score In Both Halves By Teams|Home",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0400-x100, loca-th-0500-x50)"
   },
   {
    "clave": "repe-2026-12-01-1557491|To Score In Both Halves By Teams|Away",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0700-x1000, loca-th-1000-reto)"
+  },
+  {
+   "clave": "repe-2026-12-01-1639884|Corners 1x2|Away",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0700-x1000, loca-th-1000-reto)"
   },
   {
@@ -255,8 +260,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-01T01:28",
+ "revisado": "2026-12-01T01:38",
  "historial": [
+  {
+   "hora": "2026-12-01T01:38",
+   "t": "📉 Albacete–Las Palmas Away: la cuota ha pasado de 3.50 a 2.80 (-20%) desde que se hizo «🤑💸 LA LOCURA DE x351 🤑💸» (03:00). Suele haber una noticia detrás",
+   "k": "cuotamov-2026-12-01-loca-th-0300-x500-1651656|Match Winner|Away"
+  },
   {
    "hora": "2026-12-01T00:38",
    "t": "📰 Liverpool–Sunderland: «Liverpool descarta ceder a Lewis Koumas en enero: el motivo para retenerlo en su ataque» (Fútbol Centroamérica) · tenemos 1 post(s) de este partido: ganadores-premier",
@@ -551,11 +561,6 @@
    "hora": "2026-11-30T00:01",
    "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2300-reto, loca-th-0300-x500, loca-th-0400-reto)",
    "k": "repe-2026-11-30-1570467|Corners Over Under|Over 9.5"
-  },
-  {
-   "hora": "2026-11-30T00:01",
-   "t": "🔁 30/11: el mismo pronóstico en 3 posts (loca-th-noche-2300-reto, loca-th-0300-x500, loca-th-0500-x100)",
-   "k": "repe-2026-11-30-1550212|Match Winner|Home"
   }
  ]
 }
