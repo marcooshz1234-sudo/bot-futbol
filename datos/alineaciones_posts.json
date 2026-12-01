@@ -1,6 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-14-boleto-personal-2|1528973|Total - Home|Over 0.5|Khvicha Kvaratskhelia",
   "clave|2026-11-14-boleto-personal-2|1528976|Match Winner|Home|Patrick Wimmer",
   "clave|2026-11-14-boleto-personal|1528977|To Win Either Half|Away|P. Zieliński",
   "clave|2026-11-14-ganadores-nations|1528976|Match Winner|Home|Patrick Wimmer",
@@ -485,6 +484,7 @@
   "clave|2026-11-30-loca-th-noche-2330-escudos|1570467|Away Player Shots|Martin Satriano - 2|Iván Azón",
   "clave|2026-11-30-loca-th-noche-2330-escudos|1570467|To Win Either Half|Home|Edu Expósito",
   "clave|2026-11-30-pick-extra-espanyol-remates|1570467|Shots.1x2|Home|Edu Expósito",
+  "clave|2026-12-01-ganadores-copa|1651669|Match Winner|Away|V. Vanat",
   "clave|2026-12-01-ganadores-resto|1648358|Match Winner|Home|D. Undav",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
@@ -1825,13 +1825,165 @@
    "equipos": {}
   },
   "1651669": {
-   "hora": "2026-12-01T19:02:32.015096+01:00",
+   "hora": "2026-12-01T19:13:26.842854+01:00",
+   "xi": [
+    "Alvaro Killane",
+    "Marc Aznar",
+    "Mohammed Djetei",
+    "Yann Kembo",
+    "Ivan Rodriguez Dominguez",
+    "Pablo Osan",
+    "Oscar Sielva",
+    "Jimmy Suárez",
+    "Pascu",
+    "Luismi Redondo",
+    "Diego Collado",
+    "Vladyslav Krapyvtsov",
+    "Gilbert Jordana",
+    "Abdul Mumin",
+    "Antonio Salguero",
+    "Guillem Badia",
+    "Portu",
+    "Lass Kourouma",
+    "Izan González",
+    "Yáser Asprilla",
+    "Donny van de Beek",
+    "Cristhian Stuani"
+   ],
+   "banquillo": [
+    "Gianfranco Gazzaniga",
+    "Nicolas Azagra",
+    "Guillem Molina",
+    "Víctor García",
+    "Salva Ruiz",
+    "Diego Gómez",
+    "Mario García",
+    "Ander Gorostidi",
+    "Agustín Juárez",
+    "Douglas Aurélio",
+    "Sergi Enrich",
+    "Sergi Puig",
+    "Paulo Gazzaniga",
+    "Mateu Morey",
+    "Alejandro Francés",
+    "Álex Moreno",
+    "Iván Morante",
+    "Fran Beltrán",
+    "Unai Hernández",
+    "Carles Pérez",
+    "Vladyslav Vanat",
+    "Abel Ruíz",
+    "Oleksandr Pyshchur"
+   ],
+   "equipos": {
+    "726": [
+     {
+      "n": "Alvaro Killane",
+      "pos": "G"
+     },
+     {
+      "n": "Marc Aznar",
+      "pos": "D"
+     },
+     {
+      "n": "Mohammed Djetei",
+      "pos": "D"
+     },
+     {
+      "n": "Yann Kembo",
+      "pos": "D"
+     },
+     {
+      "n": "Ivan Rodriguez Dominguez",
+      "pos": "D"
+     },
+     {
+      "n": "Pablo Osan",
+      "pos": "F"
+     },
+     {
+      "n": "Oscar Sielva",
+      "pos": "M"
+     },
+     {
+      "n": "Jimmy Suárez",
+      "pos": "M"
+     },
+     {
+      "n": "Pascu",
+      "pos": "M"
+     },
+     {
+      "n": "Luismi Redondo",
+      "pos": "M"
+     },
+     {
+      "n": "Diego Collado",
+      "pos": "F"
+     }
+    ],
+    "547": [
+     {
+      "n": "Vladyslav Krapyvtsov",
+      "pos": "G"
+     },
+     {
+      "n": "Gilbert Jordana",
+      "pos": "D"
+     },
+     {
+      "n": "Abdul Mumin",
+      "pos": "D"
+     },
+     {
+      "n": "Antonio Salguero",
+      "pos": "D"
+     },
+     {
+      "n": "Guillem Badia",
+      "pos": "D"
+     },
+     {
+      "n": "Portu",
+      "pos": "F"
+     },
+     {
+      "n": "Lass Kourouma",
+      "pos": "F"
+     },
+     {
+      "n": "Izan González",
+      "pos": "M"
+     },
+     {
+      "n": "Yáser Asprilla",
+      "pos": "M"
+     },
+     {
+      "n": "Donny van de Beek",
+      "pos": "M"
+     },
+     {
+      "n": "Cristhian Stuani",
+      "pos": "F"
+     }
+    ]
+   }
+  },
+  "1651656": {
+   "hora": "2026-12-01T19:13:26.842854+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
-  "1651656": {
-   "hora": "2026-12-01T19:02:32.015096+01:00",
+  "1648352": {
+   "hora": "2026-12-01T19:13:26.842854+01:00",
+   "xi": [],
+   "banquillo": [],
+   "equipos": {}
+  },
+  "1648353": {
+   "hora": "2026-12-01T19:13:26.842854+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
