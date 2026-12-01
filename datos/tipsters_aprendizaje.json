@@ -37,7 +37,7 @@
    "prob_cuota": 6.561
   },
   "INSIDER": {
-   "n": 14,
+   "n": 15,
    "verdes": 12,
    "rojos": 2,
    "nulos": 0,
@@ -240,7 +240,7 @@
    "prob_cuota": 7.711
   },
   "Goals Over/Under Over 1.5": {
-   "n": 10,
+   "n": 11,
    "verdes": 8,
    "rojos": 0,
    "nulos": 0,
@@ -911,7 +911,7 @@
  },
  "equipo": {
   "—": {
-   "n": 143,
+   "n": 144,
    "verdes": 46,
    "rojos": 20,
    "nulos": 0,
@@ -1402,7 +1402,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 130,
+   "n": 131,
    "verdes": 64,
    "rojos": 25,
    "nulos": 0,
@@ -1476,7 +1476,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 89,
+   "n": 90,
    "verdes": 36,
    "rojos": 20,
    "nulos": 0,
@@ -1583,6 +1583,15 @@
    "resueltos_con_cuota": 5,
    "prob_cuota": 3.047
   },
+  "Copa del Rey": {
+   "n": 7,
+   "verdes": 3,
+   "rojos": 2,
+   "nulos": 0,
+   "unidades": -0.64,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 3.596
+  },
   "Segunda División": {
    "n": 7,
    "verdes": 5,
@@ -1591,15 +1600,6 @@
    "unidades": 1.1,
    "resueltos_con_cuota": 6,
    "prob_cuota": 3.467
-  },
-  "Copa del Rey": {
-   "n": 6,
-   "verdes": 3,
-   "rojos": 2,
-   "nulos": 0,
-   "unidades": -0.64,
-   "resueltos_con_cuota": 5,
-   "prob_cuota": 3.596
   },
   "Serie A": {
    "n": 6,
@@ -1661,7 +1661,7 @@
  },
  "lado": {
   "partido": {
-   "n": 123,
+   "n": 124,
    "verdes": 35,
    "rojos": 14,
    "nulos": 0,
@@ -1690,7 +1690,7 @@
  },
  "por_que": {
   "—": {
-   "n": 149,
+   "n": 150,
    "verdes": 46,
    "rojos": 33,
    "nulos": 0,
@@ -1764,7 +1764,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 218,
+   "n": 219,
    "verdes": 88,
    "rojos": 42,
    "nulos": 0,

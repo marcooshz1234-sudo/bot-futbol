@@ -6033,5 +6033,24 @@
    "cuota_bet365": 1.25,
    "prob_cuota": 0.538
   }
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45190",
+  "dia": "2026-12-02",
+  "local": "Arosa",
+  "visitante": "Celta Vigo",
+  "partido_id": 1651660,
+  "texto": "Más de 1,5 goles en Arosa–Celta Vigo",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 1.5",
+  "cuota": 1.5,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.667
+  }
  }
 ]

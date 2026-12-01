@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-01",
- "generado": "2026-12-01T18:04+01:00",
+ "generado": "2026-12-01T18:34+01:00",
  "rango": [
   "2026-12-01",
   "2026-12-04"
@@ -1050,19 +1050,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1651677|Total - Home|Over 0.5",
-     "texto": "Reddis marca",
-     "cuota": 1.53,
-     "p": 0.857,
-     "dato": "marca 0,0 por partido y el rival encaja 2,5",
-     "nota": 1.0061595167708821,
-     "partido": "Reddis–Racing Santander",
-     "hora": "2026-12-01T19:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/22136.png",
-     "logo_v": "https://media.api-sports.io/football/teams/4665.png"
-    },
-    {
      "sel": "1651656|Both Teams Score|Yes",
      "texto": "Ambos marcan (Albacete–Las Palmas)",
      "cuota": 1.57,
@@ -1145,8 +1132,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 28.07,
-   "prob": 0.119
+   "cuota": 18.35,
+   "prob": 0.138
   },
   {
    "clave": "todo-2026-12-01-2",
@@ -1155,19 +1142,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1651677|Total - Home|Over 0.5",
-     "texto": "Reddis marca",
-     "cuota": 1.53,
-     "p": 0.857,
-     "dato": "marca 0,0 por partido y el rival encaja 2,5",
-     "nota": 1.0061595167708821,
-     "partido": "Reddis–Racing Santander",
-     "hora": "2026-12-01T19:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/22136.png",
-     "logo_v": "https://media.api-sports.io/football/teams/4665.png"
-    },
-    {
      "sel": "1651656|Both Teams Score|Yes",
      "texto": "Ambos marcan (Albacete–Las Palmas)",
      "cuota": 1.57,
@@ -1248,8 +1222,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/57.png"
     }
    ],
-   "cuota": 38.9,
-   "prob": 0.133
+   "cuota": 25.42,
+   "prob": 0.155
   },
   {
    "clave": "todo-2026-12-01-3",
@@ -1258,19 +1232,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1651677|Total - Home|Over 0.5",
-     "texto": "Reddis marca",
-     "cuota": 1.53,
-     "p": 0.857,
-     "dato": "marca 0,0 por partido y el rival encaja 2,5",
-     "nota": 1.0061595167708821,
-     "partido": "Reddis–Racing Santander",
-     "hora": "2026-12-01T19:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/22136.png",
-     "logo_v": "https://media.api-sports.io/football/teams/4665.png"
-    },
-    {
      "sel": "1651656|Both Teams Score|Yes",
      "texto": "Ambos marcan (Albacete–Las Palmas)",
      "cuota": 1.57,
@@ -1351,8 +1312,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/57.png"
     }
    ],
-   "cuota": 38.9,
-   "prob": 0.133
+   "cuota": 25.42,
+   "prob": 0.155
   },
   {
    "clave": "todo-2026-12-02",
