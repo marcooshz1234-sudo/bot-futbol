@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01 03:10",
+ "actualizado": "2026-12-01 03:20",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -62,13 +62,16 @@
   "dia": "2026-12-01",
   "titulo": "Combi por 102"
  },
- "ayer": null,
+ "ayer": {
+  "aciertos": 3,
+  "total": 4
+ },
  "escalera": {
   "dia": 1,
   "de": 7,
   "stake": 20.0,
-  "objetivo": 41.6,
-  "fecha": "2026-11-30"
+  "objetivo": 36.0,
+  "fecha": "2026-12-01"
  },
  "historial": {
   "2026-10-23": {
