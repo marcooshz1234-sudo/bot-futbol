@@ -77,7 +77,7 @@
    "justa": 2.1,
    "ev": 0.025,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Europa Fc",
@@ -88,7 +88,18 @@
    "justa": 1.75,
    "ev": -0.002,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
+  },
+  {
+   "local": "Willem II",
+   "visitante": "Excelsior",
+   "inicio": "2026-12-01T20:00",
+   "texto": "Willem II o empate",
+   "cuota": 1.8,
+   "justa": 1.83,
+   "ev": -0.015,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   },
   {
    "local": "Europa Fc",
@@ -99,11 +110,11 @@
    "justa": 1.65,
    "ev": -0.017,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-01T10:53",
+  "hora": "2026-12-01T11:23",
   "revisadas": 0,
   "mejor": null
  },
