@@ -44,7 +44,7 @@ def balance(posts, dia):
     sel = {}
     for p in posts:
         t = p['titulo'].lstrip()
-        if (p['fecha'][:10] != dia or 'verde-auto' in p['id'] or (t.startswith('✅') and 'VERDE' in t.upper())
+        if (p['fecha'][:10] != dia or (p['id'][:4].isdigit() and p['id'][:10] > dia) or 'verde-auto' in p['id'] or (t.startswith('✅') and 'VERDE' in t.upper())
                 or 'picks-manana' in p['id'] or 'PARA MAÑANA' in t.upper()):
             continue
         for x in p.get('picks', []):
@@ -94,7 +94,7 @@ def picks_dia(posts, dia, solo=None):
         t = p['titulo'].lstrip()
         if solo is not None and p['id'] not in solo:   # 16/11: solo lo que salió en Telegram
             continue
-        if (p['fecha'][:10] != dia or 'verde-auto' in p['id'] or 'balance' in p['id'] or 'RESUMEN DEL' in t.upper()
+        if (p['fecha'][:10] != dia or (p['id'][:4].isdigit() and p['id'][:10] > dia) or 'verde-auto' in p['id'] or 'balance' in p['id'] or 'RESUMEN DEL' in t.upper()
                 or (t.startswith('✅') and 'VERDE' in t.upper())
                 or 'picks-manana' in p['id'] or 'PARA MAÑANA' in t.upper() or 'BALANCE' in t.upper()
                 # 15/11 (Marcos): el «Quién gana» (ganadores) no cuenta en el total, ni pick a pick
@@ -149,6 +149,8 @@ def posts_dia(posts, dia, cola=(), solo=None):
         if solo is not None and p['id'] not in solo:
             continue
         if (p['id'][:10] != dia and p['fecha'][:10] != dia) or p.get('lista') or any(k in p['id'] for k in LISTAS):
+            continue
+        if p['id'][:10] > dia and p['id'][:4].isdigit():   # 01/12: pick de MAÑANA publicado hoy (Barça–Atleti): no se espera
             continue
         ps = [x for x in p.get('picks', []) if not x.get('exacto')]
         if ps and p.get('estado') in ('verde', 'rojo'):
@@ -377,6 +379,8 @@ def sin_resolver(posts, dia, solo=None):
         if solo is not None and p['id'] not in solo:
             continue
         if (p['id'][:10] != dia and p['fecha'][:10] != dia) or p.get('lista') or any(k in p['id'] for k in LISTAS):
+            continue
+        if p['id'][:10] > dia and p['id'][:4].isdigit():   # 01/12: pick de MAÑANA publicado hoy (Barça–Atleti): no se espera
             continue
         for x in p.get('picks', []):
             if x.get('exacto') or not x.get('partido_id'):

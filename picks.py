@@ -611,6 +611,11 @@ def texto_pick(mercado, opcion, local, visit):
             return JUG_MERCADOS[mercado][1].format(j=j, n=int(float(linea)))
         except ValueError:
             pass
+    if mercado in JUG_MERCADOS and " - " not in o and o.startswith(("Over ", "Under ")) and mercado.startswith(("Home ", "Away ")):
+        # 02/12: «Away Player Shots Total | Over 6.5» es la línea del EQUIPO (salía «Over 6,5: 1+ tiros» en el resumen)
+        eq = local if mercado.startswith("Home ") else visit
+        que = "remates a puerta" if "On Target" in mercado else "remates"
+        return f"{eq}: {'más' if o.startswith('Over') else 'menos'} de {o.split()[1].replace('.', ',')} {que}"
     if mercado in JUG_MERCADOS and " - " not in o:
         return JUG_MERCADOS[mercado][1].format(j=o, n=1)
     partido = f"{local}–{visit}"
