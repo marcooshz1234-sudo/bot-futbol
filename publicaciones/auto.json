@@ -21701,5 +21701,610 @@
     "cuota_total": 5.42,
     "cuota_calculada": true,
     "cuotas_revisadas": "2026-12-01T22:57"
+  },
+  {
+    "id": "2026-12-02-loca-th-0030-x100",
+    "fecha": "2026-12-02T00:30",
+    "texto": "🧨 LA CENTENARIA x50,74 🧨\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea–Crystal Palace 20:30\n🌋 +1,5 goles en la 2ª parte del Chelsea–Crystal Palace\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City–Nottingham Forest 20:30\n🔁 Ambos marcan\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool–Sunderland 20:30\n⚽ Sunderland marca · ⚽ Alexander Isak marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford–Arsenal 21:15\n🧱 Brentford o empate\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle–Manchester United 21:15\n💨 Dan Burn: 1+ tiros\n🇪🇸 Barcelona–Atletico Madrid 21:30\n⚽ Raphinha marca\n\n🎯 CUOTA 50,74 aprox. 💎 10€ → 507€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1557490|Goals Over/Under - Second Half|Over 1.5",
+      "1557492|Both Teams Score|Yes",
+      "1557493|Total - Away|Over 0.5",
+      "1557493|Anytime Goal Scorer|Alexander Isak",
+      "1557489|Double Chance|Home/Draw",
+      "1557495|Home Player Shots|Dan Burn - 1",
+      "1570555|Anytime Goal Scorer|Raphinha"
+    ],
+    "cuotas": [
+      1.73,
+      1.75,
+      1.73,
+      1.95,
+      1.83,
+      1.67,
+      1.67
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 50.74,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-02-loca-th-0100-lista-ambos",
+    "fecha": "2026-12-02T01:00",
+    "texto": "⚽ AMBOS MARCAN HOY ⚽\n\n1. 🇪🇸 Real Sociedad–Real Madrid ➜ Ambos marcan @1,44\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City–Nottingham Forest ➜ Ambos marcan @1,75\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City–Leeds ➜ Ambos marcan @1,62\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1570561|Both Teams Score|Yes",
+      "1557492|Both Teams Score|Yes",
+      "1557494|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.44,
+      1.75,
+      1.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-02-loca-th-0200-duelo",
+    "fecha": "2026-12-02T02:00",
+    "texto": "⚔️ EL DUELO DE TIROS ⚔️\n\n⭐ Hull City vs Nottingham Forest · 20:30\n\n✅ 🎳 Mohamed Belloumi: 2+ tiros (Hull City)\n✅ 🎳 Liam Delap: 3+ tiros (Nottingham Forest)\n\n🎯 CUOTA 2,47 aprox. 💎 · 10€ → 24,70€\n\n👇 ¿Quién dispara más? 👇",
+    "sel": [
+      "1557492|Home Player Shots|Mohamed Belloumi - 2",
+      "1557492|Away Player Shots|Liam Delap - 3"
+    ],
+    "cuotas": [
+      1.4,
+      1.73
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 2.47,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-02-loca-th-0300-x50",
+    "fecha": "2026-12-02T03:00",
+    "texto": "🧨 LA DE x18,68 🧨\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool–Sunderland 20:30\n⚽ Sunderland marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City–Leeds 20:30\n🦵 Abduqodir Khusanov comete 1+ faltas · ⚽ Erling Haaland marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Aston Villa–Everton 21:15\n🧱 Everton o empate\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle–Manchester United 21:15\n💣 +1,5 goles en la 2ª parte del Newcastle–Manchester United\n🇪🇸 Barcelona–Atletico Madrid 21:30\n⚽ Raphinha marca\n\n🎯 CUOTA 18,68 aprox. 💎 10€ → 187€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1557493|Total - Away|Over 0.5",
+      "1557494|Player Fouls Committed|Abduqodir Khusanov - 1",
+      "1557494|Anytime Goal Scorer|Erling Haaland",
+      "1557487|Double Chance|Draw/Away",
+      "1557495|Goals Over/Under - Second Half|Over 1.5",
+      "1570555|Anytime Goal Scorer|Raphinha"
+    ],
+    "cuotas": [
+      1.73,
+      1.62,
+      1.67,
+      1.8,
+      1.67,
+      1.67
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 18.68,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-02-loca-th-0400-hora",
+    "fecha": "2026-12-02T04:00",
+    "texto": "🕘 TODO A LAS 20:30 🕘\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool – Sunderland ➜ ✅ 🔫 Alexis Mac Allister: 2+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Nottingham Forest ➜ ✅ 🔫 Liam Delap: 3+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City – Leeds ➜ ✅ 🔫 Ao Tanaka: 1+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Crystal Palace ➜ ✅ 🦵 Morgan Rogers comete 1+ faltas\n\n🎯 CUOTA 5,34 💎 · 10€ → 53,40€\n\n⏳ Todo se decide a la vez 🔥",
+    "sel": [
+      "1557490|Player Fouls Committed|Morgan Rogers - 1",
+      "1557492|Away Player Shots|Liam Delap - 3",
+      "1557493|Home Player Shots|Alexis Mac Allister - 2",
+      "1557494|Away Player Shots|Ao Tanaka - 1"
+    ],
+    "cuotas": [
+      1.44,
+      1.73,
+      1.53,
+      1.4
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 5.34,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-02-loca-th-0500-tapados",
+    "fecha": "2026-12-02T05:00",
+    "texto": "🫣 LA DE LOS TAPADOS 🫣\n\nHoy vamos con los que nadie ve 👀\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Nottingham Forest ➜ 🛡️ Hull City o empate @1,83\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City – Leeds ➜ 🛡️ Leeds o empate @2,20\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Crystal Palace ➜ 🛡️ Crystal Palace o empate @2,30\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford – Arsenal ➜ 🛡️ Brentford o empate @1,83\n\n🎯 CUOTA 16,95 💎 · 10€ → 170€\n\n🤫 Si sale esta, nos retiramos 🤫",
+    "sel": [
+      "1557490|Double Chance|Draw/Away",
+      "1557492|Double Chance|Home/Draw",
+      "1557494|Double Chance|Draw/Away",
+      "1557489|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      2.3,
+      1.83,
+      2.2,
+      1.83
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 16.95,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "ganadores_img": {
+      "titulo": "LA DE LOS TAPADOS",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/52.png",
+          "nombre": "Crystal Palace",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/64.png",
+          "nombre": "Hull City",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/63.png",
+          "nombre": "Leeds",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/55.png",
+          "nombre": "Brentford",
+          "pick": "O EMPATE",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
+  },
+  {
+    "id": "2026-12-02-loca-th-0600-x500",
+    "fecha": "2026-12-02T06:00",
+    "texto": "🤑💸 LA LOCURA DE x291 🤑💸\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City–Nottingham Forest 20:30\n🦁 Hull City gana una parte\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool–Sunderland 20:30\n☄️ Alexander Isak marca · 🎭 Ambos marcan\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City–Leeds 20:30\n🛡️ Leeds o empate\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Aston Villa–Everton 21:15\n🦁 Everton gana una parte\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford–Arsenal 21:15\n🦁 Brentford gana una parte\n🇪🇸 Barcelona–Atletico Madrid 21:30\n💨 Lamine Yamal: 5+ tiros · ☄️ Lamine Yamal marca\n\n🎯 CUOTA 291 aprox. 💎 10€ → 2.914€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1557492|To Win Either Half|Home",
+      "1557493|Anytime Goal Scorer|Alexander Isak",
+      "1557493|Both Teams Score|Yes",
+      "1557494|Double Chance|Draw/Away",
+      "1557487|To Win Either Half|Away",
+      "1557489|To Win Either Half|Home",
+      "1570555|Home Player Shots|Lamine Yamal - 5",
+      "1570555|Anytime Goal Scorer|Lamine Yamal"
+    ],
+    "cuotas": [
+      2.38,
+      1.95,
+      1.95,
+      2.2,
+      2.2,
+      2.25,
+      1.91,
+      2.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 291.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-02-loca-th-0700-lista-corners",
+    "fecha": "2026-12-02T07:00",
+    "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool–Sunderland ➜ Sunderland más de 2,5 córners @1,62\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City–Leeds ➜ Leeds más de 3,5 córners @1,83\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle–Manchester United ➜ Manchester United más de 4,5 córners @1,80\n4. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Aston Villa–Everton ➜ Everton más de 3,5 córners @1,62\n5. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford–Arsenal ➜ Brentford más de 3,5 córners @1,62\n6. 🇪🇸 Barcelona–Atletico Madrid ➜ Atletico Madrid más de 3,5 córners @1,83\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1557493|Away Corners Over/Under|Over 2.5",
+      "1557494|Away Corners Over/Under|Over 3.5",
+      "1557487|Away Corners Over/Under|Over 3.5",
+      "1557489|Home Corners Over/Under|Over 3.5",
+      "1557495|Away Corners Over/Under|Over 4.5",
+      "1570555|Away Corners Over/Under|Over 3.5"
+    ],
+    "cuotas": [
+      1.62,
+      1.83,
+      1.62,
+      1.62,
+      1.8,
+      1.83
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-02-loca-th-0800-reto",
+    "fecha": "2026-12-02T08:00",
+    "texto": "💶 RETO: DE 1€ A 915€ 💶\n\n🇪🇸 Real Sociedad–Real Madrid 19:00\n⚽ Gana el Real Madrid y ambos marcan\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool–Sunderland 20:30\n🏳️ Sunderland más de 3,5 córners\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City–Leeds 20:30\n🎳 Elliot Anderson: 2+ tiros · 🥇 Leeds gana una parte · ☄️ Dominic Calvert-Lewin marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford–Arsenal 21:15\n🥇 Brentford gana una parte\n🇪🇸 Barcelona–Atletico Madrid 21:30\n☄️ Lamine Yamal marca · ☄️ Atletico Madrid marca 2+\n\n🎯 CUOTA 915 aprox. 💎 1€ → 915€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1570561|Results/Both Teams Score|Away/Yes",
+      "1557493|Away Corners Over/Under|Over 3.5",
+      "1557494|Home Player Shots|Elliot Anderson - 2",
+      "1557494|To Win Either Half|Away",
+      "1557494|Anytime Goal Scorer|Dominic Calvert-Lewin",
+      "1557489|To Win Either Half|Home",
+      "1570555|Anytime Goal Scorer|Lamine Yamal",
+      "1570555|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      2.3,
+      2.1,
+      3.25,
+      2.62,
+      2.75,
+      2.25,
+      2.0,
+      2.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 915.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-02-loca-th-0900-tiros",
+    "fecha": "2026-12-02T09:00",
+    "texto": "🎯 COMBI DE TIROS · BARCELONA vs ATLETICO MADRID 🎯\n\n⭐ Barcelona – Atletico Madrid · 21:30\n🎯 Lamine Yamal: 4+ tiros\n🦵 Giuliano Simeone comete 1+ faltas\n🦵 Anthony Gordon comete 1+ faltas\n🎯 Lamine Yamal: 5+ tiros\n\n🎯 CUOTA 5,35 aprox. 💎 · 10€ → 53,50€\n\n🔥 Sin alineaciones aún: van los fijos 🔥",
+    "sel": [
+      "1570555|Home Player Shots|Lamine Yamal - 4",
+      "1570555|Player Fouls Committed|Giuliano Simeone - 1",
+      "1570555|Player Fouls Committed|Anthony Gordon - 1",
+      "1570555|Home Player Shots|Lamine Yamal - 5"
+    ],
+    "cuotas": [
+      1.44,
+      1.44,
+      1.5,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 5.35,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-02-loca-th-1000-duelo",
+    "fecha": "2026-12-02T10:00",
+    "texto": "⚔️ EL DUELO DE TIROS ⚔️\n\n⭐ Newcastle vs Manchester United · 21:15\n\n✅ 💨 Joe Willock: 2+ tiros (Newcastle)\n✅ 💨 Bruno Fernandes: 3+ tiros (Manchester United)\n\n🎯 CUOTA 2,80 aprox. 💎 · 10€ → 28,00€\n\n👇 ¿Quién dispara más? 👇",
+    "sel": [
+      "1557495|Home Player Shots|Joe Willock - 2",
+      "1557495|Away Player Shots|Bruno Fernandes - 3"
+    ],
+    "cuotas": [
+      1.44,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 2.8,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-02-loca-th-1100-x100",
+    "fecha": "2026-12-02T11:00",
+    "texto": "🤑💸 COMBI POR 67,59 🤑💸\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea–Crystal Palace 20:30\n⏱️ +1,5 goles en la 2ª parte del Chelsea–Crystal Palace\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool–Sunderland 20:30\n⚽ Ambos marcan · 🥅 Alexander Isak marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City–Leeds 20:30\n🥅 Erling Haaland marca · ⚽ Ambos marcan\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Aston Villa–Everton 21:15\n🥅 Nicolas Jackson marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle–Manchester United 21:15\n🏹 Dan Burn: 1+ tiros\n\n🎯 CUOTA 67,59 aprox. 💎 10€ → 676€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1557490|Goals Over/Under - Second Half|Over 1.5",
+      "1557493|Both Teams Score|Yes",
+      "1557493|Anytime Goal Scorer|Alexander Isak",
+      "1557494|Anytime Goal Scorer|Erling Haaland",
+      "1557494|Both Teams Score|Yes",
+      "1557487|Anytime Goal Scorer|Nicolas Jackson",
+      "1557495|Home Player Shots|Dan Burn - 1"
+    ],
+    "cuotas": [
+      1.73,
+      1.95,
+      1.95,
+      1.67,
+      1.62,
+      2.4,
+      1.67
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 67.59,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-02-loca-th-1130-hora",
+    "fecha": "2026-12-02T11:30",
+    "texto": "⏳ TODO A LAS 20:30 ⏳\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool – Sunderland ➜ ✅ 💨 Alexis Mac Allister: 2+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Nottingham Forest ➜ ✅ 💨 James McAtee: 2+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City – Leeds ➜ ✅ 💨 Ao Tanaka: 1+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Crystal Palace ➜ ✅ 🦵 Morgan Rogers comete 1+ faltas\n\n🎯 CUOTA 5,64 💎 · 10€ → 56,40€\n\n⏳ Todo se decide a la vez 🔥",
+    "sel": [
+      "1557490|Player Fouls Committed|Morgan Rogers - 1",
+      "1557492|Away Player Shots|James McAtee - 2",
+      "1557493|Home Player Shots|Alexis Mac Allister - 2",
+      "1557494|Away Player Shots|Ao Tanaka - 1"
+    ],
+    "cuotas": [
+      1.44,
+      1.83,
+      1.53,
+      1.4
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 5.64,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-02-loca-th-1200-x50",
+    "fecha": "2026-12-02T12:00",
+    "texto": "🧨 COMBI x36,74 🧨\n\n🇪🇸 Real Sociedad–Real Madrid 19:00\n🔥 +1,5 goles en la 2ª parte del Real Sociedad–Real Madrid\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City–Nottingham Forest 20:30\n⚡ Hull City gana una parte\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford–Arsenal 21:15\n🎳 Noni Madueke: 2+ tiros · 💥 Brentford marca 2+\n🇪🇸 Barcelona–Atletico Madrid 21:30\n🦵 Anthony Gordon comete 1+ faltas · 💥 Lamine Yamal marca\n\n🎯 CUOTA 36,74 aprox. 💎 10€ → 367€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1570561|Goals Over/Under - Second Half|Over 1.5",
+      "1557492|To Win Either Half|Home",
+      "1557489|Away Player Shots|Noni Madueke - 2",
+      "1557489|Total - Home|Over 1.5",
+      "1570555|Player Fouls Committed|Anthony Gordon - 1",
+      "1570555|Anytime Goal Scorer|Lamine Yamal"
+    ],
+    "cuotas": [
+      1.5,
+      2.38,
+      1.53,
+      2.75,
+      1.5,
+      2.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 36.74,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-02-loca-th-1400-x500",
+    "fecha": "2026-12-02T14:00",
+    "texto": "🤪 LA LOCURA DE x227 🤪\n\n🇪🇸 Real Sociedad–Real Madrid 19:00\n🏆 Real Sociedad gana una parte · ⚽ Real Sociedad marca 2+\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea–Crystal Palace 20:30\n🏆 Crystal Palace gana una parte\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City–Leeds 20:30\n🛡️ Leeds o empate\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Aston Villa–Everton 21:15\n🏆 Everton gana una parte\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford–Arsenal 21:15\n🏆 Brentford gana una parte\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle–Manchester United 21:15\n🎯 Bruno Fernandes: 3+ tiros\n\n🎯 CUOTA 227 aprox. 💎 10€ → 2.274€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570561|To Win Either Half|Home",
+      "1570561|Total - Home|Over 1.5",
+      "1557490|To Win Either Half|Away",
+      "1557494|Double Chance|Draw/Away",
+      "1557487|To Win Either Half|Away",
+      "1557489|To Win Either Half|Home",
+      "1557495|Away Player Shots|Bruno Fernandes - 3"
+    ],
+    "cuotas": [
+      2.75,
+      2.62,
+      2.62,
+      2.2,
+      2.2,
+      2.25,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 227.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-02-loca-th-1530-x1000",
+    "fecha": "2026-12-02T15:30",
+    "texto": "🤑💸 COMBI x466 🤑💸\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea–Crystal Palace 20:30\n🌀 +10,5 córners · 🛡️ Crystal Palace o empate · 💥 Morgan Rogers marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Aston Villa–Everton 21:15\n💥 Nicolas Jackson marca · 👑 Everton gana una parte\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle–Manchester United 21:15\n🌀 Manchester United más córners\n🇪🇸 Barcelona–Atletico Madrid 21:30\n👑 Atletico Madrid gana una parte · 💥 Atletico Madrid marca 2+\n\n🎯 CUOTA 466 aprox. 💎 10€ → 4.657€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1557490|Corners Over Under|Over 10.5",
+      "1557490|Double Chance|Draw/Away",
+      "1557490|Anytime Goal Scorer|Morgan Rogers",
+      "1557487|Anytime Goal Scorer|Nicolas Jackson",
+      "1557487|To Win Either Half|Away",
+      "1557495|Corners 1x2|Away",
+      "1570555|To Win Either Half|Away",
+      "1570555|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      2.1,
+      2.3,
+      2.75,
+      2.4,
+      2.2,
+      2.3,
+      3.0,
+      2.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 466.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-02-loca-th-1630-escudos",
+    "fecha": "2026-12-02T16:30",
+    "texto": "💥 COMBI HULL CITY – NOTTINGHAM FOREST 💥\n\n⭐ Hull City vs Nottingham Forest · 20:30\n\n✅ 🎯 Mohamed Belloumi: 2+ tiros\n✅ 💥 Hull City marca\n✅ 🎯 Liam Delap: 3+ tiros\n\n🎯 CUOTA 3,69 aprox. 💎 10€ → 36,90€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1557492|Home Player Shots|Mohamed Belloumi - 2",
+      "1557492|Total - Home|Over 0.5",
+      "1557492|Away Player Shots|Liam Delap - 3"
+    ],
+    "cuotas": [
+      1.4,
+      1.44,
+      1.73
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Hull City",
+      "visitante": "Nottingham Forest",
+      "id_l": 64,
+      "id_v": 65,
+      "logo_l": "https://media.api-sports.io/football/teams/64.png",
+      "logo_v": "https://media.api-sports.io/football/teams/65.png",
+      "fecha": "2026-12-02T20:30",
+      "liga": "Premier League"
+    },
+    "cuota_total": 3.69,
+    "cuota_calculada": true,
+    "cuota_bet365": 3.69,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-02-loca-th-1700-escudos",
+    "fecha": "2026-12-02T17:00",
+    "texto": "🚨 COMBI ASTON VILLA – EVERTON 🚨\n\n⭐ Aston Villa vs Everton · 21:15\n\n🏹 Taylor Harwood-Bellis: 1+ tiros\n🏹 Alysson Edward: 2+ tiros\n⚖️ Everton o empate\n\n🎯 CUOTA 4,30 aprox. 💎 10€ → 43,00€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1557487|Home Player Shots|Taylor Harwood-Bellis - 1",
+      "1557487|Home Player Shots|Alysson Edward - 2",
+      "1557487|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.57,
+      1.4,
+      1.8
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Aston Villa",
+      "visitante": "Everton",
+      "id_l": 66,
+      "id_v": 45,
+      "logo_l": "https://media.api-sports.io/football/teams/66.png",
+      "logo_v": "https://media.api-sports.io/football/teams/45.png",
+      "fecha": "2026-12-02T21:15",
+      "liga": "Premier League"
+    },
+    "cuota_total": 4.3,
+    "cuota_calculada": true,
+    "cuota_bet365": 4.3,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-02-loca-th-1930-tiros",
+    "fecha": "2026-12-02T19:30",
+    "texto": "🎯 COMBI DE TIROS · BARCELONA vs ATLETICO MADRID 🎯\n\n⭐ Barcelona – Atletico Madrid · 21:30\n✅ 💨 Lamine Yamal: 4+ tiros\n✅ 🦵 Giuliano Simeone comete 1+ faltas\n✅ 💨 Lamine Yamal: 5+ tiros\n\n🎯 CUOTA 3,73 aprox. 💎 · 10€ → 37,30€\n\n🔥 Sin alineaciones aún: van los fijos 🔥",
+    "sel": [
+      "1570555|Home Player Shots|Lamine Yamal - 4",
+      "1570555|Player Fouls Committed|Giuliano Simeone - 1",
+      "1570555|Home Player Shots|Lamine Yamal - 5"
+    ],
+    "cuotas": [
+      1.44,
+      1.44,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 3.73,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]

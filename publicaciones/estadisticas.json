@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-01 23:51",
+ "actualizado": "2026-12-02 00:03",
  "redes": {
   "instagram": {
    "seguidores": 59,
    "hoy": 0,
    "serie": [
-    57,
     58,
     58,
+    59,
     59,
     59,
     59,
@@ -16,14 +16,14 @@
   },
   "threads": {
    "seguidores": 4440,
-   "hoy": 10,
+   "hoy": 0,
    "serie": [
-    4020,
     4195,
     4294,
     4319,
     4353,
     4430,
+    4440,
     4440
    ]
   },
@@ -41,31 +41,28 @@
    ]
   },
   "telegram": {
-   "seguidores": 574,
-   "hoy": 5,
+   "seguidores": 573,
+   "hoy": -1,
    "serie": [
-    527,
     539,
     553,
     556,
     562,
     569,
-    574
+    574,
+    573
    ]
   }
  },
- "total": 5074,
- "total_hoy": 15,
+ "total": 5073,
+ "total_hoy": -1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "00:00",
+  "hora": "10:30",
   "dia": "2026-12-02",
-  "titulo": "Premier league - ganadores"
+  "titulo": "Vamos con el pick de hoy familia"
  },
- "ayer": {
-  "aciertos": 3,
-  "total": 4
- },
+ "ayer": null,
  "escalera": {
   "dia": 1,
   "de": 7,
@@ -309,16 +306,22 @@
    "threads": 4440,
    "facebook": 1,
    "telegram": 574
+  },
+  "2026-12-02": {
+   "instagram": 59,
+   "threads": 4440,
+   "facebook": 1,
+   "telegram": 573
   }
  },
  "tipos_instagram": {
-  "Combi loca (reel)": {
-   "posts": 2,
+  "Otros (reel)": {
+   "posts": 41,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Otros (reel)": {
-   "posts": 41,
+  "Combi loca (reel)": {
+   "posts": 2,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },

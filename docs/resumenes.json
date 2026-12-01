@@ -1,66 +1,4 @@
 {
-  "2026-11-02": {
-    "dia": "2026-11-02",
-    "total": 7,
-    "cuentas": {
-      "verde": 2,
-      "rojo": 5,
-      "pendiente": 0,
-      "sin_datos": 0,
-      "no_jugo": 0,
-      "sin_resolver": 0
-    },
-    "combis": [
-      {
-        "id": "2026-11-02-combi-partido-1557455",
-        "titulo": "✅ COMBI LOCAS | PREMIER",
-        "estado": "rojo",
-        "cuota": 6.2
-      },
-      {
-        "id": "2026-11-02-pick-seguro",
-        "titulo": "🔒 PICK SEGURO DEL DÍA 🔒",
-        "estado": "verde",
-        "cuota": 1.5
-      },
-      {
-        "id": "2026-11-02-escalera",
-        "titulo": "🪜 RETO ESCALERA · DÍA 1/7 · x2,45 🍀",
-        "estado": "rojo",
-        "cuota": 2.45
-      },
-      {
-        "id": "2026-11-02-combi-tres",
-        "titulo": "🔥⚽ COMBILOCAS — ¡COMBI DEL LUNES x2,70! 🍀",
-        "estado": "rojo",
-        "cuota": 2.7
-      },
-      {
-        "id": "2026-11-02-combi-partido-1570436",
-        "titulo": "✅ COMBI LOCAS | LALIGA",
-        "estado": "verde",
-        "cuota": 3.98
-      },
-      {
-        "id": "2026-11-02-combi-partido-1569998",
-        "titulo": "✅ COMBI LOCAS | SEGUNDA",
-        "estado": "rojo",
-        "cuota": 3.99
-      },
-      {
-        "id": "2026-11-02-semana-europa",
-        "titulo": "🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆",
-        "estado": "rojo",
-        "cuota": null
-      }
-    ],
-    "picks": {
-      "verde": 14,
-      "rojo": 9,
-      "total": 34
-    },
-    "texto": "📊 BALANCE DEL LUNES: 2 DE 7 EN VERDE 📊\n\n❌ ✅ COMBI LOCAS | PREMIER · 6,20\n✅ 🔒 PICK SEGURO DEL DÍA 🔒 · 1,50\n❌ 🪜 RETO ESCALERA · DÍA 1/7 · x2,45 🍀 · 2,45\n❌ 🔥⚽ COMBILOCAS — ¡COMBI DEL LUNES x2,70! 🍀 · 2,70\n✅ ✅ COMBI LOCAS | LALIGA · 3,98\n❌ ✅ COMBI LOCAS | SEGUNDA · 3,99\n❌ 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆\n\n✅ 2 acertadas · ❌ 5 falladas · ⏳ 0 sin resolver"
-  },
   "2026-11-03": {
     "dia": "2026-11-03",
     "total": 18,
@@ -4540,5 +4478,31 @@
       "total": 41
     },
     "texto": "📊 BALANCE DEL MARTES: 4 DE 17 EN VERDE 📊\n\n❌ 🏆 COPA DEL REY - GANADORES\n❌ 🎰 COMBI POR 118 🎰\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💰🚀 LA DE x53,12 💰🚀 · 53,12\n⏳ 🤑💸 LA LOCURA DE x351 🤑💸 · pendiente\n❌ 🤑💸 COMBI POR 102 🤑💸\n❌ 💰🚀 COMBI x31,98 💰🚀 · 31,98\n❌ 🤑💸 COMBI x1.440 🤑💸 · 1,44\n❌ 🤑💸 COMBI x428 🤑💸\n❌ 💶 RETO: DE 1€ A 1.118€ 💶 · 1,12\n❌ Gana el Levante · 1,70\n✅ 🪜 Reto escalera · Día 1/7\n✅ Genoa: más de 6,5 remates · 1,67\n❌ Leif Davis: 1+ remate · 1,80\n❌ Vamos con la combi del martes familia 🔥\n❌ 🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x24,12! 🍀\n✅ Athletic Club marca 2 o más · 1,44\n✅ Gana el Alaves · 1,38\n⏳ Más de 1,5 goles en Arosa–Celta Vigo · 1,50 · pendiente\n⏳ 💰🚀 LA CENTENARIA x16,46 💰🚀 · 16,46 · pendiente\n⏳ Gana el Barcelona · 1,38 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n⏳ 🤑 LA DE x35,19 🤑 · 35,19 · pendiente\n⏳ ⏰ TODO A LAS 20:30 ⏰ · 5,00 · pendiente\n\n✅ 4 acertadas · ❌ 13 falladas · ⏳ 7 sin resolver"
+  },
+  "2026-12-02": {
+    "dia": "2026-12-02",
+    "total": 1,
+    "cuentas": {
+      "verde": 0,
+      "rojo": 0,
+      "pendiente": 1,
+      "sin_datos": 0,
+      "no_jugo": 0,
+      "sin_resolver": 1
+    },
+    "combis": [
+      {
+        "id": "2026-12-02-ganadores-premier",
+        "titulo": "🏆 PREMIER LEAGUE - GANADORES",
+        "estado": "pendiente",
+        "cuota": null
+      }
+    ],
+    "picks": {
+      "verde": 0,
+      "rojo": 0,
+      "total": 8
+    },
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
   }
 }
