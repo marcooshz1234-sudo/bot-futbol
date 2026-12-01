@@ -6032,7 +6032,12 @@
    "liga": "DFB Pokal",
    "cuota_bet365": 1.25,
    "prob_cuota": 0.538
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -6069,7 +6074,13 @@
    "Las Palmas tiene más pegada y el Albacete en casa suele ir a por el partido",
    "Si hay prórroga, los goles extra cuentan solo a 90 min, así que hace falta ritmo desde el inicio"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651656,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.7,
+   "prob_cuota": 0.621
+  }
  },
  {
   "tipster": "TipsPro🤙",
@@ -6087,7 +6098,12 @@
    "Con muchas rotaciones previstas, lo normal es un arranque lento y sin goleada antes del descanso",
    "Combinar el pase con un primer tiempo contenido da cuota sin depender de una goleada"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651672,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.633
+  }
  },
  {
   "tipster": "STAKE REAL | JB APUESTAS",
@@ -6106,7 +6122,12 @@
    "El Extremadura en casa y ante un grande juega sin presión y con el público empujando",
    "Basta un gol en 90 minutos, algo frecuente en estos cruces de Copa"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651663,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.602
+  }
  },
  {
   "tipster": "Pick Maestro",
@@ -6124,6 +6145,53 @@
    "Osmajic es la referencia del Genoa y concentra casi todo su ataque",
    "Apuesta de cuota alta con muchas patas: para poco stake"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1639884,
+  "analisis": {
+   "liga": "Coppa Italia",
+   "prob_cuota": 0.091
+  }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11290",
+  "dia": "2026-12-01",
+  "local": "Inter",
+  "visitante": "Genoa",
+  "partido_id": 1639884,
+  "texto": "Gana el Inter",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 2.25,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Coppa Italia",
+   "cuota_bet365": 1.22,
+   "prob_cuota": 0.444,
+   "prob_pinnacle": 0.773,
+   "valor_pinnacle": 0.739
+  }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11291",
+  "dia": "2026-12-01",
+  "local": "Extremadura 1924",
+  "visitante": "Real Betis",
+  "partido_id": 1651663,
+  "texto": "Gana el Real Betis",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 2.0,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.33,
+   "prob_cuota": 0.5
+  }
  }
 ]
