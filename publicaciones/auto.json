@@ -21272,11 +21272,11 @@
     ],
     "cuotas": [
       1.91,
-      2.1,
-      2.8,
+      1.83,
+      3.5,
       2.62,
       3.25,
-      4.0
+      4.33
     ],
     "solo_en": [
       "threads"
@@ -21287,7 +21287,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-01T01:35"
   },
   {
     "id": "2026-12-01-loca-th-0400-x100",
