@@ -502,152 +502,6 @@
   "mis|2026-11-05-marcos-crear-goles-120|1636250|Home Player Shots On Target Total|Camilo Duran - 1"
  ],
  "alineaciones": {
-  "1570464": {
-   "hora": "2026-11-29T18:02:57.738063+01:00",
-   "xi": [
-    "I. Radu",
-    "Álvaro Núñez",
-    "S. Cáceres",
-    "Marcos Alonso",
-    "Javi Rueda",
-    "I. Moriba",
-    "Andrés Antañón",
-    "Javi Galán",
-    "Hugo Álvarez",
-    "Ferran Jutglà",
-    "W. Swedberg",
-    "P. Gulácsi",
-    "A. Freeman",
-    "Logan Costa",
-    "Renato Veiga",
-    "Carlos Romero",
-    "T. Buchanan",
-    "C. Macia",
-    "P. Gueye",
-    "Santi Comesaña",
-    "G. Mikautadze",
-    "T. Oluwaseyi"
-   ],
-   "banquillo": [
-    "C. Starfelt",
-    "C. Driouech",
-    "Ángel Arcos",
-    "Iago Aspas",
-    "A. Bayındır",
-    "H. Burcio",
-    "Sergio Carreira",
-    "Pablo Durán",
-    "J. El Abdellaoui",
-    "Aleix Febas",
-    "Borja Iglesias",
-    "Javi Rodríguez",
-    "Sergio Barrera Martín",
-    "César Bonafé",
-    "Sergi Cardona",
-    "Rubén Gómez",
-    "Alberto Moleiro",
-    "Gerard Moreno",
-    "S. Mouriño",
-    "N. Pépé",
-    "Luíz Júnior",
-    "C. Tidiane Thiam",
-    "Ayoze Pérez"
-   ],
-   "equipos": {
-    "538": [
-     {
-      "n": "I. Radu",
-      "pos": "G"
-     },
-     {
-      "n": "Álvaro Núñez",
-      "pos": "D"
-     },
-     {
-      "n": "S. Cáceres",
-      "pos": "D"
-     },
-     {
-      "n": "Marcos Alonso",
-      "pos": "D"
-     },
-     {
-      "n": "Javi Rueda",
-      "pos": "M"
-     },
-     {
-      "n": "I. Moriba",
-      "pos": "M"
-     },
-     {
-      "n": "Andrés Antañón",
-      "pos": "M"
-     },
-     {
-      "n": "Javi Galán",
-      "pos": "M"
-     },
-     {
-      "n": "Hugo Álvarez",
-      "pos": "F"
-     },
-     {
-      "n": "Ferran Jutglà",
-      "pos": "F"
-     },
-     {
-      "n": "W. Swedberg",
-      "pos": "F"
-     }
-    ],
-    "533": [
-     {
-      "n": "P. Gulácsi",
-      "pos": "G"
-     },
-     {
-      "n": "A. Freeman",
-      "pos": "D"
-     },
-     {
-      "n": "Logan Costa",
-      "pos": "D"
-     },
-     {
-      "n": "Renato Veiga",
-      "pos": "D"
-     },
-     {
-      "n": "Carlos Romero",
-      "pos": "D"
-     },
-     {
-      "n": "T. Buchanan",
-      "pos": "M"
-     },
-     {
-      "n": "C. Macia",
-      "pos": "M"
-     },
-     {
-      "n": "P. Gueye",
-      "pos": "M"
-     },
-     {
-      "n": "Santi Comesaña",
-      "pos": "M"
-     },
-     {
-      "n": "G. Mikautadze",
-      "pos": "F"
-     },
-     {
-      "n": "T. Oluwaseyi",
-      "pos": "F"
-     }
-    ]
-   }
-  },
   "1575230": {
    "hora": "2026-11-29T19:05:25.925447+01:00",
    "xi": [
@@ -2100,19 +1954,19 @@
    }
   },
   "1651659": {
-   "hora": "2026-12-01T17:57:26.188958+01:00",
+   "hora": "2026-12-01T18:06:04.717779+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1651677": {
-   "hora": "2026-12-01T17:57:26.188958+01:00",
+   "hora": "2026-12-01T18:06:04.717779+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1651669": {
-   "hora": "2026-12-01T17:57:26.188958+01:00",
+   "hora": "2026-12-01T18:06:04.717779+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
