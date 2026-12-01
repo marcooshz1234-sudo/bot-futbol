@@ -3919,6 +3919,13 @@
       "telegram"
     ],
     "enviado": "2026-12-02T00:07",
-    "mensaje_id": 712
+    "mensaje_id": 712,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
