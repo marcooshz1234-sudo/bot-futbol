@@ -20168,7 +20168,7 @@
   {
     "id": "2026-12-01-combi-loca",
     "fecha": "2026-12-01T16:00",
-    "texto": "Y para los valientes, la loca del martes 🤪🔥\n🎉 Esta es por diversión: stake mínimo 🤏\n\n🇪🇸 Ambos marcan en Antequera–Levante\n🇪🇸 Gana el Alaves\n🇪🇸 Gana el Rayo Vallecano\n🇪🇸 Ambos marcan en Extremadura 1924–Real Betis\n\n📈 Cuota @7,04\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Y para los valientes, la loca del martes 🤪🔥\n🎉 Esta es por diversión: stake mínimo 🤏\n\n🇪🇸 Ambos marcan en Antequera–Levante\n🇪🇸 Gana el Alaves\n🇪🇸 Gana el Rayo Vallecano\n🇪🇸 Ambos marcan en Extremadura 1924–Real Betis\n\n📈 Cuota @6,84\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -20179,12 +20179,13 @@
       "1651663|Both Teams Score|Yes"
     ],
     "cuotas": [
-      1.62,
+      1.67,
       1.38,
-      1.75,
+      1.65,
       1.8
     ],
-    "solo_redes": true
+    "solo_redes": true,
+    "cuotas_revisadas": "2026-12-01T14:36"
   },
   {
     "id": "2026-12-01-pick-seguro-6",

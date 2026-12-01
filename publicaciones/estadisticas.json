@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01 14:25",
+ "actualizado": "2026-12-01 14:36",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4436,
-   "hoy": 6,
+   "seguidores": 4431,
+   "hoy": 1,
    "serie": [
     4020,
     4195,
@@ -24,7 +24,7 @@
     4319,
     4353,
     4430,
-    4436
+    4431
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5070,
- "total_hoy": 11,
+ "total": 5065,
+ "total_hoy": 6,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "14:30",
+  "hora": "15:00",
   "dia": "2026-12-01",
-  "titulo": "Combi de 8 partidos x24,12"
+  "titulo": "Vamos con el pick de hoy familia"
  },
  "ayer": {
   "aciertos": 3,
@@ -306,14 +306,19 @@
   },
   "2026-12-01": {
    "instagram": 59,
-   "threads": 4436,
+   "threads": 4431,
    "facebook": 1,
    "telegram": 574
   }
  },
  "tipos_instagram": {
+  "Combi loca (reel)": {
+   "posts": 2,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
-   "posts": 42,
+   "posts": 41,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -333,11 +338,6 @@
    "comentarios_media": 0.0
   },
   "Picks (reel)": {
-   "posts": 1,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Combi loca (reel)": {
    "posts": 1,
    "likes_media": 0.0,
    "comentarios_media": 0.0
