@@ -17908,9 +17908,308 @@
     "tipo": "Missing Fixture",
     "motivo": "Calf Injury"
    }
+  ],
+  "1557495": [
+   {
+    "equipo": 34,
+    "jugador": "Joelinton",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 34,
+    "jugador": "M. Fernandez-Pardo",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 34,
+    "jugador": "E. Jaouen",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 34,
+    "jugador": "S. Steur",
+    "tipo": "Questionable",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 34,
+    "jugador": "J. Willock",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 33,
+    "jugador": "C. Baleba",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 33,
+    "jugador": "H. Maguire",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 33,
+    "jugador": "M. Rashford",
+    "tipo": "Missing Fixture",
+    "motivo": "Hip Injury"
+   },
+   {
+    "equipo": 33,
+    "jugador": "B. Sesko",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 33,
+    "jugador": "M. Ugarte",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 33,
+    "jugador": "N. Mazraoui",
+    "tipo": "Questionable",
+    "motivo": "Illness"
+   }
+  ],
+  "1557487": [
+   {
+    "equipo": 66,
+    "jugador": "A. Onana",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 66,
+    "jugador": "M. Ruggeri",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 45,
+    "jugador": "J. Tarkowski",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   }
+  ],
+  "1557488": [
+   {
+    "equipo": 35,
+    "jugador": "J. Araujo",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 35,
+    "jugador": "J. Kluivert",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 35,
+    "jugador": "J. Sanchez",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 35,
+    "jugador": "A. Toth",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 35,
+    "jugador": "B. Gannon-Doak",
+    "tipo": "Questionable",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 51,
+    "jugador": "O. Boscagli",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 51,
+    "jugador": "E. Ferguson",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "K. Mitoma",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "M. Yalcouye",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "Z. Yohanna",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "L. Dunk",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "M. O'Riley",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "L. Vuskovic",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "M. Wieffer",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury"
+   }
+  ],
+  "1576533": [],
+  "1570555": [
+   {
+    "equipo": 529,
+    "jugador": "R. Bardghji",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 529,
+    "jugador": "M. Bernal",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 529,
+    "jugador": "F. de Jong",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 529,
+    "jugador": "X. Espart",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 529,
+    "jugador": "F. Lopez",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 529,
+    "jugador": "A. Christensen",
+    "tipo": "Questionable",
+    "motivo": "Elbow Injury"
+   },
+   {
+    "equipo": 530,
+    "jugador": "A. Lookman",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 530,
+    "jugador": "M. Pubill",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 530,
+    "jugador": "C. Romero",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 530,
+    "jugador": "A. Sorloth",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   }
+  ],
+  "1557489": [
+   {
+    "equipo": 55,
+    "jugador": "N. Collins",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 55,
+    "jugador": "K. Furo",
+    "tipo": "Missing Fixture",
+    "motivo": "Surgery"
+   },
+   {
+    "equipo": 55,
+    "jugador": "R. Henry",
+    "tipo": "Missing Fixture",
+    "motivo": "Hip Injury"
+   },
+   {
+    "equipo": 55,
+    "jugador": "A. Hickey",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 55,
+    "jugador": "I. Thiago",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 55,
+    "jugador": "C. Wilson",
+    "tipo": "Questionable",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 55,
+    "jugador": "Y. Yarmolyuk",
+    "tipo": "Questionable",
+    "motivo": "Knock"
+   },
+   {
+    "equipo": 42,
+    "jugador": "B. Saka",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 42,
+    "jugador": "M. Zubimendi",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 42,
+    "jugador": "D. Rice",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury"
+   }
   ]
  },
- "ultima": "2026-12-01T15:02:37.495579+01:00",
+ "ultima": "2026-12-01T15:32:38.352448+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
