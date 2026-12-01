@@ -3905,5 +3905,18 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-01-balance-auto",
+    "fecha": "2026-12-02T00:06",
+    "texto": "📊 RESUMEN DEL MARTES 🍀\n\n✅ 4 de 6 picks en verde\n💶 10 € a cada pick → +2,90 €\n\n😤 Se nos escaparon:\n🔸 Gana el Levante @1,70 · Antequera 2–0 Levante\n🔸 Leif Davis: 1+ tiros @1,80 · Coventry 2–0 Ipswich (0 de 1 tiro)\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-01-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
