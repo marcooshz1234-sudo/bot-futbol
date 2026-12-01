@@ -91,17 +91,6 @@
    "edad_h": 0.0
   },
   {
-   "local": "Willem II",
-   "visitante": "Excelsior",
-   "inicio": "2026-12-01T20:00",
-   "texto": "Willem II o empate",
-   "cuota": 1.8,
-   "justa": 1.79,
-   "ev": 0.004,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
    "local": "Bayern München",
    "visitante": "Hertha BSC",
    "inicio": "2026-12-01T20:45",
@@ -114,7 +103,7 @@
   }
  ],
  "ultima": {
-  "hora": "2026-12-01T19:39",
+  "hora": "2026-12-01T20:05",
   "revisadas": 0,
   "mejor": null
  },

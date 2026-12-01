@@ -8051,5 +8051,101 @@
     0.99
    ]
   ]
+ },
+ {
+  "id": "2026-12-02-loca-th-noche-2200-duelo",
+  "fecha": "2026-12-01T22:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1570561|Home Player Shots|Goncalo Guedes - 2",
+   "1570561|Away Player Shots|Jude Bellingham - 2"
+  ],
+  "cuotas": [
+   1.4,
+   1.4
+  ],
+  "real": 2.0,
+  "multiplicando": 1.96,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-02-loca-th-noche-2330-escudos",
+  "fecha": "2026-12-01T23:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1570561|Home Player Shots|Goncalo Guedes - 2",
+   "1570561|Away Player Shots|Jude Bellingham - 2",
+   "1570561|Anytime Goal Scorer|Kylian Mbappe",
+   "1570561|Both Teams Score|Yes",
+   "1570561|Goals Over/Under - Second Half|Over 1.5",
+   "1570561|Results/Both Teams Score|Away/Yes"
+  ],
+  "cuotas": [
+   1.4,
+   1.4,
+   1.44,
+   1.44,
+   1.5,
+   2.3
+  ],
+  "real": 5.42,
+  "multiplicando": 14.022,
+  "aj": 0.4888505690515864,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ],
+   [
+    "goleador+goles/partido",
+    0.88
+   ],
+   [
+    "goleador+goles/partido",
+    0.88
+   ],
+   [
+    "goleador+resultado/partido",
+    0.9
+   ]
+  ]
  }
 ]
