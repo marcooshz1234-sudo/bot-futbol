@@ -21532,8 +21532,8 @@
     ],
     "cuotas": [
       1.73,
-      1.83,
-      1.73,
+      1.8,
+      1.8,
       1.8,
       1.67
     ],
@@ -21546,7 +21546,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-01T20:09"
   },
   {
     "id": "2026-12-02-loca-th-noche-2130-lista-ambos",
@@ -21558,7 +21559,7 @@
       "1557494|Both Teams Score|Yes"
     ],
     "cuotas": [
-      1.44,
+      1.5,
       1.75,
       1.62
     ],
@@ -21571,7 +21572,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-01T20:09"
   },
   {
     "id": "2026-12-02-loca-th-noche-2200-duelo",
