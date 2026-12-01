@@ -3878,5 +3878,16 @@
     "verde_de": "2026-12-01-pick-seguro-3",
     "enviado": "2026-12-01T23:14",
     "mensaje_id": 710
+  },
+  {
+    "id": "2026-12-01-verde-auto-2026-12-01-pick-seguro-5",
+    "fecha": "2026-12-01T23:24",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Athletic Club marca 2 o más\n\n📈 Cuota @1,44\n\nOtra más pa' la saca familia 😎",
+    "foto": "publicaciones/media/2026-12-01-verde-auto-2026-12-01-pick-seguro-5.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-01-pick-seguro-5"
   }
 ]
