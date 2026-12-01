@@ -5946,5 +5946,42 @@
    0,
    0
   ]
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/101463",
+  "dia": "2026-12-01",
+  "hora": "19:00",
+  "local": "Antequera",
+  "visitante": "Levante",
+  "texto": "Crear apuesta: Levante se clasifica + más de 1.5 goles",
+  "mercado": "Crear apuesta",
+  "opcion": "Levante se clasifica + Más de 1.5 goles",
+  "cuota": 1.62,
+  "stake": 3,
+  "argumento": [
+   "Eliminatoria de Copa a partido único: el Levante, de Primera, juega contra un Antequera de categoría inferior y parte como claro favorito para pasar.",
+   "Si el Levante se clasifica lo normal es que marque, y un gol del Antequera o un segundo del Levante ya cubre el +1.5.",
+   "Las dos patas van juntas: un Levante dominante suele traer goles."
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "ICARDI | PICKS",
+  "fuente": "-1002192352571/5486",
+  "dia": "2026-12-01",
+  "hora": "21:00",
+  "local": "Inter",
+  "visitante": "Genoa",
+  "texto": "Crear apuesta: Lautaro 2+ remates a puerta y Osmajic 1+ remate a puerta",
+  "mercado": "Crear apuesta",
+  "opcion": "Lautaro Martínez 2+ remates a puerta + Milutin Osmajic 1+ remates a puerta",
+  "cuota": 4.5,
+  "stake": null,
+  "argumento": [
+   "Lautaro es el delantero de referencia del Inter y en casa ante un rival de la zona baja suele acumular disparos entre los tres palos.",
+   "Osmajic es el punta del Genoa y con su equipo obligado a correr al contragolpe le basta un solo remate a puerta."
+  ],
+  "argumento_propio": true
  }
 ]
