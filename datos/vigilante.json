@@ -177,12 +177,12 @@
    "t": "📉 Barcelona–Atletico Madrid Marc Bernal - 1: la cuota ha pasado de 1.53 a 1.28 (-16%) desde que se hizo «Pick que nos gusta mucho para hoy 👀» (13:30). Suele haber una noticia detrás"
   },
   {
-   "clave": "repe-2026-12-01-1639884|To Win Either Half|Away",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2300-x100)"
-  },
-  {
    "clave": "repe-2026-12-01-1557491|Both Teams Score|Yes",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2330-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-01-1651656|Corners 1x2|Home",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x100)"
   },
   {
    "clave": "repe-2026-12-01-1648356|Anytime Goal Scorer|Said El Mala",
@@ -193,32 +193,32 @@
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0030-x100)"
   },
   {
-   "clave": "repe-2026-12-01-1557491|Away Player Shots|Julio Enciso - 3",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2330-escudos)"
+   "clave": "repe-2026-12-01-1639884|To Win Either Half|Away",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2300-x100)"
   },
   {
-   "clave": "repe-2026-12-01-1651656|Corners 1x2|Home",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0400-x100)"
+   "clave": "repe-2026-12-01-1557491|Away Player Shots|Julio Enciso - 3",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2130-x50, loca-th-noche-2330-escudos)"
   },
   {
    "clave": "repe-2026-12-01-1651656|To Win Either Half|Away",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x50, loca-th-noche-2200-x500, loca-th-0200-x50)"
   },
   {
-   "clave": "repe-2026-12-01-1557491|Total - Away|Over 1.5",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-0200-x50)"
-  },
-  {
    "clave": "repe-2026-12-01-1639884|Away Player Shots|Milutin Osmajic - 2",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-noche-2300-x100)"
   },
   {
-   "clave": "repe-2026-12-01-1557491|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2300-x100, loca-th-noche-2330-escudos)"
-  },
-  {
    "clave": "repe-2026-12-01-1639884|Total - Away|Over 1.5",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-0030-x100)"
+  },
+  {
+   "clave": "repe-2026-12-01-1557491|Total - Away|Over 1.5",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2230-reto, loca-th-0200-x50)"
+  },
+  {
+   "clave": "repe-2026-12-01-1557491|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x500, loca-th-noche-2300-x100, loca-th-noche-2330-escudos)"
   },
   {
    "clave": "repe-2026-12-01-1639884|Away Corners Over/Under|Over 2.5",
@@ -237,20 +237,16 @@
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-x100, loca-th-0200-x50, loca-th-0600-x500)"
   },
   {
-   "clave": "repe-2026-12-01-1557491|To Score In Both Halves By Teams|Away",
-   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0700-x1000, loca-th-1000-reto)"
-  },
-  {
    "clave": "repe-2026-12-01-1639884|Corners 1x2|Away",
    "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0700-x1000, loca-th-1000-reto)"
   },
   {
-   "clave": "prensa-1651656-44ef0803",
-   "t": "📰 Albacete–Las Palmas: «Jesé, Iván Jaime y Enzo Loiodice se quedan en tierra y no viajan a Albacete» (Cadena SER) · tenemos 4 post(s) de este partido: loca-th-0500-x50, loca-th-0600-x500, loca-th-0700-x1000, loca-th-1000-reto"
+   "clave": "repe-2026-12-01-1557491|To Score In Both Halves By Teams|Away",
+   "t": "🔁 01/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0700-x1000, loca-th-1000-reto)"
   },
   {
-   "clave": "prensa-1651663-03c4b6e2",
-   "t": "📰 Extremadura 1924–Real Betis: «Giovani Lo Celso es baja confirmada en el Real Betis para el duelo de Copa del Rey» (El Pespunte) · tenemos 2 post(s) de este partido: escalera, combi-loca"
+   "clave": "prensa-1651656-44ef0803",
+   "t": "📰 Albacete–Las Palmas: «Jesé, Iván Jaime y Enzo Loiodice se quedan en tierra y no viajan a Albacete» (Cadena SER) · tenemos 3 post(s) de este partido: loca-th-0600-x500, loca-th-0700-x1000, loca-th-1000-reto"
   },
   {
    "clave": "prensa-1648352-MDíaz",
@@ -261,7 +257,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-01T04:53",
+ "revisado": "2026-12-01T05:03",
  "historial": [
   {
    "hora": "2026-12-01T03:21",
