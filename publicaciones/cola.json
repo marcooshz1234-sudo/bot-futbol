@@ -3725,5 +3725,50 @@
       1.5
     ],
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)"
+  },
+  {
+    "id": "2026-12-01-pick-tip-2",
+    "fecha": "2026-12-01T18:42",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🍀 Más de 2.5 goles @1,61\n\n⚽ Albacete – Las Palmas · hoy 20:00\n\n👨‍💻 Eliminatoria a partido único de Copa: el que va por detrás tiene que arriesgar y eso abre el partido\n👨‍💻 Las Palmas tiene más pegada y el Albacete en casa suele ir a por el partido\n👨‍💻 Si hay prórroga, los goles extra cuentan solo a 90 min, así que hace falta ritmo desde el inicio",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-01-pick-tip-3",
+    "fecha": "2026-12-01T18:42",
+    "texto": "Os dejo otro pick que pinta muy bien 👀\n📈 De las que hemos estudiado bien\n\n🍀 Crear apuesta: Athletic se clasifica + Athletic menos de 1.5 goles en la 1ª parte @1,58\n\n⚽ Numancia – Athletic Club · hoy 21:00\n\n👨‍💻 El Athletic es claro favorito ante un rival de categoría inferior y no tiene Europa, así que la Copa le importa\n👨‍💻 Con muchas rotaciones previstas, lo normal es un arranque lento y sin goleada antes del descanso\n👨‍💻 Combinar el pase con un primer tiempo contenido da cuota sin depender de una goleada",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-01-pick-tip-4",
+    "fecha": "2026-12-01T18:42",
+    "texto": "Este nos encanta para hoy 🔥\n📋 Números en la mano antes de meterla\n\n🍀 Extremadura marca al menos 1 gol @1,66\n\n⚽ Extremadura – Real Betis · hoy 21:00\n\n👨‍💻 En Copa el Betis suele rotar mucho y su defensa de suplentes concede ocasiones\n👨‍💻 El Extremadura en casa y ante un grande juega sin presión y con el público empujando\n👨‍💻 Basta un gol en 90 minutos, algo frecuente en estos cruces de Copa",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   }
 ]

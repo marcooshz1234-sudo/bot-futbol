@@ -6052,5 +6052,78 @@
    "liga": "Copa del Rey",
    "prob_cuota": 0.667
   }
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/101488",
+  "dia": "2026-12-01",
+  "hora": "20:00",
+  "local": "Albacete",
+  "visitante": "Las Palmas",
+  "texto": "Más de 2.5 goles",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": 1.61,
+  "argumento": [
+   "Eliminatoria a partido único de Copa: el que va por detrás tiene que arriesgar y eso abre el partido",
+   "Las Palmas tiene más pegada y el Albacete en casa suele ir a por el partido",
+   "Si hay prórroga, los goles extra cuentan solo a 90 min, así que hace falta ritmo desde el inicio"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TipsPro🤙",
+  "fuente": "-1001262785423/10259",
+  "dia": "2026-12-01",
+  "hora": "21:00",
+  "local": "Numancia",
+  "visitante": "Athletic Club",
+  "texto": "Crear apuesta: Athletic se clasifica + Athletic menos de 1.5 goles en la 1ª parte",
+  "mercado": "Crear apuesta",
+  "opcion": "Athletic se clasifica + Athletic 1ª parte menos de 1.5 goles",
+  "cuota": 1.58,
+  "argumento": [
+   "El Athletic es claro favorito ante un rival de categoría inferior y no tiene Europa, así que la Copa le importa",
+   "Con muchas rotaciones previstas, lo normal es un arranque lento y sin goleada antes del descanso",
+   "Combinar el pase con un primer tiempo contenido da cuota sin depender de una goleada"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "STAKE REAL | JB APUESTAS",
+  "fuente": "-1001938149766/13207",
+  "dia": "2026-12-01",
+  "hora": "21:00",
+  "local": "Extremadura",
+  "visitante": "Real Betis",
+  "texto": "Extremadura marca al menos 1 gol",
+  "mercado": "Home Team Total Goals",
+  "opcion": "Over 0.5",
+  "cuota": 1.66,
+  "stake": 2,
+  "argumento": [
+   "En Copa el Betis suele rotar mucho y su defensa de suplentes concede ocasiones",
+   "El Extremadura en casa y ante un grande juega sin presión y con el público empujando",
+   "Basta un gol en 90 minutos, algo frecuente en estos cruces de Copa"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "Pick Maestro",
+  "fuente": "-1003556259193/259",
+  "dia": "2026-12-01",
+  "hora": "21:00",
+  "local": "Inter",
+  "visitante": "Genoa",
+  "texto": "Crear apuesta: Thuram 2+ remates a puerta, Lautaro 1+ a puerta, Osmajic 1+ a puerta, Dimarco 2+ remates, Diouf 1+ remate, Messias 1+ remate, Osmajic 2+ remates",
+  "mercado": "Crear apuesta",
+  "opcion": "Thuram 2+ RAP + Lautaro 1+ RAP + Osmajic 1+ RAP + Dimarco 2+ rem + Diouf 1+ rem + Messias 1+ rem + Osmajic 2+ rem",
+  "cuota": 11.0,
+  "argumento": [
+   "El Inter en San Siro genera mucho volumen de tiro y sus delanteros acaparan los remates",
+   "Osmajic es la referencia del Genoa y concentra casi todo su ataque",
+   "Apuesta de cuota alta con muchas patas: para poco stake"
+  ],
+  "argumento_propio": true
  }
 ]
