@@ -19944,7 +19944,7 @@
     ],
     "cuotas": [
       1.91,
-      5.5,
+      6.0,
       3.25
     ],
     "solo_en": [
@@ -19956,7 +19956,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-01T03:30"
   },
   {
     "id": "2026-12-01-loca-th-0600-x500",
