@@ -17745,14 +17745,6 @@
  ],
  "ENZO TIPSTER🇦🇷": [
   {
-   "id": "-1002819019921/6799",
-   "fecha": "2026-11-20T01:10",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-20T01:20",
-   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__6799.jpg"
-  },
-  {
    "id": "-1002819019921/6798",
    "fecha": "2026-11-20T01:10",
    "texto": "✅",
@@ -19236,6 +19228,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-01T23:13"
+  },
+  {
+   "id": "-1002819019921/7003",
+   "fecha": "2026-12-02T00:34",
+   "texto": "👆Nuestra apuesta empieza en 30minutos. No olvides de hacerla!",
+   "foto": false,
+   "visto": "2026-12-02T00:40"
   }
  ],
  "Rayan Stakes Daily": [
@@ -27650,6 +27649,29 @@
    "texto": "VAMOS CON LA NBA🔥",
    "foto": false,
    "visto": "2026-12-01T23:34"
+  },
+  {
+   "id": "-1002685171001/11295",
+   "fecha": "2026-12-02T00:31",
+   "texto": "➡️TYRESE HALIBURTON 2+TRIPLES\n\n➡️IVICA ZUBAC 20+PTS+REB\n\n📊CUOTA 2.00\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-02T00:40",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11295.jpg"
+  },
+  {
+   "id": "-1002685171001/11296",
+   "fecha": "2026-12-02T00:32",
+   "texto": "➡️LEBRON JAMES 30+PTS+AST+REB\n\n➡️EDGECOMBE 8+AST+REB\n\n📊CUOTA 2.05\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-02T00:40",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11296.jpg"
+  },
+  {
+   "id": "-1002685171001/11297",
+   "fecha": "2026-12-02T00:33",
+   "texto": "REVISEN EL THREADS!",
+   "foto": false,
+   "visto": "2026-12-02T00:40"
   }
  ]
 }
