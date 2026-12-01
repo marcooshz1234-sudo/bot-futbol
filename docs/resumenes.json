@@ -4379,14 +4379,14 @@
   },
   "2026-12-01": {
     "dia": "2026-12-01",
-    "total": 5,
+    "total": 6,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 5,
+      "pendiente": 6,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -4418,13 +4418,19 @@
         "titulo": "🤑💸 LA LOCURA DE x351 🤑💸",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-01-loca-th-0400-x100",
+        "titulo": "🤑💸 COMBI POR 102 🤑💸",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 22
+      "total": 24
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 COPA DEL REY - GANADORES · pendiente\n⏳ 🎰 COMBI POR 118 🎰 · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA DE x53,12 💰🚀 · 53,12 · pendiente\n⏳ 🤑💸 LA LOCURA DE x351 🤑💸 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 COPA DEL REY - GANADORES · pendiente\n⏳ 🎰 COMBI POR 118 🎰 · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA DE x53,12 💰🚀 · 53,12 · pendiente\n⏳ 🤑💸 LA LOCURA DE x351 🤑💸 · pendiente\n⏳ 🤑💸 COMBI POR 102 🤑💸 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
   }
 }
