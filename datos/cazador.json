@@ -77,6 +77,17 @@
    "justa": 1.99,
    "ev": 0.053,
    "fuente": "Pinnacle",
+   "edad_h": 0.3
+  },
+  {
+   "local": "Inter",
+   "visitante": "Genoa",
+   "inicio": "2026-12-01T21:00",
+   "texto": "Ambos marcan en Inter–Genoa",
+   "cuota": 2.2,
+   "justa": 2.18,
+   "ev": 0.009,
+   "fuente": "Pinnacle",
    "edad_h": 0.0
   },
   {
@@ -88,7 +99,7 @@
    "justa": 1.5,
    "ev": 0.0,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Ponferradina",
@@ -99,7 +110,7 @@
    "justa": 1.93,
    "ev": -0.009,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Antequera",
@@ -110,7 +121,7 @@
    "justa": 2.07,
    "ev": -0.011,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Extremadura 1924",
@@ -121,7 +132,7 @@
    "justa": 1.75,
    "ev": -0.013,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Europa Fc",
@@ -132,7 +143,7 @@
    "justa": 1.64,
    "ev": -0.013,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Willem II",
@@ -143,11 +154,11 @@
    "justa": 1.82,
    "ev": -0.014,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-01T15:31",
+  "hora": "2026-12-01T15:52",
   "revisadas": 0,
   "mejor": null
  },
