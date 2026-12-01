@@ -21675,12 +21675,12 @@
       "1570561|Results/Both Teams Score|Away/Yes"
     ],
     "cuotas": [
-      1.53,
       1.4,
+      1.4,
+      1.36,
       1.44,
       1.5,
-      1.5,
-      2.4
+      2.3
     ],
     "origen": "threads_locas",
     "cuota_bet365": 5.42,
@@ -21700,6 +21700,6 @@
     },
     "cuota_total": 5.42,
     "cuota_calculada": true,
-    "cuotas_revisadas": "2026-12-01T22:04"
+    "cuotas_revisadas": "2026-12-01T22:57"
   }
 ]
