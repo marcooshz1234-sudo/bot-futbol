@@ -20123,7 +20123,7 @@
   {
     "id": "2026-12-01-combi-multi",
     "fecha": "2026-12-01T14:30",
-    "texto": "🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x23,21! 🍀\n🍿 Para darle emoción al día, con calma en el stake\n\n🇪🇸 Gana el Racing Santander\n🇪🇸 Antequera marca\n🇪🇸 Huesca marca\n🇩🇪 Bayern München ve más de 0,5 tarjetas\n🇪🇸 Athletic Club marca 2 o más\n🇪🇸 Europa Fc marca\n🇪🇸 Alaves marca 2 o más\n🇪🇸 Ambos marcan en FC Cartagena–Elche",
+    "texto": "🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x24,12! 🍀\n🍿 Para darle emoción al día, con calma en el stake\n\n🇪🇸 Gana el Racing Santander\n🇪🇸 Antequera marca\n🇪🇸 Huesca marca\n🇩🇪 Bayern München ve más de 0,5 tarjetas\n🇪🇸 Athletic Club marca 2 o más\n🇪🇸 Europa Fc marca\n🇪🇸 Alaves marca 2 o más\n🇪🇸 Ambos marcan en FC Cartagena–Elche",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -20139,15 +20139,16 @@
     ],
     "cuotas": [
       1.4,
-      1.44,
-      1.44,
-      1.8,
       1.4,
       1.44,
+      1.8,
       1.44,
-      1.53
+      1.5,
+      1.4,
+      1.57
     ],
-    "solo_redes": true
+    "solo_redes": true,
+    "cuotas_revisadas": "2026-12-01T13:03"
   },
   {
     "id": "2026-12-01-pick-seguro-5",

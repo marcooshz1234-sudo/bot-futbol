@@ -69,17 +69,6 @@
  },
  "top": [
   {
-   "local": "Antequera",
-   "visitante": "Levante",
-   "inicio": "2026-12-01T19:00",
-   "texto": "Antequera o empate",
-   "cuota": 2.15,
-   "justa": 2.1,
-   "ev": 0.025,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
-  },
-  {
    "local": "Europa Fc",
    "visitante": "Rayo Vallecano",
    "inicio": "2026-12-01T21:00",
@@ -88,7 +77,7 @@
    "justa": 1.75,
    "ev": -0.002,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Ponferradina",
@@ -110,33 +99,11 @@
    "justa": 1.83,
    "ev": -0.015,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
-  },
-  {
-   "local": "Gimnástica Torrelavega",
-   "visitante": "Alaves",
-   "inicio": "2026-12-01T21:00",
-   "texto": "Ambos marcan en Gimnástica Torrelavega–Alaves",
-   "cuota": 1.95,
-   "justa": 1.98,
-   "ev": -0.015,
-   "fuente": "las otras casas",
    "edad_h": 0.0
-  },
-  {
-   "local": "Europa Fc",
-   "visitante": "Rayo Vallecano",
-   "inicio": "2026-12-01T21:00",
-   "texto": "Rayo Vallecano marca 2 o más",
-   "cuota": 1.62,
-   "justa": 1.65,
-   "ev": -0.017,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
   }
  ],
  "ultima": {
-  "hora": "2026-12-01T12:35",
+  "hora": "2026-12-01T13:04",
   "revisadas": 0,
   "mejor": null
  },
