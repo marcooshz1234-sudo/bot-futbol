@@ -11784,28 +11784,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16566",
-   "fecha": "2026-11-22T23:30",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-22T23:32",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16566.jpg"
-  },
-  {
-   "id": "-1001393609245/16568",
-   "fecha": "2026-11-22T23:42",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-22T23:45"
-  },
-  {
-   "id": "-1001393609245/16569",
-   "fecha": "2026-11-23T00:15",
-   "texto": "ÚLTIMOS MINUTOS PARA ENTRAR 🔒",
-   "foto": false,
-   "visto": "2026-11-23T00:19"
-  },
-  {
    "id": "-1001393609245/16571",
    "fecha": "2026-11-23T03:50",
    "texto": "",
@@ -13271,6 +13249,28 @@
    "foto": true,
    "visto": "2026-12-01T20:58",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16769.jpg"
+  },
+  {
+   "id": "-1001393609245/16771",
+   "fecha": "2026-12-01T20:59",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-01T21:11",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16771.jpg"
+  },
+  {
+   "id": "-1001393609245/16773",
+   "fecha": "2026-12-01T21:02",
+   "texto": "FC BARCELONA VS ATLETICO 🇪🇸🇪🇸",
+   "foto": false,
+   "visto": "2026-12-01T21:11"
+  },
+  {
+   "id": "-1001393609245/16772",
+   "fecha": "2026-12-01T21:02",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-01T21:11"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [

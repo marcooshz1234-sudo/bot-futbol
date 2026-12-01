@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-01",
- "generado": "2026-12-01T20:38+01:00",
+ "generado": "2026-12-01T21:11+01:00",
  "rango": [
   "2026-12-01",
   "2026-12-04"
@@ -355,19 +355,9 @@
      "lado": "V",
      "partido": "Liverpool–Sunderland",
      "hora": "2026-12-02T20:30"
-    },
-    {
-     "sel": "1557493|Total - Away|Over 0.5",
-     "texto": "Sunderland marca",
-     "cuota": 1.73,
-     "p": 0.718,
-     "dato": "marca 1,1 por partido y el rival encaja 1,2",
-     "nota": 0.7935491363269706,
-     "partido": "Liverpool–Sunderland",
-     "hora": "2026-12-02T20:30"
     }
    ],
-   "cuota": 6.55
+   "cuota": 3.79
   },
   {
    "equipo": "Chelsea",
