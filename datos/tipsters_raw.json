@@ -17747,14 +17747,6 @@
  ],
  "ENZO TIPSTER🇦🇷": [
   {
-   "id": "-1002819019921/6796",
-   "fecha": "2026-11-20T00:01",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-20T00:05",
-   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__6796.jpg"
-  },
-  {
    "id": "-1002819019921/6799",
    "fecha": "2026-11-20T01:10",
    "texto": "",
@@ -19239,6 +19231,13 @@
    "texto": "✅",
    "foto": false,
    "visto": "2026-12-01T23:03"
+  },
+  {
+   "id": "-1002819019921/7002",
+   "fecha": "2026-12-01T23:03",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-01T23:13"
   }
  ],
  "Rayan Stakes Daily": [
@@ -21894,20 +21893,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196609",
-   "fecha": "2026-11-27T00:49",
-   "texto": "Vamos a lo bueno. Vamos con los rebotes de Ndongo 😁🏀🇺🇸",
-   "foto": false,
-   "visto": "2026-11-27T01:03"
-  },
-  {
-   "id": "-1001233274610/196611",
-   "fecha": "2026-11-27T01:33",
-   "texto": "Primeros 10 minutos y tenemos ya 5 rebotes. De momento va perfecto 😁💯",
-   "foto": false,
-   "visto": "2026-11-27T01:35"
-  },
-  {
    "id": "-1001233274610/196610",
    "fecha": "2026-11-27T01:33",
    "texto": "",
@@ -23380,6 +23365,21 @@
    "texto": "Llevo todo el dia ocupado con esto. Entrad todos que cuesta solo 5 euros 👀",
    "foto": false,
    "visto": "2026-12-01T22:40"
+  },
+  {
+   "id": "-1001233274610/196814",
+   "fecha": "2026-12-01T23:07",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-01T23:13",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196814.jpg"
+  },
+  {
+   "id": "-1001233274610/196815",
+   "fecha": "2026-12-01T23:08",
+   "texto": "¡LA CUOTA ES SUPERIOR 1.85! 📊\n\nTenéis 30 minutos para poder acceder 💯\n\nhttps://store.kunfupay.com/cobrich/KWd6hpN2",
+   "foto": false,
+   "visto": "2026-12-01T23:13"
   }
  ],
  "Pick Maestro": [

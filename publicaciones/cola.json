@@ -3853,5 +3853,28 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-01-rojo-auto-2026-12-01-pick-seguro-4",
+    "fecha": "2026-12-01T23:13",
+    "texto": "Hoy no ha podido ser ❌\n\n❌ Leif Davis: 1+ tiros (Coventry – Ipswich 2–0)\n\nAquí se marcan también los fallos. Mañana volvemos con todo 💪",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "rojo",
+    "rojo_de": "2026-12-01-pick-seguro-4",
+    "requiere_ok": true,
+    "sin_instagram": true
+  },
+  {
+    "id": "2026-12-01-verde-auto-2026-12-01-pick-seguro-3",
+    "fecha": "2026-12-01T23:13",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Genoa: más de 6,5 remates\n\n📈 Cuota @1,67\n\nSeguimos sumando 📈",
+    "foto": "publicaciones/media/2026-12-01-verde-auto-2026-12-01-pick-seguro-3.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-01-pick-seguro-3"
   }
 ]
