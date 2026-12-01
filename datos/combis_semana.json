@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-01",
- "generado": "2026-12-01T22:47+01:00",
+ "generado": "2026-12-01T23:20+01:00",
  "rango": [
   "2026-12-01",
   "2026-12-04"
@@ -1946,14 +1946,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
-     "sel": "1557492|Home Player Shots|Mohamed Belloumi - 2",
-     "texto": "Mohamed Belloumi: 2+ remates",
-     "cuota": 1.4,
+     "sel": "1557492|Away Player Shots|Dan Ndoye - 2",
+     "texto": "Dan Ndoye: 2+ remates",
+     "cuota": 1.53,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,40 por 90' (2-1-2-2-4-2)",
-     "nota": 0.84,
-     "equipo": "Hull City",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 3,72 por 90' (0-3-3-5-3-4)",
+     "nota": 0.9060000000000001,
+     "equipo": "Nottingham Forest",
+     "lado": "V",
      "partido": "Hull City–Nottingham Forest",
      "hora": "2026-12-02T20:30",
      "liga": "Premier League",
@@ -2034,7 +2034,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 328.1,
+   "cuota": 358.57,
    "prob": 0.05
   }
  ],

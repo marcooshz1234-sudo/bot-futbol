@@ -17660,6 +17660,12 @@
    },
    {
     "equipo": 541,
+    "jugador": "I. Konate",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 541,
     "jugador": "Rodrygo",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
@@ -18203,7 +18209,7 @@
    }
   ]
  },
- "ultima": "2026-12-01T22:45:43.178107+01:00",
+ "ultima": "2026-12-01T23:19:47.680356+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
