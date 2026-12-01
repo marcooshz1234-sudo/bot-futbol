@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01 10:53",
+ "actualizado": "2026-12-01 11:04",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,9 +58,9 @@
  "total_hoy": 8,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "11:00",
+  "hora": "12:30",
   "dia": "2026-12-01",
-  "titulo": "Reto escalera · día 1/7"
+  "titulo": "Vamos con otro pick"
  },
  "ayer": {
   "aciertos": 3,
@@ -312,18 +312,18 @@
   }
  },
  "tipos_instagram": {
+  "Escalera (reel)": {
+   "posts": 5,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
    "posts": 42,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Combi de partido (reel)": {
-   "posts": 8,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Escalera (reel)": {
-   "posts": 4,
+   "posts": 7,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
