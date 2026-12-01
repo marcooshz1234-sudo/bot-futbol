@@ -11783,13 +11783,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16559",
-   "fecha": "2026-11-22T18:22",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-22T18:28"
-  },
-  {
    "id": "-1001393609245/16561",
    "fecha": "2026-11-22T22:18",
    "texto": "",
@@ -13270,6 +13263,13 @@
    "foto": true,
    "visto": "2026-12-01T18:34",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16763.jpg"
+  },
+  {
+   "id": "-1001393609245/16765",
+   "fecha": "2026-12-01T18:48",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-01T18:57"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -17754,44 +17754,6 @@
  ],
  "ENZO TIPSTER🇦🇷": [
   {
-   "id": "-1002819019921/6786",
-   "fecha": "2026-11-17T22:55",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-17T23:04",
-   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__6786.jpg"
-  },
-  {
-   "id": "-1002819019921/6789",
-   "fecha": "2026-11-17T22:56",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-17T23:04",
-   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__6789.jpg"
-  },
-  {
-   "id": "-1002819019921/6788",
-   "fecha": "2026-11-17T22:56",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-17T23:04",
-   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__6788.jpg"
-  },
-  {
-   "id": "-1002819019921/6787",
-   "fecha": "2026-11-17T22:56",
-   "texto": "✅",
-   "foto": false,
-   "visto": "2026-11-17T23:04"
-  },
-  {
-   "id": "-1002819019921/6790",
-   "fecha": "2026-11-19T20:37",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-19T20:54"
-  },
-  {
    "id": "-1002819019921/6792",
    "fecha": "2026-11-19T20:38",
    "texto": "",
@@ -19246,6 +19208,43 @@
    "texto": "¡El Requisito fundamental para entrar a los VIP´s! Durante el mes de Noiviembre utilizamos Melbet como nuestra casa principal y todos pudieron acceder a los stakazos VIP y grupos totalmente gratis. Es mi casa favorita para Argentina, ya que tiene mejores cuotas. Dando click a este enlace ingresas al link oficial, si usas el código TIPSTER2026 recibís un bono de bienvenida junto a tu primer depósito.",
    "foto": false,
    "visto": "2026-12-01T17:17"
+  },
+  {
+   "id": "-1002819019921/6993",
+   "fecha": "2026-12-01T18:49",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-01T18:57",
+   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__6993.jpg"
+  },
+  {
+   "id": "-1002819019921/6992",
+   "fecha": "2026-12-01T18:49",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-01T18:57",
+   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__6992.jpg"
+  },
+  {
+   "id": "-1002819019921/6994",
+   "fecha": "2026-12-01T18:50",
+   "texto": "🏀NBA | 🏀Cavaliers vs Pacers🏀\n\n🎯 GANA CLEVELAND CAVALIERS\n\n📊 CUOTA 1.62💰 STAKE 1\n\n🫡Apuesta Realizada en Melbet . ⚽️Haz click en este enlace para registrarte y conseguir un bono.\n\n📊COD PROMOCIONAL: TIPSTER2026",
+   "foto": false,
+   "visto": "2026-12-01T18:57"
+  },
+  {
+   "id": "-1002819019921/6995",
+   "fecha": "2026-12-01T18:52",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-01T18:57"
+  },
+  {
+   "id": "-1002819019921/6996",
+   "fecha": "2026-12-01T18:56",
+   "texto": "NBA - CAVALIERS VS PACERS",
+   "foto": false,
+   "visto": "2026-12-01T18:57"
   }
  ],
  "Rayan Stakes Daily": [
