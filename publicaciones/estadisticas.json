@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01 14:57",
+ "actualizado": "2026-12-01 15:08",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 574,
-   "hoy": 5,
+   "seguidores": 575,
+   "hoy": 6,
    "serie": [
     527,
     539,
@@ -50,17 +50,17 @@
     556,
     562,
     569,
-    574
+    575
    ]
   }
  },
- "total": 5065,
- "total_hoy": 6,
+ "total": 5066,
+ "total_hoy": 7,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "15:00",
+  "hora": "16:00",
   "dia": "2026-12-01",
-  "titulo": "Vamos con el pick de hoy familia"
+  "titulo": "Y para los valientes, la loca del mart"
  },
  "ayer": {
   "aciertos": 3,
@@ -308,7 +308,7 @@
    "instagram": 59,
    "threads": 4431,
    "facebook": 1,
-   "telegram": 574
+   "telegram": 575
   }
  },
  "tipos_instagram": {

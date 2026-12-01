@@ -77,7 +77,7 @@
    "justa": 1.75,
    "ev": -0.002,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Ponferradina",
@@ -88,7 +88,7 @@
    "justa": 1.93,
    "ev": -0.009,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Willem II",
@@ -99,11 +99,22 @@
    "justa": 1.82,
    "ev": -0.014,
    "fuente": "Pinnacle",
+   "edad_h": 0.3
+  },
+  {
+   "local": "Gimnástica Torrelavega",
+   "visitante": "Alaves",
+   "inicio": "2026-12-01T21:00",
+   "texto": "Ambos marcan en Gimnástica Torrelavega–Alaves",
+   "cuota": 1.95,
+   "justa": 1.98,
+   "ev": -0.015,
+   "fuente": "las otras casas",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-01T14:47",
+  "hora": "2026-12-01T15:08",
   "revisadas": 0,
   "mejor": null
  },
