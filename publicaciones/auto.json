@@ -20028,10 +20028,10 @@
       "1639884|Corners 1x2|Away"
     ],
     "cuotas": [
-      8.0,
-      3.5,
+      6.0,
+      3.75,
       4.0,
-      6.5
+      6.0
     ],
     "solo_en": [
       "threads"
@@ -20042,7 +20042,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-01T08:32"
   },
   {
     "id": "2026-12-01-pick-seguro",
