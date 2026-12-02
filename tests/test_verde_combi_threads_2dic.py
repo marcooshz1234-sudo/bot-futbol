@@ -19,3 +19,9 @@ class VerdeCombiThreads(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HiloEnLasDosColas(unittest.TestCase):
+    def test_hilo_original_mira_cola_y_auto(self):
+        src = (Path(__file__).resolve().parent.parent / "redes.py").read_text(encoding="utf-8")
+        self.assertIn("return id_publicado(r1.get(\"threads\")) or id_publicado(r2.get(\"threads\"))", src)

@@ -333,8 +333,11 @@ def hilo_original(p):
         meta = _json.loads((base / "enviados_redes.json").read_text(encoding="utf-8"))
     except Exception:
         return None
-    r = next((x.get("redes") for x in cola if x["id"] == orig), None) or (meta.get(orig) or {}).get("redes") or {}
-    return id_publicado(r.get("threads"))
+    # 03/12: el partidazo Newcastle–United estaba en cola.json (sin el id de Threads) y en auto.json (con él): se miran
+    # los dos, no solo el primero que aparece; si no, su verde no encontraba el hilo y no salía en Threads
+    r1 = next((x.get("redes") for x in cola if x["id"] == orig), None) or {}
+    r2 = (meta.get(orig) or {}).get("redes") or {}
+    return id_publicado(r1.get("threads")) or id_publicado(r2.get("threads"))
 
 
 def id_publicado(v):
