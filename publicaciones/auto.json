@@ -20951,13 +20951,13 @@
       "1557495|Away Player Shots|Bruno Fernandes - 3"
     ],
     "cuotas": [
-      2.75,
+      3.0,
       2.62,
       2.62,
-      2.2,
-      2.2,
+      2.1,
       2.25,
-      1.91
+      2.25,
+      1.67
     ],
     "solo_en": [
       "threads"
@@ -20968,7 +20968,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-02T12:32"
   },
   {
     "id": "2026-12-02-pick-seguro-5",

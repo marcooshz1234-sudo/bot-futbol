@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 12:22",
+ "actualizado": "2026-12-02 12:34",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 574,
-   "hoy": 0,
+   "seguidores": 575,
+   "hoy": 1,
    "serie": [
     539,
     553,
@@ -50,17 +50,17 @@
     562,
     569,
     574,
-    574
+    575
    ]
   }
  },
- "total": 5080,
- "total_hoy": 6,
+ "total": 5081,
+ "total_hoy": 7,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:30",
+  "hora": "13:30",
   "dia": "2026-12-02",
-  "titulo": "Pick que nos gusta mucho para hoy"
+  "titulo": "Pick de hoy, con datos detrás"
  },
  "ayer": {
   "aciertos": 1,
@@ -314,7 +314,7 @@
    "instagram": 59,
    "threads": 4446,
    "facebook": 1,
-   "telegram": 574
+   "telegram": 575
   }
  },
  "tipos_instagram": {
