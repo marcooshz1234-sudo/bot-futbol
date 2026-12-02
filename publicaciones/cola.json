@@ -4278,7 +4278,14 @@
     "solo_redes": true,
     "nota": "02/12 23:55 Marcos: «cuando acertemos una combi también tiene que salir en Threads»",
     "requiere_ok": true,
-    "aviso": "💚 ¡VERDE! Te lo paso porque lleva varias patas del mismo partido y su cuota no está confirmada. Sale cuando le des a Publicar."
+    "aviso": "💚 ¡VERDE! Te lo paso porque lleva varias patas del mismo partido y su cuota no está confirmada. Sale cuando le des a Publicar.",
+    "redes": {
+      "instagram_reel": null,
+      "threads": "18577232251072346",
+      "instagram": "18026422901946710",
+      "instagram_story": "18398605678165923",
+      "threads_enlace": "18406173622200006"
+    }
   },
   {
     "id": "2026-12-02-verde-auto-2026-12-02-escalera",
@@ -4384,6 +4391,13 @@
       "telegram"
     ],
     "enviado": "2026-12-02T23:49",
-    "mensaje_id": 725
+    "mensaje_id": 725,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
