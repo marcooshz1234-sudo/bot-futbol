@@ -1275,13 +1275,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47506",
-   "fecha": "2026-11-25T22:56",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-25T23:02"
-  },
-  {
    "id": "-1001468963672/47509",
    "fecha": "2026-11-26T09:00",
    "texto": "",
@@ -2753,6 +2746,13 @@
    "foto": true,
    "visto": "2026-12-02T19:04",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47714.jpg"
+  },
+  {
+   "id": "-1001468963672/47716",
+   "fecha": "2026-12-02T22:53",
+   "texto": "✅ ¡VERDE STAKE 10! \nMenudo comienzo de mes.",
+   "foto": false,
+   "visto": "2026-12-02T22:54"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -10321,14 +10321,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/44990",
-   "fecha": "2026-11-15T10:43",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-15T11:03",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_44990.jpg"
-  },
-  {
    "id": "-1001299202120/44989",
    "fecha": "2026-11-15T10:43",
    "texto": "",
@@ -11815,17 +11807,17 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-02T21:47"
+  },
+  {
+   "id": "-1001299202120/45207",
+   "fecha": "2026-12-02T22:48",
+   "texto": "MUY MAL EL CELTA HOY\nAMBIENTAZO EN VILAGARCÍA \n\nNO HUBO SUERTE EN COPA\nVeníamos on fire 🔥 A por el finde",
+   "foto": true,
+   "visto": "2026-12-02T22:54",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45207.jpg"
   }
  ],
  "PABLO ANALISTA": [
-  {
-   "id": "-1001393609245/16589",
-   "fecha": "2026-11-23T23:03",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-23T23:05",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16589.jpg"
-  },
   {
    "id": "-1001393609245/16591",
    "fecha": "2026-11-23T23:04",
@@ -13304,6 +13296,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-02T20:55"
+  },
+  {
+   "id": "-1001393609245/16794",
+   "fecha": "2026-12-02T22:54",
+   "texto": "✅🇪🇸✅🇪🇸✅🇪🇸✅🇪🇸✅🇪🇸✅",
+   "foto": false,
+   "visto": "2026-12-02T22:54"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
