@@ -1,9 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-17-loca-th-1430-x500|1528998|Total - Away|Over 1.5|S. Nanasi",
-  "clave|2026-11-17-loca-th-1600-x500|1528992|Home Player Shots|Sorba Thomas - 2|E. Ampadu",
-  "clave|2026-11-17-loca-th-1600-x500|1528994|To Win Either Half|Away|Khvicha Kvaratskhelia",
-  "clave|2026-11-17-loca-th-1830-tiros|1528992|Away Player Shots|Pedro Neto - 2|João Félix",
   "clave|2026-11-17-loca-th-1830-tiros|1528992|Away Player Shots|Rafael Leao - 3|João Félix",
   "clave|2026-11-17-loca-th-1830-tiros|1528992|Away Player Shots|Rodrigo Mora - 3|João Félix",
   "clave|2026-11-17-loca-th-1830-tiros|1528992|Home Player Shots|Harry Wilson - 2|E. Ampadu",
@@ -486,6 +482,10 @@
   "clave|2026-12-01-loca-th-noche-2300-x100|1651656|To Win Either Half|Home|Víctor Valverde",
   "clave|2026-12-01-pick-seguro-3|1639884|Away Player Shots Total|Over 6.5|Junior Messias",
   "clave|2026-12-01-pick-seguro-5|1651672|Total - Away|Over 1.5|Nico Williams",
+  "clave|2026-12-02-loca-th-1400-x500|1570561|To Win Either Half|Home|O. Óskarsson",
+  "clave|2026-12-02-loca-th-1400-x500|1570561|Total - Home|Over 1.5|O. Óskarsson",
+  "clave|2026-12-02-pick-seguro-4|1570561|Home Player Shots|Goncalo Guedes - 2|O. Óskarsson",
+  "clave|2026-12-02-pick-seguro|1570561|Total - Home|Over 0.5|O. Óskarsson",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -2692,10 +2692,150 @@
    }
   },
   "1570561": {
-   "hora": "2026-12-02T18:22:53.227712+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-02T18:33:43.659351+01:00",
+   "xi": [
+    "Álex Remiro",
+    "Héctor Fort",
+    "Jon Martín",
+    "M. Sarr",
+    "Aihen Muñoz",
+    "Beñat Turrientes",
+    "Carlos Soler",
+    "Pablo Marín",
+    "L. Sučić",
+    "J. Ochieng",
+    "Mikel Oyarzabal",
+    "T. Courtois",
+    "F. Valverde",
+    "A. Rüdiger",
+    "D. Huijsen",
+    "Marc Cucurella",
+    "A. Tchouaméni",
+    "E. Camavinga",
+    "Y. Diomande",
+    "A. Güler",
+    "Vinícius Júnior",
+    "Kylian Mbappé"
+   ],
+   "banquillo": [
+    "Dani Díaz",
+    "Gorka Carrera",
+    "Gonçalo Guedes",
+    "Jon Gorrotxategi",
+    "Sergio Gómez",
+    "T. Kubo",
+    "A. Lebarbier",
+    "Unai Marrero",
+    "Jon Pacheco",
+    "A. Zakharyan",
+    "Zubeldia",
+    "Luken Beitia",
+    "Carlos Espí",
+    "Brahim Díaz",
+    "T. Alexander-Arnold",
+    "D. Dumfries",
+    "Álvaro Fernández",
+    "A. Lunin",
+    "F. Mendy",
+    "Sergio Mestre",
+    "Éder Militão",
+    "Bernardo Silva",
+    "Thiago Pitarch"
+   ],
+   "equipos": {
+    "548": [
+     {
+      "n": "Álex Remiro",
+      "pos": "G"
+     },
+     {
+      "n": "Héctor Fort",
+      "pos": "D"
+     },
+     {
+      "n": "Jon Martín",
+      "pos": "D"
+     },
+     {
+      "n": "M. Sarr",
+      "pos": "D"
+     },
+     {
+      "n": "Aihen Muñoz",
+      "pos": "D"
+     },
+     {
+      "n": "Beñat Turrientes",
+      "pos": "M"
+     },
+     {
+      "n": "Carlos Soler",
+      "pos": "M"
+     },
+     {
+      "n": "Pablo Marín",
+      "pos": "M"
+     },
+     {
+      "n": "L. Sučić",
+      "pos": "M"
+     },
+     {
+      "n": "J. Ochieng",
+      "pos": "M"
+     },
+     {
+      "n": "Mikel Oyarzabal",
+      "pos": "F"
+     }
+    ],
+    "541": [
+     {
+      "n": "T. Courtois",
+      "pos": "G"
+     },
+     {
+      "n": "F. Valverde",
+      "pos": "D"
+     },
+     {
+      "n": "A. Rüdiger",
+      "pos": "D"
+     },
+     {
+      "n": "D. Huijsen",
+      "pos": "D"
+     },
+     {
+      "n": "Marc Cucurella",
+      "pos": "D"
+     },
+     {
+      "n": "A. Tchouaméni",
+      "pos": "M"
+     },
+     {
+      "n": "E. Camavinga",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Diomande",
+      "pos": "M"
+     },
+     {
+      "n": "A. Güler",
+      "pos": "M"
+     },
+     {
+      "n": "Vinícius Júnior",
+      "pos": "M"
+     },
+     {
+      "n": "Kylian Mbappé",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }

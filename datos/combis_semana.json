@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-02",
- "generado": "2026-12-02T18:04+01:00",
+ "generado": "2026-12-02T18:36+01:00",
  "rango": [
   "2026-12-02",
   "2026-12-05"
@@ -116,18 +116,6 @@
    "liga": "Copa del Rey",
    "patas": [
     {
-     "sel": "1651674|Total - Home|Over 0.5",
-     "texto": "Portugalete marca",
-     "cuota": 1.67,
-     "p": 0.749,
-     "dato": "marca 0,0 por partido y el rival encaja 1,4",
-     "nota": 0.840803956631894,
-     "partido": "Portugalete–Deportivo La Coruna",
-     "hora": "2026-12-02T19:00",
-     "logo_l": "https://media.api-sports.io/football/teams/9408.png",
-     "logo_v": "https://media.api-sports.io/football/teams/544.png"
-    },
-    {
      "sel": "1651667|Goals Over/Under|Over 1.5",
      "texto": "Más de 1,5 goles",
      "cuota": 1.4,
@@ -200,8 +188,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     }
    ],
-   "cuota": 21.01,
-   "media": 0.8950563556721166,
+   "cuota": 12.58,
+   "media": 0.9040984221788203,
    "dia": "2026-12-02"
   },
   {
@@ -312,48 +300,6 @@
   }
  ],
  "equipos": [
-  {
-   "equipo": "Real Madrid",
-   "liga": "LaLiga",
-   "partido": "Real Sociedad–Real Madrid",
-   "hora": "2026-12-02T19:00",
-   "logo": "https://media.api-sports.io/football/teams/541.png",
-   "patas": [
-    {
-     "sel": "1570561|Player Fouls Committed|Dean Huijsen - 1",
-     "texto": "Dean Huijsen: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
-     "nota": 0.9060000000000001,
-     "equipo": "Real Madrid",
-     "lado": "V",
-     "partido": "Real Sociedad–Real Madrid",
-     "hora": "2026-12-02T19:00"
-    },
-    {
-     "sel": "1570561|Match Winner|Away",
-     "texto": "Gana Real Madrid",
-     "cuota": 1.4,
-     "p": 0.759,
-     "dato": "Real Madrid: VVVVV en sus últimos 5",
-     "nota": 0.7703313577896458,
-     "partido": "Real Sociedad–Real Madrid",
-     "hora": "2026-12-02T19:00"
-    },
-    {
-     "sel": "1570561|Away Team Total Cards|Over 1.5",
-     "texto": "Real Madrid ve más de 1,5 tarjetas",
-     "cuota": 1.53,
-     "p": 0.692,
-     "dato": "Real Madrid ve 1,9 amarillas por partido",
-     "nota": 0.7146015623102355,
-     "partido": "Real Sociedad–Real Madrid",
-     "hora": "2026-12-02T19:00"
-    }
-   ],
-   "cuota": 3.28
-  },
   {
    "equipo": "Atletico Madrid",
    "liga": "LaLiga",
@@ -1667,19 +1613,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1651674|Total - Home|Over 0.5",
-     "texto": "Portugalete marca",
-     "cuota": 1.67,
-     "p": 0.749,
-     "dato": "marca 0,0 por partido y el rival encaja 1,4",
-     "nota": 0.840803956631894,
-     "partido": "Portugalete–Deportivo La Coruna",
-     "hora": "2026-12-02T19:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/9408.png",
-     "logo_v": "https://media.api-sports.io/football/teams/544.png"
-    },
-    {
      "sel": "1651667|Goals Over/Under|Over 1.5",
      "texto": "Más de 1,5 goles",
      "cuota": 1.4,
@@ -1717,6 +1650,19 @@
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/9418.png",
      "logo_v": "https://media.api-sports.io/football/teams/720.png"
+    },
+    {
+     "sel": "1651657|Total - Away|Over 0.5",
+     "texto": "Granada CF marca",
+     "cuota": 1.4,
+     "p": 0.741,
+     "dato": "marca 1,7 por partido y el rival encaja 0,8",
+     "nota": 0.7395323124845958,
+     "partido": "Almeria–Granada CF",
+     "hora": "2026-12-02T20:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/723.png",
+     "logo_v": "https://media.api-sports.io/football/teams/715.png"
     },
     {
      "sel": "1557492|Player Fouls Committed|Nikola Milenkovic - 1",
@@ -1863,26 +1809,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 397.14,
-   "prob": 0.071
+   "cuota": 332.93,
+   "prob": 0.07
   },
   {
    "patas": [
-    {
-     "sel": "1570561|Player Fouls Committed|Dean Huijsen - 1",
-     "texto": "Dean Huijsen: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
-     "nota": 0.9060000000000001,
-     "equipo": "Real Madrid",
-     "lado": "V",
-     "partido": "Real Sociedad–Real Madrid",
-     "hora": "2026-12-02T19:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/548.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png"
-    },
     {
      "sel": "1651667|Goals Over/Under|Over 1.5",
      "texto": "Más de 1,5 goles",
@@ -1998,9 +1929,24 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/35.png",
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
+    },
+    {
+     "sel": "1570555|Player Fouls Committed|Marc Pubill - 1",
+     "texto": "Marc Pubill: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (0-1-1-1-2-1)",
+     "nota": 0.864,
+     "equipo": "Atletico Madrid",
+     "lado": "V",
+     "partido": "Barcelona–Atletico Madrid",
+     "hora": "2026-12-02T21:30",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/529.png",
+     "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 39.17,
+   "cuota": 36.86,
    "prob": 0.235,
    "clave": "dia-2026-12-02-a",
    "titulo": "📅 La del miércoles · A",
@@ -2135,22 +2081,22 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
-     "sel": "1570555|Player Fouls Committed|Marc Pubill - 1",
-     "texto": "Marc Pubill: comete 1+ falta",
-     "cuota": 1.44,
+     "sel": "1557489|Home Player Shots|Mikkel Damsgaard - 1",
+     "texto": "Mikkel Damsgaard: 1+ remate",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (0-1-1-1-2-1)",
-     "nota": 0.864,
-     "equipo": "Atletico Madrid",
-     "lado": "V",
-     "partido": "Barcelona–Atletico Madrid",
-     "hora": "2026-12-02T21:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/530.png"
+     "dato": "cumple 5/6 siendo titular · 1,45 por 90' (2-0-1-2-1-2)",
+     "nota": 0.84,
+     "equipo": "Brentford",
+     "lado": "L",
+     "partido": "Brentford–Arsenal",
+     "hora": "2026-12-02T21:15",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/55.png",
+     "logo_v": "https://media.api-sports.io/football/teams/42.png"
     }
    ],
-   "cuota": 39.68,
+   "cuota": 38.58,
    "prob": 0.095,
    "clave": "dia-2026-12-02-b",
    "titulo": "📅 La del miércoles · B",
@@ -2159,18 +2105,6 @@
   },
   {
    "patas": [
-    {
-     "sel": "1570561|Results/Both Teams Score|Away/Yes",
-     "texto": "Gana Real Madrid y ambos marcan",
-     "cuota": 2.3,
-     "p": 0.35,
-     "dato": "Real Madrid: VVVVV en sus últimos 5 · se esperan 1,3-1,9 goles",
-     "partido": "Real Sociedad–Real Madrid",
-     "hora": "2026-12-02T19:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/548.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png"
-    },
     {
      "sel": "1557490|Results/Both Teams Score|Home/Yes",
      "texto": "Gana Chelsea y ambos marcan",
@@ -2182,6 +2116,18 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/49.png",
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
+    },
+    {
+     "sel": "1651680|Results/Both Teams Score|Away/Yes",
+     "texto": "Gana Villarreal y ambos marcan",
+     "cuota": 2.4,
+     "p": 0.349,
+     "dato": "Villarreal: VVDVV en sus últimos 5 · se esperan 2,8-2,5 goles",
+     "partido": "Sestao River–Villarreal",
+     "hora": "2026-12-02T21:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/9413.png",
+     "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
      "sel": "1570555|Results/Both Teams Score|Home/Yes",
@@ -2196,93 +2142,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 13.92,
+   "cuota": 14.52,
    "prob": 0.051,
    "clave": "tema-2026-12-02-gana_btts",
    "titulo": "⚽🏆 Gana y ambos marcan · miércoles",
    "expl": "El favorito gana y marcan los dos · @10-15",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1570561|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Real Sociedad–Real Madrid)",
-     "cuota": 1.44,
-     "p": 0.651,
-     "dato": "marcan los dos en el 67% y el 67% de sus partidos",
-     "partido": "Real Sociedad–Real Madrid",
-     "hora": "2026-12-02T19:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/548.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png"
-    },
-    {
-     "sel": "1557490|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Chelsea–Crystal Palace)",
-     "cuota": 1.57,
-     "p": 0.609,
-     "dato": "marcan los dos en el 62% y el 44% de sus partidos",
-     "partido": "Chelsea–Crystal Palace",
-     "hora": "2026-12-02T20:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/49.png",
-     "logo_v": "https://media.api-sports.io/football/teams/52.png"
-    },
-    {
-     "sel": "1557494|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Manchester City–Leeds)",
-     "cuota": 1.67,
-     "p": 0.605,
-     "dato": "marcan los dos en el 73% y el 50% de sus partidos",
-     "partido": "Manchester City–Leeds",
-     "hora": "2026-12-02T20:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/63.png"
-    },
-    {
-     "sel": "1651680|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Sestao River–Villarreal)",
-     "cuota": 1.7,
-     "p": 0.701,
-     "dato": "marcan los dos en el 100% y el 67% de sus partidos",
-     "partido": "Sestao River–Villarreal",
-     "hora": "2026-12-02T21:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/9413.png",
-     "logo_v": "https://media.api-sports.io/football/teams/533.png"
-    },
-    {
-     "sel": "1557495|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Newcastle–Manchester United)",
-     "cuota": 1.4,
-     "p": 0.641,
-     "dato": "marcan los dos en el 71% y el 56% de sus partidos",
-     "partido": "Newcastle–Manchester United",
-     "hora": "2026-12-02T21:15",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/34.png",
-     "logo_v": "https://media.api-sports.io/football/teams/33.png"
-    },
-    {
-     "sel": "1570555|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Barcelona–Atletico Madrid)",
-     "cuota": 1.44,
-     "p": 0.65,
-     "dato": "marcan los dos en el 67% y el 50% de sus partidos",
-     "partido": "Barcelona–Atletico Madrid",
-     "hora": "2026-12-02T21:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/530.png"
-    }
-   ],
-   "cuota": 12.94,
-   "prob": 0.07,
-   "clave": "tema-2026-12-02-btts",
-   "titulo": "⚽⚽ Ambos marcan · miércoles",
-   "expl": "Partidos en los que marcan los dos · @10-15",
    "liga": "Varias"
   },
   {
@@ -2291,19 +2155,6 @@
    "expl": "Una pata de cada partido del miércoles 2 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1651674|Total - Home|Over 0.5",
-     "texto": "Portugalete marca",
-     "cuota": 1.67,
-     "p": 0.749,
-     "dato": "marca 0,0 por partido y el rival encaja 1,4",
-     "nota": 0.840803956631894,
-     "partido": "Portugalete–Deportivo La Coruna",
-     "hora": "2026-12-02T19:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/9408.png",
-     "logo_v": "https://media.api-sports.io/football/teams/544.png"
-    },
     {
      "sel": "1651671|Double Chance|Home/Draw",
      "texto": "Mirandes o empate",
@@ -2355,6 +2206,19 @@
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/9418.png",
      "logo_v": "https://media.api-sports.io/football/teams/720.png"
+    },
+    {
+     "sel": "1651678|Corners 1x2|Home",
+     "texto": "Sabadell saca más córners",
+     "cuota": 1.67,
+     "p": 0.728,
+     "dato": "5,3 córners de Sabadell contra 3,0 del rival",
+     "nota": 0.8016557962487826,
+     "partido": "Sabadell–Sporting Gijon",
+     "hora": "2026-12-02T20:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/9593.png",
+     "logo_v": "https://media.api-sports.io/football/teams/731.png"
     },
     {
      "sel": "1557492|Player Fouls Committed|Ola Aina - 1",
@@ -2487,7 +2351,7 @@
     }
    ],
    "cuota": 352.6,
-   "prob": 0.032
+   "prob": 0.031
   },
   {
    "clave": "todo-2026-12-02-3",
@@ -2495,19 +2359,6 @@
    "expl": "Una pata de cada partido del miércoles 2 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1651674|Total - Home|Over 0.5",
-     "texto": "Portugalete marca",
-     "cuota": 1.67,
-     "p": 0.749,
-     "dato": "marca 0,0 por partido y el rival encaja 1,4",
-     "nota": 0.840803956631894,
-     "partido": "Portugalete–Deportivo La Coruna",
-     "hora": "2026-12-02T19:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/9408.png",
-     "logo_v": "https://media.api-sports.io/football/teams/544.png"
-    },
     {
      "sel": "1651671|Double Chance|Home/Draw",
      "texto": "Mirandes o empate",
@@ -2686,10 +2537,23 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/35.png",
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
+    },
+    {
+     "sel": "1557495|Home Team Total Cards|Over 1.5",
+     "texto": "Newcastle ve más de 1,5 tarjetas",
+     "cuota": 1.5,
+     "p": 0.692,
+     "dato": "Newcastle ve 3,0 amarillas por partido",
+     "nota": 0.7102281779279956,
+     "partido": "Newcastle–Manchester United",
+     "hora": "2026-12-02T21:15",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/34.png",
+     "logo_v": "https://media.api-sports.io/football/teams/33.png"
     }
    ],
-   "cuota": 626.1,
-   "prob": 0.033
+   "cuota": 562.37,
+   "prob": 0.03
   },
   {
    "clave": "todo-2026-12-05",
