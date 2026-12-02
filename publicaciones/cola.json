@@ -4085,5 +4085,33 @@
     ],
     "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "caducada": "fuera de las 5 grandes"
+  },
+  {
+    "id": "2026-12-02-pick-palmer-falta",
+    "fecha": "2026-12-02T19:40",
+    "texto": "Este lo tenemos claro 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Crystal Palace · 20:30\n\n🍀 Cole Palmer: comete 1+ falta @1,80\n🧠 Stake 3/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,34 faltas por 90 minutos.\n👨‍💻 El Palace va último y se juega la vida: partido de mucho roce.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557490|Player Fouls Committed|Cole Palmer - 1"
+    ],
+    "cuotas": [
+      1.8
+    ]
+  },
+  {
+    "id": "2026-12-02-pick-baena-remates",
+    "fecha": "2026-12-02T20:40",
+    "texto": "El partido de la noche, con un jugador en el foco 🎯\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇪🇸 Barcelona – Atlético de Madrid · 21:30\n\n🍀 Álex Baena: 2+ remates @1,67\n🧠 Stake 3/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia casi 3 remates por 90 minutos.\n👨‍💻 Los partidos del Barça llevan 4,8 goles de media: el Atleti también tendrá sus llegadas.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570555|Away Player Shots|Alex Baena - 2"
+    ],
+    "cuotas": [
+      1.67
+    ]
   }
 ]
