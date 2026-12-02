@@ -20724,10 +20724,10 @@
       "1570555|Home Player Shots|Lamine Yamal - 5"
     ],
     "cuotas": [
-      1.44,
-      1.44,
+      1.3,
+      1.33,
       1.5,
-      1.91
+      1.67
     ],
     "solo_en": [
       "threads"
@@ -20738,7 +20738,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-02T07:33"
   },
   {
     "id": "2026-12-02-loca-th-1000-duelo",
