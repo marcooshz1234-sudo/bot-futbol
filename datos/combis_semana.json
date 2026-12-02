@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-02",
- "generado": "2026-12-02T06:38+01:00",
+ "generado": "2026-12-02T07:10+01:00",
  "rango": [
   "2026-12-02",
   "2026-12-05"
@@ -548,16 +548,6 @@
    "logo": "https://media.api-sports.io/football/teams/746.png",
    "patas": [
     {
-     "sel": "1557493|Away Corners Over/Under|Over 2.5",
-     "texto": "Sunderland: más de 2,5 córners",
-     "cuota": 1.62,
-     "p": 0.862,
-     "dato": "Sunderland saca 4,6 córners y el rival concede 5,1",
-     "nota": 1.0364597994540177,
-     "partido": "Liverpool–Sunderland",
-     "hora": "2026-12-02T20:30"
-    },
-    {
      "sel": "1557493|Away Player Shots|Jules Ahoka - 1",
      "texto": "Jules Ahoka: 1+ remate",
      "cuota": 1.67,
@@ -582,7 +572,7 @@
      "hora": "2026-12-02T20:30"
     }
    ],
-   "cuota": 3.79
+   "cuota": 2.34
   },
   {
    "equipo": "Chelsea",
@@ -1827,21 +1817,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/720.png"
     },
     {
-     "sel": "1557492|Player Fouls Committed|Nikola Milenkovic - 1",
-     "texto": "Nikola Milenkovic: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,50 por 90' (3-1-1-1)",
-     "nota": 0.976,
-     "equipo": "Nottingham Forest",
-     "lado": "V",
-     "partido": "Hull City–Nottingham Forest",
-     "hora": "2026-12-02T20:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/64.png",
-     "logo_v": "https://media.api-sports.io/football/teams/65.png"
-    },
-    {
      "sel": "1557493|Goalkeeper Saves|Alisson Becker - 2",
      "texto": "Alisson Becker: 2+ paradas",
      "cuota": 1.5,
@@ -1855,6 +1830,21 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/40.png",
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
+    },
+    {
+     "sel": "1557492|Player Fouls Committed|Nikola Milenkovic - 1",
+     "texto": "Nikola Milenkovic: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 1,50 por 90' (3-1-1-1)",
+     "nota": 0.976,
+     "equipo": "Nottingham Forest",
+     "lado": "V",
+     "partido": "Hull City–Nottingham Forest",
+     "hora": "2026-12-02T20:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/64.png",
+     "logo_v": "https://media.api-sports.io/football/teams/65.png"
     },
     {
      "sel": "1557490|Player Fouls Committed|Cole Palmer - 1",
@@ -1943,14 +1933,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/45.png"
     },
     {
-     "sel": "1557488|Goalkeeper Saves|Bart Verbruggen - 2",
-     "texto": "Bart Verbruggen: 2+ paradas",
-     "cuota": 1.57,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 3,23 por 90' (1-5-2-4-4)",
-     "nota": 0.8502500000000002,
-     "equipo": "Brighton",
-     "lado": "V",
+     "sel": "1557488|Total Shots|Over 25.5",
+     "texto": "Más de 25,5 remates en el partido",
+     "cuota": 1.73,
+     "p": 0.748,
+     "dato": "29,2 remates de media entre los dos",
+     "nota": 0.8490839845771317,
      "partido": "Bournemouth–Brighton",
      "hora": "2026-12-02T21:15",
      "liga": "Premier League",
@@ -1973,8 +1961,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 420.48,
-   "prob": 0.066
+   "cuota": 463.33,
+   "prob": 0.065
   },
   {
    "patas": [
@@ -2387,6 +2375,21 @@
    "liga": "Varias",
    "patas": [
     {
+     "sel": "1570561|Player Fouls Committed|Dean Huijsen - 1",
+     "texto": "Dean Huijsen: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
+     "nota": 0.9060000000000001,
+     "equipo": "Real Madrid",
+     "lado": "V",
+     "partido": "Real Sociedad–Real Madrid",
+     "hora": "2026-12-02T19:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/548.png",
+     "logo_v": "https://media.api-sports.io/football/teams/541.png"
+    },
+    {
      "sel": "1651674|Total - Home|Over 0.5",
      "texto": "Portugalete marca",
      "cuota": 1.67,
@@ -2439,19 +2442,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/715.png"
     },
     {
-     "sel": "1651682|Total - Home|Over 0.5",
-     "texto": "Zamora marca",
-     "cuota": 1.4,
-     "p": 0.728,
-     "dato": "marca 0,0 por partido y el rival encaja 1,2",
-     "nota": 0.7181517612866752,
-     "partido": "Zamora–Valladolid",
-     "hora": "2026-12-02T20:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/9418.png",
-     "logo_v": "https://media.api-sports.io/football/teams/720.png"
-    },
-    {
      "sel": "1557492|Player Fouls Committed|Ola Aina - 1",
      "texto": "Ola Aina: comete 1+ falta",
      "cuota": 1.57,
@@ -2467,32 +2457,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/65.png"
     },
     {
-     "sel": "1557493|Away Corners Over/Under|Over 2.5",
-     "texto": "Sunderland: más de 2,5 córners",
-     "cuota": 1.62,
-     "p": 0.862,
-     "dato": "Sunderland saca 4,6 córners y el rival concede 5,1",
-     "nota": 1.0364597994540177,
+     "sel": "1557493|Player Fouls Committed|Kevin Danso - 1",
+     "texto": "Kevin Danso: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (1-0-2-1-2-1)",
+     "nota": 0.84,
+     "equipo": "Sunderland",
+     "lado": "V",
      "partido": "Liverpool–Sunderland",
      "hora": "2026-12-02T20:30",
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/40.png",
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
-    },
-    {
-     "sel": "1557490|Player Fouls Committed|Joao Pedro - 1",
-     "texto": "Joao Pedro: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,21 por 90' (1-1-2-1-0-2)",
-     "nota": 0.9140000000000001,
-     "equipo": "Chelsea",
-     "lado": "L",
-     "partido": "Chelsea–Crystal Palace",
-     "hora": "2026-12-02T20:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/49.png",
-     "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
      "sel": "1557494|Player Fouls Committed|Ruben Dias - 1",
@@ -2508,6 +2485,21 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/50.png",
      "logo_v": "https://media.api-sports.io/football/teams/63.png"
+    },
+    {
+     "sel": "1557490|Away Player Shots|Quinten Timber - 1",
+     "texto": "Quinten Timber: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 1,05 por 90' (1-2-1-1-0)",
+     "nota": 0.8025714285714286,
+     "equipo": "Crystal Palace",
+     "lado": "V",
+     "partido": "Chelsea–Crystal Palace",
+     "hora": "2026-12-02T20:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/49.png",
+     "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
      "sel": "1651680|Goals Over/Under - Second Half|Over 1.5",
@@ -2536,27 +2528,29 @@
      "logo_v": "https://media.api-sports.io/football/teams/520.png"
     },
     {
-     "sel": "1557489|Home Player Shots|Mikkel Damsgaard - 1",
-     "texto": "Mikkel Damsgaard: 1+ remate",
+     "sel": "1557487|Home Player Shots|Alysson Edward - 2",
+     "texto": "Alysson Edward: 2+ remates",
      "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,45 por 90' (2-0-1-2-1-2)",
-     "nota": 0.84,
-     "equipo": "Brentford",
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 2,68 por 90' (3-1-3-2-2)",
+     "nota": 0.7792857142857144,
+     "equipo": "Aston Villa",
      "lado": "L",
-     "partido": "Brentford–Arsenal",
+     "partido": "Aston Villa–Everton",
      "hora": "2026-12-02T21:15",
      "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/55.png",
-     "logo_v": "https://media.api-sports.io/football/teams/42.png"
+     "logo_l": "https://media.api-sports.io/football/teams/66.png",
+     "logo_v": "https://media.api-sports.io/football/teams/45.png"
     },
     {
-     "sel": "1557488|Total Shots|Over 25.5",
-     "texto": "Más de 25,5 remates en el partido",
-     "cuota": 1.73,
-     "p": 0.748,
-     "dato": "29,2 remates de media entre los dos",
-     "nota": 0.8490839845771317,
+     "sel": "1557488|Goalkeeper Saves|Bart Verbruggen - 2",
+     "texto": "Bart Verbruggen: 2+ paradas",
+     "cuota": 1.57,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 3,23 por 90' (1-5-2-4-4)",
+     "nota": 0.8502500000000002,
+     "equipo": "Brighton",
+     "lado": "V",
      "partido": "Bournemouth–Brighton",
      "hora": "2026-12-02T21:15",
      "liga": "Premier League",
@@ -2579,8 +2573,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 428.55,
-   "prob": 0.035
+   "cuota": 336.9,
+   "prob": 0.033
   },
   {
    "clave": "todo-2026-12-02-3",
@@ -2588,6 +2582,21 @@
    "expl": "Una pata de cada partido del miércoles 2 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
+    {
+     "sel": "1570561|Home Player Shots|Goncalo Guedes - 2",
+     "texto": "Goncalo Guedes: 2+ remates",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,32 por 90' (4-1-2-6-3-2)",
+     "nota": 0.84,
+     "equipo": "Real Sociedad",
+     "lado": "L",
+     "partido": "Real Sociedad–Real Madrid",
+     "hora": "2026-12-02T19:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/548.png",
+     "logo_v": "https://media.api-sports.io/football/teams/541.png"
+    },
     {
      "sel": "1651674|Total - Home|Over 0.5",
      "texto": "Portugalete marca",
@@ -2613,19 +2622,6 @@
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/799.png",
      "logo_v": "https://media.api-sports.io/football/teams/537.png"
-    },
-    {
-     "sel": "1651682|Double Chance|Home/Draw",
-     "texto": "Zamora o empate",
-     "cuota": 1.7,
-     "p": 0.755,
-     "dato": "Zamora:  en sus últimos 5",
-     "nota": 0.8564160822222467,
-     "partido": "Zamora–Valladolid",
-     "hora": "2026-12-02T20:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/9418.png",
-     "logo_v": "https://media.api-sports.io/football/teams/720.png"
     },
     {
      "sel": "1651667|Goals Over/Under First Half|Over 0.5",
@@ -2654,17 +2650,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/715.png"
     },
     {
-     "sel": "1651678|Corners 1x2|Home",
-     "texto": "Sabadell saca más córners",
-     "cuota": 1.67,
+     "sel": "1651682|Total - Home|Over 0.5",
+     "texto": "Zamora marca",
+     "cuota": 1.4,
      "p": 0.728,
-     "dato": "5,3 córners de Sabadell contra 3,0 del rival",
-     "nota": 0.8016557962487826,
-     "partido": "Sabadell–Sporting Gijon",
+     "dato": "marca 0,0 por partido y el rival encaja 1,2",
+     "nota": 0.7181517612866752,
+     "partido": "Zamora–Valladolid",
      "hora": "2026-12-02T20:00",
      "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/9593.png",
-     "logo_v": "https://media.api-sports.io/football/teams/731.png"
+     "logo_l": "https://media.api-sports.io/football/teams/9418.png",
+     "logo_v": "https://media.api-sports.io/football/teams/720.png"
     },
     {
      "sel": "1557492|Player Fouls Committed|Matt Crooks - 2",
@@ -2682,27 +2678,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/65.png"
     },
     {
-     "sel": "1557490|Player Fouls Committed|Pedro Neto - 1",
-     "texto": "Pedro Neto: comete 1+ falta",
-     "cuota": 1.44,
+     "sel": "1557493|Away Player Shots|Jules Ahoka - 1",
+     "texto": "Jules Ahoka: 1+ remate",
+     "cuota": 1.67,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (1-0-1-1-3-1)",
-     "nota": 0.864,
-     "equipo": "Chelsea",
-     "lado": "L",
-     "partido": "Chelsea–Crystal Palace",
-     "hora": "2026-12-02T20:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/49.png",
-     "logo_v": "https://media.api-sports.io/football/teams/52.png"
-    },
-    {
-     "sel": "1557493|Player Fouls Committed|Kevin Danso - 1",
-     "texto": "Kevin Danso: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (1-0-2-1-2-1)",
-     "nota": 0.84,
+     "dato": "cumple 5/6 siendo titular · 1,34 por 90' (3-2-1-0-1-1)",
+     "nota": 0.934,
      "equipo": "Sunderland",
      "lado": "V",
      "partido": "Liverpool–Sunderland",
@@ -2710,6 +2691,21 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/40.png",
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
+    },
+    {
+     "sel": "1557490|Player Fouls Committed|Joao Pedro - 1",
+     "texto": "Joao Pedro: comete 1+ falta",
+     "cuota": 1.57,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,21 por 90' (1-1-2-1-0-2)",
+     "nota": 0.9140000000000001,
+     "equipo": "Chelsea",
+     "lado": "L",
+     "partido": "Chelsea–Crystal Palace",
+     "hora": "2026-12-02T20:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/49.png",
+     "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
      "sel": "1557494|Total - Away|Over 0.5",
@@ -2751,19 +2747,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
-     "sel": "1557489|Away Player Shots|Mikel Merino - 2",
-     "texto": "Mikel Merino: 2+ remates",
-     "cuota": 1.62,
+     "sel": "1557487|Home Player Shots|Alysson Edward - 2",
+     "texto": "Alysson Edward: 2+ remates",
+     "cuota": 1.4,
      "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 3,10 por 90' (2-1-2-5-3)",
-     "nota": 0.8593571428571429,
-     "equipo": "Arsenal",
-     "lado": "V",
-     "partido": "Brentford–Arsenal",
+     "dato": "cumple 4/5 siendo titular · 2,68 por 90' (3-1-3-2-2)",
+     "nota": 0.7792857142857144,
+     "equipo": "Aston Villa",
+     "lado": "L",
+     "partido": "Aston Villa–Everton",
      "hora": "2026-12-02T21:15",
      "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/55.png",
-     "logo_v": "https://media.api-sports.io/football/teams/42.png"
+     "logo_l": "https://media.api-sports.io/football/teams/66.png",
+     "logo_v": "https://media.api-sports.io/football/teams/45.png"
     },
     {
      "sel": "1570555|Away Player Shots|Alex Baena - 2",
@@ -2781,8 +2777,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 537.68,
-   "prob": 0.036
+   "cuota": 417.21,
+   "prob": 0.038
   },
   {
    "clave": "todo-2026-12-05",
