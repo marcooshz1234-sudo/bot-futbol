@@ -17828,12 +17828,6 @@
     "motivo": "Knee Injury"
    },
    {
-    "equipo": 50,
-    "jugador": "R. Cherki",
-    "tipo": "Questionable",
-    "motivo": "Coach's Decision"
-   },
-   {
     "equipo": 63,
     "jugador": "J. Bogle",
     "tipo": "Missing Fixture",
@@ -17957,18 +17951,6 @@
     "jugador": "N. Mazraoui",
     "tipo": "Questionable",
     "motivo": "Illness"
-   },
-   {
-    "equipo": 34,
-    "jugador": "Joelinton",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 34,
-    "jugador": "M. Fernandez-Pardo",
-    "tipo": "Questionable",
-    "motivo": "Injury"
    }
   ],
   "1557487": [
@@ -18215,7 +18197,7 @@
    }
   ]
  },
- "ultima": "2026-12-02T09:18:28.939502+01:00",
+ "ultima": "2026-12-02T09:52:48.080791+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
