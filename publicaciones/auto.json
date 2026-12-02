@@ -21004,11 +21004,11 @@
       2.1,
       2.3,
       2.75,
-      2.4,
-      2.2,
+      2.5,
+      2.25,
       2.3,
       3.0,
-      2.62
+      2.75
     ],
     "solo_en": [
       "threads"
@@ -21019,7 +21019,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-02T14:02"
   },
   {
     "id": "2026-12-02-pick-seguro-6",
