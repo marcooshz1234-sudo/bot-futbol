@@ -152,6 +152,14 @@ def main():
                 "origen": "bot", "directo": True, "facebook": "foto", "resultado": "verde", "verde_de": p["id"],
                 "_combi": p}
         solo_threads = (originales.get(p["id"]) or {}).get("solo_en") == ["threads"]
+        # 02/12 (Marcos: «cuando acertemos una combi también tiene que salir en Threads»): el partidazo
+        # Newcastle–United @6,35 se quedó esperando su OK solo porque la cuota (varias patas del mismo partido) no
+        # estaba confirmada. Si el post original ya la dio como «aprox.» y todas las patas están en verde con su dato,
+        # el verde sale solo con la misma cuota «aprox.»
+        orig = originales.get(p["id"]) or {}
+        if duda and "mismo partido" in duda and (orig.get("cuota_calculada") or "aprox" in orig.get("texto", "")):
+            duda = None
+            post["texto"] = re.sub(r"(📈 Cuota @[\d,]+)", r"\1 aprox.", post["texto"], count=1)
         if duda and not solo_threads:   # 18/11: el comentario del acierto en su post de Threads sale solo
             post.update(requiere_ok=True, aviso=f"💚 ¡VERDE! Te lo paso porque {duda}. Sale cuando le des a Publicar.")
         # 17/11 (Marcos: «que suba ya las que se van acertando, una a una cada 10 min entre ellas»): ya no espera
