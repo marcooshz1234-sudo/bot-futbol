@@ -138,16 +138,12 @@
  },
  "abiertos": [
   {
-   "clave": "repe-2026-12-02-1557487|Double Chance|Draw/Away",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x50, loca-th-1700-escudos)"
-  },
-  {
-   "clave": "repe-2026-12-02-1557492|Double Chance|Home/Draw",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x50, loca-th-0500-tapados)"
-  },
-  {
    "clave": "repe-2026-12-02-1557495|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x50, estrella-1557495)"
+  },
+  {
+   "clave": "repe-2026-12-02-1557487|Double Chance|Draw/Away",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x50, loca-th-1700-escudos)"
   },
   {
    "clave": "repe-2026-12-02-1557490|Goals Over/Under - Second Half|Over 1.5",
@@ -156,6 +152,10 @@
   {
    "clave": "repe-2026-12-02-1557493|Total - Away|Over 0.5",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0300-x50)"
+  },
+  {
+   "clave": "repe-2026-12-02-1557492|Double Chance|Home/Draw",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x50, loca-th-0500-tapados)"
   },
   {
    "clave": "repe-2026-12-02-1557492|Both Teams Score|Yes",
@@ -174,10 +174,6 @@
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0300-x50, loca-th-1100-x100)"
   },
   {
-   "clave": "repe-2026-12-02-1570555|Anytime Goal Scorer|Raphinha",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0030-x100, loca-th-0300-x50)"
-  },
-  {
    "clave": "repe-2026-12-02-1557489|Double Chance|Home/Draw",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0030-x100, loca-th-0500-tapados)"
   },
@@ -186,7 +182,11 @@
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0600-x500, loca-th-1100-x100)"
   },
   {
-   "clave": "repe-2026-12-02-1557493|Home Player Shots|Alexis Mac Allister - 2",
+   "clave": "repe-2026-12-02-1570555|Anytime Goal Scorer|Raphinha",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0030-x100, loca-th-0300-x50)"
+  },
+  {
+   "clave": "repe-2026-12-02-1557490|Player Fouls Committed|Morgan Rogers - 1",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-hora, loca-th-0400-hora, loca-th-1130-hora)"
   },
   {
@@ -194,16 +194,16 @@
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-hora, loca-th-0200-duelo, loca-th-1630-escudos)"
   },
   {
-   "clave": "repe-2026-12-02-1557490|Player Fouls Committed|Morgan Rogers - 1",
+   "clave": "repe-2026-12-02-1557493|Home Player Shots|Alexis Mac Allister - 2",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-hora, loca-th-0400-hora, loca-th-1130-hora)"
-  },
-  {
-   "clave": "repe-2026-12-02-1557493|Anytime Goal Scorer|Alexander Isak",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0600-x500, loca-th-1100-x100)"
   },
   {
    "clave": "repe-2026-12-02-1557495|Home Player Shots|Dan Burn - 1",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-1100-x100, estrella-1557495)"
+  },
+  {
+   "clave": "repe-2026-12-02-1557493|Anytime Goal Scorer|Alexander Isak",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0600-x500, loca-th-1100-x100)"
   },
   {
    "clave": "repe-2026-12-02-1557492|Away Player Shots|Liam Delap - 3",
@@ -222,23 +222,23 @@
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1400-x500, loca-th-1530-x1000)"
   },
   {
-   "clave": "repe-2026-12-02-1570555|Home Player Shots|Lamine Yamal - 5",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0900-tiros, loca-th-1930-tiros)"
-  },
-  {
    "clave": "repe-2026-12-02-1557489|To Win Either Half|Home",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0800-reto, loca-th-1400-x500)"
+  },
+  {
+   "clave": "repe-2026-12-02-1570555|Home Player Shots|Lamine Yamal - 5",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0900-tiros, loca-th-1930-tiros)"
   },
   {
    "clave": "repe-2026-12-02-1570555|Player Fouls Committed|Anthony Gordon - 1",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0900-tiros, loca-th-1200-x50, estrella-1570555)"
   },
   {
-   "clave": "repe-2026-12-02-1570555|Player Fouls Committed|Giuliano Simeone - 1",
+   "clave": "repe-2026-12-02-1570555|Home Player Shots|Lamine Yamal - 4",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0900-tiros, loca-th-1930-tiros, estrella-1570555)"
   },
   {
-   "clave": "repe-2026-12-02-1570555|Home Player Shots|Lamine Yamal - 4",
+   "clave": "repe-2026-12-02-1570555|Player Fouls Committed|Giuliano Simeone - 1",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0900-tiros, loca-th-1930-tiros, estrella-1570555)"
   },
   {
@@ -250,7 +250,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-02T09:26",
+ "revisado": "2026-12-02T09:37",
  "historial": [
   {
    "hora": "2026-12-02T08:16",
