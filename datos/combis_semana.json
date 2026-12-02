@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-02",
- "generado": "2026-12-02T12:18+01:00",
+ "generado": "2026-12-02T12:50+01:00",
  "rango": [
   "2026-12-02",
   "2026-12-05"
@@ -394,18 +394,6 @@
    "logo": "https://media.api-sports.io/football/teams/530.png",
    "patas": [
     {
-     "sel": "1570555|Away Player Shots|David Hancko - 1",
-     "texto": "David Hancko: 1+ remate",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-1-1-2-0)",
-     "nota": 0.934,
-     "equipo": "Atletico Madrid",
-     "lado": "V",
-     "partido": "Barcelona–Atletico Madrid",
-     "hora": "2026-12-02T21:30"
-    },
-    {
      "sel": "1570555|Away Player Shots|Alex Baena - 2",
      "texto": "Alex Baena: 2+ remates",
      "cuota": 1.67,
@@ -430,7 +418,7 @@
      "hora": "2026-12-02T21:30"
     }
    ],
-   "cuota": 4.02
+   "cuota": 2.4
   },
   {
    "equipo": "Alaves",
@@ -2538,11 +2526,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
-     "sel": "1570555|Away Player Shots|David Hancko - 1",
-     "texto": "David Hancko: 1+ remate",
+     "sel": "1570555|Away Player Shots|Alex Baena - 2",
+     "texto": "Alex Baena: 2+ remates",
      "cuota": 1.67,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-1-1-2-0)",
+     "dato": "cumple 5/6 siendo titular · 2,97 por 90' (2-1-2-4-2-5)",
      "nota": 0.934,
      "equipo": "Atletico Madrid",
      "lado": "V",
@@ -2626,6 +2614,19 @@
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/9418.png",
      "logo_v": "https://media.api-sports.io/football/teams/720.png"
+    },
+    {
+     "sel": "1651678|Corners 1x2|Home",
+     "texto": "Sabadell saca más córners",
+     "cuota": 1.67,
+     "p": 0.728,
+     "dato": "5,3 córners de Sabadell contra 3,0 del rival",
+     "nota": 0.8016557962487826,
+     "partido": "Sabadell–Sporting Gijon",
+     "hora": "2026-12-02T20:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/9593.png",
+     "logo_v": "https://media.api-sports.io/football/teams/731.png"
     },
     {
      "sel": "1557492|Player Fouls Committed|Matt Crooks - 2",
@@ -2740,25 +2741,10 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/66.png",
      "logo_v": "https://media.api-sports.io/football/teams/45.png"
-    },
-    {
-     "sel": "1570555|Away Player Shots|Alex Baena - 2",
-     "texto": "Alex Baena: 2+ remates",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,97 por 90' (2-1-2-4-2-5)",
-     "nota": 0.934,
-     "equipo": "Atletico Madrid",
-     "lado": "V",
-     "partido": "Barcelona–Atletico Madrid",
-     "hora": "2026-12-02T21:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
    "cuota": 447.01,
-   "prob": 0.038
+   "prob": 0.035
   },
   {
    "clave": "todo-2026-12-05",
