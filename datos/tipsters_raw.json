@@ -1275,14 +1275,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47494",
-   "fecha": "2026-11-25T14:05",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-25T14:15",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47494.jpg"
-  },
-  {
    "id": "-1001468963672/47502",
    "fecha": "2026-11-25T17:55",
    "texto": "🔔… ¡También podemos tener LIVE! \nTodos atentos, esta tarde.",
@@ -2751,6 +2743,14 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-02T16:32"
+  },
+  {
+   "id": "-1001468963672/47706",
+   "fecha": "2026-12-02T16:55",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T16:55",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47706.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -13446,43 +13446,6 @@
  ],
  "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️": [
   {
-   "id": "-1002181392017/15473",
-   "fecha": "2026-11-15T22:53",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-15T23:01",
-   "foto_ruta": "datos/tipsters_fotos/__15473.jpg"
-  },
-  {
-   "id": "-1002181392017/15478",
-   "fecha": "2026-11-15T22:54",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-15T23:01"
-  },
-  {
-   "id": "-1002181392017/15476",
-   "fecha": "2026-11-15T22:54",
-   "texto": "💎¡STAKAZO ACERTADO!💎\n\n✅✅✅✅✅✅✅✅✅✅✅✅✅\n\n⚽️ Lecturaza, era la mejor apuesta de la jornada, no había forma de fallar y aquí está el resultado! verdazo! 🤑\n\n🥂 Tu me puedes ver ganar o venir a ganar conmigo ✅🫵🏻",
-   "foto": false,
-   "visto": "2026-11-15T23:01"
-  },
-  {
-   "id": "-1002181392017/15475",
-   "fecha": "2026-11-15T22:54",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-15T23:01",
-   "foto_ruta": "datos/tipsters_fotos/__15475.jpg"
-  },
-  {
-   "id": "-1002181392017/15482",
-   "fecha": "2026-11-16T17:27",
-   "texto": "⭐️ NUEVO STAKE 5 GRATUITO 👆\n\n🚀 1xBet ➡️AQUÍ ¡Te dan hasta $130!",
-   "foto": false,
-   "visto": "2026-11-16T17:31"
-  },
-  {
    "id": "-1002181392017/15481",
    "fecha": "2026-11-16T17:27",
    "texto": "",
@@ -14953,6 +14916,44 @@
    "foto": true,
    "visto": "2026-12-02T16:09",
    "foto_ruta": "datos/tipsters_fotos/__15682.jpg"
+  },
+  {
+   "id": "-1002181392017/15690",
+   "fecha": "2026-12-02T16:54",
+   "texto": "🎁 ADEMAS INCLUYE COMBINADA @5.02 DE REGALO",
+   "foto": false,
+   "visto": "2026-12-02T16:55"
+  },
+  {
+   "id": "-1002181392017/15689",
+   "fecha": "2026-12-02T16:54",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T16:55",
+   "foto_ruta": "datos/tipsters_fotos/__15689.jpg"
+  },
+  {
+   "id": "-1002181392017/15688",
+   "fecha": "2026-12-02T16:54",
+   "texto": "Hoy vamos fuerte con el STAKAZO de la jornada. Gran oportunidad para buscar otro verde ✅💎\n\nSOLO 15 PLAZAS DISPONIBLES 🚨",
+   "foto": false,
+   "visto": "2026-12-02T16:55"
+  },
+  {
+   "id": "-1002181392017/15687",
+   "fecha": "2026-12-02T16:54",
+   "texto": "💎 !STAKAZO DIAMANTE! 💎\n\nQue incluye:\n🔟• Pronóstico de máx. Confianza \n✅ • Apuesta analizada \n🚀 • Combinada especial\n🛍 • 50% de descuento! \n\n🏷️ OFERTA SOLO HOY:\n🇺🇸 $5 USD /  🇨🇱 $5.000 CLP\n\n🇨🇱 Para gente de Chile aquí 👇\nhttps://t.me/+iUg8Zp_-v7xmNzA5\n\n🌍 Para el Extranjero • Reserva plaza: \nhttps://maxanalista.tipsterpage.com/pe/h4J1xIBFTMRAkchE5oQx\n\n🔎 ¡Disponible en todas las casas de apuestas!",
+   "foto": true,
+   "visto": "2026-12-02T16:55",
+   "foto_ruta": "datos/tipsters_fotos/__15687.jpg"
+  },
+  {
+   "id": "-1002181392017/15686",
+   "fecha": "2026-12-02T16:54",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T16:55",
+   "foto_ruta": "datos/tipsters_fotos/__15686.jpg"
   }
  ],
  "INSIDER Tenis": [
