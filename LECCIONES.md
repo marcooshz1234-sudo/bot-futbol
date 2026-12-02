@@ -1,5 +1,32 @@
 # Lecciones del bot
 
+## 2026-12-01
+
+```
+🧠 LECCIONES DEL 01/12
+Picks del bot: 1 ✅ · 0 ❌
+
+❌ Lo que falló en lo publicado:
+• Albacete gana las dos partes → Marcador: 2–1
+• Gana el Borussia Mönchengladbach → Marcador: 1–2
+• Gana el Coventry y ambos marcan → Marcador: 2–0
+• Gana el Ipswich y ambos marcan → Marcador: 2–0
+• Gana el Las Palmas y ambos marcan → Marcador: 2–1
+• Gana el Las Palmas → Marcador: 2–1
+• Gana el Levante → Marcador: 2–0
+• Gana el Racing Santander → Marcador: 3–1
+• Genoa hace más córners → Córners: 5 – 4
+• Genoa marca 2 o más → 0 de 2 goles
+• Ipswich marca 2 o más → 0 de 2 goles
+• Ipswich marca en las dos partes → Marcador: 2–0
+• Jack Rudoni marca → 0 de 1 gol
+• Leif Davis: 1+ tiros → 0 de 1 tiro
+
+📐 Modelo: 439/701 aciertos reales (63%) frente al 71% que prometían las estadísticas y el 70% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-11-30
 
 ```

@@ -1,10 +1,10 @@
 # Marseille – Nice
 **Ligue 1** · Regular Season - 13 · 06/12/2026 20:45 (hora España) · Orange Vélodrome
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
 
 ## Cuotas Bet365
-_Actualizadas: 01/12 02:58_
+_Actualizadas: 02/12 03:18_
 
 - **1X2:** 1 **1.90**  ·  X **3.70**  ·  2 **3.60**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.28**  ·  X2 **1.91**

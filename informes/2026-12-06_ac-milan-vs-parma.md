@@ -1,19 +1,19 @@
 # AC Milan – Parma
 **Serie A** · Regular Season - 14 · 06/12/2026 20:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
 
 ## Cuotas Bet365
-_Actualizadas: 01/12 02:58_
+_Actualizadas: 02/12 03:18_
 
 - **1X2:** 1 **1.20**  ·  X **6.25**  ·  2 **10.00**
 - **Doble oportunidad:** 1X **1.06**  ·  12 **1.12**  ·  X2 **4.33**
 - **Ambos marcan:** Sí **2.20**  ·  No **1.62**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.57** · menos **2.38**
+    - 2,5: más **1.53** · menos **2.50**
     - 3,5: más **2.38** · menos **1.57**
-    - 4,5: más **4.33** · menos **1.22**
+    - 4,5: más **4.00** · menos **1.25**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**

@@ -1,10 +1,10 @@
 # SC Braga – Arouca
 **Primeira Liga** · Regular Season - 13 · 05/12/2026 21:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
 
 ## Cuotas Bet365
-_Actualizadas: 01/12 02:58_
+_Actualizadas: 02/12 03:17_
 
 - **1X2:** 1 **1.50**  ·  X **4.00**  ·  2 **6.25**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.22**  ·  X2 **2.50**

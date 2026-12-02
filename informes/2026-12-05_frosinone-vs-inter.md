@@ -1,10 +1,10 @@
 # Frosinone – Inter
 **Serie A** · Regular Season - 14 · 05/12/2026 18:00 (hora España) · Stadio Benito Stirpe
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
 
 ## Cuotas Bet365
-_Actualizadas: 30/11 09:13_
+_Actualizadas: 02/12 03:17_
 
 - **1X2:** 1 **5.00**  ·  X **4.75**  ·  2 **1.50**
 - **Doble oportunidad:** 1X **2.50**  ·  12 **1.18**  ·  X2 **1.17**
@@ -23,18 +23,17 @@ _Actualizadas: 30/11 09:13_
     - 2,5: más **3.40** · menos **1.30**
     - 3,5: más **8.00** · menos **1.08**
 - **Goles del local:**
-    - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.38** · menos **1.53**
-    - 2,5: más **5.50** · menos **1.14**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
 - **Goles del visitante:**
-    - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.25** · menos **3.75**
-    - 2,5: más **1.80** · menos **1.91**
-    - 3,5: más **3.25** · menos **1.33**
-    - 4,5: más **6.00** · menos **1.12**
-    - 5,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.05** · menos **11.00**
+    - 1,5: más **1.28** · menos **3.50**
+    - 2,5: más **1.83** · menos **1.83**
+    - 3,5: más **3.40** · menos **1.30**
+    - 4,5: más **6.50** · menos **1.11**
 - **Córners más/menos:**
-    - 10,5: más **1.91** · menos **1.80**
+    - 10,5: más **2.00** · menos **1.80**
 - **Córners 1X2:** 1 **3.00**  ·  X **9.00**  ·  2 **1.50**
 - **1X2 descanso:** 1 **4.75**  ·  X **3.00**  ·  2 **1.91**
 - **Goals Over/Under - Second Half:**
@@ -64,53 +63,53 @@ _Actualizadas: 30/11 09:13_
 ## Estadísticas de equipo
 | | Frosinone (total) | Frosinone en casa | Inter (total) | Inter fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 8 | 18 | 8 |
-| Forma (últimos 5) | VDDVV | VVVVV | VVEVV | EVDVV |
-| Balance | 8V 3E 4D | 7V 0E 1D | 13V 2E 3D | 4V 2E 2D |
-| Goles a favor / partido | 2,20 | 2,88 | 2,56 | 2,12 |
-| Goles en contra / partido | 1,47 | 0,88 | 1,28 | 1,50 |
-| Goles a favor 1ª parte | 1,27 | 1,50 | 1,06 | 0,88 |
-| Goles a favor 2ª parte | 0,93 | 1,38 | 1,50 | 1,25 |
-| Goles en contra 1ª parte | 0,80 | 0,38 | 0,72 | 1,12 |
-| Goles en contra 2ª parte | 0,67 | 0,50 | 0,56 | 0,38 |
-| Más de 1,5 goles | 87% | 88% | 89% | 88% |
-| Más de 2,5 goles | 60% | 62% | 72% | 75% |
-| Más de 3,5 goles | 40% | 50% | 50% | 50% |
-| Ambos marcan | 53% | 50% | 56% | 62% |
-| Portería a cero | 27% | 38% | 44% | 38% |
+| Partidos analizados | 15 | 8 | 19 | 8 |
+| Forma (últimos 5) | VDDVV | VVVVV | VVVEV | EVDVV |
+| Balance | 8V 3E 4D | 7V 0E 1D | 14V 2E 3D | 4V 2E 2D |
+| Goles a favor / partido | 2,20 | 2,88 | 2,47 | 2,12 |
+| Goles en contra / partido | 1,47 | 0,88 | 1,21 | 1,50 |
+| Goles a favor 1ª parte | 1,27 | 1,50 | 1,05 | 0,88 |
+| Goles a favor 2ª parte | 0,93 | 1,38 | 1,42 | 1,25 |
+| Goles en contra 1ª parte | 0,80 | 0,38 | 0,68 | 1,12 |
+| Goles en contra 2ª parte | 0,67 | 0,50 | 0,53 | 0,38 |
+| Más de 1,5 goles | 87% | 88% | 84% | 88% |
+| Más de 2,5 goles | 60% | 62% | 68% | 75% |
+| Más de 3,5 goles | 40% | 50% | 47% | 50% |
+| Ambos marcan | 53% | 50% | 53% | 62% |
+| Portería a cero | 27% | 38% | 47% | 38% |
 | Se queda sin marcar | 20% | 12% | 0% | 0% |
-| xG a favor | 1,78 | 1,99 | 2,54 | 2,51 |
+| xG a favor | 1,78 | 1,99 | 2,53 | 2,51 |
 | xG en contra | 1,98 | 1,60 | 1,37 | 1,52 |
-| Tiros / partido | 19,7 | 19,6 | 20,0 | 18,4 |
-| Tiros a puerta / partido | 6,8 | 7,5 | 6,7 | 6,1 |
+| Tiros / partido | 19,7 | 19,6 | 19,7 | 18,4 |
+| Tiros a puerta / partido | 6,8 | 7,5 | 6,5 | 6,1 |
 | Tiros recibidos | 16,7 | 16,8 | 11,3 | 12,5 |
-| Tiros a puerta recibidos | 5,6 | 5,4 | 4,1 | 4,5 |
+| Tiros a puerta recibidos | 5,6 | 5,4 | 4,0 | 4,5 |
 | Posesión media % | 49 | 46 | 59 | 59 |
 | Córners a favor | 7,0 | 6,4 | 6,2 | 6,5 |
 | Córners en contra | 5,6 | 5,4 | 3,8 | 4,2 |
-| Córners a favor 1ª parte | 2,7 | 2,5 | 3,0 | 3,1 |
-| Córners a favor 2ª parte | 4,3 | 3,9 | 3,2 | 3,4 |
-| Córners totales del partido | 12,6 | 11,8 | 10,0 | 10,8 |
+| Córners a favor 1ª parte | 2,7 | 2,5 | 3,1 | 3,1 |
+| Córners a favor 2ª parte | 4,3 | 3,9 | 3,1 | 3,4 |
+| Córners totales del partido | 12,6 | 11,8 | 9,9 | 10,8 |
 | Córners totales 1ª parte | 6,1 | 5,8 | 4,7 | 4,6 |
-| Córners totales 2ª parte | 6,5 | 6,0 | 5,3 | 6,1 |
-| Más de 8,5 córners | 87% | 75% | 61% | 75% |
-| Más de 9,5 córners | 80% | 62% | 44% | 50% |
-| Más de 10,5 córners | 73% | 62% | 44% | 50% |
+| Córners totales 2ª parte | 6,5 | 6,0 | 5,2 | 6,1 |
+| Más de 8,5 córners | 87% | 75% | 63% | 75% |
+| Más de 9,5 córners | 80% | 62% | 42% | 50% |
+| Más de 10,5 córners | 73% | 62% | 42% | 50% |
 | Faltas cometidas | 15,8 | 16,4 | 9,4 | 9,9 |
-| Faltas recibidas | 11,4 | 12,2 | 9,1 | 8,5 |
+| Faltas recibidas | 11,4 | 12,2 | 9,4 | 8,5 |
 | Amarillas propias | 1,9 | 1,2 | 1,7 | 2,0 |
 | Amarillas del rival | 2,4 | 2,6 | 1,7 | 1,9 |
-| Rojas / partido | 0,00 | 0,00 | 0,06 | 0,00 |
+| Rojas / partido | 0,00 | 0,00 | 0,05 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Frosinone | Recibe Frosinone | Tarjetas Frosinone | Goles Inter | Recibe Inter | Tarjetas Inter |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 3 | 3 | 5 | 6 | 4 |
 | 16-30' | 9 | 3 | 3 | 6 | 4 | 4 |
-| 31-45' | 6 | 6 | 8 | 8 | 3 | 7 |
+| 31-45' | 6 | 6 | 8 | 9 | 3 | 7 |
 | 46-60' | 5 | 5 | 4 | 9 | 2 | 4 |
 | 61-75' | 4 | 3 | 4 | 4 | 4 | 6 |
-| 76-90' | 5 | 2 | 6 | 14 | 4 | 6 |
+| 76-90' | 5 | 2 | 6 | 14 | 4 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -162,12 +161,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Inter
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-01 | Coppa Italia | Inter 1-0 Genoa | casa | 5-4 | 14 (2) - 10 (3) | 1-1 |
 | 2026-11-28 | Serie A | Inter 4-0 Genoa | casa | 4-7 | 15 (4) - 11 (3) | 2-1 |
 | 2026-11-25 | Champions League | Inter 2-0 VfB Stuttgart | casa | 11-6 | 20 (5) - 13 (2) | 2-1 |
 | 2026-11-22 | Serie A | Atalanta 4-4 Inter | fuera | 6-5 | 16 (6) - 15 (10) | 1-2 |
 | 2026-11-08 | Serie A | Inter 2-0 Como | casa | 4-2 | 14 (4) - 5 (1) | 1-0 |
 | 2026-11-03 | Champions League | Feyenoord 0-3 Inter | fuera | 4-5 | 11 (6) - 11 (2) | 2-1 |
-| 2026-10-31 | Serie A | AC Milan 3-1 Inter | fuera | 11-3 | 19 (8) - 7 (4) | 1-2 |
 
 ## Jugadores de Inter
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
@@ -175,20 +174,20 @@ _Sin bajas comunicadas por ahora._
 | N. Barella | M | 17 | 1356 | 1 | 3 | 25 | 1,5 | 7 | 0,4 | 22 | 12 | 0,7 | 3 | 0 |
 | Josep Martínez | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,3 | 0 | 0 |
 | M. Akanji | D | 16 | 1289 | 0 | 1 | 14 | 0,9 | 2 | 0,1 | 9 | 6 | 0,4 | 5 | 0 |
-| M. Thuram | F | 17 | 1239 | 8 | 3 | 52 | 3,1 | 21 | 1,2 | 23 | 25 | 1,5 | 3 | 0 |
+| M. Thuram | F | 18 | 1259 | 8 | 3 | 52 | 2,9 | 21 | 1,2 | 23 | 25 | 1,4 | 3 | 0 |
+| Y. Bisseck | D | 16 | 1247 | 2 | 0 | 10 | 0,6 | 5 | 0,3 | 7 | 8 | 0,5 | 1 | 0 |
 | A. Bastoni | D | 15 | 1199 | 1 | 0 | 9 | 0,6 | 3 | 0,2 | 16 | 5 | 0,3 | 4 | 1 |
-| Y. Bisseck | D | 15 | 1157 | 2 | 0 | 9 | 0,6 | 5 | 0,3 | 6 | 6 | 0,4 | 1 | 0 |
 | Carlos Augusto | D | 15 | 1127 | 4 | 2 | 19 | 1,3 | 6 | 0,4 | 11 | 3 | 0,2 | 4 | 0 |
 | F. Dimarco | M | 17 | 1080 | 0 | 4 | 27 | 1,6 | 7 | 0,4 | 3 | 4 | 0,2 | 0 | 0 |
-| A. Diouf | M | 15 | 999 | 0 | 4 | 12 | 0,8 | 6 | 0,4 | 9 | 8 | 0,5 | 0 | 0 |
-| P. Sučić | M | 17 | 893 | 4 | 0 | 11 | 0,6 | 8 | 0,5 | 10 | 12 | 0,7 | 1 | 0 |
-| F. Esposito | F | 16 | 887 | 7 | 1 | 25 | 1,6 | 15 | 0,9 | 11 | 20 | 1,2 | 2 | 0 |
-| P. Zieliński | M | 15 | 882 | 3 | 2 | 13 | 0,9 | 5 | 0,3 | 4 | 6 | 0,4 | 0 | 0 |
+| A. Diouf | M | 16 | 1069 | 0 | 4 | 12 | 0,8 | 6 | 0,4 | 11 | 9 | 0,6 | 0 | 0 |
+| F. Esposito | F | 17 | 977 | 7 | 1 | 26 | 1,5 | 15 | 0,9 | 11 | 20 | 1,2 | 2 | 0 |
+| P. Zieliński | M | 16 | 952 | 3 | 2 | 14 | 0,9 | 5 | 0,3 | 4 | 6 | 0,4 | 0 | 0 |
+| P. Sučić | M | 18 | 905 | 4 | 0 | 11 | 0,6 | 8 | 0,4 | 10 | 12 | 0,7 | 1 | 0 |
 | H. Çalhanoğlu | M | 14 | 761 | 3 | 0 | 14 | 1,0 | 5 | 0,4 | 11 | 2 | 0,1 | 4 | 0 |
-| Lautaro Martínez | F | 10 | 625 | 8 | 2 | 35 | 3,5 | 14 | 1,4 | 7 | 10 | 1,0 | 3 | 0 |
-| D. Spence | M | 9 | 542 | 0 | 2 | 4 | 0,4 | 3 | 0,3 | 1 | 4 | 0,4 | 0 | 0 |
-| H. Mkhitaryan | M | 11 | 482 | 0 | 2 | 12 | 1,1 | 2 | 0,2 | 6 | 6 | 0,5 | 1 | 0 |
+| Lautaro Martínez | F | 11 | 695 | 8 | 2 | 37 | 3,4 | 14 | 1,3 | 9 | 11 | 1,0 | 3 | 0 |
+| D. Spence | M | 10 | 632 | 0 | 2 | 6 | 0,6 | 3 | 0,3 | 1 | 8 | 0,8 | 0 | 0 |
+| H. Mkhitaryan | M | 12 | 572 | 0 | 3 | 13 | 1,1 | 2 | 0,2 | 7 | 6 | 0,5 | 1 | 0 |
+| B. Pavard | D | 8 | 440 | 1 | 0 | 4 | 0,5 | 1 | 0,1 | 6 | 3 | 0,4 | 0 | 0 |
+| C. Jones | M | 9 | 399 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 3 | 6 | 0,7 | 1 | 0 |
 | A. Bonny | F | 14 | 395 | 3 | 0 | 14 | 1,0 | 10 | 0,7 | 5 | 6 | 0,4 | 0 | 0 |
-| C. Jones | M | 8 | 379 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 2 | 5 | 0,6 | 0 | 0 |
-| B. Pavard | D | 7 | 350 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 4 | 2 | 0,3 | 0 | 0 |
-| I. Provedel | G | 3 | 270 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| I. Provedel | G | 4 | 360 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |

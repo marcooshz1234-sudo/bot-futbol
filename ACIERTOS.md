@@ -1,13 +1,13 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 700 · aciertos: 438 (63%) · beneficio a 1 € por pick: -66.01 €
+Picks ya jugados: 701 · aciertos: 439 (63%) · beneficio a 1 € por pick: -65.61 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
 | goles | 163 | 250 | 65% | -18.17 € |
-| jugador | 144 | 222 | 65% | -23.41 € |
+| jugador | 145 | 223 | 65% | -23.01 € |
 | resultado | 92 | 144 | 64% | -3.36 € |
 | tarjetas | 18 | 33 | 55% | -4.58 € |
 | tiros | 7 | 13 | 54% | -1.07 € |
@@ -55,6 +55,9 @@ Picks ya jugados: 700 · aciertos: 438 (63%) · beneficio a 1 € por pick: -66.
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
+
+### 2026-12-01 · 1/1
+- ✅ Dayot Upamecano: 1+ tiros · 1.40 (6-1)
 
 ### 2026-11-30 · 3/4
 - ✅ Ambos marcan en Oviedo–Celta de Vigo II · 1.80 (2-2)
@@ -139,8 +142,4 @@ Picks ya jugados: 700 · aciertos: 438 (63%) · beneficio a 1 € por pick: -66.
 - ✅ Gana el Stoke City · 2.25 (2-1)
 - ✅ Stoke City gana alguna de las dos partes · 1.67 (2-1)
 - ✅ Stoke City o empate · 1.33 (2-1)
-
-### 2026-11-24 · 1/2
-- ❌ Manchester City hace más de 0,5 fueras de juego · 1.53 (2-2)
-- ✅ Lens hace más de 3,5 córners · 1.62 (3-1)
 

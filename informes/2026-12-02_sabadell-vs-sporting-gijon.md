@@ -1,13 +1,13 @@
 # Sabadell – Sporting Gijon
 **Copa del Rey** · Round of 64 · 02/12/2026 20:00 (hora España) · Estadi de la Nova Creu Alta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
 
 ## Cuotas Bet365
-_Actualizadas: 01/12 02:56_
+_Actualizadas: 02/12 03:15_
 
-- **1X2:** 1 **2.20**  ·  X **3.10**  ·  2 **3.50**
-- **Doble oportunidad:** 1X **1.28**  ·  12 **1.36**  ·  X2 **1.67**
+- **1X2:** 1 **2.25**  ·  X **3.00**  ·  2 **3.50**
+- **Doble oportunidad:** 1X **1.28**  ·  12 **1.36**  ·  X2 **1.62**
 - **Ambos marcan:** Sí **1.91**  ·  No **1.91**
 - **Goles más/menos:**
     - 0,5: más **1.08** · menos **8.00**
@@ -28,7 +28,7 @@ _Actualizadas: 01/12 02:56_
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
-    - 9,5: más **2.00** · menos **1.80**
+    - 9,5: más **1.91** · menos **1.80**
 - **Córners 1X2:** 1 **1.67**  ·  X **8.00**  ·  2 **2.60**
 - **1X2 descanso:** 1 **2.88**  ·  X **2.10**  ·  2 **4.00**
 - **Goals Over/Under - Second Half:**
@@ -40,8 +40,8 @@ _Actualizadas: 01/12 02:56_
 - **To Win Either Half:** 1 **1.67**  ·  2 **2.10**
 - **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **5.00**
 - **Win Both Halves:** 1 **8.00**  ·  2 **13.00**
-- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **7.00**  ·  Home/No **3.75**  ·  Draw/No **8.00**  ·  Away/No **5.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.10**
+- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **7.50**  ·  Home/No **3.75**  ·  Draw/No **8.00**  ·  Away/No **5.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.20**
 - **Home Corners Over/Under:**
     - 4,5: más **1.62** · menos **2.20**
 - **Away Corners Over/Under:**

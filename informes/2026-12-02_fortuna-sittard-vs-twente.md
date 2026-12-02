@@ -1,10 +1,58 @@
 # Fortuna Sittard – Twente
 **KNVB Beker** · Round of 32 · 02/12/2026 21:00 (hora España) · Fortuna Sittard Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 02/12 03:15_
+
+- **1X2:** 1 **7.00**  ·  X **4.75**  ·  2 **1.38**
+- **Doble oportunidad:** 1X **3.00**  ·  12 **1.18**  ·  X2 **1.10**
+- **Ambos marcan:** Sí **1.67**  ·  No **2.10**
+- **Goles más/menos:**
+    - 1,5: más **1.12** · menos **6.00**
+    - 2,5: más **1.44** · menos **2.70**
+    - 3,5: más **2.10** · menos **1.67**
+    - 4,5: más **3.50** · menos **1.28**
+    - 5,5: más **6.50** · menos **1.11**
+    - 6,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del visitante:**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.40** · menos **2.75**
+    - 2,5: más **2.25** · menos **1.57**
+    - 3,5: más **4.33** · menos **1.20**
+    - 4,5: más **10.00** · menos **1.06**
+- **Córners más/menos:**
+    - 10,5: más **1.98** · menos **1.82**
+- **Córners 1X2:** 1 **4.00**  ·  X **10.00**  ·  2 **1.30**
+- **1X2 descanso:** 1 **6.50**  ·  X **2.75**  ·  2 **1.80**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **6.50** · menos **1.11**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
+- **To Win Either Half:** 1 **3.40**  ·  2 **1.20**
+- **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **1.83**
+- **Win Both Halves:** 1 **26.00**  ·  2 **3.00**
+- **Results/Both Teams Score:** Home/Yes **11.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **2.62**  ·  Home/No **15.00**  ·  Draw/No **19.00**  ·  Away/No **2.62**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **4.75**  ·  u/yes 2.5 **10.00**  ·  u/no 2.5 **3.40**
+- **Home Corners Over/Under:**
+    - 3,5: más **1.83** · menos **1.83**
+- **Away Corners Over/Under:**
+    - 6,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.38**  ·  Menos de 5 **2.10**
+- **Anytime Goal Scorer:** Younes Taha **2.50**  ·  Michal Rosiak **4.00**  ·  Siebe Wylin **12.00**  ·  Alhaji Bah **12.00**  ·  Thomas Van den Belt **3.50**  ·  Nick de Groot **10.00**  ·  Ramiz Zerrouki **4.50**  ·  Marko Pjaca **2.50**  ·  Guilherme Peixoto **5.50**  ·  Moussa Gbemou **5.00**  ·  Mohammed Ihattaren **4.00**  ·  Benjamin Nagel **5.50**  ·  Anthony Descotte **3.50**  ·  Ole Romeny **4.00**  ·  Wout Weghorst **1.83**  ·  Daan Rots **2.62**  ·  Gijs Besselink **5.00**  ·  Bart van Rooij **6.50**  ·  Julien Mesbahi **8.50**  ·  Max Bruns **7.00**  ·  Yassin Oukili **8.50**  ·  Daouda Weidmann **3.50**  ·  Ivan Marquez **10.00**  ·  Kristian Hlynsson **2.25**  ·  Shiloh 't Zand **6.50**  ·  Kristoffer Peterson **3.75**  ·  Jasper Dahlhaus **8.50**  ·  Syb van Ottele **12.00**  ·  Daniel Ivo Pinto **12.00**  ·  Rodrigo Guth **12.00**  ·  Aske Adelgaard **6.50**  ·  Robin Propper **8.50**  ·  Sondre Orjasaeter **2.88**  ·  Naci Unuvar **3.00**  ·  Lequincio Zeefuik **3.50**  ·  Filip Thorvaldsen **2.25**  ·  Jordy Bawuah **5.00**  ·  Nigel Groenewald **2.62**  ·  Stav Lemkin **7.00**  ·  Ganni Buyukhan **5.00**  ·  Krzysztof Kurowski **7.00**  ·  Daley Sinkgraven **8.50**  ·  Sven Simons **7.00**  ·  Kevin van Burgsteden **12.00**  ·  David Stockbrink **4.00**  ·  Jip Meilink **5.50**  ·  Justin Hubner **12.00**  ·  Edouard Michut **6.50**  ·  Lucas Vennegoor of Hesselink **2.62**  ·  Philip Brittijn **6.50**  ·  Ruud Nijstad **10.00**
 
 ## Estadísticas de equipo
 | | Fortuna Sittard (total) | Fortuna Sittard en casa | Twente (total) | Twente fuera |

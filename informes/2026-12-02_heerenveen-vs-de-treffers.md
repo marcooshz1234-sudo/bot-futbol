@@ -1,10 +1,58 @@
 # Heerenveen – De Treffers
 **KNVB Beker** · Round of 32 · 02/12/2026 18:45 (hora España) · Abe Lenstra Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 02/12 03:15_
+
+- **1X2:** 1 **1.17**  ·  X **6.25**  ·  2 **13.00**
+- **Doble oportunidad:** 1X **1.02**  ·  12 **1.10**  ·  X2 **6.00**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.91**
+- **Goles más/menos:**
+    - 1,5: más **1.08** · menos **8.00**
+    - 2,5: más **1.30** · menos **3.50**
+    - 3,5: más **1.73** · menos **2.00**
+    - 4,5: más **2.62** · menos **1.44**
+    - 5,5: más **4.50** · menos **1.18**
+    - 6,5: más **9.00** · menos **1.07**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **9.00** · menos **1.07**
+- **Goles del local:**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.62** · menos **2.20**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **4.50** · menos **1.18**
+    - 5,5: más **10.00** · menos **1.06**
+- **Goles del visitante:**
+    - 0,5: más **2.10** · menos **1.67**
+    - 1,5: más **7.00** · menos **1.10**
+- **Córners más/menos:**
+    - 10,5: más **1.73** · menos **2.00**
+    - 11: más **1.82** · menos **1.98**
+    - 11,5: más **2.00** · menos **1.73**
+- **1X2 descanso:** 1 **1.50**  ·  X **3.25**  ·  2 **10.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.50** · menos **2.50**
+    - 2,5: más **2.50** · menos **1.50**
+    - 3,5: más **5.00** · menos **1.17**
+    - 4,5: más **11.00** · menos **1.05**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **1.08**  ·  2 **5.50**
+- **To Score In Both Halves By Teams:** 1 **1.53**  ·  2 **9.00**
+- **Win Both Halves:** 1 **2.10**  ·  2 **51.00**
+- **Results/Both Teams Score:** Home/Yes **2.40**  ·  Draw/Yes **7.50**  ·  Away/Yes **21.00**  ·  Home/No **2.10**  ·  Draw/No **26.00**  ·  Away/No **26.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **3.10**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **4.33**
+- **Home Corners Over/Under:**
+    - 7,5: más **1.67** · menos **2.10**
+- **Away Corners Over/Under:**
+    - 2,5: más **1.67** · menos **2.10**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **1.95**  ·  Menos de 5 **2.50**  ·  Más de 5.5 **2.00**  ·  Menos de 5.5 **1.80**
 
 ## Estadísticas de equipo
 | | Heerenveen (total) | Heerenveen en casa | De Treffers (total) | De Treffers fuera |

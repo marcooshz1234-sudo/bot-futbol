@@ -1,13 +1,13 @@
 # Wolves – Southampton
 **Championship** · Regular Season - 19 · 05/12/2026 16:00 (hora España) · Molineux Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
 
 ## Cuotas Bet365
-_Actualizadas: 01/12 02:57_
+_Actualizadas: 02/12 03:16_
 
-- **1X2:** 1 **1.75**  ·  X **3.75**  ·  2 **3.90**
-- **Doble oportunidad:** 1X **1.25**  ·  12 **1.25**  ·  X2 **2.00**
+- **1X2:** 1 **1.70**  ·  X **3.80**  ·  2 **4.10**
+- **Doble oportunidad:** 1X **1.20**  ·  12 **1.22**  ·  X2 **2.00**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
@@ -22,22 +22,22 @@ _Actualizadas: 01/12 02:57_
     - 2,5: más **6.50** · menos **1.11**
 - **Goles del local:**
     - 0,5: más **1.14** · menos **5.50**
-    - 1,5: más **1.67** · menos **2.10**
-    - 2,5: más **3.25** · menos **1.33**
-    - 3,5: más **7.00** · menos **1.10**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
-    - 0,5: más **1.40** · menos **2.75**
-    - 1,5: más **3.00** · menos **1.36**
-    - 2,5: más **8.00** · menos **1.08**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
     - 10: más **1.82** · menos **1.98**
     - 10,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **1.67**  ·  X **8.50**  ·  2 **2.60**
 - **1X2 descanso:** 1 **2.30**  ·  X **2.38**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.18** · menos **4.50**
-    - 1,5: más **1.83** · menos **1.83**
-    - 2,5: más **3.75** · menos **1.25**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
     - 3,5: más **10.00** · menos **1.06**
 - **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**

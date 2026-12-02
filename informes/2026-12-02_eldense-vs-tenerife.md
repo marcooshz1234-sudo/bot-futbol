@@ -1,12 +1,12 @@
 # Eldense – Tenerife
 **Copa del Rey** · Round of 64 · 02/12/2026 20:00 (hora España) · Estadio Nuevo Pepico Amat
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
 
 ## Cuotas Bet365
-_Actualizadas: 01/12 02:56_
+_Actualizadas: 02/12 03:15_
 
-- **1X2:** 1 **2.40**  ·  X **2.90**  ·  2 **3.25**
+- **1X2:** 1 **2.30**  ·  X **2.90**  ·  2 **3.40**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.40**  ·  X2 **1.53**
 - **Ambos marcan:** Sí **1.95**  ·  No **1.80**
 - **Goles más/menos:**
@@ -36,7 +36,7 @@ _Actualizadas: 01/12 02:56_
     - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.00** · menos **1.12**
 - **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
-- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
 - **To Win Either Half:** 1 **1.80**  ·  2 **2.10**
 - **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **5.50**
 - **Win Both Halves:** 1 **9.00**  ·  2 **13.00**
@@ -47,7 +47,7 @@ _Actualizadas: 01/12 02:56_
 - **Away Corners Over/Under:**
     - 4,5: más **2.10** · menos **1.67**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
-- **Anytime Goal Scorer:** Jorge Moreno **13.00**  ·  Enric Gallego **2.75**  ·  Waldo Rubio **5.00**  ·  Daniel Fernandez **6.00**  ·  Cesar Alvarez **13.00**  ·  David Rodriguez Ramos **13.00**  ·  Jose Leon **15.00**  ·  Ivan Chapela **4.00**  ·  Marc Mateu **13.00**  ·  Chavez Fidel **4.50**  ·  Gerard Valentin **6.00**  ·  Jordi Martin **8.00**  ·  Nacho Gil **4.75**  ·  Martin Pecar **5.00**  ·  Grant-Leon Ranos **4.00**  ·  Anes Krdzalic **9.00**  ·  Roko Jureskin **13.00**  ·  Jesus Clemente **8.00**  ·  Manuel Nieto **2.75**  ·  Alejandro Ibarrondo **6.50**  ·  Jesus Alvarez Aguado **10.00**  ·  Victor Moreno **3.75**  ·  Christian Gomis **4.00**  ·  Javier Olaizola **9.00**  ·  Antonio David **9.00**  ·  Mauro Pitton **6.50**  ·  Anthony Landazuri **13.00**  ·  Carlos Guirao **11.00**  ·  Javi Martinez **5.00**  ·  Roberto Lopez **5.00**  ·  Floris Smand **11.00**  ·  David Rodriguez **8.00**  ·  David Ruiz **7.50**  ·  Baba Diocou **5.00**  ·  Neal Viereck **10.00**  ·  Jorge Rastrojo **3.20**  ·  Marcos Bustillo **7.50**  ·  Mariano Carmona **3.20**  ·  Guillermo Macho **9.00**  ·  Borja Calvo **8.00**  ·  Noel Lopez **4.75**  ·  Juanjo Sanchez **8.00**  ·  Dinis Rodrigues **2.75**  ·  Iker Carbonell **11.00**  ·  Cristian Amarillo **5.00**  ·  Pau Cabanes **2.62**  ·  Justin Smith **5.00**  ·  Fabricio **8.00**  ·  Alex Serradell **13.00**  ·  Juan Larios **6.50**  ·  Julien Yanda **10.00**  ·  Iker Ortega **15.00**  ·  Aingeru Olabarrieta **3.50**
+- **Anytime Goal Scorer:** Jorge Moreno **13.00**  ·  Enric Gallego **2.75**  ·  Waldo Rubio **5.00**  ·  Daniel Fernandez **6.00**  ·  Cesar Alvarez **13.00**  ·  David Rodriguez Ramos **13.00**  ·  Jose Leon **15.00**  ·  Ivan Chapela **4.00**  ·  Marc Mateu **13.00**  ·  Chavez Fidel **4.33**  ·  Gerard Valentin **6.00**  ·  Jordi Martin **8.00**  ·  Nacho Gil **4.75**  ·  Martin Pecar **5.00**  ·  Grant-Leon Ranos **4.00**  ·  Anes Krdzalic **9.00**  ·  Roko Jureskin **13.00**  ·  Jesus Clemente **8.00**  ·  Manuel Nieto **2.75**  ·  Alejandro Ibarrondo **6.50**  ·  Jesus Alvarez Aguado **10.00**  ·  Victor Moreno **3.75**  ·  Christian Gomis **3.75**  ·  Javier Olaizola **9.00**  ·  Antonio David **9.00**  ·  Mauro Pitton **6.50**  ·  Anthony Landazuri **13.00**  ·  Carlos Guirao **11.00**  ·  Javi Martinez **5.00**  ·  Roberto Lopez **5.00**  ·  Floris Smand **11.00**  ·  David Rodriguez **8.00**  ·  David Ruiz **7.50**  ·  Baba Diocou **5.00**  ·  Neal Viereck **10.00**  ·  Jorge Rastrojo **3.10**  ·  Marcos Bustillo **7.50**  ·  Mariano Carmona **3.10**  ·  Guillermo Macho **9.00**  ·  Borja Calvo **8.00**  ·  Noel Lopez **4.75**  ·  Juanjo Sanchez **8.00**  ·  Dinis Rodrigues **2.75**  ·  Iker Carbonell **11.00**  ·  Cristian Amarillo **5.00**  ·  Pau Cabanes **2.60**  ·  Justin Smith **5.00**  ·  Fabricio **8.00**  ·  Alex Serradell **13.00**  ·  Juan Larios **6.50**  ·  Julien Yanda **10.00**  ·  Iker Ortega **15.00**  ·  Aingeru Olabarrieta **3.50**
 
 ## Estadísticas de equipo
 | | Eldense (total) | Eldense en casa | Tenerife (total) | Tenerife fuera |

@@ -1,10 +1,10 @@
 # Benfica B – AVS
 **Segunda Liga** · Regular Season - 11 · 02/12/2026 19:00 (hora España) · Caixa Futebol Campus
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
 
 ## Cuotas Bet365
-_Actualizadas: 01/12 02:56_
+_Actualizadas: 02/12 03:15_
 
 - **1X2:** 1 **1.67**  ·  X **3.75**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.22**  ·  X2 **2.00**
@@ -29,8 +29,9 @@ _Actualizadas: 01/12 02:56_
     - 1,5: más **3.00** · menos **1.36**
     - 2,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
-    - 9,5: más **1.90** · menos **1.90**
-- **Córners 1X2:** 1 **1.30**  ·  X **9.50**  ·  2 **4.00**
+    - 9,5: más **1.73** · menos **2.00**
+    - 10: más **2.02** · menos **1.78**
+- **Córners 1X2:** 1 **1.33**  ·  X **9.50**  ·  2 **3.75**
 - **1X2 descanso:** 1 **2.25**  ·  X **2.40**  ·  2 **4.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.18** · menos **4.50**
@@ -47,8 +48,8 @@ _Actualizadas: 01/12 02:56_
 - **Home Corners Over/Under:**
     - 6,5: más **2.10** · menos **1.67**
 - **Away Corners Over/Under:**
-    - 3,5: más **2.20** · menos **1.62**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
+    - 3,5: más **1.91** · menos **1.80**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **1.90**  ·  Menos de 4.5 **1.90**
 
 ## Estadísticas de equipo
 | | Benfica B (total) | Benfica B en casa | AVS (total) | AVS fuera |

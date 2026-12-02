@@ -1,13 +1,13 @@
 # Mirandes – Leganes
 **Copa del Rey** · Round of 64 · 02/12/2026 20:00 (hora España) · Estadio Municipal de Anduva
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
 
 ## Cuotas Bet365
-_Actualizadas: 01/12 02:56_
+_Actualizadas: 02/12 03:15_
 
-- **1X2:** 1 **2.62**  ·  X **3.25**  ·  2 **2.62**
-- **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.44**
+- **1X2:** 1 **2.70**  ·  X **3.10**  ·  2 **2.70**
+- **Doble oportunidad:** 1X **1.44**  ·  12 **1.36**  ·  X2 **1.44**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **11.00**
@@ -42,8 +42,8 @@ _Actualizadas: 01/12 02:56_
 - **To Win Either Half:** 1 **1.80**  ·  2 **1.80**
 - **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **3.75**
 - **Win Both Halves:** 1 **9.00**  ·  2 **9.00**
-- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.00**  ·  Home/No **5.00**  ·  Draw/No **11.00**  ·  Away/No **5.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.50**
+- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.00**  ·  Away/Yes **5.00**  ·  Home/No **5.00**  ·  Draw/No **11.00**  ·  Away/No **5.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.60**
 - **Home Corners Over/Under:**
     - 4,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**

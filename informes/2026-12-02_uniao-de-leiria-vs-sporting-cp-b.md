@@ -1,20 +1,20 @@
 # União de Leiria – Sporting CP B
 **Segunda Liga** · Regular Season - 11 · 02/12/2026 21:15 (hora España) · Estádio Dr. Magalhães Pessoa
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
 
 ## Cuotas Bet365
-_Actualizadas: 01/12 02:56_
+_Actualizadas: 02/12 03:15_
 
 - **1X2:** 1 **2.10**  ·  X **3.40**  ·  2 **3.10**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.30**  ·  X2 **1.70**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **11.00**
-    - 1,5: más **1.28** · menos **3.50**
-    - 2,5: más **1.90** · menos **1.90**
+    - 1,5: más **1.25** · menos **3.75**
+    - 2,5: más **1.85** · menos **1.95**
     - 3,5: más **3.25** · menos **1.33**
-    - 4,5: más **6.50** · menos **1.11**
+    - 4,5: más **6.00** · menos **1.12**
     - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
@@ -30,8 +30,8 @@ _Actualizadas: 01/12 02:56_
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **7.00** · menos **1.10**
 - **Córners más/menos:**
-    - 9,5: más **2.00** · menos **1.80**
-- **Córners 1X2:** 1 **1.67**  ·  X **8.00**  ·  2 **2.60**
+    - 9,5: más **1.91** · menos **1.80**
+- **Córners 1X2:** 1 **1.57**  ·  X **8.00**  ·  2 **2.75**
 - **1X2 descanso:** 1 **2.75**  ·  X **2.20**  ·  2 **3.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -47,8 +47,9 @@ _Actualizadas: 01/12 02:56_
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.50**
 - **Home Corners Over/Under:**
     - 4,5: más **1.62** · menos **2.20**
+    - 5,5: más **2.10** · menos **1.67**
 - **Away Corners Over/Under:**
-    - 3,5: más **1.62** · menos **2.20**
+    - 3,5: más **1.67** · menos **2.10**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.50**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
 
 ## Estadísticas de equipo

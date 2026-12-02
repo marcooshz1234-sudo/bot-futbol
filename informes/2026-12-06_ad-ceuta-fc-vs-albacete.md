@@ -1,29 +1,80 @@
 # AD Ceuta FC – Albacete
 **Segunda División** · Regular Season - 17 · 06/12/2026 18:30 (hora España) · Estadio Municipal Alfonso Murube
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 01/12 02:59._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 02/12 03:18_
+
+- **1X2:** 1 **2.55**  ·  X **3.30**  ·  2 **2.55**
+- **Doble oportunidad:** 1X **1.50**  ·  12 **1.33**  ·  X2 **1.50**
+- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.70** · menos **2.10**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
+- **Córners más/menos:**
+    - 10: más **1.85** · menos **1.95**
+    - 10,5: más **2.00** · menos **1.73**
+- **Córners 1X2:** 1 **1.80**  ·  X **8.00**  ·  2 **2.38**
+- **1X2 descanso:** 1 **3.10**  ·  X **2.30**  ·  2 **3.10**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **1.80**  ·  2 **1.80**
+- **To Score In Both Halves By Teams:** 1 **3.40**  ·  2 **3.40**
+- **Win Both Halves:** 1 **9.00**  ·  2 **9.00**
+- **Results/Both Teams Score:** Home/Yes **4.50**  ·  Draw/Yes **4.00**  ·  Away/Yes **4.50**  ·  Home/No **5.00**  ·  Draw/No **13.00**  ·  Away/No **5.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.75**
+- **Home Corners Over/Under:**
+    - 5,5: más **2.00** · menos **1.73**
+- **Away Corners Over/Under:**
+    - 4,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.82**  ·  Menos de 4.5 **1.98**
+- **Home Player Shots:** Joaquin Gonzalez - 1 **1.44**  ·  Joaquin Gonzalez - 2 **3.00**  ·  Joaquin Gonzalez - 3 **7.00**  ·  Joaquin Gonzalez - 4 **19.00**  ·  Jordi Escobar - 1 **1.01**  ·  Cedric Teguia - 1 **1.10**  ·  Omar Sadik - 1 **1.05**  ·  Chidiebere Okoro - 1 **1.11**  ·  Kialy Kone - 1 **1.11**  ·  Jose Angel Campana - 1 **1.18**  ·  Alejandro Camacho - 1 **1.10**  ·  Kenneth Obinna - 1 **1.18**  ·  Kuki Zalazar - 1 **1.07**  ·  Marino Illescas - 1 **1.17**  ·  Alejandro Melendez - 1 **1.33**  ·  Anuar - 1 **1.28**  ·  Mawuli Mensah - 1 **1.33**  ·  Sanchez Salvi - 1 **1.33**  ·  Yann Bodiger - 1 **1.33**  ·  Adrian Romero - 1 **1.53**  ·  Jose Matos - 1 **1.44**  ·  Victor Corral - 1 **1.50**  ·  Alex Petxarroman - 1 **1.62**  ·  Adrian Lapena - 1 **1.67**  ·  Carlos Hernandez - 1 **1.73**  ·  Carlos Reduello Nimo - 1 **1.80**  ·  Albert Caparros Guzman - 1 **2.38**  ·  Daniel Mas - 1 **2.00**  ·  Josemi Gomez - 1 **2.00**  ·  Jordi Escobar - 2 **1.08**  ·  Cedric Teguia - 2 **1.44**  ·  Omar Sadik - 2 **1.28**  ·  Chidiebere Okoro - 2 **1.53**  ·  Kialy Kone - 2 **1.53**  ·  Jose Angel Campana - 2 **1.80**  ·  Alejandro Camacho - 2 **1.44**  ·  Kenneth Obinna - 2 **1.80**  ·  Kuki Zalazar - 2 **1.36**  ·  Marino Illescas - 2 **1.67**  ·  Alejandro Melendez - 2 **2.38**  ·  Anuar - 2 **2.20**  ·  Mawuli Mensah - 2 **2.38**  ·  Sanchez Salvi - 2 **2.38**  ·  Yann Bodiger - 2 **2.38**  ·  Adrian Romero - 2 **3.40**  ·  Jose Matos - 2 **3.00**  ·  Victor Corral - 2 **3.25**  ·  Alex Petxarroman - 2 **3.75**  ·  Adrian Lapena - 2 **4.00**  ·  Carlos Hernandez - 2 **4.33**  ·  Carlos Reduello Nimo - 2 **4.33**  ·  Albert Caparros Guzman - 2 **8.00**  ·  Daniel Mas - 2 **5.50**  ·  Josemi Gomez - 2 **5.50**  ·  Jordi Escobar - 3 **1.28**  ·  Cedric Teguia - 3 **2.25**  ·  Omar Sadik - 3 **1.83**  ·  Chidiebere Okoro - 3 **2.50**  ·  Kialy Kone - 3 **2.50**  ·  Jose Angel Campana - 3 **3.40**  ·  Alejandro Camacho - 3 **2.38**  ·  Kenneth Obinna - 3 **3.25**  ·  Kuki Zalazar - 3 **2.10**  ·  Marino Illescas - 3 **3.00**  ·  Alejandro Melendez - 3 **5.50**  ·  Anuar - 3 **4.33**  ·  Mawuli Mensah - 3 **5.50**  ·  Sanchez Salvi - 3 **5.50**  ·  Yann Bodiger - 3 **5.50**  ·  Adrian Romero - 3 **9.00**  ·  Jose Matos - 3 **7.00**  ·  Victor Corral - 3 **8.00**  ·  Alex Petxarroman - 3 **10.00**  ·  Adrian Lapena - 3 **11.00**  ·  Carlos Hernandez - 3 **13.00**  ·  Carlos Reduello Nimo - 3 **13.00**  ·  Jordi Escobar - 4 **1.73**  ·  Cedric Teguia - 4 **4.00**  ·  Omar Sadik - 4 **3.00**  ·  Chidiebere Okoro - 4 **4.50**  ·  Kialy Kone - 4 **4.50**  ·  Jose Angel Campana - 4 **7.00**  ·  Alejandro Camacho - 4 **4.33**  ·  Kenneth Obinna - 4 **7.00**  ·  Kuki Zalazar - 4 **3.50**  ·  Marino Illescas - 4 **6.00**  ·  Alejandro Melendez - 4 **13.00**  ·  Anuar - 4 **11.00**  ·  Jordi Escobar - 5 **2.50**  ·  Cedric Teguia - 5 **9.00**  ·  Omar Sadik - 5 **5.50**  ·  Jordi Escobar - 6 **4.00**  ·  Cedric Teguia - 6 **17.00**  ·  Jordi Escobar - 7 **7.00**  ·  Umaru Konare - 3 **2.00**  ·  Umaru Konare - 1 **1.07**  ·  Daniel Mas - 3 **17.00**  ·  Josemi Gomez - 3 **17.00**  ·  Albert Caparros Guzman - 3 **21.00**  ·  Sanchez Salvi - 4 **13.00**  ·  Yann Bodiger - 4 **13.00**  ·  Adrian Romero - 4 **21.00**  ·  Victor Corral - 4 **21.00**  ·  Jose Matos - 4 **19.00**  ·  Alex Petxarroman - 4 **21.00**  ·  Chidiebere Okoro - 5 **10.00**  ·  Kialy Kone - 5 **10.00**  ·  Jose Angel Campana - 5 **15.00**  ·  Alejandro Camacho - 5 **9.00**  ·  Kenneth Obinna - 5 **15.00**  ·  Kuki Zalazar - 5 **7.00**  ·  Marino Illescas - 5 **13.00**  ·  Anuar - 5 **21.00**  ·  Sanchez Salvi - 5 **21.00**  ·  Omar Sadik - 6 **11.00**  ·  Chidiebere Okoro - 6 **21.00**  ·  Kialy Kone - 6 **21.00**  ·  Alejandro Camacho - 6 **19.00**  ·  Kuki Zalazar - 6 **15.00**  ·  Marino Illescas - 6 **21.00**  ·  Omar Sadik - 7 **21.00**  ·  Jordi Escobar - 8 **13.00**  ·  Jordi Escobar - 9 **21.00**  ·  Umaru Konare - 2 **1.36**  ·  Umaru Konare - 4 **3.50**  ·  Umaru Konare - 5 **6.50**  ·  Umaru Konare - 6 **13.00**  ·  Mawuli Mensah - 4 **13.00**  ·  Arick Betancourt - 1 **1.44**  ·  Toni Abad - 1 **1.80**  ·  Arick Betancourt - 2 **3.00**  ·  Toni Abad - 2 **4.33**  ·  Arick Betancourt - 3 **7.00**  ·  Toni Abad - 3 **13.00**  ·  Arick Betancourt - 4 **19.00**  ·  Umaru Konare - 7 **21.00**  ·  Adrian Lapena - 4 **21.00**  ·  Mawuli Mensah - 5 **21.00**  ·  Kuki Zalazar - 7 **21.00**  ·  Edgar Sevikyan - 1 **1.33**  ·  Edgar Sevikyan - 2 **2.38**  ·  Edgar Sevikyan - 3 **5.00**  ·  Edgar Sevikyan - 4 **13.00**  ·  Edgar Sevikyan - 5 **21.00**  ·  Abraham Buena Espinosa - 1 **1.33**  ·  Abraham Buena Espinosa - 2 **2.38**  ·  Abraham Buena Espinosa - 3 **5.00**  ·  Abraham Buena Espinosa - 4 **13.00**  ·  Magno Murillo - 1 **2.00**  ·  Magno Murillo - 2 **5.50**  ·  Magno Murillo - 3 **17.00**  ·  Abraham Buena Espinosa - 5 **21.00**
+- **Away Player Shots:** Diego Rodriguez - 2 **1.80**  ·  Diego Rodriguez - 3 **3.25**  ·  Diego Rodriguez - 4 **7.00**  ·  Diego Rodriguez - 5 **15.00**  ·  Diego Rodriguez - 6 **21.00**  ·  Agustin Medina - 1 **1.04**  ·  Agustin Medina - 2 **1.22**  ·  Agustin Medina - 3 **1.67**  ·  Agustin Medina - 4 **2.62**  ·  Agustin Medina - 5 **4.33**  ·  Mario Soberon - 1 **1.02**  ·  Samuel Obeng - 1 **1.02**  ·  Antonio Puertas - 1 **1.03**  ·  Fabio Garcia-Moreno - 1 **1.03**  ·  Alex Rubio - 1 **1.04**  ·  Higinio Marin - 1 **1.04**  ·  Jose Corpas - 1 **1.04**  ·  Tomas Ingles - 1 **1.05**  ·  Roberto Gonzalez - 1 **1.05**  ·  Victor San Bartolome - 1 **1.10**  ·  Victor Valverde - 1 **1.08**  ·  Sergio Ortuno - 1 **1.14**  ·  Diego Rodriguez - 1 **1.18**  ·  Hugo Martinez Capi - 1 **1.25**  ·  Antonio Pacheco - 1 **1.33**  ·  Javi Villar - 1 **1.44**  ·  Antono Velilla - 1 **1.57**  ·  Fran Gamez - 1 **1.73**  ·  Carlos Neva - 1 **1.62**  ·  Marmol Lluis Lopez - 1 **1.83**  ·  Lorenzo Aguado - 1 **1.80**  ·  Daniel Bernabeu - 1 **2.38**  ·  Javier Moreno - 1 **2.38**  ·  Jesus Vallejo - 1 **2.38**  ·  Pepe Sanchez - 1 **2.38**  ·  Mario Soberon - 2 **1.14**  ·  Samuel Obeng - 2 **1.14**  ·  Antonio Puertas - 2 **1.17**  ·  Fabio Garcia-Moreno - 2 **1.20**  ·  Alex Rubio - 2 **1.22**  ·  Higinio Marin - 2 **1.22**  ·  Jose Corpas - 2 **1.22**  ·  Tomas Ingles - 2 **1.28**  ·  Roberto Gonzalez - 2 **1.28**  ·  Victor San Bartolome - 2 **1.44**  ·  Victor Valverde - 2 **1.44**  ·  Sergio Ortuno - 2 **1.67**  ·  Hugo Martinez Capi - 2 **2.10**  ·  Antonio Pacheco - 2 **2.38**  ·  Javi Villar - 2 **3.00**  ·  Antono Velilla - 2 **3.50**  ·  Fran Gamez - 2 **4.33**  ·  Carlos Neva - 2 **3.75**  ·  Marmol Lluis Lopez - 2 **4.50**  ·  Lorenzo Aguado - 2 **4.33**  ·  Daniel Bernabeu - 2 **8.00**  ·  Javier Moreno - 2 **8.00**  ·  Jesus Vallejo - 2 **8.00**  ·  Pepe Sanchez - 2 **8.00**  ·  Mario Soberon - 3 **1.40**  ·  Samuel Obeng - 3 **1.44**  ·  Antonio Puertas - 3 **1.53**  ·  Fabio Garcia-Moreno - 3 **1.62**  ·  Alex Rubio - 3 **1.67**  ·  Higinio Marin - 3 **1.67**  ·  Jose Corpas - 3 **1.67**  ·  Tomas Ingles - 3 **1.83**  ·  Roberto Gonzalez - 3 **1.83**  ·  Victor San Bartolome - 3 **2.25**  ·  Victor Valverde - 3 **2.25**  ·  Sergio Ortuno - 3 **2.75**  ·  Hugo Martinez Capi - 3 **4.33**  ·  Antonio Pacheco - 3 **5.50**  ·  Javi Villar - 3 **7.00**  ·  Antono Velilla - 3 **10.00**  ·  Fran Gamez - 3 **13.00**  ·  Carlos Neva - 3 **10.00**  ·  Marmol Lluis Lopez - 3 **15.00**  ·  Lorenzo Aguado - 3 **13.00**  ·  Daniel Bernabeu - 3 **21.00**  ·  Javier Moreno - 3 **21.00**  ·  Jesus Vallejo - 3 **21.00**  ·  Pepe Sanchez - 3 **21.00**  ·  Mario Soberon - 4 **2.00**  ·  Samuel Obeng - 4 **2.00**  ·  Antonio Puertas - 4 **2.25**  ·  Fabio Garcia-Moreno - 4 **2.38**  ·  Alex Rubio - 4 **2.62**  ·  Higinio Marin - 4 **2.62**  ·  Jose Corpas - 4 **2.62**  ·  Tomas Ingles - 4 **3.00**  ·  Roberto Gonzalez - 4 **3.00**  ·  Victor San Bartolome - 4 **4.00**  ·  Victor Valverde - 4 **4.00**  ·  Sergio Ortuno - 4 **6.00**  ·  Hugo Martinez Capi - 4 **10.00**  ·  Antonio Pacheco - 4 **13.00**  ·  Javi Villar - 4 **19.00**  ·  Mario Soberon - 5 **3.25**  ·  Samuel Obeng - 5 **3.40**  ·  Antonio Puertas - 5 **3.75**  ·  Fabio Garcia-Moreno - 5 **4.00**  ·  Alex Rubio - 5 **4.33**  ·  Higinio Marin - 5 **4.50**  ·  Jose Corpas - 5 **4.33**  ·  Tomas Ingles - 5 **5.50**  ·  Roberto Gonzalez - 5 **5.50**  ·  Victor San Bartolome - 5 **8.00**  ·  Victor Valverde - 5 **8.00**  ·  Sergio Ortuno - 5 **13.00**  ·  Mario Soberon - 6 **5.50**  ·  Samuel Obeng - 6 **5.50**  ·  Antonio Puertas - 6 **6.50**  ·  Fabio Garcia-Moreno - 6 **8.00**  ·  Agustin Medina - 6 **9.00**  ·  Alex Rubio - 6 **8.00**  ·  Higinio Marin - 6 **9.00**  ·  Jose Corpas - 6 **9.00**  ·  Tomas Ingles - 6 **11.00**  ·  Roberto Gonzalez - 6 **11.00**  ·  Victor San Bartolome - 6 **17.00**  ·  Mario Soberon - 7 **10.00**  ·  Samuel Obeng - 7 **11.00**  ·  Antonio Puertas - 7 **13.00**  ·  Fabio Garcia-Moreno - 7 **15.00**  ·  Agustin Medina - 7 **17.00**  ·  Alex Rubio - 7 **17.00**  ·  Higinio Marin - 7 **17.00**  ·  Jose Corpas - 7 **17.00**  ·  Agustin Albarracin - 1 **1.05**  ·  Agustin Albarracin - 2 **1.25**  ·  Agustin Albarracin - 3 **1.73**  ·  Agustin Albarracin - 4 **2.75**  ·  Agustin Albarracin - 5 **5.00**  ·  El Haddadi Munir - 1 **1.04**  ·  El Haddadi Munir - 2 **1.25**  ·  El Haddadi Munir - 3 **1.73**  ·  El Haddadi Munir - 4 **2.62**  ·  Antono Velilla - 4 **21.00**  ·  El Haddadi Munir - 5 **4.50**  ·  Antonio Pacheco - 5 **21.00**  ·  Hugo Martinez Capi - 5 **21.00**  ·  Agustin Albarracin - 6 **10.00**  ·  El Haddadi Munir - 6 **9.00**  ·  Victor Valverde - 6 **17.00**  ·  Sergio Ortuno - 6 **21.00**  ·  Agustin Albarracin - 7 **19.00**  ·  El Haddadi Munir - 7 **17.00**  ·  Roberto Gonzalez - 7 **21.00**  ·  Tomas Ingles - 7 **21.00**  ·  Victor Valverde - 7 **21.00**  ·  Antonio Puertas - 8 **21.00**  ·  Mario Soberon - 8 **19.00**  ·  Samuel Obeng - 8 **19.00**  ·  Alex Rubio - 8 **21.00**  ·  Fabio Garcia-Moreno - 8 **21.00**  ·  Higinio Marin - 8 **21.00**  ·  Carlos Neva - 4 **21.00**  ·  Javi Villar - 5 **21.00**  ·  Agustin Medina - 8 **21.00**  ·  Jose Corpas - 8 **21.00**  ·  Victor San Bartolome - 7 **21.00**  ·  Agustin Albarracin - 8 **21.00**  ·  Joaquin Domingo - 1 **1.57**  ·  Vicente Vidal - 1 **1.57**  ·  Joaquin Domingo - 2 **3.50**  ·  Vicente Vidal - 2 **3.50**  ·  Joaquin Domingo - 3 **10.00**  ·  Vicente Vidal - 3 **10.00**  ·  Joaquin Domingo - 4 **21.00**  ·  Vicente Vidal - 4 **21.00**  ·  Antonio Moreno - 1 **1.53**  ·  Antonio Moreno - 2 **3.40**  ·  Antonio Moreno - 3 **9.00**  ·  Antonio Moreno - 4 **21.00**  ·  Mario Soberon - 9 **21.00**
+- **Anytime Goal Scorer:** Agustin Albarracin **3.60**  ·  Alejandro Camacho **4.00**  ·  Daniel Bernabeu **15.00**  ·  Cedric Teguia **3.75**  ·  Mario Soberon **2.25**  ·  Yann Bodiger **7.50**  ·  Marmol Lluis Lopez **12.00**  ·  Jose Matos **9.00**  ·  Jose Corpas **3.75**  ·  Antonio Puertas **3.10**  ·  Sergio Ortuno **6.00**  ·  Fran Gamez **12.00**  ·  Higinio Marin **2.75**  ·  Agustin Medina **3.75**  ·  Alejandro Melendez **7.00**  ·  Antonio Pacheco **6.00**  ·  Javi Villar **7.00**  ·  Toni Abad **10.00**  ·  Adrian Lapena **9.00**  ·  Carlos Neva **10.00**  ·  Kuki Zalazar **4.50**  ·  Alex Petxarroman **12.00**  ·  Joaquin Gonzalez **7.00**  ·  Edgar Sevikyan **6.00**  ·  Jordi Escobar **2.40**  ·  Kialy Kone **4.00**  ·  Carlos Reduello Nimo **10.00**  ·  Albert Caparros Guzman **15.00**  ·  Marino Illescas **4.50**  ·  Victor Valverde **4.75**  ·  Antono Velilla **8.00**  ·  Mawuli Mensah **6.00**  ·  Adrian Romero **7.50**  ·  Diego Rodriguez **4.75**  ·  Roberto Gonzalez **3.75**  ·  Vicente Vidal **8.00**  ·  Jesus Vallejo **15.00**  ·  El Haddadi Munir **2.88**  ·  Victor San Bartolome **3.75**  ·  Alex Rubio **2.75**  ·  Arick Betancourt **7.00**  ·  Samuel Obeng **2.88**  ·  Fabio Garcia-Moreno **2.60**  ·  Kenneth Obinna **4.75**  ·  Tomas Ingles **3.10**  ·  Chidiebere Okoro **4.00**  ·  Daniel Mas **12.00**  ·  Josemi Gomez **12.00**  ·  Umaru Konare **3.40**  ·  Abraham Buena Espinosa **6.00**  ·  Antonio Moreno **7.50**  ·  Magno Murillo **12.00**  ·  Carlos Hernandez **12.00**  ·  Hugo Martinez Capi **5.50**  ·  Anuar **6.00**  ·  Omar Sadik **3.10**  ·  Lorenzo Aguado **10.00**  ·  Pepe Sanchez **15.00**  ·  Joaquin Domingo **8.00**  ·  Javier Moreno **15.00**
+- **Player to Score or Assist:** Agustin Albarracin **2.60**  ·  Alejandro Camacho **2.88**  ·  Daniel Bernabeu **7.00**  ·  Cedric Teguia **2.62**  ·  Mario Soberon **1.80**  ·  Yann Bodiger **4.00**  ·  Marmol Lluis Lopez **7.00**  ·  Jose Matos **4.00**  ·  Jose Corpas **2.00**  ·  Antonio Puertas **2.10**  ·  Sergio Ortuno **3.10**  ·  Fran Gamez **3.75**  ·  Higinio Marin **1.95**  ·  Agustin Medina **2.60**  ·  Alejandro Melendez **3.75**  ·  Antonio Pacheco **3.50**  ·  Javi Villar **3.40**  ·  Toni Abad **3.75**  ·  Adrian Lapena **4.00**  ·  Carlos Neva **4.00**  ·  Kuki Zalazar **2.60**  ·  Alex Petxarroman **4.50**  ·  Joaquin Gonzalez **3.25**  ·  Edgar Sevikyan **3.10**  ·  Jordi Escobar **1.91**  ·  Kialy Kone **2.50**  ·  Carlos Reduello Nimo **4.33**  ·  Albert Caparros Guzman **7.50**  ·  Marino Illescas **2.75**  ·  Victor Valverde **2.62**  ·  Antono Velilla **5.50**  ·  Mawuli Mensah **3.25**  ·  Adrian Romero **4.00**  ·  Diego Rodriguez **2.60**  ·  Roberto Gonzalez **2.50**  ·  Vicente Vidal **5.50**  ·  Jesus Vallejo **8.50**  ·  El Haddadi Munir **2.05**  ·  Victor San Bartolome **2.60**  ·  Alex Rubio **1.95**  ·  Arick Betancourt **3.75**  ·  Samuel Obeng **2.05**  ·  Fabio Garcia-Moreno **1.91**  ·  Kenneth Obinna **3.00**  ·  Tomas Ingles **2.10**  ·  Chidiebere Okoro **2.50**  ·  Daniel Mas **7.50**  ·  Josemi Gomez **7.50**  ·  Umaru Konare **2.60**  ·  Abraham Buena Espinosa **3.60**  ·  Antonio Moreno **3.60**  ·  Magno Murillo **7.50**  ·  Carlos Hernandez **7.50**  ·  Hugo Martinez Capi **3.25**  ·  Anuar **3.00**  ·  Omar Sadik **2.40**  ·  Lorenzo Aguado **3.75**  ·  Pepe Sanchez **7.00**  ·  Joaquin Domingo **3.60**  ·  Javier Moreno **8.50**
 
 ## Estadísticas de equipo
 | | AD Ceuta FC (total) | AD Ceuta FC en casa | Albacete (total) | Albacete fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 8 | 17 | 9 |
-| Forma (últimos 5) | DDDDD | DDDDV | VDVVV | DVVDD |
-| Balance | 2V 2E 13D | 1V 1E 6D | 6V 1E 10D | 2V 1E 6D |
-| Goles a favor / partido | 0,88 | 1,00 | 1,24 | 1,00 |
-| Goles en contra / partido | 2,29 | 1,88 | 1,47 | 1,78 |
-| Goles a favor 1ª parte | 0,29 | 0,38 | 0,71 | 0,44 |
-| Goles a favor 2ª parte | 0,59 | 0,62 | 0,53 | 0,56 |
-| Goles en contra 1ª parte | 0,94 | 0,88 | 0,65 | 0,89 |
-| Goles en contra 2ª parte | 1,35 | 1,00 | 0,82 | 0,89 |
-| Más de 1,5 goles | 100% | 100% | 82% | 89% |
-| Más de 2,5 goles | 65% | 50% | 59% | 56% |
-| Más de 3,5 goles | 35% | 25% | 24% | 22% |
-| Ambos marcan | 65% | 62% | 47% | 44% |
-| Portería a cero | 0% | 0% | 24% | 11% |
-| Se queda sin marcar | 35% | 38% | 29% | 44% |
+| Partidos analizados | 17 | 8 | 18 | 9 |
+| Forma (últimos 5) | DDDDD | DDDDV | VVDVV | DVVDD |
+| Balance | 2V 2E 13D | 1V 1E 6D | 7V 1E 10D | 2V 1E 6D |
+| Goles a favor / partido | 0,88 | 1,00 | 1,28 | 1,00 |
+| Goles en contra / partido | 2,29 | 1,88 | 1,44 | 1,78 |
+| Goles a favor 1ª parte | 0,29 | 0,38 | 0,78 | 0,44 |
+| Goles a favor 2ª parte | 0,59 | 0,62 | 0,50 | 0,56 |
+| Goles en contra 1ª parte | 0,94 | 0,88 | 0,61 | 0,89 |
+| Goles en contra 2ª parte | 1,35 | 1,00 | 0,83 | 0,89 |
+| Más de 1,5 goles | 100% | 100% | 83% | 89% |
+| Más de 2,5 goles | 65% | 50% | 61% | 56% |
+| Más de 3,5 goles | 35% | 25% | 22% | 22% |
+| Ambos marcan | 65% | 62% | 50% | 44% |
+| Portería a cero | 0% | 0% | 22% | 11% |
+| Se queda sin marcar | 35% | 38% | 28% | 44% |
 | xG a favor | 1,69 | 2,30 | 1,35 | 1,21 |
 | xG en contra | 2,12 | 2,28 | 1,64 | 1,98 |
 | Tiros / partido | 15,4 | 19,0 | 13,1 | 11,8 |
@@ -31,31 +82,31 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 | Tiros recibidos | 13,1 | 12,9 | 14,2 | 16,0 |
 | Tiros a puerta recibidos | 5,2 | 5,2 | 4,6 | 4,9 |
 | Posesión media % | 51 | 53 | 46 | 43 |
-| Córners a favor | 6,4 | 7,2 | 5,5 | 4,6 |
-| Córners en contra | 3,2 | 3,0 | 4,6 | 4,4 |
-| Córners a favor 1ª parte | 2,6 | 2,2 | 2,8 | 2,3 |
-| Córners a favor 2ª parte | 3,8 | 5,0 | 2,7 | 2,2 |
-| Córners totales del partido | 9,7 | 10,2 | 10,2 | 9,0 |
-| Córners totales 1ª parte | 4,4 | 4,0 | 4,9 | 4,4 |
-| Córners totales 2ª parte | 5,3 | 6,2 | 5,3 | 4,6 |
-| Más de 8,5 córners | 62% | 75% | 71% | 67% |
-| Más de 9,5 córners | 56% | 62% | 59% | 44% |
-| Más de 10,5 córners | 44% | 50% | 53% | 33% |
+| Córners a favor | 6,4 | 7,2 | 5,2 | 4,6 |
+| Córners en contra | 3,2 | 3,0 | 4,4 | 4,4 |
+| Córners a favor 1ª parte | 2,6 | 2,2 | 2,7 | 2,3 |
+| Córners a favor 2ª parte | 3,8 | 5,0 | 2,6 | 2,2 |
+| Córners totales del partido | 9,7 | 10,2 | 9,6 | 9,0 |
+| Córners totales 1ª parte | 4,4 | 4,0 | 4,6 | 4,4 |
+| Córners totales 2ª parte | 5,3 | 6,2 | 5,0 | 4,6 |
+| Más de 8,5 córners | 62% | 75% | 67% | 67% |
+| Más de 9,5 córners | 56% | 62% | 56% | 44% |
+| Más de 10,5 córners | 44% | 50% | 50% | 33% |
 | Faltas cometidas | 13,9 | 15,1 | 12,9 | 14,4 |
 | Faltas recibidas | 17,9 | 18,1 | 13,4 | 11,9 |
 | Amarillas propias | 2,6 | 3,1 | 2,4 | 2,7 |
-| Amarillas del rival | 3,1 | 3,4 | 2,6 | 2,0 |
-| Rojas / partido | 0,19 | 0,38 | 0,12 | 0,11 |
+| Amarillas del rival | 3,1 | 3,4 | 2,8 | 2,0 |
+| Rojas / partido | 0,19 | 0,38 | 0,17 | 0,11 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles AD Ceuta FC | Recibe AD Ceuta FC | Tarjetas AD Ceuta FC | Goles Albacete | Recibe Albacete | Tarjetas Albacete |
 |---|---|---|---|---|---|---|
 | 1-15' | 1 | 3 | 2 | 5 | 3 | 0 |
-| 16-30' | 0 | 10 | 9 | 4 | 3 | 5 |
-| 31-45' | 4 | 3 | 8 | 3 | 5 | 8 |
-| 46-60' | 1 | 7 | 4 | 2 | 5 | 10 |
-| 61-75' | 2 | 7 | 9 | 2 | 5 | 10 |
-| 76-90' | 7 | 9 | 21 | 5 | 4 | 10 |
+| 16-30' | 0 | 10 | 9 | 5 | 3 | 5 |
+| 31-45' | 4 | 3 | 8 | 4 | 5 | 10 |
+| 46-60' | 1 | 7 | 4 | 2 | 5 | 11 |
+| 61-75' | 2 | 7 | 9 | 2 | 5 | 11 |
+| 76-90' | 7 | 9 | 21 | 5 | 5 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -103,12 +154,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Albacete
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-01 | Copa del Rey | Albacete 2-1 Las Palmas | casa | –-– | – (–) - – (–) | 3-7 |
 | 2026-11-28 | Segunda División | Albacete 4-0 Tenerife | casa | 4-10 | 13 (8) - 11 (4) | 1-3 |
 | 2026-11-22 | Segunda División | Burgos 1-0 Albacete | fuera | 7-4 | 20 (2) - 14 (3) | 1-4 |
 | 2026-11-16 | Segunda División | Albacete 1-0 Celta de Vigo II | casa | 9-5 | 16 (6) - 11 (3) | 3-5 |
 | 2026-11-12 | Copa del Rey | Calvo Sotelo 0-3 Albacete | fuera | –-– | – (–) - – (–) | 2-1 |
 | 2026-11-07 | Segunda División | Leganes 1-3 Albacete | fuera | 5-9 | 13 (4) - 17 (7) | 6-5 |
-| 2026-10-31 | Segunda División | Albacete 2-1 Sabadell | casa | 7-6 | 5 (2) - 25 (5) | 1-3 |
 
 ## Jugadores de Albacete
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
