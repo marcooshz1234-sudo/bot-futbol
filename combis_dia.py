@@ -2041,6 +2041,11 @@ def pool_crudo(dia):
             pa = ex.get("partido") or {}
             if str(pa.get("fixture", {}).get("date", ""))[:10] != dia:
                 continue
+            # 02/12: el «Mallorca gana alguna parte» (Copa) salió del rescate y al publicar cayó por «fuera de las 5
+            # grandes»: el rescate respeta lo mismo que pool_partido
+            import grandes_ligas
+            if not grandes_ligas.liga_permitida((pa.get("league") or {}).get("id"), dia):
+                continue
             out += [p for p in _pool_partido(ex, hist, ap) if not gana_sin_motivo(ex, p)
                     and not (partido_flojo_de_goles(ex) and es_mas_goles(p))]
         except Exception:
@@ -2106,6 +2111,9 @@ def pool_rachas(dia):
             comp, liga = P.COMPETICION.get(lg, ex["partido"]["league"]["name"]), lg
         except Exception:
             continue   # sin el partido en nuestros datos, no
+        import grandes_ligas
+        if not grandes_ligas.liga_permitida(lg, dia):   # 02/12: igual que pool_partido
+            continue
         q = {"partido_id": int(fid), "mercado": m, "opcion": o, "cuota": float(x.get("cuota") or 0),
              "fecha": hora[:16], "texto": x.get("texto", ""), "detalle": dato, "motivos_fijos": motivos,
              "prob_aprendida": round(prob, 3), "local": loc.strip(), "visitante": vis.strip(),

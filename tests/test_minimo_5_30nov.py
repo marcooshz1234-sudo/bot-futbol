@@ -64,3 +64,13 @@ class Rachas(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RescateGrandes(unittest.TestCase):
+    """02/12: el rescate cogió «Mallorca gana alguna parte» (Copa) en un día de grandes y al publicar cayó."""
+    def test_pools_del_rescate_respetan_liga_permitida(self):
+        src = (Path(__file__).resolve().parent.parent / "combis_dia.py").read_text(encoding="utf-8")
+        cuerpo_crudo = src.split("def pool_crudo(dia):")[1].split("\ndef ")[0]
+        cuerpo_rachas = src.split("def pool_rachas(dia):")[1].split("\ndef ")[0]
+        self.assertIn("liga_permitida", cuerpo_crudo)
+        self.assertIn("liga_permitida", cuerpo_rachas)
