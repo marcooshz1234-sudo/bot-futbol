@@ -77,7 +77,7 @@
    "justa": 1.64,
    "ev": 0.036,
    "fuente": "las otras casas",
-   "edad_h": 6.1
+   "edad_h": 6.5
   },
   {
    "local": "Sestao River",
@@ -88,7 +88,7 @@
    "justa": 1.49,
    "ev": 0.024,
    "fuente": "las otras casas",
-   "edad_h": 6.1
+   "edad_h": 6.5
   },
   {
    "local": "Rayo Majadahonda",
@@ -99,7 +99,7 @@
    "justa": 2.13,
    "ev": -0.015,
    "fuente": "las otras casas",
-   "edad_h": 6.1
+   "edad_h": 6.5
   },
   {
    "local": "Heerenveen",
@@ -114,7 +114,7 @@
   }
  ],
  "ultima": {
-  "hora": "2026-12-02T09:20",
+  "hora": "2026-12-02T09:48",
   "revisadas": 0,
   "mejor": null
  },
