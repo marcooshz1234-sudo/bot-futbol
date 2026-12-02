@@ -4222,5 +4222,19 @@
     "rojo_de": "2026-12-02-pick-seguro",
     "requiere_ok": true,
     "sin_instagram": true
+  },
+  {
+    "id": "2026-12-02-verde-auto-2026-12-02-loca-th-0200-duelo",
+    "fecha": "2026-12-02T22:48",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Mohamed Belloumi: 2+ tiros\n✅ Liam Delap: 3+ tiros\n\n📈 Cuota @2,47\n\n¿Quién la llevaba? 👇💚",
+    "foto": "publicaciones/media/2026-12-02-verde-auto-2026-12-02-loca-th-0200-duelo.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-02-loca-th-0200-duelo",
+    "solo_en": [
+      "threads"
+    ]
   }
 ]
