@@ -6639,5 +6639,81 @@
    "cuota_bet365": 1.38,
    "prob_cuota": 0.602
   }
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "OC TIPSTER/5284",
+  "dia": "2026-12-02",
+  "hora": "21:30",
+  "local": "Barcelona",
+  "visitante": "Atletico Madrid",
+  "texto": "Crear apuesta: Barça gana + ambos marcan + Julián Álvarez 2+ remates + Joan García 2+ paradas",
+  "mercado": "Crear apuesta",
+  "opcion": "Barcelona gana + BTTS Sí + J. Álvarez 2+ remates + Joan García 2+ paradas",
+  "cuota": 3.25,
+  "stake": null,
+  "argumento": [
+   "El Barça en casa suele mandar, pero el Atleti llega en racha y tiene gol",
+   "Si el Atleti marca, Julián será quien más dispare de los suyos",
+   "Un partido abierto obliga al portero local a intervenir varias veces"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "CRIMINALPICKS/11316",
+  "dia": "2026-12-02",
+  "hora": "21:00",
+  "local": "Sestao River",
+  "visitante": "Villarreal",
+  "texto": "Villarreal gana (minicombi)",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 1.3,
+  "stake": null,
+  "combinada": "CRIMINALPICKS/11316",
+  "argumento": [
+   "Eliminatoria de Copa contra un equipo de categoría muy inferior",
+   "Aunque rote, el Villarreal tiene mucho más fondo de plantilla"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TipsPro🤙",
+  "fuente": "TipsPro/10274",
+  "dia": "2026-12-02",
+  "hora": "21:30",
+  "local": "Barcelona",
+  "visitante": "Atletico Madrid",
+  "texto": "Barcelona gana cualquier mitad",
+  "mercado": "Win Either Half",
+  "opcion": "Home",
+  "cuota": 1.19,
+  "stake": null,
+  "combinada": "TipsPro/10274",
+  "argumento": [
+   "Basta con que el Barça gane una de las dos partes",
+   "En el Camp Nou es raro que no domine al menos un tramo del partido"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️",
+  "fuente": "MAX ANALISTA/15684",
+  "dia": "2026-12-02",
+  "hora": "20:30",
+  "local": "Manchester City",
+  "visitante": "Leeds",
+  "texto": "Manchester City o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.22,
+  "stake": null,
+  "combinada": "MAX ANALISTA/15684",
+  "argumento": [
+   "El City en casa contra un Leeds que pelea abajo",
+   "La doble oportunidad cubre el empate si el City se atasca"
+  ],
+  "argumento_propio": true
  }
 ]
