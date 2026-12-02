@@ -4321,8 +4321,8 @@
     "cuentas": {
       "verde": 4,
       "rojo": 14,
-      "pendiente": 6,
-      "sin_datos": 0,
+      "pendiente": 4,
+      "sin_datos": 2,
       "no_jugo": 0,
       "sin_resolver": 6
     },
@@ -4462,13 +4462,13 @@
       {
         "id": "2026-12-02-loca-th-noche-2230-x50",
         "titulo": "🤑 LA DE x35,19 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 35.19
       },
       {
         "id": "2026-12-02-loca-th-noche-2300-hora",
         "titulo": "⏰ TODO A LAS 20:30 ⏰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 5.0
       }
     ],
@@ -4477,7 +4477,7 @@
       "rojo": 14,
       "total": 41
     },
-    "texto": "📊 BALANCE DEL MARTES: 4 DE 18 EN VERDE 📊\n\n❌ 🏆 COPA DEL REY - GANADORES\n❌ 🎰 COMBI POR 118 🎰\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💰🚀 LA DE x53,12 💰🚀 · 53,12\n⏳ 🤑💸 LA LOCURA DE x351 🤑💸 · pendiente\n❌ 🤑💸 COMBI POR 102 🤑💸\n❌ 💰🚀 COMBI x31,98 💰🚀 · 31,98\n❌ 🤑💸 COMBI x1.440 🤑💸 · 1,44\n❌ 🤑💸 COMBI x428 🤑💸\n❌ 💶 RETO: DE 1€ A 1.118€ 💶 · 1,12\n❌ Gana el Levante · 1,70\n✅ 🪜 Reto escalera · Día 1/7\n✅ Genoa: más de 6,5 remates · 1,67\n❌ Leif Davis: 1+ remate · 1,80\n❌ Vamos con la combi del martes familia 🔥\n❌ 🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x24,12! 🍀\n✅ Athletic Club marca 2 o más · 1,44\n✅ Gana el Alaves · 1,38\n⏳ Más de 1,5 goles en Arosa–Celta Vigo · 1,50 · pendiente\n⏳ 💰🚀 LA CENTENARIA x16,46 💰🚀 · 16,46 · pendiente\n⏳ Gana el Barcelona · 1,38 · pendiente\n❌ ⚽ AMBOS MARCAN MAÑANA ⚽\n⏳ 🤑 LA DE x35,19 🤑 · 35,19 · pendiente\n⏳ ⏰ TODO A LAS 20:30 ⏰ · 5,00 · pendiente\n\n✅ 4 acertadas · ❌ 14 falladas · ⏳ 6 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 4 DE 18 EN VERDE 📊\n\n❌ 🏆 COPA DEL REY - GANADORES\n❌ 🎰 COMBI POR 118 🎰\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💰🚀 LA DE x53,12 💰🚀 · 53,12\n⏳ 🤑💸 LA LOCURA DE x351 🤑💸 · pendiente\n❌ 🤑💸 COMBI POR 102 🤑💸\n❌ 💰🚀 COMBI x31,98 💰🚀 · 31,98\n❌ 🤑💸 COMBI x1.440 🤑💸 · 1,44\n❌ 🤑💸 COMBI x428 🤑💸\n❌ 💶 RETO: DE 1€ A 1.118€ 💶 · 1,12\n❌ Gana el Levante · 1,70\n✅ 🪜 Reto escalera · Día 1/7\n✅ Genoa: más de 6,5 remates · 1,67\n❌ Leif Davis: 1+ remate · 1,80\n❌ Vamos con la combi del martes familia 🔥\n❌ 🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x24,12! 🍀\n✅ Athletic Club marca 2 o más · 1,44\n✅ Gana el Alaves · 1,38\n⏳ Más de 1,5 goles en Arosa–Celta Vigo · 1,50 · pendiente\n⏳ 💰🚀 LA CENTENARIA x16,46 💰🚀 · 16,46 · pendiente\n⏳ Gana el Barcelona · 1,38 · pendiente\n❌ ⚽ AMBOS MARCAN MAÑANA ⚽\n❔ 🤑 LA DE x35,19 🤑 · 35,19 · faltan datos\n❔ ⏰ TODO A LAS 20:30 ⏰ · 5,00 · faltan datos\n\n✅ 4 acertadas · ❌ 14 falladas · ⏳ 6 sin resolver"
   },
   "2026-12-02": {
     "dia": "2026-12-02",
@@ -4485,8 +4485,8 @@
     "cuentas": {
       "verde": 0,
       "rojo": 4,
-      "pendiente": 25,
-      "sin_datos": 0,
+      "pendiente": 16,
+      "sin_datos": 9,
       "no_jugo": 0,
       "sin_resolver": 25
     },
@@ -4494,7 +4494,7 @@
       {
         "id": "2026-12-02-ganadores-premier",
         "titulo": "🏆 PREMIER LEAGUE - GANADORES",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4518,31 +4518,31 @@
       {
         "id": "2026-12-02-loca-th-0300-x50",
         "titulo": "🧨 LA DE x18,68 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 18.68
       },
       {
         "id": "2026-12-02-loca-th-0400-hora",
         "titulo": "🕘 TODO A LAS 20:30 🕘",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 5.34
       },
       {
         "id": "2026-12-02-loca-th-0500-tapados",
         "titulo": "🫣 LA DE LOS TAPADOS 🫣",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 16.95
       },
       {
         "id": "2026-12-02-loca-th-0600-x500",
         "titulo": "🤑💸 LA LOCURA DE x291 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-02-loca-th-0700-lista-corners",
         "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4572,13 +4572,13 @@
       {
         "id": "2026-12-02-loca-th-1100-x100",
         "titulo": "🤑💸 COMBI POR 67,59 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 67.59
       },
       {
         "id": "2026-12-02-loca-th-1130-hora",
         "titulo": "⏳ TODO A LAS 20:30 ⏳",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 3.41
       },
       {
@@ -4608,7 +4608,7 @@
       {
         "id": "2026-12-02-pick-seguro-5",
         "titulo": "Ruben Dias: comete 1+ falta",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.44
       },
       {
@@ -4667,10 +4667,10 @@
       }
     ],
     "picks": {
-      "verde": 11,
+      "verde": 7,
       "rojo": 5,
       "total": 77
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 4 EN VERDE 📊\n\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🧨 LA CENTENARIA x50,74 🧨 · 50,74 · pendiente\n❌ ⚽ AMBOS MARCAN HOY ⚽\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,47 · pendiente\n⏳ 🧨 LA DE x18,68 🧨 · 18,68 · pendiente\n⏳ 🕘 TODO A LAS 20:30 🕘 · 5,34 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 16,95 · pendiente\n⏳ 🤑💸 LA LOCURA DE x291 🤑💸 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n❌ 💶 RETO: DE 1€ A 915€ 💶\n⏳ 🎯 COMBI DE TIROS · BARCELONA vs ATLETICO MADRID 🎯 · 5,35 · pendiente\n❌ Real Sociedad marca · 1,36\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ 🤑💸 COMBI POR 67,59 🤑💸 · 67,59 · pendiente\n⏳ ⏳ TODO A LAS 20:30 ⏳ · 3,41 · pendiente\n⏳ 🧨 COMBI x36,74 🧨 · 36,74 · pendiente\n⏳ David Hancko: 1+ remate · 1,67 · pendiente\n⏳ Goncalo Guedes: 2+ remates · 1,40 · pendiente\n❌ 🤪 LA LOCURA DE x227 🤪\n⏳ Ruben Dias: comete 1+ falta · 1,44 · pendiente\n⏳ 🤑💸 COMBI x466 🤑💸 · pendiente\n⏳ Mallorca gana alguna de las dos partes · 1,44 · pendiente\n⏳ 🚨 COMBI ASTON VILLA – EVERTON 🚨 · 4,30 · pendiente\n⏳ Cole Palmer: comete 1+ falta · 1,80 · pendiente\n⏳ El partido de la noche, con un jugador en el foco 🎯 · 1,67 · pendiente\n⏳ Hoy hay partidazo: Newcastle 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · pendiente\n⏳ Hoy hay partidazo: Barcelona 🆚 Atletico Madrid 🇪🇸⭐ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,34 · pendiente\n⏳ 🎯 COMBI DE TIROS · TOTTENHAM vs FULHAM 🎯 · 3,18 · pendiente\n\n✅ 0 acertadas · ❌ 4 falladas · ⏳ 25 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 4 EN VERDE 📊\n\n❔ 🏆 PREMIER LEAGUE - GANADORES · faltan datos\n⏳ 🧨 LA CENTENARIA x50,74 🧨 · 50,74 · pendiente\n❌ ⚽ AMBOS MARCAN HOY ⚽\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,47 · pendiente\n❔ 🧨 LA DE x18,68 🧨 · 18,68 · faltan datos\n❔ 🕘 TODO A LAS 20:30 🕘 · 5,34 · faltan datos\n❔ 🫣 LA DE LOS TAPADOS 🫣 · 16,95 · faltan datos\n❔ 🤑💸 LA LOCURA DE x291 🤑💸 · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n❌ 💶 RETO: DE 1€ A 915€ 💶\n⏳ 🎯 COMBI DE TIROS · BARCELONA vs ATLETICO MADRID 🎯 · 5,35 · pendiente\n❌ Real Sociedad marca · 1,36\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n❔ 🤑💸 COMBI POR 67,59 🤑💸 · 67,59 · faltan datos\n❔ ⏳ TODO A LAS 20:30 ⏳ · 3,41 · faltan datos\n⏳ 🧨 COMBI x36,74 🧨 · 36,74 · pendiente\n⏳ David Hancko: 1+ remate · 1,67 · pendiente\n⏳ Goncalo Guedes: 2+ remates · 1,40 · pendiente\n❌ 🤪 LA LOCURA DE x227 🤪\n❔ Ruben Dias: comete 1+ falta · 1,44 · faltan datos\n⏳ 🤑💸 COMBI x466 🤑💸 · pendiente\n⏳ Mallorca gana alguna de las dos partes · 1,44 · pendiente\n⏳ 🚨 COMBI ASTON VILLA – EVERTON 🚨 · 4,30 · pendiente\n⏳ Cole Palmer: comete 1+ falta · 1,80 · pendiente\n⏳ El partido de la noche, con un jugador en el foco 🎯 · 1,67 · pendiente\n⏳ Hoy hay partidazo: Newcastle 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · pendiente\n⏳ Hoy hay partidazo: Barcelona 🆚 Atletico Madrid 🇪🇸⭐ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,34 · pendiente\n⏳ 🎯 COMBI DE TIROS · TOTTENHAM vs FULHAM 🎯 · 3,18 · pendiente\n\n✅ 0 acertadas · ❌ 4 falladas · ⏳ 25 sin resolver"
   }
 }
