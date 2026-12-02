@@ -69,28 +69,6 @@
  },
  "top": [
   {
-   "local": "Sestao River",
-   "visitante": "Villarreal",
-   "inicio": "2026-12-02T21:00",
-   "texto": "Ambos marcan en Sestao River–Villarreal",
-   "cuota": 1.75,
-   "justa": 1.64,
-   "ev": 0.066,
-   "fuente": "las otras casas",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Sestao River",
-   "visitante": "Villarreal",
-   "inicio": "2026-12-02T21:00",
-   "texto": "Más de 1,5 goles en la 2ª parte del Sestao River–Villarreal",
-   "cuota": 1.53,
-   "justa": 1.49,
-   "ev": 0.024,
-   "fuente": "las otras casas",
-   "edad_h": 0.3
-  },
-  {
    "local": "Heerenveen",
    "visitante": "De Treffers",
    "inicio": "2026-12-02T18:45",
@@ -147,7 +125,7 @@
   }
  ],
  "ultima": {
-  "hora": "2026-12-02T11:51",
+  "hora": "2026-12-02T12:12",
   "revisadas": 0,
   "mejor": null
  },
