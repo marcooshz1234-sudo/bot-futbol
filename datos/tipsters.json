@@ -6619,5 +6619,25 @@
    "cuota_bet365": 1.25,
    "prob_cuota": 0.787
   }
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/101552",
+  "dia": "2026-12-02",
+  "local": "Barcelona",
+  "visitante": "Atletico Madrid",
+  "partido_id": 1570555,
+  "texto": "Gana el Barcelona",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.66,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.38,
+   "prob_cuota": 0.602
+  }
  }
 ]

@@ -1,5 +1,14 @@
 {
  "tipster": {
+  "TRADER FOOTBALL || FREE👨🏼‍💻": {
+   "n": 23,
+   "verdes": 13,
+   "rojos": 4,
+   "nulos": 0,
+   "unidades": 3.64,
+   "resueltos_con_cuota": 17,
+   "prob_cuota": 10.875
+  },
   "Tipster Pérez": {
    "n": 22,
    "verdes": 7,
@@ -8,15 +17,6 @@
    "unidades": -1.9,
    "resueltos_con_cuota": 12,
    "prob_cuota": 8.625
-  },
-  "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 22,
-   "verdes": 13,
-   "rojos": 4,
-   "nulos": 0,
-   "unidades": 3.64,
-   "resueltos_con_cuota": 17,
-   "prob_cuota": 10.875
   },
   "INSIDER": {
    "n": 21,
@@ -227,7 +227,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 39,
+   "n": 40,
    "verdes": 24,
    "rojos": 10,
    "nulos": 0,
@@ -1082,6 +1082,13 @@
    "resueltos_con_cuota": 3,
    "prob_cuota": 1.719
   },
+  "Barcelona": {
+   "n": 3,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
   "Atletico Madrid": {
    "n": 2,
    "verdes": 1,
@@ -1117,13 +1124,6 @@
    "unidades": 0.61,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.621
-  },
-  "Barcelona": {
-   "n": 2,
-   "verdes": 0,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.0
   },
   "Espanyol": {
    "n": 2,
@@ -1532,7 +1532,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 140,
+   "n": 141,
    "verdes": 68,
    "rojos": 25,
    "nulos": 0,
@@ -1606,7 +1606,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 96,
+   "n": 97,
    "verdes": 37,
    "rojos": 20,
    "nulos": 0,
@@ -1669,7 +1669,7 @@
    "prob_cuota": 28.296
   },
   "La Liga": {
-   "n": 27,
+   "n": 28,
    "verdes": 5,
    "rojos": 4,
    "nulos": 0,
@@ -1804,7 +1804,7 @@
    "prob_cuota": 27.456
   },
   "local": {
-   "n": 63,
+   "n": 64,
    "verdes": 34,
    "rojos": 19,
    "nulos": 0,
@@ -1824,7 +1824,7 @@
  },
  "por_que": {
   "—": {
-   "n": 173,
+   "n": 174,
    "verdes": 51,
    "rojos": 33,
    "nulos": 0,
@@ -1898,7 +1898,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 241,
+   "n": 242,
    "verdes": 92,
    "rojos": 42,
    "nulos": 0,
