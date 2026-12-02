@@ -13447,14 +13447,6 @@
  ],
  "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️": [
   {
-   "id": "-1002181392017/15481",
-   "fecha": "2026-11-16T17:27",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-16T17:31",
-   "foto_ruta": "datos/tipsters_fotos/__15481.jpg"
-  },
-  {
    "id": "-1002181392017/15480",
    "fecha": "2026-11-16T17:27",
    "texto": "",
@@ -14955,6 +14947,13 @@
    "foto": true,
    "visto": "2026-12-02T16:55",
    "foto_ruta": "datos/tipsters_fotos/__15686.jpg"
+  },
+  {
+   "id": "-1002181392017/15691",
+   "fecha": "2026-12-02T19:53",
+   "texto": "CERRAMOS EN UNOS MINUTOS 🚨",
+   "foto": false,
+   "visto": "2026-12-02T19:59"
   }
  ],
  "INSIDER Tenis": [
@@ -24987,30 +24986,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/2025",
-   "fecha": "2026-11-29T07:25",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T07:29",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2025.jpg"
-  },
-  {
-   "id": "-1004443249454/2024",
-   "fecha": "2026-11-29T07:25",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/hC95K",
-   "foto": true,
-   "visto": "2026-11-29T07:29",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2024.jpg"
-  },
-  {
-   "id": "-1004443249454/2023",
-   "fecha": "2026-11-29T07:25",
-   "texto": "Esta es la cuenta vieja tengo 3 desde peincioo mes armado",
-   "foto": true,
-   "visto": "2026-11-29T07:29",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2023.jpg"
-  },
-  {
    "id": "-1004443249454/2028",
    "fecha": "2026-11-29T07:26",
    "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/hC9KK",
@@ -26570,6 +26545,30 @@
    "foto": true,
    "visto": "2026-12-02T19:49",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2225.jpg"
+  },
+  {
+   "id": "-1004443249454/2226",
+   "fecha": "2026-12-02T19:49",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T19:59",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2226.jpg"
+  },
+  {
+   "id": "-1004443249454/2227",
+   "fecha": "2026-12-02T19:53",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T19:59",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2227.jpg"
+  },
+  {
+   "id": "-1004443249454/2228",
+   "fecha": "2026-12-02T19:54",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T19:59",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2228.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
@@ -28046,6 +28045,13 @@
    "texto": "NO LE VOY A DAR MÁS BOMBO SEÑORES, QUIEN QUIERA ENTRAR QUE ENTRE\nÚLTIMOS 45 MIN⏰⬆️",
    "foto": false,
    "visto": "2026-12-02T19:39"
+  },
+  {
+   "id": "-1002685171001/11323",
+   "fecha": "2026-12-02T19:53",
+   "texto": "VAMOS CON ESTOS PRONÓSTICOS⬇️",
+   "foto": false,
+   "visto": "2026-12-02T19:59"
   }
  ]
 }

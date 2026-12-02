@@ -8333,5 +8333,59 @@
     1.0
    ]
   ]
+ },
+ {
+  "id": "2026-12-03-loca-th-noche-2130-duelo",
+  "fecha": "2026-12-02T21:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557496|Home Player Shots|Mohammed Kudus - 2",
+   "1557496|Away Player Shots|Joshua King - 2"
+  ],
+  "cuotas": [
+   1.5,
+   1.53
+  ],
+  "real": 2.34,
+  "multiplicando": 2.295,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-03-loca-th-noche-2200-tiros",
+  "fecha": "2026-12-02T22:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557496|Player Fouls Committed|Calvin Bassey - 1",
+   "1557496|Home Player Shots|Mohammed Kudus - 2",
+   "1557496|Away Player Shots|Joshua King - 2"
+  ],
+  "cuotas": [
+   1.4,
+   1.5,
+   1.53
+  ],
+  "real": 3.18,
+  "multiplicando": 3.213,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
  }
 ]

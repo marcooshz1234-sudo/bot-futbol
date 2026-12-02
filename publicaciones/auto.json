@@ -22357,5 +22357,53 @@
     "solo_redes": true,
     "cuota_total": 5.11,
     "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-03-loca-th-noche-2130-duelo",
+    "fecha": "2026-12-02T21:30",
+    "texto": "🥊 EL DUELO DE TIROS 🥊\n\n⭐ Tottenham vs Fulham · 21:00\n\n✅ 🎳 Mohammed Kudus: 2+ tiros (Tottenham)\n✅ 🎳 Joshua King: 2+ tiros (Fulham)\n\n🎯 CUOTA 2,34 aprox. 💎 · 10€ → 23,40€\n\n👇 ¿Quién dispara más? 👇",
+    "sel": [
+      "1557496|Home Player Shots|Mohammed Kudus - 2",
+      "1557496|Away Player Shots|Joshua King - 2"
+    ],
+    "cuotas": [
+      1.5,
+      1.53
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 2.34,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-03-loca-th-noche-2200-tiros",
+    "fecha": "2026-12-02T22:00",
+    "texto": "🎯 COMBI DE TIROS · TOTTENHAM vs FULHAM 🎯\n\n⭐ Tottenham – Fulham · 21:00\n🦵 Calvin Bassey comete 1+ faltas\n💨 Mohammed Kudus: 2+ tiros\n💨 Joshua King: 2+ tiros\n\n🎯 CUOTA 3,18 aprox. 💎 · 10€ → 31,80€\n\n🔥 Sin alineaciones aún: van los fijos 🔥",
+    "sel": [
+      "1557496|Player Fouls Committed|Calvin Bassey - 1",
+      "1557496|Home Player Shots|Mohammed Kudus - 2",
+      "1557496|Away Player Shots|Joshua King - 2"
+    ],
+    "cuotas": [
+      1.4,
+      1.5,
+      1.53
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 3.18,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
   }
 ]

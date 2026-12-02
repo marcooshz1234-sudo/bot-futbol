@@ -27,7 +27,7 @@
   "jugador+jugador/contrario": 0.0187,
   "jugador+jugador/partido": -0.0148,
   "jugador+resultado/contrario": 0.057,
-  "jugador+resultado/mismo": 0.084,
+  "jugador+resultado/mismo": 0.0839,
   "jugador+resultado/partido": 0.0695,
   "jugador+tiros/contrario": -0.101,
   "jugador+tiros/mismo": -0.101,
@@ -40,7 +40,7 @@
   "resultado+tiros/partido": -0.1156
  },
  "beta": 0.771,
- "n": 177,
- "error_antes": 10.3,
+ "n": 179,
+ "error_antes": 10.2,
  "error_ahora": 2.2
 }
