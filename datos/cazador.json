@@ -75,6 +75,17 @@
  },
  "top": [
   {
+   "local": "União de Leiria",
+   "visitante": "Sporting CP B",
+   "inicio": "2026-12-02T21:15",
+   "texto": "União de Leiria marca 2 o más",
+   "cuota": 2.1,
+   "justa": 2.07,
+   "ev": 0.017,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
    "local": "Benfica B",
    "visitante": "AVS",
    "inicio": "2026-12-02T19:00",
@@ -83,7 +94,7 @@
    "justa": 1.74,
    "ev": -0.008,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Real Sociedad",
@@ -94,11 +105,11 @@
    "justa": 1.53,
    "ev": -0.017,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-02T17:27",
+  "hora": "2026-12-02T17:48",
   "revisadas": 0,
   "mejor": null
  },
