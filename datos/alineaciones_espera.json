@@ -48,8 +48,8 @@
   "1575230": "2026-11-29T19:00:59.503328+01:00",
   "1550212": "2026-11-30T18:01:41.721209+01:00",
   "1550208": "2026-11-30T20:15:28.952558+01:00",
-  "1557495": "2026-12-02T20:42:33.518082+01:00",
-  "1570555": "2026-12-02T20:42:33.518082+01:00"
+  "1557495": "2026-12-02T20:47:22.757952+01:00",
+  "1570555": "2026-12-02T20:47:22.757952+01:00"
  },
  "xi": {
   "1528984": {
@@ -1856,6 +1856,72 @@
     "Yanis Massolin",
     "Yerry Mina",
     "Yukinari Sugawara"
+   ]
+  },
+  "1557495": {
+   "xi": [
+    "L. Horníček",
+    "A. Dedić",
+    "M. Thiaw",
+    "D. Burn",
+    "L. Hall",
+    "L. Miley",
+    "J. Ramsey",
+    "A. Elanga",
+    "J. Willock",
+    "H. Barnes",
+    "W. Osula",
+    "S. Lammens",
+    "L. Yoro",
+    "M. de Ligt",
+    "Lisandro Martínez",
+    "L. Shaw",
+    "Y. Tielemans",
+    "K. Mainoo",
+    "A. Diallo",
+    "Bruno Fernandes",
+    "P. Dorgu",
+    "J. Zirkzee"
+   ],
+   "no_titulares": [
+    "A. Bamba",
+    "A. Heaven",
+    "Aladji Bamba",
+    "Andrey Santos",
+    "B. Mbeumo",
+    "B. Touré",
+    "Bazoumana Touré",
+    "C. Baleba",
+    "Daniel Armer",
+    "Diogo Dalot",
+    "F. Schär",
+    "Fabian Schär",
+    "H. Amass",
+    "H. Maguire",
+    "J. Fletcher",
+    "J. Kamason",
+    "J. Murphy",
+    "Jacob Murphy",
+    "Joelinton",
+    "K. Darlow",
+    "M. Fernandez-Pardo",
+    "M. Mount",
+    "Matheus Cunha",
+    "Matías Fernández-Pardo",
+    "N. Mazraoui",
+    "N. Pope",
+    "Nick Pope",
+    "Nico González",
+    "S. Botman",
+    "S. Lacey",
+    "Sean Steur",
+    "Sven Botman",
+    "T. Fletcher",
+    "T. Heaton",
+    "T. Livramento",
+    "T. Thompson",
+    "Y. Wissa",
+    "Yoane Wissa"
    ]
   }
  }

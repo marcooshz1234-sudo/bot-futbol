@@ -4126,5 +4126,46 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-02-estrella-1557495",
+    "fecha": "2026-12-02T20:47",
+    "texto": "Hoy hay partidazo: Newcastle 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (21:15) 🔥\n\n🍀 Dan Burn: 1+ tiros\n🍀 Kobbie Mainoo: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Newcastle o empate\n\n📈 Cuota @8,12 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557495|Home Player Shots|Dan Burn - 1",
+      "1557495|Away Player Shots|Kobbie Mainoo - 1",
+      "1557495|Goals Over/Under - Second Half|Over 1.5",
+      "1557495|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.73,
+      1.53,
+      1.73,
+      1.44
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Newcastle",
+      "visitante": "Manchester United",
+      "id_l": 34,
+      "id_v": 33,
+      "logo_l": "https://media.api-sports.io/football/teams/34.png",
+      "logo_v": "https://media.api-sports.io/football/teams/33.png",
+      "fecha": "2026-12-02T21:15",
+      "liga": "Premier"
+    },
+    "solo_redes": true,
+    "cuota_total": 6.35,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-02T19:13",
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado"
+    }
   }
 ]

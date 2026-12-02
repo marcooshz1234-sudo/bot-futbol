@@ -24988,22 +24988,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/2035",
-   "fecha": "2026-11-29T14:21",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T14:28",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2035.jpg"
-  },
-  {
-   "id": "-1004443249454/2040",
-   "fecha": "2026-11-29T14:22",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T14:28",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2040.jpg"
-  },
-  {
    "id": "-1004443249454/2039",
    "fecha": "2026-11-29T14:22",
    "texto": "",
@@ -26571,40 +26555,23 @@
    "foto": true,
    "visto": "2026-12-02T20:31",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2238.jpg"
+  },
+  {
+   "id": "-1004443249454/2240",
+   "fecha": "2026-12-02T20:38",
+   "texto": "Cogio todo",
+   "foto": false,
+   "visto": "2026-12-02T20:44"
+  },
+  {
+   "id": "-1004443249454/2239",
+   "fecha": "2026-12-02T20:38",
+   "texto": "Como no va a jugsr maacate si estaba como titular",
+   "foto": false,
+   "visto": "2026-12-02T20:44"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
-  {
-   "id": "-1002685171001/11114",
-   "fecha": "2026-11-25T20:32",
-   "texto": "➡️EMPATE O SPORTING\n\n➡️LUIS SUAREZ 1+REMATES A PUERTA\n\n📊CUOTA 2.00\n\n*🔞 JUEGO RESPONSABLE*",
-   "foto": true,
-   "visto": "2026-11-27T15:50",
-   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11114.jpg"
-  },
-  {
-   "id": "-1002685171001/11115",
-   "fecha": "2026-11-25T20:33",
-   "texto": "➡️FERRAN TORRES 2+REMATES A PUERTA\n\n📊CUOTA 2.10\n\n*🔞 JUEGO RESPONSABLE*",
-   "foto": true,
-   "visto": "2026-11-27T15:50",
-   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11115.jpg"
-  },
-  {
-   "id": "-1002685171001/11117",
-   "fecha": "2026-11-25T20:41",
-   "texto": "✅✅✅",
-   "foto": true,
-   "visto": "2026-11-27T15:50",
-   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11117.jpg"
-  },
-  {
-   "id": "-1002685171001/11116",
-   "fecha": "2026-11-25T20:41",
-   "texto": "Nos falla 1 tarjeta del Sabah",
-   "foto": false,
-   "visto": "2026-11-27T15:50"
-  },
   {
    "id": "-1002685171001/11119",
    "fecha": "2026-11-25T23:00",
@@ -28054,6 +28021,37 @@
    "texto": "VAMOS CON ESTOS 3 PRONÓSTICOS⬇️",
    "foto": false,
    "visto": "2026-12-02T20:32"
+  },
+  {
+   "id": "-1002685171001/11327",
+   "fecha": "2026-12-02T20:36",
+   "texto": "➡️+2.5 GOLES\n\n➡️AMBOS MARCARÁN\n\n📊CUOTA 2.00\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-02T20:44",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11327.jpg"
+  },
+  {
+   "id": "-1002685171001/11328",
+   "fecha": "2026-12-02T20:37",
+   "texto": "➡️AMBOS MARCARÁN\n\n➡️+2.5 GOLES\n\n📊CUOTA 2.20\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-02T20:44",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11328.jpg"
+  },
+  {
+   "id": "-1002685171001/11329",
+   "fecha": "2026-12-02T20:39",
+   "texto": "➡️NONI MADUEKE 2+REMATES\n\n➡️NONI MADUEKE 2+FALTAS RECIBIDAS\n\n📊CUOTA 2.15\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-02T20:44",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11329.jpg"
+  },
+  {
+   "id": "-1002685171001/11330",
+   "fecha": "2026-12-02T20:44",
+   "texto": "COMBINADA LOCA PARA EL BARÇA-ATLÉTICO DE MADRID?🤔",
+   "foto": false,
+   "visto": "2026-12-02T20:44"
   }
  ]
 }
