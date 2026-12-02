@@ -21081,9 +21081,9 @@
       "1557487|Double Chance|Draw/Away"
     ],
     "cuotas": [
-      1.57,
-      1.4,
-      1.8
+      1.62,
+      1.44,
+      1.83
     ],
     "solo_redes": true,
     "origen": "threads_locas",
@@ -21102,7 +21102,8 @@
     "cuota_bet365": 4.3,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-02T15:34"
   },
   {
     "id": "2026-12-02-loca-th-1930-tiros",
