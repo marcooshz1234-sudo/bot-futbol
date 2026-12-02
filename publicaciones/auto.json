@@ -20832,17 +20832,15 @@
   {
     "id": "2026-12-02-loca-th-1130-hora",
     "fecha": "2026-12-02T11:30",
-    "texto": "⏳ TODO A LAS 20:30 ⏳\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool – Sunderland ➜ ✅ 💨 Alexis Mac Allister: 2+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Nottingham Forest ➜ ✅ 💨 James McAtee: 2+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City – Leeds ➜ ✅ 💨 Ao Tanaka: 1+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Crystal Palace ➜ ✅ 🦵 Morgan Rogers comete 1+ faltas\n\n🎯 CUOTA 5,64 💎 · 10€ → 56,40€\n\n⏳ Todo se decide a la vez 🔥",
+    "texto": "⏳ TODO A LAS 20:30 ⏳\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool – Sunderland ➜ ✅ 💨 Alexis Mac Allister: 2+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Nottingham Forest ➜ ✅ 💨 James McAtee: 2+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea – Crystal Palace ➜ ✅ 🦵 Morgan Rogers comete 1+ faltas\n\n🎯 CUOTA 3,41 💎 · 10€ → 56,40€\n\n⏳ Todo se decide a la vez 🔥",
     "sel": [
       "1557490|Player Fouls Committed|Morgan Rogers - 1",
       "1557492|Away Player Shots|James McAtee - 2",
-      "1557493|Home Player Shots|Alexis Mac Allister - 2",
       "1557494|Away Player Shots|Ao Tanaka - 1"
     ],
     "cuotas": [
       1.33,
       1.83,
-      1.53,
       1.4
     ],
     "solo_en": [
@@ -20855,7 +20853,8 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-02T10:03"
+    "cuotas_revisadas": "2026-12-02T10:03",
+    "revisado_alineaciones": "2026-12-02T20:09"
   },
   {
     "id": "2026-12-02-loca-th-1200-x50",

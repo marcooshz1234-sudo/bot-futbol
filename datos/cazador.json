@@ -83,7 +83,7 @@
    "justa": 1.88,
    "ev": 0.017,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "União de Leiria",
@@ -94,22 +94,22 @@
    "justa": 2.07,
    "ev": 0.017,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
-   "local": "Chelsea",
-   "visitante": "Crystal Palace",
-   "inicio": "2026-12-02T20:30",
-   "texto": "Ambos marcan en Chelsea–Crystal Palace",
-   "cuota": 1.62,
-   "justa": 1.64,
+   "local": "Barcelona",
+   "visitante": "Atletico Madrid",
+   "inicio": "2026-12-02T21:30",
+   "texto": "Ambos marcan en Barcelona–Atletico Madrid",
+   "cuota": 1.57,
+   "justa": 1.59,
    "ev": -0.014,
    "fuente": "las otras casas",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-02T19:49",
+  "hora": "2026-12-02T20:10",
   "revisadas": 0,
   "mejor": null
  },
