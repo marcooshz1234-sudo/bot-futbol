@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-02",
- "generado": "2026-12-02T13:20+01:00",
+ "generado": "2026-12-02T13:54+01:00",
  "rango": [
   "2026-12-02",
   "2026-12-05"
@@ -312,38 +312,6 @@
   }
  ],
  "equipos": [
-  {
-   "equipo": "Real Sociedad",
-   "liga": "LaLiga",
-   "partido": "Real Sociedad–Real Madrid",
-   "hora": "2026-12-02T19:00",
-   "logo": "https://media.api-sports.io/football/teams/548.png",
-   "patas": [
-    {
-     "sel": "1570561|Home Player Shots|Goncalo Guedes - 2",
-     "texto": "Goncalo Guedes: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,32 por 90' (4-1-2-6-3-2)",
-     "nota": 0.84,
-     "equipo": "Real Sociedad",
-     "lado": "L",
-     "partido": "Real Sociedad–Real Madrid",
-     "hora": "2026-12-02T19:00"
-    },
-    {
-     "sel": "1570561|Home Corners Over/Under|Over 3.5",
-     "texto": "Real Sociedad: más de 3,5 córners",
-     "cuota": 1.67,
-     "p": 0.721,
-     "dato": "Real Sociedad saca 6,7 córners y el rival concede 3,1",
-     "nota": 0.7884020867795394,
-     "partido": "Real Sociedad–Real Madrid",
-     "hora": "2026-12-02T19:00"
-    }
-   ],
-   "cuota": 2.34
-  },
   {
    "equipo": "Real Madrid",
    "liga": "LaLiga",
