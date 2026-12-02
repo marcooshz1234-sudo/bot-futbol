@@ -3647,7 +3647,14 @@
     "forzar": false,
     "foto_tg": "publicaciones/media/2026-12-02-pick-seguro-4.tg.jpg",
     "enviado": "2026-12-02T13:30",
-    "mensaje_id": 717
+    "mensaje_id": 717,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-01-combi-larga-a",
