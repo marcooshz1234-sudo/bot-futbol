@@ -105,26 +105,6 @@
     }
   },
   {
-    "id": "2026-11-22-verde-auto-2026-11-22-pick-seguro-5",
-    "fecha": "2026-11-22T22:03",
-    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Gana el Marseille\n\n📈 Cuota @1,44\n\nSeguimos sumando 📈",
-    "foto": "publicaciones/media/2026-11-22-verde-auto-2026-11-22-pick-seguro-5.tarjeta.jpg",
-    "origen": "bot",
-    "directo": true,
-    "facebook": "foto",
-    "resultado": "verde",
-    "verde_de": "2026-11-22-pick-seguro-5",
-    "enviado": "2026-11-22T22:03",
-    "mensaje_id": 594,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
     "id": "2026-11-22-verde-auto-2026-11-22-pick-seguro-2",
     "fecha": "2026-11-22T21:50",
     "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Marseille marca 2 o más\n\n📈 Cuota @1,44\n\n¿Quién la llevaba? 👇💚",
@@ -164,6 +144,26 @@
       "facebook": null,
       "threads": "17978342865159890",
       "threads_enlace": "18142032562724439"
+    }
+  },
+  {
+    "id": "2026-11-22-verde-auto-2026-11-22-pick-seguro-5",
+    "fecha": "2026-11-22T22:03",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Gana el Marseille\n\n📈 Cuota @1,44\n\nSeguimos sumando 📈",
+    "foto": "publicaciones/media/2026-11-22-verde-auto-2026-11-22-pick-seguro-5.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-11-22-pick-seguro-5",
+    "enviado": "2026-11-22T22:03",
+    "mensaje_id": 594,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
     }
   },
   {
@@ -301,6 +301,21 @@
     "mensaje_id": 599
   },
   {
+    "id": "2026-11-23-pick-tip-1",
+    "fecha": "2026-11-23T13:46",
+    "texto": "Os dejo otro pick que pinta muy bien 👀\n🧠 Pensada con calma, sin prisas\n\n🍀 Más de 2.5 goles @1,57\n\n⚽ Istanbul Basaksehir – Corum FK · hoy 18:00\n\n👨‍💻 El Basaksehir en casa suele imponer ritmo y generar muchas ocasiones\n👨‍💻 El Corum fuera de casa suele dejar espacios y conceder goles\n👨‍💻 La cuota de 1.57 da margen para un over en un partido descompensado",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
     "id": "2026-11-23-noche-brentford",
     "fecha": "2026-11-23T15:30",
     "texto": "Vamos con otro pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford – Everton · 21:00\n\n🍀 Brentford ve más de 1,5 tarjetas @1,62\n\n👨‍💻 El Brentford ha visto 2 o más tarjetas en 6 de sus últimos 10.\n👨‍💻 Y en los partidos del Everton pasa en 7 de 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
@@ -328,21 +343,6 @@
     "fuera_ok": true,
     "enviado": "2026-11-23T17:45",
     "mensaje_id": 601
-  },
-  {
-    "id": "2026-11-23-pick-tip-1",
-    "fecha": "2026-11-23T13:46",
-    "texto": "Os dejo otro pick que pinta muy bien 👀\n🧠 Pensada con calma, sin prisas\n\n🍀 Más de 2.5 goles @1,57\n\n⚽ Istanbul Basaksehir – Corum FK · hoy 18:00\n\n👨‍💻 El Basaksehir en casa suele imponer ritmo y generar muchas ocasiones\n👨‍💻 El Corum fuera de casa suele dejar espacios y conceder goles\n👨‍💻 La cuota de 1.57 da margen para un over en un partido descompensado",
-    "foto": null,
-    "origen": "tipster",
-    "directo": true,
-    "forzar": true,
-    "tipster_bueno": true,
-    "sel": [],
-    "cuotas": [],
-    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-    "requiere_ok": true,
-    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   },
   {
     "id": "2026-11-23-pick-tip-2",
@@ -373,68 +373,6 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
-  },
-  {
-    "id": "2026-11-24-pick-extra-leipzig",
-    "fecha": "2026-11-24T18:00",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "sel": [
-      "1635713|Match Winner|Home"
-    ],
-    "nota": "23/11 22:50 Marcos: «para mañana deja preparado la mayoría del día, 7-10 picks» · 24/11 15:50 Claude: se cayó a las 10:30 por chocar con un pick que solo iba en Threads (arreglado); va a las 18:00",
-    "texto": "Vamos con otro pick, familia 👇\n\n⭐ RB Leipzig – Lens · 21:00\n\n🍀 Gana el RB Leipzig @1,38\n\n👨‍💻 El RB Leipzig ha ganado 7 de sus últimos 10.\n👨‍💻 El Lens ha perdido 6 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "solo_en": [
-      "telegram"
-    ],
-    "foto_tg": "publicaciones/media/2026-11-24-pick-extra-leipzig.tg.jpg",
-    "enviado": "2026-11-24T18:00",
-    "mensaje_id": 612,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
-    "id": "2026-11-24-pick-extra-city",
-    "fecha": "2026-11-24T13:30",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "sel": [
-      "1635692|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "nota": "23/11 22:50 Marcos: «para mañana deja preparado la mayoría del día, 7-10 picks»",
-    "texto": "Vamos con otro pick, familia 👇\n\n⭐ Manchester City – Napoli · 21:00\n\n🍀 Más de 1,5 goles en la 2.ª parte @1,57\n\n👨‍💻 En 8 de los últimos 10 del City hubo 2+ goles en la 2.ª parte.\n👨‍💻 En el Napoli, en 5 de 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto_tg": "publicaciones/media/2026-11-24-pick-extra-city.tg.jpg",
-    "enviado": "2026-11-24T13:30",
-    "mensaje_id": 607,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
-    "id": "2026-11-24-pick-extra-feyenoord",
-    "fecha": "2026-11-24T17:30",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "sel": [
-      "1635663|Both Teams Score|Yes"
-    ],
-    "nota": "23/11 22:50 Marcos: «para mañana deja preparado la mayoría del día, 7-10 picks»",
-    "texto": "Vamos con otro pick, familia 👇\n\n⭐ Feyenoord – FC Porto · 21:00\n\n🍀 Ambos marcan @1,50\n\n👨‍💻 Ambos marcan en 6 de los últimos 10 del Feyenoord.\n👨‍💻 Y en 7 de los últimos 10 del Porto.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto_tg": "publicaciones/media/2026-11-24-pick-extra-feyenoord.tg.jpg",
-    "enviado": "2026-11-24T17:30",
-    "mensaje_id": 611
   },
   {
     "id": "2026-11-23-verde-auto-2026-11-23-loca-th-noche-2200-duelo",
@@ -551,66 +489,6 @@
     }
   },
   {
-    "id": "2026-11-24-pick-claude-1",
-    "fecha": "2026-11-24T12:30",
-    "origen": "claude",
-    "solo_en": [
-      "telegram"
-    ],
-    "cuotas": [
-      1.62
-    ],
-    "partido_id": 1635611,
-    "sel": [
-      "1635611|Away Player Shots|Serhou Guirassy - 2"
-    ],
-    "nota": "Claude 24/11 01:50 · Marcos: «poco me parece lo de hoy». Sustituye a picks de jugadores que salen mucho de suplentes (Fabio Silva, Mijnans) o repetidos (Geertruida)",
-    "texto": "Vamos con otro pick 🍀\n\n⭐ Arsenal – Borussia Dortmund · hoy 21:00\n\n🍀 Guirassy (Dortmund): 2+ remates @1,62\n\n👨‍💻 De titular ha hecho 2 o más remates en 5 de sus últimos 6 partidos (3-5-3-1-2-2)\n👨‍💻 Saca 2,76 remates por cada 90 minutos\n👨‍💻 Es el delantero centro fijo del Dortmund\n\n🧠 Stake 2/10\n\n🔞 Juega con cabeza",
-    "foto_tg": "publicaciones/media/2026-11-24-pick-claude-1.tg.jpg",
-    "enviado": "2026-11-24T12:30",
-    "mensaje_id": 606
-  },
-  {
-    "id": "2026-11-24-pick-claude-2",
-    "fecha": "2026-11-24T16:30",
-    "origen": "claude",
-    "solo_en": [
-      "telegram"
-    ],
-    "cuotas": [
-      1.53
-    ],
-    "partido_id": 1635715,
-    "sel": [
-      "1635715|Player Fouls Committed|Armando Obispo - 1"
-    ],
-    "nota": "Claude 24/11 01:50 · Marcos: «poco me parece lo de hoy». Sustituye a picks de jugadores que salen mucho de suplentes (Fabio Silva, Mijnans) o repetidos (Geertruida)",
-    "texto": "Seguimos con otro que nos gusta 🔥\n\n⭐ Real Madrid – PSV · hoy 21:00\n\n🍀 Armando Obispo (PSV): comete 1+ falta @1,53\n\n👨‍💻 Ha hecho al menos una falta en sus últimos 6 partidos de titular (1-2-2-2-4-3)\n👨‍💻 Hace 2,37 faltas por cada 90 minutos\n👨‍💻 Hoy le toca defender contra los delanteros del Madrid\n\n🧠 Stake 2/10\n\n🔞 Juega con cabeza",
-    "foto_tg": "publicaciones/media/2026-11-24-pick-claude-2.tg.jpg",
-    "enviado": "2026-11-24T16:30",
-    "mensaje_id": 609
-  },
-  {
-    "id": "2026-11-24-pick-claude-3",
-    "fecha": "2026-11-24T19:30",
-    "origen": "claude",
-    "solo_en": [
-      "telegram"
-    ],
-    "cuotas": [
-      1.4
-    ],
-    "partido_id": 1635731,
-    "sel": [
-      "1635731|Player Fouls Committed|Sandro Cruz - 1"
-    ],
-    "nota": "Claude 24/11 01:50 · Marcos: «poco me parece lo de hoy». Sustituye a picks de jugadores que salen mucho de suplentes (Fabio Silva, Mijnans) o repetidos (Geertruida)",
-    "texto": "Pick para la noche 👇\n\n⭐ Slovan Bratislava – Betis · hoy 21:00\n\n🍀 Sandro Cruz (Slovan): comete 1+ falta @1,40\n\n👨‍💻 Ha hecho al menos una falta en 5 de sus últimos 6 partidos de titular\n👨‍💻 Hace 1,15 faltas por cada 90 minutos\n👨‍💻 Le toca defender a los extremos del Betis, que encaran mucho\n\n🧠 Stake 2/10\n\n🔞 Juega con cabeza",
-    "foto_tg": "publicaciones/media/2026-11-24-pick-claude-3.tg.jpg",
-    "enviado": "2026-11-24T19:31",
-    "mensaje_id": 614
-  },
-  {
     "id": "2026-11-24-combi-larga-a",
     "fecha": "2026-11-24T11:30",
     "texto": "🔥 COMBI LARGA DEL DÍA · 9 PARTIDOS 🔥\n\n➡️ 🇳🇴 Bodo/Glimt — Win\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Cardiff — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Sheffield Utd — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Norwich — Over 1.5\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Portsmouth — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City — Win\n➡️ 🇵🇹 Porto — X2\n➡️ 🇪🇸 Real Betis — Win\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Wolves — Over 1.5\n\n📈 Cuota @18,60\n💶 10€ → 186€\n\n🍀 ¿La pintamos de verde? 👀💚",
@@ -635,6 +513,26 @@
     }
   },
   {
+    "id": "2026-11-24-pick-claude-1",
+    "fecha": "2026-11-24T12:30",
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "cuotas": [
+      1.62
+    ],
+    "partido_id": 1635611,
+    "sel": [
+      "1635611|Away Player Shots|Serhou Guirassy - 2"
+    ],
+    "nota": "Claude 24/11 01:50 · Marcos: «poco me parece lo de hoy». Sustituye a picks de jugadores que salen mucho de suplentes (Fabio Silva, Mijnans) o repetidos (Geertruida)",
+    "texto": "Vamos con otro pick 🍀\n\n⭐ Arsenal – Borussia Dortmund · hoy 21:00\n\n🍀 Guirassy (Dortmund): 2+ remates @1,62\n\n👨‍💻 De titular ha hecho 2 o más remates en 5 de sus últimos 6 partidos (3-5-3-1-2-2)\n👨‍💻 Saca 2,76 remates por cada 90 minutos\n👨‍💻 Es el delantero centro fijo del Dortmund\n\n🧠 Stake 2/10\n\n🔞 Juega con cabeza",
+    "foto_tg": "publicaciones/media/2026-11-24-pick-claude-1.tg.jpg",
+    "enviado": "2026-11-24T12:30",
+    "mensaje_id": 606
+  },
+  {
     "id": "2026-11-24-combi-larga-b",
     "fecha": "2026-11-24T12:31",
     "texto": "💣 SEGUNDA COMBI LARGA DEL DÍA · 8 PARTIDOS 💣\n\n➡️ 🇹🇷 Galatasaray — Over 2.5\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bristol City — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Middlesbrough — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Charlton — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal — Win\n➡️ 🇩🇪 RB Leipzig — Win\n➡️ 🇪🇸 Real Madrid — Win\n➡️ 🇮🇹 Como — Win\n\n📈 Cuota @20,55\n💶 10€ → 206€\n\n🍀 ¿La pintamos de verde? 👀💚",
@@ -656,6 +554,28 @@
       "facebook": null,
       "threads": "17914148337309461",
       "instagram": "18128013439710043"
+    }
+  },
+  {
+    "id": "2026-11-24-pick-extra-city",
+    "fecha": "2026-11-24T13:30",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1635692|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "nota": "23/11 22:50 Marcos: «para mañana deja preparado la mayoría del día, 7-10 picks»",
+    "texto": "Vamos con otro pick, familia 👇\n\n⭐ Manchester City – Napoli · 21:00\n\n🍀 Más de 1,5 goles en la 2.ª parte @1,57\n\n👨‍💻 En 8 de los últimos 10 del City hubo 2+ goles en la 2.ª parte.\n👨‍💻 En el Napoli, en 5 de 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto_tg": "publicaciones/media/2026-11-24-pick-extra-city.tg.jpg",
+    "enviado": "2026-11-24T13:30",
+    "mensaje_id": 607,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
     }
   },
   {
@@ -707,6 +627,26 @@
     "caducada": "cancelado"
   },
   {
+    "id": "2026-11-24-pick-claude-2",
+    "fecha": "2026-11-24T16:30",
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "cuotas": [
+      1.53
+    ],
+    "partido_id": 1635715,
+    "sel": [
+      "1635715|Player Fouls Committed|Armando Obispo - 1"
+    ],
+    "nota": "Claude 24/11 01:50 · Marcos: «poco me parece lo de hoy». Sustituye a picks de jugadores que salen mucho de suplentes (Fabio Silva, Mijnans) o repetidos (Geertruida)",
+    "texto": "Seguimos con otro que nos gusta 🔥\n\n⭐ Real Madrid – PSV · hoy 21:00\n\n🍀 Armando Obispo (PSV): comete 1+ falta @1,53\n\n👨‍💻 Ha hecho al menos una falta en sus últimos 6 partidos de titular (1-2-2-2-4-3)\n👨‍💻 Hace 2,37 faltas por cada 90 minutos\n👨‍💻 Hoy le toca defender contra los delanteros del Madrid\n\n🧠 Stake 2/10\n\n🔞 Juega con cabeza",
+    "foto_tg": "publicaciones/media/2026-11-24-pick-claude-2.tg.jpg",
+    "enviado": "2026-11-24T16:30",
+    "mensaje_id": 609
+  },
+  {
     "id": "2026-11-24-pick-claude-4",
     "fecha": "2026-11-24T17:00",
     "origen": "claude",
@@ -723,6 +663,61 @@
     "nota": "Claude 24/11 15:50 · Marcos: «¿subirías algo más?» → «sí»",
     "texto": "Vamos con otro pick 🍀\n\n⭐ Arsenal – Borussia Dortmund · hoy 21:00\n\n🍀 Dortmund: más de 8,5 remates @1,73\n\n👨‍💻 Ha superado la línea en sus últimos 8 partidos (10-22-18-12-12-15-19-15)\n👨‍💻 Hace 15,4 remates de media por partido\n👨‍💻 Ni en su peor partido bajó de 10\n\n🧠 Stake 2/10\n\n🔞 Juega con cabeza",
     "caducada": "mismo partido que 2026-11-24-pick-claude-1"
+  },
+  {
+    "id": "2026-11-24-pick-extra-feyenoord",
+    "fecha": "2026-11-24T17:30",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1635663|Both Teams Score|Yes"
+    ],
+    "nota": "23/11 22:50 Marcos: «para mañana deja preparado la mayoría del día, 7-10 picks»",
+    "texto": "Vamos con otro pick, familia 👇\n\n⭐ Feyenoord – FC Porto · 21:00\n\n🍀 Ambos marcan @1,50\n\n👨‍💻 Ambos marcan en 6 de los últimos 10 del Feyenoord.\n👨‍💻 Y en 7 de los últimos 10 del Porto.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto_tg": "publicaciones/media/2026-11-24-pick-extra-feyenoord.tg.jpg",
+    "enviado": "2026-11-24T17:30",
+    "mensaje_id": 611
+  },
+  {
+    "id": "2026-11-24-pick-extra-leipzig",
+    "fecha": "2026-11-24T18:00",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1635713|Match Winner|Home"
+    ],
+    "nota": "23/11 22:50 Marcos: «para mañana deja preparado la mayoría del día, 7-10 picks» · 24/11 15:50 Claude: se cayó a las 10:30 por chocar con un pick que solo iba en Threads (arreglado); va a las 18:00",
+    "texto": "Vamos con otro pick, familia 👇\n\n⭐ RB Leipzig – Lens · 21:00\n\n🍀 Gana el RB Leipzig @1,38\n\n👨‍💻 El RB Leipzig ha ganado 7 de sus últimos 10.\n👨‍💻 El Lens ha perdido 6 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "solo_en": [
+      "telegram"
+    ],
+    "foto_tg": "publicaciones/media/2026-11-24-pick-extra-leipzig.tg.jpg",
+    "enviado": "2026-11-24T18:00",
+    "mensaje_id": 612,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
+    "id": "2026-11-24-pick-tip-4",
+    "fecha": "2026-11-24T18:42",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🍀 Crear apuesta: Anguissa 1+ falta cometida y Anderson 1+ falta recibida (1.47) @1,47\n\n⚽ Manchester City – Nápoles · hoy 21:00\n\n👨‍💻 Anguissa es el pivote que más corta con falta en el Nápoles\n👨‍💻 Anderson recibe faltas con regularidad y jugará en su zona",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   },
   {
     "id": "2026-11-24-pick-claude-5",
@@ -743,19 +738,24 @@
     "caducada": "mismo partido que 2026-11-24-pick-claude-2"
   },
   {
-    "id": "2026-11-24-pick-tip-4",
-    "fecha": "2026-11-24T18:42",
-    "texto": "Otro pick que nos gusta mucho familia 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🍀 Crear apuesta: Anguissa 1+ falta cometida y Anderson 1+ falta recibida (1.47) @1,47\n\n⚽ Manchester City – Nápoles · hoy 21:00\n\n👨‍💻 Anguissa es el pivote que más corta con falta en el Nápoles\n👨‍💻 Anderson recibe faltas con regularidad y jugará en su zona",
-    "foto": null,
-    "origen": "tipster",
-    "directo": true,
-    "forzar": true,
-    "tipster_bueno": false,
-    "sel": [],
-    "cuotas": [],
-    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-    "requiere_ok": true,
-    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+    "id": "2026-11-24-pick-claude-3",
+    "fecha": "2026-11-24T19:30",
+    "origen": "claude",
+    "solo_en": [
+      "telegram"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "partido_id": 1635731,
+    "sel": [
+      "1635731|Player Fouls Committed|Sandro Cruz - 1"
+    ],
+    "nota": "Claude 24/11 01:50 · Marcos: «poco me parece lo de hoy». Sustituye a picks de jugadores que salen mucho de suplentes (Fabio Silva, Mijnans) o repetidos (Geertruida)",
+    "texto": "Pick para la noche 👇\n\n⭐ Slovan Bratislava – Betis · hoy 21:00\n\n🍀 Sandro Cruz (Slovan): comete 1+ falta @1,40\n\n👨‍💻 Ha hecho al menos una falta en 5 de sus últimos 6 partidos de titular\n👨‍💻 Hace 1,15 faltas por cada 90 minutos\n👨‍💻 Le toca defender a los extremos del Betis, que encaran mucho\n\n🧠 Stake 2/10\n\n🔞 Juega con cabeza",
+    "foto_tg": "publicaciones/media/2026-11-24-pick-claude-3.tg.jpg",
+    "enviado": "2026-11-24T19:31",
+    "mensaje_id": 614
   },
   {
     "id": "2026-11-24-combi-tip-2",
@@ -1061,6 +1061,30 @@
     "mensaje_id": 619
   },
   {
+    "id": "2026-11-25-combi-larga-a",
+    "fecha": "2026-11-25T11:32",
+    "texto": "🔥 COMBI LARGA DEL DÍA · 6 PARTIDOS 🔥\n\n➡️ 🇨🇿 Slavia Praha — Over 2.5\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Watford — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bolton — BTTS\n➡️ 🇫🇷 Paris Saint Germain — Win\n➡️ 🇺🇦 Shakhtar Donetsk — Ambos tarjeta\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Stoke City — Over 1.5\n\n📈 Cuota @11,09 aprox.\n💶 10€ → 111€\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "texto_threads": "🔥 COMBI LARGA DEL DÍA · 6 PARTIDOS 🔥\n\n➡️ 🇨🇿 Slavia Praha — Over 2.5\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Watford — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bolton — BTTS\n➡️ 🇫🇷 Paris Saint Germain — Win\n➡️ 🇺🇦 Shakhtar Donetsk — Ambos tarjeta\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Stoke City — Over 1.5\n\n📈 Cuota @11,09 aprox.\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "solo_en": [
+      "threads",
+      "instagram"
+    ],
+    "sel": [],
+    "cuotas": [],
+    "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
+    "nota": "patas: 1635728|Goals Over/Under|Over 2.5 · 1563286|Both Teams Score|Yes · 1563283|Both Teams Score|Yes · 1635703|Match Winner|Home · 1635724|Ambos tarjeta|Sí · 1563285|Goals Over/Under|Over 1.5",
+    "redes": {
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18015519947995685",
+      "instagram": "18003596628032060"
+    }
+  },
+  {
     "id": "2026-11-25-pick-claude-2",
     "fecha": "2026-11-25T12:30",
     "origen": "claude",
@@ -1099,6 +1123,54 @@
     "foto_tg": "publicaciones/media/2026-11-25-pick-claude-3.tg.jpg",
     "enviado": "2026-11-25T13:30",
     "mensaje_id": 622
+  },
+  {
+    "id": "2026-11-25-pick-tip-1",
+    "fecha": "2026-11-25T13:42",
+    "texto": "Este nos encanta para hoy 🔥\n📋 Números en la mano antes de meterla\n\n🍀 Más de 2.5 goles (1.61) @1,61\n\n⚽ Slavia Praga – Villarreal · hoy 18:45\n\n👨‍💻 El Slavia llega en buena racha en casa y saldrá a por el partido\n👨‍💻 El Villarreal necesita ganar para seguir vivo y eso abre el partido por las dos áreas",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano.",
+    "caducada": "cancelado"
+  },
+  {
+    "id": "2026-11-25-pick-tip-2",
+    "fecha": "2026-11-25T13:42",
+    "texto": "Este nos encanta para hoy 🔥\n🧠 Esta va con cabeza: analizada\n\n🍀 Crear apuesta: gana Barcelona + Barcelona más de 2.5 goles + marca Raphinha (1.54) @1,54\n\n⚽ Sabah – Barcelona · hoy 18:45\n\n👨‍💻 La diferencia de plantilla es enorme: el Sabah es de los equipos más flojos de la fase de liga\n👨‍💻 El Barça suele golear a rivales menores y Raphinha es su principal fuente de gol",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano.",
+    "caducada": "cancelado"
+  },
+  {
+    "id": "2026-11-25-pick-tip-3",
+    "fecha": "2026-11-25T13:42",
+    "texto": "Pick que no podía faltar hoy ⚽\n📊 Con datos detrás, nada de corazonadas\n\n🍀 Portero del Stuttgart más de 3.5 paradas (1.59) @1,59\n\n⚽ Inter – Stuttgart · hoy 21:00\n\n👨‍💻 El Inter en San Siro genera muchos tiros a puerta\n👨‍💻 El Stuttgart juega abierto y concede llegadas, así que su portero tendrá trabajo\n\n🧠 Stake 1/10",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano.",
+    "caducada": "cancelado"
   },
   {
     "id": "2026-11-25-pick-claude-4",
@@ -1199,78 +1271,6 @@
     "foto_tg": "publicaciones/media/2026-11-25-pick-claude-8.tg.jpg",
     "enviado": "2026-11-25T19:30",
     "mensaje_id": 628
-  },
-  {
-    "id": "2026-11-25-combi-larga-a",
-    "fecha": "2026-11-25T11:32",
-    "texto": "🔥 COMBI LARGA DEL DÍA · 6 PARTIDOS 🔥\n\n➡️ 🇨🇿 Slavia Praha — Over 2.5\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Watford — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bolton — BTTS\n➡️ 🇫🇷 Paris Saint Germain — Win\n➡️ 🇺🇦 Shakhtar Donetsk — Ambos tarjeta\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Stoke City — Over 1.5\n\n📈 Cuota @11,09 aprox.\n💶 10€ → 111€\n\n🍀 ¿La pintamos de verde? 👀💚",
-    "texto_threads": "🔥 COMBI LARGA DEL DÍA · 6 PARTIDOS 🔥\n\n➡️ 🇨🇿 Slavia Praha — Over 2.5\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Watford — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bolton — BTTS\n➡️ 🇫🇷 Paris Saint Germain — Win\n➡️ 🇺🇦 Shakhtar Donetsk — Ambos tarjeta\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Stoke City — Over 1.5\n\n📈 Cuota @11,09 aprox.\n\n🍀 ¿La pintamos de verde? 👀💚",
-    "foto": null,
-    "origen": "bot",
-    "directo": true,
-    "solo_en": [
-      "threads",
-      "instagram"
-    ],
-    "sel": [],
-    "cuotas": [],
-    "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
-    "nota": "patas: 1635728|Goals Over/Under|Over 2.5 · 1563286|Both Teams Score|Yes · 1563283|Both Teams Score|Yes · 1635703|Match Winner|Home · 1635724|Ambos tarjeta|Sí · 1563285|Goals Over/Under|Over 1.5",
-    "redes": {
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null,
-      "threads": "18015519947995685",
-      "instagram": "18003596628032060"
-    }
-  },
-  {
-    "id": "2026-11-25-pick-tip-1",
-    "fecha": "2026-11-25T13:42",
-    "texto": "Este nos encanta para hoy 🔥\n📋 Números en la mano antes de meterla\n\n🍀 Más de 2.5 goles (1.61) @1,61\n\n⚽ Slavia Praga – Villarreal · hoy 18:45\n\n👨‍💻 El Slavia llega en buena racha en casa y saldrá a por el partido\n👨‍💻 El Villarreal necesita ganar para seguir vivo y eso abre el partido por las dos áreas",
-    "foto": null,
-    "origen": "tipster",
-    "directo": true,
-    "forzar": true,
-    "tipster_bueno": true,
-    "sel": [],
-    "cuotas": [],
-    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-    "requiere_ok": true,
-    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano.",
-    "caducada": "cancelado"
-  },
-  {
-    "id": "2026-11-25-pick-tip-2",
-    "fecha": "2026-11-25T13:42",
-    "texto": "Este nos encanta para hoy 🔥\n🧠 Esta va con cabeza: analizada\n\n🍀 Crear apuesta: gana Barcelona + Barcelona más de 2.5 goles + marca Raphinha (1.54) @1,54\n\n⚽ Sabah – Barcelona · hoy 18:45\n\n👨‍💻 La diferencia de plantilla es enorme: el Sabah es de los equipos más flojos de la fase de liga\n👨‍💻 El Barça suele golear a rivales menores y Raphinha es su principal fuente de gol",
-    "foto": null,
-    "origen": "tipster",
-    "directo": true,
-    "forzar": true,
-    "tipster_bueno": true,
-    "sel": [],
-    "cuotas": [],
-    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-    "requiere_ok": true,
-    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano.",
-    "caducada": "cancelado"
-  },
-  {
-    "id": "2026-11-25-pick-tip-3",
-    "fecha": "2026-11-25T13:42",
-    "texto": "Pick que no podía faltar hoy ⚽\n📊 Con datos detrás, nada de corazonadas\n\n🍀 Portero del Stuttgart más de 3.5 paradas (1.59) @1,59\n\n⚽ Inter – Stuttgart · hoy 21:00\n\n👨‍💻 El Inter en San Siro genera muchos tiros a puerta\n👨‍💻 El Stuttgart juega abierto y concede llegadas, así que su portero tendrá trabajo\n\n🧠 Stake 1/10",
-    "foto": null,
-    "origen": "tipster",
-    "directo": true,
-    "forzar": true,
-    "tipster_bueno": false,
-    "sel": [],
-    "cuotas": [],
-    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-    "requiere_ok": true,
-    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano.",
-    "caducada": "cancelado"
   },
   {
     "id": "2026-11-25-estrella-1635682",
@@ -1417,29 +1417,6 @@
     }
   },
   {
-    "id": "2026-11-25-verde-auto-2026-11-25-pick-claude-1",
-    "fecha": "2026-11-25T23:33",
-    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Gana el Inter\n\n📈 Cuota @1,40\n\nSeguimos sumando 📈",
-    "foto": "publicaciones/media/2026-11-25-verde-auto-2026-11-25-pick-claude-1.tarjeta.jpg",
-    "origen": "bot",
-    "directo": true,
-    "facebook": "foto",
-    "resultado": "verde",
-    "verde_de": "2026-11-25-pick-claude-1",
-    "solo_en": [
-      "telegram"
-    ],
-    "enviado": "2026-11-25T23:33",
-    "mensaje_id": 632,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
     "id": "2026-11-25-verde-auto-2026-11-25-estrella-1635735",
     "fecha": "2026-11-25T23:13",
     "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Bruno Fernandes: 2+ tiros\n✅ Sporting CP o empate\n✅ Más de 1,5 goles en la 2ª parte del Sporting CP–Manchester United\n\n📈 Cuota @3,83",
@@ -1498,6 +1475,26 @@
     }
   },
   {
+    "id": "2026-11-25-verde-auto-2026-11-25-combi-tres",
+    "fecha": "2026-11-25T23:13",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Dayot Upamecano comete 1+ faltas\n✅ Más de 1,5 goles en la 2ª parte del Sporting CP–Manchester United\n\n📈 Cuota @2,21",
+    "foto": "publicaciones/media/2026-11-25-verde-auto-2026-11-25-combi-tres.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-11-25-combi-tres",
+    "solo_redes": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18654459178000242",
+      "threads_enlace": "17953749450054547"
+    }
+  },
+  {
     "id": "2026-11-25-verde-auto-2026-11-25-escalera",
     "fecha": "2026-11-25T23:23",
     "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Lille marca\n✅ Sporting CP o empate\n\n📈 Cuota @2,16\n💶 20,00€ → 43,20€",
@@ -1519,23 +1516,26 @@
     }
   },
   {
-    "id": "2026-11-25-verde-auto-2026-11-25-combi-tres",
-    "fecha": "2026-11-25T23:13",
-    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Dayot Upamecano comete 1+ faltas\n✅ Más de 1,5 goles en la 2ª parte del Sporting CP–Manchester United\n\n📈 Cuota @2,21",
-    "foto": "publicaciones/media/2026-11-25-verde-auto-2026-11-25-combi-tres.tarjeta.jpg",
+    "id": "2026-11-25-verde-auto-2026-11-25-pick-claude-1",
+    "fecha": "2026-11-25T23:33",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Gana el Inter\n\n📈 Cuota @1,40\n\nSeguimos sumando 📈",
+    "foto": "publicaciones/media/2026-11-25-verde-auto-2026-11-25-pick-claude-1.tarjeta.jpg",
     "origen": "bot",
     "directo": true,
     "facebook": "foto",
     "resultado": "verde",
-    "verde_de": "2026-11-25-combi-tres",
-    "solo_redes": true,
+    "verde_de": "2026-11-25-pick-claude-1",
+    "solo_en": [
+      "telegram"
+    ],
+    "enviado": "2026-11-25T23:33",
+    "mensaje_id": 632,
     "redes": {
+      "threads": null,
       "instagram": null,
       "instagram_reel": null,
       "instagram_story": null,
-      "facebook": null,
-      "threads": "18654459178000242",
-      "threads_enlace": "17953749450054547"
+      "facebook": null
     }
   },
   {
@@ -1868,26 +1868,6 @@
     "sin_instagram": true
   },
   {
-    "id": "2026-11-26-verde-auto-2026-11-26-pick-tip-1",
-    "fecha": "2026-11-26T21:07",
-    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Bournemouth marca 2 o más\n\n📈 Cuota @2,00",
-    "foto": "publicaciones/media/2026-11-26-verde-auto-2026-11-26-pick-tip-1.tarjeta.jpg",
-    "origen": "bot",
-    "directo": true,
-    "facebook": "foto",
-    "resultado": "verde",
-    "verde_de": "2026-11-26-pick-tip-1",
-    "enviado": "2026-11-26T21:07",
-    "mensaje_id": 645,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
     "id": "2026-11-26-verde-auto-2026-11-26-pick-seguro-4",
     "fecha": "2026-11-26T20:57",
     "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Richard Sedlacek (FK Jablonec): 1+ tiros\n\n📈 Cuota @1,53",
@@ -1899,6 +1879,26 @@
     "verde_de": "2026-11-26-pick-seguro-4",
     "enviado": "2026-11-26T20:59",
     "mensaje_id": 644,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
+    "id": "2026-11-26-verde-auto-2026-11-26-pick-tip-1",
+    "fecha": "2026-11-26T21:07",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Bournemouth marca 2 o más\n\n📈 Cuota @2,00",
+    "foto": "publicaciones/media/2026-11-26-verde-auto-2026-11-26-pick-tip-1.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-11-26-pick-tip-1",
+    "enviado": "2026-11-26T21:07",
+    "mensaje_id": 645,
     "redes": {
       "threads": null,
       "instagram": null,
@@ -2240,130 +2240,6 @@
     }
   },
   {
-    "id": "2026-11-28-pick-extra-angers",
-    "fecha": "2026-11-28T15:00",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "sel": [
-      "1552828|Total - Home|Over 0.5"
-    ],
-    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
-    "texto": "Vamos con otro pick, familia 👇\n\n🇫🇷 Angers – Lens · 17:15\n\n🍀 Angers marca @1,44\n\n👨‍💻 El Lens ha encajado en sus 10 últimos partidos.\n👨‍💻 El Angers ha marcado en 5 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "caducada": "Total - Home|Over 0.5 ya salió hoy en Telegram"
-  },
-  {
-    "id": "2026-11-28-pick-extra-madrid",
-    "fecha": "2026-11-28T19:30",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "sel": [
-      "1570470|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
-    "texto": "Vamos con otro pick, familia 👇\n\n🇪🇸 Real Madrid – Alavés · 21:00\n\n🍀 Más de 1,5 goles en la 2.ª parte @1,53\n\n👨‍💻 En 7 de los últimos 10 del Madrid hubo 2+ goles en la 2.ª parte.\n👨‍💻 Y en 4 de los últimos 10 del Alavés.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "caducada": "ya salió como 2026-11-28-pick-extra-hamburgo en telegram (si Marcos lo borró, apúntalo en borrados.json)"
-  },
-  {
-    "id": "2026-11-29-pick-extra-everton",
-    "fecha": "2026-11-29T11:30",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "sel": [
-      "1557480|Total - Home|Over 0.5"
-    ],
-    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
-    "texto": "Vamos con otro pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton – Liverpool · 13:00\n\n🍀 Everton marca @1,40\n\n👨‍💻 El Everton ha marcado en 6 de sus últimos 10.\n👨‍💻 El Liverpool ha encajado en 7 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "caducada": "Total - Home|Over 0.5 ya salió hoy en Telegram"
-  },
-  {
-    "id": "2026-11-29-pick-extra-osasuna",
-    "fecha": "2026-11-29T12:00",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "sel": [
-      "1570472|Total - Away|Over 0.5"
-    ],
-    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
-    "texto": "Vamos con otro pick, familia 👇\n\n🇪🇸 Valencia – Osasuna · 14:00\n\n🍀 Osasuna marca @1,50\n\n👨‍💻 El Osasuna ha marcado en 7 de sus últimos 10.\n👨‍💻 El Valencia ha encajado en 5 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto_tg": "publicaciones/media/2026-11-29-pick-extra-osasuna.tg.jpg",
-    "enviado": "2026-11-29T12:00",
-    "mensaje_id": 676,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
-    "id": "2026-11-29-pick-extra-sunderland",
-    "fecha": "2026-11-29T13:45",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "sel": [
-      "1557486|Total - Home|Over 0.5"
-    ],
-    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
-    "texto": "Vamos con otro pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Sunderland – Tottenham · 15:05\n\n🍀 Sunderland marca @1,44\n\n👨‍💻 El Sunderland ha marcado en 6 de sus últimos 10.\n👨‍💻 El Tottenham ha encajado en 5 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "caducada": "cancelado"
-  },
-  {
-    "id": "2026-11-29-pick-extra-celta",
-    "fecha": "2026-11-29T17:00",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "sel": [
-      "1570464|Double Chance|Home/Draw"
-    ],
-    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
-    "texto": "Vamos con otro pick, familia 👇\n\n🇪🇸 Celta – Villarreal · 18:30\n\n🍀 Celta o empate @1,50\n\n👨‍💻 El Celta no ha perdido en 5 de sus últimos 10.\n👨‍💻 El Villarreal no ha ganado en 5 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "caducada": "cancelado"
-  },
-  {
-    "id": "2026-11-28-pick-extra-frosinone",
-    "fecha": "2026-11-28T13:00",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "sel": [
-      "1550210|Match Winner|Home"
-    ],
-    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
-    "texto": "Vamos con otro pick, familia 👇\n\n🇮🇹 Frosinone – Parma · 15:00\n\n🍀 Gana el Frosinone @1,48\n\n👨‍💻 El Frosinone ha ganado 5 de sus últimos 10.\n👨‍💻 El Parma ha perdido 6 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto_tg": "publicaciones/media/2026-11-28-pick-extra-frosinone.tg.jpg",
-    "enviado": "2026-11-28T13:00",
-    "mensaje_id": 661
-  },
-  {
-    "id": "2026-11-29-pick-extra-arsenal",
-    "fecha": "2026-11-29T16:00",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "sel": [
-      "1557477|ShotOnTarget 1x2|Home"
-    ],
-    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
-    "texto": "Vamos con otro pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal – Manchester City · 17:30\n\n🍀 Arsenal hace más tiros a puerta @1,67\n\n👨‍💻 El Arsenal ha hecho más tiros a puerta que su rival en 6 de sus últimos 10.\n👨‍💻 El City ha hecho menos que su rival en 5 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto_tg": "publicaciones/media/2026-11-29-pick-extra-arsenal.tg.jpg",
-    "enviado": "2026-11-29T16:00",
-    "mensaje_id": 682,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
     "id": "2026-11-28-combi-larga-a",
     "fecha": "2026-11-28T11:33",
     "texto": "🔥 COMBI LARGA DEL DÍA · 12 PARTIDOS 🔥\n\n➡️ 🇩🇰 Hillerød — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Blackburn — X1\n➡️ 🇷🇴 Voluntari — BTTS\n➡️ 🇪🇸 Real Betis — Ambos tarjeta\n➡️ 🇮🇹 Novara — Over 1.5\n➡️ 🇮🇹 Frosinone — BTTS\n➡️ 🇩🇪 FSV Mainz 05 — Win\n➡️ 🇩🇪 SC Paderborn 07 — X1\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United — Over 2.5\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 West Ham — Over 1.5\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Millwall — Ambos tarjeta\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Derby — Over 1.5\n\n📈 Cuota @62,38 aprox.\n💶 10€ → 624€\n\n🍀 ¿La pintamos de verde? 👀💚",
@@ -2412,6 +2288,21 @@
     }
   },
   {
+    "id": "2026-11-28-pick-extra-frosinone",
+    "fecha": "2026-11-28T13:00",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1550210|Match Winner|Home"
+    ],
+    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
+    "texto": "Vamos con otro pick, familia 👇\n\n🇮🇹 Frosinone – Parma · 15:00\n\n🍀 Gana el Frosinone @1,48\n\n👨‍💻 El Frosinone ha ganado 5 de sus últimos 10.\n👨‍💻 El Parma ha perdido 6 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto_tg": "publicaciones/media/2026-11-28-pick-extra-frosinone.tg.jpg",
+    "enviado": "2026-11-28T13:00",
+    "mensaje_id": 661
+  },
+  {
     "id": "2026-11-28-pick-tip-1",
     "fecha": "2026-11-28T13:44",
     "texto": "Otro pick que nos gusta mucho familia 🔥\n📈 De las que hemos estudiado bien\n\n🍀 Málaga más de 3 córners @1,61\n\n⚽ Málaga – Athletic Club · hoy 16:15\n\n👨‍💻 En casa el Málaga ha superado los tres córners en todos sus partidos de esta temporada\n👨‍💻 Promedia casi seis saques de esquina por partido como local, muy por encima de la línea\n👨‍💻 Con la línea en 3 exactos, si saca justo tres se devuelve la apuesta\n\n🧠 Stake 3/10",
@@ -2440,6 +2331,19 @@
     "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-11-28-pick-extra-angers",
+    "fecha": "2026-11-28T15:00",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1552828|Total - Home|Over 0.5"
+    ],
+    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
+    "texto": "Vamos con otro pick, familia 👇\n\n🇫🇷 Angers – Lens · 17:15\n\n🍀 Angers marca @1,44\n\n👨‍💻 El Lens ha encajado en sus 10 últimos partidos.\n👨‍💻 El Angers ha marcado en 5 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "caducada": "Total - Home|Over 0.5 ya salió hoy en Telegram"
   },
   {
     "id": "2026-11-28-estrella-1575235",
@@ -2584,6 +2488,19 @@
       "threads": "ya-publicado",
       "instagram": "ya-publicado"
     }
+  },
+  {
+    "id": "2026-11-28-pick-extra-madrid",
+    "fecha": "2026-11-28T19:30",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1570470|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
+    "texto": "Vamos con otro pick, familia 👇\n\n🇪🇸 Real Madrid – Alavés · 21:00\n\n🍀 Más de 1,5 goles en la 2.ª parte @1,53\n\n👨‍💻 En 7 de los últimos 10 del Madrid hubo 2+ goles en la 2.ª parte.\n👨‍💻 Y en 4 de los últimos 10 del Alavés.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "caducada": "ya salió como 2026-11-28-pick-extra-hamburgo en telegram (si Marcos lo borró, apúntalo en borrados.json)"
   },
   {
     "id": "2026-11-28-pick-extra-huijsen",
@@ -2780,6 +2697,19 @@
     }
   },
   {
+    "id": "2026-11-29-pick-extra-everton",
+    "fecha": "2026-11-29T11:30",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1557480|Total - Home|Over 0.5"
+    ],
+    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
+    "texto": "Vamos con otro pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton – Liverpool · 13:00\n\n🍀 Everton marca @1,40\n\n👨‍💻 El Everton ha marcado en 6 de sus últimos 10.\n👨‍💻 El Liverpool ha encajado en 7 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "caducada": "Total - Home|Over 0.5 ya salió hoy en Telegram"
+  },
+  {
     "id": "2026-11-29-combi-larga-a",
     "fecha": "2026-11-29T11:31",
     "texto": "🔥 COMBI LARGA DEL DÍA · 12 PARTIDOS 🔥\n\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool — Win\n➡️ 🇪🇸 Valencia — X1\n➡️ 🇷🇴 Oţelul — X1\n➡️ 🇳🇱 Fortuna Sittard — BTTS\n➡️ 🇮🇹 Cittadella — Win\n➡️ 🇮🇹 Sassuolo — BTTS\n➡️ 🇵🇹 Felgueiras 1932 — Over 1.5\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton — Ambos tarjeta\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham — X2\n➡️ 🇪🇸 Deportivo La Coruna — BTTS\n➡️ 🇳🇱 AZ Alkmaar — Win\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal — Over 1.5\n\n📈 Cuota @62,48 aprox.\n💶 10€ → 625€\n\n🍀 ¿La pintamos de verde? 👀💚",
@@ -2801,6 +2731,28 @@
       "facebook": null,
       "threads": "18114145310192970",
       "instagram": "18351032572264212"
+    }
+  },
+  {
+    "id": "2026-11-29-pick-extra-osasuna",
+    "fecha": "2026-11-29T12:00",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1570472|Total - Away|Over 0.5"
+    ],
+    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
+    "texto": "Vamos con otro pick, familia 👇\n\n🇪🇸 Valencia – Osasuna · 14:00\n\n🍀 Osasuna marca @1,50\n\n👨‍💻 El Osasuna ha marcado en 7 de sus últimos 10.\n👨‍💻 El Valencia ha encajado en 5 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto_tg": "publicaciones/media/2026-11-29-pick-extra-osasuna.tg.jpg",
+    "enviado": "2026-11-29T12:00",
+    "mensaje_id": 676,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
     }
   },
   {
@@ -2864,54 +2816,17 @@
     "alineacion_ok": true
   },
   {
-    "id": "2026-11-29-pick-extra-friburgo",
-    "fecha": "2026-11-29T14:30",
+    "id": "2026-11-29-pick-extra-sunderland",
+    "fecha": "2026-11-29T13:45",
     "foto": null,
     "origen": "claude",
     "directo": true,
     "sel": [
-      "1575233|Goals Over/Under|Over 2.5"
+      "1557486|Total - Home|Over 0.5"
     ],
-    "cuotas": [
-      1.5
-    ],
-    "nota": "29/11 13:10 Marcos: «sí» a cambiar Celta o empate y Sunderland marca por estos",
-    "texto": "Vamos con otro pick, familia 👇\n\n🇩🇪 Friburgo – RB Leipzig · 15:30\n\n🍀 Más de 2,5 goles @1,50\n\n👨‍💻 Ha pasado en el 89% de los partidos del Friburgo.\n👨‍💻 Y en el 78% de los del RB Leipzig.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto_tg": "publicaciones/media/2026-11-29-pick-extra-friburgo.tg.jpg",
-    "enviado": "2026-11-29T14:30",
-    "mensaje_id": 679,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
-    "id": "2026-11-29-pick-extra-tamari",
-    "fecha": "2026-11-29T16:15",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "sel": [
-      "1552836|Away Player Shots|Mousa Tamari - 2"
-    ],
-    "cuotas": [
-      1.44
-    ],
-    "nota": "29/11 13:10 Marcos: «sí» a cambiar Celta o empate y Sunderland marca por estos",
-    "texto": "Otro que nos gusta 🔥\n\n🇫🇷 Toulouse – Rennes · 17:15\n\n🍀 Tamari: 2+ remates @1,44\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 2,82 remates por 90 minutos.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto_tg": "publicaciones/media/2026-11-29-pick-extra-tamari.tg.jpg",
-    "enviado": "2026-11-29T16:15",
-    "mensaje_id": 683,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
+    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
+    "texto": "Vamos con otro pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Sunderland – Tottenham · 15:05\n\n🍀 Sunderland marca @1,44\n\n👨‍💻 El Sunderland ha marcado en 6 de sus últimos 10.\n👨‍💻 El Tottenham ha encajado en 5 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "caducada": "cancelado"
   },
   {
     "id": "2026-11-29-pick-tip-1",
@@ -2959,6 +2874,31 @@
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   },
   {
+    "id": "2026-11-29-pick-extra-friburgo",
+    "fecha": "2026-11-29T14:30",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1575233|Goals Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "nota": "29/11 13:10 Marcos: «sí» a cambiar Celta o empate y Sunderland marca por estos",
+    "texto": "Vamos con otro pick, familia 👇\n\n🇩🇪 Friburgo – RB Leipzig · 15:30\n\n🍀 Más de 2,5 goles @1,50\n\n👨‍💻 Ha pasado en el 89% de los partidos del Friburgo.\n👨‍💻 Y en el 78% de los del RB Leipzig.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto_tg": "publicaciones/media/2026-11-29-pick-extra-friburgo.tg.jpg",
+    "enviado": "2026-11-29T14:30",
+    "mensaje_id": 679,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
     "id": "2026-11-29-verde-auto-2026-11-29-pick-extra-osasuna",
     "fecha": "2026-11-29T15:42",
     "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Osasuna marca\n\n📈 Cuota @1,50",
@@ -2970,6 +2910,53 @@
     "verde_de": "2026-11-29-pick-extra-osasuna",
     "enviado": "2026-11-29T15:43",
     "mensaje_id": 681
+  },
+  {
+    "id": "2026-11-29-pick-extra-arsenal",
+    "fecha": "2026-11-29T16:00",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1557477|ShotOnTarget 1x2|Home"
+    ],
+    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
+    "texto": "Vamos con otro pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal – Manchester City · 17:30\n\n🍀 Arsenal hace más tiros a puerta @1,67\n\n👨‍💻 El Arsenal ha hecho más tiros a puerta que su rival en 6 de sus últimos 10.\n👨‍💻 El City ha hecho menos que su rival en 5 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto_tg": "publicaciones/media/2026-11-29-pick-extra-arsenal.tg.jpg",
+    "enviado": "2026-11-29T16:00",
+    "mensaje_id": 682,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
+    "id": "2026-11-29-pick-extra-tamari",
+    "fecha": "2026-11-29T16:15",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1552836|Away Player Shots|Mousa Tamari - 2"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "nota": "29/11 13:10 Marcos: «sí» a cambiar Celta o empate y Sunderland marca por estos",
+    "texto": "Otro que nos gusta 🔥\n\n🇫🇷 Toulouse – Rennes · 17:15\n\n🍀 Tamari: 2+ remates @1,44\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 2,82 remates por 90 minutos.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto_tg": "publicaciones/media/2026-11-29-pick-extra-tamari.tg.jpg",
+    "enviado": "2026-11-29T16:15",
+    "mensaje_id": 683,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-11-29-verde-auto-2026-11-29-pick-seguro",
@@ -3012,6 +2999,19 @@
       "threads": "18356205616281503",
       "threads_enlace": "18132223717842764"
     }
+  },
+  {
+    "id": "2026-11-29-pick-extra-celta",
+    "fecha": "2026-11-29T17:00",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1570464|Double Chance|Home/Draw"
+    ],
+    "nota": "27/11 23:55 Marcos: «revisa el contenido del finde, mínimo 8 cada día»",
+    "texto": "Vamos con otro pick, familia 👇\n\n🇪🇸 Celta – Villarreal · 18:30\n\n🍀 Celta o empate @1,50\n\n👨‍💻 El Celta no ha perdido en 5 de sus últimos 10.\n👨‍💻 El Villarreal no ha ganado en 5 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "caducada": "cancelado"
   },
   {
     "id": "2026-11-29-estrella-1557477",
@@ -3141,26 +3141,6 @@
     }
   },
   {
-    "id": "2026-11-29-verde-auto-2026-11-29-pick-seguro-4",
-    "fecha": "2026-11-29T19:08",
-    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ AS Roma marca 3 o más\n\n📈 Cuota @1,67\n\nOtra más pa' la saca familia 😎",
-    "foto": "publicaciones/media/2026-11-29-verde-auto-2026-11-29-pick-seguro-4.tarjeta.jpg",
-    "origen": "bot",
-    "directo": true,
-    "facebook": "foto",
-    "resultado": "verde",
-    "verde_de": "2026-11-29-pick-seguro-4",
-    "enviado": "2026-11-29T19:08",
-    "mensaje_id": 687,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
     "id": "2026-11-29-estrella-1575230",
     "fecha": "2026-11-29T19:00",
     "texto": "Hoy hay partidazo: Borussia Dortmund 🆚 Bayer Leverkusen 🇩🇪⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (19:30) 🔥\n\n🍀 Jobe Bellingham comete 1+ faltas\n🍀 Patrik Schick: 2+ tiros\n🍀 Jarell Quansah: 1+ tiros\n🍀 Bayer Leverkusen o empate\n\n📈 Cuota @4,86 aprox.\n\n🔔 Activad las notificaciones 👀",
@@ -3199,6 +3179,26 @@
       "instagram_reel": null,
       "threads": "ya-publicado",
       "instagram": "ya-publicado"
+    }
+  },
+  {
+    "id": "2026-11-29-verde-auto-2026-11-29-pick-seguro-4",
+    "fecha": "2026-11-29T19:08",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ AS Roma marca 3 o más\n\n📈 Cuota @1,67\n\nOtra más pa' la saca familia 😎",
+    "foto": "publicaciones/media/2026-11-29-verde-auto-2026-11-29-pick-seguro-4.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-11-29-pick-seguro-4",
+    "enviado": "2026-11-29T19:08",
+    "mensaje_id": 687,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
     }
   },
   {
@@ -3358,65 +3358,6 @@
     "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   },
   {
-    "id": "2026-11-30-pick-extra-espanyol-marca",
-    "fecha": "2026-11-30T19:30",
-    "sel": [
-      "1570467|Total - Home|Over 0.5"
-    ],
-    "cuotas": [
-      1.25
-    ],
-    "texto": "Vamos con otro pick, familia 👇\n\n🇪🇸 Espanyol – Getafe · 21:00\n\n🍀 El Espanyol marca @1,25\n\n👨‍💻 Ha marcado en 8 de sus últimos 10 partidos.\n👨‍💻 El Getafe ha encajado en sus 10 últimos.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "nota": "30/11 15:55 Marcos: «vale» a los 3 picks (Espanyol marca, Espanyol remata más, +2,5 Benfica–Famalicão)",
-    "caducada": "cancelado"
-  },
-  {
-    "id": "2026-11-30-pick-extra-benfica",
-    "fecha": "2026-11-30T19:50",
-    "sel": [
-      "1575547|Goals Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.44
-    ],
-    "texto": "Otro que nos gusta 🔥\n\n🇵🇹 Benfica – Famalicão · 21:15\n\n🍀 Más de 2,5 goles @1,44\n\n👨‍💻 Ha pasado en 8 de los últimos 10 partidos del Benfica.\n👨‍💻 El Benfica ha ganado 8 de esos 10, casi siempre por 2 o 3 goles.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "nota": "30/11 15:55 Marcos: «vale» a los 3 picks (Espanyol marca, Espanyol remata más, +2,5 Benfica–Famalicão)",
-    "foto_tg": "publicaciones/media/2026-11-30-pick-extra-benfica.tg.jpg",
-    "enviado": "2026-11-30T19:50",
-    "mensaje_id": 694
-  },
-  {
-    "id": "2026-11-30-pick-extra-espanyol-remates",
-    "fecha": "2026-11-30T20:15",
-    "sel": [
-      "1570467|Shots.1x2|Home"
-    ],
-    "cuotas": [
-      1.44
-    ],
-    "texto": "Cerramos el lunes con este 👇\n\n🇪🇸 Espanyol – Getafe · 21:00\n\n🍀 El Espanyol remata más que el Getafe @1,44\n\n👨‍💻 El Espanyol hace 14,8 remates por partido.\n👨‍💻 El Getafe se queda en 10,1.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "nota": "30/11 15:55 Marcos: «vale» a los 3 picks (Espanyol marca, Espanyol remata más, +2,5 Benfica–Famalicão)",
-    "foto_tg": "publicaciones/media/2026-11-30-pick-extra-espanyol-remates.tg.jpg",
-    "enviado": "2026-11-30T20:15",
-    "mensaje_id": 695,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
     "id": "2026-11-30-estrella-1550212",
     "fecha": "2026-11-30T18:01",
     "texto": "Hoy hay partidazo: Lecce 🆚 Atalanta 🇮🇹⭐\n\nVamos con la combi del partido estrella (18:30) 🔥\n\n🍀 Jamil Siebert comete 1+ faltas\n🍀 Nicola Zalewski comete 1+ faltas\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Atalanta hace más tiros a puerta\n\n📈 Cuota @4,54 aprox.\n\n🔔 Activad las notificaciones 👀",
@@ -3533,6 +3474,65 @@
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   },
   {
+    "id": "2026-11-30-pick-extra-espanyol-marca",
+    "fecha": "2026-11-30T19:30",
+    "sel": [
+      "1570467|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.25
+    ],
+    "texto": "Vamos con otro pick, familia 👇\n\n🇪🇸 Espanyol – Getafe · 21:00\n\n🍀 El Espanyol marca @1,25\n\n👨‍💻 Ha marcado en 8 de sus últimos 10 partidos.\n👨‍💻 El Getafe ha encajado en sus 10 últimos.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "nota": "30/11 15:55 Marcos: «vale» a los 3 picks (Espanyol marca, Espanyol remata más, +2,5 Benfica–Famalicão)",
+    "caducada": "cancelado"
+  },
+  {
+    "id": "2026-11-30-pick-extra-benfica",
+    "fecha": "2026-11-30T19:50",
+    "sel": [
+      "1575547|Goals Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "texto": "Otro que nos gusta 🔥\n\n🇵🇹 Benfica – Famalicão · 21:15\n\n🍀 Más de 2,5 goles @1,44\n\n👨‍💻 Ha pasado en 8 de los últimos 10 partidos del Benfica.\n👨‍💻 El Benfica ha ganado 8 de esos 10, casi siempre por 2 o 3 goles.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "nota": "30/11 15:55 Marcos: «vale» a los 3 picks (Espanyol marca, Espanyol remata más, +2,5 Benfica–Famalicão)",
+    "foto_tg": "publicaciones/media/2026-11-30-pick-extra-benfica.tg.jpg",
+    "enviado": "2026-11-30T19:50",
+    "mensaje_id": 694
+  },
+  {
+    "id": "2026-11-30-pick-extra-espanyol-remates",
+    "fecha": "2026-11-30T20:15",
+    "sel": [
+      "1570467|Shots.1x2|Home"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "texto": "Cerramos el lunes con este 👇\n\n🇪🇸 Espanyol – Getafe · 21:00\n\n🍀 El Espanyol remata más que el Getafe @1,44\n\n👨‍💻 El Espanyol hace 14,8 remates por partido.\n👨‍💻 El Getafe se queda en 10,1.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "nota": "30/11 15:55 Marcos: «vale» a los 3 picks (Espanyol marca, Espanyol remata más, +2,5 Benfica–Famalicão)",
+    "foto_tg": "publicaciones/media/2026-11-30-pick-extra-espanyol-remates.tg.jpg",
+    "enviado": "2026-11-30T20:15",
+    "mensaje_id": 695,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
     "id": "2026-11-30-estrella-1550208",
     "fecha": "2026-11-30T20:15",
     "texto": "Hoy hay partidazo: Cagliari 🆚 AC Milan 🇮🇹⭐\n\nVamos con la combi del partido estrella (20:45) 🔥\n\n🍀 Paul Mendy comete 2+ faltas\n🍀 Alessandro Romano: 1+ tiros\n🍀 Cagliari marca\n🍀 Cagliari hace más de 2,5 córners\n\n📈 Cuota @4,18 aprox.\n\n🔔 Activad las notificaciones 👀",
@@ -3622,32 +3622,6 @@
     ],
     "enviado": "2026-11-30T23:28",
     "mensaje_id": 698,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
-    "id": "2026-12-02-pick-seguro-4",
-    "fecha": "2026-12-02T13:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇪🇸 Real Sociedad – Real Madrid · 19:00\n\n🍀 Goncalo Guedes: 2+ remates @1,40\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 3,32 por 90 minutos.\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570561|Home Player Shots|Goncalo Guedes - 2"
-    ],
-    "cuotas": [
-      1.4
-    ],
-    "rehecho_bajas": true,
-    "forzar": false,
-    "foto_tg": "publicaciones/media/2026-12-02-pick-seguro-4.tg.jpg",
-    "enviado": "2026-12-02T13:30",
-    "mensaje_id": 717,
     "redes": {
       "threads": null,
       "instagram": null,
@@ -4020,6 +3994,32 @@
     "caducada": "fuera de las 5 grandes"
   },
   {
+    "id": "2026-12-02-pick-seguro-4",
+    "fecha": "2026-12-02T13:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇪🇸 Real Sociedad – Real Madrid · 19:00\n\n🍀 Goncalo Guedes: 2+ remates @1,40\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 3,32 por 90 minutos.\n\n📊 Historial: 24 de 35 en verde · +7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570561|Home Player Shots|Goncalo Guedes - 2"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "rehecho_bajas": true,
+    "forzar": false,
+    "foto_tg": "publicaciones/media/2026-12-02-pick-seguro-4.tg.jpg",
+    "enviado": "2026-12-02T13:30",
+    "mensaje_id": 717,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
     "id": "2026-12-02-pick-tip-3",
     "fecha": "2026-12-02T13:43",
     "texto": "Vamos con otro pick, familia 👇\n🧠 Esta va con cabeza: analizada\n\n🍀 Ambos equipos marcan: Sí @1,50\n\n⚽ Real Sociedad – Real Madrid · hoy 19:00\n\n👨‍💻 La Real marca más de un gol por partido en casa y el Madrid promedia dos.\n👨‍💻 Ninguno de los dos está siendo sólido atrás este curso.",
@@ -4276,7 +4276,9 @@
     "resultado": "verde",
     "verde_de": "2026-12-02-estrella-1557495",
     "solo_redes": true,
-    "nota": "02/12 23:55 Marcos: «cuando acertemos una combi también tiene que salir en Threads»"
+    "nota": "02/12 23:55 Marcos: «cuando acertemos una combi también tiene que salir en Threads»",
+    "requiere_ok": true,
+    "aviso": "💚 ¡VERDE! Te lo paso porque lleva varias patas del mismo partido y su cuota no está confirmada. Sale cuando le des a Publicar."
   },
   {
     "id": "2026-12-02-verde-auto-2026-12-02-escalera",
@@ -4380,6 +4382,8 @@
     "sin_instagram": true,
     "solo_en": [
       "telegram"
-    ]
+    ],
+    "enviado": "2026-12-02T23:49",
+    "mensaje_id": 725
   }
 ]
