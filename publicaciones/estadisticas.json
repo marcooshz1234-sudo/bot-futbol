@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 03:27",
+ "actualizado": "2026-12-02 03:38",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -62,13 +62,16 @@
   "dia": "2026-12-02",
   "titulo": "Todo a las 2030"
  },
- "ayer": null,
+ "ayer": {
+  "aciertos": 1,
+  "total": 1
+ },
  "escalera": {
-  "dia": 1,
+  "dia": 2,
   "de": 7,
-  "stake": 20.0,
-  "objetivo": 36.0,
-  "fecha": "2026-12-01"
+  "stake": 36.0,
+  "objetivo": 72.72,
+  "fecha": "2026-12-02"
  },
  "historial": {
   "2026-10-23": {

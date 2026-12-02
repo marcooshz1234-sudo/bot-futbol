@@ -20527,7 +20527,7 @@
     ],
     "cuotas": [
       1.33,
-      1.8,
+      1.73,
       1.53,
       1.4
     ],
@@ -20541,7 +20541,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-02T02:36"
+    "cuotas_revisadas": "2026-12-02T03:37"
   },
   {
     "id": "2026-12-02-loca-th-0500-tapados",
