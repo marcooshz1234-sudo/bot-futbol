@@ -4481,14 +4481,14 @@
   },
   "2026-12-02": {
     "dia": "2026-12-02",
-    "total": 14,
+    "total": 15,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 14,
+      "pendiente": 15,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 14
+      "sin_resolver": 15
     },
     "combis": [
       {
@@ -4574,13 +4574,19 @@
         "titulo": "🤑💸 COMBI POR 67,59 🤑💸",
         "estado": "pendiente",
         "cuota": 67.59
+      },
+      {
+        "id": "2026-12-02-loca-th-1130-hora",
+        "titulo": "⏳ TODO A LAS 20:30 ⏳",
+        "estado": "pendiente",
+        "cuota": 5.64
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 54
+      "total": 55
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🧨 LA CENTENARIA x50,74 🧨 · 50,74 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,47 · pendiente\n⏳ 🧨 LA DE x18,68 🧨 · 18,68 · pendiente\n⏳ 🕘 TODO A LAS 20:30 🕘 · 5,34 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 16,95 · pendiente\n⏳ 🤑💸 LA LOCURA DE x291 🤑💸 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 915€ 💶 · pendiente\n⏳ 🎯 COMBI DE TIROS · BARCELONA vs ATLETICO MADRID 🎯 · 5,35 · pendiente\n⏳ Real Sociedad marca · 1,36 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ 🤑💸 COMBI POR 67,59 🤑💸 · 67,59 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 14 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🧨 LA CENTENARIA x50,74 🧨 · 50,74 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,47 · pendiente\n⏳ 🧨 LA DE x18,68 🧨 · 18,68 · pendiente\n⏳ 🕘 TODO A LAS 20:30 🕘 · 5,34 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 16,95 · pendiente\n⏳ 🤑💸 LA LOCURA DE x291 🤑💸 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 💶 RETO: DE 1€ A 915€ 💶 · pendiente\n⏳ 🎯 COMBI DE TIROS · BARCELONA vs ATLETICO MADRID 🎯 · 5,35 · pendiente\n⏳ Real Sociedad marca · 1,36 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ 🤑💸 COMBI POR 67,59 🤑💸 · 67,59 · pendiente\n⏳ ⏳ TODO A LAS 20:30 ⏳ · 5,64 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 15 sin resolver"
   }
 }
