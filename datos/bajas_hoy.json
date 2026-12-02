@@ -17703,6 +17703,12 @@
    },
    {
     "equipo": 40,
+    "jugador": "R. Gravenberch",
+    "tipo": "Missing Fixture",
+    "motivo": "Heel Injury"
+   },
+   {
+    "equipo": 40,
     "jugador": "G. Leoni",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
@@ -17712,12 +17718,6 @@
     "jugador": "A. Nallo",
     "tipo": "Missing Fixture",
     "motivo": "Leg Injury"
-   },
-   {
-    "equipo": 40,
-    "jugador": "R. Gravenberch",
-    "tipo": "Questionable",
-    "motivo": "Heel Injury"
    },
    {
     "equipo": 746,
@@ -17776,6 +17776,12 @@
     "jugador": "J. Gelhardt",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 64,
+    "jugador": "C. Hughes",
+    "tipo": "Missing Fixture",
+    "motivo": "Lacking Match Fitness"
    },
    {
     "equipo": 64,
@@ -18274,7 +18280,7 @@
   ],
   "1651658": []
  },
- "ultima": "2026-12-02T17:05:41.615900+01:00",
+ "ultima": "2026-12-02T17:38:58.516323+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
