@@ -6599,5 +6599,25 @@
    "cuota_bet365": 1.2,
    "prob_cuota": 0.735
   }
+ },
+ {
+  "tipster": "TipsPro🤙",
+  "fuente": "-1001262785423/10274",
+  "dia": "2026-12-02",
+  "local": "Almeria",
+  "visitante": "Granada CF",
+  "partido_id": 1651657,
+  "texto": "Almeria o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.27,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.25,
+   "prob_cuota": 0.787
+  }
  }
 ]

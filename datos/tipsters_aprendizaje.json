@@ -70,6 +70,15 @@
    "resueltos_con_cuota": 4,
    "prob_cuota": 2.536
   },
+  "TipsPro🤙": {
+   "n": 12,
+   "verdes": 8,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 2.65,
+   "resueltos_con_cuota": 6,
+   "prob_cuota": 4.206
+  },
   "CRIMINALPICKS🕵🏻‍♂️": {
    "n": 12,
    "verdes": 6,
@@ -87,15 +96,6 @@
    "unidades": 1.35,
    "resueltos_con_cuota": 3,
    "prob_cuota": 1.169
-  },
-  "TipsPro🤙": {
-   "n": 11,
-   "verdes": 8,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 2.65,
-   "resueltos_con_cuota": 6,
-   "prob_cuota": 4.206
   },
   "Messi apuestas": {
    "n": 10,
@@ -271,6 +271,15 @@
    "resueltos_con_cuota": 5,
    "prob_cuota": 2.689
   },
+  "Double Chance Home/Draw": {
+   "n": 9,
+   "verdes": 6,
+   "rojos": 2,
+   "nulos": 0,
+   "unidades": 1.49,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 3.398
+  },
   "Both Teams Score Yes": {
    "n": 9,
    "verdes": 6,
@@ -279,15 +288,6 @@
    "unidades": 3.66,
    "resueltos_con_cuota": 5,
    "prob_cuota": 2.966
-  },
-  "Double Chance Home/Draw": {
-   "n": 8,
-   "verdes": 6,
-   "rojos": 2,
-   "nulos": 0,
-   "unidades": 1.49,
-   "resueltos_con_cuota": 5,
-   "prob_cuota": 3.398
   },
   "Total - Home Over 1.5": {
    "n": 7,
@@ -1010,6 +1010,15 @@
    "resueltos_con_cuota": 58,
    "prob_cuota": 38.331
   },
+  "Almeria": {
+   "n": 7,
+   "verdes": 5,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 2.53,
+   "resueltos_con_cuota": 3,
+   "prob_cuota": 1.63
+  },
   "Spain": {
    "n": 7,
    "verdes": 4,
@@ -1018,15 +1027,6 @@
    "unidades": 0.11,
    "resueltos_con_cuota": 4,
    "prob_cuota": 2.772
-  },
-  "Almeria": {
-   "n": 6,
-   "verdes": 5,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 2.53,
-   "resueltos_con_cuota": 3,
-   "prob_cuota": 1.63
   },
   "Bayern München": {
    "n": 5,
@@ -1532,7 +1532,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 139,
+   "n": 140,
    "verdes": 68,
    "rojos": 25,
    "nulos": 0,
@@ -1615,7 +1615,7 @@
    "prob_cuota": 36.008
   },
   "<1,50": {
-   "n": 47,
+   "n": 48,
    "verdes": 24,
    "rojos": 6,
    "nulos": 0,
@@ -1687,7 +1687,7 @@
    "prob_cuota": 7.233
   },
   "Copa del Rey": {
-   "n": 18,
+   "n": 19,
    "verdes": 5,
    "rojos": 2,
    "nulos": 0,
@@ -1804,7 +1804,7 @@
    "prob_cuota": 27.456
   },
   "local": {
-   "n": 62,
+   "n": 63,
    "verdes": 34,
    "rojos": 19,
    "nulos": 0,
@@ -1824,7 +1824,7 @@
  },
  "por_que": {
   "—": {
-   "n": 172,
+   "n": 173,
    "verdes": 51,
    "rojos": 33,
    "nulos": 0,
@@ -1898,7 +1898,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 240,
+   "n": 241,
    "verdes": 92,
    "rojos": 42,
    "nulos": 0,

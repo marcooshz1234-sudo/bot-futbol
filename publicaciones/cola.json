@@ -4063,5 +4063,25 @@
     "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-02-combi-tip-3",
+    "fecha": "2026-12-02T18:09",
+    "texto": "Combinada que nos gusta mucho familia 🔥\n📈 De las que hemos estudiado bien\n\n🍀 Almeria o empate @1,27\n🍀 Mallorca o empate @1,25\n\n📈 Cuota @1,59",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [
+      "1651657|Double Chance|Home/Draw",
+      "1651675|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.27,
+      1.25
+    ],
+    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "caducada": "fuera de las 5 grandes"
   }
 ]
