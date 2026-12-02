@@ -75,39 +75,6 @@
  },
  "top": [
   {
-   "local": "Heerenveen",
-   "visitante": "De Treffers",
-   "inicio": "2026-12-02T18:45",
-   "texto": "Heerenveen marca 3 o más",
-   "cuota": 1.91,
-   "justa": 1.74,
-   "ev": 0.097,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Heerenveen",
-   "visitante": "De Treffers",
-   "inicio": "2026-12-02T18:45",
-   "texto": "Más de 1,5 goles en la 2ª parte del Heerenveen–De Treffers",
-   "cuota": 1.67,
-   "justa": 1.56,
-   "ev": 0.073,
-   "fuente": "las otras casas",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Bayer Leverkusen",
-   "visitante": "RB Leipzig",
-   "inicio": "2026-12-02T18:00",
-   "texto": "RB Leipzig marca 2 o más",
-   "cuota": 2.0,
-   "justa": 2.02,
-   "ev": -0.008,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
-  },
-  {
    "local": "Benfica B",
    "visitante": "AVS",
    "inicio": "2026-12-02T19:00",
@@ -116,18 +83,7 @@
    "justa": 1.74,
    "ev": -0.008,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Bayer Leverkusen",
-   "visitante": "RB Leipzig",
-   "inicio": "2026-12-02T18:00",
-   "texto": "Bayer Leverkusen marca 2 o más",
-   "cuota": 1.5,
-   "justa": 1.52,
-   "ev": -0.011,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Real Sociedad",
@@ -138,27 +94,13 @@
    "justa": 1.53,
    "ev": -0.017,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-02T16:07",
-  "revisadas": 1,
-  "mejor": {
-   "partido_id": 1648195,
-   "local": "Heerenveen",
-   "visitante": "De Treffers",
-   "inicio": "2026-12-02T18:45",
-   "liga": "KNVB Beker",
-   "mercado": "Total - Home",
-   "opcion": "Over 2.5",
-   "cuota": 1.91,
-   "justa": 1.74,
-   "ev": 0.097,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3,
-   "texto": "Heerenveen marca 3 o más"
-  }
+  "hora": "2026-12-02T16:36",
+  "revisadas": 0,
+  "mejor": null
  },
  "historial": [
   {
