@@ -1275,13 +1275,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47475",
-   "fecha": "2026-11-24T13:22",
-   "texto": "➡️ Aquí buscamos un encuentro que no alcance los cinco goles.\n\n• Slovan: 1 gol marcado y 17 encajados en 4 partidos.\n• Betis: 8 goles marcados y 6 encajados en 4 partidos.\n\n➡️ Esperamos un Betis con más control del partido y un Slovan que tendrá que trabajar mucho para encontrar espacios. La línea de menos de 4,5 nos permite cubrir bastante goles.",
-   "foto": false,
-   "visto": "2026-11-24T13:27"
-  },
-  {
    "id": "-1001468963672/47476",
    "fecha": "2026-11-24T13:23",
    "texto": "Resumen del día",
@@ -2748,6 +2741,13 @@
    "texto": "Acabo de aterrizar, 13 horas de vuelo. \nLlego al hotel y programo todo del día de hoy.",
    "foto": false,
    "visto": "2026-12-02T12:39"
+  },
+  {
+   "id": "-1001468963672/47684",
+   "fecha": "2026-12-02T14:19",
+   "texto": "Estoy llegando al hotel y envío todo del día de hoy",
+   "foto": false,
+   "visto": "2026-12-02T14:20"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -22004,13 +22004,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196627",
-   "fecha": "2026-11-27T14:43",
-   "texto": "¡EL STAKAZO DE PAGO ACERTADO! 💰✅\n\nRepaso de Schindler que desde el comienzo ha sido muy superior y se ha llevado el partido con comodidad... 💯✅\n\n❗️VAMOS VAMOS VAMOS❗️",
-   "foto": false,
-   "visto": "2026-11-27T14:45"
-  },
-  {
    "id": "-1001233274610/196628",
    "fecha": "2026-11-27T14:48",
    "texto": "",
@@ -23490,6 +23483,14 @@
    "texto": "¡STAKAZO 10 PREMIUM! 🏆\n\n🎯🌏 Dardos - Modus Super Series:\n\n💶 Steve West hace Mas 180s\n\n📃 Volvemos a confiar nuevamente en Steve y sus mas 180s contra Mawson, exactamente igual que ayer y que ya nos pagó...",
    "foto": false,
    "visto": "2026-12-02T13:16"
+  },
+  {
+   "id": "-1001233274610/196833",
+   "fecha": "2026-12-02T14:18",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T14:20",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196833.jpg"
   }
  ],
  "Pick Maestro": [
