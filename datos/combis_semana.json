@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-02",
- "generado": "2026-12-02T17:31+01:00",
+ "generado": "2026-12-02T18:04+01:00",
  "rango": [
   "2026-12-02",
   "2026-12-05"
@@ -2010,19 +2010,6 @@
   {
    "patas": [
     {
-     "sel": "1651665|Double Chance|Draw/Away",
-     "texto": "Cadiz o empate",
-     "cuota": 1.44,
-     "p": 0.726,
-     "dato": "Cadiz: VEDVD en sus últimos 5",
-     "nota": 0.7373061481119755,
-     "partido": "AD Ceuta FC–Cadiz",
-     "hora": "2026-12-02T18:30",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/10139.png",
-     "logo_v": "https://media.api-sports.io/football/teams/724.png"
-    },
-    {
      "sel": "1651671|Double Chance|Home/Draw",
      "texto": "Mirandes o empate",
      "cuota": 1.44,
@@ -2133,6 +2120,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
+     "sel": "1557488|Player Fouls Committed|Maxim De Cuyper - 1",
+     "texto": "Maxim De Cuyper: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,39 por 90' (1-1-1-1-0-4)",
+     "nota": 0.864,
+     "equipo": "Brighton",
+     "lado": "V",
+     "partido": "Bournemouth–Brighton",
+     "hora": "2026-12-02T21:15",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/35.png",
+     "logo_v": "https://media.api-sports.io/football/teams/51.png"
+    },
+    {
      "sel": "1570555|Player Fouls Committed|Marc Pubill - 1",
      "texto": "Marc Pubill: comete 1+ falta",
      "cuota": 1.44,
@@ -2149,7 +2151,7 @@
     }
    ],
    "cuota": 39.68,
-   "prob": 0.086,
+   "prob": 0.095,
    "clave": "dia-2026-12-02-b",
    "titulo": "📅 La del miércoles · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2204,18 +2206,6 @@
   {
    "patas": [
     {
-     "sel": "1651665|Both Teams Score|Yes",
-     "texto": "Ambos marcan (AD Ceuta FC–Cadiz)",
-     "cuota": 1.62,
-     "p": 0.609,
-     "dato": "marcan los dos en el 62% y el 75% de sus partidos",
-     "partido": "AD Ceuta FC–Cadiz",
-     "hora": "2026-12-02T18:30",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/10139.png",
-     "logo_v": "https://media.api-sports.io/football/teams/724.png"
-    },
-    {
      "sel": "1570561|Both Teams Score|Yes",
      "texto": "Ambos marcan (Real Sociedad–Real Madrid)",
      "cuota": 1.44,
@@ -2238,6 +2228,18 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/49.png",
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
+    },
+    {
+     "sel": "1557494|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Manchester City–Leeds)",
+     "cuota": 1.67,
+     "p": 0.605,
+     "dato": "marcan los dos en el 73% y el 50% de sus partidos",
+     "partido": "Manchester City–Leeds",
+     "hora": "2026-12-02T20:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/50.png",
+     "logo_v": "https://media.api-sports.io/football/teams/63.png"
     },
     {
      "sel": "1651680|Both Teams Score|Yes",
@@ -2276,8 +2278,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 12.55,
-   "prob": 0.071,
+   "cuota": 12.94,
+   "prob": 0.07,
    "clave": "tema-2026-12-02-btts",
    "titulo": "⚽⚽ Ambos marcan · miércoles",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -2494,19 +2496,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1651665|Double Chance|Draw/Away",
-     "texto": "Cadiz o empate",
-     "cuota": 1.44,
-     "p": 0.726,
-     "dato": "Cadiz: VEDVD en sus últimos 5",
-     "nota": 0.7373061481119755,
-     "partido": "AD Ceuta FC–Cadiz",
-     "hora": "2026-12-02T18:30",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/10139.png",
-     "logo_v": "https://media.api-sports.io/football/teams/724.png"
-    },
-    {
      "sel": "1651674|Total - Home|Over 0.5",
      "texto": "Portugalete marca",
      "cuota": 1.67,
@@ -2684,10 +2673,23 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/55.png",
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
+    },
+    {
+     "sel": "1557488|Shots.1x2|Home",
+     "texto": "Bournemouth remata más que el rival",
+     "cuota": 1.57,
+     "p": 0.696,
+     "dato": "16,2 remates de Bournemouth contra 12,9 del rival",
+     "nota": 0.7292037774231744,
+     "partido": "Bournemouth–Brighton",
+     "hora": "2026-12-02T21:15",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/35.png",
+     "logo_v": "https://media.api-sports.io/football/teams/51.png"
     }
    ],
-   "cuota": 574.26,
-   "prob": 0.034
+   "cuota": 626.1,
+   "prob": 0.033
   },
   {
    "clave": "todo-2026-12-05",
