@@ -3975,5 +3975,38 @@
       "threads": "17920736223263639",
       "instagram": "18161253379516544"
     }
+  },
+  {
+    "id": "2026-12-02-cuotaza-1648195-f6e283",
+    "fecha": "2026-12-02T13:01",
+    "texto": "🚨 CUOTAZA EN BET365 🚨\n\n⚽ Heerenveen – De Treffers · 18:45\n\n🍀 Heerenveen marca 3 o más @1,91\n\n👀 Lo normal sería @1,74: está mal puesta. Corred antes de que la bajen ⚡\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "cazador",
+    "directo": true,
+    "requiere_ok": true,
+    "aviso": "🚨 CUOTAZA: Heerenveen – De Treffers (18:45)\nHeerenveen marca 3 o más @1,91 en bet365; lo justo según Pinnacle es @1,74 (+10%).\n¿La subimos? Solo sale si le das a Publicar.",
+    "sin_instagram": true,
+    "sel": [
+      "1648195|Total - Home|Over 2.5"
+    ],
+    "cuotas": [
+      1.91
+    ],
+    "cuotaza": {
+      "partido_id": 1648195,
+      "local": "Heerenveen",
+      "visitante": "De Treffers",
+      "inicio": "2026-12-02T18:45",
+      "liga": "KNVB Beker",
+      "mercado": "Total - Home",
+      "opcion": "Over 2.5",
+      "cuota": 1.91,
+      "justa": 1.74,
+      "ev": 0.097,
+      "fuente": "Pinnacle",
+      "edad_h": 0.0,
+      "texto": "Heerenveen marca 3 o más"
+    },
+    "caducada": "fuera de las 5 grandes"
   }
 ]
