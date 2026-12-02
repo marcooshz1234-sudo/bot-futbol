@@ -4481,14 +4481,14 @@
   },
   "2026-12-02": {
     "dia": "2026-12-02",
-    "total": 2,
+    "total": 3,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 2,
+      "pendiente": 3,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 2
+      "sin_resolver": 3
     },
     "combis": [
       {
@@ -4502,13 +4502,19 @@
         "titulo": "🧨 LA CENTENARIA x50,74 🧨",
         "estado": "pendiente",
         "cuota": 50.74
+      },
+      {
+        "id": "2026-12-02-loca-th-0100-lista-ambos",
+        "titulo": "⚽ AMBOS MARCAN HOY ⚽",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 15
+      "total": 17
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🧨 LA CENTENARIA x50,74 🧨 · 50,74 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🧨 LA CENTENARIA x50,74 🧨 · 50,74 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 3 sin resolver"
   }
 }
