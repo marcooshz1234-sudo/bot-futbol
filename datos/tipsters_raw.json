@@ -17745,13 +17745,6 @@
  ],
  "ENZO TIPSTER🇦🇷": [
   {
-   "id": "-1002819019921/6798",
-   "fecha": "2026-11-20T01:10",
-   "texto": "✅",
-   "foto": false,
-   "visto": "2026-11-20T01:20"
-  },
-  {
    "id": "-1002819019921/6797",
    "fecha": "2026-11-20T01:10",
    "texto": "",
@@ -19235,6 +19228,14 @@
    "texto": "👆Nuestra apuesta empieza en 30minutos. No olvides de hacerla!",
    "foto": false,
    "visto": "2026-12-02T00:40"
+  },
+  {
+   "id": "-1002819019921/7004",
+   "fecha": "2026-12-02T02:13",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T02:17",
+   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7004.jpg"
   }
  ],
  "Rayan Stakes Daily": [
@@ -27681,6 +27682,29 @@
    "texto": "VAMOS CON MÁS?🤔",
    "foto": false,
    "visto": "2026-12-02T01:39"
+  },
+  {
+   "id": "-1002685171001/11299",
+   "fecha": "2026-12-02T02:04",
+   "texto": "➡️RUI HACHIMURA 20+PTOS+AST+REB\n\n➡️COLLIN GILLESPIE 2+TRIPLES\n\n📊CUOTA 2.20\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-02T02:17",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11299.jpg"
+  },
+  {
+   "id": "-1002685171001/11300",
+   "fecha": "2026-12-02T02:05",
+   "texto": "➡️JUSUF NURKIC 14+AST+REB\n\n➡️KEYONTE GEORGE 2+TRIPLES\n\n📊CUOTA 2.05\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-02T02:17",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11300.jpg"
+  },
+  {
+   "id": "-1002685171001/11301",
+   "fecha": "2026-12-02T02:06",
+   "texto": "ATENTOS AL THREADS QUE AHORA LES DEJO ALGO💪🏽",
+   "foto": false,
+   "visto": "2026-12-02T02:17"
   }
  ]
 }
