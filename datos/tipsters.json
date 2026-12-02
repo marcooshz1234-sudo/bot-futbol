@@ -6320,7 +6320,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.133
-  }
+  },
+  "estado": null,
+  "marcador": [
+   0,
+   4
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL",
@@ -6344,7 +6349,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.44,
    "prob_cuota": 0.667
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   0,
+   4
+  ]
  },
  {
   "tipster": "TipsAnalistas",
@@ -6368,7 +6378,12 @@
    "liga": "Copa del Rey",
    "cuota_bet365": 2.6,
    "prob_cuota": 0.4
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   1,
+   1
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -6485,7 +6500,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.781
-  }
+  },
+  "estado": null,
+  "marcador": [
+   0,
+   4
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -6508,7 +6528,12 @@
   "analisis": {
    "liga": "Copa del Rey",
    "prob_cuota": 0.833
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   3
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -6657,7 +6682,12 @@
    "Si el Atleti marca, Julián será quien más dispare de los suyos",
    "Un partido abierto obliga al portero local a intervenir varias veces"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570555,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.308
+  }
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -6676,7 +6706,13 @@
    "Eliminatoria de Copa contra un equipo de categoría muy inferior",
    "Aunque rote, el Villarreal tiene mucho más fondo de plantilla"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651680,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.28,
+   "prob_cuota": 0.769
+  }
  },
  {
   "tipster": "TipsPro🤙",
@@ -6695,7 +6731,12 @@
    "Basta con que el Barça gane una de las dos partes",
    "En el Camp Nou es raro que no domine al menos un tramo del partido"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570555,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.84
+  }
  },
  {
   "tipster": "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️",
@@ -6714,6 +6755,37 @@
    "El City en casa contra un Leeds que pelea abajo",
    "La doble oportunidad cubre el empate si el City se atasca"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1557494,
+  "analisis": {
+   "liga": "Premier League",
+   "cuota_bet365": 1.17,
+   "prob_cuota": 0.82
+  }
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/101560",
+  "dia": "2026-12-02",
+  "local": "Sant Andreu",
+  "visitante": "Eibar",
+  "partido_id": 1651679,
+  "texto": "Sant Andreu o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.72,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.7,
+   "prob_cuota": 0.581
+  },
+  "estado": "verde",
+  "marcador": [
+   3,
+   0
+  ]
  }
 ]
