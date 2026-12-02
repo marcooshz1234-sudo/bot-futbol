@@ -17808,12 +17808,6 @@
     "motivo": "Inactive"
    },
    {
-    "equipo": 64,
-    "jugador": "C. Hughes",
-    "tipo": "Questionable",
-    "motivo": "Groin Injury"
-   },
-   {
     "equipo": 65,
     "jugador": "N. Dominguez",
     "tipo": "Missing Fixture",
@@ -18192,7 +18186,7 @@
    {
     "equipo": 55,
     "jugador": "C. Wilson",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Foot Injury"
    },
    {
@@ -18221,7 +18215,7 @@
    }
   ]
  },
- "ultima": "2026-12-02T01:26:04.511136+01:00",
+ "ultima": "2026-12-02T02:01:01.066439+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
