@@ -11818,44 +11818,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16585",
-   "fecha": "2026-11-23T22:54",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-23T22:55",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16585.jpg"
-  },
-  {
-   "id": "-1001393609245/16584",
-   "fecha": "2026-11-23T22:54",
-   "texto": "💔💔💔💔💔💔💔💔💔",
-   "foto": false,
-   "visto": "2026-11-23T22:55"
-  },
-  {
-   "id": "-1001393609245/16587",
-   "fecha": "2026-11-23T22:55",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-23T23:05"
-  },
-  {
-   "id": "-1001393609245/16588",
-   "fecha": "2026-11-23T22:59",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-23T23:05",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16588.jpg"
-  },
-  {
-   "id": "-1001393609245/16590",
-   "fecha": "2026-11-23T23:03",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-23T23:05",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16590.jpg"
-  },
-  {
    "id": "-1001393609245/16589",
    "fecha": "2026-11-23T23:03",
    "texto": "",
@@ -13304,6 +13266,43 @@
    "texto": "✅",
    "foto": false,
    "visto": "2026-12-02T20:32"
+  },
+  {
+   "id": "-1001393609245/16790",
+   "fecha": "2026-12-02T20:46",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T20:55",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16790.jpg"
+  },
+  {
+   "id": "-1001393609245/16789",
+   "fecha": "2026-12-02T20:46",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T20:55",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16789.jpg"
+  },
+  {
+   "id": "-1001393609245/16791",
+   "fecha": "2026-12-02T20:47",
+   "texto": "3/3 EDICIONES DICIEMBRE ✅\n\n23/24 EDICIONES NOVIEMBRE ✅ \n\n125/134 EN LAS ÚLTIMAS ✅",
+   "foto": false,
+   "visto": "2026-12-02T20:55"
+  },
+  {
+   "id": "-1001393609245/16793",
+   "fecha": "2026-12-02T20:48",
+   "texto": "FC BARCELONA VS ATLETICO 🇪🇸🇪🇸",
+   "foto": false,
+   "visto": "2026-12-02T20:55"
+  },
+  {
+   "id": "-1001393609245/16792",
+   "fecha": "2026-12-02T20:48",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-02T20:55"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -20565,13 +20564,6 @@
  ],
  "OC TIPSTER": [
   {
-   "id": "-1002538677212/5083",
-   "fecha": "2026-11-16T23:00",
-   "texto": "Una pena que Holanda no haya querido presentarse a jugar hoy, con que hubieran apretado un poco habría entrado algo hoy fijo 🥲🥲",
-   "foto": false,
-   "visto": "2026-11-18T22:54"
-  },
-  {
    "id": "-1002538677212/5085",
    "fecha": "2026-11-17T12:33",
    "texto": "❤️ por el análisis",
@@ -22061,6 +22053,14 @@
    "texto": "Que vergüenza que no cuenten el disparo de guler, que puta vergüenza",
    "foto": false,
    "visto": "2026-12-02T19:26"
+  },
+  {
+   "id": "-1002538677212/5291",
+   "fecha": "2026-12-02T20:48",
+   "texto": "Hice esta para el ice bank",
+   "foto": true,
+   "visto": "2026-12-02T20:55",
+   "foto_ruta": "datos/tipsters_fotos/OC_TIPSTER_5291.jpg"
   }
  ],
  "ApuestasCobrich - Canal Gratuito": [
@@ -24984,6 +24984,14 @@
    "foto": true,
    "visto": "2026-12-02T14:09",
    "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5491.jpg"
+  },
+  {
+   "id": "-1002192352571/5493",
+   "fecha": "2026-12-02T20:53",
+   "texto": "Pues nada, si no han querido pitar las faltas que le han hecho a Oyarzabal…",
+   "foto": true,
+   "visto": "2026-12-02T20:55",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5493.jpg"
   }
  ],
  "Messi apuestas": [
