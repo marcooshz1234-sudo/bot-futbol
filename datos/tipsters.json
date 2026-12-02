@@ -6071,7 +6071,12 @@
   "analisis": {
    "liga": "Copa del Rey",
    "prob_cuota": 0.667
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   1,
+   0
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -6257,7 +6262,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.4,
    "prob_cuota": 0.61
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "Messi apuestas",
@@ -6296,7 +6306,12 @@
    "liga": "Copa del Rey",
    "cuota_bet365": 1.27,
    "prob_cuota": 0.787
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   2
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -6405,7 +6420,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.455
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "ICARDI | PICKS",
@@ -6429,7 +6449,12 @@
   "analisis": {
    "liga": "Premier League",
    "prob_cuota": 0.4
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "ICARDI | PICKS",
@@ -6453,7 +6478,12 @@
   "analisis": {
    "liga": "Premier League",
    "prob_cuota": 0.37
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "ICARDI | PICKS",
@@ -6477,7 +6507,12 @@
   "analisis": {
    "liga": "Premier League",
    "prob_cuota": 0.392
-  }
+  },
+  "estado": null,
+  "marcador": [
+   1,
+   1
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -6557,7 +6592,12 @@
    "liga": "Copa del Rey",
    "cuota_bet365": 1.25,
    "prob_cuota": 0.8
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   0,
+   4
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -6580,7 +6620,12 @@
   "analisis": {
    "liga": "Copa del Rey",
    "prob_cuota": 0.699
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   0,
+   2
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -6603,7 +6648,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.621
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -6623,7 +6673,12 @@
    "liga": "Copa del Rey",
    "cuota_bet365": 1.2,
    "prob_cuota": 0.735
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   0,
+   0
+  ]
  },
  {
   "tipster": "TipsPro🤙",
@@ -6643,7 +6698,12 @@
    "liga": "Copa del Rey",
    "cuota_bet365": 1.25,
    "prob_cuota": 0.787
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   0,
+   2
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -6663,7 +6723,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.38,
    "prob_cuota": 0.602
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -6687,7 +6752,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.308
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -6712,7 +6782,12 @@
    "liga": "Copa del Rey",
    "cuota_bet365": 1.28,
    "prob_cuota": 0.769
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   2
+  ]
  },
  {
   "tipster": "TipsPro🤙",
@@ -6736,7 +6811,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.84
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️",
@@ -6761,7 +6841,12 @@
    "liga": "Premier League",
    "cuota_bet365": 1.17,
    "prob_cuota": 0.82
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   0
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -6786,6 +6871,31 @@
   "marcador": [
    3,
    0
+  ]
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/47728",
+  "dia": "2026-12-02",
+  "local": "Barcelona",
+  "visitante": "Atletico Madrid",
+  "partido_id": 1570555,
+  "texto": "Gana el Barcelona",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.4,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.38,
+   "prob_cuota": 0.714
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   1
   ]
  }
 ]
