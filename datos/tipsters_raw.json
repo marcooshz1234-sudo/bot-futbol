@@ -1275,35 +1275,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47476",
-   "fecha": "2026-11-24T13:23",
-   "texto": "Resumen del día",
-   "foto": false,
-   "visto": "2026-11-24T13:27"
-  },
-  {
-   "id": "-1001468963672/47477",
-   "fecha": "2026-11-24T13:24",
-   "texto": "📍TENEMOS ESTA APUESTA PENDIENTE",
-   "foto": false,
-   "visto": "2026-11-24T13:27"
-  },
-  {
-   "id": "-1001468963672/47478",
-   "fecha": "2026-11-24T20:01",
-   "texto": "⏰… ¡En una hora comienza nuestra apuesta!",
-   "foto": false,
-   "visto": "2026-11-24T20:04"
-  },
-  {
-   "id": "-1001468963672/47479",
-   "fecha": "2026-11-24T23:02",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-24T23:08",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47479.jpg"
-  },
-  {
    "id": "-1001468963672/47480",
    "fecha": "2026-11-24T23:04",
    "texto": "¡ME GUSTARÍA GANAR SIEMPRE! \nPero es fútbol y todo puede pasar 🧠 \n\n🔻 Como más 1.5 goles + Menos 4.5 goles",
@@ -2748,6 +2719,35 @@
    "texto": "Estoy llegando al hotel y envío todo del día de hoy",
    "foto": false,
    "visto": "2026-12-02T14:20"
+  },
+  {
+   "id": "-1001468963672/47685",
+   "fecha": "2026-12-02T15:33",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-02T15:38"
+  },
+  {
+   "id": "-1001468963672/47687",
+   "fecha": "2026-12-02T15:37",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-02T15:38"
+  },
+  {
+   "id": "-1001468963672/47686",
+   "fecha": "2026-12-02T15:37",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T15:38",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47686.jpg"
+  },
+  {
+   "id": "-1001468963672/47688",
+   "fecha": "2026-12-02T15:38",
+   "texto": "🫂 ¡Esteremos 10 días aquí, dando lo mejor!",
+   "foto": false,
+   "visto": "2026-12-02T15:38"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -5095,21 +5095,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/101336",
-   "fecha": "2026-11-28T22:24",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-28T22:25",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101336.jpg"
-  },
-  {
-   "id": "-1001550157115/101339",
-   "fecha": "2026-11-28T22:36",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-28T22:37"
-  },
-  {
    "id": "-1001550157115/101340",
    "fecha": "2026-11-28T22:38",
    "texto": "✨🚀 Si estás leyendo esto, te lo digo claro: esta es una de esas ocasiones que no conviene dejar pasar. Cuando hay jornadas así, lo inteligente es estar dentro y aprovechar cada pick desde el principio. Tengo muchos mensajes, la gente sabe que en champions no tengo rival y hoy voy a volver a denostarlo. \n\nMuy atentos porque las plazas van a volar! ⏰",
@@ -6580,6 +6565,22 @@
    "texto": "🚨 ESTE ES EL MENSAJE QUE NO PUEDES IGNORAR! Tengo preparado que es, sin exagerar, de lo más potente que vas a ver hoy. Grupo exclusivo con el pronóstico más valioso del encuentro, máxima confianza y una lectura del partido trabajada al detalle para sacar ventaja real al mercado.\n\nNo es un día más, es EL DIA. Este tipo de oportunidades no se repiten y quedarse fuera hoy es, literalmente, perder una ocasión muy seria de estar en el lado correcto. 🚀🔥\n\n➡️ ACCEDE AHORA AL GRUPO PRIVADO. [https://mypago.net/shop/grupoviptrader]",
    "foto": false,
    "visto": "2026-12-02T15:04"
+  },
+  {
+   "id": "-1001550157115/101547",
+   "fecha": "2026-12-02T15:35",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T15:38",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101547.jpg"
+  },
+  {
+   "id": "-1001550157115/101546",
+   "fecha": "2026-12-02T15:35",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T15:38",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101546.jpg"
   }
  ],
  "MisterBasquet 🏀": [

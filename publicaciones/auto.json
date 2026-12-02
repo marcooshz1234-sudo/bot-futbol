@@ -21048,7 +21048,7 @@
     ],
     "cuotas": [
       1.4,
-      1.44,
+      1.5,
       1.8
     ],
     "solo_redes": true,
@@ -21069,7 +21069,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-02T15:05"
+    "cuotas_revisadas": "2026-12-02T15:40"
   },
   {
     "id": "2026-12-02-loca-th-1700-escudos",
