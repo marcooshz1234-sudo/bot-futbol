@@ -37,7 +37,7 @@
    "prob_cuota": 6.561
   },
   "INSIDER": {
-   "n": 15,
+   "n": 16,
    "verdes": 12,
    "rojos": 2,
    "nulos": 0,
@@ -238,7 +238,7 @@
    "prob_cuota": 11.472
   },
   "Match Winner Away": {
-   "n": 17,
+   "n": 18,
    "verdes": 11,
    "rojos": 6,
    "nulos": 0,
@@ -1437,11 +1437,18 @@
    "unidades": 1.25,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.444
+  },
+  "Villarreal": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 136,
+   "n": 137,
    "verdes": 68,
    "rojos": 25,
    "nulos": 0,
@@ -1542,7 +1549,7 @@
    "prob_cuota": 13.642
   },
   "?": {
-   "n": 33,
+   "n": 34,
    "verdes": 17,
    "rojos": 7,
    "nulos": 0,
@@ -1605,7 +1612,7 @@
    "prob_cuota": 0.621
   },
   "Copa del Rey": {
-   "n": 12,
+   "n": 13,
    "verdes": 5,
    "rojos": 2,
    "nulos": 0,
@@ -1722,7 +1729,7 @@
    "prob_cuota": 26.701
   },
   "visitante": {
-   "n": 46,
+   "n": 47,
    "verdes": 30,
    "rojos": 12,
    "nulos": 0,
@@ -1733,7 +1740,7 @@
  },
  "por_que": {
   "—": {
-   "n": 158,
+   "n": 159,
    "verdes": 51,
    "rojos": 33,
    "nulos": 0,
@@ -1807,7 +1814,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 226,
+   "n": 227,
    "verdes": 92,
    "rojos": 42,
    "nulos": 0,

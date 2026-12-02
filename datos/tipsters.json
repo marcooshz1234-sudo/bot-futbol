@@ -6277,5 +6277,25 @@
    "liga": "Copa del Rey",
    "prob_cuota": 0.111
   }
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45201",
+  "dia": "2026-12-02",
+  "local": "Sestao River",
+  "visitante": "Villarreal",
+  "partido_id": 1651680,
+  "texto": "Gana el Villarreal",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": null,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.27,
+   "prob_cuota": 0.787
+  }
  }
 ]
