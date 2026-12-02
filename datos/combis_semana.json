@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-02",
- "generado": "2026-12-02T14:57+01:00",
+ "generado": "2026-12-02T15:27+01:00",
  "rango": [
   "2026-12-02",
   "2026-12-05"
@@ -52,12 +52,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
-     "sel": "1557494|Player Fouls Committed|Ruben Dias - 1",
-     "texto": "Ruben Dias: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,03 por 90' (2-3-0-1-4-2)",
-     "nota": 0.9060000000000001,
+     "sel": "1557494|Goalkeeper Saves|Gianluigi Donnarumma - 2",
+     "texto": "Gianluigi Donnarumma: 2+ paradas",
+     "cuota": 1.44,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 4,06 por 90' (6-2-7-4-1)",
+     "nota": 0.8025714285714286,
      "equipo": "Manchester City",
      "lado": "L",
      "partido": "Manchester City–Leeds",
@@ -108,8 +108,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     }
    ],
-   "cuota": 24.37,
-   "media": 0.9772571428571429,
+   "cuota": 22.94,
+   "media": 0.9624816326530612,
    "dia": "2026-12-02"
   },
   {
@@ -597,40 +597,6 @@
     }
    ],
    "cuota": 9.49
-  },
-  {
-   "equipo": "Manchester City",
-   "liga": "Premier League",
-   "partido": "Manchester City–Leeds",
-   "hora": "2026-12-02T20:30",
-   "logo": "https://media.api-sports.io/football/teams/50.png",
-   "patas": [
-    {
-     "sel": "1557494|Player Fouls Committed|Ruben Dias - 1",
-     "texto": "Ruben Dias: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,03 por 90' (2-3-0-1-4-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Manchester City",
-     "lado": "L",
-     "partido": "Manchester City–Leeds",
-     "hora": "2026-12-02T20:30"
-    },
-    {
-     "sel": "1557494|Goalkeeper Saves|Gianluigi Donnarumma - 2",
-     "texto": "Gianluigi Donnarumma: 2+ paradas",
-     "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 4,06 por 90' (6-2-7-4-1)",
-     "nota": 0.8025714285714286,
-     "equipo": "Manchester City",
-     "lado": "L",
-     "partido": "Manchester City–Leeds",
-     "hora": "2026-12-02T20:30"
-    }
-   ],
-   "cuota": 2.2
   },
   {
    "equipo": "Hull City",
@@ -1783,21 +1749,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
     },
     {
-     "sel": "1557490|Away Player Shots|Quinten Timber - 1",
-     "texto": "Quinten Timber: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 1,05 por 90' (1-2-1-1-0)",
-     "nota": 0.8025714285714286,
-     "equipo": "Crystal Palace",
-     "lado": "V",
-     "partido": "Chelsea–Crystal Palace",
-     "hora": "2026-12-02T20:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/49.png",
-     "logo_v": "https://media.api-sports.io/football/teams/52.png"
-    },
-    {
      "sel": "1557494|Goalkeeper Saves|Gianluigi Donnarumma - 2",
      "texto": "Gianluigi Donnarumma: 2+ paradas",
      "cuota": 1.44,
@@ -1811,6 +1762,21 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/50.png",
      "logo_v": "https://media.api-sports.io/football/teams/63.png"
+    },
+    {
+     "sel": "1557490|Away Player Shots|Quinten Timber - 1",
+     "texto": "Quinten Timber: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 1,05 por 90' (1-2-1-1-0)",
+     "nota": 0.8025714285714286,
+     "equipo": "Crystal Palace",
+     "lado": "V",
+     "partido": "Chelsea–Crystal Palace",
+     "hora": "2026-12-02T20:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/49.png",
+     "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
      "sel": "1637926|Away Corners Over/Under|Over 1.5",
@@ -1976,21 +1942,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
-     "sel": "1557494|Player Fouls Committed|Ruben Dias - 1",
-     "texto": "Ruben Dias: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,03 por 90' (2-3-0-1-4-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Manchester City",
-     "lado": "L",
-     "partido": "Manchester City–Leeds",
-     "hora": "2026-12-02T20:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/63.png"
-    },
-    {
      "sel": "1651680|Total - Home|Over 0.5",
      "texto": "Sestao River marca",
      "cuota": 1.57,
@@ -2032,9 +1983,24 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/34.png",
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
+    },
+    {
+     "sel": "1557488|Player Fouls Committed|Adam Smith - 1",
+     "texto": "Adam Smith: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (1-1-2-2-1-0)",
+     "nota": 0.9000000000000001,
+     "equipo": "Bournemouth",
+     "lado": "L",
+     "partido": "Bournemouth–Brighton",
+     "hora": "2026-12-02T21:15",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/35.png",
+     "logo_v": "https://media.api-sports.io/football/teams/51.png"
     }
    ],
-   "cuota": 39.95,
+   "cuota": 39.17,
    "prob": 0.235,
    "clave": "dia-2026-12-02-a",
    "titulo": "📅 La del miércoles · A",
@@ -2096,6 +2062,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/720.png"
     },
     {
+     "sel": "1557494|Total - Away|Over 0.5",
+     "texto": "Leeds marca",
+     "cuota": 1.4,
+     "p": 0.766,
+     "dato": "marca 1,5 por partido y el rival encaja 1,6",
+     "nota": 0.782522101664552,
+     "partido": "Manchester City–Leeds",
+     "hora": "2026-12-02T20:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/50.png",
+     "logo_v": "https://media.api-sports.io/football/teams/63.png"
+    },
+    {
      "sel": "1557492|Player Fouls Committed|Ola Aina - 1",
      "texto": "Ola Aina: comete 1+ falta",
      "cuota": 1.57,
@@ -2111,6 +2090,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/65.png"
     },
     {
+     "sel": "1557493|Player Fouls Committed|Kevin Danso - 1",
+     "texto": "Kevin Danso: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (1-0-2-1-2-1)",
+     "nota": 0.84,
+     "equipo": "Sunderland",
+     "lado": "V",
+     "partido": "Liverpool–Sunderland",
+     "hora": "2026-12-02T20:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/40.png",
+     "logo_v": "https://media.api-sports.io/football/teams/746.png"
+    },
+    {
      "sel": "1651680|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte",
      "cuota": 1.53,
@@ -2122,21 +2116,6 @@
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/9413.png",
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
-    },
-    {
-     "sel": "1557488|Goalkeeper Saves|Bart Verbruggen - 2",
-     "texto": "Bart Verbruggen: 2+ paradas",
-     "cuota": 1.57,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 3,23 por 90' (1-5-2-4-4)",
-     "nota": 0.8502500000000002,
-     "equipo": "Brighton",
-     "lado": "V",
-     "partido": "Bournemouth–Brighton",
-     "hora": "2026-12-02T21:15",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/35.png",
-     "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
      "sel": "1557487|Home Player Shots|Alysson Edward - 2",
@@ -2169,8 +2148,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 30.9,
-   "prob": 0.102,
+   "cuota": 38.58,
+   "prob": 0.082,
    "clave": "dia-2026-12-02-b",
    "titulo": "📅 La del miércoles · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2408,14 +2387,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
-     "sel": "1557494|Player Fouls Committed|Ruben Dias - 1",
-     "texto": "Ruben Dias: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,03 por 90' (2-3-0-1-4-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Manchester City",
-     "lado": "L",
+     "sel": "1557494|Total - Away|Over 0.5",
+     "texto": "Leeds marca",
+     "cuota": 1.4,
+     "p": 0.766,
+     "dato": "marca 1,5 por partido y el rival encaja 1,6",
+     "nota": 0.782522101664552,
      "partido": "Manchester City–Leeds",
      "hora": "2026-12-02T20:30",
      "liga": "Premier League",
@@ -2509,8 +2486,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 385.34,
-   "prob": 0.035
+   "cuota": 352.6,
+   "prob": 0.033
   },
   {
    "clave": "todo-2026-12-02-3",
@@ -2642,12 +2619,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
-     "sel": "1557494|Total - Away|Over 0.5",
-     "texto": "Leeds marca",
-     "cuota": 1.4,
-     "p": 0.766,
-     "dato": "marca 1,5 por partido y el rival encaja 1,6",
-     "nota": 0.782522101664552,
+     "sel": "1557494|Goalkeeper Saves|Gianluigi Donnarumma - 2",
+     "texto": "Gianluigi Donnarumma: 2+ paradas",
+     "cuota": 1.44,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 4,06 por 90' (6-2-7-4-1)",
+     "nota": 0.8025714285714286,
+     "equipo": "Manchester City",
+     "lado": "L",
      "partido": "Manchester City–Leeds",
      "hora": "2026-12-02T20:30",
      "liga": "Premier League",
@@ -2711,7 +2690,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/45.png"
     }
    ],
-   "cuota": 447.01,
+   "cuota": 459.78,
    "prob": 0.035
   },
   {
