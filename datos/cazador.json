@@ -97,17 +97,6 @@
    "edad_h": 0.0
   },
   {
-   "local": "Barcelona",
-   "visitante": "Atletico Madrid",
-   "inicio": "2026-12-02T21:30",
-   "texto": "Ambos marcan en Barcelona–Atletico Madrid",
-   "cuota": 1.57,
-   "justa": 1.59,
-   "ev": -0.014,
-   "fuente": "las otras casas",
-   "edad_h": 0.0
-  },
-  {
    "local": "Chelsea",
    "visitante": "Crystal Palace",
    "inicio": "2026-12-02T20:30",
@@ -116,22 +105,11 @@
    "justa": 1.64,
    "ev": -0.014,
    "fuente": "las otras casas",
-   "edad_h": 0.4
-  },
-  {
-   "local": "Eldense",
-   "visitante": "Tenerife",
-   "inicio": "2026-12-02T20:00",
-   "texto": "Más de 1,5 goles en Eldense–Tenerife",
-   "cuota": 1.5,
-   "justa": 1.52,
-   "ev": -0.015,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-02T19:20",
+  "hora": "2026-12-02T19:49",
   "revisadas": 0,
   "mejor": null
  },
