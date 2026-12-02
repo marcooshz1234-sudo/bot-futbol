@@ -4,5 +4,11 @@
   "cuota": 18.97,
   "fijado": true,
   "hora": "2026-11-28T23:10"
+ },
+ "2026-12-02-loca-th-noche-2230-x50": {
+  "mensaje_id": 723,
+  "cuota": 35.19,
+  "fijado": true,
+  "hora": "2026-12-02T23:46"
  }
 }

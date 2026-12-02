@@ -4299,5 +4299,88 @@
       "threads": "18127526914984453",
       "threads_enlace": "18123945100990404"
     }
+  },
+  {
+    "id": "2026-12-02-rojo-auto-2026-12-02-pick-seguro-3",
+    "fecha": "2026-12-02T23:46",
+    "texto": "Hoy no ha podido ser ❌\n\n❌ David Hancko: 1+ tiros (Barcelona – Atletico Madrid 2–1)\n\nAquí se marcan también los fallos. Mañana volvemos con todo 💪",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "rojo",
+    "rojo_de": "2026-12-02-pick-seguro-3",
+    "requiere_ok": true,
+    "sin_instagram": true
+  },
+  {
+    "id": "2026-12-02-casi-auto-2026-12-02-loca-th-0030-x100",
+    "fecha": "2026-12-02T23:46",
+    "texto": "😱 SE NOS ESCAPÓ POR UNA 😱\n\n💎 Combi x56,18 · 6 de 7 ✅\n❌ Solo falló: Alexander Isak marca\n\n🔥 La próxima entra. ¿Os subís? 👇",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "casi",
+    "casi_de": "2026-12-02-loca-th-0030-x100",
+    "requiere_ok": true,
+    "solo_en": [
+      "threads"
+    ]
+  },
+  {
+    "id": "2026-12-02-verde-auto-2026-12-02-loca-th-noche-2230-x50",
+    "fecha": "2026-12-02T23:46",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Más de 1,5 goles en la 2ª parte del Real Sociedad–Real Madrid\n✅ Hull City o empate\n✅ Ambos marcan en Liverpool–Sunderland\n✅ Abduqodir Khusanov comete 1+ faltas\n✅ Erling Haaland marca\n✅ Brentford o empate\n✅ Raphinha marca\n\n📈 Cuota @35,19\n\nSeguimos sumando 📈",
+    "foto": "publicaciones/media/2026-12-02-verde-auto-2026-12-02-loca-th-noche-2230-x50.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-02-loca-th-noche-2230-x50",
+    "solo_en": [
+      "threads"
+    ],
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "17900010390456207",
+      "threads_enlace": "18140011060745246"
+    }
+  },
+  {
+    "id": "2026-12-02-verde-auto-2026-12-02-loca-th-1930-tiros",
+    "fecha": "2026-12-02T23:46",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Lamine Yamal: 4+ tiros\n✅ Giuliano Simeone comete 1+ faltas\n✅ Lamine Yamal: 5+ tiros\n\n📈 Cuota @3,73",
+    "foto": "publicaciones/media/2026-12-02-verde-auto-2026-12-02-loca-th-1930-tiros.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-02-loca-th-1930-tiros",
+    "solo_en": [
+      "threads"
+    ],
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "17914234329593436",
+      "threads_enlace": "18355488649264269"
+    }
+  },
+  {
+    "id": "2026-12-02-balance-auto",
+    "fecha": "2026-12-02T23:48",
+    "texto": "📊 RESUMEN DEL MIÉRCOLES 🍀\n\n✅ 2 de 6 picks en verde\n\n😤 Se nos escaparon:\n🔸 Cole Palmer comete 1+ faltas @1,80 · Chelsea 2–1 Crystal Palace (0 de 1 falta)\n🔸 Alex Baena: 2+ tiros @1,67 · Barcelona 2–1 Atletico Madrid (1 de 2 tiros)\n🔸 Real Sociedad marca @1,36 · Real Sociedad 0–4 Real Madrid\n🔸 David Hancko: 1+ tiros @1,67 · Barcelona 2–1 Atletico Madrid (0 de 1 tiro)\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-02-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
