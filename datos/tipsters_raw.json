@@ -20558,13 +20558,6 @@
  ],
  "OC TIPSTER": [
   {
-   "id": "-1002538677212/5080",
-   "fecha": "2026-11-16T20:32",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-18T22:54"
-  },
-  {
    "id": "-1002538677212/5083",
    "fecha": "2026-11-16T23:00",
    "texto": "Una pena que Holanda no haya querido presentarse a jugar hoy, con que hubieran apretado un poco habría entrado algo hoy fijo 🥲🥲",
@@ -22054,17 +22047,16 @@
    "foto": true,
    "visto": "2026-12-02T19:04",
    "foto_ruta": "datos/tipsters_fotos/OC_TIPSTER_5288.jpg"
+  },
+  {
+   "id": "-1002538677212/5290",
+   "fecha": "2026-12-02T19:23",
+   "texto": "Que vergüenza que no cuenten el disparo de guler, que puta vergüenza",
+   "foto": false,
+   "visto": "2026-12-02T19:26"
   }
  ],
  "ApuestasCobrich - Canal Gratuito": [
-  {
-   "id": "-1001233274610/196641",
-   "fecha": "2026-11-27T21:29",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-27T21:35",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196641.jpg"
-  },
   {
    "id": "-1001233274610/196642",
    "fecha": "2026-11-27T21:43",
@@ -23545,6 +23537,13 @@
    "foto": true,
    "visto": "2026-12-02T19:15",
    "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196847.jpg"
+  },
+  {
+   "id": "-1001233274610/196848",
+   "fecha": "2026-12-02T19:19",
+   "texto": "Los últimos partidos de Diabate... ☝️",
+   "foto": false,
+   "visto": "2026-12-02T19:26"
   }
  ],
  "Pick Maestro": [
@@ -24980,22 +24979,6 @@
   }
  ],
  "Messi apuestas": [
-  {
-   "id": "-1004443249454/2013",
-   "fecha": "2026-11-29T05:09",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T05:11",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2013.jpg"
-  },
-  {
-   "id": "-1004443249454/2016",
-   "fecha": "2026-11-29T05:14",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/hCzst",
-   "foto": true,
-   "visto": "2026-11-29T05:22",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2016.jpg"
-  },
   {
    "id": "-1004443249454/2015",
    "fecha": "2026-11-29T05:14",
@@ -26565,6 +26548,21 @@
    "texto": "Estan diciendo que algunos jugadores no juegan cuando estén formaciones confirmadas rearmo",
    "foto": false,
    "visto": "2026-12-02T19:15"
+  },
+  {
+   "id": "-1004443249454/2217",
+   "fecha": "2026-12-02T19:19",
+   "texto": "Jejeje nueva foto de perfil",
+   "foto": false,
+   "visto": "2026-12-02T19:26"
+  },
+  {
+   "id": "-1004443249454/2216",
+   "fecha": "2026-12-02T19:19",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T19:26",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2216.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
@@ -28027,6 +28025,13 @@
    "texto": "SEÑORES, NADIE MÁS QUIERE ENTRAR?👀\nCIERRO PLAZAS EN 1H 30MIN ⏰",
    "foto": false,
    "visto": "2026-12-02T18:54"
+  },
+  {
+   "id": "-1002685171001/11321",
+   "fecha": "2026-12-02T19:24",
+   "texto": "ÚLTIMA HORA Y CIERRO PLAZAS SEÑORES‼️⏰\nTE LO VAS A PERDER?🤔",
+   "foto": false,
+   "visto": "2026-12-02T19:26"
   }
  ]
 }
