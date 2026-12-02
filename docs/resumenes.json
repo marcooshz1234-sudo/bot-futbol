@@ -4481,14 +4481,14 @@
   },
   "2026-12-02": {
     "dia": "2026-12-02",
-    "total": 5,
+    "total": 6,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 5,
+      "pendiente": 6,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -4520,13 +4520,19 @@
         "titulo": "🧨 LA DE x18,68 🧨",
         "estado": "pendiente",
         "cuota": 18.68
+      },
+      {
+        "id": "2026-12-02-loca-th-0400-hora",
+        "titulo": "🕘 TODO A LAS 20:30 🕘",
+        "estado": "pendiente",
+        "cuota": 5.34
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 23
+      "total": 26
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🧨 LA CENTENARIA x50,74 🧨 · 50,74 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,47 · pendiente\n⏳ 🧨 LA DE x18,68 🧨 · 18,68 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🧨 LA CENTENARIA x50,74 🧨 · 50,74 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,47 · pendiente\n⏳ 🧨 LA DE x18,68 🧨 · 18,68 · pendiente\n⏳ 🕘 TODO A LAS 20:30 🕘 · 5,34 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
   }
 }
