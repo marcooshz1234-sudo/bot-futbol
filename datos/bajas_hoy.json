@@ -17912,15 +17912,9 @@
   "1557495": [
    {
     "equipo": 34,
-    "jugador": "Joelinton",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 34,
     "jugador": "M. Fernandez-Pardo",
-    "tipo": "Questionable",
-    "motivo": "Injury"
+    "tipo": "Missing Fixture",
+    "motivo": "Heel Injury"
    },
    {
     "equipo": 34,
@@ -17969,6 +17963,18 @@
     "jugador": "N. Mazraoui",
     "tipo": "Questionable",
     "motivo": "Illness"
+   },
+   {
+    "equipo": 34,
+    "jugador": "Joelinton",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 34,
+    "jugador": "M. Fernandez-Pardo",
+    "tipo": "Questionable",
+    "motivo": "Injury"
    }
   ],
   "1557487": [
@@ -17983,6 +17989,12 @@
     "jugador": "M. Ruggeri",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 45,
+    "jugador": "C. Norgaard",
+    "tipo": "Missing Fixture",
+    "motivo": "Achilles Tendon Injury"
    },
    {
     "equipo": 45,
@@ -18209,7 +18221,7 @@
    }
   ]
  },
- "ultima": "2026-12-02T00:53:40.604299+01:00",
+ "ultima": "2026-12-02T01:26:04.511136+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
