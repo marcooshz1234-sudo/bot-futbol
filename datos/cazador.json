@@ -108,6 +108,17 @@
    "edad_h": 0.0
   },
   {
+   "local": "Benfica B",
+   "visitante": "AVS",
+   "inicio": "2026-12-02T19:00",
+   "texto": "Benfica B marca 2 o más",
+   "cuota": 1.73,
+   "justa": 1.74,
+   "ev": -0.008,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
    "local": "Bayer Leverkusen",
    "visitante": "RB Leipzig",
    "inicio": "2026-12-02T18:00",
@@ -131,7 +142,7 @@
   }
  ],
  "ultima": {
-  "hora": "2026-12-02T14:26",
+  "hora": "2026-12-02T14:55",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1648195,
