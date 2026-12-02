@@ -77,7 +77,7 @@
    "justa": 1.92,
    "ev": 0.096,
    "fuente": "las otras casas",
-   "edad_h": 2.6
+   "edad_h": 3.1
   },
   {
    "local": "Sestao River",
@@ -88,7 +88,7 @@
    "justa": 1.64,
    "ev": 0.036,
    "fuente": "las otras casas",
-   "edad_h": 2.6
+   "edad_h": 3.1
   },
   {
    "local": "Sestao River",
@@ -99,18 +99,7 @@
    "justa": 1.49,
    "ev": 0.024,
    "fuente": "las otras casas",
-   "edad_h": 2.6
-  },
-  {
-   "local": "Bayer Leverkusen",
-   "visitante": "RB Leipzig",
-   "inicio": "2026-12-02T18:00",
-   "texto": "RB Leipzig marca 2 o más",
-   "cuota": 2.0,
-   "justa": 2.03,
-   "ev": -0.013,
-   "fuente": "las otras casas",
-   "edad_h": 2.6
+   "edad_h": 3.1
   },
   {
    "local": "Rayo Majadahonda",
@@ -121,11 +110,11 @@
    "justa": 2.13,
    "ev": -0.015,
    "fuente": "las otras casas",
-   "edad_h": 2.6
+   "edad_h": 3.1
   }
  ],
  "ultima": {
-  "hora": "2026-12-02T05:53",
+  "hora": "2026-12-02T06:23",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1648195,
@@ -139,7 +128,7 @@
    "justa": 1.92,
    "ev": 0.096,
    "fuente": "las otras casas",
-   "edad_h": 2.6,
+   "edad_h": 3.1,
    "texto": "De Treffers marca"
   }
  },
