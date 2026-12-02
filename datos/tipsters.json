@@ -6315,7 +6315,12 @@
    "Sucic y Zakharyan disparan con mucha frecuencia y llevan una racha alta en ese mercado."
   ],
   "dia": "2026-12-02",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570561,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.133
+  }
  },
  {
   "tipster": "TRADER FOOTBALL",
@@ -6333,7 +6338,13 @@
    "Ninguno de los dos está siendo sólido atrás este curso."
   ],
   "dia": "2026-12-02",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570561,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.44,
+   "prob_cuota": 0.667
+  }
  },
  {
   "tipster": "TipsAnalistas",
@@ -6351,7 +6362,13 @@
    "El Cádiz ya le ganó esta temporada y ha mejorado con el nuevo entrenador."
   ],
   "dia": "2026-12-02",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651665,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 2.6,
+   "prob_cuota": 0.4
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -6368,7 +6385,12 @@
    "Partido grande y de mucha intensidad: suele haber bastantes faltas tácticas antes de que el árbitro saque la primera amarilla."
   ],
   "dia": "2026-12-02",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570555,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.455
+  }
  },
  {
   "tipster": "ICARDI | PICKS",
@@ -6387,7 +6409,12 @@
    "Partido de Premier con ritmo alto, donde las faltas llegan pronto."
   ],
   "dia": "2026-12-02",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1557490,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.4
+  }
  },
  {
   "tipster": "ICARDI | PICKS",
@@ -6406,7 +6433,12 @@
    "Partido de Premier con ritmo alto, donde las faltas llegan pronto."
   ],
   "dia": "2026-12-02",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1557493,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.37
+  }
  },
  {
   "tipster": "ICARDI | PICKS",
@@ -6425,7 +6457,12 @@
    "Partido de Premier con ritmo alto, donde las faltas llegan pronto."
   ],
   "dia": "2026-12-02",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1557489,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.392
+  }
  },
  {
   "tipster": "INSIDER",
@@ -6443,7 +6480,12 @@
    "Pata de cuota baja dentro de una combinada de 6 en Copa y Liga: favorito claro o partido con gol."
   ],
   "dia": "2026-12-02",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570561,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.781
+  }
  },
  {
   "tipster": "INSIDER",
@@ -6461,7 +6503,12 @@
    "Pata de cuota baja dentro de una combinada de 6 en Copa y Liga: favorito claro o partido con gol."
   ],
   "dia": "2026-12-02",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651674,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.833
+  }
  },
  {
   "tipster": "INSIDER",
@@ -6479,7 +6526,13 @@
    "Pata de cuota baja dentro de una combinada de 6 en Copa y Liga: favorito claro o partido con gol."
   ],
   "dia": "2026-12-02",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651666,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.25,
+   "prob_cuota": 0.8
+  }
  },
  {
   "tipster": "INSIDER",
@@ -6497,7 +6550,12 @@
    "Pata de cuota baja dentro de una combinada de 6 en Copa y Liga: favorito claro o partido con gol."
   ],
   "dia": "2026-12-02",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651657,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.699
+  }
  },
  {
   "tipster": "INSIDER",
@@ -6515,6 +6573,31 @@
    "Pata de cuota baja dentro de una combinada de 6 en Copa y Liga: favorito claro o partido con gol."
   ],
   "dia": "2026-12-02",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570555,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.621
+  }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11316",
+  "dia": "2026-12-02",
+  "local": "Rayo Majadahonda",
+  "visitante": "Mallorca",
+  "partido_id": 1651675,
+  "texto": "Mallorca o empate",
+  "mercado": "Double Chance",
+  "opcion": "Draw/Away",
+  "cuota": 1.36,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.2,
+   "prob_cuota": 0.735
+  }
  }
 ]
