@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 05:53",
+ "actualizado": "2026-12-02 06:02",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4444,
-   "hoy": 4,
+   "seguidores": 4445,
+   "hoy": 5,
    "serie": [
     4195,
     4294,
@@ -24,7 +24,7 @@
     4353,
     4430,
     4440,
-    4444
+    4445
    ]
   },
   "facebook": {
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 573,
-   "hoy": -1,
+   "seguidores": 574,
+   "hoy": 0,
    "serie": [
     539,
     553,
@@ -50,17 +50,17 @@
     562,
     569,
     574,
-    573
+    574
    ]
   }
  },
- "total": 5077,
- "total_hoy": 3,
+ "total": 5079,
+ "total_hoy": 5,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "06:00",
+  "hora": "07:00",
   "dia": "2026-12-02",
-  "titulo": "La locura de x291"
+  "titulo": "Córners del día"
  },
  "ayer": {
   "aciertos": 1,
@@ -312,9 +312,9 @@
   },
   "2026-12-02": {
    "instagram": 59,
-   "threads": 4444,
+   "threads": 4445,
    "facebook": 1,
-   "telegram": 573
+   "telegram": 574
   }
  },
  "tipos_instagram": {

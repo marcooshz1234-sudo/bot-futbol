@@ -4481,14 +4481,14 @@
   },
   "2026-12-02": {
     "dia": "2026-12-02",
-    "total": 7,
+    "total": 8,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 7,
+      "pendiente": 8,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 7
+      "sin_resolver": 8
     },
     "combis": [
       {
@@ -4532,13 +4532,19 @@
         "titulo": "🫣 LA DE LOS TAPADOS 🫣",
         "estado": "pendiente",
         "cuota": 16.95
+      },
+      {
+        "id": "2026-12-02-loca-th-0600-x500",
+        "titulo": "🤑💸 LA LOCURA DE x291 🤑💸",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 29
+      "total": 35
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🧨 LA CENTENARIA x50,74 🧨 · 50,74 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,47 · pendiente\n⏳ 🧨 LA DE x18,68 🧨 · 18,68 · pendiente\n⏳ 🕘 TODO A LAS 20:30 🕘 · 5,34 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 16,95 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 7 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🧨 LA CENTENARIA x50,74 🧨 · 50,74 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,47 · pendiente\n⏳ 🧨 LA DE x18,68 🧨 · 18,68 · pendiente\n⏳ 🕘 TODO A LAS 20:30 🕘 · 5,34 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 16,95 · pendiente\n⏳ 🤑💸 LA LOCURA DE x291 🤑💸 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 8 sin resolver"
   }
 }
