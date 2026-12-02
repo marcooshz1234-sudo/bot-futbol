@@ -1066,5 +1066,11 @@
     "enviado": "2026-12-01T16:30",
     "mensaje_id": 705,
     "foto_tg": "publicaciones/media/2026-12-01-pick-seguro-6.tg.jpg"
+  },
+  "2026-12-02-pick-seguro-6": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-06-pick-seguro-5": {
+    "caducada": "fuera de las 5 grandes"
   }
 }
