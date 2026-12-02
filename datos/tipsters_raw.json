@@ -11817,13 +11817,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16582",
-   "fecha": "2026-11-23T19:40",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-23T19:52"
-  },
-  {
    "id": "-1001393609245/16583",
    "fecha": "2026-11-23T20:49",
    "texto": "LEVANTE VS ELCHE 🇪🇸🇪🇸",
@@ -13302,6 +13295,13 @@
    "texto": "ÚLTIMOS MINUTOS PARA ENTRAR\n\n🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸🇪🇸",
    "foto": false,
    "visto": "2026-12-02T18:21"
+  },
+  {
+   "id": "-1001393609245/16786",
+   "fecha": "2026-12-02T18:33",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-02T18:41"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -22044,6 +22044,13 @@
    "foto": true,
    "visto": "2026-12-02T18:31",
    "foto_ruta": "datos/tipsters_fotos/OC_TIPSTER_5286.jpg"
+  },
+  {
+   "id": "-1002538677212/5287",
+   "fecha": "2026-12-02T18:36",
+   "texto": "Hoy es probable que haya stake in live también, así que activad notificaciones",
+   "foto": false,
+   "visto": "2026-12-02T18:41"
   }
  ],
  "ApuestasCobrich - Canal Gratuito": [
