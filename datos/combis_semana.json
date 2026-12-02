@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-02",
- "generado": "2026-12-02T16:59+01:00",
+ "generado": "2026-12-02T17:31+01:00",
  "rango": [
   "2026-12-02",
   "2026-12-05"
@@ -1820,19 +1820,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
-     "sel": "1557487|Home Player Shots|Alysson Edward - 2",
-     "texto": "Alysson Edward: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,68 por 90' (3-1-3-2-2)",
-     "nota": 0.7792857142857144,
-     "equipo": "Aston Villa",
+     "sel": "1557495|Home Player Shots|Lewis Hall - 1",
+     "texto": "Lewis Hall: 1+ remate",
+     "cuota": 1.57,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,19 por 90' (1-1-2-2-0-1)",
+     "nota": 0.9140000000000001,
+     "equipo": "Newcastle",
      "lado": "L",
-     "partido": "Aston Villa–Everton",
+     "partido": "Newcastle–Manchester United",
      "hora": "2026-12-02T21:15",
      "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/66.png",
-     "logo_v": "https://media.api-sports.io/football/teams/45.png"
+     "logo_l": "https://media.api-sports.io/football/teams/34.png",
+     "logo_v": "https://media.api-sports.io/football/teams/33.png"
     },
     {
      "sel": "1557488|Total Shots|Over 25.5",
@@ -1863,8 +1863,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 354.14,
-   "prob": 0.068
+   "cuota": 397.14,
+   "prob": 0.071
   },
   {
    "patas": [
@@ -2105,6 +2105,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
     },
     {
+     "sel": "1557490|Player Fouls Committed|Pedro Neto - 1",
+     "texto": "Pedro Neto: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (1-0-1-1-3-1)",
+     "nota": 0.864,
+     "equipo": "Chelsea",
+     "lado": "L",
+     "partido": "Chelsea–Crystal Palace",
+     "hora": "2026-12-02T20:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/49.png",
+     "logo_v": "https://media.api-sports.io/football/teams/52.png"
+    },
+    {
      "sel": "1651680|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte",
      "cuota": 1.53,
@@ -2116,21 +2131,6 @@
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/9413.png",
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
-    },
-    {
-     "sel": "1557487|Home Player Shots|Alysson Edward - 2",
-     "texto": "Alysson Edward: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,68 por 90' (3-1-3-2-2)",
-     "nota": 0.7792857142857144,
-     "equipo": "Aston Villa",
-     "lado": "L",
-     "partido": "Aston Villa–Everton",
-     "hora": "2026-12-02T21:15",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/66.png",
-     "logo_v": "https://media.api-sports.io/football/teams/45.png"
     },
     {
      "sel": "1570555|Player Fouls Committed|Marc Pubill - 1",
@@ -2148,8 +2148,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 38.58,
-   "prob": 0.082,
+   "cuota": 39.68,
+   "prob": 0.086,
    "clave": "dia-2026-12-02-b",
    "titulo": "📅 La del miércoles · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2342,6 +2342,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/715.png"
     },
     {
+     "sel": "1651682|Total - Home|Over 0.5",
+     "texto": "Zamora marca",
+     "cuota": 1.4,
+     "p": 0.728,
+     "dato": "marca 0,0 por partido y el rival encaja 1,2",
+     "nota": 0.7181517612866752,
+     "partido": "Zamora–Valladolid",
+     "hora": "2026-12-02T20:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/9418.png",
+     "logo_v": "https://media.api-sports.io/football/teams/720.png"
+    },
+    {
      "sel": "1557492|Player Fouls Committed|Ola Aina - 1",
      "texto": "Ola Aina: comete 1+ falta",
      "cuota": 1.57,
@@ -2441,21 +2454,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
-     "sel": "1557487|Home Player Shots|Alysson Edward - 2",
-     "texto": "Alysson Edward: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,68 por 90' (3-1-3-2-2)",
-     "nota": 0.7792857142857144,
-     "equipo": "Aston Villa",
-     "lado": "L",
-     "partido": "Aston Villa–Everton",
-     "hora": "2026-12-02T21:15",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/66.png",
-     "logo_v": "https://media.api-sports.io/football/teams/45.png"
-    },
-    {
      "sel": "1557488|Goalkeeper Saves|Bart Verbruggen - 2",
      "texto": "Bart Verbruggen: 2+ paradas",
      "cuota": 1.57,
@@ -2487,7 +2485,7 @@
     }
    ],
    "cuota": 352.6,
-   "prob": 0.033
+   "prob": 0.032
   },
   {
    "clave": "todo-2026-12-02-3",
@@ -2495,6 +2493,19 @@
    "expl": "Una pata de cada partido del miércoles 2 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
+    {
+     "sel": "1651665|Double Chance|Draw/Away",
+     "texto": "Cadiz o empate",
+     "cuota": 1.44,
+     "p": 0.726,
+     "dato": "Cadiz: VEDVD en sus últimos 5",
+     "nota": 0.7373061481119755,
+     "partido": "AD Ceuta FC–Cadiz",
+     "hora": "2026-12-02T18:30",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/10139.png",
+     "logo_v": "https://media.api-sports.io/football/teams/724.png"
+    },
     {
      "sel": "1651674|Total - Home|Over 0.5",
      "texto": "Portugalete marca",
@@ -2522,6 +2533,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/537.png"
     },
     {
+     "sel": "1651682|Double Chance|Home/Draw",
+     "texto": "Zamora o empate",
+     "cuota": 1.7,
+     "p": 0.755,
+     "dato": "Zamora:  en sus últimos 5",
+     "nota": 0.8564160822222467,
+     "partido": "Zamora–Valladolid",
+     "hora": "2026-12-02T20:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/9418.png",
+     "logo_v": "https://media.api-sports.io/football/teams/720.png"
+    },
+    {
      "sel": "1651667|Goals Over/Under First Half|Over 0.5",
      "texto": "Gol en la 1ª parte",
      "cuota": 1.5,
@@ -2546,19 +2570,6 @@
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/723.png",
      "logo_v": "https://media.api-sports.io/football/teams/715.png"
-    },
-    {
-     "sel": "1651682|Total - Home|Over 0.5",
-     "texto": "Zamora marca",
-     "cuota": 1.4,
-     "p": 0.728,
-     "dato": "marca 0,0 por partido y el rival encaja 1,2",
-     "nota": 0.7181517612866752,
-     "partido": "Zamora–Valladolid",
-     "hora": "2026-12-02T20:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/9418.png",
-     "logo_v": "https://media.api-sports.io/football/teams/720.png"
     },
     {
      "sel": "1651678|Corners 1x2|Home",
@@ -2673,25 +2684,10 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/55.png",
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
-    },
-    {
-     "sel": "1557487|Home Player Shots|Alysson Edward - 2",
-     "texto": "Alysson Edward: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,68 por 90' (3-1-3-2-2)",
-     "nota": 0.7792857142857144,
-     "equipo": "Aston Villa",
-     "lado": "L",
-     "partido": "Aston Villa–Everton",
-     "hora": "2026-12-02T21:15",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/66.png",
-     "logo_v": "https://media.api-sports.io/football/teams/45.png"
     }
    ],
-   "cuota": 459.78,
-   "prob": 0.035
+   "cuota": 574.26,
+   "prob": 0.034
   },
   {
    "clave": "todo-2026-12-05",
