@@ -502,157 +502,6 @@
   "mis|2026-11-05-marcos-crear-goles-120|1636250|Home Player Shots On Target Total|Camilo Duran - 1"
  ],
  "alineaciones": {
-  "1550208": {
-   "hora": "2026-11-30T20:21:04.102061+01:00",
-   "xi": [
-    "E. Caprile",
-    "Zé Pedro",
-    "R. Kofler",
-    "J. Rodríguez",
-    "A. Fadera",
-    "A. Romano",
-    "H. Winks",
-    "M. Adopo",
-    "A. Obert",
-    "D. Maldini",
-    "P. Mendy",
-    "M. Maignan",
-    "Mario Gila",
-    "K. De Winter",
-    "S. Bocoum",
-    "O. Hutchinson",
-    "A. Jashari",
-    "Y. Musah",
-    "Diego Moreira",
-    "A. Rabiot",
-    "C. Pulišić",
-    "Gonçalo Ramos"
-   ],
-   "banquillo": [
-    "J. Fazzini",
-    "Y. Trepy",
-    "Ivan Stoyanov Sulev",
-    "Y. Sugawara",
-    "A. Sherri",
-    "B. Radunović",
-    "M&apos;Bala Nzola",
-    "Y. Massolin",
-    "G. Aurelio",
-    "R. Ciervo",
-    "A. Deiola",
-    "R. Gagliardini",
-    "Riyad Idrissi",
-    "Kevin Carlos",
-    "N. Grandu",
-    "V. Vladimirov",
-    "F. Camarda",
-    "A. Cissè",
-    "L. Torriani",
-    "F. Tomori",
-    "F. Terracciano",
-    "M. Pittarella",
-    "L. Ossola",
-    "P. Estupiñán",
-    "C. Comotto",
-    "Fabio Pandolfi",
-    "E. Borsani",
-    "N. Perera"
-   ],
-   "equipos": {
-    "490": [
-     {
-      "n": "E. Caprile",
-      "pos": "G"
-     },
-     {
-      "n": "Zé Pedro",
-      "pos": "D"
-     },
-     {
-      "n": "R. Kofler",
-      "pos": "D"
-     },
-     {
-      "n": "J. Rodríguez",
-      "pos": "D"
-     },
-     {
-      "n": "A. Fadera",
-      "pos": "M"
-     },
-     {
-      "n": "A. Romano",
-      "pos": "M"
-     },
-     {
-      "n": "H. Winks",
-      "pos": "M"
-     },
-     {
-      "n": "M. Adopo",
-      "pos": "M"
-     },
-     {
-      "n": "A. Obert",
-      "pos": "M"
-     },
-     {
-      "n": "D. Maldini",
-      "pos": "F"
-     },
-     {
-      "n": "P. Mendy",
-      "pos": "F"
-     }
-    ],
-    "489": [
-     {
-      "n": "M. Maignan",
-      "pos": "G"
-     },
-     {
-      "n": "Mario Gila",
-      "pos": "D"
-     },
-     {
-      "n": "K. De Winter",
-      "pos": "D"
-     },
-     {
-      "n": "S. Bocoum",
-      "pos": "D"
-     },
-     {
-      "n": "O. Hutchinson",
-      "pos": "M"
-     },
-     {
-      "n": "A. Jashari",
-      "pos": "M"
-     },
-     {
-      "n": "Y. Musah",
-      "pos": "M"
-     },
-     {
-      "n": "Diego Moreira",
-      "pos": "M"
-     },
-     {
-      "n": "A. Rabiot",
-      "pos": "M"
-     },
-     {
-      "n": "C. Pulišić",
-      "pos": "M"
-     },
-     {
-      "n": "Gonçalo Ramos",
-      "pos": "F"
-     }
-    ]
-   }
-  },
   "1570467": {
    "hora": "2026-11-30T20:37:03.062207+01:00",
    "xi": [
@@ -3414,25 +3263,25 @@
    "equipos": {}
   },
   "1557487": {
-   "hora": "2026-12-02T20:15:20.444712+01:00",
+   "hora": "2026-12-02T20:25:29.448950+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1557495": {
-   "hora": "2026-12-02T20:15:20.444712+01:00",
+   "hora": "2026-12-02T20:25:29.448950+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1557489": {
-   "hora": "2026-12-02T20:15:20.444712+01:00",
+   "hora": "2026-12-02T20:25:29.448950+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1557488": {
-   "hora": "2026-12-02T20:15:20.444712+01:00",
+   "hora": "2026-12-02T20:25:29.448950+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
