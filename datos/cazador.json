@@ -73,11 +73,11 @@
    "visitante": "Villarreal",
    "inicio": "2026-12-02T21:00",
    "texto": "Ambos marcan en Sestao River–Villarreal",
-   "cuota": 1.7,
+   "cuota": 1.75,
    "justa": 1.64,
-   "ev": 0.036,
+   "ev": 0.066,
    "fuente": "las otras casas",
-   "edad_h": 6.5
+   "edad_h": 0.0
   },
   {
    "local": "Sestao River",
@@ -88,18 +88,7 @@
    "justa": 1.49,
    "ev": 0.024,
    "fuente": "las otras casas",
-   "edad_h": 6.5
-  },
-  {
-   "local": "Rayo Majadahonda",
-   "visitante": "Mallorca",
-   "inicio": "2026-12-02T21:00",
-   "texto": "Rayo Majadahonda o empate",
-   "cuota": 2.1,
-   "justa": 2.13,
-   "ev": -0.015,
-   "fuente": "las otras casas",
-   "edad_h": 6.5
+   "edad_h": 0.0
   },
   {
    "local": "Heerenveen",
@@ -110,11 +99,11 @@
    "justa": 1.94,
    "ev": -0.016,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-02T09:48",
+  "hora": "2026-12-02T10:08",
   "revisadas": 0,
   "mejor": null
  },
