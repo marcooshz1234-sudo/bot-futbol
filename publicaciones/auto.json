@@ -21025,7 +21025,7 @@
   {
     "id": "2026-12-02-pick-seguro-6",
     "fecha": "2026-12-02T16:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇪🇸 Rayo Majadahonda – Mallorca · 21:00\n\n🍀 Mallorca gana alguna de las dos partes @1,40\n\n👨‍💻 Una categoría de diferencia: el Mallorca juega en Segunda y el Rayo Majadahonda en Primera Federación\n👨‍💻 El Mallorca no ha perdido fuera en sus últimos 6 partidos (1V 5E).\n\n📊 Historial: 26 de 39 en verde · +3 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Pick de hoy, con datos detrás 📊\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇪🇸 Rayo Majadahonda – Mallorca · 21:00\n\n🍀 Mallorca gana alguna de las dos partes @1,44\n\n👨‍💻 Una categoría de diferencia: el Mallorca juega en Segunda y el Rayo Majadahonda en Primera Federación\n👨‍💻 El Mallorca no ha perdido fuera en sus últimos 6 partidos (1V 5E).\n\n📊 Historial: 26 de 39 en verde · +3 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -21033,8 +21033,9 @@
       "1651675|To Win Either Half|Away"
     ],
     "cuotas": [
-      1.4
-    ]
+      1.44
+    ],
+    "cuotas_revisadas": "2026-12-02T15:05"
   },
   {
     "id": "2026-12-02-loca-th-1630-escudos",
@@ -21048,7 +21049,7 @@
     "cuotas": [
       1.4,
       1.44,
-      1.73
+      1.8
     ],
     "solo_redes": true,
     "origen": "threads_locas",
@@ -21067,7 +21068,8 @@
     "cuota_bet365": 3.69,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-02T15:05"
   },
   {
     "id": "2026-12-02-loca-th-1700-escudos",
