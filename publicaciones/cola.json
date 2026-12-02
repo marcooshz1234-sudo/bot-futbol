@@ -4011,5 +4011,50 @@
       "texto": "Heerenveen marca 3 o más"
     },
     "caducada": "fuera de las 5 grandes"
+  },
+  {
+    "id": "2026-12-02-pick-tip-3",
+    "fecha": "2026-12-02T13:43",
+    "texto": "Vamos con otro pick, familia 👇\n🧠 Esta va con cabeza: analizada\n\n🍀 Ambos equipos marcan: Sí @1,50\n\n⚽ Real Sociedad – Real Madrid · hoy 19:00\n\n👨‍💻 La Real marca más de un gol por partido en casa y el Madrid promedia dos.\n👨‍💻 Ninguno de los dos está siendo sólido atrás este curso.",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-02-combi-tip-1",
+    "fecha": "2026-12-02T13:43",
+    "texto": "Combinada para hoy, con cabeza ⚽\n\n🍀 Crear apuesta: Wharton 1+ faltas cometidas + Wharton 1+ faltas recibidas + Mateta 1+ faltas recibidas @2,50\n🍀 Crear apuesta: Van Dijk 1+ remates + Wirtz 1+ faltas recibidas + Sadiki 1+ faltas recibidas @2,70\n🍀 Crear apuesta: Ouattara 1+ faltas recibidas + Eze 1+ faltas cometidas @2,55\n\n📈 Cuota @17,21",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-02-combi-tip-2",
+    "fecha": "2026-12-02T13:43",
+    "texto": "Os dejo una combinada que pinta bien 👀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🍀 Real Madrid más de 1,5 goles @1,28\n🍀 Se clasifica el Deportivo @1,20\n🍀 Más de 1,5 goles @1,25\n🍀 Se clasifica el Almería @1,43\n🍀 Más de 2,5 goles y ambos marcan @1,61\n\n📈 Cuota @4,42",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   }
 ]

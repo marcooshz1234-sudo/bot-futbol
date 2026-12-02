@@ -6297,5 +6297,224 @@
    "cuota_bet365": 1.27,
    "prob_cuota": 0.787
   }
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5280",
+  "hora": "19:00",
+  "local": "Real Sociedad",
+  "visitante": "Real Madrid",
+  "texto": "Crear apuesta: ambos marcan + Vinicius 1+ remates a puerta + Arda Güler 3+ remates + Sucic 2+ remates + Zakharyan 2+ remates",
+  "mercado": "Crear apuesta",
+  "opcion": "BTTS Sí + Vinicius 1+ a puerta + Güler 3+ remates + Sucic 2+ remates + Zakharyan 2+ remates",
+  "cuota": 7.5,
+  "stake": null,
+  "argumento": [
+   "Los dos llegan con la obligación de ganar y conceden bastante atrás, así que el gol por ambos lados es lógico.",
+   "Sin Bellingham, Güler gana peso en la creación y suele probar desde fuera.",
+   "Sucic y Zakharyan disparan con mucha frecuencia y llevan una racha alta en ese mercado."
+  ],
+  "dia": "2026-12-02",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TRADER FOOTBALL",
+  "fuente": "-1001550157115/101528",
+  "hora": "19:00",
+  "local": "Real Sociedad",
+  "visitante": "Real Madrid",
+  "texto": "Ambos equipos marcan: Sí",
+  "mercado": "Both Teams Score",
+  "opcion": "Yes",
+  "cuota": 1.5,
+  "stake": null,
+  "argumento": [
+   "La Real marca más de un gol por partido en casa y el Madrid promedia dos.",
+   "Ninguno de los dos está siendo sólido atrás este curso."
+  ],
+  "dia": "2026-12-02",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TipsAnalistas",
+  "fuente": "Tipsanalistas/37188",
+  "hora": "18:30",
+  "local": "Ceuta",
+  "visitante": "Cádiz",
+  "texto": "Gana el Cádiz (pago anticipado con 2 goles de ventaja)",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 2.5,
+  "stake": null,
+  "argumento": [
+   "El Ceuta encadena una racha muy larga de derrotas y va último en Segunda.",
+   "El Cádiz ya le ganó esta temporada y ha mejorado con el nuevo entrenador."
+  ],
+  "dia": "2026-12-02",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5277",
+  "hora": "21:30",
+  "local": "Barcelona",
+  "visitante": "Atletico Madrid",
+  "texto": "Más de 5,5 faltas antes de la primera tarjeta amarilla",
+  "mercado": "Faltas antes de 1ª amarilla",
+  "opcion": "Over 5.5",
+  "cuota": 2.2,
+  "stake": 1,
+  "argumento": [
+   "Partido grande y de mucha intensidad: suele haber bastantes faltas tácticas antes de que el árbitro saque la primera amarilla."
+  ],
+  "dia": "2026-12-02",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "ICARDI | PICKS",
+  "fuente": "-1002192352571/5487",
+  "hora": "20:30",
+  "local": "Chelsea",
+  "visitante": "Crystal Palace",
+  "texto": "Crear apuesta: Wharton 1+ faltas cometidas + Wharton 1+ faltas recibidas + Mateta 1+ faltas recibidas",
+  "mercado": "Crear apuesta",
+  "opcion": "Wharton 1+ faltas cometidas + Wharton 1+ faltas recibidas + Mateta 1+ faltas recibidas",
+  "cuota": 2.5,
+  "stake": null,
+  "combinada": "ICARDI-5487",
+  "argumento": [
+   "Jugadores de mucho contacto en el centro del campo o en ataque, con líneas bajas (1+).",
+   "Partido de Premier con ritmo alto, donde las faltas llegan pronto."
+  ],
+  "dia": "2026-12-02",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "ICARDI | PICKS",
+  "fuente": "-1002192352571/5487",
+  "hora": "20:30",
+  "local": "Liverpool",
+  "visitante": "Sunderland",
+  "texto": "Crear apuesta: Van Dijk 1+ remates + Wirtz 1+ faltas recibidas + Sadiki 1+ faltas recibidas",
+  "mercado": "Crear apuesta",
+  "opcion": "Van Dijk 1+ remates + Wirtz 1+ faltas recibidas + Sadiki 1+ faltas recibidas",
+  "cuota": 2.7,
+  "stake": null,
+  "combinada": "ICARDI-5487",
+  "argumento": [
+   "Jugadores de mucho contacto en el centro del campo o en ataque, con líneas bajas (1+).",
+   "Partido de Premier con ritmo alto, donde las faltas llegan pronto."
+  ],
+  "dia": "2026-12-02",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "ICARDI | PICKS",
+  "fuente": "-1002192352571/5487",
+  "hora": "21:15",
+  "local": "Brentford",
+  "visitante": "Arsenal",
+  "texto": "Crear apuesta: Ouattara 1+ faltas recibidas + Eze 1+ faltas cometidas",
+  "mercado": "Crear apuesta",
+  "opcion": "Ouattara 1+ faltas recibidas + Eze 1+ faltas cometidas",
+  "cuota": 2.55,
+  "stake": null,
+  "combinada": "ICARDI-5487",
+  "argumento": [
+   "Jugadores de mucho contacto en el centro del campo o en ataque, con líneas bajas (1+).",
+   "Partido de Premier con ritmo alto, donde las faltas llegan pronto."
+  ],
+  "dia": "2026-12-02",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45200",
+  "hora": "19:00",
+  "local": "Real Sociedad",
+  "visitante": "Real Madrid",
+  "texto": "Real Madrid más de 1,5 goles",
+  "mercado": "Away Goals Over/Under",
+  "opcion": "Over 1.5",
+  "cuota": 1.28,
+  "stake": null,
+  "combinada": "INSIDER-45200",
+  "argumento": [
+   "Pata de cuota baja dentro de una combinada de 6 en Copa y Liga: favorito claro o partido con gol."
+  ],
+  "dia": "2026-12-02",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45200",
+  "hora": "19:00",
+  "local": "Portugalete",
+  "visitante": "Deportivo La Coruna",
+  "texto": "Se clasifica el Deportivo",
+  "mercado": "To Qualify",
+  "opcion": "Away",
+  "cuota": 1.2,
+  "stake": null,
+  "combinada": "INSIDER-45200",
+  "argumento": [
+   "Pata de cuota baja dentro de una combinada de 6 en Copa y Liga: favorito claro o partido con gol."
+  ],
+  "dia": "2026-12-02",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45200",
+  "hora": "20:00",
+  "local": "Cultural Leonesa",
+  "visitante": "Castellon",
+  "texto": "Más de 1,5 goles",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 1.5",
+  "cuota": 1.25,
+  "stake": null,
+  "combinada": "INSIDER-45200",
+  "argumento": [
+   "Pata de cuota baja dentro de una combinada de 6 en Copa y Liga: favorito claro o partido con gol."
+  ],
+  "dia": "2026-12-02",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45200",
+  "hora": "20:00",
+  "local": "Almeria",
+  "visitante": "Granada",
+  "texto": "Se clasifica el Almería",
+  "mercado": "To Qualify",
+  "opcion": "Home",
+  "cuota": 1.43,
+  "stake": null,
+  "combinada": "INSIDER-45200",
+  "argumento": [
+   "Pata de cuota baja dentro de una combinada de 6 en Copa y Liga: favorito claro o partido con gol."
+  ],
+  "dia": "2026-12-02",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45200",
+  "hora": "21:30",
+  "local": "Barcelona",
+  "visitante": "Atletico Madrid",
+  "texto": "Más de 2,5 goles y ambos marcan",
+  "mercado": "Over 2.5 + BTTS",
+  "opcion": "Over 2.5 & Yes",
+  "cuota": 1.61,
+  "stake": null,
+  "combinada": "INSIDER-45200",
+  "argumento": [
+   "Pata de cuota baja dentro de una combinada de 6 en Copa y Liga: favorito claro o partido con gol."
+  ],
+  "dia": "2026-12-02",
+  "argumento_propio": true
  }
 ]
