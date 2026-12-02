@@ -20624,13 +20624,13 @@
       "1570555|Anytime Goal Scorer|Lamine Yamal"
     ],
     "cuotas": [
-      2.38,
+      2.25,
       1.95,
       1.95,
-      2.2,
       2.2,
       2.25,
-      1.91,
+      2.2,
+      1.67,
       2.0
     ],
     "solo_en": [
@@ -20642,7 +20642,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-02T04:31"
   },
   {
     "id": "2026-12-02-loca-th-0700-lista-corners",
