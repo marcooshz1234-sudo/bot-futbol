@@ -83,7 +83,7 @@
    "justa": 1.74,
    "ev": 0.097,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Heerenveen",
@@ -94,7 +94,7 @@
    "justa": 1.56,
    "ev": 0.073,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Bayer Leverkusen",
@@ -105,7 +105,7 @@
    "justa": 2.02,
    "ev": -0.008,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Bayer Leverkusen",
@@ -116,11 +116,22 @@
    "justa": 1.52,
    "ev": -0.011,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
+  },
+  {
+   "local": "Real Sociedad",
+   "visitante": "Real Madrid",
+   "inicio": "2026-12-02T19:00",
+   "texto": "Ambos marcan en Real Sociedad–Real Madrid",
+   "cuota": 1.5,
+   "justa": 1.53,
+   "ev": -0.017,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-02T14:05",
+  "hora": "2026-12-02T14:26",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1648195,
@@ -134,7 +145,7 @@
    "justa": 1.74,
    "ev": 0.097,
    "fuente": "Pinnacle",
-   "edad_h": 0.4,
+   "edad_h": 0.0,
    "texto": "Heerenveen marca 3 o más"
   }
  },
