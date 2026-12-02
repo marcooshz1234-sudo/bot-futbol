@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 16:57",
+ "actualizado": "2026-12-02 17:06",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 576,
-   "hoy": 2,
+   "seguidores": 574,
+   "hoy": 0,
    "serie": [
     539,
     553,
@@ -50,17 +50,17 @@
     562,
     569,
     574,
-    576
+    574
    ]
   }
  },
- "total": 5083,
- "total_hoy": 9,
+ "total": 5081,
+ "total_hoy": 7,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "17:00",
+  "hora": "19:30",
   "dia": "2026-12-02",
-  "titulo": "Combi aston villa – everton"
+  "titulo": "Combi de tiros · barcelona vs atletico"
  },
  "ayer": {
   "aciertos": 1,
@@ -314,7 +314,7 @@
    "instagram": 60,
    "threads": 4446,
    "facebook": 1,
-   "telegram": 576
+   "telegram": 574
   }
  },
  "tipos_instagram": {
