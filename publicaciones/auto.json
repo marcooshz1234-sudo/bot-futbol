@@ -20692,7 +20692,7 @@
       "1570555|Total - Away|Over 1.5"
     ],
     "cuotas": [
-      2.3,
+      2.25,
       2.1,
       1.91,
       2.62,
@@ -20711,7 +20711,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-02T06:30"
+    "cuotas_revisadas": "2026-12-02T07:38"
   },
   {
     "id": "2026-12-02-loca-th-0900-tiros",
