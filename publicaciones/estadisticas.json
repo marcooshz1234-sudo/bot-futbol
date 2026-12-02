@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 20:32",
+ "actualizado": "2026-12-02 20:43",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -58,9 +58,9 @@
  "total_hoy": 9,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "20:40",
+  "hora": "20:55",
   "dia": "2026-12-02",
-  "titulo": "El partido de la noche, con un jugador"
+  "titulo": "Hoy hay partidazo barcelona atletico m"
  },
  "ayer": {
   "aciertos": 1,
@@ -318,18 +318,18 @@
   }
  },
  "tipos_instagram": {
+  "Combi loca (reel)": {
+   "posts": 3,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
-   "posts": 41,
+   "posts": 40,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
    "posts": 6,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Combi loca (reel)": {
-   "posts": 2,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
