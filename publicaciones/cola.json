@@ -4256,6 +4256,48 @@
     "resultado": "verde",
     "verde_de": "2026-12-02-pick-tip-2",
     "enviado": "2026-12-02T23:05",
-    "mensaje_id": 721
+    "mensaje_id": 721,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
+    "id": "2026-12-02-verde-auto-2026-12-02-estrella-1557495",
+    "fecha": "2026-12-02T23:25",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Dan Burn: 1+ tiros\n✅ Kobbie Mainoo: 1+ tiros\n✅ Más de 1,5 goles en la 2ª parte del Newcastle–Manchester United\n✅ Newcastle o empate\n\n📈 Cuota @8,12\n\n¿Quién la llevaba? 👇💚",
+    "foto": "publicaciones/media/2026-12-02-verde-auto-2026-12-02-estrella-1557495.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-02-estrella-1557495",
+    "requiere_ok": true,
+    "aviso": "💚 ¡VERDE! Te lo paso porque lleva varias patas del mismo partido y su cuota no está confirmada. Sale cuando le des a Publicar.",
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-02-verde-auto-2026-12-02-escalera",
+    "fecha": "2026-12-02T23:25",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Hull City marca\n✅ Brentford marca\n\n📈 Cuota @2,02\n💶 36,00€ → 72,72€\n\nSeguimos sumando 📈",
+    "foto": "publicaciones/media/2026-12-02-verde-auto-2026-12-02-escalera.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-02-escalera",
+    "enviado": "2026-12-02T23:26",
+    "mensaje_id": 722,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18127526914984453",
+      "threads_enlace": "18123945100990404"
+    }
   }
 ]
