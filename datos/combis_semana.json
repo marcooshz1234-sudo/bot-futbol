@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-02",
- "generado": "2026-12-02T05:34+01:00",
+ "generado": "2026-12-02T06:05+01:00",
  "rango": [
   "2026-12-02",
   "2026-12-05"
@@ -1775,21 +1775,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570561|Player Fouls Committed|Dean Huijsen - 1",
-     "texto": "Dean Huijsen: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
-     "nota": 0.9060000000000001,
-     "equipo": "Real Madrid",
-     "lado": "V",
-     "partido": "Real Sociedad–Real Madrid",
-     "hora": "2026-12-02T19:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/548.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png"
-    },
-    {
      "sel": "1651674|Total - Home|Over 0.5",
      "texto": "Portugalete marca",
      "cuota": 1.67,
@@ -1928,6 +1913,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
+     "sel": "1557495|Home Player Shots|Lewis Hall - 1",
+     "texto": "Lewis Hall: 1+ remate",
+     "cuota": 1.57,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,19 por 90' (1-1-2-2-0-1)",
+     "nota": 0.9140000000000001,
+     "equipo": "Newcastle",
+     "lado": "L",
+     "partido": "Newcastle–Manchester United",
+     "hora": "2026-12-02T21:15",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/34.png",
+     "logo_v": "https://media.api-sports.io/football/teams/33.png"
+    },
+    {
      "sel": "1557487|Home Player Shots|Alysson Edward - 2",
      "texto": "Alysson Edward: 2+ remates",
      "cuota": 1.4,
@@ -1958,14 +1958,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
-     "sel": "1570555|Home Player Shots|Lamine Yamal - 5",
-     "texto": "Lamine Yamal: 5+ remates",
-     "cuota": 1.67,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 6,35 por 90' (6-6-5-6-9-5)",
-     "nota": 1.0808,
-     "equipo": "Barcelona",
-     "lado": "L",
+     "sel": "1570555|Player Fouls Committed|Marc Pubill - 1",
+     "texto": "Marc Pubill: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (0-1-1-1-2-1)",
+     "nota": 0.864,
+     "equipo": "Atletico Madrid",
+     "lado": "V",
      "partido": "Barcelona–Atletico Madrid",
      "hora": "2026-12-02T21:30",
      "liga": "LaLiga",
@@ -1973,8 +1973,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 475.22,
-   "prob": 0.073
+   "cuota": 420.48,
+   "prob": 0.066
   },
   {
    "patas": [
@@ -2480,6 +2480,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
     },
     {
+     "sel": "1557490|Player Fouls Committed|Joao Pedro - 1",
+     "texto": "Joao Pedro: comete 1+ falta",
+     "cuota": 1.57,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,21 por 90' (1-1-2-1-0-2)",
+     "nota": 0.9140000000000001,
+     "equipo": "Chelsea",
+     "lado": "L",
+     "partido": "Chelsea–Crystal Palace",
+     "hora": "2026-12-02T20:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/49.png",
+     "logo_v": "https://media.api-sports.io/football/teams/52.png"
+    },
+    {
      "sel": "1557494|Player Fouls Committed|Ruben Dias - 1",
      "texto": "Ruben Dias: comete 1+ falta",
      "cuota": 1.53,
@@ -2493,21 +2508,6 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/50.png",
      "logo_v": "https://media.api-sports.io/football/teams/63.png"
-    },
-    {
-     "sel": "1557490|Away Player Shots|Quinten Timber - 1",
-     "texto": "Quinten Timber: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 1,05 por 90' (1-2-1-1-0)",
-     "nota": 0.8025714285714286,
-     "equipo": "Crystal Palace",
-     "lado": "V",
-     "partido": "Chelsea–Crystal Palace",
-     "hora": "2026-12-02T20:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/49.png",
-     "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
      "sel": "1651680|Goals Over/Under - Second Half|Over 1.5",
@@ -2536,19 +2536,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/520.png"
     },
     {
-     "sel": "1557495|Home Player Shots|Lewis Hall - 1",
-     "texto": "Lewis Hall: 1+ remate",
-     "cuota": 1.57,
+     "sel": "1557489|Home Player Shots|Mikkel Damsgaard - 1",
+     "texto": "Mikkel Damsgaard: 1+ remate",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,19 por 90' (1-1-2-2-0-1)",
-     "nota": 0.9140000000000001,
-     "equipo": "Newcastle",
+     "dato": "cumple 5/6 siendo titular · 1,45 por 90' (2-0-1-2-1-2)",
+     "nota": 0.84,
+     "equipo": "Brentford",
      "lado": "L",
-     "partido": "Newcastle–Manchester United",
+     "partido": "Brentford–Arsenal",
      "hora": "2026-12-02T21:15",
      "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/34.png",
-     "logo_v": "https://media.api-sports.io/football/teams/33.png"
+     "logo_l": "https://media.api-sports.io/football/teams/55.png",
+     "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
      "sel": "1557488|Total Shots|Over 25.5",
@@ -2564,12 +2564,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
-     "sel": "1570555|Player Fouls Committed|Marc Pubill - 1",
-     "texto": "Marc Pubill: comete 1+ falta",
-     "cuota": 1.44,
+     "sel": "1570555|Away Player Shots|David Hancko - 1",
+     "texto": "David Hancko: 1+ remate",
+     "cuota": 1.67,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (0-1-1-1-2-1)",
-     "nota": 0.864,
+     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-1-1-2-0)",
+     "nota": 0.934,
      "equipo": "Atletico Madrid",
      "lado": "V",
      "partido": "Barcelona–Atletico Madrid",
@@ -2579,8 +2579,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 380.09,
-   "prob": 0.033
+   "cuota": 428.55,
+   "prob": 0.035
   },
   {
    "clave": "todo-2026-12-02-3",
@@ -2682,12 +2682,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/65.png"
     },
     {
-     "sel": "1557490|Player Fouls Committed|Joao Pedro - 1",
-     "texto": "Joao Pedro: comete 1+ falta",
-     "cuota": 1.57,
+     "sel": "1557490|Player Fouls Committed|Pedro Neto - 1",
+     "texto": "Pedro Neto: comete 1+ falta",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,21 por 90' (1-1-2-1-0-2)",
-     "nota": 0.9140000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (1-0-1-1-3-1)",
+     "nota": 0.864,
      "equipo": "Chelsea",
      "lado": "L",
      "partido": "Chelsea–Crystal Palace",
@@ -2751,14 +2751,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
-     "sel": "1557489|Home Player Shots|Mikkel Damsgaard - 1",
-     "texto": "Mikkel Damsgaard: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,45 por 90' (2-0-1-2-1-2)",
-     "nota": 0.84,
-     "equipo": "Brentford",
-     "lado": "L",
+     "sel": "1557489|Away Player Shots|Mikel Merino - 2",
+     "texto": "Mikel Merino: 2+ remates",
+     "cuota": 1.62,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 3,10 por 90' (2-1-2-5-3)",
+     "nota": 0.8593571428571429,
+     "equipo": "Arsenal",
+     "lado": "V",
      "partido": "Brentford–Arsenal",
      "hora": "2026-12-02T21:15",
      "liga": "Premier League",
@@ -2766,11 +2766,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
-     "sel": "1570555|Away Player Shots|David Hancko - 1",
-     "texto": "David Hancko: 1+ remate",
+     "sel": "1570555|Away Player Shots|Alex Baena - 2",
+     "texto": "Alex Baena: 2+ remates",
      "cuota": 1.67,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-1-1-2-0)",
+     "dato": "cumple 5/6 siendo titular · 2,97 por 90' (2-1-2-4-2-5)",
      "nota": 0.934,
      "equipo": "Atletico Madrid",
      "lado": "V",
@@ -2781,8 +2781,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     }
    ],
-   "cuota": 506.61,
-   "prob": 0.038
+   "cuota": 537.68,
+   "prob": 0.036
   },
   {
    "clave": "todo-2026-12-05",
