@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 10:59",
+ "actualizado": "2026-12-02 11:09",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,9 +58,9 @@
  "total_hoy": 6,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "11:00",
+  "hora": "11:30",
   "dia": "2026-12-02",
-  "titulo": "Reto escalera · día 2/7"
+  "titulo": "Todo a las 2030"
  },
  "ayer": {
   "aciertos": 1,
@@ -318,18 +318,18 @@
   }
  },
  "tipos_instagram": {
+  "Escalera (reel)": {
+   "posts": 6,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
-   "posts": 41,
+   "posts": 40,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Combi loca (reel)": {
    "posts": 2,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Escalera (reel)": {
-   "posts": 5,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
