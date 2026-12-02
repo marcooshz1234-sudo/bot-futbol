@@ -1,18 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-20-loca-th-noche-2230-duelo|1570025|Away Player Shots|Alex Millan - 2|Ismaël Gharbi",
-  "clave|2026-11-20-loca-th-noche-2330-escudos|1575221|Away Player Shots|Said El Mala - 2|Í. Bergmann Jóhannesson",
-  "clave|2026-11-20-loca-th-noche-2330-escudos|1575221|Away Player Shots|Sebastian Sebulonsen - 1|Í. Bergmann Jóhannesson",
-  "clave|2026-11-21-combi-500|1575223|To Win Either Half|Home|C. Uzun",
-  "clave|2026-11-21-combi-tres|1550200|Match Winner|Home|N. Paz",
-  "clave|2026-11-21-ganadores-premier|1557470|Match Winner|Home|J. Henderson",
-  "clave|2026-11-21-ganadores-premier|1557474|Match Winner|Home|R. Cherki",
-  "clave|2026-11-21-ganadores-premier|1557476|Match Winner|Home|S. Tonali",
-  "clave|2026-11-21-ganadores-resto|1575222|Match Winner|Home|I. Maza",
-  "clave|2026-11-21-ganadores-resto|1575226|Match Winner|Away|S. Guirassy",
-  "clave|2026-11-21-ganadores-seriea|1550200|Match Winner|Home|N. Paz",
-  "clave|2026-11-21-ganadores-seriea|1550202|Match Winner|Home|M. Zaccagni",
-  "clave|2026-11-21-loca-th-0020-x100|1557471|To Win Either Half|Home|B. Thomas-Asante",
   "clave|2026-11-21-loca-th-0400-duelo|1557474|Home Player Shots|Enzo Fernandez - 2|R. Cherki",
   "clave|2026-11-21-loca-th-0920-escudos|1557474|Anytime Goal Scorer|Erling Haaland|R. Cherki",
   "clave|2026-11-21-loca-th-0920-escudos|1557474|Home Player Shots|Erling Haaland - 4|R. Cherki",
@@ -460,32 +447,45 @@
   "clave|2026-12-01-pick-seguro-5|1651672|Total - Away|Over 1.5|Nico Williams",
   "clave|2026-12-02-escalera|1557489|Total - Home|Over 0.5|Thiago",
   "clave|2026-12-02-estrella-1557495|1557495|Home Player Shots|Dan Burn - 1|Nico González",
+  "clave|2026-12-02-estrella-1570555|1570555|Home Player Shots|Lamine Yamal - 4|Fermín",
   "clave|2026-12-02-ganadores-premier|1557488|Match Winner|Home|M. Tavernier",
   "clave|2026-12-02-ganadores-premier|1557489|Match Winner|Away|Declan Rice",
   "clave|2026-12-02-ganadores-premier|1557492|Match Winner|Away|D. Ndoye",
   "clave|2026-12-02-ganadores-premier|1557495|Match Winner|Home|Nico González",
   "clave|2026-12-02-loca-th-0030-x100|1557493|Total - Away|Over 0.5|E. Le Fée",
   "clave|2026-12-02-loca-th-0030-x100|1557495|Home Player Shots|Dan Burn - 1|Nico González",
+  "clave|2026-12-02-loca-th-0030-x100|1570555|Anytime Goal Scorer|Raphinha|Fermín",
   "clave|2026-12-02-loca-th-0200-duelo|1557492|Away Player Shots|Liam Delap - 3|D. Ndoye",
   "clave|2026-12-02-loca-th-0300-x50|1557493|Total - Away|Over 0.5|E. Le Fée",
+  "clave|2026-12-02-loca-th-0300-x50|1570555|Anytime Goal Scorer|Raphinha|Fermín",
   "clave|2026-12-02-loca-th-0400-hora|1557492|Away Player Shots|Liam Delap - 3|D. Ndoye",
   "clave|2026-12-02-loca-th-0600-x500|1557489|To Win Either Half|Home|Thiago",
+  "clave|2026-12-02-loca-th-0600-x500|1570555|Anytime Goal Scorer|Lamine Yamal|Fermín",
+  "clave|2026-12-02-loca-th-0600-x500|1570555|Home Player Shots|Lamine Yamal - 5|Fermín",
   "clave|2026-12-02-loca-th-0800-reto|1557489|To Win Either Half|Home|Thiago",
+  "clave|2026-12-02-loca-th-0800-reto|1570555|Anytime Goal Scorer|Lamine Yamal|Fermín",
+  "clave|2026-12-02-loca-th-0900-tiros|1570555|Home Player Shots|Lamine Yamal - 4|Fermín",
+  "clave|2026-12-02-loca-th-0900-tiros|1570555|Home Player Shots|Lamine Yamal - 5|Fermín",
   "clave|2026-12-02-loca-th-1000-duelo|1557495|Home Player Shots|Joe Willock - 2|Nico González",
   "clave|2026-12-02-loca-th-1100-x100|1557495|Home Player Shots|Dan Burn - 1|Nico González",
   "clave|2026-12-02-loca-th-1130-hora|1557492|Away Player Shots|James McAtee - 2|D. Ndoye",
   "clave|2026-12-02-loca-th-1200-x50|1557489|Away Player Shots|Noni Madueke - 2|Declan Rice",
   "clave|2026-12-02-loca-th-1200-x50|1557489|Total - Home|Over 1.5|Thiago",
+  "clave|2026-12-02-loca-th-1200-x50|1570555|Anytime Goal Scorer|Lamine Yamal|Fermín",
   "clave|2026-12-02-loca-th-1400-x500|1557489|To Win Either Half|Home|Thiago",
   "clave|2026-12-02-loca-th-1400-x500|1570561|To Win Either Half|Home|O. Óskarsson",
   "clave|2026-12-02-loca-th-1400-x500|1570561|Total - Home|Over 1.5|O. Óskarsson",
   "clave|2026-12-02-loca-th-1630-escudos|1557492|Away Player Shots|Liam Delap - 3|D. Ndoye",
+  "clave|2026-12-02-loca-th-1930-tiros|1570555|Home Player Shots|Lamine Yamal - 4|Fermín",
+  "clave|2026-12-02-loca-th-1930-tiros|1570555|Home Player Shots|Lamine Yamal - 5|Fermín",
   "clave|2026-12-02-loca-th-noche-2100-x100|1557493|Total - Away|Over 0.5|E. Le Fée",
+  "clave|2026-12-02-loca-th-noche-2230-x50|1570555|Anytime Goal Scorer|Raphinha|Fermín",
   "clave|2026-12-02-pick-seguro-4|1557493|Away Player Shots|Jules Ahoka - 1|E. Le Fée",
   "clave|2026-12-02-pick-seguro-4|1570561|Home Player Shots|Goncalo Guedes - 2|O. Óskarsson",
   "clave|2026-12-02-pick-seguro-6|1651675|To Win Either Half|Away|Darder",
   "clave|2026-12-02-pick-seguro-6|1651675|To Win Either Half|Away|Pablo Torre",
   "clave|2026-12-02-pick-seguro|1570561|Total - Home|Over 0.5|O. Óskarsson",
+  "clave|2026-12-02-pick-tip-2|1570555|Match Winner|Home|Fermín",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -3812,10 +3812,150 @@
    }
   },
   "1570555": {
-   "hora": "2026-12-02T20:54:52.209769+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-02T21:05:27.457067+01:00",
+   "xi": [
+    "Joan García",
+    "J. Koundé",
+    "Pau Cubarsí Paredes",
+    "Eric García",
+    "Gerard Martín",
+    "Rodri",
+    "Pedri",
+    "Lamine Yamal",
+    "Dani Olmo",
+    "A. Gordon",
+    "Raphinha",
+    "J. Oblak",
+    "M. Llorente",
+    "Robin Le Normand",
+    "D. Hancko",
+    "Álex Grimaldo",
+    "G. Simeone",
+    "Pablo Barrios",
+    "Koke",
+    "Álex Baena",
+    "Lee Kang-In",
+    "J. Álvarez"
+   ],
+   "banquillo": [
+    "K. Adeyemi",
+    "W. Szczęsny",
+    "Alejandro Balde",
+    "A. Campos",
+    "João Cancelo",
+    "A. Christensen",
+    "B. Farinas",
+    "Gabriel Jesus",
+    "Gavi",
+    "O. Goren",
+    "D. Livaković",
+    "J. Musso",
+    "Rodrigo Mendoza",
+    "Dani MartÃ­nez",
+    "R. Hueso",
+    "M. Hjulmand",
+    "Javier Gil",
+    "Salvador Esquivel",
+    "J. David",
+    "J. Castillo",
+    "J. Cardoso",
+    "Arnau Ortiz",
+    "O. Vargas"
+   ],
+   "equipos": {
+    "529": [
+     {
+      "n": "Joan García",
+      "pos": "G"
+     },
+     {
+      "n": "J. Koundé",
+      "pos": "D"
+     },
+     {
+      "n": "Pau Cubarsí Paredes",
+      "pos": "D"
+     },
+     {
+      "n": "Eric García",
+      "pos": "D"
+     },
+     {
+      "n": "Gerard Martín",
+      "pos": "D"
+     },
+     {
+      "n": "Rodri",
+      "pos": "M"
+     },
+     {
+      "n": "Pedri",
+      "pos": "M"
+     },
+     {
+      "n": "Lamine Yamal",
+      "pos": "M"
+     },
+     {
+      "n": "Dani Olmo",
+      "pos": "M"
+     },
+     {
+      "n": "A. Gordon",
+      "pos": "M"
+     },
+     {
+      "n": "Raphinha",
+      "pos": "F"
+     }
+    ],
+    "530": [
+     {
+      "n": "J. Oblak",
+      "pos": "G"
+     },
+     {
+      "n": "M. Llorente",
+      "pos": "D"
+     },
+     {
+      "n": "Robin Le Normand",
+      "pos": "D"
+     },
+     {
+      "n": "D. Hancko",
+      "pos": "D"
+     },
+     {
+      "n": "Álex Grimaldo",
+      "pos": "D"
+     },
+     {
+      "n": "G. Simeone",
+      "pos": "M"
+     },
+     {
+      "n": "Pablo Barrios",
+      "pos": "M"
+     },
+     {
+      "n": "Koke",
+      "pos": "M"
+     },
+     {
+      "n": "Álex Baena",
+      "pos": "M"
+     },
+     {
+      "n": "Lee Kang-In",
+      "pos": "F"
+     },
+     {
+      "n": "J. Álvarez",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
