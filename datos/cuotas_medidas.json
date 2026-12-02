@@ -8387,5 +8387,27 @@
     1.0
    ]
   ]
+ },
+ {
+  "id": "2026-12-03-loca-th-0030-duelo",
+  "fecha": "2026-12-03T00:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557496|Home Player Shots|Mohammed Kudus - 2",
+   "1557496|Away Player Shots|Joshua King - 2"
+  ],
+  "cuotas": [
+   1.5,
+   1.53
+  ],
+  "real": 2.34,
+  "multiplicando": 2.295,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
  }
 ]

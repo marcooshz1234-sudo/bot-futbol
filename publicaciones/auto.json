@@ -22404,5 +22404,28 @@
     ],
     "sin_foto": true,
     "sin_porque": true
+  },
+  {
+    "id": "2026-12-03-loca-th-0030-duelo",
+    "fecha": "2026-12-03T00:30",
+    "texto": "🤺 EL DUELO DE TIROS 🤺\n\n⭐ Tottenham vs Fulham · 21:00\n\n✅ 💨 Mohammed Kudus: 2+ tiros (Tottenham)\n✅ 💨 Joshua King: 2+ tiros (Fulham)\n\n🎯 CUOTA 2,34 aprox. 💎 · 10€ → 23,40€\n\n👇 ¿Quién dispara más? 👇",
+    "sel": [
+      "1557496|Home Player Shots|Mohammed Kudus - 2",
+      "1557496|Away Player Shots|Joshua King - 2"
+    ],
+    "cuotas": [
+      1.5,
+      1.53
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 2.34,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
