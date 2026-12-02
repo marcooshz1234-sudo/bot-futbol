@@ -1,7 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-20-ganadores-resto|1565308|Match Winner|Home|Charles Petro",
-  "clave|2026-11-20-loca-th-0300-duelo|1570025|Away Player Shots|Alex Millan - 2|Ismaël Gharbi",
   "clave|2026-11-20-loca-th-1000-reto|1552827|To Win Either Half|Away|M. Samatta",
   "clave|2026-11-20-loca-th-1100-tiros|1570025|Away Player Shots|Dani Rodriguez - 2|Ismaël Gharbi",
   "clave|2026-11-20-loca-th-1100-tiros|1570025|Away Player Shots|Yassine Kechta - 2|Ismaël Gharbi",
@@ -485,6 +483,8 @@
   "clave|2026-12-02-loca-th-noche-2100-x100|1557493|Total - Away|Over 0.5|E. Le Fée",
   "clave|2026-12-02-pick-seguro-4|1557493|Away Player Shots|Jules Ahoka - 1|E. Le Fée",
   "clave|2026-12-02-pick-seguro-4|1570561|Home Player Shots|Goncalo Guedes - 2|O. Óskarsson",
+  "clave|2026-12-02-pick-seguro-6|1651675|To Win Either Half|Away|Darder",
+  "clave|2026-12-02-pick-seguro-6|1651675|To Win Either Half|Away|Pablo Torre",
   "clave|2026-12-02-pick-seguro|1570561|Total - Home|Over 0.5|O. Óskarsson",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
@@ -3251,16 +3251,295 @@
    }
   },
   "1651660": {
-   "hora": "2026-12-02T20:20:23.137438+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-02T20:31:28.946676+01:00",
+   "xi": [
+    "Chema Leobalde",
+    "Carlos Torrado",
+    "Carlos Pacheco",
+    "David Morante",
+    "Hugo Torres",
+    "Gabri Palmás",
+    "Mateo Arellano",
+    "Hugo Garcia",
+    "Marcos Remeseiro",
+    "Iñaki Martínez",
+    "Álex Rey",
+    "Altay Bayındır",
+    "Yoel Lago",
+    "Carl Starfelt",
+    "Abdoulaye Faye",
+    "Jones El-Abdellaoui",
+    "Hugo Burcio",
+    "Aleix Febas",
+    "Ángel Arcos",
+    "Javi Galán",
+    "Ferrán Jutglà",
+    "Williot Swedberg"
+   ],
+   "banquillo": [
+    "Anton Pérez",
+    "Samu Santos",
+    "Pedro González Pérez",
+    "Xandre Fraga",
+    "Antón Concheiro",
+    "Lucas Castro",
+    "Martín Diz",
+    "José Rivera",
+    "Adrián Lombao",
+    "Álex Coira",
+    "Jorge Maceira",
+    "Iván Villar",
+    "Javi Rodríguez",
+    "Álvaro Núñez",
+    "Sebastián Cáceres",
+    "Germain Milla",
+    "Andrés Antañón",
+    "Hugo Álvarez",
+    "Ilaix Moriba",
+    "Sergio Carreira",
+    "Vladimir Silva",
+    "Couhaib Driouech",
+    "Borja Iglesias"
+   ],
+   "equipos": {
+    "9605": [
+     {
+      "n": "Chema Leobalde",
+      "pos": "G"
+     },
+     {
+      "n": "Carlos Torrado",
+      "pos": "D"
+     },
+     {
+      "n": "Carlos Pacheco",
+      "pos": "D"
+     },
+     {
+      "n": "David Morante",
+      "pos": "D"
+     },
+     {
+      "n": "Hugo Torres",
+      "pos": "D"
+     },
+     {
+      "n": "Gabri Palmás",
+      "pos": "M"
+     },
+     {
+      "n": "Mateo Arellano",
+      "pos": "M"
+     },
+     {
+      "n": "Hugo Garcia",
+      "pos": "M"
+     },
+     {
+      "n": "Marcos Remeseiro",
+      "pos": "M"
+     },
+     {
+      "n": "Iñaki Martínez",
+      "pos": "M"
+     },
+     {
+      "n": "Álex Rey",
+      "pos": "F"
+     }
+    ],
+    "538": [
+     {
+      "n": "Altay Bayındır",
+      "pos": "G"
+     },
+     {
+      "n": "Yoel Lago",
+      "pos": "D"
+     },
+     {
+      "n": "Carl Starfelt",
+      "pos": "D"
+     },
+     {
+      "n": "Abdoulaye Faye",
+      "pos": "D"
+     },
+     {
+      "n": "Jones El-Abdellaoui",
+      "pos": "M"
+     },
+     {
+      "n": "Hugo Burcio",
+      "pos": "M"
+     },
+     {
+      "n": "Aleix Febas",
+      "pos": "M"
+     },
+     {
+      "n": "Ángel Arcos",
+      "pos": "M"
+     },
+     {
+      "n": "Javi Galán",
+      "pos": "M"
+     },
+     {
+      "n": "Ferrán Jutglà",
+      "pos": "F"
+     },
+     {
+      "n": "Williot Swedberg",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1651675": {
-   "hora": "2026-12-02T20:20:23.137438+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-02T20:31:28.946676+01:00",
+   "xi": [
+    "Toni Fuidias",
+    "Choco",
+    "Daniel Ramos",
+    "Bema Sina",
+    "Óscar Mesa",
+    "Ismael Alvarez Martin",
+    "David Del Pozo",
+    "Ruben Quintanilla",
+    "Neco Celorio",
+    "Gonzalo Calçada",
+    "Yuya Yoshimura",
+    "Lucas Bergström",
+    "Arnau Puigmal",
+    "David López",
+    "Aboubaka Soumahoro",
+    "Alberto Moreno",
+    "Justin-Noel Kalumba",
+    "Jandro García",
+    "Guillermo Fernández",
+    "Luis Orejuela",
+    "Abdón Prats",
+    "Adam Buksa"
+   ],
+   "banquillo": [
+    "Miguel Prieto",
+    "Sérgio Miguez",
+    "Daniel Gallardo",
+    "Alejandro Díez Salomón",
+    "Tarsi Aguado",
+    "Adrian Lopez",
+    "Jeremy Jorge",
+    "Raúl Hernández",
+    "Jesus Sanchez",
+    "Iñigo Ramos Galvez",
+    "Manin Gonzaga",
+    "Iván Cuéllar",
+    "Miguel Calatayud",
+    "Francisco Tafalla",
+    "Toni Lato",
+    "Antonio Raíllo",
+    "Abdourahamane Diallo Conde",
+    "Alejandro Yerga Gonzalez",
+    "Alex Sala",
+    "Josep Cerdà",
+    "Zito Luvumbo",
+    "Adrian Fuentes"
+   ],
+   "equipos": {
+    "861": [
+     {
+      "n": "Toni Fuidias",
+      "pos": "G"
+     },
+     {
+      "n": "Choco",
+      "pos": "F"
+     },
+     {
+      "n": "Daniel Ramos",
+      "pos": "D"
+     },
+     {
+      "n": "Bema Sina",
+      "pos": "D"
+     },
+     {
+      "n": "Óscar Mesa",
+      "pos": "D"
+     },
+     {
+      "n": "Ismael Alvarez Martin",
+      "pos": "M"
+     },
+     {
+      "n": "David Del Pozo",
+      "pos": "M"
+     },
+     {
+      "n": "Ruben Quintanilla",
+      "pos": "M"
+     },
+     {
+      "n": "Neco Celorio",
+      "pos": "M"
+     },
+     {
+      "n": "Gonzalo Calçada",
+      "pos": "F"
+     },
+     {
+      "n": "Yuya Yoshimura",
+      "pos": "M"
+     }
+    ],
+    "798": [
+     {
+      "n": "Lucas Bergström",
+      "pos": "G"
+     },
+     {
+      "n": "Arnau Puigmal",
+      "pos": "M"
+     },
+     {
+      "n": "David López",
+      "pos": "D"
+     },
+     {
+      "n": "Aboubaka Soumahoro",
+      "pos": "D"
+     },
+     {
+      "n": "Alberto Moreno",
+      "pos": "D"
+     },
+     {
+      "n": "Justin-Noel Kalumba",
+      "pos": "M"
+     },
+     {
+      "n": "Jandro García",
+      "pos": "M"
+     },
+     {
+      "n": "Guillermo Fernández",
+      "pos": "M"
+     },
+     {
+      "n": "Luis Orejuela",
+      "pos": "D"
+     },
+     {
+      "n": "Abdón Prats",
+      "pos": "F"
+     },
+     {
+      "n": "Adam Buksa",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1557487": {
    "hora": "2026-12-02T20:25:29.448950+01:00",
@@ -3287,7 +3566,7 @@
    "equipos": {}
   },
   "1570555": {
-   "hora": "2026-12-02T20:20:23.137438+01:00",
+   "hora": "2026-12-02T20:31:28.946676+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}

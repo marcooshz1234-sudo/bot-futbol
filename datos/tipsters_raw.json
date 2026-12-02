@@ -11818,20 +11818,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16583",
-   "fecha": "2026-11-23T20:49",
-   "texto": "LEVANTE VS ELCHE 🇪🇸🇪🇸",
-   "foto": false,
-   "visto": "2026-11-23T20:51"
-  },
-  {
-   "id": "-1001393609245/16586",
-   "fecha": "2026-11-23T22:54",
-   "texto": "Fallamos la última solo vs portero",
-   "foto": false,
-   "visto": "2026-11-23T22:55"
-  },
-  {
    "id": "-1001393609245/16585",
    "fecha": "2026-11-23T22:54",
    "texto": "",
@@ -13303,6 +13289,21 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-02T18:41"
+  },
+  {
+   "id": "-1001393609245/16788",
+   "fecha": "2026-12-02T20:26",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T20:32",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16788.jpg"
+  },
+  {
+   "id": "-1001393609245/16787",
+   "fecha": "2026-12-02T20:26",
+   "texto": "✅",
+   "foto": false,
+   "visto": "2026-12-02T20:32"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -24987,86 +24988,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/2028",
-   "fecha": "2026-11-29T07:26",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/hC9KK",
-   "foto": true,
-   "visto": "2026-11-29T07:29",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2028.jpg"
-  },
-  {
-   "id": "-1004443249454/2027",
-   "fecha": "2026-11-29T07:26",
-   "texto": "Si alguna es verde me muero sujsjs",
-   "foto": true,
-   "visto": "2026-11-29T07:29",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2027.jpg"
-  },
-  {
-   "id": "-1004443249454/2029",
-   "fecha": "2026-11-29T13:11",
-   "texto": "Arranco hermoso todo",
-   "foto": true,
-   "visto": "2026-11-29T13:18",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2029.jpg"
-  },
-  {
-   "id": "-1004443249454/2030",
-   "fecha": "2026-11-29T13:31",
-   "texto": "Pushh",
-   "foto": true,
-   "visto": "2026-11-29T13:42",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2030.jpg"
-  },
-  {
-   "id": "-1004443249454/2031",
-   "fecha": "2026-11-29T13:36",
-   "texto": "Pusheame el ortooo",
-   "foto": true,
-   "visto": "2026-11-29T13:42",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2031.jpg"
-  },
-  {
-   "id": "-1004443249454/2032",
-   "fecha": "2026-11-29T13:38",
-   "texto": "Mastantuono cagon",
-   "foto": true,
-   "visto": "2026-11-29T13:42",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2032.jpg"
-  },
-  {
-   "id": "-1004443249454/2034",
-   "fecha": "2026-11-29T14:20",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T14:28",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2034.jpg"
-  },
-  {
-   "id": "-1004443249454/2033",
-   "fecha": "2026-11-29T14:20",
-   "texto": "Paso lo que rearme",
-   "foto": true,
-   "visto": "2026-11-29T14:28",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2033.jpg"
-  },
-  {
-   "id": "-1004443249454/2037",
-   "fecha": "2026-11-29T14:21",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T14:28",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2037.jpg"
-  },
-  {
-   "id": "-1004443249454/2036",
-   "fecha": "2026-11-29T14:21",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T14:28",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2036.jpg"
-  },
-  {
    "id": "-1004443249454/2035",
    "fecha": "2026-11-29T14:21",
    "texto": "",
@@ -26570,32 +26491,89 @@
    "foto": true,
    "visto": "2026-12-02T19:59",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2228.jpg"
+  },
+  {
+   "id": "-1004443249454/2230",
+   "fecha": "2026-12-02T20:24",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T20:31",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2230.jpg"
+  },
+  {
+   "id": "-1004443249454/2229",
+   "fecha": "2026-12-02T20:24",
+   "texto": "Actualizado 17:15",
+   "foto": true,
+   "visto": "2026-12-02T20:31",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2229.jpg"
+  },
+  {
+   "id": "-1004443249454/2234",
+   "fecha": "2026-12-02T20:25",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T20:31",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2234.jpg"
+  },
+  {
+   "id": "-1004443249454/2233",
+   "fecha": "2026-12-02T20:25",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T20:31",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2233.jpg"
+  },
+  {
+   "id": "-1004443249454/2232",
+   "fecha": "2026-12-02T20:25",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T20:31",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2232.jpg"
+  },
+  {
+   "id": "-1004443249454/2231",
+   "fecha": "2026-12-02T20:25",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T20:31",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2231.jpg"
+  },
+  {
+   "id": "-1004443249454/2237",
+   "fecha": "2026-12-02T20:26",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T20:31",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2237.jpg"
+  },
+  {
+   "id": "-1004443249454/2236",
+   "fecha": "2026-12-02T20:26",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T20:31",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2236.jpg"
+  },
+  {
+   "id": "-1004443249454/2235",
+   "fecha": "2026-12-02T20:26",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T20:31",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2235.jpg"
+  },
+  {
+   "id": "-1004443249454/2238",
+   "fecha": "2026-12-02T20:27",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T20:31",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2238.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
-  {
-   "id": "-1002685171001/11110",
-   "fecha": "2026-11-25T18:07",
-   "texto": "➡️TANI OLUWASEYI 1+REMATES A PUERTA\n\n➡️EMPATE O VILLARREAL\n\n📊CUOTA 2.15\n\n*🔞 JUEGO RESPONSABLE*",
-   "foto": true,
-   "visto": "2026-11-27T15:50",
-   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11110.jpg"
-  },
-  {
-   "id": "-1002685171001/11111",
-   "fecha": "2026-11-25T18:08",
-   "texto": "➡️SABAH +1.5 TARJETAS\n\n➡️GABRIEL JESÚS 2+REMATES A PUERTA\n\n📊CUOTA 2.30\n\n*🔞 JUEGO RESPONSABLE*",
-   "foto": true,
-   "visto": "2026-11-27T15:50",
-   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11111.jpg"
-  },
-  {
-   "id": "-1002685171001/11113",
-   "fecha": "2026-11-25T20:22",
-   "texto": "VAMOS CON MÁS💪🏽⬇️",
-   "foto": false,
-   "visto": "2026-11-27T15:50"
-  },
   {
    "id": "-1002685171001/11114",
    "fecha": "2026-11-25T20:32",
@@ -28053,6 +28031,29 @@
    "texto": "VAMOS CON ESTOS PRONÓSTICOS⬇️",
    "foto": false,
    "visto": "2026-12-02T19:59"
+  },
+  {
+   "id": "-1002685171001/11325",
+   "fecha": "2026-12-02T20:21",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-02T20:32",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11325.jpg"
+  },
+  {
+   "id": "-1002685171001/11324",
+   "fecha": "2026-12-02T20:21",
+   "texto": "🪜✅✅✅\nhttps://www.threads.com/share/BACaH17vSq",
+   "foto": true,
+   "visto": "2026-12-02T20:32",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11324.jpg"
+  },
+  {
+   "id": "-1002685171001/11326",
+   "fecha": "2026-12-02T20:22",
+   "texto": "VAMOS CON ESTOS 3 PRONÓSTICOS⬇️",
+   "foto": false,
+   "visto": "2026-12-02T20:32"
   }
  ]
 }

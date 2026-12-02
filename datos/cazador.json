@@ -83,7 +83,7 @@
    "justa": 1.88,
    "ev": 0.017,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "União de Leiria",
@@ -91,10 +91,10 @@
    "inicio": "2026-12-02T21:15",
    "texto": "União de Leiria marca 2 o más",
    "cuota": 2.1,
-   "justa": 2.07,
-   "ev": 0.017,
+   "justa": 2.08,
+   "ev": 0.011,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Barcelona",
@@ -109,7 +109,7 @@
   }
  ],
  "ultima": {
-  "hora": "2026-12-02T20:10",
+  "hora": "2026-12-02T20:32",
   "revisadas": 0,
   "mejor": null
  },
