@@ -1,132 +1,4 @@
 {
-  "2026-11-03": {
-    "dia": "2026-11-03",
-    "total": 18,
-    "cuentas": {
-      "verde": 2,
-      "rojo": 16,
-      "pendiente": 0,
-      "sin_datos": 0,
-      "no_jugo": 0,
-      "sin_resolver": 0
-    },
-    "combis": [
-      {
-        "id": "2026-11-03-combi-partido-1635662",
-        "titulo": "✅ COMBI LOCAS | CHAMPIONS",
-        "estado": "rojo",
-        "cuota": 5.49
-      },
-      {
-        "id": "2026-11-03-pick-seguro",
-        "titulo": "🔒 PICK SEGURO DEL DÍA 🔒",
-        "estado": "verde",
-        "cuota": 1.67
-      },
-      {
-        "id": "2026-11-03-escalera",
-        "titulo": "🪜 RETO ESCALERA · DÍA 1/7 · x1,81 🍀",
-        "estado": "rojo",
-        "cuota": 1.81
-      },
-      {
-        "id": "2026-11-03-lista-europa-1",
-        "titulo": "🏆⚽ CHAMPIONS · 12 PICKS PARA HOY 🍀 (1/3)",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-03-combi-partido-1635627",
-        "titulo": "✅ COMBI LOCAS | CHAMPIONS",
-        "estado": "rojo",
-        "cuota": 11.0
-      },
-      {
-        "id": "2026-11-03-combi-tres",
-        "titulo": "🔥⚽ COMBILOCAS — ¡COMBI DEL MARTES x2,88! 🍀",
-        "estado": "rojo",
-        "cuota": 2.88
-      },
-      {
-        "id": "2026-11-03-combi-multi",
-        "titulo": "🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x23,21! 🍀",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-03-lista-europa-2",
-        "titulo": "🏆⚽ CHAMPIONS · 13 PICKS PARA HOY 🍀 (2/3)",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-03-combi-tres-bis",
-        "titulo": "🔥⚽ COMBILOCAS — ¡COMBI DEL MARTES x2,54! 🍀",
-        "estado": "verde",
-        "cuota": 2.54
-      },
-      {
-        "id": "2026-11-03-combi-multi-bis",
-        "titulo": "🔥⚽ COMBILOCAS — ¡COMBI DE 7 PARTIDOS x20,28! 🍀",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-03-combi-loca",
-        "titulo": "🤪🔥 COMBILOCAS — ¡LA LOCA DEL MARTES x5,99! 🤪",
-        "estado": "rojo",
-        "cuota": 5.99
-      },
-      {
-        "id": "2026-11-03-lista-europa-3",
-        "titulo": "🏆⚽ CHAMPIONS · 8 PICKS PARA HOY 🍀 (3/3)",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-03-estrella-1635627",
-        "titulo": "⭐ BARCELONA 🆚 ASTON VILLA ⭐",
-        "estado": "rojo",
-        "cuota": 4.06
-      },
-      {
-        "id": "2026-11-03-estrella-1635622",
-        "titulo": "⭐ ATLETICO MADRID 🆚 BAYERN MÜNCHEN ⭐",
-        "estado": "rojo",
-        "cuota": 5.94
-      },
-      {
-        "id": "2026-11-03-combi-partido-1635695",
-        "titulo": "✅ COMBI LOCAS | CHAMPIONS",
-        "estado": "rojo",
-        "cuota": 4.24
-      },
-      {
-        "id": "2026-11-03-combi-partido-1635746",
-        "titulo": "✅ COMBI LOCAS | CHAMPIONS",
-        "estado": "rojo",
-        "cuota": 3.97
-      },
-      {
-        "id": "2026-11-03-combi-partido-1635622-bis",
-        "titulo": "✅ COMBI LOCAS | CHAMPIONS",
-        "estado": "rojo",
-        "cuota": 3.31
-      },
-      {
-        "id": "2026-11-03-combi-partido-1635677",
-        "titulo": "✅ COMBI LOCAS | CHAMPIONS",
-        "estado": "rojo",
-        "cuota": 4.41
-      }
-    ],
-    "picks": {
-      "verde": 44,
-      "rojo": 22,
-      "total": 71
-    },
-    "texto": "📊 BALANCE DEL MARTES: 2 DE 18 EN VERDE 📊\n\n❌ ✅ COMBI LOCAS | CHAMPIONS · 5,49\n✅ 🔒 PICK SEGURO DEL DÍA 🔒 · 1,67\n❌ 🪜 RETO ESCALERA · DÍA 1/7 · x1,81 🍀 · 1,81\n❌ 🏆⚽ CHAMPIONS · 12 PICKS PARA HOY 🍀 (1/3)\n❌ ✅ COMBI LOCAS | CHAMPIONS · 11,00\n❌ 🔥⚽ COMBILOCAS — ¡COMBI DEL MARTES x2,88! 🍀 · 2,88\n❌ 🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x23,21! 🍀\n❌ 🏆⚽ CHAMPIONS · 12 PICKS PARA HOY 🍀 (2/3)\n✅ 🔥⚽ COMBILOCAS — ¡COMBI DEL MARTES x2,54! 🍀 · 2,54\n❌ 🔥⚽ COMBILOCAS — ¡COMBI DE 7 PARTIDOS x20,28! 🍀\n❌ 🤪🔥 COMBILOCAS — ¡LA LOCA DEL MARTES x5,99! 🤪 · 5,99\n❌ 🏆⚽ CHAMPIONS · 8 PICKS PARA HOY 🍀 (3/3)\n❌ ⭐ BARCELONA 🆚 ASTON VILLA ⭐ · 4,06\n❌ ⭐ ATLETICO MADRID 🆚 BAYERN MÜNCHEN ⭐ · 5,94\n❌ ✅ COMBI LOCAS | CHAMPIONS · 4,24\n❌ ✅ COMBI LOCAS | CHAMPIONS · 3,97\n❌ ✅ COMBI LOCAS | CHAMPIONS · 3,31\n❌ ✅ COMBI LOCAS | CHAMPIONS · 4,41\n\n✅ 2 acertadas · ❌ 16 falladas · ⏳ 0 sin resolver"
-  },
   "2026-11-04": {
     "dia": "2026-11-04",
     "total": 15,
@@ -4672,5 +4544,31 @@
       "total": 77
     },
     "texto": "📊 BALANCE DEL MIÉRCOLES: 3 DE 25 EN VERDE 📊\n\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🧨 LA CENTENARIA x50,74 🧨 · 50,74\n❌ ⚽ AMBOS MARCAN HOY ⚽\n✅ ⚔️ EL DUELO DE TIROS ⚔️ · 2,47\n❌ 🧨 LA DE x18,68 🧨 · 18,68\n❌ 🕘 TODO A LAS 20:30 🕘 · 5,34\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 16,95\n❌ 🤑💸 LA LOCURA DE x291 🤑💸\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 💶 RETO: DE 1€ A 915€ 💶\n❌ 🎯 COMBI DE TIROS · BARCELONA vs ATLETICO MADRID 🎯 · 5,35\n❌ Real Sociedad marca · 1,36\n✅ 🪜 Reto escalera · Día 2/7\n❌ 🤑💸 COMBI POR 67,59 🤑💸 · 67,59\n❌ ⏳ TODO A LAS 20:30 ⏳ · 3,41\n❌ 🧨 COMBI x36,74 🧨 · 36,74\n❌ David Hancko: 1+ remate · 1,67\n⏳ Goncalo Guedes: 2+ remates · 1,40 · pendiente\n❌ 🤪 LA LOCURA DE x227 🤪\n❔ Ruben Dias: comete 1+ falta · 1,44 · faltan datos\n❌ 🤑💸 COMBI x466 🤑💸\n❌ Mallorca gana alguna de las dos partes · 1,44\n❌ 🚨 COMBI ASTON VILLA – EVERTON 🚨 · 4,30\n❌ Cole Palmer: comete 1+ falta · 1,80\n❌ El partido de la noche, con un jugador en el foco 🎯 · 1,67\n✅ Hoy hay partidazo: Newcastle 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n❌ Hoy hay partidazo: Barcelona 🆚 Atletico Madrid 🇪🇸⭐\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,34 · pendiente\n⏳ 🎯 COMBI DE TIROS · TOTTENHAM vs FULHAM 🎯 · 3,18 · pendiente\n\n✅ 3 acertadas · ❌ 22 falladas · ⏳ 4 sin resolver"
+  },
+  "2026-12-03": {
+    "dia": "2026-12-03",
+    "total": 1,
+    "cuentas": {
+      "verde": 0,
+      "rojo": 0,
+      "pendiente": 1,
+      "sin_datos": 0,
+      "no_jugo": 0,
+      "sin_resolver": 1
+    },
+    "combis": [
+      {
+        "id": "2026-12-03-loca-th-0030-duelo",
+        "titulo": "🤺 EL DUELO DE TIROS 🤺",
+        "estado": "pendiente",
+        "cuota": 2.34
+      }
+    ],
+    "picks": {
+      "verde": 0,
+      "rojo": 0,
+      "total": 2
+    },
+    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,34 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
   }
 }
