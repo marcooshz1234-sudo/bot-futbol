@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-01",
  "vistos": {
-  "cuotamov-2026-11-29-loca-th-1300-escudos-1557477|Home Player Shots|Noni Madueke - 2": "2026-11-29T05:50",
-  "cuotamov-2026-11-29-loca-th-1520-duelo-1557477|Home Player Shots|Noni Madueke - 2": "2026-11-29T05:50",
   "prensa-1570464-a2debdcb": "2026-11-29T06:42",
   "repe-2026-11-29-1557480|Total - Home|Over 0.5": "2026-11-29T08:45",
   "regla-orden-2026-11-29-escalera": "2026-11-29T08:45",
@@ -150,8 +148,8 @@
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x50, loca-th-1700-escudos)"
   },
   {
-   "clave": "repe-2026-12-02-1557493|Total - Away|Over 0.5",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0300-x50)"
+   "clave": "repe-2026-12-02-1557495|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x50, estrella-1557495)"
   },
   {
    "clave": "repe-2026-12-02-1557492|Double Chance|Home/Draw",
@@ -162,48 +160,48 @@
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-1100-x100)"
   },
   {
-   "clave": "repe-2026-12-02-1557495|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x50, estrella-1557495)"
-  },
-  {
-   "clave": "repe-2026-12-02-1557494|Both Teams Score|Yes",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-lista-ambos, loca-th-0100-lista-ambos, loca-th-1100-x100)"
+   "clave": "repe-2026-12-02-1557493|Total - Away|Over 0.5",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0030-x100, loca-th-0300-x50)"
   },
   {
    "clave": "repe-2026-12-02-1557492|Both Teams Score|Yes",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-lista-ambos, loca-th-0030-x100, loca-th-0100-lista-ambos)"
   },
   {
-   "clave": "repe-2026-12-02-1570555|Anytime Goal Scorer|Raphinha",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0030-x100, loca-th-0300-x50)"
-  },
-  {
-   "clave": "repe-2026-12-02-1557494|Player Fouls Committed|Abduqodir Khusanov - 1",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-noche-2300-hora, loca-th-0300-x50)"
-  },
-  {
-   "clave": "repe-2026-12-02-1557489|Double Chance|Home/Draw",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0030-x100, loca-th-0500-tapados)"
-  },
-  {
-   "clave": "repe-2026-12-02-1557493|Both Teams Score|Yes",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0600-x500, loca-th-1100-x100)"
+   "clave": "repe-2026-12-02-1557494|Both Teams Score|Yes",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-lista-ambos, loca-th-0100-lista-ambos, loca-th-1100-x100)"
   },
   {
    "clave": "repe-2026-12-02-1557494|Anytime Goal Scorer|Erling Haaland",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0300-x50, loca-th-1100-x100)"
   },
   {
-   "clave": "repe-2026-12-02-1557490|Player Fouls Committed|Morgan Rogers - 1",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-hora, loca-th-0400-hora, loca-th-1130-hora)"
+   "clave": "repe-2026-12-02-1557494|Player Fouls Committed|Abduqodir Khusanov - 1",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-noche-2300-hora, loca-th-0300-x50)"
+  },
+  {
+   "clave": "repe-2026-12-02-1557493|Both Teams Score|Yes",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0600-x500, loca-th-1100-x100)"
+  },
+  {
+   "clave": "repe-2026-12-02-1557489|Double Chance|Home/Draw",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0030-x100, loca-th-0500-tapados)"
+  },
+  {
+   "clave": "repe-2026-12-02-1570555|Anytime Goal Scorer|Raphinha",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x50, loca-th-0030-x100, loca-th-0300-x50)"
+  },
+  {
+   "clave": "repe-2026-12-02-1557492|Home Player Shots|Mohamed Belloumi - 2",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-hora, loca-th-0200-duelo, loca-th-1630-escudos)"
   },
   {
    "clave": "repe-2026-12-02-1557493|Home Player Shots|Alexis Mac Allister - 2",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-hora, loca-th-0400-hora, loca-th-1130-hora)"
   },
   {
-   "clave": "repe-2026-12-02-1557492|Home Player Shots|Mohamed Belloumi - 2",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-hora, loca-th-0200-duelo, loca-th-1630-escudos)"
+   "clave": "repe-2026-12-02-1557490|Player Fouls Committed|Morgan Rogers - 1",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-hora, loca-th-0400-hora, loca-th-1130-hora)"
   },
   {
    "clave": "repe-2026-12-02-1557495|Home Player Shots|Dan Burn - 1",
@@ -222,16 +220,16 @@
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-0600-x500, loca-th-1400-x500)"
   },
   {
+   "clave": "repe-2026-12-02-1570555|Home Player Shots|Lamine Yamal - 5",
+   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0900-tiros, loca-th-1930-tiros)"
+  },
+  {
    "clave": "repe-2026-12-02-1570555|Anytime Goal Scorer|Lamine Yamal",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0800-reto, loca-th-1200-x50)"
   },
   {
    "clave": "repe-2026-12-02-1557489|To Win Either Half|Home",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0800-reto, loca-th-1400-x500)"
-  },
-  {
-   "clave": "repe-2026-12-02-1570555|Home Player Shots|Lamine Yamal - 5",
-   "t": "🔁 02/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0900-tiros, loca-th-1930-tiros)"
   },
   {
    "clave": "repe-2026-12-02-1557487|To Win Either Half|Away",
@@ -266,7 +264,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-02T05:43",
+ "revisado": "2026-12-02T05:53",
  "historial": [
   {
    "hora": "2026-12-02T05:22",
