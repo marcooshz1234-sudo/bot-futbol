@@ -4210,5 +4210,17 @@
       "threads": "ya-publicado",
       "instagram": "ya-publicado"
     }
+  },
+  {
+    "id": "2026-12-02-rojo-auto-2026-12-02-pick-seguro",
+    "fecha": "2026-12-02T21:12",
+    "texto": "Hoy no ha podido ser ❌\n\n❌ Real Sociedad marca (Real Sociedad – Real Madrid 0–4)\n\nAquí se marcan también los fallos. Mañana volvemos con todo 💪",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "rojo",
+    "rojo_de": "2026-12-02-pick-seguro",
+    "requiere_ok": true,
+    "sin_instagram": true
   }
 ]
