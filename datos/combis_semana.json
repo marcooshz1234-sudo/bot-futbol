@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-03",
- "generado": "2026-12-03T12:10+01:00",
+ "generado": "2026-12-03T12:42+01:00",
  "rango": [
   "2026-12-03",
   "2026-12-06"
@@ -721,18 +721,6 @@
    "logo": "https://media.api-sports.io/football/teams/47.png",
    "patas": [
     {
-     "sel": "1557496|Home Player Shots|Jan Paul van Hecke - 1",
-     "texto": "Jan Paul van Hecke: 1+ remate",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (2-1-1-2-1-0)",
-     "nota": 0.9240000000000002,
-     "equipo": "Tottenham",
-     "lado": "L",
-     "partido": "Tottenham–Fulham",
-     "hora": "2026-12-03T21:00"
-    },
-    {
      "sel": "1557496|Player Fouls Committed|Pedro Porro - 1",
      "texto": "Pedro Porro: comete 1+ falta",
      "cuota": 1.53,
@@ -743,9 +731,21 @@
      "lado": "L",
      "partido": "Tottenham–Fulham",
      "hora": "2026-12-03T21:00"
+    },
+    {
+     "sel": "1557496|Player Fouls Committed|Jan Paul van Hecke - 1",
+     "texto": "Jan Paul van Hecke: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,33 por 90' (1-2-1-2-0-2)",
+     "nota": 0.9000000000000001,
+     "equipo": "Tottenham",
+     "lado": "L",
+     "partido": "Tottenham–Fulham",
+     "hora": "2026-12-03T21:00"
     }
    ],
-   "cuota": 2.48
+   "cuota": 2.29
   },
   {
    "equipo": "Fulham",
