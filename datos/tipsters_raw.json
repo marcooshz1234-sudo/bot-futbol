@@ -1304,21 +1304,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47556",
-   "fecha": "2026-11-27T17:09",
-   "texto": "💤… ¡ÚLTIMAS 4 PLAZAS!: https://tipsterperez.tipsterpage.com/wWmYyB6Z",
-   "foto": false,
-   "visto": "2026-11-27T17:13"
-  },
-  {
-   "id": "-1001468963672/47555",
-   "fecha": "2026-11-27T17:09",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-27T17:13",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47555.jpg"
-  },
-  {
    "id": "-1001468963672/47557",
    "fecha": "2026-11-27T17:31",
    "texto": "🔒 PLAZAS CERRADAS \n🍀 Resultados al finalizar.",
@@ -2781,6 +2766,21 @@
    "foto": true,
    "visto": "2026-12-03T17:39",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47763.jpg"
+  },
+  {
+   "id": "-1001468963672/47766",
+   "fecha": "2026-12-03T19:23",
+   "texto": "✅ Sevilla ganará una de las mitades \nPendiente Málaga",
+   "foto": false,
+   "visto": "2026-12-03T19:24"
+  },
+  {
+   "id": "-1001468963672/47765",
+   "fecha": "2026-12-03T19:23",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-03T19:24",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47765.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -22108,14 +22108,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196682",
-   "fecha": "2026-11-29T01:15",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T01:23",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196682.jpg"
-  },
-  {
    "id": "-1001233274610/196683",
    "fecha": "2026-11-29T01:16",
    "texto": "Tambien os recomiendo esta locura ☝️",
@@ -23590,6 +23582,14 @@
    "texto": "¡VAMOS CON OTRO STAKAZO GRATIS! 🏆\n\n🎯🌏 Dardos - Modus Super Series:\n\n💶 Johnny Haines hace Mas 180s",
    "foto": false,
    "visto": "2026-12-03T16:04"
+  },
+  {
+   "id": "-1001233274610/196886",
+   "fecha": "2026-12-03T19:16",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-03T19:24",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196886.jpg"
   }
  ],
  "Pick Maestro": [
