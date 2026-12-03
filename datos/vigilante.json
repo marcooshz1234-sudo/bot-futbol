@@ -108,12 +108,17 @@
   "prensa-1651683-4e860b53": "2026-12-03T08:25",
   "prensa-1651670-bce56935": "2026-12-03T08:25",
   "redes-2026-12-03-combi-multi-threads-instagram": "2026-12-03T14:57",
-  "prensa-1552844-df6332d8": "2026-12-03T15:58"
+  "prensa-1552844-df6332d8": "2026-12-03T15:58",
+  "redes-2026-12-03-combi-loca-instagram": "2026-12-03T16:26"
  },
  "abiertos": [
   {
    "clave": "redes-2026-12-03-combi-multi-threads-instagram",
    "t": "⏰ No ha salido en threads ni instagram (14:30): 🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x28,03! 🍀"
+  },
+  {
+   "clave": "redes-2026-12-03-combi-loca-instagram",
+   "t": "⏰ No ha salido en instagram (16:00): Y para los valientes, la loca del jueves 🤪🔥 · error: 403: Application request limit reached"
   },
   {
    "clave": "repe-2026-12-03-1557496|Home Player Shots|Mohammed Kudus - 2",
@@ -128,8 +133,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-03T16:15",
+ "revisado": "2026-12-03T16:26",
  "historial": [
+  {
+   "hora": "2026-12-03T16:26",
+   "t": "⏰ No ha salido en instagram (16:00): Y para los valientes, la loca del jueves 🤪🔥 · error: 403: Application request limit reached",
+   "k": "redes-2026-12-03-combi-loca-instagram"
+  },
   {
    "hora": "2026-12-03T15:58",
    "t": "📰 Toulouse–Paris Saint Germain: «El centrocampista del PSG Fabián Ruiz sufre una lesión en el muslo antes del duelo ante el Toulouse» (Tribuna.com) · tenemos 4 post(s) de este partido: ganadores-resto, combi-tres, pick-seguro-5, estrella-1552844",
@@ -424,11 +434,6 @@
    "hora": "2026-12-01T20:05",
    "t": "🔁 02/12: el mismo pronóstico en 3 posts (pick-seguro-4, loca-th-noche-2200-duelo, loca-th-noche-2330-escudos)",
    "k": "repe-2026-12-02-1570561|Home Player Shots|Goncalo Guedes - 2"
-  },
-  {
-   "hora": "2026-12-01T17:23",
-   "t": "📰 Bournemouth–Brighton: «Luka Vušković: regreso al Brighton tras lesión de tobillo» (KarloBag.eu) · tenemos 2 post(s) de este partido: ganadores-premier, pick-seguro-5",
-   "k": "prensa-1557488-3543d0db"
   }
  ]
 }
