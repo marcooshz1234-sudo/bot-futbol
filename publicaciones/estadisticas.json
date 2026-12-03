@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03 21:21",
+ "actualizado": "2026-12-03 21:32",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4449,
-   "hoy": 1,
+   "seguidores": 4450,
+   "hoy": 2,
    "serie": [
     4294,
     4319,
@@ -24,7 +24,7 @@
     4430,
     4440,
     4448,
-    4449
+    4450
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5082,
- "total_hoy": 3,
+ "total": 5083,
+ "total_hoy": 4,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "21:30",
+  "hora": "22:00",
   "dia": "2026-12-03",
-  "titulo": "El duelo de tiros"
+  "titulo": "La de x40,90"
  },
  "ayer": {
   "aciertos": 2,
@@ -318,7 +318,7 @@
   },
   "2026-12-03": {
    "instagram": 59,
-   "threads": 4449,
+   "threads": 4450,
    "facebook": 1,
    "telegram": 573
   }

@@ -22863,7 +22863,7 @@
       1.73,
       1.57,
       1.67,
-      1.67,
+      1.7,
       2.38,
       1.83,
       2.1
@@ -22877,7 +22877,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-03T21:31"
   },
   {
     "id": "2026-12-04-loca-th-noche-2330-x50",
