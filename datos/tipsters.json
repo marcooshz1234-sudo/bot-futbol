@@ -6933,5 +6933,164 @@
    "Derbi londinense con mucho contacto en el centro del campo, lo que favorece las faltas de los mediocentros"
   ],
   "argumento_propio": true
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/47737",
+  "local": "CD Coria",
+  "visitante": "Malaga",
+  "texto": "Málaga se clasifica",
+  "mercado": "To Qualify",
+  "opcion": "Malaga",
+  "cuota": 1.5,
+  "combinada": "-1001468963672/47737",
+  "argumento": [
+   "Málaga, de categoría superior, ante un equipo modesto en Copa a partido único",
+   "La diferencia de plantilla pesa aunque haga falta prórroga o penaltis"
+  ],
+  "dia": "2026-12-03",
+  "hora": "21:00",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TRADER FOOTBALL",
+  "fuente": "-1001550157115/101620",
+  "local": "Amorebieta",
+  "visitante": "Osasuna",
+  "texto": "Más de 2.5 goles",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": 1.65,
+  "argumento": [
+   "Osasuna de Primera ante un rival de categoría inferior: puede golear",
+   "En Copa el modesto sale a por el partido en casa y deja espacios atrás"
+  ],
+  "dia": "2026-12-03",
+  "hora": "21:00",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "STAKE REAL",
+  "fuente": "-1001938149766/13272",
+  "local": "Juventus",
+  "visitante": "Sassuolo",
+  "texto": "Ambos equipos reciben tarjeta",
+  "mercado": "Both Teams Cards",
+  "opcion": "Yes",
+  "cuota": 1.66,
+  "argumento": [
+   "Eliminatoria de Coppa Italia: partido con tensión y faltas tácticas",
+   "Sassuolo tendrá que defender mucho tiempo y la Juve presiona arriba"
+  ],
+  "dia": "2026-12-03",
+  "hora": "21:00",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5314",
+  "local": "Real Jaén",
+  "visitante": "Valencia",
+  "texto": "Valencia gana por 2+ goles",
+  "mercado": "Handicap",
+  "opcion": "Valencia -1.5",
+  "cuota": 1.72,
+  "combinada": "-1002538677212/5314",
+  "argumento": [
+   "Valencia, de Primera, frente a un equipo de categorías bajas",
+   "Si marca pronto el Jaén se abre y puede caer el segundo"
+  ],
+  "dia": "2026-12-03",
+  "hora": "21:00",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5314",
+  "local": "Amorebieta",
+  "visitante": "Osasuna",
+  "texto": "Amorebieta marca",
+  "mercado": "Home Team Goals",
+  "opcion": "Over 0.5",
+  "cuota": 1.57,
+  "combinada": "-1002538677212/5314",
+  "argumento": [
+   "En casa y ante su público, el modesto suele buscar el gol en Copa",
+   "Osasuna puede rotar y conceder alguna ocasión"
+  ],
+  "dia": "2026-12-03",
+  "hora": "21:00",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5314",
+  "local": "CD Coria",
+  "visitante": "Malaga",
+  "texto": "Coria marca",
+  "mercado": "Home Team Goals",
+  "opcion": "Over 0.5",
+  "cuota": 1.4,
+  "combinada": "-1002538677212/5314",
+  "argumento": [
+   "El Coria juega en casa un partido histórico y saldrá a por todas",
+   "Málaga no es un equipo que cierre bien los partidos fuera"
+  ],
+  "dia": "2026-12-03",
+  "hora": "21:00",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5314",
+  "local": "Zaragoza",
+  "visitante": "Burgos",
+  "texto": "Zaragoza se clasifica",
+  "mercado": "To Qualify",
+  "opcion": "Zaragoza",
+  "cuota": 1.66,
+  "combinada": "-1002538677212/5314",
+  "argumento": [
+   "Juega en casa y con prórroga y penaltis como red",
+   "Partido igualado entre equipos de Segunda: el factor campo inclina la balanza"
+  ],
+  "dia": "2026-12-03",
+  "hora": "21:00",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "Pick Maestro",
+  "fuente": "-1003556259193/266",
+  "local": "Real Jaén",
+  "visitante": "Valencia",
+  "texto": "Más de 2.5 goles",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": 1.66,
+  "combinada": "-1003556259193/266",
+  "argumento": [
+   "Diferencia de categoría grande: el Valencia puede marcar varios",
+   "El Jaén en casa también buscará su gol, lo que abre el partido"
+  ],
+  "dia": "2026-12-03",
+  "hora": "21:00",
+  "argumento_propio": true
+ },
+ {
+  "tipster": "ICARDI PICKS",
+  "fuente": "-1002192352571/5498",
+  "local": "Juventus",
+  "visitante": "Sassuolo",
+  "texto": "Jay Idzes más de 0.5 faltas",
+  "mercado": "Player Fouls",
+  "opcion": "Jay Idzes Over 0.5",
+  "cuota": 1.57,
+  "argumento": [
+   "Idzes es central titular y le tocará frenar a los atacantes de la Juve todo el partido",
+   "Ha cometido al menos una falta en todos sus partidos esta temporada"
+  ],
+  "dia": "2026-12-03",
+  "hora": "21:00",
+  "argumento_propio": true
  }
 ]

@@ -4411,5 +4411,50 @@
     "rojo_de": "2026-12-02-pick-seguro-6",
     "requiere_ok": true,
     "sin_instagram": true
+  },
+  {
+    "id": "2026-12-03-pick-tip-1",
+    "fecha": "2026-12-03T18:43",
+    "texto": "Este nos encanta para hoy 🔥\n\n🍀 Málaga se clasifica @1,50\n\n⚽ CD Coria – Malaga · hoy 21:00\n\n👨‍💻 Málaga, de categoría superior, ante un equipo modesto en Copa a partido único\n👨‍💻 La diferencia de plantilla pesa aunque haga falta prórroga o penaltis",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-03-combi-tip-1",
+    "fecha": "2026-12-03T18:43",
+    "texto": "Combinada que nos gusta mucho familia 🔥\n📈 De las que hemos estudiado bien\n\n🍀 Valencia gana por 2+ goles @1,72\n🍀 Amorebieta marca @1,57\n🍀 Coria marca @1,40\n🍀 Zaragoza se clasifica @1,66\n\n📈 Cuota @6,28",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-03-pick-tip-2",
+    "fecha": "2026-12-03T18:43",
+    "texto": "Vamos con otro pick, familia 👇\n\n🍀 Más de 2.5 goles @1,66\n\n⚽ Real Jaén – Valencia · hoy 21:00\n\n👨‍💻 Diferencia de categoría grande: el Valencia puede marcar varios\n👨‍💻 El Jaén en casa también buscará su gol, lo que abre el partido",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   }
 ]
