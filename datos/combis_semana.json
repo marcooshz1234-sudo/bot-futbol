@@ -1,79 +1,11 @@
 {
  "dia": "2026-12-03",
- "generado": "2026-12-03T16:18+01:00",
+ "generado": "2026-12-03T16:49+01:00",
  "rango": [
   "2026-12-03",
   "2026-12-06"
  ],
  "combis": [
-  {
-   "liga": "Copa del Rey",
-   "patas": [
-    {
-     "sel": "1651661|Total - Home|Over 0.5",
-     "texto": "Atlético Paso marca",
-     "cuota": 1.73,
-     "p": 0.953,
-     "dato": "marca 3,0 por partido y el rival encaja 1,8",
-     "nota": 1.2322639888110563,
-     "partido": "Atlético Paso–Sevilla",
-     "hora": "2026-12-03T19:00",
-     "logo_l": "https://media.api-sports.io/football/teams/9791.png",
-     "logo_v": "https://media.api-sports.io/football/teams/536.png"
-    },
-    {
-     "sel": "1651676|Total - Home|Over 0.5",
-     "texto": "Real Ávila marca",
-     "cuota": 1.73,
-     "p": 0.799,
-     "dato": "marca 0,0 por partido y el rival encaja 1,8",
-     "nota": 0.9436461610886344,
-     "partido": "Real Ávila–Getafe",
-     "hora": "2026-12-03T19:00",
-     "logo_l": "https://media.api-sports.io/football/teams/9736.png",
-     "logo_v": "https://media.api-sports.io/football/teams/546.png"
-    },
-    {
-     "sel": "1651658|Total - Home|Over 0.5",
-     "texto": "Amorebieta marca",
-     "cuota": 1.62,
-     "p": 0.857,
-     "dato": "marca 0,0 por partido y el rival encaja 2,5",
-     "nota": 1.026713158841528,
-     "partido": "Amorebieta–Osasuna",
-     "hora": "2026-12-03T21:00",
-     "logo_l": "https://media.api-sports.io/football/teams/9380.png",
-     "logo_v": "https://media.api-sports.io/football/teams/727.png"
-    },
-    {
-     "sel": "1651662|Total - Home|Over 0.5",
-     "texto": "CD Coria marca",
-     "cuota": 1.4,
-     "p": 0.764,
-     "dato": "marca 0,0 por partido y el rival encaja 1,5",
-     "nota": 0.7784884301701374,
-     "partido": "CD Coria–Malaga",
-     "hora": "2026-12-03T21:00",
-     "logo_l": "https://media.api-sports.io/football/teams/9827.png",
-     "logo_v": "https://media.api-sports.io/football/teams/535.png"
-    },
-    {
-     "sel": "1651683|Double Chance|Home/Draw",
-     "texto": "Zaragoza o empate",
-     "cuota": 1.4,
-     "p": 0.731,
-     "dato": "Zaragoza:  en sus últimos 5",
-     "nota": 0.7229417016959414,
-     "partido": "Zaragoza–Burgos",
-     "hora": "2026-12-03T21:00",
-     "logo_l": "https://media.api-sports.io/football/teams/732.png",
-     "logo_v": "https://media.api-sports.io/football/teams/9580.png"
-    }
-   ],
-   "cuota": 9.5,
-   "media": 0.9408106881214595,
-   "dia": "2026-12-03"
-  },
   {
    "liga": "Premier League",
    "patas": [
@@ -2313,23 +2245,10 @@
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/9827.png",
      "logo_v": "https://media.api-sports.io/football/teams/535.png"
-    },
-    {
-     "sel": "1651683|Double Chance|Home/Draw",
-     "texto": "Zaragoza o empate",
-     "cuota": 1.4,
-     "p": 0.731,
-     "dato": "Zaragoza:  en sus últimos 5",
-     "nota": 0.7229417016959414,
-     "partido": "Zaragoza–Burgos",
-     "hora": "2026-12-03T21:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/732.png",
-     "logo_v": "https://media.api-sports.io/football/teams/9580.png"
     }
    ],
-   "cuota": 19.96,
-   "prob": 0.257
+   "cuota": 14.25,
+   "prob": 0.351
   },
   {
    "clave": "todo-2026-12-03-2",
@@ -2418,23 +2337,10 @@
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/9827.png",
      "logo_v": "https://media.api-sports.io/football/teams/535.png"
-    },
-    {
-     "sel": "1651683|Double Chance|Home/Draw",
-     "texto": "Zaragoza o empate",
-     "cuota": 1.4,
-     "p": 0.731,
-     "dato": "Zaragoza:  en sus últimos 5",
-     "nota": 0.7229417016959414,
-     "partido": "Zaragoza–Burgos",
-     "hora": "2026-12-03T21:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/732.png",
-     "logo_v": "https://media.api-sports.io/football/teams/9580.png"
     }
    ],
-   "cuota": 22.85,
-   "prob": 0.191
+   "cuota": 16.32,
+   "prob": 0.261
   },
   {
    "clave": "todo-2026-12-03-3",
@@ -2495,19 +2401,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/535.png"
     },
     {
-     "sel": "1651683|Double Chance|Home/Draw",
-     "texto": "Zaragoza o empate",
-     "cuota": 1.4,
-     "p": 0.731,
-     "dato": "Zaragoza:  en sus últimos 5",
-     "nota": 0.7229417016959414,
-     "partido": "Zaragoza–Burgos",
-     "hora": "2026-12-03T21:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/732.png",
-     "logo_v": "https://media.api-sports.io/football/teams/9580.png"
-    },
-    {
      "sel": "1638134|Home Team Total Cards|Over 0.5",
      "texto": "Juventus ve más de 0,5 tarjetas",
      "cuota": 1.44,
@@ -2535,8 +2428,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/36.png"
     }
    ],
-   "cuota": 20.5,
-   "prob": 0.146
+   "cuota": 14.64,
+   "prob": 0.2
   },
   {
    "clave": "todo-2026-12-05",
