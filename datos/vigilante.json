@@ -118,7 +118,7 @@
   },
   {
    "clave": "redes-2026-12-03-combi-loca-instagram",
-   "t": "⏰ No ha salido en instagram (16:00): Y para los valientes, la loca del jueves 🤪🔥 · error: 403: Application request limit reached"
+   "t": "⏰ No ha salido en instagram (16:00): Y para los valientes, la loca del jueves 🤪🔥 · error: caducado: no salió a tiempo"
   },
   {
    "clave": "repe-2026-12-03-1557496|Away Player Shots|Joshua King - 2",
@@ -133,7 +133,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-03T16:37",
+ "revisado": "2026-12-03T16:46",
  "historial": [
   {
    "hora": "2026-12-03T16:26",
