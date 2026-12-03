@@ -1,4 +1,3 @@
-2026-10-28 14:01:52 botón gifv|n|verde|26tOWWypWdxIQCces → ERROR RuntimeError('Telegram 400: Bad Request: query is too old and response timeout expired or query ID is invalid') | '"callback_query_id": q["id"]})\n  File "/home/runner/work/bot-futbol/bot-futbol/publicar_telegram.py", line 69, in api\n    raise RuntimeError(f"Telegram {e.code}: {resp.get(\'description\')}")\nRuntimeError: Telegram 400: Bad Request: query is too old and response timeout expired or query ID is invalid\n'
 2026-10-28 14:02:19 botón gifv|n|verde|26tOWWypWdxIQCces → ok
 2026-10-28 14:04:05 arranca el bot del móvil
 2026-10-28 14:08:35 texto /gifs → ok
@@ -299,3 +298,4 @@
 2026-11-30 19:13:51 arranca el bot del móvil
 2026-12-01 14:59:28 arranca el bot del móvil
 2026-12-02 15:51:24 arranca el bot del móvil
+2026-12-03 20:17:12 arranca el bot del móvil
