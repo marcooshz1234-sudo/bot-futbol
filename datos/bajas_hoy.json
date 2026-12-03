@@ -18371,9 +18371,191 @@
     "motivo": "Knee Injury"
    }
   ],
-  "1608398": []
+  "1608398": [],
+  "1563307": [
+   {
+    "equipo": 62,
+    "jugador": "M. Doherty",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 62,
+    "jugador": "R. One",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 62,
+    "jugador": "S. Peck",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 62,
+    "jugador": "J. Rothwell",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 62,
+    "jugador": "F. Seriki",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 48,
+    "jugador": "J. Bowen",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 48,
+    "jugador": "K. Lamadrid",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 48,
+    "jugador": "K. Walker-Peters",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 48,
+    "jugador": "A. Areola",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury"
+   }
+  ],
+  "1550218": [
+   {
+    "equipo": 500,
+    "jugador": "L. De Silvestri",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 500,
+    "jugador": "O. El Azzouzi",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 500,
+    "jugador": "J. Enem",
+    "tipo": "Missing Fixture",
+    "motivo": "Achilles Tendon Injury"
+   },
+   {
+    "equipo": 500,
+    "jugador": "E. Holm",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 497,
+    "jugador": "L. Pellegrini",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 497,
+    "jugador": "D. Rensch",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 497,
+    "jugador": "D. S. Vasquez Llach",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 497,
+    "jugador": "D. Malen",
+    "tipo": "Questionable",
+    "motivo": "Foot Injury"
+   }
+  ],
+  "1570473": [
+   {
+    "equipo": 542,
+    "jugador": "F. Garces",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 542,
+    "jugador": "H. Novoa Ramos",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 542,
+    "jugador": "C. Protesoni",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 542,
+    "jugador": "M. Rodriguez",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 540,
+    "jugador": "A. Calatrava",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 540,
+    "jugador": "K. Garcia",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 540,
+    "jugador": "U. Gonzalez",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   }
+  ],
+  "1552844": [
+   {
+    "equipo": 96,
+    "jugador": "R. Messali",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 96,
+    "jugador": "R. Nicolaisen",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 85,
+    "jugador": "D. Doue",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 85,
+    "jugador": "K. Kvaratskhelia",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 85,
+    "jugador": "A. Longoni",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   }
+  ]
  },
- "ultima": "2026-12-03T14:41:14.682180+01:00",
+ "ultima": "2026-12-03T15:12:40.616817+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
