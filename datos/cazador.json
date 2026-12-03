@@ -83,7 +83,7 @@
    "justa": 1.97,
    "ev": 0.016,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Juventus",
@@ -94,33 +94,22 @@
    "justa": 1.72,
    "ev": 0.006,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Real Jaén",
    "visitante": "Valencia",
    "inicio": "2026-12-03T21:00",
-   "texto": "Valencia marca 2 o más",
-   "cuota": 1.73,
-   "justa": 1.76,
-   "ev": -0.017,
+   "texto": "Real Jaén marca",
+   "cuota": 1.5,
+   "justa": 1.5,
+   "ev": -0.001,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Real Jaén",
-   "visitante": "Valencia",
-   "inicio": "2026-12-03T21:00",
-   "texto": "Ambos marcan en Real Jaén–Valencia",
-   "cuota": 1.75,
-   "justa": 1.78,
-   "ev": -0.019,
-   "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-03T18:29",
+  "hora": "2026-12-03T18:59",
   "revisadas": 0,
   "mejor": null
  },
