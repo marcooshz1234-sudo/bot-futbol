@@ -5775,10 +5775,11 @@
  "2026-12-03-combi-loca": {
   "redes": {
    "instagram_reel": null,
-   "threads": "18149370394569166"
+   "threads": "18149370394569166",
+   "threads_enlace": "18082991351391678"
   },
   "errores_redes": {
-   "instagram": "el vídeo no terminó de procesarse a tiempo"
+   "instagram": "403: Application request limit reached"
   }
  }
 }
