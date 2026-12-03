@@ -18276,9 +18276,35 @@
   "1576552": [],
   "1565322": [],
   "1551389": [],
-  "1551392": []
+  "1551392": [],
+  "1552250": [
+   {
+    "equipo": 427,
+    "jugador": "J. Seedorf",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 202,
+    "jugador": "T. Hernes",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 202,
+    "jugador": "R. Janse",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 202,
+    "jugador": "M. Jeng",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   }
+  ]
  },
- "ultima": "2026-12-03T13:38:35.151651+01:00",
+ "ultima": "2026-12-03T14:10:26.022424+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
