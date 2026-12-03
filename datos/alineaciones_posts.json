@@ -1,7 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-21-loca-th-0400-duelo|1557474|Home Player Shots|Enzo Fernandez - 2|R. Cherki",
-  "clave|2026-11-21-loca-th-0920-escudos|1557474|Anytime Goal Scorer|Erling Haaland|R. Cherki",
   "clave|2026-11-21-loca-th-0920-escudos|1557474|Home Player Shots|Erling Haaland - 4|R. Cherki",
   "clave|2026-11-21-loca-th-1000-escudos|1557470|Home Player Shots|Cole Palmer - 3|J. Henderson",
   "clave|2026-11-21-loca-th-1000-escudos|1557470|Home Player Shots|Emanuel Emegha - 3|J. Henderson",
@@ -486,6 +484,8 @@
   "clave|2026-12-02-pick-seguro-6|1651675|To Win Either Half|Away|Pablo Torre",
   "clave|2026-12-02-pick-seguro|1570561|Total - Home|Over 0.5|O. Óskarsson",
   "clave|2026-12-02-pick-tip-2|1570555|Match Winner|Home|Fermín",
+  "clave|2026-12-03-combi-multi|1651676|Match Winner|Away|E. Ünal",
+  "clave|2026-12-03-pick-seguro|1651676|Match Winner|Away|E. Ünal",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -3676,16 +3676,294 @@
    }
   },
   "1651676": {
-   "hora": "2026-12-03T18:29:54.391336+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-03T18:40:44.196037+01:00",
+   "xi": [
+    "Álvaro Cortés",
+    "Miguel de la Peña",
+    "Óscar de Frutos",
+    "Jesús del Amo",
+    "Carlos Luengo",
+    "Mamadou Sarr",
+    "Moha Ndiaye",
+    "Diego Gonzalez",
+    "Alejandro Muñiz García",
+    "Boubacar Diallo",
+    "Antonio Molina",
+    "Jiří Letáček",
+    "Kiko Femenía",
+    "Saba Sazonov",
+    "Jean Ives Valou",
+    "Davinchi",
+    "Ibrahima Danfakha Keita",
+    "Mady Macalou Soumano",
+    "Francho Serrano",
+    "Alberto Risco",
+    "Borja Mayoral",
+    "Ivan Azón"
+   ],
+   "banquillo": [
+    "Klāvs Lauva",
+    "Asier Grande",
+    "Fernando Díaz",
+    "Bless Aniekan",
+    "Safrai",
+    "Castri",
+    "Alejandro Millán Coutiño",
+    "Luis Ángel Forcen",
+    "Gahyeong Joo",
+    "Pape Aliou Mbaye",
+    "Diego Ferrer",
+    "Andrés García",
+    "Bafode Gassama",
+    "Sebastián Boselli",
+    "Abdel Abqar",
+    "Óscar López",
+    "Mario Martín",
+    "Ramón Terrats",
+    "Orel Mangala",
+    "Marcos Pachón",
+    "Martín Satriano"
+   ],
+   "equipos": {
+    "9736": [
+     {
+      "n": "Álvaro Cortés",
+      "pos": "G"
+     },
+     {
+      "n": "Miguel de la Peña",
+      "pos": "D"
+     },
+     {
+      "n": "Óscar de Frutos",
+      "pos": "D"
+     },
+     {
+      "n": "Jesús del Amo",
+      "pos": "D"
+     },
+     {
+      "n": "Carlos Luengo",
+      "pos": "D"
+     },
+     {
+      "n": "Mamadou Sarr",
+      "pos": "M"
+     },
+     {
+      "n": "Moha Ndiaye",
+      "pos": "M"
+     },
+     {
+      "n": "Diego Gonzalez",
+      "pos": "M"
+     },
+     {
+      "n": "Alejandro Muñiz García",
+      "pos": "M"
+     },
+     {
+      "n": "Boubacar Diallo",
+      "pos": "F"
+     },
+     {
+      "n": "Antonio Molina",
+      "pos": "F"
+     }
+    ],
+    "546": [
+     {
+      "n": "Jiří Letáček",
+      "pos": "G"
+     },
+     {
+      "n": "Kiko Femenía",
+      "pos": "D"
+     },
+     {
+      "n": "Saba Sazonov",
+      "pos": "D"
+     },
+     {
+      "n": "Jean Ives Valou",
+      "pos": "D"
+     },
+     {
+      "n": "Davinchi",
+      "pos": "D"
+     },
+     {
+      "n": "Ibrahima Danfakha Keita",
+      "pos": "M"
+     },
+     {
+      "n": "Mady Macalou Soumano",
+      "pos": "M"
+     },
+     {
+      "n": "Francho Serrano",
+      "pos": "M"
+     },
+     {
+      "n": "Alberto Risco",
+      "pos": "M"
+     },
+     {
+      "n": "Borja Mayoral",
+      "pos": "F"
+     },
+     {
+      "n": "Ivan Azón",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1651661": {
-   "hora": "2026-12-03T18:29:54.391336+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-03T18:40:44.196037+01:00",
+   "xi": [
+    "Eduardo Loscos",
+    "Matías Oscar Pezzolesi",
+    "Aridane Hernández",
+    "Izan Munoz",
+    "Matías Cedrés",
+    "Francisco Gómez Rodriguez",
+    "Enrique Castano",
+    "Nili Perdomo",
+    "Samuel Corral",
+    "Aythami Perera",
+    "Carlos León",
+    "Fran González",
+    "Adrián Pérez",
+    "Arouna Sangante",
+    "Iker Muñoz",
+    "Julio Díaz",
+    "Peque Fernández",
+    "Giorgi Kochorashvili",
+    "Manu Bueno",
+    "Chidera Ejuke",
+    "Robbie Ure",
+    "Isaac Romero"
+   ],
+   "banquillo": [
+    "Biel Escribano",
+    "Marc Vilaplana",
+    "Jorge Borao",
+    "Ángel López",
+    "Alejandro Ortolà Vázquez",
+    "Ale Martínez",
+    "Samuel Casais",
+    "Fran Rivera",
+    "Amai Felipe",
+    "Jesús Ogando",
+    "Ivan Villoslada",
+    "Odysseas Vlachodimos",
+    "Tamiou Kpebane",
+    "Kike Salas",
+    "Juan Iglesias",
+    "Gabriel Suazo",
+    "Fábio Cardoso",
+    "Nico Guillén",
+    "Lucien Agoumé",
+    "Félix Correia",
+    "Lucas Stassin",
+    "Marc Scuri Martí",
+    "Jesús Acuña"
+   ],
+   "equipos": {
+    "9791": [
+     {
+      "n": "Eduardo Loscos",
+      "pos": "G"
+     },
+     {
+      "n": "Matías Oscar Pezzolesi",
+      "pos": "D"
+     },
+     {
+      "n": "Aridane Hernández",
+      "pos": "D"
+     },
+     {
+      "n": "Izan Munoz",
+      "pos": "D"
+     },
+     {
+      "n": "Matías Cedrés",
+      "pos": "M"
+     },
+     {
+      "n": "Francisco Gómez Rodriguez",
+      "pos": "M"
+     },
+     {
+      "n": "Enrique Castano",
+      "pos": "M"
+     },
+     {
+      "n": "Nili Perdomo",
+      "pos": "M"
+     },
+     {
+      "n": "Samuel Corral",
+      "pos": "F"
+     },
+     {
+      "n": "Aythami Perera",
+      "pos": "F"
+     },
+     {
+      "n": "Carlos León",
+      "pos": "F"
+     }
+    ],
+    "536": [
+     {
+      "n": "Fran González",
+      "pos": "G"
+     },
+     {
+      "n": "Adrián Pérez",
+      "pos": "D"
+     },
+     {
+      "n": "Arouna Sangante",
+      "pos": "D"
+     },
+     {
+      "n": "Iker Muñoz",
+      "pos": "D"
+     },
+     {
+      "n": "Julio Díaz",
+      "pos": "D"
+     },
+     {
+      "n": "Peque Fernández",
+      "pos": "M"
+     },
+     {
+      "n": "Giorgi Kochorashvili",
+      "pos": "M"
+     },
+     {
+      "n": "Manu Bueno",
+      "pos": "M"
+     },
+     {
+      "n": "Chidera Ejuke",
+      "pos": "M"
+     },
+     {
+      "n": "Robbie Ure",
+      "pos": "F"
+     },
+     {
+      "n": "Isaac Romero",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
