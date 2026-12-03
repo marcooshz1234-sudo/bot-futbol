@@ -18369,12 +18369,6 @@
     "jugador": "T. Gayret",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 157,
-    "jugador": "J. Urbig",
-    "tipo": "Questionable",
-    "motivo": "Head Injury"
    }
   ],
   "1608398": [],
@@ -18437,12 +18431,6 @@
   "1550218": [
    {
     "equipo": 500,
-    "jugador": "L. De Silvestri",
-    "tipo": "Missing Fixture",
-    "motivo": "Calf Injury"
-   },
-   {
-    "equipo": 500,
     "jugador": "O. El Azzouzi",
     "tipo": "Missing Fixture",
     "motivo": "Thigh Injury"
@@ -18458,6 +18446,12 @@
     "jugador": "E. Holm",
     "tipo": "Missing Fixture",
     "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 500,
+    "jugador": "M. Vitik",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury"
    },
    {
     "equipo": 497,
@@ -18476,12 +18470,6 @@
     "jugador": "D. S. Vasquez Llach",
     "tipo": "Missing Fixture",
     "motivo": "Inactive"
-   },
-   {
-    "equipo": 497,
-    "jugador": "D. Malen",
-    "tipo": "Questionable",
-    "motivo": "Foot Injury"
    }
   ],
   "1570473": [
@@ -18499,15 +18487,15 @@
    },
    {
     "equipo": 542,
-    "jugador": "C. Protesoni",
-    "tipo": "Missing Fixture",
-    "motivo": "Injury"
-   },
-   {
-    "equipo": 542,
     "jugador": "M. Rodriguez",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 542,
+    "jugador": "A. Guevara",
+    "tipo": "Questionable",
+    "motivo": "Face Injury"
    },
    {
     "equipo": 540,
@@ -18558,11 +18546,17 @@
     "jugador": "A. Longoni",
     "tipo": "Missing Fixture",
     "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 85,
+    "jugador": "F. Ruiz",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
    }
   ],
   "1575562": []
  },
- "ultima": "2026-12-03T20:40:26.805415+01:00",
+ "ultima": "2026-12-03T21:13:05.097695+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

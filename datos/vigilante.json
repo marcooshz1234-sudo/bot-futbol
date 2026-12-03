@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-03",
  "vistos": {
-  "cuotamov-2026-12-01-loca-th-noche-2230-reto-1651656|Match Winner|Away": "2026-11-30T21:11",
-  "cuotamov-2026-12-01-loca-th-noche-2230-reto-1639884|Away Player Shots|Milutin Osmajic - 2": "2026-11-30T21:11",
   "cuotamov-2026-12-01-loca-th-noche-2300-x100-1639884|Away Player Shots|Milutin Osmajic - 2": "2026-11-30T21:32",
   "prensa-1651677-MZabiri": "2026-11-30T21:53",
   "repe-2026-12-01-1651656|Corners 1x2|Home": "2026-12-01T00:05",
@@ -130,20 +128,12 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (pick-seguro-5, loca-th-noche-2130-duelo, loca-th-noche-2230-x500)"
   },
   {
-   "clave": "repe-2026-12-04-1552844|Anytime Goal Scorer|Senny Mayulu",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2300-x100)"
-  },
-  {
    "clave": "repe-2026-12-04-1575239|Total - Away|Over 0.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
   },
   {
    "clave": "repe-2026-12-04-1550218|Both Teams Score|Yes",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
-  },
-  {
-   "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
   },
   {
    "clave": "repe-2026-12-04-1550218|Home Player Shots|Jens Odgaard - 2",
@@ -154,11 +144,19 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2330-x50)"
   },
   {
+   "clave": "repe-2026-12-04-1552844|Anytime Goal Scorer|Senny Mayulu",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2300-x100)"
+  },
+  {
+   "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
+  },
+  {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-03T21:02",
+ "revisado": "2026-12-03T21:13",
  "historial": [
   {
    "hora": "2026-12-03T20:00",
