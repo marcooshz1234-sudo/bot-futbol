@@ -24989,62 +24989,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/2074",
-   "fecha": "2026-11-29T17:50",
-   "texto": "Push dale roja al hoffe",
-   "foto": true,
-   "visto": "2026-11-29T17:52",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2074.jpg"
-  },
-  {
-   "id": "-1004443249454/2075",
-   "fecha": "2026-11-29T17:51",
-   "texto": "Push",
-   "foto": true,
-   "visto": "2026-11-29T17:52",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2075.jpg"
-  },
-  {
-   "id": "-1004443249454/2076",
-   "fecha": "2026-11-29T18:04",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T18:13",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2076.jpg"
-  },
-  {
-   "id": "-1004443249454/2078",
-   "fecha": "2026-11-29T18:05",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T18:13",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2078.jpg"
-  },
-  {
-   "id": "-1004443249454/2077",
-   "fecha": "2026-11-29T18:05",
-   "texto": "Grego haceloo",
-   "foto": true,
-   "visto": "2026-11-29T18:13",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2077.jpg"
-  },
-  {
-   "id": "-1004443249454/2080",
-   "fecha": "2026-11-29T18:06",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T18:13",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2080.jpg"
-  },
-  {
-   "id": "-1004443249454/2079",
-   "fecha": "2026-11-29T18:06",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T18:13",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2079.jpg"
-  },
-  {
    "id": "-1004443249454/2081",
    "fecha": "2026-11-29T18:08",
    "texto": "Dale grego rosello",
@@ -26573,16 +26517,65 @@
    "foto": true,
    "visto": "2026-12-03T00:50",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2270.jpg"
+  },
+  {
+   "id": "-1004443249454/2275",
+   "fecha": "2026-12-03T00:50",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-03T01:01",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2275.jpg"
+  },
+  {
+   "id": "-1004443249454/2277",
+   "fecha": "2026-12-03T00:51",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-03T01:01",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2277.jpg"
+  },
+  {
+   "id": "-1004443249454/2276",
+   "fecha": "2026-12-03T00:51",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-03T01:01",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2276.jpg"
+  },
+  {
+   "id": "-1004443249454/2279",
+   "fecha": "2026-12-03T00:53",
+   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kJTnT",
+   "foto": true,
+   "visto": "2026-12-03T01:01",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2279.jpg"
+  },
+  {
+   "id": "-1004443249454/2278",
+   "fecha": "2026-12-03T00:53",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-03T01:01",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2278.jpg"
+  },
+  {
+   "id": "-1004443249454/2281",
+   "fecha": "2026-12-03T00:54",
+   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kJTnT",
+   "foto": true,
+   "visto": "2026-12-03T01:01",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2281.jpg"
+  },
+  {
+   "id": "-1004443249454/2280",
+   "fecha": "2026-12-03T00:54",
+   "texto": "Aca agregue corinti",
+   "foto": true,
+   "visto": "2026-12-03T01:01",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2280.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
-  {
-   "id": "-1002685171001/11128",
-   "fecha": "2026-11-26T13:19",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-27T15:50"
-  },
   {
    "id": "-1002685171001/11129",
    "fecha": "2026-11-26T16:17",
@@ -28054,6 +28047,13 @@
    "texto": "DENLE AMOR FAMILIA Y EMPIEZO CON LOS PRONÓSTICOS🔥💪🏽",
    "foto": false,
    "visto": "2026-12-03T00:29"
+  },
+  {
+   "id": "-1002685171001/11338",
+   "fecha": "2026-12-03T00:51",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-03T01:01"
   }
  ]
 }
