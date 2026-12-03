@@ -149,6 +149,15 @@
    "resueltos_con_cuota": 4,
    "prob_cuota": 3.069
   },
+  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
+   "n": 7,
+   "verdes": 5,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": 2.71,
+   "resueltos_con_cuota": 6,
+   "prob_cuota": 3.585
+  },
   "ENZO TIPSTER🇦🇷": {
    "n": 6,
    "verdes": 1,
@@ -157,15 +166,6 @@
    "unidades": -0.94,
    "resueltos_con_cuota": 3,
    "prob_cuota": 1.509
-  },
-  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
-   "n": 6,
-   "verdes": 5,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": 2.71,
-   "resueltos_con_cuota": 6,
-   "prob_cuota": 3.585
   },
   "PABLO ANALISTA": {
    "n": 5,
@@ -270,7 +270,7 @@
    "prob_cuota": 9.38
   },
   "Goals Over/Under Over 1.5": {
-   "n": 12,
+   "n": 13,
    "verdes": 9,
    "rojos": 1,
    "nulos": 0,
@@ -1083,7 +1083,7 @@
  },
  "equipo": {
   "—": {
-   "n": 171,
+   "n": 172,
    "verdes": 48,
    "rojos": 22,
    "nulos": 0,
@@ -1641,7 +1641,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 147,
+   "n": 148,
    "verdes": 74,
    "rojos": 27,
    "nulos": 0,
@@ -1732,6 +1732,15 @@
    "resueltos_con_cuota": 38,
    "prob_cuota": 30.469
   },
+  ">2,20": {
+   "n": 39,
+   "verdes": 5,
+   "rojos": 4,
+   "nulos": 0,
+   "unidades": 2.85,
+   "resueltos_con_cuota": 9,
+   "prob_cuota": 3.582
+  },
   "1,80-2,20": {
    "n": 38,
    "verdes": 17,
@@ -1740,15 +1749,6 @@
    "unidades": 6.36,
    "resueltos_con_cuota": 26,
    "prob_cuota": 13.642
-  },
-  ">2,20": {
-   "n": 38,
-   "verdes": 5,
-   "rojos": 4,
-   "nulos": 0,
-   "unidades": 2.85,
-   "resueltos_con_cuota": 9,
-   "prob_cuota": 3.582
   },
   "?": {
    "n": 35,
@@ -1787,7 +1787,7 @@
    "prob_cuota": 7.411
   },
   "Copa del Rey": {
-   "n": 29,
+   "n": 30,
    "verdes": 11,
    "rojos": 6,
    "nulos": 0,
@@ -1911,7 +1911,7 @@
  },
  "lado": {
   "partido": {
-   "n": 152,
+   "n": 153,
    "verdes": 37,
    "rojos": 17,
    "nulos": 0,
@@ -1940,7 +1940,7 @@
  },
  "por_que": {
   "—": {
-   "n": 192,
+   "n": 193,
    "verdes": 61,
    "rojos": 38,
    "nulos": 0,
@@ -2032,7 +2032,7 @@
    "prob_cuota": 4.533
   },
   "con valor": {
-   "n": 4,
+   "n": 5,
    "verdes": 3,
    "rojos": 1,
    "nulos": 0,

@@ -6919,7 +6919,12 @@
   "analisis": {
    "liga": "KNVB Beker",
    "prob_cuota": 0.658
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   5
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -7168,6 +7173,28 @@
    "liga": "Copa del Rey",
    "cuota_bet365": 3.75,
    "prob_cuota": 0.267
+  }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11364",
+  "dia": "2026-12-03",
+  "local": "Zaragoza",
+  "visitante": "Burgos",
+  "partido_id": 1651683,
+  "texto": "Más de 1,5 goles en Zaragoza–Burgos",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 1.5",
+  "cuota": 2.25,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.36,
+   "prob_cuota": 0.444,
+   "prob_pinnacle": 0.693,
+   "valor_pinnacle": 0.559
   }
  }
 ]
