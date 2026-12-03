@@ -5771,5 +5771,14 @@
    "instagram": "18146313760715646",
    "threads_enlace": "18136650076705885"
   }
+ },
+ "2026-12-03-combi-loca": {
+  "redes": {
+   "instagram_reel": null,
+   "threads": "18149370394569166"
+  },
+  "errores_redes": {
+   "instagram": "el vídeo no terminó de procesarse a tiempo"
+  }
  }
 }
