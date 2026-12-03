@@ -22736,7 +22736,7 @@
       1.62,
       1.57,
       1.67,
-      1.67,
+      1.7,
       1.67,
       2.38,
       1.83,
@@ -22751,7 +22751,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-03T20:05"
   },
   {
     "id": "2026-12-04-loca-th-noche-2130-duelo",
