@@ -1304,22 +1304,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47525",
-   "fecha": "2026-11-26T19:51",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-26T19:53",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47525.jpg"
-  },
-  {
-   "id": "-1001468963672/47528",
-   "fecha": "2026-11-26T20:05",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-26T20:14",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47528.jpg"
-  },
-  {
    "id": "-1001468963672/47527",
    "fecha": "2026-11-26T20:05",
    "texto": "",
@@ -2783,6 +2767,20 @@
    "texto": "☀️ ¡MUY BUENOS DÍAS, #TEAMPEREZ!\n\n• Hemos comenzado el mes de una manera espectacular, con TODO y haciendo PLENO. Tanto por este canal como en los grupos de ÉLITE PÉREZ, hemos conseguido PLENO. Esto es empezar el mes con fuerza, confianza y demostrando el gran nivel que tenemos.\n\n🫂 ¡ENHORABUENA A TODOS!",
    "foto": false,
    "visto": "2026-12-03T10:20"
+  },
+  {
+   "id": "-1001468963672/47734",
+   "fecha": "2026-12-03T12:16",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-03T12:23"
+  },
+  {
+   "id": "-1001468963672/47735",
+   "fecha": "2026-12-03T12:17",
+   "texto": "👨🏼‍💻 PROGRAMACIÓN DEL JUEVES\n\n🔘 APUESTA GRATIS || 14:00h\n🔘 ÉLITE PÉREZ || 3ª EDICIÓN || 16:00h\n🔘 POSIBLES LIVES || A todas horas  \n\n⏰ En 🇨🇱🇦🇷🇧🇷 son 4 horas menos \n⏰ En 🇨🇴🇵🇪🇪🇨🇲🇽 son 6 horas menos",
+   "foto": false,
+   "visto": "2026-12-03T12:23"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -10350,28 +10348,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/44993",
-   "fecha": "2026-11-15T13:51",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-15T14:00",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_44993.jpg"
-  },
-  {
-   "id": "-1001299202120/44992",
-   "fecha": "2026-11-15T13:51",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-15T14:00"
-  },
-  {
-   "id": "-1001299202120/44995",
-   "fecha": "2026-11-15T20:07",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-15T20:12"
-  },
-  {
    "id": "-1001299202120/44998",
    "fecha": "2026-11-15T22:08",
    "texto": "¡ BOOOM INSIDERS ! ✅✅ +2.5 GOLES \n👉 Estamos On Fire 🔥 a por más 😉",
@@ -11843,6 +11819,28 @@
    "texto": "¡ BUENOS DÍAS ! ☀️ \nToca ver AFC Champions League \n\n👀 Juega Adelaide en Australia 🇦🇺 contra in equipo de Tailandia 🇹🇭 \n¡ ATENTOS !",
    "foto": false,
    "visto": "2026-12-03T11:02"
+  },
+  {
+   "id": "-1001299202120/45211",
+   "fecha": "2026-12-03T12:13",
+   "texto": "BOOM 🔥 EMPEZÓ DICIEMBRE PREMIUM\n🎅 2 PRE PARTIDO 😍 2 WIN\n\n✅ Antequera + Betis\n✅ Barça + MyMatch Adelaide\n\nViernes de 14:00 a 16:00 último acceso VIP\n🤑EXPLICO TODO 👇",
+   "foto": false,
+   "visto": "2026-12-03T12:23"
+  },
+  {
+   "id": "-1001299202120/45210",
+   "fecha": "2026-12-03T12:13",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-03T12:23",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45210.jpg"
+  },
+  {
+   "id": "-1001299202120/45212",
+   "fecha": "2026-12-03T12:18",
+   "texto": "⏺⏺está pasando ahora mismo ! 👂",
+   "foto": false,
+   "visto": "2026-12-03T12:23"
   }
  ],
  "PABLO ANALISTA": [
