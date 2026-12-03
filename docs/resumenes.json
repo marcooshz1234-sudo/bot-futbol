@@ -4547,14 +4547,14 @@
   },
   "2026-12-03": {
     "dia": "2026-12-03",
-    "total": 3,
+    "total": 4,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 3,
+      "pendiente": 4,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 3
+      "sin_resolver": 4
     },
     "combis": [
       {
@@ -4574,13 +4574,19 @@
         "titulo": "🪜 Reto escalera · Día 3/7",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-03-pick-seguro-3",
+        "titulo": "Jan Paul van Hecke: 1+ remate",
+        "estado": "pendiente",
+        "cuota": 1.62
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 4
+      "total": 5
     },
-    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,34 · pendiente\n⏳ Gana el Getafe · 1,60 · pendiente\n⏳ 🪜 Reto escalera · Día 3/7 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 3 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,34 · pendiente\n⏳ Gana el Getafe · 1,60 · pendiente\n⏳ 🪜 Reto escalera · Día 3/7 · pendiente\n⏳ Jan Paul van Hecke: 1+ remate · 1,62 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 4 sin resolver"
   }
 }
