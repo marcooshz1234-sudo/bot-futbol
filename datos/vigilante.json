@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-03",
  "vistos": {
-  "prensa-1557493-9e0c75db": "2026-12-01T00:38",
   "cuotamov-2026-12-01-loca-th-0300-x500-1651656|Match Winner|Away": "2026-12-01T01:38",
   "prensa-1651681-a3ac992d": "2026-12-01T02:31",
   "cuotamov-2026-12-01-loca-th-0400-x100-1651656|Match Winner|Away": "2026-12-01T02:39",
@@ -123,12 +122,20 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (pick-seguro-6, loca-th-noche-2300-x100, loca-th-0030-x100)"
   },
   {
+   "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
+  },
+  {
+   "clave": "repe-2026-12-04-1550218|Home Player Shots|Jens Odgaard - 2",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
+  },
+  {
    "clave": "repe-2026-12-04-1575239|Total - Away|Over 0.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
   },
   {
-   "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
+   "clave": "repe-2026-12-04-1550218|Both Teams Score|Yes",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
   },
   {
    "clave": "repe-2026-12-04-1552844|Anytime Goal Scorer|Senny Mayulu",
@@ -139,20 +146,16 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2330-x50)"
   },
   {
-   "clave": "repe-2026-12-04-1550218|Both Teams Score|Yes",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
-  },
-  {
-   "clave": "repe-2026-12-04-1550218|Home Player Shots|Jens Odgaard - 2",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
-  },
-  {
    "clave": "repe-2026-12-04-1570473|Double Chance|Draw/Away",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0300-x50)"
   },
   {
    "clave": "repe-2026-12-04-1552844|Home Player Shots|Casper Tengstedt - 3",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-duelo, loca-th-noche-2330-x50, loca-th-0030-x100)"
+  },
+  {
+   "clave": "repe-2026-12-04-1570473|To Win Either Half|Away",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2230-x500, loca-th-0200-reto)"
   },
   {
    "clave": "repe-2026-12-04-1575562|Both Teams Score|Yes",
@@ -163,20 +166,16 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2330-x50, loca-th-0100-x50)"
   },
   {
-   "clave": "repe-2026-12-04-1570473|To Win Either Half|Away",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2230-x500, loca-th-0200-reto)"
-  },
-  {
    "clave": "repe-2026-12-04-1550218|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0030-x100)"
   },
   {
-   "clave": "repe-2026-12-04-1550218|To Win Either Half|Home",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0200-reto)"
-  },
-  {
    "clave": "repe-2026-12-04-1575562|Away Corners Over/Under|Over 2.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0100-x50, loca-th-0300-x50)"
+  },
+  {
+   "clave": "repe-2026-12-04-1550218|To Win Either Half|Home",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0200-reto)"
   },
   {
    "clave": "repe-2026-12-04-1570473|Both Teams Score|Yes",
@@ -187,12 +186,12 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0300-x50, loca-th-0500-x1000)"
   },
   {
-   "clave": "repe-2026-12-04-1552844|Total - Home|Over 1.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0100-x50, loca-th-0300-x50, loca-th-0400-x500)"
-  },
-  {
    "clave": "repe-2026-12-04-1570473|Away Corners Over/Under|Over 3.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0100-x50, loca-th-0300-x50, loca-th-0600-x100)"
+  },
+  {
+   "clave": "repe-2026-12-04-1552844|Total - Home|Over 1.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0100-x50, loca-th-0300-x50, loca-th-0400-x500)"
   },
   {
    "clave": "repe-2026-12-04-1552844|Home Corners Over/Under|Over 3.5",
@@ -203,30 +202,6 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0200-reto, loca-th-0400-x500, loca-th-0600-x100)"
   },
   {
-   "clave": "prensa-1570479-AleixGarcía",
-   "t": "📰 Racing Santander–Deportivo La Coruna: «Pablo García, baja para lo que queda de año» (Mundo Deportivo) · tenemos 2 post(s) de este partido: ganadores-laliga, combi-500"
-  },
-  {
-   "clave": "prensa-1570482-2289875d",
-   "t": "📰 Villarreal–Real Sociedad: «Héctor Fort enciende las alarmas en la Real Sociedad: lesión a la espera de pruebas» (El Desmarque) · tenemos 2 post(s) de este partido: ganadores-laliga, combi-500"
-  },
-  {
-   "clave": "estrella-2026-12-05-ganadores-laliga-LamineYamal",
-   "t": "⭐ Barcelona–Celta Vigo: «Casi la mitad del Barça se queda en la enfermería: el impacto real de la lesión de Lamine Yamal» (Eurosport). «🏆 LALIGA - GANADORES» (00:00) va a favor de ese equipo: te propongo quitarlo"
-  },
-  {
-   "clave": "prensa-1570476-320b80b5",
-   "t": "📰 Barcelona–Celta Vigo: «El FC Barcelona pierde a Hamza Abdelkarim por lesión hasta el año 2027» (MUNDIARIO) · tenemos 1 post(s) de este partido: ganadores-laliga"
-  },
-  {
-   "clave": "prensa-1557500-1ae58367",
-   "t": "📰 Chelsea–Liverpool: «El Liverpool revela su postura sobre el posible sucesor de Virgil van Dijk tras 14 meses de pesadilla por lesi» (Lente Desportiva) · tenemos 1 post(s) de este partido: ganadores-premier"
-  },
-  {
-   "clave": "prensa-1557498-18e1ba5e",
-   "t": "📰 Bournemouth–Hull City: «Marco Rose: Alex Scott estará listo para el Hull City; Junior Kroupi aún no está al 100%» (AllFootball) · tenemos 1 post(s) de este partido: ganadores-premier"
-  },
-  {
    "clave": "regla-estrella-2026-12-05-combi-500",
    "t": "📏 Regla (estrella): Match Winner|Home: a ese equipo le falta su estrella · «Vamos con la combi del día familia 🔥» (12:00)"
   },
@@ -235,7 +210,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-04T00:37",
+ "revisado": "2026-12-04T00:46",
  "historial": [
   {
    "hora": "2026-12-04T00:37",
