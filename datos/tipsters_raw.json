@@ -11850,14 +11850,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16609",
-   "fecha": "2026-11-24T21:49",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-24T21:50",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16609.jpg"
-  },
-  {
    "id": "-1001393609245/16610",
    "fecha": "2026-11-24T21:50",
    "texto": "SUMADO 1/8 vamossssssssss !",
@@ -13334,6 +13326,14 @@
    "texto": "APUESTA COPA DEL REY ESPAÑA 🏆",
    "foto": false,
    "visto": "2026-12-03T20:22"
+  },
+  {
+   "id": "-1001393609245/16816",
+   "fecha": "2026-12-03T22:15",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-03T22:18",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16816.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -22113,21 +22113,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196695",
-   "fecha": "2026-11-29T11:33",
-   "texto": "¡Últimos 20 minutos para entrar! 🚨\n\nOs sale tirado de precio 🤩\n\nhttps://store.kunfupay.com/cobrich/9xtWJjWR",
-   "foto": false,
-   "visto": "2026-11-29T11:38"
-  },
-  {
-   "id": "-1001233274610/196696",
-   "fecha": "2026-11-29T12:08",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T12:13",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196696.jpg"
-  },
-  {
    "id": "-1001233274610/196699",
    "fecha": "2026-11-29T12:09",
    "texto": "",
@@ -23595,6 +23580,21 @@
    "texto": "¡VAMOS CON OTRO STAKAZO GRATIS! 🏆\n\n🎯🌏 Dardos - Modus Super Series:\n\n💶 Kevin Edwards gana el partido\n💶 Mark Dudbridge gana el partido",
    "foto": false,
    "visto": "2026-12-03T21:55"
+  },
+  {
+   "id": "-1001233274610/196899",
+   "fecha": "2026-12-03T22:13",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-03T22:18",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196899.jpg"
+  },
+  {
+   "id": "-1001233274610/196900",
+   "fecha": "2026-12-03T22:18",
+   "texto": "Os adelanto que hoy repetimos oferta 😁💯\n\nEn un rato abro plazas 👀",
+   "foto": false,
+   "visto": "2026-12-03T22:18"
   }
  ],
  "Pick Maestro": [
@@ -25091,13 +25091,6 @@
   }
  ],
  "Messi apuestas": [
-  {
-   "id": "-1004443249454/2124",
-   "fecha": "2026-11-29T19:57",
-   "texto": "Incrieble que paso las cuotas y las agarran mas altas nunca lo vi",
-   "foto": false,
-   "visto": "2026-11-29T20:09"
-  },
   {
    "id": "-1004443249454/2125",
    "fecha": "2026-11-29T20:01",
@@ -26670,6 +26663,14 @@
    "foto": true,
    "visto": "2026-12-03T21:55",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2324.jpg"
+  },
+  {
+   "id": "-1004443249454/2325",
+   "fecha": "2026-12-03T22:13",
+   "texto": "Dale king mogolico",
+   "foto": true,
+   "visto": "2026-12-03T22:18",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2325.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
