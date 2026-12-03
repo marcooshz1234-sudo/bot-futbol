@@ -83,7 +83,7 @@
    "justa": 1.97,
    "ev": 0.016,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Juventus",
@@ -94,7 +94,7 @@
    "justa": 1.72,
    "ev": 0.006,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Real Jaén",
@@ -105,7 +105,7 @@
    "justa": 1.76,
    "ev": -0.017,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Real Jaén",
@@ -116,11 +116,11 @@
    "justa": 1.78,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-03T16:57",
+  "hora": "2026-12-03T17:26",
   "revisadas": 0,
   "mejor": null
  },
