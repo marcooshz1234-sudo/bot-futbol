@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-03",
- "generado": "2026-12-03T14:46+01:00",
+ "generado": "2026-12-03T15:16+01:00",
  "rango": [
   "2026-12-03",
   "2026-12-06"
@@ -2223,38 +2223,6 @@
     }
    ],
    "cuota": 2.9
-  },
-  {
-   "equipo": "Sassuolo",
-   "liga": "Coppa Italia",
-   "partido": "Juventus–Sassuolo",
-   "hora": "2026-12-03T21:00",
-   "logo": "https://media.api-sports.io/football/teams/488.png",
-   "patas": [
-    {
-     "sel": "1638134|Away Player Shots|Darryl Bakola - 1",
-     "texto": "Darryl Bakola: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (2-1-0-1-1-1)",
-     "nota": 0.864,
-     "equipo": "Sassuolo",
-     "lado": "V",
-     "partido": "Juventus–Sassuolo",
-     "hora": "2026-12-03T21:00"
-    },
-    {
-     "sel": "1638134|Away Corners Over/Under|Over 2.5",
-     "texto": "Sassuolo: más de 2,5 córners",
-     "cuota": 1.57,
-     "p": 0.723,
-     "dato": "Sassuolo saca 4,2 córners y el rival concede 3,3",
-     "nota": 0.7764328285914985,
-     "partido": "Juventus–Sassuolo",
-     "hora": "2026-12-03T21:00"
-    }
-   ],
-   "cuota": 2.26
   }
  ],
  "destacadas": [
@@ -2514,21 +2482,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     },
     {
-     "sel": "1638134|Away Player Shots|Darryl Bakola - 1",
-     "texto": "Darryl Bakola: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (2-1-0-1-1-1)",
-     "nota": 0.864,
-     "equipo": "Sassuolo",
-     "lado": "V",
-     "partido": "Juventus–Sassuolo",
-     "hora": "2026-12-03T21:00",
-     "liga": "Coppa Italia",
-     "logo_l": "https://media.api-sports.io/football/teams/496.png",
-     "logo_v": "https://media.api-sports.io/football/teams/488.png"
-    },
-    {
      "sel": "1651662|Total - Home|Over 0.5",
      "texto": "CD Coria marca",
      "cuota": 1.4,
@@ -2555,6 +2508,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/9580.png"
     },
     {
+     "sel": "1638134|Home Team Total Cards|Over 0.5",
+     "texto": "Juventus ve más de 0,5 tarjetas",
+     "cuota": 1.44,
+     "p": 0.727,
+     "dato": "Juventus ve 1,1 amarillas por partido",
+     "nota": 0.7392453159814985,
+     "partido": "Juventus–Sassuolo",
+     "hora": "2026-12-03T21:00",
+     "liga": "Coppa Italia",
+     "logo_l": "https://media.api-sports.io/football/teams/496.png",
+     "logo_v": "https://media.api-sports.io/football/teams/488.png"
+    },
+    {
      "sel": "1557496|Away Player Shots Total|Over 10.5",
      "texto": "Fulham: más de 10,5 remates",
      "cuota": 1.8,
@@ -2570,7 +2536,7 @@
     }
    ],
    "cuota": 20.5,
-   "prob": 0.161
+   "prob": 0.146
   },
   {
    "clave": "todo-2026-12-05",
