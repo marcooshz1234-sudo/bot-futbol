@@ -1,9 +1,9 @@
 {
- "dia": "2026-12-03",
- "generado": "2026-12-03T23:58+01:00",
+ "dia": "2026-12-04",
+ "generado": "2026-12-04T00:28+01:00",
  "rango": [
-  "2026-12-03",
-  "2026-12-06"
+  "2026-12-04",
+  "2026-12-07"
  ],
  "combis": [
   {
@@ -644,6 +644,86 @@
     }
    ],
    "cuota": 3.17
+  },
+  {
+   "equipo": "Sevilla",
+   "liga": "LaLiga",
+   "partido": "Sevilla–Malaga",
+   "hora": "2026-12-07T21:00",
+   "logo": "https://media.api-sports.io/football/teams/536.png",
+   "patas": [
+    {
+     "sel": "1570481|Player Fouls Committed|Jon Guridi - 1",
+     "texto": "Jon Guridi: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 1,83 por 90' (1-1-2-2)",
+     "nota": 1.0015999999999998,
+     "equipo": "Sevilla",
+     "lado": "L",
+     "partido": "Sevilla–Malaga",
+     "hora": "2026-12-07T21:00"
+    },
+    {
+     "sel": "1570481|Player Fouls Committed|Andres Castrin - 1",
+     "texto": "Andres Castrin: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (1-1-1-0-1-3)",
+     "nota": 0.864,
+     "equipo": "Sevilla",
+     "lado": "L",
+     "partido": "Sevilla–Malaga",
+     "hora": "2026-12-07T21:00"
+    }
+   ],
+   "cuota": 2.07
+  },
+  {
+   "equipo": "Malaga",
+   "liga": "LaLiga",
+   "partido": "Sevilla–Malaga",
+   "hora": "2026-12-07T21:00",
+   "logo": "https://media.api-sports.io/football/teams/535.png",
+   "patas": [
+    {
+     "sel": "1570481|Player Fouls Committed|Izan Merino - 1",
+     "texto": "Izan Merino: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,38 por 90' (1-1-2-1-1-1)",
+     "nota": 0.976,
+     "equipo": "Malaga",
+     "lado": "V",
+     "partido": "Sevilla–Malaga",
+     "hora": "2026-12-07T21:00"
+    },
+    {
+     "sel": "1570481|Goalkeeper Saves|Alfonso Herrero - 3",
+     "texto": "Alfonso Herrero: 3+ paradas",
+     "cuota": 1.62,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 3,20 por 90' (3-3-5-1-4)",
+     "nota": 0.8593571428571429,
+     "equipo": "Malaga",
+     "lado": "V",
+     "partido": "Sevilla–Malaga",
+     "hora": "2026-12-07T21:00"
+    },
+    {
+     "sel": "1570481|Away Player Shots|Carlos Dotor - 1",
+     "texto": "Carlos Dotor: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,46 por 90' (1-0-2-1-3-1)",
+     "nota": 0.84,
+     "equipo": "Malaga",
+     "lado": "V",
+     "partido": "Sevilla–Malaga",
+     "hora": "2026-12-07T21:00"
+    }
+   ],
+   "cuota": 3.18
   },
   {
    "equipo": "Chelsea",
@@ -1548,6 +1628,38 @@
    "cuota": 2.79
   },
   {
+   "equipo": "Cagliari",
+   "liga": "Serie A",
+   "partido": "Fiorentina–Cagliari",
+   "hora": "2026-12-07T20:45",
+   "logo": "https://media.api-sports.io/football/teams/490.png",
+   "patas": [
+    {
+     "sel": "1550219|Player Fouls Committed|Paul Mendy - 2",
+     "texto": "Paul Mendy: comete 2+ faltas",
+     "cuota": 1.4,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 2,41 por 90' (1-2-2-3-2)",
+     "nota": 0.7792857142857144,
+     "equipo": "Cagliari",
+     "lado": "V",
+     "partido": "Fiorentina–Cagliari",
+     "hora": "2026-12-07T20:45"
+    },
+    {
+     "sel": "1550219|Total - Away|Over 0.5",
+     "texto": "Cagliari marca",
+     "cuota": 1.5,
+     "p": 0.729,
+     "dato": "marca 1,0 por partido y el rival encaja 1,8",
+     "nota": 0.7750153536708468,
+     "partido": "Fiorentina–Cagliari",
+     "hora": "2026-12-07T20:45"
+    }
+   ],
+   "cuota": 2.1
+  },
+  {
    "equipo": "SC Paderborn 07",
    "liga": "Bundesliga",
    "partido": "Bayern München–SC Paderborn 07",
@@ -1839,19 +1951,9 @@
      "lado": "V",
      "partido": "Toulouse–Paris Saint Germain",
      "hora": "2026-12-04T20:45"
-    },
-    {
-     "sel": "1552844|Match Winner|Away",
-     "texto": "Gana Paris Saint Germain",
-     "cuota": 1.45,
-     "p": 0.785,
-     "dato": "Paris Saint Germain: VVVVV en sus últimos 5",
-     "nota": 0.8436658528348207,
-     "partido": "Toulouse–Paris Saint Germain",
-     "hora": "2026-12-04T20:45"
     }
    ],
-   "cuota": 3.92
+   "cuota": 2.71
   },
   {
    "equipo": "Strasbourg",
