@@ -5776,10 +5776,11 @@
   "redes": {
    "instagram_reel": null,
    "threads": "18149370394569166",
-   "threads_enlace": "18082991351391678"
+   "threads_enlace": "18082991351391678",
+   "instagram": null
   },
   "errores_redes": {
-   "instagram": "403: Application request limit reached"
+   "instagram": "caducado: no salió a tiempo"
   }
  },
  "2026-12-03-pick-seguro-6": {
