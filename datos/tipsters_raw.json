@@ -24989,14 +24989,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/2081",
-   "fecha": "2026-11-29T18:08",
-   "texto": "Dale grego rosello",
-   "foto": true,
-   "visto": "2026-11-29T18:13",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2081.jpg"
-  },
-  {
    "id": "-1004443249454/2082",
    "fecha": "2026-11-29T18:11",
    "texto": "Nada mal eh",
@@ -26573,6 +26565,14 @@
    "foto": true,
    "visto": "2026-12-03T01:01",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2280.jpg"
+  },
+  {
+   "id": "-1004443249454/2282",
+   "fecha": "2026-12-03T01:23",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-03T01:24",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2282.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
