@@ -5781,5 +5781,14 @@
   "errores_redes": {
    "instagram": "403: Application request limit reached"
   }
+ },
+ "2026-12-03-pick-seguro-6": {
+  "redes": {
+   "threads": null,
+   "instagram": null,
+   "instagram_reel": null,
+   "instagram_story": null,
+   "facebook": null
+  }
  }
 }
