@@ -83,7 +83,7 @@
    "justa": 1.88,
    "ev": 0.019,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Ajax",
@@ -94,7 +94,7 @@
    "justa": 1.97,
    "ev": 0.016,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Real Jaén",
@@ -105,7 +105,7 @@
    "justa": 2.08,
    "ev": 0.012,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Juventus",
@@ -116,11 +116,22 @@
    "justa": 1.73,
    "ev": -0.0,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
+  },
+  {
+   "local": "Alaves",
+   "visitante": "Espanyol",
+   "inicio": "2026-12-04T21:00",
+   "texto": "Ambos marcan en Alaves–Espanyol",
+   "cuota": 1.95,
+   "justa": 1.98,
+   "ev": -0.017,
+   "fuente": "las otras casas",
+   "edad_h": 7.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-03T14:46",
+  "hora": "2026-12-03T15:07",
   "revisadas": 0,
   "mejor": null
  },
