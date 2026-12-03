@@ -18354,8 +18354,20 @@
    },
    {
     "equipo": 157,
+    "jugador": "J. Urbig",
+    "tipo": "Missing Fixture",
+    "motivo": "Head Injury"
+   },
+   {
+    "equipo": 157,
     "jugador": "D. Upamecano",
     "tipo": "Questionable",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 185,
+    "jugador": "T. Gayret",
+    "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    },
    {
@@ -18363,12 +18375,6 @@
     "jugador": "J. Urbig",
     "tipo": "Questionable",
     "motivo": "Head Injury"
-   },
-   {
-    "equipo": 185,
-    "jugador": "T. Gayret",
-    "tipo": "Missing Fixture",
-    "motivo": "Knee Injury"
    }
   ],
   "1608398": [],
@@ -18556,7 +18562,7 @@
   ],
   "1575562": []
  },
- "ultima": "2026-12-03T16:46:31.849264+01:00",
+ "ultima": "2026-12-03T17:22:03.910203+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
