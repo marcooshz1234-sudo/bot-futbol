@@ -8409,5 +8409,27 @@
     1.0
    ]
   ]
+ },
+ {
+  "id": "2026-12-04-loca-th-noche-2130-duelo",
+  "fecha": "2026-12-03T21:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1552844|Home Player Shots|Casper Tengstedt - 3",
+   "1552844|Away Player Shots|Achraf Hakimi - 2"
+  ],
+  "cuotas": [
+   1.73,
+   1.8
+  ],
+  "real": 3.17,
+  "multiplicando": 3.114,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
  }
 ]
