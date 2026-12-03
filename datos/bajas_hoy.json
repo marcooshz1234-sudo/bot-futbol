@@ -18302,9 +18302,78 @@
     "tipo": "Missing Fixture",
     "motivo": "Leg Injury"
    }
-  ]
+  ],
+  "1575239": [
+   {
+    "equipo": 157,
+    "jugador": "A. Davies",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "S. Gnabry",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "H. Kane",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "J. Kimmich",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 157,
+    "jugador": "K. Laimer",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "J. Musiala",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "M. Neuer",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "I. Saibari",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "D. Upamecano",
+    "tipo": "Questionable",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "J. Urbig",
+    "tipo": "Questionable",
+    "motivo": "Head Injury"
+   },
+   {
+    "equipo": 185,
+    "jugador": "T. Gayret",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   }
+  ],
+  "1608398": []
  },
- "ultima": "2026-12-03T14:10:26.022424+01:00",
+ "ultima": "2026-12-03T14:41:14.682180+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
