@@ -22995,7 +22995,7 @@
       2.2,
       3.4,
       2.5,
-      4.5
+      5.0
     ],
     "solo_en": [
       "threads"
@@ -23006,7 +23006,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-04T00:35"
   },
   {
     "id": "2026-12-04-loca-th-0300-x50",
