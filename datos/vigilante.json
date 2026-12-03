@@ -108,24 +108,34 @@
   "cuotamov-2026-12-02-estrella-1570555-1570555|Player Fouls Committed|Anthony Gordon - 1": "2026-12-02T19:39",
   "repe-2026-12-03-1557496|Away Player Shots|Joshua King - 2": "2026-12-03T00:07",
   "repe-2026-12-03-1557496|Home Player Shots|Mohammed Kudus - 2": "2026-12-03T00:07",
-  "prensa-1575239-MDíaz": "2026-12-03T00:18"
+  "prensa-1575239-MDíaz": "2026-12-03T00:18",
+  "prensa-1552844-MDíaz": "2026-12-03T03:12"
  },
  "abiertos": [
+  {
+   "clave": "repe-2026-12-03-1557496|Home Player Shots|Mohammed Kudus - 2",
+   "t": "🔁 03/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-duelo, loca-th-noche-2200-tiros, loca-th-0030-duelo)"
+  },
   {
    "clave": "repe-2026-12-03-1557496|Away Player Shots|Joshua King - 2",
    "t": "🔁 03/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-duelo, loca-th-noche-2200-tiros, loca-th-0030-duelo)"
   },
   {
-   "clave": "repe-2026-12-03-1557496|Home Player Shots|Mohammed Kudus - 2",
-   "t": "🔁 03/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-duelo, loca-th-noche-2200-tiros, loca-th-0030-duelo)"
+   "clave": "prensa-1552844-MDíaz",
+   "t": "📰 Toulouse–Paris Saint Germain: «Bayern Múnich suma otra baja: preocupación para Luis Díaz y Kompany» (Win Sports) · tenemos 4 post(s) de este partido: ganadores-resto, pick-seguro-3, pick-seguro-4, combi-tres"
   },
   {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-03T03:01",
+ "revisado": "2026-12-03T03:12",
  "historial": [
+  {
+   "hora": "2026-12-03T03:12",
+   "t": "📰 Toulouse–Paris Saint Germain: «Bayern Múnich suma otra baja: preocupación para Luis Díaz y Kompany» (Win Sports) · tenemos 4 post(s) de este partido: ganadores-resto, pick-seguro-3, pick-seguro-4, combi-tres",
+   "k": "prensa-1552844-MDíaz"
+  },
   {
    "hora": "2026-12-03T00:18",
    "t": "📰 Bayern München–SC Paderborn 07: «Bayern Múnich suma otra baja: preocupación para Luis Díaz y Kompany» (Win Sports) · tenemos 1 post(s) de este partido: ganadores-resto",
@@ -420,11 +430,6 @@
    "hora": "2026-12-01T03:21",
    "t": "📉 Barcelona–Atletico Madrid Marc Bernal - 1: la cuota ha pasado de 1.53 a 1.28 (-16%) desde que se hizo «Pick que nos gusta mucho para hoy 👀» (13:30). Suele haber una noticia detrás",
    "k": "cuotamov-2026-12-02-pick-seguro-4-1570555|Home Player Shots|Marc Bernal - 1"
-  },
-  {
-   "hora": "2026-12-01T03:21",
-   "t": "📰 Real Sociedad–Real Madrid: «José Mourinho recupera un arma para visitar a la Real Sociedad y mantiene tres bajas» (El Desmarque) · tenemos 1 post(s) de este partido: pick-seguro-3",
-   "k": "prensa-1570561-56c45d96"
   }
  ]
 }
