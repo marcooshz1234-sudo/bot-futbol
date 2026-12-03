@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-03",
- "generado": "2026-12-03T22:56+01:00",
+ "generado": "2026-12-03T23:26+01:00",
  "rango": [
   "2026-12-03",
   "2026-12-06"
@@ -1567,18 +1567,6 @@
      "hora": "2026-12-04T20:30"
     },
     {
-     "sel": "1575239|Away Player Shots|Santiago Castaneda - 1",
-     "texto": "Santiago Castaneda: 1+ remate",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (0-1-2-2-1-1)",
-     "nota": 0.9460000000000001,
-     "equipo": "SC Paderborn 07",
-     "lado": "V",
-     "partido": "Bayern München–SC Paderborn 07",
-     "hora": "2026-12-04T20:30"
-    },
-    {
      "sel": "1575239|Away Player Shots Total|Over 8.5",
      "texto": "SC Paderborn 07: más de 8,5 remates",
      "cuota": 1.73,
@@ -1590,7 +1578,7 @@
      "hora": "2026-12-04T20:30"
     }
    ],
-   "cuota": 4.58
+   "cuota": 2.65
   },
   {
    "equipo": "Borussia Mönchengladbach",

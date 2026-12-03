@@ -6952,7 +6952,12 @@
   "analisis": {
    "liga": "Premier League",
    "prob_cuota": 0.133
-  }
+  },
+  "estado": null,
+  "marcador": [
+   1,
+   1
+  ]
  },
  {
   "tipster": "Tipster Pérez",
@@ -6975,7 +6980,12 @@
   "analisis": {
    "liga": "Copa del Rey",
    "prob_cuota": 0.667
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   0,
+   2
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL",
@@ -6998,7 +7008,12 @@
    "liga": "Copa del Rey",
    "cuota_bet365": 1.62,
    "prob_cuota": 0.606
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   0,
+   3
+  ]
  },
  {
   "tipster": "STAKE REAL",
@@ -7020,7 +7035,12 @@
   "analisis": {
    "liga": "Coppa Italia",
    "prob_cuota": 0.602
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -7043,7 +7063,12 @@
   "analisis": {
    "liga": "Copa del Rey",
    "prob_cuota": 0.581
-  }
+  },
+  "estado": null,
+  "marcador": [
+   0,
+   2
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -7066,7 +7091,12 @@
   "analisis": {
    "liga": "Copa del Rey",
    "prob_cuota": 0.637
-  }
+  },
+  "estado": null,
+  "marcador": [
+   0,
+   3
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -7089,7 +7119,12 @@
   "analisis": {
    "liga": "Copa del Rey",
    "prob_cuota": 0.714
-  }
+  },
+  "estado": null,
+  "marcador": [
+   0,
+   2
+  ]
  },
  {
   "tipster": "OC TIPSTER",
@@ -7112,7 +7147,12 @@
   "analisis": {
    "liga": "Copa del Rey",
    "prob_cuota": 0.602
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   5,
+   0
+  ]
  },
  {
   "tipster": "Pick Maestro",
@@ -7136,7 +7176,12 @@
    "liga": "Copa del Rey",
    "cuota_bet365": 1.67,
    "prob_cuota": 0.602
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   0,
+   2
+  ]
  },
  {
   "tipster": "ICARDI PICKS",
@@ -7158,7 +7203,12 @@
   "analisis": {
    "liga": "Coppa Italia",
    "prob_cuota": 0.637
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "TipsPro🤙",
@@ -7178,7 +7228,12 @@
    "liga": "Copa del Rey",
    "cuota_bet365": 3.75,
    "prob_cuota": 0.267
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   0,
+   3
+  ]
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -7200,7 +7255,12 @@
    "prob_cuota": 0.444,
    "prob_pinnacle": 0.693,
    "valor_pinnacle": 0.559
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   5,
+   0
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -7220,6 +7280,36 @@
    "liga": "Copa del Rey",
    "cuota_bet365": 1.48,
    "prob_cuota": 0.676
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   0,
+   3
+  ]
+ },
+ {
+  "tipster": "TipsPro🤙",
+  "fuente": "-1001262785423/10292",
+  "dia": "2026-12-03",
+  "local": "Tottenham",
+  "visitante": "Fulham",
+  "partido_id": 1557496,
+  "texto": "Tottenham o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.29,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "cuota_bet365": 1.17,
+   "prob_cuota": 0.775
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   1
+  ]
  }
 ]
