@@ -1,11 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-21-loca-th-1100-escudos|1557476|Home Player Shots|James Maddison - 3|S. Tonali",
-  "clave|2026-11-21-loca-th-1100-escudos|1557476|Home Player Shots|Mathys Tel - 3|S. Tonali",
-  "clave|2026-11-21-loca-th-1100-escudos|1557476|Match Winner|Home|S. Tonali",
-  "clave|2026-11-21-loca-th-1100-escudos|1557476|Total - Home|Over 1.5|S. Tonali",
-  "clave|2026-11-21-loca-th-1120-escudos|1575222|Anytime Goal Scorer|Patrik Schick|I. Maza",
-  "clave|2026-11-21-loca-th-1120-escudos|1575222|Home Player Shots|Malik Tillman - 2|I. Maza",
   "clave|2026-11-21-loca-th-1120-escudos|1575222|Home Player Shots|Patrik Schick - 4|I. Maza",
   "clave|2026-11-21-loca-th-1140-escudos|1575226|Away Player Shots|Carney Chukwuemeka - 2|S. Guirassy",
   "clave|2026-11-21-loca-th-1140-escudos|1575226|Away Player Shots|Felix Nmecha - 2|S. Guirassy",
@@ -478,8 +472,14 @@
   "clave|2026-12-02-pick-seguro-6|1651675|To Win Either Half|Away|Pablo Torre",
   "clave|2026-12-02-pick-seguro|1570561|Total - Home|Over 0.5|O. Óskarsson",
   "clave|2026-12-02-pick-tip-2|1570555|Match Winner|Home|Fermín",
+  "clave|2026-12-03-combi-loca|1651658|Total - Away|Over 1.5|A. Budimir",
+  "clave|2026-12-03-combi-loca|1651658|Total - Away|Over 1.5|Rubén García",
   "clave|2026-12-03-combi-loca|1651670|Match Winner|Away|Pepelu",
+  "clave|2026-12-03-combi-multi|1651658|Match Winner|Away|A. Budimir",
+  "clave|2026-12-03-combi-multi|1651658|Match Winner|Away|Rubén García",
   "clave|2026-12-03-combi-multi|1651676|Match Winner|Away|E. Ünal",
+  "clave|2026-12-03-combi-tres|1651658|Match Winner|Away|A. Budimir",
+  "clave|2026-12-03-combi-tres|1651658|Match Winner|Away|Rubén García",
   "clave|2026-12-03-loca-th-0030-duelo|1557496|Away Player Shots|Joshua King - 2|Oscar Bobb",
   "clave|2026-12-03-loca-th-noche-2130-duelo|1557496|Away Player Shots|Joshua King - 2|Oscar Bobb",
   "clave|2026-12-03-loca-th-noche-2200-tiros|1557496|Away Player Shots|Joshua King - 2|Oscar Bobb",
@@ -507,296 +507,6 @@
    "xi": [],
    "banquillo": [],
    "equipos": {}
-  },
-  "1651672": {
-   "hora": "2026-12-01T20:44:46.086904+01:00",
-   "xi": [
-    "Guille Súnico",
-    "Marcos Lopes",
-    "Fran González",
-    "Borja López",
-    "Jean Lauture",
-    "Pablo Cortés",
-    "César Moreno",
-    "Moustapha Gning",
-    "Sebastián Alejandro Flores",
-    "Amin Bouzaig",
-    "Víctor Charlez",
-    "Alex Padilla",
-    "Jesús Areso",
-    "Alejandro Rego Mora",
-    "Yeray Álvarez",
-    "Johaneko Louis Jean",
-    "Nico Serrano",
-    "Mikel Jauregizar",
-    "Beñat Prados",
-    "Álvaro Djaló",
-    "Peio Canales",
-    "Robert Navarro"
-   ],
-   "banquillo": [
-    "Iván Martínez",
-    "Rafa Roldán",
-    "Marcos Fernández",
-    "Pelayo Suarez",
-    "Justin Daniel Mc Grew",
-    "Jaime Fernández",
-    "Jorge Domínguez",
-    "Luis Roldán",
-    "Aitor Aranzabe",
-    "Iker León Gutiérrez",
-    "Jonathan González",
-    "Unai Simón",
-    "Beñat Larrea",
-    "Hugo Rincón",
-    "Aitor Paredes",
-    "Aymeric Laporte",
-    "Iñigo Ruiz de Galarreta",
-    "Beñat Gerenabarrena",
-    "Nico Williams",
-    "Oihan Sancet",
-    "Iñaki Williams",
-    "Álex Berenguer",
-    "Jesus Vizcay Hurtado"
-   ],
-   "equipos": {
-    "717": [
-     {
-      "n": "Guille Súnico",
-      "pos": "G"
-     },
-     {
-      "n": "Marcos Lopes",
-      "pos": "D"
-     },
-     {
-      "n": "Fran González",
-      "pos": "D"
-     },
-     {
-      "n": "Borja López",
-      "pos": "D"
-     },
-     {
-      "n": "Jean Lauture",
-      "pos": "D"
-     },
-     {
-      "n": "Pablo Cortés",
-      "pos": "M"
-     },
-     {
-      "n": "César Moreno",
-      "pos": "M"
-     },
-     {
-      "n": "Moustapha Gning",
-      "pos": "M"
-     },
-     {
-      "n": "Sebastián Alejandro Flores",
-      "pos": "M"
-     },
-     {
-      "n": "Amin Bouzaig",
-      "pos": "F"
-     },
-     {
-      "n": "Víctor Charlez",
-      "pos": "F"
-     }
-    ],
-    "531": [
-     {
-      "n": "Alex Padilla",
-      "pos": "G"
-     },
-     {
-      "n": "Jesús Areso",
-      "pos": "D"
-     },
-     {
-      "n": "Alejandro Rego Mora",
-      "pos": "D"
-     },
-     {
-      "n": "Yeray Álvarez",
-      "pos": "D"
-     },
-     {
-      "n": "Johaneko Louis Jean",
-      "pos": "D"
-     },
-     {
-      "n": "Nico Serrano",
-      "pos": "M"
-     },
-     {
-      "n": "Mikel Jauregizar",
-      "pos": "M"
-     },
-     {
-      "n": "Beñat Prados",
-      "pos": "M"
-     },
-     {
-      "n": "Álvaro Djaló",
-      "pos": "M"
-     },
-     {
-      "n": "Peio Canales",
-      "pos": "F"
-     },
-     {
-      "n": "Robert Navarro",
-      "pos": "F"
-     }
-    ]
-   }
-  },
-  "1651663": {
-   "hora": "2026-12-01T20:44:46.086904+01:00",
-   "xi": [
-    "David Pinto Robador",
-    "Imanol Barace",
-    "Diego Espejo",
-    "Sergi Molina",
-    "Alex Macías",
-    "Chus Villar",
-    "Yael Ballesteros",
-    "Giovanni Zarfino",
-    "Diego Diaz",
-    "Iker Burgos",
-    "Marco",
-    "Diego Conde",
-    "Angel Ortiz",
-    "Diego Llorente",
-    "Valentín Gómez",
-    "Junior Firpo",
-    "Facundo Bernal",
-    "Álvaro Fidalgo",
-    "Nelson Deossa",
-    "José Morante",
-    "Troy Parrott",
-    "Rodrigo Riquelme"
-   ],
-   "banquillo": [
-    "Alfonso Liceras",
-    "Carlos Cordero",
-    "Ismael Bekhoucha",
-    "Edu Sánchez",
-    "Luka Lecic",
-    "Nordin Al Lal",
-    "Rodrigo Escudero",
-    "Alfred Gøthler",
-    "Héctor Areosa",
-    "Álvaro Valles",
-    "Fran García",
-    "Natan",
-    "Héctor Bellerín",
-    "Marc Bartra",
-    "Marc Roca",
-    "Antony",
-    "Abdessamad Ezzalzouli",
-    "Pablo Fornals",
-    "Dani Ceballos",
-    "Isco",
-    "Cucho Hernández"
-   ],
-   "equipos": {
-    "24612": [
-     {
-      "n": "David Pinto Robador",
-      "pos": "G"
-     },
-     {
-      "n": "Imanol Barace",
-      "pos": "D"
-     },
-     {
-      "n": "Diego Espejo",
-      "pos": "D"
-     },
-     {
-      "n": "Sergi Molina",
-      "pos": "D"
-     },
-     {
-      "n": "Alex Macías",
-      "pos": "D"
-     },
-     {
-      "n": "Chus Villar",
-      "pos": "M"
-     },
-     {
-      "n": "Yael Ballesteros",
-      "pos": "M"
-     },
-     {
-      "n": "Giovanni Zarfino",
-      "pos": "M"
-     },
-     {
-      "n": "Diego Diaz",
-      "pos": "M"
-     },
-     {
-      "n": "Iker Burgos",
-      "pos": "F"
-     },
-     {
-      "n": "Marco",
-      "pos": "F"
-     }
-    ],
-    "543": [
-     {
-      "n": "Diego Conde",
-      "pos": "G"
-     },
-     {
-      "n": "Angel Ortiz",
-      "pos": "D"
-     },
-     {
-      "n": "Diego Llorente",
-      "pos": "D"
-     },
-     {
-      "n": "Valentín Gómez",
-      "pos": "D"
-     },
-     {
-      "n": "Junior Firpo",
-      "pos": "D"
-     },
-     {
-      "n": "Facundo Bernal",
-      "pos": "M"
-     },
-     {
-      "n": "Álvaro Fidalgo",
-      "pos": "M"
-     },
-     {
-      "n": "Nelson Deossa",
-      "pos": "M"
-     },
-     {
-      "n": "José Morante",
-      "pos": "F"
-     },
-     {
-      "n": "Troy Parrott",
-      "pos": "F"
-     },
-     {
-      "n": "Rodrigo Riquelme",
-      "pos": "F"
-     }
-    ]
-   }
   },
   "1570561": {
    "hora": "2026-12-02T18:33:43.659351+01:00",
@@ -3090,10 +2800,147 @@
    }
   },
   "1651658": {
-   "hora": "2026-12-03T20:34:38.834949+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-03T20:45:30.803703+01:00",
+   "xi": [
+    "Jon Altamira",
+    "Ekain Diaz",
+    "Iker Torre",
+    "Javi Entreca",
+    "Asier Hernaiz",
+    "Txaber Ajuriagoikoa",
+    "Eder Aguirregomezcorta",
+    "Aitor Intxausti",
+    "Iker Rekagorri",
+    "José Luis",
+    "Jon Etxaniz",
+    "Rafa Fernandez",
+    "Iñigo Arguibide",
+    "Alejandro Catena",
+    "Jorge Herrando",
+    "Unai Santos",
+    "Lucas Torró",
+    "Iker Muñoz",
+    "Romain Del Castillo",
+    "Asier Osambela",
+    "Kike Barja",
+    "Raúl García de Haro"
+   ],
+   "banquillo": [
+    "Xabier Murgoitio",
+    "Joseba Muguruza",
+    "Ignacio Angulo Govea",
+    "Aritz Petralanda",
+    "Xalbat Larralde",
+    "Gorka Agirre",
+    "Jon Azkuna Larrea",
+    "Peru Candaudap Yaniz",
+    "Unax Benito",
+    "Unai Bikandi Ortega",
+    "Guillermo",
+    "Sergio Herrera",
+    "Jon Moncayola",
+    "Mauro Echegoyen",
+    "Jonathan Dubasin",
+    "Aimar Oroz",
+    "Raúl Moro",
+    "Rubén García",
+    "Moi Gómez",
+    "Ante Budimir"
+   ],
+   "equipos": {
+    "9380": [
+     {
+      "n": "Jon Altamira",
+      "pos": "G"
+     },
+     {
+      "n": "Ekain Diaz",
+      "pos": "D"
+     },
+     {
+      "n": "Iker Torre",
+      "pos": "D"
+     },
+     {
+      "n": "Javi Entreca",
+      "pos": "D"
+     },
+     {
+      "n": "Asier Hernaiz",
+      "pos": "D"
+     },
+     {
+      "n": "Txaber Ajuriagoikoa",
+      "pos": "M"
+     },
+     {
+      "n": "Eder Aguirregomezcorta",
+      "pos": "M"
+     },
+     {
+      "n": "Aitor Intxausti",
+      "pos": "M"
+     },
+     {
+      "n": "Iker Rekagorri",
+      "pos": "M"
+     },
+     {
+      "n": "José Luis",
+      "pos": "M"
+     },
+     {
+      "n": "Jon Etxaniz",
+      "pos": "F"
+     }
+    ],
+    "727": [
+     {
+      "n": "Rafa Fernandez",
+      "pos": "G"
+     },
+     {
+      "n": "Iñigo Arguibide",
+      "pos": "D"
+     },
+     {
+      "n": "Alejandro Catena",
+      "pos": "D"
+     },
+     {
+      "n": "Jorge Herrando",
+      "pos": "D"
+     },
+     {
+      "n": "Unai Santos",
+      "pos": "D"
+     },
+     {
+      "n": "Lucas Torró",
+      "pos": "M"
+     },
+     {
+      "n": "Iker Muñoz",
+      "pos": "M"
+     },
+     {
+      "n": "Romain Del Castillo",
+      "pos": "M"
+     },
+     {
+      "n": "Asier Osambela",
+      "pos": "M"
+     },
+     {
+      "n": "Kike Barja",
+      "pos": "M"
+     },
+     {
+      "n": "Raúl García de Haro",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1651683": {
    "hora": "2026-12-03T20:34:38.834949+01:00",
@@ -3242,7 +3089,7 @@
    }
   },
   "1651662": {
-   "hora": "2026-12-03T20:34:38.834949+01:00",
+   "hora": "2026-12-03T20:45:30.803703+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
