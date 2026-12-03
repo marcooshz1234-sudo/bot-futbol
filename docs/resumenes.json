@@ -4547,14 +4547,14 @@
   },
   "2026-12-03": {
     "dia": "2026-12-03",
-    "total": 4,
+    "total": 6,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 4,
+      "pendiente": 6,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 4
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -4580,13 +4580,25 @@
         "titulo": "Jan Paul van Hecke: 1+ remate",
         "estado": "pendiente",
         "cuota": 1.62
+      },
+      {
+        "id": "2026-12-03-pick-seguro-4",
+        "titulo": "Pedro Porro: comete 1+ falta",
+        "estado": "pendiente",
+        "cuota": 1.53
+      },
+      {
+        "id": "2026-12-03-combi-tres",
+        "titulo": "Vamos con la combi del jueves familia 🔥",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 5
+      "total": 8
     },
-    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,34 · pendiente\n⏳ Gana el Getafe · 1,60 · pendiente\n⏳ 🪜 Reto escalera · Día 3/7 · pendiente\n⏳ Jan Paul van Hecke: 1+ remate · 1,62 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,34 · pendiente\n⏳ Gana el Getafe · 1,60 · pendiente\n⏳ 🪜 Reto escalera · Día 3/7 · pendiente\n⏳ Jan Paul van Hecke: 1+ remate · 1,62 · pendiente\n⏳ Pedro Porro: comete 1+ falta · 1,53 · pendiente\n⏳ Vamos con la combi del jueves familia 🔥 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
   }
 }
