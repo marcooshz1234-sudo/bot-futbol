@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-03",
- "generado": "2026-12-03T21:24+01:00",
+ "generado": "2026-12-03T21:54+01:00",
  "rango": [
   "2026-12-03",
   "2026-12-06"
@@ -1853,18 +1853,6 @@
      "hora": "2026-12-04T20:45"
     },
     {
-     "sel": "1552844|Away Player Shots|Achraf Hakimi - 2",
-     "texto": "Achraf Hakimi: 2+ remates",
-     "cuota": 1.8,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,22 por 90' (1-2-2-2-3)",
-     "nota": 0.8921428571428572,
-     "equipo": "Paris Saint Germain",
-     "lado": "V",
-     "partido": "Toulouse–Paris Saint Germain",
-     "hora": "2026-12-04T20:45"
-    },
-    {
      "sel": "1552844|Match Winner|Away",
      "texto": "Gana Paris Saint Germain",
      "cuota": 1.45,
@@ -1875,7 +1863,7 @@
      "hora": "2026-12-04T20:45"
     }
    ],
-   "cuota": 7.06
+   "cuota": 3.92
   },
   {
    "equipo": "Strasbourg",
