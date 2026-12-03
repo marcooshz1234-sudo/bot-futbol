@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-03",
- "generado": "2026-12-03T13:12+01:00",
+ "generado": "2026-12-03T13:44+01:00",
  "rango": [
   "2026-12-03",
   "2026-12-06"
@@ -712,40 +712,6 @@
     }
    ],
    "cuota": 3.17
-  },
-  {
-   "equipo": "Tottenham",
-   "liga": "Premier League",
-   "partido": "Tottenham–Fulham",
-   "hora": "2026-12-03T21:00",
-   "logo": "https://media.api-sports.io/football/teams/47.png",
-   "patas": [
-    {
-     "sel": "1557496|Player Fouls Committed|Pedro Porro - 1",
-     "texto": "Pedro Porro: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,06 por 90' (1-0-3-2-4-1)",
-     "nota": 0.9060000000000001,
-     "equipo": "Tottenham",
-     "lado": "L",
-     "partido": "Tottenham–Fulham",
-     "hora": "2026-12-03T21:00"
-    },
-    {
-     "sel": "1557496|Player Fouls Committed|Jan Paul van Hecke - 1",
-     "texto": "Jan Paul van Hecke: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,33 por 90' (1-2-1-2-0-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "Tottenham",
-     "lado": "L",
-     "partido": "Tottenham–Fulham",
-     "hora": "2026-12-03T21:00"
-    }
-   ],
-   "cuota": 2.29
   },
   {
    "equipo": "Fulham",
@@ -2353,12 +2319,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     },
     {
-     "sel": "1557496|Player Fouls Committed|Pedro Porro - 1",
-     "texto": "Pedro Porro: comete 1+ falta",
-     "cuota": 1.53,
+     "sel": "1557496|Player Fouls Committed|Jan Paul van Hecke - 1",
+     "texto": "Jan Paul van Hecke: comete 1+ falta",
+     "cuota": 1.5,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,06 por 90' (1-0-3-2-4-1)",
-     "nota": 0.9060000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,33 por 90' (1-2-1-2-0-2)",
+     "nota": 0.9000000000000001,
      "equipo": "Tottenham",
      "lado": "L",
      "partido": "Tottenham–Fulham",
@@ -2394,7 +2360,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/9580.png"
     }
    ],
-   "cuota": 20.36,
+   "cuota": 19.96,
    "prob": 0.257
   },
   {
@@ -2443,14 +2409,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     },
     {
-     "sel": "1557496|Player Fouls Committed|Jan Paul van Hecke - 1",
-     "texto": "Jan Paul van Hecke: comete 1+ falta",
-     "cuota": 1.5,
+     "sel": "1557496|Player Fouls Committed|Oscar Bobb - 1",
+     "texto": "Oscar Bobb: comete 1+ falta",
+     "cuota": 1.73,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,33 por 90' (1-2-1-2-0-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "Tottenham",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (0-1-2-1-1-1)",
+     "nota": 0.9460000000000001,
+     "equipo": "Fulham",
+     "lado": "V",
      "partido": "Tottenham–Fulham",
      "hora": "2026-12-03T21:00",
      "liga": "Premier League",
@@ -2499,7 +2465,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/9580.png"
     }
    ],
-   "cuota": 19.81,
+   "cuota": 22.85,
    "prob": 0.191
   },
   {
@@ -2548,21 +2514,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     },
     {
-     "sel": "1557496|Player Fouls Committed|Oscar Bobb - 1",
-     "texto": "Oscar Bobb: comete 1+ falta",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (0-1-2-1-1-1)",
-     "nota": 0.9460000000000001,
-     "equipo": "Fulham",
-     "lado": "V",
-     "partido": "Tottenham–Fulham",
-     "hora": "2026-12-03T21:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/47.png",
-     "logo_v": "https://media.api-sports.io/football/teams/36.png"
-    },
-    {
      "sel": "1638134|Away Player Shots|Darryl Bakola - 1",
      "texto": "Darryl Bakola: 1+ remate",
      "cuota": 1.44,
@@ -2602,10 +2553,24 @@
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/732.png",
      "logo_v": "https://media.api-sports.io/football/teams/9580.png"
+    },
+    {
+     "sel": "1557496|Away Player Shots Total|Over 10.5",
+     "texto": "Fulham: más de 10,5 remates",
+     "cuota": 1.8,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (13-18-12-14-14-11-5-8)",
+     "nota": 0.7699999999999999,
+     "lado": "V",
+     "partido": "Tottenham–Fulham",
+     "hora": "2026-12-03T21:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/47.png",
+     "logo_v": "https://media.api-sports.io/football/teams/36.png"
     }
    ],
-   "cuota": 19.71,
-   "prob": 0.184
+   "cuota": 20.5,
+   "prob": 0.161
   },
   {
    "clave": "todo-2026-12-05",

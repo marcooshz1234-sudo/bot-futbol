@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03 13:34",
+ "actualizado": "2026-12-03 13:45",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 573,
-   "hoy": 2,
+   "seguidores": 575,
+   "hoy": 4,
    "serie": [
     553,
     556,
@@ -50,12 +50,12 @@
     569,
     574,
     571,
-    573
+    575
    ]
   }
  },
- "total": 5084,
- "total_hoy": 5,
+ "total": 5086,
+ "total_hoy": 7,
  "likes_hoy": 0,
  "proximo": {
   "hora": "14:30",
@@ -320,7 +320,7 @@
    "instagram": 59,
    "threads": 4451,
    "facebook": 1,
-   "telegram": 573
+   "telegram": 575
   }
  },
  "tipos_instagram": {
