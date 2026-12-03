@@ -4535,5 +4535,18 @@
     "rojo_de": "2026-12-03-pick-seguro-5",
     "requiere_ok": true,
     "sin_instagram": true
+  },
+  {
+    "id": "2026-12-03-balance-auto",
+    "fecha": "2026-12-03T23:15",
+    "texto": "📊 RESUMEN DEL JUEVES 🍀\n\n✅ 3 de 6 picks en verde\n\n😤 Se nos escaparon:\n🔸 Gana el Getafe @1,60 · Real Ávila 1–0 Getafe\n🔸 Ambos marcan en Amorebieta–Osasuna @1,80 · Amorebieta 0–3 Osasuna\n🔸 Darryl Bakola: 1+ tiros @1,44 · Juventus 2–1 Sassuolo (0 de 1 tiro)\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-03-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
