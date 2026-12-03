@@ -4547,14 +4547,14 @@
   },
   "2026-12-03": {
     "dia": "2026-12-03",
-    "total": 14,
+    "total": 15,
     "cuentas": {
       "verde": 3,
       "rojo": 6,
-      "pendiente": 5,
+      "pendiente": 6,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -4640,6 +4640,12 @@
         "titulo": "🧨 COMBI POR 72,52 🧨",
         "estado": "pendiente",
         "cuota": 72.52
+      },
+      {
+        "id": "2026-12-04-loca-th-noche-2330-x50",
+        "titulo": "🤑 COMBI x42,71 🤑",
+        "estado": "pendiente",
+        "cuota": 42.71
       }
     ],
     "picks": {
@@ -4647,6 +4653,6 @@
       "rojo": 7,
       "total": 14
     },
-    "texto": "📊 BALANCE DEL JUEVES: 3 DE 9 EN VERDE 📊\n\n❌ 🤺 EL DUELO DE TIROS 🤺 · 2,34\n❌ Gana el Getafe · 1,60\n❌ 🪜 Reto escalera · Día 3/7\n✅ Jan Paul van Hecke: 1+ remate · 1,62\n✅ Pedro Porro: comete 1+ falta · 1,53\n❌ Vamos con la combi del jueves familia 🔥\n❌ Darryl Bakola: 1+ remate · 1,44\n❌ Y para los valientes, la loca del jueves 🤪🔥\n✅ Zaragoza o empate · 1,40\n⏳ 🧨 LA CENTENARIA x105 🧨 · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 3,17 · pendiente\n⏳ 💰🚀 LA DE x40,90 💰🚀 · 40,90 · pendiente\n⏳ 🎰 COMBI x214 🎰 · pendiente\n⏳ 🧨 COMBI POR 72,52 🧨 · 72,52 · pendiente\n\n✅ 3 acertadas · ❌ 6 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 3 DE 9 EN VERDE 📊\n\n❌ 🤺 EL DUELO DE TIROS 🤺 · 2,34\n❌ Gana el Getafe · 1,60\n❌ 🪜 Reto escalera · Día 3/7\n✅ Jan Paul van Hecke: 1+ remate · 1,62\n✅ Pedro Porro: comete 1+ falta · 1,53\n❌ Vamos con la combi del jueves familia 🔥\n❌ Darryl Bakola: 1+ remate · 1,44\n❌ Y para los valientes, la loca del jueves 🤪🔥\n✅ Zaragoza o empate · 1,40\n⏳ 🧨 LA CENTENARIA x105 🧨 · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 3,17 · pendiente\n⏳ 💰🚀 LA DE x40,90 💰🚀 · 40,90 · pendiente\n⏳ 🎰 COMBI x214 🎰 · pendiente\n⏳ 🧨 COMBI POR 72,52 🧨 · 72,52 · pendiente\n⏳ 🤑 COMBI x42,71 🤑 · 42,71 · pendiente\n\n✅ 3 acertadas · ❌ 6 falladas · ⏳ 6 sin resolver"
   }
 }

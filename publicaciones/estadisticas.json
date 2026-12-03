@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03 23:25",
+ "actualizado": "2026-12-03 23:35",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 574,
-   "hoy": 3,
+   "seguidores": 575,
+   "hoy": 4,
    "serie": [
     553,
     556,
@@ -50,17 +50,17 @@
     569,
     574,
     571,
-    574
+    575
    ]
   }
  },
- "total": 5085,
- "total_hoy": 6,
+ "total": 5086,
+ "total_hoy": 7,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "23:30",
-  "dia": "2026-12-03",
-  "titulo": "Combi x42,71"
+  "hora": "00:00",
+  "dia": "2026-12-04",
+  "titulo": "Partidos de hoy - ganadores"
  },
  "ayer": {
   "aciertos": 2,
@@ -320,7 +320,7 @@
    "instagram": 59,
    "threads": 4451,
    "facebook": 1,
-   "telegram": 574
+   "telegram": 575
   }
  },
  "tipos_instagram": {
