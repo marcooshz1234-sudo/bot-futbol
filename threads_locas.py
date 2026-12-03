@@ -389,6 +389,22 @@ def frec_jugador(fid, mercado, nombre, campo, n, lado=None):
     return None
 
 
+COPA_CUOTA_MAX = 1.80
+
+
+def lado_de(mercado, opcion):
+    """03/12: de qué equipo es la pata, si es de uno solo («Total - Away», «Match Winner | Away», «Corners 1x2 | Home»…).
+    None si es de los dos (goles del partido, ambos marcan, doble oportunidad con empate y el otro…)."""
+    m, o = mercado.lower(), opcion.strip().lower()
+    if o in ("home", "away") and "double" not in m:
+        return o
+    if m.startswith(("total - home", "home ")) or " - home" in m:
+        return "home"
+    if m.startswith(("total - away", "away ")) or " - away" in m:
+        return "away"
+    return None
+
+
 def respaldado(fid, mercado, opcion):
     """¿Los datos respaldan la pata? Jugadores: que lo cumpla en sus últimos 10 (tiros/faltas/a puerta: 60 %;
     goleador: al menos lo que dice la cuota). Equipos: que el % de los dos equipos (últimos 10, como los picks de
@@ -423,6 +439,18 @@ def respaldado(fid, mercado, opcion):
                 if na >= P.MIN_PARTIDOS and nb >= P.MIN_PARTIDOS:
                     frec = (a + b) / (na + nb)
                     ok = frec >= implicita and min(a / na, b / nb) >= RESP_MIN_EQ * implicita
+                else:
+                    # 03/12 (Marcos: «que meta esos partidos también, solo para Threads»): Copa contra un equipo
+                    # pequeño sin datos (Atlético Paso–Sevilla, Real Ávila–Getafe…). Vale una pata del equipo CON
+                    # datos (su victoria, sus goles, sus córners, que gane una parte…) si él solo lo cumple al menos
+                    # tanto como dice la cuota
+                    # tanto como dice la cuota, o si la cuota es de @1,80 o menos (contra un Segunda RFEF la casa ya
+                    # pone al grande muy favorito, y su historial es contra rivales de Primera)
+                    lado = lado_de(mercado, opcion)
+                    if lado == "home" and na >= P.MIN_PARTIDOS and nb < P.MIN_PARTIDOS:
+                        ok = a / na >= implicita or c <= COPA_CUOTA_MAX
+                    elif lado == "away" and nb >= P.MIN_PARTIDOS and na < P.MIN_PARTIDOS:
+                        ok = b / nb >= implicita or c <= COPA_CUOTA_MAX
     except Exception as e:
         print("respaldo:", mercado, opcion, str(e)[:80])
         ok = False
