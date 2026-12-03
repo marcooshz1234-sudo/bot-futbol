@@ -4523,5 +4523,17 @@
     "verde_de": "2026-12-03-pick-seguro-6",
     "enviado": "2026-12-03T23:07",
     "mensaje_id": 736
+  },
+  {
+    "id": "2026-12-03-rojo-auto-2026-12-03-pick-seguro-5",
+    "fecha": "2026-12-03T23:13",
+    "texto": "Hoy no ha podido ser ❌\n\n❌ Darryl Bakola: 1+ tiros (Juventus – Sassuolo 2–1)\n\nAquí se marcan también los fallos. Mañana volvemos con todo 💪",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "rojo",
+    "rojo_de": "2026-12-03-pick-seguro-5",
+    "requiere_ok": true,
+    "sin_instagram": true
   }
 ]
