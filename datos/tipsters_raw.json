@@ -5130,13 +5130,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/101387",
-   "fecha": "2026-11-29T18:20",
-   "texto": "✅✅✅✅\n\nCOMENZAMOS EL DOMINGO POR TODO LO ALTO! Nos llevamos este over 2.5 goles en apenas 40 minutos de partido señores! Lectura espectacular para llevarnos este apueston desde Suiza. Seguimos trabajando en la jornada de la tarde y tendremos más contenido. Atentos!!! 💚🤝",
-   "foto": false,
-   "visto": "2026-11-29T18:23"
-  },
-  {
    "id": "-1001550157115/101390",
    "fecha": "2026-11-29T18:49",
    "texto": "",
@@ -6616,6 +6609,13 @@
    "foto": true,
    "visto": "2026-12-03T11:56",
    "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101595.jpg"
+  },
+  {
+   "id": "-1001550157115/101596",
+   "fecha": "2026-12-03T11:58",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-03T12:10"
   }
  ],
  "MisterBasquet 🏀": [
@@ -22099,34 +22099,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196669",
-   "fecha": "2026-11-28T18:49",
-   "texto": "¡STAKAZO 10 PREMIUM! 🏆\n\n🎯🌏 Dardos - Players Championship:\n\n💶 Zonneveld hace Mas 5.5 180s",
-   "foto": false,
-   "visto": "2026-11-28T18:59"
-  },
-  {
-   "id": "-1001233274610/196670",
-   "fecha": "2026-11-28T21:03",
-   "texto": "Tétrico Zonneveld que solo hace 3 ✖️",
-   "foto": false,
-   "visto": "2026-11-28T21:05"
-  },
-  {
-   "id": "-1001233274610/196673",
-   "fecha": "2026-11-28T21:04",
-   "texto": "Atentos que va lo mas esperado del dia.",
-   "foto": false,
-   "visto": "2026-11-28T21:05"
-  },
-  {
-   "id": "-1001233274610/196672",
-   "fecha": "2026-11-28T21:04",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-28T21:05"
-  },
-  {
    "id": "-1001233274610/196671",
    "fecha": "2026-11-28T21:04",
    "texto": "",
@@ -23580,6 +23552,37 @@
    "texto": "☝️✅ Toca ponerse a verdear, en Dardos estamos tambien a otro nivel 👀",
    "foto": false,
    "visto": "2026-12-03T11:02"
+  },
+  {
+   "id": "-1001233274610/196876",
+   "fecha": "2026-12-03T12:06",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-03T12:10",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196876.jpg"
+  },
+  {
+   "id": "-1001233274610/196875",
+   "fecha": "2026-12-03T12:06",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-03T12:10"
+  },
+  {
+   "id": "-1001233274610/196874",
+   "fecha": "2026-12-03T12:06",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-03T12:10",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196874.jpg"
+  },
+  {
+   "id": "-1001233274610/196877",
+   "fecha": "2026-12-03T12:07",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-03T12:10",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196877.jpg"
   }
  ],
  "Pick Maestro": [
