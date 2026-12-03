@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03 08:16",
+ "actualizado": "2026-12-03 08:25",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,17 +58,20 @@
  "total_hoy": 1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:30",
+  "hora": "10:30",
   "dia": "2026-12-03",
-  "titulo": "Vamos con otro pick"
+  "titulo": "Vamos con el pick de hoy familia"
  },
- "ayer": null,
+ "ayer": {
+  "aciertos": 2,
+  "total": 4
+ },
  "escalera": {
-  "dia": 2,
+  "dia": 3,
   "de": 7,
-  "stake": 36.0,
-  "objetivo": 72.72,
-  "fecha": "2026-12-02"
+  "stake": 72.72,
+  "objetivo": 130.9,
+  "fecha": "2026-12-03"
  },
  "historial": {
   "2026-10-23": {
