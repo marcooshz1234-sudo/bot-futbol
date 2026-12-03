@@ -6914,7 +6914,12 @@
    "Eliminatoria de Copa a partido único: el que vaya por detrás tiene que arriesgar y eso abre el marcador",
    "Emmen llega con cuatro derrotas seguidas y encaja con facilidad; Utrecht, de Eredivisie, tiene pegada para marcar pronto"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1648193,
+  "analisis": {
+   "liga": "KNVB Beker",
+   "prob_cuota": 0.658
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -6932,7 +6937,12 @@
    "El Tottenham en casa suele llevar la iniciativa: más tiros y más saques de esquina que el rival",
    "Derbi londinense con mucho contacto en el centro del campo, lo que favorece las faltas de los mediocentros"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1557496,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.133
+  }
  },
  {
   "tipster": "Tipster Pérez",
@@ -6950,7 +6960,12 @@
   ],
   "dia": "2026-12-03",
   "hora": "21:00",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651662,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.667
+  }
  },
  {
   "tipster": "TRADER FOOTBALL",
@@ -6967,7 +6982,13 @@
   ],
   "dia": "2026-12-03",
   "hora": "21:00",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651658,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.62,
+   "prob_cuota": 0.606
+  }
  },
  {
   "tipster": "STAKE REAL",
@@ -6984,7 +7005,12 @@
   ],
   "dia": "2026-12-03",
   "hora": "21:00",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1638134,
+  "analisis": {
+   "liga": "Coppa Italia",
+   "prob_cuota": 0.602
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -7002,7 +7028,12 @@
   ],
   "dia": "2026-12-03",
   "hora": "21:00",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651670,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.581
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -7020,7 +7051,12 @@
   ],
   "dia": "2026-12-03",
   "hora": "21:00",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651658,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.637
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -7038,7 +7074,12 @@
   ],
   "dia": "2026-12-03",
   "hora": "21:00",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651662,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.714
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -7056,7 +7097,12 @@
   ],
   "dia": "2026-12-03",
   "hora": "21:00",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651683,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.602
+  }
  },
  {
   "tipster": "Pick Maestro",
@@ -7074,7 +7120,13 @@
   ],
   "dia": "2026-12-03",
   "hora": "21:00",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1651670,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.67,
+   "prob_cuota": 0.602
+  }
  },
  {
   "tipster": "ICARDI PICKS",
@@ -7091,6 +7143,31 @@
   ],
   "dia": "2026-12-03",
   "hora": "21:00",
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1638134,
+  "analisis": {
+   "liga": "Coppa Italia",
+   "prob_cuota": 0.637
+  }
+ },
+ {
+  "tipster": "TipsPro🤙",
+  "fuente": "-1001262785423/10290",
+  "dia": "2026-12-03",
+  "local": "Amorebieta",
+  "visitante": "Osasuna",
+  "partido_id": 1651658,
+  "texto": "Amorebieta marca 2 o más",
+  "mercado": "Total - Home",
+  "opcion": "Over 1.5",
+  "cuota": null,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 3.75,
+   "prob_cuota": 0.267
+  }
  }
 ]
