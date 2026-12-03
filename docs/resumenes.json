@@ -4357,8 +4357,8 @@
     "cuentas": {
       "verde": 3,
       "rojo": 22,
-      "pendiente": 3,
-      "sin_datos": 1,
+      "pendiente": 1,
+      "sin_datos": 3,
       "no_jugo": 0,
       "sin_resolver": 4
     },
@@ -4528,13 +4528,13 @@
       {
         "id": "2026-12-03-loca-th-noche-2130-duelo",
         "titulo": "🥊 EL DUELO DE TIROS 🥊",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 2.34
       },
       {
         "id": "2026-12-03-loca-th-noche-2200-tiros",
         "titulo": "🎯 COMBI DE TIROS · TOTTENHAM vs FULHAM 🎯",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 3.18
       }
     ],
@@ -4543,24 +4543,24 @@
       "rojo": 36,
       "total": 76
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 3 DE 25 EN VERDE 📊\n\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🧨 LA CENTENARIA x50,74 🧨 · 50,74\n❌ ⚽ AMBOS MARCAN HOY ⚽\n✅ ⚔️ EL DUELO DE TIROS ⚔️ · 2,47\n❌ 🧨 LA DE x18,68 🧨 · 18,68\n❌ 🕘 TODO A LAS 20:30 🕘 · 5,34\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 16,95\n❌ 🤑💸 LA LOCURA DE x291 🤑💸\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 💶 RETO: DE 1€ A 915€ 💶\n❌ 🎯 COMBI DE TIROS · BARCELONA vs ATLETICO MADRID 🎯 · 5,35\n❌ Real Sociedad marca · 1,36\n✅ 🪜 Reto escalera · Día 2/7\n❌ 🤑💸 COMBI POR 67,59 🤑💸 · 67,59\n❌ ⏳ TODO A LAS 20:30 ⏳ · 3,41\n❌ 🧨 COMBI x36,74 🧨 · 36,74\n❌ David Hancko: 1+ remate · 1,67\n⏳ Goncalo Guedes: 2+ remates · 1,40 · pendiente\n❌ 🤪 LA LOCURA DE x227 🤪\n❔ Ruben Dias: comete 1+ falta · 1,44 · faltan datos\n❌ 🤑💸 COMBI x466 🤑💸\n❌ Mallorca gana alguna de las dos partes · 1,44\n❌ 🚨 COMBI ASTON VILLA – EVERTON 🚨 · 4,30\n❌ Cole Palmer: comete 1+ falta · 1,80\n❌ El partido de la noche, con un jugador en el foco 🎯 · 1,67\n✅ Hoy hay partidazo: Newcastle 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n❌ Hoy hay partidazo: Barcelona 🆚 Atletico Madrid 🇪🇸⭐\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,34 · pendiente\n⏳ 🎯 COMBI DE TIROS · TOTTENHAM vs FULHAM 🎯 · 3,18 · pendiente\n\n✅ 3 acertadas · ❌ 22 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 3 DE 25 EN VERDE 📊\n\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🧨 LA CENTENARIA x50,74 🧨 · 50,74\n❌ ⚽ AMBOS MARCAN HOY ⚽\n✅ ⚔️ EL DUELO DE TIROS ⚔️ · 2,47\n❌ 🧨 LA DE x18,68 🧨 · 18,68\n❌ 🕘 TODO A LAS 20:30 🕘 · 5,34\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 16,95\n❌ 🤑💸 LA LOCURA DE x291 🤑💸\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 💶 RETO: DE 1€ A 915€ 💶\n❌ 🎯 COMBI DE TIROS · BARCELONA vs ATLETICO MADRID 🎯 · 5,35\n❌ Real Sociedad marca · 1,36\n✅ 🪜 Reto escalera · Día 2/7\n❌ 🤑💸 COMBI POR 67,59 🤑💸 · 67,59\n❌ ⏳ TODO A LAS 20:30 ⏳ · 3,41\n❌ 🧨 COMBI x36,74 🧨 · 36,74\n❌ David Hancko: 1+ remate · 1,67\n⏳ Goncalo Guedes: 2+ remates · 1,40 · pendiente\n❌ 🤪 LA LOCURA DE x227 🤪\n❔ Ruben Dias: comete 1+ falta · 1,44 · faltan datos\n❌ 🤑💸 COMBI x466 🤑💸\n❌ Mallorca gana alguna de las dos partes · 1,44\n❌ 🚨 COMBI ASTON VILLA – EVERTON 🚨 · 4,30\n❌ Cole Palmer: comete 1+ falta · 1,80\n❌ El partido de la noche, con un jugador en el foco 🎯 · 1,67\n✅ Hoy hay partidazo: Newcastle 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n❌ Hoy hay partidazo: Barcelona 🆚 Atletico Madrid 🇪🇸⭐\n❔ 🥊 EL DUELO DE TIROS 🥊 · 2,34 · faltan datos\n❔ 🎯 COMBI DE TIROS · TOTTENHAM vs FULHAM 🎯 · 3,18 · faltan datos\n\n✅ 3 acertadas · ❌ 22 falladas · ⏳ 4 sin resolver"
   },
   "2026-12-03": {
     "dia": "2026-12-03",
     "total": 13,
     "cuentas": {
-      "verde": 2,
+      "verde": 0,
       "rojo": 1,
-      "pendiente": 8,
-      "sin_datos": 2,
+      "pendiente": 5,
+      "sin_datos": 7,
       "no_jugo": 0,
-      "sin_resolver": 10
+      "sin_resolver": 12
     },
     "combis": [
       {
         "id": "2026-12-03-loca-th-0030-duelo",
         "titulo": "🤺 EL DUELO DE TIROS 🤺",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 2.34
       },
       {
@@ -4572,25 +4572,25 @@
       {
         "id": "2026-12-03-escalera",
         "titulo": "🪜 Reto escalera · Día 3/7",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-03-pick-seguro-3",
         "titulo": "Jan Paul van Hecke: 1+ remate",
-        "estado": "verde",
+        "estado": "sin_datos",
         "cuota": 1.62
       },
       {
         "id": "2026-12-03-pick-seguro-4",
         "titulo": "Pedro Porro: comete 1+ falta",
-        "estado": "verde",
+        "estado": "sin_datos",
         "cuota": 1.53
       },
       {
         "id": "2026-12-03-combi-tres",
         "titulo": "Vamos con la combi del jueves familia 🔥",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4637,10 +4637,10 @@
       }
     ],
     "picks": {
-      "verde": 6,
+      "verde": 1,
       "rojo": 1,
       "total": 14
     },
-    "texto": "📊 BALANCE DEL JUEVES: 2 DE 3 EN VERDE 📊\n\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,34 · pendiente\n❌ Gana el Getafe · 1,60\n⏳ 🪜 Reto escalera · Día 3/7 · pendiente\n✅ Jan Paul van Hecke: 1+ remate · 1,62\n✅ Pedro Porro: comete 1+ falta · 1,53\n⏳ Vamos con la combi del jueves familia 🔥 · pendiente\n⏳ Darryl Bakola: 1+ remate · 1,44 · pendiente\n❔ Y para los valientes, la loca del jueves 🤪🔥 · faltan datos\n❔ Zaragoza o empate · 1,40 · faltan datos\n⏳ 🧨 LA CENTENARIA x105 🧨 · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 3,17 · pendiente\n⏳ 💰🚀 LA DE x40,90 💰🚀 · 40,90 · pendiente\n⏳ 🎰 COMBI x214 🎰 · pendiente\n\n✅ 2 acertadas · ❌ 1 falladas · ⏳ 10 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 0 DE 1 EN VERDE 📊\n\n❔ 🤺 EL DUELO DE TIROS 🤺 · 2,34 · faltan datos\n❌ Gana el Getafe · 1,60\n❔ 🪜 Reto escalera · Día 3/7 · faltan datos\n❔ Jan Paul van Hecke: 1+ remate · 1,62 · faltan datos\n❔ Pedro Porro: comete 1+ falta · 1,53 · faltan datos\n❔ Vamos con la combi del jueves familia 🔥 · faltan datos\n⏳ Darryl Bakola: 1+ remate · 1,44 · pendiente\n❔ Y para los valientes, la loca del jueves 🤪🔥 · faltan datos\n❔ Zaragoza o empate · 1,40 · faltan datos\n⏳ 🧨 LA CENTENARIA x105 🧨 · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 3,17 · pendiente\n⏳ 💰🚀 LA DE x40,90 💰🚀 · 40,90 · pendiente\n⏳ 🎰 COMBI x214 🎰 · pendiente\n\n✅ 0 acertadas · ❌ 1 falladas · ⏳ 12 sin resolver"
   }
 }
