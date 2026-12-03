@@ -18243,15 +18243,9 @@
    },
    {
     "equipo": 47,
-    "jugador": "T. Adarabioyo",
+    "jugador": "J. Maddison",
     "tipo": "Questionable",
-    "motivo": "Calf Injury"
-   },
-   {
-    "equipo": 47,
-    "jugador": "L. Bergvall",
-    "tipo": "Questionable",
-    "motivo": "Illness"
+    "motivo": "Injury"
    },
    {
     "equipo": 36,
@@ -18280,7 +18274,7 @@
   ],
   "1651658": []
  },
- "ultima": "2026-12-03T04:48:24.922747+01:00",
+ "ultima": "2026-12-03T05:22:18.489484+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
