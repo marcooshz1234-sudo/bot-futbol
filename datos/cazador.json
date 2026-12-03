@@ -79,11 +79,11 @@
    "visitante": "Den Bosch",
    "inicio": "2026-12-03T21:00",
    "texto": "Ambos marcan en Ajax–Den Bosch",
-   "cuota": 2.0,
-   "justa": 1.97,
-   "ev": 0.016,
+   "cuota": 1.91,
+   "justa": 1.79,
+   "ev": 0.07,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Real Jaén",
@@ -94,7 +94,29 @@
    "justa": 1.5,
    "ev": -0.001,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
+  },
+  {
+   "local": "Ajax",
+   "visitante": "Den Bosch",
+   "inicio": "2026-12-03T21:00",
+   "texto": "Más de 2,5 goles en la 2ª parte del Ajax–Den Bosch",
+   "cuota": 2.2,
+   "justa": 2.22,
+   "ev": -0.009,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Ajax",
+   "visitante": "Den Bosch",
+   "inicio": "2026-12-03T21:00",
+   "texto": "Den Bosch marca",
+   "cuota": 1.73,
+   "justa": 1.75,
+   "ev": -0.011,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   },
   {
    "local": "Juventus",
@@ -105,11 +127,11 @@
    "justa": 1.43,
    "ev": -0.018,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-03T20:10",
+  "hora": "2026-12-03T20:30",
   "revisadas": 0,
   "mejor": null
  },
