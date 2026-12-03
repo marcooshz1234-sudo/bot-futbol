@@ -6286,7 +6286,12 @@
   "analisis": {
    "liga": "Copa del Rey",
    "prob_cuota": 0.111
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   8
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -7195,6 +7200,26 @@
    "prob_cuota": 0.444,
    "prob_pinnacle": 0.693,
    "valor_pinnacle": 0.559
+  }
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45220",
+  "dia": "2026-12-03",
+  "local": "Amorebieta",
+  "visitante": "Osasuna",
+  "partido_id": 1651658,
+  "texto": "Gana el Osasuna",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": null,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.48,
+   "prob_cuota": 0.676
   }
  }
 ]
