@@ -6897,5 +6897,41 @@
    2,
    1
   ]
+ },
+ {
+  "tipster": "TRADER FOOTBALL",
+  "fuente": "-1001550157115/101593",
+  "dia": "2026-12-03",
+  "hora": "18:45",
+  "local": "FC Emmen",
+  "visitante": "FC Utrecht",
+  "texto": "Crear apuesta: gol en la 1ª parte + más de 2.5 goles",
+  "mercado": "Crear apuesta",
+  "opcion": "Más de 0.5 goles 1ª mitad + Más de 2.5 goles",
+  "cuota": 1.52,
+  "stake": 3,
+  "argumento": [
+   "Eliminatoria de Copa a partido único: el que vaya por detrás tiene que arriesgar y eso abre el marcador",
+   "Emmen llega con cuatro derrotas seguidas y encaja con facilidad; Utrecht, de Eredivisie, tiene pegada para marcar pronto"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5312",
+  "dia": "2026-12-03",
+  "hora": "21:00",
+  "local": "Tottenham",
+  "visitante": "Fulham",
+  "texto": "Crear apuesta 7.50 (aumento 50%): Tottenham gana alguna parte, más remates y más córners, Williams-Barnet 2+ remates, Tonali 1+ remate, Affengruber y Gallagher 1+ falta, Bassey 1+ falta recibida",
+  "mercado": "Crear apuesta",
+  "opcion": "Tottenham gana cualquier mitad + más remates + más córners + props jugadores",
+  "cuota": 7.5,
+  "stake": 1,
+  "argumento": [
+   "El Tottenham en casa suele llevar la iniciativa: más tiros y más saques de esquina que el rival",
+   "Derbi londinense con mucho contacto en el centro del campo, lo que favorece las faltas de los mediocentros"
+  ],
+  "argumento_propio": true
  }
 ]
