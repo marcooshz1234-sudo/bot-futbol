@@ -4547,14 +4547,14 @@
   },
   "2026-12-03": {
     "dia": "2026-12-03",
-    "total": 1,
+    "total": 2,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 1,
+      "pendiente": 2,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 1
+      "sin_resolver": 2
     },
     "combis": [
       {
@@ -4562,13 +4562,19 @@
         "titulo": "🤺 EL DUELO DE TIROS 🤺",
         "estado": "pendiente",
         "cuota": 2.34
+      },
+      {
+        "id": "2026-12-03-pick-seguro",
+        "titulo": "Gana el Getafe",
+        "estado": "pendiente",
+        "cuota": 1.6
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 2
+      "total": 3
     },
-    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,34 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,34 · pendiente\n⏳ Gana el Getafe · 1,60 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
   }
 }

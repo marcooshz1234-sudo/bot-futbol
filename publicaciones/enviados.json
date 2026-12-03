@@ -1090,5 +1090,9 @@
     "enviado": "2026-12-02T15:00",
     "mensaje_id": 718,
     "foto_tg": "publicaciones/media/2026-12-02-pick-seguro-5.tg.jpg"
+  },
+  "2026-12-03-pick-seguro": {
+    "enviado": "2026-12-03T10:30",
+    "mensaje_id": 727
   }
 }
