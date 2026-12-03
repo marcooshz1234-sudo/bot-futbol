@@ -10348,14 +10348,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/44999",
-   "fecha": "2026-11-17T08:42",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-17T09:09",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_44999.jpg"
-  },
-  {
    "id": "-1001299202120/45003",
    "fecha": "2026-11-17T12:56",
    "texto": "👉 Todo GRATIS y todos sabéis lo que toca cuando saco algo ❤️ Atentos 14:00 si queréis vivir el Show RETO 😎\n\n🤑🤑🤑 Premium se abre el día 27",
@@ -11842,6 +11834,13 @@
    "foto": true,
    "visto": "2026-12-03T12:36",
    "foto_ruta": "datos/tipsters_fotos/INSIDER_45215.jpg"
+  },
+  {
+   "id": "-1001299202120/45216",
+   "fecha": "2026-12-03T12:44",
+   "texto": "Ultimos 15 minutos hoy y borro , después de comer 🥣 leo los mensajes",
+   "foto": false,
+   "visto": "2026-12-03T12:48"
   }
  ],
  "PABLO ANALISTA": [
@@ -22098,14 +22097,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196671",
-   "fecha": "2026-11-28T21:04",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-28T21:05",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196671.jpg"
-  },
-  {
    "id": "-1001233274610/196675",
    "fecha": "2026-11-28T21:10",
    "texto": "",
@@ -23582,6 +23573,13 @@
    "foto": true,
    "visto": "2026-12-03T12:10",
    "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196877.jpg"
+  },
+  {
+   "id": "-1001233274610/196878",
+   "fecha": "2026-12-03T12:41",
+   "texto": "¡STAKAZO 10 PREMIUM! 🏆\n\n🎯🌏 Dardos - Modus Super Series:\n\n💶 Jim McEwan hace Mas 0.5 180s\n\n📃 Las casas están infravalorando en exceso a Jim simplemente porque hace un mes tuvo una mala semana de Modus, nada mas. Este jugador acostumbra a meter 2/3 180s de media cada vez que ha venido a la Modus. Su última actuació fue mala, si, pero ha pasado ya un mes y no tiene nada que ver. Un solo 180 y ✅",
+   "foto": false,
+   "visto": "2026-12-03T12:48"
   }
  ],
  "Pick Maestro": [
@@ -26609,13 +26607,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11138",
-   "fecha": "2026-11-26T18:09",
-   "texto": "PROBAMOS MONEDAS💪🏽\nCOMBINADA CUOTA 7.60\nhttps://www.threads.com/share/BAOmDDQRTh",
-   "foto": false,
-   "visto": "2026-11-27T15:50"
-  },
-  {
    "id": "-1002685171001/11139",
    "fecha": "2026-11-26T20:34",
    "texto": "➡️+2.5 GOLES EN EL PARTIDO\n\n➡️AMBOS EQUIPOS MARCARÁN\n\n📊CUOTA 2.00\n\n*🔞 JUEGO RESPONSABLE*",
@@ -28088,6 +28079,13 @@
    "foto": true,
    "visto": "2026-12-03T04:31",
    "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11345.jpg"
+  },
+  {
+   "id": "-1002685171001/11347",
+   "fecha": "2026-12-03T12:47",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-03T12:48"
   }
  ]
 }
