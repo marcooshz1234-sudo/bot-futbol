@@ -1,10 +1,48 @@
 # Aarhus Fremad – AB Copenhagen
 **1. Division** · Regular Season - 17 · 04/12/2026 19:00 (hora España) · Jysk Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 03/12 08:07_
+
+- **1X2:** 1 **3.40**  ·  X **3.75**  ·  2 **2.00**
+- **Doble oportunidad:** 1X **1.80**  ·  12 **1.25**  ·  X2 **1.30**
+- **Ambos marcan:** Sí **1.67**  ·  No **2.10**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **12.00**
+    - 1,5: más **1.25** · menos **3.75**
+    - 2,5: más **1.80** · menos **2.00**
+    - 3,5: más **3.00** · menos **1.36**
+    - 4,5: más **6.00** · menos **1.12**
+    - 5,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
+- **Goles del local:**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del visitante:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
+- **1X2 descanso:** 1 **4.00**  ·  X **2.25**  ·  2 **2.60**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **2.20**  ·  2 **1.53**
+- **To Score In Both Halves By Teams:** 1 **4.50**  ·  2 **3.00**
+- **Win Both Halves:** 1 **13.00**  ·  2 **6.00**
+- **Results/Both Teams Score:** Home/Yes **6.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **4.00**  ·  Home/No **6.50**  ·  Draw/No **12.00**  ·  Away/No **3.75**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.50**
+- **Anytime Goal Scorer:** Tobias Lykkebak **5.00**  ·  Marc Dal Hende **8.00**  ·  Jashar Beluli **4.00**  ·  Kasper Lunding **5.00**  ·  Simon Baekgaard **7.00**  ·  Jonas Thorsen **11.00**  ·  Erik Nissen **12.00**  ·  Elias Egerton **5.50**  ·  Magnus Kirchheiner **5.50**  ·  Marcus Berthelsen **5.50**  ·  Frederik Grube **7.00**  ·  Olafur Hjaltason **7.00**  ·  Andreas Pisani **12.00**  ·  Mikkel Falk **12.00**  ·  Oluwasegun Olalere **11.00**  ·  marcus Kirchheiner **11.00**  ·  Jonathan Mathys **3.75**  ·  William Warrer **11.00**  ·  Malthe Kjolby **12.00**  ·  Magnus Kaastrup **4.33**  ·  Soren Andreasen **3.75**  ·  Alexander Ludwig **15.00**  ·  Gabriel Noga **8.00**  ·  Jonas Ostergard **4.00**  ·  Carl Nygaard **5.00**  ·  Marius Lokke **11.00**  ·  Milan Rasmussen **2.88**  ·  Yusuf Abdullahi **3.20**  ·  Marcus Ryberg **6.50**  ·  Frederik Munk **5.00**  ·  Marco Ramkilde **2.88**  ·  O'Vonte Mullings **5.00**  ·  Mikkel Brund **6.50**  ·  Noah Engell **2.50**  ·  Tobias Hageltorn **2.88**  ·  Marcus Immersen **3.20**  ·  Casper Grening **4.33**  ·  Alfred Horup **5.00**  ·  Marco Vesterholm **5.00**  ·  Mikkel Clement **5.50**  ·  Soren Ilsoe **5.50**  ·  Frederik Lindgaard **7.00**  ·  Tobias Damtoft **7.00**  ·  Adrien Koudelka **12.00**  ·  Devon Appu **4.00**  ·  Oskar Elleberg **3.20**  ·  Linus Ronnberg **11.00**  ·  Aidan Liu **8.00**  ·  Ingimar Kristjansson **5.50**  ·  Jermain Fernandes **4.33**  ·  Villum Stokbro **7.00**  ·  Marius Stenner **5.50**  ·  Tristan Birch **8.50**  ·  Saliou Diop **2.20**  ·  Travian Sousa **11.00**
 
 ## Estadísticas de equipo
 | | Aarhus Fremad (total) | Aarhus Fremad en casa | AB Copenhagen (total) | AB Copenhagen fuera |

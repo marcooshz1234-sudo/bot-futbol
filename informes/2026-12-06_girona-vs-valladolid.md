@@ -1,39 +1,39 @@
 # Girona – Valladolid
 **Segunda División** · Regular Season - 17 · 06/12/2026 21:00 (hora España) · Estadio Municipal de Montilivi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
 
 ## Cuotas Bet365
-_Actualizadas: 02/12 03:18_
+_Actualizadas: 03/12 08:09_
 
-- **1X2:** 1 **1.75**  ·  X **3.60**  ·  2 **4.33**
-- **Doble oportunidad:** 1X **1.20**  ·  12 **1.28**  ·  X2 **2.00**
-- **Ambos marcan:** Sí **1.67**  ·  No **2.10**
+- **1X2:** 1 **1.70**  ·  X **3.80**  ·  2 **4.75**
+- **Doble oportunidad:** 1X **1.18**  ·  12 **1.25**  ·  X2 **2.00**
+- **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.00**
-    - 2,5: más **1.73** · menos **2.08**
+    - 2,5: más **1.75** · menos **2.05**
     - 3,5: más **2.75** · menos **1.40**
     - 4,5: más **5.50** · menos **1.14**
     - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.50** · menos **1.50**
-    - 2,5: más **6.00** · menos **1.12**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
 - **Goles del local:**
     - 0,5: más **1.14** · menos **5.50**
     - 1,5: más **1.73** · menos **2.00**
     - 2,5: más **3.40** · menos **1.30**
-    - 3,5: más **8.00** · menos **1.08**
+    - 3,5: más **7.00** · menos **1.10**
 - **Goles del visitante:**
-    - 0,5: más **1.44** · menos **2.62**
-    - 1,5: más **3.25** · menos **1.33**
-    - 2,5: más **9.00** · menos **1.07**
+    - 0,5: más **1.50** · menos **2.50**
+    - 1,5: más **3.40** · menos **1.30**
+    - 2,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
     - 9: más **1.82** · menos **1.98**
     - 9,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **1.62**  ·  X **8.00**  ·  2 **2.62**
-- **1X2 descanso:** 1 **2.30**  ·  X **2.38**  ·  2 **4.50**
+- **1X2 descanso:** 1 **2.25**  ·  X **2.30**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **1.91** · menos **1.80**
@@ -41,39 +41,39 @@ _Actualizadas: 02/12 03:18_
     - 3,5: más **10.00** · menos **1.06**
 - **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **1.40**  ·  2 **2.50**
-- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **5.00**
-- **Win Both Halves:** 1 **5.00**  ·  2 **17.00**
-- **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **8.00**  ·  Home/No **3.25**  ·  Draw/No **13.00**  ·  Away/No **9.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.62**
+- **To Win Either Half:** 1 **1.40**  ·  2 **2.62**
+- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **5.50**
+- **Win Both Halves:** 1 **4.50**  ·  2 **19.00**
+- **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **8.50**  ·  Home/No **3.00**  ·  Draw/No **12.00**  ·  Away/No **9.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.60**
 - **Home Corners Over/Under:**
     - 4,5: más **1.67** · menos **2.10**
 - **Away Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
-- **Home Player Shots:** Carles Perez - 1 **1.05**  ·  Carles Perez - 2 **1.28**  ·  Carles Perez - 3 **1.83**  ·  Carles Perez - 4 **3.00**  ·  Carles Perez - 5 **5.50**  ·  Carles Perez - 6 **11.00**  ·  Carles Perez - 7 **21.00**  ·  David Lopez - 1 **1.80**  ·  Mateu Morey - 1 **1.57**  ·  David Lopez - 2 **4.33**  ·  Mateu Morey - 2 **3.50**  ·  David Lopez - 3 **13.00**  ·  Mateu Morey - 3 **10.00**  ·  Mateu Morey - 4 **21.00**  ·  Cristhian Stuani - 1 **1.02**  ·  Vladyslav Vanat - 1 **1.01**  ·  Abel Ruiz - 1 **1.02**  ·  Yaser Asprilla - 1 **1.02**  ·  Jastin Garcia - 1 **1.03**  ·  Juan Arango - 1 **1.04**  ·  Bryan Gil - 1 **1.05**  ·  Cristian Portu - 1 **1.06**  ·  Holmes Zamorano - 1 **1.14**  ·  Ivan Morante - 1 **1.18**  ·  Donny van de Beek - 1 **1.22**  ·  Lancinet Kourouma - 1 **1.25**  ·  Beltran Fran - 1 **1.33**  ·  Izan Gonzalez - 1 **1.33**  ·  Unai Hernandez - 1 **1.10**  ·  Gibert Jordana - 1 **1.50**  ·  Guillem Badia - 1 **1.50**  ·  Alex Moreno - 1 **1.53**  ·  Alejandro Frances - 1 **1.67**  ·  Cristhian Stuani - 2 **1.14**  ·  Vladyslav Vanat - 2 **1.11**  ·  Abel Ruiz - 2 **1.14**  ·  Yaser Asprilla - 2 **1.14**  ·  Jastin Garcia - 2 **1.17**  ·  Juan Arango - 2 **1.22**  ·  Bryan Gil - 2 **1.28**  ·  Cristian Portu - 2 **1.30**  ·  Holmes Zamorano - 2 **1.67**  ·  Ivan Morante - 2 **1.80**  ·  Donny van de Beek - 2 **1.91**  ·  Lancinet Kourouma - 2 **2.10**  ·  Beltran Fran - 2 **2.38**  ·  Izan Gonzalez - 2 **2.38**  ·  Unai Hernandez - 2 **1.44**  ·  Gibert Jordana - 2 **3.25**  ·  Guillem Badia - 2 **3.25**  ·  Alex Moreno - 2 **3.40**  ·  Alejandro Frances - 2 **4.00**  ·  Cristhian Stuani - 3 **1.44**  ·  Vladyslav Vanat - 3 **1.36**  ·  Abel Ruiz - 3 **1.44**  ·  Yaser Asprilla - 3 **1.44**  ·  Jastin Garcia - 3 **1.53**  ·  Juan Arango - 3 **1.67**  ·  Bryan Gil - 3 **1.83**  ·  Cristian Portu - 3 **1.83**  ·  Holmes Zamorano - 3 **3.00**  ·  Ivan Morante - 3 **3.40**  ·  Donny van de Beek - 3 **3.75**  ·  Lancinet Kourouma - 3 **4.33**  ·  Beltran Fran - 3 **5.50**  ·  Izan Gonzalez - 3 **5.50**  ·  Unai Hernandez - 3 **2.25**  ·  Gibert Jordana - 3 **8.00**  ·  Guillem Badia - 3 **8.00**  ·  Alex Moreno - 3 **9.00**  ·  Alejandro Frances - 3 **11.00**  ·  Cristhian Stuani - 4 **2.00**  ·  Vladyslav Vanat - 4 **1.83**  ·  Abel Ruiz - 4 **2.00**  ·  Yaser Asprilla - 4 **2.10**  ·  Jastin Garcia - 4 **2.25**  ·  Juan Arango - 4 **2.62**  ·  Bryan Gil - 4 **3.00**  ·  Cristian Portu - 4 **3.00**  ·  Holmes Zamorano - 4 **6.00**  ·  Ivan Morante - 4 **7.00**  ·  Donny van de Beek - 4 **8.00**  ·  Lancinet Kourouma - 4 **10.00**  ·  Beltran Fran - 4 **13.00**  ·  Izan Gonzalez - 4 **13.00**  ·  Unai Hernandez - 4 **4.00**  ·  Gibert Jordana - 4 **21.00**  ·  Guillem Badia - 4 **21.00**  ·  Alex Moreno - 4 **21.00**  ·  Cristhian Stuani - 5 **3.40**  ·  Vladyslav Vanat - 5 **2.75**  ·  Abel Ruiz - 5 **3.40**  ·  Yaser Asprilla - 5 **3.40**  ·  Jastin Garcia - 5 **3.75**  ·  Juan Arango - 5 **4.33**  ·  Bryan Gil - 5 **5.50**  ·  Cristian Portu - 5 **5.50**  ·  Holmes Zamorano - 5 **13.00**  ·  Ivan Morante - 5 **15.00**  ·  Donny van de Beek - 5 **19.00**  ·  Lancinet Kourouma - 5 **21.00**  ·  Cristhian Stuani - 6 **5.50**  ·  Vladyslav Vanat - 6 **4.50**  ·  Abel Ruiz - 6 **5.50**  ·  Yaser Asprilla - 6 **6.00**  ·  Jastin Garcia - 6 **6.50**  ·  Juan Arango - 6 **8.00**  ·  Bryan Gil - 6 **11.00**  ·  Cristian Portu - 6 **11.00**  ·  Holmes Zamorano - 6 **21.00**  ·  Cristhian Stuani - 7 **11.00**  ·  Vladyslav Vanat - 7 **9.00**  ·  Abel Ruiz - 7 **11.00**  ·  Yaser Asprilla - 7 **11.00**  ·  Jastin Garcia - 7 **13.00**  ·  Juan Arango - 7 **17.00**  ·  Bryan Gil - 7 **21.00**  ·  Cristian Portu - 7 **21.00**  ·  Cristhian Stuani - 8 **19.00**  ·  Vladyslav Vanat - 8 **15.00**  ·  Abel Ruiz - 8 **19.00**  ·  Yaser Asprilla - 8 **19.00**  ·  Jastin Garcia - 8 **21.00**  ·  Vladyslav Vanat - 9 **21.00**  ·  Alejandro Frances - 4 **21.00**  ·  Izan Gonzalez - 5 **21.00**  ·  Unai Hernandez - 5 **9.00**  ·  Abdul Mumin - 1 **1.53**  ·  Javier Bonar - 1 **1.50**  ·  Abdul Mumin - 2 **3.40**  ·  Javier Bonar - 2 **3.25**  ·  Abdul Mumin - 3 **9.00**  ·  Javier Bonar - 3 **8.00**  ·  Abdul Mumin - 4 **21.00**  ·  Javier Bonar - 4 **21.00**  ·  Javier Sarasa - 1 **1.07**  ·  Javier Sarasa - 2 **1.36**  ·  Javier Sarasa - 3 **2.00**  ·  Javier Sarasa - 4 **3.50**  ·  Javier Sarasa - 5 **6.50**  ·  Javier Sarasa - 6 **13.00**  ·  Javier Sarasa - 7 **21.00**  ·  Mauro Furtado - 1 **1.33**  ·  Mauro Furtado - 2 **2.38**  ·  Mauro Furtado - 3 **5.00**  ·  Mauro Furtado - 4 **13.00**  ·  Javier Gonzalez - 1 **1.08**  ·  Mohammed Hamony - 1 **1.07**  ·  Javier Gonzalez - 2 **1.40**  ·  Mohammed Hamony - 2 **1.36**  ·  Javier Gonzalez - 3 **2.10**  ·  Mohammed Hamony - 3 **2.00**  ·  Javier Gonzalez - 4 **3.75**  ·  Mohammed Hamony - 4 **3.50**  ·  Javier Gonzalez - 5 **8.00**  ·  Mohammed Hamony - 5 **6.50**  ·  Javier Gonzalez - 6 **15.00**  ·  Mohammed Hamony - 6 **13.00**  ·  Unai Hernandez - 6 **17.00**  ·  Mohammed Hamony - 7 **21.00**  ·  Mauro Furtado - 5 **21.00**
-- **Away Player Shots:** Victor Fernandez - 5 **21.00**  ·  Juan Latasa - 1 **1.03**  ·  Adrian Arnu - 1 **1.04**  ·  Robin Van Duiven - 1 **1.06**  ·  Yeray Cabanzon - 1 **1.04**  ·  Brain Obosso - 1 **1.07**  ·  Hugo Calvo - 1 **1.10**  ·  Victor Barbera - 1 **1.07**  ·  Marcos Andre - 1 **1.10**  ·  Luis Chacon - 1 **1.11**  ·  Ivan Alejo - 1 **1.18**  ·  Kaj de Rooij - 1 **1.20**  ·  Julien Ponceau - 1 **1.22**  ·  Daniel Perez Guerrero - 1 **1.33**  ·  Marcos Parriego - 1 **1.33**  ·  Victor Fernandez - 1 **1.25**  ·  Thiago Ojeda - 1 **1.53**  ·  Clement Michelin - 1 **1.62**  ·  Alex Balboa - 1 **1.73**  ·  Mathis Lachuer - 1 **1.50**  ·  Stanko Juric - 1 **1.73**  ·  Ramon Martinez - 1 **1.80**  ·  Alejandro Galdeano - 1 **1.73**  ·  Carlos Clerc - 1 **1.73**  ·  Ivan Garriel - 1 **1.80**  ·  Miguel Rubio - 1 **1.83**  ·  Alvaro Trilli - 1 **2.62**  ·  David Torres - 1 **2.62**  ·  Pablo Tomeo - 1 **2.62**  ·  Juan Latasa - 2 **1.18**  ·  Adrian Arnu - 2 **1.22**  ·  Robin Van Duiven - 2 **1.33**  ·  Yeray Cabanzon - 2 **1.25**  ·  Brain Obosso - 2 **1.36**  ·  Hugo Calvo - 2 **1.44**  ·  Victor Barbera - 2 **1.36**  ·  Marcos Andre - 2 **1.44**  ·  Luis Chacon - 2 **1.53**  ·  Ivan Alejo - 2 **1.80**  ·  Kaj de Rooij - 2 **1.83**  ·  Julien Ponceau - 2 **1.91**  ·  Daniel Perez Guerrero - 2 **2.38**  ·  Marcos Parriego - 2 **2.38**  ·  Victor Fernandez - 2 **2.10**  ·  Thiago Ojeda - 2 **3.40**  ·  Clement Michelin - 2 **3.75**  ·  Alex Balboa - 2 **4.33**  ·  Mathis Lachuer - 2 **3.25**  ·  Stanko Juric - 2 **4.33**  ·  Ramon Martinez - 2 **4.33**  ·  Alejandro Galdeano - 2 **4.33**  ·  Carlos Clerc - 2 **4.33**  ·  Ivan Garriel - 2 **4.33**  ·  Miguel Rubio - 2 **5.00**  ·  Alvaro Trilli - 2 **9.00**  ·  David Torres - 2 **9.00**  ·  Pablo Tomeo - 2 **9.00**  ·  Juan Latasa - 3 **1.53**  ·  Adrian Arnu - 3 **1.67**  ·  Robin Van Duiven - 3 **1.91**  ·  Yeray Cabanzon - 3 **1.73**  ·  Brain Obosso - 3 **2.00**  ·  Hugo Calvo - 3 **2.25**  ·  Victor Barbera - 3 **2.00**  ·  Marcos Andre - 3 **2.25**  ·  Luis Chacon - 3 **2.50**  ·  Ivan Alejo - 3 **3.40**  ·  Kaj de Rooij - 3 **3.50**  ·  Julien Ponceau - 3 **3.75**  ·  Daniel Perez Guerrero - 3 **5.50**  ·  Marcos Parriego - 3 **5.00**  ·  Victor Fernandez - 3 **4.33**  ·  Thiago Ojeda - 3 **9.00**  ·  Clement Michelin - 3 **10.00**  ·  Alex Balboa - 3 **13.00**  ·  Mathis Lachuer - 3 **8.00**  ·  Stanko Juric - 3 **13.00**  ·  Ramon Martinez - 3 **13.00**  ·  Alejandro Galdeano - 3 **13.00**  ·  Carlos Clerc - 3 **13.00**  ·  Ivan Garriel - 3 **13.00**  ·  Miguel Rubio - 3 **15.00**  ·  Alvaro Trilli - 3 **21.00**  ·  David Torres - 3 **21.00**  ·  Pablo Tomeo - 3 **21.00**  ·  Juan Latasa - 4 **2.25**  ·  Adrian Arnu - 4 **2.62**  ·  Robin Van Duiven - 4 **3.40**  ·  Yeray Cabanzon - 4 **2.62**  ·  Brain Obosso - 4 **3.50**  ·  Hugo Calvo - 4 **4.00**  ·  Victor Barbera - 4 **3.50**  ·  Marcos Andre - 4 **4.00**  ·  Luis Chacon - 4 **4.50**  ·  Ivan Alejo - 4 **7.00**  ·  Kaj de Rooij - 4 **8.00**  ·  Julien Ponceau - 4 **8.00**  ·  Daniel Perez Guerrero - 4 **13.00**  ·  Marcos Parriego - 4 **13.00**  ·  Victor Fernandez - 4 **10.00**  ·  Thiago Ojeda - 4 **21.00**  ·  Clement Michelin - 4 **21.00**  ·  Juan Latasa - 5 **3.75**  ·  Adrian Arnu - 5 **4.50**  ·  Robin Van Duiven - 5 **6.00**  ·  Yeray Cabanzon - 5 **4.50**  ·  Brain Obosso - 5 **6.50**  ·  Hugo Calvo - 5 **8.00**  ·  Victor Barbera - 5 **6.50**  ·  Marcos Andre - 5 **9.00**  ·  Luis Chacon - 5 **10.00**  ·  Ivan Alejo - 5 **15.00**  ·  Kaj de Rooij - 5 **17.00**  ·  Julien Ponceau - 5 **19.00**  ·  Daniel Perez Guerrero - 5 **21.00**  ·  Marcos Parriego - 5 **21.00**  ·  Juan Latasa - 6 **7.00**  ·  Adrian Arnu - 6 **9.00**  ·  Robin Van Duiven - 6 **13.00**  ·  Yeray Cabanzon - 6 **9.00**  ·  Brain Obosso - 6 **13.00**  ·  Hugo Calvo - 6 **17.00**  ·  Victor Barbera - 6 **13.00**  ·  Marcos Andre - 6 **17.00**  ·  Luis Chacon - 6 **21.00**  ·  Juan Latasa - 7 **13.00**  ·  Adrian Arnu - 7 **17.00**  ·  Robin Van Duiven - 7 **21.00**  ·  Yeray Cabanzon - 7 **17.00**  ·  Brain Obosso - 7 **21.00**  ·  Victor Barbera - 7 **21.00**  ·  Juan Latasa - 8 **21.00**  ·  Tai Abed - 1 **1.08**  ·  Tai Abed - 2 **1.40**  ·  Tai Abed - 3 **2.10**  ·  Tai Abed - 4 **3.75**  ·  Tai Abed - 5 **7.00**  ·  Mathis Lachuer - 4 **21.00**  ·  Tai Abed - 6 **15.00**  ·  Homam Ahmed - 1 **1.50**  ·  Homam Ahmed - 2 **3.25**  ·  Homam Ahmed - 3 **8.00**  ·  Homam Ahmed - 4 **21.00**  ·  Tai Abed - 7 **21.00**  ·  Fernandez Tomy - 1 **1.11**  ·  Fernandez Tomy - 2 **1.50**  ·  Fernandez Tomy - 3 **2.50**  ·  Fernandez Tomy - 4 **4.50**  ·  Fernandez Tomy - 5 **10.00**  ·  Fernandez Tomy - 6 **19.00**  ·  Ryotaro Ito - 1 **1.14**  ·  Ryotaro Ito - 2 **1.67**  ·  Ryotaro Ito - 3 **3.00**  ·  Ryotaro Ito - 4 **6.00**  ·  Ryotaro Ito - 5 **13.00**  ·  Ryotaro Ito - 6 **21.00**
-- **Anytime Goal Scorer:** Ivan Alejo **5.50**  ·  Miguel Rubio **15.00**  ·  Carlos Clerc **10.00**  ·  Clement Michelin **12.00**  ·  Victor Fernandez **5.50**  ·  Yeray Cabanzon **4.00**  ·  David Lopez **10.00**  ·  Ivan Morante **4.75**  ·  Mathis Lachuer **9.50**  ·  Pablo Tomeo **17.00**  ·  Alex Moreno **7.50**  ·  Yaser Asprilla **2.75**  ·  Homam Ahmed **7.50**  ·  Vladyslav Vanat **2.10**  ·  Juan Arango **2.75**  ·  Oleksandr Pyshchur **2.40**  ·  Lancinet Kourouma **5.50**  ·  Julien Ponceau **5.50**  ·  Ivan Garriel **10.00**  ·  Luis Chacon **4.00**  ·  Gibert Jordana **7.50**  ·  Robin Van Duiven **3.25**  ·  Javier Sarasa **3.40**  ·  Mohammed Hamony **3.40**  ·  Ryotaro Ito **4.50**  ·  Juan Latasa **3.60**  ·  Alejandro Frances **10.00**  ·  Kaj de Rooij **5.50**  ·  Alex Balboa **9.50**  ·  Daniel Perez Guerrero **6.00**  ·  Carles Perez **3.10**  ·  Javier Bonar **7.50**  ·  Alvaro Trilli **17.00**  ·  Izan Gonzalez **6.00**  ·  Brain Obosso **3.40**  ·  Alejandro Galdeano **10.00**  ·  Victor Barbera **3.40**  ·  Guillem Badia **7.50**  ·  Hugo Calvo **3.75**  ·  Marcos Parriego **6.00**  ·  Holmes Zamorano **4.50**  ·  Mauro Furtado **6.00**  ·  Javier Gonzalez **3.60**  ·  Abdul Mumin **7.50**  ·  Fernandez Tomy **4.00**  ·  Abel Ruiz **2.30**  ·  Bryan Gil **3.75**  ·  Ramon Martinez **10.00**  ·  Jastin Garcia **3.10**  ·  David Torres **17.00**  ·  Stanko Juric **9.50**  ·  Cristhian Stuani **2.30**  ·  Donny Van de Beek **5.50**  ·  Marcos Andre **3.75**  ·  Cristian Portu **3.10**  ·  Beltran Fran **7.00**  ·  Mateu Morey **8.00**  ·  Thiago Ojeda **7.50**  ·  Adrian Arnu **2.75**  ·  Tai Abed **4.75**  ·  Unai Hernandez **3.75**
-- **Player to Score or Assist:** Ivan Alejo **3.00**  ·  Miguel Rubio **10.00**  ·  Carlos Clerc **4.75**  ·  Clement Michelin **5.50**  ·  Victor Fernandez **3.75**  ·  Yeray Cabanzon **2.75**  ·  David Lopez **5.00**  ·  Ivan Morante **2.88**  ·  Mathis Lachuer **5.00**  ·  Pablo Tomeo **9.00**  ·  Alex Moreno **3.25**  ·  Yaser Asprilla **1.83**  ·  Homam Ahmed **4.00**  ·  Vladyslav Vanat **1.67**  ·  Juan Arango **1.83**  ·  Oleksandr Pyshchur **1.83**  ·  Lancinet Kourouma **2.88**  ·  Julien Ponceau **3.00**  ·  Ivan Garriel **4.75**  ·  Luis Chacon **2.75**  ·  Gibert Jordana **3.20**  ·  Robin Van Duiven **2.60**  ·  Javier Sarasa **2.20**  ·  Mohammed Hamony **2.10**  ·  Ryotaro Ito **2.88**  ·  Juan Latasa **2.60**  ·  Alejandro Frances **6.00**  ·  Kaj de Rooij **2.88**  ·  Alex Balboa **6.00**  ·  Daniel Perez Guerrero **4.00**  ·  Carles Perez **1.95**  ·  Javier Bonar **3.20**  ·  Alvaro Trilli **6.00**  ·  Izan Gonzalez **3.00**  ·  Brain Obosso **2.50**  ·  Alejandro Galdeano **7.00**  ·  Victor Barbera **2.60**  ·  Guillem Badia **3.20**  ·  Hugo Calvo **2.50**  ·  Marcos Parriego **4.00**  ·  Holmes Zamorano **3.40**  ·  Mauro Furtado **3.60**  ·  Javier Gonzalez **2.20**  ·  Abdul Mumin **4.75**  ·  Fernandez Tomy **3.20**  ·  Abel Ruiz **1.80**  ·  Bryan Gil **2.20**  ·  Ramon Martinez **6.50**  ·  Jastin Garcia **1.95**  ·  David Torres **9.00**  ·  Stanko Juric **4.33**  ·  Cristhian Stuani **1.83**  ·  Donny Van de Beek **2.40**  ·  Marcos Andre **2.50**  ·  Cristian Portu **1.91**  ·  Beltran Fran **4.00**  ·  Mateu Morey **4.33**  ·  Thiago Ojeda **4.00**  ·  Adrian Arnu **2.20**  ·  Tai Abed **2.88**  ·  Unai Hernandez **2.30**
+- **Home Player Shots:** Carles Perez - 1 **1.06**  ·  Carles Perez - 2 **1.33**  ·  Carles Perez - 3 **1.91**  ·  Carles Perez - 4 **3.25**  ·  Carles Perez - 5 **6.00**  ·  Carles Perez - 6 **13.00**  ·  Carles Perez - 7 **21.00**  ·  David Lopez - 1 **1.80**  ·  Mateu Morey - 1 **1.53**  ·  David Lopez - 2 **4.33**  ·  Mateu Morey - 2 **3.40**  ·  David Lopez - 3 **13.00**  ·  Mateu Morey - 3 **9.00**  ·  Mateu Morey - 4 **21.00**  ·  Cristhian Stuani - 1 **1.02**  ·  Vladyslav Vanat - 1 **1.01**  ·  Abel Ruiz - 1 **1.02**  ·  Yaser Asprilla - 1 **1.04**  ·  Jastin Garcia - 1 **1.03**  ·  Juan Arango - 1 **1.04**  ·  Bryan Gil - 1 **1.05**  ·  Cristian Portu - 1 **1.06**  ·  Holmes Zamorano - 1 **1.14**  ·  Ivan Morante - 1 **1.18**  ·  Donny van de Beek - 1 **1.22**  ·  Lancinet Kourouma - 1 **1.25**  ·  Beltran Fran - 1 **1.33**  ·  Izan Gonzalez - 1 **1.40**  ·  Unai Hernandez - 1 **1.10**  ·  Gibert Jordana - 1 **1.50**  ·  Guillem Badia - 1 **1.50**  ·  Alex Moreno - 1 **1.53**  ·  Alejandro Frances - 1 **1.67**  ·  Cristhian Stuani - 2 **1.14**  ·  Vladyslav Vanat - 2 **1.11**  ·  Abel Ruiz - 2 **1.14**  ·  Yaser Asprilla - 2 **1.22**  ·  Jastin Garcia - 2 **1.18**  ·  Juan Arango - 2 **1.25**  ·  Bryan Gil - 2 **1.28**  ·  Cristian Portu - 2 **1.33**  ·  Holmes Zamorano - 2 **1.67**  ·  Ivan Morante - 2 **1.80**  ·  Donny van de Beek - 2 **1.91**  ·  Lancinet Kourouma - 2 **2.10**  ·  Beltran Fran - 2 **2.38**  ·  Izan Gonzalez - 2 **2.62**  ·  Unai Hernandez - 2 **1.44**  ·  Gibert Jordana - 2 **3.25**  ·  Guillem Badia - 2 **3.25**  ·  Alex Moreno - 2 **3.40**  ·  Alejandro Frances - 2 **4.00**  ·  Cristhian Stuani - 3 **1.44**  ·  Vladyslav Vanat - 3 **1.36**  ·  Abel Ruiz - 3 **1.44**  ·  Yaser Asprilla - 3 **1.67**  ·  Jastin Garcia - 3 **1.57**  ·  Juan Arango - 3 **1.73**  ·  Bryan Gil - 3 **1.83**  ·  Cristian Portu - 3 **1.91**  ·  Holmes Zamorano - 3 **3.00**  ·  Ivan Morante - 3 **3.40**  ·  Donny van de Beek - 3 **3.75**  ·  Lancinet Kourouma - 3 **4.33**  ·  Beltran Fran - 3 **5.50**  ·  Izan Gonzalez - 3 **6.00**  ·  Unai Hernandez - 3 **2.25**  ·  Gibert Jordana - 3 **8.00**  ·  Guillem Badia - 3 **8.00**  ·  Alex Moreno - 3 **9.00**  ·  Alejandro Frances - 3 **11.00**  ·  Cristhian Stuani - 4 **2.00**  ·  Vladyslav Vanat - 4 **1.83**  ·  Abel Ruiz - 4 **2.00**  ·  Yaser Asprilla - 4 **2.62**  ·  Jastin Garcia - 4 **2.38**  ·  Juan Arango - 4 **2.62**  ·  Bryan Gil - 4 **3.00**  ·  Cristian Portu - 4 **3.25**  ·  Holmes Zamorano - 4 **6.00**  ·  Ivan Morante - 4 **7.00**  ·  Donny van de Beek - 4 **8.00**  ·  Lancinet Kourouma - 4 **10.00**  ·  Beltran Fran - 4 **13.00**  ·  Izan Gonzalez - 4 **15.00**  ·  Unai Hernandez - 4 **4.00**  ·  Gibert Jordana - 4 **21.00**  ·  Guillem Badia - 4 **21.00**  ·  Alex Moreno - 4 **21.00**  ·  Cristhian Stuani - 5 **3.40**  ·  Vladyslav Vanat - 5 **2.75**  ·  Abel Ruiz - 5 **3.40**  ·  Yaser Asprilla - 5 **4.33**  ·  Jastin Garcia - 5 **3.75**  ·  Juan Arango - 5 **4.50**  ·  Bryan Gil - 5 **5.50**  ·  Cristian Portu - 5 **6.00**  ·  Holmes Zamorano - 5 **13.00**  ·  Ivan Morante - 5 **15.00**  ·  Donny van de Beek - 5 **19.00**  ·  Lancinet Kourouma - 5 **21.00**  ·  Cristhian Stuani - 6 **5.50**  ·  Vladyslav Vanat - 6 **4.50**  ·  Abel Ruiz - 6 **5.50**  ·  Yaser Asprilla - 6 **8.00**  ·  Jastin Garcia - 6 **7.00**  ·  Juan Arango - 6 **9.00**  ·  Bryan Gil - 6 **11.00**  ·  Cristian Portu - 6 **11.00**  ·  Holmes Zamorano - 6 **21.00**  ·  Cristhian Stuani - 7 **11.00**  ·  Vladyslav Vanat - 7 **9.00**  ·  Abel Ruiz - 7 **11.00**  ·  Yaser Asprilla - 7 **17.00**  ·  Jastin Garcia - 7 **13.00**  ·  Juan Arango - 7 **17.00**  ·  Bryan Gil - 7 **21.00**  ·  Cristian Portu - 7 **21.00**  ·  Cristhian Stuani - 8 **19.00**  ·  Vladyslav Vanat - 8 **15.00**  ·  Abel Ruiz - 8 **19.00**  ·  Yaser Asprilla - 8 **19.00**  ·  Jastin Garcia - 8 **21.00**  ·  Vladyslav Vanat - 9 **21.00**  ·  Alejandro Frances - 4 **21.00**  ·  Izan Gonzalez - 5 **21.00**  ·  Unai Hernandez - 5 **9.00**  ·  Abdul Mumin - 1 **1.53**  ·  Javier Bonar - 1 **1.50**  ·  Abdul Mumin - 2 **3.40**  ·  Javier Bonar - 2 **3.25**  ·  Abdul Mumin - 3 **9.00**  ·  Javier Bonar - 3 **8.00**  ·  Abdul Mumin - 4 **21.00**  ·  Javier Bonar - 4 **21.00**  ·  Javier Sarasa - 1 **1.06**  ·  Javier Sarasa - 2 **1.33**  ·  Javier Sarasa - 3 **1.91**  ·  Javier Sarasa - 4 **3.25**  ·  Javier Sarasa - 5 **6.00**  ·  Javier Sarasa - 6 **13.00**  ·  Javier Sarasa - 7 **21.00**  ·  Mauro Furtado - 1 **1.40**  ·  Mauro Furtado - 2 **2.62**  ·  Mauro Furtado - 3 **6.00**  ·  Mauro Furtado - 4 **15.00**  ·  Javier Gonzalez - 1 **1.08**  ·  Mohammed Hamony - 1 **1.06**  ·  Javier Gonzalez - 2 **1.40**  ·  Mohammed Hamony - 2 **1.33**  ·  Javier Gonzalez - 3 **2.10**  ·  Mohammed Hamony - 3 **1.91**  ·  Javier Gonzalez - 4 **3.75**  ·  Mohammed Hamony - 4 **3.25**  ·  Javier Gonzalez - 5 **8.00**  ·  Mohammed Hamony - 5 **6.00**  ·  Javier Gonzalez - 6 **15.00**  ·  Mohammed Hamony - 6 **13.00**  ·  Unai Hernandez - 6 **17.00**  ·  Mohammed Hamony - 7 **21.00**  ·  Mauro Furtado - 5 **21.00**
+- **Away Player Shots:** Victor Fernandez - 5 **17.00**  ·  Juan Latasa - 1 **1.03**  ·  Adrian Arnu - 1 **1.06**  ·  Robin Van Duiven - 1 **1.06**  ·  Yeray Cabanzon - 1 **1.07**  ·  Brain Obosso - 1 **1.08**  ·  Hugo Calvo - 1 **1.14**  ·  Victor Barbera - 1 **1.08**  ·  Marcos Andre - 1 **1.14**  ·  Luis Chacon - 1 **1.14**  ·  Ivan Alejo - 1 **1.53**  ·  Kaj de Rooij - 1 **1.20**  ·  Julien Ponceau - 1 **1.33**  ·  Daniel Perez Guerrero - 1 **1.53**  ·  Marcos Parriego - 1 **1.40**  ·  Victor Fernandez - 1 **1.20**  ·  Thiago Ojeda - 1 **1.53**  ·  Clement Michelin - 1 **1.62**  ·  Alex Balboa - 1 **1.73**  ·  Mathis Lachuer - 1 **1.50**  ·  Stanko Juric - 1 **1.73**  ·  Ramon Martinez - 1 **1.80**  ·  Alejandro Galdeano - 1 **2.00**  ·  Carlos Clerc - 1 **2.00**  ·  Ivan Garriel - 1 **2.00**  ·  Miguel Rubio - 1 **1.83**  ·  Alvaro Trilli - 1 **2.75**  ·  David Torres - 1 **2.75**  ·  Pablo Tomeo - 1 **2.75**  ·  Juan Latasa - 2 **1.20**  ·  Adrian Arnu - 2 **1.33**  ·  Robin Van Duiven - 2 **1.33**  ·  Yeray Cabanzon - 2 **1.33**  ·  Brain Obosso - 2 **1.40**  ·  Hugo Calvo - 2 **1.62**  ·  Victor Barbera - 2 **1.40**  ·  Marcos Andre - 2 **1.62**  ·  Luis Chacon - 2 **1.62**  ·  Ivan Alejo - 2 **3.40**  ·  Kaj de Rooij - 2 **1.83**  ·  Julien Ponceau - 2 **2.38**  ·  Daniel Perez Guerrero - 2 **3.40**  ·  Marcos Parriego - 2 **2.62**  ·  Victor Fernandez - 2 **1.83**  ·  Thiago Ojeda - 2 **3.40**  ·  Clement Michelin - 2 **3.75**  ·  Alex Balboa - 2 **4.33**  ·  Mathis Lachuer - 2 **3.25**  ·  Stanko Juric - 2 **4.33**  ·  Ramon Martinez - 2 **4.33**  ·  Alejandro Galdeano - 2 **5.50**  ·  Carlos Clerc - 2 **5.50**  ·  Ivan Garriel - 2 **5.50**  ·  Miguel Rubio - 2 **5.00**  ·  Alvaro Trilli - 2 **10.00**  ·  David Torres - 2 **10.00**  ·  Pablo Tomeo - 2 **10.00**  ·  Juan Latasa - 3 **1.62**  ·  Adrian Arnu - 3 **1.91**  ·  Robin Van Duiven - 3 **1.91**  ·  Yeray Cabanzon - 3 **2.00**  ·  Brain Obosso - 3 **2.10**  ·  Hugo Calvo - 3 **2.75**  ·  Victor Barbera - 3 **2.20**  ·  Marcos Andre - 3 **2.75**  ·  Luis Chacon - 3 **2.75**  ·  Ivan Alejo - 3 **9.00**  ·  Kaj de Rooij - 3 **3.50**  ·  Julien Ponceau - 3 **5.50**  ·  Daniel Perez Guerrero - 3 **9.00**  ·  Marcos Parriego - 3 **6.00**  ·  Victor Fernandez - 3 **3.50**  ·  Thiago Ojeda - 3 **9.00**  ·  Clement Michelin - 3 **10.00**  ·  Alex Balboa - 3 **13.00**  ·  Mathis Lachuer - 3 **8.00**  ·  Stanko Juric - 3 **13.00**  ·  Ramon Martinez - 3 **13.00**  ·  Alejandro Galdeano - 3 **17.00**  ·  Carlos Clerc - 3 **17.00**  ·  Ivan Garriel - 3 **17.00**  ·  Miguel Rubio - 3 **15.00**  ·  Alvaro Trilli - 3 **21.00**  ·  David Torres - 3 **21.00**  ·  Pablo Tomeo - 3 **21.00**  ·  Juan Latasa - 4 **2.50**  ·  Adrian Arnu - 4 **3.25**  ·  Robin Van Duiven - 4 **3.40**  ·  Yeray Cabanzon - 4 **3.40**  ·  Brain Obosso - 4 **3.75**  ·  Hugo Calvo - 4 **5.50**  ·  Victor Barbera - 4 **3.75**  ·  Marcos Andre - 4 **5.50**  ·  Luis Chacon - 4 **5.50**  ·  Ivan Alejo - 4 **21.00**  ·  Kaj de Rooij - 4 **8.00**  ·  Julien Ponceau - 4 **13.00**  ·  Daniel Perez Guerrero - 4 **21.00**  ·  Marcos Parriego - 4 **15.00**  ·  Victor Fernandez - 4 **8.00**  ·  Thiago Ojeda - 4 **21.00**  ·  Clement Michelin - 4 **21.00**  ·  Juan Latasa - 5 **4.00**  ·  Adrian Arnu - 5 **6.00**  ·  Robin Van Duiven - 5 **6.00**  ·  Yeray Cabanzon - 5 **6.50**  ·  Brain Obosso - 5 **8.00**  ·  Hugo Calvo - 5 **11.00**  ·  Victor Barbera - 5 **8.00**  ·  Marcos Andre - 5 **13.00**  ·  Luis Chacon - 5 **13.00**  ·  Ivan Alejo - 5 **15.00**  ·  Kaj de Rooij - 5 **17.00**  ·  Julien Ponceau - 5 **19.00**  ·  Daniel Perez Guerrero - 5 **21.00**  ·  Marcos Parriego - 5 **21.00**  ·  Juan Latasa - 6 **8.00**  ·  Adrian Arnu - 6 **11.00**  ·  Robin Van Duiven - 6 **13.00**  ·  Yeray Cabanzon - 6 **13.00**  ·  Brain Obosso - 6 **15.00**  ·  Hugo Calvo - 6 **21.00**  ·  Victor Barbera - 6 **15.00**  ·  Marcos Andre - 6 **21.00**  ·  Luis Chacon - 6 **21.00**  ·  Juan Latasa - 7 **15.00**  ·  Adrian Arnu - 7 **21.00**  ·  Robin Van Duiven - 7 **21.00**  ·  Yeray Cabanzon - 7 **21.00**  ·  Brain Obosso - 7 **21.00**  ·  Victor Barbera - 7 **21.00**  ·  Juan Latasa - 8 **21.00**  ·  Tai Abed - 1 **1.08**  ·  Tai Abed - 2 **1.40**  ·  Tai Abed - 3 **2.10**  ·  Tai Abed - 4 **3.75**  ·  Tai Abed - 5 **7.00**  ·  Mathis Lachuer - 4 **21.00**  ·  Tai Abed - 6 **15.00**  ·  Homam Ahmed - 1 **1.50**  ·  Homam Ahmed - 2 **3.25**  ·  Homam Ahmed - 3 **8.00**  ·  Homam Ahmed - 4 **21.00**  ·  Tai Abed - 7 **21.00**  ·  Fernandez Tomy - 1 **1.14**  ·  Fernandez Tomy - 2 **1.67**  ·  Fernandez Tomy - 3 **3.00**  ·  Fernandez Tomy - 4 **6.00**  ·  Fernandez Tomy - 5 **13.00**  ·  Fernandez Tomy - 6 **21.00**  ·  Ryotaro Ito - 1 **1.18**  ·  Ryotaro Ito - 2 **1.80**  ·  Ryotaro Ito - 3 **3.25**  ·  Ryotaro Ito - 4 **7.00**  ·  Ryotaro Ito - 5 **15.00**  ·  Ryotaro Ito - 6 **21.00**
+- **Anytime Goal Scorer:** Ivan Alejo **9.50**  ·  Miguel Rubio **15.00**  ·  Carlos Clerc **12.00**  ·  Clement Michelin **15.00**  ·  Victor Fernandez **7.00**  ·  Yeray Cabanzon **4.50**  ·  David Lopez **10.00**  ·  Ivan Morante **4.75**  ·  Mathis Lachuer **9.50**  ·  Pablo Tomeo **19.00**  ·  Alex Moreno **7.50**  ·  Yaser Asprilla **3.25**  ·  Homam Ahmed **7.50**  ·  Vladyslav Vanat **2.10**  ·  Juan Arango **2.75**  ·  Oleksandr Pyshchur **2.50**  ·  Lancinet Kourouma **5.50**  ·  Julien Ponceau **6.50**  ·  Ivan Garriel **12.00**  ·  Luis Chacon **4.33**  ·  Gibert Jordana **7.50**  ·  Robin Van Duiven **3.25**  ·  Javier Sarasa **3.25**  ·  Mohammed Hamony **3.25**  ·  Ryotaro Ito **4.75**  ·  Juan Latasa **3.75**  ·  Alejandro Frances **10.00**  ·  Kaj de Rooij **5.50**  ·  Alex Balboa **9.50**  ·  Daniel Perez Guerrero **7.50**  ·  Carles Perez **3.25**  ·  Javier Bonar **7.50**  ·  Alvaro Trilli **19.00**  ·  Izan Gonzalez **6.50**  ·  Brain Obosso **3.60**  ·  Alejandro Galdeano **12.00**  ·  Victor Barbera **3.60**  ·  Guillem Badia **7.50**  ·  Hugo Calvo **4.33**  ·  Marcos Parriego **6.50**  ·  Holmes Zamorano **4.50**  ·  Mauro Furtado **6.50**  ·  Javier Gonzalez **3.60**  ·  Abdul Mumin **7.50**  ·  Fernandez Tomy **4.50**  ·  Alex Cantarell **3.75**  ·  Abel Ruiz **2.30**  ·  Bryan Gil **3.75**  ·  Ramon Martinez **10.00**  ·  Jastin Garcia **3.10**  ·  David Torres **19.00**  ·  Stanko Juric **9.50**  ·  Cristhian Stuani **2.30**  ·  Donny Van de Beek **5.50**  ·  Marcos Andre **4.33**  ·  Cristian Portu **3.10**  ·  Beltran Fran **7.00**  ·  Mateu Morey **7.50**  ·  Thiago Ojeda **7.50**  ·  Adrian Arnu **3.10**  ·  Tai Abed **5.50**  ·  Unai Hernandez **3.75**
+- **Player to Score or Assist:** Ivan Alejo **4.33**  ·  Miguel Rubio **10.00**  ·  Carlos Clerc **5.00**  ·  Clement Michelin **5.50**  ·  Victor Fernandez **2.75**  ·  Yeray Cabanzon **3.00**  ·  David Lopez **5.00**  ·  Ivan Morante **2.88**  ·  Mathis Lachuer **5.00**  ·  Pablo Tomeo **9.50**  ·  Alex Moreno **3.25**  ·  Yaser Asprilla **2.00**  ·  Homam Ahmed **4.33**  ·  Vladyslav Vanat **1.67**  ·  Juan Arango **1.83**  ·  Oleksandr Pyshchur **1.83**  ·  Lancinet Kourouma **2.88**  ·  Julien Ponceau **3.50**  ·  Ivan Garriel **5.50**  ·  Luis Chacon **2.75**  ·  Gibert Jordana **3.20**  ·  Robin Van Duiven **2.62**  ·  Javier Sarasa **2.20**  ·  Mohammed Hamony **2.10**  ·  Ryotaro Ito **3.00**  ·  Juan Latasa **2.75**  ·  Alejandro Frances **6.00**  ·  Kaj de Rooij **3.00**  ·  Alex Balboa **6.00**  ·  Daniel Perez Guerrero **4.50**  ·  Carles Perez **2.00**  ·  Javier Bonar **3.20**  ·  Alvaro Trilli **6.00**  ·  Izan Gonzalez **3.00**  ·  Brain Obosso **2.62**  ·  Alejandro Galdeano **7.50**  ·  Victor Barbera **2.75**  ·  Guillem Badia **3.20**  ·  Hugo Calvo **2.62**  ·  Marcos Parriego **4.00**  ·  Holmes Zamorano **3.40**  ·  Mauro Furtado **3.60**  ·  Javier Gonzalez **2.20**  ·  Abdul Mumin **4.75**  ·  Fernandez Tomy **3.50**  ·  Alex Cantarell **2.10**  ·  Abel Ruiz **1.83**  ·  Bryan Gil **2.20**  ·  Ramon Martinez **6.50**  ·  Jastin Garcia **1.95**  ·  David Torres **9.50**  ·  Stanko Juric **4.75**  ·  Cristhian Stuani **1.91**  ·  Donny Van de Beek **2.40**  ·  Marcos Andre **2.62**  ·  Cristian Portu **1.91**  ·  Beltran Fran **4.00**  ·  Mateu Morey **4.33**  ·  Thiago Ojeda **4.33**  ·  Adrian Arnu **2.50**  ·  Tai Abed **3.40**  ·  Unai Hernandez **2.30**
 
 ## Estadísticas de equipo
 | | Girona (total) | Girona en casa | Valladolid (total) | Valladolid fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 9 | 17 | 9 |
-| Forma (últimos 5) | VDVVD | VDVVE | VEDVV | EVVDE |
-| Balance | 10V 3E 5D | 5V 2E 2D | 7V 4E 6D | 2V 4E 3D |
-| Goles a favor / partido | 1,83 | 2,00 | 1,59 | 1,00 |
-| Goles en contra / partido | 1,06 | 0,89 | 1,35 | 1,22 |
-| Goles a favor 1ª parte | 1,06 | 1,22 | 1,06 | 0,67 |
-| Goles a favor 2ª parte | 0,78 | 0,78 | 0,53 | 0,33 |
-| Goles en contra 1ª parte | 0,39 | 0,11 | 0,53 | 0,33 |
-| Goles en contra 2ª parte | 0,67 | 0,78 | 0,82 | 0,89 |
-| Más de 1,5 goles | 83% | 78% | 76% | 78% |
-| Más de 2,5 goles | 50% | 44% | 53% | 33% |
-| Más de 3,5 goles | 22% | 22% | 35% | 11% |
-| Ambos marcan | 61% | 56% | 59% | 67% |
-| Portería a cero | 28% | 33% | 18% | 11% |
-| Se queda sin marcar | 17% | 22% | 24% | 22% |
+| Partidos analizados | 18 | 9 | 18 | 10 |
+| Forma (últimos 5) | VDVVD | VDVVE | DVEDV | DEVVD |
+| Balance | 10V 3E 5D | 5V 2E 2D | 7V 4E 7D | 2V 4E 4D |
+| Goles a favor / partido | 1,83 | 2,00 | 1,50 | 0,90 |
+| Goles en contra / partido | 1,06 | 0,89 | 1,33 | 1,20 |
+| Goles a favor 1ª parte | 1,06 | 1,22 | 1,00 | 0,60 |
+| Goles a favor 2ª parte | 0,78 | 0,78 | 0,50 | 0,30 |
+| Goles en contra 1ª parte | 0,39 | 0,11 | 0,50 | 0,30 |
+| Goles en contra 2ª parte | 0,67 | 0,78 | 0,83 | 0,90 |
+| Más de 1,5 goles | 83% | 78% | 72% | 70% |
+| Más de 2,5 goles | 50% | 44% | 50% | 30% |
+| Más de 3,5 goles | 22% | 22% | 33% | 10% |
+| Ambos marcan | 61% | 56% | 56% | 60% |
+| Portería a cero | 28% | 33% | 17% | 10% |
+| Se queda sin marcar | 17% | 22% | 28% | 30% |
 | xG a favor | 1,47 | 1,74 | 1,55 | 0,93 |
 | xG en contra | 1,42 | 1,40 | 1,55 | 1,45 |
 | Tiros / partido | 14,4 | 16,2 | 13,5 | 13,1 |
@@ -81,31 +81,31 @@ _Actualizadas: 02/12 03:18_
 | Tiros recibidos | 13,3 | 10,1 | 13,4 | 12,1 |
 | Tiros a puerta recibidos | 4,7 | 4,0 | 4,8 | 4,2 |
 | Posesión media % | 49 | 51 | 49 | 51 |
-| Córners a favor | 3,7 | 4,8 | 5,2 | 5,1 |
-| Córners en contra | 3,9 | 3,9 | 4,4 | 4,2 |
-| Córners a favor 1ª parte | 1,8 | 2,1 | 2,8 | 3,1 |
-| Córners a favor 2ª parte | 1,9 | 2,7 | 2,4 | 2,0 |
-| Córners totales del partido | 7,6 | 8,7 | 9,6 | 9,4 |
-| Córners totales 1ª parte | 3,6 | 3,9 | 4,4 | 4,9 |
-| Córners totales 2ª parte | 3,9 | 4,8 | 5,2 | 4,5 |
-| Más de 8,5 córners | 47% | 56% | 62% | 62% |
-| Más de 9,5 córners | 24% | 22% | 56% | 50% |
-| Más de 10,5 córners | 24% | 22% | 38% | 25% |
+| Córners a favor | 3,7 | 4,8 | 4,9 | 4,6 |
+| Córners en contra | 3,9 | 3,9 | 4,1 | 3,8 |
+| Córners a favor 1ª parte | 1,8 | 2,1 | 2,6 | 2,8 |
+| Córners a favor 2ª parte | 1,9 | 2,7 | 2,3 | 1,8 |
+| Córners totales del partido | 7,6 | 8,7 | 9,0 | 8,3 |
+| Córners totales 1ª parte | 3,6 | 3,9 | 4,1 | 4,3 |
+| Córners totales 2ª parte | 3,9 | 4,8 | 4,9 | 4,0 |
+| Más de 8,5 córners | 47% | 56% | 59% | 56% |
+| Más de 9,5 córners | 24% | 22% | 53% | 44% |
+| Más de 10,5 córners | 24% | 22% | 35% | 22% |
 | Faltas cometidas | 11,4 | 11,4 | 13,3 | 14,9 |
 | Faltas recibidas | 15,3 | 14,2 | 14,4 | 13,9 |
-| Amarillas propias | 2,5 | 2,2 | 3,1 | 3,9 |
-| Amarillas del rival | 3,1 | 3,0 | 2,9 | 2,8 |
-| Rojas / partido | 0,18 | 0,11 | 0,25 | 0,25 |
+| Amarillas propias | 2,5 | 2,2 | 3,2 | 3,9 |
+| Amarillas del rival | 3,1 | 3,0 | 3,0 | 2,9 |
+| Rojas / partido | 0,18 | 0,11 | 0,24 | 0,22 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Girona | Recibe Girona | Tarjetas Girona | Goles Valladolid | Recibe Valladolid | Tarjetas Valladolid |
 |---|---|---|---|---|---|---|
 | 1-15' | 5 | 2 | 2 | 6 | 4 | 4 |
-| 16-30' | 7 | 2 | 7 | 6 | 3 | 10 |
-| 31-45' | 7 | 3 | 9 | 6 | 2 | 9 |
+| 16-30' | 7 | 2 | 7 | 6 | 3 | 11 |
+| 31-45' | 7 | 3 | 9 | 6 | 2 | 11 |
 | 46-60' | 6 | 7 | 6 | 5 | 4 | 6 |
 | 61-75' | 2 | 1 | 10 | 2 | 6 | 6 |
-| 76-90' | 6 | 4 | 15 | 2 | 4 | 21 |
+| 76-90' | 6 | 4 | 15 | 2 | 5 | 22 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -157,12 +157,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Valladolid
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | Copa del Rey | Zamora 1-0 Valladolid | fuera | –-– | – (–) - – (–) | 4-4 |
 | 2026-11-28 | Segunda División | Valladolid 3-1 Real Sociedad II | casa | 7-4 | 18 (6) - 18 (8) | 1-0 |
 | 2026-11-22 | Segunda División | Celta de Vigo II 1-1 Valladolid | fuera | 8-4 | 13 (8) - 13 (6) | 5-2 |
 | 2026-11-14 | Segunda División | Valladolid 0-1 Castellón | casa | 3-9 | 7 (3) - 15 (3) | 4-3 |
 | 2026-11-08 | Segunda División | Sporting Gijon 1-2 Valladolid | fuera | 6-9 | 15 (6) - 21 (6) | 3-4 |
 | 2026-11-02 | Segunda División | Valladolid 4-3 Leganes | casa | 6-4 | 17 (10) - 21 (10) | 1-5 |
-| 2026-10-29 | Copa del Rey | Covadonga 0-1 Valladolid | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Valladolid
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

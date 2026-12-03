@@ -462,9 +462,9 @@
  },
  "Bastein Dechepy": {
   "tarjetas": [
-   0
+   1
   ],
-  "act": "2026-11-19"
+  "act": "2026-12-03"
  },
  "Robert Jones": {
   "tarjetas": [
@@ -475,29 +475,29 @@
  },
  "Tobias Reichel": {
   "tarjetas": [
+   2,
    4,
    6,
    3,
    3,
    5,
    1,
-   1,
-   2
+   1
   ],
-  "act": "2026-11-19"
+  "act": "2026-12-03"
  },
  "Christian Dingert": {
   "tarjetas": [
+   4,
    1,
    2,
    9,
    3,
    5,
    2,
-   8,
-   1
+   8
   ],
-  "act": "2026-11-19"
+  "act": "2026-12-03"
  },
  "Andrea Calzavara": {
   "tarjetas": [
@@ -581,13 +581,14 @@
  },
  "Livio Marinelli": {
   "tarjetas": [
+   3,
    6,
    3,
    6,
    3,
    1
   ],
-  "act": "2026-11-20"
+  "act": "2026-12-03"
  },
  "Mateo Busquets Ferrer": {
   "tarjetas": [
@@ -604,8 +605,7 @@
  },
  "Eric Wattellier": {
   "tarjetas": [
-   7,
-   3,
+   5,
    3,
    3,
    5,
@@ -613,7 +613,7 @@
    4,
    3
   ],
-  "act": "2026-11-20"
+  "act": "2026-12-03"
  },
  "Samuel Barrott": {
   "tarjetas": [
@@ -840,9 +840,10 @@
  },
  "Luis Miguel Branco Godinho": {
   "tarjetas": [
+   3,
    2
   ],
-  "act": "2026-11-25"
+  "act": "2026-12-03"
  },
  "I. Barbara": {
   "tarjetas": [
@@ -868,11 +869,9 @@
  },
  "M. Redder": {
   "tarjetas": [
-   1,
-   0,
    6
   ],
-  "act": "2026-11-25"
+  "act": "2026-12-03"
  },
  "A. Menelaos": {
   "tarjetas": [
@@ -1267,5 +1266,24 @@
    4
   ],
   "act": "2026-12-02"
+ },
+ "Robert Schroder": {
+  "tarjetas": [
+   1
+  ],
+  "act": "2026-12-03"
+ },
+ "Luca Zufferli": {
+  "tarjetas": [
+   4,
+   0,
+   4,
+   1,
+   5,
+   4,
+   4,
+   5
+  ],
+  "act": "2026-12-03"
  }
 }

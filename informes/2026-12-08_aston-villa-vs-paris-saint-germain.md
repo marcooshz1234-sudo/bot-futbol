@@ -1,61 +1,104 @@
 # Aston Villa – Paris Saint Germain
 **Champions League** · League Stage - 6 · 08/12/2026 21:00 (hora España) · Villa Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 03/12 08:10_
+
+- **1X2:** 1 **3.60**  ·  X **4.10**  ·  2 **1.85**
+- **Doble oportunidad:** 1X **1.91**  ·  12 **1.22**  ·  X2 **1.28**
+- **Ambos marcan:** Sí **1.44**  ·  No **2.62**
+- **Goles más/menos:**
+    - 1,5: más **1.14** · menos **5.50**
+    - 2,5: más **1.44** · menos **2.75**
+    - 3,5: más **2.10** · menos **1.73**
+    - 4,5: más **3.50** · menos **1.30**
+    - 5,5: más **6.00** · menos **1.12**
+    - 6,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Goles del local:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del visitante:**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **1X2 descanso:** 1 **4.00**  ·  X **2.60**  ·  2 **2.30**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **6.50** · menos **1.11**
+- **Both Teams Score - First Half:** Sí **3.40**  ·  No **1.30**
+- **Both Teams To Score - Second Half:** Sí **2.50**  ·  No **1.50**
+- **To Win Either Half:** 1 **2.20**  ·  2 **1.40**
+- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **2.25**
+- **Win Both Halves:** 1 **13.00**  ·  2 **5.00**
+- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.00**  ·  Home/No **9.00**  ·  Draw/No **21.00**  ·  Away/No **4.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.67**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **3.60**
+- **Away Player Shots On Target Total:** Brian Madjo **10.00**  ·  Achraf Hakimi **41.00**  ·  Willian Pacho **17.00**  ·  Maghnes Akliouche **29.00**  ·  Victor Lindelof **21.00**  ·  Quentin Ndjantou **13.00**  ·  Alysson Edward **26.00**  ·  Warren Zaire Emery **67.00**  ·  Ousmane Dembele **21.00**  ·  Joao Neves **34.00**  ·  Nuno Mendes **41.00**  ·  Marquinhos **11.00**  ·  Lucas Beraldo **9.00**  ·  Fabian Ruiz **51.00**  ·  Dro Fernandez **17.00**  ·  George Hemmings **51.00**  ·  David Boly **13.00**  ·  Senny Mayulu **17.00**  ·  Ibrahim Mbaye **23.00**  ·  Lucas Hernandez **15.00**  ·  Emiliano Buendia **26.00**  ·  Mika Godts **21.00**  ·  Younes Idder **13.00**  ·  Ferran Torres **10.00**  ·  Nicolas Jackson **13.00**  ·  Illia Zabarnyi **12.00**  ·  Lucas Digne **81.00**  ·  Matty Cash **101.00**  ·  Pau Torres **26.00**  ·  Ross Barkley **29.00**  ·  Alejandro Garnacho **41.00**  ·  Taylor Harwood-Bellis **13.00**  ·  Aaron Wan-Bissaka **151.00**  ·  Tammy Abraham **7.50**  ·  Leon Goretzka **34.00**  ·  Ian Maatsen **81.00**  ·  Lamare Bogarde **21.00**  ·  John McGinn **41.00**  ·  Boubacar Kamara **41.00**  ·  Tyrone Mings **19.00**  ·  Vitinha **41.00**  ·  Joao Gomes **101.00**  ·  Johan Manzambi **15.00**  ·  Modou Cisse **19.00**
+- **Home Player Shots:** Taylor Harwood-Bellis - 1 **1.73**  ·  Taylor Harwood-Bellis - 2 **4.33**  ·  Taylor Harwood-Bellis - 3 **13.00**  ·  Ibrahim Mbaye - 1 **1.18**  ·  Ibrahim Mbaye - 2 **1.80**  ·  Ibrahim Mbaye - 3 **3.40**  ·  Ibrahim Mbaye - 4 **7.00**  ·  Ibrahim Mbaye - 5 **15.00**  ·  Tammy Abraham - 1 **1.04**  ·  Brian Madjo - 1 **1.05**  ·  Emiliano Buendia - 1 **1.11**  ·  Alejandro Garnacho - 1 **1.14**  ·  Johan Manzambi - 1 **1.11**  ·  George Hemmings - 1 **1.33**  ·  Ross Barkley - 1 **1.22**  ·  Alysson Edward - 1 **1.14**  ·  John McGinn - 1 **1.18**  ·  Ian Maatsen - 1 **1.50**  ·  Matty Cash - 1 **1.83**  ·  Modou Cisse - 1 **1.67**  ·  Lamare Bogarde - 1 **2.25**  ·  Victor Lindelof - 1 **2.25**  ·  Boubacar Kamara - 1 **2.25**  ·  Pau Torres - 1 **2.25**  ·  Tyrone Mings - 1 **2.25**  ·  Aaron Wan-Bissaka - 1 **2.38**  ·  Tammy Abraham - 2 **1.22**  ·  Brian Madjo - 2 **1.30**  ·  Emiliano Buendia - 2 **1.53**  ·  Alejandro Garnacho - 2 **1.67**  ·  Johan Manzambi - 2 **1.53**  ·  George Hemmings - 2 **2.38**  ·  Ross Barkley - 2 **1.91**  ·  Alysson Edward - 2 **1.62**  ·  John McGinn - 2 **1.80**  ·  Ian Maatsen - 2 **3.25**  ·  Matty Cash - 2 **5.00**  ·  Modou Cisse - 2 **4.00**  ·  Lamare Bogarde - 2 **8.00**  ·  Victor Lindelof - 2 **8.00**  ·  Boubacar Kamara - 2 **8.00**  ·  Pau Torres - 2 **8.00**  ·  Tyrone Mings - 2 **8.00**  ·  Aaron Wan-Bissaka - 2 **8.00**  ·  Tammy Abraham - 3 **1.67**  ·  Brian Madjo - 3 **1.83**  ·  Emiliano Buendia - 3 **2.50**  ·  Alejandro Garnacho - 3 **2.75**  ·  Johan Manzambi - 3 **2.50**  ·  George Hemmings - 3 **5.50**  ·  Ross Barkley - 3 **3.75**  ·  Alysson Edward - 3 **2.75**  ·  John McGinn - 3 **3.40**  ·  Ian Maatsen - 3 **8.00**  ·  Matty Cash - 3 **15.00**  ·  Modou Cisse - 3 **11.00**  ·  Lamare Bogarde - 3 **21.00**  ·  Victor Lindelof - 3 **21.00**  ·  Tammy Abraham - 4 **2.62**  ·  Brian Madjo - 4 **3.00**  ·  Emiliano Buendia - 4 **4.50**  ·  Alejandro Garnacho - 4 **5.50**  ·  Johan Manzambi - 4 **4.50**  ·  George Hemmings - 4 **13.00**  ·  Ross Barkley - 4 **9.00**  ·  Alysson Edward - 4 **5.50**  ·  John McGinn - 4 **7.00**  ·  Tammy Abraham - 5 **4.50**  ·  Brian Madjo - 5 **5.50**  ·  Emiliano Buendia - 5 **10.00**  ·  Alejandro Garnacho - 5 **13.00**  ·  Johan Manzambi - 5 **10.00**  ·  Ross Barkley - 5 **19.00**  ·  Tammy Abraham - 6 **9.00**  ·  Brian Madjo - 6 **11.00**  ·  Emiliano Buendia - 6 **21.00**  ·  Nicolas Jackson - 1 **1.04**  ·  Nicolas Jackson - 2 **1.22**  ·  Nicolas Jackson - 3 **1.67**  ·  Nicolas Jackson - 4 **2.62**  ·  Nicolas Jackson - 5 **4.50**  ·  Nicolas Jackson - 6 **9.00**  ·  Boubacar Kamara - 3 **21.00**  ·  Aaron Wan-Bissaka - 3 **21.00**  ·  Tyrone Mings - 3 **21.00**  ·  Ian Maatsen - 4 **21.00**  ·  Pau Torres - 3 **21.00**  ·  Joao Gomes - 1 **1.83**  ·  Leon Goretzka - 1 **1.44**  ·  Joao Gomes - 2 **5.00**  ·  Leon Goretzka - 2 **3.00**  ·  Joao Gomes - 3 **15.00**  ·  Leon Goretzka - 3 **7.00**  ·  Leon Goretzka - 4 **19.00**  ·  Alysson Edward - 5 **13.00**  ·  John McGinn - 5 **15.00**  ·  Johan Manzambi - 6 **21.00**  ·  Alejandro Garnacho - 6 **21.00**  ·  Alysson Edward - 6 **21.00**  ·  Tammy Abraham - 7 **17.00**  ·  Brian Madjo - 7 **21.00**  ·  Nicolas Jackson - 7 **17.00**
+- **Away Player Shots:** Maghnes Akliouche - 1 **1.03**  ·  Mika Godts - 1 **1.01**  ·  Ousmane Dembele - 1 **1.02**  ·  Senny Mayulu - 1 **1.04**  ·  Quentin Ndjantou - 1 **1.04**  ·  Dro Fernandez - 1 **1.08**  ·  Achraf Hakimi - 1 **1.18**  ·  Fabian Ruiz - 1 **1.33**  ·  Vitinha - 1 **1.18**  ·  Warren Zaire Emery - 1 **1.44**  ·  Joao Neves - 1 **1.25**  ·  Lucas Beraldo - 1 **1.25**  ·  Marquinhos - 1 **1.44**  ·  Illia Zabarnyi - 1 **1.57**  ·  Lucas Hernandez - 1 **1.67**  ·  Willian Pacho - 1 **1.57**  ·  Lucas Digne - 1 **1.67**  ·  Ferran Torres - 2 **1.08**  ·  Maghnes Akliouche - 2 **1.20**  ·  Mika Godts - 2 **1.11**  ·  Ousmane Dembele - 2 **1.12**  ·  Senny Mayulu - 2 **1.20**  ·  Quentin Ndjantou - 2 **1.22**  ·  Dro Fernandez - 2 **1.40**  ·  Achraf Hakimi - 2 **1.80**  ·  Fabian Ruiz - 2 **2.38**  ·  Vitinha - 2 **1.80**  ·  Warren Zaire Emery - 2 **3.00**  ·  Joao Neves - 2 **2.00**  ·  Lucas Beraldo - 2 **2.10**  ·  Marquinhos - 2 **3.00**  ·  Illia Zabarnyi - 2 **3.50**  ·  Lucas Hernandez - 2 **4.00**  ·  Willian Pacho - 2 **3.50**  ·  Lucas Digne - 2 **4.00**  ·  Ferran Torres - 3 **1.28**  ·  Maghnes Akliouche - 3 **1.57**  ·  Mika Godts - 3 **1.36**  ·  Ousmane Dembele - 3 **1.40**  ·  Senny Mayulu - 3 **1.62**  ·  Quentin Ndjantou - 3 **1.67**  ·  Dro Fernandez - 3 **2.20**  ·  Achraf Hakimi - 3 **3.40**  ·  Fabian Ruiz - 3 **5.50**  ·  Vitinha - 3 **3.40**  ·  Warren Zaire Emery - 3 **7.00**  ·  Joao Neves - 3 **4.00**  ·  Lucas Beraldo - 3 **4.33**  ·  Marquinhos - 3 **7.00**  ·  Illia Zabarnyi - 3 **10.00**  ·  Lucas Hernandez - 3 **11.00**  ·  Willian Pacho - 3 **10.00**  ·  Lucas Digne - 3 **11.00**  ·  Ferran Torres - 4 **1.73**  ·  Maghnes Akliouche - 4 **2.38**  ·  Mika Godts - 4 **1.83**  ·  Ousmane Dembele - 4 **1.91**  ·  Senny Mayulu - 4 **2.50**  ·  Quentin Ndjantou - 4 **2.62**  ·  Dro Fernandez - 4 **3.75**  ·  Achraf Hakimi - 4 **7.00**  ·  Fabian Ruiz - 4 **13.00**  ·  Vitinha - 4 **7.00**  ·  Warren Zaire Emery - 4 **19.00**  ·  Joao Neves - 4 **10.00**  ·  Lucas Beraldo - 4 **10.00**  ·  Marquinhos - 4 **19.00**  ·  Ferran Torres - 5 **2.50**  ·  Maghnes Akliouche - 5 **4.00**  ·  Mika Godts - 5 **2.75**  ·  Ousmane Dembele - 5 **3.00**  ·  Senny Mayulu - 5 **4.33**  ·  Quentin Ndjantou - 5 **4.50**  ·  Dro Fernandez - 5 **8.00**  ·  Achraf Hakimi - 5 **15.00**  ·  Vitinha - 5 **15.00**  ·  Joao Neves - 5 **21.00**  ·  Ferran Torres - 6 **4.00**  ·  Maghnes Akliouche - 6 **8.00**  ·  Mika Godts - 6 **5.00**  ·  Ousmane Dembele - 6 **5.00**  ·  Senny Mayulu - 6 **8.00**  ·  Quentin Ndjantou - 6 **9.00**  ·  Dro Fernandez - 6 **15.00**  ·  Ferran Torres - 7 **7.00**  ·  Maghnes Akliouche - 7 **15.00**  ·  Mika Godts - 7 **9.00**  ·  Ousmane Dembele - 7 **10.00**  ·  Senny Mayulu - 7 **15.00**  ·  Quentin Ndjantou - 7 **17.00**  ·  Ferran Torres - 8 **13.00**  ·  Maghnes Akliouche - 8 **21.00**  ·  Mika Godts - 8 **17.00**  ·  Ousmane Dembele - 8 **17.00**  ·  Senny Mayulu - 8 **21.00**  ·  Ferran Torres - 9 **21.00**  ·  Ferran Torres - 1 **1.01**  ·  Illia Zabarnyi - 4 **21.00**  ·  Willian Pacho - 4 **21.00**  ·  Mika Godts - 9 **21.00**  ·  Nuno Mendes - 1 **1.40**  ·  Nuno Mendes - 2 **2.62**  ·  Nuno Mendes - 3 **6.00**  ·  Nuno Mendes - 4 **15.00**  ·  Lucas Beraldo - 5 **21.00**  ·  Younes Idder - 1 **1.04**  ·  David Boly - 1 **1.57**  ·  Younes Idder - 2 **1.22**  ·  David Boly - 2 **3.50**  ·  Younes Idder - 3 **1.67**  ·  David Boly - 3 **10.00**  ·  Younes Idder - 4 **2.62**  ·  David Boly - 4 **21.00**  ·  Younes Idder - 5 **4.33**  ·  Younes Idder - 6 **9.00**  ·  Younes Idder - 7 **17.00**
+- **Anytime Goal Scorer:** Brian Madjo **3.10**  ·  Achraf Hakimi **4.75**  ·  Willian Pacho **8.00**  ·  Maghnes Akliouche **3.10**  ·  Victor Lindelof **13.00**  ·  Quentin Ndjantou **2.75**  ·  Alysson Edward **4.33**  ·  Warren Zaire Emery **7.00**  ·  Ousmane Dembele **2.20**  ·  Joao Neves **6.00**  ·  Nuno Mendes **6.50**  ·  Marquinhos **7.00**  ·  Lucas Beraldo **5.50**  ·  Fabian Ruiz **6.00**  ·  Dro Fernandez **3.60**  ·  George Hemmings **6.00**  ·  David Boly **8.00**  ·  Senny Mayulu **2.62**  ·  Ibrahim Mbaye **4.75**  ·  Lucas Hernandez **9.00**  ·  Emiliano Buendia **4.00**  ·  Mika Godts **2.38**  ·  Younes Idder **2.75**  ·  Ferran Torres **2.20**  ·  Nicolas Jackson **2.75**  ·  Illia Zabarnyi **8.00**  ·  Lucas Digne **9.00**  ·  Matty Cash **11.00**  ·  Pau Torres **13.00**  ·  Ross Barkley **6.00**  ·  Alejandro Garnacho **4.75**  ·  Taylor Harwood-Bellis **11.00**  ·  Aaron Wan-Bissaka **15.00**  ·  Tammy Abraham **2.75**  ·  Leon Goretzka **7.00**  ·  Ian Maatsen **9.00**  ·  Lamare Bogarde **13.00**  ·  John McGinn **4.75**  ·  Boubacar Kamara **13.00**  ·  Tyrone Mings **13.00**  ·  Vitinha **4.75**  ·  Joao Gomes **11.00**  ·  Johan Manzambi **4.00**  ·  Modou Cisse **9.00**
+- **Player to Score or Assist:** Brian Madjo **2.38**  ·  Achraf Hakimi **2.75**  ·  Willian Pacho **5.00**  ·  Maghnes Akliouche **1.91**  ·  Victor Lindelof **9.50**  ·  Quentin Ndjantou **2.10**  ·  Alysson Edward **2.75**  ·  Warren Zaire Emery **4.00**  ·  Ousmane Dembele **1.62**  ·  Joao Neves **3.10**  ·  Nuno Mendes **3.00**  ·  Marquinhos **5.50**  ·  Lucas Beraldo **4.33**  ·  Fabian Ruiz **3.40**  ·  Dro Fernandez **2.50**  ·  George Hemmings **3.75**  ·  David Boly **3.25**  ·  Senny Mayulu **2.00**  ·  Ibrahim Mbaye **2.88**  ·  Lucas Hernandez **4.50**  ·  Emiliano Buendia **2.50**  ·  Mika Godts **1.67**  ·  Younes Idder **1.91**  ·  Ferran Torres **1.80**  ·  Nicolas Jackson **2.20**  ·  Illia Zabarnyi **5.00**  ·  Lucas Digne **3.40**  ·  Matty Cash **5.00**  ·  Pau Torres **9.50**  ·  Ross Barkley **3.40**  ·  Alejandro Garnacho **3.00**  ·  Taylor Harwood-Bellis **7.50**  ·  Aaron Wan-Bissaka **6.50**  ·  Tammy Abraham **2.25**  ·  Leon Goretzka **3.75**  ·  Ian Maatsen **4.00**  ·  Lamare Bogarde **6.50**  ·  John McGinn **2.75**  ·  Boubacar Kamara **5.50**  ·  Tyrone Mings **8.50**  ·  Vitinha **2.62**  ·  Joao Gomes **5.00**  ·  Johan Manzambi **2.40**  ·  Modou Cisse **4.75**
 
 ## Estadísticas de equipo
 | | Aston Villa (total) | Aston Villa en casa | Paris Saint Germain (total) | Paris Saint Germain fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 8 | 17 | 9 |
-| Forma (últimos 5) | EDEED | EEVVV | VEVVV | VVVVV |
-| Balance | 7V 6E 6D | 3V 3E 2D | 13V 3E 1D | 7V 2E 0D |
-| Goles a favor / partido | 1,63 | 1,88 | 2,88 | 3,11 |
-| Goles en contra / partido | 1,58 | 1,00 | 1,12 | 1,22 |
-| Goles a favor 1ª parte | 1,00 | 1,00 | 1,24 | 1,33 |
-| Goles a favor 2ª parte | 0,63 | 0,88 | 1,65 | 1,78 |
-| Goles en contra 1ª parte | 0,63 | 0,12 | 0,41 | 0,67 |
-| Goles en contra 2ª parte | 0,95 | 0,88 | 0,71 | 0,56 |
-| Más de 1,5 goles | 74% | 75% | 88% | 89% |
-| Más de 2,5 goles | 68% | 62% | 76% | 89% |
-| Más de 3,5 goles | 47% | 38% | 65% | 78% |
-| Ambos marcan | 53% | 62% | 71% | 78% |
-| Portería a cero | 21% | 25% | 29% | 22% |
-| Se queda sin marcar | 37% | 25% | 0% | 0% |
-| xG a favor | 1,63 | 1,60 | 2,65 | 2,48 |
-| xG en contra | 1,65 | 1,41 | 1,36 | 1,44 |
-| Tiros / partido | 14,2 | 14,8 | 20,1 | 18,6 |
-| Tiros a puerta / partido | 4,9 | 5,6 | 8,8 | 7,8 |
-| Tiros recibidos | 15,0 | 13,0 | 11,7 | 13,6 |
-| Tiros a puerta recibidos | 4,9 | 4,1 | 4,1 | 4,7 |
+| Partidos analizados | 20 | 9 | 17 | 9 |
+| Forma (últimos 5) | VEDEE | VEEVV | VEVVV | VVVVV |
+| Balance | 8V 6E 6D | 4V 3E 2D | 13V 3E 1D | 7V 2E 0D |
+| Goles a favor / partido | 1,65 | 1,89 | 2,88 | 3,11 |
+| Goles en contra / partido | 1,55 | 1,00 | 1,12 | 1,22 |
+| Goles a favor 1ª parte | 0,95 | 0,89 | 1,24 | 1,33 |
+| Goles a favor 2ª parte | 0,70 | 1,00 | 1,65 | 1,78 |
+| Goles en contra 1ª parte | 0,65 | 0,22 | 0,41 | 0,67 |
+| Goles en contra 2ª parte | 0,90 | 0,78 | 0,71 | 0,56 |
+| Más de 1,5 goles | 75% | 78% | 88% | 89% |
+| Más de 2,5 goles | 70% | 67% | 76% | 89% |
+| Más de 3,5 goles | 45% | 33% | 65% | 78% |
+| Ambos marcan | 55% | 67% | 71% | 78% |
+| Portería a cero | 20% | 22% | 29% | 22% |
+| Se queda sin marcar | 35% | 22% | 0% | 0% |
+| xG a favor | 1,64 | 1,63 | 2,65 | 2,48 |
+| xG en contra | 1,68 | 1,50 | 1,36 | 1,44 |
+| Tiros / partido | 14,2 | 14,7 | 20,1 | 18,6 |
+| Tiros a puerta / partido | 4,8 | 5,4 | 8,8 | 7,8 |
+| Tiros recibidos | 14,9 | 13,1 | 11,7 | 13,6 |
+| Tiros a puerta recibidos | 4,8 | 4,0 | 4,1 | 4,7 |
 | Posesión media % | 49 | 50 | 66 | 65 |
-| Córners a favor | 4,7 | 5,6 | 5,5 | 5,3 |
-| Córners en contra | 4,8 | 4,5 | 3,1 | 3,3 |
-| Córners a favor 1ª parte | 2,9 | 3,9 | 3,0 | 2,7 |
-| Córners a favor 2ª parte | 1,8 | 1,8 | 2,5 | 2,7 |
-| Córners totales del partido | 9,6 | 10,1 | 8,5 | 8,7 |
-| Córners totales 1ª parte | 5,1 | 5,8 | 4,5 | 4,2 |
-| Córners totales 2ª parte | 4,5 | 4,4 | 4,0 | 4,4 |
-| Más de 8,5 córners | 63% | 62% | 47% | 56% |
-| Más de 9,5 córners | 42% | 50% | 35% | 44% |
-| Más de 10,5 córners | 42% | 50% | 24% | 22% |
-| Faltas cometidas | 11,5 | 12,1 | 7,5 | 7,4 |
-| Faltas recibidas | 14,1 | 14,4 | 11,4 | 11,8 |
-| Amarillas propias | 2,3 | 1,8 | 0,8 | 0,9 |
-| Amarillas del rival | 2,5 | 2,8 | 1,8 | 2,0 |
+| Córners a favor | 5,0 | 6,0 | 5,5 | 5,3 |
+| Córners en contra | 4,9 | 4,7 | 3,1 | 3,3 |
+| Córners a favor 1ª parte | 3,0 | 3,9 | 3,0 | 2,7 |
+| Córners a favor 2ª parte | 1,9 | 2,1 | 2,5 | 2,7 |
+| Córners totales del partido | 9,8 | 10,7 | 8,5 | 8,7 |
+| Córners totales 1ª parte | 5,2 | 5,9 | 4,5 | 4,2 |
+| Córners totales 2ª parte | 4,7 | 4,8 | 4,0 | 4,4 |
+| Más de 8,5 córners | 65% | 67% | 47% | 56% |
+| Más de 9,5 córners | 45% | 56% | 35% | 44% |
+| Más de 10,5 córners | 45% | 56% | 24% | 22% |
+| Faltas cometidas | 11,4 | 11,8 | 7,5 | 7,4 |
+| Faltas recibidas | 13,8 | 13,8 | 11,4 | 11,8 |
+| Amarillas propias | 2,3 | 1,9 | 0,8 | 0,9 |
+| Amarillas del rival | 2,6 | 2,9 | 1,8 | 2,0 |
 | Rojas / partido | 0,05 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Aston Villa | Recibe Aston Villa | Tarjetas Aston Villa | Goles Paris Saint Germain | Recibe Paris Saint Germain | Tarjetas Paris Saint Germain |
 |---|---|---|---|---|---|---|
-| 1-15' | 7 | 4 | 6 | 6 | 3 | 0 |
+| 1-15' | 7 | 5 | 6 | 6 | 3 | 0 |
 | 16-30' | 4 | 6 | 3 | 6 | 3 | 0 |
-| 31-45' | 8 | 2 | 10 | 9 | 1 | 4 |
-| 46-60' | 4 | 7 | 8 | 4 | 5 | 1 |
-| 61-75' | 5 | 4 | 2 | 12 | 3 | 3 |
-| 76-90' | 3 | 8 | 16 | 12 | 4 | 5 |
+| 31-45' | 8 | 2 | 11 | 9 | 1 | 4 |
+| 46-60' | 5 | 7 | 8 | 4 | 5 | 1 |
+| 61-75' | 6 | 4 | 3 | 12 | 3 | 3 |
+| 76-90' | 3 | 8 | 18 | 12 | 4 | 5 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -70,35 +113,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Aston Villa
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | Premier League | Aston Villa 2-1 Everton | casa | 9-6 | 14 (4) - 14 (3) | 3-4 |
 | 2026-11-28 | Premier League | Ipswich 2-2 Aston Villa | fuera | 7-4 | 21 (8) - 14 (5) | 5-2 |
 | 2026-11-24 | Champions League | Galatasaray 1-0 Aston Villa | fuera | 1-5 | 4 (0) - 9 (2) | 4-2 |
 | 2026-11-21 | Premier League | Aston Villa 0-0 Sunderland | casa | 7-2 | 19 (7) - 7 (1) | 2-2 |
 | 2026-11-08 | Premier League | Manchester United 4-4 Aston Villa | fuera | 1-8 | 12 (6) - 26 (9) | 1-1 |
 | 2026-11-03 | Champions League | Barcelona 3-0 Aston Villa | fuera | 8-4 | 9 (1) - 16 (8) | 3-1 |
-| 2026-10-31 | Premier League | Aston Villa 1-1 Fulham | casa | 7-7 | 16 (3) - 14 (5) | 1-3 |
 
 ## Jugadores de Aston Villa
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Z. Suzuki | G | 17 | 1485 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 1 | 0 |
-| V. Lindelöf | D | 16 | 1440 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 7 | 1 | 0,1 | 0 | 0 |
-| J.  McGinn | M | 19 | 1408 | 3 | 4 | 21 | 1,1 | 9 | 0,5 | 23 | 41 | 2,2 | 5 | 0 |
-| B. Kamara | M | 16 | 1376 | 0 | 2 | 6 | 0,4 | 1 | 0,1 | 30 | 35 | 2,2 | 1 | 0 |
-| N. Jackson | F | 17 | 1300 | 9 | 1 | 39 | 2,3 | 21 | 1,2 | 8 | 12 | 0,7 | 4 | 0 |
-| I. Maatsen | D | 13 | 1140 | 0 | 0 | 12 | 0,9 | 2 | 0,2 | 13 | 12 | 0,9 | 4 | 0 |
-| Pau Torres | D | 13 | 1012 | 0 | 3 | 8 | 0,6 | 2 | 0,2 | 4 | 6 | 0,5 | 0 | 0 |
-| Emiliano Buendía | M | 16 | 972 | 3 | 0 | 31 | 1,9 | 9 | 0,6 | 17 | 22 | 1,4 | 5 | 0 |
-| M. Cash | D | 12 | 880 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 20 | 13 | 1,1 | 6 | 0 |
-| João Gomes | M | 14 | 879 | 1 | 2 | 3 | 0,2 | 2 | 0,1 | 21 | 20 | 1,4 | 6 | 1 |
-| J. Manzambi | M | 13 | 852 | 3 | 4 | 25 | 1,9 | 10 | 0,8 | 1 | 26 | 2,0 | 1 | 0 |
+| Z. Suzuki | G | 18 | 1575 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 1 | 0 |
+| V. Lindelöf | D | 17 | 1530 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 7 | 1 | 0,1 | 0 | 0 |
+| J.  McGinn | M | 20 | 1498 | 3 | 4 | 21 | 1,1 | 9 | 0,5 | 25 | 42 | 2,1 | 5 | 0 |
+| B. Kamara | M | 17 | 1421 | 0 | 2 | 6 | 0,4 | 1 | 0,1 | 31 | 35 | 2,1 | 1 | 0 |
+| N. Jackson | F | 18 | 1374 | 9 | 1 | 42 | 2,3 | 21 | 1,2 | 9 | 13 | 0,7 | 4 | 0 |
+| I. Maatsen | D | 14 | 1230 | 0 | 0 | 12 | 0,9 | 2 | 0,1 | 13 | 13 | 0,9 | 4 | 0 |
+| Pau Torres | D | 14 | 1102 | 0 | 3 | 9 | 0,6 | 2 | 0,1 | 5 | 6 | 0,4 | 1 | 0 |
+| E. Buendía | M | 17 | 1017 | 3 | 1 | 33 | 1,9 | 9 | 0,5 | 18 | 22 | 1,3 | 6 | 0 |
+| M. Cash | D | 13 | 970 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 21 | 14 | 1,1 | 6 | 0 |
+| João Gomes | M | 15 | 953 | 2 | 2 | 6 | 0,4 | 4 | 0,3 | 22 | 23 | 1,5 | 7 | 1 |
+| J. Manzambi | M | 14 | 937 | 3 | 4 | 28 | 2,0 | 11 | 0,8 | 2 | 26 | 1,9 | 1 | 0 |
 | Tyrone Mings | D | 10 | 801 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 5 | 4 | 0,4 | 1 | 0 |
+| Alysson Edward | M | 19 | 778 | 3 | 1 | 17 | 0,9 | 6 | 0,3 | 14 | 11 | 0,6 | 3 | 0 |
 | R. Barkley | M | 19 | 761 | 4 | 2 | 18 | 0,9 | 9 | 0,5 | 15 | 9 | 0,5 | 2 | 0 |
-| Alysson Edward | M | 18 | 733 | 3 | 1 | 17 | 0,9 | 6 | 0,3 | 14 | 11 | 0,6 | 3 | 0 |
 | A. Wan-Bissaka | D | 10 | 616 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 3 | 0,3 | 1 | 0 |
 | George Hemmings | M | 11 | 576 | 0 | 1 | 9 | 0,8 | 2 | 0,2 | 13 | 7 | 0,6 | 0 | 0 |
-| I. Mbaye | F | 15 | 530 | 0 | 4 | 15 | 1,0 | 7 | 0,5 | 5 | 7 | 0,5 | 0 | 0 |
-| T. Harwood-Bellis | D | 6 | 518 | 0 | 0 | 5 | 0,8 | 2 | 0,3 | 2 | 7 | 1,2 | 0 | 0 |
-| L. Goretzka | M | 11 | 404 | 1 | 0 | 10 | 0,9 | 1 | 0,1 | 10 | 8 | 0,7 | 1 | 0 |
+| T. Harwood-Bellis | D | 7 | 563 | 0 | 0 | 5 | 0,7 | 2 | 0,3 | 2 | 7 | 1,0 | 0 | 0 |
+| I. Mbaye | F | 16 | 535 | 0 | 4 | 16 | 1,0 | 7 | 0,4 | 5 | 7 | 0,4 | 0 | 0 |
+| L. Goretzka | M | 12 | 420 | 1 | 0 | 10 | 0,8 | 1 | 0,1 | 10 | 9 | 0,8 | 1 | 0 |
 | Matteo Ruggeri | D | 5 | 248 | 0 | 0 | 2 | 0,4 | 0 | 0,0 | 1 | 1 | 0,2 | 0 | 0 |
 
 ## Últimos partidos de Paris Saint Germain

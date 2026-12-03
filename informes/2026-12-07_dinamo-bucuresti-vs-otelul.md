@@ -1,10 +1,54 @@
 # Dinamo Bucuresti – Oţelul
 **Liga I** · Regular Season - 18 · 07/12/2026 19:00 (hora España) · Arena Nationala
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 03/12 08:10_
+
+- **1X2:** 1 **1.48**  ·  X **3.80**  ·  2 **5.75**
+- **Doble oportunidad:** 1X **1.12**  ·  12 **1.22**  ·  X2 **2.50**
+- **Ambos marcan:** Sí **1.83**  ·  No **1.83**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **12.00**
+    - 1,5: más **1.22** · menos **4.00**
+    - 2,5: más **1.75** · menos **2.05**
+    - 3,5: más **2.75** · menos **1.40**
+    - 4,5: más **5.50** · menos **1.14**
+    - 5,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.50** · menos **1.11**
+- **Goles del local:**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Goles del visitante:**
+    - 0,5: más **1.62** · menos **2.20**
+    - 1,5: más **4.33** · menos **1.20**
+- **Córners más/menos:**
+    - 9,5: más **1.80** · menos **1.91**
+- **Córners 1X2:** 1 **1.25**  ·  X **10.00**  ·  2 **4.75**
+- **1X2 descanso:** 1 **2.00**  ·  X **2.40**  ·  2 **6.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **11.00** · menos **1.05**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
+- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
+- **To Win Either Half:** 1 **1.30**  ·  2 **3.25**
+- **To Score In Both Halves By Teams:** 1 **2.38**  ·  2 **7.00**
+- **Win Both Halves:** 1 **3.75**  ·  2 **26.00**
+- **Results/Both Teams Score:** Home/Yes **3.25**  ·  Draw/Yes **5.50**  ·  Away/Yes **11.00**  ·  Home/No **2.50**  ·  Draw/No **12.00**  ·  Away/No **11.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **2.50**
+- **Home Corners Over/Under:**
+    - 6,5: más **1.91** · menos **1.80**
+- **Away Corners Over/Under:**
+    - 3,5: más **2.25** · menos **1.57**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.75**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.90**  ·  Menos de 4.5 **1.90**
 
 ## Estadísticas de equipo
 | | Dinamo Bucuresti (total) | Dinamo Bucuresti en casa | Oţelul (total) | Oţelul fuera |

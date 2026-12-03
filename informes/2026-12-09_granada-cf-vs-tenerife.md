@@ -1,29 +1,68 @@
 # Granada CF – Tenerife
 **Segunda División** · Regular Season - 13 · 09/12/2026 21:00 (hora España) · Nuevo Los Cármenes
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 03/12 08:10_
+
+- **1X2:** 1 **1.80**  ·  X **3.40**  ·  2 **4.33**
+- **Doble oportunidad:** 1X **1.20**  ·  12 **1.30**  ·  X2 **1.95**
+- **Ambos marcan:** Sí **1.91**  ·  No **1.80**
+- **Goles más/menos:**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.33** · menos **3.25**
+    - 2,5: más **2.05** · menos **1.75**
+    - 3,5: más **3.75** · menos **1.25**
+    - 4,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del local:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del visitante:**
+    - 0,5: más **1.53** · menos **2.38**
+    - 1,5: más **3.75** · menos **1.25**
+    - 2,5: más **11.00** · menos **1.05**
+- **1X2 descanso:** 1 **2.50**  ·  X **2.20**  ·  2 **4.75**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **1.50**  ·  2 **2.50**
+- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **6.00**
+- **Win Both Halves:** 1 **5.50**  ·  2 **19.00**
+- **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.75**  ·  Away/Yes **9.00**  ·  Home/No **3.00**  ·  Draw/No **9.00**  ·  Away/No **7.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.20**
+- **Home Player Shots:** Alejandro Marques - 1 **1.01**  ·  Jorge Pascual - 1 **1.01**  ·  Jose Arnaiz - 1 **1.02**  ·  Owen Emeka - 1 **1.04**  ·  Chinaza Onouha - 1 **1.05**  ·  Kader Bamba - 1 **1.08**  ·  Mario Gambin - 1 **1.08**  ·  Sergio Rodelas - 1 **1.10**  ·  Dylan Rodriguez - 1 **1.14**  ·  Gerard Gumbau - 1 **1.17**  ·  Pedro Aleman - 1 **1.17**  ·  Ruben Alcaraz - 1 **1.33**  ·  Diego Pampin - 1 **1.33**  ·  Angelo Garcia - 1 **1.62**  ·  Benedikt Gimber - 1 **1.53**  ·  Bourama Dembele - 1 **1.62**  ·  Diego Hormigo - 1 **1.62**  ·  Flores Castro Juan Jose - 1 **1.62**  ·  Sergio Lopez - 1 **1.67**  ·  Baila Diallo - 1 **1.83**  ·  Manuel Lama - 1 **2.00**  ·  Pau Casadesus - 1 **2.00**  ·  Alejandro Marques - 2 **1.08**  ·  Jorge Pascual - 2 **1.10**  ·  Jose Arnaiz - 2 **1.14**  ·  Owen Emeka - 2 **1.22**  ·  Chinaza Onouha - 2 **1.25**  ·  Kader Bamba - 2 **1.40**  ·  Mario Gambin - 2 **1.44**  ·  Sergio Rodelas - 2 **1.44**  ·  Dylan Rodriguez - 2 **1.67**  ·  Gerard Gumbau - 2 **1.73**  ·  Pedro Aleman - 2 **1.73**  ·  Ruben Alcaraz - 2 **2.38**  ·  Diego Pampin - 2 **2.50**  ·  Angelo Garcia - 2 **3.75**  ·  Benedikt Gimber - 2 **3.40**  ·  Bourama Dembele - 2 **3.75**  ·  Diego Hormigo - 2 **3.75**  ·  Flores Castro Juan Jose - 2 **3.75**  ·  Sergio Lopez - 2 **4.00**  ·  Baila Diallo - 2 **4.50**  ·  Manuel Lama - 2 **5.50**  ·  Pau Casadesus - 2 **5.50**  ·  Alejandro Marques - 3 **1.28**  ·  Jorge Pascual - 3 **1.30**  ·  Jose Arnaiz - 3 **1.44**  ·  Owen Emeka - 3 **1.67**  ·  Chinaza Onouha - 3 **1.73**  ·  Kader Bamba - 3 **2.20**  ·  Mario Gambin - 3 **2.25**  ·  Sergio Rodelas - 3 **2.25**  ·  Dylan Rodriguez - 3 **3.00**  ·  Gerard Gumbau - 3 **3.25**  ·  Pedro Aleman - 3 **3.25**  ·  Ruben Alcaraz - 3 **5.50**  ·  Diego Pampin - 3 **5.50**  ·  Angelo Garcia - 3 **10.00**  ·  Benedikt Gimber - 3 **9.00**  ·  Bourama Dembele - 3 **10.00**  ·  Diego Hormigo - 3 **11.00**  ·  Flores Castro Juan Jose - 3 **10.00**  ·  Sergio Lopez - 3 **11.00**  ·  Baila Diallo - 3 **15.00**  ·  Alejandro Marques - 4 **1.67**  ·  Jorge Pascual - 4 **1.73**  ·  Jose Arnaiz - 4 **2.10**  ·  Owen Emeka - 4 **2.62**  ·  Chinaza Onouha - 4 **2.75**  ·  Kader Bamba - 4 **3.75**  ·  Mario Gambin - 4 **4.00**  ·  Sergio Rodelas - 4 **4.00**  ·  Dylan Rodriguez - 4 **6.00**  ·  Gerard Gumbau - 4 **6.50**  ·  Pedro Aleman - 4 **6.50**  ·  Ruben Alcaraz - 4 **13.00**  ·  Alejandro Marques - 5 **2.38**  ·  Jorge Pascual - 5 **2.62**  ·  Jose Arnaiz - 5 **3.40**  ·  Owen Emeka - 5 **4.33**  ·  Chinaza Onouha - 5 **5.00**  ·  Kader Bamba - 5 **8.00**  ·  Mario Gambin - 5 **8.00**  ·  Sergio Rodelas - 5 **9.00**  ·  Alejandro Marques - 6 **3.75**  ·  Jorge Pascual - 6 **4.00**  ·  Jose Arnaiz - 6 **6.00**  ·  Owen Emeka - 6 **9.00**  ·  Chinaza Onouha - 6 **10.00**  ·  Alejandro Marques - 7 **6.50**  ·  Jorge Pascual - 7 **7.00**  ·  Jose Arnaiz - 7 **11.00**  ·  Jorge Pascual - 8 **13.00**  ·  Diego Pampin - 4 **13.00**  ·  Owen Emeka - 7 **17.00**  ·  Alejandro Marques - 8 **11.00**  ·  Kader Bamba - 6 **15.00**  ·  Manuel Lama - 3 **17.00**  ·  Pau Casadesus - 3 **17.00**  ·  Dylan Rodriguez - 5 **13.00**  ·  Benedikt Gimber - 4 **21.00**  ·  Gerard Gumbau - 5 **15.00**  ·  Pedro Aleman - 5 **15.00**  ·  Mario Gambin - 6 **17.00**  ·  Sergio Rodelas - 6 **17.00**  ·  Chinaza Onouha - 7 **19.00**  ·  Jose Arnaiz - 8 **21.00**  ·  Alejandro Marques - 9 **21.00**  ·  Jorge Pascual - 9 **21.00**  ·  Angelo Garcia - 4 **21.00**  ·  Bourama Dembele - 4 **21.00**  ·  Flores Castro Juan Jose - 4 **21.00**  ·  Diego Hormigo - 4 **21.00**  ·  Dylan Rodriguez - 6 **21.00**  ·  Manuel Maza - 1 **1.62**  ·  Manuel Maza - 2 **3.75**  ·  Manuel Maza - 3 **10.00**  ·  Manuel Maza - 4 **21.00**
+- **Away Player Shots:** Daniel Fernandez - 2 **2.25**  ·  Daniel Fernandez - 3 **5.00**  ·  Daniel Fernandez - 4 **13.00**  ·  Daniel Fernandez - 5 **21.00**  ·  Christian Gomis - 1 **1.17**  ·  Christian Gomis - 2 **1.67**  ·  Christian Gomis - 3 **3.00**  ·  Christian Gomis - 4 **6.00**  ·  Christian Gomis - 5 **13.00**  ·  Christian Gomis - 6 **21.00**  ·  Enric Gallego - 1 **1.03**  ·  Ivan Chapela - 1 **1.10**  ·  Noel Lopez - 1 **1.33**  ·  Victor Moreno - 1 **1.14**  ·  Grant-Leon Ranos - 1 **1.20**  ·  Daniel Fernandez - 1 **1.30**  ·  Baba Diocou - 1 **1.33**  ·  Martin Pecar - 1 **1.33**  ·  Mauro Pitton - 1 **1.28**  ·  Nacho Gil - 1 **1.22**  ·  Fabricio - 1 **1.67**  ·  Juanjo Sanchez - 1 **1.67**  ·  Marc Mateu - 1 **1.91**  ·  Anthony Landazuri - 1 **2.20**  ·  Cesar Alvarez - 1 **2.20**  ·  David Rodriguez Ramos - 1 **2.20**  ·  Jesus Alvarez Aguado - 1 **2.00**  ·  Neal Viereck - 1 **2.00**  ·  Roko Jureskin - 1 **2.20**  ·  Jorge Moreno - 1 **2.50**  ·  Jose Leon - 1 **2.50**  ·  Enric Gallego - 2 **1.20**  ·  Ivan Chapela - 2 **1.44**  ·  Noel Lopez - 2 **2.38**  ·  Victor Moreno - 2 **1.62**  ·  Grant-Leon Ranos - 2 **1.83**  ·  Baba Diocou - 2 **2.38**  ·  Martin Pecar - 2 **2.38**  ·  Mauro Pitton - 2 **2.20**  ·  Nacho Gil - 2 **2.00**  ·  Fabricio - 2 **4.00**  ·  Juanjo Sanchez - 2 **4.00**  ·  Marc Mateu - 2 **5.00**  ·  Anthony Landazuri - 2 **6.50**  ·  Cesar Alvarez - 2 **6.50**  ·  David Rodriguez Ramos - 2 **6.50**  ·  Jesus Alvarez Aguado - 2 **5.50**  ·  Neal Viereck - 2 **5.50**  ·  Roko Jureskin - 2 **7.00**  ·  Jorge Moreno - 2 **9.00**  ·  Jose Leon - 2 **9.00**  ·  Enric Gallego - 3 **1.57**  ·  Ivan Chapela - 3 **2.25**  ·  Noel Lopez - 3 **5.00**  ·  Victor Moreno - 3 **2.75**  ·  Grant-Leon Ranos - 3 **3.75**  ·  Baba Diocou - 3 **5.00**  ·  Martin Pecar - 3 **5.50**  ·  Mauro Pitton - 3 **4.50**  ·  Nacho Gil - 3 **3.75**  ·  Fabricio - 3 **11.00**  ·  Juanjo Sanchez - 3 **11.00**  ·  Marc Mateu - 3 **15.00**  ·  Anthony Landazuri - 3 **21.00**  ·  Cesar Alvarez - 3 **21.00**  ·  David Rodriguez Ramos - 3 **21.00**  ·  Jesus Alvarez Aguado - 3 **17.00**  ·  Neal Viereck - 3 **17.00**  ·  Roko Jureskin - 3 **21.00**  ·  Jorge Moreno - 3 **21.00**  ·  Jose Leon - 3 **21.00**  ·  Enric Gallego - 4 **2.38**  ·  Ivan Chapela - 4 **4.33**  ·  Noel Lopez - 4 **13.00**  ·  Victor Moreno - 4 **5.50**  ·  Grant-Leon Ranos - 4 **8.00**  ·  Baba Diocou - 4 **13.00**  ·  Martin Pecar - 4 **13.00**  ·  Mauro Pitton - 4 **11.00**  ·  Nacho Gil - 4 **9.00**  ·  Fabricio - 4 **21.00**  ·  Juanjo Sanchez - 4 **21.00**  ·  Enric Gallego - 5 **4.00**  ·  Ivan Chapela - 5 **9.00**  ·  Noel Lopez - 5 **21.00**  ·  Victor Moreno - 5 **11.00**  ·  Grant-Leon Ranos - 5 **19.00**  ·  Baba Diocou - 5 **21.00**  ·  Mauro Pitton - 5 **21.00**  ·  Nacho Gil - 5 **19.00**  ·  Enric Gallego - 6 **7.00**  ·  Ivan Chapela - 6 **17.00**  ·  Victor Moreno - 6 **21.00**  ·  Enric Gallego - 7 **15.00**  ·  Enric Gallego - 8 **21.00**  ·  Gerard Valentin - 1 **1.25**  ·  Gerard Valentin - 2 **2.10**  ·  Gerard Valentin - 3 **4.33**  ·  Gerard Valentin - 4 **10.00**  ·  Gerard Valentin - 5 **21.00**
+- **Anytime Goal Scorer:** Jorge Moreno **17.00**  ·  Enric Gallego **3.25**  ·  Daniel Fernandez **7.00**  ·  Cesar Alvarez **17.00**  ·  David Rodriguez Ramos **17.00**  ·  Jose Leon **21.00**  ·  Ruben Alcaraz **6.00**  ·  Jorge Pascual **2.50**  ·  Ivan Chapela **5.00**  ·  Marc Mateu **17.00**  ·  Gerard Valentin **7.00**  ·  Manuel Lama **12.00**  ·  Sergio Rodelas **3.75**  ·  Diego Pampin **9.00**  ·  Nacho Gil **6.00**  ·  Martin Pecar **6.00**  ·  Grant-Leon Ranos **5.00**  ·  Anes Krdzalic **10.00**  ·  Roko Jureskin **17.00**  ·  Pau Casadesus **12.00**  ·  Baila Diallo **12.00**  ·  Jesus Alvarez Aguado **12.00**  ·  Mario Gambin **3.75**  ·  Victor Moreno **4.33**  ·  Christian Gomis **4.50**  ·  Flores Castro Juan Jose **8.50**  ·  Mauro Pitton **7.50**  ·  Anthony Landazuri **17.00**  ·  Sergio Lopez **9.00**  ·  Jose Arnaiz **3.25**  ·  Baba Diocou **6.00**  ·  Neal Viereck **12.00**  ·  Alejandro Marques **2.88**  ·  Bourama Dembele **8.50**  ·  Kader Bamba **3.60**  ·  Noel Lopez **6.00**  ·  Juanjo Sanchez **9.00**  ·  Owen Emeka **2.75**  ·  Dylan Rodriguez **4.50**  ·  Angelo Garcia **8.50**  ·  Chinaza Onouha **2.88**  ·  Manuel Maza **8.50**  ·  Benedikt Gimber **7.50**  ·  Fabricio **9.00**  ·  Gerard Gumbau **5.00**  ·  Diego Hormigo **8.50**  ·  Pedro Aleman **5.00**
+- **Player to Score or Assist:** Jorge Moreno **11.00**  ·  Enric Gallego **2.50**  ·  Daniel Fernandez **6.00**  ·  Cesar Alvarez **7.50**  ·  David Rodriguez Ramos **8.50**  ·  Jose Leon **15.00**  ·  Ruben Alcaraz **3.50**  ·  Jorge Pascual **1.91**  ·  Ivan Chapela **3.00**  ·  Marc Mateu **4.75**  ·  Gerard Valentin **3.50**  ·  Manuel Lama **6.50**  ·  Sergio Rodelas **1.73**  ·  Diego Pampin **4.50**  ·  Nacho Gil **3.40**  ·  Martin Pecar **3.50**  ·  Grant-Leon Ranos **3.75**  ·  Anes Krdzalic **4.75**  ·  Roko Jureskin **6.50**  ·  Pau Casadesus **4.00**  ·  Baila Diallo **4.00**  ·  Jesus Alvarez Aguado **6.00**  ·  Mario Gambin **2.30**  ·  Victor Moreno **2.75**  ·  Christian Gomis **3.10**  ·  Flores Castro Juan Jose **5.50**  ·  Mauro Pitton **4.75**  ·  Anthony Landazuri **11.00**  ·  Sergio Lopez **3.60**  ·  Jose Arnaiz **2.10**  ·  Baba Diocou **4.00**  ·  Neal Viereck **8.00**  ·  Alejandro Marques **2.40**  ·  Bourama Dembele **5.50**  ·  Kader Bamba **2.38**  ·  Noel Lopez **3.75**  ·  Juanjo Sanchez **5.00**  ·  Owen Emeka **1.91**  ·  Dylan Rodriguez **3.00**  ·  Angelo Garcia **3.60**  ·  Chinaza Onouha **2.10**  ·  Manuel Maza **3.60**  ·  Benedikt Gimber **5.00**  ·  Fabricio **5.00**  ·  Gerard Gumbau **2.62**  ·  Diego Hormigo **3.60**  ·  Pedro Aleman **2.50**
 
 ## Estadísticas de equipo
 | | Granada CF (total) | Granada CF en casa | Tenerife (total) | Tenerife fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 7 | 16 | 8 |
-| Forma (últimos 5) | VEVVV | VVVVD | DEVVE | DVEED |
-| Balance | 10V 3E 3D | 5V 1E 1D | 5V 7E 4D | 2V 3E 3D |
-| Goles a favor / partido | 1,75 | 1,86 | 1,38 | 1,62 |
-| Goles en contra / partido | 1,00 | 0,86 | 1,44 | 2,25 |
-| Goles a favor 1ª parte | 0,44 | 0,43 | 0,81 | 0,75 |
-| Goles a favor 2ª parte | 1,31 | 1,43 | 0,56 | 0,88 |
-| Goles en contra 1ª parte | 0,56 | 0,29 | 0,56 | 1,00 |
-| Goles en contra 2ª parte | 0,44 | 0,57 | 0,88 | 1,25 |
-| Más de 1,5 goles | 81% | 86% | 81% | 100% |
-| Más de 2,5 goles | 50% | 43% | 38% | 62% |
-| Más de 3,5 goles | 31% | 29% | 38% | 62% |
-| Ambos marcan | 50% | 57% | 56% | 75% |
-| Portería a cero | 44% | 43% | 25% | 0% |
-| Se queda sin marcar | 12% | 0% | 25% | 25% |
+| Partidos analizados | 17 | 7 | 17 | 9 |
+| Forma (últimos 5) | VVEVV | VVVVD | VDEVV | VDVEE |
+| Balance | 11V 3E 3D | 5V 1E 1D | 6V 7E 4D | 3V 3E 3D |
+| Goles a favor / partido | 1,76 | 1,86 | 1,41 | 1,67 |
+| Goles en contra / partido | 0,94 | 0,86 | 1,41 | 2,11 |
+| Goles a favor 1ª parte | 0,53 | 0,43 | 0,82 | 0,78 |
+| Goles a favor 2ª parte | 1,24 | 1,43 | 0,59 | 0,89 |
+| Goles en contra 1ª parte | 0,53 | 0,29 | 0,53 | 0,89 |
+| Goles en contra 2ª parte | 0,41 | 0,57 | 0,88 | 1,22 |
+| Más de 1,5 goles | 82% | 86% | 82% | 100% |
+| Más de 2,5 goles | 47% | 43% | 41% | 67% |
+| Más de 3,5 goles | 29% | 29% | 35% | 56% |
+| Ambos marcan | 47% | 57% | 59% | 78% |
+| Portería a cero | 47% | 43% | 24% | 0% |
+| Se queda sin marcar | 12% | 0% | 24% | 22% |
 | xG a favor | 1,61 | 1,49 | 0,99 | 0,73 |
 | xG en contra | 1,07 | 0,85 | 1,19 | 1,32 |
 | Tiros / partido | 14,3 | 14,4 | 10,1 | 9,4 |
@@ -31,31 +70,31 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 | Tiros recibidos | 12,9 | 10,3 | 11,6 | 12,9 |
 | Tiros a puerta recibidos | 5,3 | 4,3 | 3,5 | 4,7 |
 | Posesión media % | 48 | 50 | 42 | 43 |
-| Córners a favor | 3,9 | 4,9 | 4,4 | 4,8 |
-| Córners en contra | 4,4 | 4,4 | 3,6 | 3,1 |
-| Córners a favor 1ª parte | 1,5 | 2,4 | 2,0 | 2,5 |
-| Córners a favor 2ª parte | 2,5 | 2,4 | 2,4 | 2,2 |
-| Córners totales del partido | 8,3 | 9,3 | 7,9 | 7,9 |
-| Córners totales 1ª parte | 3,1 | 3,7 | 4,1 | 4,9 |
-| Córners totales 2ª parte | 5,2 | 5,6 | 3,9 | 3,0 |
-| Más de 8,5 córners | 47% | 57% | 50% | 50% |
-| Más de 9,5 córners | 27% | 29% | 38% | 38% |
-| Más de 10,5 córners | 13% | 14% | 31% | 25% |
+| Córners a favor | 3,7 | 4,9 | 4,1 | 4,2 |
+| Córners en contra | 4,1 | 4,4 | 3,4 | 2,8 |
+| Córners a favor 1ª parte | 1,4 | 2,4 | 1,9 | 2,2 |
+| Córners a favor 2ª parte | 2,3 | 2,4 | 2,2 | 2,0 |
+| Córners totales del partido | 7,8 | 9,3 | 7,5 | 7,0 |
+| Córners totales 1ª parte | 2,9 | 3,7 | 3,8 | 4,3 |
+| Córners totales 2ª parte | 4,9 | 5,6 | 3,6 | 2,7 |
+| Más de 8,5 córners | 44% | 57% | 47% | 44% |
+| Más de 9,5 córners | 25% | 29% | 35% | 33% |
+| Más de 10,5 córners | 12% | 14% | 29% | 22% |
 | Faltas cometidas | 13,0 | 13,0 | 13,5 | 12,1 |
 | Faltas recibidas | 15,7 | 15,7 | 13,7 | 15,0 |
-| Amarillas propias | 2,3 | 1,9 | 2,2 | 2,6 |
-| Amarillas del rival | 2,9 | 3,3 | 2,7 | 2,2 |
-| Rojas / partido | 0,00 | 0,00 | 0,19 | 0,25 |
+| Amarillas propias | 2,3 | 1,9 | 2,2 | 2,4 |
+| Amarillas del rival | 2,9 | 3,3 | 2,6 | 2,1 |
+| Rojas / partido | 0,00 | 0,00 | 0,18 | 0,22 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Granada CF | Recibe Granada CF | Tarjetas Granada CF | Goles Tenerife | Recibe Tenerife | Tarjetas Tenerife |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 5 | 3 | 4 | 4 | 6 |
-| 16-30' | 3 | 2 | 5 | 4 | 4 | 4 |
-| 31-45' | 1 | 2 | 10 | 5 | 1 | 8 |
-| 46-60' | 7 | 3 | 2 | 3 | 3 | 6 |
-| 61-75' | 6 | 1 | 7 | 4 | 6 | 5 |
-| 76-90' | 8 | 3 | 12 | 2 | 5 | 13 |
+| 16-30' | 5 | 2 | 5 | 4 | 4 | 5 |
+| 31-45' | 1 | 2 | 10 | 6 | 1 | 8 |
+| 46-60' | 7 | 3 | 4 | 4 | 3 | 6 |
+| 61-75' | 6 | 1 | 8 | 4 | 6 | 5 |
+| 76-90' | 8 | 3 | 12 | 2 | 6 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -72,12 +111,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Granada CF
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | Copa del Rey | Almeria 0-2 Granada CF | fuera | –-– | – (–) - – (–) | 3-2 |
 | 2026-11-29 | Segunda División | Granada CF 3-1 AD Ceuta FC | casa | 0-4 | 15 (5) - 8 (2) | 4-2 |
 | 2026-11-21 | Segunda División | Sabadell 1-1 Granada CF | fuera | 2-10 | 9 (3) - 13 (6) | 5-4 |
 | 2026-11-15 | Segunda División | Granada CF 1-0 Las Palmas | casa | 2-7 | 17 (3) - 12 (6) | 3-3 |
 | 2026-11-01 | Segunda División | Eldense 0-2 Granada CF | fuera | 2-4 | 8 (3) - 13 (6) | 1-2 |
 | 2026-10-29 | Copa del Rey | Cieza 0-3 Granada CF | fuera | –-– | – (–) - – (–) | –-– |
-| 2026-10-23 | Segunda División | Granada CF 2-1 Valladolid | casa | 3-4 | 10 (7) - 14 (8) | 1-4 |
 
 ## Jugadores de Granada CF
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
@@ -106,12 +145,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Tenerife
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | Copa del Rey | Eldense 1-2 Tenerife | fuera | –-– | – (–) - – (–) | 1-1 |
 | 2026-11-28 | Segunda División | Albacete 4-0 Tenerife | fuera | 10-4 | 11 (4) - 13 (8) | 3-1 |
 | 2026-11-21 | Segunda División | Tenerife 0-0 Mallorca | casa | 8-5 | 10 (2) - 10 (2) | 2-3 |
 | 2026-11-18 | Copa del Rey | Badajoz 2-5 Tenerife | fuera | –-– | – (–) - – (–) | 1-3 |
 | 2026-11-15 | Segunda División | Tenerife 2-0 AD Ceuta FC | casa | 5-7 | 11 (5) - 15 (2) | 2-2 |
 | 2026-11-02 | Segunda División | Tenerife 2-2 FC Andorra | casa | 0-3 | 5 (2) - 11 (4) | 2-5 |
-| 2026-10-25 | Segunda División | Sabadell 1-1 Tenerife | fuera | 5-4 | 11 (3) - 14 (4) | 3-5 |
 
 ## Jugadores de Tenerife
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

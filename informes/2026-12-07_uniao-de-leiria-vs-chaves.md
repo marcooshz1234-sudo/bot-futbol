@@ -1,7 +1,7 @@
 # União de Leiria – Chaves
 **Segunda Liga** · Regular Season - 13 · 07/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | União de Leiria (total) | União de Leiria en casa | Chaves (total) | Chaves fuera |
 |---|---|---|---|---|
-| Partidos analizados | 14 | 7 | 15 | 8 |
-| Forma (últimos 5) | DVVVE | VVVDV | EEDDD | EDDED |
-| Balance | 8V 2E 4D | 5V 0E 2D | 4V 4E 7D | 1V 2E 5D |
-| Goles a favor / partido | 1,71 | 1,71 | 1,13 | 0,75 |
-| Goles en contra / partido | 1,21 | 1,14 | 1,80 | 1,88 |
-| Goles a favor 1ª parte | 0,29 | 0,29 | 0,60 | 0,62 |
-| Goles a favor 2ª parte | 1,43 | 1,43 | 0,53 | 0,12 |
-| Goles en contra 1ª parte | 0,79 | 0,71 | 0,67 | 0,62 |
-| Goles en contra 2ª parte | 0,43 | 0,43 | 1,13 | 1,25 |
-| Más de 1,5 goles | 79% | 86% | 80% | 75% |
-| Más de 2,5 goles | 50% | 57% | 60% | 50% |
-| Más de 3,5 goles | 29% | 14% | 40% | 38% |
-| Ambos marcan | 57% | 57% | 67% | 50% |
-| Portería a cero | 21% | 29% | 13% | 12% |
-| Se queda sin marcar | 21% | 14% | 27% | 50% |
+| Partidos analizados | 15 | 8 | 15 | 8 |
+| Forma (últimos 5) | EDVVV | EVVVD | EEDDD | EDDED |
+| Balance | 8V 3E 4D | 5V 1E 2D | 4V 4E 7D | 1V 2E 5D |
+| Goles a favor / partido | 1,67 | 1,62 | 1,13 | 0,75 |
+| Goles en contra / partido | 1,20 | 1,12 | 1,80 | 1,88 |
+| Goles a favor 1ª parte | 0,33 | 0,38 | 0,60 | 0,62 |
+| Goles a favor 2ª parte | 1,33 | 1,25 | 0,53 | 0,12 |
+| Goles en contra 1ª parte | 0,73 | 0,62 | 0,67 | 0,62 |
+| Goles en contra 2ª parte | 0,47 | 0,50 | 1,13 | 1,25 |
+| Más de 1,5 goles | 80% | 88% | 80% | 75% |
+| Más de 2,5 goles | 47% | 50% | 60% | 50% |
+| Más de 3,5 goles | 27% | 12% | 40% | 38% |
+| Ambos marcan | 60% | 62% | 67% | 50% |
+| Portería a cero | 20% | 25% | 13% | 12% |
+| Se queda sin marcar | 20% | 12% | 27% | 50% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
-| Tiros / partido | 16,8 | 17,5 | 8,2 | 7,8 |
-| Tiros a puerta / partido | 7,6 | 7,0 | 3,5 | 3,0 |
-| Tiros recibidos | 10,0 | 12,0 | 15,5 | 17,5 |
-| Tiros a puerta recibidos | 4,2 | 5,5 | 5,7 | 6,8 |
-| Posesión media % | 59 | 63 | 45 | 42 |
-| Córners a favor | 3,3 | 3,5 | 1,7 | 1,3 |
-| Córners en contra | 2,0 | 1,8 | 3,0 | 4,3 |
-| Córners a favor 1ª parte | 1,1 | 1,0 | 0,8 | 0,8 |
-| Córners a favor 2ª parte | 2,2 | 2,5 | 0,9 | 0,5 |
-| Córners totales del partido | 5,3 | 5,2 | 4,7 | 5,7 |
-| Córners totales 1ª parte | 2,1 | 2,2 | 2,3 | 3,0 |
-| Córners totales 2ª parte | 3,2 | 3,0 | 2,5 | 2,7 |
-| Más de 8,5 córners | 33% | 25% | 36% | 50% |
-| Más de 9,5 córners | 33% | 25% | 27% | 33% |
-| Más de 10,5 córners | 22% | 25% | 0% | 0% |
+| Tiros / partido | 16,3 | 16,3 | 8,2 | 7,8 |
+| Tiros a puerta / partido | 7,3 | 6,7 | 3,5 | 3,0 |
+| Tiros recibidos | 9,7 | 10,7 | 15,5 | 17,5 |
+| Tiros a puerta recibidos | 3,8 | 4,3 | 5,7 | 6,8 |
+| Posesión media % | 57 | 57 | 45 | 42 |
+| Córners a favor | 3,9 | 4,6 | 1,7 | 1,3 |
+| Córners en contra | 2,2 | 2,2 | 3,0 | 4,3 |
+| Córners a favor 1ª parte | 1,4 | 1,6 | 0,8 | 0,8 |
+| Córners a favor 2ª parte | 2,5 | 3,0 | 0,9 | 0,5 |
+| Córners totales del partido | 6,1 | 6,8 | 4,7 | 5,7 |
+| Córners totales 1ª parte | 2,5 | 3,0 | 2,3 | 3,0 |
+| Córners totales 2ª parte | 3,6 | 3,8 | 2,5 | 2,7 |
+| Más de 8,5 córners | 40% | 40% | 36% | 50% |
+| Más de 9,5 córners | 40% | 40% | 27% | 33% |
+| Más de 10,5 córners | 30% | 40% | 0% | 0% |
 | Faltas cometidas | 12,0 | 12,0 | 15,0 | 15,0 |
 | Faltas recibidas | 17,0 | 17,0 | 11,0 | 11,0 |
-| Amarillas propias | 2,1 | 2,0 | 2,6 | 3,0 |
-| Amarillas del rival | 2,2 | 2,2 | 1,7 | 1,3 |
-| Rojas / partido | 0,11 | 0,00 | 0,09 | 0,17 |
+| Amarillas propias | 2,0 | 1,8 | 2,6 | 3,0 |
+| Amarillas del rival | 2,1 | 2,0 | 1,7 | 1,3 |
+| Rojas / partido | 0,10 | 0,00 | 0,09 | 0,17 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles União de Leiria | Recibe União de Leiria | Tarjetas União de Leiria | Goles Chaves | Recibe Chaves | Tarjetas Chaves |
 |---|---|---|---|---|---|---|
 | 1-15' | 1 | 1 | 2 | 4 | 4 | 2 |
 | 16-30' | 1 | 6 | 3 | 1 | 2 | 5 |
-| 31-45' | 2 | 4 | 3 | 4 | 4 | 13 |
-| 46-60' | 7 | 1 | 4 | 0 | 5 | 4 |
+| 31-45' | 3 | 4 | 3 | 4 | 4 | 13 |
+| 46-60' | 7 | 1 | 5 | 0 | 5 | 4 |
 | 61-75' | 4 | 0 | 6 | 3 | 4 | 7 |
-| 76-90' | 9 | 5 | 12 | 5 | 8 | 15 |
+| 76-90' | 9 | 6 | 12 | 5 | 8 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -71,12 +71,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de União de Leiria
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | Segunda Liga | União de Leiria 1-1 Sporting CP B | casa | 9-4 | 14 (6) - 8 (2) | 1-1 |
 | 2026-11-28 | Segunda Liga | Farense 1-0 União de Leiria | fuera | 7-4 | 13 (7) - 10 (3) | 3-2 |
 | 2026-11-22 | Taça de Portugal | União de Leiria 4-2 Leça | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-09 | Segunda Liga | Torreense 2-3 União de Leiria | fuera | 4-2 | 19 (10) - 8 (3) | 2-1 |
 | 2026-10-31 | Segunda Liga | União de Leiria 2-1 AVS | casa | 6-2 | 17 (10) - 8 (5) | 2-4 |
 | 2026-10-25 | Segunda Liga | FC Porto B 1-1 União de Leiria | fuera | –-– | – (–) - – (–) | 4-3 |
-| 2026-10-17 | Taça de Portugal | União de Leiria 2-1 Bragança | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de União de Leiria
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

@@ -1,7 +1,7 @@
 # Amarante – AVS
 **Segunda Liga** · Regular Season - 13 · 08/12/2026 15:00 (hora España) · Amarante Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,52 +9,52 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Amarante (total) | Amarante en casa | AVS (total) | AVS fuera |
 |---|---|---|---|---|
-| Partidos analizados | 14 | 6 | 14 | 6 |
-| Forma (últimos 5) | DEEVD | EVDEV | EDEDV | DVVDE |
-| Balance | 3V 4E 7D | 2V 2E 2D | 5V 5E 4D | 2V 2E 2D |
-| Goles a favor / partido | 1,07 | 1,17 | 1,43 | 1,50 |
-| Goles en contra / partido | 1,36 | 1,17 | 1,43 | 1,33 |
-| Goles a favor 1ª parte | 0,50 | 0,50 | 0,64 | 0,83 |
-| Goles a favor 2ª parte | 0,57 | 0,67 | 0,79 | 0,67 |
-| Goles en contra 1ª parte | 0,71 | 0,33 | 0,43 | 0,33 |
+| Partidos analizados | 14 | 6 | 15 | 7 |
+| Forma (últimos 5) | DEEVD | EVDEV | DEDED | DDVVD |
+| Balance | 3V 4E 7D | 2V 2E 2D | 5V 5E 5D | 2V 2E 3D |
+| Goles a favor / partido | 1,07 | 1,17 | 1,33 | 1,29 |
+| Goles en contra / partido | 1,36 | 1,17 | 1,47 | 1,43 |
+| Goles a favor 1ª parte | 0,50 | 0,50 | 0,60 | 0,71 |
+| Goles a favor 2ª parte | 0,57 | 0,67 | 0,73 | 0,57 |
+| Goles en contra 1ª parte | 0,71 | 0,33 | 0,47 | 0,43 |
 | Goles en contra 2ª parte | 0,64 | 0,83 | 1,00 | 1,00 |
-| Más de 1,5 goles | 71% | 67% | 79% | 100% |
-| Más de 2,5 goles | 50% | 50% | 57% | 67% |
-| Más de 3,5 goles | 21% | 17% | 29% | 17% |
-| Ambos marcan | 64% | 67% | 64% | 83% |
-| Portería a cero | 21% | 17% | 29% | 17% |
-| Se queda sin marcar | 21% | 17% | 14% | 0% |
+| Más de 1,5 goles | 71% | 67% | 80% | 100% |
+| Más de 2,5 goles | 50% | 50% | 53% | 57% |
+| Más de 3,5 goles | 21% | 17% | 27% | 14% |
+| Ambos marcan | 64% | 67% | 60% | 71% |
+| Portería a cero | 21% | 17% | 27% | 14% |
+| Se queda sin marcar | 21% | 17% | 20% | 14% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
-| Tiros / partido | 12,5 | 14,5 | 10,0 | 9,3 |
-| Tiros a puerta / partido | 4,6 | 5,5 | 4,2 | 4,0 |
-| Tiros recibidos | 12,0 | 13,0 | 21,0 | 24,0 |
-| Tiros a puerta recibidos | 5,1 | 5,2 | 9,2 | 10,7 |
-| Posesión media % | 48 | 50 | 44 | 43 |
-| Córners a favor | 5,9 | 7,8 | 1,0 | 2,0 |
-| Córners en contra | 2,7 | 2,8 | 2,7 | 5,2 |
-| Córners a favor 1ª parte | 2,2 | 3,0 | 0,4 | 1,0 |
-| Córners a favor 2ª parte | 3,7 | 4,8 | 0,6 | 1,0 |
-| Córners totales del partido | 8,6 | 10,5 | 3,7 | 7,2 |
-| Córners totales 1ª parte | 3,2 | 3,5 | 1,7 | 3,8 |
-| Córners totales 2ª parte | 5,3 | 7,0 | 2,0 | 3,5 |
-| Más de 8,5 córners | 67% | 100% | 25% | 50% |
-| Más de 9,5 córners | 44% | 50% | 25% | 50% |
-| Más de 10,5 córners | 22% | 25% | 17% | 25% |
+| Tiros / partido | 12,5 | 14,5 | 10,0 | 9,5 |
+| Tiros a puerta / partido | 4,6 | 5,5 | 4,3 | 4,2 |
+| Tiros recibidos | 12,0 | 13,0 | 22,0 | 24,8 |
+| Tiros a puerta recibidos | 5,1 | 5,2 | 9,5 | 10,8 |
+| Posesión media % | 48 | 50 | 45 | 44 |
+| Córners a favor | 5,9 | 7,8 | 1,0 | 1,8 |
+| Córners en contra | 2,7 | 2,8 | 3,1 | 5,8 |
+| Córners a favor 1ª parte | 2,2 | 3,0 | 0,5 | 1,0 |
+| Córners a favor 2ª parte | 3,7 | 4,8 | 0,5 | 0,8 |
+| Córners totales del partido | 8,6 | 10,5 | 4,1 | 7,6 |
+| Córners totales 1ª parte | 3,2 | 3,5 | 1,9 | 4,0 |
+| Córners totales 2ª parte | 5,3 | 7,0 | 2,2 | 3,6 |
+| Más de 8,5 córners | 67% | 100% | 31% | 60% |
+| Más de 9,5 córners | 44% | 50% | 23% | 40% |
+| Más de 10,5 córners | 22% | 25% | 15% | 20% |
 | Faltas cometidas | 16,0 | 16,0 | – | – |
 | Faltas recibidas | 15,0 | 15,0 | – | – |
-| Amarillas propias | 2,8 | 2,8 | 3,0 | 3,8 |
+| Amarillas propias | 2,8 | 2,8 | 3,0 | 3,6 |
 | Amarillas del rival | 2,0 | 2,2 | 1,6 | 2,2 |
-| Rojas / partido | 0,22 | 0,25 | 0,17 | 0,00 |
+| Rojas / partido | 0,22 | 0,25 | 0,23 | 0,20 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Amarante | Recibe Amarante | Tarjetas Amarante | Goles AVS | Recibe AVS | Tarjetas AVS |
 |---|---|---|---|---|---|---|
-| 1-15' | 4 | 3 | 1 | 5 | 3 | 3 |
-| 16-30' | 2 | 3 | 5 | 3 | 2 | 4 |
-| 31-45' | 1 | 4 | 7 | 1 | 1 | 7 |
-| 46-60' | 2 | 4 | 8 | 4 | 3 | 10 |
-| 61-75' | 2 | 3 | 5 | 2 | 2 | 11 |
+| 1-15' | 4 | 3 | 1 | 5 | 4 | 3 |
+| 16-30' | 2 | 3 | 5 | 3 | 2 | 5 |
+| 31-45' | 1 | 4 | 7 | 1 | 1 | 8 |
+| 46-60' | 2 | 4 | 8 | 4 | 4 | 11 |
+| 61-75' | 2 | 3 | 5 | 2 | 2 | 12 |
 | 76-90' | 4 | 2 | 8 | 5 | 9 | 14 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -97,12 +97,12 @@ _Sin precedentes recientes._
 ## Últimos partidos de AVS
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-02 | Segunda Liga | Benfica B 2-0 AVS | fuera | 1-8 | 10 (5) - 27 (11) | 3-2 |
 | 2026-11-28 | Segunda Liga | AVS 3-3 Leixoes | casa | 2-9 | 8 (4) - 22 (11) | 5-2 |
 | 2026-11-21 | Taça de Portugal | AVS 1-5 Tondela | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-06 | Segunda Liga | AVS 2-2 Vizela | casa | 2-2 | 14 (5) - 11 (3) | 3-2 |
 | 2026-10-31 | Segunda Liga | União de Leiria 2-1 AVS | fuera | 2-6 | 8 (5) - 17 (10) | 4-2 |
 | 2026-10-25 | Segunda Liga | AVS 2-1 Tondela | casa | –-– | – (–) - – (–) | 6-3 |
-| 2026-10-17 | Taça de Portugal | AVS 1-0 Moreirense | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de AVS
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

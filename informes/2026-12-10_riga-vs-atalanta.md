@@ -1,0 +1,134 @@
+# Riga – Atalanta
+**Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Skonto stadions
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+
+## Cuotas Bet365
+_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+
+## Estadísticas de equipo
+| | Riga (total) | Riga en casa | Atalanta (total) | Atalanta fuera |
+|---|---|---|---|---|
+| Partidos analizados | 12 | 6 | 19 | 9 |
+| Forma (últimos 5) | DEEEV | EEVVV | VVEVE | VVVED |
+| Balance | 5V 5E 2D | 4V 2E 0D | 8V 5E 6D | 4V 1E 4D |
+| Goles a favor / partido | 1,50 | 2,17 | 1,63 | 1,33 |
+| Goles en contra / partido | 1,25 | 1,17 | 1,63 | 1,56 |
+| Goles a favor 1ª parte | 0,58 | 0,83 | 0,79 | 0,33 |
+| Goles a favor 2ª parte | 0,92 | 1,33 | 0,84 | 1,00 |
+| Goles en contra 1ª parte | 0,33 | 0,33 | 0,68 | 0,67 |
+| Goles en contra 2ª parte | 0,92 | 0,83 | 0,95 | 0,89 |
+| Más de 1,5 goles | 83% | 83% | 79% | 78% |
+| Más de 2,5 goles | 33% | 50% | 63% | 56% |
+| Más de 3,5 goles | 25% | 33% | 37% | 33% |
+| Ambos marcan | 67% | 83% | 63% | 56% |
+| Portería a cero | 17% | 17% | 21% | 22% |
+| Se queda sin marcar | 25% | 0% | 21% | 22% |
+| xG a favor | 1,52 | 1,81 | 1,81 | 1,35 |
+| xG en contra | 1,49 | 1,02 | 1,77 | 1,92 |
+| Tiros / partido | 15,9 | 18,2 | 14,6 | 12,4 |
+| Tiros a puerta / partido | 4,9 | 5,8 | 5,5 | 4,0 |
+| Tiros recibidos | 10,6 | 9,0 | 16,2 | 19,7 |
+| Tiros a puerta recibidos | 3,4 | 2,6 | 5,4 | 5,8 |
+| Posesión media % | 54 | 59 | 51 | 48 |
+| Córners a favor | 6,1 | 6,4 | 4,7 | 3,9 |
+| Córners en contra | 4,2 | 2,2 | 5,5 | 7,1 |
+| Córners a favor 1ª parte | 1,5 | 1,2 | 2,1 | 1,4 |
+| Córners a favor 2ª parte | 3,2 | 3,4 | 2,6 | 2,4 |
+| Córners totales del partido | 10,3 | 8,6 | 10,2 | 11,0 |
+| Córners totales 1ª parte | 2,4 | 2,2 | 5,3 | 5,6 |
+| Córners totales 2ª parte | 5,5 | 4,6 | 4,9 | 5,4 |
+| Más de 8,5 córners | 80% | 80% | 68% | 89% |
+| Más de 9,5 córners | 60% | 40% | 58% | 67% |
+| Más de 10,5 córners | 40% | 0% | 47% | 44% |
+| Faltas cometidas | 13,1 | 13,2 | 10,4 | 10,4 |
+| Faltas recibidas | 10,8 | 12,5 | 10,4 | 10,1 |
+| Amarillas propias | 1,9 | 2,2 | 1,2 | 1,6 |
+| Amarillas del rival | 2,1 | 3,0 | 1,8 | 2,3 |
+| Rojas / partido | 0,40 | 0,20 | 0,11 | 0,11 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Riga | Recibe Riga | Tarjetas Riga | Goles Atalanta | Recibe Atalanta | Tarjetas Atalanta |
+|---|---|---|---|---|---|---|
+| 1-15' | 3 | 1 | 0 | 7 | 2 | 1 |
+| 16-30' | 1 | 3 | 4 | 2 | 7 | 2 |
+| 31-45' | 3 | 0 | 5 | 6 | 4 | 3 |
+| 46-60' | 1 | 3 | 6 | 3 | 8 | 4 |
+| 61-75' | 1 | 6 | 8 | 5 | 2 | 5 |
+| 76-90' | 9 | 2 | 6 | 8 | 8 | 10 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+_Sin precedentes recientes._
+
+## Últimos partidos de Riga
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-11-26 | Conference League | Kauno Žalgiris 2-0 Riga | fuera | 3-4 | 9 (3) - 14 (7) | 1-1 |
+| 2026-11-05 | Conference League | Riga 1-1 FK Jablonec | casa | 5-5 | 13 (2) - 11 (3) | 1-2 |
+| 2026-10-22 | Conference League | Pafos 1-1 Riga | fuera | 4-10 | 15 (2) - 13 (3) | 0-1 |
+| 2026-10-15 | Conference League | Riga 1-1 Kairat Almaty | casa | 2-3 | 18 (8) - 14 (4) | 0-3 |
+| 2026-08-27 | Conference League | Riga 2-1 KI Klaksvik | casa | 9-0 | – (6) - – (1) | 3-6 |
+| 2026-08-20 | Conference League | KI Klaksvik 0-0 Riga | fuera | 5-10 | – (5) - – (2) | 1-1 |
+
+## Jugadores de Riga
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| B. Musah | D | 7 | 622 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 8 | 5 | 0,7 | 0 | 0 |
+| R. Jurkovskis | D | 7 | 605 | 0 | 0 | 4 | 0,6 | 0 | 0,0 | 3 | 5 | 0,7 | 0 | 0 |
+| A. Ankrah | M | 7 | 564 | 1 | 0 | 5 | 0,7 | 0 | 0,0 | 6 | 7 | 1,0 | 1 | 0 |
+| Iago Siqueira Augusto | M | 7 | 560 | 1 | 0 | 6 | 0,9 | 2 | 0,3 | 9 | 12 | 1,7 | 1 | 1 |
+| R. Aouani | M | 7 | 541 | 0 | 0 | 8 | 1,1 | 2 | 0,3 | 9 | 3 | 0,4 | 2 | 0 |
+| K. Wassom | D | 6 | 452 | 0 | 0 | 3 | 0,5 | 3 | 0,5 | 3 | 1 | 0,2 | 0 | 0 |
+| Reginaldo Ramires | F | 6 | 369 | 1 | 0 | 12 | 2,0 | 5 | 0,8 | 4 | 5 | 0,8 | 0 | 0 |
+| Meïssa Diop | M | 5 | 363 | 0 | 0 | 5 | 1,0 | 1 | 0,2 | 3 | 3 | 0,6 | 0 | 0 |
+| S. Oulad M&apos;Hand | M | 6 | 360 | 1 | 1 | 5 | 0,8 | 4 | 0,7 | 15 | 3 | 0,5 | 0 | 0 |
+| M. Toņiševs | D | 5 | 354 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 7 | 1 | 0,2 | 1 | 0 |
+| K. Pirić | G | 4 | 307 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,5 | 0 | 1 |
+| Andrés Salazar | D | 3 | 268 | 0 | 1 | 2 | 0,7 | 1 | 0,3 | 2 | 0 | 0,0 | 1 | 0 |
+| M. Badamosi | F | 7 | 253 | 0 | 1 | 8 | 1,1 | 2 | 0,3 | 4 | 6 | 0,9 | 1 | 0 |
+| O. Galo | M | 3 | 249 | 0 | 0 | 4 | 1,3 | 1 | 0,3 | 3 | 6 | 2,0 | 1 | 0 |
+| F. Orols | G | 3 | 218 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,3 | 0 | 0 |
+| Paulo | D | 3 | 197 | 0 | 0 | 3 | 1,0 | 1 | 0,3 | 2 | 1 | 0,3 | 1 | 0 |
+| Caio | M | 5 | 122 | 2 | 0 | 6 | 1,2 | 4 | 0,8 | 3 | 1 | 0,2 | 1 | 0 |
+| K. Zviedris | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| A. Taiwo | F | 3 | 40 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 2 | 0,7 | 0 | 0 |
+| Antonijs Černomordijs | D | 3 | 21 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 0 | 0 |
+
+## Últimos partidos de Atalanta
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-11-30 | Serie A | Lecce 1-2 Atalanta | fuera | 2-10 | 8 (4) - 20 (8) | 1-3 |
+| 2026-11-26 | Conference League | Borac Banja Luka 2-3 Atalanta | fuera | 6-4 | 22 (7) - 13 (2) | 2-2 |
+| 2026-11-22 | Serie A | Atalanta 4-4 Inter | casa | 5-6 | 15 (10) - 16 (6) | 2-1 |
+| 2026-11-08 | Serie A | Monza 0-1 Atalanta | fuera | 2-7 | 13 (7) - 22 (7) | 2-4 |
+| 2026-11-05 | Conference League | Atalanta 1-1 Kairat Almaty | casa | 9-2 | 16 (7) - 7 (3) | 3-4 |
+| 2026-11-02 | Serie A | Atalanta 0-3 Parma | casa | 8-5 | 20 (6) - 6 (3) | 0-0 |
+
+## Jugadores de Atalanta
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| M. Carnesecchi | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Éderson | M | 19 | 1381 | 2 | 0 | 17 | 0,9 | 11 | 0,6 | 24 | 21 | 1,1 | 3 | 0 |
+| G. Scalvini | D | 15 | 1259 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 15 | 5 | 0,3 | 1 | 0 |
+| C. De Ketelaere | M | 18 | 1227 | 3 | 4 | 24 | 1,3 | 9 | 0,5 | 10 | 15 | 0,8 | 1 | 0 |
+| D. Zappacosta | D | 15 | 1114 | 1 | 1 | 9 | 0,6 | 4 | 0,3 | 9 | 2 | 0,1 | 1 | 0 |
+| N. Krstović | F | 18 | 1060 | 10 | 2 | 46 | 2,6 | 22 | 1,2 | 21 | 17 | 0,9 | 1 | 0 |
+| N. Zalewski | M | 17 | 1038 | 1 | 7 | 12 | 0,7 | 6 | 0,4 | 13 | 31 | 1,8 | 1 | 0 |
+| L. Bernasconi | D | 15 | 932 | 0 | 0 | 3 | 0,2 | 2 | 0,1 | 3 | 1 | 0,1 | 0 | 0 |
+| R. Bellanova | D | 13 | 931 | 0 | 2 | 1 | 0,1 | 0 | 0,0 | 6 | 6 | 0,5 | 1 | 0 |
+| E. Elmas | M | 15 | 888 | 4 | 2 | 16 | 1,1 | 8 | 0,5 | 9 | 3 | 0,2 | 1 | 1 |
+| Mario Pasalic | M | 17 | 883 | 0 | 0 | 11 | 0,6 | 4 | 0,2 | 5 | 4 | 0,2 | 1 | 0 |
+| G. Gaetano | M | 13 | 810 | 1 | 1 | 8 | 0,6 | 3 | 0,2 | 10 | 11 | 0,8 | 1 | 1 |
+| S. Kolašinac | D | 12 | 732 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 6 | 4 | 0,3 | 0 | 0 |
+| J. Rowe | F | 13 | 695 | 0 | 1 | 19 | 1,5 | 9 | 0,7 | 11 | 28 | 2,2 | 1 | 0 |
+| T. Kristensen | D | 9 | 688 | 0 | 0 | 7 | 0,8 | 2 | 0,2 | 6 | 1 | 0,1 | 1 | 0 |
+| G. Scamacca | F | 14 | 658 | 3 | 0 | 16 | 1,1 | 9 | 0,6 | 10 | 12 | 0,9 | 1 | 0 |
+| Lazar Samardžić | M | 14 | 636 | 1 | 0 | 15 | 1,1 | 3 | 0,2 | 10 | 4 | 0,3 | 1 | 0 |
+| Odilon Kossounou | D | 6 | 540 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 1 | 2 | 0,3 | 0 | 0 |
+| R. ObriÄ | D | 7 | 530 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 7 | 4 | 0,6 | 3 | 0 |
+| F. Kessié | M | 8 | 476 | 2 | 0 | 11 | 1,4 | 5 | 0,6 | 9 | 4 | 0,5 | 1 | 0 |

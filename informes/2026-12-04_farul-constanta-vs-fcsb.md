@@ -1,10 +1,10 @@
 # Farul Constanta – FCSB
 **Liga I** · Regular Season - 18 · 04/12/2026 19:00 (hora España) · Central Stadium Hagi Academy
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
 
 ## Cuotas Bet365
-_Actualizadas: 02/12 03:16_
+_Actualizadas: 03/12 08:07_
 
 - **1X2:** 1 **3.10**  ·  X **3.40**  ·  2 **2.00**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.28**  ·  X2 **1.33**

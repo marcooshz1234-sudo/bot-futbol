@@ -1,17 +1,17 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 701 · aciertos: 439 (63%) · beneficio a 1 € por pick: -65.61 €
+Picks ya jugados: 705 · aciertos: 441 (63%) · beneficio a 1 € por pick: -66.49 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
-| goles | 163 | 250 | 65% | -18.17 € |
 | jugador | 145 | 223 | 65% | -23.01 € |
+| goles | 163 | 251 | 65% | -19.17 € |
 | resultado | 92 | 144 | 64% | -3.36 € |
-| tarjetas | 18 | 33 | 55% | -4.58 € |
-| tiros | 7 | 13 | 54% | -1.07 € |
-| corners | 13 | 29 | 45% | -7.86 € |
+| tarjetas | 19 | 34 | 56% | -4.08 € |
+| tiros | 7 | 14 | 50% | -2.07 € |
+| corners | 14 | 30 | 47% | -7.24 € |
 | fueras de juego | 1 | 7 | 14% | -5.56 € |
 | tiros a puerta | 0 | 2 | 0% | -2.00 € |
 
@@ -27,21 +27,21 @@ Picks ya jugados: 701 · aciertos: 439 (63%) · beneficio a 1 € por pick: -65.
 | Goals Over/Under · Over 2.5 | 15 | 20 | 75% |
 | Goals Over/Under - Second Half · Over 1.5 | 14 | 19 | 74% |
 | Double Chance · Home/Away | 17 | 24 | 71% |
+| Home Team Total Cards · Over 1.5 | 14 | 20 | 70% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
-| Home Team Total Cards · Over 1.5 | 13 | 19 | 68% |
 | Match Winner · Home | 18 | 27 | 67% |
+| Away Corners Over/Under · Over 3.5 | 6 | 9 | 67% |
 | Total - Home · Over 1.5 | 4 | 6 | 67% |
 | Away Player Shots · Nicolo Barella - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Radu Dragusin - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Evanilson - 1 | 2 | 3 | 67% |
 | Corners 1x2 · Away | 2 | 3 | 67% |
 | Match Winner · Away | 11 | 17 | 65% |
-| Away Corners Over/Under · Over 3.5 | 5 | 8 | 62% |
-| Total - Home · Over 0.5 | 13 | 21 | 62% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
-| Shots.1x2 · Away | 4 | 7 | 57% |
+| Total - Home · Over 0.5 | 13 | 22 | 59% |
 | Total - Away · Over 0.5 | 28 | 50 | 56% |
 | Both Teams Score · Yes | 13 | 24 | 54% |
+| Shots.1x2 · Away | 4 | 8 | 50% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
 | To Win Either Half · Away | 6 | 13 | 46% |
 | Double Chance · Draw/Away | 13 | 29 | 45% |
@@ -55,6 +55,12 @@ Picks ya jugados: 701 · aciertos: 439 (63%) · beneficio a 1 € por pick: -65.
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
+
+### 2026-12-02 · 2/4
+- ❌ Real Sociedad marca · 1.33 (0-4)
+- ❌ Nottingham Forest hace más tiros · 1.40 (1-1)
+- ✅ Eintracht Frankfurt ve más de 1,5 tarjetas · 1.50 (5-2)
+- ✅ Everton hace más de 3,5 córners · 1.62 (2-1)
 
 ### 2026-12-01 · 1/1
 - ✅ Dayot Upamecano: 1+ tiros · 1.40 (6-1)
@@ -134,12 +140,4 @@ Picks ya jugados: 701 · aciertos: 439 (63%) · beneficio a 1 € por pick: -65.
 - ✅ Daouda Weidmann: 2+ tiros · 1.44 (2-1)
 - ❌ Orri Steinn Oskarsson: 2+ tiros · 1.25 (2-1)
 - ✅ Borac Banja Luka marca · 1.50 (2-3)
-
-### 2026-11-25 · 5/6
-- ✅ Sabah FA marca · 1.57 (1-4)
-- ✅ Sporting CP o empate · 1.50 (2-2)
-- ❌ Achraf Hakimi: 2+ tiros · 1.53 (2-2)
-- ✅ Gana el Stoke City · 2.25 (2-1)
-- ✅ Stoke City gana alguna de las dos partes · 1.67 (2-1)
-- ✅ Stoke City o empate · 1.33 (2-1)
 

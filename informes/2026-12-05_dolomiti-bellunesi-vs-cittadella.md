@@ -1,10 +1,46 @@
 # Dolomiti Bellunesi – Cittadella
 **Serie C** · Girone A - 17 · 05/12/2026 14:30 (hora España) · Zugni Tauro
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 03/12 08:08_
+
+- **1X2:** 1 **5.25**  ·  X **3.60**  ·  2 **1.55**
+- **Doble oportunidad:** 1X **2.20**  ·  12 **1.22**  ·  X2 **1.11**
+- **Ambos marcan:** Sí **1.91**  ·  No **1.80**
+- **Goles más/menos:**
+    - 1,5: más **1.28** · menos **3.50**
+    - 2,5: más **1.95** · menos **1.85**
+    - 3,5: más **3.25** · menos **1.33**
+    - 4,5: más **6.00** · menos **1.11**
+    - 5,5: más **9.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **6.50** · menos **1.10**
+- **Goles del local:**
+    - 0,5: más **1.67** · menos **2.10**
+    - 1,5: más **4.33** · menos **1.20**
+    - 2,5: más **9.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.14** · menos **5.00**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **6.50** · menos **1.10**
+- **1X2 descanso:** 1 **5.50**  ·  X **2.20**  ·  2 **2.10**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **3.00**  ·  2 **1.36**
+- **To Score In Both Halves By Teams:** 1 **7.00**  ·  2 **2.62**
+- **Win Both Halves:** 1 **23.00**  ·  2 **4.33**
+- **Results/Both Teams Score:** Home/Yes **11.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **3.75**  ·  Home/No **10.00**  ·  Draw/No **10.00**  ·  Away/No **2.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.30**
 
 ## Estadísticas de equipo
 | | Dolomiti Bellunesi (total) | Dolomiti Bellunesi en casa | Cittadella (total) | Cittadella fuera |

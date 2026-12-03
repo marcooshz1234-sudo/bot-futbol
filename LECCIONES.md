@@ -1,5 +1,45 @@
 # Lecciones del bot
 
+## 2026-12-02
+
+```
+🧠 LECCIONES DEL 02/12
+Picks del bot: 2 ✅ · 2 ❌
+
+❌ Lo que falló en lo publicado:
+• Alex Baena: 2+ tiros → 1 de 2 tiros
+• Alexander Isak marca → 0 de 1 gol
+• Alexis Mac Allister: 2+ tiros → 1 de 2 tiros
+• Alysson Edward: 2+ tiros → 0 de 2 tiros
+• Ambos marcan en Manchester City–Leeds → 1 de 2 equipos que marcan
+• Ambos marcan en Real Sociedad–Real Madrid → 1 de 2 equipos que marcan
+• Anthony Gordon comete 1+ faltas → 0 de 1 falta
+• Atletico Madrid gana alguna de las dos partes → Marcador: 2–1
+• Atletico Madrid marca 2 o más → 1 de 2 goles
+• Brentford hace más de 3,5 córners → 3 de 4 córners
+• Brentford marca 2 o más → 1 de 2 goles
+• Cole Palmer comete 1+ faltas → 0 de 1 falta
+• Crystal Palace gana alguna de las dos partes → Marcador: 2–1
+• Crystal Palace o empate → Marcador: 2–1
+• David Hancko: 1+ tiros → 0 de 1 tiro
+
+❌ Fallos de los picks del bot y por qué:
+• Real Sociedad marca — Real Sociedad no marcó lo esperado (0-4)
+• Nottingham Forest hace más tiros — no llegó a la línea (1-1)
+
+📐 Modelo: 441/705 aciertos reales (63%) frente al 71% que prometían las estadísticas y el 70% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo tipo tarjetas: 19/34 (-8 pts)
+⬇️ castigo tipo tiros: 7/14 (-8 pts)
+⬇️ castigo mercado Total - Home|Over 0.5: 13/22 (-7 pts)
+⬇️ castigo tipo corners: 14/30 (-6 pts)
+⬇️ castigo mercado Shots.1x2|Away: 4/8 (-6 pts)
+⬇️ castigo liga LaLiga: 35/59 (-4 pts)
+⬆️ premio mercado Away Corners Over/Under|Over 3.5: 6/9 (+3 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-01
 
 ```

@@ -1,10 +1,10 @@
 # Leixoes – Feirense
 **Segunda Liga** · Regular Season - 13 · 04/12/2026 19:00 (hora España) · Estadio do Mar
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 02/12 03:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
 
 ## Cuotas Bet365
-_Actualizadas: 02/12 03:16_
+_Actualizadas: 03/12 08:07_
 
 - **1X2:** 1 **1.65**  ·  X **3.40**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.28**  ·  X2 **2.10**
