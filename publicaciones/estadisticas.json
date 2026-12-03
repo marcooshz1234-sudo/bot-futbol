@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-12-03 23:54",
+ "actualizado": "2026-12-04 00:05",
  "redes": {
   "instagram": {
    "seguidores": 59,
    "hoy": 0,
    "serie": [
-    58,
+    59,
     59,
     59,
     59,
@@ -15,16 +15,16 @@
    ]
   },
   "threads": {
-   "seguidores": 4450,
-   "hoy": 2,
+   "seguidores": 4451,
+   "hoy": 1,
    "serie": [
-    4294,
     4319,
     4353,
     4430,
     4440,
     4448,
-    4450
+    4450,
+    4451
    ]
   },
   "facebook": {
@@ -42,30 +42,27 @@
   },
   "telegram": {
    "seguidores": 575,
-   "hoy": 4,
+   "hoy": 0,
    "serie": [
-    553,
     556,
     562,
     569,
     574,
     571,
+    575,
     575
    ]
   }
  },
- "total": 5085,
- "total_hoy": 6,
+ "total": 5086,
+ "total_hoy": 1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "00:00",
+  "hora": "10:30",
   "dia": "2026-12-04",
-  "titulo": "Partidos de hoy - ganadores"
+  "titulo": "Os dejo el pick, familia"
  },
- "ayer": {
-  "aciertos": 2,
-  "total": 4
- },
+ "ayer": null,
  "escalera": {
   "dia": 3,
   "de": 7,
@@ -321,16 +318,22 @@
    "threads": 4450,
    "facebook": 1,
    "telegram": 575
+  },
+  "2026-12-04": {
+   "instagram": 59,
+   "threads": 4451,
+   "facebook": 1,
+   "telegram": 575
   }
  },
  "tipos_instagram": {
   "Otros (reel)": {
-   "posts": 39,
+   "posts": 40,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
-   "posts": 7,
+   "posts": 6,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },

@@ -22913,5 +22913,245 @@
     "sin_foto": true,
     "sin_porque": true,
     "cuotas_revisadas": "2026-12-03T22:21"
+  },
+  {
+    "id": "2026-12-04-loca-th-0030-x100",
+    "fecha": "2026-12-04T00:30",
+    "texto": "🤑 LA CENTENARIA x52,89 🤑\n\n🇩🇪 Bayern München–SC Paderborn 07 20:30\n✅ 🎳 Santiago Castaneda: 1+ tiros\n🇮🇹 Bologna–AS Roma 20:45\n✅ 💣 +1,5 goles en la 2ª parte del Bologna–AS Roma · ✅ ⚽ Bologna marca 2+\n🇫🇷 Toulouse–Paris Saint Germain 20:45\n✅ 🎳 Casper Tengstedt: 3+ tiros\n🇪🇸 Alaves–Espanyol 21:00\n✅ 🎭 Ambos marcan\n🇵🇹 Sporting CP–Maritimo 21:15\n✅ 🎭 Ambos marcan\n\n🎯 CUOTA 52,89 aprox. 💎 10€ → 529€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1575239|Away Player Shots|Santiago Castaneda - 1",
+      "1550218|Goals Over/Under - Second Half|Over 1.5",
+      "1550218|Total - Home|Over 1.5",
+      "1552844|Home Player Shots|Casper Tengstedt - 3",
+      "1570473|Both Teams Score|Yes",
+      "1575562|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.73,
+      1.83,
+      3.25,
+      1.73,
+      1.95,
+      2.1
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 52.89,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-04-loca-th-0100-x50",
+    "fecha": "2026-12-04T01:00",
+    "texto": "🤑 LA DE x47,37 🤑\n\n🇫🇷 Toulouse–Paris Saint Germain 20:45\n🎯 Toulouse marca 2+ · 🎯 Casper Tengstedt marca\n🇪🇸 Alaves–Espanyol 21:00\n📐 Espanyol más de 3,5 córners · 🎯 Espanyol marca\n🇵🇹 Sporting CP–Maritimo 21:15\n📐 Maritimo más de 2,5 córners\n\n🎯 CUOTA 47,37 aprox. 💎 10€ → 474€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1552844|Total - Home|Over 1.5",
+      "1552844|Anytime Goal Scorer|Casper Tengstedt",
+      "1570473|Away Corners Over/Under|Over 3.5",
+      "1570473|Total - Away|Over 0.5",
+      "1575562|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      3.25,
+      3.4,
+      1.67,
+      1.53,
+      1.83
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 47.37,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-04-loca-th-0200-reto",
+    "fecha": "2026-12-04T02:00",
+    "texto": "💶 RETO: DE 1€ A 1.553€ 💶\n\n🇩🇪 Bayern München–SC Paderborn 07 20:30\n✅ 🌀 SC Paderborn 07 más de 2,5 córners · ✅ 🚀 SC Paderborn 07 marca 2+\n🇮🇹 Bologna–AS Roma 20:45\n✅ 🥇 Bologna gana una parte\n🇫🇷 Toulouse–Paris Saint Germain 20:45\n✅ 🌀 Toulouse más de 3,5 córners · ✅ 🚀 Casper Tengstedt marca\n🇪🇸 Alaves–Espanyol 21:00\n✅ 🥇 Espanyol gana una parte\n🇵🇹 Sporting CP–Maritimo 21:15\n✅ 🤝 Maritimo o empate\n\n🎯 CUOTA 1.553 aprox. 💎 1€ → 1.553€\n✅ 🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1575239|Away Corners Over/Under|Over 2.5",
+      "1575239|Total - Away|Over 1.5",
+      "1550218|To Win Either Half|Home",
+      "1552844|Home Corners Over/Under|Over 3.5",
+      "1552844|Anytime Goal Scorer|Casper Tengstedt",
+      "1570473|To Win Either Half|Away",
+      "1575562|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      2.2,
+      3.75,
+      2.62,
+      2.2,
+      3.4,
+      2.5,
+      4.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 1553.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-04-loca-th-0300-x50",
+    "fecha": "2026-12-04T03:00",
+    "texto": "💰🚀 COMBI x64,00 💰🚀\n\n🇮🇹 Bologna–AS Roma 20:45\n☄️ Bologna marca 2+\n🇫🇷 Toulouse–Paris Saint Germain 20:45\n☄️ Toulouse marca 2+\n🇪🇸 Alaves–Espanyol 21:00\n🌀 Espanyol más de 3,5 córners · 🛡️ Espanyol o empate\n🇵🇹 Sporting CP–Maritimo 21:15\n🌀 Maritimo más de 2,5 córners\n\n🎯 CUOTA 64,00 aprox. 💎 10€ → 640€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550218|Total - Home|Over 1.5",
+      "1552844|Total - Home|Over 1.5",
+      "1570473|Away Corners Over/Under|Over 3.5",
+      "1570473|Double Chance|Draw/Away",
+      "1575562|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      3.25,
+      3.25,
+      1.67,
+      1.83,
+      1.83
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 64.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-04-loca-th-0400-x500",
+    "fecha": "2026-12-04T04:00",
+    "texto": "🤑💸 COMBI x325 🤑💸\n\n🇩🇪 Bayern München–SC Paderborn 07 20:30\n✅ 🌀 SC Paderborn 07 más de 2,5 córners · ✅ ⚽ SC Paderborn 07 marca 2+\n🇫🇷 Toulouse–Paris Saint Germain 20:45\n✅ 🌀 Toulouse más de 3,5 córners · ✅ ⚽ Toulouse marca 2+\n🇪🇸 Alaves–Espanyol 21:00\n✅ 🔁 Ambos marcan · ✅ ⚽ Roberto Fernandez marca\n\n🎯 CUOTA 325 aprox. 💎 10€ → 3.248€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575239|Away Corners Over/Under|Over 2.5",
+      "1575239|Total - Away|Over 1.5",
+      "1552844|Home Corners Over/Under|Over 3.5",
+      "1552844|Total - Home|Over 1.5",
+      "1570473|Both Teams Score|Yes",
+      "1570473|Anytime Goal Scorer|Roberto Fernandez"
+    ],
+    "cuotas": [
+      2.2,
+      3.75,
+      2.2,
+      3.25,
+      1.95,
+      3.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 325.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-04-loca-th-0500-x1000",
+    "fecha": "2026-12-04T05:00",
+    "texto": "🤑 LA MILLONARIA x1.058 🤑\n\n🇮🇹 Bologna–AS Roma 20:45\n🚩 Bologna más córners · 🚀 Bologna marca 2+\n🇫🇷 Toulouse–Paris Saint Germain 20:45\n🚩 Toulouse más de 3,5 córners · ⏱️ Toulouse marca en las dos partes\n🇪🇸 Alaves–Espanyol 21:00\n🚀 Roberto Fernandez marca · 🔁 Gana el Alaves y ambos marcan\n\n🎯 CUOTA 1.058 aprox. 💎 10€ → 10.577€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1550218|Corners 1x2|Home",
+      "1550218|Total - Home|Over 1.5",
+      "1552844|Home Corners Over/Under|Over 3.5",
+      "1552844|To Score In Both Halves By Teams|Home",
+      "1570473|Anytime Goal Scorer|Roberto Fernandez",
+      "1570473|Results/Both Teams Score|Home/Yes"
+    ],
+    "cuotas": [
+      2.5,
+      3.25,
+      2.2,
+      5.0,
+      3.5,
+      4.33
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 1058.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-04-loca-th-0600-x100",
+    "fecha": "2026-12-04T06:00",
+    "texto": "🤑💸 LA CENTENARIA x79,15 🤑💸\n\n🇩🇪 Bayern München–SC Paderborn 07 20:30\n✅ 📐 SC Paderborn 07 más de 2,5 córners · ✅ 🥇 SC Paderborn 07 gana una parte\n🇪🇸 Alaves–Espanyol 21:00\n✅ 📐 Espanyol más de 3,5 córners · ✅ 🥇 Gana el Espanyol\n\n🎯 CUOTA 79,15 aprox. 💎 10€ → 792€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1575239|Away Corners Over/Under|Over 2.5",
+      "1575239|To Win Either Half|Away",
+      "1570473|Away Corners Over/Under|Over 3.5",
+      "1570473|Match Winner|Away"
+    ],
+    "cuotas": [
+      2.2,
+      5.0,
+      1.67,
+      4.1
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 79.15,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-04-loca-th-0700-x500",
+    "fecha": "2026-12-04T07:00",
+    "texto": "🧨 COMBI x385 🧨\n\n🇩🇪 Bayern München–SC Paderborn 07 20:30\n🤝 SC Paderborn 07 o empate\n🇮🇹 Bologna–AS Roma 20:45\n🌀 Bologna más córners · 💪 Gana el Bologna · 📈 Bologna marca en las dos partes\n🇪🇸 Alaves–Espanyol 21:00\n🌀 Espanyol más córners\n\n🎯 CUOTA 385 aprox. 💎 10€ → 3.853€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575239|Double Chance|Draw/Away",
+      "1550218|Corners 1x2|Home",
+      "1550218|Match Winner|Home",
+      "1550218|To Score In Both Halves By Teams|Home",
+      "1570473|Corners 1x2|Away"
+    ],
+    "cuotas": [
+      5.0,
+      2.5,
+      4.75,
+      5.5,
+      3.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 385.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
   }
 ]
