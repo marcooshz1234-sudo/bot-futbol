@@ -20610,6 +20610,13 @@
    "foto": true,
    "visto": "2026-12-03T20:22",
    "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__156.jpg"
+  },
+  {
+   "id": "-1003548284566/157",
+   "fecha": "2026-12-03T23:15",
+   "texto": "MARCAMOS VERDE ✅✅✅🫡🫡🫡",
+   "foto": false,
+   "visto": "2026-12-03T23:16"
   }
  ],
  "OC TIPSTER": [
@@ -26675,20 +26682,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11159",
-   "fecha": "2026-11-28T00:12",
-   "texto": "SEÑORES NO VEO APOYO EN EL THREADS, SOLO 8❤️?\nREVIENTEN LA PUBLICACIÓN🙏🏽💪🏽",
-   "foto": false,
-   "visto": "2026-11-28T00:17"
-  },
-  {
-   "id": "-1002685171001/11160",
-   "fecha": "2026-11-28T00:47",
-   "texto": "👀🤷🏻‍♂️",
-   "foto": false,
-   "visto": "2026-11-28T00:51"
-  },
-  {
    "id": "-1002685171001/11161",
    "fecha": "2026-11-28T01:09",
    "texto": "➡️LEBRON JAMES 15+PUNTOS\n\n➡️KELLY OUBRE JR 15+PTOS+AST+REB\n\n📊CUOTA 1.95\n\n*🔞 JUEGO RESPONSABLE*",
@@ -28151,6 +28144,21 @@
    "texto": "ESTAMOS LISTO PARA LA NBA?🤪\nSI LLEGAMOS A LOS +100🔥 LES DEJO UNA COMBINADA PARA CADA\nPARTIDO💪🏽",
    "foto": false,
    "visto": "2026-12-03T23:03"
+  },
+  {
+   "id": "-1002685171001/11368",
+   "fecha": "2026-12-03T23:05",
+   "texto": "✅✅✅",
+   "foto": true,
+   "visto": "2026-12-03T23:16",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11368.jpg"
+  },
+  {
+   "id": "-1002685171001/11369",
+   "fecha": "2026-12-03T23:08",
+   "texto": "TIENEN 2 HORAS PARA DEJAR UN🔥⬆️",
+   "foto": false,
+   "visto": "2026-12-03T23:16"
   }
  ]
 }
