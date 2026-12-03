@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-03",
  "vistos": {
-  "cuotamov-2026-11-30-estrella-1550208-1550208|Home Player Shots|Alessandro Romano - 1": "2026-11-30T19:09",
   "repe-2026-12-01-1648356|Anytime Goal Scorer|Said El Mala": "2026-11-30T20:01",
   "repe-2026-12-01-1557491|Both Teams Score|Yes": "2026-11-30T20:01",
   "repe-2026-12-01-1639884|To Win Either Half|Away": "2026-11-30T20:01",
@@ -120,11 +119,11 @@
    "t": "⏰ No ha salido en instagram (16:00): Y para los valientes, la loca del jueves 🤪🔥 · error: caducado: no salió a tiempo"
   },
   {
-   "clave": "repe-2026-12-03-1557496|Home Player Shots|Mohammed Kudus - 2",
+   "clave": "repe-2026-12-03-1557496|Away Player Shots|Joshua King - 2",
    "t": "🔁 03/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-duelo, loca-th-noche-2200-tiros, loca-th-0030-duelo)"
   },
   {
-   "clave": "repe-2026-12-03-1557496|Away Player Shots|Joshua King - 2",
+   "clave": "repe-2026-12-03-1557496|Home Player Shots|Mohammed Kudus - 2",
    "t": "🔁 03/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-duelo, loca-th-noche-2200-tiros, loca-th-0030-duelo)"
   },
   {
@@ -132,7 +131,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-03T19:09",
+ "revisado": "2026-12-03T19:20",
  "historial": [
   {
    "hora": "2026-12-03T16:26",
