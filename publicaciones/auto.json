@@ -22828,7 +22828,7 @@
     "cuotas": [
       1.83,
       2.62,
-      1.8,
+      1.73,
       2.38,
       1.95,
       2.5,
@@ -22844,7 +22844,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-03T22:21"
   },
   {
     "id": "2026-12-04-loca-th-noche-2300-x100",
@@ -22896,7 +22897,7 @@
       1.62,
       1.83,
       2.62,
-      1.73,
+      1.83,
       1.53,
       2.0
     ],
@@ -22909,6 +22910,7 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-03T22:21"
   }
 ]
