@@ -114,7 +114,8 @@
   "cuotamov-2026-12-05-loca-th-noche-2100-x100-1575243|Player Fouls Committed|Robin Koch - 1": "2026-12-04T20:12",
   "foto-2026-12-04-pick-extra-espanyol-marca": "2026-12-04T20:22",
   "prensa-1563308-cdcd33d4": "2026-12-04T20:30",
-  "prensa-1575242-4e36c444": "2026-12-04T21:24"
+  "prensa-1575242-4e36c444": "2026-12-04T21:24",
+  "prensa-1550224-DMalen": "2026-12-04T22:46"
  },
  "abiertos": [
   {
@@ -124,14 +125,6 @@
   {
    "clave": "repe-2026-12-04-1550218|Both Teams Score|Yes",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
-  },
-  {
-   "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
-  },
-  {
-   "clave": "repe-2026-12-04-1570473|Double Chance|Draw/Away",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0300-x50)"
   },
   {
    "clave": "repe-2026-12-04-1550218|Home Player Shots|Jens Odgaard - 2",
@@ -144,6 +137,14 @@
   {
    "clave": "repe-2026-12-04-1552844|Anytime Goal Scorer|Senny Mayulu",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2300-x100)"
+  },
+  {
+   "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
+  },
+  {
+   "clave": "repe-2026-12-04-1570473|Double Chance|Draw/Away",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0300-x50)"
   },
   {
    "clave": "repe-2026-12-04-1575562|Total - Away|Over 0.5",
@@ -182,24 +183,28 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0300-x50, loca-th-0500-x1000)"
   },
   {
-   "clave": "repe-2026-12-04-1570473|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0100-x50, loca-th-0300-x50, loca-th-0600-x100)"
-  },
-  {
    "clave": "repe-2026-12-04-1552844|Total - Home|Over 1.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0100-x50, loca-th-0300-x50, loca-th-0400-x500)"
   },
   {
-   "clave": "repe-2026-12-04-1552844|Home Corners Over/Under|Over 3.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0200-reto, loca-th-0400-x500, loca-th-0500-x1000)"
+   "clave": "repe-2026-12-04-1570473|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0100-x50, loca-th-0300-x50, loca-th-0600-x100)"
   },
   {
    "clave": "repe-2026-12-04-1575239|Away Corners Over/Under|Over 2.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0200-reto, loca-th-0400-x500, loca-th-0600-x100)"
   },
   {
+   "clave": "repe-2026-12-04-1552844|Home Corners Over/Under|Over 3.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0200-reto, loca-th-0400-x500, loca-th-0500-x1000)"
+  },
+  {
    "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, pick-seguro-3, combi-partido-1575244)"
+  },
+  {
+   "clave": "prensa-1550224-DMalen",
+   "t": "📰 Monza–Como: «Gasperini reporta molestia en el talón de Malen, a un gol del récord de Van Basten» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-resto"
   },
   {
    "clave": "regla-escudos-2026-12-05-combi-partido-1575241",
@@ -214,8 +219,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-04T22:34",
+ "revisado": "2026-12-04T22:46",
  "historial": [
+  {
+   "hora": "2026-12-04T22:46",
+   "t": "📰 Monza–Como: «Gasperini reporta molestia en el talón de Malen, a un gol del récord de Van Basten» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-resto",
+   "k": "prensa-1550224-DMalen"
+  },
   {
    "hora": "2026-12-04T21:24",
    "t": "📰 SC Freiburg–1899 Hoffenheim: «Nora Scherer renueva con el SC Freiburg pese a su lesión» (Tu Futbolero) · tenemos 2 post(s) de este partido: picks-manana, combi-500",
@@ -510,11 +520,6 @@
    "hora": "2026-12-03T16:26",
    "t": "⏰ No ha salido en instagram (16:00): Y para los valientes, la loca del jueves 🤪🔥 · error: 403: Application request limit reached",
    "k": "redes-2026-12-03-combi-loca-instagram"
-  },
-  {
-   "hora": "2026-12-03T15:58",
-   "t": "📰 Toulouse–Paris Saint Germain: «El centrocampista del PSG Fabián Ruiz sufre una lesión en el muslo antes del duelo ante el Toulouse» (Tribuna.com) · tenemos 4 post(s) de este partido: ganadores-resto, combi-tres, pick-seguro-5, estrella-1552844",
-   "k": "prensa-1552844-df6332d8"
   }
  ]
 }

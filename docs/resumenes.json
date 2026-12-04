@@ -4440,11 +4440,11 @@
     "total": 15,
     "cuentas": {
       "verde": 3,
-      "rojo": 6,
+      "rojo": 9,
       "pendiente": 0,
-      "sin_datos": 6,
+      "sin_datos": 3,
       "no_jugo": 0,
-      "sin_resolver": 6
+      "sin_resolver": 3
     },
     "combis": [
       {
@@ -4504,7 +4504,7 @@
       {
         "id": "2026-12-04-loca-th-noche-2100-x100",
         "titulo": "🧨 LA CENTENARIA x105 🧨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -4516,7 +4516,7 @@
       {
         "id": "2026-12-04-loca-th-noche-2200-x50",
         "titulo": "💰🚀 LA DE x40,90 💰🚀",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 40.9
       },
       {
@@ -4528,7 +4528,7 @@
       {
         "id": "2026-12-04-loca-th-noche-2300-x100",
         "titulo": "🧨 COMBI POR 72,52 🧨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 72.52
       },
       {
@@ -4543,18 +4543,18 @@
       "rojo": 7,
       "total": 14
     },
-    "texto": "📊 BALANCE DEL JUEVES: 3 DE 9 EN VERDE 📊\n\n❌ 🤺 EL DUELO DE TIROS 🤺 · 2,34\n❌ Gana el Getafe · 1,60\n❌ 🪜 Reto escalera · Día 3/7\n✅ Jan Paul van Hecke: 1+ remate · 1,62\n✅ Pedro Porro: comete 1+ falta · 1,53\n❌ Vamos con la combi del jueves familia 🔥\n❌ Darryl Bakola: 1+ remate · 1,44\n❌ Y para los valientes, la loca del jueves 🤪🔥\n✅ Zaragoza o empate · 1,40\n❔ 🧨 LA CENTENARIA x105 🧨 · faltan datos\n❔ 🥊 EL DUELO DE TIROS 🥊 · 3,17 · faltan datos\n❔ 💰🚀 LA DE x40,90 💰🚀 · 40,90 · faltan datos\n❔ 🎰 COMBI x214 🎰 · faltan datos\n❔ 🧨 COMBI POR 72,52 🧨 · 72,52 · faltan datos\n❔ 🤑 COMBI x42,71 🤑 · 42,71 · faltan datos\n\n✅ 3 acertadas · ❌ 6 falladas · ⏳ 6 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 3 DE 12 EN VERDE 📊\n\n❌ 🤺 EL DUELO DE TIROS 🤺 · 2,34\n❌ Gana el Getafe · 1,60\n❌ 🪜 Reto escalera · Día 3/7\n✅ Jan Paul van Hecke: 1+ remate · 1,62\n✅ Pedro Porro: comete 1+ falta · 1,53\n❌ Vamos con la combi del jueves familia 🔥\n❌ Darryl Bakola: 1+ remate · 1,44\n❌ Y para los valientes, la loca del jueves 🤪🔥\n✅ Zaragoza o empate · 1,40\n❌ 🧨 LA CENTENARIA x105 🧨\n❔ 🥊 EL DUELO DE TIROS 🥊 · 3,17 · faltan datos\n❌ 💰🚀 LA DE x40,90 💰🚀 · 40,90\n❔ 🎰 COMBI x214 🎰 · faltan datos\n❌ 🧨 COMBI POR 72,52 🧨 · 72,52\n❔ 🤑 COMBI x42,71 🤑 · 42,71 · faltan datos\n\n✅ 3 acertadas · ❌ 9 falladas · ⏳ 3 sin resolver"
   },
   "2026-12-04": {
     "dia": "2026-12-04",
     "total": 20,
     "cuentas": {
-      "verde": 1,
-      "rojo": 0,
+      "verde": 2,
+      "rojo": 5,
       "pendiente": 5,
-      "sin_datos": 14,
+      "sin_datos": 8,
       "no_jugo": 0,
-      "sin_resolver": 19
+      "sin_resolver": 13
     },
     "combis": [
       {
@@ -4578,7 +4578,7 @@
       {
         "id": "2026-12-04-loca-th-0200-reto",
         "titulo": "💶 RETO: DE 1€ A 1.553€ 💶",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 1.553
       },
       {
@@ -4590,7 +4590,7 @@
       {
         "id": "2026-12-04-loca-th-0400-x500",
         "titulo": "🤑💸 COMBI x325 🤑💸",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -4602,13 +4602,13 @@
       {
         "id": "2026-12-04-loca-th-0600-x100",
         "titulo": "🤑💸 LA CENTENARIA x79,15 🤑💸",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 79.15
       },
       {
         "id": "2026-12-04-loca-th-0700-x500",
         "titulo": "🧨 COMBI x385 🧨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -4620,7 +4620,7 @@
       {
         "id": "2026-12-04-pick-seguro-3",
         "titulo": "SC Paderborn 07: más de 8,5 remates",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": 1.73
       },
       {
@@ -4644,7 +4644,7 @@
       {
         "id": "2026-12-04-pick-extra-bayern-2parte",
         "titulo": "Uno bueno antes de que empiece 🔥",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 1.4
       },
       {
@@ -4679,10 +4679,10 @@
       }
     ],
     "picks": {
-      "verde": 4,
-      "rojo": 0,
+      "verde": 8,
+      "rojo": 4,
       "total": 42
     },
-    "texto": "📊 BALANCE DEL VIERNES: 1 DE 1 EN VERDE 📊\n\n❔ 🏆 PARTIDOS DE HOY - GANADORES · faltan datos\n❔ 🤑 LA CENTENARIA x52,89 🤑 · 52,89 · faltan datos\n❔ 🤑 LA DE x47,37 🤑 · 47,37 · faltan datos\n❔ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55 · faltan datos\n❔ 💰🚀 COMBI x64,00 💰🚀 · 64,00 · faltan datos\n❔ 🤑💸 COMBI x325 🤑💸 · faltan datos\n❔ 🤑 LA MILLONARIA x1.058 🤑 · 1,06 · faltan datos\n❔ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15 · faltan datos\n❔ 🧨 COMBI x385 🧨 · faltan datos\n❔ 🪜 Reto escalera · Día 1/7 · faltan datos\n❔ SC Paderborn 07: más de 8,5 remates · 1,73 · faltan datos\n❔ Ferran Torres: 3+ remates · 1,53 · faltan datos\n⏳ Sheffield Utd o empate · 1,57 · pendiente\n❔ Hoy hay partidazo: Toulouse 🆚 Paris Saint Germain 🇫🇷⭐ · faltan datos\n❔ Uno bueno antes de que empiece 🔥 · 1,40 · faltan datos\n✅ El Espanyol marca · 1,53\n⏳ 🧨 COMBI POR 25,27 🧨 · 25,27 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 35,74 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,29 · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 19 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 2 DE 7 EN VERDE 📊\n\n❔ 🏆 PARTIDOS DE HOY - GANADORES · faltan datos\n❔ 🤑 LA CENTENARIA x52,89 🤑 · 52,89 · faltan datos\n❔ 🤑 LA DE x47,37 🤑 · 47,37 · faltan datos\n❌ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55\n❔ 💰🚀 COMBI x64,00 💰🚀 · 64,00 · faltan datos\n❌ 🤑💸 COMBI x325 🤑💸\n❔ 🤑 LA MILLONARIA x1.058 🤑 · 1,06 · faltan datos\n❌ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15\n❌ 🧨 COMBI x385 🧨\n❔ 🪜 Reto escalera · Día 1/7 · faltan datos\n✅ SC Paderborn 07: más de 8,5 remates · 1,73\n❔ Ferran Torres: 3+ remates · 1,53 · faltan datos\n⏳ Sheffield Utd o empate · 1,57 · pendiente\n❔ Hoy hay partidazo: Toulouse 🆚 Paris Saint Germain 🇫🇷⭐ · faltan datos\n❌ Uno bueno antes de que empiece 🔥 · 1,40\n✅ El Espanyol marca · 1,53\n⏳ 🧨 COMBI POR 25,27 🧨 · 25,27 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 35,74 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,29 · pendiente\n\n✅ 2 acertadas · ❌ 5 falladas · ⏳ 13 sin resolver"
   }
 }
