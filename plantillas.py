@@ -377,6 +377,10 @@ def texto_seguro(p, dia=""):
     return "\n".join(lineas)
 
 
+# 04/12 (Marcos: «sí a todo»): el «partidazo» (estrella) se quita de Threads: mediana 388 visitas
+FUERA_ESTRELLA = True
+
+
 def texto_estrella(cp, cuota):
     """01/11 (Marcos): «partido estrella», solo texto (como «🇮🇹 NAPOLI 🆚 ROMA 🇮🇹», 5.643 visitas en Threads)."""
     band = BANDERA.get(cp.get("competicion"), "⚽")
@@ -675,7 +679,7 @@ def posts_del_dia(dia, d):
             texto_m, sel = texto_multi(sel, cuota, nombre)
             posts.append(("combi-multi", hora, sel, texto_m))
             apuntar(sel)
-        for cp, cuota, hora in cd.get("estrella") or []:   # 01/11 (Marcos): partido estrella (top 4 de las 5 grandes)
+        for cp, cuota, hora in [] if FUERA_ESTRELLA else (cd.get("estrella") or []):   # 01/11 (Marcos): partido estrella
             posts.append((f"estrella-{cp['partido_id']}", hora, cp["picks"], texto_estrella(cp, cuota)))
             try:   # 07/11 (Marcos: «en el partido del City no ha subido los escudos»): el estrella también con escudos
                 b = cp["picks"][0]

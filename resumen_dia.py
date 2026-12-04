@@ -9,6 +9,11 @@ DIAS = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES', 'SÁBADO', 'DOMING
 COLA = RAIZ / 'publicaciones' / 'cola.json'
 
 
+def dia_bueno(texto):
+    m = re.search(r'(\d+) de (\d+)', texto or '')
+    return bool(m) and int(m.group(1)) >= 3 and int(m.group(1)) >= 0.6 * int(m.group(2))
+
+
 def balance(posts, dia):
     filas, vistos = [], set()
     for p in posts:
@@ -440,7 +445,9 @@ def main():
         print('Resumen: sin foto,', e)
     cola.append({'id': pid, 'fecha': ahora.strftime('%Y-%m-%dT%H:%M'), 'texto': texto,
                  'foto': foto, 'origen': 'bot', 'directo': True, 'facebook': 'texto', 'sin_instagram': True,
-                 'solo_en': ['telegram'],   # 16/11: Threads, nada de cuánto acertamos (REGLAS §0)
+                 # 16/11: Threads, nada de cuánto acertamos. 04/12 (Marcos: «sí a todo»): salvo un día bueno (3+ en verde
+                 # y 60 % o más): el «9 de 13» de la semana fue el 2.º post más visto de Threads
+                 'solo_en': ['telegram', 'threads'] if dia_bueno(texto) else ['telegram'],
                  # 17/11 (Marcos): el resumen salió solo con fallos: ya no sale sin su «✅ Publicar»
                  # 25/11 (Marcos: «el resumen de Telegram de hoy tampoco se sube solo»): sale solo, ya sin «Publicar»
                  # (espera a que todos los picks tengan resultado y no cuenta lo borrado: 24/11)

@@ -26,7 +26,7 @@ from pathlib import Path
 RAIZ = Path(__file__).parent
 PUB = RAIZ / "publicaciones"
 DIA_INI, DIA_FIN = 9, 1          # de 09:00 a 01:00 cada 30 min; de 01:00 a 09:00 cada hora
-HUECO_DIA, HUECO_NOCHE = 30, 60
+HUECO_DIA, HUECO_NOCHE = 60, 60   # 04/12: cada hora (antes 30 min): menos posts y mejores
 MARGEN_INICIO = 15               # el partido tiene que empezar al menos 15 min después del post
 MIN_PATA, MAX_PATA = 1.40, 9.0   # 16/11 (Marcos): en Threads e Instagram, patas de 1,40 a 9 (el tope de 1,80 es para Telegram)
 ENLACE_CADA = 4
@@ -736,7 +736,7 @@ ESCUDOS_DIA = (4, 6)   # 16/11 (Marcos: «no todos los partidos, entre 4 y 6»)
 COPAS_MUCHAS = ("Europa League", "UEFA Europa League", "Conference League", "UEFA Europa Conference League",
                 "UEFA Conference League")
 MUCHOS_PARTIDOS = 12
-ESCUDOS_DIA_LLENO, HUECO_DIA_LLENO = 10, 20
+ESCUDOS_DIA_LLENO, HUECO_DIA_LLENO = 6, 60   # 04/12: antes 10 y 20 min
 
 
 def dia_lleno(partidos):
@@ -795,11 +795,13 @@ def tarjeta(pt):
 ESPECIALES = {"ganaambos": gana_y_ambos, "duelo": duelo_tiros, "empates": empates, "hora": misma_hora,
               "tapados": tapados, "reto": reto_euro, "tiros": lambda v, s, u: (lambda r: r and (r[0], r[1], r[2]))(tiros_partido(v, s, u))}
 MAX_DIA = {"x50": 2, "x100": 2, "x500": 2, "x1000": 1, "reto": 1, "empates": 1, "tapados": 2, "hora": 2,
-           "ganaambos": 3, "duelo": 3, "tiros": 2, "lista": 6}
+           "ganaambos": 0, "duelo": 0, "tiros": 2, "lista": 0}
 MAX_DIA_LLENO = {k: v * 2 for k, v in MAX_DIA.items()}   # día de Europa/Conference: el doble de cada tipo
-ROTACION = ("x100", "ganaambos", "lista", "duelo", "x50", "hora", "tapados", "x500", "lista", "empates", "ganaambos",
-            "reto", "tiros", "lista", "duelo", "x100", "hora", "x50", "tapados", "lista", "ganaambos", "x500", "duelo",
-            "x1000", "lista")
+# 04/12 (Marcos: «sí a todo»): las visitas por post bajaron de 705 (4-15/11) a 361 (30/11-4/12) desde que salían 30-40
+# posts al día. Fuera los formatos que no funcionan (mediana de visitas): duelo 204, lista 268, gana y ambos marcan ~0;
+# quedan las locuras (x50…x1000, 517), «a la hora» (1.709), empates (822), tapados (633), tiros y reto
+ROTACION = ("x100", "hora", "x50", "tapados", "x500", "empates", "reto", "tiros", "x100", "hora", "x50", "x1000")
+FUERA_THREADS = ("ganaambos", "duelo", "lista")
 
 
 escudos_de = {}   # hora → datos de la foto de los escudos (para posts())

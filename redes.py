@@ -42,7 +42,7 @@ REEL_TRAS = timedelta(minutes=10)
 INSTAGRAM_SOLO_REEL = True
 FACEBOOK_ACTIVO = False   # 26/10: pausado a petición del dueño; poner True para volver a publicar
 INSTAGRAM_HISTORIAS = ("verde", "picks-manana", "datos-manana", "combi-partido", "combi-500")   # 26/10: estos también como historia
-MAX_THREADS_DIA = 999     # 27/10: sin tope (lo pidió Marcos)
+MAX_THREADS_DIA = 15      # 04/12 (Marcos: «sí a todo»): 12-15 al día; con 30-40 cada post se veía la mitad
 PRIORITARIOS = ("verde", "balance", "picks-manana", "datos-manana", "combi-loca", "combi-doble", "combi-partido",
                 "datos-rachas", "datos-finde")   # salen aunque se llegue al tope (los de fútbol sin apuesta, para que sean ~30 %)
 LIMITE_THREADS = 500
@@ -145,6 +145,11 @@ def resultado_sin_cuoton(p):
     es_resultado = bool(p.get("resultado") or p.get("verde_de")) or bool(
         re.search(r"-(verde|rojo|balance|resumen|resultado)(-|$)", pid))
     if not es_resultado:
+        return False
+    # 04/12 (Marcos: «sí a todo»): el «9 de 13» de la semana fue el 2.º post más visto (25.400). El resumen del día va
+    # también a Threads cuando es bueno: 3 o más en verde y al menos el 60 %
+    m = re.search(r"(\d+) de (\d+)", p.get("texto") or "")
+    if re.search(r"-(balance|resumen)(-|$)", pid) and m and int(m.group(1)) >= 3 and int(m.group(1)) >= 0.6 * int(m.group(2)):
         return False
     if (p.get("resultado") == "verde" or "verde" in pid) and "rojo" not in pid:
         cs = [float(c.replace(",", ".")) for c in re.findall(r"(?:@|\bx)\s*(\d+(?:[.,]\d+)?)", p.get("texto") or "")]

@@ -14,8 +14,9 @@ class ThreadsLocas(unittest.TestCase):
         horas = [x.strftime("%H:%M") for x in h]
         self.assertIn("03:00", horas)
         self.assertNotIn("03:30", horas)        # de madrugada, cada hora
-        self.assertIn("12:30", horas)           # de día, cada media hora
-        self.assertEqual(horas[-1], "00:30")    # hasta la 01:00
+        self.assertNotIn("12:30", horas)        # 04/12: de día, cada hora (antes media hora)
+        self.assertIn("12:00", horas)
+        self.assertEqual(horas[-1], "00:00")    # hasta la 01:00 (04/12: cada hora)
 
     def test_combi_cuota_respeta_patas(self):
         from bot import MADRID
@@ -51,8 +52,10 @@ class ThreadsLocas(unittest.TestCase):
         self.assertTrue(all(T.MAX_DIA[k] <= 2 for k in ("x50", "x100", "x500", "x1000")))
         r = T.ROTACION
         self.assertTrue(all(a != b for a, b in zip(r, r[1:])))
-        for k in ("ganaambos", "duelo", "empates", "hora", "tapados", "reto"):
+        for k in ("empates", "hora", "tapados", "reto"):
             self.assertIn(k, r)
+        for k in ("ganaambos", "duelo", "lista"):   # 04/12: fuera de Threads (las que menos se veían)
+            self.assertNotIn(k, r)
 
     def test_cuota_como_bet365_y_500_caracteres(self):
         # 16/11: «LA CENTENARIA» de 572 caracteres no salió (Threads: máx. 500) y «x59,32» no cuadraba con bet365
@@ -79,7 +82,7 @@ class ThreadsLocas(unittest.TestCase):
     def test_dia_lleno_mas_posts(self):
         from bot import MADRID
         d = datetime(2026, 11, 16, 0, 0, tzinfo=MADRID)
-        self.assertGreater(len(T.huecos("2026-11-16", d, lleno=True)), len(T.huecos("2026-11-16", d)))
+        self.assertGreaterEqual(len(T.huecos("2026-11-16", d, lleno=True)), len(T.huecos("2026-11-16", d)))   # 04/12
         self.assertTrue(T.dia_lleno([{"liga": "UEFA Europa League"}]))
         self.assertFalse(T.dia_lleno([{"liga": "Nations League"}] * 5))
 
@@ -147,10 +150,10 @@ class Noche16Nov(unittest.TestCase):
         with mock.patch.object(T, "plan", plan), mock.patch.object(T, "leer", lambda *a: []):
             ps = T.posts_noche("2099-06-01", datetime(2099, 6, 1, 21, 10, tzinfo=MADRID))
         self.assertEqual(visto["dia"], "2099-06-02")
-        self.assertEqual(visto["horas"], ["21:30", "22:00", "22:30", "23:00", "23:30"])
+        self.assertEqual(visto["horas"], ["22:00", "23:00"])   # 04/12: cada hora
         self.assertEqual(visto["max_escudos"], 1)
-        self.assertEqual(ps[0]["id"], "2099-06-02-loca-th-noche-2130-lista-ambos")
-        self.assertEqual(ps[0]["fecha"], "2099-06-01T21:30")
+        self.assertEqual(ps[0]["id"], "2099-06-02-loca-th-noche-2200-lista-ambos")
+        self.assertEqual(ps[0]["fecha"], "2099-06-01T22:00")
         self.assertIn("MAÑANA", ps[0]["texto"])
         self.assertNotIn("HOY", ps[0]["texto"])
 
