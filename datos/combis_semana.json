@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-04",
- "generado": "2026-12-04T23:29+01:00",
+ "generado": "2026-12-04T23:59+01:00",
  "rango": [
   "2026-12-04",
   "2026-12-07"
@@ -943,19 +943,9 @@
      "lado": "L",
      "partido": "Brentford–Manchester City",
      "hora": "2026-12-05T21:00"
-    },
-    {
-     "sel": "1557499|Double Chance|Home/Draw",
-     "texto": "Brentford o empate",
-     "cuota": 1.8,
-     "p": 0.695,
-     "dato": "Brentford: EVVDV en sus últimos 5",
-     "nota": 0.7600538646426217,
-     "partido": "Brentford–Manchester City",
-     "hora": "2026-12-05T21:00"
     }
    ],
-   "cuota": 5.7
+   "cuota": 3.17
   },
   {
    "equipo": "Manchester City",
