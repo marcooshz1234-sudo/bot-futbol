@@ -20369,12 +20369,6 @@
    },
    {
     "equipo": 97,
-    "jugador": "B. Fadiga",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 97,
     "jugador": "P. Katseris",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
@@ -20731,7 +20725,7 @@
   ],
   "1575555": []
  },
- "ultima": "2026-12-05T00:09:47.965821+01:00",
+ "ultima": "2026-12-05T00:42:13.010168+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
