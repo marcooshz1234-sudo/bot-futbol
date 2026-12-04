@@ -4547,14 +4547,14 @@
   },
   "2026-12-04": {
     "dia": "2026-12-04",
-    "total": 13,
+    "total": 14,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 13,
+      "pendiente": 14,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 13
+      "sin_resolver": 14
     },
     "combis": [
       {
@@ -4634,13 +4634,19 @@
         "titulo": "Sheffield Utd o empate",
         "estado": "pendiente",
         "cuota": 1.57
+      },
+      {
+        "id": "2026-12-04-estrella-1552844",
+        "titulo": "Hoy hay partidazo: Toulouse 🆚 Paris Saint Germain 🇫🇷⭐",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 37
+      "total": 41
     },
-    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x52,89 🤑 · 52,89 · pendiente\n⏳ 🤑 LA DE x47,37 🤑 · 47,37 · pendiente\n⏳ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55 · pendiente\n⏳ 💰🚀 COMBI x64,00 💰🚀 · 64,00 · pendiente\n⏳ 🤑💸 COMBI x325 🤑💸 · pendiente\n⏳ 🤑 LA MILLONARIA x1.058 🤑 · 1,06 · pendiente\n⏳ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15 · pendiente\n⏳ 🧨 COMBI x385 🧨 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ SC Paderborn 07: más de 8,5 remates · 1,73 · pendiente\n⏳ Ferran Torres: 3+ remates · 1,53 · pendiente\n⏳ Sheffield Utd o empate · 1,57 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 13 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x52,89 🤑 · 52,89 · pendiente\n⏳ 🤑 LA DE x47,37 🤑 · 47,37 · pendiente\n⏳ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55 · pendiente\n⏳ 💰🚀 COMBI x64,00 💰🚀 · 64,00 · pendiente\n⏳ 🤑💸 COMBI x325 🤑💸 · pendiente\n⏳ 🤑 LA MILLONARIA x1.058 🤑 · 1,06 · pendiente\n⏳ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15 · pendiente\n⏳ 🧨 COMBI x385 🧨 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ SC Paderborn 07: más de 8,5 remates · 1,73 · pendiente\n⏳ Ferran Torres: 3+ remates · 1,53 · pendiente\n⏳ Sheffield Utd o empate · 1,57 · pendiente\n⏳ Hoy hay partidazo: Toulouse 🆚 Paris Saint Germain 🇫🇷⭐ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 14 sin resolver"
   }
 }
