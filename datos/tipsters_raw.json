@@ -26706,13 +26706,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11167",
-   "fecha": "2026-11-28T02:46",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-28T02:52"
-  },
-  {
    "id": "-1002685171001/11168",
    "fecha": "2026-11-28T03:14",
    "texto": "➡️HACHIMURA 20+PTOS+AST+REB\n\n➡️DARIUS GARLAND 2+TRIPLES\n\n📊CUOTA 2.05\n\n*🔞 JUEGO RESPONSABLE*",
@@ -28183,6 +28176,14 @@
    "foto": true,
    "visto": "2026-12-04T03:18",
    "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11377.jpg"
+  },
+  {
+   "id": "-1002685171001/11378",
+   "fecha": "2026-12-04T03:24",
+   "texto": "➡️KEYONTE GEORGE 2+TRIPLES\n\n➡️JUSUF NURKIC 15+PTS+AST\n\n📊CUOTA 2.20\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-04T03:28",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11378.jpg"
   }
  ]
 }
