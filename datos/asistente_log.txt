@@ -1,4 +1,3 @@
-2026-10-28 14:09:10 botón gifv|n|verde|wORSHzN5sGpRS → ok
 2026-10-28 14:09:11 botón gifv|n|verde|EkPicGgIeyNAQ → ok
 2026-10-28 14:09:12 botón gifv|n|verde|qngUbAbaWRuFy → ok
 2026-10-28 14:09:13 botón gifv|n|verde|pa37AAGzKXoek → ok
@@ -299,3 +298,4 @@
 2026-12-04 18:45:41 botón ap|5669516e45 → ok
 2026-12-04 18:45:46 botón apno|5669516e45 → ERROR RuntimeError('Envío sin confirmación: comprueba el canal antes de repetir') | ')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/home/runner/work/bot-futbol/bot-futbol/publicar_telegram.py", line 93, in api\n    raise RuntimeError("Envío sin confirmación: comprueba el canal antes de repetir") from None\nRuntimeError: Envío sin confirmación: comprueba el canal antes de repetir\n'
 2026-12-04 18:45:50 botón apno|5669516e45 → ok
+2026-12-04 18:45:53 botón apno|5669516e45 → ok
