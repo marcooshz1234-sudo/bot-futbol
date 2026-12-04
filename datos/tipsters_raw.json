@@ -1304,13 +1304,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47593",
-   "fecha": "2026-11-28T15:12",
-   "texto": "⏰… ¡Empieza en una hora!",
-   "foto": false,
-   "visto": "2026-11-28T15:13"
-  },
-  {
    "id": "-1001468963672/47596",
    "fecha": "2026-11-28T17:09",
    "texto": "🧠 STAKE 3 (Invertimos 3%)\n🎁 BONO DE 100€ GRATIS AQUI 🚀\n🔞Apuesta responsable",
@@ -2781,6 +2774,14 @@
    "texto": "💤… ¡ÚLTIMAS 3 PLAZAS!: https://tipsterperez.tipsterpage.com/0QSNIMoo",
    "foto": false,
    "visto": "2026-12-04T18:12"
+  },
+  {
+   "id": "-1001468963672/47807",
+   "fecha": "2026-12-04T18:33",
+   "texto": "🔒 PLAZAS CERRADAS \n🍀 Resultados al finalizar.",
+   "foto": true,
+   "visto": "2026-12-04T18:33",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47807.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -25137,54 +25138,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/2133",
-   "fecha": "2026-11-29T20:19",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T20:20",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2133.jpg"
-  },
-  {
-   "id": "-1004443249454/2132",
-   "fecha": "2026-11-29T20:19",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/hYrZx",
-   "foto": true,
-   "visto": "2026-11-29T20:20",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2132.jpg"
-  },
-  {
-   "id": "-1004443249454/2131",
-   "fecha": "2026-11-29T20:19",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T20:20",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2131.jpg"
-  },
-  {
-   "id": "-1004443249454/2130",
-   "fecha": "2026-11-29T20:19",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T20:20",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2130.jpg"
-  },
-  {
-   "id": "-1004443249454/2129",
-   "fecha": "2026-11-29T20:19",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/hYrSL",
-   "foto": true,
-   "visto": "2026-11-29T20:20",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2129.jpg"
-  },
-  {
-   "id": "-1004443249454/2128",
-   "fecha": "2026-11-29T20:19",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T20:20",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2128.jpg"
-  },
-  {
    "id": "-1004443249454/2127",
    "fecha": "2026-11-29T20:19",
    "texto": "Paso paea juve y me voy a dormir un rato",
@@ -26716,6 +26669,54 @@
    "foto": true,
    "visto": "2026-12-04T18:23",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2326.jpg"
+  },
+  {
+   "id": "-1004443249454/2329",
+   "fecha": "2026-12-04T18:23",
+   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/k5KgV",
+   "foto": true,
+   "visto": "2026-12-04T18:33",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2329.jpg"
+  },
+  {
+   "id": "-1004443249454/2328",
+   "fecha": "2026-12-04T18:23",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-04T18:33",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2328.jpg"
+  },
+  {
+   "id": "-1004443249454/2331",
+   "fecha": "2026-12-04T18:25",
+   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/k5KlC",
+   "foto": true,
+   "visto": "2026-12-04T18:33",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2331.jpg"
+  },
+  {
+   "id": "-1004443249454/2330",
+   "fecha": "2026-12-04T18:25",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-04T18:33",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2330.jpg"
+  },
+  {
+   "id": "-1004443249454/2333",
+   "fecha": "2026-12-04T18:29",
+   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/k5K9r",
+   "foto": true,
+   "visto": "2026-12-04T18:33",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2333.jpg"
+  },
+  {
+   "id": "-1004443249454/2332",
+   "fecha": "2026-12-04T18:29",
+   "texto": "Castro o mallen uno se anula",
+   "foto": true,
+   "visto": "2026-12-04T18:33",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2332.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
