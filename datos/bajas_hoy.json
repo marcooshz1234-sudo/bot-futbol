@@ -19958,9 +19958,41 @@
     "tipo": "Questionable",
     "motivo": "Injury"
    }
+  ],
+  "1550220": [
+   {
+    "equipo": 512,
+    "jugador": "D. Birligea",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 512,
+    "jugador": "G. Kvernadze",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 505,
+    "jugador": "A. Bastoni",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 505,
+    "jugador": "H. Calhanoglu",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 505,
+    "jugador": "J. Martinez",
+    "tipo": "Questionable",
+    "motivo": "Thigh Injury"
+   }
   ]
  },
- "ultima": "2026-12-04T11:31:54.182287+01:00",
+ "ultima": "2026-12-04T12:02:13.853382+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
