@@ -22185,13 +22185,13 @@
       "1557499|Match Winner|Away"
     ],
     "cuotas": [
-      2.0,
+      2.05,
       1.65,
       1.4,
-      1.45,
+      1.42,
       1.55,
       2.38,
-      1.95
+      2.0
     ],
     "ganadores_img": {
       "titulo": "PREMIER LEAGUE",
@@ -22255,7 +22255,8 @@
         }
       ],
       "lema": "¿CUÁL FALLA?"
-    }
+    },
+    "cuotas_revisadas": "2026-12-04T23:31"
   },
   {
     "id": "2026-12-05-ganadores-ligue1",
