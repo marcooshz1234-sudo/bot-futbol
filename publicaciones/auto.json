@@ -23052,8 +23052,8 @@
       "1570473|Anytime Goal Scorer|Roberto Fernandez"
     ],
     "cuotas": [
-      2.2,
-      3.75,
+      1.91,
+      4.0,
       2.2,
       3.25,
       1.95,
@@ -23068,7 +23068,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-04T02:34"
   },
   {
     "id": "2026-12-04-loca-th-0500-x1000",
