@@ -4819,7 +4819,14 @@
     "resultado": "verde",
     "verde_de": "2026-12-04-pick-seguro-5",
     "enviado": "2026-12-04T23:13",
-    "mensaje_id": 747
+    "mensaje_id": 747,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-04-balance-auto",
@@ -4834,6 +4841,13 @@
       "telegram"
     ],
     "enviado": "2026-12-04T23:23",
-    "mensaje_id": 748
+    "mensaje_id": 748,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
