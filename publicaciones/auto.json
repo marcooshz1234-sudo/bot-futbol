@@ -23021,10 +23021,10 @@
       "1575562|Away Corners Over/Under|Over 2.5"
     ],
     "cuotas": [
-      3.25,
+      3.4,
       3.25,
       1.67,
-      1.83,
+      1.8,
       1.83
     ],
     "solo_en": [
@@ -23036,7 +23036,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-04T01:33"
   },
   {
     "id": "2026-12-04-loca-th-0400-x500",
