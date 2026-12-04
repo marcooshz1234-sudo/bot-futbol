@@ -2809,19 +2809,295 @@
    }
   },
   "1570473": {
-   "hora": "2026-12-04T20:29:52.150322+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-04T20:40:14.111696+01:00",
+   "xi": [
+    "Sivera",
+    "N. Tenaglia",
+    "V. Koski",
+    "Jonny",
+    "A. Rebbach",
+    "Angel Pérez",
+    "Antonio Blanco",
+    "Pablo Ibáñez",
+    "Denis Suárez",
+    "Toni Martínez",
+    "L. Boyé",
+    "Ángel Fortuño",
+    "O. El Hilali",
+    "C. Riedel",
+    "V. Drkušić",
+    "Alejandro Santiago Vargas",
+    "Javier Hernandez",
+    "Gabriel Moscardo",
+    "Edu Expósito",
+    "T. Dolan",
+    "Pere Milla",
+    "Roberto Fernández"
+   ],
+   "banquillo": [
+    "Guevara",
+    "Carles Aleñá",
+    "Carlos Ballestero",
+    "C. Benavídez",
+    "Selu Diallo",
+    "M. Díaz",
+    "Yusi",
+    "A. Giménez",
+    "N. Valentini",
+    "X. Olaiz",
+    "Miguel Rodríguez",
+    "Aitor Mañas",
+    "L. Cabrera",
+    "M. Dmitrović",
+    "Q. Hartman",
+    "Unai Núñez",
+    "Gorosabel",
+    "Pol Lozano",
+    "Jofre Carreras",
+    "Rafel Bauzà",
+    "Javi Puado",
+    "Makar Kotovshchikov",
+    "Marcos Fernández",
+    "Bryan Zaragoza"
+   ],
+   "equipos": {
+    "542": [
+     {
+      "n": "Sivera",
+      "pos": "G"
+     },
+     {
+      "n": "N. Tenaglia",
+      "pos": "D"
+     },
+     {
+      "n": "V. Koski",
+      "pos": "D"
+     },
+     {
+      "n": "Jonny",
+      "pos": "D"
+     },
+     {
+      "n": "A. Rebbach",
+      "pos": "D"
+     },
+     {
+      "n": "Angel Pérez",
+      "pos": "M"
+     },
+     {
+      "n": "Antonio Blanco",
+      "pos": "M"
+     },
+     {
+      "n": "Pablo Ibáñez",
+      "pos": "M"
+     },
+     {
+      "n": "Denis Suárez",
+      "pos": "M"
+     },
+     {
+      "n": "Toni Martínez",
+      "pos": "F"
+     },
+     {
+      "n": "L. Boyé",
+      "pos": "F"
+     }
+    ],
+    "540": [
+     {
+      "n": "Ángel Fortuño",
+      "pos": "G"
+     },
+     {
+      "n": "O. El Hilali",
+      "pos": "D"
+     },
+     {
+      "n": "C. Riedel",
+      "pos": "D"
+     },
+     {
+      "n": "V. Drkušić",
+      "pos": "D"
+     },
+     {
+      "n": "Alejandro Santiago Vargas",
+      "pos": "M"
+     },
+     {
+      "n": "Javier Hernandez",
+      "pos": "M"
+     },
+     {
+      "n": "Gabriel Moscardo",
+      "pos": "M"
+     },
+     {
+      "n": "Edu Expósito",
+      "pos": "M"
+     },
+     {
+      "n": "T. Dolan",
+      "pos": "M"
+     },
+     {
+      "n": "Pere Milla",
+      "pos": "F"
+     },
+     {
+      "n": "Roberto Fernández",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1563307": {
-   "hora": "2026-12-04T20:29:52.150322+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-04T20:40:14.111696+01:00",
+   "xi": [
+    "M. Cooper",
+    "H. Choudhury",
+    "J. Tanganga",
+    "L. Kitching",
+    "H. Burrows",
+    "B. Brereton",
+    "K. Phillips",
+    "O. Arblaster",
+    "S. McCallum",
+    "P. Bamford",
+    "J. Ayew",
+    "M. Hermansen",
+    "A. Engels",
+    "K. Mavropanos",
+    "Morato",
+    "O. Scarles",
+    "S. Magassa",
+    "T. Souček",
+    "M. Kanté",
+    "E. Austbö",
+    "Pablo",
+    "J. Piroe"
+   ],
+   "banquillo": [
+    "J. Baptiste",
+    "T. Campbell",
+    "T. Cannon",
+    "A. Davies",
+    "H. McGlinchey",
+    "M. McGuinness",
+    "R. Norrington-Davies",
+    "J. Riedewald",
+    "L. Sidibe",
+    "F. Herrick",
+    "M. Kilman",
+    "Ezra Mayers",
+    "D. Mukasa",
+    "L. Orford",
+    "M. Solomon",
+    "J. Veltman",
+    "A. Golambeckis",
+    "V. Castellanos"
+   ],
+   "equipos": {
+    "62": [
+     {
+      "n": "M. Cooper",
+      "pos": "G"
+     },
+     {
+      "n": "H. Choudhury",
+      "pos": "D"
+     },
+     {
+      "n": "J. Tanganga",
+      "pos": "D"
+     },
+     {
+      "n": "L. Kitching",
+      "pos": "D"
+     },
+     {
+      "n": "H. Burrows",
+      "pos": "D"
+     },
+     {
+      "n": "B. Brereton",
+      "pos": "M"
+     },
+     {
+      "n": "K. Phillips",
+      "pos": "M"
+     },
+     {
+      "n": "O. Arblaster",
+      "pos": "M"
+     },
+     {
+      "n": "S. McCallum",
+      "pos": "M"
+     },
+     {
+      "n": "P. Bamford",
+      "pos": "F"
+     },
+     {
+      "n": "J. Ayew",
+      "pos": "F"
+     }
+    ],
+    "48": [
+     {
+      "n": "M. Hermansen",
+      "pos": "G"
+     },
+     {
+      "n": "A. Engels",
+      "pos": "D"
+     },
+     {
+      "n": "K. Mavropanos",
+      "pos": "D"
+     },
+     {
+      "n": "Morato",
+      "pos": "D"
+     },
+     {
+      "n": "O. Scarles",
+      "pos": "D"
+     },
+     {
+      "n": "S. Magassa",
+      "pos": "M"
+     },
+     {
+      "n": "T. Souček",
+      "pos": "M"
+     },
+     {
+      "n": "M. Kanté",
+      "pos": "M"
+     },
+     {
+      "n": "E. Austbö",
+      "pos": "M"
+     },
+     {
+      "n": "Pablo",
+      "pos": "M"
+     },
+     {
+      "n": "J. Piroe",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1575562": {
-   "hora": "2026-12-04T20:29:52.150322+01:00",
+   "hora": "2026-12-04T20:40:14.111696+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
