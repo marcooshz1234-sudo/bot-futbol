@@ -22122,7 +22122,7 @@
     "cuotas": [
       2.35,
       1.75,
-      1.85,
+      1.9,
       1.12
     ],
     "ganadores_img": {
@@ -22163,7 +22163,8 @@
         }
       ],
       "lema": "¿NOS LA JUGAMOS?"
-    }
+    },
+    "cuotas_revisadas": "2026-12-04T23:05"
   },
   {
     "id": "2026-12-05-ganadores-premier",
