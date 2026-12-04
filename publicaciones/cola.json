@@ -4807,5 +4807,16 @@
     "rojo_de": "2026-12-04-pick-seguro-4",
     "requiere_ok": true,
     "sin_instagram": true
+  },
+  {
+    "id": "2026-12-04-verde-auto-2026-12-04-pick-seguro-5",
+    "fecha": "2026-12-04T23:12",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Sheffield Utd o empate\n\n📈 Cuota @1,57",
+    "foto": "publicaciones/media/2026-12-04-verde-auto-2026-12-04-pick-seguro-5.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-04-pick-seguro-5"
   }
 ]
