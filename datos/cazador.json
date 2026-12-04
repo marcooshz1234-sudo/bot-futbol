@@ -73,9 +73,76 @@
    "post": "2026-12-02-cuotaza-1648195-f6e283"
   }
  },
- "top": [],
+ "top": [
+  {
+   "local": "FC Andorra",
+   "visitante": "Oviedo",
+   "inicio": "2026-12-05T18:30",
+   "texto": "Más de 1,5 goles en la 2ª parte del FC Andorra–Oviedo",
+   "cuota": 2.1,
+   "justa": 2.1,
+   "ev": 0.0,
+   "fuente": "las otras casas",
+   "edad_h": 0.6
+  },
+  {
+   "local": "Tenerife",
+   "visitante": "Eldense",
+   "inicio": "2026-12-05T21:00",
+   "texto": "Eldense o empate",
+   "cuota": 1.8,
+   "justa": 1.8,
+   "ev": -0.002,
+   "fuente": "las otras casas",
+   "edad_h": 0.6
+  },
+  {
+   "local": "Hillerød",
+   "visitante": "HB Koge",
+   "inicio": "2026-12-05T13:00",
+   "texto": "HB Koge o empate",
+   "cuota": 1.5,
+   "justa": 1.51,
+   "ev": -0.01,
+   "fuente": "las otras casas",
+   "edad_h": 0.6
+  },
+  {
+   "local": "FC Andorra",
+   "visitante": "Oviedo",
+   "inicio": "2026-12-05T18:30",
+   "texto": "Ambos marcan en FC Andorra–Oviedo",
+   "cuota": 1.73,
+   "justa": 1.76,
+   "ev": -0.016,
+   "fuente": "las otras casas",
+   "edad_h": 0.6
+  },
+  {
+   "local": "Napoli",
+   "visitante": "Lecce",
+   "inicio": "2026-12-05T20:45",
+   "texto": "Ambos marcan en Napoli–Lecce",
+   "cuota": 1.95,
+   "justa": 1.98,
+   "ev": -0.017,
+   "fuente": "las otras casas",
+   "edad_h": 0.6
+  },
+  {
+   "local": "Tenerife",
+   "visitante": "Eldense",
+   "inicio": "2026-12-05T21:00",
+   "texto": "Ambos marcan en Tenerife–Eldense",
+   "cuota": 2.1,
+   "justa": 2.14,
+   "ev": -0.02,
+   "fuente": "las otras casas",
+   "edad_h": 0.6
+  }
+ ],
  "ultima": {
-  "hora": "2026-12-04T21:34",
+  "hora": "2026-12-04T21:55",
   "revisadas": 0,
   "mejor": null
  },
