@@ -10350,28 +10350,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/45015",
-   "fecha": "2026-11-17T21:26",
-   "texto": "✅✅✅✅✅✅✅✅✅✅✅✅",
-   "foto": true,
-   "visto": "2026-11-17T21:33",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_45015.jpg"
-  },
-  {
-   "id": "-1001299202120/45014",
-   "fecha": "2026-11-17T21:26",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-17T21:34"
-  },
-  {
-   "id": "-1001299202120/45016",
-   "fecha": "2026-11-17T21:27",
-   "texto": "¡ OTRA MÁS ! 🤑 QUE LOCURA EL CANAL\n\n🔥🔥 DISFRUTAR 👉 A POR MÁS \nINSI REGALA TODO GRATIS",
-   "foto": false,
-   "visto": "2026-11-17T21:33"
-  },
-  {
    "id": "-1001299202120/45018",
    "fecha": "2026-11-17T21:31",
    "texto": "",
@@ -11842,6 +11820,29 @@
    "texto": "VAMOS INSIDERS ⏺TENÉIS LINK PREMIUM \n🎅 Despedir el último mes del año a lo grande y reventar por la mitad las NAVIDADES !",
    "foto": false,
    "visto": "2026-12-04T13:49"
+  },
+  {
+   "id": "-1001299202120/45232",
+   "fecha": "2026-12-04T14:01",
+   "texto": "Había ganas ! Se cierra a las 16:00\nEstará cerrado hasta Enero 🤑",
+   "foto": false,
+   "visto": "2026-12-04T14:11"
+  },
+  {
+   "id": "-1001299202120/45231",
+   "fecha": "2026-12-04T14:01",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-04T14:11",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45231.jpg"
+  },
+  {
+   "id": "-1001299202120/45230",
+   "fecha": "2026-12-04T14:01",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-04T14:11",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45230.jpg"
   }
  ],
  "PABLO ANALISTA": [
@@ -26719,21 +26720,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11171",
-   "fecha": "2026-11-28T13:06",
-   "texto": "Buenos días familia☀️\n\nNoche muy buena en la NBA, marcamos 3/4 pronósticos en verde✅✅✅\n\nHoy tenemos bastante mercado, así que vamos a intentar seguir rompiéndola💪🏽\n\nVAMOS CON OTRO DÍA MÁS🔥",
-   "foto": false,
-   "visto": "2026-11-28T13:15"
-  },
-  {
-   "id": "-1002685171001/11173",
-   "fecha": "2026-11-28T13:07",
-   "texto": "✅✅✅",
-   "foto": true,
-   "visto": "2026-11-28T13:15",
-   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11173.jpg"
-  },
-  {
    "id": "-1002685171001/11172",
    "fecha": "2026-11-28T13:07",
    "texto": "✅✅✅",
@@ -28197,6 +28183,21 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-04T12:44"
+  },
+  {
+   "id": "-1002685171001/11382",
+   "fecha": "2026-12-04T14:06",
+   "texto": "BUENOS DÍAS FAMILIA☀️\n\nNOCHE FLOJITA EN LA NBA PARA LO QUE ESTAMOS ACOSTUMBRADOS\nSOLO PUDIMOS MARCAR EN VERDE UN PRONÓSTICO Y UNA COMBINADA✅\n\nVAMOS A POR EL DÍA DE HOY SEÑORES💪🏽",
+   "foto": false,
+   "visto": "2026-12-04T14:11"
+  },
+  {
+   "id": "-1002685171001/11383",
+   "fecha": "2026-12-04T14:09",
+   "texto": "COCINAMOS ALGO PARA ESE 50%AUMENTO?🤔🔥",
+   "foto": true,
+   "visto": "2026-12-04T14:11",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11383.jpg"
   }
  ]
 }
