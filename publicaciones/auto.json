@@ -23114,10 +23114,10 @@
       "1570473|Match Winner|Away"
     ],
     "cuotas": [
-      2.2,
+      1.91,
       5.0,
       1.67,
-      4.1
+      4.0
     ],
     "solo_en": [
       "threads"
@@ -23128,7 +23128,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-04T04:34"
   },
   {
     "id": "2026-12-04-loca-th-0700-x500",
