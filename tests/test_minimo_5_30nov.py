@@ -74,3 +74,11 @@ class RescateGrandes(unittest.TestCase):
         cuerpo_rachas = src.split("def pool_rachas(dia):")[1].split("\ndef ")[0]
         self.assertIn("liga_permitida", cuerpo_crudo)
         self.assertIn("liga_permitida", cuerpo_rachas)
+
+
+class RescateSinRaros(unittest.TestCase):
+    """04/12: Farul–FCSB (Liga I) salió del rescate dos veces y cayó al publicar por «partido raro»."""
+    def test_rescate_filtra_ligas_raras(self):
+        src = (Path(__file__).resolve().parent.parent / "combis_dia.py").read_text(encoding="utf-8")
+        cuerpo = src.split("def _rescate(")[1].split("\\ndef ")[0]
+        self.assertIn("liga_conocida(", cuerpo)

@@ -2128,6 +2128,13 @@ def num_es(x):
     return f"{x:.2f}".replace(".", ",")
 
 
+def _liga_de(fid):
+    try:
+        return json.loads((EXTRA / f"{fid}.json").read_text())["partido"]["league"]["id"]
+    except Exception:
+        return None
+
+
 def _rescate(pools, hora, ya, hechos, otras, lo, hi, dia):
     """30/11: nivel 3 para llegar al mínimo de 5 picks sueltos (ver RESCATE)."""
     from plantillas import choca
@@ -2150,6 +2157,9 @@ def _rescate(pools, hora, ya, hechos, otras, lo, hi, dia):
             if suelto_no(p) or p.get("estimada") or (dp is not None and dp < RESCATE["dato_min"]):
                 continue
             if _excluido(p) and not _solo_pick(p):
+                continue
+            # 04/12: los dos de Farul–FCSB (Liga I) salieron del rescate y al publicar cayeron por «partido raro»
+            if not liga_conocida((p.get("liga_id") or _liga_de(pid)), str(pid)):
                 continue
             if datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID) < hora + timedelta(hours=1):
                 continue
