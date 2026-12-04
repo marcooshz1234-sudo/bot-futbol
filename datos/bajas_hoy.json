@@ -18551,9 +18551,290 @@
   "1575562": [],
   "1576550": [],
   "1576554": [],
-  "1551391": []
+  "1551391": [],
+  "1563304": [
+   {
+    "equipo": 70,
+    "jugador": "A. Jones",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 70,
+    "jugador": "R. Pukstas",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 69,
+    "jugador": "C. Forsyth",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 69,
+    "jugador": "S. Langas",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 69,
+    "jugador": "H. Meister",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 69,
+    "jugador": "D. Murkin",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 69,
+    "jugador": "C. Taylor",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   }
+  ],
+  "1563300": [
+   {
+    "equipo": 56,
+    "jugador": "L. Eissat",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 56,
+    "jugador": "L. McNally",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 76,
+    "jugador": "C. Burgess",
+    "tipo": "Missing Fixture",
+    "motivo": "Achilles Tendon Injury"
+   },
+   {
+    "equipo": 76,
+    "jugador": "G. Franco",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 76,
+    "jugador": "J. Fulton",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 76,
+    "jugador": "M. K. Yeo",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   }
+  ],
+  "1563299": [
+   {
+    "equipo": 68,
+    "jugador": "E. Erhahon",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 68,
+    "jugador": "R. Hardie",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 68,
+    "jugador": "J. McAtee",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 68,
+    "jugador": "J. Nelson",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 68,
+    "jugador": "E. Toal",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 67,
+    "jugador": "R. Alebiosu",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 67,
+    "jugador": "T. Atcheson",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 67,
+    "jugador": "A. Forshaw",
+    "tipo": "Missing Fixture",
+    "motivo": "Hip Injury"
+   },
+   {
+    "equipo": 67,
+    "jugador": "M. Jorgensen",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 67,
+    "jugador": "S. McLoughlin",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 67,
+    "jugador": "L. Miller",
+    "tipo": "Missing Fixture",
+    "motivo": "Achilles Tendon Injury"
+   },
+   {
+    "equipo": 67,
+    "jugador": "B. Toth",
+    "tipo": "Missing Fixture",
+    "motivo": "Finger Injury"
+   }
+  ],
+  "1551394": [],
+  "1557500": [
+   {
+    "equipo": 49,
+    "jugador": "J. Gittens",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 49,
+    "jugador": "J. Hato",
+    "tipo": "Missing Fixture",
+    "motivo": "Back Injury"
+   },
+   {
+    "equipo": 49,
+    "jugador": "R. James",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 49,
+    "jugador": "Joao Pedro",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 49,
+    "jugador": "M. Lacroix",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 40,
+    "jugador": "C. Bradley",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 40,
+    "jugador": "H. Ekitike",
+    "tipo": "Missing Fixture",
+    "motivo": "Achilles Tendon Injury"
+   },
+   {
+    "equipo": 40,
+    "jugador": "C. Gakpo",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 40,
+    "jugador": "R. Gravenberch",
+    "tipo": "Missing Fixture",
+    "motivo": "Heel Injury"
+   },
+   {
+    "equipo": 40,
+    "jugador": "A. Nallo",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   }
+  ],
+  "1563309": [
+   {
+    "equipo": 38,
+    "jugador": "M. Antonio",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 38,
+    "jugador": "N. Chikovani",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 38,
+    "jugador": "K. Diatta",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 38,
+    "jugador": "M. Payero",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 38,
+    "jugador": "E. Bove",
+    "tipo": "Questionable",
+    "motivo": "Health Problems"
+   },
+   {
+    "equipo": 58,
+    "jugador": "T. Crama",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 58,
+    "jugador": "R. Leonard",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 58,
+    "jugador": "M. Luongo",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 58,
+    "jugador": "F. Marschall",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 58,
+    "jugador": "M. Servais",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   }
+  ]
  },
- "ultima": "2026-12-04T07:01:29.599650+01:00",
+ "ultima": "2026-12-04T07:34:26.959796+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
