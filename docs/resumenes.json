@@ -4547,9 +4547,9 @@
   },
   "2026-12-04": {
     "dia": "2026-12-04",
-    "total": 18,
+    "total": 19,
     "cuentas": {
-      "verde": 0,
+      "verde": 1,
       "rojo": 0,
       "pendiente": 18,
       "sin_datos": 0,
@@ -4650,7 +4650,7 @@
       {
         "id": "2026-12-04-pick-extra-espanyol-marca",
         "titulo": "El Espanyol marca",
-        "estado": "pendiente",
+        "estado": "verde",
         "cuota": 1.53
       },
       {
@@ -4664,13 +4664,19 @@
         "titulo": "💥🏆 GANA Y AMBOS MARCAN 💥🏆",
         "estado": "pendiente",
         "cuota": 35.74
+      },
+      {
+        "id": "2026-12-05-loca-th-noche-2200-lista-ambos",
+        "titulo": "⚽ AMBOS MARCAN MAÑANA ⚽",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
-      "verde": 4,
+      "verde": 6,
       "rojo": 0,
       "total": 42
     },
-    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x52,89 🤑 · 52,89 · pendiente\n⏳ 🤑 LA DE x47,37 🤑 · 47,37 · pendiente\n⏳ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55 · pendiente\n⏳ 💰🚀 COMBI x64,00 💰🚀 · 64,00 · pendiente\n⏳ 🤑💸 COMBI x325 🤑💸 · pendiente\n⏳ 🤑 LA MILLONARIA x1.058 🤑 · 1,06 · pendiente\n⏳ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15 · pendiente\n⏳ 🧨 COMBI x385 🧨 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ SC Paderborn 07: más de 8,5 remates · 1,73 · pendiente\n⏳ Ferran Torres: 3+ remates · 1,53 · pendiente\n⏳ Sheffield Utd o empate · 1,57 · pendiente\n⏳ Hoy hay partidazo: Toulouse 🆚 Paris Saint Germain 🇫🇷⭐ · pendiente\n⏳ Uno bueno antes de que empiece 🔥 · 1,40 · pendiente\n⏳ El Espanyol marca · 1,53 · pendiente\n⏳ 🧨 COMBI POR 25,27 🧨 · 25,27 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 35,74 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 18 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 1 DE 1 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x52,89 🤑 · 52,89 · pendiente\n⏳ 🤑 LA DE x47,37 🤑 · 47,37 · pendiente\n⏳ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55 · pendiente\n⏳ 💰🚀 COMBI x64,00 💰🚀 · 64,00 · pendiente\n⏳ 🤑💸 COMBI x325 🤑💸 · pendiente\n⏳ 🤑 LA MILLONARIA x1.058 🤑 · 1,06 · pendiente\n⏳ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15 · pendiente\n⏳ 🧨 COMBI x385 🧨 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ SC Paderborn 07: más de 8,5 remates · 1,73 · pendiente\n⏳ Ferran Torres: 3+ remates · 1,53 · pendiente\n⏳ Sheffield Utd o empate · 1,57 · pendiente\n⏳ Hoy hay partidazo: Toulouse 🆚 Paris Saint Germain 🇫🇷⭐ · pendiente\n⏳ Uno bueno antes de que empiece 🔥 · 1,40 · pendiente\n✅ El Espanyol marca · 1,53\n⏳ 🧨 COMBI POR 25,27 🧨 · 25,27 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 35,74 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 18 sin resolver"
   }
 }
