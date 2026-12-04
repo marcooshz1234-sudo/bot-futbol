@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-04",
- "generado": "2026-12-04T13:03+01:00",
+ "generado": "2026-12-04T13:34+01:00",
  "rango": [
   "2026-12-04",
   "2026-12-07"
@@ -1893,40 +1893,6 @@
     }
    ],
    "cuota": 2.02
-  },
-  {
-   "equipo": "Paris Saint Germain",
-   "liga": "Ligue 1",
-   "partido": "Toulouse–Paris Saint Germain",
-   "hora": "2026-12-04T20:45",
-   "logo": "https://media.api-sports.io/football/teams/85.png",
-   "patas": [
-    {
-     "sel": "1552844|Away Player Shots|Ferran Torres - 3",
-     "texto": "Ferran Torres: 3+ remates",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,59 por 90' (1-3-4-3-4-3)",
-     "nota": 0.9060000000000001,
-     "equipo": "Paris Saint Germain",
-     "lado": "V",
-     "partido": "Toulouse–Paris Saint Germain",
-     "hora": "2026-12-04T20:45"
-    },
-    {
-     "sel": "1552844|Player Fouls Committed|Joao Neves - 1",
-     "texto": "Joao Neves: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,79 por 90' (1-3-0-1-3-2)",
-     "nota": 0.84,
-     "equipo": "Paris Saint Germain",
-     "lado": "V",
-     "partido": "Toulouse–Paris Saint Germain",
-     "hora": "2026-12-04T20:45"
-    }
-   ],
-   "cuota": 2.14
   },
   {
    "equipo": "Strasbourg",
