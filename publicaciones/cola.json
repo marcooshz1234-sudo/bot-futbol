@@ -4588,5 +4588,20 @@
       "threads": "17897658897617670",
       "instagram": "18101563886110852"
     }
+  },
+  {
+    "id": "2026-12-04-pick-tip-1",
+    "fecha": "2026-12-04T13:42",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n\n🍀 Crear apuesta: gana Galatasaray + más de 1.5 goles @1,50\n\n⚽ Galatasaray – Rizespor · hoy 18:00\n\n👨‍💻 Galatasaray llega con cinco victorias seguidas y juega en casa\n👨‍💻 Rizespor es irregular a domicilio y en su casa el Galatasaray suele ver portería con facilidad\n👨‍💻 Cuota baja pero muy probable: el favorito claro en su estadio",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   }
 ]

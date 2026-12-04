@@ -7311,5 +7311,81 @@
    1,
    1
   ]
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/101651",
+  "dia": "2026-12-04",
+  "hora": "18:00",
+  "local": "Galatasaray",
+  "visitante": "Rizespor",
+  "texto": "Crear apuesta: gana Galatasaray + más de 1.5 goles",
+  "mercado": "Crear apuesta",
+  "opcion": "Galatasaray gana + Más de 1.5 goles",
+  "cuota": 1.5,
+  "stake": null,
+  "argumento": [
+   "Galatasaray llega con cinco victorias seguidas y juega en casa",
+   "Rizespor es irregular a domicilio y en su casa el Galatasaray suele ver portería con facilidad",
+   "Cuota baja pero muy probable: el favorito claro en su estadio"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TipsPro🤙",
+  "fuente": "-1001262785423/10296",
+  "dia": "2026-12-04",
+  "hora": "20:30",
+  "local": "Bayern Munich",
+  "visitante": "Paderborn",
+  "texto": "Gana el Bayern (combinada a 1.53)",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.14,
+  "stake": null,
+  "combinada": "-1001262785423/10296",
+  "argumento": [
+   "Diferencia enorme de nivel entre el líder y un recién llegado",
+   "El Bayern en casa rara vez pierde puntos ante rivales de abajo"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TipsPro🤙",
+  "fuente": "-1001262785423/10296",
+  "dia": "2026-12-04",
+  "hora": "20:45",
+  "local": "Bologna",
+  "visitante": "Roma",
+  "texto": "Gol en la 1ª parte (combinada a 1.53)",
+  "mercado": "Goals Over/Under First Half",
+  "opcion": "Over 0.5",
+  "cuota": 1.34,
+  "stake": null,
+  "combinada": "-1001262785423/10296",
+  "argumento": [
+   "Dos equipos que buscan el partido desde el inicio",
+   "Con un solo gol antes del descanso basta"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5322",
+  "dia": "2026-12-04",
+  "hora": "21:00",
+  "local": "Alaves",
+  "visitante": "Espanyol",
+  "texto": "Crear apuesta 8.00 (aumento 50%): ambos marcan, Roberto Fernández 2+ remates, Ángel Pérez 2+ remates, Alejandro Santiago 1+ falta, Leandro Cabrera 1+ falta",
+  "mercado": "Crear apuesta",
+  "opcion": "Ambos marcan + props jugadores (remates y faltas)",
+  "cuota": 8.0,
+  "stake": null,
+  "argumento": [
+   "El Alavés encaja en casa con mucha frecuencia y el Espanyol ha marcado en todas sus salidas",
+   "Roberto Fernández es el que más dispara del Espanyol y suele llegar a dos remates",
+   "Los defensas elegidos se cruzan con extremos que provocan faltas a menudo"
+  ],
+  "argumento_propio": true
  }
 ]
