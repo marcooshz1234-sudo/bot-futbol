@@ -23143,7 +23143,7 @@
       "1570473|Corners 1x2|Away"
     ],
     "cuotas": [
-      5.0,
+      5.5,
       2.5,
       4.75,
       5.5,
@@ -23158,6 +23158,7 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-04T05:31"
   }
 ]
