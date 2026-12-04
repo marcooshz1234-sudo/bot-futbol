@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-04",
- "generado": "2026-12-04T12:00+01:00",
+ "generado": "2026-12-04T12:30+01:00",
  "rango": [
   "2026-12-04",
   "2026-12-07"
@@ -1666,39 +1666,6 @@
     }
    ],
    "cuota": 2.02
-  },
-  {
-   "equipo": "SC Paderborn 07",
-   "liga": "Bundesliga",
-   "partido": "Bayern München–SC Paderborn 07",
-   "hora": "2026-12-04T20:30",
-   "logo": "https://media.api-sports.io/football/teams/185.png",
-   "patas": [
-    {
-     "sel": "1575239|Player Fouls Committed|Marvin Pieringer - 2",
-     "texto": "Marvin Pieringer: comete 2+ faltas",
-     "cuota": 1.53,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 3,26 por 90' (3-3-2-4)",
-     "nota": 1.0472,
-     "equipo": "SC Paderborn 07",
-     "lado": "V",
-     "partido": "Bayern München–SC Paderborn 07",
-     "hora": "2026-12-04T20:30"
-    },
-    {
-     "sel": "1575239|Away Player Shots Total|Over 8.5",
-     "texto": "SC Paderborn 07: más de 8,5 remates",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "ha superado la línea en 7 de sus últimos 8 (24-11-16-17-13-11-8-24)",
-     "nota": 0.9460000000000001,
-     "lado": "V",
-     "partido": "Bayern München–SC Paderborn 07",
-     "hora": "2026-12-04T20:30"
-    }
-   ],
-   "cuota": 2.65
   },
   {
    "equipo": "1899 Hoffenheim",
