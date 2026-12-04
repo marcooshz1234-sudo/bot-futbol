@@ -4547,14 +4547,14 @@
   },
   "2026-12-04": {
     "dia": "2026-12-04",
-    "total": 11,
+    "total": 12,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 11,
+      "pendiente": 12,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 11
+      "sin_resolver": 12
     },
     "combis": [
       {
@@ -4622,13 +4622,19 @@
         "titulo": "SC Paderborn 07: más de 8,5 remates",
         "estado": "pendiente",
         "cuota": 1.73
+      },
+      {
+        "id": "2026-12-04-pick-seguro-4",
+        "titulo": "Ferran Torres: 3+ remates",
+        "estado": "pendiente",
+        "cuota": 1.53
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 35
+      "total": 36
     },
-    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x52,89 🤑 · 52,89 · pendiente\n⏳ 🤑 LA DE x47,37 🤑 · 47,37 · pendiente\n⏳ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55 · pendiente\n⏳ 💰🚀 COMBI x64,00 💰🚀 · 64,00 · pendiente\n⏳ 🤑💸 COMBI x325 🤑💸 · pendiente\n⏳ 🤑 LA MILLONARIA x1.058 🤑 · 1,06 · pendiente\n⏳ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15 · pendiente\n⏳ 🧨 COMBI x385 🧨 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ SC Paderborn 07: más de 8,5 remates · 1,73 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 11 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x52,89 🤑 · 52,89 · pendiente\n⏳ 🤑 LA DE x47,37 🤑 · 47,37 · pendiente\n⏳ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55 · pendiente\n⏳ 💰🚀 COMBI x64,00 💰🚀 · 64,00 · pendiente\n⏳ 🤑💸 COMBI x325 🤑💸 · pendiente\n⏳ 🤑 LA MILLONARIA x1.058 🤑 · 1,06 · pendiente\n⏳ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15 · pendiente\n⏳ 🧨 COMBI x385 🧨 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ SC Paderborn 07: más de 8,5 remates · 1,73 · pendiente\n⏳ Ferran Torres: 3+ remates · 1,53 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 12 sin resolver"
   }
 }
