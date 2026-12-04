@@ -20197,6 +20197,12 @@
    },
    {
     "equipo": 51,
+    "jugador": "L. Dunk",
+    "tipo": "Missing Fixture",
+    "motivo": "Hip Injury"
+   },
+   {
+    "equipo": 51,
     "jugador": "E. Ferguson",
     "tipo": "Missing Fixture",
     "motivo": "Ankle Injury"
@@ -20215,6 +20221,12 @@
    },
    {
     "equipo": 51,
+    "jugador": "S. Tzimas",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 51,
     "jugador": "M. Yalcouye",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
@@ -20224,24 +20236,6 @@
     "jugador": "Z. Yohanna",
     "tipo": "Missing Fixture",
     "motivo": "Injury"
-   },
-   {
-    "equipo": 51,
-    "jugador": "L. Dunk",
-    "tipo": "Questionable",
-    "motivo": "Hip Injury"
-   },
-   {
-    "equipo": 51,
-    "jugador": "S. Tzimas",
-    "tipo": "Questionable",
-    "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 51,
-    "jugador": "M. Wieffer",
-    "tipo": "Questionable",
-    "motivo": "Ankle Injury"
    }
   ],
   "1575561": [],
@@ -20523,12 +20517,6 @@
    },
    {
     "equipo": 91,
-    "jugador": "P. Kohn",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 91,
     "jugador": "S. Idumbo",
     "tipo": "Questionable",
     "motivo": "Groin Injury"
@@ -20785,7 +20773,7 @@
   ],
   "1575555": []
  },
- "ultima": "2026-12-04T19:15:11.844466+01:00",
+ "ultima": "2026-12-04T19:48:58.594064+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
