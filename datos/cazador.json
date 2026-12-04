@@ -73,9 +73,21 @@
    "post": "2026-12-02-cuotaza-1648195-f6e283"
   }
  },
- "top": [],
+ "top": [
+  {
+   "local": "Toulouse",
+   "visitante": "Paris Saint Germain",
+   "inicio": "2026-12-04T20:45",
+   "texto": "Paris Saint Germain marca 3 o más",
+   "cuota": 2.2,
+   "justa": 2.2,
+   "ev": 0.001,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  }
+ ],
  "ultima": {
-  "hora": "2026-12-04T08:19",
+  "hora": "2026-12-04T08:49",
   "revisadas": 0,
   "mejor": null
  },
