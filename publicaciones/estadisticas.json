@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 05:54",
+ "actualizado": "2026-12-04 06:05",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4457,
-   "hoy": 7,
+   "seguidores": 4456,
+   "hoy": 6,
    "serie": [
     4319,
     4353,
@@ -24,7 +24,7 @@
     4440,
     4448,
     4450,
-    4457
+    4456
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5093,
- "total_hoy": 8,
+ "total": 5092,
+ "total_hoy": 7,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "06:00",
+  "hora": "07:00",
   "dia": "2026-12-04",
-  "titulo": "La centenaria x79,15"
+  "titulo": "Combi x385"
  },
  "ayer": null,
  "escalera": {
@@ -321,7 +321,7 @@
   },
   "2026-12-04": {
    "instagram": 59,
-   "threads": 4457,
+   "threads": 4456,
    "facebook": 1,
    "telegram": 576
   }
