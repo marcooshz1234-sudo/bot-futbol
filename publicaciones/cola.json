@@ -4795,5 +4795,17 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-04-rojo-auto-2026-12-04-pick-seguro-4",
+    "fecha": "2026-12-04T22:54",
+    "texto": "Hoy no ha podido ser ❌\n\n❌ Ferran Torres: 3+ tiros (Toulouse – Paris Saint Germain 0–2)\n\nAquí se marcan también los fallos. Mañana volvemos con todo 💪",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "rojo",
+    "rojo_de": "2026-12-04-pick-seguro-4",
+    "requiere_ok": true,
+    "sin_instagram": true
   }
 ]
