@@ -17811,13 +17811,6 @@
  ],
  "ENZO TIPSTER🇦🇷": [
   {
-   "id": "-1002819019921/6860",
-   "fecha": "2026-11-24T06:29",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-24T06:39"
-  },
-  {
    "id": "-1002819019921/6861",
    "fecha": "2026-11-24T06:30",
    "texto": "🏆CHAMPIONS LEAGUE 🏆",
@@ -19299,6 +19292,14 @@
    "texto": "ÚLTIMOS MINUTOS….",
    "foto": false,
    "visto": "2026-12-04T01:43"
+  },
+  {
+   "id": "-1002819019921/7068",
+   "fecha": "2026-12-04T02:13",
+   "texto": "🔒 PLAZAS CERRADAS \n🍀 Resultados al finalizar.",
+   "foto": true,
+   "visto": "2026-12-04T02:14",
+   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7068.jpg"
   }
  ],
  "Rayan Stakes Daily": [
