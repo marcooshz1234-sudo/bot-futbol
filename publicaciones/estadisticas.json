@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 23:26",
+ "actualizado": "2026-12-04 23:37",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 571,
-   "hoy": -4,
+   "seguidores": 573,
+   "hoy": -2,
    "serie": [
     556,
     562,
@@ -50,17 +50,17 @@
     574,
     571,
     575,
-    571
+    573
    ]
   }
  },
- "total": 5089,
- "total_hoy": 4,
+ "total": 5091,
+ "total_hoy": 6,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "23:30",
-  "dia": "2026-12-04",
-  "titulo": "Combi brentford – manchester city"
+  "hora": "00:00",
+  "dia": "2026-12-05",
+  "titulo": "Laliga - ganadores"
  },
  "ayer": {
   "aciertos": 5,
@@ -326,17 +326,17 @@
    "instagram": 59,
    "threads": 4458,
    "facebook": 1,
-   "telegram": 571
+   "telegram": 573
   }
  },
  "tipos_instagram": {
-  "Combi loca (reel)": {
-   "posts": 6,
+  "Otros (reel)": {
+   "posts": 39,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Otros (reel)": {
-   "posts": 38,
+  "Combi loca (reel)": {
+   "posts": 6,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -346,7 +346,7 @@
    "comentarios_media": 0.0
   },
   "Combi de partido (reel)": {
-   "posts": 6,
+   "posts": 5,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },

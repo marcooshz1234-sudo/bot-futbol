@@ -18721,12 +18721,6 @@
    },
    {
     "equipo": 67,
-    "jugador": "S. McLoughlin",
-    "tipo": "Missing Fixture",
-    "motivo": "Red Card"
-   },
-   {
-    "equipo": 67,
     "jugador": "L. Miller",
     "tipo": "Missing Fixture",
     "motivo": "Achilles Tendon Injury"
@@ -18742,9 +18736,9 @@
   "1557500": [
    {
     "equipo": 49,
-    "jugador": "J. Gittens",
+    "jugador": "A. Anselmino",
     "tipo": "Missing Fixture",
-    "motivo": "Ankle Injury"
+    "motivo": "Injury"
    },
    {
     "equipo": 49,
@@ -19000,18 +18994,6 @@
   ],
   "1575242": [
    {
-    "equipo": 160,
-    "jugador": "D. Scherhant",
-    "tipo": "Missing Fixture",
-    "motivo": "Toe Injury"
-   },
-   {
-    "equipo": 167,
-    "jugador": "W. Burger",
-    "tipo": "Missing Fixture",
-    "motivo": "Rib Injury"
-   },
-   {
     "equipo": 167,
     "jugador": "N. De Cat",
     "tipo": "Missing Fixture",
@@ -19046,6 +19028,12 @@
     "jugador": "M. Rots",
     "tipo": "Missing Fixture",
     "motivo": "Red Card"
+   },
+   {
+    "equipo": 167,
+    "jugador": "W. Burger",
+    "tipo": "Questionable",
+    "motivo": "Rib Injury"
    }
   ],
   "1575244": [
@@ -20075,6 +20063,12 @@
   "1575243": [
    {
     "equipo": 169,
+    "jugador": "O. Hojlund",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 169,
     "jugador": "J. Ngankam",
     "tipo": "Missing Fixture",
     "motivo": "Groin Injury"
@@ -20087,9 +20081,9 @@
    },
    {
     "equipo": 169,
-    "jugador": "O. Hojlund",
+    "jugador": "R. Koch",
     "tipo": "Questionable",
-    "motivo": "Knee Injury"
+    "motivo": "Injury"
    },
    {
     "equipo": 162,
@@ -20164,12 +20158,6 @@
     "jugador": "N. Savona",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 65,
-    "jugador": "N. Milenkovic",
-    "tipo": "Questionable",
-    "motivo": "Illness"
    },
    {
     "equipo": 51,
@@ -20507,7 +20495,7 @@
     "equipo": 77,
     "jugador": "J. Lefort",
     "tipo": "Questionable",
-    "motivo": "Muscle Injury"
+    "motivo": "Groin Injury"
    }
   ],
   "1550225": [
@@ -20743,7 +20731,7 @@
   ],
   "1575555": []
  },
- "ultima": "2026-12-04T23:05:12.668134+01:00",
+ "ultima": "2026-12-04T23:37:02.774642+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

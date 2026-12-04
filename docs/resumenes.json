@@ -4547,14 +4547,14 @@
   },
   "2026-12-04": {
     "dia": "2026-12-04",
-    "total": 20,
+    "total": 21,
     "cuentas": {
       "verde": 3,
       "rojo": 13,
-      "pendiente": 4,
+      "pendiente": 5,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 4
+      "sin_resolver": 5
     },
     "combis": [
       {
@@ -4676,13 +4676,19 @@
         "titulo": "⚔️ EL DUELO DE TIROS ⚔️",
         "estado": "pendiente",
         "cuota": 2.29
+      },
+      {
+        "id": "2026-12-05-loca-th-noche-2330-escudos",
+        "titulo": "🚨 COMBI BRENTFORD – MANCHESTER CITY 🚨",
+        "estado": "pendiente",
+        "cuota": 10.57
       }
     ],
     "picks": {
-      "verde": 17,
-      "rojo": 21,
+      "verde": 20,
+      "rojo": 22,
       "total": 42
     },
-    "texto": "📊 BALANCE DEL VIERNES: 3 DE 16 EN VERDE 📊\n\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 🤑 LA CENTENARIA x52,89 🤑 · 52,89\n❌ 🤑 LA DE x47,37 🤑 · 47,37\n❌ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55\n❌ 💰🚀 COMBI x64,00 💰🚀 · 64,00\n❌ 🤑💸 COMBI x325 🤑💸\n❌ 🤑 LA MILLONARIA x1.058 🤑 · 1,06\n❌ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15\n❌ 🧨 COMBI x385 🧨\n❌ 🪜 Reto escalera · Día 1/7\n✅ SC Paderborn 07: más de 8,5 remates · 1,73\n❌ Ferran Torres: 3+ remates · 1,53\n✅ Sheffield Utd o empate · 1,57\n❌ Hoy hay partidazo: Toulouse 🆚 Paris Saint Germain 🇫🇷⭐\n❌ Uno bueno antes de que empiece 🔥 · 1,40\n✅ El Espanyol marca · 1,53\n⏳ 🧨 COMBI POR 25,27 🧨 · 25,27 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 35,74 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,29 · pendiente\n\n✅ 3 acertadas · ❌ 13 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 3 DE 16 EN VERDE 📊\n\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 🤑 LA CENTENARIA x52,89 🤑 · 52,89\n❌ 🤑 LA DE x47,37 🤑 · 47,37\n❌ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55\n❌ 💰🚀 COMBI x64,00 💰🚀 · 64,00\n❌ 🤑💸 COMBI x325 🤑💸\n❌ 🤑 LA MILLONARIA x1.058 🤑 · 1,06\n❌ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15\n❌ 🧨 COMBI x385 🧨\n❌ 🪜 Reto escalera · Día 1/7\n✅ SC Paderborn 07: más de 8,5 remates · 1,73\n❌ Ferran Torres: 3+ remates · 1,53\n✅ Sheffield Utd o empate · 1,57\n❌ Hoy hay partidazo: Toulouse 🆚 Paris Saint Germain 🇫🇷⭐\n❌ Uno bueno antes de que empiece 🔥 · 1,40\n✅ El Espanyol marca · 1,53\n⏳ 🧨 COMBI POR 25,27 🧨 · 25,27 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 35,74 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,29 · pendiente\n⏳ 🚨 COMBI BRENTFORD – MANCHESTER CITY 🚨 · 10,57 · pendiente\n\n✅ 3 acertadas · ❌ 13 falladas · ⏳ 5 sin resolver"
   }
 }
