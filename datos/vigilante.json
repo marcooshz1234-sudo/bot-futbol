@@ -102,7 +102,8 @@
   "cuotamov-2026-12-04-loca-th-0400-x500-1575239|Away Corners Over/Under|Over 2.5": "2026-12-04T02:40",
   "regla-escudos-2026-12-05-combi-partido-1575241": "2026-12-04T03:00",
   "regla-escudos-2026-12-05-combi-partido-1557503": "2026-12-04T03:34",
-  "cuotamov-2026-12-04-loca-th-0600-x100-1575239|Away Corners Over/Under|Over 2.5": "2026-12-04T04:44"
+  "cuotamov-2026-12-04-loca-th-0600-x100-1575239|Away Corners Over/Under|Over 2.5": "2026-12-04T04:44",
+  "prensa-1575559-9fe77e7a": "2026-12-04T08:09"
  },
  "abiertos": [
   {
@@ -118,12 +119,12 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (pick-seguro-6, loca-th-noche-2300-x100, loca-th-0030-x100)"
   },
   {
-   "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
+   "clave": "repe-2026-12-04-1575562|Total - Away|Over 0.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2330-x50)"
   },
   {
-   "clave": "repe-2026-12-04-1570473|Double Chance|Draw/Away",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0300-x50)"
+   "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
   },
   {
    "clave": "repe-2026-12-04-1575239|Total - Away|Over 0.5",
@@ -134,20 +135,24 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
   },
   {
-   "clave": "repe-2026-12-04-1552844|Anytime Goal Scorer|Senny Mayulu",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2300-x100)"
-  },
-  {
-   "clave": "repe-2026-12-04-1575562|Total - Away|Over 0.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2330-x50)"
-  },
-  {
    "clave": "repe-2026-12-04-1550218|Home Player Shots|Jens Odgaard - 2",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
   },
   {
+   "clave": "repe-2026-12-04-1552844|Anytime Goal Scorer|Senny Mayulu",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2300-x100)"
+  },
+  {
+   "clave": "repe-2026-12-04-1570473|Double Chance|Draw/Away",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0300-x50)"
+  },
+  {
    "clave": "repe-2026-12-04-1552844|Home Player Shots|Casper Tengstedt - 3",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-duelo, loca-th-noche-2330-x50, loca-th-0030-x100)"
+  },
+  {
+   "clave": "repe-2026-12-04-1575562|Both Teams Score|Yes",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2300-x100, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-04-1570473|Total - Away|Over 0.5",
@@ -158,20 +163,16 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2230-x500, loca-th-0200-reto)"
   },
   {
-   "clave": "repe-2026-12-04-1575562|Both Teams Score|Yes",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2300-x100, loca-th-0030-x100)"
-  },
-  {
    "clave": "repe-2026-12-04-1550218|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0030-x100)"
   },
   {
-   "clave": "repe-2026-12-04-1550218|To Win Either Half|Home",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0200-reto)"
-  },
-  {
    "clave": "repe-2026-12-04-1575562|Away Corners Over/Under|Over 2.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0100-x50, loca-th-0300-x50)"
+  },
+  {
+   "clave": "repe-2026-12-04-1550218|To Win Either Half|Home",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0200-reto)"
   },
   {
    "clave": "repe-2026-12-04-1570473|Both Teams Score|Yes",
@@ -190,12 +191,16 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0100-x50, loca-th-0300-x50, loca-th-0600-x100)"
   },
   {
+   "clave": "repe-2026-12-04-1575239|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0200-reto, loca-th-0400-x500, loca-th-0600-x100)"
+  },
+  {
    "clave": "repe-2026-12-04-1552844|Home Corners Over/Under|Over 3.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0200-reto, loca-th-0400-x500, loca-th-0500-x1000)"
   },
   {
-   "clave": "repe-2026-12-04-1575239|Away Corners Over/Under|Over 2.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0200-reto, loca-th-0400-x500, loca-th-0600-x100)"
+   "clave": "prensa-1575559-9fe77e7a",
+   "t": "📰 Nacional–Benfica: «Dimayor confirmó los primeros sancionados por lo ocurrido entre Atlético Nacional y Santa Fe» (Colombia.com) · tenemos 1 post(s) de este partido: combi-500"
   },
   {
    "clave": "regla-escudos-2026-12-05-combi-partido-1575241",
@@ -210,8 +215,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-04T07:57",
+ "revisado": "2026-12-04T08:09",
  "historial": [
+  {
+   "hora": "2026-12-04T08:09",
+   "t": "📰 Nacional–Benfica: «Dimayor confirmó los primeros sancionados por lo ocurrido entre Atlético Nacional y Santa Fe» (Colombia.com) · tenemos 1 post(s) de este partido: combi-500",
+   "k": "prensa-1575559-9fe77e7a"
+  },
   {
    "hora": "2026-12-04T04:44",
    "t": "📉 Bayern München–SC Paderborn 07 Over 2.5: la cuota ha pasado de 1.91 a 2.20 (+15%) desde que se hizo «🤑💸 LA CENTENARIA x79,15 🤑💸» (06:00). Suele haber una noticia detrás",
@@ -506,11 +516,6 @@
    "hora": "2026-12-02T08:16",
    "t": "📰 Liverpool–Sunderland: «EKITIKE INJURY CONFUSION! + VAN DIJK WANTS TO STAY! Liverpool FC Latest Transfer News» (OneFootball) · tenemos 3 post(s) de este partido: loca-th-1100-x100, loca-th-1130-hora, combi-tres",
    "k": "prensa-1557493-62123444"
-  },
-  {
-   "hora": "2026-12-02T06:02",
-   "t": "🔧 El paso «imagenes» del bot ha fallado 3 veces en la última hora",
-   "k": "bucle-imagenes-2026120206"
   }
  ]
 }
