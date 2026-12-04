@@ -8431,5 +8431,109 @@
     1.0
    ]
   ]
+ },
+ {
+  "id": "2026-12-05-loca-th-noche-2230-duelo",
+  "fecha": "2026-12-04T22:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575244|Home Player Shots|Anton Kade - 3",
+   "1575244|Away Player Shots|Said El Mala - 3"
+  ],
+  "cuotas": [
+   1.5,
+   1.5
+  ],
+  "real": 2.29,
+  "multiplicando": 2.25,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-05-loca-th-noche-2330-escudos",
+  "fecha": "2026-12-04T23:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557499|Player Fouls Committed|Enzo Fernandez - 1",
+   "1557499|Player Fouls Committed|Abduqodir Khusanov - 1",
+   "1557499|Home Player Shots|Dango Ouattara - 2",
+   "1557499|Goals Over/Under - Second Half|Over 1.5",
+   "1557499|Double Chance|Home/Draw",
+   "1557499|Anytime Goal Scorer|Erling Haaland"
+  ],
+  "cuotas": [
+   1.44,
+   1.57,
+   1.5,
+   1.73,
+   1.8,
+   1.8
+  ],
+  "real": 10.57,
+  "multiplicando": 19.008,
+  "aj": 1.0774343229668732,
+  "parejas": [
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "goleador+goles/partido",
+    0.88
+   ],
+   [
+    "goleador+resultado/partido",
+    0.9
+   ]
+  ]
  }
 ]
