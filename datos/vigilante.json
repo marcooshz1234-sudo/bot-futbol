@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-04",
  "vistos": {
-  "repe-2026-12-02-1570561|Home Player Shots|Goncalo Guedes - 2": "2026-12-01T20:05",
   "prensa-1557495-6c384e98": "2026-12-01T21:17",
   "bucle-imagenes-2026120121": "2026-12-01T21:17",
   "prensa-1557493-b5f1a557": "2026-12-01T22:08",
@@ -114,12 +113,13 @@
   "prensa-1550218-DMalen": "2026-12-04T15:43",
   "prensa-1575559-b7fa4466": "2026-12-04T16:46",
   "bucle-lector_canales-2026120417": "2026-12-04T17:48",
-  "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3": "2026-12-04T20:00"
+  "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3": "2026-12-04T20:00",
+  "cuotamov-2026-12-05-loca-th-noche-2100-x100-1575243|Player Fouls Committed|Robin Koch - 1": "2026-12-04T20:12"
  },
  "abiertos": [
   {
-   "clave": "repe-2026-12-04-1550218|Both Teams Score|Yes",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
+   "clave": "cuotamov-2026-12-05-loca-th-noche-2100-x100-1575243|Player Fouls Committed|Robin Koch - 1",
+   "t": "📉 Eintracht Frankfurt–Werder Bremen Robin Koch - 1: la cuota ha pasado de 1.44 a 1.80 (+25%) desde que se hizo «🧨 COMBI POR 25,27 🧨» (21:00). Suele haber una noticia detrás"
   },
   {
    "clave": "repe-2026-12-04-1575239|Total - Away|Over 0.5",
@@ -130,52 +130,56 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0300-x50)"
   },
   {
-   "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
-  },
-  {
-   "clave": "repe-2026-12-04-1575562|Total - Away|Over 0.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2330-x50)"
-  },
-  {
    "clave": "repe-2026-12-04-1550218|Home Player Shots|Jens Odgaard - 2",
    "t": "🔁 04/12: el mismo pronóstico en 4 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100, estrella-1550218)"
+  },
+  {
+   "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
   },
   {
    "clave": "repe-2026-12-04-1552844|Anytime Goal Scorer|Senny Mayulu",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2300-x100)"
   },
   {
-   "clave": "repe-2026-12-04-1552844|Home Player Shots|Casper Tengstedt - 3",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-duelo, loca-th-noche-2330-x50, loca-th-0030-x100)"
+   "clave": "repe-2026-12-04-1575562|Total - Away|Over 0.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2330-x50)"
   },
   {
-   "clave": "repe-2026-12-04-1570473|Total - Away|Over 0.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2330-x50, loca-th-0100-x50)"
+   "clave": "repe-2026-12-04-1550218|Both Teams Score|Yes",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
+  },
+  {
+   "clave": "repe-2026-12-04-1552844|Home Player Shots|Casper Tengstedt - 3",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-duelo, loca-th-noche-2330-x50, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-04-1570473|To Win Either Half|Away",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2230-x500, loca-th-0200-reto)"
   },
   {
-   "clave": "repe-2026-12-04-1575562|Both Teams Score|Yes",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2300-x100, loca-th-0030-x100)"
+   "clave": "repe-2026-12-04-1570473|Total - Away|Over 0.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2330-x50, loca-th-0100-x50)"
   },
   {
-   "clave": "repe-2026-12-04-1575562|Away Corners Over/Under|Over 2.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0100-x50, loca-th-0300-x50)"
+   "clave": "repe-2026-12-04-1575562|Both Teams Score|Yes",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2300-x100, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-04-1570473|Both Teams Score|Yes",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0030-x100, loca-th-0400-x500)"
   },
   {
-   "clave": "repe-2026-12-04-1550218|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0030-x100)"
-  },
-  {
    "clave": "repe-2026-12-04-1550218|To Win Either Half|Home",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0200-reto)"
+  },
+  {
+   "clave": "repe-2026-12-04-1575562|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0100-x50, loca-th-0300-x50)"
+  },
+  {
+   "clave": "repe-2026-12-04-1550218|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-04-1550218|Total - Home|Over 1.5",
@@ -218,8 +222,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-04T20:00",
+ "revisado": "2026-12-04T20:12",
  "historial": [
+  {
+   "hora": "2026-12-04T20:12",
+   "t": "📉 Eintracht Frankfurt–Werder Bremen Robin Koch - 1: la cuota ha pasado de 1.44 a 1.80 (+25%) desde que se hizo «🧨 COMBI POR 25,27 🧨» (21:00). Suele haber una noticia detrás",
+   "k": "cuotamov-2026-12-05-loca-th-noche-2100-x100-1575243|Player Fouls Committed|Robin Koch - 1"
+  },
   {
    "hora": "2026-12-04T20:00",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (pick-seguro-3, combi-partido-1575244, loca-th-noche-2230-duelo)",
@@ -514,11 +523,6 @@
    "hora": "2026-12-03T08:25",
    "t": "📰 Atlético Paso–Sevilla: «8 bajas y 7 canteranos en la convocatoria del Sevilla para la Copa» (Diario AS) · tenemos 1 post(s) de este partido: combi-multi",
    "k": "prensa-1651661-6d4da631"
-  },
-  {
-   "hora": "2026-12-03T08:25",
-   "t": "📰 Atlético Paso–Sevilla: «García Plaza y el mercado de invierno: \"Cualquier baja sería un golpe para el equipo\"» (Diario de Sevilla) · tenemos 1 post(s) de este partido: combi-multi",
-   "k": "prensa-1651661-AleixGarcía"
   }
  ]
 }

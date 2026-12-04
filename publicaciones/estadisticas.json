@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 20:00",
+ "actualizado": "2026-12-04 20:11",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,9 +58,9 @@
  "total_hoy": 3,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "20:10",
+  "hora": "21:00",
   "dia": "2026-12-04",
-  "titulo": "Hoy hay partidazo bologna as roma"
+  "titulo": "Combi por 25,27"
  },
  "ayer": {
   "aciertos": 5,
@@ -330,18 +330,18 @@
   }
  },
  "tipos_instagram": {
+  "Combi loca (reel)": {
+   "posts": 5,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
-   "posts": 39,
+   "posts": 38,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
    "posts": 7,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Combi loca (reel)": {
-   "posts": 4,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
