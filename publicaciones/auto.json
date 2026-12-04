@@ -23730,7 +23730,7 @@
       2.75,
       2.38,
       2.6,
-      2.1
+      2.2
     ],
     "origen": "threads_locas",
     "cuota_bet365": 35.74,
@@ -23779,7 +23779,8 @@
         }
       ],
       "lema": null
-    }
+    },
+    "cuotas_revisadas": "2026-12-04T20:35"
   },
   {
     "id": "2026-12-05-loca-th-noche-2200-lista-ambos",
@@ -23801,9 +23802,9 @@
       1.62,
       1.91,
       1.7,
-      1.7,
       1.75,
-      1.7
+      1.75,
+      1.75
     ],
     "origen": "threads_locas",
     "cuota_bet365": null,
@@ -23814,7 +23815,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-04T20:35"
   },
   {
     "id": "2026-12-05-loca-th-noche-2230-duelo",
