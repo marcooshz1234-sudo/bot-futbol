@@ -83,11 +83,22 @@
    "justa": 2.2,
    "ev": 0.001,
    "fuente": "Pinnacle",
+   "edad_h": 0.3
+  },
+  {
+   "local": "Alaves",
+   "visitante": "Espanyol",
+   "inicio": "2026-12-04T21:00",
+   "texto": "Ambos marcan en Alaves–Espanyol",
+   "cuota": 1.95,
+   "justa": 1.99,
+   "ev": -0.02,
+   "fuente": "las otras casas",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-04T08:49",
+  "hora": "2026-12-04T09:09",
   "revisadas": 0,
   "mejor": null
  },
