@@ -4603,5 +4603,35 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-04-pick-tip-2",
+    "fecha": "2026-12-04T18:42",
+    "texto": "Vamos con otro pick, familia 👇\n\n🍀 Más de 8.5 córners @1,51\n\n⚽ Bologna – Roma · hoy 20:45\n\n👨‍💻 Dos equipos que atacan por banda y centran mucho\n👨‍💻 Duelo parejo en el que ninguno se va a encerrar, lo que suele dar córners por ambos lados",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-04-combi-tip-1",
+    "fecha": "2026-12-04T18:42",
+    "texto": "Combinada para hoy, con cabeza ⚽\n📊 Con datos detrás, nada de corazonadas\n\n🍀 Crear apuesta: gana Bayern + más de 1.5 goles (doble a 1.62) @1,20\n🍀 Crear apuesta: Bologna más de 9.5 remates + Roma hándicap +2 (doble a 1.62) @1,35\n\n📈 Cuota @1,62",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   }
 ]
