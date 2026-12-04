@@ -3089,10 +3089,150 @@
    }
   },
   "1565322": {
-   "hora": "2026-12-04T18:28:03.617370+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-04T18:40:36.106236+01:00",
+   "xi": [
+    "Rafael Munteanu",
+    "Sofyane Bouzamoucha",
+    "Nabil Aberdin",
+    "Victor Dican",
+    "Dan Sîrbu",
+    "Tony Njiké",
+    "Matteo Ahlinvi",
+    "Hassane Traoré",
+    "Răzvan Tănasă",
+    "Narek Grigoryan",
+    "Eduard Radaslavescu",
+    "Ștefan Târnovanu",
+    "Valentin Crețu",
+    "Joyskim Dawa",
+    "André Duarte",
+    "Ricardo Pădurariu",
+    "Juri Cisotti",
+    "Karlo Muhar",
+    "Risto Radunović",
+    "Denis Drăguş",
+    "David Miculescu",
+    "Alexandru Stoian"
+   ],
+   "banquillo": [
+    "Alexandru Buzbuchi",
+    "Lucas Pellegrini",
+    "Valentin Țicu",
+    "Gustavo Marins",
+    "David Maftei",
+    "Ionuț Larie",
+    "João Ferreira",
+    "Nicolas Popescu",
+    "Eddy Sylvestre",
+    "Muhamet Hyseni",
+    "Yann Kitala",
+    "Cristian Sima",
+    "Matei Popa",
+    "Mihai Popescu",
+    "Dylan Batubinsika",
+    "Luca Stancu",
+    "Ofri Arad",
+    "Aymen Boutoutaou",
+    "João Paulo",
+    "Eddy Gnahoré",
+    "Mihai Toma",
+    "Arnold Garita",
+    "David Popa"
+   ],
+   "equipos": {
+    "2596": [
+     {
+      "n": "Rafael Munteanu",
+      "pos": "G"
+     },
+     {
+      "n": "Sofyane Bouzamoucha",
+      "pos": "D"
+     },
+     {
+      "n": "Nabil Aberdin",
+      "pos": "D"
+     },
+     {
+      "n": "Victor Dican",
+      "pos": "D"
+     },
+     {
+      "n": "Dan Sîrbu",
+      "pos": "M"
+     },
+     {
+      "n": "Tony Njiké",
+      "pos": "M"
+     },
+     {
+      "n": "Matteo Ahlinvi",
+      "pos": "M"
+     },
+     {
+      "n": "Hassane Traoré",
+      "pos": "M"
+     },
+     {
+      "n": "Răzvan Tănasă",
+      "pos": "F"
+     },
+     {
+      "n": "Narek Grigoryan",
+      "pos": "F"
+     },
+     {
+      "n": "Eduard Radaslavescu",
+      "pos": "F"
+     }
+    ],
+    "559": [
+     {
+      "n": "Ștefan Târnovanu",
+      "pos": "G"
+     },
+     {
+      "n": "Valentin Crețu",
+      "pos": "D"
+     },
+     {
+      "n": "Joyskim Dawa",
+      "pos": "D"
+     },
+     {
+      "n": "André Duarte",
+      "pos": "D"
+     },
+     {
+      "n": "Ricardo Pădurariu",
+      "pos": "D"
+     },
+     {
+      "n": "Juri Cisotti",
+      "pos": "M"
+     },
+     {
+      "n": "Karlo Muhar",
+      "pos": "M"
+     },
+     {
+      "n": "Risto Radunović",
+      "pos": "M"
+     },
+     {
+      "n": "Denis Drăguş",
+      "pos": "M"
+     },
+     {
+      "n": "David Miculescu",
+      "pos": "F"
+     },
+     {
+      "n": "Alexandru Stoian",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
