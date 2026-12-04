@@ -18492,12 +18492,6 @@
     "motivo": "Knee Injury - ACL"
    },
    {
-    "equipo": 542,
-    "jugador": "A. Guevara",
-    "tipo": "Questionable",
-    "motivo": "Face Injury"
-   },
-   {
     "equipo": 540,
     "jugador": "A. Calatrava",
     "tipo": "Missing Fixture",
@@ -18556,7 +18550,7 @@
   ],
   "1575562": []
  },
- "ultima": "2026-12-04T00:35:28.647546+01:00",
+ "ultima": "2026-12-04T01:05:39.961291+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
