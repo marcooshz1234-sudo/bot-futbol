@@ -4441,8 +4441,8 @@
     "cuentas": {
       "verde": 3,
       "rojo": 6,
-      "pendiente": 2,
-      "sin_datos": 4,
+      "pendiente": 0,
+      "sin_datos": 6,
       "no_jugo": 0,
       "sin_resolver": 6
     },
@@ -4510,7 +4510,7 @@
       {
         "id": "2026-12-04-loca-th-noche-2130-duelo",
         "titulo": "🥊 EL DUELO DE TIROS 🥊",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 3.17
       },
       {
@@ -4522,7 +4522,7 @@
       {
         "id": "2026-12-04-loca-th-noche-2230-x500",
         "titulo": "🎰 COMBI x214 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4543,7 +4543,7 @@
       "rojo": 7,
       "total": 14
     },
-    "texto": "📊 BALANCE DEL JUEVES: 3 DE 9 EN VERDE 📊\n\n❌ 🤺 EL DUELO DE TIROS 🤺 · 2,34\n❌ Gana el Getafe · 1,60\n❌ 🪜 Reto escalera · Día 3/7\n✅ Jan Paul van Hecke: 1+ remate · 1,62\n✅ Pedro Porro: comete 1+ falta · 1,53\n❌ Vamos con la combi del jueves familia 🔥\n❌ Darryl Bakola: 1+ remate · 1,44\n❌ Y para los valientes, la loca del jueves 🤪🔥\n✅ Zaragoza o empate · 1,40\n❔ 🧨 LA CENTENARIA x105 🧨 · faltan datos\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 3,17 · pendiente\n❔ 💰🚀 LA DE x40,90 💰🚀 · 40,90 · faltan datos\n⏳ 🎰 COMBI x214 🎰 · pendiente\n❔ 🧨 COMBI POR 72,52 🧨 · 72,52 · faltan datos\n❔ 🤑 COMBI x42,71 🤑 · 42,71 · faltan datos\n\n✅ 3 acertadas · ❌ 6 falladas · ⏳ 6 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 3 DE 9 EN VERDE 📊\n\n❌ 🤺 EL DUELO DE TIROS 🤺 · 2,34\n❌ Gana el Getafe · 1,60\n❌ 🪜 Reto escalera · Día 3/7\n✅ Jan Paul van Hecke: 1+ remate · 1,62\n✅ Pedro Porro: comete 1+ falta · 1,53\n❌ Vamos con la combi del jueves familia 🔥\n❌ Darryl Bakola: 1+ remate · 1,44\n❌ Y para los valientes, la loca del jueves 🤪🔥\n✅ Zaragoza o empate · 1,40\n❔ 🧨 LA CENTENARIA x105 🧨 · faltan datos\n❔ 🥊 EL DUELO DE TIROS 🥊 · 3,17 · faltan datos\n❔ 💰🚀 LA DE x40,90 💰🚀 · 40,90 · faltan datos\n❔ 🎰 COMBI x214 🎰 · faltan datos\n❔ 🧨 COMBI POR 72,52 🧨 · 72,52 · faltan datos\n❔ 🤑 COMBI x42,71 🤑 · 42,71 · faltan datos\n\n✅ 3 acertadas · ❌ 6 falladas · ⏳ 6 sin resolver"
   },
   "2026-12-04": {
     "dia": "2026-12-04",
@@ -4551,8 +4551,8 @@
     "cuentas": {
       "verde": 1,
       "rojo": 0,
-      "pendiente": 11,
-      "sin_datos": 8,
+      "pendiente": 5,
+      "sin_datos": 14,
       "no_jugo": 0,
       "sin_resolver": 19
     },
@@ -4572,7 +4572,7 @@
       {
         "id": "2026-12-04-loca-th-0100-x50",
         "titulo": "🤑 LA DE x47,37 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 47.37
       },
       {
@@ -4584,7 +4584,7 @@
       {
         "id": "2026-12-04-loca-th-0300-x50",
         "titulo": "💰🚀 COMBI x64,00 💰🚀",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 64.0
       },
       {
@@ -4596,7 +4596,7 @@
       {
         "id": "2026-12-04-loca-th-0500-x1000",
         "titulo": "🤑 LA MILLONARIA x1.058 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.058
       },
       {
@@ -4614,7 +4614,7 @@
       {
         "id": "2026-12-04-escalera",
         "titulo": "🪜 Reto escalera · Día 1/7",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4626,7 +4626,7 @@
       {
         "id": "2026-12-04-pick-seguro-4",
         "titulo": "Ferran Torres: 3+ remates",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.53
       },
       {
@@ -4638,7 +4638,7 @@
       {
         "id": "2026-12-04-estrella-1552844",
         "titulo": "Hoy hay partidazo: Toulouse 🆚 Paris Saint Germain 🇫🇷⭐",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4679,10 +4679,10 @@
       }
     ],
     "picks": {
-      "verde": 8,
+      "verde": 4,
       "rojo": 0,
       "total": 42
     },
-    "texto": "📊 BALANCE DEL VIERNES: 1 DE 1 EN VERDE 📊\n\n❔ 🏆 PARTIDOS DE HOY - GANADORES · faltan datos\n❔ 🤑 LA CENTENARIA x52,89 🤑 · 52,89 · faltan datos\n⏳ 🤑 LA DE x47,37 🤑 · 47,37 · pendiente\n❔ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55 · faltan datos\n⏳ 💰🚀 COMBI x64,00 💰🚀 · 64,00 · pendiente\n❔ 🤑💸 COMBI x325 🤑💸 · faltan datos\n⏳ 🤑 LA MILLONARIA x1.058 🤑 · 1,06 · pendiente\n❔ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15 · faltan datos\n❔ 🧨 COMBI x385 🧨 · faltan datos\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n❔ SC Paderborn 07: más de 8,5 remates · 1,73 · faltan datos\n⏳ Ferran Torres: 3+ remates · 1,53 · pendiente\n⏳ Sheffield Utd o empate · 1,57 · pendiente\n⏳ Hoy hay partidazo: Toulouse 🆚 Paris Saint Germain 🇫🇷⭐ · pendiente\n❔ Uno bueno antes de que empiece 🔥 · 1,40 · faltan datos\n✅ El Espanyol marca · 1,53\n⏳ 🧨 COMBI POR 25,27 🧨 · 25,27 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 35,74 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,29 · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 19 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 1 DE 1 EN VERDE 📊\n\n❔ 🏆 PARTIDOS DE HOY - GANADORES · faltan datos\n❔ 🤑 LA CENTENARIA x52,89 🤑 · 52,89 · faltan datos\n❔ 🤑 LA DE x47,37 🤑 · 47,37 · faltan datos\n❔ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55 · faltan datos\n❔ 💰🚀 COMBI x64,00 💰🚀 · 64,00 · faltan datos\n❔ 🤑💸 COMBI x325 🤑💸 · faltan datos\n❔ 🤑 LA MILLONARIA x1.058 🤑 · 1,06 · faltan datos\n❔ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15 · faltan datos\n❔ 🧨 COMBI x385 🧨 · faltan datos\n❔ 🪜 Reto escalera · Día 1/7 · faltan datos\n❔ SC Paderborn 07: más de 8,5 remates · 1,73 · faltan datos\n❔ Ferran Torres: 3+ remates · 1,53 · faltan datos\n⏳ Sheffield Utd o empate · 1,57 · pendiente\n❔ Hoy hay partidazo: Toulouse 🆚 Paris Saint Germain 🇫🇷⭐ · faltan datos\n❔ Uno bueno antes de que empiece 🔥 · 1,40 · faltan datos\n✅ El Espanyol marca · 1,53\n⏳ 🧨 COMBI POR 25,27 🧨 · 25,27 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 35,74 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,29 · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 19 sin resolver"
   }
 }
