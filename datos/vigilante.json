@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-04",
  "vistos": {
-  "prensa-1557495-6c384e98": "2026-12-01T21:17",
-  "bucle-imagenes-2026120121": "2026-12-01T21:17",
   "prensa-1557493-b5f1a557": "2026-12-01T22:08",
   "foto-2026-12-01-verde-auto-2026-12-01-pick-seguro-5": "2026-12-01T23:20",
   "redes-2026-12-02-loca-th-noche-2330-escudos-threads-instagram": "2026-12-01T23:51",
@@ -116,7 +114,8 @@
   "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3": "2026-12-04T20:00",
   "cuotamov-2026-12-05-loca-th-noche-2100-x100-1575243|Player Fouls Committed|Robin Koch - 1": "2026-12-04T20:12",
   "foto-2026-12-04-pick-extra-espanyol-marca": "2026-12-04T20:22",
-  "prensa-1563308-cdcd33d4": "2026-12-04T20:30"
+  "prensa-1563308-cdcd33d4": "2026-12-04T20:30",
+  "prensa-1575242-4e36c444": "2026-12-04T21:24"
  },
  "abiertos": [
   {
@@ -128,28 +127,28 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2330-x50)"
   },
   {
-   "clave": "repe-2026-12-04-1570473|Double Chance|Draw/Away",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0300-x50)"
-  },
-  {
-   "clave": "repe-2026-12-04-1552844|Anytime Goal Scorer|Senny Mayulu",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2300-x100)"
+   "clave": "repe-2026-12-04-1550218|Home Player Shots|Jens Odgaard - 2",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
   },
   {
    "clave": "repe-2026-12-04-1550218|Both Teams Score|Yes",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
   },
   {
-   "clave": "repe-2026-12-04-1550218|Home Player Shots|Jens Odgaard - 2",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
+   "clave": "repe-2026-12-04-1552844|Anytime Goal Scorer|Senny Mayulu",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2300-x100)"
   },
   {
-   "clave": "repe-2026-12-04-1575239|Total - Away|Over 0.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
+   "clave": "repe-2026-12-04-1570473|Double Chance|Draw/Away",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0300-x50)"
   },
   {
    "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
+  },
+  {
+   "clave": "repe-2026-12-04-1575239|Total - Away|Over 0.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
   },
   {
    "clave": "repe-2026-12-04-1552844|Home Player Shots|Casper Tengstedt - 3",
@@ -164,20 +163,20 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2300-x100, loca-th-0030-x100)"
   },
   {
-   "clave": "repe-2026-12-04-1575562|Away Corners Over/Under|Over 2.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0100-x50, loca-th-0300-x50)"
-  },
-  {
-   "clave": "repe-2026-12-04-1550218|To Win Either Half|Home",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0200-reto)"
-  },
-  {
    "clave": "repe-2026-12-04-1550218|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-04-1570473|Both Teams Score|Yes",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0030-x100, loca-th-0400-x500)"
+  },
+  {
+   "clave": "repe-2026-12-04-1550218|To Win Either Half|Home",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0200-reto)"
+  },
+  {
+   "clave": "repe-2026-12-04-1575562|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0100-x50, loca-th-0300-x50)"
   },
   {
    "clave": "repe-2026-12-04-1550218|Total - Home|Over 1.5",
@@ -192,12 +191,12 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0100-x50, loca-th-0300-x50, loca-th-0600-x100)"
   },
   {
-   "clave": "repe-2026-12-04-1552844|Home Corners Over/Under|Over 3.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0200-reto, loca-th-0400-x500, loca-th-0500-x1000)"
-  },
-  {
    "clave": "repe-2026-12-04-1575239|Away Corners Over/Under|Over 2.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0200-reto, loca-th-0400-x500, loca-th-0600-x100)"
+  },
+  {
+   "clave": "repe-2026-12-04-1552844|Home Corners Over/Under|Over 3.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0200-reto, loca-th-0400-x500, loca-th-0500-x1000)"
   },
   {
    "clave": "repe-2026-12-05-1570482|Match Winner|Home",
@@ -206,6 +205,10 @@
   {
    "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (pick-seguro-3, combi-partido-1575244, loca-th-noche-2230-duelo)"
+  },
+  {
+   "clave": "prensa-1575242-4e36c444",
+   "t": "📰 SC Freiburg–1899 Hoffenheim: «Nora Scherer renueva con el SC Freiburg pese a su lesión» (Tu Futbolero) · tenemos 2 post(s) de este partido: picks-manana, combi-500"
   },
   {
    "clave": "regla-escudos-2026-12-05-combi-partido-1575241",
@@ -220,8 +223,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-04T21:13",
+ "revisado": "2026-12-04T21:24",
  "historial": [
+  {
+   "hora": "2026-12-04T21:24",
+   "t": "📰 SC Freiburg–1899 Hoffenheim: «Nora Scherer renueva con el SC Freiburg pese a su lesión» (Tu Futbolero) · tenemos 2 post(s) de este partido: picks-manana, combi-500",
+   "k": "prensa-1575242-4e36c444"
+  },
   {
    "hora": "2026-12-04T20:30",
    "t": "📰 Stoke City–QPR: «Stoke City-QPR, sábado: Stoke y QPR llegan con tres bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500",
@@ -516,11 +524,6 @@
    "hora": "2026-12-03T15:58",
    "t": "📰 Toulouse–Paris Saint Germain: «El centrocampista del PSG Fabián Ruiz sufre una lesión en el muslo antes del duelo ante el Toulouse» (Tribuna.com) · tenemos 4 post(s) de este partido: ganadores-resto, combi-tres, pick-seguro-5, estrella-1552844",
    "k": "prensa-1552844-df6332d8"
-  },
-  {
-   "hora": "2026-12-03T14:57",
-   "t": "⏰ No ha salido en threads ni instagram (14:30): 🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x28,03! 🍀",
-   "k": "redes-2026-12-03-combi-multi-threads-instagram"
   }
  ]
 }
