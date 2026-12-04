@@ -4635,5 +4635,35 @@
     "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-04-pick-extra-bayern-2parte",
+    "fecha": "2026-12-04T20:13",
+    "sel": [
+      "1575239|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "texto": "Uno bueno antes de que empiece 🔥\n\n🇩🇪 Bayern München – SC Paderborn 07 · 20:30\n\n🍀 Más de 1,5 goles en la 2.ª parte @1,40\n\n👨‍💻 Ha pasado en 8 de los últimos 10 partidos del Bayern.\n👨‍💻 Y en 6 de los últimos 10 del Paderborn.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "nota": "04/12 20:13 Marcos: «sube algo más para hoy rápido, y algo bueno»"
+  },
+  {
+    "id": "2026-12-04-pick-extra-espanyol-marca",
+    "fecha": "2026-12-04T20:25",
+    "sel": [
+      "1570473|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.53
+    ],
+    "texto": "Cerramos el viernes con este 👇\n\n🇪🇸 Alavés – Espanyol · 21:00\n\n🍀 El Espanyol marca @1,53\n\n👨‍💻 Ha marcado en 7 de sus últimos 10 partidos.\n👨‍💻 El Alavés ha encajado en 7 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "nota": "04/12 20:13 Marcos: «sube algo más para hoy rápido, y algo bueno»"
   }
 ]
