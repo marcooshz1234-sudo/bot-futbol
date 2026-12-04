@@ -4547,14 +4547,14 @@
   },
   "2026-12-04": {
     "dia": "2026-12-04",
-    "total": 7,
+    "total": 8,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 7,
+      "pendiente": 8,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 7
+      "sin_resolver": 8
     },
     "combis": [
       {
@@ -4598,13 +4598,19 @@
         "titulo": "🤑 LA MILLONARIA x1.058 🤑",
         "estado": "pendiente",
         "cuota": 1.058
+      },
+      {
+        "id": "2026-12-04-loca-th-0600-x100",
+        "titulo": "🤑💸 LA CENTENARIA x79,15 🤑💸",
+        "estado": "pendiente",
+        "cuota": 79.15
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 26
+      "total": 28
     },
-    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x52,89 🤑 · 52,89 · pendiente\n⏳ 🤑 LA DE x47,37 🤑 · 47,37 · pendiente\n⏳ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55 · pendiente\n⏳ 💰🚀 COMBI x64,00 💰🚀 · 64,00 · pendiente\n⏳ 🤑💸 COMBI x325 🤑💸 · pendiente\n⏳ 🤑 LA MILLONARIA x1.058 🤑 · 1,06 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 7 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x52,89 🤑 · 52,89 · pendiente\n⏳ 🤑 LA DE x47,37 🤑 · 47,37 · pendiente\n⏳ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55 · pendiente\n⏳ 💰🚀 COMBI x64,00 💰🚀 · 64,00 · pendiente\n⏳ 🤑💸 COMBI x325 🤑💸 · pendiente\n⏳ 🤑 LA MILLONARIA x1.058 🤑 · 1,06 · pendiente\n⏳ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 8 sin resolver"
   }
 }
