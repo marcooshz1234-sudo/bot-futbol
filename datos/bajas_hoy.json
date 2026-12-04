@@ -20357,6 +20357,12 @@
   "1552843": [
    {
     "equipo": 95,
+    "jugador": "G. Antwi",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 95,
     "jugador": "F. Balde",
     "tipo": "Missing Fixture",
     "motivo": "Leg Injury"
@@ -20371,7 +20377,7 @@
     "equipo": 95,
     "jugador": "D. Essugo",
     "tipo": "Missing Fixture",
-    "motivo": "Injury"
+    "motivo": "Knee Injury"
    },
    {
     "equipo": 95,
@@ -20390,12 +20396,6 @@
     "jugador": "J. Panichelli",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
-   },
-   {
-    "equipo": 95,
-    "jugador": "G. Antwi",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
    },
    {
     "equipo": 97,
@@ -20773,7 +20773,7 @@
   ],
   "1575555": []
  },
- "ultima": "2026-12-04T20:20:20.243482+01:00",
+ "ultima": "2026-12-04T20:51:06.727723+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
