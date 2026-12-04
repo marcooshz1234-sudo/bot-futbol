@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 02:50",
+ "actualizado": "2026-12-04 03:00",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 576,
-   "hoy": 1,
+   "seguidores": 575,
+   "hoy": 0,
    "serie": [
     556,
     562,
@@ -50,17 +50,17 @@
     574,
     571,
     575,
-    576
+    575
    ]
   }
  },
- "total": 5088,
- "total_hoy": 3,
+ "total": 5087,
+ "total_hoy": 2,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "03:00",
+  "hora": "04:00",
   "dia": "2026-12-04",
-  "titulo": "Combi x64,00"
+  "titulo": "Combi x325"
  },
  "ayer": null,
  "escalera": {
@@ -323,7 +323,7 @@
    "instagram": 59,
    "threads": 4452,
    "facebook": 1,
-   "telegram": 576
+   "telegram": 575
   }
  },
  "tipos_instagram": {
