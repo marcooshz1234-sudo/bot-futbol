@@ -18280,8 +18280,26 @@
   "1552250": [
    {
     "equipo": 427,
+    "jugador": "R. Oudsten",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 427,
+    "jugador": "T. Owusu",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 427,
     "jugador": "J. Seedorf",
     "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 202,
+    "jugador": "M. Csinger",
+    "tipo": "Missing Fixture",
     "motivo": "Inactive"
    },
    {
@@ -18632,6 +18650,12 @@
     "jugador": "J. Fulton",
     "tipo": "Missing Fixture",
     "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 76,
+    "jugador": "A. Idah",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
    },
    {
     "equipo": 76,
@@ -19101,7 +19125,7 @@
     "equipo": 192,
     "jugador": "T. Krauss",
     "tipo": "Questionable",
-    "motivo": "Injury"
+    "motivo": "Muscle Injury"
    },
    {
     "equipo": 192,
@@ -19179,12 +19203,6 @@
    },
    {
     "equipo": 175,
-    "jugador": "K. Amoako",
-    "tipo": "Questionable",
-    "motivo": "Injury"
-   },
-   {
-    "equipo": 175,
     "jugador": "N. Capaldo",
     "tipo": "Questionable",
     "motivo": "Personal Reasons"
@@ -19202,6 +19220,12 @@
     "jugador": "K. Eichhorn",
     "tipo": "Missing Fixture",
     "motivo": "Illness"
+   },
+   {
+    "equipo": 168,
+    "jugador": "F. Medina",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
    },
    {
     "equipo": 168,
@@ -19543,6 +19567,12 @@
     "jugador": "C. Ogilvie",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 1355,
+    "jugador": "C. Shaughnessy",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
    },
    {
     "equipo": 1355,
@@ -20633,18 +20663,6 @@
     "jugador": "C. Wilson",
     "tipo": "Missing Fixture",
     "motivo": "Foot Injury"
-   },
-   {
-    "equipo": 50,
-    "jugador": "E. Anderson",
-    "tipo": "Missing Fixture",
-    "motivo": "Hip Injury"
-   },
-   {
-    "equipo": 50,
-    "jugador": "M. Nunes",
-    "tipo": "Questionable",
-    "motivo": "Injury"
    }
   ],
   "1552248": [
@@ -20659,6 +20677,12 @@
     "jugador": "M. Branderhorst",
     "tipo": "Missing Fixture",
     "motivo": "Inactive"
+   },
+   {
+    "equipo": 205,
+    "jugador": "N. de Groot",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
    },
    {
     "equipo": 205,
@@ -20718,6 +20742,12 @@
    },
    {
     "equipo": 529,
+    "jugador": "A. Christensen",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 529,
     "jugador": "F. de Jong",
     "tipo": "Missing Fixture",
     "motivo": "Calf Injury"
@@ -20755,7 +20785,7 @@
   ],
   "1575555": []
  },
- "ultima": "2026-12-04T18:40:37.543576+01:00",
+ "ultima": "2026-12-04T19:15:11.844466+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
