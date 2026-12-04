@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 23:56",
+ "actualizado": "2026-12-05 00:07",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -16,14 +16,14 @@
   },
   "threads": {
    "seguidores": 4458,
-   "hoy": 8,
+   "hoy": 0,
    "serie": [
-    4319,
     4353,
     4430,
     4440,
     4448,
     4450,
+    4458,
     4458
    ]
   },
@@ -42,29 +42,29 @@
   },
   "telegram": {
    "seguidores": 573,
-   "hoy": -2,
+   "hoy": 0,
    "serie": [
-    556,
     562,
     569,
     574,
     571,
     575,
+    573,
     573
    ]
   }
  },
  "total": 5091,
- "total_hoy": 6,
+ "total_hoy": 0,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "00:00",
+  "hora": "01:00",
   "dia": "2026-12-05",
-  "titulo": "Laliga - ganadores"
+  "titulo": "Premier league - ganadores"
  },
  "ayer": {
-  "aciertos": 5,
-  "total": 5
+  "aciertos": 0,
+  "total": 1
  },
  "escalera": {
   "dia": 1,
@@ -327,16 +327,22 @@
    "threads": 4458,
    "facebook": 1,
    "telegram": 573
+  },
+  "2026-12-05": {
+   "instagram": 59,
+   "threads": 4458,
+   "facebook": 1,
+   "telegram": 573
   }
  },
  "tipos_instagram": {
   "Otros (reel)": {
-   "posts": 39,
+   "posts": 40,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Combi loca (reel)": {
-   "posts": 6,
+   "posts": 5,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },

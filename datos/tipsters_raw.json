@@ -1304,20 +1304,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47613",
-   "fecha": "2026-11-29T09:56",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-29T09:58"
-  },
-  {
-   "id": "-1001468963672/47614",
-   "fecha": "2026-11-29T11:27",
-   "texto": "🤣 Tenemos un CANAL ultra VOX. \nSois de MANO DURA. \n¿Quién creéis que voto yo?",
-   "foto": false,
-   "visto": "2026-11-29T11:28"
-  },
-  {
    "id": "-1001468963672/47615",
    "fecha": "2026-11-29T11:28",
    "texto": "",
@@ -2785,6 +2771,20 @@
    "foto": true,
    "visto": "2026-12-04T23:53",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47826.jpg"
+  },
+  {
+   "id": "-1001468963672/47831",
+   "fecha": "2026-12-04T23:55",
+   "texto": "Escuchen  🎥\n\nDejo acceso toda la noche, se viene una apuesta que no se ve todos los días, hay que aprovecharse de esto 🐐\n\n🛍️: https://tipsterperez.tipsterpage.com/NFXa9tg8",
+   "foto": false,
+   "visto": "2026-12-05T00:03"
+  },
+  {
+   "id": "-1001468963672/47830",
+   "fecha": "2026-12-04T23:55",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-05T00:03"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -26772,20 +26772,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11192",
-   "fecha": "2026-11-28T20:26",
-   "texto": "MALA SUERTE EN EL PARTIDO DEL ATLÉTICO MADRID, NOS FALLA EL PRONÓSTICO POR UN REMATE SIMPLE DE BAENA/DAVID\nEN LAS COMBIS NOS FALLA UNO A PUERTA DE BAENA/DAVID EN UNA Y LOS CÓRNERS Y LAS TARJETAS EN OTRA…\n\nNOS QUEDAMOS A LAS PUERTAS🙃",
-   "foto": false,
-   "visto": "2026-11-28T20:31"
-  },
-  {
-   "id": "-1002685171001/11194",
-   "fecha": "2026-11-28T20:34",
-   "texto": "TAMBIÉN LES HE DEJADO UNA LOCURA CUOTA 41💪🏽",
-   "foto": false,
-   "visto": "2026-11-28T20:42"
-  },
-  {
    "id": "-1002685171001/11193",
    "fecha": "2026-11-28T20:34",
    "texto": "ASEGURADA CUOTA 7\n\nhttps://www.threads.com/share/BAXSYxvgVV",
@@ -28248,6 +28234,21 @@
    "texto": "👀⬆️",
    "foto": false,
    "visto": "2026-12-04T23:53"
+  },
+  {
+   "id": "-1002685171001/11404",
+   "fecha": "2026-12-04T23:59",
+   "texto": "UN SEGUIDOR ME HA PASADO ESTO, EN OTRA CASA DAN LA FALTA DE TENAGLIA✅",
+   "foto": true,
+   "visto": "2026-12-05T00:03",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11404.jpg"
+  },
+  {
+   "id": "-1002685171001/11405",
+   "fecha": "2026-12-05T00:02",
+   "texto": "QUIEN QUIERA LA FOTO PARA RECLAMAR QUE ME LA PIDA!",
+   "foto": false,
+   "visto": "2026-12-05T00:03"
   }
  ]
 }

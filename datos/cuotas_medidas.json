@@ -8535,5 +8535,297 @@
     0.9
    ]
   ]
+ },
+ {
+  "id": "2026-12-05-loca-th-0800-escudos",
+  "fecha": "2026-12-05T08:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1550224|Home Player Shots|Samuele Birindelli - 1",
+   "1550224|Home Player Shots|Leonardo Colombo - 1",
+   "1550224|Match Winner|Away",
+   "1550224|Total - Home|Over 0.5"
+  ],
+  "cuotas": [
+   1.53,
+   1.4,
+   1.42,
+   1.53
+  ],
+  "real": 6.19,
+  "multiplicando": 4.654,
+  "aj": 1.258042325855101,
+  "parejas": [
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "jugador+resultado/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ],
+   [
+    "jugador+resultado/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-05-loca-th-1000-escudos",
+  "fecha": "2026-12-05T10:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557500|Away Player Shots|Virgil van Dijk - 1",
+   "1557500|Away Player Shots|Florian Wirtz - 2",
+   "1557500|Away Player Shots|Alexander Isak - 3",
+   "1557500|Goals Over/Under - Second Half|Over 1.5",
+   "1557500|Match Winner|Away",
+   "1557500|Anytime Goal Scorer|Alexander Isak"
+  ],
+  "cuotas": [
+   1.8,
+   1.4,
+   1.62,
+   1.67,
+   2.0,
+   2.1
+  ],
+  "real": 13.15,
+  "multiplicando": 28.634,
+  "aj": 0.9316572194980893,
+  "parejas": [
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "goleador+goles/partido",
+    0.88
+   ],
+   [
+    "goleador+resultado/partido",
+    0.9
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-05-loca-th-1100-escudos",
+  "fecha": "2026-12-05T11:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575240|Both Teams Score|Yes",
+   "1575240|Goals Over/Under - Second Half|Over 1.5",
+   "1575240|Match Winner|Home",
+   "1575240|Home Player Shots|Ridle Baku - 2"
+  ],
+  "cuotas": [
+   1.4,
+   1.5,
+   1.53,
+   2.5
+  ],
+  "real": 7.91,
+  "multiplicando": 8.032,
+  "aj": 0.8393269850783495,
+  "parejas": [
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-05-loca-th-1300-escudos",
+  "fecha": "2026-12-05T13:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557497|Home Player Shots|Pau Torres - 1",
+   "1557497|Total - Away|Over 0.5",
+   "1557497|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   2.0,
+   1.4,
+   1.8
+  ],
+  "real": 4.63,
+  "multiplicando": 5.04,
+  "aj": 0.8307083003808727,
+  "parejas": [
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-05-loca-th-1400-escudos",
+  "fecha": "2026-12-05T14:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575243|Away Player Shots|Niclas Fullkrug - 4",
+   "1575243|Home Player Shots|Fares Chaibi - 3",
+   "1575243|Total - Home|Over 1.5",
+   "1575243|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.53,
+   1.67,
+   1.62,
+   1.62
+  ],
+  "real": 6.12,
+  "multiplicando": 6.706,
+  "aj": 0.757133674217468,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-05-loca-th-1600-escudos",
+  "fecha": "2026-12-05T16:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1552838|Away Player Shots|Romain Faivre - 2",
+   "1552838|Away Player Shots|Cameron Archer - 2",
+   "1552838|Total - Away|Over 0.5"
+  ],
+  "cuotas": [
+   1.5,
+   1.67,
+   1.73
+  ],
+  "real": 4.31,
+  "multiplicando": 4.334,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-05-loca-th-2000-tiros",
+  "fecha": "2026-12-05T20:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557499|Player Fouls Committed|Enzo Fernandez - 1",
+   "1557499|Player Fouls Committed|Abduqodir Khusanov - 1",
+   "1557499|Home Player Shots|Dango Ouattara - 2"
+  ],
+  "cuotas": [
+   1.44,
+   1.57,
+   1.5
+  ],
+  "real": 3.24,
+  "multiplicando": 3.391,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+jugador/partido",
+    1.0
+   ]
+  ]
  }
 ]
