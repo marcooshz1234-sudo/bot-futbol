@@ -1,7 +1,7 @@
 # Folgore Caratese – Albinoleffe
 **Serie C** · Girone A - 17 · 06/12/2026 14:30 (hora España) · Sportitalia Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
 
 ## Cuotas Bet365
 _Actualizadas: 04/12 21:21_

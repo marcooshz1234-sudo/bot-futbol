@@ -179,7 +179,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 10.1,
-   "temperatura": 3.7
+   "temperatura": 3.6
   },
   "arbitro": {
    "nombre": "J. Bogelund",
@@ -360,8 +360,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.1,
-   "temperatura": 6.2
+   "viento_kmh": 1.4,
+   "temperatura": 6.9
   },
   "arbitro": {
    "nombre": "Serdar Gozubuyuk",
@@ -506,8 +506,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.8,
-   "temperatura": 7.7
+   "viento_kmh": 7.6,
+   "temperatura": 7.5
   },
   "arbitro": {
    "nombre": "Jannick van der Laan",
@@ -753,7 +753,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 16.9,
-   "temperatura": 2.2
+   "temperatura": 2.1
   }
  },
  "1557500": {
@@ -968,8 +968,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 9.7,
-   "temperatura": 5.9
+   "viento_kmh": 10.8,
+   "temperatura": 6.4
   }
  },
  "1557499": {
@@ -1103,8 +1103,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.5,
-   "temperatura": 7.1
+   "viento_kmh": 5.4,
+   "temperatura": 6.5
   },
   "arbitro": {
    "nombre": "Jeroen Manschot",
@@ -1344,9 +1344,9 @@
    "de": 18
   },
   "tiempo": {
-   "lluvia_mm": 0.1,
-   "viento_kmh": 7.2,
-   "temperatura": 6.4
+   "lluvia_mm": 0.0,
+   "viento_kmh": 7.6,
+   "temperatura": 7.2
   }
  },
  "1570476": {

@@ -1,7 +1,7 @@
 # Ararat-Armenia – NEC Nijmegen
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Vazgen Sargsyan Republican Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
 
 ## Cuotas Bet365
 _Actualizadas: 04/12 08:56_

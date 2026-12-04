@@ -1,7 +1,7 @@
 # SC Freiburg – 1899 Hoffenheim
 **Bundesliga** · Regular Season - 12 · 05/12/2026 15:30 (hora España) · Europa-Park-Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
 
 ## Cuotas Bet365
 _Actualizadas: 04/12 21:20_

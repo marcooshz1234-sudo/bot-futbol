@@ -1,7 +1,7 @@
 # Hamburger SV – FC Schalke 04
 **Bundesliga** · Regular Season - 13 · 11/12/2026 20:30 (hora España) · Volksparkstadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
 
 ## Cuotas Bet365
 _Actualizadas: 04/12 08:57_

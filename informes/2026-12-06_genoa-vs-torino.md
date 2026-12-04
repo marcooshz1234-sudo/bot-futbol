@@ -1,7 +1,7 @@
 # Genoa – Torino
 **Serie A** · Regular Season - 14 · 06/12/2026 12:30 (hora España) · Luigi Ferraris
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
 
 ## Cuotas Bet365
 _Actualizadas: 04/12 21:21_

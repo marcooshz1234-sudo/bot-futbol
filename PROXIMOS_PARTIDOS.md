@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 04/12/2026 21:24 (hora España). Partidos guardados en la base de datos: 3048._
+_Actualizado el 04/12/2026 21:46 (hora España). Partidos guardados en la base de datos: 3048._
 
 
 ## Sábado 05/12
@@ -253,3 +253,4 @@ _Actualizado el 04/12/2026 21:24 (hora España). Partidos guardados en la base d
 - 20:45 · Ligue 1 · [Stade Brestois 29 – Estac Troyes](informes/2026-12-12_stade-brestois-29-vs-estac-troyes.md) · 1X2: 1.83 / 3.50 / 4.20
 - 20:45 · Ligue 1 · [Le Havre – Le Mans](informes/2026-12-12_le-havre-vs-le-mans.md) · 1X2: 2.60 / 3.40 / 2.60
 - 21:00 · Eredivisie · [PEC Zwolle – Excelsior](informes/2026-12-12_pec-zwolle-vs-excelsior.md) · 1X2: 2.40 / 3.60 / 2.62
+- 21:30 · Primeira Liga · [GIL Vicente – Sporting CP](informes/2026-12-12_gil-vicente-vs-sporting-cp.md)

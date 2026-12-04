@@ -1,7 +1,7 @@
 # Arsenal – Real Madrid
 **Champions League** · League Stage - 6 · 09/12/2026 21:00 (hora España) · Emirates Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
 
 ## Cuotas Bet365
 _Actualizadas: 04/12 08:56_
