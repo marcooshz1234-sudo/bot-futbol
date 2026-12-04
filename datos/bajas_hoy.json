@@ -19884,9 +19884,83 @@
     "tipo": "Questionable",
     "motivo": "Knee Injury"
    }
+  ],
+  "1552838": [
+   {
+    "equipo": 79,
+    "jugador": "H. Igamane",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 79,
+    "jugador": "T. Nianzou",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 79,
+    "jugador": "T. Santos",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 108,
+    "jugador": "K. Danois",
+    "tipo": "Missing Fixture",
+    "motivo": "Hip Injury"
+   },
+   {
+    "equipo": 108,
+    "jugador": "A. Diousse",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 108,
+    "jugador": "R. Faivre",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 108,
+    "jugador": "S. Fofana",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 108,
+    "jugador": "D. Namaso",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 108,
+    "jugador": "B. Okoh",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 108,
+    "jugador": "L. Sy",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 108,
+    "jugador": "A. Tuanzebe",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 108,
+    "jugador": "M. Senaya",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   }
   ]
  },
- "ultima": "2026-12-04T10:59:47.403159+01:00",
+ "ultima": "2026-12-04T11:31:54.182287+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
