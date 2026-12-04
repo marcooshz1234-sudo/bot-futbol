@@ -4767,7 +4767,14 @@
     "resultado": "verde",
     "verde_de": "2026-12-04-pick-extra-espanyol-marca",
     "enviado": "2026-12-04T22:09",
-    "mensaje_id": 745
+    "mensaje_id": 745,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-04-verde-auto-2026-12-04-pick-seguro-3",
@@ -4780,6 +4787,13 @@
     "resultado": "verde",
     "verde_de": "2026-12-04-pick-seguro-3",
     "enviado": "2026-12-04T22:19",
-    "mensaje_id": 746
+    "mensaje_id": 746,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
