@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 10:52",
+ "actualizado": "2026-12-04 11:02",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,9 +58,9 @@
  "total_hoy": 7,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "11:00",
+  "hora": "12:30",
   "dia": "2026-12-04",
-  "titulo": "Reto escalera · día 1/7"
+  "titulo": "Pick que nos gusta mucho para hoy"
  },
  "ayer": {
   "aciertos": 5,
@@ -330,13 +330,13 @@
   }
  },
  "tipos_instagram": {
-  "Otros (reel)": {
-   "posts": 40,
+  "Escalera (reel)": {
+   "posts": 7,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Escalera (reel)": {
-   "posts": 6,
+  "Otros (reel)": {
+   "posts": 39,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
