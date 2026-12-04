@@ -1,0 +1,181 @@
+# Cagliari – Venezia
+**Serie A** · Regular Season - 15 · 12/12/2026 15:00 (hora España) · Unipol Domus
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
+
+## Cuotas Bet365
+_Actualizadas: 04/12 21:23_
+
+- **1X2:** 1 **2.50**  ·  X **3.25**  ·  2 **2.70**
+- **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.50**
+- **Ambos marcan:** Sí **1.75**  ·  No **2.00**
+- **Goles más/menos:**
+    - 0,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.30** · menos **3.50**
+    - 2,5: más **1.91** · menos **1.91**
+    - 3,5: más **3.40** · menos **1.33**
+    - 4,5: más **6.50** · menos **1.11**
+    - 5,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del local:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.38** · menos **1.53**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del visitante:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **1X2 descanso:** 1 **3.10**  ·  X **2.20**  ·  2 **3.25**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **1.80**  ·  2 **1.83**
+- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **4.00**
+- **Win Both Halves:** 1 **9.00**  ·  2 **10.00**
+- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **10.00**  ·  Away/No **5.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.40**
+- **Away Player Shots On Target Total:** Albion Rrahmani **12.00**  ·  John Yeboah **29.00**  ·  Kornel Lisman **41.00**  ·  Redouane Halhal **23.00**  ·  Yanis Massolin **29.00**  ·  Matteo Dagasso **67.00**  ·  Joseph Liteta **34.00**  ·  Lorenzo Berardi **29.00**  ·  Gianluca Busio **34.00**  ·  Nicola Grandu **51.00**  ·  Akor Adams **9.50**  ·  M'Bala Nzola **19.00**  ·  Juan Rodriguez **23.00**  ·  Lion Lauberbach **9.00**  ·  Alfred Duncan **67.00**  ·  Richie Sagrado **34.00**  ·  Ridgeciano Haps **67.00**  ·  Alieu Fadera **51.00**  ·  Kike Perez **34.00**  ·  Giuseppe Aurelio **17.00**  ·  Toni Fernandez **15.00**  ·  Rufai Mohammed **23.00**  ·  Raphael Kofler **13.00**  ·  Thierry Correia **15.00**  ·  Lamine Dabo **51.00**  ·  Riccardo Ciervo **41.00**  ·  Ale Gomes **29.00**  ·  Joel Schingtienne **19.00**  ·  Ivan Sulev **17.00**  ·  Yael Trepy **12.00**  ·  Paul Mendy **11.00**  ·  Jose Ze Pedro **21.00**  ·  Demi Akarakiri **26.00**  ·  Simone Panada **51.00**  ·  Kevin Omoruyi **10.00**  ·  Alessandro Sugamele **17.00**  ·  Marton Prettenhoffer **13.00**  ·  Harry Winks **51.00**  ·  Yukinari Sugawara **67.00**  ·  Matias Moreno **19.00**  ·  Daniel Maldini **26.00**  ·  Roberto Gagliardini **29.00**  ·  Antoine Hainaut **41.00**  ·  Simon Sohm **51.00**  ·  Jacopo Fazzini **41.00**  ·  Toma Basic **34.00**  ·  Adam Obert **15.00**  ·  Alessandro Deiola **34.00**  ·  Michel Adopo **29.00**  ·  Yerry Mina **8.00**  ·  Thorir Johann Helgason **41.00**  ·  Armel Bella-Kotchap **23.00**  ·  Alessandro Romano **41.00**
+- **Home Player Shots:** Juan Rodriguez - 1 **2.00**  ·  Juan Rodriguez - 2 **6.00**  ·  Juan Rodriguez - 3 **19.00**  ·  Yukinari Sugawara - 1 **1.57**  ·  Yukinari Sugawara - 2 **3.50**  ·  Yukinari Sugawara - 3 **10.00**  ·  Yukinari Sugawara - 4 **21.00**  ·  Yanis Massolin - 1 **1.08**  ·  Paul Mendy - 1 **1.04**  ·  Daniel Maldini - 1 **1.02**  ·  Jacopo Fazzini - 1 **1.20**  ·  Alessandro Deiola - 1 **1.40**  ·  Alieu Fadera - 1 **1.40**  ·  Yerry Mina - 1 **1.22**  ·  Alessandro Romano - 1 **1.28**  ·  Giuseppe Aurelio - 1 **1.20**  ·  Kevin Omoruyi - 1 **1.05**  ·  Nicola Grandu - 1 **1.40**  ·  Michel Adopo - 1 **1.28**  ·  Harry Winks - 1 **1.57**  ·  Adam Obert - 1 **1.57**  ·  Demi Akarakiri - 1 **1.57**  ·  Ivan Sulev - 1 **1.33**  ·  Jose Ze Pedro - 1 **1.62**  ·  Joseph Liteta - 1 **1.57**  ·  Raphael Kofler - 1 **1.73**  ·  Yanis Massolin - 2 **1.40**  ·  Paul Mendy - 2 **1.22**  ·  Daniel Maldini - 2 **1.12**  ·  Jacopo Fazzini - 2 **1.83**  ·  Alessandro Deiola - 2 **2.75**  ·  Alieu Fadera - 2 **2.62**  ·  Yerry Mina - 2 **2.00**  ·  Alessandro Romano - 2 **2.20**  ·  Giuseppe Aurelio - 2 **1.83**  ·  Kevin Omoruyi - 2 **1.28**  ·  Nicola Grandu - 2 **2.62**  ·  Michel Adopo - 2 **2.20**  ·  Harry Winks - 2 **3.50**  ·  Adam Obert - 2 **3.50**  ·  Demi Akarakiri - 2 **3.50**  ·  Ivan Sulev - 2 **2.38**  ·  Jose Ze Pedro - 2 **3.75**  ·  Joseph Liteta - 2 **3.50**  ·  Raphael Kofler - 2 **4.33**  ·  Yanis Massolin - 3 **2.20**  ·  Paul Mendy - 3 **1.67**  ·  Daniel Maldini - 3 **1.40**  ·  Jacopo Fazzini - 3 **3.75**  ·  Alessandro Deiola - 3 **6.50**  ·  Alieu Fadera - 3 **6.50**  ·  Yerry Mina - 3 **4.00**  ·  Alessandro Romano - 3 **4.50**  ·  Giuseppe Aurelio - 3 **3.75**  ·  Kevin Omoruyi - 3 **1.83**  ·  Nicola Grandu - 3 **6.50**  ·  Michel Adopo - 3 **4.50**  ·  Harry Winks - 3 **10.00**  ·  Adam Obert - 3 **10.00**  ·  Demi Akarakiri - 3 **10.00**  ·  Ivan Sulev - 3 **5.50**  ·  Jose Ze Pedro - 3 **10.00**  ·  Joseph Liteta - 3 **10.00**  ·  Yanis Massolin - 4 **4.00**  ·  Paul Mendy - 4 **2.62**  ·  Daniel Maldini - 4 **1.91**  ·  Jacopo Fazzini - 4 **8.00**  ·  Alessandro Deiola - 4 **17.00**  ·  Alieu Fadera - 4 **15.00**  ·  Yerry Mina - 4 **9.00**  ·  Alessandro Romano - 4 **11.00**  ·  Yanis Massolin - 5 **8.00**  ·  Paul Mendy - 5 **4.50**  ·  Daniel Maldini - 5 **3.25**  ·  Yanis Massolin - 6 **17.00**  ·  Paul Mendy - 6 **9.00**  ·  Riccardo Ciervo - 1 **1.20**  ·  Riccardo Ciervo - 2 **1.83**  ·  Riccardo Ciervo - 3 **3.75**  ·  Riccardo Ciervo - 4 **8.00**  ·  Riccardo Ciervo - 5 **19.00**  ·  Giuseppe Aurelio - 4 **8.00**  ·  Kevin Omoruyi - 4 **3.00**  ·  Nicola Grandu - 4 **15.00**  ·  Raphael Kofler - 3 **13.00**  ·  Joseph Liteta - 4 **21.00**  ·  Adam Obert - 4 **21.00**  ·  Demi Akarakiri - 4 **21.00**  ·  Ivan Sulev - 4 **13.00**  ·  Harry Winks - 4 **21.00**  ·  Jose Ze Pedro - 4 **21.00**  ·  Michel Adopo - 4 **11.00**  ·  Kevin Omoruyi - 5 **5.50**  ·  Alessandro Romano - 5 **21.00**  ·  Jacopo Fazzini - 5 **19.00**  ·  Giuseppe Aurelio - 5 **19.00**  ·  Yerry Mina - 5 **21.00**  ·  Michel Adopo - 5 **21.00**  ·  Daniel Maldini - 6 **5.50**  ·  Kevin Omoruyi - 6 **11.00**  ·  Paul Mendy - 7 **17.00**  ·  Daniel Maldini - 7 **10.00**  ·  M'Bala Nzola - 1 **1.04**  ·  M'Bala Nzola - 2 **1.20**  ·  M'Bala Nzola - 3 **1.62**  ·  M'Bala Nzola - 4 **2.50**  ·  M'Bala Nzola - 5 **4.33**  ·  M'Bala Nzola - 6 **8.00**  ·  M'Bala Nzola - 7 **15.00**  ·  M'Bala Nzola - 8 **21.00**  ·  Alessandro Sugamele - 1 **1.07**  ·  Roberto Gagliardini - 1 **1.57**  ·  Alessandro Sugamele - 2 **1.40**  ·  Roberto Gagliardini - 2 **3.50**  ·  Alessandro Sugamele - 3 **2.10**  ·  Roberto Gagliardini - 3 **10.00**  ·  Alessandro Sugamele - 4 **3.75**  ·  Alessandro Sugamele - 5 **7.00**  ·  Roberto Gagliardini - 4 **21.00**  ·  Alessandro Sugamele - 6 **15.00**  ·  Daniel Maldini - 8 **19.00**  ·  Kevin Omoruyi - 7 **21.00**  ·  Yael Trepy - 1 **1.05**  ·  Marton Prettenhoffer - 1 **1.83**  ·  Yael Trepy - 2 **1.28**  ·  Marton Prettenhoffer - 2 **5.00**  ·  Yael Trepy - 3 **1.83**  ·  Marton Prettenhoffer - 3 **15.00**  ·  Yael Trepy - 4 **3.00**  ·  Yael Trepy - 5 **5.50**  ·  Yael Trepy - 6 **11.00**  ·  Yael Trepy - 7 **21.00**
+- **Away Player Shots:** Toni Fernandez - 1 **1.06**  ·  Toni Fernandez - 2 **1.33**  ·  Toni Fernandez - 3 **1.91**  ·  Toni Fernandez - 4 **3.40**  ·  Toni Fernandez - 5 **6.00**  ·  Toni Fernandez - 6 **13.00**  ·  Toni Fernandez - 7 **21.00**  ·  Pasquale Mazzocchi - 1 **1.57**  ·  Pasquale Mazzocchi - 2 **3.50**  ·  Pasquale Mazzocchi - 3 **10.00**  ·  Akor Adams - 1 **1.05**  ·  John Yeboah - 1 **1.01**  ·  Kike Perez - 1 **1.03**  ·  Albion Rrahmani - 1 **1.05**  ·  Lion Lauberbach - 1 **1.05**  ·  Gianluca Busio - 1 **1.08**  ·  Kornel Lisman - 1 **1.11**  ·  Simone Panada - 1 **1.67**  ·  Toma Basic - 1 **1.22**  ·  Alfred Duncan - 1 **1.28**  ·  Lorenzo Berardi - 1 **1.18**  ·  Thorir Johann Helgason - 1 **1.28**  ·  Antoine Hainaut - 1 **1.28**  ·  Ridgeciano Haps - 1 **1.28**  ·  Lamine Dabo - 1 **1.36**  ·  Richie Sagrado - 1 **1.40**  ·  Simon Sohm - 1 **1.40**  ·  Matteo Dagasso - 1 **1.50**  ·  Thierry Correia - 1 **2.00**  ·  Matias Moreno - 1 **2.00**  ·  Ale Gomes - 1 **2.38**  ·  Armel Bella-Kotchap - 1 **2.25**  ·  Joel Schingtienne - 1 **2.25**  ·  Redouane Halhal - 1 **2.25**  ·  Akor Adams - 2 **1.28**  ·  John Yeboah - 2 **1.10**  ·  Kike Perez - 2 **1.17**  ·  Albion Rrahmani - 2 **1.28**  ·  Lion Lauberbach - 2 **1.28**  ·  Gianluca Busio - 2 **1.44**  ·  Kornel Lisman - 2 **1.53**  ·  Simone Panada - 2 **4.00**  ·  Toma Basic - 2 **1.91**  ·  Alfred Duncan - 2 **2.20**  ·  Lorenzo Berardi - 2 **1.80**  ·  Thorir Johann Helgason - 2 **2.20**  ·  Antoine Hainaut - 2 **2.20**  ·  Ridgeciano Haps - 2 **2.20**  ·  Lamine Dabo - 2 **2.62**  ·  Richie Sagrado - 2 **2.62**  ·  Simon Sohm - 2 **2.62**  ·  Matteo Dagasso - 2 **3.25**  ·  Thierry Correia - 2 **6.00**  ·  Matias Moreno - 2 **5.50**  ·  Ale Gomes - 2 **8.00**  ·  Armel Bella-Kotchap - 2 **8.00**  ·  Joel Schingtienne - 2 **8.00**  ·  Redouane Halhal - 2 **8.00**  ·  Akor Adams - 3 **1.80**  ·  John Yeboah - 3 **1.33**  ·  Kike Perez - 3 **1.53**  ·  Albion Rrahmani - 3 **1.83**  ·  Lion Lauberbach - 3 **1.83**  ·  Gianluca Busio - 3 **2.25**  ·  Kornel Lisman - 3 **2.50**  ·  Simone Panada - 3 **11.00**  ·  Toma Basic - 3 **3.75**  ·  Alfred Duncan - 3 **4.50**  ·  Lorenzo Berardi - 3 **3.40**  ·  Thorir Johann Helgason - 3 **4.50**  ·  Antoine Hainaut - 3 **4.50**  ·  Ridgeciano Haps - 3 **4.50**  ·  Lamine Dabo - 3 **6.00**  ·  Richie Sagrado - 3 **6.50**  ·  Simon Sohm - 3 **6.50**  ·  Matteo Dagasso - 3 **8.00**  ·  Thierry Correia - 3 **19.00**  ·  Matias Moreno - 3 **17.00**  ·  Ale Gomes - 3 **21.00**  ·  Armel Bella-Kotchap - 3 **21.00**  ·  Joel Schingtienne - 3 **21.00**  ·  Redouane Halhal - 3 **21.00**  ·  Akor Adams - 4 **3.00**  ·  John Yeboah - 4 **1.80**  ·  Kike Perez - 4 **2.25**  ·  Albion Rrahmani - 4 **3.00**  ·  Lion Lauberbach - 4 **3.00**  ·  Gianluca Busio - 4 **4.00**  ·  Kornel Lisman - 4 **4.50**  ·  Toma Basic - 4 **9.00**  ·  Alfred Duncan - 4 **11.00**  ·  Lorenzo Berardi - 4 **7.00**  ·  Thorir Johann Helgason - 4 **11.00**  ·  Antoine Hainaut - 4 **11.00**  ·  Ridgeciano Haps - 4 **11.00**  ·  Akor Adams - 5 **5.50**  ·  John Yeboah - 5 **2.62**  ·  Kike Perez - 5 **3.75**  ·  Albion Rrahmani - 5 **5.50**  ·  Lion Lauberbach - 5 **5.50**  ·  Gianluca Busio - 5 **8.00**  ·  Akor Adams - 6 **11.00**  ·  John Yeboah - 6 **4.33**  ·  Kike Perez - 6 **7.00**  ·  Albion Rrahmani - 6 **11.00**  ·  Lion Lauberbach - 6 **11.00**  ·  Akor Adams - 7 **21.00**  ·  John Yeboah - 7 **8.00**  ·  Pasquale Mazzocchi - 4 **21.00**  ·  Lamine Dabo - 4 **15.00**  ·  Matteo Dagasso - 4 **21.00**  ·  Richie Sagrado - 4 **15.00**  ·  Simon Sohm - 4 **15.00**  ·  Kornel Lisman - 5 **10.00**  ·  Toma Basic - 5 **19.00**  ·  Kike Perez - 7 **13.00**  ·  John Yeboah - 8 **15.00**  ·  Alfred Duncan - 5 **21.00**  ·  Ridgeciano Haps - 5 **21.00**  ·  Thorir Johann Helgason - 5 **21.00**  ·  Antoine Hainaut - 5 **21.00**  ·  Lion Lauberbach - 7 **21.00**  ·  Lorenzo Berardi - 5 **15.00**  ·  Kornel Lisman - 6 **21.00**  ·  Gianluca Busio - 6 **17.00**  ·  Albion Rrahmani - 7 **21.00**  ·  Kike Perez - 8 **21.00**  ·  John Yeboah - 9 **21.00**  ·  Juan Jesus - 1 **2.38**  ·  Juan Jesus - 2 **8.00**  ·  Juan Jesus - 3 **21.00**  ·  Rufai Mohammed - 1 **2.25**  ·  Rufai Mohammed - 2 **8.00**  ·  Rufai Mohammed - 3 **21.00**
+- **Anytime Goal Scorer:** Albion Rrahmani **3.10**  ·  John Yeboah **3.10**  ·  Kornel Lisman **4.75**  ·  Redouane Halhal **13.00**  ·  Yanis Massolin **5.00**  ·  Matteo Dagasso **7.50**  ·  Joseph Liteta **8.00**  ·  Lorenzo Berardi **4.75**  ·  Gianluca Busio **4.75**  ·  Nicola Grandu **6.50**  ·  Akor Adams **3.00**  ·  M'Bala Nzola **3.00**  ·  Juan Rodriguez **13.00**  ·  Lion Lauberbach **3.10**  ·  Alfred Duncan **7.50**  ·  Richie Sagrado **6.50**  ·  Ridgeciano Haps **7.50**  ·  Pasquale Mazzocchi **8.00**  ·  Alieu Fadera **6.50**  ·  Kike Perez **4.00**  ·  Giuseppe Aurelio **5.00**  ·  Toni Fernandez **3.25**  ·  Rufai Mohammed **13.00**  ·  Raphael Kofler **10.00**  ·  Thierry Correia **13.00**  ·  Lamine Dabo **6.50**  ·  Riccardo Ciervo **5.00**  ·  Ale Gomes **15.00**  ·  Joel Schingtienne **13.00**  ·  Ivan Sulev **6.00**  ·  Yael Trepy **3.10**  ·  Juan Jesus **15.00**  ·  Paul Mendy **2.75**  ·  Jose Ze Pedro **11.00**  ·  Demi Akarakiri **8.00**  ·  Simone Panada **9.00**  ·  Kevin Omoruyi **3.10**  ·  Alessandro Sugamele **3.50**  ·  Marton Prettenhoffer **11.00**  ·  Harry Winks **8.00**  ·  Yukinari Sugawara **8.00**  ·  Matias Moreno **13.00**  ·  Daniel Maldini **2.75**  ·  Roberto Gagliardini **8.00**  ·  Antoine Hainaut **6.50**  ·  Simon Sohm **6.50**  ·  Jacopo Fazzini **5.00**  ·  Toma Basic **6.00**  ·  Adam Obert **11.00**  ·  Alessandro Deiola **9.00**  ·  Michel Adopo **8.00**  ·  Yerry Mina **6.50**  ·  Thorir Johann Helgason **7.50**  ·  Armel Bella-Kotchap **13.00**  ·  Alessandro Romano **6.50**
+- **Player to Score or Assist:** Albion Rrahmani **2.30**  ·  John Yeboah **2.10**  ·  Kornel Lisman **3.00**  ·  Redouane Halhal **7.50**  ·  Yanis Massolin **3.25**  ·  Matteo Dagasso **4.75**  ·  Joseph Liteta **4.00**  ·  Lorenzo Berardi **3.10**  ·  Gianluca Busio **3.40**  ·  Nicola Grandu **3.25**  ·  Akor Adams **2.38**  ·  M'Bala Nzola **2.38**  ·  Juan Rodriguez **9.00**  ·  Lion Lauberbach **2.50**  ·  Alfred Duncan **4.75**  ·  Richie Sagrado **4.33**  ·  Ridgeciano Haps **3.50**  ·  Pasquale Mazzocchi **4.00**  ·  Alieu Fadera **3.50**  ·  Kike Perez **2.75**  ·  Giuseppe Aurelio **3.25**  ·  Toni Fernandez **2.50**  ·  Rufai Mohammed **7.50**  ·  Raphael Kofler **7.00**  ·  Thierry Correia **5.50**  ·  Lamine Dabo **4.00**  ·  Riccardo Ciervo **2.88**  ·  Ale Gomes **8.50**  ·  Joel Schingtienne **7.50**  ·  Ivan Sulev **4.50**  ·  Yael Trepy **2.40**  ·  Juan Jesus **8.50**  ·  Paul Mendy **2.30**  ·  Jose Ze Pedro **6.50**  ·  Demi Akarakiri **4.00**  ·  Simone Panada **4.33**  ·  Kevin Omoruyi **2.40**  ·  Alessandro Sugamele **2.60**  ·  Marton Prettenhoffer **7.00**  ·  Harry Winks **4.50**  ·  Yukinari Sugawara **4.00**  ·  Matias Moreno **8.50**  ·  Daniel Maldini **2.20**  ·  Roberto Gagliardini **4.50**  ·  Antoine Hainaut **3.50**  ·  Simon Sohm **4.33**  ·  Jacopo Fazzini **3.10**  ·  Toma Basic **4.00**  ·  Adam Obert **5.00**  ·  Alessandro Deiola **5.50**  ·  Michel Adopo **4.75**  ·  Yerry Mina **5.50**  ·  Thorir Johann Helgason **3.75**  ·  Armel Bella-Kotchap **9.50**  ·  Alessandro Romano **3.50**
+
+## Estadísticas de equipo
+| | Cagliari (total) | Cagliari en casa | Venezia (total) | Venezia fuera |
+|---|---|---|---|---|
+| Partidos analizados | 15 | 8 | 15 | 7 |
+| Forma (últimos 5) | DDVDD | DVDEV | EDVDD | DDDDD |
+| Balance | 6V 1E 8D | 3V 1E 4D | 3V 1E 11D | 0V 0E 7D |
+| Goles a favor / partido | 0,80 | 0,62 | 0,80 | 0,57 |
+| Goles en contra / partido | 1,33 | 0,88 | 1,93 | 2,29 |
+| Goles a favor 1ª parte | 0,47 | 0,50 | 0,27 | 0,29 |
+| Goles a favor 2ª parte | 0,33 | 0,12 | 0,53 | 0,29 |
+| Goles en contra 1ª parte | 0,60 | 0,38 | 0,80 | 1,14 |
+| Goles en contra 2ª parte | 0,73 | 0,50 | 1,13 | 1,14 |
+| Más de 1,5 goles | 53% | 38% | 73% | 71% |
+| Más de 2,5 goles | 33% | 12% | 47% | 57% |
+| Más de 3,5 goles | 13% | 0% | 33% | 43% |
+| Ambos marcan | 33% | 25% | 40% | 43% |
+| Portería a cero | 33% | 38% | 13% | 0% |
+| Se queda sin marcar | 33% | 38% | 53% | 57% |
+| xG a favor | 1,11 | 0,77 | 1,41 | 1,40 |
+| xG en contra | 1,75 | 1,87 | 1,89 | 1,71 |
+| Tiros / partido | 11,2 | 11,8 | 14,1 | 13,3 |
+| Tiros a puerta / partido | 3,7 | 3,2 | 4,3 | 3,0 |
+| Tiros recibidos | 17,3 | 17,9 | 15,3 | 15,0 |
+| Tiros a puerta recibidos | 5,4 | 5,8 | 6,1 | 6,9 |
+| Posesión media % | 43 | 45 | 51 | 52 |
+| Córners a favor | 3,7 | 3,9 | 4,0 | 3,9 |
+| Córners en contra | 5,9 | 6,5 | 5,4 | 5,4 |
+| Córners a favor 1ª parte | 1,2 | 1,4 | 1,9 | 1,3 |
+| Córners a favor 2ª parte | 2,5 | 2,5 | 2,1 | 2,6 |
+| Córners totales del partido | 9,6 | 10,4 | 9,4 | 9,3 |
+| Córners totales 1ª parte | 3,5 | 3,8 | 4,1 | 4,4 |
+| Córners totales 2ª parte | 6,1 | 6,6 | 5,3 | 4,9 |
+| Más de 8,5 córners | 53% | 62% | 67% | 57% |
+| Más de 9,5 córners | 40% | 50% | 40% | 43% |
+| Más de 10,5 córners | 33% | 38% | 27% | 29% |
+| Faltas cometidas | 12,3 | 12,0 | 9,9 | 10,0 |
+| Faltas recibidas | 9,6 | 11,0 | 10,1 | 12,3 |
+| Amarillas propias | 1,5 | 2,0 | 1,8 | 1,6 |
+| Amarillas del rival | 1,2 | 1,8 | 1,3 | 1,0 |
+| Rojas / partido | 0,07 | 0,00 | 0,00 | 0,00 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Cagliari | Recibe Cagliari | Tarjetas Cagliari | Goles Venezia | Recibe Venezia | Tarjetas Venezia |
+|---|---|---|---|---|---|---|
+| 1-15' | 1 | 3 | 2 | 1 | 2 | 1 |
+| 16-30' | 5 | 3 | 0 | 2 | 6 | 4 |
+| 31-45' | 1 | 3 | 2 | 1 | 4 | 7 |
+| 46-60' | 2 | 3 | 4 | 2 | 7 | 4 |
+| 61-75' | 1 | 1 | 4 | 3 | 4 | 3 |
+| 76-90' | 2 | 7 | 14 | 3 | 6 | 8 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+**Cagliari:** Riyad Idrissi (baja, Jumpers Knee)
+**Venezia:** M. Šverko (baja, Hip Injury)
+
+## Enfrentamientos directos recientes
+- 2025-05-18 · Serie A: Cagliari 3-0 Venezia
+- 2024-12-22 · Serie A: Venezia 2-1 Cagliari
+- 2023-05-27 · Serie B: Cagliari 2-1 Venezia
+- 2023-02-25 · Serie B: Venezia 0-0 Cagliari
+- 2022-10-01 · Serie B: Cagliari 1-4 Venezia
+- 2022-05-22 · Serie A: Venezia 0-0 Cagliari
+
+## Últimos partidos de Cagliari
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-11-30 | Serie A | Cagliari 0-1 AC Milan | casa | 2-7 | 13 (3) - 14 (4) | 2-1 |
+| 2026-11-21 | Serie A | Como 2-0 Cagliari | fuera | 3-3 | 6 (1) - 10 (6) | 0-0 |
+| 2026-11-07 | Serie A | Cagliari 1-0 Frosinone | casa | 3-13 | 14 (4) - 29 (9) | 3-3 |
+| 2026-11-01 | Serie A | Lazio 2-1 Cagliari | fuera | 2-2 | 9 (3) - 11 (4) | 2-1 |
+| 2026-10-27 | Serie A | AS Roma 4-2 Cagliari | fuera | 8-7 | 19 (8) - 20 (8) | 1-0 |
+| 2026-10-24 | Serie A | Cagliari 0-2 Bologna | casa | 1-6 | 4 (1) - 10 (5) | 3-1 |
+
+## Jugadores de Cagliari
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| E. Caprile | G | 14 | 1270 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| A. Romano | M | 15 | 1258 | 1 | 0 | 16 | 1,1 | 8 | 0,5 | 21 | 11 | 0,7 | 0 | 0 |
+| M. Adopo | M | 15 | 1256 | 1 | 2 | 10 | 0,7 | 6 | 0,4 | 14 | 6 | 0,4 | 1 | 0 |
+| A. Obert | M | 14 | 1216 | 0 | 1 | 6 | 0,4 | 2 | 0,1 | 10 | 8 | 0,6 | 0 | 1 |
+| J. Rodríguez | D | 15 | 1210 | 0 | 0 | 7 | 0,5 | 2 | 0,1 | 15 | 6 | 0,4 | 2 | 0 |
+| Zé Pedro | D | 14 | 1140 | 0 | 0 | 5 | 0,4 | 0 | 0,0 | 11 | 2 | 0,1 | 3 | 0 |
+| A. Deiola | M | 15 | 1034 | 1 | 0 | 11 | 0,7 | 1 | 0,1 | 12 | 5 | 0,3 | 3 | 0 |
+| P. Mendy | F | 15 | 1017 | 2 | 2 | 25 | 1,7 | 9 | 0,6 | 28 | 16 | 1,1 | 0 | 0 |
+| D. Maldini | F | 15 | 925 | 5 | 0 | 17 | 1,1 | 7 | 0,5 | 10 | 16 | 1,1 | 2 | 0 |
+| H. Winks | M | 11 | 888 | 0 | 0 | 4 | 0,4 | 3 | 0,3 | 12 | 8 | 0,7 | 1 | 0 |
+| J. Fazzini | M | 11 | 577 | 0 | 1 | 8 | 0,7 | 1 | 0,1 | 7 | 7 | 0,6 | 3 | 0 |
+| R. Kofler | D | 9 | 479 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 1 | 3 | 0,3 | 0 | 0 |
+| A. Fadera | M | 12 | 449 | 0 | 2 | 9 | 0,8 | 2 | 0,2 | 11 | 15 | 1,2 | 1 | 0 |
+| Y. Mina | D | 4 | 360 | 0 | 0 | 3 | 0,8 | 1 | 0,2 | 3 | 3 | 0,8 | 0 | 0 |
+| M&apos;Bala Nzola | F | 6 | 243 | 2 | 0 | 7 | 1,2 | 3 | 0,5 | 5 | 5 | 0,8 | 0 | 0 |
+| Y. Sugawara | M | 6 | 231 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 2 | 2 | 0,3 | 0 | 0 |
+| N. Grandu | M | 3 | 174 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 2 | 0,7 | 2 | 0 |
+| Y. Trepy | F | 6 | 166 | 0 | 0 | 7 | 1,2 | 3 | 0,5 | 3 | 2 | 0,3 | 0 | 0 |
+| Y. Massolin | M | 4 | 158 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 3 | 0,8 | 0 | 0 |
+| Kevin Carlos | F | 7 | 147 | 0 | 0 | 4 | 0,6 | 2 | 0,3 | 2 | 3 | 0,4 | 1 | 0 |
+
+## Últimos partidos de Venezia
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-11-27 | Serie A | Venezia 0-0 Bologna | casa | 3-6 | 14 (5) - 13 (6) | 3-3 |
+| 2026-11-22 | Serie A | Juventus 4-0 Venezia | fuera | 2-5 | 13 (1) - 12 (8) | 0-0 |
+| 2026-11-06 | Serie A | Venezia 2-1 Udinese | casa | 3-7 | 15 (4) - 13 (5) | 1-1 |
+| 2026-11-01 | Serie A | Como 1-0 Venezia | fuera | 1-8 | 7 (1) - 19 (4) | 2-1 |
+| 2026-10-28 | Serie A | Venezia 0-2 Inter | casa | 3-6 | 12 (4) - 16 (2) | 0-2 |
+| 2026-10-25 | Serie A | Genoa 1-0 Venezia | fuera | 10-2 | 19 (5) - 7 (4) | 0-1 |
+
+## Jugadores de Venezia
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| F. Stanković | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| A. Adams | F | 15 | 1201 | 4 | 1 | 36 | 2,4 | 17 | 1,1 | 17 | 6 | 0,4 | 0 | 0 |
+| A. Hainaut | M | 14 | 1194 | 2 | 2 | 17 | 1,2 | 4 | 0,3 | 17 | 10 | 0,7 | 1 | 0 |
+| Kike Pérez | M | 14 | 1110 | 1 | 0 | 17 | 1,2 | 7 | 0,5 | 24 | 19 | 1,4 | 3 | 0 |
+| S. Sohm | M | 14 | 1043 | 0 | 1 | 5 | 0,4 | 2 | 0,1 | 8 | 8 | 0,6 | 3 | 0 |
+| R. Halhal | D | 12 | 1036 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 15 | 6 | 0,5 | 1 | 0 |
+| J. Yeboah | F | 14 | 948 | 2 | 0 | 33 | 2,4 | 11 | 0,8 | 3 | 17 | 1,2 | 0 | 0 |
+| M. Moreno | D | 11 | 855 | 0 | 0 | 5 | 0,5 | 0 | 0,0 | 12 | 5 | 0,5 | 3 | 0 |
+| Juan Jesus | D | 10 | 831 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 10 | 2 | 0,2 | 4 | 0 |
+| R. Haps | M | 12 | 689 | 0 | 1 | 6 | 0,5 | 1 | 0,1 | 2 | 11 | 0,9 | 1 | 0 |
+| G. Busio | M | 9 | 636 | 0 | 2 | 11 | 1,2 | 4 | 0,4 | 3 | 9 | 1,0 | 1 | 0 |
+| Joel Schingtienne | D | 8 | 569 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 3 | 0 | 0,0 | 3 | 0 |
+| T. Bašić | M | 8 | 510 | 1 | 0 | 7 | 0,9 | 3 | 0,4 | 1 | 6 | 0,8 | 1 | 0 |
+| Þ. Helgason | M | 9 | 403 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 7 | 1 | 0,1 | 0 | 0 |
+| A. Bella-Kotchap | D | 6 | 390 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 3 | 8 | 1,3 | 0 | 0 |
+| R. Sagrado | D | 9 | 388 | 2 | 1 | 4 | 0,4 | 2 | 0,2 | 3 | 5 | 0,6 | 1 | 0 |
+| L. Lauberbach | F | 11 | 352 | 0 | 0 | 8 | 0,7 | 4 | 0,4 | 2 | 4 | 0,4 | 0 | 0 |
+| Thierry Correia | M | 7 | 315 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 6 | 6 | 0,9 | 1 | 0 |
+| P. Mazzocchi | M | 5 | 274 | 0 | 1 | 2 | 0,4 | 0 | 0,0 | 3 | 1 | 0,2 | 1 | 0 |
+| A. Rrahmani | F | 12 | 247 | 0 | 0 | 6 | 0,5 | 2 | 0,2 | 2 | 3 | 0,2 | 1 | 0 |

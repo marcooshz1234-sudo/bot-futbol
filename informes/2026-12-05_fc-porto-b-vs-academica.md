@@ -1,12 +1,12 @@
 # FC Porto B – Academica
 **Segunda Liga** · Regular Season - 13 · 05/12/2026 12:00 (hora España) · Estadio Dr. Jorge Sampaio
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:52_
+_Actualizadas: 04/12 21:20_
 
-- **1X2:** 1 **2.75**  ·  X **3.10**  ·  2 **2.30**
+- **1X2:** 1 **2.80**  ·  X **3.20**  ·  2 **2.20**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.33**  ·  X2 **1.36**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
@@ -22,33 +22,35 @@ _Actualizadas: 04/12 08:52_
 - **Goles del local:**
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **6.50** · menos **1.11**
+    - 2,5: más **7.00** · menos **1.10**
 - **Goles del visitante:**
     - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.25** · menos **1.57**
-    - 2,5: más **5.50** · menos **1.14**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
     - 9,5: más **1.73** · menos **2.00**
-    - 10: más **2.00** · menos **1.80**
-- **Córners 1X2:** 1 **2.75**  ·  X **8.50**  ·  2 **1.57**
-- **1X2 descanso:** 1 **3.40**  ·  X **2.20**  ·  2 **3.00**
+    - 10: más **1.88** · menos **1.92**
+    - 10,5: más **2.10** · menos **1.67**
+- **Córners 1X2:** 1 **2.60**  ·  X **8.50**  ·  2 **1.62**
+- **1X2 descanso:** 1 **3.50**  ·  X **2.20**  ·  2 **3.00**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.22** · menos **4.00**
+    - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.10** · menos **1.67**
     - 2,5: más **4.50** · menos **1.18**
     - 3,5: más **13.00** · menos **1.04**
 - **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
 - **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
 - **To Win Either Half:** 1 **1.91**  ·  2 **1.73**
-- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **3.75**
+- **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **3.50**
 - **Win Both Halves:** 1 **11.00**  ·  2 **8.00**
-- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.75**  ·  Home/No **5.00**  ·  Draw/No **10.00**  ·  Away/No **4.33**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.40**
+- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **4.75**  ·  Home/No **5.50**  ·  Draw/No **10.00**  ·  Away/No **4.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.38**
 - **Home Corners Over/Under:**
-    - 4,5: más **2.20** · menos **1.62**
+    - 4,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
-    - 5,5: más **1.91** · menos **1.80**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.92**  ·  Menos de 4.5 **1.88**
+    - 5,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.85**  ·  Menos de 4.5 **1.95**
 
 ## Estadísticas de equipo
 | | FC Porto B (total) | FC Porto B en casa | Academica (total) | Academica fuera |

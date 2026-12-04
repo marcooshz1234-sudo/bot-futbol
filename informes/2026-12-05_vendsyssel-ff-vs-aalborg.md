@@ -1,19 +1,19 @@
 # Vendsyssel FF – Aalborg
 **1. Division** · Regular Season - 17 · 05/12/2026 13:30 (hora España) · Nord Energi Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:53_
+_Actualizadas: 04/12 21:20_
 
-- **1X2:** 1 **3.40**  ·  X **3.40**  ·  2 **2.05**
-- **Doble oportunidad:** 1X **1.70**  ·  12 **1.28**  ·  X2 **1.36**
+- **1X2:** 1 **3.20**  ·  X **3.60**  ·  2 **2.05**
+- **Doble oportunidad:** 1X **1.73**  ·  12 **1.28**  ·  X2 **1.36**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **12.00**
-    - 1,5: más **1.25** · menos **3.75**
-    - 2,5: más **1.80** · menos **2.00**
-    - 3,5: más **3.00** · menos **1.36**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.22** · menos **4.00**
+    - 2,5: más **1.75** · menos **2.05**
+    - 3,5: más **2.75** · menos **1.40**
     - 4,5: más **5.50** · menos **1.14**
     - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
@@ -21,14 +21,14 @@ _Actualizadas: 04/12 08:53_
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **6.50** · menos **1.11**
 - **Goles del local:**
-    - 0,5: más **1.44** · menos **2.62**
-    - 1,5: más **3.25** · menos **1.33**
-    - 2,5: más **9.00** · menos **1.07**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **7.00** · menos **1.10**
 - **Goles del visitante:**
-    - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.20** · menos **1.62**
-    - 2,5: más **5.00** · menos **1.17**
-    - 3,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **11.00** · menos **1.05**
 - **1X2 descanso:** 1 **3.75**  ·  X **2.25**  ·  2 **2.62**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**

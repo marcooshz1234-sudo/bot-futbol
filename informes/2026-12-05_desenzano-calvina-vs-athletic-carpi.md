@@ -1,10 +1,10 @@
 # Desenzano Calvina – Athletic Carpi
 **Serie C** · Girone A - 17 · 05/12/2026 14:30 (hora España) · Stadio Tre Stelle-Francesco Ghizzi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:53_
+_Actualizadas: 04/12 21:20_
 
 - **1X2:** 1 **2.30**  ·  X **3.20**  ·  2 **2.75**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.28**  ·  X2 **1.50**

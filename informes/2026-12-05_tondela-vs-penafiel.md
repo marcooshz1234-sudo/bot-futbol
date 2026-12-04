@@ -1,16 +1,16 @@
 # Tondela – Penafiel
 **Segunda Liga** · Regular Season - 13 · 05/12/2026 12:00 (hora España) · Estádio João Cardoso
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:52_
+_Actualizadas: 04/12 21:20_
 
-- **1X2:** 1 **2.10**  ·  X **3.30**  ·  2 **3.00**
+- **1X2:** 1 **1.95**  ·  X **3.20**  ·  2 **3.50**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.33**  ·  X2 **1.73**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
-    - 0,5: más **1.07** · menos **8.50**
+    - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.33** · menos **3.25**
     - 2,5: más **2.10** · menos **1.70**
     - 3,5: más **3.75** · menos **1.25**
@@ -29,7 +29,7 @@ _Actualizadas: 04/12 08:52_
     - 1,5: más **3.50** · menos **1.28**
     - 2,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
-    - 9,5: más **1.91** · menos **1.80**
+    - 9,5: más **1.98** · menos **1.82**
 - **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.10**
 - **1X2 descanso:** 1 **2.62**  ·  X **2.10**  ·  2 **4.33**
 - **Goals Over/Under - Second Half:**

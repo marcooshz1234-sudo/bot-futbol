@@ -1,12 +1,12 @@
 # Hillerød – HB Koge
 **1. Division** · Regular Season - 17 · 05/12/2026 13:00 (hora España) · Helsingor Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:52_
+_Actualizadas: 04/12 21:20_
 
-- **1X2:** 1 **2.70**  ·  X **3.30**  ·  2 **2.45**
+- **1X2:** 1 **2.70**  ·  X **3.50**  ·  2 **2.35**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.28**  ·  X2 **1.50**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
@@ -29,6 +29,8 @@ _Actualizadas: 04/12 08:52_
     - 1,5: más **2.10** · menos **1.67**
     - 2,5: más **4.50** · menos **1.18**
     - 3,5: más **13.00** · menos **1.04**
+- **Córners más/menos:**
+    - 9,5: más **2.00** · menos **1.73**
 - **1X2 descanso:** 1 **3.25**  ·  X **2.30**  ·  2 **3.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**

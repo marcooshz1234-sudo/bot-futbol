@@ -1,6 +1,6 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 710 · aciertos: 446 (63%) · beneficio a 1 € por pick: -64.23 €
+Picks ya jugados: 711 · aciertos: 446 (63%) · beneficio a 1 € por pick: -65.23 €
 
 ## Por tipo
 
@@ -11,7 +11,7 @@ Picks ya jugados: 710 · aciertos: 446 (63%) · beneficio a 1 € por pick: -64.
 | resultado | 92 | 144 | 64% | -3.36 € |
 | tarjetas | 20 | 35 | 57% | -3.58 € |
 | tiros | 7 | 14 | 50% | -2.07 € |
-| corners | 15 | 31 | 48% | -6.57 € |
+| corners | 15 | 32 | 47% | -7.57 € |
 | fueras de juego | 1 | 7 | 14% | -5.56 € |
 | tiros a puerta | 0 | 2 | 0% | -2.00 € |
 
@@ -54,8 +54,12 @@ Picks ya jugados: 710 · aciertos: 446 (63%) · beneficio a 1 € por pick: -64.
 | Player Fouls Committed · Koki Machida - 1 | 1 | 3 | 33% |
 | Home Team Total Cards · Over 0.5 | 1 | 4 | 25% |
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
+| Away Corners Over/Under · Over 4.5 | 0 | 3 | 0% |
 
 ## Últimos días
+
+### 2026-12-04 · 0/1
+- ❌ FCSB hace más de 4,5 córners · 1.73 (0-2)
 
 ### 2026-12-03 · 5/5
 - ✅ Sassuolo hace más de 2,5 córners · 1.67 (2-1)
@@ -126,18 +130,4 @@ Picks ya jugados: 710 · aciertos: 446 (63%) · beneficio a 1 € por pick: -64.
 - ✅ Cambuur o empate · 1.50 (2-2)
 - ❌ Gana el Cambuur · 2.15 (2-2)
 - ✅ Gana el Valladolid · 1.73 (3-1)
-
-### 2026-11-27 · 6/12
-- ❌ Gana el Petrolul Ploiesti · 2.10 (0-1)
-- ❌ Petrolul Ploiesti o empate · 1.33 (0-1)
-- ✅ Más de 1,5 goles en la 2ª parte del Werder Bremen–Borussia Mönchengladbach · 1.67 (3-3)
-- ✅ Werder Bremen marca 2 o más · 1.53 (3-3)
-- ❌ Gana el Werder Bremen · 1.67 (3-3)
-- ❌ Gana el Bologna · 2.20 (0-0)
-- ✅ Pathe Mboup: 2+ tiros · 1.57 (1-0)
-- ✅ Tommaso Pobega: 1+ tiros · 1.25 (0-0)
-- ✅ Akor Adams: 2+ tiros · 1.28 (0-0)
-- ❌ Liam Delap: 2+ tiros · 1.30 (3-2)
-- ✅ Nottingham Forest ve más de 1,5 tarjetas · 1.57 (3-2)
-- ❌ Chelsea hace más de 0,5 fueras de juego · 1.44 (3-2)
 

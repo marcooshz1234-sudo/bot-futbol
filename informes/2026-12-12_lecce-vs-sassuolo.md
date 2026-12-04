@@ -1,0 +1,176 @@
+# Lecce – Sassuolo
+**Serie A** · Regular Season - 15 · 12/12/2026 18:00 (hora España) · Stadio Via del Mare
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
+
+## Cuotas Bet365
+_Actualizadas: 04/12 21:23_
+
+- **1X2:** 1 **2.62**  ·  X **3.30**  ·  2 **2.55**
+- **Doble oportunidad:** 1X **1.50**  ·  12 **1.33**  ·  X2 **1.44**
+- **Ambos marcan:** Sí **1.67**  ·  No **2.10**
+- **Goles más/menos:**
+    - 0,5: más **1.05** · menos **11.00**
+    - 1,5: más **1.25** · menos **4.00**
+    - 2,5: más **1.80** · menos **2.00**
+    - 3,5: más **3.20** · menos **1.36**
+    - 4,5: más **5.50** · menos **1.14**
+    - 5,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del visitante:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **1X2 descanso:** 1 **3.20**  ·  X **2.20**  ·  2 **3.10**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **1.83**  ·  2 **1.80**
+- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **3.50**
+- **Win Both Halves:** 1 **10.00**  ·  2 **9.00**
+- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.75**  ·  Home/No **5.00**  ·  Draw/No **11.00**  ·  Away/No **4.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.60**
+- **Away Player Shots On Target Total:** Rafael Obrador **101.00**  ·  Omri Gandelman **10.00**  ·  Joel Monteiro **34.00**  ·  Kristian Thorstvedt **23.00**  ·  Duje Caleta-Car **17.00**  ·  Oumar Ngom **34.00**  ·  Jay Idzes **12.00**  ·  Olaf Gorter **41.00**  ·  Nemanja Matic **41.00**  ·  Nikola Stulic **10.00**  ·  Konan N'dri **34.00**  ·  Domenico Berardi **26.00**  ·  Nicholas Pierini **34.00**  ·  Armand Lauriente **29.00**  ·  Cristian Volpato **41.00**  ·  Josh Doig **67.00**  ·  Andrea Ghion **51.00**  ·  Luca Lipani **34.00**  ·  Edoardo Pieragnolo **81.00**  ·  Cas Odenthal **17.00**  ·  Ignace van der Brempt **81.00**  ·  Ali Dembele **67.00**  ·  Kieron Bowie **13.00**  ·  Laurs Skjellerup **17.00**  ·  Corrie Ndaba **41.00**  ·  Benjamin Dominguez **34.00**  ·  Simone Cinquegrano **67.00**  ·  Jamil Siebert **15.00**  ·  Danilo Veiga **51.00**  ·  Oliveira Tiago Gabriel **15.00**  ·  Willem Geubbels **12.00**  ·  Gabriel Kulla **17.00**  ·  Francisco Paco Esteban **15.00**  ·  Amar Ahmed Fatah **29.00**  ·  Darryl Bakola **26.00**  ·  Sebastiano Esposito **15.00**  ·  Youssef Maleh **17.00**  ·  Sebastian Walukiewicz **21.00**  ·  Ibrahim Sulemana **41.00**  ·  Antonino Gallo **51.00**  ·  Gaby Jean **15.00**  ·  Lassana Coulibaly **23.00**  ·  Kialonda Gaspar **12.00**  ·  Sadik Fofana **11.00**  ·  Medon Berisha **29.00**  ·  Mohamed Kaba **51.00**  ·  Fali Cande **11.00**  ·  Elijah Scott **12.00**
+- **Home Player Shots:** Nikola Stulic - 1 **1.02**  ·  Francisco Paco Esteban - 1 **1.05**  ·  Willem Geubbels - 1 **1.06**  ·  Medon Berisha - 1 **1.03**  ·  Omri Gandelman - 1 **1.04**  ·  Konan N'Dri - 1 **1.05**  ·  Youssef Maleh - 1 **1.12**  ·  Lassana Coulibaly - 1 **1.44**  ·  Mohamed Kaba - 1 **1.22**  ·  Olaf Gorter - 1 **1.40**  ·  Sadik Fofana - 1 **1.50**  ·  Oumar Ngom - 1 **1.57**  ·  Kialonda Gaspar - 1 **1.50**  ·  Corrie Ndaba - 1 **1.62**  ·  Danilo Veiga - 1 **1.62**  ·  Oliveira Tiago Gabriel - 1 **1.83**  ·  Antonino Gallo - 1 **1.67**  ·  Gaby Jean - 1 **1.83**  ·  Jamil Siebert - 1 **1.83**  ·  Nikola Stulic - 2 **1.12**  ·  Francisco Paco Esteban - 2 **1.28**  ·  Willem Geubbels - 2 **1.30**  ·  Medon Berisha - 2 **1.17**  ·  Omri Gandelman - 2 **1.25**  ·  Konan N'Dri - 2 **1.25**  ·  Youssef Maleh - 2 **1.62**  ·  Lassana Coulibaly - 2 **2.75**  ·  Mohamed Kaba - 2 **1.91**  ·  Olaf Gorter - 2 **2.62**  ·  Sadik Fofana - 2 **3.25**  ·  Oumar Ngom - 2 **3.50**  ·  Kialonda Gaspar - 2 **3.25**  ·  Corrie Ndaba - 2 **3.75**  ·  Danilo Veiga - 2 **3.75**  ·  Oliveira Tiago Gabriel - 2 **5.00**  ·  Antonino Gallo - 2 **4.00**  ·  Gaby Jean - 2 **5.00**  ·  Jamil Siebert - 2 **5.00**  ·  Nikola Stulic - 3 **1.40**  ·  Francisco Paco Esteban - 3 **1.80**  ·  Willem Geubbels - 3 **1.91**  ·  Medon Berisha - 3 **1.53**  ·  Omri Gandelman - 3 **1.73**  ·  Konan N'Dri - 3 **1.73**  ·  Youssef Maleh - 3 **2.75**  ·  Lassana Coulibaly - 3 **7.00**  ·  Mohamed Kaba - 3 **3.75**  ·  Olaf Gorter - 3 **6.00**  ·  Sadik Fofana - 3 **8.00**  ·  Oumar Ngom - 3 **10.00**  ·  Kialonda Gaspar - 3 **8.00**  ·  Danilo Veiga - 3 **10.00**  ·  Oliveira Tiago Gabriel - 3 **15.00**  ·  Nikola Stulic - 4 **1.91**  ·  Francisco Paco Esteban - 4 **3.00**  ·  Willem Geubbels - 4 **3.25**  ·  Medon Berisha - 4 **2.25**  ·  Omri Gandelman - 4 **2.62**  ·  Konan N'Dri - 4 **2.75**  ·  Youssef Maleh - 4 **5.50**  ·  Lassana Coulibaly - 4 **17.00**  ·  Nikola Stulic - 5 **3.25**  ·  Francisco Paco Esteban - 5 **5.50**  ·  Willem Geubbels - 5 **6.00**  ·  Medon Berisha - 5 **3.75**  ·  Omri Gandelman - 5 **4.50**  ·  Ali Dembele - 1 **1.62**  ·  Ali Dembele - 2 **3.75**  ·  Ali Dembele - 3 **11.00**  ·  Corrie Ndaba - 3 **11.00**  ·  Nikola Stulic - 6 **5.50**  ·  Francisco Paco Esteban - 6 **11.00**  ·  Jamil Siebert - 3 **15.00**  ·  Gaby Jean - 3 **15.00**  ·  Antonino Gallo - 3 **11.00**  ·  Danilo Veiga - 4 **21.00**  ·  Kialonda Gaspar - 4 **19.00**  ·  Mohamed Kaba - 4 **9.00**  ·  Olaf Gorter - 4 **15.00**  ·  Oumar Ngom - 4 **21.00**  ·  Sadik Fofana - 4 **21.00**  ·  Corrie Ndaba - 4 **21.00**  ·  Youssef Maleh - 5 **11.00**  ·  Konan N'Dri - 5 **5.00**  ·  Mohamed Kaba - 5 **19.00**  ·  Amar Ahmed Fatah - 1 **1.06**  ·  Elijah Scott - 1 **1.62**  ·  Amar Ahmed Fatah - 2 **1.30**  ·  Elijah Scott - 2 **3.75**  ·  Amar Ahmed Fatah - 3 **1.83**  ·  Elijah Scott - 3 **11.00**  ·  Amar Ahmed Fatah - 4 **3.25**  ·  Amar Ahmed Fatah - 5 **6.00**  ·  Medon Berisha - 6 **7.00**  ·  Amar Ahmed Fatah - 6 **11.00**  ·  Omri Gandelman - 6 **9.00**  ·  Willem Geubbels - 6 **13.00**  ·  Nikola Stulic - 7 **10.00**  ·  Joel Monteiro - 1 **1.10**  ·  Joel Monteiro - 2 **1.44**  ·  Joel Monteiro - 3 **2.25**  ·  Joel Monteiro - 4 **4.00**  ·  Joel Monteiro - 5 **9.00**  ·  Joel Monteiro - 6 **17.00**  ·  Ali Dembele - 4 **21.00**  ·  Konan N'Dri - 6 **10.00**  ·  Medon Berisha - 7 **13.00**  ·  Francisco Paco Esteban - 7 **21.00**  ·  Amar Ahmed Fatah - 7 **21.00**  ·  Konan N'Dri - 7 **19.00**  ·  Omri Gandelman - 7 **19.00**  ·  Nikola Stulic - 8 **19.00**  ·  Youssef Maleh - 6 **21.00**  ·  Willem Geubbels - 7 **21.00**  ·  Medon Berisha - 8 **21.00**  ·  Elijah Scott - 4 **21.00**
+- **Away Player Shots:** Duje Caleta-Car - 1 **1.83**  ·  Duje Caleta-Car - 2 **5.00**  ·  Duje Caleta-Car - 3 **15.00**  ·  Ignace Van der Brempt - 1 **1.73**  ·  Ignace Van der Brempt - 2 **4.33**  ·  Ignace Van der Brempt - 3 **13.00**  ·  Ibrahim Sulemana - 1 **1.62**  ·  Ibrahim Sulemana - 2 **3.75**  ·  Ibrahim Sulemana - 3 **11.00**  ·  Ibrahim Sulemana - 4 **21.00**  ·  Sebastiano Esposito - 1 **1.02**  ·  Sebastiano Esposito - 2 **1.17**  ·  Sebastiano Esposito - 3 **1.50**  ·  Sebastiano Esposito - 4 **2.20**  ·  Sebastiano Esposito - 5 **3.50**  ·  Sebastiano Esposito - 6 **6.50**  ·  Domenico Berardi - 1 **1.01**  ·  Armand Lauriente - 1 **1.02**  ·  Kieron Bowie - 1 **1.04**  ·  Benjamin Dominguez - 1 **1.07**  ·  Gabriel Kulla - 1 **1.07**  ·  Kristian Thorstvedt - 1 **1.11**  ·  Cristian Volpato - 1 **1.10**  ·  Nicholas Pierini - 1 **1.08**  ·  Darryl Bakola - 1 **1.25**  ·  Josh Doig - 1 **1.44**  ·  Luca Lipani - 1 **1.40**  ·  Andrea Ghion - 1 **1.44**  ·  Edoardo Pieragnolo - 1 **1.44**  ·  Simone Cinquegrano - 1 **1.57**  ·  Rafael Obrador - 1 **1.67**  ·  Jay Idzes - 1 **1.73**  ·  Nemanja Matic - 1 **1.83**  ·  Cas Odenthal - 1 **1.83**  ·  Sebastian Walukiewicz - 1 **2.10**  ·  Domenico Berardi - 2 **1.08**  ·  Armand Lauriente - 2 **1.14**  ·  Kieron Bowie - 2 **1.25**  ·  Benjamin Dominguez - 2 **1.36**  ·  Gabriel Kulla - 2 **1.36**  ·  Kristian Thorstvedt - 2 **1.50**  ·  Cristian Volpato - 2 **1.44**  ·  Nicholas Pierini - 2 **1.40**  ·  Darryl Bakola - 2 **2.10**  ·  Josh Doig - 2 **3.00**  ·  Luca Lipani - 2 **2.62**  ·  Andrea Ghion - 2 **3.00**  ·  Edoardo Pieragnolo - 2 **3.00**  ·  Simone Cinquegrano - 2 **3.50**  ·  Rafael Obrador - 2 **3.75**  ·  Jay Idzes - 2 **4.33**  ·  Nemanja Matic - 2 **5.00**  ·  Cas Odenthal - 2 **4.50**  ·  Sebastian Walukiewicz - 2 **6.00**  ·  Domenico Berardi - 3 **1.30**  ·  Armand Lauriente - 3 **1.44**  ·  Kieron Bowie - 3 **1.73**  ·  Benjamin Dominguez - 3 **2.00**  ·  Gabriel Kulla - 3 **2.00**  ·  Kristian Thorstvedt - 3 **2.50**  ·  Cristian Volpato - 3 **2.25**  ·  Nicholas Pierini - 3 **2.20**  ·  Darryl Bakola - 3 **4.33**  ·  Josh Doig - 3 **8.00**  ·  Luca Lipani - 3 **6.00**  ·  Andrea Ghion - 3 **7.00**  ·  Edoardo Pieragnolo - 3 **7.00**  ·  Simone Cinquegrano - 3 **10.00**  ·  Rafael Obrador - 3 **11.00**  ·  Jay Idzes - 3 **13.00**  ·  Nemanja Matic - 3 **15.00**  ·  Cas Odenthal - 3 **15.00**  ·  Sebastian Walukiewicz - 3 **19.00**  ·  Domenico Berardi - 4 **1.73**  ·  Armand Lauriente - 4 **2.10**  ·  Kieron Bowie - 4 **2.75**  ·  Benjamin Dominguez - 4 **3.50**  ·  Gabriel Kulla - 4 **3.50**  ·  Kristian Thorstvedt - 4 **4.50**  ·  Cristian Volpato - 4 **4.33**  ·  Nicholas Pierini - 4 **3.75**  ·  Darryl Bakola - 4 **10.00**  ·  Josh Doig - 4 **19.00**  ·  Luca Lipani - 4 **15.00**  ·  Andrea Ghion - 4 **19.00**  ·  Edoardo Pieragnolo - 4 **19.00**  ·  Simone Cinquegrano - 4 **21.00**  ·  Rafael Obrador - 4 **21.00**  ·  Domenico Berardi - 5 **2.62**  ·  Armand Lauriente - 5 **3.40**  ·  Kieron Bowie - 5 **5.00**  ·  Benjamin Dominguez - 5 **6.50**  ·  Gabriel Kulla - 5 **6.50**  ·  Kristian Thorstvedt - 5 **10.00**  ·  Cristian Volpato - 5 **9.00**  ·  Nicholas Pierini - 5 **8.00**  ·  Darryl Bakola - 5 **21.00**  ·  Domenico Berardi - 6 **4.00**  ·  Armand Lauriente - 6 **6.00**  ·  Kieron Bowie - 6 **10.00**  ·  Benjamin Dominguez - 6 **13.00**  ·  Gabriel Kulla - 6 **13.00**  ·  Kristian Thorstvedt - 6 **19.00**  ·  Cristian Volpato - 6 **19.00**  ·  Nicholas Pierini - 6 **17.00**  ·  Domenico Berardi - 7 **7.00**  ·  Armand Lauriente - 7 **11.00**  ·  Kieron Bowie - 7 **19.00**  ·  Benjamin Dominguez - 7 **21.00**  ·  Gabriel Kulla - 7 **21.00**  ·  Domenico Berardi - 8 **13.00**  ·  Armand Lauriente - 8 **21.00**  ·  Domenico Berardi - 9 **21.00**  ·  Sebastiano Esposito - 7 **13.00**  ·  Sebastiano Esposito - 8 **21.00**  ·  Laurs Skjellerup - 1 **1.07**  ·  Laurs Skjellerup - 2 **1.36**  ·  Laurs Skjellerup - 3 **2.00**  ·  Laurs Skjellerup - 4 **3.50**  ·  Laurs Skjellerup - 5 **7.00**  ·  Laurs Skjellerup - 6 **15.00**  ·  Laurs Skjellerup - 7 **21.00**  ·  Fali Cande - 1 **1.62**  ·  Fali Cande - 2 **3.75**  ·  Fali Cande - 3 **11.00**  ·  Fali Cande - 4 **21.00**
+- **Anytime Goal Scorer:** Rafael Obrador **11.00**  ·  Omri Gandelman **3.20**  ·  Joel Monteiro **3.75**  ·  Kristian Thorstvedt **4.33**  ·  Duje Caleta-Car **11.00**  ·  Oumar Ngom **8.00**  ·  Jay Idzes **9.50**  ·  Olaf Gorter **6.50**  ·  Nemanja Matic **11.00**  ·  Nikola Stulic **2.75**  ·  Konan N'dri **3.60**  ·  Domenico Berardi **3.00**  ·  Nicholas Pierini **3.60**  ·  Armand Lauriente **3.40**  ·  Cristian Volpato **4.33**  ·  Josh Doig **8.50**  ·  Andrea Ghion **8.00**  ·  Luca Lipani **7.00**  ·  Edoardo Pieragnolo **8.50**  ·  Cas Odenthal **12.00**  ·  Ignace van der Brempt **9.50**  ·  Ali Dembele **8.50**  ·  Kieron Bowie **2.88**  ·  Laurs Skjellerup **3.40**  ·  Corrie Ndaba **8.50**  ·  Benjamin Dominguez **3.75**  ·  Simone Cinquegrano **8.00**  ·  Jamil Siebert **11.00**  ·  Danilo Veiga **11.00**  ·  Oliveira Tiago Gabriel **11.00**  ·  Willem Geubbels **3.20**  ·  Gabriel Kulla **3.40**  ·  Francisco Paco Esteban **3.00**  ·  Amar Ahmed Fatah **3.20**  ·  Darryl Bakola **5.50**  ·  Sebastiano Esposito **2.88**  ·  Youssef Maleh **5.50**  ·  Sebastian Walukiewicz **15.00**  ·  Ibrahim Sulemana **8.50**  ·  Antonino Gallo **12.00**  ·  Gaby Jean **11.00**  ·  Lassana Coulibaly **8.00**  ·  Kialonda Gaspar **9.50**  ·  Sadik Fofana **8.00**  ·  Medon Berisha **4.00**  ·  Mohamed Kaba **6.50**  ·  Fali Cande **8.50**  ·  Elijah Scott **8.50**
+- **Player to Score or Assist:** Domenico Berardi **1.91**  ·  Armand Lauriente **2.10**  ·  Kieron Bowie **2.25**  ·  Amar Ahmed Fatah **2.38**  ·  Sebastiano Esposito **1.91**  ·  Medon Berisha **2.30**
+
+## Estadísticas de equipo
+| | Lecce (total) | Lecce en casa | Sassuolo (total) | Sassuolo fuera |
+|---|---|---|---|---|
+| Partidos analizados | 14 | 6 | 16 | 7 |
+| Forma (últimos 5) | DDEDD | DDDDV | DEDDD | DDDDD |
+| Balance | 3V 1E 10D | 1V 0E 5D | 3V 4E 9D | 0V 1E 6D |
+| Goles a favor / partido | 0,93 | 1,00 | 1,31 | 1,00 |
+| Goles en contra / partido | 2,07 | 2,33 | 2,12 | 2,43 |
+| Goles a favor 1ª parte | 0,50 | 0,83 | 0,69 | 0,57 |
+| Goles a favor 2ª parte | 0,43 | 0,17 | 0,62 | 0,43 |
+| Goles en contra 1ª parte | 1,29 | 1,83 | 1,06 | 1,14 |
+| Goles en contra 2ª parte | 0,79 | 0,50 | 1,06 | 1,29 |
+| Más de 1,5 goles | 93% | 100% | 94% | 100% |
+| Más de 2,5 goles | 64% | 83% | 69% | 86% |
+| Más de 3,5 goles | 21% | 33% | 31% | 29% |
+| Ambos marcan | 43% | 67% | 69% | 71% |
+| Portería a cero | 14% | 0% | 12% | 0% |
+| Se queda sin marcar | 43% | 33% | 25% | 29% |
+| xG a favor | 1,30 | 1,22 | 1,28 | 1,35 |
+| xG en contra | 1,87 | 2,06 | 1,90 | 1,87 |
+| Tiros / partido | 12,9 | 14,5 | 13,5 | 14,3 |
+| Tiros a puerta / partido | 4,7 | 5,0 | 4,4 | 4,6 |
+| Tiros recibidos | 13,8 | 12,0 | 15,8 | 17,9 |
+| Tiros a puerta recibidos | 5,6 | 5,5 | 6,6 | 6,9 |
+| Posesión media % | 42 | 45 | 48 | 47 |
+| Córners a favor | 5,1 | 6,2 | 3,9 | 4,3 |
+| Córners en contra | 4,1 | 3,0 | 5,8 | 6,9 |
+| Córners a favor 1ª parte | 2,3 | 2,8 | 1,6 | 2,3 |
+| Córners a favor 2ª parte | 2,8 | 3,3 | 2,4 | 2,0 |
+| Córners totales del partido | 9,2 | 9,2 | 9,8 | 11,1 |
+| Córners totales 1ª parte | 4,0 | 3,7 | 4,2 | 5,0 |
+| Córners totales 2ª parte | 5,2 | 5,5 | 5,6 | 6,1 |
+| Más de 8,5 córners | 64% | 67% | 62% | 86% |
+| Más de 9,5 córners | 50% | 50% | 44% | 57% |
+| Más de 10,5 córners | 36% | 33% | 38% | 43% |
+| Faltas cometidas | 13,4 | 13,7 | 10,0 | 10,0 |
+| Faltas recibidas | 10,0 | 10,0 | 11,9 | 11,7 |
+| Amarillas propias | 1,9 | 2,0 | 1,4 | 1,0 |
+| Amarillas del rival | 0,7 | 0,8 | 1,6 | 1,4 |
+| Rojas / partido | 0,07 | 0,17 | 0,06 | 0,00 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Lecce | Recibe Lecce | Tarjetas Lecce | Goles Sassuolo | Recibe Sassuolo | Tarjetas Sassuolo |
+|---|---|---|---|---|---|---|
+| 1-15' | 4 | 6 | 2 | 3 | 5 | 0 |
+| 16-30' | 1 | 9 | 0 | 3 | 6 | 0 |
+| 31-45' | 2 | 3 | 7 | 5 | 6 | 4 |
+| 46-60' | 1 | 2 | 5 | 2 | 8 | 6 |
+| 61-75' | 2 | 6 | 4 | 4 | 4 | 6 |
+| 76-90' | 3 | 3 | 11 | 4 | 5 | 7 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+**Sassuolo:** E. Pieragnolo (baja, Jumpers Knee); Fali Candé (baja, Jumpers Knee); D. Boloca (baja, Muscle Bruise); Y. Paz (baja, Jumpers Knee)
+
+## Enfrentamientos directos recientes
+- 2026-05-17 · Serie A: Sassuolo 2-3 Lecce
+- 2025-10-18 · Serie A: Lecce 0-0 Sassuolo
+- 2024-09-24 · Coppa Italia: Lecce 0-2 Sassuolo
+- 2024-04-21 · Serie A: Sassuolo 0-3 Lecce
+- 2023-10-06 · Serie A: Lecce 1-1 Sassuolo
+- 2023-02-25 · Serie A: Lecce 0-1 Sassuolo
+
+## Últimos partidos de Lecce
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-11-30 | Serie A | Lecce 1-2 Atalanta | casa | 10-2 | 20 (8) - 8 (4) | 3-1 |
+| 2026-11-21 | Serie A | Lazio 3-0 Lecce | fuera | 3-9 | 10 (2) - 10 (6) | 2-1 |
+| 2026-11-07 | Serie A | Torino 1-1 Lecce | fuera | 5-4 | 6 (2) - 10 (3) | 2-0 |
+| 2026-11-01 | Serie A | Lecce 1-2 Genoa | casa | 6-3 | 18 (7) - 13 (3) | 2-1 |
+| 2026-10-29 | Serie A | Frosinone 5-1 Lecce | fuera | 3-10 | 15 (6) - 26 (9) | 3-0 |
+| 2026-10-25 | Serie A | Lecce 0-2 Juventus | casa | 5-3 | 16 (4) - 8 (2) | 1-0 |
+
+## Jugadores de Lecce
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| W. Falcone | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
+| Danilo Veiga | D | 14 | 1260 | 0 | 2 | 2 | 0,1 | 0 | 0,0 | 16 | 19 | 1,4 | 5 | 0 |
+| A. Gallo | D | 13 | 1125 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 1 | 0 | 0,0 | 0 | 0 |
+| Tiago Gabriel | D | 12 | 931 | 2 | 1 | 10 | 0,8 | 2 | 0,2 | 11 | 12 | 1,0 | 1 | 0 |
+| O. Ngom | M | 14 | 922 | 0 | 0 | 9 | 0,6 | 4 | 0,3 | 19 | 5 | 0,4 | 2 | 0 |
+| J. Siebert | D | 13 | 890 | 1 | 0 | 7 | 0,5 | 1 | 0,1 | 16 | 5 | 0,4 | 4 | 0 |
+| Y. Maleh | M | 14 | 870 | 1 | 0 | 11 | 0,8 | 2 | 0,1 | 13 | 11 | 0,8 | 2 | 0 |
+| L. Coulibaly | M | 11 | 863 | 2 | 2 | 9 | 0,8 | 6 | 0,5 | 8 | 20 | 1,8 | 1 | 0 |
+| Kialonda Gaspar | D | 9 | 786 | 1 | 0 | 7 | 0,8 | 5 | 0,6 | 10 | 7 | 0,8 | 4 | 1 |
+| K. N’Dri | F | 14 | 751 | 2 | 0 | 21 | 1,5 | 12 | 0,9 | 14 | 16 | 1,1 | 1 | 0 |
+| A. Ahmed Fatah | M | 12 | 577 | 1 | 0 | 12 | 1,0 | 5 | 0,4 | 10 | 9 | 0,8 | 1 | 0 |
+| W. Geubbels | F | 9 | 548 | 0 | 0 | 20 | 2,2 | 7 | 0,8 | 10 | 2 | 0,2 | 0 | 0 |
+| Santiago Pierotti | F | 8 | 527 | 0 | 0 | 3 | 0,4 | 2 | 0,2 | 11 | 1 | 0,1 | 0 | 0 |
+| N. Štulić | F | 12 | 514 | 0 | 0 | 11 | 0,9 | 4 | 0,3 | 10 | 4 | 0,3 | 0 | 0 |
+| Joël Monteiro | F | 10 | 502 | 1 | 0 | 9 | 0,9 | 4 | 0,4 | 12 | 1 | 0,1 | 1 | 0 |
+| M. Kaba | M | 9 | 304 | 0 | 0 | 5 | 0,6 | 1 | 0,1 | 4 | 4 | 0,4 | 1 | 0 |
+| Paco Esteban | F | 9 | 277 | 0 | 0 | 8 | 0,9 | 3 | 0,3 | 8 | 7 | 0,8 | 1 | 0 |
+| Ivan Ilić | M | 5 | 256 | 0 | 2 | 2 | 0,4 | 0 | 0,0 | 3 | 1 | 0,2 | 2 | 0 |
+| Olaf Gorter | M | 5 | 211 | 1 | 1 | 2 | 0,4 | 2 | 0,4 | 4 | 2 | 0,4 | 0 | 0 |
+| C. Ndaba | D | 4 | 210 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
+
+## Últimos partidos de Sassuolo
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-03 | Coppa Italia | Juventus 2-1 Sassuolo | fuera | 5-4 | 16 (3) - 12 (5) | 2-1 |
+| 2026-11-29 | Serie A | Sassuolo 0-0 Napoli | casa | 1-10 | 11 (1) - 21 (8) | 2-1 |
+| 2026-11-22 | Serie A | Sassuolo 0-2 Genoa | casa | 5-3 | 25 (7) - 11 (5) | 1-0 |
+| 2026-11-07 | Serie A | AS Roma 3-0 Sassuolo | fuera | 1-12 | 6 (1) - 28 (9) | 0-0 |
+| 2026-11-02 | Serie A | Sassuolo 2-4 Fiorentina | casa | 5-3 | 7 (2) - 15 (6) | 2-3 |
+| 2026-10-27 | Serie A | Sassuolo 2-6 Lazio | casa | 2-1 | 9 (1) - 16 (8) | 1-1 |
+
+## Jugadores de Sassuolo
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| A. Laurienté | F | 15 | 1193 | 2 | 1 | 40 | 2,7 | 12 | 0,8 | 12 | 23 | 1,5 | 1 | 0 |
+| A. Murić | G | 12 | 1042 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
+| J. Doig | D | 14 | 1014 | 1 | 1 | 7 | 0,5 | 1 | 0,1 | 5 | 4 | 0,3 | 0 | 0 |
+| N. Matić | M | 13 | 976 | 0 | 2 | 4 | 0,3 | 1 | 0,1 | 7 | 9 | 0,7 | 2 | 0 |
+| S. Cinquegrano | M | 13 | 882 | 0 | 2 | 9 | 0,7 | 3 | 0,2 | 13 | 11 | 0,8 | 1 | 0 |
+| K. Bowie | F | 16 | 864 | 1 | 0 | 23 | 1,4 | 8 | 0,5 | 17 | 19 | 1,2 | 1 | 0 |
+| D. Berardi | F | 12 | 835 | 2 | 0 | 18 | 1,5 | 12 | 1,0 | 8 | 17 | 1,4 | 2 | 0 |
+| D. Bakola | M | 13 | 808 | 0 | 3 | 10 | 0,8 | 5 | 0,4 | 5 | 18 | 1,4 | 0 | 0 |
+| S. Esposito | F | 12 | 680 | 2 | 1 | 10 | 0,8 | 3 | 0,2 | 15 | 15 | 1,2 | 1 | 0 |
+| K. Thorstvedt | M | 12 | 679 | 1 | 0 | 12 | 1,0 | 6 | 0,5 | 9 | 15 | 1,2 | 1 | 1 |
+| D. Ćaleta-Car | D | 8 | 630 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 6 | 1 | 0,1 | 0 | 0 |
+| J. Idzes | D | 7 | 621 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 9 | 4 | 0,6 | 2 | 0 |
+| C. Odenthal | D | 7 | 604 | 2 | 0 | 7 | 1,0 | 3 | 0,4 | 6 | 3 | 0,4 | 1 | 0 |
+| Vasilije Adžić | M | 10 | 519 | 4 | 1 | 8 | 0,8 | 6 | 0,6 | 7 | 1 | 0,1 | 0 | 0 |
+| I. Van der Brempt | D | 7 | 508 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 10 | 4 | 0,6 | 1 | 0 |
+| Fedde Leysen | D | 7 | 492 | 0 | 1 | 2 | 0,3 | 0 | 0,0 | 5 | 1 | 0,1 | 1 | 0 |
+| L. Lipani | M | 12 | 477 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 5 | 2 | 0,2 | 2 | 0 |
+| S. Turati | G | 5 | 398 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 1 | 0 |
+| Rafael Obrador | M | 9 | 391 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 3 | 0,3 | 0 | 0 |
+| I. Sulemana | M | 7 | 384 | 0 | 0 | 4 | 0,6 | 0 | 0,0 | 3 | 1 | 0,1 | 1 | 0 |

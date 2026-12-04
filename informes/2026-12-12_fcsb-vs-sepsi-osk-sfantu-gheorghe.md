@@ -1,0 +1,139 @@
+# FCSB – Sepsi OSK Sfantu Gheorghe
+**Liga I** · Regular Season - 19 · 12/12/2026 19:00 (hora España) · Arena Nationala
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
+
+## Cuotas Bet365
+_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+
+## Estadísticas de equipo
+| | FCSB (total) | FCSB en casa | Sepsi OSK Sfantu Gheorghe (total) | Sepsi OSK Sfantu Gheorghe fuera |
+|---|---|---|---|---|
+| Partidos analizados | 20 | 10 | 17 | 9 |
+| Forma (últimos 5) | VVEDD | VDVVE | VDVED | VEEDD |
+| Balance | 8V 4E 8D | 5V 2E 3D | 5V 6E 6D | 2V 4E 3D |
+| Goles a favor / partido | 1,35 | 1,90 | 0,76 | 0,56 |
+| Goles en contra / partido | 1,40 | 1,40 | 1,35 | 1,11 |
+| Goles a favor 1ª parte | 0,60 | 0,80 | 0,35 | 0,22 |
+| Goles a favor 2ª parte | 0,75 | 1,10 | 0,41 | 0,33 |
+| Goles en contra 1ª parte | 0,65 | 0,90 | 0,76 | 0,67 |
+| Goles en contra 2ª parte | 0,75 | 0,50 | 0,59 | 0,44 |
+| Más de 1,5 goles | 70% | 80% | 59% | 44% |
+| Más de 2,5 goles | 50% | 60% | 29% | 11% |
+| Más de 3,5 goles | 40% | 60% | 24% | 11% |
+| Ambos marcan | 45% | 60% | 41% | 33% |
+| Portería a cero | 35% | 30% | 29% | 33% |
+| Se queda sin marcar | 30% | 10% | 41% | 44% |
+| xG a favor | 2,19 | 2,98 | 1,06 | 0,83 |
+| xG en contra | 1,40 | 1,08 | 1,88 | 1,95 |
+| Tiros / partido | 18,0 | 20,6 | 11,2 | 9,4 |
+| Tiros a puerta / partido | 6,5 | 7,2 | 3,5 | 2,6 |
+| Tiros recibidos | 12,5 | 11,7 | 17,2 | 18,2 |
+| Tiros a puerta recibidos | 3,9 | 3,4 | 5,4 | 4,9 |
+| Posesión media % | 57 | 60 | 49 | 48 |
+| Córners a favor | 6,2 | 7,1 | 3,4 | 2,9 |
+| Córners en contra | 3,9 | 3,6 | 6,6 | 7,3 |
+| Córners a favor 1ª parte | 2,9 | 3,8 | 1,7 | 1,3 |
+| Córners a favor 2ª parte | 3,3 | 3,3 | 1,7 | 1,6 |
+| Córners totales del partido | 10,1 | 10,7 | 10,1 | 10,2 |
+| Córners totales 1ª parte | 4,6 | 5,3 | 4,8 | 5,2 |
+| Córners totales 2ª parte | 5,5 | 5,3 | 5,2 | 5,0 |
+| Más de 8,5 córners | 61% | 67% | 65% | 78% |
+| Más de 9,5 córners | 50% | 44% | 47% | 44% |
+| Más de 10,5 córners | 44% | 44% | 41% | 33% |
+| Faltas cometidas | 11,3 | 9,0 | 11,4 | 12,9 |
+| Faltas recibidas | 13,3 | 13,1 | 10,9 | 12,2 |
+| Amarillas propias | 2,0 | 1,7 | 1,6 | 2,0 |
+| Amarillas del rival | 2,2 | 2,1 | 1,7 | 1,4 |
+| Rojas / partido | 0,06 | 0,00 | 0,12 | 0,11 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles FCSB | Recibe FCSB | Tarjetas FCSB | Goles Sepsi OSK Sfantu Gheorghe | Recibe Sepsi OSK Sfantu Gheorghe | Tarjetas Sepsi OSK Sfantu Gheorghe |
+|---|---|---|---|---|---|---|
+| 1-15' | 3 | 3 | 2 | 1 | 5 | 2 |
+| 16-30' | 5 | 3 | 9 | 2 | 3 | 2 |
+| 31-45' | 4 | 7 | 10 | 3 | 5 | 7 |
+| 46-60' | 4 | 3 | 4 | 3 | 3 | 6 |
+| 61-75' | 4 | 4 | 4 | 2 | 1 | 5 |
+| 76-90' | 7 | 8 | 12 | 2 | 6 | 9 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-08-10 · Liga I: Sepsi OSK Sfantu Gheorghe 0-0 FCSB
+- 2025-02-09 · Liga I: FCSB 3-0 Sepsi OSK Sfantu Gheorghe
+- 2024-09-29 · Liga I: Sepsi OSK Sfantu Gheorghe 0-1 FCSB
+- 2024-04-24 · Liga I: Sepsi OSK Sfantu Gheorghe 2-2 FCSB
+- 2024-03-17 · Liga I: FCSB 2-1 Sepsi OSK Sfantu Gheorghe
+- 2024-02-11 · Liga I: FCSB 1-0 Sepsi OSK Sfantu Gheorghe
+
+## Últimos partidos de FCSB
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-04 | Liga I | Farul Constanta 0-2 FCSB | fuera | 4-1 | 13 (6) - 8 (2) | 1-2 |
+| 2026-11-28 | Liga I | FCSB 2-0 Csikszereda | casa | 6-5 | 20 (6) - 11 (1) | 1-2 |
+| 2026-11-22 | Liga I | Arges Pitesti 0-0 FCSB | fuera | 10-5 | 22 (9) - 11 (1) | 2-1 |
+| 2026-11-07 | Liga I | FCSB 0-1 Corvinul Hunedoara | casa | 5-3 | 21 (11) - 10 (3) | 1-3 |
+| 2026-11-02 | Liga I | Universitatea Cluj 1-0 FCSB | fuera | 9-1 | 15 (4) - 10 (4) | 5-3 |
+| 2026-10-24 | Liga I | FCSB 4-1 Rapid | casa | 7-0 | 22 (9) - 6 (2) | 0-1 |
+
+## Jugadores de FCSB
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Ricardo Pădurariu | D | 17 | 1475 | 0 | 1 | 9 | 0,5 | 5 | 0,3 | 17 | 22 | 1,3 | 4 | 0 |
+| Joyskim Dawa | D | 16 | 1364 | 2 | 0 | 16 | 1,0 | 5 | 0,3 | 13 | 7 | 0,4 | 0 | 0 |
+| Ștefan Târnovanu | G | 15 | 1345 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 3 | 0,2 | 1 | 0 |
+| André Duarte | D | 15 | 1286 | 0 | 0 | 8 | 0,5 | 2 | 0,1 | 6 | 14 | 0,9 | 0 | 1 |
+| Juri Cisotti | M | 16 | 1199 | 0 | 5 | 17 | 1,1 | 8 | 0,5 | 25 | 25 | 1,6 | 2 | 0 |
+| Valentin Crețu | D | 13 | 1001 | 0 | 1 | 6 | 0,5 | 3 | 0,2 | 20 | 18 | 1,4 | 4 | 0 |
+| Risto Radunović | M | 12 | 968 | 1 | 3 | 5 | 0,4 | 3 | 0,2 | 4 | 6 | 0,5 | 2 | 0 |
+| João Paulo | M | 17 | 923 | 3 | 0 | 19 | 1,1 | 13 | 0,8 | 10 | 22 | 1,3 | 3 | 0 |
+| David Miculescu | M | 13 | 850 | 1 | 1 | 10 | 0,8 | 4 | 0,3 | 4 | 9 | 0,7 | 0 | 0 |
+| Karlo Muhar | M | 10 | 805 | 1 | 1 | 20 | 2,0 | 8 | 0,8 | 20 | 11 | 1,1 | 3 | 0 |
+| Alexandru Stoian | F | 17 | 674 | 4 | 1 | 27 | 1,6 | 9 | 0,5 | 8 | 1 | 0,1 | 0 | 0 |
+| Dylan Batubinsika | D | 8 | 639 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 6 | 2 | 0,2 | 1 | 0 |
+| Aymen Boutoutaou | F | 15 | 626 | 3 | 0 | 19 | 1,3 | 6 | 0,4 | 9 | 18 | 1,2 | 2 | 0 |
+| Meriton Korenica | M | 8 | 529 | 1 | 0 | 15 | 1,9 | 6 | 0,8 | 3 | 12 | 1,5 | 0 | 0 |
+| Arnold Garita | F | 10 | 473 | 1 | 0 | 13 | 1,3 | 7 | 0,7 | 10 | 7 | 0,7 | 0 | 0 |
+| Daniel Bîrligea | F | 6 | 450 | 3 | 0 | 19 | 3,2 | 11 | 1,8 | 10 | 8 | 1,3 | 2 | 0 |
+| Denis Drăguş | F | 7 | 434 | 1 | 0 | 20 | 2,9 | 10 | 1,4 | 9 | 11 | 1,6 | 3 | 0 |
+| Ofri Arad | D | 10 | 434 | 1 | 0 | 7 | 0,7 | 3 | 0,3 | 5 | 7 | 0,7 | 1 | 0 |
+| Florin Tănase | M | 6 | 411 | 1 | 0 | 7 | 1,2 | 3 | 0,5 | 9 | 4 | 0,7 | 2 | 0 |
+| Octavian Popescu | F | 6 | 317 | 0 | 2 | 7 | 1,2 | 2 | 0,3 | 1 | 7 | 1,2 | 1 | 0 |
+
+## Últimos partidos de Sepsi OSK Sfantu Gheorghe
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-11-27 | Liga I | Universitatea Cluj 0-1 Sepsi OSK Sfantu Gheorghe | fuera | 4-6 | 10 (3) - 16 (5) | 2-1 |
+| 2026-11-23 | Liga I | Sepsi OSK Sfantu Gheorghe 1-3 Rapid | casa | 4-4 | 20 (3) - 13 (5) | 0-2 |
+| 2026-11-08 | Liga I | Sepsi OSK Sfantu Gheorghe 2-1 FC Voluntari | casa | 7-7 | 16 (7) - 18 (7) | 2-3 |
+| 2026-11-01 | Liga I | Oţelul 1-1 Sepsi OSK Sfantu Gheorghe | fuera | 3-8 | 7 (3) - 21 (4) | 1-2 |
+| 2026-10-26 | Liga I | Sepsi OSK Sfantu Gheorghe 0-5 Universitatea Craiova | casa | 0-3 | 0 (0) - 25 (12) | 1-0 |
+| 2026-10-17 | Liga I | Petrolul Ploiesti 1-1 Sepsi OSK Sfantu Gheorghe | fuera | 2-7 | 11 (4) - 13 (4) | 3-1 |
+
+## Jugadores de Sepsi OSK Sfantu Gheorghe
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| David Lazar | G | 16 | 1444 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| Fábio Vianna | D | 17 | 1426 | 1 | 1 | 7 | 0,4 | 4 | 0,2 | 14 | 10 | 0,6 | 1 | 0 |
+| Setigui Karamoko | D | 16 | 1375 | 0 | 0 | 7 | 0,4 | 1 | 0,1 | 8 | 8 | 0,5 | 3 | 1 |
+| Doru Andrei | M | 16 | 1341 | 3 | 1 | 24 | 1,5 | 10 | 0,6 | 13 | 24 | 1,5 | 1 | 0 |
+| Robert Silaghi | M | 17 | 1235 | 0 | 1 | 4 | 0,2 | 2 | 0,1 | 11 | 11 | 0,6 | 3 | 0 |
+| Gustavo Cascardo | D | 15 | 1198 | 0 | 1 | 4 | 0,3 | 1 | 0,1 | 21 | 24 | 1,6 | 1 | 0 |
+| Nicolae Păun | M | 14 | 1172 | 0 | 1 | 8 | 0,6 | 3 | 0,2 | 21 | 13 | 0,9 | 3 | 0 |
+| Hunor Batzula | M | 15 | 892 | 1 | 0 | 16 | 1,1 | 6 | 0,4 | 10 | 7 | 0,5 | 1 | 0 |
+| Daniel Vîrtej | D | 11 | 850 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 9 | 3 | 0,3 | 0 | 0 |
+| Dimitri Oberlin | M | 13 | 798 | 2 | 0 | 16 | 1,2 | 8 | 0,6 | 17 | 8 | 0,6 | 1 | 0 |
+| Raul Cîmpean | M | 14 | 707 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 5 | 4 | 0,3 | 1 | 0 |
+| Lindsay Rose | D | 8 | 683 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 8 | 5 | 0,6 | 2 | 0 |
+| Nacho Heras | F | 14 | 661 | 1 | 1 | 13 | 0,9 | 7 | 0,5 | 5 | 9 | 0,6 | 1 | 0 |
+| Boris Cmiljanić | F | 12 | 608 | 2 | 1 | 19 | 1,6 | 6 | 0,5 | 13 | 3 | 0,2 | 2 | 0 |
+| Moses Mawa | F | 13 | 535 | 0 | 0 | 6 | 0,5 | 2 | 0,2 | 12 | 15 | 1,2 | 1 | 0 |
+| Bogdan Oteliță | D | 13 | 430 | 1 | 1 | 5 | 0,4 | 1 | 0,1 | 1 | 3 | 0,2 | 0 | 0 |
+| Funsho Bamgboye | M | 5 | 316 | 0 | 1 | 5 | 1,0 | 3 | 0,6 | 5 | 9 | 1,8 | 2 | 0 |
+| Carl Davordzie | F | 9 | 302 | 0 | 1 | 5 | 0,6 | 1 | 0,1 | 3 | 6 | 0,7 | 0 | 0 |
+| Cosmin Matei | M | 3 | 233 | 1 | 0 | 3 | 1,0 | 1 | 0,3 | 3 | 5 | 1,7 | 1 | 0 |
+| Victor Daguin | M | 11 | 200 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 0 | 0,0 | 2 | 0 |

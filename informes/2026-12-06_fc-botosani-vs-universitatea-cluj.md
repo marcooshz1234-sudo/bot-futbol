@@ -1,10 +1,10 @@
 # FC Botosani – Universitatea Cluj
 **Liga I** · Regular Season - 18 · 06/12/2026 16:00 (hora España) · Stadionul Municipal
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:54_
+_Actualizadas: 04/12 21:21_
 
 - **1X2:** 1 **2.75**  ·  X **3.40**  ·  2 **2.20**
 - **Doble oportunidad:** 1X **1.57**  ·  12 **1.28**  ·  X2 **1.36**
@@ -30,7 +30,7 @@ _Actualizadas: 04/12 08:54_
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
-    - 9,5: más **1.85** · menos **1.95**
+    - 9,5: más **1.83** · menos **1.83**
 - **Córners 1X2:** 1 **1.91**  ·  X **8.00**  ·  2 **2.10**
 - **1X2 descanso:** 1 **3.40**  ·  X **2.30**  ·  2 **2.88**
 - **Goals Over/Under - Second Half:**

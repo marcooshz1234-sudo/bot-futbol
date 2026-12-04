@@ -1,0 +1,182 @@
+# Fulham – Brentford
+**Premier League** · Regular Season - 15 · 12/12/2026 16:00 (hora España) · Craven Cottage
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
+
+## Cuotas Bet365
+_Actualizadas: 04/12 21:23_
+
+- **1X2:** 1 **2.55**  ·  X **3.40**  ·  2 **2.55**
+- **Doble oportunidad:** 1X **1.50**  ·  12 **1.30**  ·  X2 **1.50**
+- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.22** · menos **4.33**
+    - 2,5: más **1.73** · menos **2.10**
+    - 3,5: más **2.75** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **10.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
+- **1X2 descanso:** 1 **3.10**  ·  X **2.30**  ·  2 **3.10**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **1.80**  ·  2 **1.80**
+- **To Score In Both Halves By Teams:** 1 **3.40**  ·  2 **3.40**
+- **Win Both Halves:** 1 **9.00**  ·  2 **9.00**
+- **Results/Both Teams Score:** Home/Yes **4.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.50**  ·  Home/No **5.00**  ·  Draw/No **13.00**  ·  Away/No **5.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.75**
+- **Away Player Shots On Target Total:** Gustavo Nunes Gomes **51.00**  ·  David Affengruber **15.00**  ·  Shea Charles **34.00**  ·  Jannik Schuster **12.00**  ·  El Hadji Diouf **51.00**  ·  Kevin Macedo **26.00**  ·  Joshua King **21.00**  ·  Jaidon Anthony **23.00**  ·  Mamadou Sangare **21.00**  ·  Cesar Palacios **19.00**  ·  Manuel Angel **67.00**  ·  Dango Ouattara **15.00**  ·  Alex Iwobi **23.00**  ·  Antonee Robinson **67.00**  ·  Calvin Bassey **19.00**  ·  Emile Smith Rowe **26.00**  ·  Joachim Andersen **26.00**  ·  Kenny Tete **51.00**  ·  Sander Berge **51.00**  ·  Fabio Carvalho **51.00**  ·  Keane Lewis-Potter **15.00**  ·  Kevin Schade **17.00**  ·  Kristoffer Ajer **41.00**  ·  Mathias Jensen **67.00**  ·  Mikkel Damsgaard **29.00**  ·  Nathan Collins **15.00**  ·  Sepp van den Berg **17.00**  ·  Vitaly Janelt **34.00**  ·  Michael Kayode **81.00**  ·  Hugo Larsson **67.00**  ·  Igor Thiago **7.00**  ·  Callum Wilson **11.00**  ·  Harrison Reed **67.00**  ·  Jorge Cuenca **15.00**  ·  Timothy Castagne **29.00**  ·  Tom Cairney **29.00**  ·  Rodrigo Muniz **7.50**  ·  Rico Henry **29.00**  ·  Aaron Hickey **101.00**  ·  Gonzalo Garcia **12.00**
+- **Home Player Shots:** Hugo Larsson - 1 **1.50**  ·  Hugo Larsson - 2 **3.25**  ·  Hugo Larsson - 3 **8.00**  ·  Hugo Larsson - 4 **21.00**  ·  Manuel Angel - 1 **1.50**  ·  Manuel Angel - 2 **3.25**  ·  Manuel Angel - 3 **8.00**  ·  Manuel Angel - 4 **21.00**  ·  Rodrigo Muniz - 1 **1.03**  ·  Gonzalo Garcia - 1 **1.04**  ·  Emile Smith Rowe - 1 **1.20**  ·  Cesar Palacios - 1 **1.11**  ·  Kevin Macedo - 1 **1.11**  ·  Joshua King - 1 **1.07**  ·  Alex Iwobi - 1 **1.18**  ·  Shea Charles - 1 **1.44**  ·  Timothy Castagne - 1 **1.44**  ·  Harrison Reed - 1 **1.57**  ·  Antonee Robinson - 1 **1.80**  ·  Kenny Tete - 1 **1.83**  ·  Sander Berge - 1 **1.67**  ·  Jorge Cuenca - 1 **1.80**  ·  Calvin Bassey - 1 **2.00**  ·  Joachim Andersen - 1 **2.20**  ·  Rodrigo Muniz - 2 **1.20**  ·  Gonzalo Garcia - 2 **1.22**  ·  Emile Smith Rowe - 2 **1.83**  ·  Cesar Palacios - 2 **1.50**  ·  Kevin Macedo - 2 **1.53**  ·  Joshua King - 2 **1.36**  ·  Alex Iwobi - 2 **1.80**  ·  Shea Charles - 2 **3.00**  ·  Timothy Castagne - 2 **2.75**  ·  Harrison Reed - 2 **3.50**  ·  Antonee Robinson - 2 **4.50**  ·  Kenny Tete - 2 **5.00**  ·  Sander Berge - 2 **4.00**  ·  Jorge Cuenca - 2 **4.33**  ·  Calvin Bassey - 2 **5.50**  ·  Joachim Andersen - 2 **7.00**  ·  Rodrigo Muniz - 3 **1.62**  ·  Gonzalo Garcia - 3 **1.67**  ·  Emile Smith Rowe - 3 **3.50**  ·  Cesar Palacios - 3 **2.50**  ·  Kevin Macedo - 3 **2.50**  ·  Joshua King - 3 **2.00**  ·  Alex Iwobi - 3 **3.40**  ·  Shea Charles - 3 **7.00**  ·  Timothy Castagne - 3 **7.00**  ·  Harrison Reed - 3 **10.00**  ·  Antonee Robinson - 3 **13.00**  ·  Kenny Tete - 3 **15.00**  ·  Sander Berge - 3 **11.00**  ·  Jorge Cuenca - 3 **13.00**  ·  Calvin Bassey - 3 **19.00**  ·  Rodrigo Muniz - 4 **2.50**  ·  Gonzalo Garcia - 4 **2.62**  ·  Emile Smith Rowe - 4 **8.00**  ·  Cesar Palacios - 4 **4.50**  ·  Kevin Macedo - 4 **4.50**  ·  Joshua King - 4 **3.50**  ·  Alex Iwobi - 4 **7.00**  ·  Shea Charles - 4 **19.00**  ·  Timothy Castagne - 4 **17.00**  ·  Rodrigo Muniz - 5 **4.00**  ·  Gonzalo Garcia - 5 **4.50**  ·  Emile Smith Rowe - 5 **17.00**  ·  Cesar Palacios - 5 **10.00**  ·  Kevin Macedo - 5 **10.00**  ·  Joshua King - 5 **7.00**  ·  Alex Iwobi - 5 **15.00**  ·  Rodrigo Muniz - 6 **8.00**  ·  Gonzalo Garcia - 6 **9.00**  ·  Rodrigo Muniz - 7 **15.00**  ·  Joachim Andersen - 3 **21.00**  ·  Harrison Reed - 4 **21.00**  ·  Joshua King - 6 **15.00**  ·  Gonzalo Garcia - 7 **17.00**  ·  Cesar Palacios - 6 **19.00**  ·  Kevin Macedo - 6 **21.00**  ·  David Affengruber - 1 **1.67**  ·  Rodrigo Muniz - 8 **21.00**  ·  David Affengruber - 2 **4.00**  ·  David Affengruber - 3 **11.00**  ·  Joshua King - 7 **21.00**  ·  Tom Cairney - 1 **1.33**  ·  Tom Cairney - 2 **2.38**  ·  Tom Cairney - 3 **5.50**  ·  Tom Cairney - 4 **13.00**
+- **Away Player Shots:** Igor Thiago - 1 **1.02**  ·  Callum Wilson - 1 **1.04**  ·  Kevin Schade - 1 **1.05**  ·  Jaidon Anthony - 1 **1.04**  ·  Dango Ouattara - 1 **1.10**  ·  Fabio Carvalho - 1 **1.11**  ·  Keane Lewis-Potter - 1 **1.22**  ·  Vitaly Janelt - 1 **1.44**  ·  Gustavo Nunes Gomes - 1 **1.25**  ·  Mamadou Sangare - 1 **1.36**  ·  Mikkel Damsgaard - 1 **1.25**  ·  Mathias Jensen - 1 **1.44**  ·  El Hadji Diouf - 1 **1.67**  ·  Jannik Schuster - 1 **1.57**  ·  Rico Henry - 1 **1.67**  ·  Michael Kayode - 1 **2.00**  ·  Kristoffer Ajer - 1 **1.83**  ·  Nathan Collins - 1 **1.57**  ·  Aaron Hickey - 1 **2.00**  ·  Igor Thiago - 2 **1.12**  ·  Callum Wilson - 2 **1.22**  ·  Kevin Schade - 2 **1.28**  ·  Jaidon Anthony - 2 **1.22**  ·  Dango Ouattara - 2 **1.44**  ·  Fabio Carvalho - 2 **1.53**  ·  Keane Lewis-Potter - 2 **1.91**  ·  Vitaly Janelt - 2 **3.00**  ·  Gustavo Nunes Gomes - 2 **2.10**  ·  Mamadou Sangare - 2 **2.50**  ·  Mikkel Damsgaard - 2 **2.10**  ·  Mathias Jensen - 2 **2.75**  ·  El Hadji Diouf - 2 **4.00**  ·  Jannik Schuster - 2 **3.50**  ·  Rico Henry - 2 **4.00**  ·  Michael Kayode - 2 **5.50**  ·  Kristoffer Ajer - 2 **5.00**  ·  Nathan Collins - 2 **3.50**  ·  Aaron Hickey - 2 **5.50**  ·  Igor Thiago - 3 **1.40**  ·  Callum Wilson - 3 **1.67**  ·  Kevin Schade - 3 **1.80**  ·  Jaidon Anthony - 3 **1.67**  ·  Dango Ouattara - 3 **2.25**  ·  Fabio Carvalho - 3 **2.50**  ·  Keane Lewis-Potter - 3 **3.75**  ·  Vitaly Janelt - 3 **7.00**  ·  Gustavo Nunes Gomes - 3 **4.33**  ·  Mamadou Sangare - 3 **5.50**  ·  Mikkel Damsgaard - 3 **4.33**  ·  Mathias Jensen - 3 **7.00**  ·  El Hadji Diouf - 3 **11.00**  ·  Jannik Schuster - 3 **10.00**  ·  Rico Henry - 3 **11.00**  ·  Michael Kayode - 3 **19.00**  ·  Kristoffer Ajer - 3 **15.00**  ·  Nathan Collins - 3 **10.00**  ·  Aaron Hickey - 3 **19.00**  ·  Igor Thiago - 4 **2.00**  ·  Callum Wilson - 4 **2.62**  ·  Kevin Schade - 4 **3.00**  ·  Jaidon Anthony - 4 **2.62**  ·  Dango Ouattara - 4 **4.00**  ·  Fabio Carvalho - 4 **4.50**  ·  Keane Lewis-Potter - 4 **9.00**  ·  Vitaly Janelt - 4 **19.00**  ·  Gustavo Nunes Gomes - 4 **10.00**  ·  Mamadou Sangare - 4 **15.00**  ·  Mikkel Damsgaard - 4 **11.00**  ·  Mathias Jensen - 4 **17.00**  ·  Igor Thiago - 5 **3.25**  ·  Callum Wilson - 5 **4.50**  ·  Kevin Schade - 5 **5.50**  ·  Jaidon Anthony - 5 **4.33**  ·  Dango Ouattara - 5 **9.00**  ·  Fabio Carvalho - 5 **10.00**  ·  Keane Lewis-Potter - 5 **19.00**  ·  Igor Thiago - 6 **5.50**  ·  Callum Wilson - 6 **9.00**  ·  Kevin Schade - 6 **11.00**  ·  Jaidon Anthony - 6 **9.00**  ·  Dango Ouattara - 6 **17.00**  ·  Fabio Carvalho - 6 **21.00**  ·  Igor Thiago - 7 **10.00**  ·  Callum Wilson - 7 **17.00**  ·  Kevin Schade - 7 **21.00**  ·  Jaidon Anthony - 7 **17.00**  ·  Igor Thiago - 8 **19.00**  ·  Gustavo Nunes Gomes - 5 **21.00**  ·  Mikkel Damsgaard - 5 **21.00**  ·  Jannik Schuster - 4 **21.00**  ·  Nathan Collins - 4 **21.00**  ·  Sepp van den Berg - 1 **1.80**  ·  Sepp van den Berg - 2 **4.33**  ·  Sepp van den Berg - 3 **13.00**
+- **Anytime Goal Scorer:** Gustavo Nunes Gomes **5.50**  ·  David Affengruber **9.00**  ·  Shea Charles **7.50**  ·  Jannik Schuster **8.00**  ·  El Hadji Diouf **9.00**  ·  Kevin Macedo **4.00**  ·  Joshua King **3.40**  ·  Jaidon Anthony **3.75**  ·  Mamadou Sangare **7.00**  ·  Cesar Palacios **4.00**  ·  Manuel Angel **7.50**  ·  Dango Ouattara **3.75**  ·  Alex Iwobi **4.75**  ·  Antonee Robinson **12.00**  ·  Calvin Bassey **12.00**  ·  Emile Smith Rowe **4.00**  ·  Joachim Andersen **15.00**  ·  Kenny Tete **12.00**  ·  Sander Berge **10.00**  ·  Fabio Carvalho **4.00**  ·  Keane Lewis-Potter **6.00**  ·  Kevin Schade **3.40**  ·  Kristoffer Ajer **12.00**  ·  Mathias Jensen **8.00**  ·  Mikkel Damsgaard **6.00**  ·  Nathan Collins **9.00**  ·  Sepp van den Berg **10.00**  ·  Vitaly Janelt **8.00**  ·  Michael Kayode **12.00**  ·  Hugo Larsson **8.00**  ·  Igor Thiago **2.25**  ·  Callum Wilson **2.75**  ·  Harrison Reed **8.00**  ·  Jorge Cuenca **10.00**  ·  Timothy Castagne **8.00**  ·  Tom Cairney **6.00**  ·  Rodrigo Muniz **2.60**  ·  Rico Henry **9.00**  ·  Aaron Hickey **12.00**  ·  Gonzalo Garcia **2.75**
+- **Player to Score or Assist:** Gustavo Nunes Gomes **3.25**  ·  David Affengruber **7.50**  ·  Shea Charles **4.75**  ·  Jannik Schuster **6.00**  ·  El Hadji Diouf **4.00**  ·  Kevin Macedo **2.62**  ·  Joshua King **2.38**  ·  Jaidon Anthony **2.75**  ·  Mamadou Sangare **4.00**  ·  Cesar Palacios **2.60**  ·  Manuel Angel **4.00**  ·  Dango Ouattara **2.60**  ·  Alex Iwobi **2.62**  ·  Antonee Robinson **4.75**  ·  Calvin Bassey **9.00**  ·  Emile Smith Rowe **2.88**  ·  Joachim Andersen **8.00**  ·  Kenny Tete **6.50**  ·  Sander Berge **6.00**  ·  Fabio Carvalho **2.62**  ·  Keane Lewis-Potter **3.60**  ·  Kevin Schade **2.50**  ·  Kristoffer Ajer **7.00**  ·  Mathias Jensen **4.33**  ·  Mikkel Damsgaard **2.88**  ·  Nathan Collins **7.00**  ·  Sepp van den Berg **7.00**  ·  Vitaly Janelt **4.75**  ·  Michael Kayode **6.00**  ·  Hugo Larsson **4.75**  ·  Igor Thiago **1.83**  ·  Callum Wilson **2.25**  ·  Harrison Reed **4.50**  ·  Jorge Cuenca **7.00**  ·  Timothy Castagne **5.00**  ·  Tom Cairney **3.20**  ·  Rodrigo Muniz **2.10**  ·  Rico Henry **5.00**  ·  Aaron Hickey **8.00**  ·  Gonzalo Garcia **2.25**
+
+## Estadísticas de equipo
+| | Fulham (total) | Fulham en casa | Brentford (total) | Brentford fuera |
+|---|---|---|---|---|
+| Partidos analizados | 16 | 8 | 16 | 9 |
+| Forma (últimos 5) | EDEEE | DEDVE | EVVDV | VDDEE |
+| Balance | 4V 6E 6D | 2V 2E 4D | 7V 6E 3D | 3V 4E 2D |
+| Goles a favor / partido | 1,19 | 1,38 | 2,19 | 2,22 |
+| Goles en contra / partido | 1,19 | 1,38 | 1,06 | 1,44 |
+| Goles a favor 1ª parte | 0,69 | 0,88 | 1,06 | 1,22 |
+| Goles a favor 2ª parte | 0,50 | 0,50 | 1,12 | 1,00 |
+| Goles en contra 1ª parte | 0,50 | 0,62 | 0,62 | 1,00 |
+| Goles en contra 2ª parte | 0,69 | 0,75 | 0,44 | 0,44 |
+| Más de 1,5 goles | 69% | 75% | 100% | 100% |
+| Más de 2,5 goles | 38% | 50% | 62% | 67% |
+| Más de 3,5 goles | 19% | 25% | 38% | 56% |
+| Ambos marcan | 62% | 62% | 62% | 78% |
+| Portería a cero | 25% | 25% | 31% | 11% |
+| Se queda sin marcar | 19% | 12% | 6% | 11% |
+| xG a favor | 1,57 | 1,94 | 1,77 | 1,63 |
+| xG en contra | 1,27 | 1,22 | 1,60 | 1,90 |
+| Tiros / partido | 13,6 | 16,4 | 14,7 | 14,8 |
+| Tiros a puerta / partido | 4,7 | 5,5 | 4,6 | 4,9 |
+| Tiros recibidos | 12,2 | 11,4 | 14,6 | 15,7 |
+| Tiros a puerta recibidos | 3,6 | 4,1 | 4,3 | 4,9 |
+| Posesión media % | 58 | 64 | 49 | 51 |
+| Córners a favor | 5,8 | 6,4 | 4,5 | 4,7 |
+| Córners en contra | 4,2 | 3,6 | 4,5 | 3,9 |
+| Córners a favor 1ª parte | 2,6 | 3,4 | 2,1 | 2,0 |
+| Córners a favor 2ª parte | 3,2 | 3,0 | 2,4 | 2,7 |
+| Córners totales del partido | 10,0 | 10,0 | 9,0 | 8,6 |
+| Córners totales 1ª parte | 4,9 | 5,2 | 3,9 | 3,6 |
+| Córners totales 2ª parte | 5,1 | 4,8 | 5,1 | 5,0 |
+| Más de 8,5 córners | 62% | 62% | 62% | 67% |
+| Más de 9,5 córners | 50% | 50% | 56% | 67% |
+| Más de 10,5 córners | 38% | 38% | 38% | 44% |
+| Faltas cometidas | 10,2 | 10,1 | 12,4 | 13,8 |
+| Faltas recibidas | 9,5 | 9,6 | 9,8 | 8,6 |
+| Amarillas propias | 1,8 | 1,4 | 1,9 | 2,0 |
+| Amarillas del rival | 1,1 | 1,6 | 1,8 | 1,9 |
+| Rojas / partido | 0,06 | 0,12 | 0,19 | 0,11 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Fulham | Recibe Fulham | Tarjetas Fulham | Goles Brentford | Recibe Brentford | Tarjetas Brentford |
+|---|---|---|---|---|---|---|
+| 1-15' | 2 | 1 | 1 | 4 | 2 | 1 |
+| 16-30' | 4 | 2 | 4 | 4 | 5 | 5 |
+| 31-45' | 5 | 5 | 9 | 9 | 4 | 3 |
+| 46-60' | 2 | 4 | 4 | 3 | 1 | 2 |
+| 61-75' | 2 | 2 | 1 | 5 | 3 | 8 |
+| 76-90' | 4 | 5 | 11 | 10 | 3 | 14 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-04-18 · Premier League: Brentford 0-0 Fulham
+- 2025-09-20 · Premier League: Fulham 3-1 Brentford
+- 2025-05-18 · Premier League: Brentford 2-3 Fulham
+- 2024-11-04 · Premier League: Fulham 2-1 Brentford
+- 2024-05-04 · Premier League: Brentford 0-0 Fulham
+- 2023-08-19 · Premier League: Fulham 0-3 Brentford
+
+## Últimos partidos de Fulham
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-03 | Premier League | Tottenham 1-1 Fulham | fuera | 1-5 | 9 (4) - 12 (1) | 2-1 |
+| 2026-11-29 | Premier League | Fulham 1-2 Bournemouth | casa | 3-2 | 8 (3) - 11 (6) | 2-3 |
+| 2026-11-21 | Premier League | Manchester City 1-1 Fulham | fuera | 6-8 | 5 (4) - 15 (3) | 3-1 |
+| 2026-11-07 | Premier League | Fulham 1-1 Newcastle | casa | 3-3 | 11 (5) - 9 (5) | 0-2 |
+| 2026-10-31 | Premier League | Aston Villa 1-1 Fulham | fuera | 7-7 | 14 (5) - 16 (3) | 3-1 |
+| 2026-10-28 | Carabao Cup | Fulham 0-1 Crystal Palace | casa | 9-0 | 14 (4) - 4 (3) | 1-2 |
+
+## Jugadores de Fulham
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| C. Bassey | D | 15 | 1288 | 0 | 0 | 7 | 0,5 | 4 | 0,3 | 16 | 29 | 1,9 | 4 | 0 |
+| B. Leno | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
+| S. Charles | M | 15 | 1111 | 0 | 0 | 5 | 0,3 | 2 | 0,1 | 8 | 13 | 0,9 | 3 | 0 |
+| A. Robinson | D | 14 | 1111 | 0 | 1 | 6 | 0,4 | 3 | 0,2 | 14 | 10 | 0,7 | 1 | 0 |
+| A. Iwobi | M | 14 | 1108 | 1 | 0 | 13 | 0,9 | 6 | 0,4 | 4 | 5 | 0,4 | 1 | 0 |
+| S. Berge | M | 14 | 1099 | 0 | 1 | 9 | 0,6 | 3 | 0,2 | 7 | 4 | 0,3 | 2 | 0 |
+| Joshua King | M | 15 | 1097 | 2 | 2 | 23 | 1,5 | 12 | 0,8 | 11 | 22 | 1,5 | 3 | 0 |
+| Gonzalo García | F | 16 | 974 | 2 | 0 | 20 | 1,2 | 6 | 0,4 | 13 | 7 | 0,4 | 0 | 0 |
+| Oscar Bobb | M | 14 | 965 | 2 | 1 | 14 | 1,0 | 7 | 0,5 | 8 | 15 | 1,1 | 0 | 0 |
+| D. Affengruber | D | 10 | 900 | 0 | 0 | 5 | 0,5 | 1 | 0,1 | 16 | 3 | 0,3 | 2 | 0 |
+| T. Castagne | D | 12 | 891 | 0 | 1 | 6 | 0,5 | 3 | 0,2 | 13 | 6 | 0,5 | 2 | 0 |
+| Rodrigo Muniz | F | 14 | 576 | 6 | 0 | 21 | 1,5 | 12 | 0,9 | 9 | 13 | 0,9 | 1 | 0 |
+| K. Tete | D | 10 | 553 | 0 | 1 | 5 | 0,5 | 0 | 0,0 | 10 | 5 | 0,5 | 2 | 0 |
+| César Palacios | M | 14 | 499 | 2 | 1 | 11 | 0,8 | 4 | 0,3 | 11 | 2 | 0,1 | 1 | 0 |
+| R. Sessegnon | M | 10 | 485 | 1 | 1 | 11 | 1,1 | 4 | 0,4 | 5 | 0 | 0,0 | 1 | 1 |
+| J. Andersen | D | 6 | 432 | 0 | 1 | 2 | 0,3 | 0 | 0,0 | 6 | 3 | 0,5 | 1 | 0 |
+| H. Larsson | M | 11 | 303 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 0 | 0 | 0,0 | 0 | 0 |
+| B. Lecomte | G | 3 | 270 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Kevin | F | 8 | 230 | 0 | 0 | 4 | 0,5 | 3 | 0,4 | 4 | 3 | 0,4 | 0 | 0 |
+| Emile Smith Rowe | M | 6 | 207 | 1 | 0 | 4 | 0,7 | 1 | 0,2 | 3 | 1 | 0,2 | 2 | 0 |
+
+## Últimos partidos de Brentford
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-02 | Premier League | Brentford 1-1 Arsenal | casa | 3-3 | 13 (4) - 17 (6) | 1-2 |
+| 2026-11-28 | Premier League | Manchester United 0-4 Brentford | fuera | 5-5 | 12 (4) - 25 (8) | 1-3 |
+| 2026-11-23 | Premier League | Brentford 4-0 Everton | casa | 6-3 | 21 (7) - 4 (2) | 0-1 |
+| 2026-11-08 | Premier League | Brighton 2-0 Brentford | fuera | 3-7 | 5 (0) - 20 (6) | 2-4 |
+| 2026-10-31 | Premier League | Brentford 2-0 Nottingham Forest | casa | 3-4 | 7 (1) - 15 (1) | 1-3 |
+| 2026-10-28 | Carabao Cup | Sunderland 3-2 Brentford | fuera | 5-0 | 16 (7) - 7 (4) | 3-1 |
+
+## Jugadores de Brentford
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| K. Ajer | D | 15 | 1279 | 2 | 0 | 5 | 0,3 | 3 | 0,2 | 8 | 7 | 0,5 | 3 | 0 |
+| V. Janelt | M | 14 | 1233 | 3 | 1 | 7 | 0,5 | 4 | 0,3 | 20 | 11 | 0,8 | 7 | 1 |
+| M. Kayode | D | 16 | 1183 | 1 | 1 | 7 | 0,4 | 1 | 0,1 | 16 | 12 | 0,8 | 2 | 0 |
+| C. Kelleher | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| K. Lewis-Potter | D | 15 | 1132 | 4 | 1 | 22 | 1,5 | 7 | 0,5 | 16 | 9 | 0,6 | 0 | 0 |
+| K. Schade | F | 15 | 996 | 4 | 0 | 22 | 1,5 | 10 | 0,7 | 13 | 17 | 1,1 | 3 | 0 |
+| Thiago | F | 13 | 957 | 4 | 2 | 25 | 1,9 | 10 | 0,8 | 17 | 10 | 0,8 | 4 | 1 |
+| M. Sangaré | M | 16 | 928 | 0 | 2 | 12 | 0,8 | 2 | 0,1 | 19 | 9 | 0,6 | 2 | 0 |
+| J. Anthony | M | 15 | 899 | 1 | 7 | 16 | 1,1 | 4 | 0,3 | 14 | 9 | 0,6 | 1 | 0 |
+| M. Damsgaard | M | 14 | 875 | 1 | 0 | 14 | 1,0 | 4 | 0,3 | 5 | 6 | 0,4 | 0 | 0 |
+| D. Ouattara | F | 16 | 839 | 2 | 5 | 18 | 1,1 | 5 | 0,3 | 6 | 17 | 1,1 | 0 | 0 |
+| S. van den Berg | D | 7 | 591 | 0 | 0 | 2 | 0,3 | 2 | 0,3 | 4 | 4 | 0,6 | 0 | 0 |
+| Y. Yarmolyuk | M | 12 | 572 | 1 | 2 | 5 | 0,4 | 2 | 0,2 | 10 | 5 | 0,4 | 1 | 1 |
+| Jannik Schuster | D | 7 | 507 | 0 | 1 | 3 | 0,4 | 1 | 0,1 | 11 | 4 | 0,6 | 2 | 0 |
+| A. Hickey | D | 13 | 486 | 1 | 0 | 5 | 0,4 | 2 | 0,2 | 9 | 10 | 0,8 | 1 | 0 |
+| C. Wilson | F | 12 | 416 | 5 | 0 | 13 | 1,1 | 8 | 0,7 | 8 | 6 | 0,5 | 1 | 0 |
+| N. Collins | D | 6 | 403 | 2 | 0 | 7 | 1,2 | 5 | 0,8 | 5 | 6 | 1,0 | 1 | 0 |
+| M. Jensen | M | 10 | 396 | 0 | 2 | 5 | 0,5 | 1 | 0,1 | 6 | 4 | 0,4 | 0 | 0 |
+| E. Diouf | D | 11 | 366 | 0 | 0 | 5 | 0,5 | 0 | 0,0 | 7 | 6 | 0,5 | 0 | 0 |
+| H. Valdimarsson | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,5 | 0 | 0 |

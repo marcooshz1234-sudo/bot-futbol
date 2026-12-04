@@ -1,10 +1,10 @@
 # Trento – Renate
 **Serie C** · Girone A - 17 · 06/12/2026 14:30 (hora España) · Stadio Briamasco
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:54_
+_Actualizadas: 04/12 21:21_
 
 - **1X2:** 1 **1.62**  ·  X **3.50**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.22**  ·  X2 **2.10**

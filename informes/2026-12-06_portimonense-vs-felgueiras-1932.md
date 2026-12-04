@@ -1,10 +1,10 @@
 # Portimonense – Felgueiras 1932
 **Segunda Liga** · Regular Season - 13 · 06/12/2026 12:00 (hora España) · Estádio Municipal de Portimão
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:54_
+_Actualizadas: 04/12 21:21_
 
 - **1X2:** 1 **1.90**  ·  X **3.20**  ·  2 **3.50**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.33**  ·  X2 **1.80**

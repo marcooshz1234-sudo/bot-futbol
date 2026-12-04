@@ -1,0 +1,184 @@
+# Paris Saint Germain – Paris FC
+**Ligue 1** · Regular Season - 14 · 12/12/2026 17:15 (hora España) · Parc des Princes
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:24._
+
+## Cuotas Bet365
+_Actualizadas: 04/12 21:23_
+
+- **1X2:** 1 **1.44**  ·  X **4.75**  ·  2 **6.00**
+- **Doble oportunidad:** 1X **1.12**  ·  12 **1.18**  ·  X2 **2.62**
+- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **Goles más/menos:**
+    - 1,5: más **1.12** · menos **6.00**
+    - 2,5: más **1.44** · menos **2.75**
+    - 3,5: más **2.10** · menos **1.73**
+    - 4,5: más **3.50** · menos **1.30**
+    - 5,5: más **6.00** · menos **1.12**
+    - 6,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.20** · menos **1.62**
+    - 3,5: más **4.00** · menos **1.22**
+    - 4,5: más **9.00** · menos **1.07**
+- **Goles del visitante:**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
+- **Córners más/menos:**
+    - 9: más **1.82** · menos **1.98**
+    - 9,5: más **2.00** · menos **1.73**
+- **1X2 descanso:** 1 **1.91**  ·  X **2.75**  ·  2 **5.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **6.50** · menos **1.11**
+- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **1.25**  ·  2 **3.00**
+- **To Score In Both Halves By Teams:** 1 **1.91**  ·  2 **5.00**
+- **Win Both Halves:** 1 **3.40**  ·  2 **23.00**
+- **Results/Both Teams Score:** Home/Yes **2.60**  ·  Draw/Yes **5.50**  ·  Away/Yes **9.00**  ·  Home/No **3.00**  ·  Draw/No **21.00**  ·  Away/No **13.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **3.50**
+- **Away Player Shots On Target Total:** Achraf Hakimi **34.00**  ·  Willian Pacho **15.00**  ·  Rudy Matondo **34.00**  ·  Maghnes Akliouche **26.00**  ·  Quentin Ndjantou **12.00**  ·  Warren Zaire Emery **51.00**  ·  Ousmane Dembele **17.00**  ·  Jean-Philippe Krasso **10.00**  ·  Joao Neves **34.00**  ·  Nuno Mendes **34.00**  ·  Marquinhos **10.00**  ·  Lucas Beraldo **8.00**  ·  Fabian Ruiz **51.00**  ·  Dro Fernandez **15.00**  ·  Moses Simon **23.00**  ·  Omar Sissoko **17.00**  ·  Pablo Pagis **15.00**  ·  Ilan Kebbal **26.00**  ·  Maxime Lopez **51.00**  ·  Samir Chergui **21.00**  ·  Vincent Marchetti **21.00**  ·  Adama Camara **23.00**  ·  Yoan Kore **21.00**  ·  David Boly **12.00**  ·  Lassine Sinayoko **26.00**  ·  Thibault De Smet **81.00**  ·  Luca Koleosho **29.00**  ·  Senny Mayulu **15.00**  ·  Lucas Hernandez **15.00**  ·  Pierre Lees-Melou **34.00**  ·  Diego Coppola **17.00**  ·  Mika Godts **21.00**  ·  Jonathan Ikone **51.00**  ·  Hamari Traore **81.00**  ·  Emmanuel Mbemba **21.00**  ·  Younes Idder **12.00**  ·  Ferran Torres **9.50**  ·  Illia Zabarnyi **11.00**  ·  Lucas Digne **81.00**  ·  Vitinha **34.00**  ·  Otavio da Silva **29.00**
+- **Home Player Shots:** Maghnes Akliouche - 1 **1.02**  ·  Mika Godts - 1 **1.01**  ·  Ousmane Dembele - 1 **1.01**  ·  Senny Mayulu - 1 **1.02**  ·  Quentin Ndjantou - 1 **1.04**  ·  Dro Fernandez - 1 **1.06**  ·  Achraf Hakimi - 1 **1.14**  ·  Fabian Ruiz - 1 **1.25**  ·  Vitinha - 1 **1.14**  ·  Warren Zaire Emery - 1 **1.40**  ·  Joao Neves - 1 **1.18**  ·  Lucas Beraldo - 1 **1.18**  ·  Marquinhos - 1 **1.40**  ·  Illia Zabarnyi - 1 **1.44**  ·  Lucas Hernandez - 1 **1.67**  ·  Willian Pacho - 1 **1.44**  ·  Lucas Digne - 1 **1.67**  ·  Ferran Torres - 2 **1.07**  ·  Maghnes Akliouche - 2 **1.14**  ·  Mika Godts - 2 **1.08**  ·  Ousmane Dembele - 2 **1.08**  ·  Senny Mayulu - 2 **1.14**  ·  Quentin Ndjantou - 2 **1.20**  ·  Dro Fernandez - 2 **1.30**  ·  Achraf Hakimi - 2 **1.62**  ·  Fabian Ruiz - 2 **2.10**  ·  Vitinha - 2 **1.62**  ·  Warren Zaire Emery - 2 **2.62**  ·  Joao Neves - 2 **1.83**  ·  Lucas Beraldo - 2 **1.80**  ·  Marquinhos - 2 **2.62**  ·  Illia Zabarnyi - 2 **3.00**  ·  Lucas Hernandez - 2 **4.00**  ·  Willian Pacho - 2 **3.00**  ·  Lucas Digne - 2 **4.00**  ·  Ferran Torres - 3 **1.25**  ·  Maghnes Akliouche - 3 **1.44**  ·  Mika Godts - 3 **1.28**  ·  Ousmane Dembele - 3 **1.28**  ·  Senny Mayulu - 3 **1.44**  ·  Quentin Ndjantou - 3 **1.62**  ·  Dro Fernandez - 3 **1.91**  ·  Achraf Hakimi - 3 **2.75**  ·  Fabian Ruiz - 3 **4.33**  ·  Vitinha - 3 **2.75**  ·  Warren Zaire Emery - 3 **6.00**  ·  Joao Neves - 3 **3.50**  ·  Lucas Beraldo - 3 **3.40**  ·  Marquinhos - 3 **6.00**  ·  Illia Zabarnyi - 3 **7.00**  ·  Lucas Hernandez - 3 **11.00**  ·  Willian Pacho - 3 **7.00**  ·  Lucas Digne - 3 **11.00**  ·  Ferran Torres - 4 **1.62**  ·  Maghnes Akliouche - 4 **2.10**  ·  Mika Godts - 4 **1.73**  ·  Ousmane Dembele - 4 **1.73**  ·  Senny Mayulu - 4 **2.00**  ·  Quentin Ndjantou - 4 **2.50**  ·  Dro Fernandez - 4 **3.25**  ·  Achraf Hakimi - 4 **5.50**  ·  Fabian Ruiz - 4 **10.00**  ·  Vitinha - 4 **5.50**  ·  Warren Zaire Emery - 4 **15.00**  ·  Joao Neves - 4 **7.00**  ·  Lucas Beraldo - 4 **7.00**  ·  Marquinhos - 4 **15.00**  ·  Ferran Torres - 5 **2.25**  ·  Maghnes Akliouche - 5 **3.40**  ·  Mika Godts - 5 **2.50**  ·  Ousmane Dembele - 5 **2.50**  ·  Senny Mayulu - 5 **3.40**  ·  Quentin Ndjantou - 5 **4.33**  ·  Dro Fernandez - 5 **6.00**  ·  Achraf Hakimi - 5 **13.00**  ·  Fabian Ruiz - 5 **21.00**  ·  Vitinha - 5 **13.00**  ·  Joao Neves - 5 **17.00**  ·  Ferran Torres - 6 **3.50**  ·  Maghnes Akliouche - 6 **6.00**  ·  Mika Godts - 6 **4.00**  ·  Ousmane Dembele - 6 **4.00**  ·  Senny Mayulu - 6 **5.50**  ·  Quentin Ndjantou - 6 **8.00**  ·  Dro Fernandez - 6 **13.00**  ·  Achraf Hakimi - 6 **21.00**  ·  Ferran Torres - 7 **6.00**  ·  Maghnes Akliouche - 7 **11.00**  ·  Mika Godts - 7 **7.00**  ·  Ousmane Dembele - 7 **7.00**  ·  Senny Mayulu - 7 **11.00**  ·  Quentin Ndjantou - 7 **15.00**  ·  Ferran Torres - 8 **11.00**  ·  Maghnes Akliouche - 8 **21.00**  ·  Mika Godts - 8 **13.00**  ·  Ousmane Dembele - 8 **13.00**  ·  Senny Mayulu - 8 **19.00**  ·  Ferran Torres - 9 **19.00**  ·  Ferran Torres - 1 **1.01**  ·  Vitinha - 6 **21.00**  ·  Illia Zabarnyi - 4 **19.00**  ·  Willian Pacho - 4 **19.00**  ·  Dro Fernandez - 7 **21.00**  ·  Quentin Ndjantou - 8 **21.00**  ·  Mika Godts - 9 **21.00**  ·  Ousmane Dembele - 9 **21.00**  ·  Lucas Beraldo - 5 **15.00**  ·  Younes Idder - 1 **1.03**  ·  David Boly - 1 **1.44**  ·  Younes Idder - 2 **1.20**  ·  David Boly - 2 **3.00**  ·  Younes Idder - 3 **1.62**  ·  David Boly - 3 **7.00**  ·  Younes Idder - 4 **2.50**  ·  David Boly - 4 **19.00**  ·  Younes Idder - 5 **4.00**  ·  Younes Idder - 6 **8.00**  ·  Younes Idder - 7 **15.00**  ·  Younes Idder - 8 **21.00**
+- **Away Player Shots:** Jean-Philippe Krasso - 1 **1.05**  ·  Lassine Sinayoko - 1 **1.02**  ·  Ilan Kebbal - 1 **1.08**  ·  Pablo Pagis - 1 **1.08**  ·  Moses Simon - 1 **1.12**  ·  Omar Sissoko - 1 **1.18**  ·  Pierre Lees-Melou - 1 **1.44**  ·  Jonathan Ikone - 1 **1.25**  ·  Vincent Marchetti - 1 **1.25**  ·  Luca Koleosho - 1 **1.33**  ·  Adama Camara - 1 **1.40**  ·  Rudy Matondo - 1 **1.67**  ·  Zabi Gueu - 1 **1.62**  ·  Samir Chergui - 1 **2.25**  ·  Diego Coppola - 1 **2.25**  ·  Emmanuel Mbemba - 1 **2.25**  ·  Mamadou Mbow - 1 **2.25**  ·  Maxime Lopez - 1 **2.25**  ·  Thibault De Smet - 1 **2.25**  ·  Yoan Kore - 1 **2.25**  ·  Otavio da Silva - 1 **1.91**  ·  Hamari Traore - 1 **3.00**  ·  Jean-Philippe Krasso - 2 **1.30**  ·  Lassine Sinayoko - 2 **1.17**  ·  Ilan Kebbal - 2 **1.40**  ·  Pablo Pagis - 2 **1.40**  ·  Moses Simon - 2 **1.57**  ·  Omar Sissoko - 2 **1.80**  ·  Pierre Lees-Melou - 2 **2.75**  ·  Jonathan Ikone - 2 **2.10**  ·  Vincent Marchetti - 2 **2.10**  ·  Luca Koleosho - 2 **2.38**  ·  Adama Camara - 2 **2.62**  ·  Rudy Matondo - 2 **4.00**  ·  Zabi Gueu - 2 **3.75**  ·  Samir Chergui - 2 **8.00**  ·  Diego Coppola - 2 **8.00**  ·  Emmanuel Mbemba - 2 **8.00**  ·  Mamadou Mbow - 2 **8.00**  ·  Maxime Lopez - 2 **8.00**  ·  Thibault De Smet - 2 **8.00**  ·  Yoan Kore - 2 **8.00**  ·  Otavio da Silva - 2 **5.50**  ·  Hamari Traore - 2 **11.00**  ·  Jean-Philippe Krasso - 3 **1.83**  ·  Lassine Sinayoko - 3 **1.53**  ·  Ilan Kebbal - 3 **2.20**  ·  Pablo Pagis - 3 **2.20**  ·  Moses Simon - 3 **2.62**  ·  Omar Sissoko - 3 **3.40**  ·  Pierre Lees-Melou - 3 **7.00**  ·  Jonathan Ikone - 3 **4.33**  ·  Vincent Marchetti - 3 **4.33**  ·  Luca Koleosho - 3 **5.50**  ·  Adama Camara - 3 **6.00**  ·  Rudy Matondo - 3 **11.00**  ·  Zabi Gueu - 3 **10.00**  ·  Samir Chergui - 3 **21.00**  ·  Diego Coppola - 3 **21.00**  ·  Emmanuel Mbemba - 3 **21.00**  ·  Mamadou Mbow - 3 **21.00**  ·  Maxime Lopez - 3 **21.00**  ·  Thibault De Smet - 3 **21.00**  ·  Yoan Kore - 3 **21.00**  ·  Otavio da Silva - 3 **17.00**  ·  Jean-Philippe Krasso - 4 **3.00**  ·  Lassine Sinayoko - 4 **2.20**  ·  Ilan Kebbal - 4 **3.75**  ·  Pablo Pagis - 4 **3.75**  ·  Moses Simon - 4 **5.00**  ·  Omar Sissoko - 4 **7.00**  ·  Pierre Lees-Melou - 4 **17.00**  ·  Jonathan Ikone - 4 **10.00**  ·  Vincent Marchetti - 4 **10.00**  ·  Luca Koleosho - 4 **13.00**  ·  Adama Camara - 4 **15.00**  ·  Zabi Gueu - 4 **21.00**  ·  Jean-Philippe Krasso - 5 **5.50**  ·  Lassine Sinayoko - 5 **3.75**  ·  Ilan Kebbal - 5 **8.00**  ·  Pablo Pagis - 5 **8.00**  ·  Moses Simon - 5 **11.00**  ·  Omar Sissoko - 5 **15.00**  ·  Jonathan Ikone - 5 **21.00**  ·  Vincent Marchetti - 5 **21.00**  ·  Jean-Philippe Krasso - 6 **11.00**  ·  Lassine Sinayoko - 6 **6.50**  ·  Ilan Kebbal - 6 **17.00**  ·  Pablo Pagis - 6 **17.00**  ·  Moses Simon - 6 **21.00**  ·  Jean-Philippe Krasso - 7 **21.00**  ·  Lassine Sinayoko - 7 **13.00**  ·  Lassine Sinayoko - 8 **21.00**
+- **Anytime Goal Scorer:** Achraf Hakimi **4.33**  ·  Willian Pacho **7.00**  ·  Rudy Matondo **9.00**  ·  Maghnes Akliouche **2.75**  ·  Quentin Ndjantou **2.62**  ·  Warren Zaire Emery **6.50**  ·  Ousmane Dembele **1.91**  ·  Jean-Philippe Krasso **3.10**  ·  Joao Neves **5.50**  ·  Nuno Mendes **6.00**  ·  Marquinhos **6.50**  ·  Lucas Beraldo **4.75**  ·  Fabian Ruiz **5.50**  ·  Dro Fernandez **3.20**  ·  Moses Simon **4.75**  ·  Omar Sissoko **4.75**  ·  Pablo Pagis **4.00**  ·  Ilan Kebbal **4.33**  ·  Maxime Lopez **13.00**  ·  Samir Chergui **13.00**  ·  Vincent Marchetti **6.50**  ·  Adama Camara **6.50**  ·  Mamadou Mbow **13.00**  ·  Yoan Kore **13.00**  ·  David Boly **7.00**  ·  Lassine Sinayoko **2.75**  ·  Thibault De Smet **13.00**  ·  Luca Koleosho **6.00**  ·  Senny Mayulu **2.30**  ·  Lucas Hernandez **9.00**  ·  Pierre Lees-Melou **8.00**  ·  Diego Coppola **13.00**  ·  Mika Godts **2.20**  ·  Jonathan Ikone **5.50**  ·  Hamari Traore **21.00**  ·  Emmanuel Mbemba **13.00**  ·  Younes Idder **2.62**  ·  Ferran Torres **2.05**  ·  Illia Zabarnyi **7.00**  ·  Lucas Digne **9.00**  ·  Vitinha **4.33**  ·  Zabi Gueu **9.00**  ·  Otavio da Silva **15.00**
+- **Player to Score or Assist:** Achraf Hakimi **2.40**  ·  Willian Pacho **4.33**  ·  Rudy Matondo **4.75**  ·  Maghnes Akliouche **1.73**  ·  Quentin Ndjantou **2.00**  ·  Warren Zaire Emery **3.50**  ·  Ousmane Dembele **1.44**  ·  Jean-Philippe Krasso **2.40**  ·  Joao Neves **2.88**  ·  Nuno Mendes **2.75**  ·  Marquinhos **4.75**  ·  Lucas Beraldo **3.75**  ·  Fabian Ruiz **3.00**  ·  Dro Fernandez **2.20**  ·  Moses Simon **2.88**  ·  Omar Sissoko **3.20**  ·  Pablo Pagis **2.62**  ·  Ilan Kebbal **2.62**  ·  Maxime Lopez **5.50**  ·  Samir Chergui **8.00**  ·  Vincent Marchetti **3.75**  ·  Adama Camara **5.00**  ·  Mamadou Mbow **9.50**  ·  Yoan Kore **8.00**  ·  David Boly **3.00**  ·  Lassine Sinayoko **2.10**  ·  Thibault De Smet **6.00**  ·  Luca Koleosho **3.60**  ·  Senny Mayulu **1.80**  ·  Lucas Hernandez **4.33**  ·  Pierre Lees-Melou **5.00**  ·  Diego Coppola **9.50**  ·  Mika Godts **1.57**  ·  Jonathan Ikone **3.60**  ·  Hamari Traore **8.50**  ·  Emmanuel Mbemba **8.00**  ·  Younes Idder **1.80**  ·  Ferran Torres **1.67**  ·  Illia Zabarnyi **4.33**  ·  Lucas Digne **3.10**  ·  Vitinha **2.38**  ·  Zabi Gueu **4.75**  ·  Otavio da Silva **9.00**
+
+## Estadísticas de equipo
+| | Paris Saint Germain (total) | Paris Saint Germain en casa | Paris FC (total) | Paris FC fuera |
+|---|---|---|---|---|
+| Partidos analizados | 17 | 8 | 12 | 6 |
+| Forma (últimos 5) | VEVVV | VEVVV | DVVVD | DVDDV |
+| Balance | 13V 3E 1D | 6V 1E 1D | 7V 2E 3D | 2V 1E 3D |
+| Goles a favor / partido | 2,88 | 2,62 | 1,75 | 0,83 |
+| Goles en contra / partido | 1,12 | 1,00 | 0,92 | 1,00 |
+| Goles a favor 1ª parte | 1,24 | 1,12 | 0,75 | 0,50 |
+| Goles a favor 2ª parte | 1,65 | 1,50 | 1,00 | 0,33 |
+| Goles en contra 1ª parte | 0,41 | 0,12 | 0,25 | 0,33 |
+| Goles en contra 2ª parte | 0,71 | 0,88 | 0,67 | 0,67 |
+| Más de 1,5 goles | 88% | 88% | 58% | 33% |
+| Más de 2,5 goles | 76% | 62% | 58% | 33% |
+| Más de 3,5 goles | 65% | 50% | 33% | 17% |
+| Ambos marcan | 71% | 62% | 42% | 33% |
+| Portería a cero | 29% | 38% | 42% | 33% |
+| Se queda sin marcar | 0% | 0% | 33% | 50% |
+| xG a favor | 2,65 | 2,85 | 1,86 | 1,56 |
+| xG en contra | 1,36 | 1,28 | 0,99 | 0,98 |
+| Tiros / partido | 20,1 | 21,9 | 14,2 | 12,8 |
+| Tiros a puerta / partido | 8,8 | 9,9 | 5,5 | 3,8 |
+| Tiros recibidos | 11,7 | 9,6 | 9,9 | 10,7 |
+| Tiros a puerta recibidos | 4,1 | 3,4 | 3,0 | 3,3 |
+| Posesión media % | 66 | 66 | 54 | 56 |
+| Córners a favor | 5,5 | 5,6 | 4,2 | 4,3 |
+| Córners en contra | 3,1 | 2,8 | 3,2 | 4,0 |
+| Córners a favor 1ª parte | 3,0 | 3,4 | 2,2 | 2,0 |
+| Córners a favor 2ª parte | 2,5 | 2,2 | 2,0 | 2,3 |
+| Córners totales del partido | 8,5 | 8,4 | 7,5 | 8,3 |
+| Córners totales 1ª parte | 4,5 | 4,9 | 3,5 | 4,2 |
+| Córners totales 2ª parte | 4,0 | 3,5 | 4,0 | 4,2 |
+| Más de 8,5 córners | 47% | 38% | 25% | 33% |
+| Más de 9,5 córners | 35% | 25% | 17% | 17% |
+| Más de 10,5 córners | 24% | 25% | 17% | 17% |
+| Faltas cometidas | 7,5 | 7,5 | 14,2 | 14,0 |
+| Faltas recibidas | 11,4 | 11,0 | 12,7 | 12,8 |
+| Amarillas propias | 0,8 | 0,6 | 2,2 | 2,5 |
+| Amarillas del rival | 1,8 | 1,5 | 1,8 | 1,8 |
+| Rojas / partido | 0,00 | 0,00 | 0,00 | 0,00 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Paris Saint Germain | Recibe Paris Saint Germain | Tarjetas Paris Saint Germain | Goles Paris FC | Recibe Paris FC | Tarjetas Paris FC |
+|---|---|---|---|---|---|---|
+| 1-15' | 6 | 3 | 0 | 2 | 1 | 3 |
+| 16-30' | 6 | 3 | 0 | 3 | 2 | 2 |
+| 31-45' | 9 | 1 | 4 | 4 | 0 | 4 |
+| 46-60' | 4 | 5 | 1 | 4 | 1 | 4 |
+| 61-75' | 12 | 3 | 3 | 4 | 4 | 5 |
+| 76-90' | 12 | 4 | 5 | 4 | 3 | 8 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+**Paris FC:** N. Sangui (baja, Muscle Bruise)
+
+## Enfrentamientos directos recientes
+- 2026-05-17 · Ligue 1: Paris FC 2-1 Paris Saint Germain
+- 2026-01-12 · Coupe de France: Paris Saint Germain 0-1 Paris FC
+- 2026-01-04 · Ligue 1: Paris Saint Germain 2-1 Paris FC
+- 2022-12-16 · Friendlies Clubs: Paris Saint Germain 2-1 Paris FC
+
+## Últimos partidos de Paris Saint Germain
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-11-28 | Ligue 1 | Paris Saint Germain 2-0 Lorient | casa | 10-4 | 26 (12) - 6 (1) | 1-0 |
+| 2026-11-25 | Champions League | Paris Saint Germain 2-2 AS Roma | casa | 3-4 | 15 (4) - 13 (4) | 0-2 |
+| 2026-11-21 | Ligue 1 | Nice 2-3 Paris Saint Germain | fuera | 5-1 | 14 (5) - 4 (3) | 0-2 |
+| 2026-11-07 | Ligue 1 | Paris Saint Germain 1-0 Estac Troyes | casa | 6-1 | 15 (7) - 8 (3) | 1-2 |
+| 2026-11-03 | Champions League | Villarreal 0-6 Paris Saint Germain | fuera | 8-4 | 22 (12) - 14 (2) | 1-4 |
+| 2026-10-30 | Ligue 1 | Le Havre 1-5 Paris Saint Germain | fuera | 3-5 | 15 (10) - 14 (5) | 0-0 |
+
+## Jugadores de Paris Saint Germain
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| M. Safonov | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 7 | 0,4 | 0 | 0 |
+| Vitinha | M | 15 | 1190 | 3 | 2 | 17 | 1,1 | 8 | 0,5 | 8 | 4 | 0,3 | 2 | 0 |
+| W. Pacho | D | 14 | 1173 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 4 | 0,3 | 0 | 0 |
+| A. Hakimi | D | 15 | 1157 | 3 | 4 | 26 | 1,7 | 11 | 0,7 | 3 | 18 | 1,2 | 1 | 0 |
+| W. Zaïre-Emery | M | 15 | 1055 | 0 | 2 | 12 | 0,8 | 4 | 0,3 | 4 | 6 | 0,4 | 1 | 0 |
+| Fabián Ruiz | M | 14 | 1036 | 4 | 3 | 22 | 1,6 | 11 | 0,8 | 3 | 7 | 0,5 | 1 | 0 |
+| M. Akliouche | M | 16 | 970 | 2 | 3 | 17 | 1,1 | 9 | 0,6 | 17 | 10 | 0,6 | 1 | 0 |
+| Ferran Torres | F | 17 | 964 | 8 | 1 | 34 | 2,0 | 22 | 1,3 | 2 | 18 | 1,1 | 0 | 0 |
+| João Neves | M | 13 | 891 | 1 | 2 | 17 | 1,3 | 7 | 0,5 | 17 | 10 | 0,8 | 0 | 0 |
+| L. Hernández | D | 14 | 866 | 1 | 0 | 4 | 0,3 | 2 | 0,1 | 9 | 10 | 0,7 | 1 | 0 |
+| I. Zabarnyi | D | 10 | 841 | 3 | 0 | 6 | 0,6 | 4 | 0,4 | 5 | 3 | 0,3 | 1 | 0 |
+| D. Doué | F | 13 | 788 | 5 | 3 | 30 | 2,3 | 16 | 1,2 | 13 | 15 | 1,2 | 0 | 0 |
+| Marquinhos | D | 9 | 700 | 3 | 0 | 4 | 0,4 | 4 | 0,4 | 5 | 2 | 0,2 | 1 | 0 |
+| M. Godts | F | 14 | 548 | 2 | 3 | 15 | 1,1 | 6 | 0,4 | 4 | 12 | 0,9 | 0 | 0 |
+| O. Dembélé | F | 11 | 533 | 6 | 6 | 34 | 3,1 | 17 | 1,5 | 3 | 1 | 0,1 | 0 | 0 |
+| Senny Mayulu | F | 10 | 520 | 5 | 3 | 13 | 1,3 | 8 | 0,8 | 6 | 11 | 1,1 | 0 | 0 |
+| Nuno Mendes | D | 7 | 488 | 0 | 0 | 11 | 1,6 | 5 | 0,7 | 5 | 21 | 3,0 | 1 | 0 |
+| K. Kvaratskhelia | F | 9 | 460 | 1 | 1 | 18 | 2,0 | 8 | 0,9 | 3 | 7 | 0,8 | 0 | 0 |
+| Pedro Fernández | M | 9 | 403 | 0 | 1 | 6 | 0,7 | 4 | 0,4 | 8 | 7 | 0,8 | 1 | 0 |
+| Beraldo | D | 12 | 302 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 1 | 1 | 0,1 | 0 | 0 |
+
+## Últimos partidos de Paris FC
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-11-27 | Ligue 1 | Stade Brestois 29 1-0 Paris FC | fuera | 5-3 | 18 (8) - 17 (3) | 3-2 |
+| 2026-11-22 | Ligue 1 | Paris FC 4-0 Angers | casa | 10-2 | 18 (9) - 9 (1) | 1-1 |
+| 2026-11-07 | Ligue 1 | Auxerre 0-1 Paris FC | fuera | 5-1 | 10 (3) - 7 (2) | 1-3 |
+| 2026-11-01 | Ligue 1 | Paris FC 3-1 Monaco | casa | 3-2 | 19 (10) - 9 (2) | 2-2 |
+| 2026-10-24 | Ligue 1 | Lens 2-1 Paris FC | fuera | 1-6 | 4 (1) - 9 (3) | 3-3 |
+| 2026-10-18 | Ligue 1 | Paris FC 4-3 Rennes | casa | 3-4 | 19 (9) - 12 (7) | 3-4 |
+
+## Jugadores de Paris FC
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| D. Coppola | D | 12 | 1080 | 1 | 1 | 5 | 0,4 | 4 | 0,3 | 10 | 3 | 0,2 | 1 | 0 |
+| P. Lees-Melou | M | 12 | 1051 | 0 | 0 | 13 | 1,1 | 4 | 0,3 | 16 | 15 | 1,2 | 3 | 0 |
+| M. Lopez | M | 12 | 1006 | 3 | 2 | 7 | 0,6 | 4 | 0,3 | 8 | 7 | 0,6 | 2 | 0 |
+| K. Trapp | G | 11 | 990 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 4 | 0,4 | 0 | 0 |
+| L. Sinayoko | F | 11 | 959 | 9 | 5 | 25 | 2,3 | 19 | 1,7 | 15 | 14 | 1,3 | 2 | 0 |
+| P. Pagis | M | 12 | 936 | 2 | 3 | 19 | 1,6 | 8 | 0,7 | 15 | 20 | 1,7 | 1 | 0 |
+| I. Kebbal | M | 12 | 882 | 1 | 1 | 19 | 1,6 | 7 | 0,6 | 11 | 25 | 2,1 | 2 | 0 |
+| A. Camara | D | 10 | 741 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 10 | 4 | 0,4 | 0 | 0 |
+| L. Koleosho | M | 10 | 706 | 2 | 1 | 18 | 1,8 | 9 | 0,9 | 15 | 9 | 0,9 | 3 | 0 |
+| H. Traoré | D | 9 | 674 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 10 | 4 | 0,4 | 4 | 0 |
+| S. Chergui | D | 8 | 633 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 14 | 2 | 0,2 | 2 | 0 |
+| Otávio | D | 9 | 578 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 15 | 14 | 1,6 | 2 | 0 |
+| R. Matondo | M | 12 | 426 | 0 | 0 | 7 | 0,6 | 3 | 0,2 | 8 | 3 | 0,2 | 1 | 0 |
+| M. Simon | M | 9 | 350 | 0 | 1 | 5 | 0,6 | 2 | 0,2 | 3 | 6 | 0,7 | 0 | 0 |
+| M. Mbow | D | 8 | 344 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 3 | 0,4 | 1 | 0 |
+| E. Zabi | M | 10 | 230 | 1 | 1 | 6 | 0,6 | 1 | 0,1 | 6 | 2 | 0,2 | 1 | 0 |
+| O. Nkambadio | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| J. Ikoné | F | 4 | 59 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 0 | 0 |
+| E. Mbemba | D | 3 | 59 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| T. De Smet | D | 2 | 45 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 3 | 1,5 | 1 | 0 |
