@@ -1,10 +1,10 @@
 # Burnley – Preston
 **Championship** · Regular Season - 19 · 06/12/2026 13:00 (hora España) · Turf Moor
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:09_
+_Actualizadas: 04/12 08:54_
 
 - **1X2:** 1 **1.67**  ·  X **4.00**  ·  2 **4.75**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.22**  ·  X2 **2.15**
@@ -33,7 +33,7 @@ _Actualizadas: 03/12 08:09_
     - 10,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **1.40**  ·  X **9.50**  ·  2 **3.50**
 - **Tarjetas más/menos:**
-    - 4,5: más **2.00** · menos **1.73**
+    - 4,5: más **1.80** · menos **1.91**
     - 5,5: más **2.00** · menos **1.73**
 - **1X2 descanso:** 1 **2.20**  ·  X **2.40**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**
@@ -54,10 +54,10 @@ _Actualizadas: 03/12 08:09_
     - 3,5: más **1.73** · menos **2.00**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.50**  ·  Menos de 5 **2.00**  ·  Más de 4.5 **1.78**  ·  Menos de 4.5 **2.02**
 - **Home Team Total Cards:**
-    - 1,5: más **1.62** · menos **2.20**
+    - 1,5: más **1.50** · menos **2.50**
     - 2,5: más **2.10** · menos **1.67**
 - **Away Team Total Cards:**
-    - 2,5: más **2.00** · menos **1.73**
+    - 2,5: más **1.80** · menos **1.91**
 - **Total ShotOnGoal:**
     - 9,5: más **2.10** · menos **1.67**
 - **ShotOnTarget 1x2:** 1 **1.36**  ·  X **8.00**  ·  2 **3.75**
@@ -128,7 +128,8 @@ _Actualizadas: 03/12 08:09_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Burnley:** B. Amos (baja, Inactive); A. Barnes (baja, Muscle Injury); J. Beyer (baja, Lacking Match Fitness); A. Broja (baja, Muscle Injury); J. Bruun Larsen (baja, Leg Injury); H. Mejbri (baja, Hamstring Injury); M. Obafemi (baja, Inactive); S. Sambo (baja, Hand Injury); D. Satpaev (baja, Muscle Injury); M. Tresor Ndayishimiye (baja, Lacking Match Fitness)
+**Preston:** J. Erabi (baja, Injury); L. Gibbs (baja, Muscle Injury); L. Gibson (baja, Muscle Injury); J. Kenny (baja, Hamstring Injury); A. McCann (baja, Hamstring Injury)
 
 ## Enfrentamientos directos recientes
 - 2025-03-01 · FA Cup: Preston 3-0 Burnley

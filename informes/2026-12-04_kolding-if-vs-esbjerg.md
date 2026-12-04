@@ -1,47 +1,51 @@
 # Kolding IF – Esbjerg
 **1. Division** · Regular Season - 17 · 04/12/2026 19:00 (hora España) · Autocentralen Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:07_
+_Actualizadas: 04/12 08:52_
 
 - **1X2:** 1 **2.10**  ·  X **3.70**  ·  2 **3.10**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.28**  ·  X2 **1.70**
 - **Ambos marcan:** Sí **1.53**  ·  No **2.38**
 - **Goles más/menos:**
     - 1,5: más **1.18** · menos **4.50**
-    - 2,5: más **1.60** · menos **2.30**
+    - 2,5: más **1.62** · menos **2.25**
     - 3,5: más **2.50** · menos **1.50**
-    - 4,5: más **4.33** · menos **1.20**
+    - 4,5: más **4.50** · menos **1.18**
     - 5,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.25** · menos **1.57**
+    - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
     - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **9.00** · menos **1.07**
 - **Goles del visitante:**
     - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.25** · menos **1.57**
+    - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
-- **1X2 descanso:** 1 **2.62**  ·  X **2.40**  ·  2 **3.50**
+- **Córners más/menos:**
+    - 10: más **1.82** · menos **1.98**
+    - 10,5: más **1.80** · menos **1.91**
+- **1X2 descanso:** 1 **2.62**  ·  X **2.38**  ·  2 **3.60**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
     - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
-    - 3,5: más **8.00** · menos **1.08**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
-- **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
 - **To Win Either Half:** 1 **1.57**  ·  2 **2.00**
 - **To Score In Both Halves By Teams:** 1 **2.75**  ·  2 **3.75**
 - **Win Both Halves:** 1 **6.50**  ·  2 **11.00**
-- **Results/Both Teams Score:** Home/Yes **3.60**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **15.00**  ·  Away/No **7.00**
+- **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **15.00**  ·  Away/No **6.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **3.00**
-- **Anytime Goal Scorer:** Julius Lucena **4.50**  ·  Lasse Vigen **7.00**  ·  Noah Strandby **4.33**  ·  Gustav Bjerge **10.00**  ·  Oskar Boesen **6.50**  ·  Magnus Doj **6.50**  ·  Marcus Hansen **4.00**  ·  Gustav Grubbe **13.00**  ·  Daniel Johannesson **4.33**  ·  Anton Kjaergaard **6.00**  ·  Isak Tannader **3.10**  ·  Sterling Yateke **2.62**  ·  Nicklas Strunck Jakobsen **4.00**  ·  Peter Bjur **4.50**  ·  Mikail Maden **6.00**  ·  Anton Skipper **11.00**  ·  Patrick Tjornelund **13.00**  ·  Niels Morberg **8.00**  ·  Alasana Manneh **6.00**  ·  Albert Norager **8.00**  ·  Oluwatomiwa Kolawole **6.50**  ·  Pascal Estrada **10.00**  ·  Filip Lesniak **6.50**  ·  Frode Aronsson **9.00**  ·  Nebiyou Perry **3.60**  ·  Gustav Friberg **10.00**  ·  Muamer Brajanac **2.50**  ·  James Ampofo **3.40**  ·  Sander Strand **8.00**  ·  Jonathan Foss **11.00**  ·  Abdul Arshad **4.33**  ·  Hans Hollsberg **6.50**  ·  Lasse Laursen **10.00**  ·  Martin Kruse **7.00**  ·  Jonas Heinze **6.00**  ·  Malthe Nielsen **4.33**  ·  Vladislav Morozov **2.38**  ·  Mikkel Levinsen **2.38**  ·  Emil Fevre **8.00**  ·  Tobias Augustinus-Jensen **4.33**  ·  Mikkel Lynge **6.50**  ·  Anton Klaster **10.00**  ·  Jonas Hansen **10.00**  ·  Mustapha Nyassi **8.00**  ·  Gustav Steffensen **2.38**  ·  Papa Thome **2.38**  ·  Yacouba Ouattara **3.10**  ·  Andreas Kristiansen **9.00**  ·  Jakob Zwinge **6.50**  ·  Issa Niare **2.38**  ·  Sebastian Christensen **6.50**  ·  Gustav Laugesen **5.00**  ·  Villads Thogersen **8.00**  ·  Adam Ahmad **3.25**  ·  Markus Soomets **6.00**  ·  Aksel Halsgaard **10.00**  ·  Benjamin Hvidt **6.00**  ·  Nicolai Blicher **10.00**  ·  Anders Sonderskov **10.00**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.30**  ·  Menos de 5 **2.10**  ·  Más de 4.5 **1.80**  ·  Menos de 4.5 **2.00**
+- **Anytime Goal Scorer:** Julius Lucena **4.50**  ·  Lasse Vigen **7.00**  ·  Noah Strandby **4.33**  ·  Gustav Bjerge **10.00**  ·  Oskar Boesen **6.50**  ·  Magnus Doj **6.50**  ·  Marcus Hansen **4.00**  ·  Gustav Grubbe **13.00**  ·  Daniel Johannesson **4.33**  ·  Anton Kjaergaard **6.00**  ·  Isak Tannader **3.20**  ·  Sterling Yateke **2.62**  ·  Nicklas Strunck Jakobsen **4.00**  ·  Peter Bjur **4.50**  ·  Mikail Maden **6.00**  ·  Anton Skipper **12.00**  ·  Patrick Tjornelund **13.00**  ·  Niels Morberg **8.00**  ·  Alasana Manneh **6.00**  ·  Albert Norager **8.00**  ·  Oluwatomiwa Kolawole **6.50**  ·  Pascal Estrada **10.00**  ·  Filip Lesniak **6.50**  ·  Frode Aronsson **9.00**  ·  Nebiyou Perry **3.60**  ·  Gustav Friberg **10.00**  ·  Muamer Brajanac **2.50**  ·  James Ampofo **3.50**  ·  Sander Strand **8.00**  ·  Jonathan Foss **12.00**  ·  Abdul Arshad **4.33**  ·  Hans Hollsberg **6.50**  ·  Lasse Laursen **10.00**  ·  Martin Kruse **7.00**  ·  Jonas Heinze **6.00**  ·  Malthe Nielsen **4.33**  ·  Vladislav Morozov **2.38**  ·  Mikkel Levinsen **2.38**  ·  Emil Fevre **8.00**  ·  Tobias Augustinus-Jensen **4.33**  ·  Mikkel Lynge **6.50**  ·  Anton Klaster **10.00**  ·  Jonas Hansen **10.00**  ·  Mustapha Nyassi **8.00**  ·  Gustav Steffensen **2.38**  ·  Papa Thome **2.38**  ·  Yacouba Ouattara **3.20**  ·  Andreas Kristiansen **9.00**  ·  Jakob Zwinge **6.50**  ·  Issa Niare **2.38**  ·  Sebastian Christensen **6.50**  ·  Gustav Laugesen **5.50**  ·  Villads Thogersen **8.00**  ·  Adam Ahmad **3.25**  ·  Markus Soomets **6.00**  ·  Aksel Halsgaard **10.00**  ·  Benjamin Hvidt **6.00**  ·  Nicolai Blicher **10.00**  ·  Anders Sonderskov **10.00**
 
 ## Estadísticas de equipo
 | | Kolding IF (total) | Kolding IF en casa | Esbjerg (total) | Esbjerg fuera |

@@ -1,17 +1,17 @@
 # Farul Constanta – FCSB
 **Liga I** · Regular Season - 18 · 04/12/2026 19:00 (hora España) · Central Stadium Hagi Academy
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:07_
+_Actualizadas: 04/12 08:52_
 
 - **1X2:** 1 **3.10**  ·  X **3.40**  ·  2 **2.00**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.28**  ·  X2 **1.33**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.22** · menos **4.00**
+    - 1,5: más **1.20** · menos **4.33**
     - 2,5: más **1.70** · menos **2.10**
     - 3,5: más **2.62** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
@@ -30,8 +30,8 @@ _Actualizadas: 03/12 08:07_
     - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
-    - 9,5: más **1.98** · menos **1.82**
-- **Córners 1X2:** 1 **2.30**  ·  X **8.00**  ·  2 **1.80**
+    - 9,5: más **1.80** · menos **2.00**
+- **Córners 1X2:** 1 **2.88**  ·  X **8.50**  ·  2 **1.57**
 - **1X2 descanso:** 1 **3.75**  ·  X **2.30**  ·  2 **2.62**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
@@ -46,10 +46,12 @@ _Actualizadas: 03/12 08:07_
 - **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.75**  ·  Home/No **6.50**  ·  Draw/No **13.00**  ·  Away/No **4.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.75**
 - **Home Corners Over/Under:**
+    - 3,5: más **1.62** · menos **2.20**
     - 4,5: más **2.10** · menos **1.67**
 - **Away Corners Over/Under:**
     - 4,5: más **1.73** · menos **2.00**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
+    - 5,5: más **1.91** · menos **1.80**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.95**  ·  Menos de 4.5 **1.85**
 
 ## Estadísticas de equipo
 | | Farul Constanta (total) | Farul Constanta en casa | FCSB (total) | FCSB fuera |

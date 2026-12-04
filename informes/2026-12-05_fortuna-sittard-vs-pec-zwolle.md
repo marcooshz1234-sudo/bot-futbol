@@ -1,10 +1,10 @@
 # Fortuna Sittard – PEC Zwolle
 **Eredivisie** · Regular Season - 15 · 05/12/2026 21:00 (hora España) · Fortuna Sittard Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:08_
+_Actualizadas: 04/12 08:54_
 
 - **1X2:** 1 **2.15**  ·  X **3.60**  ·  2 **3.20**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.28**  ·  X2 **1.67**
@@ -112,7 +112,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Fortuna Sittard:** R. Bayram (baja, Knee Injury); M. Branderhorst (baja, Inactive); E. Michut (baja, Inactive); O. Romeny (baja, Inactive); D. Sinkgraven (baja, Inactive); L. Zeefuik (baja, Injury); Y. Oukili (duda, Inactive)
-**PEC Zwolle:** F. Krastev (baja, Achilles Tendon Injury); G. Rahajaan (baja, Inactive); R. Thomas (duda, Injury)
+**PEC Zwolle:** F. Krastev (baja, Achilles Tendon Injury); G. Rahajaan (baja, Inactive)
 
 ## Enfrentamientos directos recientes
 - 2026-05-10 · Eredivisie: Fortuna Sittard 3-2 PEC Zwolle

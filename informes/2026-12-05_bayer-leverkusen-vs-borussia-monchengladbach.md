@@ -1,13 +1,13 @@
 # Bayer Leverkusen – Borussia Mönchengladbach
 **Bundesliga** · Regular Season - 12 · 05/12/2026 15:30 (hora España) · BayArena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:08_
+_Actualizadas: 04/12 08:53_
 
 - **1X2:** 1 **1.28**  ·  X **6.50**  ·  2 **7.50**
-- **Doble oportunidad:** 1X **1.07**  ·  12 **1.10**  ·  X2 **3.75**
+- **Doble oportunidad:** 1X **1.10**  ·  12 **1.11**  ·  X2 **3.50**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
     - 1,5: más **1.08** · menos **8.00**
@@ -35,6 +35,8 @@ _Actualizadas: 03/12 08:08_
     - 10: más **1.88** · menos **1.92**
     - 10,5: más **2.10** · menos **1.67**
 - **Córners 1X2:** 1 **1.17**  ·  X **12.00**  ·  2 **6.00**
+- **Tarjetas más/menos:**
+    - 4,5: más **1.91** · menos **1.80**
 - **1X2 descanso:** 1 **1.62**  ·  X **3.10**  ·  2 **7.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.10** · menos **7.00**
@@ -47,13 +49,17 @@ _Actualizadas: 03/12 08:08_
 - **To Win Either Half:** 1 **1.14**  ·  2 **3.75**
 - **To Score In Both Halves By Teams:** 1 **1.67**  ·  2 **5.50**
 - **Win Both Halves:** 1 **2.62**  ·  2 **29.00**
-- **Results/Both Teams Score:** Home/Yes **2.20**  ·  Draw/Yes **7.00**  ·  Away/Yes **12.00**  ·  Home/No **2.62**  ·  Draw/No **34.00**  ·  Away/No **19.00**
+- **Results/Both Teams Score:** Home/Yes **2.20**  ·  Draw/Yes **7.00**  ·  Away/Yes **11.00**  ·  Home/No **2.62**  ·  Draw/No **34.00**  ·  Away/No **19.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.73**  ·  o/no 2.5 **4.33**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **4.33**
 - **Home Corners Over/Under:**
     - 6,5: más **1.67** · menos **2.10**
 - **Away Corners Over/Under:**
     - 2,5: más **1.73** · menos **2.00**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.50**  ·  Menos de 5 **2.00**  ·  Más de 4.5 **1.75**  ·  Menos de 4.5 **2.05**
+- **Home Team Total Cards:**
+    - 1,5: más **1.57** · menos **2.25**
+- **Away Team Total Cards:**
+    - 2,5: más **1.91** · menos **1.80**
 - **Total ShotOnGoal:**
     - 11,5: más **2.00** · menos **1.73**
 - **ShotOnTarget 1x2:** 1 **1.12**  ·  X **11.00**  ·  2 **7.00**
@@ -125,7 +131,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Bayer Leverkusen:** R. Andrich (baja, Calf Injury); K. Eichhorn (baja, Illness); M. Terrier (baja, Muscle Injury)
-**Borussia Mönchengladbach:** R. Hack (baja, Muscle Injury); D. Hashioka (baja, Injury); E. Leopold (baja, Knee Injury - ACL); J. Leszczynski (baja, Knee Injury); L. Ullrich (baja, Broken Collarbone)
+**Borussia Mönchengladbach:** F. Fleck (baja, Injury); R. Hack (baja, Muscle Injury); D. Hashioka (baja, Injury); E. Leopold (baja, Knee Injury - ACL); J. Leszczynski (baja, Knee Injury); L. Ullrich (baja, Broken Collarbone)
 
 ## Enfrentamientos directos recientes
 - 2026-02-07 · Bundesliga: Borussia Mönchengladbach 1-1 Bayer Leverkusen

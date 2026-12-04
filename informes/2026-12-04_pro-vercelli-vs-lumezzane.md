@@ -1,10 +1,10 @@
 # PRO Vercelli – Lumezzane
 **Serie C** · Girone A - 17 · 04/12/2026 20:30 (hora España) · Stadio Silvio Piola
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:07_
+_Actualizadas: 04/12 08:52_
 
 - **1X2:** 1 **2.40**  ·  X **3.20**  ·  2 **2.60**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.44**
@@ -26,6 +26,9 @@ _Actualizadas: 03/12 08:07_
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **5.50** · menos **1.12**
+- **Córners más/menos:**
+    - 8,5: más **1.73** · menos **2.00**
+    - 9: más **1.98** · menos **1.82**
 - **1X2 descanso:** 1 **3.00**  ·  X **2.10**  ·  2 **3.20**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -39,6 +42,7 @@ _Actualizadas: 03/12 08:07_
 - **Win Both Halves:** 1 **9.00**  ·  2 **10.00**
 - **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **10.00**  ·  Away/No **4.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.38**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.25**  ·  Menos de 4 **2.30**
 
 ## Estadísticas de equipo
 | | PRO Vercelli (total) | PRO Vercelli en casa | Lumezzane (total) | Lumezzane fuera |

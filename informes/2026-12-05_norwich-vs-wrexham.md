@@ -1,10 +1,10 @@
 # Norwich – Wrexham
 **Championship** · Regular Season - 19 · 05/12/2026 16:00 (hora España) · Carrow Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:08_
+_Actualizadas: 04/12 08:53_
 
 - **1X2:** 1 **1.75**  ·  X **3.80**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.25**  ·  X2 **2.00**
@@ -14,7 +14,7 @@ _Actualizadas: 03/12 08:08_
     - 1,5: más **1.25** · menos **4.00**
     - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **3.00** · menos **1.40**
-    - 4,5: más **5.00** · menos **1.17**
+    - 4,5: más **5.50** · menos **1.14**
     - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**

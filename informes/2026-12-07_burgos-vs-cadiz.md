@@ -1,10 +1,10 @@
 # Burgos – Cadiz
 **Segunda División** · Regular Season - 17 · 07/12/2026 16:15 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:10_
+_Actualizadas: 04/12 08:55_
 
 - **1X2:** 1 **1.80**  ·  X **3.40**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.30**  ·  X2 **1.95**
@@ -51,27 +51,27 @@ _Actualizadas: 03/12 08:10_
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
 - **Home Player Shots:** Unai Vencedor - 1 **1.44**  ·  Unai Vencedor - 2 **3.00**  ·  Unai Vencedor - 3 **7.00**  ·  Unai Vencedor - 4 **19.00**  ·  Jon Karrikaburu - 1 **1.03**  ·  Jon Karrikaburu - 2 **1.20**  ·  Jon Karrikaburu - 3 **1.57**  ·  Jon Karrikaburu - 4 **2.38**  ·  Jon Karrikaburu - 5 **4.00**  ·  Jon Karrikaburu - 6 **7.00**  ·  Jon Karrikaburu - 7 **15.00**  ·  Jon Karrikaburu - 8 **21.00**  ·  David Gonzalez - 1 **1.01**  ·  Francisco Curro - 1 **1.02**  ·  Alex Fores - 1 **1.04**  ·  Kevin Appin - 1 **1.17**  ·  Santiago Lencina - 1 **1.17**  ·  Alberto Dadie - 1 **1.17**  ·  Fermin Garcia - 1 **1.20**  ·  Marcelo Exposito - 1 **1.20**  ·  Pablo Galdames - 1 **1.17**  ·  Javi Llabres - 1 **1.10**  ·  Mario Cantero - 1 **1.25**  ·  Saul del Cerro - 1 **1.25**  ·  Alex Lizancos - 1 **1.40**  ·  Sergio Gonzalez - 1 **1.44**  ·  Ignasi Vilarrasa - 1 **1.44**  ·  Jose Gragera - 1 **1.62**  ·  Brais Martinez - 1 **1.73**  ·  Oier Luengo - 1 **1.73**  ·  Gregorio Sierra - 1 **2.00**  ·  David Gonzalez - 2 **1.11**  ·  Francisco Curro - 2 **1.17**  ·  Alex Fores - 2 **1.22**  ·  Kevin Appin - 2 **1.73**  ·  Santiago Lencina - 2 **1.73**  ·  Alberto Dadie - 2 **1.67**  ·  Fermin Garcia - 2 **1.83**  ·  Marcelo Exposito - 2 **1.83**  ·  Pablo Galdames - 2 **1.73**  ·  Javi Llabres - 2 **1.44**  ·  Mario Cantero - 2 **2.10**  ·  Saul del Cerro - 2 **2.10**  ·  Alex Lizancos - 2 **2.75**  ·  Sergio Gonzalez - 2 **3.00**  ·  Ignasi Vilarrasa - 2 **2.75**  ·  Jose Gragera - 2 **3.75**  ·  Brais Martinez - 2 **4.33**  ·  Oier Luengo - 2 **4.33**  ·  Gregorio Sierra - 2 **5.50**  ·  David Gonzalez - 3 **1.33**  ·  Francisco Curro - 3 **1.53**  ·  Alex Fores - 3 **1.67**  ·  Kevin Appin - 3 **3.25**  ·  Santiago Lencina - 3 **3.25**  ·  Alberto Dadie - 3 **3.00**  ·  Fermin Garcia - 3 **3.75**  ·  Marcelo Exposito - 3 **3.75**  ·  Pablo Galdames - 3 **3.25**  ·  Javi Llabres - 3 **2.25**  ·  Mario Cantero - 3 **4.33**  ·  Saul del Cerro - 3 **4.33**  ·  Alex Lizancos - 3 **6.50**  ·  Sergio Gonzalez - 3 **7.00**  ·  Ignasi Vilarrasa - 3 **7.00**  ·  Jose Gragera - 3 **11.00**  ·  Brais Martinez - 3 **13.00**  ·  Oier Luengo - 3 **13.00**  ·  Gregorio Sierra - 3 **17.00**  ·  David Gonzalez - 4 **1.83**  ·  Francisco Curro - 4 **2.20**  ·  Alex Fores - 4 **2.62**  ·  Kevin Appin - 4 **6.50**  ·  Santiago Lencina - 4 **6.50**  ·  Alberto Dadie - 4 **6.00**  ·  Fermin Garcia - 4 **8.00**  ·  Marcelo Exposito - 4 **8.00**  ·  Pablo Galdames - 4 **6.50**  ·  Javi Llabres - 4 **4.00**  ·  Mario Cantero - 4 **10.00**  ·  Saul del Cerro - 4 **10.00**  ·  Alex Lizancos - 4 **17.00**  ·  Sergio Gonzalez - 4 **19.00**  ·  Ignasi Vilarrasa - 4 **17.00**  ·  Jose Gragera - 4 **21.00**  ·  David Gonzalez - 5 **2.75**  ·  Francisco Curro - 5 **3.75**  ·  Alex Fores - 5 **4.50**  ·  Kevin Appin - 5 **15.00**  ·  Santiago Lencina - 5 **15.00**  ·  Alberto Dadie - 5 **13.00**  ·  Fermin Garcia - 5 **19.00**  ·  Marcelo Exposito - 5 **19.00**  ·  Pablo Galdames - 5 **15.00**  ·  Javi Llabres - 5 **9.00**  ·  David Gonzalez - 6 **4.50**  ·  Francisco Curro - 6 **6.50**  ·  Alex Fores - 6 **9.00**  ·  David Gonzalez - 7 **8.00**  ·  Francisco Curro - 7 **13.00**  ·  Alex Fores - 7 **17.00**  ·  David Gonzalez - 8 **15.00**  ·  Francisco Curro - 8 **21.00**  ·  Mario Cantero - 5 **21.00**  ·  Saul del Cerro - 5 **21.00**  ·  Pablo Galdames - 6 **21.00**  ·  David Gonzalez - 9 **21.00**  ·  Alberto Dadie - 6 **21.00**  ·  Javi Llabres - 6 **17.00**  ·  Irian Ribas - 1 **1.06**  ·  Ivan Martinez - 1 **1.62**  ·  Irian Ribas - 2 **1.33**  ·  Ivan Martinez - 2 **3.75**  ·  Irian Ribas - 3 **1.91**  ·  Ivan Martinez - 3 **10.00**  ·  Irian Ribas - 4 **3.25**  ·  Irian Ribas - 5 **6.00**  ·  Ivan Martinez - 4 **21.00**  ·  Irian Ribas - 6 **13.00**  ·  Irian Ribas - 7 **21.00**  ·  David Hernaiz - 1 **1.67**  ·  David Hernaiz - 2 **4.00**  ·  David Hernaiz - 3 **11.00**  ·  David Hernaiz - 4 **21.00**
 - **Away Player Shots:** Urko Izeta - 1 **1.06**  ·  Borja Vazquez - 1 **1.25**  ·  Iuri Tabatadze - 1 **1.08**  ·  Garcia Pascual - 1 **1.14**  ·  Vladyslav Kopotun - 1 **1.08**  ·  Antonito Cordero - 1 **1.11**  ·  Efe Ugiagbe - 1 **1.33**  ·  Ibon Sanchez - 1 **1.53**  ·  Jose Antonio De La Rosa - 1 **1.53**  ·  Jose Andujar - 1 **1.62**  ·  Benat de Jesus - 1 **1.73**  ·  Cristian Gutierrez - 1 **2.20**  ·  Dilan Zarate - 1 **2.25**  ·  Giorgi Gocholeishvili - 1 **2.25**  ·  Javier Castro - 1 **2.20**  ·  Manuel Rivera - 1 **2.25**  ·  Noah Ukwuije - 1 **2.25**  ·  Roberto Rosado - 1 **2.25**  ·  Juan Diaz - 1 **2.25**  ·  Manuel Fernandez - 1 **2.25**  ·  Damian Rodriguez - 1 **2.25**  ·  Bojan Kovacevic - 1 **2.50**  ·  Kenan Toubibou - 1 **3.00**  ·  Sergio Arribas Prieto - 1 **2.50**  ·  Javi Ontiveros - 2 **1.10**  ·  Urko Izeta - 2 **1.33**  ·  Borja Vazquez - 2 **2.10**  ·  Iuri Tabatadze - 2 **1.40**  ·  Garcia Pascual - 2 **1.62**  ·  Vladyslav Kopotun - 2 **1.44**  ·  Antonito Cordero - 2 **1.53**  ·  Efe Ugiagbe - 2 **2.38**  ·  Ibon Sanchez - 2 **3.40**  ·  Jose Antonio De La Rosa - 2 **3.40**  ·  Jose Andujar - 2 **3.75**  ·  Benat de Jesus - 2 **4.33**  ·  Cristian Gutierrez - 2 **6.50**  ·  Dilan Zarate - 2 **7.00**  ·  Giorgi Gocholeishvili - 2 **7.00**  ·  Javier Castro - 2 **6.50**  ·  Manuel Rivera - 2 **7.00**  ·  Noah Ukwuije - 2 **7.00**  ·  Roberto Rosado - 2 **7.00**  ·  Juan Diaz - 2 **8.00**  ·  Manuel Fernandez - 2 **8.00**  ·  Damian Rodriguez - 2 **8.00**  ·  Bojan Kovacevic - 2 **9.00**  ·  Kenan Toubibou - 2 **11.00**  ·  Sergio Arribas Prieto - 2 **9.00**  ·  Javi Ontiveros - 3 **1.33**  ·  Urko Izeta - 3 **2.00**  ·  Borja Vazquez - 3 **4.33**  ·  Iuri Tabatadze - 3 **2.20**  ·  Garcia Pascual - 3 **2.75**  ·  Vladyslav Kopotun - 3 **2.25**  ·  Antonito Cordero - 3 **2.50**  ·  Efe Ugiagbe - 3 **5.50**  ·  Ibon Sanchez - 3 **9.00**  ·  Jose Antonio De La Rosa - 3 **9.00**  ·  Jose Andujar - 3 **10.00**  ·  Benat de Jesus - 3 **13.00**  ·  Cristian Gutierrez - 3 **21.00**  ·  Dilan Zarate - 3 **21.00**  ·  Giorgi Gocholeishvili - 3 **21.00**  ·  Javier Castro - 3 **21.00**  ·  Manuel Rivera - 3 **21.00**  ·  Noah Ukwuije - 3 **21.00**  ·  Roberto Rosado - 3 **21.00**  ·  Juan Diaz - 3 **21.00**  ·  Manuel Fernandez - 3 **21.00**  ·  Damian Rodriguez - 3 **21.00**  ·  Bojan Kovacevic - 3 **21.00**  ·  Kenan Toubibou - 3 **21.00**  ·  Sergio Arribas Prieto - 3 **21.00**  ·  Javi Ontiveros - 4 **1.80**  ·  Urko Izeta - 4 **3.40**  ·  Borja Vazquez - 4 **10.00**  ·  Iuri Tabatadze - 4 **3.75**  ·  Garcia Pascual - 4 **5.50**  ·  Vladyslav Kopotun - 4 **4.00**  ·  Antonito Cordero - 4 **5.00**  ·  Efe Ugiagbe - 4 **13.00**  ·  Ibon Sanchez - 4 **21.00**  ·  Jose Antonio De La Rosa - 4 **21.00**  ·  Jose Andujar - 4 **21.00**  ·  Javi Ontiveros - 5 **2.62**  ·  Urko Izeta - 5 **6.50**  ·  Borja Vazquez - 5 **21.00**  ·  Iuri Tabatadze - 5 **8.00**  ·  Garcia Pascual - 5 **13.00**  ·  Vladyslav Kopotun - 5 **8.00**  ·  Antonito Cordero - 5 **10.00**  ·  Efe Ugiagbe - 5 **21.00**  ·  Javi Ontiveros - 6 **4.33**  ·  Urko Izeta - 6 **13.00**  ·  Borja Vazquez - 6 **13.00**  ·  Iuri Tabatadze - 6 **15.00**  ·  Garcia Pascual - 6 **21.00**  ·  Vladyslav Kopotun - 6 **17.00**  ·  Javi Ontiveros - 7 **8.00**  ·  Urko Izeta - 7 **21.00**  ·  Borja Vazquez - 7 **21.00**  ·  Iuri Tabatadze - 7 **21.00**  ·  Garcia Pascual - 7 **21.00**  ·  Javi Ontiveros - 8 **15.00**  ·  Javi Ontiveros - 9 **21.00**  ·  Javi Ontiveros - 1 **1.01**  ·  Jandro Orellana - 1 **1.67**  ·  Jandro Orellana - 2 **4.00**  ·  Jandro Orellana - 3 **11.00**  ·  Gonzalo Petit - 1 **1.14**  ·  Gonzalo Petit - 2 **1.62**  ·  Gonzalo Petit - 3 **2.75**  ·  Gonzalo Petit - 4 **5.50**  ·  Gonzalo Petit - 5 **13.00**  ·  Gonzalo Petit - 6 **21.00**  ·  Marc-Olivier Doue - 1 **2.25**  ·  Marc-Olivier Doue - 2 **8.00**  ·  Marc-Olivier Doue - 3 **21.00**  ·  Antonito Cordero - 6 **21.00**  ·  Benat de Jesus - 4 **21.00**  ·  Aimen Moueffek - 1 **1.62**  ·  Aimen Moueffek - 2 **3.75**  ·  Aimen Moueffek - 3 **11.00**  ·  Aimen Moueffek - 4 **21.00**  ·  Cesar Diaz - 1 **2.50**  ·  Cesar Diaz - 2 **9.00**  ·  Cesar Diaz - 3 **21.00**
-- **Anytime Goal Scorer:** Gonzalo Petit **4.33**  ·  Brais Martinez **12.00**  ·  Sergio Gonzalez **8.50**  ·  Javi Ontiveros **3.60**  ·  Jose Antonio De La Rosa **7.50**  ·  Bojan Kovacevic **21.00**  ·  Cristian Gutierrez **17.00**  ·  Marc-Olivier Doue **13.00**  ·  Ignasi Vilarrasa **10.00**  ·  Oier Luengo **12.00**  ·  Jon Karrikaburu **2.50**  ·  Javier Castro **17.00**  ·  Unai Vencedor **7.00**  ·  Francisco Curro **3.40**  ·  Alberto Dadie **4.50**  ·  David Gonzalez **2.88**  ·  Kevin Appin **5.00**  ·  Marcelo Exposito **5.00**  ·  Urko Izeta **4.50**  ·  Saul del Cerro **5.50**  ·  Giorgi Gocholeishvili **13.00**  ·  Manuel Fernandez **13.00**  ·  Alex Lizancos **7.50**  ·  Pablo Galdames **5.50**  ·  Garcia Pascual **3.40**  ·  Efe Ugiagbe **6.00**  ·  Fermin Garcia **5.00**  ·  Iuri Tabatadze **4.50**  ·  Ibon Sanchez **7.00**  ·  Kenan Toubibou **21.00**  ·  Santiago Lencina **5.00**  ·  Aimen Moueffek **8.50**  ·  Raul Martinez **5.00**  ·  Javi Llabres **4.50**  ·  Jose Gragera **8.50**  ·  Victor Mollejo **4.50**  ·  Irian Ribas **3.25**  ·  Manuel Rivera **13.00**  ·  Ivan Martinez **8.50**  ·  Antonito Cordero **6.00**  ·  Jandro Orellana **9.00**  ·  Vladyslav Kopotun **3.75**  ·  Jose Andujar **8.50**  ·  Benat de Jesus **10.00**  ·  Dilan Zarate **13.00**  ·  Noah Ukwuije **13.00**  ·  Roberto Rosado **13.00**  ·  Sergio Arribas Prieto **17.00**  ·  David Hernaiz **9.00**  ·  Cesar Diaz **17.00**  ·  Juan Gavilan **13.00**  ·  Juan Diaz **13.00**  ·  Damian Rodriguez **13.00**  ·  Mario Cantero **5.50**  ·  Borja Vazquez **3.40**  ·  Gregorio Sierra **12.00**  ·  Alex Fores **2.75**
+- **Anytime Goal Scorer:** Gonzalo Petit **4.33**  ·  Brais Martinez **12.00**  ·  Sergio Gonzalez **8.50**  ·  Javi Ontiveros **3.60**  ·  Jose Antonio De La Rosa **7.50**  ·  Bojan Kovacevic **21.00**  ·  Cristian Gutierrez **17.00**  ·  Marc-Olivier Doue **13.00**  ·  Ignasi Vilarrasa **10.00**  ·  Oier Luengo **12.00**  ·  Jon Karrikaburu **2.50**  ·  Javier Castro **17.00**  ·  Unai Vencedor **7.00**  ·  Francisco Curro **3.40**  ·  Alberto Dadie **4.50**  ·  David Gonzalez **2.88**  ·  Kevin Appin **5.00**  ·  Marcelo Exposito **5.00**  ·  Urko Izeta **4.50**  ·  Saul del Cerro **5.50**  ·  Giorgi Gocholeishvili **13.00**  ·  Manuel Fernandez **13.00**  ·  Alex Lizancos **7.50**  ·  Pablo Galdames **5.50**  ·  Garcia Pascual **4.33**  ·  Efe Ugiagbe **6.00**  ·  Fermin Garcia **5.00**  ·  Iuri Tabatadze **4.50**  ·  Ibon Sanchez **7.50**  ·  Kenan Toubibou **21.00**  ·  Santiago Lencina **5.00**  ·  Aimen Moueffek **8.50**  ·  Raul Martinez **5.00**  ·  Javi Llabres **4.50**  ·  Jose Gragera **8.50**  ·  Victor Mollejo **4.50**  ·  Irian Ribas **3.25**  ·  Manuel Rivera **13.00**  ·  Ivan Martinez **8.50**  ·  Antonito Cordero **6.00**  ·  Jandro Orellana **9.00**  ·  Vladyslav Kopotun **3.75**  ·  Jose Andujar **8.50**  ·  Benat de Jesus **10.00**  ·  Dilan Zarate **13.00**  ·  Noah Ukwuije **13.00**  ·  Roberto Rosado **13.00**  ·  Sergio Arribas Prieto **17.00**  ·  David Hernaiz **9.00**  ·  Cesar Diaz **17.00**  ·  Juan Gavilan **13.00**  ·  Juan Diaz **13.00**  ·  Damian Rodriguez **13.00**  ·  Mario Cantero **5.50**  ·  Borja Vazquez **5.50**  ·  Gregorio Sierra **12.00**  ·  Alex Fores **2.75**
 - **Player to Score or Assist:** Gonzalo Petit **3.00**  ·  Brais Martinez **4.00**  ·  Sergio Gonzalez **4.33**  ·  Javi Ontiveros **2.62**  ·  Jose Antonio De La Rosa **4.00**  ·  Bojan Kovacevic **11.00**  ·  Cristian Gutierrez **6.00**  ·  Marc-Olivier Doue **6.50**  ·  Ignasi Vilarrasa **4.00**  ·  Oier Luengo **8.50**  ·  Jon Karrikaburu **1.91**  ·  Javier Castro **11.00**  ·  Unai Vencedor **4.00**  ·  Francisco Curro **2.25**  ·  Alberto Dadie **2.50**  ·  David Gonzalez **1.91**  ·  Kevin Appin **3.10**  ·  Marcelo Exposito **2.62**  ·  Urko Izeta **3.40**  ·  Saul del Cerro **3.20**  ·  Giorgi Gocholeishvili **6.00**  ·  Manuel Fernandez **8.50**  ·  Alex Lizancos **3.50**  ·  Pablo Galdames **2.62**  ·  Garcia Pascual **3.00**  ·  Efe Ugiagbe **3.40**  ·  Fermin Garcia **2.62**  ·  Iuri Tabatadze **2.88**  ·  Ibon Sanchez **4.00**  ·  Kenan Toubibou **12.00**  ·  Santiago Lencina **3.10**  ·  Aimen Moueffek **5.50**  ·  Javi Llabres **2.75**  ·  Jose Gragera **4.00**  ·  Victor Mollejo **2.40**  ·  Irian Ribas **2.05**  ·  Manuel Rivera **8.50**  ·  Ivan Martinez **5.50**  ·  Antonito Cordero **3.25**  ·  Jandro Orellana **5.50**  ·  Vladyslav Kopotun **3.00**  ·  Jose Andujar **4.50**  ·  Benat de Jesus **5.00**  ·  Dilan Zarate **6.00**  ·  Noah Ukwuije **8.50**  ·  Roberto Rosado **7.00**  ·  Sergio Arribas Prieto **9.50**  ·  David Hernaiz **3.75**  ·  Cesar Diaz **6.00**  ·  Juan Diaz **6.50**  ·  Damian Rodriguez **6.00**  ·  Mario Cantero **3.20**  ·  Borja Vazquez **4.00**  ·  Gregorio Sierra **6.50**  ·  Alex Fores **2.20**
 
 ## Estadísticas de equipo
 | | Burgos (total) | Burgos en casa | Cadiz (total) | Cadiz fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 9 | 18 | 9 |
-| Forma (últimos 5) | DVDVE | VVEVD | VDVED | VVEDV |
-| Balance | 9V 3E 5D | 6V 2E 1D | 5V 5E 8D | 3V 3E 3D |
-| Goles a favor / partido | 1,47 | 1,56 | 1,44 | 1,67 |
-| Goles en contra / partido | 1,29 | 0,89 | 1,33 | 1,44 |
-| Goles a favor 1ª parte | 0,65 | 0,67 | 0,33 | 0,33 |
-| Goles a favor 2ª parte | 0,82 | 0,89 | 1,11 | 1,33 |
-| Goles en contra 1ª parte | 0,94 | 0,78 | 0,72 | 0,67 |
-| Goles en contra 2ª parte | 0,35 | 0,11 | 0,61 | 0,78 |
-| Más de 1,5 goles | 65% | 56% | 83% | 100% |
-| Más de 2,5 goles | 59% | 44% | 61% | 67% |
-| Más de 3,5 goles | 35% | 33% | 33% | 33% |
-| Ambos marcan | 59% | 56% | 67% | 78% |
-| Portería a cero | 24% | 33% | 17% | 11% |
-| Se queda sin marcar | 24% | 11% | 22% | 11% |
+| Partidos analizados | 18 | 9 | 18 | 9 |
+| Forma (últimos 5) | DDVDV | VVEVD | VDVED | VVEDV |
+| Balance | 9V 3E 6D | 6V 2E 1D | 5V 5E 8D | 3V 3E 3D |
+| Goles a favor / partido | 1,39 | 1,56 | 1,44 | 1,67 |
+| Goles en contra / partido | 1,50 | 0,89 | 1,33 | 1,44 |
+| Goles a favor 1ª parte | 0,61 | 0,67 | 0,33 | 0,33 |
+| Goles a favor 2ª parte | 0,78 | 0,89 | 1,11 | 1,33 |
+| Goles en contra 1ª parte | 1,06 | 0,78 | 0,72 | 0,67 |
+| Goles en contra 2ª parte | 0,44 | 0,11 | 0,61 | 0,78 |
+| Más de 1,5 goles | 67% | 56% | 83% | 100% |
+| Más de 2,5 goles | 61% | 44% | 61% | 67% |
+| Más de 3,5 goles | 39% | 33% | 33% | 33% |
+| Ambos marcan | 56% | 56% | 67% | 78% |
+| Portería a cero | 22% | 33% | 17% | 11% |
+| Se queda sin marcar | 28% | 11% | 22% | 11% |
 | xG a favor | 1,36 | 1,47 | 1,22 | 0,86 |
 | xG en contra | 1,49 | 1,34 | 1,34 | 1,35 |
 | Tiros / partido | 12,6 | 12,9 | 11,4 | 8,7 |
@@ -79,30 +79,30 @@ _Actualizadas: 03/12 08:10_
 | Tiros recibidos | 13,6 | 11,6 | 14,4 | 14,0 |
 | Tiros a puerta recibidos | 4,1 | 3,2 | 4,8 | 4,9 |
 | Posesión media % | 48 | 51 | 47 | 46 |
-| Córners a favor | 4,4 | 4,3 | 3,8 | 2,5 |
-| Córners en contra | 4,8 | 3,9 | 5,2 | 4,5 |
-| Córners a favor 1ª parte | 1,8 | 1,8 | 0,9 | 0,6 |
-| Córners a favor 2ª parte | 2,5 | 2,6 | 2,8 | 1,9 |
-| Córners totales del partido | 9,2 | 8,2 | 8,9 | 7,0 |
-| Córners totales 1ª parte | 4,0 | 3,8 | 3,9 | 3,2 |
-| Córners totales 2ª parte | 5,2 | 4,4 | 5,1 | 3,8 |
-| Más de 8,5 córners | 59% | 44% | 59% | 38% |
-| Más de 9,5 córners | 59% | 44% | 47% | 38% |
-| Más de 10,5 córners | 47% | 33% | 29% | 12% |
+| Córners a favor | 4,1 | 4,3 | 3,8 | 2,5 |
+| Córners en contra | 4,6 | 3,9 | 5,2 | 4,5 |
+| Córners a favor 1ª parte | 1,7 | 1,8 | 0,9 | 0,6 |
+| Córners a favor 2ª parte | 2,4 | 2,6 | 2,8 | 1,9 |
+| Córners totales del partido | 8,7 | 8,2 | 8,9 | 7,0 |
+| Córners totales 1ª parte | 3,8 | 3,8 | 3,9 | 3,2 |
+| Córners totales 2ª parte | 4,9 | 4,4 | 5,1 | 3,8 |
+| Más de 8,5 córners | 56% | 44% | 59% | 38% |
+| Más de 9,5 córners | 56% | 44% | 47% | 38% |
+| Más de 10,5 córners | 44% | 33% | 29% | 12% |
 | Faltas cometidas | 14,9 | 14,0 | 12,9 | 12,7 |
 | Faltas recibidas | 12,9 | 13,8 | 14,1 | 14,1 |
 | Amarillas propias | 2,6 | 2,4 | 3,2 | 2,8 |
-| Amarillas del rival | 2,3 | 2,3 | 2,6 | 2,2 |
+| Amarillas del rival | 2,2 | 2,3 | 2,6 | 2,2 |
 | Rojas / partido | 0,06 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Burgos | Recibe Burgos | Tarjetas Burgos | Goles Cadiz | Recibe Cadiz | Tarjetas Cadiz |
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 7 | 4 | 1 | 2 | 5 |
-| 16-30' | 5 | 4 | 4 | 4 | 3 | 7 |
-| 31-45' | 4 | 5 | 8 | 1 | 8 | 7 |
-| 46-60' | 3 | 2 | 8 | 6 | 4 | 4 |
-| 61-75' | 4 | 2 | 8 | 5 | 5 | 9 |
+| 16-30' | 5 | 5 | 5 | 4 | 3 | 7 |
+| 31-45' | 4 | 7 | 8 | 1 | 8 | 7 |
+| 46-60' | 3 | 3 | 8 | 6 | 4 | 4 |
+| 61-75' | 4 | 3 | 9 | 5 | 5 | 9 |
 | 76-90' | 7 | 2 | 15 | 9 | 2 | 26 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -119,12 +119,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Burgos
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | Copa del Rey | Zaragoza 5-0 Burgos | fuera | –-– | – (–) - – (–) | 2-0 |
 | 2026-11-28 | Segunda División | Eibar 3-0 Burgos | fuera | 6-6 | 10 (4) - 18 (5) | 2-2 |
 | 2026-11-22 | Segunda División | Burgos 1-0 Albacete | casa | 4-7 | 14 (3) - 20 (2) | 4-1 |
 | 2026-11-13 | Segunda División | Leganes 3-1 Burgos | fuera | 9-4 | 21 (3) - 7 (3) | 4-3 |
 | 2026-11-07 | Segunda División | Burgos 2-1 Celta de Vigo II | casa | 10-1 | 19 (6) - 7 (1) | 1-4 |
 | 2026-11-01 | Segunda División | Burgos 1-1 Castellón | casa | 1-1 | 9 (4) - 5 (1) | 3-4 |
-| 2026-10-29 | Copa del Rey | Laredo 2-4 Burgos | fuera | –-– | – (–) - – (–) | 3-5 |
 
 ## Jugadores de Burgos
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

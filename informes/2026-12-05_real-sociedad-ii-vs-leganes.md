@@ -1,10 +1,10 @@
 # Real Sociedad II – Leganes
 **Segunda División** · Regular Season - 17 · 05/12/2026 14:00 (hora España) · Estadio Ciudad Deportiva Zubieta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:08_
+_Actualizadas: 04/12 08:53_
 
 - **1X2:** 1 **2.30**  ·  X **3.40**  ·  2 **3.00**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.30**  ·  X2 **1.62**
@@ -30,7 +30,7 @@ _Actualizadas: 03/12 08:08_
     - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
-    - 9,5: más **1.82** · menos **1.98**
+    - 9,5: más **1.80** · menos **1.91**
 - **Córners 1X2:** 1 **1.67**  ·  X **8.00**  ·  2 **2.50**
 - **1X2 descanso:** 1 **2.88**  ·  X **2.25**  ·  2 **3.40**
 - **Goals Over/Under - Second Half:**

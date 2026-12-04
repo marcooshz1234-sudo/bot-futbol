@@ -1,10 +1,10 @@
 # ADO Den Haag – Excelsior
-**Eredivisie** · Regular Season - 15 · 06/12/2026 16:45 (hora España) · WerkTalent Stadion
+**Eredivisie** · Regular Season - 15 · 06/12/2026 16:45 (hora España) · Bingoal Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:09_
+_Actualizadas: 04/12 08:54_
 
 - **1X2:** 1 **2.45**  ·  X **3.60**  ·  2 **2.75**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.53**
@@ -110,7 +110,8 @@ _Actualizadas: 03/12 08:09_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**ADO Den Haag:** L. Reischl (baja, Groin Injury); P. Mulder (duda, Injury)
+**Excelsior:** R. Meissen (duda, Injury)
 
 ## Enfrentamientos directos recientes
 - 2025-01-26 · Eerste Divisie: Excelsior 1-0 ADO Den Haag

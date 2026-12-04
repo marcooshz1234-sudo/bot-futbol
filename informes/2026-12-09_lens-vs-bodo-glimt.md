@@ -1,10 +1,10 @@
 # Lens – Bodo/Glimt
 **Champions League** · League Stage - 6 · 09/12/2026 21:00 (hora España) · Stade Bollaert-Delelis
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:10_
+_Actualizadas: 04/12 08:56_
 
 - **1X2:** 1 **2.15**  ·  X **3.60**  ·  2 **3.00**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.28**  ·  X2 **1.67**

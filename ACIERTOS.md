@@ -1,17 +1,17 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 705 · aciertos: 441 (63%) · beneficio a 1 € por pick: -66.49 €
+Picks ya jugados: 710 · aciertos: 446 (63%) · beneficio a 1 € por pick: -64.23 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
-| jugador | 145 | 223 | 65% | -23.01 € |
+| jugador | 148 | 226 | 65% | -21.92 € |
 | goles | 163 | 251 | 65% | -19.17 € |
 | resultado | 92 | 144 | 64% | -3.36 € |
-| tarjetas | 19 | 34 | 56% | -4.08 € |
+| tarjetas | 20 | 35 | 57% | -3.58 € |
 | tiros | 7 | 14 | 50% | -2.07 € |
-| corners | 14 | 30 | 47% | -7.24 € |
+| corners | 15 | 31 | 48% | -6.57 € |
 | fueras de juego | 1 | 7 | 14% | -5.56 € |
 | tiros a puerta | 0 | 2 | 0% | -2.00 € |
 
@@ -20,6 +20,7 @@ Picks ya jugados: 705 · aciertos: 441 (63%) · beneficio a 1 € por pick: -66.
 | Mercado | Aciertos | Picks | % |
 |---|---|---|---|
 | Player Fouls Committed · Jayden Bogle - 1 | 3 | 3 | 100% |
+| Player Fouls Committed · Omar Marmoush - 1 | 3 | 3 | 100% |
 | Player Fouls Committed · James Hill - 1 | 3 | 3 | 100% |
 | To Win Either Half · Home | 12 | 14 | 86% |
 | Goals Over/Under · Over 1.5 | 33 | 42 | 79% |
@@ -45,16 +46,23 @@ Picks ya jugados: 705 · aciertos: 441 (63%) · beneficio a 1 € por pick: -66.
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
 | To Win Either Half · Away | 6 | 13 | 46% |
 | Double Chance · Draw/Away | 13 | 29 | 45% |
+| Away Team Total Cards · Over 1.5 | 3 | 7 | 43% |
 | Total Goals/Both Teams To Score · o/yes 2.5 | 3 | 8 | 38% |
-| Away Team Total Cards · Over 1.5 | 2 | 6 | 33% |
+| Away Corners Over/Under · Over 2.5 | 3 | 8 | 38% |
 | Total Shots · Over 26.5 | 1 | 3 | 33% |
 | Corners Over Under · Over 9.5 | 1 | 3 | 33% |
 | Player Fouls Committed · Koki Machida - 1 | 1 | 3 | 33% |
-| Away Corners Over/Under · Over 2.5 | 2 | 7 | 29% |
 | Home Team Total Cards · Over 0.5 | 1 | 4 | 25% |
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
+
+### 2026-12-03 · 5/5
+- ✅ Sassuolo hace más de 2,5 córners · 1.67 (2-1)
+- ✅ Fulham ve más de 1,5 tarjetas · 1.50 (1-1)
+- ✅ Omar Marmoush comete 1+ faltas · 1.33 (1-1)
+- ✅ Calvin Bassey comete 1+ faltas · 1.40 (1-1)
+- ✅ David Affengruber comete 1+ faltas · 1.36 (1-1)
 
 ### 2026-12-02 · 2/4
 - ❌ Real Sociedad marca · 1.33 (0-4)
@@ -132,12 +140,4 @@ Picks ya jugados: 705 · aciertos: 441 (63%) · beneficio a 1 € por pick: -66.
 - ❌ Liam Delap: 2+ tiros · 1.30 (3-2)
 - ✅ Nottingham Forest ve más de 1,5 tarjetas · 1.57 (3-2)
 - ❌ Chelsea hace más de 0,5 fueras de juego · 1.44 (3-2)
-
-### 2026-11-26 · 3/6
-- ❌ Gana el Brann · 2.10 (1-4)
-- ❌ Bournemouth hace más tiros · 1.44 (1-2)
-- ✅ NEC Nijmegen o empate · 1.67 (3-1)
-- ✅ Daouda Weidmann: 2+ tiros · 1.44 (2-1)
-- ❌ Orri Steinn Oskarsson: 2+ tiros · 1.25 (2-1)
-- ✅ Borac Banja Luka marca · 1.50 (2-3)
 

@@ -1,5 +1,28 @@
 # Lecciones del bot
 
+## 2026-12-03
+
+```
+🧠 LECCIONES DEL 03/12
+Picks del bot: 5 ✅ · 0 ❌
+
+❌ Lo que falló en lo publicado:
+• Ambos marcan en Amorebieta–Osasuna → 1 de 2 equipos que marcan
+• Burgos o empate → Marcador: 5–0
+• Darryl Bakola: 1+ tiros → 0 de 1 tiro
+• Gana el Getafe → Marcador: 1–0
+• Mohammed Kudus: 2+ tiros → 1 de 2 tiros (con Pedro Porro, que entró por él)
+• Más de 1,5 goles en la 2ª parte del Juventus–Sassuolo → Marcador: 2–1
+• Tottenham ve más de 1,5 tarjetas → 1 de 2 tarjetas
+
+📐 Modelo: 446/710 aciertos reales (63%) frente al 71% que prometían las estadísticas y el 70% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo mercado Away Corners Over/Under|Over 2.5: 3/8 (-5 pts)
+⬇️ castigo tipo corners: 15/31 (-5 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-02
 
 ```

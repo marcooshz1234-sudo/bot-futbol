@@ -1,10 +1,10 @@
 # Csikszereda – Arges Pitesti
 **Liga I** · Regular Season - 18 · 05/12/2026 16:00 (hora España) · Stadionul Municipal
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:08_
+_Actualizadas: 04/12 08:53_
 
 - **1X2:** 1 **3.30**  ·  X **3.20**  ·  2 **2.05**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.33**  ·  X2 **1.30**
@@ -48,7 +48,7 @@ _Actualizadas: 03/12 08:08_
     - 3,5: más **1.67** · menos **2.10**
 - **Away Corners Over/Under:**
     - 4,5: más **1.62** · menos **2.20**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
 
 ## Estadísticas de equipo
 | | Csikszereda (total) | Csikszereda en casa | Arges Pitesti (total) | Arges Pitesti fuera |

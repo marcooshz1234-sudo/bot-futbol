@@ -1,10 +1,10 @@
 # AEK Athens FC – Galatasaray
 **Champions League** · League Stage - 6 · 08/12/2026 21:00 (hora España) · Allwyn Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:10_
+_Actualizadas: 04/12 08:55_
 
 - **1X2:** 1 **2.45**  ·  X **3.60**  ·  2 **2.55**
 - **Doble oportunidad:** 1X **1.50**  ·  12 **1.28**  ·  X2 **1.53**

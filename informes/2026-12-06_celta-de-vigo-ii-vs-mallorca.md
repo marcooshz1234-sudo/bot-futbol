@@ -1,33 +1,33 @@
 # Celta de Vigo II – Mallorca
-**Segunda División** · Regular Season - 17 · 06/12/2026 14:00 (hora España) · Municipal de Barreiro
+**Segunda División** · Regular Season - 17 · 06/12/2026 14:00 (hora España) · Municipal de Balaídos
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:09_
+_Actualizadas: 04/12 08:54_
 
 - **1X2:** 1 **4.50**  ·  X **3.60**  ·  2 **1.75**
 - **Doble oportunidad:** 1X **1.95**  ·  12 **1.28**  ·  X2 **1.20**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 0,5: más **1.05** · menos **11.00**
+    - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.25** · menos **3.75**
-    - 2,5: más **1.85** · menos **1.95**
+    - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **3.00** · menos **1.36**
-    - 4,5: más **6.00** · menos **1.12**
+    - 4,5: más **5.50** · menos **1.14**
     - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **7.00** · menos **1.10**
 - **Goles del local:**
-    - 0,5: más **1.44** · menos **2.62**
+    - 0,5: más **1.50** · menos **2.50**
     - 1,5: más **3.40** · menos **1.30**
     - 2,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**
     - 0,5: más **1.17** · menos **5.00**
     - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.75** · menos **1.25**
+    - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
     - 9,5: más **1.83** · menos **1.83**

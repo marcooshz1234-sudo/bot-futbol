@@ -1,10 +1,10 @@
 # AZ Alkmaar – PSV Eindhoven
 **Eredivisie** · Regular Season - 15 · 05/12/2026 20:00 (hora España) · AFAS Stadion（Alkmaar）
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:08_
+_Actualizadas: 04/12 08:53_
 
 - **1X2:** 1 **2.90**  ·  X **3.80**  ·  2 **2.25**
 - **Doble oportunidad:** 1X **1.62**  ·  12 **1.25**  ·  X2 **1.40**
@@ -32,7 +32,7 @@ _Actualizadas: 03/12 08:08_
     - 2,5: más **3.00** · menos **1.36**
     - 3,5: más **7.00** · menos **1.10**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.85** · menos **1.95**
 - **Córners 1X2:** 1 **2.10**  ·  X **8.00**  ·  2 **1.91**
 - **1X2 descanso:** 1 **3.00**  ·  X **2.62**  ·  2 **2.75**
 - **Goals Over/Under - Second Half:**
@@ -114,7 +114,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **AZ Alkmaar:** J. Hornkamp (baja, Injury); S. Resink (baja, Knee Injury - ACL); L. Schouten (baja, Injury); K. Smit (baja, Groin Injury); Weslley Patati (baja, Injury)
-**PSV Eindhoven:** Mauro Junior (baja, Groin Injury); A. Nagalo (baja, Injury); S. Ouaissa (baja, Muscle Injury); A. Plea (baja, Surgery); J. Schouten (baja, Knee Injury - ACL); I. Perisic (duda, Health Problems)
+**PSV Eindhoven:** Mauro Junior (baja, Groin Injury); A. Nagalo (baja, Injury); S. Ouaissa (baja, Muscle Injury); A. Plea (baja, Surgery); J. Schouten (baja, Knee Injury - ACL)
 
 ## Enfrentamientos directos recientes
 - 2026-08-02 · Super Cup: PSV Eindhoven 0-4 AZ Alkmaar

@@ -1,10 +1,10 @@
 # FC Schalke 04 – Borussia Dortmund
-**Bundesliga** · Regular Season - 12 · 06/12/2026 15:30 (hora España) · Veltins Arena
+**Bundesliga** · Regular Season - 12 · 06/12/2026 15:30 (hora España) · VELTINS-Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:09_
+_Actualizadas: 04/12 08:54_
 
 - **1X2:** 1 **5.00**  ·  X **4.33**  ·  2 **1.62**
 - **Doble oportunidad:** 1X **2.25**  ·  12 **1.20**  ·  X2 **1.17**
@@ -33,6 +33,8 @@ _Actualizadas: 03/12 08:09_
     - 9: más **1.82** · menos **1.98**
     - 9,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **3.00**  ·  X **8.50**  ·  2 **1.50**
+- **Tarjetas más/menos:**
+    - 4,5: más **1.67** · menos **2.10**
 - **1X2 descanso:** 1 **5.00**  ·  X **2.50**  ·  2 **2.10**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
@@ -51,6 +53,10 @@ _Actualizadas: 03/12 08:09_
 - **Away Corners Over/Under:**
     - 5,5: más **2.00** · menos **1.73**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.72**  ·  Menos de 4 **2.08**
+- **Home Team Total Cards:**
+    - 2,5: más **1.91** · menos **1.80**
+- **Away Team Total Cards:**
+    - 2,5: más **1.91** · menos **1.80**
 - **Total ShotOnGoal:**
     - 9,5: más **2.00** · menos **1.73**
 - **ShotOnTarget 1x2:** 1 **3.25**  ·  X **8.00**  ·  2 **1.44**
@@ -121,7 +127,8 @@ _Actualizadas: 03/12 08:09_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**FC Schalke 04:** T. Becker (baja, Foot Injury); J. Dina Ebimbe (baja, Thigh Injury); B. Lasme (baja, Thigh Injury); R. Schallenberg (baja, Leg Injury); L. Vozar (baja, Thigh Injury); M. Wober (baja, Muscle Injury)
+**Borussia Dortmund:** E. Can (baja, Knee Injury); S. Inacio (baja, Knee Injury); K. Karetsas (baja, Ankle Injury); G. Konstantelias (baja, Knee Injury - ACL); J. Lerma (baja, Muscle Injury); M. Sabitzer (baja, Calf Injury)
 
 ## Enfrentamientos directos recientes
 - 2023-03-11 · Bundesliga: FC Schalke 04 2-2 Borussia Dortmund

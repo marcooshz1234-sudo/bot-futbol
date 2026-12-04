@@ -1,16 +1,16 @@
 # FC Porto B – Academica
 **Segunda Liga** · Regular Season - 13 · 05/12/2026 12:00 (hora España) · Estadio Dr. Jorge Sampaio
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:07_
+_Actualizadas: 04/12 08:52_
 
-- **1X2:** 1 **2.60**  ·  X **3.10**  ·  2 **2.38**
-- **Doble oportunidad:** 1X **1.50**  ·  12 **1.33**  ·  X2 **1.44**
+- **1X2:** 1 **2.75**  ·  X **3.10**  ·  2 **2.30**
+- **Doble oportunidad:** 1X **1.53**  ·  12 **1.33**  ·  X2 **1.36**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 0,5: más **1.05** · menos **11.00**
+    - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.28** · menos **3.50**
     - 2,5: más **1.95** · menos **1.85**
     - 3,5: más **3.40** · menos **1.30**
@@ -20,18 +20,18 @@ _Actualizadas: 03/12 08:07_
     - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **8.00** · menos **1.08**
 - **Goles del local:**
-    - 0,5: más **1.30** · menos **3.40**
-    - 1,5: más **2.50** · menos **1.50**
-    - 2,5: más **6.00** · menos **1.12**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
 - **Goles del visitante:**
-    - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.38** · menos **1.53**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.25** · menos **1.57**
     - 2,5: más **5.50** · menos **1.14**
 - **Córners más/menos:**
     - 9,5: más **1.73** · menos **2.00**
     - 10: más **2.00** · menos **1.80**
 - **Córners 1X2:** 1 **2.75**  ·  X **8.50**  ·  2 **1.57**
-- **1X2 descanso:** 1 **3.40**  ·  X **2.20**  ·  2 **3.10**
+- **1X2 descanso:** 1 **3.40**  ·  X **2.20**  ·  2 **3.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.10** · menos **1.67**
@@ -39,11 +39,11 @@ _Actualizadas: 03/12 08:07_
     - 3,5: más **13.00** · menos **1.04**
 - **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
 - **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
-- **To Win Either Half:** 1 **1.83**  ·  2 **1.80**
+- **To Win Either Half:** 1 **1.91**  ·  2 **1.73**
 - **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **3.75**
-- **Win Both Halves:** 1 **10.00**  ·  2 **9.00**
-- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.00**  ·  Home/No **5.00**  ·  Draw/No **10.00**  ·  Away/No **4.33**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.40**
+- **Win Both Halves:** 1 **11.00**  ·  2 **8.00**
+- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.75**  ·  Home/No **5.00**  ·  Draw/No **10.00**  ·  Away/No **4.33**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.40**
 - **Home Corners Over/Under:**
     - 4,5: más **2.20** · menos **1.62**
 - **Away Corners Over/Under:**

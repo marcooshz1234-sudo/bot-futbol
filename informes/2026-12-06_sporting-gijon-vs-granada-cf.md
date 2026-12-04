@@ -1,10 +1,10 @@
 # Sporting Gijon – Granada CF
-**Segunda División** · Regular Season - 17 · 06/12/2026 18:30 (hora España)
+**Segunda División** · Regular Season - 17 · 06/12/2026 18:30 (hora España) · El Molinón-Enrique Castro Quini
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 03/12 08:12._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 08:57._
 
 ## Cuotas Bet365
-_Actualizadas: 03/12 08:09_
+_Actualizadas: 04/12 08:54_
 
 - **1X2:** 1 **2.25**  ·  X **3.20**  ·  2 **3.20**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.36**  ·  X2 **1.62**
@@ -28,7 +28,7 @@ _Actualizadas: 03/12 08:09_
     - 1,5: más **3.00** · menos **1.36**
     - 2,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
-    - 9,5: más **1.91** · menos **1.80**
+    - 9,5: más **1.98** · menos **1.82**
 - **Córners 1X2:** 1 **1.73**  ·  X **8.00**  ·  2 **2.40**
 - **1X2 descanso:** 1 **3.00**  ·  X **2.10**  ·  2 **3.75**
 - **Goals Over/Under - Second Half:**
