@@ -102,9 +102,14 @@
   "prensa-1550220-3c3f7786": "2026-12-04T02:30",
   "cuotamov-2026-12-04-loca-th-0400-x500-1575239|Away Corners Over/Under|Over 2.5": "2026-12-04T02:40",
   "regla-escudos-2026-12-05-combi-partido-1575241": "2026-12-04T03:00",
-  "regla-escudos-2026-12-05-combi-partido-1557503": "2026-12-04T03:34"
+  "regla-escudos-2026-12-05-combi-partido-1557503": "2026-12-04T03:34",
+  "cuotamov-2026-12-04-loca-th-0600-x100-1575239|Away Corners Over/Under|Over 2.5": "2026-12-04T04:44"
  },
  "abiertos": [
+  {
+   "clave": "cuotamov-2026-12-04-loca-th-0600-x100-1575239|Away Corners Over/Under|Over 2.5",
+   "t": "📉 Bayern München–SC Paderborn 07 Over 2.5: la cuota ha pasado de 1.91 a 2.20 (+15%) desde que se hizo «🤑💸 LA CENTENARIA x79,15 🤑💸» (06:00). Suele haber una noticia detrás"
+  },
   {
    "clave": "repe-2026-12-04-1552844|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (combi-tres, estrella-1552844, loca-th-noche-2100-x100)"
@@ -118,11 +123,23 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (pick-seguro-6, loca-th-noche-2300-x100, loca-th-0030-x100)"
   },
   {
-   "clave": "repe-2026-12-04-1552844|Anytime Goal Scorer|Senny Mayulu",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2300-x100)"
+   "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
   },
   {
    "clave": "repe-2026-12-04-1575239|Total - Away|Over 0.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
+  },
+  {
+   "clave": "repe-2026-12-04-1575562|Total - Away|Over 0.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2330-x50)"
+  },
+  {
+   "clave": "repe-2026-12-04-1550218|Both Teams Score|Yes",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
+  },
+  {
+   "clave": "repe-2026-12-04-1550218|Home Player Shots|Jens Odgaard - 2",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
   },
   {
@@ -130,20 +147,8 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0300-x50)"
   },
   {
-   "clave": "repe-2026-12-04-1550218|Both Teams Score|Yes",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
-  },
-  {
-   "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
-  },
-  {
-   "clave": "repe-2026-12-04-1550218|Home Player Shots|Jens Odgaard - 2",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
-  },
-  {
-   "clave": "repe-2026-12-04-1575562|Total - Away|Over 0.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2330-x50)"
+   "clave": "repe-2026-12-04-1552844|Anytime Goal Scorer|Senny Mayulu",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2300-x100)"
   },
   {
    "clave": "repe-2026-12-04-1552844|Home Player Shots|Casper Tengstedt - 3",
@@ -166,16 +171,16 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0200-reto)"
   },
   {
-   "clave": "repe-2026-12-04-1570473|Both Teams Score|Yes",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0030-x100, loca-th-0400-x500)"
-  },
-  {
    "clave": "repe-2026-12-04-1575562|Away Corners Over/Under|Over 2.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0100-x50, loca-th-0300-x50)"
   },
   {
    "clave": "repe-2026-12-04-1550218|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0030-x100)"
+  },
+  {
+   "clave": "repe-2026-12-04-1570473|Both Teams Score|Yes",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0030-x100, loca-th-0400-x500)"
   },
   {
    "clave": "repe-2026-12-04-1550218|Total - Home|Over 1.5",
@@ -190,12 +195,12 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0100-x50, loca-th-0300-x50, loca-th-0600-x100)"
   },
   {
-   "clave": "repe-2026-12-04-1575239|Away Corners Over/Under|Over 2.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0200-reto, loca-th-0400-x500, loca-th-0600-x100)"
-  },
-  {
    "clave": "repe-2026-12-04-1552844|Home Corners Over/Under|Over 3.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0200-reto, loca-th-0400-x500, loca-th-0500-x1000)"
+  },
+  {
+   "clave": "repe-2026-12-04-1575239|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0200-reto, loca-th-0400-x500, loca-th-0600-x100)"
   },
   {
    "clave": "regla-escudos-2026-12-05-combi-partido-1575241",
@@ -210,8 +215,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-04T04:33",
+ "revisado": "2026-12-04T04:44",
  "historial": [
+  {
+   "hora": "2026-12-04T04:44",
+   "t": "📉 Bayern München–SC Paderborn 07 Over 2.5: la cuota ha pasado de 1.91 a 2.20 (+15%) desde que se hizo «🤑💸 LA CENTENARIA x79,15 🤑💸» (06:00). Suele haber una noticia detrás",
+   "k": "cuotamov-2026-12-04-loca-th-0600-x100-1575239|Away Corners Over/Under|Over 2.5"
+  },
   {
    "hora": "2026-12-04T03:34",
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Os dejo la combi del Manchester United – Coventry » (15:25)",
@@ -506,11 +516,6 @@
    "hora": "2026-12-02T06:02",
    "t": "🔧 El paso «imagenes» del bot ha fallado 3 veces en la última hora",
    "k": "bucle-imagenes-2026120206"
-  },
-  {
-   "hora": "2026-12-02T05:22",
-   "t": "📰 Arosa–Celta Vigo: «La convocatoria del Celta ante el Arosa SC en Copa: cuatro descansos, dos lesionados y cinco del Fortuna» (Metropolitano.gal) · tenemos 1 post(s) de este partido: combi-tres",
-   "k": "prensa-1651660-465349d7"
   }
  ]
 }
