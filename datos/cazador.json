@@ -83,7 +83,7 @@
    "justa": 1.62,
    "ev": -0.003,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Bayern München",
@@ -94,7 +94,7 @@
    "justa": 1.68,
    "ev": -0.005,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Kolding IF",
@@ -105,7 +105,7 @@
    "justa": 1.82,
    "ev": -0.008,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Bayern München",
@@ -116,7 +116,7 @@
    "justa": 2.22,
    "ev": -0.011,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Bayern München",
@@ -127,7 +127,7 @@
    "justa": 1.46,
    "ev": -0.012,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "PRO Vercelli",
@@ -138,7 +138,7 @@
    "justa": 1.76,
    "ev": -0.015,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Toulouse",
@@ -149,11 +149,11 @@
    "justa": 1.47,
    "ev": -0.016,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-04T17:27",
+  "hora": "2026-12-04T17:48",
   "revisadas": 0,
   "mejor": null
  },
