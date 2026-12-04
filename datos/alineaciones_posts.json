@@ -1,53 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-22-loca-th-1720-escudos|1550198|Total - Away|Over 1.5|P. Zieliński",
-  "clave|2026-11-22-loca-th-1740-escudos|1570456|Total - Home|Over 0.5|M. Satriano",
-  "clave|2026-11-22-loca-th-1820-lista-gana|1550198|Match Winner|Away|P. Zieliński",
-  "clave|2026-11-22-loca-th-1840-duelo|1550198|Away Player Shots|Andy Diouf - 2|P. Zieliński",
-  "clave|2026-11-22-loca-th-1940-x500|1550198|Anytime Goal Scorer|Marcus Thuram|P. Zieliński",
-  "clave|2026-11-22-pick-seguro-6|1570456|Total - Home|Over 0.5|M. Satriano",
-  "clave|2026-11-23-loca-th-0200-duelo|1550203|Away Player Shots|Beto - 3|A. Njie",
-  "clave|2026-11-23-loca-th-0600-reto|1550203|Anytime Goal Scorer|Mateo Pellegrino|A. Njie",
-  "clave|2026-11-23-loca-th-0600-reto|1557469|Total - Home|Over 1.5|Thiago",
-  "clave|2026-11-23-loca-th-0600-reto|1570457|To Win Either Half|Away|T. Lemar",
-  "clave|2026-11-23-loca-th-0600-reto|1570457|Total - Away|Over 1.5|T. Lemar",
-  "clave|2026-11-23-loca-th-0700-tiros|1570457|Away Player Shots|Abiel Osorio - 3|T. Lemar",
-  "clave|2026-11-23-loca-th-0700-tiros|1570457|Away Player Shots|Tete Morente - 2|T. Lemar",
-  "clave|2026-11-23-loca-th-1030-x500|1570457|To Win Either Half|Away|T. Lemar",
-  "clave|2026-11-23-loca-th-1630-escudos|1550203|To Win Either Half|Away|A. Njie",
-  "clave|2026-11-23-loca-th-noche-2200-duelo|1550203|Away Player Shots|Beto - 3|A. Njie",
-  "clave|2026-11-24-combi-partido-1635713|1635713|Away Player Shots|Mickael Cuisance - 1|R. Aguilar",
-  "clave|2026-11-24-combi-tres|1635611|Away Player Shots|Fabio Silva - 2|S. Guirassy",
-  "clave|2026-11-24-estrella-1635715|1635715|Home Player Shots|Arda Guler - 2|J. Bellingham",
-  "clave|2026-11-24-ganadores-champions|1635611|Match Winner|Home|E. Eze",
-  "clave|2026-11-24-ganadores-champions|1635692|Match Winner|Home|P. Foden",
-  "clave|2026-11-24-ganadores-champions|1635715|Match Winner|Home|J. Bellingham",
-  "clave|2026-11-24-lista-europa-1|1635611|Away Player Shots|Fabio Silva - 2|S. Guirassy",
-  "clave|2026-11-24-lista-europa-1|1635611|Away Player Shots|Felix Nmecha - 1|S. Guirassy",
-  "clave|2026-11-24-lista-europa-1|1635731|Total - Home|Over 0.5|Cristian Jesús Martínez",
-  "clave|2026-11-24-lista-europa-2|1635611|Away Player Shots|Fabio Silva - 2|S. Guirassy",
-  "clave|2026-11-24-lista-europa-2|1635611|Away Player Shots|Felix Nmecha - 1|S. Guirassy",
-  "clave|2026-11-24-loca-th-0030-x100|1635649|Total - Away|Over 0.5|A. Koita",
-  "clave|2026-11-24-loca-th-0030-x100|1635731|Total - Home|Over 0.5|Cristian Jesús Martínez",
-  "clave|2026-11-24-loca-th-0200-duelo|1635641|Away Player Shots|Andres Andrade - 2|M. Usor",
-  "clave|2026-11-24-loca-th-0200-duelo|1635641|Away Player Shots|Andres Andrade - 2|S. Horvath",
-  "clave|2026-11-24-loca-th-0300-x50|1635713|Away Player Shots|Florian Thauvin - 2|R. Aguilar",
-  "clave|2026-11-24-loca-th-0300-x50|1635731|Home Player Shots|Andraz Sporar - 2|Cristian Jesús Martínez",
-  "clave|2026-11-24-loca-th-0600-x500|1635611|Away Player Shots|Felix Nmecha - 2|S. Guirassy",
-  "clave|2026-11-24-loca-th-0600-x500|1635641|Total - Away|Over 1.5|M. Usor",
-  "clave|2026-11-24-loca-th-0600-x500|1635641|Total - Away|Over 1.5|S. Horvath",
-  "clave|2026-11-24-loca-th-0800-reto|1635641|Total - Away|Over 1.5|M. Usor",
-  "clave|2026-11-24-loca-th-0800-reto|1635641|Total - Away|Over 1.5|S. Horvath",
-  "clave|2026-11-24-loca-th-1130-x100|1635611|Total - Away|Over 0.5|S. Guirassy",
-  "clave|2026-11-24-loca-th-1400-x50|1635713|Away Player Shots|Florian Thauvin - 2|R. Aguilar",
-  "clave|2026-11-24-loca-th-1400-x50|1635731|Home Player Shots|Andraz Sporar - 2|Cristian Jesús Martínez",
-  "clave|2026-11-24-loca-th-1600-x500|1635713|To Win Either Half|Away|R. Aguilar",
-  "clave|2026-11-24-loca-th-1600-x500|1635713|Total - Away|Over 1.5|R. Aguilar",
-  "clave|2026-11-24-loca-th-1830-x1000|1635611|Anytime Goal Scorer|Noni Madueke|E. Eze",
-  "clave|2026-11-24-loca-th-1830-x1000|1635611|Away Player Shots|Felix Nmecha - 2|S. Guirassy",
-  "clave|2026-11-24-loca-th-1830-x1000|1635641|Total - Away|Over 1.5|M. Usor",
-  "clave|2026-11-24-loca-th-1830-x1000|1635641|Total - Away|Over 1.5|S. Horvath",
-  "clave|2026-11-24-loca-th-2050-champions|1635731|Total - Home|Over 0.5|Cristian Jesús Martínez",
   "clave|2026-11-24-loca-th-noche-2100-x100|1635611|Total - Away|Over 0.5|S. Guirassy",
   "clave|2026-11-24-loca-th-noche-2100-x100|1635641|Away Player Shots|Sascha Horvath - 1|M. Usor",
   "clave|2026-11-24-loca-th-noche-2100-x100|1635641|Away Player Shots|Sascha Horvath - 1|S. Horvath",
@@ -473,19 +425,67 @@
   "clave|2026-12-03-pick-seguro-5|1638134|Away Player Shots|Darryl Bakola - 1|A. Laurienté",
   "clave|2026-12-03-pick-seguro-5|1638134|Away Player Shots|Darryl Bakola - 1|N. Matić",
   "clave|2026-12-03-pick-seguro|1651676|Match Winner|Away|E. Ünal",
+  "clave|2026-12-04-escalera|1550218|Total - Home|Over 0.5|F. Bernardeschi",
+  "clave|2026-12-04-escalera|1550218|Total - Home|Over 0.5|Juan Miranda",
+  "clave|2026-12-04-estrella-1550218|1550218|Away Player Shots|Matias Soule - 2|D. Malen",
+  "clave|2026-12-04-estrella-1550218|1550218|Away Player Shots|Matias Soule - 2|M. Soulé",
+  "clave|2026-12-04-estrella-1550218|1550218|Home Player Shots|Jens Odgaard - 2|F. Bernardeschi",
+  "clave|2026-12-04-estrella-1550218|1550218|Home Player Shots|Jens Odgaard - 2|Juan Miranda",
+  "clave|2026-12-04-estrella-1550218|1550218|Shots.1x2|Away|D. Malen",
+  "clave|2026-12-04-estrella-1550218|1550218|Shots.1x2|Away|M. Soulé",
+  "clave|2026-12-04-estrella-1550218|1550218|Total - Home|Over 0.5|F. Bernardeschi",
+  "clave|2026-12-04-estrella-1550218|1550218|Total - Home|Over 0.5|Juan Miranda",
+  "clave|2026-12-04-estrella-1552844|1552844|Away Player Shots|Warren Zaire Emery - 1|D. Doué",
+  "clave|2026-12-04-estrella-1552844|1552844|Away Player Shots|Warren Zaire Emery - 1|Fabián Ruiz",
+  "clave|2026-12-04-ganadores-resto|1550218|Match Winner|Away|D. Malen",
+  "clave|2026-12-04-ganadores-resto|1550218|Match Winner|Away|M. Soulé",
+  "clave|2026-12-04-ganadores-resto|1552844|Match Winner|Away|D. Doué",
+  "clave|2026-12-04-ganadores-resto|1552844|Match Winner|Away|Fabián Ruiz",
   "clave|2026-12-04-ganadores-resto|1575239|Match Winner|Home|J. Kimmich",
+  "clave|2026-12-04-loca-th-0030-x100|1550218|Total - Home|Over 1.5|F. Bernardeschi",
+  "clave|2026-12-04-loca-th-0030-x100|1550218|Total - Home|Over 1.5|Juan Miranda",
   "clave|2026-12-04-loca-th-0030-x100|1575239|Away Player Shots|Santiago Castaneda - 1|R. Obermair",
+  "clave|2026-12-04-loca-th-0200-reto|1550218|To Win Either Half|Home|F. Bernardeschi",
+  "clave|2026-12-04-loca-th-0200-reto|1550218|To Win Either Half|Home|Juan Miranda",
   "clave|2026-12-04-loca-th-0200-reto|1575239|Total - Away|Over 1.5|R. Obermair",
+  "clave|2026-12-04-loca-th-0300-x50|1550218|Total - Home|Over 1.5|F. Bernardeschi",
+  "clave|2026-12-04-loca-th-0300-x50|1550218|Total - Home|Over 1.5|Juan Miranda",
   "clave|2026-12-04-loca-th-0400-x500|1575239|Total - Away|Over 1.5|R. Obermair",
+  "clave|2026-12-04-loca-th-0500-x1000|1550218|Total - Home|Over 1.5|F. Bernardeschi",
+  "clave|2026-12-04-loca-th-0500-x1000|1550218|Total - Home|Over 1.5|Juan Miranda",
   "clave|2026-12-04-loca-th-0600-x100|1575239|To Win Either Half|Away|R. Obermair",
+  "clave|2026-12-04-loca-th-0700-x500|1550218|Match Winner|Home|F. Bernardeschi",
+  "clave|2026-12-04-loca-th-0700-x500|1550218|Match Winner|Home|Juan Miranda",
+  "clave|2026-12-04-loca-th-noche-2100-x100|1550218|Home Player Shots|Jens Odgaard - 2|F. Bernardeschi",
+  "clave|2026-12-04-loca-th-noche-2100-x100|1550218|Home Player Shots|Jens Odgaard - 2|Juan Miranda",
+  "clave|2026-12-04-loca-th-noche-2100-x100|1552844|Anytime Goal Scorer|Senny Mayulu|D. Doué",
+  "clave|2026-12-04-loca-th-noche-2100-x100|1552844|Anytime Goal Scorer|Senny Mayulu|Fabián Ruiz",
   "clave|2026-12-04-loca-th-noche-2100-x100|1575239|Away Player Shots|Laurin Curda - 1|R. Obermair",
   "clave|2026-12-04-loca-th-noche-2100-x100|1575239|Total - Away|Over 0.5|R. Obermair",
+  "clave|2026-12-04-loca-th-noche-2130-duelo|1552844|Away Player Shots|Achraf Hakimi - 2|D. Doué",
+  "clave|2026-12-04-loca-th-noche-2130-duelo|1552844|Away Player Shots|Achraf Hakimi - 2|Fabián Ruiz",
+  "clave|2026-12-04-loca-th-noche-2200-x50|1550218|Home Player Shots|Jens Odgaard - 2|F. Bernardeschi",
+  "clave|2026-12-04-loca-th-noche-2200-x50|1550218|Home Player Shots|Jens Odgaard - 2|Juan Miranda",
   "clave|2026-12-04-loca-th-noche-2200-x50|1575239|Away Player Shots|Laurin Curda - 1|R. Obermair",
   "clave|2026-12-04-loca-th-noche-2200-x50|1575239|Total - Away|Over 0.5|R. Obermair",
+  "clave|2026-12-04-loca-th-noche-2230-x500|1550218|To Win Either Half|Home|F. Bernardeschi",
+  "clave|2026-12-04-loca-th-noche-2230-x500|1550218|To Win Either Half|Home|Juan Miranda",
+  "clave|2026-12-04-loca-th-noche-2230-x500|1552844|Anytime Goal Scorer|Senny Mayulu|D. Doué",
+  "clave|2026-12-04-loca-th-noche-2230-x500|1552844|Anytime Goal Scorer|Senny Mayulu|Fabián Ruiz",
+  "clave|2026-12-04-loca-th-noche-2230-x500|1552844|Away Player Shots|Achraf Hakimi - 2|D. Doué",
+  "clave|2026-12-04-loca-th-noche-2230-x500|1552844|Away Player Shots|Achraf Hakimi - 2|Fabián Ruiz",
+  "clave|2026-12-04-loca-th-noche-2300-x100|1550218|Home Player Shots|Jens Odgaard - 2|F. Bernardeschi",
+  "clave|2026-12-04-loca-th-noche-2300-x100|1550218|Home Player Shots|Jens Odgaard - 2|Juan Miranda",
+  "clave|2026-12-04-loca-th-noche-2300-x100|1552844|Anytime Goal Scorer|Senny Mayulu|D. Doué",
+  "clave|2026-12-04-loca-th-noche-2300-x100|1552844|Anytime Goal Scorer|Senny Mayulu|Fabián Ruiz",
   "clave|2026-12-04-loca-th-noche-2300-x100|1575239|Away Player Shots|Santiago Castaneda - 1|R. Obermair",
   "clave|2026-12-04-loca-th-noche-2300-x100|1575239|Total - Away|Over 0.5|R. Obermair",
+  "clave|2026-12-04-loca-th-noche-2330-x50|1550218|To Win Either Half|Home|F. Bernardeschi",
+  "clave|2026-12-04-loca-th-noche-2330-x50|1550218|To Win Either Half|Home|Juan Miranda",
   "clave|2026-12-04-loca-th-noche-2330-x50|1575239|Away Player Shots|Laurin Curda - 1|R. Obermair",
   "clave|2026-12-04-pick-seguro-3|1575239|Away Player Shots Total|Over 8.5|R. Obermair",
+  "clave|2026-12-04-pick-seguro-4|1552844|Away Player Shots|Ferran Torres - 3|D. Doué",
+  "clave|2026-12-04-pick-seguro-4|1552844|Away Player Shots|Ferran Torres - 3|Fabián Ruiz",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -2812,31 +2812,307 @@
    }
   },
   "1552844": {
-   "hora": "2026-12-04T20:14:33.208771+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-04T20:29:52.150322+01:00",
+   "xi": [
+    "G. Restes",
+    "I. Diallo",
+    "M. McKenzie",
+    "S. Koumbassa",
+    "C. Tapé",
+    "T. Jørgensen",
+    "N. Sigur",
+    "C. Cásseres",
+    "S. Oppong",
+    "J. Russell-Rowe",
+    "C. Tengstedt",
+    "M. Safonov",
+    "W. Zaïre-Emery",
+    "Marquinhos",
+    "I. Zabarnyi",
+    "Nuno Mendes",
+    "João Neves",
+    "Vitinha",
+    "O. Dembélé",
+    "Senny Mayulu",
+    "M. Godts",
+    "Ferran Torres"
+   ],
+   "banquillo": [
+    "A. Vossah",
+    "A. Dønnum",
+    "Y. Azizi",
+    "M. Amougou",
+    "A. Francis",
+    "S. Hidalgo",
+    "M. Niflore",
+    "N. Schmidt",
+    "Julián Vignolo",
+    "L. Chevalier",
+    "L. Digne",
+    "Pedro Fernández",
+    "A. Hakimi",
+    "L. Hernández",
+    "Beraldo",
+    "Quentin Ndjantou Mbitcha",
+    "M. Akliouche",
+    "W. Pacho"
+   ],
+   "equipos": {
+    "96": [
+     {
+      "n": "G. Restes",
+      "pos": "G"
+     },
+     {
+      "n": "I. Diallo",
+      "pos": "D"
+     },
+     {
+      "n": "M. McKenzie",
+      "pos": "D"
+     },
+     {
+      "n": "S. Koumbassa",
+      "pos": "D"
+     },
+     {
+      "n": "C. Tapé",
+      "pos": "D"
+     },
+     {
+      "n": "T. Jørgensen",
+      "pos": "M"
+     },
+     {
+      "n": "N. Sigur",
+      "pos": "M"
+     },
+     {
+      "n": "C. Cásseres",
+      "pos": "M"
+     },
+     {
+      "n": "S. Oppong",
+      "pos": "M"
+     },
+     {
+      "n": "J. Russell-Rowe",
+      "pos": "F"
+     },
+     {
+      "n": "C. Tengstedt",
+      "pos": "F"
+     }
+    ],
+    "85": [
+     {
+      "n": "M. Safonov",
+      "pos": "G"
+     },
+     {
+      "n": "W. Zaïre-Emery",
+      "pos": "D"
+     },
+     {
+      "n": "Marquinhos",
+      "pos": "D"
+     },
+     {
+      "n": "I. Zabarnyi",
+      "pos": "D"
+     },
+     {
+      "n": "Nuno Mendes",
+      "pos": "D"
+     },
+     {
+      "n": "João Neves",
+      "pos": "M"
+     },
+     {
+      "n": "Vitinha",
+      "pos": "M"
+     },
+     {
+      "n": "O. Dembélé",
+      "pos": "M"
+     },
+     {
+      "n": "Senny Mayulu",
+      "pos": "M"
+     },
+     {
+      "n": "M. Godts",
+      "pos": "M"
+     },
+     {
+      "n": "Ferran Torres",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1550218": {
-   "hora": "2026-12-04T20:14:33.208771+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-04T20:29:52.150322+01:00",
+   "xi": [
+    "Ł. Skorupski",
+    "N. Casale",
+    "A. Theate",
+    "R. Alhassane",
+    "N. Zortea",
+    "L. Ferguson",
+    "T. Pobega",
+    "M. Darmian",
+    "R. Orsolini",
+    "J. Odgaard",
+    "N. Cambiaghi",
+    "M. Svilar",
+    "G. Mancini",
+    "L. Balerdi",
+    "K. Koulierakis",
+    "N. Molina",
+    "B. Cristante",
+    "M. de Roon",
+    "Wesley",
+    "P. Dybala",
+    "Rodrigo Mora",
+    "S. Castro"
+   ],
+   "banquillo": [
+    "M. Vitík",
+    "R. Piccoli",
+    "M. Pessina",
+    "N. Moro",
+    "Juan Miranda",
+    "S. Mbangula",
+    "M. Libra",
+    "T. Heggem",
+    "Matteo Franceschelli",
+    "E. Helland",
+    "A. Dovbyk",
+    "L. De Silvestri",
+    "F. Bernardeschi",
+    "M. Amondarain",
+    "G. De Marzi",
+    "M. Soulé",
+    "D. Ghilardi",
+    "P. Gollini",
+    "Hermoso",
+    "M. Koné",
+    "E. Lulli",
+    "D. Malen",
+    "E. Ndicka",
+    "N. Pisilli"
+   ],
+   "equipos": {
+    "500": [
+     {
+      "n": "Ł. Skorupski",
+      "pos": "G"
+     },
+     {
+      "n": "N. Casale",
+      "pos": "D"
+     },
+     {
+      "n": "A. Theate",
+      "pos": "D"
+     },
+     {
+      "n": "R. Alhassane",
+      "pos": "D"
+     },
+     {
+      "n": "N. Zortea",
+      "pos": "M"
+     },
+     {
+      "n": "L. Ferguson",
+      "pos": "M"
+     },
+     {
+      "n": "T. Pobega",
+      "pos": "M"
+     },
+     {
+      "n": "M. Darmian",
+      "pos": "M"
+     },
+     {
+      "n": "R. Orsolini",
+      "pos": "F"
+     },
+     {
+      "n": "J. Odgaard",
+      "pos": "F"
+     },
+     {
+      "n": "N. Cambiaghi",
+      "pos": "F"
+     }
+    ],
+    "497": [
+     {
+      "n": "M. Svilar",
+      "pos": "G"
+     },
+     {
+      "n": "G. Mancini",
+      "pos": "D"
+     },
+     {
+      "n": "L. Balerdi",
+      "pos": "D"
+     },
+     {
+      "n": "K. Koulierakis",
+      "pos": "D"
+     },
+     {
+      "n": "N. Molina",
+      "pos": "M"
+     },
+     {
+      "n": "B. Cristante",
+      "pos": "M"
+     },
+     {
+      "n": "M. de Roon",
+      "pos": "M"
+     },
+     {
+      "n": "Wesley",
+      "pos": "M"
+     },
+     {
+      "n": "P. Dybala",
+      "pos": "M"
+     },
+     {
+      "n": "Rodrigo Mora",
+      "pos": "M"
+     },
+     {
+      "n": "S. Castro",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570473": {
-   "hora": "2026-12-04T20:20:16.955140+01:00",
+   "hora": "2026-12-04T20:29:52.150322+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1563307": {
-   "hora": "2026-12-04T20:20:16.955140+01:00",
+   "hora": "2026-12-04T20:29:52.150322+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1575562": {
-   "hora": "2026-12-04T20:14:33.208771+01:00",
+   "hora": "2026-12-04T20:29:52.150322+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
