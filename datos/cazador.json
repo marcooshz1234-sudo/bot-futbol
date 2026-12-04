@@ -73,65 +73,9 @@
    "post": "2026-12-02-cuotaza-1648195-f6e283"
   }
  },
- "top": [
-  {
-   "local": "Bayern München",
-   "visitante": "SC Paderborn 07",
-   "inicio": "2026-12-04T20:30",
-   "texto": "Ambos marcan en Bayern München–SC Paderborn 07",
-   "cuota": 1.67,
-   "justa": 1.62,
-   "ev": 0.029,
-   "fuente": "las otras casas",
-   "edad_h": 0.4
-  },
-  {
-   "local": "Bayern München",
-   "visitante": "SC Paderborn 07",
-   "inicio": "2026-12-04T20:30",
-   "texto": "SC Paderborn 07 marca",
-   "cuota": 1.62,
-   "justa": 1.6,
-   "ev": 0.011,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
-  },
-  {
-   "local": "Bayern München",
-   "visitante": "SC Paderborn 07",
-   "inicio": "2026-12-04T20:30",
-   "texto": "Más de 2,5 goles en la 2ª parte del Bayern München–SC Paderborn 07",
-   "cuota": 2.2,
-   "justa": 2.19,
-   "ev": 0.003,
-   "fuente": "las otras casas",
-   "edad_h": 0.4
-  },
-  {
-   "local": "PRO Vercelli",
-   "visitante": "Lumezzane",
-   "inicio": "2026-12-04T20:30",
-   "texto": "Ambos marcan en PRO Vercelli–Lumezzane",
-   "cuota": 1.73,
-   "justa": 1.76,
-   "ev": -0.015,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
-  },
-  {
-   "local": "Toulouse",
-   "visitante": "Paris Saint Germain",
-   "inicio": "2026-12-04T20:45",
-   "texto": "Gana el Paris Saint Germain",
-   "cuota": 1.45,
-   "justa": 1.47,
-   "ev": -0.016,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
-  }
- ],
+ "top": [],
  "ultima": {
-  "hora": "2026-12-04T20:00",
+  "hora": "2026-12-04T20:22",
   "revisadas": 0,
   "mejor": null
  },

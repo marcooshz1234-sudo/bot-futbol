@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-04",
- "generado": "2026-12-04T19:49+01:00",
+ "generado": "2026-12-04T20:20+01:00",
  "rango": [
   "2026-12-04",
   "2026-12-07"
@@ -1859,40 +1859,6 @@
     }
    ],
    "cuota": 4.48
-  },
-  {
-   "equipo": "Toulouse",
-   "liga": "Ligue 1",
-   "partido": "Toulouse–Paris Saint Germain",
-   "hora": "2026-12-04T20:45",
-   "logo": "https://media.api-sports.io/football/teams/96.png",
-   "patas": [
-    {
-     "sel": "1552844|Player Fouls Committed|Jacen Russell-Rowe - 1",
-     "texto": "Jacen Russell-Rowe: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,35 por 90' (1-2-1-1-1)",
-     "nota": 0.976,
-     "equipo": "Toulouse",
-     "lado": "L",
-     "partido": "Toulouse–Paris Saint Germain",
-     "hora": "2026-12-04T20:45"
-    },
-    {
-     "sel": "1552844|Player Fouls Committed|Mark McKenzie - 1",
-     "texto": "Mark McKenzie: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (0-1-2-2-1-1)",
-     "nota": 0.864,
-     "equipo": "Toulouse",
-     "lado": "L",
-     "partido": "Toulouse–Paris Saint Germain",
-     "hora": "2026-12-04T20:45"
-    }
-   ],
-   "cuota": 2.02
   },
   {
    "equipo": "Strasbourg",
