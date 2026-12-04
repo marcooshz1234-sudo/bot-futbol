@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 09:09",
+ "actualizado": "2026-12-04 09:21",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,17 +58,20 @@
  "total_hoy": 6,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "10:30",
+  "hora": "11:00",
   "dia": "2026-12-04",
-  "titulo": "Os dejo el pick, familia"
+  "titulo": "Reto escalera · día 1/7"
  },
- "ayer": null,
+ "ayer": {
+  "aciertos": 5,
+  "total": 5
+ },
  "escalera": {
-  "dia": 3,
+  "dia": 1,
   "de": 7,
-  "stake": 72.72,
-  "objetivo": 130.9,
-  "fecha": "2026-12-03"
+  "stake": 20.0,
+  "objetivo": 41.4,
+  "fecha": "2026-12-04"
  },
  "historial": {
   "2026-10-23": {

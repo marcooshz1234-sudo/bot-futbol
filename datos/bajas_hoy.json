@@ -18359,12 +18359,6 @@
     "motivo": "Head Injury"
    },
    {
-    "equipo": 157,
-    "jugador": "D. Upamecano",
-    "tipo": "Questionable",
-    "motivo": "Knee Injury"
-   },
-   {
     "equipo": 185,
     "jugador": "T. Gayret",
     "tipo": "Missing Fixture",
@@ -18879,9 +18873,59 @@
    }
   ],
   "1608393": [],
-  "1608394": []
+  "1608394": [],
+  "1550224": [
+   {
+    "equipo": 1579,
+    "jugador": "P. Ciurria",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 1579,
+    "jugador": "M. Folorunsho",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 1579,
+    "jugador": "Y. Maye",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 1579,
+    "jugador": "C. Ngonge",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 895,
+    "jugador": "M. Kean",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 895,
+    "jugador": "J. Rodriguez",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 895,
+    "jugador": "M. Baturina",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 895,
+    "jugador": "L. Milla",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   }
+  ]
  },
- "ultima": "2026-12-04T08:43:48.447833+01:00",
+ "ultima": "2026-12-04T09:20:34.817039+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
@@ -18903,6 +18947,7 @@
   "2026-12-02-loca-th-1000-duelo|Joe Willock",
   "2026-12-02-loca-th-noche-2200-duelo|Jude Bellingham",
   "2026-12-02-loca-th-noche-2330-escudos|Jude Bellingham",
-  "2026-12-02-pick-seguro-4|Marc Bernal"
+  "2026-12-02-pick-seguro-4|Marc Bernal",
+  "2026-12-05-pick-seguro-5|Dario Essugo"
  ]
 }
