@@ -109,28 +109,31 @@
   "prensa-1570476-HKane": "2026-12-04T11:02",
   "prensa-1557497-1c758ed4": "2026-12-04T11:02",
   "prensa-1570047-568d6b06": "2026-12-04T11:57",
-  "prensa-1575562-3c636be5": "2026-12-04T12:51"
+  "prensa-1575562-3c636be5": "2026-12-04T12:51",
+  "redes-2026-12-04-combi-tres-threads-instagram": "2026-12-04T13:51",
+  "prensa-1570480-40e8ca83": "2026-12-04T13:51",
+  "prensa-1550225-ff650cbd": "2026-12-04T13:51"
  },
  "abiertos": [
   {
-   "clave": "repe-2026-12-04-1575562|Total - Away|Over 0.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2330-x50)"
-  },
-  {
-   "clave": "repe-2026-12-04-1550218|Home Player Shots|Jens Odgaard - 2",
-   "t": "🔁 04/12: el mismo pronóstico en 4 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100, estrella-1550218)"
-  },
-  {
-   "clave": "repe-2026-12-04-1575239|Total - Away|Over 0.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
+   "clave": "redes-2026-12-04-combi-tres-threads-instagram",
+   "t": "⏰ No ha salido en threads ni instagram (13:30): Vamos con la combi del viernes familia 🔥"
   },
   {
    "clave": "repe-2026-12-04-1550218|Both Teams Score|Yes",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
   },
   {
-   "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
+   "clave": "repe-2026-12-04-1575239|Total - Away|Over 0.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
+  },
+  {
+   "clave": "repe-2026-12-04-1550218|Home Player Shots|Jens Odgaard - 2",
+   "t": "🔁 04/12: el mismo pronóstico en 4 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100, estrella-1550218)"
+  },
+  {
+   "clave": "repe-2026-12-04-1575562|Total - Away|Over 0.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2230-x500, loca-th-noche-2330-x50)"
   },
   {
    "clave": "repe-2026-12-04-1552844|Anytime Goal Scorer|Senny Mayulu",
@@ -139,6 +142,10 @@
   {
    "clave": "repe-2026-12-04-1570473|Double Chance|Draw/Away",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0300-x50)"
+  },
+  {
+   "clave": "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2330-x50)"
   },
   {
    "clave": "repe-2026-12-04-1552844|Home Player Shots|Casper Tengstedt - 3",
@@ -157,32 +164,32 @@
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2230-x500, loca-th-0200-reto)"
   },
   {
-   "clave": "repe-2026-12-04-1570473|Both Teams Score|Yes",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0030-x100, loca-th-0400-x500)"
-  },
-  {
-   "clave": "repe-2026-12-04-1575562|Away Corners Over/Under|Over 2.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0100-x50, loca-th-0300-x50)"
+   "clave": "repe-2026-12-04-1550218|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-04-1550218|To Win Either Half|Home",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0200-reto)"
   },
   {
-   "clave": "repe-2026-12-04-1550218|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0030-x100)"
+   "clave": "repe-2026-12-04-1575562|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0100-x50, loca-th-0300-x50)"
+  },
+  {
+   "clave": "repe-2026-12-04-1570473|Both Teams Score|Yes",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0030-x100, loca-th-0400-x500)"
   },
   {
    "clave": "repe-2026-12-04-1550218|Total - Home|Over 1.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0300-x50, loca-th-0500-x1000)"
   },
   {
-   "clave": "repe-2026-12-04-1570473|Away Corners Over/Under|Over 3.5",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0100-x50, loca-th-0300-x50, loca-th-0600-x100)"
-  },
-  {
    "clave": "repe-2026-12-04-1552844|Total - Home|Over 1.5",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0100-x50, loca-th-0300-x50, loca-th-0400-x500)"
+  },
+  {
+   "clave": "repe-2026-12-04-1570473|Away Corners Over/Under|Over 3.5",
+   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0100-x50, loca-th-0300-x50, loca-th-0600-x100)"
   },
   {
    "clave": "repe-2026-12-04-1575239|Away Corners Over/Under|Over 2.5",
@@ -197,6 +204,14 @@
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (picks-manana, combi-500, combi-tres)"
   },
   {
+   "clave": "prensa-1570480-40e8ca83",
+   "t": "📰 Rayo Vallecano–Levante: «El centro del campo, la principal duda del Levante para visitar Vallecas» (Las Provincias) · tenemos 2 post(s) de este partido: ganadores-laliga, combi-tres"
+  },
+  {
+   "clave": "prensa-1550225-ff650cbd",
+   "t": "📰 Napoli–Lecce: «De Bruyne sigue en duda en Napoli para el partido ante Lecce» (懂球帝) · tenemos 2 post(s) de este partido: ganadores-resto, pick-seguro-2"
+  },
+  {
    "clave": "regla-escudos-2026-12-05-combi-partido-1575241",
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Os dejo la combi del Bayer Leverkusen – Borussia M» (14:55)"
   },
@@ -209,8 +224,23 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-04T13:40",
+ "revisado": "2026-12-04T13:51",
  "historial": [
+  {
+   "hora": "2026-12-04T13:51",
+   "t": "⏰ No ha salido en threads ni instagram (13:30): Vamos con la combi del viernes familia 🔥",
+   "k": "redes-2026-12-04-combi-tres-threads-instagram"
+  },
+  {
+   "hora": "2026-12-04T13:51",
+   "t": "📰 Rayo Vallecano–Levante: «El centro del campo, la principal duda del Levante para visitar Vallecas» (Las Provincias) · tenemos 2 post(s) de este partido: ganadores-laliga, combi-tres",
+   "k": "prensa-1570480-40e8ca83"
+  },
+  {
+   "hora": "2026-12-04T13:51",
+   "t": "📰 Napoli–Lecce: «De Bruyne sigue en duda en Napoli para el partido ante Lecce» (懂球帝) · tenemos 2 post(s) de este partido: ganadores-resto, pick-seguro-2",
+   "k": "prensa-1550225-ff650cbd"
+  },
   {
    "hora": "2026-12-04T12:51",
    "t": "📰 Sporting CP–Maritimo: «Fonseca nombra a Luis Suárez capitán del Sporting y descarta a Ioannidis ante el Marítimo» (懂球帝) · tenemos 1 post(s) de este partido: combi-tres",
@@ -495,21 +525,6 @@
    "hora": "2026-12-03T00:07",
    "t": "🔁 03/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-duelo, loca-th-noche-2200-tiros, loca-th-0030-duelo)",
    "k": "repe-2026-12-03-1557496|Away Player Shots|Joshua King - 2"
-  },
-  {
-   "hora": "2026-12-03T00:07",
-   "t": "🔁 03/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-duelo, loca-th-noche-2200-tiros, loca-th-0030-duelo)",
-   "k": "repe-2026-12-03-1557496|Home Player Shots|Mohammed Kudus - 2"
-  },
-  {
-   "hora": "2026-12-02T19:39",
-   "t": "📉 Barcelona–Atletico Madrid Anthony Gordon - 1: la cuota ha pasado de 1.30 a 1.50 (+15%) desde que se hizo «Hoy hay partidazo: Barcelona 🆚 Atletico Madrid 🇪🇸⭐» (20:55). Suele haber una noticia detrás",
-   "k": "cuotamov-2026-12-02-estrella-1570555-1570555|Player Fouls Committed|Anthony Gordon - 1"
-  },
-  {
-   "hora": "2026-12-02T19:33",
-   "t": "📰 Tottenham–Fulham: ««¿Por qué tiene que irse?»: De Zerbi descarta la salida de Kulusevski del Tottenham en enero | Goal.com México» (Goal.com) · tenemos 3 post(s) de este partido: pick-seguro-3, pick-seguro-4, combi-tres",
-   "k": "prensa-1557496-3efbc158"
   }
  ]
 }
