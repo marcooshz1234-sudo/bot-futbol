@@ -20235,9 +20235,71 @@
     "tipo": "Questionable",
     "motivo": "Inactive"
    }
+  ],
+  "1552244": [
+   {
+    "equipo": 201,
+    "jugador": "J. Hornkamp",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 201,
+    "jugador": "S. Resink",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 201,
+    "jugador": "L. Schouten",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 201,
+    "jugador": "K. Smit",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 201,
+    "jugador": "Weslley Patati",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 197,
+    "jugador": "Mauro Junior",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 197,
+    "jugador": "A. Nagalo",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 197,
+    "jugador": "S. Ouaissa",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 197,
+    "jugador": "A. Plea",
+    "tipo": "Missing Fixture",
+    "motivo": "Surgery"
+   },
+   {
+    "equipo": 197,
+    "jugador": "J. Schouten",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   }
   ]
  },
- "ultima": "2026-12-04T13:44:04.645746+01:00",
+ "ultima": "2026-12-04T14:18:24.039087+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
