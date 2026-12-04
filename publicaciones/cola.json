@@ -4652,7 +4652,14 @@
     "nota": "04/12 20:13 Marcos: «sube algo más para hoy rápido, y algo bueno»",
     "foto_tg": "publicaciones/media/2026-12-04-pick-extra-bayern-2parte.tg.jpg",
     "enviado": "2026-12-04T20:14",
-    "mensaje_id": 743
+    "mensaje_id": 743,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-04-pick-extra-espanyol-marca",
@@ -4668,5 +4675,82 @@
     "origen": "claude",
     "directo": true,
     "nota": "04/12 20:13 Marcos: «sube algo más para hoy rápido, y algo bueno»"
+  },
+  {
+    "id": "2026-12-04-estrella-1550218",
+    "fecha": "2026-12-04T20:15",
+    "texto": "Hoy hay partidazo: Bologna 🆚 AS Roma 🇮🇹⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (20:45) 🔥\n\n🍀 Matias Soule: 2+ tiros\n🍀 Bologna marca\n🍀 Jens Odgaard: 2+ tiros\n🍀 AS Roma hace más tiros\n\n📈 Cuota @3,88 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550218|Away Player Shots|Matias Soule - 2",
+      "1550218|Total - Home|Over 0.5",
+      "1550218|Home Player Shots|Jens Odgaard - 2",
+      "1550218|Shots.1x2|Away"
+    ],
+    "cuotas": [
+      1.36,
+      1.5,
+      1.4,
+      1.62
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Bologna",
+      "visitante": "AS Roma",
+      "id_l": 500,
+      "id_v": 497,
+      "logo_l": "https://media.api-sports.io/football/teams/500.png",
+      "logo_v": "https://media.api-sports.io/football/teams/497.png",
+      "fecha": "2026-12-04T20:45",
+      "liga": "Serie A"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.42,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-04T19:48",
+    "alineacion_ok": true,
+    "caducada": "no titular: Matias Soule"
+  },
+  {
+    "id": "2026-12-04-estrella-1552844",
+    "fecha": "2026-12-04T20:15",
+    "texto": "Hoy hay partidazo: Toulouse 🆚 Paris Saint Germain 🇫🇷⭐\n🎲 De las locas: stake bajito 🤏\n\nVamos con la combi del partido estrella (20:45) 🔥\n\n🍀 Casper Tengstedt: 2+ tiros\n🍀 Christ Tape comete 1+ faltas\n🍀 Warren Zaire Emery: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @4,20 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552844|Home Player Shots|Casper Tengstedt - 2",
+      "1552844|Player Fouls Committed|Christ Tape - 1",
+      "1552844|Away Player Shots|Warren Zaire Emery - 1",
+      "1552844|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.28,
+      1.25,
+      1.53,
+      1.62
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Toulouse",
+      "visitante": "Paris Saint Germain",
+      "id_l": 96,
+      "id_v": 85,
+      "logo_l": "https://media.api-sports.io/football/teams/96.png",
+      "logo_v": "https://media.api-sports.io/football/teams/85.png",
+      "fecha": "2026-12-04T20:45",
+      "liga": "Ligue 1"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.2,
+    "cuota_calculada": true,
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado"
+    }
   }
 ]
