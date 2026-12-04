@@ -4820,5 +4820,18 @@
     "verde_de": "2026-12-04-pick-seguro-5",
     "enviado": "2026-12-04T23:13",
     "mensaje_id": 747
+  },
+  {
+    "id": "2026-12-04-balance-auto",
+    "fecha": "2026-12-04T23:22",
+    "texto": "📊 RESUMEN DEL VIERNES 🍀\n\n✅ 3 de 6 picks en verde\n\n😤 Se nos escaparon:\n🔸 Más de 1,5 goles en la 2ª parte del Bayern München–SC Paderborn 07 @1,40 · Bayern München 1–0 SC Paderborn 07\n🔸 Combi de 2 (se cayó por: Toulouse marca) · Toulouse 0–2 Paris Saint Germain\n🔸 Ferran Torres: 3+ tiros @1,53 · Toulouse 0–2 Paris Saint Germain (1 de 3 tiros)\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-04-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
