@@ -19990,9 +19990,214 @@
     "tipo": "Questionable",
     "motivo": "Thigh Injury"
    }
+  ],
+  "1570047": [],
+  "1570482": [
+   {
+    "equipo": 533,
+    "jugador": "I. Akhomach",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 533,
+    "jugador": "A. Diatta",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 533,
+    "jugador": "N. Saliba",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 533,
+    "jugador": "J. Foyth",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 533,
+    "jugador": "R. Veiga",
+    "tipo": "Questionable",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 548,
+    "jugador": "A. Barrenetxea",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 548,
+    "jugador": "Y. Herrera",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 548,
+    "jugador": "A. Odriozola",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 548,
+    "jugador": "O. Oskarsson",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   }
+  ],
+  "1575243": [
+   {
+    "equipo": 169,
+    "jugador": "J. Ngankam",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 169,
+    "jugador": "R. Doan",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 169,
+    "jugador": "O. Hojlund",
+    "tipo": "Questionable",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 162,
+    "jugador": "F. Agu",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 162,
+    "jugador": "S. Alvero",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 162,
+    "jugador": "S. Musah",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 162,
+    "jugador": "M. N'Diaye",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 162,
+    "jugador": "J. Njinmah",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 162,
+    "jugador": "J. Stage",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 162,
+    "jugador": "K. Topp",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 162,
+    "jugador": "N. Stark",
+    "tipo": "Questionable",
+    "motivo": "Illness"
+   }
+  ],
+  "1557505": [
+   {
+    "equipo": 65,
+    "jugador": "L. Delap",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 65,
+    "jugador": "N. Dominguez",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 65,
+    "jugador": "J. McAtee",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 65,
+    "jugador": "N. Savona",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 65,
+    "jugador": "N. Milenkovic",
+    "tipo": "Questionable",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 51,
+    "jugador": "E. Ferguson",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "K. Mitoma",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "M. O'Riley",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "M. Yalcouye",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "Z. Yohanna",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "L. Dunk",
+    "tipo": "Questionable",
+    "motivo": "Hip Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "S. Tzimas",
+    "tipo": "Questionable",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 51,
+    "jugador": "M. Wieffer",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury"
+   }
   ]
  },
- "ultima": "2026-12-04T12:02:13.853382+01:00",
+ "ultima": "2026-12-04T12:34:43.167831+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
