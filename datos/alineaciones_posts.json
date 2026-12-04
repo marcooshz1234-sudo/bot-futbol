@@ -1,18 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-21-loca-th-1120-escudos|1575222|Home Player Shots|Patrik Schick - 4|I. Maza",
-  "clave|2026-11-21-loca-th-1140-escudos|1575226|Away Player Shots|Carney Chukwuemeka - 2|S. Guirassy",
-  "clave|2026-11-21-loca-th-1140-escudos|1575226|Away Player Shots|Felix Nmecha - 2|S. Guirassy",
-  "clave|2026-11-21-loca-th-1140-escudos|1575226|Home Player Shots|Tim Kleindienst - 2|H. Bolin",
-  "clave|2026-11-21-loca-th-1140-escudos|1575226|Match Winner|Away|S. Guirassy",
-  "clave|2026-11-21-loca-th-1140-escudos|1575226|Total - Home|Over 0.5|H. Bolin",
-  "clave|2026-11-21-pick-seguro-4|1557476|Total - Home|Over 1.5|S. Tonali",
-  "clave|2026-11-22-escalera|1570456|Total - Home|Over 0.5|M. Satriano",
-  "clave|2026-11-22-estrella-1550198|1550198|Away Player Shots|Carlos Augusto - 1|P. Zieliński",
-  "clave|2026-11-22-ganadores-seriea|1550198|Match Winner|Away|P. Zieliński",
-  "clave|2026-11-22-loca-th-1720-escudos|1550198|Anytime Goal Scorer|Marcus Thuram|P. Zieliński",
-  "clave|2026-11-22-loca-th-1720-escudos|1550198|Away Player Shots|Andy Diouf - 2|P. Zieliński",
-  "clave|2026-11-22-loca-th-1720-escudos|1550198|Match Winner|Away|P. Zieliński",
   "clave|2026-11-22-loca-th-1720-escudos|1550198|Total - Away|Over 1.5|P. Zieliński",
   "clave|2026-11-22-loca-th-1740-escudos|1570456|Total - Home|Over 0.5|M. Satriano",
   "clave|2026-11-22-loca-th-1820-lista-gana|1550198|Match Winner|Away|P. Zieliński",
@@ -486,6 +473,19 @@
   "clave|2026-12-03-pick-seguro-5|1638134|Away Player Shots|Darryl Bakola - 1|A. Laurienté",
   "clave|2026-12-03-pick-seguro-5|1638134|Away Player Shots|Darryl Bakola - 1|N. Matić",
   "clave|2026-12-03-pick-seguro|1651676|Match Winner|Away|E. Ünal",
+  "clave|2026-12-04-ganadores-resto|1575239|Match Winner|Home|J. Kimmich",
+  "clave|2026-12-04-loca-th-0030-x100|1575239|Away Player Shots|Santiago Castaneda - 1|R. Obermair",
+  "clave|2026-12-04-loca-th-0200-reto|1575239|Total - Away|Over 1.5|R. Obermair",
+  "clave|2026-12-04-loca-th-0400-x500|1575239|Total - Away|Over 1.5|R. Obermair",
+  "clave|2026-12-04-loca-th-0600-x100|1575239|To Win Either Half|Away|R. Obermair",
+  "clave|2026-12-04-loca-th-noche-2100-x100|1575239|Away Player Shots|Laurin Curda - 1|R. Obermair",
+  "clave|2026-12-04-loca-th-noche-2100-x100|1575239|Total - Away|Over 0.5|R. Obermair",
+  "clave|2026-12-04-loca-th-noche-2200-x50|1575239|Away Player Shots|Laurin Curda - 1|R. Obermair",
+  "clave|2026-12-04-loca-th-noche-2200-x50|1575239|Total - Away|Over 0.5|R. Obermair",
+  "clave|2026-12-04-loca-th-noche-2300-x100|1575239|Away Player Shots|Santiago Castaneda - 1|R. Obermair",
+  "clave|2026-12-04-loca-th-noche-2300-x100|1575239|Total - Away|Over 0.5|R. Obermair",
+  "clave|2026-12-04-loca-th-noche-2330-x50|1575239|Away Player Shots|Laurin Curda - 1|R. Obermair",
+  "clave|2026-12-04-pick-seguro-3|1575239|Away Player Shots Total|Over 8.5|R. Obermair",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -3235,19 +3235,154 @@
    }
   },
   "1575239": {
-   "hora": "2026-12-04T19:53:44.928810+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-04T20:04:20.537300+01:00",
+   "xi": [
+    "S. Ulreich",
+    "S. Boey",
+    "J. Tah",
+    "Kim Min-Jae",
+    "J. Stanišić",
+    "A. Pavlović",
+    "T. Bischof",
+    "M. Olise",
+    "L. Karl",
+    "N. Brown",
+    "N. Codjo-Evora",
+    "N. Noll",
+    "T. Scheller",
+    "F. Götze",
+    "M. Hansen",
+    "L. Curda",
+    "S. Castañeda",
+    "T. Baack",
+    "C. Lippmann",
+    "Ruben Müller",
+    "S. Marino",
+    "D. Zeitler"
+   ],
+   "banquillo": [
+    "Bara Ndiaye",
+    "D. Podar-Stiube",
+    "H. Ito",
+    "L. Díaz",
+    "David Daiber",
+    "M. Cardozo",
+    "T. Binder",
+    "Jannis Bärtl",
+    "B. Assomo",
+    "L. Ulrich",
+    "O. Batista Meier",
+    "M. Hoffmeier",
+    "N. Mohr",
+    "R. Philippe",
+    "M. Pieringer",
+    "M. Schubert",
+    "Jonah Benedict Sticker",
+    "S. Tigges"
+   ],
+   "equipos": {
+    "157": [
+     {
+      "n": "S. Ulreich",
+      "pos": "G"
+     },
+     {
+      "n": "S. Boey",
+      "pos": "D"
+     },
+     {
+      "n": "J. Tah",
+      "pos": "D"
+     },
+     {
+      "n": "Kim Min-Jae",
+      "pos": "D"
+     },
+     {
+      "n": "J. Stanišić",
+      "pos": "D"
+     },
+     {
+      "n": "A. Pavlović",
+      "pos": "M"
+     },
+     {
+      "n": "T. Bischof",
+      "pos": "M"
+     },
+     {
+      "n": "M. Olise",
+      "pos": "M"
+     },
+     {
+      "n": "L. Karl",
+      "pos": "M"
+     },
+     {
+      "n": "N. Brown",
+      "pos": "M"
+     },
+     {
+      "n": "N. Codjo-Evora",
+      "pos": "F"
+     }
+    ],
+    "185": [
+     {
+      "n": "N. Noll",
+      "pos": "G"
+     },
+     {
+      "n": "T. Scheller",
+      "pos": "D"
+     },
+     {
+      "n": "F. Götze",
+      "pos": "D"
+     },
+     {
+      "n": "M. Hansen",
+      "pos": "D"
+     },
+     {
+      "n": "L. Curda",
+      "pos": "M"
+     },
+     {
+      "n": "S. Castañeda",
+      "pos": "M"
+     },
+     {
+      "n": "T. Baack",
+      "pos": "M"
+     },
+     {
+      "n": "C. Lippmann",
+      "pos": "M"
+     },
+     {
+      "n": "Ruben Müller",
+      "pos": "M"
+     },
+     {
+      "n": "S. Marino",
+      "pos": "M"
+     },
+     {
+      "n": "D. Zeitler",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1552844": {
-   "hora": "2026-12-04T19:53:44.928810+01:00",
+   "hora": "2026-12-04T20:04:20.537300+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1550218": {
-   "hora": "2026-12-04T19:53:44.928810+01:00",
+   "hora": "2026-12-04T20:04:20.537300+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
@@ -3265,7 +3400,7 @@
    "equipos": {}
   },
   "1575562": {
-   "hora": "2026-12-04T19:53:44.928810+01:00",
+   "hora": "2026-12-04T20:04:20.537300+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
