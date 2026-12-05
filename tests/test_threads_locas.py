@@ -12,8 +12,8 @@ class ThreadsLocas(unittest.TestCase):
         from bot import MADRID
         h = T.huecos("2026-11-16", datetime(2026, 11, 16, 0, 0, tzinfo=MADRID))
         horas = [x.strftime("%H:%M") for x in h]
-        self.assertIn("03:00", horas)
-        self.assertNotIn("03:30", horas)        # de madrugada, cada hora
+        self.assertNotIn("03:00", horas)        # 05/12: de madrugada, nada (el cupo de 15, para la tarde)
+        self.assertNotIn("03:30", horas)
         self.assertNotIn("12:30", horas)        # 04/12: de día, cada hora (antes media hora)
         self.assertIn("12:00", horas)
         self.assertEqual(horas[-1], "00:00")    # hasta la 01:00 (04/12: cada hora)

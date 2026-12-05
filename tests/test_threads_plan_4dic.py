@@ -36,3 +36,14 @@ class ResumenDiaBueno(unittest.TestCase):
         self.assertTrue(RD.dia_bueno("HOY: 5 de 7 EN VERDE"))
         self.assertFalse(RD.dia_bueno("HOY: 2 de 6 EN VERDE"))
         self.assertFalse(RD.dia_bueno("HOY: 2 de 3 EN VERDE"))
+
+
+class CupoDeTarde(unittest.TestCase):
+    """05/12: a las 13:00 ya había 16 posts (9 de madrugada) y la tarde se quedaba sin cupo."""
+    def test_sin_locuras_de_madrugada_y_cupo_desde_las_8(self):
+        from datetime import datetime
+        from bot import MADRID
+        horas = [h.strftime("%H:%M") for h in T.huecos("2026-12-05", datetime(2026, 12, 5, 0, 0, tzinfo=MADRID))]
+        self.assertFalse(any("01:00" <= h < "09:00" for h in horas))
+        src = (Path(__file__).resolve().parent.parent / "redes.py").read_text(encoding="utf-8")
+        self.assertIn('x["fecha"][11:16] >= "08:00"', src)

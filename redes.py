@@ -613,7 +613,8 @@ def main(objetivo=None):
         ESTADO_AUTO.write_text(json.dumps(est_auto, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     hoy = ahora.strftime("%Y-%m-%d")
-    threads_hoy = sum(1 for x in cola_total if x["fecha"][:10] == hoy
+    # 05/12: el tope de 15 cuenta desde las 08:00 (los GANADORES de madrugada no se comen el cupo de la tarde)
+    threads_hoy = sum(1 for x in cola_total if x["fecha"][:10] == hoy and x["fecha"][11:16] >= "08:00"
                       and (x.get("redes") or {}).get("threads") not in (None, "ya-publicado"))
     cambios = 0
     for p in sorted(cola_total, key=lambda x: x["fecha"]):

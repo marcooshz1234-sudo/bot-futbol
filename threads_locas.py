@@ -185,9 +185,11 @@ def huecos(dia, desde, lleno=False):
     fin = t + timedelta(days=1, hours=DIA_FIN)
     out = []
     while t < fin:
-        if t >= desde:
-            out.append(t)
         noche = DIA_FIN <= t.hour < DIA_INI
+        # 05/12: con el tope de 15 al día, las locuras de madrugada (03:00-08:00) se comían el cupo y por la tarde,
+        # que es cuando se ve, ya no quedaba sitio. De madrugada solo los GANADORES (00:00-02:00, los más vistos)
+        if t >= desde and not noche:
+            out.append(t)
         t += timedelta(minutes=HUECO_NOCHE if noche else HUECO_DIA_LLENO if lleno else HUECO_DIA)
     return out
 
