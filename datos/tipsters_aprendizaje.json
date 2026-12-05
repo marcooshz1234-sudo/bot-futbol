@@ -106,6 +106,15 @@
    "resueltos_con_cuota": 10,
    "prob_cuota": 4.813
   },
+  "STAKE REAL | JB APUESTAS": {
+   "n": 9,
+   "verdes": 3,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 2.33,
+   "resueltos_con_cuota": 3,
+   "prob_cuota": 1.69
+  },
   "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️": {
    "n": 9,
    "verdes": 4,
@@ -123,15 +132,6 @@
    "unidades": -0.16,
    "resueltos_con_cuota": 7,
    "prob_cuota": 5.161
-  },
-  "STAKE REAL | JB APUESTAS": {
-   "n": 8,
-   "verdes": 3,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 2.33,
-   "resueltos_con_cuota": 3,
-   "prob_cuota": 1.69
   },
   "AllSportsPicks ⚽🏀🎾": {
    "n": 8,
@@ -247,7 +247,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 48,
+   "n": 49,
    "verdes": 30,
    "rojos": 12,
    "nulos": 0,
@@ -1222,6 +1222,15 @@
    "resueltos_con_cuota": 4,
    "prob_cuota": 2.772
   },
+  "Barcelona": {
+   "n": 7,
+   "verdes": 3,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 1.7,
+   "resueltos_con_cuota": 3,
+   "prob_cuota": 1.926
+  },
   "Bayern München": {
    "n": 6,
    "verdes": 2,
@@ -1230,15 +1239,6 @@
    "unidades": -0.7,
    "resueltos_con_cuota": 4,
    "prob_cuota": 2.11
-  },
-  "Barcelona": {
-   "n": 6,
-   "verdes": 3,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 1.7,
-   "resueltos_con_cuota": 3,
-   "prob_cuota": 1.926
   },
   "Real Betis": {
    "n": 4,
@@ -1797,7 +1797,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 167,
+   "n": 168,
    "verdes": 80,
    "rojos": 32,
    "nulos": 0,
@@ -1898,7 +1898,7 @@
    "prob_cuota": 4.74
   },
   "1,80-2,20": {
-   "n": 41,
+   "n": 42,
    "verdes": 18,
    "rojos": 11,
    "nulos": 0,
@@ -1934,7 +1934,7 @@
    "prob_cuota": 28.296
   },
   "La Liga": {
-   "n": 34,
+   "n": 35,
    "verdes": 8,
    "rojos": 5,
    "nulos": 0,
@@ -2078,7 +2078,7 @@
    "prob_cuota": 33.321
   },
   "local": {
-   "n": 76,
+   "n": 77,
    "verdes": 43,
    "rojos": 23,
    "nulos": 0,
@@ -2098,7 +2098,7 @@
  },
  "por_que": {
   "—": {
-   "n": 219,
+   "n": 220,
    "verdes": 70,
    "rojos": 45,
    "nulos": 0,
@@ -2172,7 +2172,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 286,
+   "n": 287,
    "verdes": 110,
    "rojos": 54,
    "nulos": 0,

@@ -7902,5 +7902,25 @@
    "cuota_bet365": 13.0,
    "prob_cuota": 0.2
   }
+ },
+ {
+  "tipster": "STAKE REAL | JB APUESTAS",
+  "fuente": "-1001938149766/13332",
+  "dia": "2026-12-05",
+  "local": "Barcelona",
+  "visitante": "Celta Vigo",
+  "partido_id": 1570476,
+  "texto": "Gana el Barcelona",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 2.05,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.17,
+   "prob_cuota": 0.488
+  }
  }
 ]
