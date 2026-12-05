@@ -102,16 +102,17 @@
   "prensa-1570478-0d0b9468": "2026-12-05T04:35",
   "prensa-1570474-9dc5176b": "2026-12-05T04:35",
   "prensa-1557504-410e2e87": "2026-12-05T04:35",
-  "prensa-1557506-a8e604f3": "2026-12-05T04:35"
+  "prensa-1557506-a8e604f3": "2026-12-05T04:35",
+  "prensa-1570476-ea9fe7ad": "2026-12-05T08:53"
  },
  "abiertos": [
   {
-   "clave": "repe-2026-12-05-1570479|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)"
-  },
-  {
    "clave": "repe-2026-12-05-1557500|Away Player Shots|Virgil van Dijk - 1",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, loca-th-1000-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-05-1570479|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)"
   },
   {
    "clave": "repe-2026-12-05-1575240|Both Teams Score|Yes",
@@ -142,10 +143,6 @@
    "t": "📰 Monza–Como: «Gasperini reporta molestia en el talón de Malen, a un gol del récord de Van Basten» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-resto"
   },
   {
-   "clave": "prensa-1557498-18e1ba5e",
-   "t": "📰 Bournemouth–Hull City: «Marco Rose: Alex Scott estará listo para el Hull City; Junior Kroupi aún no está al 100%» (AllFootball) · tenemos 1 post(s) de este partido: escalera"
-  },
-  {
    "clave": "prensa-1563308-cdcd33d4",
    "t": "📰 Stoke City–QPR: «Stoke City-QPR, sábado: Stoke y QPR llegan con tres bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500"
   },
@@ -154,12 +151,12 @@
    "t": "📰 Nacional–Benfica: «Dos promesas del fútbol santiagueño jugarán un torneo nacional con Vélez» (385 Noticias) · tenemos 1 post(s) de este partido: combi-500"
   },
   {
-   "clave": "prensa-1570479-AleixGarcía",
-   "t": "📰 Racing Santander–Deportivo La Coruna: «Pablo García, baja para lo que queda de año» (Mundo Deportivo) · tenemos 1 post(s) de este partido: pick-seguro-3"
-  },
-  {
    "clave": "prensa-1557497-1c758ed4",
    "t": "📰 Aston Villa–Crystal Palace: «Frank confirma a Wharton para el Crystal Palace-Aston Villa; Mitchell y Tomiyasu, en duda» (懂球帝) · tenemos 1 post(s) de este partido: loca-th-1300-escudos"
+  },
+  {
+   "clave": "prensa-1570476-ea9fe7ad",
+   "t": "📰 Barcelona–Celta Vigo: «Barcelona-Celta: previa, bajas y claves de la jornada 15.» (MUNDIARIO) · tenemos 2 post(s) de este partido: pick-seguro-4, loca-th-1900-reto"
   },
   {
    "clave": "prensa-1552838-HKane",
@@ -178,8 +175,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T08:43",
+ "revisado": "2026-12-05T08:53",
  "historial": [
+  {
+   "hora": "2026-12-05T08:53",
+   "t": "📰 Barcelona–Celta Vigo: «Barcelona-Celta: previa, bajas y claves de la jornada 15.» (MUNDIARIO) · tenemos 2 post(s) de este partido: pick-seguro-4, loca-th-1900-reto",
+   "k": "prensa-1570476-ea9fe7ad"
+  },
   {
    "hora": "2026-12-05T04:35",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)",
@@ -474,11 +476,6 @@
    "hora": "2026-12-04T00:26",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)",
    "k": "claves-2026-12-01"
-  },
-  {
-   "hora": "2026-12-04T00:05",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (pick-seguro-6, loca-th-noche-2300-x100, loca-th-0030-x100)",
-   "k": "repe-2026-12-04-1575239|Away Player Shots|Santiago Castaneda - 1"
   }
  ]
 }
