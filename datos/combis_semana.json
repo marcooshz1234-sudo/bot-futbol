@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-05",
- "generado": "2026-12-05T02:38+01:00",
+ "generado": "2026-12-05T03:09+01:00",
  "rango": [
   "2026-12-05",
   "2026-12-08"
@@ -1899,16 +1899,6 @@
    "logo": "https://media.api-sports.io/football/teams/111.png",
    "patas": [
     {
-     "sel": "1552837|Total - Away|Over 0.5",
-     "texto": "Le Havre marca",
-     "cuota": 1.62,
-     "p": 0.824,
-     "dato": "marca 1,4 por partido y el rival encaja 2,4",
-     "nota": 0.9682800130030845,
-     "partido": "Lens–Le Havre",
-     "hora": "2026-12-05T20:45"
-    },
-    {
      "sel": "1552837|Away Player Shots Total|Over 9.5",
      "texto": "Le Havre: más de 9,5 remates",
      "cuota": 1.8,
@@ -1932,7 +1922,7 @@
      "hora": "2026-12-05T20:45"
     }
    ],
-   "cuota": 4.2
+   "cuota": 2.59
   },
   {
    "equipo": "Stade Brestois 29",
@@ -2240,21 +2230,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/1346.png"
     },
     {
-     "sel": "1557498|Away Player Shots|Mohamed Belloumi - 2",
-     "texto": "Mohamed Belloumi: 2+ remates",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,40 por 90' (2-1-2-2-4-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "Hull City",
-     "lado": "V",
-     "partido": "Bournemouth–Hull City",
-     "hora": "2026-12-05T16:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/35.png",
-     "logo_v": "https://media.api-sports.io/football/teams/64.png"
-    },
-    {
      "sel": "1552838|Total - Away|Over 0.5",
      "texto": "Auxerre marca",
      "cuota": 1.73,
@@ -2298,6 +2273,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
+     "sel": "1575243|Player Fouls Committed|Marco Friedl - 1",
+     "texto": "Marco Friedl: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,83 por 90' (2-1-2-3-2-1)",
+     "nota": 1.0015999999999998,
+     "equipo": "Werder Bremen",
+     "lado": "V",
+     "partido": "Eintracht Frankfurt–Werder Bremen",
+     "hora": "2026-12-05T18:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/169.png",
+     "logo_v": "https://media.api-sports.io/football/teams/162.png"
+    },
+    {
      "sel": "1552843|Home Player Shots|Dario Essugo - 1",
      "texto": "Dario Essugo: 1+ remate",
      "cuota": 1.44,
@@ -2313,12 +2303,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/97.png"
     },
     {
-     "sel": "1552837|Total - Away|Over 0.5",
-     "texto": "Le Havre marca",
-     "cuota": 1.62,
-     "p": 0.824,
-     "dato": "marca 1,4 por partido y el rival encaja 2,4",
-     "nota": 0.9682800130030845,
+     "sel": "1552837|Away Player Shots|Amir Richardson - 1",
+     "texto": "Amir Richardson: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,37 por 90' (1-1-2-2-2-0)",
+     "nota": 0.864,
+     "equipo": "Le Havre",
+     "lado": "V",
      "partido": "Lens–Le Havre",
      "hora": "2026-12-05T20:45",
      "liga": "Ligue 1",
@@ -2354,8 +2346,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 495.32,
-   "prob": 0.116
+   "cuota": 422.67,
+   "prob": 0.124
   },
   {
    "patas": [
@@ -2807,6 +2799,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/40.png"
     },
     {
+     "sel": "1570479|Player Fouls Committed|Iker Luque - 2",
+     "texto": "Iker Luque: comete 2+ faltas",
+     "cuota": 1.44,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 2,06 por 90' (2-1-2-3-2)",
+     "nota": 0.8025714285714286,
+     "equipo": "Racing Santander",
+     "lado": "L",
+     "partido": "Racing Santander–Deportivo La Coruna",
+     "hora": "2026-12-05T14:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/4665.png",
+     "logo_v": "https://media.api-sports.io/football/teams/544.png"
+    },
+    {
      "sel": "1550224|Total - Home|Over 0.5",
      "texto": "Monza marca",
      "cuota": 1.53,
@@ -2850,12 +2857,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/164.png"
     },
     {
-     "sel": "1557498|Away Corners Over/Under|Over 2.5",
-     "texto": "Hull City: más de 2,5 córners",
-     "cuota": 1.57,
-     "p": 0.796,
-     "dato": "Hull City saca 5,0 córners y el rival concede 3,5",
-     "nota": 0.9073757034344814,
+     "sel": "1557498|Away Player Shots|Mohamed Belloumi - 2",
+     "texto": "Mohamed Belloumi: 2+ remates",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 2,40 por 90' (2-1-2-2-4-2)",
+     "nota": 0.9000000000000001,
+     "equipo": "Hull City",
+     "lado": "V",
      "partido": "Bournemouth–Hull City",
      "hora": "2026-12-05T16:00",
      "liga": "Premier League",
@@ -2906,21 +2915,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
-     "sel": "1575243|Player Fouls Committed|Marco Friedl - 1",
-     "texto": "Marco Friedl: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,83 por 90' (2-1-2-3-2-1)",
-     "nota": 1.0015999999999998,
-     "equipo": "Werder Bremen",
-     "lado": "V",
-     "partido": "Eintracht Frankfurt–Werder Bremen",
-     "hora": "2026-12-05T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/169.png",
-     "logo_v": "https://media.api-sports.io/football/teams/162.png"
-    },
-    {
      "sel": "1570482|Player Fouls Committed|Renato Veiga - 1",
      "texto": "Renato Veiga: comete 1+ falta",
      "cuota": 1.44,
@@ -2936,6 +2930,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/548.png"
     },
     {
+     "sel": "1552837|Away Player Shots Total|Over 9.5",
+     "texto": "Le Havre: más de 9,5 remates",
+     "cuota": 1.8,
+     "p": 0.8,
+     "dato": "ha superado la línea en 7 de sus últimos 8 (18-17-15-21-14-21-7-10)",
+     "nota": 0.96,
+     "lado": "V",
+     "partido": "Lens–Le Havre",
+     "hora": "2026-12-05T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/116.png",
+     "logo_v": "https://media.api-sports.io/football/teams/111.png"
+    },
+    {
      "sel": "1552843|Away Player Shots|Noah Cadiou - 1",
      "texto": "Noah Cadiou: 1+ remate",
      "cuota": 1.44,
@@ -2949,20 +2957,6 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/95.png",
      "logo_v": "https://media.api-sports.io/football/teams/97.png"
-    },
-    {
-     "sel": "1552837|Away Player Shots Total|Over 9.5",
-     "texto": "Le Havre: más de 9,5 remates",
-     "cuota": 1.8,
-     "p": 0.8,
-     "dato": "ha superado la línea en 7 de sus últimos 8 (18-17-15-21-14-21-7-10)",
-     "nota": 0.96,
-     "lado": "V",
-     "partido": "Lens–Le Havre",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/116.png",
-     "logo_v": "https://media.api-sports.io/football/teams/111.png"
     },
     {
      "sel": "1570476|Away Player Shots Total|Over 6.5",
@@ -2994,8 +2988,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 455.72,
-   "prob": 0.073
+   "cuota": 435.4,
+   "prob": 0.064
   },
   {
    "clave": "todo-2026-12-05-3",
@@ -3017,21 +3011,6 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/49.png",
      "logo_v": "https://media.api-sports.io/football/teams/40.png"
-    },
-    {
-     "sel": "1570479|Player Fouls Committed|Iker Luque - 2",
-     "texto": "Iker Luque: comete 2+ faltas",
-     "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,06 por 90' (2-1-2-3-2)",
-     "nota": 0.8025714285714286,
-     "equipo": "Racing Santander",
-     "lado": "L",
-     "partido": "Racing Santander–Deportivo La Coruna",
-     "hora": "2026-12-05T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/4665.png",
-     "logo_v": "https://media.api-sports.io/football/teams/544.png"
     },
     {
      "sel": "1550224|Player Fouls Committed|Jacobo Ramon - 1",
@@ -3079,14 +3058,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/163.png"
     },
     {
-     "sel": "1557498|Player Fouls Committed|Matt Crooks - 2",
-     "texto": "Matt Crooks: comete 2+ faltas",
+     "sel": "1557498|Away Corners Over/Under|Over 2.5",
+     "texto": "Hull City: más de 2,5 córners",
      "cuota": 1.57,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 3,08 por 90' (2-3-2-3)",
-     "nota": 1.0568000000000002,
-     "equipo": "Hull City",
-     "lado": "V",
+     "p": 0.796,
+     "dato": "Hull City saca 5,0 córners y el rival concede 3,5",
+     "nota": 0.9073757034344814,
      "partido": "Bournemouth–Hull City",
      "hora": "2026-12-05T16:00",
      "liga": "Premier League",
@@ -3152,6 +3129,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
+     "sel": "1575243|Player Fouls Committed|Keita Kosugi - 1",
+     "texto": "Keita Kosugi: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 1,60 por 90' (0-2-2-3-1)",
+     "nota": 0.7792857142857144,
+     "equipo": "Eintracht Frankfurt",
+     "lado": "L",
+     "partido": "Eintracht Frankfurt–Werder Bremen",
+     "hora": "2026-12-05T18:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/169.png",
+     "logo_v": "https://media.api-sports.io/football/teams/162.png"
+    },
+    {
      "sel": "1552837|Away Player Shots|Amir Richardson - 1",
      "texto": "Amir Richardson: 1+ remate",
      "cuota": 1.44,
@@ -3210,8 +3202,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 551.33,
-   "prob": 0.049
+   "cuota": 536.02,
+   "prob": 0.044
   },
   {
    "clave": "todo-2026-12-06",
