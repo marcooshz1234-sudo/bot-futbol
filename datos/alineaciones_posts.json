@@ -2814,13 +2814,154 @@
    }
   },
   "1570479": {
-   "hora": "2026-12-05T13:29:30.377930+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-05T13:38:58.919669+01:00",
+   "xi": [
+    "Julen Agirrezabala",
+    "Pablo Ramón",
+    "Pedro Felipe",
+    "J. Belocian",
+    "Jorge Salinas",
+    "M. Prati",
+    "Iván Martín",
+    "Iker Luque",
+    "Sergio Canales",
+    "Iñigo Vicente",
+    "M. Zabiri",
+    "Leo Román",
+    "David Mella",
+    "Adrià Alti",
+    "Miguel Loureiro",
+    "J. Giménez",
+    "G. Quagliata",
+    "Mario Soriano",
+    "Marc Casadó",
+    "L. Amatucci",
+    "B. Nsongo",
+    "P. Aubameyang"
+   ],
+   "banquillo": [
+    "S. Eriksson",
+    "J. Castellanos",
+    "Facundo González",
+    "G. Guliashvili",
+    "Manu Hernando",
+    "Aarón Martín",
+    "H. Perez",
+    "André Almeida",
+    "Íñigo Sainz-Maza",
+    "A. Vallecillo",
+    "Asier Villalibre",
+    "Juan Carlos Arana",
+    "Luismi Cruz",
+    "Z. Eddahchouri",
+    "Angeliño",
+    "Álvaro Fernández",
+    "Peke",
+    "Jonathan Asp Jensen",
+    "Ximo Navarro",
+    "L. Noubi",
+    "Riki Rodríguez",
+    "Adama Traoré",
+    "Diego Villares",
+    "Arnau Comas"
+   ],
+   "equipos": {
+    "4665": [
+     {
+      "n": "Julen Agirrezabala",
+      "pos": "G"
+     },
+     {
+      "n": "Pablo Ramón",
+      "pos": "D"
+     },
+     {
+      "n": "Pedro Felipe",
+      "pos": "D"
+     },
+     {
+      "n": "J. Belocian",
+      "pos": "D"
+     },
+     {
+      "n": "Jorge Salinas",
+      "pos": "D"
+     },
+     {
+      "n": "M. Prati",
+      "pos": "M"
+     },
+     {
+      "n": "Iván Martín",
+      "pos": "M"
+     },
+     {
+      "n": "Iker Luque",
+      "pos": "M"
+     },
+     {
+      "n": "Sergio Canales",
+      "pos": "M"
+     },
+     {
+      "n": "Iñigo Vicente",
+      "pos": "M"
+     },
+     {
+      "n": "M. Zabiri",
+      "pos": "F"
+     }
+    ],
+    "544": [
+     {
+      "n": "Leo Román",
+      "pos": "G"
+     },
+     {
+      "n": "David Mella",
+      "pos": "D"
+     },
+     {
+      "n": "Adrià Alti",
+      "pos": "D"
+     },
+     {
+      "n": "Miguel Loureiro",
+      "pos": "D"
+     },
+     {
+      "n": "J. Giménez",
+      "pos": "D"
+     },
+     {
+      "n": "G. Quagliata",
+      "pos": "D"
+     },
+     {
+      "n": "Mario Soriano",
+      "pos": "M"
+     },
+     {
+      "n": "Marc Casadó",
+      "pos": "M"
+     },
+     {
+      "n": "L. Amatucci",
+      "pos": "M"
+     },
+     {
+      "n": "B. Nsongo",
+      "pos": "F"
+     },
+     {
+      "n": "P. Aubameyang",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1550224": {
-   "hora": "2026-12-05T13:29:30.377930+01:00",
+   "hora": "2026-12-05T13:38:58.919669+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
