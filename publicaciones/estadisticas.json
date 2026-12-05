@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05 22:54",
+ "actualizado": "2026-12-05 23:04",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4461,
-   "hoy": 3,
+   "seguidores": 4462,
+   "hoy": 4,
    "serie": [
     4353,
     4430,
@@ -24,7 +24,7 @@
     4448,
     4450,
     4458,
-    4461
+    4462
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5092,
- "total_hoy": 1,
+ "total": 5093,
+ "total_hoy": 2,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "23:00",
-  "dia": "2026-12-05",
-  "titulo": "4 picks para mañana"
+  "hora": "00:00",
+  "dia": "2026-12-06",
+  "titulo": "Laliga - ganadores"
  },
  "ayer": {
   "aciertos": 3,
@@ -330,24 +330,24 @@
   },
   "2026-12-05": {
    "instagram": 59,
-   "threads": 4461,
+   "threads": 4462,
    "facebook": 1,
    "telegram": 571
   }
  },
  "tipos_instagram": {
+  "Combi loca (reel)": {
+   "posts": 6,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
-   "posts": 44,
+   "posts": 43,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
    "posts": 7,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Combi loca (reel)": {
-   "posts": 5,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
