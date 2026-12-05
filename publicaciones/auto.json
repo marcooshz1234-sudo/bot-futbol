@@ -22932,11 +22932,11 @@
       2.0,
       2.38,
       2.2,
-      2.75,
-      2.25,
+      2.88,
+      2.2,
       2.0,
       2.25,
-      2.2
+      2.38
     ],
     "solo_en": [
       "threads"
@@ -22947,7 +22947,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-05T17:30"
   },
   {
     "id": "2026-12-05-loca-th-2000-tiros",
