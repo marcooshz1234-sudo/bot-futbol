@@ -22525,8 +22525,8 @@
       "1550224|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.53,
       1.4,
+      1.36,
       1.42,
       1.53
     ],
@@ -22547,7 +22547,8 @@
     "cuota_bet365": 6.19,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-05T06:31"
   },
   {
     "id": "2026-12-05-ganadores-resto",
