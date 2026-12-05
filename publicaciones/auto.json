@@ -22854,7 +22854,7 @@
     "cuotas": [
       1.53,
       1.67,
-      1.62,
+      1.67,
       1.62
     ],
     "solo_redes": true,
@@ -22874,7 +22874,8 @@
     "cuota_bet365": 6.12,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-05T12:34"
   },
   {
     "id": "2026-12-05-combi-partido-1575244",

@@ -4577,14 +4577,14 @@
   },
   "2026-12-05": {
     "dia": "2026-12-05",
-    "total": 13,
+    "total": 14,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 13,
+      "pendiente": 14,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 13
+      "sin_resolver": 14
     },
     "combis": [
       {
@@ -4664,6 +4664,12 @@
         "titulo": "🪜 Reto escalera · Día 1/7",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-05-pick-seguro-3",
+        "titulo": "Más de 1,5 goles en la 2ª parte del Racing Santander–Deportivo La Coruna",
+        "estado": "pendiente",
+        "cuota": 1.73
       }
     ],
     "picks": {
@@ -4671,6 +4677,6 @@
       "rojo": 0,
       "total": 52
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 LIGUE 1 - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x26,23 🤑 · 26,23 · pendiente\n⏳ ⏳ TODO A LAS 15:30 ⏳ · 9,65 · pendiente\n⏳ 🧨 COMBI x17,06 🧨 · 17,06 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 10,09 · pendiente\n⏳ 💰🚀 LA LOCURA DE x92,30 💰🚀 · 92,30 · pendiente\n⏳ ⚡ COMBI MONZA – COMO ⚡ · 6,19 · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💥 COMBI CHELSEA – LIVERPOOL 💥 · 13,15 · pendiente\n⏳ Anton Kade (FC Augsburg): 3+ tiros · 1,50 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 13 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 LIGUE 1 - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x26,23 🤑 · 26,23 · pendiente\n⏳ ⏳ TODO A LAS 15:30 ⏳ · 9,65 · pendiente\n⏳ 🧨 COMBI x17,06 🧨 · 17,06 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 10,09 · pendiente\n⏳ 💰🚀 LA LOCURA DE x92,30 💰🚀 · 92,30 · pendiente\n⏳ ⚡ COMBI MONZA – COMO ⚡ · 6,19 · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💥 COMBI CHELSEA – LIVERPOOL 💥 · 13,15 · pendiente\n⏳ Anton Kade (FC Augsburg): 3+ tiros · 1,50 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Más de 1,5 goles en la 2ª parte del Racing Santander–Deportivo La Coruna · 1,73 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 14 sin resolver"
   }
 }
