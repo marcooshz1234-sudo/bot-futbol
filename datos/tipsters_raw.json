@@ -11874,13 +11874,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16662",
-   "fecha": "2026-11-26T20:45",
-   "texto": "✅🇪🇸✅🇪🇸✅🇪🇸✅🇪🇸✅🇪🇸✅",
-   "foto": false,
-   "visto": "2026-11-26T20:47"
-  },
-  {
    "id": "-1001393609245/16661",
    "fecha": "2026-11-26T20:45",
    "texto": "",
@@ -13358,6 +13351,14 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-05T20:46"
+  },
+  {
+   "id": "-1001393609245/16868",
+   "fecha": "2026-12-05T22:15",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-05T22:19",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16868.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -25455,39 +25456,17 @@
    "foto": true,
    "visto": "2026-12-05T20:33",
    "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5511.jpg"
+  },
+  {
+   "id": "-1002192352571/5513",
+   "fecha": "2026-12-05T22:16",
+   "texto": "Galán viene de recibir 2-1-1-1-0-1-1",
+   "foto": true,
+   "visto": "2026-12-05T22:19",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5513.jpg"
   }
  ],
  "Messi apuestas": [
-  {
-   "id": "-1004443249454/2313",
-   "fecha": "2026-12-03T03:31",
-   "texto": "Sino fuera por ese hdp",
-   "foto": false,
-   "visto": "2026-12-03T03:33"
-  },
-  {
-   "id": "-1004443249454/2312",
-   "fecha": "2026-12-03T03:31",
-   "texto": "Era todo verde",
-   "foto": false,
-   "visto": "2026-12-03T03:33"
-  },
-  {
-   "id": "-1004443249454/2317",
-   "fecha": "2026-12-03T20:46",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/k28PV",
-   "foto": true,
-   "visto": "2026-12-03T20:54",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2317.jpg"
-  },
-  {
-   "id": "-1004443249454/2316",
-   "fecha": "2026-12-03T20:46",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-03T20:54",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2316.jpg"
-  },
   {
    "id": "-1004443249454/2319",
    "fecha": "2026-12-03T20:48",
@@ -27051,6 +27030,38 @@
    "foto": true,
    "visto": "2026-12-05T22:08",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2514.jpg"
+  },
+  {
+   "id": "-1004443249454/2515",
+   "fecha": "2026-12-05T22:08",
+   "texto": "Eh?",
+   "foto": true,
+   "visto": "2026-12-05T22:19",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2515.jpg"
+  },
+  {
+   "id": "-1004443249454/2516",
+   "fecha": "2026-12-05T22:09",
+   "texto": "11 neres nduaye",
+   "foto": true,
+   "visto": "2026-12-05T22:19",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2516.jpg"
+  },
+  {
+   "id": "-1004443249454/2517",
+   "fecha": "2026-12-05T22:17",
+   "texto": "Toda de tomi es un genio❤️",
+   "foto": true,
+   "visto": "2026-12-05T22:19",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2517.jpg"
+  },
+  {
+   "id": "-1004443249454/2518",
+   "fecha": "2026-12-05T22:18",
+   "texto": "Daleee",
+   "foto": true,
+   "visto": "2026-12-05T22:19",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2518.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
