@@ -5204,5 +5204,17 @@
       "instagram": "ya-publicado",
       "instagram_story": "17875947750642902"
     }
+  },
+  {
+    "id": "2026-12-05-rojo-auto-2026-12-05-pick-seguro-6",
+    "fecha": "2026-12-05T20:40",
+    "texto": "Hoy no ha podido ser ❌\n\n❌ Jon Aramburu comete 2+ faltas (Villarreal – Real Sociedad 3–1)\n\nAquí se marcan también los fallos. Mañana volvemos con todo 💪",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "rojo",
+    "rojo_de": "2026-12-05-pick-seguro-6",
+    "requiere_ok": true,
+    "sin_instagram": true
   }
 ]
