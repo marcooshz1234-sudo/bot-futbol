@@ -113,24 +113,24 @@
    "t": "📉 Chelsea–Liverpool Virgil van Dijk - 1: la cuota ha pasado de 1.80 a 1.44 (-20%) desde que se hizo «💥 COMBI CHELSEA – LIVERPOOL 💥» (10:00). Suele haber una noticia detrás"
   },
   {
-   "clave": "repe-2026-12-05-1557500|Away Player Shots|Virgil van Dijk - 1",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, loca-th-1000-escudos)"
-  },
-  {
    "clave": "repe-2026-12-05-1570479|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)"
+  },
+  {
+   "clave": "repe-2026-12-05-1557500|Away Player Shots|Virgil van Dijk - 1",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, loca-th-1000-escudos)"
   },
   {
    "clave": "repe-2026-12-05-1575240|Both Teams Score|Yes",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0400-hora, loca-th-1100-escudos)"
   },
   {
-   "clave": "repe-2026-12-05-1575244|Away Player Shots|Said El Mala - 3",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0400-hora, combi-partido-1575244)"
-  },
-  {
    "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, pick-seguro, combi-partido-1575244)"
+  },
+  {
+   "clave": "repe-2026-12-05-1575244|Away Player Shots|Said El Mala - 3",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0400-hora, combi-partido-1575244)"
   },
   {
    "clave": "repe-2026-12-05-1557499|Double Chance|Home/Draw",
@@ -149,28 +149,8 @@
    "t": "📰 Monza–Como: «Gasperini reporta molestia en el talón de Malen, a un gol del récord de Van Basten» (懂球帝) · tenemos 3 post(s) de este partido: loca-th-0500-x50, loca-th-0800-escudos, ganadores-resto"
   },
   {
-   "clave": "prensa-1552837-AleixGarcía",
-   "t": "📰 Lens–Le Havre: «José Alberto pasa de rivalidad con el Dépor y lamenta la lesión de Pablo García» (El Desmarque) · tenemos 3 post(s) de este partido: loca-th-0500-x50, combi-tres, pick-seguro-6"
-  },
-  {
-   "clave": "prensa-1552841-AleixGarcía",
-   "t": "📰 Paris FC–Le Mans: «José Alberto pasa de rivalidad con el Dépor y lamenta la lesión de Pablo García» (El Desmarque) · tenemos 2 post(s) de este partido: loca-th-0500-x50, loca-th-0700-x500"
-  },
-  {
-   "clave": "prensa-1575244-AleixGarcía",
-   "t": "📰 FC Augsburg–1. FC Köln: «José Alberto pasa de rivalidad con el Dépor y lamenta la lesión de Pablo García» (El Desmarque) · tenemos 4 post(s) de este partido: loca-th-0600-tapados, loca-th-0700-x500, pick-seguro, combi-partido-1575244"
-  },
-  {
    "clave": "prensa-1557497-1c758ed4",
    "t": "📰 Aston Villa–Crystal Palace: «Frank confirma a Wharton para el Crystal Palace-Aston Villa; Mitchell y Tomiyasu, en duda» (懂球帝) · tenemos 2 post(s) de este partido: loca-th-0700-x500, loca-th-1300-escudos"
-  },
-  {
-   "clave": "prensa-1552840-e5b8a713",
-   "t": "📰 Monaco–Angers: «Jordan Lefort, en duda para la visita del Angers al Monaco» (Tu Futbolero) · tenemos 2 post(s) de este partido: loca-th-0700-x500, loca-th-1900-reto"
-  },
-  {
-   "clave": "prensa-1550225-3a13ebb1",
-   "t": "📰 Napoli–Lecce: «De Bruyne no jugará con Napoli ante Lecce y define si va al banquillo» (懂球帝) · tenemos 2 post(s) de este partido: ganadores-resto, loca-th-1900-reto"
   },
   {
    "clave": "prensa-1557498-18e1ba5e",
@@ -179,10 +159,6 @@
   {
    "clave": "prensa-1563308-cdcd33d4",
    "t": "📰 Stoke City–QPR: «Stoke City-QPR, sábado: Stoke y QPR llegan con tres bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500"
-  },
-  {
-   "clave": "prensa-1575559-9e3fe685",
-   "t": "📰 Nacional–Benfica: «Fichajes Liga Nacional de Honduras: altas, bajas y el futuro de Droopy Gómez en Motagua» (Deportes TVC) · tenemos 1 post(s) de este partido: combi-500"
   },
   {
    "clave": "prensa-1575559-b7fa4466",
@@ -197,26 +173,6 @@
    "t": "📰 Lille–Auxerre: «El Bayern tira de tercer portero con las bajas de Harry Kane, Jamal Musiala y Joshua Kimmich» (Lente Desportiva) · tenemos 2 post(s) de este partido: loca-th-1600-escudos, loca-th-1700-empates"
   },
   {
-   "clave": "prensa-1550222-d98c4eb0",
-   "t": "📰 Juventus–Udinese: «Milik vuelve a una convocatoria de Juventus tras más de 600 días lesionado» (懂球帝) · tenemos 2 post(s) de este partido: picks-manana, ganadores-resto"
-  },
-  {
-   "clave": "prensa-1570478-0d0b9468",
-   "t": "📰 Osasuna–Elche: «Buonanotte se pierde tres partidos del Elche y no volverá hasta 2027» (Actualidad Valencia) · tenemos 1 post(s) de este partido: ganadores-laliga"
-  },
-  {
-   "clave": "prensa-1570474-9dc5176b",
-   "t": "📰 Athletic Club–Real Madrid: «El Real Madrid descarta la salida de Endrick en enero y Mourinho cuenta con el brasileño hasta final de tempor» (KarloBag.eu) · tenemos 3 post(s) de este partido: ganadores-laliga, pick-seguro, pick-seguro-4"
-  },
-  {
-   "clave": "prensa-1557504-410e2e87",
-   "t": "📰 Newcastle–Sunderland: «Sunderland pierde a su capitán Granit y suma hasta nueve bajas para el derbi ante Newcastle» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-premier"
-  },
-  {
-   "clave": "prensa-1557506-a8e604f3",
-   "t": "📰 Tottenham–Arsenal: «De Zerbi duda de la titularidad de Maddison y Mudryk seguirá fuera dos semanas en Tottenham» (懂球帝) · tenemos 2 post(s) de este partido: ganadores-premier, combi-tres"
-  },
-  {
    "clave": "regla-escudos-2026-12-05-combi-partido-1575241",
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Os dejo la combi del Bayer Leverkusen – Borussia M» (14:55)"
   },
@@ -229,7 +185,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T04:35",
+ "revisado": "2026-12-05T04:46",
  "historial": [
   {
    "hora": "2026-12-05T04:35",
