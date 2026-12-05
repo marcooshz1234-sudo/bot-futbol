@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-05",
- "generado": "2026-12-05T20:56+01:00",
+ "generado": "2026-12-05T21:28+01:00",
  "rango": [
   "2026-12-05",
   "2026-12-08"
@@ -835,18 +835,6 @@
    "logo": "https://media.api-sports.io/football/teams/523.png",
    "patas": [
     {
-     "sel": "1550217|Away Player Shots|Enrico Del Prato - 1",
-     "texto": "Enrico Del Prato: 1+ remate",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,50 por 90' (2-1-1-1-4-0)",
-     "nota": 0.934,
-     "equipo": "Parma",
-     "lado": "V",
-     "partido": "AC Milan–Parma",
-     "hora": "2026-12-06T20:45"
-    },
-    {
      "sel": "1550217|Away Corners Over/Under|Over 2.5",
      "texto": "Parma: más de 2,5 córners",
      "cuota": 1.67,
@@ -868,7 +856,7 @@
      "hora": "2026-12-06T20:45"
     }
    ],
-   "cuota": 4.82
+   "cuota": 2.89
   },
   {
    "equipo": "Venezia",
@@ -1762,12 +1750,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
     },
     {
-     "sel": "1550223|Corners 1x2|Home",
-     "texto": "Lazio saca más córners",
-     "cuota": 1.62,
-     "p": 0.758,
-     "dato": "6,3 córners de Lazio contra 3,6 del rival",
-     "nota": 0.8471360239475767,
+     "sel": "1550223|Player Fouls Committed|Eljif Elmas - 1",
+     "texto": "Eljif Elmas: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,70 por 90' (2-5-1-0-1-1)",
+     "nota": 0.864,
+     "equipo": "Atalanta",
+     "lado": "V",
      "partido": "Lazio–Atalanta",
      "hora": "2026-12-06T15:00",
      "liga": "Serie A",
@@ -1888,14 +1878,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
-     "sel": "1550217|Away Player Shots|Enrico Del Prato - 1",
-     "texto": "Enrico Del Prato: 1+ remate",
+     "sel": "1550217|Away Corners Over/Under|Over 2.5",
+     "texto": "Parma: más de 2,5 córners",
      "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,50 por 90' (2-1-1-1-4-0)",
-     "nota": 0.934,
-     "equipo": "Parma",
-     "lado": "V",
+     "p": 0.747,
+     "dato": "Parma saca 3,3 córners y el rival concede 4,5",
+     "nota": 0.8365154366743466,
      "partido": "AC Milan–Parma",
      "hora": "2026-12-06T20:45",
      "liga": "Serie A",
@@ -1918,7 +1906,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 423.0,
+   "cuota": 376.0,
    "prob": 0.026
   },
   {
@@ -1969,21 +1957,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/36.png"
     },
     {
-     "sel": "1550223|Player Fouls Committed|Eljif Elmas - 1",
-     "texto": "Eljif Elmas: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,70 por 90' (2-5-1-0-1-1)",
-     "nota": 0.864,
-     "equipo": "Atalanta",
-     "lado": "V",
-     "partido": "Lazio–Atalanta",
-     "hora": "2026-12-06T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/487.png",
-     "logo_v": "https://media.api-sports.io/football/teams/499.png"
-    },
-    {
      "sel": "1557504|Away Player Shots|Thomas Meunier - 1",
      "texto": "Thomas Meunier: 1+ remate",
      "cuota": 1.8,
@@ -1999,6 +1972,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
     },
     {
+     "sel": "1550223|Corners 1x2|Home",
+     "texto": "Lazio saca más córners",
+     "cuota": 1.62,
+     "p": 0.758,
+     "dato": "6,3 córners de Lazio contra 3,6 del rival",
+     "nota": 0.8471360239475767,
+     "partido": "Lazio–Atalanta",
+     "hora": "2026-12-06T15:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/487.png",
+     "logo_v": "https://media.api-sports.io/football/teams/499.png"
+    },
+    {
      "sel": "1575246|ShotOnTarget 1x2|Away",
      "texto": "Borussia Dortmund remata más a puerta",
      "cuota": 1.44,
@@ -2012,12 +1998,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/165.png"
     },
     {
-     "sel": "1570474|Home Player Shots|Nico Williams - 2",
-     "texto": "Nico Williams: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,98 por 90' (2-2-3-3-5-2)",
-     "nota": 0.976,
+     "sel": "1570474|Player Fouls Committed|Inigo Ruiz de Galarreta - 2",
+     "texto": "Inigo Ruiz de Galarreta: comete 2+ faltas",
+     "cuota": 1.44,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 2,89 por 90' (4-2-0-2-3)",
+     "nota": 0.8025714285714286,
      "equipo": "Athletic Club",
      "lado": "L",
      "partido": "Athletic Club–Real Madrid",
@@ -2025,6 +2011,21 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/531.png",
      "logo_v": "https://media.api-sports.io/football/teams/541.png"
+    },
+    {
+     "sel": "1552842|Away Player Shots|Raphael Le Guen - 1",
+     "texto": "Raphael Le Guen: 1+ remate",
+     "cuota": 1.53,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,80 por 90' (3-2-2-1-1)",
+     "nota": 1.0472,
+     "equipo": "Stade Brestois 29",
+     "lado": "V",
+     "partido": "Rennes–Stade Brestois 29",
+     "hora": "2026-12-06T17:15",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/94.png",
+     "logo_v": "https://media.api-sports.io/football/teams/106.png"
     },
     {
      "sel": "1557506|Total Shots|Over 24.5",
@@ -2038,20 +2039,6 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/47.png",
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
-    },
-    {
-     "sel": "1575247|Away Team Total Cards|Over 1.5",
-     "texto": "VfB Stuttgart ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.61,
-     "dato": "2,0 tarjetas de media para VfB Stuttgart en este cruce",
-     "nota": 0.61,
-     "partido": "SV Elversberg–VfB Stuttgart",
-     "hora": "2026-12-06T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/1660.png",
-     "logo_v": "https://media.api-sports.io/football/teams/172.png",
-     "solo_todo": true
     },
     {
      "sel": "1550222|Player Fouls Committed|James Abankwah - 1",
@@ -2097,12 +2084,13 @@
      "logo_v": "https://media.api-sports.io/football/teams/84.png"
     },
     {
-     "sel": "1550217|Away Corners Over/Under|Over 2.5",
-     "texto": "Parma: más de 2,5 córners",
-     "cuota": 1.67,
-     "p": 0.747,
-     "dato": "Parma saca 3,3 córners y el rival concede 4,5",
-     "nota": 0.8365154366743466,
+     "sel": "1550217|Away Player Shots Total|Over 8.5",
+     "texto": "Parma: más de 8,5 remates",
+     "cuota": 1.73,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (9-25-10-8-6-11-17-14)",
+     "nota": 0.7594999999999998,
+     "lado": "V",
      "partido": "AC Milan–Parma",
      "hora": "2026-12-06T20:45",
      "liga": "Serie A",
@@ -2123,8 +2111,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 448.75,
-   "prob": 0.019
+   "cuota": 548.68,
+   "prob": 0.021
   },
   {
    "clave": "todo-2026-12-08",
