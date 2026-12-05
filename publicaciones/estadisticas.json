@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05 14:03",
+ "actualizado": "2026-12-05 14:13",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 572,
-   "hoy": -1,
+   "seguidores": 571,
+   "hoy": -2,
    "serie": [
     562,
     569,
@@ -50,17 +50,17 @@
     571,
     575,
     573,
-    572
+    571
    ]
   }
  },
- "total": 5095,
- "total_hoy": 4,
+ "total": 5094,
+ "total_hoy": 3,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "14:05",
+  "hora": "14:55",
   "dia": "2026-12-05",
-  "titulo": "Vamos con otro pick, familia"
+  "titulo": "Os dejo la combi del fc augsburg – 1. "
  },
  "ayer": {
   "aciertos": 3,
@@ -332,7 +332,7 @@
    "instagram": 59,
    "threads": 4463,
    "facebook": 1,
-   "telegram": 572
+   "telegram": 571
   }
  },
  "tipos_instagram": {
