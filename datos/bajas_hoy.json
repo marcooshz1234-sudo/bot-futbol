@@ -19804,12 +19804,6 @@
     "motivo": "Muscle Injury"
    },
    {
-    "equipo": 66,
-    "jugador": "B. Kamara",
-    "tipo": "Questionable",
-    "motivo": "Knee Injury"
-   },
-   {
     "equipo": 52,
     "jugador": "C. Riad",
     "tipo": "Missing Fixture",
@@ -20451,7 +20445,7 @@
     "equipo": 111,
     "jugador": "S. Ebonog",
     "tipo": "Questionable",
-    "motivo": "Injury"
+    "motivo": "Ankle Injury"
    },
    {
     "equipo": 111,
@@ -20731,7 +20725,7 @@
   ],
   "1575555": []
  },
- "ultima": "2026-12-05T01:51:28.106583+01:00",
+ "ultima": "2026-12-05T02:25:06.368563+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
