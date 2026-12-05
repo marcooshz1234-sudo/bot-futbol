@@ -19448,12 +19448,6 @@
    },
    {
     "equipo": 33,
-    "jugador": "S. Lacey",
-    "tipo": "Questionable",
-    "motivo": "Illness"
-   },
-   {
-    "equipo": 33,
     "jugador": "N. Mazraoui",
     "tipo": "Questionable",
     "motivo": "Illness"
@@ -19493,6 +19487,12 @@
     "jugador": "C. Yirenkyi",
     "tipo": "Questionable",
     "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 33,
+    "jugador": "S. Lacey",
+    "tipo": "Questionable",
+    "motivo": "Illness"
    }
   ],
   "1563306": [
@@ -20449,6 +20449,12 @@
   "1552837": [
    {
     "equipo": 116,
+    "jugador": "S. Baidoo",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 116,
     "jugador": "O. Edouard",
     "tipo": "Missing Fixture",
     "motivo": "Groin Injury"
@@ -20458,12 +20464,6 @@
     "jugador": "M. Nawrocki",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
-   },
-   {
-    "equipo": 116,
-    "jugador": "M. Mesloub",
-    "tipo": "Questionable",
-    "motivo": "Injury"
    },
    {
     "equipo": 111,
@@ -20795,9 +20795,10 @@
     "motivo": "Knee Injury"
    }
   ],
-  "1575555": []
+  "1575555": [],
+  "1576553": []
  },
- "ultima": "2026-12-05T05:40:51.204976+01:00",
+ "ultima": "2026-12-05T06:12:00.979186+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
