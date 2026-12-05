@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-05",
- "generado": "2026-12-05T20:26+01:00",
+ "generado": "2026-12-05T20:56+01:00",
  "rango": [
   "2026-12-05",
   "2026-12-08"
@@ -110,72 +110,6 @@
   }
  ],
  "equipos": [
-  {
-   "equipo": "Barcelona",
-   "liga": "LaLiga",
-   "partido": "Barcelona–Celta Vigo",
-   "hora": "2026-12-05T21:00",
-   "logo": "https://media.api-sports.io/football/teams/529.png",
-   "patas": [
-    {
-     "sel": "1570476|Player Fouls Committed|Raphinha - 1",
-     "texto": "Raphinha: comete 1+ falta",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,28 por 90' (1-1-1-3-0-1)",
-     "nota": 0.9240000000000002,
-     "equipo": "Barcelona",
-     "lado": "L",
-     "partido": "Barcelona–Celta Vigo",
-     "hora": "2026-12-05T21:00"
-    },
-    {
-     "sel": "1570476|Home Player Shots|Marc Bernal - 1",
-     "texto": "Marc Bernal: 1+ remate",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "Barcelona",
-     "lado": "L",
-     "partido": "Barcelona–Celta Vigo",
-     "hora": "2026-12-05T21:00"
-    }
-   ],
-   "cuota": 2.43
-  },
-  {
-   "equipo": "Celta Vigo",
-   "liga": "LaLiga",
-   "partido": "Barcelona–Celta Vigo",
-   "hora": "2026-12-05T21:00",
-   "logo": "https://media.api-sports.io/football/teams/538.png",
-   "patas": [
-    {
-     "sel": "1570476|Away Corners Over/Under|Over 1.5",
-     "texto": "Celta Vigo: más de 1,5 córners",
-     "cuota": 1.53,
-     "p": 0.931,
-     "dato": "Celta Vigo saca 5,0 córners y el rival concede 3,7",
-     "nota": 1.1371241955056737,
-     "partido": "Barcelona–Celta Vigo",
-     "hora": "2026-12-05T21:00"
-    },
-    {
-     "sel": "1570476|Player Fouls Committed|Alvaro Nunez - 1",
-     "texto": "Alvaro Nunez: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,55 por 90' (1-1-1-1-1-4)",
-     "nota": 1.0015999999999998,
-     "equipo": "Celta Vigo",
-     "lado": "V",
-     "partido": "Barcelona–Celta Vigo",
-     "hora": "2026-12-05T21:00"
-    }
-   ],
-   "cuota": 2.2
-  },
   {
    "equipo": "Athletic Club",
    "liga": "LaLiga",
@@ -517,86 +451,6 @@
     }
    ],
    "cuota": 3.18
-  },
-  {
-   "equipo": "Brentford",
-   "liga": "Premier League",
-   "partido": "Brentford–Manchester City",
-   "hora": "2026-12-05T21:00",
-   "logo": "https://media.api-sports.io/football/teams/55.png",
-   "patas": [
-    {
-     "sel": "1557499|Player Fouls Committed|Jannik Schuster - 1",
-     "texto": "Jannik Schuster: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,66 por 90' (2-1-2-1-2)",
-     "nota": 1.0568000000000002,
-     "equipo": "Brentford",
-     "lado": "L",
-     "partido": "Brentford–Manchester City",
-     "hora": "2026-12-05T21:00"
-    },
-    {
-     "sel": "1557499|Home Player Shots|Mikkel Damsgaard - 1",
-     "texto": "Mikkel Damsgaard: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,45 por 90' (2-0-1-2-1-2)",
-     "nota": 0.864,
-     "equipo": "Brentford",
-     "lado": "L",
-     "partido": "Brentford–Manchester City",
-     "hora": "2026-12-05T21:00"
-    },
-    {
-     "sel": "1557499|Player Fouls Committed|Keane Lewis-Potter - 1",
-     "texto": "Keane Lewis-Potter: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,75 por 90' (1-4-2-1-1-0)",
-     "nota": 0.84,
-     "equipo": "Brentford",
-     "lado": "L",
-     "partido": "Brentford–Manchester City",
-     "hora": "2026-12-05T21:00"
-    }
-   ],
-   "cuota": 3.17
-  },
-  {
-   "equipo": "Manchester City",
-   "liga": "Premier League",
-   "partido": "Brentford–Manchester City",
-   "hora": "2026-12-05T21:00",
-   "logo": "https://media.api-sports.io/football/teams/50.png",
-   "patas": [
-    {
-     "sel": "1557499|Player Fouls Committed|Marc Guehi - 1",
-     "texto": "Marc Guehi: comete 1+ falta",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (2-2-0-1-2-1)",
-     "nota": 0.9460000000000001,
-     "equipo": "Manchester City",
-     "lado": "V",
-     "partido": "Brentford–Manchester City",
-     "hora": "2026-12-05T21:00"
-    },
-    {
-     "sel": "1557499|Player Fouls Committed|Ruben Dias - 1",
-     "texto": "Ruben Dias: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,03 por 90' (2-3-0-1-4-2)",
-     "nota": 0.864,
-     "equipo": "Manchester City",
-     "lado": "V",
-     "partido": "Brentford–Manchester City",
-     "hora": "2026-12-05T21:00"
-    }
-   ],
-   "cuota": 2.49
   },
   {
    "equipo": "Sunderland",
