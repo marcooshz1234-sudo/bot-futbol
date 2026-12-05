@@ -23888,11 +23888,11 @@
     ],
     "cuotas": [
       1.53,
-      1.67,
+      1.53,
       1.62,
       1.62,
       1.57,
-      1.62
+      1.67
     ],
     "solo_en": [
       "threads"
@@ -23903,7 +23903,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-05T03:36"
   },
   {
     "id": "2026-12-05-loca-th-0600-tapados",
