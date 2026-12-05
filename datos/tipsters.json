@@ -7786,7 +7786,12 @@
    "liga": "Serie A",
    "cuota_bet365": 1.48,
    "prob_cuota": 0.159
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   4,
+   4
+  ]
  },
  {
   "tipster": "MERIDIANPICKS 🌐",
@@ -7876,6 +7881,26 @@
    "liga": "La Liga",
    "cuota_bet365": 1.17,
    "prob_cuota": 0.862
+  }
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2502",
+  "dia": "2026-12-05",
+  "local": "Lens",
+  "visitante": "Le Havre",
+  "partido_id": 1552837,
+  "texto": "Más de 6,5 goles en Lens–Le Havre",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 6.5",
+  "cuota": 5.0,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Ligue 1",
+   "cuota_bet365": 13.0,
+   "prob_cuota": 0.2
   }
  }
 ]

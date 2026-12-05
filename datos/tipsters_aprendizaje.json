@@ -66,14 +66,14 @@
   "MERIDIANPICKS 🌐": {
    "n": 18,
    "verdes": 7,
-   "rojos": 9,
+   "rojos": 10,
    "nulos": 0,
-   "unidades": -0.44,
-   "resueltos_con_cuota": 12,
-   "prob_cuota": 6.179
+   "unidades": -1.44,
+   "resueltos_con_cuota": 13,
+   "prob_cuota": 6.338
   },
   "Messi apuestas": {
-   "n": 17,
+   "n": 18,
    "verdes": 1,
    "rojos": 0,
    "nulos": 0,
@@ -267,11 +267,11 @@
   "Match Winner Away": {
    "n": 23,
    "verdes": 14,
-   "rojos": 8,
+   "rojos": 9,
    "nulos": 0,
-   "unidades": 0.78,
-   "resueltos_con_cuota": 17,
-   "prob_cuota": 9.824
+   "unidades": -0.22,
+   "resueltos_con_cuota": 18,
+   "prob_cuota": 9.983
   },
   "Goals Over/Under Over 1.5": {
    "n": 13,
@@ -1185,11 +1185,18 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Goals Over/Under Over 6.5": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "equipo": {
   "—": {
-   "n": 186,
+   "n": 187,
    "verdes": 52,
    "rojos": 25,
    "nulos": 0,
@@ -1353,11 +1360,11 @@
   "Inter": {
    "n": 2,
    "verdes": 1,
-   "rojos": 0,
+   "rojos": 1,
    "nulos": 0,
-   "unidades": 1.25,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.444
+   "unidades": 0.25,
+   "resueltos_con_cuota": 2,
+   "prob_cuota": 0.603
   },
   "Villarreal": {
    "n": 2,
@@ -1790,13 +1797,13 @@
  },
  "razon": {
   "sin razón": {
-   "n": 166,
+   "n": 167,
    "verdes": 80,
-   "rojos": 31,
+   "rojos": 32,
    "nulos": 0,
-   "unidades": 24.66,
-   "resueltos_con_cuota": 87,
-   "prob_cuota": 52.415
+   "unidades": 23.66,
+   "resueltos_con_cuota": 88,
+   "prob_cuota": 52.574
   },
   "goles": {
    "n": 77,
@@ -1882,13 +1889,13 @@
    "prob_cuota": 32.121
   },
   ">2,20": {
-   "n": 50,
+   "n": 51,
    "verdes": 7,
-   "rojos": 5,
+   "rojos": 6,
    "nulos": 0,
-   "unidades": 11.1,
-   "resueltos_con_cuota": 12,
-   "prob_cuota": 4.581
+   "unidades": 10.1,
+   "resueltos_con_cuota": 13,
+   "prob_cuota": 4.74
   },
   "1,80-2,20": {
    "n": 41,
@@ -1965,11 +1972,11 @@
   "Serie A": {
    "n": 14,
    "verdes": 2,
-   "rojos": 3,
+   "rojos": 4,
    "nulos": 0,
-   "unidades": -0.34,
-   "resueltos_con_cuota": 4,
-   "prob_cuota": 2.046
+   "unidades": -1.34,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 2.205
   },
   "UEFA Champions League Women": {
    "n": 10,
@@ -2017,7 +2024,7 @@
    "prob_cuota": 0.444
   },
   "Ligue 1": {
-   "n": 3,
+   "n": 4,
    "verdes": 0,
    "rojos": 1,
    "nulos": 0,
@@ -2062,7 +2069,7 @@
  },
  "lado": {
   "partido": {
-   "n": 167,
+   "n": 168,
    "verdes": 41,
    "rojos": 19,
    "nulos": 0,
@@ -2082,22 +2089,22 @@
   "visitante": {
    "n": 54,
    "verdes": 35,
-   "rojos": 14,
+   "rojos": 15,
    "nulos": 0,
-   "unidades": 2.44,
-   "resueltos_con_cuota": 41,
-   "prob_cuota": 26.168
+   "unidades": 1.44,
+   "resueltos_con_cuota": 42,
+   "prob_cuota": 26.327
   }
  },
  "por_que": {
   "—": {
-   "n": 218,
+   "n": 219,
    "verdes": 70,
-   "rojos": 44,
+   "rojos": 45,
    "nulos": 0,
-   "unidades": 11.09,
-   "resueltos_con_cuota": 99,
-   "prob_cuota": 60.104
+   "unidades": 10.09,
+   "resueltos_con_cuota": 100,
+   "prob_cuota": 60.263
   },
   "goles": {
    "n": 43,
@@ -2165,13 +2172,13 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 285,
+   "n": 286,
    "verdes": 110,
-   "rojos": 53,
+   "rojos": 54,
    "nulos": 0,
-   "unidades": 14.76,
-   "resueltos_con_cuota": 137,
-   "prob_cuota": 87.573
+   "unidades": 13.76,
+   "resueltos_con_cuota": 138,
+   "prob_cuota": 87.732
   },
   "sin valor": {
    "n": 7,
