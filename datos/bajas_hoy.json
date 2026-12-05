@@ -21588,9 +21588,101 @@
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
    }
+  ],
+  "1550222": [
+   {
+    "equipo": 496,
+    "jugador": "J. Cabal",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 496,
+    "jugador": "K. Grabara",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 496,
+    "jugador": "R. Kolo Muani",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 496,
+    "jugador": "M. Locatelli",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 496,
+    "jugador": "A. Milik",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 496,
+    "jugador": "K. Thuram",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 496,
+    "jugador": "K. Yildiz",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 496,
+    "jugador": "J. Ekhator",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 496,
+    "jugador": "L. Kelly",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 494,
+    "jugador": "N. Bertola",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 494,
+    "jugador": "K. Davis",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 494,
+    "jugador": "I. Gueye",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 494,
+    "jugador": "J. Piotrowski",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 494,
+    "jugador": "A. Zanoli",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 494,
+    "jugador": "E. Ebosse",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury"
+   }
   ]
  },
- "ultima": "2026-12-05T11:50:32.234486+01:00",
+ "ultima": "2026-12-05T12:22:46.737912+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
