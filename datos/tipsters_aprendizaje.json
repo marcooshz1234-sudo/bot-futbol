@@ -1,7 +1,7 @@
 {
  "tipster": {
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 25,
+   "n": 26,
    "verdes": 15,
    "rojos": 4,
    "nulos": 0,
@@ -247,7 +247,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 43,
+   "n": 44,
    "verdes": 29,
    "rojos": 10,
    "nulos": 0,
@@ -1754,11 +1754,18 @@
    "unidades": 0.14,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.877
+  },
+  "Bayer Leverkusen": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 159,
+   "n": 160,
    "verdes": 79,
    "rojos": 28,
    "nulos": 0,
@@ -1832,7 +1839,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 109,
+   "n": 110,
    "verdes": 42,
    "rojos": 24,
    "nulos": 0,
@@ -1922,7 +1929,7 @@
    "prob_cuota": 7.233
   },
   "Bundesliga": {
-   "n": 17,
+   "n": 18,
    "verdes": 3,
    "rojos": 3,
    "nulos": 0,
@@ -2037,7 +2044,7 @@
    "prob_cuota": 33.321
   },
   "local": {
-   "n": 71,
+   "n": 72,
    "verdes": 42,
    "rojos": 21,
    "nulos": 0,
@@ -2057,7 +2064,7 @@
  },
  "por_que": {
   "—": {
-   "n": 210,
+   "n": 211,
    "verdes": 69,
    "rojos": 41,
    "nulos": 0,
@@ -2131,7 +2138,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 277,
+   "n": 278,
    "verdes": 109,
    "rojos": 50,
    "nulos": 0,
