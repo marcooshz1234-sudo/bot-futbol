@@ -115,10 +115,6 @@
    "t": "⏰ No ha salido en threads ni instagram (15:02): Os dejo la combi del Bayer Leverkusen – Borussia Mönchenglad"
   },
   {
-   "clave": "redes-2026-12-05-combi-partido-1557503-threads-instagram",
-   "t": "⏰ No ha salido en threads ni instagram (15:30): Os dejo la combi del Manchester United – Coventry 🏴󠁧󠁢󠁥󠁮󠁧󠁿🔥"
-  },
-  {
    "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575244, loca-th-noche-2230-duelo, pick-seguro)"
   },
@@ -131,19 +127,19 @@
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575241, loca-th-0400-hora, loca-th-0500-x50)"
   },
   {
-   "clave": "repe-2026-12-05-1570479|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)"
-  },
-  {
    "clave": "repe-2026-12-05-1557500|Away Player Shots|Virgil van Dijk - 1",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, loca-th-1000-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-05-1570479|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)"
   },
   {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T15:54",
+ "revisado": "2026-12-05T16:05",
  "historial": [
   {
    "hora": "2026-12-05T15:54",
