@@ -21680,9 +21680,61 @@
     "tipo": "Questionable",
     "motivo": "Ankle Injury"
    }
+  ],
+  "1570051": [],
+  "1570053": [],
+  "1570477": [
+   {
+    "equipo": 546,
+    "jugador": "Juanmi",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 546,
+    "jugador": "C. Uche",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 546,
+    "jugador": "D. Carvajal",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 532,
+    "jugador": "S. Canos",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 532,
+    "jugador": "A. Dieng",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 532,
+    "jugador": "D. Lopez",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 532,
+    "jugador": "G. Rodriguez",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 532,
+    "jugador": "J. Vazquez",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   }
   ]
  },
- "ultima": "2026-12-05T12:22:46.737912+01:00",
+ "ultima": "2026-12-05T12:59:09.695954+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
