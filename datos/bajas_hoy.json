@@ -20554,7 +20554,7 @@
    {
     "equipo": 77,
     "jugador": "J. Lefort",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Groin Injury"
    }
   ],
@@ -20710,8 +20710,26 @@
    },
    {
     "equipo": 205,
+    "jugador": "P. Brittijn",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 205,
+    "jugador": "I. Marquez",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 205,
     "jugador": "Y. Oukili",
     "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 193,
+    "jugador": "T. de Graaff",
+    "tipo": "Missing Fixture",
     "motivo": "Inactive"
    },
    {
@@ -21845,9 +21863,10 @@
     "tipo": "Missing Fixture",
     "motivo": "Coach's Decision"
    }
-  ]
+  ],
+  "1575558": []
  },
- "ultima": "2026-12-05T15:04:57.029470+01:00",
+ "ultima": "2026-12-05T15:38:07.021415+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
