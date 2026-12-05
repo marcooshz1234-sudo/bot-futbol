@@ -75,15 +75,15 @@
  },
  "top": [
   {
-   "local": "FC Andorra",
-   "visitante": "Oviedo",
-   "inicio": "2026-12-05T18:30",
-   "texto": "Más de 1,5 goles en la 2ª parte del FC Andorra–Oviedo",
+   "local": "Tenerife",
+   "visitante": "Eldense",
+   "inicio": "2026-12-05T21:00",
+   "texto": "Ambos marcan en Tenerife–Eldense",
    "cuota": 2.1,
    "justa": 2.1,
-   "ev": 0.0,
+   "ev": -0.001,
    "fuente": "las otras casas",
-   "edad_h": 6.8
+   "edad_h": 0.3
   },
   {
    "local": "Tenerife",
@@ -94,7 +94,7 @@
    "justa": 1.8,
    "ev": -0.002,
    "fuente": "las otras casas",
-   "edad_h": 6.8
+   "edad_h": 0.3
   },
   {
    "local": "Leeds",
@@ -105,44 +105,11 @@
    "justa": 1.96,
    "ev": -0.004,
    "fuente": "las otras casas",
-   "edad_h": 0.0
-  },
-  {
-   "local": "FC Andorra",
-   "visitante": "Oviedo",
-   "inicio": "2026-12-05T18:30",
-   "texto": "Ambos marcan en FC Andorra–Oviedo",
-   "cuota": 1.73,
-   "justa": 1.76,
-   "ev": -0.016,
-   "fuente": "las otras casas",
-   "edad_h": 6.8
-  },
-  {
-   "local": "Napoli",
-   "visitante": "Lecce",
-   "inicio": "2026-12-05T20:45",
-   "texto": "Ambos marcan en Napoli–Lecce",
-   "cuota": 1.95,
-   "justa": 1.98,
-   "ev": -0.017,
-   "fuente": "las otras casas",
-   "edad_h": 6.8
-  },
-  {
-   "local": "Tenerife",
-   "visitante": "Eldense",
-   "inicio": "2026-12-05T21:00",
-   "texto": "Ambos marcan en Tenerife–Eldense",
-   "cuota": 2.1,
-   "justa": 2.14,
-   "ev": -0.02,
-   "fuente": "las otras casas",
-   "edad_h": 6.8
+   "edad_h": 0.4
   }
  ],
  "ultima": {
-  "hora": "2026-12-05T04:07",
+  "hora": "2026-12-05T04:35",
   "revisadas": 0,
   "mejor": null
  },

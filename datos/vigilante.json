@@ -92,12 +92,33 @@
   "prensa-1570047-b035e770": "2026-12-05T00:07",
   "prensa-1570476-LamineYamal": "2026-12-05T00:07",
   "prensa-1570476-e8225d03": "2026-12-05T00:07",
-  "cuotamov-2026-12-05-loca-th-1000-escudos-1557500|Away Player Shots|Virgil van Dijk - 1": "2026-12-05T03:18"
+  "cuotamov-2026-12-05-loca-th-1000-escudos-1557500|Away Player Shots|Virgil van Dijk - 1": "2026-12-05T03:18",
+  "repe-2026-12-05-1570479|Goals Over/Under - Second Half|Over 1.5": "2026-12-05T04:35",
+  "repe-2026-12-05-1575240|Match Winner|Home": "2026-12-05T04:35",
+  "prensa-1552837-AleixGarcía": "2026-12-05T04:35",
+  "prensa-1552841-AleixGarcía": "2026-12-05T04:35",
+  "prensa-1575244-AleixGarcía": "2026-12-05T04:35",
+  "prensa-1552840-e5b8a713": "2026-12-05T04:35",
+  "prensa-1550225-3a13ebb1": "2026-12-05T04:35",
+  "prensa-1575559-9e3fe685": "2026-12-05T04:35",
+  "prensa-1550222-d98c4eb0": "2026-12-05T04:35",
+  "prensa-1570478-0d0b9468": "2026-12-05T04:35",
+  "prensa-1570474-9dc5176b": "2026-12-05T04:35",
+  "prensa-1557504-410e2e87": "2026-12-05T04:35",
+  "prensa-1557506-a8e604f3": "2026-12-05T04:35"
  },
  "abiertos": [
   {
+   "clave": "cuotamov-2026-12-05-loca-th-1000-escudos-1557500|Away Player Shots|Virgil van Dijk - 1",
+   "t": "📉 Chelsea–Liverpool Virgil van Dijk - 1: la cuota ha pasado de 1.80 a 1.44 (-20%) desde que se hizo «💥 COMBI CHELSEA – LIVERPOOL 💥» (10:00). Suele haber una noticia detrás"
+  },
+  {
    "clave": "repe-2026-12-05-1557500|Away Player Shots|Virgil van Dijk - 1",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, loca-th-1000-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-05-1570479|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)"
   },
   {
    "clave": "repe-2026-12-05-1575240|Both Teams Score|Yes",
@@ -105,47 +126,95 @@
   },
   {
    "clave": "repe-2026-12-05-1575244|Away Player Shots|Said El Mala - 3",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, combi-partido-1575244, loca-th-0400-hora)"
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0400-hora, combi-partido-1575244)"
   },
   {
    "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, pick-seguro-3, combi-partido-1575244)"
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, pick-seguro, combi-partido-1575244)"
   },
   {
    "clave": "repe-2026-12-05-1557499|Double Chance|Home/Draw",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-escudos, combi-500, loca-th-0600-tapados)"
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-escudos, loca-th-0600-tapados, combi-500)"
   },
   {
    "clave": "repe-2026-12-05-1575241|Home Player Shots|Jarell Quansah - 1",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575241, loca-th-0400-hora, loca-th-0500-x50)"
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-0400-hora, loca-th-0500-x50, combi-partido-1575241)"
   },
   {
-   "clave": "prensa-1550225-ff650cbd",
-   "t": "📰 Napoli–Lecce: «De Bruyne sigue en duda en Napoli para el partido ante Lecce» (懂球帝) · tenemos 3 post(s) de este partido: ganadores-resto, pick-seguro-2, loca-th-1900-reto"
+   "clave": "repe-2026-12-05-1575240|Match Winner|Home",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (escalera, loca-th-1100-escudos, combi-500)"
   },
   {
-   "clave": "prensa-1563308-cdcd33d4",
-   "t": "📰 Stoke City–QPR: «Stoke City-QPR, sábado: Stoke y QPR llegan con tres bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500"
+   "clave": "prensa-1550224-DMalen",
+   "t": "📰 Monza–Como: «Gasperini reporta molestia en el talón de Malen, a un gol del récord de Van Basten» (懂球帝) · tenemos 3 post(s) de este partido: loca-th-0500-x50, loca-th-0800-escudos, ganadores-resto"
   },
   {
-   "clave": "prensa-1575559-b7fa4466",
-   "t": "📰 Nacional–Benfica: «Dos promesas del fútbol santiagueño jugarán un torneo nacional con Vélez» (385 Noticias) · tenemos 1 post(s) de este partido: combi-500"
+   "clave": "prensa-1552837-AleixGarcía",
+   "t": "📰 Lens–Le Havre: «José Alberto pasa de rivalidad con el Dépor y lamenta la lesión de Pablo García» (El Desmarque) · tenemos 3 post(s) de este partido: loca-th-0500-x50, combi-tres, pick-seguro-6"
   },
   {
-   "clave": "prensa-1575559-9fe77e7a",
-   "t": "📰 Nacional–Benfica: «Dimayor confirmó los primeros sancionados por lo ocurrido entre Atlético Nacional y Santa Fe» (Colombia.com) · tenemos 1 post(s) de este partido: combi-500"
+   "clave": "prensa-1552841-AleixGarcía",
+   "t": "📰 Paris FC–Le Mans: «José Alberto pasa de rivalidad con el Dépor y lamenta la lesión de Pablo García» (El Desmarque) · tenemos 2 post(s) de este partido: loca-th-0500-x50, loca-th-0700-x500"
   },
   {
-   "clave": "prensa-1575242-4e36c444",
-   "t": "📰 SC Freiburg–1899 Hoffenheim: «Nora Scherer renueva con el SC Freiburg pese a su lesión» (Tu Futbolero) · tenemos 1 post(s) de este partido: pick-seguro-4"
+   "clave": "prensa-1575244-AleixGarcía",
+   "t": "📰 FC Augsburg–1. FC Köln: «José Alberto pasa de rivalidad con el Dépor y lamenta la lesión de Pablo García» (El Desmarque) · tenemos 4 post(s) de este partido: loca-th-0600-tapados, loca-th-0700-x500, pick-seguro, combi-partido-1575244"
   },
   {
    "clave": "prensa-1557497-1c758ed4",
    "t": "📰 Aston Villa–Crystal Palace: «Frank confirma a Wharton para el Crystal Palace-Aston Villa; Mitchell y Tomiyasu, en duda» (懂球帝) · tenemos 2 post(s) de este partido: loca-th-0700-x500, loca-th-1300-escudos"
   },
   {
+   "clave": "prensa-1552840-e5b8a713",
+   "t": "📰 Monaco–Angers: «Jordan Lefort, en duda para la visita del Angers al Monaco» (Tu Futbolero) · tenemos 2 post(s) de este partido: loca-th-0700-x500, loca-th-1900-reto"
+  },
+  {
+   "clave": "prensa-1550225-3a13ebb1",
+   "t": "📰 Napoli–Lecce: «De Bruyne no jugará con Napoli ante Lecce y define si va al banquillo» (懂球帝) · tenemos 2 post(s) de este partido: ganadores-resto, loca-th-1900-reto"
+  },
+  {
+   "clave": "prensa-1557498-18e1ba5e",
+   "t": "📰 Bournemouth–Hull City: «Marco Rose: Alex Scott estará listo para el Hull City; Junior Kroupi aún no está al 100%» (AllFootball) · tenemos 1 post(s) de este partido: escalera"
+  },
+  {
+   "clave": "prensa-1563308-cdcd33d4",
+   "t": "📰 Stoke City–QPR: «Stoke City-QPR, sábado: Stoke y QPR llegan con tres bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500"
+  },
+  {
+   "clave": "prensa-1575559-9e3fe685",
+   "t": "📰 Nacional–Benfica: «Fichajes Liga Nacional de Honduras: altas, bajas y el futuro de Droopy Gómez en Motagua» (Deportes TVC) · tenemos 1 post(s) de este partido: combi-500"
+  },
+  {
+   "clave": "prensa-1575559-b7fa4466",
+   "t": "📰 Nacional–Benfica: «Dos promesas del fútbol santiagueño jugarán un torneo nacional con Vélez» (385 Noticias) · tenemos 1 post(s) de este partido: combi-500"
+  },
+  {
+   "clave": "prensa-1570479-AleixGarcía",
+   "t": "📰 Racing Santander–Deportivo La Coruna: «Pablo García, baja para lo que queda de año» (Mundo Deportivo) · tenemos 1 post(s) de este partido: pick-seguro-3"
+  },
+  {
    "clave": "prensa-1552838-HKane",
    "t": "📰 Lille–Auxerre: «El Bayern tira de tercer portero con las bajas de Harry Kane, Jamal Musiala y Joshua Kimmich» (Lente Desportiva) · tenemos 2 post(s) de este partido: loca-th-1600-escudos, loca-th-1700-empates"
+  },
+  {
+   "clave": "prensa-1550222-d98c4eb0",
+   "t": "📰 Juventus–Udinese: «Milik vuelve a una convocatoria de Juventus tras más de 600 días lesionado» (懂球帝) · tenemos 2 post(s) de este partido: picks-manana, ganadores-resto"
+  },
+  {
+   "clave": "prensa-1570478-0d0b9468",
+   "t": "📰 Osasuna–Elche: «Buonanotte se pierde tres partidos del Elche y no volverá hasta 2027» (Actualidad Valencia) · tenemos 1 post(s) de este partido: ganadores-laliga"
+  },
+  {
+   "clave": "prensa-1570474-9dc5176b",
+   "t": "📰 Athletic Club–Real Madrid: «El Real Madrid descarta la salida de Endrick en enero y Mourinho cuenta con el brasileño hasta final de tempor» (KarloBag.eu) · tenemos 3 post(s) de este partido: ganadores-laliga, pick-seguro, pick-seguro-4"
+  },
+  {
+   "clave": "prensa-1557504-410e2e87",
+   "t": "📰 Newcastle–Sunderland: «Sunderland pierde a su capitán Granit y suma hasta nueve bajas para el derbi ante Newcastle» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-premier"
+  },
+  {
+   "clave": "prensa-1557506-a8e604f3",
+   "t": "📰 Tottenham–Arsenal: «De Zerbi duda de la titularidad de Maddison y Mudryk seguirá fuera dos semanas en Tottenham» (懂球帝) · tenemos 2 post(s) de este partido: ganadores-premier, combi-tres"
   },
   {
    "clave": "regla-escudos-2026-12-05-combi-partido-1575241",
@@ -160,8 +229,73 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T04:25",
+ "revisado": "2026-12-05T04:35",
  "historial": [
+  {
+   "hora": "2026-12-05T04:35",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)",
+   "k": "repe-2026-12-05-1570479|Goals Over/Under - Second Half|Over 1.5"
+  },
+  {
+   "hora": "2026-12-05T04:35",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (escalera, loca-th-1100-escudos, combi-500)",
+   "k": "repe-2026-12-05-1575240|Match Winner|Home"
+  },
+  {
+   "hora": "2026-12-05T04:35",
+   "t": "📰 Lens–Le Havre: «José Alberto pasa de rivalidad con el Dépor y lamenta la lesión de Pablo García» (El Desmarque) · tenemos 3 post(s) de este partido: loca-th-0500-x50, combi-tres, pick-seguro-6",
+   "k": "prensa-1552837-AleixGarcía"
+  },
+  {
+   "hora": "2026-12-05T04:35",
+   "t": "📰 Paris FC–Le Mans: «José Alberto pasa de rivalidad con el Dépor y lamenta la lesión de Pablo García» (El Desmarque) · tenemos 2 post(s) de este partido: loca-th-0500-x50, loca-th-0700-x500",
+   "k": "prensa-1552841-AleixGarcía"
+  },
+  {
+   "hora": "2026-12-05T04:35",
+   "t": "📰 FC Augsburg–1. FC Köln: «José Alberto pasa de rivalidad con el Dépor y lamenta la lesión de Pablo García» (El Desmarque) · tenemos 4 post(s) de este partido: loca-th-0600-tapados, loca-th-0700-x500, pick-seguro, combi-partido-1575244",
+   "k": "prensa-1575244-AleixGarcía"
+  },
+  {
+   "hora": "2026-12-05T04:35",
+   "t": "📰 Monaco–Angers: «Jordan Lefort, en duda para la visita del Angers al Monaco» (Tu Futbolero) · tenemos 2 post(s) de este partido: loca-th-0700-x500, loca-th-1900-reto",
+   "k": "prensa-1552840-e5b8a713"
+  },
+  {
+   "hora": "2026-12-05T04:35",
+   "t": "📰 Napoli–Lecce: «De Bruyne no jugará con Napoli ante Lecce y define si va al banquillo» (懂球帝) · tenemos 2 post(s) de este partido: ganadores-resto, loca-th-1900-reto",
+   "k": "prensa-1550225-3a13ebb1"
+  },
+  {
+   "hora": "2026-12-05T04:35",
+   "t": "📰 Nacional–Benfica: «Fichajes Liga Nacional de Honduras: altas, bajas y el futuro de Droopy Gómez en Motagua» (Deportes TVC) · tenemos 1 post(s) de este partido: combi-500",
+   "k": "prensa-1575559-9e3fe685"
+  },
+  {
+   "hora": "2026-12-05T04:35",
+   "t": "📰 Juventus–Udinese: «Milik vuelve a una convocatoria de Juventus tras más de 600 días lesionado» (懂球帝) · tenemos 2 post(s) de este partido: picks-manana, ganadores-resto",
+   "k": "prensa-1550222-d98c4eb0"
+  },
+  {
+   "hora": "2026-12-05T04:35",
+   "t": "📰 Osasuna–Elche: «Buonanotte se pierde tres partidos del Elche y no volverá hasta 2027» (Actualidad Valencia) · tenemos 1 post(s) de este partido: ganadores-laliga",
+   "k": "prensa-1570478-0d0b9468"
+  },
+  {
+   "hora": "2026-12-05T04:35",
+   "t": "📰 Athletic Club–Real Madrid: «El Real Madrid descarta la salida de Endrick en enero y Mourinho cuenta con el brasileño hasta final de tempor» (KarloBag.eu) · tenemos 3 post(s) de este partido: ganadores-laliga, pick-seguro, pick-seguro-4",
+   "k": "prensa-1570474-9dc5176b"
+  },
+  {
+   "hora": "2026-12-05T04:35",
+   "t": "📰 Newcastle–Sunderland: «Sunderland pierde a su capitán Granit y suma hasta nueve bajas para el derbi ante Newcastle» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-premier",
+   "k": "prensa-1557504-410e2e87"
+  },
+  {
+   "hora": "2026-12-05T04:35",
+   "t": "📰 Tottenham–Arsenal: «De Zerbi duda de la titularidad de Maddison y Mudryk seguirá fuera dos semanas en Tottenham» (懂球帝) · tenemos 2 post(s) de este partido: ganadores-premier, combi-tres",
+   "k": "prensa-1557506-a8e604f3"
+  },
   {
    "hora": "2026-12-05T03:18",
    "t": "📉 Chelsea–Liverpool Virgil van Dijk - 1: la cuota ha pasado de 1.80 a 1.44 (-20%) desde que se hizo «💥 COMBI CHELSEA – LIVERPOOL 💥» (10:00). Suele haber una noticia detrás",
@@ -396,71 +530,6 @@
    "hora": "2026-12-04T00:05",
    "t": "🔁 04/12: el mismo pronóstico en 3 posts (pick-seguro-6, loca-th-noche-2300-x100, loca-th-0030-x100)",
    "k": "repe-2026-12-04-1575239|Away Player Shots|Santiago Castaneda - 1"
-  },
-  {
-   "hora": "2026-12-04T00:05",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0300-x50)",
-   "k": "repe-2026-12-04-1570473|Double Chance|Draw/Away"
-  },
-  {
-   "hora": "2026-12-04T00:05",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-duelo, loca-th-noche-2330-x50, loca-th-0030-x100)",
-   "k": "repe-2026-12-04-1552844|Home Player Shots|Casper Tengstedt - 3"
-  },
-  {
-   "hora": "2026-12-04T00:05",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2300-x100, loca-th-0030-x100)",
-   "k": "repe-2026-12-04-1575562|Both Teams Score|Yes"
-  },
-  {
-   "hora": "2026-12-04T00:05",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2230-x500, loca-th-0200-reto)",
-   "k": "repe-2026-12-04-1570473|To Win Either Half|Away"
-  },
-  {
-   "hora": "2026-12-04T00:05",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2330-x50, loca-th-0100-x50)",
-   "k": "repe-2026-12-04-1570473|Total - Away|Over 0.5"
-  },
-  {
-   "hora": "2026-12-04T00:05",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0200-reto)",
-   "k": "repe-2026-12-04-1550218|To Win Either Half|Home"
-  },
-  {
-   "hora": "2026-12-04T00:05",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0030-x100, loca-th-0400-x500)",
-   "k": "repe-2026-12-04-1570473|Both Teams Score|Yes"
-  },
-  {
-   "hora": "2026-12-04T00:05",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-noche-2330-x50, loca-th-0030-x100)",
-   "k": "repe-2026-12-04-1550218|Goals Over/Under - Second Half|Over 1.5"
-  },
-  {
-   "hora": "2026-12-04T00:05",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-x500, loca-th-0100-x50, loca-th-0300-x50)",
-   "k": "repe-2026-12-04-1575562|Away Corners Over/Under|Over 2.5"
-  },
-  {
-   "hora": "2026-12-04T00:05",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0300-x50, loca-th-0500-x1000)",
-   "k": "repe-2026-12-04-1550218|Total - Home|Over 1.5"
-  },
-  {
-   "hora": "2026-12-04T00:05",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0100-x50, loca-th-0300-x50, loca-th-0600-x100)",
-   "k": "repe-2026-12-04-1570473|Away Corners Over/Under|Over 3.5"
-  },
-  {
-   "hora": "2026-12-04T00:05",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0100-x50, loca-th-0300-x50, loca-th-0400-x500)",
-   "k": "repe-2026-12-04-1552844|Total - Home|Over 1.5"
-  },
-  {
-   "hora": "2026-12-04T00:05",
-   "t": "🔁 04/12: el mismo pronóstico en 3 posts (loca-th-0200-reto, loca-th-0400-x500, loca-th-0500-x1000)",
-   "k": "repe-2026-12-04-1552844|Home Corners Over/Under|Over 3.5"
   }
  ]
 }
