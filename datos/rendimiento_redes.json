@@ -1,12 +1,166 @@
 {
- "generado": "2026-12-05T07:38:23+00:00",
+ "generado": "2026-12-05T20:24:42+00:00",
  "posts": {
   "threads": {
+   "18117639845465649": {
+    "ts": "2026-12-05T20:00:55+0000",
+    "m": {
+     "views": 0,
+     "likes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
+   "17925091962244996": {
+    "ts": "2026-12-05T19:13:13+0000",
+    "m": {
+     "views": 141,
+     "likes": 0,
+     "replies": 1,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
+   "17950858494363190": {
+    "ts": "2026-12-05T19:00:39+0000",
+    "m": {
+     "views": 121,
+     "likes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
+   "18114585074177414": {
+    "ts": "2026-12-05T18:00:39+0000",
+    "m": {
+     "views": 281,
+     "likes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 1
+    }
+   },
+   "18123785384074097": {
+    "ts": "2026-12-05T16:00:18+0000",
+    "m": {
+     "views": 173,
+     "likes": 0,
+     "replies": 1,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
+   "18393615589225757": {
+    "ts": "2026-12-05T15:01:38+0000",
+    "m": {
+     "views": 224,
+     "likes": 0,
+     "replies": 2,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
+   "17996663874025051": {
+    "ts": "2026-12-05T13:56:02+0000",
+    "m": {
+     "views": 185,
+     "likes": 0,
+     "replies": 1,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
+   "18148974577598326": {
+    "ts": "2026-12-05T13:02:20+0000",
+    "m": {
+     "views": 276,
+     "likes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
+   "18121096972824901": {
+    "ts": "2026-12-05T12:01:03+0000",
+    "m": {
+     "views": 378,
+     "likes": 0,
+     "replies": 2,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
+   "17995033505858707": {
+    "ts": "2026-12-05T11:35:46+0000",
+    "m": {
+     "views": 539,
+     "likes": 2,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
+   "18084955841426621": {
+    "ts": "2026-12-05T10:48:06+0000",
+    "m": {
+     "views": 592,
+     "likes": 1,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
+   "17983279427915000": {
+    "ts": "2026-12-05T10:00:53+0000",
+    "m": {
+     "views": 245,
+     "likes": 0,
+     "replies": 1,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
+   "18050308274819447": {
+    "ts": "2026-12-05T09:00:36+0000",
+    "m": {
+     "views": 296,
+     "likes": 1,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
+   "17982240165137165": {
+    "ts": "2026-12-05T08:01:05+0000",
+    "m": {
+     "views": 880,
+     "likes": 7,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
    "17983039020134504": {
     "ts": "2026-12-05T07:01:17+0000",
     "m": {
-     "views": 29,
-     "likes": 0,
+     "views": 202,
+     "likes": 1,
      "replies": 0,
      "reposts": 0,
      "quotes": 0,
@@ -16,8 +170,8 @@
    "18153062809560417": {
     "ts": "2026-12-05T06:00:53+0000",
     "m": {
-     "views": 134,
-     "likes": 0,
+     "views": 518,
+     "likes": 2,
      "replies": 0,
      "reposts": 1,
      "quotes": 0,
@@ -27,7 +181,7 @@
    "17886532929534060": {
     "ts": "2026-12-05T05:00:48+0000",
     "m": {
-     "views": 77,
+     "views": 188,
      "likes": 1,
      "replies": 1,
      "reposts": 0,
@@ -38,7 +192,7 @@
    "18027504824936046": {
     "ts": "2026-12-05T04:00:53+0000",
     "m": {
-     "views": 132,
+     "views": 252,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -49,7 +203,7 @@
    "18113350105920290": {
     "ts": "2026-12-05T03:00:30+0000",
     "m": {
-     "views": 143,
+     "views": 210,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -60,7 +214,7 @@
    "18062458850590694": {
     "ts": "2026-12-05T02:01:15+0000",
     "m": {
-     "views": 146,
+     "views": 230,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -71,7 +225,7 @@
    "18021222299985495": {
     "ts": "2026-12-05T01:00:30+0000",
     "m": {
-     "views": 387,
+     "views": 462,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -82,7 +236,7 @@
    "17915376858570425": {
     "ts": "2026-12-05T00:01:00+0000",
     "m": {
-     "views": 478,
+     "views": 603,
      "likes": 5,
      "replies": 0,
      "reposts": 0,
@@ -93,7 +247,7 @@
    "18233988337327231": {
     "ts": "2026-12-04T23:00:56+0000",
     "m": {
-     "views": 287,
+     "views": 326,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -104,7 +258,7 @@
    "18066429932638302": {
     "ts": "2026-12-04T22:01:07+0000",
     "m": {
-     "views": 253,
+     "views": 281,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -115,7 +269,7 @@
    "17920337814515632": {
     "ts": "2026-12-04T21:30:59+0000",
     "m": {
-     "views": 219,
+     "views": 243,
      "likes": 0,
      "replies": 1,
      "reposts": 0,
@@ -126,7 +280,7 @@
    "17938724460413171": {
     "ts": "2026-12-04T21:06:29+0000",
     "m": {
-     "views": 295,
+     "views": 323,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -137,7 +291,7 @@
    "18094021007392959": {
     "ts": "2026-12-04T20:30:46+0000",
     "m": {
-     "views": 480,
+     "views": 508,
      "likes": 7,
      "replies": 0,
      "reposts": 0,
@@ -148,7 +302,7 @@
    "18604011394071439": {
     "ts": "2026-12-04T20:00:27+0000",
     "m": {
-     "views": 251,
+     "views": 270,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -159,7 +313,7 @@
    "18083373827732088": {
     "ts": "2026-12-04T19:11:07+0000",
     "m": {
-     "views": 185,
+     "views": 201,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -170,7 +324,7 @@
    "17897658897617670": {
     "ts": "2026-12-04T10:33:55+0000",
     "m": {
-     "views": 433,
+     "views": 445,
      "likes": 3,
      "replies": 1,
      "reposts": 0,
@@ -181,7 +335,7 @@
    "18082141913430809": {
     "ts": "2026-12-04T10:00:40+0000",
     "m": {
-     "views": 323,
+     "views": 333,
      "likes": 1,
      "replies": 1,
      "reposts": 0,
@@ -192,7 +346,7 @@
    "18144702775620870": {
     "ts": "2026-12-04T06:00:37+0000",
     "m": {
-     "views": 361,
+     "views": 367,
      "likes": 0,
      "replies": 1,
      "reposts": 0,
@@ -203,7 +357,7 @@
    "18501508057110686": {
     "ts": "2026-12-04T05:00:56+0000",
     "m": {
-     "views": 246,
+     "views": 251,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -214,7 +368,7 @@
    "18170768989485267": {
     "ts": "2026-12-04T04:00:12+0000",
     "m": {
-     "views": 2655,
+     "views": 2674,
      "likes": 2,
      "replies": 1,
      "reposts": 0,
@@ -225,7 +379,7 @@
    "18134346979702077": {
     "ts": "2026-12-04T03:00:59+0000",
     "m": {
-     "views": 567,
+     "views": 575,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -236,7 +390,7 @@
    "18117223678869438": {
     "ts": "2026-12-04T02:00:31+0000",
     "m": {
-     "views": 451,
+     "views": 456,
      "likes": 2,
      "replies": 1,
      "reposts": 0,
@@ -247,7 +401,7 @@
    "18112256705191835": {
     "ts": "2026-12-04T01:00:50+0000",
     "m": {
-     "views": 891,
+     "views": 896,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -258,7 +412,7 @@
    "17967608799250157": {
     "ts": "2026-12-04T00:00:42+0000",
     "m": {
-     "views": 269,
+     "views": 274,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -269,7 +423,7 @@
    "18116925407159595": {
     "ts": "2026-12-03T23:30:35+0000",
     "m": {
-     "views": 1756,
+     "views": 1767,
      "likes": 5,
      "replies": 0,
      "reposts": 0,
@@ -280,7 +434,7 @@
    "18150109354571078": {
     "ts": "2026-12-03T23:00:38+0000",
     "m": {
-     "views": 540,
+     "views": 545,
      "likes": 3,
      "replies": 0,
      "reposts": 0,
@@ -291,7 +445,7 @@
    "17983092188920716": {
     "ts": "2026-12-03T22:30:54+0000",
     "m": {
-     "views": 1328,
+     "views": 1331,
      "likes": 4,
      "replies": 0,
      "reposts": 0,
@@ -302,7 +456,7 @@
    "17970571314238305": {
     "ts": "2026-12-03T22:00:25+0000",
     "m": {
-     "views": 303,
+     "views": 305,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -313,7 +467,7 @@
    "18431772907146078": {
     "ts": "2026-12-03T21:30:30+0000",
     "m": {
-     "views": 437,
+     "views": 439,
      "likes": 1,
      "replies": 3,
      "reposts": 0,
@@ -324,7 +478,7 @@
    "18107604512357224": {
     "ts": "2026-12-03T21:00:30+0000",
     "m": {
-     "views": 682,
+     "views": 684,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -335,7 +489,7 @@
    "18461779732122763": {
     "ts": "2026-12-03T20:30:24+0000",
     "m": {
-     "views": 179,
+     "views": 181,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -346,7 +500,7 @@
    "18134321356693100": {
     "ts": "2026-12-03T20:00:29+0000",
     "m": {
-     "views": 842,
+     "views": 845,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -357,7 +511,7 @@
    "18149370394569166": {
     "ts": "2026-12-03T15:00:45+0000",
     "m": {
-     "views": 402,
+     "views": 404,
      "likes": 0,
      "replies": 1,
      "reposts": 0,
@@ -368,7 +522,7 @@
    "18118486847244264": {
     "ts": "2026-12-03T12:31:18+0000",
     "m": {
-     "views": 460,
+     "views": 465,
      "likes": 2,
      "replies": 1,
      "reposts": 0,
@@ -379,7 +533,7 @@
    "18648305068000615": {
     "ts": "2026-12-03T10:00:56+0000",
     "m": {
-     "views": 401,
+     "views": 405,
      "likes": 2,
      "replies": 1,
      "reposts": 0,
@@ -390,7 +544,7 @@
    "18577232251072346": {
     "ts": "2026-12-02T22:56:44+0000",
     "m": {
-     "views": 344,
+     "views": 346,
      "likes": 0,
      "replies": 1,
      "reposts": 0,
@@ -401,7 +555,7 @@
    "18128936357314389": {
     "ts": "2026-12-02T21:00:16+0000",
     "m": {
-     "views": 314,
+     "views": 315,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -412,7 +566,7 @@
    "18006106823809602": {
     "ts": "2026-12-02T20:30:55+0000",
     "m": {
-     "views": 245,
+     "views": 246,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -423,7 +577,7 @@
    "18003569841043566": {
     "ts": "2026-12-02T19:56:15+0000",
     "m": {
-     "views": 345,
+     "views": 346,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -434,7 +588,7 @@
    "18044316599643685": {
     "ts": "2026-12-02T19:40:51+0000",
     "m": {
-     "views": 348,
+     "views": 349,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -445,7 +599,7 @@
    "17872992924661145": {
     "ts": "2026-12-02T18:30:24+0000",
     "m": {
-     "views": 998,
+     "views": 999,
      "likes": 0,
      "replies": 2,
      "reposts": 0,
@@ -456,7 +610,7 @@
    "18118323221122986": {
     "ts": "2026-12-02T16:00:32+0000",
     "m": {
-     "views": 636,
+     "views": 637,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -467,7 +621,7 @@
    "17914712940311017": {
     "ts": "2026-12-02T14:31:04+0000",
     "m": {
-     "views": 565,
+     "views": 567,
      "likes": 4,
      "replies": 1,
      "reposts": 0,
@@ -478,7 +632,7 @@
    "18020480777992139": {
     "ts": "2026-12-02T13:00:47+0000",
     "m": {
-     "views": 1330,
+     "views": 1332,
      "likes": 8,
      "replies": 0,
      "reposts": 0,
@@ -489,7 +643,7 @@
    "17920736223263639": {
     "ts": "2026-12-02T11:33:44+0000",
     "m": {
-     "views": 525,
+     "views": 526,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -500,7 +654,7 @@
    "18385437637235996": {
     "ts": "2026-12-02T11:02:18+0000",
     "m": {
-     "views": 410,
+     "views": 411,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -511,7 +665,7 @@
    "18052826363825248": {
     "ts": "2026-12-02T10:33:22+0000",
     "m": {
-     "views": 1227,
+     "views": 1229,
      "likes": 4,
      "replies": 0,
      "reposts": 0,
@@ -522,7 +676,7 @@
    "17906114457379188": {
     "ts": "2026-12-02T10:30:08+0000",
     "m": {
-     "views": 467,
+     "views": 468,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -566,7 +720,7 @@
    "18348403651256598": {
     "ts": "2026-12-02T07:00:39+0000",
     "m": {
-     "views": 1645,
+     "views": 1647,
      "likes": 4,
      "replies": 0,
      "reposts": 0,
@@ -577,7 +731,7 @@
    "18454932811131193": {
     "ts": "2026-12-02T06:00:43+0000",
     "m": {
-     "views": 288,
+     "views": 289,
      "likes": 2,
      "replies": 1,
      "reposts": 0,
@@ -588,7 +742,7 @@
    "18106367207651688": {
     "ts": "2026-12-02T05:01:52+0000",
     "m": {
-     "views": 358,
+     "views": 359,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -599,7 +753,7 @@
    "18103861616451446": {
     "ts": "2026-12-02T04:00:53+0000",
     "m": {
-     "views": 889,
+     "views": 890,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -610,7 +764,7 @@
    "18149851204608241": {
     "ts": "2026-12-02T03:00:11+0000",
     "m": {
-     "views": 372,
+     "views": 373,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -621,7 +775,7 @@
    "17921206404534726": {
     "ts": "2026-12-02T02:00:16+0000",
     "m": {
-     "views": 343,
+     "views": 344,
      "likes": 2,
      "replies": 1,
      "reposts": 0,
@@ -632,7 +786,7 @@
    "18078690041726957": {
     "ts": "2026-12-02T01:00:09+0000",
     "m": {
-     "views": 223,
+     "views": 224,
      "likes": 0,
      "replies": 2,
      "reposts": 0,
@@ -643,7 +797,7 @@
    "17999186634029285": {
     "ts": "2026-12-02T00:00:16+0000",
     "m": {
-     "views": 305,
+     "views": 306,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -654,7 +808,7 @@
    "18081673868766391": {
     "ts": "2026-12-01T23:30:47+0000",
     "m": {
-     "views": 8845,
+     "views": 8851,
      "likes": 4,
      "replies": 0,
      "reposts": 0,
@@ -665,7 +819,7 @@
    "17914326576303784": {
     "ts": "2026-12-01T23:03:09+0000",
     "m": {
-     "views": 888,
+     "views": 889,
      "likes": 6,
      "replies": 0,
      "reposts": 0,
@@ -676,7 +830,7 @@
    "18121111730277105": {
     "ts": "2026-12-01T22:00:47+0000",
     "m": {
-     "views": 404,
+     "views": 405,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -687,7 +841,7 @@
    "18172467238472500": {
     "ts": "2026-12-01T21:30:49+0000",
     "m": {
-     "views": 361,
+     "views": 362,
      "likes": 1,
      "replies": 3,
      "reposts": 0,
@@ -698,7 +852,7 @@
    "18135594691705134": {
     "ts": "2026-12-01T20:30:34+0000",
     "m": {
-     "views": 273,
+     "views": 274,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -709,7 +863,7 @@
    "18081204212729430": {
     "ts": "2026-12-01T20:01:05+0000",
     "m": {
-     "views": 1055,
+     "views": 1056,
      "likes": 4,
      "replies": 0,
      "reposts": 1,
@@ -9018,168 +9172,146 @@
      "quotes": 0,
      "shares": 0
     }
-   },
-   "17986087083109433": {
-    "ts": "2026-10-30T22:01:17+0000",
-    "m": {
-     "views": 302,
-     "likes": 0,
-     "replies": 1,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   "17874290949601583": {
-    "ts": "2026-10-30T21:22:25+0000",
-    "m": {
-     "views": 255,
-     "likes": 2,
-     "replies": 1,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   "18120799006991936": {
-    "ts": "2026-10-30T20:24:48+0000",
-    "m": {
-     "views": 2200,
-     "likes": 5,
-     "replies": 1,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   "17887367055689820": {
-    "ts": "2026-10-30T19:05:33+0000",
-    "m": {
-     "views": 403,
-     "likes": 4,
-     "replies": 1,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   "18207015985372826": {
-    "ts": "2026-10-30T18:41:22+0000",
-    "m": {
-     "views": 267,
-     "likes": 2,
-     "replies": 1,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   "18110054774246846": {
-    "ts": "2026-10-30T18:10:47+0000",
-    "m": {
-     "views": 496,
-     "likes": 2,
-     "replies": 1,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 1
-    }
-   },
-   "18136221454636905": {
-    "ts": "2026-10-30T17:40:44+0000",
-    "m": {
-     "views": 309,
-     "likes": 3,
-     "replies": 1,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   "17902173348606607": {
-    "ts": "2026-10-30T11:51:32+0000",
-    "m": {
-     "views": 4795,
-     "likes": 29,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   "18141260938538010": {
-    "ts": "2026-10-30T10:00:28+0000",
-    "m": {
-     "views": 696,
-     "likes": 3,
-     "replies": 1,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   "18191515030416315": {
-    "ts": "2026-10-30T00:00:36+0000",
-    "m": {
-     "views": 737,
-     "likes": 7,
-     "replies": 1,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   "18105444866375250": {
-    "ts": "2026-10-29T23:31:09+0000",
-    "m": {
-     "views": 665,
-     "likes": 2,
-     "replies": 3,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   "18108165565958052": {
-    "ts": "2026-10-29T22:30:47+0000",
-    "m": {
-     "views": 680,
-     "likes": 3,
-     "replies": 9,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   "18056385071588417": {
-    "ts": "2026-10-29T22:16:16+0000",
-    "m": {
-     "views": 996,
-     "likes": 2,
-     "replies": 1,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   "18231657970328783": {
-    "ts": "2026-10-29T22:09:05+0000",
-    "m": {
-     "views": 8524,
-     "likes": 27,
-     "replies": 7,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
    }
   },
   "instagram": {
+   "18002713595825513": {
+    "ts": "2026-12-05T19:13:43+0000",
+    "m": {
+     "views": 8,
+     "reach": 2,
+     "likes": 0,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0
+    },
+    "tipo_media": "REELS"
+   },
+   "18116906114596404": {
+    "ts": "2026-12-05T15:02:08+0000",
+    "m": {
+     "views": 5,
+     "reach": 4,
+     "likes": 0,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0
+    },
+    "tipo_media": "REELS"
+   },
+   "18121594262088393": {
+    "ts": "2026-12-05T13:56:44+0000",
+    "m": {
+     "views": 2,
+     "reach": 3,
+     "likes": 0,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0
+    },
+    "tipo_media": "REELS"
+   },
+   "18099446048654617": {
+    "ts": "2026-12-05T13:02:50+0000",
+    "m": {
+     "views": 8,
+     "reach": 4,
+     "likes": 0,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0
+    },
+    "tipo_media": "REELS"
+   },
+   "18421419526085193": {
+    "ts": "2026-12-05T12:30:56+0000",
+    "m": {
+     "views": 10,
+     "reach": 5,
+     "likes": 0,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0
+    },
+    "tipo_media": "REELS"
+   },
+   "18090683879312897": {
+    "ts": "2026-12-05T12:01:33+0000",
+    "m": {
+     "views": 8,
+     "reach": 5,
+     "likes": 0,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0
+    },
+    "tipo_media": "REELS"
+   },
+   "17969485961979714": {
+    "ts": "2026-12-05T11:43:12+0000",
+    "m": {
+     "views": 10,
+     "reach": 6,
+     "likes": 0,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0
+    },
+    "tipo_media": "REELS"
+   },
+   "18123002977963876": {
+    "ts": "2026-12-05T10:46:46+0000",
+    "m": {
+     "views": 5,
+     "reach": 4,
+     "likes": 0,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0
+    },
+    "tipo_media": "REELS"
+   },
+   "18130139905926480": {
+    "ts": "2026-12-05T10:01:23+0000",
+    "m": {
+     "views": 8,
+     "reach": 5,
+     "likes": 0,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0
+    },
+    "tipo_media": "REELS"
+   },
+   "18112018588951172": {
+    "ts": "2026-12-05T09:01:06+0000",
+    "m": {
+     "views": 12,
+     "reach": 7,
+     "likes": 0,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0
+    },
+    "tipo_media": "REELS"
+   },
+   "18121170287009160": {
+    "ts": "2026-12-05T08:01:34+0000",
+    "m": {
+     "views": 12,
+     "reach": 10,
+     "likes": 0,
+     "comments": 0,
+     "saved": 0,
+     "shares": 0
+    },
+    "tipo_media": "REELS"
+   },
    "18039066425666576": {
     "ts": "2026-12-05T07:01:47+0000",
     "m": {
-     "views": 0,
-     "reach": 1,
+     "views": 8,
+     "reach": 5,
      "likes": 0,
      "comments": 0,
      "saved": 0,
@@ -9190,8 +9322,8 @@
    "18121134859824918": {
     "ts": "2026-12-05T01:01:37+0000",
     "m": {
-     "views": 12,
-     "reach": 4,
+     "views": 13,
+     "reach": 6,
      "likes": 0,
      "comments": 0,
      "saved": 0,
@@ -9202,9 +9334,9 @@
    "18184616689432808": {
     "ts": "2026-12-05T00:02:24+0000",
     "m": {
-     "views": 10,
-     "reach": 3,
-     "likes": 0,
+     "views": 43,
+     "reach": 27,
+     "likes": 1,
      "comments": 0,
      "saved": 0,
      "shares": 0
@@ -9214,8 +9346,8 @@
    "18122959184583864": {
     "ts": "2026-12-04T23:01:26+0000",
     "m": {
-     "views": 6,
-     "reach": 3,
+     "views": 8,
+     "reach": 5,
      "likes": 0,
      "comments": 0,
      "saved": 0,
@@ -9226,8 +9358,8 @@
    "18137320735744883": {
     "ts": "2026-12-04T22:30:58+0000",
     "m": {
-     "views": 5,
-     "reach": 3,
+     "views": 6,
+     "reach": 4,
      "likes": 0,
      "comments": 0,
      "saved": 0,
@@ -9238,8 +9370,8 @@
    "18081277349572596": {
     "ts": "2026-12-04T22:02:23+0000",
     "m": {
-     "views": 3,
-     "reach": 2,
+     "views": 6,
+     "reach": 4,
      "likes": 0,
      "comments": 0,
      "saved": 0,
@@ -16084,15 +16216,15 @@
    {
     "tipo": "loca",
     "formato": "texto",
-    "n": 257,
-    "views": 669,
-    "views_total": 622332,
+    "n": 261,
+    "views": 645,
+    "views_total": 623709,
     "likes": 1,
-    "likes_total": 1003,
+    "likes_total": 1005,
     "replies": 0,
-    "replies_total": 153,
+    "replies_total": 154,
     "shares": 0,
-    "shares_total": 34,
+    "shares_total": 35,
     "reposts": 0,
     "reposts_total": 16,
     "seguidores_est": 0.56,
@@ -16103,11 +16235,11 @@
     "formato": "tarjeta",
     "n": 49,
     "views": 2058,
-    "views_total": 536268,
+    "views_total": 536656,
     "likes": 7,
     "likes_total": 2077,
     "replies": 0,
-    "replies_total": 83,
+    "replies_total": 82,
     "shares": 0,
     "shares_total": 167,
     "reposts": 0,
@@ -16118,13 +16250,13 @@
    {
     "tipo": "loca",
     "formato": "escudos",
-    "n": 59,
-    "views": 719,
-    "views_total": 67912,
+    "n": 63,
+    "views": 650,
+    "views_total": 69260,
     "likes": 1,
-    "likes_total": 161,
+    "likes_total": 163,
     "replies": 0,
-    "replies_total": 15,
+    "replies_total": 19,
     "shares": 0,
     "shares_total": 3,
     "reposts": 0,
@@ -16154,7 +16286,7 @@
     "formato": "texto",
     "n": 65,
     "views": 473,
-    "views_total": 42351,
+    "views_total": 42382,
     "likes": 1,
     "likes_total": 77,
     "replies": 0,
@@ -16171,7 +16303,7 @@
     "formato": "tarjeta",
     "n": 21,
     "views": 607,
-    "views_total": 15394,
+    "views_total": 15534,
     "likes": 2,
     "likes_total": 55,
     "replies": 0,
@@ -16186,16 +16318,16 @@
    {
     "tipo": "otros",
     "formato": "texto",
-    "n": 10,
-    "views": 1132.0,
-    "views_total": 15453,
-    "likes": 1.5,
+    "n": 9,
+    "views": 1150,
+    "views_total": 15179,
+    "likes": 2,
     "likes_total": 23,
-    "replies": 0.0,
-    "replies_total": 5,
-    "shares": 0.0,
+    "replies": 0,
+    "replies_total": 4,
+    "shares": 0,
     "shares_total": 0,
-    "reposts": 0.0,
+    "reposts": 0,
     "reposts_total": 0,
     "seguidores_est": 1.45,
     "seguidores_est_total": 8.11
@@ -16205,7 +16337,7 @@
     "formato": "escudos",
     "n": 17,
     "views": 456,
-    "views_total": 15759,
+    "views_total": 15777,
     "likes": 1,
     "likes_total": 37,
     "replies": 0,
@@ -16238,10 +16370,10 @@
     "tipo": "escalera",
     "formato": "texto",
     "n": 32,
-    "views": 497.5,
-    "views_total": 54872,
-    "likes": 1.5,
-    "likes_total": 118,
+    "views": 454.0,
+    "views_total": 54435,
+    "likes": 1.0,
+    "likes_total": 115,
     "replies": 1.0,
     "replies_total": 43,
     "shares": 0.0,
@@ -16256,7 +16388,7 @@
     "formato": "texto",
     "n": 18,
     "views": 825.0,
-    "views_total": 19538,
+    "views_total": 19543,
     "likes": 2.0,
     "likes_total": 41,
     "replies": 1.0,
@@ -16271,15 +16403,15 @@
    {
     "tipo": "combi de 1 partido",
     "formato": "escudos",
-    "n": 51,
-    "views": 1248,
-    "views_total": 88976,
+    "n": 49,
+    "views": 1250,
+    "views_total": 87827,
     "likes": 4,
-    "likes_total": 261,
+    "likes_total": 250,
     "replies": 0,
-    "replies_total": 28,
+    "replies_total": 26,
     "shares": 0,
-    "shares_total": 5,
+    "shares_total": 4,
     "reposts": 0,
     "reposts_total": 1,
     "seguidores_est": 0.74,
@@ -16397,11 +16529,50 @@
   ],
   "instagram": [
    {
+    "tipo": "combi de 1 partido",
+    "formato": "escudos",
+    "n": 62,
+    "views": 11.0,
+    "views_total": 733,
+    "likes": 0.0,
+    "likes_total": 0,
+    "shares": 0.0,
+    "shares_total": 1,
+    "saved": 0.0,
+    "saved_total": 0
+   },
+   {
     "tipo": "loca",
     "formato": "escudos",
-    "n": 60,
+    "n": 64,
     "views": 11.0,
-    "views_total": 766,
+    "views_total": 808,
+    "likes": 0.0,
+    "likes_total": 0,
+    "shares": 0.0,
+    "shares_total": 0,
+    "saved": 0.0,
+    "saved_total": 0
+   },
+   {
+    "tipo": "combi del día",
+    "formato": "texto",
+    "n": 23,
+    "views": 16,
+    "views_total": 357,
+    "likes": 0,
+    "likes_total": 0,
+    "shares": 0,
+    "shares_total": 0,
+    "saved": 0,
+    "saved_total": 0
+   },
+   {
+    "tipo": "escalera",
+    "formato": "texto",
+    "n": 36,
+    "views": 13.0,
+    "views_total": 508,
     "likes": 0.0,
     "likes_total": 0,
     "shares": 0.0,
@@ -16412,14 +16583,14 @@
    {
     "tipo": "GANADORES",
     "formato": "tarjeta",
-    "n": 51,
-    "views": 17,
-    "views_total": 1232,
-    "likes": 0,
-    "likes_total": 2,
-    "shares": 0,
+    "n": 52,
+    "views": 17.0,
+    "views_total": 1280,
+    "likes": 0.0,
+    "likes_total": 3,
+    "shares": 0.0,
     "shares_total": 1,
-    "saved": 0,
+    "saved": 0.0,
     "saved_total": 0
    },
    {
@@ -16427,7 +16598,7 @@
     "formato": "texto",
     "n": 22,
     "views": 10.0,
-    "views_total": 246,
+    "views_total": 249,
     "likes": 0.0,
     "likes_total": 0,
     "shares": 0.0,
@@ -16449,32 +16620,6 @@
     "saved_total": 0
    },
    {
-    "tipo": "escalera",
-    "formato": "texto",
-    "n": 35,
-    "views": 13,
-    "views_total": 500,
-    "likes": 0,
-    "likes_total": 0,
-    "shares": 0,
-    "shares_total": 0,
-    "saved": 0,
-    "saved_total": 0
-   },
-   {
-    "tipo": "combi del día",
-    "formato": "texto",
-    "n": 22,
-    "views": 16.5,
-    "views_total": 347,
-    "likes": 0.0,
-    "likes_total": 0,
-    "shares": 0.0,
-    "shares_total": 0,
-    "saved": 0.0,
-    "saved_total": 0
-   },
-   {
     "tipo": "multi",
     "formato": "texto",
     "n": 8,
@@ -16484,19 +16629,6 @@
     "likes_total": 0,
     "shares": 0.0,
     "shares_total": 0,
-    "saved": 0.0,
-    "saved_total": 0
-   },
-   {
-    "tipo": "combi de 1 partido",
-    "formato": "escudos",
-    "n": 60,
-    "views": 11.0,
-    "views_total": 723,
-    "likes": 0.0,
-    "likes_total": 0,
-    "shares": 0.0,
-    "shares_total": 1,
     "saved": 0.0,
     "saved_total": 0
    },
