@@ -25372,5 +25372,373 @@
     "cuotas": [
       1.57
     ]
+  },
+  {
+    "id": "2026-12-06-loca-th-0900-x100",
+    "fecha": "2026-12-06T09:00",
+    "texto": "🧨 COMBI POR 39,22 🧨\n\n🇮🇹 Lazio–Atalanta 15:00\n⏱️ +1,5 goles en la 2ª parte del Lazio–Atalanta · 🚀 Lazio marca 2+\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton–Fulham 15:00\n🦵 Jarrad Branthwaite comete 1+ faltas · 🏆 Everton gana una parte\n🇩🇪 FC Schalke 04–Borussia Dortmund 15:30\n🏆 Gana el Borussia Dortmund\n🇪🇸 Athletic Club–Real Madrid 16:15\n⏱️ +1,5 goles en la 2ª parte del Athletic Club–Real Madrid\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham–Arsenal 17:30\n⚖️ Tottenham o empate\n\n🎯 CUOTA 39,22 aprox. 💎 10€ → 392€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550223|Goals Over/Under - Second Half|Over 1.5",
+      "1550223|Total - Home|Over 1.5",
+      "1557501|Player Fouls Committed|Jarrad Branthwaite - 1",
+      "1557501|To Win Either Half|Home",
+      "1575246|Match Winner|Away",
+      "1570474|Goals Over/Under - Second Half|Over 1.5",
+      "1557506|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.67,
+      1.62,
+      2.0,
+      1.73,
+      1.62,
+      1.67,
+      1.8
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 39.22,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-06-loca-th-1000-escudos",
+    "fecha": "2026-12-06T10:00",
+    "texto": "🔥 COMBI EVERTON – FULHAM 🔥\n\n⭐ Everton vs Fulham · 15:00\n\n🦵 James Garner comete 1+ faltas\n🦵 Calvin Bassey comete 1+ faltas\n⚖️ Fulham o empate\n\n🎯 CUOTA 3,48 aprox. 💎 10€ → 34,80€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1557501|Player Fouls Committed|James Garner - 1",
+      "1557501|Player Fouls Committed|Calvin Bassey - 1",
+      "1557501|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.4,
+      1.4,
+      1.57
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Everton",
+      "visitante": "Fulham",
+      "id_l": 45,
+      "id_v": 36,
+      "logo_l": "https://media.api-sports.io/football/teams/45.png",
+      "logo_v": "https://media.api-sports.io/football/teams/36.png",
+      "fecha": "2026-12-06T15:00",
+      "liga": "Premier League"
+    },
+    "cuota_total": 3.48,
+    "cuota_calculada": true,
+    "cuota_bet365": 3.48,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-06-loca-th-1200-escudos",
+    "fecha": "2026-12-06T12:00",
+    "texto": "🔥 COMBI ESTAC TROYES – LYON 🔥\n\n⭐ Estac Troyes vs Lyon · 15:00\n\n✅ 💨 Zachary Athekame: 1+ tiros\n✅ 💨 Keito Nakamura: 2+ tiros\n✅ 🥇 Gana el Lyon\n\n🎯 CUOTA 5,10 aprox. 💎 10€ → 51,00€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1552845|Away Player Shots|Zachary Athekame - 1",
+      "1552845|Away Player Shots|Keito Nakamura - 2",
+      "1552845|Match Winner|Away"
+    ],
+    "cuotas": [
+      1.73,
+      1.4,
+      1.95
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Estac Troyes",
+      "visitante": "Lyon",
+      "id_l": 110,
+      "id_v": 80,
+      "logo_l": "https://media.api-sports.io/football/teams/110.png",
+      "logo_v": "https://media.api-sports.io/football/teams/80.png",
+      "fecha": "2026-12-06T15:00",
+      "liga": "Ligue 1"
+    },
+    "cuota_total": 5.1,
+    "cuota_calculada": true,
+    "cuota_bet365": 5.1,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-06-loca-th-1300-escudos",
+    "fecha": "2026-12-06T13:00",
+    "texto": "⚡ COMBI RENNES – STADE BRESTOIS 29 ⚡\n\n⭐ Rennes vs Stade Brestois 29 · 17:15\n\n🔫 Pathe Mboup: 2+ tiros\n🔫 Ludovic Ajorque: 2+ tiros\n↔️ Ambos marcan\n👑 Stade Brestois 29 gana una parte\n\n🎯 CUOTA 6,79 aprox. 💎 10€ → 67,90€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1552842|Away Player Shots|Pathe Mboup - 2",
+      "1552842|Away Player Shots|Ludovic Ajorque - 2",
+      "1552842|Both Teams Score|Yes",
+      "1552842|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      1.44,
+      1.4,
+      1.57,
+      2.1
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Rennes",
+      "visitante": "Stade Brestois 29",
+      "id_l": 94,
+      "id_v": 106,
+      "logo_l": "https://media.api-sports.io/football/teams/94.png",
+      "logo_v": "https://media.api-sports.io/football/teams/106.png",
+      "fecha": "2026-12-06T17:15",
+      "liga": "Ligue 1"
+    },
+    "cuota_total": 6.79,
+    "cuota_calculada": true,
+    "cuota_bet365": 6.79,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-06-loca-th-1400-escudos",
+    "fecha": "2026-12-06T14:00",
+    "texto": "🚨 COMBI GETAFE – VALENCIA 🚨\n\n⭐ Getafe vs Valencia · 18:30\n\n✅ 🌋 Gol en la 2ª parte del Getafe–Valencia\n✅ ⚖️ Valencia o empate\n✅ 🌋 +1,5 goles\n\n🎯 CUOTA 2,65 aprox. 💎 10€ → 26,50€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570477|Goals Over/Under - Second Half|Over 0.5",
+      "1570477|Double Chance|Draw/Away",
+      "1570477|Goals Over/Under|Over 1.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.44,
+      1.57
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Getafe",
+      "visitante": "Valencia",
+      "id_l": 546,
+      "id_v": 532,
+      "logo_l": "https://media.api-sports.io/football/teams/546.png",
+      "logo_v": "https://media.api-sports.io/football/teams/532.png",
+      "fecha": "2026-12-06T18:30",
+      "liga": "La Liga"
+    },
+    "cuota_total": 2.65,
+    "cuota_calculada": true,
+    "cuota_bet365": 2.65,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-06-loca-th-1600-x50",
+    "fecha": "2026-12-06T16:00",
+    "texto": "💰🚀 LA DE x36,69 💰🚀\n\n🇪🇸 Athletic Club–Real Madrid 16:15\n💥 Kylian Mbappe marca\n🇫🇷 Rennes–Stade Brestois 29 17:15\n🔒 Stade Brestois 29 o empate\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham–Arsenal 17:30\n🦵 Mateus Fernandes comete 2+ faltas · 🔁 Ambos marcan\n🇮🇹 Juventus–Udinese 18:00\n💥 Juventus marca 2+\n🇪🇸 Getafe–Valencia 18:30\n💥 Valencia marca · 💣 +1,5 goles\n🇮🇹 AC Milan–Parma 20:45\n🔫 Enrico Del Prato: 1+ tiros\n\n🎯 CUOTA 36,69 aprox. 💎 10€ → 367€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570474|Anytime Goal Scorer|Kylian Mbappe",
+      "1552842|Double Chance|Draw/Away",
+      "1557506|Player Fouls Committed|Mateus Fernandes - 2",
+      "1557506|Both Teams Score|Yes",
+      "1550222|Total - Home|Over 1.5",
+      "1570477|Total - Away|Over 0.5",
+      "1570477|Goals Over/Under|Over 1.5",
+      "1550217|Away Player Shots|Enrico Del Prato - 1"
+    ],
+    "cuotas": [
+      1.53,
+      1.73,
+      1.53,
+      1.75,
+      1.57,
+      1.5,
+      1.57,
+      1.67
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 36.69,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-06-loca-th-1700-tapados",
+    "fecha": "2026-12-06T17:00",
+    "texto": "🃏 LA DE LOS TAPADOS 🃏\n\nHoy vamos con los que nadie ve 👀\n\n🇫🇷 Rennes – Stade Brestois 29 ➜ ✅ 🔒 Stade Brestois 29 o empate @1,73\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham – Arsenal ➜ ✅ 🔒 Tottenham o empate @1,80\n🇮🇹 Juventus – Udinese ➜ ✅ 🔒 Udinese o empate @2,75\n🇪🇸 Atletico Madrid – Real Betis ➜ ✅ 🔒 Real Betis o empate @2,30\n\n🎯 CUOTA 19,70 💎 · 10€ → 197€\n\n🤫 Si sale esta, nos retiramos 🤫",
+    "sel": [
+      "1552842|Double Chance|Draw/Away",
+      "1557506|Double Chance|Home/Draw",
+      "1550222|Double Chance|Draw/Away",
+      "1570475|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.73,
+      1.8,
+      2.75,
+      2.3
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 19.7,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "ganadores_img": {
+      "titulo": "LA DE LOS TAPADOS",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/106.png",
+          "nombre": "Stade Brestois 29",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/47.png",
+          "nombre": "Tottenham",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/494.png",
+          "nombre": "Udinese",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/543.png",
+          "nombre": "Real Betis",
+          "pick": "O EMPATE",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
+  },
+  {
+    "id": "2026-12-06-loca-th-1800-x500",
+    "fecha": "2026-12-06T18:00",
+    "texto": "🤑 COMBI x466 🤑\n\n🇪🇸 Getafe–Valencia 18:30\n📐 Getafe más de 4,5 córners · 💪 Valencia gana una parte\n🇮🇹 AC Milan–Parma 20:45\n🔥 +1,5 goles en la 2ª parte del AC Milan–Parma · 🚀 Parma marca · 🚀 Adrien Rabiot marca\n🇫🇷 Marseille–Nice 20:45\n💪 Nice gana una parte · 🚀 Amine Gouiri marca\n🇪🇸 Atletico Madrid–Real Betis 21:00\n📐 Real Betis más de 3,5 córners · 🤝 Real Betis o empate\n\n🎯 CUOTA 466 aprox. 💎 10€ → 4.662€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1570477|Home Corners Over/Under|Over 4.5",
+      "1570477|To Win Either Half|Away",
+      "1550217|Goals Over/Under - Second Half|Over 1.5",
+      "1550217|Total - Away|Over 0.5",
+      "1550217|Anytime Goal Scorer|Adrien Rabiot",
+      "1552839|To Win Either Half|Away",
+      "1552839|Anytime Goal Scorer|Amine Gouiri",
+      "1570475|Away Corners Over/Under|Over 3.5",
+      "1570475|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.8,
+      2.0,
+      1.8,
+      2.0,
+      2.75,
+      2.0,
+      2.25,
+      1.83,
+      2.3
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 466.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-06-loca-th-1900-x100",
+    "fecha": "2026-12-06T19:00",
+    "texto": "💰🚀 COMBI POR 48,31 💰🚀\n\n🇮🇹 AC Milan–Parma 20:45\n✅ 🎯 Enrico Del Prato: 1+ tiros · ✅ 🔥 +1,5 goles en la 2ª parte del AC Milan–Parma\n🇫🇷 Marseille–Nice 20:45\n✅ 🎯 Mohamed Amoura: 2+ tiros · ✅ ⚡ Nice gana una parte\n🇪🇸 Atletico Madrid–Real Betis 21:00\n✅ ⚡ Real Betis gana una parte · ✅ 💥 Real Betis marca 2+\n\n🎯 CUOTA 48,31 aprox. 💎 10€ → 483€\n✅ 🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1550217|Away Player Shots|Enrico Del Prato - 1",
+      "1550217|Goals Over/Under - Second Half|Over 1.5",
+      "1552839|Away Player Shots|Mohamed Amoura - 2",
+      "1552839|To Win Either Half|Away",
+      "1570475|To Win Either Half|Away",
+      "1570475|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.67,
+      1.8,
+      1.62,
+      2.0,
+      2.62,
+      3.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 48.31,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-06-loca-th-2000-x1000",
+    "fecha": "2026-12-06T20:00",
+    "texto": "🤑💸 LA MILLONARIA x263 🤑💸\n\n🇮🇹 AC Milan–Parma 20:45\n↔️ Ambos marcan · ↔️ Gana el AC Milan y ambos marcan · 💥 Adrien Rabiot marca\n🇫🇷 Marseille–Nice 20:45\n💥 Amine Gouiri marca · 🥇 Nice gana una parte\n🇪🇸 Atletico Madrid–Real Betis 21:00\n🔒 Real Betis o empate · 🚩 Real Betis más córners\n\n🎯 CUOTA 263 aprox. 💎 10€ → 2.632€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1550217|Both Teams Score|Yes",
+      "1550217|Results/Both Teams Score|Home/Yes",
+      "1550217|Anytime Goal Scorer|Adrien Rabiot",
+      "1552839|Anytime Goal Scorer|Amine Gouiri",
+      "1552839|To Win Either Half|Away",
+      "1570475|Double Chance|Draw/Away",
+      "1570475|Corners 1x2|Away"
+    ],
+    "cuotas": [
+      2.1,
+      2.88,
+      2.75,
+      2.25,
+      2.0,
+      2.3,
+      3.75
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 263.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]

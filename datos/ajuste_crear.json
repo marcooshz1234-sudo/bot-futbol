@@ -14,7 +14,7 @@
   "corners+tiros/partido": -0.1166,
   "goleador+goles/partido": 0.1004,
   "goleador+jugador/partido": -0.1984,
-  "goleador+resultado/partido": -0.0715,
+  "goleador+resultado/partido": -0.0717,
   "goles+goles/partido": -0.0428,
   "goles+jugador/contrario": 0.0248,
   "goles+jugador/mismo": 0.1181,
@@ -27,11 +27,11 @@
   "jugador+jugador/contrario": 0.0186,
   "jugador+jugador/partido": -0.0148,
   "jugador+resultado/contrario": 0.057,
-  "jugador+resultado/mismo": 0.0841,
+  "jugador+resultado/mismo": 0.0842,
   "jugador+resultado/partido": 0.0694,
-  "jugador+tiros/contrario": -0.1009,
-  "jugador+tiros/mismo": -0.1009,
-  "jugador+tiros/partido": -0.0998,
+  "jugador+tiros/contrario": -0.101,
+  "jugador+tiros/mismo": -0.101,
+  "jugador+tiros/partido": -0.0997,
   "resultado+tarjetas/contrario": -0.0144,
   "resultado+tarjetas/mismo": 0.0107,
   "resultado+tarjetas/partido": 0.019,
@@ -39,8 +39,8 @@
   "resultado+tiros/mismo": 0.0342,
   "resultado+tiros/partido": -0.1156
  },
- "beta": 0.772,
- "n": 191,
+ "beta": 0.771,
+ "n": 195,
  "error_antes": 10.5,
- "error_ahora": 2.1
+ "error_ahora": 2.0
 }

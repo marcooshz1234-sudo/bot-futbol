@@ -8861,5 +8861,130 @@
     0.97
    ]
   ]
+ },
+ {
+  "id": "2026-12-06-loca-th-1000-escudos",
+  "fecha": "2026-12-06T10:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557501|Player Fouls Committed|James Garner - 1",
+   "1557501|Player Fouls Committed|Calvin Bassey - 1",
+   "1557501|Double Chance|Draw/Away"
+  ],
+  "cuotas": [
+   1.4,
+   1.4,
+   1.57
+  ],
+  "real": 3.48,
+  "multiplicando": 3.077,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-06-loca-th-1200-escudos",
+  "fecha": "2026-12-06T12:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1552845|Away Player Shots|Zachary Athekame - 1",
+   "1552845|Away Player Shots|Keito Nakamura - 2",
+   "1552845|Match Winner|Away"
+  ],
+  "cuotas": [
+   1.73,
+   1.4,
+   1.95
+  ],
+  "real": 5.1,
+  "multiplicando": 4.723,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-06-loca-th-1300-escudos",
+  "fecha": "2026-12-06T13:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1552842|Away Player Shots|Pathe Mboup - 2",
+   "1552842|Away Player Shots|Ludovic Ajorque - 2",
+   "1552842|Both Teams Score|Yes",
+   "1552842|To Win Either Half|Away"
+  ],
+  "cuotas": [
+   1.44,
+   1.4,
+   1.57,
+   2.1
+  ],
+  "real": 6.79,
+  "multiplicando": 6.647,
+  "aj": 0.8548541442686931,
+  "parejas": [
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-06-loca-th-1400-escudos",
+  "fecha": "2026-12-06T14:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1570477|Goals Over/Under - Second Half|Over 0.5",
+   "1570477|Double Chance|Draw/Away",
+   "1570477|Goals Over/Under|Over 1.5"
+  ],
+  "cuotas": [
+   1.4,
+   1.44,
+   1.57
+  ],
+  "real": 2.65,
+  "multiplicando": 3.165,
+  "aj": 0.7950777398789425,
+  "parejas": []
  }
 ]
