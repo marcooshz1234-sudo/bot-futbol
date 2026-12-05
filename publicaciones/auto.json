@@ -22635,10 +22635,10 @@
       "1557500|Anytime Goal Scorer|Alexander Isak"
     ],
     "cuotas": [
-      1.8,
-      1.4,
+      1.44,
+      1.44,
       1.62,
-      1.67,
+      1.73,
       2.0,
       2.1
     ],
@@ -22659,7 +22659,8 @@
     "cuota_bet365": 13.15,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-05T08:31"
   },
   {
     "id": "2026-12-05-pick-seguro",
