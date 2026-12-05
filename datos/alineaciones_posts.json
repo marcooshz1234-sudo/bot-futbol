@@ -1,12 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-24-loca-th-noche-2200-duelo|1635641|Away Player Shots|Andres Andrade - 2|M. Usor",
-  "clave|2026-11-24-loca-th-noche-2200-duelo|1635641|Away Player Shots|Andres Andrade - 2|S. Horvath",
-  "clave|2026-11-24-loca-th-noche-2230-x50|1635611|Total - Away|Over 0.5|S. Guirassy",
-  "clave|2026-11-24-loca-th-noche-2230-x50|1635641|Away Player Shots|Sascha Horvath - 1|M. Usor",
-  "clave|2026-11-24-loca-th-noche-2230-x50|1635641|Away Player Shots|Sascha Horvath - 1|S. Horvath",
-  "clave|2026-11-24-loca-th-noche-2230-x50|1635649|Total - Away|Over 0.5|A. Koita",
-  "clave|2026-11-24-loca-th-noche-2300-hora|1635611|Away Player Shots|Jobe Bellingham - 1|S. Guirassy",
   "clave|2026-11-24-loca-th-noche-2300-hora|1635649|Total - Away|Over 0.5|A. Koita",
   "clave|2026-11-24-pick-claude-1|1635611|Away Player Shots|Serhou Guirassy - 2|S. Guirassy",
   "clave|2026-11-24-pick-seguro-4|1635731|Total - Home|Over 0.5|Cristian Jesús Martínez",
@@ -486,6 +479,13 @@
   "clave|2026-12-04-pick-seguro-3|1575239|Away Player Shots Total|Over 8.5|R. Obermair",
   "clave|2026-12-04-pick-seguro-4|1552844|Away Player Shots|Ferran Torres - 3|D. Doué",
   "clave|2026-12-04-pick-seguro-4|1552844|Away Player Shots|Ferran Torres - 3|Fabián Ruiz",
+  "clave|2026-12-05-ganadores-resto|1550224|Match Winner|Away|Luis Milla",
+  "clave|2026-12-05-loca-th-0500-x50|1550224|Home Player Shots|Samuele Birindelli - 1|E. Akinsanmiro",
+  "clave|2026-12-05-loca-th-0800-escudos|1550224|Home Player Shots|Leonardo Colombo - 1|E. Akinsanmiro",
+  "clave|2026-12-05-loca-th-0800-escudos|1550224|Home Player Shots|Samuele Birindelli - 1|E. Akinsanmiro",
+  "clave|2026-12-05-loca-th-0800-escudos|1550224|Match Winner|Away|Luis Milla",
+  "clave|2026-12-05-loca-th-0800-escudos|1550224|Total - Home|Over 0.5|E. Akinsanmiro",
+  "clave|2026-12-05-pick-tip-2|1550224|Match Winner|Away|Luis Milla",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -2961,73 +2961,217 @@
    }
   },
   "1550224": {
-   "hora": "2026-12-05T14:25:36.172132+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-05T14:35:47.025820+01:00",
+   "xi": [
+    "D. Thiam",
+    "E. Kouadio",
+    "J. Ziółkowski",
+    "L. Lucchesi",
+    "S. Birindelli",
+    "L. Colombo",
+    "M. Pessina",
+    "Ricardo Mangas",
+    "Dany Mota",
+    "Jay Robinson",
+    "Gustavo Varela",
+    "J. Butez",
+    "Yan Couto",
+    "Jacobo Ramón Naveros",
+    "T. Chalobah",
+    "Álex Valle",
+    "M. Perrone",
+    "S. Ricci",
+    "L. da Cunha",
+    "N. Paz",
+    "M. Caqueret",
+    "T. Douvikas"
+   ],
+   "banquillo": [
+    "A. Carboni",
+    "A. Bakoune",
+    "A. Colpani",
+    "P. Cutrone",
+    "M. Folorunsho",
+    "S. Goglichidze",
+    "Y. Maye",
+    "M. Mout",
+    "M. Ondoa",
+    "A. Strajnar",
+    "N. Törnqvist",
+    "I. Touré",
+    "E. Zeballos",
+    "Robert Sánchez",
+    "I. Smolčić",
+    "M. Vigorito",
+    "Matteo Papaccioli",
+    "M. Liberali",
+    "A. Lahdo",
+    "M. Kempf",
+    "Willy Kambwala Ndengushi",
+    "Kaiki",
+    "E. Goldaniga",
+    "A. Dossena",
+    "M. Baturina",
+    "J. Addai",
+    "Assane Diao"
+   ],
+   "equipos": {
+    "1579": [
+     {
+      "n": "D. Thiam",
+      "pos": "G"
+     },
+     {
+      "n": "E. Kouadio",
+      "pos": "D"
+     },
+     {
+      "n": "J. Ziółkowski",
+      "pos": "D"
+     },
+     {
+      "n": "L. Lucchesi",
+      "pos": "D"
+     },
+     {
+      "n": "S. Birindelli",
+      "pos": "M"
+     },
+     {
+      "n": "L. Colombo",
+      "pos": "M"
+     },
+     {
+      "n": "M. Pessina",
+      "pos": "M"
+     },
+     {
+      "n": "Ricardo Mangas",
+      "pos": "M"
+     },
+     {
+      "n": "Dany Mota",
+      "pos": "M"
+     },
+     {
+      "n": "Jay Robinson",
+      "pos": "M"
+     },
+     {
+      "n": "Gustavo Varela",
+      "pos": "F"
+     }
+    ],
+    "895": [
+     {
+      "n": "J. Butez",
+      "pos": "G"
+     },
+     {
+      "n": "Yan Couto",
+      "pos": "D"
+     },
+     {
+      "n": "Jacobo Ramón Naveros",
+      "pos": "D"
+     },
+     {
+      "n": "T. Chalobah",
+      "pos": "D"
+     },
+     {
+      "n": "Álex Valle",
+      "pos": "D"
+     },
+     {
+      "n": "M. Perrone",
+      "pos": "M"
+     },
+     {
+      "n": "S. Ricci",
+      "pos": "M"
+     },
+     {
+      "n": "L. da Cunha",
+      "pos": "M"
+     },
+     {
+      "n": "N. Paz",
+      "pos": "M"
+     },
+     {
+      "n": "M. Caqueret",
+      "pos": "M"
+     },
+     {
+      "n": "T. Douvikas",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1575241": {
-   "hora": "2026-12-05T14:25:36.172132+01:00",
+   "hora": "2026-12-05T14:35:47.025820+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1575244": {
-   "hora": "2026-12-05T14:25:36.172132+01:00",
+   "hora": "2026-12-05T14:35:47.025820+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1575240": {
-   "hora": "2026-12-05T14:25:36.172132+01:00",
+   "hora": "2026-12-05T14:35:47.025820+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1575242": {
-   "hora": "2026-12-05T14:25:36.172132+01:00",
+   "hora": "2026-12-05T14:35:47.025820+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1575245": {
-   "hora": "2026-12-05T14:25:36.172132+01:00",
+   "hora": "2026-12-05T14:35:47.025820+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1557497": {
-   "hora": "2026-12-05T14:25:36.172132+01:00",
+   "hora": "2026-12-05T14:35:47.025820+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1557503": {
-   "hora": "2026-12-05T14:25:36.172132+01:00",
+   "hora": "2026-12-05T14:35:47.025820+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1557502": {
-   "hora": "2026-12-05T14:25:36.172132+01:00",
+   "hora": "2026-12-05T14:35:47.025820+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1563310": {
-   "hora": "2026-12-05T14:25:36.172132+01:00",
+   "hora": "2026-12-05T14:35:47.025820+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1557498": {
-   "hora": "2026-12-05T14:25:36.172132+01:00",
+   "hora": "2026-12-05T14:35:47.025820+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1563308": {
-   "hora": "2026-12-05T14:25:36.172132+01:00",
+   "hora": "2026-12-05T14:35:47.025820+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
