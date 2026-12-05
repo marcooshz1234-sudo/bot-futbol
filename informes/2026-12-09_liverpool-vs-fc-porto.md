@@ -1,10 +1,10 @@
 # Liverpool – FC Porto
 **Champions League** · League Stage - 6 · 09/12/2026 21:00 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:56_
+_Actualizadas: 05/12 15:24_
 
 - **1X2:** 1 **1.48**  ·  X **4.33**  ·  2 **6.25**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.20**  ·  X2 **2.62**
@@ -13,8 +13,8 @@ _Actualizadas: 04/12 08:56_
     - 1,5: más **1.14** · menos **5.50**
     - 2,5: más **1.50** · menos **2.62**
     - 3,5: más **2.20** · menos **1.67**
-    - 4,5: más **3.75** · menos **1.28**
-    - 5,5: más **6.50** · menos **1.11**
+    - 4,5: más **4.00** · menos **1.25**
+    - 5,5: más **7.00** · menos **1.10**
     - 6,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.22** · menos **4.00**

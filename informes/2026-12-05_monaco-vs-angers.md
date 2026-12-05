@@ -1,54 +1,53 @@
 # Monaco – Angers
 **Ligue 1** · Regular Season - 13 · 05/12/2026 20:45 (hora España) · Stade Louis II
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 04:15_
+_Actualizadas: 05/12 15:22_
 
-- **1X2:** 1 **1.25**  ·  X **6.25**  ·  2 **10.00**
-- **Doble oportunidad:** 1X **1.06**  ·  12 **1.12**  ·  X2 **3.75**
-- **Ambos marcan:** Sí **1.95**  ·  No **1.80**
+- **1X2:** 1 **1.25**  ·  X **6.00**  ·  2 **11.00**
+- **Doble oportunidad:** 1X **1.05**  ·  12 **1.12**  ·  X2 **3.75**
+- **Ambos marcan:** Sí **2.00**  ·  No **1.75**
 - **Goles más/menos:**
-    - 1,5: más **1.14** · menos **5.50**
-    - 2,5: más **1.50** · menos **2.62**
-    - 3,5: más **2.20** · menos **1.67**
-    - 4,5: más **3.75** · menos **1.28**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.53** · menos **2.50**
+    - 3,5: más **2.30** · menos **1.62**
+    - 4,5: más **4.00** · menos **1.25**
     - 5,5: más **7.00** · menos **1.10**
-    - 6,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.10** · menos **1.67**
-    - 2,5: más **4.50** · menos **1.18**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
     - 3,5: más **13.00** · menos **1.04**
 - **Goles del local:**
     - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.30** · menos **3.40**
-    - 2,5: más **1.91** · menos **1.80**
+    - 2,5: más **2.00** · menos **1.73**
     - 3,5: más **3.50** · menos **1.28**
     - 4,5: más **7.00** · menos **1.10**
 - **Goles del visitante:**
-    - 0,5: más **1.80** · menos **1.91**
-    - 1,5: más **5.00** · menos **1.17**
+    - 0,5: más **1.83** · menos **1.83**
+    - 1,5: más **5.50** · menos **1.14**
 - **Córners más/menos:**
-    - 9,5: más **1.82** · menos **1.98**
+    - 9,5: más **1.80** · menos **1.91**
 - **Córners 1X2:** 1 **1.25**  ·  X **10.00**  ·  2 **4.50**
 - **Tarjetas más/menos:**
     - 2,5: más **1.67** · menos **2.10**
     - 3,5: más **2.20** · menos **1.62**
-- **1X2 descanso:** 1 **1.62**  ·  X **2.88**  ·  2 **9.00**
+- **1X2 descanso:** 1 **1.62**  ·  X **2.75**  ·  2 **9.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**
     - 1,5: más **1.73** · menos **2.00**
     - 2,5: más **3.25** · menos **1.33**
     - 3,5: más **7.00** · menos **1.10**
-- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
 - **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
-- **To Win Either Half:** 1 **1.14**  ·  2 **4.33**
-- **To Score In Both Halves By Teams:** 1 **1.80**  ·  2 **9.00**
-- **Win Both Halves:** 1 **2.50**  ·  2 **41.00**
-- **Results/Both Teams Score:** Home/Yes **2.75**  ·  Draw/Yes **7.50**  ·  Away/Yes **17.00**  ·  Home/No **2.10**  ·  Draw/No **19.00**  ·  Away/No **19.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **3.75**  ·  u/yes 2.5 **12.00**  ·  u/no 2.5 **3.10**
+- **To Win Either Half:** 1 **1.14**  ·  2 **4.50**
+- **To Score In Both Halves By Teams:** 1 **1.80**  ·  2 **10.00**
+- **Win Both Halves:** 1 **2.50**  ·  2 **51.00**
+- **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **7.50**  ·  Away/Yes **19.00**  ·  Home/No **2.00**  ·  Draw/No **17.00**  ·  Away/No **19.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **3.75**  ·  u/yes 2.5 **12.00**  ·  u/no 2.5 **3.00**
 - **Home Corners Over/Under:**
     - 6,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
@@ -69,10 +68,10 @@ _Actualizadas: 05/12 04:15_
 - **Away Player Shots Total:**
     - 8,5: más **1.83** · menos **1.83**
 - **Home Player Shots:** Matthis Abline - 1 **1.01**  ·  Mika Biereth - 1 **1.08**  ·  Paris Brunner - 1 **1.01**  ·  Takumi Minamino - 1 **1.04**  ·  Alexandr Golovin - 1 **1.05**  ·  Safouane Benzahra - 1 **1.18**  ·  Anis Soubeir - 1 **1.40**  ·  Stanis Idumbo-Muzambo - 1 **1.01**  ·  Edan Diop - 1 **1.14**  ·  Lamine Camara - 1 **1.14**  ·  Mamadou Coulibaly - 1 **1.33**  ·  Denis Zakaria - 1 **1.40**  ·  Pape Cabral - 1 **1.01**  ·  Vanderson Campos - 1 **1.53**  ·  Jordan Teze - 1 **1.62**  ·  Flavio Nazinho - 1 **1.40**  ·  Eric Dier - 1 **2.10**  ·  Ilane Toure - 1 **1.62**  ·  Samuel Nibombe - 1 **1.73**  ·  Christian Mawissa Elebi - 1 **3.25**  ·  Mohammed Salisu - 1 **1.62**  ·  Sadibou Sane - 1 **1.73**  ·  Folarin Balogun - 2 **1.05**  ·  Matthis Abline - 2 **1.10**  ·  Mika Biereth - 2 **1.44**  ·  Paris Brunner - 2 **1.10**  ·  Takumi Minamino - 2 **1.25**  ·  Alexandr Golovin - 2 **1.30**  ·  Safouane Benzahra - 2 **1.80**  ·  Anis Soubeir - 2 **2.75**  ·  Stanis Idumbo-Muzambo - 2 **1.12**  ·  Edan Diop - 2 **1.62**  ·  Lamine Camara - 2 **1.62**  ·  Mamadou Coulibaly - 2 **2.38**  ·  Denis Zakaria - 2 **2.75**  ·  Pape Cabral - 2 **1.12**  ·  Vanderson Campos - 2 **3.40**  ·  Jordan Teze - 2 **3.75**  ·  Flavio Nazinho - 2 **2.75**  ·  Eric Dier - 2 **6.00**  ·  Ilane Toure - 2 **3.75**  ·  Samuel Nibombe - 2 **4.33**  ·  Christian Mawissa Elebi - 2 **13.00**  ·  Mohammed Salisu - 2 **3.75**  ·  Sadibou Sane - 2 **4.33**  ·  Folarin Balogun - 3 **1.18**  ·  Matthis Abline - 3 **1.33**  ·  Mika Biereth - 3 **2.20**  ·  Paris Brunner - 3 **1.33**  ·  Takumi Minamino - 3 **1.73**  ·  Alexandr Golovin - 3 **1.83**  ·  Safouane Benzahra - 3 **3.40**  ·  Anis Soubeir - 3 **6.50**  ·  Stanis Idumbo-Muzambo - 3 **1.40**  ·  Edan Diop - 3 **2.75**  ·  Lamine Camara - 3 **2.75**  ·  Mamadou Coulibaly - 3 **5.50**  ·  Denis Zakaria - 3 **6.50**  ·  Pape Cabral - 3 **1.40**  ·  Vanderson Campos - 3 **9.00**  ·  Jordan Teze - 3 **11.00**  ·  Flavio Nazinho - 3 **6.50**  ·  Eric Dier - 3 **19.00**  ·  Ilane Toure - 3 **11.00**  ·  Samuel Nibombe - 3 **13.00**  ·  Mohammed Salisu - 3 **11.00**  ·  Sadibou Sane - 3 **13.00**  ·  Folarin Balogun - 4 **1.44**  ·  Matthis Abline - 4 **1.80**  ·  Mika Biereth - 4 **4.00**  ·  Paris Brunner - 4 **1.80**  ·  Takumi Minamino - 4 **2.75**  ·  Alexandr Golovin - 4 **3.25**  ·  Safouane Benzahra - 4 **7.00**  ·  Anis Soubeir - 4 **17.00**  ·  Stanis Idumbo-Muzambo - 4 **1.91**  ·  Edan Diop - 4 **5.50**  ·  Lamine Camara - 4 **5.50**  ·  Mamadou Coulibaly - 4 **13.00**  ·  Denis Zakaria - 4 **17.00**  ·  Pape Cabral - 4 **1.91**  ·  Vanderson Campos - 4 **21.00**  ·  Jordan Teze - 4 **21.00**  ·  Flavio Nazinho - 4 **17.00**  ·  Ilane Toure - 4 **21.00**  ·  Folarin Balogun - 5 **2.00**  ·  Matthis Abline - 5 **2.62**  ·  Mika Biereth - 5 **8.00**  ·  Paris Brunner - 5 **2.62**  ·  Takumi Minamino - 5 **5.00**  ·  Alexandr Golovin - 5 **5.50**  ·  Safouane Benzahra - 5 **15.00**  ·  Stanis Idumbo-Muzambo - 5 **3.00**  ·  Edan Diop - 5 **13.00**  ·  Lamine Camara - 5 **13.00**  ·  Mamadou Coulibaly - 5 **21.00**  ·  Folarin Balogun - 6 **3.00**  ·  Matthis Abline - 6 **4.33**  ·  Mika Biereth - 6 **17.00**  ·  Paris Brunner - 6 **4.33**  ·  Takumi Minamino - 6 **10.00**  ·  Alexandr Golovin - 6 **11.00**  ·  Stanis Idumbo-Muzambo - 6 **5.00**  ·  Folarin Balogun - 7 **4.50**  ·  Matthis Abline - 7 **8.00**  ·  Paris Brunner - 7 **8.00**  ·  Takumi Minamino - 7 **19.00**  ·  Alexandr Golovin - 7 **21.00**  ·  Folarin Balogun - 8 **8.00**  ·  Matthis Abline - 8 **15.00**  ·  Paris Brunner - 8 **15.00**  ·  Folarin Balogun - 9 **15.00**  ·  Matthis Abline - 9 **21.00**  ·  Pape Cabral - 5 **3.00**  ·  Edan Diop - 6 **21.00**  ·  Lamine Camara - 6 **21.00**  ·  Mohammed Salisu - 4 **21.00**  ·  Paris Brunner - 9 **21.00**  ·  Pape Cabral - 6 **5.00**  ·  Pape Cabral - 7 **9.00**  ·  Stanis Idumbo-Muzambo - 7 **9.00**  ·  Pape Cabral - 8 **17.00**  ·  Stanis Idumbo-Muzambo - 8 **17.00**  ·  Mathys Detourbet - 2 **1.62**  ·  Mathys Detourbet - 1 **1.14**  ·  Mathys Detourbet - 3 **2.75**  ·  Mathys Detourbet - 4 **5.50**  ·  Mathys Detourbet - 5 **13.00**  ·  Mathys Detourbet - 6 **21.00**  ·  Folarin Balogun - 10 **21.00**
-- **Away Player Shots:** Mamadou Simbakoli - 1 **1.22**  ·  Jim Allevinah - 1 **1.17**  ·  Prosper Peter - 1 **1.11**  ·  Amine El Ouazzani - 1 **1.14**  ·  Amine Sbai - 1 **1.17**  ·  Harouna Djibirin - 1 **1.18**  ·  Bane Diatta - 1 **2.62**  ·  Anthony Bermont - 1 **1.30**  ·  Branco van den Boomen - 1 **1.40**  ·  Louis Mouton - 1 **1.33**  ·  Yassin Belkhdim - 1 **1.83**  ·  Lilian Raolisoa - 1 **1.91**  ·  Emmanuel Biumla - 1 **4.00**  ·  Haris Belkebla - 1 **2.62**  ·  Carlens Arcus - 1 **2.62**  ·  Joseph Kalulu - 1 **3.50**  ·  Jordan Lefort - 1 **4.00**  ·  Mael Gernigon - 1 **4.00**  ·  Marius Louer - 1 **3.25**  ·  Ousmane Camara - 1 **4.00**  ·  Mamadou Simbakoli - 2 **1.91**  ·  Jim Allevinah - 2 **1.73**  ·  Prosper Peter - 2 **1.53**  ·  Amine El Ouazzani - 2 **1.67**  ·  Amine Sbai - 2 **1.73**  ·  Harouna Djibirin - 2 **1.83**  ·  Bane Diatta - 2 **10.00**  ·  Anthony Bermont - 2 **2.25**  ·  Branco van den Boomen - 2 **2.62**  ·  Louis Mouton - 2 **2.50**  ·  Yassin Belkhdim - 2 **5.00**  ·  Lilian Raolisoa - 2 **5.50**  ·  Emmanuel Biumla - 2 **19.00**  ·  Haris Belkebla - 2 **10.00**  ·  Carlens Arcus - 2 **10.00**  ·  Joseph Kalulu - 2 **15.00**  ·  Jordan Lefort - 2 **19.00**  ·  Mael Gernigon - 2 **19.00**  ·  Marius Louer - 2 **13.00**  ·  Ousmane Camara - 2 **19.00**  ·  Mamadou Simbakoli - 3 **3.75**  ·  Jim Allevinah - 3 **3.25**  ·  Prosper Peter - 3 **2.50**  ·  Amine El Ouazzani - 3 **3.00**  ·  Amine Sbai - 3 **3.25**  ·  Harouna Djibirin - 3 **3.50**  ·  Anthony Bermont - 3 **5.00**  ·  Branco van den Boomen - 3 **6.00**  ·  Louis Mouton - 3 **5.50**  ·  Yassin Belkhdim - 3 **15.00**  ·  Lilian Raolisoa - 3 **17.00**  ·  Mamadou Simbakoli - 4 **8.00**  ·  Jim Allevinah - 4 **6.50**  ·  Prosper Peter - 4 **5.00**  ·  Amine El Ouazzani - 4 **6.00**  ·  Amine Sbai - 4 **6.50**  ·  Harouna Djibirin - 4 **7.00**  ·  Anthony Bermont - 4 **13.00**  ·  Branco van den Boomen - 4 **15.00**  ·  Louis Mouton - 4 **13.00**  ·  Mamadou Simbakoli - 5 **19.00**  ·  Jim Allevinah - 5 **15.00**  ·  Prosper Peter - 5 **10.00**  ·  Amine El Ouazzani - 5 **13.00**  ·  Amine Sbai - 5 **15.00**  ·  Harouna Djibirin - 5 **17.00**  ·  Prosper Peter - 6 **21.00**  ·  Amine El Ouazzani - 6 **21.00**  ·  Anthony Bermont - 5 **21.00**  ·  Jules Bouffandeau - 1 **3.25**  ·  Jules Bouffandeau - 2 **13.00**
+- **Away Player Shots:** Mamadou Simbakoli - 1 **1.20**  ·  Jim Allevinah - 1 **1.17**  ·  Prosper Peter - 1 **1.11**  ·  Amine El Ouazzani - 1 **1.14**  ·  Amine Sbai - 1 **1.17**  ·  Harouna Djibirin - 1 **1.18**  ·  Bane Diatta - 1 **2.62**  ·  Anthony Bermont - 1 **1.30**  ·  Branco van den Boomen - 1 **1.40**  ·  Louis Mouton - 1 **1.33**  ·  Yassin Belkhdim - 1 **1.83**  ·  Lilian Raolisoa - 1 **1.91**  ·  Emmanuel Biumla - 1 **4.00**  ·  Haris Belkebla - 1 **2.62**  ·  Carlens Arcus - 1 **2.62**  ·  Joseph Kalulu - 1 **3.50**  ·  Jordan Lefort - 1 **4.00**  ·  Mael Gernigon - 1 **4.00**  ·  Marius Louer - 1 **3.25**  ·  Ousmane Camara - 1 **4.00**  ·  Mamadou Simbakoli - 2 **1.91**  ·  Jim Allevinah - 2 **1.73**  ·  Prosper Peter - 2 **1.53**  ·  Amine El Ouazzani - 2 **1.67**  ·  Amine Sbai - 2 **1.73**  ·  Harouna Djibirin - 2 **1.83**  ·  Bane Diatta - 2 **10.00**  ·  Anthony Bermont - 2 **2.25**  ·  Branco van den Boomen - 2 **2.62**  ·  Louis Mouton - 2 **2.50**  ·  Yassin Belkhdim - 2 **5.00**  ·  Lilian Raolisoa - 2 **5.50**  ·  Emmanuel Biumla - 2 **19.00**  ·  Haris Belkebla - 2 **10.00**  ·  Carlens Arcus - 2 **10.00**  ·  Joseph Kalulu - 2 **15.00**  ·  Jordan Lefort - 2 **19.00**  ·  Mael Gernigon - 2 **19.00**  ·  Marius Louer - 2 **13.00**  ·  Ousmane Camara - 2 **19.00**  ·  Mamadou Simbakoli - 3 **3.75**  ·  Jim Allevinah - 3 **3.25**  ·  Prosper Peter - 3 **2.50**  ·  Amine El Ouazzani - 3 **3.00**  ·  Amine Sbai - 3 **3.25**  ·  Harouna Djibirin - 3 **3.50**  ·  Anthony Bermont - 3 **5.00**  ·  Branco van den Boomen - 3 **6.00**  ·  Louis Mouton - 3 **5.50**  ·  Yassin Belkhdim - 3 **15.00**  ·  Lilian Raolisoa - 3 **17.00**  ·  Mamadou Simbakoli - 4 **8.00**  ·  Jim Allevinah - 4 **6.50**  ·  Prosper Peter - 4 **5.00**  ·  Amine El Ouazzani - 4 **6.00**  ·  Amine Sbai - 4 **6.50**  ·  Harouna Djibirin - 4 **7.00**  ·  Anthony Bermont - 4 **11.00**  ·  Branco van den Boomen - 4 **15.00**  ·  Louis Mouton - 4 **13.00**  ·  Mamadou Simbakoli - 5 **19.00**  ·  Jim Allevinah - 5 **15.00**  ·  Prosper Peter - 5 **10.00**  ·  Amine El Ouazzani - 5 **13.00**  ·  Amine Sbai - 5 **15.00**  ·  Harouna Djibirin - 5 **17.00**  ·  Prosper Peter - 6 **21.00**  ·  Amine El Ouazzani - 6 **21.00**  ·  Anthony Bermont - 5 **21.00**  ·  Jules Bouffandeau - 1 **3.25**  ·  Jules Bouffandeau - 2 **13.00**
 - **Goalkeeper Saves:** Anthony Lopes - 2 **1.05**  ·  Anthony Lopes - 3 **1.20**  ·  Anthony Lopes - 4 **1.50**  ·  Anthony Lopes - 5 **2.10**  ·  Anthony Lopes - 6 **3.40**  ·  Anthony Lopes - 7 **6.00**  ·  Lukas Hradecky - 2 **1.53**  ·  Lukas Hradecky - 3 **2.62**  ·  Lukas Hradecky - 4 **5.50**  ·  Anthony Lopes - 8 **11.00**  ·  Lukas Hradecky - 1 **1.11**
-- **Anytime Goal Scorer:** Vanderson Campos **5.50**  ·  Mika Biereth **1.95**  ·  Denis Zakaria **3.75**  ·  Folarin Balogun **1.83**  ·  Lamine Camara **4.33**  ·  Mohammed Salisu **7.00**  ·  Takumi Minamino **2.88**  ·  Prosper Peter **5.00**  ·  Anthony Bermont **7.50**  ·  Mamadou Diallo **6.00**  ·  Pape Cabral **3.00**  ·  Marius Louer **21.00**  ·  Ilane Toure **5.50**  ·  Matthis Abline **1.83**  ·  Jordan Teze **5.00**  ·  Christian Mawissa Elebi **8.50**  ·  Edan Diop **3.40**  ·  Alexandr Golovin **2.88**  ·  Louis Mouton **9.50**  ·  Jim Allevinah **7.00**  ·  Haris Belkebla **13.00**  ·  Carlens Arcus **17.00**  ·  Yassin Belkhdim **11.00**  ·  Ousmane Camara **21.00**  ·  Emmanuel Biumla **13.00**  ·  Jordan Lefort **21.00**  ·  Lilian Raolisoa **11.00**  ·  Harouna Djibirin **6.00**  ·  Paris Brunner **1.57**  ·  Flavio Nazinho **4.33**  ·  Branco van den Boomen **9.50**  ·  Stanis Idumbo-Muzambo **3.00**  ·  Mamadou Coulibaly **3.40**  ·  Mathys Detourbet **3.40**  ·  Amine El Ouazzani **5.50**  ·  Mael Gernigon **21.00**  ·  Bane Diatta **8.50**  ·  Joseph Kalulu **17.00**  ·  Safouane Benzahra **2.40**  ·  Anis Soubeir **4.33**  ·  Mamadou Simbakoli **4.33**  ·  Jules Bouffandeau **11.00**  ·  Ilies Belmokhtar **3.40**  ·  Melvin Gomes **7.00**  ·  Samuel Nibombe **5.50**  ·  Amine Sbai **6.00**  ·  Eric Dier **6.00**  ·  Sadibou Sane **7.00**
-- **Player to Score or Assist:** Vanderson Campos **2.75**  ·  Mika Biereth **1.57**  ·  Denis Zakaria **2.88**  ·  Folarin Balogun **1.44**  ·  Lamine Camara **2.25**  ·  Mohammed Salisu **4.00**  ·  Takumi Minamino **1.80**  ·  Prosper Peter **3.60**  ·  Anthony Bermont **4.75**  ·  Mamadou Diallo **4.33**  ·  Pape Cabral **2.00**  ·  Marius Louer **11.00**  ·  Ilane Toure **2.60**  ·  Matthis Abline **1.44**  ·  Jordan Teze **2.88**  ·  Christian Mawissa Elebi **6.00**  ·  Edan Diop **2.20**  ·  Alexandr Golovin **1.80**  ·  Louis Mouton **5.50**  ·  Jim Allevinah **4.50**  ·  Haris Belkebla **8.50**  ·  Carlens Arcus **7.50**  ·  Yassin Belkhdim **5.00**  ·  Ousmane Camara **13.00**  ·  Emmanuel Biumla **9.00**  ·  Jordan Lefort **11.00**  ·  Lilian Raolisoa **6.00**  ·  Harouna Djibirin **4.33**  ·  Paris Brunner **1.36**  ·  Flavio Nazinho **2.40**  ·  Branco van den Boomen **5.00**  ·  Stanis Idumbo-Muzambo **2.10**  ·  Mamadou Coulibaly **2.30**  ·  Mathys Detourbet **2.25**  ·  Amine El Ouazzani **4.00**  ·  Mael Gernigon **13.00**  ·  Bane Diatta **4.50**  ·  Joseph Kalulu **7.50**  ·  Safouane Benzahra **1.67**  ·  Anis Soubeir **2.25**  ·  Mamadou Simbakoli **3.50**  ·  Jules Bouffandeau **6.00**  ·  Ilies Belmokhtar **1.91**  ·  Melvin Gomes **4.00**  ·  Samuel Nibombe **3.75**  ·  Amine Sbai **4.33**  ·  Eric Dier **4.00**  ·  Sadibou Sane **4.00**
+- **Anytime Goal Scorer:** Vanderson Campos **5.50**  ·  Mika Biereth **2.00**  ·  Denis Zakaria **3.75**  ·  Folarin Balogun **1.83**  ·  Lamine Camara **4.50**  ·  Mohammed Salisu **7.00**  ·  Takumi Minamino **2.88**  ·  Prosper Peter **5.00**  ·  Anthony Bermont **7.50**  ·  Mamadou Diallo **6.50**  ·  Pape Cabral **3.00**  ·  Marius Louer **21.00**  ·  Ilane Toure **5.50**  ·  Matthis Abline **1.83**  ·  Jordan Teze **5.00**  ·  Christian Mawissa Elebi **8.50**  ·  Edan Diop **3.50**  ·  Alexandr Golovin **2.88**  ·  Louis Mouton **9.50**  ·  Jim Allevinah **7.50**  ·  Haris Belkebla **13.00**  ·  Carlens Arcus **17.00**  ·  Yassin Belkhdim **11.00**  ·  Ousmane Camara **21.00**  ·  Emmanuel Biumla **13.00**  ·  Jordan Lefort **21.00**  ·  Lilian Raolisoa **11.00**  ·  Harouna Djibirin **6.50**  ·  Paris Brunner **1.62**  ·  Flavio Nazinho **4.50**  ·  Branco van den Boomen **9.50**  ·  Stanis Idumbo-Muzambo **3.00**  ·  Mamadou Coulibaly **3.50**  ·  Mathys Detourbet **3.50**  ·  Amine El Ouazzani **5.50**  ·  Mael Gernigon **21.00**  ·  Bane Diatta **8.50**  ·  Joseph Kalulu **17.00**  ·  Safouane Benzahra **2.40**  ·  Anis Soubeir **4.50**  ·  Mamadou Simbakoli **4.50**  ·  Jules Bouffandeau **11.00**  ·  Ilies Belmokhtar **3.50**  ·  Melvin Gomes **7.00**  ·  Samuel Nibombe **5.50**  ·  Amine Sbai **6.50**  ·  Eric Dier **6.50**  ·  Sadibou Sane **7.00**
+- **Player to Score or Assist:** Vanderson Campos **2.88**  ·  Mika Biereth **1.57**  ·  Denis Zakaria **2.88**  ·  Folarin Balogun **1.44**  ·  Lamine Camara **2.30**  ·  Mohammed Salisu **4.33**  ·  Takumi Minamino **1.83**  ·  Prosper Peter **3.75**  ·  Anthony Bermont **5.00**  ·  Mamadou Diallo **4.33**  ·  Pape Cabral **2.05**  ·  Marius Louer **12.00**  ·  Ilane Toure **2.62**  ·  Matthis Abline **1.44**  ·  Jordan Teze **2.88**  ·  Christian Mawissa Elebi **6.50**  ·  Edan Diop **2.25**  ·  Alexandr Golovin **1.80**  ·  Louis Mouton **6.00**  ·  Jim Allevinah **4.75**  ·  Haris Belkebla **8.50**  ·  Carlens Arcus **7.50**  ·  Yassin Belkhdim **5.50**  ·  Ousmane Camara **13.00**  ·  Emmanuel Biumla **9.50**  ·  Jordan Lefort **11.00**  ·  Lilian Raolisoa **6.00**  ·  Harouna Djibirin **4.50**  ·  Paris Brunner **1.40**  ·  Flavio Nazinho **2.40**  ·  Branco van den Boomen **5.00**  ·  Stanis Idumbo-Muzambo **2.10**  ·  Mamadou Coulibaly **2.30**  ·  Mathys Detourbet **2.25**  ·  Amine El Ouazzani **4.00**  ·  Mael Gernigon **13.00**  ·  Bane Diatta **4.75**  ·  Joseph Kalulu **7.50**  ·  Safouane Benzahra **1.67**  ·  Anis Soubeir **2.30**  ·  Mamadou Simbakoli **3.50**  ·  Jules Bouffandeau **6.00**  ·  Ilies Belmokhtar **1.91**  ·  Melvin Gomes **4.33**  ·  Samuel Nibombe **3.75**  ·  Amine Sbai **4.50**  ·  Eric Dier **4.00**  ·  Sadibou Sane **4.33**
 
 ## Estadísticas de equipo
 | | Monaco (total) | Monaco en casa | Angers (total) | Angers fuera |
@@ -129,7 +128,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Monaco:** P. Brunner (baja, Muscle Injury); A. Fati (baja, Hamstring Injury); A. Golovin (baja, Calf Injury); S. Idumbo (duda, Groin Injury)
-**Angers:** B. Diatta (baja, Ankle Injury); J. Lefort (duda, Groin Injury)
+**Angers:** B. Diatta (baja, Ankle Injury); J. Lefort (baja, Groin Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-02-28 · Ligue 1: Monaco 2-0 Angers

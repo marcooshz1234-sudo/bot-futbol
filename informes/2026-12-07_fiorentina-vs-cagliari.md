@@ -1,10 +1,10 @@
 # Fiorentina – Cagliari
 **Serie A** · Regular Season - 14 · 07/12/2026 20:45 (hora España) · Stadio Artemio Franchi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 04:16_
+_Actualizadas: 05/12 15:24_
 
 - **1X2:** 1 **1.67**  ·  X **3.80**  ·  2 **5.25**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.15**

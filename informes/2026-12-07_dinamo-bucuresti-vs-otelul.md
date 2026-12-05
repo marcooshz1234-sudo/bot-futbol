@@ -1,10 +1,10 @@
 # Dinamo Bucuresti – Oţelul
 **Liga I** · Regular Season - 18 · 07/12/2026 19:00 (hora España) · Arena Nationala
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 04:16_
+_Actualizadas: 05/12 15:24_
 
 - **1X2:** 1 **1.48**  ·  X **3.80**  ·  2 **5.75**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.22**  ·  X2 **2.50**
@@ -12,7 +12,7 @@ _Actualizadas: 05/12 04:16_
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.00**
-    - 2,5: más **1.75** · menos **2.05**
+    - 2,5: más **1.73** · menos **2.08**
     - 3,5: más **2.75** · menos **1.40**
     - 4,5: más **5.50** · menos **1.14**
     - 5,5: más **11.00** · menos **1.05**

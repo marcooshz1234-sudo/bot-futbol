@@ -1,16 +1,16 @@
 # Torreense – Sporting CP B
 **Segunda Liga** · Regular Season - 13 · 06/12/2026 19:00 (hora España) · Estadio Manuel Marques
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 04:16_
+_Actualizadas: 05/12 15:24_
 
 - **1X2:** 1 **2.20**  ·  X **3.10**  ·  2 **3.00**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.33**  ·  X2 **1.57**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.91**
 - **Goles más/menos:**
-    - 0,5: más **1.07** · menos **9.00**
+    - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.33** · menos **3.25**
     - 2,5: más **2.05** · menos **1.75**
     - 3,5: más **3.50** · menos **1.28**
@@ -31,7 +31,7 @@ _Actualizadas: 05/12 04:16_
     - 8,5: más **1.82** · menos **1.98**
     - 9: más **1.88** · menos **1.92**
     - 9,5: más **2.10** · menos **1.67**
-- **Córners 1X2:** 1 **1.91**  ·  X **7.50**  ·  2 **2.25**
+- **Córners 1X2:** 1 **1.80**  ·  X **8.00**  ·  2 **2.38**
 - **1X2 descanso:** 1 **2.88**  ·  X **2.10**  ·  2 **3.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -42,7 +42,7 @@ _Actualizadas: 05/12 04:16_
 - **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
 - **To Win Either Half:** 1 **1.73**  ·  2 **2.00**
 - **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **4.50**
-- **Win Both Halves:** 1 **8.00**  ·  2 **11.00**
+- **Win Both Halves:** 1 **8.00**  ·  2 **13.00**
 - **Results/Both Teams Score:** Home/Yes **4.75**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.50**  ·  Home/No **3.75**  ·  Draw/No **9.00**  ·  Away/No **5.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.25**
 - **Home Corners Over/Under:**

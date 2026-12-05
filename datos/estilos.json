@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05 08:40",
+ "generado": "2026-12-05 15:27",
  "estilos": {
   "datos-rachas": {
    "nota": 0.95,
@@ -218,7 +218,7 @@
    "verdes": 0
   },
   "pick-seguro": {
-   "nota": 1.824,
+   "nota": 2.107,
    "posts_threads": 11,
    "resultados": 2,
    "verdes": 1
@@ -464,10 +464,10 @@
    "verdes": 0
   },
   "pick-seguro-2": {
-   "nota": 1.605,
+   "nota": 0.897,
    "posts_threads": 3,
-   "resultados": 1,
-   "verdes": 1
+   "resultados": 0,
+   "verdes": 0
   },
   "loca-th-0800-x50": {
    "nota": 1.375,
@@ -1184,7 +1184,7 @@
    "verdes": 0
   },
   "pick-seguro-3": {
-   "nota": 1.708,
+   "nota": 2.062,
    "posts_threads": 0,
    "resultados": 1,
    "verdes": 1

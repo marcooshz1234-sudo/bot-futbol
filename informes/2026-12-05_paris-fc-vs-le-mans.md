@@ -1,18 +1,18 @@
 # Paris FC – Le Mans
 **Ligue 1** · Regular Season - 13 · 05/12/2026 20:45 (hora España) · Stade Jean-Bouin
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 04:15_
+_Actualizadas: 05/12 15:23_
 
-- **1X2:** 1 **1.45**  ·  X **4.50**  ·  2 **6.50**
+- **1X2:** 1 **1.44**  ·  X **4.50**  ·  2 **7.00**
 - **Doble oportunidad:** 1X **1.11**  ·  12 **1.18**  ·  X2 **2.62**
-- **Ambos marcan:** Sí **1.75**  ·  No **2.00**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
 - **Goles más/menos:**
     - 1,5: más **1.20** · menos **4.50**
     - 2,5: más **1.62** · menos **2.30**
-    - 3,5: más **2.50** · menos **1.53**
+    - 3,5: más **2.62** · menos **1.50**
     - 4,5: más **4.50** · menos **1.20**
     - 5,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
@@ -30,29 +30,30 @@ _Actualizadas: 05/12 04:15_
     - 1,5: más **4.00** · menos **1.22**
     - 2,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9: más **1.88** · menos **1.92**
+    - 8,5: más **1.73** · menos **2.00**
+    - 9: más **2.00** · menos **1.80**
     - 9,5: más **2.10** · menos **1.67**
 - **Córners 1X2:** 1 **1.36**  ·  X **9.00**  ·  2 **3.75**
 - **Tarjetas más/menos:**
     - 4,5: más **2.10** · menos **1.67**
-- **1X2 descanso:** 1 **1.91**  ·  X **2.50**  ·  2 **6.00**
+- **1X2 descanso:** 1 **1.91**  ·  X **2.50**  ·  2 **6.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
     - 1,5: más **1.83** · menos **1.83**
     - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **9.00** · menos **1.07**
 - **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
-- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **1.25**  ·  2 **3.25**
-- **To Score In Both Halves By Teams:** 1 **2.10**  ·  2 **6.50**
-- **Win Both Halves:** 1 **3.50**  ·  2 **26.00**
-- **Results/Both Teams Score:** Home/Yes **3.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **12.00**  ·  Home/No **2.62**  ·  Draw/No **15.00**  ·  Away/No **13.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **2.88**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **1.25**  ·  2 **3.40**
+- **To Score In Both Halves By Teams:** 1 **2.10**  ·  2 **7.00**
+- **Win Both Halves:** 1 **3.40**  ·  2 **26.00**
+- **Results/Both Teams Score:** Home/Yes **3.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **12.00**  ·  Home/No **2.50**  ·  Draw/No **15.00**  ·  Away/No **13.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **2.75**
 - **Home Corners Over/Under:**
     - 5,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**
-    - 3,5: más **2.20** · menos **1.62**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
+    - 3,5: más **2.25** · menos **1.57**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.20**  ·  Menos de 4 **2.38**
 - **Home Team Total Cards:**
     - 1,5: más **1.53** · menos **2.38**
     - 2,5: más **2.38** · menos **1.53**
@@ -60,7 +61,8 @@ _Actualizadas: 05/12 04:15_
     - 2,5: más **2.25** · menos **1.57**
 - **Total ShotOnGoal:**
     - 8,5: más **1.73** · menos **2.00**
-- **ShotOnTarget 1x2:** 1 **1.22**  ·  X **9.00**  ·  2 **5.50**
+    - 9,5: más **2.00** · menos **1.73**
+- **ShotOnTarget 1x2:** 1 **1.18**  ·  X **9.50**  ·  2 **6.00**
 - **Total Shots:**
     - 24,5: más **1.83** · menos **1.83**
     - 26,5: más **1.91** · menos **1.80**
@@ -71,7 +73,7 @@ _Actualizadas: 05/12 04:15_
     - 9,5: más **1.83** · menos **1.83**
 - **Home Player Shots:** Jean-Philippe Krasso - 1 **1.02**  ·  Lassine Sinayoko - 1 **1.01**  ·  Ilan Kebbal - 1 **1.04**  ·  Pablo Pagis - 1 **1.07**  ·  Moses Simon - 1 **1.11**  ·  Omar Sissoko - 1 **1.07**  ·  Pierre Lees-Melou - 1 **1.14**  ·  Jonathan Ikone - 1 **1.05**  ·  Vincent Marchetti - 1 **1.06**  ·  Luca Koleosho - 1 **1.05**  ·  Adama Camara - 1 **1.57**  ·  Rudy Matondo - 1 **1.28**  ·  Zabi Gueu - 1 **1.40**  ·  Samir Chergui - 1 **1.33**  ·  Diego Coppola - 1 **2.20**  ·  Emmanuel Mbemba - 1 **2.75**  ·  Mamadou Mbow - 1 **2.75**  ·  Maxime Lopez - 1 **1.73**  ·  Thibault De Smet - 1 **2.20**  ·  Yoan Kore - 1 **2.20**  ·  Otavio da Silva - 1 **2.38**  ·  Hamari Traore - 1 **2.75**  ·  Jean-Philippe Krasso - 2 **1.17**  ·  Lassine Sinayoko - 2 **1.10**  ·  Ilan Kebbal - 2 **1.22**  ·  Pablo Pagis - 2 **1.36**  ·  Moses Simon - 2 **1.53**  ·  Omar Sissoko - 2 **1.40**  ·  Pierre Lees-Melou - 2 **1.67**  ·  Jonathan Ikone - 2 **1.28**  ·  Vincent Marchetti - 2 **1.33**  ·  Luca Koleosho - 2 **1.25**  ·  Adama Camara - 2 **3.50**  ·  Rudy Matondo - 2 **2.20**  ·  Zabi Gueu - 2 **2.62**  ·  Samir Chergui - 2 **2.50**  ·  Diego Coppola - 2 **7.00**  ·  Emmanuel Mbemba - 2 **11.00**  ·  Mamadou Mbow - 2 **11.00**  ·  Maxime Lopez - 2 **4.33**  ·  Thibault De Smet - 2 **7.00**  ·  Yoan Kore - 2 **7.00**  ·  Otavio da Silva - 2 **8.00**  ·  Hamari Traore - 2 **11.00**  ·  Jean-Philippe Krasso - 3 **1.50**  ·  Lassine Sinayoko - 3 **1.33**  ·  Ilan Kebbal - 3 **1.67**  ·  Pablo Pagis - 3 **2.00**  ·  Moses Simon - 3 **2.50**  ·  Omar Sissoko - 3 **2.10**  ·  Pierre Lees-Melou - 3 **2.75**  ·  Jonathan Ikone - 3 **1.80**  ·  Vincent Marchetti - 3 **1.91**  ·  Luca Koleosho - 3 **1.73**  ·  Adama Camara - 3 **10.00**  ·  Rudy Matondo - 3 **4.50**  ·  Zabi Gueu - 3 **6.00**  ·  Samir Chergui - 3 **5.50**  ·  Diego Coppola - 3 **21.00**  ·  Maxime Lopez - 3 **13.00**  ·  Thibault De Smet - 3 **21.00**  ·  Yoan Kore - 3 **21.00**  ·  Otavio da Silva - 3 **21.00**  ·  Jean-Philippe Krasso - 4 **2.20**  ·  Lassine Sinayoko - 4 **1.80**  ·  Ilan Kebbal - 4 **2.62**  ·  Pablo Pagis - 4 **3.50**  ·  Moses Simon - 4 **5.00**  ·  Omar Sissoko - 4 **3.75**  ·  Pierre Lees-Melou - 4 **6.00**  ·  Jonathan Ikone - 4 **3.00**  ·  Vincent Marchetti - 4 **3.40**  ·  Luca Koleosho - 4 **2.75**  ·  Adama Camara - 4 **21.00**  ·  Rudy Matondo - 4 **11.00**  ·  Zabi Gueu - 4 **15.00**  ·  Jean-Philippe Krasso - 5 **3.75**  ·  Lassine Sinayoko - 5 **2.75**  ·  Ilan Kebbal - 5 **4.50**  ·  Pablo Pagis - 5 **6.50**  ·  Moses Simon - 5 **10.00**  ·  Omar Sissoko - 5 **7.00**  ·  Pierre Lees-Melou - 5 **13.00**  ·  Jonathan Ikone - 5 **5.50**  ·  Vincent Marchetti - 5 **6.00**  ·  Luca Koleosho - 5 **5.00**  ·  Jean-Philippe Krasso - 6 **6.50**  ·  Lassine Sinayoko - 6 **4.50**  ·  Ilan Kebbal - 6 **9.00**  ·  Pablo Pagis - 6 **13.00**  ·  Moses Simon - 6 **21.00**  ·  Omar Sissoko - 6 **15.00**  ·  Pierre Lees-Melou - 6 **21.00**  ·  Jonathan Ikone - 6 **11.00**  ·  Jean-Philippe Krasso - 7 **13.00**  ·  Lassine Sinayoko - 7 **8.00**  ·  Ilan Kebbal - 7 **17.00**  ·  Pablo Pagis - 7 **21.00**  ·  Jean-Philippe Krasso - 8 **21.00**  ·  Lassine Sinayoko - 8 **15.00**  ·  Luca Koleosho - 6 **10.00**  ·  Vincent Marchetti - 6 **13.00**  ·  Omar Sissoko - 7 **21.00**  ·  Samir Chergui - 4 **13.00**  ·  Lassine Sinayoko - 9 **21.00**  ·  Vincent Marchetti - 7 **21.00**  ·  Luca Koleosho - 7 **19.00**  ·  Jonathan Ikone - 7 **21.00**  ·  Rudy Matondo - 5 **21.00**
 - **Away Player Shots:** Louis Mafouta - 1 **1.10**  ·  Antoine Rabillard - 1 **1.28**  ·  Dame Gueye - 1 **1.14**  ·  William Harhouz - 1 **1.25**  ·  Erwan Colas - 1 **1.30**  ·  Billal Brahimi - 1 **1.18**  ·  Jean Vercruysse - 1 **1.28**  ·  Lucas Buades - 1 **1.80**  ·  Martin Rossignol - 1 **1.57**  ·  Daouda Traore - 1 **1.50**  ·  Edwin Quarshie - 1 **1.91**  ·  Lucas Bretelle - 1 **2.20**  ·  Lucas Calodat - 1 **1.91**  ·  Samuel Yohou - 1 **2.50**  ·  Yasser Larouci - 1 **1.57**  ·  Alexandre Lauray - 1 **1.67**  ·  Harold Voyer - 1 **3.75**  ·  Noa Boisse - 1 **3.75**  ·  Rayan Bamba - 1 **3.75**  ·  Theo Eyoum - 1 **3.75**  ·  Raul Torrente - 1 **5.50**  ·  Louis Mafouta - 2 **1.50**  ·  Antoine Rabillard - 2 **2.20**  ·  Dame Gueye - 2 **1.67**  ·  William Harhouz - 2 **2.00**  ·  Erwan Colas - 2 **2.38**  ·  Billal Brahimi - 2 **1.83**  ·  Jean Vercruysse - 2 **2.20**  ·  Lucas Buades - 2 **4.50**  ·  Martin Rossignol - 2 **3.50**  ·  Daouda Traore - 2 **3.25**  ·  Edwin Quarshie - 2 **5.50**  ·  Lucas Bretelle - 2 **7.00**  ·  Lucas Calodat - 2 **5.50**  ·  Samuel Yohou - 2 **9.00**  ·  Yasser Larouci - 2 **3.50**  ·  Alexandre Lauray - 2 **4.00**  ·  Harold Voyer - 2 **17.00**  ·  Noa Boisse - 2 **17.00**  ·  Rayan Bamba - 2 **17.00**  ·  Theo Eyoum - 2 **17.00**  ·  Raul Torrente - 2 **21.00**  ·  Louis Mafouta - 3 **2.38**  ·  Antoine Rabillard - 3 **4.50**  ·  Dame Gueye - 3 **3.00**  ·  William Harhouz - 3 **4.00**  ·  Erwan Colas - 3 **5.00**  ·  Billal Brahimi - 3 **3.40**  ·  Jean Vercruysse - 3 **4.50**  ·  Lucas Buades - 3 **13.00**  ·  Martin Rossignol - 3 **10.00**  ·  Daouda Traore - 3 **8.00**  ·  Edwin Quarshie - 3 **17.00**  ·  Lucas Bretelle - 3 **21.00**  ·  Lucas Calodat - 3 **17.00**  ·  Samuel Yohou - 3 **21.00**  ·  Yasser Larouci - 3 **10.00**  ·  Alexandre Lauray - 3 **11.00**  ·  Louis Mafouta - 4 **4.33**  ·  Antoine Rabillard - 4 **11.00**  ·  Dame Gueye - 4 **6.00**  ·  William Harhouz - 4 **10.00**  ·  Erwan Colas - 4 **13.00**  ·  Billal Brahimi - 4 **7.00**  ·  Jean Vercruysse - 4 **11.00**  ·  Martin Rossignol - 4 **21.00**  ·  Daouda Traore - 4 **21.00**  ·  Louis Mafouta - 5 **9.00**  ·  Antoine Rabillard - 5 **21.00**  ·  Dame Gueye - 5 **13.00**  ·  William Harhouz - 5 **21.00**  ·  Louis Mafouta - 6 **19.00**  ·  Dame Gueye - 6 **21.00**  ·  Djibril Sidibe - 1 **1.91**  ·  Djibril Sidibe - 2 **5.50**  ·  Djibril Sidibe - 3 **17.00**  ·  Erwan Colas - 5 **21.00**  ·  Habib Diallo - 1 **1.11**  ·  Habib Diallo - 2 **1.53**  ·  Habib Diallo - 3 **2.50**  ·  Habib Diallo - 4 **5.00**  ·  Habib Diallo - 5 **10.00**  ·  Habib Diallo - 6 **21.00**  ·  Billal Brahimi - 5 **17.00**  ·  Yasser Larouci - 4 **21.00**  ·  Jean Vercruysse - 5 **21.00**  ·  Alexandre Lauray - 4 **21.00**  ·  Lenny Videira - 1 **2.20**  ·  Lenny Videira - 2 **7.00**  ·  Lenny Videira - 3 **21.00**  ·  Adnane Kharroubi - 1 **1.18**  ·  Adnane Kharroubi - 2 **1.83**  ·  Adnane Kharroubi - 3 **3.40**  ·  Adnane Kharroubi - 4 **7.00**  ·  Adnane Kharroubi - 5 **17.00**
-- **Goalkeeper Saves:** Kevin Trapp - 2 **1.53**  ·  Kevin Trapp - 3 **2.62**  ·  Kevin Trapp - 4 **5.50**  ·  Nicolas Kocik - 2 **1.08**  ·  Nicolas Kocik - 3 **1.30**  ·  Nicolas Kocik - 4 **1.73**  ·  Nicolas Kocik - 5 **2.62**  ·  Nicolas Kocik - 6 **4.50**  ·  Nicolas Kocik - 7 **9.00**  ·  Kevin Trapp - 1 **1.10**
+- **Goalkeeper Saves:** Kevin Trapp - 2 **1.53**  ·  Kevin Trapp - 3 **2.62**  ·  Kevin Trapp - 4 **5.50**  ·  Nicolas Kocik - 2 **1.08**  ·  Nicolas Kocik - 3 **1.30**  ·  Nicolas Kocik - 4 **1.73**  ·  Nicolas Kocik - 5 **2.62**  ·  Nicolas Kocik - 6 **4.50**  ·  Nicolas Kocik - 7 **9.00**  ·  Kevin Trapp - 1 **1.10**  ·  Nicolas Kocik - 8 **11.00**
 - **Anytime Goal Scorer:** Rudy Matondo **5.50**  ·  Jean-Philippe Krasso **1.91**  ·  Lucas Bretelle **10.00**  ·  Louis Mafouta **3.60**  ·  Moses Simon **2.62**  ·  Omar Sissoko **2.62**  ·  Pablo Pagis **2.38**  ·  Rayan Bamba **12.00**  ·  Ilan Kebbal **2.50**  ·  Maxime Lopez **8.00**  ·  Samir Chergui **7.00**  ·  Vincent Marchetti **4.00**  ·  Adama Camara **4.00**  ·  Mamadou Mbow **8.00**  ·  Yoan Kore **8.00**  ·  Lassine Sinayoko **1.73**  ·  Thibault De Smet **8.00**  ·  Luca Koleosho **3.50**  ·  Yasser Larouci **13.00**  ·  Pierre Lees-Melou **4.50**  ·  Djibril Sidibe **9.00**  ·  Billal Brahimi **6.50**  ·  Diego Coppola **8.00**  ·  Jonathan Ikone **3.20**  ·  Hamari Traore **12.00**  ·  Raul Torrente **17.00**  ·  Lucas Calodat **10.00**  ·  Lucas Buades **8.00**  ·  Daouda Traore **9.00**  ·  Emmanuel Mbemba **8.00**  ·  Jean Vercruysse **8.00**  ·  William Harhouz **4.33**  ·  Lenny Videira **10.00**  ·  Adnane Kharroubi **6.50**  ·  Habib Diallo **4.00**  ·  Zabi Gueu **6.00**  ·  Noa Boisse **13.00**  ·  Erwan Colas **5.50**  ·  Theo Eyoum **13.00**  ·  Dame Gueye **4.00**  ·  Edwin Quarshie **10.00**  ·  Antoine Rabillard **4.00**  ·  Martin Rossignol **8.00**  ·  Harold Voyer **13.00**  ·  Samuel Yohou **10.00**  ·  Alexandre Lauray **12.00**  ·  Otavio da Silva **10.00**
 - **Player to Score or Assist:** Rudy Matondo **2.75**  ·  Jean-Philippe Krasso **1.57**  ·  Lucas Bretelle **6.00**  ·  Louis Mafouta **2.88**  ·  Moses Simon **1.73**  ·  Omar Sissoko **1.91**  ·  Pablo Pagis **1.67**  ·  Rayan Bamba **7.00**  ·  Ilan Kebbal **1.67**  ·  Maxime Lopez **3.25**  ·  Samir Chergui **4.50**  ·  Vincent Marchetti **2.30**  ·  Adama Camara **3.00**  ·  Mamadou Mbow **5.50**  ·  Yoan Kore **4.75**  ·  Lassine Sinayoko **1.44**  ·  Thibault De Smet **3.40**  ·  Luca Koleosho **2.20**  ·  Yasser Larouci **6.50**  ·  Pierre Lees-Melou **2.88**  ·  Djibril Sidibe **4.75**  ·  Billal Brahimi **4.33**  ·  Diego Coppola **5.50**  ·  Jonathan Ikone **2.20**  ·  Hamari Traore **4.50**  ·  Raul Torrente **11.00**  ·  Lucas Calodat **5.50**  ·  Lucas Buades **5.00**  ·  Daouda Traore **5.50**  ·  Emmanuel Mbemba **4.75**  ·  Jean Vercruysse **5.00**  ·  William Harhouz **3.25**  ·  Lenny Videira **6.00**  ·  Adnane Kharroubi **4.33**  ·  Habib Diallo **3.00**  ·  Zabi Gueu **2.88**  ·  Noa Boisse **9.00**  ·  Erwan Colas **3.50**  ·  Theo Eyoum **9.00**  ·  Dame Gueye **3.00**  ·  Edwin Quarshie **5.50**  ·  Antoine Rabillard **3.10**  ·  Martin Rossignol **5.00**  ·  Harold Voyer **9.00**  ·  Samuel Yohou **7.00**  ·  Alexandre Lauray **7.00**  ·  Otavio da Silva **5.50**
 
@@ -130,7 +132,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Paris FC:** N. Sangui (baja, Muscle Injury)
-**Le Mans:** A. Bourabaa (baja, Ankle Injury); D. Sidibe (baja, Foot Injury)
+**Le Mans:** A. Bourabaa (baja, Ankle Injury); B. Brahimi (baja, Coach's Decision); H. Diallo (baja, Coach's Decision); T. Eyoum (baja, Coach's Decision); E. Quarshie (baja, Coach's Decision); D. Sidibe (baja, Foot Injury)
 
 ## Enfrentamientos directos recientes
 - 2020-07-15 · Friendlies Clubs: Le Mans 1-3 Paris FC

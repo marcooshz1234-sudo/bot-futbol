@@ -1,10 +1,10 @@
 # Amarante – AVS
 **Segunda Liga** · Regular Season - 13 · 08/12/2026 15:00 (hora España) · Amarante Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:55_
+_Actualizadas: 05/12 15:24_
 
 - **1X2:** 1 **1.95**  ·  X **3.20**  ·  2 **3.50**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.33**  ·  X2 **1.73**
@@ -29,7 +29,8 @@ _Actualizadas: 04/12 08:55_
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
-    - 9,5: más **1.91** · menos **1.80**
+    - 9,5: más **2.00** · menos **1.80**
+- **Córners 1X2:** 1 **1.40**  ·  X **9.00**  ·  2 **3.50**
 - **1X2 descanso:** 1 **2.62**  ·  X **2.20**  ·  2 **4.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**

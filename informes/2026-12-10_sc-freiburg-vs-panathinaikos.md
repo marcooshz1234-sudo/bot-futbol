@@ -1,10 +1,10 @@
 # SC Freiburg – Panathinaikos
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Europa-Park Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:56_
+_Actualizadas: 05/12 15:25_
 
 - **1X2:** 1 **1.75**  ·  X **3.70**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.28**  ·  X2 **2.00**
@@ -29,6 +29,8 @@ _Actualizadas: 04/12 08:56_
     - 0,5: más **1.44** · menos **2.62**
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **9.00** · menos **1.07**
+- **Córners más/menos:**
+    - 8,5: más **1.80** · menos **1.91**
 - **1X2 descanso:** 1 **2.30**  ·  X **2.30**  ·  2 **4.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
@@ -42,8 +44,10 @@ _Actualizadas: 04/12 08:56_
 - **Win Both Halves:** 1 **5.00**  ·  2 **17.00**
 - **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **7.50**  ·  Home/No **3.25**  ·  Draw/No **13.00**  ·  Away/No **8.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.62**
-- **Away Player Shots On Target Total:** Yuito Suzuki **26.00**  ·  Facundo Pellistri **101.00**  ·  Vicente Taborda **51.00**  ·  Imran Louza **41.00**  ·  Pedro Chirivella **101.00**  ·  Rihito Yamamoto **51.00**  ·  Lucas Holer **10.00**  ·  Derry Scherhant **17.00**  ·  Cyriel Dessers **15.00**  ·  Lukas Kubler **34.00**  ·  Christian Gunter **81.00**  ·  Anass Saleh-Eddine **101.00**  ·  Yannick Engelhardt **67.00**  ·  Berkay Yilmaz **81.00**  ·  Jan-Niklas Beste **29.00**  ·  Rouven Tarnutzer **34.00**  ·  Mateo Zelic **12.00**  ·  Victor Kristiansen **51.00**  ·  Davide Calabria **51.00**  ·  Erik Palmer-Brown **29.00**  ·  Georgios Kyriakopoulos **126.00**  ·  Igor Matanovic **8.50**  ·  Stefan de Vrij **41.00**  ·  Philipp Treu **81.00**  ·  Anthony Jung **34.00**  ·  Bruno Ogbus **23.00**  ·  Jordy Makengo **126.00**  ·  Matthias Ginter **13.00**  ·  Max Rosenfelder **13.00**  ·  Maximilian Eggestein **41.00**  ·  Patrick Osterhage **51.00**  ·  Philipp Lienhart **15.00**  ·  Vincenzo Grifo **29.00**  ·  Cyriaque Irie **13.00**  ·  Keisuke Goto **17.00**
-- **Anytime Goal Scorer:** Yuito Suzuki **3.00**  ·  Facundo Pellistri **6.00**  ·  Azz-Eddine Ounahi **7.00**  ·  Giannis Bokos **7.00**  ·  Vasilios Lavdas **10.00**  ·  Elmin Rastoder **3.50**  ·  Vicente Taborda **5.50**  ·  Imran Louza **4.75**  ·  Pedro Chirivella **9.50**  ·  Rihito Yamamoto **6.00**  ·  Lucas Holer **3.00**  ·  Etienne Camara **10.00**  ·  Derry Scherhant **3.50**  ·  Levi Garcia **3.50**  ·  Sotiris Kontouris **8.50**  ·  Triantafyllos Tsapras **12.00**  ·  Georgios Katris **19.00**  ·  Cyriel Dessers **3.00**  ·  Lukas Kubler **6.00**  ·  Christian Gunter **9.50**  ·  Anass Saleh-Eddine **12.00**  ·  Yannick Engelhardt **8.50**  ·  Rick Van Drongelen **19.00**  ·  Berkay Yilmaz **9.50**  ·  Sotirios Terzis **4.75**  ·  Jan-Niklas Beste **3.50**  ·  Adriano Jagusic **4.75**  ·  Rouven Tarnutzer **4.00**  ·  Panagiotis Biniaris **9.50**  ·  Mateo Zelic **3.60**  ·  Iason Nebis **4.00**  ·  Stavros Ioannou **4.75**  ·  Victor Kristiansen **19.00**  ·  Davide Calabria **9.50**  ·  Erik Palmer-Brown **19.00**  ·  Andrews Tetteh **3.00**  ·  Georgios Kyriakopoulos **15.00**  ·  Kings Kangwa **7.50**  ·  Igor Matanovic **2.30**  ·  Stefan de Vrij **23.00**  ·  Philipp Treu **9.50**  ·  Anthony Jung **15.00**  ·  Bruno Ogbus **9.50**  ·  Jordy Makengo **15.00**  ·  Matthias Ginter **7.50**  ·  Max Rosenfelder **10.00**  ·  Maximilian Eggestein **4.50**  ·  Patrick Osterhage **6.00**  ·  Philipp Lienhart **9.50**  ·  Vincenzo Grifo **3.10**  ·  Cyriaque Irie **4.00**  ·  Keisuke Goto **3.50**
+- **Total Corners (1st Half):**
+    - 4: más **1.90** · menos **1.90**
+- **Away Player Shots On Target Total:** Yuito Suzuki **26.00**  ·  Facundo Pellistri **101.00**  ·  Vicente Taborda **51.00**  ·  Imran Louza **41.00**  ·  Pedro Chirivella **101.00**  ·  Rihito Yamamoto **51.00**  ·  Lucas Holer **10.00**  ·  Derry Scherhant **17.00**  ·  Cyriel Dessers **15.00**  ·  Lukas Kubler **34.00**  ·  Christian Gunter **81.00**  ·  Anass Saleh-Eddine **101.00**  ·  Yannick Engelhardt **67.00**  ·  Berkay Yilmaz **81.00**  ·  Jan-Niklas Beste **29.00**  ·  Victor Kristiansen **51.00**  ·  Davide Calabria **51.00**  ·  Erik Palmer-Brown **29.00**  ·  Georgios Kyriakopoulos **126.00**  ·  Igor Matanovic **8.50**  ·  Stefan de Vrij **41.00**  ·  Philipp Treu **81.00**  ·  Anthony Jung **34.00**  ·  Bruno Ogbus **23.00**  ·  Jordy Makengo **126.00**  ·  Matthias Ginter **13.00**  ·  Max Rosenfelder **13.00**  ·  Maximilian Eggestein **41.00**  ·  Patrick Osterhage **51.00**  ·  Philipp Lienhart **15.00**  ·  Vincenzo Grifo **29.00**  ·  Cyriaque Irie **13.00**  ·  Keisuke Goto **17.00**
+- **Anytime Goal Scorer:** Yuito Suzuki **3.00**  ·  Facundo Pellistri **6.00**  ·  Azz-Eddine Ounahi **7.00**  ·  Giannis Bokos **7.00**  ·  Vasilios Lavdas **10.00**  ·  Elmin Rastoder **3.50**  ·  Vicente Taborda **5.50**  ·  Imran Louza **4.75**  ·  Pedro Chirivella **9.50**  ·  Rihito Yamamoto **6.00**  ·  Lucas Holer **3.00**  ·  Etienne Camara **10.00**  ·  Derry Scherhant **3.50**  ·  Levi Garcia **3.50**  ·  Sotiris Kontouris **8.50**  ·  Triantafyllos Tsapras **12.00**  ·  Georgios Katris **19.00**  ·  Cyriel Dessers **3.00**  ·  Lukas Kubler **6.00**  ·  Christian Gunter **9.50**  ·  Anass Saleh-Eddine **12.00**  ·  Yannick Engelhardt **8.50**  ·  Rick Van Drongelen **19.00**  ·  Berkay Yilmaz **9.50**  ·  Sotirios Terzis **4.75**  ·  Jan-Niklas Beste **3.50**  ·  Adriano Jagusic **4.75**  ·  Panagiotis Biniaris **9.50**  ·  Iason Nebis **4.00**  ·  Stavros Ioannou **4.75**  ·  Victor Kristiansen **19.00**  ·  Davide Calabria **9.50**  ·  Erik Palmer-Brown **19.00**  ·  Andrews Tetteh **3.00**  ·  Georgios Kyriakopoulos **15.00**  ·  Kings Kangwa **7.50**  ·  Igor Matanovic **2.30**  ·  Stefan de Vrij **23.00**  ·  Philipp Treu **9.50**  ·  Anthony Jung **15.00**  ·  Bruno Ogbus **9.50**  ·  Jordy Makengo **15.00**  ·  Matthias Ginter **7.50**  ·  Max Rosenfelder **10.00**  ·  Maximilian Eggestein **4.50**  ·  Patrick Osterhage **6.00**  ·  Philipp Lienhart **9.50**  ·  Vincenzo Grifo **3.10**  ·  Cyriaque Irie **4.00**  ·  Keisuke Goto **3.50**
 
 ## Estadísticas de equipo
 | | SC Freiburg (total) | SC Freiburg en casa | Panathinaikos (total) | Panathinaikos fuera |

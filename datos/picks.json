@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05 08:45",
+ "generado": "2026-12-05 15:32",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -9,34 +9,6 @@
  "dias": {
   "2026-12-05": {
    "picks": [
-    {
-     "partido_id": 1575240,
-     "fecha": "2026-12-05T15:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "RB Leipzig",
-     "visitante": "FSV Mainz 05",
-     "mercado": "Match Winner",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Gana el RB Leipzig",
-     "cuota": 1.55,
-     "frecuencia": 0.7,
-     "ventaja": 0.055,
-     "detalle": "RB Leipzig 7/10 · FSV Mainz 05 7/10",
-     "valor_mercado": -0.013,
-     "movimiento": -0.013,
-     "cuota_inicial": 1.57,
-     "arbitro": "Daniel Siebert",
-     "arbitro_tarjetas": 4.4,
-     "posiciones": [
-      4,
-      12,
-      18
-     ],
-     "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.653
-    },
     {
      "partido_id": 1570482,
      "fecha": "2026-12-05T18:30",
@@ -48,12 +20,12 @@
      "opcion": "Home",
      "tipo": "resultado",
      "texto": "Gana el Villarreal",
-     "cuota": 1.9,
+     "cuota": 2.05,
      "frecuencia": 0.65,
-     "ventaja": 0.124,
+     "ventaja": 0.162,
      "detalle": "Villarreal 8/10 · Real Sociedad 5/10",
-     "valor_mercado": -0.005,
-     "movimiento": 0.118,
+     "valor_mercado": 0.01,
+     "movimiento": 0.206,
      "cuota_inicial": 1.7,
      "arbitro": "Jose Luis Munuera Montero",
      "arbitro_tarjetas": 3.5,
@@ -64,62 +36,6 @@
      ],
      "contexto": "peor_igualado_medio",
      "prob_aprendida": 0.645
-    },
-    {
-     "partido_id": 1552251,
-     "fecha": "2026-12-05T16:30",
-     "competicion": "Eredivisie",
-     "liga_id": 88,
-     "local": "Willem II",
-     "visitante": "Feyenoord",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
-     "tipo": "goles",
-     "texto": "Ambos marcan en Willem II–Feyenoord",
-     "cuota": 1.8,
-     "frecuencia": 0.75,
-     "ventaja": 0.194,
-     "detalle": "Willem II 8/10 · Feyenoord 7/10",
-     "valor_mercado": 0.029,
-     "movimiento": 0.0,
-     "cuota_inicial": 1.8,
-     "arbitro": "Jeroen Manschot",
-     "arbitro_tarjetas": 3.9,
-     "prob_xg": 0.566,
-     "xg_esperado": 2.91,
-     "posiciones": [
-      18,
-      6,
-      18
-     ],
-     "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.584
-    },
-    {
-     "partido_id": 1575242,
-     "fecha": "2026-12-05T15:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "SC Freiburg",
-     "visitante": "1899 Hoffenheim",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 1.5",
-     "tipo": "tarjetas",
-     "texto": "SC Freiburg ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "frecuencia": 0.85,
-     "ventaja": 0.272,
-     "detalle": "SC Freiburg 8/10 · 1899 Hoffenheim (en contra) 9/10",
-     "valor_mercado": -0.011,
-     "arbitro": "Harm Osmers",
-     "arbitro_tarjetas": 4.5,
-     "posiciones": [
-      3,
-      15,
-      18
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.606
     },
     {
      "partido_id": 1563310,
@@ -136,7 +52,7 @@
      "frecuencia": 0.8,
      "ventaja": 0.133,
      "detalle": "Wolves 8/10 · Southampton (en contra) 8/10",
-     "valor_mercado": -0.102,
+     "valor_mercado": -0.045,
      "movimiento": -0.102,
      "cuota_inicial": 1.67,
      "arbitro": "Robert Jones",
@@ -147,7 +63,37 @@
       24
      ],
      "contexto": "peor_igualado_arriba",
-     "prob_aprendida": 0.639
+     "prob_aprendida": 0.638
+    },
+    {
+     "partido_id": 1552251,
+     "fecha": "2026-12-05T16:30",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Willem II",
+     "visitante": "Feyenoord",
+     "mercado": "Both Teams Score",
+     "opcion": "Yes",
+     "tipo": "goles",
+     "texto": "Ambos marcan en Willem II–Feyenoord",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Willem II 8/10 · Feyenoord 7/10",
+     "valor_mercado": 0.011,
+     "movimiento": 0.0,
+     "cuota_inicial": 1.8,
+     "arbitro": "Jeroen Manschot",
+     "arbitro_tarjetas": 3.9,
+     "prob_xg": 0.566,
+     "xg_esperado": 2.91,
+     "posiciones": [
+      18,
+      6,
+      18
+     ],
+     "contexto": "total_abismo_medio",
+     "prob_aprendida": 0.589
     },
     {
      "partido_id": 1575243,
@@ -164,7 +110,7 @@
      "frecuencia": 0.8,
      "ventaja": 0.146,
      "detalle": "Eintracht Frankfurt 9/10 · Werder Bremen (en contra) 7/10",
-     "valor_mercado": -0.073,
+     "valor_mercado": -0.084,
      "movimiento": 0.02,
      "cuota_inicial": 1.5,
      "arbitro": "Robin Braun",
@@ -192,7 +138,7 @@
      "frecuencia": 0.75,
      "ventaja": 0.151,
      "detalle": "Fortuna Sittard 7/10 · PEC Zwolle 8/10",
-     "valor_mercado": 0.071,
+     "valor_mercado": 0.064,
      "arbitro": "Stan Teuben",
      "arbitro_tarjetas": 3.5,
      "posiciones": [
@@ -201,55 +147,7 @@
       18
      ],
      "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.522
-    },
-    {
-     "partido_id": 1576550,
-     "fecha": "2026-12-05T12:00",
-     "competicion": "Segunda Liga",
-     "liga_id": 95,
-     "local": "FC Porto B",
-     "visitante": "Academica",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 9.5",
-     "tipo": "corners",
-     "texto": "Más de 9,5 córners en FC Porto B–Academica",
-     "cuota": 1.73,
-     "frecuencia": 0.8,
-     "ventaja": 0.222,
-     "detalle": "FC Porto B 4/5 · Academica 4/5",
-     "valor_mercado": 0.006,
-     "arbitro": "Vitor Miguel Oliveira Lopes",
-     "arbitro_tarjetas": 8.0,
-     "prob_aprendida": 0.537
-    },
-    {
-     "partido_id": 1563303,
-     "fecha": "2026-12-05T16:00",
-     "competicion": "Championship",
-     "liga_id": 40,
-     "local": "Charlton",
-     "visitante": "Birmingham",
-     "mercado": "Match Winner",
-     "opcion": "Away",
-     "tipo": "resultado",
-     "texto": "Gana el Birmingham",
-     "cuota": 1.85,
-     "frecuencia": 0.65,
-     "ventaja": 0.109,
-     "detalle": "Charlton 6/10 · Birmingham 7/10",
-     "valor_mercado": -0.031,
-     "movimiento": 0.069,
-     "cuota_inicial": 1.73,
-     "arbitro": "Edward Duckworth",
-     "arbitro_tarjetas": 3.7,
-     "posiciones": [
-      16,
-      6,
-      24
-     ],
-     "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.55
+     "prob_aprendida": 0.513
     },
     {
      "partido_id": 1557498,
@@ -275,7 +173,35 @@
       20
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.475
+     "prob_aprendida": 0.47
+    },
+    {
+     "partido_id": 1563303,
+     "fecha": "2026-12-05T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Charlton",
+     "visitante": "Birmingham",
+     "mercado": "Match Winner",
+     "opcion": "Away",
+     "tipo": "resultado",
+     "texto": "Gana el Birmingham",
+     "cuota": 1.95,
+     "frecuencia": 0.65,
+     "ventaja": 0.137,
+     "detalle": "Charlton 6/10 · Birmingham 7/10",
+     "valor_mercado": 0.0,
+     "movimiento": 0.127,
+     "cuota_inicial": 1.73,
+     "arbitro": "Edward Duckworth",
+     "arbitro_tarjetas": 3.7,
+     "posiciones": [
+      16,
+      6,
+      24
+     ],
+     "contexto": "mejor_lejos_medio",
+     "prob_aprendida": 0.515
     },
     {
      "partido_id": 1552248,
@@ -292,7 +218,7 @@
      "frecuencia": 0.8,
      "ventaja": 0.222,
      "detalle": "Fortuna Sittard (en contra) 8/10 · PEC Zwolle 8/10",
-     "valor_mercado": 0.012,
+     "valor_mercado": 0.018,
      "movimiento": -0.039,
      "cuota_inicial": 1.8,
      "arbitro": "Stan Teuben",
@@ -303,7 +229,7 @@
       18
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.453
+     "prob_aprendida": 0.446
     },
     {
      "partido_id": 1563306,
@@ -329,91 +255,10 @@
       24
      ],
      "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.458
-    },
-    {
-     "partido_id": 1575240,
-     "fecha": "2026-12-05T15:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "RB Leipzig",
-     "visitante": "FSV Mainz 05",
-     "mercado": "Away Corners Over/Under",
-     "opcion": "Over 3.5",
-     "tipo": "corners",
-     "texto": "FSV Mainz 05 hace más de 3,5 córners",
-     "cuota": 1.67,
-     "frecuencia": 0.75,
-     "ventaja": 0.151,
-     "detalle": "RB Leipzig (en contra) 7/10 · FSV Mainz 05 8/10",
-     "valor_mercado": 0.044,
-     "arbitro": "Daniel Siebert",
-     "arbitro_tarjetas": 4.4,
-     "posiciones": [
-      4,
-      12,
-      18
-     ],
-     "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.446
-    },
-    {
-     "partido_id": 1550224,
-     "fecha": "2026-12-05T15:00",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Monza",
-     "visitante": "Como",
-     "mercado": "Shots.1x2",
-     "opcion": "Away",
-     "tipo": "tiros",
-     "texto": "Como hace más tiros",
-     "cuota": 1.33,
-     "frecuencia": 0.8,
-     "ventaja": 0.048,
-     "detalle": "Monza 8/10 · Como 8/10",
-     "movimiento": 0.108,
-     "cuota_inicial": 1.2,
-     "arbitro": "Edoardo Manedo Mazzoni",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      14,
-      5,
-      20
-     ],
-     "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.509
+     "prob_aprendida": 0.45
     }
    ],
    "mejores_por_partido": [
-    {
-     "partido_id": 1575240,
-     "fecha": "2026-12-05T15:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "RB Leipzig",
-     "visitante": "FSV Mainz 05",
-     "mercado": "Match Winner",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Gana el RB Leipzig",
-     "cuota": 1.55,
-     "frecuencia": 0.7,
-     "ventaja": 0.055,
-     "detalle": "RB Leipzig 7/10 · FSV Mainz 05 7/10",
-     "valor_mercado": -0.013,
-     "movimiento": -0.013,
-     "cuota_inicial": 1.57,
-     "arbitro": "Daniel Siebert",
-     "arbitro_tarjetas": 4.4,
-     "posiciones": [
-      4,
-      12,
-      18
-     ],
-     "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.653
-    },
     {
      "partido_id": 1570482,
      "fecha": "2026-12-05T18:30",
@@ -425,12 +270,12 @@
      "opcion": "Home",
      "tipo": "resultado",
      "texto": "Gana el Villarreal",
-     "cuota": 1.9,
+     "cuota": 2.05,
      "frecuencia": 0.65,
-     "ventaja": 0.124,
+     "ventaja": 0.162,
      "detalle": "Villarreal 8/10 · Real Sociedad 5/10",
-     "valor_mercado": -0.005,
-     "movimiento": 0.118,
+     "valor_mercado": 0.01,
+     "movimiento": 0.206,
      "cuota_inicial": 1.7,
      "arbitro": "Jose Luis Munuera Montero",
      "arbitro_tarjetas": 3.5,
@@ -441,62 +286,6 @@
      ],
      "contexto": "peor_igualado_medio",
      "prob_aprendida": 0.645
-    },
-    {
-     "partido_id": 1552251,
-     "fecha": "2026-12-05T16:30",
-     "competicion": "Eredivisie",
-     "liga_id": 88,
-     "local": "Willem II",
-     "visitante": "Feyenoord",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
-     "tipo": "goles",
-     "texto": "Ambos marcan en Willem II–Feyenoord",
-     "cuota": 1.8,
-     "frecuencia": 0.75,
-     "ventaja": 0.194,
-     "detalle": "Willem II 8/10 · Feyenoord 7/10",
-     "valor_mercado": 0.029,
-     "movimiento": 0.0,
-     "cuota_inicial": 1.8,
-     "arbitro": "Jeroen Manschot",
-     "arbitro_tarjetas": 3.9,
-     "prob_xg": 0.566,
-     "xg_esperado": 2.91,
-     "posiciones": [
-      18,
-      6,
-      18
-     ],
-     "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.584
-    },
-    {
-     "partido_id": 1575242,
-     "fecha": "2026-12-05T15:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "SC Freiburg",
-     "visitante": "1899 Hoffenheim",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 1.5",
-     "tipo": "tarjetas",
-     "texto": "SC Freiburg ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "frecuencia": 0.85,
-     "ventaja": 0.272,
-     "detalle": "SC Freiburg 8/10 · 1899 Hoffenheim (en contra) 9/10",
-     "valor_mercado": -0.011,
-     "arbitro": "Harm Osmers",
-     "arbitro_tarjetas": 4.5,
-     "posiciones": [
-      3,
-      15,
-      18
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.606
     },
     {
      "partido_id": 1563310,
@@ -513,7 +302,7 @@
      "frecuencia": 0.8,
      "ventaja": 0.133,
      "detalle": "Wolves 8/10 · Southampton (en contra) 8/10",
-     "valor_mercado": -0.102,
+     "valor_mercado": -0.045,
      "movimiento": -0.102,
      "cuota_inicial": 1.67,
      "arbitro": "Robert Jones",
@@ -524,7 +313,37 @@
       24
      ],
      "contexto": "peor_igualado_arriba",
-     "prob_aprendida": 0.639
+     "prob_aprendida": 0.638
+    },
+    {
+     "partido_id": 1552251,
+     "fecha": "2026-12-05T16:30",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Willem II",
+     "visitante": "Feyenoord",
+     "mercado": "Both Teams Score",
+     "opcion": "Yes",
+     "tipo": "goles",
+     "texto": "Ambos marcan en Willem II–Feyenoord",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Willem II 8/10 · Feyenoord 7/10",
+     "valor_mercado": 0.011,
+     "movimiento": 0.0,
+     "cuota_inicial": 1.8,
+     "arbitro": "Jeroen Manschot",
+     "arbitro_tarjetas": 3.9,
+     "prob_xg": 0.566,
+     "xg_esperado": 2.91,
+     "posiciones": [
+      18,
+      6,
+      18
+     ],
+     "contexto": "total_abismo_medio",
+     "prob_aprendida": 0.589
     },
     {
      "partido_id": 1575243,
@@ -541,7 +360,7 @@
      "frecuencia": 0.8,
      "ventaja": 0.146,
      "detalle": "Eintracht Frankfurt 9/10 · Werder Bremen (en contra) 7/10",
-     "valor_mercado": -0.073,
+     "valor_mercado": -0.084,
      "movimiento": 0.02,
      "cuota_inicial": 1.5,
      "arbitro": "Robin Braun",
@@ -569,7 +388,7 @@
      "frecuencia": 0.75,
      "ventaja": 0.151,
      "detalle": "Fortuna Sittard 7/10 · PEC Zwolle 8/10",
-     "valor_mercado": 0.071,
+     "valor_mercado": 0.064,
      "arbitro": "Stan Teuben",
      "arbitro_tarjetas": 3.5,
      "posiciones": [
@@ -578,55 +397,7 @@
       18
      ],
      "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.522
-    },
-    {
-     "partido_id": 1576550,
-     "fecha": "2026-12-05T12:00",
-     "competicion": "Segunda Liga",
-     "liga_id": 95,
-     "local": "FC Porto B",
-     "visitante": "Academica",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 9.5",
-     "tipo": "corners",
-     "texto": "Más de 9,5 córners en FC Porto B–Academica",
-     "cuota": 1.73,
-     "frecuencia": 0.8,
-     "ventaja": 0.222,
-     "detalle": "FC Porto B 4/5 · Academica 4/5",
-     "valor_mercado": 0.006,
-     "arbitro": "Vitor Miguel Oliveira Lopes",
-     "arbitro_tarjetas": 8.0,
-     "prob_aprendida": 0.537
-    },
-    {
-     "partido_id": 1563303,
-     "fecha": "2026-12-05T16:00",
-     "competicion": "Championship",
-     "liga_id": 40,
-     "local": "Charlton",
-     "visitante": "Birmingham",
-     "mercado": "Match Winner",
-     "opcion": "Away",
-     "tipo": "resultado",
-     "texto": "Gana el Birmingham",
-     "cuota": 1.85,
-     "frecuencia": 0.65,
-     "ventaja": 0.109,
-     "detalle": "Charlton 6/10 · Birmingham 7/10",
-     "valor_mercado": -0.031,
-     "movimiento": 0.069,
-     "cuota_inicial": 1.73,
-     "arbitro": "Edward Duckworth",
-     "arbitro_tarjetas": 3.7,
-     "posiciones": [
-      16,
-      6,
-      24
-     ],
-     "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.55
+     "prob_aprendida": 0.513
     },
     {
      "partido_id": 1557498,
@@ -652,7 +423,35 @@
       20
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.475
+     "prob_aprendida": 0.47
+    },
+    {
+     "partido_id": 1563303,
+     "fecha": "2026-12-05T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Charlton",
+     "visitante": "Birmingham",
+     "mercado": "Match Winner",
+     "opcion": "Away",
+     "tipo": "resultado",
+     "texto": "Gana el Birmingham",
+     "cuota": 1.95,
+     "frecuencia": 0.65,
+     "ventaja": 0.137,
+     "detalle": "Charlton 6/10 · Birmingham 7/10",
+     "valor_mercado": 0.0,
+     "movimiento": 0.127,
+     "cuota_inicial": 1.73,
+     "arbitro": "Edward Duckworth",
+     "arbitro_tarjetas": 3.7,
+     "posiciones": [
+      16,
+      6,
+      24
+     ],
+     "contexto": "mejor_lejos_medio",
+     "prob_aprendida": 0.515
     },
     {
      "partido_id": 1563306,
@@ -678,34 +477,7 @@
       24
      ],
      "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.458
-    },
-    {
-     "partido_id": 1550224,
-     "fecha": "2026-12-05T15:00",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Monza",
-     "visitante": "Como",
-     "mercado": "Shots.1x2",
-     "opcion": "Away",
-     "tipo": "tiros",
-     "texto": "Como hace más tiros",
-     "cuota": 1.33,
-     "frecuencia": 0.8,
-     "ventaja": 0.048,
-     "detalle": "Monza 8/10 · Como 8/10",
-     "movimiento": 0.108,
-     "cuota_inicial": 1.2,
-     "arbitro": "Edoardo Manedo Mazzoni",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      14,
-      5,
-      20
-     ],
-     "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.509
+     "prob_aprendida": 0.45
     }
    ],
    "combis": {
@@ -713,34 +485,6 @@
     "cuota_3": null,
     "loca": {
      "picks": [
-      {
-       "partido_id": 1575240,
-       "fecha": "2026-12-05T15:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "RB Leipzig",
-       "visitante": "FSV Mainz 05",
-       "mercado": "Match Winner",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Gana el RB Leipzig",
-       "cuota": 1.55,
-       "frecuencia": 0.7,
-       "ventaja": 0.055,
-       "detalle": "RB Leipzig 7/10 · FSV Mainz 05 7/10",
-       "valor_mercado": -0.013,
-       "movimiento": -0.013,
-       "cuota_inicial": 1.57,
-       "arbitro": "Daniel Siebert",
-       "arbitro_tarjetas": 4.4,
-       "posiciones": [
-        4,
-        12,
-        18
-       ],
-       "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.653
-      },
       {
        "partido_id": 1570482,
        "fecha": "2026-12-05T18:30",
@@ -752,12 +496,12 @@
        "opcion": "Home",
        "tipo": "resultado",
        "texto": "Gana el Villarreal",
-       "cuota": 1.9,
+       "cuota": 2.05,
        "frecuencia": 0.65,
-       "ventaja": 0.124,
+       "ventaja": 0.162,
        "detalle": "Villarreal 8/10 · Real Sociedad 5/10",
-       "valor_mercado": -0.005,
-       "movimiento": 0.118,
+       "valor_mercado": 0.01,
+       "movimiento": 0.206,
        "cuota_inicial": 1.7,
        "arbitro": "Jose Luis Munuera Montero",
        "arbitro_tarjetas": 3.5,
@@ -768,62 +512,6 @@
        ],
        "contexto": "peor_igualado_medio",
        "prob_aprendida": 0.645
-      },
-      {
-       "partido_id": 1552251,
-       "fecha": "2026-12-05T16:30",
-       "competicion": "Eredivisie",
-       "liga_id": 88,
-       "local": "Willem II",
-       "visitante": "Feyenoord",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en Willem II–Feyenoord",
-       "cuota": 1.8,
-       "frecuencia": 0.75,
-       "ventaja": 0.194,
-       "detalle": "Willem II 8/10 · Feyenoord 7/10",
-       "valor_mercado": 0.029,
-       "movimiento": 0.0,
-       "cuota_inicial": 1.8,
-       "arbitro": "Jeroen Manschot",
-       "arbitro_tarjetas": 3.9,
-       "prob_xg": 0.566,
-       "xg_esperado": 2.91,
-       "posiciones": [
-        18,
-        6,
-        18
-       ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.584
-      },
-      {
-       "partido_id": 1575242,
-       "fecha": "2026-12-05T15:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "SC Freiburg",
-       "visitante": "1899 Hoffenheim",
-       "mercado": "Home Team Total Cards",
-       "opcion": "Over 1.5",
-       "tipo": "tarjetas",
-       "texto": "SC Freiburg ve más de 1,5 tarjetas",
-       "cuota": 1.73,
-       "frecuencia": 0.85,
-       "ventaja": 0.272,
-       "detalle": "SC Freiburg 8/10 · 1899 Hoffenheim (en contra) 9/10",
-       "valor_mercado": -0.011,
-       "arbitro": "Harm Osmers",
-       "arbitro_tarjetas": 4.5,
-       "posiciones": [
-        3,
-        15,
-        18
-       ],
-       "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.606
       },
       {
        "partido_id": 1563310,
@@ -840,7 +528,7 @@
        "frecuencia": 0.8,
        "ventaja": 0.133,
        "detalle": "Wolves 8/10 · Southampton (en contra) 8/10",
-       "valor_mercado": -0.102,
+       "valor_mercado": -0.045,
        "movimiento": -0.102,
        "cuota_inicial": 1.67,
        "arbitro": "Robert Jones",
@@ -851,44 +539,100 @@
         24
        ],
        "contexto": "peor_igualado_arriba",
-       "prob_aprendida": 0.639
+       "prob_aprendida": 0.638
+      },
+      {
+       "partido_id": 1552251,
+       "fecha": "2026-12-05T16:30",
+       "competicion": "Eredivisie",
+       "liga_id": 88,
+       "local": "Willem II",
+       "visitante": "Feyenoord",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Willem II–Feyenoord",
+       "cuota": 1.8,
+       "frecuencia": 0.75,
+       "ventaja": 0.194,
+       "detalle": "Willem II 8/10 · Feyenoord 7/10",
+       "valor_mercado": 0.011,
+       "movimiento": 0.0,
+       "cuota_inicial": 1.8,
+       "arbitro": "Jeroen Manschot",
+       "arbitro_tarjetas": 3.9,
+       "prob_xg": 0.566,
+       "xg_esperado": 2.91,
+       "posiciones": [
+        18,
+        6,
+        18
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.589
+      },
+      {
+       "partido_id": 1575243,
+       "fecha": "2026-12-05T18:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "Eintracht Frankfurt",
+       "visitante": "Werder Bremen",
+       "mercado": "Home Team Total Cards",
+       "opcion": "Over 1.5",
+       "tipo": "tarjetas",
+       "texto": "Eintracht Frankfurt ve más de 1,5 tarjetas",
+       "cuota": 1.53,
+       "frecuencia": 0.8,
+       "ventaja": 0.146,
+       "detalle": "Eintracht Frankfurt 9/10 · Werder Bremen (en contra) 7/10",
+       "valor_mercado": -0.084,
+       "movimiento": 0.02,
+       "cuota_inicial": 1.5,
+       "arbitro": "Robin Braun",
+       "arbitro_tarjetas": 3.0,
+       "posiciones": [
+        7,
+        6,
+        18
+       ],
+       "contexto": "peor_igualado_medio",
+       "prob_aprendida": 0.638
+      },
+      {
+       "partido_id": 1552248,
+       "fecha": "2026-12-05T21:00",
+       "competicion": "Eredivisie",
+       "liga_id": 88,
+       "local": "Fortuna Sittard",
+       "visitante": "PEC Zwolle",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 9.5",
+       "tipo": "corners",
+       "texto": "Más de 9,5 córners en Fortuna Sittard–PEC Zwolle",
+       "cuota": 1.67,
+       "frecuencia": 0.75,
+       "ventaja": 0.151,
+       "detalle": "Fortuna Sittard 7/10 · PEC Zwolle 8/10",
+       "valor_mercado": 0.064,
+       "arbitro": "Stan Teuben",
+       "arbitro_tarjetas": 3.5,
+       "posiciones": [
+        7,
+        12,
+        18
+       ],
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.513
       }
      ],
-     "cuota": 13.76
+     "cuota": 14.14
     },
     "doble": null
    },
    "estilos": {
     "tema": {
      "picks": [
-      {
-       "partido_id": 1570055,
-       "fecha": "2026-12-05T14:00",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Real Sociedad II",
-       "visitante": "Leganes",
-       "mercado": "To Win Either Half",
-       "opcion": "Away",
-       "tipo": "resultado",
-       "texto": "Leganes gana alguna de las dos partes",
-       "cuota": 1.91,
-       "frecuencia": 0.7,
-       "ventaja": 0.176,
-       "detalle": "Real Sociedad II 8/10 · Leganes 6/10",
-       "valor_mercado": -0.045,
-       "movimiento": -0.045,
-       "cuota_inicial": 2.0,
-       "arbitro": "Ojaos Valera",
-       "arbitro_tarjetas": 5.0,
-       "posiciones": [
-        20,
-        16,
-        22
-       ],
-       "contexto": "mejor_igualado_abajo",
-       "prob_aprendida": 0.55
-      },
       {
        "partido_id": 1570047,
        "fecha": "2026-12-05T18:30",
@@ -913,10 +657,36 @@
         22
        ],
        "contexto": "mejor_lejos_abajo",
-       "prob_aprendida": 0.517
+       "prob_aprendida": 0.514
+      },
+      {
+       "partido_id": 1550225,
+       "fecha": "2026-12-05T20:45",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Napoli",
+       "visitante": "Lecce",
+       "mercado": "Away Corners Over/Under",
+       "opcion": "Over 3.5",
+       "tipo": "corners",
+       "texto": "Lecce hace más de 3,5 córners",
+       "cuota": 2.25,
+       "frecuencia": 0.7,
+       "ventaja": 0.256,
+       "detalle": "Napoli (en contra) 7/10 · Lecce 7/10",
+       "valor_mercado": 0.098,
+       "arbitro": "Luca Zufferli",
+       "arbitro_tarjetas": 4.0,
+       "posiciones": [
+        9,
+        15,
+        20
+       ],
+       "contexto": "peor_lejos_medio",
+       "prob_aprendida": 0.445
       }
      ],
-     "cuota": 4.01,
+     "cuota": 4.73,
      "titulo": "✈️ SÁBADO DE LOS DE FUERA",
      "tema": "fuera"
     },
@@ -937,7 +707,7 @@
        "frecuencia": 0.65,
        "ventaja": 0.104,
        "detalle": "Stoke City 7/10 · QPR 6/10",
-       "valor_mercado": 0.046,
+       "valor_mercado": -0.011,
        "movimiento": 0.017,
        "cuota_inicial": 1.8,
        "arbitro": "Farai Hallam",
@@ -948,35 +718,35 @@
         24
        ],
        "contexto": "mejor_igualado_arriba",
-       "prob_aprendida": 0.647
+       "prob_aprendida": 0.652
       },
       {
-       "partido_id": 1563304,
-       "fecha": "2026-12-05T13:30",
+       "partido_id": 1563303,
+       "fecha": "2026-12-05T16:00",
        "competicion": "Championship",
        "liga_id": 40,
-       "local": "Middlesbrough",
-       "visitante": "Derby",
-       "mercado": "Home Team Total Cards",
-       "opcion": "Over 1.5",
-       "tipo": "tarjetas",
-       "texto": "Middlesbrough ve más de 1,5 tarjetas",
-       "cuota": 2.0,
+       "local": "Charlton",
+       "visitante": "Birmingham",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 3.5",
+       "tipo": "corners",
+       "texto": "Charlton hace más de 3,5 córners",
+       "cuota": 1.8,
        "frecuencia": 0.65,
-       "ventaja": 0.15,
-       "detalle": "Middlesbrough 6/10 · Derby (en contra) 7/10",
-       "valor_mercado": 0.0,
-       "movimiento": -0.111,
-       "cuota_inicial": 2.25,
-       "arbitro": "Tim Robinson",
-       "arbitro_tarjetas": 5.3,
+       "ventaja": 0.094,
+       "detalle": "Charlton 7/10 · Birmingham (en contra) 6/10",
+       "valor_mercado": 0.047,
+       "movimiento": -0.016,
+       "cuota_inicial": 1.83,
+       "arbitro": "Edward Duckworth",
+       "arbitro_tarjetas": 3.7,
        "posiciones": [
-        2,
-        24,
+        16,
+        6,
         24
        ],
-       "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.599
+       "contexto": "peor_lejos_medio",
+       "prob_aprendida": 0.576
       },
       {
        "partido_id": 1563306,
@@ -989,12 +759,12 @@
        "opcion": "Over 1.5",
        "tipo": "tarjetas",
        "texto": "Portsmouth ve más de 1,5 tarjetas",
-       "cuota": 1.67,
+       "cuota": 1.62,
        "frecuencia": 0.7,
-       "ventaja": 0.101,
+       "ventaja": 0.083,
        "detalle": "Portsmouth 8/10 · West Brom (en contra) 6/10",
-       "valor_mercado": -0.072,
-       "movimiento": -0.035,
+       "valor_mercado": -0.1,
+       "movimiento": -0.064,
        "cuota_inicial": 1.73,
        "arbitro": "Michael Salisbury",
        "arbitro_tarjetas": 5.2,
@@ -1004,16 +774,46 @@
         24
        ],
        "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.639
+       "prob_aprendida": 0.637
       }
      ],
-     "cuota": 6.11,
+     "cuota": 5.34,
      "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 COMBI CHAMPIONSHIP",
      "liga": "Championship"
     },
     "atreve": {
      "picks": [
       {
+       "partido_id": 1575559,
+       "fecha": "2026-12-05T16:30",
+       "competicion": "Primeira Liga",
+       "liga_id": 94,
+       "local": "Nacional",
+       "visitante": "Benfica",
+       "mercado": "Total - Home",
+       "opcion": "Over 0.5",
+       "tipo": "goles",
+       "texto": "Nacional marca",
+       "cuota": 2.0,
+       "frecuencia": 0.65,
+       "ventaja": 0.15,
+       "detalle": "Nacional 6/10 · Benfica (en contra) 7/10",
+       "valor_mercado": 0.075,
+       "movimiento": 0.093,
+       "cuota_inicial": 1.83,
+       "arbitro": "Fabio Verissimo",
+       "arbitro_tarjetas": 6.0,
+       "prob_xg": 0.648,
+       "xg_esperado": 2.88,
+       "posiciones": [
+        12,
+        2,
+        18
+       ],
+       "contexto": "peor_abismo_medio",
+       "prob_aprendida": 0.644
+      },
+      {
        "partido_id": 1575561,
        "fecha": "2026-12-05T19:00",
        "competicion": "Primeira Liga",
@@ -1024,11 +824,13 @@
        "opcion": "Over 0.5",
        "tipo": "goles",
        "texto": "Santa Clara marca",
-       "cuota": 1.83,
+       "cuota": 1.73,
        "frecuencia": 0.75,
-       "ventaja": 0.204,
+       "ventaja": 0.172,
        "detalle": "Santa Clara 9/10 · FC Porto (en contra) 6/10",
-       "valor_mercado": -0.027,
+       "valor_mercado": -0.011,
+       "movimiento": -0.055,
+       "cuota_inicial": 1.83,
        "arbitro": "Antonio Nobre",
        "arbitro_tarjetas": 3.6,
        "prob_xg": 0.656,
@@ -1039,64 +841,72 @@
         18
        ],
        "contexto": "peor_igualado_arriba",
-       "prob_aprendida": 0.685
+       "prob_aprendida": 0.652
       },
       {
-       "partido_id": 1551394,
-       "fecha": "2026-12-05T13:30",
-       "competicion": "1. Division",
-       "liga_id": 120,
-       "local": "Vendsyssel FF",
-       "visitante": "Aalborg",
+       "partido_id": 1557499,
+       "fecha": "2026-12-05T21:00",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Brentford",
+       "visitante": "Manchester City",
        "mercado": "Double Chance",
        "opcion": "Home/Draw",
        "tipo": "resultado",
-       "texto": "Vendsyssel FF o empate",
+       "texto": "Brentford o empate",
        "cuota": 1.73,
-       "frecuencia": 0.75,
-       "ventaja": 0.172,
-       "detalle": "Vendsyssel FF 6/10 · Aalborg 9/10",
-       "valor_mercado": 0.036,
+       "frecuencia": 0.7,
+       "ventaja": 0.122,
+       "detalle": "Brentford 7/10 · Manchester City 7/10",
+       "valor_mercado": -0.039,
        "movimiento": 0.036,
        "cuota_inicial": 1.67,
-       "arbitro": "M. Redder",
-       "arbitro_tarjetas": 0.0,
-       "prob_aprendida": 0.664
-      },
-      {
-       "partido_id": 1550220,
-       "fecha": "2026-12-05T18:00",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Frosinone",
-       "visitante": "Inter",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 5",
-       "tipo": "corners",
-       "texto": "Más de 5 córners en la 1ª parte en Frosinone–Inter",
-       "cuota": 2.38,
-       "frecuencia": 0.7,
-       "ventaja": 0.28,
-       "detalle": "Frosinone 8/10 · Inter 6/10",
-       "valor_mercado": 0.19,
-       "movimiento": -0.048,
-       "cuota_inicial": 2.5,
-       "arbitro": "Livio Marinelli",
-       "arbitro_tarjetas": 3.0,
+       "arbitro": "Jarred Gillett",
+       "arbitro_tarjetas": 6.6,
        "posiciones": [
         6,
-        3,
+        2,
         20
        ],
-       "contexto": "total_igualado_arriba",
-       "prob_aprendida": 0.543
+       "contexto": "peor_igualado_arriba",
+       "prob_aprendida": 0.696
       }
      ],
-     "cuota": 7.53
+     "cuota": 5.99
     },
     "500": {
      "picks": [
       {
+       "partido_id": 1575559,
+       "fecha": "2026-12-05T16:30",
+       "competicion": "Primeira Liga",
+       "liga_id": 94,
+       "local": "Nacional",
+       "visitante": "Benfica",
+       "mercado": "Total - Home",
+       "opcion": "Over 0.5",
+       "tipo": "goles",
+       "texto": "Nacional marca",
+       "cuota": 2.0,
+       "frecuencia": 0.65,
+       "ventaja": 0.15,
+       "detalle": "Nacional 6/10 · Benfica (en contra) 7/10",
+       "valor_mercado": 0.075,
+       "movimiento": 0.093,
+       "cuota_inicial": 1.83,
+       "arbitro": "Fabio Verissimo",
+       "arbitro_tarjetas": 6.0,
+       "prob_xg": 0.648,
+       "xg_esperado": 2.88,
+       "posiciones": [
+        12,
+        2,
+        18
+       ],
+       "contexto": "peor_abismo_medio",
+       "prob_aprendida": 0.644
+      },
+      {
        "partido_id": 1575561,
        "fecha": "2026-12-05T19:00",
        "competicion": "Primeira Liga",
@@ -1107,11 +917,13 @@
        "opcion": "Over 0.5",
        "tipo": "goles",
        "texto": "Santa Clara marca",
-       "cuota": 1.83,
+       "cuota": 1.73,
        "frecuencia": 0.75,
-       "ventaja": 0.204,
+       "ventaja": 0.172,
        "detalle": "Santa Clara 9/10 · FC Porto (en contra) 6/10",
-       "valor_mercado": -0.027,
+       "valor_mercado": -0.011,
+       "movimiento": -0.055,
+       "cuota_inicial": 1.83,
        "arbitro": "Antonio Nobre",
        "arbitro_tarjetas": 3.6,
        "prob_xg": 0.656,
@@ -1122,7 +934,35 @@
         18
        ],
        "contexto": "peor_igualado_arriba",
-       "prob_aprendida": 0.685
+       "prob_aprendida": 0.652
+      },
+      {
+       "partido_id": 1557499,
+       "fecha": "2026-12-05T21:00",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Brentford",
+       "visitante": "Manchester City",
+       "mercado": "Double Chance",
+       "opcion": "Home/Draw",
+       "tipo": "resultado",
+       "texto": "Brentford o empate",
+       "cuota": 1.73,
+       "frecuencia": 0.7,
+       "ventaja": 0.122,
+       "detalle": "Brentford 7/10 · Manchester City 7/10",
+       "valor_mercado": -0.039,
+       "movimiento": 0.036,
+       "cuota_inicial": 1.67,
+       "arbitro": "Jarred Gillett",
+       "arbitro_tarjetas": 6.6,
+       "posiciones": [
+        6,
+        2,
+        20
+       ],
+       "contexto": "peor_igualado_arriba",
+       "prob_aprendida": 0.696
       },
       {
        "partido_id": 1563308,
@@ -1139,7 +979,7 @@
        "frecuencia": 0.65,
        "ventaja": 0.104,
        "detalle": "Stoke City 7/10 · QPR 6/10",
-       "valor_mercado": 0.046,
+       "valor_mercado": -0.011,
        "movimiento": 0.017,
        "cuota_inicial": 1.8,
        "arbitro": "Farai Hallam",
@@ -1150,121 +990,7 @@
         24
        ],
        "contexto": "mejor_igualado_arriba",
-       "prob_aprendida": 0.647
-      },
-      {
-       "partido_id": 1550220,
-       "fecha": "2026-12-05T18:00",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Frosinone",
-       "visitante": "Inter",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 5",
-       "tipo": "corners",
-       "texto": "Más de 5 córners en la 1ª parte en Frosinone–Inter",
-       "cuota": 2.38,
-       "frecuencia": 0.7,
-       "ventaja": 0.28,
-       "detalle": "Frosinone 8/10 · Inter 6/10",
-       "valor_mercado": 0.19,
-       "movimiento": -0.048,
-       "cuota_inicial": 2.5,
-       "arbitro": "Livio Marinelli",
-       "arbitro_tarjetas": 3.0,
-       "posiciones": [
-        6,
-        3,
-        20
-       ],
-       "contexto": "total_igualado_arriba",
-       "prob_aprendida": 0.543
-      },
-      {
-       "partido_id": 1575559,
-       "fecha": "2026-12-05T16:30",
-       "competicion": "Primeira Liga",
-       "liga_id": 94,
-       "local": "Nacional",
-       "visitante": "Benfica",
-       "mercado": "Total - Home",
-       "opcion": "Over 0.5",
-       "tipo": "goles",
-       "texto": "Nacional marca",
-       "cuota": 2.0,
-       "frecuencia": 0.65,
-       "ventaja": 0.15,
-       "detalle": "Nacional 6/10 · Benfica (en contra) 7/10",
-       "valor_mercado": -0.024,
-       "movimiento": 0.093,
-       "cuota_inicial": 1.83,
-       "arbitro": "Fabio Verissimo",
-       "arbitro_tarjetas": 6.0,
-       "prob_xg": 0.648,
-       "xg_esperado": 2.88,
-       "posiciones": [
-        12,
-        2,
-        18
-       ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.682
-      },
-      {
-       "partido_id": 1563304,
-       "fecha": "2026-12-05T13:30",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Middlesbrough",
-       "visitante": "Derby",
-       "mercado": "Home Team Total Cards",
-       "opcion": "Over 1.5",
-       "tipo": "tarjetas",
-       "texto": "Middlesbrough ve más de 1,5 tarjetas",
-       "cuota": 2.0,
-       "frecuencia": 0.65,
-       "ventaja": 0.15,
-       "detalle": "Middlesbrough 6/10 · Derby (en contra) 7/10",
-       "valor_mercado": 0.0,
-       "movimiento": -0.111,
-       "cuota_inicial": 2.25,
-       "arbitro": "Tim Robinson",
-       "arbitro_tarjetas": 5.3,
-       "posiciones": [
-        2,
-        24,
-        24
-       ],
-       "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.599
-      },
-      {
-       "partido_id": 1557499,
-       "fecha": "2026-12-05T21:00",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Brentford",
-       "visitante": "Manchester City",
-       "mercado": "Double Chance",
-       "opcion": "Home/Draw",
-       "tipo": "resultado",
-       "texto": "Brentford o empate",
-       "cuota": 1.8,
-       "frecuencia": 0.7,
-       "ventaja": 0.144,
-       "detalle": "Brentford 7/10 · Manchester City 7/10",
-       "valor_mercado": 0.011,
-       "movimiento": 0.078,
-       "cuota_inicial": 1.67,
-       "arbitro": "Jarred Gillett",
-       "arbitro_tarjetas": 6.6,
-       "posiciones": [
-        6,
-        2,
-        20
-       ],
-       "contexto": "peor_igualado_arriba",
-       "prob_aprendida": 0.668
+       "prob_aprendida": 0.652
       },
       {
        "partido_id": 1570047,
@@ -1292,35 +1018,7 @@
         22
        ],
        "contexto": "peor_lejos_abajo",
-       "prob_aprendida": 0.659
-      },
-      {
-       "partido_id": 1575240,
-       "fecha": "2026-12-05T15:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "RB Leipzig",
-       "visitante": "FSV Mainz 05",
-       "mercado": "Match Winner",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Gana el RB Leipzig",
-       "cuota": 1.55,
-       "frecuencia": 0.7,
-       "ventaja": 0.055,
-       "detalle": "RB Leipzig 7/10 · FSV Mainz 05 7/10",
-       "valor_mercado": -0.013,
-       "movimiento": -0.013,
-       "cuota_inicial": 1.57,
-       "arbitro": "Daniel Siebert",
-       "arbitro_tarjetas": 4.4,
-       "posiciones": [
-        4,
-        12,
-        18
-       ],
-       "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.653
+       "prob_aprendida": 0.656
       },
       {
        "partido_id": 1570482,
@@ -1333,12 +1031,12 @@
        "opcion": "Home",
        "tipo": "resultado",
        "texto": "Gana el Villarreal",
-       "cuota": 1.9,
+       "cuota": 2.05,
        "frecuencia": 0.65,
-       "ventaja": 0.124,
+       "ventaja": 0.162,
        "detalle": "Villarreal 8/10 · Real Sociedad 5/10",
-       "valor_mercado": -0.005,
-       "movimiento": 0.118,
+       "valor_mercado": 0.01,
+       "movimiento": 0.206,
        "cuota_inicial": 1.7,
        "arbitro": "Jose Luis Munuera Montero",
        "arbitro_tarjetas": 3.5,
@@ -1349,6 +1047,120 @@
        ],
        "contexto": "peor_igualado_medio",
        "prob_aprendida": 0.645
+      },
+      {
+       "partido_id": 1552837,
+       "fecha": "2026-12-05T20:45",
+       "competicion": "Ligue 1",
+       "liga_id": 61,
+       "local": "Lens",
+       "visitante": "Le Havre",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Lens–Le Havre",
+       "cuota": 1.75,
+       "frecuencia": 0.7,
+       "ventaja": 0.129,
+       "detalle": "Lens 7/10 · Le Havre 7/10",
+       "valor_mercado": -0.022,
+       "movimiento": 0.029,
+       "cuota_inicial": 1.7,
+       "arbitro": "Azzedine Souifi",
+       "arbitro_tarjetas": null,
+       "prob_xg": 0.697,
+       "xg_esperado": 3.63,
+       "posiciones": [
+        9,
+        18,
+        18
+       ],
+       "contexto": "total_abismo_abajo",
+       "prob_aprendida": 0.64
+      },
+      {
+       "partido_id": 1550220,
+       "fecha": "2026-12-05T18:00",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Frosinone",
+       "visitante": "Inter",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 5",
+       "tipo": "corners",
+       "texto": "Más de 5 córners en la 1ª parte en Frosinone–Inter",
+       "cuota": 2.02,
+       "frecuencia": 0.7,
+       "ventaja": 0.205,
+       "detalle": "Frosinone 8/10 · Inter 6/10",
+       "valor_mercado": 0.015,
+       "movimiento": -0.192,
+       "cuota_inicial": 2.5,
+       "arbitro": "Livio Marinelli",
+       "arbitro_tarjetas": 3.0,
+       "posiciones": [
+        6,
+        3,
+        20
+       ],
+       "contexto": "total_igualado_arriba",
+       "prob_aprendida": 0.535
+      },
+      {
+       "partido_id": 1563310,
+       "fecha": "2026-12-05T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Wolves",
+       "visitante": "Southampton",
+       "mercado": "Home Team Total Cards",
+       "opcion": "Over 1.5",
+       "tipo": "tarjetas",
+       "texto": "Wolves ve más de 1,5 tarjetas",
+       "cuota": 1.5,
+       "frecuencia": 0.8,
+       "ventaja": 0.133,
+       "detalle": "Wolves 8/10 · Southampton (en contra) 8/10",
+       "valor_mercado": -0.045,
+       "movimiento": -0.102,
+       "cuota_inicial": 1.67,
+       "arbitro": "Robert Jones",
+       "arbitro_tarjetas": 3.8,
+       "posiciones": [
+        3,
+        1,
+        24
+       ],
+       "contexto": "peor_igualado_arriba",
+       "prob_aprendida": 0.638
+      },
+      {
+       "partido_id": 1563303,
+       "fecha": "2026-12-05T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Charlton",
+       "visitante": "Birmingham",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 3.5",
+       "tipo": "corners",
+       "texto": "Charlton hace más de 3,5 córners",
+       "cuota": 1.8,
+       "frecuencia": 0.65,
+       "ventaja": 0.094,
+       "detalle": "Charlton 7/10 · Birmingham (en contra) 6/10",
+       "valor_mercado": 0.047,
+       "movimiento": -0.016,
+       "cuota_inicial": 1.83,
+       "arbitro": "Edward Duckworth",
+       "arbitro_tarjetas": 3.7,
+       "posiciones": [
+        16,
+        6,
+        24
+       ],
+       "contexto": "peor_lejos_medio",
+       "prob_aprendida": 0.576
       },
       {
        "partido_id": 1552251,
@@ -1365,7 +1177,7 @@
        "frecuencia": 0.75,
        "ventaja": 0.194,
        "detalle": "Willem II 8/10 · Feyenoord 7/10",
-       "valor_mercado": 0.029,
+       "valor_mercado": 0.011,
        "movimiento": 0.0,
        "cuota_inicial": 1.8,
        "arbitro": "Jeroen Manschot",
@@ -1378,180 +1190,17 @@
         18
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.584
+       "prob_aprendida": 0.589
       }
      ],
-     "cuota": 477.61
+     "cuota": 605.69
     }
    },
-   "combis_partido": [
-    {
-     "picks": [
-      {
-       "partido_id": 1563303,
-       "fecha": "2026-12-05T16:00",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Charlton",
-       "visitante": "Birmingham",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 3.5",
-       "tipo": "corners",
-       "texto": "Charlton hace más de 3,5 córners",
-       "cuota": 1.8,
-       "frecuencia": 0.65,
-       "ventaja": 0.094,
-       "detalle": "Charlton 7/10 · Birmingham (en contra) 6/10",
-       "valor_mercado": 0.0,
-       "movimiento": -0.016,
-       "cuota_inicial": 1.83,
-       "arbitro": "Edward Duckworth",
-       "arbitro_tarjetas": 3.7,
-       "posiciones": [
-        16,
-        6,
-        24
-       ],
-       "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.591
-      },
-      {
-       "partido_id": 1563303,
-       "fecha": "2026-12-05T16:00",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Charlton",
-       "visitante": "Birmingham",
-       "mercado": "Match Winner",
-       "opcion": "Away",
-       "tipo": "resultado",
-       "texto": "Gana el Birmingham",
-       "cuota": 1.85,
-       "frecuencia": 0.65,
-       "ventaja": 0.109,
-       "detalle": "Charlton 6/10 · Birmingham 7/10",
-       "valor_mercado": -0.031,
-       "movimiento": 0.069,
-       "cuota_inicial": 1.73,
-       "arbitro": "Edward Duckworth",
-       "arbitro_tarjetas": 3.7,
-       "posiciones": [
-        16,
-        6,
-        24
-       ],
-       "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.55
-      },
-      {
-       "partido_id": 1563303,
-       "fecha": "2026-12-05T16:00",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Charlton",
-       "visitante": "Birmingham",
-       "mercado": "Away Team Total Cards",
-       "opcion": "Over 1.5",
-       "tipo": "tarjetas",
-       "texto": "Birmingham ve más de 1,5 tarjetas",
-       "cuota": 1.5,
-       "frecuencia": 0.7,
-       "ventaja": 0.033,
-       "detalle": "Charlton (en contra) 6/10 · Birmingham 8/10",
-       "valor_mercado": -0.118,
-       "arbitro": "Edward Duckworth",
-       "arbitro_tarjetas": 3.7,
-       "posiciones": [
-        16,
-        6,
-        24
-       ],
-       "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.523
-      },
-      {
-       "partido_id": 1563303,
-       "fecha": "2026-12-05T16:00",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Charlton",
-       "visitante": "Birmingham",
-       "mercado": "Shots.1x2",
-       "opcion": "Away",
-       "tipo": "tiros",
-       "texto": "Birmingham hace más tiros",
-       "cuota": 1.57,
-       "frecuencia": 0.7,
-       "ventaja": 0.063,
-       "detalle": "Charlton 8/10 · Birmingham 6/10",
-       "arbitro": "Edward Duckworth",
-       "arbitro_tarjetas": 3.7,
-       "posiciones": [
-        16,
-        6,
-        24
-       ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.432
-      },
-      {
-       "partido_id": 1563303,
-       "fecha": "2026-12-05T16:00",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Charlton",
-       "visitante": "Birmingham",
-       "mercado": "ShotOnTarget 1x2",
-       "opcion": "Away",
-       "tipo": "tiros a puerta",
-       "texto": "Birmingham hace más tiros a puerta",
-       "cuota": 1.67,
-       "frecuencia": 0.7,
-       "ventaja": 0.101,
-       "detalle": "Charlton 7/10 · Birmingham 7/10",
-       "arbitro": "Edward Duckworth",
-       "arbitro_tarjetas": 3.7,
-       "posiciones": [
-        16,
-        6,
-        24
-       ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.397
-      }
-     ],
-     "cuota_sumada": 13.1,
-     "partido_id": 1563303,
-     "fecha": "2026-12-05T16:00",
-     "local": "Charlton",
-     "visitante": "Birmingham",
-     "competicion": "Championship"
-    }
-   ]
+   "combis_partido": []
   },
   "2026-12-06": {
    "picks": [
     {
-     "partido_id": 1608396,
-     "fecha": "2026-12-06T14:30",
-     "competicion": "Serie C",
-     "liga_id": 138,
-     "local": "Giana Erminio",
-     "visitante": "Novara",
-     "mercado": "Double Chance",
-     "opcion": "Home/Draw",
-     "tipo": "resultado",
-     "texto": "Giana Erminio o empate",
-     "cuota": 1.55,
-     "frecuencia": 0.75,
-     "ventaja": 0.105,
-     "detalle": "Giana Erminio 7/10 · Novara 8/10",
-     "valor_mercado": 0.076,
-     "arbitro": "M. Zini",
-     "arbitro_tarjetas": 0.0,
-     "prob_aprendida": 0.66
-    },
-    {
      "partido_id": 1550217,
      "fecha": "2026-12-06T20:45",
      "competicion": "Serie A",
@@ -1575,7 +1224,7 @@
       20
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.627
+     "prob_aprendida": 0.628
     },
     {
      "partido_id": 1550223,
@@ -1603,7 +1252,35 @@
       20
      ],
      "contexto": "mejor_lejos_arriba",
-     "prob_aprendida": 0.696
+     "prob_aprendida": 0.695
+    },
+    {
+     "partido_id": 1550223,
+     "fecha": "2026-12-06T15:00",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Lazio",
+     "visitante": "Atalanta",
+     "mercado": "Goals Over/Under - Second Half",
+     "opcion": "Over 1.5",
+     "tipo": "goles",
+     "texto": "Más de 1,5 goles en la 2ª parte del Lazio–Atalanta",
+     "cuota": 1.67,
+     "frecuencia": 0.75,
+     "ventaja": 0.151,
+     "detalle": "Lazio 7/10 · Atalanta 8/10",
+     "valor_mercado": -0.023,
+     "movimiento": -0.035,
+     "cuota_inicial": 1.73,
+     "arbitro": "Juan Luca Sacchi",
+     "arbitro_tarjetas": null,
+     "posiciones": [
+      1,
+      10,
+      20
+     ],
+     "contexto": "total_lejos_arriba",
+     "prob_aprendida": 0.629
     },
     {
      "partido_id": 1550222,
@@ -1629,7 +1306,7 @@
       20
      ],
      "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.618
+     "prob_aprendida": 0.619
     },
     {
      "partido_id": 1570050,
@@ -1657,31 +1334,11 @@
       22
      ],
      "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.593
+     "prob_aprendida": 0.592
     }
    ],
    "mejores_por_partido": [
     {
-     "partido_id": 1608396,
-     "fecha": "2026-12-06T14:30",
-     "competicion": "Serie C",
-     "liga_id": 138,
-     "local": "Giana Erminio",
-     "visitante": "Novara",
-     "mercado": "Double Chance",
-     "opcion": "Home/Draw",
-     "tipo": "resultado",
-     "texto": "Giana Erminio o empate",
-     "cuota": 1.55,
-     "frecuencia": 0.75,
-     "ventaja": 0.105,
-     "detalle": "Giana Erminio 7/10 · Novara 8/10",
-     "valor_mercado": 0.076,
-     "arbitro": "M. Zini",
-     "arbitro_tarjetas": 0.0,
-     "prob_aprendida": 0.66
-    },
-    {
      "partido_id": 1550217,
      "fecha": "2026-12-06T20:45",
      "competicion": "Serie A",
@@ -1705,7 +1362,7 @@
       20
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.627
+     "prob_aprendida": 0.628
     },
     {
      "partido_id": 1550223,
@@ -1733,7 +1390,7 @@
       20
      ],
      "contexto": "mejor_lejos_arriba",
-     "prob_aprendida": 0.696
+     "prob_aprendida": 0.695
     },
     {
      "partido_id": 1550222,
@@ -1759,7 +1416,7 @@
       20
      ],
      "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.618
+     "prob_aprendida": 0.619
     },
     {
      "partido_id": 1570050,
@@ -1787,33 +1444,13 @@
       22
      ],
      "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.593
+     "prob_aprendida": 0.592
     }
    ],
    "combis": {
     "segura": null,
     "cuota_3": {
      "picks": [
-      {
-       "partido_id": 1608396,
-       "fecha": "2026-12-06T14:30",
-       "competicion": "Serie C",
-       "liga_id": 138,
-       "local": "Giana Erminio",
-       "visitante": "Novara",
-       "mercado": "Double Chance",
-       "opcion": "Home/Draw",
-       "tipo": "resultado",
-       "texto": "Giana Erminio o empate",
-       "cuota": 1.55,
-       "frecuencia": 0.75,
-       "ventaja": 0.105,
-       "detalle": "Giana Erminio 7/10 · Novara 8/10",
-       "valor_mercado": 0.076,
-       "arbitro": "M. Zini",
-       "arbitro_tarjetas": 0.0,
-       "prob_aprendida": 0.66
-      },
       {
        "partido_id": 1550217,
        "fecha": "2026-12-06T20:45",
@@ -1838,43 +1475,8 @@
         20
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.627
+       "prob_aprendida": 0.628
       },
-      {
-       "partido_id": 1550222,
-       "fecha": "2026-12-06T18:00",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Juventus",
-       "visitante": "Udinese",
-       "mercado": "Home Team Total Cards",
-       "opcion": "Over 0.5",
-       "tipo": "tarjetas",
-       "texto": "Juventus ve más de 0,5 tarjetas",
-       "cuota": 1.44,
-       "frecuencia": 0.75,
-       "ventaja": 0.056,
-       "detalle": "Juventus 8/10 · Udinese (en contra) 7/10",
-       "valor_mercado": 0.043,
-       "arbitro": "Rosario Abisso",
-       "arbitro_tarjetas": null,
-       "posiciones": [
-        8,
-        17,
-        20
-       ],
-       "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.618
-      }
-     ],
-     "cuota": 3.5
-    },
-    "loca": null,
-    "doble": null
-   },
-   "estilos": {
-    "liga": {
-     "picks": [
       {
        "partido_id": 1550223,
        "fecha": "2026-12-06T15:00",
@@ -1901,7 +1503,70 @@
         20
        ],
        "contexto": "mejor_lejos_arriba",
-       "prob_aprendida": 0.696
+       "prob_aprendida": 0.695
+      },
+      {
+       "partido_id": 1550222,
+       "fecha": "2026-12-06T18:00",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Juventus",
+       "visitante": "Udinese",
+       "mercado": "Home Team Total Cards",
+       "opcion": "Over 0.5",
+       "tipo": "tarjetas",
+       "texto": "Juventus ve más de 0,5 tarjetas",
+       "cuota": 1.44,
+       "frecuencia": 0.75,
+       "ventaja": 0.056,
+       "detalle": "Juventus 8/10 · Udinese (en contra) 7/10",
+       "valor_mercado": 0.043,
+       "arbitro": "Rosario Abisso",
+       "arbitro_tarjetas": null,
+       "posiciones": [
+        8,
+        17,
+        20
+       ],
+       "contexto": "mejor_lejos_medio",
+       "prob_aprendida": 0.619
+      }
+     ],
+     "cuota": 3.39
+    },
+    "loca": null,
+    "doble": null
+   },
+   "estilos": {
+    "liga": {
+     "picks": [
+      {
+       "partido_id": 1550223,
+       "fecha": "2026-12-06T15:00",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Lazio",
+       "visitante": "Atalanta",
+       "mercado": "Goals Over/Under - Second Half",
+       "opcion": "Over 1.5",
+       "tipo": "goles",
+       "texto": "Más de 1,5 goles en la 2ª parte del Lazio–Atalanta",
+       "cuota": 1.67,
+       "frecuencia": 0.75,
+       "ventaja": 0.151,
+       "detalle": "Lazio 7/10 · Atalanta 8/10",
+       "valor_mercado": -0.023,
+       "movimiento": -0.035,
+       "cuota_inicial": 1.73,
+       "arbitro": "Juan Luca Sacchi",
+       "arbitro_tarjetas": null,
+       "posiciones": [
+        1,
+        10,
+        20
+       ],
+       "contexto": "total_lejos_arriba",
+       "prob_aprendida": 0.629
       },
       {
        "partido_id": 1550217,
@@ -1918,7 +1583,7 @@
        "frecuencia": 0.7,
        "ventaja": 0.2,
        "detalle": "AC Milan (en contra) 8/10 · Parma 6/10",
-       "valor_mercado": -0.01,
+       "valor_mercado": 0.0,
        "arbitro": "Daniele Chiffi",
        "arbitro_tarjetas": 3.2,
        "prob_xg": 0.725,
@@ -1957,10 +1622,10 @@
         20
        ],
        "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.459
+       "prob_aprendida": 0.45
       }
      ],
-     "cuota": 6.6,
+     "cuota": 7.35,
      "titulo": "🇮🇹 COMBI SERIE A",
      "liga": "Serie A"
     },
@@ -1981,7 +1646,7 @@
        "frecuencia": 0.65,
        "ventaja": 0.126,
        "detalle": "Celta de Vigo II 6/10 · Mallorca 7/10",
-       "valor_mercado": -0.035,
+       "valor_mercado": -0.03,
        "movimiento": -0.021,
        "cuota_inicial": 1.95,
        "posiciones": [
@@ -2018,7 +1683,7 @@
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.658
+       "prob_aprendida": 0.655
       },
       {
        "partido_id": 1552845,
@@ -2044,7 +1709,7 @@
         18
        ],
        "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.569
+       "prob_aprendida": 0.563
       }
      ],
      "cuota": 7.56
@@ -2072,7 +1737,7 @@
      "valor_mercado": 0.006,
      "arbitro": "David Rafael Oliveira da Silva",
      "arbitro_tarjetas": 4.0,
-     "prob_aprendida": 0.623
+     "prob_aprendida": 0.614
     }
    ],
    "mejores_por_partido": [
@@ -2094,7 +1759,7 @@
      "valor_mercado": 0.006,
      "arbitro": "David Rafael Oliveira da Silva",
      "arbitro_tarjetas": 4.0,
-     "prob_aprendida": 0.623
+     "prob_aprendida": 0.614
     }
    ],
    "combis": {
@@ -2142,24 +1807,164 @@
        "local": "Burgos",
        "visitante": "Cadiz",
        "mercado": "Corners Over Under",
-       "opcion": "Over 9.5",
+       "opcion": "Over 9",
        "tipo": "corners",
-       "texto": "Más de 9,5 córners en Burgos–Cadiz",
-       "cuota": 2.0,
+       "texto": "Más de 9 córners en Burgos–Cadiz",
+       "cuota": 1.82,
        "frecuencia": 0.688,
-       "ventaja": 0.188,
+       "ventaja": 0.138,
        "detalle": "Burgos 6/8 · Cadiz 5/8",
-       "valor_mercado": -0.005,
+       "valor_mercado": 0.022,
        "posiciones": [
         6,
         19,
         22
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.544
+       "prob_aprendida": 0.537
+      },
+      {
+       "partido_id": 1570052,
+       "fecha": "2026-12-07T18:30",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Cordoba",
+       "visitante": "Las Palmas",
+       "mercado": "Away Corners Over/Under",
+       "opcion": "Over 3.5",
+       "tipo": "corners",
+       "texto": "Las Palmas hace más de 3,5 córners",
+       "cuota": 2.1,
+       "frecuencia": 0.706,
+       "ventaja": 0.23,
+       "detalle": "Cordoba (en contra) 7/9 · Las Palmas 5/8",
+       "valor_mercado": 0.105,
+       "movimiento": 0.099,
+       "cuota_inicial": 1.91,
+       "posiciones": [
+        7,
+        8,
+        22
+       ],
+       "contexto": "peor_igualado_medio",
+       "prob_aprendida": 0.462
       }
      ],
-     "cuota": 4.0
+     "cuota": 7.64
+    }
+   },
+   "combis_partido": []
+  },
+  "2026-12-08": {
+   "picks": [
+    {
+     "partido_id": 1576548,
+     "fecha": "2026-12-08T15:00",
+     "competicion": "Segunda Liga",
+     "liga_id": 95,
+     "local": "Amarante",
+     "visitante": "AVS",
+     "mercado": "Corners 1x2",
+     "opcion": "Home",
+     "tipo": "corners",
+     "texto": "Amarante hace más córners",
+     "cuota": 1.4,
+     "frecuencia": 0.769,
+     "ventaja": 0.055,
+     "detalle": "Amarante 6/8 · AVS 4/5",
+     "valor_mercado": 0.014,
+     "prob_aprendida": 0.593
+    }
+   ],
+   "mejores_por_partido": [
+    {
+     "partido_id": 1576548,
+     "fecha": "2026-12-08T15:00",
+     "competicion": "Segunda Liga",
+     "liga_id": 95,
+     "local": "Amarante",
+     "visitante": "AVS",
+     "mercado": "Corners 1x2",
+     "opcion": "Home",
+     "tipo": "corners",
+     "texto": "Amarante hace más córners",
+     "cuota": 1.4,
+     "frecuencia": 0.769,
+     "ventaja": 0.055,
+     "detalle": "Amarante 6/8 · AVS 4/5",
+     "valor_mercado": 0.014,
+     "prob_aprendida": 0.593
+    }
+   ],
+   "combis": {
+    "segura": null,
+    "cuota_3": null,
+    "loca": null,
+    "doble": null
+   },
+   "estilos": {
+    "liga": {
+     "picks": [
+      {
+       "partido_id": 1635626,
+       "fecha": "2026-12-08T21:00",
+       "competicion": "Champions",
+       "liga_id": 2,
+       "local": "Barcelona",
+       "visitante": "Manchester City",
+       "mercado": "Both Teams To Score - Second Half",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en la 2ª parte del Barcelona–Manchester City",
+       "cuota": 2.0,
+       "frecuencia": 0.65,
+       "ventaja": 0.15,
+       "detalle": "Barcelona 6/10 · Manchester City 7/10",
+       "valor_mercado": 0.01,
+       "prob_aprendida": 0.608
+      },
+      {
+       "partido_id": 1635633,
+       "fecha": "2026-12-08T21:00",
+       "competicion": "Champions",
+       "liga_id": 2,
+       "local": "Bayern München",
+       "visitante": "Slavia Praha",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Bayern München–Slavia Praha",
+       "cuota": 1.75,
+       "frecuencia": 0.667,
+       "ventaja": 0.095,
+       "detalle": "Bayern München 7/10 · Slavia Praha 3/5",
+       "valor_mercado": 0.012,
+       "prob_xg": 0.664,
+       "xg_esperado": 3.39,
+       "prob_aprendida": 0.604
+      },
+      {
+       "partido_id": 1635699,
+       "fecha": "2026-12-08T21:00",
+       "competicion": "Champions",
+       "liga_id": 2,
+       "local": "Napoli",
+       "visitante": "Club Brugge KV",
+       "mercado": "Double Chance",
+       "opcion": "Draw/Away",
+       "tipo": "resultado",
+       "texto": "Club Brugge KV o empate",
+       "cuota": 2.05,
+       "frecuencia": 0.667,
+       "ventaja": 0.179,
+       "detalle": "Napoli 7/10 · Club Brugge KV 3/5",
+       "valor_mercado": -0.005,
+       "prob_aprendida": 0.524
+      }
+     ],
+     "cuota": 7.17,
+     "titulo": "⭐ COMBI CHAMPIONS",
+     "liga": "Champions"
     }
    },
    "combis_partido": []
@@ -2181,14 +1986,14 @@
      "frecuencia": 0.875,
      "ventaja": 0.276,
      "detalle": "Granada CF (en contra) 7/8 · Tenerife 7/8",
-     "valor_mercado": 0.0,
+     "valor_mercado": 0.044,
      "posiciones": [
       3,
       15,
       22
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.48
+     "prob_aprendida": 0.465
     }
    ],
    "mejores_por_partido": [
@@ -2207,14 +2012,14 @@
      "frecuencia": 0.875,
      "ventaja": 0.276,
      "detalle": "Granada CF (en contra) 7/8 · Tenerife 7/8",
-     "valor_mercado": 0.0,
+     "valor_mercado": 0.044,
      "posiciones": [
       3,
       15,
       22
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.48
+     "prob_aprendida": 0.465
     }
    ],
    "combis": {
@@ -2250,7 +2055,7 @@
       20
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.522
+     "prob_aprendida": 0.52
     }
    ],
    "mejores_por_partido": [
@@ -2276,7 +2081,7 @@
       20
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.522
+     "prob_aprendida": 0.52
     }
    ],
    "combis": {
@@ -2312,7 +2117,7 @@
       18
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.66
+     "prob_aprendida": 0.658
     }
    ],
    "mejores_por_partido": [
@@ -2338,7 +2143,7 @@
       18
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.66
+     "prob_aprendida": 0.658
     }
    ],
    "combis": {
@@ -2350,30 +2155,6 @@
    "estilos": {
     "liga": {
      "picks": [
-      {
-       "partido_id": 1552848,
-       "fecha": "2026-12-12T20:45",
-       "competicion": "Ligue 1",
-       "liga_id": 61,
-       "local": "Stade Brestois 29",
-       "visitante": "Estac Troyes",
-       "mercado": "Match Winner",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Gana el Stade Brestois 29",
-       "cuota": 1.83,
-       "frecuencia": 0.65,
-       "ventaja": 0.104,
-       "detalle": "Stade Brestois 29 6/10 · Estac Troyes 7/10",
-       "valor_mercado": -0.011,
-       "posiciones": [
-        4,
-        15,
-        18
-       ],
-       "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.66
-      },
       {
        "partido_id": 1552851,
        "fecha": "2026-12-12T20:45",
@@ -2398,7 +2179,31 @@
         18
        ],
        "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.62
+       "prob_aprendida": 0.623
+      },
+      {
+       "partido_id": 1552848,
+       "fecha": "2026-12-12T20:45",
+       "competicion": "Ligue 1",
+       "liga_id": 61,
+       "local": "Stade Brestois 29",
+       "visitante": "Estac Troyes",
+       "mercado": "Match Winner",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Gana el Stade Brestois 29",
+       "cuota": 1.83,
+       "frecuencia": 0.65,
+       "ventaja": 0.104,
+       "detalle": "Stade Brestois 29 6/10 · Estac Troyes 7/10",
+       "valor_mercado": -0.011,
+       "posiciones": [
+        4,
+        15,
+        18
+       ],
+       "contexto": "mejor_abismo_medio",
+       "prob_aprendida": 0.658
       },
       {
        "partido_id": 1552849,
@@ -2422,7 +2227,7 @@
         18
        ],
        "contexto": "total_lejos_abajo",
-       "prob_aprendida": 0.622
+       "prob_aprendida": 0.621
       }
      ],
      "cuota": 6.99,

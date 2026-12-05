@@ -16051,7 +16051,7 @@
   "valor_mercado": 0.0,
   "movimiento": 0.042,
   "ventaja": 0.183,
-  "prob_aprendida": 0.696,
+  "prob_aprendida": 0.695,
   "acierto": null
  },
  "1550223|Match Winner|Home": {
@@ -16114,10 +16114,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.012,
+  "valor_mercado": -0.023,
   "movimiento": -0.035,
   "ventaja": 0.151,
-  "prob_aprendida": 0.602,
+  "prob_aprendida": 0.629,
   "acierto": null
  },
  "1570471|Home Team Total Cards|Over 1.5": {
@@ -16225,10 +16225,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.012,
+  "valor_mercado": 0.018,
   "movimiento": -0.039,
   "ventaja": 0.222,
-  "prob_aprendida": 0.453,
+  "prob_aprendida": 0.446,
   "acierto": null
  },
  "1570561|Total - Home|Over 0.5": {
@@ -16339,10 +16339,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.029,
+  "valor_mercado": 0.011,
   "movimiento": 0.0,
   "ventaja": 0.194,
-  "prob_aprendida": 0.584,
+  "prob_aprendida": 0.589,
   "acierto": null
  },
  "1552248|Corners Over Under|Over 9.5": {
@@ -16361,10 +16361,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.071,
+  "valor_mercado": 0.064,
   "movimiento": null,
   "ventaja": 0.151,
-  "prob_aprendida": 0.522,
+  "prob_aprendida": 0.513,
   "acierto": null
  },
  "1563306|Away Corners Over/Under|Over 4.5": {
@@ -16386,7 +16386,7 @@
   "valor_mercado": 0.018,
   "movimiento": null,
   "ventaja": 0.172,
-  "prob_aprendida": 0.458,
+  "prob_aprendida": 0.45,
   "acierto": null
  },
  "1570476|Total - Away|Over 0.5": {
@@ -16467,16 +16467,16 @@
   "opcion": "Away",
   "tipo": "resultado",
   "texto": "Gana el Birmingham",
-  "cuota": 1.85,
+  "cuota": 1.95,
   "frecuencia": 0.65,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.031,
-  "movimiento": 0.069,
-  "ventaja": 0.109,
-  "prob_aprendida": 0.55,
+  "valor_mercado": 0.0,
+  "movimiento": 0.127,
+  "ventaja": 0.137,
+  "prob_aprendida": 0.515,
   "acierto": null
  },
  "1550223|Total Corners (1st Half)|Over 4": {
@@ -16716,15 +16716,15 @@
   "opcion": "Home",
   "tipo": "resultado",
   "texto": "Gana el Villarreal",
-  "cuota": 1.9,
+  "cuota": 2.05,
   "frecuencia": 0.65,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.005,
-  "movimiento": 0.118,
-  "ventaja": 0.124,
+  "valor_mercado": 0.01,
+  "movimiento": 0.206,
+  "ventaja": 0.162,
   "prob_aprendida": 0.645,
   "acierto": null
  },
@@ -16770,7 +16770,8 @@
   "movimiento": null,
   "ventaja": 0.222,
   "prob_aprendida": 0.537,
-  "acierto": null
+  "acierto": false,
+  "marcador": "2-3"
  },
  "1575240|Player Fouls Committed|Brajan Gruda - 1": {
   "partido_id": 1575240,
@@ -16854,10 +16855,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.102,
+  "valor_mercado": -0.045,
   "movimiento": -0.102,
   "ventaja": 0.133,
-  "prob_aprendida": 0.639,
+  "prob_aprendida": 0.638,
   "acierto": null
  },
  "1575244|Player Fouls Committed|Joel Schmied - 1": {
@@ -17209,7 +17210,7 @@
   "valor_mercado": 0.036,
   "movimiento": 0.036,
   "ventaja": 0.222,
-  "prob_aprendida": 0.593,
+  "prob_aprendida": 0.592,
   "acierto": null
  },
  "1557501|Player Fouls Committed|David Affengruber - 1": {
@@ -17470,7 +17471,7 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.073,
+  "valor_mercado": -0.084,
   "movimiento": 0.02,
   "ventaja": 0.146,
   "prob_aprendida": 0.638,
@@ -17495,7 +17496,7 @@
   "valor_mercado": 0.163,
   "movimiento": null,
   "ventaja": 0.205,
-  "prob_aprendida": 0.627,
+  "prob_aprendida": 0.628,
   "acierto": null
  },
  "1608391|Both Teams Score|Yes": {
@@ -17539,7 +17540,7 @@
   "valor_mercado": 0.043,
   "movimiento": null,
   "ventaja": 0.056,
-  "prob_aprendida": 0.618,
+  "prob_aprendida": 0.619,
   "acierto": null
  },
  "1576551|Corners 1x2|Home": {
@@ -17561,7 +17562,7 @@
   "valor_mercado": 0.006,
   "movimiento": null,
   "ventaja": 0.216,
-  "prob_aprendida": 0.623,
+  "prob_aprendida": 0.614,
   "acierto": null
  },
  "1570010|Away Corners Over/Under|Over 3.5": {
@@ -17580,10 +17581,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.0,
+  "valor_mercado": 0.044,
   "movimiento": null,
   "ventaja": 0.276,
-  "prob_aprendida": 0.48,
+  "prob_aprendida": 0.465,
   "acierto": null
  },
  "1550236|Match Winner|Away": {
@@ -17605,7 +17606,7 @@
   "valor_mercado": 0.009,
   "movimiento": null,
   "ventaja": 0.165,
-  "prob_aprendida": 0.522,
+  "prob_aprendida": 0.52,
   "acierto": null
  },
  "1557498|Away Corners Over/Under|Over 2.5": {
@@ -17627,7 +17628,7 @@
   "valor_mercado": 0.083,
   "movimiento": null,
   "ventaja": 0.213,
-  "prob_aprendida": 0.475,
+  "prob_aprendida": 0.47,
   "acierto": null
  },
  "1552848|Match Winner|Home": {
@@ -17649,7 +17650,7 @@
   "valor_mercado": -0.011,
   "movimiento": null,
   "ventaja": 0.104,
-  "prob_aprendida": 0.66,
+  "prob_aprendida": 0.658,
   "acierto": null
  },
  "1550224|Shots.1x2|Away": {
@@ -17672,6 +17673,28 @@
   "movimiento": 0.108,
   "ventaja": 0.048,
   "prob_aprendida": 0.509,
+  "acierto": null
+ },
+ "1576548|Corners 1x2|Home": {
+  "partido_id": 1576548,
+  "fecha": "2026-12-08T15:00",
+  "competicion": "Segunda Liga",
+  "local": "Amarante",
+  "visitante": "AVS",
+  "mercado": "Corners 1x2",
+  "opcion": "Home",
+  "tipo": "corners",
+  "texto": "Amarante hace más córners",
+  "cuota": 1.4,
+  "frecuencia": 0.769,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.014,
+  "movimiento": null,
+  "ventaja": 0.055,
+  "prob_aprendida": 0.593,
   "acierto": null
  }
 }

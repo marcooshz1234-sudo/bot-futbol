@@ -1,10 +1,10 @@
 # Newcastle – Sunderland
 **Premier League** · Regular Season - 14 · 06/12/2026 15:00 (hora España) · St James' Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 04:15_
+_Actualizadas: 05/12 15:23_
 
 - **1X2:** 1 **1.80**  ·  X **3.80**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.25**  ·  X2 **1.95**
@@ -13,7 +13,7 @@ _Actualizadas: 05/12 04:15_
     - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.28** · menos **3.75**
     - 2,5: más **1.91** · menos **1.91**
-    - 3,5: más **3.20** · menos **1.36**
+    - 3,5: más **3.40** · menos **1.33**
     - 4,5: más **6.00** · menos **1.12**
     - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
@@ -22,8 +22,8 @@ _Actualizadas: 05/12 04:15_
     - 2,5: más **7.00** · menos **1.10**
 - **Goles del local:**
     - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **9.00** · menos **1.07**
 - **Goles del visitante:**
     - 0,5: más **1.50** · menos **2.50**
@@ -33,7 +33,7 @@ _Actualizadas: 05/12 04:15_
     - 9,5: más **2.00** · menos **1.80**
 - **Córners 1X2:** 1 **1.57**  ·  X **8.00**  ·  2 **2.75**
 - **Tarjetas más/menos:**
-    - 5,5: más **1.73** · menos **2.00**
+    - 5,5: más **1.83** · menos **1.83**
 - **1X2 descanso:** 1 **2.38**  ·  X **2.25**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -68,7 +68,7 @@ _Actualizadas: 05/12 04:15_
     - 1,5: más **2.10** · menos **1.67**
 - **Offsides Away Total:**
     - 1,5: más **1.67** · menos **2.10**
-- **Away Player Shots On Target Total:** Amar Dedic **81.00**  ·  Thomas Meunier **67.00**  ·  Nico Gonzalez **23.00**  ·  Malick Fofana **41.00**  ·  Trai Hume **51.00**  ·  Brian Brobbey **10.00**  ·  Habib Diarra **41.00**  ·  Timur Tutierov **15.00**  ·  Jack Whittaker **51.00**  ·  Jenson Jones **81.00**  ·  Wilson Isidor **23.00**  ·  Chris Rigg **67.00**  ·  Alan Browne **51.00**  ·  Luke O'Nien **41.00**  ·  Kevin Danso **29.00**  ·  Dayann Methalie **51.00**  ·  Nilson Angulo **34.00**  ·  Chemsdine Talbi **51.00**  ·  Noah Sadiki **81.00**  ·  Fabian Schar **13.00**  ·  Bazoumana Toure **17.00**  ·  Enzo Le Fee **51.00**  ·  Reinildo Mandava **29.00**  ·  Jocelin Ta Bi **41.00**  ·  Finn Geragusyan **9.50**  ·  Lewis Miley **26.00**  ·  Matias Fernandez-Pardo **9.50**  ·  Jules Ahoka **34.00**  ·  Tom Proctor **67.00**  ·  Anthony Elanga **23.00**  ·  Felix Scott **67.00**  ·  Omar Alderete **19.00**  ·  Jacob Ramsey **41.00**  ·  Dan Burn **13.00**  ·  Harvey Barnes **29.00**  ·  Jacob Murphy **41.00**  ·  Joe Willock **29.00**  ·  Lewis Hall **51.00**  ·  Malick Thiaw **13.00**  ·  William Osula **17.00**  ·  Joelinton **19.00**  ·  Valentino Livramento **29.00**  ·  Sven Botman **15.00**  ·  Aladji Bamba **51.00**  ·  Trey Ogunsuyi **17.00**  ·  Yoane Wissa **12.00**  ·  Nordi Mukiele **29.00**  ·  Juan Angulo **9.50**  ·  Sean Steur **23.00**
+- **Away Player Shots On Target Total:** Amar Dedic **81.00**  ·  Thomas Meunier **67.00**  ·  Nico Gonzalez **26.00**  ·  Malick Fofana **41.00**  ·  Trai Hume **51.00**  ·  Brian Brobbey **10.00**  ·  Habib Diarra **41.00**  ·  Timur Tutierov **15.00**  ·  Jack Whittaker **51.00**  ·  Jenson Jones **81.00**  ·  Wilson Isidor **23.00**  ·  Chris Rigg **67.00**  ·  Alan Browne **51.00**  ·  Luke O'Nien **41.00**  ·  Kevin Danso **34.00**  ·  Dayann Methalie **51.00**  ·  Nilson Angulo **34.00**  ·  Chemsdine Talbi **51.00**  ·  Noah Sadiki **81.00**  ·  Fabian Schar **13.00**  ·  Bazoumana Toure **17.00**  ·  Enzo Le Fee **51.00**  ·  Reinildo Mandava **29.00**  ·  Jocelin Ta Bi **41.00**  ·  Finn Geragusyan **9.50**  ·  Lewis Miley **26.00**  ·  Matias Fernandez-Pardo **9.50**  ·  Jules Ahoka **34.00**  ·  Tom Proctor **67.00**  ·  Anthony Elanga **23.00**  ·  Felix Scott **67.00**  ·  Omar Alderete **19.00**  ·  Jacob Ramsey **41.00**  ·  Dan Burn **13.00**  ·  Harvey Barnes **29.00**  ·  Jacob Murphy **41.00**  ·  Joe Willock **29.00**  ·  Lewis Hall **51.00**  ·  Malick Thiaw **13.00**  ·  William Osula **17.00**  ·  Joelinton **19.00**  ·  Valentino Livramento **29.00**  ·  Sven Botman **15.00**  ·  Aladji Bamba **51.00**  ·  Trey Ogunsuyi **17.00**  ·  Yoane Wissa **12.00**  ·  Nordi Mukiele **29.00**  ·  Juan Angulo **9.00**  ·  Sean Steur **23.00**
 - **Away Player Shots Total:**
     - 11,5: más **1.73** · menos **2.00**
 - **Home Player Shots:** Matias Fernandez-Pardo - 1 **1.07**  ·  Matias Fernandez-Pardo - 2 **1.36**  ·  Matias Fernandez-Pardo - 3 **2.00**  ·  Matias Fernandez-Pardo - 4 **3.50**  ·  Matias Fernandez-Pardo - 5 **6.50**  ·  Matias Fernandez-Pardo - 6 **13.00**  ·  Yoane Wissa - 1 **1.05**  ·  Harvey Barnes - 1 **1.05**  ·  Bazoumana Toure - 1 **1.11**  ·  William Osula - 1 **1.07**  ·  Jacob Murphy - 1 **1.11**  ·  Anthony Elanga - 1 **1.10**  ·  Joelinton - 1 **1.28**  ·  Jacob Ramsey - 1 **1.25**  ·  Joe Willock - 1 **1.14**  ·  Sean Steur - 1 **1.40**  ·  Fabian Schar - 1 **1.28**  ·  Aladji Bamba - 1 **2.10**  ·  Lewis Miley - 1 **1.57**  ·  Nico Gonzalez - 1 **1.73**  ·  Malick Thiaw - 1 **1.83**  ·  Lewis Hall - 1 **1.62**  ·  Amar Dedic - 1 **1.62**  ·  Dan Burn - 1 **2.10**  ·  Sven Botman - 1 **1.83**  ·  Yoane Wissa - 2 **1.30**  ·  Harvey Barnes - 2 **1.28**  ·  Bazoumana Toure - 2 **1.53**  ·  William Osula - 2 **1.36**  ·  Jacob Murphy - 2 **1.53**  ·  Anthony Elanga - 2 **1.50**  ·  Joelinton - 2 **2.20**  ·  Jacob Ramsey - 2 **2.10**  ·  Joe Willock - 2 **1.62**  ·  Sean Steur - 2 **2.62**  ·  Fabian Schar - 2 **2.20**  ·  Aladji Bamba - 2 **6.50**  ·  Lewis Miley - 2 **3.50**  ·  Nico Gonzalez - 2 **4.33**  ·  Malick Thiaw - 2 **5.00**  ·  Lewis Hall - 2 **3.75**  ·  Amar Dedic - 2 **3.75**  ·  Dan Burn - 2 **6.50**  ·  Sven Botman - 2 **5.00**  ·  Yoane Wissa - 3 **1.83**  ·  Harvey Barnes - 3 **1.80**  ·  Bazoumana Toure - 3 **2.50**  ·  William Osula - 3 **2.00**  ·  Jacob Murphy - 3 **2.62**  ·  Anthony Elanga - 3 **2.50**  ·  Joelinton - 3 **4.50**  ·  Jacob Ramsey - 3 **4.33**  ·  Joe Willock - 3 **2.75**  ·  Sean Steur - 3 **6.50**  ·  Fabian Schar - 3 **4.50**  ·  Aladji Bamba - 3 **21.00**  ·  Lewis Miley - 3 **9.00**  ·  Nico Gonzalez - 3 **13.00**  ·  Malick Thiaw - 3 **15.00**  ·  Lewis Hall - 3 **11.00**  ·  Amar Dedic - 3 **11.00**  ·  Dan Burn - 3 **21.00**  ·  Sven Botman - 3 **15.00**  ·  Yoane Wissa - 4 **3.25**  ·  Harvey Barnes - 4 **3.00**  ·  Bazoumana Toure - 4 **5.00**  ·  William Osula - 4 **3.50**  ·  Jacob Murphy - 4 **5.00**  ·  Anthony Elanga - 4 **4.50**  ·  Joelinton - 4 **11.00**  ·  Jacob Ramsey - 4 **10.00**  ·  Joe Willock - 4 **5.50**  ·  Sean Steur - 4 **17.00**  ·  Fabian Schar - 4 **11.00**  ·  Yoane Wissa - 5 **5.50**  ·  Harvey Barnes - 5 **5.50**  ·  Bazoumana Toure - 5 **10.00**  ·  William Osula - 5 **6.50**  ·  Jacob Murphy - 5 **11.00**  ·  Anthony Elanga - 5 **10.00**  ·  Yoane Wissa - 6 **11.00**  ·  Harvey Barnes - 6 **10.00**  ·  Bazoumana Toure - 6 **21.00**  ·  William Osula - 6 **13.00**  ·  Yoane Wissa - 7 **21.00**  ·  Amar Dedic - 4 **21.00**  ·  Lewis Hall - 4 **21.00**  ·  Lewis Miley - 4 **21.00**  ·  Joelinton - 5 **21.00**  ·  Joe Willock - 5 **13.00**  ·  Jacob Ramsey - 5 **21.00**  ·  Anthony Elanga - 6 **19.00**  ·  Jacob Murphy - 6 **21.00**  ·  Harvey Barnes - 7 **19.00**  ·  Matias Fernandez-Pardo - 7 **21.00**  ·  Joe Willock - 6 **21.00**  ·  Fabian Schar - 5 **21.00**  ·  William Osula - 7 **21.00**

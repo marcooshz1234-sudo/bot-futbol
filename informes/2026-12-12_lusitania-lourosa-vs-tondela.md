@@ -1,7 +1,7 @@
 # Lusitânia Lourosa – Tondela
 **Segunda Liga** · Regular Season - 14 · 12/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Lusitânia Lourosa (total) | Lusitânia Lourosa en casa | Tondela (total) | Tondela fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 7 | 15 | 8 |
-| Forma (últimos 5) | VVVDE | VEVEV | EVVEV | EVEDV |
-| Balance | 10V 4E 1D | 4V 3E 0D | 9V 2E 4D | 3V 2E 3D |
-| Goles a favor / partido | 1,67 | 1,71 | 1,87 | 1,88 |
-| Goles en contra / partido | 0,87 | 1,00 | 0,93 | 1,12 |
-| Goles a favor 1ª parte | 0,87 | 0,71 | 0,93 | 1,00 |
-| Goles a favor 2ª parte | 0,80 | 1,00 | 0,93 | 0,88 |
-| Goles en contra 1ª parte | 0,53 | 0,57 | 0,40 | 0,38 |
-| Goles en contra 2ª parte | 0,33 | 0,43 | 0,53 | 0,75 |
-| Más de 1,5 goles | 80% | 100% | 87% | 88% |
-| Más de 2,5 goles | 53% | 57% | 40% | 38% |
-| Más de 3,5 goles | 20% | 14% | 20% | 25% |
-| Ambos marcan | 67% | 86% | 47% | 62% |
-| Portería a cero | 27% | 14% | 33% | 12% |
-| Se queda sin marcar | 7% | 0% | 20% | 25% |
+| Partidos analizados | 15 | 7 | 16 | 8 |
+| Forma (últimos 5) | VVVDE | VEVEV | EEVVE | EVEDV |
+| Balance | 10V 4E 1D | 4V 3E 0D | 9V 3E 4D | 3V 2E 3D |
+| Goles a favor / partido | 1,67 | 1,71 | 1,81 | 1,88 |
+| Goles en contra / partido | 0,87 | 1,00 | 0,94 | 1,12 |
+| Goles a favor 1ª parte | 0,87 | 0,71 | 0,94 | 1,00 |
+| Goles a favor 2ª parte | 0,80 | 1,00 | 0,88 | 0,88 |
+| Goles en contra 1ª parte | 0,53 | 0,57 | 0,44 | 0,38 |
+| Goles en contra 2ª parte | 0,33 | 0,43 | 0,50 | 0,75 |
+| Más de 1,5 goles | 80% | 100% | 88% | 88% |
+| Más de 2,5 goles | 53% | 57% | 38% | 38% |
+| Más de 3,5 goles | 20% | 14% | 19% | 25% |
+| Ambos marcan | 67% | 86% | 50% | 62% |
+| Portería a cero | 27% | 14% | 31% | 12% |
+| Se queda sin marcar | 7% | 0% | 19% | 25% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
-| Tiros / partido | 15,7 | 17,2 | 13,4 | 10,5 |
-| Tiros a puerta / partido | 6,0 | 7,2 | 4,2 | 3,0 |
-| Tiros recibidos | 11,1 | 9,2 | 8,0 | 7,5 |
-| Tiros a puerta recibidos | 4,6 | 3,5 | 2,4 | 3,0 |
+| Tiros / partido | 15,7 | 17,2 | 14,3 | 10,5 |
+| Tiros a puerta / partido | 6,0 | 7,2 | 4,3 | 3,0 |
+| Tiros recibidos | 11,1 | 9,2 | 8,2 | 7,5 |
+| Tiros a puerta recibidos | 4,6 | 3,5 | 2,8 | 3,0 |
 | Posesión media % | 55 | 57 | 53 | 46 |
-| Córners a favor | 4,7 | 5,2 | 2,2 | 1,1 |
+| Córners a favor | 4,7 | 5,2 | 2,5 | 1,1 |
 | Córners en contra | 2,2 | 2,4 | 1,8 | 1,6 |
-| Córners a favor 1ª parte | 1,8 | 2,4 | 1,4 | 0,6 |
-| Córners a favor 2ª parte | 2,9 | 2,8 | 0,8 | 0,6 |
-| Córners totales del partido | 6,9 | 7,6 | 4,0 | 2,7 |
+| Córners a favor 1ª parte | 1,8 | 2,4 | 1,3 | 0,6 |
+| Córners a favor 2ª parte | 2,9 | 2,8 | 1,2 | 0,6 |
+| Córners totales del partido | 6,9 | 7,6 | 4,3 | 2,7 |
 | Córners totales 1ª parte | 3,2 | 3,6 | 2,3 | 1,4 |
-| Córners totales 2ª parte | 3,7 | 4,0 | 1,7 | 1,3 |
-| Más de 8,5 córners | 40% | 60% | 25% | 14% |
-| Más de 9,5 córners | 40% | 60% | 25% | 14% |
-| Más de 10,5 córners | 20% | 20% | 17% | 14% |
+| Córners totales 2ª parte | 3,7 | 4,0 | 2,0 | 1,3 |
+| Más de 8,5 córners | 40% | 60% | 23% | 14% |
+| Más de 9,5 córners | 40% | 60% | 23% | 14% |
+| Más de 10,5 córners | 20% | 20% | 15% | 14% |
 | Faltas cometidas | 11,0 | 11,0 | 15,0 | – |
 | Faltas recibidas | 15,0 | 15,0 | 12,0 | – |
 | Amarillas propias | 2,8 | 2,4 | 2,6 | 2,4 |
 | Amarillas del rival | 3,3 | 3,8 | 2,2 | 2,1 |
-| Rojas / partido | 0,10 | 0,20 | 0,25 | 0,14 |
+| Rojas / partido | 0,10 | 0,20 | 0,23 | 0,14 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Lusitânia Lourosa | Recibe Lusitânia Lourosa | Tarjetas Lusitânia Lourosa | Goles Tondela | Recibe Tondela | Tarjetas Tondela |
 |---|---|---|---|---|---|---|
-| 1-15' | 0 | 1 | 5 | 4 | 2 | 4 |
-| 16-30' | 5 | 4 | 7 | 7 | 3 | 6 |
+| 1-15' | 0 | 1 | 5 | 5 | 2 | 4 |
+| 16-30' | 5 | 4 | 7 | 7 | 4 | 6 |
 | 31-45' | 8 | 3 | 6 | 3 | 1 | 13 |
-| 46-60' | 2 | 1 | 6 | 3 | 4 | 5 |
+| 46-60' | 2 | 1 | 6 | 3 | 4 | 6 |
 | 61-75' | 2 | 1 | 5 | 3 | 1 | 9 |
-| 76-90' | 8 | 3 | 9 | 8 | 3 | 13 |
+| 76-90' | 8 | 3 | 9 | 8 | 3 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -98,12 +98,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Tondela
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Segunda Liga | Tondela 1-1 Penafiel | casa | 5-3 | 19 (5) - 9 (5) | 3-2 |
 | 2026-11-28 | Segunda Liga | Chaves 1-1 Tondela | fuera | 5-3 | 12 (3) - 7 (4) | 4-4 |
 | 2026-11-21 | Taça de Portugal | AVS 1-5 Tondela | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Segunda Liga | Tondela 2-0 Farense | casa | 1-7 | 7 (5) - 8 (0) | 5-3 |
 | 2026-11-08 | Segunda Liga | Sporting CP B 1-1 Tondela | fuera | 3-8 | 9 (3) - 8 (2) | 1-1 |
 | 2026-11-01 | Segunda Liga | Tondela 3-2 Felgueiras 1932 | casa | 10-1 | 14 (6) - 10 (5) | 1-1 |
-| 2026-10-25 | Segunda Liga | AVS 2-1 Tondela | fuera | –-– | – (–) - – (–) | 3-6 |
 
 ## Jugadores de Tondela
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

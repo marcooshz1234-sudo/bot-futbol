@@ -1,10 +1,10 @@
 # Juventus – Udinese
 **Serie A** · Regular Season - 14 · 06/12/2026 18:00 (hora España) · Allianz Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 04:16_
+_Actualizadas: 05/12 15:23_
 
 - **1X2:** 1 **1.42**  ·  X **4.50**  ·  2 **7.50**
 - **Doble oportunidad:** 1X **1.10**  ·  12 **1.18**  ·  X2 **2.75**
@@ -29,7 +29,7 @@ _Actualizadas: 05/12 04:16_
     - 0,5: más **1.73** · menos **2.00**
     - 1,5: más **5.00** · menos **1.17**
 - **Córners más/menos:**
-    - 10,5: más **1.95** · menos **1.85**
+    - 10,5: más **1.83** · menos **1.83**
 - **Córners 1X2:** 1 **1.20**  ·  X **11.00**  ·  2 **5.50**
 - **Tarjetas más/menos:**
     - 2,5: más **1.57** · menos **2.25**
@@ -53,8 +53,9 @@ _Actualizadas: 05/12 04:16_
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.00**  ·  Menos de 5 **1.80**
 - **Home Team Total Cards:**
     - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **2.62** · menos **1.44**
 - **Away Team Total Cards:**
-    - 1,5: más **1.50** · menos **2.50**
+    - 1,5: más **1.57** · menos **2.25**
 - **Total ShotOnGoal:**
     - 8,5: más **1.73** · menos **2.00**
 - **ShotOnTarget 1x2:** 1 **1.20**  ·  X **9.50**  ·  2 **6.00**

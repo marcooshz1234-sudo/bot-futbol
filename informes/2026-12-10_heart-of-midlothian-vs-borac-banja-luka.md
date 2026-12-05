@@ -1,12 +1,12 @@
 # Heart Of Midlothian – Borac Banja Luka
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Tynecastle Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:56_
+_Actualizadas: 05/12 15:25_
 
-- **1X2:** 1 **1.53**  ·  X **4.10**  ·  2 **6.00**
+- **1X2:** 1 **1.67**  ·  X **3.90**  ·  2 **5.00**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.15**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
@@ -29,19 +29,22 @@ _Actualizadas: 04/12 08:56_
     - 0,5: más **1.40** · menos **2.75**
     - 1,5: más **3.00** · menos **1.36**
     - 2,5: más **8.00** · menos **1.08**
+- **Córners más/menos:**
+    - 9,5: más **1.98** · menos **1.82**
 - **1X2 descanso:** 1 **2.10**  ·  X **2.50**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
     - 1,5: más **1.73** · menos **2.00**
-    - 2,5: más **3.50** · menos **1.28**
+    - 2,5: más **3.40** · menos **1.30**
     - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
 - **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
-- **To Win Either Half:** 1 **1.30**  ·  2 **2.75**
-- **To Score In Both Halves By Teams:** 1 **2.20**  ·  2 **5.50**
-- **Win Both Halves:** 1 **3.75**  ·  2 **21.00**
+- **To Win Either Half:** 1 **1.33**  ·  2 **2.62**
+- **To Score In Both Halves By Teams:** 1 **2.25**  ·  2 **4.50**
+- **Win Both Halves:** 1 **4.33**  ·  2 **19.00**
 - **Results/Both Teams Score:** Home/Yes **3.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **8.00**  ·  Home/No **3.40**  ·  Draw/No **17.00**  ·  Away/No **11.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.10**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
 - **Away Player Shots On Target Total:** Jamie McCart **17.00**  ·  James Wilson **11.00**  ·  Calvin Miller **10.00**  ·  Harry Milne **51.00**  ·  Eduardo Ageu **21.00**  ·  Sabah Kerjota **26.00**  ·  Tomas Magnusson **26.00**  ·  Laurent Mendy **15.00**  ·  Pierre Kabore **8.50**  ·  Finlay Pollock **34.00**  ·  Elton Kabangu **19.00**  ·  Malachi Fagan-Walcott **12.00**  ·  Jordi Altena **26.00**  ·  Oisin McEntee **15.00**  ·  Blair Spittal **26.00**  ·  Yan Dhanda **34.00**  ·  Craig Halkett **7.00**  ·  Stephen Kingsley **29.00**  ·  Joshua McPake **21.00**  ·  Stuart Findlay **9.50**  ·  Claudio Braga **7.00**  ·  Christian Borchgrevink **81.00**  ·  Amadou Ba-Sy **4.50**  ·  JJ Williams **6.50**  ·  Rogers Mato **9.50**  ·  Sabri Guendouz **12.00**
 - **Anytime Goal Scorer:** Luka Juricic **2.60**  ·  Jamie McCart **11.00**  ·  James Wilson **2.30**  ·  Calvin Miller **3.10**  ·  Harry Milne **5.50**  ·  Omar Sijaric **5.50**  ·  Eduardo Ageu **4.50**  ·  Brainimir Cipetic **7.50**  ·  Sabah Kerjota **2.88**  ·  Tomas Magnusson **4.50**  ·  Laurent Mendy **4.50**  ·  Pierre Kabore **2.30**  ·  Finlay Pollock **4.00**  ·  Elton Kabangu **2.00**  ·  Malachi Fagan-Walcott **7.00**  ·  Jordi Altena **5.50**  ·  Oisin McEntee **8.50**  ·  Blair Spittal **2.88**  ·  Aron Benjaminsen **2.88**  ·  Yan Dhanda **4.00**  ·  Craig Halkett **5.50**  ·  Stephen Kingsley **8.50**  ·  Nikola Terzic **4.50**  ·  Joshua McPake **2.30**  ·  Stuart Findlay **7.00**  ·  Stefan Savic **4.50**  ·  Anderson Esiti **11.00**  ·  Sinisa Sanicanin **21.00**  ·  Claudio Braga **2.10**  ·  Christian Borchgrevink **8.50**  ·  Pavle Djajic **3.75**  ·  David Vukovic **5.00**  ·  Sandi Ogrinec **5.00**  ·  Stojan Vranjes **5.50**  ·  Srdjan Grahovac **11.00**  ·  Jurich Carolina **13.00**  ·  Sebastian Herrera **9.50**  ·  Bart Meijers **13.00**  ·  Matej Deket **3.10**  ·  Nemanja Jaksic **13.00**  ·  Amar Milak **4.50**  ·  Karlo Peric **2.60**  ·  Abel Pascual **13.00**  ·  Amer Hiros **5.00**  ·  Leart Kabashi **4.00**  ·  Amadou Ba-Sy **2.30**  ·  Gus Stevenson **5.50**  ·  Matthew Gillies **8.50**  ·  JJ Williams **2.30**  ·  Andujar Dani Romera **2.60**  ·  Petar Kunic **4.50**  ·  Ivan Kukavica **8.50**  ·  Erik Radan **11.00**  ·  Ante Roguljic **6.50**  ·  Rogers Mato **2.88**  ·  Sabri Guendouz **2.60**  ·  Milos Jojic **5.50**  ·  Viktor Rogan **13.00**
 

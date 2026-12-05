@@ -1,0 +1,186 @@
+# Inter – Torino
+**Serie A** · Regular Season - 15 · 13/12/2026 15:00 (hora España)
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+
+## Cuotas Bet365
+_Actualizadas: 05/12 15:27_
+
+- **1X2:** 1 **1.22**  ·  X **6.00**  ·  2 **11.00**
+- **Doble oportunidad:** 1X **1.05**  ·  12 **1.12**  ·  X2 **4.00**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
+- **Goles más/menos:**
+    - 1,5: más **1.11** · menos **6.50**
+    - 2,5: más **1.40** · menos **3.00**
+    - 3,5: más **2.00** · menos **1.80**
+    - 4,5: más **3.20** · menos **1.36**
+    - 5,5: más **5.50** · menos **1.14**
+    - 6,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.25** · menos **3.75**
+    - 2,5: más **1.80** · menos **1.91**
+    - 3,5: más **3.00** · menos **1.36**
+    - 4,5: más **6.00** · menos **1.12**
+    - 5,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.73** · menos **2.00**
+    - 1,5: más **4.50** · menos **1.18**
+- **Córners más/menos:**
+    - 9,5: más **1.83** · menos **1.83**
+- **1X2 descanso:** 1 **1.57**  ·  X **3.00**  ·  2 **8.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **1.12**  ·  2 **4.33**
+- **To Score In Both Halves By Teams:** 1 **1.67**  ·  2 **8.00**
+- **Win Both Halves:** 1 **2.38**  ·  2 **41.00**
+- **Results/Both Teams Score:** Home/Yes **2.50**  ·  Draw/Yes **7.00**  ·  Away/Yes **17.00**  ·  Home/No **2.20**  ·  Draw/No **23.00**  ·  Away/No **21.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **3.60**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **3.60**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.75**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.88**  ·  Menos de 4.5 **1.92**
+- **Away Player Shots On Target Total:** Matteo Lavelli **15.00**  ·  Petar Sucic **21.00**  ·  Alessio Cacciamani **67.00**  ·  Ricardo Rodriguez **151.00**  ·  Hakan Calhanoglu **29.00**  ·  Che Adams **21.00**  ·  Aleksandar Stankovic **19.00**  ·  Pio Esposito **4.33**  ·  Zakaria Aboukhlal **34.00**  ·  Andy Diouf **26.00**  ·  Eray Comert **34.00**  ·  Rafik Belghali **81.00**  ·  Giovanni Simeone **15.00**  ·  Duvan Zapata **15.00**  ·  Mattia Mosconi **15.00**  ·  Niccolo Fortini **126.00**  ·  Kian Fitz-Jim **101.00**  ·  Nicolo Barella **34.00**  ·  Leonardo Bovo **34.00**  ·  Sandro Kulenovic **15.00**  ·  Daniel Braganca **67.00**  ·  Manuel Carrascosa **34.00**  ·  Curtis Jones **67.00**  ·  John Stones **11.00**  ·  Manuel Akanji **11.00**  ·  Cristiano Biraghi **126.00**  ·  Pietro Comuzzo **23.00**  ·  Rolando Mandragora **51.00**  ·  Djed Spence **34.00**  ·  Cesare Casadei **34.00**  ·  Ardian Ismajli **34.00**  ·  Pietro Pellegri **29.00**  ·  Ange Bonny **11.00**  ·  Alessandro Bastoni **11.00**  ·  Benjamin Pavard **19.00**  ·  Federico Dimarco **34.00**  ·  Gvidas Gineitis **67.00**  ·  Henrikh Mkhitaryan **26.00**  ·  Marcus Thuram **7.00**  ·  Nikola Vlasic **51.00**  ·  Piotr Zielinski **51.00**  ·  Saul Coco **21.00**  ·  Carlos Augusto **29.00**  ·  Emirhan Ilkhan **51.00**  ·  Yann Aurel Bisseck **8.50**  ·  Nathan Patterson **51.00**  ·  Leon Jakirovic **13.00**  ·  Luis Henrique de Lima **29.00**
+- **Home Player Shots:** Curtis Jones - 5 **5.50**  ·  Ange Bonny - 1 **1.01**  ·  Federico Dimarco - 1 **1.02**  ·  Piotr Zielinski - 1 **1.02**  ·  Henrikh Mkhitaryan - 1 **1.03**  ·  Hakan Calhanoglu - 1 **1.02**  ·  Aleksandar Stankovic - 1 **1.04**  ·  Andy Diouf - 1 **1.02**  ·  Curtis Jones - 1 **1.06**  ·  Luis Henrique de Lima - 1 **1.07**  ·  Petar Sucic - 1 **1.06**  ·  Nicolo Barella - 1 **1.08**  ·  John Stones - 1 **1.40**  ·  Alessandro Bastoni - 1 **1.22**  ·  Carlos Augusto - 1 **1.18**  ·  Leonardo Bovo - 1 **1.33**  ·  Manuel Akanji - 1 **1.33**  ·  Yann Aurel Bisseck - 1 **1.33**  ·  Benjamin Pavard - 1 **1.57**  ·  Djed Spence - 1 **1.50**  ·  Pio Esposito - 2 **1.02**  ·  Ange Bonny - 2 **1.07**  ·  Marcus Thuram - 2 **1.05**  ·  Federico Dimarco - 2 **1.14**  ·  Piotr Zielinski - 2 **1.17**  ·  Henrikh Mkhitaryan - 2 **1.20**  ·  Hakan Calhanoglu - 2 **1.17**  ·  Aleksandar Stankovic - 2 **1.22**  ·  Andy Diouf - 2 **1.14**  ·  Curtis Jones - 2 **1.30**  ·  Luis Henrique de Lima - 2 **1.40**  ·  Petar Sucic - 2 **1.33**  ·  Nicolo Barella - 2 **1.40**  ·  John Stones - 2 **2.62**  ·  Alessandro Bastoni - 2 **2.00**  ·  Carlos Augusto - 2 **1.80**  ·  Leonardo Bovo - 2 **2.38**  ·  Manuel Akanji - 2 **2.38**  ·  Yann Aurel Bisseck - 2 **2.38**  ·  Benjamin Pavard - 2 **3.50**  ·  Djed Spence - 2 **3.25**  ·  Pio Esposito - 3 **1.11**  ·  Ange Bonny - 3 **1.25**  ·  Marcus Thuram - 3 **1.18**  ·  Federico Dimarco - 3 **1.44**  ·  Piotr Zielinski - 3 **1.53**  ·  Henrikh Mkhitaryan - 3 **1.57**  ·  Hakan Calhanoglu - 3 **1.50**  ·  Aleksandar Stankovic - 3 **1.67**  ·  Andy Diouf - 3 **1.44**  ·  Curtis Jones - 3 **1.83**  ·  Luis Henrique de Lima - 3 **2.10**  ·  Petar Sucic - 3 **1.91**  ·  Nicolo Barella - 3 **2.20**  ·  John Stones - 3 **6.00**  ·  Alessandro Bastoni - 3 **4.00**  ·  Carlos Augusto - 3 **3.40**  ·  Leonardo Bovo - 3 **5.00**  ·  Manuel Akanji - 3 **5.50**  ·  Yann Aurel Bisseck - 3 **5.50**  ·  Benjamin Pavard - 3 **10.00**  ·  Djed Spence - 3 **8.00**  ·  Pio Esposito - 4 **1.30**  ·  Ange Bonny - 4 **1.62**  ·  Marcus Thuram - 4 **1.44**  ·  Federico Dimarco - 4 **2.00**  ·  Piotr Zielinski - 4 **2.20**  ·  Henrikh Mkhitaryan - 4 **2.38**  ·  Hakan Calhanoglu - 4 **2.20**  ·  Aleksandar Stankovic - 4 **2.62**  ·  Andy Diouf - 4 **2.00**  ·  Curtis Jones - 4 **3.25**  ·  Luis Henrique de Lima - 4 **3.75**  ·  Petar Sucic - 4 **3.40**  ·  Nicolo Barella - 4 **3.75**  ·  John Stones - 4 **15.00**  ·  Alessandro Bastoni - 4 **9.00**  ·  Carlos Augusto - 4 **7.00**  ·  Leonardo Bovo - 4 **13.00**  ·  Manuel Akanji - 4 **13.00**  ·  Yann Aurel Bisseck - 4 **13.00**  ·  Pio Esposito - 5 **1.67**  ·  Ange Bonny - 5 **2.38**  ·  Marcus Thuram - 5 **2.00**  ·  Federico Dimarco - 5 **3.40**  ·  Piotr Zielinski - 5 **3.75**  ·  Henrikh Mkhitaryan - 5 **4.00**  ·  Hakan Calhanoglu - 5 **3.50**  ·  Aleksandar Stankovic - 5 **4.33**  ·  Andy Diouf - 5 **3.40**  ·  Luis Henrique de Lima - 5 **7.00**  ·  Petar Sucic - 5 **6.00**  ·  Nicolo Barella - 5 **8.00**  ·  Pio Esposito - 6 **2.25**  ·  Ange Bonny - 6 **3.75**  ·  Marcus Thuram - 6 **3.00**  ·  Federico Dimarco - 6 **5.50**  ·  Piotr Zielinski - 6 **6.50**  ·  Henrikh Mkhitaryan - 6 **7.00**  ·  Hakan Calhanoglu - 6 **6.50**  ·  Aleksandar Stankovic - 6 **9.00**  ·  Andy Diouf - 6 **5.50**  ·  Curtis Jones - 6 **11.00**  ·  Luis Henrique de Lima - 6 **15.00**  ·  Pio Esposito - 7 **3.40**  ·  Ange Bonny - 7 **6.50**  ·  Marcus Thuram - 7 **4.50**  ·  Federico Dimarco - 7 **11.00**  ·  Piotr Zielinski - 7 **13.00**  ·  Pio Esposito - 8 **5.50**  ·  Ange Bonny - 8 **11.00**  ·  Marcus Thuram - 8 **8.00**  ·  Pio Esposito - 9 **9.00**  ·  Benjamin Pavard - 4 **21.00**  ·  Djed Spence - 4 **21.00**  ·  Alessandro Bastoni - 5 **21.00**  ·  Leonardo Bovo - 5 **21.00**  ·  Henrikh Mkhitaryan - 7 **15.00**  ·  Hakan Calhanoglu - 7 **13.00**  ·  Marcus Thuram - 9 **15.00**  ·  Pio Esposito - 10 **15.00**  ·  Ange Bonny - 9 **19.00**  ·  Carlos Augusto - 5 **15.00**  ·  Nicolo Barella - 6 **17.00**  ·  Petar Sucic - 6 **13.00**  ·  Andy Diouf - 7 **11.00**  ·  Aleksandar Stankovic - 7 **17.00**  ·  Federico Dimarco - 8 **19.00**  ·  Hakan Calhanoglu - 8 **21.00**  ·  Curtis Jones - 7 **21.00**  ·  Piotr Zielinski - 8 **21.00**  ·  Henrikh Mkhitaryan - 8 **21.00**  ·  Pio Esposito - 11 **21.00**  ·  Marcus Thuram - 10 **21.00**  ·  Mattia Mosconi - 1 **1.02**  ·  Mattia Mosconi - 2 **1.17**  ·  Mattia Mosconi - 3 **1.50**  ·  Mattia Mosconi - 4 **2.20**  ·  Mattia Mosconi - 5 **3.50**  ·  Mattia Mosconi - 6 **6.00**  ·  Mattia Mosconi - 7 **11.00**  ·  Luis Henrique de Lima - 7 **21.00**  ·  Mattia Mosconi - 8 **21.00**  ·  Francesco Stante - 1 **1.20**  ·  Leon Jakirovic - 1 **1.57**  ·  Matteo Lavelli - 2 **1.06**  ·  Francesco Stante - 2 **1.83**  ·  Leon Jakirovic - 2 **3.50**  ·  Matteo Lavelli - 3 **1.20**  ·  Francesco Stante - 3 **3.75**  ·  Leon Jakirovic - 3 **10.00**  ·  Matteo Lavelli - 4 **1.50**  ·  Francesco Stante - 4 **8.00**  ·  Matteo Lavelli - 5 **2.10**  ·  Matteo Lavelli - 6 **3.25**  ·  Matteo Lavelli - 7 **5.00**  ·  Matteo Lavelli - 8 **9.00**  ·  Leon Jakirovic - 4 **21.00**  ·  Francesco Stante - 5 **19.00**  ·  Matteo Lavelli - 9 **17.00**  ·  Petar Sucic - 7 **21.00**  ·  Andy Diouf - 8 **19.00**  ·  Matteo Lavelli - 10 **21.00**
+- **Away Player Shots:** Daniel Braganca - 1 **1.57**  ·  Daniel Braganca - 2 **3.50**  ·  Daniel Braganca - 3 **10.00**  ·  Daniel Braganca - 4 **21.00**  ·  Nathan Patterson - 1 **2.50**  ·  Nathan Patterson - 2 **9.00**  ·  Nathan Patterson - 3 **21.00**  ·  Rolando Mandragora - 1 **1.17**  ·  Niccolo Fortini - 1 **2.38**  ·  Rolando Mandragora - 2 **1.73**  ·  Niccolo Fortini - 2 **8.00**  ·  Rolando Mandragora - 3 **3.00**  ·  Niccolo Fortini - 3 **21.00**  ·  Rolando Mandragora - 4 **6.00**  ·  Rolando Mandragora - 5 **13.00**  ·  Rolando Mandragora - 6 **21.00**  ·  Duvan Zapata - 1 **1.18**  ·  Giovanni Simeone - 1 **1.08**  ·  Gaetano Oristanio - 1 **1.18**  ·  Zakaria Aboukhlal - 1 **1.28**  ·  Che Adams - 1 **1.18**  ·  Nikola Vlasic - 1 **1.22**  ·  Sandro Kulenovic - 1 **1.20**  ·  Pietro Pellegri - 1 **1.20**  ·  Cesare Casadei - 1 **1.36**  ·  Alessio Cacciamani - 1 **1.57**  ·  Gvidas Gineitis - 1 **1.62**  ·  Kian Fitz-Jim - 1 **1.73**  ·  Emirhan Ilkhan - 1 **1.80**  ·  Saul Coco - 1 **2.38**  ·  Cristiano Biraghi - 1 **2.20**  ·  Pietro Comuzzo - 1 **2.50**  ·  Ardian Ismajli - 1 **3.25**  ·  Eray Comert - 1 **2.75**  ·  Duvan Zapata - 2 **1.80**  ·  Giovanni Simeone - 2 **1.40**  ·  Gaetano Oristanio - 2 **1.83**  ·  Zakaria Aboukhlal - 2 **2.10**  ·  Che Adams - 2 **1.80**  ·  Nikola Vlasic - 2 **2.00**  ·  Sandro Kulenovic - 2 **1.83**  ·  Pietro Pellegri - 2 **1.83**  ·  Cesare Casadei - 2 **2.62**  ·  Alessio Cacciamani - 2 **3.50**  ·  Gvidas Gineitis - 2 **3.75**  ·  Kian Fitz-Jim - 2 **4.33**  ·  Emirhan Ilkhan - 2 **4.33**  ·  Saul Coco - 2 **8.00**  ·  Cristiano Biraghi - 2 **7.00**  ·  Pietro Comuzzo - 2 **9.00**  ·  Ardian Ismajli - 2 **13.00**  ·  Eray Comert - 2 **10.00**  ·  Duvan Zapata - 3 **3.40**  ·  Giovanni Simeone - 3 **2.20**  ·  Gaetano Oristanio - 3 **3.40**  ·  Zakaria Aboukhlal - 3 **4.33**  ·  Che Adams - 3 **3.40**  ·  Nikola Vlasic - 3 **4.00**  ·  Sandro Kulenovic - 3 **3.50**  ·  Pietro Pellegri - 3 **3.75**  ·  Cesare Casadei - 3 **6.00**  ·  Alessio Cacciamani - 3 **10.00**  ·  Gvidas Gineitis - 3 **10.00**  ·  Kian Fitz-Jim - 3 **13.00**  ·  Emirhan Ilkhan - 3 **13.00**  ·  Saul Coco - 3 **21.00**  ·  Cristiano Biraghi - 3 **21.00**  ·  Pietro Comuzzo - 3 **21.00**  ·  Duvan Zapata - 4 **7.00**  ·  Giovanni Simeone - 4 **3.75**  ·  Gaetano Oristanio - 4 **7.00**  ·  Zakaria Aboukhlal - 4 **11.00**  ·  Che Adams - 4 **7.00**  ·  Nikola Vlasic - 4 **9.00**  ·  Sandro Kulenovic - 4 **8.00**  ·  Pietro Pellegri - 4 **8.00**  ·  Cesare Casadei - 4 **15.00**  ·  Alessio Cacciamani - 4 **21.00**  ·  Gvidas Gineitis - 4 **21.00**  ·  Duvan Zapata - 5 **15.00**  ·  Giovanni Simeone - 5 **8.00**  ·  Gaetano Oristanio - 5 **17.00**  ·  Zakaria Aboukhlal - 5 **21.00**  ·  Che Adams - 5 **15.00**  ·  Nikola Vlasic - 5 **21.00**  ·  Sandro Kulenovic - 5 **17.00**  ·  Pietro Pellegri - 5 **19.00**  ·  Giovanni Simeone - 6 **17.00**  ·  Rafik Belghali - 1 **1.36**  ·  Rafik Belghali - 2 **2.50**  ·  Rafik Belghali - 3 **5.50**  ·  Rafik Belghali - 4 **15.00**  ·  Manuel Carrascosa - 1 **2.62**  ·  Manuel Carrascosa - 2 **10.00**  ·  Ricardo Rodriguez - 1 **2.38**  ·  Ricardo Rodriguez - 2 **8.00**  ·  Ricardo Rodriguez - 3 **21.00**
+- **Anytime Goal Scorer:** Matteo Lavelli **1.73**  ·  Petar Sucic **3.25**  ·  Alessio Cacciamani **8.00**  ·  Ricardo Rodriguez **19.00**  ·  Hakan Calhanoglu **2.88**  ·  Che Adams **4.75**  ·  Aleksandar Stankovic **3.75**  ·  Pio Esposito **1.83**  ·  Zakaria Aboukhlal **6.00**  ·  Andy Diouf **2.88**  ·  Eray Comert **19.00**  ·  Rafik Belghali **10.00**  ·  Giovanni Simeone **4.00**  ·  Gaetano Oristanio **6.00**  ·  Duvan Zapata **4.75**  ·  Mattia Mosconi **2.40**  ·  Niccolo Fortini **15.00**  ·  Kian Fitz-Jim **12.00**  ·  Nicolo Barella **4.00**  ·  Leonardo Bovo **6.00**  ·  Sandro Kulenovic **5.00**  ·  Daniel Braganca **8.00**  ·  Manuel Carrascosa **19.00**  ·  Curtis Jones **3.50**  ·  Francesco Stante **5.00**  ·  John Stones **6.50**  ·  Manuel Akanji **6.50**  ·  Cristiano Biraghi **15.00**  ·  Pietro Comuzzo **19.00**  ·  Rolando Mandragora **6.50**  ·  Djed Spence **8.00**  ·  Cesare Casadei **8.00**  ·  Ardian Ismajli **23.00**  ·  Pietro Pellegri **5.00**  ·  Ange Bonny **1.83**  ·  Alessandro Bastoni **6.50**  ·  Benjamin Pavard **8.00**  ·  Federico Dimarco **3.75**  ·  Gvidas Gineitis **12.00**  ·  Henrikh Mkhitaryan **3.25**  ·  Marcus Thuram **1.67**  ·  Nikola Vlasic **6.50**  ·  Piotr Zielinski **3.25**  ·  Saul Coco **15.00**  ·  Carlos Augusto **4.75**  ·  Emirhan Ilkhan **10.00**  ·  Yann Aurel Bisseck **6.00**  ·  Nathan Patterson **19.00**  ·  Leon Jakirovic **8.00**  ·  Luis Henrique de Lima **3.50**
+- **Player to Score or Assist:** Matteo Lavelli **1.40**  ·  Petar Sucic **1.95**  ·  Alessio Cacciamani **5.00**  ·  Ricardo Rodriguez **12.00**  ·  Hakan Calhanoglu **1.73**  ·  Che Adams **3.50**  ·  Aleksandar Stankovic **2.60**  ·  Pio Esposito **1.50**  ·  Zakaria Aboukhlal **4.00**  ·  Andy Diouf **1.80**  ·  Eray Comert **13.00**  ·  Rafik Belghali **5.50**  ·  Giovanni Simeone **3.25**  ·  Gaetano Oristanio **4.00**  ·  Duvan Zapata **3.10**  ·  Mattia Mosconi **1.67**  ·  Niccolo Fortini **7.00**  ·  Kian Fitz-Jim **7.00**  ·  Nicolo Barella **2.20**  ·  Leonardo Bovo **2.88**  ·  Sandro Kulenovic **3.40**  ·  Daniel Braganca **4.75**  ·  Manuel Carrascosa **12.00**  ·  Curtis Jones **2.30**  ·  Francesco Stante **3.50**  ·  John Stones **4.50**  ·  Manuel Akanji **4.00**  ·  Cristiano Biraghi **6.50**  ·  Pietro Comuzzo **15.00**  ·  Rolando Mandragora **4.00**  ·  Djed Spence **4.00**  ·  Cesare Casadei **5.50**  ·  Ardian Ismajli **17.00**  ·  Pietro Pellegri **3.50**  ·  Ange Bonny **1.50**  ·  Alessandro Bastoni **3.00**  ·  Benjamin Pavard **3.40**  ·  Federico Dimarco **1.67**  ·  Gvidas Gineitis **7.00**  ·  Henrikh Mkhitaryan **2.05**  ·  Marcus Thuram **1.36**  ·  Nikola Vlasic **3.75**  ·  Piotr Zielinski **1.95**  ·  Saul Coco **11.00**  ·  Carlos Augusto **2.38**  ·  Emirhan Ilkhan **6.00**  ·  Yann Aurel Bisseck **4.50**  ·  Nathan Patterson **9.50**  ·  Leon Jakirovic **4.33**  ·  Luis Henrique de Lima **1.91**
+
+## Estadísticas de equipo
+| | Inter (total) | Inter en casa | Torino (total) | Torino fuera |
+|---|---|---|---|---|
+| Partidos analizados | 19 | 11 | 15 | 6 |
+| Forma (últimos 5) | VVVEV | VVVVV | DDEDD | DDVEV |
+| Balance | 14V 2E 3D | 10V 0E 1D | 5V 2E 8D | 2V 1E 3D |
+| Goles a favor / partido | 2,47 | 2,73 | 1,13 | 1,17 |
+| Goles en contra / partido | 1,21 | 1,00 | 1,40 | 1,17 |
+| Goles a favor 1ª parte | 1,05 | 1,18 | 0,47 | 0,50 |
+| Goles a favor 2ª parte | 1,42 | 1,55 | 0,67 | 0,67 |
+| Goles en contra 1ª parte | 0,68 | 0,36 | 0,47 | 0,33 |
+| Goles en contra 2ª parte | 0,53 | 0,64 | 0,93 | 0,83 |
+| Más de 1,5 goles | 84% | 82% | 80% | 83% |
+| Más de 2,5 goles | 68% | 64% | 53% | 50% |
+| Más de 3,5 goles | 47% | 45% | 13% | 0% |
+| Ambos marcan | 53% | 45% | 60% | 50% |
+| Portería a cero | 47% | 55% | 13% | 17% |
+| Se queda sin marcar | 0% | 0% | 27% | 33% |
+| xG a favor | 2,53 | 2,54 | 1,17 | 0,97 |
+| xG en contra | 1,37 | 1,26 | 1,50 | 1,62 |
+| Tiros / partido | 19,7 | 20,6 | 11,3 | 10,7 |
+| Tiros a puerta / partido | 6,5 | 6,7 | 3,5 | 3,2 |
+| Tiros recibidos | 11,3 | 10,4 | 15,8 | 18,5 |
+| Tiros a puerta recibidos | 4,0 | 3,6 | 5,0 | 6,7 |
+| Posesión media % | 59 | 58 | 51 | 54 |
+| Córners a favor | 6,2 | 5,9 | 4,1 | 4,7 |
+| Córners en contra | 3,8 | 3,5 | 5,2 | 4,8 |
+| Córners a favor 1ª parte | 3,1 | 3,0 | 2,1 | 2,7 |
+| Córners a favor 2ª parte | 3,1 | 2,9 | 2,1 | 2,0 |
+| Córners totales del partido | 9,9 | 9,4 | 9,3 | 9,5 |
+| Córners totales 1ª parte | 4,7 | 4,8 | 4,6 | 4,3 |
+| Córners totales 2ª parte | 5,2 | 4,5 | 4,7 | 5,2 |
+| Más de 8,5 córners | 63% | 55% | 47% | 33% |
+| Más de 9,5 córners | 42% | 36% | 33% | 33% |
+| Más de 10,5 córners | 42% | 36% | 33% | 33% |
+| Faltas cometidas | 9,4 | 9,1 | 10,8 | 11,2 |
+| Faltas recibidas | 9,4 | 10,0 | 11,7 | 12,8 |
+| Amarillas propias | 1,7 | 1,5 | 0,9 | 1,7 |
+| Amarillas del rival | 1,7 | 1,5 | 1,2 | 1,5 |
+| Rojas / partido | 0,05 | 0,09 | 0,00 | 0,00 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Inter | Recibe Inter | Tarjetas Inter | Goles Torino | Recibe Torino | Tarjetas Torino |
+|---|---|---|---|---|---|---|
+| 1-15' | 5 | 6 | 4 | 2 | 1 | 0 |
+| 16-30' | 6 | 4 | 4 | 2 | 0 | 3 |
+| 31-45' | 9 | 3 | 7 | 3 | 7 | 4 |
+| 46-60' | 9 | 2 | 4 | 1 | 3 | 1 |
+| 61-75' | 4 | 4 | 6 | 6 | 4 | 4 |
+| 76-90' | 14 | 4 | 7 | 4 | 7 | 2 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+**Torino:** P. Pellegri (baja, Jumpers Knee)
+
+## Enfrentamientos directos recientes
+- 2026-04-26 · Serie A: Torino 2-2 Inter
+- 2026-02-04 · Coppa Italia: Inter 2-1 Torino
+- 2025-08-25 · Serie A: Inter 5-0 Torino
+- 2025-05-11 · Serie A: Torino 0-2 Inter
+- 2024-10-05 · Serie A: Inter 3-2 Torino
+- 2024-04-28 · Serie A: Inter 2-0 Torino
+
+## Últimos partidos de Inter
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-01 | Coppa Italia | Inter 1-0 Genoa | casa | 5-4 | 14 (2) - 10 (3) | 1-1 |
+| 2026-11-28 | Serie A | Inter 4-0 Genoa | casa | 4-7 | 15 (4) - 11 (3) | 2-1 |
+| 2026-11-25 | Champions League | Inter 2-0 VfB Stuttgart | casa | 11-6 | 20 (5) - 13 (2) | 2-1 |
+| 2026-11-22 | Serie A | Atalanta 4-4 Inter | fuera | 6-5 | 16 (6) - 15 (10) | 1-2 |
+| 2026-11-08 | Serie A | Inter 2-0 Como | casa | 4-2 | 14 (4) - 5 (1) | 1-0 |
+| 2026-11-03 | Champions League | Feyenoord 0-3 Inter | fuera | 4-5 | 11 (6) - 11 (2) | 2-1 |
+
+## Jugadores de Inter
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| N. Barella | M | 17 | 1356 | 1 | 3 | 25 | 1,5 | 7 | 0,4 | 22 | 12 | 0,7 | 3 | 0 |
+| Josep Martínez | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,3 | 0 | 0 |
+| M. Akanji | D | 16 | 1289 | 0 | 1 | 14 | 0,9 | 2 | 0,1 | 9 | 6 | 0,4 | 5 | 0 |
+| M. Thuram | F | 18 | 1259 | 8 | 3 | 52 | 2,9 | 21 | 1,2 | 23 | 25 | 1,4 | 3 | 0 |
+| Y. Bisseck | D | 16 | 1247 | 2 | 0 | 10 | 0,6 | 5 | 0,3 | 7 | 8 | 0,5 | 1 | 0 |
+| A. Bastoni | D | 15 | 1199 | 1 | 0 | 9 | 0,6 | 3 | 0,2 | 16 | 5 | 0,3 | 4 | 1 |
+| Carlos Augusto | D | 15 | 1127 | 4 | 2 | 19 | 1,3 | 6 | 0,4 | 11 | 3 | 0,2 | 4 | 0 |
+| F. Dimarco | M | 17 | 1080 | 0 | 4 | 27 | 1,6 | 7 | 0,4 | 3 | 4 | 0,2 | 0 | 0 |
+| A. Diouf | M | 16 | 1069 | 0 | 4 | 12 | 0,8 | 6 | 0,4 | 11 | 9 | 0,6 | 0 | 0 |
+| F. Esposito | F | 17 | 977 | 7 | 1 | 26 | 1,5 | 15 | 0,9 | 11 | 20 | 1,2 | 2 | 0 |
+| P. Zieliński | M | 16 | 952 | 3 | 2 | 14 | 0,9 | 5 | 0,3 | 4 | 6 | 0,4 | 0 | 0 |
+| P. Sučić | M | 18 | 905 | 4 | 0 | 11 | 0,6 | 8 | 0,4 | 10 | 12 | 0,7 | 1 | 0 |
+| H. Çalhanoğlu | M | 14 | 761 | 3 | 0 | 14 | 1,0 | 5 | 0,4 | 11 | 2 | 0,1 | 4 | 0 |
+| Lautaro Martínez | F | 11 | 695 | 8 | 2 | 37 | 3,4 | 14 | 1,3 | 9 | 11 | 1,0 | 3 | 0 |
+| D. Spence | M | 10 | 632 | 0 | 2 | 6 | 0,6 | 3 | 0,3 | 1 | 8 | 0,8 | 0 | 0 |
+| H. Mkhitaryan | M | 12 | 572 | 0 | 3 | 13 | 1,1 | 2 | 0,2 | 7 | 6 | 0,5 | 1 | 0 |
+| B. Pavard | D | 8 | 440 | 1 | 0 | 4 | 0,5 | 1 | 0,1 | 6 | 3 | 0,4 | 0 | 0 |
+| C. Jones | M | 9 | 399 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 3 | 6 | 0,7 | 1 | 0 |
+| A. Bonny | F | 14 | 395 | 3 | 0 | 14 | 1,0 | 10 | 0,7 | 5 | 6 | 0,4 | 0 | 0 |
+| I. Provedel | G | 4 | 360 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+
+## Últimos partidos de Torino
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-11-28 | Serie A | Torino 1-2 Lazio | casa | 3-8 | 12 (7) - 20 (4) | 1-0 |
+| 2026-11-21 | Serie A | Napoli 1-0 Torino | fuera | 5-8 | 12 (2) - 22 (10) | 1-2 |
+| 2026-11-07 | Serie A | Torino 1-1 Lecce | casa | 4-5 | 10 (3) - 6 (2) | 0-2 |
+| 2026-11-01 | Serie A | Frosinone 2-0 Torino | fuera | 7-7 | 12 (3) - 20 (8) | 3-1 |
+| 2026-10-27 | Serie A | Torino 1-3 Como | casa | 5-6 | 11 (5) - 18 (5) | 1-0 |
+| 2026-10-23 | Serie A | Torino 3-2 Monza | casa | 3-4 | 17 (7) - 7 (3) | 1-0 |
+
+## Jugadores de Torino
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Saúl Coco | D | 15 | 1300 | 0 | 0 | 8 | 0,5 | 1 | 0,1 | 10 | 15 | 1,0 | 2 | 0 |
+| P. Comuzzo | D | 14 | 1213 | 1 | 1 | 9 | 0,6 | 3 | 0,2 | 14 | 2 | 0,1 | 2 | 0 |
+| G. Simeone | F | 15 | 1130 | 4 | 1 | 32 | 2,1 | 12 | 0,8 | 11 | 24 | 1,6 | 0 | 0 |
+| N. Vlašić | M | 15 | 1116 | 1 | 0 | 12 | 0,8 | 5 | 0,3 | 11 | 9 | 0,6 | 0 | 0 |
+| Lucas Perri | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| A. Cacciamani | D | 14 | 1064 | 0 | 1 | 6 | 0,4 | 1 | 0,1 | 11 | 23 | 1,6 | 0 | 0 |
+| A. Ismajli | D | 13 | 921 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 5 | 0,4 | 2 | 0 |
+| G. Gineitis | M | 14 | 798 | 0 | 3 | 6 | 0,4 | 2 | 0,1 | 17 | 15 | 1,1 | 2 | 0 |
+| C. Adams | M | 12 | 797 | 5 | 0 | 17 | 1,4 | 8 | 0,7 | 5 | 8 | 0,7 | 0 | 0 |
+| K. Fitz-Jim | M | 9 | 660 | 1 | 1 | 3 | 0,3 | 1 | 0,1 | 2 | 6 | 0,7 | 0 | 0 |
+| R. Belghali | M | 10 | 638 | 1 | 3 | 5 | 0,5 | 3 | 0,3 | 11 | 0 | 0,0 | 2 | 0 |
+| R. Mandragora | M | 8 | 637 | 1 | 1 | 11 | 1,4 | 6 | 0,8 | 12 | 12 | 1,5 | 0 | 0 |
+| Daniel Bragança | M | 11 | 612 | 1 | 0 | 6 | 0,5 | 1 | 0,1 | 7 | 11 | 1,0 | 1 | 0 |
+| E. Cömert | D | 6 | 422 | 0 | 1 | 1 | 0,2 | 0 | 0,0 | 4 | 3 | 0,5 | 0 | 0 |
+| N. Fortini | D | 7 | 373 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 7 | 1,0 | 0 | 0 |
+| C. Casadei | M | 6 | 297 | 0 | 0 | 4 | 0,7 | 1 | 0,2 | 6 | 3 | 0,5 | 0 | 0 |
+| S. Kulenović | F | 11 | 271 | 2 | 0 | 5 | 0,5 | 3 | 0,3 | 8 | 1 | 0,1 | 1 | 0 |
+| Diego Mascardi | G | 3 | 270 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| N. Patterson | D | 6 | 268 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 6 | 2 | 0,3 | 1 | 0 |
+| Z. Aboukhlal | F | 9 | 204 | 0 | 0 | 9 | 1,0 | 3 | 0,3 | 5 | 5 | 0,6 | 1 | 0 |

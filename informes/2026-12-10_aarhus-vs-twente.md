@@ -1,23 +1,23 @@
 # Aarhus – Twente
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Cepheus Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:56_
+_Actualizadas: 05/12 15:25_
 
-- **1X2:** 1 **4.20**  ·  X **4.00**  ·  2 **1.70**
-- **Doble oportunidad:** 1X **2.10**  ·  12 **1.22**  ·  X2 **1.22**
-- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **1X2:** 1 **3.90**  ·  X **3.90**  ·  2 **1.80**
+- **Doble oportunidad:** 1X **1.95**  ·  12 **1.25**  ·  X2 **1.25**
+- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
-    - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.57** · menos **2.35**
-    - 3,5: más **2.38** · menos **1.53**
-    - 4,5: más **4.00** · menos **1.22**
-    - 5,5: más **8.00** · menos **1.08**
+    - 1,5: más **1.18** · menos **4.50**
+    - 2,5: más **1.62** · menos **2.25**
+    - 3,5: más **2.50** · menos **1.50**
+    - 4,5: más **4.50** · menos **1.18**
+    - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.25** · menos **1.57**
+    - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
     - 0,5: más **1.36** · menos **3.00**
@@ -28,21 +28,24 @@ _Actualizadas: 04/12 08:56_
     - 1,5: más **1.62** · menos **2.20**
     - 2,5: más **2.75** · menos **1.40**
     - 3,5: más **6.00** · menos **1.12**
-- **1X2 descanso:** 1 **4.50**  ·  X **2.50**  ·  2 **2.20**
+- **Córners más/menos:**
+    - 9,5: más **1.90** · menos **1.90**
+- **1X2 descanso:** 1 **4.33**  ·  X **2.40**  ·  2 **2.38**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
-    - 3,5: más **8.00** · menos **1.08**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
-- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
-- **To Win Either Half:** 1 **2.38**  ·  2 **1.40**
-- **To Score In Both Halves By Teams:** 1 **4.50**  ·  2 **2.38**
-- **Win Both Halves:** 1 **17.00**  ·  2 **4.50**
-- **Results/Both Teams Score:** Home/Yes **7.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **3.10**  ·  Home/No **9.00**  ·  Draw/No **17.00**  ·  Away/No **3.40**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **3.10**
-- **Away Player Shots On Target Total:** Younes Taha **15.00**  ·  Thomas Van den Belt **8.00**  ·  Ramiz Zerrouki **26.00**  ·  Guilherme Peixoto **34.00**  ·  Benjamin Nagel **34.00**  ·  Wout Weghorst **3.50**  ·  Daan Rots **17.00**  ·  Gijs Besselink **21.00**  ·  Bart van Rooij **15.00**  ·  Julien Mesbahi **13.00**  ·  Max Bruns **17.00**  ·  Daouda Weidmann **21.00**  ·  Kristian Hlynsson **23.00**  ·  Aske Adelgaard **41.00**  ·  Robin Propper **19.00**  ·  Sondre Orjasaeter **17.00**  ·  Naci Unuvar **17.00**  ·  Colin Rosler **21.00**  ·  Stav Lemkin **12.00**  ·  Krzysztof Kurowski **41.00**  ·  Magnus Nordengen Knudsen **67.00**  ·  Lucas Vennegoor of Hesselink **5.00**  ·  Ruud Nijstad **15.00**
-- **Anytime Goal Scorer:** Frederik Emmery **6.00**  ·  Younes Taha **2.88**  ·  Oskar Haugstrup **7.50**  ·  Michal Rosiak **4.50**  ·  Stefen Tchamche **3.25**  ·  Christian Storch **13.00**  ·  Thomas Van den Belt **4.33**  ·  Daniel Gretarsson **13.00**  ·  Mikael Anderson **7.00**  ·  Tobias Bech **3.25**  ·  Gift Links **5.00**  ·  Kristian Arnstad **3.60**  ·  Eric Kahl **9.50**  ·  Frederik Tingager **17.00**  ·  Luka Callo **13.00**  ·  Nicolai Poulsen **8.50**  ·  Jacob Andersen **17.00**  ·  Callum McCowatt **3.25**  ·  Ramiz Zerrouki **6.00**  ·  Kevin Yakob **4.50**  ·  Marko Pjaca **2.88**  ·  Tomas Oli Kristjansson **4.50**  ·  Guilherme Peixoto **7.00**  ·  Benjamin Nagel **7.00**  ·  Zander Grantzau **13.00**  ·  Wout Weghorst **2.20**  ·  Rasmus Carstensen **7.00**  ·  Jens Jonsson **9.50**  ·  Daan Rots **3.10**  ·  Gijs Besselink **6.50**  ·  Bart van Rooij **7.00**  ·  Julien Mesbahi **9.50**  ·  Max Bruns **8.50**  ·  Daouda Weidmann **4.33**  ·  Kristian Hlynsson **2.62**  ·  Aske Adelgaard **7.00**  ·  Robin Propper **9.50**  ·  Sondre Orjasaeter **3.40**  ·  Naci Unuvar **3.60**  ·  Janni-Luca Serra **4.00**  ·  Sebastian Jorgensen **4.50**  ·  Colin Rosler **13.00**  ·  James Bogere **3.40**  ·  Filip Thorvaldsen **2.62**  ·  Markus Solbakken **9.50**  ·  Jordy Bawuah **6.50**  ·  Nigel Groenewald **3.10**  ·  Stav Lemkin **8.50**  ·  Krzysztof Kurowski **8.50**  ·  Hamza Sengooba **13.00**  ·  Mouhammade Camara **13.00**  ·  Jip Meilink **7.00**  ·  Tobias Molgaard **13.00**  ·  Magnus Nordengen Knudsen **7.50**  ·  Lucas Vennegoor of Hesselink **3.10**  ·  Ruud Nijstad **11.00**
+- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
+- **To Win Either Half:** 1 **2.25**  ·  2 **1.44**
+- **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **2.62**
+- **Win Both Halves:** 1 **15.00**  ·  2 **5.00**
+- **Results/Both Teams Score:** Home/Yes **6.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **3.40**  ·  Home/No **8.00**  ·  Draw/No **15.00**  ·  Away/No **3.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.88**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
+- **Away Player Shots On Target Total:** Younes Taha **15.00**  ·  Thomas Van den Belt **8.50**  ·  Ramiz Zerrouki **29.00**  ·  Guilherme Peixoto **34.00**  ·  Benjamin Nagel **34.00**  ·  Wout Weghorst **3.60**  ·  Daan Rots **17.00**  ·  Gijs Besselink **21.00**  ·  Bart van Rooij **15.00**  ·  Julien Mesbahi **15.00**  ·  Max Bruns **17.00**  ·  Daouda Weidmann **21.00**  ·  Kristian Hlynsson **26.00**  ·  Aske Adelgaard **51.00**  ·  Robin Propper **19.00**  ·  Sondre Orjasaeter **17.00**  ·  Naci Unuvar **19.00**  ·  Colin Rosler **19.00**  ·  Stav Lemkin **13.00**  ·  Krzysztof Kurowski **41.00**  ·  Magnus Nordengen Knudsen **67.00**  ·  Lucas Vennegoor of Hesselink **5.50**  ·  Ruud Nijstad **19.00**
+- **Anytime Goal Scorer:** Frederik Emmery **5.00**  ·  Younes Taha **2.88**  ·  Oskar Haugstrup **7.00**  ·  Michal Rosiak **4.50**  ·  Stefen Tchamche **3.10**  ·  Christian Storch **11.00**  ·  Thomas Van den Belt **4.33**  ·  Daniel Gretarsson **11.00**  ·  Mikael Anderson **7.00**  ·  Tobias Bech **3.10**  ·  Gift Links **5.00**  ·  Kristian Arnstad **3.40**  ·  Eric Kahl **9.50**  ·  Frederik Tingager **13.00**  ·  Luka Callo **11.00**  ·  Nicolai Poulsen **7.50**  ·  Jacob Andersen **17.00**  ·  Callum McCowatt **3.10**  ·  Ramiz Zerrouki **6.00**  ·  Kevin Yakob **4.50**  ·  Marko Pjaca **2.88**  ·  Tomas Oli Kristjansson **4.50**  ·  Guilherme Peixoto **7.00**  ·  Benjamin Nagel **7.00**  ·  Zander Grantzau **11.00**  ·  Wout Weghorst **2.20**  ·  Rasmus Carstensen **7.00**  ·  Jens Jonsson **9.50**  ·  Daan Rots **3.25**  ·  Gijs Besselink **6.50**  ·  Bart van Rooij **7.50**  ·  Julien Mesbahi **9.50**  ·  Max Bruns **8.50**  ·  Daouda Weidmann **4.33**  ·  Kristian Hlynsson **2.75**  ·  Aske Adelgaard **7.50**  ·  Robin Propper **9.50**  ·  Sondre Orjasaeter **3.40**  ·  Naci Unuvar **4.00**  ·  Janni-Luca Serra **3.60**  ·  Sebastian Jorgensen **4.50**  ·  Colin Rosler **11.00**  ·  James Bogere **3.25**  ·  Filip Thorvaldsen **2.75**  ·  Markus Solbakken **9.50**  ·  Jordy Bawuah **6.50**  ·  Nigel Groenewald **3.25**  ·  Stav Lemkin **8.50**  ·  Krzysztof Kurowski **8.50**  ·  Hamza Sengooba **11.00**  ·  Mouhammade Camara **11.00**  ·  Jip Meilink **7.00**  ·  Tobias Molgaard **11.00**  ·  Magnus Nordengen Knudsen **7.00**  ·  Lucas Vennegoor of Hesselink **3.25**  ·  Ruud Nijstad **13.00**
 
 ## Estadísticas de equipo
 | | Aarhus (total) | Aarhus en casa | Twente (total) | Twente fuera |

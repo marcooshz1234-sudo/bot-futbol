@@ -1,10 +1,10 @@
 # FC Copenhagen – FC Lugano
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Parken Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:56_
+_Actualizadas: 05/12 15:25_
 
 - **1X2:** 1 **1.75**  ·  X **3.70**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.28**  ·  X2 **2.00**
@@ -29,6 +29,9 @@ _Actualizadas: 04/12 08:56_
     - 0,5: más **1.44** · menos **2.62**
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **10.00** · menos **1.06**
+- **Córners más/menos:**
+    - 9: más **1.85** · menos **1.95**
+    - 9,5: más **2.10** · menos **1.67**
 - **1X2 descanso:** 1 **2.25**  ·  X **2.38**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
@@ -42,6 +45,7 @@ _Actualizadas: 04/12 08:56_
 - **Win Both Halves:** 1 **4.50**  ·  2 **17.00**
 - **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **4.75**  ·  Away/Yes **8.00**  ·  Home/No **3.25**  ·  Draw/No **13.00**  ·  Away/No **9.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.75**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.40**
 - **Away Player Shots On Target Total:** Alex Kral **23.00**  ·  Mads Madsen **19.00**  ·  Mohamed Elyounoussi **9.50**  ·  Andreas Cornelius **7.00**  ·  Magnus Mattsson **17.00**  ·  Thomas Delaney **41.00**  ·  Rodrigo Huescas **34.00**  ·  Marcos Lopez **34.00**  ·  William Clem **21.00**  ·  Dominik Sarapata **19.00**  ·  Viktor Dadason **6.00**  ·  Maher Carrizo **17.00**  ·  Junnosuke Suzuki **17.00**  ·  Birger Meling **34.00**  ·  Robert Silva **29.00**  ·  Gabriel Pereira dos Santos **13.00**
 - **Anytime Goal Scorer:** Joel Bichsel **15.00**  ·  Alex Kral **6.00**  ·  Ezgjan Alioski **6.00**  ·  Mads Madsen **4.50**  ·  Felix Beijmo **9.00**  ·  Mohamed Elyounoussi **2.30**  ·  Andreas Cornelius **2.40**  ·  Magnus Mattsson **3.40**  ·  Thomas Delaney **7.00**  ·  Rodrigo Huescas **7.50**  ·  Marcos Lopez **8.00**  ·  William Clem **6.00**  ·  Thapelo Maseko **4.50**  ·  Ahmed Kendouci **8.00**  ·  Dominik Sarapata **3.75**  ·  Damian Kelvin **15.00**  ·  Albian Ajeti **3.25**  ·  Beckham Castro **4.50**  ·  Joao Victor Carbone **15.00**  ·  Viktor Dadason **3.10**  ·  Maher Carrizo **3.40**  ·  Junnosuke Suzuki **8.00**  ·  Asger Sorensen **8.00**  ·  Claudio Cassano **5.50**  ·  Akos Markgraf **10.00**  ·  Dereck Moncada **4.50**  ·  Elias Pihlstrom **5.50**  ·  Geovanni Vianney **3.40**  ·  Daniel Dos Santos **4.00**  ·  Renato Steffen **5.50**  ·  Yanis Cimignani **5.50**  ·  Uran Bislimi **7.50**  ·  Anto Grgic **8.00**  ·  Antonios Papadopoulos **15.00**  ·  Lars Lukas Mai **17.00**  ·  Martim Marques **12.00**  ·  Mattia Zanotti **15.00**  ·  Khung-hyun Lee **8.00**  ·  Henrik Haraldsen **10.00**  ·  Marvin Nasnas **3.75**  ·  Gunner Olsen **3.10**  ·  Nicolo Puddu **5.50**  ·  Jason Parente **6.00**  ·  Bekhruzdjon Karimov **10.00**  ·  Gjan Ajdin **10.00**  ·  Christian Raffa **4.75**  ·  Birger Meling **8.00**  ·  Kevin Behrens **3.25**  ·  Hannes Delcroix **10.00**  ·  Hunor Nemeth **7.00**  ·  Kenay Myrie **7.00**  ·  Robert Silva **3.75**  ·  Gabriel Pereira dos Santos **9.00**
 

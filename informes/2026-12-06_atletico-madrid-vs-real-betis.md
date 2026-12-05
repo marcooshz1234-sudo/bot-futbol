@@ -1,18 +1,18 @@
 # Atletico Madrid – Real Betis
 **LaLiga** · Regular Season - 15 · 06/12/2026 21:00 (hora España) · Riyadh Air Metropolitano
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 04:16_
+_Actualizadas: 05/12 15:24_
 
 - **1X2:** 1 **1.57**  ·  X **4.33**  ·  2 **5.25**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.20**  ·  X2 **2.30**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
-    - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.53** · menos **2.50**
-    - 3,5: más **2.30** · menos **1.62**
+    - 1,5: más **1.14** · menos **5.50**
+    - 2,5: más **1.50** · menos **2.62**
+    - 3,5: más **2.20** · menos **1.67**
     - 4,5: más **4.00** · menos **1.25**
     - 5,5: más **7.00** · menos **1.10**
 - **Goles 1ª parte más/menos:**
@@ -123,7 +123,7 @@ _Actualizadas: 05/12 04:16_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Atletico Madrid:** A. Lookman (baja, Knee Injury); C. Romero (baja, Muscle Injury); A. Sorloth (baja, Calf Injury)
+**Atletico Madrid:** A. Lookman (baja, Knee Injury); A. Sorloth (baja, Calf Injury)
 **Real Betis:** G. Lo Celso (baja, Knee Injury); I. Losada (baja, Coach's Decision)
 
 ## Enfrentamientos directos recientes

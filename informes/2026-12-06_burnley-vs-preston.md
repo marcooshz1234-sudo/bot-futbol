@@ -1,10 +1,10 @@
 # Burnley – Preston
 **Championship** · Regular Season - 19 · 06/12/2026 13:00 (hora España) · Turf Moor
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 04:15_
+_Actualizadas: 05/12 15:23_
 
 - **1X2:** 1 **1.70**  ·  X **3.90**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.25**  ·  X2 **2.10**
@@ -12,7 +12,7 @@ _Actualizadas: 05/12 04:15_
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.20** · menos **4.50**
-    - 2,5: más **1.67** · menos **2.20**
+    - 2,5: más **1.62** · menos **2.30**
     - 3,5: más **2.62** · menos **1.50**
     - 4,5: más **4.50** · menos **1.20**
     - 5,5: más **9.00** · menos **1.07**

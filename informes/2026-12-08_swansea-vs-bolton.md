@@ -1,7 +1,7 @@
 # Swansea – Bolton
 **Championship** · Regular Season - 20 · 08/12/2026 20:45 (hora España) · Swansea.com Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,52 +9,52 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Swansea (total) | Swansea en casa | Bolton (total) | Bolton fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 10 | 19 | 10 |
-| Forma (últimos 5) | VDEDD | VEVDV | VDEDV | VDVEV |
-| Balance | 9V 3E 7D | 5V 3E 2D | 6V 3E 10D | 4V 2E 4D |
-| Goles a favor / partido | 1,47 | 1,60 | 1,37 | 1,50 |
-| Goles en contra / partido | 1,21 | 0,60 | 1,89 | 1,70 |
-| Goles a favor 1ª parte | 0,74 | 1,00 | 0,74 | 0,70 |
-| Goles a favor 2ª parte | 0,74 | 0,60 | 0,63 | 0,80 |
-| Goles en contra 1ª parte | 0,84 | 0,50 | 0,74 | 0,50 |
-| Goles en contra 2ª parte | 0,37 | 0,10 | 1,16 | 1,20 |
-| Más de 1,5 goles | 74% | 60% | 68% | 60% |
-| Más de 2,5 goles | 68% | 50% | 63% | 60% |
-| Más de 3,5 goles | 32% | 30% | 53% | 60% |
-| Ambos marcan | 47% | 30% | 63% | 50% |
-| Portería a cero | 37% | 50% | 21% | 30% |
-| Se queda sin marcar | 26% | 40% | 26% | 40% |
-| xG a favor | 1,57 | 1,87 | 1,48 | 1,41 |
-| xG en contra | 1,60 | 1,35 | 1,82 | 1,73 |
-| Tiros / partido | 12,5 | 14,2 | 14,4 | 13,0 |
+| Partidos analizados | 20 | 10 | 19 | 10 |
+| Forma (últimos 5) | VVDED | VEVDV | VDEDV | VDVEV |
+| Balance | 10V 3E 7D | 5V 3E 2D | 6V 3E 10D | 4V 2E 4D |
+| Goles a favor / partido | 1,60 | 1,60 | 1,37 | 1,50 |
+| Goles en contra / partido | 1,25 | 0,60 | 1,89 | 1,70 |
+| Goles a favor 1ª parte | 0,80 | 1,00 | 0,74 | 0,70 |
+| Goles a favor 2ª parte | 0,80 | 0,60 | 0,63 | 0,80 |
+| Goles en contra 1ª parte | 0,85 | 0,50 | 0,74 | 0,50 |
+| Goles en contra 2ª parte | 0,40 | 0,10 | 1,16 | 1,20 |
+| Más de 1,5 goles | 75% | 60% | 68% | 60% |
+| Más de 2,5 goles | 70% | 50% | 63% | 60% |
+| Más de 3,5 goles | 35% | 30% | 53% | 60% |
+| Ambos marcan | 50% | 30% | 63% | 50% |
+| Portería a cero | 35% | 50% | 21% | 30% |
+| Se queda sin marcar | 25% | 40% | 26% | 40% |
+| xG a favor | 1,60 | 1,87 | 1,48 | 1,41 |
+| xG en contra | 1,57 | 1,35 | 1,82 | 1,73 |
+| Tiros / partido | 12,8 | 14,2 | 14,4 | 13,0 |
 | Tiros a puerta / partido | 4,5 | 5,0 | 4,6 | 4,2 |
-| Tiros recibidos | 12,2 | 11,7 | 12,9 | 12,9 |
-| Tiros a puerta recibidos | 3,8 | 3,4 | 5,1 | 4,2 |
-| Posesión media % | 57 | 60 | 52 | 50 |
-| Córners a favor | 4,4 | 4,7 | 5,2 | 4,3 |
+| Tiros recibidos | 11,9 | 11,7 | 12,9 | 12,9 |
+| Tiros a puerta recibidos | 3,9 | 3,4 | 5,1 | 4,2 |
+| Posesión media % | 58 | 60 | 52 | 50 |
+| Córners a favor | 4,5 | 4,7 | 5,2 | 4,3 |
 | Córners en contra | 4,8 | 3,7 | 5,2 | 5,2 |
-| Córners a favor 1ª parte | 1,9 | 2,3 | 2,0 | 1,9 |
-| Córners a favor 2ª parte | 2,4 | 2,4 | 3,2 | 2,4 |
-| Córners totales del partido | 9,2 | 8,4 | 10,4 | 9,5 |
-| Córners totales 1ª parte | 3,8 | 3,8 | 4,3 | 4,1 |
-| Córners totales 2ª parte | 5,4 | 4,6 | 6,1 | 5,4 |
-| Más de 8,5 córners | 63% | 50% | 63% | 60% |
-| Más de 9,5 córners | 42% | 20% | 63% | 60% |
-| Más de 10,5 córners | 32% | 10% | 53% | 40% |
-| Faltas cometidas | 10,3 | 10,1 | 10,2 | 11,3 |
-| Faltas recibidas | 11,6 | 11,7 | 11,2 | 10,6 |
+| Córners a favor 1ª parte | 2,0 | 2,3 | 2,0 | 1,9 |
+| Córners a favor 2ª parte | 2,5 | 2,4 | 3,2 | 2,4 |
+| Córners totales del partido | 9,3 | 8,4 | 10,4 | 9,5 |
+| Córners totales 1ª parte | 4,0 | 3,8 | 4,3 | 4,1 |
+| Córners totales 2ª parte | 5,3 | 4,6 | 6,1 | 5,4 |
+| Más de 8,5 córners | 65% | 50% | 63% | 60% |
+| Más de 9,5 córners | 45% | 20% | 63% | 60% |
+| Más de 10,5 córners | 35% | 10% | 53% | 40% |
+| Faltas cometidas | 10,2 | 10,1 | 10,2 | 11,3 |
+| Faltas recibidas | 11,5 | 11,7 | 11,2 | 10,6 |
 | Amarillas propias | 1,7 | 1,7 | 1,6 | 1,7 |
-| Amarillas del rival | 1,7 | 1,5 | 1,4 | 0,9 |
+| Amarillas del rival | 1,8 | 1,5 | 1,4 | 0,9 |
 | Rojas / partido | 0,05 | 0,00 | 0,11 | 0,20 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Swansea | Recibe Swansea | Tarjetas Swansea | Goles Bolton | Recibe Bolton | Tarjetas Bolton |
 |---|---|---|---|---|---|---|
-| 1-15' | 5 | 7 | 2 | 4 | 7 | 0 |
-| 16-30' | 4 | 2 | 4 | 6 | 2 | 2 |
-| 31-45' | 5 | 7 | 3 | 4 | 5 | 9 |
-| 46-60' | 7 | 2 | 7 | 3 | 4 | 4 |
-| 61-75' | 4 | 0 | 8 | 4 | 7 | 7 |
+| 1-15' | 6 | 7 | 2 | 4 | 7 | 0 |
+| 16-30' | 4 | 3 | 4 | 6 | 2 | 2 |
+| 31-45' | 6 | 7 | 3 | 4 | 5 | 9 |
+| 46-60' | 8 | 2 | 7 | 3 | 4 | 4 |
+| 61-75' | 5 | 1 | 9 | 4 | 7 | 7 |
 | 76-90' | 3 | 5 | 11 | 5 | 11 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -72,36 +72,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Swansea
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Championship | Bristol City 2-4 Swansea | fuera | 7-4 | 17 (6) - 7 (4) | 1-4 |
 | 2026-11-29 | Championship | Swansea 3-0 Cardiff | casa | 11-6 | 27 (7) - 16 (2) | 2-1 |
 | 2026-11-24 | Championship | Middlesbrough 2-1 Swansea | fuera | 2-3 | 7 (3) - 18 (7) | 2-2 |
 | 2026-11-21 | Championship | Swansea 2-2 West Brom | casa | 1-8 | 12 (6) - 20 (8) | 5-3 |
 | 2026-11-07 | Championship | Birmingham 2-1 Swansea | fuera | 5-8 | 8 (3) - 21 (8) | 2-2 |
 | 2026-11-03 | Championship | Portsmouth 3-1 Swansea | fuera | 5-5 | 9 (3) - 13 (5) | 0-2 |
-| 2026-10-31 | Championship | Swansea 4-0 Blackburn | casa | 1-2 | 20 (9) - 7 (2) | 0-1 |
 
 ## Jugadores de Swansea
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| L. Vigouroux | G | 19 | 1716 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 8 | 0,4 | 1 | 0 |
-| J. Tymon | D | 18 | 1608 | 0 | 3 | 0 | 0,0 | 0 | 0,0 | 9 | 13 | 0,7 | 2 | 0 |
-| F. Lissah | D | 18 | 1443 | 1 | 2 | 5 | 0,3 | 2 | 0,1 | 25 | 26 | 1,4 | 6 | 0 |
-| B. Cabango | D | 17 | 1436 | 1 | 0 | 9 | 0,5 | 4 | 0,2 | 9 | 10 | 0,6 | 2 | 0 |
-| S. Welsh | D | 17 | 1297 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 4 | 16 | 0,9 | 1 | 0 |
+| L. Vigouroux | G | 20 | 1806 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 8 | 0,4 | 1 | 0 |
+| J. Tymon | D | 19 | 1698 | 0 | 4 | 1 | 0,1 | 0 | 0,0 | 11 | 14 | 0,7 | 2 | 0 |
+| F. Lissah | D | 19 | 1533 | 1 | 2 | 5 | 0,3 | 2 | 0,1 | 27 | 26 | 1,4 | 6 | 0 |
+| B. Cabango | D | 18 | 1526 | 1 | 0 | 9 | 0,5 | 4 | 0,2 | 11 | 10 | 0,6 | 2 | 0 |
+| S. Welsh | D | 18 | 1387 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 4 | 17 | 0,9 | 1 | 0 |
+| M. Stamenić | M | 16 | 1161 | 0 | 0 | 9 | 0,6 | 2 | 0,1 | 17 | 14 | 0,9 | 3 | 1 |
+| M. Widell | M | 20 | 1150 | 1 | 2 | 22 | 1,1 | 8 | 0,4 | 15 | 32 | 1,6 | 2 | 0 |
 | J. Fulton | M | 18 | 1122 | 0 | 1 | 3 | 0,2 | 2 | 0,1 | 17 | 9 | 0,5 | 5 | 0 |
-| M. Stamenić | M | 15 | 1071 | 0 | 0 | 7 | 0,5 | 2 | 0,1 | 16 | 13 | 0,9 | 2 | 1 |
-| M. Widell | M | 19 | 1059 | 0 | 2 | 19 | 1,0 | 7 | 0,4 | 15 | 26 | 1,4 | 2 | 0 |
 | A. Idah | F | 17 | 960 | 4 | 1 | 25 | 1,5 | 12 | 0,7 | 9 | 8 | 0,5 | 1 | 0 |
 | M. Yeo | F | 14 | 943 | 4 | 0 | 16 | 1,1 | 10 | 0,7 | 10 | 8 | 0,6 | 1 | 0 |
-| E. Just | F | 18 | 918 | 1 | 1 | 13 | 0,7 | 5 | 0,3 | 16 | 13 | 0,7 | 2 | 0 |
-| S. Eustáquio | M | 12 | 770 | 2 | 1 | 7 | 0,6 | 4 | 0,3 | 8 | 6 | 0,5 | 2 | 0 |
-| Eom Ji-Sung | F | 15 | 715 | 2 | 4 | 16 | 1,1 | 7 | 0,5 | 1 | 16 | 1,1 | 0 | 0 |
+| E. Just | F | 19 | 929 | 1 | 1 | 13 | 0,7 | 5 | 0,3 | 16 | 13 | 0,7 | 2 | 0 |
+| S. Eustáquio | M | 13 | 849 | 2 | 2 | 7 | 0,5 | 4 | 0,3 | 8 | 6 | 0,5 | 2 | 0 |
+| Eom Ji-Sung | F | 16 | 806 | 4 | 4 | 20 | 1,2 | 9 | 0,6 | 1 | 16 | 1,0 | 0 | 0 |
 | Joseph Opoku | F | 11 | 700 | 2 | 1 | 10 | 0,9 | 6 | 0,5 | 27 | 5 | 0,5 | 1 | 0 |
+| Z. Vipotnik | F | 20 | 667 | 5 | 1 | 22 | 1,1 | 13 | 0,7 | 3 | 10 | 0,5 | 1 | 0 |
 | J. Key | D | 13 | 601 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 6 | 8 | 0,6 | 0 | 0 |
-| Z. Vipotnik | F | 19 | 599 | 4 | 1 | 19 | 1,0 | 11 | 0,6 | 3 | 9 | 0,5 | 1 | 0 |
-| Joseph Okopu | F | 7 | 455 | 3 | 1 | 14 | 2,0 | 4 | 0,6 | 4 | 1 | 0,1 | 1 | 0 |
+| Joseph Okopu | F | 8 | 523 | 3 | 3 | 15 | 1,9 | 5 | 0,6 | 4 | 1 | 0,1 | 1 | 0 |
 | Gonçalo Franco | M | 9 | 447 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 6 | 4 | 0,4 | 0 | 0 |
 | J. Seelt | D | 7 | 331 | 0 | 0 | 4 | 0,6 | 1 | 0,1 | 0 | 4 | 0,6 | 0 | 0 |
-| R. Stewart | F | 7 | 263 | 1 | 1 | 10 | 1,4 | 3 | 0,4 | 5 | 7 | 1,0 | 1 | 0 |
+| R. Stewart | F | 8 | 285 | 1 | 1 | 11 | 1,4 | 3 | 0,4 | 5 | 7 | 0,9 | 1 | 0 |
 
 ## Últimos partidos de Bolton
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

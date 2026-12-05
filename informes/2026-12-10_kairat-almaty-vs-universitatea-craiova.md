@@ -1,13 +1,13 @@
 # Kairat Almaty – Universitatea Craiova
 **Conference League** · League Stage - 5 · 10/12/2026 16:30 (hora España) · Almaty Central Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 08:56_
+_Actualizadas: 05/12 15:25_
 
-- **1X2:** 1 **2.75**  ·  X **3.30**  ·  2 **2.50**
-- **Doble oportunidad:** 1X **1.50**  ·  12 **1.33**  ·  X2 **1.40**
+- **1X2:** 1 **2.88**  ·  X **3.30**  ·  2 **2.45**
+- **Doble oportunidad:** 1X **1.53**  ·  12 **1.33**  ·  X2 **1.40**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
     - 0,5: más **1.07** · menos **9.00**
@@ -27,7 +27,10 @@ _Actualizadas: 04/12 08:56_
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.00** · menos **1.12**
-- **1X2 descanso:** 1 **3.40**  ·  X **2.10**  ·  2 **3.20**
+- **Córners más/menos:**
+    - 8,5: más **1.73** · menos **2.00**
+    - 9: más **2.00** · menos **1.80**
+- **1X2 descanso:** 1 **3.50**  ·  X **2.10**  ·  2 **3.10**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.25** · menos **1.57**
@@ -37,9 +40,10 @@ _Actualizadas: 04/12 08:56_
 - **To Win Either Half:** 1 **1.91**  ·  2 **1.80**
 - **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **4.00**
 - **Win Both Halves:** 1 **11.00**  ·  2 **9.00**
-- **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.50**  ·  Home/No **4.50**  ·  Draw/No **9.00**  ·  Away/No **4.00**
+- **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.00**  ·  Home/No **4.50**  ·  Draw/No **9.00**  ·  Away/No **4.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.20**
-- **Away Player Shots On Target Total:** Edmilson de Paula **15.00**  ·  Aleksandr Martynovich **21.00**  ·  Olzhas Baybek **23.00**  ·  Damir Kasabulat **34.00**  ·  Luis Mata **67.00**  ·  Adilet Sadybekov **29.00**  ·  Alexander Mrynskiy **34.00**  ·  Jorge Jorginho **19.00**  ·  Adrian Rus **21.00**  ·  Baptiste Roux **23.00**  ·  Erkin Tapalov **67.00**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.88**  ·  Menos de 4 **1.92**
+- **Away Player Shots On Target Total:** Edmilson de Paula **17.00**  ·  Aleksandr Martynovich **21.00**  ·  Olzhas Baybek **23.00**  ·  Damir Kasabulat **34.00**  ·  Luis Mata **67.00**  ·  Adilet Sadybekov **29.00**  ·  Alexander Mrynskiy **34.00**  ·  Jorge Jorginho **19.00**  ·  Adrian Rus **21.00**  ·  Baptiste Roux **23.00**  ·  Erkin Tapalov **67.00**
 - **Anytime Goal Scorer:** Edmilson de Paula **3.25**  ·  Aleksandr Martynovich **17.00**  ·  Oiva Jukkola **5.00**  ·  David Matei **8.50**  ·  Tudor Baluta **9.50**  ·  Oleksandr Romanchuk **12.00**  ·  Nicusor Bancu **12.00**  ·  Jaakko Oksanen **7.50**  ·  Ronaldo Webster **13.00**  ·  Steven Nsimba **3.10**  ·  Monday Etim **3.60**  ·  Ramazan Bagdat **3.25**  ·  Olzhas Baybek **6.00**  ·  Ismail Bekbolat **3.75**  ·  Damir Kasabulat **13.00**  ·  Lev Kurgin **10.00**  ·  Luis Mata **10.00**  ·  Adilet Sadybekov **10.00**  ·  Aleksandr Shirobokov **9.50**  ·  Alexandru Cicaldau **6.00**  ·  Alexander Mrynskiy **7.00**  ·  Azamat Tuyakbayev **4.33**  ·  Heriberto Tavares **4.75**  ·  Jorge Jorginho **4.00**  ·  Adrian Rus **13.00**  ·  Assad Al Hamlawi **3.10**  ·  Alexandru Cretu **10.00**  ·  Mansur Birkurmanov **3.50**  ·  Mukhamedali Abish **4.75**  ·  Gustavo Mendonca **8.50**  ·  Baptiste Roux **12.00**  ·  Marc Gual **3.75**  ·  Adlan Nurgaliev **10.00**  ·  Karim Makhametzhan **7.50**  ·  Joao Lameira **8.50**  ·  Samuel Teles **8.50**  ·  Carlos Mora **5.50**  ·  Stefan Baiaram **3.10**  ·  Vladimir Screciu **9.50**  ·  Luca Basceanu **4.75**  ·  Lucas Africo **13.00**  ·  Nikola Stevanovic **12.00**  ·  Erkin Tapalov **13.00**  ·  Simon Elisor **3.10**
 
 ## Estadísticas de equipo

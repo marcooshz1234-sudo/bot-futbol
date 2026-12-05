@@ -1,6 +1,6 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 715 · aciertos: 449 (63%) · beneficio a 1 € por pick: -65.00 €
+Picks ya jugados: 716 · aciertos: 449 (63%) · beneficio a 1 € por pick: -66.00 €
 
 ## Por tipo
 
@@ -11,7 +11,7 @@ Picks ya jugados: 715 · aciertos: 449 (63%) · beneficio a 1 € por pick: -65.
 | resultado | 93 | 145 | 64% | -2.74 € |
 | tarjetas | 20 | 35 | 57% | -3.58 € |
 | tiros | 7 | 14 | 50% | -2.07 € |
-| corners | 15 | 32 | 47% | -7.57 € |
+| corners | 15 | 33 | 45% | -8.57 € |
 | fueras de juego | 1 | 7 | 14% | -5.56 € |
 | tiros a puerta | 0 | 2 | 0% | -2.00 € |
 
@@ -50,13 +50,16 @@ Picks ya jugados: 715 · aciertos: 449 (63%) · beneficio a 1 € por pick: -65.
 | Total Goals/Both Teams To Score · o/yes 2.5 | 3 | 8 | 38% |
 | Away Corners Over/Under · Over 2.5 | 3 | 8 | 38% |
 | Total Shots · Over 26.5 | 1 | 3 | 33% |
-| Corners Over Under · Over 9.5 | 1 | 3 | 33% |
 | Player Fouls Committed · Koki Machida - 1 | 1 | 3 | 33% |
+| Corners Over Under · Over 9.5 | 1 | 4 | 25% |
 | Home Team Total Cards · Over 0.5 | 1 | 4 | 25% |
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 | Away Corners Over/Under · Over 4.5 | 0 | 3 | 0% |
 
 ## Últimos días
+
+### 2026-12-05 · 0/1
+- ❌ Más de 9,5 córners en FC Porto B–Academica · 1.73 (2-3)
 
 ### 2026-12-04 · 3/5
 - ❌ FCSB hace más de 4,5 córners · 1.73 (0-2)
@@ -106,32 +109,4 @@ Picks ya jugados: 715 · aciertos: 449 (63%) · beneficio a 1 € por pick: -65.
 - ✅ Bayer Leverkusen hace más de 3,5 córners · 1.67 (1-2)
 - ❌ Daouda Weidmann: 2+ tiros · 1.30 (0-1)
 - ❌ Real Sociedad ve más de 1,5 tarjetas · 1.50 (2-4)
-
-### 2026-11-28 · 16/26
-- ✅ Gana el Blackburn · 1.80 (1-0)
-- ✅ Rafiki Said: 2+ tiros · 1.28 (0-0)
-- ✅ Más de 1,5 goles en la 2ª parte del FSV Mainz 05–Union Berlin · 1.73 (2-1)
-- ❌ Santiago Castaneda: 1+ tiros · 1.40 (8-1)
-- ❌ Más de 1,5 goles en la 2ª parte del Hamburger SV–Bayern München · 1.53 (0-0)
-- ❌ West Ham ve más de 1,5 tarjetas · 1.80 (1-0)
-- ❌ Portsmouth ve más de 1,5 tarjetas · 1.53 (1-0)
-- ✅ Brentford o empate · 1.70 (0-4)
-- ✅ Largie Ramazani: 2+ tiros · 1.40 (0-1)
-- ✅ Nico Williams: 2+ tiros · 1.28 (3-4)
-- ✅ Lens hace más tiros · 1.40 (2-5)
-- ❌ Ospitaletto marca · 1.53 (0-0)
-- ❌ Más de 1,5 goles en la 2ª parte del Ipswich–Aston Villa · 1.73 (2-2)
-- ❌ Gana el Aston Villa · 2.00 (2-2)
-- ✅ Más de 4,5 córners en la 1ª parte en VfB Stuttgart–Eintracht Frankfurt · 1.75 (2-2)
-- ✅ Eintracht Frankfurt hace más de 3,5 córners · 1.73 (2-2)
-- ❌ Eintracht Frankfurt ve más de 1,5 tarjetas · 1.53 (2-2)
-- ✅ Aston Villa hace más de 0,5 fueras de juego · 1.44 (2-2)
-- ✅ Csikszereda hace más de 1,5 córners · 1.53 (2-0)
-- ✅ Más de 1,5 goles en la 2ª parte del Le Havre–Strasbourg · 1.80 (1-3)
-- ❌ Achraf Hakimi: 2+ tiros · 1.57 (2-0)
-- ✅ Le Mans marca · 1.50 (2-1)
-- ✅ Cambuur gana alguna de las dos partes · 1.57 (2-2)
-- ✅ Cambuur o empate · 1.50 (2-2)
-- ❌ Gana el Cambuur · 2.15 (2-2)
-- ✅ Gana el Valladolid · 1.73 (3-1)
 
