@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-05",
- "generado": "2026-12-05T17:47+01:00",
+ "generado": "2026-12-05T18:19+01:00",
  "rango": [
   "2026-12-05",
   "2026-12-08"
@@ -110,83 +110,6 @@
   }
  ],
  "equipos": [
-  {
-   "equipo": "Villarreal",
-   "liga": "LaLiga",
-   "partido": "Villarreal–Real Sociedad",
-   "hora": "2026-12-05T18:30",
-   "logo": "https://media.api-sports.io/football/teams/533.png",
-   "patas": [
-    {
-     "sel": "1570482|Player Fouls Committed|Tajon Buchanan - 1",
-     "texto": "Tajon Buchanan: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,05 por 90' (1-1-2-3)",
-     "nota": 1.0015999999999998,
-     "equipo": "Villarreal",
-     "lado": "L",
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30"
-    },
-    {
-     "sel": "1570482|Player Fouls Committed|Santiago Comesana - 2",
-     "texto": "Santiago Comesana: comete 2+ faltas",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,87 por 90' (0-3-4-3-2-3)",
-     "nota": 0.9240000000000002,
-     "equipo": "Villarreal",
-     "lado": "L",
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30"
-    },
-    {
-     "sel": "1570482|Player Fouls Committed|Renato Veiga - 1",
-     "texto": "Renato Veiga: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,50 por 90' (2-1-2-0-2-2)",
-     "nota": 0.864,
-     "equipo": "Villarreal",
-     "lado": "L",
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30"
-    }
-   ],
-   "cuota": 3.36
-  },
-  {
-   "equipo": "Real Sociedad",
-   "liga": "LaLiga",
-   "partido": "Villarreal–Real Sociedad",
-   "hora": "2026-12-05T18:30",
-   "logo": "https://media.api-sports.io/football/teams/548.png",
-   "patas": [
-    {
-     "sel": "1570482|Away Player Shots Total|Over 11.5",
-     "texto": "Real Sociedad: más de 11,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (17-14-11-17-31-19-20-8)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30"
-    },
-    {
-     "sel": "1570482|Double Chance|Draw/Away",
-     "texto": "Real Sociedad o empate",
-     "cuota": 1.8,
-     "p": 0.684,
-     "dato": "Real Sociedad: DDDVV en sus últimos 5",
-     "nota": 0.7389820301667968,
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30"
-    }
-   ],
-   "cuota": 3.24
-  },
   {
    "equipo": "Barcelona",
    "liga": "LaLiga",
@@ -594,52 +517,6 @@
     }
    ],
    "cuota": 3.18
-  },
-  {
-   "equipo": "Nottingham Forest",
-   "liga": "Premier League",
-   "partido": "Nottingham Forest–Brighton",
-   "hora": "2026-12-05T18:30",
-   "logo": "https://media.api-sports.io/football/teams/65.png",
-   "patas": [
-    {
-     "sel": "1557505|Player Fouls Committed|Nikola Milenkovic - 1",
-     "texto": "Nikola Milenkovic: comete 1+ falta",
-     "cuota": 1.73,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,50 por 90' (3-1-1-1)",
-     "nota": 1.0952,
-     "equipo": "Nottingham Forest",
-     "lado": "L",
-     "partido": "Nottingham Forest–Brighton",
-     "hora": "2026-12-05T18:30"
-    },
-    {
-     "sel": "1557505|Player Fouls Committed|Ola Aina - 1",
-     "texto": "Ola Aina: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,37 por 90' (1-1-2-1-1)",
-     "nota": 1.0568000000000002,
-     "equipo": "Nottingham Forest",
-     "lado": "L",
-     "partido": "Nottingham Forest–Brighton",
-     "hora": "2026-12-05T18:30"
-    },
-    {
-     "sel": "1557505|Player Fouls Committed|Dan Ndoye - 1",
-     "texto": "Dan Ndoye: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,86 por 90' (2-1-3-1-2-0)",
-     "nota": 0.9140000000000001,
-     "equipo": "Nottingham Forest",
-     "lado": "L",
-     "partido": "Nottingham Forest–Brighton",
-     "hora": "2026-12-05T18:30"
-    }
-   ],
-   "cuota": 4.26
   },
   {
    "equipo": "Brentford",
@@ -1531,185 +1408,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1557505|Player Fouls Committed|Nikola Milenkovic - 1",
-     "texto": "Nikola Milenkovic: comete 1+ falta",
-     "cuota": 1.73,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,50 por 90' (3-1-1-1)",
-     "nota": 1.0952,
-     "equipo": "Nottingham Forest",
-     "lado": "L",
-     "partido": "Nottingham Forest–Brighton",
-     "hora": "2026-12-05T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/65.png",
-     "logo_v": "https://media.api-sports.io/football/teams/51.png"
-    },
-    {
-     "sel": "1570482|Away Player Shots Total|Over 11.5",
-     "texto": "Real Sociedad: más de 11,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (17-14-11-17-31-19-20-8)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/548.png"
-    },
-    {
-     "sel": "1575243|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners",
-     "cuota": 1.73,
-     "p": 0.681,
-     "dato": "11,2 córners de media en los partidos de los dos",
-     "nota": 0.7236811578755967,
-     "partido": "Eintracht Frankfurt–Werder Bremen",
-     "hora": "2026-12-05T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/169.png",
-     "logo_v": "https://media.api-sports.io/football/teams/162.png"
-    },
-    {
-     "sel": "1552843|Home Player Shots|Dario Essugo - 1",
-     "texto": "Dario Essugo: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,67 por 90' (2-2-1-1-1)",
-     "nota": 0.976,
-     "equipo": "Strasbourg",
-     "lado": "L",
-     "partido": "Strasbourg–Lorient",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/95.png",
-     "logo_v": "https://media.api-sports.io/football/teams/97.png"
-    },
-    {
-     "sel": "1550225|Player Fouls Committed|Kevin De Bruyne - 1",
-     "texto": "Kevin De Bruyne: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
-     "nota": 0.9060000000000001,
-     "equipo": "Napoli",
-     "lado": "L",
-     "partido": "Napoli–Lecce",
-     "hora": "2026-12-05T20:45",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/867.png"
-    },
-    {
-     "sel": "1552837|Away Player Shots|Amir Richardson - 1",
-     "texto": "Amir Richardson: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,37 por 90' (1-1-2-2-2-0)",
-     "nota": 0.864,
-     "equipo": "Le Havre",
-     "lado": "V",
-     "partido": "Lens–Le Havre",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/116.png",
-     "logo_v": "https://media.api-sports.io/football/teams/111.png"
-    },
-    {
-     "sel": "1552841|Home Team Total Cards|Over 1.5",
-     "texto": "Paris FC ve 2 o más tarjetas",
-     "cuota": 1.53,
-     "p": 0.59,
-     "dato": "1,9 tarjetas de media para Paris FC en este cruce",
-     "nota": 0.59,
-     "partido": "Paris FC–Le Mans",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/114.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1298.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1570476|Away Corners Over/Under|Over 1.5",
-     "texto": "Celta Vigo: más de 1,5 córners",
-     "cuota": 1.53,
-     "p": 0.931,
-     "dato": "Celta Vigo saca 5,0 córners y el rival concede 3,7",
-     "nota": 1.1371241955056737,
-     "partido": "Barcelona–Celta Vigo",
-     "hora": "2026-12-05T21:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/538.png"
-    },
-    {
-     "sel": "1557499|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Brentford–Manchester City)",
-     "cuota": 1.44,
-     "p": 0.609,
-     "dato": "marcan los dos en el 43% y el 62% de sus partidos",
-     "nota": 0.609,
-     "partido": "Brentford–Manchester City",
-     "hora": "2026-12-05T21:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/55.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png",
-     "solo_todo": true
-    }
-   ],
-   "cuota": 56.01,
-   "prob": 0.079
-  },
-  {
-   "patas": [
-    {
-     "sel": "1570482|Player Fouls Committed|Tajon Buchanan - 1",
-     "texto": "Tajon Buchanan: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,05 por 90' (1-1-2-3)",
-     "nota": 1.0015999999999998,
-     "equipo": "Villarreal",
-     "lado": "L",
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/548.png"
-    },
-    {
-     "sel": "1557505|Player Fouls Committed|Ola Aina - 1",
-     "texto": "Ola Aina: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,37 por 90' (1-1-2-1-1)",
-     "nota": 1.0568000000000002,
-     "equipo": "Nottingham Forest",
-     "lado": "L",
-     "partido": "Nottingham Forest–Brighton",
-     "hora": "2026-12-05T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/65.png",
-     "logo_v": "https://media.api-sports.io/football/teams/51.png"
-    },
-    {
-     "sel": "1575243|Player Fouls Committed|Marco Friedl - 1",
-     "texto": "Marco Friedl: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,83 por 90' (2-1-2-3-2-1)",
-     "nota": 1.0015999999999998,
-     "equipo": "Werder Bremen",
-     "lado": "V",
-     "partido": "Eintracht Frankfurt–Werder Bremen",
-     "hora": "2026-12-05T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/169.png",
-     "logo_v": "https://media.api-sports.io/football/teams/162.png"
-    },
-    {
      "sel": "1552843|Home Player Shots|Dario Essugo - 1",
      "texto": "Dario Essugo: 1+ remate",
      "cuota": 1.4,
@@ -1797,58 +1495,69 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 36.91,
-   "prob": 0.186,
-   "clave": "dia-2026-12-05-a",
-   "titulo": "📅 La del sábado · A",
-   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
-   "liga": "Varias"
+   "cuota": 11.34,
+   "prob": 0.272
   },
   {
    "patas": [
     {
-     "sel": "1570482|Home Team Total Cards|Over 1.5",
-     "texto": "Villarreal ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.63,
-     "dato": "2,2 tarjetas de media para Villarreal en este cruce",
-     "nota": 0.63,
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/548.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1557505|Player Fouls Committed|Dan Ndoye - 1",
-     "texto": "Dan Ndoye: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,86 por 90' (2-1-3-1-2-0)",
-     "nota": 0.9140000000000001,
-     "equipo": "Nottingham Forest",
-     "lado": "L",
-     "partido": "Nottingham Forest–Brighton",
-     "hora": "2026-12-05T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/65.png",
-     "logo_v": "https://media.api-sports.io/football/teams/51.png"
-    },
-    {
-     "sel": "1575243|Player Fouls Committed|Keita Kosugi - 1",
-     "texto": "Keita Kosugi: comete 1+ falta",
+     "sel": "1552843|Home Player Shots|Dario Essugo - 1",
+     "texto": "Dario Essugo: 1+ remate",
      "cuota": 1.4,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 1,60 por 90' (0-2-2-3-1)",
-     "nota": 0.7792857142857144,
-     "equipo": "Eintracht Frankfurt",
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,67 por 90' (2-2-1-1-1)",
+     "nota": 0.976,
+     "equipo": "Strasbourg",
      "lado": "L",
-     "partido": "Eintracht Frankfurt–Werder Bremen",
-     "hora": "2026-12-05T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/169.png",
-     "logo_v": "https://media.api-sports.io/football/teams/162.png"
+     "partido": "Strasbourg–Lorient",
+     "hora": "2026-12-05T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/95.png",
+     "logo_v": "https://media.api-sports.io/football/teams/97.png"
+    },
+    {
+     "sel": "1550225|Player Fouls Committed|Kevin De Bruyne - 1",
+     "texto": "Kevin De Bruyne: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "Napoli",
+     "lado": "L",
+     "partido": "Napoli–Lecce",
+     "hora": "2026-12-05T20:45",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/492.png",
+     "logo_v": "https://media.api-sports.io/football/teams/867.png"
+    },
+    {
+     "sel": "1552837|Away Player Shots|Amir Richardson - 1",
+     "texto": "Amir Richardson: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,37 por 90' (1-1-2-2-2-0)",
+     "nota": 0.864,
+     "equipo": "Le Havre",
+     "lado": "V",
+     "partido": "Lens–Le Havre",
+     "hora": "2026-12-05T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/116.png",
+     "logo_v": "https://media.api-sports.io/football/teams/111.png"
+    },
+    {
+     "sel": "1552841|Home Team Total Cards|Over 1.5",
+     "texto": "Paris FC ve 2 o más tarjetas",
+     "cuota": 1.53,
+     "p": 0.59,
+     "dato": "1,9 tarjetas de media para Paris FC en este cruce",
+     "nota": 0.59,
+     "partido": "Paris FC–Le Mans",
+     "hora": "2026-12-05T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/114.png",
+     "logo_v": "https://media.api-sports.io/football/teams/1298.png",
+     "solo_todo": true
     },
     {
      "sel": "1552843|Shots.1x2|Home",
@@ -1864,34 +1573,32 @@
      "logo_v": "https://media.api-sports.io/football/teams/97.png"
     },
     {
-     "sel": "1550225|Player Fouls Committed|Rafa Marin - 1",
-     "texto": "Rafa Marin: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (0-1-1-3-1-1)",
-     "nota": 0.864,
-     "equipo": "Napoli",
-     "lado": "L",
-     "partido": "Napoli–Lecce",
-     "hora": "2026-12-05T20:45",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/867.png"
+     "sel": "1570476|Away Corners Over/Under|Over 1.5",
+     "texto": "Celta Vigo: más de 1,5 córners",
+     "cuota": 1.53,
+     "p": 0.931,
+     "dato": "Celta Vigo saca 5,0 córners y el rival concede 3,7",
+     "nota": 1.1371241955056737,
+     "partido": "Barcelona–Celta Vigo",
+     "hora": "2026-12-05T21:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/529.png",
+     "logo_v": "https://media.api-sports.io/football/teams/538.png"
     },
     {
-     "sel": "1552843|Away Player Shots|Noah Cadiou - 1",
-     "texto": "Noah Cadiou: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,01 por 90' (1-1-1-2-0-1)",
-     "nota": 0.864,
-     "equipo": "Lorient",
-     "lado": "V",
-     "partido": "Strasbourg–Lorient",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/95.png",
-     "logo_v": "https://media.api-sports.io/football/teams/97.png"
+     "sel": "1557499|Player Fouls Committed|Jannik Schuster - 1",
+     "texto": "Jannik Schuster: comete 1+ falta",
+     "cuota": 1.57,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,66 por 90' (2-1-2-1-2)",
+     "nota": 1.0568000000000002,
+     "equipo": "Brentford",
+     "lado": "L",
+     "partido": "Brentford–Manchester City",
+     "hora": "2026-12-05T21:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/55.png",
+     "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
      "sel": "1570476|Player Fouls Committed|Alvaro Nunez - 1",
@@ -1922,28 +1629,13 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/55.png",
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    },
-    {
-     "sel": "1570476|Home Player Shots|Marc Bernal - 1",
-     "texto": "Marc Bernal: 1+ remate",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "Barcelona",
-     "lado": "L",
-     "partido": "Barcelona–Celta Vigo",
-     "hora": "2026-12-05T21:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/538.png"
     }
    ],
-   "cuota": 31.01,
-   "prob": 0.112,
-   "clave": "dia-2026-12-05-b",
-   "titulo": "📅 La del sábado · B",
-   "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
+   "cuota": 34.28,
+   "prob": 0.155,
+   "clave": "dia-2026-12-05-a",
+   "titulo": "📅 La del sábado · A",
+   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
    "liga": "Varias"
   },
   {
@@ -1952,48 +1644,6 @@
    "expl": "Una pata de cada partido del sábado 5 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1557505|Player Fouls Committed|Ola Aina - 1",
-     "texto": "Ola Aina: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,37 por 90' (1-1-2-1-1)",
-     "nota": 1.0568000000000002,
-     "equipo": "Nottingham Forest",
-     "lado": "L",
-     "partido": "Nottingham Forest–Brighton",
-     "hora": "2026-12-05T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/65.png",
-     "logo_v": "https://media.api-sports.io/football/teams/51.png"
-    },
-    {
-     "sel": "1570482|Double Chance|Draw/Away",
-     "texto": "Real Sociedad o empate",
-     "cuota": 1.8,
-     "p": 0.684,
-     "dato": "Real Sociedad: DDDVV en sus últimos 5",
-     "nota": 0.7389820301667968,
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/548.png"
-    },
-    {
-     "sel": "1575243|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Eintracht Frankfurt–Werder Bremen)",
-     "cuota": 1.4,
-     "p": 0.681,
-     "dato": "marcan los dos en el 67% y el 71% de sus partidos",
-     "nota": 0.681,
-     "partido": "Eintracht Frankfurt–Werder Bremen",
-     "hora": "2026-12-05T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/169.png",
-     "logo_v": "https://media.api-sports.io/football/teams/162.png",
-     "solo_todo": true
-    },
     {
      "sel": "1552843|Shots.1x2|Home",
      "texto": "Strasbourg remata más que el rival",
@@ -2051,14 +1701,14 @@
      "solo_todo": true
     },
     {
-     "sel": "1570476|Home Player Shots|Marc Bernal - 1",
-     "texto": "Marc Bernal: 1+ remate",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "Barcelona",
-     "lado": "L",
+     "sel": "1570476|Player Fouls Committed|Alvaro Nunez - 1",
+     "texto": "Alvaro Nunez: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,55 por 90' (1-1-1-1-1-4)",
+     "nota": 1.0015999999999998,
+     "equipo": "Celta Vigo",
+     "lado": "V",
      "partido": "Barcelona–Celta Vigo",
      "hora": "2026-12-05T21:00",
      "liga": "LaLiga",
@@ -2081,8 +1731,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 50.84,
-   "prob": 0.08
+   "cuota": 12.34,
+   "prob": 0.215
   },
   {
    "clave": "todo-2026-12-05-3",
@@ -2090,50 +1740,6 @@
    "expl": "Una pata de cada partido del sábado 5 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1575243|Player Fouls Committed|Marco Friedl - 1",
-     "texto": "Marco Friedl: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,83 por 90' (2-1-2-3-2-1)",
-     "nota": 1.0015999999999998,
-     "equipo": "Werder Bremen",
-     "lado": "V",
-     "partido": "Eintracht Frankfurt–Werder Bremen",
-     "hora": "2026-12-05T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/169.png",
-     "logo_v": "https://media.api-sports.io/football/teams/162.png"
-    },
-    {
-     "sel": "1557505|Player Fouls Committed|Dan Ndoye - 1",
-     "texto": "Dan Ndoye: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,86 por 90' (2-1-3-1-2-0)",
-     "nota": 0.9140000000000001,
-     "equipo": "Nottingham Forest",
-     "lado": "L",
-     "partido": "Nottingham Forest–Brighton",
-     "hora": "2026-12-05T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/65.png",
-     "logo_v": "https://media.api-sports.io/football/teams/51.png"
-    },
-    {
-     "sel": "1570482|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Villarreal–Real Sociedad)",
-     "cuota": 1.4,
-     "p": 0.673,
-     "dato": "marcan los dos en el 50% y el 80% de sus partidos",
-     "nota": 0.673,
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/548.png",
-     "solo_todo": true
-    },
     {
      "sel": "1552837|Away Player Shots|Amir Richardson - 1",
      "texto": "Amir Richardson: 1+ remate",
@@ -2192,14 +1798,14 @@
      "solo_todo": true
     },
     {
-     "sel": "1570476|Player Fouls Committed|Alvaro Nunez - 1",
-     "texto": "Alvaro Nunez: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,55 por 90' (1-1-1-1-1-4)",
-     "nota": 1.0015999999999998,
-     "equipo": "Celta Vigo",
-     "lado": "V",
+     "sel": "1570476|Player Fouls Committed|Raphinha - 1",
+     "texto": "Raphinha: comete 1+ falta",
+     "cuota": 1.62,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,28 por 90' (1-1-1-3-0-1)",
+     "nota": 0.9240000000000002,
+     "equipo": "Barcelona",
+     "lado": "L",
      "partido": "Barcelona–Celta Vigo",
      "hora": "2026-12-05T21:00",
      "liga": "LaLiga",
@@ -2207,12 +1813,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/538.png"
     },
     {
-     "sel": "1557499|Player Fouls Committed|Jannik Schuster - 1",
-     "texto": "Jannik Schuster: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,66 por 90' (2-1-2-1-2)",
-     "nota": 1.0568000000000002,
+     "sel": "1557499|Player Fouls Committed|Keane Lewis-Potter - 1",
+     "texto": "Keane Lewis-Potter: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,75 por 90' (1-4-2-1-1-0)",
+     "nota": 0.84,
      "equipo": "Brentford",
      "lado": "L",
      "partido": "Brentford–Manchester City",
@@ -2222,8 +1828,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 40.86,
-   "prob": 0.097
+   "cuota": 12.95,
+   "prob": 0.169
   },
   {
    "clave": "todo-2026-12-06",

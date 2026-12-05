@@ -5100,6 +5100,33 @@
     "resultado": "verde",
     "verde_de": "2026-12-05-pick-tip-1",
     "enviado": "2026-12-05T17:41",
-    "mensaje_id": 757
+    "mensaje_id": 757,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
+    "id": "2026-12-05-verde-auto-2026-12-05-loca-th-1300-escudos",
+    "fecha": "2026-12-05T18:15",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Pau Torres: 1+ tiros\n✅ Crystal Palace marca\n✅ Más de 1,5 goles en la 2ª parte del Aston Villa–Crystal Palace\n\n📈 Cuota @4,63 aprox.",
+    "foto": "publicaciones/media/2026-12-05-verde-auto-2026-12-05-loca-th-1300-escudos.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-05-loca-th-1300-escudos",
+    "solo_redes": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18449761483183104",
+      "threads_enlace": "18005591205041902"
+    }
   }
 ]
