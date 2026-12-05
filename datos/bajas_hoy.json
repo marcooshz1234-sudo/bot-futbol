@@ -18999,21 +18999,9 @@
    },
    {
     "equipo": 164,
-    "jugador": "P. Mwene",
-    "tipo": "Missing Fixture",
-    "motivo": "Ankle Injury"
-   },
-   {
-    "equipo": 164,
     "jugador": "K. Potulski",
     "tipo": "Missing Fixture",
     "motivo": "Hamstring Injury"
-   },
-   {
-    "equipo": 164,
-    "jugador": "K. Sano",
-    "tipo": "Missing Fixture",
-    "motivo": "Injury"
    },
    {
     "equipo": 164,
@@ -21736,9 +21724,130 @@
   "1575556": [],
   "1565324": [],
   "1576549": [],
-  "1576555": []
+  "1576555": [],
+  "1552839": [
+   {
+    "equipo": 81,
+    "jugador": "D. Cornelius",
+    "tipo": "Missing Fixture",
+    "motivo": "Hip Injury"
+   },
+   {
+    "equipo": 81,
+    "jugador": "Emerson",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 81,
+    "jugador": "G. Kondogbia",
+    "tipo": "Questionable",
+    "motivo": "Tendon Injury"
+   },
+   {
+    "equipo": 84,
+    "jugador": "L. Abergel",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 84,
+    "jugador": "M. Bombito",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 84,
+    "jugador": "S. Diop",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 84,
+    "jugador": "A. Mendy",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   }
+  ],
+  "1570054": [],
+  "1570475": [
+   {
+    "equipo": 530,
+    "jugador": "A. Lookman",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 530,
+    "jugador": "A. Sorloth",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 543,
+    "jugador": "G. Lo Celso",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 543,
+    "jugador": "I. Losada",
+    "tipo": "Missing Fixture",
+    "motivo": "Coach's Decision"
+   }
+  ],
+  "1550217": [
+   {
+    "equipo": 489,
+    "jugador": "D. Bartesaghi",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 489,
+    "jugador": "S. Chukwueze",
+    "tipo": "Missing Fixture",
+    "motivo": "Hip Injury"
+   },
+   {
+    "equipo": 489,
+    "jugador": "M. Gabbia",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 489,
+    "jugador": "R. Loftus-Cheek",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 489,
+    "jugador": "A. Saelemaekers",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 523,
+    "jugador": "S. Britschgi",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 523,
+    "jugador": "D. Drobnic",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 523,
+    "jugador": "L. Valenti",
+    "tipo": "Missing Fixture",
+    "motivo": "Coach's Decision"
+   }
+  ]
  },
- "ultima": "2026-12-05T14:30:39.563563+01:00",
+ "ultima": "2026-12-05T15:04:57.029470+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

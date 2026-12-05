@@ -23005,7 +23005,7 @@
     ],
     "cuotas": [
       1.67,
-      1.8
+      1.83
     ],
     "solo_redes": true,
     "origen": "threads_locas",
@@ -23026,12 +23026,12 @@
     "directo": true,
     "enlace_telegram": false,
     "revisado_bajas": "2026-12-05T00:09",
-    "cuotas_revisadas": "2026-12-05T14:30"
+    "cuotas_revisadas": "2026-12-05T15:04"
   },
   {
     "id": "2026-12-05-pick-seguro-6",
     "fecha": "2026-12-05T16:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n📈 De las que hemos estudiado bien\n\n🇫🇷 Lens – Le Havre · 20:45\n\n🍀 Le Havre: más de 9,5 remates @1,73\n🧠 Stake 4/10\n\n👨‍💻 Lo ha superado en 7 de sus últimos 8 partidos.\n\n📊 Historial: 30 de 47 en verde · -1 %\n\n🔞 Juega con cabeza",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n📈 De las que hemos estudiado bien\n\n🇫🇷 Lens – Le Havre · 20:45\n\n🍀 Le Havre: más de 9,5 remates @1,80\n🧠 Stake 4/10\n\n👨‍💻 Lo ha superado en 7 de sus últimos 8 partidos.\n\n📊 Historial: 30 de 47 en verde · -1 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -23039,8 +23039,9 @@
       "1552837|Away Player Shots Total|Over 9.5"
     ],
     "cuotas": [
-      1.73
-    ]
+      1.8
+    ],
+    "cuotas_revisadas": "2026-12-05T15:04"
   },
   {
     "id": "2026-12-05-loca-th-1700-empates",
