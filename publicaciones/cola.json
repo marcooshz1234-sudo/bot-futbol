@@ -4916,7 +4916,14 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "foto_tg": "publicaciones/media/2026-12-05-pick-tip-1.tg.jpg",
     "enviado": "2026-12-05T14:05",
-    "mensaje_id": 754
+    "mensaje_id": 754,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-05-pick-tip-2",
@@ -4936,6 +4943,13 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "foto_tg": "publicaciones/media/2026-12-05-pick-tip-2.tg.jpg",
     "enviado": "2026-12-05T14:36",
-    "mensaje_id": 755
+    "mensaje_id": 755,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
