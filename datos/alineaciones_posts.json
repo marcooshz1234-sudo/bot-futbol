@@ -1,6 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-25-loca-th-0500-x500|1635703|Total - Away|Over 1.5|D. Malen",
   "clave|2026-11-25-loca-th-0700-reto|1635682|Anytime Goal Scorer|Lennart Karl|M. Olise",
   "clave|2026-11-25-loca-th-0700-reto|1635703|Total - Away|Over 1.5|D. Malen",
   "clave|2026-11-25-loca-th-0800-tiros|1635673|Home Player Shots|Nicolo Barella - 2|P. Zieliński",
@@ -457,6 +456,7 @@
   "clave|2026-12-05-ganadores-ligue1|1552838|Match Winner|Home|S. Diaoune",
   "clave|2026-12-05-ganadores-premier|1557497|Match Winner|Home|L. Goretzka",
   "clave|2026-12-05-ganadores-premier|1557503|Match Winner|Home|K. Mainoo",
+  "clave|2026-12-05-ganadores-resto|1550220|Match Winner|Away|F. Esposito",
   "clave|2026-12-05-ganadores-resto|1550224|Match Winner|Away|Luis Milla",
   "clave|2026-12-05-ganadores-resto|1575240|Match Winner|Home|A. Nusa",
   "clave|2026-12-05-ganadores-resto|1575240|Match Winner|Home|B. Gruda",
@@ -4960,25 +4960,167 @@
    }
   },
   "1550220": {
-   "hora": "2026-12-05T17:24:59.876865+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-05T17:35:34.166992+01:00",
+   "xi": [
+    "L. Palmisani",
+    "A. Oyono",
+    "G. Cittadini",
+    "I. Monterisi",
+    "G. Bracaglia",
+    "P. Masini",
+    "G. Calò",
+    "F. Ghedjemis",
+    "R. Schmid",
+    "A. Zerbin",
+    "T. Bobček",
+    "I. Provedel",
+    "M. Akanji",
+    "J. Stones",
+    "Carlos Augusto",
+    "D. Spence",
+    "N. Barella",
+    "P. Sučić",
+    "P. Zieliński",
+    "F. Dimarco",
+    "M. Thuram",
+    "Lautaro Martínez"
+   ],
+   "banquillo": [
+    "Matteo Cichella",
+    "S. Desplanches",
+    "W. Amey",
+    "Omar Fayed",
+    "S. Fini",
+    "F. Grillitsch",
+    "L. Hasa",
+    "M. Pisseri",
+    "A. Raimondo",
+    "E. Tchato",
+    "A. Terzić",
+    "K. Akpoguma",
+    "G. Calvani",
+    "R. Di Gennaro",
+    "Y. Bisseck",
+    "A. Bonny",
+    "L. Bovio",
+    "A. Diouf",
+    "F. Esposito",
+    "C. Jones",
+    "Josep Martínez",
+    "H. Mkhitaryan",
+    "B. Pavard",
+    "A. Stanković",
+    "Luis Henrique"
+   ],
+   "equipos": {
+    "512": [
+     {
+      "n": "L. Palmisani",
+      "pos": "G"
+     },
+     {
+      "n": "A. Oyono",
+      "pos": "D"
+     },
+     {
+      "n": "G. Cittadini",
+      "pos": "D"
+     },
+     {
+      "n": "I. Monterisi",
+      "pos": "D"
+     },
+     {
+      "n": "G. Bracaglia",
+      "pos": "D"
+     },
+     {
+      "n": "P. Masini",
+      "pos": "M"
+     },
+     {
+      "n": "G. Calò",
+      "pos": "M"
+     },
+     {
+      "n": "F. Ghedjemis",
+      "pos": "M"
+     },
+     {
+      "n": "R. Schmid",
+      "pos": "M"
+     },
+     {
+      "n": "A. Zerbin",
+      "pos": "M"
+     },
+     {
+      "n": "T. Bobček",
+      "pos": "F"
+     }
+    ],
+    "505": [
+     {
+      "n": "I. Provedel",
+      "pos": "G"
+     },
+     {
+      "n": "M. Akanji",
+      "pos": "D"
+     },
+     {
+      "n": "J. Stones",
+      "pos": "D"
+     },
+     {
+      "n": "Carlos Augusto",
+      "pos": "D"
+     },
+     {
+      "n": "D. Spence",
+      "pos": "M"
+     },
+     {
+      "n": "N. Barella",
+      "pos": "M"
+     },
+     {
+      "n": "P. Sučić",
+      "pos": "M"
+     },
+     {
+      "n": "P. Zieliński",
+      "pos": "M"
+     },
+     {
+      "n": "F. Dimarco",
+      "pos": "M"
+     },
+     {
+      "n": "M. Thuram",
+      "pos": "F"
+     },
+     {
+      "n": "Lautaro Martínez",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1575243": {
-   "hora": "2026-12-05T17:24:59.876865+01:00",
+   "hora": "2026-12-05T17:35:34.166992+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1570482": {
-   "hora": "2026-12-05T17:24:59.876865+01:00",
+   "hora": "2026-12-05T17:35:34.166992+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1557505": {
-   "hora": "2026-12-05T17:24:59.876865+01:00",
+   "hora": "2026-12-05T17:35:34.166992+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
