@@ -21458,9 +21458,61 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
    }
+  ],
+  "1552842": [
+   {
+    "equipo": 94,
+    "jugador": "M. Camara",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 94,
+    "jugador": "B. Samba",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 94,
+    "jugador": "Q. Merlin",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 106,
+    "jugador": "M. Diambou",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 106,
+    "jugador": "R. Le Guen",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Leg"
+   }
+  ],
+  "1552245": [
+   {
+    "equipo": 198,
+    "jugador": "L. Reischl",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 198,
+    "jugador": "P. Mulder",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 196,
+    "jugador": "R. Meissen",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   }
   ]
  },
- "ultima": "2026-12-05T10:39:54.723504+01:00",
+ "ultima": "2026-12-05T11:15:25.642985+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
