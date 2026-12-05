@@ -137,11 +137,7 @@
   },
   {
    "clave": "prensa-1575242-4e36c444",
-   "t": "📰 SC Freiburg–1899 Hoffenheim: «Nora Scherer renueva con el SC Freiburg pese a su lesión» (Tu Futbolero) · tenemos 3 post(s) de este partido: pick-seguro-4, loca-th-0300-x100, loca-th-0400-hora"
-  },
-  {
-   "clave": "prensa-1570479-AleixGarcía",
-   "t": "📰 Racing Santander–Deportivo La Coruna: «Pablo García, baja para lo que queda de año» (Mundo Deportivo) · tenemos 1 post(s) de este partido: loca-th-0300-x100"
+   "t": "📰 SC Freiburg–1899 Hoffenheim: «Nora Scherer renueva con el SC Freiburg pese a su lesión» (Tu Futbolero) · tenemos 2 post(s) de este partido: pick-seguro-4, loca-th-0400-hora"
   },
   {
    "clave": "prensa-1557497-1c758ed4",
@@ -164,7 +160,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T02:57",
+ "revisado": "2026-12-05T03:08",
  "historial": [
   {
    "hora": "2026-12-05T00:07",
