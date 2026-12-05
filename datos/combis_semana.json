@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-05",
- "generado": "2026-12-05T04:42+01:00",
+ "generado": "2026-12-05T05:13+01:00",
  "rango": [
   "2026-12-05",
   "2026-12-08"
@@ -1208,38 +1208,6 @@
    "cuota": 4.54
   },
   {
-   "equipo": "Monza",
-   "liga": "Serie A",
-   "partido": "Monza–Como",
-   "hora": "2026-12-05T15:00",
-   "logo": "https://media.api-sports.io/football/teams/1579.png",
-   "patas": [
-    {
-     "sel": "1550224|Home Player Shots|Samuele Birindelli - 1",
-     "texto": "Samuele Birindelli: 1+ remate",
-     "cuota": 1.53,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (1-1-1-1-2-2)",
-     "nota": 1.0472,
-     "equipo": "Monza",
-     "lado": "L",
-     "partido": "Monza–Como",
-     "hora": "2026-12-05T15:00"
-    },
-    {
-     "sel": "1550224|Total - Home|Over 0.5",
-     "texto": "Monza marca",
-     "cuota": 1.53,
-     "p": 0.847,
-     "dato": "marca 2,1 por partido y el rival encaja 1,4",
-     "nota": 0.9881076502688367,
-     "partido": "Monza–Como",
-     "hora": "2026-12-05T15:00"
-    }
-   ],
-   "cuota": 2.34
-  },
-  {
    "equipo": "Frosinone",
    "liga": "Serie A",
    "partido": "Frosinone–Inter",
@@ -2066,14 +2034,12 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550224|Home Player Shots|Samuele Birindelli - 1",
-     "texto": "Samuele Birindelli: 1+ remate",
+     "sel": "1550224|Total - Home|Over 0.5",
+     "texto": "Monza marca",
      "cuota": 1.53,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (1-1-1-1-2-2)",
-     "nota": 1.0472,
-     "equipo": "Monza",
-     "lado": "L",
+     "p": 0.847,
+     "dato": "marca 2,1 por partido y el rival encaja 1,4",
+     "nota": 0.9881076502688367,
      "partido": "Monza–Como",
      "hora": "2026-12-05T15:00",
      "liga": "Serie A",
@@ -2270,25 +2236,10 @@
     }
    ],
    "cuota": 433.0,
-   "prob": 0.136
+   "prob": 0.131
   },
   {
    "patas": [
-    {
-     "sel": "1550224|Home Player Shots|Samuele Birindelli - 1",
-     "texto": "Samuele Birindelli: 1+ remate",
-     "cuota": 1.53,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (1-1-1-1-2-2)",
-     "nota": 1.0472,
-     "equipo": "Monza",
-     "lado": "L",
-     "partido": "Monza–Como",
-     "hora": "2026-12-05T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/1579.png",
-     "logo_v": "https://media.api-sports.io/football/teams/895.png"
-    },
     {
      "sel": "1575241|Player Fouls Committed|Malik Tillman - 1",
      "texto": "Malik Tillman: comete 1+ falta",
@@ -2395,6 +2346,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/162.png"
     },
     {
+     "sel": "1552843|Home Player Shots|Dario Essugo - 1",
+     "texto": "Dario Essugo: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,67 por 90' (2-2-1-1-1)",
+     "nota": 0.976,
+     "equipo": "Strasbourg",
+     "lado": "L",
+     "partido": "Strasbourg–Lorient",
+     "hora": "2026-12-05T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/95.png",
+     "logo_v": "https://media.api-sports.io/football/teams/97.png"
+    },
+    {
      "sel": "1570476|Away Corners Over/Under|Over 1.5",
      "texto": "Celta Vigo: más de 1,5 córners",
      "cuota": 1.53,
@@ -2408,7 +2374,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/538.png"
     }
    ],
-   "cuota": 35.18,
+   "cuota": 32.19,
    "prob": 0.335,
    "clave": "dia-2026-12-05-a",
    "titulo": "📅 La del sábado · A",
@@ -2446,6 +2412,19 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/4665.png",
      "logo_v": "https://media.api-sports.io/football/teams/544.png"
+    },
+    {
+     "sel": "1550224|Total - Home|Over 0.5",
+     "texto": "Monza marca",
+     "cuota": 1.53,
+     "p": 0.847,
+     "dato": "marca 2,1 por partido y el rival encaja 1,4",
+     "nota": 0.9881076502688367,
+     "partido": "Monza–Como",
+     "hora": "2026-12-05T15:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/1579.png",
+     "logo_v": "https://media.api-sports.io/football/teams/895.png"
     },
     {
      "sel": "1575244|Player Fouls Committed|Luka Lochoshvili - 1",
@@ -2493,21 +2472,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/539.png"
     },
     {
-     "sel": "1552843|Home Player Shots|Dario Essugo - 1",
-     "texto": "Dario Essugo: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,67 por 90' (2-2-1-1-1)",
-     "nota": 0.976,
-     "equipo": "Strasbourg",
-     "lado": "L",
-     "partido": "Strasbourg–Lorient",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/95.png",
-     "logo_v": "https://media.api-sports.io/football/teams/97.png"
-    },
-    {
      "sel": "1550225|Player Fouls Committed|Kevin De Bruyne - 1",
      "texto": "Kevin De Bruyne: comete 1+ falta",
      "cuota": 1.53,
@@ -2553,8 +2517,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 33.85,
-   "prob": 0.155,
+   "cuota": 36.99,
+   "prob": 0.149,
    "clave": "dia-2026-12-05-b",
    "titulo": "📅 La del sábado · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2792,12 +2756,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/40.png"
     },
     {
-     "sel": "1550224|Total - Home|Over 0.5",
-     "texto": "Monza marca",
-     "cuota": 1.53,
-     "p": 0.847,
-     "dato": "marca 2,1 por partido y el rival encaja 1,4",
-     "nota": 0.9881076502688367,
+     "sel": "1550224|Player Fouls Committed|Jacobo Ramon - 1",
+     "texto": "Jacobo Ramon: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,05 por 90' (1-1-2-0-1-1)",
+     "nota": 0.864,
+     "equipo": "Como",
+     "lado": "V",
      "partido": "Monza–Como",
      "hora": "2026-12-05T15:00",
      "liga": "Serie A",
@@ -2978,8 +2944,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 460.88,
-   "prob": 0.07
+   "cuota": 433.77,
+   "prob": 0.066
   },
   {
    "clave": "todo-2026-12-05-3",
@@ -3003,19 +2969,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/40.png"
     },
     {
-     "sel": "1550224|Player Fouls Committed|Jacobo Ramon - 1",
-     "texto": "Jacobo Ramon: comete 1+ falta",
+     "sel": "1570479|Player Fouls Committed|Iker Luque - 2",
+     "texto": "Iker Luque: comete 2+ faltas",
      "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,05 por 90' (1-1-2-0-1-1)",
-     "nota": 0.864,
-     "equipo": "Como",
-     "lado": "V",
-     "partido": "Monza–Como",
-     "hora": "2026-12-05T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/1579.png",
-     "logo_v": "https://media.api-sports.io/football/teams/895.png"
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 2,06 por 90' (2-1-2-3-2)",
+     "nota": 0.8025714285714286,
+     "equipo": "Racing Santander",
+     "lado": "L",
+     "partido": "Racing Santander–Deportivo La Coruna",
+     "hora": "2026-12-05T14:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/4665.png",
+     "logo_v": "https://media.api-sports.io/football/teams/544.png"
     },
     {
      "sel": "1575240|Home Player Shots|Willi Orban - 1",
@@ -3194,7 +3160,7 @@
     }
    ],
    "cuota": 862.46,
-   "prob": 0.047
+   "prob": 0.045
   },
   {
    "clave": "todo-2026-12-06",
