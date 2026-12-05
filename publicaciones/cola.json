@@ -5163,5 +5163,46 @@
       "threads": "18111889640199129",
       "threads_enlace": "17943435729392843"
     }
+  },
+  {
+    "id": "2026-12-05-combi-partido-1550225",
+    "fecha": "2026-12-05T20:15",
+    "texto": "Os dejo la combi del Napoli – Lecce 🇮🇹🔥\n\n🍀 Gana el Napoli\n🍀 Scott McTominay: 3+ tiros\n🍀 Napoli marca 2 o más\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @3,73 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550225|Match Winner|Home",
+      "1550225|Home Player Shots|Scott McTominay - 3",
+      "1550225|Total - Home|Over 1.5",
+      "1550225|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.36,
+      1.57,
+      1.36,
+      1.73
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Napoli",
+      "visitante": "Lecce",
+      "id_l": 492,
+      "id_v": 867,
+      "logo_l": "https://media.api-sports.io/football/teams/492.png",
+      "logo_v": "https://media.api-sports.io/football/teams/867.png",
+      "fecha": "2026-12-05T20:45",
+      "liga": "Serie A"
+    },
+    "solo_redes": true,
+    "cuota_total": 3.73,
+    "cuota_calculada": true,
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado",
+      "instagram_story": "17875947750642902"
+    }
   }
 ]

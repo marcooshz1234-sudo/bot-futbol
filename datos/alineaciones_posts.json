@@ -5244,43 +5244,178 @@
    }
   },
   "1550225": {
-   "hora": "2026-12-05T20:03:04.592696+01:00",
+   "hora": "2026-12-05T20:15:09.958110+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1552837": {
-   "hora": "2026-12-05T20:03:04.592696+01:00",
+   "hora": "2026-12-05T20:15:09.958110+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1552841": {
-   "hora": "2026-12-05T20:03:04.592696+01:00",
+   "hora": "2026-12-05T20:15:09.958110+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1552840": {
-   "hora": "2026-12-05T20:03:04.592696+01:00",
+   "hora": "2026-12-05T20:15:09.958110+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1552843": {
-   "hora": "2026-12-05T20:03:04.592696+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-05T20:15:09.958110+01:00",
+   "xi": [
+    "F. Jörgensen",
+    "Tyrese Noubissie",
+    "L. Høgsberg",
+    "Abdoul Karim Coulibaly",
+    "M. Del Blanco",
+    "S. El Mourabet",
+    "P. Diop",
+    "Gessime Yassine",
+    "S. Nanasi",
+    "M. Godo",
+    "C. Harder",
+    "Y. Mvogo",
+    "S. Kuzmić",
+    "M. Talbi",
+    "S. Touré",
+    "T. Le Bris",
+    "N. Cadiou",
+    "A. Avom",
+    "D. Sylla",
+    "J. Makengo",
+    "S. Faye",
+    "M. Kone"
+   ],
+   "banquillo": [
+    "G. Reyna",
+    "M. Piekutowski",
+    "M. Oyedele",
+    "J. Ortega",
+    "J. Mitchell",
+    "Diogo Sousa",
+    "S. Amo-Ameyaw",
+    "B. Brantlind",
+    "O. Kellyman",
+    "N. Adjei",
+    "A. Tosin",
+    "G. Bernardeau",
+    "A. Georgen",
+    "B. Kamara",
+    "K. Kouassi",
+    "N. Mbamba",
+    "N. Obaretin",
+    "I. Jensen"
+   ],
+   "equipos": {
+    "95": [
+     {
+      "n": "F. Jörgensen",
+      "pos": "G"
+     },
+     {
+      "n": "Tyrese Noubissie",
+      "pos": "D"
+     },
+     {
+      "n": "L. Høgsberg",
+      "pos": "D"
+     },
+     {
+      "n": "Abdoul Karim Coulibaly",
+      "pos": "D"
+     },
+     {
+      "n": "M. Del Blanco",
+      "pos": "D"
+     },
+     {
+      "n": "S. El Mourabet",
+      "pos": "M"
+     },
+     {
+      "n": "P. Diop",
+      "pos": "M"
+     },
+     {
+      "n": "Gessime Yassine",
+      "pos": "M"
+     },
+     {
+      "n": "S. Nanasi",
+      "pos": "M"
+     },
+     {
+      "n": "M. Godo",
+      "pos": "M"
+     },
+     {
+      "n": "C. Harder",
+      "pos": "F"
+     }
+    ],
+    "97": [
+     {
+      "n": "Y. Mvogo",
+      "pos": "G"
+     },
+     {
+      "n": "S. Kuzmić",
+      "pos": "D"
+     },
+     {
+      "n": "M. Talbi",
+      "pos": "D"
+     },
+     {
+      "n": "S. Touré",
+      "pos": "D"
+     },
+     {
+      "n": "T. Le Bris",
+      "pos": "M"
+     },
+     {
+      "n": "N. Cadiou",
+      "pos": "M"
+     },
+     {
+      "n": "A. Avom",
+      "pos": "M"
+     },
+     {
+      "n": "D. Sylla",
+      "pos": "M"
+     },
+     {
+      "n": "J. Makengo",
+      "pos": "M"
+     },
+     {
+      "n": "S. Faye",
+      "pos": "M"
+     },
+     {
+      "n": "M. Kone",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570476": {
-   "hora": "2026-12-05T20:03:04.592696+01:00",
+   "hora": "2026-12-05T20:15:09.958110+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1557499": {
-   "hora": "2026-12-05T20:03:04.592696+01:00",
+   "hora": "2026-12-05T20:15:09.958110+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
