@@ -1,7 +1,7 @@
 # CFR 1907 Cluj – Rapid
 **Liga I** · Regular Season - 18 · 05/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 04:15_

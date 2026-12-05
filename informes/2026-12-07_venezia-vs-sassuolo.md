@@ -1,7 +1,7 @@
 # Venezia – Sassuolo
 **Serie A** · Regular Season - 14 · 07/12/2026 18:30 (hora España) · Stadio Pier Luigi Penzo
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 04:16_

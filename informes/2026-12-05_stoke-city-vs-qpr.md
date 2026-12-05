@@ -1,7 +1,7 @@
 # Stoke City – QPR
 **Championship** · Regular Season - 19 · 05/12/2026 16:00 (hora España) · bet365 Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 04:14_

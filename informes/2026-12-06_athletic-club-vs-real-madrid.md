@@ -1,7 +1,7 @@
 # Athletic Club – Real Madrid
 **LaLiga** · Regular Season - 15 · 06/12/2026 16:15 (hora España) · San Mamés Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 04:16_

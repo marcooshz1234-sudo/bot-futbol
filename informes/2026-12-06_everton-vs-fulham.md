@@ -1,7 +1,7 @@
 # Everton – Fulham
 **Premier League** · Regular Season - 14 · 06/12/2026 15:00 (hora España) · Hill Dickinson Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 08:39._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 04:15_
