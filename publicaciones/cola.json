@@ -5154,6 +5154,14 @@
     "facebook": "foto",
     "resultado": "verde",
     "verde_de": "2026-12-05-loca-th-1600-escudos",
-    "solo_redes": true
+    "solo_redes": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18111889640199129",
+      "threads_enlace": "17943435729392843"
+    }
   }
 ]
