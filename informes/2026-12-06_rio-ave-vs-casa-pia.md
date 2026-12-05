@@ -1,10 +1,10 @@
 # Rio Ave – Casa Pia
 **Primeira Liga** · Regular Season - 13 · 06/12/2026 16:30 (hora España) · Estádio dos Arcos
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:21_
+_Actualizadas: 05/12 04:16_
 
 - **1X2:** 1 **2.25**  ·  X **3.20**  ·  2 **3.25**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.36**  ·  X2 **1.62**

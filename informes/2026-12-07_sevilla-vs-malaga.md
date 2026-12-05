@@ -1,10 +1,10 @@
 # Sevilla – Malaga
-**LaLiga** · Regular Season - 15 · 07/12/2026 21:00 (hora España)
+**LaLiga** · Regular Season - 15 · 07/12/2026 21:00 (hora España) · Estadio Ramón Sánchez-Pizjuán
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:22_
+_Actualizadas: 05/12 04:16_
 
 - **1X2:** 1 **1.42**  ·  X **4.50**  ·  2 **7.50**
 - **Doble oportunidad:** 1X **1.10**  ·  12 **1.18**  ·  X2 **2.75**
@@ -120,7 +120,8 @@ _Actualizadas: 04/12 21:22_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Sevilla:** J. A. Carmona (baja, Broken Leg); A. Gonzalez (baja, Knee Injury - ACL); Marcao (baja, Muscle Injury); M. Sierra (baja, Shoulder Injury)
+**Malaga:** R. Garrido Hierro (baja, Hamstring Injury); J. Lobete (baja, Knee Injury - ACL); A. Ochoa (baja, Knee Injury); C. Dotor (duda, Muscle Injury)
 
 ## Enfrentamientos directos recientes
 - 2018-02-28 · La Liga: Malaga 0-1 Sevilla

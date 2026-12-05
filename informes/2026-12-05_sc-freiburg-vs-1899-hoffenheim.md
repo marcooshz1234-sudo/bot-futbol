@@ -1,12 +1,12 @@
 # SC Freiburg – 1899 Hoffenheim
 **Bundesliga** · Regular Season - 12 · 05/12/2026 15:30 (hora España) · Europa-Park-Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:20_
+_Actualizadas: 05/12 04:14_
 
-- **1X2:** 1 **1.85**  ·  X **3.90**  ·  2 **3.90**
+- **1X2:** 1 **1.83**  ·  X **4.00**  ·  2 **3.90**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.25**  ·  X2 **1.91**
 - **Ambos marcan:** Sí **1.50**  ·  No **2.50**
 - **Goles más/menos:**
@@ -31,7 +31,7 @@ _Actualizadas: 04/12 21:20_
     - 2,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
     - 9: más **1.82** · menos **1.98**
-    - 9,5: más **2.00** · menos **1.73**
+    - 9,5: más **1.95** · menos **1.85**
 - **Córners 1X2:** 1 **1.73**  ·  X **8.00**  ·  2 **2.40**
 - **Tarjetas más/menos:**
     - 3,5: más **1.62** · menos **2.20**
@@ -49,10 +49,11 @@ _Actualizadas: 04/12 21:20_
 - **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **4.33**  ·  Away/Yes **6.00**  ·  Home/No **4.00**  ·  Draw/No **19.00**  ·  Away/No **9.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.25**
 - **Home Corners Over/Under:**
-    - 4,5: más **1.73** · menos **2.00**
+    - 4,5: más **1.67** · menos **2.10**
 - **Away Corners Over/Under:**
     - 3,5: más **1.62** · menos **2.20**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.40**
+    - 4,5: más **2.10** · menos **1.67**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
 - **Home Team Total Cards:**
     - 1,5: más **1.73** · menos **2.00**
 - **Away Team Total Cards:**
@@ -127,8 +128,7 @@ _Actualizadas: 04/12 21:20_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**SC Freiburg:** D. Scherhant (baja, Toe Injury)
-**1899 Hoffenheim:** W. Burger (baja, Rib Injury); N. De Cat (baja, Knee Injury); V. Gendrey (baja, Ankle Injury); A. Hajdari (baja, Foot Injury); R. Hranac (baja, Knee Injury); O. Kabak (baja, Red Card); M. Rots (baja, Red Card)
+**1899 Hoffenheim:** N. De Cat (baja, Knee Injury); V. Gendrey (baja, Ankle Injury); A. Hajdari (baja, Foot Injury); R. Hranac (baja, Knee Injury); O. Kabak (baja, Red Card); M. Rots (baja, Red Card); W. Burger (duda, Rib Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-02-14 · Bundesliga: 1899 Hoffenheim 3-0 SC Freiburg

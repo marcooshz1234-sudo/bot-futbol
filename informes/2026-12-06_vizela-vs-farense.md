@@ -1,13 +1,13 @@
 # Vizela – Farense
 **Segunda Liga** · Regular Season - 13 · 06/12/2026 15:00 (hora España) · Estadio do FC Vizela
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:21_
+_Actualizadas: 05/12 04:15_
 
 - **1X2:** 1 **2.35**  ·  X **3.10**  ·  2 **2.62**
-- **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.50**
+- **Doble oportunidad:** 1X **1.40**  ·  12 **1.33**  ·  X2 **1.53**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
     - 0,5: más **1.07** · menos **9.00**
@@ -21,17 +21,17 @@ _Actualizadas: 04/12 21:21_
     - 2,5: más **9.00** · menos **1.07**
 - **Goles del local:**
     - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **6.50** · menos **1.11**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
 - **Goles del visitante:**
     - 0,5: más **1.36** · menos **3.00**
-    - 1,5: más **2.62** · menos **1.44**
+    - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **7.00** · menos **1.10**
 - **Córners más/menos:**
     - 9: más **1.85** · menos **1.95**
     - 9,5: más **2.10** · menos **1.67**
 - **Córners 1X2:** 1 **1.91**  ·  X **7.50**  ·  2 **2.20**
-- **1X2 descanso:** 1 **3.25**  ·  X **2.10**  ·  2 **3.40**
+- **1X2 descanso:** 1 **3.20**  ·  X **2.10**  ·  2 **3.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.25** · menos **1.57**
@@ -41,13 +41,13 @@ _Actualizadas: 04/12 21:21_
 - **To Win Either Half:** 1 **1.80**  ·  2 **1.91**
 - **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **4.33**
 - **Win Both Halves:** 1 **9.00**  ·  2 **11.00**
-- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.00**  ·  Home/No **4.00**  ·  Draw/No **9.00**  ·  Away/No **4.33**
+- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.50**  ·  Home/No **4.00**  ·  Draw/No **9.00**  ·  Away/No **4.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.20**
 - **Home Corners Over/Under:**
-    - 4,5: más **1.83** · menos **1.83**
+    - 4,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
-    - 4,5: más **2.10** · menos **1.67**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.78**  ·  Menos de 4 **2.02**
+    - 4,5: más **2.20** · menos **1.62**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.40**
 
 ## Estadísticas de equipo
 | | Vizela (total) | Vizela en casa | Farense (total) | Farense fuera |

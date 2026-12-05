@@ -1,16 +1,16 @@
 # Burgos – Cadiz
-**Segunda División** · Regular Season - 17 · 07/12/2026 16:15 (hora España)
+**Segunda División** · Regular Season - 17 · 07/12/2026 16:15 (hora España) · Municipal El Plantio
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:22_
+_Actualizadas: 05/12 04:16_
 
 - **1X2:** 1 **1.80**  ·  X **3.40**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.30**  ·  X2 **1.95**
 - **Ambos marcan:** Sí **1.91**  ·  No **1.80**
 - **Goles más/menos:**
-    - 0,5: más **1.07** · menos **9.00**
+    - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.33** · menos **3.25**
     - 2,5: más **2.05** · menos **1.75**
     - 3,5: más **3.75** · menos **1.25**

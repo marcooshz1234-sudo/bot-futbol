@@ -1,7 +1,7 @@
 # Renate – PRO Vercelli
 **Serie C** · Girone A - 18 · 12/12/2026 17:30 (hora España) · Mino Favini
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Renate (total) | Renate en casa | PRO Vercelli (total) | PRO Vercelli fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 8 | 16 | 8 |
-| Forma (últimos 5) | VDEVV | VEEED | EEEVE | EEEDE |
-| Balance | 3V 6E 7D | 1V 4E 3D | 4V 7E 5D | 0V 4E 4D |
-| Goles a favor / partido | 1,38 | 0,88 | 1,00 | 0,38 |
-| Goles en contra / partido | 1,44 | 1,12 | 1,44 | 1,38 |
-| Goles a favor 1ª parte | 0,75 | 0,50 | 0,44 | 0,00 |
-| Goles a favor 2ª parte | 0,62 | 0,38 | 0,56 | 0,38 |
-| Goles en contra 1ª parte | 0,44 | 0,12 | 0,50 | 0,62 |
-| Goles en contra 2ª parte | 1,00 | 1,00 | 0,94 | 0,75 |
-| Más de 1,5 goles | 69% | 38% | 75% | 62% |
-| Más de 2,5 goles | 62% | 38% | 38% | 25% |
-| Más de 3,5 goles | 38% | 25% | 25% | 12% |
-| Ambos marcan | 62% | 38% | 50% | 38% |
-| Portería a cero | 25% | 38% | 25% | 25% |
-| Se queda sin marcar | 25% | 50% | 38% | 62% |
+| Partidos analizados | 16 | 8 | 17 | 8 |
+| Forma (últimos 5) | VDEVV | VEEED | EEEEV | EEEDE |
+| Balance | 3V 6E 7D | 1V 4E 3D | 4V 8E 5D | 0V 4E 4D |
+| Goles a favor / partido | 1,38 | 0,88 | 1,06 | 0,38 |
+| Goles en contra / partido | 1,44 | 1,12 | 1,47 | 1,38 |
+| Goles a favor 1ª parte | 0,75 | 0,50 | 0,47 | 0,00 |
+| Goles a favor 2ª parte | 0,62 | 0,38 | 0,59 | 0,38 |
+| Goles en contra 1ª parte | 0,44 | 0,12 | 0,59 | 0,62 |
+| Goles en contra 2ª parte | 1,00 | 1,00 | 0,88 | 0,75 |
+| Más de 1,5 goles | 69% | 38% | 76% | 62% |
+| Más de 2,5 goles | 62% | 38% | 41% | 25% |
+| Más de 3,5 goles | 38% | 25% | 29% | 12% |
+| Ambos marcan | 62% | 38% | 53% | 38% |
+| Portería a cero | 25% | 38% | 24% | 25% |
+| Se queda sin marcar | 25% | 50% | 35% | 62% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -50,12 +50,12 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Renate | Recibe Renate | Tarjetas Renate | Goles PRO Vercelli | Recibe PRO Vercelli | Tarjetas PRO Vercelli |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 1 | 1 | 1 | 4 | 2 |
-| 16-30' | 2 | 2 | 4 | 2 | 1 | 2 |
-| 31-45' | 7 | 4 | 2 | 4 | 3 | 4 |
-| 46-60' | 1 | 6 | 10 | 2 | 4 | 9 |
-| 61-75' | 4 | 1 | 12 | 5 | 4 | 4 |
-| 76-90' | 5 | 9 | 16 | 2 | 7 | 9 |
+| 1-15' | 3 | 1 | 1 | 2 | 4 | 2 |
+| 16-30' | 2 | 2 | 4 | 2 | 2 | 2 |
+| 31-45' | 7 | 4 | 2 | 4 | 4 | 4 |
+| 46-60' | 1 | 6 | 10 | 2 | 4 | 10 |
+| 61-75' | 4 | 1 | 12 | 6 | 4 | 4 |
+| 76-90' | 5 | 9 | 16 | 2 | 7 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -87,12 +87,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de PRO Vercelli
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-04 | Serie C | PRO Vercelli 2-2 Lumezzane | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-29 | Serie C | Cittadella 0-0 PRO Vercelli | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-22 | Serie C | PRO Vercelli 1-1 Novara | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Serie C | Pergolettese 0-0 PRO Vercelli | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-07 | Serie C | PRO Vercelli 4-2 Dolomiti Bellunesi | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-02 | Serie C | Juventus U23 1-1 PRO Vercelli | fuera | –-– | – (–) - – (–) | –-– |
-| 2026-10-25 | Serie C | PRO Vercelli 2-1 Ospitaletto | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de PRO Vercelli
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

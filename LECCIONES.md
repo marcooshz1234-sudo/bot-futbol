@@ -1,5 +1,37 @@
 # Lecciones del bot
 
+## 2026-12-04
+
+```
+🧠 LECCIONES DEL 04/12
+Picks del bot: 3 ✅ · 2 ❌ · 2 sin resultado
+
+❌ Lo que falló en lo publicado:
+• Bologna hace más córners → Córners: 3 – 10
+• Bologna marca 2 o más → 1 de 2 goles
+• Bologna marca en las dos partes → Marcador: 1–0
+• Casper Tengstedt marca → 0 de 1 gol
+• Casper Tengstedt: 3+ tiros → 2 de 3 tiros
+• Espanyol gana alguna de las dos partes → Marcador: 2–2
+• Espanyol hace más córners → Córners: 9 – 7
+• Ferran Torres: 3+ tiros → 1 de 3 tiros
+• Gana el AS Roma → Marcador: 1–0
+• Gana el Alaves y ambos marcan → Marcador: 2–2
+• Gana el Espanyol → Marcador: 2–2
+• Maritimo o empate → Marcador: 3–2
+• Más de 1,5 goles en la 2ª parte del Bayern München–SC Paderborn 07 → Marcador: 1–0
+• Más de 1,5 goles en la 2ª parte del Bologna–AS Roma → Marcador: 1–0
+• Más de 1,5 goles en la 2ª parte del Toulouse–Paris Saint Germain → Marcador: 0–2
+
+❌ Fallos de los picks del bot y por qué:
+• FCSB hace más de 4,5 córners — no llegó a la línea (0-2)
+• Mark McKenzie comete 1+ faltas — jugó 90′ e hizo 0 (necesitaba 1)
+
+📐 Modelo: 449/715 aciertos reales (63%) frente al 71% que prometían las estadísticas y el 70% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-03
 
 ```

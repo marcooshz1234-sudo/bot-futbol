@@ -19,6 +19,31 @@
    "de": 20
   }
  },
+ "1550223": {
+  "local": {
+   "nombre": "Lazio",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 1,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Atalanta",
+   "dias_desde": 5,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": "Conference League",
+   "puesto": 10,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 5.9,
+   "temperatura": 12.8
+  }
+ },
  "1608393": {
   "local": {
    "nombre": "Desenzano Calvina",
@@ -56,8 +81,64 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.6,
-   "temperatura": 7.9
+   "viento_kmh": 4.3,
+   "temperatura": 7.5
+  }
+ },
+ "1575558": {
+  "local": {
+   "nombre": "Famalicao",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 11,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Academico Viseu",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": null,
+   "puesto": 7,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 7.2,
+   "temperatura": 8.5
+  },
+  "cuotas": {
+   "Home": [
+    1.8,
+    2.0
+   ]
+  }
+ },
+ "1550221": {
+  "local": {
+   "nombre": "Genoa",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 8,
+   "siguiente_europa": null,
+   "puesto": 11,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Torino",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 13,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 14.0,
+   "temperatura": 13.1
   }
  },
  "1570055": {
@@ -81,8 +162,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.5,
-   "temperatura": 13.1
+   "viento_kmh": 4.7,
+   "temperatura": 13.6
   },
   "cuotas": {
    "Home": [
@@ -112,19 +193,13 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.7,
-   "temperatura": 11.0
+   "viento_kmh": 1.4,
+   "temperatura": 10.3
   },
   "arbitro": {
    "nombre": "Edward Duckworth",
    "partidos": 6,
    "tarjetas": 3.7
-  },
-  "cuotas": {
-   "Away": [
-    1.73,
-    1.91
-   ]
   }
  },
  "1575240": {
@@ -149,7 +224,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 4.0,
-   "temperatura": 0.7
+   "temperatura": 0.2
   },
   "arbitro": {
    "nombre": "Daniel Siebert",
@@ -178,13 +253,38 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 10.1,
-   "temperatura": 3.6
+   "viento_kmh": 10.4,
+   "temperatura": 3.4
   },
   "arbitro": {
    "nombre": "J. Bogelund",
    "partidos": 9,
    "tarjetas": 0.0
+  }
+ },
+ "1570049": {
+  "local": {
+   "nombre": "Castellón",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null,
+   "puesto": 2,
+   "de": 22
+  },
+  "visitante": {
+   "nombre": "Almeria",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 1,
+   "de": 22
+  },
+  "tiempo": {
+   "lluvia_mm": 0.4,
+   "viento_kmh": 8.4,
+   "temperatura": 12.7
   }
  },
  "1563302": {
@@ -207,9 +307,9 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 3.2,
-   "temperatura": 11.6
+   "lluvia_mm": 0.1,
+   "viento_kmh": 1.4,
+   "temperatura": 12.0
   },
   "arbitro": {
    "nombre": "John Busby",
@@ -238,13 +338,13 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 11.5,
-   "temperatura": 11.3
+   "viento_kmh": 10.7,
+   "temperatura": 11.2
   },
   "cuotas": {
    "Home": [
     1.7,
-    1.85
+    1.9
    ]
   }
  },
@@ -269,8 +369,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.6,
-   "temperatura": 2.2
+   "viento_kmh": 4.4,
+   "temperatura": 2.7
   },
   "arbitro": {
    "nombre": "Harm Osmers",
@@ -280,7 +380,7 @@
   "cuotas": {
    "Home": [
     2.1,
-    1.85
+    1.83
    ]
   }
  },
@@ -306,12 +406,58 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 11.9,
-   "temperatura": 9.9
+   "temperatura": 10.5
   },
   "arbitro": {
    "nombre": "Tim Robinson",
    "partidos": 9,
    "tarjetas": 5.3
+  }
+ },
+ "1575556": {
+  "local": {
+   "nombre": "Estoril",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 18,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Vitória SC",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 14,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 9.4,
+   "temperatura": 13.9
+  }
+ },
+ "1608391": {
+  "local": {
+   "nombre": "Alcione",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Pergolettese",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 2.9,
+   "temperatura": 6.0
   }
  },
  "1576550": {
@@ -335,8 +481,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.0,
-   "temperatura": 11.5
+   "viento_kmh": 4.4,
+   "temperatura": 11.1
   }
  },
  "1552244": {
@@ -360,8 +506,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 1.4,
-   "temperatura": 6.9
+   "viento_kmh": 4.0,
+   "temperatura": 6.8
   },
   "arbitro": {
    "nombre": "Serdar Gozubuyuk",
@@ -371,7 +517,43 @@
   "cuotas": {
    "Away": [
     2.05,
-    2.25
+    2.35
+   ]
+  }
+ },
+ "1552247": {
+  "local": {
+   "nombre": "Heerenveen",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 5,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Cambuur",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 8,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.1,
+   "viento_kmh": 7.2,
+   "temperatura": 5.6
+  },
+  "arbitro": {
+   "nombre": "Danny Makkelie",
+   "partidos": 13,
+   "tarjetas": 2.9
+  },
+  "cuotas": {
+   "Home": [
+    1.45,
+    1.57
    ]
   }
  },
@@ -396,13 +578,68 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.8,
-   "temperatura": 11.5
+   "viento_kmh": 7.2,
+   "temperatura": 12.0
   },
   "arbitro": {
    "nombre": "Steve Martin",
    "partidos": 5,
    "tarjetas": 4.8
+  }
+ },
+ "1552839": {
+  "local": {
+   "nombre": "Marseille",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": "Europa League",
+   "puesto": 3,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Nice",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 6,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 5.6,
+   "temperatura": 10.0
+  }
+ },
+ "1575246": {
+  "local": {
+   "nombre": "FC Schalke 04",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 17,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Borussia Dortmund",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": "Champions",
+   "puesto": 2,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 8.3,
+   "temperatura": 3.1
+  },
+  "arbitro": {
+   "nombre": "Sven Jablonski",
+   "partidos": 8,
+   "tarjetas": 3.2
   }
  },
  "1552841": {
@@ -426,8 +663,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.8,
-   "temperatura": 6.1
+   "viento_kmh": 7.0,
+   "temperatura": 6.0
   }
  },
  "1563306": {
@@ -451,8 +688,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.0,
-   "temperatura": 12.0
+   "viento_kmh": 6.5,
+   "temperatura": 11.8
   },
   "arbitro": {
    "nombre": "Michael Salisbury",
@@ -481,8 +718,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.1,
-   "temperatura": 0.8
+   "viento_kmh": 4.7,
+   "temperatura": 1.0
   }
  },
  "1552249": {
@@ -507,7 +744,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 7.6,
-   "temperatura": 7.5
+   "temperatura": 7.4
   },
   "arbitro": {
    "nombre": "Jannick van der Laan",
@@ -519,6 +756,111 @@
     2.45,
     1.95
    ]
+  }
+ },
+ "1570474": {
+  "local": {
+   "nombre": "Athletic Club",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 9,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Real Madrid",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": "Champions",
+   "puesto": 2,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 6.8,
+   "temperatura": 11.9
+  }
+ },
+ "1575560": {
+  "local": {
+   "nombre": "Rio Ave",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 17,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Casa Pia",
+   "dias_desde": 5,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 15,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 9.1,
+   "temperatura": 16.0
+  }
+ },
+ "1552243": {
+  "local": {
+   "nombre": "Ajax",
+   "dias_desde": 2,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": "Conference League",
+   "puesto": 3,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Utrecht",
+   "dias_desde": 2,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 13,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 7.6,
+   "temperatura": 7.2
+  },
+  "arbitro": {
+   "nombre": "Dennis Higler",
+   "partidos": 8,
+   "tarjetas": 1.9
+  }
+ },
+ "1575247": {
+  "local": {
+   "nombre": "SV Elversberg",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 13,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "VfB Stuttgart",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": "Champions",
+   "puesto": 9,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 5.9,
+   "temperatura": 0.3
   }
  },
  "1575243": {
@@ -542,8 +884,114 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.8,
-   "temperatura": 2.8
+   "viento_kmh": 5.8,
+   "temperatura": 2.9
+  }
+ },
+ "1608399": {
+  "local": {
+   "nombre": "Trento",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Renate",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 0.5,
+   "temperatura": 7.8
+  }
+ },
+ "1570051": {
+  "local": {
+   "nombre": "AD Ceuta FC",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 22,
+   "de": 22
+  },
+  "visitante": {
+   "nombre": "Albacete",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 17,
+   "de": 22
+  },
+  "tiempo": {
+   "lluvia_mm": 1.0,
+   "viento_kmh": 8.0,
+   "temperatura": 15.3
+  },
+  "cuotas": {
+   "Home": [
+    2.55,
+    2.88
+   ],
+   "Away": [
+    2.55,
+    2.3
+   ]
+  }
+ },
+ "1565324": {
+  "local": {
+   "nombre": "Petrolul Ploiesti",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 4,
+   "de": 16
+  },
+  "visitante": {
+   "nombre": "Universitatea Craiova",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": "Conference League",
+   "puesto": 1,
+   "de": 16
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 3.4,
+   "temperatura": -2.3
+  }
+ },
+ "1576553": {
+  "local": {
+   "nombre": "Portimonense",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 7,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Felgueiras 1932",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 8,
+   "siguiente_europa": null,
+   "puesto": 15,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 6.9,
+   "temperatura": 14.6
   }
  },
  "1575555": {
@@ -567,8 +1015,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.0,
-   "temperatura": 8.0
+   "viento_kmh": 5.4,
+   "temperatura": 7.9
   }
  },
  "1557505": {
@@ -593,7 +1041,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 4.0,
-   "temperatura": 9.3
+   "temperatura": 10.6
   },
   "arbitro": {
    "nombre": "Chris Kavanagh",
@@ -622,13 +1070,38 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.4,
-   "temperatura": 10.6
+   "viento_kmh": 4.7,
+   "temperatura": 10.7
   },
   "arbitro": {
    "nombre": "Josh Smith",
    "partidos": 9,
    "tarjetas": 5.0
+  }
+ },
+ "1576549": {
+  "local": {
+   "nombre": "Benfica B",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 8,
+   "siguiente_europa": null,
+   "puesto": 3,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Lusitânia Lourosa",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 2,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 11.1,
+   "temperatura": 12.9
   }
  },
  "1563299": {
@@ -652,8 +1125,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 10.1,
-   "temperatura": 9.7
+   "viento_kmh": 9.7,
+   "temperatura": 9.9
   },
   "arbitro": {
    "nombre": "James Bell",
@@ -692,13 +1165,19 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.6,
-   "temperatura": 10.1
+   "viento_kmh": 8.6,
+   "temperatura": 10.8
   },
   "arbitro": {
    "nombre": "Robert Jones",
    "partidos": 6,
    "tarjetas": 3.8
+  },
+  "cuotas": {
+   "Home": [
+    1.91,
+    1.73
+   ]
   }
  },
  "1563305": {
@@ -722,13 +1201,145 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.8,
+   "viento_kmh": 5.4,
    "temperatura": 9.8
   },
   "arbitro": {
    "nombre": "Will Finnie",
    "partidos": 6,
    "tarjetas": 3.7
+  }
+ },
+ "1570050": {
+  "local": {
+   "nombre": "Celta de Vigo II",
+   "dias_desde": 5,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 18,
+   "de": 22
+  },
+  "visitante": {
+   "nombre": "Mallorca",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null,
+   "puesto": 9,
+   "de": 22
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 1.5,
+   "temperatura": 15.6
+  }
+ },
+ "1552246": {
+  "local": {
+   "nombre": "GO Ahead Eagles",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 10,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Twente",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": "Conference League",
+   "puesto": 2,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 4.3,
+   "temperatura": 5.1
+  },
+  "arbitro": {
+   "nombre": "Alex Bos",
+   "partidos": 8,
+   "tarjetas": 2.1
+  }
+ },
+ "1608395": {
+  "local": {
+   "nombre": "Folgore Caratese",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Albinoleffe",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 3.6,
+   "temperatura": 8.6
+  }
+ },
+ "1557504": {
+  "local": {
+   "nombre": "Newcastle",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 9,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Sunderland",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": "Europa League",
+   "puesto": 18,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 4.3,
+   "temperatura": 7.0
+  },
+  "arbitro": {
+   "nombre": "Paul Tierney",
+   "partidos": 4,
+   "tarjetas": 3.0
+  }
+ },
+ "1552842": {
+  "local": {
+   "nombre": "Rennes",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": "Europa League",
+   "puesto": 11,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Stade Brestois 29",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 4,
+   "de": 18
+  },
+  "cuotas": {
+   "Home": [
+    1.73,
+    1.95
+   ]
   }
  },
  "1551394": {
@@ -752,8 +1363,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 16.9,
-   "temperatura": 2.1
+   "viento_kmh": 15.5,
+   "temperatura": 2.7
   }
  },
  "1557500": {
@@ -777,8 +1388,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.3,
-   "temperatura": 10.2
+   "viento_kmh": 2.5,
+   "temperatura": 9.2
   },
   "arbitro": {
    "nombre": "Simon Hooper",
@@ -807,8 +1418,29 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.8,
-   "temperatura": 13.8
+   "viento_kmh": 3.6,
+   "temperatura": 13.9
+  }
+ },
+ "1608397": {
+  "local": {
+   "nombre": "Lecco",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Ospitaletto",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 0.7,
+   "temperatura": 7.2
   }
  },
  "1563309": {
@@ -832,13 +1464,98 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.4,
-   "temperatura": 10.0
+   "viento_kmh": 5.8,
+   "temperatura": 9.0
   },
   "arbitro": {
    "nombre": "Ruebyn Ricardo",
    "partidos": 6,
    "tarjetas": 4.8
+  }
+ },
+ "1570054": {
+  "local": {
+   "nombre": "Girona",
+   "dias_desde": 5,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 5,
+   "de": 22
+  },
+  "visitante": {
+   "nombre": "Valladolid",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 12,
+   "de": 22
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 2.4,
+   "temperatura": 7.1
+  }
+ },
+ "1557506": {
+  "local": {
+   "nombre": "Tottenham",
+   "dias_desde": 2,
+   "ultimo_europa": null,
+   "dias_hasta": 8,
+   "siguiente_europa": null,
+   "puesto": 8,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Arsenal",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": "Champions",
+   "puesto": 1,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 6.8,
+   "temperatura": 10.3
+  },
+  "arbitro": {
+   "nombre": "Michael Oliver",
+   "partidos": 12,
+   "tarjetas": 3.8
+  }
+ },
+ "1551393": {
+  "local": {
+   "nombre": "Vejle",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 76,
+   "siguiente_europa": null,
+   "puesto": 2,
+   "de": 12
+  },
+  "visitante": {
+   "nombre": "Hobro",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 76,
+   "siguiente_europa": null,
+   "puesto": 9,
+   "de": 12
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 7.9,
+   "temperatura": 4.3
+  },
+  "arbitro": {
+   "nombre": "J. Tornberg Rasmussen",
+   "partidos": 8,
+   "tarjetas": 0.0
   }
  },
  "1608394": {
@@ -858,8 +1575,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 0.0,
-   "temperatura": 5.4
+   "viento_kmh": 0.5,
+   "temperatura": 5.3
   }
  },
  "1575561": {
@@ -882,9 +1599,9 @@
    "de": 18
   },
   "tiempo": {
-   "lluvia_mm": 0.9,
-   "viento_kmh": 26.2,
-   "temperatura": 18.4
+   "lluvia_mm": 1.4,
+   "viento_kmh": 28.5,
+   "temperatura": 18.9
   },
   "arbitro": {
    "nombre": "Antonio Nobre",
@@ -913,13 +1630,68 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.8,
-   "temperatura": 10.4
+   "viento_kmh": 5.8,
+   "temperatura": 10.8
   },
   "arbitro": {
    "nombre": "Farai Hallam",
    "partidos": 7,
    "tarjetas": 4.1
+  }
+ },
+ "1557501": {
+  "local": {
+   "nombre": "Everton",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 13,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Fulham",
+   "dias_desde": 2,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 17,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 7.6,
+   "temperatura": 10.7
+  },
+  "arbitro": {
+   "nombre": "Samuel Barrott",
+   "partidos": 9,
+   "tarjetas": 3.6
+  }
+ },
+ "1570053": {
+  "local": {
+   "nombre": "Sporting Gijon",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 10,
+   "de": 22
+  },
+  "visitante": {
+   "nombre": "Granada CF",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null,
+   "puesto": 3,
+   "de": 22
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 12.1,
+   "temperatura": 12.2
   }
  },
  "1575559": {
@@ -943,8 +1715,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.2,
-   "temperatura": 19.4
+   "viento_kmh": 7.8,
+   "temperatura": 18.9
   }
  },
  "1552837": {
@@ -968,8 +1740,54 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 10.8,
-   "temperatura": 6.4
+   "viento_kmh": 11.9,
+   "temperatura": 6.1
+  }
+ },
+ "1565326": {
+  "local": {
+   "nombre": "Uta Arad",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 12,
+   "de": 16
+  },
+  "visitante": {
+   "nombre": "FC Voluntari",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 15,
+   "de": 16
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 6.1,
+   "temperatura": -0.9
+  }
+ },
+ "1608396": {
+  "local": {
+   "nombre": "Giana Erminio",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Novara",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 3.6,
+   "temperatura": 6.8
   }
  },
  "1557499": {
@@ -993,13 +1811,43 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.3,
-   "temperatura": 9.4
+   "viento_kmh": 5.4,
+   "temperatura": 9.5
   },
   "arbitro": {
    "nombre": "Jarred Gillett",
    "partidos": 5,
    "tarjetas": 6.6
+  }
+ },
+ "1563301": {
+  "local": {
+   "nombre": "Burnley",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null,
+   "puesto": 22,
+   "de": 24
+  },
+  "visitante": {
+   "nombre": "Preston",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": null,
+   "puesto": 23,
+   "de": 24
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 4.3,
+   "temperatura": 8.5
+  },
+  "arbitro": {
+   "nombre": "Bobby Madley",
+   "partidos": 4,
+   "tarjetas": 3.5
   }
  },
  "1550224": {
@@ -1023,8 +1871,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.6,
-   "temperatura": 9.8
+   "viento_kmh": 4.3,
+   "temperatura": 9.2
   }
  },
  "1570057": {
@@ -1048,8 +1896,33 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.6,
-   "temperatura": 19.1
+   "viento_kmh": 4.8,
+   "temperatura": 19.4
+  }
+ },
+ "1576556": {
+  "local": {
+   "nombre": "Vizela",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 8,
+   "siguiente_europa": null,
+   "puesto": 10,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Farense",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 8,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 14.1,
+   "temperatura": 14.3
   }
  },
  "1570480": {
@@ -1073,8 +1946,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.1,
-   "temperatura": 11.6
+   "viento_kmh": 3.0,
+   "temperatura": 11.0
   },
   "arbitro": {
    "nombre": "Jesus Gil Manzano",
@@ -1103,13 +1976,38 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.4,
-   "temperatura": 6.5
+   "viento_kmh": 5.0,
+   "temperatura": 6.7
   },
   "arbitro": {
    "nombre": "Jeroen Manschot",
    "partidos": 8,
    "tarjetas": 3.9
+  }
+ },
+ "1576555": {
+  "local": {
+   "nombre": "Torreense",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": "Europa League",
+   "puesto": 13,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Sporting CP B",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 1,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 8.3,
+   "temperatura": 12.4
   }
  },
  "1552248": {
@@ -1128,7 +2026,7 @@
    "ultimo_europa": null,
    "dias_hasta": 7,
    "siguiente_europa": null,
-   "puesto": 11,
+   "puesto": 12,
    "de": 18
   }
  },
@@ -1179,7 +2077,37 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 8.3,
-   "temperatura": -0.8
+   "temperatura": -1.0
+  }
+ },
+ "1551390": {
+  "local": {
+   "nombre": "FC Fredericia",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 75,
+   "siguiente_europa": null,
+   "puesto": 3,
+   "de": 12
+  },
+  "visitante": {
+   "nombre": "Hvidovre",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 75,
+   "siguiente_europa": null,
+   "puesto": 1,
+   "de": 12
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 8.6,
+   "temperatura": 4.0
+  },
+  "arbitro": {
+   "nombre": "P. Gammelholm",
+   "partidos": 7,
+   "tarjetas": 0.0
   }
  },
  "1575245": {
@@ -1203,14 +2131,39 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.6,
-   "temperatura": 1.5
+   "viento_kmh": 5.4,
+   "temperatura": 0.6
   },
   "cuotas": {
    "Away": [
     2.62,
-    2.88
+    3.0
    ]
+  }
+ },
+ "1575557": {
+  "local": {
+   "nombre": "Estrela",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 13,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "GIL Vicente",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 6,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 12.8,
+   "temperatura": 13.1
   }
  },
  "1565319": {
@@ -1235,7 +2188,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 1.0,
-   "temperatura": -2.6
+   "temperatura": -2.4
   }
  },
  "1557498": {
@@ -1259,13 +2212,49 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 8.6,
-   "temperatura": 11.6
+   "viento_kmh": 4.7,
+   "temperatura": 11.4
   },
   "arbitro": {
    "nombre": "John Brooks",
    "partidos": 5,
    "tarjetas": 5.0
+  }
+ },
+ "1552245": {
+  "local": {
+   "nombre": "ADO Den Haag",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 17,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Excelsior",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 9,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 5.4,
+   "temperatura": 7.7
+  },
+  "arbitro": {
+   "nombre": "Joey Kooij",
+   "partidos": 13,
+   "tarjetas": 4.0
+  },
+  "cuotas": {
+   "Home": [
+    2.1,
+    2.35
+   ]
   }
  },
  "1565320": {
@@ -1289,8 +2278,79 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.6,
-   "temperatura": -2.8
+   "viento_kmh": 4.8,
+   "temperatura": -2.9
+  }
+ },
+ "1608400": {
+  "local": {
+   "nombre": "Treviso",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Arzignano Valchiampo",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 5.1,
+   "temperatura": 6.7
+  }
+ },
+ "1570475": {
+  "local": {
+   "nombre": "Atletico Madrid",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 3,
+   "siguiente_europa": "Champions",
+   "puesto": 3,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Real Betis",
+   "dias_desde": 5,
+   "ultimo_europa": null,
+   "dias_hasta": 2,
+   "siguiente_europa": "Champions",
+   "puesto": 4,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 8.4,
+   "temperatura": 6.4
+  }
+ },
+ "1570477": {
+  "local": {
+   "nombre": "Getafe",
+   "dias_desde": 2,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": "Conference League",
+   "puesto": 15,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Valencia",
+   "dias_desde": 2,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 16,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 4.3,
+   "temperatura": 8.6
   }
  },
  "1576554": {
@@ -1314,14 +2374,35 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 12.0,
-   "temperatura": 8.7
+   "viento_kmh": 11.7,
+   "temperatura": 8.6
   },
   "cuotas": {
    "Home": [
     1.8,
     1.95
    ]
+  }
+ },
+ "1608392": {
+  "local": {
+   "nombre": "Union Brescia",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null
+  },
+  "visitante": {
+   "nombre": "Juventus U23",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 3.8,
+   "temperatura": 8.8
   }
  },
  "1552838": {
@@ -1345,8 +2426,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.6,
-   "temperatura": 7.2
+   "viento_kmh": 8.3,
+   "temperatura": 7.4
   }
  },
  "1570476": {
@@ -1370,8 +2451,33 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.9,
-   "temperatura": 10.3
+   "viento_kmh": 4.3,
+   "temperatura": 10.6
+  },
+  "arbitro": {
+   "nombre": "Jose Maria Sanchez Martinez",
+   "partidos": 5,
+   "tarjetas": 6.2
+  }
+ },
+ "1565323": {
+  "local": {
+   "nombre": "FC Botosani",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 13,
+   "de": 16
+  },
+  "visitante": {
+   "nombre": "Universitatea Cluj",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 5,
+   "de": 16
   }
  },
  "1575241": {
@@ -1420,8 +2526,33 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.7,
-   "temperatura": 7.6
+   "viento_kmh": 2.3,
+   "temperatura": 7.7
+  }
+ },
+ "1570478": {
+  "local": {
+   "nombre": "Osasuna",
+   "dias_desde": 2,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 12,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Elche",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 19,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 0.8,
+   "temperatura": 10.7
   }
  },
  "1550225": {
@@ -1431,7 +2562,7 @@
    "ultimo_europa": null,
    "dias_hasta": 3,
    "siguiente_europa": "Champions",
-   "puesto": 8,
+   "puesto": 9,
    "de": 20
   },
   "visitante": {
@@ -1445,8 +2576,88 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.7,
+   "viento_kmh": 7.2,
    "temperatura": 10.4
+  }
+ },
+ "1550222": {
+  "local": {
+   "nombre": "Juventus",
+   "dias_desde": 2,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": "Europa League",
+   "puesto": 8,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Udinese",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 16,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 1.8,
+   "temperatura": 6.0
+  }
+ },
+ "1550217": {
+  "local": {
+   "nombre": "AC Milan",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": "Europa League",
+   "puesto": 4,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Parma",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 19,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 3.0,
+   "temperatura": 1.5
+  },
+  "arbitro": {
+   "nombre": "Daniele Chiffi",
+   "partidos": 4,
+   "tarjetas": 3.2
+  }
+ },
+ "1552845": {
+  "local": {
+   "nombre": "Estac Troyes",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 16,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Lyon",
+   "dias_desde": 6,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": "Europa League",
+   "puesto": 7,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 4.7,
+   "temperatura": 2.2
   }
  },
  "1557503": {
@@ -1471,12 +2682,12 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 4.7,
-   "temperatura": 11.2
+   "temperatura": 11.4
   },
   "cuotas": {
    "Home": [
     1.42,
-    1.55
+    1.57
    ]
   }
  },
@@ -1487,7 +2698,7 @@
    "ultimo_europa": null,
    "dias_hasta": 8,
    "siguiente_europa": null,
-   "puesto": 7,
+   "puesto": 8,
    "de": 20
   },
   "visitante": {
@@ -1501,8 +2712,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.5,
-   "temperatura": 14.4
+   "viento_kmh": 1.1,
+   "temperatura": 14.6
   },
   "arbitro": {
    "nombre": "Ricardo De Burgos Bengoetxea",

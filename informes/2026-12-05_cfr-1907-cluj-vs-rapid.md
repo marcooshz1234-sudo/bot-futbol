@@ -1,10 +1,10 @@
 # CFR 1907 Cluj – Rapid
 **Liga I** · Regular Season - 18 · 05/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:21_
+_Actualizadas: 05/12 04:15_
 
 - **1X2:** 1 **3.50**  ·  X **3.30**  ·  2 **1.91**
 - **Doble oportunidad:** 1X **1.73**  ·  12 **1.30**  ·  X2 **1.25**
@@ -12,10 +12,9 @@ _Actualizadas: 04/12 21:21_
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.28** · menos **3.50**
-    - 2,5: más **1.90** · menos **1.90**
+    - 2,5: más **1.95** · menos **1.85**
     - 3,5: más **3.25** · menos **1.33**
     - 4,5: más **6.50** · menos **1.11**
-    - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.75** · menos **1.40**

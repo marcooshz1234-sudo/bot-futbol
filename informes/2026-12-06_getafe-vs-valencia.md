@@ -1,10 +1,10 @@
 # Getafe – Valencia
 **LaLiga** · Regular Season - 15 · 06/12/2026 18:30 (hora España) · Coliseum Alfonso Pérez
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:22_
+_Actualizadas: 05/12 04:16_
 
 - **1X2:** 1 **2.45**  ·  X **2.90**  ·  2 **3.25**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.40**  ·  X2 **1.53**
@@ -47,7 +47,7 @@ _Actualizadas: 04/12 21:22_
     - 4,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
     - 4,5: más **2.10** · menos **1.67**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
 - **Total ShotOnGoal:**
     - 7,5: más **2.00** · menos **1.73**
 - **ShotOnTarget 1x2:** 1 **1.91**  ·  X **6.50**  ·  2 **2.30**
@@ -119,7 +119,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Getafe:** Juanmi (baja, Knee Injury); C. Uche (baja, Knee Injury); D. Carvajal (duda, Muscle Injury)
-**Valencia:** S. Canos (baja, Knee Injury - ACL); D. Lopez (baja, Knee Injury); G. Rodriguez (baja, Yellow Cards); J. Vazquez (baja, Muscle Injury); A. Dieng (duda, Muscle Injury)
+**Valencia:** S. Canos (baja, Knee Injury - ACL); A. Dieng (baja, Hamstring Injury); D. Lopez (baja, Knee Injury); G. Rodriguez (baja, Yellow Cards); J. Vazquez (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-01-18 · La Liga: Getafe 0-1 Valencia

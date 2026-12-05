@@ -1,10 +1,10 @@
 # Desenzano Calvina – Athletic Carpi
 **Serie C** · Girone A - 17 · 05/12/2026 14:30 (hora España) · Stadio Tre Stelle-Francesco Ghizzi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:20_
+_Actualizadas: 05/12 04:14_
 
 - **1X2:** 1 **2.30**  ·  X **3.20**  ·  2 **2.75**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.28**  ·  X2 **1.50**
@@ -28,6 +28,8 @@ _Actualizadas: 04/12 21:20_
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **6.00** · menos **1.11**
+- **Córners más/menos:**
+    - 9,5: más **2.00** · menos **1.73**
 - **1X2 descanso:** 1 **2.88**  ·  X **2.10**  ·  2 **3.25**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -41,6 +43,7 @@ _Actualizadas: 04/12 21:20_
 - **Win Both Halves:** 1 **8.00**  ·  2 **10.00**
 - **Results/Both Teams Score:** Home/Yes **4.75**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.50**  ·  Home/No **4.00**  ·  Draw/No **10.00**  ·  Away/No **5.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.40**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.72**  ·  Menos de 4 **2.08**
 
 ## Estadísticas de equipo
 | | Desenzano Calvina (total) | Desenzano Calvina en casa | Athletic Carpi (total) | Athletic Carpi fuera |

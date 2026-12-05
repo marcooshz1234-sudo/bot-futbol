@@ -1,10 +1,10 @@
 # SV Elversberg – VfB Stuttgart
 **Bundesliga** · Regular Season - 12 · 06/12/2026 17:30 (hora España) · Ursapharm-Arena an der Kaiserlinde
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:22_
+_Actualizadas: 05/12 04:16_
 
 - **1X2:** 1 **3.60**  ·  X **4.33**  ·  2 **1.83**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.20**  ·  X2 **1.28**
@@ -56,7 +56,7 @@ _Actualizadas: 04/12 21:22_
     - 4,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**
     - 5,5: más **1.73** · menos **2.00**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.25**  ·  Menos de 5 **2.20**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **1.95**  ·  Menos de 5 **1.85**
 - **Home Team Total Cards:**
     - 1,5: más **1.50** · menos **2.50**
 - **Away Team Total Cards:**
@@ -131,7 +131,7 @@ _Actualizadas: 04/12 21:22_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**SV Elversberg:** C. Campbell (baja, Ankle Injury); N. Mickelson (baja, Knee Injury); L. Seifert (baja, Ankle Injury)
+**SV Elversberg:** C. Campbell (baja, Ankle Injury); N. Mickelson (baja, Knee Injury)
 **VfB Stuttgart:** J. Chabot (baja, Thigh Injury); Y. Spalt (baja, Hip Injury); F. Jeltsch (duda, Muscle Injury)
 
 ## Enfrentamientos directos recientes

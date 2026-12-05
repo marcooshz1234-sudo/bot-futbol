@@ -1,27 +1,27 @@
 # Hillerød – HB Koge
 **1. Division** · Regular Season - 17 · 05/12/2026 13:00 (hora España) · Helsingor Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:20_
+_Actualizadas: 05/12 04:14_
 
 - **1X2:** 1 **2.70**  ·  X **3.50**  ·  2 **2.35**
-- **Doble oportunidad:** 1X **1.53**  ·  12 **1.28**  ·  X2 **1.50**
+- **Doble oportunidad:** 1X **1.57**  ·  12 **1.28**  ·  X2 **1.44**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.00**
-    - 2,5: más **1.73** · menos **2.08**
+    - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **2.75** · menos **1.40**
     - 4,5: más **5.50** · menos **1.14**
     - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.50** · menos **1.50**
+    - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **6.50** · menos **1.11**
 - **Goles del local:**
-    - 0,5: más **1.25** · menos **3.75**
+    - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.25** · menos **1.57**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del visitante:**
@@ -30,8 +30,9 @@ _Actualizadas: 04/12 21:20_
     - 2,5: más **4.50** · menos **1.18**
     - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **2.00** · menos **1.73**
-- **1X2 descanso:** 1 **3.25**  ·  X **2.30**  ·  2 **3.00**
+    - 9: más **1.78** · menos **2.02**
+    - 9,5: más **1.95** · menos **1.85**
+- **1X2 descanso:** 1 **3.25**  ·  X **2.25**  ·  2 **3.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **1.91** · menos **1.80**
@@ -40,11 +41,12 @@ _Actualizadas: 04/12 21:20_
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
 - **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
 - **To Win Either Half:** 1 **1.83**  ·  2 **1.73**
-- **To Score In Both Halves By Teams:** 1 **3.50**  ·  2 **3.40**
+- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **3.40**
 - **Win Both Halves:** 1 **10.00**  ·  2 **8.00**
-- **Results/Both Teams Score:** Home/Yes **4.75**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.50**  ·  Home/No **5.50**  ·  Draw/No **13.00**  ·  Away/No **4.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.62**
-- **Anytime Goal Scorer:** Mustafa Salah **2.62**  ·  Lukas Achton **8.50**  ·  Emil Villumsen **8.50**  ·  Magnus Warming **5.50**  ·  Marcel Romer **6.00**  ·  Tobias Thomsen **2.30**  ·  Erkan Semovski **3.10**  ·  Hjalte Toftegaard **6.00**  ·  Vinicius Pederson **8.50**  ·  Durmus Efe Bayrak **9.50**  ·  Laurits Bust **10.00**  ·  Hakim Sulemana **4.75**  ·  Christian Tue Jensen **4.00**  ·  Gabriel Culhaci **5.50**  ·  Gabriel Larsen **6.00**  ·  Mads Rasmussen **4.50**  ·  Mattias Jakobsen **9.50**  ·  Mike Jensen **4.50**  ·  Niklas Jakobsen **5.50**  ·  Saman Jalaei **3.50**  ·  Sebastian Larsen **9.50**  ·  Silas Hald **10.00**  ·  Viktor Sorensen **6.00**  ·  Frederik Hogh **3.00**  ·  Fisnik Isaki **4.00**  ·  Mikkel Mouritz **4.75**  ·  Berzan Kucukylidiz **3.75**  ·  Nicklas Schmidt **4.50**  ·  Tobias Arndal **4.75**  ·  Jonathan Witt **7.00**  ·  Kasper Enghardt **15.00**  ·  Marcus Voigt **7.50**  ·  Niklas Wilmerskov **7.50**  ·  Rasmus Brodersen **10.00**  ·  Oliver Lauritsen **12.00**  ·  Noah Kretzschmar **2.75**  ·  Adam Choukri **3.00**  ·  Mathias Fris **8.50**  ·  Rasmus Lund **8.50**  ·  Mads Julo **9.50**  ·  Oliver Engberg **8.50**  ·  Ibrahim Figuigui **5.50**  ·  Noah Stolshoj **2.62**  ·  Jakob Sigurdsson **3.50**  ·  Simon Jorgensen **4.00**  ·  Andreas Hoyer **9.50**  ·  Sebastian Rosenwanger **8.50**  ·  Gustav Nohr **7.50**  ·  Hocine Derrar **7.50**  ·  Jacob Kronquist **4.75**  ·  Lucas Lundgren **12.00**  ·  William Palm **4.50**  ·  Albert Oppenhagen **9.50**  ·  Simon Levin **10.00**  ·  Villiam Krone **2.75**  ·  Marcus Mogensen **7.50**  ·  Poul Kallsberg **4.00**  ·  Rezan Corlu **4.50**  ·  Frederik Heiselberg **3.10**  ·  Magnus Munck **6.00**  ·  Solomon Opoku **6.00**  ·  William Glindtvad **12.00**  ·  Mads Westergren **10.00**
+- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.50**  ·  Home/No **5.50**  ·  Draw/No **13.00**  ·  Away/No **4.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.62**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
+- **Anytime Goal Scorer:** Mustafa Salah **2.62**  ·  Lukas Achton **8.50**  ·  Emil Villumsen **8.50**  ·  Magnus Warming **5.50**  ·  Marcel Romer **6.50**  ·  Tobias Thomsen **2.30**  ·  Erkan Semovski **3.20**  ·  Hjalte Toftegaard **6.50**  ·  Vinicius Pederson **8.50**  ·  Durmus Efe Bayrak **9.50**  ·  Laurits Bust **10.00**  ·  Hakim Sulemana **5.00**  ·  Christian Tue Jensen **4.33**  ·  Gabriel Culhaci **5.50**  ·  Gabriel Larsen **6.50**  ·  Mads Rasmussen **4.50**  ·  Mattias Jakobsen **9.50**  ·  Mike Jensen **4.50**  ·  Niklas Jakobsen **5.50**  ·  Saman Jalaei **3.50**  ·  Sebastian Larsen **9.50**  ·  Silas Hald **10.00**  ·  Viktor Sorensen **6.50**  ·  Frederik Hogh **3.00**  ·  Fisnik Isaki **4.33**  ·  Mikkel Mouritz **5.00**  ·  Berzan Kucukylidiz **3.75**  ·  Nicklas Schmidt **4.50**  ·  Tobias Arndal **5.00**  ·  Jonathan Witt **7.00**  ·  Kasper Enghardt **15.00**  ·  Marcus Voigt **7.50**  ·  Niklas Wilmerskov **7.50**  ·  Rasmus Brodersen **10.00**  ·  Oliver Lauritsen **12.00**  ·  Noah Kretzschmar **2.88**  ·  Adam Choukri **3.00**  ·  Mathias Fris **8.50**  ·  Rasmus Lund **8.50**  ·  Mads Julo **9.50**  ·  Oliver Engberg **8.50**  ·  Ibrahim Figuigui **5.50**  ·  Noah Stolshoj **2.62**  ·  Jakob Sigurdsson **3.50**  ·  Simon Jorgensen **4.33**  ·  Andreas Hoyer **9.50**  ·  Sebastian Rosenwanger **8.50**  ·  Gustav Nohr **7.50**  ·  Hocine Derrar **7.50**  ·  Jacob Kronquist **5.00**  ·  Lucas Lundgren **12.00**  ·  William Palm **4.50**  ·  Albert Oppenhagen **9.50**  ·  Simon Levin **10.00**  ·  Villiam Krone **2.88**  ·  Marcus Mogensen **7.50**  ·  Poul Kallsberg **4.33**  ·  Rezan Corlu **4.50**  ·  Frederik Heiselberg **3.20**  ·  Magnus Munck **6.50**  ·  Solomon Opoku **6.50**  ·  William Glindtvad **12.00**  ·  Mads Westergren **10.00**
 
 ## Estadísticas de equipo
 | | Hillerød (total) | Hillerød en casa | HB Koge (total) | HB Koge fuera |

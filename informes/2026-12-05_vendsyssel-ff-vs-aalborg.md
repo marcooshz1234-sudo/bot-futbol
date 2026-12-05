@@ -1,21 +1,21 @@
 # Vendsyssel FF – Aalborg
 **1. Division** · Regular Season - 17 · 05/12/2026 13:30 (hora España) · Nord Energi Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:20_
+_Actualizadas: 05/12 04:14_
 
 - **1X2:** 1 **3.20**  ·  X **3.60**  ·  2 **2.05**
 - **Doble oportunidad:** 1X **1.73**  ·  12 **1.28**  ·  X2 **1.36**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.22** · menos **4.00**
-    - 2,5: más **1.75** · menos **2.05**
-    - 3,5: más **2.75** · menos **1.40**
-    - 4,5: más **5.50** · menos **1.14**
-    - 5,5: más **11.00** · menos **1.05**
+    - 1,5: más **1.25** · menos **3.75**
+    - 2,5: más **1.85** · menos **1.95**
+    - 3,5: más **3.00** · menos **1.36**
+    - 4,5: más **6.00** · menos **1.12**
+    - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.62** · menos **1.44**
@@ -26,23 +26,27 @@ _Actualizadas: 04/12 21:20_
     - 2,5: más **7.00** · menos **1.10**
 - **Goles del visitante:**
     - 0,5: más **1.20** · menos **4.33**
-    - 1,5: más **1.91** · menos **1.80**
-    - 2,5: más **4.00** · menos **1.22**
-    - 3,5: más **11.00** · menos **1.05**
-- **1X2 descanso:** 1 **3.75**  ·  X **2.25**  ·  2 **2.62**
-- **Goals Over/Under - Second Half:**
-    - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **2.00** · menos **1.73**
     - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **11.00** · menos **1.05**
+- **Córners más/menos:**
+    - 10: más **1.85** · menos **1.95**
+    - 10,5: más **1.92** · menos **1.88**
+- **1X2 descanso:** 1 **3.75**  ·  X **2.25**  ·  2 **2.62**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
 - **To Win Either Half:** 1 **2.10**  ·  2 **1.57**
-- **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **3.00**
+- **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **3.25**
 - **Win Both Halves:** 1 **13.00**  ·  2 **6.50**
 - **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **4.00**  ·  Home/No **6.00**  ·  Draw/No **12.00**  ·  Away/No **3.75**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.60**
-- **Anytime Goal Scorer:** Marcus Bonde **8.50**  ·  Rasmus Schuller **9.50**  ·  Nicklas Helenius **2.30**  ·  Kelvin John **2.88**  ·  Jubril Adedeji **3.20**  ·  Andres Jasson **4.33**  ·  Bjarne Pudel **12.00**  ·  Marc Nielsen **12.00**  ·  Adam Vendelbo **4.33**  ·  Bilal Krubally **12.00**  ·  Mathias Kubel **4.33**  ·  Cornelius Olsson **8.50**  ·  Philip Sondergaard **7.50**  ·  Emil Gronn Pedersen **2.62**  ·  Lasse Steffensen **3.50**  ·  Marcus Hannesbo **4.50**  ·  Mikkel Kallesoe **7.50**  ·  Benjamin Clemmensen **12.00**  ·  Frederik Borsting **4.33**  ·  Mads Houkjaer **12.00**  ·  Mads Lauritsen **12.00**  ·  Mathijs Tielemans **6.50**  ·  Arni Atlason **7.00**  ·  Tobias Jorgensen **4.33**  ·  Lucas Andersen **4.50**  ·  Markus Kaasa **3.50**  ·  Benjamin Tiedemann **11.00**  ·  Harald Tangen **5.50**  ·  Elison Makolli **12.00**  ·  Kornelius Hansen **2.50**  ·  Alexander Hapnes **7.50**  ·  William Thomsen **4.33**  ·  Georg Ejsing **3.20**  ·  Danny Beshara **5.50**  ·  Jonathan Rosengaard **5.50**  ·  Kasper Kjellingbro **5.50**  ·  Ari Olsen **9.50**  ·  Jeppe Sommer **9.50**  ·  Malthe Holt **8.50**  ·  Precious Williams **3.20**  ·  Sebastian Lodberg **7.00**  ·  Stephen Michael **7.50**  ·  Steven Simpson **5.50**  ·  Benjamin Jorgensen **5.00**  ·  Mathias Andersen **9.50**  ·  Andreas Rise **5.50**  ·  Bertram Skovgaard **2.88**  ·  Roma Wilfried **5.50**  ·  Johan Hvistendahl **12.00**  ·  Daryosh Popalzai **12.00**  ·  Noel Arnorsson **7.50**  ·  Frederik Mortensen **5.50**  ·  Tibo Persyn **12.00**  ·  Hassan Ndam **12.00**  ·  Valdemar Moller **5.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.50**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.05**  ·  Menos de 5 **1.75**  ·  Más de 4.5 **1.82**  ·  Menos de 4.5 **1.98**
+- **Anytime Goal Scorer:** Marcus Bonde **8.50**  ·  Rasmus Schuller **9.50**  ·  Nicklas Helenius **2.38**  ·  Kelvin John **2.88**  ·  Jubril Adedeji **3.20**  ·  Andres Jasson **4.33**  ·  Bjarne Pudel **12.00**  ·  Marc Nielsen **12.00**  ·  Adam Vendelbo **4.33**  ·  Bilal Krubally **12.00**  ·  Mathias Kubel **4.33**  ·  Cornelius Olsson **8.50**  ·  Philip Sondergaard **8.00**  ·  Emil Gronn Pedersen **2.75**  ·  Lasse Steffensen **3.60**  ·  Marcus Hannesbo **4.50**  ·  Mikkel Kallesoe **8.00**  ·  Benjamin Clemmensen **12.00**  ·  Frederik Borsting **4.33**  ·  Mads Houkjaer **12.00**  ·  Mads Lauritsen **12.00**  ·  Mathijs Tielemans **6.50**  ·  Arni Atlason **7.00**  ·  Tobias Jorgensen **4.33**  ·  Lucas Andersen **4.50**  ·  Markus Kaasa **3.60**  ·  Benjamin Tiedemann **11.00**  ·  Harald Tangen **5.50**  ·  Elison Makolli **12.00**  ·  Kornelius Hansen **2.50**  ·  Alexander Hapnes **8.00**  ·  William Thomsen **4.33**  ·  Georg Ejsing **3.20**  ·  Danny Beshara **5.50**  ·  Jonathan Rosengaard **5.50**  ·  Kasper Kjellingbro **5.50**  ·  Ari Olsen **9.50**  ·  Jeppe Sommer **9.50**  ·  Malthe Holt **8.50**  ·  Precious Williams **3.20**  ·  Sebastian Lodberg **7.00**  ·  Stephen Michael **8.00**  ·  Steven Simpson **5.50**  ·  Benjamin Jorgensen **5.00**  ·  Mathias Andersen **9.50**  ·  Andreas Rise **5.50**  ·  Bertram Skovgaard **2.88**  ·  Roma Wilfried **5.50**  ·  Johan Hvistendahl **12.00**  ·  Daryosh Popalzai **12.00**  ·  Noel Arnorsson **8.00**  ·  Frederik Mortensen **5.50**  ·  Tibo Persyn **12.00**  ·  Hassan Ndam **12.00**  ·  Valdemar Moller **5.00**
 
 ## Estadísticas de equipo
 | | Vendsyssel FF (total) | Vendsyssel FF en casa | Aalborg (total) | Aalborg fuera |

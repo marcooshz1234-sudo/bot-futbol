@@ -1,17 +1,17 @@
 # Vejle – Hobro
 **1. Division** · Regular Season - 17 · 06/12/2026 14:00 (hora España) · Vejle Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:21_
+_Actualizadas: 05/12 04:15_
 
-- **1X2:** 1 **1.36**  ·  X **4.50**  ·  2 **8.50**
-- **Doble oportunidad:** 1X **1.08**  ·  12 **1.18**  ·  X2 **3.00**
+- **1X2:** 1 **1.33**  ·  X **4.75**  ·  2 **9.00**
+- **Doble oportunidad:** 1X **1.07**  ·  12 **1.18**  ·  X2 **3.25**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
     - 1,5: más **1.18** · menos **4.50**
-    - 2,5: más **1.62** · menos **2.25**
+    - 2,5: más **1.60** · menos **2.30**
     - 3,5: más **2.50** · menos **1.50**
     - 4,5: más **4.33** · menos **1.20**
     - 5,5: más **9.00** · menos **1.07**
@@ -34,14 +34,14 @@ _Actualizadas: 04/12 21:21_
     - 1,5: más **1.80** · menos **1.91**
     - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **9.00** · menos **1.07**
-- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
 - **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
 - **To Win Either Half:** 1 **1.20**  ·  2 **3.75**
-- **To Score In Both Halves By Teams:** 1 **2.00**  ·  2 **8.00**
+- **To Score In Both Halves By Teams:** 1 **2.00**  ·  2 **9.00**
 - **Win Both Halves:** 1 **3.00**  ·  2 **34.00**
-- **Results/Both Teams Score:** Home/Yes **3.00**  ·  Draw/Yes **6.00**  ·  Away/Yes **15.00**  ·  Home/No **2.25**  ·  Draw/No **15.00**  ·  Away/No **15.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **4.50**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **2.75**
-- **Anytime Goal Scorer:** Mikkel Londal **6.00**  ·  Vedad Halilovic **6.00**  ·  Mikkel Duelund **1.95**  ·  Christian Sorensen **4.33**  ·  Lundrim Hetemi **5.00**  ·  Thomas Gundelund **6.50**  ·  Gunnar Vatnhamar **8.00**  ·  Bismark Edjeodji **3.25**  ·  Anders Noshe **9.00**  ·  Marco Bruhn **5.00**  ·  Gustav Marcussen **2.88**  ·  Lucas From **2.38**  ·  Oliver Klitten **6.50**  ·  Oscar Meedom **7.00**  ·  Mikkel Pedersen **8.00**  ·  Theo Hansen **8.00**  ·  Zander Hyltoft **11.00**  ·  Lukas Klitten **13.00**  ·  Frederik Dietz **13.00**  ·  Emil Jensen Sogaard **17.00**  ·  Marius Jacobsen **17.00**  ·  Oliver Dorph **17.00**  ·  Frederik Christensen **4.33**  ·  Mike Vestergaard **4.33**  ·  Christian Enemark **13.00**  ·  Giorgi Tabatadze **5.00**  ·  Runar Hauge **5.00**  ·  Max Jensen **3.25**  ·  Jonathan Lind **4.50**  ·  Wahidullah Faghir **2.20**  ·  Johan Karlsson **6.00**  ·  Lasse Nielsen **6.50**  ·  Onyebuchi Obasi **6.00**  ·  Lukas Falk **10.00**  ·  Eman Subasic **3.25**  ·  Nicolas Gammelgaard **3.25**  ·  Hjalte Dahl **8.00**  ·  Ransford Amoo **2.20**  ·  Hjalte Gitz **6.50**  ·  Tobias Bach **2.50**  ·  August Breum **4.50**  ·  Phillip Flak **13.00**  ·  Marcus Brolund **2.88**  ·  Jakob Sorensen **6.00**  ·  Mathias Jensen **4.33**  ·  Magnus Rosengreen **6.00**  ·  Valdemar Lund **8.00**  ·  Andrew Hjulsager **3.25**  ·  Jelle Duin **2.20**  ·  Martin Huldahl **6.00**  ·  Mikkel Kristensen **17.00**  ·  Sander Ravn **4.33**  ·  Abdoulaye Camara **3.25**
+- **Results/Both Teams Score:** Home/Yes **3.00**  ·  Draw/Yes **6.00**  ·  Away/Yes **17.00**  ·  Home/No **2.20**  ·  Draw/No **15.00**  ·  Away/No **17.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **4.50**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **2.75**
+- **Anytime Goal Scorer:** Mikkel Londal **6.00**  ·  Vedad Halilovic **6.00**  ·  Mikkel Duelund **1.95**  ·  Christian Sorensen **4.33**  ·  Lundrim Hetemi **5.50**  ·  Thomas Gundelund **6.50**  ·  Gunnar Vatnhamar **8.00**  ·  Bismark Edjeodji **3.25**  ·  Anders Noshe **9.00**  ·  Marco Bruhn **5.50**  ·  Gustav Marcussen **2.88**  ·  Lucas From **2.38**  ·  Oliver Klitten **7.00**  ·  Oscar Meedom **7.00**  ·  Mikkel Pedersen **8.00**  ·  Theo Hansen **8.00**  ·  Zander Hyltoft **11.00**  ·  Lukas Klitten **13.00**  ·  Frederik Dietz **13.00**  ·  Emil Jensen Sogaard **17.00**  ·  Marius Jacobsen **17.00**  ·  Oliver Dorph **17.00**  ·  Frederik Christensen **4.33**  ·  Mike Vestergaard **4.33**  ·  Christian Enemark **13.00**  ·  Giorgi Tabatadze **5.50**  ·  Runar Hauge **5.50**  ·  Max Jensen **3.25**  ·  Jonathan Lind **4.50**  ·  Wahidullah Faghir **2.20**  ·  Johan Karlsson **6.00**  ·  Lasse Nielsen **6.50**  ·  Onyebuchi Obasi **6.00**  ·  Lukas Falk **10.00**  ·  Eman Subasic **3.25**  ·  Nicolas Gammelgaard **3.25**  ·  Hjalte Dahl **8.00**  ·  Ransford Amoo **2.20**  ·  Hjalte Gitz **6.50**  ·  Tobias Bach **2.50**  ·  August Breum **4.50**  ·  Phillip Flak **13.00**  ·  Marcus Brolund **2.88**  ·  Jakob Sorensen **6.00**  ·  Mathias Jensen **4.33**  ·  Magnus Rosengreen **6.00**  ·  Valdemar Lund **8.00**  ·  Andrew Hjulsager **3.25**  ·  Jelle Duin **2.20**  ·  Martin Huldahl **6.00**  ·  Mikkel Kristensen **17.00**  ·  Sander Ravn **4.33**  ·  Abdoulaye Camara **3.25**
 
 ## Estadísticas de equipo
 | | Vejle (total) | Vejle en casa | Hobro (total) | Hobro fuera |

@@ -1095,10 +1095,12 @@
  },
  "Stuart Attwell": {
   "tarjetas": [
+   6,
    2,
+   0,
    6
   ],
-  "act": "2026-11-27"
+  "act": "2026-12-05"
  },
  "Matthias Jollenbeck": {
   "tarjetas": [
@@ -1160,16 +1162,17 @@
  },
  "Jerome Brisard": {
   "tarjetas": [
+   5,
    2,
    9
   ],
-  "act": "2026-11-27"
+  "act": "2026-12-05"
  },
  "Joao Pinheiro": {
   "tarjetas": [
    4
   ],
-  "act": "2026-11-27"
+  "act": "2026-12-05"
  },
  "Alejandro Quintero Gonzalez": {
   "tarjetas": [
@@ -1330,5 +1333,11 @@
    3
   ],
   "act": "2026-12-04"
+ },
+ "David Rafael Oliveira da Silva": {
+  "tarjetas": [
+   4
+  ],
+  "act": "2026-12-05"
  }
 }

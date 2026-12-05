@@ -1,14 +1,14 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 711 · aciertos: 446 (63%) · beneficio a 1 € por pick: -65.23 €
+Picks ya jugados: 715 · aciertos: 449 (63%) · beneficio a 1 € por pick: -65.00 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
-| jugador | 148 | 226 | 65% | -21.92 € |
+| jugador | 150 | 229 | 66% | -22.31 € |
 | goles | 163 | 251 | 65% | -19.17 € |
-| resultado | 92 | 144 | 64% | -3.36 € |
+| resultado | 93 | 145 | 64% | -2.74 € |
 | tarjetas | 20 | 35 | 57% | -3.58 € |
 | tiros | 7 | 14 | 50% | -2.07 € |
 | corners | 15 | 32 | 47% | -7.57 € |
@@ -24,7 +24,7 @@ Picks ya jugados: 711 · aciertos: 446 (63%) · beneficio a 1 € por pick: -65.
 | Player Fouls Committed · James Hill - 1 | 3 | 3 | 100% |
 | To Win Either Half · Home | 12 | 14 | 86% |
 | Goals Over/Under · Over 1.5 | 33 | 42 | 79% |
-| Double Chance · Home/Draw | 15 | 20 | 75% |
+| Double Chance · Home/Draw | 16 | 21 | 76% |
 | Goals Over/Under · Over 2.5 | 15 | 20 | 75% |
 | Goals Over/Under - Second Half · Over 1.5 | 14 | 19 | 74% |
 | Double Chance · Home/Away | 17 | 24 | 71% |
@@ -58,8 +58,12 @@ Picks ya jugados: 711 · aciertos: 446 (63%) · beneficio a 1 € por pick: -65.
 
 ## Últimos días
 
-### 2026-12-04 · 0/1
+### 2026-12-04 · 3/5
 - ❌ FCSB hace más de 4,5 córners · 1.73 (0-2)
+- ✅ Ismail Diallo comete 1+ faltas · 1.28 (0-2)
+- ❌ Mark McKenzie comete 1+ faltas · 1.44 (0-2)
+- ✅ Sheffield Utd o empate · 1.62 (1-1)
+- ✅ Liam Kitching comete 1+ faltas · 1.33 (1-1)
 
 ### 2026-12-03 · 5/5
 - ✅ Sassuolo hace más de 2,5 córners · 1.67 (2-1)

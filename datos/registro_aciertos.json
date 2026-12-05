@@ -15861,16 +15861,16 @@
   "opcion": "Home",
   "tipo": "resultado",
   "texto": "Gana el RB Leipzig",
-  "cuota": 1.53,
+  "cuota": 1.55,
   "frecuencia": 0.7,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.006,
-  "movimiento": -0.025,
-  "ventaja": 0.046,
-  "prob_aprendida": 0.655,
+  "valor_mercado": -0.013,
+  "movimiento": -0.013,
+  "ventaja": 0.055,
+  "prob_aprendida": 0.653,
   "acierto": null
  },
  "1575244|Home Player Shots|Anton Kade - 2": {
@@ -16206,7 +16206,7 @@
   "valor_mercado": 0.044,
   "movimiento": null,
   "ventaja": 0.151,
-  "prob_aprendida": 0.447,
+  "prob_aprendida": 0.446,
   "acierto": null
  },
  "1552248|Away Corners Over/Under|Over 4.5": {
@@ -16225,10 +16225,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.0,
+  "valor_mercado": 0.012,
   "movimiento": -0.039,
   "ventaja": 0.222,
-  "prob_aprendida": 0.456,
+  "prob_aprendida": 0.453,
   "acierto": null
  },
  "1570561|Total - Home|Over 0.5": {
@@ -16320,7 +16320,8 @@
   "movimiento": -0.1,
   "ventaja": 0.133,
   "prob_aprendida": 0.655,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-1"
  },
  "1552251|Both Teams Score|Yes": {
   "partido_id": 1552251,
@@ -16341,7 +16342,7 @@
   "valor_mercado": 0.029,
   "movimiento": 0.0,
   "ventaja": 0.194,
-  "prob_aprendida": 0.582,
+  "prob_aprendida": 0.584,
   "acierto": null
  },
  "1552248|Corners Over Under|Over 9.5": {
@@ -16360,10 +16361,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.025,
+  "valor_mercado": 0.071,
   "movimiento": null,
   "ventaja": 0.151,
-  "prob_aprendida": 0.521,
+  "prob_aprendida": 0.522,
   "acierto": null
  },
  "1563306|Away Corners Over/Under|Over 4.5": {
@@ -16385,7 +16386,7 @@
   "valor_mercado": 0.018,
   "movimiento": null,
   "ventaja": 0.172,
-  "prob_aprendida": 0.461,
+  "prob_aprendida": 0.458,
   "acierto": null
  },
  "1570476|Total - Away|Over 0.5": {
@@ -16466,16 +16467,16 @@
   "opcion": "Away",
   "tipo": "resultado",
   "texto": "Gana el Birmingham",
-  "cuota": 1.9,
+  "cuota": 1.85,
   "frecuencia": 0.65,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.021,
-  "movimiento": 0.098,
-  "ventaja": 0.124,
-  "prob_aprendida": 0.543,
+  "valor_mercado": -0.031,
+  "movimiento": 0.069,
+  "ventaja": 0.109,
+  "prob_aprendida": 0.55,
   "acierto": null
  },
  "1550223|Total Corners (1st Half)|Over 4": {
@@ -16634,7 +16635,8 @@
   "movimiento": null,
   "ventaja": 0.248,
   "prob_aprendida": 0.61,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-1"
  },
  "1570473|Player Fouls Committed|Roger Hinojo - 1": {
   "partido_id": 1570473,
@@ -16678,7 +16680,8 @@
   "movimiento": null,
   "ventaja": 0.019,
   "prob_aprendida": 0.59,
-  "acierto": null
+  "acierto": true,
+  "marcador": "0-2"
  },
  "1552844|Player Fouls Committed|Mark McKenzie - 1": {
   "partido_id": 1552844,
@@ -16700,7 +16703,8 @@
   "movimiento": null,
   "ventaja": 0.106,
   "prob_aprendida": 0.523,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-2"
  },
  "1570482|Match Winner|Home": {
   "partido_id": 1570482,
@@ -16712,16 +16716,16 @@
   "opcion": "Home",
   "tipo": "resultado",
   "texto": "Gana el Villarreal",
-  "cuota": 1.85,
+  "cuota": 1.9,
   "frecuencia": 0.65,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
   "valor_mercado": -0.005,
-  "movimiento": 0.088,
-  "ventaja": 0.109,
-  "prob_aprendida": 0.643,
+  "movimiento": 0.118,
+  "ventaja": 0.124,
+  "prob_aprendida": 0.645,
   "acierto": null
  },
  "1557502|Player Fouls Committed|Dominic Calvert-Lewin - 1": {
@@ -16765,7 +16769,7 @@
   "valor_mercado": 0.006,
   "movimiento": null,
   "ventaja": 0.222,
-  "prob_aprendida": 0.539,
+  "prob_aprendida": 0.537,
   "acierto": null
  },
  "1575240|Player Fouls Committed|Brajan Gruda - 1": {
@@ -16844,16 +16848,16 @@
   "opcion": "Over 1.5",
   "tipo": "tarjetas",
   "texto": "Wolves ve más de 1,5 tarjetas",
-  "cuota": 1.57,
+  "cuota": 1.5,
   "frecuencia": 0.8,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.06,
-  "movimiento": -0.06,
-  "ventaja": 0.163,
-  "prob_aprendida": 0.641,
+  "valor_mercado": -0.102,
+  "movimiento": -0.102,
+  "ventaja": 0.133,
+  "prob_aprendida": 0.639,
   "acierto": null
  },
  "1575244|Player Fouls Committed|Joel Schmied - 1": {
@@ -17183,7 +17187,7 @@
   "valor_mercado": 0.076,
   "movimiento": null,
   "ventaja": 0.105,
-  "prob_aprendida": 0.655,
+  "prob_aprendida": 0.66,
   "acierto": null
  },
  "1570050|Both Teams Score|Yes": {
@@ -17205,7 +17209,7 @@
   "valor_mercado": 0.036,
   "movimiento": 0.036,
   "ventaja": 0.222,
-  "prob_aprendida": 0.591,
+  "prob_aprendida": 0.593,
   "acierto": null
  },
  "1557501|Player Fouls Committed|David Affengruber - 1": {
@@ -17444,10 +17448,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.039,
+  "valor_mercado": -0.011,
   "movimiento": null,
   "ventaja": 0.272,
-  "prob_aprendida": 0.639,
+  "prob_aprendida": 0.606,
   "acierto": null
  },
  "1575243|Home Team Total Cards|Over 1.5": {
@@ -17466,10 +17470,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.1,
+  "valor_mercado": -0.073,
   "movimiento": 0.02,
   "ventaja": 0.146,
-  "prob_aprendida": 0.639,
+  "prob_aprendida": 0.638,
   "acierto": null
  },
  "1550217|Home Team Total Cards|Over 0.5": {
@@ -17491,7 +17495,7 @@
   "valor_mercado": 0.163,
   "movimiento": null,
   "ventaja": 0.205,
-  "prob_aprendida": 0.625,
+  "prob_aprendida": 0.627,
   "acierto": null
  },
  "1608391|Both Teams Score|Yes": {
@@ -17535,7 +17539,7 @@
   "valor_mercado": 0.043,
   "movimiento": null,
   "ventaja": 0.056,
-  "prob_aprendida": 0.611,
+  "prob_aprendida": 0.618,
   "acierto": null
  },
  "1576551|Corners 1x2|Home": {
@@ -17557,7 +17561,7 @@
   "valor_mercado": 0.006,
   "movimiento": null,
   "ventaja": 0.216,
-  "prob_aprendida": 0.622,
+  "prob_aprendida": 0.623,
   "acierto": null
  },
  "1570010|Away Corners Over/Under|Over 3.5": {
@@ -17579,7 +17583,7 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.276,
-  "prob_aprendida": 0.482,
+  "prob_aprendida": 0.48,
   "acierto": null
  },
  "1550236|Match Winner|Away": {
@@ -17601,7 +17605,7 @@
   "valor_mercado": 0.009,
   "movimiento": null,
   "ventaja": 0.165,
-  "prob_aprendida": 0.521,
+  "prob_aprendida": 0.522,
   "acierto": null
  },
  "1557498|Away Corners Over/Under|Over 2.5": {
@@ -17620,10 +17624,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.033,
+  "valor_mercado": 0.083,
   "movimiento": null,
   "ventaja": 0.213,
-  "prob_aprendida": 0.474,
+  "prob_aprendida": 0.475,
   "acierto": null
  },
  "1552848|Match Winner|Home": {
@@ -17645,7 +17649,29 @@
   "valor_mercado": -0.011,
   "movimiento": null,
   "ventaja": 0.104,
-  "prob_aprendida": 0.658,
+  "prob_aprendida": 0.66,
+  "acierto": null
+ },
+ "1550224|Shots.1x2|Away": {
+  "partido_id": 1550224,
+  "fecha": "2026-12-05T15:00",
+  "competicion": "Serie A",
+  "local": "Monza",
+  "visitante": "Como",
+  "mercado": "Shots.1x2",
+  "opcion": "Away",
+  "tipo": "tiros",
+  "texto": "Como hace más tiros",
+  "cuota": 1.33,
+  "frecuencia": 0.8,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": null,
+  "movimiento": 0.108,
+  "ventaja": 0.048,
+  "prob_aprendida": 0.509,
   "acierto": null
  }
 }

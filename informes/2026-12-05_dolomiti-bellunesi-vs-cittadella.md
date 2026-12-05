@@ -1,10 +1,10 @@
 # Dolomiti Bellunesi – Cittadella
 **Serie C** · Girone A - 17 · 05/12/2026 14:30 (hora España) · Zugni Tauro
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:20_
+_Actualizadas: 05/12 04:14_
 
 - **1X2:** 1 **6.00**  ·  X **3.80**  ·  2 **1.45**
 - **Doble oportunidad:** 1X **2.40**  ·  12 **1.18**  ·  X2 **1.08**
@@ -26,6 +26,9 @@ _Actualizadas: 04/12 21:20_
     - 1,5: más **1.67** · menos **2.10**
     - 2,5: más **3.25** · menos **1.33**
     - 3,5: más **6.50** · menos **1.10**
+- **Córners más/menos:**
+    - 8,5: más **1.67** · menos **2.10**
+    - 9: más **1.95** · menos **1.85**
 - **1X2 descanso:** 1 **6.00**  ·  X **2.25**  ·  2 **2.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -39,6 +42,7 @@ _Actualizadas: 04/12 21:20_
 - **Win Both Halves:** 1 **26.00**  ·  2 **4.00**
 - **Results/Both Teams Score:** Home/Yes **12.00**  ·  Draw/Yes **6.00**  ·  Away/Yes **3.60**  ·  Home/No **10.00**  ·  Draw/No **10.00**  ·  Away/No **2.25**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **2.25**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.40**
 
 ## Estadísticas de equipo
 | | Dolomiti Bellunesi (total) | Dolomiti Bellunesi en casa | Cittadella (total) | Cittadella fuera |

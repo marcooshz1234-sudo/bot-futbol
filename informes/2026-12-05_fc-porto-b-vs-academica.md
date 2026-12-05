@@ -1,16 +1,16 @@
 # FC Porto B – Academica
 **Segunda Liga** · Regular Season - 13 · 05/12/2026 12:00 (hora España) · Estadio Dr. Jorge Sampaio
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:20_
+_Actualizadas: 05/12 04:14_
 
 - **1X2:** 1 **2.80**  ·  X **3.20**  ·  2 **2.20**
-- **Doble oportunidad:** 1X **1.53**  ·  12 **1.33**  ·  X2 **1.36**
+- **Doble oportunidad:** 1X **1.57**  ·  12 **1.33**  ·  X2 **1.36**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 0,5: más **1.06** · menos **10.00**
+    - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.28** · menos **3.50**
     - 2,5: más **1.95** · menos **1.85**
     - 3,5: más **3.40** · menos **1.30**
@@ -32,7 +32,7 @@ _Actualizadas: 04/12 21:20_
     - 9,5: más **1.73** · menos **2.00**
     - 10: más **1.88** · menos **1.92**
     - 10,5: más **2.10** · menos **1.67**
-- **Córners 1X2:** 1 **2.60**  ·  X **8.50**  ·  2 **1.62**
+- **Córners 1X2:** 1 **2.62**  ·  X **8.50**  ·  2 **1.62**
 - **1X2 descanso:** 1 **3.50**  ·  X **2.20**  ·  2 **3.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**

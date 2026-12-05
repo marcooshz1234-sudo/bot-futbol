@@ -1,12 +1,12 @@
 # FC Fredericia – Hvidovre
 **1. Division** · Regular Season - 17 · 06/12/2026 15:00 (hora España) · Monjasa Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 04/12 21:46._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 04:17._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:21_
+_Actualizadas: 05/12 04:16_
 
-- **1X2:** 1 **1.53**  ·  X **4.33**  ·  2 **5.50**
+- **1X2:** 1 **1.50**  ·  X **4.33**  ·  2 **5.75**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.20**  ·  X2 **2.50**
 - **Ambos marcan:** Sí **1.53**  ·  No **2.38**
 - **Goles más/menos:**
