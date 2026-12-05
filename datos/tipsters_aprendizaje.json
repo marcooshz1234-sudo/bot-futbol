@@ -73,7 +73,7 @@
    "prob_cuota": 0.111
   },
   "MERIDIANPICKS 🌐": {
-   "n": 14,
+   "n": 15,
    "verdes": 7,
    "rojos": 7,
    "nulos": 0,
@@ -142,6 +142,15 @@
    "resueltos_con_cuota": 6,
    "prob_cuota": 3.77
   },
+  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
+   "n": 8,
+   "verdes": 6,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": 3.96,
+   "resueltos_con_cuota": 7,
+   "prob_cuota": 4.029
+  },
   "MAX ANALISTA": {
    "n": 7,
    "verdes": 3,
@@ -159,15 +168,6 @@
    "unidades": -0.94,
    "resueltos_con_cuota": 3,
    "prob_cuota": 1.509
-  },
-  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
-   "n": 7,
-   "verdes": 6,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": 3.96,
-   "resueltos_con_cuota": 7,
-   "prob_cuota": 4.029
   },
   "PABLO ANALISTA": {
    "n": 5,
@@ -247,7 +247,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 44,
+   "n": 45,
    "verdes": 29,
    "rojos": 10,
    "nulos": 0,
@@ -265,7 +265,7 @@
    "prob_cuota": 12.68
   },
   "Match Winner Away": {
-   "n": 21,
+   "n": 22,
    "verdes": 14,
    "rojos": 7,
    "nulos": 0,
@@ -1316,6 +1316,24 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.565
   },
+  "Como": {
+   "n": 2,
+   "verdes": 1,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.3,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.769
+  },
+  "RB Leipzig": {
+   "n": 2,
+   "verdes": 1,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.7,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.588
+  },
   "Espanyol": {
    "n": 2,
    "verdes": 1,
@@ -1586,24 +1604,6 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.5
   },
-  "Como": {
-   "n": 1,
-   "verdes": 1,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.3,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.769
-  },
-  "RB Leipzig": {
-   "n": 1,
-   "verdes": 1,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.7,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.588
-  },
   "Bournemouth": {
    "n": 1,
    "verdes": 1,
@@ -1765,7 +1765,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 160,
+   "n": 162,
    "verdes": 79,
    "rojos": 28,
    "nulos": 0,
@@ -1857,7 +1857,7 @@
    "prob_cuota": 32.121
   },
   ">2,20": {
-   "n": 47,
+   "n": 48,
    "verdes": 7,
    "rojos": 4,
    "nulos": 0,
@@ -1866,7 +1866,7 @@
    "prob_cuota": 4.137
   },
   "1,80-2,20": {
-   "n": 39,
+   "n": 40,
    "verdes": 18,
    "rojos": 9,
    "nulos": 0,
@@ -1929,7 +1929,7 @@
    "prob_cuota": 7.233
   },
   "Bundesliga": {
-   "n": 18,
+   "n": 19,
    "verdes": 3,
    "rojos": 3,
    "nulos": 0,
@@ -1938,7 +1938,7 @@
    "prob_cuota": 1.998
   },
   "Serie A": {
-   "n": 12,
+   "n": 13,
    "verdes": 2,
    "rojos": 2,
    "nulos": 0,
@@ -2044,7 +2044,7 @@
    "prob_cuota": 33.321
   },
   "local": {
-   "n": 72,
+   "n": 73,
    "verdes": 42,
    "rojos": 21,
    "nulos": 0,
@@ -2053,7 +2053,7 @@
    "prob_cuota": 32.967
   },
   "visitante": {
-   "n": 52,
+   "n": 53,
    "verdes": 35,
    "rojos": 13,
    "nulos": 0,
@@ -2064,7 +2064,7 @@
  },
  "por_que": {
   "—": {
-   "n": 211,
+   "n": 213,
    "verdes": 69,
    "rojos": 41,
    "nulos": 0,
@@ -2138,7 +2138,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 278,
+   "n": 280,
    "verdes": 109,
    "rojos": 50,
    "nulos": 0,

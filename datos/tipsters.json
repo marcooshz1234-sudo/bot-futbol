@@ -7712,5 +7712,45 @@
    "cuota_bet365": 1.3,
    "prob_cuota": 0.654
   }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/173",
+  "dia": "2026-12-05",
+  "local": "RB Leipzig",
+  "visitante": "FSV Mainz 05",
+  "partido_id": 1575240,
+  "texto": "Gana el RB Leipzig",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 2.0,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Bundesliga",
+   "cuota_bet365": 1.55,
+   "prob_cuota": 0.5
+  }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11417",
+  "dia": "2026-12-05",
+  "local": "Monza",
+  "visitante": "Como",
+  "partido_id": 1550224,
+  "texto": "Gana el Como",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 2.25,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Serie A",
+   "cuota_bet365": 1.42,
+   "prob_cuota": 0.444
+  }
  }
 ]

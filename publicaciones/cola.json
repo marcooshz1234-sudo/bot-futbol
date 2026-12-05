@@ -4917,5 +4917,22 @@
     "foto_tg": "publicaciones/media/2026-12-05-pick-tip-1.tg.jpg",
     "enviado": "2026-12-05T14:05",
     "mensaje_id": 754
+  },
+  {
+    "id": "2026-12-05-pick-tip-2",
+    "fecha": "2026-12-05T14:36",
+    "texto": "Este nos encanta para hoy 🔥\n🧠 Esta va con cabeza: analizada\n\n🍀 Gana el Como @1,45\n\n⚽ Monza – Como · hoy 15:00",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [
+      "1550224|Match Winner|Away"
+    ],
+    "cuotas": [
+      1.45
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)"
   }
 ]
