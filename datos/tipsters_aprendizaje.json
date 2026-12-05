@@ -54,6 +54,15 @@
    "resueltos_con_cuota": 12,
    "prob_cuota": 6.961
   },
+  "MERIDIANPICKS 🌐": {
+   "n": 18,
+   "verdes": 7,
+   "rojos": 7,
+   "nulos": 0,
+   "unidades": 1.56,
+   "resueltos_con_cuota": 10,
+   "prob_cuota": 5.203
+  },
   "TipsPro🤙": {
    "n": 17,
    "verdes": 10,
@@ -62,15 +71,6 @@
    "unidades": 2.08,
    "resueltos_con_cuota": 9,
    "prob_cuota": 6.645
-  },
-  "MERIDIANPICKS 🌐": {
-   "n": 17,
-   "verdes": 7,
-   "rojos": 7,
-   "nulos": 0,
-   "unidades": 1.56,
-   "resueltos_con_cuota": 10,
-   "prob_cuota": 5.203
   },
   "Messi apuestas": {
    "n": 17,
@@ -247,7 +247,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 46,
+   "n": 47,
    "verdes": 29,
    "rojos": 10,
    "nulos": 0,
@@ -1768,11 +1768,18 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Lille": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 164,
+   "n": 165,
    "verdes": 79,
    "rojos": 28,
    "nulos": 0,
@@ -1873,7 +1880,7 @@
    "prob_cuota": 4.137
   },
   "1,80-2,20": {
-   "n": 40,
+   "n": 41,
    "verdes": 18,
    "rojos": 9,
    "nulos": 0,
@@ -1999,7 +2006,7 @@
    "prob_cuota": 0.444
   },
   "Ligue 1": {
-   "n": 2,
+   "n": 3,
    "verdes": 0,
    "rojos": 0,
    "nulos": 0,
@@ -2051,7 +2058,7 @@
    "prob_cuota": 33.321
   },
   "local": {
-   "n": 74,
+   "n": 75,
    "verdes": 42,
    "rojos": 21,
    "nulos": 0,
@@ -2071,7 +2078,7 @@
  },
  "por_que": {
   "—": {
-   "n": 215,
+   "n": 216,
    "verdes": 69,
    "rojos": 41,
    "nulos": 0,
@@ -2145,7 +2152,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 282,
+   "n": 283,
    "verdes": 109,
    "rojos": 50,
    "nulos": 0,

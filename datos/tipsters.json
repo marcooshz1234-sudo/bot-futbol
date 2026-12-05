@@ -7792,5 +7792,25 @@
    "cuota_bet365": 1.45,
    "prob_cuota": 0.159
   }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/178",
+  "dia": "2026-12-05",
+  "local": "Lille",
+  "visitante": "Auxerre",
+  "partido_id": 1552838,
+  "texto": "Gana el Lille",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 2.1,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Ligue 1",
+   "cuota_bet365": 1.42,
+   "prob_cuota": 0.476
+  }
  }
 ]
