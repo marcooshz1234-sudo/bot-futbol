@@ -1,10 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-25-loca-th-0400-hora|1635735|Away Player Shots|Bruno Fernandes - 2|Andrey Santos",
-  "clave|2026-11-25-loca-th-0500-x500|1635625|Anytime Goal Scorer|Alex Grimaldo|Pablo Barrios",
-  "clave|2026-11-25-loca-th-0500-x500|1635625|Total - Away|Over 0.5|P. Christiansen",
-  "clave|2026-11-25-loca-th-0500-x500|1635682|Away Player Shots|Lennart Karl - 3|M. Olise",
-  "clave|2026-11-25-loca-th-0500-x500|1635682|To Win Either Half|Home|S. Diaoune",
   "clave|2026-11-25-loca-th-0500-x500|1635703|Total - Away|Over 1.5|D. Malen",
   "clave|2026-11-25-loca-th-0700-reto|1635682|Anytime Goal Scorer|Lennart Karl|M. Olise",
   "clave|2026-11-25-loca-th-0700-reto|1635703|Total - Away|Over 1.5|D. Malen",
@@ -459,6 +454,7 @@
   "clave|2026-12-05-combi-partido-1575244|1575244|ShotOnTarget 1x2|Home|M. Gregoritsch",
   "clave|2026-12-05-escalera|1575240|Match Winner|Home|A. Nusa",
   "clave|2026-12-05-escalera|1575240|Match Winner|Home|B. Gruda",
+  "clave|2026-12-05-ganadores-ligue1|1552838|Match Winner|Home|S. Diaoune",
   "clave|2026-12-05-ganadores-premier|1557497|Match Winner|Home|L. Goretzka",
   "clave|2026-12-05-ganadores-premier|1557503|Match Winner|Home|K. Mainoo",
   "clave|2026-12-05-ganadores-resto|1550224|Match Winner|Away|Luis Milla",
@@ -481,6 +477,10 @@
   "clave|2026-12-05-loca-th-1100-escudos|1575240|Match Winner|Home|A. Nusa",
   "clave|2026-12-05-loca-th-1100-escudos|1575240|Match Winner|Home|B. Gruda",
   "clave|2026-12-05-loca-th-1300-escudos|1557497|Home Player Shots|Pau Torres - 1|L. Goretzka",
+  "clave|2026-12-05-loca-th-1600-escudos|1552838|Away Player Shots|Cameron Archer - 2|D. Namaso",
+  "clave|2026-12-05-loca-th-1600-escudos|1552838|Away Player Shots|Cameron Archer - 2|R. Faivre",
+  "clave|2026-12-05-loca-th-1600-escudos|1552838|Total - Away|Over 0.5|D. Namaso",
+  "clave|2026-12-05-loca-th-1600-escudos|1552838|Total - Away|Over 0.5|R. Faivre",
   "clave|2026-12-05-loca-th-noche-2230-duelo|1575244|Home Player Shots|Anton Kade - 3|M. Gregoritsch",
   "clave|2026-12-05-pick-seguro|1575244|Home Player Shots|Anton Kade - 3|M. Gregoritsch",
   "clave|2026-12-05-pick-tip-1|1575241|Match Winner|Home|E. Fernández",
@@ -4819,10 +4819,145 @@
    "equipos": {}
   },
   "1552838": {
-   "hora": "2026-12-05T16:35:28.718557+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-05T16:46:42.412929+01:00",
+   "xi": [
+    "B. Özer",
+    "M. Goffi",
+    "N. Ngoy",
+    "Alexsandro Ribeiro",
+    "C. Verdonk",
+    "N. Mukau",
+    "N. Bentaleb",
+    "B. André",
+    "E. Mbappé",
+    "A. Ueda",
+    "H. Haraldsson",
+    "P. Nardi",
+    "S. Diomandé",
+    "Mamoudou Cissokho",
+    "T. Siwe",
+    "M. Senaya",
+    "N. Ahamada",
+    "P. Ekwah",
+    "A. Piedfort",
+    "R. Labeau Lascary",
+    "R. Mandengue",
+    "C. Archer"
+   ],
+   "banquillo": [
+    "I. Cossier",
+    "S. Diaoune",
+    "O. Gill",
+    "O. Giroud",
+    "M. Kjærgaard",
+    "R. Perraud",
+    "G. Perrin",
+    "D. Bakwa",
+    "O. Sahraoui",
+    "M. Diop",
+    "C. Akpa",
+    "L. Dioubate",
+    "Youssef Khoudda",
+    "C. Makosso",
+    "L. Mezerette",
+    "F. Oppegård",
+    "Wei Xiangxin",
+    "Aristide Zossou"
+   ],
+   "equipos": {
+    "79": [
+     {
+      "n": "B. Özer",
+      "pos": "G"
+     },
+     {
+      "n": "M. Goffi",
+      "pos": "D"
+     },
+     {
+      "n": "N. Ngoy",
+      "pos": "D"
+     },
+     {
+      "n": "Alexsandro Ribeiro",
+      "pos": "D"
+     },
+     {
+      "n": "C. Verdonk",
+      "pos": "D"
+     },
+     {
+      "n": "N. Mukau",
+      "pos": "M"
+     },
+     {
+      "n": "N. Bentaleb",
+      "pos": "M"
+     },
+     {
+      "n": "B. André",
+      "pos": "M"
+     },
+     {
+      "n": "E. Mbappé",
+      "pos": "F"
+     },
+     {
+      "n": "A. Ueda",
+      "pos": "F"
+     },
+     {
+      "n": "H. Haraldsson",
+      "pos": "F"
+     }
+    ],
+    "108": [
+     {
+      "n": "P. Nardi",
+      "pos": "G"
+     },
+     {
+      "n": "S. Diomandé",
+      "pos": "D"
+     },
+     {
+      "n": "Mamoudou Cissokho",
+      "pos": "D"
+     },
+     {
+      "n": "T. Siwe",
+      "pos": "D"
+     },
+     {
+      "n": "M. Senaya",
+      "pos": "M"
+     },
+     {
+      "n": "N. Ahamada",
+      "pos": "M"
+     },
+     {
+      "n": "P. Ekwah",
+      "pos": "M"
+     },
+     {
+      "n": "A. Piedfort",
+      "pos": "M"
+     },
+     {
+      "n": "R. Labeau Lascary",
+      "pos": "M"
+     },
+     {
+      "n": "R. Mandengue",
+      "pos": "M"
+     },
+     {
+      "n": "C. Archer",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1550220": {
    "hora": "2026-12-05T16:41:33.873309+01:00",
