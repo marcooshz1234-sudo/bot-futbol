@@ -4434,11 +4434,11 @@
     "total": 21,
     "cuentas": {
       "verde": 3,
-      "rojo": 15,
+      "rojo": 17,
       "pendiente": 1,
-      "sin_datos": 2,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 3
+      "sin_resolver": 1
     },
     "combis": [
       {
@@ -4552,13 +4552,13 @@
       {
         "id": "2026-12-05-loca-th-noche-2200-lista-ambos",
         "titulo": "⚽ AMBOS MARCAN MAÑANA ⚽",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-05-loca-th-noche-2230-duelo",
         "titulo": "⚔️ EL DUELO DE TIROS ⚔️",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 2.29
       },
       {
@@ -4573,18 +4573,18 @@
       "rojo": 22,
       "total": 42
     },
-    "texto": "📊 BALANCE DEL VIERNES: 3 DE 18 EN VERDE 📊\n\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 🤑 LA CENTENARIA x52,89 🤑 · 52,89\n❌ 🤑 LA DE x47,37 🤑 · 47,37\n❌ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55\n❌ 💰🚀 COMBI x64,00 💰🚀 · 64,00\n❌ 🤑💸 COMBI x325 🤑💸\n❌ 🤑 LA MILLONARIA x1.058 🤑 · 1,06\n❌ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15\n❌ 🧨 COMBI x385 🧨\n❌ 🪜 Reto escalera · Día 1/7\n✅ SC Paderborn 07: más de 8,5 remates · 1,73\n❌ Ferran Torres: 3+ remates · 1,53\n✅ Sheffield Utd o empate · 1,57\n❌ Hoy hay partidazo: Toulouse 🆚 Paris Saint Germain 🇫🇷⭐\n❌ Uno bueno antes de que empiece 🔥 · 1,40\n✅ El Espanyol marca · 1,53\n❌ 🧨 COMBI POR 25,27 🧨 · 25,27\n❌ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 35,74\n❔ ⚽ AMBOS MARCAN MAÑANA ⚽ · faltan datos\n❔ ⚔️ EL DUELO DE TIROS ⚔️ · 2,29 · faltan datos\n⏳ 🚨 COMBI BRENTFORD – MANCHESTER CITY 🚨 · 10,57 · pendiente\n\n✅ 3 acertadas · ❌ 15 falladas · ⏳ 3 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 3 DE 20 EN VERDE 📊\n\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 🤑 LA CENTENARIA x52,89 🤑 · 52,89\n❌ 🤑 LA DE x47,37 🤑 · 47,37\n❌ 💶 RETO: DE 1€ A 1.553€ 💶 · 1,55\n❌ 💰🚀 COMBI x64,00 💰🚀 · 64,00\n❌ 🤑💸 COMBI x325 🤑💸\n❌ 🤑 LA MILLONARIA x1.058 🤑 · 1,06\n❌ 🤑💸 LA CENTENARIA x79,15 🤑💸 · 79,15\n❌ 🧨 COMBI x385 🧨\n❌ 🪜 Reto escalera · Día 1/7\n✅ SC Paderborn 07: más de 8,5 remates · 1,73\n❌ Ferran Torres: 3+ remates · 1,53\n✅ Sheffield Utd o empate · 1,57\n❌ Hoy hay partidazo: Toulouse 🆚 Paris Saint Germain 🇫🇷⭐\n❌ Uno bueno antes de que empiece 🔥 · 1,40\n✅ El Espanyol marca · 1,53\n❌ 🧨 COMBI POR 25,27 🧨 · 25,27\n❌ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 35,74\n❌ ⚽ AMBOS MARCAN MAÑANA ⚽\n❌ ⚔️ EL DUELO DE TIROS ⚔️ · 2,29\n⏳ 🚨 COMBI BRENTFORD – MANCHESTER CITY 🚨 · 10,57 · pendiente\n\n✅ 3 acertadas · ❌ 17 falladas · ⏳ 1 sin resolver"
   },
   "2026-12-05": {
     "dia": "2026-12-05",
     "total": 24,
     "cuentas": {
-      "verde": 0,
-      "rojo": 9,
+      "verde": 1,
+      "rojo": 14,
       "pendiente": 8,
-      "sin_datos": 7,
+      "sin_datos": 1,
       "no_jugo": 0,
-      "sin_resolver": 15
+      "sin_resolver": 9
     },
     "combis": [
       {
@@ -4626,13 +4626,13 @@
       {
         "id": "2026-12-05-loca-th-0600-tapados",
         "titulo": "🫣 LA DE LOS TAPADOS 🫣",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 10.09
       },
       {
         "id": "2026-12-05-loca-th-0700-x500",
         "titulo": "💰🚀 LA LOCURA DE x92,30 💰🚀",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 92.3
       },
       {
@@ -4656,13 +4656,13 @@
       {
         "id": "2026-12-05-pick-seguro",
         "titulo": "Anton Kade (FC Augsburg): 3+ tiros",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 1.5
       },
       {
         "id": "2026-12-05-escalera",
         "titulo": "🪜 Reto escalera · Día 1/7",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -4698,7 +4698,7 @@
       {
         "id": "2026-12-05-pick-tip-1",
         "titulo": "Gana el Bayer Leverkusen",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": 1.36
       },
       {
@@ -4710,7 +4710,7 @@
       {
         "id": "2026-12-05-combi-partido-1575244",
         "titulo": "Combi de 4 picks",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -4733,10 +4733,10 @@
       }
     ],
     "picks": {
-      "verde": 4,
-      "rojo": 10,
+      "verde": 12,
+      "rojo": 15,
       "total": 68
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 9 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🏆 PREMIER LEAGUE - GANADORES\n⏳ 🏆 LIGUE 1 - GANADORES · pendiente\n❌ 🤑 LA CENTENARIA x26,23 🤑 · 26,23\n❔ ⏳ TODO A LAS 15:30 ⏳ · 9,65 · faltan datos\n❌ 🧨 COMBI x17,06 🧨 · 17,06\n❔ 🫣 LA DE LOS TAPADOS 🫣 · 10,09 · faltan datos\n❔ 💰🚀 LA LOCURA DE x92,30 💰🚀 · 92,30 · faltan datos\n❌ ⚡ COMBI MONZA – COMO ⚡ · 6,19\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💥 COMBI CHELSEA – LIVERPOOL 💥 · 13,15\n❔ Anton Kade (FC Augsburg): 3+ tiros · 1,50 · faltan datos\n❔ 🪜 Reto escalera · Día 1/7 · faltan datos\n❌ Más de 1,5 goles en la 2ª parte del Racing Santander–Deportivo La Coruna · 1,73\n⏳ 🔥 COMBI ASTON VILLA – CRYSTAL PALACE 🔥 · 4,63 · pendiente\n⏳ Celta Vigo: más de 6,5 remates · 1,67 · pendiente\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n⏳ 🔥 COMBI EINTRACHT FRANKFURT – WERDER BREMEN 🔥 · 6,12 · pendiente\n❔ Gana el Bayer Leverkusen · 1,36 · faltan datos\n❌ Gana el Como · 1,45\n❔ Combi de 4 picks · faltan datos\n⏳ 💥 COMBI LILLE – AUXERRE 💥 · 4,31 · pendiente\n⏳ Jon Aramburu: comete 2+ faltas · 1,44 · pendiente\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 63,84 · pendiente\n\n✅ 0 acertadas · ❌ 9 falladas · ⏳ 15 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 1 DE 15 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🏆 PREMIER LEAGUE - GANADORES\n⏳ 🏆 LIGUE 1 - GANADORES · pendiente\n❌ 🤑 LA CENTENARIA x26,23 🤑 · 26,23\n❔ ⏳ TODO A LAS 15:30 ⏳ · 9,65 · faltan datos\n❌ 🧨 COMBI x17,06 🧨 · 17,06\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 10,09\n❌ 💰🚀 LA LOCURA DE x92,30 💰🚀 · 92,30\n❌ ⚡ COMBI MONZA – COMO ⚡ · 6,19\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💥 COMBI CHELSEA – LIVERPOOL 💥 · 13,15\n❌ Anton Kade (FC Augsburg): 3+ tiros · 1,50\n❌ 🪜 Reto escalera · Día 1/7\n❌ Más de 1,5 goles en la 2ª parte del Racing Santander–Deportivo La Coruna · 1,73\n⏳ 🔥 COMBI ASTON VILLA – CRYSTAL PALACE 🔥 · 4,63 · pendiente\n⏳ Celta Vigo: más de 6,5 remates · 1,67 · pendiente\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n⏳ 🔥 COMBI EINTRACHT FRANKFURT – WERDER BREMEN 🔥 · 6,12 · pendiente\n✅ Gana el Bayer Leverkusen · 1,36\n❌ Gana el Como · 1,45\n❌ Combi de 4 picks\n⏳ 💥 COMBI LILLE – AUXERRE 💥 · 4,31 · pendiente\n⏳ Jon Aramburu: comete 2+ faltas · 1,44 · pendiente\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 63,84 · pendiente\n\n✅ 1 acertadas · ❌ 14 falladas · ⏳ 9 sin resolver"
   }
 }

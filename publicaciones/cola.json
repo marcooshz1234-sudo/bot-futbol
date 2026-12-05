@@ -5076,5 +5076,28 @@
     "rojo_de": "2026-12-05-pick-seguro-3",
     "requiere_ok": true,
     "sin_instagram": true
+  },
+  {
+    "id": "2026-12-05-rojo-auto-2026-12-05-pick-seguro",
+    "fecha": "2026-12-05T17:40",
+    "texto": "Hoy no ha podido ser ❌\n\n❌ Anton Kade: 3+ tiros (FC Augsburg – 1. FC Köln 2–0)\n\nAquí se marcan también los fallos. Mañana volvemos con todo 💪",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "rojo",
+    "rojo_de": "2026-12-05-pick-seguro",
+    "requiere_ok": true,
+    "sin_instagram": true
+  },
+  {
+    "id": "2026-12-05-verde-auto-2026-12-05-pick-tip-1",
+    "fecha": "2026-12-05T17:40",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Gana el Bayer Leverkusen\n\n📈 Cuota @1,36\n\nOtra más pa' la saca familia 😎",
+    "foto": "publicaciones/media/2026-12-05-verde-auto-2026-12-05-pick-tip-1.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-05-pick-tip-1"
   }
 ]
