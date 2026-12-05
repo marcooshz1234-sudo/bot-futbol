@@ -22826,7 +22826,7 @@
   {
     "id": "2026-12-05-combi-tres",
     "fecha": "2026-12-05T13:30",
-    "texto": "Vamos con la combi del sábado familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇪🇸 Gana el Rayo Vallecano\n🇫🇷 Lens ve más de 1,5 tarjetas\n\n📈 Cuota @2,92",
+    "texto": "Vamos con la combi del sábado familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇪🇸 Gana el Rayo Vallecano\n🇫🇷 Lens ve más de 1,5 tarjetas\n\n📈 Cuota @3,01",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -22835,10 +22835,11 @@
       "1552837|Home Team Total Cards|Over 1.5"
     ],
     "cuotas": [
-      1.75,
+      1.8,
       1.67
     ],
-    "solo_redes": true
+    "solo_redes": true,
+    "cuotas_revisadas": "2026-12-05T12:01"
   },
   {
     "id": "2026-12-05-loca-th-1400-escudos",
