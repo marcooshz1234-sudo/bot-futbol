@@ -7812,5 +7812,25 @@
    "cuota_bet365": 1.42,
    "prob_cuota": 0.476
   }
+ },
+ {
+  "tipster": "TipsPro🤙",
+  "fuente": "-1001262785423/10316",
+  "dia": "2026-12-05",
+  "hora": "21:00",
+  "local": "Barcelona",
+  "visitante": "Celta Vigo",
+  "texto": "Crear apuesta: gana Barcelona + Celta menos de 2.5 goles + más de 2.5 goles en el partido",
+  "mercado": "Crear apuesta",
+  "opcion": "Gana Barcelona + Celta -2.5 goles + Más de 2.5 goles",
+  "cuota": 1.52,
+  "stake": null,
+  "combinada": "-1001262785423/10316",
+  "argumento": [
+   "El Barça en el Camp Nou suele pasar de los tres goles por partido",
+   "El Celta atraviesa una mala racha y cuesta verle sacando algo en Barcelona, aunque falte Lamine",
+   "El Barça concede algo atrás, pero eso casi nunca le cuesta el resultado"
+  ],
+  "argumento_propio": true
  }
 ]

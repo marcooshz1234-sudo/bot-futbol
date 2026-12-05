@@ -5128,5 +5128,20 @@
       "threads": "18449761483183104",
       "threads_enlace": "18005591205041902"
     }
+  },
+  {
+    "id": "2026-12-05-pick-tip-3",
+    "fecha": "2026-12-05T18:42",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n📊 Con datos detrás, nada de corazonadas\n\n🍀 Crear apuesta: gana Barcelona + Celta menos de 2.5 goles + más de 2.5 goles en el partido @1,52\n\n⚽ Barcelona – Celta Vigo · hoy 21:00\n\n👨‍💻 El Barça en el Camp Nou suele pasar de los tres goles por partido\n👨‍💻 El Celta atraviesa una mala racha y cuesta verle sacando algo en Barcelona, aunque falte Lamine\n👨‍💻 El Barça concede algo atrás, pero eso casi nunca le cuesta el resultado",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   }
 ]
