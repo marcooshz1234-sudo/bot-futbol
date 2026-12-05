@@ -24205,5 +24205,75 @@
     "cuotas": [
       1.57
     ]
+  },
+  {
+    "id": "2026-12-06-loca-th-noche-2100-x100",
+    "fecha": "2026-12-05T21:00",
+    "texto": "🤑 LA CENTENARIA x60,72 🤑\n\n🇮🇹 Genoa–Torino 12:30\n✅ ⚡ Genoa gana una parte\n🇮🇹 Lazio–Atalanta 15:00\n✅ 🚀 Lazio marca 2+\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton–Fulham 15:00\n✅ 🦵 Jarrad Branthwaite comete 1+ faltas · ✅ 🔒 Fulham o empate\n🇩🇪 FC Schalke 04–Borussia Dortmund 15:30\n✅ ⚡ Gana el Borussia Dortmund\n🇫🇷 Rennes–Stade Brestois 29 17:15\n✅ 🔁 Ambos marcan\n🇪🇸 Getafe–Valencia 18:30\n✅ 🌋 +1,5 goles\n🇮🇹 AC Milan–Parma 20:45\n✅ 💨 Enrico Del Prato: 1+ tiros\n\n🎯 CUOTA 60,72 aprox. 💎 10€ → 607€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1550221|To Win Either Half|Home",
+      "1550223|Total - Home|Over 1.5",
+      "1557501|Player Fouls Committed|Jarrad Branthwaite - 1",
+      "1557501|Double Chance|Draw/Away",
+      "1575246|Match Winner|Away",
+      "1552842|Both Teams Score|Yes",
+      "1570477|Goals Over/Under|Over 1.5",
+      "1550217|Away Player Shots|Enrico Del Prato - 1"
+    ],
+    "cuotas": [
+      1.67,
+      1.62,
+      2.0,
+      1.57,
+      1.62,
+      1.57,
+      1.57,
+      1.67
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 60.72,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-06-loca-th-noche-2200-escudos",
+    "fecha": "2026-12-05T22:00",
+    "texto": "💥 COMBI GENOA – TORINO 💥\n\n⭐ Genoa vs Torino · 12:30\n\n🎯 Johan Vasquez: 1+ tiros\n💣 +1,5 goles\n⚽ Torino marca\n💪 Genoa gana una parte\n\n🎯 CUOTA 5,05 aprox. 💎 10€ → 50,50€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550221|Home Player Shots|Johan Vasquez - 1",
+      "1550221|Goals Over/Under|Over 1.5",
+      "1550221|Total - Away|Over 0.5",
+      "1550221|To Win Either Half|Home"
+    ],
+    "cuotas": [
+      1.57,
+      1.4,
+      1.44,
+      1.67
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 5.05,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_redes": true,
+    "tarjeta": {
+      "local": "Genoa",
+      "visitante": "Torino",
+      "id_l": 495,
+      "id_v": 503,
+      "logo_l": "https://media.api-sports.io/football/teams/495.png",
+      "logo_v": "https://media.api-sports.io/football/teams/503.png",
+      "fecha": "2026-12-06T12:30",
+      "liga": "Serie A"
+    },
+    "cuota_total": 5.05,
+    "cuota_calculada": true
   }
 ]

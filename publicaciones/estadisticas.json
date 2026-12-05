@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05 19:50",
+ "actualizado": "2026-12-05 20:01",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 572,
-   "hoy": -1,
+   "seguidores": 571,
+   "hoy": -2,
    "serie": [
     562,
     569,
@@ -50,17 +50,17 @@
     571,
     575,
     573,
-    572
+    571
    ]
   }
  },
- "total": 5093,
- "total_hoy": 2,
+ "total": 5092,
+ "total_hoy": 1,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "20:00",
+  "hora": "20:10",
   "dia": "2026-12-05",
-  "titulo": "Combi de tiros · brentford vs manchest"
+  "titulo": "Os dejo la combi del napoli – lecce"
  },
  "ayer": {
   "aciertos": 3,
@@ -332,7 +332,7 @@
    "instagram": 59,
    "threads": 4461,
    "facebook": 1,
-   "telegram": 572
+   "telegram": 571
   }
  },
  "tipos_instagram": {

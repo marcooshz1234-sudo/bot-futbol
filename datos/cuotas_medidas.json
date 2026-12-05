@@ -8827,5 +8827,39 @@
     1.0
    ]
   ]
+ },
+ {
+  "id": "2026-12-06-loca-th-noche-2200-escudos",
+  "fecha": "2026-12-05T22:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1550221|Home Player Shots|Johan Vasquez - 1",
+   "1550221|Goals Over/Under|Over 1.5",
+   "1550221|Total - Away|Over 0.5",
+   "1550221|To Win Either Half|Home"
+  ],
+  "cuotas": [
+   1.57,
+   1.4,
+   1.44,
+   1.67
+  ],
+  "real": 5.05,
+  "multiplicando": 5.286,
+  "aj": 0.8157663734931666,
+  "parejas": [
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
  }
 ]
