@@ -83,7 +83,7 @@
    "justa": 1.49,
    "ev": 0.005,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Trento",
@@ -94,18 +94,7 @@
    "justa": 2.09,
    "ev": 0.002,
    "fuente": "las otras casas",
-   "edad_h": 2.8
-  },
-  {
-   "local": "Sparta Rotterdam",
-   "visitante": "NEC Nijmegen",
-   "inicio": "2026-12-05T18:45",
-   "texto": "Sparta Rotterdam marca 2 o más",
-   "cuota": 2.0,
-   "justa": 2.01,
-   "ev": -0.003,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 3.1
   },
   {
    "local": "Tenerife",
@@ -116,7 +105,7 @@
    "justa": 1.81,
    "ev": -0.004,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Giana Erminio",
@@ -127,18 +116,7 @@
    "justa": 2.22,
    "ev": -0.009,
    "fuente": "las otras casas",
-   "edad_h": 2.8
-  },
-  {
-   "local": "Sparta Rotterdam",
-   "visitante": "NEC Nijmegen",
-   "inicio": "2026-12-05T18:45",
-   "texto": "Más de 1,5 goles en la 2ª parte del Sparta Rotterdam–NEC Nijmegen",
-   "cuota": 1.62,
-   "justa": 1.64,
-   "ev": -0.014,
-   "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 3.1
   },
   {
    "local": "Trento",
@@ -149,7 +127,7 @@
    "justa": 1.86,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 2.8
+   "edad_h": 3.1
   },
   {
    "local": "Sporting Gijon",
@@ -160,11 +138,22 @@
    "justa": 1.86,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 2.7
+   "edad_h": 3.1
+  },
+  {
+   "local": "Tenerife",
+   "visitante": "Eldense",
+   "inicio": "2026-12-05T21:00",
+   "texto": "Ambos marcan en Tenerife–Eldense",
+   "cuota": 2.1,
+   "justa": 2.14,
+   "ev": -0.02,
+   "fuente": "las otras casas",
+   "edad_h": 0.4
   }
  ],
  "ultima": {
-  "hora": "2026-12-05T18:08",
+  "hora": "2026-12-05T18:30",
   "revisadas": 0,
   "mejor": null
  },
