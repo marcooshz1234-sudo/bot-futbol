@@ -21692,6 +21692,12 @@
   "1570477": [
    {
     "equipo": 546,
+    "jugador": "D. Carvajal",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 546,
     "jugador": "Juanmi",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
@@ -21701,12 +21707,6 @@
     "jugador": "C. Uche",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 546,
-    "jugador": "D. Carvajal",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
    },
    {
     "equipo": 532,
@@ -21866,7 +21866,7 @@
   ],
   "1575558": []
  },
- "ultima": "2026-12-05T16:41:35.013033+01:00",
+ "ultima": "2026-12-05T17:15:52.390250+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

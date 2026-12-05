@@ -80,21 +80,10 @@
    "inicio": "2026-12-05T19:00",
    "texto": "CFR 1907 Cluj marca",
    "cuota": 1.5,
-   "justa": 1.46,
-   "ev": 0.024,
+   "justa": 1.49,
+   "ev": 0.005,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
-  },
-  {
-   "local": "CFR 1907 Cluj",
-   "visitante": "Rapid",
-   "inicio": "2026-12-05T19:00",
-   "texto": "CFR 1907 Cluj o empate",
-   "cuota": 1.83,
-   "justa": 1.8,
-   "ev": 0.016,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Trento",
@@ -105,7 +94,7 @@
    "justa": 2.09,
    "ev": 0.002,
    "fuente": "las otras casas",
-   "edad_h": 1.4
+   "edad_h": 1.9
   },
   {
    "local": "Sparta Rotterdam",
@@ -116,7 +105,7 @@
    "justa": 2.01,
    "ev": -0.003,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Giana Erminio",
@@ -127,18 +116,7 @@
    "justa": 2.22,
    "ev": -0.009,
    "fuente": "las otras casas",
-   "edad_h": 1.4
-  },
-  {
-   "local": "Tenerife",
-   "visitante": "Eldense",
-   "inicio": "2026-12-05T21:00",
-   "texto": "Eldense o empate",
-   "cuota": 1.8,
-   "justa": 1.82,
-   "ev": -0.011,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 1.9
   },
   {
    "local": "Sparta Rotterdam",
@@ -149,7 +127,7 @@
    "justa": 1.64,
    "ev": -0.014,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Trento",
@@ -160,11 +138,33 @@
    "justa": 1.86,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 1.4
+   "edad_h": 1.9
+  },
+  {
+   "local": "Sporting Gijon",
+   "visitante": "Granada CF",
+   "inicio": "2026-12-06T18:30",
+   "texto": "Ambos marcan en Sporting Gijon–Granada CF",
+   "cuota": 1.83,
+   "justa": 1.86,
+   "ev": -0.019,
+   "fuente": "las otras casas",
+   "edad_h": 1.9
+  },
+  {
+   "local": "Tenerife",
+   "visitante": "Eldense",
+   "inicio": "2026-12-05T21:00",
+   "texto": "Ambos marcan en Tenerife–Eldense",
+   "cuota": 2.1,
+   "justa": 2.14,
+   "ev": -0.02,
+   "fuente": "las otras casas",
+   "edad_h": 1.9
   }
  ],
  "ultima": {
-  "hora": "2026-12-05T16:49",
+  "hora": "2026-12-05T17:17",
   "revisadas": 0,
   "mejor": null
  },
