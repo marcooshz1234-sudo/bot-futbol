@@ -1151,5 +1151,10 @@
   "2026-12-05-escalera": {
     "enviado": "2026-12-05T11:00",
     "mensaje_id": 751
+  },
+  "2026-12-05-pick-seguro-3": {
+    "enviado": "2026-12-05T12:33",
+    "mensaje_id": 752,
+    "foto_tg": "publicaciones/media/2026-12-05-pick-seguro-3.tg.jpg"
   }
 }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05 12:18",
+ "actualizado": "2026-12-05 12:33",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4463,
-   "hoy": 5,
+   "seguidores": 4462,
+   "hoy": 4,
    "serie": [
     4353,
     4430,
@@ -24,7 +24,7 @@
     4448,
     4450,
     4458,
-    4463
+    4462
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5096,
- "total_hoy": 5,
+ "total": 5095,
+ "total_hoy": 4,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:30",
+  "hora": "13:00",
   "dia": "2026-12-05",
-  "titulo": "Os dejo el pick, familia"
+  "titulo": "Combi aston villa – crystal palace"
  },
  "ayer": {
   "aciertos": 3,
@@ -330,7 +330,7 @@
   },
   "2026-12-05": {
    "instagram": 59,
-   "threads": 4463,
+   "threads": 4462,
    "facebook": 1,
    "telegram": 573
   }

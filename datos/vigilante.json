@@ -104,7 +104,8 @@
   "prensa-1557504-410e2e87": "2026-12-05T04:35",
   "prensa-1557506-a8e604f3": "2026-12-05T04:35",
   "prensa-1570476-ea9fe7ad": "2026-12-05T08:53",
-  "redes-2026-12-05-loca-th-1100-escudos-threads-instagram": "2026-12-05T11:26"
+  "redes-2026-12-05-loca-th-1100-escudos-threads-instagram": "2026-12-05T11:26",
+  "redes-2026-12-05-combi-500-threads-instagram": "2026-12-05T12:33"
  },
  "abiertos": [
   {
@@ -112,12 +113,16 @@
    "t": "⏰ No ha salido en threads ni instagram (11:00): ⚡ COMBI RB LEIPZIG – FSV MAINZ 05 ⚡"
   },
   {
-   "clave": "repe-2026-12-05-1570479|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)"
+   "clave": "redes-2026-12-05-combi-500-threads-instagram",
+   "t": "⏰ No ha salido en threads ni instagram (12:00): Vamos con la combi del día familia 🔥"
   },
   {
    "clave": "repe-2026-12-05-1557500|Away Player Shots|Virgil van Dijk - 1",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, loca-th-1000-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-05-1570479|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)"
   },
   {
    "clave": "repe-2026-12-05-1575240|Both Teams Score|Yes",
@@ -164,8 +169,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T12:19",
+ "revisado": "2026-12-05T12:33",
  "historial": [
+  {
+   "hora": "2026-12-05T12:33",
+   "t": "⏰ No ha salido en threads ni instagram (12:00): Vamos con la combi del día familia 🔥",
+   "k": "redes-2026-12-05-combi-500-threads-instagram"
+  },
   {
    "hora": "2026-12-05T11:26",
    "t": "⏰ No ha salido en threads ni instagram (11:00): ⚡ COMBI RB LEIPZIG – FSV MAINZ 05 ⚡",
@@ -460,11 +470,6 @@
    "hora": "2026-12-04T00:37",
    "t": "📰 Bournemouth–Hull City: «Marco Rose: Alex Scott estará listo para el Hull City; Junior Kroupi aún no está al 100%» (AllFootball) · tenemos 1 post(s) de este partido: ganadores-premier",
    "k": "prensa-1557498-18e1ba5e"
-  },
-  {
-   "hora": "2026-12-04T00:37",
-   "t": "📏 Regla (estrella): Match Winner|Home: a ese equipo le falta su estrella · «Vamos con la combi del día familia 🔥» (12:00)",
-   "k": "regla-estrella-2026-12-05-combi-500"
   }
  ]
 }

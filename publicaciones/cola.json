@@ -4873,5 +4873,31 @@
       "instagram": "18123002977963876",
       "threads": "18084955841426621"
     }
+  },
+  {
+    "id": "2026-12-05-combi-larga-b",
+    "fecha": "2026-12-05T12:32",
+    "texto": "💣 SEGUNDA COMBI LARGA DEL DÍA · 12 PARTIDOS 💣\n\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Middlesbrough — BTTS\n➡️ 🇪🇸 Racing Santander — Ambos tarjeta\n➡️ 🇮🇹 Monza — BTTS\n➡️ 🇩🇪 Bayer Leverkusen — Win\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Leeds — Win\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Wolves — Over 1.5\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Norwich — X1\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Birmingham — X2\n➡️ 🇷🇴 Arges Pitesti — X2\n➡️ 🇪🇸 Sabadell — X1\n➡️ 🇵🇹 Nacional — Over 2.5\n\n📈 Cuota @55,08 aprox.\n💶 10€ → 551€\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "texto_threads": "💣 SEGUNDA COMBI LARGA DEL DÍA · 12 PARTIDOS 💣\n\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Middlesbrough — BTTS\n➡️ 🇪🇸 Racing Santander — Ambos tarjeta\n➡️ 🇮🇹 Monza — BTTS\n➡️ 🇩🇪 Bayer Leverkusen — Win\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester United — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Leeds — Win\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Wolves — Over 1.5\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Norwich — X1\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Birmingham — X2\n➡️ 🇷🇴 Arges Pitesti — X2\n➡️ 🇪🇸 Sabadell — X1\n➡️ 🇵🇹 Nacional — Over 2.5\n\n📈 Cuota @55,08 aprox.\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "solo_en": [
+      "threads",
+      "instagram"
+    ],
+    "sel": [],
+    "cuotas": [],
+    "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
+    "nota": "patas: 1563304|Both Teams Score|Yes · 1570479|Ambos tarjeta|Sí · 1550224|Both Teams Score|Yes · 1575241|Match Winner|Home · 1557503|Both Teams Score|Yes · 1557502|Match Winner|Home · 1563310|Goals Over/Under|Over 1.5 · 1563305|Double Chance|Home/Draw · 1563303|Double Chance|Draw/Away · 1565320|Double Chance|Draw/Away · 1570056|Double Chance|Home/Draw · 1575559|Goals Over/Under|Over 2.5",
+    "redes": {
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    },
+    "errores_redes": {
+      "threads": "400: An unknown error occurred",
+      "instagram": "contenedor ERROR: ERROR"
+    }
   }
 ]
