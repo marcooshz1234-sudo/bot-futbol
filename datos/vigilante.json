@@ -120,10 +120,6 @@
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575241, loca-th-0400-hora, loca-th-0500-x50)"
   },
   {
-   "clave": "prensa-1552838-HKane",
-   "t": "📰 Lille–Auxerre: «El Bayern tira de tercer portero con las bajas de Harry Kane, Jamal Musiala y Joshua Kimmich» (Lente Desportiva) · tenemos 3 post(s) de este partido: ganadores-ligue1, loca-th-1600-escudos, loca-th-1700-empates"
-  },
-  {
    "clave": "prensa-1550225-ff650cbd",
    "t": "📰 Napoli–Lecce: «De Bruyne sigue en duda en Napoli para el partido ante Lecce» (懂球帝) · tenemos 3 post(s) de este partido: ganadores-resto, pick-seguro-2, loca-th-1900-reto"
   },
@@ -152,6 +148,10 @@
    "t": "📰 Aston Villa–Crystal Palace: «Frank confirma a Wharton para el Crystal Palace-Aston Villa; Mitchell y Tomiyasu, en duda» (懂球帝) · tenemos 2 post(s) de este partido: loca-th-0700-x500, loca-th-1300-escudos"
   },
   {
+   "clave": "prensa-1552838-HKane",
+   "t": "📰 Lille–Auxerre: «El Bayern tira de tercer portero con las bajas de Harry Kane, Jamal Musiala y Joshua Kimmich» (Lente Desportiva) · tenemos 2 post(s) de este partido: loca-th-1600-escudos, loca-th-1700-empates"
+  },
+  {
    "clave": "regla-escudos-2026-12-05-combi-partido-1575241",
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Os dejo la combi del Bayer Leverkusen – Borussia M» (14:55)"
   },
@@ -164,7 +164,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T01:52",
+ "revisado": "2026-12-05T02:02",
  "historial": [
   {
    "hora": "2026-12-05T00:07",
