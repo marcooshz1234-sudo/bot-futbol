@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-05",
- "generado": "2026-12-05T21:28+01:00",
+ "generado": "2026-12-05T22:01+01:00",
  "rango": [
   "2026-12-05",
   "2026-12-08"
@@ -24,12 +24,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/13976.png"
     },
     {
-     "sel": "1635744|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.53,
-     "p": 0.774,
-     "dato": "2,8 goles de media en las segundas partes de los dos",
-     "nota": 0.860076059837216,
+     "sel": "1635744|Total - Home|Over 1.5",
+     "texto": "Viking marca 2 o más",
+     "cuota": 1.73,
+     "p": 0.735,
+     "dato": "marca 3,3 por partido y el rival encaja 1,9",
+     "nota": 0.8257045978064053,
      "partido": "Viking–Feyenoord",
      "hora": "2026-12-08T18:45",
      "logo_l": "https://media.api-sports.io/football/teams/759.png",
@@ -104,8 +104,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/228.png"
     }
    ],
-   "cuota": 25.38,
-   "media": 0.9045052895926029,
+   "cuota": 28.7,
+   "media": 0.8995950807310585,
    "dia": "2026-12-08"
   }
  ],
@@ -218,15 +218,15 @@
     {
      "sel": "1570477|Total - Home|Over 0.5",
      "texto": "Getafe marca",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "p": 0.721,
      "dato": "marca 1,3 por partido y el rival encaja 0,8",
-     "nota": 0.705023004404941,
+     "nota": 0.7274350397508815,
      "partido": "Getafe–Valencia",
      "hora": "2026-12-06T18:30"
     }
    ],
-   "cuota": 2.2
+   "cuota": 2.26
   },
   {
    "equipo": "Valencia",
@@ -238,25 +238,25 @@
     {
      "sel": "1570477|Total - Away|Over 0.5",
      "texto": "Valencia marca",
-     "cuota": 1.53,
+     "cuota": 1.5,
      "p": 0.836,
      "dato": "marca 1,8 por partido y el rival encaja 1,4",
-     "nota": 0.9704158347588826,
+     "nota": 0.9638683914039912,
      "partido": "Getafe–Valencia",
      "hora": "2026-12-06T18:30"
     },
     {
      "sel": "1570477|Double Chance|Draw/Away",
      "texto": "Valencia o empate",
-     "cuota": 1.53,
+     "cuota": 1.44,
      "p": 0.753,
      "dato": "Valencia: VVVVE en sus últimos 5",
-     "nota": 0.8235817820228964,
+     "nota": 0.7836830963622561,
      "partido": "Getafe–Valencia",
      "hora": "2026-12-06T18:30"
     }
    ],
-   "cuota": 2.34
+   "cuota": 2.16
   },
   {
    "equipo": "Atletico Madrid",
@@ -1079,14 +1079,44 @@
      "sel": "1635749|Total - Away|Over 0.5",
      "texto": "Sabah FA marca",
      "cuota": 1.62,
-     "p": 0.799,
-     "dato": "marca 1,2 por partido y el rival encaja 1,8",
-     "nota": 0.9219761713695683,
+     "p": 0.794,
+     "dato": "marca 1,2 por partido y el rival encaja 1,7",
+     "nota": 0.9133988147081821,
      "partido": "Villarreal–Sabah FA",
      "hora": "2026-12-08T18:45"
     }
    ],
    "cuota": 4.38
+  },
+  {
+   "equipo": "Viking",
+   "liga": "Champions League",
+   "partido": "Viking–Feyenoord",
+   "hora": "2026-12-08T18:45",
+   "logo": "https://media.api-sports.io/football/teams/759.png",
+   "patas": [
+    {
+     "sel": "1635744|Total - Home|Over 1.5",
+     "texto": "Viking marca 2 o más",
+     "cuota": 1.73,
+     "p": 0.735,
+     "dato": "marca 3,3 por partido y el rival encaja 1,9",
+     "nota": 0.8257045978064053,
+     "partido": "Viking–Feyenoord",
+     "hora": "2026-12-08T18:45"
+    },
+    {
+     "sel": "1635744|Double Chance|Home/Draw",
+     "texto": "Viking o empate",
+     "cuota": 1.57,
+     "p": 0.686,
+     "dato": "Viking: VEV en sus últimos 5",
+     "nota": 0.7105832170794556,
+     "partido": "Viking–Feyenoord",
+     "hora": "2026-12-08T18:45"
+    }
+   ],
+   "cuota": 2.72
   },
   {
    "equipo": "RB Leipzig",
@@ -1279,10 +1309,10 @@
     {
      "sel": "1570477|Total - Away|Over 0.5",
      "texto": "Valencia marca",
-     "cuota": 1.53,
+     "cuota": 1.5,
      "p": 0.836,
      "dato": "marca 1,8 por partido y el rival encaja 1,4",
-     "nota": 0.9704158347588826,
+     "nota": 0.9638683914039912,
      "partido": "Getafe–Valencia",
      "hora": "2026-12-06T18:30",
      "liga": "LaLiga",
@@ -1333,7 +1363,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 440.63,
+   "cuota": 431.99,
    "prob": 0.055
   },
   {
@@ -1446,10 +1476,10 @@
     {
      "sel": "1570477|Total - Away|Over 0.5",
      "texto": "Valencia marca",
-     "cuota": 1.53,
+     "cuota": 1.5,
      "p": 0.836,
      "dato": "marca 1,8 por partido y el rival encaja 1,4",
-     "nota": 0.9704158347588826,
+     "nota": 0.9638683914039912,
      "partido": "Getafe–Valencia",
      "hora": "2026-12-06T18:30",
      "liga": "LaLiga",
@@ -1472,7 +1502,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 32.48,
+   "cuota": 31.84,
    "prob": 0.248,
    "clave": "dia-2026-12-06-a",
    "titulo": "📅 La del domingo · A",
@@ -2056,12 +2086,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/494.png"
     },
     {
-     "sel": "1570477|Double Chance|Draw/Away",
-     "texto": "Valencia o empate",
-     "cuota": 1.53,
-     "p": 0.753,
-     "dato": "Valencia: VVVVE en sus últimos 5",
-     "nota": 0.8235817820228964,
+     "sel": "1570477|Goals Over/Under - Second Half|Over 0.5",
+     "texto": "Gol en la 2ª parte",
+     "cuota": 1.4,
+     "p": 0.761,
+     "dato": "1,4 goles de media en las segundas partes de los dos",
+     "nota": 0.7731748321856172,
      "partido": "Getafe–Valencia",
      "hora": "2026-12-06T18:30",
      "liga": "LaLiga",
@@ -2111,7 +2141,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 548.68,
+   "cuota": 502.06,
    "prob": 0.021
   },
   {
@@ -2139,9 +2169,9 @@
      "sel": "1635744|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte",
      "cuota": 1.53,
-     "p": 0.774,
-     "dato": "2,8 goles de media en las segundas partes de los dos",
-     "nota": 0.860076059837216,
+     "p": 0.751,
+     "dato": "2,7 goles de media en las segundas partes de los dos",
+     "nota": 0.8201143990530642,
      "partido": "Viking–Feyenoord",
      "hora": "2026-12-08T18:45",
      "liga": "Champions League",
@@ -2250,7 +2280,7 @@
     }
    ],
    "cuota": 57.77,
-   "prob": 0.082
+   "prob": 0.079
   },
   {
    "patas": [
@@ -2258,9 +2288,9 @@
      "sel": "1635744|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte",
      "cuota": 1.53,
-     "p": 0.774,
-     "dato": "2,8 goles de media en las segundas partes de los dos",
-     "nota": 0.860076059837216,
+     "p": 0.751,
+     "dato": "2,7 goles de media en las segundas partes de los dos",
+     "nota": 0.8201143990530642,
      "partido": "Viking–Feyenoord",
      "hora": "2026-12-08T18:45",
      "liga": "Champions League",
@@ -2382,7 +2412,7 @@
     }
    ],
    "cuota": 37.46,
-   "prob": 0.091,
+   "prob": 0.089,
    "clave": "dia-2026-12-08-a",
    "titulo": "📅 La del martes · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -2394,8 +2424,8 @@
      "sel": "1635749|Results/Both Teams Score|Home/Yes",
      "texto": "Gana Villarreal y ambos marcan",
      "cuota": 2.2,
-     "p": 0.343,
-     "dato": "Villarreal: VDDEV en sus últimos 5 · se esperan 1,8-1,5 goles",
+     "p": 0.352,
+     "dato": "Villarreal: VVDDE en sus últimos 5 · se esperan 1,9-1,4 goles",
      "partido": "Villarreal–Sabah FA",
      "hora": "2026-12-08T18:45",
      "liga": "Champions League",
@@ -2428,7 +2458,7 @@
     }
    ],
    "cuota": 12.1,
-   "prob": 0.055,
+   "prob": 0.057,
    "clave": "tema-2026-12-08-gana_btts",
    "titulo": "⚽🏆 Gana y ambos marcan · martes",
    "expl": "El favorito gana y marcan los dos · @10-15",
@@ -2440,8 +2470,8 @@
      "sel": "1635744|Both Teams Score|Yes",
      "texto": "Ambos marcan (Viking–Feyenoord)",
      "cuota": 1.36,
-     "p": 0.762,
-     "dato": "marcan los dos en el 100% y el 67% de sus partidos",
+     "p": 0.748,
+     "dato": "marcan los dos en el 100% y el 60% de sus partidos",
      "partido": "Viking–Feyenoord",
      "hora": "2026-12-08T18:45",
      "liga": "Champions League",
@@ -2452,8 +2482,8 @@
      "sel": "1635749|Both Teams Score|Yes",
      "texto": "Ambos marcan (Villarreal–Sabah FA)",
      "cuota": 1.7,
-     "p": 0.582,
-     "dato": "marcan los dos en el 50% y el 67% de sus partidos",
+     "p": 0.59,
+     "dato": "marcan los dos en el 56% y el 67% de sus partidos",
      "partido": "Villarreal–Sabah FA",
      "hora": "2026-12-08T18:45",
      "liga": "Champions League",
@@ -2476,8 +2506,8 @@
      "sel": "1635696|Both Teams Score|Yes",
      "texto": "Ambos marcan (Manchester United–RB Leipzig)",
      "cuota": 1.36,
-     "p": 0.709,
-     "dato": "marcan los dos en el 56% y el 73% de sus partidos",
+     "p": 0.713,
+     "dato": "marcan los dos en el 60% y el 73% de sus partidos",
      "partido": "Manchester United–RB Leipzig",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2512,8 +2542,8 @@
      "sel": "1635618|Both Teams Score|Yes",
      "texto": "Ambos marcan (Aston Villa–Paris Saint Germain)",
      "cuota": 1.44,
-     "p": 0.665,
-     "dato": "marcan los dos en el 67% y el 70% de sus partidos",
+     "p": 0.674,
+     "dato": "marcan los dos en el 70% y el 70% de sus partidos",
      "partido": "Aston Villa–Paris Saint Germain",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2522,7 +2552,7 @@
     }
    ],
    "cuota": 12.02,
-   "prob": 0.071,
+   "prob": 0.072,
    "clave": "tema-2026-12-08-btts",
    "titulo": "⚽⚽ Ambos marcan · martes",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -2553,9 +2583,9 @@
      "sel": "1635744|Both Teams Score|Yes",
      "texto": "Ambos marcan (Viking–Feyenoord)",
      "cuota": 1.36,
-     "p": 0.762,
-     "dato": "marcan los dos en el 100% y el 67% de sus partidos",
-     "nota": 0.762,
+     "p": 0.748,
+     "dato": "marcan los dos en el 100% y el 60% de sus partidos",
+     "nota": 0.748,
      "partido": "Viking–Feyenoord",
      "hora": "2026-12-08T18:45",
      "liga": "Champions League",
@@ -2564,14 +2594,14 @@
      "solo_todo": true
     },
     {
-     "sel": "1635696|Away Player Shots|Willi Orban - 1",
-     "texto": "Willi Orban: 1+ remate",
-     "cuota": 1.57,
+     "sel": "1635696|Home Player Shots|Bruno Fernandes - 3",
+     "texto": "Bruno Fernandes: 3+ remates",
+     "cuota": 1.62,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,18 por 90' (1-2-0-2-1-1)",
-     "nota": 0.9140000000000001,
-     "equipo": "RB Leipzig",
-     "lado": "V",
+     "dato": "cumple 5/6 siendo titular · 3,51 por 90' (1-4-3-5-3-5)",
+     "nota": 0.9240000000000002,
+     "equipo": "Manchester United",
+     "lado": "L",
      "partido": "Manchester United–RB Leipzig",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2661,8 +2691,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 56.71,
-   "prob": 0.046
+   "cuota": 58.52,
+   "prob": 0.045
   },
   {
    "clave": "todo-2026-12-08-3",
@@ -2674,9 +2704,9 @@
      "sel": "1635749|Total - Away|Over 0.5",
      "texto": "Sabah FA marca",
      "cuota": 1.62,
-     "p": 0.799,
-     "dato": "marca 1,2 por partido y el rival encaja 1,8",
-     "nota": 0.9219761713695683,
+     "p": 0.794,
+     "dato": "marca 1,2 por partido y el rival encaja 1,7",
+     "nota": 0.9133988147081821,
      "partido": "Villarreal–Sabah FA",
      "hora": "2026-12-08T18:45",
      "liga": "Champions League",
@@ -2687,14 +2717,29 @@
      "sel": "1635744|Total - Home|Over 1.5",
      "texto": "Viking marca 2 o más",
      "cuota": 1.73,
-     "p": 0.745,
-     "dato": "marca 3,3 por partido y el rival encaja 2,0",
-     "nota": 0.8432727587455613,
+     "p": 0.735,
+     "dato": "marca 3,3 por partido y el rival encaja 1,9",
+     "nota": 0.8257045978064053,
      "partido": "Viking–Feyenoord",
      "hora": "2026-12-08T18:45",
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/759.png",
      "logo_v": "https://media.api-sports.io/football/teams/209.png"
+    },
+    {
+     "sel": "1635696|Away Player Shots|Willi Orban - 1",
+     "texto": "Willi Orban: 1+ remate",
+     "cuota": 1.57,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,18 por 90' (1-2-0-2-1-1)",
+     "nota": 0.9140000000000001,
+     "equipo": "RB Leipzig",
+     "lado": "V",
+     "partido": "Manchester United–RB Leipzig",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/33.png",
+     "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
      "sel": "1635615|Match Winner|Home",
@@ -2710,19 +2755,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/228.png"
     },
     {
-     "sel": "1635696|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.53,
-     "p": 0.745,
-     "dato": "2,7 goles de media en las segundas partes de los dos",
-     "nota": 0.8087809218155044,
-     "partido": "Manchester United–RB Leipzig",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/33.png",
-     "logo_v": "https://media.api-sports.io/football/teams/173.png"
-    },
-    {
      "sel": "1635626|Both Teams Score|Yes",
      "texto": "Ambos marcan (Barcelona–Manchester City)",
      "cuota": 1.28,
@@ -2735,6 +2767,19 @@
      "logo_l": "https://media.api-sports.io/football/teams/529.png",
      "logo_v": "https://media.api-sports.io/football/teams/50.png",
      "solo_todo": true
+    },
+    {
+     "sel": "1635618|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.44,
+     "p": 0.703,
+     "dato": "más de 2,5 goles en el 70% y el 80% de sus partidos",
+     "nota": 0.6971667463571211,
+     "partido": "Aston Villa–Paris Saint Germain",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/66.png",
+     "logo_v": "https://media.api-sports.io/football/teams/85.png"
     },
     {
      "sel": "1635699|Both Teams Score|Yes",
@@ -2765,20 +2810,6 @@
      "solo_todo": true
     },
     {
-     "sel": "1635618|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Aston Villa–Paris Saint Germain)",
-     "cuota": 1.44,
-     "p": 0.665,
-     "dato": "marcan los dos en el 67% y el 70% de sus partidos",
-     "nota": 0.665,
-     "partido": "Aston Villa–Paris Saint Germain",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/66.png",
-     "logo_v": "https://media.api-sports.io/football/teams/85.png",
-     "solo_todo": true
-    },
-    {
      "sel": "1635633|Both Teams Score|Yes",
      "texto": "Ambos marcan (Bayern München–Slavia Praha)",
      "cuota": 1.75,
@@ -2793,8 +2824,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 43.88,
-   "prob": 0.042
+   "cuota": 45.03,
+   "prob": 0.047
   }
  ],
  "otras_ligas": false,
