@@ -1,0 +1,181 @@
+# Atletico Madrid – Valencia
+**LaLiga** · Regular Season - 16 · 13/12/2026 17:00 (hora España) · Metropolitano Stadium
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+
+## Cuotas Bet365
+_Actualizadas: 05/12 21:28_
+
+- **1X2:** 1 **1.30**  ·  X **5.25**  ·  2 **9.00**
+- **Doble oportunidad:** 1X **1.07**  ·  12 **1.17**  ·  X2 **3.40**
+- **Ambos marcan:** Sí **2.10**  ·  No **1.67**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.22** · menos **4.33**
+    - 2,5: más **1.73** · menos **2.10**
+    - 3,5: más **2.75** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **10.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.44** · menos **2.62**
+    - 2,5: más **2.38** · menos **1.53**
+    - 3,5: más **4.50** · menos **1.18**
+    - 4,5: más **11.00** · menos **1.05**
+- **Goles del visitante:**
+    - 0,5: más **1.91** · menos **1.80**
+    - 1,5: más **6.00** · menos **1.12**
+- **1X2 descanso:** 1 **1.73**  ·  X **2.50**  ·  2 **8.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
+- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
+- **To Win Either Half:** 1 **1.18**  ·  2 **4.33**
+- **To Score In Both Halves By Teams:** 1 **2.00**  ·  2 **11.00**
+- **Win Both Halves:** 1 **3.00**  ·  2 **41.00**
+- **Results/Both Teams Score:** Home/Yes **3.25**  ·  Draw/Yes **7.00**  ·  Away/Yes **17.00**  ·  Home/No **2.00**  ·  Draw/No **13.00**  ·  Away/No **15.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **4.33**  ·  u/yes 2.5 **11.00**  ·  u/no 2.5 **2.50**
+- **Away Player Shots On Target Total:** Filip Ugrinic **67.00**  ·  Morten Hjulmand **29.00**  ·  Jonathan David **11.00**  ·  Kang-In Lee **23.00**  ·  Rodrigo Mendoza **8.00**  ·  Marc Pubill **41.00**  ·  Alexander Sorloth **5.00**  ·  David Hancko **13.00**  ·  Alex Baena **17.00**  ·  Alex Grimaldo **34.00**  ·  Julian Alvarez **21.00**  ·  Aimar Blazquez **15.00**  ·  Ryunosuke Sato **67.00**  ·  Guido Rodriguez **34.00**  ·  David Otorbi **101.00**  ·  Arnau Martinez **51.00**  ·  Jose Manuel Copete **41.00**  ·  Jose Pepelu **101.00**  ·  Jesus Vazquez **151.00**  ·  Cesar Tarrega **29.00**  ·  Iker Cordoba **34.00**  ·  Jose Gaya **201.00**  ·  Daniel Raba **41.00**  ·  Jorge Koke **67.00**  ·  Obed Vargas **101.00**  ·  Dani Martinez **67.00**  ·  Aliou Dieng **101.00**  ·  Jorge Castillo **26.00**  ·  Aaron Mayol **151.00**  ·  Justin de Haas **29.00**  ·  Jorge Dominguez **9.50**  ·  Dimitri Foulquier **101.00**  ·  Hugo Duro **13.00**  ·  Javi Guerra **81.00**  ·  Luis Rioja **67.00**  ·  Romeo Hueso **23.00**  ·  Arnau Ortiz **17.00**  ·  Marcos Llorente **67.00**  ·  Robin Le Normand **17.00**  ·  Pablo Maffeo **51.00**  ·  Arnaut Danjuma **51.00**  ·  Johnny Cardoso **15.00**  ·  Cristian Romero **9.00**  ·  Giuliano Simeone **34.00**  ·  Pablo Barrios **51.00**  ·  Sadiq Umar **11.00**  ·  Ademola Lookman **23.00**  ·  Harvey Elliott **151.00**  ·  Mouctar Diakhaby **17.00**
+- **Home Player Shots:** Alexander Sorloth - 1 **1.01**  ·  Ademola Lookman - 1 **1.03**  ·  Arnau Ortiz - 1 **1.01**  ·  Kang-In Lee - 1 **1.02**  ·  Rodrigo Mendoza - 1 **1.05**  ·  Alex Baena - 1 **1.05**  ·  Giuliano Simeone - 1 **1.11**  ·  Morten Hjulmand - 1 **1.25**  ·  Alex Grimaldo - 1 **1.04**  ·  David Hancko - 1 **1.36**  ·  Obed Vargas - 1 **1.25**  ·  Pablo Barrios - 1 **1.25**  ·  Jorge Koke - 1 **1.44**  ·  Marc Pubill - 1 **1.57**  ·  Marcos Llorente - 1 **1.44**  ·  Johnny Cardoso - 1 **1.53**  ·  Dani Martinez - 1 **1.50**  ·  Jorge Dominguez - 1 **1.53**  ·  Robin Le Normand - 1 **2.00**  ·  Alexander Sorloth - 2 **1.11**  ·  Ademola Lookman - 2 **1.20**  ·  Arnau Ortiz - 2 **1.11**  ·  Kang-In Lee - 2 **1.14**  ·  Rodrigo Mendoza - 2 **1.25**  ·  Alex Baena - 2 **1.30**  ·  Giuliano Simeone - 2 **1.53**  ·  Morten Hjulmand - 2 **2.00**  ·  Alex Grimaldo - 2 **1.25**  ·  David Hancko - 2 **2.62**  ·  Obed Vargas - 2 **2.10**  ·  Pablo Barrios - 2 **2.10**  ·  Jorge Koke - 2 **3.00**  ·  Marc Pubill - 2 **3.50**  ·  Marcos Llorente - 2 **3.00**  ·  Johnny Cardoso - 2 **3.40**  ·  Dani Martinez - 2 **3.25**  ·  Jorge Dominguez - 2 **3.40**  ·  Robin Le Normand - 2 **5.50**  ·  Alexander Sorloth - 3 **1.36**  ·  Ademola Lookman - 3 **1.57**  ·  Arnau Ortiz - 3 **1.36**  ·  Kang-In Lee - 3 **1.44**  ·  Rodrigo Mendoza - 3 **1.73**  ·  Alex Baena - 3 **1.83**  ·  Giuliano Simeone - 3 **2.50**  ·  Morten Hjulmand - 3 **4.00**  ·  Alex Grimaldo - 3 **1.73**  ·  David Hancko - 3 **6.00**  ·  Obed Vargas - 3 **4.33**  ·  Pablo Barrios - 3 **4.33**  ·  Jorge Koke - 3 **7.00**  ·  Marc Pubill - 3 **10.00**  ·  Marcos Llorente - 3 **7.00**  ·  Johnny Cardoso - 3 **9.00**  ·  Dani Martinez - 3 **8.00**  ·  Jorge Dominguez - 3 **9.00**  ·  Robin Le Normand - 3 **19.00**  ·  Alexander Sorloth - 4 **1.83**  ·  Ademola Lookman - 4 **2.38**  ·  Arnau Ortiz - 4 **1.83**  ·  Kang-In Lee - 4 **2.10**  ·  Rodrigo Mendoza - 4 **2.75**  ·  Alex Baena - 4 **3.00**  ·  Giuliano Simeone - 4 **4.50**  ·  Morten Hjulmand - 4 **10.00**  ·  Alex Grimaldo - 4 **2.75**  ·  David Hancko - 4 **15.00**  ·  Obed Vargas - 4 **10.00**  ·  Pablo Barrios - 4 **10.00**  ·  Alexander Sorloth - 5 **2.75**  ·  Ademola Lookman - 5 **4.00**  ·  Arnau Ortiz - 5 **2.75**  ·  Kang-In Lee - 5 **3.40**  ·  Rodrigo Mendoza - 5 **5.00**  ·  Alex Baena - 5 **5.50**  ·  Giuliano Simeone - 5 **10.00**  ·  Morten Hjulmand - 5 **21.00**  ·  Alexander Sorloth - 6 **4.50**  ·  Ademola Lookman - 6 **8.00**  ·  Arnau Ortiz - 6 **5.00**  ·  Kang-In Lee - 6 **6.00**  ·  Rodrigo Mendoza - 6 **10.00**  ·  Alex Baena - 6 **11.00**  ·  Alexander Sorloth - 7 **9.00**  ·  Ademola Lookman - 7 **15.00**  ·  Arnau Ortiz - 7 **9.00**  ·  Kang-In Lee - 7 **11.00**  ·  Alexander Sorloth - 8 **15.00**  ·  Jonathan David - 2 **1.07**  ·  Jonathan David - 3 **1.25**  ·  Jonathan David - 4 **1.62**  ·  Jonathan David - 5 **2.25**  ·  Jonathan David - 6 **3.50**  ·  Jonathan David - 7 **6.00**  ·  Jonathan David - 8 **11.00**  ·  Jonathan David - 9 **19.00**  ·  Jonathan David - 1 **1.01**  ·  Johnny Cardoso - 4 **21.00**  ·  Dani Martinez - 4 **21.00**  ·  Jorge Dominguez - 4 **21.00**  ·  Marc Pubill - 4 **21.00**  ·  Marcos Llorente - 4 **19.00**  ·  Jorge Koke - 4 **19.00**  ·  Alex Grimaldo - 5 **5.00**  ·  Julian Alvarez - 1 **1.02**  ·  Jorge Castillo - 1 **1.25**  ·  Julian Alvarez - 2 **1.14**  ·  Jorge Castillo - 2 **2.10**  ·  Julian Alvarez - 3 **1.44**  ·  Jorge Castillo - 3 **4.33**  ·  Julian Alvarez - 4 **2.00**  ·  Jorge Castillo - 4 **10.00**  ·  Julian Alvarez - 5 **3.40**  ·  Julian Alvarez - 6 **5.50**  ·  Julian Alvarez - 7 **11.00**  ·  Alex Grimaldo - 6 **10.00**  ·  Alex Baena - 7 **21.00**  ·  Obed Vargas - 5 **21.00**  ·  Cristian Romero - 1 **1.30**  ·  Cristian Romero - 2 **2.25**  ·  Cristian Romero - 3 **5.00**  ·  Cristian Romero - 4 **13.00**  ·  Cristian Romero - 5 **21.00**  ·  Julian Alvarez - 8 **19.00**  ·  Pablo Barrios - 5 **21.00**  ·  Giuliano Simeone - 6 **21.00**  ·  Rodrigo Mendoza - 7 **19.00**  ·  Ademola Lookman - 8 **21.00**  ·  Arnau Ortiz - 8 **17.00**  ·  Kang-In Lee - 8 **19.00**  ·  Alexander Sorloth - 9 **21.00**  ·  Jorge Castillo - 5 **21.00**  ·  Alex Grimaldo - 7 **19.00**  ·  Arnau Ortiz - 9 **21.00**  ·  Romeo Hueso - 1 **1.50**  ·  Romeo Hueso - 2 **3.25**  ·  Romeo Hueso - 3 **8.00**  ·  Romeo Hueso - 4 **21.00**
+- **Away Player Shots:** Harvey Elliott - 1 **1.50**  ·  Harvey Elliott - 2 **3.25**  ·  Harvey Elliott - 3 **8.00**  ·  Harvey Elliott - 4 **21.00**  ·  Arnaut Danjuma - 1 **1.22**  ·  Hugo Duro - 1 **1.18**  ·  Sadiq Umar - 1 **1.14**  ·  Daniel Raba - 1 **1.22**  ·  Filip Ugrinic - 1 **1.53**  ·  Ryunosuke Sato - 1 **1.40**  ·  Javi Guerra - 1 **1.53**  ·  Luis Rioja - 1 **1.80**  ·  Jose Pepelu - 1 **2.00**  ·  Guido Rodriguez - 1 **1.83**  ·  Mouctar Diakhaby - 1 **2.38**  ·  Cesar Tarrega - 1 **3.25**  ·  Justin de Haas - 1 **2.25**  ·  Aliou Dieng - 1 **3.25**  ·  Jesus Vazquez - 1 **2.75**  ·  Dimitri Foulquier - 1 **3.00**  ·  Jose Gaya - 1 **3.00**  ·  Iker Cordoba - 1 **3.25**  ·  Jose Manuel Copete - 1 **3.40**  ·  Arnaut Danjuma - 2 **1.91**  ·  Hugo Duro - 2 **1.80**  ·  Sadiq Umar - 2 **1.67**  ·  Daniel Raba - 2 **1.91**  ·  Filip Ugrinic - 2 **3.40**  ·  Ryunosuke Sato - 2 **2.62**  ·  Javi Guerra - 2 **3.40**  ·  Luis Rioja - 2 **4.33**  ·  Jose Pepelu - 2 **5.50**  ·  Guido Rodriguez - 2 **4.50**  ·  Mouctar Diakhaby - 2 **8.00**  ·  Cesar Tarrega - 2 **13.00**  ·  Justin de Haas - 2 **8.00**  ·  Aliou Dieng - 2 **13.00**  ·  Jesus Vazquez - 2 **10.00**  ·  Dimitri Foulquier - 2 **11.00**  ·  Jose Gaya - 2 **11.00**  ·  Iker Cordoba - 2 **13.00**  ·  Jose Manuel Copete - 2 **15.00**  ·  Arnaut Danjuma - 3 **3.75**  ·  Hugo Duro - 3 **3.40**  ·  Sadiq Umar - 3 **3.00**  ·  Daniel Raba - 3 **3.75**  ·  Filip Ugrinic - 3 **9.00**  ·  Ryunosuke Sato - 3 **6.50**  ·  Javi Guerra - 3 **9.00**  ·  Luis Rioja - 3 **13.00**  ·  Jose Pepelu - 3 **19.00**  ·  Guido Rodriguez - 3 **15.00**  ·  Mouctar Diakhaby - 3 **21.00**  ·  Justin de Haas - 3 **21.00**  ·  Arnaut Danjuma - 4 **9.00**  ·  Hugo Duro - 4 **7.00**  ·  Sadiq Umar - 4 **6.00**  ·  Daniel Raba - 4 **8.00**  ·  Filip Ugrinic - 4 **21.00**  ·  Ryunosuke Sato - 4 **17.00**  ·  Javi Guerra - 4 **21.00**  ·  Arnaut Danjuma - 5 **19.00**  ·  Hugo Duro - 5 **15.00**  ·  Sadiq Umar - 5 **13.00**  ·  Daniel Raba - 5 **19.00**  ·  Sadiq Umar - 6 **21.00**  ·  Arnau Martinez - 1 **3.25**  ·  Arnau Martinez - 2 **13.00**  ·  David Otorbi - 1 **1.73**  ·  Aaron Mayol - 1 **2.62**  ·  Pablo Maffeo - 1 **2.62**  ·  David Otorbi - 2 **4.33**  ·  Aaron Mayol - 2 **10.00**  ·  Pablo Maffeo - 2 **10.00**  ·  David Otorbi - 3 **13.00**  ·  Aimar Blazquez - 1 **1.33**  ·  Aimar Blazquez - 2 **2.38**  ·  Aimar Blazquez - 3 **5.50**  ·  Aimar Blazquez - 4 **13.00**
+- **Anytime Goal Scorer:** Filip Ugrinic **7.50**  ·  Morten Hjulmand **7.00**  ·  Jonathan David **2.05**  ·  Kang-In Lee **2.62**  ·  Rodrigo Mendoza **3.25**  ·  Marc Pubill **9.50**  ·  Alexander Sorloth **2.10**  ·  David Hancko **7.50**  ·  Alex Baena **3.10**  ·  Alex Grimaldo **3.75**  ·  Julian Alvarez **2.30**  ·  Aimar Blazquez **6.00**  ·  Ryunosuke Sato **7.50**  ·  Guido Rodriguez **12.00**  ·  David Otorbi **10.00**  ·  Arnau Martinez **23.00**  ·  Jose Manuel Copete **26.00**  ·  Jose Pepelu **12.00**  ·  Jesus Vazquez **19.00**  ·  Cesar Tarrega **23.00**  ·  Iker Cordoba **23.00**  ·  Jose Gaya **23.00**  ·  Daniel Raba **5.50**  ·  Jorge Koke **7.50**  ·  Obed Vargas **5.50**  ·  Dani Martinez **7.50**  ·  Aliou Dieng **23.00**  ·  Jorge Castillo **5.50**  ·  Aaron Mayol **19.00**  ·  Justin de Haas **23.00**  ·  Jorge Dominguez **7.50**  ·  Dimitri Foulquier **23.00**  ·  Hugo Duro **4.75**  ·  Javi Guerra **9.50**  ·  Luis Rioja **10.00**  ·  Romeo Hueso **7.50**  ·  Arnau Ortiz **2.62**  ·  Marcos Llorente **7.50**  ·  Robin Le Normand **12.00**  ·  Pablo Maffeo **19.00**  ·  Arnaut Danjuma **6.00**  ·  Johnny Cardoso **7.50**  ·  Cristian Romero **7.00**  ·  Giuliano Simeone **4.00**  ·  Pablo Barrios **5.50**  ·  Sadiq Umar **4.50**  ·  Ademola Lookman **2.50**  ·  Harvey Elliott **10.00**  ·  Mouctar Diakhaby **15.00**
+- **Player to Score or Assist:** Filip Ugrinic **5.00**  ·  Morten Hjulmand **4.00**  ·  Jonathan David **1.62**  ·  Kang-In Lee **1.80**  ·  Rodrigo Mendoza **2.05**  ·  Marc Pubill **4.00**  ·  Alexander Sorloth **1.80**  ·  David Hancko **5.00**  ·  Alex Baena **1.80**  ·  Alex Grimaldo **2.00**  ·  Julian Alvarez **1.67**  ·  Aimar Blazquez **4.33**  ·  Ryunosuke Sato **4.75**  ·  Guido Rodriguez **8.50**  ·  David Otorbi **5.50**  ·  Arnau Martinez **9.00**  ·  Jose Manuel Copete **21.00**  ·  Jose Pepelu **7.50**  ·  Jesus Vazquez **11.00**  ·  Cesar Tarrega **15.00**  ·  Iker Cordoba **15.00**  ·  Jose Gaya **9.00**  ·  Daniel Raba **3.60**  ·  Jorge Koke **4.00**  ·  Obed Vargas **2.75**  ·  Dani Martinez **4.00**  ·  Aliou Dieng **15.00**  ·  Jorge Castillo **3.60**  ·  Aaron Mayol **7.00**  ·  Justin de Haas **17.00**  ·  Jorge Dominguez **4.50**  ·  Dimitri Foulquier **13.00**  ·  Hugo Duro **3.75**  ·  Javi Guerra **5.00**  ·  Luis Rioja **5.50**  ·  Romeo Hueso **3.10**  ·  Arnau Ortiz **1.91**  ·  Marcos Llorente **3.50**  ·  Robin Le Normand **7.50**  ·  Pablo Maffeo **15.00**  ·  Arnaut Danjuma **4.33**  ·  Johnny Cardoso **4.75**  ·  Cristian Romero **6.00**  ·  Giuliano Simeone **2.05**  ·  Pablo Barrios **3.10**  ·  Sadiq Umar **3.60**  ·  Ademola Lookman **1.73**  ·  Harvey Elliott **5.50**  ·  Mouctar Diakhaby **10.00**
+
+## Estadísticas de equipo
+| | Atletico Madrid (total) | Atletico Madrid en casa | Valencia (total) | Valencia fuera |
+|---|---|---|---|---|
+| Partidos analizados | 20 | 9 | 16 | 8 |
+| Forma (últimos 5) | DVVVD | VDDVV | VEVVD | VVVVE |
+| Balance | 13V 2E 5D | 6V 1E 2D | 5V 4E 7D | 5V 1E 2D |
+| Goles a favor / partido | 1,80 | 1,78 | 1,12 | 1,75 |
+| Goles en contra / partido | 0,95 | 0,78 | 1,31 | 0,75 |
+| Goles a favor 1ª parte | 0,80 | 0,56 | 0,50 | 0,88 |
+| Goles a favor 2ª parte | 1,00 | 1,22 | 0,62 | 0,88 |
+| Goles en contra 1ª parte | 0,30 | 0,11 | 0,50 | 0,38 |
+| Goles en contra 2ª parte | 0,65 | 0,67 | 0,81 | 0,38 |
+| Más de 1,5 goles | 90% | 89% | 56% | 50% |
+| Más de 2,5 goles | 60% | 44% | 44% | 38% |
+| Más de 3,5 goles | 20% | 22% | 31% | 38% |
+| Ambos marcan | 45% | 33% | 31% | 25% |
+| Portería a cero | 45% | 56% | 44% | 62% |
+| Se queda sin marcar | 10% | 11% | 38% | 12% |
+| xG a favor | 1,63 | 1,73 | 0,94 | 0,95 |
+| xG en contra | 1,23 | 1,29 | 1,45 | 1,12 |
+| Tiros / partido | 15,2 | 16,4 | 9,9 | 8,1 |
+| Tiros a puerta / partido | 5,7 | 6,1 | 2,7 | 2,1 |
+| Tiros recibidos | 12,2 | 11,1 | 16,0 | 16,0 |
+| Tiros a puerta recibidos | 3,7 | 3,3 | 5,2 | 5,0 |
+| Posesión media % | 55 | 53 | 45 | 49 |
+| Córners a favor | 5,2 | 4,6 | 4,0 | 3,9 |
+| Córners en contra | 3,7 | 2,3 | 5,3 | 5,9 |
+| Córners a favor 1ª parte | 2,5 | 2,3 | 1,6 | 2,0 |
+| Córners a favor 2ª parte | 2,7 | 2,2 | 2,4 | 1,9 |
+| Córners totales del partido | 8,8 | 6,9 | 9,3 | 9,7 |
+| Córners totales 1ª parte | 4,2 | 3,4 | 4,3 | 4,7 |
+| Córners totales 2ª parte | 4,7 | 3,4 | 4,9 | 5,0 |
+| Más de 8,5 córners | 40% | 0% | 60% | 71% |
+| Más de 9,5 córners | 35% | 0% | 53% | 57% |
+| Más de 10,5 córners | 30% | 0% | 33% | 29% |
+| Faltas cometidas | 11,2 | 12,3 | 13,5 | 12,9 |
+| Faltas recibidas | 10,9 | 9,7 | 10,9 | 10,4 |
+| Amarillas propias | 1,8 | 1,9 | 2,3 | 2,0 |
+| Amarillas del rival | 1,6 | 1,8 | 2,3 | 1,9 |
+| Rojas / partido | 0,10 | 0,11 | 0,13 | 0,00 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Atletico Madrid | Recibe Atletico Madrid | Tarjetas Atletico Madrid | Goles Valencia | Recibe Valencia | Tarjetas Valencia |
+|---|---|---|---|---|---|---|
+| 1-15' | 6 | 0 | 1 | 3 | 2 | 4 |
+| 16-30' | 6 | 2 | 2 | 3 | 4 | 5 |
+| 31-45' | 4 | 4 | 11 | 2 | 2 | 7 |
+| 46-60' | 6 | 6 | 4 | 3 | 3 | 5 |
+| 61-75' | 3 | 4 | 4 | 5 | 3 | 7 |
+| 76-90' | 11 | 3 | 18 | 2 | 7 | 13 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-05-02 · La Liga: Valencia 0-2 Atletico Madrid
+- 2025-12-13 · La Liga: Atletico Madrid 2-1 Valencia
+- 2025-02-22 · La Liga: Valencia 0-3 Atletico Madrid
+- 2024-09-15 · La Liga: Atletico Madrid 3-0 Valencia
+- 2024-01-28 · La Liga: Atletico Madrid 2-0 Valencia
+- 2023-09-16 · La Liga: Valencia 3-0 Atletico Madrid
+
+## Últimos partidos de Atletico Madrid
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-02 | LaLiga | Barcelona 2-1 Atletico Madrid | fuera | 7-5 | 10 (5) - 13 (7) | 1-3 |
+| 2026-11-28 | LaLiga | Elche 2-3 Atletico Madrid | fuera | 1-5 | 14 (4) - 10 (5) | 3-3 |
+| 2026-11-25 | Champions League | Atletico Madrid 2-0 Viking | casa | 6-1 | 20 (9) - 9 (1) | 0-1 |
+| 2026-11-22 | LaLiga | Getafe 0-3 Atletico Madrid | fuera | 7-2 | 20 (10) - 11 (1) | 2-2 |
+| 2026-11-08 | LaLiga | Atletico Madrid 1-2 Barcelona | casa | 4-2 | 9 (4) - 19 (4) | 3-1 |
+| 2026-11-03 | Champions League | Atletico Madrid 0-2 Bayern München | casa | 4-4 | 9 (3) - 19 (5) | 1-2 |
+
+## Jugadores de Atletico Madrid
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| J. Oblak | G | 20 | 1800 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| D. Hancko | D | 20 | 1657 | 0 | 2 | 17 | 0,8 | 4 | 0,2 | 4 | 5 | 0,2 | 1 | 0 |
+| Álex Grimaldo | D | 19 | 1588 | 6 | 3 | 23 | 1,2 | 13 | 0,7 | 16 | 8 | 0,4 | 1 | 0 |
+| G. Simeone | M | 20 | 1515 | 4 | 2 | 16 | 0,8 | 7 | 0,3 | 23 | 31 | 1,6 | 2 | 0 |
+| Marcos Llorente | D | 19 | 1490 | 1 | 1 | 8 | 0,4 | 8 | 0,4 | 16 | 7 | 0,4 | 3 | 0 |
+| Álex Baena | M | 20 | 1279 | 6 | 5 | 33 | 1,6 | 15 | 0,8 | 26 | 19 | 0,9 | 4 | 0 |
+| Pablo Barrios | M | 17 | 1153 | 1 | 1 | 12 | 0,7 | 5 | 0,3 | 9 | 15 | 0,9 | 0 | 0 |
+| Marc Pubill | D | 15 | 1153 | 1 | 0 | 6 | 0,4 | 1 | 0,1 | 16 | 10 | 0,7 | 6 | 0 |
+| Lee Kang-In | F | 19 | 1134 | 3 | 1 | 26 | 1,4 | 10 | 0,5 | 21 | 22 | 1,2 | 2 | 0 |
+| J. Álvarez | F | 16 | 1046 | 4 | 6 | 41 | 2,6 | 19 | 1,2 | 8 | 8 | 0,5 | 0 | 0 |
+| Koke | M | 15 | 875 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 6 | 13 | 0,9 | 0 | 0 |
+| M. Hjulmand | M | 16 | 805 | 0 | 0 | 9 | 0,6 | 0 | 0,0 | 10 | 16 | 1,0 | 3 | 1 |
+| Robin Le Normand | D | 15 | 752 | 1 | 0 | 4 | 0,3 | 2 | 0,1 | 11 | 9 | 0,6 | 3 | 1 |
+| A. Lookman | F | 15 | 735 | 2 | 1 | 10 | 0,7 | 4 | 0,3 | 11 | 9 | 0,6 | 2 | 0 |
+| J. Cardoso | M | 13 | 643 | 1 | 1 | 8 | 0,6 | 4 | 0,3 | 10 | 8 | 0,6 | 3 | 0 |
+| C. Romero | D | 8 | 602 | 1 | 0 | 5 | 0,6 | 3 | 0,4 | 5 | 7 | 0,9 | 2 | 0 |
+| J. David | F | 14 | 540 | 4 | 2 | 17 | 1,2 | 11 | 0,8 | 4 | 9 | 0,6 | 0 | 0 |
+| Rodrigo Mendoza | M | 10 | 241 | 0 | 0 | 6 | 0,6 | 4 | 0,4 | 3 | 5 | 0,5 | 1 | 0 |
+| A. Sørloth | F | 8 | 241 | 1 | 0 | 7 | 0,9 | 2 | 0,2 | 11 | 4 | 0,5 | 1 | 0 |
+| Arnau Ortiz | F | 6 | 166 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 3 | 4 | 0,7 | 1 | 0 |
+
+## Últimos partidos de Valencia
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-03 | Copa del Rey | Real Jaén 0-2 Valencia | fuera | 3-6 | 6 (1) - 16 (5) | 1-1 |
+| 2026-11-29 | LaLiga | Valencia 1-1 Osasuna | casa | 6-5 | 13 (3) - 13 (5) | 3-2 |
+| 2026-11-21 | LaLiga | Rayo Vallecano 0-1 Valencia | fuera | 5-8 | 11 (2) - 21 (5) | 1-2 |
+| 2026-11-10 | Copa del Rey | Tavernes 0-6 Valencia | fuera | –-– | – (–) - – (–) | –-– |
+| 2026-11-07 | LaLiga | Valencia 0-3 Real Madrid | casa | 2-5 | 4 (2) - 19 (11) | 4-3 |
+| 2026-11-01 | LaLiga | Elche 0-1 Valencia | fuera | 2-6 | 5 (3) - 16 (3) | 2-3 |
+
+## Jugadores de Valencia
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| S. Dimitrievski | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 2 | 0 |
+| Pepelu | M | 14 | 1198 | 1 | 0 | 6 | 0,4 | 1 | 0,1 | 14 | 7 | 0,5 | 3 | 0 |
+| Javier Guerra | M | 15 | 1174 | 0 | 3 | 15 | 1,0 | 3 | 0,2 | 17 | 16 | 1,1 | 3 | 0 |
+| Arnaut Danjuma | F | 14 | 993 | 0 | 1 | 20 | 1,4 | 8 | 0,6 | 9 | 11 | 0,8 | 0 | 0 |
+| G. Rodríguez | M | 11 | 887 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 19 | 20 | 1,8 | 5 | 0 |
+| José Gayà | D | 11 | 884 | 0 | 0 | 5 | 0,5 | 2 | 0,2 | 11 | 10 | 0,9 | 1 | 1 |
+| César Tárrega | D | 11 | 870 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 16 | 5 | 0,5 | 2 | 0 |
+| Pablo Maffeo | D | 12 | 797 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 16 | 11 | 0,9 | 4 | 0 |
+| Filip Ugrinić | M | 14 | 738 | 0 | 0 | 5 | 0,4 | 3 | 0,2 | 11 | 12 | 0,9 | 0 | 0 |
+| Justin De Haas | D | 8 | 593 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 7 | 3 | 0,4 | 2 | 0 |
+| Luis Rioja | M | 11 | 578 | 1 | 1 | 3 | 0,3 | 1 | 0,1 | 0 | 5 | 0,5 | 2 | 0 |
+| Arnau Martínez | D | 10 | 568 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 5 | 3 | 0,3 | 1 | 0 |
+| Hugo Duro | F | 13 | 516 | 1 | 1 | 8 | 0,6 | 1 | 0,1 | 5 | 13 | 1,0 | 0 | 0 |
+| Mouctar Diakhaby | D | 8 | 441 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 1 | 0,1 | 2 | 0 |
+| U. Sadiq | F | 7 | 415 | 2 | 0 | 9 | 1,3 | 7 | 1,0 | 12 | 4 | 0,6 | 0 | 0 |
+| David Otorbi | F | 10 | 374 | 1 | 1 | 7 | 0,7 | 2 | 0,2 | 3 | 5 | 0,5 | 0 | 0 |
+| Jesús Vázquez | D | 10 | 374 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 8 | 10 | 1,0 | 0 | 0 |
+| Aaron Mayol | M | 6 | 367 | 1 | 0 | 3 | 0,5 | 2 | 0,3 | 11 | 2 | 0,3 | 2 | 0 |
+| Ryunosuke Sato | M | 6 | 366 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 4 | 2 | 0,3 | 2 | 0 |
+| Dani Raba | F | 8 | 346 | 1 | 0 | 7 | 0,9 | 1 | 0,1 | 11 | 11 | 1,4 | 3 | 0 |

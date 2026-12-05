@@ -1,7 +1,7 @@
 # Real Sociedad – Torreense
 **Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · Anoeta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:25_
@@ -57,43 +57,43 @@ _Actualizadas: 05/12 15:25_
 ## Estadísticas de equipo
 | | Real Sociedad (total) | Real Sociedad en casa | Torreense (total) | Torreense fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 10 | 17 | 8 |
-| Forma (últimos 5) | DDDDV | DDVEV | EDDDV | EEDDV |
-| Balance | 8V 3E 9D | 4V 2E 4D | 4V 5E 8D | 2V 3E 3D |
-| Goles a favor / partido | 1,75 | 1,20 | 1,12 | 1,00 |
-| Goles en contra / partido | 1,85 | 1,80 | 1,59 | 1,25 |
-| Goles a favor 1ª parte | 0,85 | 0,60 | 0,47 | 0,38 |
+| Partidos analizados | 21 | 10 | 17 | 8 |
+| Forma (últimos 5) | DDDDD | DDVEV | EDDDV | EEDDV |
+| Balance | 8V 3E 10D | 4V 2E 4D | 4V 5E 8D | 2V 3E 3D |
+| Goles a favor / partido | 1,71 | 1,20 | 1,12 | 1,00 |
+| Goles en contra / partido | 1,90 | 1,80 | 1,59 | 1,25 |
+| Goles a favor 1ª parte | 0,81 | 0,60 | 0,47 | 0,38 |
 | Goles a favor 2ª parte | 0,90 | 0,60 | 0,65 | 0,62 |
-| Goles en contra 1ª parte | 0,55 | 0,60 | 0,53 | 0,25 |
-| Goles en contra 2ª parte | 1,30 | 1,20 | 1,06 | 1,00 |
-| Más de 1,5 goles | 85% | 80% | 71% | 62% |
-| Más de 2,5 goles | 75% | 70% | 65% | 50% |
-| Más de 3,5 goles | 45% | 30% | 35% | 25% |
-| Ambos marcan | 70% | 60% | 59% | 50% |
-| Portería a cero | 15% | 20% | 29% | 38% |
-| Se queda sin marcar | 20% | 30% | 29% | 38% |
-| xG a favor | 1,55 | 1,30 | 0,83 | 0,79 |
-| xG en contra | 1,88 | 1,28 | 1,77 | 2,11 |
-| Tiros / partido | 15,1 | 14,2 | 9,6 | 10,8 |
-| Tiros a puerta / partido | 5,2 | 4,9 | 3,2 | 3,4 |
-| Tiros recibidos | 14,2 | 11,7 | 18,1 | 19,4 |
-| Tiros a puerta recibidos | 5,3 | 4,5 | 5,6 | 4,4 |
+| Goles en contra 1ª parte | 0,52 | 0,60 | 0,53 | 0,25 |
+| Goles en contra 2ª parte | 1,38 | 1,20 | 1,06 | 1,00 |
+| Más de 1,5 goles | 86% | 80% | 71% | 62% |
+| Más de 2,5 goles | 76% | 70% | 65% | 50% |
+| Más de 3,5 goles | 48% | 30% | 35% | 25% |
+| Ambos marcan | 71% | 60% | 59% | 50% |
+| Portería a cero | 14% | 20% | 29% | 38% |
+| Se queda sin marcar | 19% | 30% | 29% | 38% |
+| xG a favor | 1,51 | 1,30 | 0,83 | 0,79 |
+| xG en contra | 1,90 | 1,28 | 1,77 | 2,11 |
+| Tiros / partido | 15,0 | 14,2 | 9,6 | 10,8 |
+| Tiros a puerta / partido | 5,0 | 4,9 | 3,2 | 3,4 |
+| Tiros recibidos | 14,5 | 11,7 | 18,1 | 19,4 |
+| Tiros a puerta recibidos | 5,4 | 4,5 | 5,6 | 4,4 |
 | Posesión media % | 53 | 52 | 44 | 42 |
 | Córners a favor | 6,3 | 6,4 | 2,9 | 2,9 |
-| Córners en contra | 4,9 | 5,2 | 4,9 | 5,3 |
-| Córners a favor 1ª parte | 2,9 | 3,0 | 1,4 | 1,7 |
-| Córners a favor 2ª parte | 3,5 | 3,4 | 1,5 | 1,1 |
-| Córners totales del partido | 11,2 | 11,6 | 7,9 | 8,1 |
-| Córners totales 1ª parte | 5,2 | 5,5 | 3,7 | 4,1 |
+| Córners en contra | 5,0 | 5,2 | 4,9 | 5,3 |
+| Córners a favor 1ª parte | 3,0 | 3,0 | 1,4 | 1,7 |
+| Córners a favor 2ª parte | 3,3 | 3,4 | 1,5 | 1,1 |
+| Córners totales del partido | 11,4 | 11,6 | 7,9 | 8,1 |
+| Córners totales 1ª parte | 5,4 | 5,5 | 3,7 | 4,1 |
 | Córners totales 2ª parte | 6,0 | 6,1 | 4,2 | 4,0 |
-| Más de 8,5 córners | 80% | 80% | 53% | 57% |
-| Más de 9,5 córners | 65% | 80% | 53% | 57% |
-| Más de 10,5 córners | 60% | 70% | 33% | 43% |
-| Faltas cometidas | 12,1 | 14,0 | 13,1 | 12,3 |
-| Faltas recibidas | 10,4 | 11,4 | 14,9 | 15,7 |
+| Más de 8,5 córners | 81% | 80% | 53% | 57% |
+| Más de 9,5 córners | 67% | 80% | 53% | 57% |
+| Más de 10,5 córners | 62% | 70% | 33% | 43% |
+| Faltas cometidas | 11,9 | 14,0 | 13,1 | 12,3 |
+| Faltas recibidas | 10,2 | 11,4 | 14,9 | 15,7 |
 | Amarillas propias | 2,1 | 2,0 | 2,1 | 2,0 |
-| Amarillas del rival | 2,5 | 2,7 | 2,9 | 3,1 |
-| Rojas / partido | 0,20 | 0,10 | 0,33 | 0,57 |
+| Amarillas del rival | 2,4 | 2,7 | 2,9 | 3,1 |
+| Rojas / partido | 0,19 | 0,10 | 0,33 | 0,57 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Real Sociedad | Recibe Real Sociedad | Tarjetas Real Sociedad | Goles Torreense | Recibe Torreense | Tarjetas Torreense |
@@ -101,9 +101,9 @@ _Actualizadas: 05/12 15:25_
 | 1-15' | 4 | 5 | 1 | 2 | 2 | 0 |
 | 16-30' | 8 | 2 | 5 | 4 | 3 | 6 |
 | 31-45' | 5 | 4 | 5 | 2 | 4 | 9 |
-| 46-60' | 6 | 5 | 8 | 4 | 7 | 9 |
-| 61-75' | 7 | 11 | 19 | 1 | 3 | 11 |
-| 76-90' | 5 | 10 | 12 | 6 | 8 | 11 |
+| 46-60' | 6 | 6 | 9 | 4 | 7 | 9 |
+| 61-75' | 7 | 12 | 19 | 1 | 3 | 11 |
+| 76-90' | 6 | 11 | 12 | 6 | 8 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -116,35 +116,35 @@ _Sin precedentes recientes._
 ## Últimos partidos de Real Sociedad
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | LaLiga | Villarreal 3-1 Real Sociedad | fuera | 6-8 | 12 (2) - 19 (7) | 1-1 |
 | 2026-12-02 | LaLiga | Real Sociedad 0-4 Real Madrid | casa | 4-12 | 8 (3) - 16 (9) | 3-1 |
 | 2026-11-29 | LaLiga | Real Sociedad 2-4 Sevilla | casa | 2-3 | 20 (9) - 9 (7) | 1-4 |
 | 2026-11-26 | Europa League | Crystal Palace 2-1 Real Sociedad | fuera | 7-2 | 19 (7) - 16 (4) | 3-2 |
 | 2026-11-22 | LaLiga | Racing Santander 3-2 Real Sociedad | fuera | 14-7 | 31 (7) - 12 (8) | 2-2 |
 | 2026-11-08 | LaLiga | Real Sociedad 1-0 Rayo Vallecano | casa | 7-6 | 17 (3) - 11 (3) | 2-2 |
-| 2026-11-05 | Europa League | Real Sociedad 1-1 Lyon | casa | 5-6 | 11 (4) - 12 (4) | 3-4 |
 
 ## Jugadores de Real Sociedad
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Jon Martín | D | 18 | 1472 | 1 | 1 | 8 | 0,4 | 2 | 0,1 | 18 | 13 | 0,7 | 3 | 2 |
-| Sergio Gómez | F | 20 | 1467 | 3 | 1 | 11 | 0,6 | 6 | 0,3 | 9 | 9 | 0,5 | 1 | 0 |
-| Mikel Oyarzabal | F | 19 | 1397 | 3 | 7 | 38 | 2,0 | 18 | 0,9 | 12 | 25 | 1,3 | 3 | 0 |
-| L. Sučić | M | 19 | 1310 | 7 | 0 | 31 | 1,6 | 14 | 0,7 | 7 | 4 | 0,2 | 2 | 0 |
-| Álex Remiro | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,1 | 1 | 0 |
+| Sergio Gómez | D | 21 | 1557 | 3 | 1 | 11 | 0,5 | 6 | 0,3 | 10 | 9 | 0,4 | 1 | 0 |
+| Jon Martín | D | 19 | 1534 | 1 | 1 | 8 | 0,4 | 2 | 0,1 | 21 | 13 | 0,7 | 3 | 2 |
+| Mikel Oyarzabal | F | 20 | 1487 | 3 | 8 | 42 | 2,1 | 19 | 0,9 | 12 | 26 | 1,3 | 3 | 0 |
+| L. Sučić | M | 20 | 1400 | 8 | 0 | 33 | 1,6 | 15 | 0,8 | 7 | 6 | 0,3 | 2 | 0 |
+| Álex Remiro | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,1 | 1 | 0 |
+| Gonçalo Guedes | M | 20 | 1202 | 3 | 2 | 40 | 2,0 | 15 | 0,8 | 13 | 28 | 1,4 | 1 | 0 |
+| M. Sarr | D | 15 | 1166 | 1 | 0 | 6 | 0,4 | 1 | 0,1 | 11 | 11 | 0,7 | 5 | 0 |
 | Carlos Soler | M | 16 | 1153 | 1 | 3 | 12 | 0,8 | 5 | 0,3 | 7 | 9 | 0,6 | 1 | 0 |
-| M. Sarr | D | 14 | 1138 | 1 | 0 | 6 | 0,4 | 1 | 0,1 | 11 | 11 | 0,8 | 5 | 0 |
-| Gonçalo Guedes | F | 19 | 1113 | 3 | 2 | 37 | 1,9 | 15 | 0,8 | 12 | 28 | 1,5 | 1 | 0 |
-| J. Aramburu | D | 13 | 948 | 0 | 0 | 6 | 0,5 | 2 | 0,2 | 36 | 20 | 1,5 | 5 | 0 |
-| O. Óskarsson | F | 17 | 948 | 6 | 0 | 33 | 1,9 | 14 | 0,8 | 16 | 6 | 0,4 | 3 | 1 |
-| Jon Gorrotxategi | M | 16 | 940 | 0 | 1 | 6 | 0,4 | 1 | 0,1 | 12 | 8 | 0,5 | 1 | 0 |
-| Zubeldia | D | 14 | 938 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 13 | 2 | 0,1 | 4 | 0 |
+| Jon Gorrotxategi | M | 17 | 1030 | 0 | 1 | 6 | 0,4 | 1 | 0,1 | 12 | 8 | 0,5 | 1 | 0 |
+| Zubeldia | D | 15 | 1028 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 15 | 2 | 0,1 | 5 | 0 |
+| J. Aramburu | D | 14 | 1010 | 0 | 0 | 6 | 0,4 | 2 | 0,1 | 36 | 23 | 1,6 | 5 | 0 |
+| O. Óskarsson | F | 18 | 963 | 6 | 0 | 34 | 1,9 | 14 | 0,8 | 16 | 6 | 0,3 | 3 | 1 |
 | Barrenetxea | M | 14 | 799 | 2 | 3 | 12 | 0,9 | 4 | 0,3 | 23 | 8 | 0,6 | 2 | 0 |
+| Beñat Turrientes | M | 15 | 777 | 2 | 1 | 16 | 1,1 | 8 | 0,5 | 4 | 3 | 0,2 | 3 | 0 |
 | Y. Herrera | M | 12 | 731 | 1 | 0 | 7 | 0,6 | 2 | 0,2 | 22 | 14 | 1,2 | 5 | 0 |
-| Beñat Turrientes | M | 14 | 702 | 2 | 1 | 15 | 1,1 | 8 | 0,6 | 4 | 3 | 0,2 | 3 | 0 |
 | J. Ochieng | M | 13 | 593 | 1 | 4 | 8 | 0,6 | 3 | 0,2 | 17 | 9 | 0,7 | 0 | 0 |
 | T. Kubo | M | 13 | 553 | 1 | 1 | 6 | 0,5 | 1 | 0,1 | 5 | 12 | 0,9 | 0 | 0 |
 | Unai Marrero | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,5 | 1 | 0 |
-| Héctor Fort | D | 11 | 448 | 0 | 1 | 6 | 0,5 | 1 | 0,1 | 7 | 2 | 0,2 | 1 | 0 |
+| Héctor Fort | D | 12 | 476 | 0 | 1 | 6 | 0,5 | 1 | 0,1 | 8 | 2 | 0,2 | 1 | 0 |
 | Luken Beitia | D | 4 | 360 | 0 | 1 | 2 | 0,5 | 1 | 0,2 | 2 | 0 | 0,0 | 1 | 0 |
 
 ## Últimos partidos de Torreense

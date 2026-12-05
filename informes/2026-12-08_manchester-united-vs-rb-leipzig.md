@@ -1,10 +1,10 @@
 # Manchester United – RB Leipzig
 **Champions League** · League Stage - 6 · 08/12/2026 21:00 (hora España) · Old Trafford
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:24_
+_Actualizadas: 05/12 21:27_
 
 - **1X2:** 1 **1.95**  ·  X **4.33**  ·  2 **3.10**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.20**  ·  X2 **1.80**
@@ -55,53 +55,53 @@ _Actualizadas: 05/12 15:24_
 ## Estadísticas de equipo
 | | Manchester United (total) | Manchester United en casa | RB Leipzig (total) | RB Leipzig fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 9 | 19 | 11 |
-| Forma (últimos 5) | DDEDE | DEVDE | VEVVV | VEVVV |
-| Balance | 3V 6E 10D | 3V 2E 4D | 12V 1E 6D | 5V 1E 5D |
-| Goles a favor / partido | 1,42 | 2,11 | 2,89 | 2,36 |
-| Goles en contra / partido | 2,21 | 2,22 | 1,74 | 2,45 |
-| Goles a favor 1ª parte | 0,47 | 0,89 | 1,00 | 0,64 |
-| Goles a favor 2ª parte | 0,95 | 1,22 | 1,89 | 1,73 |
-| Goles en contra 1ª parte | 0,95 | 1,11 | 0,79 | 1,18 |
-| Goles en contra 2ª parte | 1,26 | 1,11 | 0,95 | 1,27 |
-| Más de 1,5 goles | 95% | 89% | 95% | 100% |
-| Más de 2,5 goles | 63% | 78% | 84% | 82% |
-| Más de 3,5 goles | 53% | 67% | 74% | 73% |
-| Ambos marcan | 58% | 56% | 58% | 73% |
-| Portería a cero | 5% | 11% | 37% | 18% |
-| Se queda sin marcar | 37% | 33% | 5% | 9% |
-| xG a favor | 1,75 | 2,49 | 2,25 | 2,16 |
-| xG en contra | 1,96 | 1,84 | 1,69 | 1,99 |
-| Tiros / partido | 16,7 | 19,7 | 17,5 | 17,4 |
-| Tiros a puerta / partido | 5,2 | 6,7 | 6,7 | 6,2 |
-| Tiros recibidos | 12,6 | 10,8 | 13,4 | 14,5 |
-| Tiros a puerta recibidos | 5,1 | 3,7 | 5,5 | 6,0 |
-| Posesión media % | 52 | 55 | 53 | 54 |
-| Córners a favor | 5,3 | 5,6 | 5,8 | 6,3 |
-| Córners en contra | 3,9 | 3,4 | 5,5 | 5,4 |
-| Córners a favor 1ª parte | 2,1 | 2,2 | 2,5 | 2,8 |
-| Córners a favor 2ª parte | 3,3 | 3,3 | 3,2 | 3,3 |
+| Partidos analizados | 20 | 10 | 20 | 11 |
+| Forma (últimos 5) | VDDED | VDEVD | DVEVV | VEVVV |
+| Balance | 4V 6E 10D | 4V 2E 4D | 12V 1E 7D | 5V 1E 5D |
+| Goles a favor / partido | 1,50 | 2,20 | 2,80 | 2,36 |
+| Goles en contra / partido | 2,15 | 2,10 | 1,80 | 2,45 |
+| Goles a favor 1ª parte | 0,60 | 1,10 | 1,00 | 0,64 |
+| Goles a favor 2ª parte | 0,90 | 1,10 | 1,80 | 1,73 |
+| Goles en contra 1ª parte | 0,90 | 1,00 | 0,80 | 1,18 |
+| Goles en contra 2ª parte | 1,25 | 1,10 | 1,00 | 1,27 |
+| Más de 1,5 goles | 95% | 90% | 95% | 100% |
+| Más de 2,5 goles | 65% | 80% | 85% | 82% |
+| Más de 3,5 goles | 55% | 70% | 75% | 73% |
+| Ambos marcan | 60% | 60% | 60% | 73% |
+| Portería a cero | 5% | 10% | 35% | 18% |
+| Se queda sin marcar | 35% | 30% | 5% | 9% |
+| xG a favor | 1,77 | 2,47 | 2,19 | 2,16 |
+| xG en contra | 1,92 | 1,77 | 1,71 | 1,99 |
+| Tiros / partido | 17,1 | 20,1 | 17,6 | 17,4 |
+| Tiros a puerta / partido | 5,4 | 7,0 | 6,7 | 6,2 |
+| Tiros recibidos | 12,4 | 10,7 | 13,6 | 14,5 |
+| Tiros a puerta recibidos | 5,2 | 3,9 | 5,6 | 6,0 |
+| Posesión media % | 52 | 55 | 54 | 54 |
+| Córners a favor | 5,2 | 5,4 | 5,8 | 6,3 |
+| Córners en contra | 4,0 | 3,6 | 5,5 | 5,4 |
+| Córners a favor 1ª parte | 2,0 | 2,2 | 2,5 | 2,8 |
+| Córners a favor 2ª parte | 3,2 | 3,2 | 3,2 | 3,3 |
 | Córners totales del partido | 9,2 | 9,0 | 11,4 | 11,6 |
-| Córners totales 1ª parte | 3,8 | 4,2 | 4,8 | 4,6 |
-| Córners totales 2ª parte | 5,4 | 4,8 | 6,4 | 6,7 |
-| Más de 8,5 córners | 47% | 67% | 74% | 73% |
-| Más de 9,5 córners | 32% | 33% | 63% | 64% |
-| Más de 10,5 córners | 26% | 22% | 53% | 55% |
-| Faltas cometidas | 11,1 | 11,7 | 11,2 | 10,6 |
-| Faltas recibidas | 12,7 | 13,6 | 12,2 | 12,4 |
-| Amarillas propias | 2,0 | 2,0 | 1,5 | 1,5 |
-| Amarillas del rival | 2,0 | 2,1 | 1,8 | 1,7 |
-| Rojas / partido | 0,26 | 0,11 | 0,11 | 0,18 |
+| Córners totales 1ª parte | 3,8 | 4,1 | 4,8 | 4,6 |
+| Córners totales 2ª parte | 5,4 | 4,9 | 6,5 | 6,7 |
+| Más de 8,5 córners | 50% | 70% | 75% | 73% |
+| Más de 9,5 córners | 30% | 30% | 65% | 64% |
+| Más de 10,5 córners | 25% | 20% | 55% | 55% |
+| Faltas cometidas | 11,2 | 11,9 | 11,1 | 10,6 |
+| Faltas recibidas | 12,6 | 13,2 | 12,4 | 12,4 |
+| Amarillas propias | 1,9 | 1,9 | 1,4 | 1,5 |
+| Amarillas del rival | 2,0 | 2,1 | 1,9 | 1,7 |
+| Rojas / partido | 0,25 | 0,10 | 0,10 | 0,18 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Manchester United | Recibe Manchester United | Tarjetas Manchester United | Goles RB Leipzig | Recibe RB Leipzig | Tarjetas RB Leipzig |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 7 | 1 | 6 | 6 | 4 |
-| 16-30' | 2 | 5 | 4 | 4 | 2 | 5 |
+| 1-15' | 4 | 7 | 1 | 7 | 7 | 4 |
+| 16-30' | 3 | 5 | 4 | 4 | 2 | 5 |
 | 31-45' | 5 | 6 | 7 | 9 | 7 | 4 |
-| 46-60' | 5 | 7 | 6 | 8 | 8 | 4 |
+| 46-60' | 5 | 8 | 6 | 8 | 8 | 4 |
 | 61-75' | 4 | 6 | 8 | 9 | 3 | 7 |
-| 76-90' | 9 | 11 | 18 | 19 | 7 | 9 |
+| 76-90' | 9 | 11 | 20 | 19 | 9 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -115,67 +115,67 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Manchester United
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Premier League | Manchester United 3-1 Coventry | casa | 4-5 | 24 (10) - 10 (6) | 1-2 |
 | 2026-12-02 | Premier League | Newcastle 2-1 Manchester United | fuera | 3-4 | 13 (3) - 12 (5) | 3-3 |
 | 2026-11-28 | Premier League | Manchester United 0-4 Brentford | casa | 5-5 | 25 (8) - 12 (4) | 3-1 |
 | 2026-11-25 | Champions League | Sporting CP 2-2 Manchester United | fuera | 2-3 | 7 (2) - 11 (4) | 3-2 |
 | 2026-11-22 | Premier League | Liverpool 4-0 Manchester United | fuera | 5-15 | 10 (3) - 28 (11) | 0-1 |
 | 2026-11-08 | Premier League | Manchester United 4-4 Aston Villa | casa | 8-1 | 26 (9) - 12 (6) | 1-1 |
-| 2026-11-03 | Champions League | Manchester United 3-2 AS Roma | casa | 3-1 | 15 (6) - 7 (4) | 3-3 |
 
 ## Jugadores de Manchester United
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| S. Lammens | G | 18 | 1620 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,1 | 1 | 0 |
-| Bruno Fernandes | M | 18 | 1511 | 8 | 2 | 48 | 2,7 | 16 | 0,9 | 14 | 17 | 0,9 | 4 | 0 |
-| B. Mbeumo | F | 19 | 1456 | 4 | 2 | 31 | 1,6 | 16 | 0,8 | 12 | 18 | 0,9 | 2 | 0 |
-| Y. Tielemans | M | 18 | 1301 | 1 | 3 | 16 | 0,9 | 5 | 0,3 | 13 | 34 | 1,9 | 1 | 1 |
-| Diogo Dalot | D | 18 | 1296 | 0 | 0 | 13 | 0,7 | 2 | 0,1 | 15 | 3 | 0,2 | 2 | 0 |
-| H. Maguire | D | 16 | 1291 | 0 | 0 | 15 | 0,9 | 4 | 0,2 | 13 | 14 | 0,9 | 6 | 0 |
+| S. Lammens | G | 19 | 1710 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,1 | 1 | 0 |
+| Bruno Fernandes | M | 19 | 1601 | 9 | 4 | 53 | 2,8 | 19 | 1,0 | 15 | 17 | 0,9 | 4 | 0 |
+| B. Mbeumo | M | 20 | 1532 | 4 | 2 | 34 | 1,7 | 18 | 0,9 | 13 | 18 | 0,9 | 2 | 0 |
+| Y. Tielemans | M | 19 | 1391 | 1 | 3 | 16 | 0,8 | 5 | 0,3 | 15 | 34 | 1,8 | 1 | 1 |
+| Diogo Dalot | D | 19 | 1386 | 0 | 1 | 15 | 0,8 | 2 | 0,1 | 16 | 4 | 0,2 | 2 | 0 |
+| H. Maguire | D | 17 | 1367 | 0 | 0 | 16 | 0,9 | 5 | 0,3 | 13 | 15 | 0,9 | 6 | 0 |
+| Matheus Cunha | F | 19 | 1121 | 6 | 2 | 30 | 1,6 | 18 | 0,9 | 20 | 28 | 1,5 | 0 | 1 |
 | K. Mainoo | M | 15 | 1104 | 0 | 1 | 7 | 0,5 | 2 | 0,1 | 10 | 12 | 0,8 | 1 | 0 |
 | Lisandro Martínez | D | 15 | 1078 | 1 | 0 | 8 | 0,5 | 4 | 0,3 | 15 | 4 | 0,3 | 2 | 1 |
-| L. Yoro | D | 15 | 1070 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 13 | 5 | 0,3 | 1 | 2 |
-| Matheus Cunha | F | 18 | 1052 | 4 | 2 | 27 | 1,5 | 16 | 0,9 | 19 | 26 | 1,4 | 0 | 1 |
+| L. Yoro | D | 16 | 1074 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 13 | 5 | 0,3 | 1 | 2 |
 | A. Diallo | M | 11 | 697 | 0 | 2 | 19 | 1,7 | 7 | 0,6 | 4 | 11 | 1,0 | 0 | 0 |
-| N. Mazraoui | D | 10 | 592 | 0 | 1 | 4 | 0,4 | 0 | 0,0 | 8 | 6 | 0,6 | 0 | 0 |
-| Andrey Santos | M | 13 | 582 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 10 | 15 | 1,2 | 4 | 0 |
-| L. Shaw | D | 7 | 560 | 1 | 1 | 3 | 0,4 | 1 | 0,1 | 4 | 1 | 0,1 | 2 | 0 |
+| Andrey Santos | M | 14 | 672 | 0 | 0 | 4 | 0,3 | 2 | 0,1 | 11 | 18 | 1,3 | 4 | 0 |
+| N. Mazraoui | D | 11 | 606 | 0 | 1 | 4 | 0,4 | 0 | 0,0 | 8 | 6 | 0,5 | 0 | 0 |
+| L. Shaw | D | 8 | 605 | 1 | 1 | 3 | 0,4 | 1 | 0,1 | 5 | 1 | 0,1 | 2 | 0 |
+| A. Heaven | D | 10 | 524 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 9 | 10 | 1,0 | 3 | 0 |
+| M. Mount | M | 14 | 521 | 1 | 0 | 14 | 1,0 | 2 | 0,1 | 8 | 13 | 0,9 | 0 | 0 |
 | Marcus Rashford | M | 8 | 502 | 0 | 0 | 13 | 1,6 | 6 | 0,8 | 5 | 8 | 1,0 | 1 | 0 |
-| A. Heaven | D | 9 | 479 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 9 | 10 | 1,1 | 3 | 0 |
-| P. Dorgu | M | 11 | 477 | 1 | 3 | 10 | 0,9 | 3 | 0,3 | 13 | 10 | 0,9 | 2 | 0 |
-| J. Zirkzee | F | 14 | 454 | 2 | 0 | 16 | 1,1 | 6 | 0,4 | 10 | 8 | 0,6 | 1 | 0 |
-| M. Mount | M | 13 | 431 | 1 | 0 | 10 | 0,8 | 2 | 0,2 | 5 | 12 | 0,9 | 0 | 0 |
+| P. Dorgu | D | 12 | 498 | 1 | 3 | 10 | 0,8 | 3 | 0,2 | 14 | 11 | 0,9 | 3 | 0 |
+| J. Zirkzee | F | 15 | 468 | 2 | 0 | 19 | 1,3 | 7 | 0,5 | 12 | 8 | 0,5 | 1 | 0 |
 | C. Baleba | M | 7 | 397 | 0 | 0 | 7 | 1,0 | 1 | 0,1 | 7 | 10 | 1,4 | 1 | 0 |
 
 ## Últimos partidos de RB Leipzig
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Bundesliga | RB Leipzig 1-3 FSV Mainz 05 | casa | 6-6 | 18 (6) - 17 (7) | 0-2 |
 | 2026-12-02 | DFB-Pokal | Bayer Leverkusen 4-5 RB Leipzig | fuera | 10-11 | 18 (7) - 21 (4) | 1-5 |
 | 2026-11-29 | Bundesliga | SC Freiburg 2-2 RB Leipzig | fuera | 4-4 | 16 (6) - 13 (3) | 3-0 |
 | 2026-11-24 | Champions League | RB Leipzig 3-1 Lens | casa | 8-4 | 15 (6) - 11 (3) | 1-4 |
 | 2026-11-21 | Bundesliga | Union Berlin 1-5 RB Leipzig | fuera | 8-4 | 32 (10) - 13 (8) | 2-2 |
 | 2026-11-07 | Bundesliga | RB Leipzig 5-2 FC Augsburg | casa | 2-2 | 17 (7) - 13 (8) | 1-2 |
-| 2026-11-04 | Champions League | RB Leipzig 2-3 Manchester City | casa | 5-3 | 14 (6) - 12 (5) | 4-2 |
 
 ## Jugadores de RB Leipzig
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| W. Orbán | D | 19 | 1717 | 2 | 1 | 22 | 1,2 | 4 | 0,2 | 14 | 12 | 0,6 | 1 | 0 |
+| W. Orbán | D | 20 | 1807 | 2 | 1 | 23 | 1,1 | 4 | 0,2 | 14 | 14 | 0,7 | 1 | 0 |
 | D. Raum | D | 18 | 1601 | 2 | 4 | 7 | 0,4 | 6 | 0,3 | 17 | 5 | 0,3 | 2 | 0 |
-| A. Nusa | M | 19 | 1448 | 9 | 9 | 44 | 2,3 | 24 | 1,3 | 7 | 28 | 1,5 | 3 | 0 |
+| A. Nusa | M | 20 | 1482 | 9 | 9 | 46 | 2,3 | 25 | 1,2 | 7 | 29 | 1,4 | 3 | 0 |
 | M. Vandevoordt | G | 16 | 1434 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 0 | 0 |
+| N. El Aynaoui | M | 18 | 1350 | 0 | 1 | 14 | 0,8 | 2 | 0,1 | 16 | 17 | 0,9 | 5 | 0 |
 | E. Banzuzi | M | 18 | 1320 | 4 | 3 | 24 | 1,3 | 9 | 0,5 | 33 | 23 | 1,3 | 3 | 0 |
-| N. El Aynaoui | M | 17 | 1305 | 0 | 1 | 14 | 0,8 | 2 | 0,1 | 14 | 16 | 0,9 | 5 | 0 |
-| C. Lukeba | D | 14 | 1245 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 6 | 3 | 0,2 | 1 | 0 |
-| B. Gruda | M | 17 | 1167 | 3 | 7 | 25 | 1,5 | 11 | 0,6 | 23 | 27 | 1,6 | 3 | 1 |
+| C. Lukeba | D | 15 | 1280 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 6 | 4 | 0,3 | 1 | 0 |
+| B. Gruda | F | 18 | 1201 | 3 | 7 | 27 | 1,5 | 11 | 0,6 | 23 | 27 | 1,5 | 3 | 1 |
 | R. Baku | D | 17 | 1163 | 5 | 0 | 22 | 1,3 | 12 | 0,7 | 14 | 16 | 0,9 | 1 | 0 |
-| T. Gomis | F | 19 | 933 | 4 | 5 | 35 | 1,8 | 11 | 0,6 | 5 | 19 | 1,0 | 0 | 0 |
-| Rômulo | F | 15 | 932 | 6 | 0 | 24 | 1,6 | 14 | 0,9 | 12 | 12 | 0,8 | 0 | 0 |
-| C. Nkunku | F | 15 | 867 | 7 | 5 | 20 | 1,3 | 14 | 0,9 | 16 | 17 | 1,1 | 1 | 0 |
-| N. Seiwald | M | 16 | 692 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 14 | 1 | 0,1 | 1 | 1 |
-| R. Reitz | M | 14 | 570 | 3 | 1 | 7 | 0,5 | 4 | 0,3 | 7 | 14 | 1,0 | 2 | 0 |
-| B. Henrichs | D | 14 | 520 | 1 | 1 | 5 | 0,4 | 1 | 0,1 | 8 | 7 | 0,5 | 1 | 0 |
-| M. Estève | D | 8 | 473 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
-| C. Baumgartner | M | 10 | 405 | 5 | 1 | 18 | 1,8 | 7 | 0,7 | 8 | 5 | 0,5 | 3 | 0 |
-| A. MaksimoviÄ | M | 9 | 347 | 2 | 1 | 4 | 0,4 | 3 | 0,3 | 2 | 1 | 0,1 | 0 | 0 |
-| Ø. Nyland | G | 3 | 300 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,7 | 1 | 0 |
-| Max Finkgräfe | D | 5 | 171 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 3 | 5 | 1,0 | 0 | 0 |
+| Rômulo | F | 16 | 1022 | 6 | 0 | 26 | 1,6 | 15 | 0,9 | 13 | 12 | 0,8 | 0 | 0 |
+| T. Gomis | M | 20 | 989 | 4 | 5 | 38 | 1,9 | 13 | 0,7 | 5 | 19 | 0,9 | 0 | 0 |
+| C. Nkunku | M | 16 | 941 | 7 | 5 | 21 | 1,3 | 14 | 0,9 | 18 | 19 | 1,2 | 1 | 0 |
+| N. Seiwald | M | 17 | 737 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 14 | 1 | 0,1 | 1 | 1 |
+| R. Reitz | M | 15 | 660 | 4 | 1 | 9 | 0,6 | 5 | 0,3 | 8 | 18 | 1,2 | 2 | 0 |
+| B. Henrichs | D | 15 | 610 | 1 | 1 | 8 | 0,5 | 2 | 0,1 | 9 | 8 | 0,5 | 1 | 0 |
+| M. Estève | D | 9 | 528 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
+| C. Baumgartner | M | 11 | 421 | 5 | 1 | 18 | 1,6 | 7 | 0,6 | 8 | 5 | 0,5 | 3 | 0 |
+| A. MaksimoviÄ | M | 10 | 403 | 2 | 2 | 4 | 0,4 | 3 | 0,3 | 2 | 3 | 0,3 | 0 | 0 |
+| Ø. Nyland | G | 4 | 390 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,5 | 1 | 0 |
+| Max Finkgräfe | D | 6 | 261 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 4 | 6 | 1,0 | 0 | 0 |

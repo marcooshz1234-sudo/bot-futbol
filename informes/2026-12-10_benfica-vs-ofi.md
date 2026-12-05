@@ -1,7 +1,7 @@
 # Benfica – OFI
 **Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:25_
@@ -59,53 +59,53 @@ _Actualizadas: 05/12 15:25_
 ## Estadísticas de equipo
 | | Benfica (total) | Benfica en casa | OFI (total) | OFI fuera |
 |---|---|---|---|---|
-| Partidos analizados | 24 | 11 | 7 | 3 |
-| Forma (últimos 5) | VDVVV | VVVVV | DVDDV | VDV |
-| Balance | 19V 2E 3D | 10V 1E 0D | 4V 0E 3D | 2V 0E 1D |
-| Goles a favor / partido | 2,88 | 3,18 | 1,57 | 1,67 |
-| Goles en contra / partido | 1,00 | 0,73 | 1,00 | 0,67 |
-| Goles a favor 1ª parte | 1,08 | 1,45 | 0,71 | 1,00 |
-| Goles a favor 2ª parte | 1,79 | 1,73 | 0,86 | 0,67 |
-| Goles en contra 1ª parte | 0,38 | 0,18 | 0,57 | 0,00 |
-| Goles en contra 2ª parte | 0,62 | 0,55 | 0,43 | 0,67 |
+| Partidos analizados | 25 | 11 | 7 | 3 |
+| Forma (últimos 5) | VVDVV | VVVVV | DVDDV | VDV |
+| Balance | 20V 2E 3D | 10V 1E 0D | 4V 0E 3D | 2V 0E 1D |
+| Goles a favor / partido | 2,92 | 3,18 | 1,57 | 1,67 |
+| Goles en contra / partido | 0,96 | 0,73 | 1,00 | 0,67 |
+| Goles a favor 1ª parte | 1,12 | 1,45 | 0,71 | 1,00 |
+| Goles a favor 2ª parte | 1,80 | 1,73 | 0,86 | 0,67 |
+| Goles en contra 1ª parte | 0,36 | 0,18 | 0,57 | 0,00 |
+| Goles en contra 2ª parte | 0,60 | 0,55 | 0,43 | 0,67 |
 | Más de 1,5 goles | 96% | 91% | 100% | 100% |
-| Más de 2,5 goles | 83% | 82% | 43% | 33% |
-| Más de 3,5 goles | 67% | 73% | 14% | 0% |
-| Ambos marcan | 62% | 64% | 29% | 33% |
-| Portería a cero | 33% | 36% | 57% | 67% |
+| Más de 2,5 goles | 84% | 82% | 43% | 33% |
+| Más de 3,5 goles | 68% | 73% | 14% | 0% |
+| Ambos marcan | 60% | 64% | 29% | 33% |
+| Portería a cero | 36% | 36% | 57% | 67% |
 | Se queda sin marcar | 4% | 0% | 14% | 0% |
-| xG a favor | 2,22 | 2,79 | 0,56 | 0,43 |
-| xG en contra | 0,90 | 0,80 | 1,96 | 1,53 |
-| Tiros / partido | 20,0 | 23,7 | 8,3 | 9,7 |
-| Tiros a puerta / partido | 7,0 | 8,5 | 3,1 | 3,7 |
+| xG a favor | 2,17 | 2,79 | 0,56 | 0,43 |
+| xG en contra | 0,87 | 0,80 | 1,96 | 1,53 |
+| Tiros / partido | 19,8 | 23,7 | 8,3 | 9,7 |
+| Tiros a puerta / partido | 7,1 | 8,5 | 3,1 | 3,7 |
 | Tiros recibidos | 9,1 | 7,5 | 21,8 | 20,0 |
-| Tiros a puerta recibidos | 3,5 | 2,8 | 7,6 | 6,3 |
+| Tiros a puerta recibidos | 3,4 | 2,8 | 7,6 | 6,3 |
 | Posesión media % | 62 | 64 | 40 | 38 |
-| Córners a favor | 7,3 | 9,2 | 3,3 | 3,3 |
-| Córners en contra | 3,0 | 2,7 | 7,6 | 8,0 |
+| Córners a favor | 7,2 | 9,2 | 3,3 | 3,3 |
+| Córners en contra | 2,9 | 2,7 | 7,6 | 8,0 |
 | Córners a favor 1ª parte | 4,0 | 5,5 | 1,3 | 1,3 |
-| Córners a favor 2ª parte | 3,3 | 3,6 | 1,9 | 2,0 |
-| Córners totales del partido | 10,2 | 11,9 | 10,9 | 11,3 |
-| Córners totales 1ª parte | 5,1 | 6,4 | 3,9 | 4,3 |
-| Córners totales 2ª parte | 5,2 | 5,5 | 6,3 | 7,0 |
-| Más de 8,5 córners | 71% | 91% | 71% | 67% |
-| Más de 9,5 córners | 58% | 73% | 71% | 67% |
-| Más de 10,5 córners | 54% | 73% | 57% | 67% |
+| Córners a favor 2ª parte | 3,2 | 3,6 | 1,9 | 2,0 |
+| Córners totales del partido | 10,1 | 11,9 | 10,9 | 11,3 |
+| Córners totales 1ª parte | 5,0 | 6,4 | 3,9 | 4,3 |
+| Córners totales 2ª parte | 5,0 | 5,5 | 6,3 | 7,0 |
+| Más de 8,5 córners | 68% | 91% | 71% | 67% |
+| Más de 9,5 córners | 56% | 73% | 71% | 67% |
+| Más de 10,5 córners | 52% | 73% | 57% | 67% |
 | Faltas cometidas | 11,2 | 10,8 | 9,0 | 12,3 |
-| Faltas recibidas | 14,2 | 13,8 | 15,9 | 14,3 |
-| Amarillas propias | 1,8 | 1,5 | 1,4 | 1,3 |
+| Faltas recibidas | 14,1 | 13,8 | 15,9 | 14,3 |
+| Amarillas propias | 1,9 | 1,5 | 1,4 | 1,3 |
 | Amarillas del rival | 2,4 | 2,2 | 3,1 | 3,0 |
 | Rojas / partido | 0,08 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Benfica | Recibe Benfica | Tarjetas Benfica | Goles OFI | Recibe OFI | Tarjetas OFI |
 |---|---|---|---|---|---|---|
-| 1-15' | 11 | 1 | 4 | 1 | 0 | 1 |
-| 16-30' | 7 | 1 | 5 | 2 | 1 | 2 |
-| 31-45' | 8 | 7 | 9 | 2 | 3 | 1 |
-| 46-60' | 15 | 7 | 7 | 3 | 0 | 2 |
-| 61-75' | 14 | 4 | 9 | 0 | 0 | 2 |
-| 76-90' | 14 | 4 | 15 | 3 | 3 | 2 |
+| 1-15' | 12 | 1 | 4 | 1 | 0 | 1 |
+| 16-30' | 8 | 1 | 5 | 2 | 1 | 2 |
+| 31-45' | 8 | 7 | 10 | 2 | 3 | 1 |
+| 46-60' | 16 | 7 | 9 | 3 | 0 | 2 |
+| 61-75' | 14 | 4 | 10 | 0 | 0 | 2 |
+| 76-90' | 15 | 4 | 15 | 3 | 3 | 2 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -118,33 +118,33 @@ _Sin precedentes recientes._
 ## Últimos partidos de Benfica
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Primeira Liga | Nacional 0-4 Benfica | fuera | 4-2 | 16 (8) - 9 (3) | 3-4 |
 | 2026-11-30 | Primeira Liga | Benfica 4-0 Famalicao | casa | 9-3 | 24 (8) - 6 (1) | 0-2 |
 | 2026-11-26 | Europa League | Plzen 4-0 Benfica | fuera | 10-4 | 16 (2) - 15 (11) | 1-1 |
 | 2026-11-22 | Taça de Portugal | Torreense 1-3 Benfica | fuera | 6-1 | 24 (8) - 11 (3) | 2-6 |
 | 2026-11-08 | Primeira Liga | Estrela 2-3 Benfica | fuera | 10-1 | 15 (5) - 7 (2) | 0-2 |
 | 2026-11-05 | Europa League | Benfica 3-1 Lech Poznan | casa | 6-3 | 24 (12) - 6 (5) | 2-1 |
-| 2026-11-02 | Primeira Liga | Benfica 1-0 Alverca | casa | 8-5 | 13 (4) - 8 (4) | 1-3 |
 
 ## Jugadores de Benfica
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Tomás Araújo | D | 17 | 1445 | 0 | 2 | 10 | 0,6 | 2 | 0,1 | 18 | 3 | 0,2 | 5 | 0 |
-| G. Prestianni | M | 17 | 1263 | 10 | 6 | 53 | 3,1 | 22 | 1,3 | 4 | 38 | 2,2 | 2 | 0 |
-| S. Dahl | D | 15 | 1213 | 1 | 1 | 4 | 0,3 | 2 | 0,1 | 14 | 8 | 0,5 | 2 | 0 |
-| V. Pavlidis | F | 17 | 1197 | 15 | 4 | 45 | 2,6 | 23 | 1,4 | 16 | 18 | 1,1 | 2 | 0 |
-| João Palhinha | M | 16 | 1145 | 0 | 0 | 22 | 1,4 | 4 | 0,2 | 21 | 26 | 1,6 | 4 | 0 |
-| C. Lenglet | D | 13 | 1115 | 1 | 0 | 7 | 0,5 | 2 | 0,2 | 15 | 8 | 0,6 | 4 | 1 |
-| A. Bah | D | 13 | 1056 | 2 | 1 | 13 | 1,0 | 6 | 0,5 | 14 | 23 | 1,8 | 3 | 0 |
+| Tomás Araújo | D | 18 | 1535 | 0 | 2 | 10 | 0,6 | 2 | 0,1 | 18 | 3 | 0,2 | 6 | 0 |
+| G. Prestianni | M | 18 | 1338 | 11 | 6 | 54 | 3,0 | 23 | 1,3 | 5 | 40 | 2,2 | 2 | 0 |
+| S. Dahl | D | 16 | 1303 | 1 | 1 | 4 | 0,2 | 2 | 0,1 | 14 | 8 | 0,5 | 2 | 0 |
+| V. Pavlidis | F | 18 | 1287 | 18 | 4 | 49 | 2,7 | 26 | 1,4 | 17 | 18 | 1,0 | 2 | 0 |
+| João Palhinha | M | 17 | 1203 | 0 | 0 | 24 | 1,4 | 4 | 0,2 | 24 | 26 | 1,5 | 5 | 0 |
+| C. Lenglet | D | 14 | 1160 | 1 | 1 | 8 | 0,6 | 2 | 0,1 | 16 | 8 | 0,6 | 4 | 1 |
+| A. Bah | D | 14 | 1146 | 2 | 1 | 15 | 1,1 | 7 | 0,5 | 14 | 24 | 1,7 | 3 | 0 |
+| H. Sudakov | M | 17 | 993 | 2 | 1 | 12 | 0,7 | 4 | 0,2 | 13 | 14 | 0,8 | 3 | 0 |
 | Samuel Soares | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| Rafa | M | 16 | 933 | 3 | 0 | 17 | 1,1 | 8 | 0,5 | 8 | 22 | 1,4 | 0 | 0 |
-| H. Sudakov | M | 16 | 923 | 2 | 1 | 12 | 0,8 | 4 | 0,2 | 12 | 12 | 0,8 | 3 | 0 |
-| A. Schjelderup | M | 18 | 831 | 1 | 4 | 19 | 1,1 | 7 | 0,4 | 4 | 17 | 0,9 | 1 | 0 |
-| A. Circati | D | 11 | 663 | 0 | 0 | 6 | 0,5 | 0 | 0,0 | 6 | 3 | 0,3 | 1 | 0 |
-| F. Aursnes | M | 11 | 643 | 2 | 1 | 6 | 0,5 | 3 | 0,3 | 12 | 4 | 0,4 | 1 | 0 |
-| A. Trubin | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Rafa | M | 17 | 953 | 3 | 0 | 17 | 1,0 | 8 | 0,5 | 9 | 23 | 1,4 | 0 | 0 |
+| A. Schjelderup | M | 19 | 921 | 1 | 5 | 22 | 1,2 | 9 | 0,5 | 4 | 19 | 1,0 | 1 | 0 |
+| A. Trubin | G | 8 | 720 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| A. Circati | D | 12 | 708 | 0 | 0 | 6 | 0,5 | 0 | 0,0 | 6 | 4 | 0,3 | 1 | 0 |
+| F. Aursnes | M | 12 | 675 | 2 | 1 | 6 | 0,5 | 3 | 0,2 | 12 | 4 | 0,3 | 1 | 0 |
 | L. Barreiro | M | 9 | 567 | 2 | 1 | 10 | 1,1 | 5 | 0,6 | 15 | 13 | 1,4 | 2 | 0 |
+| C. Echeverri | M | 11 | 547 | 1 | 4 | 21 | 1,9 | 8 | 0,7 | 8 | 15 | 1,4 | 0 | 0 |
 | D. Lukebakio | M | 16 | 499 | 1 | 1 | 16 | 1,0 | 10 | 0,6 | 9 | 10 | 0,6 | 0 | 0 |
-| C. Echeverri | M | 10 | 477 | 1 | 4 | 19 | 1,9 | 7 | 0,7 | 8 | 13 | 1,3 | 0 | 0 |
 | Daniel Banjaqui | D | 6 | 447 | 0 | 0 | 4 | 0,7 | 1 | 0,2 | 5 | 5 | 0,8 | 2 | 0 |
 | J. Durán | F | 16 | 439 | 4 | 0 | 22 | 1,4 | 7 | 0,4 | 8 | 13 | 0,8 | 3 | 1 |
 | S. El Karouani | D | 7 | 406 | 0 | 1 | 4 | 0,6 | 1 | 0,1 | 8 | 7 | 1,0 | 2 | 0 |

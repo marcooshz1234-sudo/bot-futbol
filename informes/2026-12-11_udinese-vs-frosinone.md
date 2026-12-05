@@ -1,7 +1,7 @@
 # Udinese – Frosinone
 **Serie A** · Regular Season - 15 · 11/12/2026 20:45 (hora España) · Bluenergy Stadium - Stadio Friuli
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:26_
@@ -56,53 +56,53 @@ _Actualizadas: 05/12 15:26_
 ## Estadísticas de equipo
 | | Udinese (total) | Udinese en casa | Frosinone (total) | Frosinone fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 9 | 15 | 7 |
-| Forma (últimos 5) | VEDDE | VDDDD | VDDVV | DDEDE |
-| Balance | 4V 3E 8D | 3V 1E 5D | 8V 3E 4D | 1V 3E 3D |
-| Goles a favor / partido | 1,13 | 0,89 | 2,20 | 1,43 |
-| Goles en contra / partido | 1,80 | 1,67 | 1,47 | 2,14 |
-| Goles a favor 1ª parte | 0,67 | 0,44 | 1,27 | 1,00 |
-| Goles a favor 2ª parte | 0,47 | 0,44 | 0,93 | 0,43 |
-| Goles en contra 1ª parte | 0,87 | 0,89 | 0,80 | 1,29 |
-| Goles en contra 2ª parte | 0,93 | 0,78 | 0,67 | 0,86 |
-| Más de 1,5 goles | 73% | 67% | 87% | 86% |
-| Más de 2,5 goles | 53% | 44% | 60% | 57% |
-| Más de 3,5 goles | 20% | 11% | 40% | 29% |
-| Ambos marcan | 60% | 44% | 53% | 57% |
-| Portería a cero | 20% | 22% | 27% | 14% |
-| Se queda sin marcar | 27% | 33% | 20% | 29% |
-| xG a favor | 1,20 | 1,26 | 1,78 | 1,54 |
-| xG en contra | 2,03 | 2,06 | 1,98 | 2,43 |
-| Tiros / partido | 14,1 | 14,9 | 19,7 | 19,7 |
-| Tiros a puerta / partido | 4,4 | 4,7 | 6,8 | 6,0 |
-| Tiros recibidos | 14,3 | 13,3 | 16,7 | 16,6 |
-| Tiros a puerta recibidos | 5,3 | 5,3 | 5,6 | 5,9 |
-| Posesión media % | 49 | 48 | 49 | 52 |
-| Córners a favor | 4,5 | 4,8 | 7,0 | 7,7 |
-| Córners en contra | 4,9 | 4,8 | 5,6 | 5,9 |
-| Córners a favor 1ª parte | 1,8 | 1,7 | 2,7 | 3,0 |
-| Córners a favor 2ª parte | 2,7 | 3,1 | 4,3 | 4,7 |
+| Partidos analizados | 15 | 9 | 16 | 7 |
+| Forma (últimos 5) | VEDDE | VDDDD | EVDDV | DDEDE |
+| Balance | 4V 3E 8D | 3V 1E 5D | 8V 4E 4D | 1V 3E 3D |
+| Goles a favor / partido | 1,13 | 0,89 | 2,31 | 1,43 |
+| Goles en contra / partido | 1,80 | 1,67 | 1,62 | 2,14 |
+| Goles a favor 1ª parte | 0,67 | 0,44 | 1,44 | 1,00 |
+| Goles a favor 2ª parte | 0,47 | 0,44 | 0,88 | 0,43 |
+| Goles en contra 1ª parte | 0,87 | 0,89 | 0,81 | 1,29 |
+| Goles en contra 2ª parte | 0,93 | 0,78 | 0,81 | 0,86 |
+| Más de 1,5 goles | 73% | 67% | 88% | 86% |
+| Más de 2,5 goles | 53% | 44% | 62% | 57% |
+| Más de 3,5 goles | 20% | 11% | 44% | 29% |
+| Ambos marcan | 60% | 44% | 56% | 57% |
+| Portería a cero | 20% | 22% | 25% | 14% |
+| Se queda sin marcar | 27% | 33% | 19% | 29% |
+| xG a favor | 1,20 | 1,26 | 1,83 | 1,54 |
+| xG en contra | 2,03 | 2,06 | 2,02 | 2,43 |
+| Tiros / partido | 14,1 | 14,9 | 19,6 | 19,7 |
+| Tiros a puerta / partido | 4,4 | 4,7 | 6,9 | 6,0 |
+| Tiros recibidos | 14,3 | 13,3 | 17,5 | 16,6 |
+| Tiros a puerta recibidos | 5,3 | 5,3 | 5,9 | 5,9 |
+| Posesión media % | 49 | 48 | 48 | 52 |
+| Córners a favor | 4,5 | 4,8 | 6,9 | 7,7 |
+| Córners en contra | 4,9 | 4,8 | 5,7 | 5,9 |
+| Córners a favor 1ª parte | 1,8 | 1,7 | 2,8 | 3,0 |
+| Córners a favor 2ª parte | 2,7 | 3,1 | 4,1 | 4,7 |
 | Córners totales del partido | 9,4 | 9,6 | 12,6 | 13,6 |
 | Córners totales 1ª parte | 3,8 | 3,8 | 6,1 | 6,6 |
 | Córners totales 2ª parte | 5,6 | 5,8 | 6,5 | 7,0 |
-| Más de 8,5 córners | 67% | 67% | 87% | 100% |
-| Más de 9,5 córners | 53% | 56% | 80% | 100% |
-| Más de 10,5 córners | 33% | 33% | 73% | 86% |
-| Faltas cometidas | 11,5 | 12,3 | 15,8 | 15,1 |
+| Más de 8,5 córners | 67% | 67% | 88% | 100% |
+| Más de 9,5 córners | 53% | 56% | 81% | 100% |
+| Más de 10,5 córners | 33% | 33% | 75% | 86% |
+| Faltas cometidas | 11,5 | 12,3 | 16,1 | 15,1 |
 | Faltas recibidas | 10,1 | 10,3 | 11,4 | 10,4 |
 | Amarillas propias | 1,7 | 2,0 | 1,9 | 2,6 |
-| Amarillas del rival | 0,7 | 0,7 | 2,4 | 2,1 |
+| Amarillas del rival | 0,7 | 0,7 | 2,3 | 2,1 |
 | Rojas / partido | 0,00 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Udinese | Recibe Udinese | Tarjetas Udinese | Goles Frosinone | Recibe Frosinone | Tarjetas Frosinone |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 4 | 4 | 4 | 3 | 3 |
-| 16-30' | 2 | 1 | 4 | 9 | 3 | 3 |
-| 31-45' | 6 | 8 | 8 | 6 | 6 | 8 |
+| 1-15' | 2 | 4 | 4 | 5 | 4 | 3 |
+| 16-30' | 2 | 1 | 4 | 11 | 3 | 3 |
+| 31-45' | 6 | 8 | 8 | 7 | 6 | 9 |
 | 46-60' | 4 | 4 | 2 | 5 | 5 | 4 |
-| 61-75' | 1 | 6 | 2 | 4 | 3 | 4 |
-| 76-90' | 2 | 4 | 6 | 5 | 2 | 6 |
+| 61-75' | 1 | 6 | 2 | 4 | 4 | 4 |
+| 76-90' | 2 | 4 | 6 | 5 | 4 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -154,33 +154,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Frosinone
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Serie A | Frosinone 4-4 Inter | casa | 5-7 | 19 (9) - 30 (11) | 2-1 |
 | 2026-11-28 | Serie A | Frosinone 3-0 Parma | casa | 10-5 | 22 (10) - 14 (4) | 1-3 |
 | 2026-11-22 | Serie A | AC Milan 5-1 Frosinone | fuera | 9-2 | 15 (3) - 12 (8) | 4-1 |
 | 2026-11-07 | Serie A | Cagliari 1-0 Frosinone | fuera | 13-3 | 29 (9) - 14 (4) | 3-3 |
 | 2026-11-01 | Serie A | Frosinone 2-0 Torino | casa | 7-7 | 20 (8) - 12 (3) | 1-3 |
 | 2026-10-29 | Serie A | Frosinone 5-1 Lecce | casa | 10-3 | 26 (9) - 15 (6) | 0-3 |
-| 2026-10-25 | Serie A | Atalanta 4-4 Frosinone | fuera | 9-8 | 24 (10) - 22 (9) | 4-1 |
 
 ## Jugadores de Frosinone
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| L. Palmisani | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,4 | 0 | 0 |
-| G. Calò | M | 14 | 1177 | 5 | 1 | 33 | 2,4 | 14 | 1,0 | 17 | 27 | 1,9 | 1 | 0 |
-| G. Calvani | D | 13 | 1144 | 0 | 0 | 7 | 0,5 | 0 | 0,0 | 11 | 7 | 0,5 | 2 | 0 |
+| L. Palmisani | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,4 | 0 | 0 |
+| G. Calò | M | 15 | 1267 | 5 | 1 | 34 | 2,3 | 14 | 0,9 | 17 | 27 | 1,8 | 1 | 0 |
+| G. Calvani | D | 14 | 1165 | 0 | 0 | 7 | 0,5 | 0 | 0,0 | 12 | 7 | 0,5 | 2 | 0 |
+| A. Oyono | D | 14 | 1163 | 1 | 1 | 15 | 1,1 | 4 | 0,3 | 11 | 19 | 1,4 | 3 | 0 |
+| R. Schmid | M | 15 | 1135 | 2 | 4 | 15 | 1,0 | 7 | 0,5 | 16 | 9 | 0,6 | 3 | 0 |
 | G. Kvernadze | M | 14 | 1127 | 5 | 5 | 29 | 2,1 | 11 | 0,8 | 15 | 18 | 1,3 | 2 | 0 |
-| A. Oyono | D | 13 | 1073 | 0 | 1 | 12 | 0,9 | 3 | 0,2 | 10 | 19 | 1,5 | 3 | 0 |
-| R. Schmid | M | 14 | 1057 | 2 | 4 | 15 | 1,1 | 7 | 0,5 | 14 | 8 | 0,6 | 3 | 0 |
-| F. Ghedjemis | M | 12 | 911 | 1 | 5 | 35 | 2,9 | 14 | 1,2 | 2 | 4 | 0,3 | 0 | 0 |
-| P. Masini | M | 13 | 871 | 1 | 2 | 9 | 0,7 | 2 | 0,2 | 24 | 9 | 0,7 | 2 | 0 |
-| G. Bracaglia | D | 12 | 868 | 1 | 1 | 6 | 0,5 | 5 | 0,4 | 12 | 8 | 0,7 | 5 | 0 |
-| I. Monterisi | D | 13 | 851 | 0 | 0 | 11 | 0,8 | 2 | 0,2 | 29 | 8 | 0,6 | 3 | 0 |
-| A. Raimondo | F | 11 | 851 | 9 | 1 | 31 | 2,8 | 12 | 1,1 | 17 | 12 | 1,1 | 3 | 0 |
-| G. Cittadini | D | 11 | 639 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 19 | 7 | 0,6 | 2 | 0 |
-| Matteo Cichella | M | 12 | 478 | 2 | 0 | 10 | 0,8 | 7 | 0,6 | 9 | 2 | 0,2 | 0 | 0 |
-| A. Zerbin | F | 13 | 349 | 0 | 1 | 5 | 0,4 | 2 | 0,2 | 8 | 6 | 0,5 | 0 | 0 |
+| F. Ghedjemis | M | 13 | 1001 | 2 | 5 | 40 | 3,1 | 17 | 1,3 | 3 | 5 | 0,4 | 0 | 0 |
+| P. Masini | M | 14 | 960 | 1 | 2 | 11 | 0,8 | 2 | 0,1 | 27 | 10 | 0,7 | 3 | 0 |
+| G. Bracaglia | D | 13 | 946 | 1 | 1 | 8 | 0,6 | 5 | 0,4 | 14 | 8 | 0,6 | 5 | 0 |
+| I. Monterisi | D | 14 | 920 | 0 | 0 | 11 | 0,8 | 2 | 0,1 | 34 | 9 | 0,6 | 4 | 0 |
+| A. Raimondo | F | 12 | 872 | 9 | 1 | 31 | 2,6 | 12 | 1,0 | 17 | 12 | 1,0 | 3 | 0 |
+| G. Cittadini | D | 12 | 729 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 22 | 10 | 0,8 | 2 | 0 |
+| Matteo Cichella | M | 13 | 479 | 2 | 0 | 10 | 0,8 | 7 | 0,5 | 9 | 2 | 0,2 | 0 | 0 |
+| A. Zerbin | M | 14 | 439 | 1 | 3 | 9 | 0,6 | 6 | 0,4 | 10 | 7 | 0,5 | 0 | 0 |
 | S. Fini | F | 9 | 333 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 5 | 8 | 0,9 | 0 | 0 |
-| A. Terzić | D | 8 | 311 | 2 | 0 | 8 | 1,0 | 2 | 0,2 | 7 | 2 | 0,2 | 1 | 0 |
+| A. Terzić | D | 9 | 323 | 2 | 0 | 8 | 0,9 | 2 | 0,2 | 7 | 2 | 0,2 | 1 | 0 |
 | E. Tchato | M | 5 | 278 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 3 | 0 | 0,0 | 0 | 0 |
 | D. Bîrligea | F | 8 | 274 | 2 | 0 | 16 | 2,0 | 8 | 1,0 | 5 | 1 | 0,1 | 0 | 0 |
-| L. Hasa | M | 6 | 193 | 0 | 1 | 8 | 1,3 | 3 | 0,5 | 4 | 9 | 1,5 | 0 | 0 |
-| T. Bobček | F | 5 | 174 | 3 | 0 | 12 | 2,4 | 6 | 1,2 | 5 | 0 | 0,0 | 0 | 0 |
+| T. Bobček | F | 6 | 243 | 4 | 1 | 14 | 2,3 | 7 | 1,2 | 5 | 3 | 0,5 | 0 | 0 |
+| L. Hasa | M | 7 | 205 | 0 | 1 | 8 | 1,1 | 3 | 0,4 | 4 | 9 | 1,3 | 0 | 0 |

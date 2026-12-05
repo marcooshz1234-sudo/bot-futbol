@@ -1,10 +1,10 @@
 # Aston Villa – Paris Saint Germain
 **Champions League** · League Stage - 6 · 08/12/2026 21:00 (hora España) · Villa Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:24_
+_Actualizadas: 05/12 21:27_
 
 - **1X2:** 1 **3.60**  ·  X **4.10**  ·  2 **1.85**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.22**  ·  X2 **1.28**
@@ -52,53 +52,53 @@ _Actualizadas: 05/12 15:24_
 ## Estadísticas de equipo
 | | Aston Villa (total) | Aston Villa en casa | Paris Saint Germain (total) | Paris Saint Germain fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 9 | 18 | 10 |
-| Forma (últimos 5) | VEDEE | VEEVV | VVEVV | VVVVV |
-| Balance | 8V 6E 6D | 4V 3E 2D | 14V 3E 1D | 8V 2E 0D |
-| Goles a favor / partido | 1,65 | 1,89 | 2,83 | 3,00 |
-| Goles en contra / partido | 1,55 | 1,00 | 1,06 | 1,10 |
-| Goles a favor 1ª parte | 0,95 | 0,89 | 1,28 | 1,40 |
-| Goles a favor 2ª parte | 0,70 | 1,00 | 1,56 | 1,60 |
-| Goles en contra 1ª parte | 0,65 | 0,22 | 0,39 | 0,60 |
-| Goles en contra 2ª parte | 0,90 | 0,78 | 0,67 | 0,50 |
-| Más de 1,5 goles | 75% | 78% | 89% | 90% |
-| Más de 2,5 goles | 70% | 67% | 72% | 80% |
-| Más de 3,5 goles | 45% | 33% | 61% | 70% |
-| Ambos marcan | 55% | 67% | 67% | 70% |
-| Portería a cero | 20% | 22% | 33% | 30% |
-| Se queda sin marcar | 35% | 22% | 0% | 0% |
-| xG a favor | 1,64 | 1,63 | 2,60 | 2,39 |
-| xG en contra | 1,68 | 1,50 | 1,33 | 1,36 |
-| Tiros / partido | 14,2 | 14,7 | 20,0 | 18,5 |
-| Tiros a puerta / partido | 4,8 | 5,4 | 8,6 | 7,5 |
-| Tiros recibidos | 14,9 | 13,1 | 11,5 | 13,0 |
+| Partidos analizados | 21 | 10 | 18 | 10 |
+| Forma (últimos 5) | EVEDE | EVEEV | VVEVV | VVVVV |
+| Balance | 8V 7E 6D | 4V 4E 2D | 14V 3E 1D | 8V 2E 0D |
+| Goles a favor / partido | 1,71 | 2,00 | 2,83 | 3,00 |
+| Goles en contra / partido | 1,62 | 1,20 | 1,06 | 1,10 |
+| Goles a favor 1ª parte | 0,90 | 0,80 | 1,28 | 1,40 |
+| Goles a favor 2ª parte | 0,81 | 1,20 | 1,56 | 1,60 |
+| Goles en contra 1ª parte | 0,76 | 0,50 | 0,39 | 0,60 |
+| Goles en contra 2ª parte | 0,86 | 0,70 | 0,67 | 0,50 |
+| Más de 1,5 goles | 76% | 80% | 89% | 90% |
+| Más de 2,5 goles | 71% | 70% | 72% | 80% |
+| Más de 3,5 goles | 48% | 40% | 61% | 70% |
+| Ambos marcan | 57% | 70% | 67% | 70% |
+| Portería a cero | 19% | 20% | 33% | 30% |
+| Se queda sin marcar | 33% | 20% | 0% | 0% |
+| xG a favor | 1,65 | 1,65 | 2,60 | 2,39 |
+| xG en contra | 1,62 | 1,40 | 1,33 | 1,36 |
+| Tiros / partido | 14,5 | 15,4 | 20,0 | 18,5 |
+| Tiros a puerta / partido | 5,0 | 5,6 | 8,6 | 7,5 |
+| Tiros recibidos | 14,5 | 12,3 | 11,5 | 13,0 |
 | Tiros a puerta recibidos | 4,8 | 4,0 | 3,9 | 4,4 |
-| Posesión media % | 49 | 50 | 65 | 65 |
-| Córners a favor | 5,0 | 6,0 | 5,6 | 5,6 |
-| Córners en contra | 4,9 | 4,7 | 3,2 | 3,5 |
+| Posesión media % | 50 | 52 | 65 | 65 |
+| Córners a favor | 5,3 | 6,6 | 5,6 | 5,6 |
+| Córners en contra | 4,7 | 4,2 | 3,2 | 3,5 |
 | Córners a favor 1ª parte | 3,0 | 3,9 | 3,1 | 2,9 |
-| Córners a favor 2ª parte | 1,9 | 2,1 | 2,5 | 2,7 |
-| Córners totales del partido | 9,8 | 10,7 | 8,8 | 9,1 |
-| Córners totales 1ª parte | 5,2 | 5,9 | 4,6 | 4,3 |
-| Córners totales 2ª parte | 4,7 | 4,8 | 4,2 | 4,8 |
-| Más de 8,5 córners | 65% | 67% | 50% | 60% |
-| Más de 9,5 córners | 45% | 56% | 39% | 50% |
-| Más de 10,5 córners | 45% | 56% | 28% | 30% |
-| Faltas cometidas | 11,4 | 11,8 | 7,5 | 7,5 |
-| Faltas recibidas | 13,8 | 13,8 | 11,4 | 11,8 |
-| Amarillas propias | 2,3 | 1,9 | 0,8 | 0,9 |
-| Amarillas del rival | 2,6 | 2,9 | 1,8 | 2,0 |
+| Córners a favor 2ª parte | 2,2 | 2,7 | 2,5 | 2,7 |
+| Córners totales del partido | 10,0 | 10,8 | 8,8 | 9,1 |
+| Córners totales 1ª parte | 5,1 | 5,7 | 4,6 | 4,3 |
+| Córners totales 2ª parte | 4,8 | 5,1 | 4,2 | 4,8 |
+| Más de 8,5 córners | 67% | 70% | 50% | 60% |
+| Más de 9,5 córners | 48% | 60% | 39% | 50% |
+| Más de 10,5 córners | 48% | 60% | 28% | 30% |
+| Faltas cometidas | 11,3 | 11,5 | 7,5 | 7,5 |
+| Faltas recibidas | 13,8 | 13,6 | 11,4 | 11,8 |
+| Amarillas propias | 2,2 | 1,8 | 0,8 | 0,9 |
+| Amarillas del rival | 2,7 | 3,1 | 1,8 | 2,0 |
 | Rojas / partido | 0,05 | 0,00 | 0,06 | 0,10 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Aston Villa | Recibe Aston Villa | Tarjetas Aston Villa | Goles Paris Saint Germain | Recibe Paris Saint Germain | Tarjetas Paris Saint Germain |
 |---|---|---|---|---|---|---|
-| 1-15' | 7 | 5 | 6 | 7 | 3 | 0 |
+| 1-15' | 7 | 6 | 6 | 7 | 3 | 0 |
 | 16-30' | 4 | 6 | 3 | 7 | 3 | 0 |
-| 31-45' | 8 | 2 | 11 | 9 | 1 | 4 |
+| 31-45' | 8 | 4 | 11 | 9 | 1 | 4 |
 | 46-60' | 5 | 7 | 8 | 4 | 5 | 2 |
 | 61-75' | 6 | 4 | 3 | 12 | 3 | 4 |
-| 76-90' | 3 | 8 | 18 | 12 | 4 | 6 |
+| 76-90' | 6 | 8 | 19 | 12 | 4 | 6 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -113,35 +113,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Aston Villa
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Premier League | Aston Villa 3-3 Crystal Palace | casa | 12-0 | 22 (7) - 5 (4) | 1-5 |
 | 2026-12-02 | Premier League | Aston Villa 2-1 Everton | casa | 9-6 | 14 (4) - 14 (3) | 3-4 |
 | 2026-11-28 | Premier League | Ipswich 2-2 Aston Villa | fuera | 7-4 | 21 (8) - 14 (5) | 5-2 |
 | 2026-11-24 | Champions League | Galatasaray 1-0 Aston Villa | fuera | 1-5 | 4 (0) - 9 (2) | 4-2 |
 | 2026-11-21 | Premier League | Aston Villa 0-0 Sunderland | casa | 7-2 | 19 (7) - 7 (1) | 2-2 |
 | 2026-11-08 | Premier League | Manchester United 4-4 Aston Villa | fuera | 1-8 | 12 (6) - 26 (9) | 1-1 |
-| 2026-11-03 | Champions League | Barcelona 3-0 Aston Villa | fuera | 8-4 | 9 (1) - 16 (8) | 3-1 |
 
 ## Jugadores de Aston Villa
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Z. Suzuki | G | 18 | 1575 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 1 | 0 |
-| V. Lindelöf | D | 17 | 1530 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 7 | 1 | 0,1 | 0 | 0 |
-| J.  McGinn | M | 20 | 1498 | 3 | 4 | 21 | 1,1 | 9 | 0,5 | 25 | 42 | 2,1 | 5 | 0 |
+| Z. Suzuki | G | 19 | 1665 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 1 | 0 |
+| V. Lindelöf | D | 18 | 1620 | 0 | 0 | 3 | 0,2 | 2 | 0,1 | 8 | 1 | 0,1 | 0 | 0 |
+| J.  McGinn | M | 21 | 1576 | 3 | 4 | 22 | 1,0 | 9 | 0,4 | 25 | 43 | 2,0 | 5 | 0 |
+| N. Jackson | F | 19 | 1434 | 9 | 1 | 45 | 2,4 | 21 | 1,1 | 9 | 13 | 0,7 | 4 | 0 |
 | B. Kamara | M | 17 | 1421 | 0 | 2 | 6 | 0,4 | 1 | 0,1 | 31 | 35 | 2,1 | 1 | 0 |
-| N. Jackson | F | 18 | 1374 | 9 | 1 | 42 | 2,3 | 21 | 1,2 | 9 | 13 | 0,7 | 4 | 0 |
-| I. Maatsen | D | 14 | 1230 | 0 | 0 | 12 | 0,9 | 2 | 0,1 | 13 | 13 | 0,9 | 4 | 0 |
-| Pau Torres | D | 14 | 1102 | 0 | 3 | 9 | 0,6 | 2 | 0,1 | 5 | 6 | 0,4 | 1 | 0 |
-| E. Buendía | M | 17 | 1017 | 3 | 1 | 33 | 1,9 | 9 | 0,5 | 18 | 22 | 1,3 | 6 | 0 |
-| M. Cash | D | 13 | 970 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 21 | 14 | 1,1 | 6 | 0 |
-| João Gomes | M | 15 | 953 | 2 | 2 | 6 | 0,4 | 4 | 0,3 | 22 | 23 | 1,5 | 7 | 1 |
-| J. Manzambi | M | 14 | 937 | 3 | 4 | 28 | 2,0 | 11 | 0,8 | 2 | 26 | 1,9 | 1 | 0 |
+| I. Maatsen | D | 15 | 1320 | 0 | 0 | 13 | 0,9 | 3 | 0,2 | 15 | 13 | 0,9 | 5 | 0 |
+| Pau Torres | D | 15 | 1192 | 0 | 3 | 10 | 0,7 | 3 | 0,2 | 5 | 6 | 0,4 | 1 | 0 |
+| E. Buendía | M | 18 | 1107 | 3 | 1 | 36 | 2,0 | 9 | 0,5 | 19 | 24 | 1,3 | 6 | 0 |
+| M. Cash | D | 14 | 1015 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 21 | 14 | 1,0 | 6 | 0 |
+| João Gomes | M | 16 | 1013 | 2 | 2 | 7 | 0,4 | 4 | 0,2 | 24 | 24 | 1,5 | 7 | 1 |
+| J. Manzambi | M | 15 | 982 | 3 | 4 | 29 | 1,9 | 11 | 0,7 | 3 | 29 | 1,9 | 1 | 0 |
+| Alysson Edward | F | 20 | 823 | 4 | 1 | 20 | 1,0 | 7 | 0,3 | 14 | 12 | 0,6 | 3 | 0 |
 | Tyrone Mings | D | 10 | 801 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 5 | 4 | 0,4 | 1 | 0 |
-| Alysson Edward | M | 19 | 778 | 3 | 1 | 17 | 0,9 | 6 | 0,3 | 14 | 11 | 0,6 | 3 | 0 |
-| R. Barkley | M | 19 | 761 | 4 | 2 | 18 | 0,9 | 9 | 0,5 | 15 | 9 | 0,5 | 2 | 0 |
+| R. Barkley | M | 20 | 773 | 4 | 2 | 18 | 0,9 | 9 | 0,5 | 15 | 9 | 0,5 | 2 | 0 |
+| T. Harwood-Bellis | M | 8 | 653 | 0 | 0 | 6 | 0,8 | 2 | 0,2 | 3 | 8 | 1,0 | 0 | 0 |
 | A. Wan-Bissaka | D | 10 | 616 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 3 | 0,3 | 1 | 0 |
+| I. Mbaye | F | 17 | 580 | 1 | 5 | 19 | 1,1 | 8 | 0,5 | 5 | 9 | 0,5 | 0 | 0 |
 | George Hemmings | M | 11 | 576 | 0 | 1 | 9 | 0,8 | 2 | 0,2 | 13 | 7 | 0,6 | 0 | 0 |
-| T. Harwood-Bellis | D | 7 | 563 | 0 | 0 | 5 | 0,7 | 2 | 0,3 | 2 | 7 | 1,0 | 0 | 0 |
-| I. Mbaye | F | 16 | 535 | 0 | 4 | 16 | 1,0 | 7 | 0,4 | 5 | 7 | 0,4 | 0 | 0 |
-| L. Goretzka | M | 12 | 420 | 1 | 0 | 10 | 0,8 | 1 | 0,1 | 10 | 9 | 0,8 | 1 | 0 |
+| L. Goretzka | M | 13 | 450 | 1 | 0 | 12 | 0,9 | 2 | 0,2 | 11 | 9 | 0,7 | 1 | 0 |
 | Matteo Ruggeri | D | 5 | 248 | 0 | 0 | 2 | 0,4 | 0 | 0,0 | 1 | 1 | 0,2 | 0 | 0 |
 
 ## Últimos partidos de Paris Saint Germain

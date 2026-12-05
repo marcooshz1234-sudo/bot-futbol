@@ -1,18 +1,18 @@
 # GO Ahead Eagles – Twente
 **Eredivisie** · Regular Season - 15 · 06/12/2026 14:30 (hora España) · De Adelaarshorst
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:23_
+_Actualizadas: 05/12 21:25_
 
 - **1X2:** 1 **4.75**  ·  X **4.50**  ·  2 **1.60**
 - **Doble oportunidad:** 1X **2.30**  ·  12 **1.18**  ·  X2 **1.18**
 - **Ambos marcan:** Sí **1.44**  ·  No **2.62**
 - **Goles más/menos:**
     - 1,5: más **1.10** · menos **7.00**
-    - 2,5: más **1.36** · menos **3.10**
-    - 3,5: más **1.83** · menos **1.83**
+    - 2,5: más **1.40** · menos **2.88**
+    - 3,5: más **1.91** · menos **1.80**
     - 4,5: más **3.25** · menos **1.33**
     - 5,5: más **5.50** · menos **1.14**
     - 6,5: más **11.00** · menos **1.05**

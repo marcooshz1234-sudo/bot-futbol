@@ -1,7 +1,7 @@
 # Sunderland – Nottingham Forest
 **Premier League** · Regular Season - 15 · 13/12/2026 15:00 (hora España) · Stadium of Light
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:27_
@@ -48,41 +48,41 @@ _Actualizadas: 05/12 15:27_
 ## Estadísticas de equipo
 | | Sunderland (total) | Sunderland en casa | Nottingham Forest (total) | Nottingham Forest fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 11 | 14 | 7 |
-| Forma (últimos 5) | DDEEV | DEVDV | EVDVD | EDDED |
-| Balance | 6V 5E 9D | 5V 2E 4D | 3V 4E 7D | 1V 3E 3D |
-| Goles a favor / partido | 0,90 | 0,73 | 0,93 | 1,00 |
-| Goles en contra / partido | 1,40 | 1,00 | 1,43 | 1,71 |
-| Goles a favor 1ª parte | 0,45 | 0,36 | 0,50 | 0,57 |
-| Goles a favor 2ª parte | 0,45 | 0,36 | 0,43 | 0,43 |
-| Goles en contra 1ª parte | 0,65 | 0,36 | 0,50 | 1,00 |
-| Goles en contra 2ª parte | 0,75 | 0,64 | 0,93 | 0,71 |
-| Más de 1,5 goles | 70% | 55% | 71% | 100% |
-| Más de 2,5 goles | 30% | 9% | 36% | 43% |
-| Más de 3,5 goles | 15% | 9% | 29% | 29% |
-| Ambos marcan | 45% | 18% | 50% | 71% |
-| Portería a cero | 30% | 45% | 7% | 0% |
-| Se queda sin marcar | 35% | 45% | 50% | 29% |
+| Partidos analizados | 20 | 11 | 15 | 7 |
+| Forma (últimos 5) | DDEEV | DEVDV | EEVDV | EDDED |
+| Balance | 6V 5E 9D | 5V 2E 4D | 3V 5E 7D | 1V 3E 3D |
+| Goles a favor / partido | 0,90 | 0,73 | 0,87 | 1,00 |
+| Goles en contra / partido | 1,40 | 1,00 | 1,33 | 1,71 |
+| Goles a favor 1ª parte | 0,45 | 0,36 | 0,47 | 0,57 |
+| Goles a favor 2ª parte | 0,45 | 0,36 | 0,40 | 0,43 |
+| Goles en contra 1ª parte | 0,65 | 0,36 | 0,47 | 1,00 |
+| Goles en contra 2ª parte | 0,75 | 0,64 | 0,87 | 0,71 |
+| Más de 1,5 goles | 70% | 55% | 67% | 100% |
+| Más de 2,5 goles | 30% | 9% | 33% | 43% |
+| Más de 3,5 goles | 15% | 9% | 27% | 29% |
+| Ambos marcan | 45% | 18% | 47% | 71% |
+| Portería a cero | 30% | 45% | 13% | 0% |
+| Se queda sin marcar | 35% | 45% | 53% | 29% |
 | xG a favor | 1,66 | 1,81 | 1,54 | 2,01 |
-| xG en contra | 1,69 | 1,47 | 1,44 | 1,57 |
-| Tiros / partido | 13,3 | 12,7 | 15,1 | 17,1 |
-| Tiros a puerta / partido | 4,1 | 3,9 | 3,6 | 3,9 |
-| Tiros recibidos | 13,2 | 11,0 | 11,3 | 11,9 |
-| Tiros a puerta recibidos | 4,1 | 3,6 | 3,7 | 4,7 |
-| Posesión media % | 46 | 45 | 46 | 51 |
-| Córners a favor | 4,6 | 4,8 | 3,9 | 4,1 |
+| xG en contra | 1,69 | 1,47 | 1,43 | 1,57 |
+| Tiros / partido | 13,3 | 12,7 | 15,0 | 17,1 |
+| Tiros a puerta / partido | 4,1 | 3,9 | 3,5 | 3,9 |
+| Tiros recibidos | 13,2 | 11,0 | 11,6 | 11,9 |
+| Tiros a puerta recibidos | 4,1 | 3,6 | 3,5 | 4,7 |
+| Posesión media % | 46 | 45 | 45 | 51 |
+| Córners a favor | 4,6 | 4,8 | 4,0 | 4,1 |
 | Córners en contra | 4,8 | 4,7 | 4,4 | 4,4 |
 | Córners a favor 1ª parte | 2,0 | 2,0 | 1,9 | 2,0 |
 | Córners a favor 2ª parte | 2,5 | 2,8 | 2,1 | 2,1 |
 | Córners totales del partido | 9,4 | 9,5 | 8,4 | 8,6 |
-| Córners totales 1ª parte | 4,3 | 4,1 | 4,4 | 5,0 |
-| Córners totales 2ª parte | 5,0 | 5,5 | 4,0 | 3,6 |
-| Más de 8,5 córners | 50% | 45% | 43% | 43% |
-| Más de 9,5 córners | 35% | 36% | 43% | 43% |
-| Más de 10,5 córners | 35% | 36% | 21% | 14% |
-| Faltas cometidas | 12,0 | 11,5 | 14,1 | 13,1 |
+| Córners totales 1ª parte | 4,3 | 4,1 | 4,3 | 5,0 |
+| Córners totales 2ª parte | 5,0 | 5,5 | 4,1 | 3,6 |
+| Más de 8,5 córners | 50% | 45% | 47% | 43% |
+| Más de 9,5 córners | 35% | 36% | 40% | 43% |
+| Más de 10,5 córners | 35% | 36% | 20% | 14% |
+| Faltas cometidas | 12,0 | 11,5 | 13,8 | 13,1 |
 | Faltas recibidas | 13,3 | 13,5 | 10,7 | 10,6 |
-| Amarillas propias | 1,9 | 2,1 | 2,4 | 2,4 |
+| Amarillas propias | 1,9 | 2,1 | 2,3 | 2,4 |
 | Amarillas del rival | 1,9 | 2,3 | 1,7 | 2,0 |
 | Rojas / partido | 0,20 | 0,18 | 0,00 | 0,00 |
 
@@ -94,7 +94,7 @@ _Actualizadas: 05/12 15:27_
 | 31-45' | 5 | 6 | 9 | 1 | 5 | 6 |
 | 46-60' | 2 | 7 | 4 | 2 | 6 | 8 |
 | 61-75' | 5 | 2 | 8 | 3 | 2 | 6 |
-| 76-90' | 2 | 6 | 14 | 1 | 5 | 12 |
+| 76-90' | 2 | 6 | 14 | 1 | 5 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -146,33 +146,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Nottingham Forest
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Premier League | Nottingham Forest 0-0 Brighton | casa | 5-4 | 14 (2) - 16 (1) | 1-2 |
 | 2026-12-02 | Premier League | Hull City 1-1 Nottingham Forest | fuera | 2-8 | 12 (4) - 17 (6) | 1-3 |
 | 2026-11-27 | Premier League | Nottingham Forest 3-2 Chelsea | casa | 1-2 | 10 (7) - 9 (3) | 2-3 |
 | 2026-11-21 | Premier League | Bournemouth 2-0 Nottingham Forest | fuera | 4-6 | 18 (1) - 19 (7) | 3-1 |
 | 2026-11-07 | Premier League | Nottingham Forest 3-1 Manchester City | casa | 3-7 | 11 (5) - 12 (4) | 4-0 |
 | 2026-10-31 | Premier League | Brentford 2-0 Nottingham Forest | fuera | 4-3 | 15 (1) - 7 (1) | 3-1 |
-| 2026-10-23 | Premier League | Ipswich 1-1 Nottingham Forest | fuera | 5-0 | 17 (5) - 7 (3) | 1-1 |
 
 ## Jugadores de Nottingham Forest
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M. Sels | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
-| N. Williams | M | 14 | 1225 | 1 | 0 | 12 | 0,9 | 3 | 0,2 | 16 | 18 | 1,3 | 1 | 0 |
-| Murillo | D | 14 | 1198 | 0 | 1 | 17 | 1,2 | 6 | 0,4 | 18 | 5 | 0,4 | 5 | 0 |
-| M. Gibbs-White | M | 12 | 1080 | 3 | 4 | 23 | 1,9 | 8 | 0,7 | 9 | 11 | 0,9 | 0 | 0 |
-| Jair | D | 12 | 1075 | 1 | 0 | 6 | 0,5 | 3 | 0,2 | 10 | 10 | 0,8 | 3 | 0 |
-| X. Schlager | M | 14 | 1066 | 0 | 2 | 9 | 0,6 | 1 | 0,1 | 15 | 9 | 0,6 | 2 | 0 |
+| M. Sels | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
+| N. Williams | M | 15 | 1294 | 1 | 0 | 13 | 0,9 | 3 | 0,2 | 17 | 19 | 1,3 | 1 | 0 |
+| Murillo | D | 15 | 1288 | 0 | 1 | 17 | 1,1 | 6 | 0,4 | 19 | 5 | 0,3 | 5 | 0 |
+| M. Gibbs-White | M | 13 | 1170 | 3 | 4 | 26 | 2,0 | 9 | 0,7 | 10 | 11 | 0,8 | 0 | 0 |
+| Jair | D | 13 | 1165 | 1 | 0 | 6 | 0,5 | 3 | 0,2 | 10 | 11 | 0,8 | 3 | 0 |
+| X. Schlager | M | 15 | 1156 | 0 | 2 | 9 | 0,6 | 1 | 0,1 | 17 | 9 | 0,6 | 2 | 0 |
 | J. McAtee | M | 12 | 999 | 0 | 0 | 17 | 1,4 | 7 | 0,6 | 12 | 22 | 1,8 | 4 | 0 |
+| D. Muñoz | M | 12 | 936 | 0 | 2 | 7 | 0,6 | 1 | 0,1 | 16 | 4 | 0,3 | 2 | 0 |
 | L. Delap | F | 12 | 914 | 3 | 0 | 27 | 2,2 | 6 | 0,5 | 27 | 15 | 1,2 | 5 | 0 |
-| D. Muñoz | M | 11 | 846 | 0 | 2 | 7 | 0,6 | 1 | 0,1 | 15 | 3 | 0,3 | 2 | 0 |
 | N. Milenković | D | 9 | 810 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 13 | 6 | 0,7 | 2 | 0 |
-| D. Ndoye | F | 13 | 718 | 2 | 0 | 18 | 1,4 | 4 | 0,3 | 14 | 10 | 0,8 | 2 | 0 |
-| Igor Jesus | M | 10 | 509 | 2 | 0 | 12 | 1,2 | 7 | 0,7 | 12 | 12 | 1,2 | 2 | 0 |
+| D. Ndoye | M | 14 | 775 | 2 | 0 | 20 | 1,4 | 5 | 0,4 | 14 | 10 | 0,7 | 2 | 0 |
+| Igor Jesus | F | 11 | 588 | 2 | 0 | 14 | 1,3 | 7 | 0,6 | 13 | 13 | 1,2 | 2 | 0 |
+| O. Diomande | D | 8 | 584 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 8 | 1 | 0,1 | 1 | 0 |
 | O. Aina | D | 8 | 506 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 7 | 9 | 1,1 | 3 | 0 |
-| O. Diomande | D | 7 | 494 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 8 | 1 | 0,1 | 0 | 0 |
-| C. Wood | F | 12 | 255 | 0 | 0 | 7 | 0,6 | 2 | 0,2 | 2 | 4 | 0,3 | 0 | 0 |
-| R. Yates | M | 5 | 252 | 1 | 0 | 6 | 1,2 | 1 | 0,2 | 1 | 4 | 0,8 | 0 | 0 |
-| I. Sangaré | M | 8 | 177 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 6 | 2 | 0,2 | 1 | 0 |
+| R. Yates | M | 6 | 309 | 1 | 0 | 7 | 1,2 | 1 | 0,2 | 3 | 5 | 0,8 | 0 | 0 |
+| C. Wood | F | 13 | 288 | 0 | 0 | 9 | 0,7 | 2 | 0,2 | 2 | 5 | 0,4 | 0 | 0 |
+| I. Sangaré | M | 9 | 210 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 6 | 4 | 0,4 | 1 | 0 |
 | N. Domínguez | M | 3 | 165 | 0 | 0 | 1 | 0,3 | 1 | 0,3 | 3 | 1 | 0,3 | 1 | 0 |
+| L. Netz | D | 8 | 139 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 1 | 0,1 | 1 | 0 |
 | A. Kalimuendo | F | 6 | 132 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 4 | 2 | 0,3 | 0 | 0 |
-| L. Netz | D | 7 | 118 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 1 | 0,1 | 1 | 0 |

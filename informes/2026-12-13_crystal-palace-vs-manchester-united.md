@@ -1,0 +1,180 @@
+# Crystal Palace – Manchester United
+**Premier League** · Regular Season - 15 · 13/12/2026 20:00 (hora España) · Selhurst Park
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+
+## Cuotas Bet365
+_Actualizadas: 05/12 21:30_
+
+- **1X2:** 1 **3.30**  ·  X **3.90**  ·  2 **2.00**
+- **Doble oportunidad:** 1X **1.80**  ·  12 **1.25**  ·  X2 **1.33**
+- **Ambos marcan:** Sí **1.53**  ·  No **2.38**
+- **Goles más/menos:**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.57** · menos **2.38**
+    - 3,5: más **2.50** · menos **1.53**
+    - 4,5: más **4.33** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del local:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.38** · menos **1.53**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del visitante:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **1X2 descanso:** 1 **3.75**  ·  X **2.40**  ·  2 **2.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **2.00**  ·  2 **1.53**
+- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **2.62**
+- **Win Both Halves:** 1 **13.00**  ·  2 **6.00**
+- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.50**  ·  Home/No **7.00**  ·  Draw/No **17.00**  ·  Away/No **4.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.00**
+- **Away Player Shots On Target Total:** Zavier Gozo **21.00**  ·  Quinten Timber **51.00**  ·  Jaydan Kamason **41.00**  ·  Anan Khalaili **51.00**  ·  Dario Osorio **41.00**  ·  Evann Guessand **10.00**  ·  Oscar Mingueza **67.00**  ·  Bruno Fernandes **29.00**  ·  Ismaila Sarr **13.00**  ·  Diogo Dalot **81.00**  ·  Lisandro Martinez **34.00**  ·  Tynan Thompson **41.00**  ·  Shea Lacey **21.00**  ·  Andrey Santos **23.00**  ·  Jaydee Canvot **21.00**  ·  Cheick Doucoure **67.00**  ·  Matheus Cunha **19.00**  ·  Tyler Fletcher **34.00**  ·  Jack Fletcher **41.00**  ·  Daniel Armer **34.00**  ·  Adam Wharton **81.00**  ·  Chris Richards **13.00**  ·  Daichi Kamada **67.00**  ·  Eddie Nketiah **15.00**  ·  Jean-Philippe Mateta **8.00**  ·  Jefferson Lerma **29.00**  ·  Tyrick Mitchell **81.00**  ·  Will Hughes **81.00**  ·  Sebastian Williams **51.00**  ·  Axel Disasi **21.00**  ·  Nathanael James Kalembo **67.00**  ·  Youri Tielemans **51.00**  ·  Carlos Baleba **41.00**  ·  Amad Diallo **41.00**  ·  Bryan Mbeumo **13.00**  ·  Harry Maguire **13.00**  ·  Joshua Zirkzee **15.00**  ·  Kobbie Mainoo **67.00**  ·  Marcus Rashford **29.00**  ·  Mason Mount **29.00**  ·  Matthijs de Ligt **15.00**  ·  Noussair Mazraoui **67.00**  ·  Dwight McNeil **41.00**  ·  Leny Yoro **23.00**  ·  Ben Chilwell **51.00**  ·  Harry Amass **67.00**  ·  Yeremy Pino **29.00**  ·  Honest Ahanor **21.00**  ·  Jorgen Larsen **10.00**  ·  Ayden Heaven **19.00**
+- **Home Player Shots:** Dario Osorio - 2 **1.83**  ·  Dario Osorio - 3 **3.75**  ·  Dario Osorio - 4 **8.00**  ·  Dario Osorio - 5 **19.00**  ·  Dario Osorio - 1 **1.20**  ·  Ben Chilwell - 1 **1.57**  ·  Ben Chilwell - 2 **3.50**  ·  Ben Chilwell - 3 **10.00**  ·  Ben Chilwell - 4 **21.00**  ·  Quinten Timber - 1 **1.44**  ·  Quinten Timber - 2 **2.75**  ·  Quinten Timber - 3 **7.00**  ·  Quinten Timber - 4 **17.00**  ·  Jorgen Larsen - 1 **1.04**  ·  Jean-Philippe Mateta - 1 **1.01**  ·  Eddie Nketiah - 1 **1.05**  ·  Evann Guessand - 1 **1.08**  ·  Ismaila Sarr - 1 **1.07**  ·  Yeremy Pino - 1 **1.10**  ·  Zavier Gozo - 1 **1.14**  ·  Dwight McNeil - 1 **1.33**  ·  Adam Wharton - 1 **1.50**  ·  Daichi Kamada - 1 **1.33**  ·  Cheick Doucoure - 1 **1.57**  ·  Jefferson Lerma - 1 **1.57**  ·  Anan Khalaili - 1 **1.33**  ·  Oscar Mingueza - 1 **1.67**  ·  Will Hughes - 1 **1.80**  ·  Chris Richards - 1 **1.73**  ·  Tyrick Mitchell - 1 **1.73**  ·  Jaydee Canvot - 1 **1.83**  ·  Jorgen Larsen - 2 **1.20**  ·  Jean-Philippe Mateta - 2 **1.11**  ·  Eddie Nketiah - 2 **1.30**  ·  Evann Guessand - 2 **1.40**  ·  Ismaila Sarr - 2 **1.36**  ·  Yeremy Pino - 2 **1.44**  ·  Zavier Gozo - 2 **1.67**  ·  Dwight McNeil - 2 **2.38**  ·  Adam Wharton - 2 **3.25**  ·  Daichi Kamada - 2 **2.38**  ·  Cheick Doucoure - 2 **3.50**  ·  Jefferson Lerma - 2 **3.50**  ·  Anan Khalaili - 2 **2.38**  ·  Oscar Mingueza - 2 **4.00**  ·  Will Hughes - 2 **4.33**  ·  Chris Richards - 2 **4.33**  ·  Tyrick Mitchell - 2 **4.00**  ·  Jaydee Canvot - 2 **5.00**  ·  Jorgen Larsen - 3 **1.62**  ·  Jean-Philippe Mateta - 3 **1.36**  ·  Eddie Nketiah - 3 **1.83**  ·  Evann Guessand - 3 **2.20**  ·  Ismaila Sarr - 3 **2.00**  ·  Yeremy Pino - 3 **2.25**  ·  Zavier Gozo - 3 **3.00**  ·  Dwight McNeil - 3 **5.50**  ·  Adam Wharton - 3 **8.00**  ·  Daichi Kamada - 3 **5.50**  ·  Cheick Doucoure - 3 **10.00**  ·  Jefferson Lerma - 3 **10.00**  ·  Anan Khalaili - 3 **5.50**  ·  Oscar Mingueza - 3 **11.00**  ·  Will Hughes - 3 **13.00**  ·  Chris Richards - 3 **13.00**  ·  Tyrick Mitchell - 3 **11.00**  ·  Jaydee Canvot - 3 **15.00**  ·  Jorgen Larsen - 4 **2.50**  ·  Jean-Philippe Mateta - 4 **1.83**  ·  Eddie Nketiah - 4 **3.00**  ·  Evann Guessand - 4 **3.75**  ·  Ismaila Sarr - 4 **3.50**  ·  Yeremy Pino - 4 **4.33**  ·  Zavier Gozo - 4 **6.00**  ·  Dwight McNeil - 4 **13.00**  ·  Adam Wharton - 4 **21.00**  ·  Daichi Kamada - 4 **13.00**  ·  Jefferson Lerma - 4 **21.00**  ·  Jorgen Larsen - 5 **4.33**  ·  Jean-Philippe Mateta - 5 **2.75**  ·  Eddie Nketiah - 5 **5.50**  ·  Evann Guessand - 5 **8.00**  ·  Ismaila Sarr - 5 **7.00**  ·  Yeremy Pino - 5 **9.00**  ·  Zavier Gozo - 5 **13.00**  ·  Jorgen Larsen - 6 **8.00**  ·  Jean-Philippe Mateta - 6 **5.00**  ·  Eddie Nketiah - 6 **11.00**  ·  Evann Guessand - 6 **15.00**  ·  Ismaila Sarr - 6 **13.00**  ·  Yeremy Pino - 6 **19.00**  ·  Jorgen Larsen - 7 **15.00**  ·  Jean-Philippe Mateta - 7 **9.00**  ·  Cheick Doucoure - 4 **21.00**  ·  Anan Khalaili - 4 **13.00**  ·  Zavier Gozo - 6 **21.00**  ·  Honest Ahanor - 1 **1.83**  ·  Honest Ahanor - 2 **5.00**  ·  Honest Ahanor - 3 **15.00**  ·  Eddie Nketiah - 7 **21.00**  ·  Axel Disasi - 1 **2.25**  ·  Axel Disasi - 2 **8.00**  ·  Axel Disasi - 3 **21.00**  ·  Jean-Philippe Mateta - 8 **17.00**  ·  Ismaila Sarr - 7 **21.00**  ·  Jorgen Larsen - 8 **21.00**  ·  Jean-Philippe Mateta - 9 **21.00**  ·  Sebastian Williams - 1 **1.57**  ·  Nathanael James Kalembo - 1 **1.67**  ·  Sebastian Williams - 2 **3.50**  ·  Nathanael James Kalembo - 2 **4.00**  ·  Sebastian Williams - 3 **10.00**  ·  Nathanael James Kalembo - 3 **11.00**  ·  Sebastian Williams - 4 **21.00**
+- **Away Player Shots:** Matheus Cunha - 2 **1.20**  ·  Matheus Cunha - 3 **1.62**  ·  Matheus Cunha - 4 **2.50**  ·  Matheus Cunha - 5 **4.33**  ·  Matheus Cunha - 6 **8.00**  ·  Matheus Cunha - 1 **1.04**  ·  Joshua Zirkzee - 1 **1.05**  ·  Bryan Mbeumo - 1 **1.04**  ·  Marcus Rashford - 1 **1.07**  ·  Bruno Fernandes - 1 **1.05**  ·  Shea Lacey - 1 **1.12**  ·  Mason Mount - 1 **1.18**  ·  Andrey Santos - 1 **1.33**  ·  Youri Tielemans - 1 **1.25**  ·  Kobbie Mainoo - 1 **1.44**  ·  Diogo Dalot - 1 **1.67**  ·  Harry Maguire - 1 **1.80**  ·  Matthijs de Ligt - 1 **1.80**  ·  Ayden Heaven - 1 **1.83**  ·  Leny Yoro - 1 **2.20**  ·  Noussair Mazraoui - 1 **2.20**  ·  Lisandro Martinez - 1 **2.25**  ·  Joshua Zirkzee - 2 **1.30**  ·  Bryan Mbeumo - 2 **1.20**  ·  Marcus Rashford - 2 **1.36**  ·  Bruno Fernandes - 2 **1.28**  ·  Shea Lacey - 2 **1.57**  ·  Mason Mount - 2 **1.80**  ·  Andrey Santos - 2 **2.38**  ·  Youri Tielemans - 2 **2.10**  ·  Kobbie Mainoo - 2 **3.00**  ·  Diogo Dalot - 2 **4.00**  ·  Harry Maguire - 2 **4.33**  ·  Matthijs de Ligt - 2 **4.33**  ·  Ayden Heaven - 2 **5.00**  ·  Leny Yoro - 2 **6.50**  ·  Noussair Mazraoui - 2 **6.50**  ·  Lisandro Martinez - 2 **8.00**  ·  Joshua Zirkzee - 3 **1.83**  ·  Bryan Mbeumo - 3 **1.62**  ·  Marcus Rashford - 3 **2.00**  ·  Bruno Fernandes - 3 **1.80**  ·  Shea Lacey - 3 **2.62**  ·  Mason Mount - 3 **3.40**  ·  Andrey Santos - 3 **5.50**  ·  Youri Tielemans - 3 **4.33**  ·  Kobbie Mainoo - 3 **7.00**  ·  Diogo Dalot - 3 **11.00**  ·  Harry Maguire - 3 **13.00**  ·  Matthijs de Ligt - 3 **13.00**  ·  Ayden Heaven - 3 **15.00**  ·  Leny Yoro - 3 **21.00**  ·  Noussair Mazraoui - 3 **21.00**  ·  Lisandro Martinez - 3 **21.00**  ·  Joshua Zirkzee - 4 **3.00**  ·  Bryan Mbeumo - 4 **2.50**  ·  Marcus Rashford - 4 **3.50**  ·  Bruno Fernandes - 4 **3.00**  ·  Shea Lacey - 4 **5.00**  ·  Mason Mount - 4 **7.00**  ·  Andrey Santos - 4 **13.00**  ·  Youri Tielemans - 4 **11.00**  ·  Kobbie Mainoo - 4 **19.00**  ·  Joshua Zirkzee - 5 **5.50**  ·  Bryan Mbeumo - 5 **4.33**  ·  Marcus Rashford - 5 **7.00**  ·  Bruno Fernandes - 5 **5.50**  ·  Shea Lacey - 5 **11.00**  ·  Mason Mount - 5 **17.00**  ·  Youri Tielemans - 5 **21.00**  ·  Joshua Zirkzee - 6 **11.00**  ·  Bryan Mbeumo - 6 **8.00**  ·  Marcus Rashford - 6 **13.00**  ·  Bruno Fernandes - 6 **11.00**  ·  Shea Lacey - 6 **21.00**  ·  Matheus Cunha - 7 **15.00**  ·  Joshua Zirkzee - 7 **21.00**  ·  Bryan Mbeumo - 7 **15.00**  ·  Marcus Rashford - 7 **21.00**  ·  Bruno Fernandes - 7 **19.00**  ·  Matheus Cunha - 8 **21.00**  ·  Bryan Mbeumo - 8 **21.00**  ·  Harry Amass - 1 **1.50**  ·  Tyler Fletcher - 1 **1.44**  ·  Tyler Fletcher - 2 **3.00**  ·  Harry Amass - 2 **3.25**  ·  Tyler Fletcher - 3 **7.00**  ·  Harry Amass - 3 **8.00**  ·  Tyler Fletcher - 4 **19.00**  ·  Harry Amass - 4 **21.00**  ·  Carlos Baleba - 1 **1.44**  ·  Carlos Baleba - 2 **2.75**  ·  Carlos Baleba - 3 **7.00**  ·  Carlos Baleba - 4 **17.00**  ·  Amad Diallo - 1 **1.08**  ·  Amad Diallo - 2 **1.40**  ·  Amad Diallo - 3 **2.20**  ·  Amad Diallo - 4 **3.75**  ·  Amad Diallo - 5 **8.00**  ·  Amad Diallo - 6 **17.00**  ·  Daniel Armer - 1 **1.83**  ·  Daniel Armer - 3 **15.00**  ·  Daniel Armer - 2 **5.00**  ·  Jaydan Kamason - 1 **1.80**  ·  Jack Fletcher - 2 **2.62**  ·  Tynan Thompson - 3 **3.00**  ·  Jack Fletcher - 1 **1.40**  ·  Tynan Thompson - 1 **1.14**  ·  Tynan Thompson - 2 **1.67**  ·  Jaydan Kamason - 2 **4.33**  ·  Jack Fletcher - 3 **6.00**  ·  Jaydan Kamason - 3 **13.00**  ·  Tynan Thompson - 4 **6.00**  ·  Jack Fletcher - 4 **15.00**  ·  Tynan Thompson - 5 **13.00**  ·  Tynan Thompson - 6 **21.00**
+- **Anytime Goal Scorer:** Zavier Gozo **4.50**  ·  Quinten Timber **8.00**  ·  Jaydan Kamason **10.00**  ·  Anan Khalaili **6.00**  ·  Dario Osorio **5.00**  ·  Evann Guessand **3.60**  ·  Oscar Mingueza **9.00**  ·  Bruno Fernandes **3.00**  ·  Ismaila Sarr **3.40**  ·  Diogo Dalot **10.00**  ·  Lisandro Martinez **13.00**  ·  Tynan Thompson **4.50**  ·  Shea Lacey **4.50**  ·  Andrey Santos **6.50**  ·  Jaydee Canvot **11.00**  ·  Cheick Doucoure **8.00**  ·  Matheus Cunha **3.00**  ·  Tyler Fletcher **7.00**  ·  Jack Fletcher **6.50**  ·  Daniel Armer **11.00**  ·  Adam Wharton **9.00**  ·  Chris Richards **11.00**  ·  Daichi Kamada **6.00**  ·  Eddie Nketiah **3.10**  ·  Jean-Philippe Mateta **2.38**  ·  Jefferson Lerma **8.00**  ·  Tyrick Mitchell **11.00**  ·  Will Hughes **10.00**  ·  Sebastian Williams **8.00**  ·  Axel Disasi **13.00**  ·  Nathanael James Kalembo **9.00**  ·  Youri Tielemans **6.00**  ·  Carlos Baleba **8.00**  ·  Amad Diallo **4.00**  ·  Bryan Mbeumo **2.62**  ·  Harry Maguire **10.00**  ·  Joshua Zirkzee **3.10**  ·  Kobbie Mainoo **7.00**  ·  Marcus Rashford **3.40**  ·  Mason Mount **5.00**  ·  Matthijs de Ligt **10.00**  ·  Noussair Mazraoui **13.00**  ·  Dwight McNeil **6.00**  ·  Leny Yoro **13.00**  ·  Ben Chilwell **8.00**  ·  Harry Amass **8.00**  ·  Yeremy Pino **5.00**  ·  Honest Ahanor **11.00**  ·  Jorgen Larsen **2.62**  ·  Ayden Heaven **11.00**
+- **Player to Score or Assist:** Zavier Gozo **2.88**  ·  Quinten Timber **3.50**  ·  Jaydan Kamason **7.00**  ·  Anan Khalaili **3.50**  ·  Dario Osorio **3.10**  ·  Evann Guessand **2.50**  ·  Oscar Mingueza **4.00**  ·  Bruno Fernandes **1.73**  ·  Ismaila Sarr **2.40**  ·  Diogo Dalot **4.50**  ·  Lisandro Martinez **10.00**  ·  Tynan Thompson **2.75**  ·  Shea Lacey **3.20**  ·  Andrey Santos **4.00**  ·  Jaydee Canvot **7.50**  ·  Cheick Doucoure **4.75**  ·  Matheus Cunha **2.05**  ·  Tyler Fletcher **4.00**  ·  Jack Fletcher **4.33**  ·  Daniel Armer **7.00**  ·  Adam Wharton **4.33**  ·  Chris Richards **7.50**  ·  Daichi Kamada **3.50**  ·  Eddie Nketiah **2.38**  ·  Jean-Philippe Mateta **2.05**  ·  Jefferson Lerma **4.33**  ·  Tyrick Mitchell **6.00**  ·  Will Hughes **4.75**  ·  Sebastian Williams **3.50**  ·  Axel Disasi **10.00**  ·  Nathanael James Kalembo **4.33**  ·  Youri Tielemans **3.25**  ·  Carlos Baleba **4.33**  ·  Amad Diallo **2.50**  ·  Bryan Mbeumo **2.00**  ·  Harry Maguire **7.00**  ·  Joshua Zirkzee **2.40**  ·  Kobbie Mainoo **4.33**  ·  Marcus Rashford **2.25**  ·  Mason Mount **3.40**  ·  Matthijs de Ligt **6.00**  ·  Noussair Mazraoui **7.50**  ·  Dwight McNeil **3.00**  ·  Leny Yoro **9.00**  ·  Ben Chilwell **3.75**  ·  Harry Amass **4.50**  ·  Yeremy Pino **2.88**  ·  Honest Ahanor **7.00**  ·  Jorgen Larsen **2.10**  ·  Ayden Heaven **7.50**
+
+## Estadísticas de equipo
+| | Crystal Palace (total) | Crystal Palace en casa | Manchester United (total) | Manchester United fuera |
+|---|---|---|---|---|
+| Partidos analizados | 21 | 10 | 20 | 10 |
+| Forma (últimos 5) | EDDVD | DVDED | VDDED | DEDDD |
+| Balance | 6V 4E 11D | 4V 1E 5D | 4V 6E 10D | 0V 4E 6D |
+| Goles a favor / partido | 1,57 | 1,90 | 1,50 | 0,80 |
+| Goles en contra / partido | 2,00 | 1,80 | 2,15 | 2,20 |
+| Goles a favor 1ª parte | 0,67 | 0,70 | 0,60 | 0,10 |
+| Goles a favor 2ª parte | 0,90 | 1,20 | 0,90 | 0,70 |
+| Goles en contra 1ª parte | 0,90 | 0,70 | 0,90 | 0,80 |
+| Goles en contra 2ª parte | 1,10 | 1,10 | 1,25 | 1,40 |
+| Más de 1,5 goles | 90% | 100% | 95% | 100% |
+| Más de 2,5 goles | 71% | 80% | 65% | 50% |
+| Más de 3,5 goles | 57% | 60% | 55% | 40% |
+| Ambos marcan | 62% | 70% | 60% | 60% |
+| Portería a cero | 19% | 20% | 5% | 0% |
+| Se queda sin marcar | 24% | 10% | 35% | 40% |
+| xG a favor | 1,40 | 1,81 | 1,77 | 1,15 |
+| xG en contra | 1,96 | 2,03 | 1,92 | 2,05 |
+| Tiros / partido | 10,6 | 13,1 | 17,1 | 14,1 |
+| Tiros a puerta / partido | 4,0 | 4,7 | 5,4 | 3,8 |
+| Tiros recibidos | 16,9 | 16,2 | 12,4 | 14,2 |
+| Tiros a puerta recibidos | 5,9 | 5,8 | 5,2 | 6,4 |
+| Posesión media % | 45 | 50 | 52 | 50 |
+| Córners a favor | 3,1 | 4,3 | 5,2 | 5,1 |
+| Córners en contra | 6,7 | 5,6 | 4,0 | 4,3 |
+| Córners a favor 1ª parte | 1,4 | 2,2 | 2,0 | 1,9 |
+| Córners a favor 2ª parte | 1,7 | 2,1 | 3,2 | 3,2 |
+| Córners totales del partido | 9,8 | 9,9 | 9,2 | 9,4 |
+| Córners totales 1ª parte | 3,8 | 4,2 | 3,8 | 3,5 |
+| Córners totales 2ª parte | 6,0 | 5,7 | 5,4 | 5,9 |
+| Más de 8,5 córners | 67% | 80% | 50% | 30% |
+| Más de 9,5 córners | 52% | 60% | 30% | 30% |
+| Más de 10,5 córners | 38% | 40% | 25% | 30% |
+| Faltas cometidas | 10,9 | 10,0 | 11,2 | 10,5 |
+| Faltas recibidas | 10,1 | 11,9 | 12,6 | 11,9 |
+| Amarillas propias | 1,9 | 1,7 | 1,9 | 2,0 |
+| Amarillas del rival | 1,9 | 2,7 | 2,0 | 1,9 |
+| Rojas / partido | 0,14 | 0,20 | 0,25 | 0,40 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Crystal Palace | Recibe Crystal Palace | Tarjetas Crystal Palace | Goles Manchester United | Recibe Manchester United | Tarjetas Manchester United |
+|---|---|---|---|---|---|---|
+| 1-15' | 4 | 8 | 1 | 4 | 7 | 1 |
+| 16-30' | 1 | 4 | 3 | 3 | 5 | 4 |
+| 31-45' | 9 | 7 | 8 | 5 | 6 | 7 |
+| 46-60' | 8 | 8 | 8 | 5 | 8 | 6 |
+| 61-75' | 3 | 3 | 11 | 4 | 6 | 8 |
+| 76-90' | 8 | 12 | 12 | 9 | 11 | 20 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+**Crystal Palace:** T. Tomiyasu (baja, Calf Injury); C. Riad (baja, Jumpers Knee)
+
+## Enfrentamientos directos recientes
+- 2026-03-01 · Premier League: Manchester United 2-1 Crystal Palace
+- 2025-11-30 · Premier League: Crystal Palace 1-2 Manchester United
+- 2025-02-02 · Premier League: Manchester United 0-2 Crystal Palace
+- 2024-09-21 · Premier League: Crystal Palace 0-0 Manchester United
+- 2024-05-06 · Premier League: Crystal Palace 4-0 Manchester United
+- 2023-09-30 · Premier League: Manchester United 0-1 Crystal Palace
+
+## Últimos partidos de Crystal Palace
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-05 | Premier League | Aston Villa 3-3 Crystal Palace | fuera | 0-12 | 5 (4) - 22 (7) | 5-1 |
+| 2026-12-02 | Premier League | Chelsea 2-1 Crystal Palace | fuera | 1-12 | 9 (2) - 24 (10) | 4-1 |
+| 2026-11-29 | Premier League | Crystal Palace 2-3 Hull City | casa | 5-5 | 9 (4) - 11 (5) | 1-4 |
+| 2026-11-26 | Europa League | Crystal Palace 2-1 Real Sociedad | casa | 2-7 | 16 (4) - 19 (7) | 2-3 |
+| 2026-11-21 | Premier League | Coventry 3-2 Crystal Palace | fuera | 6-4 | 14 (5) - 11 (7) | 2-1 |
+| 2026-11-08 | Premier League | Crystal Palace 1-3 Liverpool | casa | 4-7 | 19 (7) - 20 (8) | 2-4 |
+
+## Jugadores de Crystal Palace
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| C. Richards | D | 20 | 1784 | 1 | 0 | 10 | 0,5 | 4 | 0,2 | 13 | 2 | 0,1 | 3 | 0 |
+| A. Wharton | M | 20 | 1650 | 1 | 3 | 10 | 0,5 | 4 | 0,2 | 17 | 23 | 1,1 | 3 | 1 |
+| D. Kamada | M | 21 | 1639 | 4 | 3 | 17 | 0,8 | 9 | 0,4 | 7 | 24 | 1,1 | 2 | 0 |
+| T. Mitchell | M | 19 | 1500 | 2 | 0 | 8 | 0,4 | 3 | 0,2 | 13 | 10 | 0,5 | 0 | 0 |
+| Yeremy Pino | M | 20 | 1420 | 6 | 2 | 33 | 1,6 | 15 | 0,8 | 23 | 26 | 1,3 | 10 | 0 |
+| J. Canvot | D | 16 | 1282 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 14 | 7 | 0,4 | 3 | 0 |
+| A. Disasi | D | 14 | 1113 | 0 | 1 | 5 | 0,4 | 0 | 0,0 | 13 | 3 | 0,2 | 1 | 1 |
+| A. Khalaili | D | 19 | 1111 | 1 | 1 | 11 | 0,6 | 2 | 0,1 | 15 | 3 | 0,2 | 4 | 0 |
+| D. Henderson | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
+| J. Strand Larsen | F | 17 | 962 | 6 | 3 | 30 | 1,8 | 13 | 0,8 | 15 | 16 | 0,9 | 1 | 0 |
+| Q. Timber | M | 15 | 953 | 0 | 2 | 11 | 0,7 | 3 | 0,2 | 12 | 22 | 1,5 | 0 | 0 |
+| W. Benítez | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| D. McNeil | F | 18 | 724 | 1 | 1 | 14 | 0,8 | 4 | 0,2 | 9 | 7 | 0,4 | 0 | 0 |
+| Óscar Mingueza | M | 11 | 642 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 12 | 8 | 0,7 | 1 | 0 |
+| J. Mateta | F | 9 | 538 | 5 | 0 | 18 | 2,0 | 11 | 1,2 | 6 | 7 | 0,8 | 0 | 1 |
+| E. Nketiah | F | 17 | 534 | 3 | 1 | 11 | 0,6 | 5 | 0,3 | 12 | 4 | 0,2 | 1 | 0 |
+| J. Lerma | M | 12 | 519 | 1 | 0 | 7 | 0,6 | 3 | 0,2 | 10 | 5 | 0,4 | 4 | 0 |
+| H. Ahanor | D | 7 | 506 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 10 | 1,4 | 1 | 0 |
+| B. Chilwell | M | 7 | 377 | 1 | 1 | 3 | 0,4 | 1 | 0,1 | 3 | 6 | 0,9 | 2 | 0 |
+| D. Osorio | M | 13 | 345 | 0 | 1 | 8 | 0,6 | 3 | 0,2 | 8 | 9 | 0,7 | 1 | 0 |
+
+## Últimos partidos de Manchester United
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-05 | Premier League | Manchester United 3-1 Coventry | casa | 4-5 | 24 (10) - 10 (6) | 1-2 |
+| 2026-12-02 | Premier League | Newcastle 2-1 Manchester United | fuera | 3-4 | 13 (3) - 12 (5) | 3-3 |
+| 2026-11-28 | Premier League | Manchester United 0-4 Brentford | casa | 5-5 | 25 (8) - 12 (4) | 3-1 |
+| 2026-11-25 | Champions League | Sporting CP 2-2 Manchester United | fuera | 2-3 | 7 (2) - 11 (4) | 3-2 |
+| 2026-11-22 | Premier League | Liverpool 4-0 Manchester United | fuera | 5-15 | 10 (3) - 28 (11) | 0-1 |
+| 2026-11-08 | Premier League | Manchester United 4-4 Aston Villa | casa | 8-1 | 26 (9) - 12 (6) | 1-1 |
+
+## Jugadores de Manchester United
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| S. Lammens | G | 19 | 1710 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,1 | 1 | 0 |
+| Bruno Fernandes | M | 19 | 1601 | 9 | 4 | 53 | 2,8 | 19 | 1,0 | 15 | 17 | 0,9 | 4 | 0 |
+| B. Mbeumo | M | 20 | 1532 | 4 | 2 | 34 | 1,7 | 18 | 0,9 | 13 | 18 | 0,9 | 2 | 0 |
+| Y. Tielemans | M | 19 | 1391 | 1 | 3 | 16 | 0,8 | 5 | 0,3 | 15 | 34 | 1,8 | 1 | 1 |
+| Diogo Dalot | D | 19 | 1386 | 0 | 1 | 15 | 0,8 | 2 | 0,1 | 16 | 4 | 0,2 | 2 | 0 |
+| H. Maguire | D | 17 | 1367 | 0 | 0 | 16 | 0,9 | 5 | 0,3 | 13 | 15 | 0,9 | 6 | 0 |
+| Matheus Cunha | F | 19 | 1121 | 6 | 2 | 30 | 1,6 | 18 | 0,9 | 20 | 28 | 1,5 | 0 | 1 |
+| K. Mainoo | M | 15 | 1104 | 0 | 1 | 7 | 0,5 | 2 | 0,1 | 10 | 12 | 0,8 | 1 | 0 |
+| Lisandro Martínez | D | 15 | 1078 | 1 | 0 | 8 | 0,5 | 4 | 0,3 | 15 | 4 | 0,3 | 2 | 1 |
+| L. Yoro | D | 16 | 1074 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 13 | 5 | 0,3 | 1 | 2 |
+| A. Diallo | M | 11 | 697 | 0 | 2 | 19 | 1,7 | 7 | 0,6 | 4 | 11 | 1,0 | 0 | 0 |
+| Andrey Santos | M | 14 | 672 | 0 | 0 | 4 | 0,3 | 2 | 0,1 | 11 | 18 | 1,3 | 4 | 0 |
+| N. Mazraoui | D | 11 | 606 | 0 | 1 | 4 | 0,4 | 0 | 0,0 | 8 | 6 | 0,5 | 0 | 0 |
+| L. Shaw | D | 8 | 605 | 1 | 1 | 3 | 0,4 | 1 | 0,1 | 5 | 1 | 0,1 | 2 | 0 |
+| A. Heaven | D | 10 | 524 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 9 | 10 | 1,0 | 3 | 0 |
+| M. Mount | M | 14 | 521 | 1 | 0 | 14 | 1,0 | 2 | 0,1 | 8 | 13 | 0,9 | 0 | 0 |
+| Marcus Rashford | M | 8 | 502 | 0 | 0 | 13 | 1,6 | 6 | 0,8 | 5 | 8 | 1,0 | 1 | 0 |
+| P. Dorgu | D | 12 | 498 | 1 | 3 | 10 | 0,8 | 3 | 0,2 | 14 | 11 | 0,9 | 3 | 0 |
+| J. Zirkzee | F | 15 | 468 | 2 | 0 | 19 | 1,3 | 7 | 0,5 | 12 | 8 | 0,5 | 1 | 0 |
+| C. Baleba | M | 7 | 397 | 0 | 0 | 7 | 1,0 | 1 | 0,1 | 7 | 10 | 1,4 | 1 | 0 |

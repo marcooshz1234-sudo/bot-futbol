@@ -1,7 +1,7 @@
 # Derby – Bristol City
 **Championship** · Regular Season - 20 · 09/12/2026 20:45 (hora España) · Pride Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Derby (total) | Derby en casa | Bristol City (total) | Bristol City fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 10 | 20 | 9 |
-| Forma (últimos 5) | EDDVD | EVDDE | DDEDD | DDVEE |
-| Balance | 2V 5E 12D | 1V 3E 6D | 5V 4E 11D | 3V 3E 3D |
-| Goles a favor / partido | 0,79 | 0,80 | 0,95 | 1,33 |
-| Goles en contra / partido | 1,95 | 1,70 | 1,65 | 1,56 |
-| Goles a favor 1ª parte | 0,37 | 0,40 | 0,40 | 0,44 |
-| Goles a favor 2ª parte | 0,42 | 0,40 | 0,55 | 0,89 |
-| Goles en contra 1ª parte | 1,11 | 1,20 | 0,60 | 0,56 |
-| Goles en contra 2ª parte | 0,84 | 0,50 | 1,05 | 1,00 |
-| Más de 1,5 goles | 84% | 70% | 65% | 78% |
-| Más de 2,5 goles | 58% | 60% | 45% | 56% |
-| Más de 3,5 goles | 26% | 30% | 30% | 44% |
-| Ambos marcan | 53% | 50% | 50% | 67% |
-| Portería a cero | 11% | 10% | 10% | 11% |
-| Se queda sin marcar | 42% | 50% | 45% | 33% |
-| xG a favor | 0,99 | 1,10 | 1,25 | 1,43 |
-| xG en contra | 2,03 | 1,69 | 1,53 | 1,49 |
-| Tiros / partido | 11,4 | 12,0 | 13,2 | 13,0 |
+| Partidos analizados | 20 | 10 | 20 | 9 |
+| Forma (últimos 5) | EEDDV | EVDDE | DDEDD | DDVEE |
+| Balance | 2V 6E 12D | 1V 3E 6D | 5V 4E 11D | 3V 3E 3D |
+| Goles a favor / partido | 0,80 | 0,80 | 0,95 | 1,33 |
+| Goles en contra / partido | 1,90 | 1,70 | 1,65 | 1,56 |
+| Goles a favor 1ª parte | 0,40 | 0,40 | 0,40 | 0,44 |
+| Goles a favor 2ª parte | 0,40 | 0,40 | 0,55 | 0,89 |
+| Goles en contra 1ª parte | 1,05 | 1,20 | 0,60 | 0,56 |
+| Goles en contra 2ª parte | 0,85 | 0,50 | 1,05 | 1,00 |
+| Más de 1,5 goles | 85% | 70% | 65% | 78% |
+| Más de 2,5 goles | 55% | 60% | 45% | 56% |
+| Más de 3,5 goles | 25% | 30% | 30% | 44% |
+| Ambos marcan | 55% | 50% | 50% | 67% |
+| Portería a cero | 10% | 10% | 10% | 11% |
+| Se queda sin marcar | 40% | 50% | 45% | 33% |
+| xG a favor | 0,97 | 1,10 | 1,25 | 1,43 |
+| xG en contra | 2,00 | 1,69 | 1,53 | 1,49 |
+| Tiros / partido | 11,2 | 12,0 | 13,2 | 13,0 |
 | Tiros a puerta / partido | 3,5 | 3,4 | 4,2 | 4,3 |
-| Tiros recibidos | 17,4 | 15,5 | 12,9 | 12,7 |
-| Tiros a puerta recibidos | 5,9 | 5,7 | 3,6 | 3,6 |
-| Posesión media % | 48 | 51 | 45 | 39 |
-| Córners a favor | 4,9 | 5,6 | 5,5 | 4,7 |
-| Córners en contra | 6,1 | 5,7 | 6,0 | 6,4 |
-| Córners a favor 1ª parte | 1,8 | 2,1 | 2,6 | 2,2 |
-| Córners a favor 2ª parte | 3,2 | 3,5 | 2,9 | 2,4 |
-| Córners totales del partido | 11,0 | 11,3 | 11,6 | 11,1 |
-| Córners totales 1ª parte | 4,4 | 4,9 | 5,7 | 5,6 |
-| Córners totales 2ª parte | 6,6 | 6,4 | 5,9 | 5,6 |
-| Más de 8,5 córners | 95% | 100% | 75% | 78% |
-| Más de 9,5 córners | 68% | 70% | 75% | 78% |
-| Más de 10,5 córners | 53% | 50% | 65% | 56% |
-| Faltas cometidas | 11,5 | 11,1 | 10,7 | 11,2 |
-| Faltas recibidas | 9,4 | 9,6 | 10,4 | 10,3 |
-| Amarillas propias | 1,8 | 1,8 | 1,4 | 1,1 |
-| Amarillas del rival | 1,7 | 1,8 | 1,7 | 1,6 |
+| Tiros recibidos | 17,3 | 15,5 | 12,9 | 12,7 |
+| Tiros a puerta recibidos | 5,8 | 5,7 | 3,6 | 3,6 |
+| Posesión media % | 47 | 51 | 45 | 39 |
+| Córners a favor | 4,7 | 5,6 | 5,5 | 4,7 |
+| Córners en contra | 6,0 | 5,7 | 6,0 | 6,4 |
+| Córners a favor 1ª parte | 1,7 | 2,1 | 2,6 | 2,2 |
+| Córners a favor 2ª parte | 3,0 | 3,5 | 2,9 | 2,4 |
+| Córners totales del partido | 10,7 | 11,3 | 11,6 | 11,1 |
+| Córners totales 1ª parte | 4,2 | 4,9 | 5,7 | 5,6 |
+| Córners totales 2ª parte | 6,4 | 6,4 | 5,9 | 5,6 |
+| Más de 8,5 córners | 90% | 100% | 75% | 78% |
+| Más de 9,5 córners | 65% | 70% | 75% | 78% |
+| Más de 10,5 córners | 50% | 50% | 65% | 56% |
+| Faltas cometidas | 11,9 | 11,1 | 10,7 | 11,2 |
+| Faltas recibidas | 9,6 | 9,6 | 10,4 | 10,3 |
+| Amarillas propias | 1,9 | 1,8 | 1,4 | 1,1 |
+| Amarillas del rival | 1,8 | 1,8 | 1,7 | 1,6 |
 | Rojas / partido | 0,05 | 0,00 | 0,10 | 0,11 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Derby | Recibe Derby | Tarjetas Derby | Goles Bristol City | Recibe Bristol City | Tarjetas Bristol City |
 |---|---|---|---|---|---|---|
-| 1-15' | 1 | 6 | 2 | 2 | 4 | 2 |
-| 16-30' | 3 | 8 | 4 | 2 | 2 | 5 |
+| 1-15' | 2 | 6 | 2 | 2 | 4 | 2 |
+| 16-30' | 3 | 8 | 5 | 2 | 2 | 5 |
 | 31-45' | 3 | 7 | 4 | 4 | 6 | 7 |
-| 46-60' | 3 | 2 | 9 | 2 | 10 | 4 |
+| 46-60' | 3 | 2 | 10 | 2 | 10 | 4 |
 | 61-75' | 1 | 5 | 5 | 2 | 3 | 4 |
-| 76-90' | 4 | 9 | 13 | 7 | 8 | 8 |
+| 76-90' | 4 | 10 | 14 | 7 | 8 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -73,34 +73,34 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Derby
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Championship | Middlesbrough 1-1 Derby | fuera | 0-4 | 6 (4) - 16 (3) | 2-2 |
 | 2026-11-28 | Championship | Derby 0-0 Watford | casa | 5-8 | 16 (2) - 18 (3) | 2-4 |
 | 2026-11-24 | Championship | Wolves 3-0 Derby | fuera | 1-11 | 6 (1) - 39 (9) | 0-2 |
 | 2026-11-21 | Championship | Southampton 2-0 Derby | fuera | 4-10 | 8 (2) - 20 (5) | 1-1 |
 | 2026-11-06 | Championship | Derby 3-1 Bolton | casa | 4-6 | 9 (5) - 17 (6) | 1-2 |
 | 2026-11-03 | Championship | Derby 0-4 Norwich | casa | 4-5 | 6 (2) - 19 (8) | 1-0 |
-| 2026-10-31 | Championship | Millwall 4-1 Derby | fuera | 5-4 | 13 (4) - 22 (9) | 2-3 |
 
 ## Jugadores de Derby
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| B. Clark | M | 19 | 1550 | 3 | 2 | 24 | 1,3 | 9 | 0,5 | 17 | 22 | 1,2 | 1 | 0 |
-| D. Sanderson | D | 17 | 1421 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 16 | 6 | 0,4 | 3 | 1 |
-| J. Widell Zetterström | G | 15 | 1355 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| C. Morris | F | 15 | 1262 | 1 | 2 | 26 | 1,7 | 10 | 0,7 | 20 | 14 | 0,9 | 2 | 0 |
-| S. Szmodics | F | 15 | 1083 | 4 | 1 | 23 | 1,5 | 12 | 0,8 | 3 | 8 | 0,5 | 1 | 0 |
-| A. Mowatt | M | 15 | 1030 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 14 | 13 | 0,9 | 3 | 0 |
-| D. Ozoh | M | 13 | 998 | 0 | 0 | 5 | 0,4 | 3 | 0,2 | 25 | 5 | 0,4 | 4 | 0 |
+| B. Clark | M | 20 | 1634 | 3 | 3 | 24 | 1,2 | 9 | 0,5 | 20 | 22 | 1,1 | 2 | 0 |
+| D. Sanderson | D | 18 | 1511 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 17 | 6 | 0,3 | 3 | 1 |
+| J. Widell Zetterström | G | 16 | 1445 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| C. Morris | F | 16 | 1352 | 1 | 2 | 28 | 1,8 | 12 | 0,8 | 26 | 17 | 1,1 | 2 | 0 |
+| A. Mowatt | M | 16 | 1103 | 0 | 0 | 4 | 0,2 | 2 | 0,1 | 14 | 15 | 0,9 | 3 | 0 |
+| S. Szmodics | F | 16 | 1089 | 4 | 1 | 23 | 1,4 | 12 | 0,8 | 3 | 9 | 0,6 | 1 | 0 |
+| D. Ozoh | M | 14 | 1015 | 0 | 0 | 5 | 0,4 | 3 | 0,2 | 26 | 5 | 0,4 | 5 | 0 |
 | Sondre Langås | D | 11 | 917 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 5 | 0,5 | 4 | 0 |
 | J. Ward | M | 12 | 899 | 0 | 0 | 5 | 0,4 | 3 | 0,2 | 5 | 5 | 0,4 | 0 | 0 |
 | R. Hedges | M | 13 | 889 | 0 | 0 | 6 | 0,5 | 3 | 0,2 | 6 | 14 | 1,1 | 1 | 0 |
-| R. Nyambe | M | 11 | 797 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 5 | 3 | 0,3 | 2 | 0 |
+| R. Nyambe | D | 12 | 881 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 8 | 3 | 0,2 | 2 | 0 |
 | Charlie Taylor | D | 9 | 774 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 10 | 7 | 0,8 | 1 | 0 |
+| R. Brewster | F | 15 | 735 | 2 | 1 | 7 | 0,5 | 3 | 0,2 | 3 | 6 | 0,4 | 3 | 0 |
 | M. Fuseini | F | 13 | 730 | 1 | 2 | 13 | 1,0 | 6 | 0,5 | 11 | 18 | 1,4 | 2 | 0 |
-| R. Brewster | M | 14 | 673 | 1 | 1 | 6 | 0,4 | 2 | 0,1 | 3 | 6 | 0,4 | 3 | 0 |
-| O. Fraulo | M | 15 | 592 | 0 | 1 | 6 | 0,4 | 3 | 0,2 | 9 | 8 | 0,5 | 1 | 0 |
+| O. Fraulo | M | 16 | 682 | 0 | 1 | 6 | 0,4 | 3 | 0,2 | 10 | 11 | 0,7 | 1 | 0 |
 | L. Travis | M | 8 | 570 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 13 | 12 | 1,5 | 3 | 0 |
+| J. Robinson | D | 7 | 512 | 1 | 0 | 4 | 0,6 | 1 | 0,1 | 5 | 3 | 0,4 | 0 | 0 |
 | H. Meister | F | 10 | 448 | 0 | 0 | 11 | 1,1 | 3 | 0,3 | 19 | 2 | 0,2 | 1 | 0 |
-| J. Robinson | D | 6 | 422 | 1 | 0 | 3 | 0,5 | 1 | 0,2 | 3 | 2 | 0,3 | 0 | 0 |
 | M. Johnston | D | 10 | 417 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 4 | 0 | 0,0 | 1 | 0 |
 | L. Salvesen | F | 17 | 397 | 2 | 0 | 12 | 0,7 | 6 | 0,4 | 13 | 2 | 0,1 | 0 | 0 |
 

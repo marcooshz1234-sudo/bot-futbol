@@ -1,10 +1,10 @@
 # Borussia Dortmund – FC Augsburg
 **Bundesliga** · Regular Season - 13 · 12/12/2026 15:30 (hora España) · Signal Iduna Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:23_
+_Actualizadas: 05/12 21:27_
 
 - **1X2:** 1 **1.44**  ·  X **4.75**  ·  2 **5.75**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.18**  ·  X2 **2.62**
@@ -32,6 +32,7 @@ _Actualizadas: 04/12 21:23_
     - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **7.00** · menos **1.10**
 - **Córners más/menos:**
+    - 10: más **1.88** · menos **1.92**
     - 10,5: más **2.10** · menos **1.67**
 - **1X2 descanso:** 1 **1.83**  ·  X **2.88**  ·  2 **5.50**
 - **Goals Over/Under - Second Half:**
@@ -47,8 +48,7 @@ _Actualizadas: 04/12 21:23_
 - **Win Both Halves:** 1 **3.40**  ·  2 **21.00**
 - **Results/Both Teams Score:** Home/Yes **2.40**  ·  Draw/Yes **5.50**  ·  Away/Yes **8.00**  ·  Home/No **3.40**  ·  Draw/No **26.00**  ·  Away/No **15.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.67**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **10.00**  ·  u/no 2.5 **4.00**
-- **Total Corners (1st Half):**
-    - 4,5: más **1.80** · menos **2.00**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.50**  ·  Menos de 5 **1.95**  ·  Más de 4.5 **1.80**  ·  Menos de 4.5 **2.00**
 - **Away Player Shots On Target Total:** Young-Woo Seol **126.00**  ·  Kaua Prates **51.00**  ·  Daniel Svensson **21.00**  ·  Mathis Albert **23.00**  ·  Samuele Inacio **19.00**  ·  Sima Suso **101.00**  ·  Uchenna Ogundu **11.00**  ·  Anton Kade **15.00**  ·  Han-Noah Massengo **101.00**  ·  Jobe Bellingham **19.00**  ·  Kouakou Gadou **9.00**  ·  Konstantinos Karetsas **23.00**  ·  Filippo Mane **17.00**  ·  Chrislain Matsima **19.00**  ·  Jeffrey Gouweleeuw **51.00**  ·  Marius Wolf **81.00**  ·  Robin Fellhauer **34.00**  ·  Alexis Claude Maurice **51.00**  ·  Mert Komur **41.00**  ·  Joey Veerman **34.00**  ·  Calvin Brackelmann **26.00**  ·  Noahkai Banks **15.00**  ·  Tim Schnitzer **21.00**  ·  Luca Reggiani **11.00**  ·  Loris Husic **19.00**  ·  Rodrigo Ribeiro **19.00**  ·  Fabian Rieder **51.00**  ·  Yannik Keitel **51.00**  ·  Arijon Ibrahimovic **29.00**  ·  Carney Chukwuemeka **34.00**  ·  Juma Bah **19.00**  ·  Fabio Silva **8.50**  ·  Ethan Nwaneri **23.00**  ·  Michael Gregoritsch **10.00**  ·  Felix Nmecha **34.00**  ·  Julian Ryerson **21.00**  ·  Marcel Sabitzer **41.00**  ·  Maximilian Beier **11.00**  ·  Nico Schlotterbeck **9.50**  ·  Ramy Bensebaini **19.00**  ·  Serhou Guirassy **4.50**  ·  Waldemar Anton **13.00**  ·  Hennes Behrens **101.00**
 - **Home Player Shots:** Mathis Albert - 1 **1.03**  ·  Fabio Silva - 1 **1.02**  ·  Samuele Inacio - 1 **1.05**  ·  Konstantinos Karetsas - 1 **1.02**  ·  Ramy Bensebaini - 1 **1.20**  ·  Carney Chukwuemeka - 1 **1.10**  ·  Enzo Duarte - 1 **1.05**  ·  Joey Veerman - 1 **1.07**  ·  Felix Nmecha - 1 **1.07**  ·  Jobe Bellingham - 1 **1.07**  ·  Marcel Sabitzer - 1 **1.08**  ·  Julian Ryerson - 1 **1.25**  ·  Daniel Svensson - 1 **1.28**  ·  Luca Reggiani - 1 **1.33**  ·  Kaua Prates - 1 **1.40**  ·  Kouakou Gadou - 1 **1.40**  ·  Filippo Mane - 1 **1.62**  ·  Waldemar Anton - 1 **1.62**  ·  Maximilian Beier - 2 **1.04**  ·  Serhou Guirassy - 2 **1.06**  ·  Mathis Albert - 2 **1.20**  ·  Fabio Silva - 2 **1.12**  ·  Samuele Inacio - 2 **1.28**  ·  Konstantinos Karetsas - 2 **1.17**  ·  Ramy Bensebaini - 2 **1.83**  ·  Carney Chukwuemeka - 2 **1.44**  ·  Enzo Duarte - 2 **1.28**  ·  Joey Veerman - 2 **1.36**  ·  Felix Nmecha - 2 **1.36**  ·  Jobe Bellingham - 2 **1.36**  ·  Marcel Sabitzer - 2 **1.40**  ·  Julian Ryerson - 2 **2.10**  ·  Daniel Svensson - 2 **2.20**  ·  Luca Reggiani - 2 **2.38**  ·  Kaua Prates - 2 **2.62**  ·  Kouakou Gadou - 2 **2.62**  ·  Filippo Mane - 2 **3.75**  ·  Waldemar Anton - 2 **3.75**  ·  Maximilian Beier - 3 **1.14**  ·  Serhou Guirassy - 3 **1.22**  ·  Mathis Albert - 3 **1.57**  ·  Fabio Silva - 3 **1.40**  ·  Samuele Inacio - 3 **1.80**  ·  Konstantinos Karetsas - 3 **1.50**  ·  Ramy Bensebaini - 3 **3.50**  ·  Carney Chukwuemeka - 3 **2.25**  ·  Enzo Duarte - 3 **1.80**  ·  Joey Veerman - 3 **2.00**  ·  Felix Nmecha - 3 **2.00**  ·  Jobe Bellingham - 3 **2.10**  ·  Marcel Sabitzer - 3 **2.20**  ·  Julian Ryerson - 3 **4.33**  ·  Daniel Svensson - 3 **4.50**  ·  Luca Reggiani - 3 **5.50**  ·  Kaua Prates - 3 **6.00**  ·  Kouakou Gadou - 3 **6.00**  ·  Filippo Mane - 3 **11.00**  ·  Waldemar Anton - 3 **11.00**  ·  Maximilian Beier - 4 **1.36**  ·  Serhou Guirassy - 4 **1.53**  ·  Mathis Albert - 4 **2.38**  ·  Fabio Silva - 4 **1.91**  ·  Samuele Inacio - 4 **3.00**  ·  Konstantinos Karetsas - 4 **2.20**  ·  Ramy Bensebaini - 4 **8.00**  ·  Carney Chukwuemeka - 4 **4.00**  ·  Enzo Duarte - 4 **3.00**  ·  Joey Veerman - 4 **3.50**  ·  Felix Nmecha - 4 **3.50**  ·  Jobe Bellingham - 4 **3.50**  ·  Marcel Sabitzer - 4 **3.75**  ·  Julian Ryerson - 4 **10.00**  ·  Daniel Svensson - 4 **11.00**  ·  Luca Reggiani - 4 **13.00**  ·  Kaua Prates - 4 **15.00**  ·  Kouakou Gadou - 4 **15.00**  ·  Filippo Mane - 4 **21.00**  ·  Waldemar Anton - 4 **21.00**  ·  Maximilian Beier - 5 **1.80**  ·  Serhou Guirassy - 5 **2.10**  ·  Mathis Albert - 5 **4.00**  ·  Fabio Silva - 5 **3.00**  ·  Samuele Inacio - 5 **5.50**  ·  Konstantinos Karetsas - 5 **3.50**  ·  Ramy Bensebaini - 5 **17.00**  ·  Carney Chukwuemeka - 5 **9.00**  ·  Enzo Duarte - 5 **5.50**  ·  Joey Veerman - 5 **6.50**  ·  Felix Nmecha - 5 **7.00**  ·  Jobe Bellingham - 5 **7.00**  ·  Marcel Sabitzer - 5 **8.00**  ·  Julian Ryerson - 5 **21.00**  ·  Maximilian Beier - 6 **2.62**  ·  Serhou Guirassy - 6 **3.25**  ·  Mathis Albert - 6 **8.00**  ·  Fabio Silva - 6 **5.00**  ·  Samuele Inacio - 6 **11.00**  ·  Konstantinos Karetsas - 6 **6.00**  ·  Carney Chukwuemeka - 6 **17.00**  ·  Enzo Duarte - 6 **11.00**  ·  Joey Veerman - 6 **13.00**  ·  Felix Nmecha - 6 **13.00**  ·  Jobe Bellingham - 6 **15.00**  ·  Marcel Sabitzer - 6 **17.00**  ·  Maximilian Beier - 7 **4.00**  ·  Serhou Guirassy - 7 **5.50**  ·  Mathis Albert - 7 **15.00**  ·  Fabio Silva - 7 **10.00**  ·  Samuele Inacio - 7 **19.00**  ·  Konstantinos Karetsas - 7 **11.00**  ·  Enzo Duarte - 7 **19.00**  ·  Joey Veerman - 7 **21.00**  ·  Felix Nmecha - 7 **21.00**  ·  Jobe Bellingham - 7 **21.00**  ·  Maximilian Beier - 8 **6.50**  ·  Serhou Guirassy - 8 **10.00**  ·  Mathis Albert - 8 **21.00**  ·  Fabio Silva - 8 **17.00**  ·  Konstantinos Karetsas - 8 **21.00**  ·  Maximilian Beier - 9 **11.00**  ·  Serhou Guirassy - 9 **17.00**  ·  Maximilian Beier - 10 **19.00**  ·  Serhou Guirassy - 10 **21.00**  ·  Ethan Nwaneri - 1 **1.02**  ·  Ethan Nwaneri - 2 **1.14**  ·  Ethan Nwaneri - 3 **1.44**  ·  Ethan Nwaneri - 4 **2.10**  ·  Ethan Nwaneri - 5 **3.40**  ·  Ethan Nwaneri - 6 **6.00**  ·  Ethan Nwaneri - 7 **11.00**  ·  Daniel Svensson - 5 **21.00**  ·  Ethan Nwaneri - 8 **21.00**  ·  Nico Schlotterbeck - 1 **1.18**  ·  Nico Schlotterbeck - 2 **1.80**  ·  Nico Schlotterbeck - 3 **3.40**  ·  Nico Schlotterbeck - 4 **7.00**  ·  Nico Schlotterbeck - 5 **15.00**
 - **Away Player Shots:** Arijon Ibrahimovic - 1 **1.14**  ·  Arijon Ibrahimovic - 2 **1.67**  ·  Arijon Ibrahimovic - 3 **3.00**  ·  Arijon Ibrahimovic - 4 **6.00**  ·  Arijon Ibrahimovic - 5 **13.00**  ·  Arijon Ibrahimovic - 6 **21.00**  ·  Michael Gregoritsch - 1 **1.02**  ·  Anton Kade - 1 **1.08**  ·  Rodrigo Ribeiro - 1 **1.11**  ·  Alexis Claude Maurice - 1 **1.22**  ·  Fabian Rieder - 1 **1.25**  ·  Mert Komur - 1 **1.20**  ·  Uchenna Ogundu - 1 **1.14**  ·  Jeffrey Gouweleeuw - 1 **1.57**  ·  Marius Wolf - 1 **1.57**  ·  Robin Fellhauer - 1 **1.18**  ·  Han-Noah Massengo - 1 **1.83**  ·  Calvin Brackelmann - 1 **2.10**  ·  Chrislain Matsima - 1 **2.00**  ·  Hennes Behrens - 1 **2.00**  ·  Noahkai Banks - 1 **2.00**  ·  Sima Suso - 1 **2.00**  ·  Tim Schnitzer - 1 **2.00**  ·  Yannik Keitel - 1 **2.00**  ·  Michael Gregoritsch - 2 **1.17**  ·  Anton Kade - 2 **1.40**  ·  Rodrigo Ribeiro - 2 **1.53**  ·  Alexis Claude Maurice - 2 **1.91**  ·  Fabian Rieder - 2 **2.10**  ·  Mert Komur - 2 **1.83**  ·  Uchenna Ogundu - 2 **1.67**  ·  Jeffrey Gouweleeuw - 2 **3.50**  ·  Marius Wolf - 2 **3.50**  ·  Robin Fellhauer - 2 **1.80**  ·  Han-Noah Massengo - 2 **5.00**  ·  Calvin Brackelmann - 2 **6.00**  ·  Chrislain Matsima - 2 **5.50**  ·  Hennes Behrens - 2 **5.50**  ·  Noahkai Banks - 2 **5.50**  ·  Sima Suso - 2 **5.50**  ·  Tim Schnitzer - 2 **5.50**  ·  Yannik Keitel - 2 **5.50**  ·  Michael Gregoritsch - 3 **1.53**  ·  Anton Kade - 3 **2.10**  ·  Rodrigo Ribeiro - 3 **2.50**  ·  Alexis Claude Maurice - 3 **3.75**  ·  Fabian Rieder - 3 **4.33**  ·  Mert Komur - 3 **3.75**  ·  Uchenna Ogundu - 3 **3.00**  ·  Jeffrey Gouweleeuw - 3 **10.00**  ·  Marius Wolf - 3 **10.00**  ·  Robin Fellhauer - 3 **3.40**  ·  Han-Noah Massengo - 3 **15.00**  ·  Calvin Brackelmann - 3 **19.00**  ·  Chrislain Matsima - 3 **17.00**  ·  Hennes Behrens - 3 **17.00**  ·  Noahkai Banks - 3 **17.00**  ·  Sima Suso - 3 **17.00**  ·  Tim Schnitzer - 3 **17.00**  ·  Yannik Keitel - 3 **17.00**  ·  Michael Gregoritsch - 4 **2.20**  ·  Anton Kade - 4 **3.75**  ·  Rodrigo Ribeiro - 4 **4.50**  ·  Alexis Claude Maurice - 4 **9.00**  ·  Fabian Rieder - 4 **10.00**  ·  Mert Komur - 4 **8.00**  ·  Uchenna Ogundu - 4 **6.00**  ·  Jeffrey Gouweleeuw - 4 **21.00**  ·  Marius Wolf - 4 **21.00**  ·  Robin Fellhauer - 4 **7.00**  ·  Michael Gregoritsch - 5 **3.75**  ·  Anton Kade - 5 **8.00**  ·  Rodrigo Ribeiro - 5 **10.00**  ·  Alexis Claude Maurice - 5 **19.00**  ·  Fabian Rieder - 5 **21.00**  ·  Mert Komur - 5 **19.00**  ·  Michael Gregoritsch - 6 **6.50**  ·  Anton Kade - 6 **15.00**  ·  Rodrigo Ribeiro - 6 **21.00**  ·  Michael Gregoritsch - 7 **13.00**  ·  Michael Gregoritsch - 8 **21.00**  ·  Young-Woo Seol - 1 **2.10**  ·  Juma Bah - 1 **2.00**  ·  Young-Woo Seol - 2 **6.00**  ·  Juma Bah - 2 **5.50**  ·  Uchenna Ogundu - 5 **13.00**  ·  Robin Fellhauer - 5 **15.00**  ·  Uchenna Ogundu - 6 **21.00**  ·  Young-Woo Seol - 3 **19.00**  ·  Juma Bah - 3 **17.00**  ·  Loris Husic - 1 **1.53**  ·  Loris Husic - 2 **3.40**  ·  Loris Husic - 3 **9.00**  ·  Loris Husic - 4 **21.00**
@@ -58,41 +58,41 @@ _Actualizadas: 04/12 21:23_
 ## Estadísticas de equipo
 | | Borussia Dortmund (total) | Borussia Dortmund en casa | FC Augsburg (total) | FC Augsburg fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 9 | 14 | 8 |
-| Forma (últimos 5) | DDEVV | DVVVV | VVVDD | VVDVD |
-| Balance | 12V 4E 3D | 7V 1E 1D | 7V 3E 4D | 5V 0E 3D |
-| Goles a favor / partido | 1,89 | 2,11 | 2,50 | 2,88 |
-| Goles en contra / partido | 1,16 | 1,11 | 1,71 | 2,00 |
-| Goles a favor 1ª parte | 0,58 | 0,67 | 1,00 | 1,12 |
-| Goles a favor 2ª parte | 1,32 | 1,44 | 1,50 | 1,75 |
-| Goles en contra 1ª parte | 0,26 | 0,00 | 0,71 | 1,12 |
-| Goles en contra 2ª parte | 0,89 | 1,11 | 1,00 | 0,88 |
+| Partidos analizados | 19 | 9 | 15 | 8 |
+| Forma (últimos 5) | DDEVV | DVVVV | VVVVD | VVDVD |
+| Balance | 12V 4E 3D | 7V 1E 1D | 8V 3E 4D | 5V 0E 3D |
+| Goles a favor / partido | 1,89 | 2,11 | 2,47 | 2,88 |
+| Goles en contra / partido | 1,16 | 1,11 | 1,60 | 2,00 |
+| Goles a favor 1ª parte | 0,58 | 0,67 | 0,93 | 1,12 |
+| Goles a favor 2ª parte | 1,32 | 1,44 | 1,53 | 1,75 |
+| Goles en contra 1ª parte | 0,26 | 0,00 | 0,67 | 1,12 |
+| Goles en contra 2ª parte | 0,89 | 1,11 | 0,93 | 0,88 |
 | Más de 1,5 goles | 74% | 89% | 100% | 100% |
-| Más de 2,5 goles | 63% | 78% | 86% | 88% |
-| Más de 3,5 goles | 37% | 33% | 64% | 75% |
-| Ambos marcan | 58% | 67% | 79% | 75% |
-| Portería a cero | 37% | 33% | 21% | 25% |
+| Más de 2,5 goles | 63% | 78% | 80% | 88% |
+| Más de 3,5 goles | 37% | 33% | 60% | 75% |
+| Ambos marcan | 58% | 67% | 73% | 75% |
+| Portería a cero | 37% | 33% | 27% | 25% |
 | Se queda sin marcar | 11% | 0% | 0% | 0% |
-| xG a favor | 1,70 | 1,88 | 2,11 | 1,89 |
-| xG en contra | 1,49 | 1,25 | 2,07 | 1,90 |
+| xG a favor | 1,70 | 1,88 | 2,05 | 1,89 |
+| xG en contra | 1,49 | 1,25 | 2,00 | 1,90 |
 | Tiros / partido | 16,2 | 16,7 | 17,5 | 17,4 |
 | Tiros a puerta / partido | 5,7 | 6,0 | 7,0 | 7,0 |
-| Tiros recibidos | 13,5 | 12,7 | 16,0 | 16,2 |
-| Tiros a puerta recibidos | 4,2 | 4,4 | 5,4 | 6,1 |
-| Posesión media % | 54 | 56 | 48 | 47 |
-| Córners a favor | 6,5 | 6,1 | 5,1 | 5,2 |
-| Córners en contra | 4,6 | 3,8 | 4,7 | 4,6 |
-| Córners a favor 1ª parte | 3,2 | 2,8 | 2,7 | 2,9 |
-| Córners a favor 2ª parte | 3,4 | 3,3 | 2,4 | 2,4 |
-| Córners totales del partido | 11,1 | 9,9 | 9,9 | 9,9 |
+| Tiros recibidos | 13,5 | 12,7 | 15,4 | 16,2 |
+| Tiros a puerta recibidos | 4,2 | 4,4 | 5,3 | 6,1 |
+| Posesión media % | 54 | 56 | 47 | 47 |
+| Córners a favor | 6,5 | 6,1 | 5,3 | 5,2 |
+| Córners en contra | 4,6 | 3,8 | 4,5 | 4,6 |
+| Córners a favor 1ª parte | 3,2 | 2,8 | 2,8 | 2,9 |
+| Córners a favor 2ª parte | 3,4 | 3,3 | 2,5 | 2,4 |
+| Córners totales del partido | 11,1 | 9,9 | 9,8 | 9,9 |
 | Córners totales 1ª parte | 4,9 | 4,0 | 4,9 | 4,8 |
-| Córners totales 2ª parte | 6,2 | 5,9 | 5,0 | 5,1 |
-| Más de 8,5 córners | 68% | 56% | 50% | 50% |
-| Más de 9,5 córners | 68% | 56% | 50% | 50% |
-| Más de 10,5 córners | 58% | 44% | 50% | 50% |
-| Faltas cometidas | 10,6 | 12,2 | 9,9 | 11,2 |
+| Córners totales 2ª parte | 6,2 | 5,9 | 4,9 | 5,1 |
+| Más de 8,5 córners | 68% | 56% | 53% | 50% |
+| Más de 9,5 córners | 68% | 56% | 47% | 50% |
+| Más de 10,5 córners | 58% | 44% | 47% | 50% |
+| Faltas cometidas | 10,6 | 12,2 | 9,7 | 11,2 |
 | Faltas recibidas | 10,9 | 10,9 | 9,9 | 10,4 |
-| Amarillas propias | 1,6 | 1,9 | 1,6 | 2,1 |
+| Amarillas propias | 1,6 | 1,9 | 1,7 | 2,1 |
 | Amarillas del rival | 1,9 | 1,8 | 1,8 | 1,9 |
 | Rojas / partido | 0,05 | 0,11 | 0,07 | 0,00 |
 
@@ -103,8 +103,8 @@ _Actualizadas: 04/12 21:23_
 | 16-30' | 1 | 0 | 3 | 6 | 3 | 5 |
 | 31-45' | 5 | 3 | 5 | 4 | 3 | 7 |
 | 46-60' | 7 | 3 | 5 | 8 | 4 | 3 |
-| 61-75' | 5 | 7 | 2 | 5 | 4 | 4 |
-| 76-90' | 13 | 7 | 11 | 9 | 6 | 6 |
+| 61-75' | 5 | 7 | 2 | 6 | 4 | 4 |
+| 76-90' | 13 | 7 | 11 | 10 | 6 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -156,33 +156,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de FC Augsburg
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Bundesliga | FC Augsburg 2-0 1. FC Köln | casa | 7-2 | 17 (7) - 7 (3) | 2-2 |
 | 2026-12-02 | DFB-Pokal | VfL Bochum 1-2 FC Augsburg | fuera | 4-2 | 15 (5) - 7 (1) | 3-3 |
 | 2026-11-29 | Bundesliga | 1899 Hoffenheim 0-4 FC Augsburg | fuera | 7-8 | 19 (8) - 13 (4) | 2-0 |
 | 2026-11-22 | Bundesliga | FC Augsburg 3-1 FSV Mainz 05 | casa | 6-0 | 22 (9) - 7 (4) | 1-3 |
 | 2026-11-07 | Bundesliga | RB Leipzig 5-2 FC Augsburg | fuera | 2-2 | 13 (8) - 17 (7) | 2-1 |
 | 2026-10-31 | Bundesliga | FC Augsburg 1-2 SC Freiburg | casa | 1-2 | 15 (5) - 10 (2) | 0-3 |
-| 2026-10-27 | DFB-Pokal | SG Sonnenhof Grossaspach 2-4 FC Augsburg | fuera | 5-2 | 19 (9) - 11 (4) | 1-2 |
 
 ## Jugadores de FC Augsburg
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| F. Dahmen | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 1 | 0 |
-| Hennes Behrens | M | 14 | 1245 | 0 | 6 | 3 | 0,2 | 0 | 0,0 | 9 | 24 | 1,7 | 3 | 0 |
-| F. Rieder | M | 14 | 1237 | 4 | 6 | 22 | 1,6 | 9 | 0,6 | 19 | 16 | 1,1 | 1 | 0 |
-| R. Fellhauer | M | 14 | 1116 | 3 | 1 | 14 | 1,0 | 7 | 0,5 | 20 | 9 | 0,6 | 2 | 0 |
+| F. Dahmen | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,3 | 1 | 0 |
+| F. Rieder | M | 15 | 1327 | 4 | 6 | 23 | 1,5 | 9 | 0,6 | 20 | 17 | 1,1 | 2 | 0 |
+| Hennes Behrens | M | 15 | 1316 | 0 | 6 | 4 | 0,3 | 0 | 0,0 | 11 | 25 | 1,7 | 3 | 0 |
+| R. Fellhauer | M | 15 | 1206 | 3 | 1 | 15 | 1,0 | 8 | 0,5 | 21 | 11 | 0,7 | 2 | 0 |
 | C. Matsima | D | 11 | 990 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 3 | 3 | 0,3 | 1 | 0 |
 | H. Massengo | M | 11 | 895 | 1 | 1 | 3 | 0,3 | 1 | 0,1 | 9 | 9 | 0,8 | 2 | 0 |
-| M. Gregoritsch | F | 13 | 802 | 8 | 1 | 30 | 2,3 | 19 | 1,5 | 5 | 6 | 0,5 | 0 | 0 |
-| A. Kade | M | 11 | 797 | 4 | 1 | 40 | 3,6 | 18 | 1,6 | 6 | 7 | 0,6 | 0 | 0 |
-| M. Wolf | D | 11 | 690 | 1 | 0 | 9 | 0,8 | 6 | 0,5 | 5 | 6 | 0,5 | 0 | 0 |
-| C. Brackelmann | D | 9 | 667 | 1 | 0 | 6 | 0,7 | 3 | 0,3 | 11 | 5 | 0,6 | 1 | 0 |
-| Y. Keitel | D | 10 | 608 | 1 | 0 | 4 | 0,4 | 2 | 0,2 | 5 | 0 | 0,0 | 0 | 0 |
+| A. Kade | M | 12 | 868 | 4 | 1 | 41 | 3,4 | 19 | 1,6 | 6 | 8 | 0,7 | 0 | 0 |
+| M. Gregoritsch | F | 14 | 821 | 8 | 1 | 33 | 2,4 | 20 | 1,4 | 5 | 6 | 0,4 | 0 | 0 |
+| M. Wolf | M | 12 | 780 | 1 | 0 | 11 | 0,9 | 6 | 0,5 | 5 | 6 | 0,5 | 0 | 0 |
+| C. Brackelmann | D | 10 | 745 | 1 | 0 | 6 | 0,6 | 3 | 0,3 | 12 | 5 | 0,5 | 2 | 0 |
+| Y. Keitel | D | 11 | 698 | 1 | 0 | 4 | 0,4 | 2 | 0,2 | 5 | 0 | 0,0 | 0 | 0 |
 | A. Ibrahimović | M | 11 | 605 | 1 | 1 | 23 | 2,1 | 11 | 1,0 | 4 | 7 | 0,6 | 1 | 0 |
-| Abdulay Bah | D | 7 | 505 | 2 | 0 | 8 | 1,1 | 3 | 0,4 | 9 | 2 | 0,3 | 1 | 1 |
+| Abdulay Bah | D | 8 | 595 | 2 | 0 | 8 | 1,0 | 3 | 0,4 | 10 | 2 | 0,2 | 1 | 1 |
+| Rodrigo Ribeiro | F | 14 | 499 | 4 | 1 | 19 | 1,4 | 7 | 0,5 | 7 | 2 | 0,1 | 2 | 0 |
 | Noahkai Banks | D | 5 | 450 | 0 | 0 | 2 | 0,4 | 0 | 0,0 | 8 | 3 | 0,6 | 2 | 0 |
-| Rodrigo Ribeiro | F | 13 | 428 | 4 | 1 | 16 | 1,2 | 4 | 0,3 | 6 | 2 | 0,2 | 2 | 0 |
+| A. Claude-Maurice | M | 9 | 404 | 1 | 2 | 12 | 1,3 | 4 | 0,4 | 5 | 15 | 1,7 | 0 | 0 |
 | J. Gouweleeuw | D | 9 | 339 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 3 | 0,3 | 1 | 0 |
-| A. Claude-Maurice | M | 8 | 316 | 1 | 2 | 9 | 1,1 | 3 | 0,4 | 5 | 13 | 1,6 | 0 | 0 |
-| Seol Young-Woo | M | 10 | 309 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 6 | 1 | 0,1 | 0 | 0 |
-| M. Kömür | M | 12 | 241 | 1 | 0 | 8 | 0,7 | 5 | 0,4 | 2 | 6 | 0,5 | 0 | 0 |
-| T. Schnitzer | M | 5 | 200 | 0 | 0 | 4 | 0,8 | 1 | 0,2 | 2 | 3 | 0,6 | 0 | 0 |
+| Seol Young-Woo | D | 11 | 328 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 6 | 2 | 0,2 | 0 | 0 |
+| M. Kömür | M | 13 | 243 | 1 | 0 | 9 | 0,7 | 5 | 0,4 | 2 | 6 | 0,5 | 0 | 0 |
+| T. Schnitzer | M | 6 | 212 | 0 | 0 | 4 | 0,7 | 1 | 0,2 | 2 | 3 | 0,5 | 0 | 0 |

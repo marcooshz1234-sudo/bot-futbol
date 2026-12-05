@@ -1,10 +1,10 @@
 # Famalicao – Academico Viseu
 **Primeira Liga** · Regular Season - 13 · 06/12/2026 21:30 (hora España) · Estadio Municipal 22 de Junho
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:24_
+_Actualizadas: 05/12 21:26_
 
 - **1X2:** 1 **2.00**  ·  X **3.40**  ·  2 **3.70**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.30**  ·  X2 **1.80**
@@ -29,7 +29,7 @@ _Actualizadas: 05/12 15:24_
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.85** · menos **1.95**
 - **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.10**
 - **1X2 descanso:** 1 **2.60**  ·  X **2.20**  ·  2 **4.33**
 - **Goals Over/Under - Second Half:**

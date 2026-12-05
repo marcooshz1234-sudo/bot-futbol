@@ -1,7 +1,7 @@
 # Auxerre – Toulouse
 **Ligue 1** · Regular Season - 14 · 11/12/2026 20:45 (hora España) · Stade de l'Abbé-Deschamps
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:26_
@@ -56,53 +56,53 @@ _Actualizadas: 05/12 15:26_
 ## Estadísticas de equipo
 | | Auxerre (total) | Auxerre en casa | Toulouse (total) | Toulouse fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 6 | 13 | 6 |
-| Forma (últimos 5) | DEDDE | DDEVV | DVEVD | EDVEE |
-| Balance | 3V 2E 7D | 2V 1E 3D | 4V 5E 4D | 1V 4E 1D |
-| Goles a favor / partido | 1,17 | 0,83 | 1,46 | 1,67 |
-| Goles en contra / partido | 2,25 | 1,33 | 1,46 | 1,50 |
-| Goles a favor 1ª parte | 0,42 | 0,17 | 0,38 | 0,33 |
-| Goles a favor 2ª parte | 0,75 | 0,67 | 1,08 | 1,33 |
-| Goles en contra 1ª parte | 0,75 | 0,67 | 0,69 | 1,17 |
-| Goles en contra 2ª parte | 1,50 | 0,67 | 0,77 | 0,33 |
-| Más de 1,5 goles | 83% | 67% | 85% | 100% |
-| Más de 2,5 goles | 58% | 33% | 54% | 67% |
-| Más de 3,5 goles | 50% | 17% | 46% | 50% |
-| Ambos marcan | 75% | 50% | 54% | 67% |
+| Partidos analizados | 13 | 6 | 13 | 6 |
+| Forma (últimos 5) | EDEDD | DDEVV | DVEVD | EDVEE |
+| Balance | 3V 3E 7D | 2V 1E 3D | 4V 5E 4D | 1V 4E 1D |
+| Goles a favor / partido | 1,15 | 0,83 | 1,46 | 1,67 |
+| Goles en contra / partido | 2,15 | 1,33 | 1,46 | 1,50 |
+| Goles a favor 1ª parte | 0,46 | 0,17 | 0,38 | 0,33 |
+| Goles a favor 2ª parte | 0,69 | 0,67 | 1,08 | 1,33 |
+| Goles en contra 1ª parte | 0,69 | 0,67 | 0,69 | 1,17 |
+| Goles en contra 2ª parte | 1,46 | 0,67 | 0,77 | 0,33 |
+| Más de 1,5 goles | 85% | 67% | 85% | 100% |
+| Más de 2,5 goles | 54% | 33% | 54% | 67% |
+| Más de 3,5 goles | 46% | 17% | 46% | 50% |
+| Ambos marcan | 77% | 50% | 54% | 67% |
 | Portería a cero | 8% | 17% | 15% | 17% |
-| Se queda sin marcar | 17% | 33% | 38% | 17% |
-| xG a favor | 1,25 | 1,20 | 1,66 | 1,39 |
-| xG en contra | 1,99 | 1,22 | 1,43 | 1,64 |
-| Tiros / partido | 11,2 | 13,2 | 11,7 | 10,5 |
+| Se queda sin marcar | 15% | 33% | 38% | 17% |
+| xG a favor | 1,26 | 1,20 | 1,66 | 1,39 |
+| xG en contra | 2,18 | 1,22 | 1,43 | 1,64 |
+| Tiros / partido | 10,9 | 13,2 | 11,7 | 10,5 |
 | Tiros a puerta / partido | 4,2 | 4,8 | 4,5 | 4,5 |
-| Tiros recibidos | 14,3 | 11,5 | 15,0 | 16,5 |
+| Tiros recibidos | 15,7 | 11,5 | 15,0 | 16,5 |
 | Tiros a puerta recibidos | 5,3 | 3,7 | 4,5 | 4,3 |
-| Posesión media % | 42 | 44 | 49 | 49 |
-| Córners a favor | 4,5 | 5,5 | 4,2 | 3,2 |
-| Córners en contra | 6,2 | 5,7 | 5,0 | 5,0 |
-| Córners a favor 1ª parte | 2,1 | 2,2 | 1,7 | 1,2 |
+| Posesión media % | 41 | 44 | 49 | 49 |
+| Córners a favor | 4,4 | 5,5 | 4,2 | 3,2 |
+| Córners en contra | 6,4 | 5,7 | 5,0 | 5,0 |
+| Córners a favor 1ª parte | 2,0 | 2,2 | 1,7 | 1,2 |
 | Córners a favor 2ª parte | 2,4 | 3,3 | 2,5 | 2,0 |
-| Córners totales del partido | 10,7 | 11,2 | 9,2 | 8,2 |
-| Córners totales 1ª parte | 4,7 | 4,0 | 4,2 | 3,5 |
-| Córners totales 2ª parte | 6,0 | 7,2 | 5,1 | 4,7 |
-| Más de 8,5 córners | 67% | 67% | 46% | 33% |
-| Más de 9,5 córners | 67% | 67% | 38% | 17% |
-| Más de 10,5 córners | 67% | 67% | 38% | 17% |
-| Faltas cometidas | 15,8 | 16,0 | 15,2 | 15,0 |
+| Córners totales del partido | 10,8 | 11,2 | 9,2 | 8,2 |
+| Córners totales 1ª parte | 4,6 | 4,0 | 4,2 | 3,5 |
+| Córners totales 2ª parte | 6,2 | 7,2 | 5,1 | 4,7 |
+| Más de 8,5 córners | 69% | 67% | 46% | 33% |
+| Más de 9,5 córners | 69% | 67% | 38% | 17% |
+| Más de 10,5 córners | 69% | 67% | 38% | 17% |
+| Faltas cometidas | 16,4 | 16,0 | 15,2 | 15,0 |
 | Faltas recibidas | 10,8 | 10,3 | 12,6 | 12,8 |
-| Amarillas propias | 1,8 | 2,0 | 2,0 | 1,5 |
+| Amarillas propias | 2,1 | 2,0 | 2,0 | 1,5 |
 | Amarillas del rival | 1,2 | 1,2 | 1,8 | 1,8 |
-| Rojas / partido | 0,25 | 0,17 | 0,00 | 0,00 |
+| Rojas / partido | 0,23 | 0,17 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Auxerre | Recibe Auxerre | Tarjetas Auxerre | Goles Toulouse | Recibe Toulouse | Tarjetas Toulouse |
 |---|---|---|---|---|---|---|
-| 1-15' | 0 | 4 | 1 | 2 | 2 | 0 |
+| 1-15' | 1 | 4 | 1 | 2 | 2 | 0 |
 | 16-30' | 2 | 2 | 2 | 1 | 4 | 4 |
-| 31-45' | 3 | 3 | 6 | 2 | 3 | 8 |
+| 31-45' | 3 | 3 | 8 | 2 | 3 | 8 |
 | 46-60' | 2 | 6 | 7 | 8 | 1 | 4 |
-| 61-75' | 5 | 5 | 5 | 3 | 4 | 3 |
-| 76-90' | 2 | 7 | 8 | 3 | 5 | 8 |
+| 61-75' | 5 | 6 | 6 | 3 | 4 | 3 |
+| 76-90' | 2 | 7 | 10 | 3 | 5 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -120,35 +120,35 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Auxerre
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Ligue 1 | Lille 1-1 Auxerre | fuera | 3-9 | 8 (3) - 32 (5) | 5-2 |
 | 2026-11-29 | Ligue 1 | Auxerre 0-2 Marseille | casa | 7-7 | 17 (4) - 13 (5) | 3-0 |
 | 2026-11-21 | Ligue 1 | Monaco 1-1 Auxerre | fuera | 0-3 | 6 (2) - 15 (4) | 1-0 |
 | 2026-11-07 | Ligue 1 | Auxerre 0-1 Paris FC | casa | 1-5 | 7 (2) - 10 (3) | 3-1 |
 | 2026-11-01 | Ligue 1 | Strasbourg 5-1 Auxerre | fuera | 0-5 | 6 (2) - 19 (6) | 4-0 |
 | 2026-10-25 | Ligue 1 | Auxerre 1-1 Le Mans | casa | 7-1 | 13 (5) - 11 (2) | 1-2 |
-| 2026-10-18 | Ligue 1 | Le Havre 1-3 Auxerre | fuera | 4-7 | 13 (6) - 15 (6) | 2-1 |
 
 ## Jugadores de Auxerre
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| C. Archer | F | 10 | 892 | 6 | 0 | 19 | 1,9 | 10 | 1,0 | 18 | 8 | 0,8 | 1 | 0 |
+| C. Archer | F | 11 | 982 | 7 | 0 | 22 | 2,0 | 11 | 1,0 | 23 | 9 | 0,8 | 2 | 0 |
+| N. Ahamada | M | 13 | 961 | 0 | 0 | 13 | 1,0 | 4 | 0,3 | 17 | 10 | 0,8 | 2 | 0 |
 | K. Danois | M | 12 | 872 | 0 | 1 | 6 | 0,5 | 2 | 0,2 | 20 | 17 | 1,4 | 3 | 0 |
-| N. Ahamada | M | 12 | 871 | 0 | 0 | 13 | 1,1 | 4 | 0,3 | 12 | 9 | 0,8 | 1 | 0 |
+| C. Akpa | D | 11 | 855 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 14 | 16 | 1,5 | 2 | 0 |
 | R. Faivre | M | 12 | 842 | 2 | 3 | 21 | 1,8 | 11 | 0,9 | 10 | 25 | 2,1 | 1 | 0 |
-| C. Akpa | D | 10 | 823 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 13 | 15 | 1,5 | 2 | 0 |
+| F. Oppegård | D | 11 | 816 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 12 | 4 | 0,4 | 0 | 0 |
 | L. Sy | D | 11 | 803 | 1 | 0 | 5 | 0,5 | 2 | 0,2 | 14 | 5 | 0,5 | 1 | 0 |
 | D. Namaso | F | 10 | 796 | 3 | 2 | 15 | 1,5 | 8 | 0,8 | 18 | 10 | 1,0 | 0 | 0 |
-| F. Oppegård | M | 10 | 785 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 12 | 4 | 0,4 | 0 | 0 |
 | A. Tuanzebe | D | 9 | 765 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 10 | 6 | 0,7 | 0 | 1 |
-| C. Makosso | D | 8 | 566 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 9 | 3 | 0,4 | 2 | 1 |
-| P. Nardi | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 2 | 0 |
+| P. Nardi | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 2 | 0 |
+| A. Piedfort | M | 12 | 595 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 9 | 4 | 0,3 | 1 | 0 |
+| C. Makosso | D | 9 | 567 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 9 | 3 | 0,3 | 2 | 1 |
+| S. Diomandé | D | 6 | 540 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 8 | 6 | 1,0 | 2 | 0 |
 | Mamadou Diop | G | 6 | 540 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| A. Piedfort | M | 11 | 524 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 7 | 4 | 0,4 | 1 | 0 |
-| S. Diomandé | D | 5 | 450 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 6 | 6 | 1,2 | 2 | 0 |
-| R. Labeau Lascary | F | 8 | 375 | 1 | 0 | 10 | 1,2 | 6 | 0,8 | 9 | 2 | 0,2 | 1 | 0 |
-| P. Ekwah | M | 8 | 293 | 0 | 0 | 2 | 0,2 | 2 | 0,2 | 7 | 3 | 0,4 | 0 | 0 |
-| M. Senaya | M | 4 | 245 | 0 | 1 | 3 | 0,8 | 0 | 0,0 | 6 | 3 | 0,8 | 1 | 0 |
-| T. Siwe | D | 3 | 226 | 0 | 0 | 3 | 1,0 | 1 | 0,3 | 0 | 2 | 0,7 | 0 | 0 |
-| R. Mandengue | D | 8 | 158 | 0 | 1 | 3 | 0,4 | 1 | 0,1 | 11 | 3 | 0,4 | 2 | 0 |
+| R. Labeau Lascary | M | 9 | 447 | 1 | 0 | 13 | 1,4 | 8 | 0,9 | 10 | 2 | 0,2 | 1 | 0 |
+| P. Ekwah | M | 9 | 383 | 0 | 0 | 2 | 0,2 | 2 | 0,2 | 8 | 3 | 0,3 | 1 | 0 |
+| M. Senaya | D | 5 | 334 | 0 | 1 | 3 | 0,6 | 0 | 0,0 | 7 | 5 | 1,0 | 1 | 0 |
+| T. Siwe | D | 4 | 316 | 0 | 0 | 3 | 0,8 | 1 | 0,2 | 1 | 2 | 0,5 | 0 | 0 |
+| R. Mandengue | D | 9 | 217 | 0 | 1 | 3 | 0,3 | 1 | 0,1 | 12 | 6 | 0,7 | 3 | 0 |
 | E. Legros | D | 5 | 155 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 0 | 0,0 | 1 | 0 |
 
 ## Últimos partidos de Toulouse

@@ -1,10 +1,10 @@
 # Alcione – Pergolettese
 **Serie C** · Girone A - 17 · 06/12/2026 17:30 (hora España) · Stadio Ferruccio
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:23_
+_Actualizadas: 05/12 21:26_
 
 - **1X2:** 1 **1.95**  ·  X **3.30**  ·  2 **3.25**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.25**  ·  X2 **1.70**
@@ -28,6 +28,9 @@ _Actualizadas: 05/12 15:23_
     - 0,5: más **1.44** · menos **2.62**
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **7.50** · menos **1.07**
+- **Córners más/menos:**
+    - 7,5: más **1.73** · menos **2.00**
+    - 8: más **2.02** · menos **1.78**
 - **1X2 descanso:** 1 **2.62**  ·  X **2.10**  ·  2 **4.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.28** · menos **3.50**

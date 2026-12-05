@@ -1,12 +1,12 @@
 # Atletico Madrid – Real Betis
 **LaLiga** · Regular Season - 15 · 06/12/2026 21:00 (hora España) · Riyadh Air Metropolitano
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:24_
+_Actualizadas: 05/12 21:26_
 
-- **1X2:** 1 **1.57**  ·  X **4.33**  ·  2 **5.25**
+- **1X2:** 1 **1.57**  ·  X **4.33**  ·  2 **5.00**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.20**  ·  X2 **2.30**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**

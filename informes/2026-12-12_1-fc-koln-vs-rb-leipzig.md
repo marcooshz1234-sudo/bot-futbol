@@ -1,10 +1,10 @@
 # 1. FC Köln – RB Leipzig
 **Bundesliga** · Regular Season - 13 · 12/12/2026 15:30 (hora España) · RheinEnergieStadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:23_
+_Actualizadas: 05/12 21:27_
 
 - **1X2:** 1 **3.60**  ·  X **4.10**  ·  2 **1.80**
 - **Doble oportunidad:** 1X **1.95**  ·  12 **1.22**  ·  X2 **1.28**
@@ -33,6 +33,7 @@ _Actualizadas: 04/12 21:23_
     - 3,5: más **5.00** · menos **1.17**
     - 4,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
+    - 10: más **1.90** · menos **1.90**
     - 10,5: más **2.10** · menos **1.67**
 - **1X2 descanso:** 1 **3.75**  ·  X **2.62**  ·  2 **2.25**
 - **Goals Over/Under - Second Half:**
@@ -48,8 +49,7 @@ _Actualizadas: 04/12 21:23_
 - **Win Both Halves:** 1 **13.00**  ·  2 **5.00**
 - **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **2.75**  ·  Home/No **10.00**  ·  Draw/No **26.00**  ·  Away/No **4.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.53**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **4.33**
-- **Total Corners (1st Half):**
-    - 4,5: más **1.85** · menos **1.95**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.85**  ·  Menos de 4.5 **1.95**
 - **Away Player Shots On Target Total:** Johan Bakayoko **23.00**  ·  Andrija Maksimovic **21.00**  ·  Isak Johannesson **41.00**  ·  Paul Okon-Engstler **26.00**  ·  Sebastian Sebulonsen **41.00**  ·  Luka Lochoshvili **15.00**  ·  Willi Orban **11.00**  ·  Said El Mala **12.00**  ·  Reigan Heskey **21.00**  ·  Rav van den Berg **21.00**  ·  Gideon Mensah **151.00**  ·  Abdoul Kone **11.00**  ·  Maxime Esteve **19.00**  ·  Neil El Aynaoui **17.00**  ·  Ezechiel Banzuzi **12.00**  ·  Alessio Castro-Montes **51.00**  ·  Rocco Reitz **34.00**  ·  Jan Thielmann **41.00**  ·  Luca Waldschmidt **29.00**  ·  Linton Maina **51.00**  ·  Max Finkgrafe **67.00**  ·  Assan Ouedraogo **29.00**  ·  Marius Bulter **15.00**  ·  Ragnar Ache **8.50**  ·  Samba Konate **17.00**  ·  Benno Kaltefleiter **15.00**  ·  Jonathan Friemel **81.00**  ·  Christopher Nkunku **10.00**  ·  Jahmai Simpson-Pusey **15.00**  ·  Brajan Gruda **15.00**  ·  Mikey Moore **17.00**  ·  Ellyes Skhiri **41.00**  ·  Antonio Nusa **23.00**  ·  Benjamin Henrichs **41.00**  ·  Castello Lukeba **17.00**  ·  Christoph Baumgartner **10.00**  ·  David Raum **29.00**  ·  Lukas Klostermann **23.00**  ·  Nicolas Seiwald **29.00**  ·  Marc Guiu **8.50**  ·  Thijs Dallinga **13.00**  ·  Borna Sosa **81.00**  ·  Tom Krauss **81.00**  ·  Ridle Baku **29.00**  ·  Tidiam Gomis **12.00**  ·  Joel Schmied **15.00**  ·  Romulo da Cruz **13.00**
 - **Home Player Shots:** Said El Mala - 1 **1.01**  ·  Thijs Dallinga - 1 **1.05**  ·  Ragnar Ache - 1 **1.01**  ·  Luca Waldschmidt - 1 **1.04**  ·  Marius Bulter - 1 **1.06**  ·  Reigan Heskey - 1 **1.14**  ·  Jan Thielmann - 1 **1.12**  ·  Isak Johannesson - 1 **1.20**  ·  Linton Maina - 1 **1.25**  ·  Alessio Castro-Montes - 1 **1.44**  ·  Paul Okon-Engstler - 1 **1.25**  ·  Ellyes Skhiri - 1 **1.62**  ·  Jonathan Friemel - 1 **1.80**  ·  Sebastian Sebulonsen - 1 **1.57**  ·  Jahmai Simpson-Pusey - 1 **1.80**  ·  Joel Schmied - 1 **1.80**  ·  Luka Lochoshvili - 1 **1.80**  ·  Tom Krauss - 1 **1.80**  ·  Rav van den Berg - 1 **2.38**  ·  Gideon Mensah - 1 **2.75**  ·  Said El Mala - 2 **1.08**  ·  Thijs Dallinga - 2 **1.25**  ·  Ragnar Ache - 2 **1.11**  ·  Luca Waldschmidt - 2 **1.25**  ·  Marius Bulter - 2 **1.30**  ·  Reigan Heskey - 2 **1.67**  ·  Jan Thielmann - 2 **1.62**  ·  Isak Johannesson - 2 **1.83**  ·  Linton Maina - 2 **2.10**  ·  Alessio Castro-Montes - 2 **3.00**  ·  Paul Okon-Engstler - 2 **2.10**  ·  Ellyes Skhiri - 2 **3.75**  ·  Jonathan Friemel - 2 **4.33**  ·  Sebastian Sebulonsen - 2 **3.50**  ·  Jahmai Simpson-Pusey - 2 **4.33**  ·  Joel Schmied - 2 **4.33**  ·  Luka Lochoshvili - 2 **4.33**  ·  Tom Krauss - 2 **4.33**  ·  Rav van den Berg - 2 **8.00**  ·  Gideon Mensah - 2 **10.00**  ·  Said El Mala - 3 **1.28**  ·  Thijs Dallinga - 3 **1.73**  ·  Ragnar Ache - 3 **1.36**  ·  Luca Waldschmidt - 3 **1.73**  ·  Marius Bulter - 3 **1.91**  ·  Reigan Heskey - 3 **3.00**  ·  Jan Thielmann - 3 **2.75**  ·  Isak Johannesson - 3 **3.75**  ·  Linton Maina - 3 **4.33**  ·  Alessio Castro-Montes - 3 **7.00**  ·  Paul Okon-Engstler - 3 **4.33**  ·  Ellyes Skhiri - 3 **11.00**  ·  Jonathan Friemel - 3 **13.00**  ·  Sebastian Sebulonsen - 3 **10.00**  ·  Jahmai Simpson-Pusey - 3 **13.00**  ·  Joel Schmied - 3 **13.00**  ·  Luka Lochoshvili - 3 **13.00**  ·  Tom Krauss - 3 **13.00**  ·  Rav van den Berg - 3 **21.00**  ·  Said El Mala - 4 **1.67**  ·  Thijs Dallinga - 4 **2.75**  ·  Ragnar Ache - 4 **1.83**  ·  Luca Waldschmidt - 4 **2.62**  ·  Marius Bulter - 4 **3.25**  ·  Reigan Heskey - 4 **6.00**  ·  Jan Thielmann - 4 **5.50**  ·  Isak Johannesson - 4 **8.00**  ·  Linton Maina - 4 **10.00**  ·  Alessio Castro-Montes - 4 **19.00**  ·  Paul Okon-Engstler - 4 **10.00**  ·  Ellyes Skhiri - 4 **21.00**  ·  Sebastian Sebulonsen - 4 **21.00**  ·  Said El Mala - 5 **2.50**  ·  Thijs Dallinga - 5 **5.00**  ·  Ragnar Ache - 5 **2.75**  ·  Luca Waldschmidt - 5 **4.50**  ·  Marius Bulter - 5 **6.00**  ·  Reigan Heskey - 5 **13.00**  ·  Jan Thielmann - 5 **11.00**  ·  Isak Johannesson - 5 **19.00**  ·  Linton Maina - 5 **21.00**  ·  Said El Mala - 6 **4.00**  ·  Thijs Dallinga - 6 **10.00**  ·  Ragnar Ache - 6 **5.00**  ·  Luca Waldschmidt - 6 **9.00**  ·  Marius Bulter - 6 **13.00**  ·  Reigan Heskey - 6 **21.00**  ·  Said El Mala - 7 **7.00**  ·  Thijs Dallinga - 7 **19.00**  ·  Ragnar Ache - 7 **9.00**  ·  Luca Waldschmidt - 7 **17.00**  ·  Said El Mala - 8 **13.00**  ·  Ragnar Ache - 8 **17.00**  ·  Said El Mala - 9 **21.00**  ·  Mikey Moore - 1 **1.10**  ·  Mikey Moore - 2 **1.44**  ·  Mikey Moore - 3 **2.25**  ·  Mikey Moore - 4 **4.00**  ·  Mikey Moore - 5 **9.00**  ·  Mikey Moore - 6 **17.00**  ·  Borna Sosa - 1 **1.44**  ·  Borna Sosa - 2 **3.00**  ·  Borna Sosa - 3 **7.00**  ·  Borna Sosa - 4 **19.00**  ·  Paul Okon-Engstler - 5 **21.00**  ·  Imad Rondic - 1 **1.03**  ·  Imad Rondic - 2 **1.18**  ·  Imad Rondic - 3 **1.57**  ·  Imad Rondic - 4 **2.38**  ·  Imad Rondic - 5 **3.75**  ·  Imad Rondic - 6 **7.00**  ·  Jan Thielmann - 6 **21.00**  ·  Imad Rondic - 7 **13.00**  ·  Marius Bulter - 7 **21.00**  ·  Imad Rondic - 8 **21.00**  ·  Ragnar Ache - 9 **21.00**  ·  Assad Kotya-Fofana - 1 **1.62**  ·  Assad Kotya-Fofana - 2 **3.75**  ·  Assad Kotya-Fofana - 3 **10.00**  ·  Assad Kotya-Fofana - 4 **21.00**  ·  Malek El Mala - 1 **1.03**  ·  Malek El Mala - 2 **1.20**  ·  Malek El Mala - 3 **1.62**  ·  Malek El Mala - 4 **2.50**  ·  Malek El Mala - 5 **4.00**  ·  Malek El Mala - 6 **8.00**  ·  Malek El Mala - 7 **15.00**  ·  Malek El Mala - 8 **21.00**
 - **Away Player Shots:** Andrija Maksimovic - 1 **1.02**  ·  Antonio Nusa - 1 **1.02**  ·  Christopher Nkunku - 1 **1.02**  ·  Brajan Gruda - 1 **1.05**  ·  Tidiam Gomis - 1 **1.04**  ·  Ezechiel Banzuzi - 1 **1.10**  ·  Ridle Baku - 1 **1.12**  ·  Assan Ouedraogo - 1 **1.14**  ·  Rocco Reitz - 1 **1.14**  ·  David Raum - 1 **1.25**  ·  Benjamin Henrichs - 1 **1.33**  ·  Nicolas Seiwald - 1 **1.33**  ·  Max Finkgrafe - 1 **1.36**  ·  Willi Orban - 1 **1.36**  ·  Maxime Esteve - 1 **2.00**  ·  Castello Lukeba - 1 **2.00**  ·  Lukas Klostermann - 1 **2.00**  ·  Romulo da Cruz - 2 **1.06**  ·  Johan Bakayoko - 2 **1.06**  ·  Andrija Maksimovic - 2 **1.14**  ·  Antonio Nusa - 2 **1.12**  ·  Christopher Nkunku - 2 **1.12**  ·  Brajan Gruda - 2 **1.25**  ·  Tidiam Gomis - 2 **1.20**  ·  Ezechiel Banzuzi - 2 **1.44**  ·  Ridle Baku - 2 **1.62**  ·  Assan Ouedraogo - 2 **1.67**  ·  Rocco Reitz - 2 **1.67**  ·  David Raum - 2 **2.00**  ·  Benjamin Henrichs - 2 **2.38**  ·  Nicolas Seiwald - 2 **2.38**  ·  Max Finkgrafe - 2 **2.62**  ·  Willi Orban - 2 **2.62**  ·  Maxime Esteve - 2 **5.50**  ·  Castello Lukeba - 2 **5.50**  ·  Lukas Klostermann - 2 **5.50**  ·  Romulo da Cruz - 3 **1.22**  ·  Johan Bakayoko - 3 **1.22**  ·  Andrija Maksimovic - 3 **1.44**  ·  Antonio Nusa - 3 **1.40**  ·  Christopher Nkunku - 3 **1.40**  ·  Brajan Gruda - 3 **1.73**  ·  Tidiam Gomis - 3 **1.62**  ·  Ezechiel Banzuzi - 3 **2.25**  ·  Ridle Baku - 3 **2.75**  ·  Assan Ouedraogo - 3 **3.00**  ·  Rocco Reitz - 3 **3.00**  ·  David Raum - 3 **4.00**  ·  Benjamin Henrichs - 3 **5.50**  ·  Nicolas Seiwald - 3 **5.50**  ·  Max Finkgrafe - 3 **6.00**  ·  Willi Orban - 3 **6.00**  ·  Maxime Esteve - 3 **17.00**  ·  Castello Lukeba - 3 **17.00**  ·  Lukas Klostermann - 3 **17.00**  ·  Romulo da Cruz - 4 **1.53**  ·  Johan Bakayoko - 4 **1.53**  ·  Andrija Maksimovic - 4 **2.10**  ·  Antonio Nusa - 4 **1.91**  ·  Christopher Nkunku - 4 **1.91**  ·  Brajan Gruda - 4 **2.75**  ·  Tidiam Gomis - 4 **2.50**  ·  Ezechiel Banzuzi - 4 **4.00**  ·  Ridle Baku - 4 **5.50**  ·  Assan Ouedraogo - 4 **6.00**  ·  Rocco Reitz - 4 **6.00**  ·  David Raum - 4 **10.00**  ·  Benjamin Henrichs - 4 **13.00**  ·  Nicolas Seiwald - 4 **13.00**  ·  Max Finkgrafe - 4 **15.00**  ·  Willi Orban - 4 **15.00**  ·  Romulo da Cruz - 5 **2.10**  ·  Johan Bakayoko - 5 **2.10**  ·  Andrija Maksimovic - 5 **3.40**  ·  Antonio Nusa - 5 **3.00**  ·  Christopher Nkunku - 5 **3.00**  ·  Brajan Gruda - 5 **5.00**  ·  Tidiam Gomis - 5 **4.33**  ·  Ezechiel Banzuzi - 5 **9.00**  ·  Ridle Baku - 5 **11.00**  ·  Assan Ouedraogo - 5 **13.00**  ·  Rocco Reitz - 5 **13.00**  ·  David Raum - 5 **21.00**  ·  Romulo da Cruz - 6 **3.40**  ·  Johan Bakayoko - 6 **3.40**  ·  Andrija Maksimovic - 6 **6.00**  ·  Antonio Nusa - 6 **5.00**  ·  Christopher Nkunku - 6 **5.00**  ·  Brajan Gruda - 6 **10.00**  ·  Tidiam Gomis - 6 **8.00**  ·  Ezechiel Banzuzi - 6 **17.00**  ·  Ridle Baku - 6 **21.00**  ·  Assan Ouedraogo - 6 **21.00**  ·  Rocco Reitz - 6 **21.00**  ·  Romulo da Cruz - 7 **5.50**  ·  Johan Bakayoko - 7 **5.50**  ·  Andrija Maksimovic - 7 **11.00**  ·  Antonio Nusa - 7 **10.00**  ·  Christopher Nkunku - 7 **10.00**  ·  Brajan Gruda - 7 **19.00**  ·  Tidiam Gomis - 7 **15.00**  ·  Romulo da Cruz - 8 **10.00**  ·  Johan Bakayoko - 8 **10.00**  ·  Andrija Maksimovic - 8 **19.00**  ·  Antonio Nusa - 8 **17.00**  ·  Christopher Nkunku - 8 **17.00**  ·  Romulo da Cruz - 9 **17.00**  ·  Johan Bakayoko - 9 **17.00**  ·  Neil El Aynaoui - 1 **1.14**  ·  Neil El Aynaoui - 2 **1.67**  ·  Neil El Aynaoui - 3 **3.00**  ·  Neil El Aynaoui - 4 **6.00**  ·  Neil El Aynaoui - 5 **13.00**  ·  Neil El Aynaoui - 6 **21.00**  ·  Romulo da Cruz - 10 **21.00**  ·  Marc Guiu - 1 **1.02**  ·  Marc Guiu - 2 **1.12**  ·  Marc Guiu - 3 **1.40**  ·  Marc Guiu - 4 **1.91**  ·  Marc Guiu - 5 **3.00**  ·  Marc Guiu - 6 **5.00**  ·  Marc Guiu - 7 **10.00**  ·  Marc Guiu - 8 **17.00**  ·  Samba Konate - 1 **1.02**  ·  Abdoul Kone - 1 **1.53**  ·  Abdoul Kone - 2 **3.40**  ·  Samba Konate - 2 **1.12**  ·  Abdoul Kone - 3 **9.00**  ·  Samba Konate - 3 **1.40**  ·  Samba Konate - 4 **1.91**  ·  Samba Konate - 5 **3.00**  ·  Samba Konate - 6 **5.00**  ·  Abdoul Kone - 4 **21.00**  ·  Samba Konate - 7 **10.00**  ·  Samba Konate - 8 **17.00**  ·  Johan Bakayoko - 10 **21.00**  ·  Tidiam Gomis - 8 **21.00**  ·  Benno Kaltefleiter - 1 **1.20**  ·  Benno Kaltefleiter - 2 **1.83**  ·  Benno Kaltefleiter - 3 **3.75**  ·  Benno Kaltefleiter - 4 **8.00**  ·  Benno Kaltefleiter - 5 **19.00**  ·  Christoph Baumgartner - 1 **1.02**  ·  Christoph Baumgartner - 2 **1.14**  ·  Christoph Baumgartner - 3 **1.50**  ·  Christoph Baumgartner - 4 **2.10**  ·  Christoph Baumgartner - 5 **3.50**  ·  Christoph Baumgartner - 6 **6.00**  ·  Christoph Baumgartner - 7 **11.00**  ·  Christoph Baumgartner - 8 **21.00**
@@ -59,53 +59,53 @@ _Actualizadas: 04/12 21:23_
 ## Estadísticas de equipo
 | | 1. FC Köln (total) | 1. FC Köln en casa | RB Leipzig (total) | RB Leipzig fuera |
 |---|---|---|---|---|
-| Partidos analizados | 14 | 7 | 19 | 11 |
-| Forma (últimos 5) | DVEDE | VDVEV | VEVVV | VEVVV |
-| Balance | 5V 4E 5D | 4V 2E 1D | 12V 1E 6D | 5V 1E 5D |
-| Goles a favor / partido | 1,79 | 2,43 | 2,89 | 2,36 |
-| Goles en contra / partido | 1,50 | 0,86 | 1,74 | 2,45 |
-| Goles a favor 1ª parte | 0,57 | 0,86 | 1,00 | 0,64 |
-| Goles a favor 2ª parte | 1,21 | 1,57 | 1,89 | 1,73 |
-| Goles en contra 1ª parte | 0,71 | 0,43 | 0,79 | 1,18 |
-| Goles en contra 2ª parte | 0,79 | 0,43 | 0,95 | 1,27 |
-| Más de 1,5 goles | 86% | 86% | 95% | 100% |
-| Más de 2,5 goles | 64% | 71% | 84% | 82% |
-| Más de 3,5 goles | 36% | 43% | 74% | 73% |
-| Ambos marcan | 71% | 57% | 58% | 73% |
-| Portería a cero | 21% | 43% | 37% | 18% |
-| Se queda sin marcar | 14% | 14% | 5% | 9% |
-| xG a favor | 1,77 | 1,90 | 2,25 | 2,16 |
-| xG en contra | 1,59 | 1,41 | 1,69 | 1,99 |
-| Tiros / partido | 14,6 | 15,9 | 17,5 | 17,4 |
-| Tiros a puerta / partido | 5,1 | 6,3 | 6,7 | 6,2 |
-| Tiros recibidos | 14,5 | 15,6 | 13,4 | 14,5 |
-| Tiros a puerta recibidos | 5,0 | 5,0 | 5,5 | 6,0 |
-| Posesión media % | 50 | 48 | 53 | 54 |
-| Córners a favor | 5,1 | 5,1 | 5,8 | 6,3 |
-| Córners en contra | 5,6 | 6,1 | 5,5 | 5,4 |
+| Partidos analizados | 15 | 7 | 20 | 11 |
+| Forma (últimos 5) | DDVED | VDVEV | DVEVV | VEVVV |
+| Balance | 5V 4E 6D | 4V 2E 1D | 12V 1E 7D | 5V 1E 5D |
+| Goles a favor / partido | 1,67 | 2,43 | 2,80 | 2,36 |
+| Goles en contra / partido | 1,53 | 0,86 | 1,80 | 2,45 |
+| Goles a favor 1ª parte | 0,53 | 0,86 | 1,00 | 0,64 |
+| Goles a favor 2ª parte | 1,13 | 1,57 | 1,80 | 1,73 |
+| Goles en contra 1ª parte | 0,67 | 0,43 | 0,80 | 1,18 |
+| Goles en contra 2ª parte | 0,87 | 0,43 | 1,00 | 1,27 |
+| Más de 1,5 goles | 87% | 86% | 95% | 100% |
+| Más de 2,5 goles | 60% | 71% | 85% | 82% |
+| Más de 3,5 goles | 33% | 43% | 75% | 73% |
+| Ambos marcan | 67% | 57% | 60% | 73% |
+| Portería a cero | 20% | 43% | 35% | 18% |
+| Se queda sin marcar | 20% | 14% | 5% | 9% |
+| xG a favor | 1,72 | 1,90 | 2,19 | 2,16 |
+| xG en contra | 1,56 | 1,41 | 1,71 | 1,99 |
+| Tiros / partido | 14,1 | 15,9 | 17,6 | 17,4 |
+| Tiros a puerta / partido | 4,9 | 6,3 | 6,7 | 6,2 |
+| Tiros recibidos | 14,7 | 15,6 | 13,6 | 14,5 |
+| Tiros a puerta recibidos | 5,1 | 5,0 | 5,6 | 6,0 |
+| Posesión media % | 50 | 48 | 54 | 54 |
+| Córners a favor | 4,9 | 5,1 | 5,8 | 6,3 |
+| Córners en contra | 5,7 | 6,1 | 5,5 | 5,4 |
 | Córners a favor 1ª parte | 2,6 | 2,6 | 2,5 | 2,8 |
-| Córners a favor 2ª parte | 2,5 | 2,6 | 3,2 | 3,3 |
-| Córners totales del partido | 10,8 | 11,3 | 11,4 | 11,6 |
+| Córners a favor 2ª parte | 2,3 | 2,6 | 3,2 | 3,3 |
+| Córners totales del partido | 10,7 | 11,3 | 11,4 | 11,6 |
 | Córners totales 1ª parte | 5,4 | 5,4 | 4,8 | 4,6 |
-| Córners totales 2ª parte | 5,4 | 5,9 | 6,4 | 6,7 |
-| Más de 8,5 córners | 64% | 71% | 74% | 73% |
-| Más de 9,5 córners | 64% | 71% | 63% | 64% |
-| Más de 10,5 córners | 50% | 71% | 53% | 55% |
-| Faltas cometidas | 9,4 | 9,0 | 11,2 | 10,6 |
-| Faltas recibidas | 11,2 | 13,3 | 12,2 | 12,4 |
-| Amarillas propias | 2,0 | 1,9 | 1,5 | 1,5 |
-| Amarillas del rival | 2,2 | 2,6 | 1,8 | 1,7 |
-| Rojas / partido | 0,00 | 0,00 | 0,11 | 0,18 |
+| Córners totales 2ª parte | 5,3 | 5,9 | 6,5 | 6,7 |
+| Más de 8,5 córners | 67% | 71% | 75% | 73% |
+| Más de 9,5 córners | 60% | 71% | 65% | 64% |
+| Más de 10,5 córners | 47% | 71% | 55% | 55% |
+| Faltas cometidas | 9,3 | 9,0 | 11,1 | 10,6 |
+| Faltas recibidas | 10,9 | 13,3 | 12,4 | 12,4 |
+| Amarillas propias | 2,0 | 1,9 | 1,4 | 1,5 |
+| Amarillas del rival | 2,2 | 2,6 | 1,9 | 1,7 |
+| Rojas / partido | 0,00 | 0,00 | 0,10 | 0,18 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles 1. FC Köln | Recibe 1. FC Köln | Tarjetas 1. FC Köln | Goles RB Leipzig | Recibe RB Leipzig | Tarjetas RB Leipzig |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 4 | 1 | 6 | 6 | 4 |
+| 1-15' | 3 | 4 | 1 | 7 | 7 | 4 |
 | 16-30' | 3 | 2 | 0 | 4 | 2 | 5 |
-| 31-45' | 2 | 4 | 5 | 9 | 7 | 4 |
+| 31-45' | 2 | 4 | 6 | 9 | 7 | 4 |
 | 46-60' | 4 | 2 | 8 | 8 | 8 | 4 |
-| 61-75' | 5 | 5 | 4 | 9 | 3 | 7 |
-| 76-90' | 8 | 4 | 10 | 19 | 7 | 9 |
+| 61-75' | 5 | 6 | 4 | 9 | 3 | 7 |
+| 76-90' | 8 | 5 | 12 | 19 | 9 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -123,67 +123,67 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de 1. FC Köln
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Bundesliga | FC Augsburg 2-0 1. FC Köln | fuera | 2-7 | 7 (3) - 17 (7) | 2-2 |
 | 2026-12-01 | DFB-Pokal | Holstein Kiel 5-2 1. FC Köln | fuera | 9-4 | 13 (2) - 13 (8) | 1-3 |
 | 2026-11-28 | Bundesliga | 1. FC Köln 5-0 SV Elversberg | casa | 5-10 | 19 (6) - 24 (6) | 1-1 |
 | 2026-11-20 | Bundesliga | Bayern München 1-1 1. FC Köln | fuera | 0-5 | 7 (4) - 17 (1) | 2-1 |
 | 2026-11-08 | Bundesliga | 1. FC Köln 1-2 Bayer Leverkusen | casa | 2-6 | 12 (6) - 14 (8) | 6-5 |
 | 2026-11-01 | Bundesliga | Union Berlin 1-1 1. FC Köln | fuera | 6-2 | 14 (2) - 5 (2) | 3-4 |
-| 2026-10-27 | DFB-Pokal | 1. FC Köln 5-0 Union Berlin | casa | 3-4 | 14 (8) - 17 (4) | 1-3 |
 
 ## Jugadores de 1. FC Köln
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Jahmai Simpson-Pusey | D | 14 | 1260 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 5 | 14 | 1,0 | 3 | 0 |
-| M. Schwäbe | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
-| T. Krauß | M | 14 | 1149 | 0 | 0 | 5 | 0,4 | 2 | 0,1 | 14 | 17 | 1,2 | 4 | 0 |
-| S. El Mala | F | 13 | 1016 | 8 | 2 | 48 | 3,7 | 16 | 1,2 | 11 | 11 | 0,8 | 1 | 0 |
-| L. Maina | M | 14 | 966 | 3 | 4 | 13 | 0,9 | 8 | 0,6 | 5 | 17 | 1,2 | 3 | 0 |
-| M. Bülter | F | 14 | 869 | 4 | 2 | 19 | 1,4 | 12 | 0,9 | 10 | 26 | 1,9 | 1 | 0 |
-| B. Sosa | D | 10 | 827 | 0 | 3 | 5 | 0,5 | 3 | 0,3 | 6 | 5 | 0,5 | 2 | 0 |
-| M. Moore | M | 12 | 813 | 1 | 1 | 22 | 1,8 | 7 | 0,6 | 8 | 10 | 0,8 | 1 | 0 |
-| L. Lochoshvili | D | 10 | 801 | 0 | 0 | 5 | 0,5 | 0 | 0,0 | 9 | 8 | 0,8 | 1 | 0 |
-| Í. Bergmann Jóhannesson | M | 14 | 723 | 4 | 0 | 8 | 0,6 | 6 | 0,4 | 9 | 2 | 0,1 | 2 | 0 |
-| S. Sebulonsen | M | 10 | 706 | 1 | 0 | 7 | 0,7 | 4 | 0,4 | 5 | 4 | 0,4 | 1 | 0 |
-| Paul Michael Junior Okon-Engstler | M | 12 | 647 | 0 | 0 | 4 | 0,3 | 0 | 0,0 | 11 | 4 | 0,3 | 3 | 0 |
+| Jahmai Simpson-Pusey | D | 15 | 1350 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 6 | 15 | 1,0 | 3 | 0 |
+| M. Schwäbe | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| T. Krauß | M | 15 | 1163 | 0 | 0 | 5 | 0,3 | 2 | 0,1 | 14 | 17 | 1,1 | 4 | 0 |
+| S. El Mala | F | 14 | 1106 | 8 | 2 | 51 | 3,6 | 18 | 1,3 | 11 | 13 | 0,9 | 2 | 0 |
+| L. Maina | M | 15 | 989 | 3 | 4 | 13 | 0,9 | 8 | 0,5 | 6 | 17 | 1,1 | 3 | 0 |
+| M. Bülter | F | 15 | 936 | 4 | 2 | 20 | 1,3 | 12 | 0,8 | 10 | 26 | 1,7 | 1 | 0 |
+| B. Sosa | D | 11 | 917 | 0 | 3 | 5 | 0,5 | 3 | 0,3 | 6 | 5 | 0,5 | 2 | 0 |
+| L. Lochoshvili | D | 11 | 891 | 0 | 0 | 5 | 0,5 | 0 | 0,0 | 9 | 8 | 0,7 | 1 | 0 |
+| M. Moore | M | 13 | 880 | 1 | 1 | 23 | 1,8 | 7 | 0,5 | 9 | 10 | 0,8 | 1 | 0 |
+| Í. Bergmann Jóhannesson | M | 15 | 813 | 4 | 0 | 8 | 0,5 | 6 | 0,4 | 10 | 3 | 0,2 | 2 | 0 |
+| S. Sebulonsen | D | 11 | 790 | 1 | 0 | 7 | 0,6 | 4 | 0,4 | 5 | 4 | 0,4 | 1 | 0 |
+| Paul Michael Junior Okon-Engstler | M | 13 | 730 | 0 | 0 | 4 | 0,3 | 0 | 0,0 | 13 | 4 | 0,3 | 3 | 0 |
 | J. Schmied | D | 11 | 630 | 0 | 1 | 4 | 0,4 | 1 | 0,1 | 9 | 3 | 0,3 | 1 | 0 |
 | A. Castro-Montes | M | 10 | 526 | 0 | 1 | 4 | 0,4 | 0 | 0,0 | 3 | 2 | 0,2 | 1 | 0 |
 | G. Mensah | D | 6 | 418 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 9 | 2 | 0,3 | 2 | 0 |
+| J. Thielmann | M | 10 | 364 | 0 | 0 | 6 | 0,6 | 1 | 0,1 | 1 | 7 | 0,7 | 0 | 0 |
+| R. Ache | F | 8 | 332 | 1 | 1 | 8 | 1,0 | 4 | 0,5 | 4 | 6 | 0,8 | 1 | 0 |
 | Ellyes Skhiri | M | 6 | 310 | 0 | 2 | 2 | 0,3 | 1 | 0,2 | 6 | 2 | 0,3 | 1 | 0 |
-| R. Ache | F | 7 | 309 | 1 | 1 | 7 | 1,0 | 3 | 0,4 | 3 | 6 | 0,9 | 1 | 0 |
-| J. Thielmann | M | 9 | 288 | 0 | 0 | 5 | 0,6 | 1 | 0,1 | 1 | 5 | 0,6 | 0 | 0 |
 | Thijs Dallinga | F | 4 | 168 | 2 | 0 | 7 | 1,8 | 4 | 1,0 | 2 | 3 | 0,8 | 0 | 0 |
 | R. Zieler | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 
 ## Últimos partidos de RB Leipzig
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Bundesliga | RB Leipzig 1-3 FSV Mainz 05 | casa | 6-6 | 18 (6) - 17 (7) | 0-2 |
 | 2026-12-02 | DFB-Pokal | Bayer Leverkusen 4-5 RB Leipzig | fuera | 10-11 | 18 (7) - 21 (4) | 1-5 |
 | 2026-11-29 | Bundesliga | SC Freiburg 2-2 RB Leipzig | fuera | 4-4 | 16 (6) - 13 (3) | 3-0 |
 | 2026-11-24 | Champions League | RB Leipzig 3-1 Lens | casa | 8-4 | 15 (6) - 11 (3) | 1-4 |
 | 2026-11-21 | Bundesliga | Union Berlin 1-5 RB Leipzig | fuera | 8-4 | 32 (10) - 13 (8) | 2-2 |
 | 2026-11-07 | Bundesliga | RB Leipzig 5-2 FC Augsburg | casa | 2-2 | 17 (7) - 13 (8) | 1-2 |
-| 2026-11-04 | Champions League | RB Leipzig 2-3 Manchester City | casa | 5-3 | 14 (6) - 12 (5) | 4-2 |
 
 ## Jugadores de RB Leipzig
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| W. Orbán | D | 19 | 1717 | 2 | 1 | 22 | 1,2 | 4 | 0,2 | 14 | 12 | 0,6 | 1 | 0 |
+| W. Orbán | D | 20 | 1807 | 2 | 1 | 23 | 1,1 | 4 | 0,2 | 14 | 14 | 0,7 | 1 | 0 |
 | D. Raum | D | 18 | 1601 | 2 | 4 | 7 | 0,4 | 6 | 0,3 | 17 | 5 | 0,3 | 2 | 0 |
-| A. Nusa | M | 19 | 1448 | 9 | 9 | 44 | 2,3 | 24 | 1,3 | 7 | 28 | 1,5 | 3 | 0 |
+| A. Nusa | M | 20 | 1482 | 9 | 9 | 46 | 2,3 | 25 | 1,2 | 7 | 29 | 1,4 | 3 | 0 |
 | M. Vandevoordt | G | 16 | 1434 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 0 | 0 |
+| N. El Aynaoui | M | 18 | 1350 | 0 | 1 | 14 | 0,8 | 2 | 0,1 | 16 | 17 | 0,9 | 5 | 0 |
 | E. Banzuzi | M | 18 | 1320 | 4 | 3 | 24 | 1,3 | 9 | 0,5 | 33 | 23 | 1,3 | 3 | 0 |
-| N. El Aynaoui | M | 17 | 1305 | 0 | 1 | 14 | 0,8 | 2 | 0,1 | 14 | 16 | 0,9 | 5 | 0 |
-| C. Lukeba | D | 14 | 1245 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 6 | 3 | 0,2 | 1 | 0 |
-| B. Gruda | M | 17 | 1167 | 3 | 7 | 25 | 1,5 | 11 | 0,6 | 23 | 27 | 1,6 | 3 | 1 |
+| C. Lukeba | D | 15 | 1280 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 6 | 4 | 0,3 | 1 | 0 |
+| B. Gruda | F | 18 | 1201 | 3 | 7 | 27 | 1,5 | 11 | 0,6 | 23 | 27 | 1,5 | 3 | 1 |
 | R. Baku | D | 17 | 1163 | 5 | 0 | 22 | 1,3 | 12 | 0,7 | 14 | 16 | 0,9 | 1 | 0 |
-| T. Gomis | F | 19 | 933 | 4 | 5 | 35 | 1,8 | 11 | 0,6 | 5 | 19 | 1,0 | 0 | 0 |
-| Rômulo | F | 15 | 932 | 6 | 0 | 24 | 1,6 | 14 | 0,9 | 12 | 12 | 0,8 | 0 | 0 |
-| C. Nkunku | F | 15 | 867 | 7 | 5 | 20 | 1,3 | 14 | 0,9 | 16 | 17 | 1,1 | 1 | 0 |
-| N. Seiwald | M | 16 | 692 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 14 | 1 | 0,1 | 1 | 1 |
-| R. Reitz | M | 14 | 570 | 3 | 1 | 7 | 0,5 | 4 | 0,3 | 7 | 14 | 1,0 | 2 | 0 |
-| B. Henrichs | D | 14 | 520 | 1 | 1 | 5 | 0,4 | 1 | 0,1 | 8 | 7 | 0,5 | 1 | 0 |
-| M. Estève | D | 8 | 473 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
-| C. Baumgartner | M | 10 | 405 | 5 | 1 | 18 | 1,8 | 7 | 0,7 | 8 | 5 | 0,5 | 3 | 0 |
-| A. MaksimoviÄ | M | 9 | 347 | 2 | 1 | 4 | 0,4 | 3 | 0,3 | 2 | 1 | 0,1 | 0 | 0 |
-| Ø. Nyland | G | 3 | 300 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,7 | 1 | 0 |
-| Max Finkgräfe | D | 5 | 171 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 3 | 5 | 1,0 | 0 | 0 |
+| Rômulo | F | 16 | 1022 | 6 | 0 | 26 | 1,6 | 15 | 0,9 | 13 | 12 | 0,8 | 0 | 0 |
+| T. Gomis | M | 20 | 989 | 4 | 5 | 38 | 1,9 | 13 | 0,7 | 5 | 19 | 0,9 | 0 | 0 |
+| C. Nkunku | M | 16 | 941 | 7 | 5 | 21 | 1,3 | 14 | 0,9 | 18 | 19 | 1,2 | 1 | 0 |
+| N. Seiwald | M | 17 | 737 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 14 | 1 | 0,1 | 1 | 1 |
+| R. Reitz | M | 15 | 660 | 4 | 1 | 9 | 0,6 | 5 | 0,3 | 8 | 18 | 1,2 | 2 | 0 |
+| B. Henrichs | D | 15 | 610 | 1 | 1 | 8 | 0,5 | 2 | 0,1 | 9 | 8 | 0,5 | 1 | 0 |
+| M. Estève | D | 9 | 528 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
+| C. Baumgartner | M | 11 | 421 | 5 | 1 | 18 | 1,6 | 7 | 0,6 | 8 | 5 | 0,5 | 3 | 0 |
+| A. MaksimoviÄ | M | 10 | 403 | 2 | 2 | 4 | 0,4 | 3 | 0,3 | 2 | 3 | 0,3 | 0 | 0 |
+| Ø. Nyland | G | 4 | 390 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,5 | 1 | 0 |
+| Max Finkgräfe | D | 6 | 261 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 4 | 6 | 1,0 | 0 | 0 |

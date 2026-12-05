@@ -1,10 +1,10 @@
 # Folgore Caratese – Albinoleffe
 **Serie C** · Girone A - 17 · 06/12/2026 14:30 (hora España) · Sportitalia Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:23_
+_Actualizadas: 05/12 21:25_
 
 - **1X2:** 1 **2.80**  ·  X **3.10**  ·  2 **2.25**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.28**  ·  X2 **1.33**
@@ -26,6 +26,8 @@ _Actualizadas: 05/12 15:23_
     - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **5.00** · menos **1.14**
+- **Córners más/menos:**
+    - 9,5: más **1.90** · menos **1.90**
 - **1X2 descanso:** 1 **3.40**  ·  X **2.10**  ·  2 **2.88**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -39,6 +41,8 @@ _Actualizadas: 05/12 15:23_
 - **Win Both Halves:** 1 **11.00**  ·  2 **8.00**
 - **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.00**  ·  Home/No **5.00**  ·  Draw/No **9.50**  ·  Away/No **4.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.25**
+- **Total Corners (1st Half):**
+    - 4,5: más **2.02** · menos **1.78**
 
 ## Estadísticas de equipo
 | | Folgore Caratese (total) | Folgore Caratese en casa | Albinoleffe (total) | Albinoleffe fuera |

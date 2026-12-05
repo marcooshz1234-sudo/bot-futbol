@@ -1,7 +1,7 @@
 # Hamburger SV – FC Schalke 04
 **Bundesliga** · Regular Season - 13 · 11/12/2026 20:30 (hora España) · Volksparkstadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:26_
@@ -54,53 +54,53 @@ _Actualizadas: 05/12 15:26_
 ## Estadísticas de equipo
 | | Hamburger SV (total) | Hamburger SV en casa | FC Schalke 04 (total) | FC Schalke 04 fuera |
 |---|---|---|---|---|
-| Partidos analizados | 13 | 6 | 13 | 8 |
-| Forma (últimos 5) | EDVDD | EVDVV | DEDDD | DDDED |
-| Balance | 5V 1E 7D | 3V 1E 2D | 2V 4E 7D | 2V 1E 5D |
-| Goles a favor / partido | 1,08 | 1,17 | 0,85 | 1,38 |
-| Goles en contra / partido | 2,08 | 1,67 | 1,77 | 2,50 |
-| Goles a favor 1ª parte | 0,38 | 0,33 | 0,15 | 0,25 |
-| Goles a favor 2ª parte | 0,69 | 0,83 | 0,69 | 1,12 |
-| Goles en contra 1ª parte | 0,69 | 0,50 | 0,77 | 1,00 |
-| Goles en contra 2ª parte | 1,38 | 1,17 | 1,00 | 1,50 |
-| Más de 1,5 goles | 77% | 67% | 62% | 88% |
-| Más de 2,5 goles | 69% | 67% | 46% | 75% |
-| Más de 3,5 goles | 54% | 50% | 23% | 38% |
-| Ambos marcan | 38% | 50% | 38% | 62% |
-| Portería a cero | 23% | 33% | 31% | 12% |
-| Se queda sin marcar | 46% | 33% | 62% | 38% |
-| xG a favor | 1,30 | 1,54 | 1,20 | 1,46 |
-| xG en contra | 1,72 | 1,83 | 2,24 | 2,32 |
-| Tiros / partido | 12,0 | 12,7 | 12,5 | 13,6 |
-| Tiros a puerta / partido | 4,0 | 4,8 | 4,2 | 5,2 |
-| Tiros recibidos | 16,8 | 16,8 | 15,1 | 15,9 |
-| Tiros a puerta recibidos | 5,5 | 4,8 | 6,2 | 6,9 |
-| Posesión media % | 42 | 43 | 44 | 49 |
+| Partidos analizados | 14 | 6 | 13 | 8 |
+| Forma (últimos 5) | VEDVD | EVDVV | DEDDD | DDDED |
+| Balance | 6V 1E 7D | 3V 1E 2D | 2V 4E 7D | 2V 1E 5D |
+| Goles a favor / partido | 1,14 | 1,17 | 0,85 | 1,38 |
+| Goles en contra / partido | 2,00 | 1,67 | 1,77 | 2,50 |
+| Goles a favor 1ª parte | 0,43 | 0,33 | 0,15 | 0,25 |
+| Goles a favor 2ª parte | 0,71 | 0,83 | 0,69 | 1,12 |
+| Goles en contra 1ª parte | 0,71 | 0,50 | 0,77 | 1,00 |
+| Goles en contra 2ª parte | 1,29 | 1,17 | 1,00 | 1,50 |
+| Más de 1,5 goles | 79% | 67% | 62% | 88% |
+| Más de 2,5 goles | 71% | 67% | 46% | 75% |
+| Más de 3,5 goles | 50% | 50% | 23% | 38% |
+| Ambos marcan | 43% | 50% | 38% | 62% |
+| Portería a cero | 21% | 33% | 31% | 12% |
+| Se queda sin marcar | 43% | 33% | 62% | 38% |
+| xG a favor | 1,44 | 1,54 | 1,20 | 1,46 |
+| xG en contra | 1,73 | 1,83 | 2,24 | 2,32 |
+| Tiros / partido | 12,1 | 12,7 | 12,5 | 13,6 |
+| Tiros a puerta / partido | 4,1 | 4,8 | 4,2 | 5,2 |
+| Tiros recibidos | 17,2 | 16,8 | 15,1 | 15,9 |
+| Tiros a puerta recibidos | 5,4 | 4,8 | 6,2 | 6,9 |
+| Posesión media % | 43 | 43 | 44 | 49 |
 | Córners a favor | 4,2 | 4,3 | 3,8 | 4,4 |
-| Córners en contra | 4,7 | 4,8 | 5,3 | 5,1 |
+| Córners en contra | 4,6 | 4,8 | 5,3 | 5,1 |
 | Córners a favor 1ª parte | 1,8 | 2,0 | 2,1 | 2,2 |
-| Córners a favor 2ª parte | 2,5 | 2,3 | 1,6 | 1,9 |
-| Córners totales del partido | 8,9 | 9,2 | 9,2 | 9,5 |
-| Córners totales 1ª parte | 4,5 | 4,8 | 4,5 | 4,9 |
-| Córners totales 2ª parte | 4,5 | 4,3 | 4,5 | 4,4 |
-| Más de 8,5 córners | 54% | 33% | 69% | 75% |
-| Más de 9,5 córners | 31% | 17% | 46% | 50% |
-| Más de 10,5 córners | 23% | 17% | 31% | 38% |
+| Córners a favor 2ª parte | 2,4 | 2,3 | 1,6 | 1,9 |
+| Córners totales del partido | 8,8 | 9,2 | 9,2 | 9,5 |
+| Córners totales 1ª parte | 4,4 | 4,8 | 4,5 | 4,9 |
+| Córners totales 2ª parte | 4,4 | 4,3 | 4,5 | 4,4 |
+| Más de 8,5 córners | 50% | 33% | 69% | 75% |
+| Más de 9,5 córners | 29% | 17% | 46% | 50% |
+| Más de 10,5 córners | 21% | 17% | 31% | 38% |
 | Faltas cometidas | 12,5 | 11,3 | 10,1 | 9,9 |
-| Faltas recibidas | 12,2 | 13,5 | 11,1 | 9,4 |
-| Amarillas propias | 1,7 | 1,5 | 1,6 | 2,0 |
-| Amarillas del rival | 1,8 | 1,8 | 1,7 | 1,9 |
+| Faltas recibidas | 11,9 | 13,5 | 11,1 | 9,4 |
+| Amarillas propias | 1,6 | 1,5 | 1,6 | 2,0 |
+| Amarillas del rival | 1,9 | 1,8 | 1,7 | 1,9 |
 | Rojas / partido | 0,00 | 0,00 | 0,08 | 0,12 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Hamburger SV | Recibe Hamburger SV | Tarjetas Hamburger SV | Goles FC Schalke 04 | Recibe FC Schalke 04 | Tarjetas FC Schalke 04 |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 2 | 2 | 0 | 2 | 1 |
-| 16-30' | 0 | 3 | 2 | 2 | 4 | 0 |
+| 16-30' | 1 | 4 | 2 | 2 | 4 | 0 |
 | 31-45' | 2 | 4 | 3 | 0 | 4 | 4 |
 | 46-60' | 4 | 5 | 4 | 2 | 3 | 2 |
-| 61-75' | 1 | 7 | 3 | 1 | 1 | 4 |
-| 76-90' | 4 | 6 | 9 | 6 | 9 | 11 |
+| 61-75' | 1 | 7 | 4 | 1 | 1 | 4 |
+| 76-90' | 5 | 6 | 9 | 6 | 9 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -118,36 +118,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Hamburger SV
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Bundesliga | Union Berlin 1-2 Hamburger SV | fuera | 4-3 | 14 (6) - 22 (4) | 1-2 |
 | 2026-11-28 | Bundesliga | Hamburger SV 0-0 Bayern München | casa | 4-4 | 9 (3) - 11 (0) | 3-0 |
 | 2026-11-22 | Bundesliga | Werder Bremen 4-0 Hamburger SV | fuera | 8-1 | 17 (2) - 18 (7) | 3-3 |
 | 2026-11-06 | Bundesliga | Hamburger SV 3-1 Borussia Mönchengladbach | casa | 5-3 | 18 (9) - 19 (6) | 1-1 |
 | 2026-11-01 | Bundesliga | Eintracht Frankfurt 3-1 Hamburger SV | fuera | 6-6 | 12 (3) - 15 (10) | 4-2 |
 | 2026-10-27 | DFB-Pokal | Hamburger SV 1-3 Eintracht Frankfurt | casa | 5-3 | 15 (6) - 12 (5) | 0-4 |
-| 2026-10-24 | Bundesliga | SC Paderborn 07 1-0 Hamburger SV | fuera | 3-6 | 8 (1) - 16 (6) | 2-1 |
 
 ## Jugadores de Hamburger SV
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Daniel Heuer Fernandes | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| D. Møller Wolfe | D | 11 | 971 | 0 | 0 | 6 | 0,5 | 4 | 0,4 | 11 | 12 | 1,1 | 1 | 0 |
-| M. Adeline | M | 12 | 858 | 0 | 0 | 7 | 0,6 | 1 | 0,1 | 20 | 3 | 0,2 | 1 | 0 |
-| S. Bornauw | D | 10 | 854 | 0 | 0 | 5 | 0,5 | 2 | 0,2 | 7 | 2 | 0,2 | 0 | 0 |
-| A. Grønbæk | F | 12 | 849 | 3 | 4 | 16 | 1,3 | 8 | 0,7 | 8 | 17 | 1,4 | 3 | 0 |
-| W. Omari | D | 10 | 827 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 8 | 0,8 | 4 | 0 |
-| Z. El Ouahdi | D | 10 | 719 | 0 | 1 | 10 | 1,0 | 3 | 0,3 | 5 | 9 | 0,9 | 2 | 0 |
-| N. Capaldo | D | 8 | 705 | 1 | 0 | 7 | 0,9 | 2 | 0,2 | 15 | 16 | 2,0 | 3 | 0 |
+| Daniel Heuer Fernandes | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| D. Møller Wolfe | M | 12 | 1061 | 0 | 0 | 7 | 0,6 | 5 | 0,4 | 11 | 12 | 1,0 | 1 | 0 |
+| M. Adeline | M | 13 | 948 | 0 | 0 | 7 | 0,5 | 1 | 0,1 | 22 | 3 | 0,2 | 1 | 0 |
+| S. Bornauw | D | 11 | 944 | 0 | 0 | 5 | 0,5 | 2 | 0,2 | 7 | 2 | 0,2 | 0 | 0 |
+| A. Grønbæk | M | 13 | 939 | 3 | 5 | 20 | 1,5 | 9 | 0,7 | 9 | 18 | 1,4 | 3 | 0 |
+| W. Omari | D | 11 | 917 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 8 | 0,7 | 4 | 0 |
+| Z. El Ouahdi | M | 11 | 809 | 0 | 1 | 10 | 0,9 | 3 | 0,3 | 6 | 11 | 1,0 | 2 | 0 |
+| N. Capaldo | M | 9 | 716 | 2 | 0 | 8 | 0,9 | 3 | 0,3 | 16 | 17 | 1,9 | 3 | 0 |
+| P. Daka | F | 11 | 653 | 0 | 1 | 17 | 1,5 | 5 | 0,5 | 8 | 12 | 1,1 | 0 | 0 |
 | A. Sambi Lokonga | M | 9 | 645 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 11 | 10 | 1,1 | 2 | 0 |
-| P. Daka | F | 10 | 579 | 0 | 1 | 16 | 1,6 | 4 | 0,4 | 6 | 11 | 1,1 | 0 | 0 |
 | S. Nandja | D | 7 | 541 | 1 | 0 | 5 | 0,7 | 1 | 0,1 | 6 | 1 | 0,1 | 3 | 0 |
 | Nicolai Remberg | M | 6 | 491 | 0 | 1 | 4 | 0,7 | 1 | 0,2 | 6 | 5 | 0,8 | 0 | 0 |
 | M. Muheim | M | 7 | 483 | 3 | 1 | 8 | 1,1 | 4 | 0,6 | 7 | 6 | 0,9 | 0 | 0 |
+| T. Moffi | F | 13 | 468 | 3 | 0 | 9 | 0,7 | 5 | 0,4 | 6 | 0 | 0,0 | 0 | 0 |
+| Fábio Vieira | M | 9 | 467 | 1 | 0 | 17 | 1,9 | 9 | 1,0 | 4 | 12 | 1,3 | 0 | 0 |
 | L. Lemke | M | 8 | 467 | 1 | 1 | 1 | 0,1 | 1 | 0,1 | 8 | 3 | 0,4 | 0 | 0 |
-| T. Moffi | F | 12 | 452 | 3 | 0 | 9 | 0,8 | 5 | 0,4 | 6 | 0 | 0,0 | 0 | 0 |
 | J. Torunarigha | D | 5 | 397 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 7 | 1 | 0,2 | 0 | 0 |
-| Fábio Vieira | M | 8 | 377 | 0 | 0 | 13 | 1,6 | 7 | 0,9 | 4 | 12 | 1,5 | 0 | 0 |
 | Otto Emerson Stange | F | 11 | 289 | 0 | 0 | 7 | 0,6 | 3 | 0,3 | 15 | 15 | 1,4 | 2 | 0 |
 | Y. Poulsen | F | 8 | 288 | 2 | 0 | 8 | 1,0 | 3 | 0,4 | 5 | 6 | 0,8 | 0 | 0 |
-| B. Nadir | M | 5 | 238 | 0 | 0 | 3 | 0,6 | 0 | 0,0 | 0 | 4 | 0,8 | 0 | 0 |
+| Alexander Røssing-Lelesiit | F | 8 | 276 | 0 | 0 | 8 | 1,0 | 2 | 0,2 | 8 | 10 | 1,2 | 1 | 0 |
 
 ## Últimos partidos de FC Schalke 04
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

@@ -1,10 +1,10 @@
 # Union Brescia – Juventus U23
 **Serie C** · Girone A - 17 · 06/12/2026 14:30 (hora España) · Stadio Mario Rigamonti
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:23_
+_Actualizadas: 05/12 21:26_
 
 - **1X2:** 1 **1.40**  ·  X **4.20**  ·  2 **6.25**
 - **Doble oportunidad:** 1X **1.08**  ·  12 **1.17**  ·  X2 **2.60**
@@ -29,6 +29,9 @@ _Actualizadas: 05/12 15:23_
     - 0,5: más **1.57** · menos **2.25**
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **9.00** · menos **1.04**
+- **Córners más/menos:**
+    - 9: más **1.80** · menos **2.00**
+    - 9,5: más **2.00** · menos **1.73**
 - **1X2 descanso:** 1 **1.91**  ·  X **2.50**  ·  2 **5.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**

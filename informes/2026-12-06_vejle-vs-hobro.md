@@ -1,10 +1,10 @@
 # Vejle – Hobro
 **1. Division** · Regular Season - 17 · 06/12/2026 14:00 (hora España) · Vejle Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:23_
+_Actualizadas: 05/12 21:25_
 
 - **1X2:** 1 **1.33**  ·  X **4.75**  ·  2 **9.00**
 - **Doble oportunidad:** 1X **1.07**  ·  12 **1.18**  ·  X2 **3.25**
@@ -22,7 +22,7 @@ _Actualizadas: 05/12 15:23_
 - **Goles del local:**
     - 0,5: más **1.07** · menos **9.00**
     - 1,5: más **1.40** · menos **2.75**
-    - 2,5: más **2.25** · menos **1.57**
+    - 2,5: más **2.20** · menos **1.62**
     - 3,5: más **4.33** · menos **1.20**
     - 4,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**

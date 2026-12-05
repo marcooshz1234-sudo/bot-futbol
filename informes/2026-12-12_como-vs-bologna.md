@@ -1,13 +1,13 @@
 # Como – Bologna
 **Serie A** · Regular Season - 15 · 12/12/2026 20:45 (hora España) · Stadio Giuseppe Sinigaglia
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:24_
+_Actualizadas: 05/12 21:28_
 
-- **1X2:** 1 **1.50**  ·  X **4.10**  ·  2 **5.75**
-- **Doble oportunidad:** 1X **1.14**  ·  12 **1.22**  ·  X2 **2.50**
+- **1X2:** 1 **1.53**  ·  X **4.00**  ·  2 **5.50**
+- **Doble oportunidad:** 1X **1.14**  ·  12 **1.22**  ·  X2 **2.38**
 - **Ambos marcan:** Sí **1.75**  ·  No **2.00**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
@@ -18,19 +18,21 @@ _Actualizadas: 04/12 21:24_
     - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.30** · menos **3.40**
-    - 1,5: más **2.38** · menos **1.53**
+    - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.00** · menos **1.12**
 - **Goles del local:**
     - 0,5: más **1.11** · menos **6.50**
-    - 1,5: más **1.53** · menos **2.38**
-    - 2,5: más **2.62** · menos **1.44**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
     - 3,5: más **6.00** · menos **1.12**
-    - 4,5: más **13.00** · menos **1.04**
 - **Goles del visitante:**
     - 0,5: más **1.53** · menos **2.38**
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **11.00** · menos **1.05**
-- **1X2 descanso:** 1 **2.00**  ·  X **2.50**  ·  2 **5.50**
+- **Córners más/menos:**
+    - 8,5: más **1.67** · menos **2.10**
+    - 9: más **1.92** · menos **1.88**
+- **1X2 descanso:** 1 **2.05**  ·  X **2.40**  ·  2 **5.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.18** · menos **4.50**
     - 1,5: más **1.83** · menos **1.83**
@@ -41,52 +43,53 @@ _Actualizadas: 04/12 21:24_
 - **To Win Either Half:** 1 **1.30**  ·  2 **3.00**
 - **To Score In Both Halves By Teams:** 1 **2.25**  ·  2 **6.00**
 - **Win Both Halves:** 1 **3.75**  ·  2 **23.00**
-- **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **5.50**  ·  Away/Yes **10.00**  ·  Home/No **2.62**  ·  Draw/No **15.00**  ·  Away/No **11.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **2.75**
+- **Results/Both Teams Score:** Home/Yes **3.20**  ·  Draw/Yes **5.00**  ·  Away/Yes **10.00**  ·  Home/No **2.62**  ·  Draw/No **13.00**  ·  Away/No **11.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **2.75**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.78**  ·  Menos de 4 **2.02**
 - **Away Player Shots On Target Total:** Martin Baturina **26.00**  ·  Rahim Alhassane **67.00**  ·  Mikel Amondarain **23.00**  ·  Torbjorn Heggem **34.00**  ·  Martin Vitik **19.00**  ·  Nicolas Paz **15.00**  ·  Matteo Papaccioli **26.00**  ·  Maxence Caqueret **41.00**  ·  Yan Couto **67.00**  ·  Alberto Dossena **10.00**  ·  Edoardo Goldaniga **13.00**  ·  Lucas Da Cunha **34.00**  ·  Marc-Oliver Kempf **12.00**  ·  Alex Valle **51.00**  ·  Adrian Lahdo **26.00**  ·  Eivind Helland **41.00**  ·  Nicolo Cambiaghi **51.00**  ·  Nicolo Casale **17.00**  ·  Maximo Perrone **126.00**  ·  Jacobo Ramon **11.00**  ·  Mattia Liberali **29.00**  ·  Marco Libra **67.00**  ·  Zebedee Kennedy **12.00**  ·  Lewis Ferguson **23.00**  ·  Luis Milla **81.00**  ·  Luca Lo Monaco **29.00**  ·  Jay Enem **12.00**  ·  Tommaso Pobega **23.00**  ·  Artem Dovbyk **12.00**  ·  Arthur Theate **23.00**  ·  Jens Odgaard **26.00**  ·  Juan Miranda **51.00**  ·  Lorenzo De Silvestri **34.00**  ·  Nikola Moro **81.00**  ·  Oussama El Azzouzi **67.00**  ·  Riccardo Orsolini **23.00**  ·  Nadir Zortea **81.00**  ·  Roberto Piccoli **11.00**  ·  Samuel Mbangula **51.00**  ·  Willy Kambwala **15.00**  ·  Matteo Darmian **81.00**  ·  Samuele Ricci **41.00**  ·  Anastasios Douvikas **13.00**  ·  Ivan Smolcic **23.00**  ·  Kaiki **29.00**  ·  Federico Bernardeschi **81.00**
-- **Home Player Shots:** Willy Kambwala - 1 **2.00**  ·  Willy Kambwala - 2 **5.50**  ·  Willy Kambwala - 3 **19.00**  ·  Martin Baturina - 1 **1.01**  ·  Mattia Liberali - 1 **1.07**  ·  Lucas Da Cunha - 1 **1.05**  ·  Kaiki - 1 **1.18**  ·  Luis Milla - 1 **1.11**  ·  Maxence Caqueret - 1 **1.12**  ·  Jacobo Ramon - 1 **1.22**  ·  Adrian Lahdo - 1 **1.25**  ·  Alberto Dossena - 1 **1.36**  ·  Alex Valle - 1 **1.40**  ·  Maximo Perrone - 1 **1.40**  ·  Marc-Oliver Kempf - 1 **1.40**  ·  Edoardo Goldaniga - 1 **1.67**  ·  Yan Couto - 1 **1.57**  ·  Ivan Smolcic - 1 **1.80**  ·  Nicolas Paz - 2 **1.01**  ·  Anastasios Douvikas - 2 **1.04**  ·  Martin Baturina - 2 **1.10**  ·  Mattia Liberali - 2 **1.36**  ·  Lucas Da Cunha - 2 **1.30**  ·  Kaiki - 2 **1.83**  ·  Luis Milla - 2 **1.53**  ·  Maxence Caqueret - 2 **1.57**  ·  Jacobo Ramon - 2 **2.00**  ·  Adrian Lahdo - 2 **2.10**  ·  Alberto Dossena - 2 **2.62**  ·  Alex Valle - 2 **2.62**  ·  Maximo Perrone - 2 **2.62**  ·  Marc-Oliver Kempf - 2 **2.62**  ·  Edoardo Goldaniga - 2 **4.00**  ·  Yan Couto - 2 **3.50**  ·  Ivan Smolcic - 2 **4.33**  ·  Nicolas Paz - 3 **1.07**  ·  Anastasios Douvikas - 3 **1.17**  ·  Martin Baturina - 3 **1.30**  ·  Mattia Liberali - 3 **2.00**  ·  Lucas Da Cunha - 3 **1.83**  ·  Kaiki - 3 **3.40**  ·  Luis Milla - 3 **2.50**  ·  Maxence Caqueret - 3 **2.62**  ·  Jacobo Ramon - 3 **4.00**  ·  Adrian Lahdo - 3 **4.33**  ·  Alberto Dossena - 3 **6.00**  ·  Alex Valle - 3 **6.00**  ·  Maximo Perrone - 3 **6.00**  ·  Marc-Oliver Kempf - 3 **6.50**  ·  Edoardo Goldaniga - 3 **11.00**  ·  Yan Couto - 3 **10.00**  ·  Nicolas Paz - 4 **1.20**  ·  Anastasios Douvikas - 4 **1.40**  ·  Martin Baturina - 4 **1.73**  ·  Mattia Liberali - 4 **3.50**  ·  Lucas Da Cunha - 4 **3.25**  ·  Kaiki - 4 **7.00**  ·  Luis Milla - 4 **4.50**  ·  Maxence Caqueret - 4 **5.50**  ·  Jacobo Ramon - 4 **9.00**  ·  Nicolas Paz - 5 **1.44**  ·  Anastasios Douvikas - 5 **1.83**  ·  Martin Baturina - 5 **2.62**  ·  Mattia Liberali - 5 **7.00**  ·  Nicolas Paz - 6 **1.83**  ·  Anastasios Douvikas - 6 **2.75**  ·  Martin Baturina - 6 **4.00**  ·  Nicolas Paz - 7 **2.62**  ·  Anastasios Douvikas - 7 **4.33**  ·  Nicolas Paz - 8 **4.00**  ·  Nicolas Paz - 9 **6.50**  ·  Samuele Ricci - 1 **1.18**  ·  Samuele Ricci - 2 **1.83**  ·  Samuele Ricci - 3 **3.40**  ·  Samuele Ricci - 4 **7.00**  ·  Samuele Ricci - 5 **17.00**  ·  Ivan Smolcic - 3 **13.00**  ·  Alex Valle - 4 **15.00**  ·  Adrian Lahdo - 4 **10.00**  ·  Yan Couto - 4 **21.00**  ·  Maximo Perrone - 4 **15.00**  ·  Alberto Dossena - 4 **15.00**  ·  Marc-Oliver Kempf - 4 **17.00**  ·  Kaiki - 5 **17.00**  ·  Adrian Lahdo - 5 **21.00**  ·  Maxence Caqueret - 5 **11.00**  ·  Jacobo Ramon - 5 **21.00**  ·  Lucas Da Cunha - 5 **5.50**  ·  Anastasios Douvikas - 8 **7.00**  ·  Luis Milla - 5 **10.00**  ·  Mattia Liberali - 6 **15.00**  ·  Martin Baturina - 7 **7.00**  ·  Martin Baturina - 8 **13.00**  ·  Nicolas Paz - 10 **11.00**  ·  Lucas Da Cunha - 6 **11.00**  ·  Nicolas Paz - 11 **19.00**  ·  Maxence Caqueret - 6 **21.00**  ·  Luis Milla - 6 **21.00**  ·  Lucas Da Cunha - 7 **21.00**  ·  Mattia Liberali - 7 **21.00**  ·  Anastasios Douvikas - 9 **13.00**  ·  Martin Baturina - 9 **21.00**  ·  Anastasios Douvikas - 10 **21.00**  ·  Zebedee Kennedy - 1 **1.05**  ·  Matteo Papaccioli - 1 **1.25**  ·  Federico Grilli - 1 **1.36**  ·  Cristiano De Paoli - 1 **1.73**  ·  Zebedee Kennedy - 2 **1.28**  ·  Matteo Papaccioli - 2 **2.10**  ·  Federico Grilli - 2 **2.62**  ·  Cristiano De Paoli - 2 **4.33**  ·  Zebedee Kennedy - 3 **1.83**  ·  Matteo Papaccioli - 3 **4.33**  ·  Federico Grilli - 3 **6.00**  ·  Cristiano De Paoli - 3 **13.00**  ·  Zebedee Kennedy - 4 **3.00**  ·  Matteo Papaccioli - 4 **10.00**  ·  Federico Grilli - 4 **15.00**  ·  Zebedee Kennedy - 5 **5.50**  ·  Matteo Papaccioli - 5 **21.00**  ·  Zebedee Kennedy - 6 **11.00**  ·  Zebedee Kennedy - 7 **21.00**
-- **Away Player Shots:** Samuel Mbangula - 1 **1.40**  ·  Samuel Mbangula - 2 **2.62**  ·  Samuel Mbangula - 3 **6.00**  ·  Samuel Mbangula - 4 **15.00**  ·  Arthur Theate - 1 **1.91**  ·  Arthur Theate - 2 **5.50**  ·  Arthur Theate - 3 **17.00**  ·  Roberto Piccoli - 1 **1.02**  ·  Jens Odgaard - 1 **1.18**  ·  Riccardo Orsolini - 1 **1.07**  ·  Federico Bernardeschi - 1 **1.08**  ·  Artem Dovbyk - 1 **1.10**  ·  Nicolo Cambiaghi - 1 **1.28**  ·  Tommaso Pobega - 1 **1.44**  ·  Lewis Ferguson - 1 **1.44**  ·  Nikola Moro - 1 **1.57**  ·  Mikel Amondarain - 1 **1.73**  ·  Marco Libra - 1 **1.57**  ·  Nadir Zortea - 1 **1.67**  ·  Juan Miranda - 1 **2.00**  ·  Nicolo Casale - 1 **2.00**  ·  Oussama El Azzouzi - 1 **2.00**  ·  Rahim Alhassane - 1 **2.00**  ·  Eivind Helland - 1 **2.10**  ·  Torbjorn Heggem - 1 **2.38**  ·  Martin Vitik - 1 **2.38**  ·  Lorenzo De Silvestri - 1 **2.38**  ·  Roberto Piccoli - 2 **1.17**  ·  Jens Odgaard - 2 **1.80**  ·  Riccardo Orsolini - 2 **1.36**  ·  Federico Bernardeschi - 2 **1.44**  ·  Artem Dovbyk - 2 **1.44**  ·  Nicolo Cambiaghi - 2 **2.20**  ·  Tommaso Pobega - 2 **3.00**  ·  Lewis Ferguson - 2 **2.75**  ·  Nikola Moro - 2 **3.50**  ·  Mikel Amondarain - 2 **4.33**  ·  Marco Libra - 2 **3.50**  ·  Nadir Zortea - 2 **4.00**  ·  Juan Miranda - 2 **5.50**  ·  Nicolo Casale - 2 **5.50**  ·  Oussama El Azzouzi - 2 **5.50**  ·  Rahim Alhassane - 2 **6.00**  ·  Eivind Helland - 2 **6.00**  ·  Torbjorn Heggem - 2 **8.00**  ·  Martin Vitik - 2 **8.00**  ·  Lorenzo De Silvestri - 2 **8.00**  ·  Roberto Piccoli - 3 **1.50**  ·  Jens Odgaard - 3 **3.40**  ·  Riccardo Orsolini - 3 **2.00**  ·  Federico Bernardeschi - 3 **2.25**  ·  Artem Dovbyk - 3 **2.25**  ·  Nicolo Cambiaghi - 3 **4.50**  ·  Tommaso Pobega - 3 **7.00**  ·  Lewis Ferguson - 3 **7.00**  ·  Nikola Moro - 3 **10.00**  ·  Mikel Amondarain - 3 **13.00**  ·  Marco Libra - 3 **10.00**  ·  Nadir Zortea - 3 **11.00**  ·  Juan Miranda - 3 **19.00**  ·  Nicolo Casale - 3 **19.00**  ·  Oussama El Azzouzi - 3 **19.00**  ·  Rahim Alhassane - 3 **19.00**  ·  Eivind Helland - 3 **19.00**  ·  Torbjorn Heggem - 3 **21.00**  ·  Martin Vitik - 3 **21.00**  ·  Lorenzo De Silvestri - 3 **21.00**  ·  Roberto Piccoli - 4 **2.10**  ·  Jens Odgaard - 4 **7.00**  ·  Riccardo Orsolini - 4 **3.50**  ·  Federico Bernardeschi - 4 **4.00**  ·  Artem Dovbyk - 4 **4.00**  ·  Nicolo Cambiaghi - 4 **11.00**  ·  Tommaso Pobega - 4 **19.00**  ·  Lewis Ferguson - 4 **17.00**  ·  Nikola Moro - 4 **21.00**  ·  Marco Libra - 4 **21.00**  ·  Roberto Piccoli - 5 **3.50**  ·  Jens Odgaard - 5 **15.00**  ·  Riccardo Orsolini - 5 **6.50**  ·  Federico Bernardeschi - 5 **8.00**  ·  Artem Dovbyk - 5 **9.00**  ·  Nicolo Cambiaghi - 5 **21.00**  ·  Roberto Piccoli - 6 **6.00**  ·  Riccardo Orsolini - 6 **13.00**  ·  Federico Bernardeschi - 6 **17.00**  ·  Artem Dovbyk - 6 **17.00**  ·  Roberto Piccoli - 7 **11.00**  ·  Riccardo Orsolini - 7 **21.00**  ·  Roberto Piccoli - 8 **21.00**  ·  Jay Enem - 1 **1.05**  ·  Jay Enem - 2 **1.28**  ·  Jay Enem - 3 **1.83**  ·  Jay Enem - 4 **3.00**  ·  Jay Enem - 5 **5.50**  ·  Jay Enem - 6 **11.00**  ·  Jay Enem - 7 **21.00**  ·  Matteo Darmian - 1 **2.00**  ·  Matteo Darmian - 2 **5.50**  ·  Matteo Darmian - 3 **19.00**  ·  Luca Lo Monaco - 1 **1.36**  ·  Luca Lo Monaco - 2 **2.62**  ·  Luca Lo Monaco - 3 **6.00**  ·  Luca Lo Monaco - 4 **15.00**
-- **Anytime Goal Scorer:** Martin Baturina **2.88**  ·  Rahim Alhassane **15.00**  ·  Mikel Amondarain **12.00**  ·  Torbjorn Heggem **17.00**  ·  Martin Vitik **15.00**  ·  Nicolas Paz **2.40**  ·  Matteo Papaccioli **5.50**  ·  Maxence Caqueret **4.75**  ·  Yan Couto **8.00**  ·  Alberto Dossena **7.50**  ·  Edoardo Goldaniga **10.00**  ·  Lucas Da Cunha **4.00**  ·  Marc-Oliver Kempf **8.00**  ·  Alex Valle **6.50**  ·  Adrian Lahdo **5.50**  ·  Eivind Helland **15.00**  ·  Nicolo Cambiaghi **6.50**  ·  Nicolo Casale **12.00**  ·  Maximo Perrone **6.50**  ·  Jacobo Ramon **6.50**  ·  Cristiano De Paoli **10.00**  ·  Mattia Liberali **3.40**  ·  Marco Libra **8.00**  ·  Zebedee Kennedy **3.10**  ·  Lewis Ferguson **8.00**  ·  Luis Milla **4.75**  ·  Luca Lo Monaco **6.50**  ·  Federico Grilli **6.50**  ·  Jay Enem **3.75**  ·  Tommaso Pobega **8.00**  ·  Artem Dovbyk **3.75**  ·  Arthur Theate **15.00**  ·  Jens Odgaard **5.50**  ·  Juan Miranda **12.00**  ·  Lorenzo De Silvestri **15.00**  ·  Nikola Moro **10.00**  ·  Oussama El Azzouzi **12.00**  ·  Riccardo Orsolini **3.75**  ·  Nadir Zortea **9.00**  ·  Roberto Piccoli **3.60**  ·  Samuel Mbangula **6.50**  ·  Willy Kambwala **12.00**  ·  Matteo Darmian **12.00**  ·  Samuele Ricci **6.00**  ·  Anastasios Douvikas **2.10**  ·  Ivan Smolcic **10.00**  ·  Kaiki **7.50**  ·  Federico Bernardeschi **4.75**
-- **Player to Score or Assist:** Martin Baturina **1.80**  ·  Rahim Alhassane **9.00**  ·  Mikel Amondarain **7.50**  ·  Torbjorn Heggem **12.00**  ·  Martin Vitik **9.00**  ·  Nicolas Paz **1.62**  ·  Matteo Papaccioli **2.88**  ·  Maxence Caqueret **2.75**  ·  Yan Couto **3.00**  ·  Alberto Dossena **3.20**  ·  Edoardo Goldaniga **7.00**  ·  Lucas Da Cunha **2.50**  ·  Marc-Oliver Kempf **6.00**  ·  Alex Valle **3.10**  ·  Adrian Lahdo **2.88**  ·  Eivind Helland **9.00**  ·  Nicolo Cambiaghi **3.75**  ·  Nicolo Casale **8.00**  ·  Maximo Perrone **3.40**  ·  Jacobo Ramon **5.00**  ·  Cristiano De Paoli **6.00**  ·  Mattia Liberali **2.25**  ·  Marco Libra **5.00**  ·  Zebedee Kennedy **1.95**  ·  Lewis Ferguson **5.00**  ·  Luis Milla **2.30**  ·  Luca Lo Monaco **4.00**  ·  Federico Grilli **4.50**  ·  Jay Enem **3.10**  ·  Tommaso Pobega **5.50**  ·  Artem Dovbyk **2.88**  ·  Arthur Theate **9.00**  ·  Jens Odgaard **3.75**  ·  Juan Miranda **5.00**  ·  Lorenzo De Silvestri **8.50**  ·  Nikola Moro **5.00**  ·  Oussama El Azzouzi **7.00**  ·  Riccardo Orsolini **2.75**  ·  Nadir Zortea **4.75**  ·  Roberto Piccoli **3.00**  ·  Samuel Mbangula **4.33**  ·  Willy Kambwala **6.00**  ·  Matteo Darmian **8.00**  ·  Samuele Ricci **3.60**  ·  Anastasios Douvikas **1.80**  ·  Ivan Smolcic **5.50**  ·  Kaiki **3.60**  ·  Federico Bernardeschi **3.10**
+- **Home Player Shots:** Willy Kambwala - 1 **2.00**  ·  Willy Kambwala - 2 **5.50**  ·  Willy Kambwala - 3 **19.00**  ·  Martin Baturina - 1 **1.01**  ·  Mattia Liberali - 1 **1.07**  ·  Lucas Da Cunha - 1 **1.05**  ·  Kaiki - 1 **1.18**  ·  Luis Milla - 1 **1.11**  ·  Maxence Caqueret - 1 **1.12**  ·  Jacobo Ramon - 1 **1.28**  ·  Adrian Lahdo - 1 **1.25**  ·  Alberto Dossena - 1 **1.36**  ·  Alex Valle - 1 **1.44**  ·  Maximo Perrone - 1 **1.44**  ·  Marc-Oliver Kempf - 1 **1.40**  ·  Edoardo Goldaniga - 1 **1.67**  ·  Yan Couto - 1 **1.57**  ·  Ivan Smolcic - 1 **1.80**  ·  Nicolas Paz - 2 **1.01**  ·  Anastasios Douvikas - 2 **1.04**  ·  Martin Baturina - 2 **1.10**  ·  Mattia Liberali - 2 **1.36**  ·  Lucas Da Cunha - 2 **1.30**  ·  Kaiki - 2 **1.83**  ·  Luis Milla - 2 **1.53**  ·  Maxence Caqueret - 2 **1.57**  ·  Jacobo Ramon - 2 **2.20**  ·  Adrian Lahdo - 2 **2.10**  ·  Alberto Dossena - 2 **2.62**  ·  Alex Valle - 2 **3.00**  ·  Maximo Perrone - 2 **3.00**  ·  Marc-Oliver Kempf - 2 **2.62**  ·  Edoardo Goldaniga - 2 **4.00**  ·  Yan Couto - 2 **3.50**  ·  Ivan Smolcic - 2 **4.33**  ·  Nicolas Paz - 3 **1.07**  ·  Anastasios Douvikas - 3 **1.17**  ·  Martin Baturina - 3 **1.30**  ·  Mattia Liberali - 3 **2.00**  ·  Lucas Da Cunha - 3 **1.83**  ·  Kaiki - 3 **3.40**  ·  Luis Milla - 3 **2.50**  ·  Maxence Caqueret - 3 **2.62**  ·  Jacobo Ramon - 3 **4.50**  ·  Adrian Lahdo - 3 **4.33**  ·  Alberto Dossena - 3 **6.00**  ·  Alex Valle - 3 **7.00**  ·  Maximo Perrone - 3 **7.00**  ·  Marc-Oliver Kempf - 3 **6.50**  ·  Edoardo Goldaniga - 3 **11.00**  ·  Yan Couto - 3 **10.00**  ·  Nicolas Paz - 4 **1.20**  ·  Anastasios Douvikas - 4 **1.40**  ·  Martin Baturina - 4 **1.73**  ·  Mattia Liberali - 4 **3.50**  ·  Lucas Da Cunha - 4 **3.25**  ·  Kaiki - 4 **7.00**  ·  Luis Milla - 4 **4.50**  ·  Maxence Caqueret - 4 **5.50**  ·  Jacobo Ramon - 4 **11.00**  ·  Nicolas Paz - 5 **1.44**  ·  Anastasios Douvikas - 5 **1.83**  ·  Martin Baturina - 5 **2.62**  ·  Mattia Liberali - 5 **7.00**  ·  Nicolas Paz - 6 **1.83**  ·  Anastasios Douvikas - 6 **2.75**  ·  Martin Baturina - 6 **4.00**  ·  Nicolas Paz - 7 **2.62**  ·  Anastasios Douvikas - 7 **4.33**  ·  Nicolas Paz - 8 **4.00**  ·  Nicolas Paz - 9 **6.50**  ·  Samuele Ricci - 1 **1.18**  ·  Samuele Ricci - 2 **1.83**  ·  Samuele Ricci - 3 **3.40**  ·  Samuele Ricci - 4 **7.00**  ·  Samuele Ricci - 5 **17.00**  ·  Ivan Smolcic - 3 **13.00**  ·  Alex Valle - 4 **19.00**  ·  Adrian Lahdo - 4 **10.00**  ·  Yan Couto - 4 **21.00**  ·  Maximo Perrone - 4 **19.00**  ·  Alberto Dossena - 4 **15.00**  ·  Marc-Oliver Kempf - 4 **17.00**  ·  Kaiki - 5 **17.00**  ·  Adrian Lahdo - 5 **21.00**  ·  Maxence Caqueret - 5 **11.00**  ·  Jacobo Ramon - 5 **21.00**  ·  Lucas Da Cunha - 5 **5.50**  ·  Anastasios Douvikas - 8 **7.00**  ·  Luis Milla - 5 **10.00**  ·  Mattia Liberali - 6 **15.00**  ·  Martin Baturina - 7 **7.00**  ·  Martin Baturina - 8 **13.00**  ·  Nicolas Paz - 10 **11.00**  ·  Lucas Da Cunha - 6 **11.00**  ·  Nicolas Paz - 11 **19.00**  ·  Maxence Caqueret - 6 **21.00**  ·  Luis Milla - 6 **21.00**  ·  Lucas Da Cunha - 7 **21.00**  ·  Mattia Liberali - 7 **21.00**  ·  Anastasios Douvikas - 9 **13.00**  ·  Martin Baturina - 9 **21.00**  ·  Anastasios Douvikas - 10 **21.00**  ·  Zebedee Kennedy - 1 **1.05**  ·  Matteo Papaccioli - 1 **1.25**  ·  Federico Grilli - 1 **1.44**  ·  Cristiano De Paoli - 1 **1.73**  ·  Zebedee Kennedy - 2 **1.28**  ·  Matteo Papaccioli - 2 **2.10**  ·  Federico Grilli - 2 **3.00**  ·  Cristiano De Paoli - 2 **4.33**  ·  Zebedee Kennedy - 3 **1.83**  ·  Matteo Papaccioli - 3 **4.33**  ·  Federico Grilli - 3 **7.00**  ·  Cristiano De Paoli - 3 **13.00**  ·  Zebedee Kennedy - 4 **3.00**  ·  Matteo Papaccioli - 4 **10.00**  ·  Federico Grilli - 4 **19.00**  ·  Zebedee Kennedy - 5 **5.50**  ·  Matteo Papaccioli - 5 **21.00**  ·  Zebedee Kennedy - 6 **11.00**  ·  Zebedee Kennedy - 7 **21.00**
+- **Away Player Shots:** Samuel Mbangula - 1 **1.44**  ·  Samuel Mbangula - 2 **3.00**  ·  Samuel Mbangula - 3 **7.00**  ·  Samuel Mbangula - 4 **19.00**  ·  Arthur Theate - 1 **1.91**  ·  Arthur Theate - 2 **5.50**  ·  Arthur Theate - 3 **17.00**  ·  Roberto Piccoli - 1 **1.02**  ·  Jens Odgaard - 1 **1.18**  ·  Riccardo Orsolini - 1 **1.07**  ·  Federico Bernardeschi - 1 **1.08**  ·  Artem Dovbyk - 1 **1.10**  ·  Nicolo Cambiaghi - 1 **1.33**  ·  Tommaso Pobega - 1 **1.44**  ·  Lewis Ferguson - 1 **1.44**  ·  Nikola Moro - 1 **1.57**  ·  Mikel Amondarain - 1 **1.53**  ·  Marco Libra - 1 **1.57**  ·  Nadir Zortea - 1 **1.67**  ·  Juan Miranda - 1 **1.80**  ·  Nicolo Casale - 1 **1.80**  ·  Oussama El Azzouzi - 1 **1.80**  ·  Rahim Alhassane - 1 **2.00**  ·  Eivind Helland - 1 **2.10**  ·  Torbjorn Heggem - 1 **2.38**  ·  Martin Vitik - 1 **2.38**  ·  Lorenzo De Silvestri - 1 **2.38**  ·  Roberto Piccoli - 2 **1.17**  ·  Jens Odgaard - 2 **1.80**  ·  Riccardo Orsolini - 2 **1.36**  ·  Federico Bernardeschi - 2 **1.44**  ·  Artem Dovbyk - 2 **1.44**  ·  Nicolo Cambiaghi - 2 **2.38**  ·  Tommaso Pobega - 2 **3.00**  ·  Lewis Ferguson - 2 **2.75**  ·  Nikola Moro - 2 **3.50**  ·  Mikel Amondarain - 2 **3.40**  ·  Marco Libra - 2 **3.50**  ·  Nadir Zortea - 2 **4.00**  ·  Juan Miranda - 2 **4.33**  ·  Nicolo Casale - 2 **4.33**  ·  Oussama El Azzouzi - 2 **4.33**  ·  Rahim Alhassane - 2 **6.00**  ·  Eivind Helland - 2 **6.00**  ·  Torbjorn Heggem - 2 **8.00**  ·  Martin Vitik - 2 **8.00**  ·  Lorenzo De Silvestri - 2 **8.00**  ·  Roberto Piccoli - 3 **1.50**  ·  Jens Odgaard - 3 **3.40**  ·  Riccardo Orsolini - 3 **2.00**  ·  Federico Bernardeschi - 3 **2.25**  ·  Artem Dovbyk - 3 **2.25**  ·  Nicolo Cambiaghi - 3 **5.50**  ·  Tommaso Pobega - 3 **7.00**  ·  Lewis Ferguson - 3 **7.00**  ·  Nikola Moro - 3 **10.00**  ·  Mikel Amondarain - 3 **9.00**  ·  Marco Libra - 3 **10.00**  ·  Nadir Zortea - 3 **11.00**  ·  Juan Miranda - 3 **13.00**  ·  Nicolo Casale - 3 **13.00**  ·  Oussama El Azzouzi - 3 **13.00**  ·  Rahim Alhassane - 3 **19.00**  ·  Eivind Helland - 3 **19.00**  ·  Torbjorn Heggem - 3 **21.00**  ·  Martin Vitik - 3 **21.00**  ·  Lorenzo De Silvestri - 3 **21.00**  ·  Roberto Piccoli - 4 **2.10**  ·  Jens Odgaard - 4 **7.00**  ·  Riccardo Orsolini - 4 **3.50**  ·  Federico Bernardeschi - 4 **4.00**  ·  Artem Dovbyk - 4 **4.00**  ·  Nicolo Cambiaghi - 4 **13.00**  ·  Tommaso Pobega - 4 **19.00**  ·  Lewis Ferguson - 4 **17.00**  ·  Nikola Moro - 4 **21.00**  ·  Mikel Amondarain - 4 **21.00**  ·  Marco Libra - 4 **21.00**  ·  Roberto Piccoli - 5 **3.50**  ·  Jens Odgaard - 5 **15.00**  ·  Riccardo Orsolini - 5 **6.50**  ·  Federico Bernardeschi - 5 **8.00**  ·  Artem Dovbyk - 5 **9.00**  ·  Nicolo Cambiaghi - 5 **21.00**  ·  Roberto Piccoli - 6 **6.00**  ·  Riccardo Orsolini - 6 **13.00**  ·  Federico Bernardeschi - 6 **17.00**  ·  Artem Dovbyk - 6 **17.00**  ·  Roberto Piccoli - 7 **11.00**  ·  Riccardo Orsolini - 7 **21.00**  ·  Roberto Piccoli - 8 **21.00**  ·  Jay Enem - 1 **1.05**  ·  Jay Enem - 2 **1.28**  ·  Jay Enem - 3 **1.83**  ·  Jay Enem - 4 **3.00**  ·  Jay Enem - 5 **5.50**  ·  Jay Enem - 6 **11.00**  ·  Jay Enem - 7 **21.00**  ·  Matteo Darmian - 1 **2.00**  ·  Matteo Darmian - 2 **5.50**  ·  Matteo Darmian - 3 **19.00**  ·  Luca Lo Monaco - 1 **1.44**  ·  Luca Lo Monaco - 2 **3.00**  ·  Luca Lo Monaco - 3 **7.00**  ·  Luca Lo Monaco - 4 **19.00**
+- **Anytime Goal Scorer:** Martin Baturina **2.88**  ·  Rahim Alhassane **15.00**  ·  Mikel Amondarain **10.00**  ·  Torbjorn Heggem **17.00**  ·  Martin Vitik **15.00**  ·  Nicolas Paz **2.40**  ·  Matteo Papaccioli **5.50**  ·  Maxence Caqueret **4.75**  ·  Yan Couto **8.00**  ·  Alberto Dossena **7.50**  ·  Edoardo Goldaniga **10.00**  ·  Lucas Da Cunha **4.00**  ·  Marc-Oliver Kempf **8.00**  ·  Alex Valle **7.00**  ·  Adrian Lahdo **5.50**  ·  Eivind Helland **15.00**  ·  Nicolo Cambiaghi **7.00**  ·  Nicolo Casale **10.00**  ·  Maximo Perrone **7.00**  ·  Jacobo Ramon **7.00**  ·  Cristiano De Paoli **10.00**  ·  Mattia Liberali **3.40**  ·  Marco Libra **8.00**  ·  Zebedee Kennedy **3.10**  ·  Lewis Ferguson **8.00**  ·  Luis Milla **4.75**  ·  Luca Lo Monaco **7.00**  ·  Federico Grilli **7.00**  ·  Jay Enem **3.75**  ·  Tommaso Pobega **8.00**  ·  Artem Dovbyk **3.75**  ·  Arthur Theate **15.00**  ·  Jens Odgaard **5.50**  ·  Juan Miranda **10.00**  ·  Lorenzo De Silvestri **15.00**  ·  Nikola Moro **10.00**  ·  Oussama El Azzouzi **10.00**  ·  Riccardo Orsolini **3.75**  ·  Nadir Zortea **9.00**  ·  Roberto Piccoli **3.60**  ·  Samuel Mbangula **7.00**  ·  Willy Kambwala **12.00**  ·  Matteo Darmian **12.00**  ·  Samuele Ricci **6.00**  ·  Anastasios Douvikas **2.10**  ·  Ivan Smolcic **10.00**  ·  Kaiki **7.50**  ·  Federico Bernardeschi **4.75**
+- **Player to Score or Assist:** Martin Baturina **1.80**  ·  Rahim Alhassane **9.00**  ·  Mikel Amondarain **6.50**  ·  Torbjorn Heggem **12.00**  ·  Martin Vitik **9.00**  ·  Nicolas Paz **1.62**  ·  Matteo Papaccioli **2.88**  ·  Maxence Caqueret **2.75**  ·  Yan Couto **3.00**  ·  Alberto Dossena **3.25**  ·  Edoardo Goldaniga **7.00**  ·  Lucas Da Cunha **2.50**  ·  Marc-Oliver Kempf **6.00**  ·  Alex Valle **3.10**  ·  Adrian Lahdo **2.88**  ·  Eivind Helland **9.00**  ·  Nicolo Cambiaghi **3.75**  ·  Nicolo Casale **7.00**  ·  Maximo Perrone **3.50**  ·  Jacobo Ramon **5.00**  ·  Cristiano De Paoli **6.00**  ·  Mattia Liberali **2.25**  ·  Marco Libra **5.00**  ·  Zebedee Kennedy **1.95**  ·  Lewis Ferguson **5.00**  ·  Luis Milla **2.30**  ·  Luca Lo Monaco **4.00**  ·  Federico Grilli **4.50**  ·  Jay Enem **3.10**  ·  Tommaso Pobega **5.50**  ·  Artem Dovbyk **2.88**  ·  Arthur Theate **9.00**  ·  Jens Odgaard **3.75**  ·  Juan Miranda **4.75**  ·  Lorenzo De Silvestri **8.50**  ·  Nikola Moro **5.00**  ·  Oussama El Azzouzi **6.50**  ·  Riccardo Orsolini **2.75**  ·  Nadir Zortea **4.75**  ·  Roberto Piccoli **3.00**  ·  Samuel Mbangula **4.33**  ·  Willy Kambwala **6.00**  ·  Matteo Darmian **8.00**  ·  Samuele Ricci **3.60**  ·  Anastasios Douvikas **1.80**  ·  Ivan Smolcic **5.50**  ·  Kaiki **3.60**  ·  Federico Bernardeschi **3.10**
 
 ## Estadísticas de equipo
 | | Como (total) | Como en casa | Bologna (total) | Bologna fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 10 | 14 | 7 |
-| Forma (últimos 5) | DVVVD | DVVVV | VEEVV | EVVVV |
-| Balance | 13V 2E 4D | 8V 1E 1D | 6V 4E 4D | 4V 1E 2D |
-| Goles a favor / partido | 2,26 | 1,90 | 1,29 | 1,43 |
-| Goles en contra / partido | 0,95 | 0,50 | 1,07 | 0,86 |
-| Goles a favor 1ª parte | 0,95 | 0,70 | 0,50 | 0,29 |
-| Goles a favor 2ª parte | 1,32 | 1,20 | 0,79 | 1,14 |
-| Goles en contra 1ª parte | 0,53 | 0,00 | 0,36 | 0,29 |
-| Goles en contra 2ª parte | 0,42 | 0,50 | 0,71 | 0,57 |
-| Más de 1,5 goles | 84% | 70% | 64% | 57% |
-| Más de 2,5 goles | 53% | 40% | 43% | 43% |
-| Más de 3,5 goles | 37% | 20% | 21% | 14% |
-| Ambos marcan | 53% | 30% | 57% | 43% |
-| Portería a cero | 32% | 60% | 21% | 29% |
-| Se queda sin marcar | 21% | 20% | 29% | 43% |
-| xG a favor | 1,83 | 1,85 | 1,56 | 1,63 |
-| xG en contra | 1,09 | 0,75 | 1,49 | 1,12 |
-| Tiros / partido | 17,2 | 17,0 | 13,8 | 13,6 |
-| Tiros a puerta / partido | 6,1 | 5,5 | 4,8 | 5,1 |
+| Partidos analizados | 20 | 10 | 14 | 7 |
+| Forma (últimos 5) | DDVVV | DVVVV | VEEVV | EVVVV |
+| Balance | 13V 2E 5D | 8V 1E 1D | 6V 4E 4D | 4V 1E 2D |
+| Goles a favor / partido | 2,15 | 1,90 | 1,29 | 1,43 |
+| Goles en contra / partido | 1,00 | 0,50 | 1,07 | 0,86 |
+| Goles a favor 1ª parte | 0,90 | 0,70 | 0,50 | 0,29 |
+| Goles a favor 2ª parte | 1,25 | 1,20 | 0,79 | 1,14 |
+| Goles en contra 1ª parte | 0,55 | 0,00 | 0,36 | 0,29 |
+| Goles en contra 2ª parte | 0,45 | 0,50 | 0,71 | 0,57 |
+| Más de 1,5 goles | 85% | 70% | 64% | 57% |
+| Más de 2,5 goles | 50% | 40% | 43% | 43% |
+| Más de 3,5 goles | 35% | 20% | 21% | 14% |
+| Ambos marcan | 50% | 30% | 57% | 43% |
+| Portería a cero | 30% | 60% | 21% | 29% |
+| Se queda sin marcar | 25% | 20% | 29% | 43% |
+| xG a favor | 1,78 | 1,85 | 1,56 | 1,63 |
+| xG en contra | 1,14 | 0,75 | 1,49 | 1,12 |
+| Tiros / partido | 17,0 | 17,0 | 13,8 | 13,6 |
+| Tiros a puerta / partido | 5,9 | 5,5 | 4,8 | 5,1 |
 | Tiros recibidos | 11,6 | 8,9 | 12,1 | 10,9 |
 | Tiros a puerta recibidos | 3,3 | 2,5 | 3,7 | 3,0 |
 | Posesión media % | 62 | 64 | 49 | 49 |
 | Córners a favor | 5,6 | 5,9 | 5,1 | 5,0 |
-| Córners en contra | 4,0 | 3,1 | 4,9 | 4,0 |
-| Córners a favor 1ª parte | 2,8 | 2,8 | 2,2 | 2,0 |
-| Córners a favor 2ª parte | 2,8 | 3,1 | 2,9 | 3,0 |
-| Córners totales del partido | 9,6 | 9,0 | 10,1 | 9,0 |
-| Córners totales 1ª parte | 4,3 | 4,1 | 4,2 | 3,6 |
+| Córners en contra | 3,9 | 3,1 | 4,9 | 4,0 |
+| Córners a favor 1ª parte | 2,6 | 2,8 | 2,2 | 2,0 |
+| Córners a favor 2ª parte | 3,0 | 3,1 | 2,9 | 3,0 |
+| Córners totales del partido | 9,4 | 9,0 | 10,1 | 9,0 |
+| Córners totales 1ª parte | 4,2 | 4,1 | 4,2 | 3,6 |
 | Córners totales 2ª parte | 5,3 | 4,9 | 5,9 | 5,4 |
-| Más de 8,5 córners | 63% | 50% | 57% | 57% |
-| Más de 9,5 córners | 47% | 40% | 50% | 43% |
-| Más de 10,5 córners | 37% | 30% | 43% | 29% |
+| Más de 8,5 córners | 60% | 50% | 57% | 57% |
+| Más de 9,5 córners | 45% | 40% | 50% | 43% |
+| Más de 10,5 córners | 35% | 30% | 43% | 29% |
 | Faltas cometidas | 9,0 | 9,0 | 13,0 | 12,0 |
-| Faltas recibidas | 11,4 | 10,0 | 14,1 | 14,1 |
-| Amarillas propias | 1,2 | 1,4 | 2,0 | 1,6 |
+| Faltas recibidas | 11,5 | 10,0 | 14,1 | 14,1 |
+| Amarillas propias | 1,1 | 1,4 | 2,0 | 1,6 |
 | Amarillas del rival | 1,8 | 1,8 | 2,4 | 1,9 |
 | Rojas / partido | 0,00 | 0,00 | 0,00 | 0,00 |
 
@@ -94,9 +97,9 @@ _Actualizadas: 04/12 21:24_
 | Tramo | Goles Como | Recibe Como | Tarjetas Como | Goles Bologna | Recibe Bologna | Tarjetas Bologna |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 2 | 3 | 3 | 2 | 0 |
-| 16-30' | 6 | 6 | 1 | 1 | 2 | 5 |
+| 16-30' | 6 | 7 | 1 | 1 | 2 | 5 |
 | 31-45' | 9 | 2 | 4 | 3 | 1 | 6 |
-| 46-60' | 12 | 2 | 4 | 5 | 2 | 5 |
+| 46-60' | 12 | 3 | 4 | 5 | 2 | 5 |
 | 61-75' | 3 | 2 | 4 | 3 | 4 | 4 |
 | 76-90' | 10 | 4 | 7 | 3 | 4 | 8 |
 
@@ -114,34 +117,34 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Como
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Serie A | Monza 2-0 Como | fuera | 5-1 | 14 (3) - 11 (4) | 0-1 |
 | 2026-12-02 | Coppa Italia | Como 0-2 Cremonese | casa | 11-4 | 21 (3) - 10 (5) | 1-2 |
 | 2026-11-29 | Serie A | Como 3-0 Juventus | casa | 11-3 | 18 (8) - 6 (1) | 2-0 |
 | 2026-11-24 | Champions League | Como 1-0 AEK Athens FC | casa | 1-1 | 15 (3) - 5 (3) | 2-3 |
 | 2026-11-21 | Serie A | Como 2-0 Cagliari | casa | 3-3 | 10 (6) - 6 (1) | 0-0 |
 | 2026-11-08 | Serie A | Inter 2-0 Como | fuera | 2-4 | 5 (1) - 14 (4) | 0-1 |
-| 2026-11-04 | Champions League | Lens 1-9 Como | fuera | 5-5 | 18 (12) - 11 (3) | 0-2 |
 
 ## Jugadores de Como
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Jacobo Ramón Naveros | D | 19 | 1557 | 4 | 2 | 22 | 1,2 | 7 | 0,4 | 15 | 5 | 0,3 | 2 | 0 |
-| T. Douvikas | F | 19 | 1377 | 13 | 1 | 40 | 2,1 | 24 | 1,3 | 6 | 25 | 1,3 | 0 | 0 |
-| N. Paz | M | 18 | 1366 | 7 | 9 | 60 | 3,3 | 24 | 1,3 | 26 | 26 | 1,4 | 3 | 0 |
-| Yan Couto | D | 17 | 1337 | 0 | 4 | 11 | 0,6 | 4 | 0,2 | 15 | 9 | 0,5 | 3 | 0 |
-| L. da Cunha | M | 19 | 1268 | 3 | 1 | 23 | 1,2 | 10 | 0,5 | 8 | 8 | 0,4 | 2 | 0 |
-| J. Butez | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Jacobo Ramón Naveros | D | 20 | 1647 | 4 | 2 | 23 | 1,1 | 7 | 0,3 | 15 | 5 | 0,2 | 2 | 0 |
+| T. Douvikas | F | 20 | 1467 | 13 | 1 | 42 | 2,1 | 24 | 1,2 | 7 | 27 | 1,4 | 0 | 0 |
+| N. Paz | M | 19 | 1456 | 7 | 9 | 62 | 3,3 | 25 | 1,3 | 27 | 27 | 1,4 | 3 | 0 |
+| Yan Couto | D | 18 | 1426 | 0 | 4 | 11 | 0,6 | 4 | 0,2 | 16 | 11 | 0,6 | 3 | 0 |
+| L. da Cunha | M | 20 | 1358 | 3 | 1 | 24 | 1,2 | 10 | 0,5 | 8 | 10 | 0,5 | 2 | 0 |
+| J. Butez | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| M. Perrone | M | 20 | 1157 | 1 | 2 | 7 | 0,3 | 3 | 0,1 | 13 | 13 | 0,7 | 1 | 0 |
 | Luis Milla | M | 18 | 1145 | 1 | 1 | 9 | 0,5 | 2 | 0,1 | 9 | 14 | 0,8 | 1 | 0 |
-| M. Perrone | M | 19 | 1100 | 1 | 2 | 7 | 0,4 | 3 | 0,2 | 13 | 12 | 0,6 | 1 | 0 |
-| Álex Valle | D | 15 | 1015 | 0 | 3 | 5 | 0,3 | 1 | 0,1 | 7 | 11 | 0,7 | 2 | 0 |
-| M. Baturina | M | 17 | 985 | 5 | 3 | 22 | 1,3 | 11 | 0,6 | 9 | 28 | 1,6 | 2 | 0 |
+| Álex Valle | D | 16 | 1085 | 0 | 3 | 5 | 0,3 | 1 | 0,1 | 8 | 11 | 0,7 | 2 | 0 |
+| M. Baturina | M | 18 | 1018 | 5 | 3 | 24 | 1,3 | 11 | 0,6 | 9 | 31 | 1,7 | 2 | 0 |
 | M. Kempf | D | 14 | 961 | 1 | 0 | 5 | 0,4 | 2 | 0,1 | 6 | 9 | 0,6 | 1 | 0 |
-| T. Chalobah | D | 10 | 793 | 0 | 0 | 5 | 0,5 | 1 | 0,1 | 2 | 7 | 0,7 | 0 | 0 |
-| Kaiki | D | 14 | 782 | 1 | 2 | 11 | 0,8 | 3 | 0,2 | 14 | 13 | 0,9 | 1 | 0 |
-| M. Caqueret | M | 13 | 613 | 0 | 2 | 8 | 0,6 | 3 | 0,2 | 6 | 5 | 0,4 | 1 | 0 |
-| Assane Diao | F | 9 | 605 | 4 | 1 | 13 | 1,4 | 6 | 0,7 | 8 | 5 | 0,6 | 2 | 0 |
+| T. Chalobah | D | 11 | 883 | 0 | 0 | 6 | 0,5 | 2 | 0,2 | 2 | 7 | 0,6 | 0 | 0 |
+| Kaiki | D | 15 | 802 | 1 | 2 | 11 | 0,7 | 3 | 0,2 | 15 | 13 | 0,9 | 1 | 0 |
+| M. Caqueret | M | 14 | 671 | 0 | 2 | 8 | 0,6 | 3 | 0,2 | 9 | 5 | 0,4 | 1 | 0 |
+| Assane Diao | F | 10 | 637 | 4 | 1 | 17 | 1,7 | 7 | 0,7 | 9 | 5 | 0,5 | 2 | 0 |
+| S. Ricci | M | 15 | 570 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 10 | 7 | 0,5 | 0 | 0 |
 | Robert Sánchez | G | 6 | 529 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| S. Ricci | M | 14 | 500 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 10 | 7 | 0,5 | 0 | 0 |
-| I. Smolčić | D | 14 | 436 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 2 | 0,1 | 1 | 0 |
+| I. Smolčić | D | 15 | 437 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 2 | 0,1 | 1 | 0 |
 | M. Liberali | M | 10 | 355 | 2 | 2 | 13 | 1,3 | 4 | 0,4 | 2 | 6 | 0,6 | 0 | 0 |
 | Jesús Rodríguez | F | 5 | 242 | 0 | 0 | 6 | 1,2 | 2 | 0,4 | 4 | 5 | 1,0 | 0 | 0 |
 

@@ -1,10 +1,10 @@
 # Barcelona – Manchester City
 **Champions League** · League Stage - 6 · 08/12/2026 21:00 (hora España) · Camp Nou
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:24_
+_Actualizadas: 05/12 21:27_
 
 - **1X2:** 1 **1.80**  ·  X **4.75**  ·  2 **3.50**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.18**  ·  X2 **1.95**

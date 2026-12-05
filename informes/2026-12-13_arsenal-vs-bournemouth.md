@@ -1,7 +1,7 @@
 # Arsenal – Bournemouth
 **Premier League** · Regular Season - 15 · 13/12/2026 15:00 (hora España) · Emirates Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:27_
@@ -51,41 +51,41 @@ _Actualizadas: 05/12 15:27_
 ## Estadísticas de equipo
 | | Arsenal (total) | Arsenal en casa | Bournemouth (total) | Bournemouth fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 8 | 20 | 9 |
-| Forma (últimos 5) | EEEEV | EEVVV | EVVVV | VVVVV |
-| Balance | 13V 6E 1D | 6V 2E 0D | 13V 4E 3D | 6V 1E 2D |
-| Goles a favor / partido | 1,70 | 2,00 | 2,00 | 2,00 |
-| Goles en contra / partido | 0,85 | 0,62 | 0,90 | 1,56 |
-| Goles a favor 1ª parte | 0,70 | 0,75 | 1,00 | 1,00 |
-| Goles a favor 2ª parte | 1,00 | 1,25 | 1,00 | 1,00 |
-| Goles en contra 1ª parte | 0,30 | 0,25 | 0,35 | 0,67 |
-| Goles en contra 2ª parte | 0,55 | 0,38 | 0,55 | 0,89 |
+| Partidos analizados | 20 | 8 | 21 | 9 |
+| Forma (últimos 5) | EEEEV | EEVVV | DEVVV | VVVVV |
+| Balance | 13V 6E 1D | 6V 2E 0D | 13V 4E 4D | 6V 1E 2D |
+| Goles a favor / partido | 1,70 | 2,00 | 1,90 | 2,00 |
+| Goles en contra / partido | 0,85 | 0,62 | 0,95 | 1,56 |
+| Goles a favor 1ª parte | 0,70 | 0,75 | 0,95 | 1,00 |
+| Goles a favor 2ª parte | 1,00 | 1,25 | 0,95 | 1,00 |
+| Goles en contra 1ª parte | 0,30 | 0,25 | 0,38 | 0,67 |
+| Goles en contra 2ª parte | 0,55 | 0,38 | 0,57 | 0,89 |
 | Más de 1,5 goles | 75% | 88% | 90% | 100% |
-| Más de 2,5 goles | 50% | 62% | 70% | 100% |
-| Más de 3,5 goles | 20% | 12% | 25% | 33% |
-| Ambos marcan | 50% | 50% | 50% | 89% |
-| Portería a cero | 45% | 50% | 45% | 11% |
-| Se queda sin marcar | 5% | 0% | 10% | 0% |
-| xG a favor | 1,87 | 1,85 | 2,01 | 1,56 |
-| xG en contra | 0,98 | 0,55 | 1,25 | 1,51 |
-| Tiros / partido | 15,7 | 18,2 | 16,2 | 12,0 |
-| Tiros a puerta / partido | 5,3 | 6,5 | 5,7 | 5,0 |
-| Tiros recibidos | 10,7 | 9,2 | 11,1 | 12,7 |
-| Tiros a puerta recibidos | 3,0 | 3,1 | 3,0 | 4,1 |
-| Posesión media % | 59 | 60 | 50 | 44 |
-| Córners a favor | 5,0 | 6,6 | 5,2 | 4,9 |
-| Córners en contra | 3,5 | 3,0 | 4,0 | 4,7 |
-| Córners a favor 1ª parte | 2,2 | 3,1 | 2,5 | 2,8 |
-| Córners a favor 2ª parte | 2,8 | 3,5 | 2,6 | 2,1 |
-| Córners totales del partido | 8,6 | 9,6 | 9,2 | 9,6 |
-| Córners totales 1ª parte | 4,0 | 5,0 | 3,9 | 4,1 |
+| Más de 2,5 goles | 50% | 62% | 67% | 100% |
+| Más de 3,5 goles | 20% | 12% | 24% | 33% |
+| Ambos marcan | 50% | 50% | 48% | 89% |
+| Portería a cero | 45% | 50% | 43% | 11% |
+| Se queda sin marcar | 5% | 0% | 14% | 0% |
+| xG a favor | 1,87 | 1,85 | 1,98 | 1,56 |
+| xG en contra | 0,98 | 0,55 | 1,23 | 1,51 |
+| Tiros / partido | 15,7 | 18,2 | 16,6 | 12,0 |
+| Tiros a puerta / partido | 5,3 | 6,5 | 5,8 | 5,0 |
+| Tiros recibidos | 10,7 | 9,2 | 10,8 | 12,7 |
+| Tiros a puerta recibidos | 3,0 | 3,1 | 3,1 | 4,1 |
+| Posesión media % | 59 | 60 | 51 | 44 |
+| Córners a favor | 5,0 | 6,6 | 5,6 | 4,9 |
+| Córners en contra | 3,5 | 3,0 | 3,9 | 4,7 |
+| Córners a favor 1ª parte | 2,2 | 3,1 | 2,8 | 2,8 |
+| Córners a favor 2ª parte | 2,8 | 3,5 | 2,8 | 2,1 |
+| Córners totales del partido | 8,6 | 9,6 | 9,5 | 9,6 |
+| Córners totales 1ª parte | 4,0 | 5,0 | 4,1 | 4,1 |
 | Córners totales 2ª parte | 4,7 | 4,6 | 5,3 | 5,4 |
-| Más de 8,5 córners | 45% | 62% | 55% | 67% |
-| Más de 9,5 córners | 35% | 50% | 45% | 44% |
-| Más de 10,5 córners | 30% | 38% | 25% | 44% |
-| Faltas cometidas | 9,8 | 11,0 | 13,4 | 14,3 |
-| Faltas recibidas | 14,3 | 14,0 | 13,2 | 12,3 |
-| Amarillas propias | 1,5 | 1,4 | 2,5 | 2,6 |
+| Más de 8,5 córners | 45% | 62% | 57% | 67% |
+| Más de 9,5 córners | 35% | 50% | 48% | 44% |
+| Más de 10,5 córners | 30% | 38% | 29% | 44% |
+| Faltas cometidas | 9,8 | 11,0 | 13,2 | 14,3 |
+| Faltas recibidas | 14,3 | 14,0 | 12,9 | 12,3 |
+| Amarillas propias | 1,5 | 1,4 | 2,4 | 2,6 |
 | Amarillas del rival | 2,6 | 2,8 | 2,3 | 2,2 |
 | Rojas / partido | 0,05 | 0,00 | 0,10 | 0,22 |
 
@@ -93,10 +93,10 @@ _Actualizadas: 05/12 15:27_
 | Tramo | Goles Arsenal | Recibe Arsenal | Tarjetas Arsenal | Goles Bournemouth | Recibe Bournemouth | Tarjetas Bournemouth |
 |---|---|---|---|---|---|---|
 | 1-15' | 5 | 1 | 5 | 7 | 2 | 2 |
-| 16-30' | 6 | 1 | 2 | 4 | 2 | 11 |
+| 16-30' | 6 | 1 | 2 | 4 | 3 | 11 |
 | 31-45' | 3 | 4 | 4 | 9 | 3 | 11 |
-| 46-60' | 8 | 5 | 6 | 7 | 4 | 5 |
-| 61-75' | 8 | 3 | 3 | 4 | 3 | 10 |
+| 46-60' | 8 | 5 | 6 | 7 | 4 | 6 |
+| 61-75' | 8 | 3 | 3 | 4 | 4 | 10 |
 | 76-90' | 5 | 3 | 13 | 9 | 4 | 14 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -149,33 +149,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Bournemouth
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Premier League | Bournemouth 0-2 Hull City | casa | 13-2 | 24 (8) - 6 (4) | 1-2 |
 | 2026-12-02 | Premier League | Bournemouth 0-0 Brighton | casa | 1-7 | 13 (4) - 15 (3) | 1-2 |
 | 2026-11-29 | Premier League | Fulham 1-2 Bournemouth | fuera | 2-3 | 11 (6) - 8 (3) | 3-2 |
 | 2026-11-26 | Europa League | Celta Vigo 1-2 Bournemouth | fuera | 5-6 | 10 (6) - 20 (5) | 2-3 |
 | 2026-11-21 | Premier League | Bournemouth 2-0 Nottingham Forest | casa | 6-4 | 19 (7) - 18 (1) | 1-3 |
 | 2026-11-08 | Premier League | Ipswich 1-2 Bournemouth | fuera | 7-2 | 15 (4) - 10 (2) | 3-2 |
-| 2026-11-05 | Europa League | Sparta Praha 1-3 Bournemouth | fuera | 10-3 | 20 (9) - 12 (3) | 2-3 |
 
 ## Jugadores de Bournemouth
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| António Silva | D | 19 | 1702 | 0 | 0 | 11 | 0,6 | 3 | 0,2 | 19 | 7 | 0,4 | 5 | 0 |
-| J. Hill | D | 19 | 1648 | 0 | 1 | 15 | 0,8 | 3 | 0,2 | 15 | 15 | 0,8 | 1 | 0 |
-| A. Truffert | D | 17 | 1396 | 0 | 2 | 10 | 0,6 | 2 | 0,1 | 28 | 10 | 0,6 | 5 | 0 |
-| M. Tavernier | M | 20 | 1384 | 7 | 2 | 32 | 1,6 | 18 | 0,9 | 11 | 18 | 0,9 | 4 | 0 |
-| Đ. Petrović | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Rayan | M | 20 | 1341 | 6 | 0 | 45 | 2,2 | 19 | 0,9 | 13 | 17 | 0,8 | 0 | 0 |
-| Evanilson | F | 17 | 1333 | 8 | 6 | 39 | 2,3 | 15 | 0,9 | 23 | 35 | 2,1 | 2 | 0 |
-| T. Adams | M | 19 | 1290 | 1 | 1 | 5 | 0,3 | 2 | 0,1 | 22 | 12 | 0,6 | 5 | 0 |
-| A. Smith | D | 16 | 1275 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 18 | 21 | 1,3 | 4 | 0 |
-| R. Christie | M | 19 | 978 | 3 | 1 | 25 | 1,3 | 6 | 0,3 | 14 | 18 | 0,9 | 4 | 0 |
-| J. Kluivert | F | 16 | 947 | 5 | 2 | 30 | 1,9 | 14 | 0,9 | 31 | 15 | 0,9 | 3 | 1 |
-| L. Cook | M | 17 | 880 | 1 | 1 | 8 | 0,5 | 1 | 0,1 | 13 | 2 | 0,1 | 3 | 0 |
-| A. Scott | M | 10 | 720 | 1 | 2 | 9 | 0,9 | 3 | 0,3 | 10 | 34 | 3,4 | 3 | 0 |
+| António Silva | D | 20 | 1792 | 0 | 0 | 14 | 0,7 | 4 | 0,2 | 19 | 7 | 0,3 | 5 | 0 |
+| J. Hill | D | 20 | 1738 | 0 | 1 | 17 | 0,8 | 4 | 0,2 | 18 | 15 | 0,8 | 1 | 0 |
+| A. Truffert | D | 18 | 1486 | 0 | 2 | 10 | 0,6 | 2 | 0,1 | 29 | 10 | 0,6 | 5 | 0 |
+| M. Tavernier | M | 21 | 1460 | 7 | 2 | 37 | 1,8 | 20 | 1,0 | 12 | 19 | 0,9 | 4 | 0 |
+| Đ. Petrović | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Evanilson | F | 18 | 1423 | 8 | 6 | 41 | 2,3 | 17 | 0,9 | 23 | 35 | 1,9 | 2 | 0 |
+| Rayan | M | 21 | 1404 | 6 | 0 | 47 | 2,2 | 20 | 1,0 | 14 | 17 | 0,8 | 0 | 0 |
+| T. Adams | M | 20 | 1353 | 1 | 1 | 5 | 0,2 | 2 | 0,1 | 23 | 12 | 0,6 | 5 | 0 |
+| A. Smith | D | 17 | 1346 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 18 | 22 | 1,3 | 4 | 0 |
+| J. Kluivert | M | 17 | 1037 | 5 | 2 | 34 | 2,0 | 15 | 0,9 | 31 | 15 | 0,9 | 3 | 1 |
+| R. Christie | M | 20 | 1005 | 3 | 1 | 25 | 1,2 | 6 | 0,3 | 14 | 19 | 0,9 | 4 | 0 |
+| L. Cook | M | 18 | 907 | 1 | 1 | 8 | 0,4 | 1 | 0,1 | 13 | 2 | 0,1 | 3 | 0 |
+| A. Scott | M | 11 | 783 | 1 | 2 | 11 | 1,0 | 3 | 0,3 | 12 | 38 | 3,5 | 4 | 0 |
 | Á. Rodríguez | F | 15 | 545 | 3 | 0 | 22 | 1,5 | 8 | 0,5 | 11 | 7 | 0,5 | 1 | 0 |
 | B. Diakité | D | 13 | 533 | 0 | 1 | 4 | 0,3 | 2 | 0,2 | 9 | 1 | 0,1 | 3 | 1 |
 | B. Doak | F | 15 | 498 | 0 | 2 | 14 | 0,9 | 3 | 0,2 | 8 | 8 | 0,5 | 1 | 0 |
 | M. Di Gregorio | G | 5 | 450 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | J. Soler | D | 6 | 410 | 0 | 1 | 3 | 0,5 | 0 | 0,0 | 5 | 8 | 1,3 | 1 | 0 |
-| D. Brooks | M | 12 | 383 | 0 | 1 | 6 | 0,5 | 3 | 0,2 | 5 | 8 | 0,7 | 1 | 0 |
-| A. Adli | M | 10 | 281 | 3 | 1 | 11 | 1,1 | 5 | 0,5 | 6 | 8 | 0,8 | 1 | 0 |
+| D. Brooks | M | 13 | 402 | 0 | 1 | 6 | 0,5 | 3 | 0,2 | 5 | 9 | 0,7 | 1 | 0 |
+| A. Adli | F | 11 | 295 | 3 | 1 | 12 | 1,1 | 5 | 0,5 | 6 | 8 | 0,7 | 1 | 0 |

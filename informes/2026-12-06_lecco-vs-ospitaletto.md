@@ -1,13 +1,13 @@
 # Lecco – Ospitaletto
 **Serie C** · Girone A - 17 · 06/12/2026 17:30 (hora España) · Stadio Rigamonti Ceppi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:23_
+_Actualizadas: 05/12 21:26_
 
 - **1X2:** 1 **2.38**  ·  X **3.20**  ·  2 **2.62**
-- **Doble oportunidad:** 1X **1.33**  ·  12 **1.28**  ·  X2 **1.50**
+- **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.50**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.91**
 - **Goles más/menos:**
     - 0,5: más **1.06** · menos **8.00**
@@ -27,6 +27,8 @@ _Actualizadas: 05/12 15:23_
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **6.00** · menos **1.11**
+- **Córners más/menos:**
+    - 8,5: más **2.00** · menos **1.80**
 - **1X2 descanso:** 1 **3.00**  ·  X **2.10**  ·  2 **3.25**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**

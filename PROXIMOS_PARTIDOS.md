@@ -1,53 +1,14 @@
 # Próximos partidos
 
-_Actualizado el 05/12/2026 15:27 (hora España). Partidos guardados en la base de datos: 3061._
+_Actualizado el 05/12/2026 21:30 (hora España). Partidos guardados en la base de datos: 3099._
 
 
 ## Sábado 05/12
-- 15:30 · Bundesliga · [SC Freiburg – 1899 Hoffenheim](informes/2026-12-05_sc-freiburg-vs-1899-hoffenheim.md) · 1X2: 1.80 / 4.00 / 4.10
-- 15:30 · Bundesliga · [Bayer Leverkusen – Borussia Mönchengladbach](informes/2026-12-05_bayer-leverkusen-vs-borussia-monchengladbach.md) · 1X2: 1.36 / 6.00 / 6.50
-- 15:30 · Bundesliga · [FC Augsburg – 1. FC Köln](informes/2026-12-05_fc-augsburg-vs-1-fc-koln.md) · 1X2: 1.95 / 4.00 / 3.40
-- 15:30 · Bundesliga · [RB Leipzig – FSV Mainz 05](informes/2026-12-05_rb-leipzig-vs-fsv-mainz-05.md) · 1X2: 1.55 / 4.75 / 5.00
-- 15:30 · Bundesliga · [Union Berlin – Hamburger SV](informes/2026-12-05_union-berlin-vs-hamburger-sv.md) · 1X2: 2.40 / 3.40 / 2.90
-- 16:00 · Premier League · [Manchester United – Coventry](informes/2026-12-05_manchester-united-vs-coventry.md) · 1X2: 1.57 / 4.50 / 5.00
-- 16:00 · Premier League · [Bournemouth – Hull City](informes/2026-12-05_bournemouth-vs-hull-city.md) · 1X2: 1.38 / 5.00 / 7.50
-- 16:00 · Premier League · [Leeds – Ipswich](informes/2026-12-05_leeds-vs-ipswich.md) · 1X2: 1.45 / 4.75 / 6.50
-- 16:00 · Premier League · [Aston Villa – Crystal Palace](informes/2026-12-05_aston-villa-vs-crystal-palace.md) · 1X2: 1.65 / 4.10 / 5.25
-- 16:00 · Championship · [Wolves – Southampton](informes/2026-12-05_wolves-vs-southampton.md) · 1X2: 1.73 / 4.00 / 4.33
-- 16:00 · Championship · [Cardiff – Lincoln](informes/2026-12-05_cardiff-vs-lincoln.md) · 1X2: 1.75 / 4.20 / 4.00
-- 16:00 · Championship · [Norwich – Wrexham](informes/2026-12-05_norwich-vs-wrexham.md) · 1X2: 1.75 / 3.80 / 4.33
-- 16:00 · Championship · [Stoke City – QPR](informes/2026-12-05_stoke-city-vs-qpr.md) · 1X2: 2.62 / 3.20 / 2.75
-- 16:00 · Championship · [Charlton – Birmingham](informes/2026-12-05_charlton-vs-birmingham.md) · 1X2: 3.70 / 3.60 / 1.95
-- 16:00 · Championship · [Portsmouth – West Brom](informes/2026-12-05_portsmouth-vs-west-brom.md) · 1X2: 3.50 / 3.30 / 2.10
-- 16:00 · Liga I · [Csikszereda – Arges Pitesti](informes/2026-12-05_csikszereda-vs-arges-pitesti.md) · 1X2: 3.60 / 3.20 / 1.85
-- 16:15 · LaLiga · [Rayo Vallecano – Levante](informes/2026-12-05_rayo-vallecano-vs-levante.md) · 1X2: 1.80 / 3.90 / 4.20
-- 16:15 · Segunda División · [Sabadell – Eibar](informes/2026-12-05_sabadell-vs-eibar.md) · 1X2: 2.70 / 3.10 / 2.70
-- 16:30 · Eredivisie · [Willem II – Feyenoord](informes/2026-12-05_willem-ii-vs-feyenoord.md) · 1X2: 11.00 / 6.50 / 1.22
-- 16:30 · Primeira Liga · [Nacional – Benfica](informes/2026-12-05_nacional-vs-benfica.md) · 1X2: 13.00 / 7.00 / 1.18
-- 17:15 · Ligue 1 · [Lille – Auxerre](informes/2026-12-05_lille-vs-auxerre.md) · 1X2: 1.42 / 4.33 / 8.00
-- 18:00 · Serie A · [Frosinone – Inter](informes/2026-12-05_frosinone-vs-inter.md) · 1X2: 5.25 / 5.00 / 1.50
-- 18:30 · LaLiga · [Villarreal – Real Sociedad](informes/2026-12-05_villarreal-vs-real-sociedad.md) · 1X2: 2.05 / 4.00 / 3.10
-- 18:30 · Premier League · [Nottingham Forest – Brighton](informes/2026-12-05_nottingham-forest-vs-brighton.md) · 1X2: 3.25 / 3.30 / 2.25
-- 18:30 · Bundesliga · [Eintracht Frankfurt – Werder Bremen](informes/2026-12-05_eintracht-frankfurt-vs-werder-bremen.md) · 1X2: 2.00 / 3.80 / 3.30
-- 18:30 · Segunda División · [FC Andorra – Oviedo](informes/2026-12-05_fc-andorra-vs-oviedo.md) · 1X2: 2.00 / 3.40 / 3.70
-- 18:45 · Eredivisie · [Sparta Rotterdam – NEC Nijmegen](informes/2026-12-05_sparta-rotterdam-vs-nec-nijmegen.md) · 1X2: 2.88 / 4.10 / 2.15
-- 19:00 · Primeira Liga · [Santa Clara – FC Porto](informes/2026-12-05_santa-clara-vs-fc-porto.md) · 1X2: 7.50 / 4.20 / 1.45
-- 19:00 · Liga I · [CFR 1907 Cluj – Rapid](informes/2026-12-05_cfr-1907-cluj-vs-rapid.md) · 1X2: 3.20 / 3.25 / 2.05
-- 20:00 · Eredivisie · [AZ Alkmaar – PSV Eindhoven](informes/2026-12-05_az-alkmaar-vs-psv-eindhoven.md) · 1X2: 2.90 / 3.80 / 2.20
-- 20:45 · Serie A · [Napoli – Lecce](informes/2026-12-05_napoli-vs-lecce.md) · 1X2: 1.36 / 5.00 / 8.50
-- 20:45 · Ligue 1 · [Monaco – Angers](informes/2026-12-05_monaco-vs-angers.md) · 1X2: 1.25 / 6.00 / 11.00
-- 20:45 · Ligue 1 · [Strasbourg – Lorient](informes/2026-12-05_strasbourg-vs-lorient.md) · 1X2: 2.10 / 3.40 / 3.50
-- 20:45 · Ligue 1 · [Paris FC – Le Mans](informes/2026-12-05_paris-fc-vs-le-mans.md) · 1X2: 1.44 / 4.50 / 7.00
-- 20:45 · Ligue 1 · [Lens – Le Havre](informes/2026-12-05_lens-vs-le-havre.md) · 1X2: 1.33 / 5.25 / 8.50
-- 21:00 · LaLiga · [Barcelona – Celta Vigo](informes/2026-12-05_barcelona-vs-celta-vigo.md) · 1X2: 1.17 / 7.50 / 15.00
-- 21:00 · Premier League · [Brentford – Manchester City](informes/2026-12-05_brentford-vs-manchester-city.md) · 1X2: 3.30 / 3.90 / 2.00
-- 21:00 · Segunda División · [Tenerife – Eldense](informes/2026-12-05_tenerife-vs-eldense.md) · 1X2: 2.00 / 3.25 / 3.75
-- 21:00 · Eredivisie · [Fortuna Sittard – PEC Zwolle](informes/2026-12-05_fortuna-sittard-vs-pec-zwolle.md) · 1X2: 2.30 / 3.50 / 3.00
-- 21:30 · Primeira Liga · [SC Braga – Arouca](informes/2026-12-05_sc-braga-vs-arouca.md) · 1X2: 1.50 / 4.00 / 6.50
+- 21:30 · Primeira Liga · [SC Braga – Arouca](informes/2026-12-05_sc-braga-vs-arouca.md) · 1X2: 1.53 / 4.00 / 6.25
 
 ## Domingo 06/12
 - 12:00 · Segunda Liga · [Portimonense – Felgueiras 1932](informes/2026-12-06_portimonense-vs-felgueiras-1932.md) · 1X2: 1.90 / 3.20 / 3.50
-- 12:15 · Eredivisie · [Heerenveen – Cambuur](informes/2026-12-06_heerenveen-vs-cambuur.md) · 1X2: 1.57 / 4.75 / 4.75
+- 12:15 · Eredivisie · [Heerenveen – Cambuur](informes/2026-12-06_heerenveen-vs-cambuur.md) · 1X2: 1.57 / 4.75 / 5.00
 - 12:30 · Serie A · [Genoa – Torino](informes/2026-12-06_genoa-vs-torino.md) · 1X2: 2.20 / 3.10 / 3.60
 - 12:30 · Serie C · [Treviso – Arzignano Valchiampo](informes/2026-12-06_treviso-vs-arzignano-valchiampo.md) · 1X2: 1.90 / 3.20 / 3.80
 - 13:00 · Championship · [Burnley – Preston](informes/2026-12-06_burnley-vs-preston.md) · 1X2: 1.70 / 3.90 / 4.50
@@ -61,41 +22,41 @@ _Actualizado el 05/12/2026 15:27 (hora España). Partidos guardados en la base d
 - 14:30 · Serie C · [Folgore Caratese – Albinoleffe](informes/2026-12-06_folgore-caratese-vs-albinoleffe.md) · 1X2: 2.80 / 3.10 / 2.25
 - 14:30 · Serie C · [Trento – Renate](informes/2026-12-06_trento-vs-renate.md) · 1X2: 1.62 / 3.50 / 4.50
 - 14:30 · Serie C · [Union Brescia – Juventus U23](informes/2026-12-06_union-brescia-vs-juventus-u23.md) · 1X2: 1.40 / 4.20 / 6.25
-- 15:00 · Premier League · [Newcastle – Sunderland](informes/2026-12-06_newcastle-vs-sunderland.md) · 1X2: 1.80 / 3.80 / 4.20
-- 15:00 · Premier League · [Everton – Fulham](informes/2026-12-06_everton-vs-fulham.md) · 1X2: 2.35 / 3.30 / 3.10
-- 15:00 · Serie A · [Lazio – Atalanta](informes/2026-12-06_lazio-vs-atalanta.md) · 1X2: 1.95 / 3.80 / 3.60
+- 15:00 · Premier League · [Newcastle – Sunderland](informes/2026-12-06_newcastle-vs-sunderland.md) · 1X2: 1.80 / 3.75 / 4.20
+- 15:00 · Premier League · [Everton – Fulham](informes/2026-12-06_everton-vs-fulham.md) · 1X2: 2.30 / 3.40 / 3.10
+- 15:00 · Serie A · [Lazio – Atalanta](informes/2026-12-06_lazio-vs-atalanta.md) · 1X2: 1.95 / 4.00 / 3.40
 - 15:00 · Ligue 1 · [Estac Troyes – Lyon](informes/2026-12-06_estac-troyes-vs-lyon.md) · 1X2: 3.70 / 3.50 / 1.95
 - 15:00 · Segunda Liga · [Vizela – Farense](informes/2026-12-06_vizela-vs-farense.md) · 1X2: 2.35 / 3.10 / 2.62
-- 15:00 · 1. Division · [FC Fredericia – Hvidovre](informes/2026-12-06_fc-fredericia-vs-hvidovre.md) · 1X2: 1.50 / 4.33 / 5.75
+- 15:00 · 1. Division · [FC Fredericia – Hvidovre](informes/2026-12-06_fc-fredericia-vs-hvidovre.md) · 1X2: 1.48 / 4.33 / 6.00
 - 15:30 · Bundesliga · [FC Schalke 04 – Borussia Dortmund](informes/2026-12-06_fc-schalke-04-vs-borussia-dortmund.md) · 1X2: 5.00 / 4.33 / 1.62
 - 16:00 · Liga I · [FC Botosani – Universitatea Cluj](informes/2026-12-06_fc-botosani-vs-universitatea-cluj.md) · 1X2: 2.75 / 3.40 / 2.20
 - 16:15 · LaLiga · [Athletic Club – Real Madrid](informes/2026-12-06_athletic-club-vs-real-madrid.md) · 1X2: 5.00 / 4.75 / 1.55
 - 16:15 · Segunda División · [Castellón – Almeria](informes/2026-12-06_castellon-vs-almeria.md) · 1X2: 1.73 / 3.75 / 4.50
 - 16:30 · Primeira Liga · [Rio Ave – Casa Pia](informes/2026-12-06_rio-ave-vs-casa-pia.md) · 1X2: 2.25 / 3.20 / 3.25
 - 16:30 · Primeira Liga · [Estrela – GIL Vicente](informes/2026-12-06_estrela-vs-gil-vicente.md) · 1X2: 2.88 / 3.25 / 2.45
-- 16:45 · Eredivisie · [ADO Den Haag – Excelsior](informes/2026-12-06_ado-den-haag-vs-excelsior.md) · 1X2: 2.35 / 3.60 / 2.88
+- 16:45 · Eredivisie · [ADO Den Haag – Excelsior](informes/2026-12-06_ado-den-haag-vs-excelsior.md) · 1X2: 2.45 / 3.60 / 2.75
 - 17:15 · Ligue 1 · [Rennes – Stade Brestois 29](informes/2026-12-06_rennes-vs-stade-brestois-29.md) · 1X2: 2.05 / 4.00 / 3.20
 - 17:30 · Premier League · [Tottenham – Arsenal](informes/2026-12-06_tottenham-vs-arsenal.md) · 1X2: 4.00 / 3.40 / 1.95
 - 17:30 · Bundesliga · [SV Elversberg – VfB Stuttgart](informes/2026-12-06_sv-elversberg-vs-vfb-stuttgart.md) · 1X2: 3.60 / 4.33 / 1.83
 - 17:30 · Serie C · [Lecco – Ospitaletto](informes/2026-12-06_lecco-vs-ospitaletto.md) · 1X2: 2.38 / 3.20 / 2.62
 - 17:30 · Serie C · [Alcione – Pergolettese](informes/2026-12-06_alcione-vs-pergolettese.md) · 1X2: 1.95 / 3.30 / 3.25
 - 18:00 · Serie A · [Juventus – Udinese](informes/2026-12-06_juventus-vs-udinese.md) · 1X2: 1.42 / 4.50 / 7.50
-- 18:30 · LaLiga · [Getafe – Valencia](informes/2026-12-06_getafe-vs-valencia.md) · 1X2: 2.62 / 2.88 / 3.00
+- 18:30 · LaLiga · [Getafe – Valencia](informes/2026-12-06_getafe-vs-valencia.md) · 1X2: 2.70 / 2.88 / 3.00
 - 18:30 · Segunda División · [Sporting Gijon – Granada CF](informes/2026-12-06_sporting-gijon-vs-granada-cf.md) · 1X2: 2.30 / 3.20 / 3.10
 - 18:30 · Segunda División · [AD Ceuta FC – Albacete](informes/2026-12-06_ad-ceuta-fc-vs-albacete.md) · 1X2: 2.88 / 3.50 / 2.30
-- 19:00 · Primeira Liga · [Estoril – Vitória SC](informes/2026-12-06_estoril-vs-vitoria-sc.md) · 1X2: 3.40 / 3.60 / 2.10
+- 19:00 · Primeira Liga · [Estoril – Vitória SC](informes/2026-12-06_estoril-vs-vitoria-sc.md) · 1X2: 3.20 / 3.50 / 2.15
 - 19:00 · Segunda Liga · [Benfica B – Lusitânia Lourosa](informes/2026-12-06_benfica-b-vs-lusitania-lourosa.md) · 1X2: 2.30 / 3.20 / 2.75
 - 19:00 · Segunda Liga · [Torreense – Sporting CP B](informes/2026-12-06_torreense-vs-sporting-cp-b.md) · 1X2: 2.20 / 3.10 / 3.00
 - 19:00 · Liga I · [Petrolul Ploiesti – Universitatea Craiova](informes/2026-12-06_petrolul-ploiesti-vs-universitatea-craiova.md) · 1X2: 4.50 / 3.90 / 1.57
 - 20:45 · Serie A · [AC Milan – Parma](informes/2026-12-06_ac-milan-vs-parma.md) · 1X2: 1.22 / 6.50 / 11.00
 - 20:45 · Ligue 1 · [Marseille – Nice](informes/2026-12-06_marseille-vs-nice.md) · 1X2: 2.00 / 3.75 / 3.50
-- 21:00 · LaLiga · [Atletico Madrid – Real Betis](informes/2026-12-06_atletico-madrid-vs-real-betis.md) · 1X2: 1.57 / 4.33 / 5.25
+- 21:00 · LaLiga · [Atletico Madrid – Real Betis](informes/2026-12-06_atletico-madrid-vs-real-betis.md) · 1X2: 1.57 / 4.33 / 5.00
 - 21:00 · Segunda División · [Girona – Valladolid](informes/2026-12-06_girona-vs-valladolid.md) · 1X2: 1.70 / 3.80 / 4.75
 - 21:30 · Primeira Liga · [Famalicao – Academico Viseu](informes/2026-12-06_famalicao-vs-academico-viseu.md) · 1X2: 2.00 / 3.40 / 3.70
 
 ## Lunes 07/12
 - 16:00 · Liga I · [Sepsi OSK Sfantu Gheorghe – Corvinul Hunedoara](informes/2026-12-07_sepsi-osk-sfantu-gheorghe-vs-corvinul-hunedoara.md) · 1X2: 2.90 / 3.30 / 2.15
-- 16:15 · Segunda División · [Burgos – Cadiz](informes/2026-12-07_burgos-vs-cadiz.md) · 1X2: 1.95 / 3.25 / 4.20
+- 16:15 · Segunda División · [Burgos – Cadiz](informes/2026-12-07_burgos-vs-cadiz.md) · 1X2: 1.90 / 3.30 / 4.33
 - 18:30 · Serie A · [Venezia – Sassuolo](informes/2026-12-07_venezia-vs-sassuolo.md) · 1X2: 2.15 / 3.40 / 3.30
 - 18:30 · Segunda División · [Cordoba – Las Palmas](informes/2026-12-07_cordoba-vs-las-palmas.md) · 1X2: 1.73 / 4.00 / 4.20
 - 19:00 · Segunda Liga · [União de Leiria – Chaves](informes/2026-12-07_uniao-de-leiria-vs-chaves.md) · 1X2: 1.80 / 3.40 / 3.80
@@ -210,8 +171,8 @@ _Actualizado el 05/12/2026 15:27 (hora España). Partidos guardados en la base d
 - 15:30 · Bundesliga · [SC Paderborn 07 – SV Elversberg](informes/2026-12-12_sc-paderborn-07-vs-sv-elversberg.md) · 1X2: 2.15 / 3.70 / 2.90
 - 15:30 · Bundesliga · [1. FC Köln – RB Leipzig](informes/2026-12-12_1-fc-koln-vs-rb-leipzig.md) · 1X2: 3.60 / 4.10 / 1.80
 - 16:00 · Premier League · [Fulham – Brentford](informes/2026-12-12_fulham-vs-brentford.md) · 1X2: 2.55 / 3.40 / 2.55
-- 16:00 · Premier League · [Liverpool – Leeds](informes/2026-12-12_liverpool-vs-leeds.md) · 1X2: 1.67 / 3.90 / 4.75
-- 16:00 · Premier League · [Ipswich – Newcastle](informes/2026-12-12_ipswich-vs-newcastle.md) · 1X2: 2.90 / 3.60 / 2.20
+- 16:00 · Premier League · [Liverpool – Leeds](informes/2026-12-12_liverpool-vs-leeds.md) · 1X2: 1.73 / 3.80 / 4.50
+- 16:00 · Premier League · [Ipswich – Newcastle](informes/2026-12-12_ipswich-vs-newcastle.md) · 1X2: 3.00 / 3.60 / 2.15
 - 16:00 · Championship · [Wolves – Millwall](informes/2026-12-12_wolves-vs-millwall.md)
 - 16:00 · Championship · [Cardiff – Southampton](informes/2026-12-12_cardiff-vs-southampton.md)
 - 16:00 · Championship · [West Ham – Bristol City](informes/2026-12-12_west-ham-vs-bristol-city.md)
@@ -233,7 +194,7 @@ _Actualizado el 05/12/2026 15:27 (hora España). Partidos guardados en la base d
 - 19:00 · Primeira Liga · [Maritimo – Rio Ave](informes/2026-12-12_maritimo-vs-rio-ave.md)
 - 19:00 · Segunda Liga · [Lusitânia Lourosa – Tondela](informes/2026-12-12_lusitania-lourosa-vs-tondela.md)
 - 19:00 · Liga I · [FCSB – Sepsi OSK Sfantu Gheorghe](informes/2026-12-12_fcsb-vs-sepsi-osk-sfantu-gheorghe.md)
-- 20:45 · Serie A · [Como – Bologna](informes/2026-12-12_como-vs-bologna.md) · 1X2: 1.50 / 4.10 / 5.75
+- 20:45 · Serie A · [Como – Bologna](informes/2026-12-12_como-vs-bologna.md) · 1X2: 1.53 / 4.00 / 5.50
 - 20:45 · Ligue 1 · [Angers – Strasbourg](informes/2026-12-12_angers-vs-strasbourg.md) · 1X2: 4.00 / 3.70 / 1.83
 - 20:45 · Ligue 1 · [Nice – Lens](informes/2026-12-12_nice-vs-lens.md) · 1X2: 2.38 / 3.70 / 2.70
 - 20:45 · Ligue 1 · [Stade Brestois 29 – Estac Troyes](informes/2026-12-12_stade-brestois-29-vs-estac-troyes.md) · 1X2: 1.83 / 3.50 / 4.20
@@ -261,3 +222,49 @@ _Actualizado el 05/12/2026 15:27 (hora España). Partidos guardados en la base d
 - 15:00 · Ligue 1 · [Lorient – Lille](informes/2026-12-13_lorient-vs-lille.md) · 1X2: 3.10 / 3.10 / 2.30
 - 15:00 · Championship · [Lincoln – Norwich](informes/2026-12-13_lincoln-vs-norwich.md)
 - 15:00 · Segunda Liga · [AVS – Portimonense](informes/2026-12-13_avs-vs-portimonense.md)
+- 15:30 · Bundesliga · [FSV Mainz 05 – SC Freiburg](informes/2026-12-13_fsv-mainz-05-vs-sc-freiburg.md) · 1X2: 2.55 / 3.50 / 2.55
+- 16:30 · Primeira Liga · [Moreirense – Famalicao](informes/2026-12-13_moreirense-vs-famalicao.md)
+- 16:30 · Primeira Liga · [Casa Pia – Nacional](informes/2026-12-13_casa-pia-vs-nacional.md)
+- 16:45 · Eredivisie · [AZ Alkmaar – NEC Nijmegen](informes/2026-12-13_az-alkmaar-vs-nec-nijmegen.md) · 1X2: 1.45 / 4.75 / 5.50
+- 16:45 · Liga I · [FC Voluntari – Dinamo Bucuresti](informes/2026-12-13_fc-voluntari-vs-dinamo-bucuresti.md)
+- 17:00 · LaLiga · [Atletico Madrid – Valencia](informes/2026-12-13_atletico-madrid-vs-valencia.md) · 1X2: 1.30 / 5.25 / 9.00
+- 17:00 · LaLiga · [Villarreal – Rayo Vallecano](informes/2026-12-13_villarreal-vs-rayo-vallecano.md) · 1X2: 1.60 / 4.10 / 5.00
+- 17:00 · LaLiga · [Malaga – Barcelona](informes/2026-12-13_malaga-vs-barcelona.md) · 1X2: 13.00 / 7.00 / 1.17
+- 17:00 · LaLiga · [Levante – Alaves](informes/2026-12-13_levante-vs-alaves.md) · 1X2: 2.50 / 3.40 / 2.70
+- 17:00 · LaLiga · [Espanyol – Celta Vigo](informes/2026-12-13_espanyol-vs-celta-vigo.md) · 1X2: 2.60 / 3.25 / 2.62
+- 17:00 · LaLiga · [Real Madrid – Osasuna](informes/2026-12-13_real-madrid-vs-osasuna.md) · 1X2: 1.12 / 8.00 / 17.00
+- 17:00 · LaLiga · [Real Betis – Racing Santander](informes/2026-12-13_real-betis-vs-racing-santander.md) · 1X2: 1.42 / 4.50 / 6.50
+- 17:00 · LaLiga · [Deportivo La Coruna – Athletic Club](informes/2026-12-13_deportivo-la-coruna-vs-athletic-club.md) · 1X2: 3.00 / 3.30 / 2.25
+- 17:00 · LaLiga · [Real Sociedad – Getafe](informes/2026-12-13_real-sociedad-vs-getafe.md) · 1X2: 1.57 / 4.10 / 5.25
+- 17:00 · LaLiga · [Elche – Sevilla](informes/2026-12-13_elche-vs-sevilla.md) · 1X2: 3.10 / 3.40 / 2.20
+- 17:00 · Segunda División · [Las Palmas – Celta de Vigo II](informes/2026-12-13_las-palmas-vs-celta-de-vigo-ii.md)
+- 17:00 · Segunda División · [Leganes – AD Ceuta FC](informes/2026-12-13_leganes-vs-ad-ceuta-fc.md)
+- 17:00 · Segunda División · [Eibar – Sporting Gijon](informes/2026-12-13_eibar-vs-sporting-gijon.md)
+- 17:00 · Segunda División · [Cordoba – Castellón](informes/2026-12-13_cordoba-vs-castellon.md)
+- 17:00 · Segunda División · [Granada CF – Girona](informes/2026-12-13_granada-cf-vs-girona.md)
+- 17:00 · Segunda División · [Oviedo – Real Sociedad II](informes/2026-12-13_oviedo-vs-real-sociedad-ii.md)
+- 17:00 · Segunda División · [Valladolid – Tenerife](informes/2026-12-13_valladolid-vs-tenerife.md)
+- 17:00 · Segunda División · [Almeria – Albacete](informes/2026-12-13_almeria-vs-albacete.md)
+- 17:00 · Segunda División · [Cadiz – Sabadell](informes/2026-12-13_cadiz-vs-sabadell.md)
+- 17:00 · Segunda División · [Mallorca – Burgos](informes/2026-12-13_mallorca-vs-burgos.md)
+- 17:00 · Segunda División · [Eldense – FC Andorra](informes/2026-12-13_eldense-vs-fc-andorra.md)
+- 17:00 · Eredivisie · [Twente – Sparta Rotterdam](informes/2026-12-13_twente-vs-sparta-rotterdam.md)
+- 17:00 · Liga F · [Valencia W – Barcelona W](informes/2026-12-13_valencia-w-vs-barcelona-w.md)
+- 17:00 · Liga F · [Real Sociedad W – Atletico Madrid W](informes/2026-12-13_real-sociedad-w-vs-atletico-madrid-w.md)
+- 17:00 · Liga F · [Granad. Tenerife W – Eibar W](informes/2026-12-13_granad-tenerife-w-vs-eibar-w.md)
+- 17:00 · Liga F · [Espanyol W – Sevilla W](informes/2026-12-13_espanyol-w-vs-sevilla-w.md)
+- 17:00 · Liga F · [Madrid CFF W – FC Levante Badalona W](informes/2026-12-13_madrid-cff-w-vs-fc-levante-badalona-w.md)
+- 17:00 · Liga F · [Edf Logrono W – Deportivo de La Coruña W](informes/2026-12-13_edf-logrono-w-vs-deportivo-de-la-coruna-w.md)
+- 17:00 · Liga F · [Deportivo Alavés W – Real Madrid W](informes/2026-12-13_deportivo-alaves-w-vs-real-madrid-w.md)
+- 17:00 · Liga F · [Granada – Athletic Club W](informes/2026-12-13_granada-vs-athletic-club-w.md)
+- 17:15 · Ligue 1 · [Rennes – Monaco](informes/2026-12-13_rennes-vs-monaco.md) · 1X2: 2.25 / 3.50 / 2.88
+- 17:30 · Premier League · [Coventry – Aston Villa](informes/2026-12-13_coventry-vs-aston-villa.md) · 1X2: 3.60 / 3.80 / 1.85
+- 17:30 · Bundesliga · [1899 Hoffenheim – Bayern München](informes/2026-12-13_1899-hoffenheim-vs-bayern-munchen.md) · 1X2: 5.50 / 4.75 / 1.48
+- 18:00 · Serie A · [Parma – Fiorentina](informes/2026-12-13_parma-vs-fiorentina.md) · 1X2: 4.50 / 3.90 / 1.65
+- 19:00 · Primeira Liga · [Vitória SC – Alverca](informes/2026-12-13_vitoria-sc-vs-alverca.md)
+- 19:30 · Bundesliga · [Werder Bremen – Bayer Leverkusen](informes/2026-12-13_werder-bremen-vs-bayer-leverkusen.md) · 1X2: 3.40 / 3.90 / 1.95
+- 19:30 · Liga I · [Rapid – Uta Arad](informes/2026-12-13_rapid-vs-uta-arad.md)
+- 20:00 · Premier League · [Crystal Palace – Manchester United](informes/2026-12-13_crystal-palace-vs-manchester-united.md) · 1X2: 3.30 / 3.90 / 2.00
+- 20:00 · Eredivisie · [Ajax – Cambuur](informes/2026-12-13_ajax-vs-cambuur.md) · 1X2: 1.20 / 7.00 / 10.00
+- 20:45 · Serie A · [Napoli – AC Milan](informes/2026-12-13_napoli-vs-ac-milan.md) · 1X2: 2.25 / 3.40 / 3.10
+- 20:45 · Ligue 1 · [Lyon – Marseille](informes/2026-12-13_lyon-vs-marseille.md) · 1X2: 2.00 / 3.50 / 3.40

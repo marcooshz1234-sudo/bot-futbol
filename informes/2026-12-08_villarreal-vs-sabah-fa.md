@@ -1,10 +1,10 @@
 # Villarreal – Sabah FA
 **Champions League** · League Stage - 6 · 08/12/2026 18:45 (hora España) · Estadio de la Ceramica
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:24_
+_Actualizadas: 05/12 21:27_
 
 - **1X2:** 1 **1.17**  ·  X **7.50**  ·  2 **13.00**
 - **Doble oportunidad:** 1X **1.04**  ·  12 **1.10**  ·  X2 **5.00**
@@ -54,53 +54,53 @@ _Actualizadas: 05/12 15:24_
 ## Estadísticas de equipo
 | | Villarreal (total) | Villarreal en casa | Sabah FA (total) | Sabah FA fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 8 | 13 | 6 |
-| Forma (últimos 5) | VVVDV | VDDEV | DDDVD | DDDDV |
-| Balance | 9V 3E 9D | 3V 1E 4D | 7V 0E 6D | 2V 0E 4D |
-| Goles a favor / partido | 1,76 | 1,38 | 1,77 | 1,17 |
-| Goles en contra / partido | 1,62 | 1,75 | 1,62 | 2,17 |
-| Goles a favor 1ª parte | 0,86 | 0,62 | 0,54 | 0,67 |
-| Goles a favor 2ª parte | 0,90 | 0,75 | 1,23 | 0,50 |
-| Goles en contra 1ª parte | 0,81 | 1,12 | 0,69 | 1,00 |
-| Goles en contra 2ª parte | 0,81 | 0,62 | 0,92 | 1,17 |
-| Más de 1,5 goles | 76% | 75% | 92% | 100% |
-| Más de 2,5 goles | 71% | 62% | 69% | 83% |
-| Más de 3,5 goles | 52% | 50% | 38% | 33% |
-| Ambos marcan | 62% | 50% | 54% | 67% |
-| Portería a cero | 19% | 25% | 38% | 17% |
-| Se queda sin marcar | 24% | 38% | 8% | 17% |
-| xG a favor | 1,65 | 1,87 | 1,31 | 1,23 |
-| xG en contra | 1,46 | 1,31 | 3,25 | 3,08 |
-| Tiros / partido | 14,3 | 17,2 | 15,6 | 11,7 |
-| Tiros a puerta / partido | 5,1 | 5,5 | 5,8 | 3,8 |
-| Tiros recibidos | 13,2 | 11,8 | 14,5 | 14,5 |
-| Tiros a puerta recibidos | 4,2 | 4,5 | 6,0 | 5,7 |
-| Posesión media % | 55 | 58 | 49 | 47 |
-| Córners a favor | 5,8 | 6,9 | 5,3 | 4,0 |
-| Córners en contra | 5,5 | 3,8 | 5,2 | 6,2 |
-| Córners a favor 1ª parte | 3,3 | 3,9 | 2,4 | 1,8 |
+| Partidos analizados | 22 | 9 | 13 | 6 |
+| Forma (últimos 5) | VVVVD | VVDDE | DDDVD | DDDDV |
+| Balance | 10V 3E 9D | 4V 1E 4D | 7V 0E 6D | 2V 0E 4D |
+| Goles a favor / partido | 1,82 | 1,56 | 1,77 | 1,17 |
+| Goles en contra / partido | 1,59 | 1,67 | 1,62 | 2,17 |
+| Goles a favor 1ª parte | 0,82 | 0,56 | 0,54 | 0,67 |
+| Goles a favor 2ª parte | 1,00 | 1,00 | 1,23 | 0,50 |
+| Goles en contra 1ª parte | 0,77 | 1,00 | 0,69 | 1,00 |
+| Goles en contra 2ª parte | 0,82 | 0,67 | 0,92 | 1,17 |
+| Más de 1,5 goles | 77% | 78% | 92% | 100% |
+| Más de 2,5 goles | 73% | 67% | 69% | 83% |
+| Más de 3,5 goles | 55% | 56% | 38% | 33% |
+| Ambos marcan | 64% | 56% | 54% | 67% |
+| Portería a cero | 18% | 22% | 38% | 17% |
+| Se queda sin marcar | 23% | 33% | 8% | 17% |
+| xG a favor | 1,68 | 1,90 | 1,31 | 1,23 |
+| xG en contra | 1,43 | 1,24 | 3,25 | 3,08 |
+| Tiros / partido | 14,6 | 17,4 | 15,6 | 11,7 |
+| Tiros a puerta / partido | 5,2 | 5,7 | 5,8 | 3,8 |
+| Tiros recibidos | 13,1 | 11,8 | 14,5 | 14,5 |
+| Tiros a puerta recibidos | 4,0 | 4,2 | 6,0 | 5,7 |
+| Posesión media % | 55 | 57 | 49 | 47 |
+| Córners a favor | 5,9 | 7,0 | 5,3 | 4,0 |
+| Córners en contra | 5,5 | 4,0 | 5,2 | 6,2 |
+| Córners a favor 1ª parte | 3,4 | 4,0 | 2,4 | 1,8 |
 | Córners a favor 2ª parte | 2,5 | 3,0 | 2,9 | 2,2 |
-| Córners totales del partido | 11,3 | 10,6 | 10,5 | 10,2 |
-| Córners totales 1ª parte | 6,0 | 6,0 | 5,2 | 5,2 |
-| Córners totales 2ª parte | 5,3 | 4,6 | 5,3 | 5,0 |
-| Más de 8,5 córners | 75% | 62% | 77% | 67% |
-| Más de 9,5 córners | 70% | 62% | 62% | 50% |
-| Más de 10,5 córners | 60% | 50% | 54% | 50% |
-| Faltas cometidas | 12,1 | 11,2 | 11,4 | 9,8 |
-| Faltas recibidas | 12,3 | 10,5 | 11,0 | 10,5 |
-| Amarillas propias | 2,8 | 2,1 | 1,7 | 1,2 |
-| Amarillas del rival | 2,4 | 2,0 | 1,8 | 2,2 |
+| Córners totales del partido | 11,4 | 11,0 | 10,5 | 10,2 |
+| Córners totales 1ª parte | 6,2 | 6,4 | 5,2 | 5,2 |
+| Córners totales 2ª parte | 5,2 | 4,6 | 5,3 | 5,0 |
+| Más de 8,5 córners | 76% | 67% | 77% | 67% |
+| Más de 9,5 córners | 71% | 67% | 62% | 50% |
+| Más de 10,5 córners | 62% | 56% | 54% | 50% |
+| Faltas cometidas | 11,8 | 10,7 | 11,4 | 9,8 |
+| Faltas recibidas | 12,1 | 10,3 | 11,0 | 10,5 |
+| Amarillas propias | 2,7 | 2,0 | 1,7 | 1,2 |
+| Amarillas del rival | 2,3 | 1,9 | 1,8 | 2,2 |
 | Rojas / partido | 0,10 | 0,00 | 0,15 | 0,17 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Villarreal | Recibe Villarreal | Tarjetas Villarreal | Goles Sabah FA | Recibe Sabah FA | Tarjetas Sabah FA |
 |---|---|---|---|---|---|---|
 | 1-15' | 5 | 5 | 4 | 2 | 2 | 2 |
-| 16-30' | 7 | 3 | 1 | 1 | 2 | 3 |
+| 16-30' | 7 | 3 | 2 | 1 | 2 | 3 |
 | 31-45' | 6 | 9 | 11 | 4 | 5 | 4 |
-| 46-60' | 5 | 4 | 9 | 3 | 4 | 4 |
-| 61-75' | 5 | 5 | 9 | 6 | 4 | 6 |
-| 76-90' | 9 | 8 | 25 | 7 | 4 | 5 |
+| 46-60' | 6 | 4 | 9 | 3 | 4 | 4 |
+| 61-75' | 6 | 5 | 9 | 6 | 4 | 6 |
+| 76-90' | 10 | 9 | 25 | 7 | 4 | 5 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -113,36 +113,36 @@ _Sin precedentes recientes._
 ## Últimos partidos de Villarreal
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | LaLiga | Villarreal 3-1 Real Sociedad | casa | 8-6 | 19 (7) - 12 (2) | 1-1 |
 | 2026-12-02 | Copa del Rey | Sestao River 1-2 Villarreal | fuera | 8-3 | 12 (5) - 6 (2) | 6-4 |
 | 2026-11-29 | LaLiga | Celta Vigo 1-2 Villarreal | fuera | 2-3 | 5 (2) - 11 (3) | 6-1 |
 | 2026-11-25 | Champions League | Slavia Praha 0-1 Villarreal | fuera | 0-13 | 7 (5) - 13 (1) | 4-2 |
 | 2026-11-22 | LaLiga | Barcelona 3-2 Villarreal | fuera | 0-10 | 4 (2) - 30 (9) | 4-2 |
 | 2026-11-08 | LaLiga | Villarreal 2-0 Getafe | casa | 9-4 | 22 (7) - 9 (1) | 2-2 |
-| 2026-11-03 | Champions League | Villarreal 0-6 Paris Saint Germain | casa | 4-8 | 14 (2) - 22 (12) | 4-1 |
 
 ## Jugadores de Villarreal
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Renato Veiga | D | 18 | 1581 | 0 | 1 | 6 | 0,3 | 0 | 0,0 | 15 | 2 | 0,1 | 5 | 0 |
-| P. Gueye | M | 18 | 1433 | 3 | 0 | 26 | 1,4 | 9 | 0,5 | 20 | 40 | 2,2 | 3 | 1 |
-| Santi Comesaña | M | 19 | 1188 | 0 | 1 | 2 | 0,1 | 2 | 0,1 | 32 | 13 | 0,7 | 5 | 0 |
-| P. Gulácsi | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Santiago Mouriño | D | 17 | 1164 | 2 | 0 | 8 | 0,5 | 6 | 0,4 | 25 | 11 | 0,6 | 7 | 0 |
-| Alberto Moleiro | M | 20 | 1143 | 2 | 5 | 23 | 1,1 | 8 | 0,4 | 11 | 5 | 0,2 | 3 | 0 |
-| Tajon Buchanan | F | 17 | 1131 | 3 | 0 | 32 | 1,9 | 14 | 0,8 | 18 | 32 | 1,9 | 5 | 0 |
-| G. Mikautadze | F | 19 | 1079 | 7 | 2 | 30 | 1,6 | 19 | 1,0 | 6 | 16 | 0,8 | 2 | 0 |
-| Alexander Freeman | D | 19 | 1016 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 7 | 14 | 0,7 | 2 | 0 |
-| Ayoze Pérez | F | 19 | 926 | 3 | 6 | 18 | 0,9 | 11 | 0,6 | 15 | 21 | 1,1 | 3 | 0 |
-| Sergi Cardona | D | 15 | 921 | 1 | 1 | 7 | 0,5 | 3 | 0,2 | 20 | 18 | 1,2 | 5 | 0 |
+| P. Gueye | M | 19 | 1523 | 3 | 1 | 30 | 1,6 | 10 | 0,5 | 21 | 41 | 2,2 | 3 | 1 |
+| P. Gulácsi | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| S. Mouriño | D | 18 | 1254 | 2 | 0 | 8 | 0,4 | 6 | 0,3 | 25 | 12 | 0,7 | 7 | 0 |
+| T. Buchanan | M | 18 | 1220 | 3 | 0 | 33 | 1,8 | 14 | 0,8 | 18 | 32 | 1,8 | 5 | 0 |
+| Alberto Moleiro | F | 21 | 1211 | 2 | 6 | 25 | 1,2 | 8 | 0,4 | 11 | 5 | 0,2 | 3 | 0 |
+| Santi Comesaña | M | 20 | 1210 | 0 | 1 | 2 | 0,1 | 2 | 0,1 | 32 | 13 | 0,7 | 5 | 0 |
+| G. Mikautadze | F | 20 | 1164 | 8 | 2 | 36 | 1,8 | 22 | 1,1 | 6 | 20 | 1,0 | 2 | 0 |
+| A. Freeman | D | 20 | 1106 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 7 | 15 | 0,8 | 2 | 0 |
+| Carlos Romero | D | 15 | 942 | 2 | 0 | 9 | 0,6 | 3 | 0,2 | 7 | 10 | 0,7 | 3 | 0 |
+| Ayoze Pérez | F | 20 | 931 | 4 | 6 | 19 | 0,9 | 12 | 0,6 | 15 | 21 | 1,1 | 3 | 0 |
+| Sergi Cardona | D | 16 | 926 | 1 | 1 | 7 | 0,4 | 3 | 0,2 | 20 | 18 | 1,1 | 5 | 0 |
 | Pau Navarro | D | 12 | 866 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 11 | 4 | 0,3 | 3 | 1 |
-| Carlos Romero | D | 14 | 852 | 1 | 0 | 6 | 0,4 | 2 | 0,1 | 5 | 10 | 0,7 | 3 | 0 |
+| T. Oluwaseyi | M | 16 | 735 | 3 | 0 | 17 | 1,1 | 8 | 0,5 | 11 | 6 | 0,4 | 0 | 0 |
+| C. Macia | M | 14 | 731 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 11 | 6 | 0,4 | 2 | 0 |
 | Nicolas Pépé | M | 12 | 670 | 2 | 1 | 16 | 1,3 | 9 | 0,8 | 2 | 7 | 0,6 | 1 | 0 |
-| Carlos Maciá | M | 13 | 663 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 11 | 6 | 0,5 | 2 | 0 |
-| Tani Oluwaseyi | F | 15 | 650 | 3 | 0 | 16 | 1,1 | 8 | 0,5 | 9 | 5 | 0,3 | 0 | 0 |
 | Luiz Júnior | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| Gerard Moreno | F | 15 | 606 | 2 | 2 | 12 | 0,8 | 4 | 0,3 | 6 | 4 | 0,3 | 0 | 0 |
+| Gerard Moreno | F | 16 | 628 | 2 | 2 | 13 | 0,8 | 5 | 0,3 | 6 | 4 | 0,2 | 0 | 0 |
+| Logan Costa | D | 7 | 623 | 0 | 0 | 5 | 0,7 | 1 | 0,1 | 6 | 3 | 0,4 | 2 | 0 |
 | N. Saliba | M | 10 | 554 | 0 | 1 | 6 | 0,6 | 1 | 0,1 | 11 | 10 | 1,0 | 1 | 0 |
-| J. Foyth | D | 8 | 539 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 5 | 3 | 0,4 | 3 | 0 |
 
 ## Últimos partidos de Sabah FA
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

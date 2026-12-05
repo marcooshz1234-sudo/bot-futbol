@@ -1,7 +1,7 @@
 # Preston – Middlesbrough
 **Championship** · Regular Season - 21 · 12/12/2026 13:30 (hora España) · Deepdale
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,40 +9,40 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Preston (total) | Preston en casa | Middlesbrough (total) | Middlesbrough fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 11 | 21 | 11 |
-| Forma (últimos 5) | EVEVD | EVDED | DVVED | DEDVV |
-| Balance | 3V 5E 12D | 2V 3E 6D | 12V 5E 4D | 4V 3E 4D |
-| Goles a favor / partido | 1,00 | 0,91 | 1,81 | 1,45 |
-| Goles en contra / partido | 1,85 | 1,73 | 1,24 | 1,45 |
-| Goles a favor 1ª parte | 0,55 | 0,36 | 0,71 | 0,73 |
-| Goles a favor 2ª parte | 0,45 | 0,55 | 1,10 | 0,73 |
-| Goles en contra 1ª parte | 0,75 | 0,64 | 0,43 | 0,18 |
-| Goles en contra 2ª parte | 1,10 | 1,09 | 0,81 | 1,27 |
-| Más de 1,5 goles | 80% | 73% | 81% | 82% |
-| Más de 2,5 goles | 55% | 45% | 62% | 55% |
-| Más de 3,5 goles | 40% | 36% | 38% | 36% |
-| Ambos marcan | 60% | 64% | 57% | 55% |
-| Portería a cero | 10% | 9% | 29% | 18% |
-| Se queda sin marcar | 30% | 27% | 19% | 36% |
-| xG a favor | 1,32 | 1,33 | 2,07 | 2,10 |
-| xG en contra | 1,66 | 1,53 | 0,96 | 0,95 |
-| Tiros / partido | 11,2 | 11,5 | 18,5 | 18,5 |
-| Tiros a puerta / partido | 2,5 | 2,5 | 5,8 | 5,3 |
-| Tiros recibidos | 18,4 | 17,3 | 10,7 | 11,2 |
+| Partidos analizados | 20 | 11 | 22 | 11 |
+| Forma (últimos 5) | EVEVD | EVDED | EDVVE | DEDVV |
+| Balance | 3V 5E 12D | 2V 3E 6D | 12V 6E 4D | 4V 3E 4D |
+| Goles a favor / partido | 1,00 | 0,91 | 1,77 | 1,45 |
+| Goles en contra / partido | 1,85 | 1,73 | 1,23 | 1,45 |
+| Goles a favor 1ª parte | 0,55 | 0,36 | 0,68 | 0,73 |
+| Goles a favor 2ª parte | 0,45 | 0,55 | 1,09 | 0,73 |
+| Goles en contra 1ª parte | 0,75 | 0,64 | 0,45 | 0,18 |
+| Goles en contra 2ª parte | 1,10 | 1,09 | 0,77 | 1,27 |
+| Más de 1,5 goles | 80% | 73% | 82% | 82% |
+| Más de 2,5 goles | 55% | 45% | 59% | 55% |
+| Más de 3,5 goles | 40% | 36% | 36% | 36% |
+| Ambos marcan | 60% | 64% | 59% | 55% |
+| Portería a cero | 10% | 9% | 27% | 18% |
+| Se queda sin marcar | 30% | 27% | 18% | 36% |
+| xG a favor | 1,32 | 1,33 | 2,04 | 2,10 |
+| xG en contra | 1,66 | 1,53 | 0,94 | 0,95 |
+| Tiros / partido | 11,2 | 11,5 | 18,4 | 18,5 |
+| Tiros a puerta / partido | 2,5 | 2,5 | 5,7 | 5,3 |
+| Tiros recibidos | 18,4 | 17,3 | 10,5 | 11,2 |
 | Tiros a puerta recibidos | 5,2 | 5,2 | 3,4 | 3,9 |
 | Posesión media % | 37 | 39 | 59 | 58 |
-| Córners a favor | 4,6 | 5,2 | 6,1 | 5,4 |
-| Córners en contra | 6,8 | 6,2 | 4,1 | 4,2 |
-| Córners a favor 1ª parte | 1,8 | 1,5 | 3,1 | 3,1 |
+| Córners a favor | 4,6 | 5,2 | 6,0 | 5,4 |
+| Córners en contra | 6,8 | 6,2 | 4,0 | 4,2 |
+| Córners a favor 1ª parte | 1,8 | 1,5 | 3,0 | 3,1 |
 | Córners a favor 2ª parte | 2,9 | 3,7 | 3,0 | 2,3 |
-| Córners totales del partido | 11,4 | 11,4 | 10,3 | 9,5 |
-| Córners totales 1ª parte | 4,5 | 4,2 | 5,0 | 5,0 |
-| Córners totales 2ª parte | 7,0 | 7,2 | 5,2 | 4,5 |
-| Más de 8,5 córners | 70% | 64% | 62% | 45% |
-| Más de 9,5 córners | 60% | 55% | 62% | 45% |
-| Más de 10,5 córners | 55% | 55% | 48% | 45% |
-| Faltas cometidas | 11,3 | 10,2 | 10,5 | 10,4 |
-| Faltas recibidas | 9,6 | 9,8 | 10,2 | 9,8 |
+| Córners totales del partido | 11,4 | 11,4 | 10,0 | 9,5 |
+| Córners totales 1ª parte | 4,5 | 4,2 | 4,9 | 5,0 |
+| Córners totales 2ª parte | 7,0 | 7,2 | 5,1 | 4,5 |
+| Más de 8,5 córners | 70% | 64% | 59% | 45% |
+| Más de 9,5 córners | 60% | 55% | 59% | 45% |
+| Más de 10,5 córners | 55% | 55% | 45% | 45% |
+| Faltas cometidas | 11,3 | 10,2 | 10,7 | 10,4 |
+| Faltas recibidas | 9,6 | 9,8 | 10,7 | 9,8 |
 | Amarillas propias | 2,2 | 2,4 | 1,5 | 1,6 |
 | Amarillas del rival | 1,4 | 1,3 | 1,8 | 1,8 |
 | Rojas / partido | 0,10 | 0,09 | 0,00 | 0,00 |
@@ -50,12 +50,12 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Preston | Recibe Preston | Tarjetas Preston | Goles Middlesbrough | Recibe Middlesbrough | Tarjetas Middlesbrough |
 |---|---|---|---|---|---|---|
-| 1-15' | 4 | 3 | 7 | 6 | 3 | 1 |
+| 1-15' | 4 | 3 | 7 | 6 | 4 | 1 |
 | 16-30' | 4 | 4 | 6 | 2 | 2 | 4 |
-| 31-45' | 3 | 8 | 7 | 7 | 4 | 7 |
+| 31-45' | 3 | 8 | 7 | 7 | 4 | 8 |
 | 46-60' | 1 | 6 | 9 | 7 | 8 | 7 |
 | 61-75' | 3 | 6 | 9 | 7 | 5 | 4 |
-| 76-90' | 5 | 10 | 10 | 9 | 4 | 8 |
+| 76-90' | 5 | 10 | 10 | 10 | 4 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -107,33 +107,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Middlesbrough
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Championship | Middlesbrough 1-1 Derby | casa | 4-0 | 16 (3) - 6 (4) | 2-2 |
 | 2026-11-27 | Championship | Southampton 2-0 Middlesbrough | fuera | 6-6 | 19 (4) - 12 (5) | 5-5 |
 | 2026-11-24 | Championship | Middlesbrough 2-1 Swansea | casa | 3-2 | 18 (7) - 7 (3) | 2-2 |
 | 2026-11-21 | Championship | Middlesbrough 2-0 Bristol City | casa | 8-5 | 11 (4) - 11 (3) | 2-0 |
 | 2026-11-07 | Championship | Watford 0-0 Middlesbrough | fuera | 6-5 | 18 (4) - 8 (1) | 3-1 |
 | 2026-11-04 | Championship | Wrexham 2-0 Middlesbrough | fuera | 2-3 | 12 (2) - 15 (4) | 0-1 |
-| 2026-10-31 | Championship | Middlesbrough 3-0 Charlton | casa | 8-4 | 16 (6) - 7 (0) | 2-1 |
 
 ## Jugadores de Middlesbrough
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| C. Brittain | M | 21 | 1820 | 1 | 2 | 19 | 0,9 | 7 | 0,3 | 22 | 8 | 0,4 | 4 | 0 |
-| A. Malanda | D | 19 | 1697 | 2 | 0 | 17 | 0,9 | 8 | 0,4 | 11 | 8 | 0,4 | 2 | 0 |
+| C. Brittain | D | 22 | 1910 | 1 | 2 | 20 | 0,9 | 7 | 0,3 | 23 | 10 | 0,5 | 4 | 0 |
+| A. Malanda | M | 20 | 1787 | 2 | 0 | 17 | 0,8 | 8 | 0,4 | 13 | 9 | 0,5 | 2 | 0 |
+| R. Vítek | G | 19 | 1710 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
 | A. Morris | M | 19 | 1647 | 2 | 0 | 25 | 1,3 | 10 | 0,5 | 19 | 32 | 1,7 | 2 | 0 |
-| R. Vítek | G | 18 | 1620 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
-| Neto Borges | M | 19 | 1386 | 1 | 1 | 10 | 0,5 | 1 | 0,1 | 13 | 17 | 0,9 | 2 | 0 |
-| S. Berhalter | M | 20 | 1350 | 3 | 4 | 26 | 1,3 | 9 | 0,5 | 23 | 14 | 0,7 | 4 | 0 |
-| W. Lankshear | F | 19 | 1334 | 16 | 0 | 50 | 2,6 | 33 | 1,7 | 23 | 16 | 0,8 | 5 | 0 |
-| A. Phillips | D | 17 | 1240 | 1 | 1 | 6 | 0,4 | 1 | 0,1 | 8 | 4 | 0,2 | 2 | 0 |
+| Neto Borges | D | 20 | 1462 | 1 | 1 | 12 | 0,6 | 1 | 0,1 | 14 | 19 | 0,9 | 2 | 0 |
+| S. Berhalter | M | 21 | 1435 | 3 | 4 | 27 | 1,3 | 9 | 0,4 | 25 | 17 | 0,8 | 4 | 0 |
+| W. Lankshear | F | 20 | 1424 | 17 | 0 | 53 | 2,6 | 36 | 1,8 | 25 | 17 | 0,8 | 5 | 0 |
+| A. Phillips | D | 18 | 1330 | 1 | 1 | 6 | 0,3 | 1 | 0,1 | 8 | 8 | 0,4 | 2 | 0 |
+| A. Cozier-Duberry | M | 15 | 1175 | 3 | 6 | 44 | 2,9 | 15 | 1,0 | 10 | 9 | 0,6 | 0 | 0 |
 | L. Ayling | D | 18 | 1129 | 0 | 2 | 6 | 0,3 | 1 | 0,1 | 8 | 12 | 0,7 | 1 | 0 |
-| A. Cozier-Duberry | M | 14 | 1085 | 3 | 6 | 40 | 2,9 | 15 | 1,1 | 10 | 7 | 0,5 | 0 | 0 |
 | R. McGree | M | 18 | 1061 | 0 | 3 | 19 | 1,1 | 3 | 0,2 | 13 | 9 | 0,5 | 3 | 0 |
-| T. Conway | M | 17 | 889 | 1 | 4 | 18 | 1,1 | 4 | 0,2 | 5 | 16 | 0,9 | 1 | 0 |
-| M. Arfsten | D | 19 | 753 | 1 | 0 | 6 | 0,3 | 2 | 0,1 | 12 | 6 | 0,3 | 0 | 0 |
-| M. Peart-Harris | M | 18 | 689 | 1 | 1 | 6 | 0,3 | 3 | 0,2 | 15 | 14 | 0,8 | 3 | 0 |
-| K. Joseph | F | 18 | 642 | 1 | 0 | 20 | 1,1 | 10 | 0,6 | 10 | 16 | 0,9 | 0 | 0 |
-| J. Sarmiento | F | 14 | 534 | 2 | 1 | 17 | 1,2 | 7 | 0,5 | 8 | 4 | 0,3 | 0 | 0 |
+| T. Conway | M | 18 | 934 | 1 | 4 | 18 | 1,0 | 4 | 0,2 | 6 | 19 | 1,1 | 2 | 0 |
+| M. Arfsten | D | 20 | 767 | 1 | 0 | 6 | 0,3 | 2 | 0,1 | 13 | 6 | 0,3 | 0 | 0 |
+| M. Peart-Harris | M | 19 | 734 | 1 | 1 | 6 | 0,3 | 3 | 0,2 | 16 | 16 | 0,8 | 4 | 0 |
+| K. Joseph | F | 19 | 660 | 1 | 0 | 20 | 1,1 | 10 | 0,5 | 11 | 16 | 0,8 | 0 | 0 |
+| J. Sarmiento | F | 15 | 579 | 2 | 1 | 17 | 1,1 | 7 | 0,5 | 9 | 4 | 0,3 | 0 | 0 |
 | Morgan Whittaker | M | 5 | 421 | 0 | 1 | 11 | 2,2 | 5 | 1,0 | 3 | 6 | 1,2 | 0 | 0 |
-| D. Strelec | F | 10 | 341 | 1 | 0 | 9 | 0,9 | 2 | 0,2 | 4 | 5 | 0,5 | 0 | 0 |
-| Leo Castledine | M | 9 | 327 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 4 | 4 | 0,4 | 0 | 0 |
+| D. Strelec | M | 11 | 413 | 1 | 0 | 12 | 1,1 | 2 | 0,2 | 5 | 5 | 0,5 | 0 | 0 |
+| Leo Castledine | M | 10 | 332 | 0 | 0 | 5 | 0,5 | 0 | 0,0 | 4 | 4 | 0,4 | 0 | 0 |
 | Alfie Jones | D | 7 | 322 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 4 | 0 | 0,0 | 1 | 0 |

@@ -1,10 +1,10 @@
 # PEC Zwolle – Excelsior
 **Eredivisie** · Regular Season - 16 · 12/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:24_
+_Actualizadas: 05/12 21:28_
 
 - **1X2:** 1 **2.40**  ·  X **3.60**  ·  2 **2.62**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.28**  ·  X2 **1.53**

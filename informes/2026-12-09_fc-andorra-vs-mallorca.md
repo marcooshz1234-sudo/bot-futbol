@@ -1,7 +1,7 @@
 # FC Andorra – Mallorca
 **Segunda División** · Regular Season - 13 · 09/12/2026 21:00 (hora España) · Estadi de la FAF
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:25_
@@ -59,51 +59,51 @@ _Actualizadas: 05/12 15:25_
 ## Estadísticas de equipo
 | | FC Andorra (total) | FC Andorra en casa | Mallorca (total) | Mallorca fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 7 | 17 | 9 |
-| Forma (últimos 5) | VDDDE | DDVDD | EEEVE | EEVEE |
-| Balance | 5V 2E 10D | 2V 0E 5D | 7V 8E 2D | 2V 6E 1D |
-| Goles a favor / partido | 1,47 | 1,57 | 1,29 | 0,78 |
-| Goles en contra / partido | 1,88 | 2,00 | 0,71 | 0,67 |
-| Goles a favor 1ª parte | 0,53 | 0,71 | 0,35 | 0,22 |
-| Goles a favor 2ª parte | 0,94 | 0,86 | 0,94 | 0,56 |
-| Goles en contra 1ª parte | 0,94 | 1,29 | 0,24 | 0,22 |
-| Goles en contra 2ª parte | 0,94 | 0,71 | 0,47 | 0,44 |
-| Más de 1,5 goles | 76% | 71% | 65% | 56% |
-| Más de 2,5 goles | 71% | 71% | 29% | 11% |
-| Más de 3,5 goles | 53% | 71% | 18% | 11% |
-| Ambos marcan | 65% | 71% | 41% | 44% |
-| Portería a cero | 18% | 14% | 47% | 44% |
-| Se queda sin marcar | 24% | 14% | 35% | 44% |
-| xG a favor | 1,88 | 2,27 | 1,43 | 0,94 |
-| xG en contra | 1,44 | 1,29 | 1,43 | 1,82 |
-| Tiros / partido | 15,4 | 21,1 | 12,7 | 11,9 |
-| Tiros a puerta / partido | 5,5 | 7,7 | 3,9 | 3,1 |
-| Tiros recibidos | 10,7 | 9,4 | 11,5 | 12,0 |
-| Tiros a puerta recibidos | 4,2 | 4,0 | 3,2 | 4,0 |
-| Posesión media % | 60 | 63 | 52 | 53 |
-| Córners a favor | 4,7 | 6,1 | 4,5 | 3,9 |
-| Córners en contra | 3,6 | 3,0 | 3,9 | 4,7 |
-| Córners a favor 1ª parte | 1,9 | 2,6 | 2,1 | 2,1 |
-| Córners a favor 2ª parte | 2,8 | 3,6 | 2,4 | 1,8 |
-| Córners totales del partido | 8,2 | 9,1 | 8,5 | 8,6 |
-| Córners totales 1ª parte | 3,6 | 4,1 | 4,1 | 4,7 |
-| Córners totales 2ª parte | 4,7 | 5,0 | 4,4 | 3,9 |
-| Más de 8,5 córners | 44% | 71% | 53% | 56% |
-| Más de 9,5 córners | 31% | 43% | 47% | 56% |
-| Más de 10,5 córners | 25% | 29% | 41% | 56% |
-| Faltas cometidas | 16,5 | 15,4 | 13,7 | 14,1 |
-| Faltas recibidas | 10,9 | 10,9 | 14,3 | 12,7 |
-| Amarillas propias | 3,1 | 2,1 | 3,0 | 3,6 |
-| Amarillas del rival | 2,1 | 2,1 | 2,3 | 2,0 |
-| Rojas / partido | 0,25 | 0,14 | 0,12 | 0,11 |
+| Partidos analizados | 18 | 8 | 17 | 9 |
+| Forma (últimos 5) | VVDDD | VDDVD | EEEVE | EEVEE |
+| Balance | 6V 2E 10D | 3V 0E 5D | 7V 8E 2D | 2V 6E 1D |
+| Goles a favor / partido | 1,44 | 1,50 | 1,29 | 0,78 |
+| Goles en contra / partido | 1,78 | 1,75 | 0,71 | 0,67 |
+| Goles a favor 1ª parte | 0,56 | 0,75 | 0,35 | 0,22 |
+| Goles a favor 2ª parte | 0,89 | 0,75 | 0,94 | 0,56 |
+| Goles en contra 1ª parte | 0,89 | 1,12 | 0,24 | 0,22 |
+| Goles en contra 2ª parte | 0,89 | 0,62 | 0,47 | 0,44 |
+| Más de 1,5 goles | 72% | 62% | 65% | 56% |
+| Más de 2,5 goles | 67% | 62% | 29% | 11% |
+| Más de 3,5 goles | 50% | 62% | 18% | 11% |
+| Ambos marcan | 61% | 62% | 41% | 44% |
+| Portería a cero | 22% | 25% | 47% | 44% |
+| Se queda sin marcar | 22% | 12% | 35% | 44% |
+| xG a favor | 1,84 | 2,13 | 1,43 | 0,94 |
+| xG en contra | 1,38 | 1,20 | 1,43 | 1,82 |
+| Tiros / partido | 15,6 | 20,8 | 12,7 | 11,9 |
+| Tiros a puerta / partido | 5,7 | 7,8 | 3,9 | 3,1 |
+| Tiros recibidos | 10,6 | 9,4 | 11,5 | 12,0 |
+| Tiros a puerta recibidos | 4,1 | 3,8 | 3,2 | 4,0 |
+| Posesión media % | 59 | 60 | 52 | 53 |
+| Córners a favor | 4,8 | 6,2 | 4,5 | 3,9 |
+| Córners en contra | 3,8 | 3,6 | 3,9 | 4,7 |
+| Córners a favor 1ª parte | 2,0 | 2,8 | 2,1 | 2,1 |
+| Córners a favor 2ª parte | 2,8 | 3,5 | 2,4 | 1,8 |
+| Córners totales del partido | 8,6 | 9,9 | 8,5 | 8,6 |
+| Córners totales 1ª parte | 3,9 | 4,8 | 4,1 | 4,7 |
+| Córners totales 2ª parte | 4,8 | 5,1 | 4,4 | 3,9 |
+| Más de 8,5 córners | 47% | 75% | 53% | 56% |
+| Más de 9,5 córners | 35% | 50% | 47% | 56% |
+| Más de 10,5 córners | 29% | 38% | 41% | 56% |
+| Faltas cometidas | 16,8 | 16,0 | 13,7 | 14,1 |
+| Faltas recibidas | 11,3 | 11,6 | 14,3 | 12,7 |
+| Amarillas propias | 2,9 | 2,0 | 3,0 | 3,6 |
+| Amarillas del rival | 2,2 | 2,4 | 2,3 | 2,0 |
+| Rojas / partido | 0,24 | 0,12 | 0,12 | 0,11 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles FC Andorra | Recibe FC Andorra | Tarjetas FC Andorra | Goles Mallorca | Recibe Mallorca | Tarjetas Mallorca |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 6 | 3 | 1 | 1 | 3 |
-| 16-30' | 0 | 3 | 9 | 4 | 1 | 6 |
+| 16-30' | 1 | 3 | 9 | 4 | 1 | 6 |
 | 31-45' | 5 | 7 | 12 | 1 | 2 | 9 |
-| 46-60' | 5 | 4 | 8 | 3 | 3 | 10 |
+| 46-60' | 5 | 4 | 9 | 3 | 3 | 10 |
 | 61-75' | 5 | 3 | 9 | 4 | 2 | 11 |
 | 76-90' | 6 | 9 | 15 | 9 | 3 | 16 |
 
@@ -118,36 +118,36 @@ _Sin precedentes recientes._
 ## Últimos partidos de FC Andorra
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Segunda División | FC Andorra 1-0 Oviedo | casa | 7-8 | 18 (8) - 9 (2) | 1-4 |
 | 2026-12-01 | Copa del Rey | Ponferradina 1-2 FC Andorra | fuera | –-– | – (–) - – (–) | 4-2 |
 | 2026-11-28 | Segunda División | Las Palmas 4-1 FC Andorra | fuera | 5-3 | 10 (3) - 13 (7) | 1-2 |
 | 2026-11-20 | Segunda División | FC Andorra 1-3 Leganes | casa | 7-1 | 23 (8) - 10 (7) | 4-3 |
 | 2026-11-14 | Segunda División | Almeria 2-1 FC Andorra | fuera | 6-0 | 16 (5) - 5 (4) | 2-1 |
 | 2026-11-02 | Segunda División | Tenerife 2-2 FC Andorra | fuera | 3-0 | 11 (4) - 5 (2) | 5-2 |
-| 2026-10-29 | Copa del Rey | Varea 0-3 FC Andorra | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de FC Andorra
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| T. Carrique | F | 15 | 1324 | 2 | 1 | 15 | 1,0 | 7 | 0,5 | 14 | 12 | 0,8 | 1 | 0 |
-| E. Akman | M | 14 | 1059 | 0 | 1 | 11 | 0,8 | 5 | 0,4 | 26 | 18 | 1,3 | 6 | 0 |
-| Marc Domènech | M | 14 | 1052 | 1 | 0 | 5 | 0,4 | 1 | 0,1 | 22 | 18 | 1,3 | 7 | 0 |
-| Marc Bombardó | D | 12 | 1046 | 0 | 0 | 4 | 0,3 | 0 | 0,0 | 15 | 5 | 0,4 | 1 | 0 |
-| Moró Sidibe | F | 13 | 967 | 2 | 3 | 18 | 1,4 | 9 | 0,7 | 22 | 6 | 0,5 | 3 | 0 |
-| Diego Alende | D | 12 | 957 | 0 | 0 | 7 | 0,6 | 2 | 0,2 | 22 | 6 | 0,5 | 6 | 1 |
-| Pau López | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 2 | 0 |
+| T. Carrique | D | 16 | 1414 | 2 | 1 | 17 | 1,1 | 8 | 0,5 | 16 | 15 | 0,9 | 1 | 0 |
+| Marc Domènech | M | 15 | 1142 | 1 | 0 | 5 | 0,3 | 1 | 0,1 | 23 | 18 | 1,2 | 7 | 0 |
+| Marc Bombardó | D | 13 | 1136 | 0 | 0 | 4 | 0,3 | 0 | 0,0 | 16 | 5 | 0,4 | 1 | 0 |
+| E. Akman | M | 15 | 1062 | 0 | 1 | 11 | 0,7 | 5 | 0,3 | 27 | 18 | 1,2 | 6 | 0 |
+| Moró Sidibe | M | 14 | 1057 | 2 | 3 | 20 | 1,4 | 9 | 0,6 | 25 | 6 | 0,4 | 3 | 0 |
+| Diego Alende | D | 13 | 960 | 0 | 0 | 7 | 0,5 | 2 | 0,2 | 22 | 6 | 0,5 | 7 | 1 |
+| Pau López | G | 10 | 900 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 2 | 0 |
+| Hugo López | F | 13 | 749 | 4 | 0 | 21 | 1,6 | 10 | 0,8 | 14 | 6 | 0,5 | 0 | 0 |
 | Sergio Molina | M | 13 | 741 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 9 | 9 | 0,7 | 2 | 0 |
+| L. de León | F | 12 | 680 | 3 | 1 | 11 | 0,9 | 4 | 0,3 | 14 | 19 | 1,6 | 1 | 1 |
 | L. Spatz | D | 10 | 677 | 0 | 1 | 5 | 0,5 | 5 | 0,5 | 15 | 5 | 0,5 | 3 | 0 |
-| Hugo López | M | 12 | 675 | 3 | 0 | 18 | 1,5 | 7 | 0,6 | 12 | 4 | 0,3 | 0 | 0 |
 | Martí Vilà | D | 9 | 673 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 15 | 3 | 0,3 | 2 | 0 |
 | Jordi Cano | F | 10 | 638 | 5 | 2 | 17 | 1,7 | 7 | 0,7 | 6 | 5 | 0,5 | 1 | 0 |
-| L. de León | F | 11 | 605 | 3 | 1 | 9 | 0,8 | 3 | 0,3 | 10 | 18 | 1,6 | 1 | 1 |
+| Hugo Solozábal | M | 10 | 550 | 0 | 1 | 10 | 1,0 | 4 | 0,4 | 11 | 15 | 1,5 | 3 | 1 |
 | Jesús Owono | G | 6 | 547 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 3 | 0,5 | 0 | 1 |
-| R. Schneider | M | 10 | 492 | 0 | 0 | 13 | 1,3 | 6 | 0,6 | 6 | 8 | 0,8 | 1 | 0 |
-| Hugo Solozábal | M | 9 | 463 | 0 | 1 | 10 | 1,1 | 4 | 0,4 | 10 | 10 | 1,1 | 3 | 1 |
+| R. Schneider | M | 11 | 508 | 0 | 0 | 14 | 1,3 | 7 | 0,6 | 7 | 8 | 0,7 | 1 | 0 |
 | Nacho Quintana | M | 13 | 392 | 2 | 1 | 11 | 0,8 | 5 | 0,4 | 7 | 12 | 0,9 | 1 | 0 |
-| D. Diaz | M | 8 | 302 | 0 | 0 | 6 | 0,8 | 3 | 0,4 | 3 | 0 | 0,0 | 0 | 0 |
-| Julian Dean Rijkhoff | F | 9 | 260 | 0 | 0 | 13 | 1,4 | 8 | 0,9 | 6 | 3 | 0,3 | 1 | 0 |
-| Juan Serrano | D | 5 | 234 | 0 | 0 | 2 | 0,4 | 0 | 0,0 | 4 | 1 | 0,2 | 1 | 0 |
+| D. Diaz | M | 9 | 364 | 0 | 0 | 8 | 0,9 | 4 | 0,4 | 3 | 1 | 0,1 | 0 | 0 |
+| Juan Serrano | D | 6 | 321 | 0 | 0 | 4 | 0,7 | 0 | 0,0 | 6 | 3 | 0,5 | 1 | 0 |
+| Julian Dean Rijkhoff | F | 10 | 275 | 0 | 0 | 13 | 1,3 | 8 | 0,8 | 6 | 4 | 0,4 | 1 | 0 |
 
 ## Últimos partidos de Mallorca
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

@@ -1,0 +1,186 @@
+# Werder Bremen – Bayer Leverkusen
+**Bundesliga** · Regular Season - 13 · 13/12/2026 19:30 (hora España) · Weserstadion
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+
+## Cuotas Bet365
+_Actualizadas: 05/12 21:30_
+
+- **1X2:** 1 **3.40**  ·  X **3.90**  ·  2 **1.95**
+- **Doble oportunidad:** 1X **1.80**  ·  12 **1.25**  ·  X2 **1.30**
+- **Ambos marcan:** Sí **1.40**  ·  No **2.75**
+- **Goles más/menos:**
+    - 1,5: más **1.12** · menos **6.00**
+    - 2,5: más **1.40** · menos **3.00**
+    - 3,5: más **2.00** · menos **1.80**
+    - 4,5: más **3.40** · menos **1.33**
+    - 5,5: más **5.50** · menos **1.14**
+    - 6,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Córners más/menos:**
+    - 9,5: más **1.83** · menos **1.83**
+- **1X2 descanso:** 1 **3.60**  ·  X **2.60**  ·  2 **2.40**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.62** · menos **2.20**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Both Teams Score - First Half:** Sí **3.25**  ·  No **1.33**
+- **Both Teams To Score - Second Half:** Sí **2.38**  ·  No **1.53**
+- **To Win Either Half:** 1 **2.00**  ·  2 **1.50**
+- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **2.25**
+- **Win Both Halves:** 1 **11.00**  ·  2 **5.50**
+- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **3.00**  ·  Home/No **9.00**  ·  Draw/No **23.00**  ·  Away/No **4.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.62**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **3.75**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
+- **Away Player Shots On Target Total:** Arthur Augusto **81.00**  ·  Cedric Itten **7.00**  ·  Malik Tillman **21.00**  ·  Eliesse Ben Seghir **29.00**  ·  Loic Bade **15.00**  ·  Marco Grull **21.00**  ·  Ibrahim Maza **17.00**  ·  Guela Doue **23.00**  ·  Aleix Garcia **101.00**  ·  Montrell Culbreath **34.00**  ·  Salim Musah **11.00**  ·  Facundo Medina **19.00**  ·  Justin Njinmah **34.00**  ·  Niclas Fullkrug **7.00**  ·  Eren Dinkci **41.00**  ·  Youri Regeer **41.00**  ·  Miguel Gutierrez **51.00**  ·  Ludovit Reis **29.00**  ·  Moussa Diaby **23.00**  ·  Ezequiel Fernandez **51.00**  ·  Kenny Quetant **8.00**  ·  Oskar Wojcik **19.00**  ·  Darwin Soylu **34.00**  ·  Paul Erevbenagie **15.00**  ·  Ivan Chuki **29.00**  ·  Jarell Quansah **13.00**  ·  Vazquez Lucas **26.00**  ·  Edmond Tapsoba **13.00**  ·  Jonas Hofmann **34.00**  ·  Martin Terrier **19.00**  ·  Nathan Tella **19.00**  ·  Patrik Schick **4.50**  ·  Robert Andrich **41.00**  ·  Victor Boniface **11.00**  ·  Tim Oermann **23.00**  ·  Amos Pieper **21.00**  ·  Jens Stage **21.00**  ·  Marco Friedl **23.00**  ·  Mitchell Weiser **51.00**  ·  Olivier Deman **29.00**  ·  Niklas Stark **21.00**  ·  Senne Lynen **51.00**  ·  Christian Kofane **11.00**  ·  Afonso Moreira **15.00**  ·  Mick Schmetgens **81.00**  ·  Dariusz Stalmach **21.00**
+- **Home Player Shots:** Arthur Augusto - 1 **1.67**  ·  Arthur Augusto - 2 **4.00**  ·  Arthur Augusto - 3 **11.00**  ·  Arthur Augusto - 4 **21.00**  ·  Cedric Itten - 1 **1.05**  ·  Kenny Quetant - 1 **1.05**  ·  Niclas Fullkrug - 1 **1.02**  ·  Salim Musah - 1 **1.05**  ·  Justin Njinmah - 1 **1.06**  ·  Marco Grull - 1 **1.08**  ·  Jens Stage - 1 **1.18**  ·  Dariusz Stalmach - 1 **1.33**  ·  Ludovit Reis - 1 **1.40**  ·  Senne Lynen - 1 **1.50**  ·  Mick Schmetgens - 1 **1.80**  ·  Olivier Deman - 1 **1.80**  ·  Oskar Wojcik - 1 **1.80**  ·  Niklas Stark - 1 **1.80**  ·  Amos Pieper - 1 **2.00**  ·  Marco Friedl - 1 **2.38**  ·  Cedric Itten - 2 **1.25**  ·  Kenny Quetant - 2 **1.25**  ·  Niclas Fullkrug - 2 **1.14**  ·  Salim Musah - 2 **1.25**  ·  Justin Njinmah - 2 **1.30**  ·  Marco Grull - 2 **1.40**  ·  Jens Stage - 2 **1.80**  ·  Dariusz Stalmach - 2 **2.38**  ·  Ludovit Reis - 2 **2.62**  ·  Senne Lynen - 2 **3.25**  ·  Mick Schmetgens - 2 **4.33**  ·  Olivier Deman - 2 **4.33**  ·  Oskar Wojcik - 2 **4.33**  ·  Niklas Stark - 2 **4.50**  ·  Amos Pieper - 2 **5.50**  ·  Marco Friedl - 2 **8.00**  ·  Cedric Itten - 3 **1.73**  ·  Kenny Quetant - 3 **1.73**  ·  Niclas Fullkrug - 3 **1.44**  ·  Salim Musah - 3 **1.73**  ·  Justin Njinmah - 3 **1.91**  ·  Marco Grull - 3 **2.20**  ·  Jens Stage - 3 **3.40**  ·  Dariusz Stalmach - 3 **5.50**  ·  Ludovit Reis - 3 **6.00**  ·  Senne Lynen - 3 **8.00**  ·  Mick Schmetgens - 3 **13.00**  ·  Olivier Deman - 3 **13.00**  ·  Oskar Wojcik - 3 **13.00**  ·  Niklas Stark - 3 **13.00**  ·  Amos Pieper - 3 **17.00**  ·  Cedric Itten - 4 **2.75**  ·  Kenny Quetant - 4 **2.75**  ·  Niclas Fullkrug - 4 **2.00**  ·  Salim Musah - 4 **2.75**  ·  Justin Njinmah - 4 **3.25**  ·  Marco Grull - 4 **3.75**  ·  Jens Stage - 4 **7.00**  ·  Dariusz Stalmach - 4 **13.00**  ·  Ludovit Reis - 4 **15.00**  ·  Cedric Itten - 5 **5.00**  ·  Kenny Quetant - 5 **5.00**  ·  Niclas Fullkrug - 5 **3.40**  ·  Salim Musah - 5 **5.00**  ·  Justin Njinmah - 5 **6.00**  ·  Marco Grull - 5 **8.00**  ·  Jens Stage - 5 **15.00**  ·  Cedric Itten - 6 **10.00**  ·  Kenny Quetant - 6 **10.00**  ·  Niclas Fullkrug - 6 **5.50**  ·  Salim Musah - 6 **10.00**  ·  Justin Njinmah - 6 **13.00**  ·  Marco Grull - 6 **15.00**  ·  Youri Regeer - 1 **1.80**  ·  Youri Regeer - 2 **4.33**  ·  Youri Regeer - 3 **13.00**  ·  Marco Friedl - 3 **21.00**  ·  Senne Lynen - 4 **21.00**  ·  Paul Erevbenagie - 1 **1.18**  ·  Paul Erevbenagie - 2 **1.80**  ·  Paul Erevbenagie - 3 **3.40**  ·  Paul Erevbenagie - 4 **7.00**  ·  Paul Erevbenagie - 5 **15.00**  ·  Cedric Itten - 7 **19.00**  ·  Niclas Fullkrug - 7 **11.00**  ·  Justin Njinmah - 7 **21.00**  ·  Kenny Quetant - 7 **19.00**  ·  Salim Musah - 7 **19.00**  ·  Niclas Fullkrug - 8 **19.00**  ·  Ivan Chuki - 1 **1.06**  ·  Ivan Chuki - 2 **1.30**  ·  Ivan Chuki - 3 **1.91**  ·  Ivan Chuki - 4 **3.25**  ·  Ivan Chuki - 5 **6.00**  ·  Eren Dinkci - 1 **1.18**  ·  Eren Dinkci - 2 **1.80**  ·  Eren Dinkci - 3 **3.40**  ·  Eren Dinkci - 4 **7.00**  ·  Eren Dinkci - 5 **15.00**  ·  Ivan Chuki - 6 **13.00**  ·  Ivan Chuki - 7 **21.00**  ·  Mitchell Weiser - 1 **1.33**  ·  Mitchell Weiser - 2 **2.38**  ·  Mitchell Weiser - 3 **5.50**  ·  Mitchell Weiser - 4 **13.00**  ·  Darwin Soylu - 3 **3.25**  ·  Darwin Soylu - 4 **7.00**  ·  Darwin Soylu - 5 **15.00**  ·  Darwin Soylu - 2 **1.80**  ·  Darwin Soylu - 1 **1.17**
+- **Away Player Shots:** Moussa Diaby - 1 **1.03**  ·  Moussa Diaby - 2 **1.20**  ·  Moussa Diaby - 3 **1.62**  ·  Moussa Diaby - 4 **2.50**  ·  Moussa Diaby - 5 **4.00**  ·  Moussa Diaby - 6 **8.00**  ·  Moussa Diaby - 7 **15.00**  ·  Moussa Diaby - 8 **21.00**  ·  Patrik Schick - 1 **1.01**  ·  Christian Kofane - 1 **1.02**  ·  Victor Boniface - 1 **1.02**  ·  Ibrahim Maza - 1 **1.03**  ·  Eliesse Ben Seghir - 1 **1.04**  ·  Martin Terrier - 1 **1.05**  ·  Afonso Moreira - 1 **1.05**  ·  Montrell Culbreath - 1 **1.11**  ·  Nathan Tella - 1 **1.05**  ·  Jonas Hofmann - 1 **1.08**  ·  Malik Tillman - 1 **1.08**  ·  Aleix Garcia - 1 **1.18**  ·  Ezequiel Fernandez - 1 **1.40**  ·  Facundo Medina - 1 **1.50**  ·  Robert Andrich - 1 **1.40**  ·  Vazquez Lucas - 1 **1.25**  ·  Miguel Gutierrez - 1 **1.44**  ·  Edmond Tapsoba - 1 **1.30**  ·  Jarell Quansah - 1 **1.57**  ·  Loic Bade - 1 **1.57**  ·  Tim Oermann - 1 **2.00**  ·  Patrik Schick - 2 **1.08**  ·  Christian Kofane - 2 **1.17**  ·  Victor Boniface - 2 **1.14**  ·  Ibrahim Maza - 2 **1.18**  ·  Eliesse Ben Seghir - 2 **1.22**  ·  Martin Terrier - 2 **1.25**  ·  Afonso Moreira - 2 **1.30**  ·  Montrell Culbreath - 2 **1.53**  ·  Nathan Tella - 2 **1.30**  ·  Jonas Hofmann - 2 **1.40**  ·  Malik Tillman - 2 **1.40**  ·  Aleix Garcia - 2 **1.80**  ·  Ezequiel Fernandez - 2 **2.62**  ·  Facundo Medina - 2 **3.25**  ·  Robert Andrich - 2 **2.62**  ·  Vazquez Lucas - 2 **2.10**  ·  Miguel Gutierrez - 2 **2.75**  ·  Edmond Tapsoba - 2 **2.25**  ·  Jarell Quansah - 2 **3.50**  ·  Loic Bade - 2 **3.50**  ·  Tim Oermann - 2 **5.50**  ·  Patrik Schick - 3 **1.28**  ·  Christian Kofane - 3 **1.50**  ·  Victor Boniface - 3 **1.44**  ·  Ibrahim Maza - 3 **1.53**  ·  Eliesse Ben Seghir - 3 **1.67**  ·  Martin Terrier - 3 **1.73**  ·  Afonso Moreira - 3 **1.83**  ·  Montrell Culbreath - 3 **2.50**  ·  Nathan Tella - 3 **1.83**  ·  Jonas Hofmann - 3 **2.20**  ·  Malik Tillman - 3 **2.20**  ·  Aleix Garcia - 3 **3.40**  ·  Ezequiel Fernandez - 3 **6.00**  ·  Facundo Medina - 3 **8.00**  ·  Robert Andrich - 3 **6.00**  ·  Vazquez Lucas - 3 **4.33**  ·  Miguel Gutierrez - 3 **7.00**  ·  Edmond Tapsoba - 3 **5.00**  ·  Jarell Quansah - 3 **10.00**  ·  Loic Bade - 3 **10.00**  ·  Tim Oermann - 3 **17.00**  ·  Patrik Schick - 4 **1.73**  ·  Christian Kofane - 4 **2.20**  ·  Victor Boniface - 4 **2.00**  ·  Ibrahim Maza - 4 **2.25**  ·  Eliesse Ben Seghir - 4 **2.62**  ·  Martin Terrier - 4 **2.75**  ·  Afonso Moreira - 4 **3.00**  ·  Montrell Culbreath - 4 **4.50**  ·  Nathan Tella - 4 **3.00**  ·  Jonas Hofmann - 4 **3.75**  ·  Malik Tillman - 4 **3.75**  ·  Aleix Garcia - 4 **7.00**  ·  Ezequiel Fernandez - 4 **15.00**  ·  Facundo Medina - 4 **21.00**  ·  Robert Andrich - 4 **15.00**  ·  Vazquez Lucas - 4 **10.00**  ·  Miguel Gutierrez - 4 **17.00**  ·  Edmond Tapsoba - 4 **11.00**  ·  Jarell Quansah - 4 **21.00**  ·  Loic Bade - 4 **21.00**  ·  Patrik Schick - 5 **2.50**  ·  Christian Kofane - 5 **3.50**  ·  Victor Boniface - 5 **3.40**  ·  Ibrahim Maza - 5 **3.75**  ·  Eliesse Ben Seghir - 5 **4.33**  ·  Martin Terrier - 5 **5.00**  ·  Afonso Moreira - 5 **5.50**  ·  Montrell Culbreath - 5 **10.00**  ·  Nathan Tella - 5 **5.50**  ·  Jonas Hofmann - 5 **8.00**  ·  Malik Tillman - 5 **8.00**  ·  Aleix Garcia - 5 **15.00**  ·  Patrik Schick - 6 **4.00**  ·  Christian Kofane - 6 **6.50**  ·  Victor Boniface - 6 **5.50**  ·  Ibrahim Maza - 6 **7.00**  ·  Eliesse Ben Seghir - 6 **9.00**  ·  Martin Terrier - 6 **10.00**  ·  Afonso Moreira - 6 **11.00**  ·  Montrell Culbreath - 6 **21.00**  ·  Nathan Tella - 6 **11.00**  ·  Jonas Hofmann - 6 **15.00**  ·  Malik Tillman - 6 **15.00**  ·  Patrik Schick - 7 **7.00**  ·  Christian Kofane - 7 **13.00**  ·  Victor Boniface - 7 **11.00**  ·  Ibrahim Maza - 7 **13.00**  ·  Eliesse Ben Seghir - 7 **17.00**  ·  Martin Terrier - 7 **19.00**  ·  Afonso Moreira - 7 **21.00**  ·  Nathan Tella - 7 **21.00**  ·  Patrik Schick - 8 **13.00**  ·  Christian Kofane - 8 **21.00**  ·  Victor Boniface - 8 **19.00**  ·  Ibrahim Maza - 8 **21.00**  ·  Patrik Schick - 9 **21.00**  ·  Guela Doue - 1 **1.80**  ·  Guela Doue - 2 **4.33**  ·  Guela Doue - 3 **13.00**  ·  Edmond Tapsoba - 5 **21.00**  ·  Vazquez Lucas - 5 **21.00**
+- **Anytime Goal Scorer:** Arthur Augusto **10.00**  ·  Cedric Itten **2.88**  ·  Malik Tillman **3.60**  ·  Eliesse Ben Seghir **3.10**  ·  Loic Bade **8.00**  ·  Marco Grull **3.60**  ·  Ibrahim Maza **3.60**  ·  Guela Doue **10.00**  ·  Aleix Garcia **5.50**  ·  Montrell Culbreath **4.00**  ·  Salim Musah **2.88**  ·  Facundo Medina **10.00**  ·  Justin Njinmah **3.75**  ·  Niclas Fullkrug **2.30**  ·  Eren Dinkci **4.75**  ·  Youri Regeer **10.00**  ·  Miguel Gutierrez **8.00**  ·  Ludovit Reis **6.50**  ·  Moussa Diaby **2.60**  ·  Ezequiel Fernandez **6.50**  ·  Kenny Quetant **2.88**  ·  Oskar Wojcik **10.00**  ·  Darwin Soylu **4.75**  ·  Paul Erevbenagie **4.75**  ·  Ivan Chuki **3.75**  ·  Jarell Quansah **8.00**  ·  Vazquez Lucas **5.50**  ·  Edmond Tapsoba **6.50**  ·  Jonas Hofmann **3.60**  ·  Martin Terrier **2.88**  ·  Nathan Tella **3.10**  ·  Patrik Schick **1.91**  ·  Robert Andrich **6.50**  ·  Victor Boniface **2.30**  ·  Tim Oermann **12.00**  ·  Amos Pieper **12.00**  ·  Jens Stage **5.50**  ·  Marco Friedl **15.00**  ·  Mitchell Weiser **7.00**  ·  Olivier Deman **10.00**  ·  Niklas Stark **12.00**  ·  Senne Lynen **8.00**  ·  Christian Kofane **2.40**  ·  Afonso Moreira **3.10**  ·  Mick Schmetgens **10.00**  ·  Dariusz Stalmach **6.00**
+- **Player to Score or Assist:** Arthur Augusto **4.33**  ·  Cedric Itten **2.10**  ·  Malik Tillman **2.25**  ·  Eliesse Ben Seghir **2.25**  ·  Loic Bade **5.50**  ·  Marco Grull **2.38**  ·  Ibrahim Maza **2.10**  ·  Guela Doue **3.40**  ·  Aleix Garcia **2.30**  ·  Montrell Culbreath **2.75**  ·  Salim Musah **2.30**  ·  Facundo Medina **4.00**  ·  Justin Njinmah **2.75**  ·  Niclas Fullkrug **1.80**  ·  Eren Dinkci **3.00**  ·  Youri Regeer **4.50**  ·  Miguel Gutierrez **3.40**  ·  Ludovit Reis **3.75**  ·  Moussa Diaby **1.73**  ·  Ezequiel Fernandez **3.75**  ·  Kenny Quetant **2.20**  ·  Oskar Wojcik **5.50**  ·  Darwin Soylu **2.75**  ·  Paul Erevbenagie **2.60**  ·  Ivan Chuki **2.40**  ·  Jarell Quansah **5.50**  ·  Vazquez Lucas **2.75**  ·  Edmond Tapsoba **3.10**  ·  Jonas Hofmann **2.25**  ·  Martin Terrier **2.10**  ·  Nathan Tella **2.10**  ·  Patrik Schick **1.62**  ·  Robert Andrich **5.00**  ·  Victor Boniface **1.67**  ·  Tim Oermann **8.00**  ·  Amos Pieper **8.50**  ·  Jens Stage **3.10**  ·  Marco Friedl **8.50**  ·  Mitchell Weiser **3.00**  ·  Olivier Deman **4.75**  ·  Niklas Stark **7.50**  ·  Senne Lynen **4.50**  ·  Christian Kofane **1.91**  ·  Afonso Moreira **2.00**  ·  Mick Schmetgens **5.50**  ·  Dariusz Stalmach **3.60**
+
+## Estadísticas de equipo
+| | Werder Bremen (total) | Werder Bremen en casa | Bayer Leverkusen (total) | Bayer Leverkusen fuera |
+|---|---|---|---|---|
+| Partidos analizados | 14 | 6 | 20 | 10 |
+| Forma (últimos 5) | DEVDV | EVVEV | VDVVV | VVVDV |
+| Balance | 6V 4E 4D | 4V 2E 0D | 14V 1E 5D | 7V 1E 2D |
+| Goles a favor / partido | 2,14 | 2,83 | 2,60 | 2,40 |
+| Goles en contra / partido | 1,64 | 1,33 | 1,35 | 1,30 |
+| Goles a favor 1ª parte | 0,43 | 0,33 | 1,05 | 1,20 |
+| Goles a favor 2ª parte | 1,71 | 2,50 | 1,55 | 1,20 |
+| Goles en contra 1ª parte | 0,86 | 0,67 | 0,65 | 0,50 |
+| Goles en contra 2ª parte | 0,79 | 0,67 | 0,70 | 0,80 |
+| Más de 1,5 goles | 93% | 100% | 95% | 100% |
+| Más de 2,5 goles | 79% | 83% | 75% | 80% |
+| Más de 3,5 goles | 64% | 83% | 55% | 50% |
+| Ambos marcan | 71% | 67% | 50% | 50% |
+| Portería a cero | 21% | 33% | 40% | 40% |
+| Se queda sin marcar | 7% | 0% | 10% | 10% |
+| xG a favor | 1,58 | 1,87 | 2,44 | 2,37 |
+| xG en contra | 1,69 | 1,52 | 1,31 | 1,49 |
+| Tiros / partido | 16,3 | 17,7 | 19,6 | 19,8 |
+| Tiros a puerta / partido | 6,5 | 8,0 | 7,0 | 6,7 |
+| Tiros recibidos | 15,5 | 15,0 | 11,1 | 12,4 |
+| Tiros a puerta recibidos | 4,6 | 3,8 | 3,7 | 4,1 |
+| Posesión media % | 49 | 52 | 61 | 61 |
+| Córners a favor | 4,5 | 4,2 | 7,6 | 5,8 |
+| Córners en contra | 5,6 | 4,7 | 3,6 | 3,8 |
+| Córners a favor 1ª parte | 1,3 | 1,2 | 3,4 | 2,6 |
+| Córners a favor 2ª parte | 3,2 | 3,0 | 4,2 | 3,2 |
+| Córners totales del partido | 10,1 | 8,8 | 11,2 | 9,6 |
+| Córners totales 1ª parte | 3,9 | 3,5 | 5,5 | 5,0 |
+| Córners totales 2ª parte | 6,2 | 5,3 | 5,6 | 4,6 |
+| Más de 8,5 córners | 71% | 67% | 55% | 40% |
+| Más de 9,5 córners | 57% | 33% | 50% | 30% |
+| Más de 10,5 córners | 57% | 33% | 50% | 30% |
+| Faltas cometidas | 10,4 | 11,2 | 11,3 | 11,4 |
+| Faltas recibidas | 10,5 | 11,0 | 10,5 | 11,3 |
+| Amarillas propias | 1,8 | 2,0 | 1,9 | 2,0 |
+| Amarillas del rival | 1,4 | 1,5 | 2,0 | 2,4 |
+| Rojas / partido | 0,00 | 0,00 | 0,05 | 0,00 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Werder Bremen | Recibe Werder Bremen | Tarjetas Werder Bremen | Goles Bayer Leverkusen | Recibe Bayer Leverkusen | Tarjetas Bayer Leverkusen |
+|---|---|---|---|---|---|---|
+| 1-15' | 3 | 3 | 2 | 7 | 7 | 3 |
+| 16-30' | 2 | 7 | 4 | 6 | 2 | 4 |
+| 31-45' | 1 | 2 | 5 | 8 | 4 | 4 |
+| 46-60' | 4 | 4 | 7 | 9 | 4 | 9 |
+| 61-75' | 9 | 2 | 2 | 7 | 2 | 6 |
+| 76-90' | 11 | 5 | 5 | 15 | 8 | 17 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-01-24 · Bundesliga: Bayer Leverkusen 1-0 Werder Bremen
+- 2025-08-30 · Bundesliga: Werder Bremen 3-3 Bayer Leverkusen
+- 2025-03-08 · Bundesliga: Bayer Leverkusen 0-2 Werder Bremen
+- 2024-10-26 · Bundesliga: Werder Bremen 2-2 Bayer Leverkusen
+- 2024-04-14 · Bundesliga: Bayer Leverkusen 5-0 Werder Bremen
+- 2023-11-25 · Bundesliga: Werder Bremen 0-3 Bayer Leverkusen
+
+## Últimos partidos de Werder Bremen
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-05 | Bundesliga | Eintracht Frankfurt 2-1 Werder Bremen | fuera | 1-13 | 12 (4) - 27 (4) | 3-1 |
+| 2026-11-27 | Bundesliga | Werder Bremen 3-3 Borussia Mönchengladbach | casa | 7-4 | 20 (8) - 20 (6) | 2-3 |
+| 2026-11-22 | Bundesliga | Werder Bremen 4-0 Hamburger SV | casa | 1-8 | 18 (7) - 17 (2) | 3-3 |
+| 2026-11-07 | Bundesliga | VfB Stuttgart 1-0 Werder Bremen | fuera | 4-4 | 23 (5) - 13 (5) | 3-0 |
+| 2026-10-31 | Bundesliga | Werder Bremen 2-0 1899 Hoffenheim | casa | 8-4 | 18 (4) - 16 (2) | 3-0 |
+| 2026-10-27 | DFB-Pokal | Borussia Dortmund 3-2 Werder Bremen | fuera | 3-4 | 12 (6) - 12 (4) | 2-2 |
+
+## Jugadores de Werder Bremen
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| M. Friedl | D | 14 | 1260 | 1 | 0 | 7 | 0,5 | 2 | 0,1 | 13 | 9 | 0,6 | 1 | 0 |
+| A. Pieper | D | 14 | 1178 | 0 | 0 | 6 | 0,4 | 2 | 0,1 | 4 | 5 | 0,4 | 3 | 0 |
+| K. Hein | G | 13 | 1170 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 6 | 0,5 | 0 | 0 |
+| L. Reis | M | 14 | 1150 | 3 | 1 | 16 | 1,1 | 7 | 0,5 | 16 | 9 | 0,6 | 2 | 0 |
+| N. Füllkrug | F | 14 | 1107 | 14 | 1 | 48 | 3,4 | 27 | 1,9 | 27 | 11 | 0,8 | 3 | 0 |
+| O. Deman | D | 13 | 1076 | 0 | 1 | 11 | 0,8 | 4 | 0,3 | 12 | 8 | 0,6 | 4 | 0 |
+| Y. Regeer | M | 12 | 1034 | 0 | 1 | 10 | 0,8 | 4 | 0,3 | 12 | 10 | 0,8 | 2 | 0 |
+| Chuky San José | M | 14 | 1001 | 0 | 3 | 19 | 1,4 | 8 | 0,6 | 10 | 12 | 0,9 | 2 | 0 |
+| Arthur | D | 11 | 932 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 5 | 10 | 0,9 | 3 | 0 |
+| M. Grüll | F | 12 | 903 | 2 | 7 | 22 | 1,8 | 7 | 0,6 | 14 | 20 | 1,7 | 2 | 0 |
+| E. Dinkçi | M | 13 | 864 | 4 | 1 | 19 | 1,5 | 6 | 0,5 | 2 | 7 | 0,5 | 0 | 0 |
+| Mick Schmetgens | D | 12 | 511 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 4 | 10 | 0,8 | 2 | 0 |
+| M. Weiser | M | 9 | 273 | 1 | 0 | 10 | 1,1 | 6 | 0,7 | 5 | 6 | 0,7 | 0 | 0 |
+| J. Njinmah | M | 4 | 245 | 2 | 0 | 8 | 2,0 | 5 | 1,2 | 1 | 7 | 1,8 | 0 | 0 |
+| S. Lynen | M | 7 | 237 | 0 | 0 | 2 | 0,3 | 1 | 0,1 | 5 | 3 | 0,4 | 0 | 0 |
+| C. Itten | F | 11 | 208 | 0 | 0 | 9 | 0,8 | 3 | 0,3 | 5 | 3 | 0,3 | 0 | 0 |
+| Dariusz Stalmach | M | 9 | 188 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 5 | 2 | 0,2 | 1 | 0 |
+| P. Erevbenagie | F | 8 | 150 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 2 | 2 | 0,2 | 0 | 0 |
+| O. Wójcik | D | 5 | 116 | 0 | 1 | 3 | 0,6 | 1 | 0,2 | 1 | 0 | 0,0 | 0 | 0 |
+| Alexander Schlager | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+
+## Últimos partidos de Bayer Leverkusen
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-05 | Bundesliga | Bayer Leverkusen 3-1 Borussia Mönchengladbach | casa | 14-2 | 27 (10) - 11 (5) | 1-1 |
+| 2026-12-02 | DFB-Pokal | Bayer Leverkusen 4-5 RB Leipzig | casa | 11-10 | 21 (4) - 18 (7) | 5-1 |
+| 2026-11-29 | Bundesliga | Borussia Dortmund 1-2 Bayer Leverkusen | fuera | 5-2 | 25 (7) - 13 (4) | 1-2 |
+| 2026-11-26 | Europa League | Dinamo Zagreb 0-2 Bayer Leverkusen | fuera | 6-6 | 9 (2) - 14 (3) | 1-3 |
+| 2026-11-21 | Bundesliga | Bayer Leverkusen 4-0 SC Paderborn 07 | casa | 8-3 | 20 (10) - 8 (1) | 2-0 |
+| 2026-11-08 | Bundesliga | 1. FC Köln 1-2 Bayer Leverkusen | fuera | 6-2 | 14 (8) - 12 (6) | 5-6 |
+
+## Jugadores de Bayer Leverkusen
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Aleix García | M | 20 | 1789 | 1 | 7 | 20 | 1,0 | 6 | 0,3 | 6 | 7 | 0,3 | 4 | 0 |
+| E. Tapsoba | D | 20 | 1670 | 2 | 1 | 14 | 0,7 | 5 | 0,2 | 11 | 7 | 0,3 | 2 | 0 |
+| Miguel Gutiérrez | D | 19 | 1610 | 1 | 4 | 14 | 0,7 | 5 | 0,3 | 21 | 14 | 0,7 | 4 | 0 |
+| P. Schick | F | 20 | 1470 | 18 | 2 | 64 | 3,2 | 32 | 1,6 | 13 | 16 | 0,8 | 1 | 0 |
+| I. Maza | M | 18 | 1456 | 5 | 4 | 45 | 2,5 | 13 | 0,7 | 24 | 27 | 1,5 | 3 | 0 |
+| M. Flekken | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| F. Medina | D | 18 | 1400 | 2 | 0 | 10 | 0,6 | 6 | 0,3 | 20 | 10 | 0,6 | 5 | 1 |
+| J. Quansah | D | 19 | 1374 | 3 | 1 | 22 | 1,2 | 5 | 0,3 | 17 | 13 | 0,7 | 3 | 0 |
+| Afonso Moreira | M | 19 | 1268 | 2 | 4 | 40 | 2,1 | 20 | 1,1 | 14 | 28 | 1,5 | 2 | 0 |
+| E. Fernández | M | 19 | 1235 | 3 | 1 | 13 | 0,7 | 5 | 0,3 | 18 | 25 | 1,3 | 5 | 0 |
+| M. Tillman | M | 19 | 948 | 2 | 3 | 15 | 0,8 | 7 | 0,4 | 13 | 20 | 1,1 | 1 | 0 |
+| M. Diaby | M | 14 | 811 | 1 | 2 | 14 | 1,0 | 4 | 0,3 | 9 | 2 | 0,1 | 2 | 0 |
+| L. Badé | D | 11 | 707 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 14 | 1 | 0,1 | 2 | 0 |
+| Lucas Vázquez | M | 11 | 587 | 2 | 0 | 6 | 0,5 | 3 | 0,3 | 9 | 12 | 1,1 | 1 | 0 |
+| N. Tella | F | 12 | 520 | 1 | 2 | 28 | 2,3 | 9 | 0,8 | 9 | 7 | 0,6 | 1 | 0 |
+| R. Andrich | M | 12 | 520 | 1 | 0 | 8 | 0,7 | 4 | 0,3 | 13 | 4 | 0,3 | 1 | 0 |
+| J. Blaswich | G | 4 | 390 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,5 | 0 | 0 |
+| J. Hofmann | M | 13 | 381 | 3 | 1 | 11 | 0,8 | 7 | 0,5 | 2 | 2 | 0,2 | 1 | 0 |
+| Christian Kofane | F | 11 | 300 | 4 | 0 | 17 | 1,5 | 6 | 0,5 | 9 | 2 | 0,2 | 0 | 0 |
+| M. Terrier | F | 4 | 117 | 0 | 0 | 5 | 1,2 | 3 | 0,8 | 2 | 0 | 0,0 | 0 | 0 |

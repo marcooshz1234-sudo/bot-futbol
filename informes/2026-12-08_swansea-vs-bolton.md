@@ -1,7 +1,7 @@
 # Swansea – Bolton
 **Championship** · Regular Season - 20 · 08/12/2026 20:45 (hora España) · Swansea.com Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,51 +9,51 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Swansea (total) | Swansea en casa | Bolton (total) | Bolton fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 10 | 19 | 10 |
-| Forma (últimos 5) | VVDED | VEVDV | VDEDV | VDVEV |
-| Balance | 10V 3E 7D | 5V 3E 2D | 6V 3E 10D | 4V 2E 4D |
-| Goles a favor / partido | 1,60 | 1,60 | 1,37 | 1,50 |
-| Goles en contra / partido | 1,25 | 0,60 | 1,89 | 1,70 |
-| Goles a favor 1ª parte | 0,80 | 1,00 | 0,74 | 0,70 |
-| Goles a favor 2ª parte | 0,80 | 0,60 | 0,63 | 0,80 |
-| Goles en contra 1ª parte | 0,85 | 0,50 | 0,74 | 0,50 |
-| Goles en contra 2ª parte | 0,40 | 0,10 | 1,16 | 1,20 |
-| Más de 1,5 goles | 75% | 60% | 68% | 60% |
-| Más de 2,5 goles | 70% | 50% | 63% | 60% |
-| Más de 3,5 goles | 35% | 30% | 53% | 60% |
-| Ambos marcan | 50% | 30% | 63% | 50% |
-| Portería a cero | 35% | 50% | 21% | 30% |
-| Se queda sin marcar | 25% | 40% | 26% | 40% |
-| xG a favor | 1,60 | 1,87 | 1,48 | 1,41 |
-| xG en contra | 1,57 | 1,35 | 1,82 | 1,73 |
+| Partidos analizados | 20 | 10 | 20 | 10 |
+| Forma (últimos 5) | VVDED | VEVDV | VVDED | VDVEV |
+| Balance | 10V 3E 7D | 5V 3E 2D | 7V 3E 10D | 4V 2E 4D |
+| Goles a favor / partido | 1,60 | 1,60 | 1,45 | 1,50 |
+| Goles en contra / partido | 1,25 | 0,60 | 1,85 | 1,70 |
+| Goles a favor 1ª parte | 0,80 | 1,00 | 0,85 | 0,70 |
+| Goles a favor 2ª parte | 0,80 | 0,60 | 0,60 | 0,80 |
+| Goles en contra 1ª parte | 0,85 | 0,50 | 0,70 | 0,50 |
+| Goles en contra 2ª parte | 0,40 | 0,10 | 1,15 | 1,20 |
+| Más de 1,5 goles | 75% | 60% | 70% | 60% |
+| Más de 2,5 goles | 70% | 50% | 65% | 60% |
+| Más de 3,5 goles | 35% | 30% | 55% | 60% |
+| Ambos marcan | 50% | 30% | 65% | 50% |
+| Portería a cero | 35% | 50% | 20% | 30% |
+| Se queda sin marcar | 25% | 40% | 25% | 40% |
+| xG a favor | 1,60 | 1,87 | 1,51 | 1,41 |
+| xG en contra | 1,57 | 1,35 | 1,75 | 1,73 |
 | Tiros / partido | 12,8 | 14,2 | 14,4 | 13,0 |
-| Tiros a puerta / partido | 4,5 | 5,0 | 4,6 | 4,2 |
-| Tiros recibidos | 11,9 | 11,7 | 12,9 | 12,9 |
-| Tiros a puerta recibidos | 3,9 | 3,4 | 5,1 | 4,2 |
+| Tiros a puerta / partido | 4,5 | 5,0 | 4,7 | 4,2 |
+| Tiros recibidos | 11,9 | 11,7 | 12,6 | 12,9 |
+| Tiros a puerta recibidos | 3,9 | 3,4 | 5,0 | 4,2 |
 | Posesión media % | 58 | 60 | 52 | 50 |
 | Córners a favor | 4,5 | 4,7 | 5,2 | 4,3 |
-| Córners en contra | 4,8 | 3,7 | 5,2 | 5,2 |
-| Córners a favor 1ª parte | 2,0 | 2,3 | 2,0 | 1,9 |
-| Córners a favor 2ª parte | 2,5 | 2,4 | 3,2 | 2,4 |
-| Córners totales del partido | 9,3 | 8,4 | 10,4 | 9,5 |
-| Córners totales 1ª parte | 4,0 | 3,8 | 4,3 | 4,1 |
-| Córners totales 2ª parte | 5,3 | 4,6 | 6,1 | 5,4 |
-| Más de 8,5 córners | 65% | 50% | 63% | 60% |
-| Más de 9,5 córners | 45% | 20% | 63% | 60% |
-| Más de 10,5 córners | 35% | 10% | 53% | 40% |
-| Faltas cometidas | 10,2 | 10,1 | 10,2 | 11,3 |
+| Córners en contra | 4,8 | 3,7 | 5,1 | 5,2 |
+| Córners a favor 1ª parte | 2,0 | 2,3 | 2,1 | 1,9 |
+| Córners a favor 2ª parte | 2,5 | 2,4 | 3,1 | 2,4 |
+| Córners totales del partido | 9,3 | 8,4 | 10,3 | 9,5 |
+| Córners totales 1ª parte | 4,0 | 3,8 | 4,4 | 4,1 |
+| Córners totales 2ª parte | 5,3 | 4,6 | 6,0 | 5,4 |
+| Más de 8,5 córners | 65% | 50% | 65% | 60% |
+| Más de 9,5 córners | 45% | 20% | 65% | 60% |
+| Más de 10,5 córners | 35% | 10% | 50% | 40% |
+| Faltas cometidas | 10,2 | 10,1 | 9,9 | 11,3 |
 | Faltas recibidas | 11,5 | 11,7 | 11,2 | 10,6 |
 | Amarillas propias | 1,7 | 1,7 | 1,6 | 1,7 |
 | Amarillas del rival | 1,8 | 1,5 | 1,4 | 0,9 |
-| Rojas / partido | 0,05 | 0,00 | 0,11 | 0,20 |
+| Rojas / partido | 0,05 | 0,00 | 0,10 | 0,20 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Swansea | Recibe Swansea | Tarjetas Swansea | Goles Bolton | Recibe Bolton | Tarjetas Bolton |
 |---|---|---|---|---|---|---|
 | 1-15' | 6 | 7 | 2 | 4 | 7 | 0 |
-| 16-30' | 4 | 3 | 4 | 6 | 2 | 2 |
-| 31-45' | 6 | 7 | 3 | 4 | 5 | 9 |
-| 46-60' | 8 | 2 | 7 | 3 | 4 | 4 |
+| 16-30' | 4 | 3 | 4 | 8 | 2 | 3 |
+| 31-45' | 6 | 7 | 3 | 5 | 5 | 10 |
+| 46-60' | 8 | 2 | 7 | 3 | 5 | 4 |
 | 61-75' | 5 | 1 | 9 | 4 | 7 | 7 |
 | 76-90' | 3 | 5 | 11 | 5 | 11 | 10 |
 
@@ -106,33 +106,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Bolton
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Championship | Bolton 3-1 Blackburn | casa | 6-4 | 15 (6) - 7 (2) | 2-2 |
 | 2026-11-28 | Championship | Birmingham 2-4 Bolton | fuera | 5-3 | 25 (8) - 7 (3) | 1-1 |
 | 2026-11-25 | Championship | Bolton 1-3 West Brom | casa | 1-4 | 10 (2) - 10 (7) | 1-3 |
 | 2026-11-21 | Championship | Bolton 1-1 Portsmouth | casa | 7-4 | 16 (6) - 6 (1) | 2-2 |
 | 2026-11-06 | Championship | Derby 3-1 Bolton | fuera | 6-4 | 17 (6) - 9 (5) | 2-1 |
 | 2026-11-03 | Championship | Charlton 0-1 Bolton | fuera | 3-4 | 11 (3) - 14 (2) | 1-1 |
-| 2026-10-31 | Championship | Bolton 2-3 Bristol City | casa | 11-4 | 19 (6) - 14 (9) | 1-1 |
 
 ## Jugadores de Bolton
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| J. Sheehan | M | 19 | 1697 | 2 | 1 | 23 | 1,2 | 10 | 0,5 | 23 | 27 | 1,4 | 4 | 1 |
-| S. Dalby | F | 19 | 1452 | 7 | 0 | 28 | 1,5 | 14 | 0,7 | 13 | 21 | 1,1 | 0 | 0 |
-| Gaizka Larrazabal | M | 18 | 1372 | 1 | 5 | 17 | 0,9 | 4 | 0,2 | 17 | 9 | 0,5 | 3 | 0 |
-| M. Conway | D | 18 | 1278 | 0 | 2 | 8 | 0,4 | 0 | 0,0 | 10 | 22 | 1,2 | 1 | 0 |
+| J. Sheehan | M | 20 | 1787 | 2 | 1 | 23 | 1,1 | 10 | 0,5 | 24 | 28 | 1,4 | 5 | 1 |
+| S. Dalby | F | 20 | 1490 | 7 | 0 | 28 | 1,4 | 14 | 0,7 | 13 | 21 | 1,1 | 0 | 0 |
+| Gaizka Larrazabal | M | 19 | 1459 | 1 | 6 | 18 | 0,9 | 4 | 0,2 | 17 | 9 | 0,5 | 3 | 0 |
+| M. Conway | M | 19 | 1368 | 0 | 2 | 9 | 0,5 | 0 | 0,0 | 10 | 24 | 1,3 | 1 | 0 |
 | T. Gale | F | 19 | 1104 | 3 | 2 | 25 | 1,3 | 9 | 0,5 | 5 | 5 | 0,3 | 2 | 0 |
-| C. Forino-Joseph | D | 13 | 1012 | 0 | 0 | 13 | 1,0 | 4 | 0,3 | 2 | 13 | 1,0 | 1 | 0 |
-| A. Famewo | D | 14 | 983 | 0 | 0 | 7 | 0,5 | 1 | 0,1 | 9 | 13 | 0,9 | 4 | 0 |
-| G. Bazunu | G | 10 | 900 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 3 | 0,3 | 0 | 0 |
-| S. Iling-Junior | M | 17 | 888 | 1 | 1 | 19 | 1,1 | 8 | 0,5 | 18 | 7 | 0,4 | 2 | 0 |
-| Ruben Rodrigues | M | 16 | 860 | 4 | 1 | 29 | 1,8 | 14 | 0,9 | 14 | 29 | 1,8 | 1 | 0 |
+| C. Forino-Joseph | D | 14 | 1102 | 1 | 0 | 14 | 1,0 | 5 | 0,4 | 3 | 14 | 1,0 | 1 | 0 |
+| A. Famewo | D | 15 | 1073 | 0 | 0 | 8 | 0,5 | 1 | 0,1 | 10 | 14 | 0,9 | 4 | 0 |
+| G. Bazunu | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 4 | 0,4 | 0 | 0 |
+| S. Iling-Junior | M | 18 | 967 | 2 | 1 | 23 | 1,3 | 9 | 0,5 | 19 | 7 | 0,4 | 2 | 0 |
+| Ruben Rodrigues | M | 17 | 950 | 5 | 2 | 32 | 1,9 | 17 | 1,0 | 15 | 32 | 1,9 | 2 | 0 |
+| X. Simons | M | 14 | 874 | 1 | 0 | 8 | 0,6 | 3 | 0,2 | 9 | 6 | 0,4 | 0 | 1 |
 | J. Bonham | G | 9 | 817 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,2 | 0 | 0 |
-| X. Simons | M | 13 | 795 | 1 | 0 | 8 | 0,6 | 3 | 0,2 | 9 | 6 | 0,5 | 0 | 1 |
-| L. Brunt | D | 12 | 781 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 5 | 6 | 0,5 | 1 | 0 |
+| L. Brunt | D | 13 | 784 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 5 | 6 | 0,5 | 1 | 0 |
+| Luca Stephenson | D | 9 | 774 | 0 | 0 | 6 | 0,7 | 1 | 0,1 | 15 | 5 | 0,6 | 4 | 0 |
 | B. Davies | D | 10 | 747 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 4 | 7 | 0,7 | 1 | 0 |
-| E. Erhahon | M | 11 | 725 | 1 | 0 | 3 | 0,3 | 1 | 0,1 | 12 | 9 | 0,8 | 1 | 0 |
-| Luca Stephenson | D | 8 | 684 | 0 | 0 | 5 | 0,6 | 1 | 0,1 | 14 | 4 | 0,5 | 4 | 0 |
+| E. Erhahon | M | 12 | 736 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 12 | 9 | 0,8 | 1 | 0 |
 | E. Toal | D | 9 | 659 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 4 | 3 | 0,3 | 0 | 0 |
+| A. Ito | M | 13 | 544 | 3 | 1 | 11 | 0,8 | 5 | 0,4 | 4 | 4 | 0,3 | 0 | 0 |
 | K. Dong | F | 13 | 539 | 0 | 1 | 10 | 0,8 | 4 | 0,3 | 7 | 9 | 0,7 | 1 | 0 |
-| A. Ito | M | 12 | 533 | 3 | 1 | 10 | 0,8 | 4 | 0,3 | 4 | 4 | 0,3 | 0 | 0 |
 | John McAtee | F | 7 | 362 | 0 | 1 | 6 | 0,9 | 3 | 0,4 | 6 | 2 | 0,3 | 1 | 0 |

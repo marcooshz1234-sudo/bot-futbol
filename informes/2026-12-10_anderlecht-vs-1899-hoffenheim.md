@@ -1,7 +1,7 @@
 # Anderlecht – 1899 Hoffenheim
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Lotto Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:25_
@@ -56,51 +56,51 @@ _Actualizadas: 05/12 15:25_
 ## Estadísticas de equipo
 | | Anderlecht (total) | Anderlecht en casa | 1899 Hoffenheim (total) | 1899 Hoffenheim fuera |
 |---|---|---|---|---|
-| Partidos analizados | 11 | 5 | 18 | 9 |
-| Forma (últimos 5) | VVVDD | VDVVV | DVDVE | DEDEV |
-| Balance | 8V 1E 2D | 4V 0E 1D | 7V 2E 9D | 2V 2E 5D |
-| Goles a favor / partido | 2,09 | 2,40 | 1,67 | 1,22 |
-| Goles en contra / partido | 0,73 | 1,00 | 1,67 | 1,56 |
-| Goles a favor 1ª parte | 1,00 | 0,60 | 0,72 | 0,78 |
-| Goles a favor 2ª parte | 1,09 | 1,80 | 0,94 | 0,44 |
-| Goles en contra 1ª parte | 0,36 | 0,80 | 0,61 | 0,56 |
-| Goles en contra 2ª parte | 0,36 | 0,20 | 1,06 | 1,00 |
-| Más de 1,5 goles | 82% | 100% | 94% | 89% |
-| Más de 2,5 goles | 64% | 80% | 72% | 44% |
-| Más de 3,5 goles | 27% | 40% | 44% | 33% |
-| Ambos marcan | 45% | 60% | 61% | 56% |
-| Portería a cero | 45% | 40% | 17% | 11% |
-| Se queda sin marcar | 9% | 0% | 22% | 33% |
-| xG a favor | 1,58 | 2,02 | 1,76 | 1,54 |
-| xG en contra | 1,07 | 0,93 | 1,57 | 1,27 |
-| Tiros / partido | 13,5 | 15,5 | 17,9 | 17,9 |
-| Tiros a puerta / partido | 6,3 | 7,0 | 5,5 | 5,1 |
+| Partidos analizados | 11 | 5 | 19 | 10 |
+| Forma (últimos 5) | VVVDD | VDVVV | EDVDV | EDEDE |
+| Balance | 8V 1E 2D | 4V 0E 1D | 7V 3E 9D | 2V 3E 5D |
+| Goles a favor / partido | 2,09 | 2,40 | 1,63 | 1,20 |
+| Goles en contra / partido | 0,73 | 1,00 | 1,63 | 1,50 |
+| Goles a favor 1ª parte | 1,00 | 0,60 | 0,74 | 0,80 |
+| Goles a favor 2ª parte | 1,09 | 1,80 | 0,89 | 0,40 |
+| Goles en contra 1ª parte | 0,36 | 0,80 | 0,63 | 0,60 |
+| Goles en contra 2ª parte | 0,36 | 0,20 | 1,00 | 0,90 |
+| Más de 1,5 goles | 82% | 100% | 95% | 90% |
+| Más de 2,5 goles | 64% | 80% | 68% | 40% |
+| Más de 3,5 goles | 27% | 40% | 42% | 30% |
+| Ambos marcan | 45% | 60% | 63% | 60% |
+| Portería a cero | 45% | 40% | 16% | 10% |
+| Se queda sin marcar | 9% | 0% | 21% | 30% |
+| xG a favor | 1,58 | 2,02 | 1,74 | 1,54 |
+| xG en contra | 1,07 | 0,93 | 1,60 | 1,37 |
+| Tiros / partido | 13,5 | 15,5 | 17,6 | 17,3 |
+| Tiros a puerta / partido | 6,3 | 7,0 | 5,3 | 4,8 |
 | Tiros recibidos | 10,1 | 10,0 | 14,1 | 13,6 |
-| Tiros a puerta recibidos | 3,4 | 4,6 | 4,4 | 4,2 |
-| Posesión media % | 53 | 51 | 55 | 59 |
-| Córners a favor | 4,7 | 6,0 | 7,4 | 7,2 |
-| Córners en contra | 3,5 | 3,8 | 5,2 | 5,4 |
-| Córners a favor 1ª parte | 1,5 | 2,0 | 2,9 | 2,1 |
-| Córners a favor 2ª parte | 0,9 | 0,6 | 4,4 | 4,9 |
-| Córners totales del partido | 8,3 | 9,8 | 12,7 | 12,7 |
-| Córners totales 1ª parte | 3,0 | 3,2 | 4,8 | 4,3 |
-| Córners totales 2ª parte | 2,5 | 2,6 | 7,7 | 8,0 |
-| Más de 8,5 córners | 64% | 100% | 94% | 100% |
-| Más de 9,5 córners | 55% | 80% | 89% | 89% |
-| Más de 10,5 córners | 0% | 0% | 72% | 78% |
-| Faltas cometidas | 14,8 | 13,0 | 13,8 | 13,9 |
-| Faltas recibidas | 13,0 | 12,2 | 10,2 | 10,7 |
-| Amarillas propias | 2,7 | 2,2 | 2,0 | 2,0 |
-| Amarillas del rival | 2,5 | 2,8 | 1,9 | 2,1 |
-| Rojas / partido | 0,09 | 0,00 | 0,22 | 0,11 |
+| Tiros a puerta recibidos | 3,4 | 4,6 | 4,5 | 4,5 |
+| Posesión media % | 53 | 51 | 55 | 58 |
+| Córners a favor | 4,7 | 6,0 | 7,3 | 7,0 |
+| Córners en contra | 3,5 | 3,8 | 5,1 | 5,2 |
+| Córners a favor 1ª parte | 1,5 | 2,0 | 2,8 | 2,0 |
+| Córners a favor 2ª parte | 0,9 | 0,6 | 4,4 | 4,8 |
+| Córners totales del partido | 8,3 | 9,8 | 12,4 | 12,2 |
+| Córners totales 1ª parte | 3,0 | 3,2 | 4,7 | 4,2 |
+| Córners totales 2ª parte | 2,5 | 2,6 | 7,6 | 7,7 |
+| Más de 8,5 córners | 64% | 100% | 89% | 90% |
+| Más de 9,5 córners | 55% | 80% | 84% | 80% |
+| Más de 10,5 córners | 0% | 0% | 68% | 70% |
+| Faltas cometidas | 14,8 | 13,0 | 13,7 | 13,7 |
+| Faltas recibidas | 13,0 | 12,2 | 10,2 | 10,5 |
+| Amarillas propias | 2,7 | 2,2 | 1,9 | 1,9 |
+| Amarillas del rival | 2,5 | 2,8 | 1,9 | 2,2 |
+| Rojas / partido | 0,09 | 0,00 | 0,21 | 0,10 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Anderlecht | Recibe Anderlecht | Tarjetas Anderlecht | Goles 1899 Hoffenheim | Recibe 1899 Hoffenheim | Tarjetas 1899 Hoffenheim |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 2 | 0 | 6 | 2 | 2 |
-| 16-30' | 5 | 1 | 4 | 3 | 5 | 4 |
-| 31-45' | 3 | 1 | 1 | 4 | 4 | 7 |
-| 46-60' | 4 | 1 | 6 | 5 | 5 | 2 |
+| 16-30' | 5 | 1 | 4 | 3 | 6 | 4 |
+| 31-45' | 3 | 1 | 1 | 5 | 4 | 7 |
+| 46-60' | 4 | 1 | 6 | 5 | 5 | 3 |
 | 61-75' | 3 | 0 | 8 | 5 | 5 | 11 |
 | 76-90' | 5 | 3 | 12 | 7 | 9 | 16 |
 
@@ -149,33 +149,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de 1899 Hoffenheim
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Bundesliga | SC Freiburg 1-1 1899 Hoffenheim | fuera | 5-3 | 12 (2) - 14 (7) | 1-3 |
 | 2026-11-29 | Bundesliga | 1899 Hoffenheim 0-4 FC Augsburg | casa | 8-7 | 13 (4) - 19 (8) | 0-2 |
 | 2026-11-26 | Europa League | 1899 Hoffenheim 3-1 Sturm Graz | casa | 10-4 | 24 (7) - 12 (6) | 0-3 |
 | 2026-11-21 | Bundesliga | Eintracht Frankfurt 1-0 1899 Hoffenheim | fuera | 5-9 | 16 (4) - 21 (6) | 2-2 |
 | 2026-11-08 | Bundesliga | 1899 Hoffenheim 2-1 FC Schalke 04 | casa | 6-4 | 15 (7) - 23 (6) | 0-2 |
 | 2026-11-05 | Europa League | Crystal Palace 1-1 1899 Hoffenheim | fuera | 5-5 | 15 (5) - 13 (5) | 3-5 |
-| 2026-10-31 | Bundesliga | Werder Bremen 2-0 1899 Hoffenheim | fuera | 4-8 | 16 (2) - 18 (4) | 0-3 |
 
 ## Jugadores de 1899 Hoffenheim
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| L. Avdullahu | M | 18 | 1630 | 1 | 0 | 8 | 0,4 | 3 | 0,2 | 25 | 11 | 0,6 | 4 | 0 |
-| O. Baumann | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
-| V. Coufal | D | 16 | 1374 | 0 | 3 | 2 | 0,1 | 0 | 0,0 | 10 | 16 | 1,0 | 2 | 0 |
+| L. Avdullahu | M | 19 | 1720 | 1 | 0 | 8 | 0,4 | 3 | 0,2 | 26 | 11 | 0,6 | 4 | 0 |
+| O. Baumann | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| V. Coufal | D | 17 | 1464 | 0 | 3 | 2 | 0,1 | 0 | 0,0 | 11 | 18 | 1,1 | 3 | 0 |
 | O. Kabak | D | 16 | 1346 | 1 | 0 | 19 | 1,2 | 3 | 0,2 | 36 | 8 | 0,5 | 5 | 1 |
+| K. Machida | D | 16 | 1263 | 1 | 0 | 7 | 0,4 | 1 | 0,1 | 25 | 3 | 0,2 | 3 | 0 |
 | W. Burger | M | 16 | 1226 | 1 | 0 | 19 | 1,2 | 6 | 0,4 | 16 | 16 | 1,0 | 7 | 0 |
-| K. Machida | D | 15 | 1173 | 1 | 0 | 6 | 0,4 | 1 | 0,1 | 23 | 3 | 0,2 | 3 | 0 |
-| A. Daghim | M | 18 | 1074 | 3 | 2 | 19 | 1,1 | 6 | 0,3 | 18 | 15 | 0,8 | 1 | 0 |
-| T. Lemperle | F | 16 | 1016 | 2 | 3 | 22 | 1,4 | 9 | 0,6 | 25 | 5 | 0,3 | 1 | 0 |
+| A. Daghim | M | 19 | 1164 | 4 | 2 | 21 | 1,1 | 7 | 0,4 | 18 | 16 | 0,8 | 1 | 0 |
+| A. Hložek | F | 18 | 1029 | 5 | 1 | 43 | 2,4 | 17 | 0,9 | 16 | 13 | 0,7 | 1 | 0 |
+| T. Lemperle | F | 17 | 1028 | 2 | 3 | 23 | 1,4 | 9 | 0,5 | 27 | 5 | 0,3 | 1 | 0 |
 | M. Rots | D | 16 | 1008 | 0 | 0 | 10 | 0,6 | 3 | 0,2 | 13 | 9 | 0,6 | 1 | 1 |
-| A. Hložek | F | 17 | 951 | 5 | 1 | 41 | 2,4 | 17 | 1,0 | 15 | 11 | 0,6 | 1 | 0 |
-| A. Prass | M | 11 | 863 | 3 | 1 | 20 | 1,8 | 8 | 0,7 | 8 | 9 | 0,8 | 1 | 1 |
-| F. Asllani | F | 15 | 829 | 2 | 2 | 34 | 2,3 | 11 | 0,7 | 13 | 20 | 1,3 | 2 | 0 |
-| A. Kramarić | M | 17 | 828 | 2 | 4 | 21 | 1,2 | 9 | 0,5 | 2 | 5 | 0,3 | 2 | 0 |
-| B. Conté | M | 15 | 712 | 3 | 3 | 21 | 1,4 | 6 | 0,4 | 7 | 18 | 1,2 | 0 | 0 |
-| Bernardo | D | 8 | 471 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 8 | 2 | 0,2 | 2 | 1 |
+| A. Prass | M | 12 | 953 | 3 | 1 | 21 | 1,8 | 8 | 0,7 | 8 | 10 | 0,8 | 1 | 1 |
+| F. Asllani | M | 16 | 919 | 2 | 3 | 35 | 2,2 | 11 | 0,7 | 16 | 20 | 1,2 | 2 | 0 |
+| A. Kramarić | M | 18 | 895 | 2 | 4 | 22 | 1,2 | 9 | 0,5 | 2 | 5 | 0,3 | 2 | 0 |
+| B. Conté | M | 16 | 735 | 3 | 3 | 22 | 1,4 | 6 | 0,4 | 8 | 18 | 1,1 | 0 | 0 |
+| Bernardo | D | 9 | 567 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 9 | 4 | 0,4 | 2 | 1 |
+| P. Wimmer | M | 9 | 502 | 2 | 1 | 16 | 1,8 | 8 | 0,9 | 8 | 9 | 1,0 | 0 | 0 |
 | Albian Hajdari | D | 6 | 447 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 10 | 3 | 0,5 | 1 | 0 |
-| P. Wimmer | M | 8 | 435 | 2 | 1 | 15 | 1,9 | 8 | 1,0 | 8 | 9 | 1,1 | 0 | 0 |
 | R. Hranáč | D | 8 | 375 | 0 | 0 | 6 | 0,8 | 1 | 0,1 | 5 | 3 | 0,4 | 0 | 0 |
+| Natnael Abraha | D | 4 | 216 | 0 | 0 | 4 | 1,0 | 2 | 0,5 | 1 | 1 | 0,2 | 0 | 0 |
 | L. Philipp | G | 2 | 210 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Natnael Abraha | D | 3 | 193 | 0 | 0 | 3 | 1,0 | 1 | 0,3 | 1 | 1 | 0,3 | 0 | 0 |

@@ -1,7 +1,7 @@
 # Liverpool – FC Porto
 **Champions League** · League Stage - 6 · 09/12/2026 21:00 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:24_
@@ -53,53 +53,53 @@ _Actualizadas: 05/12 15:24_
 ## Estadísticas de equipo
 | | Liverpool (total) | Liverpool en casa | FC Porto (total) | FC Porto fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 11 | 18 | 8 |
-| Forma (últimos 5) | VEVVV | VVDEV | VVEVV | VVVDV |
-| Balance | 12V 5E 3D | 6V 3E 2D | 14V 1E 3D | 7V 0E 1D |
-| Goles a favor / partido | 2,10 | 1,82 | 2,06 | 2,12 |
-| Goles en contra / partido | 1,20 | 1,18 | 0,72 | 0,75 |
-| Goles a favor 1ª parte | 0,95 | 0,91 | 0,94 | 1,00 |
-| Goles a favor 2ª parte | 1,15 | 0,91 | 1,11 | 1,12 |
-| Goles en contra 1ª parte | 0,55 | 0,64 | 0,22 | 0,25 |
-| Goles en contra 2ª parte | 0,65 | 0,55 | 0,50 | 0,50 |
-| Más de 1,5 goles | 85% | 82% | 83% | 75% |
-| Más de 2,5 goles | 65% | 64% | 50% | 62% |
-| Más de 3,5 goles | 40% | 36% | 28% | 25% |
-| Ambos marcan | 60% | 55% | 44% | 50% |
-| Portería a cero | 30% | 27% | 44% | 50% |
-| Se queda sin marcar | 15% | 27% | 11% | 0% |
-| xG a favor | 1,99 | 1,95 | 1,89 | 1,60 |
-| xG en contra | 1,31 | 1,25 | 1,07 | 0,91 |
-| Tiros / partido | 17,8 | 16,6 | 14,8 | 12,4 |
-| Tiros a puerta / partido | 5,4 | 5,1 | 5,7 | 4,8 |
-| Tiros recibidos | 13,0 | 12,3 | 12,3 | 13,5 |
-| Tiros a puerta recibidos | 3,9 | 3,5 | 3,9 | 4,1 |
-| Posesión media % | 55 | 54 | 50 | 52 |
-| Córners a favor | 7,0 | 6,8 | 5,4 | 5,1 |
-| Córners en contra | 4,5 | 4,8 | 3,9 | 4,2 |
-| Córners a favor 1ª parte | 3,8 | 3,6 | 2,8 | 2,6 |
-| Córners a favor 2ª parte | 3,1 | 3,2 | 2,5 | 2,5 |
-| Córners totales del partido | 11,4 | 11,6 | 9,2 | 9,4 |
-| Córners totales 1ª parte | 5,8 | 5,4 | 4,4 | 4,2 |
-| Córners totales 2ª parte | 5,5 | 6,3 | 4,8 | 5,1 |
-| Más de 8,5 córners | 75% | 82% | 53% | 62% |
-| Más de 9,5 córners | 70% | 73% | 47% | 50% |
-| Más de 10,5 córners | 70% | 73% | 35% | 50% |
-| Faltas cometidas | 12,7 | 13,2 | 13,0 | 13,8 |
-| Faltas recibidas | 9,9 | 9,6 | 11,5 | 12,0 |
-| Amarillas propias | 1,9 | 1,8 | 1,5 | 1,9 |
-| Amarillas del rival | 1,8 | 1,7 | 2,0 | 1,6 |
-| Rojas / partido | 0,05 | 0,09 | 0,00 | 0,00 |
+| Partidos analizados | 21 | 11 | 19 | 9 |
+| Forma (últimos 5) | DVEVV | VVDEV | EVVEV | EVVVD |
+| Balance | 12V 5E 4D | 6V 3E 2D | 14V 2E 3D | 7V 1E 1D |
+| Goles a favor / partido | 2,00 | 1,82 | 2,05 | 2,11 |
+| Goles en contra / partido | 1,29 | 1,18 | 0,79 | 0,89 |
+| Goles a favor 1ª parte | 0,90 | 0,91 | 0,89 | 0,89 |
+| Goles a favor 2ª parte | 1,10 | 0,91 | 1,16 | 1,22 |
+| Goles en contra 1ª parte | 0,57 | 0,64 | 0,21 | 0,22 |
+| Goles en contra 2ª parte | 0,71 | 0,55 | 0,58 | 0,67 |
+| Más de 1,5 goles | 86% | 82% | 84% | 78% |
+| Más de 2,5 goles | 67% | 64% | 53% | 67% |
+| Más de 3,5 goles | 38% | 36% | 32% | 33% |
+| Ambos marcan | 57% | 55% | 47% | 56% |
+| Portería a cero | 29% | 27% | 42% | 44% |
+| Se queda sin marcar | 19% | 27% | 11% | 0% |
+| xG a favor | 1,92 | 1,95 | 1,85 | 1,55 |
+| xG en contra | 1,38 | 1,25 | 1,05 | 0,89 |
+| Tiros / partido | 17,3 | 16,6 | 14,9 | 12,8 |
+| Tiros a puerta / partido | 5,2 | 5,1 | 5,6 | 4,7 |
+| Tiros recibidos | 13,5 | 12,3 | 12,3 | 13,4 |
+| Tiros a puerta recibidos | 4,2 | 3,5 | 3,8 | 4,0 |
+| Posesión media % | 55 | 54 | 51 | 52 |
+| Córners a favor | 6,8 | 6,8 | 5,7 | 5,9 |
+| Córners en contra | 4,6 | 4,8 | 3,9 | 4,3 |
+| Córners a favor 1ª parte | 3,7 | 3,6 | 3,0 | 3,0 |
+| Córners a favor 2ª parte | 3,0 | 3,2 | 2,7 | 2,9 |
+| Córners totales del partido | 11,3 | 11,6 | 9,7 | 10,2 |
+| Córners totales 1ª parte | 5,9 | 5,4 | 4,6 | 4,7 |
+| Córners totales 2ª parte | 5,4 | 6,3 | 5,1 | 5,6 |
+| Más de 8,5 córners | 76% | 82% | 56% | 67% |
+| Más de 9,5 córners | 71% | 73% | 50% | 56% |
+| Más de 10,5 córners | 67% | 73% | 39% | 56% |
+| Faltas cometidas | 12,7 | 13,2 | 13,2 | 14,1 |
+| Faltas recibidas | 10,0 | 9,6 | 11,7 | 12,3 |
+| Amarillas propias | 1,9 | 1,8 | 1,6 | 2,0 |
+| Amarillas del rival | 1,9 | 1,7 | 2,1 | 1,9 |
+| Rojas / partido | 0,10 | 0,09 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Liverpool | Recibe Liverpool | Tarjetas Liverpool | Goles FC Porto | Recibe FC Porto | Tarjetas FC Porto |
 |---|---|---|---|---|---|---|
-| 1-15' | 7 | 2 | 3 | 7 | 0 | 2 |
-| 16-30' | 6 | 6 | 6 | 2 | 2 | 1 |
-| 31-45' | 7 | 3 | 4 | 8 | 2 | 8 |
-| 46-60' | 7 | 1 | 10 | 5 | 5 | 4 |
+| 1-15' | 7 | 2 | 4 | 7 | 0 | 2 |
+| 16-30' | 6 | 7 | 6 | 2 | 2 | 1 |
+| 31-45' | 7 | 3 | 5 | 8 | 2 | 8 |
+| 46-60' | 7 | 1 | 12 | 6 | 5 | 5 |
 | 61-75' | 8 | 7 | 7 | 8 | 1 | 5 |
-| 76-90' | 8 | 5 | 10 | 7 | 3 | 10 |
+| 76-90' | 8 | 7 | 11 | 8 | 5 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -117,67 +117,67 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Liverpool
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Premier League | Chelsea 3-0 Liverpool | fuera | 3-7 | 9 (2) - 23 (10) | 3-4 |
 | 2026-12-02 | Premier League | Liverpool 2-1 Sunderland | casa | 10-2 | 27 (7) - 10 (2) | 1-1 |
 | 2026-11-29 | Premier League | Everton 1-1 Liverpool | fuera | 9-5 | 21 (3) - 14 (4) | 1-2 |
 | 2026-11-25 | Champions League | Club Brugge KV 0-3 Liverpool | fuera | 4-8 | 13 (4) - 17 (5) | 0-0 |
 | 2026-11-22 | Premier League | Liverpool 4-0 Manchester United | casa | 15-5 | 28 (11) - 10 (3) | 1-0 |
 | 2026-11-08 | Premier League | Crystal Palace 1-3 Liverpool | fuera | 7-4 | 20 (8) - 19 (7) | 4-2 |
-| 2026-11-04 | Champions League | Fenerbahçe 3-2 Liverpool | fuera | 12-4 | 22 (6) - 17 (6) | 1-1 |
 
 ## Jugadores de Liverpool
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Alisson Becker | G | 18 | 1620 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 1 | 0 |
-| J. Jacquet | D | 20 | 1604 | 0 | 0 | 10 | 0,5 | 2 | 0,1 | 21 | 13 | 0,7 | 2 | 0 |
-| V. van Dijk | D | 19 | 1557 | 0 | 0 | 16 | 0,8 | 5 | 0,3 | 13 | 7 | 0,4 | 3 | 0 |
-| F. Wirtz | M | 19 | 1434 | 5 | 6 | 34 | 1,8 | 15 | 0,8 | 24 | 18 | 0,9 | 1 | 0 |
-| R. Araújo | D | 19 | 1318 | 2 | 1 | 18 | 0,9 | 5 | 0,3 | 11 | 3 | 0,2 | 4 | 0 |
-| A. Mac Allister | M | 20 | 1317 | 5 | 1 | 32 | 1,6 | 11 | 0,6 | 21 | 17 | 0,8 | 6 | 0 |
-| M. Kerkez | D | 17 | 1314 | 0 | 0 | 4 | 0,2 | 1 | 0,1 | 25 | 25 | 1,5 | 4 | 0 |
-| A. Isak | F | 18 | 1249 | 10 | 1 | 44 | 2,4 | 17 | 0,9 | 5 | 9 | 0,5 | 1 | 0 |
-| D. Szoboszlai | M | 15 | 1141 | 5 | 2 | 31 | 2,1 | 14 | 0,9 | 18 | 7 | 0,5 | 1 | 0 |
-| B. Barcola | F | 18 | 1131 | 4 | 4 | 34 | 1,9 | 10 | 0,6 | 16 | 5 | 0,3 | 4 | 0 |
+| Alisson Becker | G | 19 | 1710 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 1 | 0 |
+| J. Jacquet | D | 21 | 1694 | 0 | 0 | 10 | 0,5 | 2 | 0,1 | 21 | 13 | 0,6 | 2 | 0 |
+| V. van Dijk | D | 20 | 1647 | 0 | 0 | 16 | 0,8 | 5 | 0,2 | 13 | 8 | 0,4 | 3 | 0 |
+| F. Wirtz | M | 20 | 1517 | 5 | 6 | 35 | 1,8 | 16 | 0,8 | 27 | 19 | 0,9 | 1 | 0 |
+| M. Kerkez | D | 18 | 1404 | 0 | 0 | 4 | 0,2 | 1 | 0,1 | 28 | 27 | 1,5 | 4 | 0 |
+| R. Araújo | D | 20 | 1401 | 2 | 1 | 18 | 0,9 | 5 | 0,2 | 11 | 3 | 0,1 | 5 | 0 |
+| A. Mac Allister | M | 21 | 1381 | 5 | 1 | 32 | 1,5 | 11 | 0,5 | 23 | 19 | 0,9 | 7 | 0 |
+| A. Isak | F | 19 | 1313 | 10 | 1 | 45 | 2,4 | 17 | 0,9 | 5 | 11 | 0,6 | 1 | 0 |
+| D. Szoboszlai | M | 16 | 1230 | 5 | 2 | 35 | 2,2 | 15 | 0,9 | 20 | 9 | 0,6 | 1 | 0 |
+| B. Barcola | M | 19 | 1191 | 4 | 4 | 35 | 1,8 | 10 | 0,5 | 17 | 6 | 0,3 | 4 | 1 |
 | C. Gakpo | M | 12 | 898 | 3 | 6 | 17 | 1,4 | 7 | 0,6 | 15 | 16 | 1,3 | 0 | 0 |
-| R. Ngumoha | M | 18 | 890 | 1 | 4 | 16 | 0,9 | 2 | 0,1 | 8 | 22 | 1,2 | 0 | 0 |
-| T. Nyoni | M | 17 | 810 | 1 | 0 | 12 | 0,7 | 1 | 0,1 | 11 | 2 | 0,1 | 2 | 0 |
-| Víctor Muñoz | M | 16 | 725 | 3 | 1 | 20 | 1,2 | 7 | 0,4 | 14 | 14 | 0,9 | 2 | 0 |
+| R. Ngumoha | F | 19 | 897 | 1 | 4 | 16 | 0,8 | 2 | 0,1 | 8 | 22 | 1,2 | 0 | 0 |
+| T. Nyoni | M | 18 | 836 | 1 | 0 | 12 | 0,7 | 1 | 0,1 | 11 | 3 | 0,2 | 2 | 0 |
+| Víctor Muñoz | M | 17 | 815 | 3 | 1 | 21 | 1,2 | 7 | 0,4 | 16 | 15 | 0,9 | 3 | 0 |
 | R. Gravenberch | M | 12 | 663 | 0 | 1 | 6 | 0,5 | 3 | 0,2 | 13 | 11 | 0,9 | 2 | 1 |
 | J. Frimpong | D | 12 | 575 | 1 | 2 | 3 | 0,2 | 1 | 0,1 | 10 | 4 | 0,3 | 2 | 0 |
+| L. Koumas | F | 19 | 493 | 1 | 1 | 10 | 0,5 | 6 | 0,3 | 9 | 4 | 0,2 | 1 | 0 |
 | K. Tsimikas | D | 10 | 492 | 0 | 3 | 2 | 0,2 | 1 | 0,1 | 11 | 7 | 0,7 | 0 | 0 |
-| L. Koumas | F | 18 | 467 | 1 | 1 | 10 | 0,6 | 6 | 0,3 | 9 | 4 | 0,2 | 1 | 0 |
-| J. Gomez | D | 9 | 264 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 3 | 0,3 | 0 | 0 |
+| J. Gomez | D | 10 | 271 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 2 | 3 | 0,3 | 0 | 0 |
 | G. Mamardashvili | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,5 | 0 | 0 |
 
 ## Últimos partidos de FC Porto
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Primeira Liga | Santa Clara 2-2 FC Porto | fuera | 12-5 | 16 (4) - 13 (3) | 3-4 |
 | 2026-11-29 | Primeira Liga | FC Porto 2-0 Sporting CP | casa | 2-4 | 16 (7) - 8 (3) | 2-1 |
 | 2026-11-24 | Champions League | Feyenoord 0-1 FC Porto | fuera | 4-8 | 9 (3) - 21 (7) | 4-2 |
 | 2026-11-20 | Taça de Portugal | FC Porto 1-1 Paredes | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-08 | Primeira Liga | Vitória SC 1-2 FC Porto | fuera | 5-4 | 12 (4) - 16 (6) | 4-2 |
 | 2026-11-04 | Champions League | FC Porto 4-1 Napoli | casa | 5-5 | 19 (8) - 11 (6) | 1-4 |
-| 2026-10-31 | Primeira Liga | FC Porto 4-0 Estoril | casa | 8-0 | 24 (11) - 7 (0) | 1-0 |
 
 ## Jugadores de FC Porto
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Diogo Costa | G | 17 | 1535 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| J. Kiwior | D | 17 | 1535 | 2 | 1 | 8 | 0,5 | 3 | 0,2 | 16 | 7 | 0,4 | 2 | 0 |
-| Pepê Aquino | F | 17 | 1452 | 0 | 7 | 18 | 1,1 | 4 | 0,2 | 14 | 20 | 1,2 | 1 | 0 |
-| P. Rosario | M | 17 | 1382 | 0 | 1 | 11 | 0,6 | 4 | 0,2 | 23 | 20 | 1,2 | 4 | 0 |
-| Victor Mow Froholdt | M | 15 | 1305 | 3 | 1 | 14 | 0,9 | 8 | 0,5 | 23 | 14 | 0,9 | 1 | 0 |
-| Alberto Baio | D | 16 | 1268 | 0 | 2 | 15 | 0,9 | 5 | 0,3 | 26 | 22 | 1,4 | 1 | 0 |
-| J. Bednarek | D | 15 | 1268 | 2 | 0 | 12 | 0,8 | 4 | 0,3 | 15 | 6 | 0,4 | 2 | 0 |
-| Gabri Veiga | M | 17 | 1158 | 8 | 5 | 32 | 1,9 | 15 | 0,9 | 19 | 25 | 1,5 | 2 | 0 |
+| Diogo Costa | G | 18 | 1625 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| J. Kiwior | D | 18 | 1625 | 2 | 1 | 9 | 0,5 | 3 | 0,2 | 19 | 7 | 0,4 | 2 | 0 |
+| Pepê Aquino | F | 18 | 1513 | 0 | 7 | 19 | 1,1 | 4 | 0,2 | 16 | 24 | 1,3 | 1 | 0 |
+| P. Rosario | M | 18 | 1472 | 0 | 1 | 11 | 0,6 | 4 | 0,2 | 24 | 21 | 1,2 | 4 | 0 |
+| Victor Mow Froholdt | M | 16 | 1395 | 3 | 2 | 18 | 1,1 | 9 | 0,6 | 26 | 16 | 1,0 | 2 | 0 |
+| J. Bednarek | D | 16 | 1358 | 2 | 0 | 12 | 0,8 | 4 | 0,2 | 17 | 6 | 0,4 | 2 | 0 |
+| Alberto Baio | D | 17 | 1282 | 0 | 2 | 15 | 0,9 | 5 | 0,3 | 27 | 22 | 1,3 | 1 | 0 |
+| Gabri Veiga | M | 18 | 1219 | 9 | 5 | 34 | 1,9 | 16 | 0,9 | 20 | 25 | 1,4 | 3 | 0 |
 | André Silva | F | 16 | 902 | 4 | 2 | 21 | 1,3 | 9 | 0,6 | 10 | 16 | 1,0 | 1 | 0 |
-| Z. Sanusi | D | 11 | 775 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 5 | 0,5 | 1 | 0 |
-| William | F | 11 | 683 | 2 | 2 | 17 | 1,5 | 9 | 0,8 | 10 | 12 | 1,1 | 0 | 0 |
-| Borja Sainz | F | 16 | 605 | 6 | 1 | 19 | 1,2 | 12 | 0,8 | 10 | 8 | 0,5 | 1 | 0 |
-| Martim Fernandes | D | 11 | 513 | 1 | 0 | 3 | 0,3 | 1 | 0,1 | 3 | 7 | 0,6 | 0 | 0 |
-| Hwang In-beom | M | 14 | 459 | 1 | 2 | 3 | 0,2 | 1 | 0,1 | 8 | 5 | 0,4 | 3 | 0 |
-| Samu | F | 10 | 421 | 3 | 0 | 13 | 1,3 | 7 | 0,7 | 6 | 6 | 0,6 | 0 | 0 |
+| Z. Sanusi | D | 12 | 865 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 8 | 0,7 | 1 | 0 |
+| William | F | 12 | 728 | 2 | 2 | 18 | 1,5 | 9 | 0,8 | 11 | 12 | 1,0 | 0 | 0 |
+| Borja Sainz | F | 17 | 634 | 7 | 1 | 20 | 1,2 | 13 | 0,8 | 11 | 9 | 0,5 | 2 | 0 |
+| Martim Fernandes | D | 12 | 589 | 1 | 0 | 5 | 0,4 | 1 | 0,1 | 4 | 9 | 0,8 | 0 | 0 |
+| Hwang In-Beom | M | 15 | 488 | 1 | 2 | 3 | 0,2 | 1 | 0,1 | 8 | 5 | 0,3 | 3 | 0 |
+| Samu | F | 11 | 482 | 3 | 1 | 17 | 1,5 | 8 | 0,7 | 6 | 7 | 0,6 | 0 | 0 |
 | Francisco Moura | D | 6 | 372 | 0 | 0 | 2 | 0,3 | 2 | 0,3 | 7 | 2 | 0,3 | 1 | 0 |
 | A. Varela | M | 10 | 370 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 7 | 5 | 0,5 | 3 | 0 |
 | N. Pérez | D | 8 | 262 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 3 | 1 | 0,1 | 0 | 0 |
-| O. Pietuszewski | F | 6 | 201 | 1 | 0 | 10 | 1,7 | 3 | 0,5 | 4 | 9 | 1,5 | 1 | 0 |
-| Santiago Giménez | F | 8 | 179 | 1 | 1 | 10 | 1,2 | 7 | 0,9 | 4 | 4 | 0,5 | 1 | 0 |
+| O. Pietuszewski | F | 7 | 246 | 1 | 0 | 10 | 1,4 | 3 | 0,4 | 4 | 10 | 1,4 | 1 | 0 |
+| S. Giménez | F | 9 | 208 | 1 | 1 | 10 | 1,1 | 7 | 0,8 | 5 | 4 | 0,4 | 1 | 0 |

@@ -1,7 +1,7 @@
 # SC Freiburg – Panathinaikos
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Europa-Park Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:25_
@@ -52,53 +52,53 @@ _Actualizadas: 05/12 15:25_
 ## Estadísticas de equipo
 | | SC Freiburg (total) | SC Freiburg en casa | Panathinaikos (total) | Panathinaikos fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 10 | 10 | 5 |
-| Forma (últimos 5) | VEVVV | EVVVD | DVVVV | DVVVV |
-| Balance | 15V 2E 3D | 8V 1E 1D | 6V 3E 1D | 4V 0E 1D |
-| Goles a favor / partido | 2,30 | 2,80 | 2,20 | 2,60 |
-| Goles en contra / partido | 1,20 | 1,30 | 1,40 | 1,40 |
-| Goles a favor 1ª parte | 0,90 | 1,10 | 0,80 | 0,80 |
-| Goles a favor 2ª parte | 1,40 | 1,70 | 1,40 | 1,80 |
-| Goles en contra 1ª parte | 0,65 | 0,70 | 0,30 | 0,00 |
-| Goles en contra 2ª parte | 0,55 | 0,60 | 1,10 | 1,40 |
-| Más de 1,5 goles | 85% | 100% | 100% | 100% |
-| Más de 2,5 goles | 80% | 90% | 90% | 100% |
-| Más de 3,5 goles | 50% | 70% | 40% | 40% |
-| Ambos marcan | 70% | 80% | 100% | 100% |
-| Portería a cero | 25% | 20% | 0% | 0% |
+| Partidos analizados | 21 | 11 | 10 | 5 |
+| Forma (últimos 5) | EVEVV | EEVVV | DVVVV | DVVVV |
+| Balance | 15V 3E 3D | 8V 2E 1D | 6V 3E 1D | 4V 0E 1D |
+| Goles a favor / partido | 2,24 | 2,64 | 2,20 | 2,60 |
+| Goles en contra / partido | 1,19 | 1,27 | 1,40 | 1,40 |
+| Goles a favor 1ª parte | 0,90 | 1,09 | 0,80 | 0,80 |
+| Goles a favor 2ª parte | 1,33 | 1,55 | 1,40 | 1,80 |
+| Goles en contra 1ª parte | 0,67 | 0,73 | 0,30 | 0,00 |
+| Goles en contra 2ª parte | 0,52 | 0,55 | 1,10 | 1,40 |
+| Más de 1,5 goles | 86% | 100% | 100% | 100% |
+| Más de 2,5 goles | 76% | 82% | 90% | 100% |
+| Más de 3,5 goles | 48% | 64% | 40% | 40% |
+| Ambos marcan | 71% | 82% | 100% | 100% |
+| Portería a cero | 24% | 18% | 0% | 0% |
 | Se queda sin marcar | 5% | 0% | 0% | 0% |
-| xG a favor | 1,75 | 2,04 | 2,69 | 2,20 |
-| xG en contra | 1,22 | 1,11 | 0,90 | 1,15 |
-| Tiros / partido | 16,7 | 18,2 | 19,0 | 16,4 |
-| Tiros a puerta / partido | 5,5 | 6,2 | 7,9 | 7,2 |
-| Tiros recibidos | 9,4 | 8,5 | 12,6 | 14,6 |
-| Tiros a puerta recibidos | 3,1 | 2,9 | 3,5 | 3,8 |
+| xG a favor | 1,77 | 2,04 | 2,69 | 2,20 |
+| xG en contra | 1,24 | 1,15 | 0,90 | 1,15 |
+| Tiros / partido | 16,6 | 17,8 | 19,0 | 16,4 |
+| Tiros a puerta / partido | 5,6 | 6,3 | 7,9 | 7,2 |
+| Tiros recibidos | 9,6 | 8,8 | 12,6 | 14,6 |
+| Tiros a puerta recibidos | 3,0 | 2,8 | 3,5 | 3,8 |
 | Posesión media % | 52 | 55 | 55 | 53 |
-| Córners a favor | 5,3 | 5,4 | 7,0 | 5,0 |
-| Córners en contra | 3,4 | 2,6 | 5,1 | 6,0 |
-| Córners a favor 1ª parte | 2,8 | 2,7 | 2,9 | 2,0 |
-| Córners a favor 2ª parte | 2,6 | 2,7 | 3,3 | 2,6 |
+| Córners a favor | 5,2 | 5,2 | 7,0 | 5,0 |
+| Córners en contra | 3,4 | 2,8 | 5,1 | 6,0 |
+| Córners a favor 1ª parte | 2,7 | 2,6 | 2,9 | 2,0 |
+| Córners a favor 2ª parte | 2,5 | 2,5 | 3,3 | 2,6 |
 | Córners totales del partido | 8,7 | 8,0 | 12,1 | 11,0 |
-| Córners totales 1ª parte | 4,4 | 3,9 | 5,0 | 3,6 |
-| Córners totales 2ª parte | 4,3 | 4,1 | 4,8 | 5,0 |
-| Más de 8,5 córners | 50% | 40% | 90% | 80% |
-| Más de 9,5 córners | 35% | 20% | 60% | 20% |
-| Más de 10,5 córners | 20% | 20% | 60% | 20% |
-| Faltas cometidas | 10,3 | 10,4 | 12,6 | 13,0 |
-| Faltas recibidas | 13,3 | 14,0 | 13,3 | 13,2 |
-| Amarillas propias | 1,9 | 1,7 | 2,2 | 2,8 |
-| Amarillas del rival | 2,0 | 2,2 | 1,7 | 2,0 |
-| Rojas / partido | 0,05 | 0,10 | 0,00 | 0,00 |
+| Córners totales 1ª parte | 4,3 | 3,8 | 5,0 | 3,6 |
+| Córners totales 2ª parte | 4,3 | 4,2 | 4,8 | 5,0 |
+| Más de 8,5 córners | 48% | 36% | 90% | 80% |
+| Más de 9,5 córners | 33% | 18% | 60% | 20% |
+| Más de 10,5 córners | 19% | 18% | 60% | 20% |
+| Faltas cometidas | 10,3 | 10,3 | 12,6 | 13,0 |
+| Faltas recibidas | 13,2 | 13,8 | 13,3 | 13,2 |
+| Amarillas propias | 1,9 | 1,8 | 2,2 | 2,8 |
+| Amarillas del rival | 2,0 | 2,1 | 1,7 | 2,0 |
+| Rojas / partido | 0,05 | 0,09 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles SC Freiburg | Recibe SC Freiburg | Tarjetas SC Freiburg | Goles Panathinaikos | Recibe Panathinaikos | Tarjetas Panathinaikos |
 |---|---|---|---|---|---|---|
 | 1-15' | 8 | 3 | 1 | 2 | 0 | 0 |
-| 16-30' | 6 | 6 | 3 | 2 | 0 | 1 |
-| 31-45' | 4 | 4 | 8 | 4 | 3 | 7 |
+| 16-30' | 7 | 6 | 3 | 2 | 0 | 1 |
+| 31-45' | 4 | 5 | 8 | 4 | 3 | 7 |
 | 46-60' | 6 | 2 | 8 | 6 | 1 | 4 |
-| 61-75' | 10 | 1 | 5 | 5 | 2 | 2 |
-| 76-90' | 12 | 8 | 13 | 3 | 8 | 8 |
+| 61-75' | 10 | 1 | 7 | 5 | 2 | 2 |
+| 76-90' | 12 | 8 | 14 | 3 | 8 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -111,33 +111,33 @@ _Sin precedentes recientes._
 ## Últimos partidos de SC Freiburg
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Bundesliga | SC Freiburg 1-1 1899 Hoffenheim | casa | 3-5 | 14 (7) - 12 (2) | 3-1 |
 | 2026-12-02 | DFB-Pokal | 1. FC Kaiserslautern 1-2 SC Freiburg | fuera | 4-6 | 17 (6) - 8 (3) | 2-4 |
 | 2026-11-29 | Bundesliga | SC Freiburg 2-2 RB Leipzig | casa | 4-4 | 13 (3) - 16 (6) | 0-3 |
 | 2026-11-26 | Conference League | SC Freiburg 2-1 Twente | casa | 2-2 | 15 (4) - 10 (5) | 4-3 |
 | 2026-11-21 | Bundesliga | SV Elversberg 0-1 SC Freiburg | fuera | 3-5 | 9 (1) - 10 (2) | 3-0 |
 | 2026-11-08 | Bundesliga | SC Freiburg 2-0 Union Berlin | casa | 5-1 | 20 (9) - 4 (0) | 2-2 |
-| 2026-11-05 | Conference League | Trabzonspor 0-1 SC Freiburg | fuera | 4-6 | 12 (5) - 15 (2) | 3-2 |
 
 ## Jugadores de SC Freiburg
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M. Eggestein | M | 20 | 1800 | 5 | 1 | 22 | 1,1 | 10 | 0,5 | 10 | 13 | 0,7 | 4 | 0 |
-| M. Ginter | D | 20 | 1788 | 2 | 3 | 27 | 1,4 | 9 | 0,5 | 7 | 26 | 1,3 | 2 | 0 |
-| M. Backhaus | G | 18 | 1620 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
-| Y. Engelhardt | M | 17 | 1398 | 2 | 1 | 15 | 0,9 | 4 | 0,2 | 27 | 18 | 1,1 | 4 | 0 |
-| J. Makengo | D | 17 | 1367 | 1 | 2 | 7 | 0,4 | 3 | 0,2 | 16 | 22 | 1,3 | 1 | 0 |
-| I. Matanović | F | 20 | 1361 | 11 | 3 | 53 | 2,6 | 28 | 1,4 | 20 | 37 | 1,9 | 2 | 0 |
-| Y. Suzuki | M | 19 | 1313 | 6 | 1 | 26 | 1,4 | 14 | 0,7 | 14 | 18 | 0,9 | 5 | 1 |
-| P. Lienhart | D | 19 | 1253 | 0 | 1 | 5 | 0,3 | 0 | 0,0 | 8 | 12 | 0,6 | 2 | 0 |
-| P. Treu | D | 17 | 1137 | 0 | 1 | 4 | 0,2 | 2 | 0,1 | 10 | 25 | 1,5 | 1 | 0 |
+| M. Eggestein | M | 21 | 1890 | 5 | 1 | 23 | 1,1 | 10 | 0,5 | 10 | 14 | 0,7 | 4 | 0 |
+| M. Ginter | D | 21 | 1878 | 2 | 3 | 29 | 1,4 | 9 | 0,4 | 7 | 28 | 1,3 | 2 | 0 |
+| M. Backhaus | G | 19 | 1710 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
+| Y. Engelhardt | M | 18 | 1470 | 2 | 1 | 15 | 0,8 | 4 | 0,2 | 27 | 19 | 1,1 | 4 | 0 |
+| J. Makengo | D | 18 | 1457 | 1 | 2 | 7 | 0,4 | 3 | 0,2 | 17 | 22 | 1,2 | 1 | 0 |
+| I. Matanović | F | 21 | 1444 | 11 | 3 | 56 | 2,7 | 30 | 1,4 | 23 | 39 | 1,9 | 3 | 0 |
+| Y. Suzuki | M | 20 | 1403 | 6 | 1 | 27 | 1,4 | 14 | 0,7 | 14 | 19 | 0,9 | 5 | 1 |
+| P. Lienhart | D | 20 | 1343 | 0 | 1 | 5 | 0,2 | 0 | 0,0 | 9 | 12 | 0,6 | 3 | 0 |
+| P. Treu | D | 18 | 1209 | 0 | 1 | 4 | 0,2 | 2 | 0,1 | 10 | 28 | 1,6 | 1 | 0 |
 | J. Beste | M | 18 | 1137 | 1 | 2 | 15 | 0,8 | 2 | 0,1 | 7 | 19 | 1,1 | 5 | 0 |
 | D. Scherhant | M | 17 | 1101 | 3 | 7 | 26 | 1,5 | 11 | 0,6 | 22 | 17 | 1,0 | 0 | 0 |
-| L. Kübler | D | 16 | 803 | 2 | 1 | 10 | 0,6 | 3 | 0,2 | 14 | 9 | 0,6 | 0 | 0 |
-| V. Grifo | M | 18 | 719 | 1 | 6 | 17 | 0,9 | 8 | 0,4 | 1 | 3 | 0,2 | 1 | 0 |
-| Cyriaque Kalou Irié | M | 17 | 609 | 3 | 1 | 23 | 1,4 | 7 | 0,4 | 16 | 6 | 0,4 | 2 | 0 |
-| L. Höler | F | 16 | 590 | 1 | 0 | 16 | 1,0 | 4 | 0,2 | 8 | 7 | 0,4 | 3 | 0 |
+| L. Kübler | D | 17 | 821 | 2 | 1 | 10 | 0,6 | 3 | 0,2 | 14 | 9 | 0,5 | 0 | 0 |
+| V. Grifo | M | 19 | 806 | 2 | 6 | 20 | 1,1 | 11 | 0,6 | 2 | 4 | 0,2 | 1 | 0 |
+| Cyriaque Kalou Irié | M | 18 | 696 | 3 | 2 | 26 | 1,4 | 8 | 0,4 | 17 | 6 | 0,3 | 2 | 0 |
+| L. Höler | F | 17 | 593 | 1 | 0 | 17 | 1,0 | 5 | 0,3 | 8 | 7 | 0,4 | 3 | 0 |
 | M. Rosenfelder | D | 11 | 573 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 8 | 0,7 | 0 | 0 |
-| K. Goto | F | 17 | 344 | 5 | 0 | 7 | 0,4 | 5 | 0,3 | 11 | 8 | 0,5 | 1 | 0 |
+| K. Goto | F | 18 | 351 | 5 | 0 | 7 | 0,4 | 5 | 0,3 | 11 | 8 | 0,4 | 1 | 0 |
 | P. Osterhage | M | 6 | 341 | 0 | 1 | 4 | 0,7 | 1 | 0,2 | 7 | 5 | 0,8 | 2 | 0 |
 | C. Günter | D | 5 | 315 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 1 | 0 |
 | F. Müller | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |

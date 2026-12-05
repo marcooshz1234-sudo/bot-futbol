@@ -1,12 +1,12 @@
 # Heerenveen – Cambuur
 **Eredivisie** · Regular Season - 15 · 06/12/2026 12:15 (hora España) · Abe Lenstra Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:23_
+_Actualizadas: 05/12 21:25_
 
-- **1X2:** 1 **1.57**  ·  X **4.75**  ·  2 **4.75**
+- **1X2:** 1 **1.57**  ·  X **4.75**  ·  2 **5.00**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.18**  ·  X2 **2.30**
 - **Ambos marcan:** Sí **1.40**  ·  No **2.75**
 - **Goles más/menos:**

@@ -1,10 +1,10 @@
 # Petrolul Ploiesti – Universitatea Craiova
 **Liga I** · Regular Season - 18 · 06/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:24_
+_Actualizadas: 05/12 21:26_
 
 - **1X2:** 1 **4.50**  ·  X **3.90**  ·  2 **1.57**
 - **Doble oportunidad:** 1X **2.20**  ·  12 **1.22**  ·  X2 **1.17**
@@ -30,7 +30,7 @@ _Actualizadas: 05/12 15:24_
     - 2,5: más **3.25** · menos **1.33**
     - 3,5: más **7.00** · menos **1.10**
 - **Córners más/menos:**
-    - 8,5: más **1.91** · menos **1.80**
+    - 8,5: más **1.98** · menos **1.82**
 - **Córners 1X2:** 1 **3.00**  ·  X **8.00**  ·  2 **1.53**
 - **1X2 descanso:** 1 **5.50**  ·  X **2.30**  ·  2 **2.10**
 - **Goals Over/Under - Second Half:**

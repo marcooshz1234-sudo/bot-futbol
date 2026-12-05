@@ -1,7 +1,7 @@
 # Brighton – Monaco
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Amex Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:25_
@@ -51,43 +51,43 @@ _Actualizadas: 05/12 15:25_
 ## Estadísticas de equipo
 | | Brighton (total) | Brighton en casa | Monaco (total) | Monaco fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 9 | 18 | 10 |
-| Forma (últimos 5) | EDVDV | DVVVV | VVEEV | VVEDD |
-| Balance | 12V 5E 4D | 7V 1E 1D | 11V 5E 2D | 6V 2E 2D |
-| Goles a favor / partido | 2,10 | 3,00 | 1,89 | 1,70 |
-| Goles en contra / partido | 0,67 | 0,22 | 1,06 | 1,30 |
-| Goles a favor 1ª parte | 1,10 | 2,00 | 0,89 | 0,80 |
-| Goles a favor 2ª parte | 1,00 | 1,00 | 1,00 | 0,90 |
-| Goles en contra 1ª parte | 0,48 | 0,22 | 0,44 | 0,60 |
-| Goles en contra 2ª parte | 0,19 | 0,00 | 0,61 | 0,70 |
-| Más de 1,5 goles | 71% | 89% | 89% | 80% |
-| Más de 2,5 goles | 48% | 67% | 56% | 60% |
-| Más de 3,5 goles | 43% | 56% | 33% | 40% |
-| Ambos marcan | 19% | 11% | 72% | 80% |
-| Portería a cero | 67% | 78% | 22% | 10% |
-| Se queda sin marcar | 29% | 11% | 6% | 10% |
-| xG a favor | 2,02 | 2,50 | 1,46 | 1,19 |
-| xG en contra | 1,12 | 0,89 | 1,14 | 1,37 |
-| Tiros / partido | 19,2 | 22,7 | 12,4 | 11,5 |
-| Tiros a puerta / partido | 5,8 | 7,3 | 4,8 | 4,4 |
-| Tiros recibidos | 9,7 | 6,2 | 12,7 | 16,4 |
+| Partidos analizados | 22 | 9 | 18 | 10 |
+| Forma (últimos 5) | EEDVD | DVVVV | VVEEV | VVEDD |
+| Balance | 12V 6E 4D | 7V 1E 1D | 11V 5E 2D | 6V 2E 2D |
+| Goles a favor / partido | 2,00 | 3,00 | 1,89 | 1,70 |
+| Goles en contra / partido | 0,64 | 0,22 | 1,06 | 1,30 |
+| Goles a favor 1ª parte | 1,05 | 2,00 | 0,89 | 0,80 |
+| Goles a favor 2ª parte | 0,95 | 1,00 | 1,00 | 0,90 |
+| Goles en contra 1ª parte | 0,45 | 0,22 | 0,44 | 0,60 |
+| Goles en contra 2ª parte | 0,18 | 0,00 | 0,61 | 0,70 |
+| Más de 1,5 goles | 68% | 89% | 89% | 80% |
+| Más de 2,5 goles | 45% | 67% | 56% | 60% |
+| Más de 3,5 goles | 41% | 56% | 33% | 40% |
+| Ambos marcan | 18% | 11% | 72% | 80% |
+| Portería a cero | 68% | 78% | 22% | 10% |
+| Se queda sin marcar | 32% | 11% | 6% | 10% |
+| xG a favor | 1,98 | 2,50 | 1,46 | 1,19 |
+| xG en contra | 1,14 | 0,89 | 1,14 | 1,37 |
+| Tiros / partido | 19,0 | 22,7 | 12,4 | 11,5 |
+| Tiros a puerta / partido | 5,5 | 7,3 | 4,8 | 4,4 |
+| Tiros recibidos | 9,9 | 6,2 | 12,7 | 16,4 |
 | Tiros a puerta recibidos | 3,0 | 1,4 | 4,2 | 5,4 |
 | Posesión media % | 63 | 67 | 52 | 50 |
-| Córners a favor | 6,0 | 7,1 | 4,1 | 3,9 |
-| Córners en contra | 3,7 | 3,0 | 4,9 | 5,3 |
-| Córners a favor 1ª parte | 2,7 | 3,0 | 1,7 | 1,5 |
+| Córners a favor | 5,9 | 7,1 | 4,1 | 3,9 |
+| Córners en contra | 3,8 | 3,0 | 4,9 | 5,3 |
+| Córners a favor 1ª parte | 2,6 | 3,0 | 1,7 | 1,5 |
 | Córners a favor 2ª parte | 3,3 | 4,1 | 2,4 | 2,4 |
 | Córners totales del partido | 9,7 | 10,1 | 9,1 | 9,2 |
-| Córners totales 1ª parte | 4,2 | 3,9 | 3,7 | 3,9 |
+| Córners totales 1ª parte | 4,1 | 3,9 | 3,7 | 3,9 |
 | Córners totales 2ª parte | 5,5 | 6,2 | 5,4 | 5,3 |
-| Más de 8,5 córners | 57% | 67% | 50% | 60% |
-| Más de 9,5 córners | 52% | 56% | 44% | 50% |
-| Más de 10,5 córners | 33% | 44% | 39% | 50% |
-| Faltas cometidas | 13,7 | 12,7 | 11,9 | 12,2 |
+| Más de 8,5 córners | 59% | 67% | 50% | 60% |
+| Más de 9,5 córners | 50% | 56% | 44% | 50% |
+| Más de 10,5 córners | 32% | 44% | 39% | 50% |
+| Faltas cometidas | 13,5 | 12,7 | 11,9 | 12,2 |
 | Faltas recibidas | 8,8 | 9,9 | 11,9 | 12,2 |
 | Amarillas propias | 2,2 | 2,2 | 1,8 | 1,9 |
 | Amarillas del rival | 1,3 | 2,0 | 1,7 | 1,8 |
-| Rojas / partido | 0,10 | 0,00 | 0,00 | 0,00 |
+| Rojas / partido | 0,09 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Brighton | Recibe Brighton | Tarjetas Brighton | Goles Monaco | Recibe Monaco | Tarjetas Monaco |
@@ -97,7 +97,7 @@ _Actualizadas: 05/12 15:25_
 | 31-45' | 12 | 2 | 10 | 8 | 4 | 6 |
 | 46-60' | 6 | 0 | 12 | 5 | 5 | 9 |
 | 61-75' | 9 | 2 | 7 | 5 | 3 | 8 |
-| 76-90' | 6 | 2 | 15 | 8 | 3 | 9 |
+| 76-90' | 6 | 2 | 17 | 8 | 3 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -110,36 +110,36 @@ _Sin precedentes recientes._
 ## Últimos partidos de Brighton
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Premier League | Nottingham Forest 0-0 Brighton | fuera | 4-5 | 16 (1) - 14 (2) | 2-1 |
 | 2026-12-02 | Premier League | Bournemouth 0-0 Brighton | fuera | 7-1 | 15 (3) - 13 (4) | 2-1 |
 | 2026-11-29 | Premier League | Brighton 0-1 Newcastle | casa | 3-5 | 26 (8) - 6 (2) | 3-4 |
 | 2026-11-26 | Conference League | Brighton 4-0 Universitatea Craiova | casa | 9-0 | 27 (10) - 4 (2) | 2-2 |
 | 2026-11-22 | Premier League | Hull City 2-0 Brighton | fuera | 4-3 | 15 (8) - 11 (5) | 2-2 |
 | 2026-11-08 | Premier League | Brighton 2-0 Brentford | casa | 7-3 | 20 (6) - 5 (0) | 4-2 |
-| 2026-11-05 | Conference League | Getafe 0-1 Brighton | fuera | 5-5 | 15 (3) - 8 (4) | 4-1 |
 
 ## Jugadores de Brighton
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| P. Groß | M | 21 | 1778 | 5 | 4 | 33 | 1,6 | 13 | 0,6 | 24 | 6 | 0,3 | 4 | 0 |
-| B. Verbruggen | G | 18 | 1616 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| L. Vušković | D | 20 | 1518 | 1 | 1 | 25 | 1,2 | 4 | 0,2 | 26 | 23 | 1,1 | 3 | 0 |
+| P. Groß | M | 22 | 1868 | 5 | 4 | 35 | 1,6 | 13 | 0,6 | 27 | 6 | 0,3 | 4 | 0 |
+| B. Verbruggen | G | 19 | 1706 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| L. Vušković | D | 21 | 1608 | 1 | 1 | 25 | 1,2 | 4 | 0,2 | 28 | 24 | 1,1 | 3 | 0 |
+| Y. Ayari | M | 21 | 1475 | 3 | 0 | 40 | 1,9 | 13 | 0,6 | 14 | 17 | 0,8 | 3 | 0 |
+| D. Gómez | M | 19 | 1436 | 2 | 2 | 42 | 2,2 | 14 | 0,7 | 26 | 4 | 0,2 | 0 | 0 |
 | O. Boscagli | D | 19 | 1432 | 1 | 1 | 9 | 0,5 | 3 | 0,2 | 16 | 13 | 0,7 | 5 | 0 |
-| Y. Ayari | M | 20 | 1385 | 3 | 0 | 36 | 1,8 | 12 | 0,6 | 14 | 17 | 0,8 | 3 | 0 |
-| D. Gómez | M | 18 | 1357 | 2 | 2 | 40 | 2,2 | 14 | 0,8 | 25 | 4 | 0,2 | 0 | 0 |
-| M. De Cuyper | M | 20 | 1303 | 5 | 4 | 22 | 1,1 | 6 | 0,3 | 20 | 14 | 0,7 | 5 | 0 |
-| C. Kostoulas | F | 17 | 1124 | 6 | 3 | 43 | 2,5 | 16 | 0,9 | 20 | 15 | 0,9 | 2 | 0 |
-| Costinha | D | 18 | 1076 | 0 | 1 | 11 | 0,6 | 3 | 0,2 | 17 | 8 | 0,4 | 5 | 1 |
+| M. De Cuyper | M | 21 | 1371 | 5 | 4 | 25 | 1,2 | 6 | 0,3 | 22 | 15 | 0,7 | 5 | 0 |
+| Costinha | D | 19 | 1166 | 0 | 1 | 11 | 0,6 | 3 | 0,2 | 17 | 12 | 0,6 | 5 | 1 |
+| C. Kostoulas | F | 18 | 1135 | 6 | 3 | 43 | 2,4 | 16 | 0,9 | 20 | 16 | 0,9 | 2 | 0 |
 | L. Dunk | D | 14 | 979 | 1 | 0 | 3 | 0,2 | 2 | 0,1 | 9 | 6 | 0,4 | 3 | 0 |
-| F. Kadıoğlu | D | 13 | 880 | 0 | 1 | 9 | 0,7 | 2 | 0,2 | 3 | 13 | 1,0 | 2 | 0 |
-| José María Andrés Baixauli | M | 13 | 875 | 1 | 1 | 7 | 0,5 | 1 | 0,1 | 26 | 6 | 0,5 | 5 | 0 |
+| José María Andrés Baixauli | M | 14 | 965 | 1 | 1 | 8 | 0,6 | 1 | 0,1 | 27 | 6 | 0,4 | 6 | 0 |
+| F. Kadıoğlu | D | 14 | 948 | 0 | 1 | 10 | 0,7 | 2 | 0,1 | 3 | 13 | 0,9 | 2 | 0 |
+| G. Rutter | F | 17 | 857 | 3 | 4 | 33 | 1,9 | 16 | 0,9 | 14 | 7 | 0,4 | 1 | 0 |
 | M. Yalcouyé | M | 17 | 826 | 4 | 0 | 13 | 0,8 | 7 | 0,4 | 13 | 15 | 0,9 | 0 | 0 |
-| G. Rutter | F | 16 | 778 | 3 | 4 | 32 | 2,0 | 16 | 1,0 | 14 | 7 | 0,4 | 1 | 0 |
-| J. Hinshelwood | M | 13 | 654 | 4 | 1 | 24 | 1,8 | 10 | 0,8 | 10 | 6 | 0,5 | 0 | 0 |
+| J. Hinshelwood | M | 14 | 665 | 4 | 1 | 24 | 1,7 | 10 | 0,7 | 10 | 6 | 0,4 | 0 | 0 |
+| P. Struijk | D | 10 | 579 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 7 | 5 | 0,5 | 2 | 1 |
 | M. Svoboda | D | 8 | 543 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 10 | 2 | 0,2 | 2 | 0 |
-| P. Struijk | D | 9 | 489 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 7 | 5 | 0,6 | 2 | 1 |
 | I. Osman | F | 11 | 409 | 2 | 3 | 15 | 1,4 | 4 | 0,4 | 8 | 4 | 0,4 | 0 | 0 |
+| J. Hadjam | D | 9 | 408 | 1 | 2 | 4 | 0,4 | 2 | 0,2 | 8 | 2 | 0,2 | 3 | 0 |
 | M. Wieffer | M | 8 | 406 | 1 | 0 | 8 | 1,0 | 1 | 0,1 | 6 | 5 | 0,6 | 2 | 0 |
-| J. Hadjam | D | 8 | 386 | 1 | 2 | 4 | 0,5 | 2 | 0,2 | 7 | 1 | 0,1 | 2 | 0 |
 
 ## Últimos partidos de Monaco
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

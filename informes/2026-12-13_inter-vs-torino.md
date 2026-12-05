@@ -1,7 +1,7 @@
 # Inter – Torino
 **Serie A** · Regular Season - 15 · 13/12/2026 15:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:27_
@@ -56,53 +56,53 @@ _Actualizadas: 05/12 15:27_
 ## Estadísticas de equipo
 | | Inter (total) | Inter en casa | Torino (total) | Torino fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 11 | 15 | 6 |
-| Forma (últimos 5) | VVVEV | VVVVV | DDEDD | DDVEV |
-| Balance | 14V 2E 3D | 10V 0E 1D | 5V 2E 8D | 2V 1E 3D |
-| Goles a favor / partido | 2,47 | 2,73 | 1,13 | 1,17 |
-| Goles en contra / partido | 1,21 | 1,00 | 1,40 | 1,17 |
+| Partidos analizados | 20 | 11 | 15 | 6 |
+| Forma (últimos 5) | EVVVE | VVVVV | DDEDD | DDVEV |
+| Balance | 14V 3E 3D | 10V 0E 1D | 5V 2E 8D | 2V 1E 3D |
+| Goles a favor / partido | 2,55 | 2,73 | 1,13 | 1,17 |
+| Goles en contra / partido | 1,35 | 1,00 | 1,40 | 1,17 |
 | Goles a favor 1ª parte | 1,05 | 1,18 | 0,47 | 0,50 |
-| Goles a favor 2ª parte | 1,42 | 1,55 | 0,67 | 0,67 |
-| Goles en contra 1ª parte | 0,68 | 0,36 | 0,47 | 0,33 |
-| Goles en contra 2ª parte | 0,53 | 0,64 | 0,93 | 0,83 |
-| Más de 1,5 goles | 84% | 82% | 80% | 83% |
-| Más de 2,5 goles | 68% | 64% | 53% | 50% |
-| Más de 3,5 goles | 47% | 45% | 13% | 0% |
-| Ambos marcan | 53% | 45% | 60% | 50% |
-| Portería a cero | 47% | 55% | 13% | 17% |
+| Goles a favor 2ª parte | 1,50 | 1,55 | 0,67 | 0,67 |
+| Goles en contra 1ª parte | 0,85 | 0,36 | 0,47 | 0,33 |
+| Goles en contra 2ª parte | 0,50 | 0,64 | 0,93 | 0,83 |
+| Más de 1,5 goles | 85% | 82% | 80% | 83% |
+| Más de 2,5 goles | 70% | 64% | 53% | 50% |
+| Más de 3,5 goles | 50% | 45% | 13% | 0% |
+| Ambos marcan | 55% | 45% | 60% | 50% |
+| Portería a cero | 45% | 55% | 13% | 17% |
 | Se queda sin marcar | 0% | 0% | 27% | 33% |
 | xG a favor | 2,53 | 2,54 | 1,17 | 0,97 |
-| xG en contra | 1,37 | 1,26 | 1,50 | 1,62 |
-| Tiros / partido | 19,7 | 20,6 | 11,3 | 10,7 |
-| Tiros a puerta / partido | 6,5 | 6,7 | 3,5 | 3,2 |
-| Tiros recibidos | 11,3 | 10,4 | 15,8 | 18,5 |
-| Tiros a puerta recibidos | 4,0 | 3,6 | 5,0 | 6,7 |
+| xG en contra | 1,42 | 1,26 | 1,50 | 1,62 |
+| Tiros / partido | 20,2 | 20,6 | 11,3 | 10,7 |
+| Tiros a puerta / partido | 6,7 | 6,7 | 3,5 | 3,2 |
+| Tiros recibidos | 11,7 | 10,4 | 15,8 | 18,5 |
+| Tiros a puerta recibidos | 4,2 | 3,6 | 5,0 | 6,7 |
 | Posesión media % | 59 | 58 | 51 | 54 |
 | Córners a favor | 6,2 | 5,9 | 4,1 | 4,7 |
-| Córners en contra | 3,8 | 3,5 | 5,2 | 4,8 |
-| Córners a favor 1ª parte | 3,1 | 3,0 | 2,1 | 2,7 |
-| Córners a favor 2ª parte | 3,1 | 2,9 | 2,1 | 2,0 |
-| Córners totales del partido | 9,9 | 9,4 | 9,3 | 9,5 |
-| Córners totales 1ª parte | 4,7 | 4,8 | 4,6 | 4,3 |
-| Córners totales 2ª parte | 5,2 | 4,5 | 4,7 | 5,2 |
-| Más de 8,5 córners | 63% | 55% | 47% | 33% |
-| Más de 9,5 córners | 42% | 36% | 33% | 33% |
-| Más de 10,5 córners | 42% | 36% | 33% | 33% |
-| Faltas cometidas | 9,4 | 9,1 | 10,8 | 11,2 |
-| Faltas recibidas | 9,4 | 10,0 | 11,7 | 12,8 |
-| Amarillas propias | 1,7 | 1,5 | 0,9 | 1,7 |
+| Córners en contra | 3,9 | 3,5 | 5,2 | 4,8 |
+| Córners a favor 1ª parte | 3,0 | 3,0 | 2,1 | 2,7 |
+| Córners a favor 2ª parte | 3,2 | 2,9 | 2,1 | 2,0 |
+| Córners totales del partido | 10,1 | 9,4 | 9,3 | 9,5 |
+| Córners totales 1ª parte | 4,8 | 4,8 | 4,6 | 4,3 |
+| Córners totales 2ª parte | 5,3 | 4,5 | 4,7 | 5,2 |
+| Más de 8,5 córners | 65% | 55% | 47% | 33% |
+| Más de 9,5 córners | 45% | 36% | 33% | 33% |
+| Más de 10,5 córners | 45% | 36% | 33% | 33% |
+| Faltas cometidas | 9,5 | 9,1 | 10,8 | 11,2 |
+| Faltas recibidas | 9,9 | 10,0 | 11,7 | 12,8 |
+| Amarillas propias | 1,6 | 1,5 | 0,9 | 1,7 |
 | Amarillas del rival | 1,7 | 1,5 | 1,2 | 1,5 |
 | Rojas / partido | 0,05 | 0,09 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Inter | Recibe Inter | Tarjetas Inter | Goles Torino | Recibe Torino | Tarjetas Torino |
 |---|---|---|---|---|---|---|
-| 1-15' | 5 | 6 | 4 | 2 | 1 | 0 |
-| 16-30' | 6 | 4 | 4 | 2 | 0 | 3 |
-| 31-45' | 9 | 3 | 7 | 3 | 7 | 4 |
+| 1-15' | 6 | 7 | 4 | 2 | 1 | 0 |
+| 16-30' | 6 | 6 | 4 | 2 | 0 | 3 |
+| 31-45' | 9 | 4 | 7 | 3 | 7 | 4 |
 | 46-60' | 9 | 2 | 4 | 1 | 3 | 1 |
-| 61-75' | 4 | 4 | 6 | 6 | 4 | 4 |
-| 76-90' | 14 | 4 | 7 | 4 | 7 | 2 |
+| 61-75' | 5 | 4 | 6 | 6 | 4 | 4 |
+| 76-90' | 16 | 4 | 8 | 4 | 7 | 2 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -120,36 +120,36 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Inter
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Serie A | Frosinone 4-4 Inter | fuera | 7-5 | 30 (11) - 19 (9) | 1-2 |
 | 2026-12-01 | Coppa Italia | Inter 1-0 Genoa | casa | 5-4 | 14 (2) - 10 (3) | 1-1 |
 | 2026-11-28 | Serie A | Inter 4-0 Genoa | casa | 4-7 | 15 (4) - 11 (3) | 2-1 |
 | 2026-11-25 | Champions League | Inter 2-0 VfB Stuttgart | casa | 11-6 | 20 (5) - 13 (2) | 2-1 |
 | 2026-11-22 | Serie A | Atalanta 4-4 Inter | fuera | 6-5 | 16 (6) - 15 (10) | 1-2 |
 | 2026-11-08 | Serie A | Inter 2-0 Como | casa | 4-2 | 14 (4) - 5 (1) | 1-0 |
-| 2026-11-03 | Champions League | Feyenoord 0-3 Inter | fuera | 4-5 | 11 (6) - 11 (2) | 2-1 |
 
 ## Jugadores de Inter
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| N. Barella | M | 17 | 1356 | 1 | 3 | 25 | 1,5 | 7 | 0,4 | 22 | 12 | 0,7 | 3 | 0 |
+| N. Barella | M | 18 | 1432 | 1 | 3 | 27 | 1,5 | 7 | 0,4 | 23 | 12 | 0,7 | 3 | 0 |
+| M. Akanji | D | 17 | 1379 | 0 | 1 | 15 | 0,9 | 2 | 0,1 | 9 | 7 | 0,4 | 5 | 0 |
 | Josep Martínez | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,3 | 0 | 0 |
-| M. Akanji | D | 16 | 1289 | 0 | 1 | 14 | 0,9 | 2 | 0,1 | 9 | 6 | 0,4 | 5 | 0 |
-| M. Thuram | F | 18 | 1259 | 8 | 3 | 52 | 2,9 | 21 | 1,2 | 23 | 25 | 1,4 | 3 | 0 |
+| M. Thuram | F | 19 | 1335 | 9 | 3 | 55 | 2,9 | 22 | 1,2 | 26 | 28 | 1,5 | 3 | 0 |
 | Y. Bisseck | D | 16 | 1247 | 2 | 0 | 10 | 0,6 | 5 | 0,3 | 7 | 8 | 0,5 | 1 | 0 |
+| Carlos Augusto | D | 16 | 1217 | 4 | 2 | 22 | 1,4 | 6 | 0,4 | 11 | 4 | 0,2 | 4 | 0 |
 | A. Bastoni | D | 15 | 1199 | 1 | 0 | 9 | 0,6 | 3 | 0,2 | 16 | 5 | 0,3 | 4 | 1 |
-| Carlos Augusto | D | 15 | 1127 | 4 | 2 | 19 | 1,3 | 6 | 0,4 | 11 | 3 | 0,2 | 4 | 0 |
-| F. Dimarco | M | 17 | 1080 | 0 | 4 | 27 | 1,6 | 7 | 0,4 | 3 | 4 | 0,2 | 0 | 0 |
-| A. Diouf | M | 16 | 1069 | 0 | 4 | 12 | 0,8 | 6 | 0,4 | 11 | 9 | 0,6 | 0 | 0 |
-| F. Esposito | F | 17 | 977 | 7 | 1 | 26 | 1,5 | 15 | 0,9 | 11 | 20 | 1,2 | 2 | 0 |
-| P. Zieliński | M | 16 | 952 | 3 | 2 | 14 | 0,9 | 5 | 0,3 | 4 | 6 | 0,4 | 0 | 0 |
-| P. Sučić | M | 18 | 905 | 4 | 0 | 11 | 0,6 | 8 | 0,4 | 10 | 12 | 0,7 | 1 | 0 |
+| F. Dimarco | M | 18 | 1136 | 0 | 5 | 28 | 1,6 | 8 | 0,4 | 3 | 5 | 0,3 | 0 | 0 |
+| A. Diouf | M | 17 | 1083 | 0 | 5 | 14 | 0,8 | 8 | 0,5 | 11 | 9 | 0,5 | 0 | 0 |
+| F. Esposito | F | 18 | 1011 | 9 | 1 | 28 | 1,6 | 17 | 0,9 | 11 | 20 | 1,1 | 2 | 0 |
+| P. Zieliński | M | 17 | 1008 | 3 | 2 | 14 | 0,8 | 5 | 0,3 | 5 | 8 | 0,5 | 0 | 0 |
+| P. Sučić | M | 19 | 995 | 4 | 0 | 14 | 0,7 | 8 | 0,4 | 12 | 15 | 0,8 | 2 | 0 |
+| Lautaro Martínez | F | 12 | 778 | 8 | 3 | 41 | 3,4 | 14 | 1,2 | 10 | 16 | 1,3 | 3 | 0 |
 | H. Çalhanoğlu | M | 14 | 761 | 3 | 0 | 14 | 1,0 | 5 | 0,4 | 11 | 2 | 0,1 | 4 | 0 |
-| Lautaro Martínez | F | 11 | 695 | 8 | 2 | 37 | 3,4 | 14 | 1,3 | 9 | 11 | 1,0 | 3 | 0 |
-| D. Spence | M | 10 | 632 | 0 | 2 | 6 | 0,6 | 3 | 0,3 | 1 | 8 | 0,8 | 0 | 0 |
+| D. Spence | M | 11 | 722 | 0 | 2 | 8 | 0,7 | 4 | 0,4 | 2 | 10 | 0,9 | 0 | 0 |
 | H. Mkhitaryan | M | 12 | 572 | 0 | 3 | 13 | 1,1 | 2 | 0,2 | 7 | 6 | 0,5 | 1 | 0 |
+| I. Provedel | G | 5 | 450 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | B. Pavard | D | 8 | 440 | 1 | 0 | 4 | 0,5 | 1 | 0,1 | 6 | 3 | 0,4 | 0 | 0 |
-| C. Jones | M | 9 | 399 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 3 | 6 | 0,7 | 1 | 0 |
-| A. Bonny | F | 14 | 395 | 3 | 0 | 14 | 1,0 | 10 | 0,7 | 5 | 6 | 0,4 | 0 | 0 |
-| I. Provedel | G | 4 | 360 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| C. Jones | M | 10 | 433 | 0 | 1 | 6 | 0,6 | 4 | 0,4 | 4 | 7 | 0,7 | 1 | 0 |
+| A. Bonny | F | 15 | 409 | 3 | 0 | 17 | 1,1 | 11 | 0,7 | 5 | 6 | 0,4 | 0 | 0 |
 
 ## Últimos partidos de Torino
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

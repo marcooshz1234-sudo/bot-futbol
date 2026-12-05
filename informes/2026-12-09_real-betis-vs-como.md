@@ -1,7 +1,7 @@
 # Real Betis – Como
 **Champions League** · League Stage - 6 · 09/12/2026 18:45 (hora España) · Estadio de La Cartuja
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:24_
@@ -51,51 +51,51 @@ _Actualizadas: 05/12 15:24_
 ## Estadísticas de equipo
 | | Real Betis (total) | Real Betis en casa | Como (total) | Como fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 9 | 19 | 9 |
-| Forma (últimos 5) | VDVEV | DVVDV | DVVVD | DVVVD |
-| Balance | 14V 3E 4D | 7V 0E 2D | 13V 2E 4D | 5V 1E 3D |
-| Goles a favor / partido | 1,76 | 1,78 | 2,26 | 2,67 |
-| Goles en contra / partido | 1,24 | 1,22 | 0,95 | 1,44 |
-| Goles a favor 1ª parte | 0,71 | 0,67 | 0,95 | 1,22 |
-| Goles a favor 2ª parte | 1,05 | 1,11 | 1,32 | 1,44 |
-| Goles en contra 1ª parte | 0,38 | 0,22 | 0,53 | 1,11 |
-| Goles en contra 2ª parte | 0,86 | 1,00 | 0,42 | 0,33 |
-| Más de 1,5 goles | 67% | 44% | 84% | 100% |
-| Más de 2,5 goles | 48% | 44% | 53% | 67% |
-| Más de 3,5 goles | 33% | 33% | 37% | 56% |
-| Ambos marcan | 57% | 44% | 53% | 78% |
-| Portería a cero | 38% | 44% | 32% | 0% |
-| Se queda sin marcar | 10% | 11% | 21% | 22% |
-| xG a favor | 1,54 | 1,60 | 1,83 | 1,80 |
-| xG en contra | 1,59 | 1,56 | 1,09 | 1,47 |
-| Tiros / partido | 17,4 | 17,0 | 17,2 | 17,3 |
-| Tiros a puerta / partido | 6,3 | 6,7 | 6,1 | 6,7 |
-| Tiros recibidos | 13,9 | 12,4 | 11,6 | 14,6 |
+| Partidos analizados | 21 | 9 | 20 | 10 |
+| Forma (últimos 5) | VDVEV | DVVDV | DDVVV | DDVVV |
+| Balance | 14V 3E 4D | 7V 0E 2D | 13V 2E 5D | 5V 1E 4D |
+| Goles a favor / partido | 1,76 | 1,78 | 2,15 | 2,40 |
+| Goles en contra / partido | 1,24 | 1,22 | 1,00 | 1,50 |
+| Goles a favor 1ª parte | 0,71 | 0,67 | 0,90 | 1,10 |
+| Goles a favor 2ª parte | 1,05 | 1,11 | 1,25 | 1,30 |
+| Goles en contra 1ª parte | 0,38 | 0,22 | 0,55 | 1,10 |
+| Goles en contra 2ª parte | 0,86 | 1,00 | 0,45 | 0,40 |
+| Más de 1,5 goles | 67% | 44% | 85% | 100% |
+| Más de 2,5 goles | 48% | 44% | 50% | 60% |
+| Más de 3,5 goles | 33% | 33% | 35% | 50% |
+| Ambos marcan | 57% | 44% | 50% | 70% |
+| Portería a cero | 38% | 44% | 30% | 0% |
+| Se queda sin marcar | 10% | 11% | 25% | 30% |
+| xG a favor | 1,54 | 1,60 | 1,78 | 1,70 |
+| xG en contra | 1,59 | 1,56 | 1,14 | 1,52 |
+| Tiros / partido | 17,4 | 17,0 | 17,0 | 17,0 |
+| Tiros a puerta / partido | 6,3 | 6,7 | 5,9 | 6,3 |
+| Tiros recibidos | 13,9 | 12,4 | 11,6 | 14,2 |
 | Tiros a puerta recibidos | 4,7 | 4,8 | 3,3 | 4,1 |
-| Posesión media % | 54 | 52 | 62 | 59 |
+| Posesión media % | 54 | 52 | 62 | 60 |
 | Córners a favor | 5,5 | 5,8 | 5,6 | 5,3 |
-| Córners en contra | 4,8 | 4,1 | 4,0 | 5,0 |
-| Córners a favor 1ª parte | 2,8 | 3,3 | 2,8 | 2,8 |
-| Córners a favor 2ª parte | 2,4 | 2,4 | 2,8 | 2,6 |
-| Córners totales del partido | 10,3 | 9,9 | 9,6 | 10,3 |
-| Córners totales 1ª parte | 4,6 | 4,9 | 4,3 | 4,6 |
-| Córners totales 2ª parte | 5,3 | 5,0 | 5,3 | 5,8 |
-| Más de 8,5 córners | 62% | 56% | 63% | 78% |
-| Más de 9,5 córners | 52% | 44% | 47% | 56% |
-| Más de 10,5 córners | 43% | 44% | 37% | 44% |
+| Córners en contra | 4,8 | 4,1 | 3,9 | 4,6 |
+| Córners a favor 1ª parte | 2,8 | 3,3 | 2,6 | 2,5 |
+| Córners a favor 2ª parte | 2,4 | 2,4 | 3,0 | 2,8 |
+| Córners totales del partido | 10,3 | 9,9 | 9,4 | 9,9 |
+| Córners totales 1ª parte | 4,6 | 4,9 | 4,2 | 4,2 |
+| Córners totales 2ª parte | 5,3 | 5,0 | 5,3 | 5,7 |
+| Más de 8,5 córners | 62% | 56% | 60% | 70% |
+| Más de 9,5 córners | 52% | 44% | 45% | 50% |
+| Más de 10,5 córners | 43% | 44% | 35% | 40% |
 | Faltas cometidas | 10,6 | 10,7 | 9,0 | 9,0 |
-| Faltas recibidas | 13,0 | 14,1 | 11,4 | 13,0 |
-| Amarillas propias | 2,1 | 2,6 | 1,2 | 1,0 |
-| Amarillas del rival | 2,8 | 3,1 | 1,8 | 1,9 |
+| Faltas recibidas | 13,0 | 14,1 | 11,5 | 13,0 |
+| Amarillas propias | 2,1 | 2,6 | 1,1 | 0,9 |
+| Amarillas del rival | 2,8 | 3,1 | 1,8 | 1,8 |
 | Rojas / partido | 0,10 | 0,11 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Real Betis | Recibe Real Betis | Tarjetas Real Betis | Goles Como | Recibe Como | Tarjetas Como |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 2 | 3 | 3 | 2 | 3 |
-| 16-30' | 1 | 3 | 3 | 6 | 6 | 1 |
+| 16-30' | 1 | 3 | 3 | 6 | 7 | 1 |
 | 31-45' | 11 | 3 | 6 | 9 | 2 | 4 |
-| 46-60' | 8 | 7 | 5 | 12 | 2 | 4 |
+| 46-60' | 8 | 7 | 5 | 12 | 3 | 4 |
 | 61-75' | 4 | 6 | 8 | 3 | 2 | 4 |
 | 76-90' | 10 | 5 | 21 | 10 | 4 | 7 |
 
@@ -144,33 +144,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Como
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Serie A | Monza 2-0 Como | fuera | 5-1 | 14 (3) - 11 (4) | 0-1 |
 | 2026-12-02 | Coppa Italia | Como 0-2 Cremonese | casa | 11-4 | 21 (3) - 10 (5) | 1-2 |
 | 2026-11-29 | Serie A | Como 3-0 Juventus | casa | 11-3 | 18 (8) - 6 (1) | 2-0 |
 | 2026-11-24 | Champions League | Como 1-0 AEK Athens FC | casa | 1-1 | 15 (3) - 5 (3) | 2-3 |
 | 2026-11-21 | Serie A | Como 2-0 Cagliari | casa | 3-3 | 10 (6) - 6 (1) | 0-0 |
 | 2026-11-08 | Serie A | Inter 2-0 Como | fuera | 2-4 | 5 (1) - 14 (4) | 0-1 |
-| 2026-11-04 | Champions League | Lens 1-9 Como | fuera | 5-5 | 18 (12) - 11 (3) | 0-2 |
 
 ## Jugadores de Como
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Jacobo Ramón Naveros | D | 19 | 1557 | 4 | 2 | 22 | 1,2 | 7 | 0,4 | 15 | 5 | 0,3 | 2 | 0 |
-| T. Douvikas | F | 19 | 1377 | 13 | 1 | 40 | 2,1 | 24 | 1,3 | 6 | 25 | 1,3 | 0 | 0 |
-| N. Paz | M | 18 | 1366 | 7 | 9 | 60 | 3,3 | 24 | 1,3 | 26 | 26 | 1,4 | 3 | 0 |
-| Yan Couto | D | 17 | 1337 | 0 | 4 | 11 | 0,6 | 4 | 0,2 | 15 | 9 | 0,5 | 3 | 0 |
-| L. da Cunha | M | 19 | 1268 | 3 | 1 | 23 | 1,2 | 10 | 0,5 | 8 | 8 | 0,4 | 2 | 0 |
-| J. Butez | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Jacobo Ramón Naveros | D | 20 | 1647 | 4 | 2 | 23 | 1,1 | 7 | 0,3 | 15 | 5 | 0,2 | 2 | 0 |
+| T. Douvikas | F | 20 | 1467 | 13 | 1 | 42 | 2,1 | 24 | 1,2 | 7 | 27 | 1,4 | 0 | 0 |
+| N. Paz | M | 19 | 1456 | 7 | 9 | 62 | 3,3 | 25 | 1,3 | 27 | 27 | 1,4 | 3 | 0 |
+| Yan Couto | D | 18 | 1426 | 0 | 4 | 11 | 0,6 | 4 | 0,2 | 16 | 11 | 0,6 | 3 | 0 |
+| L. da Cunha | M | 20 | 1358 | 3 | 1 | 24 | 1,2 | 10 | 0,5 | 8 | 10 | 0,5 | 2 | 0 |
+| J. Butez | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| M. Perrone | M | 20 | 1157 | 1 | 2 | 7 | 0,3 | 3 | 0,1 | 13 | 13 | 0,7 | 1 | 0 |
 | Luis Milla | M | 18 | 1145 | 1 | 1 | 9 | 0,5 | 2 | 0,1 | 9 | 14 | 0,8 | 1 | 0 |
-| M. Perrone | M | 19 | 1100 | 1 | 2 | 7 | 0,4 | 3 | 0,2 | 13 | 12 | 0,6 | 1 | 0 |
-| Álex Valle | D | 15 | 1015 | 0 | 3 | 5 | 0,3 | 1 | 0,1 | 7 | 11 | 0,7 | 2 | 0 |
-| M. Baturina | M | 17 | 985 | 5 | 3 | 22 | 1,3 | 11 | 0,6 | 9 | 28 | 1,6 | 2 | 0 |
+| Álex Valle | D | 16 | 1085 | 0 | 3 | 5 | 0,3 | 1 | 0,1 | 8 | 11 | 0,7 | 2 | 0 |
+| M. Baturina | M | 18 | 1018 | 5 | 3 | 24 | 1,3 | 11 | 0,6 | 9 | 31 | 1,7 | 2 | 0 |
 | M. Kempf | D | 14 | 961 | 1 | 0 | 5 | 0,4 | 2 | 0,1 | 6 | 9 | 0,6 | 1 | 0 |
-| T. Chalobah | D | 10 | 793 | 0 | 0 | 5 | 0,5 | 1 | 0,1 | 2 | 7 | 0,7 | 0 | 0 |
-| Kaiki | D | 14 | 782 | 1 | 2 | 11 | 0,8 | 3 | 0,2 | 14 | 13 | 0,9 | 1 | 0 |
-| M. Caqueret | M | 13 | 613 | 0 | 2 | 8 | 0,6 | 3 | 0,2 | 6 | 5 | 0,4 | 1 | 0 |
-| Assane Diao | F | 9 | 605 | 4 | 1 | 13 | 1,4 | 6 | 0,7 | 8 | 5 | 0,6 | 2 | 0 |
+| T. Chalobah | D | 11 | 883 | 0 | 0 | 6 | 0,5 | 2 | 0,2 | 2 | 7 | 0,6 | 0 | 0 |
+| Kaiki | D | 15 | 802 | 1 | 2 | 11 | 0,7 | 3 | 0,2 | 15 | 13 | 0,9 | 1 | 0 |
+| M. Caqueret | M | 14 | 671 | 0 | 2 | 8 | 0,6 | 3 | 0,2 | 9 | 5 | 0,4 | 1 | 0 |
+| Assane Diao | F | 10 | 637 | 4 | 1 | 17 | 1,7 | 7 | 0,7 | 9 | 5 | 0,5 | 2 | 0 |
+| S. Ricci | M | 15 | 570 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 10 | 7 | 0,5 | 0 | 0 |
 | Robert Sánchez | G | 6 | 529 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| S. Ricci | M | 14 | 500 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 10 | 7 | 0,5 | 0 | 0 |
-| I. Smolčić | D | 14 | 436 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 2 | 0,1 | 1 | 0 |
+| I. Smolčić | D | 15 | 437 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 2 | 0,1 | 1 | 0 |
 | M. Liberali | M | 10 | 355 | 2 | 2 | 13 | 1,3 | 4 | 0,4 | 2 | 6 | 0,6 | 0 | 0 |
 | Jesús Rodríguez | F | 5 | 242 | 0 | 0 | 6 | 1,2 | 2 | 0,4 | 4 | 5 | 1,0 | 0 | 0 |

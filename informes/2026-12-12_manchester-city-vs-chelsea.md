@@ -1,10 +1,10 @@
 # Manchester City – Chelsea
 **Premier League** · Regular Season - 15 · 12/12/2026 18:30 (hora España) · Etihad Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 04/12 21:23_
+_Actualizadas: 05/12 21:28_
 
 - **1X2:** 1 **1.50**  ·  X **4.50**  ·  2 **5.50**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.18**  ·  X2 **2.50**
@@ -53,41 +53,41 @@ _Actualizadas: 04/12 21:23_
 ## Estadísticas de equipo
 | | Manchester City (total) | Manchester City en casa | Chelsea (total) | Chelsea fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 12 | 16 | 7 |
-| Forma (últimos 5) | VEEED | VEEDE | VDDDV | DDEVD |
-| Balance | 12V 4E 4D | 7V 3E 2D | 8V 2E 6D | 2V 1E 4D |
-| Goles a favor / partido | 2,35 | 2,50 | 2,06 | 1,29 |
-| Goles en contra / partido | 1,35 | 1,42 | 1,75 | 1,71 |
-| Goles a favor 1ª parte | 0,80 | 1,08 | 0,69 | 0,57 |
-| Goles a favor 2ª parte | 1,55 | 1,42 | 1,38 | 0,71 |
-| Goles en contra 1ª parte | 0,70 | 0,83 | 0,62 | 0,71 |
-| Goles en contra 2ª parte | 0,65 | 0,58 | 1,12 | 1,00 |
+| Partidos analizados | 20 | 12 | 17 | 7 |
+| Forma (últimos 5) | VEEED | VEEDE | VVDDD | DDEVD |
+| Balance | 12V 4E 4D | 7V 3E 2D | 9V 2E 6D | 2V 1E 4D |
+| Goles a favor / partido | 2,35 | 2,50 | 2,12 | 1,29 |
+| Goles en contra / partido | 1,35 | 1,42 | 1,65 | 1,71 |
+| Goles a favor 1ª parte | 0,80 | 1,08 | 0,71 | 0,57 |
+| Goles a favor 2ª parte | 1,55 | 1,42 | 1,41 | 0,71 |
+| Goles en contra 1ª parte | 0,70 | 0,83 | 0,59 | 0,71 |
+| Goles en contra 2ª parte | 0,65 | 0,58 | 1,06 | 1,00 |
 | Más de 1,5 goles | 85% | 83% | 94% | 86% |
-| Más de 2,5 goles | 70% | 67% | 62% | 57% |
-| Más de 3,5 goles | 55% | 58% | 44% | 29% |
-| Ambos marcan | 65% | 67% | 62% | 57% |
-| Portería a cero | 30% | 25% | 19% | 14% |
-| Se queda sin marcar | 5% | 8% | 19% | 29% |
-| xG a favor | 1,95 | 2,10 | 1,50 | 1,23 |
-| xG en contra | 1,20 | 1,39 | 1,56 | 1,82 |
-| Tiros / partido | 15,4 | 16,2 | 14,8 | 13,0 |
-| Tiros a puerta / partido | 5,5 | 5,3 | 5,8 | 4,4 |
-| Tiros recibidos | 10,3 | 9,8 | 12,4 | 11,1 |
-| Tiros a puerta recibidos | 3,9 | 4,1 | 5,0 | 5,6 |
+| Más de 2,5 goles | 70% | 67% | 65% | 57% |
+| Más de 3,5 goles | 55% | 58% | 41% | 29% |
+| Ambos marcan | 65% | 67% | 59% | 57% |
+| Portería a cero | 30% | 25% | 24% | 14% |
+| Se queda sin marcar | 5% | 8% | 18% | 29% |
+| xG a favor | 1,95 | 2,10 | 1,58 | 1,23 |
+| xG en contra | 1,20 | 1,39 | 1,51 | 1,82 |
+| Tiros / partido | 15,4 | 16,2 | 15,2 | 13,0 |
+| Tiros a puerta / partido | 5,5 | 5,3 | 6,0 | 4,4 |
+| Tiros recibidos | 10,3 | 9,8 | 12,2 | 11,1 |
+| Tiros a puerta recibidos | 3,9 | 4,1 | 4,8 | 5,6 |
 | Posesión media % | 62 | 62 | 54 | 54 |
 | Córners a favor | 5,8 | 6,1 | 5,6 | 5,0 |
-| Córners en contra | 4,0 | 3,8 | 4,5 | 4,3 |
-| Córners a favor 1ª parte | 3,0 | 3,2 | 2,4 | 1,7 |
-| Córners a favor 2ª parte | 2,9 | 2,9 | 3,2 | 3,3 |
+| Córners en contra | 4,0 | 3,8 | 4,4 | 4,3 |
+| Córners a favor 1ª parte | 3,0 | 3,2 | 2,5 | 1,7 |
+| Córners a favor 2ª parte | 2,9 | 2,9 | 3,1 | 3,3 |
 | Córners totales del partido | 9,8 | 9,9 | 10,1 | 9,3 |
-| Córners totales 1ª parte | 4,5 | 4,4 | 4,9 | 4,1 |
-| Córners totales 2ª parte | 5,3 | 5,5 | 5,2 | 5,1 |
-| Más de 8,5 córners | 75% | 83% | 62% | 57% |
-| Más de 9,5 córners | 65% | 75% | 62% | 57% |
-| Más de 10,5 córners | 40% | 42% | 50% | 43% |
-| Faltas cometidas | 9,8 | 8,3 | 8,9 | 10,4 |
+| Córners totales 1ª parte | 4,5 | 4,4 | 5,0 | 4,1 |
+| Córners totales 2ª parte | 5,3 | 5,5 | 5,1 | 5,1 |
+| Más de 8,5 córners | 75% | 83% | 65% | 57% |
+| Más de 9,5 córners | 65% | 75% | 65% | 57% |
+| Más de 10,5 córners | 40% | 42% | 47% | 43% |
+| Faltas cometidas | 9,8 | 8,3 | 9,1 | 10,4 |
 | Faltas recibidas | 13,8 | 12,5 | 12,8 | 12,4 |
-| Amarillas propias | 1,4 | 0,7 | 1,8 | 2,9 |
+| Amarillas propias | 1,4 | 0,7 | 1,9 | 2,9 |
 | Amarillas del rival | 2,0 | 1,5 | 2,8 | 2,6 |
 | Rojas / partido | 0,05 | 0,00 | 0,06 | 0,00 |
 
@@ -95,11 +95,11 @@ _Actualizadas: 04/12 21:23_
 | Tramo | Goles Manchester City | Recibe Manchester City | Tarjetas Manchester City | Goles Chelsea | Recibe Chelsea | Tarjetas Chelsea |
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 6 | 0 | 7 | 1 | 3 |
-| 16-30' | 6 | 5 | 2 | 1 | 5 | 1 |
-| 31-45' | 8 | 3 | 6 | 3 | 4 | 5 |
+| 16-30' | 6 | 5 | 2 | 2 | 5 | 2 |
+| 31-45' | 8 | 3 | 6 | 3 | 4 | 6 |
 | 46-60' | 14 | 7 | 4 | 9 | 8 | 6 |
 | 61-75' | 7 | 3 | 2 | 6 | 4 | 8 |
-| 76-90' | 10 | 3 | 15 | 7 | 6 | 9 |
+| 76-90' | 10 | 3 | 15 | 9 | 6 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -151,33 +151,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Chelsea
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Premier League | Chelsea 3-0 Liverpool | casa | 7-3 | 23 (10) - 9 (2) | 4-3 |
 | 2026-12-02 | Premier League | Chelsea 2-1 Crystal Palace | casa | 12-1 | 24 (10) - 9 (2) | 1-4 |
 | 2026-11-27 | Premier League | Nottingham Forest 3-2 Chelsea | fuera | 2-1 | 9 (3) - 10 (7) | 3-2 |
 | 2026-11-21 | Premier League | Chelsea 1-4 Leeds | casa | 3-2 | 14 (3) - 21 (8) | 1-3 |
 | 2026-11-08 | Premier League | Sunderland 1-0 Chelsea | fuera | 2-2 | 10 (4) - 9 (2) | 4-5 |
 | 2026-10-31 | Premier League | Chelsea 2-0 Manchester United | casa | 8-7 | 19 (10) - 12 (5) | 1-4 |
-| 2026-10-28 | Carabao Cup | Liverpool 1-1 Chelsea | fuera | 5-7 | 11 (4) - 10 (4) | 2-2 |
 
 ## Jugadores de Chelsea
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M. Rogers | M | 16 | 1356 | 6 | 5 | 32 | 2,0 | 13 | 0,8 | 17 | 22 | 1,4 | 3 | 0 |
-| C. Palmer | M | 15 | 1293 | 5 | 3 | 41 | 2,7 | 17 | 1,1 | 13 | 24 | 1,6 | 2 | 1 |
-| Pedro Neto | M | 16 | 1109 | 4 | 2 | 21 | 1,3 | 15 | 0,9 | 13 | 9 | 0,6 | 4 | 0 |
-| L. Colwill | D | 14 | 1083 | 1 | 0 | 7 | 0,5 | 2 | 0,1 | 10 | 5 | 0,4 | 2 | 0 |
-| Joshua Kofi Acheampong | D | 14 | 1037 | 0 | 1 | 5 | 0,4 | 1 | 0,1 | 7 | 10 | 0,7 | 2 | 0 |
+| M. Rogers | M | 17 | 1446 | 6 | 5 | 36 | 2,1 | 16 | 0,9 | 19 | 22 | 1,3 | 3 | 0 |
+| C. Palmer | M | 16 | 1376 | 5 | 3 | 46 | 2,9 | 18 | 1,1 | 14 | 27 | 1,7 | 3 | 1 |
+| Pedro Neto | M | 17 | 1192 | 4 | 3 | 22 | 1,3 | 15 | 0,9 | 13 | 9 | 0,5 | 4 | 0 |
+| L. Colwill | D | 15 | 1173 | 1 | 0 | 7 | 0,5 | 2 | 0,1 | 11 | 5 | 0,3 | 3 | 0 |
+| Joshua Kofi Acheampong | D | 15 | 1127 | 0 | 1 | 7 | 0,5 | 1 | 0,1 | 7 | 10 | 0,7 | 2 | 0 |
+| R. Lavia | M | 14 | 930 | 1 | 1 | 7 | 0,5 | 2 | 0,1 | 11 | 27 | 1,9 | 3 | 0 |
+| Pep Chavarría | D | 14 | 910 | 0 | 1 | 4 | 0,3 | 0 | 0,0 | 8 | 9 | 0,6 | 0 | 0 |
+| E. Martínez | G | 10 | 885 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,5 | 1 | 0 |
 | M. Lacroix | D | 11 | 865 | 0 | 1 | 4 | 0,4 | 1 | 0,1 | 7 | 5 | 0,5 | 1 | 0 |
-| R. Lavia | M | 13 | 840 | 1 | 1 | 7 | 0,5 | 2 | 0,2 | 10 | 21 | 1,6 | 3 | 0 |
-| Pep Chavarría | D | 13 | 820 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 8 | 8 | 0,6 | 0 | 0 |
-| E. Martínez | G | 9 | 795 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,6 | 0 | 0 |
+| M. Caicedo | M | 11 | 802 | 1 | 1 | 5 | 0,5 | 1 | 0,1 | 12 | 19 | 1,7 | 2 | 0 |
 | J. Henderson | M | 9 | 752 | 2 | 1 | 4 | 0,4 | 3 | 0,3 | 3 | 1 | 0,1 | 1 | 0 |
 | W. Fofana | D | 10 | 745 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 8 | 11 | 1,1 | 3 | 0 |
-| M. Caicedo | D | 10 | 712 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 9 | 19 | 1,9 | 2 | 0 |
-| M. Gusto | D | 12 | 572 | 0 | 1 | 4 | 0,3 | 1 | 0,1 | 4 | 4 | 0,3 | 0 | 0 |
+| M. Gusto | D | 13 | 589 | 0 | 1 | 4 | 0,3 | 1 | 0,1 | 4 | 4 | 0,3 | 0 | 0 |
 | M. Penders | G | 7 | 555 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
 | João Pedro | F | 7 | 538 | 5 | 3 | 14 | 2,0 | 9 | 1,3 | 7 | 14 | 2,0 | 1 | 0 |
-| D. Welbeck | F | 14 | 465 | 3 | 0 | 11 | 0,8 | 4 | 0,3 | 5 | 1 | 0,1 | 0 | 0 |
+| D. Welbeck | F | 15 | 526 | 3 | 0 | 12 | 0,8 | 5 | 0,3 | 7 | 1 | 0,1 | 0 | 0 |
 | J. Hato | M | 7 | 437 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 4 | 2 | 0,3 | 0 | 0 |
-| Estêvão | F | 12 | 421 | 1 | 0 | 18 | 1,5 | 8 | 0,7 | 7 | 9 | 0,8 | 0 | 0 |
+| Estêvão | F | 13 | 428 | 2 | 0 | 19 | 1,5 | 9 | 0,7 | 7 | 10 | 0,8 | 0 | 0 |
 | Reece James | M | 6 | 404 | 0 | 0 | 8 | 1,3 | 5 | 0,8 | 5 | 2 | 0,3 | 1 | 0 |
-| V. Barco | M | 8 | 327 | 1 | 2 | 7 | 0,9 | 1 | 0,1 | 2 | 8 | 1,0 | 1 | 0 |
+| V. Barco | M | 9 | 334 | 1 | 2 | 7 | 0,8 | 1 | 0,1 | 3 | 8 | 0,9 | 1 | 0 |

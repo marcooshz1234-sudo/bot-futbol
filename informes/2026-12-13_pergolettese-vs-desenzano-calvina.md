@@ -1,7 +1,7 @@
 # Pergolettese – Desenzano Calvina
 **Serie C** · Girone A - 18 · 13/12/2026 14:30 (hora España) · Giuseppe Voltini
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Pergolettese (total) | Pergolettese en casa | Desenzano Calvina (total) | Desenzano Calvina fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 8 | 16 | 9 |
-| Forma (últimos 5) | VDEDD | VEDVV | EDEDD | EEDDV |
-| Balance | 5V 6E 5D | 3V 3E 2D | 3V 6E 7D | 2V 4E 3D |
-| Goles a favor / partido | 1,00 | 1,00 | 1,00 | 1,22 |
-| Goles en contra / partido | 1,06 | 0,88 | 1,62 | 1,56 |
-| Goles a favor 1ª parte | 0,31 | 0,38 | 0,19 | 0,11 |
-| Goles a favor 2ª parte | 0,69 | 0,62 | 0,81 | 1,11 |
-| Goles en contra 1ª parte | 0,69 | 0,50 | 0,94 | 1,11 |
-| Goles en contra 2ª parte | 0,38 | 0,38 | 0,69 | 0,44 |
-| Más de 1,5 goles | 50% | 50% | 62% | 67% |
-| Más de 2,5 goles | 44% | 50% | 50% | 56% |
-| Más de 3,5 goles | 25% | 12% | 31% | 33% |
-| Ambos marcan | 44% | 50% | 56% | 67% |
-| Portería a cero | 38% | 38% | 25% | 11% |
-| Se queda sin marcar | 50% | 50% | 38% | 33% |
+| Partidos analizados | 16 | 8 | 17 | 9 |
+| Forma (últimos 5) | VDEDD | VEDVV | EEDED | EEDDV |
+| Balance | 5V 6E 5D | 3V 3E 2D | 3V 7E 7D | 2V 4E 3D |
+| Goles a favor / partido | 1,00 | 1,00 | 0,94 | 1,22 |
+| Goles en contra / partido | 1,06 | 0,88 | 1,53 | 1,56 |
+| Goles a favor 1ª parte | 0,31 | 0,38 | 0,18 | 0,11 |
+| Goles a favor 2ª parte | 0,69 | 0,62 | 0,76 | 1,11 |
+| Goles en contra 1ª parte | 0,69 | 0,50 | 0,88 | 1,11 |
+| Goles en contra 2ª parte | 0,38 | 0,38 | 0,65 | 0,44 |
+| Más de 1,5 goles | 50% | 50% | 59% | 67% |
+| Más de 2,5 goles | 44% | 50% | 47% | 56% |
+| Más de 3,5 goles | 25% | 12% | 29% | 33% |
+| Ambos marcan | 44% | 50% | 53% | 67% |
+| Portería a cero | 38% | 38% | 29% | 11% |
+| Se queda sin marcar | 50% | 50% | 41% | 33% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -52,8 +52,8 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 |---|---|---|---|---|---|---|
 | 1-15' | 1 | 2 | 0 | 1 | 6 | 1 |
 | 16-30' | 3 | 2 | 2 | 1 | 3 | 3 |
-| 31-45' | 1 | 7 | 4 | 1 | 6 | 7 |
-| 46-60' | 2 | 2 | 7 | 6 | 2 | 3 |
+| 31-45' | 1 | 7 | 4 | 1 | 6 | 8 |
+| 46-60' | 2 | 2 | 7 | 6 | 2 | 4 |
 | 61-75' | 3 | 1 | 5 | 2 | 6 | 9 |
 | 76-90' | 6 | 3 | 10 | 5 | 3 | 11 |
 
@@ -82,12 +82,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Desenzano Calvina
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Serie C | Desenzano Calvina 0-0 Athletic Carpi | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-28 | Serie C | Lumezzane 2-2 Desenzano Calvina | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-22 | Serie C | Desenzano Calvina 1-6 Albinoleffe | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-14 | Serie C | Renate 3-3 Desenzano Calvina | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-08 | Serie C | Desenzano Calvina 0-1 Ospitaletto | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-02 | Serie C | Novara 1-0 Desenzano Calvina | fuera | –-– | – (–) - – (–) | –-– |
-| 2026-10-25 | Serie C | Desenzano Calvina 1-2 Giana Erminio | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Desenzano Calvina
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

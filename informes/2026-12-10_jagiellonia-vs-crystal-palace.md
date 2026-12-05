@@ -1,7 +1,7 @@
 # Jagiellonia – Crystal Palace
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Chorten Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:25_
@@ -55,53 +55,53 @@ _Actualizadas: 05/12 15:25_
 ## Estadísticas de equipo
 | | Jagiellonia (total) | Jagiellonia en casa | Crystal Palace (total) | Crystal Palace fuera |
 |---|---|---|---|---|
-| Partidos analizados | 9 | 4 | 20 | 10 |
-| Forma (últimos 5) | EDDVD | DVVV | DDVDD | DDDVE |
-| Balance | 4V 2E 3D | 3V 0E 1D | 6V 3E 11D | 2V 2E 6D |
-| Goles a favor / partido | 1,56 | 2,25 | 1,50 | 1,10 |
-| Goles en contra / partido | 1,22 | 1,25 | 1,95 | 2,10 |
-| Goles a favor 1ª parte | 0,89 | 1,50 | 0,55 | 0,40 |
-| Goles a favor 2ª parte | 0,67 | 0,75 | 0,95 | 0,70 |
-| Goles en contra 1ª parte | 0,67 | 0,75 | 0,95 | 1,20 |
-| Goles en contra 2ª parte | 0,56 | 0,50 | 1,00 | 0,90 |
-| Más de 1,5 goles | 89% | 100% | 90% | 80% |
-| Más de 2,5 goles | 67% | 100% | 70% | 60% |
-| Más de 3,5 goles | 22% | 50% | 55% | 50% |
-| Ambos marcan | 67% | 50% | 60% | 50% |
-| Portería a cero | 11% | 25% | 20% | 20% |
-| Se queda sin marcar | 22% | 25% | 25% | 40% |
-| xG a favor | 1,18 | 1,20 | 1,45 | 1,15 |
-| xG en contra | 1,51 | 1,04 | 1,97 | 1,93 |
-| Tiros / partido | 10,3 | 9,5 | 10,9 | 8,7 |
-| Tiros a puerta / partido | 4,5 | 5,2 | 4,0 | 3,2 |
-| Tiros recibidos | 17,7 | 15,0 | 16,6 | 17,0 |
-| Tiros a puerta recibidos | 5,6 | 5,5 | 5,8 | 5,8 |
-| Posesión media % | 44 | 44 | 46 | 41 |
-| Córners a favor | 2,9 | 2,8 | 3,2 | 2,2 |
-| Córners en contra | 6,4 | 4,5 | 6,5 | 7,3 |
-| Córners a favor 1ª parte | 0,9 | 1,0 | 1,4 | 0,7 |
-| Córners a favor 2ª parte | 1,4 | 0,5 | 1,8 | 1,5 |
-| Córners totales del partido | 9,2 | 7,2 | 9,7 | 9,5 |
-| Córners totales 1ª parte | 3,8 | 2,0 | 3,8 | 3,4 |
-| Córners totales 2ª parte | 3,5 | 1,2 | 5,9 | 6,1 |
-| Más de 8,5 córners | 62% | 25% | 65% | 50% |
-| Más de 9,5 córners | 50% | 25% | 50% | 40% |
-| Más de 10,5 córners | 38% | 0% | 35% | 30% |
-| Faltas cometidas | 15,0 | 16,2 | 10,8 | 11,7 |
-| Faltas recibidas | 13,4 | 16,2 | 10,2 | 8,4 |
-| Amarillas propias | 2,0 | 2,0 | 1,8 | 1,8 |
+| Partidos analizados | 9 | 4 | 21 | 11 |
+| Forma (últimos 5) | EDDVD | DVVV | EDDVD | EDDDV |
+| Balance | 4V 2E 3D | 3V 0E 1D | 6V 4E 11D | 2V 3E 6D |
+| Goles a favor / partido | 1,56 | 2,25 | 1,57 | 1,27 |
+| Goles en contra / partido | 1,22 | 1,25 | 2,00 | 2,18 |
+| Goles a favor 1ª parte | 0,89 | 1,50 | 0,67 | 0,64 |
+| Goles a favor 2ª parte | 0,67 | 0,75 | 0,90 | 0,64 |
+| Goles en contra 1ª parte | 0,67 | 0,75 | 0,90 | 1,09 |
+| Goles en contra 2ª parte | 0,56 | 0,50 | 1,10 | 1,09 |
+| Más de 1,5 goles | 89% | 100% | 90% | 82% |
+| Más de 2,5 goles | 67% | 100% | 71% | 64% |
+| Más de 3,5 goles | 22% | 50% | 57% | 55% |
+| Ambos marcan | 67% | 50% | 62% | 55% |
+| Portería a cero | 11% | 25% | 19% | 18% |
+| Se queda sin marcar | 22% | 25% | 24% | 36% |
+| xG a favor | 1,18 | 1,20 | 1,40 | 1,10 |
+| xG en contra | 1,51 | 1,04 | 1,96 | 1,92 |
+| Tiros / partido | 10,3 | 9,5 | 10,6 | 8,4 |
+| Tiros a puerta / partido | 4,5 | 5,2 | 4,0 | 3,3 |
+| Tiros recibidos | 17,7 | 15,0 | 16,9 | 17,5 |
+| Tiros a puerta recibidos | 5,6 | 5,5 | 5,9 | 5,9 |
+| Posesión media % | 44 | 44 | 45 | 40 |
+| Córners a favor | 2,9 | 2,8 | 3,1 | 2,0 |
+| Córners en contra | 6,4 | 4,5 | 6,7 | 7,7 |
+| Córners a favor 1ª parte | 0,9 | 1,0 | 1,4 | 0,6 |
+| Córners a favor 2ª parte | 1,4 | 0,5 | 1,7 | 1,4 |
+| Córners totales del partido | 9,2 | 7,2 | 9,8 | 9,7 |
+| Córners totales 1ª parte | 3,8 | 2,0 | 3,8 | 3,5 |
+| Córners totales 2ª parte | 3,5 | 1,2 | 6,0 | 6,3 |
+| Más de 8,5 córners | 62% | 25% | 67% | 55% |
+| Más de 9,5 córners | 50% | 25% | 52% | 45% |
+| Más de 10,5 córners | 38% | 0% | 38% | 36% |
+| Faltas cometidas | 15,0 | 16,2 | 10,9 | 11,7 |
+| Faltas recibidas | 13,4 | 16,2 | 10,1 | 8,5 |
+| Amarillas propias | 2,0 | 2,0 | 1,9 | 2,1 |
 | Amarillas del rival | 2,9 | 3,2 | 1,9 | 1,1 |
-| Rojas / partido | 0,00 | 0,00 | 0,15 | 0,10 |
+| Rojas / partido | 0,00 | 0,00 | 0,14 | 0,09 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Jagiellonia | Recibe Jagiellonia | Tarjetas Jagiellonia | Goles Crystal Palace | Recibe Crystal Palace | Tarjetas Crystal Palace |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 2 | 1 | 3 | 8 | 1 |
+| 1-15' | 2 | 2 | 1 | 4 | 8 | 1 |
 | 16-30' | 2 | 2 | 2 | 1 | 4 | 3 |
-| 31-45' | 4 | 2 | 1 | 7 | 7 | 7 |
-| 46-60' | 2 | 1 | 4 | 8 | 8 | 7 |
-| 61-75' | 3 | 1 | 4 | 3 | 3 | 9 |
-| 76-90' | 1 | 3 | 7 | 8 | 9 | 11 |
+| 31-45' | 4 | 2 | 1 | 9 | 7 | 8 |
+| 46-60' | 2 | 1 | 4 | 8 | 8 | 8 |
+| 61-75' | 3 | 1 | 4 | 3 | 3 | 11 |
+| 76-90' | 1 | 3 | 7 | 8 | 12 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -148,33 +148,33 @@ _Sin precedentes recientes._
 ## Últimos partidos de Crystal Palace
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Premier League | Aston Villa 3-3 Crystal Palace | fuera | 0-12 | 5 (4) - 22 (7) | 5-1 |
 | 2026-12-02 | Premier League | Chelsea 2-1 Crystal Palace | fuera | 1-12 | 9 (2) - 24 (10) | 4-1 |
 | 2026-11-29 | Premier League | Crystal Palace 2-3 Hull City | casa | 5-5 | 9 (4) - 11 (5) | 1-4 |
 | 2026-11-26 | Europa League | Crystal Palace 2-1 Real Sociedad | casa | 2-7 | 16 (4) - 19 (7) | 2-3 |
 | 2026-11-21 | Premier League | Coventry 3-2 Crystal Palace | fuera | 6-4 | 14 (5) - 11 (7) | 2-1 |
 | 2026-11-08 | Premier League | Crystal Palace 1-3 Liverpool | casa | 4-7 | 19 (7) - 20 (8) | 2-4 |
-| 2026-11-05 | Europa League | Crystal Palace 1-1 1899 Hoffenheim | casa | 5-5 | 13 (5) - 15 (5) | 5-3 |
 
 ## Jugadores de Crystal Palace
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| C. Richards | D | 19 | 1694 | 1 | 0 | 10 | 0,5 | 4 | 0,2 | 13 | 2 | 0,1 | 3 | 0 |
-| A. Wharton | M | 19 | 1562 | 1 | 3 | 10 | 0,5 | 4 | 0,2 | 16 | 22 | 1,2 | 3 | 1 |
-| D. Kamada | M | 20 | 1549 | 4 | 3 | 17 | 0,8 | 9 | 0,5 | 6 | 22 | 1,1 | 2 | 0 |
+| C. Richards | D | 20 | 1784 | 1 | 0 | 10 | 0,5 | 4 | 0,2 | 13 | 2 | 0,1 | 3 | 0 |
+| A. Wharton | M | 20 | 1650 | 1 | 3 | 10 | 0,5 | 4 | 0,2 | 17 | 23 | 1,1 | 3 | 1 |
+| D. Kamada | M | 21 | 1639 | 4 | 3 | 17 | 0,8 | 9 | 0,4 | 7 | 24 | 1,1 | 2 | 0 |
 | T. Mitchell | M | 19 | 1500 | 2 | 0 | 8 | 0,4 | 3 | 0,2 | 13 | 10 | 0,5 | 0 | 0 |
-| Yeremy Pino | M | 19 | 1343 | 5 | 1 | 32 | 1,7 | 14 | 0,7 | 22 | 26 | 1,4 | 9 | 0 |
-| J. Canvot | D | 15 | 1192 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 11 | 6 | 0,4 | 2 | 0 |
-| A. Khalaili | M | 18 | 1098 | 1 | 1 | 11 | 0,6 | 2 | 0,1 | 14 | 3 | 0,2 | 3 | 0 |
-| A. Disasi | D | 13 | 1023 | 0 | 0 | 5 | 0,4 | 0 | 0,0 | 12 | 3 | 0,2 | 1 | 1 |
-| D. Henderson | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
-| J. Strand Larsen | F | 16 | 950 | 6 | 3 | 30 | 1,9 | 13 | 0,8 | 14 | 15 | 0,9 | 1 | 0 |
-| Q. Timber | M | 14 | 940 | 0 | 2 | 11 | 0,8 | 3 | 0,2 | 12 | 22 | 1,6 | 0 | 0 |
+| Yeremy Pino | M | 20 | 1420 | 6 | 2 | 33 | 1,6 | 15 | 0,8 | 23 | 26 | 1,3 | 10 | 0 |
+| J. Canvot | D | 16 | 1282 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 14 | 7 | 0,4 | 3 | 0 |
+| A. Disasi | D | 14 | 1113 | 0 | 1 | 5 | 0,4 | 0 | 0,0 | 13 | 3 | 0,2 | 1 | 1 |
+| A. Khalaili | D | 19 | 1111 | 1 | 1 | 11 | 0,6 | 2 | 0,1 | 15 | 3 | 0,2 | 4 | 0 |
+| D. Henderson | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
+| J. Strand Larsen | F | 17 | 962 | 6 | 3 | 30 | 1,8 | 13 | 0,8 | 15 | 16 | 0,9 | 1 | 0 |
+| Q. Timber | M | 15 | 953 | 0 | 2 | 11 | 0,7 | 3 | 0,2 | 12 | 22 | 1,5 | 0 | 0 |
 | W. Benítez | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| D. McNeil | M | 17 | 703 | 1 | 1 | 14 | 0,8 | 4 | 0,2 | 9 | 6 | 0,4 | 0 | 0 |
-| Óscar Mingueza | D | 10 | 552 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 11 | 8 | 0,8 | 1 | 0 |
+| D. McNeil | F | 18 | 724 | 1 | 1 | 14 | 0,8 | 4 | 0,2 | 9 | 7 | 0,4 | 0 | 0 |
+| Óscar Mingueza | M | 11 | 642 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 12 | 8 | 0,7 | 1 | 0 |
+| J. Mateta | F | 9 | 538 | 5 | 0 | 18 | 2,0 | 11 | 1,2 | 6 | 7 | 0,8 | 0 | 1 |
 | E. Nketiah | F | 17 | 534 | 3 | 1 | 11 | 0,6 | 5 | 0,3 | 12 | 4 | 0,2 | 1 | 0 |
-| J. Lerma | D | 11 | 517 | 1 | 0 | 7 | 0,6 | 3 | 0,3 | 10 | 5 | 0,5 | 4 | 0 |
+| J. Lerma | M | 12 | 519 | 1 | 0 | 7 | 0,6 | 3 | 0,2 | 10 | 5 | 0,4 | 4 | 0 |
 | H. Ahanor | D | 7 | 506 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 10 | 1,4 | 1 | 0 |
-| J. Mateta | F | 8 | 460 | 3 | 0 | 15 | 1,9 | 8 | 1,0 | 6 | 7 | 0,9 | 0 | 1 |
-| W. Hughes | M | 8 | 304 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 3 | 0,4 | 0 | 0 |
-| B. Chilwell | D | 6 | 300 | 1 | 1 | 3 | 0,5 | 1 | 0,2 | 2 | 6 | 1,0 | 1 | 0 |
+| B. Chilwell | M | 7 | 377 | 1 | 1 | 3 | 0,4 | 1 | 0,1 | 3 | 6 | 0,9 | 2 | 0 |
+| D. Osorio | M | 13 | 345 | 0 | 1 | 8 | 0,6 | 3 | 0,2 | 8 | 9 | 0,7 | 1 | 0 |

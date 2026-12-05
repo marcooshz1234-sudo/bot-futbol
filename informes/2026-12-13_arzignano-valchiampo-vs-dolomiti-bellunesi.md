@@ -1,7 +1,7 @@
 # Arzignano Valchiampo – Dolomiti Bellunesi
 **Serie C** · Girone A - 18 · 13/12/2026 14:30 (hora España) · Tommaso Dal Molin
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Arzignano Valchiampo (total) | Arzignano Valchiampo en casa | Dolomiti Bellunesi (total) | Dolomiti Bellunesi fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 8 | 16 | 9 |
-| Forma (últimos 5) | VDVDE | VVVVE | DEDDD | DDDDD |
-| Balance | 8V 3E 5D | 6V 1E 1D | 2V 5E 9D | 2V 2E 5D |
-| Goles a favor / partido | 1,50 | 1,75 | 0,69 | 0,89 |
-| Goles en contra / partido | 1,19 | 1,00 | 1,56 | 1,44 |
-| Goles a favor 1ª parte | 0,75 | 0,88 | 0,25 | 0,11 |
-| Goles a favor 2ª parte | 0,75 | 0,88 | 0,44 | 0,78 |
-| Goles en contra 1ª parte | 0,38 | 0,12 | 0,62 | 0,67 |
-| Goles en contra 2ª parte | 0,81 | 0,88 | 0,94 | 0,78 |
-| Más de 1,5 goles | 75% | 75% | 69% | 67% |
-| Más de 2,5 goles | 62% | 62% | 50% | 44% |
-| Más de 3,5 goles | 25% | 25% | 12% | 11% |
-| Ambos marcan | 62% | 62% | 50% | 56% |
-| Portería a cero | 31% | 38% | 19% | 11% |
-| Se queda sin marcar | 12% | 0% | 50% | 44% |
+| Partidos analizados | 16 | 8 | 17 | 9 |
+| Forma (últimos 5) | VDVDE | VVVVE | EDEDD | DDDDD |
+| Balance | 8V 3E 5D | 6V 1E 1D | 2V 6E 9D | 2V 2E 5D |
+| Goles a favor / partido | 1,50 | 1,75 | 0,76 | 0,89 |
+| Goles en contra / partido | 1,19 | 1,00 | 1,59 | 1,44 |
+| Goles a favor 1ª parte | 0,75 | 0,88 | 0,29 | 0,11 |
+| Goles a favor 2ª parte | 0,75 | 0,88 | 0,47 | 0,78 |
+| Goles en contra 1ª parte | 0,38 | 0,12 | 0,59 | 0,67 |
+| Goles en contra 2ª parte | 0,81 | 0,88 | 1,00 | 0,78 |
+| Más de 1,5 goles | 75% | 75% | 71% | 67% |
+| Más de 2,5 goles | 62% | 62% | 53% | 44% |
+| Más de 3,5 goles | 25% | 25% | 18% | 11% |
+| Ambos marcan | 62% | 62% | 53% | 56% |
+| Portería a cero | 31% | 38% | 18% | 11% |
+| Se queda sin marcar | 12% | 0% | 47% | 44% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -50,12 +50,12 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Arzignano Valchiampo | Recibe Arzignano Valchiampo | Tarjetas Arzignano Valchiampo | Goles Dolomiti Bellunesi | Recibe Dolomiti Bellunesi | Tarjetas Dolomiti Bellunesi |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 2 | 1 | 2 | 1 | 0 |
+| 1-15' | 3 | 2 | 1 | 3 | 1 | 0 |
 | 16-30' | 4 | 1 | 3 | 2 | 4 | 3 |
 | 31-45' | 5 | 3 | 5 | 0 | 5 | 8 |
 | 46-60' | 4 | 5 | 4 | 2 | 6 | 1 |
-| 61-75' | 3 | 2 | 5 | 2 | 2 | 4 |
-| 76-90' | 5 | 6 | 7 | 3 | 7 | 4 |
+| 61-75' | 3 | 2 | 5 | 2 | 3 | 4 |
+| 76-90' | 5 | 6 | 7 | 4 | 8 | 5 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -86,12 +86,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Dolomiti Bellunesi
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Serie C | Dolomiti Bellunesi 2-2 Cittadella | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-29 | Serie C | Juventus U23 1-0 Dolomiti Bellunesi | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-22 | Serie C | Dolomiti Bellunesi 1-1 Athletic Carpi | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-13 | Serie C | Ospitaletto 1-0 Dolomiti Bellunesi | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-07 | Serie C | PRO Vercelli 4-2 Dolomiti Bellunesi | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-01 | Serie C | Dolomiti Bellunesi 0-4 Lecco | casa | –-– | – (–) - – (–) | –-– |
-| 2026-10-24 | Serie C | Treviso 2-1 Dolomiti Bellunesi | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Dolomiti Bellunesi
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

@@ -1,17 +1,17 @@
 # Newcastle – Sunderland
 **Premier League** · Regular Season - 14 · 06/12/2026 15:00 (hora España) · St James' Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 15:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:23_
+_Actualizadas: 05/12 21:26_
 
-- **1X2:** 1 **1.80**  ·  X **3.80**  ·  2 **4.20**
+- **1X2:** 1 **1.80**  ·  X **3.75**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.25**  ·  X2 **1.95**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.95**
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **11.00**
-    - 1,5: más **1.28** · menos **3.75**
+    - 1,5: más **1.30** · menos **3.50**
     - 2,5: más **1.91** · menos **1.91**
     - 3,5: más **3.40** · menos **1.33**
     - 4,5: más **6.00** · menos **1.12**
@@ -30,7 +30,7 @@ _Actualizadas: 05/12 15:23_
     - 1,5: más **3.40** · menos **1.30**
     - 2,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
-    - 9,5: más **2.00** · menos **1.80**
+    - 9,5: más **1.91** · menos **1.80**
 - **Córners 1X2:** 1 **1.57**  ·  X **8.00**  ·  2 **2.75**
 - **Tarjetas más/menos:**
     - 5,5: más **1.83** · menos **1.83**
@@ -41,10 +41,10 @@ _Actualizadas: 05/12 15:23_
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
-- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
 - **To Win Either Half:** 1 **1.44**  ·  2 **2.50**
-- **To Score In Both Halves By Teams:** 1 **2.75**  ·  2 **5.50**
-- **Win Both Halves:** 1 **5.00**  ·  2 **17.00**
+- **To Score In Both Halves By Teams:** 1 **2.75**  ·  2 **6.00**
+- **Win Both Halves:** 1 **5.50**  ·  2 **19.00**
 - **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **4.75**  ·  Away/Yes **8.00**  ·  Home/No **3.25**  ·  Draw/No **11.00**  ·  Away/No **8.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.40**
 - **Home Corners Over/Under:**

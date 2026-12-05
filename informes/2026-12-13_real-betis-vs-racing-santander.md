@@ -1,0 +1,182 @@
+# Real Betis – Racing Santander
+**LaLiga** · Regular Season - 16 · 13/12/2026 17:00 (hora España) · Estadio de La Cartuja
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+
+## Cuotas Bet365
+_Actualizadas: 05/12 21:29_
+
+- **1X2:** 1 **1.42**  ·  X **4.50**  ·  2 **6.50**
+- **Doble oportunidad:** 1X **1.11**  ·  12 **1.18**  ·  X2 **2.75**
+- **Ambos marcan:** Sí **1.44**  ·  No **2.62**
+- **Goles más/menos:**
+    - 1,5: más **1.08** · menos **8.00**
+    - 2,5: más **1.30** · menos **3.50**
+    - 3,5: más **1.80** · menos **2.00**
+    - 4,5: más **2.75** · menos **1.44**
+    - 5,5: más **4.50** · menos **1.20**
+    - 6,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
+- **Goles del local:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.28** · menos **3.50**
+    - 2,5: más **1.83** · menos **1.83**
+    - 3,5: más **3.40** · menos **1.30**
+    - 4,5: más **6.50** · menos **1.11**
+- **Goles del visitante:**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **7.00** · menos **1.10**
+- **1X2 descanso:** 1 **1.80**  ·  X **2.88**  ·  2 **5.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.50** · menos **2.50**
+    - 2,5: más **2.50** · menos **1.50**
+    - 3,5: más **5.00** · menos **1.17**
+    - 4,5: más **11.00** · menos **1.05**
+- **Both Teams Score - First Half:** Sí **3.25**  ·  No **1.33**
+- **Both Teams To Score - Second Half:** Sí **2.50**  ·  No **1.50**
+- **To Win Either Half:** 1 **1.20**  ·  2 **3.25**
+- **To Score In Both Halves By Teams:** 1 **1.73**  ·  2 **4.33**
+- **Win Both Halves:** 1 **3.00**  ·  2 **23.00**
+- **Results/Both Teams Score:** Home/Yes **2.30**  ·  Draw/Yes **5.00**  ·  Away/Yes **9.00**  ·  Home/No **3.25**  ·  Draw/No **29.00**  ·  Away/No **17.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.62**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **10.00**  ·  u/no 2.5 **4.50**
+- **Away Player Shots On Target Total:** Pablo Ramon **41.00**  ·  Pablo Garcia **41.00**  ·  Aaron Martin **101.00**  ·  Valentin Gomez **26.00**  ·  Andres Martin **26.00**  ·  Juan Carlos Arana **13.00**  ·  Alvaro Mantilla **81.00**  ·  Inigo Vicente **81.00**  ·  Jorge Salinas **17.00**  ·  Maguette Gueye **15.00**  ·  Manu Hernando **34.00**  ·  Inigo Sainz-Maza **34.00**  ·  Troy Parrott **10.00**  ·  Nelson Deossa **13.00**  ·  Giorgi Guliashvili **19.00**  ·  Facundo Bernal **21.00**  ·  Abdessamad Ezzalzouli **21.00**  ·  Hugo Perez **23.00**  ·  Cucho Hernandez **10.00**  ·  Jeanuel Belocian **21.00**  ·  Antony **34.00**  ·  Ivan Martin **67.00**  ·  Andre Almeida **26.00**  ·  Facundo Gonzalez **15.00**  ·  Sergio Canales **34.00**  ·  Alarcon Isco **21.00**  ·  Hector Bellerin **81.00**  ·  Alvaro Fidalgo **29.00**  ·  Iker Luque **23.00**  ·  Aitor Ruibal **15.00**  ·  Diego Llorente **12.00**  ·  Giovani Lo Celso **23.00**  ·  Marc Roca **51.00**  ·  Pablo Fornals **26.00**  ·  Natan Bernardo **13.00**  ·  Yassir Zabiri **11.00**  ·  Angel Ortiz **51.00**  ·  Rodrigo Riquelme **51.00**  ·  Asier Villalibre **9.00**  ·  Diego Diaz **23.00**  ·  Marc Bartra **15.00**  ·  Matteo Prati **51.00**  ·  Dani Ceballos **51.00**  ·  Francisco Garcia **81.00**  ·  Pedro Felipe **21.00**
+- **Home Player Shots:** Giovani Lo Celso - 1 **1.02**  ·  Aitor Ruibal - 1 **1.01**  ·  Alarcon Isco - 1 **1.02**  ·  Rodrigo Riquelme - 1 **1.02**  ·  Facundo Bernal - 1 **1.04**  ·  Pablo Fornals - 1 **1.03**  ·  Alvaro Fidalgo - 1 **1.06**  ·  Marc Bartra - 1 **1.12**  ·  Marc Roca - 1 **1.25**  ·  Diego Llorente - 1 **1.44**  ·  Valentin Gomez - 1 **1.53**  ·  Natan Bernardo - 1 **1.62**  ·  Angel Ortiz - 1 **1.57**  ·  Francisco Garcia - 1 **1.73**  ·  Hector Bellerin - 1 **1.73**  ·  Abdessamad Ezzalzouli - 2 **1.05**  ·  Cucho Hernandez - 2 **1.05**  ·  Antony - 2 **1.05**  ·  Troy Parrott - 2 **1.06**  ·  Giovani Lo Celso - 2 **1.12**  ·  Aitor Ruibal - 2 **1.11**  ·  Nelson Deossa - 2 **1.01**  ·  Alarcon Isco - 2 **1.12**  ·  Rodrigo Riquelme - 2 **1.14**  ·  Facundo Bernal - 2 **1.22**  ·  Pablo Fornals - 2 **1.18**  ·  Alvaro Fidalgo - 2 **1.33**  ·  Marc Bartra - 2 **1.62**  ·  Marc Roca - 2 **2.10**  ·  Diego Llorente - 2 **2.75**  ·  Valentin Gomez - 2 **3.40**  ·  Natan Bernardo - 2 **3.75**  ·  Angel Ortiz - 2 **3.50**  ·  Francisco Garcia - 2 **4.33**  ·  Hector Bellerin - 2 **4.33**  ·  Abdessamad Ezzalzouli - 3 **1.17**  ·  Cucho Hernandez - 3 **1.17**  ·  Antony - 3 **1.20**  ·  Troy Parrott - 3 **1.22**  ·  Giovani Lo Celso - 3 **1.40**  ·  Aitor Ruibal - 3 **1.33**  ·  Nelson Deossa - 3 **1.07**  ·  Alarcon Isco - 3 **1.40**  ·  Rodrigo Riquelme - 3 **1.44**  ·  Facundo Bernal - 3 **1.67**  ·  Pablo Fornals - 3 **1.57**  ·  Alvaro Fidalgo - 3 **1.91**  ·  Marc Bartra - 3 **2.75**  ·  Marc Roca - 3 **4.33**  ·  Diego Llorente - 3 **7.00**  ·  Valentin Gomez - 3 **9.00**  ·  Natan Bernardo - 3 **11.00**  ·  Angel Ortiz - 3 **10.00**  ·  Francisco Garcia - 3 **13.00**  ·  Hector Bellerin - 3 **13.00**  ·  Abdessamad Ezzalzouli - 4 **1.44**  ·  Cucho Hernandez - 4 **1.44**  ·  Antony - 4 **1.50**  ·  Troy Parrott - 4 **1.53**  ·  Giovani Lo Celso - 4 **2.00**  ·  Aitor Ruibal - 4 **1.83**  ·  Nelson Deossa - 4 **1.22**  ·  Alarcon Isco - 4 **1.91**  ·  Rodrigo Riquelme - 4 **2.00**  ·  Facundo Bernal - 4 **2.62**  ·  Pablo Fornals - 4 **2.38**  ·  Alvaro Fidalgo - 4 **3.40**  ·  Marc Bartra - 4 **5.50**  ·  Abdessamad Ezzalzouli - 5 **1.91**  ·  Cucho Hernandez - 5 **1.91**  ·  Antony - 5 **2.00**  ·  Troy Parrott - 5 **2.10**  ·  Giovani Lo Celso - 5 **3.25**  ·  Aitor Ruibal - 5 **2.75**  ·  Nelson Deossa - 5 **1.50**  ·  Alarcon Isco - 5 **3.25**  ·  Rodrigo Riquelme - 5 **3.40**  ·  Facundo Bernal - 5 **4.33**  ·  Pablo Fornals - 5 **4.00**  ·  Alvaro Fidalgo - 5 **6.00**  ·  Abdessamad Ezzalzouli - 6 **2.75**  ·  Cucho Hernandez - 6 **2.75**  ·  Antony - 6 **3.00**  ·  Troy Parrott - 6 **3.25**  ·  Giovani Lo Celso - 6 **5.50**  ·  Aitor Ruibal - 6 **4.50**  ·  Nelson Deossa - 6 **1.91**  ·  Alarcon Isco - 6 **5.50**  ·  Rodrigo Riquelme - 6 **5.50**  ·  Facundo Bernal - 6 **9.00**  ·  Pablo Fornals - 6 **7.00**  ·  Abdessamad Ezzalzouli - 7 **4.50**  ·  Cucho Hernandez - 7 **4.50**  ·  Antony - 7 **5.00**  ·  Troy Parrott - 7 **5.50**  ·  Giovani Lo Celso - 7 **10.00**  ·  Aitor Ruibal - 7 **8.00**  ·  Nelson Deossa - 7 **2.75**  ·  Abdessamad Ezzalzouli - 8 **8.00**  ·  Cucho Hernandez - 8 **8.00**  ·  Antony - 8 **9.00**  ·  Troy Parrott - 8 **10.00**  ·  Marc Roca - 4 **10.00**  ·  Angel Ortiz - 4 **21.00**  ·  Valentin Gomez - 4 **21.00**  ·  Diego Llorente - 4 **17.00**  ·  Marc Roca - 5 **21.00**  ·  Abdessamad Ezzalzouli - 9 **13.00**  ·  Troy Parrott - 9 **17.00**  ·  Natan Bernardo - 4 **21.00**  ·  Marc Bartra - 5 **11.00**  ·  Dani Ceballos - 1 **1.25**  ·  Dani Ceballos - 2 **2.10**  ·  Dani Ceballos - 3 **4.33**  ·  Dani Ceballos - 4 **10.00**  ·  Dani Ceballos - 5 **21.00**  ·  Alarcon Isco - 7 **10.00**  ·  Cucho Hernandez - 9 **13.00**  ·  Alvaro Fidalgo - 6 **13.00**  ·  Antony - 9 **15.00**  ·  Rodrigo Riquelme - 7 **11.00**  ·  Facundo Bernal - 7 **17.00**  ·  Giovani Lo Celso - 8 **19.00**  ·  Pablo Fornals - 7 **15.00**  ·  Abdessamad Ezzalzouli - 10 **21.00**  ·  Nelson Deossa - 8 **4.00**  ·  Jose Morante - 3 **1.91**  ·  Jose Morante - 1 **1.06**  ·  Antony - 10 **21.00**  ·  Jose Morante - 2 **1.33**  ·  Jose Morante - 4 **3.40**  ·  Jose Morante - 5 **6.00**  ·  Jose Morante - 6 **13.00**  ·  Marc Bartra - 6 **21.00**  ·  Jose Morante - 7 **21.00**  ·  Alvaro Fidalgo - 7 **21.00**  ·  Alarcon Isco - 8 **19.00**  ·  Rodrigo Riquelme - 8 **19.00**  ·  Nelson Deossa - 9 **6.50**  ·  Cucho Hernandez - 10 **21.00**  ·  Troy Parrott - 10 **21.00**  ·  Nelson Deossa - 10 **11.00**  ·  Nelson Deossa - 11 **19.00**  ·  Aitor Ruibal - 8 **15.00**  ·  Pablo Fornals - 8 **21.00**  ·  Aitor Ruibal - 9 **21.00**
+- **Away Player Shots:** Jeanuel Belocian - 1 **1.83**  ·  Jeanuel Belocian - 2 **5.00**  ·  Jeanuel Belocian - 3 **15.00**  ·  Facundo Gonzalez - 1 **1.83**  ·  Facundo Gonzalez - 2 **5.00**  ·  Facundo Gonzalez - 3 **15.00**  ·  Aaron Martin - 1 **1.53**  ·  Aaron Martin - 2 **3.40**  ·  Aaron Martin - 3 **9.00**  ·  Aaron Martin - 4 **21.00**  ·  Pablo Garcia - 1 **1.20**  ·  Pablo Garcia - 2 **1.83**  ·  Pablo Garcia - 3 **3.75**  ·  Pablo Garcia - 4 **8.00**  ·  Pablo Garcia - 5 **19.00**  ·  Andre Almeida - 1 **1.25**  ·  Andre Almeida - 2 **2.10**  ·  Andre Almeida - 3 **4.33**  ·  Andre Almeida - 4 **10.00**  ·  Andre Almeida - 5 **21.00**  ·  Juan Carlos Arana - 1 **1.01**  ·  Andres Martin - 1 **1.04**  ·  Asier Villalibre - 1 **1.02**  ·  Sergio Canales - 1 **1.05**  ·  Yassir Zabiri - 1 **1.04**  ·  Giorgi Guliashvili - 1 **1.10**  ·  Diego Diaz - 1 **1.20**  ·  Inigo Vicente - 1 **1.22**  ·  Maguette Gueye - 1 **1.33**  ·  Inigo Sainz-Maza - 1 **1.53**  ·  Jorge Salinas - 1 **1.83**  ·  Alvaro Mantilla - 1 **2.00**  ·  Manu Hernando - 1 **2.00**  ·  Pablo Ramon - 1 **2.38**  ·  Juan Carlos Arana - 2 **1.11**  ·  Andres Martin - 2 **1.20**  ·  Asier Villalibre - 2 **1.12**  ·  Sergio Canales - 2 **1.28**  ·  Yassir Zabiri - 2 **1.22**  ·  Giorgi Guliashvili - 2 **1.44**  ·  Diego Diaz - 2 **1.83**  ·  Inigo Vicente - 2 **1.91**  ·  Maguette Gueye - 2 **2.38**  ·  Inigo Sainz-Maza - 2 **3.40**  ·  Jorge Salinas - 2 **5.00**  ·  Alvaro Mantilla - 2 **6.00**  ·  Manu Hernando - 2 **6.00**  ·  Pablo Ramon - 2 **8.00**  ·  Juan Carlos Arana - 3 **1.36**  ·  Andres Martin - 3 **1.62**  ·  Asier Villalibre - 3 **1.40**  ·  Sergio Canales - 3 **1.83**  ·  Yassir Zabiri - 3 **1.67**  ·  Giorgi Guliashvili - 3 **2.25**  ·  Diego Diaz - 3 **3.50**  ·  Inigo Vicente - 3 **3.75**  ·  Maguette Gueye - 3 **5.50**  ·  Inigo Sainz-Maza - 3 **9.00**  ·  Jorge Salinas - 3 **15.00**  ·  Alvaro Mantilla - 3 **19.00**  ·  Manu Hernando - 3 **19.00**  ·  Pablo Ramon - 3 **21.00**  ·  Juan Carlos Arana - 4 **1.83**  ·  Andres Martin - 4 **2.50**  ·  Asier Villalibre - 4 **1.91**  ·  Sergio Canales - 4 **3.00**  ·  Yassir Zabiri - 4 **2.62**  ·  Giorgi Guliashvili - 4 **4.00**  ·  Diego Diaz - 4 **8.00**  ·  Inigo Vicente - 4 **9.00**  ·  Maguette Gueye - 4 **13.00**  ·  Inigo Sainz-Maza - 4 **21.00**  ·  Juan Carlos Arana - 5 **3.00**  ·  Andres Martin - 5 **4.33**  ·  Asier Villalibre - 5 **3.25**  ·  Sergio Canales - 5 **5.50**  ·  Yassir Zabiri - 5 **4.50**  ·  Giorgi Guliashvili - 5 **9.00**  ·  Diego Diaz - 5 **17.00**  ·  Inigo Vicente - 5 **19.00**  ·  Juan Carlos Arana - 6 **5.00**  ·  Andres Martin - 6 **8.00**  ·  Asier Villalibre - 6 **5.50**  ·  Sergio Canales - 6 **11.00**  ·  Yassir Zabiri - 6 **9.00**  ·  Giorgi Guliashvili - 6 **17.00**  ·  Juan Carlos Arana - 7 **9.00**  ·  Andres Martin - 7 **15.00**  ·  Asier Villalibre - 7 **10.00**  ·  Sergio Canales - 7 **21.00**  ·  Yassir Zabiri - 7 **17.00**  ·  Juan Carlos Arana - 8 **17.00**  ·  Andres Martin - 8 **21.00**  ·  Asier Villalibre - 8 **17.00**  ·  Ivan Martin - 1 **1.73**  ·  Ivan Martin - 2 **4.33**  ·  Ivan Martin - 3 **13.00**  ·  Juan Carlos Arana - 9 **21.00**  ·  Hugo Perez - 1 **1.73**  ·  Hugo Perez - 2 **4.00**  ·  Hugo Perez - 3 **13.00**  ·  Iker Luque - 1 **1.20**  ·  Matteo Prati - 1 **1.33**  ·  Iker Luque - 2 **1.83**  ·  Matteo Prati - 2 **2.38**  ·  Iker Luque - 3 **3.50**  ·  Matteo Prati - 3 **5.50**  ·  Iker Luque - 4 **8.00**  ·  Matteo Prati - 4 **13.00**  ·  Iker Luque - 5 **17.00**  ·  Pedro Felipe - 1 **1.83**  ·  Pedro Felipe - 2 **5.00**  ·  Pedro Felipe - 3 **15.00**
+- **Anytime Goal Scorer:** Pablo Ramon **15.00**  ·  Pablo Garcia **5.00**  ·  Aaron Martin **11.00**  ·  Valentin Gomez **9.50**  ·  Andres Martin **3.00**  ·  Juan Carlos Arana **3.25**  ·  Alvaro Mantilla **15.00**  ·  Inigo Vicente **6.00**  ·  Jorge Salinas **11.00**  ·  Maguette Gueye **8.00**  ·  Manu Hernando **15.00**  ·  Inigo Sainz-Maza **7.50**  ·  Troy Parrott **1.73**  ·  Nelson Deossa **2.10**  ·  Giorgi Guliashvili **3.75**  ·  Facundo Bernal **4.33**  ·  Abdessamad Ezzalzouli **2.25**  ·  Hugo Perez **9.50**  ·  Jose Morante **3.25**  ·  Cucho Hernandez **1.80**  ·  Jeanuel Belocian **11.00**  ·  Antony **2.10**  ·  Ivan Martin **9.50**  ·  Andre Almeida **5.50**  ·  Facundo Gonzalez **11.00**  ·  Sergio Canales **3.75**  ·  Alarcon Isco **2.25**  ·  Hector Bellerin **9.50**  ·  Alvaro Fidalgo **3.25**  ·  Iker Luque **5.00**  ·  Aitor Ruibal **2.50**  ·  Diego Llorente **8.00**  ·  Giovani Lo Celso **2.62**  ·  Marc Roca **5.50**  ·  Pablo Fornals **2.88**  ·  Natan Bernardo **9.50**  ·  Yassir Zabiri **2.75**  ·  Angel Ortiz **8.00**  ·  Rodrigo Riquelme **2.88**  ·  Asier Villalibre **2.75**  ·  Diego Diaz **5.00**  ·  Marc Bartra **5.00**  ·  Matteo Prati **7.50**  ·  Dani Ceballos **5.50**  ·  Francisco Garcia **9.50**  ·  Pedro Felipe **11.00**
+- **Player to Score or Assist:** Pablo Ramon **10.00**  ·  Pablo Garcia **3.50**  ·  Aaron Martin **3.50**  ·  Valentin Gomez **5.50**  ·  Andres Martin **2.20**  ·  Juan Carlos Arana **2.75**  ·  Alvaro Mantilla **9.00**  ·  Inigo Vicente **2.75**  ·  Jorge Salinas **4.75**  ·  Maguette Gueye **5.50**  ·  Manu Hernando **11.00**  ·  Inigo Sainz-Maza **5.50**  ·  Troy Parrott **1.50**  ·  Nelson Deossa **1.73**  ·  Giorgi Guliashvili **2.75**  ·  Facundo Bernal **2.75**  ·  Abdessamad Ezzalzouli **1.57**  ·  Hugo Perez **7.50**  ·  Jose Morante **1.83**  ·  Cucho Hernandez **1.44**  ·  Jeanuel Belocian **8.50**  ·  Antony **1.50**  ·  Ivan Martin **5.00**  ·  Andre Almeida **3.40**  ·  Facundo Gonzalez **8.50**  ·  Sergio Canales **2.30**  ·  Alarcon Isco **1.57**  ·  Hector Bellerin **3.20**  ·  Alvaro Fidalgo **1.95**  ·  Iker Luque **3.00**  ·  Aitor Ruibal **1.67**  ·  Diego Llorente **4.75**  ·  Giovani Lo Celso **1.67**  ·  Marc Roca **2.60**  ·  Pablo Fornals **1.73**  ·  Natan Bernardo **5.50**  ·  Yassir Zabiri **2.25**  ·  Angel Ortiz **3.25**  ·  Rodrigo Riquelme **1.91**  ·  Asier Villalibre **2.25**  ·  Diego Diaz **3.00**  ·  Marc Bartra **3.40**  ·  Matteo Prati **5.00**  ·  Dani Ceballos **2.60**  ·  Francisco Garcia **3.10**  ·  Pedro Felipe **6.50**
+
+## Estadísticas de equipo
+| | Real Betis (total) | Real Betis en casa | Racing Santander (total) | Racing Santander fuera |
+|---|---|---|---|---|
+| Partidos analizados | 21 | 9 | 17 | 9 |
+| Forma (últimos 5) | VDVEV | DVVDV | DDVVV | DVVVD |
+| Balance | 14V 3E 4D | 7V 0E 2D | 7V 2E 8D | 3V 0E 6D |
+| Goles a favor / partido | 1,76 | 1,78 | 1,59 | 1,33 |
+| Goles en contra / partido | 1,24 | 1,22 | 2,24 | 2,56 |
+| Goles a favor 1ª parte | 0,71 | 0,67 | 0,76 | 0,33 |
+| Goles a favor 2ª parte | 1,05 | 1,11 | 0,82 | 1,00 |
+| Goles en contra 1ª parte | 0,38 | 0,22 | 1,29 | 1,44 |
+| Goles en contra 2ª parte | 0,86 | 1,00 | 0,94 | 1,11 |
+| Más de 1,5 goles | 67% | 44% | 94% | 89% |
+| Más de 2,5 goles | 48% | 44% | 82% | 67% |
+| Más de 3,5 goles | 33% | 33% | 53% | 56% |
+| Ambos marcan | 57% | 44% | 71% | 56% |
+| Portería a cero | 38% | 44% | 6% | 11% |
+| Se queda sin marcar | 10% | 11% | 24% | 33% |
+| xG a favor | 1,54 | 1,60 | 1,66 | 1,29 |
+| xG en contra | 1,59 | 1,56 | 2,16 | 2,70 |
+| Tiros / partido | 17,4 | 17,0 | 13,5 | 10,9 |
+| Tiros a puerta / partido | 6,3 | 6,7 | 5,3 | 4,4 |
+| Tiros recibidos | 13,9 | 12,4 | 17,5 | 18,6 |
+| Tiros a puerta recibidos | 4,7 | 4,8 | 6,1 | 6,7 |
+| Posesión media % | 54 | 52 | 49 | 50 |
+| Córners a favor | 5,5 | 5,8 | 5,1 | 3,9 |
+| Córners en contra | 4,8 | 4,1 | 8,3 | 8,6 |
+| Córners a favor 1ª parte | 2,8 | 3,3 | 2,3 | 1,7 |
+| Córners a favor 2ª parte | 2,4 | 2,4 | 2,8 | 2,1 |
+| Córners totales del partido | 10,3 | 9,9 | 13,4 | 12,4 |
+| Córners totales 1ª parte | 4,6 | 4,9 | 6,1 | 5,7 |
+| Córners totales 2ª parte | 5,3 | 5,0 | 7,3 | 6,7 |
+| Más de 8,5 córners | 62% | 56% | 93% | 86% |
+| Más de 9,5 córners | 52% | 44% | 87% | 71% |
+| Más de 10,5 córners | 43% | 44% | 73% | 71% |
+| Faltas cometidas | 10,6 | 10,7 | 12,0 | 11,1 |
+| Faltas recibidas | 13,0 | 14,1 | 13,7 | 14,3 |
+| Amarillas propias | 2,1 | 2,6 | 2,3 | 2,7 |
+| Amarillas del rival | 2,8 | 3,1 | 2,4 | 2,4 |
+| Rojas / partido | 0,10 | 0,11 | 0,07 | 0,00 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Real Betis | Recibe Real Betis | Tarjetas Real Betis | Goles Racing Santander | Recibe Racing Santander | Tarjetas Racing Santander |
+|---|---|---|---|---|---|---|
+| 1-15' | 3 | 2 | 3 | 4 | 4 | 3 |
+| 16-30' | 1 | 3 | 3 | 5 | 7 | 7 |
+| 31-45' | 11 | 3 | 6 | 4 | 11 | 9 |
+| 46-60' | 8 | 7 | 5 | 5 | 4 | 3 |
+| 61-75' | 4 | 6 | 8 | 5 | 4 | 9 |
+| 76-90' | 10 | 5 | 21 | 4 | 8 | 8 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2018-12-06 · Copa del Rey: Real Betis 4-0 Racing Santander
+- 2018-11-01 · Copa del Rey: Racing Santander 0-1 Real Betis
+- 2012-03-25 · La Liga: Real Betis 1-1 Racing Santander
+- 2011-10-30 · La Liga: Racing Santander 1-0 Real Betis
+
+## Últimos partidos de Real Betis
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-01 | Copa del Rey | Extremadura 1924 1-3 Real Betis | fuera | 4-3 | 25 (7) - 13 (3) | 1-4 |
+| 2026-11-28 | LaLiga | Real Betis 0-1 Rayo Vallecano | casa | 9-2 | 14 (5) - 13 (4) | 4-2 |
+| 2026-11-24 | Champions League | Slovan Bratislava 0-2 Real Betis | fuera | 4-1 | 17 (6) - 10 (2) | 1-1 |
+| 2026-11-21 | LaLiga | Sevilla 1-1 Real Betis | fuera | 2-7 | 6 (3) - 25 (6) | 4-5 |
+| 2026-11-12 | Copa del Rey | Navalcarnero 2-3 Real Betis | fuera | 13-3 | 29 (11) - 12 (4) | 4-4 |
+| 2026-11-08 | LaLiga | Elche 0-2 Real Betis | fuera | 8-9 | 18 (9) - 13 (1) | 0-4 |
+
+## Jugadores de Real Betis
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Álvaro Vallés | G | 19 | 1705 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Natan | D | 17 | 1427 | 1 | 0 | 7 | 0,4 | 2 | 0,1 | 6 | 8 | 0,5 | 4 | 0 |
+| Fran García | D | 18 | 1314 | 0 | 2 | 5 | 0,3 | 2 | 0,1 | 8 | 19 | 1,1 | 1 | 0 |
+| Antony | F | 20 | 1307 | 1 | 1 | 43 | 2,1 | 21 | 1,1 | 13 | 20 | 1,0 | 0 | 0 |
+| Héctor Bellerín | D | 16 | 1274 | 0 | 1 | 7 | 0,4 | 4 | 0,2 | 9 | 5 | 0,3 | 3 | 0 |
+| Pablo Fornals | M | 18 | 1262 | 1 | 3 | 22 | 1,2 | 5 | 0,3 | 14 | 12 | 0,7 | 1 | 0 |
+| Marc Roca | M | 17 | 1213 | 0 | 1 | 10 | 0,6 | 3 | 0,2 | 28 | 19 | 1,1 | 3 | 0 |
+| A. Ezzalzouli | M | 15 | 1197 | 4 | 1 | 35 | 2,3 | 13 | 0,9 | 13 | 27 | 1,8 | 2 | 0 |
+| Isco | M | 19 | 1175 | 4 | 4 | 29 | 1,5 | 20 | 1,1 | 18 | 33 | 1,7 | 2 | 0 |
+| Marc Bartra | D | 14 | 1003 | 5 | 0 | 16 | 1,1 | 10 | 0,7 | 3 | 4 | 0,3 | 1 | 0 |
+| Troy Parrott | F | 17 | 848 | 2 | 2 | 18 | 1,1 | 5 | 0,3 | 8 | 9 | 0,5 | 0 | 0 |
+| Valentín Gómez | D | 10 | 832 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 10 | 4 | 0,4 | 2 | 0 |
+| Nelson Deossa | M | 20 | 823 | 1 | 2 | 28 | 1,4 | 9 | 0,5 | 18 | 19 | 0,9 | 3 | 0 |
+| Rodrigo Riquelme | M | 17 | 803 | 6 | 1 | 26 | 1,5 | 14 | 0,8 | 8 | 16 | 0,9 | 1 | 0 |
+| Cucho Hernández | F | 13 | 763 | 5 | 2 | 19 | 1,5 | 11 | 0,8 | 8 | 8 | 0,6 | 1 | 0 |
+| Diego Llorente | D | 9 | 746 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 8 | 5 | 0,6 | 3 | 0 |
+| Facundo Bernal | M | 13 | 727 | 0 | 0 | 7 | 0,5 | 1 | 0,1 | 14 | 7 | 0,5 | 4 | 1 |
+| Angel Ortiz | D | 10 | 596 | 0 | 1 | 5 | 0,5 | 3 | 0,3 | 9 | 3 | 0,3 | 3 | 0 |
+| Dani Ceballos | M | 13 | 510 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 5 | 19 | 1,5 | 1 | 0 |
+| Junior Firpo | D | 6 | 441 | 1 | 0 | 1 | 0,2 | 1 | 0,2 | 10 | 9 | 1,5 | 2 | 0 |
+
+## Últimos partidos de Racing Santander
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-05 | LaLiga | Racing Santander 1-2 Deportivo La Coruna | casa | 7-11 | 21 (6) - 13 (5) | 0-2 |
+| 2026-12-01 | Copa del Rey | Reddis 3-1 Racing Santander | fuera | –-– | – (–) - – (–) | –-– |
+| 2026-11-27 | LaLiga | Levante 1-3 Racing Santander | fuera | 5-9 | 15 (8) - 23 (3) | 2-2 |
+| 2026-11-22 | LaLiga | Racing Santander 3-2 Real Sociedad | casa | 7-14 | 12 (8) - 31 (7) | 2-2 |
+| 2026-11-07 | LaLiga | Malaga 1-2 Racing Santander | fuera | 3-6 | 21 (7) - 16 (8) | 2-4 |
+| 2026-11-01 | LaLiga | Racing Santander 0-3 Real Madrid | casa | 4-6 | 10 (1) - 22 (7) | 2-0 |
+
+## Jugadores de Racing Santander
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Julen Agirrezabala | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 6 | 0,4 | 1 | 0 |
+| Iñigo Vicente | M | 15 | 1236 | 0 | 4 | 10 | 0,7 | 5 | 0,3 | 12 | 29 | 1,9 | 4 | 0 |
+| Jorge Salinas | D | 14 | 1171 | 0 | 2 | 8 | 0,6 | 3 | 0,2 | 15 | 22 | 1,6 | 5 | 0 |
+| Sergio Canales | M | 15 | 1123 | 3 | 1 | 29 | 1,9 | 11 | 0,7 | 13 | 24 | 1,6 | 1 | 0 |
+| M. Zabiri | F | 15 | 1068 | 12 | 0 | 39 | 2,6 | 22 | 1,5 | 15 | 9 | 0,6 | 4 | 0 |
+| Iván Martín | M | 13 | 1058 | 1 | 0 | 4 | 0,3 | 2 | 0,2 | 12 | 14 | 1,1 | 2 | 0 |
+| Pablo Ramón | D | 13 | 996 | 0 | 1 | 8 | 0,6 | 3 | 0,2 | 7 | 14 | 1,1 | 4 | 0 |
+| J. Belocian | D | 11 | 926 | 1 | 0 | 8 | 0,7 | 3 | 0,3 | 13 | 7 | 0,6 | 2 | 0 |
+| M. Prati | M | 12 | 894 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 10 | 8 | 0,7 | 0 | 0 |
+| Álvaro Mantilla | D | 10 | 811 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 12 | 2 | 0,2 | 3 | 0 |
+| Iker Luque | M | 9 | 566 | 1 | 2 | 13 | 1,4 | 6 | 0,7 | 12 | 7 | 0,8 | 3 | 0 |
+| Pedro Felipe | D | 9 | 476 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 5 | 0 | 0,0 | 2 | 0 |
+| Manu Hernando | D | 5 | 397 | 0 | 0 | 3 | 0,6 | 0 | 0,0 | 5 | 2 | 0,4 | 1 | 0 |
+| Pablo García | F | 10 | 393 | 3 | 0 | 18 | 1,8 | 9 | 0,9 | 1 | 5 | 0,5 | 0 | 0 |
+| Andrés Martín | M | 6 | 380 | 1 | 0 | 13 | 2,2 | 6 | 1,0 | 4 | 8 | 1,3 | 0 | 0 |
+| André Almeida | M | 11 | 325 | 0 | 1 | 5 | 0,5 | 3 | 0,3 | 6 | 7 | 0,6 | 0 | 1 |
+| Asier Villalibre | F | 10 | 317 | 0 | 1 | 5 | 0,5 | 2 | 0,2 | 2 | 8 | 0,8 | 0 | 0 |
+| Gustavo Puerta | M | 3 | 268 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 10 | 9 | 3,0 | 1 | 0 |
+| Aarón Martín | D | 8 | 258 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 2 | 0,2 | 0 | 0 |
+| Facundo González | D | 6 | 254 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 3 | 0,5 | 1 | 0 |
