@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-05",
  "vistos": {
-  "prensa-1575239-MDíaz": "2026-12-03T00:18",
   "prensa-1552844-MDíaz": "2026-12-03T03:12",
   "prensa-1651676-fb3a2537": "2026-12-03T08:25",
   "prensa-1651661-6d4da631": "2026-12-03T08:25",
@@ -122,7 +121,11 @@
   "prensa-1570477-423e1755": "2026-12-06T00:07",
   "prensa-1570477-eb842835": "2026-12-06T00:07",
   "bucle-cuotas_frescas-2026120600": "2026-12-06T00:07",
-  "bucle-directo-2026120600": "2026-12-06T00:07"
+  "bucle-directo-2026120600": "2026-12-06T00:07",
+  "prensa-1557501-5d6cae34": "2026-12-06T00:28",
+  "prensa-1557506-Wesley": "2026-12-06T00:28",
+  "prensa-1570052-e2edfaf2": "2026-12-06T00:28",
+  "prensa-1570052-adb28d2c": "2026-12-06T00:28"
  },
  "abiertos": [
   {
@@ -130,12 +133,12 @@
    "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)"
   },
   {
-   "clave": "repe-2026-12-06-1550217|Away Player Shots|Enrico Del Prato - 1",
-   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1600-x50, loca-th-1900-x100)"
-  },
-  {
    "clave": "repe-2026-12-06-1570477|Goals Over/Under|Over 1.5",
    "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1400-escudos, loca-th-1600-x50)"
+  },
+  {
+   "clave": "repe-2026-12-06-1550217|Away Player Shots|Enrico Del Prato - 1",
+   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1600-x50, loca-th-1900-x100)"
   },
   {
    "clave": "repe-2026-12-06-1550217|Goals Over/Under - Second Half|Over 1.5",
@@ -150,8 +153,24 @@
    "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000)"
   },
   {
+   "clave": "prensa-1557501-5d6cae34",
+   "t": "📰 Everton–Fulham: «Everton también saca boletos: Limache baja al Conce y logra histórica clasificación a Copa Sudamericana» (RedGol) · tenemos 3 post(s) de este partido: ganadores-premier, loca-th-0900-x100, loca-th-1000-escudos"
+  },
+  {
+   "clave": "prensa-1557506-Wesley",
+   "t": "📰 Tottenham–Arsenal: «Destiny Udogie, en el radar de la Roma tras la lesión de Wesley» (Tu Futbolero) · tenemos 4 post(s) de este partido: ganadores-premier, loca-th-0900-x100, loca-th-1600-x50, loca-th-1700-tapados"
+  },
+  {
    "clave": "prensa-1557506-028e1423",
    "t": "📰 Tottenham–Arsenal: «Nico Paz descarta al Arsenal» (Fichajes.net) · tenemos 4 post(s) de este partido: ganadores-premier, loca-th-0900-x100, loca-th-1600-x50, loca-th-1700-tapados"
+  },
+  {
+   "clave": "prensa-1570052-e2edfaf2",
+   "t": "📰 Cordoba–Las Palmas: «Edward Cedeño, UD Las Palmas, está cerca de volver después de casi un año lesionado» (Panamá América) · tenemos 1 post(s) de este partido: ganadores-resto"
+  },
+  {
+   "clave": "prensa-1570052-adb28d2c",
+   "t": "📰 Cordoba–Las Palmas: «El artillero del Fútbol chileciteño jugará en Belgrano de Córdoba» (Nueva Rioja) · tenemos 1 post(s) de este partido: ganadores-resto"
   },
   {
    "clave": "bucle-directo-2026120600",
@@ -166,8 +185,28 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-06T00:17",
+ "revisado": "2026-12-06T00:28",
  "historial": [
+  {
+   "hora": "2026-12-06T00:28",
+   "t": "📰 Everton–Fulham: «Everton también saca boletos: Limache baja al Conce y logra histórica clasificación a Copa Sudamericana» (RedGol) · tenemos 3 post(s) de este partido: ganadores-premier, loca-th-0900-x100, loca-th-1000-escudos",
+   "k": "prensa-1557501-5d6cae34"
+  },
+  {
+   "hora": "2026-12-06T00:28",
+   "t": "📰 Tottenham–Arsenal: «Destiny Udogie, en el radar de la Roma tras la lesión de Wesley» (Tu Futbolero) · tenemos 4 post(s) de este partido: ganadores-premier, loca-th-0900-x100, loca-th-1600-x50, loca-th-1700-tapados",
+   "k": "prensa-1557506-Wesley"
+  },
+  {
+   "hora": "2026-12-06T00:28",
+   "t": "📰 Cordoba–Las Palmas: «Edward Cedeño, UD Las Palmas, está cerca de volver después de casi un año lesionado» (Panamá América) · tenemos 1 post(s) de este partido: ganadores-resto",
+   "k": "prensa-1570052-e2edfaf2"
+  },
+  {
+   "hora": "2026-12-06T00:28",
+   "t": "📰 Cordoba–Las Palmas: «El artillero del Fútbol chileciteño jugará en Belgrano de Córdoba» (Nueva Rioja) · tenemos 1 post(s) de este partido: ganadores-resto",
+   "k": "prensa-1570052-adb28d2c"
+  },
   {
    "hora": "2026-12-06T00:07",
    "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1400-escudos, loca-th-1600-x50)",
@@ -447,26 +486,6 @@
    "hora": "2026-12-04T20:30",
    "t": "📰 Stoke City–QPR: «Stoke City-QPR, sábado: Stoke y QPR llegan con tres bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500",
    "k": "prensa-1563308-cdcd33d4"
-  },
-  {
-   "hora": "2026-12-04T20:22",
-   "t": "🖼️ Sale a las 20:25 y su foto no está hecha (o es vieja): Cerramos el viernes con este 👇",
-   "k": "foto-2026-12-04-pick-extra-espanyol-marca"
-  },
-  {
-   "hora": "2026-12-04T20:12",
-   "t": "📉 Eintracht Frankfurt–Werder Bremen Robin Koch - 1: la cuota ha pasado de 1.44 a 1.80 (+25%) desde que se hizo «🧨 COMBI POR 25,27 🧨» (21:00). Suele haber una noticia detrás",
-   "k": "cuotamov-2026-12-05-loca-th-noche-2100-x100-1575243|Player Fouls Committed|Robin Koch - 1"
-  },
-  {
-   "hora": "2026-12-04T20:00",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (pick-seguro-3, combi-partido-1575244, loca-th-noche-2230-duelo)",
-   "k": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3"
-  },
-  {
-   "hora": "2026-12-04T17:48",
-   "t": "🔧 El paso «lector_canales» del bot ha fallado 3 veces en la última hora",
-   "k": "bucle-lector_canales-2026120417"
   }
  ]
 }
