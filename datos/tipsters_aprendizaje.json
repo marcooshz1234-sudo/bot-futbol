@@ -106,6 +106,15 @@
    "resueltos_con_cuota": 10,
    "prob_cuota": 4.813
   },
+  "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️": {
+   "n": 10,
+   "verdes": 4,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 1.26,
+   "resueltos_con_cuota": 4,
+   "prob_cuota": 3.069
+  },
   "STAKE REAL | JB APUESTAS": {
    "n": 9,
    "verdes": 3,
@@ -114,15 +123,6 @@
    "unidades": 2.33,
    "resueltos_con_cuota": 3,
    "prob_cuota": 1.69
-  },
-  "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️": {
-   "n": 9,
-   "verdes": 4,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 1.26,
-   "resueltos_con_cuota": 4,
-   "prob_cuota": 3.069
   },
   "TipsPro": {
    "n": 8,
@@ -256,7 +256,7 @@
    "prob_cuota": 22.354
   },
   "Goals Over/Under Over 2.5": {
-   "n": 25,
+   "n": 26,
    "verdes": 13,
    "rojos": 9,
    "nulos": 0,
@@ -1196,7 +1196,7 @@
  },
  "equipo": {
   "—": {
-   "n": 187,
+   "n": 188,
    "verdes": 52,
    "rojos": 25,
    "nulos": 0,
@@ -1797,7 +1797,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 168,
+   "n": 169,
    "verdes": 80,
    "rojos": 32,
    "nulos": 0,
@@ -1880,7 +1880,7 @@
    "prob_cuota": 42.266
   },
   "<1,50": {
-   "n": 59,
+   "n": 60,
    "verdes": 32,
    "rojos": 8,
    "nulos": 0,
@@ -1934,7 +1934,7 @@
    "prob_cuota": 28.296
   },
   "La Liga": {
-   "n": 35,
+   "n": 36,
    "verdes": 8,
    "rojos": 5,
    "nulos": 0,
@@ -2069,7 +2069,7 @@
  },
  "lado": {
   "partido": {
-   "n": 168,
+   "n": 169,
    "verdes": 41,
    "rojos": 19,
    "nulos": 0,
@@ -2098,7 +2098,7 @@
  },
  "por_que": {
   "—": {
-   "n": 220,
+   "n": 221,
    "verdes": 70,
    "rojos": 45,
    "nulos": 0,
@@ -2172,7 +2172,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 287,
+   "n": 288,
    "verdes": 110,
    "rojos": 54,
    "nulos": 0,

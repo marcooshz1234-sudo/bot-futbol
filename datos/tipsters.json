@@ -7922,5 +7922,25 @@
    "cuota_bet365": 1.17,
    "prob_cuota": 0.488
   }
+ },
+ {
+  "tipster": "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️",
+  "fuente": "-1002181392017/15751",
+  "dia": "2026-12-05",
+  "local": "Barcelona",
+  "visitante": "Celta Vigo",
+  "partido_id": 1570476,
+  "texto": "Más de 2,5 goles en Barcelona–Celta Vigo",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": 1.39,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.36,
+   "prob_cuota": 0.719
+  }
  }
 ]
