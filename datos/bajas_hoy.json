@@ -21116,9 +21116,303 @@
   ],
   "1608395": [],
   "1608396": [],
-  "1608392": []
+  "1608392": [],
+  "1550223": [
+   {
+    "equipo": 487,
+    "jugador": "A. Furlanetto",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 487,
+    "jugador": "A. Marusic",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 487,
+    "jugador": "J. Sutalo",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 487,
+    "jugador": "N. Tavares",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 487,
+    "jugador": "K. Taylor",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 499,
+    "jugador": "M. Carnesecchi",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 499,
+    "jugador": "I. Hien",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 499,
+    "jugador": "G. Raspadori",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   }
+  ],
+  "1575246": [
+   {
+    "equipo": 174,
+    "jugador": "T. Becker",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 174,
+    "jugador": "J. Dina Ebimbe",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 174,
+    "jugador": "B. Lasme",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 174,
+    "jugador": "R. Schallenberg",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 174,
+    "jugador": "L. Vozar",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 174,
+    "jugador": "M. Wober",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 165,
+    "jugador": "E. Can",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 165,
+    "jugador": "S. Inacio",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 165,
+    "jugador": "K. Karetsas",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 165,
+    "jugador": "G. Konstantelias",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 165,
+    "jugador": "J. Lerma",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   }
+  ],
+  "1557504": [
+   {
+    "equipo": 34,
+    "jugador": "E. Jaouen",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 34,
+    "jugador": "Joelinton",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 34,
+    "jugador": "S. Steur",
+    "tipo": "Questionable",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 746,
+    "jugador": "D. Ballard",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 746,
+    "jugador": "B. Brobbey",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 746,
+    "jugador": "H. Diarra",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 746,
+    "jugador": "E. Le Fee",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 746,
+    "jugador": "R. Mundle",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 746,
+    "jugador": "G. Xhaka",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 746,
+    "jugador": "O. Alderete",
+    "tipo": "Questionable",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 746,
+    "jugador": "N. Mukiele",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   }
+  ],
+  "1557501": [
+   {
+    "equipo": 45,
+    "jugador": "C. Norgaard",
+    "tipo": "Missing Fixture",
+    "motivo": "Achilles Tendon Injury"
+   },
+   {
+    "equipo": 36,
+    "jugador": "O. Bobb",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 36,
+    "jugador": "B. Lecomte",
+    "tipo": "Missing Fixture",
+    "motivo": "Achilles Tendon Injury"
+   },
+   {
+    "equipo": 36,
+    "jugador": "E. Smith Rowe",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 36,
+    "jugador": "J. Andersen",
+    "tipo": "Questionable",
+    "motivo": "Knee Injury"
+   }
+  ],
+  "1576556": [],
+  "1551390": [],
+  "1552845": [
+   {
+    "equipo": 110,
+    "jugador": "N. Donkor",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 110,
+    "jugador": "P. Gozzi",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 110,
+    "jugador": "Y. Kone",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 110,
+    "jugador": "Y. Titi",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 80,
+    "jugador": "M. Bidstrup",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 80,
+    "jugador": "L. Diarra",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 80,
+    "jugador": "J. Duranville",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 80,
+    "jugador": "C. Mata",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 80,
+    "jugador": "T. Morton",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 80,
+    "jugador": "L. Openda",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 80,
+    "jugador": "M. Ouedraogo",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 80,
+    "jugador": "P. Sulc",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   }
+  ]
  },
- "ultima": "2026-12-05T08:58:27.775340+01:00",
+ "ultima": "2026-12-05T09:32:47.950756+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
