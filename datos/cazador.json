@@ -75,15 +75,26 @@
  },
  "top": [
   {
+   "local": "Sparta Rotterdam",
+   "visitante": "NEC Nijmegen",
+   "inicio": "2026-12-05T18:45",
+   "texto": "Sparta Rotterdam marca 2 o más",
+   "cuota": 2.0,
+   "justa": 1.97,
+   "ev": 0.016,
+   "fuente": "las otras casas",
+   "edad_h": 0.3
+  },
+  {
    "local": "Nacional",
    "visitante": "Benfica",
    "inicio": "2026-12-05T16:30",
    "texto": "Nacional marca",
    "cuota": 2.0,
-   "justa": 1.94,
-   "ev": 0.031,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "justa": 1.98,
+   "ev": 0.011,
+   "fuente": "las otras casas",
+   "edad_h": 0.4
   },
   {
    "local": "CFR 1907 Cluj",
@@ -91,43 +102,32 @@
    "inicio": "2026-12-05T19:00",
    "texto": "CFR 1907 Cluj marca",
    "cuota": 1.5,
-   "justa": 1.46,
-   "ev": 0.024,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "CFR 1907 Cluj",
-   "visitante": "Rapid",
-   "inicio": "2026-12-05T19:00",
-   "texto": "CFR 1907 Cluj o empate",
-   "cuota": 1.83,
-   "justa": 1.8,
-   "ev": 0.016,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Charlton",
-   "visitante": "Birmingham",
-   "inicio": "2026-12-05T16:00",
-   "texto": "Más de 1,5 goles en la 2ª parte del Charlton–Birmingham",
-   "cuota": 2.1,
-   "justa": 2.08,
-   "ev": 0.008,
+   "justa": 1.49,
+   "ev": 0.006,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.3
   },
   {
-   "local": "Sparta Rotterdam",
-   "visitante": "NEC Nijmegen",
-   "inicio": "2026-12-05T18:45",
-   "texto": "Sparta Rotterdam marca 2 o más",
-   "cuota": 2.0,
-   "justa": 2.01,
-   "ev": -0.003,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "local": "Trento",
+   "visitante": "Renate",
+   "inicio": "2026-12-06T14:30",
+   "texto": "Renate o empate",
+   "cuota": 2.1,
+   "justa": 2.09,
+   "ev": 0.002,
+   "fuente": "las otras casas",
+   "edad_h": 0.3
+  },
+  {
+   "local": "Giana Erminio",
+   "visitante": "Novara",
+   "inicio": "2026-12-06T14:30",
+   "texto": "Más de 1,5 goles en la 2ª parte del Giana Erminio–Novara",
+   "cuota": 2.2,
+   "justa": 2.22,
+   "ev": -0.009,
+   "fuente": "las otras casas",
+   "edad_h": 0.3
   },
   {
    "local": "Sparta Rotterdam",
@@ -138,33 +138,33 @@
    "justa": 1.64,
    "ev": -0.014,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
-   "local": "Charlton",
-   "visitante": "Birmingham",
-   "inicio": "2026-12-05T16:00",
-   "texto": "Ambos marcan en Charlton–Birmingham",
+   "local": "CFR 1907 Cluj",
+   "visitante": "Rapid",
+   "inicio": "2026-12-05T19:00",
+   "texto": "CFR 1907 Cluj o empate",
+   "cuota": 1.83,
+   "justa": 1.86,
+   "ev": -0.015,
+   "fuente": "las otras casas",
+   "edad_h": 0.3
+  },
+  {
+   "local": "Brentford",
+   "visitante": "Manchester City",
+   "inicio": "2026-12-05T21:00",
+   "texto": "Manchester City marca 2 o más",
    "cuota": 1.73,
    "justa": 1.76,
-   "ev": -0.016,
-   "fuente": "las otras casas",
-   "edad_h": 0.4
-  },
-  {
-   "local": "Charlton",
-   "visitante": "Birmingham",
-   "inicio": "2026-12-05T16:00",
-   "texto": "Charlton marca",
-   "cuota": 1.44,
-   "justa": 1.47,
    "ev": -0.018,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "fuente": "las otras casas",
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-05T15:14",
+  "hora": "2026-12-05T15:43",
   "revisadas": 0,
   "mejor": null
  },

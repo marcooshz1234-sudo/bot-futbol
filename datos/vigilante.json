@@ -102,16 +102,16 @@
   "prensa-1570476-ea9fe7ad": "2026-12-05T08:53",
   "redes-2026-12-05-loca-th-1100-escudos-threads-instagram": "2026-12-05T11:26",
   "redes-2026-12-05-combi-500-threads-instagram": "2026-12-05T12:33",
-  "redes-2026-12-05-combi-partido-1575241-threads-instagram": "2026-12-05T15:23"
+  "redes-2026-12-05-combi-partido-1575241-threads-instagram": "2026-12-05T15:23",
+  "prensa-1552838-LamineYamal": "2026-12-05T15:43",
+  "prensa-1552840-LamineYamal": "2026-12-05T15:43",
+  "prensa-1552843-LamineYamal": "2026-12-05T15:43",
+  "prensa-1557506-028e1423": "2026-12-05T15:43"
  },
  "abiertos": [
   {
    "clave": "redes-2026-12-05-combi-partido-1575241-threads-instagram",
    "t": "⏰ No ha salido en threads ni instagram (15:02): Os dejo la combi del Bayer Leverkusen – Borussia Mönchenglad"
-  },
-  {
-   "clave": "redes-2026-12-05-loca-th-1100-escudos-threads-instagram",
-   "t": "⏰ No ha salido en threads ni instagram (11:00): ⚡ COMBI RB LEIPZIG – FSV MAINZ 05 ⚡"
   },
   {
    "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
@@ -134,28 +134,48 @@
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)"
   },
   {
-   "clave": "repe-2026-12-05-1575240|Both Teams Score|Yes",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0400-hora, loca-th-1100-escudos)"
+   "clave": "prensa-1552838-LamineYamal",
+   "t": "📰 Lille–Auxerre: «El doctor Ripoll alerta sobre la lesión de Lamine Yamal y recuerda la de Messi: \"Cuidado\"» (El Desmarque) · tenemos 2 post(s) de este partido: loca-th-1600-escudos, loca-th-1700-empates"
   },
   {
-   "clave": "repe-2026-12-05-1557499|Double Chance|Home/Draw",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-escudos, loca-th-0600-tapados, combi-500)"
+   "clave": "prensa-1552840-LamineYamal",
+   "t": "📰 Monaco–Angers: «Hansi Flick explica la lesión de Lamine Yamal y su fecha de vuelta al Barça: \"Es importante\"» (El Desmarque) · tenemos 1 post(s) de este partido: loca-th-1900-reto"
   },
   {
-   "clave": "repe-2026-12-05-1575240|Match Winner|Home",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (escalera, loca-th-1100-escudos, combi-500)"
+   "clave": "prensa-1552843-LamineYamal",
+   "t": "📰 Strasbourg–Lorient: «El doctor Ripoll alerta sobre la lesión de Lamine Yamal y recuerda la de Messi: \"Cuidado\"» (El Desmarque) · tenemos 1 post(s) de este partido: loca-th-1900-reto"
   },
   {
-   "clave": "prensa-1552838-HKane",
-   "t": "📰 Lille–Auxerre: «El Bayern tira de tercer portero con las bajas de Harry Kane, Jamal Musiala y Joshua Kimmich» (Lente Desportiva) · tenemos 2 post(s) de este partido: loca-th-1600-escudos, loca-th-1700-empates"
+   "clave": "prensa-1557506-028e1423",
+   "t": "📰 Tottenham–Arsenal: «Nico Paz descarta al Arsenal» (Fichajes.net) · tenemos 2 post(s) de este partido: ganadores-premier, combi-tres"
   },
   {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T15:33",
+ "revisado": "2026-12-05T15:43",
  "historial": [
+  {
+   "hora": "2026-12-05T15:43",
+   "t": "📰 Lille–Auxerre: «El doctor Ripoll alerta sobre la lesión de Lamine Yamal y recuerda la de Messi: \"Cuidado\"» (El Desmarque) · tenemos 2 post(s) de este partido: loca-th-1600-escudos, loca-th-1700-empates",
+   "k": "prensa-1552838-LamineYamal"
+  },
+  {
+   "hora": "2026-12-05T15:43",
+   "t": "📰 Monaco–Angers: «Hansi Flick explica la lesión de Lamine Yamal y su fecha de vuelta al Barça: \"Es importante\"» (El Desmarque) · tenemos 1 post(s) de este partido: loca-th-1900-reto",
+   "k": "prensa-1552840-LamineYamal"
+  },
+  {
+   "hora": "2026-12-05T15:43",
+   "t": "📰 Strasbourg–Lorient: «El doctor Ripoll alerta sobre la lesión de Lamine Yamal y recuerda la de Messi: \"Cuidado\"» (El Desmarque) · tenemos 1 post(s) de este partido: loca-th-1900-reto",
+   "k": "prensa-1552843-LamineYamal"
+  },
+  {
+   "hora": "2026-12-05T15:43",
+   "t": "📰 Tottenham–Arsenal: «Nico Paz descarta al Arsenal» (Fichajes.net) · tenemos 2 post(s) de este partido: ganadores-premier, combi-tres",
+   "k": "prensa-1557506-028e1423"
+  },
   {
    "hora": "2026-12-05T15:23",
    "t": "⏰ No ha salido en threads ni instagram (15:02): Os dejo la combi del Bayer Leverkusen – Borussia Mönchenglad",
@@ -435,26 +455,6 @@
    "hora": "2026-12-04T00:37",
    "t": "📰 Racing Santander–Deportivo La Coruna: «Pablo García, baja para lo que queda de año» (Mundo Deportivo) · tenemos 2 post(s) de este partido: ganadores-laliga, combi-500",
    "k": "prensa-1570479-AleixGarcía"
-  },
-  {
-   "hora": "2026-12-04T00:37",
-   "t": "📰 Villarreal–Real Sociedad: «Héctor Fort enciende las alarmas en la Real Sociedad: lesión a la espera de pruebas» (El Desmarque) · tenemos 2 post(s) de este partido: ganadores-laliga, combi-500",
-   "k": "prensa-1570482-2289875d"
-  },
-  {
-   "hora": "2026-12-04T00:37",
-   "t": "⭐ Barcelona–Celta Vigo: «Casi la mitad del Barça se queda en la enfermería: el impacto real de la lesión de Lamine Yamal» (Eurosport). «🏆 LALIGA - GANADORES» (00:00) va a favor de ese equipo: te propongo quitarlo",
-   "k": "estrella-2026-12-05-ganadores-laliga-LamineYamal"
-  },
-  {
-   "hora": "2026-12-04T00:37",
-   "t": "📰 Barcelona–Celta Vigo: «El FC Barcelona pierde a Hamza Abdelkarim por lesión hasta el año 2027» (MUNDIARIO) · tenemos 1 post(s) de este partido: ganadores-laliga",
-   "k": "prensa-1570476-320b80b5"
-  },
-  {
-   "hora": "2026-12-04T00:37",
-   "t": "📰 Chelsea–Liverpool: «El Liverpool revela su postura sobre el posible sucesor de Virgil van Dijk tras 14 meses de pesadilla por lesi» (Lente Desportiva) · tenemos 1 post(s) de este partido: ganadores-premier",
-   "k": "prensa-1557500-1ae58367"
   }
  ]
 }
