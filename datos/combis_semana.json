@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-05",
- "generado": "2026-12-05T07:47+01:00",
+ "generado": "2026-12-05T08:21+01:00",
  "rango": [
   "2026-12-05",
   "2026-12-08"
@@ -2034,19 +2034,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550224|Total - Home|Over 0.5",
-     "texto": "Monza marca",
-     "cuota": 1.53,
-     "p": 0.847,
-     "dato": "marca 2,1 por partido y el rival encaja 1,4",
-     "nota": 0.9881076502688367,
-     "partido": "Monza–Como",
-     "hora": "2026-12-05T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/1579.png",
-     "logo_v": "https://media.api-sports.io/football/teams/895.png"
-    },
-    {
      "sel": "1575242|Away Player Shots Total|Over 12.5",
      "texto": "1899 Hoffenheim: más de 12,5 remates",
      "cuota": 1.73,
@@ -2207,6 +2194,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/97.png"
     },
     {
+     "sel": "1552837|Away Player Shots|Amir Richardson - 1",
+     "texto": "Amir Richardson: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,37 por 90' (1-1-2-2-2-0)",
+     "nota": 0.864,
+     "equipo": "Le Havre",
+     "lado": "V",
+     "partido": "Lens–Le Havre",
+     "hora": "2026-12-05T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/116.png",
+     "logo_v": "https://media.api-sports.io/football/teams/111.png"
+    },
+    {
      "sel": "1570476|Away Corners Over/Under|Over 1.5",
      "texto": "Celta Vigo: más de 1,5 córners",
      "cuota": 1.53,
@@ -2235,8 +2237,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 433.0,
-   "prob": 0.131
+   "cuota": 407.53,
+   "prob": 0.124
   },
   {
    "patas": [
@@ -2414,12 +2416,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/544.png"
     },
     {
-     "sel": "1550224|Total - Home|Over 0.5",
-     "texto": "Monza marca",
-     "cuota": 1.53,
-     "p": 0.847,
-     "dato": "marca 2,1 por partido y el rival encaja 1,4",
-     "nota": 0.9881076502688367,
+     "sel": "1550224|Player Fouls Committed|Jacobo Ramon - 1",
+     "texto": "Jacobo Ramon: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,05 por 90' (1-1-2-0-1-1)",
+     "nota": 0.864,
+     "equipo": "Como",
+     "lado": "V",
      "partido": "Monza–Como",
      "hora": "2026-12-05T15:00",
      "liga": "Serie A",
@@ -2517,8 +2521,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 36.99,
-   "prob": 0.149,
+   "cuota": 34.82,
+   "prob": 0.141,
    "clave": "dia-2026-12-05-b",
    "titulo": "📅 La del sábado · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2801,12 +2805,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/164.png"
     },
     {
-     "sel": "1557498|Away Corners Over/Under|Over 2.5",
-     "texto": "Hull City: más de 2,5 córners",
-     "cuota": 1.57,
-     "p": 0.796,
-     "dato": "Hull City saca 5,0 córners y el rival concede 3,5",
-     "nota": 0.9073757034344814,
+     "sel": "1557498|Away Player Shots|Mohamed Belloumi - 2",
+     "texto": "Mohamed Belloumi: 2+ remates",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 2,40 por 90' (2-1-2-2-4-2)",
+     "nota": 0.9000000000000001,
+     "equipo": "Hull City",
+     "lado": "V",
      "partido": "Bournemouth–Hull City",
      "hora": "2026-12-05T16:00",
      "liga": "Premier League",
@@ -2900,13 +2906,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/97.png"
     },
     {
-     "sel": "1552837|Away Player Shots|Amir Richardson - 1",
-     "texto": "Amir Richardson: 1+ remate",
-     "cuota": 1.44,
+     "sel": "1552837|Away Player Shots Total|Over 9.5",
+     "texto": "Le Havre: más de 9,5 remates",
+     "cuota": 1.73,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,37 por 90' (1-1-2-2-2-0)",
-     "nota": 0.864,
-     "equipo": "Le Havre",
+     "dato": "ha superado la línea en 7 de sus últimos 8 (18-17-15-21-14-21-7-10)",
+     "nota": 0.9460000000000001,
      "lado": "V",
      "partido": "Lens–Le Havre",
      "hora": "2026-12-05T20:45",
@@ -2944,7 +2949,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 433.77,
+   "cuota": 497.89,
    "prob": 0.066
   },
   {
@@ -3014,14 +3019,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/163.png"
     },
     {
-     "sel": "1557498|Away Player Shots|Mohamed Belloumi - 2",
-     "texto": "Mohamed Belloumi: 2+ remates",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,40 por 90' (2-1-2-2-4-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "Hull City",
-     "lado": "V",
+     "sel": "1557498|Away Corners Over/Under|Over 2.5",
+     "texto": "Hull City: más de 2,5 córners",
+     "cuota": 1.57,
+     "p": 0.796,
+     "dato": "Hull City saca 5,0 córners y el rival concede 3,5",
+     "nota": 0.9073757034344814,
      "partido": "Bournemouth–Hull City",
      "hora": "2026-12-05T16:00",
      "liga": "Premier League",
@@ -3087,27 +3090,28 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
-     "sel": "1570482|Player Fouls Committed|Santiago Comesana - 2",
-     "texto": "Santiago Comesana: comete 2+ faltas",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,87 por 90' (0-3-4-3-2-3)",
-     "nota": 0.9240000000000002,
-     "equipo": "Villarreal",
+     "sel": "1575243|Player Fouls Committed|Keita Kosugi - 1",
+     "texto": "Keita Kosugi: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 1,60 por 90' (0-2-2-3-1)",
+     "nota": 0.7792857142857144,
+     "equipo": "Eintracht Frankfurt",
      "lado": "L",
-     "partido": "Villarreal–Real Sociedad",
+     "partido": "Eintracht Frankfurt–Werder Bremen",
      "hora": "2026-12-05T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/548.png"
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/169.png",
+     "logo_v": "https://media.api-sports.io/football/teams/162.png"
     },
     {
-     "sel": "1552837|Away Player Shots Total|Over 9.5",
-     "texto": "Le Havre: más de 9,5 remates",
-     "cuota": 1.73,
+     "sel": "1552837|Away Player Shots|Amir Richardson - 1",
+     "texto": "Amir Richardson: 1+ remate",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "ha superado la línea en 7 de sus últimos 8 (18-17-15-21-14-21-7-10)",
-     "nota": 0.9460000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,37 por 90' (1-1-2-2-2-0)",
+     "nota": 0.864,
+     "equipo": "Le Havre",
      "lado": "V",
      "partido": "Lens–Le Havre",
      "hora": "2026-12-05T20:45",
@@ -3159,8 +3163,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 862.46,
-   "prob": 0.045
+   "cuota": 649.34,
+   "prob": 0.042
   },
   {
    "clave": "todo-2026-12-06",
