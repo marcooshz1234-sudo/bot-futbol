@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-05",
- "generado": "2026-12-05T17:16+01:00",
+ "generado": "2026-12-05T17:47+01:00",
  "rango": [
   "2026-12-05",
   "2026-12-08"
@@ -844,52 +844,6 @@
    "cuota": 4.54
   },
   {
-   "equipo": "Frosinone",
-   "liga": "Serie A",
-   "partido": "Frosinone–Inter",
-   "hora": "2026-12-05T18:00",
-   "logo": "https://media.api-sports.io/football/teams/512.png",
-   "patas": [
-    {
-     "sel": "1550220|Home Player Shots|Anthony Oyono - 1",
-     "texto": "Anthony Oyono: 1+ remate",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 0,85 por 90' (1-1-1-1-1-0)",
-     "nota": 0.934,
-     "equipo": "Frosinone",
-     "lado": "L",
-     "partido": "Frosinone–Inter",
-     "hora": "2026-12-05T18:00"
-    },
-    {
-     "sel": "1550220|Home Player Shots|Giorgi Kvernadze - 2",
-     "texto": "Giorgi Kvernadze: 2+ remates",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,99 por 90' (2-2-2-1-2-2)",
-     "nota": 0.864,
-     "equipo": "Frosinone",
-     "lado": "L",
-     "partido": "Frosinone–Inter",
-     "hora": "2026-12-05T18:00"
-    },
-    {
-     "sel": "1550220|Player Fouls Committed|Patrizio Masini - 2",
-     "texto": "Patrizio Masini: comete 2+ faltas",
-     "cuota": 1.57,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,00 por 90' (2-3-0-3-2)",
-     "nota": 0.8502500000000002,
-     "equipo": "Frosinone",
-     "lado": "L",
-     "partido": "Frosinone–Inter",
-     "hora": "2026-12-05T18:00"
-    }
-   ],
-   "cuota": 3.78
-  },
-  {
    "equipo": "Napoli",
    "liga": "Serie A",
    "partido": "Napoli–Lecce",
@@ -1577,21 +1531,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550220|Home Player Shots|Anthony Oyono - 1",
-     "texto": "Anthony Oyono: 1+ remate",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 0,85 por 90' (1-1-1-1-1-0)",
-     "nota": 0.934,
-     "equipo": "Frosinone",
-     "lado": "L",
-     "partido": "Frosinone–Inter",
-     "hora": "2026-12-05T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/512.png",
-     "logo_v": "https://media.api-sports.io/football/teams/505.png"
-    },
-    {
      "sel": "1557505|Player Fouls Committed|Nikola Milenkovic - 1",
      "texto": "Nikola Milenkovic: comete 1+ falta",
      "cuota": 1.73,
@@ -1634,12 +1573,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/162.png"
     },
     {
-     "sel": "1552843|Shots.1x2|Home",
-     "texto": "Strasbourg remata más que el rival",
-     "cuota": 1.5,
-     "p": 0.808,
-     "dato": "16,1 remates de Strasbourg contra 11,1 del rival",
-     "nota": 0.9145095727316224,
+     "sel": "1552843|Home Player Shots|Dario Essugo - 1",
+     "texto": "Dario Essugo: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,67 por 90' (2-2-1-1-1)",
+     "nota": 0.976,
+     "equipo": "Strasbourg",
+     "lado": "L",
      "partido": "Strasbourg–Lorient",
      "hora": "2026-12-05T20:45",
      "liga": "Ligue 1",
@@ -1718,26 +1659,11 @@
      "solo_todo": true
     }
    ],
-   "cuota": 100.22,
-   "prob": 0.058
+   "cuota": 56.01,
+   "prob": 0.079
   },
   {
    "patas": [
-    {
-     "sel": "1550220|Player Fouls Committed|Carlos Augusto - 1",
-     "texto": "Carlos Augusto: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,17 por 90' (1-1-1-2-1-1)",
-     "nota": 0.976,
-     "equipo": "Inter",
-     "lado": "V",
-     "partido": "Frosinone–Inter",
-     "hora": "2026-12-05T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/512.png",
-     "logo_v": "https://media.api-sports.io/football/teams/505.png"
-    },
     {
      "sel": "1570482|Player Fouls Committed|Tajon Buchanan - 1",
      "texto": "Tajon Buchanan: comete 1+ falta",
@@ -1829,6 +1755,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/111.png"
     },
     {
+     "sel": "1552841|Home Team Total Cards|Over 1.5",
+     "texto": "Paris FC ve 2 o más tarjetas",
+     "cuota": 1.53,
+     "p": 0.59,
+     "dato": "1,9 tarjetas de media para Paris FC en este cruce",
+     "nota": 0.59,
+     "partido": "Paris FC–Le Mans",
+     "hora": "2026-12-05T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/114.png",
+     "logo_v": "https://media.api-sports.io/football/teams/1298.png",
+     "solo_todo": true
+    },
+    {
      "sel": "1570476|Away Corners Over/Under|Over 1.5",
      "texto": "Celta Vigo: más de 1,5 córners",
      "cuota": 1.53,
@@ -1857,8 +1797,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 33.77,
-   "prob": 0.277,
+   "cuota": 36.91,
+   "prob": 0.186,
    "clave": "dia-2026-12-05-a",
    "titulo": "📅 La del sábado · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -1867,34 +1807,18 @@
   {
    "patas": [
     {
-     "sel": "1550220|Home Player Shots|Giorgi Kvernadze - 2",
-     "texto": "Giorgi Kvernadze: 2+ remates",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,99 por 90' (2-2-2-1-2-2)",
-     "nota": 0.864,
-     "equipo": "Frosinone",
-     "lado": "L",
-     "partido": "Frosinone–Inter",
-     "hora": "2026-12-05T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/512.png",
-     "logo_v": "https://media.api-sports.io/football/teams/505.png"
-    },
-    {
-     "sel": "1570482|Player Fouls Committed|Renato Veiga - 1",
-     "texto": "Renato Veiga: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,50 por 90' (2-1-2-0-2-2)",
-     "nota": 0.864,
-     "equipo": "Villarreal",
-     "lado": "L",
+     "sel": "1570482|Home Team Total Cards|Over 1.5",
+     "texto": "Villarreal ve 2 o más tarjetas",
+     "cuota": 1.5,
+     "p": 0.63,
+     "dato": "2,2 tarjetas de media para Villarreal en este cruce",
+     "nota": 0.63,
      "partido": "Villarreal–Real Sociedad",
      "hora": "2026-12-05T18:30",
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/548.png"
+     "logo_v": "https://media.api-sports.io/football/teams/548.png",
+     "solo_todo": true
     },
     {
      "sel": "1557505|Player Fouls Committed|Dan Ndoye - 1",
@@ -1927,20 +1851,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/162.png"
     },
     {
-     "sel": "1552841|Home Team Total Cards|Over 1.5",
-     "texto": "Paris FC ve 2 o más tarjetas",
-     "cuota": 1.53,
-     "p": 0.59,
-     "dato": "1,9 tarjetas de media para Paris FC en este cruce",
-     "nota": 0.59,
-     "partido": "Paris FC–Le Mans",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/114.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1298.png",
-     "solo_todo": true
-    },
-    {
      "sel": "1552843|Shots.1x2|Home",
      "texto": "Strasbourg remata más que el rival",
      "cuota": 1.5,
@@ -1967,6 +1877,21 @@
      "liga": "Serie A",
      "logo_l": "https://media.api-sports.io/football/teams/492.png",
      "logo_v": "https://media.api-sports.io/football/teams/867.png"
+    },
+    {
+     "sel": "1552843|Away Player Shots|Noah Cadiou - 1",
+     "texto": "Noah Cadiou: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,01 por 90' (1-1-1-2-0-1)",
+     "nota": 0.864,
+     "equipo": "Lorient",
+     "lado": "V",
+     "partido": "Strasbourg–Lorient",
+     "hora": "2026-12-05T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/95.png",
+     "logo_v": "https://media.api-sports.io/football/teams/97.png"
     },
     {
      "sel": "1570476|Player Fouls Committed|Alvaro Nunez - 1",
@@ -1997,95 +1922,28 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/55.png",
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
+    },
+    {
+     "sel": "1570476|Home Player Shots|Marc Bernal - 1",
+     "texto": "Marc Bernal: 1+ remate",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
+     "nota": 0.9000000000000001,
+     "equipo": "Barcelona",
+     "lado": "L",
+     "partido": "Barcelona–Celta Vigo",
+     "hora": "2026-12-05T21:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/529.png",
+     "logo_v": "https://media.api-sports.io/football/teams/538.png"
     }
    ],
-   "cuota": 30.37,
-   "prob": 0.105,
+   "cuota": 31.01,
+   "prob": 0.112,
    "clave": "dia-2026-12-05-b",
    "titulo": "📅 La del sábado · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1550220|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Frosinone–Inter)",
-     "cuota": 1.36,
-     "p": 0.658,
-     "dato": "marcan los dos en el 50% y el 62% de sus partidos",
-     "partido": "Frosinone–Inter",
-     "hora": "2026-12-05T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/512.png",
-     "logo_v": "https://media.api-sports.io/football/teams/505.png"
-    },
-    {
-     "sel": "1575243|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Eintracht Frankfurt–Werder Bremen)",
-     "cuota": 1.4,
-     "p": 0.681,
-     "dato": "marcan los dos en el 67% y el 71% de sus partidos",
-     "partido": "Eintracht Frankfurt–Werder Bremen",
-     "hora": "2026-12-05T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/169.png",
-     "logo_v": "https://media.api-sports.io/football/teams/162.png"
-    },
-    {
-     "sel": "1570482|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Villarreal–Real Sociedad)",
-     "cuota": 1.4,
-     "p": 0.673,
-     "dato": "marcan los dos en el 50% y el 80% de sus partidos",
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/548.png"
-    },
-    {
-     "sel": "1552837|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Lens–Le Havre)",
-     "cuota": 1.75,
-     "p": 0.644,
-     "dato": "marcan los dos en el 75% y el 80% de sus partidos",
-     "partido": "Lens–Le Havre",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/116.png",
-     "logo_v": "https://media.api-sports.io/football/teams/111.png"
-    },
-    {
-     "sel": "1552841|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Paris FC–Le Mans)",
-     "cuota": 1.8,
-     "p": 0.576,
-     "dato": "marcan los dos en el 50% y el 83% de sus partidos",
-     "partido": "Paris FC–Le Mans",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/114.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1298.png"
-    },
-    {
-     "sel": "1557499|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Brentford–Manchester City)",
-     "cuota": 1.44,
-     "p": 0.609,
-     "dato": "marcan los dos en el 43% y el 62% de sus partidos",
-     "partido": "Brentford–Manchester City",
-     "hora": "2026-12-05T21:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/55.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    }
-   ],
-   "cuota": 12.09,
-   "prob": 0.068,
-   "clave": "tema-2026-12-05-btts",
-   "titulo": "⚽⚽ Ambos marcan · sábado",
-   "expl": "Partidos en los que marcan los dos · @10-15",
    "liga": "Varias"
   },
   {
@@ -2094,21 +1952,6 @@
    "expl": "Una pata de cada partido del sábado 5 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1550220|Home Player Shots|Giorgi Kvernadze - 2",
-     "texto": "Giorgi Kvernadze: 2+ remates",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,99 por 90' (2-2-2-1-2-2)",
-     "nota": 0.864,
-     "equipo": "Frosinone",
-     "lado": "L",
-     "partido": "Frosinone–Inter",
-     "hora": "2026-12-05T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/512.png",
-     "logo_v": "https://media.api-sports.io/football/teams/505.png"
-    },
     {
      "sel": "1557505|Player Fouls Committed|Ola Aina - 1",
      "texto": "Ola Aina: comete 1+ falta",
@@ -2152,6 +1995,19 @@
      "solo_todo": true
     },
     {
+     "sel": "1552843|Shots.1x2|Home",
+     "texto": "Strasbourg remata más que el rival",
+     "cuota": 1.5,
+     "p": 0.808,
+     "dato": "16,1 remates de Strasbourg contra 11,1 del rival",
+     "nota": 0.9145095727316224,
+     "partido": "Strasbourg–Lorient",
+     "hora": "2026-12-05T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/95.png",
+     "logo_v": "https://media.api-sports.io/football/teams/97.png"
+    },
+    {
      "sel": "1550225|Player Fouls Committed|Rafa Marin - 1",
      "texto": "Rafa Marin: comete 1+ falta",
      "cuota": 1.44,
@@ -2179,19 +2035,6 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/116.png",
      "logo_v": "https://media.api-sports.io/football/teams/111.png"
-    },
-    {
-     "sel": "1552843|ShotOnTarget 1x2|Home",
-     "texto": "Strasbourg remata más a puerta",
-     "cuota": 1.67,
-     "p": 0.771,
-     "dato": "5,8 remates a puerta de Strasbourg contra 3,1 del rival",
-     "nota": 0.8804014925119554,
-     "partido": "Strasbourg–Lorient",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/95.png",
-     "logo_v": "https://media.api-sports.io/football/teams/97.png"
     },
     {
      "sel": "1552841|Home Team Total Cards|Over 1.5",
@@ -2223,22 +2066,23 @@
      "logo_v": "https://media.api-sports.io/football/teams/538.png"
     },
     {
-     "sel": "1557499|Away Team Total Cards|Over 1.5",
-     "texto": "Manchester City ve 2 o más tarjetas",
-     "cuota": 1.62,
-     "p": 0.594,
-     "dato": "2,0 tarjetas de media para Manchester City en este cruce",
-     "nota": 0.594,
+     "sel": "1557499|Home Player Shots|Mikkel Damsgaard - 1",
+     "texto": "Mikkel Damsgaard: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,45 por 90' (2-0-1-2-1-2)",
+     "nota": 0.864,
+     "equipo": "Brentford",
+     "lado": "L",
      "partido": "Brentford–Manchester City",
      "hora": "2026-12-05T21:00",
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/55.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 91.69,
-   "prob": 0.045
+   "cuota": 50.84,
+   "prob": 0.08
   },
   {
    "clave": "todo-2026-12-05-3",
@@ -2246,20 +2090,6 @@
    "expl": "Una pata de cada partido del sábado 5 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1550220|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Frosinone–Inter)",
-     "cuota": 1.36,
-     "p": 0.658,
-     "dato": "marcan los dos en el 50% y el 62% de sus partidos",
-     "nota": 0.658,
-     "partido": "Frosinone–Inter",
-     "hora": "2026-12-05T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/512.png",
-     "logo_v": "https://media.api-sports.io/football/teams/505.png",
-     "solo_todo": true
-    },
     {
      "sel": "1575243|Player Fouls Committed|Marco Friedl - 1",
      "texto": "Marco Friedl: comete 1+ falta",
@@ -2305,21 +2135,6 @@
      "solo_todo": true
     },
     {
-     "sel": "1552843|Home Player Shots|Dario Essugo - 1",
-     "texto": "Dario Essugo: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,67 por 90' (2-2-1-1-1)",
-     "nota": 0.976,
-     "equipo": "Strasbourg",
-     "lado": "L",
-     "partido": "Strasbourg–Lorient",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/95.png",
-     "logo_v": "https://media.api-sports.io/football/teams/97.png"
-    },
-    {
      "sel": "1552837|Away Player Shots|Amir Richardson - 1",
      "texto": "Amir Richardson: 1+ remate",
      "cuota": 1.44,
@@ -2333,6 +2148,21 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/116.png",
      "logo_v": "https://media.api-sports.io/football/teams/111.png"
+    },
+    {
+     "sel": "1552843|Away Player Shots|Noah Cadiou - 1",
+     "texto": "Noah Cadiou: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,01 por 90' (1-1-1-2-0-1)",
+     "nota": 0.864,
+     "equipo": "Lorient",
+     "lado": "V",
+     "partido": "Strasbourg–Lorient",
+     "hora": "2026-12-05T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/95.png",
+     "logo_v": "https://media.api-sports.io/football/teams/97.png"
     },
     {
      "sel": "1550225|Home Team Total Cards|Over 0.5",
@@ -2392,8 +2222,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 54.03,
-   "prob": 0.07
+   "cuota": 40.86,
+   "prob": 0.097
   },
   {
    "clave": "todo-2026-12-06",
