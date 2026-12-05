@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-04",
  "vistos": {
-  "cuotamov-2026-12-02-loca-th-0800-reto-1557494|Home Player Shots|Elliot Anderson - 2": "2026-12-02T03:38",
   "prensa-1651660-465349d7": "2026-12-02T05:22",
   "bucle-imagenes-2026120206": "2026-12-02T06:02",
   "prensa-1557493-62123444": "2026-12-02T08:16",
@@ -97,6 +96,10 @@
  },
  "abiertos": [
   {
+   "clave": "cuotamov-2026-12-05-loca-th-1000-escudos-1557500|Away Player Shots|Virgil van Dijk - 1",
+   "t": "📉 Chelsea–Liverpool Virgil van Dijk - 1: la cuota ha pasado de 1.80 a 1.44 (-20%) desde que se hizo «💥 COMBI CHELSEA – LIVERPOOL 💥» (10:00). Suele haber una noticia detrás"
+  },
+  {
    "clave": "repe-2026-12-05-1557500|Away Player Shots|Virgil van Dijk - 1",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, loca-th-1000-escudos)"
   },
@@ -161,7 +164,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T03:35",
+ "revisado": "2026-12-05T03:45",
  "historial": [
   {
    "hora": "2026-12-05T03:18",
