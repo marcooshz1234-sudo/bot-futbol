@@ -4577,14 +4577,14 @@
   },
   "2026-12-05": {
     "dia": "2026-12-05",
-    "total": 5,
+    "total": 6,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 5,
+      "pendiente": 6,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -4616,13 +4616,19 @@
         "titulo": "⏳ TODO A LAS 15:30 ⏳",
         "estado": "pendiente",
         "cuota": 9.65
+      },
+      {
+        "id": "2026-12-05-loca-th-0500-x50",
+        "titulo": "🧨 COMBI x17,06 🧨",
+        "estado": "pendiente",
+        "cuota": 17.06
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 26
+      "total": 30
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 LIGUE 1 - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x26,23 🤑 · 26,23 · pendiente\n⏳ ⏳ TODO A LAS 15:30 ⏳ · 9,65 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 LIGUE 1 - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x26,23 🤑 · 26,23 · pendiente\n⏳ ⏳ TODO A LAS 15:30 ⏳ · 9,65 · pendiente\n⏳ 🧨 COMBI x17,06 🧨 · 17,06 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
   }
 }
