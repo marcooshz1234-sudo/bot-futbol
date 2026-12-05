@@ -4951,5 +4951,82 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-05-combi-partido-1575244",
+    "fecha": "2026-12-05T15:02",
+    "texto": "Os dejo la combi del FC Augsburg – 1. FC Köln 🇩🇪🔥\n\n🍀 Anton Kade: 3+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Said El Mala: 3+ tiros\n🍀 FC Augsburg hace más tiros a puerta\n\n📈 Cuota @6,07 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575244|Home Player Shots|Anton Kade - 3",
+      "1575244|Goals Over/Under - Second Half|Over 1.5",
+      "1575244|Away Player Shots|Said El Mala - 3",
+      "1575244|ShotOnTarget 1x2|Home"
+    ],
+    "cuotas": [
+      1.5,
+      1.62,
+      1.5,
+      1.57
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "FC Augsburg",
+      "visitante": "1. FC Köln",
+      "id_l": 170,
+      "id_v": 192,
+      "logo_l": "https://media.api-sports.io/football/teams/170.png",
+      "logo_v": "https://media.api-sports.io/football/teams/192.png",
+      "fecha": "2026-12-05T15:30",
+      "liga": "Bundesliga"
+    },
+    "solo_redes": true,
+    "cuota_total": 6.07,
+    "cuota_calculada": true,
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado",
+      "instagram_story": "18027469538934186"
+    }
+  },
+  {
+    "id": "2026-12-05-combi-partido-1575241",
+    "fecha": "2026-12-05T15:02",
+    "texto": "Os dejo la combi del Bayer Leverkusen – Borussia Mönchengladbach 🇩🇪🔥\n\n🍀 Bayer Leverkusen marca en las dos partes\n🍀 Jarell Quansah: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Borussia Mönchengladbach hace más de 2,5 córners\n\n📈 Cuota @5,57 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575241|To Score In Both Halves By Teams|Home",
+      "1575241|Home Player Shots|Jarell Quansah - 1",
+      "1575241|Goals Over/Under - Second Half|Over 1.5",
+      "1575241|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.67,
+      1.44,
+      1.5,
+      1.73
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Bayer Leverkusen",
+      "visitante": "Borussia Mönchengladbach",
+      "id_l": 168,
+      "id_v": 163,
+      "logo_l": "https://media.api-sports.io/football/teams/168.png",
+      "logo_v": "https://media.api-sports.io/football/teams/163.png",
+      "fecha": "2026-12-05T15:30",
+      "liga": "Bundesliga"
+    },
+    "solo_redes": true,
+    "cuota_total": 6.56,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-05T13:59",
+    "alineacion_ok": true
   }
 ]

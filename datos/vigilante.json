@@ -113,32 +113,32 @@
    "t": "⏰ No ha salido en threads ni instagram (12:00): Vamos con la combi del día familia 🔥"
   },
   {
-   "clave": "repe-2026-12-05-1570479|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)"
+   "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575244, loca-th-noche-2230-duelo, pick-seguro)"
+  },
+  {
+   "clave": "repe-2026-12-05-1575244|Away Player Shots|Said El Mala - 3",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575244, loca-th-noche-2230-duelo, loca-th-0400-hora)"
+  },
+  {
+   "clave": "repe-2026-12-05-1575241|Home Player Shots|Jarell Quansah - 1",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575241, loca-th-0400-hora, loca-th-0500-x50)"
   },
   {
    "clave": "repe-2026-12-05-1557500|Away Player Shots|Virgil van Dijk - 1",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, loca-th-1000-escudos)"
   },
   {
+   "clave": "repe-2026-12-05-1570479|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)"
+  },
+  {
    "clave": "repe-2026-12-05-1575240|Both Teams Score|Yes",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0400-hora, loca-th-1100-escudos)"
   },
   {
-   "clave": "repe-2026-12-05-1575244|Away Player Shots|Said El Mala - 3",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0400-hora, combi-partido-1575244)"
-  },
-  {
-   "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, pick-seguro, combi-partido-1575244)"
-  },
-  {
    "clave": "repe-2026-12-05-1557499|Double Chance|Home/Draw",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-escudos, loca-th-0600-tapados, combi-500)"
-  },
-  {
-   "clave": "repe-2026-12-05-1575241|Home Player Shots|Jarell Quansah - 1",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-0400-hora, loca-th-0500-x50, combi-partido-1575241)"
   },
   {
    "clave": "repe-2026-12-05-1575240|Match Winner|Home",
@@ -149,10 +149,6 @@
    "t": "📰 Lille–Auxerre: «El Bayern tira de tercer portero con las bajas de Harry Kane, Jamal Musiala y Joshua Kimmich» (Lente Desportiva) · tenemos 2 post(s) de este partido: loca-th-1600-escudos, loca-th-1700-empates"
   },
   {
-   "clave": "regla-escudos-2026-12-05-combi-partido-1575241",
-   "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Os dejo la combi del Bayer Leverkusen – Borussia M» (14:55)"
-  },
-  {
    "clave": "regla-escudos-2026-12-05-combi-partido-1557503",
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Os dejo la combi del Manchester United – Coventry » (15:25)"
   },
@@ -161,7 +157,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T14:52",
+ "revisado": "2026-12-05T15:03",
  "historial": [
   {
    "hora": "2026-12-05T12:33",
