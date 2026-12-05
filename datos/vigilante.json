@@ -108,7 +108,9 @@
   "prensa-1570477-3df27734": "2026-12-05T20:01",
   "api-2026-12-05": "2026-12-05T21:32",
   "bucle-directo-2026120521": "2026-12-05T21:43",
-  "prensa-1550217-DMalen": "2026-12-05T21:53"
+  "prensa-1550217-DMalen": "2026-12-05T21:53",
+  "bucle-directo-2026120522": "2026-12-05T22:04",
+  "bucle-cuotas_frescas-2026120522": "2026-12-05T22:04"
  },
  "abiertos": [
   {
@@ -132,12 +134,12 @@
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, loca-th-1000-escudos)"
   },
   {
-   "clave": "prensa-1550217-DMalen",
-   "t": "📰 AC Milan–Parma: «Gasperini reporta molestia en el talón de Malen, a un gol del récord de Van Basten» (懂球帝) · tenemos 4 post(s) de este partido: picks-manana, ganadores-resto, escalera, combi-tres"
+   "clave": "bucle-directo-2026120522",
+   "t": "🔧 El paso «directo» del bot ha fallado 8 veces en la última hora"
   },
   {
-   "clave": "bucle-directo-2026120521",
-   "t": "🔧 El paso «directo» del bot ha fallado 6 veces en la última hora"
+   "clave": "bucle-cuotas_frescas-2026120522",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 4 veces en la última hora"
   },
   {
    "clave": "api-2026-12-05",
@@ -148,8 +150,18 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T21:53",
+ "revisado": "2026-12-05T22:04",
  "historial": [
+  {
+   "hora": "2026-12-05T22:04",
+   "t": "🔧 El paso «directo» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-directo-2026120522"
+  },
+  {
+   "hora": "2026-12-05T22:04",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 4 veces en la última hora",
+   "k": "bucle-cuotas_frescas-2026120522"
+  },
   {
    "hora": "2026-12-05T21:53",
    "t": "📰 AC Milan–Parma: «Gasperini reporta molestia en el talón de Malen, a un gol del récord de Van Basten» (懂球帝) · tenemos 4 post(s) de este partido: picks-manana, ganadores-resto, escalera, combi-tres",
@@ -439,16 +451,6 @@
    "hora": "2026-12-04T04:44",
    "t": "📉 Bayern München–SC Paderborn 07 Over 2.5: la cuota ha pasado de 1.91 a 2.20 (+15%) desde que se hizo «🤑💸 LA CENTENARIA x79,15 🤑💸» (06:00). Suele haber una noticia detrás",
    "k": "cuotamov-2026-12-04-loca-th-0600-x100-1575239|Away Corners Over/Under|Over 2.5"
-  },
-  {
-   "hora": "2026-12-04T03:34",
-   "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Os dejo la combi del Manchester United – Coventry » (15:25)",
-   "k": "regla-escudos-2026-12-05-combi-partido-1557503"
-  },
-  {
-   "hora": "2026-12-04T03:00",
-   "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Os dejo la combi del Bayer Leverkusen – Borussia M» (14:55)",
-   "k": "regla-escudos-2026-12-05-combi-partido-1575241"
   }
  ]
 }
