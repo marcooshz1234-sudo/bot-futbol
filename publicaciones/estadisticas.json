@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05 10:59",
+ "actualizado": "2026-12-05 11:05",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,9 +58,9 @@
  "total_hoy": 5,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "11:00",
+  "hora": "12:00",
   "dia": "2026-12-05",
-  "titulo": "Reto escalera · día 1/7"
+  "titulo": "Vamos con la combi del día familia"
  },
  "ayer": {
   "aciertos": 3,
@@ -336,6 +336,11 @@
   }
  },
  "tipos_instagram": {
+  "Escalera (reel)": {
+   "posts": 7,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
    "posts": 40,
    "likes_media": 0.0,
@@ -343,11 +348,6 @@
   },
   "Combi loca (reel)": {
    "posts": 5,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Escalera (reel)": {
-   "posts": 7,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
