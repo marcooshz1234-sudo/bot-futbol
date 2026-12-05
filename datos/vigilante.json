@@ -157,19 +157,19 @@
    "t": "📰 Tottenham–Arsenal: «Nico Paz descarta al Arsenal» (Fichajes.net) · tenemos 4 post(s) de este partido: ganadores-premier, loca-th-0900-x100, loca-th-1600-x50, loca-th-1700-tapados"
   },
   {
-   "clave": "bucle-cuotas_frescas-2026120600",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
-  },
-  {
    "clave": "bucle-directo-2026120600",
    "t": "🔧 El paso «directo» del bot ha fallado 9 veces en la última hora"
+  },
+  {
+   "clave": "bucle-cuotas_frescas-2026120600",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-06T00:38",
+ "revisado": "2026-12-06T00:48",
  "historial": [
   {
    "hora": "2026-12-06T00:28",
