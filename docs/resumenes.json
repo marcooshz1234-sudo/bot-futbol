@@ -4577,14 +4577,14 @@
   },
   "2026-12-05": {
     "dia": "2026-12-05",
-    "total": 7,
+    "total": 8,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 7,
+      "pendiente": 8,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 7
+      "sin_resolver": 8
     },
     "combis": [
       {
@@ -4628,13 +4628,19 @@
         "titulo": "🫣 LA DE LOS TAPADOS 🫣",
         "estado": "pendiente",
         "cuota": 10.09
+      },
+      {
+        "id": "2026-12-05-loca-th-0700-x500",
+        "titulo": "💰🚀 LA LOCURA DE x92,30 💰🚀",
+        "estado": "pendiente",
+        "cuota": 92.3
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 33
+      "total": 39
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 LIGUE 1 - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x26,23 🤑 · 26,23 · pendiente\n⏳ ⏳ TODO A LAS 15:30 ⏳ · 9,65 · pendiente\n⏳ 🧨 COMBI x17,06 🧨 · 17,06 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 10,09 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 7 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 LIGUE 1 - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x26,23 🤑 · 26,23 · pendiente\n⏳ ⏳ TODO A LAS 15:30 ⏳ · 9,65 · pendiente\n⏳ 🧨 COMBI x17,06 🧨 · 17,06 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 10,09 · pendiente\n⏳ 💰🚀 LA LOCURA DE x92,30 💰🚀 · 92,30 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 8 sin resolver"
   }
 }
