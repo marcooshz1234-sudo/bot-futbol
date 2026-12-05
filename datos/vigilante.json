@@ -114,12 +114,12 @@
  },
  "abiertos": [
   {
-   "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575244, loca-th-noche-2230-duelo, pick-seguro)"
-  },
-  {
    "clave": "repe-2026-12-05-1575244|Away Player Shots|Said El Mala - 3",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575244, loca-th-noche-2230-duelo, loca-th-0400-hora)"
+  },
+  {
+   "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575244, loca-th-noche-2230-duelo, pick-seguro)"
   },
   {
    "clave": "repe-2026-12-05-1575241|Home Player Shots|Jarell Quansah - 1",
@@ -135,11 +135,11 @@
   },
   {
    "clave": "bucle-directo-2026120522",
-   "t": "🔧 El paso «directo» del bot ha fallado 9 veces en la última hora"
+   "t": "🔧 El paso «directo» del bot ha fallado 8 veces en la última hora"
   },
   {
    "clave": "bucle-cuotas_frescas-2026120522",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
   },
   {
    "clave": "api-2026-12-05",
@@ -150,7 +150,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T22:33",
+ "revisado": "2026-12-05T22:44",
  "historial": [
   {
    "hora": "2026-12-05T22:04",
