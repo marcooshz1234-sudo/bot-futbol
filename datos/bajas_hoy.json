@@ -20273,15 +20273,27 @@
    },
    {
     "equipo": 413,
-    "jugador": "P. Schuurs",
+    "jugador": "P. Sandler",
     "tipo": "Missing Fixture",
     "motivo": "Injury"
    },
    {
     "equipo": 413,
-    "jugador": "P. Sandler",
-    "tipo": "Questionable",
-    "motivo": "Inactive"
+    "jugador": "P. Schuurs",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 413,
+    "jugador": "T. Storm",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 413,
+    "jugador": "A. Thomas",
+    "tipo": "Missing Fixture",
+    "motivo": "Disciplinary Reasons"
    }
   ],
   "1552244": [
@@ -20597,12 +20609,6 @@
    },
    {
     "equipo": 492,
-    "jugador": "F. Anguissa",
-    "tipo": "Questionable",
-    "motivo": "Injury"
-   },
-   {
-    "equipo": 492,
     "jugador": "K. De Bruyne",
     "tipo": "Questionable",
     "motivo": "Muscle Injury"
@@ -20695,12 +20701,6 @@
     "jugador": "M. Branderhorst",
     "tipo": "Missing Fixture",
     "motivo": "Inactive"
-   },
-   {
-    "equipo": 205,
-    "jugador": "N. de Groot",
-    "tipo": "Missing Fixture",
-    "motivo": "Red Card"
    },
    {
     "equipo": 205,
@@ -20867,9 +20867,101 @@
     "motivo": "Injury"
    }
   ],
-  "1608400": []
+  "1608400": [],
+  "1563301": [
+   {
+    "equipo": 44,
+    "jugador": "B. Amos",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 44,
+    "jugador": "A. Barnes",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 44,
+    "jugador": "J. Beyer",
+    "tipo": "Missing Fixture",
+    "motivo": "Lacking Match Fitness"
+   },
+   {
+    "equipo": 44,
+    "jugador": "A. Broja",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 44,
+    "jugador": "J. Bruun Larsen",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 44,
+    "jugador": "H. Mejbri",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 44,
+    "jugador": "M. Obafemi",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 44,
+    "jugador": "S. Sambo",
+    "tipo": "Missing Fixture",
+    "motivo": "Hand Injury"
+   },
+   {
+    "equipo": 44,
+    "jugador": "D. Satpaev",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 44,
+    "jugador": "M. Tresor Ndayishimiye",
+    "tipo": "Missing Fixture",
+    "motivo": "Lacking Match Fitness"
+   },
+   {
+    "equipo": 59,
+    "jugador": "J. Erabi",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 59,
+    "jugador": "L. Gibbs",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 59,
+    "jugador": "L. Gibson",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 59,
+    "jugador": "J. Kenny",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 59,
+    "jugador": "A. McCann",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   }
+  ]
  },
- "ultima": "2026-12-05T06:48:30.683140+01:00",
+ "ultima": "2026-12-05T07:19:37.076951+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
