@@ -5028,5 +5028,41 @@
     "cuota_calculada": true,
     "cuotas_revisadas": "2026-12-05T13:59",
     "alineacion_ok": true
+  },
+  {
+    "id": "2026-12-05-combi-partido-1557503",
+    "fecha": "2026-12-05T15:30",
+    "texto": "Os dejo la combi del Manchester United – Coventry 🏴󠁧󠁢󠁥󠁮󠁧󠁿🔥\n\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Bruno Fernandes: 3+ tiros\n🍀 Coventry marca\n🍀 Coventry hace más de 2,5 córners\n\n📈 Cuota @3,97 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557503|Goals Over/Under - Second Half|Over 1.5",
+      "1557503|Home Player Shots|Bruno Fernandes - 3",
+      "1557503|Total - Away|Over 0.5",
+      "1557503|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.67,
+      1.36,
+      1.36,
+      1.57
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Manchester United",
+      "visitante": "Coventry",
+      "id_l": 33,
+      "id_v": 1346,
+      "logo_l": "https://media.api-sports.io/football/teams/33.png",
+      "logo_v": "https://media.api-sports.io/football/teams/1346.png",
+      "fecha": "2026-12-05T16:00",
+      "liga": "Premier"
+    },
+    "solo_redes": true,
+    "cuota_total": 5.29,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-05T13:59",
+    "alineacion_ok": true
   }
 ]

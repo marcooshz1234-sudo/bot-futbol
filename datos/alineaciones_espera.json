@@ -54,7 +54,7 @@
   "1552844": "2026-12-04T20:15:34.548512+01:00",
   "1575244": "2026-12-05T15:02:35.751872+01:00",
   "1575241": "2026-12-05T15:02:35.751872+01:00",
-  "1557503": "2026-12-05T15:28:07.610691+01:00"
+  "1557503": "2026-12-05T15:30:43.287865+01:00"
  },
  "xi": {
   "1528984": {
@@ -2285,6 +2285,70 @@
     "V. Boniface",
     "Y. Konoplya",
     "Yukhym Konoplya"
+   ]
+  },
+  "1557503": {
+   "xi": [
+    "S. Lammens",
+    "Diogo Dalot",
+    "L. Yoro",
+    "H. Maguire",
+    "L. Shaw",
+    "Y. Tielemans",
+    "Andrey Santos",
+    "B. Mbeumo",
+    "Bruno Fernandes",
+    "M. Mount",
+    "Matheus Cunha",
+    "C. Rushworth",
+    "M. van Ewijk",
+    "B. Thomas",
+    "E. Pinnock",
+    "S. Mfuni",
+    "M. Grimes",
+    "V. Torp",
+    "T. Sakamoto",
+    "J. Rudoni",
+    "Y. Gboho",
+    "B. Thomas-Asante"
+   ],
+   "no_titulares": [
+    "A. Diallo",
+    "A. Heaven",
+    "C. Baleba",
+    "Caleb Marfo Yirenkyi",
+    "Caleb Yirenkyi",
+    "D. Bentley",
+    "Daniel Bentley",
+    "E. Mason-Clark",
+    "E. Simms",
+    "Ellis Simms",
+    "Ephron Mason-Clark",
+    "F. Onyeka",
+    "Frank Onyeka",
+    "G. Hamer",
+    "Gustavo Hamer",
+    "H. Amass",
+    "J. Dasilva",
+    "J. Fletcher",
+    "J. Latibeaudiere",
+    "J. Zirkzee",
+    "Jay DaSilva",
+    "Joel Latibeaudiere",
+    "K. Darlow",
+    "K. Kesler-Hayden",
+    "K. Mainoo",
+    "L. Tchaouna",
+    "Lisandro Martínez",
+    "M. de Ligt",
+    "N. Mazraoui",
+    "P. Dorgu",
+    "S. Cherif",
+    "S. Lacey",
+    "Sidiki Cherif",
+    "T. Awoniyi",
+    "T. Fletcher",
+    "T. Heaton"
    ]
   }
  }
