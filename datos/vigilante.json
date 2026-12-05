@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-05",
  "vistos": {
-  "prensa-1557496-3efbc158": "2026-12-02T19:33",
-  "cuotamov-2026-12-02-estrella-1570555-1570555|Player Fouls Committed|Anthony Gordon - 1": "2026-12-02T19:39",
   "repe-2026-12-03-1557496|Away Player Shots|Joshua King - 2": "2026-12-03T00:07",
   "repe-2026-12-03-1557496|Home Player Shots|Mohammed Kudus - 2": "2026-12-03T00:07",
   "prensa-1575239-MDíaz": "2026-12-03T00:18",
@@ -110,10 +108,6 @@
  },
  "abiertos": [
   {
-   "clave": "redes-2026-12-05-combi-partido-1557503-threads-instagram",
-   "t": "⏰ No ha salido en threads ni instagram (15:30): Os dejo la combi del Manchester United – Coventry 🏴󠁧󠁢󠁥󠁮󠁧󠁿🔥"
-  },
-  {
    "clave": "repe-2026-12-05-1575244|Away Player Shots|Said El Mala - 3",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575244, loca-th-noche-2230-duelo, loca-th-0400-hora)"
   },
@@ -138,7 +132,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T19:30",
+ "revisado": "2026-12-05T19:40",
  "historial": [
   {
    "hora": "2026-12-05T15:54",
