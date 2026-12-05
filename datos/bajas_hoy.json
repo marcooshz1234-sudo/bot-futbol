@@ -21474,14 +21474,14 @@
    },
    {
     "equipo": 94,
-    "jugador": "B. Samba",
+    "jugador": "Q. Merlin",
     "tipo": "Missing Fixture",
-    "motivo": "Injury"
+    "motivo": "Groin Injury"
    },
    {
     "equipo": 94,
-    "jugador": "Q. Merlin",
-    "tipo": "Questionable",
+    "jugador": "B. Samba",
+    "tipo": "Missing Fixture",
     "motivo": "Injury"
    },
    {
@@ -21866,7 +21866,7 @@
   ],
   "1575558": []
  },
- "ultima": "2026-12-05T16:11:01.556955+01:00",
+ "ultima": "2026-12-05T16:41:35.013033+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

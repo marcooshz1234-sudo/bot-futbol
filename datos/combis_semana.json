@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-05",
- "generado": "2026-12-05T16:14+01:00",
+ "generado": "2026-12-05T16:44+01:00",
  "rango": [
   "2026-12-05",
   "2026-12-08"
@@ -164,18 +164,6 @@
    "logo": "https://media.api-sports.io/football/teams/548.png",
    "patas": [
     {
-     "sel": "1570482|Player Fouls Committed|Jon Aramburu - 2",
-     "texto": "Jon Aramburu: comete 2+ faltas",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,83 por 90' (5-8-3-4-2-1)",
-     "nota": 0.864,
-     "equipo": "Real Sociedad",
-     "lado": "V",
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30"
-    },
-    {
      "sel": "1570482|Away Player Shots Total|Over 11.5",
      "texto": "Real Sociedad: más de 11,5 remates",
      "cuota": 1.8,
@@ -197,7 +185,7 @@
      "hora": "2026-12-05T18:30"
     }
    ],
-   "cuota": 4.67
+   "cuota": 3.24
   },
   {
    "equipo": "Barcelona",
