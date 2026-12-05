@@ -75,6 +75,61 @@
  },
  "top": [
   {
+   "local": "Sparta Rotterdam",
+   "visitante": "NEC Nijmegen",
+   "inicio": "2026-12-05T18:45",
+   "texto": "Sparta Rotterdam o empate",
+   "cuota": 1.8,
+   "justa": 1.71,
+   "ev": 0.05,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Nacional",
+   "visitante": "Benfica",
+   "inicio": "2026-12-05T16:30",
+   "texto": "Nacional marca",
+   "cuota": 2.0,
+   "justa": 1.94,
+   "ev": 0.031,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Sparta Rotterdam",
+   "visitante": "NEC Nijmegen",
+   "inicio": "2026-12-05T18:45",
+   "texto": "Sparta Rotterdam marca 2 o más",
+   "cuota": 2.0,
+   "justa": 1.98,
+   "ev": 0.008,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Charlton",
+   "visitante": "Birmingham",
+   "inicio": "2026-12-05T16:00",
+   "texto": "Más de 1,5 goles en la 2ª parte del Charlton–Birmingham",
+   "cuota": 2.1,
+   "justa": 2.08,
+   "ev": 0.008,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Charlton",
+   "visitante": "Birmingham",
+   "inicio": "2026-12-05T16:00",
+   "texto": "Ambos marcan en Charlton–Birmingham",
+   "cuota": 1.73,
+   "justa": 1.76,
+   "ev": -0.016,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
+  },
+  {
    "local": "Monza",
    "visitante": "Como",
    "inicio": "2026-12-05T15:00",
@@ -83,11 +138,33 @@
    "justa": 1.51,
    "ev": -0.018,
    "fuente": "Pinnacle",
+   "edad_h": 0.3
+  },
+  {
+   "local": "Charlton",
+   "visitante": "Birmingham",
+   "inicio": "2026-12-05T16:00",
+   "texto": "Charlton marca",
+   "cuota": 1.44,
+   "justa": 1.47,
+   "ev": -0.018,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Nacional",
+   "visitante": "Benfica",
+   "inicio": "2026-12-05T16:30",
+   "texto": "Ambos marcan en Nacional–Benfica",
+   "cuota": 2.0,
+   "justa": 2.04,
+   "ev": -0.019,
+   "fuente": "las otras casas",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-05T14:03",
+  "hora": "2026-12-05T14:24",
   "revisadas": 0,
   "mejor": null
  },
