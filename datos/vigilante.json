@@ -106,16 +106,17 @@
   "prensa-1557506-028e1423": "2026-12-05T15:43",
   "redes-2026-12-05-combi-partido-1557503-threads-instagram": "2026-12-05T15:54",
   "prensa-1570477-3df27734": "2026-12-05T20:01",
-  "api-2026-12-05": "2026-12-05T21:32"
+  "api-2026-12-05": "2026-12-05T21:32",
+  "bucle-directo-2026120521": "2026-12-05T21:43"
  },
  "abiertos": [
   {
-   "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575244, loca-th-noche-2230-duelo, pick-seguro)"
-  },
-  {
    "clave": "repe-2026-12-05-1575244|Away Player Shots|Said El Mala - 3",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575244, loca-th-noche-2230-duelo, loca-th-0400-hora)"
+  },
+  {
+   "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575244, loca-th-noche-2230-duelo, pick-seguro)"
   },
   {
    "clave": "repe-2026-12-05-1575241|Home Player Shots|Jarell Quansah - 1",
@@ -130,6 +131,10 @@
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)"
   },
   {
+   "clave": "bucle-directo-2026120521",
+   "t": "🔧 El paso «directo» del bot ha fallado 3 veces en la última hora"
+  },
+  {
    "clave": "api-2026-12-05",
    "t": "📉 Quedan 2 de 7500 peticiones a la API de fútbol hoy: si se acaban, el bot no tendrá cuotas ni resultados hasta mañana"
   },
@@ -138,8 +143,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T21:32",
+ "revisado": "2026-12-05T21:43",
  "historial": [
+  {
+   "hora": "2026-12-05T21:43",
+   "t": "🔧 El paso «directo» del bot ha fallado 3 veces en la última hora",
+   "k": "bucle-directo-2026120521"
+  },
   {
    "hora": "2026-12-05T21:32",
    "t": "📉 Quedan 2 de 7500 peticiones a la API de fútbol hoy: si se acaban, el bot no tendrá cuotas ni resultados hasta mañana",
@@ -434,11 +444,6 @@
    "hora": "2026-12-04T02:40",
    "t": "📉 Bayern München–SC Paderborn 07 Over 2.5: la cuota ha pasado de 1.91 a 2.20 (+15%) desde que se hizo «🤑💸 COMBI x325 🤑💸» (04:00). Suele haber una noticia detrás",
    "k": "cuotamov-2026-12-04-loca-th-0400-x500-1575239|Away Corners Over/Under|Over 2.5"
-  },
-  {
-   "hora": "2026-12-04T02:30",
-   "t": "📰 Frosinone–Inter: «Bayern Múnich suma otra baja: preocupación para Luis Díaz y Kompany» (Win Sports) · tenemos 2 post(s) de este partido: ganadores-resto, combi-500",
-   "k": "prensa-1550220-MDíaz"
   }
  ]
 }
