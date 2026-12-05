@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-05",
- "generado": "2026-12-05T15:43+01:00",
+ "generado": "2026-12-05T16:14+01:00",
  "rango": [
   "2026-12-05",
   "2026-12-08"
@@ -110,50 +110,6 @@
   }
  ],
  "equipos": [
-  {
-   "equipo": "Rayo Vallecano",
-   "liga": "LaLiga",
-   "partido": "Rayo Vallecano–Levante",
-   "hora": "2026-12-05T16:15",
-   "logo": "https://media.api-sports.io/football/teams/728.png",
-   "patas": [
-    {
-     "sel": "1570480|Player Fouls Committed|Oscar Valentin - 2",
-     "texto": "Oscar Valentin: comete 2+ faltas",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,03 por 90' (2-3-0-3-2-2)",
-     "nota": 0.9460000000000001,
-     "equipo": "Rayo Vallecano",
-     "lado": "L",
-     "partido": "Rayo Vallecano–Levante",
-     "hora": "2026-12-05T16:15"
-    },
-    {
-     "sel": "1570480|Player Fouls Committed|Sergio Camello - 1",
-     "texto": "Sergio Camello: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,39 por 90' (1-1-1-3-1-0)",
-     "nota": 0.9060000000000001,
-     "equipo": "Rayo Vallecano",
-     "lado": "L",
-     "partido": "Rayo Vallecano–Levante",
-     "hora": "2026-12-05T16:15"
-    },
-    {
-     "sel": "1570480|ShotOnTarget 1x2|Home",
-     "texto": "Rayo Vallecano remata más a puerta",
-     "cuota": 1.44,
-     "p": 0.754,
-     "dato": "5,3 remates a puerta de Rayo Vallecano contra 2,8 del rival",
-     "nota": 0.7841124008592714,
-     "partido": "Rayo Vallecano–Levante",
-     "hora": "2026-12-05T16:15"
-    }
-   ],
-   "cuota": 3.81
-  },
   {
    "equipo": "Villarreal",
    "liga": "LaLiga",
@@ -1633,34 +1589,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570480|Player Fouls Committed|Sergio Camello - 1",
-     "texto": "Sergio Camello: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,39 por 90' (1-1-1-3-1-0)",
-     "nota": 0.9060000000000001,
-     "equipo": "Rayo Vallecano",
-     "lado": "L",
-     "partido": "Rayo Vallecano–Levante",
-     "hora": "2026-12-05T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/728.png",
-     "logo_v": "https://media.api-sports.io/football/teams/539.png"
-    },
-    {
-     "sel": "1552838|Total - Away|Over 0.5",
-     "texto": "Auxerre marca",
-     "cuota": 1.8,
-     "p": 0.879,
-     "dato": "marca 1,5 por partido y el rival encaja 1,3",
-     "nota": 1.1092206672236946,
-     "partido": "Lille–Auxerre",
-     "hora": "2026-12-05T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/79.png",
-     "logo_v": "https://media.api-sports.io/football/teams/108.png"
-    },
-    {
      "sel": "1550220|Home Player Shots|Anthony Oyono - 1",
      "texto": "Anthony Oyono: 1+ remate",
      "cuota": 1.67,
@@ -1731,6 +1659,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/97.png"
     },
     {
+     "sel": "1550225|Player Fouls Committed|Kevin De Bruyne - 1",
+     "texto": "Kevin De Bruyne: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "Napoli",
+     "lado": "L",
+     "partido": "Napoli–Lecce",
+     "hora": "2026-12-05T20:45",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/492.png",
+     "logo_v": "https://media.api-sports.io/football/teams/867.png"
+    },
+    {
      "sel": "1552837|Away Player Shots|Amir Richardson - 1",
      "texto": "Amir Richardson: 1+ remate",
      "cuota": 1.44,
@@ -1744,19 +1687,6 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/116.png",
      "logo_v": "https://media.api-sports.io/football/teams/111.png"
-    },
-    {
-     "sel": "1550225|Home Team Total Cards|Over 0.5",
-     "texto": "Napoli ve más de 0,5 tarjetas",
-     "cuota": 1.8,
-     "p": 0.699,
-     "dato": "Napoli ve 1,8 amarillas por partido",
-     "nota": 0.7677309973668158,
-     "partido": "Napoli–Lecce",
-     "hora": "2026-12-05T20:45",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/867.png"
     },
     {
      "sel": "1552841|Home Team Total Cards|Over 1.5",
@@ -1800,26 +1730,11 @@
      "solo_todo": true
     }
    ],
-   "cuota": 324.73,
-   "prob": 0.036
+   "cuota": 100.22,
+   "prob": 0.058
   },
   {
    "patas": [
-    {
-     "sel": "1570480|Player Fouls Committed|Sergio Camello - 1",
-     "texto": "Sergio Camello: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,39 por 90' (1-1-1-3-1-0)",
-     "nota": 0.9060000000000001,
-     "equipo": "Rayo Vallecano",
-     "lado": "L",
-     "partido": "Rayo Vallecano–Levante",
-     "hora": "2026-12-05T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/728.png",
-     "logo_v": "https://media.api-sports.io/football/teams/539.png"
-    },
     {
      "sel": "1550220|Player Fouls Committed|Carlos Augusto - 1",
      "texto": "Carlos Augusto: comete 1+ falta",
@@ -1911,6 +1826,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/867.png"
     },
     {
+     "sel": "1552837|Away Player Shots|Amir Richardson - 1",
+     "texto": "Amir Richardson: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,37 por 90' (1-1-2-2-2-0)",
+     "nota": 0.864,
+     "equipo": "Le Havre",
+     "lado": "V",
+     "partido": "Lens–Le Havre",
+     "hora": "2026-12-05T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/116.png",
+     "logo_v": "https://media.api-sports.io/football/teams/111.png"
+    },
+    {
      "sel": "1570476|Away Corners Over/Under|Over 1.5",
      "texto": "Celta Vigo: más de 1,5 córners",
      "cuota": 1.53,
@@ -1939,7 +1869,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 35.88,
+   "cuota": 33.77,
    "prob": 0.277,
    "clave": "dia-2026-12-05-a",
    "titulo": "📅 La del sábado · A",
@@ -1994,19 +1924,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
-     "sel": "1552837|Away Player Shots|Amir Richardson - 1",
-     "texto": "Amir Richardson: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,37 por 90' (1-1-2-2-2-0)",
-     "nota": 0.864,
-     "equipo": "Le Havre",
-     "lado": "V",
-     "partido": "Lens–Le Havre",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/116.png",
-     "logo_v": "https://media.api-sports.io/football/teams/111.png"
+     "sel": "1575243|Player Fouls Committed|Keita Kosugi - 1",
+     "texto": "Keita Kosugi: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 1,60 por 90' (0-2-2-3-1)",
+     "nota": 0.7792857142857144,
+     "equipo": "Eintracht Frankfurt",
+     "lado": "L",
+     "partido": "Eintracht Frankfurt–Werder Bremen",
+     "hora": "2026-12-05T18:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/169.png",
+     "logo_v": "https://media.api-sports.io/football/teams/162.png"
     },
     {
      "sel": "1552841|Home Team Total Cards|Over 1.5",
@@ -2081,8 +2011,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 31.23,
-   "prob": 0.11,
+   "cuota": 30.37,
+   "prob": 0.105,
    "clave": "dia-2026-12-05-b",
    "titulo": "📅 La del sábado · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2177,34 +2107,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570480|Player Fouls Committed|Oscar Valentin - 2",
-     "texto": "Oscar Valentin: comete 2+ faltas",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,03 por 90' (2-3-0-3-2-2)",
-     "nota": 0.9460000000000001,
-     "equipo": "Rayo Vallecano",
-     "lado": "L",
-     "partido": "Rayo Vallecano–Levante",
-     "hora": "2026-12-05T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/728.png",
-     "logo_v": "https://media.api-sports.io/football/teams/539.png"
-    },
-    {
-     "sel": "1552838|Total - Away|Over 0.5",
-     "texto": "Auxerre marca",
-     "cuota": 1.8,
-     "p": 0.879,
-     "dato": "marca 1,5 por partido y el rival encaja 1,3",
-     "nota": 1.1092206672236946,
-     "partido": "Lille–Auxerre",
-     "hora": "2026-12-05T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/79.png",
-     "logo_v": "https://media.api-sports.io/football/teams/108.png"
-    },
-    {
      "sel": "1550220|Home Player Shots|Giorgi Kvernadze - 2",
      "texto": "Giorgi Kvernadze: 2+ remates",
      "cuota": 1.44,
@@ -2235,6 +2137,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
     },
     {
+     "sel": "1570482|Double Chance|Draw/Away",
+     "texto": "Real Sociedad o empate",
+     "cuota": 1.8,
+     "p": 0.684,
+     "dato": "Real Sociedad: DDDVV en sus últimos 5",
+     "nota": 0.7389820301667968,
+     "partido": "Villarreal–Real Sociedad",
+     "hora": "2026-12-05T18:30",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/533.png",
+     "logo_v": "https://media.api-sports.io/football/teams/548.png"
+    },
+    {
      "sel": "1575243|Both Teams Score|Yes",
      "texto": "Ambos marcan (Eintracht Frankfurt–Werder Bremen)",
      "cuota": 1.4,
@@ -2249,26 +2164,12 @@
      "solo_todo": true
     },
     {
-     "sel": "1570482|Home Team Total Cards|Over 1.5",
-     "texto": "Villarreal ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.63,
-     "dato": "2,2 tarjetas de media para Villarreal en este cruce",
-     "nota": 0.63,
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/548.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1550225|Player Fouls Committed|Kevin De Bruyne - 1",
-     "texto": "Kevin De Bruyne: comete 1+ falta",
-     "cuota": 1.53,
+     "sel": "1550225|Player Fouls Committed|Rafa Marin - 1",
+     "texto": "Rafa Marin: comete 1+ falta",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
-     "nota": 0.9060000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (0-1-1-3-1-1)",
+     "nota": 0.864,
      "equipo": "Napoli",
      "lado": "L",
      "partido": "Napoli–Lecce",
@@ -2319,21 +2220,6 @@
      "solo_todo": true
     },
     {
-     "sel": "1557499|Player Fouls Committed|Jannik Schuster - 1",
-     "texto": "Jannik Schuster: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,66 por 90' (2-1-2-1-2)",
-     "nota": 1.0568000000000002,
-     "equipo": "Brentford",
-     "lado": "L",
-     "partido": "Brentford–Manchester City",
-     "hora": "2026-12-05T21:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/55.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    },
-    {
      "sel": "1570476|Home Player Shots|Marc Bernal - 1",
      "texto": "Marc Bernal: 1+ remate",
      "cuota": 1.5,
@@ -2347,10 +2233,24 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/529.png",
      "logo_v": "https://media.api-sports.io/football/teams/538.png"
+    },
+    {
+     "sel": "1557499|Away Team Total Cards|Over 1.5",
+     "texto": "Manchester City ve 2 o más tarjetas",
+     "cuota": 1.62,
+     "p": 0.594,
+     "dato": "2,0 tarjetas de media para Manchester City en este cruce",
+     "nota": 0.594,
+     "partido": "Brentford–Manchester City",
+     "hora": "2026-12-05T21:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/55.png",
+     "logo_v": "https://media.api-sports.io/football/teams/50.png",
+     "solo_todo": true
     }
    ],
-   "cuota": 245.0,
-   "prob": 0.044
+   "cuota": 91.69,
+   "prob": 0.045
   },
   {
    "clave": "todo-2026-12-05-3",
@@ -2358,32 +2258,6 @@
    "expl": "Una pata de cada partido del sábado 5 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1570480|ShotOnTarget 1x2|Home",
-     "texto": "Rayo Vallecano remata más a puerta",
-     "cuota": 1.44,
-     "p": 0.754,
-     "dato": "5,3 remates a puerta de Rayo Vallecano contra 2,8 del rival",
-     "nota": 0.7841124008592714,
-     "partido": "Rayo Vallecano–Levante",
-     "hora": "2026-12-05T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/728.png",
-     "logo_v": "https://media.api-sports.io/football/teams/539.png"
-    },
-    {
-     "sel": "1552838|Total - Away|Over 0.5",
-     "texto": "Auxerre marca",
-     "cuota": 1.8,
-     "p": 0.879,
-     "dato": "marca 1,5 por partido y el rival encaja 1,3",
-     "nota": 1.1092206672236946,
-     "partido": "Lille–Auxerre",
-     "hora": "2026-12-05T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/79.png",
-     "logo_v": "https://media.api-sports.io/football/teams/108.png"
-    },
     {
      "sel": "1550220|Both Teams Score|Yes",
      "texto": "Ambos marcan (Frosinone–Inter)",
@@ -2414,21 +2288,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/162.png"
     },
     {
-     "sel": "1570482|Player Fouls Committed|Tajon Buchanan - 1",
-     "texto": "Tajon Buchanan: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,05 por 90' (1-1-2-3)",
-     "nota": 1.0015999999999998,
-     "equipo": "Villarreal",
-     "lado": "L",
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/548.png"
-    },
-    {
      "sel": "1557505|Player Fouls Committed|Dan Ndoye - 1",
      "texto": "Dan Ndoye: comete 1+ falta",
      "cuota": 1.57,
@@ -2442,6 +2301,20 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/65.png",
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
+    },
+    {
+     "sel": "1570482|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Villarreal–Real Sociedad)",
+     "cuota": 1.4,
+     "p": 0.673,
+     "dato": "marcan los dos en el 50% y el 80% de sus partidos",
+     "nota": 0.673,
+     "partido": "Villarreal–Real Sociedad",
+     "hora": "2026-12-05T18:30",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/533.png",
+     "logo_v": "https://media.api-sports.io/football/teams/548.png",
+     "solo_todo": true
     },
     {
      "sel": "1552843|Home Player Shots|Dario Essugo - 1",
@@ -2459,21 +2332,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/97.png"
     },
     {
-     "sel": "1550225|Player Fouls Committed|Rafa Marin - 1",
-     "texto": "Rafa Marin: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (0-1-1-3-1-1)",
-     "nota": 0.864,
-     "equipo": "Napoli",
-     "lado": "L",
-     "partido": "Napoli–Lecce",
-     "hora": "2026-12-05T20:45",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/867.png"
-    },
-    {
      "sel": "1552837|Away Player Shots|Amir Richardson - 1",
      "texto": "Amir Richardson: 1+ remate",
      "cuota": 1.44,
@@ -2487,6 +2345,19 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/116.png",
      "logo_v": "https://media.api-sports.io/football/teams/111.png"
+    },
+    {
+     "sel": "1550225|Home Team Total Cards|Over 0.5",
+     "texto": "Napoli ve más de 0,5 tarjetas",
+     "cuota": 1.8,
+     "p": 0.699,
+     "dato": "Napoli ve 1,8 amarillas por partido",
+     "nota": 0.7677309973668158,
+     "partido": "Napoli–Lecce",
+     "hora": "2026-12-05T20:45",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/492.png",
+     "logo_v": "https://media.api-sports.io/football/teams/867.png"
     },
     {
      "sel": "1552841|Home Team Total Cards|Over 1.5",
@@ -2518,22 +2389,23 @@
      "logo_v": "https://media.api-sports.io/football/teams/538.png"
     },
     {
-     "sel": "1557499|Away Team Total Cards|Over 1.5",
-     "texto": "Manchester City ve 2 o más tarjetas",
-     "cuota": 1.62,
-     "p": 0.594,
-     "dato": "2,0 tarjetas de media para Manchester City en este cruce",
-     "nota": 0.594,
+     "sel": "1557499|Player Fouls Committed|Jannik Schuster - 1",
+     "texto": "Jannik Schuster: comete 1+ falta",
+     "cuota": 1.57,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,66 por 90' (2-1-2-1-2)",
+     "nota": 1.0568000000000002,
+     "equipo": "Brentford",
+     "lado": "L",
      "partido": "Brentford–Manchester City",
      "hora": "2026-12-05T21:00",
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/55.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 118.91,
-   "prob": 0.047
+   "cuota": 54.03,
+   "prob": 0.07
   },
   {
    "clave": "todo-2026-12-06",
