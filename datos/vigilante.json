@@ -111,24 +111,24 @@
    "t": "📉 Chelsea–Liverpool Virgil van Dijk - 1: la cuota ha pasado de 1.80 a 1.44 (-20%) desde que se hizo «💥 COMBI CHELSEA – LIVERPOOL 💥» (10:00). Suele haber una noticia detrás"
   },
   {
-   "clave": "repe-2026-12-05-1557500|Away Player Shots|Virgil van Dijk - 1",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, loca-th-1000-escudos)"
-  },
-  {
    "clave": "repe-2026-12-05-1570479|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, pick-seguro-3)"
+  },
+  {
+   "clave": "repe-2026-12-05-1557500|Away Player Shots|Virgil van Dijk - 1",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0300-x100, loca-th-1000-escudos)"
   },
   {
    "clave": "repe-2026-12-05-1575240|Both Teams Score|Yes",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0400-hora, loca-th-1100-escudos)"
   },
   {
-   "clave": "repe-2026-12-05-1575244|Away Player Shots|Said El Mala - 3",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0400-hora, combi-partido-1575244)"
-  },
-  {
    "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, pick-seguro, combi-partido-1575244)"
+  },
+  {
+   "clave": "repe-2026-12-05-1575244|Away Player Shots|Said El Mala - 3",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0400-hora, combi-partido-1575244)"
   },
   {
    "clave": "repe-2026-12-05-1557499|Double Chance|Home/Draw",
@@ -183,7 +183,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T07:40",
+ "revisado": "2026-12-05T07:50",
  "historial": [
   {
    "hora": "2026-12-05T04:35",
