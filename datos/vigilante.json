@@ -123,12 +123,12 @@
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0400-hora, loca-th-1100-escudos)"
   },
   {
-   "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, pick-seguro, combi-partido-1575244)"
-  },
-  {
    "clave": "repe-2026-12-05-1575244|Away Player Shots|Said El Mala - 3",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0400-hora, combi-partido-1575244)"
+  },
+  {
+   "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, pick-seguro, combi-partido-1575244)"
   },
   {
    "clave": "repe-2026-12-05-1557499|Double Chance|Home/Draw",
@@ -141,10 +141,6 @@
   {
    "clave": "repe-2026-12-05-1575240|Match Winner|Home",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (escalera, loca-th-1100-escudos, combi-500)"
-  },
-  {
-   "clave": "prensa-1557497-1c758ed4",
-   "t": "📰 Aston Villa–Crystal Palace: «Frank confirma a Wharton para el Crystal Palace-Aston Villa; Mitchell y Tomiyasu, en duda» (懂球帝) · tenemos 2 post(s) de este partido: loca-th-0700-x500, loca-th-1300-escudos"
   },
   {
    "clave": "prensa-1550224-DMalen",
@@ -167,6 +163,10 @@
    "t": "📰 Racing Santander–Deportivo La Coruna: «Pablo García, baja para lo que queda de año» (Mundo Deportivo) · tenemos 1 post(s) de este partido: pick-seguro-3"
   },
   {
+   "clave": "prensa-1557497-1c758ed4",
+   "t": "📰 Aston Villa–Crystal Palace: «Frank confirma a Wharton para el Crystal Palace-Aston Villa; Mitchell y Tomiyasu, en duda» (懂球帝) · tenemos 1 post(s) de este partido: loca-th-1300-escudos"
+  },
+  {
    "clave": "prensa-1552838-HKane",
    "t": "📰 Lille–Auxerre: «El Bayern tira de tercer portero con las bajas de Harry Kane, Jamal Musiala y Joshua Kimmich» (Lente Desportiva) · tenemos 2 post(s) de este partido: loca-th-1600-escudos, loca-th-1700-empates"
   },
@@ -183,7 +183,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T06:59",
+ "revisado": "2026-12-05T07:10",
  "historial": [
   {
    "hora": "2026-12-05T04:35",
