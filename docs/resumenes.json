@@ -4581,8 +4581,8 @@
     "cuentas": {
       "verde": 3,
       "rojo": 16,
-      "pendiente": 7,
-      "sin_datos": 0,
+      "pendiente": 6,
+      "sin_datos": 1,
       "no_jugo": 0,
       "sin_resolver": 7
     },
@@ -4722,7 +4722,7 @@
       {
         "id": "2026-12-05-pick-seguro-6",
         "titulo": "Jon Aramburu: comete 2+ faltas",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.44
       },
       {
@@ -4745,10 +4745,10 @@
       }
     ],
     "picks": {
-      "verde": 20,
+      "verde": 19,
       "rojo": 23,
       "total": 82
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 3 DE 19 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 LIGUE 1 - GANADORES\n❌ 🤑 LA CENTENARIA x26,23 🤑 · 26,23\n❌ ⏳ TODO A LAS 15:30 ⏳ · 9,65\n❌ 🧨 COMBI x17,06 🧨 · 17,06\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 10,09\n❌ 💰🚀 LA LOCURA DE x92,30 💰🚀 · 92,30\n❌ ⚡ COMBI MONZA – COMO ⚡ · 6,19\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💥 COMBI CHELSEA – LIVERPOOL 💥 · 13,15\n❌ Anton Kade (FC Augsburg): 3+ tiros · 1,50\n❌ 🪜 Reto escalera · Día 1/7\n❌ Más de 1,5 goles en la 2ª parte del Racing Santander–Deportivo La Coruna · 1,73\n✅ 🔥 COMBI ASTON VILLA – CRYSTAL PALACE 🔥 · 4,63\n⏳ Celta Vigo: más de 6,5 remates · 1,67 · pendiente\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n⏳ 🔥 COMBI EINTRACHT FRANKFURT – WERDER BREMEN 🔥 · 6,12 · pendiente\n✅ Gana el Bayer Leverkusen · 1,36\n❌ Gana el Como · 1,45\n❌ Combi de 4 picks\n✅ 💥 COMBI LILLE – AUXERRE 💥 · 4,31\n⏳ Jon Aramburu: comete 2+ faltas · 1,44 · pendiente\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 63,84 · pendiente\n⏳ 💶 RETO: DE 1€ A 377€ 💶 · pendiente\n⏳ 🎯 COMBI DE TIROS · BRENTFORD vs MANCHESTER CITY 🎯 · 3,24 · pendiente\n\n✅ 3 acertadas · ❌ 16 falladas · ⏳ 7 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 3 DE 19 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 LIGUE 1 - GANADORES\n❌ 🤑 LA CENTENARIA x26,23 🤑 · 26,23\n❌ ⏳ TODO A LAS 15:30 ⏳ · 9,65\n❌ 🧨 COMBI x17,06 🧨 · 17,06\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 10,09\n❌ 💰🚀 LA LOCURA DE x92,30 💰🚀 · 92,30\n❌ ⚡ COMBI MONZA – COMO ⚡ · 6,19\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💥 COMBI CHELSEA – LIVERPOOL 💥 · 13,15\n❌ Anton Kade (FC Augsburg): 3+ tiros · 1,50\n❌ 🪜 Reto escalera · Día 1/7\n❌ Más de 1,5 goles en la 2ª parte del Racing Santander–Deportivo La Coruna · 1,73\n✅ 🔥 COMBI ASTON VILLA – CRYSTAL PALACE 🔥 · 4,63\n⏳ Celta Vigo: más de 6,5 remates · 1,67 · pendiente\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n⏳ 🔥 COMBI EINTRACHT FRANKFURT – WERDER BREMEN 🔥 · 6,12 · pendiente\n✅ Gana el Bayer Leverkusen · 1,36\n❌ Gana el Como · 1,45\n❌ Combi de 4 picks\n✅ 💥 COMBI LILLE – AUXERRE 💥 · 4,31\n❔ Jon Aramburu: comete 2+ faltas · 1,44 · faltan datos\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 63,84 · pendiente\n⏳ 💶 RETO: DE 1€ A 377€ 💶 · pendiente\n⏳ 🎯 COMBI DE TIROS · BRENTFORD vs MANCHESTER CITY 🎯 · 3,24 · pendiente\n\n✅ 3 acertadas · ❌ 16 falladas · ⏳ 7 sin resolver"
   }
 }

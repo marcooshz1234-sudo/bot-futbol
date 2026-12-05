@@ -83,7 +83,7 @@
    "justa": 2.09,
    "ev": 0.002,
    "fuente": "las otras casas",
-   "edad_h": 4.6
+   "edad_h": 5.0
   },
   {
    "local": "Tenerife",
@@ -94,7 +94,7 @@
    "justa": 1.81,
    "ev": -0.004,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Giana Erminio",
@@ -105,7 +105,7 @@
    "justa": 2.22,
    "ev": -0.009,
    "fuente": "las otras casas",
-   "edad_h": 4.6
+   "edad_h": 5.0
   },
   {
    "local": "Trento",
@@ -116,7 +116,7 @@
    "justa": 1.86,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 4.6
+   "edad_h": 5.0
   },
   {
    "local": "Sporting Gijon",
@@ -127,7 +127,18 @@
    "justa": 1.86,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 4.6
+   "edad_h": 5.0
+  },
+  {
+   "local": "Barcelona",
+   "visitante": "Celta Vigo",
+   "inicio": "2026-12-05T21:00",
+   "texto": "Barcelona marca 3 o más",
+   "cuota": 1.73,
+   "justa": 1.76,
+   "ev": -0.019,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   },
   {
    "local": "Tenerife",
@@ -138,7 +149,7 @@
    "justa": 2.14,
    "ev": -0.02,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Napoli",
@@ -149,11 +160,11 @@
    "justa": 1.65,
    "ev": -0.02,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-05T20:01",
+  "hora": "2026-12-05T20:23",
   "revisadas": 0,
   "mejor": null
  },
