@@ -1,5 +1,5 @@
 {
- "informe": "2026-12-04",
+ "informe": "2026-12-05",
  "vistos": {
   "cuotamov-2026-12-02-combi-tres-1651660|Goals Over/Under|Over 1.5": "2026-12-02T12:35",
   "cuotabaja-2026-12-02-combi-tres": "2026-12-02T12:45",
@@ -139,10 +139,6 @@
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (escalera, loca-th-1100-escudos, combi-500)"
   },
   {
-   "clave": "prensa-1550224-DMalen",
-   "t": "📰 Monza–Como: «Gasperini reporta molestia en el talón de Malen, a un gol del récord de Van Basten» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-resto"
-  },
-  {
    "clave": "prensa-1563308-cdcd33d4",
    "t": "📰 Stoke City–QPR: «Stoke City-QPR, sábado: Stoke y QPR llegan con tres bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500"
   },
@@ -153,10 +149,6 @@
   {
    "clave": "prensa-1557497-1c758ed4",
    "t": "📰 Aston Villa–Crystal Palace: «Frank confirma a Wharton para el Crystal Palace-Aston Villa; Mitchell y Tomiyasu, en duda» (懂球帝) · tenemos 1 post(s) de este partido: loca-th-1300-escudos"
-  },
-  {
-   "clave": "prensa-1570476-ea9fe7ad",
-   "t": "📰 Barcelona–Celta Vigo: «Barcelona-Celta: previa, bajas y claves de la jornada 15.» (MUNDIARIO) · tenemos 2 post(s) de este partido: pick-seguro-4, loca-th-1900-reto"
   },
   {
    "clave": "prensa-1552838-HKane",
@@ -175,7 +167,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T08:53",
+ "revisado": "2026-12-05T09:03",
  "historial": [
   {
    "hora": "2026-12-05T08:53",

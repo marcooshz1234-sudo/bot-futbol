@@ -4577,14 +4577,14 @@
   },
   "2026-12-05": {
     "dia": "2026-12-05",
-    "total": 9,
+    "total": 10,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 9,
+      "pendiente": 10,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 9
+      "sin_resolver": 10
     },
     "combis": [
       {
@@ -4640,13 +4640,19 @@
         "titulo": "⚡ COMBI MONZA – COMO ⚡",
         "estado": "pendiente",
         "cuota": 6.19
+      },
+      {
+        "id": "2026-12-05-ganadores-resto",
+        "titulo": "🏆 PARTIDOS DE HOY - GANADORES",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 42
+      "total": 46
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 LIGUE 1 - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x26,23 🤑 · 26,23 · pendiente\n⏳ ⏳ TODO A LAS 15:30 ⏳ · 9,65 · pendiente\n⏳ 🧨 COMBI x17,06 🧨 · 17,06 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 10,09 · pendiente\n⏳ 💰🚀 LA LOCURA DE x92,30 💰🚀 · 92,30 · pendiente\n⏳ ⚡ COMBI MONZA – COMO ⚡ · 6,19 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 9 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 LIGUE 1 - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x26,23 🤑 · 26,23 · pendiente\n⏳ ⏳ TODO A LAS 15:30 ⏳ · 9,65 · pendiente\n⏳ 🧨 COMBI x17,06 🧨 · 17,06 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 10,09 · pendiente\n⏳ 💰🚀 LA LOCURA DE x92,30 💰🚀 · 92,30 · pendiente\n⏳ ⚡ COMBI MONZA – COMO ⚡ · 6,19 · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 10 sin resolver"
   }
 }
