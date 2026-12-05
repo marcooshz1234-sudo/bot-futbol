@@ -22703,8 +22703,8 @@
       "1575240|Home Player Shots|Ridle Baku - 2"
     ],
     "cuotas": [
-      1.4,
-      1.5,
+      1.44,
+      1.53,
       1.53,
       2.5
     ],
@@ -22725,7 +22725,8 @@
     "cuota_bet365": 7.91,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-05T10:39"
   },
   {
     "id": "2026-12-05-combi-500",

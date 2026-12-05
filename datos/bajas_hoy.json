@@ -19487,12 +19487,6 @@
     "jugador": "C. Yirenkyi",
     "tipo": "Questionable",
     "motivo": "Ankle Injury"
-   },
-   {
-    "equipo": 33,
-    "jugador": "S. Lacey",
-    "tipo": "Questionable",
-    "motivo": "Illness"
    }
   ],
   "1563306": [
@@ -21411,9 +21405,62 @@
     "motivo": "Knee Injury"
    }
   ],
-  "1565323": []
+  "1565323": [],
+  "1575560": [],
+  "1575557": [],
+  "1570049": [],
+  "1570474": [
+   {
+    "equipo": 531,
+    "jugador": "U. Egiluz",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 531,
+    "jugador": "G. Guruzeta",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 531,
+    "jugador": "I. Ruiz de Galarreta",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 531,
+    "jugador": "M. Sannadi",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 531,
+    "jugador": "D. Vivian",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 541,
+    "jugador": "R. Asencio",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Leg"
+   },
+   {
+    "equipo": 541,
+    "jugador": "I. Konate",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 541,
+    "jugador": "Rodrygo",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   }
+  ]
  },
- "ultima": "2026-12-05T10:04:29.678103+01:00",
+ "ultima": "2026-12-05T10:39:54.723504+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
