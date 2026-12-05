@@ -1,8 +1,6 @@
 {
  "informe": "2026-12-05",
  "vistos": {
-  "repe-2026-12-03-1557496|Away Player Shots|Joshua King - 2": "2026-12-03T00:07",
-  "repe-2026-12-03-1557496|Home Player Shots|Mohammed Kudus - 2": "2026-12-03T00:07",
   "prensa-1575239-MDíaz": "2026-12-03T00:18",
   "prensa-1552844-MDíaz": "2026-12-03T03:12",
   "prensa-1651676-fb3a2537": "2026-12-03T08:25",
@@ -132,12 +130,12 @@
    "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)"
   },
   {
-   "clave": "repe-2026-12-06-1570477|Goals Over/Under|Over 1.5",
-   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1400-escudos, loca-th-1600-x50)"
-  },
-  {
    "clave": "repe-2026-12-06-1550217|Away Player Shots|Enrico Del Prato - 1",
    "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1600-x50, loca-th-1900-x100)"
+  },
+  {
+   "clave": "repe-2026-12-06-1570477|Goals Over/Under|Over 1.5",
+   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1400-escudos, loca-th-1600-x50)"
   },
   {
    "clave": "repe-2026-12-06-1550217|Goals Over/Under - Second Half|Over 1.5",
@@ -156,35 +154,19 @@
    "t": "📰 Tottenham–Arsenal: «Nico Paz descarta al Arsenal» (Fichajes.net) · tenemos 4 post(s) de este partido: ganadores-premier, loca-th-0900-x100, loca-th-1600-x50, loca-th-1700-tapados"
   },
   {
-   "clave": "prensa-1550222-188745fb",
-   "t": "📰 Juventus–Udinese: «Juan David Cabal y un tormento con las lesiones: Juventus confirma cirugía tras nueva recaída física» (Claro Sports) · tenemos 3 post(s) de este partido: ganadores-resto, loca-th-1600-x50, loca-th-1700-tapados"
-  },
-  {
-   "clave": "prensa-1570474-a16b1b4f",
-   "t": "📰 Athletic Club–Real Madrid: «Mourinho confirma las altas y bajas del Real Madrid para el duelo ante el Athletic Club» (Mundo Deportivo) · tenemos 4 post(s) de este partido: pick-seguro, pick-seguro-3, loca-th-0900-x100, loca-th-1600-x50"
-  },
-  {
-   "clave": "prensa-1570477-423e1755",
-   "t": "📰 Getafe–Valencia: «Zubeldia no podrá jugar contra el Getafe por sanción» (Noticias de Gipuzkoa) · tenemos 3 post(s) de este partido: loca-th-1400-escudos, loca-th-1600-x50, loca-th-1800-x500"
-  },
-  {
-   "clave": "prensa-1570477-eb842835",
-   "t": "📰 Getafe–Valencia: «Mario Martos, una lesión, un gesto del Valencia CF y una declaración de amor que emociona: \"Para siempre\"» (El Desmarque) · tenemos 3 post(s) de este partido: loca-th-1400-escudos, loca-th-1600-x50, loca-th-1800-x500"
+   "clave": "bucle-directo-2026120600",
+   "t": "🔧 El paso «directo» del bot ha fallado 9 veces en la última hora"
   },
   {
    "clave": "bucle-cuotas_frescas-2026120600",
    "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
   },
   {
-   "clave": "bucle-directo-2026120600",
-   "t": "🔧 El paso «directo» del bot ha fallado 9 veces en la última hora"
-  },
-  {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-06T00:07",
+ "revisado": "2026-12-06T00:17",
  "historial": [
   {
    "hora": "2026-12-06T00:07",
