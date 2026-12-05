@@ -83,7 +83,7 @@
    "justa": 2.1,
    "ev": 0.0,
    "fuente": "las otras casas",
-   "edad_h": 6.4
+   "edad_h": 6.8
   },
   {
    "local": "Tenerife",
@@ -94,7 +94,18 @@
    "justa": 1.8,
    "ev": -0.002,
    "fuente": "las otras casas",
-   "edad_h": 6.4
+   "edad_h": 6.8
+  },
+  {
+   "local": "Leeds",
+   "visitante": "Ipswich",
+   "inicio": "2026-12-05T16:00",
+   "texto": "Ambos marcan en Leeds–Ipswich",
+   "cuota": 1.95,
+   "justa": 1.96,
+   "ev": -0.004,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
   },
   {
    "local": "FC Andorra",
@@ -105,7 +116,7 @@
    "justa": 1.76,
    "ev": -0.016,
    "fuente": "las otras casas",
-   "edad_h": 6.4
+   "edad_h": 6.8
   },
   {
    "local": "Napoli",
@@ -116,7 +127,7 @@
    "justa": 1.98,
    "ev": -0.017,
    "fuente": "las otras casas",
-   "edad_h": 6.4
+   "edad_h": 6.8
   },
   {
    "local": "Tenerife",
@@ -127,11 +138,11 @@
    "justa": 2.14,
    "ev": -0.02,
    "fuente": "las otras casas",
-   "edad_h": 6.4
+   "edad_h": 6.8
   }
  ],
  "ultima": {
-  "hora": "2026-12-05T03:45",
+  "hora": "2026-12-05T04:07",
   "revisadas": 0,
   "mejor": null
  },

@@ -108,12 +108,12 @@
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0400-hora, loca-th-1100-escudos)"
   },
   {
-   "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, pick-seguro-3, combi-partido-1575244)"
-  },
-  {
    "clave": "repe-2026-12-05-1575244|Away Player Shots|Said El Mala - 3",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, combi-partido-1575244, loca-th-0400-hora)"
+  },
+  {
+   "clave": "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3",
+   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, pick-seguro-3, combi-partido-1575244)"
   },
   {
    "clave": "repe-2026-12-05-1557499|Double Chance|Home/Draw",
@@ -141,7 +141,7 @@
   },
   {
    "clave": "prensa-1575242-4e36c444",
-   "t": "📰 SC Freiburg–1899 Hoffenheim: «Nora Scherer renueva con el SC Freiburg pese a su lesión» (Tu Futbolero) · tenemos 2 post(s) de este partido: pick-seguro-4, loca-th-0400-hora"
+   "t": "📰 SC Freiburg–1899 Hoffenheim: «Nora Scherer renueva con el SC Freiburg pese a su lesión» (Tu Futbolero) · tenemos 1 post(s) de este partido: pick-seguro-4"
   },
   {
    "clave": "prensa-1557497-1c758ed4",
@@ -164,7 +164,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-05T03:56",
+ "revisado": "2026-12-05T04:07",
  "historial": [
   {
    "hora": "2026-12-05T03:18",
