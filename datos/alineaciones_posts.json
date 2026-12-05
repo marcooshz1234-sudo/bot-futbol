@@ -4662,10 +4662,149 @@
    }
   },
   "1570480": {
-   "hora": "2026-12-05T15:38:05.742335+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-05T15:48:56.688406+01:00",
+   "xi": [
+    "E. Audero",
+    "A. Rațiu",
+    "F. Lejeune",
+    "P. Ciss",
+    "Adrià Pedrosa",
+    "Pedro Díaz",
+    "G. Bouare",
+    "Unai López",
+    "Isi Palazón",
+    "Jorge de Frutos",
+    "Álvaro García",
+    "M. Ryan",
+    "Nacho Pérez",
+    "A. Mandi",
+    "Dela",
+    "M. Santos",
+    "Víctor García",
+    "Reque",
+    "Jon Ander Olasagasti",
+    "T. Fernández",
+    "Iván Romero",
+    "Brugui"
+   ],
+   "banquillo": [
+    "Rayane Belid",
+    "Dani Cárdenas",
+    "Pelayo Fernández",
+    "M. Kumbulla",
+    "R. Nteka",
+    "Fran Pérez",
+    "G. Tsitaishvili",
+    "Óscar Valentín",
+    "J. Vertrouwd",
+    "Alemão",
+    "I. Balliu",
+    "Hugo Sotelo",
+    "P. Ratkov",
+    "Primo",
+    "Ifeanyi Ndukwe",
+    "Yanis Musuayi",
+    "Etta Eyong",
+    "Pablo Cuñat",
+    "Paco Cortés",
+    "Jorge Cabello",
+    "E. Bardeli",
+    "A. Tape"
+   ],
+   "equipos": {
+    "728": [
+     {
+      "n": "E. Audero",
+      "pos": "G"
+     },
+     {
+      "n": "A. Rațiu",
+      "pos": "D"
+     },
+     {
+      "n": "F. Lejeune",
+      "pos": "D"
+     },
+     {
+      "n": "P. Ciss",
+      "pos": "D"
+     },
+     {
+      "n": "Adrià Pedrosa",
+      "pos": "D"
+     },
+     {
+      "n": "Pedro Díaz",
+      "pos": "M"
+     },
+     {
+      "n": "G. Bouare",
+      "pos": "M"
+     },
+     {
+      "n": "Unai López",
+      "pos": "M"
+     },
+     {
+      "n": "Isi Palazón",
+      "pos": "F"
+     },
+     {
+      "n": "Jorge de Frutos",
+      "pos": "F"
+     },
+     {
+      "n": "Álvaro García",
+      "pos": "F"
+     }
+    ],
+    "539": [
+     {
+      "n": "M. Ryan",
+      "pos": "G"
+     },
+     {
+      "n": "Nacho Pérez",
+      "pos": "D"
+     },
+     {
+      "n": "A. Mandi",
+      "pos": "D"
+     },
+     {
+      "n": "Dela",
+      "pos": "D"
+     },
+     {
+      "n": "M. Santos",
+      "pos": "D"
+     },
+     {
+      "n": "Víctor García",
+      "pos": "M"
+     },
+     {
+      "n": "Reque",
+      "pos": "M"
+     },
+     {
+      "n": "Jon Ander Olasagasti",
+      "pos": "M"
+     },
+     {
+      "n": "T. Fernández",
+      "pos": "M"
+     },
+     {
+      "n": "Iván Romero",
+      "pos": "F"
+     },
+     {
+      "n": "Brugui",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1575559": {
    "hora": "2026-12-05T15:32:45.820362+01:00",
