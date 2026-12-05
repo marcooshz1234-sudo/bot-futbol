@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-05",
- "generado": "2026-12-05T00:29+01:00",
+ "generado": "2026-12-05T01:02+01:00",
  "rango": [
   "2026-12-05",
   "2026-12-08"
@@ -2225,21 +2225,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/192.png"
     },
     {
-     "sel": "1557498|Player Fouls Committed|Matt Crooks - 2",
-     "texto": "Matt Crooks: comete 2+ faltas",
-     "cuota": 1.57,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 3,08 por 90' (2-3-2-3)",
-     "nota": 1.0568000000000002,
-     "equipo": "Hull City",
-     "lado": "V",
-     "partido": "Bournemouth–Hull City",
-     "hora": "2026-12-05T16:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/35.png",
-     "logo_v": "https://media.api-sports.io/football/teams/64.png"
-    },
-    {
      "sel": "1557503|Player Fouls Committed|Lisandro Martinez - 1",
      "texto": "Lisandro Martinez: comete 1+ falta",
      "cuota": 1.44,
@@ -2253,6 +2238,21 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/33.png",
      "logo_v": "https://media.api-sports.io/football/teams/1346.png"
+    },
+    {
+     "sel": "1557498|Away Player Shots|Mohamed Belloumi - 2",
+     "texto": "Mohamed Belloumi: 2+ remates",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 2,40 por 90' (2-1-2-2-4-2)",
+     "nota": 0.9000000000000001,
+     "equipo": "Hull City",
+     "lado": "V",
+     "partido": "Bournemouth–Hull City",
+     "hora": "2026-12-05T16:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/35.png",
+     "logo_v": "https://media.api-sports.io/football/teams/64.png"
     },
     {
      "sel": "1552838|Total - Away|Over 0.5",
@@ -2354,8 +2354,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 518.43,
-   "prob": 0.127
+   "cuota": 495.32,
+   "prob": 0.116
   },
   {
    "patas": [
@@ -2807,21 +2807,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/40.png"
     },
     {
-     "sel": "1570479|Player Fouls Committed|Iker Luque - 2",
-     "texto": "Iker Luque: comete 2+ faltas",
-     "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,06 por 90' (2-1-2-3-2)",
-     "nota": 0.8025714285714286,
-     "equipo": "Racing Santander",
-     "lado": "L",
-     "partido": "Racing Santander–Deportivo La Coruna",
-     "hora": "2026-12-05T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/4665.png",
-     "logo_v": "https://media.api-sports.io/football/teams/544.png"
-    },
-    {
      "sel": "1550224|Total - Home|Over 0.5",
      "texto": "Monza marca",
      "cuota": 1.53,
@@ -2865,14 +2850,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/164.png"
     },
     {
-     "sel": "1557498|Player Fouls Committed|James Hill - 1",
-     "texto": "James Hill: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (2-1-1-1-0-1)",
-     "nota": 0.84,
-     "equipo": "Bournemouth",
-     "lado": "L",
+     "sel": "1557498|Away Corners Over/Under|Over 2.5",
+     "texto": "Hull City: más de 2,5 córners",
+     "cuota": 1.57,
+     "p": 0.796,
+     "dato": "Hull City saca 5,0 córners y el rival concede 3,5",
+     "nota": 0.9073757034344814,
      "partido": "Bournemouth–Hull City",
      "hora": "2026-12-05T16:00",
      "liga": "Premier League",
@@ -2921,6 +2904,21 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/65.png",
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
+    },
+    {
+     "sel": "1575243|Player Fouls Committed|Marco Friedl - 1",
+     "texto": "Marco Friedl: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,83 por 90' (2-1-2-3-2-1)",
+     "nota": 1.0015999999999998,
+     "equipo": "Werder Bremen",
+     "lado": "V",
+     "partido": "Eintracht Frankfurt–Werder Bremen",
+     "hora": "2026-12-05T18:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/169.png",
+     "logo_v": "https://media.api-sports.io/football/teams/162.png"
     },
     {
      "sel": "1570482|Player Fouls Committed|Renato Veiga - 1",
@@ -2996,8 +2994,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 406.37,
-   "prob": 0.064
+   "cuota": 455.72,
+   "prob": 0.073
   },
   {
    "clave": "todo-2026-12-05-3",
@@ -3019,6 +3017,21 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/49.png",
      "logo_v": "https://media.api-sports.io/football/teams/40.png"
+    },
+    {
+     "sel": "1570479|Player Fouls Committed|Iker Luque - 2",
+     "texto": "Iker Luque: comete 2+ faltas",
+     "cuota": 1.44,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 2,06 por 90' (2-1-2-3-2)",
+     "nota": 0.8025714285714286,
+     "equipo": "Racing Santander",
+     "lado": "L",
+     "partido": "Racing Santander–Deportivo La Coruna",
+     "hora": "2026-12-05T14:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/4665.png",
+     "logo_v": "https://media.api-sports.io/football/teams/544.png"
     },
     {
      "sel": "1550224|Player Fouls Committed|Jacobo Ramon - 1",
@@ -3066,14 +3079,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/163.png"
     },
     {
-     "sel": "1557498|Player Fouls Committed|Adrien Truffert - 1",
-     "texto": "Adrien Truffert: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,69 por 90' (3-1-3-0-2-1)",
-     "nota": 0.84,
-     "equipo": "Bournemouth",
-     "lado": "L",
+     "sel": "1557498|Player Fouls Committed|Matt Crooks - 2",
+     "texto": "Matt Crooks: comete 2+ faltas",
+     "cuota": 1.57,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 3,08 por 90' (2-3-2-3)",
+     "nota": 1.0568000000000002,
+     "equipo": "Hull City",
+     "lado": "V",
      "partido": "Bournemouth–Hull City",
      "hora": "2026-12-05T16:00",
      "liga": "Premier League",
@@ -3094,19 +3107,6 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/66.png",
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
-    },
-    {
-     "sel": "1570480|ShotOnTarget 1x2|Home",
-     "texto": "Rayo Vallecano remata más a puerta",
-     "cuota": 1.44,
-     "p": 0.754,
-     "dato": "5,3 remates a puerta de Rayo Vallecano contra 2,8 del rival",
-     "nota": 0.7841124008592714,
-     "partido": "Rayo Vallecano–Levante",
-     "hora": "2026-12-05T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/728.png",
-     "logo_v": "https://media.api-sports.io/football/teams/539.png"
     },
     {
      "sel": "1552838|Total - Away|Over 0.5",
@@ -3210,8 +3210,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 491.63,
-   "prob": 0.044
+   "cuota": 551.33,
+   "prob": 0.049
   },
   {
    "clave": "todo-2026-12-06",
@@ -4879,106 +4879,6 @@
    ],
    "cuota": 52.27,
    "prob": 0.061
-  },
-  {
-   "clave": "ganan-2026-12-05",
-   "titulo": "🏆 Quién gana el sábado",
-   "expl": "Los favoritos del sábado 5, de @1,20 a @1,80",
-   "liga": "Varias",
-   "patas": [
-    {
-     "sel": "1575240|Match Winner|Home",
-     "texto": "Gana RB Leipzig",
-     "cuota": 1.53,
-     "p": 0.668,
-     "dato": "RB Leipzig: VVDVV en sus últimos 5 · en casa",
-     "nota": 0.6785983219792536,
-     "lado": "L",
-     "ganador": true,
-     "partido": "RB Leipzig–FSV Mainz 05",
-     "hora": "2026-12-05T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/173.png",
-     "logo_v": "https://media.api-sports.io/football/teams/164.png"
-    },
-    {
-     "sel": "1557498|Match Winner|Home",
-     "texto": "Gana Bournemouth",
-     "cuota": 1.4,
-     "p": 0.705,
-     "dato": "Bournemouth: EVVVV en sus últimos 5 · en casa",
-     "nota": 0.69906798556709,
-     "lado": "L",
-     "ganador": true,
-     "partido": "Bournemouth–Hull City",
-     "hora": "2026-12-05T16:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/35.png",
-     "logo_v": "https://media.api-sports.io/football/teams/64.png"
-    },
-    {
-     "sel": "1557502|Match Winner|Home",
-     "texto": "Gana Leeds",
-     "cuota": 1.45,
-     "p": 0.644,
-     "dato": "Leeds: VVEEV en sus últimos 5 · en casa",
-     "nota": 0.6102841938688968,
-     "lado": "L",
-     "ganador": true,
-     "partido": "Leeds–Ipswich",
-     "hora": "2026-12-05T16:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/63.png",
-     "logo_v": "https://media.api-sports.io/football/teams/57.png"
-    },
-    {
-     "sel": "1552841|Match Winner|Home",
-     "texto": "Gana Paris FC",
-     "cuota": 1.45,
-     "p": 0.714,
-     "dato": "Paris FC: VVVVE en sus últimos 5 · en casa",
-     "nota": 0.7322532138238967,
-     "lado": "L",
-     "ganador": true,
-     "partido": "Paris FC–Le Mans",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/114.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1298.png"
-    },
-    {
-     "sel": "1552840|Match Winner|Home",
-     "texto": "Gana Monaco",
-     "cuota": 1.25,
-     "p": 0.637,
-     "dato": "Monaco: EVEVE en sus últimos 5 · en casa",
-     "nota": 0.5345668720317249,
-     "lado": "L",
-     "ganador": true,
-     "partido": "Monaco–Angers",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/91.png",
-     "logo_v": "https://media.api-sports.io/football/teams/77.png"
-    },
-    {
-     "sel": "1550225|Match Winner|Home",
-     "texto": "Gana Napoli",
-     "cuota": 1.33,
-     "p": 0.634,
-     "dato": "Napoli: VEEVV en sus últimos 5 · en casa",
-     "nota": 0.5551637367368526,
-     "lado": "L",
-     "ganador": true,
-     "partido": "Napoli–Lecce",
-     "hora": "2026-12-05T20:45",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/867.png"
-    }
-   ],
-   "cuota": 7.49,
-   "prob": 0.087
   }
  ],
  "otras_ligas": false,
