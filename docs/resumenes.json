@@ -4577,14 +4577,14 @@
   },
   "2026-12-05": {
     "dia": "2026-12-05",
-    "total": 17,
+    "total": 18,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 17,
+      "pendiente": 18,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 17
+      "sin_resolver": 18
     },
     "combis": [
       {
@@ -4688,13 +4688,19 @@
         "titulo": "Vamos con la combi del sábado familia 🔥",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-05-loca-th-1400-escudos",
+        "titulo": "🔥 COMBI EINTRACHT FRANKFURT – WERDER BREMEN 🔥",
+        "estado": "pendiente",
+        "cuota": 6.12
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 56
+      "total": 60
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 LIGUE 1 - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x26,23 🤑 · 26,23 · pendiente\n⏳ ⏳ TODO A LAS 15:30 ⏳ · 9,65 · pendiente\n⏳ 🧨 COMBI x17,06 🧨 · 17,06 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 10,09 · pendiente\n⏳ 💰🚀 LA LOCURA DE x92,30 💰🚀 · 92,30 · pendiente\n⏳ ⚡ COMBI MONZA – COMO ⚡ · 6,19 · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💥 COMBI CHELSEA – LIVERPOOL 💥 · 13,15 · pendiente\n⏳ Anton Kade (FC Augsburg): 3+ tiros · 1,50 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Más de 1,5 goles en la 2ª parte del Racing Santander–Deportivo La Coruna · 1,73 · pendiente\n⏳ 🔥 COMBI ASTON VILLA – CRYSTAL PALACE 🔥 · 4,63 · pendiente\n⏳ Celta Vigo: más de 6,5 remates · 1,67 · pendiente\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 17 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 LIGUE 1 - GANADORES · pendiente\n⏳ 🤑 LA CENTENARIA x26,23 🤑 · 26,23 · pendiente\n⏳ ⏳ TODO A LAS 15:30 ⏳ · 9,65 · pendiente\n⏳ 🧨 COMBI x17,06 🧨 · 17,06 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 10,09 · pendiente\n⏳ 💰🚀 LA LOCURA DE x92,30 💰🚀 · 92,30 · pendiente\n⏳ ⚡ COMBI MONZA – COMO ⚡ · 6,19 · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💥 COMBI CHELSEA – LIVERPOOL 💥 · 13,15 · pendiente\n⏳ Anton Kade (FC Augsburg): 3+ tiros · 1,50 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ Más de 1,5 goles en la 2ª parte del Racing Santander–Deportivo La Coruna · 1,73 · pendiente\n⏳ 🔥 COMBI ASTON VILLA – CRYSTAL PALACE 🔥 · 4,63 · pendiente\n⏳ Celta Vigo: más de 6,5 remates · 1,67 · pendiente\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n⏳ 🔥 COMBI EINTRACHT FRANKFURT – WERDER BREMEN 🔥 · 6,12 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 18 sin resolver"
   }
 }
