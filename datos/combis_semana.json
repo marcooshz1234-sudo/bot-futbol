@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-05",
- "generado": "2026-12-05T14:09+01:00",
+ "generado": "2026-12-05T14:41+01:00",
  "rango": [
   "2026-12-05",
   "2026-12-08"
@@ -2315,21 +2315,6 @@
   {
    "patas": [
     {
-     "sel": "1550224|Player Fouls Committed|Jacobo Ramon - 1",
-     "texto": "Jacobo Ramon: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,05 por 90' (1-1-2-0-1-1)",
-     "nota": 0.864,
-     "equipo": "Como",
-     "lado": "V",
-     "partido": "Monza–Como",
-     "hora": "2026-12-05T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/1579.png",
-     "logo_v": "https://media.api-sports.io/football/teams/895.png"
-    },
-    {
      "sel": "1575244|Player Fouls Committed|Luka Lochoshvili - 1",
      "texto": "Luka Lochoshvili: comete 1+ falta",
      "cuota": 1.44,
@@ -2434,6 +2419,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/111.png"
     },
     {
+     "sel": "1552841|Home Team Total Cards|Over 1.5",
+     "texto": "Paris FC ve 2 o más tarjetas",
+     "cuota": 1.53,
+     "p": 0.59,
+     "dato": "1,9 tarjetas de media para Paris FC en este cruce",
+     "nota": 0.59,
+     "partido": "Paris FC–Le Mans",
+     "hora": "2026-12-05T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/114.png",
+     "logo_v": "https://media.api-sports.io/football/teams/1298.png",
+     "solo_todo": true
+    },
+    {
      "sel": "1557499|Player Fouls Committed|Jannik Schuster - 1",
      "texto": "Jannik Schuster: comete 1+ falta",
      "cuota": 1.57,
@@ -2449,8 +2448,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 33.19,
-   "prob": 0.113,
+   "cuota": 35.26,
+   "prob": 0.083,
    "clave": "dia-2026-12-05-b",
    "titulo": "📅 La del sábado · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2597,96 +2596,11 @@
    "liga": "Varias"
   },
   {
-   "patas": [
-    {
-     "sel": "1550224|Cards Over/Under|Over 2.5",
-     "texto": "Más de 2,5 tarjetas (Monza–Como)",
-     "cuota": 1.57,
-     "p": 0.582,
-     "dato": "3,0 tarjetas de media entre los dos",
-     "partido": "Monza–Como",
-     "hora": "2026-12-05T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/1579.png",
-     "logo_v": "https://media.api-sports.io/football/teams/895.png"
-    },
-    {
-     "sel": "1550220|Away Team Total Cards|Over 1.5",
-     "texto": "Inter ve 2 o más tarjetas",
-     "cuota": 1.73,
-     "p": 0.606,
-     "dato": "2,3 tarjetas de media para Inter en este cruce",
-     "partido": "Frosinone–Inter",
-     "hora": "2026-12-05T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/512.png",
-     "logo_v": "https://media.api-sports.io/football/teams/505.png"
-    },
-    {
-     "sel": "1570482|Home Team Total Cards|Over 1.5",
-     "texto": "Villarreal ve 2 o más tarjetas",
-     "cuota": 1.62,
-     "p": 0.607,
-     "dato": "2,2 tarjetas de media para Villarreal en este cruce",
-     "partido": "Villarreal–Real Sociedad",
-     "hora": "2026-12-05T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/548.png"
-    },
-    {
-     "sel": "1552841|Home Team Total Cards|Over 1.5",
-     "texto": "Paris FC ve 2 o más tarjetas",
-     "cuota": 1.53,
-     "p": 0.59,
-     "dato": "1,9 tarjetas de media para Paris FC en este cruce",
-     "partido": "Paris FC–Le Mans",
-     "hora": "2026-12-05T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/114.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1298.png"
-    },
-    {
-     "sel": "1557499|Away Team Total Cards|Over 1.5",
-     "texto": "Manchester City ve 2 o más tarjetas",
-     "cuota": 1.62,
-     "p": 0.594,
-     "dato": "2,0 tarjetas de media para Manchester City en este cruce",
-     "partido": "Brentford–Manchester City",
-     "hora": "2026-12-05T21:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/55.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    }
-   ],
-   "cuota": 10.91,
-   "prob": 0.075,
-   "clave": "tema-2026-12-05-tarjetas",
-   "titulo": "🟨 Tarjetas · sábado",
-   "expl": "Equipos y partidos con tarjetas · @10-15",
-   "liga": "Varias"
-  },
-  {
    "clave": "todo-2026-12-05-2",
    "titulo": "📅 Todo el sábado · 2",
    "expl": "Una pata de cada partido del sábado 5 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1550224|Player Fouls Committed|Jacobo Ramon - 1",
-     "texto": "Jacobo Ramon: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,05 por 90' (1-1-2-0-1-1)",
-     "nota": 0.864,
-     "equipo": "Como",
-     "lado": "V",
-     "partido": "Monza–Como",
-     "hora": "2026-12-05T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/1579.png",
-     "logo_v": "https://media.api-sports.io/football/teams/895.png"
-    },
     {
      "sel": "1575241|Player Fouls Committed|Malik Tillman - 1",
      "texto": "Malik Tillman: comete 1+ falta",
@@ -2716,6 +2630,19 @@
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/173.png",
      "logo_v": "https://media.api-sports.io/football/teams/164.png"
+    },
+    {
+     "sel": "1575242|Away Corners Over/Under|Over 3.5",
+     "texto": "1899 Hoffenheim: más de 3,5 córners",
+     "cuota": 1.62,
+     "p": 0.721,
+     "dato": "1899 Hoffenheim saca 7,2 córners y el rival concede 2,6",
+     "nota": 0.7803857095754585,
+     "partido": "SC Freiburg–1899 Hoffenheim",
+     "hora": "2026-12-05T15:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/160.png",
+     "logo_v": "https://media.api-sports.io/football/teams/167.png"
     },
     {
      "sel": "1557498|Away Corners Over/Under|Over 2.5",
@@ -2877,8 +2804,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 352.42,
-   "prob": 0.059
+   "cuota": 396.47,
+   "prob": 0.053
   },
   {
    "clave": "todo-2026-12-05-3",
@@ -2887,14 +2814,12 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1575240|Home Player Shots|Willi Orban - 1",
-     "texto": "Willi Orban: 1+ remate",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,18 por 90' (1-2-0-2-1-1)",
-     "nota": 0.9240000000000002,
-     "equipo": "RB Leipzig",
-     "lado": "L",
+     "sel": "1575240|Away Corners Over/Under|Over 3.5",
+     "texto": "FSV Mainz 05: más de 3,5 córners",
+     "cuota": 1.67,
+     "p": 0.793,
+     "dato": "FSV Mainz 05 saca 5,1 córners y el rival concede 5,8",
+     "nota": 0.9203659935251695,
      "partido": "RB Leipzig–FSV Mainz 05",
      "hora": "2026-12-05T15:30",
      "liga": "Bundesliga",
@@ -2915,19 +2840,6 @@
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/168.png",
      "logo_v": "https://media.api-sports.io/football/teams/163.png"
-    },
-    {
-     "sel": "1575242|Away Corners Over/Under|Over 3.5",
-     "texto": "1899 Hoffenheim: más de 3,5 córners",
-     "cuota": 1.62,
-     "p": 0.721,
-     "dato": "1899 Hoffenheim saca 7,2 córners y el rival concede 2,6",
-     "nota": 0.7803857095754585,
-     "partido": "SC Freiburg–1899 Hoffenheim",
-     "hora": "2026-12-05T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/160.png",
-     "logo_v": "https://media.api-sports.io/football/teams/167.png"
     },
     {
      "sel": "1557498|Player Fouls Committed|James Hill - 1",
@@ -2958,6 +2870,19 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/66.png",
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
+    },
+    {
+     "sel": "1557503|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.44,
+     "p": 0.715,
+     "dato": "más de 2,5 goles en el 78% y el 71% de sus partidos",
+     "nota": 0.7181805337057752,
+     "partido": "Manchester United–Coventry",
+     "hora": "2026-12-05T16:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/33.png",
+     "logo_v": "https://media.api-sports.io/football/teams/1346.png"
     },
     {
      "sel": "1570480|Player Fouls Committed|Oscar Valentin - 2",
@@ -3090,8 +3015,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 789.18,
-   "prob": 0.037
+   "cuota": 723.14,
+   "prob": 0.036
   },
   {
    "clave": "todo-2026-12-06",
