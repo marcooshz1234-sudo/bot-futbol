@@ -7752,5 +7752,45 @@
    "cuota_bet365": 1.42,
    "prob_cuota": 0.444
   }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/176",
+  "dia": "2026-12-05",
+  "local": "Frosinone",
+  "visitante": "Inter",
+  "partido_id": 1550220,
+  "texto": "Gana el Inter",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 6.29,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Serie A",
+   "cuota_bet365": 1.48,
+   "prob_cuota": 0.159
+  }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/176",
+  "dia": "2026-12-05",
+  "local": "Paris FC",
+  "visitante": "Le Mans",
+  "partido_id": 1552841,
+  "texto": "Gana el Paris FC",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 6.29,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Ligue 1",
+   "cuota_bet365": 1.45,
+   "prob_cuota": 0.159
+  }
  }
 ]

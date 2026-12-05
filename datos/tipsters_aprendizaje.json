@@ -63,6 +63,15 @@
    "resueltos_con_cuota": 9,
    "prob_cuota": 6.645
   },
+  "MERIDIANPICKS 🌐": {
+   "n": 17,
+   "verdes": 7,
+   "rojos": 7,
+   "nulos": 0,
+   "unidades": 1.56,
+   "resueltos_con_cuota": 10,
+   "prob_cuota": 5.203
+  },
   "Messi apuestas": {
    "n": 17,
    "verdes": 1,
@@ -71,15 +80,6 @@
    "unidades": 8.0,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.111
-  },
-  "MERIDIANPICKS 🌐": {
-   "n": 15,
-   "verdes": 7,
-   "rojos": 7,
-   "nulos": 0,
-   "unidades": 1.56,
-   "resueltos_con_cuota": 10,
-   "prob_cuota": 5.203
   },
   "ICARDI | PICKS": {
    "n": 13,
@@ -247,7 +247,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 45,
+   "n": 46,
    "verdes": 29,
    "rojos": 10,
    "nulos": 0,
@@ -265,7 +265,7 @@
    "prob_cuota": 12.68
   },
   "Match Winner Away": {
-   "n": 22,
+   "n": 23,
    "verdes": 14,
    "rojos": 7,
    "nulos": 0,
@@ -1343,6 +1343,15 @@
    "resueltos_con_cuota": 2,
    "prob_cuota": 1.026
   },
+  "Inter": {
+   "n": 2,
+   "verdes": 1,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 1.25,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.444
+  },
   "Villarreal": {
    "n": 2,
    "verdes": 2,
@@ -1683,15 +1692,6 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.538
   },
-  "Inter": {
-   "n": 1,
-   "verdes": 1,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 1.25,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.444
-  },
   "Cádiz": {
    "n": 1,
    "verdes": 0,
@@ -1761,11 +1761,18 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Paris FC": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 162,
+   "n": 164,
    "verdes": 79,
    "rojos": 28,
    "nulos": 0,
@@ -1857,7 +1864,7 @@
    "prob_cuota": 32.121
   },
   ">2,20": {
-   "n": 48,
+   "n": 50,
    "verdes": 7,
    "rojos": 4,
    "nulos": 0,
@@ -1938,7 +1945,7 @@
    "prob_cuota": 1.998
   },
   "Serie A": {
-   "n": 13,
+   "n": 14,
    "verdes": 2,
    "rojos": 2,
    "nulos": 0,
@@ -1991,6 +1998,13 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.444
   },
+  "Ligue 1": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
   "DFB Pokal": {
    "n": 2,
    "verdes": 2,
@@ -2018,13 +2032,6 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.84
   },
-  "Ligue 1": {
-   "n": 1,
-   "verdes": 0,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.0
-  },
   "KNVB Beker": {
    "n": 1,
    "verdes": 0,
@@ -2044,7 +2051,7 @@
    "prob_cuota": 33.321
   },
   "local": {
-   "n": 73,
+   "n": 74,
    "verdes": 42,
    "rojos": 21,
    "nulos": 0,
@@ -2053,7 +2060,7 @@
    "prob_cuota": 32.967
   },
   "visitante": {
-   "n": 53,
+   "n": 54,
    "verdes": 35,
    "rojos": 13,
    "nulos": 0,
@@ -2064,7 +2071,7 @@
  },
  "por_que": {
   "—": {
-   "n": 213,
+   "n": 215,
    "verdes": 69,
    "rojos": 41,
    "nulos": 0,
@@ -2138,7 +2145,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 280,
+   "n": 282,
    "verdes": 109,
    "rojos": 50,
    "nulos": 0,

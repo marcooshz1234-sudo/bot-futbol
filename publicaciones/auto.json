@@ -23053,9 +23053,9 @@
       "1557499|Match Winner|Draw"
     ],
     "cuotas": [
-      4.2,
+      4.5,
       3.8,
-      4.0
+      3.9
     ],
     "solo_en": [
       "threads"
@@ -23066,7 +23066,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-05T15:32"
   },
   {
     "id": "2026-12-05-loca-th-1900-reto",
