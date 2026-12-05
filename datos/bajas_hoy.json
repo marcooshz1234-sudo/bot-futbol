@@ -20361,6 +20361,30 @@
    },
    {
     "equipo": 1298,
+    "jugador": "B. Brahimi",
+    "tipo": "Missing Fixture",
+    "motivo": "Coach's Decision"
+   },
+   {
+    "equipo": 1298,
+    "jugador": "H. Diallo",
+    "tipo": "Missing Fixture",
+    "motivo": "Coach's Decision"
+   },
+   {
+    "equipo": 1298,
+    "jugador": "T. Eyoum",
+    "tipo": "Missing Fixture",
+    "motivo": "Coach's Decision"
+   },
+   {
+    "equipo": 1298,
+    "jugador": "E. Quarshie",
+    "tipo": "Missing Fixture",
+    "motivo": "Coach's Decision"
+   },
+   {
+    "equipo": 1298,
     "jugador": "D. Sidibe",
     "tipo": "Missing Fixture",
     "motivo": "Foot Injury"
@@ -20773,7 +20797,7 @@
   ],
   "1575555": []
  },
- "ultima": "2026-12-05T04:38:42.876193+01:00",
+ "ultima": "2026-12-05T05:10:28.257626+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
