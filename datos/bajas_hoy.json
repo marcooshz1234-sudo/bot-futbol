@@ -20306,6 +20306,12 @@
   ],
   "1552841": [
    {
+    "equipo": 114,
+    "jugador": "N. Sangui",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
     "equipo": 1298,
     "jugador": "A. Bourabaa",
     "tipo": "Missing Fixture",
@@ -20725,7 +20731,7 @@
   ],
   "1575555": []
  },
- "ultima": "2026-12-05T00:42:13.010168+01:00",
+ "ultima": "2026-12-05T01:15:53.765186+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
