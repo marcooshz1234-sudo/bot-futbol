@@ -5354,5 +5354,20 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-06-pick-extra-valencia",
+    "fecha": "2026-12-06T15:00",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1570477|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "nota": "06/12 14:43 Marcos «hazlo»: en lugar de Bremer 1+ remate",
+    "texto": "Vamos con otro pick, familia 👇\n\n🇪🇸 Getafe – Valencia · 18:30\n\n🍀 El Valencia marca @1,50\n\n👨‍💻 Ha marcado en 8 de sus últimos 10 partidos.\n👨‍💻 El Getafe ha encajado en 9 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀"
   }
 ]
