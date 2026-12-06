@@ -20,8 +20,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.8,
-   "temperatura": 13.3
+   "viento_kmh": 5.2,
+   "temperatura": 13.2
   }
  },
  "1575558": {
@@ -46,7 +46,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 6.9,
-   "temperatura": 8.7
+   "temperatura": 8.6
   },
   "cuotas": {
    "Home": [
@@ -76,8 +76,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 16.1,
-   "temperatura": 12.9
+   "viento_kmh": 18.5,
+   "temperatura": 12.3
   }
  },
  "1570049": {
@@ -100,9 +100,9 @@
    "de": 22
   },
   "tiempo": {
-   "lluvia_mm": 0.5,
-   "viento_kmh": 6.4,
-   "temperatura": 12.3
+   "lluvia_mm": 2.5,
+   "viento_kmh": 7.6,
+   "temperatura": 12.2
   }
  },
  "1570048": {
@@ -127,7 +127,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 3.1,
-   "temperatura": 8.8
+   "temperatura": 8.9
   }
  },
  "1575556": {
@@ -151,8 +151,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 8.1,
-   "temperatura": 12.5
+   "viento_kmh": 7.7,
+   "temperatura": 12.0
   },
   "cuotas": {
    "Away": [
@@ -182,7 +182,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 10.0,
+   "viento_kmh": 9.7,
    "temperatura": 13.5
   },
   "cuotas": {
@@ -209,8 +209,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 1.9,
-   "temperatura": 6.0
+   "viento_kmh": 2.2,
+   "temperatura": 5.9
   }
  },
  "1552247": {
@@ -233,9 +233,9 @@
    "de": 18
   },
   "tiempo": {
-   "lluvia_mm": 0.1,
-   "viento_kmh": 5.8,
-   "temperatura": 6.3
+   "lluvia_mm": 0.0,
+   "viento_kmh": 7.6,
+   "temperatura": 6.1
   },
   "arbitro": {
    "nombre": "Danny Makkelie",
@@ -270,7 +270,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.1,
+   "viento_kmh": 3.9,
    "temperatura": 13.4
   }
  },
@@ -295,8 +295,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.0,
-   "temperatura": 11.3
+   "viento_kmh": 5.7,
+   "temperatura": 11.1
   }
  },
  "1575246": {
@@ -320,8 +320,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 8.6,
-   "temperatura": 3.9
+   "viento_kmh": 9.0,
+   "temperatura": 3.5
   },
   "arbitro": {
    "nombre": "Sven Jablonski",
@@ -350,8 +350,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.6,
-   "temperatura": 12.6
+   "viento_kmh": 8.2,
+   "temperatura": 12.1
   }
  },
  "1575560": {
@@ -375,8 +375,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 11.9,
-   "temperatura": 15.9
+   "viento_kmh": 12.2,
+   "temperatura": 15.7
   }
  },
  "1570481": {
@@ -420,8 +420,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.2,
-   "temperatura": 8.7
+   "viento_kmh": 5.4,
+   "temperatura": 7.5
   },
   "arbitro": {
    "nombre": "Dennis Higler",
@@ -450,7 +450,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.9,
+   "viento_kmh": 5.6,
    "temperatura": -0.7
   }
  },
@@ -475,8 +475,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.9,
-   "temperatura": -1.2
+   "viento_kmh": 6.5,
+   "temperatura": -0.9
   }
  },
  "1608399": {
@@ -496,8 +496,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 1.0,
-   "temperatura": 6.2
+   "viento_kmh": 1.1,
+   "temperatura": 5.5
   }
  },
  "1570051": {
@@ -520,9 +520,9 @@
    "de": 22
   },
   "tiempo": {
-   "lluvia_mm": 0.7,
-   "viento_kmh": 7.5,
-   "temperatura": 15.3
+   "lluvia_mm": 0.1,
+   "viento_kmh": 8.5,
+   "temperatura": 15.6
   },
   "cuotas": {
    "Home": [
@@ -555,9 +555,9 @@
    "de": 16
   },
   "tiempo": {
-   "lluvia_mm": 0.1,
-   "viento_kmh": 1.8,
-   "temperatura": -1.6
+   "lluvia_mm": 0.0,
+   "viento_kmh": 1.6,
+   "temperatura": -2.1
   }
  },
  "1576553": {
@@ -581,8 +581,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.9,
-   "temperatura": 14.2
+   "viento_kmh": 6.1,
+   "temperatura": 14.8
   }
  },
  "1576549": {
@@ -606,8 +606,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 11.8,
-   "temperatura": 11.8
+   "viento_kmh": 10.5,
+   "temperatura": 11.4
   }
  },
  "1570050": {
@@ -631,7 +631,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 1.8,
+   "viento_kmh": 2.1,
    "temperatura": 15.3
   }
  },
@@ -656,8 +656,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 1.1,
-   "temperatura": 5.6
+   "viento_kmh": 5.8,
+   "temperatura": 5.5
   },
   "arbitro": {
    "nombre": "Alex Bos",
@@ -682,8 +682,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.8,
-   "temperatura": 8.3
+   "viento_kmh": 4.3,
+   "temperatura": 8.1
   }
  },
  "1550226": {
@@ -707,8 +707,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.0,
-   "temperatura": 6.0
+   "viento_kmh": 5.4,
+   "temperatura": 5.9
   }
  },
  "1557504": {
@@ -732,8 +732,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.2,
-   "temperatura": 7.7
+   "viento_kmh": 5.8,
+   "temperatura": 8.4
   },
   "arbitro": {
    "nombre": "Paul Tierney",
@@ -784,7 +784,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 0.7,
+   "viento_kmh": 1.5,
    "temperatura": 7.2
   }
  },
@@ -810,7 +810,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 1.8,
-   "temperatura": 7.2
+   "temperatura": 7.0
   }
  },
  "1557506": {
@@ -834,8 +834,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 8.6,
-   "temperatura": 9.6
+   "viento_kmh": 7.6,
+   "temperatura": 9.4
   },
   "arbitro": {
    "nombre": "Michael Oliver",
@@ -864,7 +864,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.6,
+   "viento_kmh": 8.3,
    "temperatura": 4.5
   },
   "arbitro": {
@@ -894,8 +894,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.8,
-   "temperatura": 10.5
+   "viento_kmh": 10.4,
+   "temperatura": 10.6
   },
   "arbitro": {
    "nombre": "Samuel Barrott",
@@ -924,8 +924,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 11.9,
-   "temperatura": -4.6
+   "viento_kmh": 11.6,
+   "temperatura": -4.7
   }
  },
  "1570053": {
@@ -975,7 +975,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 6.5,
-   "temperatura": -0.9
+   "temperatura": -0.4
   }
  },
  "1608396": {
@@ -995,8 +995,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.9,
-   "temperatura": 7.7
+   "viento_kmh": 3.5,
+   "temperatura": 7.2
   },
   "cuotas": {
    "Home": [
@@ -1030,8 +1030,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.7,
-   "temperatura": 2.9
+   "viento_kmh": 3.9,
+   "temperatura": 3.5
   }
  },
  "1563301": {
@@ -1055,8 +1055,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 10.4,
-   "temperatura": 8.5
+   "viento_kmh": 8.6,
+   "temperatura": 8.7
   },
   "arbitro": {
    "nombre": "Bobby Madley",
@@ -1085,8 +1085,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 16.9,
-   "temperatura": 14.1
+   "viento_kmh": 18.0,
+   "temperatura": 14.0
   }
  },
  "1576555": {
@@ -1110,8 +1110,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 9.6,
-   "temperatura": 11.7
+   "viento_kmh": 8.1,
+   "temperatura": 11.2
   }
  },
  "1551390": {
@@ -1135,7 +1135,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 8.3,
+   "viento_kmh": 11.5,
    "temperatura": 4.2
   },
   "arbitro": {
@@ -1165,8 +1165,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 14.7,
-   "temperatura": 11.6
+   "viento_kmh": 13.5,
+   "temperatura": 11.2
   },
   "cuotas": {
    "Home": [
@@ -1196,8 +1196,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.5,
-   "temperatura": 8.2
+   "viento_kmh": 3.6,
+   "temperatura": 7.6
   },
   "arbitro": {
    "nombre": "Joey Kooij",
@@ -1228,8 +1228,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.3,
-   "temperatura": 6.7
+   "viento_kmh": 4.5,
+   "temperatura": 6.6
   }
  },
  "1570052": {
@@ -1254,7 +1254,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 9.4,
-   "temperatura": 16.8
+   "temperatura": 16.9
   }
  },
  "1570475": {
@@ -1278,7 +1278,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.6,
+   "viento_kmh": 8.4,
    "temperatura": 6.8
   }
  },
@@ -1303,8 +1303,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.5,
-   "temperatura": 9.2
+   "viento_kmh": 6.0,
+   "temperatura": 8.8
   },
   "cuotas": {
    "Home": [
@@ -1334,7 +1334,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.7,
+   "viento_kmh": 4.2,
    "temperatura": 8.4
   }
  },
@@ -1404,8 +1404,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.1,
-   "temperatura": 5.6
+   "viento_kmh": 2.3,
+   "temperatura": 6.1
   }
  },
  "1550217": {
@@ -1429,8 +1429,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 1.3,
-   "temperatura": 3.2
+   "viento_kmh": 2.4,
+   "temperatura": 2.1
   },
   "arbitro": {
    "nombre": "Daniele Chiffi",

@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 06/12/2026 04:13 (hora España). Partidos guardados en la base de datos: 3110._
+_Actualizado el 06/12/2026 08:27 (hora España). Partidos guardados en la base de datos: 3110._
 
 
 ## Domingo 06/12
@@ -174,9 +174,9 @@ _Actualizado el 06/12/2026 04:13 (hora España). Partidos guardados en la base d
 - 16:00 · Championship · [Cardiff – Southampton](informes/2026-12-12_cardiff-vs-southampton.md)
 - 16:00 · Championship · [West Ham – Bristol City](informes/2026-12-12_west-ham-vs-bristol-city.md)
 - 16:00 · Championship · [Sheffield Utd – Burnley](informes/2026-12-12_sheffield-utd-vs-burnley.md) · 1X2: 1.85 / 3.70 / 3.70
-- 16:00 · Championship · [Blackburn – Derby](informes/2026-12-12_blackburn-vs-derby.md)
+- 16:00 · Championship · [Blackburn – Derby](informes/2026-12-12_blackburn-vs-derby.md) · 1X2: 2.15 / 3.30 / 3.25
 - 16:00 · Championship · [Charlton – Swansea](informes/2026-12-12_charlton-vs-swansea.md)
-- 16:00 · Championship · [Portsmouth – Birmingham](informes/2026-12-12_portsmouth-vs-birmingham.md)
+- 16:00 · Championship · [Portsmouth – Birmingham](informes/2026-12-12_portsmouth-vs-birmingham.md) · 1X2: 3.00 / 3.30 / 2.20
 - 16:00 · Liga I · [Corvinul Hunedoara – FC Botosani](informes/2026-12-12_corvinul-hunedoara-vs-fc-botosani.md)
 - 16:30 · Eredivisie · [Utrecht – Fortuna Sittard](informes/2026-12-12_utrecht-vs-fortuna-sittard.md) · 1X2: 1.85 / 3.80 / 3.70
 - 16:30 · Primeira Liga · [Estoril – Santa Clara](informes/2026-12-12_estoril-vs-santa-clara.md)

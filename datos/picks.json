@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06 04:17",
+ "generado": "2026-12-06 08:30",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -1382,6 +1382,30 @@
   "2026-12-12": {
    "picks": [
     {
+     "partido_id": 1563323,
+     "fecha": "2026-12-12T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Blackburn",
+     "visitante": "Derby",
+     "mercado": "Match Winner",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Gana el Blackburn",
+     "cuota": 2.15,
+     "frecuencia": 0.6,
+     "ventaja": 0.135,
+     "detalle": "Blackburn 6/10 · Derby 6/10",
+     "valor_mercado": 0.024,
+     "posiciones": [
+      11,
+      24,
+      24
+     ],
+     "contexto": "mejor_abismo_abajo",
+     "prob_aprendida": 0.635
+    },
+    {
      "partido_id": 1552848,
      "fecha": "2026-12-12T20:45",
      "competicion": "Ligue 1",
@@ -1404,9 +1428,57 @@
      ],
      "contexto": "mejor_abismo_medio",
      "prob_aprendida": 0.652
+    },
+    {
+     "partido_id": 1563323,
+     "fecha": "2026-12-12T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Blackburn",
+     "visitante": "Derby",
+     "mercado": "To Win Either Half",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Blackburn gana alguna de las dos partes",
+     "cuota": 1.62,
+     "frecuencia": 0.8,
+     "ventaja": 0.183,
+     "detalle": "Blackburn 7/10 · Derby 9/10",
+     "valor_mercado": -0.018,
+     "posiciones": [
+      11,
+      24,
+      24
+     ],
+     "contexto": "mejor_abismo_abajo",
+     "prob_aprendida": 0.665
     }
    ],
    "mejores_por_partido": [
+    {
+     "partido_id": 1563323,
+     "fecha": "2026-12-12T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Blackburn",
+     "visitante": "Derby",
+     "mercado": "Match Winner",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Gana el Blackburn",
+     "cuota": 2.15,
+     "frecuencia": 0.6,
+     "ventaja": 0.135,
+     "detalle": "Blackburn 6/10 · Derby 6/10",
+     "valor_mercado": 0.024,
+     "posiciones": [
+      11,
+      24,
+      24
+     ],
+     "contexto": "mejor_abismo_abajo",
+     "prob_aprendida": 0.635
+    },
     {
      "partido_id": 1552848,
      "fecha": "2026-12-12T20:45",
@@ -1493,6 +1565,83 @@
      "cuota": 5.88,
      "titulo": "✈️ SÁBADO DE LOS DE FUERA",
      "tema": "fuera"
+    },
+    "atreve": {
+     "picks": [
+      {
+       "partido_id": 1563323,
+       "fecha": "2026-12-12T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Blackburn",
+       "visitante": "Derby",
+       "mercado": "Match Winner",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Gana el Blackburn",
+       "cuota": 2.15,
+       "frecuencia": 0.6,
+       "ventaja": 0.135,
+       "detalle": "Blackburn 6/10 · Derby 6/10",
+       "valor_mercado": 0.024,
+       "posiciones": [
+        11,
+        24,
+        24
+       ],
+       "contexto": "mejor_abismo_abajo",
+       "prob_aprendida": 0.635
+      },
+      {
+       "partido_id": 1552848,
+       "fecha": "2026-12-12T20:45",
+       "competicion": "Ligue 1",
+       "liga_id": 61,
+       "local": "Stade Brestois 29",
+       "visitante": "Estac Troyes",
+       "mercado": "Match Winner",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Gana el Stade Brestois 29",
+       "cuota": 1.83,
+       "frecuencia": 0.65,
+       "ventaja": 0.104,
+       "detalle": "Stade Brestois 29 6/10 · Estac Troyes 7/10",
+       "valor_mercado": 0.0,
+       "posiciones": [
+        6,
+        16,
+        18
+       ],
+       "contexto": "mejor_abismo_medio",
+       "prob_aprendida": 0.652
+      },
+      {
+       "partido_id": 1575249,
+       "fecha": "2026-12-12T18:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "Borussia Mönchengladbach",
+       "visitante": "Eintracht Frankfurt",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 9.5",
+       "tipo": "corners",
+       "texto": "Más de 9,5 córners en Borussia Mönchengladbach–Eintracht Frankfurt",
+       "cuota": 1.9,
+       "frecuencia": 0.65,
+       "ventaja": 0.124,
+       "detalle": "Borussia Mönchengladbach 6/10 · Eintracht Frankfurt 7/10",
+       "valor_mercado": 0.0,
+       "posiciones": [
+        18,
+        7,
+        18
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.547
+      }
+     ],
+     "cuota": 7.48
     }
    },
    "combis_partido": []

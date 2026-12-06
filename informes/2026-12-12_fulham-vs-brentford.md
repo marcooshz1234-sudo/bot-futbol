@@ -1,7 +1,7 @@
 # Fulham – Brentford
 **Premier League** · Regular Season - 15 · 12/12/2026 16:00 (hora España) · Craven Cottage
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 08:27._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:27_

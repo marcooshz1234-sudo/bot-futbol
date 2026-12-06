@@ -1,7 +1,7 @@
 # Estac Troyes – Lyon
 **Ligue 1** · Regular Season - 13 · 06/12/2026 15:00 (hora España) · Stade de l'Aube
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 08:27._
 
 ## Cuotas Bet365
 _Actualizadas: 06/12 04:11_

@@ -1,7 +1,7 @@
 # Juventus U23 – Folgore Caratese
 **Serie C** · Girone A - 18 · 13/12/2026 12:30 (hora España) · Stadio Giuseppe Moccagatta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 08:27._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

@@ -2048,6 +2048,7 @@
    "visitante": "Excelsior",
    "liga": "Eredivisie",
    "datos": [
+    "Flamengo acelera por André Jardine: presenta oferta para convertirlo en su nuevo entrenador (Excélsior)",
     "ADO Den Haag está en descenso (17º): se juega mucho",
     "Los partidos del ADO Den Haag llevan 3,6 goles de media (últimos 8).",
     "Los partidos del Excelsior llevan 3,2 goles de media (últimos 8)."
@@ -4323,6 +4324,25 @@
    ]
   },
   {
+   "partido_id": 1563323,
+   "fecha": "2026-12-12T16:00",
+   "local": "Blackburn",
+   "visitante": "Derby",
+   "liga": "Championship",
+   "datos": [
+    "Los partidos del Blackburn llevan 2,8 goles de media (últimos 8).",
+    "Los partidos del Derby llevan 2,8 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563323|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Blackburn–Derby",
+     "cuota": 1.73,
+     "prob": 0.46
+    }
+   ]
+  },
+  {
    "partido_id": 1563331,
    "fecha": "2026-12-12T16:00",
    "local": "Sheffield Utd",
@@ -4344,6 +4364,31 @@
      "texto": "Ambos marcan en Sheffield Utd–Burnley",
      "cuota": 1.57,
      "prob": 0.46
+    }
+   ]
+  },
+  {
+   "partido_id": 1563328,
+   "fecha": "2026-12-12T16:00",
+   "local": "Portsmouth",
+   "visitante": "Birmingham",
+   "liga": "Championship",
+   "datos": [
+    "Los partidos del Portsmouth llevan 2,0 goles de media (últimos 8).",
+    "Los partidos del Birmingham llevan 2,9 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563328|Total - Home|Over 0.5",
+     "texto": "Portsmouth marca",
+     "cuota": 1.36,
+     "prob": 0.69
+    },
+    {
+     "sel": "1563328|Double Chance|Home/Draw",
+     "texto": "Portsmouth o empate",
+     "cuota": 1.67,
+     "prob": 0.52
     }
    ]
   },

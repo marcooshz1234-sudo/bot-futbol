@@ -1,7 +1,7 @@
 # Napoli – Club Brugge KV
 **Champions League** · League Stage - 6 · 08/12/2026 21:00 (hora España) · Stadio Diego Armando Maradona
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 08:27._
 
 ## Cuotas Bet365
 _Actualizadas: 06/12 04:12_
