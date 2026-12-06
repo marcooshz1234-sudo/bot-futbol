@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 11:51",
+ "actualizado": "2026-12-06 12:01",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 573,
-   "hoy": 3,
+   "seguidores": 574,
+   "hoy": 4,
    "serie": [
     569,
     574,
@@ -50,17 +50,17 @@
     575,
     573,
     570,
-    573
+    574
    ]
   }
  },
- "total": 5097,
- "total_hoy": 5,
+ "total": 5098,
+ "total_hoy": 6,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:00",
+  "hora": "12:30",
   "dia": "2026-12-06",
-  "titulo": "Combi estac troyes – lyon"
+  "titulo": "Pick que nos gusta mucho para hoy"
  },
  "ayer": {
   "aciertos": 20,
@@ -338,7 +338,7 @@
    "instagram": 59,
    "threads": 4464,
    "facebook": 1,
-   "telegram": 573
+   "telegram": 574
   }
  },
  "tipos_instagram": {
