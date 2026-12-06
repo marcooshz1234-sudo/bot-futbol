@@ -8765,5 +8765,24 @@
    "liga": "Serie A",
    "prob_cuota": 0.286
   }
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45270",
+  "dia": "2026-12-06",
+  "hora": "21:00",
+  "local": "Atlético Madrid",
+  "visitante": "Real Betis",
+  "texto": "Crear apuesta: Atlético marca más de 1,5 goles + Betis menos de 2,5 goles",
+  "mercado": "Crear apuesta",
+  "opcion": "Atlético +1.5 goles + Betis -2.5 goles",
+  "cuota": 1.6,
+  "stake": null,
+  "argumento": [
+   "El Atlético es muy fuerte en el Metropolitano y suele pasar de un gol cuando juega en casa",
+   "Al Betis le cuesta mucho hacer tres goles fuera ante un rival de este nivel, así que esa pata es casi un colchón",
+   "Combina dos condiciones que van en la misma dirección: partido controlado por el local"
+  ],
+  "argumento_propio": true
  }
 ]

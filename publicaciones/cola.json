@@ -5384,5 +5384,20 @@
     "rojo_de": "2026-12-06-pick-seguro-3",
     "requiere_ok": true,
     "sin_instagram": true
+  },
+  {
+    "id": "2026-12-06-pick-tip-2",
+    "fecha": "2026-12-06T18:42",
+    "texto": "Os dejo otro pick que pinta muy bien 👀\n📈 De las que hemos estudiado bien\n\n🍀 Crear apuesta: Atlético marca más de 1,5 goles + Betis menos de 2,5 goles @1,60\n\n⚽ Atlético Madrid – Real Betis · hoy 21:00\n\n👨‍💻 El Atlético es muy fuerte en el Metropolitano y suele pasar de un gol cuando juega en casa\n👨‍💻 Al Betis le cuesta mucho hacer tres goles fuera ante un rival de este nivel, así que esa pata es casi un colchón\n👨‍💻 Combina dos condiciones que van en la misma dirección: partido controlado por el local",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   }
 ]
