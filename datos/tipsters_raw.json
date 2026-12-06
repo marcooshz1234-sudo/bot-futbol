@@ -10390,21 +10390,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/45056",
-   "fecha": "2026-11-21T08:53",
-   "texto": "EL JUEVES AQUÍ 6-0 🙆🏼‍♂️\n🥲 HOY NOS COMEMOS 0-0\n\n¡ A por el Sábado y Domingo ! Estoy pendiente de estar en el Estadio del Ferencvaros hoy aquí 🇭🇺",
-   "foto": false,
-   "visto": "2026-11-21T09:02"
-  },
-  {
-   "id": "-1001299202120/45055",
-   "fecha": "2026-11-21T08:53",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-21T09:02",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_45055.jpg"
-  },
-  {
    "id": "-1001299202120/45058",
    "fecha": "2026-11-21T09:26",
    "texto": "🦶 🍁 ¡ ACABO DE ENCONTRARME AQUÍ A UN SEGUIDOR DEL CANAL ! INCREÍBLE",
@@ -11877,17 +11862,24 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-06T21:42"
+  },
+  {
+   "id": "-1001299202120/45273",
+   "fecha": "2026-12-06T22:15",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-06T22:18",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45273.jpg"
+  },
+  {
+   "id": "-1001299202120/45274",
+   "fecha": "2026-12-06T22:16",
+   "texto": "¡ NO TUVIMOS SUERTE HOY ! \nLo veía ganado con 2-0 🤯\n\nVaya locura el Cholo y Atlético \nHoy no ganamos aquí ✖️ FUTBOL 💔",
+   "foto": false,
+   "visto": "2026-12-06T22:18"
   }
  ],
  "PABLO ANALISTA": [
-  {
-   "id": "-1001393609245/16696",
-   "fecha": "2026-11-28T23:13",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-28T23:21",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16696.jpg"
-  },
   {
    "id": "-1001393609245/16697",
    "fecha": "2026-11-28T23:14",
@@ -13363,6 +13355,14 @@
    "texto": "CUOTA 2.06 LIGA ARGENTINA 👈",
    "foto": false,
    "visto": "2026-12-06T21:09"
+  },
+  {
+   "id": "-1001393609245/16901",
+   "fecha": "2026-12-06T22:18",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-06T22:18",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16901.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -25633,14 +25633,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/2461",
-   "fecha": "2026-12-05T16:30",
-   "texto": "Paso todo para las 14:30 kostoulas o rutter uno se anula",
-   "foto": true,
-   "visto": "2026-12-05T16:34",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2461.jpg"
-  },
-  {
    "id": "-1004443249454/2468",
    "fecha": "2026-12-05T16:31",
    "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kRJbF",
@@ -27219,6 +27211,14 @@
    "foto": true,
    "visto": "2026-12-06T22:08",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2664.jpg"
+  },
+  {
+   "id": "-1004443249454/2666",
+   "fecha": "2026-12-06T22:09",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-06T22:18",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2666.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
