@@ -421,6 +421,11 @@ def main(objetivo=None):
             p["caducada"] = al[1]
             cambios += 1
             print(f"{p['id']}: no sale ({al[1]})")
+            try:   # 06/12 (Marcos: «y si no sale, que salga otra cosa»)
+                import reemplazo_tg
+                reemplazo_tg.reemplazar(p, cola, ahora)
+            except Exception as e:
+                print("reemplazo_tg:", e)
             continue
         if al and al[0] == "sale":
             cuando = ahora   # ha esperado a la alineación: no cuenta como retraso
