@@ -83,6 +83,17 @@
    "justa": 1.79,
    "ev": 0.025,
    "fuente": "las otras casas",
+   "edad_h": 0.4
+  },
+  {
+   "local": "Estoril",
+   "visitante": "Vitória SC",
+   "inicio": "2026-12-06T19:00",
+   "texto": "Estoril o empate",
+   "cuota": 1.62,
+   "justa": 1.6,
+   "ev": 0.015,
+   "fuente": "Pinnacle",
    "edad_h": 0.0
   },
   {
@@ -94,7 +105,7 @@
    "justa": 1.51,
    "ev": 0.014,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Newcastle",
@@ -105,6 +116,28 @@
    "justa": 1.93,
    "ev": 0.011,
    "fuente": "las otras casas",
+   "edad_h": 0.4
+  },
+  {
+   "local": "Rennes",
+   "visitante": "Stade Brestois 29",
+   "inicio": "2026-12-06T17:15",
+   "texto": "Rennes marca 2 o más",
+   "cuota": 1.83,
+   "justa": 1.82,
+   "ev": 0.005,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "SV Elversberg",
+   "visitante": "VfB Stuttgart",
+   "inicio": "2026-12-06T17:30",
+   "texto": "SV Elversberg o empate",
+   "cuota": 1.91,
+   "justa": 1.92,
+   "ev": -0.003,
+   "fuente": "Pinnacle",
    "edad_h": 0.0
   },
   {
@@ -116,55 +149,22 @@
    "justa": 1.68,
    "ev": -0.006,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
-   "local": "Folgore Caratese",
-   "visitante": "Albinoleffe",
-   "inicio": "2026-12-06T14:30",
-   "texto": "Ambos marcan en Folgore Caratese–Albinoleffe",
-   "cuota": 1.8,
-   "justa": 1.81,
-   "ev": -0.008,
-   "fuente": "las otras casas",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Vizela",
-   "visitante": "Farense",
-   "inicio": "2026-12-06T15:00",
-   "texto": "Farense o empate",
-   "cuota": 1.53,
-   "justa": 1.55,
-   "ev": -0.01,
+   "local": "Alcione",
+   "visitante": "Pergolettese",
+   "inicio": "2026-12-06T17:30",
+   "texto": "Alcione marca 2 o más",
+   "cuota": 2.2,
+   "justa": 2.22,
+   "ev": -0.007,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Castellón",
-   "visitante": "Almeria",
-   "inicio": "2026-12-06T16:15",
-   "texto": "Más de 1,5 goles en la 2ª parte del Castellón–Almeria",
-   "cuota": 2.0,
-   "justa": 2.03,
-   "ev": -0.016,
-   "fuente": "las otras casas",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Trento",
-   "visitante": "Renate",
-   "inicio": "2026-12-06T14:30",
-   "texto": "Más de 1,5 goles en la 2ª parte del Trento–Renate",
-   "cuota": 2.0,
-   "justa": 2.03,
-   "ev": -0.016,
-   "fuente": "las otras casas",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-06T13:45",
+  "hora": "2026-12-06T14:06",
   "revisadas": 0,
   "mejor": null
  },
