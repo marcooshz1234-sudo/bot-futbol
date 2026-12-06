@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-06",
- "generado": "2026-12-06T10:44+01:00",
+ "generado": "2026-12-06T11:15+01:00",
  "rango": [
   "2026-12-06",
   "2026-12-09"
@@ -252,19 +252,9 @@
      "lado": "L",
      "partido": "Athletic Club–Real Madrid",
      "hora": "2026-12-06T16:15"
-    },
-    {
-     "sel": "1570474|Total - Home|Over 0.5",
-     "texto": "Athletic Club marca",
-     "cuota": 1.4,
-     "p": 0.73,
-     "dato": "marca 1,6 por partido y el rival encaja 1,2",
-     "nota": 0.7207247701770583,
-     "partido": "Athletic Club–Real Madrid",
-     "hora": "2026-12-06T16:15"
     }
    ],
-   "cuota": 4.71
+   "cuota": 3.37
   },
   {
    "equipo": "Getafe",
@@ -551,38 +541,6 @@
     }
    ],
    "cuota": 3.86
-  },
-  {
-   "equipo": "Tottenham",
-   "liga": "Premier League",
-   "partido": "Tottenham–Arsenal",
-   "hora": "2026-12-06T17:30",
-   "logo": "https://media.api-sports.io/football/teams/47.png",
-   "patas": [
-    {
-     "sel": "1557506|Player Fouls Committed|Mateus Fernandes - 2",
-     "texto": "Mateus Fernandes: comete 2+ faltas",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,58 por 90' (3-2-2-0-3-4)",
-     "nota": 0.9060000000000001,
-     "equipo": "Tottenham",
-     "lado": "L",
-     "partido": "Tottenham–Arsenal",
-     "hora": "2026-12-06T17:30"
-    },
-    {
-     "sel": "1557506|Total - Home|Over 0.5",
-     "texto": "Tottenham marca",
-     "cuota": 1.44,
-     "p": 0.757,
-     "dato": "marca 1,9 por partido y el rival encaja 1,0",
-     "nota": 0.7892421275333753,
-     "partido": "Tottenham–Arsenal",
-     "hora": "2026-12-06T17:30"
-    }
-   ],
-   "cuota": 2.2
   },
   {
    "equipo": "Arsenal",
@@ -1360,30 +1318,30 @@
      "logo_v": "https://media.api-sports.io/football/teams/36.png"
     },
     {
-     "sel": "1575246|ShotOnTarget 1x2|Away",
-     "texto": "Borussia Dortmund remata más a puerta",
-     "cuota": 1.44,
-     "p": 0.702,
-     "dato": "5,3 remates a puerta de Borussia Dortmund contra 3,2 del rival",
-     "nota": 0.695063601464643,
+     "sel": "1552845|Total ShotOnGoal|Over 7.5",
+     "texto": "Más de 7,5 remates a puerta en el partido",
+     "cuota": 1.67,
+     "p": 0.699,
+     "dato": "9,2 remates a puerta de media entre los dos",
+     "nota": 0.7486658575847047,
+     "partido": "Estac Troyes–Lyon",
+     "hora": "2026-12-06T15:00",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/110.png",
+     "logo_v": "https://media.api-sports.io/football/teams/80.png"
+    },
+    {
+     "sel": "1575246|Corners 1x2|Away",
+     "texto": "Borussia Dortmund saca más córners",
+     "cuota": 1.5,
+     "p": 0.69,
+     "dato": "6,2 córners de Borussia Dortmund contra 4,2 del rival",
+     "nota": 0.7073052644421486,
      "partido": "FC Schalke 04–Borussia Dortmund",
      "hora": "2026-12-06T15:30",
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/174.png",
      "logo_v": "https://media.api-sports.io/football/teams/165.png"
-    },
-    {
-     "sel": "1570474|Total - Home|Over 0.5",
-     "texto": "Athletic Club marca",
-     "cuota": 1.4,
-     "p": 0.73,
-     "dato": "marca 1,6 por partido y el rival encaja 1,2",
-     "nota": 0.7207247701770583,
-     "partido": "Athletic Club–Real Madrid",
-     "hora": "2026-12-06T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/531.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png"
     },
     {
      "sel": "1552842|Away Player Shots|Raphael Le Guen - 1",
@@ -1401,14 +1359,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/106.png"
     },
     {
-     "sel": "1557506|Player Fouls Committed|Ezri Konsa - 1",
-     "texto": "Ezri Konsa: comete 1+ falta",
-     "cuota": 1.62,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (2-1-1-1-2-1)",
-     "nota": 1.0688,
-     "equipo": "Arsenal",
-     "lado": "V",
+     "sel": "1557506|Total Shots|Over 24.5",
+     "texto": "Más de 24,5 remates en el partido",
+     "cuota": 1.8,
+     "p": 0.686,
+     "dato": "27,1 remates de media entre los dos",
+     "nota": 0.7433861155629459,
      "partido": "Tottenham–Arsenal",
      "hora": "2026-12-06T17:30",
      "liga": "Premier League",
@@ -1444,6 +1400,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
+     "sel": "1552839|Away Player Shots|Axel Witsel - 1",
+     "texto": "Axel Witsel: 1+ remate",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,09 por 90' (0-2-1-1-1-1)",
+     "nota": 0.9460000000000001,
+     "equipo": "Nice",
+     "lado": "V",
+     "partido": "Marseille–Nice",
+     "hora": "2026-12-06T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/81.png",
+     "logo_v": "https://media.api-sports.io/football/teams/84.png"
+    },
+    {
      "sel": "1550217|Away Corners Over/Under|Over 2.5",
      "texto": "Parma: más de 2,5 córners",
      "cuota": 1.67,
@@ -1455,19 +1426,6 @@
      "liga": "Serie A",
      "logo_l": "https://media.api-sports.io/football/teams/489.png",
      "logo_v": "https://media.api-sports.io/football/teams/523.png"
-    },
-    {
-     "sel": "1552839|Away Corners Over/Under|Over 3.5",
-     "texto": "Nice: más de 3,5 córners",
-     "cuota": 1.67,
-     "p": 0.735,
-     "dato": "Nice saca 6,4 córners y el rival concede 3,6",
-     "nota": 0.8146774454293412,
-     "partido": "Marseille–Nice",
-     "hora": "2026-12-06T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/81.png",
-     "logo_v": "https://media.api-sports.io/football/teams/84.png"
     },
     {
      "sel": "1570475|Goalkeeper Saves|Alvaro Valles - 2",
@@ -1485,8 +1443,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 387.97,
-   "prob": 0.051
+   "cuota": 554.89,
+   "prob": 0.041
   },
   {
    "patas": [
@@ -1917,25 +1875,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/499.png"
     },
     {
-     "sel": "1552845|Total ShotOnGoal|Over 7.5",
-     "texto": "Más de 7,5 remates a puerta en el partido",
-     "cuota": 1.67,
-     "p": 0.699,
-     "dato": "9,2 remates a puerta de media entre los dos",
-     "nota": 0.7486658575847047,
-     "partido": "Estac Troyes–Lyon",
-     "hora": "2026-12-06T15:00",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/110.png",
-     "logo_v": "https://media.api-sports.io/football/teams/80.png"
-    },
-    {
-     "sel": "1575246|Corners 1x2|Away",
-     "texto": "Borussia Dortmund saca más córners",
-     "cuota": 1.5,
-     "p": 0.69,
-     "dato": "6,2 córners de Borussia Dortmund contra 4,2 del rival",
-     "nota": 0.7073052644421486,
+     "sel": "1575246|ShotOnTarget 1x2|Away",
+     "texto": "Borussia Dortmund remata más a puerta",
+     "cuota": 1.44,
+     "p": 0.702,
+     "dato": "5,3 remates a puerta de Borussia Dortmund contra 3,2 del rival",
+     "nota": 0.695063601464643,
      "partido": "FC Schalke 04–Borussia Dortmund",
      "hora": "2026-12-06T15:30",
      "liga": "Bundesliga",
@@ -1973,14 +1918,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/106.png"
     },
     {
-     "sel": "1557506|Player Fouls Committed|Mateus Fernandes - 2",
-     "texto": "Mateus Fernandes: comete 2+ faltas",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,58 por 90' (3-2-2-0-3-4)",
-     "nota": 0.9060000000000001,
-     "equipo": "Tottenham",
-     "lado": "L",
+     "sel": "1557506|Player Fouls Committed|Ezri Konsa - 1",
+     "texto": "Ezri Konsa: comete 1+ falta",
+     "cuota": 1.62,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (2-1-1-1-2-1)",
+     "nota": 1.0688,
+     "equipo": "Arsenal",
+     "lado": "V",
      "partido": "Tottenham–Arsenal",
      "hora": "2026-12-06T17:30",
      "liga": "Premier League",
@@ -2001,14 +1946,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/172.png"
     },
     {
-     "sel": "1550222|Player Fouls Committed|Enzo Ebosse - 1",
-     "texto": "Enzo Ebosse: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,28 por 90' (1-1-0-1-2-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Udinese",
-     "lado": "V",
+     "sel": "1550222|Total - Away|Over 0.5",
+     "texto": "Udinese marca",
+     "cuota": 1.73,
+     "p": 0.757,
+     "dato": "marca 1,5 por partido y el rival encaja 0,8",
+     "nota": 0.8652112125540329,
      "partido": "Juventus–Udinese",
      "hora": "2026-12-06T18:00",
      "liga": "Serie A",
@@ -2044,6 +1987,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/523.png"
     },
     {
+     "sel": "1552839|Away Corners Over/Under|Over 3.5",
+     "texto": "Nice: más de 3,5 córners",
+     "cuota": 1.67,
+     "p": 0.735,
+     "dato": "Nice saca 6,4 córners y el rival concede 3,6",
+     "nota": 0.8146774454293412,
+     "partido": "Marseille–Nice",
+     "hora": "2026-12-06T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/81.png",
+     "logo_v": "https://media.api-sports.io/football/teams/84.png"
+    },
+    {
      "sel": "1570475|Player Fouls Committed|Morten Hjulmand - 1",
      "texto": "Morten Hjulmand: comete 1+ falta",
      "cuota": 1.4,
@@ -2059,8 +2015,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 381.87,
-   "prob": 0.031
+   "cuota": 438.9,
+   "prob": 0.035
   },
   {
    "clave": "todo-2026-12-06-3",
@@ -2069,12 +2025,12 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550221|Away Corners Over/Under|Over 3.5",
-     "texto": "Torino: más de 3,5 córners",
-     "cuota": 1.62,
-     "p": 0.721,
-     "dato": "Torino saca 4,7 córners y el rival concede 5,1",
-     "nota": 0.7803857095754585,
+     "sel": "1550221|Shots.1x2|Home",
+     "texto": "Genoa remata más que el rival",
+     "cuota": 1.53,
+     "p": 0.765,
+     "dato": "16,9 remates de Genoa contra 12,4 del rival",
+     "nota": 0.8441416665235623,
      "partido": "Genoa–Torino",
      "hora": "2026-12-06T12:30",
      "liga": "Serie A",
@@ -2123,6 +2079,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/499.png"
     },
     {
+     "sel": "1557501|Away Team Total Cards|Over 1.5",
+     "texto": "Fulham ve 2 o más tarjetas",
+     "cuota": 1.53,
+     "p": 0.63,
+     "dato": "2,2 tarjetas de media para Fulham en este cruce",
+     "nota": 0.63,
+     "partido": "Everton–Fulham",
+     "hora": "2026-12-06T15:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/45.png",
+     "logo_v": "https://media.api-sports.io/football/teams/36.png",
+     "solo_todo": true
+    },
+    {
      "sel": "1575246|Player Fouls Committed|Waldemar Anton - 1",
      "texto": "Waldemar Anton: comete 1+ falta",
      "cuota": 1.44,
@@ -2168,6 +2138,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/106.png"
     },
     {
+     "sel": "1557506|Player Fouls Committed|Mateus Fernandes - 2",
+     "texto": "Mateus Fernandes: comete 2+ faltas",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 2,58 por 90' (3-2-2-0-3-4)",
+     "nota": 0.9060000000000001,
+     "equipo": "Tottenham",
+     "lado": "L",
+     "partido": "Tottenham–Arsenal",
+     "hora": "2026-12-06T17:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/47.png",
+     "logo_v": "https://media.api-sports.io/football/teams/42.png"
+    },
+    {
      "sel": "1575247|Player Fouls Committed|Finn Jeltsch - 1",
      "texto": "Finn Jeltsch: comete 1+ falta",
      "cuota": 1.5,
@@ -2183,25 +2168,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/172.png"
     },
     {
-     "sel": "1557506|Total Shots|Over 24.5",
-     "texto": "Más de 24,5 remates en el partido",
-     "cuota": 1.8,
-     "p": 0.686,
-     "dato": "27,1 remates de media entre los dos",
-     "nota": 0.7433861155629459,
-     "partido": "Tottenham–Arsenal",
-     "hora": "2026-12-06T17:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/47.png",
-     "logo_v": "https://media.api-sports.io/football/teams/42.png"
-    },
-    {
-     "sel": "1550222|Player Fouls Committed|James Abankwah - 1",
-     "texto": "James Abankwah: comete 1+ falta",
-     "cuota": 1.44,
+     "sel": "1550222|Player Fouls Committed|Enzo Ebosse - 1",
+     "texto": "Enzo Ebosse: comete 1+ falta",
+     "cuota": 1.53,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,94 por 90' (2-1-4-2-1-0)",
-     "nota": 0.864,
+     "dato": "cumple 5/6 siendo titular · 1,28 por 90' (1-1-0-1-2-2)",
+     "nota": 0.9060000000000001,
      "equipo": "Udinese",
      "lado": "V",
      "partido": "Juventus–Udinese",
@@ -2222,21 +2194,6 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/546.png",
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
-    },
-    {
-     "sel": "1552839|Away Player Shots|Axel Witsel - 1",
-     "texto": "Axel Witsel: 1+ remate",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,09 por 90' (0-2-1-1-1-1)",
-     "nota": 0.9460000000000001,
-     "equipo": "Nice",
-     "lado": "V",
-     "partido": "Marseille–Nice",
-     "hora": "2026-12-06T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/81.png",
-     "logo_v": "https://media.api-sports.io/football/teams/84.png"
     },
     {
      "sel": "1550217|Away Player Shots Total|Over 8.5",
@@ -2266,7 +2223,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 492.22,
+   "cuota": 371.3,
    "prob": 0.024
   },
   {
