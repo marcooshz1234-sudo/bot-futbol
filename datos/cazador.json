@@ -83,7 +83,7 @@
    "justa": 1.59,
    "ev": 0.019,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Famalicao",
@@ -92,18 +92,7 @@
    "texto": "Academico Viseu o empate",
    "cuota": 1.8,
    "justa": 1.8,
-   "ev": -0.0,
-   "fuente": "las otras casas",
-   "edad_h": 1.9
-  },
-  {
-   "local": "Alcione",
-   "visitante": "Pergolettese",
-   "inicio": "2026-12-06T17:30",
-   "texto": "Alcione marca 2 o más",
-   "cuota": 2.2,
-   "justa": 2.22,
-   "ev": -0.007,
+   "ev": 0.002,
    "fuente": "Pinnacle",
    "edad_h": 0.0
   },
@@ -116,7 +105,7 @@
    "justa": 1.59,
    "ev": -0.014,
    "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 2.2
   },
   {
    "local": "Famalicao",
@@ -127,11 +116,11 @@
    "justa": 1.95,
    "ev": -0.02,
    "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-06T17:08",
+  "hora": "2026-12-06T17:28",
   "revisadas": 0,
   "mejor": null
  },
