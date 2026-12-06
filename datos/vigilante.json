@@ -128,9 +128,14 @@
   "prensa-1570052-adb28d2c": "2026-12-06T00:28",
   "bucle-directo-2026120601": "2026-12-06T01:09",
   "bucle-cuotas_frescas-2026120601": "2026-12-06T01:09",
-  "prensa-1570475-f8ba4d38": "2026-12-06T01:22"
+  "prensa-1570475-f8ba4d38": "2026-12-06T01:22",
+  "foto-2026-12-06-verde-auto-2026-12-05-pick-seguro-4": "2026-12-06T01:32"
  },
  "abiertos": [
+  {
+   "clave": "foto-2026-12-06-verde-auto-2026-12-05-pick-seguro-4",
+   "t": "🖼️ Sale a las 01:33 y su foto no está hecha (o es vieja): PARA DENTRO SEÑORES ✅🤑"
+  },
   {
    "clave": "cuotabaja-2026-12-07-semana-europa",
    "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)"
@@ -156,24 +161,21 @@
    "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000)"
   },
   {
-   "clave": "prensa-1570475-f8ba4d38",
-   "t": "📰 Atletico Madrid–Real Betis: «1-2. Mijnans marca, se lesiona y el PSV gana en el 98 antes de recibir al Atlético Madrid» (www.abc.com.py) · tenemos 5 post(s) de este partido: pick-seguro-4, loca-th-1700-tapados, loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000"
-  },
-  {
    "clave": "prensa-1557506-028e1423",
    "t": "📰 Tottenham–Arsenal: «Nico Paz descarta al Arsenal» (Fichajes.net) · tenemos 3 post(s) de este partido: loca-th-0900-x100, loca-th-1600-x50, loca-th-1700-tapados"
-  },
-  {
-   "clave": "bucle-directo-2026120601",
-   "t": "🔧 El paso «directo» del bot ha fallado 4 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-06T01:22",
+ "revisado": "2026-12-06T01:32",
  "historial": [
+  {
+   "hora": "2026-12-06T01:32",
+   "t": "🖼️ Sale a las 01:33 y su foto no está hecha (o es vieja): PARA DENTRO SEÑORES ✅🤑",
+   "k": "foto-2026-12-06-verde-auto-2026-12-05-pick-seguro-4"
+  },
   {
    "hora": "2026-12-06T01:22",
    "t": "📰 Atletico Madrid–Real Betis: «1-2. Mijnans marca, se lesiona y el PSV gana en el 98 antes de recibir al Atlético Madrid» (www.abc.com.py) · tenemos 5 post(s) de este partido: pick-seguro-4, loca-th-1700-tapados, loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000",
@@ -468,11 +470,6 @@
    "hora": "2026-12-05T00:07",
    "t": "📰 Barcelona–Celta Vigo: «Van Dijk es ofrecido al Barcelona, que lidia con varias bajas en defensa» (懂球帝) · tenemos 2 post(s) de este partido: loca-th-0500-x50, loca-th-1900-reto",
    "k": "prensa-1570476-e8225d03"
-  },
-  {
-   "hora": "2026-12-04T23:47",
-   "t": "📰 Lille–Auxerre: «El Bayern tira de tercer portero con las bajas de Harry Kane, Jamal Musiala y Joshua Kimmich» (Lente Desportiva) · tenemos 1 post(s) de este partido: ganadores-ligue1",
-   "k": "prensa-1552838-HKane"
   }
  ]
 }
