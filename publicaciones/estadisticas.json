@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 22:56",
+ "actualizado": "2026-12-06 23:06",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 575,
-   "hoy": 5,
+   "seguidores": 574,
+   "hoy": 4,
    "serie": [
     569,
     574,
@@ -50,17 +50,17 @@
     575,
     573,
     570,
-    575
+    574
    ]
   }
  },
- "total": 5101,
- "total_hoy": 9,
+ "total": 5100,
+ "total_hoy": 8,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "23:00",
-  "dia": "2026-12-06",
-  "titulo": "Combi união de leiria – chaves"
+  "hora": "00:00",
+  "dia": "2026-12-07",
+  "titulo": "Partidos de hoy - ganadores"
  },
  "ayer": {
   "aciertos": 20,
@@ -338,22 +338,22 @@
    "instagram": 59,
    "threads": 4466,
    "facebook": 1,
-   "telegram": 575
+   "telegram": 574
   }
  },
  "tipos_instagram": {
+  "Cuota 3 (reel)": {
+   "posts": 2,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
-   "posts": 43,
+   "posts": 42,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
    "posts": 7,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Cuota 3 (reel)": {
-   "posts": 1,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },

@@ -4697,14 +4697,14 @@
   },
   "2026-12-06": {
     "dia": "2026-12-06",
-    "total": 21,
+    "total": 22,
     "cuentas": {
       "verde": 3,
       "rojo": 15,
       "pendiente": 3,
-      "sin_datos": 0,
+      "sin_datos": 1,
       "no_jugo": 0,
-      "sin_resolver": 3
+      "sin_resolver": 4
     },
     "combis": [
       {
@@ -4770,7 +4770,7 @@
       {
         "id": "2026-12-06-pick-seguro-4",
         "titulo": "David Hancko: 1+ remate",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.5
       },
       {
@@ -4832,13 +4832,19 @@
         "titulo": "🤑💸 LA MILLONARIA x263 🤑💸",
         "estado": "rojo",
         "cuota": null
+      },
+      {
+        "id": "2026-12-07-loca-th-noche-2300-escudos",
+        "titulo": "⚡ COMBI UNIÃO DE LEIRIA – CHAVES ⚡",
+        "estado": "pendiente",
+        "cuota": 3.66
       }
     ],
     "picks": {
-      "verde": 28,
-      "rojo": 21,
+      "verde": 30,
+      "rojo": 23,
       "total": 61
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 3 DE 18 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 🧨 COMBI POR 39,22 🧨 · 39,22\n❌ 🔥 COMBI EVERTON – FULHAM 🔥 · 3,48\n⏳ Kylian Mbappe (Real Madrid): 4+ tiros · 1,36 · pendiente\n✅ 🪜 Reto escalera · Día 1/7\n❌ 🔥 COMBI ESTAC TROYES – LYON 🔥 · 5,10\n❌ Más de 1,5 goles en la 2ª parte del Lazio–Atalanta · 1,67\n❌ ⚡ COMBI RENNES – STADE BRESTOIS 29 ⚡ · 6,79\n⏳ David Hancko: 1+ remate · 1,50 · pendiente\n❌ Vamos con la combi del domingo familia 🔥\n✅ 🚨 COMBI GETAFE – VALENCIA 🚨 · 2,65\n✅ El Valencia marca · 1,50\n❌ 💰🚀 LA DE x36,69 💰🚀 · 36,69\n⏳ Mikel Merino: 2+ remates · 1,73 · pendiente\n❌ 🃏 LA DE LOS TAPADOS 🃏 · 19,70\n❌ 🤑 COMBI x466 🤑\n❌ 💰🚀 COMBI POR 48,31 💰🚀 · 48,31\n❌ Más de 2,5 goles · 1,62\n❌ 🤑💸 LA MILLONARIA x263 🤑💸\n\n✅ 3 acertadas · ❌ 15 falladas · ⏳ 3 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 3 DE 18 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 🧨 COMBI POR 39,22 🧨 · 39,22\n❌ 🔥 COMBI EVERTON – FULHAM 🔥 · 3,48\n⏳ Kylian Mbappe (Real Madrid): 4+ tiros · 1,36 · pendiente\n✅ 🪜 Reto escalera · Día 1/7\n❌ 🔥 COMBI ESTAC TROYES – LYON 🔥 · 5,10\n❌ Más de 1,5 goles en la 2ª parte del Lazio–Atalanta · 1,67\n❌ ⚡ COMBI RENNES – STADE BRESTOIS 29 ⚡ · 6,79\n❔ David Hancko: 1+ remate · 1,50 · faltan datos\n❌ Vamos con la combi del domingo familia 🔥\n✅ 🚨 COMBI GETAFE – VALENCIA 🚨 · 2,65\n✅ El Valencia marca · 1,50\n❌ 💰🚀 LA DE x36,69 💰🚀 · 36,69\n⏳ Mikel Merino: 2+ remates · 1,73 · pendiente\n❌ 🃏 LA DE LOS TAPADOS 🃏 · 19,70\n❌ 🤑 COMBI x466 🤑\n❌ 💰🚀 COMBI POR 48,31 💰🚀 · 48,31\n❌ Más de 2,5 goles · 1,62\n❌ 🤑💸 LA MILLONARIA x263 🤑💸\n⏳ ⚡ COMBI UNIÃO DE LEIRIA – CHAVES ⚡ · 3,66 · pendiente\n\n✅ 3 acertadas · ❌ 15 falladas · ⏳ 4 sin resolver"
   }
 }
