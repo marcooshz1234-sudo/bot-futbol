@@ -1,38 +1,38 @@
 # Petrolul Ploiesti – Universitatea Craiova
 **Liga I** · Regular Season - 18 · 06/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 08:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 04:11_
+_Actualizadas: 06/12 15:16_
 
-- **1X2:** 1 **4.75**  ·  X **4.00**  ·  2 **1.53**
-- **Doble oportunidad:** 1X **2.25**  ·  12 **1.20**  ·  X2 **1.17**
+- **1X2:** 1 **4.20**  ·  X **3.75**  ·  2 **1.65**
+- **Doble oportunidad:** 1X **2.38**  ·  12 **1.20**  ·  X2 **1.14**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **12.00**
+    - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.25** · menos **3.75**
-    - 2,5: más **1.80** · menos **2.00**
-    - 3,5: más **3.00** · menos **1.36**
+    - 2,5: más **1.85** · menos **1.95**
+    - 3,5: más **3.25** · menos **1.33**
     - 4,5: más **6.00** · menos **1.12**
     - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.33** · menos **3.25**
+    - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **6.50** · menos **1.11**
+    - 2,5: más **7.00** · menos **1.10**
 - **Goles del local:**
     - 0,5: más **1.62** · menos **2.20**
     - 1,5: más **4.00** · menos **1.22**
     - 2,5: más **13.00** · menos **1.04**
 - **Goles del visitante:**
-    - 0,5: más **1.14** · menos **5.50**
+    - 0,5: más **1.12** · menos **6.00**
     - 1,5: más **1.67** · menos **2.10**
-    - 2,5: más **3.25** · menos **1.33**
-    - 3,5: más **7.00** · menos **1.10**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **6.50** · menos **1.11**
 - **Córners más/menos:**
-    - 8,5: más **1.91** · menos **1.80**
-- **Córners 1X2:** 1 **3.00**  ·  X **8.00**  ·  2 **1.53**
-- **1X2 descanso:** 1 **5.50**  ·  X **2.30**  ·  2 **2.10**
+    - 8,5: más **1.98** · menos **1.82**
+- **Córners 1X2:** 1 **2.88**  ·  X **7.50**  ·  2 **1.57**
+- **1X2 descanso:** 1 **5.50**  ·  X **2.30**  ·  2 **2.20**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.00** · menos **1.73**
@@ -40,16 +40,16 @@ _Actualizadas: 06/12 04:11_
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
 - **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
-- **To Win Either Half:** 1 **3.00**  ·  2 **1.33**
-- **To Score In Both Halves By Teams:** 1 **7.00**  ·  2 **2.50**
-- **Win Both Halves:** 1 **23.00**  ·  2 **4.00**
-- **Results/Both Teams Score:** Home/Yes **9.50**  ·  Draw/Yes **5.50**  ·  Away/Yes **3.50**  ·  Home/No **9.00**  ·  Draw/No **12.00**  ·  Away/No **2.62**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **2.40**
+- **To Win Either Half:** 1 **2.62**  ·  2 **1.40**
+- **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **2.75**
+- **Win Both Halves:** 1 **19.00**  ·  2 **5.00**
+- **Results/Both Teams Score:** Home/Yes **8.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **3.75**  ·  Home/No **8.00**  ·  Draw/No **12.00**  ·  Away/No **2.75**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.38**
 - **Home Corners Over/Under:**
-    - 3,5: más **2.00** · menos **1.73**
+    - 3,5: más **1.91** · menos **1.80**
 - **Away Corners Over/Under:**
-    - 4,5: más **1.73** · menos **2.00**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.40**  ·  Menos de 4 **2.10**
+    - 4,5: más **1.80** · menos **1.91**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.02**  ·  Menos de 4 **1.78**
 
 ## Estadísticas de equipo
 | | Petrolul Ploiesti (total) | Petrolul Ploiesti en casa | Universitatea Craiova (total) | Universitatea Craiova fuera |

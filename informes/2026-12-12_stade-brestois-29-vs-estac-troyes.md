@@ -1,7 +1,7 @@
 # Stade Brestois 29 – Estac Troyes
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Stade Francis-Le-Blé
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 08:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:28_

@@ -1,7 +1,7 @@
 # Preston – Middlesbrough
 **Championship** · Regular Season - 21 · 12/12/2026 13:30 (hora España) · Deepdale
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 08:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
 
 ## Cuotas Bet365
 _Actualizadas: 06/12 04:12_
@@ -52,41 +52,41 @@ _Actualizadas: 06/12 04:12_
 ## Estadísticas de equipo
 | | Preston (total) | Preston en casa | Middlesbrough (total) | Middlesbrough fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 11 | 22 | 11 |
-| Forma (últimos 5) | EVEVD | EVDED | EDVVE | DEDVV |
-| Balance | 3V 5E 12D | 2V 3E 6D | 12V 6E 4D | 4V 3E 4D |
+| Partidos analizados | 21 | 11 | 22 | 11 |
+| Forma (últimos 5) | EEVEV | EVDED | EDVVE | DEDVV |
+| Balance | 3V 6E 12D | 2V 3E 6D | 12V 6E 4D | 4V 3E 4D |
 | Goles a favor / partido | 1,00 | 0,91 | 1,77 | 1,45 |
-| Goles en contra / partido | 1,85 | 1,73 | 1,23 | 1,45 |
-| Goles a favor 1ª parte | 0,55 | 0,36 | 0,68 | 0,73 |
-| Goles a favor 2ª parte | 0,45 | 0,55 | 1,09 | 0,73 |
-| Goles en contra 1ª parte | 0,75 | 0,64 | 0,45 | 0,18 |
-| Goles en contra 2ª parte | 1,10 | 1,09 | 0,77 | 1,27 |
-| Más de 1,5 goles | 80% | 73% | 82% | 82% |
-| Más de 2,5 goles | 55% | 45% | 59% | 55% |
-| Más de 3,5 goles | 40% | 36% | 36% | 36% |
-| Ambos marcan | 60% | 64% | 59% | 55% |
+| Goles en contra / partido | 1,81 | 1,73 | 1,23 | 1,45 |
+| Goles a favor 1ª parte | 0,52 | 0,36 | 0,68 | 0,73 |
+| Goles a favor 2ª parte | 0,48 | 0,55 | 1,09 | 0,73 |
+| Goles en contra 1ª parte | 0,76 | 0,64 | 0,45 | 0,18 |
+| Goles en contra 2ª parte | 1,05 | 1,09 | 0,77 | 1,27 |
+| Más de 1,5 goles | 81% | 73% | 82% | 82% |
+| Más de 2,5 goles | 52% | 45% | 59% | 55% |
+| Más de 3,5 goles | 38% | 36% | 36% | 36% |
+| Ambos marcan | 62% | 64% | 59% | 55% |
 | Portería a cero | 10% | 9% | 27% | 18% |
-| Se queda sin marcar | 30% | 27% | 18% | 36% |
+| Se queda sin marcar | 29% | 27% | 18% | 36% |
 | xG a favor | 1,32 | 1,33 | 2,04 | 2,10 |
 | xG en contra | 1,66 | 1,53 | 0,94 | 0,95 |
 | Tiros / partido | 11,2 | 11,5 | 18,4 | 18,5 |
-| Tiros a puerta / partido | 2,5 | 2,5 | 5,7 | 5,3 |
-| Tiros recibidos | 18,4 | 17,3 | 10,5 | 11,2 |
-| Tiros a puerta recibidos | 5,2 | 5,2 | 3,4 | 3,9 |
+| Tiros a puerta / partido | 2,6 | 2,5 | 5,7 | 5,3 |
+| Tiros recibidos | 18,5 | 17,3 | 10,5 | 11,2 |
+| Tiros a puerta recibidos | 5,3 | 5,2 | 3,4 | 3,9 |
 | Posesión media % | 37 | 39 | 59 | 58 |
 | Córners a favor | 4,6 | 5,2 | 6,0 | 5,4 |
 | Córners en contra | 6,8 | 6,2 | 4,0 | 4,2 |
-| Córners a favor 1ª parte | 1,8 | 1,5 | 3,0 | 3,1 |
-| Córners a favor 2ª parte | 2,9 | 3,7 | 3,0 | 2,3 |
+| Córners a favor 1ª parte | 1,9 | 1,5 | 3,0 | 3,1 |
+| Córners a favor 2ª parte | 2,8 | 3,7 | 3,0 | 2,3 |
 | Córners totales del partido | 11,4 | 11,4 | 10,0 | 9,5 |
-| Córners totales 1ª parte | 4,5 | 4,2 | 4,9 | 5,0 |
-| Córners totales 2ª parte | 7,0 | 7,2 | 5,1 | 4,5 |
-| Más de 8,5 córners | 70% | 64% | 59% | 45% |
-| Más de 9,5 córners | 60% | 55% | 59% | 45% |
-| Más de 10,5 córners | 55% | 55% | 45% | 45% |
+| Córners totales 1ª parte | 4,6 | 4,2 | 4,9 | 5,0 |
+| Córners totales 2ª parte | 6,8 | 7,2 | 5,1 | 4,5 |
+| Más de 8,5 córners | 71% | 64% | 59% | 45% |
+| Más de 9,5 córners | 62% | 55% | 59% | 45% |
+| Más de 10,5 córners | 52% | 55% | 45% | 45% |
 | Faltas cometidas | 11,3 | 10,2 | 10,7 | 10,4 |
-| Faltas recibidas | 9,6 | 9,8 | 10,7 | 9,8 |
-| Amarillas propias | 2,2 | 2,4 | 1,5 | 1,6 |
+| Faltas recibidas | 9,4 | 9,8 | 10,7 | 9,8 |
+| Amarillas propias | 2,4 | 2,4 | 1,5 | 1,6 |
 | Amarillas del rival | 1,4 | 1,3 | 1,8 | 1,8 |
 | Rojas / partido | 0,10 | 0,09 | 0,00 | 0,00 |
 
@@ -94,11 +94,11 @@ _Actualizadas: 06/12 04:12_
 | Tramo | Goles Preston | Recibe Preston | Tarjetas Preston | Goles Middlesbrough | Recibe Middlesbrough | Tarjetas Middlesbrough |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 3 | 7 | 6 | 4 | 1 |
-| 16-30' | 4 | 4 | 6 | 2 | 2 | 4 |
-| 31-45' | 3 | 8 | 7 | 7 | 4 | 8 |
+| 16-30' | 4 | 5 | 7 | 2 | 2 | 4 |
+| 31-45' | 3 | 8 | 9 | 7 | 4 | 8 |
 | 46-60' | 1 | 6 | 9 | 7 | 8 | 7 |
-| 61-75' | 3 | 6 | 9 | 7 | 5 | 4 |
-| 76-90' | 5 | 10 | 10 | 10 | 4 | 9 |
+| 61-75' | 4 | 6 | 10 | 7 | 5 | 4 |
+| 76-90' | 5 | 10 | 11 | 10 | 4 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -116,35 +116,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Preston
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Championship | Burnley 1-1 Preston | fuera | 5-5 | 13 (3) - 22 (6) | 5-2 |
 | 2026-11-28 | Championship | Preston 1-1 Norwich | casa | 2-13 | 9 (3) - 30 (4) | 4-5 |
 | 2026-11-24 | Championship | Cardiff 0-4 Preston | fuera | 8-8 | 15 (6) - 15 (5) | 0-2 |
 | 2026-11-21 | Championship | West Ham 1-1 Preston | fuera | 2-14 | 8 (2) - 30 (4) | 3-2 |
 | 2026-11-07 | Championship | Preston 1-0 Southampton | casa | 3-9 | 15 (2) - 23 (8) | 5-0 |
 | 2026-11-03 | Championship | Preston 2-3 Sheffield Utd | casa | 3-3 | 6 (2) - 18 (5) | 1-0 |
-| 2026-10-31 | Championship | Stoke City 2-0 Preston | fuera | 7-9 | 3 (0) - 18 (6) | 2-2 |
 
 ## Jugadores de Preston
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| J. Thompson | M | 19 | 1595 | 2 | 1 | 11 | 0,6 | 4 | 0,2 | 27 | 31 | 1,6 | 4 | 0 |
-| A. Devine | M | 19 | 1416 | 2 | 2 | 21 | 1,1 | 5 | 0,3 | 11 | 12 | 0,6 | 1 | 0 |
+| J. Thompson | M | 20 | 1685 | 2 | 1 | 12 | 0,6 | 4 | 0,2 | 29 | 31 | 1,6 | 5 | 0 |
+| A. Devine | M | 20 | 1499 | 3 | 2 | 24 | 1,2 | 6 | 0,3 | 11 | 14 | 0,7 | 1 | 0 |
+| O. Offiah | D | 18 | 1384 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 16 | 9 | 0,5 | 1 | 0 |
 | D. Iversen | G | 15 | 1356 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
-| O. Offiah | D | 17 | 1294 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 15 | 9 | 0,5 | 1 | 0 |
+| A. Vukčević | D | 19 | 1248 | 0 | 2 | 2 | 0,1 | 1 | 0,1 | 9 | 8 | 0,4 | 4 | 0 |
+| A. Hughes | D | 15 | 1241 | 2 | 0 | 4 | 0,3 | 2 | 0,1 | 17 | 7 | 0,5 | 5 | 0 |
 | C. Lang | F | 20 | 1194 | 4 | 0 | 22 | 1,1 | 12 | 0,6 | 23 | 15 | 0,8 | 1 | 0 |
 | J. Storey | D | 16 | 1174 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 5 | 14 | 0,9 | 0 | 0 |
-| A. Vukčević | D | 18 | 1158 | 0 | 2 | 2 | 0,1 | 1 | 0,1 | 7 | 8 | 0,4 | 3 | 0 |
-| A. Hughes | D | 14 | 1151 | 2 | 0 | 4 | 0,3 | 2 | 0,1 | 16 | 7 | 0,5 | 4 | 0 |
 | L. Leroy | M | 15 | 1142 | 1 | 1 | 10 | 0,7 | 1 | 0,1 | 16 | 13 | 0,9 | 5 | 0 |
-| D. Burgzorg | F | 18 | 965 | 1 | 3 | 12 | 0,7 | 5 | 0,3 | 7 | 9 | 0,5 | 1 | 0 |
+| D. Burgzorg | F | 19 | 1055 | 1 | 3 | 12 | 0,6 | 5 | 0,3 | 8 | 9 | 0,5 | 1 | 0 |
 | S. Mills | M | 14 | 924 | 0 | 2 | 6 | 0,4 | 1 | 0,1 | 25 | 9 | 0,6 | 6 | 1 |
 | L. Lindsay | D | 11 | 813 | 1 | 0 | 6 | 0,5 | 2 | 0,2 | 13 | 10 | 0,9 | 3 | 0 |
-| H. Clarke | D | 10 | 715 | 0 | 0 | 8 | 0,8 | 1 | 0,1 | 10 | 3 | 0,3 | 4 | 0 |
-| T. Small | M | 14 | 648 | 1 | 0 | 8 | 0,6 | 1 | 0,1 | 6 | 0 | 0,0 | 2 | 0 |
-| A. Moran | M | 11 | 631 | 1 | 1 | 12 | 1,1 | 2 | 0,2 | 10 | 11 | 1,0 | 1 | 0 |
+| H. Clarke | M | 11 | 796 | 0 | 0 | 9 | 0,8 | 1 | 0,1 | 10 | 5 | 0,5 | 4 | 0 |
+| T. Small | M | 15 | 738 | 1 | 0 | 10 | 0,7 | 1 | 0,1 | 6 | 0 | 0,0 | 2 | 0 |
+| A. Moran | M | 12 | 721 | 1 | 1 | 16 | 1,3 | 4 | 0,3 | 11 | 13 | 1,1 | 2 | 0 |
 | J. Erabi | F | 15 | 579 | 2 | 0 | 13 | 0,9 | 6 | 0,4 | 6 | 8 | 0,5 | 2 | 0 |
+| L. Nicholls | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,5 | 0 | 0 |
 | Lewis Gibson | D | 8 | 525 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 4 | 10 | 1,2 | 1 | 1 |
 | J. Kenny | F | 8 | 466 | 2 | 0 | 18 | 2,2 | 5 | 0,6 | 4 | 3 | 0,4 | 0 | 0 |
-| L. Nicholls | G | 5 | 450 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,6 | 0 | 0 |
 | Ali McCann | M | 4 | 301 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 3 | 0,8 | 3 | 0 |
 
 ## Últimos partidos de Middlesbrough

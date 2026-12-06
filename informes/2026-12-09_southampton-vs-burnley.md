@@ -1,7 +1,7 @@
 # Southampton – Burnley
 **Championship** · Regular Season - 20 · 09/12/2026 21:00 (hora España) · St. Mary's Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 08:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
 
 ## Cuotas Bet365
 _Actualizadas: 06/12 04:12_
@@ -52,52 +52,52 @@ _Actualizadas: 06/12 04:12_
 ## Estadísticas de equipo
 | | Southampton (total) | Southampton en casa | Burnley (total) | Burnley fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 10 | 20 | 10 |
-| Forma (últimos 5) | DVEVD | VVVEV | VDEDE | VDEDV |
-| Balance | 11V 5E 5D | 8V 1E 1D | 2V 10E 8D | 2V 3E 5D |
-| Goles a favor / partido | 1,81 | 2,50 | 1,30 | 1,50 |
-| Goles en contra / partido | 1,14 | 0,90 | 1,80 | 2,10 |
-| Goles a favor 1ª parte | 0,71 | 0,90 | 0,70 | 1,00 |
-| Goles a favor 2ª parte | 1,10 | 1,60 | 0,60 | 0,50 |
-| Goles en contra 1ª parte | 0,52 | 0,30 | 0,70 | 0,80 |
+| Partidos analizados | 21 | 10 | 21 | 10 |
+| Forma (últimos 5) | DVEVD | VVVEV | EVDED | VDEDV |
+| Balance | 11V 5E 5D | 8V 1E 1D | 2V 11E 8D | 2V 3E 5D |
+| Goles a favor / partido | 1,81 | 2,50 | 1,29 | 1,50 |
+| Goles en contra / partido | 1,14 | 0,90 | 1,76 | 2,10 |
+| Goles a favor 1ª parte | 0,71 | 0,90 | 0,71 | 1,00 |
+| Goles a favor 2ª parte | 1,10 | 1,60 | 0,57 | 0,50 |
+| Goles en contra 1ª parte | 0,52 | 0,30 | 0,67 | 0,80 |
 | Goles en contra 2ª parte | 0,62 | 0,60 | 1,10 | 1,30 |
-| Más de 1,5 goles | 81% | 80% | 85% | 80% |
-| Más de 2,5 goles | 48% | 60% | 55% | 60% |
-| Más de 3,5 goles | 38% | 60% | 45% | 60% |
-| Ambos marcan | 67% | 60% | 75% | 70% |
-| Portería a cero | 29% | 40% | 20% | 30% |
-| Se queda sin marcar | 10% | 10% | 15% | 10% |
-| xG a favor | 1,73 | 2,07 | 1,34 | 1,58 |
-| xG en contra | 1,35 | 1,23 | 1,84 | 2,01 |
-| Tiros / partido | 15,3 | 14,9 | 13,6 | 14,1 |
-| Tiros a puerta / partido | 4,7 | 5,0 | 4,3 | 5,0 |
-| Tiros recibidos | 15,7 | 14,8 | 14,9 | 17,3 |
+| Más de 1,5 goles | 81% | 80% | 86% | 80% |
+| Más de 2,5 goles | 48% | 60% | 52% | 60% |
+| Más de 3,5 goles | 38% | 60% | 43% | 60% |
+| Ambos marcan | 67% | 60% | 76% | 70% |
+| Portería a cero | 29% | 40% | 19% | 30% |
+| Se queda sin marcar | 10% | 10% | 14% | 10% |
+| xG a favor | 1,73 | 2,07 | 1,36 | 1,58 |
+| xG en contra | 1,35 | 1,23 | 1,82 | 2,01 |
+| Tiros / partido | 15,3 | 14,9 | 14,0 | 14,1 |
+| Tiros a puerta / partido | 4,7 | 5,0 | 4,4 | 5,0 |
+| Tiros recibidos | 15,7 | 14,8 | 14,8 | 17,3 |
 | Tiros a puerta recibidos | 4,6 | 3,7 | 5,0 | 6,1 |
-| Posesión media % | 56 | 55 | 50 | 49 |
+| Posesión media % | 56 | 55 | 51 | 49 |
 | Córners a favor | 5,7 | 5,7 | 5,3 | 5,5 |
-| Córners en contra | 4,8 | 4,7 | 4,8 | 4,9 |
-| Córners a favor 1ª parte | 2,4 | 3,1 | 2,9 | 2,9 |
+| Córners en contra | 4,8 | 4,7 | 4,9 | 4,9 |
+| Córners a favor 1ª parte | 2,4 | 3,1 | 2,8 | 2,9 |
 | Córners a favor 2ª parte | 3,2 | 2,6 | 2,5 | 2,6 |
-| Córners totales del partido | 10,5 | 10,4 | 10,2 | 10,4 |
+| Córners totales del partido | 10,5 | 10,4 | 10,1 | 10,4 |
 | Córners totales 1ª parte | 4,7 | 5,3 | 5,0 | 4,9 |
-| Córners totales 2ª parte | 5,8 | 5,1 | 5,2 | 5,5 |
-| Más de 8,5 córners | 52% | 50% | 60% | 60% |
-| Más de 9,5 córners | 52% | 50% | 40% | 30% |
-| Más de 10,5 córners | 48% | 50% | 35% | 30% |
-| Faltas cometidas | 8,4 | 8,7 | 9,9 | 9,1 |
+| Córners totales 2ª parte | 5,8 | 5,1 | 5,1 | 5,5 |
+| Más de 8,5 córners | 52% | 50% | 62% | 60% |
+| Más de 9,5 córners | 52% | 50% | 43% | 30% |
+| Más de 10,5 córners | 48% | 50% | 33% | 30% |
+| Faltas cometidas | 8,4 | 8,7 | 9,8 | 9,1 |
 | Faltas recibidas | 13,3 | 12,6 | 9,8 | 8,8 |
 | Amarillas propias | 1,9 | 2,0 | 2,1 | 1,8 |
-| Amarillas del rival | 2,5 | 2,6 | 1,9 | 1,9 |
+| Amarillas del rival | 2,5 | 2,6 | 2,1 | 1,9 |
 | Rojas / partido | 0,05 | 0,10 | 0,05 | 0,10 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Southampton | Recibe Southampton | Tarjetas Southampton | Goles Burnley | Recibe Burnley | Tarjetas Burnley |
 |---|---|---|---|---|---|---|
 | 1-15' | 7 | 3 | 4 | 3 | 5 | 1 |
-| 16-30' | 2 | 5 | 5 | 7 | 3 | 4 |
+| 16-30' | 2 | 5 | 5 | 8 | 3 | 4 |
 | 31-45' | 6 | 3 | 5 | 4 | 6 | 5 |
-| 46-60' | 8 | 5 | 6 | 8 | 6 | 4 |
-| 61-75' | 4 | 3 | 10 | 1 | 10 | 10 |
+| 46-60' | 8 | 5 | 6 | 8 | 6 | 5 |
+| 61-75' | 4 | 3 | 10 | 1 | 11 | 11 |
 | 76-90' | 11 | 5 | 11 | 3 | 6 | 19 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -150,33 +150,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Burnley
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Championship | Burnley 1-1 Preston | casa | 5-5 | 22 (6) - 13 (3) | 2-5 |
 | 2026-11-28 | Championship | Millwall 0-1 Burnley | fuera | 6-10 | 10 (6) - 18 (4) | 3-2 |
 | 2026-11-25 | Championship | Burnley 0-2 Birmingham | casa | 9-7 | 13 (4) - 19 (8) | 5-2 |
 | 2026-11-22 | Championship | Burnley 2-2 Blackburn | casa | 4-2 | 12 (4) - 12 (3) | 4-3 |
 | 2026-11-07 | Championship | Cardiff 5-4 Burnley | fuera | 6-5 | 15 (8) - 25 (11) | 3-4 |
 | 2026-11-03 | Championship | QPR 1-1 Burnley | fuera | 1-8 | 4 (1) - 20 (5) | 2-1 |
-| 2026-10-31 | Championship | Burnley 0-0 Portsmouth | casa | 5-2 | 18 (4) - 5 (0) | 1-1 |
 
 ## Jugadores de Burnley
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| K. Walker | D | 18 | 1493 | 0 | 1 | 5 | 0,3 | 1 | 0,1 | 10 | 8 | 0,4 | 4 | 0 |
-| J. Laurent | M | 18 | 1457 | 1 | 1 | 16 | 0,9 | 6 | 0,3 | 31 | 12 | 0,7 | 7 | 1 |
-| L. Ramazani | M | 15 | 1179 | 5 | 1 | 33 | 2,2 | 14 | 0,9 | 23 | 15 | 1,0 | 3 | 0 |
+| K. Walker | D | 19 | 1583 | 0 | 1 | 5 | 0,3 | 1 | 0,1 | 11 | 8 | 0,4 | 4 | 0 |
+| J. Laurent | M | 19 | 1547 | 1 | 1 | 18 | 0,9 | 7 | 0,4 | 32 | 12 | 0,6 | 7 | 1 |
+| L. Ramazani | M | 16 | 1269 | 5 | 1 | 42 | 2,6 | 16 | 1,0 | 23 | 16 | 1,0 | 3 | 0 |
 | Max Alleyne | D | 14 | 1178 | 0 | 1 | 2 | 0,1 | 1 | 0,1 | 7 | 7 | 0,5 | 2 | 0 |
-| Lucas Pires | D | 15 | 1046 | 0 | 5 | 7 | 0,5 | 1 | 0,1 | 8 | 5 | 0,3 | 3 | 0 |
+| Lucas Pires | D | 16 | 1136 | 0 | 6 | 8 | 0,5 | 1 | 0,1 | 9 | 5 | 0,3 | 3 | 0 |
+| M. Weiß | G | 12 | 1087 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | Igor | D | 12 | 1045 | 0 | 3 | 4 | 0,3 | 1 | 0,1 | 8 | 3 | 0,2 | 2 | 0 |
-| M. Weiß | G | 11 | 997 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| R. Hatate | M | 14 | 894 | 1 | 3 | 7 | 0,5 | 1 | 0,1 | 11 | 11 | 0,8 | 2 | 0 |
-| Z. Amdouni | F | 15 | 824 | 3 | 1 | 22 | 1,5 | 9 | 0,6 | 13 | 11 | 0,7 | 0 | 0 |
+| R. Hatate | M | 15 | 967 | 2 | 3 | 9 | 0,6 | 2 | 0,1 | 12 | 14 | 0,9 | 3 | 0 |
+| Z. Amdouni | F | 16 | 856 | 3 | 1 | 26 | 1,6 | 10 | 0,6 | 13 | 12 | 0,8 | 0 | 0 |
+| H. Ekdal | D | 13 | 834 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 7 | 11 | 0,8 | 1 | 0 |
 | G. Coudert | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 1 | 0 |
-| H. Ekdal | D | 12 | 808 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 7 | 11 | 0,9 | 1 | 0 |
+| A. Ahmedhodžić | D | 9 | 764 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 5 | 6 | 0,7 | 1 | 0 |
 | J. Bruun Larsen | M | 11 | 711 | 2 | 2 | 9 | 0,8 | 6 | 0,5 | 1 | 6 | 0,5 | 0 | 0 |
 | O. Sonne | D | 13 | 709 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 8 | 5 | 0,4 | 3 | 0 |
+| A. Ramsey | M | 14 | 699 | 1 | 0 | 17 | 1,2 | 7 | 0,5 | 8 | 9 | 0,6 | 1 | 0 |
 | C. Roberts | D | 10 | 685 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 7 | 9 | 0,9 | 0 | 0 |
-| A. Ramsey | M | 13 | 682 | 1 | 0 | 17 | 1,3 | 7 | 0,5 | 8 | 8 | 0,6 | 1 | 0 |
 | M. Edwards | F | 15 | 677 | 2 | 1 | 17 | 1,1 | 6 | 0,4 | 6 | 11 | 0,7 | 2 | 0 |
-| A. Ahmedhodžić | D | 8 | 674 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 5 | 4 | 0,5 | 1 | 0 |
 | U. Raghouber | M | 14 | 670 | 1 | 0 | 6 | 0,4 | 2 | 0,1 | 8 | 9 | 0,6 | 3 | 0 |
-| A. Hountondji | M | 12 | 550 | 2 | 0 | 16 | 1,3 | 9 | 0,8 | 3 | 2 | 0,2 | 0 | 0 |
-| D. Satpaev | M | 7 | 388 | 0 | 0 | 7 | 1,0 | 4 | 0,6 | 2 | 4 | 0,6 | 0 | 0 |
+| A. Hountondji | F | 13 | 608 | 2 | 0 | 17 | 1,3 | 9 | 0,7 | 3 | 2 | 0,2 | 0 | 0 |
+| J. Cullen | M | 7 | 425 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 6 | 11 | 1,6 | 3 | 0 |

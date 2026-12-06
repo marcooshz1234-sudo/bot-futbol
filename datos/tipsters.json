@@ -7991,7 +7991,12 @@
    "Ataque en buena forma: unos 2,5 goles por jornada en Liga"
   ],
   "argumento_propio": true,
-  "combinada": "-1001468963672/47852"
+  "combinada": "-1001468963672/47852",
+  "partido_id": 1570474,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.585
+  }
  },
  {
   "tipster": "STAKE REAL | JB APUESTAS",
@@ -8011,7 +8016,12 @@
    "El Athletic tira bastante en casa, así que Courtois tendrá trabajo; Huijsen saca el balón y recibe faltas"
   ],
   "argumento_propio": true,
-  "combinada": "-1001938149766/13351"
+  "combinada": "-1001938149766/13351",
+  "partido_id": 1570474,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.129
+  }
  },
  {
   "tipster": "ICARDI | PICKS",
@@ -8029,7 +8039,12 @@
    "Central que va bien de cabeza y ha rematado en 4 de sus últimos 5 partidos",
    "La Lazio busca mucho el remate de cabeza y la Atalanta concede bastantes por arriba"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1550223,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.581
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8048,7 +8063,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2542"
+  "combinada": "-1004443249454/2542",
+  "partido_id": 1557504,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.091
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8067,7 +8087,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2542"
+  "combinada": "-1004443249454/2542",
+  "partido_id": 1557501,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.091
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8086,7 +8111,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2544"
+  "combinada": "-1004443249454/2544",
+  "partido_id": 1550223,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.222
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8105,7 +8135,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2544"
+  "combinada": "-1004443249454/2544",
+  "partido_id": 1557501,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.16
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8124,7 +8159,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2544"
+  "combinada": "-1004443249454/2544",
+  "partido_id": 1557504,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.267
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8143,7 +8183,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2546"
+  "combinada": "-1004443249454/2546",
+  "partido_id": 1552845,
+  "analisis": {
+   "liga": "Ligue 1",
+   "prob_cuota": 0.167
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8162,7 +8207,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2546"
+  "combinada": "-1004443249454/2546",
+  "partido_id": 1550223,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.2
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8181,7 +8231,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2546"
+  "combinada": "-1004443249454/2546",
+  "partido_id": 1557504,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.143
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8200,7 +8255,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2548"
+  "combinada": "-1004443249454/2548",
+  "partido_id": 1550223,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.083
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8219,7 +8279,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2548"
+  "combinada": "-1004443249454/2548",
+  "partido_id": 1552845,
+  "analisis": {
+   "liga": "Ligue 1",
+   "prob_cuota": 0.114
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8238,7 +8303,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2550"
+  "combinada": "-1004443249454/2550",
+  "partido_id": 1557501,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.382
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8257,7 +8327,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2550"
+  "combinada": "-1004443249454/2550",
+  "partido_id": 1557504,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.426
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8276,7 +8351,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2550"
+  "combinada": "-1004443249454/2550",
+  "partido_id": 1552845,
+  "analisis": {
+   "liga": "Ligue 1",
+   "prob_cuota": 0.312
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8295,7 +8375,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2550"
+  "combinada": "-1004443249454/2550",
+  "partido_id": 1550223,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.488
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8314,7 +8399,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2552"
+  "combinada": "-1004443249454/2552",
+  "partido_id": 1557504,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.125
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8333,7 +8423,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2552"
+  "combinada": "-1004443249454/2552",
+  "partido_id": 1550223,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.121
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8352,7 +8447,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2554"
+  "combinada": "-1004443249454/2554",
+  "partido_id": 1557504,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.333
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8371,7 +8471,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2554"
+  "combinada": "-1004443249454/2554",
+  "partido_id": 1550223,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.25
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8390,7 +8495,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2554"
+  "combinada": "-1004443249454/2554",
+  "partido_id": 1557501,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.231
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8409,7 +8519,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2556"
+  "combinada": "-1004443249454/2556",
+  "partido_id": 1550223,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.108
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8428,7 +8543,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2556"
+  "combinada": "-1004443249454/2556",
+  "partido_id": 1557501,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.138
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8447,7 +8567,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2558"
+  "combinada": "-1004443249454/2558",
+  "partido_id": 1550223,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.133
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8466,7 +8591,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2558"
+  "combinada": "-1004443249454/2558",
+  "partido_id": 1557504,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.267
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8485,7 +8615,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2558"
+  "combinada": "-1004443249454/2558",
+  "partido_id": 1557501,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.25
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8504,7 +8639,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2562"
+  "combinada": "-1004443249454/2562",
+  "partido_id": 1557501,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.167
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8523,7 +8663,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2562"
+  "combinada": "-1004443249454/2562",
+  "partido_id": 1550223,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.267
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8542,7 +8687,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2562"
+  "combinada": "-1004443249454/2562",
+  "partido_id": 1557504,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.333
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8561,7 +8711,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2560"
+  "combinada": "-1004443249454/2560",
+  "partido_id": 1557504,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.267
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8580,7 +8735,12 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2560"
+  "combinada": "-1004443249454/2560",
+  "partido_id": 1557501,
+  "analisis": {
+   "liga": "Premier League",
+   "prob_cuota": 0.25
+  }
  },
  {
   "tipster": "Messi apuestas",
@@ -8599,6 +8759,11 @@
    "Todo tiene que salir en partidos distintos"
   ],
   "argumento_propio": true,
-  "combinada": "-1004443249454/2560"
+  "combinada": "-1004443249454/2560",
+  "partido_id": 1550223,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.286
+  }
  }
 ]

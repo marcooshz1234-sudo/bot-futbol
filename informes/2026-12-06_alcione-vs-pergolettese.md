@@ -1,10 +1,10 @@
 # Alcione – Pergolettese
 **Serie C** · Girone A - 17 · 06/12/2026 17:30 (hora España) · Stadio Ferruccio
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 08:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 04:11_
+_Actualizadas: 06/12 15:15_
 
 - **1X2:** 1 **1.95**  ·  X **3.30**  ·  2 **3.25**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.25**  ·  X2 **1.70**
@@ -12,9 +12,9 @@ _Actualizadas: 06/12 04:11_
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **8.50**
     - 1,5: más **1.30** · menos **3.40**
-    - 2,5: más **1.95** · menos **1.85**
+    - 2,5: más **2.00** · menos **1.80**
     - 3,5: más **3.40** · menos **1.30**
-    - 4,5: más **6.00** · menos **1.11**
+    - 4,5: más **6.50** · menos **1.10**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.40** · menos **2.75**
     - 1,5: más **3.00** · menos **1.36**
@@ -30,7 +30,8 @@ _Actualizadas: 06/12 04:11_
     - 2,5: más **7.50** · menos **1.07**
 - **Córners más/menos:**
     - 7,5: más **1.67** · menos **2.10**
-    - 8: más **1.90** · menos **1.90**
+    - 8: más **1.78** · menos **2.02**
+    - 8,5: más **2.00** · menos **1.73**
 - **1X2 descanso:** 1 **2.62**  ·  X **2.10**  ·  2 **4.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.28** · menos **3.50**
@@ -44,7 +45,7 @@ _Actualizadas: 06/12 04:11_
 - **Win Both Halves:** 1 **6.50**  ·  2 **15.00**
 - **Results/Both Teams Score:** Home/Yes **4.50**  ·  Draw/Yes **5.00**  ·  Away/Yes **7.00**  ·  Home/No **3.40**  ·  Draw/No **9.50**  ·  Away/No **5.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.20**
-- **Total Corners (1st Half):** Más de 3.5 **1.80**  ·  Menos de 3.5 **2.00**  ·  Exactamente 4 **5.00**  ·  Más de 4 **2.75**  ·  Menos de 4 **1.95**
+- **Total Corners (1st Half):** Más de 3.5 **1.72**  ·  Menos de 3.5 **2.08**  ·  Exactamente 4 **5.00**  ·  Más de 4 **2.75**  ·  Menos de 4 **1.95**
 
 ## Estadísticas de equipo
 | | Alcione (total) | Alcione en casa | Pergolettese (total) | Pergolettese fuera |

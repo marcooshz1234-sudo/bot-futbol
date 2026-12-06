@@ -1,7 +1,7 @@
 # Liverpool – FC Porto
 **Champions League** · League Stage - 6 · 09/12/2026 21:00 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 08:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:24_

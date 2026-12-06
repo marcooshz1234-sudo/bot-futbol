@@ -1,7 +1,7 @@
 # Inter – Torino
 **Serie A** · Regular Season - 15 · 13/12/2026 15:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 08:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:27_
@@ -56,53 +56,53 @@ _Actualizadas: 05/12 15:27_
 ## Estadísticas de equipo
 | | Inter (total) | Inter en casa | Torino (total) | Torino fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 11 | 15 | 6 |
-| Forma (últimos 5) | EVVVE | VVVVV | DDEDD | DDVEV |
-| Balance | 14V 3E 3D | 10V 0E 1D | 5V 2E 8D | 2V 1E 3D |
-| Goles a favor / partido | 2,55 | 2,73 | 1,13 | 1,17 |
-| Goles en contra / partido | 1,35 | 1,00 | 1,40 | 1,17 |
-| Goles a favor 1ª parte | 1,05 | 1,18 | 0,47 | 0,50 |
-| Goles a favor 2ª parte | 1,50 | 1,55 | 0,67 | 0,67 |
-| Goles en contra 1ª parte | 0,85 | 0,36 | 0,47 | 0,33 |
-| Goles en contra 2ª parte | 0,50 | 0,64 | 0,93 | 0,83 |
-| Más de 1,5 goles | 85% | 82% | 80% | 83% |
-| Más de 2,5 goles | 70% | 64% | 53% | 50% |
-| Más de 3,5 goles | 50% | 45% | 13% | 0% |
-| Ambos marcan | 55% | 45% | 60% | 50% |
-| Portería a cero | 45% | 55% | 13% | 17% |
-| Se queda sin marcar | 0% | 0% | 27% | 33% |
-| xG a favor | 2,53 | 2,54 | 1,17 | 0,97 |
-| xG en contra | 1,42 | 1,26 | 1,50 | 1,62 |
-| Tiros / partido | 20,2 | 20,6 | 11,3 | 10,7 |
-| Tiros a puerta / partido | 6,7 | 6,7 | 3,5 | 3,2 |
-| Tiros recibidos | 11,7 | 10,4 | 15,8 | 18,5 |
-| Tiros a puerta recibidos | 4,2 | 3,6 | 5,0 | 6,7 |
-| Posesión media % | 59 | 58 | 51 | 54 |
-| Córners a favor | 6,2 | 5,9 | 4,1 | 4,7 |
-| Córners en contra | 3,9 | 3,5 | 5,2 | 4,8 |
-| Córners a favor 1ª parte | 3,0 | 3,0 | 2,1 | 2,7 |
-| Córners a favor 2ª parte | 3,2 | 2,9 | 2,1 | 2,0 |
-| Córners totales del partido | 10,1 | 9,4 | 9,3 | 9,5 |
-| Córners totales 1ª parte | 4,8 | 4,8 | 4,6 | 4,3 |
-| Córners totales 2ª parte | 5,3 | 4,5 | 4,7 | 5,2 |
-| Más de 8,5 córners | 65% | 55% | 47% | 33% |
-| Más de 9,5 córners | 45% | 36% | 33% | 33% |
-| Más de 10,5 córners | 45% | 36% | 33% | 33% |
-| Faltas cometidas | 9,5 | 9,1 | 10,8 | 11,2 |
-| Faltas recibidas | 9,9 | 10,0 | 11,7 | 12,8 |
-| Amarillas propias | 1,6 | 1,5 | 0,9 | 1,7 |
-| Amarillas del rival | 1,7 | 1,5 | 1,2 | 1,5 |
+| Partidos analizados | 20 | 11 | 16 | 7 |
+| Forma (últimos 5) | EVVVE | VVVVV | EDDED | EDDVE |
+| Balance | 14V 3E 3D | 10V 0E 1D | 5V 3E 8D | 2V 2E 3D |
+| Goles a favor / partido | 2,55 | 2,73 | 1,19 | 1,29 |
+| Goles en contra / partido | 1,35 | 1,00 | 1,44 | 1,29 |
+| Goles a favor 1ª parte | 1,05 | 1,18 | 0,50 | 0,57 |
+| Goles a favor 2ª parte | 1,50 | 1,55 | 0,69 | 0,71 |
+| Goles en contra 1ª parte | 0,85 | 0,36 | 0,50 | 0,43 |
+| Goles en contra 2ª parte | 0,50 | 0,64 | 0,94 | 0,86 |
+| Más de 1,5 goles | 85% | 82% | 81% | 86% |
+| Más de 2,5 goles | 70% | 64% | 56% | 57% |
+| Más de 3,5 goles | 50% | 45% | 19% | 14% |
+| Ambos marcan | 55% | 45% | 62% | 57% |
+| Portería a cero | 45% | 55% | 12% | 14% |
+| Se queda sin marcar | 0% | 0% | 25% | 29% |
+| xG a favor | 2,53 | 2,54 | 1,18 | 1,03 |
+| xG en contra | 1,42 | 1,26 | 1,46 | 1,52 |
+| Tiros / partido | 20,2 | 20,6 | 11,5 | 11,3 |
+| Tiros a puerta / partido | 6,7 | 6,7 | 3,5 | 3,3 |
+| Tiros recibidos | 11,7 | 10,4 | 15,6 | 17,6 |
+| Tiros a puerta recibidos | 4,2 | 3,6 | 4,9 | 6,1 |
+| Posesión media % | 59 | 58 | 51 | 53 |
+| Córners a favor | 6,2 | 5,9 | 4,0 | 4,3 |
+| Córners en contra | 3,9 | 3,5 | 5,2 | 4,9 |
+| Córners a favor 1ª parte | 3,0 | 3,0 | 2,1 | 2,6 |
+| Córners a favor 2ª parte | 3,2 | 2,9 | 1,9 | 1,7 |
+| Córners totales del partido | 10,1 | 9,4 | 9,2 | 9,1 |
+| Córners totales 1ª parte | 4,8 | 4,8 | 4,5 | 4,1 |
+| Córners totales 2ª parte | 5,3 | 4,5 | 4,7 | 5,0 |
+| Más de 8,5 córners | 65% | 55% | 44% | 29% |
+| Más de 9,5 córners | 45% | 36% | 31% | 29% |
+| Más de 10,5 córners | 45% | 36% | 31% | 29% |
+| Faltas cometidas | 9,5 | 9,1 | 10,9 | 11,3 |
+| Faltas recibidas | 9,9 | 10,0 | 11,8 | 12,9 |
+| Amarillas propias | 1,6 | 1,5 | 1,1 | 1,9 |
+| Amarillas del rival | 1,7 | 1,5 | 1,2 | 1,4 |
 | Rojas / partido | 0,05 | 0,09 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Inter | Recibe Inter | Tarjetas Inter | Goles Torino | Recibe Torino | Tarjetas Torino |
 |---|---|---|---|---|---|---|
-| 1-15' | 6 | 7 | 4 | 2 | 1 | 0 |
-| 16-30' | 6 | 6 | 4 | 2 | 0 | 3 |
-| 31-45' | 9 | 4 | 7 | 3 | 7 | 4 |
+| 1-15' | 6 | 7 | 4 | 3 | 1 | 0 |
+| 16-30' | 6 | 6 | 4 | 2 | 0 | 4 |
+| 31-45' | 9 | 4 | 7 | 3 | 8 | 5 |
 | 46-60' | 9 | 2 | 4 | 1 | 3 | 1 |
-| 61-75' | 5 | 4 | 6 | 6 | 4 | 4 |
-| 76-90' | 16 | 4 | 8 | 4 | 7 | 2 |
+| 61-75' | 5 | 4 | 6 | 6 | 5 | 5 |
+| 76-90' | 16 | 4 | 8 | 5 | 7 | 2 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -154,33 +154,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Torino
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Serie A | Genoa 2-2 Torino | fuera | 2-5 | 15 (4) - 12 (3) | 3-1 |
 | 2026-11-28 | Serie A | Torino 1-2 Lazio | casa | 3-8 | 12 (7) - 20 (4) | 1-0 |
 | 2026-11-21 | Serie A | Napoli 1-0 Torino | fuera | 5-8 | 12 (2) - 22 (10) | 1-2 |
 | 2026-11-07 | Serie A | Torino 1-1 Lecce | casa | 4-5 | 10 (3) - 6 (2) | 0-2 |
 | 2026-11-01 | Serie A | Frosinone 2-0 Torino | fuera | 7-7 | 12 (3) - 20 (8) | 3-1 |
 | 2026-10-27 | Serie A | Torino 1-3 Como | casa | 5-6 | 11 (5) - 18 (5) | 1-0 |
-| 2026-10-23 | Serie A | Torino 3-2 Monza | casa | 3-4 | 17 (7) - 7 (3) | 1-0 |
 
 ## Jugadores de Torino
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Saúl Coco | D | 15 | 1300 | 0 | 0 | 8 | 0,5 | 1 | 0,1 | 10 | 15 | 1,0 | 2 | 0 |
-| P. Comuzzo | D | 14 | 1213 | 1 | 1 | 9 | 0,6 | 3 | 0,2 | 14 | 2 | 0,1 | 2 | 0 |
-| G. Simeone | F | 15 | 1130 | 4 | 1 | 32 | 2,1 | 12 | 0,8 | 11 | 24 | 1,6 | 0 | 0 |
-| N. Vlašić | M | 15 | 1116 | 1 | 0 | 12 | 0,8 | 5 | 0,3 | 11 | 9 | 0,6 | 0 | 0 |
-| Lucas Perri | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Saúl Coco | D | 16 | 1390 | 0 | 0 | 9 | 0,6 | 2 | 0,1 | 10 | 16 | 1,0 | 2 | 0 |
+| P. Comuzzo | D | 15 | 1303 | 1 | 2 | 11 | 0,7 | 3 | 0,2 | 15 | 2 | 0,1 | 2 | 0 |
+| G. Simeone | F | 16 | 1196 | 4 | 1 | 32 | 2,0 | 12 | 0,8 | 11 | 28 | 1,8 | 0 | 0 |
+| N. Vlašić | M | 16 | 1182 | 1 | 0 | 14 | 0,9 | 5 | 0,3 | 11 | 9 | 0,6 | 0 | 0 |
+| Lucas Perri | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | A. Cacciamani | D | 14 | 1064 | 0 | 1 | 6 | 0,4 | 1 | 0,1 | 11 | 23 | 1,6 | 0 | 0 |
-| A. Ismajli | D | 13 | 921 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 5 | 0,4 | 2 | 0 |
-| G. Gineitis | M | 14 | 798 | 0 | 3 | 6 | 0,4 | 2 | 0,1 | 17 | 15 | 1,1 | 2 | 0 |
-| C. Adams | M | 12 | 797 | 5 | 0 | 17 | 1,4 | 8 | 0,7 | 5 | 8 | 0,7 | 0 | 0 |
+| A. Ismajli | D | 14 | 966 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 7 | 6 | 0,4 | 2 | 0 |
+| C. Adams | F | 13 | 887 | 5 | 0 | 21 | 1,6 | 9 | 0,7 | 7 | 8 | 0,6 | 0 | 0 |
+| G. Gineitis | D | 15 | 843 | 0 | 3 | 6 | 0,4 | 2 | 0,1 | 19 | 17 | 1,1 | 3 | 0 |
+| R. Mandragora | M | 9 | 727 | 1 | 1 | 11 | 1,2 | 6 | 0,7 | 14 | 12 | 1,3 | 1 | 0 |
+| R. Belghali | D | 11 | 670 | 1 | 3 | 5 | 0,5 | 3 | 0,3 | 12 | 1 | 0,1 | 2 | 0 |
 | K. Fitz-Jim | M | 9 | 660 | 1 | 1 | 3 | 0,3 | 1 | 0,1 | 2 | 6 | 0,7 | 0 | 0 |
-| R. Belghali | M | 10 | 638 | 1 | 3 | 5 | 0,5 | 3 | 0,3 | 11 | 0 | 0,0 | 2 | 0 |
-| R. Mandragora | M | 8 | 637 | 1 | 1 | 11 | 1,4 | 6 | 0,8 | 12 | 12 | 1,5 | 0 | 0 |
 | Daniel Bragança | M | 11 | 612 | 1 | 0 | 6 | 0,5 | 1 | 0,1 | 7 | 11 | 1,0 | 1 | 0 |
 | E. Cömert | D | 6 | 422 | 0 | 1 | 1 | 0,2 | 0 | 0,0 | 4 | 3 | 0,5 | 0 | 0 |
-| N. Fortini | D | 7 | 373 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 7 | 1,0 | 0 | 0 |
-| C. Casadei | M | 6 | 297 | 0 | 0 | 4 | 0,7 | 1 | 0,2 | 6 | 3 | 0,5 | 0 | 0 |
+| N. Fortini | M | 8 | 418 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 7 | 0,9 | 0 | 0 |
+| C. Casadei | M | 7 | 387 | 1 | 0 | 7 | 1,0 | 2 | 0,3 | 7 | 4 | 0,6 | 0 | 0 |
+| N. Patterson | M | 7 | 358 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 6 | 3 | 0,4 | 1 | 0 |
 | S. Kulenović | F | 11 | 271 | 2 | 0 | 5 | 0,5 | 3 | 0,3 | 8 | 1 | 0,1 | 1 | 0 |
 | Diego Mascardi | G | 3 | 270 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| N. Patterson | D | 6 | 268 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 6 | 2 | 0,3 | 1 | 0 |
-| Z. Aboukhlal | F | 9 | 204 | 0 | 0 | 9 | 1,0 | 3 | 0,3 | 5 | 5 | 0,6 | 1 | 0 |
+| G. Oristanio | M | 7 | 208 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 8 | 4 | 0,6 | 1 | 0 |

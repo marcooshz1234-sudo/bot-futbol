@@ -17332,7 +17332,8 @@
   "movimiento": null,
   "ventaja": 0.163,
   "prob_aprendida": 0.525,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-1"
  },
  "1550223|Player Fouls Committed|Nicola Zalewski - 1": {
   "partido_id": 1550223,
@@ -17522,16 +17523,16 @@
   "opcion": "Over 0.5",
   "tipo": "tarjetas",
   "texto": "AC Milan ve más de 0,5 tarjetas",
-  "cuota": 1.57,
+  "cuota": 1.53,
   "frecuencia": 0.842,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.163,
-  "movimiento": null,
-  "ventaja": 0.205,
-  "prob_aprendida": 0.618,
+  "valor_mercado": 0.055,
+  "movimiento": -0.025,
+  "ventaja": 0.189,
+  "prob_aprendida": 0.617,
   "acierto": null
  },
  "1608391|Both Teams Score|Yes": {
@@ -17594,10 +17595,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.006,
+  "valor_mercado": 0.032,
   "movimiento": null,
   "ventaja": 0.216,
-  "prob_aprendida": 0.627,
+  "prob_aprendida": 0.622,
   "acierto": null
  },
  "1570010|Away Corners Over/Under|Over 3.5": {
@@ -17753,7 +17754,7 @@
   "valor_mercado": 0.018,
   "movimiento": null,
   "ventaja": 0.251,
-  "prob_aprendida": 0.604,
+  "prob_aprendida": 0.605,
   "acierto": null
  },
  "1570489|Total - Home|Over 0.5": {
@@ -17775,7 +17776,7 @@
   "valor_mercado": -0.019,
   "movimiento": null,
   "ventaja": 0.213,
-  "prob_aprendida": 0.646,
+  "prob_aprendida": 0.647,
   "acierto": null
  },
  "1570488|Both Teams Score|Yes": {
@@ -17797,7 +17798,7 @@
   "valor_mercado": 0.012,
   "movimiento": null,
   "ventaja": 0.162,
-  "prob_aprendida": 0.597,
+  "prob_aprendida": 0.598,
   "acierto": null
  },
  "1563320|Match Winner|Away": {
@@ -17819,7 +17820,7 @@
   "valor_mercado": -0.004,
   "movimiento": null,
   "ventaja": 0.265,
-  "prob_aprendida": 0.534,
+  "prob_aprendida": 0.535,
   "acierto": null
  },
  "1636297|To Win Either Half|Home": {
@@ -17863,7 +17864,7 @@
   "valor_mercado": 0.024,
   "movimiento": null,
   "ventaja": 0.135,
-  "prob_aprendida": 0.635,
+  "prob_aprendida": 0.636,
   "acierto": null
  },
  "1563323|To Win Either Half|Home": {
@@ -17885,7 +17886,29 @@
   "valor_mercado": -0.018,
   "movimiento": null,
   "ventaja": 0.183,
-  "prob_aprendida": 0.665,
+  "prob_aprendida": 0.666,
+  "acierto": null
+ },
+ "1563331|To Win Either Half|Home": {
+  "partido_id": 1563331,
+  "fecha": "2026-12-12T16:00",
+  "competicion": "Championship",
+  "local": "Sheffield Utd",
+  "visitante": "Burnley",
+  "mercado": "To Win Either Half",
+  "opcion": "Home",
+  "tipo": "resultado",
+  "texto": "Sheffield Utd gana alguna de las dos partes",
+  "cuota": 1.62,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.125,
+  "movimiento": null,
+  "ventaja": 0.133,
+  "prob_aprendida": 0.672,
   "acierto": null
  }
 }

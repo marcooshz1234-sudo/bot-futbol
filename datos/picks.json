@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06 08:30",
+ "generado": "2026-12-06 15:21",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -20,11 +20,13 @@
      "opcion": "Over 0.5",
      "tipo": "tarjetas",
      "texto": "AC Milan ve más de 0,5 tarjetas",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "frecuencia": 0.842,
-     "ventaja": 0.205,
+     "ventaja": 0.189,
      "detalle": "AC Milan 9/10 · Parma (en contra) 7/9",
-     "valor_mercado": 0.163,
+     "valor_mercado": 0.055,
+     "movimiento": -0.025,
+     "cuota_inicial": 1.57,
      "arbitro": "Daniele Chiffi",
      "arbitro_tarjetas": 3.2,
      "posiciones": [
@@ -33,93 +35,7 @@
       20
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.618
-    },
-    {
-     "partido_id": 1550223,
-     "fecha": "2026-12-06T15:00",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Lazio",
-     "visitante": "Atalanta",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Lazio gana alguna de las dos partes",
-     "cuota": 1.5,
-     "frecuencia": 0.85,
-     "ventaja": 0.183,
-     "detalle": "Lazio 10/10 · Atalanta 7/10",
-     "valor_mercado": 0.0,
-     "movimiento": 0.042,
-     "cuota_inicial": 1.44,
-     "arbitro": "Juan Luca Sacchi",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      1,
-      10,
-      20
-     ],
-     "contexto": "mejor_lejos_arriba",
-     "prob_aprendida": 0.679
-    },
-    {
-     "partido_id": 1550223,
-     "fecha": "2026-12-06T15:00",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Lazio",
-     "visitante": "Atalanta",
-     "mercado": "Goals Over/Under - Second Half",
-     "opcion": "Over 1.5",
-     "tipo": "goles",
-     "texto": "Más de 1,5 goles en la 2ª parte del Lazio–Atalanta",
-     "cuota": 1.67,
-     "frecuencia": 0.75,
-     "ventaja": 0.151,
-     "detalle": "Lazio 7/10 · Atalanta 8/10",
-     "valor_mercado": -0.023,
-     "movimiento": -0.035,
-     "cuota_inicial": 1.73,
-     "arbitro": "Juan Luca Sacchi",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      1,
-      10,
-      20
-     ],
-     "contexto": "total_lejos_arriba",
-     "prob_aprendida": 0.629
-    },
-    {
-     "partido_id": 1570050,
-     "fecha": "2026-12-06T14:00",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Celta de Vigo II",
-     "visitante": "Mallorca",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
-     "tipo": "goles",
-     "texto": "Ambos marcan en Celta de Vigo II–Mallorca",
-     "cuota": 1.73,
-     "frecuencia": 0.8,
-     "ventaja": 0.222,
-     "detalle": "Celta de Vigo II 9/10 · Mallorca 7/10",
-     "valor_mercado": 0.018,
-     "movimiento": 0.036,
-     "cuota_inicial": 1.67,
-     "arbitro": "Damaso Arcediano Monescillo",
-     "arbitro_tarjetas": 6.0,
-     "prob_xg": 0.628,
-     "xg_esperado": 3.15,
-     "posiciones": [
-      19,
-      9,
-      22
-     ],
-     "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.608
+     "prob_aprendida": 0.617
     },
     {
      "partido_id": 1550222,
@@ -160,11 +76,13 @@
      "opcion": "Over 0.5",
      "tipo": "tarjetas",
      "texto": "AC Milan ve más de 0,5 tarjetas",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "frecuencia": 0.842,
-     "ventaja": 0.205,
+     "ventaja": 0.189,
      "detalle": "AC Milan 9/10 · Parma (en contra) 7/9",
-     "valor_mercado": 0.163,
+     "valor_mercado": 0.055,
+     "movimiento": -0.025,
+     "cuota_inicial": 1.57,
      "arbitro": "Daniele Chiffi",
      "arbitro_tarjetas": 3.2,
      "posiciones": [
@@ -173,65 +91,7 @@
       20
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.618
-    },
-    {
-     "partido_id": 1550223,
-     "fecha": "2026-12-06T15:00",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Lazio",
-     "visitante": "Atalanta",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Lazio gana alguna de las dos partes",
-     "cuota": 1.5,
-     "frecuencia": 0.85,
-     "ventaja": 0.183,
-     "detalle": "Lazio 10/10 · Atalanta 7/10",
-     "valor_mercado": 0.0,
-     "movimiento": 0.042,
-     "cuota_inicial": 1.44,
-     "arbitro": "Juan Luca Sacchi",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      1,
-      10,
-      20
-     ],
-     "contexto": "mejor_lejos_arriba",
-     "prob_aprendida": 0.679
-    },
-    {
-     "partido_id": 1570050,
-     "fecha": "2026-12-06T14:00",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Celta de Vigo II",
-     "visitante": "Mallorca",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
-     "tipo": "goles",
-     "texto": "Ambos marcan en Celta de Vigo II–Mallorca",
-     "cuota": 1.73,
-     "frecuencia": 0.8,
-     "ventaja": 0.222,
-     "detalle": "Celta de Vigo II 9/10 · Mallorca 7/10",
-     "valor_mercado": 0.018,
-     "movimiento": 0.036,
-     "cuota_inicial": 1.67,
-     "arbitro": "Damaso Arcediano Monescillo",
-     "arbitro_tarjetas": 6.0,
-     "prob_xg": 0.628,
-     "xg_esperado": 3.15,
-     "posiciones": [
-      19,
-      9,
-      22
-     ],
-     "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.608
+     "prob_aprendida": 0.617
     },
     {
      "partido_id": 1550222,
@@ -262,186 +122,11 @@
    ],
    "combis": {
     "segura": null,
-    "cuota_3": {
-     "picks": [
-      {
-       "partido_id": 1550217,
-       "fecha": "2026-12-06T20:45",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "AC Milan",
-       "visitante": "Parma",
-       "mercado": "Home Team Total Cards",
-       "opcion": "Over 0.5",
-       "tipo": "tarjetas",
-       "texto": "AC Milan ve más de 0,5 tarjetas",
-       "cuota": 1.57,
-       "frecuencia": 0.842,
-       "ventaja": 0.205,
-       "detalle": "AC Milan 9/10 · Parma (en contra) 7/9",
-       "valor_mercado": 0.163,
-       "arbitro": "Daniele Chiffi",
-       "arbitro_tarjetas": 3.2,
-       "posiciones": [
-        4,
-        19,
-        20
-       ],
-       "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.618
-      },
-      {
-       "partido_id": 1550223,
-       "fecha": "2026-12-06T15:00",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Lazio",
-       "visitante": "Atalanta",
-       "mercado": "To Win Either Half",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Lazio gana alguna de las dos partes",
-       "cuota": 1.5,
-       "frecuencia": 0.85,
-       "ventaja": 0.183,
-       "detalle": "Lazio 10/10 · Atalanta 7/10",
-       "valor_mercado": 0.0,
-       "movimiento": 0.042,
-       "cuota_inicial": 1.44,
-       "arbitro": "Juan Luca Sacchi",
-       "arbitro_tarjetas": null,
-       "posiciones": [
-        1,
-        10,
-        20
-       ],
-       "contexto": "mejor_lejos_arriba",
-       "prob_aprendida": 0.679
-      },
-      {
-       "partido_id": 1550222,
-       "fecha": "2026-12-06T18:00",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Juventus",
-       "visitante": "Udinese",
-       "mercado": "Home Team Total Cards",
-       "opcion": "Over 0.5",
-       "tipo": "tarjetas",
-       "texto": "Juventus ve más de 0,5 tarjetas",
-       "cuota": 1.44,
-       "frecuencia": 0.75,
-       "ventaja": 0.056,
-       "detalle": "Juventus 8/10 · Udinese (en contra) 7/10",
-       "valor_mercado": 0.043,
-       "arbitro": "Rosario Abisso",
-       "arbitro_tarjetas": null,
-       "posiciones": [
-        8,
-        17,
-        20
-       ],
-       "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.606
-      }
-     ],
-     "cuota": 3.39
-    },
+    "cuota_3": null,
     "loca": null,
     "doble": null
    },
    "estilos": {
-    "liga": {
-     "picks": [
-      {
-       "partido_id": 1550223,
-       "fecha": "2026-12-06T15:00",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Lazio",
-       "visitante": "Atalanta",
-       "mercado": "Goals Over/Under - Second Half",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Más de 1,5 goles en la 2ª parte del Lazio–Atalanta",
-       "cuota": 1.67,
-       "frecuencia": 0.75,
-       "ventaja": 0.151,
-       "detalle": "Lazio 7/10 · Atalanta 8/10",
-       "valor_mercado": -0.023,
-       "movimiento": -0.035,
-       "cuota_inicial": 1.73,
-       "arbitro": "Juan Luca Sacchi",
-       "arbitro_tarjetas": null,
-       "posiciones": [
-        1,
-        10,
-        20
-       ],
-       "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.629
-      },
-      {
-       "partido_id": 1550217,
-       "fecha": "2026-12-06T20:45",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "AC Milan",
-       "visitante": "Parma",
-       "mercado": "Total - Away",
-       "opcion": "Over 0.5",
-       "tipo": "goles",
-       "texto": "Parma marca",
-       "cuota": 2.0,
-       "frecuencia": 0.7,
-       "ventaja": 0.2,
-       "detalle": "AC Milan (en contra) 8/10 · Parma 6/10",
-       "valor_mercado": 0.01,
-       "arbitro": "Daniele Chiffi",
-       "arbitro_tarjetas": 3.2,
-       "prob_xg": 0.725,
-       "xg_esperado": 3.31,
-       "posiciones": [
-        4,
-        19,
-        20
-       ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.54
-      },
-      {
-       "partido_id": 1550222,
-       "fecha": "2026-12-06T18:00",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Juventus",
-       "visitante": "Udinese",
-       "mercado": "Away Corners Over/Under",
-       "opcion": "Over 3.5",
-       "tipo": "corners",
-       "texto": "Udinese hace más de 3,5 córners",
-       "cuota": 2.2,
-       "frecuencia": 0.7,
-       "ventaja": 0.245,
-       "detalle": "Juventus (en contra) 8/10 · Udinese 6/10",
-       "valor_mercado": 0.0,
-       "movimiento": 0.048,
-       "cuota_inicial": 2.1,
-       "arbitro": "Rosario Abisso",
-       "arbitro_tarjetas": null,
-       "posiciones": [
-        8,
-        17,
-        20
-       ],
-       "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.474
-      }
-     ],
-     "cuota": 7.35,
-     "titulo": "🇮🇹 COMBI SERIE A",
-     "liga": "Serie A"
-    },
     "atreve": {
      "picks": [
       {
@@ -459,7 +144,7 @@
        "frecuencia": 0.65,
        "ventaja": 0.094,
        "detalle": "Tottenham 7/10 · Arsenal 6/10",
-       "valor_mercado": -0.016,
+       "valor_mercado": -0.037,
        "movimiento": -0.1,
        "cuota_inicial": 2.0,
        "arbitro": "Michael Oliver",
@@ -470,190 +155,41 @@
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.653
+       "prob_aprendida": 0.679
       },
       {
-       "partido_id": 1570050,
-       "fecha": "2026-12-06T14:00",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Celta de Vigo II",
-       "visitante": "Mallorca",
-       "mercado": "Double Chance",
-       "opcion": "Home/Draw",
-       "tipo": "resultado",
-       "texto": "Celta de Vigo II o empate",
-       "cuota": 1.91,
-       "frecuencia": 0.65,
-       "ventaja": 0.126,
-       "detalle": "Celta de Vigo II 6/10 · Mallorca 7/10",
-       "valor_mercado": 0.0,
-       "movimiento": -0.021,
-       "cuota_inicial": 1.95,
-       "arbitro": "Damaso Arcediano Monescillo",
-       "arbitro_tarjetas": 6.0,
-       "posiciones": [
-        19,
-        9,
-        22
-       ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.647
-      },
-      {
-       "partido_id": 1552845,
-       "fecha": "2026-12-06T15:00",
-       "competicion": "Ligue 1",
-       "liga_id": 61,
-       "local": "Estac Troyes",
-       "visitante": "Lyon",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 4.5",
+       "partido_id": 1575247,
+       "fecha": "2026-12-06T17:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "SV Elversberg",
+       "visitante": "VfB Stuttgart",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 5",
        "tipo": "corners",
-       "texto": "Estac Troyes hace más de 4,5 córners",
-       "cuota": 2.0,
+       "texto": "Más de 5 córners en la 1ª parte en SV Elversberg–VfB Stuttgart",
+       "cuota": 2.25,
        "frecuencia": 0.65,
-       "ventaja": 0.15,
-       "detalle": "Estac Troyes 7/10 · Lyon (en contra) 6/10",
-       "valor_mercado": 0.042,
-       "movimiento": -0.091,
-       "cuota_inicial": 2.2,
-       "arbitro": "Geoffrey Kubler",
-       "arbitro_tarjetas": 3.0,
+       "ventaja": 0.206,
+       "detalle": "SV Elversberg 6/10 · VfB Stuttgart 7/10",
+       "valor_mercado": 0.16,
+       "movimiento": 0.0,
+       "cuota_inicial": 2.25,
+       "arbitro": "Max Burda",
+       "arbitro_tarjetas": 5.0,
        "posiciones": [
-        16,
-        8,
+        15,
+        11,
         18
        ],
-       "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.583
+       "contexto": "total_lejos_abajo",
+       "prob_aprendida": 0.55
       }
      ],
-     "cuota": 6.88
+     "cuota": 4.05
     }
    },
-   "combis_partido": [
-    {
-     "picks": [
-      {
-       "partido_id": 1570050,
-       "fecha": "2026-12-06T14:00",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Celta de Vigo II",
-       "visitante": "Mallorca",
-       "mercado": "Double Chance",
-       "opcion": "Home/Draw",
-       "tipo": "resultado",
-       "texto": "Celta de Vigo II o empate",
-       "cuota": 1.91,
-       "frecuencia": 0.65,
-       "ventaja": 0.126,
-       "detalle": "Celta de Vigo II 6/10 · Mallorca 7/10",
-       "valor_mercado": 0.0,
-       "movimiento": -0.021,
-       "cuota_inicial": 1.95,
-       "arbitro": "Damaso Arcediano Monescillo",
-       "arbitro_tarjetas": 6.0,
-       "posiciones": [
-        19,
-        9,
-        22
-       ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.647
-      },
-      {
-       "partido_id": 1570050,
-       "fecha": "2026-12-06T14:00",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Celta de Vigo II",
-       "visitante": "Mallorca",
-       "mercado": "Goals Over/Under - Second Half",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Más de 1,5 goles en la 2ª parte del Celta de Vigo II–Mallorca",
-       "cuota": 2.0,
-       "frecuencia": 0.65,
-       "ventaja": 0.15,
-       "detalle": "Celta de Vigo II 7/10 · Mallorca 6/10",
-       "valor_mercado": 0.026,
-       "movimiento": 0.047,
-       "cuota_inicial": 1.91,
-       "arbitro": "Damaso Arcediano Monescillo",
-       "arbitro_tarjetas": 6.0,
-       "posiciones": [
-        19,
-        9,
-        22
-       ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.592
-      },
-      {
-       "partido_id": 1570050,
-       "fecha": "2026-12-06T14:00",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Celta de Vigo II",
-       "visitante": "Mallorca",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 9.5",
-       "tipo": "corners",
-       "texto": "Más de 9,5 córners en Celta de Vigo II–Mallorca",
-       "cuota": 1.9,
-       "frecuencia": 0.778,
-       "ventaja": 0.251,
-       "detalle": "Celta de Vigo II 8/10 · Mallorca 6/8",
-       "valor_mercado": 0.016,
-       "movimiento": 0.0,
-       "cuota_inicial": 1.9,
-       "arbitro": "Damaso Arcediano Monescillo",
-       "arbitro_tarjetas": 6.0,
-       "posiciones": [
-        19,
-        9,
-        22
-       ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.556
-      },
-      {
-       "partido_id": 1570050,
-       "fecha": "2026-12-06T14:00",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Celta de Vigo II",
-       "visitante": "Mallorca",
-       "mercado": "Away Team Total Cards",
-       "opcion": "Over 2.5",
-       "tipo": "tarjetas",
-       "texto": "Mallorca ve más de 2,5 tarjetas",
-       "cuota": 1.73,
-       "frecuencia": 0.7,
-       "ventaja": 0.122,
-       "detalle": "Celta de Vigo II (en contra) 7/10 · Mallorca 7/10",
-       "valor_mercado": 0.036,
-       "arbitro": "Damaso Arcediano Monescillo",
-       "arbitro_tarjetas": 6.0,
-       "posiciones": [
-        19,
-        9,
-        22
-       ],
-       "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.481
-      }
-     ],
-     "cuota_sumada": 12.56,
-     "partido_id": 1570050,
-     "fecha": "2026-12-06T14:00",
-     "local": "Celta de Vigo II",
-     "visitante": "Mallorca",
-     "competicion": "Segunda"
-    }
-   ]
+   "combis_partido": []
   },
   "2026-12-07": {
    "picks": [
@@ -672,10 +208,10 @@
      "frecuencia": 0.833,
      "ventaja": 0.216,
      "detalle": "União de Leiria 5/6 · Chaves 5/6",
-     "valor_mercado": 0.006,
+     "valor_mercado": 0.032,
      "arbitro": "David Rafael Oliveira da Silva",
      "arbitro_tarjetas": 4.0,
-     "prob_aprendida": 0.627
+     "prob_aprendida": 0.622
     }
    ],
    "mejores_por_partido": [
@@ -694,10 +230,10 @@
      "frecuencia": 0.833,
      "ventaja": 0.216,
      "detalle": "União de Leiria 5/6 · Chaves 5/6",
-     "valor_mercado": 0.006,
+     "valor_mercado": 0.032,
      "arbitro": "David Rafael Oliveira da Silva",
      "arbitro_tarjetas": 4.0,
-     "prob_aprendida": 0.627
+     "prob_aprendida": 0.622
     }
    ],
    "combis": {
@@ -755,7 +291,7 @@
        "valor_mercado": 0.0,
        "arbitro": "David Rafael Oliveira da Silva",
        "arbitro_tarjetas": 4.0,
-       "prob_aprendida": 0.602
+       "prob_aprendida": 0.603
       }
      ],
      "cuota": 3.34,
@@ -816,26 +352,6 @@
     "atreve": {
      "picks": [
       {
-       "partido_id": 1635633,
-       "fecha": "2026-12-08T21:00",
-       "competicion": "Champions",
-       "liga_id": 2,
-       "local": "Bayern München",
-       "visitante": "Slavia Praha",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en Bayern München–Slavia Praha",
-       "cuota": 1.75,
-       "frecuencia": 0.667,
-       "ventaja": 0.095,
-       "detalle": "Bayern München 7/10 · Slavia Praha 3/5",
-       "valor_mercado": 0.012,
-       "prob_xg": 0.664,
-       "xg_esperado": 3.39,
-       "prob_aprendida": 0.613
-      },
-      {
        "partido_id": 1576548,
        "fecha": "2026-12-08T15:00",
        "competicion": "Segunda Liga",
@@ -851,7 +367,29 @@
        "ventaja": 0.144,
        "detalle": "Amarante 8/10 · AVS 6/10",
        "valor_mercado": 0.011,
-       "prob_aprendida": 0.604
+       "prob_aprendida": 0.605
+      },
+      {
+       "partido_id": 1635633,
+       "fecha": "2026-12-08T21:00",
+       "competicion": "Champions",
+       "liga_id": 2,
+       "local": "Bayern München",
+       "visitante": "Slavia Praha",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Bayern München–Slavia Praha",
+       "cuota": 1.7,
+       "frecuencia": 0.667,
+       "ventaja": 0.078,
+       "detalle": "Bayern München 7/10 · Slavia Praha 3/5",
+       "valor_mercado": -0.017,
+       "movimiento": -0.029,
+       "cuota_inicial": 1.75,
+       "prob_xg": 0.664,
+       "xg_esperado": 3.39,
+       "prob_aprendida": 0.614
       },
       {
        "partido_id": 1635699,
@@ -869,10 +407,10 @@
        "ventaja": 0.179,
        "detalle": "Napoli 7/10 · Club Brugge KV 3/5",
        "valor_mercado": -0.005,
-       "prob_aprendida": 0.527
+       "prob_aprendida": 0.528
       }
      ],
-     "cuota": 6.46
+     "cuota": 6.27
     }
    },
    "combis_partido": []
@@ -901,7 +439,7 @@
       24
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.534
+     "prob_aprendida": 0.535
     },
     {
      "partido_id": 1570010,
@@ -951,7 +489,7 @@
       24
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.534
+     "prob_aprendida": 0.535
     },
     {
      "partido_id": 1570010,
@@ -1011,7 +549,7 @@
         22
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.595
+       "prob_aprendida": 0.597
       },
       {
        "partido_id": 1563320,
@@ -1035,7 +573,7 @@
         24
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.534
+       "prob_aprendida": 0.535
       },
       {
        "partido_id": 1635740,
@@ -1053,7 +591,7 @@
        "ventaja": 0.174,
        "detalle": "VfB Stuttgart 6/10 · Lille 7/10",
        "valor_mercado": -0.023,
-       "prob_aprendida": 0.553
+       "prob_aprendida": 0.555
       }
      ],
      "cuota": 8.36
@@ -1097,7 +635,7 @@
      "ventaja": 0.251,
      "detalle": "SC Freiburg 7/10 · Panathinaikos 10/10",
      "valor_mercado": 0.018,
-     "prob_aprendida": 0.604
+     "prob_aprendida": 0.605
     }
    ],
    "mejores_por_partido": [
@@ -1135,7 +673,7 @@
      "ventaja": 0.251,
      "detalle": "SC Freiburg 7/10 · Panathinaikos 10/10",
      "valor_mercado": 0.018,
-     "prob_aprendida": 0.604
+     "prob_aprendida": 0.605
     }
    ],
    "combis": {
@@ -1183,7 +721,7 @@
        "valor_mercado": 0.0,
        "movimiento": -0.03,
        "cuota_inicial": 1.67,
-       "prob_aprendida": 0.671
+       "prob_aprendida": 0.672
       }
      ],
      "cuota": 3.65,
@@ -1269,7 +807,7 @@
        "ventaja": 0.226,
        "detalle": "SC Freiburg 7/10 · Panathinaikos 8/10",
        "valor_mercado": 0.0,
-       "prob_aprendida": 0.612
+       "prob_aprendida": 0.613
       },
       {
        "partido_id": 1636377,
@@ -1289,7 +827,7 @@
        "valor_mercado": 0.011,
        "movimiento": 0.017,
        "cuota_inicial": 1.8,
-       "prob_aprendida": 0.604
+       "prob_aprendida": 0.605
       },
       {
        "partido_id": 1636433,
@@ -1309,7 +847,7 @@
        "valor_mercado": 0.0,
        "movimiento": -0.02,
        "cuota_inicial": 2.5,
-       "prob_aprendida": 0.521
+       "prob_aprendida": 0.522
       }
      ],
      "cuota": 8.56
@@ -1382,6 +920,30 @@
   "2026-12-12": {
    "picks": [
     {
+     "partido_id": 1563331,
+     "fecha": "2026-12-12T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Sheffield Utd",
+     "visitante": "Burnley",
+     "mercado": "To Win Either Half",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Sheffield Utd gana alguna de las dos partes",
+     "cuota": 1.62,
+     "frecuencia": 0.75,
+     "ventaja": 0.133,
+     "detalle": "Sheffield Utd 8/10 · Burnley 7/10",
+     "valor_mercado": 0.125,
+     "posiciones": [
+      10,
+      22,
+      24
+     ],
+     "contexto": "mejor_abismo_medio",
+     "prob_aprendida": 0.672
+    },
+    {
      "partido_id": 1563323,
      "fecha": "2026-12-12T16:00",
      "competicion": "Championship",
@@ -1403,7 +965,7 @@
       24
      ],
      "contexto": "mejor_abismo_abajo",
-     "prob_aprendida": 0.635
+     "prob_aprendida": 0.636
     },
     {
      "partido_id": 1552848,
@@ -1451,10 +1013,34 @@
       24
      ],
      "contexto": "mejor_abismo_abajo",
-     "prob_aprendida": 0.665
+     "prob_aprendida": 0.666
     }
    ],
    "mejores_por_partido": [
+    {
+     "partido_id": 1563331,
+     "fecha": "2026-12-12T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Sheffield Utd",
+     "visitante": "Burnley",
+     "mercado": "To Win Either Half",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Sheffield Utd gana alguna de las dos partes",
+     "cuota": 1.62,
+     "frecuencia": 0.75,
+     "ventaja": 0.133,
+     "detalle": "Sheffield Utd 8/10 · Burnley 7/10",
+     "valor_mercado": 0.125,
+     "posiciones": [
+      10,
+      22,
+      24
+     ],
+     "contexto": "mejor_abismo_medio",
+     "prob_aprendida": 0.672
+    },
     {
      "partido_id": 1563323,
      "fecha": "2026-12-12T16:00",
@@ -1477,7 +1063,7 @@
       24
      ],
      "contexto": "mejor_abismo_abajo",
-     "prob_aprendida": 0.635
+     "prob_aprendida": 0.636
     },
     {
      "partido_id": 1552848,
@@ -1535,7 +1121,7 @@
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.534
+       "prob_aprendida": 0.536
       },
       {
        "partido_id": 1575249,
@@ -1590,7 +1176,7 @@
         24
        ],
        "contexto": "mejor_abismo_abajo",
-       "prob_aprendida": 0.635
+       "prob_aprendida": 0.636
       },
       {
        "partido_id": 1552848,
@@ -1672,7 +1258,7 @@
       20
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.646
+     "prob_aprendida": 0.647
     },
     {
      "partido_id": 1570488,
@@ -1698,7 +1284,7 @@
       20
      ],
      "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.597
+     "prob_aprendida": 0.598
     }
    ],
    "mejores_por_partido": [
@@ -1726,7 +1312,7 @@
       20
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.646
+     "prob_aprendida": 0.647
     },
     {
      "partido_id": 1570488,
@@ -1752,7 +1338,7 @@
       20
      ],
      "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.597
+     "prob_aprendida": 0.598
     }
    ],
    "combis": {
@@ -1786,7 +1372,7 @@
         20
        ],
        "contexto": "total_igualado_arriba",
-       "prob_aprendida": 0.599
+       "prob_aprendida": 0.6
       },
       {
        "partido_id": 1550235,
@@ -1810,7 +1396,7 @@
         20
        ],
        "contexto": "total_igualado_abajo",
-       "prob_aprendida": 0.617
+       "prob_aprendida": 0.618
       },
       {
        "partido_id": 1550230,
@@ -1824,9 +1410,9 @@
        "tipo": "corners",
        "texto": "Más de 4,5 córners en la 1ª parte en Inter–Torino",
        "cuota": 1.88,
-       "frecuencia": 0.7,
-       "ventaja": 0.168,
-       "detalle": "Inter 7/10 · Torino 7/10",
+       "frecuencia": 0.65,
+       "ventaja": 0.118,
+       "detalle": "Inter 7/10 · Torino 6/10",
        "valor_mercado": 0.033,
        "posiciones": [
         3,
@@ -1834,7 +1420,7 @@
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.542
+       "prob_aprendida": 0.54
       }
      ],
      "cuota": 6.19,
@@ -1865,7 +1451,7 @@
         20
        ],
        "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.653
+       "prob_aprendida": 0.654
       },
       {
        "partido_id": 1575255,

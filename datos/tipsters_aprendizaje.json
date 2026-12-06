@@ -1,5 +1,14 @@
 {
  "tipster": {
+  "Messi apuestas": {
+   "n": 48,
+   "verdes": 1,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": 7.0,
+   "resueltos_con_cuota": 2,
+   "prob_cuota": 0.311
+  },
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
    "n": 26,
    "verdes": 16,
@@ -10,7 +19,7 @@
    "prob_cuota": 12.712
   },
   "Tipster Pérez": {
-   "n": 24,
+   "n": 25,
    "verdes": 9,
    "rojos": 5,
    "nulos": 0,
@@ -72,17 +81,8 @@
    "resueltos_con_cuota": 14,
    "prob_cuota": 6.497
   },
-  "Messi apuestas": {
-   "n": 18,
-   "verdes": 1,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": 7.0,
-   "resueltos_con_cuota": 2,
-   "prob_cuota": 0.311
-  },
   "ICARDI | PICKS": {
-   "n": 13,
+   "n": 14,
    "verdes": 0,
    "rojos": 1,
    "nulos": 0,
@@ -106,6 +106,15 @@
    "resueltos_con_cuota": 10,
    "prob_cuota": 4.813
   },
+  "STAKE REAL | JB APUESTAS": {
+   "n": 10,
+   "verdes": 4,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 3.38,
+   "resueltos_con_cuota": 4,
+   "prob_cuota": 2.178
+  },
   "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️": {
    "n": 10,
    "verdes": 5,
@@ -114,15 +123,6 @@
    "unidades": 1.65,
    "resueltos_con_cuota": 5,
    "prob_cuota": 3.788
-  },
-  "STAKE REAL | JB APUESTAS": {
-   "n": 9,
-   "verdes": 4,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 3.38,
-   "resueltos_con_cuota": 4,
-   "prob_cuota": 2.178
   },
   "TipsPro": {
    "n": 8,
@@ -402,6 +402,13 @@
    "nulos": 0,
    "unidades": 0.0
   },
+  "Crear apuesta Harvey Barnes 2+ tiros a puerta": {
+   "n": 3,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
   "First Half Winner Away": {
    "n": 2,
    "verdes": 0,
@@ -456,6 +463,27 @@
    "unidades": 0.0
   },
   "Home Team Goals Over 0.5": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Harvey Barnes 4+ remates": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Frattesi 4+ remates": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Rodrigo Muniz 2+ tiros a puerta": {
    "n": 2,
    "verdes": 0,
    "rojos": 0,
@@ -1194,11 +1222,179 @@
    "unidades": -1.0,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.2
+  },
+  "Crear apuesta Real Madrid +4.5 tiros a puerta + Gana Real Madrid": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Madrid +0.5 goles 2ª parte + Vinicius 1+ a puerta + Bellingham 1+ a puerta + Nico Williams 2+ remates + Courtois 2+ paradas + Huijsen 1+ falta recibida": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Jugador remates Oliver Provstgaard Over 0.5": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Harvey Barnes 4+ remates + Joe Willock 4+ remates": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Thierno Barry 4+ remates + Joshua King 4+ remates": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Frattesi 2+ tiros a puerta + Isaksen 1+ tiro a puerta": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Rodrigo Muniz 2+ tiros a puerta + Thierno Barry 1+ tiro a puerta": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Greif 5+ paradas": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Carnesecchi 6+ paradas": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Robin Roefs 6+ paradas": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Carnesecchi 5+ paradas + Mandas 5+ paradas": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Greif 4+ paradas + Konate 4+ paradas": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Pickford 3+ paradas + Leno 3+ paradas": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Hornicek 3+ paradas + Roefs 3+ paradas": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Konate 3+ paradas + Greif 3+ paradas": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Mandas 3+ paradas + Carnesecchi 3+ paradas": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Harvey Barnes 4+ remates + Wilson Isidor 4+ remates": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Krstovic 4+ remates + Frattesi 4+ remates": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Joshua King 4+ remates": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta De Ketelaere 3+ remates + Krstovic 3+ remates + Frattesi 3+ remates": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Thierno Barry 3+ remates + Rodrigo Muniz 3+ remates + Dewsbury-Hall 3+ remates": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Frattesi 2+ tiros a puerta + Krstovic 2+ tiros a puerta": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Sessegnon 4+ remates": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Frattesi 2+ tiros a puerta": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "equipo": {
   "—": {
-   "n": 188,
+   "n": 221,
    "verdes": 53,
    "rojos": 26,
    "nulos": 0,
@@ -1801,7 +1997,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 169,
+   "n": 200,
    "verdes": 83,
    "rojos": 34,
    "nulos": 0,
@@ -1810,7 +2006,7 @@
    "prob_cuota": 55.002
   },
   "goles": {
-   "n": 77,
+   "n": 78,
    "verdes": 22,
    "rojos": 14,
    "nulos": 0,
@@ -1819,7 +2015,7 @@
    "prob_cuota": 25.33
   },
   "casa/fuera": {
-   "n": 72,
+   "n": 73,
    "verdes": 20,
    "rojos": 13,
    "nulos": 0,
@@ -1828,7 +2024,7 @@
    "prob_cuota": 19.676
   },
   "motivación": {
-   "n": 31,
+   "n": 32,
    "verdes": 13,
    "rojos": 6,
    "nulos": 0,
@@ -1875,13 +2071,22 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 111,
+   "n": 113,
    "verdes": 43,
    "rojos": 24,
    "nulos": 0,
    "unidades": 1.69,
    "resueltos_con_cuota": 67,
    "prob_cuota": 42.266
+  },
+  ">2,20": {
+   "n": 81,
+   "verdes": 7,
+   "rojos": 8,
+   "nulos": 0,
+   "unidades": 8.1,
+   "resueltos_con_cuota": 15,
+   "prob_cuota": 5.099
   },
   "<1,50": {
    "n": 60,
@@ -1892,17 +2097,8 @@
    "resueltos_con_cuota": 42,
    "prob_cuota": 33.702
   },
-  ">2,20": {
-   "n": 51,
-   "verdes": 7,
-   "rojos": 8,
-   "nulos": 0,
-   "unidades": 8.1,
-   "resueltos_con_cuota": 15,
-   "prob_cuota": 5.099
-  },
   "1,80-2,20": {
-   "n": 42,
+   "n": 43,
    "verdes": 19,
    "rojos": 11,
    "nulos": 0,
@@ -1938,7 +2134,7 @@
    "prob_cuota": 28.296
   },
   "La Liga": {
-   "n": 36,
+   "n": 38,
    "verdes": 11,
    "rojos": 5,
    "nulos": 0,
@@ -1954,6 +2150,24 @@
    "unidades": 7.2,
    "resueltos_con_cuota": 22,
    "prob_cuota": 14.02
+  },
+  "Premier League": {
+   "n": 27,
+   "verdes": 4,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": 0.37,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 3.518
+  },
+  "Serie A": {
+   "n": 25,
+   "verdes": 2,
+   "rojos": 4,
+   "nulos": 0,
+   "unidades": -1.34,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 2.205
   },
   "UEFA Champions League": {
    "n": 23,
@@ -1973,15 +2187,6 @@
    "resueltos_con_cuota": 5,
    "prob_cuota": 3.152
   },
-  "Serie A": {
-   "n": 14,
-   "verdes": 2,
-   "rojos": 4,
-   "nulos": 0,
-   "unidades": -1.34,
-   "resueltos_con_cuota": 5,
-   "prob_cuota": 2.205
-  },
   "UEFA Champions League Women": {
    "n": 10,
    "verdes": 3,
@@ -1990,15 +2195,6 @@
    "unidades": -4.8,
    "resueltos_con_cuota": 9,
    "prob_cuota": 6.251
-  },
-  "Premier League": {
-   "n": 10,
-   "verdes": 4,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": 0.37,
-   "resueltos_con_cuota": 5,
-   "prob_cuota": 3.518
   },
   "UEFA Europa League": {
    "n": 8,
@@ -2018,6 +2214,15 @@
    "resueltos_con_cuota": 6,
    "prob_cuota": 3.467
   },
+  "Ligue 1": {
+   "n": 7,
+   "verdes": 0,
+   "rojos": 3,
+   "nulos": 0,
+   "unidades": -3.0,
+   "resueltos_con_cuota": 3,
+   "prob_cuota": 0.835
+  },
   "Coppa Italia": {
    "n": 5,
    "verdes": 1,
@@ -2026,15 +2231,6 @@
    "unidades": 1.25,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.444
-  },
-  "Ligue 1": {
-   "n": 4,
-   "verdes": 0,
-   "rojos": 3,
-   "nulos": 0,
-   "unidades": -3.0,
-   "resueltos_con_cuota": 3,
-   "prob_cuota": 0.835
   },
   "DFB Pokal": {
    "n": 2,
@@ -2073,7 +2269,7 @@
  },
  "lado": {
   "partido": {
-   "n": 169,
+   "n": 202,
    "verdes": 42,
    "rojos": 20,
    "nulos": 0,
@@ -2102,7 +2298,7 @@
  },
  "por_que": {
   "—": {
-   "n": 221,
+   "n": 254,
    "verdes": 73,
    "rojos": 47,
    "nulos": 0,
@@ -2176,7 +2372,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 288,
+   "n": 321,
    "verdes": 113,
    "rojos": 56,
    "nulos": 0,

@@ -1,7 +1,7 @@
 # Heerenveen – GO Ahead Eagles
 **Eredivisie** · Regular Season - 16 · 12/12/2026 18:45 (hora España) · Abe Lenstra Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 08:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:28_
@@ -53,42 +53,42 @@ _Actualizadas: 05/12 21:28_
 ## Estadísticas de equipo
 | | Heerenveen (total) | Heerenveen en casa | GO Ahead Eagles (total) | GO Ahead Eagles fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 8 | 16 | 9 |
-| Forma (últimos 5) | VVVVV | VVVVE | VDDVD | DVDVD |
-| Balance | 10V 3E 3D | 5V 1E 2D | 6V 5E 5D | 2V 3E 4D |
+| Partidos analizados | 17 | 9 | 16 | 9 |
+| Forma (últimos 5) | VVVVV | VVVVV | VDDVD | DVDVD |
+| Balance | 11V 3E 3D | 6V 1E 2D | 6V 5E 5D | 2V 3E 4D |
 | Goles a favor / partido | 2,12 | 2,00 | 2,00 | 1,67 |
 | Goles en contra / partido | 1,12 | 1,00 | 2,00 | 2,56 |
-| Goles a favor 1ª parte | 0,69 | 0,75 | 0,69 | 0,67 |
-| Goles a favor 2ª parte | 1,44 | 1,25 | 1,31 | 1,00 |
-| Goles en contra 1ª parte | 0,38 | 0,38 | 0,81 | 1,11 |
-| Goles en contra 2ª parte | 0,75 | 0,62 | 1,19 | 1,44 |
-| Más de 1,5 goles | 81% | 62% | 88% | 89% |
-| Más de 2,5 goles | 62% | 50% | 75% | 78% |
-| Más de 3,5 goles | 50% | 38% | 69% | 78% |
-| Ambos marcan | 44% | 25% | 62% | 56% |
-| Portería a cero | 44% | 62% | 19% | 22% |
-| Se queda sin marcar | 19% | 25% | 19% | 22% |
-| xG a favor | 1,65 | 1,50 | 1,58 | 1,62 |
-| xG en contra | 1,50 | 1,19 | 1,60 | 1,93 |
-| Tiros / partido | 16,2 | 17,1 | 15,3 | 13,2 |
-| Tiros a puerta / partido | 6,4 | 6,6 | 6,0 | 5,2 |
-| Tiros recibidos | 14,5 | 13,2 | 15,7 | 19,2 |
+| Goles a favor 1ª parte | 0,65 | 0,67 | 0,69 | 0,67 |
+| Goles a favor 2ª parte | 1,47 | 1,33 | 1,31 | 1,00 |
+| Goles en contra 1ª parte | 0,35 | 0,33 | 0,81 | 1,11 |
+| Goles en contra 2ª parte | 0,76 | 0,67 | 1,19 | 1,44 |
+| Más de 1,5 goles | 82% | 67% | 88% | 89% |
+| Más de 2,5 goles | 65% | 56% | 75% | 78% |
+| Más de 3,5 goles | 47% | 33% | 69% | 78% |
+| Ambos marcan | 47% | 33% | 62% | 56% |
+| Portería a cero | 41% | 56% | 19% | 22% |
+| Se queda sin marcar | 18% | 22% | 19% | 22% |
+| xG a favor | 1,63 | 1,48 | 1,58 | 1,62 |
+| xG en contra | 1,51 | 1,25 | 1,60 | 1,93 |
+| Tiros / partido | 16,4 | 17,3 | 15,3 | 13,2 |
+| Tiros a puerta / partido | 6,5 | 6,8 | 6,0 | 5,2 |
+| Tiros recibidos | 14,6 | 13,6 | 15,7 | 19,2 |
 | Tiros a puerta recibidos | 3,6 | 3,4 | 4,7 | 6,2 |
-| Posesión media % | 56 | 54 | 54 | 49 |
-| Córners a favor | 5,2 | 5,9 | 5,9 | 4,8 |
-| Córners en contra | 4,6 | 3,6 | 4,7 | 6,4 |
-| Córners a favor 1ª parte | 2,6 | 2,8 | 2,0 | 1,1 |
+| Posesión media % | 55 | 54 | 54 | 49 |
+| Córners a favor | 5,4 | 6,1 | 5,9 | 4,8 |
+| Córners en contra | 4,8 | 4,2 | 4,7 | 6,4 |
+| Córners a favor 1ª parte | 2,7 | 3,0 | 2,0 | 1,1 |
 | Córners a favor 2ª parte | 2,7 | 3,1 | 3,9 | 3,6 |
-| Córners totales del partido | 9,8 | 9,5 | 10,7 | 11,1 |
-| Córners totales 1ª parte | 4,4 | 4,0 | 3,7 | 3,2 |
-| Córners totales 2ª parte | 5,4 | 5,5 | 6,9 | 7,9 |
-| Más de 8,5 córners | 62% | 50% | 73% | 88% |
-| Más de 9,5 córners | 50% | 50% | 60% | 75% |
-| Más de 10,5 córners | 38% | 50% | 60% | 75% |
-| Faltas cometidas | 8,1 | 8,2 | 7,9 | 7,0 |
-| Faltas recibidas | 11,6 | 9,6 | 9,7 | 8,4 |
+| Córners totales del partido | 10,2 | 10,3 | 10,7 | 11,1 |
+| Córners totales 1ª parte | 4,6 | 4,4 | 3,7 | 3,2 |
+| Córners totales 2ª parte | 5,6 | 5,9 | 6,9 | 7,9 |
+| Más de 8,5 córners | 65% | 56% | 73% | 88% |
+| Más de 9,5 córners | 53% | 56% | 60% | 75% |
+| Más de 10,5 córners | 41% | 56% | 60% | 75% |
+| Faltas cometidas | 8,4 | 8,8 | 7,9 | 7,0 |
+| Faltas recibidas | 11,6 | 9,9 | 9,7 | 8,4 |
 | Amarillas propias | 1,0 | 1,2 | 0,8 | 0,6 |
-| Amarillas del rival | 1,3 | 1,1 | 0,9 | 0,6 |
+| Amarillas del rival | 1,4 | 1,3 | 0,9 | 0,6 |
 | Rojas / partido | 0,00 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
@@ -96,10 +96,10 @@ _Actualizadas: 05/12 21:28_
 |---|---|---|---|---|---|---|
 | 1-15' | 1 | 2 | 1 | 2 | 5 | 0 |
 | 16-30' | 5 | 2 | 1 | 4 | 2 | 1 |
-| 31-45' | 5 | 2 | 3 | 5 | 6 | 3 |
-| 46-60' | 6 | 4 | 3 | 5 | 5 | 1 |
+| 31-45' | 5 | 2 | 4 | 5 | 6 | 3 |
+| 46-60' | 6 | 5 | 3 | 5 | 5 | 1 |
 | 61-75' | 8 | 6 | 5 | 11 | 4 | 2 |
-| 76-90' | 9 | 2 | 4 | 5 | 10 | 5 |
+| 76-90' | 11 | 2 | 4 | 5 | 10 | 5 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -117,35 +117,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Heerenveen
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Eredivisie | Heerenveen 2-1 Cambuur | casa | 8-9 | 19 (8) - 16 (4) | 1-3 |
 | 2026-12-02 | KNVB Beker | Heerenveen 3-0 De Treffers | casa | 13-0 | 35 (15) - 6 (1) | –-– |
 | 2026-11-29 | Eredivisie | Fortuna Sittard 1-2 Heerenveen | fuera | 7-5 | 22 (6) - 15 (3) | 0-1 |
 | 2026-11-21 | Eredivisie | Groningen 1-3 Heerenveen | fuera | 4-4 | 11 (5) - 19 (8) | 2-1 |
 | 2026-11-08 | Eredivisie | Heerenveen 5-3 Feyenoord | casa | 4-1 | 18 (9) - 9 (3) | 1-0 |
 | 2026-10-31 | Eredivisie | Heerenveen 1-0 NEC Nijmegen | casa | 5-7 | 8 (2) - 21 (2) | 3-3 |
-| 2026-10-28 | KNVB Beker | Excelsior Maassluis 0-2 Heerenveen | fuera | 3-4 | 13 (7) - 8 (2) | 1-3 |
 
 ## Jugadores de Heerenveen
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Bernt Klaverboer | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
-| Vasilios Zagaritis | D | 16 | 1412 | 0 | 1 | 9 | 0,6 | 5 | 0,3 | 13 | 11 | 0,7 | 3 | 0 |
-| Jacob Trenskow | M | 16 | 1351 | 8 | 6 | 35 | 2,2 | 19 | 1,2 | 4 | 10 | 0,6 | 1 | 0 |
-| Sam Kersten | D | 16 | 1338 | 0 | 1 | 2 | 0,1 | 0 | 0,0 | 10 | 9 | 0,6 | 1 | 0 |
-| Dylan Vente | F | 16 | 1337 | 5 | 2 | 37 | 2,3 | 16 | 1,0 | 9 | 11 | 0,7 | 1 | 0 |
-| O. Braude | D | 14 | 1218 | 2 | 1 | 13 | 0,9 | 4 | 0,3 | 16 | 23 | 1,6 | 1 | 0 |
+| B. Klaverboer | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 0 | 0 |
+| V. Zagaritis | D | 17 | 1502 | 0 | 1 | 9 | 0,5 | 5 | 0,3 | 15 | 11 | 0,6 | 4 | 0 |
+| J. Trenskow | M | 17 | 1441 | 8 | 7 | 38 | 2,2 | 20 | 1,2 | 4 | 11 | 0,6 | 1 | 0 |
+| S. Kersten | D | 17 | 1428 | 0 | 1 | 2 | 0,1 | 0 | 0,0 | 11 | 10 | 0,6 | 1 | 0 |
+| D. Vente | F | 17 | 1421 | 6 | 2 | 43 | 2,5 | 19 | 1,1 | 9 | 13 | 0,8 | 1 | 0 |
+| O. Braude | D | 15 | 1308 | 2 | 1 | 14 | 0,9 | 4 | 0,3 | 17 | 24 | 1,6 | 1 | 0 |
+| M. Linday | M | 14 | 1206 | 0 | 1 | 4 | 0,3 | 2 | 0,1 | 17 | 14 | 1,0 | 3 | 0 |
 | M. Willemsen | D | 13 | 1166 | 1 | 0 | 5 | 0,4 | 2 | 0,2 | 10 | 5 | 0,4 | 0 | 0 |
-| Marcus Linday | M | 13 | 1127 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 15 | 13 | 1,0 | 3 | 0 |
-| N. Courtens | M | 13 | 983 | 2 | 0 | 12 | 0,9 | 6 | 0,5 | 12 | 12 | 0,9 | 1 | 0 |
-| Ringo Meerveld | M | 16 | 895 | 5 | 2 | 15 | 0,9 | 8 | 0,5 | 4 | 18 | 1,1 | 0 | 0 |
-| Maxence Rivera | M | 15 | 860 | 2 | 3 | 33 | 2,2 | 16 | 1,1 | 6 | 10 | 0,7 | 0 | 0 |
-| L. Smans | M | 11 | 682 | 1 | 4 | 13 | 1,2 | 4 | 0,4 | 7 | 17 | 1,5 | 1 | 0 |
-| Dirk Wanner Proper | M | 10 | 588 | 1 | 1 | 5 | 0,5 | 2 | 0,2 | 10 | 5 | 0,5 | 1 | 0 |
-| Luca Oyen | M | 15 | 337 | 4 | 2 | 13 | 0,9 | 9 | 0,6 | 2 | 10 | 0,7 | 1 | 0 |
-| Hristiyan Petrov | D | 9 | 278 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 2 | 6 | 0,7 | 0 | 0 |
+| N. Courtens | M | 14 | 1040 | 2 | 0 | 12 | 0,9 | 6 | 0,4 | 13 | 13 | 0,9 | 1 | 0 |
+| R. Meerveld | M | 17 | 953 | 5 | 2 | 15 | 0,9 | 8 | 0,5 | 4 | 19 | 1,1 | 0 | 0 |
+| M. Rivera | M | 16 | 892 | 3 | 3 | 36 | 2,2 | 18 | 1,1 | 7 | 10 | 0,6 | 0 | 0 |
+| L. Smans | M | 12 | 772 | 1 | 5 | 14 | 1,2 | 4 | 0,3 | 9 | 19 | 1,6 | 1 | 0 |
+| D. Proper | M | 11 | 621 | 1 | 1 | 5 | 0,5 | 2 | 0,2 | 11 | 5 | 0,5 | 1 | 0 |
+| L. Oyen | F | 16 | 348 | 4 | 2 | 13 | 0,8 | 9 | 0,6 | 2 | 10 | 0,6 | 1 | 0 |
+| H. Petrov | D | 10 | 284 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 2 | 6 | 0,6 | 0 | 0 |
+| M. Hilgers | D | 6 | 214 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 4 | 1 | 0,2 | 1 | 0 |
 | Marko Farji | M | 9 | 211 | 2 | 1 | 11 | 1,2 | 7 | 0,8 | 5 | 3 | 0,3 | 1 | 0 |
 | Mats Egbring | D | 4 | 182 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 0 | 4 | 1,0 | 0 | 0 |
-| Mees Hilgers | D | 5 | 135 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 3 | 1 | 0,2 | 1 | 0 |
-| Roberts Uldriķis | F | 7 | 129 | 0 | 0 | 8 | 1,1 | 3 | 0,4 | 2 | 1 | 0,1 | 0 | 0 |
+| R. Uldriķis | F | 8 | 140 | 0 | 0 | 10 | 1,2 | 3 | 0,4 | 3 | 2 | 0,2 | 0 | 0 |
 | L. Machine | F | 6 | 111 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,3 | 0 | 0 |
 
 ## Últimos partidos de GO Ahead Eagles

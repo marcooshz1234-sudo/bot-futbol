@@ -1,7 +1,7 @@
 # Ajax – Cambuur
 **Eredivisie** · Regular Season - 16 · 13/12/2026 20:00 (hora España) · Johan Cruijff Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 08:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:30_
@@ -55,53 +55,53 @@ _Actualizadas: 05/12 21:30_
 ## Estadísticas de equipo
 | | Ajax (total) | Ajax en casa | Cambuur (total) | Cambuur fuera |
 |---|---|---|---|---|
-| Partidos analizados | 25 | 13 | 16 | 8 |
-| Forma (últimos 5) | VEVVE | VVVVV | VEVDV | VVVVV |
-| Balance | 17V 6E 2D | 9V 3E 1D | 7V 4E 5D | 5V 2E 1D |
-| Goles a favor / partido | 3,04 | 2,92 | 2,12 | 2,25 |
-| Goles en contra / partido | 1,24 | 1,23 | 2,00 | 1,25 |
-| Goles a favor 1ª parte | 1,40 | 1,69 | 1,00 | 1,00 |
-| Goles a favor 2ª parte | 1,64 | 1,23 | 1,12 | 1,25 |
-| Goles en contra 1ª parte | 0,64 | 0,69 | 1,00 | 0,38 |
-| Goles en contra 2ª parte | 0,60 | 0,54 | 1,00 | 0,88 |
-| Más de 1,5 goles | 96% | 92% | 94% | 88% |
-| Más de 2,5 goles | 80% | 77% | 81% | 62% |
-| Más de 3,5 goles | 68% | 69% | 69% | 50% |
-| Ambos marcan | 76% | 69% | 69% | 75% |
-| Portería a cero | 24% | 31% | 25% | 25% |
+| Partidos analizados | 25 | 13 | 17 | 9 |
+| Forma (últimos 5) | VEVVE | VVVVV | DVEVD | DVVVV |
+| Balance | 17V 6E 2D | 9V 3E 1D | 7V 4E 6D | 5V 2E 2D |
+| Goles a favor / partido | 3,04 | 2,92 | 2,06 | 2,11 |
+| Goles en contra / partido | 1,24 | 1,23 | 2,00 | 1,33 |
+| Goles a favor 1ª parte | 1,40 | 1,69 | 0,94 | 0,89 |
+| Goles a favor 2ª parte | 1,64 | 1,23 | 1,12 | 1,22 |
+| Goles en contra 1ª parte | 0,64 | 0,69 | 0,94 | 0,33 |
+| Goles en contra 2ª parte | 0,60 | 0,54 | 1,06 | 1,00 |
+| Más de 1,5 goles | 96% | 92% | 94% | 89% |
+| Más de 2,5 goles | 80% | 77% | 82% | 67% |
+| Más de 3,5 goles | 68% | 69% | 65% | 44% |
+| Ambos marcan | 76% | 69% | 71% | 78% |
+| Portería a cero | 24% | 31% | 24% | 22% |
 | Se queda sin marcar | 0% | 0% | 6% | 0% |
-| xG a favor | 2,04 | 2,05 | 1,45 | 1,54 |
-| xG en contra | 1,36 | 1,19 | 1,74 | 1,61 |
-| Tiros / partido | 20,8 | 23,9 | 13,1 | 13,7 |
-| Tiros a puerta / partido | 7,9 | 8,5 | 5,0 | 5,7 |
-| Tiros recibidos | 10,9 | 9,6 | 13,7 | 13,7 |
-| Tiros a puerta recibidos | 4,0 | 3,5 | 5,2 | 5,0 |
+| xG a favor | 2,04 | 2,05 | 1,46 | 1,56 |
+| xG en contra | 1,36 | 1,19 | 1,72 | 1,58 |
+| Tiros / partido | 20,8 | 23,9 | 13,2 | 14,0 |
+| Tiros a puerta / partido | 7,9 | 8,5 | 4,9 | 5,5 |
+| Tiros recibidos | 10,9 | 9,6 | 14,1 | 14,4 |
+| Tiros a puerta recibidos | 4,0 | 3,5 | 5,4 | 5,4 |
 | Posesión media % | 62 | 65 | 46 | 50 |
-| Córners a favor | 7,0 | 7,5 | 3,9 | 4,3 |
-| Córners en contra | 3,7 | 3,0 | 5,1 | 5,7 |
-| Córners a favor 1ª parte | 3,8 | 3,5 | 1,5 | 1,9 |
-| Córners a favor 2ª parte | 3,1 | 3,9 | 2,5 | 2,4 |
-| Córners totales del partido | 10,7 | 10,5 | 9,0 | 10,0 |
-| Córners totales 1ª parte | 5,3 | 4,6 | 3,5 | 4,4 |
-| Córners totales 2ª parte | 5,4 | 5,8 | 5,5 | 5,6 |
-| Más de 8,5 córners | 84% | 77% | 67% | 71% |
-| Más de 9,5 córners | 60% | 54% | 33% | 43% |
-| Más de 10,5 córners | 52% | 46% | 27% | 29% |
-| Faltas cometidas | 9,8 | 8,5 | 12,0 | 13,4 |
-| Faltas recibidas | 11,1 | 10,5 | 14,3 | 14,7 |
-| Amarillas propias | 1,6 | 1,2 | 1,7 | 2,3 |
-| Amarillas del rival | 1,8 | 1,8 | 1,7 | 2,0 |
-| Rojas / partido | 0,00 | 0,00 | 0,07 | 0,00 |
+| Córners a favor | 7,0 | 7,5 | 4,2 | 4,9 |
+| Córners en contra | 3,7 | 3,0 | 5,2 | 6,0 |
+| Córners a favor 1ª parte | 3,8 | 3,5 | 1,6 | 2,0 |
+| Córners a favor 2ª parte | 3,1 | 3,9 | 2,7 | 2,9 |
+| Córners totales del partido | 10,7 | 10,5 | 9,5 | 10,9 |
+| Córners totales 1ª parte | 5,3 | 4,6 | 3,8 | 4,9 |
+| Córners totales 2ª parte | 5,4 | 5,8 | 5,7 | 6,0 |
+| Más de 8,5 córners | 84% | 77% | 69% | 75% |
+| Más de 9,5 córners | 60% | 54% | 38% | 50% |
+| Más de 10,5 córners | 52% | 46% | 31% | 38% |
+| Faltas cometidas | 9,8 | 8,5 | 12,0 | 13,2 |
+| Faltas recibidas | 11,1 | 10,5 | 14,2 | 14,5 |
+| Amarillas propias | 1,6 | 1,2 | 1,8 | 2,4 |
+| Amarillas del rival | 1,8 | 1,8 | 1,6 | 1,9 |
+| Rojas / partido | 0,00 | 0,00 | 0,06 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Ajax | Recibe Ajax | Tarjetas Ajax | Goles Cambuur | Recibe Cambuur | Tarjetas Cambuur |
 |---|---|---|---|---|---|---|
-| 1-15' | 12 | 2 | 2 | 6 | 5 | 0 |
+| 1-15' | 12 | 2 | 2 | 6 | 5 | 1 |
 | 16-30' | 7 | 6 | 5 | 5 | 7 | 4 |
 | 31-45' | 16 | 8 | 7 | 5 | 4 | 4 |
-| 46-60' | 15 | 4 | 2 | 6 | 3 | 6 |
+| 46-60' | 15 | 4 | 2 | 7 | 3 | 6 |
 | 61-75' | 14 | 3 | 8 | 2 | 4 | 7 |
-| 76-90' | 12 | 9 | 15 | 10 | 9 | 11 |
+| 76-90' | 12 | 9 | 15 | 10 | 11 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -153,29 +153,29 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Cambuur
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Eredivisie | Heerenveen 2-1 Cambuur | fuera | 9-8 | 16 (4) - 19 (8) | 3-1 |
 | 2026-12-01 | KNVB Beker | Waalwijk 1-2 Cambuur | fuera | 6-3 | 13 (4) - 8 (2) | 2-1 |
 | 2026-11-28 | Eredivisie | Cambuur 2-2 Sparta Rotterdam | casa | 4-2 | 17 (3) - 14 (5) | 0-0 |
 | 2026-11-21 | Eredivisie | Utrecht 2-3 Cambuur | fuera | 3-3 | 16 (8) - 17 (10) | 3-2 |
 | 2026-11-08 | Eredivisie | Cambuur 2-5 PSV Eindhoven | casa | 1-1 | 10 (3) - 16 (7) | 3-2 |
 | 2026-10-31 | Eredivisie | Cambuur 4-0 GO Ahead Eagles | casa | 7-2 | 15 (7) - 10 (1) | 2-1 |
-| 2026-10-27 | KNVB Beker | Kloetinge 0-2 Cambuur | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Cambuur
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Ismaël Baouf | D | 15 | 1302 | 2 | 0 | 14 | 0,9 | 7 | 0,5 | 17 | 14 | 0,9 | 2 | 0 |
-| Rafik El Arguioui | M | 15 | 1294 | 8 | 4 | 38 | 2,5 | 17 | 1,1 | 17 | 13 | 0,9 | 3 | 0 |
-| Nicky Souren | M | 15 | 1277 | 1 | 1 | 6 | 0,4 | 4 | 0,3 | 12 | 12 | 0,8 | 3 | 0 |
-| T. Jansen | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,4 | 1 | 0 |
-| Ilyes Hamache | M | 15 | 1147 | 7 | 4 | 22 | 1,5 | 13 | 0,9 | 3 | 11 | 0,7 | 0 | 0 |
-| Morgan Costarelli | D | 15 | 1072 | 1 | 3 | 9 | 0,6 | 3 | 0,2 | 13 | 15 | 1,0 | 2 | 0 |
-| Billy van Duijl | D | 12 | 1055 | 1 | 2 | 4 | 0,3 | 1 | 0,1 | 11 | 10 | 0,8 | 1 | 0 |
-| D. Bouah | D | 11 | 748 | 0 | 1 | 9 | 0,8 | 1 | 0,1 | 16 | 19 | 1,7 | 2 | 1 |
-| N. Binder | F | 12 | 733 | 6 | 2 | 14 | 1,2 | 7 | 0,6 | 11 | 13 | 1,1 | 1 | 0 |
-| Mathieu Maertens | M | 11 | 702 | 0 | 1 | 12 | 1,1 | 4 | 0,4 | 26 | 31 | 2,8 | 3 | 0 |
-| Jason Ceka | M | 9 | 616 | 2 | 2 | 14 | 1,6 | 6 | 0,7 | 9 | 13 | 1,4 | 1 | 0 |
-| Sami Bouhoudane | F | 14 | 590 | 1 | 3 | 10 | 0,7 | 3 | 0,2 | 4 | 5 | 0,4 | 1 | 0 |
-| Iwan Henstra | F | 13 | 480 | 2 | 0 | 11 | 0,8 | 5 | 0,4 | 4 | 5 | 0,4 | 1 | 0 |
+| I. Baouf | D | 16 | 1392 | 2 | 0 | 14 | 0,9 | 7 | 0,4 | 19 | 17 | 1,1 | 2 | 0 |
+| R. El Arguioui | M | 16 | 1384 | 9 | 4 | 42 | 2,6 | 19 | 1,2 | 21 | 14 | 0,9 | 3 | 0 |
+| N. Souren | M | 16 | 1361 | 1 | 1 | 7 | 0,4 | 4 | 0,2 | 13 | 12 | 0,8 | 3 | 0 |
+| T. Jansen | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,4 | 1 | 0 |
+| I. Hamache | M | 16 | 1237 | 7 | 4 | 23 | 1,4 | 13 | 0,8 | 3 | 13 | 0,8 | 0 | 0 |
+| M. Costarelli | D | 16 | 1162 | 1 | 3 | 11 | 0,7 | 4 | 0,2 | 14 | 15 | 0,9 | 2 | 0 |
+| B. van Duijl | D | 13 | 1145 | 1 | 2 | 5 | 0,4 | 1 | 0,1 | 12 | 10 | 0,8 | 1 | 0 |
+| D. Bouah | D | 12 | 833 | 0 | 1 | 10 | 0,8 | 1 | 0,1 | 18 | 19 | 1,6 | 3 | 1 |
+| N. Binder | F | 13 | 823 | 6 | 2 | 16 | 1,2 | 7 | 0,5 | 11 | 13 | 1,0 | 1 | 0 |
+| M. Maertens | M | 12 | 773 | 0 | 1 | 13 | 1,1 | 4 | 0,3 | 27 | 34 | 2,8 | 4 | 0 |
+| J. Çeka | M | 10 | 706 | 2 | 2 | 16 | 1,6 | 6 | 0,6 | 9 | 16 | 1,6 | 2 | 0 |
+| S. Bouhoudane | F | 15 | 596 | 1 | 3 | 10 | 0,7 | 3 | 0,2 | 4 | 5 | 0,3 | 1 | 0 |
+| Iwan Henstra | F | 14 | 485 | 2 | 0 | 12 | 0,9 | 6 | 0,4 | 4 | 5 | 0,4 | 1 | 0 |
 | J. Amofa | D | 8 | 465 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 9 | 8 | 1,0 | 0 | 0 |
 | Fabian Kvam | F | 10 | 392 | 1 | 0 | 5 | 0,5 | 3 | 0,3 | 5 | 9 | 0,9 | 0 | 0 |
 | Lucas Jetten | D | 7 | 389 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 2 | 8 | 1,1 | 1 | 0 |

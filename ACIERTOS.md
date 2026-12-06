@@ -1,13 +1,13 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 753 · aciertos: 469 (62%) · beneficio a 1 € por pick: -72.01 €
+Picks ya jugados: 754 · aciertos: 470 (62%) · beneficio a 1 € por pick: -71.44 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
 | goles | 165 | 254 | 65% | -18.82 € |
-| jugador | 160 | 248 | 65% | -27.33 € |
+| jugador | 161 | 249 | 65% | -26.76 € |
 | resultado | 94 | 149 | 63% | -4.69 € |
 | tarjetas | 21 | 38 | 55% | -4.85 € |
 | tiros | 8 | 15 | 53% | -1.74 € |
@@ -59,6 +59,9 @@ Picks ya jugados: 753 · aciertos: 469 (62%) · beneficio a 1 € por pick: -72.
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
+
+### 2026-12-06 · 1/1
+- ✅ Andrew Moran comete 1+ faltas · 1.57 (1-1)
 
 ### 2026-12-05 · 20/38
 - ❌ Más de 9,5 córners en FC Porto B–Academica · 1.73 (2-3)
@@ -128,24 +131,4 @@ Picks ya jugados: 753 · aciertos: 469 (62%) · beneficio a 1 € por pick: -72.
 - ✅ Más de 9,5 córners en Oviedo–Celta de Vigo II · 1.73 (2-2)
 - ❌ Cagliari marca · 1.53 (0-1)
 - ✅ SC Braga hace más córners · 1.28 (1-1)
-
-### 2026-11-29 · 14/18
-- ✅ Thierno Barry: 2+ tiros · 1.33 (1-1)
-- ✅ Alexis Mac Allister: 1+ tiros · 1.25 (1-1)
-- ✅ Granada CF gana alguna de las dos partes · 1.33 (3-1)
-- ✅ Gana el Granada CF · 1.57 (3-1)
-- ✅ Scott McTominay: 2+ tiros · 1.25 (0-0)
-- ❌ Marseille hace más córners · 1.57 (0-2)
-- ✅ Gana el Marseille · 1.91 (0-2)
-- ✅ Brighton ve más de 1,5 tarjetas · 1.53 (0-1)
-- ✅ Más de 1,5 goles en la 2ª parte del SC Freiburg–RB Leipzig · 1.67 (2-2)
-- ✅ Deportivo La Coruna marca · 1.50 (1-5)
-- ✅ Sebastian Szymanski: 1+ tiros · 1.33 (3-2)
-- ✅ Toulouse o empate · 1.44 (3-2)
-- ❌ Manchester City hace más de 0,5 fueras de juego · 1.50 (2-2)
-- ✅ Más de 1,5 goles en la 2ª parte del Cadiz–Cordoba · 1.73 (1-3)
-- ✅ Gana el GIL Vicente · 1.80 (4-1)
-- ✅ Bayer Leverkusen hace más de 3,5 córners · 1.67 (1-2)
-- ❌ Daouda Weidmann: 2+ tiros · 1.30 (0-1)
-- ❌ Real Sociedad ve más de 1,5 tarjetas · 1.50 (2-4)
 

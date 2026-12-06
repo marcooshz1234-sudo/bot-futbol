@@ -1,12 +1,12 @@
 # Viking – Feyenoord
 **Champions League** · League Stage - 6 · 08/12/2026 18:45 (hora España) · Lyse Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 08:27._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 04:12_
+_Actualizadas: 06/12 15:16_
 
-- **1X2:** 1 **2.50**  ·  X **4.00**  ·  2 **2.35**
+- **1X2:** 1 **2.60**  ·  X **3.75**  ·  2 **2.55**
 - **Doble oportunidad:** 1X **1.57**  ·  12 **1.22**  ·  X2 **1.50**
 - **Ambos marcan:** Sí **1.36**  ·  No **3.00**
 - **Goles más/menos:**
