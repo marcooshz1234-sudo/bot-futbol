@@ -50,7 +50,7 @@ def titulares(fid, ahora, api=None):
         if not os.environ.get("API_FOOTBALL_KEY"):
             return None
         from bot import API
-        api = API()
+        api = API(os.environ["API_FOOTBALL_KEY"])
     noms = []
     try:
         for eq in api.get("fixtures/lineups", fixture=fid) or []:

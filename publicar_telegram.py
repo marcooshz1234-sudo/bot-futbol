@@ -407,8 +407,14 @@ def main(objetivo=None):
             import alineacion_tg
             al = alineacion_tg.estado(p, ahora) if cuando <= ahora else None
         except Exception as e:
+            # 06/12: el Merino salió sin mirar la alineación porque aquí falló (API sin clave) y se dejaba pasar.
+            # Ahora, si es pick de jugador y no se puede mirar, NO sale (espera; a la hora del partido, caduca)
             print("alineacion_tg:", e)
-            al = None
+            try:
+                import alineacion_tg as _A
+                al = ("espera", None) if _A.es_de_jugador(p) else None
+            except Exception:
+                al = ("espera", None)
         if al and al[0] == "espera":
             continue
         if al and al[0] == "no":

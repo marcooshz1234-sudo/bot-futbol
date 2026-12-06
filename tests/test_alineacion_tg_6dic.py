@@ -60,3 +60,12 @@ class AlineacionTG(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FalloCerrado(unittest.TestCase):
+    """06/12: con un error al mirar la alineación, el Merino salió igual. Ahora no sale."""
+    def test_api_con_clave_y_fallo_cerrado(self):
+        src = (Path(__file__).resolve().parent.parent / "alineacion_tg.py").read_text(encoding="utf-8")
+        self.assertIn('API(os.environ["API_FOOTBALL_KEY"])', src)
+        pt = (Path(__file__).resolve().parent.parent / "publicar_telegram.py").read_text(encoding="utf-8")
+        self.assertIn('al = ("espera", None) if _A.es_de_jugador(p) else None', pt)
