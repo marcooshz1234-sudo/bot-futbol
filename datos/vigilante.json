@@ -1,14 +1,6 @@
 {
  "informe": "2026-12-06",
  "vistos": {
-  "repe-2026-12-04-1552844|Goals Over/Under - Second Half|Over 1.5": "2026-12-03T20:00",
-  "repe-2026-12-04-1552844|Away Player Shots|Achraf Hakimi - 2": "2026-12-03T20:00",
-  "repe-2026-12-04-1575239|Away Player Shots|Laurin Curda - 1": "2026-12-03T20:00",
-  "repe-2026-12-04-1552844|Anytime Goal Scorer|Senny Mayulu": "2026-12-03T20:00",
-  "repe-2026-12-04-1575239|Total - Away|Over 0.5": "2026-12-03T20:00",
-  "repe-2026-12-04-1575562|Total - Away|Over 0.5": "2026-12-03T20:00",
-  "repe-2026-12-04-1550218|Both Teams Score|Yes": "2026-12-03T20:00",
-  "repe-2026-12-04-1550218|Home Player Shots|Jens Odgaard - 2": "2026-12-03T20:00",
   "repe-2026-12-04-1575239|Away Player Shots|Santiago Castaneda - 1": "2026-12-04T00:05",
   "repe-2026-12-04-1570473|Double Chance|Draw/Away": "2026-12-04T00:05",
   "repe-2026-12-04-1552844|Home Player Shots|Casper Tengstedt - 3": "2026-12-04T00:05",
@@ -180,7 +172,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-06T19:52",
+ "revisado": "2026-12-06T20:03",
  "historial": [
   {
    "hora": "2026-12-06T18:51",

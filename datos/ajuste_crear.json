@@ -1,6 +1,6 @@
 {
  "claves": {
-  "corners+corners/partido": -0.0654,
+  "corners+corners/partido": -0.0655,
   "corners+goles/contrario": -0.0428,
   "corners+goles/mismo": 0.0678,
   "corners+jugador/contrario": 0.0143,
@@ -8,7 +8,7 @@
   "corners+jugador/partido": -0.1176,
   "corners+resultado/contrario": -0.0547,
   "corners+resultado/mismo": 0.1106,
-  "corners+resultado/partido": -0.0654,
+  "corners+resultado/partido": -0.0655,
   "corners+tarjetas/contrario": 0.0107,
   "corners+tiros/contrario": 0.1534,
   "corners+tiros/partido": -0.1166,
@@ -16,7 +16,7 @@
   "goleador+jugador/partido": -0.1984,
   "goleador+resultado/partido": -0.0717,
   "goles+goles/partido": -0.0428,
-  "goles+jugador/contrario": 0.0248,
+  "goles+jugador/contrario": 0.0247,
   "goles+jugador/mismo": 0.1181,
   "goles+jugador/partido": 0.0432,
   "goles+resultado/partido": -0.0428,
@@ -40,7 +40,7 @@
   "resultado+tiros/partido": -0.1156
  },
  "beta": 0.771,
- "n": 195,
+ "n": 196,
  "error_antes": 10.5,
  "error_ahora": 2.0
 }

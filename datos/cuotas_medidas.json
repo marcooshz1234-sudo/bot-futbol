@@ -8986,5 +8986,24 @@
   "multiplicando": 3.165,
   "aj": 0.7950777398789425,
   "parejas": []
+ },
+ {
+  "id": "2026-12-07-loca-th-noche-2300-escudos",
+  "fecha": "2026-12-06T23:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1576551|To Win Either Half|Home",
+   "1576551|Total - Away|Over 0.5",
+   "1576551|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.44,
+   1.44,
+   2.0
+  ],
+  "real": 3.66,
+  "multiplicando": 4.147,
+  "aj": 0.848934229796914,
+  "parejas": []
  }
 ]
