@@ -1,8 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-25-loca-th-noche-2330-x500|1635682|Away Player Shots|Lennart Karl - 3|M. Olise",
-  "clave|2026-11-25-pick-claude-1|1635673|Match Winner|Home|P. Zieliński",
-  "clave|2026-11-25-pick-claude-4|1635682|Away Player Shots Total|Over 16.5|M. Olise",
   "clave|2026-11-25-pick-claude-5|1635703|Away Player Shots|Paulo Dybala - 2|D. Malen",
   "clave|2026-11-25-pick-claude-8|1635703|Total - Away|Over 0.5|D. Malen",
   "clave|2026-11-25-pick-seguro-2|1635682|Away Player Shots|Joshua Kimmich - 1|M. Olise",
@@ -482,8 +479,11 @@
   "clave|2026-12-06-ganadores-premier|1557501|Match Winner|Home|H. Armstrong",
   "clave|2026-12-06-ganadores-premier|1557504|Match Winner|Home|Nico González",
   "clave|2026-12-06-ganadores-resto|1550221|Match Winner|Home|S. El Shaarawy",
+  "clave|2026-12-06-ganadores-resto|1575246|Match Winner|Away|J. Ryerson",
   "clave|2026-12-06-loca-th-0900-x100|1557501|To Win Either Half|Home|H. Armstrong",
+  "clave|2026-12-06-loca-th-0900-x100|1575246|Match Winner|Away|J. Ryerson",
   "clave|2026-12-06-loca-th-noche-2100-x100|1550221|To Win Either Half|Home|S. El Shaarawy",
+  "clave|2026-12-06-loca-th-noche-2100-x100|1575246|Match Winner|Away|J. Ryerson",
   "clave|2026-12-06-loca-th-noche-2200-escudos|1550221|Home Player Shots|Johan Vasquez - 1|S. El Shaarawy",
   "clave|2026-12-06-loca-th-noche-2200-escudos|1550221|To Win Either Half|Home|S. El Shaarawy",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
@@ -6522,13 +6522,148 @@
    }
   },
   "1575246": {
-   "hora": "2026-12-06T15:03:09.659326+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-06T15:11:09.755695+01:00",
+   "xi": [
+    "L. Karius",
+    "M. Ayhan",
+    "N. Katić",
+    "H. Kuruçay",
+    "Vitalie  Becker",
+    "S. El-Faouzi",
+    "R. Gosens",
+    "D. Ljubičić",
+    "K. Karaman",
+    "A. Aouchiche",
+    "M. Sylla",
+    "G. Kobel",
+    "W. Anton",
+    "N. Schlotterbeck",
+    "R. Bensebaïni",
+    "Kouakou Joane Gadou",
+    "J. Bellingham",
+    "J. Veerman",
+    "F. Nmecha",
+    "M. Beier",
+    "Fábio Silva",
+    "S. Guirassy"
+   ],
+   "banquillo": [
+    "Mika Khadr",
+    "Hwang Hee-Chan",
+    "A. Gantenbein",
+    "E. Džeko",
+    "T. Becker",
+    "J. Bachmann",
+    "J. Adamu",
+    "K. Müller",
+    "F. Porath",
+    "M. Sabitzer",
+    "M. Albert",
+    "C. Chukwuemeka",
+    "E. de Pina Duarte dos Santos",
+    "F. Mané",
+    "A. Meyer",
+    "E. Nwaneri",
+    "Kauã Prates",
+    "J. Riedl"
+   ],
+   "equipos": {
+    "174": [
+     {
+      "n": "L. Karius",
+      "pos": "G"
+     },
+     {
+      "n": "M. Ayhan",
+      "pos": "D"
+     },
+     {
+      "n": "N. Katić",
+      "pos": "D"
+     },
+     {
+      "n": "H. Kuruçay",
+      "pos": "D"
+     },
+     {
+      "n": "Vitalie  Becker",
+      "pos": "D"
+     },
+     {
+      "n": "S. El-Faouzi",
+      "pos": "M"
+     },
+     {
+      "n": "R. Gosens",
+      "pos": "M"
+     },
+     {
+      "n": "D. Ljubičić",
+      "pos": "M"
+     },
+     {
+      "n": "K. Karaman",
+      "pos": "M"
+     },
+     {
+      "n": "A. Aouchiche",
+      "pos": "M"
+     },
+     {
+      "n": "M. Sylla",
+      "pos": "F"
+     }
+    ],
+    "165": [
+     {
+      "n": "G. Kobel",
+      "pos": "G"
+     },
+     {
+      "n": "W. Anton",
+      "pos": "D"
+     },
+     {
+      "n": "N. Schlotterbeck",
+      "pos": "D"
+     },
+     {
+      "n": "R. Bensebaïni",
+      "pos": "D"
+     },
+     {
+      "n": "Kouakou Joane Gadou",
+      "pos": "M"
+     },
+     {
+      "n": "J. Bellingham",
+      "pos": "M"
+     },
+     {
+      "n": "J. Veerman",
+      "pos": "M"
+     },
+     {
+      "n": "F. Nmecha",
+      "pos": "M"
+     },
+     {
+      "n": "M. Beier",
+      "pos": "M"
+     },
+     {
+      "n": "Fábio Silva",
+      "pos": "F"
+     },
+     {
+      "n": "S. Guirassy",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570474": {
-   "hora": "2026-12-06T15:03:09.659326+01:00",
+   "hora": "2026-12-06T15:11:09.755695+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
