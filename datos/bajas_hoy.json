@@ -21971,6 +21971,12 @@
    },
    {
     "equipo": 535,
+    "jugador": "C. Dotor",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 535,
     "jugador": "R. Garrido Hierro",
     "tipo": "Missing Fixture",
     "motivo": "Hamstring Injury"
@@ -21986,12 +21992,6 @@
     "jugador": "A. Ochoa",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 535,
-    "jugador": "C. Dotor",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
    }
   ],
   "1550219": [
@@ -22033,6 +22033,12 @@
    },
    {
     "equipo": 490,
+    "jugador": "R. Kofler",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 490,
     "jugador": "J. Liteta",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
@@ -22042,17 +22048,11 @@
     "jugador": "Y. Mina",
     "tipo": "Missing Fixture",
     "motivo": "Thigh Injury"
-   },
-   {
-    "equipo": 490,
-    "jugador": "R. Kofler",
-    "tipo": "Questionable",
-    "motivo": "Knee Injury"
    }
   ],
   "1575554": []
  },
- "ultima": "2026-12-06T22:36:44.169914+01:00",
+ "ultima": "2026-12-06T23:11:01.858008+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
