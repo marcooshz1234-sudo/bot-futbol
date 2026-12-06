@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-06",
- "generado": "2026-12-06T14:56+01:00",
+ "generado": "2026-12-06T15:26+01:00",
  "rango": [
   "2026-12-06",
   "2026-12-09"
@@ -678,60 +678,6 @@
    "cuota": 2.02
   },
   {
-   "equipo": "Borussia Dortmund",
-   "liga": "Bundesliga",
-   "partido": "FC Schalke 04–Borussia Dortmund",
-   "hora": "2026-12-06T15:30",
-   "logo": "https://media.api-sports.io/football/teams/165.png",
-   "patas": [
-    {
-     "sel": "1575246|Player Fouls Committed|Waldemar Anton - 1",
-     "texto": "Waldemar Anton: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,69 por 90' (3-1-2-2-2-0)",
-     "nota": 0.864,
-     "equipo": "Borussia Dortmund",
-     "lado": "V",
-     "partido": "FC Schalke 04–Borussia Dortmund",
-     "hora": "2026-12-06T15:30"
-    },
-    {
-     "sel": "1575246|Player Fouls Committed|Kouakou Gadou - 1",
-     "texto": "Kouakou Gadou: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 1,06 por 90' (1-1-2-1-0)",
-     "nota": 0.8025714285714286,
-     "equipo": "Borussia Dortmund",
-     "lado": "V",
-     "partido": "FC Schalke 04–Borussia Dortmund",
-     "hora": "2026-12-06T15:30"
-    },
-    {
-     "sel": "1575246|Corners 1x2|Away",
-     "texto": "Borussia Dortmund saca más córners",
-     "cuota": 1.5,
-     "p": 0.69,
-     "dato": "6,2 córners de Borussia Dortmund contra 4,2 del rival",
-     "nota": 0.7073052644421486,
-     "partido": "FC Schalke 04–Borussia Dortmund",
-     "hora": "2026-12-06T15:30"
-    },
-    {
-     "sel": "1575246|ShotOnTarget 1x2|Away",
-     "texto": "Borussia Dortmund remata más a puerta",
-     "cuota": 1.44,
-     "p": 0.702,
-     "dato": "5,3 remates a puerta de Borussia Dortmund contra 3,2 del rival",
-     "nota": 0.695063601464643,
-     "partido": "FC Schalke 04–Borussia Dortmund",
-     "hora": "2026-12-06T15:30"
-    }
-   ],
-   "cuota": 4.48
-  },
-  {
    "equipo": "Nice",
    "liga": "Ligue 1",
    "partido": "Marseille–Nice",
@@ -958,19 +904,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1575246|ShotOnTarget 1x2|Away",
-     "texto": "Borussia Dortmund remata más a puerta",
-     "cuota": 1.44,
-     "p": 0.702,
-     "dato": "5,3 remates a puerta de Borussia Dortmund contra 3,2 del rival",
-     "nota": 0.695063601464643,
-     "partido": "FC Schalke 04–Borussia Dortmund",
-     "hora": "2026-12-06T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/174.png",
-     "logo_v": "https://media.api-sports.io/football/teams/165.png"
-    },
-    {
      "sel": "1570474|Home Player Shots|Nico Williams - 2",
      "texto": "Nico Williams: 2+ remates",
      "cuota": 1.4,
@@ -1016,12 +949,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
-     "sel": "1575247|Away Team Total Cards|Over 1.5",
-     "texto": "VfB Stuttgart ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.61,
-     "dato": "2,0 tarjetas de media para VfB Stuttgart en este cruce",
-     "nota": 0.61,
+     "sel": "1575247|Both Teams Score|Yes",
+     "texto": "Ambos marcan (SV Elversberg–VfB Stuttgart)",
+     "cuota": 1.36,
+     "p": 0.625,
+     "dato": "marcan los dos en el 67% y el 27% de sus partidos",
+     "nota": 0.625,
      "partido": "SV Elversberg–VfB Stuttgart",
      "hora": "2026-12-06T17:30",
      "liga": "Bundesliga",
@@ -1045,12 +978,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/494.png"
     },
     {
-     "sel": "1570477|Total - Away|Over 0.5",
-     "texto": "Valencia marca",
-     "cuota": 1.5,
-     "p": 0.836,
-     "dato": "marca 1,8 por partido y el rival encaja 1,4",
-     "nota": 0.9638683914039912,
+     "sel": "1570477|Shots.1x2|Home",
+     "texto": "Getafe remata más que el rival",
+     "cuota": 1.57,
+     "p": 0.773,
+     "dato": "14,7 remates de Getafe contra 10,4 del rival",
+     "nota": 0.8665269281908903,
      "partido": "Getafe–Valencia",
      "hora": "2026-12-06T18:30",
      "liga": "LaLiga",
@@ -1097,26 +1030,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 65.85,
-   "prob": 0.097
+   "cuota": 43.39,
+   "prob": 0.13
   },
   {
    "patas": [
-    {
-     "sel": "1575246|Player Fouls Committed|Waldemar Anton - 1",
-     "texto": "Waldemar Anton: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,69 por 90' (3-1-2-2-2-0)",
-     "nota": 0.864,
-     "equipo": "Borussia Dortmund",
-     "lado": "V",
-     "partido": "FC Schalke 04–Borussia Dortmund",
-     "hora": "2026-12-06T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/174.png",
-     "logo_v": "https://media.api-sports.io/football/teams/165.png"
-    },
     {
      "sel": "1570474|Home Player Shots|Nico Williams - 2",
      "texto": "Nico Williams: 2+ remates",
@@ -1193,12 +1111,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/494.png"
     },
     {
-     "sel": "1570477|Total - Away|Over 0.5",
-     "texto": "Valencia marca",
-     "cuota": 1.5,
-     "p": 0.836,
-     "dato": "marca 1,8 por partido y el rival encaja 1,4",
-     "nota": 0.9638683914039912,
+     "sel": "1570477|Shots.1x2|Home",
+     "texto": "Getafe remata más que el rival",
+     "cuota": 1.57,
+     "p": 0.773,
+     "dato": "14,7 remates de Getafe contra 10,4 del rival",
+     "nota": 0.8665269281908903,
      "partido": "Getafe–Valencia",
      "hora": "2026-12-06T18:30",
      "liga": "LaLiga",
@@ -1221,6 +1139,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/523.png"
     },
     {
+     "sel": "1552839|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Marseille–Nice)",
+     "cuota": 1.44,
+     "p": 0.585,
+     "dato": "marcan los dos en el 50% y el 40% de sus partidos",
+     "nota": 0.585,
+     "partido": "Marseille–Nice",
+     "hora": "2026-12-06T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/81.png",
+     "logo_v": "https://media.api-sports.io/football/teams/84.png",
+     "solo_todo": true
+    },
+    {
      "sel": "1570475|Player Fouls Committed|Morten Hjulmand - 1",
      "texto": "Morten Hjulmand: comete 1+ falta",
      "cuota": 1.4,
@@ -1236,8 +1168,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 33.45,
-   "prob": 0.205,
+   "cuota": 35.01,
+   "prob": 0.139,
    "clave": "dia-2026-12-06-a",
    "titulo": "📅 La del domingo · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -1245,21 +1177,6 @@
   },
   {
    "patas": [
-    {
-     "sel": "1575246|Player Fouls Committed|Satoshi Tanaka - 1",
-     "texto": "Satoshi Tanaka: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 1,08 por 90' (0-1-2-1-1)",
-     "nota": 0.7792857142857144,
-     "equipo": "FC Schalke 04",
-     "lado": "L",
-     "partido": "FC Schalke 04–Borussia Dortmund",
-     "hora": "2026-12-06T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/174.png",
-     "logo_v": "https://media.api-sports.io/football/teams/165.png"
-    },
     {
      "sel": "1570474|Player Fouls Committed|Dean Huijsen - 1",
      "texto": "Dean Huijsen: comete 1+ falta",
@@ -1320,12 +1237,27 @@
      "logo_v": "https://media.api-sports.io/football/teams/494.png"
     },
     {
-     "sel": "1570477|Shots.1x2|Home",
-     "texto": "Getafe remata más que el rival",
-     "cuota": 1.57,
-     "p": 0.773,
-     "dato": "14,7 remates de Getafe contra 10,4 del rival",
-     "nota": 0.8665269281908903,
+     "sel": "1550222|Player Fouls Committed|James Abankwah - 1",
+     "texto": "James Abankwah: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,94 por 90' (2-1-4-2-1-0)",
+     "nota": 0.864,
+     "equipo": "Udinese",
+     "lado": "V",
+     "partido": "Juventus–Udinese",
+     "hora": "2026-12-06T18:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/496.png",
+     "logo_v": "https://media.api-sports.io/football/teams/494.png"
+    },
+    {
+     "sel": "1570477|Total - Home|Over 0.5",
+     "texto": "Getafe marca",
+     "cuota": 1.44,
+     "p": 0.721,
+     "dato": "marca 1,3 por partido y el rival encaja 0,8",
+     "nota": 0.7274350397508815,
      "partido": "Getafe–Valencia",
      "hora": "2026-12-06T18:30",
      "liga": "LaLiga",
@@ -1333,18 +1265,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
-     "sel": "1552839|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Marseille–Nice)",
-     "cuota": 1.44,
-     "p": 0.585,
-     "dato": "marcan los dos en el 50% y el 40% de sus partidos",
-     "nota": 0.585,
-     "partido": "Marseille–Nice",
-     "hora": "2026-12-06T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/81.png",
-     "logo_v": "https://media.api-sports.io/football/teams/84.png",
-     "solo_todo": true
+     "sel": "1570477|Goals Over/Under First Half|Over 0.5",
+     "texto": "Gol en la 1ª parte",
+     "cuota": 1.57,
+     "p": 0.693,
+     "dato": "1,2 goles de media en las primeras partes de los dos",
+     "nota": 0.7225074515969808,
+     "partido": "Getafe–Valencia",
+     "hora": "2026-12-06T18:30",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/546.png",
+     "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
      "sel": "1570475|Total - Away|Over 0.5",
@@ -1375,8 +1306,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 33.11,
-   "prob": 0.068,
+   "cuota": 34.05,
+   "prob": 0.078,
    "clave": "dia-2026-12-06-b",
    "titulo": "📅 La del domingo · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -1388,19 +1319,6 @@
    "expl": "Una pata de cada partido del domingo 6 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1575246|Corners 1x2|Away",
-     "texto": "Borussia Dortmund saca más córners",
-     "cuota": 1.5,
-     "p": 0.69,
-     "dato": "6,2 córners de Borussia Dortmund contra 4,2 del rival",
-     "nota": 0.7073052644421486,
-     "partido": "FC Schalke 04–Borussia Dortmund",
-     "hora": "2026-12-06T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/174.png",
-     "logo_v": "https://media.api-sports.io/football/teams/165.png"
-    },
     {
      "sel": "1570474|Player Fouls Committed|Dean Huijsen - 1",
      "texto": "Dean Huijsen: comete 1+ falta",
@@ -1475,12 +1393,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/494.png"
     },
     {
-     "sel": "1570477|Shots.1x2|Home",
-     "texto": "Getafe remata más que el rival",
-     "cuota": 1.57,
-     "p": 0.773,
-     "dato": "14,7 remates de Getafe contra 10,4 del rival",
-     "nota": 0.8665269281908903,
+     "sel": "1570477|Total - Home|Over 0.5",
+     "texto": "Getafe marca",
+     "cuota": 1.44,
+     "p": 0.721,
+     "dato": "marca 1,3 por partido y el rival encaja 0,8",
+     "nota": 0.7274350397508815,
      "partido": "Getafe–Valencia",
      "hora": "2026-12-06T18:30",
      "liga": "LaLiga",
@@ -1531,8 +1449,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 78.33,
-   "prob": 0.056
+   "cuota": 47.9,
+   "prob": 0.076
   },
   {
    "clave": "todo-2026-12-06-3",
@@ -1540,21 +1458,6 @@
    "expl": "Una pata de cada partido del domingo 6 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1575246|Player Fouls Committed|Waldemar Anton - 1",
-     "texto": "Waldemar Anton: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,69 por 90' (3-1-2-2-2-0)",
-     "nota": 0.864,
-     "equipo": "Borussia Dortmund",
-     "lado": "V",
-     "partido": "FC Schalke 04–Borussia Dortmund",
-     "hora": "2026-12-06T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/174.png",
-     "logo_v": "https://media.api-sports.io/football/teams/165.png"
-    },
     {
      "sel": "1570474|Home Player Shots|Alex Berenguer - 2",
      "texto": "Alex Berenguer: 2+ remates",
@@ -1601,19 +1504,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
-     "sel": "1575247|Player Fouls Committed|Finn Jeltsch - 1",
-     "texto": "Finn Jeltsch: comete 1+ falta",
+     "sel": "1575247|Away Team Total Cards|Over 1.5",
+     "texto": "VfB Stuttgart ve 2 o más tarjetas",
      "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,62 por 90' (1-1-0-2-3-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "VfB Stuttgart",
-     "lado": "V",
+     "p": 0.61,
+     "dato": "2,0 tarjetas de media para VfB Stuttgart en este cruce",
+     "nota": 0.61,
      "partido": "SV Elversberg–VfB Stuttgart",
      "hora": "2026-12-06T17:30",
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/1660.png",
-     "logo_v": "https://media.api-sports.io/football/teams/172.png"
+     "logo_v": "https://media.api-sports.io/football/teams/172.png",
+     "solo_todo": true
     },
     {
      "sel": "1550222|Player Fouls Committed|Enzo Ebosse - 1",
@@ -1631,12 +1533,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/494.png"
     },
     {
-     "sel": "1570477|Total - Home|Over 0.5",
-     "texto": "Getafe marca",
-     "cuota": 1.44,
-     "p": 0.721,
-     "dato": "marca 1,3 por partido y el rival encaja 0,8",
-     "nota": 0.7274350397508815,
+     "sel": "1570477|Goals Over/Under First Half|Over 0.5",
+     "texto": "Gol en la 1ª parte",
+     "cuota": 1.57,
+     "p": 0.693,
+     "dato": "1,2 goles de media en las primeras partes de los dos",
+     "nota": 0.7225074515969808,
      "partido": "Getafe–Valencia",
      "hora": "2026-12-06T18:30",
      "liga": "LaLiga",
@@ -1688,8 +1590,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 80.25,
-   "prob": 0.075
+   "cuota": 60.76,
+   "prob": 0.069
   },
   {
    "clave": "todo-2026-12-08",
