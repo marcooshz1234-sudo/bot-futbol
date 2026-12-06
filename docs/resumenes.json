@@ -1,132 +1,4 @@
 {
-  "2026-11-07": {
-    "dia": "2026-11-07",
-    "total": 18,
-    "cuentas": {
-      "verde": 4,
-      "rojo": 14,
-      "pendiente": 0,
-      "sin_datos": 0,
-      "no_jugo": 0,
-      "sin_resolver": 0
-    },
-    "combis": [
-      {
-        "id": "2026-11-07-ganadores-win",
-        "titulo": "🏆 PARTIDOS DE HOY - GANADORES",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-07-pick-seguro",
-        "titulo": "🔒 PICK SEGURO DEL DÍA 🔒",
-        "estado": "verde",
-        "cuota": 1.5
-      },
-      {
-        "id": "2026-11-07-escalera",
-        "titulo": "🪜 RETO ESCALERA · DÍA 2/7 · x1,80 🍀",
-        "estado": "rojo",
-        "cuota": 1.8
-      },
-      {
-        "id": "2026-11-07-combi-500",
-        "titulo": "🧮 COMBILOCAS — ¡DE 1€ A 500€! x453,38 🧮",
-        "estado": "rojo",
-        "cuota": 453.38
-      },
-      {
-        "id": "2026-11-07-combi-partido-1557463",
-        "titulo": "✅ COMBI LOCAS | PREMIER",
-        "estado": "rojo",
-        "cuota": 5.2
-      },
-      {
-        "id": "2026-11-07-combi-tres",
-        "titulo": "🔥⚽ COMBILOCAS — ¡COMBI DEL SÁBADO x3,39! 🍀",
-        "estado": "rojo",
-        "cuota": 3.39
-      },
-      {
-        "id": "2026-11-07-combi-partido-1575212",
-        "titulo": "✅ COMBI LOCAS | BUNDESLIGA",
-        "estado": "verde",
-        "cuota": 5.35
-      },
-      {
-        "id": "2026-11-07-combi-partido-1557457",
-        "titulo": "✅ COMBI LOCAS | PREMIER",
-        "estado": "rojo",
-        "cuota": 3.95
-      },
-      {
-        "id": "2026-11-07-combi-multi",
-        "titulo": "🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS ≈x26,39! 🍀",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-07-combi-partido-1557461",
-        "titulo": "✅ COMBI LOCAS | PREMIER",
-        "estado": "rojo",
-        "cuota": 5.5
-      },
-      {
-        "id": "2026-11-07-combi-partido-1570005",
-        "titulo": "✅ COMBI LOCAS | SEGUNDA",
-        "estado": "verde",
-        "cuota": 3.57
-      },
-      {
-        "id": "2026-11-07-estrella-1557457",
-        "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 ARSENAL 🆚 HULL CITY 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "estado": "rojo",
-        "cuota": 4.07
-      },
-      {
-        "id": "2026-11-07-combi-loca",
-        "titulo": "🤪🔥 COMBILOCAS — ¡LA LOCA DEL SÁBADO x6,25! 🤪",
-        "estado": "rojo",
-        "cuota": 6.25
-      },
-      {
-        "id": "2026-11-07-combi-partido-1570448",
-        "titulo": "✅ COMBI LOCAS | LALIGA",
-        "estado": "rojo",
-        "cuota": 5.42
-      },
-      {
-        "id": "2026-11-07-estrella-1557465",
-        "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 NOTTINGHAM FOREST 🆚 MANCHESTER CITY 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "estado": "rojo",
-        "cuota": 4.59
-      },
-      {
-        "id": "2026-11-07-combi-partido-1550187",
-        "titulo": "✅ COMBI LOCAS | SERIE A",
-        "estado": "rojo",
-        "cuota": 5.5
-      },
-      {
-        "id": "2026-11-07-combi-partido-1570451",
-        "titulo": "✅ COMBI LOCAS | LALIGA",
-        "estado": "rojo",
-        "cuota": 6.85
-      },
-      {
-        "id": "2026-11-07-combi-partido-1552815",
-        "titulo": "✅ COMBI LOCAS | LIGUE 1",
-        "estado": "rojo",
-        "cuota": 3.43
-      }
-    ],
-    "picks": {
-      "verde": 58,
-      "rojo": 29,
-      "total": 91
-    },
-    "texto": "📊 BALANCE DEL SÁBADO: 4 DE 18 EN VERDE 📊\n\n✅ 🏆 PARTIDOS DE HOY - GANADORES\n✅ 🔒 PICK SEGURO DEL DÍA 🔒 · 1,50\n❌ 🪜 RETO ESCALERA · DÍA 2/7 · x1,80 🍀 · 1,80\n❌ 🧮 COMBILOCAS — ¡DE 1€ A 500€! x453,38 🧮 · 453,38\n❌ ✅ COMBI LOCAS | PREMIER · 5,20\n❌ 🔥⚽ COMBILOCAS — ¡COMBI DEL SÁBADO x3,39! 🍀 · 3,39\n✅ ✅ COMBI LOCAS | BUNDESLIGA · 5,35\n❌ ✅ COMBI LOCAS | PREMIER · 3,95\n❌ 🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS ≈x26,39! 🍀\n❌ ✅ COMBI LOCAS | PREMIER · 5,50\n✅ ✅ COMBI LOCAS | SEGUNDA · 3,57\n❌ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 ARSENAL 🆚 HULL CITY 🏴󠁧󠁢󠁥󠁮󠁧󠁿 · 4,07\n❌ 🤪🔥 COMBILOCAS — ¡LA LOCA DEL SÁBADO x6,25! 🤪 · 6,25\n❌ ✅ COMBI LOCAS | LALIGA · 5,42\n❌ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 NOTTINGHAM FOREST 🆚 MANCHESTER CITY 🏴󠁧󠁢󠁥󠁮󠁧󠁿 · 4,59\n❌ ✅ COMBI LOCAS | SERIE A · 5,50\n❌ ✅ COMBI LOCAS | LALIGA · 6,85\n❌ ✅ COMBI LOCAS | LIGUE 1 · 3,43\n\n✅ 4 acertadas · ❌ 14 falladas · ⏳ 0 sin resolver"
-  },
   "2026-11-08": {
     "dia": "2026-11-08",
     "total": 17,
@@ -4846,5 +4718,31 @@
       "total": 61
     },
     "texto": "📊 BALANCE DEL DOMINGO: 3 DE 19 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 🧨 COMBI POR 39,22 🧨 · 39,22\n❌ 🔥 COMBI EVERTON – FULHAM 🔥 · 3,48\n⏳ Kylian Mbappe (Real Madrid): 4+ tiros · 1,36 · pendiente\n✅ 🪜 Reto escalera · Día 1/7\n❌ 🔥 COMBI ESTAC TROYES – LYON 🔥 · 5,10\n❌ Más de 1,5 goles en la 2ª parte del Lazio–Atalanta · 1,67\n❌ ⚡ COMBI RENNES – STADE BRESTOIS 29 ⚡ · 6,79\n❌ David Hancko: 1+ remate · 1,50\n❌ Vamos con la combi del domingo familia 🔥\n✅ 🚨 COMBI GETAFE – VALENCIA 🚨 · 2,65\n✅ El Valencia marca · 1,50\n❌ 💰🚀 LA DE x36,69 💰🚀 · 36,69\n⏳ Mikel Merino: 2+ remates · 1,73 · pendiente\n❌ 🃏 LA DE LOS TAPADOS 🃏 · 19,70\n❌ 🤑 COMBI x466 🤑\n❌ 💰🚀 COMBI POR 48,31 💰🚀 · 48,31\n❌ Más de 2,5 goles · 1,62\n❌ 🤑💸 LA MILLONARIA x263 🤑💸\n⏳ ⚡ COMBI UNIÃO DE LEIRIA – CHAVES ⚡ · 3,66 · pendiente\n\n✅ 3 acertadas · ❌ 16 falladas · ⏳ 3 sin resolver"
+  },
+  "2026-12-07": {
+    "dia": "2026-12-07",
+    "total": 1,
+    "cuentas": {
+      "verde": 0,
+      "rojo": 0,
+      "pendiente": 1,
+      "sin_datos": 0,
+      "no_jugo": 0,
+      "sin_resolver": 1
+    },
+    "combis": [
+      {
+        "id": "2026-12-07-ganadores-resto",
+        "titulo": "🏆 PARTIDOS DE HOY - GANADORES",
+        "estado": "pendiente",
+        "cuota": null
+      }
+    ],
+    "picks": {
+      "verde": 0,
+      "rojo": 0,
+      "total": 9
+    },
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
   }
 }
