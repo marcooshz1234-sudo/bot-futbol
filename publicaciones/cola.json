@@ -5372,5 +5372,17 @@
     "foto_tg": "publicaciones/media/2026-12-06-pick-extra-valencia.tg.jpg",
     "enviado": "2026-12-06T15:00",
     "mensaje_id": 765
+  },
+  {
+    "id": "2026-12-06-rojo-auto-2026-12-06-pick-seguro-3",
+    "fecha": "2026-12-06T17:15",
+    "texto": "Hoy no ha podido ser ❌\n\n❌ Más de 1,5 goles en la 2ª parte del Lazio–Atalanta (Lazio – Atalanta 2–2)\n\nAquí se marcan también los fallos. Mañana volvemos con todo 💪",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "rojo",
+    "rojo_de": "2026-12-06-pick-seguro-3",
+    "requiere_ok": true,
+    "sin_instagram": true
   }
 ]
