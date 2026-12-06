@@ -1,10 +1,10 @@
 # Preston – Portsmouth
 **Championship** · Regular Season - 20 · 09/12/2026 20:45 (hora España) · Deepdale
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 04:12_
+_Actualizadas: 06/12 21:27_
 
 - **1X2:** 1 **2.55**  ·  X **3.30**  ·  2 **2.50**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.30**  ·  X2 **1.44**
@@ -20,6 +20,14 @@ _Actualizadas: 06/12 04:12_
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **7.00** · menos **1.10**
+- **Goles del local:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.38** · menos **1.53**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del visitante:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.38** · menos **1.53**
+    - 2,5: más **5.50** · menos **1.14**
 - **1X2 descanso:** 1 **3.25**  ·  X **2.20**  ·  2 **3.20**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**

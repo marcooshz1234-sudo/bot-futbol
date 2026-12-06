@@ -1,7 +1,7 @@
 # GIL Vicente – Sporting CP
 **Primeira Liga** · Regular Season - 14 · 12/12/2026 21:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,51 +9,51 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | GIL Vicente (total) | GIL Vicente en casa | Sporting CP (total) | Sporting CP fuera |
 |---|---|---|---|---|
-| Partidos analizados | 14 | 8 | 19 | 8 |
-| Forma (últimos 5) | VVVED | VVEDE | VDEVV | DVVVV |
-| Balance | 8V 3E 3D | 4V 2E 2D | 12V 4E 3D | 5V 2E 1D |
-| Goles a favor / partido | 1,43 | 1,38 | 2,16 | 1,88 |
-| Goles en contra / partido | 0,86 | 0,62 | 1,11 | 0,75 |
-| Goles a favor 1ª parte | 0,43 | 0,62 | 0,89 | 0,75 |
-| Goles a favor 2ª parte | 1,00 | 0,75 | 1,26 | 1,12 |
-| Goles en contra 1ª parte | 0,36 | 0,25 | 0,42 | 0,38 |
-| Goles en contra 2ª parte | 0,50 | 0,38 | 0,68 | 0,38 |
-| Más de 1,5 goles | 57% | 50% | 89% | 88% |
-| Más de 2,5 goles | 43% | 25% | 63% | 38% |
-| Más de 3,5 goles | 29% | 25% | 58% | 38% |
-| Ambos marcan | 50% | 38% | 58% | 38% |
-| Portería a cero | 36% | 38% | 37% | 50% |
-| Se queda sin marcar | 29% | 38% | 5% | 12% |
-| xG a favor | 1,29 | 1,40 | 1,93 | 1,73 |
-| xG en contra | 0,95 | 0,71 | 1,09 | 1,18 |
-| Tiros / partido | 13,4 | 15,3 | 14,5 | 13,4 |
+| Partidos analizados | 15 | 8 | 19 | 8 |
+| Forma (últimos 5) | DVVVE | VVEDE | VDEVV | DVVVV |
+| Balance | 8V 3E 4D | 4V 2E 2D | 12V 4E 3D | 5V 2E 1D |
+| Goles a favor / partido | 1,33 | 1,38 | 2,16 | 1,88 |
+| Goles en contra / partido | 0,87 | 0,62 | 1,11 | 0,75 |
+| Goles a favor 1ª parte | 0,40 | 0,62 | 0,89 | 0,75 |
+| Goles a favor 2ª parte | 0,93 | 0,75 | 1,26 | 1,12 |
+| Goles en contra 1ª parte | 0,40 | 0,25 | 0,42 | 0,38 |
+| Goles en contra 2ª parte | 0,47 | 0,38 | 0,68 | 0,38 |
+| Más de 1,5 goles | 53% | 50% | 89% | 88% |
+| Más de 2,5 goles | 40% | 25% | 63% | 38% |
+| Más de 3,5 goles | 27% | 25% | 58% | 38% |
+| Ambos marcan | 47% | 38% | 58% | 38% |
+| Portería a cero | 33% | 38% | 37% | 50% |
+| Se queda sin marcar | 33% | 38% | 5% | 12% |
+| xG a favor | 1,28 | 1,40 | 1,93 | 1,73 |
+| xG en contra | 0,90 | 0,71 | 1,09 | 1,18 |
+| Tiros / partido | 14,0 | 15,3 | 14,5 | 13,4 |
 | Tiros a puerta / partido | 3,7 | 4,3 | 5,3 | 5,6 |
-| Tiros recibidos | 11,0 | 9,9 | 10,9 | 12,2 |
-| Tiros a puerta recibidos | 2,7 | 2,6 | 3,3 | 3,5 |
-| Posesión media % | 50 | 54 | 58 | 57 |
-| Córners a favor | 3,6 | 3,9 | 4,8 | 3,2 |
-| Córners en contra | 4,7 | 3,9 | 3,3 | 4,2 |
+| Tiros recibidos | 10,8 | 9,9 | 10,9 | 12,2 |
+| Tiros a puerta recibidos | 2,6 | 2,6 | 3,3 | 3,5 |
+| Posesión media % | 52 | 54 | 58 | 57 |
+| Córners a favor | 3,8 | 3,9 | 4,8 | 3,2 |
+| Córners en contra | 4,4 | 3,9 | 3,3 | 4,2 |
 | Córners a favor 1ª parte | 1,6 | 1,6 | 3,0 | 1,5 |
-| Córners a favor 2ª parte | 2,0 | 2,3 | 1,8 | 1,8 |
+| Córners a favor 2ª parte | 2,2 | 2,3 | 1,8 | 1,8 |
 | Córners totales del partido | 8,2 | 7,7 | 8,1 | 7,5 |
-| Córners totales 1ª parte | 4,4 | 4,3 | 4,3 | 3,1 |
-| Córners totales 2ª parte | 3,8 | 3,4 | 3,8 | 4,4 |
-| Más de 8,5 córners | 42% | 29% | 44% | 38% |
-| Más de 9,5 córners | 25% | 14% | 28% | 0% |
-| Más de 10,5 córners | 17% | 14% | 28% | 0% |
-| Faltas cometidas | 14,0 | 13,4 | 12,4 | 13,2 |
-| Faltas recibidas | 13,1 | 14,0 | 12,8 | 11,2 |
+| Córners totales 1ª parte | 4,3 | 4,3 | 4,3 | 3,1 |
+| Córners totales 2ª parte | 3,9 | 3,4 | 3,8 | 4,4 |
+| Más de 8,5 córners | 38% | 29% | 44% | 38% |
+| Más de 9,5 córners | 23% | 14% | 28% | 0% |
+| Más de 10,5 córners | 15% | 14% | 28% | 0% |
+| Faltas cometidas | 13,9 | 13,4 | 12,4 | 13,2 |
+| Faltas recibidas | 13,4 | 14,0 | 12,8 | 11,2 |
 | Amarillas propias | 2,1 | 1,3 | 1,8 | 1,5 |
-| Amarillas del rival | 2,0 | 1,4 | 2,6 | 1,6 |
+| Amarillas del rival | 2,1 | 1,4 | 2,6 | 1,6 |
 | Rojas / partido | 0,08 | 0,14 | 0,11 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles GIL Vicente | Recibe GIL Vicente | Tarjetas GIL Vicente | Goles Sporting CP | Recibe Sporting CP | Tarjetas Sporting CP |
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 1 | 1 | 6 | 3 | 1 |
-| 16-30' | 3 | 2 | 6 | 7 | 2 | 6 |
-| 31-45' | 1 | 2 | 6 | 5 | 2 | 4 |
-| 46-60' | 6 | 3 | 8 | 10 | 2 | 4 |
+| 16-30' | 3 | 2 | 7 | 7 | 2 | 6 |
+| 31-45' | 1 | 3 | 6 | 5 | 2 | 4 |
+| 46-60' | 6 | 3 | 9 | 10 | 2 | 4 |
 | 61-75' | 3 | 1 | 5 | 8 | 7 | 7 |
 | 76-90' | 5 | 3 | 7 | 5 | 5 | 13 |
 
@@ -73,36 +73,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de GIL Vicente
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Primeira Liga | Estrela 1-0 GIL Vicente | fuera | 7-1 | 21 (4) - 8 (2) | 2-3 |
 | 2026-11-29 | Primeira Liga | GIL Vicente 4-1 Estoril | casa | 3-6 | 14 (7) - 11 (4) | 3-1 |
 | 2026-11-22 | Taça de Portugal | GIL Vicente 3-1 Olhanense | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-08 | Primeira Liga | Santa Clara 1-2 GIL Vicente | fuera | 9-1 | 20 (4) - 9 (0) | 2-4 |
 | 2026-11-02 | Primeira Liga | GIL Vicente 0-0 Vitória SC | casa | 2-3 | 10 (1) - 11 (2) | 2-1 |
 | 2026-10-24 | Primeira Liga | GIL Vicente 0-1 FC Porto | casa | 3-8 | 10 (2) - 12 (4) | 0-1 |
-| 2026-10-19 | Primeira Liga | SC Braga 1-2 GIL Vicente | fuera | 1-4 | 10 (4) - 18 (6) | 3-3 |
 
 ## Jugadores de GIL Vicente
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Jonathan Buatu | D | 12 | 1080 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 10 | 7 | 0,6 | 1 | 0 |
-| Lucão | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 2 | 0 |
-| Ricardo Esgaio | D | 12 | 1053 | 0 | 0 | 2 | 0,2 | 2 | 0,2 | 21 | 8 | 0,7 | 4 | 0 |
-| Murilo | M | 11 | 841 | 3 | 3 | 18 | 1,6 | 6 | 0,5 | 7 | 21 | 1,9 | 0 | 0 |
-| A. Lausen | M | 12 | 824 | 0 | 0 | 11 | 0,9 | 3 | 0,2 | 13 | 9 | 0,8 | 1 | 0 |
-| Santi García | M | 10 | 823 | 1 | 0 | 14 | 1,4 | 3 | 0,3 | 15 | 22 | 2,2 | 2 | 0 |
-| David Moreira | D | 10 | 803 | 0 | 1 | 5 | 0,5 | 2 | 0,2 | 11 | 10 | 1,0 | 0 | 0 |
+| Jonathan Buatu | D | 13 | 1170 | 0 | 0 | 4 | 0,3 | 0 | 0,0 | 12 | 9 | 0,7 | 2 | 0 |
+| Lucão | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 2 | 0 |
+| Ricardo Esgaio | D | 13 | 1143 | 0 | 0 | 2 | 0,2 | 2 | 0,2 | 21 | 8 | 0,6 | 4 | 0 |
+| Murilo | M | 12 | 931 | 3 | 3 | 24 | 2,0 | 7 | 0,6 | 7 | 24 | 2,0 | 0 | 0 |
+| Santi García | M | 11 | 913 | 1 | 0 | 18 | 1,6 | 3 | 0,3 | 17 | 24 | 2,2 | 2 | 0 |
+| A. Lausen | M | 13 | 878 | 0 | 0 | 12 | 0,9 | 3 | 0,2 | 14 | 10 | 0,8 | 1 | 0 |
+| David Moreira | D | 11 | 857 | 0 | 1 | 5 | 0,5 | 2 | 0,2 | 11 | 11 | 1,0 | 0 | 0 |
+| Gil Pinto Martins | M | 12 | 857 | 1 | 2 | 13 | 1,1 | 5 | 0,4 | 12 | 13 | 1,1 | 1 | 0 |
 | M. Elimbi Gilbert | D | 9 | 802 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 9 | 4 | 0,4 | 1 | 1 |
-| Gil Pinto Martins | M | 11 | 790 | 1 | 2 | 12 | 1,1 | 5 | 0,5 | 12 | 11 | 1,0 | 1 | 0 |
-| Diogo Ferreira Prioste | M | 10 | 747 | 0 | 0 | 6 | 0,6 | 2 | 0,2 | 12 | 10 | 1,0 | 2 | 0 |
-| Héctor Hernández | F | 8 | 485 | 4 | 1 | 15 | 1,9 | 8 | 1,0 | 7 | 2 | 0,2 | 2 | 0 |
+| Diogo Ferreira Prioste | M | 11 | 792 | 0 | 0 | 8 | 0,7 | 2 | 0,2 | 13 | 10 | 0,9 | 2 | 0 |
+| Héctor Hernández | F | 9 | 521 | 4 | 1 | 15 | 1,7 | 8 | 0,9 | 8 | 2 | 0,2 | 2 | 0 |
+| Walace | F | 7 | 439 | 4 | 0 | 16 | 2,3 | 7 | 1,0 | 5 | 10 | 1,4 | 1 | 0 |
 | Joelson Fernandes | F | 9 | 398 | 0 | 0 | 7 | 0,8 | 2 | 0,2 | 6 | 7 | 0,8 | 0 | 0 |
-| Walace | F | 6 | 349 | 4 | 0 | 15 | 2,5 | 6 | 1,0 | 5 | 9 | 1,5 | 1 | 0 |
-| Zé Carlos | M | 10 | 329 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 12 | 7 | 0,7 | 1 | 0 |
-| Weverson | D | 6 | 249 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 3 | 1 | 0,2 | 1 | 0 |
+| Zé Carlos | M | 11 | 374 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 14 | 10 | 0,9 | 1 | 0 |
+| Weverson | D | 7 | 285 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 4 | 1 | 0,1 | 2 | 0 |
+| Espigares | D | 5 | 276 | 0 | 0 | 2 | 0,4 | 0 | 0,0 | 4 | 1 | 0,2 | 0 | 0 |
 | M. Kaba | F | 9 | 245 | 0 | 0 | 6 | 0,7 | 1 | 0,1 | 11 | 4 | 0,4 | 3 | 0 |
-| Espigares | D | 4 | 198 | 0 | 0 | 2 | 0,5 | 0 | 0,0 | 1 | 1 | 0,2 | 0 | 0 |
-| T. Touré | M | 8 | 186 | 0 | 0 | 6 | 0,8 | 3 | 0,4 | 2 | 6 | 0,8 | 0 | 0 |
+| T. Touré | F | 9 | 209 | 0 | 0 | 8 | 0,9 | 3 | 0,3 | 2 | 7 | 0,8 | 0 | 0 |
 | Facundo Cáseres | M | 3 | 184 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 4 | 1,3 | 2 | 0 |
-| José Silva | D | 4 | 145 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 3 | 2 | 0,5 | 0 | 0 |
+| José Silva | D | 5 | 157 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 3 | 2 | 0,4 | 0 | 0 |
 
 ## Últimos partidos de Sporting CP
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

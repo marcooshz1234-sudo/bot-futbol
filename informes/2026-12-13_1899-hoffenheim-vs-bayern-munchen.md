@@ -1,21 +1,21 @@
 # 1899 Hoffenheim – Bayern München
 **Bundesliga** · Regular Season - 13 · 13/12/2026 17:30 (hora España) · SNP Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:29_
+_Actualizadas: 06/12 21:31_
 
 - **1X2:** 1 **5.50**  ·  X **4.75**  ·  2 **1.48**
 - **Doble oportunidad:** 1X **2.62**  ·  12 **1.18**  ·  X2 **1.14**
 - **Ambos marcan:** Sí **1.33**  ·  No **3.25**
 - **Goles más/menos:**
-    - 1,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.08** · menos **8.00**
     - 2,5: más **1.28** · menos **3.75**
-    - 3,5: más **1.67** · menos **2.20**
+    - 3,5: más **1.73** · menos **2.10**
     - 4,5: más **2.62** · menos **1.50**
     - 5,5: más **4.33** · menos **1.22**
-    - 6,5: más **7.00** · menos **1.10**
+    - 6,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.14** · menos **5.50**
     - 1,5: más **1.73** · menos **2.00**
@@ -32,7 +32,7 @@ _Actualizadas: 05/12 21:29_
     - 3,5: más **3.25** · menos **1.33**
     - 4,5: más **6.50** · menos **1.11**
 - **Córners más/menos:**
-    - 10,5: más **1.83** · menos **1.83**
+    - 10,5: más **1.90** · menos **1.90**
 - **1X2 descanso:** 1 **4.75**  ·  X **3.00**  ·  2 **1.91**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.08** · menos **8.00**
@@ -47,6 +47,10 @@ _Actualizadas: 05/12 21:29_
 - **Win Both Halves:** 1 **19.00**  ·  2 **3.40**
 - **Results/Both Teams Score:** Home/Yes **7.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **2.20**  ·  Home/No **17.00**  ·  Draw/No **34.00**  ·  Away/No **4.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.44**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **11.00**  ·  u/no 2.5 **5.00**
+- **Home Corners Over/Under:**
+    - 3,5: más **1.83** · menos **1.83**
+- **Away Corners Over/Under:**
+    - 6,5: más **1.83** · menos **1.83**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.30**  ·  Menos de 5 **2.10**
 - **Away Player Shots On Target Total:** Adam Daghim **41.00**  ·  Lennart Karl **13.00**  ·  Vladimir Coufal **67.00**  ·  Fisnik Asllani **13.00**  ·  Luis Diaz **12.00**  ·  Cassiano Kiala **11.00**  ·  David Daiber **29.00**  ·  Koki Machida **21.00**  ·  Cajetan Lenz **21.00**  ·  Leon Avdullahu **67.00**  ·  Robin Hranac **15.00**  ·  Wouter Burger **23.00**  ·  Nathan De Cat **67.00**  ·  Josip Stanisic **23.00**  ·  Tim Lemperle **13.00**  ·  Klaus Gjasula **21.00**  ·  Mats Rots **81.00**  ·  Bambase Conte **34.00**  ·  Valentin Lassig **29.00**  ·  Bara Ndiaye **17.00**  ·  Albian Hajdari **17.00**  ·  Tim Binder **21.00**  ·  Jykese Fields **9.50**  ·  Yasin Zor **41.00**  ·  Oskar Hencke **29.00**  ·  Lion Wagenbach **34.00**  ·  Tiago Poller **34.00**  ·  Adam Hlozek **23.00**  ·  Alexander Prass **41.00**  ·  Andrej Kramaric **23.00**  ·  Max Moerstedt **17.00**  ·  Tom Bischof **34.00**  ·  Valentin Gendrey **51.00**  ·  Aleksandar Pavlovic **41.00**  ·  Alphonso Davies **29.00**  ·  Dayot Upamecano **17.00**  ·  Harry Kane **4.75**  ·  Joshua Kimmich **29.00**  ·  Konrad Laimer **51.00**  ·  Michael Olise **23.00**  ·  Nathaniel Brown **34.00**  ·  Serge Gnabry **29.00**  ·  Min-Jae Kim **17.00**  ·  Sacha Boey **51.00**  ·  Hiroki Ito **11.00**  ·  Jonathan Tah **9.50**  ·  Patrick Wimmer **34.00**  ·  Ozan Kabak **8.00**  ·  Bernardo Junior **15.00**
 - **Home Player Shots:** Tim Lemperle - 1 **1.02**  ·  Andrej Kramaric - 1 **1.04**  ·  Fisnik Asllani - 1 **1.02**  ·  Adam Daghim - 1 **1.10**  ·  Adam Hlozek - 1 **1.05**  ·  Max Moerstedt - 1 **1.07**  ·  Patrick Wimmer - 1 **1.14**  ·  Alexander Prass - 1 **1.12**  ·  Wouter Burger - 1 **1.20**  ·  Ozan Kabak - 1 **1.22**  ·  Nathan De Cat - 1 **1.44**  ·  Cajetan Lenz - 1 **1.53**  ·  Leon Avdullahu - 1 **1.53**  ·  Mats Rots - 1 **1.50**  ·  Vladimir Coufal - 1 **1.83**  ·  Bernardo Junior - 1 **1.73**  ·  Albian Hajdari - 1 **1.73**  ·  Koki Machida - 1 **2.10**  ·  Robin Hranac - 1 **1.83**  ·  Valentin Gendrey - 1 **2.20**  ·  Tim Lemperle - 2 **1.12**  ·  Andrej Kramaric - 2 **1.20**  ·  Fisnik Asllani - 2 **1.14**  ·  Adam Daghim - 2 **1.50**  ·  Adam Hlozek - 2 **1.25**  ·  Max Moerstedt - 2 **1.36**  ·  Patrick Wimmer - 2 **1.62**  ·  Alexander Prass - 2 **1.62**  ·  Wouter Burger - 2 **1.83**  ·  Ozan Kabak - 2 **1.91**  ·  Nathan De Cat - 2 **3.00**  ·  Cajetan Lenz - 2 **3.40**  ·  Leon Avdullahu - 2 **3.40**  ·  Mats Rots - 2 **3.25**  ·  Vladimir Coufal - 2 **5.00**  ·  Bernardo Junior - 2 **4.00**  ·  Albian Hajdari - 2 **4.33**  ·  Koki Machida - 2 **6.50**  ·  Robin Hranac - 2 **5.00**  ·  Valentin Gendrey - 2 **6.50**  ·  Tim Lemperle - 3 **1.40**  ·  Andrej Kramaric - 3 **1.62**  ·  Fisnik Asllani - 3 **1.44**  ·  Adam Daghim - 3 **2.38**  ·  Adam Hlozek - 3 **1.73**  ·  Max Moerstedt - 3 **2.00**  ·  Patrick Wimmer - 3 **2.75**  ·  Alexander Prass - 3 **2.75**  ·  Wouter Burger - 3 **3.75**  ·  Ozan Kabak - 3 **3.75**  ·  Nathan De Cat - 3 **7.00**  ·  Cajetan Lenz - 3 **9.00**  ·  Leon Avdullahu - 3 **9.00**  ·  Mats Rots - 3 **8.00**  ·  Vladimir Coufal - 3 **15.00**  ·  Bernardo Junior - 3 **11.00**  ·  Albian Hajdari - 3 **13.00**  ·  Koki Machida - 3 **19.00**  ·  Robin Hranac - 3 **15.00**  ·  Valentin Gendrey - 3 **21.00**  ·  Tim Lemperle - 4 **2.00**  ·  Andrej Kramaric - 4 **2.50**  ·  Fisnik Asllani - 4 **2.00**  ·  Adam Daghim - 4 **4.33**  ·  Adam Hlozek - 4 **2.75**  ·  Max Moerstedt - 4 **3.50**  ·  Patrick Wimmer - 4 **5.50**  ·  Alexander Prass - 4 **5.50**  ·  Wouter Burger - 4 **8.00**  ·  Ozan Kabak - 4 **8.00**  ·  Nathan De Cat - 4 **19.00**  ·  Cajetan Lenz - 4 **21.00**  ·  Leon Avdullahu - 4 **21.00**  ·  Mats Rots - 4 **21.00**  ·  Tim Lemperle - 5 **3.25**  ·  Andrej Kramaric - 5 **4.33**  ·  Fisnik Asllani - 5 **3.40**  ·  Adam Daghim - 5 **9.00**  ·  Adam Hlozek - 5 **5.00**  ·  Max Moerstedt - 5 **7.00**  ·  Patrick Wimmer - 5 **13.00**  ·  Alexander Prass - 5 **11.00**  ·  Wouter Burger - 5 **19.00**  ·  Ozan Kabak - 5 **19.00**  ·  Tim Lemperle - 6 **5.50**  ·  Andrej Kramaric - 6 **8.00**  ·  Fisnik Asllani - 6 **5.50**  ·  Adam Daghim - 6 **19.00**  ·  Adam Hlozek - 6 **10.00**  ·  Max Moerstedt - 6 **13.00**  ·  Patrick Wimmer - 6 **21.00**  ·  Alexander Prass - 6 **21.00**  ·  Tim Lemperle - 7 **10.00**  ·  Andrej Kramaric - 7 **15.00**  ·  Fisnik Asllani - 7 **11.00**  ·  Adam Hlozek - 7 **19.00**  ·  Max Moerstedt - 7 **21.00**  ·  Tim Lemperle - 8 **19.00**  ·  Andrej Kramaric - 8 **21.00**  ·  Fisnik Asllani - 8 **19.00**  ·  Bambase Conte - 1 **1.14**  ·  Bambase Conte - 2 **1.62**  ·  Bambase Conte - 3 **2.75**  ·  Bambase Conte - 4 **5.50**  ·  Bambase Conte - 5 **13.00**  ·  Natnael Abraha - 1 **1.50**  ·  Natnael Abraha - 2 **3.25**  ·  Natnael Abraha - 3 **8.00**  ·  Bambase Conte - 6 **21.00**  ·  Natnael Abraha - 4 **21.00**  ·  Valentin Lassig - 1 **1.83**  ·  Valentin Lassig - 2 **5.00**  ·  Valentin Lassig - 3 **15.00**  ·  Jykese Fields - 1 **1.04**  ·  Lion Wagenbach - 1 **1.14**  ·  Oskar Hencke - 1 **1.20**  ·  Yasin Zor - 1 **1.20**  ·  Tiago Poller - 1 **1.25**  ·  Klaus Gjasula - 1 **1.44**  ·  Sean Dulic - 1 **1.83**  ·  Jykese Fields - 2 **1.25**  ·  Lion Wagenbach - 2 **1.62**  ·  Oskar Hencke - 2 **1.83**  ·  Yasin Zor - 2 **1.83**  ·  Tiago Poller - 2 **2.10**  ·  Klaus Gjasula - 2 **3.00**  ·  Sean Dulic - 2 **5.00**  ·  Jykese Fields - 3 **1.73**  ·  Lion Wagenbach - 3 **2.75**  ·  Oskar Hencke - 3 **3.50**  ·  Yasin Zor - 3 **3.50**  ·  Tiago Poller - 3 **4.33**  ·  Klaus Gjasula - 3 **7.00**  ·  Sean Dulic - 3 **15.00**  ·  Jykese Fields - 4 **2.62**  ·  Lion Wagenbach - 4 **5.50**  ·  Oskar Hencke - 4 **8.00**  ·  Yasin Zor - 4 **8.00**  ·  Tiago Poller - 4 **10.00**  ·  Klaus Gjasula - 4 **19.00**  ·  Jykese Fields - 5 **4.50**  ·  Lion Wagenbach - 5 **13.00**  ·  Oskar Hencke - 5 **17.00**  ·  Yasin Zor - 5 **17.00**  ·  Tiago Poller - 5 **21.00**  ·  Jykese Fields - 6 **9.00**  ·  Lion Wagenbach - 6 **21.00**  ·  Jykese Fields - 7 **19.00**

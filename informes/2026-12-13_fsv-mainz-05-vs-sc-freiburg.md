@@ -1,17 +1,18 @@
 # FSV Mainz 05 – SC Freiburg
 **Bundesliga** · Regular Season - 13 · 13/12/2026 15:30 (hora España) · Mewa Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:28_
+_Actualizadas: 06/12 21:30_
 
 - **1X2:** 1 **2.55**  ·  X **3.50**  ·  2 **2.55**
 - **Doble oportunidad:** 1X **1.50**  ·  12 **1.28**  ·  X2 **1.50**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
+    - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.33**
-    - 2,5: más **1.67** · menos **2.20**
+    - 2,5: más **1.73** · menos **2.10**
     - 3,5: más **2.75** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
     - 5,5: más **10.00** · menos **1.06**
@@ -32,6 +33,7 @@ _Actualizadas: 05/12 21:28_
 - **Córners más/menos:**
     - 9: más **1.82** · menos **1.98**
     - 9,5: más **2.00** · menos **1.73**
+- **Córners 1X2:** 1 **1.80**  ·  X **8.00**  ·  2 **2.38**
 - **1X2 descanso:** 1 **3.10**  ·  X **2.30**  ·  2 **3.10**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.18** · menos **4.50**
@@ -45,6 +47,10 @@ _Actualizadas: 05/12 21:28_
 - **Win Both Halves:** 1 **9.00**  ·  2 **9.00**
 - **Results/Both Teams Score:** Home/Yes **4.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.50**  ·  Home/No **5.00**  ·  Draw/No **15.00**  ·  Away/No **5.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.88**
+- **Home Corners Over/Under:**
+    - 4,5: más **1.73** · menos **2.00**
+- **Away Corners Over/Under:**
+    - 4,5: más **2.20** · menos **1.62**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.78**  ·  Menos de 4 **2.02**
 - **Away Player Shots On Target Total:** Yuito Suzuki **29.00**  ·  Otto Ruoppi **41.00**  ·  Kacper Potulski **15.00**  ·  Sota Kawasaki **51.00**  ·  Rihito Yamamoto **67.00**  ·  Lucas Holer **12.00**  ·  Derry Scherhant **17.00**  ·  Phillip Tietz **12.00**  ·  Lukas Kubler **41.00**  ·  Christian Gunter **81.00**  ·  Eric Martel **19.00**  ·  Yannick Engelhardt **81.00**  ·  Berkay Yilmaz **81.00**  ·  Ransford-Yeboah Konigsdorffer **10.00**  ·  Jan-Niklas Beste **34.00**  ·  Rouven Tarnutzer **41.00**  ·  Rael Nakuzola **67.00**  ·  Mateo Zelic **15.00**  ·  Sheraldo Becker **23.00**  ·  Igor Matanovic **10.00**  ·  Lennard Maloney **51.00**  ·  Stefan Posch **17.00**  ·  Anthony Caci **51.00**  ·  Danny Da Costa **29.00**  ·  Dominik Kohr **26.00**  ·  Kaishu Sano **67.00**  ·  Nadiem Amiri **51.00**  ·  Paul Nebel **29.00**  ·  Philipp Treu **81.00**  ·  Phillipp Mwene **41.00**  ·  Silvan Widmer **21.00**  ·  Stefan Bell **15.00**  ·  Jae-Sung Lee **19.00**  ·  Anthony Jung **34.00**  ·  Bruno Ogbus **23.00**  ·  Jordy Makengo **126.00**  ·  Matthias Ginter **13.00**  ·  Max Rosenfelder **15.00**  ·  Maximilian Eggestein **51.00**  ·  Patrick Osterhage **67.00**  ·  Philipp Lienhart **17.00**  ·  Vincenzo Grifo **29.00**  ·  Benedict Hollerbach **21.00**  ·  Cyriaque Irie **15.00**  ·  Keisuke Goto **17.00**  ·  Fabio Gruber **17.00**
 - **Home Player Shots:** Phillip Tietz - 1 **1.03**  ·  Jae-Sung Lee - 1 **1.11**  ·  Nadiem Amiri - 1 **1.07**  ·  Ransford-Yeboah Konigsdorffer - 1 **1.07**  ·  Sheraldo Becker - 1 **1.05**  ·  Paul Nebel - 1 **1.18**  ·  Eric Martel - 1 **1.28**  ·  Kaishu Sano - 1 **1.40**  ·  Phillipp Mwene - 1 **1.25**  ·  Anthony Caci - 1 **1.10**  ·  Dominik Kohr - 1 **1.44**  ·  Lennard Maloney - 1 **1.50**  ·  Danny Da Costa - 1 **1.57**  ·  Rael Nakuzola - 1 **1.67**  ·  Silvan Widmer - 1 **1.57**  ·  Sota Kawasaki - 1 **1.53**  ·  Stefan Bell - 1 **1.57**  ·  Fabio Gruber - 1 **1.80**  ·  Stefan Posch - 1 **1.80**  ·  Kacper Potulski - 1 **2.00**  ·  Phillip Tietz - 2 **1.20**  ·  Jae-Sung Lee - 2 **1.53**  ·  Nadiem Amiri - 2 **1.36**  ·  Ransford-Yeboah Konigsdorffer - 2 **1.36**  ·  Sheraldo Becker - 2 **1.25**  ·  Paul Nebel - 2 **1.80**  ·  Eric Martel - 2 **2.20**  ·  Kaishu Sano - 2 **2.75**  ·  Phillipp Mwene - 2 **2.00**  ·  Anthony Caci - 2 **1.44**  ·  Dominik Kohr - 2 **3.00**  ·  Lennard Maloney - 2 **3.25**  ·  Danny Da Costa - 2 **3.50**  ·  Rael Nakuzola - 2 **4.00**  ·  Silvan Widmer - 2 **3.50**  ·  Sota Kawasaki - 2 **3.40**  ·  Stefan Bell - 2 **3.50**  ·  Fabio Gruber - 2 **4.33**  ·  Stefan Posch - 2 **4.33**  ·  Kacper Potulski - 2 **5.50**  ·  Phillip Tietz - 3 **1.62**  ·  Jae-Sung Lee - 3 **2.50**  ·  Nadiem Amiri - 3 **2.00**  ·  Ransford-Yeboah Konigsdorffer - 3 **2.00**  ·  Sheraldo Becker - 3 **1.73**  ·  Paul Nebel - 3 **3.40**  ·  Eric Martel - 3 **4.50**  ·  Kaishu Sano - 3 **6.50**  ·  Phillipp Mwene - 3 **4.00**  ·  Anthony Caci - 3 **2.38**  ·  Dominik Kohr - 3 **7.00**  ·  Lennard Maloney - 3 **8.00**  ·  Danny Da Costa - 3 **10.00**  ·  Rael Nakuzola - 3 **11.00**  ·  Silvan Widmer - 3 **10.00**  ·  Sota Kawasaki - 3 **9.00**  ·  Stefan Bell - 3 **10.00**  ·  Fabio Gruber - 3 **13.00**  ·  Stefan Posch - 3 **13.00**  ·  Kacper Potulski - 3 **19.00**  ·  Phillip Tietz - 4 **2.50**  ·  Jae-Sung Lee - 4 **4.50**  ·  Nadiem Amiri - 4 **3.50**  ·  Ransford-Yeboah Konigsdorffer - 4 **3.50**  ·  Sheraldo Becker - 4 **2.75**  ·  Paul Nebel - 4 **7.00**  ·  Eric Martel - 4 **11.00**  ·  Kaishu Sano - 4 **17.00**  ·  Phillipp Mwene - 4 **10.00**  ·  Anthony Caci - 4 **4.33**  ·  Dominik Kohr - 4 **19.00**  ·  Lennard Maloney - 4 **21.00**  ·  Danny Da Costa - 4 **21.00**  ·  Silvan Widmer - 4 **21.00**  ·  Sota Kawasaki - 4 **21.00**  ·  Stefan Bell - 4 **21.00**  ·  Phillip Tietz - 5 **4.00**  ·  Jae-Sung Lee - 5 **10.00**  ·  Nadiem Amiri - 5 **7.00**  ·  Ransford-Yeboah Konigsdorffer - 5 **7.00**  ·  Sheraldo Becker - 5 **5.00**  ·  Paul Nebel - 5 **15.00**  ·  Eric Martel - 5 **21.00**  ·  Phillipp Mwene - 5 **21.00**  ·  Phillip Tietz - 6 **8.00**  ·  Jae-Sung Lee - 6 **21.00**  ·  Nadiem Amiri - 6 **15.00**  ·  Ransford-Yeboah Konigsdorffer - 6 **15.00**  ·  Sheraldo Becker - 6 **10.00**  ·  Phillip Tietz - 7 **15.00**  ·  Nadiem Amiri - 7 **21.00**  ·  Ransford-Yeboah Konigsdorffer - 7 **21.00**  ·  Sheraldo Becker - 7 **19.00**  ·  Phillip Tietz - 8 **21.00**  ·  Anthony Caci - 5 **9.00**  ·  Otto Ruoppi - 1 **1.17**  ·  Otto Ruoppi - 2 **1.80**  ·  Otto Ruoppi - 3 **3.25**  ·  Otto Ruoppi - 4 **7.00**  ·  Otto Ruoppi - 5 **15.00**  ·  Benedict Hollerbach - 1 **1.02**  ·  Benedict Hollerbach - 2 **1.17**  ·  Benedict Hollerbach - 3 **1.53**  ·  Benedict Hollerbach - 4 **2.20**  ·  Benedict Hollerbach - 5 **3.75**  ·  Benedict Hollerbach - 6 **6.50**  ·  Benedict Hollerbach - 7 **13.00**  ·  Benedict Hollerbach - 8 **21.00**  ·  Anthony Caci - 6 **19.00**

@@ -1,10 +1,10 @@
 # Getafe – Inter Club d'Escaldes
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Coliseum
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:25_
+_Actualizadas: 06/12 21:28_
 
 - **1X2:** 1 **1.18**  ·  X **7.00**  ·  2 **13.00**
 - **Doble oportunidad:** 1X **1.04**  ·  12 **1.10**  ·  X2 **4.50**
@@ -12,7 +12,7 @@ _Actualizadas: 05/12 15:25_
 - **Goles más/menos:**
     - 1,5: más **1.18** · menos **4.50**
     - 2,5: más **1.57** · menos **2.35**
-    - 3,5: más **2.38** · menos **1.53**
+    - 3,5: más **2.50** · menos **1.50**
     - 4,5: más **4.33** · menos **1.20**
     - 5,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
@@ -51,43 +51,43 @@ _Actualizadas: 05/12 15:25_
 ## Estadísticas de equipo
 | | Getafe (total) | Getafe en casa | Inter Club d'Escaldes (total) | Inter Club d'Escaldes fuera |
 |---|---|---|---|---|
-| Partidos analizados | 22 | 10 | 10 | 5 |
-| Forma (últimos 5) | DEDDD | DDVDE | VDDDE | DDEVD |
-| Balance | 5V 5E 12D | 4V 3E 3D | 3V 3E 4D | 1V 1E 3D |
-| Goles a favor / partido | 0,82 | 1,30 | 1,40 | 1,60 |
-| Goles en contra / partido | 1,59 | 1,40 | 1,30 | 1,80 |
-| Goles a favor 1ª parte | 0,23 | 0,30 | 0,50 | 0,60 |
-| Goles a favor 2ª parte | 0,59 | 1,00 | 0,90 | 1,00 |
-| Goles en contra 1ª parte | 0,77 | 0,80 | 0,60 | 0,80 |
-| Goles en contra 2ª parte | 0,82 | 0,60 | 0,70 | 1,00 |
-| Más de 1,5 goles | 64% | 70% | 90% | 100% |
-| Más de 2,5 goles | 41% | 40% | 50% | 80% |
-| Más de 3,5 goles | 23% | 30% | 40% | 60% |
-| Ambos marcan | 41% | 60% | 50% | 60% |
-| Portería a cero | 14% | 20% | 40% | 20% |
-| Se queda sin marcar | 50% | 20% | 20% | 20% |
-| xG a favor | 0,82 | 0,97 | 0,83 | 0,95 |
-| xG en contra | 1,58 | 1,59 | 1,55 | 2,11 |
-| Tiros / partido | 11,5 | 13,3 | 10,3 | 9,7 |
+| Partidos analizados | 23 | 11 | 10 | 5 |
+| Forma (últimos 5) | DDEDD | DDDVD | VDDDE | DDEVD |
+| Balance | 5V 5E 13D | 4V 3E 4D | 3V 3E 4D | 1V 1E 3D |
+| Goles a favor / partido | 0,78 | 1,18 | 1,40 | 1,60 |
+| Goles en contra / partido | 1,65 | 1,55 | 1,30 | 1,80 |
+| Goles a favor 1ª parte | 0,22 | 0,27 | 0,50 | 0,60 |
+| Goles a favor 2ª parte | 0,57 | 0,91 | 0,90 | 1,00 |
+| Goles en contra 1ª parte | 0,74 | 0,73 | 0,60 | 0,80 |
+| Goles en contra 2ª parte | 0,91 | 0,82 | 0,70 | 1,00 |
+| Más de 1,5 goles | 65% | 73% | 90% | 100% |
+| Más de 2,5 goles | 43% | 45% | 50% | 80% |
+| Más de 3,5 goles | 22% | 27% | 40% | 60% |
+| Ambos marcan | 39% | 55% | 50% | 60% |
+| Portería a cero | 13% | 18% | 40% | 20% |
+| Se queda sin marcar | 52% | 27% | 20% | 20% |
+| xG a favor | 0,85 | 1,01 | 0,83 | 0,95 |
+| xG en contra | 1,61 | 1,64 | 1,55 | 2,11 |
+| Tiros / partido | 11,8 | 13,8 | 10,3 | 9,7 |
 | Tiros a puerta / partido | 3,2 | 4,0 | 4,5 | 3,2 |
-| Tiros recibidos | 14,1 | 12,7 | 13,3 | 18,0 |
-| Tiros a puerta recibidos | 4,8 | 4,1 | 5,2 | 6,6 |
-| Posesión media % | 42 | 42 | 56 | 48 |
-| Córners a favor | 4,7 | 4,9 | 4,7 | 3,4 |
-| Córners en contra | 4,9 | 5,4 | 4,1 | 4,4 |
-| Córners a favor 1ª parte | 2,1 | 2,5 | 0,6 | 0,2 |
-| Córners a favor 2ª parte | 2,5 | 2,4 | 2,2 | 2,2 |
-| Córners totales del partido | 9,5 | 10,3 | 8,8 | 7,8 |
-| Córners totales 1ª parte | 4,1 | 4,7 | 2,0 | 1,2 |
-| Córners totales 2ª parte | 5,4 | 5,6 | 3,5 | 4,2 |
-| Más de 8,5 córners | 52% | 70% | 50% | 60% |
-| Más de 9,5 córners | 48% | 60% | 20% | 0% |
-| Más de 10,5 córners | 38% | 40% | 20% | 0% |
-| Faltas cometidas | 14,4 | 12,4 | 16,1 | 17,5 |
-| Faltas recibidas | 13,2 | 13,8 | 10,5 | 10,8 |
-| Amarillas propias | 3,0 | 2,8 | 2,5 | 3,0 |
-| Amarillas del rival | 2,6 | 2,7 | 2,1 | 3,0 |
-| Rojas / partido | 0,38 | 0,40 | 0,10 | 0,20 |
+| Tiros recibidos | 13,7 | 12,0 | 13,3 | 18,0 |
+| Tiros a puerta recibidos | 4,7 | 4,0 | 5,2 | 6,6 |
+| Posesión media % | 43 | 44 | 56 | 48 |
+| Córners a favor | 4,7 | 5,0 | 4,7 | 3,4 |
+| Córners en contra | 4,7 | 5,0 | 4,1 | 4,4 |
+| Córners a favor 1ª parte | 2,2 | 2,5 | 0,6 | 0,2 |
+| Córners a favor 2ª parte | 2,5 | 2,5 | 2,2 | 2,2 |
+| Córners totales del partido | 9,4 | 10,0 | 8,8 | 7,8 |
+| Córners totales 1ª parte | 4,1 | 4,6 | 2,0 | 1,2 |
+| Córners totales 2ª parte | 5,3 | 5,4 | 3,5 | 4,2 |
+| Más de 8,5 córners | 50% | 64% | 50% | 60% |
+| Más de 9,5 córners | 45% | 55% | 20% | 0% |
+| Más de 10,5 córners | 36% | 36% | 20% | 0% |
+| Faltas cometidas | 14,4 | 12,5 | 16,1 | 17,5 |
+| Faltas recibidas | 13,3 | 13,9 | 10,5 | 10,8 |
+| Amarillas propias | 3,0 | 2,7 | 2,5 | 3,0 |
+| Amarillas del rival | 2,5 | 2,5 | 2,1 | 3,0 |
+| Rojas / partido | 0,41 | 0,45 | 0,10 | 0,20 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Getafe | Recibe Getafe | Tarjetas Getafe | Goles Inter Club d'Escaldes | Recibe Inter Club d'Escaldes | Tarjetas Inter Club d'Escaldes |
@@ -95,9 +95,9 @@ _Actualizadas: 05/12 15:25_
 | 1-15' | 2 | 6 | 4 | 2 | 3 | 1 |
 | 16-30' | 1 | 7 | 9 | 2 | 2 | 6 |
 | 31-45' | 2 | 4 | 15 | 1 | 1 | 4 |
-| 46-60' | 1 | 5 | 14 | 2 | 1 | 2 |
-| 61-75' | 6 | 4 | 15 | 3 | 3 | 5 |
-| 76-90' | 6 | 9 | 18 | 4 | 3 | 8 |
+| 46-60' | 1 | 5 | 17 | 2 | 1 | 2 |
+| 61-75' | 6 | 6 | 15 | 3 | 3 | 5 |
+| 76-90' | 6 | 10 | 19 | 4 | 3 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -110,33 +110,33 @@ _Sin precedentes recientes._
 ## Últimos partidos de Getafe
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | LaLiga | Getafe 0-3 Valencia | casa | 6-1 | 19 (4) - 5 (3) | 2-1 |
 | 2026-12-03 | Copa del Rey | Real Ávila 1-0 Getafe | fuera | 11-3 | 12 (4) - 9 (5) | 2-4 |
 | 2026-11-30 | LaLiga | Espanyol 0-0 Getafe | fuera | 3-4 | 11 (3) - 12 (3) | 3-2 |
 | 2026-11-26 | Conference League | FC Iberia 1999 1-0 Getafe | fuera | 5-3 | 18 (5) - 12 (6) | 3-2 |
 | 2026-11-22 | LaLiga | Getafe 0-3 Atletico Madrid | casa | 2-7 | 11 (1) - 20 (10) | 2-2 |
 | 2026-11-08 | LaLiga | Villarreal 2-0 Getafe | fuera | 4-9 | 9 (1) - 22 (7) | 2-2 |
-| 2026-11-05 | Conference League | Getafe 0-1 Brighton | casa | 5-5 | 8 (4) - 15 (3) | 1-4 |
 
 ## Jugadores de Getafe
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| David Soria | G | 20 | 1792 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,1 | 0 | 0 |
-| Martín Satriano | F | 21 | 1561 | 3 | 4 | 42 | 2,0 | 15 | 0,7 | 23 | 42 | 2,0 | 2 | 0 |
+| David Soria | G | 21 | 1882 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,1 | 0 | 0 |
+| M. Satriano | F | 22 | 1645 | 3 | 4 | 45 | 2,0 | 15 | 0,7 | 23 | 42 | 1,9 | 2 | 0 |
 | D. Dakonam | D | 18 | 1516 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 17 | 11 | 0,6 | 4 | 2 |
-| Ramón Terrats | M | 19 | 1385 | 1 | 0 | 31 | 1,6 | 7 | 0,4 | 20 | 46 | 2,4 | 5 | 0 |
-| J. Mojica | D | 17 | 1320 | 1 | 1 | 8 | 0,5 | 2 | 0,1 | 11 | 19 | 1,1 | 7 | 0 |
-| Andrés García | D | 19 | 1287 | 1 | 1 | 13 | 0,7 | 3 | 0,2 | 15 | 8 | 0,4 | 2 | 0 |
-| N. Gudelj | D | 15 | 1221 | 1 | 0 | 13 | 0,9 | 3 | 0,2 | 26 | 6 | 0,4 | 5 | 0 |
-| E. Ünal | F | 18 | 1218 | 4 | 1 | 20 | 1,1 | 9 | 0,5 | 18 | 23 | 1,3 | 3 | 0 |
-| Orel Mangala | M | 16 | 1140 | 1 | 0 | 6 | 0,4 | 2 | 0,1 | 28 | 12 | 0,8 | 3 | 1 |
-| Francho Serrano | M | 19 | 1112 | 0 | 1 | 7 | 0,4 | 2 | 0,1 | 10 | 8 | 0,4 | 2 | 0 |
-| Z. Romero | D | 12 | 959 | 0 | 0 | 4 | 0,3 | 2 | 0,2 | 8 | 11 | 0,9 | 3 | 1 |
+| Ramón Terrats | M | 20 | 1469 | 1 | 0 | 35 | 1,8 | 7 | 0,3 | 20 | 48 | 2,4 | 6 | 0 |
+| J. Mojica | M | 18 | 1403 | 1 | 1 | 9 | 0,5 | 2 | 0,1 | 12 | 21 | 1,2 | 7 | 0 |
+| Andrés García | M | 20 | 1377 | 1 | 1 | 15 | 0,8 | 4 | 0,2 | 16 | 9 | 0,5 | 2 | 0 |
+| N. Gudelj | D | 16 | 1311 | 1 | 0 | 15 | 0,9 | 4 | 0,2 | 29 | 8 | 0,5 | 5 | 0 |
+| E. Ünal | F | 19 | 1308 | 4 | 1 | 22 | 1,2 | 10 | 0,5 | 20 | 27 | 1,4 | 4 | 0 |
+| O. Mangala | M | 17 | 1230 | 1 | 0 | 7 | 0,4 | 2 | 0,1 | 30 | 13 | 0,8 | 3 | 1 |
+| Francho Serrano | M | 20 | 1118 | 0 | 1 | 7 | 0,3 | 2 | 0,1 | 11 | 8 | 0,4 | 2 | 0 |
+| Z. Romero | D | 13 | 1049 | 0 | 0 | 4 | 0,3 | 2 | 0,2 | 10 | 13 | 1,0 | 3 | 1 |
+| Mario Martín | M | 16 | 959 | 0 | 0 | 12 | 0,8 | 3 | 0,2 | 25 | 14 | 0,9 | 6 | 2 |
 | Kiko Femenía | D | 16 | 873 | 0 | 0 | 4 | 0,2 | 1 | 0,1 | 9 | 4 | 0,2 | 3 | 1 |
-| Mario Martín | M | 15 | 869 | 0 | 0 | 10 | 0,7 | 2 | 0,1 | 25 | 14 | 0,9 | 6 | 2 |
-| Ivan Azón | F | 13 | 735 | 2 | 1 | 22 | 1,7 | 11 | 0,8 | 10 | 12 | 0,9 | 1 | 0 |
-| Sebastián Boselli | D | 13 | 553 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 17 | 6 | 0,5 | 2 | 0 |
+| Iván Azón | F | 14 | 741 | 2 | 1 | 23 | 1,6 | 11 | 0,8 | 10 | 13 | 0,9 | 1 | 0 |
+| S. Boselli | D | 14 | 643 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 19 | 6 | 0,4 | 2 | 1 |
 | Jean Ives Valou | D | 8 | 525 | 0 | 0 | 4 | 0,5 | 0 | 0,0 | 5 | 1 | 0,1 | 1 | 0 |
-| Davinchi | D | 13 | 441 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 13 | 4 | 0,3 | 4 | 0 |
+| Davinchi | D | 14 | 448 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 13 | 4 | 0,3 | 4 | 0 |
 | Borja Mayoral | F | 12 | 405 | 1 | 0 | 6 | 0,5 | 4 | 0,3 | 4 | 7 | 0,6 | 3 | 0 |
 | Saba Sazonov | D | 10 | 403 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 14 | 8 | 0,8 | 2 | 0 |
 | Abdel Abqar | D | 6 | 315 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 5 | 0,8 | 2 | 1 |

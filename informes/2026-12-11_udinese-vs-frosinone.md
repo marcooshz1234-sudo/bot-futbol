@@ -1,13 +1,13 @@
 # Udinese – Frosinone
 **Serie A** · Regular Season - 15 · 11/12/2026 20:45 (hora España) · Bluenergy Stadium - Stadio Friuli
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:26_
+_Actualizadas: 06/12 21:29_
 
-- **1X2:** 1 **2.80**  ·  X **3.60**  ·  2 **2.30**
-- **Doble oportunidad:** 1X **1.57**  ·  12 **1.28**  ·  X2 **1.40**
+- **1X2:** 1 **2.88**  ·  X **3.70**  ·  2 **2.25**
+- **Doble oportunidad:** 1X **1.62**  ·  12 **1.28**  ·  X2 **1.40**
 - **Ambos marcan:** Sí **1.44**  ·  No **2.62**
 - **Goles más/menos:**
     - 1,5: más **1.14** · menos **5.50**
@@ -18,21 +18,22 @@ _Actualizadas: 05/12 15:26_
     - 6,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.10** · menos **1.67**
-    - 2,5: más **4.50** · menos **1.18**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
     - 3,5: más **13.00** · menos **1.04**
 - **Goles del local:**
-    - 0,5: más **1.20** · menos **4.33**
+    - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.00** · menos **1.73**
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Goles del visitante:**
-    - 0,5: más **1.14** · menos **5.50**
+    - 0,5: más **1.17** · menos **5.00**
     - 1,5: más **1.80** · menos **1.91**
     - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
     - 10,5: más **1.95** · menos **1.85**
+- **Córners 1X2:** 1 **2.10**  ·  X **8.50**  ·  2 **1.91**
 - **1X2 descanso:** 1 **3.20**  ·  X **2.50**  ·  2 **2.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**
@@ -41,55 +42,59 @@ _Actualizadas: 05/12 15:26_
     - 3,5: más **7.00** · menos **1.10**
 - **Both Teams Score - First Half:** Sí **3.40**  ·  No **1.30**
 - **Both Teams To Score - Second Half:** Sí **2.50**  ·  No **1.50**
-- **To Win Either Half:** 1 **1.80**  ·  2 **1.62**
-- **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **2.62**
-- **Win Both Halves:** 1 **9.00**  ·  2 **7.00**
-- **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.00**  ·  Away/Yes **3.60**  ·  Home/No **6.50**  ·  Draw/No **19.00**  ·  Away/No **5.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.67**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.50**
+- **To Win Either Half:** 1 **1.83**  ·  2 **1.62**
+- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **2.62**
+- **Win Both Halves:** 1 **10.00**  ·  2 **7.00**
+- **Results/Both Teams Score:** Home/Yes **4.50**  ·  Draw/Yes **4.00**  ·  Away/Yes **3.60**  ·  Home/No **6.50**  ·  Draw/No **19.00**  ·  Away/No **5.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.67**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.40**
+- **Home Corners Over/Under:**
+    - 4,5: más **1.67** · menos **2.10**
+- **Away Corners Over/Under:**
+    - 5,5: más **2.10** · menos **1.67**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.40**  ·  Menos de 5 **2.05**  ·  Más de 4.5 **1.75**  ·  Menos de 4.5 **2.05**
-- **Away Player Shots On Target Total:** Giorgio Cittadini **21.00**  ·  Jesper Karlstrom **51.00**  ·  Giorgi Chakvetadze **34.00**  ·  Juan David Arizala **34.00**  ·  Jakub Piotrowski **8.00**  ·  Giulio Vinciati **17.00**  ·  Tomas Bobcek **8.50**  ·  Vakoun Bayo **15.00**  ·  Enzo Tchato **19.00**  ·  Aleksa Terzic **41.00**  ·  Alessio Zerbin **34.00**  ·  Gabriele Calvani **17.00**  ·  Fares Ghedjemis **26.00**  ·  Giorgi Kvernadze **26.00**  ·  Matteo Cichella **34.00**  ·  Francesco Gelli **41.00**  ·  Gabriele Bracaglia **13.00**  ·  Ilario Monterisi **15.00**  ·  Anthony Oyono **81.00**  ·  Mergim Vojvoda **41.00**  ·  Nicolo Bertola **10.00**  ·  Giacomo Calo **34.00**  ·  Unai Gomez **34.00**  ·  Anouar El Azzouzi **29.00**  ·  Ben Kone **34.00**  ·  Lennon Miller **51.00**  ·  Nicolo Zaniolo **7.50**  ·  Daniel Birligea **11.00**  ·  Lazar Jovanovic **11.00**  ·  Wisdom Amey **13.00**  ·  David Alaba **126.00**  ·  Omar Fayed **21.00**  ·  Florian Grillitsch **51.00**  ·  Kevin Akpoguma **21.00**  ·  Alessandro Zanoli **51.00**  ·  Patrizio Masini **21.00**  ·  Romano Schmid **41.00**  ·  Christian Kabasele **11.00**  ·  Enzo Ebosse **19.00**  ·  Hassane Kamara **81.00**  ·  James Abankwah **21.00**  ·  Jurgen Ekkelenkamp **21.00**  ·  Keinan Davis **9.00**  ·  Luis Hasa **34.00**  ·  Matteo Palma **17.00**  ·  Oier Zarraga **41.00**  ·  Sandi Lovric **41.00**  ·  Oumar Solet **12.00**  ·  Seydou Fini **34.00**
-- **Home Player Shots:** Lazar Jovanovic - 1 **1.14**  ·  Lazar Jovanovic - 2 **1.62**  ·  Lazar Jovanovic - 3 **2.75**  ·  Lazar Jovanovic - 4 **5.50**  ·  Lazar Jovanovic - 5 **13.00**  ·  Keinan Davis - 1 **1.01**  ·  Vakoun Bayo - 1 **1.02**  ·  Giulio Vinciati - 1 **1.04**  ·  Jakub Piotrowski - 1 **1.03**  ·  Giorgi Chakvetadze - 1 **1.07**  ·  Sandi Lovric - 1 **1.08**  ·  Jurgen Ekkelenkamp - 1 **1.05**  ·  Lennon Miller - 1 **1.33**  ·  Unai Gomez - 1 **1.06**  ·  Alessandro Zanoli - 1 **1.36**  ·  Mergim Vojvoda - 1 **1.20**  ·  Nicolo Bertola - 1 **1.30**  ·  Oier Zarraga - 1 **1.22**  ·  Oumar Solet - 1 **1.40**  ·  Hassane Kamara - 1 **1.44**  ·  Jesper Karlstrom - 1 **1.36**  ·  Juan David Arizala - 1 **1.44**  ·  Enzo Ebosse - 1 **2.00**  ·  Matteo Palma - 1 **1.83**  ·  James Abankwah - 1 **2.38**  ·  Keinan Davis - 2 **1.08**  ·  Nicolo Zaniolo - 2 **1.04**  ·  Vakoun Bayo - 2 **1.12**  ·  Giulio Vinciati - 2 **1.22**  ·  Jakub Piotrowski - 2 **1.18**  ·  Giorgi Chakvetadze - 2 **1.36**  ·  Sandi Lovric - 2 **1.40**  ·  Jurgen Ekkelenkamp - 2 **1.25**  ·  Lennon Miller - 2 **2.38**  ·  Unai Gomez - 2 **1.33**  ·  Alessandro Zanoli - 2 **2.50**  ·  Mergim Vojvoda - 2 **1.83**  ·  Nicolo Bertola - 2 **2.25**  ·  Oier Zarraga - 2 **1.91**  ·  Oumar Solet - 2 **2.62**  ·  Hassane Kamara - 2 **3.00**  ·  Jesper Karlstrom - 2 **2.50**  ·  Juan David Arizala - 2 **3.00**  ·  Enzo Ebosse - 2 **6.00**  ·  Matteo Palma - 2 **5.00**  ·  James Abankwah - 2 **8.00**  ·  Keinan Davis - 3 **1.28**  ·  Nicolo Zaniolo - 3 **1.17**  ·  Vakoun Bayo - 3 **1.40**  ·  Giulio Vinciati - 3 **1.67**  ·  Jakub Piotrowski - 3 **1.53**  ·  Giorgi Chakvetadze - 3 **2.00**  ·  Sandi Lovric - 3 **2.20**  ·  Jurgen Ekkelenkamp - 3 **1.73**  ·  Lennon Miller - 3 **5.50**  ·  Unai Gomez - 3 **1.91**  ·  Alessandro Zanoli - 3 **6.00**  ·  Mergim Vojvoda - 3 **3.75**  ·  Nicolo Bertola - 3 **5.00**  ·  Oier Zarraga - 3 **3.75**  ·  Oumar Solet - 3 **6.00**  ·  Hassane Kamara - 3 **7.00**  ·  Jesper Karlstrom - 3 **5.50**  ·  Juan David Arizala - 3 **7.00**  ·  Enzo Ebosse - 3 **19.00**  ·  Matteo Palma - 3 **15.00**  ·  Keinan Davis - 4 **1.67**  ·  Nicolo Zaniolo - 4 **1.44**  ·  Vakoun Bayo - 4 **1.91**  ·  Giulio Vinciati - 4 **2.62**  ·  Jakub Piotrowski - 4 **2.25**  ·  Giorgi Chakvetadze - 4 **3.50**  ·  Sandi Lovric - 4 **3.75**  ·  Jurgen Ekkelenkamp - 4 **2.75**  ·  Lennon Miller - 4 **13.00**  ·  Unai Gomez - 4 **3.40**  ·  Alessandro Zanoli - 4 **15.00**  ·  Mergim Vojvoda - 4 **8.00**  ·  Nicolo Bertola - 4 **13.00**  ·  Oier Zarraga - 4 **8.00**  ·  Oumar Solet - 4 **15.00**  ·  Hassane Kamara - 4 **19.00**  ·  Jesper Karlstrom - 4 **15.00**  ·  Juan David Arizala - 4 **19.00**  ·  Keinan Davis - 5 **2.50**  ·  Nicolo Zaniolo - 5 **1.91**  ·  Vakoun Bayo - 5 **3.00**  ·  Giulio Vinciati - 5 **4.50**  ·  Jakub Piotrowski - 5 **3.75**  ·  Giorgi Chakvetadze - 5 **6.50**  ·  Sandi Lovric - 5 **8.00**  ·  Jurgen Ekkelenkamp - 5 **5.00**  ·  Unai Gomez - 5 **6.50**  ·  Keinan Davis - 6 **3.75**  ·  Nicolo Zaniolo - 6 **2.75**  ·  Vakoun Bayo - 6 **5.00**  ·  Giulio Vinciati - 6 **9.00**  ·  Jakub Piotrowski - 6 **7.00**  ·  Giorgi Chakvetadze - 6 **13.00**  ·  Keinan Davis - 7 **6.50**  ·  Nicolo Zaniolo - 7 **4.33**  ·  Vakoun Bayo - 7 **10.00**  ·  Giulio Vinciati - 7 **17.00**  ·  Jakub Piotrowski - 7 **13.00**  ·  Keinan Davis - 8 **13.00**  ·  Nicolo Zaniolo - 8 **8.00**  ·  Vakoun Bayo - 8 **17.00**  ·  James Abankwah - 3 **21.00**  ·  Nicolo Bertola - 5 **21.00**  ·  Christian Kabasele - 1 **1.36**  ·  Christian Kabasele - 2 **2.62**  ·  Christian Kabasele - 3 **6.00**  ·  Christian Kabasele - 4 **15.00**  ·  Mergim Vojvoda - 5 **19.00**  ·  Oier Zarraga - 5 **19.00**  ·  Sandi Lovric - 6 **17.00**  ·  Jurgen Ekkelenkamp - 6 **10.00**  ·  Unai Gomez - 6 **13.00**  ·  Jakub Piotrowski - 8 **21.00**  ·  Keinan Davis - 9 **21.00**  ·  Nicolo Zaniolo - 9 **13.00**  ·  Giorgi Chakvetadze - 7 **21.00**  ·  Lazar Jovanovic - 6 **21.00**  ·  Unai Gomez - 7 **21.00**  ·  Jurgen Ekkelenkamp - 7 **19.00**  ·  David Alaba - 1 **2.25**  ·  David Alaba - 2 **8.00**  ·  David Alaba - 3 **21.00**  ·  Nicolo Zaniolo - 10 **21.00**
-- **Away Player Shots:** Giorgi Kvernadze - 1 **1.01**  ·  Fares Ghedjemis - 1 **1.02**  ·  Luis Hasa - 1 **1.05**  ·  Giacomo Calo - 1 **1.03**  ·  Romano Schmid - 1 **1.06**  ·  Seydou Fini - 1 **1.10**  ·  Ben Kone - 1 **1.08**  ·  Anouar El Azzouzi - 1 **1.20**  ·  Francesco Gelli - 1 **1.14**  ·  Matteo Cichella - 1 **1.18**  ·  Patrizio Masini - 1 **1.20**  ·  Gabriele Bracaglia - 1 **1.40**  ·  Florian Grillitsch - 1 **1.44**  ·  Anthony Oyono - 1 **1.62**  ·  Aleksa Terzic - 1 **1.67**  ·  Ilario Monterisi - 1 **1.83**  ·  Wisdom Amey - 1 **1.67**  ·  Gabriele Calvani - 1 **2.00**  ·  Giorgio Cittadini - 1 **1.83**  ·  Kevin Akpoguma - 1 **2.25**  ·  Giorgi Kvernadze - 2 **1.08**  ·  Fares Ghedjemis - 2 **1.17**  ·  Luis Hasa - 2 **1.25**  ·  Giacomo Calo - 2 **1.20**  ·  Romano Schmid - 2 **1.30**  ·  Seydou Fini - 2 **1.44**  ·  Ben Kone - 2 **1.40**  ·  Anouar El Azzouzi - 2 **1.83**  ·  Francesco Gelli - 2 **1.62**  ·  Matteo Cichella - 2 **1.83**  ·  Patrizio Masini - 2 **1.83**  ·  Gabriele Bracaglia - 2 **2.62**  ·  Florian Grillitsch - 2 **3.00**  ·  Anthony Oyono - 2 **3.75**  ·  Aleksa Terzic - 2 **4.00**  ·  Ilario Monterisi - 2 **5.00**  ·  Wisdom Amey - 2 **4.00**  ·  Gabriele Calvani - 2 **6.00**  ·  Giorgio Cittadini - 2 **5.00**  ·  Kevin Akpoguma - 2 **8.00**  ·  Giorgi Kvernadze - 3 **1.28**  ·  Fares Ghedjemis - 3 **1.50**  ·  Luis Hasa - 3 **1.73**  ·  Giacomo Calo - 3 **1.62**  ·  Romano Schmid - 3 **1.83**  ·  Seydou Fini - 3 **2.25**  ·  Ben Kone - 3 **2.20**  ·  Anouar El Azzouzi - 3 **3.50**  ·  Francesco Gelli - 3 **2.75**  ·  Matteo Cichella - 3 **3.40**  ·  Patrizio Masini - 3 **3.75**  ·  Gabriele Bracaglia - 3 **6.00**  ·  Florian Grillitsch - 3 **7.00**  ·  Anthony Oyono - 3 **11.00**  ·  Aleksa Terzic - 3 **11.00**  ·  Ilario Monterisi - 3 **15.00**  ·  Wisdom Amey - 3 **11.00**  ·  Giorgi Kvernadze - 4 **1.67**  ·  Fares Ghedjemis - 4 **2.20**  ·  Luis Hasa - 4 **2.75**  ·  Giacomo Calo - 4 **2.50**  ·  Romano Schmid - 4 **3.25**  ·  Seydou Fini - 4 **4.00**  ·  Ben Kone - 4 **3.75**  ·  Anouar El Azzouzi - 4 **8.00**  ·  Francesco Gelli - 4 **5.50**  ·  Matteo Cichella - 4 **7.00**  ·  Patrizio Masini - 4 **8.00**  ·  Gabriele Bracaglia - 4 **15.00**  ·  Giorgi Kvernadze - 5 **2.50**  ·  Fares Ghedjemis - 5 **3.50**  ·  Luis Hasa - 5 **5.00**  ·  Giacomo Calo - 5 **4.00**  ·  Romano Schmid - 5 **6.00**  ·  Seydou Fini - 5 **9.00**  ·  Giorgi Kvernadze - 6 **3.75**  ·  Fares Ghedjemis - 6 **6.00**  ·  Giorgi Kvernadze - 7 **6.50**  ·  Kevin Akpoguma - 3 **21.00**  ·  Giorgio Cittadini - 3 **15.00**  ·  Gabriele Calvani - 3 **19.00**  ·  Anthony Oyono - 4 **21.00**  ·  Florian Grillitsch - 4 **19.00**  ·  Ben Kone - 5 **8.00**  ·  Anouar El Azzouzi - 5 **17.00**  ·  Patrizio Masini - 5 **19.00**  ·  Francesco Gelli - 5 **13.00**  ·  Ben Kone - 6 **17.00**  ·  Seydou Fini - 6 **17.00**  ·  Francesco Gelli - 6 **21.00**  ·  Daniel Birligea - 1 **1.01**  ·  Tomas Bobcek - 1 **1.02**  ·  Alessio Zerbin - 1 **1.10**  ·  Omar Fayed - 1 **1.83**  ·  Enzo Tchato - 1 **1.67**  ·  Daniel Birligea - 2 **1.08**  ·  Tomas Bobcek - 2 **1.12**  ·  Alessio Zerbin - 2 **1.44**  ·  Omar Fayed - 2 **5.00**  ·  Enzo Tchato - 2 **4.00**  ·  Daniel Birligea - 3 **1.28**  ·  Tomas Bobcek - 3 **1.40**  ·  Alessio Zerbin - 3 **2.25**  ·  Omar Fayed - 3 **15.00**  ·  Enzo Tchato - 3 **11.00**  ·  Daniel Birligea - 4 **1.67**  ·  Tomas Bobcek - 4 **2.00**  ·  Alessio Zerbin - 4 **4.00**  ·  Daniel Birligea - 5 **2.50**  ·  Tomas Bobcek - 5 **3.25**  ·  Daniel Birligea - 6 **3.75**  ·  Tomas Bobcek - 6 **5.50**  ·  Daniel Birligea - 7 **6.50**  ·  Tomas Bobcek - 7 **10.00**  ·  Alessio Zerbin - 5 **9.00**  ·  Luis Hasa - 6 **10.00**  ·  Fares Ghedjemis - 7 **11.00**  ·  Daniel Birligea - 8 **13.00**  ·  Giorgi Kvernadze - 8 **13.00**  ·  Alessio Zerbin - 6 **17.00**  ·  Giacomo Calo - 6 **8.00**  ·  Romano Schmid - 6 **11.00**  ·  Tomas Bobcek - 8 **19.00**  ·  Luis Hasa - 7 **19.00**  ·  Matteo Cichella - 5 **17.00**  ·  Fares Ghedjemis - 8 **21.00**  ·  Daniel Birligea - 9 **21.00**  ·  Giorgi Kvernadze - 9 **21.00**  ·  Romano Schmid - 7 **21.00**  ·  Giacomo Calo - 7 **15.00**  ·  Giacomo Calo - 8 **21.00**
-- **Anytime Goal Scorer:** Giorgio Cittadini **11.00**  ·  Jesper Karlstrom **7.50**  ·  Giorgi Chakvetadze **3.75**  ·  Juan David Arizala **8.50**  ·  Jakub Piotrowski **4.00**  ·  Giulio Vinciati **2.75**  ·  Tomas Bobcek **2.25**  ·  Vakoun Bayo **2.50**  ·  Enzo Tchato **9.00**  ·  Aleksa Terzic **9.00**  ·  Alessio Zerbin **3.75**  ·  Gabriele Calvani **13.00**  ·  Fares Ghedjemis **3.00**  ·  Giorgi Kvernadze **2.75**  ·  Matteo Cichella **6.00**  ·  Francesco Gelli **4.33**  ·  Gabriele Bracaglia **8.50**  ·  Ilario Monterisi **11.00**  ·  Anthony Oyono **8.50**  ·  Mergim Vojvoda **5.00**  ·  Nicolo Bertola **7.50**  ·  Giacomo Calo **3.75**  ·  Unai Gomez **4.00**  ·  Anouar El Azzouzi **6.50**  ·  Ben Kone **4.33**  ·  Lennon Miller **6.00**  ·  Nicolo Zaniolo **2.75**  ·  Daniel Birligea **2.38**  ·  Lazar Jovanovic **4.33**  ·  Wisdom Amey **9.00**  ·  David Alaba **13.00**  ·  Omar Fayed **11.00**  ·  Florian Grillitsch **7.50**  ·  Kevin Akpoguma **13.00**  ·  Alessandro Zanoli **8.50**  ·  Patrizio Masini **5.00**  ·  Romano Schmid **4.33**  ·  Christian Kabasele **7.50**  ·  Enzo Ebosse **13.00**  ·  Hassane Kamara **8.50**  ·  James Abankwah **15.00**  ·  Jurgen Ekkelenkamp **3.25**  ·  Keinan Davis **2.38**  ·  Luis Hasa **3.75**  ·  Matteo Palma **11.00**  ·  Oier Zarraga **5.50**  ·  Sandi Lovric **4.33**  ·  Oumar Solet **8.50**  ·  Seydou Fini **3.75**
-- **Player to Score or Assist:** Giorgio Cittadini **6.00**  ·  Jesper Karlstrom **4.00**  ·  Giorgi Chakvetadze **2.20**  ·  Juan David Arizala **3.75**  ·  Jakub Piotrowski **2.75**  ·  Giulio Vinciati **1.83**  ·  Tomas Bobcek **1.73**  ·  Vakoun Bayo **2.20**  ·  Enzo Tchato **3.50**  ·  Aleksa Terzic **3.25**  ·  Alessio Zerbin **2.25**  ·  Gabriele Calvani **6.50**  ·  Fares Ghedjemis **1.95**  ·  Giorgi Kvernadze **1.91**  ·  Matteo Cichella **4.00**  ·  Francesco Gelli **2.50**  ·  Gabriele Bracaglia **5.50**  ·  Ilario Monterisi **6.00**  ·  Anthony Oyono **3.60**  ·  Mergim Vojvoda **2.88**  ·  Nicolo Bertola **4.75**  ·  Giacomo Calo **2.05**  ·  Unai Gomez **2.60**  ·  Anouar El Azzouzi **5.00**  ·  Ben Kone **2.75**  ·  Lennon Miller **2.88**  ·  Nicolo Zaniolo **1.91**  ·  Daniel Birligea **1.80**  ·  Lazar Jovanovic **3.00**  ·  Wisdom Amey **5.50**  ·  David Alaba **7.50**  ·  Omar Fayed **3.20**  ·  Florian Grillitsch **4.33**  ·  Kevin Akpoguma **9.00**  ·  Alessandro Zanoli **3.60**  ·  Patrizio Masini **3.20**  ·  Romano Schmid **2.10**  ·  Christian Kabasele **5.00**  ·  Enzo Ebosse **6.00**  ·  Hassane Kamara **3.60**  ·  James Abankwah **9.50**  ·  Jurgen Ekkelenkamp **2.38**  ·  Keinan Davis **1.91**  ·  Luis Hasa **2.30**  ·  Matteo Palma **6.50**  ·  Oier Zarraga **4.33**  ·  Sandi Lovric **2.62**  ·  Oumar Solet **6.50**  ·  Seydou Fini **2.20**
+- **Away Player Shots On Target Total:** Giorgio Cittadini **21.00**  ·  Jesper Karlstrom **51.00**  ·  Giorgi Chakvetadze **34.00**  ·  Juan David Arizala **34.00**  ·  Jakub Piotrowski **8.00**  ·  Giulio Vinciati **17.00**  ·  Tomas Bobcek **8.50**  ·  Vakoun Bayo **15.00**  ·  Enzo Tchato **81.00**  ·  Aleksa Terzic **41.00**  ·  Alessio Zerbin **34.00**  ·  Gabriele Calvani **17.00**  ·  Fares Ghedjemis **26.00**  ·  Giorgi Kvernadze **26.00**  ·  Matteo Cichella **34.00**  ·  Francesco Gelli **41.00**  ·  Gabriele Bracaglia **13.00**  ·  Ilario Monterisi **15.00**  ·  Anthony Oyono **81.00**  ·  Mergim Vojvoda **41.00**  ·  Nicolo Bertola **11.00**  ·  Giacomo Calo **34.00**  ·  Unai Gomez **34.00**  ·  Anouar El Azzouzi **29.00**  ·  Ben Kone **34.00**  ·  Lennon Miller **51.00**  ·  Nicolo Zaniolo **8.00**  ·  Daniel Birligea **11.00**  ·  Lazar Jovanovic **11.00**  ·  Wisdom Amey **13.00**  ·  David Alaba **126.00**  ·  Omar Fayed **21.00**  ·  Florian Grillitsch **51.00**  ·  Kevin Akpoguma **21.00**  ·  Alessandro Zanoli **51.00**  ·  Patrizio Masini **21.00**  ·  Romano Schmid **41.00**  ·  Christian Kabasele **11.00**  ·  Enzo Ebosse **19.00**  ·  Hassane Kamara **81.00**  ·  James Abankwah **21.00**  ·  Jurgen Ekkelenkamp **21.00**  ·  Keinan Davis **9.00**  ·  Luis Hasa **34.00**  ·  Matteo Palma **17.00**  ·  Oier Zarraga **41.00**  ·  Sandi Lovric **41.00**  ·  Oumar Solet **12.00**  ·  Seydou Fini **34.00**
+- **Home Player Shots:** Lazar Jovanovic - 1 **1.14**  ·  Lazar Jovanovic - 2 **1.62**  ·  Lazar Jovanovic - 3 **2.75**  ·  Lazar Jovanovic - 4 **5.50**  ·  Lazar Jovanovic - 5 **13.00**  ·  Keinan Davis - 1 **1.01**  ·  Vakoun Bayo - 1 **1.02**  ·  Giulio Vinciati - 1 **1.05**  ·  Jakub Piotrowski - 1 **1.03**  ·  Giorgi Chakvetadze - 1 **1.07**  ·  Sandi Lovric - 1 **1.08**  ·  Jurgen Ekkelenkamp - 1 **1.05**  ·  Lennon Miller - 1 **1.33**  ·  Unai Gomez - 1 **1.06**  ·  Alessandro Zanoli - 1 **1.36**  ·  Mergim Vojvoda - 1 **1.20**  ·  Nicolo Bertola - 1 **1.30**  ·  Oier Zarraga - 1 **1.22**  ·  Oumar Solet - 1 **1.40**  ·  Hassane Kamara - 1 **1.44**  ·  Jesper Karlstrom - 1 **1.36**  ·  Juan David Arizala - 1 **1.44**  ·  Enzo Ebosse - 1 **2.00**  ·  Matteo Palma - 1 **1.83**  ·  James Abankwah - 1 **2.50**  ·  Keinan Davis - 2 **1.08**  ·  Nicolo Zaniolo - 2 **1.05**  ·  Vakoun Bayo - 2 **1.12**  ·  Giulio Vinciati - 2 **1.25**  ·  Jakub Piotrowski - 2 **1.18**  ·  Giorgi Chakvetadze - 2 **1.36**  ·  Sandi Lovric - 2 **1.40**  ·  Jurgen Ekkelenkamp - 2 **1.25**  ·  Lennon Miller - 2 **2.38**  ·  Unai Gomez - 2 **1.33**  ·  Alessandro Zanoli - 2 **2.50**  ·  Mergim Vojvoda - 2 **1.83**  ·  Nicolo Bertola - 2 **2.25**  ·  Oier Zarraga - 2 **1.91**  ·  Oumar Solet - 2 **2.62**  ·  Hassane Kamara - 2 **3.00**  ·  Jesper Karlstrom - 2 **2.50**  ·  Juan David Arizala - 2 **3.00**  ·  Enzo Ebosse - 2 **6.00**  ·  Matteo Palma - 2 **5.00**  ·  James Abankwah - 2 **9.00**  ·  Keinan Davis - 3 **1.28**  ·  Nicolo Zaniolo - 3 **1.18**  ·  Vakoun Bayo - 3 **1.40**  ·  Giulio Vinciati - 3 **1.73**  ·  Jakub Piotrowski - 3 **1.53**  ·  Giorgi Chakvetadze - 3 **2.00**  ·  Sandi Lovric - 3 **2.20**  ·  Jurgen Ekkelenkamp - 3 **1.73**  ·  Lennon Miller - 3 **5.50**  ·  Unai Gomez - 3 **1.91**  ·  Alessandro Zanoli - 3 **6.00**  ·  Mergim Vojvoda - 3 **3.75**  ·  Nicolo Bertola - 3 **5.00**  ·  Oier Zarraga - 3 **3.75**  ·  Oumar Solet - 3 **6.00**  ·  Hassane Kamara - 3 **7.00**  ·  Jesper Karlstrom - 3 **5.50**  ·  Juan David Arizala - 3 **7.00**  ·  Enzo Ebosse - 3 **19.00**  ·  Matteo Palma - 3 **15.00**  ·  Keinan Davis - 4 **1.67**  ·  Nicolo Zaniolo - 4 **1.50**  ·  Vakoun Bayo - 4 **1.91**  ·  Giulio Vinciati - 4 **2.75**  ·  Jakub Piotrowski - 4 **2.25**  ·  Giorgi Chakvetadze - 4 **3.50**  ·  Sandi Lovric - 4 **3.75**  ·  Jurgen Ekkelenkamp - 4 **2.75**  ·  Lennon Miller - 4 **13.00**  ·  Unai Gomez - 4 **3.40**  ·  Alessandro Zanoli - 4 **15.00**  ·  Mergim Vojvoda - 4 **8.00**  ·  Nicolo Bertola - 4 **13.00**  ·  Oier Zarraga - 4 **8.00**  ·  Oumar Solet - 4 **15.00**  ·  Hassane Kamara - 4 **19.00**  ·  Jesper Karlstrom - 4 **15.00**  ·  Juan David Arizala - 4 **19.00**  ·  Keinan Davis - 5 **2.50**  ·  Nicolo Zaniolo - 5 **2.00**  ·  Vakoun Bayo - 5 **3.00**  ·  Giulio Vinciati - 5 **5.00**  ·  Jakub Piotrowski - 5 **3.75**  ·  Giorgi Chakvetadze - 5 **6.50**  ·  Sandi Lovric - 5 **8.00**  ·  Jurgen Ekkelenkamp - 5 **5.00**  ·  Unai Gomez - 5 **6.50**  ·  Keinan Davis - 6 **4.00**  ·  Nicolo Zaniolo - 6 **3.00**  ·  Vakoun Bayo - 6 **5.00**  ·  Giulio Vinciati - 6 **10.00**  ·  Jakub Piotrowski - 6 **7.00**  ·  Giorgi Chakvetadze - 6 **13.00**  ·  Keinan Davis - 7 **7.00**  ·  Nicolo Zaniolo - 7 **5.00**  ·  Vakoun Bayo - 7 **10.00**  ·  Giulio Vinciati - 7 **19.00**  ·  Jakub Piotrowski - 7 **13.00**  ·  Keinan Davis - 8 **13.00**  ·  Nicolo Zaniolo - 8 **9.00**  ·  Vakoun Bayo - 8 **17.00**  ·  James Abankwah - 3 **21.00**  ·  Nicolo Bertola - 5 **21.00**  ·  Christian Kabasele - 1 **1.36**  ·  Christian Kabasele - 2 **2.62**  ·  Christian Kabasele - 3 **6.00**  ·  Christian Kabasele - 4 **15.00**  ·  Mergim Vojvoda - 5 **19.00**  ·  Oier Zarraga - 5 **19.00**  ·  Sandi Lovric - 6 **17.00**  ·  Jurgen Ekkelenkamp - 6 **10.00**  ·  Unai Gomez - 6 **13.00**  ·  Jakub Piotrowski - 8 **21.00**  ·  Keinan Davis - 9 **21.00**  ·  Nicolo Zaniolo - 9 **15.00**  ·  Giorgi Chakvetadze - 7 **21.00**  ·  Lazar Jovanovic - 6 **21.00**  ·  Unai Gomez - 7 **21.00**  ·  Jurgen Ekkelenkamp - 7 **19.00**  ·  David Alaba - 1 **2.25**  ·  David Alaba - 2 **8.00**  ·  David Alaba - 3 **21.00**  ·  Nicolo Zaniolo - 10 **21.00**
+- **Away Player Shots:** Giorgi Kvernadze - 1 **1.01**  ·  Fares Ghedjemis - 1 **1.02**  ·  Luis Hasa - 1 **1.05**  ·  Giacomo Calo - 1 **1.03**  ·  Romano Schmid - 1 **1.06**  ·  Seydou Fini - 1 **1.10**  ·  Ben Kone - 1 **1.08**  ·  Anouar El Azzouzi - 1 **1.25**  ·  Francesco Gelli - 1 **1.14**  ·  Matteo Cichella - 1 **1.18**  ·  Patrizio Masini - 1 **1.20**  ·  Gabriele Bracaglia - 1 **1.40**  ·  Florian Grillitsch - 1 **1.44**  ·  Anthony Oyono - 1 **1.62**  ·  Aleksa Terzic - 1 **1.67**  ·  Ilario Monterisi - 1 **1.83**  ·  Wisdom Amey - 1 **1.67**  ·  Gabriele Calvani - 1 **2.00**  ·  Giorgio Cittadini - 1 **1.83**  ·  Kevin Akpoguma - 1 **2.25**  ·  Giorgi Kvernadze - 2 **1.10**  ·  Fares Ghedjemis - 2 **1.17**  ·  Luis Hasa - 2 **1.25**  ·  Giacomo Calo - 2 **1.20**  ·  Romano Schmid - 2 **1.30**  ·  Seydou Fini - 2 **1.44**  ·  Ben Kone - 2 **1.40**  ·  Anouar El Azzouzi - 2 **2.00**  ·  Francesco Gelli - 2 **1.62**  ·  Matteo Cichella - 2 **1.83**  ·  Patrizio Masini - 2 **1.83**  ·  Gabriele Bracaglia - 2 **2.62**  ·  Florian Grillitsch - 2 **3.00**  ·  Anthony Oyono - 2 **3.75**  ·  Aleksa Terzic - 2 **4.00**  ·  Ilario Monterisi - 2 **5.00**  ·  Wisdom Amey - 2 **4.00**  ·  Gabriele Calvani - 2 **6.00**  ·  Giorgio Cittadini - 2 **5.00**  ·  Kevin Akpoguma - 2 **8.00**  ·  Giorgi Kvernadze - 3 **1.30**  ·  Fares Ghedjemis - 3 **1.50**  ·  Luis Hasa - 3 **1.73**  ·  Giacomo Calo - 3 **1.62**  ·  Romano Schmid - 3 **1.83**  ·  Seydou Fini - 3 **2.25**  ·  Ben Kone - 3 **2.20**  ·  Anouar El Azzouzi - 3 **4.00**  ·  Francesco Gelli - 3 **2.75**  ·  Matteo Cichella - 3 **3.40**  ·  Patrizio Masini - 3 **3.75**  ·  Gabriele Bracaglia - 3 **6.00**  ·  Florian Grillitsch - 3 **7.00**  ·  Anthony Oyono - 3 **11.00**  ·  Aleksa Terzic - 3 **11.00**  ·  Ilario Monterisi - 3 **15.00**  ·  Wisdom Amey - 3 **11.00**  ·  Giorgi Kvernadze - 4 **1.73**  ·  Fares Ghedjemis - 4 **2.20**  ·  Luis Hasa - 4 **2.75**  ·  Giacomo Calo - 4 **2.50**  ·  Romano Schmid - 4 **3.25**  ·  Seydou Fini - 4 **4.00**  ·  Ben Kone - 4 **3.75**  ·  Anouar El Azzouzi - 4 **10.00**  ·  Francesco Gelli - 4 **5.50**  ·  Matteo Cichella - 4 **7.00**  ·  Patrizio Masini - 4 **8.00**  ·  Gabriele Bracaglia - 4 **15.00**  ·  Giorgi Kvernadze - 5 **2.62**  ·  Fares Ghedjemis - 5 **3.50**  ·  Luis Hasa - 5 **5.00**  ·  Giacomo Calo - 5 **4.00**  ·  Romano Schmid - 5 **6.00**  ·  Seydou Fini - 5 **9.00**  ·  Giorgi Kvernadze - 6 **4.00**  ·  Fares Ghedjemis - 6 **6.00**  ·  Giorgi Kvernadze - 7 **7.00**  ·  Kevin Akpoguma - 3 **21.00**  ·  Giorgio Cittadini - 3 **15.00**  ·  Gabriele Calvani - 3 **19.00**  ·  Anthony Oyono - 4 **21.00**  ·  Florian Grillitsch - 4 **19.00**  ·  Ben Kone - 5 **8.00**  ·  Anouar El Azzouzi - 5 **21.00**  ·  Patrizio Masini - 5 **19.00**  ·  Francesco Gelli - 5 **13.00**  ·  Ben Kone - 6 **17.00**  ·  Seydou Fini - 6 **17.00**  ·  Francesco Gelli - 6 **21.00**  ·  Daniel Birligea - 1 **1.01**  ·  Tomas Bobcek - 1 **1.02**  ·  Alessio Zerbin - 1 **1.10**  ·  Omar Fayed - 1 **1.83**  ·  Enzo Tchato - 1 **1.67**  ·  Daniel Birligea - 2 **1.08**  ·  Tomas Bobcek - 2 **1.12**  ·  Alessio Zerbin - 2 **1.44**  ·  Omar Fayed - 2 **5.00**  ·  Enzo Tchato - 2 **4.00**  ·  Daniel Birligea - 3 **1.28**  ·  Tomas Bobcek - 3 **1.40**  ·  Alessio Zerbin - 3 **2.25**  ·  Omar Fayed - 3 **15.00**  ·  Enzo Tchato - 3 **11.00**  ·  Daniel Birligea - 4 **1.67**  ·  Tomas Bobcek - 4 **2.00**  ·  Alessio Zerbin - 4 **4.00**  ·  Daniel Birligea - 5 **2.50**  ·  Tomas Bobcek - 5 **3.25**  ·  Daniel Birligea - 6 **4.00**  ·  Tomas Bobcek - 6 **5.50**  ·  Daniel Birligea - 7 **7.00**  ·  Tomas Bobcek - 7 **10.00**  ·  Alessio Zerbin - 5 **9.00**  ·  Luis Hasa - 6 **10.00**  ·  Fares Ghedjemis - 7 **11.00**  ·  Daniel Birligea - 8 **13.00**  ·  Giorgi Kvernadze - 8 **13.00**  ·  Alessio Zerbin - 6 **17.00**  ·  Giacomo Calo - 6 **8.00**  ·  Romano Schmid - 6 **11.00**  ·  Tomas Bobcek - 8 **19.00**  ·  Luis Hasa - 7 **19.00**  ·  Matteo Cichella - 5 **17.00**  ·  Fares Ghedjemis - 8 **21.00**  ·  Daniel Birligea - 9 **21.00**  ·  Giorgi Kvernadze - 9 **21.00**  ·  Romano Schmid - 7 **21.00**  ·  Giacomo Calo - 7 **15.00**  ·  Giacomo Calo - 8 **21.00**
+- **Anytime Goal Scorer:** Giorgio Cittadini **11.00**  ·  Jesper Karlstrom **7.50**  ·  Giorgi Chakvetadze **3.75**  ·  Juan David Arizala **8.50**  ·  Jakub Piotrowski **4.00**  ·  Giulio Vinciati **2.88**  ·  Tomas Bobcek **2.25**  ·  Vakoun Bayo **2.50**  ·  Enzo Tchato **9.00**  ·  Aleksa Terzic **9.00**  ·  Alessio Zerbin **3.75**  ·  Gabriele Calvani **13.00**  ·  Fares Ghedjemis **3.00**  ·  Giorgi Kvernadze **2.88**  ·  Matteo Cichella **6.00**  ·  Francesco Gelli **4.33**  ·  Gabriele Bracaglia **8.50**  ·  Ilario Monterisi **11.00**  ·  Anthony Oyono **8.50**  ·  Mergim Vojvoda **5.00**  ·  Nicolo Bertola **7.50**  ·  Giacomo Calo **3.75**  ·  Unai Gomez **4.00**  ·  Anouar El Azzouzi **7.00**  ·  Ben Kone **4.33**  ·  Lennon Miller **6.00**  ·  Nicolo Zaniolo **2.88**  ·  Daniel Birligea **2.40**  ·  Lazar Jovanovic **4.33**  ·  Wisdom Amey **9.00**  ·  David Alaba **13.00**  ·  Omar Fayed **11.00**  ·  Florian Grillitsch **7.50**  ·  Kevin Akpoguma **13.00**  ·  Alessandro Zanoli **8.50**  ·  Patrizio Masini **5.00**  ·  Romano Schmid **4.33**  ·  Christian Kabasele **7.50**  ·  Enzo Ebosse **13.00**  ·  Hassane Kamara **8.50**  ·  James Abankwah **17.00**  ·  Jurgen Ekkelenkamp **3.25**  ·  Keinan Davis **2.40**  ·  Luis Hasa **3.75**  ·  Matteo Palma **11.00**  ·  Oier Zarraga **5.50**  ·  Sandi Lovric **4.33**  ·  Oumar Solet **8.50**  ·  Seydou Fini **3.75**
+- **Player to Score or Assist:** Giorgio Cittadini **6.00**  ·  Jesper Karlstrom **4.33**  ·  Giorgi Chakvetadze **2.25**  ·  Juan David Arizala **4.00**  ·  Jakub Piotrowski **2.75**  ·  Giulio Vinciati **1.83**  ·  Tomas Bobcek **1.73**  ·  Vakoun Bayo **2.20**  ·  Enzo Tchato **3.50**  ·  Aleksa Terzic **3.25**  ·  Alessio Zerbin **2.25**  ·  Gabriele Calvani **7.00**  ·  Fares Ghedjemis **1.95**  ·  Giorgi Kvernadze **1.91**  ·  Matteo Cichella **4.00**  ·  Francesco Gelli **2.50**  ·  Gabriele Bracaglia **5.50**  ·  Ilario Monterisi **6.00**  ·  Anthony Oyono **3.60**  ·  Mergim Vojvoda **2.88**  ·  Nicolo Bertola **4.75**  ·  Giacomo Calo **2.10**  ·  Unai Gomez **2.60**  ·  Anouar El Azzouzi **5.00**  ·  Ben Kone **2.88**  ·  Lennon Miller **2.88**  ·  Nicolo Zaniolo **1.91**  ·  Daniel Birligea **1.80**  ·  Lazar Jovanovic **3.10**  ·  Wisdom Amey **5.50**  ·  David Alaba **7.50**  ·  Omar Fayed **3.20**  ·  Florian Grillitsch **4.33**  ·  Kevin Akpoguma **9.50**  ·  Alessandro Zanoli **3.60**  ·  Patrizio Masini **3.20**  ·  Romano Schmid **2.10**  ·  Christian Kabasele **5.00**  ·  Enzo Ebosse **6.00**  ·  Hassane Kamara **3.60**  ·  James Abankwah **9.50**  ·  Jurgen Ekkelenkamp **2.40**  ·  Keinan Davis **1.95**  ·  Luis Hasa **2.30**  ·  Matteo Palma **6.50**  ·  Oier Zarraga **4.33**  ·  Sandi Lovric **2.75**  ·  Oumar Solet **7.00**  ·  Seydou Fini **2.25**
 
 ## Estadísticas de equipo
 | | Udinese (total) | Udinese en casa | Frosinone (total) | Frosinone fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 9 | 16 | 7 |
-| Forma (últimos 5) | VEDDE | VDDDD | EVDDV | DDEDE |
-| Balance | 4V 3E 8D | 3V 1E 5D | 8V 4E 4D | 1V 3E 3D |
-| Goles a favor / partido | 1,13 | 0,89 | 2,31 | 1,43 |
-| Goles en contra / partido | 1,80 | 1,67 | 1,62 | 2,14 |
-| Goles a favor 1ª parte | 0,67 | 0,44 | 1,44 | 1,00 |
-| Goles a favor 2ª parte | 0,47 | 0,44 | 0,88 | 0,43 |
-| Goles en contra 1ª parte | 0,87 | 0,89 | 0,81 | 1,29 |
-| Goles en contra 2ª parte | 0,93 | 0,78 | 0,81 | 0,86 |
-| Más de 1,5 goles | 73% | 67% | 88% | 86% |
-| Más de 2,5 goles | 53% | 44% | 62% | 57% |
-| Más de 3,5 goles | 20% | 11% | 44% | 29% |
-| Ambos marcan | 60% | 44% | 56% | 57% |
-| Portería a cero | 20% | 22% | 25% | 14% |
-| Se queda sin marcar | 27% | 33% | 19% | 29% |
-| xG a favor | 1,20 | 1,26 | 1,83 | 1,54 |
-| xG en contra | 2,03 | 2,06 | 2,02 | 2,43 |
-| Tiros / partido | 14,1 | 14,9 | 19,6 | 19,7 |
-| Tiros a puerta / partido | 4,4 | 4,7 | 6,9 | 6,0 |
-| Tiros recibidos | 14,3 | 13,3 | 17,5 | 16,6 |
+| Partidos analizados | 16 | 9 | 16 | 7 |
+| Forma (últimos 5) | DVEDD | VDDDD | EVDDV | DDEDE |
+| Balance | 4V 3E 9D | 3V 1E 5D | 8V 4E 4D | 1V 3E 3D |
+| Goles a favor / partido | 1,06 | 0,89 | 2,31 | 1,43 |
+| Goles en contra / partido | 1,94 | 1,67 | 1,62 | 2,14 |
+| Goles a favor 1ª parte | 0,62 | 0,44 | 1,44 | 1,00 |
+| Goles a favor 2ª parte | 0,44 | 0,44 | 0,88 | 0,43 |
+| Goles en contra 1ª parte | 0,88 | 0,89 | 0,81 | 1,29 |
+| Goles en contra 2ª parte | 1,06 | 0,78 | 0,81 | 0,86 |
+| Más de 1,5 goles | 75% | 67% | 88% | 86% |
+| Más de 2,5 goles | 56% | 44% | 62% | 57% |
+| Más de 3,5 goles | 25% | 11% | 44% | 29% |
+| Ambos marcan | 56% | 44% | 56% | 57% |
+| Portería a cero | 19% | 22% | 25% | 14% |
+| Se queda sin marcar | 31% | 33% | 19% | 29% |
+| xG a favor | 1,16 | 1,26 | 1,83 | 1,54 |
+| xG en contra | 1,98 | 2,06 | 2,02 | 2,43 |
+| Tiros / partido | 13,4 | 14,9 | 19,6 | 19,7 |
+| Tiros a puerta / partido | 4,1 | 4,7 | 6,9 | 6,0 |
+| Tiros recibidos | 14,4 | 13,3 | 17,5 | 16,6 |
 | Tiros a puerta recibidos | 5,3 | 5,3 | 5,9 | 5,9 |
 | Posesión media % | 49 | 48 | 48 | 52 |
-| Córners a favor | 4,5 | 4,8 | 6,9 | 7,7 |
-| Córners en contra | 4,9 | 4,8 | 5,7 | 5,9 |
-| Córners a favor 1ª parte | 1,8 | 1,7 | 2,8 | 3,0 |
-| Córners a favor 2ª parte | 2,7 | 3,1 | 4,1 | 4,7 |
+| Córners a favor | 4,2 | 4,8 | 6,9 | 7,7 |
+| Córners en contra | 5,2 | 4,8 | 5,7 | 5,9 |
+| Córners a favor 1ª parte | 1,7 | 1,7 | 2,8 | 3,0 |
+| Córners a favor 2ª parte | 2,5 | 3,1 | 4,1 | 4,7 |
 | Córners totales del partido | 9,4 | 9,6 | 12,6 | 13,6 |
-| Córners totales 1ª parte | 3,8 | 3,8 | 6,1 | 6,6 |
-| Córners totales 2ª parte | 5,6 | 5,8 | 6,5 | 7,0 |
-| Más de 8,5 córners | 67% | 67% | 88% | 100% |
-| Más de 9,5 córners | 53% | 56% | 81% | 100% |
-| Más de 10,5 córners | 33% | 33% | 75% | 86% |
-| Faltas cometidas | 11,5 | 12,3 | 16,1 | 15,1 |
-| Faltas recibidas | 10,1 | 10,3 | 11,4 | 10,4 |
+| Córners totales 1ª parte | 3,9 | 3,8 | 6,1 | 6,6 |
+| Córners totales 2ª parte | 5,5 | 5,8 | 6,5 | 7,0 |
+| Más de 8,5 córners | 69% | 67% | 88% | 100% |
+| Más de 9,5 córners | 56% | 56% | 81% | 100% |
+| Más de 10,5 córners | 31% | 33% | 75% | 86% |
+| Faltas cometidas | 11,1 | 12,3 | 16,1 | 15,1 |
+| Faltas recibidas | 10,2 | 10,3 | 11,4 | 10,4 |
 | Amarillas propias | 1,7 | 2,0 | 1,9 | 2,6 |
 | Amarillas del rival | 0,7 | 0,7 | 2,3 | 2,1 |
 | Rojas / partido | 0,00 | 0,00 | 0,00 | 0,00 |
@@ -98,11 +103,11 @@ _Actualizadas: 05/12 15:26_
 | Tramo | Goles Udinese | Recibe Udinese | Tarjetas Udinese | Goles Frosinone | Recibe Frosinone | Tarjetas Frosinone |
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 4 | 4 | 5 | 4 | 3 |
-| 16-30' | 2 | 1 | 4 | 11 | 3 | 3 |
+| 16-30' | 2 | 2 | 5 | 11 | 3 | 3 |
 | 31-45' | 6 | 8 | 8 | 7 | 6 | 9 |
-| 46-60' | 4 | 4 | 2 | 5 | 5 | 4 |
+| 46-60' | 4 | 5 | 3 | 5 | 5 | 4 |
 | 61-75' | 1 | 6 | 2 | 4 | 4 | 4 |
-| 76-90' | 2 | 4 | 6 | 5 | 4 | 7 |
+| 76-90' | 2 | 6 | 6 | 5 | 4 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -120,36 +125,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Udinese
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Serie A | Juventus 4-0 Udinese | fuera | 0-10 | 4 (0) - 16 (6) | 2-0 |
 | 2026-11-29 | Serie A | Udinese 1-0 Fiorentina | casa | 3-4 | 14 (4) - 7 (3) | 1-2 |
 | 2026-11-22 | Serie A | Bologna 1-1 Udinese | fuera | 4-8 | 11 (3) - 18 (4) | 2-1 |
 | 2026-11-06 | Serie A | Venezia 2-1 Udinese | fuera | 7-3 | 13 (5) - 15 (4) | 1-1 |
 | 2026-10-31 | Serie A | Udinese 2-5 AS Roma | casa | 7-4 | 15 (7) - 14 (9) | 1-1 |
 | 2026-10-28 | Serie A | Parma 0-0 Udinese | fuera | 6-3 | 20 (5) - 8 (2) | 2-1 |
-| 2026-10-25 | Serie A | Udinese 0-2 AC Milan | casa | 5-4 | 12 (5) - 19 (7) | 1-2 |
 
 ## Jugadores de Udinese
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| J. Karlström | M | 15 | 1299 | 1 | 0 | 10 | 0,7 | 5 | 0,3 | 14 | 8 | 0,5 | 5 | 0 |
-| M. Okoye | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
-| J. Ekkelenkamp | F | 14 | 1202 | 3 | 1 | 25 | 1,8 | 10 | 0,7 | 7 | 11 | 0,8 | 1 | 0 |
-| J. Abankwah | D | 14 | 1155 | 1 | 0 | 5 | 0,4 | 1 | 0,1 | 15 | 18 | 1,3 | 1 | 0 |
-| H. Kamara | M | 15 | 1145 | 2 | 2 | 14 | 0,9 | 7 | 0,5 | 9 | 7 | 0,5 | 1 | 0 |
-| M. Vojvoda | M | 15 | 1095 | 0 | 1 | 11 | 0,7 | 2 | 0,1 | 1 | 9 | 0,6 | 0 | 0 |
-| O. Solet | D | 10 | 846 | 0 | 1 | 5 | 0,5 | 1 | 0,1 | 10 | 9 | 0,9 | 1 | 0 |
+| J. Karlström | M | 16 | 1360 | 1 | 0 | 10 | 0,6 | 5 | 0,3 | 15 | 8 | 0,5 | 5 | 0 |
+| M. Okoye | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
+| J. Ekkelenkamp | F | 15 | 1292 | 3 | 1 | 25 | 1,7 | 10 | 0,7 | 7 | 13 | 0,9 | 1 | 0 |
+| J. Abankwah | D | 15 | 1245 | 1 | 0 | 5 | 0,3 | 1 | 0,1 | 15 | 19 | 1,3 | 1 | 0 |
+| H. Kamara | M | 16 | 1206 | 2 | 2 | 15 | 0,9 | 7 | 0,4 | 10 | 7 | 0,4 | 2 | 0 |
+| M. Vojvoda | M | 16 | 1178 | 0 | 1 | 11 | 0,7 | 2 | 0,1 | 1 | 10 | 0,6 | 0 | 0 |
+| O. Solet | D | 11 | 936 | 0 | 1 | 5 | 0,5 | 1 | 0,1 | 10 | 10 | 0,9 | 1 | 0 |
+| C. Kabasele | D | 11 | 851 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 12 | 12 | 1,1 | 0 | 0 |
 | K. Davis | F | 12 | 811 | 1 | 3 | 22 | 1,8 | 8 | 0,7 | 11 | 6 | 0,5 | 1 | 0 |
-| C. Kabasele | D | 10 | 761 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 12 | 11 | 1,1 | 0 | 0 |
-| N. Zaniolo | F | 9 | 618 | 2 | 1 | 20 | 2,2 | 5 | 0,6 | 13 | 16 | 1,8 | 3 | 0 |
-| M. Palma | D | 8 | 596 | 1 | 0 | 7 | 0,9 | 3 | 0,4 | 8 | 9 | 1,1 | 2 | 0 |
+| N. Zaniolo | F | 10 | 708 | 2 | 1 | 22 | 2,2 | 5 | 0,5 | 13 | 18 | 1,8 | 3 | 0 |
+| M. Palma | D | 9 | 603 | 1 | 0 | 7 | 0,8 | 3 | 0,3 | 8 | 9 | 1,0 | 2 | 0 |
 | E. Ebosse | D | 9 | 566 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 8 | 1 | 0,1 | 0 | 0 |
 | J. Piotrowski | M | 10 | 519 | 1 | 0 | 6 | 0,6 | 1 | 0,1 | 7 | 9 | 0,9 | 2 | 0 |
 | L. Miller | M | 12 | 506 | 0 | 0 | 6 | 0,5 | 4 | 0,3 | 21 | 5 | 0,4 | 2 | 0 |
+| Unai Gómez | M | 13 | 466 | 0 | 1 | 8 | 0,6 | 4 | 0,3 | 6 | 8 | 0,6 | 1 | 0 |
 | G. Chakvetadze | M | 8 | 449 | 0 | 0 | 4 | 0,5 | 2 | 0,2 | 7 | 1 | 0,1 | 0 | 0 |
-| Unai Gómez | M | 12 | 448 | 0 | 1 | 8 | 0,7 | 4 | 0,3 | 6 | 7 | 0,6 | 1 | 0 |
-| Oier Zarraga | M | 8 | 254 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 4 | 2 | 0,2 | 0 | 0 |
-| V. Bayo | F | 8 | 237 | 2 | 1 | 7 | 0,9 | 3 | 0,4 | 2 | 2 | 0,2 | 1 | 0 |
+| Oier Zarraga | M | 9 | 299 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 5 | 2 | 0,2 | 0 | 0 |
+| V. Bayo | F | 9 | 282 | 2 | 1 | 8 | 0,9 | 3 | 0,3 | 3 | 2 | 0,2 | 2 | 0 |
+| S. Lovrić | M | 5 | 234 | 1 | 0 | 5 | 1,0 | 2 | 0,4 | 4 | 5 | 1,0 | 0 | 0 |
 | Idrissa Gueye | F | 6 | 233 | 1 | 0 | 11 | 1,8 | 5 | 0,8 | 3 | 3 | 0,5 | 0 | 0 |
-| J. Arizala | M | 8 | 202 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 4 | 4 | 0,5 | 0 | 0 |
 
 ## Últimos partidos de Frosinone
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

@@ -1,7 +1,7 @@
 # Ospitaletto – Giana Erminio
 **Serie C** · Girone A - 18 · 12/12/2026 17:30 (hora España) · Stadio Comunale Gino Corioni
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Ospitaletto (total) | Ospitaletto en casa | Giana Erminio (total) | Giana Erminio fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 9 | 16 | 8 |
-| Forma (últimos 5) | EDVVE | EVEDE | DDEED | DEVEE |
-| Balance | 7V 5E 4D | 4V 3E 2D | 2V 7E 7D | 1V 4E 3D |
-| Goles a favor / partido | 1,31 | 1,33 | 1,00 | 0,88 |
-| Goles en contra / partido | 0,88 | 0,67 | 1,44 | 1,12 |
-| Goles a favor 1ª parte | 0,50 | 0,56 | 0,44 | 0,25 |
-| Goles a favor 2ª parte | 0,81 | 0,78 | 0,56 | 0,62 |
-| Goles en contra 1ª parte | 0,31 | 0,11 | 0,75 | 0,62 |
-| Goles en contra 2ª parte | 0,56 | 0,56 | 0,69 | 0,50 |
-| Más de 1,5 goles | 62% | 56% | 75% | 62% |
-| Más de 2,5 goles | 38% | 33% | 56% | 38% |
-| Más de 3,5 goles | 25% | 22% | 25% | 12% |
-| Ambos marcan | 44% | 33% | 75% | 62% |
-| Portería a cero | 50% | 56% | 12% | 12% |
-| Se queda sin marcar | 19% | 33% | 25% | 38% |
+| Partidos analizados | 17 | 9 | 17 | 8 |
+| Forma (últimos 5) | VEDVV | EVEDE | DDDEE | DEVEE |
+| Balance | 8V 5E 4D | 4V 3E 2D | 2V 7E 8D | 1V 4E 3D |
+| Goles a favor / partido | 1,35 | 1,33 | 0,94 | 0,88 |
+| Goles en contra / partido | 0,88 | 0,67 | 1,41 | 1,12 |
+| Goles a favor 1ª parte | 0,53 | 0,56 | 0,41 | 0,25 |
+| Goles a favor 2ª parte | 0,82 | 0,78 | 0,53 | 0,62 |
+| Goles en contra 1ª parte | 0,35 | 0,11 | 0,71 | 0,62 |
+| Goles en contra 2ª parte | 0,53 | 0,56 | 0,71 | 0,50 |
+| Más de 1,5 goles | 65% | 56% | 71% | 62% |
+| Más de 2,5 goles | 41% | 33% | 53% | 38% |
+| Más de 3,5 goles | 24% | 22% | 24% | 12% |
+| Ambos marcan | 47% | 33% | 71% | 62% |
+| Portería a cero | 47% | 56% | 12% | 12% |
+| Se queda sin marcar | 18% | 33% | 29% | 38% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -52,10 +52,10 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 2 | 5 | 1 | 2 | 2 |
 | 16-30' | 2 | 2 | 5 | 2 | 5 | 1 |
-| 31-45' | 3 | 1 | 2 | 4 | 5 | 3 |
-| 46-60' | 2 | 2 | 2 | 4 | 3 | 6 |
+| 31-45' | 4 | 2 | 2 | 4 | 5 | 3 |
+| 46-60' | 3 | 2 | 2 | 4 | 3 | 6 |
 | 61-75' | 6 | 2 | 7 | 1 | 5 | 9 |
-| 76-90' | 5 | 5 | 7 | 4 | 3 | 18 |
+| 76-90' | 5 | 5 | 7 | 4 | 4 | 19 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -69,12 +69,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Ospitaletto
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Serie C | Lecco 1-2 Ospitaletto | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-28 | Serie C | Ospitaletto 0-0 Union Brescia | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-22 | Serie C | Alcione 3-1 Ospitaletto | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-13 | Serie C | Ospitaletto 1-0 Dolomiti Bellunesi | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-08 | Serie C | Desenzano Calvina 0-1 Ospitaletto | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-10-31 | Serie C | Ospitaletto 0-0 Trento | casa | –-– | – (–) - – (–) | –-– |
-| 2026-10-25 | Serie C | PRO Vercelli 2-1 Ospitaletto | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Ospitaletto
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
@@ -83,12 +83,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Giana Erminio
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Serie C | Giana Erminio 0-1 Novara | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-28 | Serie C | Pergolettese 2-1 Giana Erminio | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-21 | Serie C | Giana Erminio 1-3 Juventus U23 | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-14 | Serie C | Athletic Carpi 1-1 Giana Erminio | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-08 | Serie C | Giana Erminio 0-0 Cittadella | casa | –-– | – (–) - – (–) | –-– |
 | 2026-10-31 | Serie C | Giana Erminio 1-3 Alcione | casa | –-– | – (–) - – (–) | –-– |
-| 2026-10-25 | Serie C | Desenzano Calvina 1-2 Giana Erminio | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Giana Erminio
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

@@ -1,12 +1,12 @@
 # Slovan Bratislava – Shakhtar Donetsk
 **Champions League** · League Stage - 6 · 09/12/2026 18:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:24_
+_Actualizadas: 06/12 21:27_
 
-- **1X2:** 1 **4.75**  ·  X **4.10**  ·  2 **1.65**
+- **1X2:** 1 **5.00**  ·  X **4.20**  ·  2 **1.62**
 - **Doble oportunidad:** 1X **2.20**  ·  12 **1.22**  ·  X2 **1.18**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**

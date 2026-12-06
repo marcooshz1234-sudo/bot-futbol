@@ -1,10 +1,10 @@
 # Rennes – Monaco
 **Ligue 1** · Regular Season - 14 · 13/12/2026 17:15 (hora España) · Roazhon Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:29_
+_Actualizadas: 06/12 21:31_
 
 - **1X2:** 1 **2.25**  ·  X **3.50**  ·  2 **2.88**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.62**
@@ -45,6 +45,10 @@ _Actualizadas: 05/12 21:29_
 - **Win Both Halves:** 1 **8.00**  ·  2 **10.00**
 - **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.75**  ·  Home/No **5.00**  ·  Draw/No **15.00**  ·  Away/No **6.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **3.00**
+- **Home Corners Over/Under:**
+    - 5,5: más **2.10** · menos **1.67**
+- **Away Corners Over/Under:**
+    - 4,5: más **1.91** · menos **1.80**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.92**  ·  Menos de 4.5 **1.88**
 - **Away Player Shots On Target Total:** Vanderson Campos **26.00**  ·  Goncalo Oliveira **19.00**  ·  Mika Biereth **9.00**  ·  Mahdi Camara **23.00**  ·  Denis Zakaria **9.50**  ·  Folarin Balogun **13.00**  ·  Lamine Camara **67.00**  ·  Mohammed Salisu **19.00**  ·  Takumi Minamino **26.00**  ·  Sebastian Szymanski **15.00**  ·  Przemyslaw Frankowski **41.00**  ·  Abdelhamid Ait Boudlal **15.00**  ·  Charlie Cresswell **9.50**  ·  Pape Cabral **21.00**  ·  Ilane Toure **21.00**  ·  Eliezer Mayenda **13.00**  ·  Matthis Abline **15.00**  ·  Issa Soumare **8.50**  ·  Jordan Teze **26.00**  ·  Christian Mawissa Elebi **19.00**  ·  Edan Diop **21.00**  ·  Alexandr Golovin **26.00**  ·  Quentin Merlin **15.00**  ·  Valentin Rongier **23.00**  ·  Arnaud Nordin **21.00**  ·  Adrien Thomasson **23.00**  ·  Ludovic Blas **23.00**  ·  Djaoui Cisse **23.00**  ·  Mahamadou Nagida **19.00**  ·  Esteban Lepaul **8.50**  ·  Paris Brunner **8.00**  ·  Bryan Reynolds **19.00**  ·  Flavio Nazinho **15.00**  ·  Stanis Idumbo-Muzambo **21.00**  ·  Mamadou Coulibaly **23.00**  ·  Elias Legendre **17.00**  ·  Mathys Detourbet **21.00**  ·  Safouane Benzahra **13.00**  ·  Anis Soubeir **26.00**  ·  Melvin Gomes **12.00**  ·  Samuel Nibombe **21.00**  ·  Anthony Rouault **17.00**  ·  Eric Dier **15.00**  ·  Boulaye Dia **11.00**  ·  Sadibou Sane **19.00**  ·  Henrick Do Marcolino **12.00**  ·  Mousa Tamari **9.00**
 - **Home Player Shots:** Arnaud Nordin - 1 **1.06**  ·  Eliezer Mayenda - 1 **1.04**  ·  Issa Soumare - 1 **1.04**  ·  Ludovic Blas - 1 **1.06**  ·  Mousa Tamari - 1 **1.06**  ·  Elias Legendre - 1 **1.11**  ·  Sebastian Szymanski - 1 **1.11**  ·  Henrick Do Marcolino - 1 **1.14**  ·  Adrien Thomasson - 1 **1.22**  ·  Djaoui Cisse - 1 **1.22**  ·  Mahdi Camara - 1 **1.18**  ·  Valentin Rongier - 1 **1.28**  ·  Quentin Merlin - 1 **1.28**  ·  Przemyslaw Frankowski - 1 **1.40**  ·  Charlie Cresswell - 1 **1.25**  ·  Anthony Rouault - 1 **1.50**  ·  Bryan Reynolds - 1 **1.57**  ·  Mahamadou Nagida - 1 **1.57**  ·  Abdelhamid Ait Boudlal - 1 **1.67**  ·  Esteban Lepaul - 2 **1.08**  ·  Arnaud Nordin - 2 **1.33**  ·  Eliezer Mayenda - 2 **1.20**  ·  Issa Soumare - 2 **1.22**  ·  Ludovic Blas - 2 **1.30**  ·  Mousa Tamari - 2 **1.33**  ·  Elias Legendre - 2 **1.50**  ·  Sebastian Szymanski - 2 **1.50**  ·  Henrick Do Marcolino - 2 **1.62**  ·  Adrien Thomasson - 2 **1.91**  ·  Djaoui Cisse - 2 **1.91**  ·  Mahdi Camara - 2 **1.80**  ·  Valentin Rongier - 2 **2.20**  ·  Quentin Merlin - 2 **2.20**  ·  Przemyslaw Frankowski - 2 **2.62**  ·  Charlie Cresswell - 2 **2.10**  ·  Anthony Rouault - 2 **3.25**  ·  Bryan Reynolds - 2 **3.50**  ·  Mahamadou Nagida - 2 **3.50**  ·  Abdelhamid Ait Boudlal - 2 **4.00**  ·  Esteban Lepaul - 3 **1.28**  ·  Arnaud Nordin - 3 **1.91**  ·  Eliezer Mayenda - 3 **1.62**  ·  Issa Soumare - 3 **1.67**  ·  Ludovic Blas - 3 **1.83**  ·  Mousa Tamari - 3 **1.91**  ·  Elias Legendre - 3 **2.50**  ·  Sebastian Szymanski - 3 **2.50**  ·  Henrick Do Marcolino - 3 **2.75**  ·  Adrien Thomasson - 3 **3.75**  ·  Djaoui Cisse - 3 **3.75**  ·  Mahdi Camara - 3 **3.40**  ·  Valentin Rongier - 3 **4.50**  ·  Quentin Merlin - 3 **4.50**  ·  Przemyslaw Frankowski - 3 **6.00**  ·  Charlie Cresswell - 3 **4.33**  ·  Anthony Rouault - 3 **8.00**  ·  Bryan Reynolds - 3 **10.00**  ·  Mahamadou Nagida - 3 **10.00**  ·  Abdelhamid Ait Boudlal - 3 **11.00**  ·  Esteban Lepaul - 4 **1.73**  ·  Arnaud Nordin - 4 **3.40**  ·  Eliezer Mayenda - 4 **2.50**  ·  Issa Soumare - 4 **2.62**  ·  Ludovic Blas - 4 **3.25**  ·  Mousa Tamari - 4 **3.40**  ·  Elias Legendre - 4 **4.50**  ·  Sebastian Szymanski - 4 **4.50**  ·  Henrick Do Marcolino - 4 **5.50**  ·  Adrien Thomasson - 4 **8.00**  ·  Djaoui Cisse - 4 **8.00**  ·  Mahdi Camara - 4 **7.00**  ·  Valentin Rongier - 4 **11.00**  ·  Quentin Merlin - 4 **11.00**  ·  Przemyslaw Frankowski - 4 **15.00**  ·  Charlie Cresswell - 4 **10.00**  ·  Anthony Rouault - 4 **21.00**  ·  Bryan Reynolds - 4 **21.00**  ·  Mahamadou Nagida - 4 **21.00**  ·  Esteban Lepaul - 5 **2.50**  ·  Arnaud Nordin - 5 **6.50**  ·  Eliezer Mayenda - 5 **4.33**  ·  Issa Soumare - 5 **4.50**  ·  Ludovic Blas - 5 **6.00**  ·  Mousa Tamari - 5 **6.00**  ·  Elias Legendre - 5 **10.00**  ·  Sebastian Szymanski - 5 **10.00**  ·  Henrick Do Marcolino - 5 **13.00**  ·  Adrien Thomasson - 5 **19.00**  ·  Djaoui Cisse - 5 **19.00**  ·  Mahdi Camara - 5 **15.00**  ·  Valentin Rongier - 5 **21.00**  ·  Quentin Merlin - 5 **21.00**  ·  Charlie Cresswell - 5 **21.00**  ·  Esteban Lepaul - 6 **4.00**  ·  Arnaud Nordin - 6 **13.00**  ·  Eliezer Mayenda - 6 **8.00**  ·  Issa Soumare - 6 **9.00**  ·  Ludovic Blas - 6 **11.00**  ·  Mousa Tamari - 6 **13.00**  ·  Elias Legendre - 6 **19.00**  ·  Sebastian Szymanski - 6 **19.00**  ·  Henrick Do Marcolino - 6 **21.00**  ·  Esteban Lepaul - 7 **7.00**  ·  Arnaud Nordin - 7 **21.00**  ·  Eliezer Mayenda - 7 **15.00**  ·  Issa Soumare - 7 **17.00**  ·  Ludovic Blas - 7 **21.00**  ·  Mousa Tamari - 7 **21.00**  ·  Esteban Lepaul - 8 **13.00**  ·  Eliezer Mayenda - 8 **21.00**  ·  Esteban Lepaul - 9 **21.00**  ·  Esteban Lepaul - 1 **1.01**  ·  Boulaye Dia - 1 **1.02**  ·  Boulaye Dia - 2 **1.12**  ·  Boulaye Dia - 3 **1.40**  ·  Boulaye Dia - 4 **1.91**  ·  Boulaye Dia - 5 **3.00**  ·  Boulaye Dia - 6 **5.00**  ·  Boulaye Dia - 7 **10.00**  ·  Boulaye Dia - 8 **17.00**  ·  Goncalo Oliveira - 1 **1.57**  ·  Goncalo Oliveira - 2 **3.50**  ·  Goncalo Oliveira - 3 **10.00**  ·  Goncalo Oliveira - 4 **21.00**
@@ -55,53 +59,53 @@ _Actualizadas: 05/12 21:29_
 ## Estadísticas de equipo
 | | Rennes (total) | Rennes en casa | Monaco (total) | Monaco fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 8 | 19 | 10 |
-| Forma (últimos 5) | DDEDE | DEVVV | VVVEE | VVEDD |
-| Balance | 6V 5E 6D | 5V 2E 1D | 12V 5E 2D | 6V 2E 2D |
-| Goles a favor / partido | 1,71 | 2,00 | 1,89 | 1,70 |
-| Goles en contra / partido | 1,82 | 1,00 | 1,05 | 1,30 |
-| Goles a favor 1ª parte | 0,94 | 1,00 | 0,89 | 0,80 |
-| Goles a favor 2ª parte | 0,76 | 1,00 | 1,00 | 0,90 |
-| Goles en contra 1ª parte | 1,00 | 0,50 | 0,47 | 0,60 |
-| Goles en contra 2ª parte | 0,82 | 0,50 | 0,58 | 0,70 |
-| Más de 1,5 goles | 82% | 75% | 89% | 80% |
-| Más de 2,5 goles | 76% | 75% | 58% | 60% |
-| Más de 3,5 goles | 53% | 38% | 32% | 40% |
-| Ambos marcan | 71% | 62% | 74% | 80% |
-| Portería a cero | 24% | 38% | 21% | 10% |
-| Se queda sin marcar | 18% | 12% | 5% | 10% |
-| xG a favor | 1,88 | 1,72 | 1,42 | 1,19 |
-| xG en contra | 2,00 | 1,34 | 1,12 | 1,37 |
-| Tiros / partido | 17,1 | 17,0 | 12,4 | 11,5 |
-| Tiros a puerta / partido | 5,9 | 6,0 | 4,8 | 4,4 |
-| Tiros recibidos | 13,1 | 11,2 | 12,5 | 16,4 |
-| Tiros a puerta recibidos | 4,6 | 3,9 | 4,1 | 5,4 |
-| Posesión media % | 53 | 52 | 53 | 50 |
-| Córners a favor | 6,0 | 6,0 | 4,4 | 3,9 |
-| Córners en contra | 4,8 | 4,8 | 4,7 | 5,3 |
-| Córners a favor 1ª parte | 2,6 | 2,9 | 1,9 | 1,5 |
-| Córners a favor 2ª parte | 3,4 | 3,1 | 2,5 | 2,4 |
-| Córners totales del partido | 10,8 | 10,8 | 9,1 | 9,2 |
-| Córners totales 1ª parte | 5,3 | 5,5 | 3,8 | 3,9 |
+| Partidos analizados | 18 | 9 | 19 | 10 |
+| Forma (últimos 5) | VDDED | VDEVV | VVVEE | VVEDD |
+| Balance | 7V 5E 6D | 6V 2E 1D | 12V 5E 2D | 6V 2E 2D |
+| Goles a favor / partido | 1,83 | 2,22 | 1,89 | 1,70 |
+| Goles en contra / partido | 1,89 | 1,22 | 1,05 | 1,30 |
+| Goles a favor 1ª parte | 1,00 | 1,11 | 0,89 | 0,80 |
+| Goles a favor 2ª parte | 0,83 | 1,11 | 1,00 | 0,90 |
+| Goles en contra 1ª parte | 1,00 | 0,56 | 0,47 | 0,60 |
+| Goles en contra 2ª parte | 0,89 | 0,67 | 0,58 | 0,70 |
+| Más de 1,5 goles | 83% | 78% | 89% | 80% |
+| Más de 2,5 goles | 78% | 78% | 58% | 60% |
+| Más de 3,5 goles | 56% | 44% | 32% | 40% |
+| Ambos marcan | 72% | 67% | 74% | 80% |
+| Portería a cero | 22% | 33% | 21% | 10% |
+| Se queda sin marcar | 17% | 11% | 5% | 10% |
+| xG a favor | 1,86 | 1,72 | 1,42 | 1,19 |
+| xG en contra | 1,97 | 1,35 | 1,12 | 1,37 |
+| Tiros / partido | 17,2 | 17,1 | 12,4 | 11,5 |
+| Tiros a puerta / partido | 6,1 | 6,2 | 4,8 | 4,4 |
+| Tiros recibidos | 12,9 | 11,2 | 12,5 | 16,4 |
+| Tiros a puerta recibidos | 4,6 | 3,8 | 4,1 | 5,4 |
+| Posesión media % | 54 | 53 | 53 | 50 |
+| Córners a favor | 5,9 | 5,8 | 4,4 | 3,9 |
+| Córners en contra | 4,7 | 4,6 | 4,7 | 5,3 |
+| Córners a favor 1ª parte | 2,6 | 2,8 | 1,9 | 1,5 |
+| Córners a favor 2ª parte | 3,3 | 3,0 | 2,5 | 2,4 |
+| Córners totales del partido | 10,6 | 10,3 | 9,1 | 9,2 |
+| Córners totales 1ª parte | 5,1 | 5,1 | 3,8 | 3,9 |
 | Córners totales 2ª parte | 5,5 | 5,2 | 5,3 | 5,3 |
-| Más de 8,5 córners | 71% | 62% | 53% | 60% |
-| Más de 9,5 córners | 59% | 50% | 47% | 50% |
-| Más de 10,5 córners | 53% | 38% | 37% | 50% |
-| Faltas cometidas | 12,1 | 11,8 | 12,1 | 12,2 |
-| Faltas recibidas | 12,4 | 12,4 | 11,7 | 12,2 |
+| Más de 8,5 córners | 67% | 56% | 53% | 60% |
+| Más de 9,5 córners | 56% | 44% | 47% | 50% |
+| Más de 10,5 córners | 50% | 33% | 37% | 50% |
+| Faltas cometidas | 12,2 | 11,9 | 12,1 | 12,2 |
+| Faltas recibidas | 12,2 | 12,0 | 11,7 | 12,2 |
 | Amarillas propias | 1,9 | 1,8 | 1,8 | 1,9 |
-| Amarillas del rival | 2,1 | 2,0 | 1,7 | 1,8 |
+| Amarillas del rival | 2,1 | 1,9 | 1,7 | 1,8 |
 | Rojas / partido | 0,06 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Rennes | Recibe Rennes | Tarjetas Rennes | Goles Monaco | Recibe Monaco | Tarjetas Monaco |
 |---|---|---|---|---|---|---|
 | 1-15' | 6 | 6 | 0 | 4 | 3 | 0 |
-| 16-30' | 4 | 6 | 3 | 5 | 2 | 2 |
-| 31-45' | 6 | 5 | 7 | 8 | 4 | 6 |
-| 46-60' | 3 | 3 | 9 | 5 | 5 | 9 |
-| 61-75' | 2 | 5 | 3 | 5 | 3 | 9 |
-| 76-90' | 8 | 7 | 13 | 9 | 3 | 9 |
+| 16-30' | 4 | 7 | 3 | 5 | 2 | 2 |
+| 31-45' | 8 | 5 | 7 | 8 | 4 | 6 |
+| 46-60' | 3 | 3 | 10 | 5 | 5 | 9 |
+| 61-75' | 3 | 5 | 3 | 5 | 3 | 9 |
+| 76-90' | 9 | 9 | 14 | 9 | 3 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -119,36 +123,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Rennes
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Ligue 1 | Rennes 4-3 Stade Brestois 29 | casa | 4-3 | 18 (8) - 11 (3) | 2-1 |
 | 2026-11-29 | Ligue 1 | Toulouse 3-2 Rennes | fuera | 10-2 | 22 (7) - 9 (4) | 3-1 |
 | 2026-11-26 | Europa League | NEC Nijmegen 3-1 Rennes | fuera | 5-1 | 21 (8) - 16 (4) | 3-3 |
 | 2026-11-22 | Ligue 1 | Lorient 1-1 Rennes | fuera | 5-7 | 13 (3) - 12 (3) | 2-2 |
 | 2026-11-08 | Ligue 1 | Rennes 1-2 Lille | casa | 7-2 | 15 (2) - 8 (3) | 0-3 |
 | 2026-11-04 | Europa League | Rennes 0-0 Olympiakos Piraeus | casa | 3-3 | 9 (4) - 12 (3) | 1-0 |
-| 2026-10-30 | Ligue 1 | Nice 5-2 Rennes | fuera | 7-4 | 18 (9) - 17 (8) | 3-4 |
 
 ## Jugadores de Rennes
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| C. Cresswell | D | 16 | 1440 | 0 | 1 | 15 | 0,9 | 3 | 0,2 | 14 | 11 | 0,7 | 3 | 0 |
+| C. Cresswell | D | 17 | 1530 | 0 | 1 | 15 | 0,9 | 3 | 0,2 | 16 | 12 | 0,7 | 3 | 0 |
+| M. Nagida | D | 18 | 1312 | 1 | 2 | 24 | 1,3 | 10 | 0,6 | 18 | 26 | 1,4 | 2 | 0 |
 | B. Samba | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 1 | 0 |
-| M. Nagida | D | 17 | 1222 | 1 | 2 | 24 | 1,4 | 10 | 0,6 | 15 | 24 | 1,4 | 2 | 0 |
-| V. Rongier | M | 16 | 1140 | 1 | 1 | 18 | 1,1 | 8 | 0,5 | 21 | 9 | 0,6 | 2 | 0 |
+| V. Rongier | M | 17 | 1230 | 1 | 1 | 19 | 1,1 | 8 | 0,5 | 21 | 11 | 0,6 | 2 | 0 |
+| A. Thomasson | M | 16 | 1082 | 3 | 3 | 8 | 0,5 | 3 | 0,2 | 32 | 24 | 1,5 | 4 | 1 |
+| A. Rouault | D | 12 | 1080 | 0 | 0 | 11 | 0,9 | 3 | 0,2 | 8 | 5 | 0,4 | 2 | 0 |
 | M. Camara | M | 14 | 1066 | 0 | 0 | 11 | 0,8 | 5 | 0,4 | 13 | 15 | 1,1 | 2 | 0 |
+| S. Szymański | M | 16 | 1044 | 4 | 3 | 18 | 1,1 | 4 | 0,2 | 7 | 11 | 0,7 | 1 | 0 |
 | Mousa Tamari | F | 17 | 1026 | 1 | 2 | 27 | 1,6 | 12 | 0,7 | 4 | 14 | 0,8 | 1 | 0 |
-| A. Thomasson | M | 15 | 992 | 3 | 2 | 7 | 0,5 | 3 | 0,2 | 28 | 22 | 1,5 | 3 | 1 |
-| A. Rouault | D | 11 | 990 | 0 | 0 | 11 | 1,0 | 3 | 0,3 | 8 | 4 | 0,4 | 2 | 0 |
-| S. Szymański | M | 15 | 955 | 4 | 2 | 17 | 1,1 | 4 | 0,3 | 6 | 11 | 0,7 | 1 | 0 |
+| E. Lepaul | F | 13 | 990 | 11 | 1 | 53 | 4,1 | 27 | 2,1 | 7 | 6 | 0,5 | 1 | 0 |
 | A. Ait Boudlal | D | 11 | 902 | 1 | 1 | 5 | 0,5 | 1 | 0,1 | 11 | 13 | 1,2 | 4 | 0 |
-| E. Lepaul | F | 12 | 900 | 9 | 0 | 47 | 3,9 | 24 | 2,0 | 6 | 6 | 0,5 | 1 | 0 |
-| B. Reynolds | D | 14 | 824 | 0 | 3 | 10 | 0,7 | 2 | 0,1 | 14 | 5 | 0,4 | 0 | 0 |
-| B. Dia | F | 15 | 702 | 7 | 0 | 12 | 0,8 | 8 | 0,5 | 8 | 9 | 0,6 | 1 | 0 |
-| P. Frankowski | M | 10 | 676 | 1 | 2 | 4 | 0,4 | 1 | 0,1 | 15 | 7 | 0,7 | 2 | 0 |
+| B. Reynolds | D | 15 | 833 | 0 | 3 | 10 | 0,7 | 2 | 0,1 | 14 | 5 | 0,3 | 0 | 0 |
+| B. Dia | F | 16 | 783 | 7 | 0 | 15 | 0,9 | 9 | 0,6 | 8 | 9 | 0,6 | 1 | 0 |
+| P. Frankowski | D | 11 | 757 | 1 | 2 | 4 | 0,4 | 1 | 0,1 | 16 | 7 | 0,6 | 3 | 0 |
 | I. Soumaré | F | 12 | 468 | 0 | 1 | 11 | 0,9 | 4 | 0,3 | 7 | 11 | 0,9 | 1 | 0 |
 | L. Blas | F | 13 | 467 | 0 | 1 | 17 | 1,3 | 6 | 0,5 | 6 | 7 | 0,5 | 0 | 0 |
+| Eliezer Mayenda | F | 15 | 354 | 1 | 0 | 9 | 0,6 | 2 | 0,1 | 3 | 5 | 0,3 | 0 | 0 |
 | Gonçalo Oliveira | D | 4 | 352 | 0 | 0 | 4 | 1,0 | 0 | 0,0 | 4 | 2 | 0,5 | 0 | 0 |
 | Q. Merlin | D | 7 | 333 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 9 | 3 | 0,4 | 2 | 0 |
-| D. Cissé | M | 9 | 299 | 0 | 0 | 6 | 0,7 | 2 | 0,2 | 9 | 7 | 0,8 | 1 | 0 |
-| Eliezer Mayenda | F | 14 | 288 | 0 | 0 | 6 | 0,4 | 0 | 0,0 | 3 | 5 | 0,4 | 0 | 0 |
+| D. Cissé | M | 10 | 300 | 0 | 0 | 6 | 0,6 | 2 | 0,2 | 10 | 7 | 0,7 | 1 | 0 |
 
 ## Últimos partidos de Monaco
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

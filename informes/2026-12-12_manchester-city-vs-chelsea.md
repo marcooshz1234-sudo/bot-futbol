@@ -1,10 +1,10 @@
 # Manchester City – Chelsea
 **Premier League** · Regular Season - 15 · 12/12/2026 18:30 (hora España) · Etihad Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:28_
+_Actualizadas: 06/12 21:29_
 
 - **1X2:** 1 **1.50**  ·  X **4.50**  ·  2 **5.50**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.18**  ·  X2 **2.50**

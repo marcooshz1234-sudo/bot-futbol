@@ -28,7 +28,7 @@
    "prob_cuota": 10.006
   },
   "INSIDER": {
-   "n": 23,
+   "n": 24,
    "verdes": 17,
    "rojos": 4,
    "nulos": 0,
@@ -1390,11 +1390,18 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Crear apuesta Atlético +1.5 goles + Betis -2.5 goles": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "equipo": {
   "—": {
-   "n": 221,
+   "n": 222,
    "verdes": 53,
    "rojos": 26,
    "nulos": 0,
@@ -2006,7 +2013,7 @@
    "prob_cuota": 55.002
   },
   "goles": {
-   "n": 78,
+   "n": 79,
    "verdes": 22,
    "rojos": 14,
    "nulos": 0,
@@ -2015,7 +2022,7 @@
    "prob_cuota": 25.33
   },
   "casa/fuera": {
-   "n": 73,
+   "n": 74,
    "verdes": 20,
    "rojos": 13,
    "nulos": 0,
@@ -2071,7 +2078,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 113,
+   "n": 114,
    "verdes": 43,
    "rojos": 24,
    "nulos": 0,
@@ -2134,7 +2141,7 @@
    "prob_cuota": 28.296
   },
   "La Liga": {
-   "n": 38,
+   "n": 39,
    "verdes": 11,
    "rojos": 5,
    "nulos": 0,
@@ -2269,7 +2276,7 @@
  },
  "lado": {
   "partido": {
-   "n": 202,
+   "n": 203,
    "verdes": 42,
    "rojos": 20,
    "nulos": 0,
@@ -2298,7 +2305,7 @@
  },
  "por_que": {
   "—": {
-   "n": 254,
+   "n": 255,
    "verdes": 73,
    "rojos": 47,
    "nulos": 0,
@@ -2372,7 +2379,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 321,
+   "n": 322,
    "verdes": 113,
    "rojos": 56,
    "nulos": 0,

@@ -1,7 +1,7 @@
 # Albinoleffe – Lecco
 **Serie C** · Girone A - 18 · 12/12/2026 17:30 (hora España) · AlbinoLeffe
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Albinoleffe (total) | Albinoleffe en casa | Lecco (total) | Lecco fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 8 | 16 | 8 |
-| Forma (últimos 5) | EVDDV | EDVEE | EVEVV | EEVVD |
-| Balance | 5V 6E 5D | 1V 4E 3D | 6V 7E 3D | 3V 2E 3D |
-| Goles a favor / partido | 1,88 | 1,50 | 1,50 | 1,62 |
-| Goles en contra / partido | 1,56 | 1,75 | 0,75 | 0,88 |
-| Goles a favor 1ª parte | 1,00 | 0,75 | 0,69 | 0,75 |
-| Goles a favor 2ª parte | 0,88 | 0,75 | 0,81 | 0,88 |
-| Goles en contra 1ª parte | 0,69 | 0,75 | 0,19 | 0,12 |
-| Goles en contra 2ª parte | 0,88 | 1,00 | 0,56 | 0,75 |
-| Más de 1,5 goles | 81% | 88% | 56% | 62% |
-| Más de 2,5 goles | 69% | 62% | 44% | 50% |
-| Más de 3,5 goles | 38% | 38% | 38% | 38% |
-| Ambos marcan | 81% | 88% | 31% | 25% |
-| Portería a cero | 12% | 0% | 50% | 38% |
-| Se queda sin marcar | 19% | 12% | 38% | 50% |
+| Partidos analizados | 17 | 8 | 17 | 8 |
+| Forma (últimos 5) | DEVDD | EDVEE | DEVEV | EEVVD |
+| Balance | 5V 6E 6D | 1V 4E 3D | 6V 7E 4D | 3V 2E 3D |
+| Goles a favor / partido | 1,82 | 1,50 | 1,47 | 1,62 |
+| Goles en contra / partido | 1,59 | 1,75 | 0,82 | 0,88 |
+| Goles a favor 1ª parte | 1,00 | 0,75 | 0,71 | 0,75 |
+| Goles a favor 2ª parte | 0,82 | 0,75 | 0,76 | 0,88 |
+| Goles en contra 1ª parte | 0,76 | 0,75 | 0,24 | 0,12 |
+| Goles en contra 2ª parte | 0,82 | 1,00 | 0,59 | 0,75 |
+| Más de 1,5 goles | 82% | 88% | 59% | 62% |
+| Más de 2,5 goles | 71% | 62% | 47% | 50% |
+| Más de 3,5 goles | 35% | 38% | 35% | 38% |
+| Ambos marcan | 82% | 88% | 35% | 25% |
+| Portería a cero | 12% | 0% | 47% | 38% |
+| Se queda sin marcar | 18% | 12% | 35% | 50% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -50,12 +50,12 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Albinoleffe | Recibe Albinoleffe | Tarjetas Albinoleffe | Goles Lecco | Recibe Lecco | Tarjetas Lecco |
 |---|---|---|---|---|---|---|
-| 1-15' | 5 | 4 | 1 | 3 | 0 | 2 |
-| 16-30' | 5 | 2 | 1 | 3 | 1 | 2 |
-| 31-45' | 6 | 5 | 0 | 5 | 2 | 5 |
-| 46-60' | 7 | 5 | 6 | 8 | 1 | 2 |
+| 1-15' | 5 | 5 | 1 | 3 | 0 | 2 |
+| 16-30' | 6 | 2 | 2 | 3 | 1 | 2 |
+| 31-45' | 6 | 6 | 0 | 6 | 3 | 6 |
+| 46-60' | 7 | 5 | 6 | 8 | 2 | 3 |
 | 61-75' | 4 | 2 | 4 | 1 | 4 | 8 |
-| 76-90' | 3 | 7 | 13 | 4 | 4 | 12 |
+| 76-90' | 3 | 7 | 13 | 4 | 4 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -73,12 +73,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Albinoleffe
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Serie C | Folgore Caratese 2-1 Albinoleffe | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-29 | Serie C | Albinoleffe 3-3 Treviso | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-22 | Serie C | Desenzano Calvina 1-6 Albinoleffe | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-14 | Serie C | Albinoleffe 1-2 Union Brescia | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-07 | Serie C | Trento 2-1 Albinoleffe | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-10-30 | Serie C | Albinoleffe 3-2 Pergolettese | casa | –-– | – (–) - – (–) | –-– |
-| 2026-10-25 | Serie C | Renate 0-0 Albinoleffe | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Albinoleffe
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
@@ -87,12 +87,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Lecco
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Serie C | Lecco 1-2 Ospitaletto | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-28 | Serie C | Athletic Carpi 0-0 Lecco | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-23 | Serie C | Lecco 1-0 Lumezzane | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Serie C | Novara 1-1 Lecco | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-08 | Serie C | Lecco 4-0 Juventus U23 | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-01 | Serie C | Dolomiti Bellunesi 0-4 Lecco | fuera | –-– | – (–) - – (–) | –-– |
-| 2026-10-25 | Serie C | Lecco 2-2 Folgore Caratese | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Lecco
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

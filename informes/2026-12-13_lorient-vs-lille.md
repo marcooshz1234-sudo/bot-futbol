@@ -1,20 +1,20 @@
 # Lorient – Lille
 **Ligue 1** · Regular Season - 14 · 13/12/2026 15:00 (hora España) · Stade du Moustoir
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:27_
+_Actualizadas: 06/12 21:30_
 
 - **1X2:** 1 **3.10**  ·  X **3.10**  ·  2 **2.30**
 - **Doble oportunidad:** 1X **1.57**  ·  12 **1.36**  ·  X2 **1.36**
 - **Ambos marcan:** Sí **2.00**  ·  No **1.75**
 - **Goles más/menos:**
-    - 0,5: más **1.08** · menos **7.50**
+    - 0,5: más **1.08** · menos **8.00**
     - 1,5: más **1.44** · menos **2.75**
-    - 2,5: más **2.38** · menos **1.57**
-    - 3,5: más **4.50** · menos **1.20**
-    - 4,5: más **10.00** · menos **1.06**
+    - 2,5: más **2.30** · menos **1.62**
+    - 3,5: más **4.33** · menos **1.22**
+    - 4,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.50** · menos **2.50**
     - 1,5: más **3.40** · menos **1.30**
@@ -42,6 +42,10 @@ _Actualizadas: 05/12 15:27_
 - **Win Both Halves:** 1 **13.00**  ·  2 **9.00**
 - **Results/Both Teams Score:** Home/Yes **7.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **5.50**  ·  Home/No **5.00**  ·  Draw/No **7.50**  ·  Away/No **3.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.75**  ·  o/no 2.5 **12.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **1.95**
+- **Home Corners Over/Under:**
+    - 3,5: más **1.67** · menos **2.10**
+- **Away Corners Over/Under:**
+    - 4,5: más **1.80** · menos **1.91**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.20**  ·  Menos de 4 **2.38**
 - **Away Player Shots On Target Total:** Alexsandro Victor **21.00**  ·  Osame Sahraoui **41.00**  ·  Ayase Ueda **5.50**  ·  Isak Jensen **15.00**  ·  Olivier Giroud **9.00**  ·  Noah Cadiou **29.00**  ·  Loun Srdanovic **26.00**  ·  Calvin Verdonk **81.00**  ·  Nathaniel Adjei **26.00**  ·  Arthur Avom **29.00**  ·  Panos Katseris **29.00**  ·  Tosin Aiyegun **13.00**  ·  Jean-Victor Makengo **23.00**  ·  Maxima Goffi **17.00**  ·  Souleymane Faye **26.00**  ·  Gaetan Perrin **19.00**  ·  Hakon Arnar Haraldsson **26.00**  ·  Ethan Mbappe **29.00**  ·  Nabil Bentaleb **81.00**  ·  Benjamin Andre **19.00**  ·  Tiago Santos **151.00**  ·  Ngal'ayel Mukau **41.00**  ·  Dilane Bakwa **19.00**  ·  Maurits Kjaergaard **26.00**  ·  Nathan Ngoy **21.00**  ·  Dembo Sylla **34.00**  ·  Basar Onal **41.00**  ·  Nosa Obaretin **15.00**  ·  Matah Yondjio **10.00**  ·  Isaac Cossier **17.00**  ·  Enzo Genton **19.00**  ·  Yeli Traore **51.00**  ·  Romain Perraud **81.00**  ·  Mohamed Bamba **13.00**  ·  Montassar Talbi **26.00**  ·  Tanguy Kouassi **21.00**  ·  Souleymane Toure **15.00**  ·  Alec Georgen **29.00**  ·  Gabin Bernardeau **41.00**  ·  Soriba Diaoune **23.00**  ·  Theo Le Bris **29.00**
 - **Home Player Shots:** Mohamed Bamba - 5 **8.00**  ·  Mohamed Bamba - 1 **1.08**  ·  Tosin Aiyegun - 1 **1.11**  ·  Jean-Victor Makengo - 1 **1.22**  ·  Mamadou Kone - 1 **1.11**  ·  Gabin Bernardeau - 1 **1.22**  ·  Souleymane Faye - 1 **1.11**  ·  Panos Katseris - 1 **1.30**  ·  Theo Le Bris - 1 **1.40**  ·  Noah Cadiou - 1 **1.50**  ·  Daniel Semedo - 1 **1.62**  ·  Arthur Avom - 1 **1.62**  ·  Arsene Kouassi - 1 **1.73**  ·  Noah Mbamba - 1 **1.73**  ·  Enzo Genton - 1 **1.83**  ·  Souleymane Toure - 1 **1.83**  ·  Alec Georgen - 1 **2.00**  ·  Dembo Sylla - 1 **2.38**  ·  Montassar Talbi - 1 **2.38**  ·  Nathaniel Adjei - 1 **2.38**  ·  Mohamed Bamba - 2 **1.40**  ·  Tosin Aiyegun - 2 **1.53**  ·  Jean-Victor Makengo - 2 **1.91**  ·  Mamadou Kone - 2 **1.50**  ·  Gabin Bernardeau - 2 **2.00**  ·  Souleymane Faye - 2 **1.53**  ·  Panos Katseris - 2 **2.25**  ·  Theo Le Bris - 2 **2.62**  ·  Noah Cadiou - 2 **3.40**  ·  Daniel Semedo - 2 **3.75**  ·  Arthur Avom - 2 **3.75**  ·  Arsene Kouassi - 2 **4.33**  ·  Noah Mbamba - 2 **4.33**  ·  Enzo Genton - 2 **5.00**  ·  Souleymane Toure - 2 **5.00**  ·  Alec Georgen - 2 **6.00**  ·  Dembo Sylla - 2 **8.00**  ·  Montassar Talbi - 2 **8.00**  ·  Nathaniel Adjei - 2 **8.00**  ·  Mohamed Bamba - 3 **2.20**  ·  Tosin Aiyegun - 3 **2.50**  ·  Jean-Victor Makengo - 3 **3.75**  ·  Mamadou Kone - 3 **2.50**  ·  Gabin Bernardeau - 3 **4.00**  ·  Souleymane Faye - 3 **2.50**  ·  Panos Katseris - 3 **5.00**  ·  Theo Le Bris - 3 **6.50**  ·  Noah Cadiou - 3 **9.00**  ·  Daniel Semedo - 3 **11.00**  ·  Arthur Avom - 3 **11.00**  ·  Arsene Kouassi - 3 **13.00**  ·  Noah Mbamba - 3 **13.00**  ·  Enzo Genton - 3 **15.00**  ·  Souleymane Toure - 3 **15.00**  ·  Alec Georgen - 3 **19.00**  ·  Dembo Sylla - 3 **21.00**  ·  Montassar Talbi - 3 **21.00**  ·  Nathaniel Adjei - 3 **21.00**  ·  Mohamed Bamba - 4 **4.00**  ·  Tosin Aiyegun - 4 **4.50**  ·  Jean-Victor Makengo - 4 **9.00**  ·  Mamadou Kone - 4 **4.50**  ·  Gabin Bernardeau - 4 **9.00**  ·  Souleymane Faye - 4 **4.50**  ·  Panos Katseris - 4 **13.00**  ·  Theo Le Bris - 4 **17.00**  ·  Noah Cadiou - 4 **21.00**  ·  Daniel Semedo - 4 **21.00**  ·  Arthur Avom - 4 **21.00**  ·  Tosin Aiyegun - 5 **10.00**  ·  Jean-Victor Makengo - 5 **19.00**  ·  Mamadou Kone - 5 **10.00**  ·  Gabin Bernardeau - 5 **21.00**  ·  Souleymane Faye - 5 **10.00**  ·  Panos Katseris - 5 **21.00**  ·  Mohamed Bamba - 6 **17.00**  ·  Tosin Aiyegun - 6 **21.00**  ·  Mamadou Kone - 6 **21.00**  ·  Souleymane Faye - 6 **21.00**  ·  Isak Jensen - 1 **1.08**  ·  Isak Jensen - 2 **1.40**  ·  Isak Jensen - 3 **2.20**  ·  Isak Jensen - 4 **3.75**  ·  Isak Jensen - 5 **8.00**  ·  Isak Jensen - 6 **17.00**  ·  Srdjan Kuzmic - 1 **1.83**  ·  Srdjan Kuzmic - 2 **4.50**  ·  Srdjan Kuzmic - 3 **15.00**  ·  Nosa Obaretin - 1 **1.83**  ·  Nosa Obaretin - 2 **5.00**  ·  Nosa Obaretin - 3 **15.00**  ·  Ibrahima Balde - 1 **1.10**  ·  Ibrahima Balde - 2 **1.44**  ·  Ibrahima Balde - 3 **2.25**  ·  Ibrahima Balde - 4 **4.00**  ·  Ibrahima Balde - 5 **9.00**  ·  Ibrahima Balde - 6 **17.00**

@@ -1,7 +1,7 @@
 # Mallorca – Burgos
 **Segunda División** · Regular Season - 18 · 13/12/2026 17:00 (hora España) · Estadi Mallorca Son Moix
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,43 +9,43 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Mallorca (total) | Mallorca en casa | Burgos (total) | Burgos fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 8 | 18 | 9 |
-| Forma (últimos 5) | EEEVE | EEVVD | DDVDV | DDDVV |
-| Balance | 7V 8E 2D | 5V 2E 1D | 9V 3E 6D | 3V 1E 5D |
-| Goles a favor / partido | 1,29 | 1,88 | 1,39 | 1,22 |
-| Goles en contra / partido | 0,71 | 0,75 | 1,50 | 2,11 |
-| Goles a favor 1ª parte | 0,35 | 0,50 | 0,61 | 0,56 |
+| Partidos analizados | 18 | 8 | 18 | 9 |
+| Forma (últimos 5) | VEEEV | EEVVD | DDVDV | DDDVV |
+| Balance | 8V 8E 2D | 5V 2E 1D | 9V 3E 6D | 3V 1E 5D |
+| Goles a favor / partido | 1,28 | 1,88 | 1,39 | 1,22 |
+| Goles en contra / partido | 0,67 | 0,75 | 1,50 | 2,11 |
+| Goles a favor 1ª parte | 0,33 | 0,50 | 0,61 | 0,56 |
 | Goles a favor 2ª parte | 0,94 | 1,38 | 0,78 | 0,67 |
-| Goles en contra 1ª parte | 0,24 | 0,25 | 1,06 | 1,33 |
-| Goles en contra 2ª parte | 0,47 | 0,50 | 0,44 | 0,78 |
-| Más de 1,5 goles | 65% | 75% | 67% | 78% |
-| Más de 2,5 goles | 29% | 50% | 61% | 78% |
-| Más de 3,5 goles | 18% | 25% | 39% | 44% |
-| Ambos marcan | 41% | 38% | 56% | 56% |
-| Portería a cero | 47% | 50% | 22% | 11% |
-| Se queda sin marcar | 35% | 25% | 28% | 44% |
-| xG a favor | 1,43 | 1,79 | 1,36 | 1,23 |
-| xG en contra | 1,43 | 1,14 | 1,49 | 1,65 |
-| Tiros / partido | 12,7 | 13,4 | 12,6 | 12,1 |
-| Tiros a puerta / partido | 3,9 | 4,6 | 3,9 | 3,4 |
-| Tiros recibidos | 11,5 | 11,1 | 13,6 | 16,3 |
-| Tiros a puerta recibidos | 3,2 | 2,5 | 4,1 | 5,3 |
+| Goles en contra 1ª parte | 0,22 | 0,25 | 1,06 | 1,33 |
+| Goles en contra 2ª parte | 0,44 | 0,50 | 0,44 | 0,78 |
+| Más de 1,5 goles | 61% | 75% | 67% | 78% |
+| Más de 2,5 goles | 28% | 50% | 61% | 78% |
+| Más de 3,5 goles | 17% | 25% | 39% | 44% |
+| Ambos marcan | 39% | 38% | 56% | 56% |
+| Portería a cero | 50% | 50% | 22% | 11% |
+| Se queda sin marcar | 33% | 25% | 28% | 44% |
+| xG a favor | 1,41 | 1,79 | 1,36 | 1,23 |
+| xG en contra | 1,34 | 1,14 | 1,49 | 1,65 |
+| Tiros / partido | 12,8 | 13,4 | 12,6 | 12,1 |
+| Tiros a puerta / partido | 3,8 | 4,6 | 3,9 | 3,4 |
+| Tiros recibidos | 11,1 | 11,1 | 13,6 | 16,3 |
+| Tiros a puerta recibidos | 3,1 | 2,5 | 4,1 | 5,3 |
 | Posesión media % | 52 | 52 | 48 | 45 |
-| Córners a favor | 4,5 | 5,2 | 4,1 | 3,9 |
-| Córners en contra | 3,9 | 3,1 | 4,6 | 5,2 |
-| Córners a favor 1ª parte | 2,1 | 2,1 | 1,7 | 1,7 |
+| Córners a favor | 4,7 | 5,2 | 4,1 | 3,9 |
+| Córners en contra | 3,8 | 3,1 | 4,6 | 5,2 |
+| Córners a favor 1ª parte | 2,2 | 2,1 | 1,7 | 1,7 |
 | Córners a favor 2ª parte | 2,4 | 3,1 | 2,4 | 2,2 |
 | Córners totales del partido | 8,5 | 8,4 | 8,7 | 9,1 |
-| Córners totales 1ª parte | 4,1 | 3,5 | 3,8 | 3,8 |
-| Córners totales 2ª parte | 4,4 | 4,9 | 4,9 | 5,3 |
-| Más de 8,5 córners | 53% | 50% | 56% | 67% |
-| Más de 9,5 córners | 47% | 38% | 56% | 67% |
-| Más de 10,5 córners | 41% | 25% | 44% | 56% |
+| Córners totales 1ª parte | 4,2 | 3,5 | 3,8 | 3,8 |
+| Córners totales 2ª parte | 4,3 | 4,9 | 4,9 | 5,3 |
+| Más de 8,5 córners | 56% | 50% | 56% | 67% |
+| Más de 9,5 córners | 44% | 38% | 56% | 67% |
+| Más de 10,5 córners | 39% | 25% | 44% | 56% |
 | Faltas cometidas | 13,7 | 13,2 | 14,9 | 16,1 |
 | Faltas recibidas | 14,3 | 15,8 | 12,9 | 11,9 |
-| Amarillas propias | 3,0 | 2,4 | 2,6 | 2,7 |
+| Amarillas propias | 2,9 | 2,4 | 2,6 | 2,7 |
 | Amarillas del rival | 2,3 | 2,6 | 2,2 | 2,0 |
-| Rojas / partido | 0,12 | 0,12 | 0,06 | 0,11 |
+| Rojas / partido | 0,11 | 0,12 | 0,06 | 0,11 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Mallorca | Recibe Mallorca | Tarjetas Mallorca | Goles Burgos | Recibe Burgos | Tarjetas Burgos |
@@ -54,8 +54,8 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 | 16-30' | 4 | 1 | 6 | 5 | 5 | 5 |
 | 31-45' | 1 | 2 | 9 | 4 | 7 | 8 |
 | 46-60' | 3 | 3 | 10 | 3 | 3 | 8 |
-| 61-75' | 4 | 2 | 11 | 4 | 3 | 9 |
-| 76-90' | 9 | 3 | 16 | 7 | 2 | 15 |
+| 61-75' | 5 | 2 | 11 | 4 | 3 | 9 |
+| 76-90' | 9 | 3 | 17 | 7 | 2 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -69,36 +69,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Mallorca
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Segunda División | Celta de Vigo II 0-1 Mallorca | fuera | 7-2 | 15 (2) - 5 (1) | 1-2 |
 | 2026-12-02 | Copa del Rey | Rayo Majadahonda 1-1 Mallorca | fuera | –-– | – (–) - – (–) | 5-3 |
 | 2026-11-29 | Segunda División | Mallorca 0-0 Castellón | casa | 2-3 | 6 (0) - 15 (3) | 3-2 |
 | 2026-11-21 | Segunda División | Tenerife 0-0 Mallorca | fuera | 5-8 | 10 (2) - 10 (2) | 3-2 |
 | 2026-11-18 | Copa del Rey | Alcoyano 1-3 Mallorca | fuera | –-– | – (–) - – (–) | 3-2 |
 | 2026-11-14 | Segunda División | Mallorca 3-3 Cordoba | casa | 8-3 | 16 (7) - 14 (4) | 1-5 |
-| 2026-11-02 | Segunda División | Mallorca 2-1 Cadiz | casa | 10-2 | 23 (6) - 10 (3) | 2-2 |
 
 ## Jugadores de Mallorca
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Arnau Tenas | G | 15 | 1350 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 7 | 0,5 | 1 | 0 |
-| Raíllo | D | 15 | 1329 | 1 | 0 | 11 | 0,7 | 1 | 0,1 | 14 | 11 | 0,7 | 4 | 0 |
-| Fuentes | F | 15 | 1279 | 7 | 1 | 28 | 1,9 | 14 | 0,9 | 24 | 17 | 1,1 | 2 | 0 |
-| Álex Sala | M | 15 | 1225 | 2 | 3 | 34 | 2,3 | 15 | 1,0 | 22 | 20 | 1,3 | 2 | 0 |
-| M. Valjent | D | 12 | 1068 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 9 | 9 | 0,8 | 2 | 0 |
-| Pablo Torre | M | 15 | 1019 | 3 | 0 | 17 | 1,1 | 7 | 0,5 | 6 | 21 | 1,4 | 3 | 0 |
-| Adrian Liso | M | 15 | 955 | 0 | 3 | 12 | 0,8 | 2 | 0,1 | 18 | 25 | 1,7 | 4 | 0 |
-| Darder | M | 13 | 831 | 2 | 1 | 8 | 0,6 | 6 | 0,5 | 6 | 8 | 0,6 | 2 | 0 |
-| M. Calatayud | D | 14 | 735 | 0 | 0 | 3 | 0,2 | 2 | 0,1 | 12 | 8 | 0,6 | 4 | 0 |
-| Zito Luvumbo | M | 10 | 636 | 1 | 2 | 11 | 1,1 | 4 | 0,4 | 8 | 12 | 1,2 | 1 | 0 |
-| A. Souhmahoro | D | 9 | 559 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 2 | 11 | 1,2 | 3 | 0 |
+| Arnau Tenas | G | 16 | 1440 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 7 | 0,4 | 1 | 0 |
+| Fuentes | F | 16 | 1365 | 7 | 1 | 31 | 1,9 | 14 | 0,9 | 24 | 19 | 1,2 | 2 | 0 |
+| Raíllo | D | 16 | 1338 | 1 | 0 | 11 | 0,7 | 1 | 0,1 | 14 | 11 | 0,7 | 4 | 0 |
+| Álex Sala | M | 16 | 1315 | 2 | 3 | 35 | 2,2 | 15 | 0,9 | 25 | 20 | 1,2 | 2 | 0 |
+| M. Valjent | D | 13 | 1158 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 11 | 9 | 0,7 | 2 | 0 |
+| Pablo Torre | M | 16 | 1091 | 3 | 0 | 20 | 1,2 | 8 | 0,5 | 6 | 23 | 1,4 | 3 | 0 |
+| Adrian Liso | F | 16 | 1045 | 0 | 3 | 14 | 0,9 | 2 | 0,1 | 21 | 28 | 1,8 | 4 | 0 |
+| Darder | M | 14 | 921 | 2 | 1 | 8 | 0,6 | 6 | 0,4 | 7 | 9 | 0,6 | 2 | 0 |
+| M. Calatayud | D | 15 | 825 | 0 | 1 | 3 | 0,2 | 2 | 0,1 | 12 | 8 | 0,5 | 4 | 0 |
+| A. Souhmahoro | D | 10 | 649 | 0 | 0 | 5 | 0,5 | 0 | 0,0 | 3 | 11 | 1,1 | 3 | 0 |
+| Zito Luvumbo | F | 11 | 646 | 1 | 2 | 11 | 1,0 | 4 | 0,4 | 8 | 12 | 1,1 | 1 | 0 |
 | Manu Morlanes | M | 7 | 558 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 15 | 3 | 0,4 | 2 | 0 |
 | Antonio Sánchez | D | 10 | 549 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 12 | 9 | 0,9 | 3 | 0 |
 | Toni Lato | D | 11 | 545 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 13 | 7 | 0,6 | 2 | 0 |
-| Josep Cerdà | M | 11 | 462 | 0 | 2 | 4 | 0,4 | 1 | 0,1 | 4 | 14 | 1,3 | 2 | 0 |
-| Alberto Moreno | D | 8 | 412 | 0 | 0 | 2 | 0,2 | 2 | 0,2 | 10 | 7 | 0,9 | 1 | 0 |
-| John Donald | D | 5 | 372 | 0 | 0 | 3 | 0,6 | 1 | 0,2 | 11 | 2 | 0,4 | 1 | 1 |
+| Josep Cerdà | F | 12 | 542 | 0 | 2 | 6 | 0,5 | 1 | 0,1 | 6 | 17 | 1,4 | 2 | 0 |
+| Alberto Moreno | D | 9 | 493 | 0 | 0 | 2 | 0,2 | 2 | 0,2 | 11 | 7 | 0,8 | 1 | 0 |
+| John Nwankwo | D | 6 | 390 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 12 | 2 | 0,3 | 2 | 1 |
 | Arnau Puigmal | M | 8 | 332 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 5 | 0,6 | 0 | 1 |
 | Antoniu Roca | M | 6 | 237 | 0 | 0 | 5 | 0,8 | 1 | 0,2 | 3 | 5 | 0,8 | 1 | 0 |
-| A. Buksa | F | 10 | 212 | 2 | 0 | 3 | 0,3 | 2 | 0,2 | 2 | 3 | 0,3 | 1 | 0 |
+| A. Buksa | F | 11 | 216 | 2 | 0 | 3 | 0,3 | 2 | 0,2 | 2 | 3 | 0,3 | 1 | 0 |
 
 ## Últimos partidos de Burgos
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

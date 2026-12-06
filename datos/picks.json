@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06 15:21",
+ "generado": "2026-12-06 21:34",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -7,190 +7,6 @@
   "ultimos_partidos": 10
  },
  "dias": {
-  "2026-12-06": {
-   "picks": [
-    {
-     "partido_id": 1550217,
-     "fecha": "2026-12-06T20:45",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "AC Milan",
-     "visitante": "Parma",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 0.5",
-     "tipo": "tarjetas",
-     "texto": "AC Milan ve más de 0,5 tarjetas",
-     "cuota": 1.53,
-     "frecuencia": 0.842,
-     "ventaja": 0.189,
-     "detalle": "AC Milan 9/10 · Parma (en contra) 7/9",
-     "valor_mercado": 0.055,
-     "movimiento": -0.025,
-     "cuota_inicial": 1.57,
-     "arbitro": "Daniele Chiffi",
-     "arbitro_tarjetas": 3.2,
-     "posiciones": [
-      4,
-      19,
-      20
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.617
-    },
-    {
-     "partido_id": 1550222,
-     "fecha": "2026-12-06T18:00",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Juventus",
-     "visitante": "Udinese",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 0.5",
-     "tipo": "tarjetas",
-     "texto": "Juventus ve más de 0,5 tarjetas",
-     "cuota": 1.44,
-     "frecuencia": 0.75,
-     "ventaja": 0.056,
-     "detalle": "Juventus 8/10 · Udinese (en contra) 7/10",
-     "valor_mercado": 0.043,
-     "arbitro": "Rosario Abisso",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      8,
-      17,
-      20
-     ],
-     "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.606
-    }
-   ],
-   "mejores_por_partido": [
-    {
-     "partido_id": 1550217,
-     "fecha": "2026-12-06T20:45",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "AC Milan",
-     "visitante": "Parma",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 0.5",
-     "tipo": "tarjetas",
-     "texto": "AC Milan ve más de 0,5 tarjetas",
-     "cuota": 1.53,
-     "frecuencia": 0.842,
-     "ventaja": 0.189,
-     "detalle": "AC Milan 9/10 · Parma (en contra) 7/9",
-     "valor_mercado": 0.055,
-     "movimiento": -0.025,
-     "cuota_inicial": 1.57,
-     "arbitro": "Daniele Chiffi",
-     "arbitro_tarjetas": 3.2,
-     "posiciones": [
-      4,
-      19,
-      20
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.617
-    },
-    {
-     "partido_id": 1550222,
-     "fecha": "2026-12-06T18:00",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Juventus",
-     "visitante": "Udinese",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 0.5",
-     "tipo": "tarjetas",
-     "texto": "Juventus ve más de 0,5 tarjetas",
-     "cuota": 1.44,
-     "frecuencia": 0.75,
-     "ventaja": 0.056,
-     "detalle": "Juventus 8/10 · Udinese (en contra) 7/10",
-     "valor_mercado": 0.043,
-     "arbitro": "Rosario Abisso",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      8,
-      17,
-      20
-     ],
-     "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.606
-    }
-   ],
-   "combis": {
-    "segura": null,
-    "cuota_3": null,
-    "loca": null,
-    "doble": null
-   },
-   "estilos": {
-    "atreve": {
-     "picks": [
-      {
-       "partido_id": 1557506,
-       "fecha": "2026-12-06T17:30",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Tottenham",
-       "visitante": "Arsenal",
-       "mercado": "Double Chance",
-       "opcion": "Home/Draw",
-       "tipo": "resultado",
-       "texto": "Tottenham o empate",
-       "cuota": 1.8,
-       "frecuencia": 0.65,
-       "ventaja": 0.094,
-       "detalle": "Tottenham 7/10 · Arsenal 6/10",
-       "valor_mercado": -0.037,
-       "movimiento": -0.1,
-       "cuota_inicial": 2.0,
-       "arbitro": "Michael Oliver",
-       "arbitro_tarjetas": 3.8,
-       "posiciones": [
-        10,
-        1,
-        20
-       ],
-       "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.679
-      },
-      {
-       "partido_id": 1575247,
-       "fecha": "2026-12-06T17:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "SV Elversberg",
-       "visitante": "VfB Stuttgart",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 5",
-       "tipo": "corners",
-       "texto": "Más de 5 córners en la 1ª parte en SV Elversberg–VfB Stuttgart",
-       "cuota": 2.25,
-       "frecuencia": 0.65,
-       "ventaja": 0.206,
-       "detalle": "SV Elversberg 6/10 · VfB Stuttgart 7/10",
-       "valor_mercado": 0.16,
-       "movimiento": 0.0,
-       "cuota_inicial": 2.25,
-       "arbitro": "Max Burda",
-       "arbitro_tarjetas": 5.0,
-       "posiciones": [
-        15,
-        11,
-        18
-       ],
-       "contexto": "total_lejos_abajo",
-       "prob_aprendida": 0.55
-      }
-     ],
-     "cuota": 4.05
-    }
-   },
-   "combis_partido": []
-  },
   "2026-12-07": {
    "picks": [
     {
@@ -211,7 +27,7 @@
      "valor_mercado": 0.032,
      "arbitro": "David Rafael Oliveira da Silva",
      "arbitro_tarjetas": 4.0,
-     "prob_aprendida": 0.622
+     "prob_aprendida": 0.603
     }
    ],
    "mejores_por_partido": [
@@ -233,7 +49,7 @@
      "valor_mercado": 0.032,
      "arbitro": "David Rafael Oliveira da Silva",
      "arbitro_tarjetas": 4.0,
-     "prob_aprendida": 0.622
+     "prob_aprendida": 0.603
     }
    ],
    "combis": {
@@ -243,7 +59,7 @@
     "doble": null
    },
    "estilos": {
-    "tema": {
+    "atreve": {
      "picks": [
       {
        "partido_id": 1570481,
@@ -271,32 +87,60 @@
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.596
+       "prob_aprendida": 0.57
       },
       {
-       "partido_id": 1576551,
-       "fecha": "2026-12-07T19:00",
-       "competicion": "Segunda Liga",
-       "liga_id": 95,
-       "local": "União de Leiria",
-       "visitante": "Chaves",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en União de Leiria–Chaves",
-       "cuota": 1.67,
-       "frecuencia": 0.7,
-       "ventaja": 0.101,
-       "detalle": "União de Leiria 7/10 · Chaves 7/10",
-       "valor_mercado": 0.0,
-       "arbitro": "David Rafael Oliveira da Silva",
-       "arbitro_tarjetas": 4.0,
-       "prob_aprendida": 0.603
+       "partido_id": 1570048,
+       "fecha": "2026-12-07T16:15",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Burgos",
+       "visitante": "Cadiz",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 9",
+       "tipo": "corners",
+       "texto": "Más de 9 córners en Burgos–Cadiz",
+       "cuota": 1.82,
+       "frecuencia": 0.688,
+       "ventaja": 0.138,
+       "detalle": "Burgos 6/8 · Cadiz 5/8",
+       "valor_mercado": 0.046,
+       "posiciones": [
+        7,
+        20,
+        22
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.531
+      },
+      {
+       "partido_id": 1570052,
+       "fecha": "2026-12-07T18:30",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Cordoba",
+       "visitante": "Las Palmas",
+       "mercado": "Away Corners Over/Under",
+       "opcion": "Over 3.5",
+       "tipo": "corners",
+       "texto": "Las Palmas hace más de 3,5 córners",
+       "cuota": 1.91,
+       "frecuencia": 0.706,
+       "ventaja": 0.182,
+       "detalle": "Cordoba (en contra) 7/9 · Las Palmas 5/8",
+       "valor_mercado": 0.011,
+       "movimiento": 0.0,
+       "cuota_inicial": 1.91,
+       "posiciones": [
+        8,
+        9,
+        22
+       ],
+       "contexto": "peor_igualado_medio",
+       "prob_aprendida": 0.486
       }
      ],
-     "cuota": 3.34,
-     "titulo": "⚽ LUNES DE GOLES",
-     "tema": "goles"
+     "cuota": 6.95
     }
    },
    "combis_partido": []
@@ -319,7 +163,7 @@
      "ventaja": 0.055,
      "detalle": "Amarante 6/8 · AVS 4/5",
      "valor_mercado": 0.037,
-     "prob_aprendida": 0.605
+     "prob_aprendida": 0.59
     }
    ],
    "mejores_por_partido": [
@@ -339,7 +183,7 @@
      "ventaja": 0.055,
      "detalle": "Amarante 6/8 · AVS 4/5",
      "valor_mercado": 0.037,
-     "prob_aprendida": 0.605
+     "prob_aprendida": 0.59
     }
    ],
    "combis": {
@@ -367,7 +211,7 @@
        "ventaja": 0.144,
        "detalle": "Amarante 8/10 · AVS 6/10",
        "valor_mercado": 0.011,
-       "prob_aprendida": 0.605
+       "prob_aprendida": 0.592
       },
       {
        "partido_id": 1635633,
@@ -389,7 +233,7 @@
        "cuota_inicial": 1.75,
        "prob_xg": 0.664,
        "xg_esperado": 3.39,
-       "prob_aprendida": 0.614
+       "prob_aprendida": 0.601
       },
       {
        "partido_id": 1635699,
@@ -407,7 +251,7 @@
        "ventaja": 0.179,
        "detalle": "Napoli 7/10 · Club Brugge KV 3/5",
        "valor_mercado": -0.005,
-       "prob_aprendida": 0.528
+       "prob_aprendida": 0.522
       }
      ],
      "cuota": 6.27
@@ -439,31 +283,7 @@
       24
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.535
-    },
-    {
-     "partido_id": 1570010,
-     "fecha": "2026-12-09T21:00",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Granada CF",
-     "visitante": "Tenerife",
-     "mercado": "Away Corners Over/Under",
-     "opcion": "Over 3.5",
-     "tipo": "corners",
-     "texto": "Tenerife hace más de 3,5 córners",
-     "cuota": 1.67,
-     "frecuencia": 0.875,
-     "ventaja": 0.276,
-     "detalle": "Granada CF (en contra) 7/8 · Tenerife 7/8",
-     "valor_mercado": 0.044,
-     "posiciones": [
-      3,
-      15,
-      22
-     ],
-     "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.488
+     "prob_aprendida": 0.526
     }
    ],
    "mejores_por_partido": [
@@ -489,31 +309,7 @@
       24
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.535
-    },
-    {
-     "partido_id": 1570010,
-     "fecha": "2026-12-09T21:00",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Granada CF",
-     "visitante": "Tenerife",
-     "mercado": "Away Corners Over/Under",
-     "opcion": "Over 3.5",
-     "tipo": "corners",
-     "texto": "Tenerife hace más de 3,5 córners",
-     "cuota": 1.67,
-     "frecuencia": 0.875,
-     "ventaja": 0.276,
-     "detalle": "Granada CF (en contra) 7/8 · Tenerife 7/8",
-     "valor_mercado": 0.044,
-     "posiciones": [
-      3,
-      15,
-      22
-     ],
-     "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.488
+     "prob_aprendida": 0.526
     }
    ],
    "combis": {
@@ -540,16 +336,16 @@
        "frecuencia": 0.65,
        "ventaja": 0.072,
        "detalle": "FC Andorra 6/10 · Mallorca 7/10",
-       "valor_mercado": 0.048,
-       "prob_xg": 0.573,
-       "xg_esperado": 2.85,
+       "valor_mercado": 0.018,
+       "prob_xg": 0.565,
+       "xg_esperado": 2.79,
        "posiciones": [
         21,
-        9,
+        5,
         22
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.597
+       "prob_aprendida": 0.589
       },
       {
        "partido_id": 1563320,
@@ -573,7 +369,7 @@
         24
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.535
+       "prob_aprendida": 0.526
       },
       {
        "partido_id": 1635740,
@@ -590,8 +386,8 @@
        "frecuencia": 0.65,
        "ventaja": 0.174,
        "detalle": "VfB Stuttgart 6/10 · Lille 7/10",
-       "valor_mercado": -0.023,
-       "prob_aprendida": 0.555
+       "valor_mercado": -0.009,
+       "prob_aprendida": 0.521
       }
      ],
      "cuota": 8.36
@@ -617,25 +413,7 @@
      "ventaja": 0.172,
      "detalle": "Marseille 8/10 · Celta Vigo 7/10",
      "valor_mercado": -0.011,
-     "prob_aprendida": 0.658
-    },
-    {
-     "partido_id": 1636409,
-     "fecha": "2026-12-10T18:45",
-     "competicion": "Conference",
-     "liga_id": 848,
-     "local": "SC Freiburg",
-     "visitante": "Panathinaikos",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
-     "tipo": "goles",
-     "texto": "Ambos marcan en SC Freiburg–Panathinaikos",
-     "cuota": 1.67,
-     "frecuencia": 0.85,
-     "ventaja": 0.251,
-     "detalle": "SC Freiburg 7/10 · Panathinaikos 10/10",
-     "valor_mercado": 0.018,
-     "prob_aprendida": 0.605
+     "prob_aprendida": 0.65
     }
    ],
    "mejores_por_partido": [
@@ -655,25 +433,7 @@
      "ventaja": 0.172,
      "detalle": "Marseille 8/10 · Celta Vigo 7/10",
      "valor_mercado": -0.011,
-     "prob_aprendida": 0.658
-    },
-    {
-     "partido_id": 1636409,
-     "fecha": "2026-12-10T18:45",
-     "competicion": "Conference",
-     "liga_id": 848,
-     "local": "SC Freiburg",
-     "visitante": "Panathinaikos",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
-     "tipo": "goles",
-     "texto": "Ambos marcan en SC Freiburg–Panathinaikos",
-     "cuota": 1.67,
-     "frecuencia": 0.85,
-     "ventaja": 0.251,
-     "detalle": "SC Freiburg 7/10 · Panathinaikos 10/10",
-     "valor_mercado": 0.018,
-     "prob_aprendida": 0.605
+     "prob_aprendida": 0.65
     }
    ],
    "combis": {
@@ -701,7 +461,7 @@
        "ventaja": 0.292,
        "detalle": "Jagiellonia 6/9 · Crystal Palace 8/10",
        "valor_mercado": 0.023,
-       "prob_aprendida": 0.657
+       "prob_aprendida": 0.633
       },
       {
        "partido_id": 1636443,
@@ -721,7 +481,7 @@
        "valor_mercado": 0.0,
        "movimiento": -0.03,
        "cuota_inicial": 1.67,
-       "prob_aprendida": 0.672
+       "prob_aprendida": 0.665
       }
      ],
      "cuota": 3.65,
@@ -746,7 +506,7 @@
        "ventaja": 0.172,
        "detalle": "Anderlecht 9/10 · 1899 Hoffenheim 6/10",
        "valor_mercado": 0.0,
-       "prob_aprendida": 0.658
+       "prob_aprendida": 0.65
       },
       {
        "partido_id": 1636297,
@@ -764,7 +524,7 @@
        "ventaja": 0.172,
        "detalle": "Marseille 8/10 · Celta Vigo 7/10",
        "valor_mercado": -0.011,
-       "prob_aprendida": 0.658
+       "prob_aprendida": 0.65
       },
       {
        "partido_id": 1636263,
@@ -778,11 +538,11 @@
        "tipo": "goles",
        "texto": "Hapoel Beer Sheva marca",
        "cuota": 1.62,
-       "frecuencia": 0.7,
-       "ventaja": 0.083,
-       "detalle": "Hapoel Beer Sheva 7/10 · Juventus (en contra) 7/10",
+       "frecuencia": 0.65,
+       "ventaja": 0.033,
+       "detalle": "Hapoel Beer Sheva 7/10 · Juventus (en contra) 6/10",
        "valor_mercado": -0.018,
-       "prob_aprendida": 0.668
+       "prob_aprendida": 0.66
       }
      ],
      "cuota": 4.85,
@@ -807,7 +567,7 @@
        "ventaja": 0.226,
        "detalle": "SC Freiburg 7/10 · Panathinaikos 8/10",
        "valor_mercado": 0.0,
-       "prob_aprendida": 0.613
+       "prob_aprendida": 0.599
       },
       {
        "partido_id": 1636377,
@@ -827,7 +587,7 @@
        "valor_mercado": 0.011,
        "movimiento": 0.017,
        "cuota_inicial": 1.8,
-       "prob_aprendida": 0.605
+       "prob_aprendida": 0.592
       },
       {
        "partido_id": 1636433,
@@ -841,13 +601,13 @@
        "tipo": "resultado",
        "texto": "Gana el Universitatea Craiova",
        "cuota": 2.45,
-       "frecuencia": 0.65,
-       "ventaja": 0.242,
-       "detalle": "Kairat Almaty 6/10 · Universitatea Craiova 7/10",
+       "frecuencia": 0.7,
+       "ventaja": 0.292,
+       "detalle": "Kairat Almaty 6/10 · Universitatea Craiova 8/10",
        "valor_mercado": 0.0,
        "movimiento": -0.02,
        "cuota_inicial": 2.5,
-       "prob_aprendida": 0.522
+       "prob_aprendida": 0.516
       }
      ],
      "cuota": 8.56
@@ -858,54 +618,58 @@
   "2026-12-11": {
    "picks": [
     {
-     "partido_id": 1550236,
-     "fecha": "2026-12-11T20:45",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Udinese",
-     "visitante": "Frosinone",
+     "partido_id": 1575253,
+     "fecha": "2026-12-11T20:30",
+     "competicion": "Bundesliga",
+     "liga_id": 78,
+     "local": "Hamburger SV",
+     "visitante": "FC Schalke 04",
      "mercado": "Match Winner",
-     "opcion": "Away",
+     "opcion": "Home",
      "tipo": "resultado",
-     "texto": "Gana el Frosinone",
-     "cuota": 2.3,
-     "frecuencia": 0.65,
-     "ventaja": 0.215,
-     "detalle": "Udinese 7/10 · Frosinone 6/10",
-     "valor_mercado": 0.009,
+     "texto": "Gana el Hamburger SV",
+     "cuota": 2.25,
+     "frecuencia": 0.6,
+     "ventaja": 0.156,
+     "detalle": "Hamburger SV 5/10 · FC Schalke 04 7/10",
+     "valor_mercado": 0.004,
+     "movimiento": 0.023,
+     "cuota_inicial": 2.2,
      "posiciones": [
-      17,
-      6,
-      20
+      11,
+      16,
+      18
      ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.523
+     "contexto": "mejor_lejos_abajo",
+     "prob_aprendida": 0.623
     }
    ],
    "mejores_por_partido": [
     {
-     "partido_id": 1550236,
-     "fecha": "2026-12-11T20:45",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Udinese",
-     "visitante": "Frosinone",
+     "partido_id": 1575253,
+     "fecha": "2026-12-11T20:30",
+     "competicion": "Bundesliga",
+     "liga_id": 78,
+     "local": "Hamburger SV",
+     "visitante": "FC Schalke 04",
      "mercado": "Match Winner",
-     "opcion": "Away",
+     "opcion": "Home",
      "tipo": "resultado",
-     "texto": "Gana el Frosinone",
-     "cuota": 2.3,
-     "frecuencia": 0.65,
-     "ventaja": 0.215,
-     "detalle": "Udinese 7/10 · Frosinone 6/10",
-     "valor_mercado": 0.009,
+     "texto": "Gana el Hamburger SV",
+     "cuota": 2.25,
+     "frecuencia": 0.6,
+     "ventaja": 0.156,
+     "detalle": "Hamburger SV 5/10 · FC Schalke 04 7/10",
+     "valor_mercado": 0.004,
+     "movimiento": 0.023,
+     "cuota_inicial": 2.2,
      "posiciones": [
-      17,
-      6,
-      20
+      11,
+      16,
+      18
      ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.523
+     "contexto": "mejor_lejos_abajo",
+     "prob_aprendida": 0.623
     }
    ],
    "combis": {
@@ -941,7 +705,7 @@
       24
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.672
+     "prob_aprendida": 0.653
     },
     {
      "partido_id": 1563323,
@@ -965,7 +729,7 @@
       24
      ],
      "contexto": "mejor_abismo_abajo",
-     "prob_aprendida": 0.636
+     "prob_aprendida": 0.612
     },
     {
      "partido_id": 1552848,
@@ -979,17 +743,17 @@
      "tipo": "resultado",
      "texto": "Gana el Stade Brestois 29",
      "cuota": 1.83,
-     "frecuencia": 0.65,
-     "ventaja": 0.104,
-     "detalle": "Stade Brestois 29 6/10 · Estac Troyes 7/10",
+     "frecuencia": 0.6,
+     "ventaja": 0.054,
+     "detalle": "Stade Brestois 29 5/10 · Estac Troyes 7/10",
      "valor_mercado": 0.0,
      "posiciones": [
-      6,
+      7,
       16,
       18
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.652
+     "prob_aprendida": 0.636
     },
     {
      "partido_id": 1563323,
@@ -1013,7 +777,57 @@
       24
      ],
      "contexto": "mejor_abismo_abajo",
-     "prob_aprendida": 0.666
+     "prob_aprendida": 0.658
+    },
+    {
+     "partido_id": 1575249,
+     "fecha": "2026-12-12T18:30",
+     "competicion": "Bundesliga",
+     "liga_id": 78,
+     "local": "Borussia Mönchengladbach",
+     "visitante": "Eintracht Frankfurt",
+     "mercado": "Match Winner",
+     "opcion": "Away",
+     "tipo": "resultado",
+     "texto": "Gana el Eintracht Frankfurt",
+     "cuota": 2.2,
+     "frecuencia": 0.6,
+     "ventaja": 0.145,
+     "detalle": "Borussia Mönchengladbach 6/10 · Eintracht Frankfurt 6/10",
+     "valor_mercado": -0.031,
+     "movimiento": -0.064,
+     "cuota_inicial": 2.35,
+     "posiciones": [
+      18,
+      7,
+      18
+     ],
+     "contexto": "mejor_abismo_medio",
+     "prob_aprendida": 0.536
+    },
+    {
+     "partido_id": 1575249,
+     "fecha": "2026-12-12T18:30",
+     "competicion": "Bundesliga",
+     "liga_id": 78,
+     "local": "Borussia Mönchengladbach",
+     "visitante": "Eintracht Frankfurt",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "Eintracht Frankfurt hace más de 4,5 córners",
+     "cuota": 1.73,
+     "frecuencia": 0.8,
+     "ventaja": 0.222,
+     "detalle": "Borussia Mönchengladbach (en contra) 9/10 · Eintracht Frankfurt 7/10",
+     "valor_mercado": 0.006,
+     "posiciones": [
+      18,
+      7,
+      18
+     ],
+     "contexto": "mejor_abismo_medio",
+     "prob_aprendida": 0.483
     }
    ],
    "mejores_por_partido": [
@@ -1039,7 +853,7 @@
       24
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.672
+     "prob_aprendida": 0.653
     },
     {
      "partido_id": 1563323,
@@ -1063,7 +877,7 @@
       24
      ],
      "contexto": "mejor_abismo_abajo",
-     "prob_aprendida": 0.636
+     "prob_aprendida": 0.612
     },
     {
      "partido_id": 1552848,
@@ -1077,17 +891,43 @@
      "tipo": "resultado",
      "texto": "Gana el Stade Brestois 29",
      "cuota": 1.83,
-     "frecuencia": 0.65,
-     "ventaja": 0.104,
-     "detalle": "Stade Brestois 29 6/10 · Estac Troyes 7/10",
+     "frecuencia": 0.6,
+     "ventaja": 0.054,
+     "detalle": "Stade Brestois 29 5/10 · Estac Troyes 7/10",
      "valor_mercado": 0.0,
      "posiciones": [
-      6,
+      7,
       16,
       18
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.652
+     "prob_aprendida": 0.636
+    },
+    {
+     "partido_id": 1575249,
+     "fecha": "2026-12-12T18:30",
+     "competicion": "Bundesliga",
+     "liga_id": 78,
+     "local": "Borussia Mönchengladbach",
+     "visitante": "Eintracht Frankfurt",
+     "mercado": "Match Winner",
+     "opcion": "Away",
+     "tipo": "resultado",
+     "texto": "Gana el Eintracht Frankfurt",
+     "cuota": 2.2,
+     "frecuencia": 0.6,
+     "ventaja": 0.145,
+     "detalle": "Borussia Mönchengladbach 6/10 · Eintracht Frankfurt 6/10",
+     "valor_mercado": -0.031,
+     "movimiento": -0.064,
+     "cuota_inicial": 2.35,
+     "posiciones": [
+      18,
+      7,
+      18
+     ],
+     "contexto": "mejor_abismo_medio",
+     "prob_aprendida": 0.536
     }
    ],
    "combis": {
@@ -1121,7 +961,7 @@
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.536
+       "prob_aprendida": 0.527
       },
       {
        "partido_id": 1575249,
@@ -1134,21 +974,23 @@
        "opcion": "Away",
        "tipo": "resultado",
        "texto": "Gana el Eintracht Frankfurt",
-       "cuota": 2.35,
+       "cuota": 2.2,
        "frecuencia": 0.6,
-       "ventaja": 0.174,
+       "ventaja": 0.145,
        "detalle": "Borussia Mönchengladbach 6/10 · Eintracht Frankfurt 6/10",
-       "valor_mercado": -0.008,
+       "valor_mercado": -0.031,
+       "movimiento": -0.064,
+       "cuota_inicial": 2.35,
        "posiciones": [
         18,
         7,
         18
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.519
+       "prob_aprendida": 0.536
       }
      ],
-     "cuota": 5.88,
+     "cuota": 5.5,
      "titulo": "✈️ SÁBADO DE LOS DE FUERA",
      "tema": "fuera"
     },
@@ -1176,7 +1018,7 @@
         24
        ],
        "contexto": "mejor_abismo_abajo",
-       "prob_aprendida": 0.636
+       "prob_aprendida": 0.612
       },
       {
        "partido_id": 1552848,
@@ -1190,17 +1032,17 @@
        "tipo": "resultado",
        "texto": "Gana el Stade Brestois 29",
        "cuota": 1.83,
-       "frecuencia": 0.65,
-       "ventaja": 0.104,
-       "detalle": "Stade Brestois 29 6/10 · Estac Troyes 7/10",
+       "frecuencia": 0.6,
+       "ventaja": 0.054,
+       "detalle": "Stade Brestois 29 5/10 · Estac Troyes 7/10",
        "valor_mercado": 0.0,
        "posiciones": [
-        6,
+        7,
         16,
         18
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.652
+       "prob_aprendida": 0.636
       },
       {
        "partido_id": 1575249,
@@ -1217,14 +1059,14 @@
        "frecuencia": 0.65,
        "ventaja": 0.124,
        "detalle": "Borussia Mönchengladbach 6/10 · Eintracht Frankfurt 7/10",
-       "valor_mercado": 0.0,
+       "valor_mercado": -0.005,
        "posiciones": [
         18,
         7,
         18
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.547
+       "prob_aprendida": 0.532
       }
      ],
      "cuota": 7.48
@@ -1258,33 +1100,81 @@
       20
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.647
+     "prob_aprendida": 0.643
     },
     {
-     "partido_id": 1570488,
+     "partido_id": 1570490,
      "fecha": "2026-12-13T17:00",
      "competicion": "LaLiga",
      "liga_id": 140,
-     "local": "Levante",
-     "visitante": "Alaves",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
+     "local": "Real Madrid",
+     "visitante": "Osasuna",
+     "mercado": "Total - Away",
+     "opcion": "Over 0.5",
      "tipo": "goles",
-     "texto": "Ambos marcan en Levante–Alaves",
-     "cuota": 1.7,
-     "frecuencia": 0.75,
-     "ventaja": 0.162,
-     "detalle": "Levante 7/10 · Alaves 8/10",
-     "valor_mercado": 0.012,
-     "prob_xg": 0.593,
-     "xg_esperado": 2.99,
+     "texto": "Osasuna marca",
+     "cuota": 1.8,
+     "frecuencia": 0.8,
+     "ventaja": 0.244,
+     "detalle": "Real Madrid (en contra) 7/10 · Osasuna 9/10",
+     "valor_mercado": -0.027,
+     "prob_xg": 0.729,
+     "xg_esperado": 3.31,
      "posiciones": [
-      18,
+      2,
+      11,
+      20
+     ],
+     "contexto": "peor_lejos_medio",
+     "prob_aprendida": 0.569
+    },
+    {
+     "partido_id": 1550232,
+     "fecha": "2026-12-13T12:30",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Lazio",
+     "visitante": "AS Roma",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 8.5",
+     "tipo": "corners",
+     "texto": "Más de 8,5 córners en Lazio–AS Roma",
+     "cuota": 1.67,
+     "frecuencia": 0.75,
+     "ventaja": 0.151,
+     "detalle": "Lazio 8/10 · AS Roma 7/10",
+     "valor_mercado": 0.0,
+     "posiciones": [
+      1,
+      2,
+      20
+     ],
+     "contexto": "total_igualado_arriba",
+     "prob_aprendida": 0.54
+    },
+    {
+     "partido_id": 1570485,
+     "fecha": "2026-12-13T17:00",
+     "competicion": "LaLiga",
+     "liga_id": 140,
+     "local": "Deportivo La Coruna",
+     "visitante": "Athletic Club",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "Athletic Club hace más de 4,5 córners",
+     "cuota": 1.73,
+     "frecuencia": 0.789,
+     "ventaja": 0.211,
+     "detalle": "Deportivo La Coruna (en contra) 7/9 · Athletic Club 8/10",
+     "valor_mercado": 0.036,
+     "posiciones": [
+      12,
       8,
       20
      ],
-     "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.598
+     "contexto": "mejor_igualado_medio",
+     "prob_aprendida": 0.459
     }
    ],
    "mejores_por_partido": [
@@ -1312,33 +1202,81 @@
       20
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.647
+     "prob_aprendida": 0.643
     },
     {
-     "partido_id": 1570488,
+     "partido_id": 1570490,
      "fecha": "2026-12-13T17:00",
      "competicion": "LaLiga",
      "liga_id": 140,
-     "local": "Levante",
-     "visitante": "Alaves",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
+     "local": "Real Madrid",
+     "visitante": "Osasuna",
+     "mercado": "Total - Away",
+     "opcion": "Over 0.5",
      "tipo": "goles",
-     "texto": "Ambos marcan en Levante–Alaves",
-     "cuota": 1.7,
-     "frecuencia": 0.75,
-     "ventaja": 0.162,
-     "detalle": "Levante 7/10 · Alaves 8/10",
-     "valor_mercado": 0.012,
-     "prob_xg": 0.593,
-     "xg_esperado": 2.99,
+     "texto": "Osasuna marca",
+     "cuota": 1.8,
+     "frecuencia": 0.8,
+     "ventaja": 0.244,
+     "detalle": "Real Madrid (en contra) 7/10 · Osasuna 9/10",
+     "valor_mercado": -0.027,
+     "prob_xg": 0.729,
+     "xg_esperado": 3.31,
      "posiciones": [
-      18,
+      2,
+      11,
+      20
+     ],
+     "contexto": "peor_lejos_medio",
+     "prob_aprendida": 0.569
+    },
+    {
+     "partido_id": 1550232,
+     "fecha": "2026-12-13T12:30",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Lazio",
+     "visitante": "AS Roma",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 8.5",
+     "tipo": "corners",
+     "texto": "Más de 8,5 córners en Lazio–AS Roma",
+     "cuota": 1.67,
+     "frecuencia": 0.75,
+     "ventaja": 0.151,
+     "detalle": "Lazio 8/10 · AS Roma 7/10",
+     "valor_mercado": 0.0,
+     "posiciones": [
+      1,
+      2,
+      20
+     ],
+     "contexto": "total_igualado_arriba",
+     "prob_aprendida": 0.54
+    },
+    {
+     "partido_id": 1570485,
+     "fecha": "2026-12-13T17:00",
+     "competicion": "LaLiga",
+     "liga_id": 140,
+     "local": "Deportivo La Coruna",
+     "visitante": "Athletic Club",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "Athletic Club hace más de 4,5 córners",
+     "cuota": 1.73,
+     "frecuencia": 0.789,
+     "ventaja": 0.211,
+     "detalle": "Deportivo La Coruna (en contra) 7/9 · Athletic Club 8/10",
+     "valor_mercado": 0.036,
+     "posiciones": [
+      12,
       8,
       20
      ],
-     "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.598
+     "contexto": "mejor_igualado_medio",
+     "prob_aprendida": 0.459
     }
    ],
    "combis": {
@@ -1350,30 +1288,6 @@
    "estilos": {
     "liga": {
      "picks": [
-      {
-       "partido_id": 1550232,
-       "fecha": "2026-12-13T12:30",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Lazio",
-       "visitante": "AS Roma",
-       "mercado": "Goals Over/Under - Second Half",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Más de 1,5 goles en la 2ª parte del Lazio–AS Roma",
-       "cuota": 1.8,
-       "frecuencia": 0.7,
-       "ventaja": 0.144,
-       "detalle": "Lazio 7/10 · AS Roma 7/10",
-       "valor_mercado": 0.011,
-       "posiciones": [
-        1,
-        2,
-        20
-       ],
-       "contexto": "total_igualado_arriba",
-       "prob_aprendida": 0.6
-      },
       {
        "partido_id": 1550235,
        "fecha": "2026-12-13T18:00",
@@ -1396,7 +1310,31 @@
         20
        ],
        "contexto": "total_igualado_abajo",
-       "prob_aprendida": 0.618
+       "prob_aprendida": 0.603
+      },
+      {
+       "partido_id": 1550232,
+       "fecha": "2026-12-13T12:30",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Lazio",
+       "visitante": "AS Roma",
+       "mercado": "Goals Over/Under - Second Half",
+       "opcion": "Over 1.5",
+       "tipo": "goles",
+       "texto": "Más de 1,5 goles en la 2ª parte del Lazio–AS Roma",
+       "cuota": 1.8,
+       "frecuencia": 0.65,
+       "ventaja": 0.094,
+       "detalle": "Lazio 6/10 · AS Roma 7/10",
+       "valor_mercado": 0.0,
+       "posiciones": [
+        1,
+        2,
+        20
+       ],
+       "contexto": "total_igualado_arriba",
+       "prob_aprendida": 0.581
       },
       {
        "partido_id": 1550230,
@@ -1413,14 +1351,14 @@
        "frecuencia": 0.65,
        "ventaja": 0.118,
        "detalle": "Inter 7/10 · Torino 6/10",
-       "valor_mercado": 0.033,
+       "valor_mercado": 0.039,
        "posiciones": [
         3,
         13,
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.54
+       "prob_aprendida": 0.513
       }
      ],
      "cuota": 6.19,
@@ -1447,11 +1385,11 @@
        "valor_mercado": 0.0,
        "posiciones": [
         14,
-        12,
+        11,
         20
        ],
        "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.654
+       "prob_aprendida": 0.64
       },
       {
        "partido_id": 1575255,
@@ -1471,11 +1409,11 @@
        "valor_mercado": -0.048,
        "posiciones": [
         6,
-        2,
+        3,
         18
        ],
-       "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.673
+       "contexto": "peor_igualado_arriba",
+       "prob_aprendida": 0.656
       }
      ],
      "cuota": 4.4

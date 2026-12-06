@@ -1,12 +1,12 @@
 # Real Betis – Como
 **Champions League** · League Stage - 6 · 09/12/2026 18:45 (hora España) · Estadio de La Cartuja
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:24_
+_Actualizadas: 06/12 21:27_
 
-- **1X2:** 1 **2.60**  ·  X **3.90**  ·  2 **2.40**
+- **1X2:** 1 **2.60**  ·  X **3.75**  ·  2 **2.50**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.25**  ·  X2 **1.50**
 - **Ambos marcan:** Sí **1.50**  ·  No **2.50**
 - **Goles más/menos:**

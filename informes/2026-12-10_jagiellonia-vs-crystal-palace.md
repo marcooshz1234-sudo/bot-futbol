@@ -1,20 +1,20 @@
 # Jagiellonia – Crystal Palace
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Chorten Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:25_
+_Actualizadas: 06/12 21:28_
 
 - **1X2:** 1 **5.00**  ·  X **4.10**  ·  2 **1.62**
 - **Doble oportunidad:** 1X **2.25**  ·  12 **1.22**  ·  X2 **1.17**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.53** · menos **2.50**
+    - 2,5: más **1.57** · menos **2.38**
     - 3,5: más **2.30** · menos **1.62**
     - 4,5: más **4.00** · menos **1.25**
-    - 5,5: más **7.00** · menos **1.10**
+    - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.20** · menos **1.62**

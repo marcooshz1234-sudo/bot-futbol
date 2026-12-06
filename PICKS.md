@@ -1,13 +1,6 @@
 # Picks del Analista
 
-_Generado el 2026-12-06 15:21 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
-
-## Domingo 06/12
-
-| Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
-|---|---|---|---|---|---|
-| 20:45 | AC Milan ve más de 0,5 tarjetas | tarjetas | 1.53 | 84% | AC Milan 9/10 · Parma (en contra) 7/9 |
-| 18:00 | Juventus ve más de 0,5 tarjetas | tarjetas | 1.44 | 75% | Juventus 8/10 · Udinese (en contra) 7/10 |
+_Generado el 2026-12-06 21:34 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Lunes 07/12
 
@@ -26,20 +19,18 @@ _Generado el 2026-12-06 15:21 (hora España). Cuotas de Bet365. Criterio: cuota 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
 | 20:45 | Gana el Stoke City | resultado | 2.30 | 70% | Lincoln 7/10 · Stoke City 7/10 |
-| 21:00 | Tenerife hace más de 3,5 córners | corners | 1.67 | 88% | Granada CF (en contra) 7/8 · Tenerife 7/8 |
 
 ## Jueves 10/12
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
 | 18:45 | Marseille gana alguna de las dos partes | resultado | 1.73 | 75% | Marseille 8/10 · Celta Vigo 7/10 |
-| 18:45 | Ambos marcan en SC Freiburg–Panathinaikos | goles | 1.67 | 85% | SC Freiburg 7/10 · Panathinaikos 10/10 |
 
 ## Viernes 11/12
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
-| 20:45 | Gana el Frosinone | resultado | 2.30 | 65% | Udinese 7/10 · Frosinone 6/10 |
+| 20:30 | Gana el Hamburger SV | resultado | 2.25 | 60% | Hamburger SV 5/10 · FC Schalke 04 7/10 |
 
 ## Sábado 12/12
 
@@ -47,12 +38,16 @@ _Generado el 2026-12-06 15:21 (hora España). Cuotas de Bet365. Criterio: cuota 
 |---|---|---|---|---|---|
 | 16:00 | Sheffield Utd gana alguna de las dos partes | resultado | 1.62 | 75% | Sheffield Utd 8/10 · Burnley 7/10 |
 | 16:00 | Gana el Blackburn | resultado | 2.15 | 60% | Blackburn 6/10 · Derby 6/10 |
-| 20:45 | Gana el Stade Brestois 29 | resultado | 1.83 | 65% | Stade Brestois 29 6/10 · Estac Troyes 7/10 |
+| 20:45 | Gana el Stade Brestois 29 | resultado | 1.83 | 60% | Stade Brestois 29 5/10 · Estac Troyes 7/10 |
 | 16:00 | Blackburn gana alguna de las dos partes | resultado | 1.62 | 80% | Blackburn 7/10 · Derby 9/10 |
+| 18:30 | Gana el Eintracht Frankfurt | resultado | 2.20 | 60% | Borussia Mönchengladbach 6/10 · Eintracht Frankfurt 6/10 |
+| 18:30 | Eintracht Frankfurt hace más de 4,5 córners | corners | 1.73 | 80% | Borussia Mönchengladbach (en contra) 9/10 · Eintracht Frankfurt 7/10 |
 
 ## Domingo 13/12
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
 | 17:00 | Malaga marca | goles | 1.57 | 85% | Malaga 8/10 · Barcelona (en contra) 9/10 |
-| 17:00 | Ambos marcan en Levante–Alaves | goles | 1.70 | 75% | Levante 7/10 · Alaves 8/10 |
+| 17:00 | Osasuna marca | goles | 1.80 | 80% | Real Madrid (en contra) 7/10 · Osasuna 9/10 |
+| 12:30 | Más de 8,5 córners en Lazio–AS Roma | corners | 1.67 | 75% | Lazio 8/10 · AS Roma 7/10 |
+| 17:00 | Athletic Club hace más de 4,5 córners | corners | 1.73 | 79% | Deportivo La Coruna (en contra) 7/9 · Athletic Club 8/10 |

@@ -1,12 +1,12 @@
 # Real Sociedad – Torreense
 **Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · Anoeta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:25_
+_Actualizadas: 06/12 21:28_
 
-- **1X2:** 1 **1.22**  ·  X **6.25**  ·  2 **11.00**
+- **1X2:** 1 **1.22**  ·  X **6.25**  ·  2 **12.00**
 - **Doble oportunidad:** 1X **1.05**  ·  12 **1.12**  ·  X2 **4.00**
 - **Ambos marcan:** Sí **1.75**  ·  No **2.00**
 - **Goles más/menos:**
@@ -24,7 +24,7 @@ _Actualizadas: 05/12 15:25_
 - **Goles del local:**
     - 1,5: más **1.22** · menos **4.00**
     - 2,5: más **1.67** · menos **2.10**
-    - 3,5: más **2.75** · menos **1.40**
+    - 3,5: más **2.62** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
     - 5,5: más **11.00** · menos **1.05**
 - **Goles del visitante:**
@@ -33,7 +33,7 @@ _Actualizadas: 05/12 15:25_
 - **Córners más/menos:**
     - 9,5: más **1.73** · menos **2.00**
     - 10: más **2.00** · menos **1.80**
-- **1X2 descanso:** 1 **1.53**  ·  X **3.10**  ·  2 **8.50**
+- **1X2 descanso:** 1 **1.53**  ·  X **3.10**  ·  2 **9.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.11** · menos **6.50**
     - 1,5: más **1.53** · menos **2.38**
@@ -41,69 +41,69 @@ _Actualizadas: 05/12 15:25_
     - 3,5: más **5.50** · menos **1.14**
     - 4,5: más **13.00** · menos **1.04**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
-- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
-- **To Win Either Half:** 1 **1.11**  ·  2 **4.33**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **1.11**  ·  2 **4.50**
 - **To Score In Both Halves By Teams:** 1 **1.62**  ·  2 **8.00**
-- **Win Both Halves:** 1 **2.25**  ·  2 **41.00**
-- **Results/Both Teams Score:** Home/Yes **2.40**  ·  Draw/Yes **7.00**  ·  Away/Yes **17.00**  ·  Home/No **2.25**  ·  Draw/No **26.00**  ·  Away/No **21.00**
+- **Win Both Halves:** 1 **2.25**  ·  2 **51.00**
+- **Results/Both Teams Score:** Home/Yes **2.40**  ·  Draw/Yes **7.00**  ·  Away/Yes **17.00**  ·  Home/No **2.20**  ·  Draw/No **23.00**  ·  Away/No **23.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **3.50**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **4.00**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.95**  ·  Más de 4.5 **1.80**  ·  Menos de 4.5 **2.00**
-- **Away Player Shots On Target Total:** Daniel Diaz **8.50**  ·  Juan Alcedo **101.00**  ·  Jon Gorrotxategi **29.00**  ·  Orri Steinn Oskarsson **6.00**  ·  Abdul Abubakari **17.00**  ·  Dany Jean **67.00**  ·  Hugo Perez **41.00**  ·  Job Ochieng **11.00**  ·  Alex Lebarbier **34.00**  ·  Gorka Carrera **26.00**  ·  Kazunari Kita **10.00**  ·  Mamadou Sarr **15.00**  ·  Sergio Gomez **41.00**  ·  Musa Drammeh **10.00**  ·  Arsen Zakharyan **23.00**  ·  Pablo Marin **15.00**  ·  Benat Turrientes **26.00**  ·  Aihen Munoz **51.00**  ·  Jon Martin **9.50**  ·  Hector Fort **34.00**  ·  Luis Quintero **51.00**  ·  Andre Simoes **101.00**  ·  Joao Marques **51.00**  ·  Adama Baradji **23.00**  ·  Jorge Aguirre **17.00**  ·  Jonathan Mutombo **67.00**  ·  Karem Zoabi **19.00**  ·  Amine Oudrhiri **34.00**  ·  Joao Costinha **41.00**  ·  Manuel Pozo **41.00**  ·  Ianique Stopira **67.00**  ·  Javier Vazquez **101.00**  ·  Carneiro David Bruno **201.00**  ·  Nuha Jatta **11.00**  ·  Alejandro Alfaro **51.00**  ·  Feltes Volnei **41.00**  ·  Andre Marco Silva **67.00**  ·  Balbina Rodrigo Guerreiro **67.00**  ·  Sousa Alves Gustavo Rijo **101.00**  ·  Ander Barrenetxea **23.00**  ·  Igor Zubeldia **17.00**  ·  Jon Aramburu **51.00**  ·  Jon Pacheco **10.00**  ·  Mikel Oyarzabal **15.00**  ·  Takefusa Kubo **51.00**  ·  Yangel Herrera **8.50**  ·  Luka Sucic **15.00**  ·  Goncalo Guedes **17.00**  ·  Mohamed Diadie **26.00**  ·  Barragan Carlos Soler **23.00**  ·  Vando Felix **34.00**  ·  Alex Marchal **23.00**  ·  Luken Beitia **51.00**
+- **Away Player Shots On Target Total:** Daniel Diaz **8.50**  ·  Juan Alcedo **101.00**  ·  Jon Gorrotxategi **29.00**  ·  Orri Steinn Oskarsson **6.00**  ·  Abdul Abubakari **17.00**  ·  Dany Jean **67.00**  ·  Hugo Perez **41.00**  ·  Job Ochieng **11.00**  ·  Alex Lebarbier **34.00**  ·  Gorka Carrera **26.00**  ·  Kazunari Kita **10.00**  ·  Mamadou Sarr **15.00**  ·  Sergio Gomez **41.00**  ·  Musa Drammeh **9.50**  ·  Arsen Zakharyan **23.00**  ·  Pablo Marin **15.00**  ·  Benat Turrientes **26.00**  ·  Aihen Munoz **51.00**  ·  Jon Martin **9.50**  ·  Hector Fort **34.00**  ·  Luis Quintero **51.00**  ·  Andre Simoes **101.00**  ·  Joao Marques **51.00**  ·  Adama Baradji **23.00**  ·  Jorge Aguirre **17.00**  ·  Jonathan Mutombo **67.00**  ·  Karem Zoabi **19.00**  ·  Amine Oudrhiri **34.00**  ·  Joao Costinha **41.00**  ·  Manuel Pozo **41.00**  ·  Ianique Stopira **67.00**  ·  Javier Vazquez **101.00**  ·  Carneiro David Bruno **201.00**  ·  Nuha Jatta **11.00**  ·  Alejandro Alfaro **51.00**  ·  Feltes Volnei **41.00**  ·  Andre Marco Silva **67.00**  ·  Balbina Rodrigo Guerreiro **67.00**  ·  Sousa Alves Gustavo Rijo **101.00**  ·  Ander Barrenetxea **23.00**  ·  Igor Zubeldia **17.00**  ·  Jon Aramburu **51.00**  ·  Jon Pacheco **10.00**  ·  Mikel Oyarzabal **15.00**  ·  Takefusa Kubo **51.00**  ·  Yangel Herrera **8.50**  ·  Luka Sucic **15.00**  ·  Goncalo Guedes **17.00**  ·  Mohamed Diadie **26.00**  ·  Barragan Carlos Soler **23.00**  ·  Vando Felix **34.00**  ·  Alex Marchal **23.00**  ·  Luken Beitia **51.00**
 - **Home Player Shots:** Takefusa Kubo - 1 **1.04**  ·  Goncalo Guedes - 1 **1.01**  ·  Alex Marchal - 1 **1.04**  ·  Ander Barrenetxea - 1 **1.04**  ·  Arsen Zakharyan - 1 **1.04**  ·  Job Ochieng - 1 **1.02**  ·  Luka Sucic - 1 **1.02**  ·  Yangel Herrera - 1 **1.08**  ·  Sergio Gomez - 1 **1.17**  ·  Barragan Carlos Soler - 1 **1.04**  ·  Pablo Marin - 1 **1.04**  ·  Gorka Carrera - 1 **1.05**  ·  Jon Gorrotxategi - 1 **1.33**  ·  Benat Turrientes - 1 **1.02**  ·  Aihen Munoz - 1 **1.22**  ·  Alex Lebarbier - 1 **1.11**  ·  Jon Aramburu - 1 **1.28**  ·  Jon Pacheco - 1 **1.33**  ·  Luken Beitia - 1 **1.33**  ·  Jon Martin - 1 **1.53**  ·  Igor Zubeldia - 1 **1.62**  ·  Mikel Oyarzabal - 2 **1.05**  ·  Orri Steinn Oskarsson - 2 **1.05**  ·  Takefusa Kubo - 2 **1.22**  ·  Goncalo Guedes - 2 **1.10**  ·  Alex Marchal - 2 **1.22**  ·  Ander Barrenetxea - 2 **1.20**  ·  Arsen Zakharyan - 2 **1.22**  ·  Job Ochieng - 2 **1.14**  ·  Luka Sucic - 2 **1.14**  ·  Yangel Herrera - 2 **1.40**  ·  Sergio Gomez - 2 **1.73**  ·  Barragan Carlos Soler - 2 **1.22**  ·  Pablo Marin - 2 **1.22**  ·  Gorka Carrera - 2 **1.28**  ·  Jon Gorrotxategi - 2 **2.38**  ·  Benat Turrientes - 2 **1.14**  ·  Aihen Munoz - 2 **2.00**  ·  Alex Lebarbier - 2 **1.50**  ·  Jon Aramburu - 2 **2.20**  ·  Jon Pacheco - 2 **2.38**  ·  Luken Beitia - 2 **2.38**  ·  Jon Martin - 2 **3.40**  ·  Igor Zubeldia - 2 **3.75**  ·  Mikel Oyarzabal - 3 **1.18**  ·  Orri Steinn Oskarsson - 3 **1.18**  ·  Takefusa Kubo - 3 **1.67**  ·  Goncalo Guedes - 3 **1.30**  ·  Alex Marchal - 3 **1.67**  ·  Ander Barrenetxea - 3 **1.62**  ·  Arsen Zakharyan - 3 **1.67**  ·  Job Ochieng - 3 **1.44**  ·  Luka Sucic - 3 **1.44**  ·  Yangel Herrera - 3 **2.20**  ·  Sergio Gomez - 3 **3.25**  ·  Barragan Carlos Soler - 3 **1.67**  ·  Pablo Marin - 3 **1.67**  ·  Gorka Carrera - 3 **1.80**  ·  Jon Gorrotxategi - 3 **5.50**  ·  Benat Turrientes - 3 **1.44**  ·  Aihen Munoz - 3 **3.75**  ·  Alex Lebarbier - 3 **2.50**  ·  Jon Aramburu - 3 **4.33**  ·  Jon Pacheco - 3 **5.50**  ·  Luken Beitia - 3 **5.00**  ·  Jon Martin - 3 **8.00**  ·  Igor Zubeldia - 3 **11.00**  ·  Mikel Oyarzabal - 4 **1.50**  ·  Orri Steinn Oskarsson - 4 **1.50**  ·  Takefusa Kubo - 4 **2.62**  ·  Goncalo Guedes - 4 **1.73**  ·  Alex Marchal - 4 **2.62**  ·  Ander Barrenetxea - 4 **2.50**  ·  Arsen Zakharyan - 4 **2.62**  ·  Job Ochieng - 4 **2.00**  ·  Luka Sucic - 4 **2.00**  ·  Yangel Herrera - 4 **3.75**  ·  Sergio Gomez - 4 **6.50**  ·  Barragan Carlos Soler - 4 **2.62**  ·  Pablo Marin - 4 **2.62**  ·  Gorka Carrera - 4 **2.75**  ·  Jon Gorrotxategi - 4 **13.00**  ·  Benat Turrientes - 4 **2.00**  ·  Aihen Munoz - 4 **9.00**  ·  Alex Lebarbier - 4 **4.50**  ·  Jon Aramburu - 4 **11.00**  ·  Jon Pacheco - 4 **13.00**  ·  Luken Beitia - 4 **13.00**  ·  Jon Martin - 4 **21.00**  ·  Mikel Oyarzabal - 5 **2.00**  ·  Orri Steinn Oskarsson - 5 **2.00**  ·  Takefusa Kubo - 5 **4.50**  ·  Goncalo Guedes - 5 **2.62**  ·  Alex Marchal - 5 **4.33**  ·  Ander Barrenetxea - 5 **4.00**  ·  Arsen Zakharyan - 5 **4.50**  ·  Job Ochieng - 5 **3.40**  ·  Luka Sucic - 5 **3.40**  ·  Yangel Herrera - 5 **8.00**  ·  Sergio Gomez - 5 **15.00**  ·  Barragan Carlos Soler - 5 **4.50**  ·  Pablo Marin - 5 **4.50**  ·  Gorka Carrera - 5 **5.00**  ·  Jon Gorrotxategi - 5 **21.00**  ·  Benat Turrientes - 5 **3.25**  ·  Aihen Munoz - 5 **19.00**  ·  Mikel Oyarzabal - 6 **3.00**  ·  Orri Steinn Oskarsson - 6 **3.00**  ·  Takefusa Kubo - 6 **9.00**  ·  Goncalo Guedes - 6 **4.00**  ·  Alex Marchal - 6 **8.00**  ·  Ander Barrenetxea - 6 **8.00**  ·  Arsen Zakharyan - 6 **9.00**  ·  Job Ochieng - 6 **5.50**  ·  Luka Sucic - 6 **5.50**  ·  Yangel Herrera - 6 **15.00**  ·  Barragan Carlos Soler - 6 **9.00**  ·  Pablo Marin - 6 **9.00**  ·  Mikel Oyarzabal - 7 **4.50**  ·  Orri Steinn Oskarsson - 7 **4.50**  ·  Takefusa Kubo - 7 **17.00**  ·  Goncalo Guedes - 7 **7.00**  ·  Alex Marchal - 7 **17.00**  ·  Mikel Oyarzabal - 8 **8.00**  ·  Orri Steinn Oskarsson - 8 **8.00**  ·  Daniel Diaz - 2 **1.07**  ·  Daniel Diaz - 3 **1.25**  ·  Daniel Diaz - 4 **1.57**  ·  Daniel Diaz - 5 **2.20**  ·  Gorka Carrera - 6 **10.00**  ·  Daniel Diaz - 6 **3.50**  ·  Gorka Carrera - 7 **19.00**  ·  Igor Zubeldia - 4 **21.00**  ·  Jon Aramburu - 5 **21.00**  ·  Hector Fort - 4 **2.38**  ·  Job Ochieng - 7 **11.00**  ·  Daniel Diaz - 7 **6.00**  ·  Luka Sucic - 7 **11.00**  ·  Mamadou Sarr - 1 **1.53**  ·  Mamadou Sarr - 2 **3.40**  ·  Mamadou Sarr - 3 **8.00**  ·  Mamadou Sarr - 4 **21.00**  ·  Luken Beitia - 5 **21.00**  ·  Benat Turrientes - 6 **5.50**  ·  Hector Fort - 1 **1.03**  ·  Hector Fort - 2 **1.20**  ·  Hector Fort - 3 **1.57**  ·  Hector Fort - 5 **4.00**  ·  Job Ochieng - 8 **19.00**  ·  Mikel Oyarzabal - 9 **15.00**  ·  Mikel Oyarzabal - 10 **21.00**  ·  Daniel Diaz - 8 **10.00**  ·  Goncalo Guedes - 8 **13.00**  ·  Hector Fort - 6 **7.00**  ·  Benat Turrientes - 7 **10.00**  ·  Ander Barrenetxea - 7 **15.00**  ·  Arsen Zakharyan - 7 **17.00**  ·  Goncalo Guedes - 9 **21.00**  ·  Barragan Carlos Soler - 7 **17.00**  ·  Pablo Marin - 7 **17.00**  ·  Orri Steinn Oskarsson - 9 **15.00**  ·  Hector Fort - 7 **15.00**  ·  Luka Sucic - 8 **19.00**  ·  Alex Lebarbier - 5 **10.00**  ·  Ander Barrenetxea - 8 **21.00**  ·  Jon Pacheco - 5 **21.00**  ·  Alex Lebarbier - 6 **19.00**  ·  Benat Turrientes - 8 **19.00**  ·  Hector Fort - 8 **21.00**  ·  Daniel Diaz - 9 **19.00**  ·  Orri Steinn Oskarsson - 10 **21.00**
 - **Away Player Shots:** Abdul Abubakari - 1 **1.20**  ·  Abdul Abubakari - 2 **1.83**  ·  Abdul Abubakari - 3 **3.75**  ·  Abdul Abubakari - 4 **8.00**  ·  Abdul Abubakari - 5 **17.00**  ·  Abdul Abubakari - 6 **21.00**  ·  Joao Marques - 1 **1.33**  ·  Vando Felix - 1 **1.44**  ·  Joao Marques - 2 **2.38**  ·  Vando Felix - 2 **3.00**  ·  Joao Marques - 3 **5.50**  ·  Vando Felix - 3 **7.00**  ·  Joao Marques - 4 **13.00**  ·  Vando Felix - 4 **19.00**  ·  Joao Marques - 5 **21.00**  ·  Vando Felix - 5 **21.00**  ·  Hugo Perez - 1 **3.00**  ·  Hugo Perez - 2 **11.00**  ·  Alejandro Alfaro - 1 **2.38**  ·  Amine Oudrhiri - 1 **2.00**  ·  Andre Simoes - 1 **2.00**  ·  Carneiro David Bruno - 1 **3.00**  ·  Ianique Stopira - 1 **2.38**  ·  Javier Vazquez - 1 **2.00**  ·  Jonathan Mutombo - 1 **2.38**  ·  Juan Alcedo - 1 **2.75**  ·  Mohamed Diadie - 1 **2.00**  ·  Manuel Pozo - 1 **1.20**  ·  Musa Drammeh - 1 **1.17**  ·  Joao Costinha - 1 **1.14**  ·  Dany Jean - 1 **1.50**  ·  Luis Quintero - 1 **1.33**  ·  Adama Baradji - 1 **1.20**  ·  Nuha Jatta - 1 **1.40**  ·  Karem Zoabi - 1 **1.25**  ·  Adama Baradji - 2 **1.83**  ·  Dany Jean - 2 **3.25**  ·  Joao Costinha - 2 **1.67**  ·  Karem Zoabi - 2 **2.10**  ·  Luis Quintero - 2 **2.38**  ·  Manuel Pozo - 2 **1.83**  ·  Musa Drammeh - 2 **1.67**  ·  Nuha Jatta - 2 **2.62**  ·  Amine Oudrhiri - 2 **5.50**  ·  Ianique Stopira - 2 **8.00**  ·  Carneiro David Bruno - 2 **11.00**  ·  Javier Vazquez - 2 **5.50**  ·  Mohamed Diadie - 2 **5.50**  ·  Andre Simoes - 2 **5.50**  ·  Alejandro Alfaro - 2 **8.00**  ·  Juan Alcedo - 2 **10.00**  ·  Jonathan Mutombo - 2 **8.00**  ·  Amine Oudrhiri - 3 **17.00**  ·  Manuel Pozo - 3 **3.75**  ·  Musa Drammeh - 3 **3.00**  ·  Ianique Stopira - 3 **21.00**  ·  Javier Vazquez - 3 **17.00**  ·  Mohamed Diadie - 3 **17.00**  ·  Dany Jean - 3 **8.00**  ·  Andre Simoes - 3 **17.00**  ·  Alejandro Alfaro - 3 **21.00**  ·  Luis Quintero - 3 **5.00**  ·  Adama Baradji - 3 **3.50**  ·  Nuha Jatta - 3 **6.00**  ·  Jonathan Mutombo - 3 **21.00**  ·  Karem Zoabi - 3 **4.33**  ·  Manuel Pozo - 4 **8.00**  ·  Dany Jean - 4 **21.00**  ·  Luis Quintero - 4 **13.00**  ·  Nuha Jatta - 4 **15.00**  ·  Luis Quintero - 5 **21.00**  ·  Joao Costinha - 3 **3.00**  ·  Joao Costinha - 4 **6.00**  ·  Musa Drammeh - 4 **6.00**  ·  Adama Baradji - 4 **8.00**  ·  Karem Zoabi - 4 **10.00**  ·  Joao Costinha - 5 **13.00**  ·  Musa Drammeh - 5 **13.00**  ·  Adama Baradji - 5 **17.00**  ·  Karem Zoabi - 5 **21.00**  ·  Manuel Pozo - 5 **17.00**  ·  Joao Costinha - 6 **21.00**  ·  Musa Drammeh - 6 **21.00**  ·  Manuel Pozo - 6 **21.00**  ·  Andre Marco Silva - 1 **1.50**  ·  Sousa Alves Gustavo Rijo - 1 **2.00**  ·  Balbina Rodrigo Guerreiro - 1 **2.38**  ·  Feltes Volnei - 1 **3.00**  ·  Andre Marco Silva - 2 **3.25**  ·  Sousa Alves Gustavo Rijo - 2 **5.50**  ·  Balbina Rodrigo Guerreiro - 2 **8.00**  ·  Feltes Volnei - 2 **11.00**  ·  Andre Marco Silva - 3 **8.00**  ·  Sousa Alves Gustavo Rijo - 3 **17.00**  ·  Balbina Rodrigo Guerreiro - 3 **21.00**  ·  Andre Marco Silva - 4 **21.00**  ·  Jorge Aguirre - 1 **1.14**  ·  Jorge Aguirre - 2 **1.67**  ·  Jorge Aguirre - 3 **3.00**  ·  Jorge Aguirre - 4 **6.00**  ·  Jorge Aguirre - 5 **13.00**  ·  Jorge Aguirre - 6 **21.00**  ·  David Morgado - 1 **1.50**  ·  David Morgado - 2 **3.25**  ·  David Morgado - 3 **8.00**  ·  David Morgado - 4 **21.00**  ·  Daniel Noro - 1 **1.33**  ·  Daniel Noro - 2 **2.38**  ·  Daniel Noro - 3 **5.00**  ·  Daniel Noro - 4 **13.00**  ·  Daniel Noro - 5 **21.00**  ·  Vasco Silva - 1 **2.75**  ·  Vasco Silva - 2 **10.00**
 - **Anytime Goal Scorer:** Daniel Diaz **1.80**  ·  Juan Alcedo **19.00**  ·  Jon Gorrotxategi **6.00**  ·  Orri Steinn Oskarsson **1.67**  ·  Abdul Abubakari **5.00**  ·  Dany Jean **7.50**  ·  Hugo Perez **21.00**  ·  Job Ochieng **2.30**  ·  Alex Lebarbier **4.00**  ·  Gorka Carrera **3.00**  ·  Kazunari Kita **7.50**  ·  Mamadou Sarr **7.50**  ·  Sergio Gomez **5.00**  ·  Musa Drammeh **4.50**  ·  Arsen Zakharyan **2.75**  ·  Pablo Marin **2.75**  ·  Benat Turrientes **3.00**  ·  Aihen Munoz **6.00**  ·  Jon Martin **7.50**  ·  Hector Fort **4.00**  ·  Luis Quintero **6.00**  ·  Andre Simoes **12.00**  ·  Joao Marques **6.00**  ·  Adama Baradji **5.00**  ·  Jorge Aguirre **4.50**  ·  Jonathan Mutombo **15.00**  ·  Karem Zoabi **5.50**  ·  Amine Oudrhiri **12.00**  ·  Joao Costinha **4.50**  ·  Manuel Pozo **5.00**  ·  Ianique Stopira **15.00**  ·  Javier Vazquez **12.00**  ·  Carneiro David Bruno **21.00**  ·  Nuha Jatta **6.50**  ·  Alejandro Alfaro **15.00**  ·  Feltes Volnei **21.00**  ·  Andre Marco Silva **7.50**  ·  Balbina Rodrigo Guerreiro **15.00**  ·  Sousa Alves Gustavo Rijo **12.00**  ·  David Morgado **7.50**  ·  Daniel Noro **6.00**  ·  Ander Barrenetxea **2.60**  ·  Igor Zubeldia **8.50**  ·  Jon Aramburu **6.00**  ·  Jon Pacheco **6.00**  ·  Mikel Oyarzabal **1.67**  ·  Takefusa Kubo **2.75**  ·  Yangel Herrera **4.00**  ·  Vasco Silva **19.00**  ·  Luka Sucic **2.30**  ·  Goncalo Guedes **1.95**  ·  Mohamed Diadie **12.00**  ·  Barragan Carlos Soler **2.75**  ·  Vando Felix **7.50**  ·  Alex Marchal **2.75**  ·  Luken Beitia **6.00**
-- **Player to Score or Assist:** Daniel Diaz **1.40**  ·  Juan Alcedo **8.00**  ·  Jon Gorrotxategi **3.00**  ·  Orri Steinn Oskarsson **1.36**  ·  Abdul Abubakari **3.75**  ·  Dany Jean **4.50**  ·  Hugo Perez **13.00**  ·  Job Ochieng **1.67**  ·  Alex Lebarbier **2.38**  ·  Gorka Carrera **1.83**  ·  Kazunari Kita **4.00**  ·  Mamadou Sarr **5.00**  ·  Sergio Gomez **2.05**  ·  Musa Drammeh **3.75**  ·  Arsen Zakharyan **1.80**  ·  Pablo Marin **2.00**  ·  Benat Turrientes **2.05**  ·  Aihen Munoz **3.00**  ·  Jon Martin **4.00**  ·  Hector Fort **2.38**  ·  Luis Quintero **3.75**  ·  Andre Simoes **5.50**  ·  Joao Marques **3.75**  ·  Adama Baradji **4.00**  ·  Jorge Aguirre **3.25**  ·  Jonathan Mutombo **6.50**  ·  Karem Zoabi **4.33**  ·  Amine Oudrhiri **6.00**  ·  Joao Costinha **3.10**  ·  Manuel Pozo **3.50**  ·  Ianique Stopira **11.00**  ·  Javier Vazquez **4.33**  ·  Carneiro David Bruno **7.00**  ·  Nuha Jatta **4.33**  ·  Alejandro Alfaro **7.50**  ·  Feltes Volnei **13.00**  ·  Andre Marco Silva **4.50**  ·  Balbina Rodrigo Guerreiro **6.50**  ·  Sousa Alves Gustavo Rijo **5.50**  ·  David Morgado **4.00**  ·  Daniel Noro **4.33**  ·  Ander Barrenetxea **1.67**  ·  Igor Zubeldia **3.50**  ·  Jon Aramburu **4.33**  ·  Jon Pacheco **3.00**  ·  Mikel Oyarzabal **1.36**  ·  Takefusa Kubo **1.67**  ·  Yangel Herrera **2.38**  ·  Vasco Silva **8.00**  ·  Luka Sucic **1.80**  ·  Goncalo Guedes **1.40**  ·  Mohamed Diadie **7.50**  ·  Barragan Carlos Soler **1.73**  ·  Vando Felix **5.00**  ·  Alex Marchal **1.73**  ·  Luken Beitia **3.00**
+- **Player to Score or Assist:** Daniel Diaz **1.40**  ·  Juan Alcedo **8.50**  ·  Jon Gorrotxategi **3.00**  ·  Orri Steinn Oskarsson **1.36**  ·  Abdul Abubakari **3.75**  ·  Dany Jean **4.50**  ·  Hugo Perez **13.00**  ·  Job Ochieng **1.67**  ·  Alex Lebarbier **2.38**  ·  Gorka Carrera **1.83**  ·  Kazunari Kita **4.00**  ·  Mamadou Sarr **5.00**  ·  Sergio Gomez **2.05**  ·  Musa Drammeh **3.75**  ·  Arsen Zakharyan **1.80**  ·  Pablo Marin **2.00**  ·  Benat Turrientes **2.05**  ·  Aihen Munoz **3.00**  ·  Jon Martin **4.00**  ·  Hector Fort **2.38**  ·  Luis Quintero **3.75**  ·  Andre Simoes **5.50**  ·  Joao Marques **3.75**  ·  Adama Baradji **4.00**  ·  Jorge Aguirre **3.00**  ·  Jonathan Mutombo **6.50**  ·  Karem Zoabi **4.33**  ·  Amine Oudrhiri **6.00**  ·  Joao Costinha **3.10**  ·  Manuel Pozo **3.50**  ·  Ianique Stopira **11.00**  ·  Javier Vazquez **4.33**  ·  Carneiro David Bruno **7.00**  ·  Nuha Jatta **4.33**  ·  Alejandro Alfaro **7.50**  ·  Feltes Volnei **13.00**  ·  Andre Marco Silva **4.50**  ·  Balbina Rodrigo Guerreiro **6.50**  ·  Sousa Alves Gustavo Rijo **5.50**  ·  David Morgado **4.00**  ·  Daniel Noro **4.50**  ·  Ander Barrenetxea **1.67**  ·  Igor Zubeldia **3.50**  ·  Jon Aramburu **4.33**  ·  Jon Pacheco **3.00**  ·  Mikel Oyarzabal **1.36**  ·  Takefusa Kubo **1.67**  ·  Yangel Herrera **2.38**  ·  Vasco Silva **8.50**  ·  Luka Sucic **1.80**  ·  Goncalo Guedes **1.40**  ·  Mohamed Diadie **7.50**  ·  Barragan Carlos Soler **1.73**  ·  Vando Felix **5.00**  ·  Alex Marchal **1.73**  ·  Luken Beitia **3.00**
 
 ## Estadísticas de equipo
 | | Real Sociedad (total) | Real Sociedad en casa | Torreense (total) | Torreense fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 10 | 17 | 8 |
-| Forma (últimos 5) | DDDDD | DDVEV | EDDDV | EEDDV |
-| Balance | 8V 3E 10D | 4V 2E 4D | 4V 5E 8D | 2V 3E 3D |
-| Goles a favor / partido | 1,71 | 1,20 | 1,12 | 1,00 |
-| Goles en contra / partido | 1,90 | 1,80 | 1,59 | 1,25 |
-| Goles a favor 1ª parte | 0,81 | 0,60 | 0,47 | 0,38 |
-| Goles a favor 2ª parte | 0,90 | 0,60 | 0,65 | 0,62 |
-| Goles en contra 1ª parte | 0,52 | 0,60 | 0,53 | 0,25 |
+| Partidos analizados | 21 | 10 | 18 | 8 |
+| Forma (últimos 5) | DDDDD | DDVEV | EEDDD | EEDDV |
+| Balance | 8V 3E 10D | 4V 2E 4D | 4V 6E 8D | 2V 3E 3D |
+| Goles a favor / partido | 1,71 | 1,20 | 1,17 | 1,00 |
+| Goles en contra / partido | 1,90 | 1,80 | 1,61 | 1,25 |
+| Goles a favor 1ª parte | 0,81 | 0,60 | 0,50 | 0,38 |
+| Goles a favor 2ª parte | 0,90 | 0,60 | 0,67 | 0,62 |
+| Goles en contra 1ª parte | 0,52 | 0,60 | 0,56 | 0,25 |
 | Goles en contra 2ª parte | 1,38 | 1,20 | 1,06 | 1,00 |
-| Más de 1,5 goles | 86% | 80% | 71% | 62% |
-| Más de 2,5 goles | 76% | 70% | 65% | 50% |
-| Más de 3,5 goles | 48% | 30% | 35% | 25% |
-| Ambos marcan | 71% | 60% | 59% | 50% |
-| Portería a cero | 14% | 20% | 29% | 38% |
-| Se queda sin marcar | 19% | 30% | 29% | 38% |
+| Más de 1,5 goles | 86% | 80% | 72% | 62% |
+| Más de 2,5 goles | 76% | 70% | 67% | 50% |
+| Más de 3,5 goles | 48% | 30% | 39% | 25% |
+| Ambos marcan | 71% | 60% | 61% | 50% |
+| Portería a cero | 14% | 20% | 28% | 38% |
+| Se queda sin marcar | 19% | 30% | 28% | 38% |
 | xG a favor | 1,51 | 1,30 | 0,83 | 0,79 |
 | xG en contra | 1,90 | 1,28 | 1,77 | 2,11 |
-| Tiros / partido | 15,0 | 14,2 | 9,6 | 10,8 |
-| Tiros a puerta / partido | 5,0 | 4,9 | 3,2 | 3,4 |
-| Tiros recibidos | 14,5 | 11,7 | 18,1 | 19,4 |
-| Tiros a puerta recibidos | 5,4 | 4,5 | 5,6 | 4,4 |
+| Tiros / partido | 15,0 | 14,2 | 10,3 | 10,8 |
+| Tiros a puerta / partido | 5,0 | 4,9 | 3,5 | 3,4 |
+| Tiros recibidos | 14,5 | 11,7 | 17,5 | 19,4 |
+| Tiros a puerta recibidos | 5,4 | 4,5 | 5,4 | 4,4 |
 | Posesión media % | 53 | 52 | 44 | 42 |
-| Córners a favor | 6,3 | 6,4 | 2,9 | 2,9 |
-| Córners en contra | 5,0 | 5,2 | 4,9 | 5,3 |
-| Córners a favor 1ª parte | 3,0 | 3,0 | 1,4 | 1,7 |
-| Córners a favor 2ª parte | 3,3 | 3,4 | 1,5 | 1,1 |
-| Córners totales del partido | 11,4 | 11,6 | 7,9 | 8,1 |
+| Córners a favor | 6,3 | 6,4 | 3,1 | 2,9 |
+| Córners en contra | 5,0 | 5,2 | 5,1 | 5,3 |
+| Córners a favor 1ª parte | 3,0 | 3,0 | 1,3 | 1,7 |
+| Córners a favor 2ª parte | 3,3 | 3,4 | 1,8 | 1,1 |
+| Córners totales del partido | 11,4 | 11,6 | 8,2 | 8,1 |
 | Córners totales 1ª parte | 5,4 | 5,5 | 3,7 | 4,1 |
-| Córners totales 2ª parte | 6,0 | 6,1 | 4,2 | 4,0 |
-| Más de 8,5 córners | 81% | 80% | 53% | 57% |
-| Más de 9,5 córners | 67% | 80% | 53% | 57% |
-| Más de 10,5 córners | 62% | 70% | 33% | 43% |
+| Córners totales 2ª parte | 6,0 | 6,1 | 4,5 | 4,0 |
+| Más de 8,5 córners | 81% | 80% | 56% | 57% |
+| Más de 9,5 córners | 67% | 80% | 56% | 57% |
+| Más de 10,5 córners | 62% | 70% | 38% | 43% |
 | Faltas cometidas | 11,9 | 14,0 | 13,1 | 12,3 |
 | Faltas recibidas | 10,2 | 11,4 | 14,9 | 15,7 |
-| Amarillas propias | 2,1 | 2,0 | 2,1 | 2,0 |
+| Amarillas propias | 2,1 | 2,0 | 2,3 | 2,0 |
 | Amarillas del rival | 2,4 | 2,7 | 2,9 | 3,1 |
-| Rojas / partido | 0,19 | 0,10 | 0,33 | 0,57 |
+| Rojas / partido | 0,19 | 0,10 | 0,31 | 0,57 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Real Sociedad | Recibe Real Sociedad | Tarjetas Real Sociedad | Goles Torreense | Recibe Torreense | Tarjetas Torreense |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 5 | 1 | 2 | 2 | 0 |
-| 16-30' | 8 | 2 | 5 | 4 | 3 | 6 |
-| 31-45' | 5 | 4 | 5 | 2 | 4 | 9 |
+| 16-30' | 8 | 2 | 5 | 5 | 4 | 7 |
+| 31-45' | 5 | 4 | 5 | 2 | 4 | 12 |
 | 46-60' | 6 | 6 | 9 | 4 | 7 | 9 |
-| 61-75' | 7 | 12 | 19 | 1 | 3 | 11 |
-| 76-90' | 6 | 11 | 12 | 6 | 8 | 11 |
+| 61-75' | 7 | 12 | 19 | 1 | 4 | 11 |
+| 76-90' | 6 | 11 | 12 | 7 | 8 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -150,12 +150,12 @@ _Sin precedentes recientes._
 ## Últimos partidos de Torreense
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Segunda Liga | Torreense 2-2 Sporting CP B | casa | 6-7 | 19 (6) - 11 (3) | 5-2 |
 | 2026-11-30 | Segunda Liga | Academica 0-0 Torreense | fuera | 8-7 | 16 (7) - 22 (5) | 1-7 |
 | 2026-11-26 | Europa League | Torreense 1-2 Celtic | casa | 3-7 | 11 (3) - 14 (6) | 3-1 |
 | 2026-11-22 | Taça de Portugal | Torreense 1-3 Benfica | casa | 1-6 | 11 (3) - 24 (8) | 6-2 |
 | 2026-11-09 | Segunda Liga | Torreense 2-3 União de Leiria | casa | 2-4 | 8 (3) - 19 (10) | 1-2 |
 | 2026-11-05 | Europa League | Torreense 3-2 Ararat-Armenia | casa | 4-6 | 12 (5) - 19 (8) | 3-5 |
-| 2026-10-31 | Segunda Liga | Portimonense 0-0 Torreense | fuera | 4-4 | 12 (2) - 11 (2) | 4-3 |
 
 ## Jugadores de Torreense
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

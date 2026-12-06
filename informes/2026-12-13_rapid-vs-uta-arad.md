@@ -1,7 +1,7 @@
 # Rapid – Uta Arad
 **Liga I** · Regular Season - 19 · 13/12/2026 19:30 (hora España) · Superbet Arena - Giulesti
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Rapid (total) | Rapid en casa | Uta Arad (total) | Uta Arad fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 9 | 17 | 9 |
-| Forma (últimos 5) | VVVEV | VVVVV | DDDDV | DDVDD |
-| Balance | 12V 4E 2D | 7V 1E 1D | 5V 3E 9D | 2V 0E 7D |
+| Partidos analizados | 18 | 9 | 18 | 9 |
+| Forma (últimos 5) | VVVEV | VVVVV | VDDDD | DDVDD |
+| Balance | 12V 4E 2D | 7V 1E 1D | 6V 3E 9D | 2V 0E 7D |
 | Goles a favor / partido | 1,83 | 2,11 | 1,06 | 0,78 |
-| Goles en contra / partido | 0,83 | 0,56 | 1,59 | 1,89 |
-| Goles a favor 1ª parte | 0,89 | 1,00 | 0,24 | 0,33 |
-| Goles a favor 2ª parte | 0,94 | 1,11 | 0,82 | 0,44 |
-| Goles en contra 1ª parte | 0,22 | 0,22 | 0,76 | 0,89 |
-| Goles en contra 2ª parte | 0,61 | 0,33 | 0,82 | 1,00 |
-| Más de 1,5 goles | 72% | 78% | 53% | 67% |
-| Más de 2,5 goles | 39% | 44% | 41% | 44% |
-| Más de 3,5 goles | 33% | 33% | 35% | 33% |
-| Ambos marcan | 50% | 44% | 35% | 33% |
-| Portería a cero | 44% | 44% | 29% | 11% |
-| Se queda sin marcar | 11% | 11% | 47% | 56% |
+| Goles en contra / partido | 0,83 | 0,56 | 1,50 | 1,89 |
+| Goles a favor 1ª parte | 0,89 | 1,00 | 0,22 | 0,33 |
+| Goles a favor 2ª parte | 0,94 | 1,11 | 0,83 | 0,44 |
+| Goles en contra 1ª parte | 0,22 | 0,22 | 0,72 | 0,89 |
+| Goles en contra 2ª parte | 0,61 | 0,33 | 0,78 | 1,00 |
+| Más de 1,5 goles | 72% | 78% | 50% | 67% |
+| Más de 2,5 goles | 39% | 44% | 39% | 44% |
+| Más de 3,5 goles | 33% | 33% | 33% | 33% |
+| Ambos marcan | 50% | 44% | 33% | 33% |
+| Portería a cero | 44% | 44% | 33% | 11% |
+| Se queda sin marcar | 11% | 11% | 44% | 56% |
 | xG a favor | 1,52 | 1,64 | 1,60 | 1,26 |
 | xG en contra | 1,28 | 1,14 | 1,50 | 1,82 |
-| Tiros / partido | 15,5 | 18,2 | 15,9 | 13,3 |
-| Tiros a puerta / partido | 5,8 | 7,1 | 4,3 | 3,4 |
-| Tiros recibidos | 14,9 | 13,7 | 12,2 | 14,2 |
-| Tiros a puerta recibidos | 3,6 | 3,0 | 4,5 | 5,4 |
+| Tiros / partido | 15,5 | 18,2 | 16,7 | 13,3 |
+| Tiros a puerta / partido | 5,8 | 7,1 | 4,2 | 3,4 |
+| Tiros recibidos | 14,9 | 13,7 | 11,8 | 14,2 |
+| Tiros a puerta recibidos | 3,6 | 3,0 | 4,3 | 5,4 |
 | Posesión media % | 50 | 52 | 48 | 46 |
-| Córners a favor | 5,4 | 6,6 | 5,2 | 4,6 |
-| Córners en contra | 4,6 | 3,8 | 4,6 | 4,8 |
-| Córners a favor 1ª parte | 2,8 | 3,9 | 2,6 | 2,3 |
-| Córners a favor 2ª parte | 2,6 | 2,7 | 2,6 | 2,2 |
-| Córners totales del partido | 9,9 | 10,3 | 9,8 | 9,3 |
-| Córners totales 1ª parte | 4,8 | 5,6 | 4,9 | 5,0 |
+| Córners a favor | 5,4 | 6,6 | 5,4 | 4,6 |
+| Córners en contra | 4,6 | 3,8 | 4,5 | 4,8 |
+| Córners a favor 1ª parte | 2,8 | 3,9 | 2,7 | 2,3 |
+| Córners a favor 2ª parte | 2,6 | 2,7 | 2,7 | 2,2 |
+| Córners totales del partido | 9,9 | 10,3 | 9,9 | 9,3 |
+| Córners totales 1ª parte | 4,8 | 5,6 | 5,1 | 5,0 |
 | Córners totales 2ª parte | 5,2 | 4,8 | 4,9 | 4,3 |
-| Más de 8,5 córners | 67% | 67% | 65% | 67% |
-| Más de 9,5 córners | 44% | 56% | 47% | 33% |
-| Más de 10,5 córners | 33% | 44% | 41% | 33% |
-| Faltas cometidas | 11,7 | 9,9 | 13,4 | 14,3 |
-| Faltas recibidas | 9,2 | 10,6 | 12,5 | 10,3 |
-| Amarillas propias | 2,3 | 1,9 | 2,3 | 2,3 |
+| Más de 8,5 córners | 67% | 67% | 67% | 67% |
+| Más de 9,5 córners | 44% | 56% | 50% | 33% |
+| Más de 10,5 córners | 33% | 44% | 44% | 33% |
+| Faltas cometidas | 11,7 | 9,9 | 13,2 | 14,3 |
+| Faltas recibidas | 9,2 | 10,6 | 12,9 | 10,3 |
+| Amarillas propias | 2,3 | 1,9 | 2,2 | 2,3 |
 | Amarillas del rival | 2,3 | 2,4 | 1,8 | 1,7 |
-| Rojas / partido | 0,06 | 0,00 | 0,12 | 0,11 |
+| Rojas / partido | 0,06 | 0,00 | 0,11 | 0,11 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Rapid | Recibe Rapid | Tarjetas Rapid | Goles Uta Arad | Recibe Uta Arad | Tarjetas Uta Arad |
 |---|---|---|---|---|---|---|
 | 1-15' | 7 | 2 | 5 | 0 | 2 | 2 |
 | 16-30' | 4 | 2 | 4 | 2 | 6 | 2 |
-| 31-45' | 5 | 0 | 7 | 2 | 5 | 4 |
+| 31-45' | 5 | 0 | 7 | 2 | 5 | 5 |
 | 46-60' | 5 | 4 | 1 | 3 | 4 | 4 |
 | 61-75' | 3 | 3 | 4 | 4 | 5 | 6 |
-| 76-90' | 9 | 4 | 21 | 7 | 5 | 23 |
+| 76-90' | 9 | 4 | 21 | 8 | 5 | 23 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -107,33 +107,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Uta Arad
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Liga I | Uta Arad 1-0 FC Voluntari | casa | 10-2 | 31 (2) - 5 (1) | 1-3 |
 | 2026-11-29 | Liga I | Oţelul 1-0 Uta Arad | fuera | 5-4 | 8 (1) - 10 (4) | 2-1 |
 | 2026-11-22 | Liga I | Uta Arad 2-6 Universitatea Craiova | casa | 3-7 | 5 (4) - 15 (9) | 3-1 |
 | 2026-11-06 | Liga I | Uta Arad 0-1 Petrolul Ploiesti | casa | 4-4 | 27 (4) - 13 (3) | 1-3 |
 | 2026-11-01 | Liga I | Dinamo Bucuresti 2-0 Uta Arad | fuera | 2-7 | 13 (4) - 17 (4) | 3-2 |
 | 2026-10-24 | Liga I | Arges Pitesti 0-1 Uta Arad | fuera | 4-9 | 16 (5) - 14 (3) | 3-4 |
-| 2026-10-18 | Liga I | Uta Arad 1-0 CFR 1907 Cluj | casa | 8-3 | 24 (8) - 6 (1) | 2-2 |
 
 ## Jugadores de Uta Arad
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Roman Alin | M | 17 | 1460 | 0 | 6 | 33 | 1,9 | 16 | 0,9 | 11 | 13 | 0,8 | 2 | 0 |
-| Sota Mino | M | 17 | 1438 | 1 | 0 | 13 | 0,8 | 3 | 0,2 | 28 | 26 | 1,5 | 5 | 1 |
-| Hakim Abdallah | M | 17 | 1345 | 2 | 0 | 25 | 1,5 | 7 | 0,4 | 11 | 23 | 1,4 | 1 | 0 |
-| Peter Ouaneh | D | 14 | 1260 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 9 | 18 | 1,3 | 3 | 0 |
+| Roman Alin | M | 18 | 1550 | 0 | 6 | 36 | 2,0 | 17 | 0,9 | 12 | 15 | 0,8 | 2 | 0 |
+| Sota Mino | M | 18 | 1500 | 1 | 0 | 13 | 0,7 | 3 | 0,2 | 28 | 27 | 1,5 | 5 | 1 |
+| Hakim Abdallah | F | 18 | 1435 | 3 | 0 | 28 | 1,6 | 8 | 0,4 | 12 | 24 | 1,3 | 1 | 0 |
+| Peter Ouaneh | D | 15 | 1350 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 9 | 21 | 1,4 | 3 | 0 |
+| Marius Coman | F | 18 | 1261 | 5 | 0 | 33 | 1,8 | 14 | 0,8 | 25 | 21 | 1,2 | 1 | 0 |
 | Alexandru Benga | D | 14 | 1260 | 0 | 0 | 10 | 0,7 | 0 | 0,0 | 11 | 10 | 0,7 | 4 | 0 |
-| Marius Coman | F | 17 | 1233 | 5 | 0 | 32 | 1,9 | 14 | 0,8 | 25 | 19 | 1,1 | 1 | 0 |
-| Din Alomerovic | D | 13 | 1006 | 0 | 0 | 3 | 0,2 | 2 | 0,2 | 10 | 21 | 1,6 | 3 | 1 |
+| Din Alomerovic | D | 14 | 1096 | 0 | 0 | 5 | 0,4 | 2 | 0,1 | 11 | 22 | 1,6 | 3 | 1 |
 | Márcio Rosa | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| Andrei Dorobanțu | D | 10 | 864 | 2 | 0 | 9 | 0,9 | 3 | 0,3 | 14 | 6 | 0,6 | 1 | 0 |
-| Jayson Papeau | M | 16 | 850 | 1 | 2 | 19 | 1,2 | 2 | 0,1 | 21 | 14 | 0,9 | 4 | 0 |
+| Jayson Papeau | M | 17 | 895 | 1 | 2 | 20 | 1,2 | 2 | 0,1 | 22 | 14 | 0,8 | 4 | 0 |
+| Andrei Dorobanțu | D | 11 | 873 | 2 | 0 | 9 | 0,8 | 3 | 0,3 | 14 | 6 | 0,5 | 1 | 0 |
 | Marinos Tzionis | M | 17 | 827 | 2 | 0 | 19 | 1,1 | 8 | 0,5 | 12 | 15 | 0,9 | 1 | 0 |
 | Dmytro Pospelov | D | 10 | 746 | 0 | 1 | 6 | 0,6 | 2 | 0,2 | 14 | 3 | 0,3 | 5 | 0 |
-| Denis Țăroi | M | 15 | 478 | 1 | 1 | 4 | 0,3 | 2 | 0,1 | 10 | 10 | 0,7 | 1 | 0 |
-| Andrea Padula | D | 9 | 463 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 13 | 4 | 0,4 | 3 | 0 |
-| Omar El Sawy | M | 9 | 441 | 2 | 0 | 12 | 1,3 | 7 | 0,8 | 7 | 6 | 0,7 | 0 | 0 |
-| Antoni Ivanov | D | 8 | 430 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 9 | 1 | 0,1 | 1 | 0 |
+| Denis Țăroi | M | 16 | 556 | 1 | 1 | 8 | 0,5 | 2 | 0,1 | 11 | 13 | 0,8 | 1 | 0 |
+| Omar El Sawy | M | 10 | 526 | 2 | 0 | 14 | 1,4 | 7 | 0,7 | 8 | 9 | 0,9 | 0 | 0 |
+| Antoni Ivanov | D | 9 | 492 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 12 | 2 | 0,2 | 1 | 0 |
+| Andrea Padula | D | 10 | 491 | 1 | 0 | 3 | 0,3 | 1 | 0,1 | 13 | 5 | 0,5 | 3 | 0 |
+| Andrei Gorcea | G | 5 | 450 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | Richard Odada | M | 6 | 380 | 0 | 0 | 5 | 0,8 | 0 | 0,0 | 8 | 2 | 0,3 | 1 | 0 |
-| Andrei Gorcea | G | 4 | 360 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Ismet Sinani | F | 14 | 319 | 1 | 0 | 10 | 0,7 | 4 | 0,3 | 4 | 3 | 0,2 | 0 | 0 |
-| Robert Bădescu | D | 6 | 211 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 3 | 1 | 0,2 | 2 | 0 |
+| Ismet Sinani | F | 15 | 331 | 1 | 0 | 10 | 0,7 | 4 | 0,3 | 4 | 5 | 0,3 | 0 | 0 |
+| Robert Bădescu | D | 7 | 301 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 4 | 1 | 0,1 | 3 | 0 |

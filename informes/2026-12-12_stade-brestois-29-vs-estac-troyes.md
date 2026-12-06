@@ -1,10 +1,10 @@
 # Stade Brestois 29 – Estac Troyes
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Stade Francis-Le-Blé
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:28_
+_Actualizadas: 06/12 21:29_
 
 - **1X2:** 1 **1.83**  ·  X **3.50**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **1.91**
@@ -44,7 +44,7 @@ _Actualizadas: 05/12 21:28_
 - **Win Both Halves:** 1 **5.50**  ·  2 **17.00**
 - **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **4.50**  ·  Away/Yes **8.00**  ·  Home/No **3.25**  ·  Draw/No **11.00**  ·  Away/No **8.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.50**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.30**  ·  Menos de 4 **2.25**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.92**  ·  Menos de 4 **1.88**
 - **Away Player Shots On Target Total:** Hugo Magnetti **67.00**  ·  Kamory Doumbia **29.00**  ·  Kenny Lala **67.00**  ·  Ludovic Ajorque **6.50**  ·  Joseph Nonge **21.00**  ·  Timothee Nkada **12.00**  ·  Kandet Diawara **21.00**  ·  Gautier Lloris **19.00**  ·  Joris Chotard **67.00**  ·  Mama Balde **13.00**  ·  Bradley Locko **81.00**  ·  Luc Zogbe **23.00**  ·  Mamady Diambou **29.00**  ·  Anis Ouzenadji **23.00**  ·  Merwan Ifnaoui **21.00**  ·  Yvann Titi **34.00**  ·  Antoine Mille **29.00**  ·  Noah Edjouma **17.00**  ·  Giovani Versini **17.00**  ·  Alexandre Philiponeau **23.00**  ·  Iron Gomis **26.00**  ·  Enzo Monchatre **15.00**  ·  Lucas Tousart **34.00**  ·  Adrien Monfray **21.00**  ·  Mouhamed Diop **29.00**  ·  Paolo Gozzi **21.00**  ·  Renaud Ripart **8.00**  ·  Ismael Boura **29.00**  ·  Hugo Picard **101.00**  ·  Lucas Maronnier **34.00**  ·  Raphael Le Guen **34.00**  ·  Ibrahim Kante **21.00**  ·  Dermane Karim **19.00**  ·  Justin Bourgault **51.00**
 - **Home Player Shots:** Noah Edjouma - 1 **1.07**  ·  Noah Edjouma - 2 **1.36**  ·  Noah Edjouma - 3 **2.00**  ·  Noah Edjouma - 4 **3.50**  ·  Noah Edjouma - 5 **7.00**  ·  Ludovic Ajorque - 1 **1.02**  ·  Mathis Laine - 1 **1.11**  ·  Pathe Mboup - 1 **1.04**  ·  Mama Balde - 1 **1.04**  ·  Kamory Doumbia - 1 **1.02**  ·  Kenny Lala - 1 **1.57**  ·  Lucas Tousart - 1 **1.18**  ·  Hugo Magnetti - 1 **1.17**  ·  Joseph Nonge - 1 **1.25**  ·  Joris Chotard - 1 **1.28**  ·  Mamady Diambou - 1 **1.57**  ·  Bradley Locko - 1 **1.73**  ·  Evan Mailly - 1 **1.73**  ·  Justin Bourgault - 1 **1.73**  ·  Raphael Le Guen - 1 **1.28**  ·  Luc Zogbe - 1 **1.83**  ·  Ludovic Ajorque - 2 **1.17**  ·  Mathis Laine - 2 **1.50**  ·  Pathe Mboup - 2 **1.22**  ·  Mama Balde - 2 **1.25**  ·  Kamory Doumbia - 2 **1.17**  ·  Kenny Lala - 2 **3.50**  ·  Lucas Tousart - 2 **1.80**  ·  Hugo Magnetti - 2 **1.73**  ·  Joseph Nonge - 2 **2.10**  ·  Joris Chotard - 2 **2.20**  ·  Mamady Diambou - 2 **3.50**  ·  Bradley Locko - 2 **4.33**  ·  Evan Mailly - 2 **4.00**  ·  Justin Bourgault - 2 **4.33**  ·  Raphael Le Guen - 2 **2.20**  ·  Luc Zogbe - 2 **5.00**  ·  Ludovic Ajorque - 3 **1.50**  ·  Mathis Laine - 3 **2.50**  ·  Pathe Mboup - 3 **1.67**  ·  Mama Balde - 3 **1.73**  ·  Kamory Doumbia - 3 **1.53**  ·  Kenny Lala - 3 **10.00**  ·  Lucas Tousart - 3 **3.40**  ·  Hugo Magnetti - 3 **3.25**  ·  Joseph Nonge - 3 **4.33**  ·  Joris Chotard - 3 **4.50**  ·  Mamady Diambou - 3 **10.00**  ·  Bradley Locko - 3 **13.00**  ·  Evan Mailly - 3 **13.00**  ·  Justin Bourgault - 3 **13.00**  ·  Raphael Le Guen - 3 **4.50**  ·  Luc Zogbe - 3 **15.00**  ·  Ludovic Ajorque - 4 **2.10**  ·  Mathis Laine - 4 **4.50**  ·  Pathe Mboup - 4 **2.50**  ·  Mama Balde - 4 **2.75**  ·  Kamory Doumbia - 4 **2.20**  ·  Kenny Lala - 4 **21.00**  ·  Lucas Tousart - 4 **7.00**  ·  Hugo Magnetti - 4 **6.50**  ·  Joseph Nonge - 4 **10.00**  ·  Joris Chotard - 4 **11.00**  ·  Ludovic Ajorque - 5 **3.50**  ·  Mathis Laine - 5 **10.00**  ·  Pathe Mboup - 5 **4.33**  ·  Mama Balde - 5 **5.00**  ·  Kamory Doumbia - 5 **3.75**  ·  Lucas Tousart - 5 **15.00**  ·  Ludovic Ajorque - 6 **6.00**  ·  Mathis Laine - 6 **19.00**  ·  Pathe Mboup - 6 **8.00**  ·  Mama Balde - 6 **10.00**  ·  Kamory Doumbia - 6 **6.50**  ·  Ludovic Ajorque - 7 **11.00**  ·  Pathe Mboup - 7 **17.00**  ·  Raphael Le Guen - 4 **11.00**  ·  Noah Edjouma - 6 **15.00**  ·  Mamady Diambou - 4 **21.00**  ·  Djylian N'Guessan - 1 **1.07**  ·  Giovani Versini - 1 **1.07**  ·  Gautier Lloris - 1 **1.57**  ·  Djylian N'Guessan - 2 **1.36**  ·  Giovani Versini - 2 **1.36**  ·  Gautier Lloris - 2 **3.50**  ·  Djylian N'Guessan - 3 **2.00**  ·  Giovani Versini - 3 **2.00**  ·  Gautier Lloris - 3 **10.00**  ·  Djylian N'Guessan - 4 **3.50**  ·  Giovani Versini - 4 **3.50**  ·  Djylian N'Guessan - 5 **7.00**  ·  Giovani Versini - 5 **7.00**  ·  Hugo Magnetti - 5 **15.00**  ·  Djylian N'Guessan - 6 **15.00**  ·  Giovani Versini - 6 **15.00**  ·  Djylian N'Guessan - 7 **21.00**  ·  Mama Balde - 7 **19.00**  ·  Gautier Lloris - 4 **21.00**  ·  Giovani Versini - 7 **21.00**  ·  Ludovic Ajorque - 8 **21.00**  ·  Kamory Doumbia - 7 **13.00**  ·  Kamory Doumbia - 8 **21.00**  ·  Enzo Monchatre - 1 **1.05**  ·  Ibrahim Kante - 1 **1.07**  ·  Enzo Monchatre - 2 **1.28**  ·  Ibrahim Kante - 2 **1.36**  ·  Enzo Monchatre - 3 **1.83**  ·  Ibrahim Kante - 3 **2.00**  ·  Enzo Monchatre - 4 **3.00**  ·  Ibrahim Kante - 4 **3.50**  ·  Enzo Monchatre - 5 **5.50**  ·  Ibrahim Kante - 5 **6.50**  ·  Joseph Nonge - 5 **21.00**  ·  Raphael Le Guen - 5 **21.00**  ·  Enzo Monchatre - 6 **11.00**  ·  Ibrahim Kante - 6 **13.00**  ·  Enzo Monchatre - 7 **21.00**  ·  Ibrahim Kante - 7 **21.00**  ·  Noah Edjouma - 7 **21.00**  ·  Joris Chotard - 5 **21.00**
 - **Away Player Shots:** Renaud Ripart - 1 **1.06**  ·  Kandet Diawara - 1 **1.18**  ·  Hugo Picard - 1 **1.25**  ·  Noah Donkor - 1 **1.40**  ·  Iron Gomis - 1 **1.44**  ·  Antoine Mille - 1 **1.57**  ·  Mouhamed Diop - 1 **1.57**  ·  Yacouba Kone - 1 **1.57**  ·  Anis Ouzenadji - 1 **1.62**  ·  Christ Batola - 1 **1.14**  ·  Alexandre Philiponeau - 1 **1.73**  ·  Dermane Karim - 1 **1.20**  ·  Idrissa Soukouna - 1 **1.83**  ·  Ismael Boura - 1 **1.83**  ·  Lucas Maronnier - 1 **1.83**  ·  Yvann Titi - 1 **1.83**  ·  Adrien Monfray - 1 **2.25**  ·  Junior Diaz - 1 **2.38**  ·  Paolo Gozzi - 1 **2.38**  ·  Renaud Ripart - 2 **1.33**  ·  Kandet Diawara - 2 **1.80**  ·  Hugo Picard - 2 **2.10**  ·  Noah Donkor - 2 **2.62**  ·  Iron Gomis - 2 **3.00**  ·  Antoine Mille - 2 **3.50**  ·  Mouhamed Diop - 2 **3.50**  ·  Yacouba Kone - 2 **3.50**  ·  Anis Ouzenadji - 2 **3.75**  ·  Christ Batola - 2 **1.62**  ·  Alexandre Philiponeau - 2 **4.33**  ·  Dermane Karim - 2 **1.83**  ·  Idrissa Soukouna - 2 **5.00**  ·  Ismael Boura - 2 **5.00**  ·  Lucas Maronnier - 2 **5.00**  ·  Yvann Titi - 2 **5.00**  ·  Adrien Monfray - 2 **8.00**  ·  Junior Diaz - 2 **8.00**  ·  Paolo Gozzi - 2 **8.00**  ·  Renaud Ripart - 3 **1.91**  ·  Kandet Diawara - 3 **3.40**  ·  Hugo Picard - 3 **4.33**  ·  Noah Donkor - 3 **6.00**  ·  Iron Gomis - 3 **7.00**  ·  Antoine Mille - 3 **10.00**  ·  Mouhamed Diop - 3 **10.00**  ·  Yacouba Kone - 3 **10.00**  ·  Anis Ouzenadji - 3 **11.00**  ·  Christ Batola - 3 **2.75**  ·  Alexandre Philiponeau - 3 **13.00**  ·  Dermane Karim - 3 **3.75**  ·  Idrissa Soukouna - 3 **15.00**  ·  Ismael Boura - 3 **15.00**  ·  Lucas Maronnier - 3 **15.00**  ·  Yvann Titi - 3 **15.00**  ·  Adrien Monfray - 3 **21.00**  ·  Renaud Ripart - 4 **3.40**  ·  Kandet Diawara - 4 **7.00**  ·  Hugo Picard - 4 **10.00**  ·  Noah Donkor - 4 **15.00**  ·  Iron Gomis - 4 **19.00**  ·  Antoine Mille - 4 **21.00**  ·  Mouhamed Diop - 4 **21.00**  ·  Yacouba Kone - 4 **21.00**  ·  Renaud Ripart - 5 **6.00**  ·  Kandet Diawara - 5 **15.00**  ·  Renaud Ripart - 6 **13.00**  ·  Timothee Nkada - 1 **1.11**  ·  Timothee Nkada - 2 **1.53**  ·  Timothee Nkada - 3 **2.50**  ·  Timothee Nkada - 4 **4.50**  ·  Timothee Nkada - 5 **10.00**  ·  Timothee Nkada - 6 **21.00**  ·  Jeremy Le Douaron - 1 **1.14**  ·  Jeremy Le Douaron - 2 **1.62**  ·  Jeremy Le Douaron - 3 **2.75**  ·  Jeremy Le Douaron - 4 **5.50**  ·  Jeremy Le Douaron - 5 **13.00**  ·  Jeremy Le Douaron - 6 **21.00**  ·  Junior Diaz - 3 **21.00**  ·  Paolo Gozzi - 3 **21.00**  ·  Anis Ouzenadji - 4 **21.00**  ·  Christ Batola - 4 **5.50**  ·  Dermane Karim - 4 **8.00**  ·  Hugo Picard - 5 **21.00**  ·  Renaud Ripart - 7 **21.00**  ·  Dermane Karim - 5 **19.00**  ·  Lassana Simakha - 1 **2.38**  ·  Lassana Simakha - 2 **8.00**  ·  Lassana Simakha - 3 **21.00**  ·  Christ Batola - 5 **13.00**  ·  Christ Batola - 6 **21.00**  ·  Merwan Ifnaoui - 1 **1.20**  ·  Merwan Ifnaoui - 2 **1.83**  ·  Merwan Ifnaoui - 3 **3.75**  ·  Merwan Ifnaoui - 4 **8.00**  ·  Merwan Ifnaoui - 5 **19.00**
@@ -54,41 +54,41 @@ _Actualizadas: 05/12 21:28_
 ## Estadísticas de equipo
 | | Stade Brestois 29 (total) | Stade Brestois 29 en casa | Estac Troyes (total) | Estac Troyes fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 6 | 12 | 6 |
-| Forma (últimos 5) | VVVVD | VVDVD | DVDVE | DDEDD |
-| Balance | 6V 3E 3D | 3V 1E 2D | 3V 2E 7D | 1V 1E 4D |
-| Goles a favor / partido | 1,67 | 1,83 | 0,92 | 0,50 |
-| Goles en contra / partido | 1,00 | 1,00 | 1,83 | 1,67 |
-| Goles a favor 1ª parte | 1,08 | 1,33 | 0,58 | 0,50 |
-| Goles a favor 2ª parte | 0,58 | 0,50 | 0,33 | 0,00 |
-| Goles en contra 1ª parte | 0,25 | 0,33 | 0,83 | 0,83 |
-| Goles en contra 2ª parte | 0,75 | 0,67 | 1,00 | 0,83 |
-| Más de 1,5 goles | 75% | 67% | 75% | 67% |
-| Más de 2,5 goles | 50% | 50% | 42% | 33% |
-| Más de 3,5 goles | 25% | 33% | 33% | 17% |
-| Ambos marcan | 58% | 50% | 42% | 33% |
-| Portería a cero | 33% | 33% | 25% | 17% |
-| Se queda sin marcar | 8% | 17% | 50% | 67% |
-| xG a favor | 1,95 | 2,37 | 1,33 | 0,92 |
-| xG en contra | 1,35 | 1,13 | 1,59 | 1,79 |
-| Tiros / partido | 16,2 | 17,5 | 13,5 | 11,0 |
-| Tiros a puerta / partido | 5,2 | 6,0 | 3,5 | 1,8 |
-| Tiros recibidos | 12,6 | 11,2 | 11,3 | 13,2 |
-| Tiros a puerta recibidos | 3,9 | 4,0 | 4,4 | 5,3 |
-| Posesión media % | 43 | 44 | 39 | 36 |
-| Córners a favor | 3,7 | 3,5 | 5,9 | 5,2 |
-| Córners en contra | 5,3 | 4,8 | 2,8 | 3,8 |
-| Córners a favor 1ª parte | 1,7 | 1,7 | 3,0 | 3,0 |
-| Córners a favor 2ª parte | 2,0 | 1,8 | 2,9 | 2,2 |
-| Córners totales del partido | 9,0 | 8,3 | 8,8 | 9,0 |
-| Córners totales 1ª parte | 4,3 | 4,5 | 5,0 | 5,5 |
-| Córners totales 2ª parte | 4,7 | 3,8 | 3,8 | 3,5 |
-| Más de 8,5 córners | 75% | 67% | 42% | 33% |
-| Más de 9,5 córners | 42% | 17% | 33% | 33% |
-| Más de 10,5 córners | 17% | 0% | 25% | 33% |
-| Faltas cometidas | 14,2 | 12,3 | 12,6 | 12,7 |
-| Faltas recibidas | 13,4 | 12,5 | 13,8 | 12,0 |
-| Amarillas propias | 1,4 | 1,7 | 1,7 | 1,0 |
+| Partidos analizados | 13 | 6 | 13 | 6 |
+| Forma (últimos 5) | DVVVV | VVDVD | DDVDV | DDEDD |
+| Balance | 6V 3E 4D | 3V 1E 2D | 3V 2E 8D | 1V 1E 4D |
+| Goles a favor / partido | 1,77 | 1,83 | 0,92 | 0,50 |
+| Goles en contra / partido | 1,23 | 1,00 | 1,85 | 1,67 |
+| Goles a favor 1ª parte | 1,08 | 1,33 | 0,54 | 0,50 |
+| Goles a favor 2ª parte | 0,69 | 0,50 | 0,38 | 0,00 |
+| Goles en contra 1ª parte | 0,38 | 0,33 | 0,85 | 0,83 |
+| Goles en contra 2ª parte | 0,85 | 0,67 | 1,00 | 0,83 |
+| Más de 1,5 goles | 77% | 67% | 77% | 67% |
+| Más de 2,5 goles | 54% | 50% | 46% | 33% |
+| Más de 3,5 goles | 31% | 33% | 31% | 17% |
+| Ambos marcan | 62% | 50% | 46% | 33% |
+| Portería a cero | 31% | 33% | 23% | 17% |
+| Se queda sin marcar | 8% | 17% | 46% | 67% |
+| xG a favor | 1,91 | 2,37 | 1,34 | 0,92 |
+| xG en contra | 1,38 | 1,13 | 1,58 | 1,79 |
+| Tiros / partido | 15,8 | 17,5 | 13,7 | 11,0 |
+| Tiros a puerta / partido | 5,0 | 6,0 | 3,6 | 1,8 |
+| Tiros recibidos | 13,0 | 11,2 | 11,2 | 13,2 |
+| Tiros a puerta recibidos | 4,2 | 4,0 | 4,4 | 5,3 |
+| Posesión media % | 42 | 44 | 39 | 36 |
+| Córners a favor | 3,6 | 3,5 | 6,0 | 5,2 |
+| Córners en contra | 5,2 | 4,8 | 2,7 | 3,8 |
+| Córners a favor 1ª parte | 1,5 | 1,7 | 2,8 | 3,0 |
+| Córners a favor 2ª parte | 2,1 | 1,8 | 3,2 | 2,2 |
+| Córners totales del partido | 8,8 | 8,3 | 8,7 | 9,0 |
+| Córners totales 1ª parte | 4,2 | 4,5 | 4,8 | 5,5 |
+| Córners totales 2ª parte | 4,7 | 3,8 | 3,9 | 3,5 |
+| Más de 8,5 córners | 69% | 67% | 38% | 33% |
+| Más de 9,5 córners | 38% | 17% | 31% | 33% |
+| Más de 10,5 córners | 15% | 0% | 23% | 33% |
+| Faltas cometidas | 13,8 | 12,3 | 12,5 | 12,7 |
+| Faltas recibidas | 13,4 | 12,5 | 13,9 | 12,0 |
+| Amarillas propias | 1,4 | 1,7 | 1,6 | 1,0 |
 | Amarillas del rival | 2,0 | 2,7 | 2,0 | 2,0 |
 | Rojas / partido | 0,00 | 0,00 | 0,00 | 0,00 |
 
@@ -96,11 +96,11 @@ _Actualizadas: 05/12 21:28_
 | Tramo | Goles Stade Brestois 29 | Recibe Stade Brestois 29 | Tarjetas Stade Brestois 29 | Goles Estac Troyes | Recibe Estac Troyes | Tarjetas Estac Troyes |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 2 | 2 | 1 | 3 | 0 |
-| 16-30' | 7 | 0 | 2 | 4 | 1 | 2 |
-| 31-45' | 2 | 1 | 5 | 2 | 6 | 5 |
-| 46-60' | 2 | 3 | 2 | 0 | 5 | 3 |
-| 61-75' | 2 | 3 | 3 | 2 | 2 | 3 |
-| 76-90' | 3 | 3 | 4 | 2 | 5 | 7 |
+| 16-30' | 8 | 0 | 2 | 4 | 2 | 2 |
+| 31-45' | 2 | 3 | 5 | 2 | 6 | 5 |
+| 46-60' | 2 | 3 | 2 | 0 | 6 | 3 |
+| 61-75' | 2 | 4 | 3 | 3 | 2 | 3 |
+| 76-90' | 5 | 4 | 5 | 2 | 5 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -118,32 +118,32 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Stade Brestois 29
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Ligue 1 | Rennes 4-3 Stade Brestois 29 | fuera | 3-4 | 11 (3) - 18 (8) | 1-2 |
 | 2026-11-27 | Ligue 1 | Stade Brestois 29 1-0 Paris FC | casa | 3-5 | 17 (3) - 18 (8) | 2-3 |
 | 2026-11-21 | Ligue 1 | Strasbourg 0-1 Stade Brestois 29 | fuera | 1-8 | 16 (2) - 15 (5) | 1-3 |
 | 2026-11-08 | Ligue 1 | Stade Brestois 29 2-0 Lyon | casa | 1-8 | 13 (6) - 10 (2) | 1-2 |
 | 2026-11-02 | Ligue 1 | Lorient 0-2 Stade Brestois 29 | fuera | 2-8 | 12 (4) - 15 (0) | 1-1 |
 | 2026-10-23 | Ligue 1 | Stade Brestois 29 1-2 Nice | casa | 3-7 | 13 (7) - 9 (2) | 3-5 |
-| 2026-10-17 | Ligue 1 | Lille 1-1 Stade Brestois 29 | fuera | 2-5 | 8 (2) - 17 (5) | 2-1 |
 
 ## Jugadores de Stade Brestois 29
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| E. Selvik | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 1 | 0 |
-| B. Locko | D | 12 | 1078 | 0 | 0 | 5 | 0,4 | 0 | 0,0 | 9 | 18 | 1,5 | 3 | 0 |
-| L. Ajorque | F | 12 | 1072 | 5 | 1 | 31 | 2,6 | 13 | 1,1 | 27 | 17 | 1,4 | 4 | 0 |
-| J. Chotard | M | 12 | 1043 | 0 | 2 | 10 | 0,8 | 2 | 0,2 | 12 | 8 | 0,7 | 0 | 0 |
-| G. Lloris | D | 11 | 971 | 0 | 1 | 6 | 0,5 | 2 | 0,2 | 7 | 7 | 0,6 | 0 | 0 |
-| H. Magnetti | M | 11 | 897 | 0 | 2 | 9 | 0,8 | 2 | 0,2 | 14 | 10 | 0,9 | 0 | 0 |
-| P. Mboup | M | 12 | 880 | 2 | 1 | 30 | 2,5 | 14 | 1,2 | 30 | 16 | 1,3 | 1 | 0 |
-| K. Doumbia | M | 11 | 870 | 4 | 3 | 16 | 1,5 | 7 | 0,6 | 12 | 20 | 1,8 | 4 | 0 |
-| K. Lala | D | 11 | 859 | 1 | 0 | 7 | 0,6 | 3 | 0,3 | 6 | 9 | 0,8 | 1 | 0 |
-| L. Tousart | D | 12 | 772 | 1 | 0 | 6 | 0,5 | 5 | 0,4 | 6 | 7 | 0,6 | 2 | 0 |
-| Mama Baldé | F | 11 | 484 | 2 | 1 | 10 | 0,9 | 3 | 0,3 | 11 | 6 | 0,5 | 1 | 0 |
+| E. Selvik | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 1 | 0 |
+| L. Ajorque | F | 13 | 1162 | 6 | 2 | 35 | 2,7 | 14 | 1,1 | 32 | 18 | 1,4 | 5 | 0 |
+| B. Locko | D | 13 | 1159 | 0 | 0 | 5 | 0,4 | 0 | 0,0 | 10 | 20 | 1,5 | 3 | 0 |
+| J. Chotard | M | 13 | 1118 | 0 | 2 | 10 | 0,8 | 2 | 0,2 | 12 | 8 | 0,6 | 0 | 0 |
+| G. Lloris | D | 12 | 1061 | 1 | 1 | 8 | 0,7 | 3 | 0,2 | 7 | 8 | 0,7 | 0 | 0 |
+| H. Magnetti | M | 12 | 987 | 0 | 2 | 9 | 0,8 | 2 | 0,2 | 14 | 12 | 1,0 | 0 | 0 |
+| K. Doumbia | M | 12 | 960 | 4 | 3 | 17 | 1,4 | 7 | 0,6 | 14 | 21 | 1,8 | 4 | 0 |
+| P. Mboup | M | 13 | 925 | 2 | 1 | 31 | 2,4 | 14 | 1,1 | 31 | 16 | 1,2 | 1 | 0 |
+| K. Lala | D | 12 | 868 | 1 | 0 | 7 | 0,6 | 3 | 0,2 | 6 | 9 | 0,8 | 1 | 0 |
+| L. Tousart | D | 13 | 862 | 1 | 0 | 6 | 0,5 | 5 | 0,4 | 6 | 7 | 0,5 | 2 | 0 |
+| Mama Baldé | F | 12 | 529 | 2 | 1 | 11 | 0,9 | 3 | 0,2 | 11 | 6 | 0,5 | 1 | 0 |
 | Raphaël Le Guen | D | 5 | 450 | 0 | 0 | 9 | 1,8 | 0 | 0,0 | 2 | 1 | 0,2 | 0 | 0 |
-| J. Nonge Boende | M | 9 | 291 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 8 | 11 | 1,2 | 0 | 0 |
-| N. Edjouma | M | 7 | 270 | 3 | 0 | 12 | 1,7 | 6 | 0,9 | 3 | 7 | 1,0 | 0 | 0 |
-| G. Versini | F | 7 | 231 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 5 | 4 | 0,6 | 0 | 0 |
-| L. Zogbe | D | 3 | 221 | 1 | 0 | 2 | 0,7 | 1 | 0,3 | 6 | 3 | 1,0 | 0 | 0 |
+| L. Zogbe | D | 4 | 311 | 1 | 1 | 2 | 0,5 | 1 | 0,2 | 6 | 4 | 1,0 | 0 | 0 |
+| J. Nonge Boende | M | 10 | 306 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 8 | 11 | 1,1 | 0 | 0 |
+| G. Versini | M | 8 | 298 | 1 | 1 | 2 | 0,2 | 1 | 0,1 | 5 | 6 | 0,8 | 0 | 0 |
+| N. Edjouma | F | 8 | 293 | 3 | 0 | 13 | 1,6 | 6 | 0,8 | 3 | 9 | 1,1 | 0 | 0 |
 | M. Diambou | M | 9 | 191 | 0 | 1 | 7 | 0,8 | 2 | 0,2 | 5 | 2 | 0,2 | 0 | 0 |
 | Romain Del Castillo | M | 2 | 138 | 1 | 0 | 1 | 0,5 | 1 | 0,5 | 3 | 1 | 0,5 | 0 | 0 |
 | Ibrahim Yayiya Kante | F | 3 | 36 | 0 | 0 | 3 | 1,0 | 1 | 0,3 | 2 | 2 | 0,7 | 0 | 0 |
@@ -152,33 +152,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Estac Troyes
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Ligue 1 | Estac Troyes 1-2 Lyon | casa | 7-1 | 16 (5) - 9 (4) | 1-2 |
 | 2026-11-28 | Ligue 1 | Nice 4-1 Estac Troyes | fuera | 7-7 | 12 (2) - 17 (7) | 0-1 |
 | 2026-11-20 | Ligue 1 | Estac Troyes 3-1 Le Havre | casa | 7-0 | 19 (7) - 7 (2) | 2-3 |
 | 2026-11-07 | Ligue 1 | Paris Saint Germain 1-0 Estac Troyes | fuera | 1-6 | 8 (3) - 15 (7) | 2-1 |
 | 2026-10-31 | Ligue 1 | Estac Troyes 2-0 Le Mans | casa | 4-2 | 14 (8) - 3 (1) | 3-4 |
 | 2026-10-25 | Ligue 1 | Toulouse 0-0 Estac Troyes | fuera | 2-4 | 8 (0) - 7 (3) | 2-6 |
-| 2026-10-17 | Ligue 1 | Estac Troyes 1-3 Lens | casa | 6-4 | 12 (5) - 13 (3) | 2-2 |
 
 ## Jugadores de Estac Troyes
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| A. Monfray | D | 12 | 1080 | 0 | 0 | 8 | 0,7 | 2 | 0,2 | 5 | 7 | 0,6 | 0 | 0 |
-| M. Diop | M | 12 | 987 | 2 | 0 | 14 | 1,2 | 3 | 0,2 | 9 | 20 | 1,7 | 1 | 0 |
-| A. Mille | M | 12 | 983 | 3 | 1 | 15 | 1,2 | 5 | 0,4 | 26 | 10 | 0,8 | 3 | 0 |
-| M. Diaz | D | 10 | 900 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 14 | 5 | 0,5 | 5 | 0 |
-| D. Karim | M | 11 | 891 | 0 | 0 | 7 | 0,6 | 2 | 0,2 | 21 | 13 | 1,2 | 2 | 0 |
-| L. Maronnier | D | 11 | 812 | 1 | 0 | 4 | 0,4 | 1 | 0,1 | 11 | 9 | 0,8 | 1 | 0 |
-| M. Ifnaoui | M | 9 | 721 | 0 | 0 | 5 | 0,6 | 0 | 0,0 | 1 | 10 | 1,1 | 0 | 0 |
-| R. Ripart | F | 12 | 644 | 2 | 0 | 20 | 1,7 | 9 | 0,8 | 9 | 16 | 1,3 | 1 | 0 |
-| A. Ouzenadji | D | 7 | 630 | 0 | 2 | 2 | 0,3 | 0 | 0,0 | 5 | 19 | 2,7 | 0 | 0 |
+| A. Monfray | D | 13 | 1170 | 0 | 0 | 8 | 0,6 | 2 | 0,2 | 6 | 7 | 0,5 | 0 | 0 |
+| M. Diop | M | 13 | 1077 | 2 | 0 | 19 | 1,5 | 6 | 0,5 | 11 | 21 | 1,6 | 1 | 0 |
+| A. Mille | M | 13 | 1073 | 3 | 1 | 17 | 1,3 | 6 | 0,5 | 30 | 10 | 0,8 | 3 | 0 |
+| M. Diaz | D | 11 | 990 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 15 | 8 | 0,7 | 5 | 0 |
+| D. Karim | M | 12 | 981 | 0 | 0 | 8 | 0,7 | 2 | 0,2 | 23 | 14 | 1,2 | 3 | 0 |
+| L. Maronnier | D | 12 | 902 | 2 | 0 | 6 | 0,5 | 2 | 0,2 | 11 | 10 | 0,8 | 1 | 0 |
+| M. Ifnaoui | M | 10 | 804 | 0 | 0 | 6 | 0,6 | 0 | 0,0 | 1 | 12 | 1,2 | 0 | 0 |
+| A. Ouzenadji | D | 8 | 696 | 0 | 3 | 2 | 0,2 | 0 | 0,0 | 5 | 21 | 2,6 | 0 | 0 |
+| K. Diawara | M | 13 | 670 | 0 | 3 | 9 | 0,7 | 4 | 0,3 | 5 | 12 | 0,9 | 0 | 0 |
+| R. Ripart | F | 13 | 666 | 2 | 0 | 20 | 1,5 | 9 | 0,7 | 9 | 16 | 1,2 | 1 | 0 |
 | Patrick Beach | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,1 | 1 | 0 |
-| K. Diawara | M | 12 | 609 | 0 | 3 | 8 | 0,7 | 4 | 0,3 | 5 | 11 | 0,9 | 0 | 0 |
+| H. Konaté | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
 | J. Le Douaron | F | 10 | 485 | 1 | 0 | 16 | 1,6 | 4 | 0,4 | 11 | 14 | 1,4 | 1 | 0 |
-| H. Konaté | G | 5 | 450 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
-| H. Picard | M | 10 | 402 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 5 | 3 | 0,3 | 0 | 0 |
+| H. Picard | M | 11 | 431 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 5 | 4 | 0,4 | 0 | 0 |
 | I. Gomis | M | 11 | 378 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 9 | 7 | 0,6 | 1 | 0 |
+| T. Nkada | F | 10 | 359 | 1 | 1 | 14 | 1,4 | 4 | 0,4 | 4 | 6 | 0,6 | 1 | 0 |
 | P. Gozzi | D | 4 | 310 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 4 | 2 | 0,5 | 1 | 0 |
-| T. Nkada | F | 9 | 298 | 1 | 1 | 12 | 1,3 | 4 | 0,4 | 3 | 4 | 0,4 | 1 | 0 |
-| I. Boura | D | 4 | 277 | 1 | 0 | 4 | 1,0 | 3 | 0,8 | 3 | 0 | 0,0 | 2 | 0 |
+| I. Boura | D | 5 | 301 | 1 | 0 | 4 | 0,8 | 3 | 0,6 | 3 | 0 | 0,0 | 2 | 0 |
 | Noah Donkor | D | 5 | 177 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 5 | 2 | 0,4 | 0 | 0 |
 | Y. Titi | D | 3 | 117 | 0 | 0 | 3 | 1,0 | 0 | 0,0 | 1 | 1 | 0,3 | 0 | 0 |

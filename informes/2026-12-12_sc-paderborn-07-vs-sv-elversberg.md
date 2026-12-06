@@ -1,10 +1,10 @@
 # SC Paderborn 07 – SV Elversberg
 **Bundesliga** · Regular Season - 13 · 12/12/2026 15:30 (hora España) · Home Deluxe Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:27_
+_Actualizadas: 06/12 21:29_
 
 - **1X2:** 1 **2.15**  ·  X **3.70**  ·  2 **2.90**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.67**
@@ -34,6 +34,7 @@ _Actualizadas: 05/12 21:27_
 - **Córners más/menos:**
     - 10: más **1.80** · menos **2.00**
     - 10,5: más **2.00** · menos **1.73**
+- **Córners 1X2:** 1 **1.91**  ·  X **8.00**  ·  2 **2.10**
 - **1X2 descanso:** 1 **2.62**  ·  X **2.50**  ·  2 **3.25**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**
@@ -47,6 +48,10 @@ _Actualizadas: 05/12 21:27_
 - **Win Both Halves:** 1 **6.50**  ·  2 **10.00**
 - **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.75**  ·  Home/No **5.00**  ·  Draw/No **19.00**  ·  Away/No **7.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.67**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.40**
+- **Home Corners Over/Under:**
+    - 5,5: más **2.10** · menos **1.67**
+- **Away Corners Over/Under:**
+    - 4,5: más **1.73** · menos **2.00**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.95**  ·  Más de 4.5 **1.80**  ·  Menos de 4.5 **2.00**
 - **Away Player Shots On Target Total:** Ruben Muller **29.00**  ·  Felix Keidel **51.00**  ·  Tom Baack **19.00**  ·  Nicholas Mickelson **51.00**  ·  Deniz Zeitler **13.00**  ·  Jonah Sticker **41.00**  ·  Luca Schnellbacher **11.00**  ·  Stefano Marino **9.50**  ·  Luca Pfeiffer **9.00**  ·  Steffen Tigges **8.00**  ·  Noel Futkeu **11.00**  ·  Lukas Petkov **21.00**  ·  Frederik Schmahl **51.00**  ·  Florian Le Joncour **17.00**  ·  Lukas Pinckert **17.00**  ·  Maximilian Rohr **26.00**  ·  Jano Ter Horst **34.00**  ·  Amara Conde **51.00**  ·  Lasse Gunther **81.00**  ·  Maurice Krattenmacher **23.00**  ·  Laurin Ulrich **51.00**  ·  Rayan Philippe **23.00**  ·  Sven Michel **19.00**  ·  Sebastian Klaas **29.00**  ·  Felix Gotze **15.00**  ·  Raphael Obermair **51.00**  ·  Mattes Hansen **41.00**  ·  Santiago Castaneda **51.00**  ·  Tjark Scheller **15.00**  ·  Laurin Curda **13.00**  ·  Marcel Hoffmeier **101.00**  ·  Jan Gyamerah **41.00**  ·  Luca Sirch **126.00**  ·  Lukasz Poreba **51.00**  ·  Niklas Mohr **15.00**  ·  Raif Adam **15.00**  ·  Tom Zimmerschied **34.00**  ·  Francis-Ikechukwu Onyeka **19.00**  ·  Clemens Lippmann **29.00**  ·  Nyamekye Awortwie Grant **17.00**  ·  Marvin Pieringer **8.50**  ·  Gabriel Vidovic **13.00**  ·  Noah Darvich **13.00**  ·  Cole Campbell **34.00**  ·  David Mokwa **8.00**  ·  Oliver Batista Meier **29.00**  ·  Luka Djuric **17.00**
 - **Home Player Shots:** Rayan Philippe - 1 **1.01**  ·  Rayan Philippe - 2 **1.11**  ·  Rayan Philippe - 3 **1.33**  ·  Rayan Philippe - 4 **1.83**  ·  Rayan Philippe - 5 **2.75**  ·  Marvin Pieringer - 1 **1.03**  ·  Stefano Marino - 1 **1.03**  ·  Steffen Tigges - 1 **1.05**  ·  Sven Michel - 1 **1.05**  ·  Deniz Zeitler - 1 **1.07**  ·  Sebastian Klaas - 1 **1.07**  ·  Laurin Curda - 1 **1.11**  ·  Laurin Ulrich - 1 **1.25**  ·  Luka Djuric - 1 **1.20**  ·  Oliver Batista Meier - 1 **1.07**  ·  Ruben Muller - 1 **1.20**  ·  Clemens Lippmann - 1 **1.33**  ·  Jonah Sticker - 1 **1.53**  ·  Raphael Obermair - 1 **1.33**  ·  Santiago Castaneda - 1 **1.53**  ·  Jano Ter Horst - 1 **1.53**  ·  Tom Baack - 1 **1.53**  ·  Felix Gotze - 1 **1.73**  ·  Mattes Hansen - 1 **1.73**  ·  Tjark Scheller - 1 **1.73**  ·  Marcel Hoffmeier - 1 **1.83**  ·  Nyamekye Awortwie Grant - 1 **1.83**  ·  Marvin Pieringer - 2 **1.20**  ·  Stefano Marino - 2 **1.20**  ·  Steffen Tigges - 2 **1.25**  ·  Sven Michel - 2 **1.30**  ·  Deniz Zeitler - 2 **1.36**  ·  Gabriel Vidovic - 2 **1.06**  ·  Sebastian Klaas - 2 **1.36**  ·  Laurin Curda - 2 **1.53**  ·  Laurin Ulrich - 2 **2.10**  ·  Luka Djuric - 2 **1.83**  ·  Oliver Batista Meier - 2 **1.36**  ·  Ruben Muller - 2 **1.83**  ·  Clemens Lippmann - 2 **2.38**  ·  Jonah Sticker - 2 **3.40**  ·  Raphael Obermair - 2 **2.38**  ·  Santiago Castaneda - 2 **3.40**  ·  Jano Ter Horst - 2 **3.40**  ·  Tom Baack - 2 **3.40**  ·  Felix Gotze - 2 **4.33**  ·  Mattes Hansen - 2 **4.33**  ·  Tjark Scheller - 2 **4.33**  ·  Marcel Hoffmeier - 2 **5.00**  ·  Nyamekye Awortwie Grant - 2 **5.00**  ·  Marvin Pieringer - 3 **1.57**  ·  Stefano Marino - 3 **1.57**  ·  Steffen Tigges - 3 **1.73**  ·  Sven Michel - 3 **1.83**  ·  Deniz Zeitler - 3 **2.00**  ·  Gabriel Vidovic - 3 **1.22**  ·  Sebastian Klaas - 3 **2.00**  ·  Laurin Curda - 3 **2.50**  ·  Laurin Ulrich - 3 **4.33**  ·  Luka Djuric - 3 **3.75**  ·  Oliver Batista Meier - 3 **2.00**  ·  Ruben Muller - 3 **3.75**  ·  Clemens Lippmann - 3 **5.50**  ·  Jonah Sticker - 3 **9.00**  ·  Raphael Obermair - 3 **5.50**  ·  Santiago Castaneda - 3 **9.00**  ·  Jano Ter Horst - 3 **9.00**  ·  Tom Baack - 3 **9.00**  ·  Felix Gotze - 3 **13.00**  ·  Mattes Hansen - 3 **13.00**  ·  Tjark Scheller - 3 **13.00**  ·  Marcel Hoffmeier - 3 **15.00**  ·  Nyamekye Awortwie Grant - 3 **15.00**  ·  Marvin Pieringer - 4 **2.38**  ·  Stefano Marino - 4 **2.38**  ·  Steffen Tigges - 4 **2.75**  ·  Sven Michel - 4 **3.00**  ·  Deniz Zeitler - 4 **3.50**  ·  Gabriel Vidovic - 4 **1.53**  ·  Sebastian Klaas - 4 **3.50**  ·  Laurin Curda - 4 **4.50**  ·  Laurin Ulrich - 4 **10.00**  ·  Luka Djuric - 4 **8.00**  ·  Oliver Batista Meier - 4 **3.50**  ·  Ruben Muller - 4 **8.00**  ·  Marvin Pieringer - 5 **4.00**  ·  Stefano Marino - 5 **4.00**  ·  Steffen Tigges - 5 **5.00**  ·  Sven Michel - 5 **5.50**  ·  Deniz Zeitler - 5 **7.00**  ·  Gabriel Vidovic - 5 **2.10**  ·  Sebastian Klaas - 5 **7.00**  ·  Marvin Pieringer - 6 **8.00**  ·  Stefano Marino - 6 **8.00**  ·  Steffen Tigges - 6 **10.00**  ·  Rayan Philippe - 6 **4.50**  ·  Jano Ter Horst - 4 **21.00**  ·  Jonah Sticker - 4 **21.00**  ·  Raphael Obermair - 4 **13.00**  ·  Clemens Lippmann - 4 **13.00**  ·  Tom Baack - 4 **21.00**  ·  Oliver Batista Meier - 5 **7.00**  ·  Laurin Ulrich - 5 **21.00**  ·  Laurin Curda - 5 **10.00**  ·  Luka Djuric - 5 **19.00**  ·  Sven Michel - 6 **11.00**  ·  Deniz Zeitler - 6 **13.00**  ·  Oliver Batista Meier - 6 **13.00**  ·  Sven Michel - 7 **21.00**  ·  Deniz Zeitler - 7 **21.00**  ·  Rayan Philippe - 7 **8.00**  ·  Stefano Marino - 7 **15.00**  ·  Steffen Tigges - 7 **19.00**  ·  Santiago Castaneda - 4 **21.00**  ·  Niklas Mohr - 1 **1.33**  ·  Niklas Mohr - 2 **2.38**  ·  Niklas Mohr - 3 **5.50**  ·  Gabriel Vidovic - 6 **3.40**  ·  Niklas Mohr - 4 **13.00**  ·  Sebastian Klaas - 6 **13.00**  ·  Gabriel Vidovic - 7 **5.50**  ·  Marvin Pieringer - 7 **15.00**  ·  Gabriel Vidovic - 8 **10.00**  ·  Rayan Philippe - 8 **15.00**  ·  Ruben Muller - 5 **19.00**  ·  Gabriel Vidovic - 9 **17.00**  ·  Laurin Curda - 6 **21.00**  ·  Sebastian Klaas - 7 **21.00**  ·  Marvin Pieringer - 8 **21.00**  ·  Stefano Marino - 8 **21.00**  ·  Rayan Philippe - 9 **21.00**  ·  Oliver Batista Meier - 7 **21.00**
@@ -57,53 +62,53 @@ _Actualizadas: 05/12 21:27_
 ## Estadísticas de equipo
 | | SC Paderborn 07 (total) | SC Paderborn 07 en casa | SV Elversberg (total) | SV Elversberg fuera |
 |---|---|---|---|---|
-| Partidos analizados | 14 | 7 | 13 | 7 |
-| Forma (últimos 5) | DVDEE | VEDVD | DDDVD | DDDDE |
-| Balance | 4V 4E 6D | 3V 1E 3D | 5V 1E 7D | 2V 1E 4D |
-| Goles a favor / partido | 1,43 | 2,00 | 1,54 | 1,14 |
-| Goles en contra / partido | 1,43 | 1,14 | 2,08 | 2,29 |
-| Goles a favor 1ª parte | 0,71 | 0,86 | 0,77 | 0,29 |
-| Goles a favor 2ª parte | 0,71 | 1,14 | 0,77 | 0,86 |
-| Goles en contra 1ª parte | 0,50 | 0,43 | 0,62 | 0,71 |
-| Goles en contra 2ª parte | 0,93 | 0,71 | 1,46 | 1,57 |
-| Más de 1,5 goles | 57% | 57% | 77% | 71% |
-| Más de 2,5 goles | 50% | 43% | 69% | 71% |
-| Más de 3,5 goles | 43% | 43% | 54% | 57% |
-| Ambos marcan | 36% | 43% | 54% | 43% |
-| Portería a cero | 21% | 14% | 8% | 14% |
-| Se queda sin marcar | 57% | 43% | 46% | 57% |
-| xG a favor | 1,51 | 1,89 | 1,46 | 1,29 |
-| xG en contra | 2,02 | 1,71 | 1,89 | 1,91 |
-| Tiros / partido | 15,2 | 17,0 | 13,5 | 13,1 |
-| Tiros a puerta / partido | 4,6 | 5,6 | 4,8 | 4,7 |
-| Tiros recibidos | 16,5 | 15,4 | 17,3 | 17,3 |
+| Partidos analizados | 14 | 7 | 14 | 7 |
+| Forma (últimos 5) | DVDEE | VEDVD | VDDDV | DDDDE |
+| Balance | 4V 4E 6D | 3V 1E 3D | 6V 1E 7D | 2V 1E 4D |
+| Goles a favor / partido | 1,43 | 2,00 | 1,79 | 1,14 |
+| Goles en contra / partido | 1,43 | 1,14 | 2,07 | 2,29 |
+| Goles a favor 1ª parte | 0,71 | 0,86 | 0,93 | 0,29 |
+| Goles a favor 2ª parte | 0,71 | 1,14 | 0,86 | 0,86 |
+| Goles en contra 1ª parte | 0,50 | 0,43 | 0,57 | 0,71 |
+| Goles en contra 2ª parte | 0,93 | 0,71 | 1,50 | 1,57 |
+| Más de 1,5 goles | 57% | 57% | 79% | 71% |
+| Más de 2,5 goles | 50% | 43% | 71% | 71% |
+| Más de 3,5 goles | 43% | 43% | 57% | 57% |
+| Ambos marcan | 36% | 43% | 57% | 43% |
+| Portería a cero | 21% | 14% | 7% | 14% |
+| Se queda sin marcar | 57% | 43% | 43% | 57% |
+| xG a favor | 1,51 | 1,89 | 1,65 | 1,29 |
+| xG en contra | 2,02 | 1,71 | 1,98 | 1,91 |
+| Tiros / partido | 15,2 | 17,0 | 14,3 | 13,1 |
+| Tiros a puerta / partido | 4,6 | 5,6 | 5,1 | 4,7 |
+| Tiros recibidos | 16,5 | 15,4 | 17,6 | 17,3 |
 | Tiros a puerta recibidos | 5,6 | 3,9 | 4,4 | 4,9 |
-| Posesión media % | 49 | 50 | 51 | 53 |
+| Posesión media % | 49 | 50 | 50 | 53 |
 | Córners a favor | 4,5 | 4,6 | 5,8 | 5,1 |
-| Córners en contra | 5,9 | 4,6 | 6,3 | 6,0 |
-| Córners a favor 1ª parte | 2,8 | 3,3 | 3,5 | 2,4 |
-| Córners a favor 2ª parte | 1,7 | 1,3 | 2,3 | 2,7 |
+| Córners en contra | 5,9 | 4,6 | 6,4 | 6,0 |
+| Córners a favor 1ª parte | 2,8 | 3,3 | 3,3 | 2,4 |
+| Córners a favor 2ª parte | 1,7 | 1,3 | 2,5 | 2,7 |
 | Córners totales del partido | 10,4 | 9,1 | 12,1 | 11,1 |
-| Córners totales 1ª parte | 4,9 | 5,0 | 6,6 | 5,0 |
-| Córners totales 2ª parte | 5,4 | 4,1 | 5,5 | 6,1 |
-| Más de 8,5 córners | 79% | 71% | 69% | 71% |
-| Más de 9,5 córners | 64% | 43% | 69% | 71% |
-| Más de 10,5 córners | 50% | 29% | 54% | 43% |
-| Faltas cometidas | 9,9 | 10,6 | 11,5 | 10,9 |
-| Faltas recibidas | 11,1 | 12,0 | 12,2 | 11,7 |
-| Amarillas propias | 1,2 | 1,0 | 1,4 | 1,1 |
+| Córners totales 1ª parte | 4,9 | 5,0 | 6,4 | 5,0 |
+| Córners totales 2ª parte | 5,4 | 4,1 | 5,7 | 6,1 |
+| Más de 8,5 córners | 79% | 71% | 71% | 71% |
+| Más de 9,5 córners | 64% | 43% | 71% | 71% |
+| Más de 10,5 córners | 50% | 29% | 57% | 43% |
+| Faltas cometidas | 9,9 | 10,6 | 11,6 | 10,9 |
+| Faltas recibidas | 11,1 | 12,0 | 12,1 | 11,7 |
+| Amarillas propias | 1,2 | 1,0 | 1,5 | 1,1 |
 | Amarillas del rival | 1,5 | 1,6 | 1,9 | 1,7 |
 | Rojas / partido | 0,07 | 0,14 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles SC Paderborn 07 | Recibe SC Paderborn 07 | Tarjetas SC Paderborn 07 | Goles SV Elversberg | Recibe SV Elversberg | Tarjetas SV Elversberg |
 |---|---|---|---|---|---|---|
-| 1-15' | 0 | 3 | 1 | 5 | 3 | 1 |
-| 16-30' | 5 | 3 | 1 | 3 | 2 | 2 |
-| 31-45' | 5 | 1 | 6 | 2 | 3 | 2 |
+| 1-15' | 0 | 3 | 1 | 6 | 3 | 1 |
+| 16-30' | 5 | 3 | 1 | 4 | 2 | 2 |
+| 31-45' | 5 | 1 | 6 | 3 | 3 | 2 |
 | 46-60' | 2 | 6 | 2 | 1 | 5 | 2 |
-| 61-75' | 5 | 2 | 2 | 2 | 6 | 6 |
-| 76-90' | 3 | 5 | 6 | 7 | 9 | 6 |
+| 61-75' | 5 | 2 | 2 | 3 | 7 | 8 |
+| 76-90' | 3 | 5 | 6 | 8 | 10 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -155,33 +160,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de SV Elversberg
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Bundesliga | SV Elversberg 5-2 VfB Stuttgart | casa | 6-7 | 24 (10) - 21 (4) | 3-2 |
 | 2026-11-28 | Bundesliga | 1. FC Köln 5-0 SV Elversberg | fuera | 10-5 | 24 (6) - 19 (6) | 1-1 |
 | 2026-11-21 | Bundesliga | SV Elversberg 0-1 SC Freiburg | casa | 5-3 | 10 (2) - 9 (1) | 0-3 |
 | 2026-11-07 | Bundesliga | Borussia Dortmund 2-1 SV Elversberg | fuera | 6-6 | 16 (7) - 19 (6) | 1-3 |
 | 2026-10-30 | Bundesliga | SV Elversberg 4-1 FSV Mainz 05 | casa | 5-11 | 13 (6) - 10 (2) | 0-3 |
 | 2026-10-27 | DFB-Pokal | SV Elversberg 0-2 SV Darmstadt 98 | casa | 18-2 | 26 (6) - 7 (2) | 1-2 |
-| 2026-10-24 | Bundesliga | RB Leipzig 4-0 SV Elversberg | fuera | 6-4 | 5 (1) - 13 (6) | 1-1 |
 
 ## Jugadores de SV Elversberg
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| N. Kristof | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,4 | 2 | 0 |
-| L. Petkov | M | 13 | 1161 | 2 | 2 | 30 | 2,3 | 10 | 0,8 | 15 | 17 | 1,3 | 0 | 0 |
-| Ł. Poręba | M | 13 | 1144 | 0 | 0 | 9 | 0,7 | 1 | 0,1 | 18 | 11 | 0,8 | 0 | 0 |
-| M. Rohr | D | 12 | 1071 | 1 | 0 | 7 | 0,6 | 1 | 0,1 | 8 | 16 | 1,3 | 2 | 0 |
-| L. Günther | D | 13 | 1070 | 1 | 0 | 6 | 0,5 | 4 | 0,3 | 8 | 10 | 0,8 | 3 | 0 |
-| F. Keidel | M | 13 | 1066 | 2 | 3 | 10 | 0,8 | 3 | 0,2 | 16 | 8 | 0,6 | 4 | 0 |
-| L. Pinckert | D | 12 | 1027 | 0 | 1 | 5 | 0,4 | 0 | 0,0 | 9 | 9 | 0,8 | 1 | 0 |
-| D. Mokwa | F | 13 | 856 | 2 | 1 | 17 | 1,3 | 6 | 0,5 | 15 | 6 | 0,5 | 0 | 0 |
+| N. Kristof | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,4 | 2 | 0 |
+| L. Petkov | M | 14 | 1248 | 2 | 3 | 36 | 2,6 | 12 | 0,9 | 18 | 20 | 1,4 | 0 | 0 |
+| Ł. Poręba | M | 14 | 1234 | 0 | 0 | 9 | 0,6 | 1 | 0,1 | 19 | 13 | 0,9 | 1 | 0 |
+| M. Rohr | D | 13 | 1161 | 1 | 0 | 8 | 0,6 | 1 | 0,1 | 8 | 17 | 1,3 | 2 | 0 |
+| L. Günther | D | 14 | 1160 | 2 | 0 | 7 | 0,5 | 5 | 0,4 | 9 | 10 | 0,7 | 4 | 0 |
+| F. Keidel | M | 14 | 1153 | 2 | 3 | 11 | 0,8 | 3 | 0,2 | 16 | 9 | 0,6 | 4 | 0 |
+| L. Pinckert | D | 13 | 1117 | 0 | 1 | 6 | 0,5 | 0 | 0,0 | 10 | 9 | 0,7 | 1 | 0 |
+| D. Mokwa | F | 14 | 870 | 2 | 1 | 17 | 1,2 | 6 | 0,4 | 16 | 6 | 0,4 | 0 | 0 |
 | J. Gyamerah | D | 9 | 609 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 10 | 4 | 0,4 | 0 | 0 |
+| L. Sirch | D | 13 | 606 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 6 | 3 | 0,2 | 0 | 0 |
 | William Cole Campbell | F | 12 | 596 | 2 | 0 | 17 | 1,4 | 12 | 1,0 | 9 | 12 | 1,0 | 1 | 0 |
-| M. Krattenmacher | M | 12 | 566 | 4 | 1 | 15 | 1,2 | 8 | 0,7 | 13 | 31 | 2,6 | 1 | 0 |
-| L. Sirch | D | 12 | 516 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 3 | 0,2 | 0 | 0 |
-| Francis-Ikechukwu Onyeka | M | 11 | 478 | 3 | 1 | 15 | 1,4 | 8 | 0,7 | 9 | 5 | 0,5 | 1 | 0 |
-| Noah Darvich | M | 6 | 328 | 0 | 1 | 4 | 0,7 | 1 | 0,2 | 3 | 3 | 0,5 | 1 | 0 |
-| N. Futkeu | F | 9 | 250 | 1 | 1 | 5 | 0,6 | 1 | 0,1 | 4 | 5 | 0,6 | 0 | 0 |
+| M. Krattenmacher | M | 13 | 589 | 5 | 2 | 18 | 1,4 | 10 | 0,8 | 13 | 32 | 2,5 | 1 | 0 |
+| Francis-Ikechukwu Onyeka | M | 12 | 553 | 4 | 1 | 19 | 1,6 | 11 | 0,9 | 11 | 5 | 0,4 | 2 | 0 |
+| Noah Darvich | M | 7 | 343 | 0 | 1 | 5 | 0,7 | 1 | 0,1 | 3 | 4 | 0,6 | 1 | 0 |
+| N. Futkeu | F | 10 | 326 | 3 | 1 | 9 | 0,9 | 3 | 0,3 | 5 | 5 | 0,5 | 0 | 0 |
 | F. Schmahl | M | 6 | 249 | 1 | 0 | 3 | 0,5 | 2 | 0,3 | 2 | 2 | 0,3 | 1 | 0 |
 | F. Le Joncour | D | 4 | 234 | 0 | 1 | 4 | 1,0 | 1 | 0,2 | 0 | 0 | 0,0 | 0 | 0 |
-| A. Condé | M | 6 | 147 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 1 | 3 | 0,5 | 1 | 0 |
+| A. Condé | M | 7 | 150 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 1 | 3 | 0,4 | 1 | 0 |
+| T. Zimmerschied | M | 3 | 142 | 0 | 0 | 2 | 0,7 | 0 | 0,0 | 1 | 3 | 1,0 | 0 | 0 |
 | L. Schnellbacher | M | 5 | 123 | 1 | 0 | 3 | 0,6 | 2 | 0,4 | 3 | 1 | 0,2 | 0 | 0 |
-| N. Mickelson | D | 6 | 91 | 0 | 1 | 1 | 0,2 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |

@@ -1,10 +1,10 @@
 # Riga – Atalanta
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Skonto stadions
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:25_
+_Actualizadas: 06/12 21:28_
 
 - **1X2:** 1 **4.50**  ·  X **4.33**  ·  2 **1.62**
 - **Doble oportunidad:** 1X **2.25**  ·  12 **1.20**  ·  X2 **1.18**
@@ -31,7 +31,7 @@ _Actualizadas: 05/12 15:25_
     - 3,5: más **5.50** · menos **1.14**
     - 4,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **2.00** · menos **1.80**
+    - 9,5: más **1.91** · menos **1.80**
 - **1X2 descanso:** 1 **4.75**  ·  X **2.50**  ·  2 **2.10**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
@@ -52,53 +52,53 @@ _Actualizadas: 05/12 15:25_
 ## Estadísticas de equipo
 | | Riga (total) | Riga en casa | Atalanta (total) | Atalanta fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 6 | 19 | 9 |
-| Forma (últimos 5) | DEEEV | EEVVV | VVEVE | VVVED |
-| Balance | 5V 5E 2D | 4V 2E 0D | 8V 5E 6D | 4V 1E 4D |
-| Goles a favor / partido | 1,50 | 2,17 | 1,63 | 1,33 |
-| Goles en contra / partido | 1,25 | 1,17 | 1,63 | 1,56 |
-| Goles a favor 1ª parte | 0,58 | 0,83 | 0,79 | 0,33 |
-| Goles a favor 2ª parte | 0,92 | 1,33 | 0,84 | 1,00 |
-| Goles en contra 1ª parte | 0,33 | 0,33 | 0,68 | 0,67 |
-| Goles en contra 2ª parte | 0,92 | 0,83 | 0,95 | 0,89 |
-| Más de 1,5 goles | 83% | 83% | 79% | 78% |
-| Más de 2,5 goles | 33% | 50% | 63% | 56% |
-| Más de 3,5 goles | 25% | 33% | 37% | 33% |
-| Ambos marcan | 67% | 83% | 63% | 56% |
-| Portería a cero | 17% | 17% | 21% | 22% |
-| Se queda sin marcar | 25% | 0% | 21% | 22% |
-| xG a favor | 1,52 | 1,81 | 1,81 | 1,35 |
-| xG en contra | 1,49 | 1,02 | 1,77 | 1,92 |
-| Tiros / partido | 15,9 | 18,2 | 14,6 | 12,4 |
-| Tiros a puerta / partido | 4,9 | 5,8 | 5,5 | 4,0 |
-| Tiros recibidos | 10,6 | 9,0 | 16,2 | 19,7 |
-| Tiros a puerta recibidos | 3,4 | 2,6 | 5,4 | 5,8 |
-| Posesión media % | 54 | 59 | 51 | 48 |
-| Córners a favor | 6,1 | 6,4 | 4,7 | 3,9 |
-| Córners en contra | 4,2 | 2,2 | 5,5 | 7,1 |
-| Córners a favor 1ª parte | 1,5 | 1,2 | 2,1 | 1,4 |
+| Partidos analizados | 12 | 6 | 20 | 10 |
+| Forma (últimos 5) | DEEEV | EEVVV | EVVEV | EVVVE |
+| Balance | 5V 5E 2D | 4V 2E 0D | 8V 6E 6D | 4V 2E 4D |
+| Goles a favor / partido | 1,50 | 2,17 | 1,65 | 1,40 |
+| Goles en contra / partido | 1,25 | 1,17 | 1,65 | 1,60 |
+| Goles a favor 1ª parte | 0,58 | 0,83 | 0,85 | 0,50 |
+| Goles a favor 2ª parte | 0,92 | 1,33 | 0,80 | 0,90 |
+| Goles en contra 1ª parte | 0,33 | 0,33 | 0,70 | 0,70 |
+| Goles en contra 2ª parte | 0,92 | 0,83 | 0,95 | 0,90 |
+| Más de 1,5 goles | 83% | 83% | 80% | 80% |
+| Más de 2,5 goles | 33% | 50% | 65% | 60% |
+| Más de 3,5 goles | 25% | 33% | 40% | 40% |
+| Ambos marcan | 67% | 83% | 65% | 60% |
+| Portería a cero | 17% | 17% | 20% | 20% |
+| Se queda sin marcar | 25% | 0% | 20% | 20% |
+| xG a favor | 1,52 | 1,81 | 1,83 | 1,42 |
+| xG en contra | 1,49 | 1,02 | 1,74 | 1,83 |
+| Tiros / partido | 15,9 | 18,2 | 14,6 | 12,6 |
+| Tiros a puerta / partido | 4,9 | 5,8 | 5,6 | 4,4 |
+| Tiros recibidos | 10,6 | 9,0 | 16,1 | 19,2 |
+| Tiros a puerta recibidos | 3,4 | 2,6 | 5,4 | 5,7 |
+| Posesión media % | 54 | 59 | 51 | 47 |
+| Córners a favor | 6,1 | 6,4 | 4,7 | 3,8 |
+| Córners en contra | 4,2 | 2,2 | 5,6 | 7,2 |
+| Córners a favor 1ª parte | 1,5 | 1,2 | 2,0 | 1,4 |
 | Córners a favor 2ª parte | 3,2 | 3,4 | 2,6 | 2,4 |
 | Córners totales del partido | 10,3 | 8,6 | 10,2 | 11,0 |
-| Córners totales 1ª parte | 2,4 | 2,2 | 5,3 | 5,6 |
-| Córners totales 2ª parte | 5,5 | 4,6 | 4,9 | 5,4 |
-| Más de 8,5 córners | 80% | 80% | 68% | 89% |
-| Más de 9,5 córners | 60% | 40% | 58% | 67% |
-| Más de 10,5 córners | 40% | 0% | 47% | 44% |
-| Faltas cometidas | 13,1 | 13,2 | 10,4 | 10,4 |
-| Faltas recibidas | 10,8 | 12,5 | 10,4 | 10,1 |
-| Amarillas propias | 1,9 | 2,2 | 1,2 | 1,6 |
-| Amarillas del rival | 2,1 | 3,0 | 1,8 | 2,3 |
-| Rojas / partido | 0,40 | 0,20 | 0,11 | 0,11 |
+| Córners totales 1ª parte | 2,4 | 2,2 | 5,2 | 5,4 |
+| Córners totales 2ª parte | 5,5 | 4,6 | 5,0 | 5,6 |
+| Más de 8,5 córners | 80% | 80% | 70% | 90% |
+| Más de 9,5 córners | 60% | 40% | 60% | 70% |
+| Más de 10,5 córners | 40% | 0% | 50% | 50% |
+| Faltas cometidas | 13,1 | 13,2 | 10,6 | 10,7 |
+| Faltas recibidas | 10,8 | 12,5 | 10,3 | 10,0 |
+| Amarillas propias | 1,9 | 2,2 | 1,4 | 1,8 |
+| Amarillas del rival | 2,1 | 3,0 | 1,8 | 2,2 |
+| Rojas / partido | 0,40 | 0,20 | 0,10 | 0,10 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Riga | Recibe Riga | Tarjetas Riga | Goles Atalanta | Recibe Atalanta | Tarjetas Atalanta |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 1 | 0 | 7 | 2 | 1 |
-| 16-30' | 1 | 3 | 4 | 2 | 7 | 2 |
-| 31-45' | 3 | 0 | 5 | 6 | 4 | 3 |
-| 46-60' | 1 | 3 | 6 | 3 | 8 | 4 |
-| 61-75' | 1 | 6 | 8 | 5 | 2 | 5 |
-| 76-90' | 9 | 2 | 6 | 8 | 8 | 10 |
+| 1-15' | 3 | 1 | 0 | 7 | 2 | 2 |
+| 16-30' | 1 | 3 | 4 | 4 | 7 | 2 |
+| 31-45' | 3 | 0 | 5 | 6 | 5 | 3 |
+| 46-60' | 1 | 3 | 6 | 3 | 9 | 4 |
+| 61-75' | 1 | 6 | 8 | 5 | 2 | 6 |
+| 76-90' | 9 | 2 | 6 | 8 | 8 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -145,33 +145,33 @@ _Sin precedentes recientes._
 ## Últimos partidos de Atalanta
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Serie A | Lazio 2-2 Atalanta | fuera | 3-8 | 14 (8) - 15 (5) | 4-1 |
 | 2026-11-30 | Serie A | Lecce 1-2 Atalanta | fuera | 2-10 | 8 (4) - 20 (8) | 1-3 |
 | 2026-11-26 | Conference League | Borac Banja Luka 2-3 Atalanta | fuera | 6-4 | 22 (7) - 13 (2) | 2-2 |
 | 2026-11-22 | Serie A | Atalanta 4-4 Inter | casa | 5-6 | 15 (10) - 16 (6) | 2-1 |
 | 2026-11-08 | Serie A | Monza 0-1 Atalanta | fuera | 2-7 | 13 (7) - 22 (7) | 2-4 |
 | 2026-11-05 | Conference League | Atalanta 1-1 Kairat Almaty | casa | 9-2 | 16 (7) - 7 (3) | 3-4 |
-| 2026-11-02 | Serie A | Atalanta 0-3 Parma | casa | 8-5 | 20 (6) - 6 (3) | 0-0 |
 
 ## Jugadores de Atalanta
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | M. Carnesecchi | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| Éderson | M | 19 | 1381 | 2 | 0 | 17 | 0,9 | 11 | 0,6 | 24 | 21 | 1,1 | 3 | 0 |
-| G. Scalvini | D | 15 | 1259 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 15 | 5 | 0,3 | 1 | 0 |
-| C. De Ketelaere | M | 18 | 1227 | 3 | 4 | 24 | 1,3 | 9 | 0,5 | 10 | 15 | 0,8 | 1 | 0 |
-| D. Zappacosta | D | 15 | 1114 | 1 | 1 | 9 | 0,6 | 4 | 0,3 | 9 | 2 | 0,1 | 1 | 0 |
-| N. Krstović | F | 18 | 1060 | 10 | 2 | 46 | 2,6 | 22 | 1,2 | 21 | 17 | 0,9 | 1 | 0 |
-| N. Zalewski | M | 17 | 1038 | 1 | 7 | 12 | 0,7 | 6 | 0,4 | 13 | 31 | 1,8 | 1 | 0 |
+| Éderson | M | 20 | 1403 | 2 | 0 | 17 | 0,8 | 11 | 0,6 | 25 | 21 | 1,1 | 3 | 0 |
+| G. Scalvini | D | 16 | 1349 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 16 | 5 | 0,3 | 1 | 0 |
+| C. De Ketelaere | M | 19 | 1286 | 3 | 4 | 26 | 1,4 | 10 | 0,5 | 11 | 16 | 0,8 | 1 | 0 |
+| D. Zappacosta | D | 16 | 1204 | 1 | 1 | 10 | 0,6 | 5 | 0,3 | 12 | 2 | 0,1 | 2 | 0 |
+| N. Krstović | F | 19 | 1150 | 11 | 2 | 49 | 2,6 | 24 | 1,3 | 21 | 21 | 1,1 | 1 | 0 |
+| N. Zalewski | M | 18 | 1106 | 1 | 7 | 15 | 0,8 | 8 | 0,4 | 15 | 32 | 1,8 | 1 | 0 |
+| R. Bellanova | D | 14 | 1021 | 0 | 3 | 1 | 0,1 | 0 | 0,0 | 6 | 7 | 0,5 | 1 | 0 |
+| Mario Pasalic | M | 18 | 973 | 0 | 0 | 13 | 0,7 | 5 | 0,3 | 5 | 4 | 0,2 | 1 | 0 |
+| E. Elmas | M | 16 | 971 | 4 | 2 | 16 | 1,0 | 8 | 0,5 | 9 | 3 | 0,2 | 1 | 1 |
 | L. Bernasconi | D | 15 | 932 | 0 | 0 | 3 | 0,2 | 2 | 0,1 | 3 | 1 | 0,1 | 0 | 0 |
-| R. Bellanova | D | 13 | 931 | 0 | 2 | 1 | 0,1 | 0 | 0,0 | 6 | 6 | 0,5 | 1 | 0 |
-| E. Elmas | M | 15 | 888 | 4 | 2 | 16 | 1,1 | 8 | 0,5 | 9 | 3 | 0,2 | 1 | 1 |
-| Mario Pasalic | M | 17 | 883 | 0 | 0 | 11 | 0,6 | 4 | 0,2 | 5 | 4 | 0,2 | 1 | 0 |
-| G. Gaetano | M | 13 | 810 | 1 | 1 | 8 | 0,6 | 3 | 0,2 | 10 | 11 | 0,8 | 1 | 1 |
+| G. Gaetano | M | 14 | 817 | 1 | 1 | 8 | 0,6 | 3 | 0,2 | 10 | 11 | 0,8 | 1 | 1 |
+| T. Kristensen | D | 10 | 778 | 0 | 0 | 7 | 0,7 | 2 | 0,2 | 8 | 1 | 0,1 | 2 | 0 |
 | S. Kolašinac | D | 12 | 732 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 6 | 4 | 0,3 | 0 | 0 |
-| J. Rowe | F | 13 | 695 | 0 | 1 | 19 | 1,5 | 9 | 0,7 | 11 | 28 | 2,2 | 1 | 0 |
-| T. Kristensen | D | 9 | 688 | 0 | 0 | 7 | 0,8 | 2 | 0,2 | 6 | 1 | 0,1 | 1 | 0 |
+| J. Rowe | F | 14 | 726 | 0 | 1 | 21 | 1,5 | 9 | 0,6 | 13 | 28 | 2,0 | 2 | 0 |
 | G. Scamacca | F | 14 | 658 | 3 | 0 | 16 | 1,1 | 9 | 0,6 | 10 | 12 | 0,9 | 1 | 0 |
 | Lazar Samardžić | M | 14 | 636 | 1 | 0 | 15 | 1,1 | 3 | 0,2 | 10 | 4 | 0,3 | 1 | 0 |
+| F. Kessié | M | 9 | 559 | 3 | 0 | 12 | 1,3 | 6 | 0,7 | 10 | 5 | 0,6 | 2 | 0 |
 | Odilon Kossounou | D | 6 | 540 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 1 | 2 | 0,3 | 0 | 0 |
 | R. ObriÄ | D | 7 | 530 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 7 | 4 | 0,6 | 3 | 0 |
-| F. Kessié | M | 8 | 476 | 2 | 0 | 11 | 1,4 | 5 | 0,6 | 9 | 4 | 0,5 | 1 | 0 |

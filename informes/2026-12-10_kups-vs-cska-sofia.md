@@ -1,10 +1,10 @@
 # KuPS – CSKA Sofia
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Tammelan Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:25_
+_Actualizadas: 06/12 21:28_
 
 - **1X2:** 1 **4.50**  ·  X **3.60**  ·  2 **1.73**
 - **Doble oportunidad:** 1X **2.05**  ·  12 **1.28**  ·  X2 **1.18**
@@ -30,7 +30,7 @@ _Actualizadas: 05/12 15:25_
     - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.90** · menos **1.90**
 - **1X2 descanso:** 1 **4.33**  ·  X **2.30**  ·  2 **2.40**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**

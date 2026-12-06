@@ -1,10 +1,10 @@
 # Utrecht – Fortuna Sittard
 **Eredivisie** · Regular Season - 16 · 12/12/2026 16:30 (hora España) · Stadion Galgenwaard
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:28_
+_Actualizadas: 06/12 21:29_
 
 - **1X2:** 1 **1.85**  ·  X **3.80**  ·  2 **3.70**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.25**  ·  X2 **1.91**
@@ -51,41 +51,41 @@ _Actualizadas: 05/12 21:28_
 ## Estadísticas de equipo
 | | Utrecht (total) | Utrecht en casa | Fortuna Sittard (total) | Fortuna Sittard fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 7 | 17 | 8 |
-| Forma (últimos 5) | VVDDD | DDEVE | EVDVE | VEEEV |
-| Balance | 6V 3E 7D | 1V 2E 4D | 7V 7E 3D | 4V 4E 0D |
-| Goles a favor / partido | 2,06 | 1,86 | 1,47 | 1,88 |
-| Goles en contra / partido | 2,62 | 3,00 | 1,41 | 1,38 |
-| Goles a favor 1ª parte | 0,56 | 0,14 | 0,65 | 0,75 |
-| Goles a favor 2ª parte | 1,50 | 1,71 | 0,82 | 1,12 |
-| Goles en contra 1ª parte | 1,12 | 1,00 | 0,47 | 0,38 |
-| Goles en contra 2ª parte | 1,50 | 2,00 | 0,94 | 1,00 |
+| Partidos analizados | 17 | 7 | 17 | 8 |
+| Forma (últimos 5) | DVVDD | DDEVE | EVDVE | VEEEV |
+| Balance | 6V 3E 8D | 1V 2E 4D | 7V 7E 3D | 4V 4E 0D |
+| Goles a favor / partido | 1,94 | 1,86 | 1,47 | 1,88 |
+| Goles en contra / partido | 2,71 | 3,00 | 1,41 | 1,38 |
+| Goles a favor 1ª parte | 0,53 | 0,14 | 0,65 | 0,75 |
+| Goles a favor 2ª parte | 1,41 | 1,71 | 0,82 | 1,12 |
+| Goles en contra 1ª parte | 1,18 | 1,00 | 0,47 | 0,38 |
+| Goles en contra 2ª parte | 1,53 | 2,00 | 0,94 | 1,00 |
 | Más de 1,5 goles | 94% | 100% | 71% | 75% |
 | Más de 2,5 goles | 88% | 86% | 53% | 62% |
-| Más de 3,5 goles | 69% | 86% | 47% | 62% |
-| Ambos marcan | 88% | 100% | 65% | 75% |
+| Más de 3,5 goles | 71% | 86% | 47% | 62% |
+| Ambos marcan | 82% | 100% | 65% | 75% |
 | Portería a cero | 6% | 0% | 29% | 25% |
-| Se queda sin marcar | 6% | 0% | 12% | 0% |
-| xG a favor | 1,52 | 1,53 | 1,08 | 0,94 |
-| xG en contra | 1,90 | 1,83 | 1,92 | 1,75 |
-| Tiros / partido | 13,8 | 15,4 | 10,6 | 10,5 |
-| Tiros a puerta / partido | 5,1 | 5,0 | 3,9 | 4,0 |
-| Tiros recibidos | 17,3 | 16,7 | 17,6 | 18,6 |
-| Tiros a puerta recibidos | 6,9 | 7,4 | 5,9 | 5,2 |
+| Se queda sin marcar | 12% | 0% | 12% | 0% |
+| xG a favor | 1,43 | 1,53 | 1,08 | 0,94 |
+| xG en contra | 1,94 | 1,83 | 1,92 | 1,75 |
+| Tiros / partido | 13,3 | 15,4 | 10,6 | 10,5 |
+| Tiros a puerta / partido | 4,9 | 5,0 | 3,9 | 4,0 |
+| Tiros recibidos | 17,8 | 16,7 | 17,6 | 18,6 |
+| Tiros a puerta recibidos | 7,2 | 7,4 | 5,9 | 5,2 |
 | Posesión media % | 48 | 51 | 37 | 35 |
-| Córners a favor | 4,8 | 4,3 | 3,3 | 2,0 |
-| Córners en contra | 5,2 | 6,1 | 7,7 | 7,5 |
-| Córners a favor 1ª parte | 2,2 | 2,1 | 1,1 | 0,9 |
+| Córners a favor | 4,6 | 4,3 | 3,3 | 2,0 |
+| Córners en contra | 5,6 | 6,1 | 7,7 | 7,5 |
+| Córners a favor 1ª parte | 2,1 | 2,1 | 1,1 | 0,9 |
 | Córners a favor 2ª parte | 2,5 | 2,1 | 2,1 | 0,9 |
-| Córners totales del partido | 10,0 | 10,4 | 11,0 | 9,5 |
+| Córners totales del partido | 10,2 | 10,4 | 11,0 | 9,5 |
 | Córners totales 1ª parte | 4,9 | 6,1 | 4,6 | 4,0 |
-| Córners totales 2ª parte | 5,1 | 4,3 | 6,1 | 4,9 |
-| Más de 8,5 córners | 75% | 86% | 76% | 62% |
-| Más de 9,5 córners | 50% | 71% | 65% | 38% |
-| Más de 10,5 córners | 44% | 57% | 65% | 38% |
-| Faltas cometidas | 16,2 | 17,6 | 11,6 | 13,1 |
-| Faltas recibidas | 10,8 | 10,9 | 11,5 | 10,5 |
-| Amarillas propias | 2,1 | 2,7 | 1,9 | 2,2 |
+| Córners totales 2ª parte | 5,4 | 4,3 | 6,1 | 4,9 |
+| Más de 8,5 córners | 76% | 86% | 76% | 62% |
+| Más de 9,5 córners | 53% | 71% | 65% | 38% |
+| Más de 10,5 córners | 47% | 57% | 65% | 38% |
+| Faltas cometidas | 15,9 | 17,6 | 11,6 | 13,1 |
+| Faltas recibidas | 10,5 | 10,9 | 11,5 | 10,5 |
+| Amarillas propias | 1,9 | 2,7 | 1,9 | 2,2 |
 | Amarillas del rival | 1,3 | 1,7 | 1,8 | 1,2 |
 | Rojas / partido | 0,00 | 0,00 | 0,12 | 0,00 |
 
@@ -94,10 +94,10 @@ _Actualizadas: 05/12 21:28_
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 6 | 1 | 5 | 1 | 3 |
 | 16-30' | 2 | 4 | 2 | 3 | 3 | 3 |
-| 31-45' | 4 | 8 | 4 | 3 | 4 | 4 |
+| 31-45' | 4 | 10 | 4 | 3 | 4 | 4 |
 | 46-60' | 10 | 11 | 6 | 4 | 4 | 5 |
-| 61-75' | 5 | 5 | 9 | 5 | 3 | 5 |
-| 76-90' | 9 | 8 | 11 | 5 | 9 | 14 |
+| 61-75' | 5 | 6 | 9 | 5 | 3 | 5 |
+| 76-90' | 9 | 9 | 11 | 5 | 9 | 14 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -115,36 +115,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Utrecht
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Eredivisie | Ajax 4-0 Utrecht | fuera | 3-11 | 6 (3) - 26 (12) | 0-1 |
 | 2026-12-03 | KNVB Beker | Emmen 2-5 Utrecht | fuera | 8-1 | 17 (9) - 17 (7) | 0-3 |
 | 2026-11-29 | Eredivisie | ADO Den Haag 3-4 Utrecht | fuera | 4-4 | 8 (5) - 22 (10) | 6-2 |
 | 2026-11-21 | Eredivisie | Utrecht 2-3 Cambuur | casa | 3-3 | 17 (10) - 16 (8) | 2-3 |
 | 2026-11-08 | Eredivisie | Utrecht 2-3 NEC Nijmegen | casa | 3-8 | 16 (5) - 16 (7) | 2-3 |
 | 2026-11-01 | Eredivisie | Telstar 4-2 Utrecht | fuera | 9-3 | 15 (5) - 16 (7) | 2-0 |
-| 2026-10-29 | KNVB Beker | Kozakken Boys 0-1 Utrecht | fuera | 8-7 | 8 (3) - 18 (3) | –-– |
 
 ## Jugadores de Utrecht
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Dani De Wit | M | 16 | 1405 | 5 | 3 | 23 | 1,4 | 15 | 0,9 | 38 | 14 | 0,9 | 5 | 0 |
-| Matisse Didden | D | 14 | 1194 | 2 | 0 | 9 | 0,6 | 4 | 0,3 | 23 | 5 | 0,4 | 1 | 0 |
-| Yoann Cathline | M | 16 | 1145 | 6 | 4 | 33 | 2,1 | 12 | 0,8 | 14 | 30 | 1,9 | 2 | 0 |
-| Niklas Vesterlund | D | 14 | 1071 | 0 | 2 | 3 | 0,2 | 2 | 0,1 | 12 | 10 | 0,7 | 0 | 0 |
-| Nikolas Panagiotou | D | 12 | 1048 | 1 | 0 | 4 | 0,3 | 2 | 0,2 | 14 | 4 | 0,3 | 3 | 0 |
-| S. Horemans | D | 14 | 1034 | 0 | 0 | 6 | 0,4 | 0 | 0,0 | 10 | 1 | 0,1 | 2 | 0 |
+| M. Didden | D | 15 | 1284 | 2 | 0 | 9 | 0,6 | 4 | 0,3 | 23 | 5 | 0,3 | 1 | 0 |
+| Y. Cathline | M | 17 | 1235 | 6 | 4 | 33 | 1,9 | 12 | 0,7 | 14 | 31 | 1,8 | 2 | 0 |
+| N. Vesterlund | D | 15 | 1151 | 0 | 2 | 3 | 0,2 | 2 | 0,1 | 12 | 11 | 0,7 | 0 | 0 |
+| N. Panagiotou | D | 13 | 1138 | 1 | 0 | 4 | 0,3 | 2 | 0,2 | 15 | 4 | 0,3 | 3 | 0 |
+| V. Barkas | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,1 | 1 | 0 |
+| S. Horemans | D | 15 | 1044 | 0 | 0 | 7 | 0,5 | 1 | 0,1 | 10 | 1 | 0,1 | 2 | 0 |
+| J. van Overeem | M | 13 | 1014 | 0 | 3 | 2 | 0,2 | 0 | 0,0 | 20 | 11 | 0,8 | 2 | 0 |
 | A. Zagré | D | 13 | 1004 | 0 | 2 | 5 | 0,4 | 2 | 0,2 | 16 | 5 | 0,4 | 3 | 0 |
-| Vasilis Barkas | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,1 | 1 | 0 |
-| Joris van Overeem | M | 12 | 957 | 0 | 3 | 2 | 0,2 | 0 | 0,0 | 19 | 11 | 0,9 | 2 | 0 |
+| Artem Stepanov | F | 14 | 840 | 9 | 0 | 16 | 1,1 | 12 | 0,9 | 24 | 9 | 0,6 | 3 | 0 |
 | Ángel Alarcón | F | 13 | 839 | 4 | 1 | 25 | 1,9 | 11 | 0,8 | 9 | 6 | 0,5 | 0 | 0 |
-| Artem Stepanov | F | 13 | 783 | 9 | 0 | 16 | 1,2 | 12 | 0,9 | 20 | 9 | 0,7 | 3 | 0 |
-| Davy van den Berg | M | 13 | 626 | 0 | 2 | 6 | 0,5 | 1 | 0,1 | 13 | 6 | 0,5 | 2 | 0 |
+| D. van den Berg | M | 14 | 716 | 0 | 2 | 8 | 0,6 | 2 | 0,1 | 14 | 8 | 0,6 | 2 | 0 |
+| P. Kloosterboer | D | 9 | 518 | 0 | 1 | 4 | 0,4 | 0 | 0,0 | 3 | 3 | 0,3 | 1 | 0 |
 | Oualid Agougil | M | 9 | 491 | 0 | 2 | 8 | 0,9 | 1 | 0,1 | 8 | 10 | 1,1 | 1 | 0 |
-| Marius Broholm | F | 10 | 455 | 0 | 2 | 11 | 1,1 | 2 | 0,2 | 11 | 13 | 1,3 | 1 | 0 |
-| Per Kloosterboer | D | 8 | 428 | 0 | 1 | 3 | 0,4 | 0 | 0,0 | 3 | 3 | 0,4 | 1 | 0 |
-| Adrian Blake | F | 14 | 409 | 2 | 2 | 25 | 1,8 | 11 | 0,8 | 9 | 16 | 1,1 | 0 | 0 |
+| M. Broholm | F | 11 | 465 | 0 | 2 | 12 | 1,1 | 2 | 0,2 | 11 | 13 | 1,2 | 1 | 0 |
+| A. Blake | F | 15 | 442 | 2 | 2 | 25 | 1,7 | 11 | 0,7 | 9 | 16 | 1,1 | 0 | 0 |
+| S. van Duijn | M | 13 | 361 | 3 | 0 | 5 | 0,4 | 4 | 0,3 | 10 | 2 | 0,2 | 0 | 0 |
 | S. Padt | G | 4 | 360 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
-| Guus Offerhaus | D | 7 | 309 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 11 | 2 | 0,3 | 3 | 0 |
-| Sem van Duijn | F | 12 | 281 | 3 | 0 | 5 | 0,4 | 4 | 0,3 | 9 | 1 | 0,1 | 0 | 0 |
-| Nordin Amrabat | M | 7 | 231 | 1 | 2 | 5 | 0,7 | 1 | 0,1 | 5 | 8 | 1,1 | 2 | 0 |
+| G. Offerhaus | D | 8 | 342 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 11 | 2 | 0,2 | 3 | 0 |
+| N. Amrabat | M | 8 | 311 | 1 | 2 | 6 | 0,8 | 2 | 0,2 | 8 | 8 | 1,0 | 2 | 0 |
 
 ## Últimos partidos de Fortuna Sittard
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

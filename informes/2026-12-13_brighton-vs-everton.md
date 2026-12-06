@@ -1,10 +1,10 @@
 # Brighton – Everton
 **Premier League** · Regular Season - 15 · 13/12/2026 15:00 (hora España) · Amex Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:27_
+_Actualizadas: 06/12 21:30_
 
 - **1X2:** 1 **1.57**  ·  X **3.90**  ·  2 **5.00**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.30**
@@ -51,39 +51,39 @@ _Actualizadas: 05/12 15:27_
 ## Estadísticas de equipo
 | | Brighton (total) | Brighton en casa | Everton (total) | Everton fuera |
 |---|---|---|---|---|
-| Partidos analizados | 22 | 9 | 16 | 8 |
-| Forma (últimos 5) | EEDVD | DVVVV | DEDVV | DDVDE |
-| Balance | 12V 6E 4D | 7V 1E 1D | 7V 5E 4D | 2V 3E 3D |
-| Goles a favor / partido | 2,00 | 3,00 | 1,38 | 1,12 |
-| Goles en contra / partido | 0,64 | 0,22 | 1,12 | 1,38 |
-| Goles a favor 1ª parte | 1,05 | 2,00 | 0,44 | 0,25 |
+| Partidos analizados | 22 | 9 | 17 | 8 |
+| Forma (últimos 5) | EEDVD | DVVVV | EDEDV | DDVDE |
+| Balance | 12V 6E 4D | 7V 1E 1D | 7V 6E 4D | 2V 3E 3D |
+| Goles a favor / partido | 2,00 | 3,00 | 1,41 | 1,12 |
+| Goles en contra / partido | 0,64 | 0,22 | 1,18 | 1,38 |
+| Goles a favor 1ª parte | 1,05 | 2,00 | 0,47 | 0,25 |
 | Goles a favor 2ª parte | 0,95 | 1,00 | 0,94 | 0,88 |
-| Goles en contra 1ª parte | 0,45 | 0,22 | 0,31 | 0,50 |
-| Goles en contra 2ª parte | 0,18 | 0,00 | 0,81 | 0,88 |
-| Más de 1,5 goles | 68% | 89% | 75% | 75% |
-| Más de 2,5 goles | 45% | 67% | 44% | 50% |
-| Más de 3,5 goles | 41% | 56% | 38% | 38% |
-| Ambos marcan | 18% | 11% | 44% | 38% |
-| Portería a cero | 68% | 78% | 38% | 38% |
-| Se queda sin marcar | 32% | 11% | 25% | 38% |
-| xG a favor | 1,98 | 2,50 | 1,39 | 1,40 |
-| xG en contra | 1,14 | 0,89 | 1,63 | 1,74 |
-| Tiros / partido | 19,0 | 22,7 | 14,3 | 13,9 |
-| Tiros a puerta / partido | 5,5 | 7,3 | 5,0 | 5,0 |
+| Goles en contra 1ª parte | 0,45 | 0,22 | 0,35 | 0,50 |
+| Goles en contra 2ª parte | 0,18 | 0,00 | 0,82 | 0,88 |
+| Más de 1,5 goles | 68% | 89% | 76% | 75% |
+| Más de 2,5 goles | 45% | 67% | 47% | 50% |
+| Más de 3,5 goles | 41% | 56% | 41% | 38% |
+| Ambos marcan | 18% | 11% | 47% | 38% |
+| Portería a cero | 68% | 78% | 35% | 38% |
+| Se queda sin marcar | 32% | 11% | 24% | 38% |
+| xG a favor | 1,98 | 2,50 | 1,47 | 1,40 |
+| xG en contra | 1,14 | 0,89 | 1,64 | 1,74 |
+| Tiros / partido | 19,0 | 22,7 | 14,6 | 13,9 |
+| Tiros a puerta / partido | 5,5 | 7,3 | 5,1 | 5,0 |
 | Tiros recibidos | 9,9 | 6,2 | 15,2 | 14,6 |
-| Tiros a puerta recibidos | 3,0 | 1,4 | 4,1 | 3,8 |
+| Tiros a puerta recibidos | 3,0 | 1,4 | 4,2 | 3,8 |
 | Posesión media % | 63 | 67 | 47 | 47 |
-| Córners a favor | 5,9 | 7,1 | 4,7 | 5,1 |
+| Córners a favor | 5,9 | 7,1 | 5,1 | 5,1 |
 | Córners en contra | 3,8 | 3,0 | 5,8 | 7,0 |
-| Córners a favor 1ª parte | 2,6 | 3,0 | 2,4 | 3,0 |
-| Córners a favor 2ª parte | 3,3 | 4,1 | 2,3 | 2,1 |
-| Córners totales del partido | 9,7 | 10,1 | 10,5 | 12,1 |
-| Córners totales 1ª parte | 4,1 | 3,9 | 5,2 | 6,6 |
-| Córners totales 2ª parte | 5,5 | 6,2 | 5,3 | 5,5 |
-| Más de 8,5 córners | 59% | 67% | 62% | 88% |
-| Más de 9,5 córners | 50% | 56% | 50% | 62% |
-| Más de 10,5 córners | 32% | 44% | 50% | 62% |
-| Faltas cometidas | 13,5 | 12,7 | 9,4 | 9,0 |
+| Córners a favor 1ª parte | 2,6 | 3,0 | 2,6 | 3,0 |
+| Córners a favor 2ª parte | 3,3 | 4,1 | 2,4 | 2,1 |
+| Córners totales del partido | 9,7 | 10,1 | 10,8 | 12,1 |
+| Córners totales 1ª parte | 4,1 | 3,9 | 5,3 | 6,6 |
+| Córners totales 2ª parte | 5,5 | 6,2 | 5,5 | 5,5 |
+| Más de 8,5 córners | 59% | 67% | 65% | 88% |
+| Más de 9,5 córners | 50% | 56% | 53% | 62% |
+| Más de 10,5 córners | 32% | 44% | 53% | 62% |
+| Faltas cometidas | 13,5 | 12,7 | 9,2 | 9,0 |
 | Faltas recibidas | 8,8 | 9,9 | 11,2 | 10,5 |
 | Amarillas propias | 2,2 | 2,2 | 1,9 | 1,8 |
 | Amarillas del rival | 1,3 | 2,0 | 1,8 | 1,4 |
@@ -93,11 +93,11 @@ _Actualizadas: 05/12 15:27_
 | Tramo | Goles Brighton | Recibe Brighton | Tarjetas Brighton | Goles Everton | Recibe Everton | Tarjetas Everton |
 |---|---|---|---|---|---|---|
 | 1-15' | 7 | 6 | 3 | 2 | 2 | 2 |
-| 16-30' | 4 | 2 | 4 | 2 | 2 | 2 |
+| 16-30' | 4 | 2 | 4 | 3 | 3 | 3 |
 | 31-45' | 12 | 2 | 10 | 3 | 1 | 5 |
 | 46-60' | 6 | 0 | 12 | 5 | 5 | 3 |
-| 61-75' | 9 | 2 | 7 | 5 | 4 | 7 |
-| 76-90' | 6 | 2 | 17 | 5 | 4 | 15 |
+| 61-75' | 9 | 2 | 7 | 6 | 4 | 7 |
+| 76-90' | 6 | 2 | 17 | 5 | 5 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -149,33 +149,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Everton
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Premier League | Everton 2-2 Fulham | casa | 11-5 | 20 (6) - 15 (6) | 1-2 |
 | 2026-12-02 | Premier League | Aston Villa 2-1 Everton | fuera | 6-9 | 14 (3) - 14 (4) | 4-3 |
 | 2026-11-29 | Premier League | Everton 1-1 Liverpool | casa | 5-9 | 14 (4) - 21 (3) | 2-1 |
 | 2026-11-23 | Premier League | Brentford 4-0 Everton | fuera | 3-6 | 4 (2) - 21 (7) | 1-0 |
 | 2026-11-06 | Premier League | Everton 3-1 Coventry | casa | 2-2 | 16 (7) - 15 (4) | 1-1 |
 | 2026-11-02 | Premier League | Newcastle 0-1 Everton | fuera | 5-4 | 16 (5) - 17 (2) | 2-2 |
-| 2026-10-29 | Carabao Cup | Everton 3-1 Newcastle | casa | 4-10 | 11 (5) - 28 (9) | 5-3 |
 
 ## Jugadores de Everton
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| J. Pickford | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 7 | 0,4 | 1 | 0 |
-| K. Dewsbury-Hall | M | 16 | 1399 | 3 | 2 | 30 | 1,9 | 12 | 0,8 | 8 | 22 | 1,4 | 3 | 0 |
-| V. Mykolenko | D | 15 | 1330 | 0 | 2 | 4 | 0,3 | 1 | 0,1 | 9 | 16 | 1,1 | 5 | 0 |
-| T. Barry | F | 16 | 1325 | 10 | 4 | 46 | 2,9 | 25 | 1,6 | 14 | 16 | 1,0 | 0 | 0 |
-| J. Garner | M | 16 | 1289 | 1 | 0 | 14 | 0,9 | 5 | 0,3 | 19 | 11 | 0,7 | 4 | 0 |
+| J. Pickford | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 7 | 0,4 | 1 | 0 |
+| K. Dewsbury-Hall | M | 17 | 1489 | 4 | 2 | 34 | 2,0 | 16 | 0,9 | 8 | 23 | 1,4 | 3 | 0 |
+| V. Mykolenko | D | 16 | 1420 | 0 | 2 | 5 | 0,3 | 1 | 0,1 | 9 | 16 | 1,0 | 5 | 0 |
+| T. Barry | F | 17 | 1415 | 11 | 4 | 50 | 2,9 | 26 | 1,5 | 17 | 17 | 1,0 | 0 | 0 |
+| J. Garner | M | 17 | 1379 | 1 | 0 | 18 | 1,1 | 5 | 0,3 | 19 | 12 | 0,7 | 4 | 0 |
+| J. Branthwaite | D | 13 | 1161 | 0 | 0 | 10 | 0,8 | 4 | 0,3 | 8 | 10 | 0,8 | 1 | 0 |
 | J. Tarkowski | D | 13 | 1120 | 1 | 1 | 4 | 0,3 | 1 | 0,1 | 8 | 17 | 1,3 | 3 | 1 |
-| H. Armstrong | M | 15 | 1107 | 0 | 1 | 12 | 0,8 | 4 | 0,3 | 12 | 10 | 0,7 | 3 | 0 |
-| J. Branthwaite | D | 12 | 1071 | 0 | 0 | 9 | 0,8 | 4 | 0,3 | 8 | 10 | 0,8 | 1 | 0 |
-| M. Röhl | M | 12 | 931 | 0 | 0 | 3 | 0,2 | 2 | 0,2 | 6 | 6 | 0,5 | 1 | 0 |
-| Tyrique George | F | 16 | 801 | 1 | 0 | 14 | 0,9 | 4 | 0,2 | 4 | 6 | 0,4 | 1 | 0 |
+| H. Armstrong | M | 16 | 1111 | 0 | 1 | 12 | 0,8 | 4 | 0,2 | 12 | 10 | 0,6 | 3 | 0 |
+| M. Röhl | D | 13 | 1021 | 0 | 0 | 3 | 0,2 | 2 | 0,2 | 6 | 7 | 0,5 | 1 | 0 |
+| Tyrique George | F | 17 | 805 | 1 | 0 | 14 | 0,8 | 4 | 0,2 | 4 | 6 | 0,4 | 1 | 0 |
+| J. Grealish | M | 10 | 690 | 0 | 0 | 8 | 0,8 | 3 | 0,3 | 8 | 27 | 2,7 | 3 | 0 |
 | J. O&apos;Brien | D | 11 | 674 | 1 | 0 | 6 | 0,5 | 3 | 0,3 | 6 | 1 | 0,1 | 0 | 0 |
-| J. Grealish | M | 9 | 600 | 0 | 0 | 7 | 0,8 | 3 | 0,3 | 8 | 24 | 2,7 | 3 | 0 |
+| H. Hackney | M | 15 | 580 | 1 | 2 | 9 | 0,6 | 4 | 0,3 | 18 | 8 | 0,5 | 1 | 0 |
 | B. Johnson | F | 16 | 535 | 1 | 1 | 7 | 0,4 | 3 | 0,2 | 12 | 3 | 0,2 | 3 | 0 |
-| H. Hackney | M | 14 | 494 | 1 | 2 | 8 | 0,6 | 4 | 0,3 | 18 | 8 | 0,6 | 1 | 0 |
+| T. Dibling | M | 9 | 515 | 0 | 1 | 10 | 1,1 | 4 | 0,4 | 5 | 12 | 1,3 | 1 | 0 |
+| M. Keane | D | 9 | 503 | 0 | 0 | 5 | 0,6 | 0 | 0,0 | 4 | 1 | 0,1 | 0 | 0 |
 | A. Maitland-Niles | D | 8 | 471 | 1 | 1 | 2 | 0,2 | 1 | 0,1 | 3 | 1 | 0,1 | 0 | 0 |
-| T. Dibling | M | 8 | 429 | 0 | 1 | 8 | 1,0 | 3 | 0,4 | 4 | 9 | 1,1 | 0 | 0 |
-| M. Keane | D | 8 | 413 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 3 | 1 | 0,1 | 0 | 0 |
 | Iliman Ndiaye | M | 3 | 261 | 0 | 1 | 4 | 1,3 | 3 | 1,0 | 4 | 2 | 0,7 | 0 | 0 |
 | C. Alcaraz | M | 10 | 69 | 1 | 0 | 6 | 0,6 | 2 | 0,2 | 2 | 2 | 0,2 | 1 | 0 |
 | Beto | F | 2 | 31 | 0 | 0 | 1 | 0,5 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |

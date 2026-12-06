@@ -1,10 +1,10 @@
 # Southampton – Burnley
 **Championship** · Regular Season - 20 · 09/12/2026 21:00 (hora España) · St. Mary's Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 04:12_
+_Actualizadas: 06/12 21:28_
 
 - **1X2:** 1 **1.70**  ·  X **3.90**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.25**  ·  X2 **2.10**

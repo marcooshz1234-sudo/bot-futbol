@@ -1,10 +1,10 @@
 # Ararat-Armenia – NEC Nijmegen
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Vazgen Sargsyan Republican Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:25_
+_Actualizadas: 06/12 21:28_
 
 - **1X2:** 1 **7.00**  ·  X **4.75**  ·  2 **1.40**
 - **Doble oportunidad:** 1X **2.75**  ·  12 **1.18**  ·  X2 **1.10**
@@ -32,7 +32,7 @@ _Actualizadas: 05/12 15:25_
     - 3,5: más **3.75** · menos **1.25**
     - 4,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
-    - 9,5: más **1.91** · menos **1.80**
+    - 9,5: más **2.00** · menos **1.80**
 - **1X2 descanso:** 1 **6.00**  ·  X **2.75**  ·  2 **1.83**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.12** · menos **6.00**

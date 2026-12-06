@@ -1,10 +1,10 @@
 # Kairat Almaty – Universitatea Craiova
 **Conference League** · League Stage - 5 · 10/12/2026 16:30 (hora España) · Almaty Central Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:25_
+_Actualizadas: 06/12 21:28_
 
 - **1X2:** 1 **2.88**  ·  X **3.30**  ·  2 **2.45**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.33**  ·  X2 **1.40**
@@ -21,10 +21,10 @@ _Actualizadas: 05/12 15:25_
     - 2,5: más **9.00** · menos **1.07**
 - **Goles del local:**
     - 0,5: más **1.36** · menos **3.00**
-    - 1,5: más **2.62** · menos **1.44**
+    - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **7.00** · menos **1.10**
 - **Goles del visitante:**
-    - 0,5: más **1.33** · menos **3.25**
+    - 0,5: más **1.30** · menos **3.40**
     - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
@@ -44,58 +44,58 @@ _Actualizadas: 05/12 15:25_
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.20**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.88**  ·  Menos de 4 **1.92**
 - **Away Player Shots On Target Total:** Edmilson de Paula **17.00**  ·  Aleksandr Martynovich **21.00**  ·  Olzhas Baybek **23.00**  ·  Damir Kasabulat **34.00**  ·  Luis Mata **67.00**  ·  Adilet Sadybekov **29.00**  ·  Alexander Mrynskiy **34.00**  ·  Jorge Jorginho **19.00**  ·  Adrian Rus **21.00**  ·  Baptiste Roux **23.00**  ·  Erkin Tapalov **67.00**
-- **Anytime Goal Scorer:** Edmilson de Paula **3.25**  ·  Aleksandr Martynovich **17.00**  ·  Oiva Jukkola **5.00**  ·  David Matei **8.50**  ·  Tudor Baluta **9.50**  ·  Oleksandr Romanchuk **12.00**  ·  Nicusor Bancu **12.00**  ·  Jaakko Oksanen **7.50**  ·  Ronaldo Webster **13.00**  ·  Steven Nsimba **3.10**  ·  Monday Etim **3.60**  ·  Ramazan Bagdat **3.25**  ·  Olzhas Baybek **6.00**  ·  Ismail Bekbolat **3.75**  ·  Damir Kasabulat **13.00**  ·  Lev Kurgin **10.00**  ·  Luis Mata **10.00**  ·  Adilet Sadybekov **10.00**  ·  Aleksandr Shirobokov **9.50**  ·  Alexandru Cicaldau **6.00**  ·  Alexander Mrynskiy **7.00**  ·  Azamat Tuyakbayev **4.33**  ·  Heriberto Tavares **4.75**  ·  Jorge Jorginho **4.00**  ·  Adrian Rus **13.00**  ·  Assad Al Hamlawi **3.10**  ·  Alexandru Cretu **10.00**  ·  Mansur Birkurmanov **3.50**  ·  Mukhamedali Abish **4.75**  ·  Gustavo Mendonca **8.50**  ·  Baptiste Roux **12.00**  ·  Marc Gual **3.75**  ·  Adlan Nurgaliev **10.00**  ·  Karim Makhametzhan **7.50**  ·  Joao Lameira **8.50**  ·  Samuel Teles **8.50**  ·  Carlos Mora **5.50**  ·  Stefan Baiaram **3.10**  ·  Vladimir Screciu **9.50**  ·  Luca Basceanu **4.75**  ·  Lucas Africo **13.00**  ·  Nikola Stevanovic **12.00**  ·  Erkin Tapalov **13.00**  ·  Simon Elisor **3.10**
+- **Anytime Goal Scorer:** Edmilson de Paula **3.50**  ·  Aleksandr Martynovich **17.00**  ·  Oiva Jukkola **5.50**  ·  David Matei **8.50**  ·  Tudor Baluta **9.50**  ·  Oleksandr Romanchuk **12.00**  ·  Nicusor Bancu **12.00**  ·  Jaakko Oksanen **7.50**  ·  Ronaldo Webster **13.00**  ·  Steven Nsimba **3.10**  ·  Monday Etim **3.50**  ·  Ramazan Bagdat **3.50**  ·  Olzhas Baybek **6.00**  ·  Ismail Bekbolat **3.75**  ·  Damir Kasabulat **13.00**  ·  Lev Kurgin **10.00**  ·  Luis Mata **10.00**  ·  Adilet Sadybekov **10.00**  ·  Aleksandr Shirobokov **9.50**  ·  Alexandru Cicaldau **6.00**  ·  Alexander Mrynskiy **7.00**  ·  Azamat Tuyakbayev **4.33**  ·  Heriberto Tavares **4.50**  ·  Jorge Jorginho **4.00**  ·  Adrian Rus **13.00**  ·  Assad Al Hamlawi **3.10**  ·  Alexandru Cretu **10.00**  ·  Mansur Birkurmanov **3.60**  ·  Mukhamedali Abish **5.00**  ·  Gustavo Mendonca **8.50**  ·  Baptiste Roux **12.00**  ·  Marc Gual **3.75**  ·  Adlan Nurgaliev **10.00**  ·  Karim Makhametzhan **7.50**  ·  Joao Lameira **8.50**  ·  Samuel Teles **8.50**  ·  Carlos Mora **5.50**  ·  Stefan Baiaram **3.10**  ·  Vladimir Screciu **9.50**  ·  Luca Basceanu **4.50**  ·  Lucas Africo **13.00**  ·  Nikola Stevanovic **12.00**  ·  Erkin Tapalov **13.00**  ·  Simon Elisor **3.10**
 
 ## Estadísticas de equipo
 | | Kairat Almaty (total) | Kairat Almaty en casa | Universitatea Craiova (total) | Universitatea Craiova fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 6 | 29 | 14 |
-| Forma (últimos 5) | VEDED | VDDDV | VDVEV | DVEVV |
-| Balance | 4V 2E 6D | 3V 0E 3D | 17V 7E 5D | 6V 4E 4D |
-| Goles a favor / partido | 0,75 | 0,83 | 2,07 | 1,71 |
-| Goles en contra / partido | 1,42 | 1,67 | 0,93 | 1,29 |
-| Goles a favor 1ª parte | 0,25 | 0,33 | 0,93 | 0,86 |
-| Goles a favor 2ª parte | 0,50 | 0,50 | 1,14 | 0,86 |
-| Goles en contra 1ª parte | 0,75 | 1,00 | 0,38 | 0,43 |
-| Goles en contra 2ª parte | 0,67 | 0,67 | 0,55 | 0,86 |
-| Más de 1,5 goles | 58% | 50% | 76% | 64% |
-| Más de 2,5 goles | 33% | 50% | 52% | 43% |
-| Más de 3,5 goles | 8% | 17% | 45% | 43% |
-| Ambos marcan | 33% | 33% | 48% | 50% |
-| Portería a cero | 25% | 33% | 38% | 29% |
-| Se queda sin marcar | 42% | 33% | 17% | 29% |
+| Partidos analizados | 12 | 6 | 30 | 15 |
+| Forma (últimos 5) | VEDED | VDDDV | VVDVE | VDVEV |
+| Balance | 4V 2E 6D | 3V 0E 3D | 18V 7E 5D | 7V 4E 4D |
+| Goles a favor / partido | 0,75 | 0,83 | 2,03 | 1,67 |
+| Goles en contra / partido | 1,42 | 1,67 | 0,90 | 1,20 |
+| Goles a favor 1ª parte | 0,25 | 0,33 | 0,90 | 0,80 |
+| Goles a favor 2ª parte | 0,50 | 0,50 | 1,13 | 0,87 |
+| Goles en contra 1ª parte | 0,75 | 1,00 | 0,37 | 0,40 |
+| Goles en contra 2ª parte | 0,67 | 0,67 | 0,53 | 0,80 |
+| Más de 1,5 goles | 58% | 50% | 73% | 60% |
+| Más de 2,5 goles | 33% | 50% | 50% | 40% |
+| Más de 3,5 goles | 8% | 17% | 43% | 40% |
+| Ambos marcan | 33% | 33% | 47% | 47% |
+| Portería a cero | 25% | 33% | 40% | 33% |
+| Se queda sin marcar | 42% | 33% | 17% | 27% |
 | xG a favor | 0,89 | 0,88 | 2,07 | 1,75 |
 | xG en contra | 2,18 | 2,26 | 0,98 | 1,29 |
-| Tiros / partido | 12,9 | 16,0 | 16,4 | 15,8 |
-| Tiros a puerta / partido | 3,0 | 3,8 | 6,1 | 5,9 |
-| Tiros recibidos | 11,6 | 10,2 | 9,3 | 10,4 |
-| Tiros a puerta recibidos | 4,2 | 3,3 | 3,0 | 3,8 |
-| Posesión media % | 46 | 52 | 52 | 51 |
-| Córners a favor | 3,8 | 4,3 | 4,5 | 3,8 |
-| Córners en contra | 4,0 | 3,7 | 3,6 | 4,1 |
-| Córners a favor 1ª parte | 1,9 | 1,8 | 2,1 | 2,2 |
+| Tiros / partido | 12,9 | 16,0 | 16,3 | 15,7 |
+| Tiros a puerta / partido | 3,0 | 3,8 | 6,0 | 5,8 |
+| Tiros recibidos | 11,6 | 10,2 | 9,1 | 9,9 |
+| Tiros a puerta recibidos | 4,2 | 3,3 | 3,0 | 3,7 |
+| Posesión media % | 46 | 52 | 53 | 52 |
+| Córners a favor | 3,8 | 4,3 | 4,4 | 3,7 |
+| Córners en contra | 4,0 | 3,7 | 3,5 | 4,0 |
+| Córners a favor 1ª parte | 1,9 | 1,8 | 2,0 | 2,1 |
 | Córners a favor 2ª parte | 2,2 | 3,0 | 2,0 | 1,4 |
-| Córners totales del partido | 7,8 | 8,0 | 8,0 | 7,9 |
-| Córners totales 1ª parte | 3,6 | 3,0 | 3,1 | 3,4 |
+| Córners totales del partido | 7,8 | 8,0 | 7,9 | 7,7 |
+| Córners totales 1ª parte | 3,6 | 3,0 | 3,0 | 3,3 |
 | Córners totales 2ª parte | 3,8 | 4,6 | 4,2 | 3,9 |
-| Más de 8,5 córners | 50% | 50% | 43% | 43% |
-| Más de 9,5 córners | 42% | 33% | 29% | 21% |
-| Más de 10,5 córners | 25% | 17% | 18% | 7% |
-| Faltas cometidas | 12,9 | 13,2 | 11,0 | 9,5 |
-| Faltas recibidas | 13,0 | 13,8 | 10,2 | 11,6 |
-| Amarillas propias | 2,2 | 2,0 | 1,9 | 1,6 |
-| Amarillas del rival | 2,1 | 2,5 | 1,9 | 2,3 |
-| Rojas / partido | 0,08 | 0,17 | 0,18 | 0,29 |
+| Más de 8,5 córners | 50% | 50% | 41% | 40% |
+| Más de 9,5 córners | 42% | 33% | 28% | 20% |
+| Más de 10,5 córners | 25% | 17% | 17% | 7% |
+| Faltas cometidas | 12,9 | 13,2 | 11,0 | 9,7 |
+| Faltas recibidas | 13,0 | 13,8 | 10,2 | 11,5 |
+| Amarillas propias | 2,2 | 2,0 | 1,9 | 1,8 |
+| Amarillas del rival | 2,1 | 2,5 | 2,0 | 2,5 |
+| Rojas / partido | 0,08 | 0,17 | 0,17 | 0,27 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Kairat Almaty | Recibe Kairat Almaty | Tarjetas Kairat Almaty | Goles Universitatea Craiova | Recibe Universitatea Craiova | Tarjetas Universitatea Craiova |
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 5 | 0 | 6 | 6 | 1 |
-| 16-30' | 0 | 2 | 6 | 11 | 4 | 8 |
-| 31-45' | 1 | 2 | 6 | 10 | 1 | 14 |
+| 16-30' | 0 | 2 | 6 | 11 | 4 | 9 |
+| 31-45' | 1 | 2 | 6 | 10 | 1 | 16 |
 | 46-60' | 1 | 3 | 5 | 14 | 2 | 8 |
 | 61-75' | 1 | 2 | 2 | 5 | 6 | 7 |
-| 76-90' | 4 | 3 | 9 | 14 | 8 | 22 |
+| 76-90' | 4 | 3 | 9 | 15 | 8 | 26 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -142,33 +142,33 @@ _Sin precedentes recientes._
 ## Últimos partidos de Universitatea Craiova
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Liga I | Petrolul Ploiesti 0-1 Universitatea Craiova | fuera | 2-2 | 14 (4) - 4 (2) | 4-5 |
 | 2026-11-30 | Liga I | Universitatea Craiova 3-1 Dinamo Bucuresti | casa | 1-4 | 10 (6) - 14 (2) | 2-2 |
 | 2026-11-26 | Conference League | Brighton 4-0 Universitatea Craiova | fuera | 0-9 | 4 (2) - 27 (10) | 2-2 |
 | 2026-11-22 | Liga I | Uta Arad 2-6 Universitatea Craiova | fuera | 7-3 | 15 (9) - 5 (4) | 1-3 |
 | 2026-11-08 | Liga I | CFR 1907 Cluj 0-0 Universitatea Craiova | fuera | 4-2 | 20 (6) - 5 (1) | –-– |
 | 2026-11-05 | Conference League | Universitatea Craiova 2-0 Egnatia Rrogozhinë | casa | 5-6 | 19 (9) - 9 (4) | 4-2 |
-| 2026-11-01 | Liga I | Universitatea Craiova 2-1 FC Botosani | casa | 2-5 | 9 (2) - 6 (2) | 2-0 |
 
 ## Jugadores de Universitatea Craiova
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Nikola Stevanović | D | 21 | 1773 | 2 | 0 | 11 | 0,5 | 4 | 0,2 | 11 | 6 | 0,3 | 2 | 0 |
-| Nicușor Bancu | M | 22 | 1764 | 1 | 6 | 13 | 0,6 | 4 | 0,2 | 29 | 10 | 0,5 | 5 | 0 |
-| Vladimir Screciu | D | 21 | 1641 | 1 | 0 | 11 | 0,5 | 4 | 0,2 | 10 | 19 | 0,9 | 2 | 1 |
-| Tudor Băluță | M | 20 | 1620 | 0 | 4 | 26 | 1,3 | 7 | 0,3 | 29 | 6 | 0,3 | 2 | 0 |
-| Oleksandr Romanchuk | D | 20 | 1617 | 3 | 0 | 12 | 0,6 | 5 | 0,2 | 14 | 4 | 0,2 | 6 | 0 |
-| Carlos Mora | M | 20 | 1562 | 0 | 8 | 14 | 0,7 | 3 | 0,1 | 23 | 12 | 0,6 | 0 | 1 |
-| Alexandru Cicâldău | M | 20 | 1447 | 4 | 6 | 33 | 1,6 | 14 | 0,7 | 6 | 20 | 1,0 | 2 | 0 |
-| Laurenţiu Popescu | G | 16 | 1436 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 0 | 0 |
-| David Matei | F | 20 | 1216 | 3 | 4 | 30 | 1,5 | 18 | 0,9 | 14 | 18 | 0,9 | 3 | 0 |
+| Nicușor Bancu | M | 23 | 1846 | 1 | 6 | 14 | 0,6 | 4 | 0,2 | 30 | 12 | 0,5 | 5 | 0 |
+| Nikola Stevanović | D | 22 | 1837 | 2 | 0 | 11 | 0,5 | 4 | 0,2 | 13 | 6 | 0,3 | 3 | 0 |
+| Vladimir Screciu | D | 22 | 1723 | 1 | 0 | 11 | 0,5 | 4 | 0,2 | 10 | 19 | 0,9 | 2 | 1 |
+| Oleksandr Romanchuk | D | 21 | 1699 | 3 | 1 | 12 | 0,6 | 5 | 0,2 | 17 | 4 | 0,2 | 7 | 0 |
+| Tudor Băluță | M | 21 | 1657 | 0 | 4 | 27 | 1,3 | 7 | 0,3 | 29 | 7 | 0,3 | 2 | 0 |
+| Carlos Mora | M | 21 | 1626 | 0 | 8 | 18 | 0,9 | 5 | 0,2 | 25 | 13 | 0,6 | 0 | 1 |
+| Alexandru Cicâldău | M | 21 | 1529 | 4 | 6 | 34 | 1,6 | 14 | 0,7 | 7 | 21 | 1,0 | 2 | 0 |
+| Laurenţiu Popescu | G | 17 | 1518 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,3 | 0 | 0 |
+| David Matei | F | 21 | 1293 | 3 | 4 | 30 | 1,4 | 18 | 0,9 | 16 | 18 | 0,9 | 3 | 0 |
 | Ștefan Baiaram | F | 18 | 1053 | 5 | 7 | 28 | 1,6 | 13 | 0,7 | 9 | 21 | 1,2 | 2 | 0 |
-| Samuel Teles | M | 17 | 909 | 1 | 0 | 14 | 0,8 | 6 | 0,4 | 14 | 15 | 0,9 | 3 | 0 |
-| Assad Al-Hamlawi | F | 16 | 876 | 9 | 0 | 41 | 2,6 | 23 | 1,4 | 14 | 9 | 0,6 | 1 | 0 |
-| Simon Elisor | F | 15 | 573 | 11 | 0 | 24 | 1,6 | 16 | 1,1 | 7 | 10 | 0,7 | 2 | 0 |
-| S. Nsimba | F | 13 | 561 | 4 | 1 | 13 | 1,0 | 8 | 0,6 | 4 | 12 | 0,9 | 2 | 0 |
-| Monday Etim | F | 11 | 550 | 3 | 2 | 12 | 1,1 | 7 | 0,6 | 10 | 13 | 1,2 | 2 | 0 |
+| Samuel Teles | M | 18 | 927 | 1 | 0 | 14 | 0,8 | 6 | 0,3 | 14 | 15 | 0,8 | 3 | 0 |
+| Assad Al-Hamlawi | F | 17 | 913 | 9 | 0 | 41 | 2,4 | 23 | 1,4 | 14 | 10 | 0,6 | 1 | 0 |
+| Monday Etim | F | 12 | 632 | 3 | 2 | 13 | 1,1 | 7 | 0,6 | 10 | 15 | 1,2 | 3 | 0 |
+| Simon Elisor | F | 16 | 618 | 11 | 0 | 24 | 1,5 | 16 | 1,0 | 8 | 11 | 0,7 | 3 | 0 |
+| Steven Nsimba | F | 14 | 579 | 5 | 1 | 15 | 1,1 | 10 | 0,7 | 4 | 12 | 0,9 | 2 | 0 |
 | Răzvan Sava | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 1 | 0 |
-| João Lameira | M | 11 | 480 | 0 | 0 | 6 | 0,5 | 2 | 0,2 | 12 | 9 | 0,8 | 1 | 0 |
+| João Lameira | M | 12 | 525 | 0 | 0 | 6 | 0,5 | 2 | 0,2 | 12 | 10 | 0,8 | 1 | 0 |
 | A. Mekvabishvili | M | 7 | 479 | 0 | 1 | 7 | 1,0 | 2 | 0,3 | 6 | 5 | 0,7 | 1 | 0 |
-| Luca Băsceanu | M | 13 | 386 | 0 | 1 | 12 | 0,9 | 7 | 0,5 | 1 | 12 | 0,9 | 1 | 0 |
+| Luca Băsceanu | M | 14 | 391 | 0 | 1 | 12 | 0,9 | 7 | 0,5 | 1 | 12 | 0,9 | 1 | 0 |
 | Adrian Rus | D | 7 | 332 | 1 | 0 | 2 | 0,3 | 1 | 0,1 | 4 | 1 | 0,1 | 1 | 1 |

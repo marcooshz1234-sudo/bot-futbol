@@ -1,20 +1,21 @@
 # Anderlecht – 1899 Hoffenheim
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Lotto Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:25_
+_Actualizadas: 06/12 21:28_
 
 - **1X2:** 1 **2.55**  ·  X **3.75**  ·  2 **2.45**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.25**  ·  X2 **1.50**
 - **Ambos marcan:** Sí **1.44**  ·  No **2.62**
 - **Goles más/menos:**
-    - 1,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.14** · menos **5.50**
     - 2,5: más **1.50** · menos **2.62**
     - 3,5: más **2.20** · menos **1.67**
     - 4,5: más **4.00** · menos **1.25**
-    - 5,5: más **7.00** · menos **1.10**
+    - 5,5: más **6.50** · menos **1.11**
+    - 6,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.20** · menos **1.62**

@@ -1,20 +1,20 @@
 # Castellón – Eibar
 **Segunda División** · Regular Season - 13 · 09/12/2026 21:00 (hora España) · Estadio Municipal de Castalia
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:25_
+_Actualizadas: 06/12 21:28_
 
 - **1X2:** 1 **1.60**  ·  X **4.00**  ·  2 **4.75**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.22**  ·  X2 **2.30**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 1,5: más **1.18** · menos **4.50**
-    - 2,5: más **1.60** · menos **2.30**
+    - 2,5: más **1.62** · menos **2.25**
     - 3,5: más **2.50** · menos **1.50**
-    - 4,5: más **4.33** · menos **1.20**
-    - 5,5: más **9.00** · menos **1.07**
+    - 4,5: más **4.50** · menos **1.18**
+    - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.25** · menos **1.57**
@@ -57,53 +57,53 @@ _Actualizadas: 05/12 15:25_
 ## Estadísticas de equipo
 | | Castellón (total) | Castellón en casa | Eibar (total) | Eibar fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 6 | 18 | 10 |
-| Forma (últimos 5) | VEVVE | VVEVV | EDVDE | EDDVD |
-| Balance | 12V 4E 1D | 4V 2E 0D | 9V 4E 5D | 5V 1E 4D |
-| Goles a favor / partido | 1,94 | 2,33 | 1,61 | 1,50 |
-| Goles en contra / partido | 0,29 | 0,17 | 1,11 | 1,20 |
-| Goles a favor 1ª parte | 0,94 | 1,17 | 0,83 | 0,80 |
-| Goles a favor 2ª parte | 1,00 | 1,17 | 0,78 | 0,70 |
-| Goles en contra 1ª parte | 0,18 | 0,00 | 0,56 | 0,60 |
-| Goles en contra 2ª parte | 0,12 | 0,17 | 0,56 | 0,60 |
-| Más de 1,5 goles | 71% | 83% | 83% | 80% |
-| Más de 2,5 goles | 41% | 33% | 61% | 70% |
-| Más de 3,5 goles | 18% | 33% | 28% | 30% |
-| Ambos marcan | 24% | 17% | 50% | 40% |
-| Portería a cero | 71% | 83% | 39% | 40% |
-| Se queda sin marcar | 18% | 17% | 17% | 30% |
-| xG a favor | 1,83 | 1,83 | 1,62 | 1,38 |
-| xG en contra | 1,02 | 1,15 | 1,30 | 1,69 |
-| Tiros / partido | 13,7 | 13,0 | 13,1 | 10,5 |
-| Tiros a puerta / partido | 4,5 | 4,2 | 5,0 | 4,2 |
-| Tiros recibidos | 9,1 | 9,0 | 16,1 | 20,5 |
-| Tiros a puerta recibidos | 2,9 | 2,5 | 5,1 | 6,1 |
-| Posesión media % | 61 | 62 | 47 | 41 |
-| Córners a favor | 4,6 | 4,3 | 3,2 | 1,8 |
-| Córners en contra | 3,0 | 3,7 | 5,7 | 7,2 |
-| Córners a favor 1ª parte | 2,0 | 1,7 | 2,2 | 1,7 |
-| Córners a favor 2ª parte | 2,6 | 2,7 | 1,1 | 0,1 |
-| Córners totales del partido | 7,6 | 8,0 | 8,9 | 9,0 |
-| Córners totales 1ª parte | 3,5 | 3,8 | 5,2 | 5,4 |
-| Córners totales 2ª parte | 4,1 | 4,2 | 3,7 | 3,6 |
-| Más de 8,5 córners | 47% | 50% | 53% | 56% |
-| Más de 9,5 córners | 41% | 50% | 47% | 44% |
-| Más de 10,5 córners | 24% | 0% | 35% | 44% |
-| Faltas cometidas | 11,8 | 11,2 | 10,9 | 11,2 |
-| Faltas recibidas | 13,9 | 12,8 | 12,4 | 11,6 |
-| Amarillas propias | 2,0 | 1,5 | 1,8 | 2,0 |
-| Amarillas del rival | 3,1 | 2,8 | 2,9 | 2,4 |
-| Rojas / partido | 0,18 | 0,00 | 0,12 | 0,11 |
+| Partidos analizados | 18 | 7 | 18 | 10 |
+| Forma (últimos 5) | VVEVV | VVVEV | EDVDE | EDDVD |
+| Balance | 13V 4E 1D | 5V 2E 0D | 9V 4E 5D | 5V 1E 4D |
+| Goles a favor / partido | 1,94 | 2,29 | 1,61 | 1,50 |
+| Goles en contra / partido | 0,28 | 0,14 | 1,11 | 1,20 |
+| Goles a favor 1ª parte | 0,89 | 1,00 | 0,83 | 0,80 |
+| Goles a favor 2ª parte | 1,06 | 1,29 | 0,78 | 0,70 |
+| Goles en contra 1ª parte | 0,17 | 0,00 | 0,56 | 0,60 |
+| Goles en contra 2ª parte | 0,11 | 0,14 | 0,56 | 0,60 |
+| Más de 1,5 goles | 72% | 86% | 83% | 80% |
+| Más de 2,5 goles | 39% | 29% | 61% | 70% |
+| Más de 3,5 goles | 17% | 29% | 28% | 30% |
+| Ambos marcan | 22% | 14% | 50% | 40% |
+| Portería a cero | 72% | 86% | 39% | 40% |
+| Se queda sin marcar | 17% | 14% | 17% | 30% |
+| xG a favor | 1,81 | 1,79 | 1,62 | 1,38 |
+| xG en contra | 0,96 | 1,02 | 1,30 | 1,69 |
+| Tiros / partido | 13,8 | 13,1 | 13,1 | 10,5 |
+| Tiros a puerta / partido | 4,6 | 4,4 | 5,0 | 4,2 |
+| Tiros recibidos | 8,7 | 8,1 | 16,1 | 20,5 |
+| Tiros a puerta recibidos | 2,8 | 2,4 | 5,1 | 6,1 |
+| Posesión media % | 61 | 61 | 47 | 41 |
+| Córners a favor | 4,6 | 4,4 | 3,2 | 1,8 |
+| Córners en contra | 3,1 | 3,7 | 5,7 | 7,2 |
+| Córners a favor 1ª parte | 2,1 | 1,9 | 2,2 | 1,7 |
+| Córners a favor 2ª parte | 2,6 | 2,6 | 1,1 | 0,1 |
+| Córners totales del partido | 7,7 | 8,1 | 8,9 | 9,0 |
+| Córners totales 1ª parte | 3,6 | 3,9 | 5,2 | 5,4 |
+| Córners totales 2ª parte | 4,1 | 4,3 | 3,7 | 3,6 |
+| Más de 8,5 córners | 50% | 57% | 53% | 56% |
+| Más de 9,5 córners | 39% | 43% | 47% | 44% |
+| Más de 10,5 córners | 22% | 0% | 35% | 44% |
+| Faltas cometidas | 12,3 | 12,4 | 10,9 | 11,2 |
+| Faltas recibidas | 14,3 | 13,9 | 12,4 | 11,6 |
+| Amarillas propias | 2,2 | 2,0 | 1,8 | 2,0 |
+| Amarillas del rival | 3,0 | 2,7 | 2,9 | 2,4 |
+| Rojas / partido | 0,17 | 0,00 | 0,12 | 0,11 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Castellón | Recibe Castellón | Tarjetas Castellón | Goles Eibar | Recibe Eibar | Tarjetas Eibar |
 |---|---|---|---|---|---|---|
 | 1-15' | 6 | 2 | 0 | 7 | 3 | 2 |
 | 16-30' | 6 | 0 | 1 | 3 | 2 | 3 |
-| 31-45' | 4 | 1 | 5 | 5 | 5 | 7 |
-| 46-60' | 7 | 1 | 13 | 5 | 4 | 5 |
-| 61-75' | 5 | 0 | 2 | 6 | 2 | 5 |
-| 76-90' | 5 | 1 | 16 | 3 | 4 | 12 |
+| 31-45' | 4 | 1 | 6 | 5 | 5 | 7 |
+| 46-60' | 7 | 1 | 15 | 5 | 4 | 5 |
+| 61-75' | 7 | 0 | 3 | 6 | 2 | 5 |
+| 76-90' | 5 | 1 | 17 | 3 | 4 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -119,33 +119,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Castellón
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Segunda División | Castellón 2-0 Almeria | casa | 5-4 | 14 (6) - 3 (2) | 5-2 |
 | 2026-12-02 | Copa del Rey | Cultural Leonesa 0-4 Castellón | fuera | –-– | – (–) - – (–) | 1-1 |
 | 2026-11-29 | Segunda División | Mallorca 0-0 Castellón | fuera | 3-2 | 15 (3) - 6 (0) | 2-3 |
 | 2026-11-21 | Segunda División | Castellón 2-0 Eldense | casa | 9-1 | 11 (4) - 4 (1) | 4-4 |
 | 2026-11-14 | Segunda División | Valladolid 0-1 Castellón | fuera | 9-3 | 15 (3) - 7 (3) | 3-4 |
 | 2026-11-01 | Segunda División | Burgos 1-1 Castellón | fuera | 1-1 | 5 (1) - 9 (4) | 4-3 |
-| 2026-10-29 | Copa del Rey | Conquense 0-3 Castellón | fuera | –-– | – (–) - – (–) | 2-1 |
 
 ## Jugadores de Castellón
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| R. Matthys | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,3 | 1 | 0 |
-| Barri | M | 15 | 1263 | 1 | 0 | 8 | 0,5 | 2 | 0,1 | 16 | 16 | 1,1 | 1 | 0 |
-| A. Sienra | D | 14 | 1240 | 3 | 1 | 7 | 0,5 | 3 | 0,2 | 6 | 9 | 0,6 | 2 | 0 |
-| Alberto Jiménez | D | 14 | 1199 | 0 | 1 | 4 | 0,3 | 0 | 0,0 | 8 | 21 | 1,5 | 4 | 0 |
-| J. Mellot | D | 14 | 1162 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 8 | 18 | 1,3 | 2 | 0 |
-| Álvaro Martín | M | 14 | 1002 | 1 | 1 | 9 | 0,6 | 3 | 0,2 | 24 | 21 | 1,5 | 3 | 0 |
-| Iñigo Córdoba | D | 14 | 909 | 0 | 1 | 7 | 0,5 | 2 | 0,1 | 11 | 10 | 0,7 | 2 | 0 |
+| R. Matthys | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 1 | 0 |
+| Barri | M | 16 | 1352 | 1 | 0 | 8 | 0,5 | 2 | 0,1 | 19 | 16 | 1,0 | 2 | 0 |
+| A. Sienra | D | 15 | 1330 | 3 | 1 | 8 | 0,5 | 3 | 0,2 | 7 | 9 | 0,6 | 2 | 0 |
+| Alberto Jiménez | D | 15 | 1289 | 0 | 1 | 4 | 0,3 | 0 | 0,0 | 10 | 24 | 1,6 | 5 | 0 |
+| J. Mellot | D | 15 | 1252 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 8 | 22 | 1,5 | 2 | 0 |
+| Álvaro Martín | M | 15 | 1026 | 1 | 1 | 9 | 0,6 | 3 | 0,2 | 24 | 21 | 1,4 | 3 | 0 |
+| Iñigo Córdoba | M | 15 | 998 | 0 | 2 | 9 | 0,6 | 3 | 0,2 | 13 | 12 | 0,8 | 2 | 0 |
+| Ousmane Camara | F | 11 | 954 | 5 | 1 | 29 | 2,6 | 17 | 1,5 | 21 | 8 | 0,7 | 2 | 0 |
+| A. Jakobsen | F | 13 | 934 | 4 | 1 | 22 | 1,7 | 10 | 0,8 | 9 | 13 | 1,0 | 3 | 0 |
 | Pablo Santiago | F | 14 | 897 | 3 | 2 | 17 | 1,2 | 4 | 0,3 | 13 | 19 | 1,4 | 0 | 0 |
-| A. Jakobsen | M | 12 | 868 | 4 | 1 | 21 | 1,8 | 10 | 0,8 | 8 | 13 | 1,1 | 3 | 0 |
-| Ousmane Camara | F | 10 | 864 | 4 | 1 | 25 | 2,5 | 15 | 1,5 | 20 | 8 | 0,8 | 2 | 0 |
-| Juanjo Nieto | M | 11 | 743 | 0 | 1 | 2 | 0,2 | 1 | 0,1 | 8 | 13 | 1,2 | 3 | 0 |
-| Israel Suero | M | 11 | 721 | 6 | 2 | 14 | 1,3 | 10 | 0,9 | 2 | 12 | 1,1 | 0 | 0 |
-| M. Orozco | F | 9 | 567 | 1 | 4 | 14 | 1,6 | 6 | 0,7 | 11 | 10 | 1,1 | 3 | 1 |
+| Juanjo Nieto | M | 12 | 833 | 0 | 1 | 2 | 0,2 | 1 | 0,1 | 9 | 17 | 1,4 | 3 | 0 |
+| Israel Suero | F | 12 | 787 | 6 | 2 | 15 | 1,2 | 10 | 0,8 | 4 | 13 | 1,1 | 1 | 0 |
+| M. Orozco | M | 10 | 647 | 1 | 4 | 17 | 1,7 | 7 | 0,7 | 15 | 12 | 1,2 | 4 | 1 |
 | Francisco Castillo | M | 6 | 309 | 1 | 1 | 9 | 1,5 | 4 | 0,7 | 4 | 6 | 1,0 | 1 | 0 |
-| Raúl Sánchez | F | 9 | 305 | 0 | 0 | 7 | 0,8 | 2 | 0,2 | 7 | 5 | 0,6 | 1 | 0 |
-| Lucas Alcázar | D | 9 | 304 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 1 | 0,1 | 0 | 0 |
-| A. Gala | M | 11 | 265 | 0 | 0 | 5 | 0,5 | 1 | 0,1 | 6 | 5 | 0,5 | 0 | 0 |
+| Raúl Sánchez | F | 10 | 306 | 0 | 0 | 7 | 0,7 | 2 | 0,2 | 7 | 5 | 0,5 | 1 | 0 |
+| Lucas Alcázar | D | 10 | 305 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 1 | 0,1 | 0 | 0 |
+| A. Gala | M | 12 | 289 | 1 | 0 | 6 | 0,5 | 2 | 0,2 | 7 | 9 | 0,8 | 1 | 0 |
 | Varo García | F | 11 | 205 | 2 | 1 | 7 | 0,6 | 2 | 0,2 | 9 | 8 | 0,7 | 1 | 0 |
 | I. Kostis | D | 4 | 189 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,5 | 0 | 0 |
 | Rodrigo Miguel Ferreira Rêgo | F | 6 | 151 | 0 | 0 | 4 | 0,7 | 1 | 0,2 | 3 | 3 | 0,5 | 0 | 0 |

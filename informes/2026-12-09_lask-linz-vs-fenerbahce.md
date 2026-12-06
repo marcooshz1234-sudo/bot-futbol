@@ -1,12 +1,12 @@
 # Lask Linz – Fenerbahçe
 **Champions League** · League Stage - 6 · 09/12/2026 21:00 (hora España) · Raiffeisen Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 15:25_
+_Actualizadas: 06/12 21:28_
 
-- **1X2:** 1 **2.75**  ·  X **3.75**  ·  2 **2.30**
+- **1X2:** 1 **2.75**  ·  X **3.75**  ·  2 **2.38**
 - **Doble oportunidad:** 1X **1.57**  ·  12 **1.25**  ·  X2 **1.40**
 - **Ambos marcan:** Sí **1.44**  ·  No **2.62**
 - **Goles más/menos:**

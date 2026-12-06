@@ -1,16 +1,16 @@
 # Werder Bremen – Bayer Leverkusen
 **Bundesliga** · Regular Season - 13 · 13/12/2026 19:30 (hora España) · Weserstadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 15:18._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:30_
+_Actualizadas: 06/12 21:31_
 
 - **1X2:** 1 **3.40**  ·  X **3.90**  ·  2 **1.95**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.25**  ·  X2 **1.30**
 - **Ambos marcan:** Sí **1.40**  ·  No **2.75**
 - **Goles más/menos:**
-    - 1,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.11** · menos **6.50**
     - 2,5: más **1.40** · menos **3.00**
     - 3,5: más **2.00** · menos **1.80**
     - 4,5: más **3.40** · menos **1.33**
@@ -32,7 +32,8 @@ _Actualizadas: 05/12 21:30_
     - 2,5: más **2.75** · menos **1.40**
     - 3,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.92** · menos **1.88**
+- **Córners 1X2:** 1 **2.75**  ·  X **8.50**  ·  2 **1.57**
 - **1X2 descanso:** 1 **3.60**  ·  X **2.60**  ·  2 **2.40**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.12** · menos **6.00**
@@ -46,6 +47,10 @@ _Actualizadas: 05/12 21:30_
 - **Win Both Halves:** 1 **11.00**  ·  2 **5.50**
 - **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **3.00**  ·  Home/No **9.00**  ·  Draw/No **23.00**  ·  Away/No **4.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.62**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **3.75**
+- **Home Corners Over/Under:**
+    - 3,5: más **1.67** · menos **2.10**
+- **Away Corners Over/Under:**
+    - 5,5: más **2.00** · menos **1.73**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
 - **Away Player Shots On Target Total:** Arthur Augusto **81.00**  ·  Cedric Itten **7.00**  ·  Malik Tillman **21.00**  ·  Eliesse Ben Seghir **29.00**  ·  Loic Bade **15.00**  ·  Marco Grull **21.00**  ·  Ibrahim Maza **17.00**  ·  Guela Doue **23.00**  ·  Aleix Garcia **101.00**  ·  Montrell Culbreath **34.00**  ·  Salim Musah **11.00**  ·  Facundo Medina **19.00**  ·  Justin Njinmah **34.00**  ·  Niclas Fullkrug **7.00**  ·  Eren Dinkci **41.00**  ·  Youri Regeer **41.00**  ·  Miguel Gutierrez **51.00**  ·  Ludovit Reis **29.00**  ·  Moussa Diaby **23.00**  ·  Ezequiel Fernandez **51.00**  ·  Kenny Quetant **8.00**  ·  Oskar Wojcik **19.00**  ·  Darwin Soylu **34.00**  ·  Paul Erevbenagie **15.00**  ·  Ivan Chuki **29.00**  ·  Jarell Quansah **13.00**  ·  Vazquez Lucas **26.00**  ·  Edmond Tapsoba **13.00**  ·  Jonas Hofmann **34.00**  ·  Martin Terrier **19.00**  ·  Nathan Tella **19.00**  ·  Patrik Schick **4.50**  ·  Robert Andrich **41.00**  ·  Victor Boniface **11.00**  ·  Tim Oermann **23.00**  ·  Amos Pieper **21.00**  ·  Jens Stage **21.00**  ·  Marco Friedl **23.00**  ·  Mitchell Weiser **51.00**  ·  Olivier Deman **29.00**  ·  Niklas Stark **21.00**  ·  Senne Lynen **51.00**  ·  Christian Kofane **11.00**  ·  Afonso Moreira **15.00**  ·  Mick Schmetgens **81.00**  ·  Dariusz Stalmach **21.00**
 - **Home Player Shots:** Arthur Augusto - 1 **1.67**  ·  Arthur Augusto - 2 **4.00**  ·  Arthur Augusto - 3 **11.00**  ·  Arthur Augusto - 4 **21.00**  ·  Cedric Itten - 1 **1.05**  ·  Kenny Quetant - 1 **1.05**  ·  Niclas Fullkrug - 1 **1.02**  ·  Salim Musah - 1 **1.05**  ·  Justin Njinmah - 1 **1.06**  ·  Marco Grull - 1 **1.08**  ·  Jens Stage - 1 **1.18**  ·  Dariusz Stalmach - 1 **1.33**  ·  Ludovit Reis - 1 **1.40**  ·  Senne Lynen - 1 **1.50**  ·  Mick Schmetgens - 1 **1.80**  ·  Olivier Deman - 1 **1.80**  ·  Oskar Wojcik - 1 **1.80**  ·  Niklas Stark - 1 **1.80**  ·  Amos Pieper - 1 **2.00**  ·  Marco Friedl - 1 **2.38**  ·  Cedric Itten - 2 **1.25**  ·  Kenny Quetant - 2 **1.25**  ·  Niclas Fullkrug - 2 **1.14**  ·  Salim Musah - 2 **1.25**  ·  Justin Njinmah - 2 **1.30**  ·  Marco Grull - 2 **1.40**  ·  Jens Stage - 2 **1.80**  ·  Dariusz Stalmach - 2 **2.38**  ·  Ludovit Reis - 2 **2.62**  ·  Senne Lynen - 2 **3.25**  ·  Mick Schmetgens - 2 **4.33**  ·  Olivier Deman - 2 **4.33**  ·  Oskar Wojcik - 2 **4.33**  ·  Niklas Stark - 2 **4.50**  ·  Amos Pieper - 2 **5.50**  ·  Marco Friedl - 2 **8.00**  ·  Cedric Itten - 3 **1.73**  ·  Kenny Quetant - 3 **1.73**  ·  Niclas Fullkrug - 3 **1.44**  ·  Salim Musah - 3 **1.73**  ·  Justin Njinmah - 3 **1.91**  ·  Marco Grull - 3 **2.20**  ·  Jens Stage - 3 **3.40**  ·  Dariusz Stalmach - 3 **5.50**  ·  Ludovit Reis - 3 **6.00**  ·  Senne Lynen - 3 **8.00**  ·  Mick Schmetgens - 3 **13.00**  ·  Olivier Deman - 3 **13.00**  ·  Oskar Wojcik - 3 **13.00**  ·  Niklas Stark - 3 **13.00**  ·  Amos Pieper - 3 **17.00**  ·  Cedric Itten - 4 **2.75**  ·  Kenny Quetant - 4 **2.75**  ·  Niclas Fullkrug - 4 **2.00**  ·  Salim Musah - 4 **2.75**  ·  Justin Njinmah - 4 **3.25**  ·  Marco Grull - 4 **3.75**  ·  Jens Stage - 4 **7.00**  ·  Dariusz Stalmach - 4 **13.00**  ·  Ludovit Reis - 4 **15.00**  ·  Cedric Itten - 5 **5.00**  ·  Kenny Quetant - 5 **5.00**  ·  Niclas Fullkrug - 5 **3.40**  ·  Salim Musah - 5 **5.00**  ·  Justin Njinmah - 5 **6.00**  ·  Marco Grull - 5 **8.00**  ·  Jens Stage - 5 **15.00**  ·  Cedric Itten - 6 **10.00**  ·  Kenny Quetant - 6 **10.00**  ·  Niclas Fullkrug - 6 **5.50**  ·  Salim Musah - 6 **10.00**  ·  Justin Njinmah - 6 **13.00**  ·  Marco Grull - 6 **15.00**  ·  Youri Regeer - 1 **1.80**  ·  Youri Regeer - 2 **4.33**  ·  Youri Regeer - 3 **13.00**  ·  Marco Friedl - 3 **21.00**  ·  Senne Lynen - 4 **21.00**  ·  Paul Erevbenagie - 1 **1.18**  ·  Paul Erevbenagie - 2 **1.80**  ·  Paul Erevbenagie - 3 **3.40**  ·  Paul Erevbenagie - 4 **7.00**  ·  Paul Erevbenagie - 5 **15.00**  ·  Cedric Itten - 7 **19.00**  ·  Niclas Fullkrug - 7 **11.00**  ·  Justin Njinmah - 7 **21.00**  ·  Kenny Quetant - 7 **19.00**  ·  Salim Musah - 7 **19.00**  ·  Niclas Fullkrug - 8 **19.00**  ·  Ivan Chuki - 1 **1.06**  ·  Ivan Chuki - 2 **1.30**  ·  Ivan Chuki - 3 **1.91**  ·  Ivan Chuki - 4 **3.25**  ·  Ivan Chuki - 5 **6.00**  ·  Eren Dinkci - 1 **1.18**  ·  Eren Dinkci - 2 **1.80**  ·  Eren Dinkci - 3 **3.40**  ·  Eren Dinkci - 4 **7.00**  ·  Eren Dinkci - 5 **15.00**  ·  Ivan Chuki - 6 **13.00**  ·  Ivan Chuki - 7 **21.00**  ·  Mitchell Weiser - 1 **1.33**  ·  Mitchell Weiser - 2 **2.38**  ·  Mitchell Weiser - 3 **5.50**  ·  Mitchell Weiser - 4 **13.00**  ·  Darwin Soylu - 3 **3.25**  ·  Darwin Soylu - 4 **7.00**  ·  Darwin Soylu - 5 **15.00**  ·  Darwin Soylu - 2 **1.80**  ·  Darwin Soylu - 1 **1.17**
