@@ -12,7 +12,7 @@ class ListonAlto(unittest.TestCase):
     def test_dato_propio_7_de_10(self):
         self.assertTrue(C.dato_flojo({"detalle": "Celta 5/10 · Villarreal 5/10"}))
         self.assertTrue(C.dato_flojo({"detalle": "Sunderland 6/10 · Tottenham 5/10"}))
-        self.assertFalse(C.dato_flojo({"detalle": "Osasuna 7/10 · Valencia 5/10"}))
+        self.assertFalse(C.dato_flojo({"detalle": "Osasuna 7/10 · Valencia 6/10"}))   # 06/12: el rival, 6/10 o más
 
     def test_frecuencia(self):
         self.assertTrue(C.dato_flojo({"frecuencia": 0.65}))

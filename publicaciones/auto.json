@@ -23963,16 +23963,19 @@
   {
     "id": "2026-12-07-escalera",
     "fecha": "2026-12-07T11:00",
-    "texto": "🪜 Reto escalera · Día 2/7\n\n✅ Día 1 superado: 20,00€ → 40,40€\n\n🇵🇹 União de Leiria marca 2 o más\n\n📈 Cuota @1,80\n💶 40,40€ → 72,72€",
+    "texto": "🪜 Reto escalera · Día 2/7\n\n✅ Día 1 superado: 20,00€ → 40,40€\n\n🇪🇸 Cádiz marca (en Burgos, 16:15)\n🇪🇸 Córdoba marca (contra Las Palmas, 18:30)\n\n👨‍💻 El Córdoba ha marcado en sus 10 últimos partidos.\n👨‍💻 El Cádiz ha marcado en 8 de sus últimos 10 y el Burgos ha encajado en 8.\n\n📈 Cuota @1,68\n💶 40,40€ → 67,87€",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1576551|Total - Home|Over 1.5"
+      "1570048|Total - Away|Over 0.5",
+      "1570052|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.8
-    ]
+      1.53,
+      1.1
+    ],
+    "nota": "06/12 23:30 Marcos: «hazlo tú el contenido de mañana» (antes: União de Leiria marca 2 o más, 6/10)"
   },
   {
     "id": "2026-12-07-pick-seguro-3",

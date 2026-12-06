@@ -5485,5 +5485,35 @@
       "threads": "18038818427850277",
       "threads_enlace": "18414253639207559"
     }
+  },
+  {
+    "id": "2026-12-07-pick-extra-fiorentina",
+    "fecha": "2026-12-07T13:30",
+    "sel": [
+      "1550219|Goals Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.73
+    ],
+    "texto": "Vamos con el primero del lunes 👇\n\n🇮🇹 Fiorentina – Cagliari · 20:45\n\n🍀 Más de 2,5 goles @1,73\n\n👨‍💻 Más de 2,5 goles en 8 de los últimos 10 partidos de la Fiorentina.\n👨‍💻 La Fiorentina ha encajado en 9 de sus últimos 10, y el Cagliari ha marcado en 6.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "nota": "06/12 23:30 Marcos: «si el contenido de mañana no es bueno, hazlo tú»"
+  },
+  {
+    "id": "2026-12-07-pick-extra-malaga",
+    "fecha": "2026-12-07T15:00",
+    "sel": [
+      "1570481|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.73
+    ],
+    "texto": "Otro que nos gusta mucho 🔥\n\n🇪🇸 Sevilla – Málaga · 21:00\n\n🍀 El Málaga marca @1,73\n\n👨‍💻 El Málaga ha marcado en 8 de sus últimos 10 partidos.\n👨‍💻 El Sevilla ha encajado en 7 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "nota": "06/12 23:30 Marcos: «si el contenido de mañana no es bueno, hazlo tú»"
   }
 ]

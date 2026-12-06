@@ -71,6 +71,43 @@ def equipo_del_pick(p, L, V, favor_local, favor_visit):
     return None
 
 
+def _de(n_ok, n):
+    return f"{n_ok} de sus últimos {n}" if n_ok < n else f"sus {n} últimos"
+
+
+def lineas_mercado(p, hist, il, iv, L, V, n=10):
+    """06/12 (Marcos: «explicarlas con datos: en los últimos partidos han marcado tantos, llevan tal racha…»): las
+    frases que de verdad sostienen el pick, con los últimos 10 de cada equipo, como las escribe Claude a mano:
+    «El Cádiz ha marcado en 8 de sus últimos 10.» / «El Burgos ha encajado en 8 de sus últimos 10.»"""
+    m, o = p.get("mercado", ""), str(p.get("opcion", ""))
+    rl, rv = ultimos(hist, il, n), ultimos(hist, iv, n)
+    if len(rl) < 6 or len(rv) < 6:
+        return []
+    out = []
+    lado = "home" if (m == "Total - Home" or o in ("Home", "Home/Draw")) else \
+           "away" if (m == "Total - Away" or o in ("Away", "Draw/Away")) else None
+    yo, rival = ((L, rl), (V, rv)) if lado == "home" else ((V, rv), (L, rl)) if lado == "away" else (None, None)
+    if m.startswith("Total - ") and o.startswith("Over "):
+        k = int(float(o.split()[1]) + 0.5)
+        a = sum(gf >= k for gf, _ in yo[1]); b = sum(gc >= k for _, gc in rival[1])
+        que, enc = ("marcado", "encajado") if k == 1 else (f"marcado {k} o más", f"encajado {k} o más")
+        out += [f"El {yo[0]} ha {que} en {_de(a, len(yo[1]))}.", f"El {rival[0]} ha {enc} en {_de(b, len(rival[1]))}."]
+    elif m == "Match Winner" and lado:
+        a = sum(gf > gc for gf, gc in yo[1]); b = sum(gf <= gc for gf, gc in rival[1])
+        out += [f"El {yo[0]} ha ganado {a} de sus últimos {len(yo[1])}.",
+                f"El {rival[0]} no ha ganado en {_de(b, len(rival[1]))}."]
+    elif m == "Double Chance" and lado:
+        a = sum(gf >= gc for gf, gc in yo[1])
+        out.append(f"El {yo[0]} no ha perdido en {_de(a, len(yo[1]))}.")
+    elif m == "Goals Over/Under" and o.startswith("Over "):
+        k = int(float(o.split()[1]) + 0.5)
+        a = sum(gf + gc >= k for gf, gc in rl); b = sum(gf + gc >= k for gf, gc in rv)
+        g = o.split()[1].replace(".", ",")
+        out += [f"Más de {g} goles en {a} de los últimos {len(rl)} partidos del {L}.",
+                f"Y en {b} de los últimos {len(rv)} del {V}."]
+    return out
+
+
 def razones(p, hist, ex=None, maximo=3):
     """p: pick del pool (con partido_id, liga_id, local/visitante, mercado/opcion). → lista de frases."""
     copa = []
@@ -108,9 +145,9 @@ def razones(p, hist, ex=None, maximo=3):
             # 20/11 (Marcos, otra vez un porqué en contra: «Newcastle marca» con «el Arsenal va 1º y el Newcastle 12º»):
             # la tabla solo se cuenta si el de arriba es el equipo del pick (gana, o empate, marca…); en tarjetas, faltas,
             # tiros o goles del partido no explica nada → fuera
-            if abs(pl - pv) >= 5 and equipo_del_pick(p, L, V, favor_local, favor_visit) == arriba:
-                pa_, pb_ = min(pl, pv), max(pl, pv)
-                cand.append((3, f"El {arriba} va {pa_}º y el {abajo} {pb_}º en la liga."))
+            # 06/12 (Marcos: «pone que este equipo está entre el 1 y el 20 y el otro también… eso no tiene sentido»):
+            # la posición en la tabla ya no se da como argumento; mandan los datos del propio mercado (lineas_mercado)
+            pass
     except Exception:
         pass
     for eq, nombre, sitio in ((il, L, "casa"), (iv, V, "fuera")):
@@ -144,10 +181,13 @@ def razones(p, hist, ex=None, maximo=3):
         bajas = [x for x in les if (x.get("equipo_id") or x.get("team_id")) == rival]
         if len(bajas) >= 3:
             cand.append((1, f"El {V if rival == iv else L} tiene {len(bajas)} bajas."))
+    cand += [(6, f) for f in lineas_mercado(p, hist, il, iv, L, V)]
     cand += copa
     cand.sort(key=lambda x: -x[0])
     vistas, out = set(), []
     for _, f in cand:
+        if re.search(r"\d+º", f):   # 06/12 (Marcos): nada de «va 3º / está 21º»: no explica el pick
+            continue
         if f not in vistas:
             vistas.add(f)
             out.append(f)

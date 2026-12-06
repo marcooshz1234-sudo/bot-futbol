@@ -766,6 +766,10 @@ def dato_flojo(p):
         a, b = int(fr[0][0]), int(fr[0][1])
         if b and a / b < 0.70:
             return True
+        # 06/12 (Marcos: «que busque las mismas cosas que tú»): y el rival tiene que acompañar (6 de 10 o más):
+        # «el Cádiz marca» vale si el Cádiz marca 8/10 Y el Burgos encaja 8/10
+        if len(fr) > 1 and int(fr[1][1]) and int(fr[1][0]) / int(fr[1][1]) < 0.60:
+            return True
     f = p.get("frecuencia")
     if isinstance(f, (int, float)) and f < 0.70:
         return True
