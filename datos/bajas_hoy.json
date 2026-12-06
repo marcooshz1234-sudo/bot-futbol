@@ -20983,6 +20983,12 @@
     "motivo": "Knee Injury"
    },
    {
+    "equipo": 727,
+    "jugador": "M. Gomez",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
     "equipo": 797,
     "jugador": "F. Buonanotte",
     "tipo": "Missing Fixture",
@@ -21872,7 +21878,7 @@
   ],
   "1575558": []
  },
- "ultima": "2026-12-06T03:52:41.738318+01:00",
+ "ultima": "2026-12-06T05:02:46.993438+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

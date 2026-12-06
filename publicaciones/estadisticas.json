@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 04:24",
+ "actualizado": "2026-12-06 05:03",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4462,
-   "hoy": 0,
+   "seguidores": 4463,
+   "hoy": 1,
    "serie": [
     4430,
     4440,
@@ -24,7 +24,7 @@
     4450,
     4458,
     4462,
-    4462
+    4463
    ]
   },
   "facebook": {
@@ -54,8 +54,8 @@
    ]
   }
  },
- "total": 5094,
- "total_hoy": 2,
+ "total": 5095,
+ "total_hoy": 3,
  "likes_hoy": 0,
  "proximo": {
   "hora": "09:00",
@@ -63,14 +63,14 @@
   "titulo": "Combi por 39,22"
  },
  "ayer": {
-  "aciertos": 17,
-  "total": 34
+  "aciertos": 20,
+  "total": 38
  },
  "escalera": {
   "dia": 1,
   "de": 7,
   "stake": 20.0,
-  "objetivo": 47.0,
+  "objetivo": 40.4,
   "fecha": "2026-12-06"
  },
  "historial": {
@@ -336,7 +336,7 @@
   },
   "2026-12-06": {
    "instagram": 59,
-   "threads": 4462,
+   "threads": 4463,
    "facebook": 1,
    "telegram": 572
   }

@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-06",
- "generado": "2026-12-06T04:13+01:00",
+ "generado": "2026-12-06T05:03+01:00",
  "rango": [
   "2026-12-06",
   "2026-12-09"
@@ -92,20 +92,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/85.png"
     },
     {
-     "sel": "1635615|Match Winner|Home",
-     "texto": "Gana AS Roma",
-     "cuota": 1.53,
-     "p": 0.745,
-     "dato": "AS Roma: VVVVV en sus últimos 5",
-     "nota": 0.8097181101681468,
+     "sel": "1635615|Total - Away|Over 0.5",
+     "texto": "Sporting CP marca",
+     "cuota": 1.4,
+     "p": 0.822,
+     "dato": "marca 1,9 por partido y el rival encaja 1,0",
+     "nota": 0.8766114051201964,
      "partido": "AS Roma–Sporting CP",
      "hora": "2026-12-08T21:00",
      "logo_l": "https://media.api-sports.io/football/teams/497.png",
      "logo_v": "https://media.api-sports.io/football/teams/228.png"
     }
    ],
-   "cuota": 28.7,
-   "media": 0.8995950807310585,
+   "cuota": 26.26,
+   "media": 0.9091512657242085,
    "dia": "2026-12-08"
   },
   {
@@ -152,18 +152,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     },
     {
-     "sel": "1635680|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.57,
-     "p": 0.791,
-     "dato": "2,9 goles de media en las segundas partes de los dos",
-     "nota": 0.8978111558598375,
-     "partido": "Lens–Bodo/Glimt",
-     "hora": "2026-12-09T21:00",
-     "logo_l": "https://media.api-sports.io/football/teams/116.png",
-     "logo_v": "https://media.api-sports.io/football/teams/327.png"
-    },
-    {
      "sel": "1635676|Double Chance|Home/Draw",
      "texto": "Lask Linz o empate",
      "cuota": 1.57,
@@ -190,6 +178,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/505.png"
     },
     {
+     "sel": "1635680|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.57,
+     "p": 0.767,
+     "dato": "2,8 goles de media en las segundas partes de los dos",
+     "nota": 0.8554762746829369,
+     "partido": "Lens–Bodo/Glimt",
+     "hora": "2026-12-09T21:00",
+     "logo_l": "https://media.api-sports.io/football/teams/116.png",
+     "logo_v": "https://media.api-sports.io/football/teams/327.png"
+    },
+    {
      "sel": "1635740|Away Player Shots|Ayase Ueda - 3",
      "texto": "Ayase Ueda: 3+ remates",
      "cuota": 1.4,
@@ -205,7 +205,7 @@
     }
    ],
    "cuota": 16.18,
-   "media": 0.9123707621295337,
+   "media": 0.9063229219614051,
    "dia": "2026-12-09"
   }
  ],
@@ -358,18 +358,6 @@
      "hora": "2026-12-06T21:00"
     },
     {
-     "sel": "1570475|Player Fouls Committed|Marc Pubill - 1",
-     "texto": "Marc Pubill: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (0-1-1-1-2-1)",
-     "nota": 0.864,
-     "equipo": "Atletico Madrid",
-     "lado": "L",
-     "partido": "Atletico Madrid–Real Betis",
-     "hora": "2026-12-06T21:00"
-    },
-    {
      "sel": "1570475|Player Fouls Committed|Ademola Lookman - 1",
      "texto": "Ademola Lookman: comete 1+ falta",
      "cuota": 1.4,
@@ -382,7 +370,7 @@
      "hora": "2026-12-06T21:00"
     }
    ],
-   "cuota": 4.23
+   "cuota": 2.94
   },
   {
    "equipo": "Real Betis",
@@ -554,15 +542,15 @@
     {
      "sel": "1557504|Total - Away|Over 0.5",
      "texto": "Sunderland marca",
-     "cuota": 1.5,
+     "cuota": 1.53,
      "p": 0.754,
      "dato": "marca 1,1 por partido y el rival encaja 1,5",
-     "nota": 0.8202240318351002,
+     "nota": 0.8255402378222582,
      "partido": "Newcastle–Sunderland",
      "hora": "2026-12-06T15:00"
     }
    ],
-   "cuota": 3.78
+   "cuota": 3.86
   },
   {
    "equipo": "Tottenham",
@@ -770,11 +758,11 @@
      "hora": "2026-12-06T15:00"
     },
     {
-     "sel": "1550223|Away Player Shots|Mario Pasalic - 1",
-     "texto": "Mario Pasalic: 1+ remate",
+     "sel": "1550223|Away Player Shots|Nikola Krstovic - 3",
+     "texto": "Nikola Krstovic: 3+ remates",
      "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,60 por 90' (0-2-2-1-3-1)",
+     "dato": "cumple 5/6 siendo titular · 4,35 por 90' (6-4-3-2-6-4)",
      "nota": 0.864,
      "equipo": "Atalanta",
      "lado": "V",
@@ -782,12 +770,12 @@
      "hora": "2026-12-06T15:00"
     },
     {
-     "sel": "1550223|Away Player Shots|Nikola Krstovic - 3",
-     "texto": "Nikola Krstovic: 3+ remates",
-     "cuota": 1.44,
+     "sel": "1550223|Away Player Shots|Mario Pasalic - 1",
+     "texto": "Mario Pasalic: 1+ remate",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 4,35 por 90' (6-4-3-2-6-4)",
-     "nota": 0.864,
+     "dato": "cumple 5/6 siendo titular · 1,60 por 90' (0-2-2-1-3-1)",
+     "nota": 0.84,
      "equipo": "Atalanta",
      "lado": "V",
      "partido": "Lazio–Atalanta",
@@ -805,7 +793,7 @@
      "hora": "2026-12-06T15:00"
     }
    ],
-   "cuota": 7.74
+   "cuota": 7.52
   },
   {
    "equipo": "Juventus",
@@ -1211,6 +1199,50 @@
    "cuota": 2.26
   },
   {
+   "equipo": "Barcelona",
+   "liga": "Champions League",
+   "partido": "Barcelona–Manchester City",
+   "hora": "2026-12-08T21:00",
+   "logo": "https://media.api-sports.io/football/teams/529.png",
+   "patas": [
+    {
+     "sel": "1635626|Home Player Shots|Xavi Espart - 1",
+     "texto": "Xavi Espart: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (1-1-1-1-0-2)",
+     "nota": 0.864,
+     "equipo": "Barcelona",
+     "lado": "L",
+     "partido": "Barcelona–Manchester City",
+     "hora": "2026-12-08T21:00"
+    },
+    {
+     "sel": "1635626|Home Player Shots|Marc Bernal - 1",
+     "texto": "Marc Bernal: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
+     "nota": 0.84,
+     "equipo": "Barcelona",
+     "lado": "L",
+     "partido": "Barcelona–Manchester City",
+     "hora": "2026-12-08T21:00"
+    },
+    {
+     "sel": "1635626|To Win Either Half|Home",
+     "texto": "Barcelona gana alguna de las dos partes",
+     "cuota": 1.44,
+     "p": 0.7,
+     "dato": "Barcelona: VVVVV en sus últimos 5",
+     "nota": 0.6918375168593056,
+     "partido": "Barcelona–Manchester City",
+     "hora": "2026-12-08T21:00"
+    }
+   ],
+   "cuota": 2.9
+  },
+  {
    "equipo": "Real Madrid",
    "liga": "Champions League",
    "partido": "Arsenal–Real Madrid",
@@ -1300,10 +1332,10 @@
     {
      "sel": "1557504|Home Player Shots|Lewis Hall - 1",
      "texto": "Lewis Hall: 1+ remate",
-     "cuota": 1.62,
+     "cuota": 1.57,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 1,19 por 90' (1-1-2-2-0-1)",
-     "nota": 0.9240000000000002,
+     "nota": 0.9140000000000001,
      "equipo": "Newcastle",
      "lado": "L",
      "partido": "Newcastle–Sunderland",
@@ -1453,7 +1485,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 400.33,
+   "cuota": 387.97,
    "prob": 0.051
   },
   {
@@ -1489,14 +1521,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/499.png"
     },
     {
-     "sel": "1557504|Away Player Shots|Jules Ahoka - 1",
-     "texto": "Jules Ahoka: 1+ remate",
-     "cuota": 1.4,
+     "sel": "1557504|Home Player Shots|Lewis Hall - 1",
+     "texto": "Lewis Hall: 1+ remate",
+     "cuota": 1.57,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,01 por 90' (2-1-0-1-1-1)",
-     "nota": 0.84,
-     "equipo": "Sunderland",
-     "lado": "V",
+     "dato": "cumple 5/6 siendo titular · 1,19 por 90' (1-1-2-2-0-1)",
+     "nota": 0.9140000000000001,
+     "equipo": "Newcastle",
+     "lado": "L",
      "partido": "Newcastle–Sunderland",
      "hora": "2026-12-06T15:00",
      "liga": "Premier League",
@@ -1592,7 +1624,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 31.84,
+   "cuota": 35.71,
    "prob": 0.248,
    "clave": "dia-2026-12-06-a",
    "titulo": "📅 La del domingo · A",
@@ -1629,19 +1661,19 @@
      "solo_todo": true
     },
     {
-     "sel": "1550223|Player Fouls Committed|Eljif Elmas - 1",
-     "texto": "Eljif Elmas: comete 1+ falta",
-     "cuota": 1.44,
+     "sel": "1557504|Away Player Shots|Jules Ahoka - 1",
+     "texto": "Jules Ahoka: 1+ remate",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,70 por 90' (2-5-1-0-1-1)",
-     "nota": 0.864,
-     "equipo": "Atalanta",
+     "dato": "cumple 5/6 siendo titular · 1,01 por 90' (2-1-0-1-1-1)",
+     "nota": 0.84,
+     "equipo": "Sunderland",
      "lado": "V",
-     "partido": "Lazio–Atalanta",
+     "partido": "Newcastle–Sunderland",
      "hora": "2026-12-06T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/487.png",
-     "logo_v": "https://media.api-sports.io/football/teams/499.png"
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/34.png",
+     "logo_v": "https://media.api-sports.io/football/teams/746.png"
     },
     {
      "sel": "1575246|Player Fouls Committed|Waldemar Anton - 1",
@@ -1731,7 +1763,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 33.03,
+   "cuota": 32.11,
    "prob": 0.072,
    "clave": "dia-2026-12-06-b",
    "titulo": "📅 La del domingo · B",
@@ -2287,6 +2319,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
+     "sel": "1635615|Total - Away|Over 0.5",
+     "texto": "Sporting CP marca",
+     "cuota": 1.4,
+     "p": 0.822,
+     "dato": "marca 1,9 por partido y el rival encaja 1,0",
+     "nota": 0.8766114051201964,
+     "partido": "AS Roma–Sporting CP",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/497.png",
+     "logo_v": "https://media.api-sports.io/football/teams/228.png"
+    },
+    {
      "sel": "1635699|Home Player Shots|Rafa Marin - 1",
      "texto": "Rafa Marin: 1+ remate",
      "cuota": 1.67,
@@ -2302,14 +2347,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/569.png"
     },
     {
-     "sel": "1635626|Away Player Shots|Elliot Anderson - 1",
-     "texto": "Elliot Anderson: 1+ remate",
-     "cuota": 1.5,
+     "sel": "1635626|Home Player Shots|Marc Bernal - 1",
+     "texto": "Marc Bernal: 1+ remate",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-1-0-1-2-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "Manchester City",
-     "lado": "V",
+     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
+     "nota": 0.84,
+     "equipo": "Barcelona",
+     "lado": "L",
      "partido": "Barcelona–Manchester City",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2330,19 +2375,6 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/66.png",
      "logo_v": "https://media.api-sports.io/football/teams/85.png"
-    },
-    {
-     "sel": "1635615|Match Winner|Home",
-     "texto": "Gana AS Roma",
-     "cuota": 1.53,
-     "p": 0.745,
-     "dato": "AS Roma: VVVVV en sus últimos 5",
-     "nota": 0.8097181101681468,
-     "partido": "AS Roma–Sporting CP",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/497.png",
-     "logo_v": "https://media.api-sports.io/football/teams/228.png"
     },
     {
      "sel": "1635608|Goals Over/Under|Over 2.5",
@@ -2372,8 +2404,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 57.77,
-   "prob": 0.079
+   "cuota": 49.34,
+   "prob": 0.087
   },
   {
    "patas": [
@@ -2406,14 +2438,27 @@
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
-     "sel": "1635626|Away Player Shots|Elliot Anderson - 1",
-     "texto": "Elliot Anderson: 1+ remate",
-     "cuota": 1.5,
+     "sel": "1635615|Total - Away|Over 0.5",
+     "texto": "Sporting CP marca",
+     "cuota": 1.4,
+     "p": 0.822,
+     "dato": "marca 1,9 por partido y el rival encaja 1,0",
+     "nota": 0.8766114051201964,
+     "partido": "AS Roma–Sporting CP",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/497.png",
+     "logo_v": "https://media.api-sports.io/football/teams/228.png"
+    },
+    {
+     "sel": "1635626|Home Player Shots|Marc Bernal - 1",
+     "texto": "Marc Bernal: 1+ remate",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-1-0-1-2-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "Manchester City",
-     "lado": "V",
+     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
+     "nota": 0.84,
+     "equipo": "Barcelona",
+     "lado": "L",
      "partido": "Barcelona–Manchester City",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2436,19 +2481,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/85.png"
     },
     {
-     "sel": "1635615|Match Winner|Home",
-     "texto": "Gana AS Roma",
-     "cuota": 1.53,
-     "p": 0.745,
-     "dato": "AS Roma: VVVVV en sus últimos 5",
-     "nota": 0.8097181101681468,
-     "partido": "AS Roma–Sporting CP",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/497.png",
-     "logo_v": "https://media.api-sports.io/football/teams/228.png"
-    },
-    {
      "sel": "1635608|Goals Over/Under|Over 2.5",
      "texto": "Más de 2,5 goles",
      "cuota": 1.53,
@@ -2465,9 +2497,9 @@
      "sel": "1635699|Both Teams Score|Yes",
      "texto": "Ambos marcan (Napoli–Club Brugge KV)",
      "cuota": 1.44,
-     "p": 0.7,
-     "dato": "marcan los dos en el 50% y el 100% de sus partidos",
-     "nota": 0.7,
+     "p": 0.689,
+     "dato": "marcan los dos en el 44% y el 100% de sus partidos",
+     "nota": 0.689,
      "partido": "Napoli–Club Brugge KV",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2491,24 +2523,157 @@
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
-     "sel": "1635626|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.4,
-     "p": 0.723,
-     "dato": "2,5 goles de media en las segundas partes de los dos",
-     "nota": 0.7087771456830407,
+     "sel": "1635615|Match Winner|Home",
+     "texto": "Gana AS Roma",
+     "cuota": 1.5,
+     "p": 0.745,
+     "dato": "AS Roma: VVVVV en sus últimos 5",
+     "nota": 0.804536369855103,
+     "partido": "AS Roma–Sporting CP",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/497.png",
+     "logo_v": "https://media.api-sports.io/football/teams/228.png"
+    }
+   ],
+   "cuota": 34.28,
+   "prob": 0.099,
+   "clave": "dia-2026-12-08-a",
+   "titulo": "📅 La del martes · A",
+   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
+   "liga": "Varias"
+  },
+  {
+   "patas": [
+    {
+     "sel": "1635744|Double Chance|Home/Draw",
+     "texto": "Viking o empate",
+     "cuota": 1.57,
+     "p": 0.686,
+     "dato": "Viking: VEV en sus últimos 5",
+     "nota": 0.7105832170794556,
+     "partido": "Viking–Feyenoord",
+     "hora": "2026-12-08T18:45",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/759.png",
+     "logo_v": "https://media.api-sports.io/football/teams/209.png"
+    },
+    {
+     "sel": "1635626|Home Player Shots|Xavi Espart - 1",
+     "texto": "Xavi Espart: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (1-1-1-1-0-2)",
+     "nota": 0.864,
+     "equipo": "Barcelona",
+     "lado": "L",
      "partido": "Barcelona–Manchester City",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/529.png",
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
+    },
+    {
+     "sel": "1635696|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.53,
+     "p": 0.733,
+     "dato": "2,6 goles de media en las segundas partes de los dos",
+     "nota": 0.7870656840261224,
+     "partido": "Manchester United–RB Leipzig",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/33.png",
+     "logo_v": "https://media.api-sports.io/football/teams/173.png"
+    },
+    {
+     "sel": "1635608|Double Chance|Home/Draw",
+     "texto": "AEK Athens FC o empate",
+     "cuota": 1.5,
+     "p": 0.721,
+     "dato": "AEK Athens FC: DVV en sus últimos 5",
+     "nota": 0.7610662789977933,
+     "partido": "AEK Athens FC–Galatasaray",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/575.png",
+     "logo_v": "https://media.api-sports.io/football/teams/645.png"
+    },
+    {
+     "sel": "1635618|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.44,
+     "p": 0.703,
+     "dato": "más de 2,5 goles en el 70% y el 80% de sus partidos",
+     "nota": 0.6971667463571211,
+     "partido": "Aston Villa–Paris Saint Germain",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/66.png",
+     "logo_v": "https://media.api-sports.io/football/teams/85.png"
+    },
+    {
+     "sel": "1635615|Both Teams Score|Yes",
+     "texto": "Ambos marcan (AS Roma–Sporting CP)",
+     "cuota": 1.53,
+     "p": 0.573,
+     "dato": "marcan los dos en el 44% y el 38% de sus partidos",
+     "nota": 0.573,
+     "partido": "AS Roma–Sporting CP",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/497.png",
+     "logo_v": "https://media.api-sports.io/football/teams/228.png",
+     "solo_todo": true
+    },
+    {
+     "sel": "1635626|Away Player Shots|Elliot Anderson - 1",
+     "texto": "Elliot Anderson: 1+ remate",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-1-0-1-2-2)",
+     "nota": 0.9000000000000001,
+     "equipo": "Manchester City",
+     "lado": "V",
+     "partido": "Barcelona–Manchester City",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/529.png",
+     "logo_v": "https://media.api-sports.io/football/teams/50.png"
+    },
+    {
+     "sel": "1635608|Both Teams Score|Yes",
+     "texto": "Ambos marcan (AEK Athens FC–Galatasaray)",
+     "cuota": 1.44,
+     "p": 0.681,
+     "dato": "marcan los dos en el 33% y el 100% de sus partidos",
+     "nota": 0.681,
+     "partido": "AEK Athens FC–Galatasaray",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/575.png",
+     "logo_v": "https://media.api-sports.io/football/teams/645.png",
+     "solo_todo": true
+    },
+    {
+     "sel": "1635618|Both Teams Score|Yes",
+     "texto": "Ambos marcan",
+     "cuota": 1.44,
+     "p": 0.696,
+     "dato": "marcan los dos en el 70% y el 70% de sus partidos",
+     "nota": 0.684506584961166,
+     "partido": "Aston Villa–Paris Saint Germain",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/66.png",
+     "logo_v": "https://media.api-sports.io/football/teams/85.png"
     }
    ],
-   "cuota": 37.46,
-   "prob": 0.089,
-   "clave": "dia-2026-12-08-a",
-   "titulo": "📅 La del martes · A",
-   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
+   "cuota": 35.56,
+   "prob": 0.044,
+   "clave": "dia-2026-12-08-b",
+   "titulo": "📅 La del martes · B",
+   "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
    "liga": "Varias"
   },
   {
@@ -2540,9 +2705,9 @@
     {
      "sel": "1635626|Results/Both Teams Score|Home/Yes",
      "texto": "Gana Barcelona y ambos marcan",
-     "cuota": 2.5,
-     "p": 0.38,
-     "dato": "Barcelona: VVVVD en sus últimos 5 · se esperan 2,5-1,6 goles",
+     "cuota": 2.6,
+     "p": 0.373,
+     "dato": "Barcelona: VVVVV en sus últimos 5 · se esperan 2,5-1,5 goles",
      "partido": "Barcelona–Manchester City",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2550,8 +2715,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     }
    ],
-   "cuota": 12.1,
-   "prob": 0.057,
+   "cuota": 12.58,
+   "prob": 0.056,
    "clave": "tema-2026-12-08-gana_btts",
    "titulo": "⚽🏆 Gana y ambos marcan · martes",
    "expl": "El favorito gana y marcan los dos · @10-15",
@@ -2586,9 +2751,9 @@
     {
      "sel": "1635626|Both Teams Score|Yes",
      "texto": "Ambos marcan (Barcelona–Manchester City)",
-     "cuota": 1.28,
-     "p": 0.715,
-     "dato": "marcan los dos en el 70% y el 62% de sus partidos",
+     "cuota": 1.25,
+     "p": 0.731,
+     "dato": "marcan los dos en el 73% y el 67% de sus partidos",
      "partido": "Barcelona–Manchester City",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2611,8 +2776,8 @@
      "sel": "1635699|Both Teams Score|Yes",
      "texto": "Ambos marcan (Napoli–Club Brugge KV)",
      "cuota": 1.44,
-     "p": 0.7,
-     "dato": "marcan los dos en el 50% y el 100% de sus partidos",
+     "p": 0.689,
+     "dato": "marcan los dos en el 44% y el 100% de sus partidos",
      "partido": "Napoli–Club Brugge KV",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2644,8 +2809,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/85.png"
     }
    ],
-   "cuota": 12.02,
-   "prob": 0.072,
+   "cuota": 11.74,
+   "prob": 0.073,
    "clave": "tema-2026-12-08-btts",
    "titulo": "⚽⚽ Ambos marcan · martes",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -2702,6 +2867,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
+     "sel": "1635626|Home Player Shots|Xavi Espart - 1",
+     "texto": "Xavi Espart: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (1-1-1-1-0-2)",
+     "nota": 0.864,
+     "equipo": "Barcelona",
+     "lado": "L",
+     "partido": "Barcelona–Manchester City",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/529.png",
+     "logo_v": "https://media.api-sports.io/football/teams/50.png"
+    },
+    {
      "sel": "1635618|Away Player Shots|Achraf Hakimi - 2",
      "texto": "Achraf Hakimi: 2+ remates",
      "cuota": 1.8,
@@ -2717,30 +2897,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/85.png"
     },
     {
-     "sel": "1635699|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.62,
-     "p": 0.737,
-     "dato": "2,6 goles de media en las segundas partes de los dos",
-     "nota": 0.8107046441590177,
-     "partido": "Napoli–Club Brugge KV",
+     "sel": "1635615|Match Winner|Home",
+     "texto": "Gana AS Roma",
+     "cuota": 1.5,
+     "p": 0.745,
+     "dato": "AS Roma: VVVVV en sus últimos 5",
+     "nota": 0.804536369855103,
+     "partido": "AS Roma–Sporting CP",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/569.png"
-    },
-    {
-     "sel": "1635626|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.4,
-     "p": 0.723,
-     "dato": "2,5 goles de media en las segundas partes de los dos",
-     "nota": 0.7087771456830407,
-     "partido": "Barcelona–Manchester City",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png"
+     "logo_l": "https://media.api-sports.io/football/teams/497.png",
+     "logo_v": "https://media.api-sports.io/football/teams/228.png"
     },
     {
      "sel": "1635608|Double Chance|Home/Draw",
@@ -2756,18 +2923,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/645.png"
     },
     {
-     "sel": "1635615|Both Teams Score|Yes",
-     "texto": "Ambos marcan (AS Roma–Sporting CP)",
-     "cuota": 1.53,
-     "p": 0.573,
-     "dato": "marcan los dos en el 44% y el 38% de sus partidos",
-     "nota": 0.573,
-     "partido": "AS Roma–Sporting CP",
+     "sel": "1635699|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.62,
+     "p": 0.719,
+     "dato": "2,5 goles de media en las segundas partes de los dos",
+     "nota": 0.7770346216873117,
+     "partido": "Napoli–Club Brugge KV",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/497.png",
-     "logo_v": "https://media.api-sports.io/football/teams/228.png",
-     "solo_todo": true
+     "logo_l": "https://media.api-sports.io/football/teams/492.png",
+     "logo_v": "https://media.api-sports.io/football/teams/569.png"
     },
     {
      "sel": "1635633|Both Teams Score|Yes",
@@ -2784,8 +2950,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 58.52,
-   "prob": 0.045
+   "cuota": 59.01,
+   "prob": 0.064
   },
   {
    "clave": "todo-2026-12-08-3",
@@ -2835,31 +3001,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
-     "sel": "1635615|Match Winner|Home",
-     "texto": "Gana AS Roma",
-     "cuota": 1.53,
-     "p": 0.745,
-     "dato": "AS Roma: VVVVV en sus últimos 5",
-     "nota": 0.8097181101681468,
-     "partido": "AS Roma–Sporting CP",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/497.png",
-     "logo_v": "https://media.api-sports.io/football/teams/228.png"
-    },
-    {
-     "sel": "1635626|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Barcelona–Manchester City)",
-     "cuota": 1.28,
-     "p": 0.715,
-     "dato": "marcan los dos en el 70% y el 62% de sus partidos",
-     "nota": 0.715,
+     "sel": "1635626|Away Player Shots|Elliot Anderson - 1",
+     "texto": "Elliot Anderson: 1+ remate",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-1-0-1-2-2)",
+     "nota": 0.9000000000000001,
+     "equipo": "Manchester City",
+     "lado": "V",
      "partido": "Barcelona–Manchester City",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
      "sel": "1635618|Goals Over/Under|Over 2.5",
@@ -2878,9 +3032,9 @@
      "sel": "1635699|Both Teams Score|Yes",
      "texto": "Ambos marcan (Napoli–Club Brugge KV)",
      "cuota": 1.44,
-     "p": 0.7,
-     "dato": "marcan los dos en el 50% y el 100% de sus partidos",
-     "nota": 0.7,
+     "p": 0.689,
+     "dato": "marcan los dos en el 44% y el 100% de sus partidos",
+     "nota": 0.689,
      "partido": "Napoli–Club Brugge KV",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2903,6 +3057,20 @@
      "solo_todo": true
     },
     {
+     "sel": "1635615|Both Teams Score|Yes",
+     "texto": "Ambos marcan (AS Roma–Sporting CP)",
+     "cuota": 1.53,
+     "p": 0.573,
+     "dato": "marcan los dos en el 44% y el 38% de sus partidos",
+     "nota": 0.573,
+     "partido": "AS Roma–Sporting CP",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/497.png",
+     "logo_v": "https://media.api-sports.io/football/teams/228.png",
+     "solo_todo": true
+    },
+    {
      "sel": "1635633|Both Teams Score|Yes",
      "texto": "Ambos marcan (Bayern München–Slavia Praha)",
      "cuota": 1.75,
@@ -2917,8 +3085,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 45.03,
-   "prob": 0.047
+   "cuota": 52.77,
+   "prob": 0.04
   },
   {
    "clave": "todo-2026-12-09",
@@ -2999,19 +3167,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     },
     {
-     "sel": "1635680|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.57,
-     "p": 0.791,
-     "dato": "2,9 goles de media en las segundas partes de los dos",
-     "nota": 0.8978111558598375,
-     "partido": "Lens–Bodo/Glimt",
-     "hora": "2026-12-09T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/116.png",
-     "logo_v": "https://media.api-sports.io/football/teams/327.png"
-    },
-    {
      "sel": "1635676|Double Chance|Home/Draw",
      "texto": "Lask Linz o empate",
      "cuota": 1.57,
@@ -3023,6 +3178,19 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/1026.png",
      "logo_v": "https://media.api-sports.io/football/teams/611.png"
+    },
+    {
+     "sel": "1635680|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.57,
+     "p": 0.767,
+     "dato": "2,8 goles de media en las segundas partes de los dos",
+     "nota": 0.8554762746829369,
+     "partido": "Lens–Bodo/Glimt",
+     "hora": "2026-12-09T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/116.png",
+     "logo_v": "https://media.api-sports.io/football/teams/327.png"
     },
     {
      "sel": "1635740|Away Player Shots|Ayase Ueda - 3",
@@ -3041,7 +3209,7 @@
     }
    ],
    "cuota": 24.27,
-   "prob": 0.151
+   "prob": 0.146
   },
   {
    "patas": [
@@ -3118,19 +3286,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     },
     {
-     "sel": "1635680|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.57,
-     "p": 0.791,
-     "dato": "2,9 goles de media en las segundas partes de los dos",
-     "nota": 0.8978111558598375,
-     "partido": "Lens–Bodo/Glimt",
-     "hora": "2026-12-09T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/116.png",
-     "logo_v": "https://media.api-sports.io/football/teams/327.png"
-    },
-    {
      "sel": "1635676|Double Chance|Home/Draw",
      "texto": "Lask Linz o empate",
      "cuota": 1.57,
@@ -3142,6 +3297,19 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/1026.png",
      "logo_v": "https://media.api-sports.io/football/teams/611.png"
+    },
+    {
+     "sel": "1635680|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.57,
+     "p": 0.767,
+     "dato": "2,8 goles de media en las segundas partes de los dos",
+     "nota": 0.8554762746829369,
+     "partido": "Lens–Bodo/Glimt",
+     "hora": "2026-12-09T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/116.png",
+     "logo_v": "https://media.api-sports.io/football/teams/327.png"
     },
     {
      "sel": "1635740|Away Player Shots|Ayase Ueda - 3",
@@ -3175,7 +3343,7 @@
     }
    ],
    "cuota": 37.13,
-   "prob": 0.12,
+   "prob": 0.117,
    "clave": "dia-2026-12-09-a",
    "titulo": "📅 La del miércoles · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -3199,8 +3367,8 @@
      "sel": "1635680|Both Teams Score|Yes",
      "texto": "Ambos marcan (Lens–Bodo/Glimt)",
      "cuota": 1.36,
-     "p": 0.737,
-     "dato": "marcan los dos en el 75% y el 75% de sus partidos",
+     "p": 0.724,
+     "dato": "marcan los dos en el 67% y el 75% de sus partidos",
      "partido": "Lens–Bodo/Glimt",
      "hora": "2026-12-09T21:00",
      "liga": "Champions League",
@@ -3269,7 +3437,7 @@
     }
    ],
    "cuota": 12.95,
-   "prob": 0.048,
+   "prob": 0.047,
    "clave": "tema-2026-12-09-btts",
    "titulo": "⚽⚽ Ambos marcan · miércoles",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -3339,20 +3507,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/505.png"
     },
     {
-     "sel": "1635680|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Lens–Bodo/Glimt)",
-     "cuota": 1.36,
-     "p": 0.737,
-     "dato": "marcan los dos en el 75% y el 75% de sus partidos",
-     "nota": 0.737,
-     "partido": "Lens–Bodo/Glimt",
-     "hora": "2026-12-09T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/116.png",
-     "logo_v": "https://media.api-sports.io/football/teams/327.png",
-     "solo_todo": true
-    },
-    {
      "sel": "1635676|To Win Either Half|Home",
      "texto": "Lask Linz gana alguna de las dos partes",
      "cuota": 1.8,
@@ -3364,6 +3518,20 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/1026.png",
      "logo_v": "https://media.api-sports.io/football/teams/611.png"
+    },
+    {
+     "sel": "1635680|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Lens–Bodo/Glimt)",
+     "cuota": 1.36,
+     "p": 0.724,
+     "dato": "marcan los dos en el 67% y el 75% de sus partidos",
+     "nota": 0.724,
+     "partido": "Lens–Bodo/Glimt",
+     "hora": "2026-12-09T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/116.png",
+     "logo_v": "https://media.api-sports.io/football/teams/327.png",
+     "solo_todo": true
     },
     {
      "sel": "1635740|Both Teams Score|Yes",
@@ -3395,7 +3563,7 @@
     }
    ],
    "cuota": 28.31,
-   "prob": 0.056
+   "prob": 0.055
   },
   {
    "clave": "todo-2026-12-09-3",
@@ -3446,6 +3614,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/541.png"
     },
     {
+     "sel": "1635680|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.57,
+     "p": 0.767,
+     "dato": "2,8 goles de media en las segundas partes de los dos",
+     "nota": 0.8554762746829369,
+     "partido": "Lens–Bodo/Glimt",
+     "hora": "2026-12-09T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/116.png",
+     "logo_v": "https://media.api-sports.io/football/teams/327.png"
+    },
+    {
      "sel": "1635740|Away Player Shots|Ayase Ueda - 3",
      "texto": "Ayase Ueda: 3+ remates",
      "cuota": 1.4,
@@ -3459,19 +3640,6 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/172.png",
      "logo_v": "https://media.api-sports.io/football/teams/79.png"
-    },
-    {
-     "sel": "1635680|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.4,
-     "p": 0.733,
-     "dato": "más de 2,5 goles en el 62% y el 100% de sus partidos",
-     "nota": 0.7266883037767389,
-     "partido": "Lens–Bodo/Glimt",
-     "hora": "2026-12-09T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/116.png",
-     "logo_v": "https://media.api-sports.io/football/teams/327.png"
     },
     {
      "sel": "1635676|Goals Over/Under - Second Half|Over 1.5",
@@ -3515,8 +3683,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 23.14,
-   "prob": 0.078
+   "cuota": 25.95,
+   "prob": 0.081
   }
  ],
  "otras_ligas": false,
