@@ -25791,7 +25791,7 @@
     "cuotas": [
       1.73,
       1.53,
-      1.5,
+      1.53,
       1.67,
       1.62,
       1.67,
@@ -25807,7 +25807,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-06T20:32"
   },
   {
     "id": "2026-12-07-loca-th-noche-2300-escudos",
