@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 11:43",
+ "actualizado": "2026-12-06 11:51",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -342,18 +342,18 @@
   }
  },
  "tipos_instagram": {
+  "Otros (reel)": {
+   "posts": 43,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Escalera (reel)": {
    "posts": 7,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Cuota 3 (reel)": {
-   "posts": 2,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Otros (reel)": {
-   "posts": 42,
+   "posts": 1,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
