@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-06",
- "generado": "2026-12-06T01:38+01:00",
+ "generado": "2026-12-06T02:09+01:00",
  "rango": [
   "2026-12-06",
   "2026-12-09"
@@ -837,19 +837,9 @@
      "lado": "L",
      "partido": "Juventus–Udinese",
      "hora": "2026-12-06T18:00"
-    },
-    {
-     "sel": "1550222|Match Winner|Home",
-     "texto": "Gana Juventus",
-     "cuota": 1.42,
-     "p": 0.706,
-     "dato": "Juventus: VVVVE en sus últimos 5",
-     "nota": 0.6910719066269122,
-     "partido": "Juventus–Udinese",
-     "hora": "2026-12-06T18:00"
     }
    ],
-   "cuota": 3.19
+   "cuota": 2.25
   },
   {
    "equipo": "Udinese",
@@ -1338,6 +1328,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/36.png"
     },
     {
+     "sel": "1575246|ShotOnTarget 1x2|Away",
+     "texto": "Borussia Dortmund remata más a puerta",
+     "cuota": 1.44,
+     "p": 0.702,
+     "dato": "5,3 remates a puerta de Borussia Dortmund contra 3,2 del rival",
+     "nota": 0.695063601464643,
+     "partido": "FC Schalke 04–Borussia Dortmund",
+     "hora": "2026-12-06T15:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/174.png",
+     "logo_v": "https://media.api-sports.io/football/teams/165.png"
+    },
+    {
      "sel": "1570474|Total - Home|Over 0.5",
      "texto": "Athletic Club marca",
      "cuota": 1.4,
@@ -1381,19 +1384,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
-     "sel": "1575247|Corners Over Under|Over 10.5",
-     "texto": "Más de 10,5 córners",
-     "cuota": 1.73,
-     "p": 0.712,
-     "dato": "12,6 córners de media en los partidos de los dos",
-     "nota": 0.7826140890695518,
-     "partido": "SV Elversberg–VfB Stuttgart",
-     "hora": "2026-12-06T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/1660.png",
-     "logo_v": "https://media.api-sports.io/football/teams/172.png"
-    },
-    {
      "sel": "1550222|Player Fouls Committed|Kerim Alajbegovic - 1",
      "texto": "Kerim Alajbegovic: comete 1+ falta",
      "cuota": 1.5,
@@ -1422,14 +1412,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
-     "sel": "1550217|Player Fouls Committed|Strahinja Pavlovic - 1",
-     "texto": "Strahinja Pavlovic: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-4-1-2-1-0)",
-     "nota": 0.9000000000000001,
-     "equipo": "AC Milan",
-     "lado": "L",
+     "sel": "1550217|Away Corners Over/Under|Over 2.5",
+     "texto": "Parma: más de 2,5 córners",
+     "cuota": 1.67,
+     "p": 0.747,
+     "dato": "Parma saca 3,3 córners y el rival concede 4,5",
+     "nota": 0.8365154366743466,
      "partido": "AC Milan–Parma",
      "hora": "2026-12-06T20:45",
      "liga": "Serie A",
@@ -1465,8 +1453,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 431.99,
-   "prob": 0.055
+   "cuota": 400.33,
+   "prob": 0.051
   },
   {
    "patas": [
@@ -1910,20 +1898,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/80.png"
     },
     {
-     "sel": "1557501|Away Team Total Cards|Over 1.5",
-     "texto": "Fulham ve 2 o más tarjetas",
-     "cuota": 1.53,
-     "p": 0.63,
-     "dato": "2,2 tarjetas de media para Fulham en este cruce",
-     "nota": 0.63,
-     "partido": "Everton–Fulham",
-     "hora": "2026-12-06T15:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/45.png",
-     "logo_v": "https://media.api-sports.io/football/teams/36.png",
-     "solo_todo": true
-    },
-    {
      "sel": "1575246|Corners 1x2|Away",
      "texto": "Borussia Dortmund saca más córners",
      "cuota": 1.5,
@@ -1982,6 +1956,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
+     "sel": "1575247|Corners Over Under|Over 10.5",
+     "texto": "Más de 10,5 córners",
+     "cuota": 1.73,
+     "p": 0.712,
+     "dato": "12,6 córners de media en los partidos de los dos",
+     "nota": 0.7826140890695518,
+     "partido": "SV Elversberg–VfB Stuttgart",
+     "hora": "2026-12-06T17:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/1660.png",
+     "logo_v": "https://media.api-sports.io/football/teams/172.png"
+    },
+    {
      "sel": "1550222|Player Fouls Committed|Enzo Ebosse - 1",
      "texto": "Enzo Ebosse: comete 1+ falta",
      "cuota": 1.53,
@@ -2010,12 +1997,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
-     "sel": "1550217|Away Corners Over/Under|Over 2.5",
-     "texto": "Parma: más de 2,5 córners",
-     "cuota": 1.67,
-     "p": 0.747,
-     "dato": "Parma saca 3,3 córners y el rival concede 4,5",
-     "nota": 0.8365154366743466,
+     "sel": "1550217|Player Fouls Committed|Strahinja Pavlovic - 1",
+     "texto": "Strahinja Pavlovic: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-4-1-2-1-0)",
+     "nota": 0.9000000000000001,
+     "equipo": "AC Milan",
+     "lado": "L",
      "partido": "AC Milan–Parma",
      "hora": "2026-12-06T20:45",
      "liga": "Serie A",
@@ -2038,8 +2027,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 376.0,
-   "prob": 0.026
+   "cuota": 381.87,
+   "prob": 0.031
   },
   {
    "clave": "todo-2026-12-06-3",
@@ -2074,21 +2063,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/797.png"
     },
     {
-     "sel": "1557501|Player Fouls Committed|Harrison Armstrong - 1",
-     "texto": "Harrison Armstrong: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,21 por 90' (2-1-1-2-0-1)",
-     "nota": 0.9060000000000001,
-     "equipo": "Everton",
-     "lado": "L",
-     "partido": "Everton–Fulham",
-     "hora": "2026-12-06T15:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/45.png",
-     "logo_v": "https://media.api-sports.io/football/teams/36.png"
-    },
-    {
      "sel": "1557504|Away Player Shots|Thomas Meunier - 1",
      "texto": "Thomas Meunier: 1+ remate",
      "cuota": 1.8,
@@ -2117,12 +2091,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/499.png"
     },
     {
-     "sel": "1575246|ShotOnTarget 1x2|Away",
-     "texto": "Borussia Dortmund remata más a puerta",
+     "sel": "1575246|Player Fouls Committed|Waldemar Anton - 1",
+     "texto": "Waldemar Anton: comete 1+ falta",
      "cuota": 1.44,
-     "p": 0.702,
-     "dato": "5,3 remates a puerta de Borussia Dortmund contra 3,2 del rival",
-     "nota": 0.695063601464643,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,69 por 90' (3-1-2-2-2-0)",
+     "nota": 0.864,
+     "equipo": "Borussia Dortmund",
+     "lado": "V",
      "partido": "FC Schalke 04–Borussia Dortmund",
      "hora": "2026-12-06T15:30",
      "liga": "Bundesliga",
@@ -2158,6 +2134,21 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/94.png",
      "logo_v": "https://media.api-sports.io/football/teams/106.png"
+    },
+    {
+     "sel": "1575247|Player Fouls Committed|Finn Jeltsch - 1",
+     "texto": "Finn Jeltsch: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,62 por 90' (1-1-0-2-3-2)",
+     "nota": 0.9000000000000001,
+     "equipo": "VfB Stuttgart",
+     "lado": "V",
+     "partido": "SV Elversberg–VfB Stuttgart",
+     "hora": "2026-12-06T17:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/1660.png",
+     "logo_v": "https://media.api-sports.io/football/teams/172.png"
     },
     {
      "sel": "1557506|Total Shots|Over 24.5",
@@ -2243,8 +2234,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 502.06,
-   "prob": 0.021
+   "cuota": 492.22,
+   "prob": 0.024
   },
   {
    "clave": "todo-2026-12-08",
