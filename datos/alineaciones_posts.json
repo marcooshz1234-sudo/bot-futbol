@@ -6810,10 +6810,145 @@
    }
   },
   "1552842": {
-   "hora": "2026-12-06T16:37:51.427180+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-06T16:48:42.665383+01:00",
+   "xi": [
+    "Kilian Belazzoug",
+    "P. Frankowski",
+    "C. Cresswell",
+    "A. Rouault",
+    "M. Nagida",
+    "S. Szymański",
+    "V. Rongier",
+    "A. Thomasson",
+    "Eliezer Mayenda",
+    "E. Lepaul",
+    "B. Dia",
+    "E. Selvik",
+    "L. Zogbe",
+    "L. Tousart",
+    "G. Lloris",
+    "B. Locko",
+    "J. Chotard",
+    "H. Magnetti",
+    "G. Versini",
+    "K. Doumbia",
+    "P. Mboup",
+    "L. Ajorque"
+   ],
+   "banquillo": [
+    "L. Blas",
+    "D. Cissé",
+    "Elias Legendre Quiñonez",
+    "N. Lemaître",
+    "A. Nordin",
+    "B. Reynolds",
+    "Mousa Tamari",
+    "Gonçalo Oliveira",
+    "A. Ait Boudlal",
+    "R. Cagnon",
+    "K. Lala",
+    "B. Chardonnet",
+    "J. Nonge Boende",
+    "N. Edjouma",
+    "D. N´Guessan",
+    "Mama Baldé",
+    "M. Patouillet",
+    "I. Kanté"
+   ],
+   "equipos": {
+    "94": [
+     {
+      "n": "Kilian Belazzoug",
+      "pos": "G"
+     },
+     {
+      "n": "P. Frankowski",
+      "pos": "D"
+     },
+     {
+      "n": "C. Cresswell",
+      "pos": "D"
+     },
+     {
+      "n": "A. Rouault",
+      "pos": "D"
+     },
+     {
+      "n": "M. Nagida",
+      "pos": "D"
+     },
+     {
+      "n": "S. Szymański",
+      "pos": "M"
+     },
+     {
+      "n": "V. Rongier",
+      "pos": "M"
+     },
+     {
+      "n": "A. Thomasson",
+      "pos": "M"
+     },
+     {
+      "n": "Eliezer Mayenda",
+      "pos": "F"
+     },
+     {
+      "n": "E. Lepaul",
+      "pos": "F"
+     },
+     {
+      "n": "B. Dia",
+      "pos": "F"
+     }
+    ],
+    "106": [
+     {
+      "n": "E. Selvik",
+      "pos": "G"
+     },
+     {
+      "n": "L. Zogbe",
+      "pos": "D"
+     },
+     {
+      "n": "L. Tousart",
+      "pos": "D"
+     },
+     {
+      "n": "G. Lloris",
+      "pos": "D"
+     },
+     {
+      "n": "B. Locko",
+      "pos": "D"
+     },
+     {
+      "n": "J. Chotard",
+      "pos": "M"
+     },
+     {
+      "n": "H. Magnetti",
+      "pos": "M"
+     },
+     {
+      "n": "G. Versini",
+      "pos": "M"
+     },
+     {
+      "n": "K. Doumbia",
+      "pos": "M"
+     },
+     {
+      "n": "P. Mboup",
+      "pos": "M"
+     },
+     {
+      "n": "L. Ajorque",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1557506": {
    "hora": "2026-12-06T16:43:04.634191+01:00",
@@ -6828,7 +6963,7 @@
    "equipos": {}
   },
   "1550222": {
-   "hora": "2026-12-06T16:37:51.427180+01:00",
+   "hora": "2026-12-06T16:48:42.665383+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
