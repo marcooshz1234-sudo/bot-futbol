@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-06",
- "generado": "2026-12-06T21:13+01:00",
+ "generado": "2026-12-06T21:45+01:00",
  "rango": [
   "2026-12-06",
   "2026-12-09"
@@ -192,10 +192,10 @@
     {
      "sel": "1635740|Away Player Shots|Ayase Ueda - 3",
      "texto": "Ayase Ueda: 3+ remates",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "p": 0.764,
      "dato": "cumple 4/5 siendo titular · 3,38 por 90' (3-4-1-3-4)",
-     "nota": 0.7792857142857144,
+     "nota": 0.8025714285714286,
      "equipo": "Lille",
      "lado": "V",
      "partido": "VfB Stuttgart–Lille",
@@ -204,8 +204,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/79.png"
     }
    ],
-   "cuota": 16.18,
-   "media": 0.9063229219614051,
+   "cuota": 16.64,
+   "media": 0.9096494525736498,
    "dia": "2026-12-09"
   }
  ],
@@ -346,15 +346,15 @@
     {
      "sel": "1550219|Total - Away|Over 0.5",
      "texto": "Cagliari marca",
-     "cuota": 1.44,
+     "cuota": 1.5,
      "p": 0.729,
      "dato": "marca 1,0 por partido y el rival encaja 1,8",
-     "nota": 0.741157947607918,
+     "nota": 0.7750153536708468,
      "partido": "Fiorentina–Cagliari",
      "hora": "2026-12-07T20:45"
     }
    ],
-   "cuota": 2.02
+   "cuota": 2.1
   },
   {
    "equipo": "Sabah FA",
@@ -376,18 +376,6 @@
      "hora": "2026-12-08T18:45"
     },
     {
-     "sel": "1635749|Away Player Shots|Joy-Lance Mickels - 2",
-     "texto": "Joy-Lance Mickels: 2+ remates",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,30 por 90' (2-8-2-6-2-1)",
-     "nota": 0.9240000000000002,
-     "equipo": "Sabah FA",
-     "lado": "V",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45"
-    },
-    {
      "sel": "1635749|Total - Away|Over 0.5",
      "texto": "Sabah FA marca",
      "cuota": 1.62,
@@ -396,9 +384,21 @@
      "nota": 0.9133988147081821,
      "partido": "Villarreal–Sabah FA",
      "hora": "2026-12-08T18:45"
+    },
+    {
+     "sel": "1635749|Away Player Shots|Joy-Lance Mickels - 2",
+     "texto": "Joy-Lance Mickels: 2+ remates",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,30 por 90' (2-8-2-6-2-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "Sabah FA",
+     "lado": "V",
+     "partido": "Villarreal–Sabah FA",
+     "hora": "2026-12-08T18:45"
     }
    ],
-   "cuota": 4.38
+   "cuota": 4.14
   },
   {
    "equipo": "Viking",
@@ -420,15 +420,15 @@
     {
      "sel": "1635744|Double Chance|Home/Draw",
      "texto": "Viking o empate",
-     "cuota": 1.57,
+     "cuota": 1.5,
      "p": 0.686,
      "dato": "Viking: VEV en sus últimos 5",
-     "nota": 0.7105832170794556,
+     "nota": 0.7005717814504466,
      "partido": "Viking–Feyenoord",
      "hora": "2026-12-08T18:45"
     }
    ],
-   "cuota": 2.72
+   "cuota": 2.59
   },
   {
    "equipo": "RB Leipzig",
@@ -522,17 +522,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/13976.png"
     },
     {
-     "sel": "1635744|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.53,
-     "p": 0.751,
-     "dato": "2,7 goles de media en las segundas partes de los dos",
-     "nota": 0.8201143990530642,
+     "sel": "1635744|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Viking–Feyenoord)",
+     "cuota": 1.33,
+     "p": 0.756,
+     "dato": "marcan los dos en el 100% y el 60% de sus partidos",
+     "nota": 0.756,
      "partido": "Viking–Feyenoord",
      "hora": "2026-12-08T18:45",
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/759.png",
-     "logo_v": "https://media.api-sports.io/football/teams/209.png"
+     "logo_v": "https://media.api-sports.io/football/teams/209.png",
+     "solo_todo": true
     },
     {
      "sel": "1635696|Away Player Shots|Brajan Gruda - 2",
@@ -595,10 +596,10 @@
     {
      "sel": "1635618|Home Player Shots|Alysson Edward - 2",
      "texto": "Alysson Edward: 2+ remates",
-     "cuota": 1.53,
+     "cuota": 1.62,
      "p": 0.764,
      "dato": "cumple 4/5 siendo titular · 2,68 por 90' (3-1-3-2-2)",
-     "nota": 0.8429642857142858,
+     "nota": 0.8593571428571429,
      "equipo": "Aston Villa",
      "lado": "L",
      "partido": "Aston Villa–Paris Saint Germain",
@@ -635,11 +636,26 @@
      "solo_todo": true
     }
    ],
-   "cuota": 51.35,
+   "cuota": 47.26,
    "prob": 0.089
   },
   {
    "patas": [
+    {
+     "sel": "1635749|Away Player Shots|Joy-Lance Mickels - 2",
+     "texto": "Joy-Lance Mickels: 2+ remates",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,30 por 90' (2-8-2-6-2-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "Sabah FA",
+     "lado": "V",
+     "partido": "Villarreal–Sabah FA",
+     "hora": "2026-12-08T18:45",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/533.png",
+     "logo_v": "https://media.api-sports.io/football/teams/13976.png"
+    },
     {
      "sel": "1635744|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte",
@@ -697,21 +713,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
-     "sel": "1635618|Home Player Shots|Alysson Edward - 2",
-     "texto": "Alysson Edward: 2+ remates",
-     "cuota": 1.53,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,68 por 90' (3-1-3-2-2)",
-     "nota": 0.8429642857142858,
-     "equipo": "Aston Villa",
-     "lado": "L",
-     "partido": "Aston Villa–Paris Saint Germain",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/66.png",
-     "logo_v": "https://media.api-sports.io/football/teams/85.png"
-    },
-    {
      "sel": "1635608|Goals Over/Under|Over 2.5",
      "texto": "Más de 2,5 goles",
      "cuota": 1.53,
@@ -723,6 +724,19 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/575.png",
      "logo_v": "https://media.api-sports.io/football/teams/645.png"
+    },
+    {
+     "sel": "1635618|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.44,
+     "p": 0.703,
+     "dato": "más de 2,5 goles en el 70% y el 80% de sus partidos",
+     "nota": 0.6971667463571211,
+     "partido": "Aston Villa–Paris Saint Germain",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/66.png",
+     "logo_v": "https://media.api-sports.io/football/teams/85.png"
     },
     {
      "sel": "1635699|Both Teams Score|Yes",
@@ -752,26 +766,142 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/33.png",
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
+    }
+   ],
+   "cuota": 35.26,
+   "prob": 0.098,
+   "clave": "dia-2026-12-08-a",
+   "titulo": "📅 La del martes · A",
+   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
+   "liga": "Varias"
+  },
+  {
+   "patas": [
+    {
+     "sel": "1635744|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.4,
+     "p": 0.724,
+     "dato": "más de 2,5 goles en el 100% y el 60% de sus partidos",
+     "nota": 0.7105446471922882,
+     "partido": "Viking–Feyenoord",
+     "hora": "2026-12-08T18:45",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/759.png",
+     "logo_v": "https://media.api-sports.io/football/teams/209.png"
+    },
+    {
+     "sel": "1635744|Double Chance|Home/Draw",
+     "texto": "Viking o empate",
+     "cuota": 1.5,
+     "p": 0.686,
+     "dato": "Viking: VEV en sus últimos 5",
+     "nota": 0.7005717814504466,
+     "partido": "Viking–Feyenoord",
+     "hora": "2026-12-08T18:45",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/759.png",
+     "logo_v": "https://media.api-sports.io/football/teams/209.png"
     },
     {
      "sel": "1635615|Match Winner|Home",
      "texto": "Gana AS Roma",
-     "cuota": 1.5,
+     "cuota": 1.53,
      "p": 0.745,
      "dato": "AS Roma: VVVVV en sus últimos 5",
-     "nota": 0.804536369855103,
+     "nota": 0.8097181101681468,
      "partido": "AS Roma–Sporting CP",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/497.png",
      "logo_v": "https://media.api-sports.io/football/teams/228.png"
+    },
+    {
+     "sel": "1635696|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.53,
+     "p": 0.733,
+     "dato": "2,6 goles de media en las segundas partes de los dos",
+     "nota": 0.7870656840261224,
+     "partido": "Manchester United–RB Leipzig",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/33.png",
+     "logo_v": "https://media.api-sports.io/football/teams/173.png"
+    },
+    {
+     "sel": "1635608|Double Chance|Home/Draw",
+     "texto": "AEK Athens FC o empate",
+     "cuota": 1.44,
+     "p": 0.721,
+     "dato": "AEK Athens FC: DVV en sus últimos 5",
+     "nota": 0.7274479999292597,
+     "partido": "AEK Athens FC–Galatasaray",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/575.png",
+     "logo_v": "https://media.api-sports.io/football/teams/645.png"
+    },
+    {
+     "sel": "1635626|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.4,
+     "p": 0.72,
+     "dato": "2,5 goles de media en las segundas partes de los dos",
+     "nota": 0.7036766980785955,
+     "partido": "Barcelona–Manchester City",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/529.png",
+     "logo_v": "https://media.api-sports.io/football/teams/50.png"
+    },
+    {
+     "sel": "1635618|Both Teams Score|Yes",
+     "texto": "Ambos marcan",
+     "cuota": 1.44,
+     "p": 0.696,
+     "dato": "marcan los dos en el 70% y el 70% de sus partidos",
+     "nota": 0.684506584961166,
+     "partido": "Aston Villa–Paris Saint Germain",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/66.png",
+     "logo_v": "https://media.api-sports.io/football/teams/85.png"
+    },
+    {
+     "sel": "1635615|Both Teams Score|Yes",
+     "texto": "Ambos marcan (AS Roma–Sporting CP)",
+     "cuota": 1.53,
+     "p": 0.573,
+     "dato": "marcan los dos en el 44% y el 38% de sus partidos",
+     "nota": 0.573,
+     "partido": "AS Roma–Sporting CP",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/497.png",
+     "logo_v": "https://media.api-sports.io/football/teams/228.png",
+     "solo_todo": true
+    },
+    {
+     "sel": "1635608|Both Teams Score|Yes",
+     "texto": "Ambos marcan (AEK Athens FC–Galatasaray)",
+     "cuota": 1.44,
+     "p": 0.681,
+     "dato": "marcan los dos en el 33% y el 100% de sus partidos",
+     "nota": 0.681,
+     "partido": "AEK Athens FC–Galatasaray",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/575.png",
+     "logo_v": "https://media.api-sports.io/football/teams/645.png",
+     "solo_todo": true
     }
    ],
-   "cuota": 36.73,
-   "prob": 0.099,
-   "clave": "dia-2026-12-08-a",
-   "titulo": "📅 La del martes · A",
-   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
+   "cuota": 31.44,
+   "prob": 0.038,
+   "clave": "dia-2026-12-08-b",
+   "titulo": "📅 La del martes · B",
+   "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
    "liga": "Varias"
   },
   {
@@ -825,8 +955,8 @@
     {
      "sel": "1635744|Both Teams Score|Yes",
      "texto": "Ambos marcan (Viking–Feyenoord)",
-     "cuota": 1.36,
-     "p": 0.748,
+     "cuota": 1.33,
+     "p": 0.756,
      "dato": "marcan los dos en el 100% y el 60% de sus partidos",
      "partido": "Viking–Feyenoord",
      "hora": "2026-12-08T18:45",
@@ -837,8 +967,8 @@
     {
      "sel": "1635749|Both Teams Score|Yes",
      "texto": "Ambos marcan (Villarreal–Sabah FA)",
-     "cuota": 1.7,
-     "p": 0.59,
+     "cuota": 1.67,
+     "p": 0.595,
      "dato": "marcan los dos en el 56% y el 67% de sus partidos",
      "partido": "Villarreal–Sabah FA",
      "hora": "2026-12-08T18:45",
@@ -861,8 +991,8 @@
     {
      "sel": "1635696|Both Teams Score|Yes",
      "texto": "Ambos marcan (Manchester United–RB Leipzig)",
-     "cuota": 1.36,
-     "p": 0.713,
+     "cuota": 1.33,
+     "p": 0.721,
      "dato": "marcan los dos en el 60% y el 73% de sus partidos",
      "partido": "Manchester United–RB Leipzig",
      "hora": "2026-12-08T21:00",
@@ -907,8 +1037,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/85.png"
     }
    ],
-   "cuota": 11.74,
-   "prob": 0.073,
+   "cuota": 11.03,
+   "prob": 0.075,
    "clave": "tema-2026-12-08-btts",
    "titulo": "⚽⚽ Ambos marcan · martes",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -923,10 +1053,10 @@
     {
      "sel": "1635749|Away Player Shots|Joy-Lance Mickels - 2",
      "texto": "Joy-Lance Mickels: 2+ remates",
-     "cuota": 1.62,
+     "cuota": 1.53,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 3,30 por 90' (2-8-2-6-2-1)",
-     "nota": 0.9240000000000002,
+     "nota": 0.9060000000000001,
      "equipo": "Sabah FA",
      "lado": "V",
      "partido": "Villarreal–Sabah FA",
@@ -936,18 +1066,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/13976.png"
     },
     {
-     "sel": "1635744|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Viking–Feyenoord)",
-     "cuota": 1.36,
-     "p": 0.748,
-     "dato": "marcan los dos en el 100% y el 60% de sus partidos",
-     "nota": 0.748,
+     "sel": "1635744|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.53,
+     "p": 0.751,
+     "dato": "2,7 goles de media en las segundas partes de los dos",
+     "nota": 0.8201143990530642,
      "partido": "Viking–Feyenoord",
      "hora": "2026-12-08T18:45",
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/759.png",
-     "logo_v": "https://media.api-sports.io/football/teams/209.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/209.png"
     },
     {
      "sel": "1635696|Home Player Shots|Bruno Fernandes - 3",
@@ -982,10 +1111,10 @@
     {
      "sel": "1635615|Match Winner|Home",
      "texto": "Gana AS Roma",
-     "cuota": 1.5,
+     "cuota": 1.53,
      "p": 0.745,
      "dato": "AS Roma: VVVVV en sus últimos 5",
-     "nota": 0.804536369855103,
+     "nota": 0.8097181101681468,
      "partido": "AS Roma–Sporting CP",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -1047,7 +1176,7 @@
      "solo_todo": true
     }
    ],
-   "cuota": 47.77,
+   "cuota": 51.77,
    "prob": 0.059
   },
   {
@@ -1290,10 +1419,10 @@
     {
      "sel": "1635740|Away Player Shots|Ayase Ueda - 3",
      "texto": "Ayase Ueda: 3+ remates",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "p": 0.764,
      "dato": "cumple 4/5 siendo titular · 3,38 por 90' (3-4-1-3-4)",
-     "nota": 0.7792857142857144,
+     "nota": 0.8025714285714286,
      "equipo": "Lille",
      "lado": "V",
      "partido": "VfB Stuttgart–Lille",
@@ -1303,7 +1432,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/79.png"
     }
    ],
-   "cuota": 24.27,
+   "cuota": 24.96,
    "prob": 0.146
   },
   {
@@ -1409,10 +1538,10 @@
     {
      "sel": "1635740|Away Player Shots|Ayase Ueda - 3",
      "texto": "Ayase Ueda: 3+ remates",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "p": 0.764,
      "dato": "cumple 4/5 siendo titular · 3,38 por 90' (3-4-1-3-4)",
-     "nota": 0.7792857142857144,
+     "nota": 0.8025714285714286,
      "equipo": "Lille",
      "lado": "V",
      "partido": "VfB Stuttgart–Lille",
@@ -1422,23 +1551,22 @@
      "logo_v": "https://media.api-sports.io/football/teams/79.png"
     },
     {
-     "sel": "1635610|Home Player Shots|Mikel Merino - 2",
-     "texto": "Mikel Merino: 2+ remates",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,95 por 90' (2-1-2-5-3-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Arsenal",
-     "lado": "L",
+     "sel": "1635610|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Arsenal–Real Madrid)",
+     "cuota": 1.5,
+     "p": 0.61,
+     "dato": "marcan los dos en el 50% y el 64% de sus partidos",
+     "nota": 0.61,
      "partido": "Arsenal–Real Madrid",
      "hora": "2026-12-09T21:00",
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/42.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png"
+     "logo_v": "https://media.api-sports.io/football/teams/541.png",
+     "solo_todo": true
     }
    ],
-   "cuota": 37.13,
-   "prob": 0.117,
+   "cuota": 37.44,
+   "prob": 0.089,
    "clave": "dia-2026-12-09-a",
    "titulo": "📅 La del miércoles · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -1473,8 +1601,8 @@
     {
      "sel": "1635650|Both Teams Score|Yes",
      "texto": "Ambos marcan (Borussia Dortmund–Inter)",
-     "cuota": 1.4,
-     "p": 0.679,
+     "cuota": 1.36,
+     "p": 0.689,
      "dato": "marcan los dos en el 67% y el 67% de sus partidos",
      "partido": "Borussia Dortmund–Inter",
      "hora": "2026-12-09T21:00",
@@ -1510,8 +1638,8 @@
      "sel": "1635610|Both Teams Score|Yes",
      "texto": "Ambos marcan (Arsenal–Real Madrid)",
      "cuota": 1.5,
-     "p": 0.608,
-     "dato": "marcan los dos en el 50% y el 60% de sus partidos",
+     "p": 0.61,
+     "dato": "marcan los dos en el 50% y el 64% de sus partidos",
      "partido": "Arsenal–Real Madrid",
      "hora": "2026-12-09T21:00",
      "liga": "Champions League",
@@ -1531,8 +1659,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/79.png"
     }
    ],
-   "cuota": 12.95,
-   "prob": 0.047,
+   "cuota": 12.58,
+   "prob": 0.048,
    "clave": "tema-2026-12-09-btts",
    "titulo": "⚽⚽ Ambos marcan · miércoles",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -1561,10 +1689,10 @@
     {
      "sel": "1635610|Home Player Shots|Mikel Merino - 2",
      "texto": "Mikel Merino: 2+ remates",
-     "cuota": 1.53,
+     "cuota": 1.62,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 2,95 por 90' (2-1-2-5-3-2)",
-     "nota": 0.9060000000000001,
+     "nota": 0.9240000000000002,
      "equipo": "Arsenal",
      "lado": "L",
      "partido": "Arsenal–Real Madrid",
@@ -1657,7 +1785,7 @@
      "solo_todo": true
     }
    ],
-   "cuota": 28.31,
+   "cuota": 29.97,
    "prob": 0.055
   },
   {
@@ -1724,10 +1852,10 @@
     {
      "sel": "1635740|Away Player Shots|Ayase Ueda - 3",
      "texto": "Ayase Ueda: 3+ remates",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "p": 0.764,
      "dato": "cumple 4/5 siendo titular · 3,38 por 90' (3-4-1-3-4)",
-     "nota": 0.7792857142857144,
+     "nota": 0.8025714285714286,
      "equipo": "Lille",
      "lado": "V",
      "partido": "VfB Stuttgart–Lille",
@@ -1752,10 +1880,10 @@
     {
      "sel": "1635650|Both Teams Score|Yes",
      "texto": "Ambos marcan (Borussia Dortmund–Inter)",
-     "cuota": 1.4,
-     "p": 0.679,
+     "cuota": 1.36,
+     "p": 0.689,
      "dato": "marcan los dos en el 67% y el 67% de sus partidos",
-     "nota": 0.679,
+     "nota": 0.689,
      "partido": "Borussia Dortmund–Inter",
      "hora": "2026-12-09T21:00",
      "liga": "Champions League",
@@ -1778,8 +1906,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 25.95,
-   "prob": 0.081
+   "cuota": 25.93,
+   "prob": 0.083
   }
  ],
  "otras_ligas": false,

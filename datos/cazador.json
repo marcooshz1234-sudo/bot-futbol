@@ -75,19 +75,19 @@
  },
  "top": [
   {
-   "local": "Cordoba",
-   "visitante": "Las Palmas",
-   "inicio": "2026-12-07T18:30",
-   "texto": "Cordoba marca 2 o más",
-   "cuota": 1.57,
-   "justa": 1.59,
-   "ev": -0.014,
+   "local": "Burgos",
+   "visitante": "Cadiz",
+   "inicio": "2026-12-07T16:15",
+   "texto": "Cadiz o empate",
+   "cuota": 1.91,
+   "justa": 1.94,
+   "ev": -0.017,
    "fuente": "las otras casas",
-   "edad_h": 6.1
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-06T21:25",
+  "hora": "2026-12-06T21:46",
   "revisadas": 0,
   "mejor": null
  },

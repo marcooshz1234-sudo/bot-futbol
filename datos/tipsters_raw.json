@@ -10390,13 +10390,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/45057",
-   "fecha": "2026-11-21T08:53",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-21T09:02"
-  },
-  {
    "id": "-1001299202120/45056",
    "fecha": "2026-11-21T08:53",
    "texto": "EL JUEVES AQUÍ 6-0 🙆🏼‍♂️\n🥲 HOY NOS COMEMOS 0-0\n\n¡ A por el Sábado y Domingo ! Estoy pendiente de estar en el Estadio del Ferencvaros hoy aquí 🇭🇺",
@@ -11877,6 +11870,13 @@
    "texto": "VAMOS CON LA SEGUNDA 🔥🔥\n🍀 Atlético marca +1.5 Goles\n🍀 Betis no marca 3\n\nAntes la lió Antequera 🙆🏼‍♂️\nEn premium cerca del PLENO",
    "foto": false,
    "visto": "2026-12-06T18:34"
+  },
+  {
+   "id": "-1001299202120/45272",
+   "fecha": "2026-12-06T21:34",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-06T21:42"
   }
  ],
  "PABLO ANALISTA": [
@@ -25633,22 +25633,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/2449",
-   "fecha": "2026-12-05T15:28",
-   "texto": "Soñadora",
-   "foto": true,
-   "visto": "2026-12-05T15:28",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2449.jpg"
-  },
-  {
-   "id": "-1004443249454/2450",
-   "fecha": "2026-12-05T15:29",
-   "texto": "Casheeen las del united",
-   "foto": true,
-   "visto": "2026-12-05T15:39",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2450.jpg"
-  },
-  {
    "id": "-1004443249454/2452",
    "fecha": "2026-12-05T15:34",
    "texto": "",
@@ -27218,6 +27202,22 @@
    "foto": true,
    "visto": "2026-12-06T20:37",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2649.jpg"
+  },
+  {
+   "id": "-1004443249454/2651",
+   "fecha": "2026-12-06T21:42",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-06T21:46",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2651.jpg"
+  },
+  {
+   "id": "-1004443249454/2650",
+   "fecha": "2026-12-06T21:42",
+   "texto": "Bueno che",
+   "foto": true,
+   "visto": "2026-12-06T21:46",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2650.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
