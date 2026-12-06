@@ -11869,14 +11869,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16670",
-   "fecha": "2026-11-27T00:11",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-27T00:18",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16670.jpg"
-  },
-  {
    "id": "-1001393609245/16673",
    "fecha": "2026-11-27T00:14",
    "texto": "MI APUESTA PARA EL VIERNES 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
@@ -13353,6 +13345,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-06T02:32"
+  },
+  {
+   "id": "-1001393609245/16878",
+   "fecha": "2026-12-06T02:33",
+   "texto": "GETAFE VS VALENCIA 🇪🇸🇪🇸",
+   "foto": false,
+   "visto": "2026-12-06T02:42"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
