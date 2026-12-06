@@ -136,9 +136,18 @@
   "estrella-2026-12-07-combi-multi-AleixGarcía": "2026-12-06T15:10",
   "estrella-2026-12-07-combi-loca-AleixGarcía": "2026-12-06T15:10",
   "regla-estrella-2026-12-07-combi-multi": "2026-12-06T15:10",
-  "regla-estrella-2026-12-07-combi-loca": "2026-12-06T15:10"
+  "regla-estrella-2026-12-07-combi-loca": "2026-12-06T15:10",
+  "prensa-1552839-Pedri": "2026-12-06T15:37"
  },
  "abiertos": [
+  {
+   "clave": "cuotamov-2026-12-06-loca-th-1900-x100-1570475|To Win Either Half|Away",
+   "t": "📉 Atletico Madrid–Real Betis Away: la cuota ha pasado de 2.62 a 3.25 (+24%) desde que se hizo «💰🚀 COMBI POR 48,31 💰🚀» (19:00). Suele haber una noticia detrás"
+  },
+  {
+   "clave": "cuotamov-2026-12-06-loca-th-1900-x100-1570475|Total - Away|Over 1.5",
+   "t": "📉 Atletico Madrid–Real Betis Over 1.5: la cuota ha pasado de 3.00 a 3.50 (+17%) desde que se hizo «💰🚀 COMBI POR 48,31 💰🚀» (19:00). Suele haber una noticia detrás"
+  },
   {
    "clave": "cuotabaja-2026-12-07-semana-europa",
    "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)"
@@ -165,15 +174,11 @@
   },
   {
    "clave": "prensa-1557506-028e1423",
-   "t": "📰 Tottenham–Arsenal: «Nico Paz descarta al Arsenal» (Fichajes.net) · tenemos 2 post(s) de este partido: loca-th-1600-x50, loca-th-1700-tapados"
+   "t": "📰 Tottenham–Arsenal: «Nico Paz descarta al Arsenal» (Fichajes.net) · tenemos 3 post(s) de este partido: loca-th-1600-x50, pick-seguro-6, loca-th-1700-tapados"
   },
   {
-   "clave": "regla-estrella-2026-12-07-combi-multi",
-   "t": "📏 Regla (estrella): Match Winner|Home: a ese equipo le falta su estrella · «🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x30,28! 🍀» (14:30)"
-  },
-  {
-   "clave": "regla-estrella-2026-12-07-combi-loca",
-   "t": "📏 Regla (estrella): Match Winner|Home: a ese equipo le falta su estrella · «Y para los valientes, la loca del lunes 🤪🔥» (16:00)"
+   "clave": "prensa-1552839-Pedri",
+   "t": "📰 Marseille–Nice: «Pedri y Joao Cancelo también caen lesionados en el Barça: tiempo de baja de los dos futbolistas» (El Desmarque) · tenemos 3 post(s) de este partido: loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000"
   },
   {
    "clave": "regla-cuota-2026-12-07-semana-europa",
@@ -192,8 +197,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-06T15:26",
+ "revisado": "2026-12-06T15:37",
  "historial": [
+  {
+   "hora": "2026-12-06T15:37",
+   "t": "📰 Marseille–Nice: «Pedri y Joao Cancelo también caen lesionados en el Barça: tiempo de baja de los dos futbolistas» (El Desmarque) · tenemos 3 post(s) de este partido: loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000",
+   "k": "prensa-1552839-Pedri"
+  },
   {
    "hora": "2026-12-06T15:10",
    "t": "📰 Juventus–Udinese: «Pedri y Joao Cancelo también caen lesionados en el Barça: tiempo de baja de los dos futbolistas» (El Desmarque) · tenemos 3 post(s) de este partido: loca-th-1600-x50, pick-seguro-6, loca-th-1700-tapados",
@@ -488,11 +498,6 @@
    "hora": "2026-12-05T04:35",
    "t": "📰 Nacional–Benfica: «Fichajes Liga Nacional de Honduras: altas, bajas y el futuro de Droopy Gómez en Motagua» (Deportes TVC) · tenemos 1 post(s) de este partido: combi-500",
    "k": "prensa-1575559-9e3fe685"
-  },
-  {
-   "hora": "2026-12-05T04:35",
-   "t": "📰 Juventus–Udinese: «Milik vuelve a una convocatoria de Juventus tras más de 600 días lesionado» (懂球帝) · tenemos 2 post(s) de este partido: picks-manana, ganadores-resto",
-   "k": "prensa-1550222-d98c4eb0"
   }
  ]
 }
