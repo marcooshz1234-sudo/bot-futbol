@@ -1,9 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-25-loca-th-noche-2100-x100|1635718|Total - Home|Over 0.5|V. Simić",
-  "clave|2026-11-25-loca-th-noche-2200-duelo|1635673|Home Player Shots|Nicolo Barella - 2|P. Zieliński",
-  "clave|2026-11-25-loca-th-noche-2230-x50|1635625|Total - Away|Over 0.5|P. Christiansen",
-  "clave|2026-11-25-loca-th-noche-2230-x50|1635703|Home Player Shots|Achraf Hakimi - 2|D. Doué",
   "clave|2026-11-25-loca-th-noche-2230-x50|1635718|Total - Home|Over 0.5|J. Mickels",
   "clave|2026-11-25-loca-th-noche-2230-x50|1635718|Total - Home|Over 0.5|V. Simić",
   "clave|2026-11-25-loca-th-noche-2330-x500|1635625|Anytime Goal Scorer|Alex Grimaldo|Pablo Barrios",
@@ -486,6 +482,10 @@
   "clave|2026-12-05-pick-tip-1|1575241|Match Winner|Home|E. Fernández",
   "clave|2026-12-05-pick-tip-1|1575241|Match Winner|Home|P. Schick",
   "clave|2026-12-05-pick-tip-2|1550224|Match Winner|Away|Luis Milla",
+  "clave|2026-12-06-ganadores-resto|1550221|Match Winner|Home|S. El Shaarawy",
+  "clave|2026-12-06-loca-th-noche-2100-x100|1550221|To Win Either Half|Home|S. El Shaarawy",
+  "clave|2026-12-06-loca-th-noche-2200-escudos|1550221|Home Player Shots|Johan Vasquez - 1|S. El Shaarawy",
+  "clave|2026-12-06-loca-th-noche-2200-escudos|1550221|To Win Either Half|Home|S. El Shaarawy",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -5508,10 +5508,155 @@
    }
   },
   "1550221": {
-   "hora": "2026-12-06T11:56:02.205969+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-06T12:08:00.819334+01:00",
+   "xi": [
+    "J. Bijlow",
+    "A. Marcandalli",
+    "M. Mitaj",
+    "J. Vásquez",
+    "K. Ehizibue",
+    "M. Frendrup",
+    "D. Sow",
+    "M. Ellertsson",
+    "Junior Messias",
+    "H. Traorè",
+    "M. Osmajić",
+    "Lucas Perri",
+    "Saúl Coco",
+    "N. Patterson",
+    "P. Comuzzo",
+    "N. Vlašić",
+    "C. Casadei",
+    "R. Mandragora",
+    "G. Gineitis",
+    "N. Fortini",
+    "C. Adams",
+    "G. Simeone"
+   ],
+   "banquillo": [
+    "S. El Shaarawy",
+    "Alexsandro Amorim",
+    "C. Drameh",
+    "E. Havel",
+    "E. Meichtry",
+    "D. Puczka",
+    "Nikita Solodchenko",
+    "S. Sabelli",
+    "D. Sommariva",
+    "F. Stolz",
+    "L. Venturino",
+    "Vítinha",
+    "S. Wiafe",
+    "Lukas Klišys",
+    "C. Biraghi",
+    "Daniel Bragança",
+    "E. Cömert",
+    "K. Fitz-Jim",
+    "E. İlkhan",
+    "A. Ismajli",
+    "S. Kulenović",
+    "D. Mascardi",
+    "G. Oristanio",
+    "P. Pellegri",
+    "L. Siviero",
+    "D. Zapata",
+    "R. Belghali",
+    "Z. Aboukhlal"
+   ],
+   "equipos": {
+    "495": [
+     {
+      "n": "J. Bijlow",
+      "pos": "G"
+     },
+     {
+      "n": "A. Marcandalli",
+      "pos": "D"
+     },
+     {
+      "n": "M. Mitaj",
+      "pos": "D"
+     },
+     {
+      "n": "J. Vásquez",
+      "pos": "D"
+     },
+     {
+      "n": "K. Ehizibue",
+      "pos": "M"
+     },
+     {
+      "n": "M. Frendrup",
+      "pos": "M"
+     },
+     {
+      "n": "D. Sow",
+      "pos": "M"
+     },
+     {
+      "n": "M. Ellertsson",
+      "pos": "M"
+     },
+     {
+      "n": "Junior Messias",
+      "pos": "M"
+     },
+     {
+      "n": "H. Traorè",
+      "pos": "M"
+     },
+     {
+      "n": "M. Osmajić",
+      "pos": "F"
+     }
+    ],
+    "503": [
+     {
+      "n": "Lucas Perri",
+      "pos": "G"
+     },
+     {
+      "n": "Saúl Coco",
+      "pos": "D"
+     },
+     {
+      "n": "N. Patterson",
+      "pos": "D"
+     },
+     {
+      "n": "P. Comuzzo",
+      "pos": "D"
+     },
+     {
+      "n": "N. Vlašić",
+      "pos": "M"
+     },
+     {
+      "n": "C. Casadei",
+      "pos": "M"
+     },
+     {
+      "n": "R. Mandragora",
+      "pos": "M"
+     },
+     {
+      "n": "G. Gineitis",
+      "pos": "M"
+     },
+     {
+      "n": "N. Fortini",
+      "pos": "M"
+     },
+     {
+      "n": "C. Adams",
+      "pos": "F"
+     },
+     {
+      "n": "G. Simeone",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }

@@ -97,26 +97,26 @@
    "edad_h": 0.0
   },
   {
-   "local": "Rennes",
-   "visitante": "Stade Brestois 29",
-   "inicio": "2026-12-06T17:15",
-   "texto": "Rennes marca 2 o más",
-   "cuota": 1.83,
-   "justa": 1.82,
-   "ev": 0.005,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "local": "Newcastle",
+   "visitante": "Sunderland",
+   "inicio": "2026-12-06T15:00",
+   "texto": "Ambos marcan en Newcastle–Sunderland",
+   "cuota": 1.95,
+   "justa": 1.93,
+   "ev": 0.011,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
   },
   {
-   "local": "Alcione",
-   "visitante": "Pergolettese",
-   "inicio": "2026-12-06T17:30",
-   "texto": "Alcione marca 2 o más",
-   "cuota": 2.2,
-   "justa": 2.22,
-   "ev": -0.007,
+   "local": "Lazio",
+   "visitante": "Atalanta",
+   "inicio": "2026-12-06T15:00",
+   "texto": "Lazio marca 2 o más",
+   "cuota": 1.67,
+   "justa": 1.68,
+   "ev": -0.006,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Folgore Caratese",
@@ -160,11 +160,11 @@
    "justa": 1.55,
    "ev": -0.01,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-06T11:46",
+  "hora": "2026-12-06T12:12",
   "revisadas": 0,
   "mejor": null
  },
