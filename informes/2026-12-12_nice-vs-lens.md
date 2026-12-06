@@ -1,7 +1,7 @@
 # Nice – Lens
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Allianz Riviera
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:28_
@@ -55,51 +55,51 @@ _Actualizadas: 05/12 21:28_
 ## Estadísticas de equipo
 | | Nice (total) | Nice en casa | Lens (total) | Lens fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 7 | 17 | 9 |
-| Forma (últimos 5) | VDVVV | VDVVV | VDEDD | VDDDV |
-| Balance | 6V 2E 4D | 4V 2E 1D | 6V 2E 9D | 3V 1E 5D |
-| Goles a favor / partido | 1,75 | 2,29 | 1,65 | 1,78 |
-| Goles en contra / partido | 1,33 | 1,29 | 2,18 | 2,00 |
-| Goles a favor 1ª parte | 0,92 | 1,29 | 0,47 | 0,56 |
-| Goles a favor 2ª parte | 0,83 | 1,00 | 1,18 | 1,22 |
-| Goles en contra 1ª parte | 0,83 | 0,86 | 0,88 | 0,89 |
-| Goles en contra 2ª parte | 0,50 | 0,43 | 1,29 | 1,11 |
-| Más de 1,5 goles | 83% | 86% | 88% | 89% |
-| Más de 2,5 goles | 67% | 71% | 76% | 89% |
-| Más de 3,5 goles | 25% | 43% | 41% | 56% |
-| Ambos marcan | 67% | 86% | 76% | 78% |
+| Partidos analizados | 12 | 7 | 18 | 9 |
+| Forma (últimos 5) | VDVVV | VDVVV | DVDED | VDDDV |
+| Balance | 6V 2E 4D | 4V 2E 1D | 6V 2E 10D | 3V 1E 5D |
+| Goles a favor / partido | 1,75 | 2,29 | 1,56 | 1,78 |
+| Goles en contra / partido | 1,33 | 1,29 | 2,11 | 2,00 |
+| Goles a favor 1ª parte | 0,92 | 1,29 | 0,44 | 0,56 |
+| Goles a favor 2ª parte | 0,83 | 1,00 | 1,11 | 1,22 |
+| Goles en contra 1ª parte | 0,83 | 0,86 | 0,89 | 0,89 |
+| Goles en contra 2ª parte | 0,50 | 0,43 | 1,22 | 1,11 |
+| Más de 1,5 goles | 83% | 86% | 83% | 89% |
+| Más de 2,5 goles | 67% | 71% | 72% | 89% |
+| Más de 3,5 goles | 25% | 43% | 39% | 56% |
+| Ambos marcan | 67% | 86% | 72% | 78% |
 | Portería a cero | 17% | 14% | 0% | 0% |
-| Se queda sin marcar | 25% | 14% | 24% | 22% |
-| xG a favor | 1,50 | 1,74 | 1,74 | 1,58 |
-| xG en contra | 1,61 | 1,48 | 1,75 | 1,76 |
-| Tiros / partido | 12,1 | 11,6 | 15,4 | 15,7 |
+| Se queda sin marcar | 25% | 14% | 28% | 22% |
+| xG a favor | 1,50 | 1,74 | 1,76 | 1,58 |
+| xG en contra | 1,61 | 1,48 | 1,68 | 1,76 |
+| Tiros / partido | 12,1 | 11,6 | 15,9 | 15,7 |
 | Tiros a puerta / partido | 4,5 | 4,4 | 5,7 | 5,4 |
-| Tiros recibidos | 12,8 | 13,4 | 12,4 | 13,4 |
-| Tiros a puerta recibidos | 4,8 | 4,6 | 5,3 | 5,6 |
+| Tiros recibidos | 12,8 | 13,4 | 12,2 | 13,4 |
+| Tiros a puerta recibidos | 4,8 | 4,6 | 5,2 | 5,6 |
 | Posesión media % | 52 | 49 | 51 | 50 |
-| Córners a favor | 5,2 | 4,4 | 5,8 | 5,4 |
+| Córners a favor | 5,2 | 4,4 | 5,9 | 5,4 |
 | Córners en contra | 4,1 | 4,9 | 4,3 | 4,7 |
 | Córners a favor 1ª parte | 2,3 | 2,7 | 2,7 | 2,3 |
-| Córners a favor 2ª parte | 2,9 | 1,7 | 3,1 | 3,1 |
-| Córners totales del partido | 9,3 | 9,3 | 10,1 | 10,1 |
+| Córners a favor 2ª parte | 2,9 | 1,7 | 3,2 | 3,1 |
+| Córners totales del partido | 9,3 | 9,3 | 10,2 | 10,1 |
 | Córners totales 1ª parte | 4,2 | 5,4 | 4,8 | 4,6 |
-| Córners totales 2ª parte | 5,1 | 3,9 | 5,2 | 5,6 |
-| Más de 8,5 córners | 67% | 57% | 76% | 78% |
-| Más de 9,5 córners | 67% | 57% | 65% | 67% |
-| Más de 10,5 córners | 33% | 43% | 41% | 44% |
-| Faltas cometidas | 9,9 | 10,0 | 11,9 | 11,3 |
-| Faltas recibidas | 9,4 | 9,6 | 11,5 | 10,4 |
-| Amarillas propias | 2,2 | 2,0 | 1,9 | 1,9 |
+| Córners totales 2ª parte | 5,1 | 3,9 | 5,4 | 5,6 |
+| Más de 8,5 córners | 67% | 57% | 78% | 78% |
+| Más de 9,5 córners | 67% | 57% | 67% | 67% |
+| Más de 10,5 córners | 33% | 43% | 44% | 44% |
+| Faltas cometidas | 9,9 | 10,0 | 11,8 | 11,3 |
+| Faltas recibidas | 9,4 | 9,6 | 12,0 | 10,4 |
+| Amarillas propias | 2,2 | 2,0 | 2,0 | 1,9 |
 | Amarillas del rival | 1,2 | 1,0 | 1,2 | 1,2 |
-| Rojas / partido | 0,00 | 0,00 | 0,12 | 0,00 |
+| Rojas / partido | 0,00 | 0,00 | 0,11 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Nice | Recibe Nice | Tarjetas Nice | Goles Lens | Recibe Lens | Tarjetas Lens |
 |---|---|---|---|---|---|---|
-| 1-15' | 4 | 3 | 2 | 2 | 4 | 1 |
+| 1-15' | 4 | 3 | 2 | 2 | 5 | 2 |
 | 16-30' | 2 | 2 | 1 | 1 | 3 | 2 |
 | 31-45' | 5 | 5 | 2 | 5 | 8 | 7 |
-| 46-60' | 1 | 2 | 5 | 7 | 8 | 4 |
+| 46-60' | 1 | 2 | 5 | 7 | 8 | 6 |
 | 61-75' | 5 | 1 | 8 | 6 | 6 | 7 |
 | 76-90' | 4 | 3 | 9 | 7 | 8 | 15 |
 
@@ -153,33 +153,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Lens
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Ligue 1 | Lens 0-1 Le Havre | casa | 9-4 | 25 (5) - 9 (3) | 3-1 |
 | 2026-11-28 | Ligue 1 | Angers 2-5 Lens | fuera | 2-3 | 22 (8) - 11 (4) | 1-1 |
 | 2026-11-24 | Champions League | RB Leipzig 3-1 Lens | fuera | 4-8 | 11 (3) - 15 (6) | 4-1 |
 | 2026-11-21 | Ligue 1 | Lens 1-1 Toulouse | casa | 9-5 | 22 (8) - 9 (5) | 2-2 |
 | 2026-11-08 | Ligue 1 | Lens 1-2 Marseille | casa | 4-6 | 13 (6) - 16 (5) | 1-2 |
 | 2026-11-04 | Champions League | Lens 1-9 Como | casa | 5-5 | 11 (3) - 18 (12) | 2-0 |
-| 2026-10-30 | Ligue 1 | Lille 1-0 Lens | fuera | 2-10 | 5 (3) - 16 (7) | 1-0 |
 
 ## Jugadores de Lens
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| R. Risser | G | 17 | 1524 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
-| F. Thauvin | M | 17 | 1423 | 6 | 9 | 38 | 2,2 | 22 | 1,3 | 14 | 21 | 1,2 | 5 | 0 |
-| M. Udol | M | 16 | 1362 | 3 | 1 | 25 | 1,6 | 9 | 0,6 | 13 | 15 | 0,9 | 2 | 1 |
-| A. Haidara | M | 16 | 969 | 0 | 0 | 11 | 0,7 | 3 | 0,2 | 14 | 8 | 0,5 | 3 | 0 |
-| M. Cuisance | M | 14 | 962 | 1 | 0 | 8 | 0,6 | 3 | 0,2 | 17 | 5 | 0,4 | 3 | 0 |
+| R. Risser | G | 18 | 1614 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| F. Thauvin | M | 18 | 1513 | 6 | 9 | 44 | 2,4 | 24 | 1,3 | 17 | 23 | 1,3 | 6 | 0 |
+| M. Udol | M | 17 | 1452 | 3 | 1 | 30 | 1,8 | 9 | 0,5 | 14 | 15 | 0,9 | 2 | 1 |
+| A. Haidara | M | 17 | 1046 | 0 | 0 | 11 | 0,6 | 3 | 0,2 | 14 | 9 | 0,5 | 3 | 0 |
+| M. Cuisance | M | 15 | 975 | 1 | 0 | 8 | 0,5 | 3 | 0,2 | 17 | 5 | 0,3 | 3 | 0 |
 | R. Aguilar | M | 14 | 916 | 3 | 1 | 8 | 0,6 | 3 | 0,2 | 17 | 7 | 0,5 | 1 | 0 |
+| I. Ganiou | D | 11 | 821 | 1 | 0 | 8 | 0,7 | 5 | 0,5 | 7 | 8 | 0,7 | 2 | 0 |
+| Y. Titraoui | M | 14 | 812 | 0 | 0 | 6 | 0,4 | 2 | 0,1 | 11 | 17 | 1,2 | 2 | 0 |
+| Saud Abdulhamid | M | 12 | 808 | 1 | 1 | 5 | 0,4 | 2 | 0,2 | 13 | 14 | 1,2 | 2 | 0 |
 | S. Baidoo | D | 11 | 794 | 0 | 0 | 5 | 0,5 | 3 | 0,3 | 3 | 4 | 0,4 | 3 | 0 |
 | K. Antonio | D | 11 | 785 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 8 | 16 | 1,5 | 0 | 0 |
-| Saud Abdulhamid | M | 11 | 740 | 1 | 1 | 5 | 0,5 | 2 | 0,2 | 11 | 11 | 1,0 | 1 | 0 |
-| I. Ganiou | D | 10 | 731 | 1 | 0 | 7 | 0,7 | 5 | 0,5 | 7 | 6 | 0,6 | 2 | 0 |
-| Y. Titraoui | M | 13 | 723 | 0 | 0 | 5 | 0,4 | 2 | 0,2 | 11 | 13 | 1,0 | 2 | 0 |
-| J. Todibo | D | 10 | 646 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 9 | 4 | 0,4 | 0 | 0 |
-| A. Sima | F | 9 | 638 | 7 | 1 | 19 | 2,1 | 10 | 1,1 | 10 | 11 | 1,2 | 0 | 0 |
-| F. Sotoca | F | 11 | 616 | 1 | 2 | 14 | 1,3 | 6 | 0,5 | 11 | 9 | 0,8 | 1 | 0 |
-| Michał Skóraś | F | 14 | 601 | 0 | 1 | 2 | 0,1 | 0 | 0,0 | 11 | 13 | 0,9 | 4 | 0 |
-| F. Ivanović | F | 12 | 534 | 2 | 0 | 10 | 0,8 | 5 | 0,4 | 12 | 8 | 0,7 | 1 | 0 |
+| J. Todibo | D | 11 | 736 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 11 | 5 | 0,5 | 1 | 0 |
+| A. Sima | F | 10 | 706 | 7 | 1 | 24 | 2,4 | 12 | 1,2 | 11 | 13 | 1,3 | 0 | 0 |
+| F. Sotoca | F | 12 | 638 | 1 | 2 | 14 | 1,2 | 6 | 0,5 | 11 | 10 | 0,8 | 1 | 0 |
+| M. Skóraś | F | 15 | 623 | 0 | 1 | 2 | 0,1 | 0 | 0,0 | 11 | 14 | 0,9 | 4 | 0 |
+| F. Ivanović | F | 13 | 535 | 2 | 0 | 11 | 0,8 | 5 | 0,4 | 12 | 8 | 0,6 | 1 | 0 |
 | T. Hazard | F | 10 | 475 | 1 | 1 | 13 | 1,3 | 4 | 0,4 | 7 | 9 | 0,9 | 0 | 0 |
+| M. Soares | M | 12 | 471 | 0 | 1 | 17 | 1,4 | 5 | 0,4 | 2 | 7 | 0,6 | 0 | 0 |
 | A. Bulatović | M | 11 | 396 | 0 | 0 | 12 | 1,1 | 3 | 0,3 | 5 | 4 | 0,4 | 1 | 0 |
-| M. Soares | M | 11 | 394 | 0 | 1 | 13 | 1,2 | 4 | 0,4 | 2 | 6 | 0,5 | 0 | 0 |
-| O. Édouard | F | 9 | 344 | 1 | 0 | 10 | 1,1 | 6 | 0,7 | 2 | 3 | 0,3 | 0 | 0 |
+| J. Kadile | F | 11 | 354 | 0 | 0 | 10 | 0,9 | 4 | 0,4 | 3 | 5 | 0,5 | 0 | 0 |

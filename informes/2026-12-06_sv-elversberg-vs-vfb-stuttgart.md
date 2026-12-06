@@ -1,10 +1,10 @@
 # SV Elversberg – VfB Stuttgart
 **Bundesliga** · Regular Season - 12 · 06/12/2026 17:30 (hora España) · Ursapharm-Arena an der Kaiserlinde
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:26_
+_Actualizadas: 06/12 04:11_
 
 - **1X2:** 1 **3.60**  ·  X **4.33**  ·  2 **1.83**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.20**  ·  X2 **1.28**

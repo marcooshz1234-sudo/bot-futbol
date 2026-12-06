@@ -1,7 +1,7 @@
 # Fulham – Brentford
 **Premier League** · Regular Season - 15 · 12/12/2026 16:00 (hora España) · Craven Cottage
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:27_
@@ -52,53 +52,53 @@ _Actualizadas: 05/12 21:27_
 ## Estadísticas de equipo
 | | Fulham (total) | Fulham en casa | Brentford (total) | Brentford fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 8 | 16 | 9 |
-| Forma (últimos 5) | EDEEE | DEDVE | EVVDV | VDDEE |
-| Balance | 4V 6E 6D | 2V 2E 4D | 7V 6E 3D | 3V 4E 2D |
-| Goles a favor / partido | 1,19 | 1,38 | 2,19 | 2,22 |
+| Partidos analizados | 16 | 8 | 17 | 9 |
+| Forma (últimos 5) | EDEEE | DEDVE | EEVVD | VDDEE |
+| Balance | 4V 6E 6D | 2V 2E 4D | 7V 7E 3D | 3V 4E 2D |
+| Goles a favor / partido | 1,19 | 1,38 | 2,12 | 2,22 |
 | Goles en contra / partido | 1,19 | 1,38 | 1,06 | 1,44 |
-| Goles a favor 1ª parte | 0,69 | 0,88 | 1,06 | 1,22 |
+| Goles a favor 1ª parte | 0,69 | 0,88 | 1,00 | 1,22 |
 | Goles a favor 2ª parte | 0,50 | 0,50 | 1,12 | 1,00 |
-| Goles en contra 1ª parte | 0,50 | 0,62 | 0,62 | 1,00 |
-| Goles en contra 2ª parte | 0,69 | 0,75 | 0,44 | 0,44 |
+| Goles en contra 1ª parte | 0,50 | 0,62 | 0,65 | 1,00 |
+| Goles en contra 2ª parte | 0,69 | 0,75 | 0,41 | 0,44 |
 | Más de 1,5 goles | 69% | 75% | 100% | 100% |
-| Más de 2,5 goles | 38% | 50% | 62% | 67% |
-| Más de 3,5 goles | 19% | 25% | 38% | 56% |
-| Ambos marcan | 62% | 62% | 62% | 78% |
-| Portería a cero | 25% | 25% | 31% | 11% |
+| Más de 2,5 goles | 38% | 50% | 59% | 67% |
+| Más de 3,5 goles | 19% | 25% | 35% | 56% |
+| Ambos marcan | 62% | 62% | 65% | 78% |
+| Portería a cero | 25% | 25% | 29% | 11% |
 | Se queda sin marcar | 19% | 12% | 6% | 11% |
-| xG a favor | 1,57 | 1,94 | 1,77 | 1,63 |
-| xG en contra | 1,27 | 1,22 | 1,60 | 1,90 |
-| Tiros / partido | 13,6 | 16,4 | 14,7 | 14,8 |
+| xG a favor | 1,57 | 1,94 | 1,79 | 1,63 |
+| xG en contra | 1,27 | 1,22 | 1,65 | 1,90 |
+| Tiros / partido | 13,6 | 16,4 | 14,6 | 14,8 |
 | Tiros a puerta / partido | 4,7 | 5,5 | 4,6 | 4,9 |
-| Tiros recibidos | 12,2 | 11,4 | 14,6 | 15,7 |
-| Tiros a puerta recibidos | 3,6 | 4,1 | 4,3 | 4,9 |
+| Tiros recibidos | 12,2 | 11,4 | 14,7 | 15,7 |
+| Tiros a puerta recibidos | 3,6 | 4,1 | 4,5 | 4,9 |
 | Posesión media % | 58 | 64 | 49 | 51 |
-| Córners a favor | 5,8 | 6,4 | 4,5 | 4,7 |
+| Córners a favor | 5,8 | 6,4 | 4,6 | 4,7 |
 | Córners en contra | 4,2 | 3,6 | 4,5 | 3,9 |
-| Córners a favor 1ª parte | 2,6 | 3,4 | 2,1 | 2,0 |
+| Córners a favor 1ª parte | 2,6 | 3,4 | 2,3 | 2,0 |
 | Córners a favor 2ª parte | 3,2 | 3,0 | 2,4 | 2,7 |
-| Córners totales del partido | 10,0 | 10,0 | 9,0 | 8,6 |
-| Córners totales 1ª parte | 4,9 | 5,2 | 3,9 | 3,6 |
-| Córners totales 2ª parte | 5,1 | 4,8 | 5,1 | 5,0 |
-| Más de 8,5 córners | 62% | 62% | 62% | 67% |
-| Más de 9,5 córners | 50% | 50% | 56% | 67% |
-| Más de 10,5 córners | 38% | 38% | 38% | 44% |
-| Faltas cometidas | 10,2 | 10,1 | 12,4 | 13,8 |
-| Faltas recibidas | 9,5 | 9,6 | 9,8 | 8,6 |
-| Amarillas propias | 1,8 | 1,4 | 1,9 | 2,0 |
+| Córners totales del partido | 10,0 | 10,0 | 9,1 | 8,6 |
+| Córners totales 1ª parte | 4,9 | 5,2 | 4,1 | 3,6 |
+| Córners totales 2ª parte | 5,1 | 4,8 | 5,0 | 5,0 |
+| Más de 8,5 córners | 62% | 62% | 65% | 67% |
+| Más de 9,5 córners | 50% | 50% | 59% | 67% |
+| Más de 10,5 córners | 38% | 38% | 41% | 44% |
+| Faltas cometidas | 10,2 | 10,1 | 12,8 | 13,8 |
+| Faltas recibidas | 9,5 | 9,6 | 10,1 | 8,6 |
+| Amarillas propias | 1,8 | 1,4 | 1,8 | 2,0 |
 | Amarillas del rival | 1,1 | 1,6 | 1,8 | 1,9 |
-| Rojas / partido | 0,06 | 0,12 | 0,19 | 0,11 |
+| Rojas / partido | 0,06 | 0,12 | 0,18 | 0,11 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Fulham | Recibe Fulham | Tarjetas Fulham | Goles Brentford | Recibe Brentford | Tarjetas Brentford |
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 1 | 1 | 4 | 2 | 1 |
 | 16-30' | 4 | 2 | 4 | 4 | 5 | 5 |
-| 31-45' | 5 | 5 | 9 | 9 | 4 | 3 |
+| 31-45' | 5 | 5 | 9 | 9 | 5 | 3 |
 | 46-60' | 2 | 4 | 4 | 3 | 1 | 2 |
 | 61-75' | 2 | 2 | 1 | 5 | 3 | 8 |
-| 76-90' | 4 | 5 | 11 | 10 | 3 | 14 |
+| 76-90' | 4 | 5 | 11 | 11 | 3 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -150,33 +150,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Brentford
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Premier League | Brentford 1-1 Manchester City | casa | 7-4 | 14 (4) - 17 (7) | 1-1 |
 | 2026-12-02 | Premier League | Brentford 1-1 Arsenal | casa | 3-3 | 13 (4) - 17 (6) | 1-2 |
 | 2026-11-28 | Premier League | Manchester United 0-4 Brentford | fuera | 5-5 | 12 (4) - 25 (8) | 1-3 |
 | 2026-11-23 | Premier League | Brentford 4-0 Everton | casa | 6-3 | 21 (7) - 4 (2) | 0-1 |
 | 2026-11-08 | Premier League | Brighton 2-0 Brentford | fuera | 3-7 | 5 (0) - 20 (6) | 2-4 |
 | 2026-10-31 | Premier League | Brentford 2-0 Nottingham Forest | casa | 3-4 | 7 (1) - 15 (1) | 1-3 |
-| 2026-10-28 | Carabao Cup | Sunderland 3-2 Brentford | fuera | 5-0 | 16 (7) - 7 (4) | 3-1 |
 
 ## Jugadores de Brentford
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| K. Ajer | D | 15 | 1279 | 2 | 0 | 5 | 0,3 | 3 | 0,2 | 8 | 7 | 0,5 | 3 | 0 |
-| V. Janelt | M | 14 | 1233 | 3 | 1 | 7 | 0,5 | 4 | 0,3 | 20 | 11 | 0,8 | 7 | 1 |
-| M. Kayode | D | 16 | 1183 | 1 | 1 | 7 | 0,4 | 1 | 0,1 | 16 | 12 | 0,8 | 2 | 0 |
-| C. Kelleher | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| K. Lewis-Potter | D | 15 | 1132 | 4 | 1 | 22 | 1,5 | 7 | 0,5 | 16 | 9 | 0,6 | 0 | 0 |
-| K. Schade | F | 15 | 996 | 4 | 0 | 22 | 1,5 | 10 | 0,7 | 13 | 17 | 1,1 | 3 | 0 |
-| Thiago | F | 13 | 957 | 4 | 2 | 25 | 1,9 | 10 | 0,8 | 17 | 10 | 0,8 | 4 | 1 |
-| M. Sangaré | M | 16 | 928 | 0 | 2 | 12 | 0,8 | 2 | 0,1 | 19 | 9 | 0,6 | 2 | 0 |
-| J. Anthony | M | 15 | 899 | 1 | 7 | 16 | 1,1 | 4 | 0,3 | 14 | 9 | 0,6 | 1 | 0 |
-| M. Damsgaard | M | 14 | 875 | 1 | 0 | 14 | 1,0 | 4 | 0,3 | 5 | 6 | 0,4 | 0 | 0 |
-| D. Ouattara | F | 16 | 839 | 2 | 5 | 18 | 1,1 | 5 | 0,3 | 6 | 17 | 1,1 | 0 | 0 |
-| S. van den Berg | D | 7 | 591 | 0 | 0 | 2 | 0,3 | 2 | 0,3 | 4 | 4 | 0,6 | 0 | 0 |
-| Y. Yarmolyuk | M | 12 | 572 | 1 | 2 | 5 | 0,4 | 2 | 0,2 | 10 | 5 | 0,4 | 1 | 1 |
+| K. Ajer | D | 16 | 1369 | 2 | 0 | 7 | 0,4 | 3 | 0,2 | 9 | 8 | 0,5 | 3 | 0 |
+| V. Janelt | M | 15 | 1313 | 3 | 1 | 7 | 0,5 | 4 | 0,3 | 21 | 11 | 0,7 | 7 | 1 |
+| M. Kayode | D | 17 | 1273 | 1 | 1 | 7 | 0,4 | 1 | 0,1 | 20 | 15 | 0,9 | 2 | 0 |
+| C. Kelleher | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| K. Lewis-Potter | D | 16 | 1199 | 4 | 1 | 25 | 1,6 | 8 | 0,5 | 16 | 10 | 0,6 | 0 | 0 |
+| Thiago | F | 14 | 1047 | 5 | 2 | 28 | 2,0 | 11 | 0,8 | 20 | 11 | 0,8 | 4 | 1 |
+| K. Schade | M | 16 | 1019 | 4 | 0 | 22 | 1,4 | 10 | 0,6 | 16 | 18 | 1,1 | 3 | 0 |
+| M. Sangaré | M | 17 | 995 | 0 | 2 | 13 | 0,8 | 2 | 0,1 | 19 | 10 | 0,6 | 2 | 0 |
+| J. Anthony | M | 16 | 966 | 1 | 7 | 18 | 1,1 | 6 | 0,4 | 16 | 10 | 0,6 | 1 | 0 |
+| M. Damsgaard | M | 15 | 960 | 1 | 0 | 15 | 1,0 | 4 | 0,3 | 6 | 7 | 0,5 | 0 | 0 |
+| D. Ouattara | M | 17 | 929 | 2 | 5 | 19 | 1,1 | 5 | 0,3 | 6 | 19 | 1,1 | 0 | 0 |
+| S. van den Berg | D | 8 | 681 | 0 | 0 | 3 | 0,4 | 2 | 0,2 | 5 | 5 | 0,6 | 0 | 0 |
+| Y. Yarmolyuk | M | 13 | 595 | 1 | 2 | 5 | 0,4 | 2 | 0,2 | 13 | 6 | 0,5 | 2 | 1 |
 | Jannik Schuster | D | 7 | 507 | 0 | 1 | 3 | 0,4 | 1 | 0,1 | 11 | 4 | 0,6 | 2 | 0 |
 | A. Hickey | D | 13 | 486 | 1 | 0 | 5 | 0,4 | 2 | 0,2 | 9 | 10 | 0,8 | 1 | 0 |
 | C. Wilson | F | 12 | 416 | 5 | 0 | 13 | 1,1 | 8 | 0,7 | 8 | 6 | 0,5 | 1 | 0 |
+| M. Jensen | M | 11 | 406 | 0 | 2 | 5 | 0,5 | 1 | 0,1 | 6 | 4 | 0,4 | 0 | 0 |
 | N. Collins | D | 6 | 403 | 2 | 0 | 7 | 1,2 | 5 | 0,8 | 5 | 6 | 1,0 | 1 | 0 |
-| M. Jensen | M | 10 | 396 | 0 | 2 | 5 | 0,5 | 1 | 0,1 | 6 | 4 | 0,4 | 0 | 0 |
-| E. Diouf | D | 11 | 366 | 0 | 0 | 5 | 0,5 | 0 | 0,0 | 7 | 6 | 0,5 | 0 | 0 |
+| E. Diouf | D | 12 | 389 | 0 | 0 | 5 | 0,4 | 0 | 0,0 | 7 | 6 | 0,5 | 0 | 0 |
 | H. Valdimarsson | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,5 | 0 | 0 |

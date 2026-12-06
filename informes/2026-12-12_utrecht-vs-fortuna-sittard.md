@@ -1,7 +1,7 @@
 # Utrecht – Fortuna Sittard
 **Eredivisie** · Regular Season - 16 · 12/12/2026 16:30 (hora España) · Stadion Galgenwaard
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:28_
@@ -51,41 +51,41 @@ _Actualizadas: 05/12 21:28_
 ## Estadísticas de equipo
 | | Utrecht (total) | Utrecht en casa | Fortuna Sittard (total) | Fortuna Sittard fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 7 | 16 | 8 |
-| Forma (últimos 5) | VVDDD | DDEVE | VDVEE | VEEEV |
-| Balance | 6V 3E 7D | 1V 2E 4D | 7V 6E 3D | 4V 4E 0D |
-| Goles a favor / partido | 2,06 | 1,86 | 1,56 | 1,88 |
-| Goles en contra / partido | 2,62 | 3,00 | 1,50 | 1,38 |
-| Goles a favor 1ª parte | 0,56 | 0,14 | 0,69 | 0,75 |
-| Goles a favor 2ª parte | 1,50 | 1,71 | 0,88 | 1,12 |
-| Goles en contra 1ª parte | 1,12 | 1,00 | 0,50 | 0,38 |
-| Goles en contra 2ª parte | 1,50 | 2,00 | 1,00 | 1,00 |
-| Más de 1,5 goles | 94% | 100% | 75% | 75% |
-| Más de 2,5 goles | 88% | 86% | 56% | 62% |
-| Más de 3,5 goles | 69% | 86% | 50% | 62% |
-| Ambos marcan | 88% | 100% | 69% | 75% |
-| Portería a cero | 6% | 0% | 25% | 25% |
-| Se queda sin marcar | 6% | 0% | 6% | 0% |
-| xG a favor | 1,52 | 1,53 | 1,06 | 0,94 |
-| xG en contra | 1,90 | 1,83 | 2,01 | 1,75 |
-| Tiros / partido | 13,8 | 15,4 | 10,4 | 10,5 |
-| Tiros a puerta / partido | 5,1 | 5,0 | 4,0 | 4,0 |
-| Tiros recibidos | 17,3 | 16,7 | 17,9 | 18,6 |
+| Partidos analizados | 16 | 7 | 17 | 8 |
+| Forma (últimos 5) | VVDDD | DDEVE | EVDVE | VEEEV |
+| Balance | 6V 3E 7D | 1V 2E 4D | 7V 7E 3D | 4V 4E 0D |
+| Goles a favor / partido | 2,06 | 1,86 | 1,47 | 1,88 |
+| Goles en contra / partido | 2,62 | 3,00 | 1,41 | 1,38 |
+| Goles a favor 1ª parte | 0,56 | 0,14 | 0,65 | 0,75 |
+| Goles a favor 2ª parte | 1,50 | 1,71 | 0,82 | 1,12 |
+| Goles en contra 1ª parte | 1,12 | 1,00 | 0,47 | 0,38 |
+| Goles en contra 2ª parte | 1,50 | 2,00 | 0,94 | 1,00 |
+| Más de 1,5 goles | 94% | 100% | 71% | 75% |
+| Más de 2,5 goles | 88% | 86% | 53% | 62% |
+| Más de 3,5 goles | 69% | 86% | 47% | 62% |
+| Ambos marcan | 88% | 100% | 65% | 75% |
+| Portería a cero | 6% | 0% | 29% | 25% |
+| Se queda sin marcar | 6% | 0% | 12% | 0% |
+| xG a favor | 1,52 | 1,53 | 1,08 | 0,94 |
+| xG en contra | 1,90 | 1,83 | 1,92 | 1,75 |
+| Tiros / partido | 13,8 | 15,4 | 10,6 | 10,5 |
+| Tiros a puerta / partido | 5,1 | 5,0 | 3,9 | 4,0 |
+| Tiros recibidos | 17,3 | 16,7 | 17,6 | 18,6 |
 | Tiros a puerta recibidos | 6,9 | 7,4 | 5,9 | 5,2 |
-| Posesión media % | 48 | 51 | 36 | 35 |
-| Córners a favor | 4,8 | 4,3 | 3,1 | 2,0 |
+| Posesión media % | 48 | 51 | 37 | 35 |
+| Córners a favor | 4,8 | 4,3 | 3,3 | 2,0 |
 | Córners en contra | 5,2 | 6,1 | 7,7 | 7,5 |
 | Córners a favor 1ª parte | 2,2 | 2,1 | 1,1 | 0,9 |
-| Córners a favor 2ª parte | 2,5 | 2,1 | 1,9 | 0,9 |
-| Córners totales del partido | 10,0 | 10,4 | 10,8 | 9,5 |
+| Córners a favor 2ª parte | 2,5 | 2,1 | 2,1 | 0,9 |
+| Córners totales del partido | 10,0 | 10,4 | 11,0 | 9,5 |
 | Córners totales 1ª parte | 4,9 | 6,1 | 4,6 | 4,0 |
-| Córners totales 2ª parte | 5,1 | 4,3 | 5,9 | 4,9 |
-| Más de 8,5 córners | 75% | 86% | 75% | 62% |
-| Más de 9,5 córners | 50% | 71% | 62% | 38% |
-| Más de 10,5 córners | 44% | 57% | 62% | 38% |
-| Faltas cometidas | 16,2 | 17,6 | 11,9 | 13,1 |
-| Faltas recibidas | 10,8 | 10,9 | 11,6 | 10,5 |
-| Amarillas propias | 2,1 | 2,7 | 1,8 | 2,2 |
+| Córners totales 2ª parte | 5,1 | 4,3 | 6,1 | 4,9 |
+| Más de 8,5 córners | 75% | 86% | 76% | 62% |
+| Más de 9,5 córners | 50% | 71% | 65% | 38% |
+| Más de 10,5 córners | 44% | 57% | 65% | 38% |
+| Faltas cometidas | 16,2 | 17,6 | 11,6 | 13,1 |
+| Faltas recibidas | 10,8 | 10,9 | 11,5 | 10,5 |
+| Amarillas propias | 2,1 | 2,7 | 1,9 | 2,2 |
 | Amarillas del rival | 1,3 | 1,7 | 1,8 | 1,2 |
 | Rojas / partido | 0,00 | 0,00 | 0,12 | 0,00 |
 
@@ -95,9 +95,9 @@ _Actualizadas: 05/12 21:28_
 | 1-15' | 3 | 6 | 1 | 5 | 1 | 3 |
 | 16-30' | 2 | 4 | 2 | 3 | 3 | 3 |
 | 31-45' | 4 | 8 | 4 | 3 | 4 | 4 |
-| 46-60' | 10 | 11 | 6 | 4 | 4 | 3 |
+| 46-60' | 10 | 11 | 6 | 4 | 4 | 5 |
 | 61-75' | 5 | 5 | 9 | 5 | 3 | 5 |
-| 76-90' | 9 | 8 | 11 | 5 | 9 | 12 |
+| 76-90' | 9 | 8 | 11 | 5 | 9 | 14 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -149,33 +149,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Fortuna Sittard
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Eredivisie | Fortuna Sittard 0-0 PEC Zwolle | casa | 6-8 | 15 (3) - 13 (5) | 4-2 |
 | 2026-12-02 | KNVB Beker | Fortuna Sittard 1-0 Twente | casa | 3-8 | 7 (2) - 12 (3) | 4-5 |
 | 2026-11-29 | Eredivisie | Fortuna Sittard 1-2 Heerenveen | casa | 5-7 | 15 (3) - 22 (6) | 1-0 |
 | 2026-11-22 | Eredivisie | GO Ahead Eagles 0-1 Fortuna Sittard | fuera | 1-13 | 12 (2) - 21 (10) | 2-2 |
 | 2026-11-07 | Eredivisie | Fortuna Sittard 2-2 Telstar | casa | 4-4 | 10 (4) - 14 (8) | 2-3 |
 | 2026-10-31 | Eredivisie | Feyenoord 1-1 Fortuna Sittard | fuera | 1-6 | 11 (3) - 15 (6) | 1-0 |
-| 2026-10-28 | KNVB Beker | Sparta Rotterdam 2-2 Fortuna Sittard | fuera | 9-5 | 14 (5) - 19 (5) | 3-1 |
 
 ## Jugadores de Fortuna Sittard
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Justin Hubner | D | 16 | 1476 | 1 | 0 | 9 | 0,6 | 4 | 0,2 | 12 | 10 | 0,6 | 4 | 0 |
+| Justin Quincy Hubner | D | 17 | 1566 | 1 | 0 | 10 | 0,6 | 4 | 0,2 | 12 | 11 | 0,6 | 5 | 0 |
 | P. Brittijn | M | 15 | 1316 | 2 | 0 | 7 | 0,5 | 3 | 0,2 | 7 | 10 | 0,7 | 1 | 0 |
+| Ivo Pinto | M | 16 | 1243 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 11 | 5 | 0,3 | 1 | 0 |
+| Shiloh Kiesar ’t Zand | M | 16 | 1201 | 2 | 2 | 20 | 1,2 | 10 | 0,6 | 18 | 20 | 1,2 | 4 | 0 |
 | M. Branderhorst | G | 13 | 1200 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,3 | 0 | 0 |
-| Ivo Pinto | D | 15 | 1153 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 11 | 5 | 0,3 | 1 | 0 |
-| Shiloh 't Zand | M | 15 | 1111 | 2 | 2 | 17 | 1,1 | 9 | 0,6 | 18 | 19 | 1,3 | 4 | 0 |
-| Syb Van Ottele | D | 16 | 1056 | 0 | 1 | 4 | 0,2 | 2 | 0,1 | 8 | 11 | 0,7 | 1 | 0 |
-| Anthony Descotte | F | 15 | 1053 | 7 | 0 | 23 | 1,5 | 15 | 1,0 | 17 | 14 | 0,9 | 0 | 0 |
-| Mohamed Ihattaren | M | 14 | 1033 | 4 | 4 | 17 | 1,2 | 8 | 0,6 | 7 | 10 | 0,7 | 1 | 0 |
-| Rodrigo Guth | D | 13 | 987 | 1 | 1 | 6 | 0,5 | 1 | 0,1 | 10 | 2 | 0,2 | 2 | 0 |
-| Jasper Dahlhaus | D | 14 | 986 | 0 | 1 | 2 | 0,1 | 0 | 0,0 | 18 | 8 | 0,6 | 1 | 0 |
+| A. Descotte | F | 16 | 1143 | 7 | 0 | 27 | 1,7 | 15 | 0,9 | 20 | 15 | 0,9 | 1 | 0 |
+| M. Ihattaren | F | 15 | 1123 | 4 | 4 | 19 | 1,3 | 9 | 0,6 | 7 | 10 | 0,7 | 1 | 0 |
+| S. van Ottele | D | 17 | 1085 | 0 | 1 | 5 | 0,3 | 2 | 0,1 | 8 | 11 | 0,6 | 1 | 0 |
+| Rodrigo Guth | D | 14 | 1077 | 1 | 1 | 8 | 0,6 | 1 | 0,1 | 11 | 2 | 0,1 | 2 | 0 |
+| J. Dahlhaus | M | 15 | 1071 | 0 | 1 | 2 | 0,1 | 0 | 0,0 | 19 | 9 | 0,6 | 1 | 0 |
 | É. Michut | M | 10 | 786 | 1 | 2 | 9 | 0,9 | 4 | 0,4 | 8 | 30 | 3,0 | 1 | 0 |
 | L. Zeefuik | F | 11 | 767 | 4 | 1 | 14 | 1,3 | 6 | 0,5 | 21 | 15 | 1,4 | 3 | 0 |
-| Kristoffer Peterson | M | 10 | 541 | 1 | 1 | 9 | 0,9 | 4 | 0,4 | 5 | 11 | 1,1 | 1 | 0 |
-| Siebe Wylin | D | 11 | 511 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 8 | 4 | 0,4 | 0 | 0 |
-| Nick de Groot | D | 12 | 372 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 5 | 0,4 | 3 | 1 |
+| K. Peterson | F | 11 | 602 | 1 | 1 | 10 | 0,9 | 4 | 0,4 | 5 | 13 | 1,2 | 1 | 0 |
+| S. Wylin | D | 12 | 512 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 8 | 4 | 0,3 | 0 | 0 |
+| N. de Groot | D | 13 | 377 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 5 | 0,4 | 3 | 1 |
+| S. Simons | M | 10 | 367 | 0 | 1 | 4 | 0,4 | 1 | 0,1 | 8 | 7 | 0,7 | 2 | 0 |
+| L. Koopmans | G | 4 | 366 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
 | O. Romeny | F | 6 | 360 | 1 | 0 | 8 | 1,3 | 6 | 1,0 | 5 | 6 | 1,0 | 0 | 1 |
-| Sven Simons | M | 9 | 339 | 0 | 1 | 4 | 0,4 | 1 | 0,1 | 8 | 6 | 0,7 | 2 | 0 |
-| Luuk Koopmans | G | 3 | 276 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,3 | 0 | 0 |
-| Iván Márquez | D | 7 | 266 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 4 | 1 | 0,1 | 1 | 0 |
+| Iván Márquez | D | 8 | 356 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 4 | 2 | 0,2 | 2 | 0 |
 | Y. Oukili | M | 6 | 246 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 4 | 3 | 0,5 | 0 | 0 |

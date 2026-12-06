@@ -1,21 +1,21 @@
 # Manchester United – RB Leipzig
 **Champions League** · League Stage - 6 · 08/12/2026 21:00 (hora España) · Old Trafford
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:27_
+_Actualizadas: 06/12 04:12_
 
-- **1X2:** 1 **1.95**  ·  X **4.33**  ·  2 **3.10**
+- **1X2:** 1 **2.00**  ·  X **4.33**  ·  2 **3.10**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.20**  ·  X2 **1.80**
 - **Ambos marcan:** Sí **1.36**  ·  No **3.00**
 - **Goles más/menos:**
     - 1,5: más **1.10** · menos **7.00**
-    - 2,5: más **1.36** · menos **3.20**
-    - 3,5: más **1.91** · menos **1.91**
+    - 2,5: más **1.33** · menos **3.40**
+    - 3,5: más **1.80** · menos **2.00**
     - 4,5: más **3.00** · menos **1.40**
     - 5,5: más **5.00** · menos **1.17**
-    - 6,5: más **10.00** · menos **1.06**
+    - 6,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.18** · menos **4.50**
     - 1,5: más **1.83** · menos **1.83**
@@ -106,7 +106,8 @@ _Actualizadas: 05/12 21:27_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Manchester United:** C. Baleba (baja, Thigh Injury); M. Rashford (baja, Hip Injury); B. Sesko (baja, Leg Injury); Y. Tielemans (baja, Red Card); M. Ugarte (baja, Knee Injury); M. de Ligt (duda, Injury); L. Yoro (duda, Injury)
+**RB Leipzig:** M. Guiu (baja, Hamstring Injury); A. Ouedraogo (baja, Shoulder Injury); L. Zingerle (baja, Off the Roster); M. Esteve (duda, Injury)
 
 ## Enfrentamientos directos recientes
 - 2020-12-08 · UEFA Champions League: RB Leipzig 3-2 Manchester United

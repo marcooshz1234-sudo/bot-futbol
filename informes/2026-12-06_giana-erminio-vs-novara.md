@@ -1,10 +1,10 @@
 # Giana Erminio – Novara
 **Serie C** · Girone A - 17 · 06/12/2026 14:30 (hora España) · Stadio Citta di Gorgonzola
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:25_
+_Actualizadas: 06/12 04:10_
 
 - **1X2:** 1 **2.55**  ·  X **3.20**  ·  2 **2.45**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.28**  ·  X2 **1.44**
@@ -27,7 +27,7 @@ _Actualizadas: 05/12 21:25_
     - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **5.50** · menos **1.12**
 - **Córners más/menos:**
-    - 8,5: más **1.83** · menos **1.83**
+    - 8,5: más **1.95** · menos **1.85**
 - **1X2 descanso:** 1 **3.20**  ·  X **2.10**  ·  2 **3.10**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**

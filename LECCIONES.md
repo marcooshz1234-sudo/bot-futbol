@@ -1,5 +1,59 @@
 # Lecciones del bot
 
+## 2026-12-05
+
+```
+🧠 LECCIONES DEL 05/12
+Picks del bot: 20 ✅ · 18 ❌ · 1 sin resultado
+
+❌ Lo que falló en lo publicado:
+• 1. FC Köln gana alguna de las dos partes → Marcador: 2–0
+• 1. FC Köln o empate → Marcador: 2–0
+• Alexander Isak marca → 0 de 1 gol
+• Alexander Isak: 3+ tiros → 1 de 3 tiros
+• Angers hace más de 3,5 córners → 1 de 4 córners
+• Anton Kade: 3+ tiros → 2 de 3 tiros (con U. Ogundu, que entró por él)
+• Bournemouth marca 2 o más → 0 de 2 goles
+• Brentford marca 2 o más → 1 de 2 goles
+• Dango Ouattara: 2+ tiros → 1 de 2 tiros
+• Empate en Eintracht Frankfurt–Werder Bremen → Marcador: 2–1
+• Enzo Fernandez comete 1+ faltas → 0 de 1 falta
+• Florian Wirtz: 2+ tiros → 1 de 2 tiros
+• Gana el Aston Villa → Marcador: 3–3
+• Gana el Bournemouth → Marcador: 0–2
+• Gana el Brighton → Marcador: 0–0
+
+❌ Fallos de los picks del bot y por qué:
+• Gana el RB Leipzig — resultado 1-3
+• Gana el Liverpool — resultado 3-0
+• Borussia Mönchengladbach hace más de 2,5 córners — no llegó a la línea (3-1)
+• Ambos marcan en Willem II–Feyenoord — solo marcó un equipo o ninguno (1-0)
+• Gana el Birmingham — resultado 2-1
+• Más de 9,5 córners en FC Porto B–Academica — no llegó a la línea (2-3)
+• Brajan Gruda comete 1+ faltas — jugó 34′ e hizo 0 (necesitaba 1)
+• Nobel Mendy comete 1+ faltas — jugó 90′ e hizo 0 (necesitaba 1)
+• Wolves ve más de 1,5 tarjetas — no llegó a la línea (4-1)
+• Tatsuhiro Sakamoto comete 1+ faltas — jugó 90′ e hizo 0 (necesitaba 1)
+• Oumar Ngom comete 1+ faltas — jugó 90′ e hizo 0 (necesitaba 1)
+• Ezequiel Fernandez comete 1+ faltas — jugó 33′ e hizo 0 (necesitaba 1)
+• Niclas Fullkrug comete 1+ faltas — jugó 90′ e hizo 0 (necesitaba 1)
+• David Wolfe comete 1+ faltas — jugó 90′ e hizo 0 (necesitaba 1)
+• Evanilson comete 1+ faltas — jugó 90′ e hizo 0 (necesitaba 1)
+• Elias Baum comete 1+ faltas — jugó 90′ e hizo 0 (necesitaba 1)
+• Eintracht Frankfurt ve más de 1,5 tarjetas — no llegó a la línea (2-1)
+• Hull City hace más de 2,5 córners — no llegó a la línea (0-2)
+
+⚠️ Partidos donde cayeron varios picks a la vez (van ligados, no conviene meter dos del mismo partido en distintas combis): RB Leipzig–FSV Mainz 05, Bayer Leverkusen–Borussia Mönchengladbach, Bournemouth–Hull City, Eintracht Frankfurt–Werder Bremen
+
+📐 Modelo: 469/753 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 70% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo tipo jugador:faltas_c: 81/134 (-9 pts)
+⬇️ castigo mercado Total - Away|Over 0.5: 29/51 (-5 pts)
+⬇️ castigo tipo corners: 20/40 (-5 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-04
 
 ```

@@ -16121,7 +16121,7 @@
   "valor_mercado": -0.023,
   "movimiento": -0.035,
   "ventaja": 0.151,
-  "prob_aprendida": 0.625,
+  "prob_aprendida": 0.629,
   "acierto": null
  },
  "1570471|Home Team Total Cards|Over 1.5": {
@@ -16236,7 +16236,8 @@
   "movimiento": -0.039,
   "ventaja": 0.222,
   "prob_aprendida": 0.446,
-  "acierto": null
+  "acierto": true,
+  "marcador": "0-0"
  },
  "1570561|Total - Home|Over 0.5": {
   "partido_id": 1570561,
@@ -16373,7 +16374,8 @@
   "movimiento": null,
   "ventaja": 0.151,
   "prob_aprendida": 0.513,
-  "acierto": null
+  "acierto": true,
+  "marcador": "0-0"
  },
  "1563306|Away Corners Over/Under|Over 4.5": {
   "partido_id": 1563306,
@@ -16418,7 +16420,8 @@
   "movimiento": -0.039,
   "ventaja": 0.222,
   "prob_aprendida": 0.58,
-  "acierto": null
+  "acierto": true,
+  "marcador": "4-1"
  },
  "1648355|Home Team Total Cards|Over 1.5": {
   "partido_id": 1648355,
@@ -17012,7 +17015,8 @@
   "movimiento": null,
   "ventaja": 0.089,
   "prob_aprendida": 0.596,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-1"
  },
  "1575241|Player Fouls Committed|Ezequiel Fernandez - 1": {
   "partido_id": 1575241,
@@ -17239,7 +17243,7 @@
   "valor_mercado": 0.018,
   "movimiento": 0.036,
   "ventaja": 0.222,
-  "prob_aprendida": 0.603,
+  "prob_aprendida": 0.608,
   "acierto": null
  },
  "1557501|Player Fouls Committed|David Affengruber - 1": {
@@ -17571,7 +17575,7 @@
   "valor_mercado": 0.043,
   "movimiento": null,
   "ventaja": 0.056,
-  "prob_aprendida": 0.607,
+  "prob_aprendida": 0.606,
   "acierto": null
  },
  "1576551|Corners 1x2|Home": {
@@ -17593,7 +17597,7 @@
   "valor_mercado": 0.006,
   "movimiento": null,
   "ventaja": 0.216,
-  "prob_aprendida": 0.616,
+  "prob_aprendida": 0.627,
   "acierto": null
  },
  "1570010|Away Corners Over/Under|Over 3.5": {
@@ -17615,7 +17619,7 @@
   "valor_mercado": 0.044,
   "movimiento": null,
   "ventaja": 0.276,
-  "prob_aprendida": 0.474,
+  "prob_aprendida": 0.488,
   "acierto": null
  },
  "1550236|Match Winner|Away": {
@@ -17637,7 +17641,7 @@
   "valor_mercado": 0.009,
   "movimiento": null,
   "ventaja": 0.215,
-  "prob_aprendida": 0.519,
+  "prob_aprendida": 0.523,
   "acierto": null
  },
  "1557498|Away Corners Over/Under|Over 2.5": {
@@ -17682,7 +17686,7 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.104,
-  "prob_aprendida": 0.651,
+  "prob_aprendida": 0.652,
   "acierto": null
  },
  "1550224|Shots.1x2|Away": {
@@ -17724,10 +17728,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.014,
+  "valor_mercado": 0.037,
   "movimiento": null,
   "ventaja": 0.055,
-  "prob_aprendida": 0.601,
+  "prob_aprendida": 0.605,
   "acierto": null
  },
  "1636409|Both Teams Score|Yes": {
@@ -17749,7 +17753,7 @@
   "valor_mercado": 0.018,
   "movimiento": null,
   "ventaja": 0.251,
-  "prob_aprendida": 0.599,
+  "prob_aprendida": 0.604,
   "acierto": null
  },
  "1570489|Total - Home|Over 0.5": {
@@ -17771,7 +17775,7 @@
   "valor_mercado": -0.019,
   "movimiento": null,
   "ventaja": 0.213,
-  "prob_aprendida": 0.648,
+  "prob_aprendida": 0.646,
   "acierto": null
  },
  "1570488|Both Teams Score|Yes": {
@@ -17793,7 +17797,51 @@
   "valor_mercado": 0.012,
   "movimiento": null,
   "ventaja": 0.162,
-  "prob_aprendida": 0.595,
+  "prob_aprendida": 0.597,
+  "acierto": null
+ },
+ "1563320|Match Winner|Away": {
+  "partido_id": 1563320,
+  "fecha": "2026-12-09T20:45",
+  "competicion": "Championship",
+  "local": "Lincoln",
+  "visitante": "Stoke City",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "tipo": "resultado",
+  "texto": "Gana el Stoke City",
+  "cuota": 2.3,
+  "frecuencia": 0.7,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": -0.004,
+  "movimiento": null,
+  "ventaja": 0.265,
+  "prob_aprendida": 0.534,
+  "acierto": null
+ },
+ "1636297|To Win Either Half|Home": {
+  "partido_id": 1636297,
+  "fecha": "2026-12-10T18:45",
+  "competicion": "Europa League",
+  "local": "Marseille",
+  "visitante": "Celta Vigo",
+  "mercado": "To Win Either Half",
+  "opcion": "Home",
+  "tipo": "resultado",
+  "texto": "Marseille gana alguna de las dos partes",
+  "cuota": 1.73,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": -0.011,
+  "movimiento": null,
+  "ventaja": 0.172,
+  "prob_aprendida": 0.658,
   "acierto": null
  }
 }

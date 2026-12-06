@@ -1,10 +1,10 @@
 # Aston Villa – Paris Saint Germain
 **Champions League** · League Stage - 6 · 08/12/2026 21:00 (hora España) · Villa Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:27_
+_Actualizadas: 06/12 04:12_
 
 - **1X2:** 1 **3.60**  ·  X **4.10**  ·  2 **1.85**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.22**  ·  X2 **1.28**
@@ -103,7 +103,8 @@ _Actualizadas: 05/12 21:27_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Aston Villa:** M. Cisse (baja, Off the Roster); B. Madjo (baja, Off the Roster); A. Onana (baja, Knee Injury - ACL); M. Ruggeri (baja, Muscle Injury)
+**Paris Saint Germain:** D. Doue (baja, Knee Injury - ACL); K. Kvaratskhelia (baja, Knee Injury - ACL); A. Longoni (baja, Thigh Injury); F. Ruiz (baja, Thigh Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-08-12 · UEFA Super Cup: Paris Saint Germain 2-1 Aston Villa

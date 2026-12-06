@@ -1,10 +1,10 @@
 # Alverca – Moreirense
 **Primeira Liga** · Regular Season - 13 · 07/12/2026 21:15 (hora España) · Complexo Desportivo FC Alverca
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:26_
+_Actualizadas: 06/12 04:11_
 
 - **1X2:** 1 **1.90**  ·  X **3.30**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.33**  ·  X2 **1.91**

@@ -23315,53 +23315,187 @@
     "cuotas_revisadas": "2026-12-06T01:03"
   },
   {
+    "id": "2026-12-06-loca-th-0900-x100",
+    "fecha": "2026-12-06T09:00",
+    "texto": "🧨 COMBI POR 39,22 🧨\n\n🇮🇹 Lazio–Atalanta 15:00\n⏱️ +1,5 goles en la 2ª parte del Lazio–Atalanta · 🚀 Lazio marca 2+\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton–Fulham 15:00\n🦵 Jarrad Branthwaite comete 1+ faltas · 🏆 Everton gana una parte\n🇩🇪 FC Schalke 04–Borussia Dortmund 15:30\n🏆 Gana el Borussia Dortmund\n🇪🇸 Athletic Club–Real Madrid 16:15\n⏱️ +1,5 goles en la 2ª parte del Athletic Club–Real Madrid\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham–Arsenal 17:30\n⚖️ Tottenham o empate\n\n🎯 CUOTA 39,22 aprox. 💎 10€ → 392€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550223|Goals Over/Under - Second Half|Over 1.5",
+      "1550223|Total - Home|Over 1.5",
+      "1557501|Player Fouls Committed|Jarrad Branthwaite - 1",
+      "1557501|To Win Either Half|Home",
+      "1575246|Match Winner|Away",
+      "1570474|Goals Over/Under - Second Half|Over 1.5",
+      "1557506|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.67,
+      1.62,
+      2.0,
+      1.73,
+      1.62,
+      1.67,
+      1.8
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 39.22,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-06-loca-th-1000-escudos",
+    "fecha": "2026-12-06T10:00",
+    "texto": "🔥 COMBI EVERTON – FULHAM 🔥\n\n⭐ Everton vs Fulham · 15:00\n\n🦵 James Garner comete 1+ faltas\n🦵 Calvin Bassey comete 1+ faltas\n⚖️ Fulham o empate\n\n🎯 CUOTA 3,48 aprox. 💎 10€ → 34,80€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1557501|Player Fouls Committed|James Garner - 1",
+      "1557501|Player Fouls Committed|Calvin Bassey - 1",
+      "1557501|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.4,
+      1.4,
+      1.57
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Everton",
+      "visitante": "Fulham",
+      "id_l": 45,
+      "id_v": 36,
+      "logo_l": "https://media.api-sports.io/football/teams/45.png",
+      "logo_v": "https://media.api-sports.io/football/teams/36.png",
+      "fecha": "2026-12-06T15:00",
+      "liga": "Premier League"
+    },
+    "cuota_total": 3.48,
+    "cuota_calculada": true,
+    "cuota_bet365": 3.48,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
     "id": "2026-12-06-pick-seguro",
     "fecha": "2026-12-06T10:30",
-    "texto": "Vamos con otro pick 🍀\n🧠 Esta va con cabeza: analizada\n\n🇪🇸 Athletic Club – Real Madrid · 16:15\n\n🍀 Athletic Club marca @1,40\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Athletic Club llevan 3,8 goles de media (últimos 8).\n👨‍💻 Los partidos del Real Madrid llevan 3,8 goles de media (últimos 8).\n👨‍💻 Real Madrid juega Champions en 3 días: puede rotar\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n🧠 Esta va con cabeza: analizada\n\n🇪🇸 Athletic Club – Real Madrid · 16:15\n\n🍀 Kylian Mbappe (Real Madrid): 4+ tiros @1,36\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1570474|Total - Home|Over 0.5"
+      "1570474|Away Player Shots|Kylian Mbappe - 4"
     ],
     "cuotas": [
-      1.4
+      1.36
     ]
   },
   {
     "id": "2026-12-06-escalera",
     "fecha": "2026-12-06T11:00",
-    "texto": "🪜 Reto escalera · Día 1/7\n\nEl día 1 se nos resistió. Nada, volvemos desde 20€ con las mismas ganas 🔥\n\n🇮🇹 Lazio gana alguna de las dos partes\n🇮🇹 AC Milan ve más de 0,5 tarjetas\n\n📈 Cuota @2,35\n💶 20,00€ → 47,00€",
+    "texto": "🪜 Reto escalera · Día 1/7\n\nEl día 1 se nos resistió. Nada, volvemos desde 20€ con las mismas ganas 🔥\n\n🇪🇸 Athletic Club marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham marca\n\n📈 Cuota @2,02\n💶 20,00€ → 40,40€",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550223|To Win Either Half|Home",
-      "1550217|Home Team Total Cards|Over 0.5"
+      "1570474|Total - Home|Over 0.5",
+      "1557506|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.5,
-      1.57
+      1.4,
+      1.44
     ]
+  },
+  {
+    "id": "2026-12-06-loca-th-1200-escudos",
+    "fecha": "2026-12-06T12:00",
+    "texto": "🔥 COMBI ESTAC TROYES – LYON 🔥\n\n⭐ Estac Troyes vs Lyon · 15:00\n\n✅ 💨 Zachary Athekame: 1+ tiros\n✅ 💨 Keito Nakamura: 2+ tiros\n✅ 🥇 Gana el Lyon\n\n🎯 CUOTA 5,10 aprox. 💎 10€ → 51,00€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1552845|Away Player Shots|Zachary Athekame - 1",
+      "1552845|Away Player Shots|Keito Nakamura - 2",
+      "1552845|Match Winner|Away"
+    ],
+    "cuotas": [
+      1.73,
+      1.4,
+      1.95
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Estac Troyes",
+      "visitante": "Lyon",
+      "id_l": 110,
+      "id_v": 80,
+      "logo_l": "https://media.api-sports.io/football/teams/110.png",
+      "logo_v": "https://media.api-sports.io/football/teams/80.png",
+      "fecha": "2026-12-06T15:00",
+      "liga": "Ligue 1"
+    },
+    "cuota_total": 5.1,
+    "cuota_calculada": true,
+    "cuota_bet365": 5.1,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   },
   {
     "id": "2026-12-06-pick-seguro-3",
     "fecha": "2026-12-06T12:30",
-    "texto": "Vamos con otro pick 🍀\n🧠 Esta va con cabeza: analizada\n\n🇪🇸 Athletic Club – Real Madrid · 16:15\n\n🍀 Nico Williams: 2+ remates @1,40\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 6 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 2,98 por 90 minutos.\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Esta va con cabeza: analizada\n\n🇮🇹 Lazio – Atalanta · 15:00\n\n🍀 Más de 1,5 goles en la 2ª parte del Lazio–Atalanta @1,67\n\n👨‍💻 Los partidos del Lazio llevan 3,6 goles de media (últimos 8).\n👨‍💻 Los partidos del Atalanta llevan 4,2 goles de media (últimos 8).\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1570474|Home Player Shots|Nico Williams - 2"
+      "1550223|Goals Over/Under - Second Half|Over 1.5"
     ],
     "cuotas": [
-      1.4
+      1.67
     ]
+  },
+  {
+    "id": "2026-12-06-loca-th-1300-escudos",
+    "fecha": "2026-12-06T13:00",
+    "texto": "⚡ COMBI RENNES – STADE BRESTOIS 29 ⚡\n\n⭐ Rennes vs Stade Brestois 29 · 17:15\n\n🔫 Pathe Mboup: 2+ tiros\n🔫 Ludovic Ajorque: 2+ tiros\n↔️ Ambos marcan\n👑 Stade Brestois 29 gana una parte\n\n🎯 CUOTA 6,79 aprox. 💎 10€ → 67,90€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1552842|Away Player Shots|Pathe Mboup - 2",
+      "1552842|Away Player Shots|Ludovic Ajorque - 2",
+      "1552842|Both Teams Score|Yes",
+      "1552842|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      1.44,
+      1.4,
+      1.57,
+      2.1
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Rennes",
+      "visitante": "Stade Brestois 29",
+      "id_l": 94,
+      "id_v": 106,
+      "logo_l": "https://media.api-sports.io/football/teams/94.png",
+      "logo_v": "https://media.api-sports.io/football/teams/106.png",
+      "fecha": "2026-12-06T17:15",
+      "liga": "Ligue 1"
+    },
+    "cuota_total": 6.79,
+    "cuota_calculada": true,
+    "cuota_bet365": 6.79,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
   },
   {
     "id": "2026-12-06-pick-seguro-4",
     "fecha": "2026-12-06T13:30",
-    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Esta va con cabeza: analizada\n\n🇪🇸 Atletico Madrid – Real Betis · 21:00\n\n🍀 David Hancko: 1+ remate @1,50\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,00 por 90 minutos.\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Esta va con cabeza: analizada\n\n🇪🇸 Atletico Madrid – Real Betis · 21:00\n\n🍀 David Hancko: 1+ remate @1,50\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,00 por 90 minutos.\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -23390,23 +23524,42 @@
     "solo_redes": true
   },
   {
-    "id": "2026-12-06-pick-seguro-5",
-    "fecha": "2026-12-06T15:00",
-    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Esta va con cabeza: analizada\n\n🇮🇹 Juventus – Udinese · 18:00\n\n🍀 James Abankwah: comete 1+ falta @1,44\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,94 por 90 minutos.\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
+    "id": "2026-12-06-loca-th-1400-escudos",
+    "fecha": "2026-12-06T14:00",
+    "texto": "🚨 COMBI GETAFE – VALENCIA 🚨\n\n⭐ Getafe vs Valencia · 18:30\n\n✅ 🌋 Gol en la 2ª parte del Getafe–Valencia\n✅ ⚖️ Valencia o empate\n✅ 🌋 +1,5 goles\n\n🎯 CUOTA 2,65 aprox. 💎 10€ → 26,50€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
     "sel": [
-      "1550222|Player Fouls Committed|James Abankwah - 1"
+      "1570477|Goals Over/Under - Second Half|Over 0.5",
+      "1570477|Double Chance|Draw/Away",
+      "1570477|Goals Over/Under|Over 1.5"
     ],
     "cuotas": [
-      1.44
-    ]
+      1.4,
+      1.44,
+      1.57
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Getafe",
+      "visitante": "Valencia",
+      "id_l": 546,
+      "id_v": 532,
+      "logo_l": "https://media.api-sports.io/football/teams/546.png",
+      "logo_v": "https://media.api-sports.io/football/teams/532.png",
+      "fecha": "2026-12-06T18:30",
+      "liga": "La Liga"
+    },
+    "cuota_total": 2.65,
+    "cuota_calculada": true,
+    "cuota_bet365": 2.65,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   },
   {
-    "id": "2026-12-06-pick-seguro-6",
-    "fecha": "2026-12-06T16:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Esta va con cabeza: analizada\n\n🇫🇷 Marseille – Nice · 20:45\n\n🍀 Axel Witsel: 1+ remate @1,73\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,09 por 90 minutos.\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "id": "2026-12-06-pick-seguro-5",
+    "fecha": "2026-12-06T15:00",
+    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Esta va con cabeza: analizada\n\n🇫🇷 Marseille – Nice · 20:45\n\n🍀 Axel Witsel: 1+ remate @1,73\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,09 por 90 minutos.\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -23416,6 +23569,221 @@
     "cuotas": [
       1.73
     ]
+  },
+  {
+    "id": "2026-12-06-loca-th-1600-x50",
+    "fecha": "2026-12-06T16:00",
+    "texto": "💰🚀 LA DE x36,69 💰🚀\n\n🇪🇸 Athletic Club–Real Madrid 16:15\n💥 Kylian Mbappe marca\n🇫🇷 Rennes–Stade Brestois 29 17:15\n🔒 Stade Brestois 29 o empate\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham–Arsenal 17:30\n🦵 Mateus Fernandes comete 2+ faltas · 🔁 Ambos marcan\n🇮🇹 Juventus–Udinese 18:00\n💥 Juventus marca 2+\n🇪🇸 Getafe–Valencia 18:30\n💥 Valencia marca · 💣 +1,5 goles\n🇮🇹 AC Milan–Parma 20:45\n🔫 Enrico Del Prato: 1+ tiros\n\n🎯 CUOTA 36,69 aprox. 💎 10€ → 367€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570474|Anytime Goal Scorer|Kylian Mbappe",
+      "1552842|Double Chance|Draw/Away",
+      "1557506|Player Fouls Committed|Mateus Fernandes - 2",
+      "1557506|Both Teams Score|Yes",
+      "1550222|Total - Home|Over 1.5",
+      "1570477|Total - Away|Over 0.5",
+      "1570477|Goals Over/Under|Over 1.5",
+      "1550217|Away Player Shots|Enrico Del Prato - 1"
+    ],
+    "cuotas": [
+      1.53,
+      1.73,
+      1.53,
+      1.75,
+      1.57,
+      1.5,
+      1.57,
+      1.67
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 36.69,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-06-pick-seguro-6",
+    "fecha": "2026-12-06T16:30",
+    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Esta va con cabeza: analizada\n\n🇪🇸 Atletico Madrid – Real Betis · 21:00\n\n🍀 Nelson Deossa: 2+ remates @1,57\n🧠 Stake 3/10\n\n👨‍💻 Lo ha conseguido en 4 de sus últimos 5 partidos de titular.\n👨‍💻 Promedia 2,16 por 90 minutos.\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570475|Away Player Shots|Nelson Deossa - 2"
+    ],
+    "cuotas": [
+      1.57
+    ]
+  },
+  {
+    "id": "2026-12-06-loca-th-1700-tapados",
+    "fecha": "2026-12-06T17:00",
+    "texto": "🃏 LA DE LOS TAPADOS 🃏\n\nHoy vamos con los que nadie ve 👀\n\n🇫🇷 Rennes – Stade Brestois 29 ➜ ✅ 🔒 Stade Brestois 29 o empate @1,73\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham – Arsenal ➜ ✅ 🔒 Tottenham o empate @1,80\n🇮🇹 Juventus – Udinese ➜ ✅ 🔒 Udinese o empate @2,75\n🇪🇸 Atletico Madrid – Real Betis ➜ ✅ 🔒 Real Betis o empate @2,30\n\n🎯 CUOTA 19,70 💎 · 10€ → 197€\n\n🤫 Si sale esta, nos retiramos 🤫",
+    "sel": [
+      "1552842|Double Chance|Draw/Away",
+      "1557506|Double Chance|Home/Draw",
+      "1550222|Double Chance|Draw/Away",
+      "1570475|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.73,
+      1.8,
+      2.75,
+      2.3
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 19.7,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "ganadores_img": {
+      "titulo": "LA DE LOS TAPADOS",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/106.png",
+          "nombre": "Stade Brestois 29",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/47.png",
+          "nombre": "Tottenham",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/494.png",
+          "nombre": "Udinese",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/543.png",
+          "nombre": "Real Betis",
+          "pick": "O EMPATE",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
+  },
+  {
+    "id": "2026-12-06-loca-th-1800-x500",
+    "fecha": "2026-12-06T18:00",
+    "texto": "🤑 COMBI x466 🤑\n\n🇪🇸 Getafe–Valencia 18:30\n📐 Getafe más de 4,5 córners · 💪 Valencia gana una parte\n🇮🇹 AC Milan–Parma 20:45\n🔥 +1,5 goles en la 2ª parte del AC Milan–Parma · 🚀 Parma marca · 🚀 Adrien Rabiot marca\n🇫🇷 Marseille–Nice 20:45\n💪 Nice gana una parte · 🚀 Amine Gouiri marca\n🇪🇸 Atletico Madrid–Real Betis 21:00\n📐 Real Betis más de 3,5 córners · 🤝 Real Betis o empate\n\n🎯 CUOTA 466 aprox. 💎 10€ → 4.662€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1570477|Home Corners Over/Under|Over 4.5",
+      "1570477|To Win Either Half|Away",
+      "1550217|Goals Over/Under - Second Half|Over 1.5",
+      "1550217|Total - Away|Over 0.5",
+      "1550217|Anytime Goal Scorer|Adrien Rabiot",
+      "1552839|To Win Either Half|Away",
+      "1552839|Anytime Goal Scorer|Amine Gouiri",
+      "1570475|Away Corners Over/Under|Over 3.5",
+      "1570475|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.8,
+      2.0,
+      1.8,
+      2.0,
+      2.75,
+      2.0,
+      2.25,
+      1.83,
+      2.3
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 466.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-06-loca-th-1900-x100",
+    "fecha": "2026-12-06T19:00",
+    "texto": "💰🚀 COMBI POR 48,31 💰🚀\n\n🇮🇹 AC Milan–Parma 20:45\n✅ 🎯 Enrico Del Prato: 1+ tiros · ✅ 🔥 +1,5 goles en la 2ª parte del AC Milan–Parma\n🇫🇷 Marseille–Nice 20:45\n✅ 🎯 Mohamed Amoura: 2+ tiros · ✅ ⚡ Nice gana una parte\n🇪🇸 Atletico Madrid–Real Betis 21:00\n✅ ⚡ Real Betis gana una parte · ✅ 💥 Real Betis marca 2+\n\n🎯 CUOTA 48,31 aprox. 💎 10€ → 483€\n✅ 🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1550217|Away Player Shots|Enrico Del Prato - 1",
+      "1550217|Goals Over/Under - Second Half|Over 1.5",
+      "1552839|Away Player Shots|Mohamed Amoura - 2",
+      "1552839|To Win Either Half|Away",
+      "1570475|To Win Either Half|Away",
+      "1570475|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.67,
+      1.8,
+      1.62,
+      2.0,
+      2.62,
+      3.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 48.31,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-06-loca-th-2000-x1000",
+    "fecha": "2026-12-06T20:00",
+    "texto": "🤑💸 LA MILLONARIA x263 🤑💸\n\n🇮🇹 AC Milan–Parma 20:45\n↔️ Ambos marcan · ↔️ Gana el AC Milan y ambos marcan · 💥 Adrien Rabiot marca\n🇫🇷 Marseille–Nice 20:45\n💥 Amine Gouiri marca · 🥇 Nice gana una parte\n🇪🇸 Atletico Madrid–Real Betis 21:00\n🔒 Real Betis o empate · 🚩 Real Betis más córners\n\n🎯 CUOTA 263 aprox. 💎 10€ → 2.632€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1550217|Both Teams Score|Yes",
+      "1550217|Results/Both Teams Score|Home/Yes",
+      "1550217|Anytime Goal Scorer|Adrien Rabiot",
+      "1552839|Anytime Goal Scorer|Amine Gouiri",
+      "1552839|To Win Either Half|Away",
+      "1570475|Double Chance|Draw/Away",
+      "1570475|Corners 1x2|Away"
+    ],
+    "cuotas": [
+      2.1,
+      2.88,
+      2.75,
+      2.25,
+      2.0,
+      2.3,
+      3.75
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 263.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   },
   {
     "id": "2026-12-07-ganadores-resto",
@@ -23531,7 +23899,21 @@
   {
     "id": "2026-12-07-pick-seguro-3",
     "fecha": "2026-12-07T12:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n\n🇪🇸 Sevilla – Malaga · 21:00\n\n🍀 Carlos Dotor: 1+ remate @1,40\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,46 por 90 minutos.\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Este lo tenemos claro 🔥\n📊 Con datos detrás, nada de corazonadas\n\n🇵🇹 União de Leiria – Chaves · 19:00\n\n🍀 União de Leiria hace más córners @1,62\n\n👨‍💻 El União de Leiria va 9º y el Chaves 16º en la liga.\n👨‍💻 El Chaves no ha ganado ninguno de sus últimos 5.\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1576551|Corners 1x2|Home"
+    ],
+    "cuotas": [
+      1.62
+    ]
+  },
+  {
+    "id": "2026-12-07-pick-seguro-4",
+    "fecha": "2026-12-07T13:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇪🇸 Sevilla – Malaga · 21:00\n\n🍀 Carlos Dotor: 1+ remate @1,40\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,46 por 90 minutos.\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -23543,35 +23925,19 @@
     ]
   },
   {
-    "id": "2026-12-07-pick-seguro-4",
-    "fecha": "2026-12-07T13:30",
-    "texto": "Vamos con otro pick 🍀\n📊 Con datos detrás, nada de corazonadas\n\n🇮🇹 Venezia – Sassuolo · 18:30\n\n🍀 Antoine Hainaut: 1+ remate @1,53\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,00 por 90 minutos.\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550226|Home Player Shots|Antoine Hainaut - 1"
-    ],
-    "cuotas": [
-      1.53
-    ]
-  },
-  {
     "id": "2026-12-07-combi-tres",
     "fecha": "2026-12-07T13:30",
-    "texto": "Vamos con la combi del lunes familia 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇷🇴 Sepsi OSK Sfantu Gheorghe marca\n🇷🇴 Gana el Dinamo Bucuresti\n🇪🇸 Gana el Sevilla\n\n📈 Cuota @2,86\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con la combi del lunes familia 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇪🇸 Más de 1,5 goles en la 2ª parte del Cordoba–Las Palmas\n🇵🇹 União de Leiria marca 2 o más\n\n📈 Cuota @3,01\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1565325|Total - Home|Over 0.5",
-      "1565321|Match Winner|Home",
-      "1570481|Match Winner|Home"
+      "1570052|Goals Over/Under - Second Half|Over 1.5",
+      "1576551|Total - Home|Over 1.5"
     ],
     "cuotas": [
-      1.36,
-      1.48,
-      1.42
+      1.67,
+      1.8
     ],
     "solo_redes": true
   },
@@ -23607,7 +23973,42 @@
   {
     "id": "2026-12-07-pick-seguro-5",
     "fecha": "2026-12-07T15:00",
-    "texto": "Pick de hoy, con datos detrás 📊\n\n🇪🇸 Cordoba – Las Palmas · 18:30\n\n🍀 Gana el Cordoba @1,73\n\n👨‍💻 El Cordoba ha ganado 3 de sus últimos 5 partidos.\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n📊 Con datos detrás, nada de corazonadas\n\n🇮🇹 Venezia – Sassuolo · 18:30\n\n🍀 Antoine Hainaut: 1+ remate @1,53\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,00 por 90 minutos.\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550226|Home Player Shots|Antoine Hainaut - 1"
+    ],
+    "cuotas": [
+      1.53
+    ]
+  },
+  {
+    "id": "2026-12-07-combi-loca",
+    "fecha": "2026-12-07T16:00",
+    "texto": "Y para los valientes, la loca del lunes 🤪🔥\n🍿 Para darle emoción al día, con calma en el stake\n\n🇪🇸 Más de 1,5 goles en la 2ª parte del Cordoba–Las Palmas\n🇵🇹 União de Leiria hace más córners\n🇷🇴 Dinamo Bucuresti marca 2 o más\n🇪🇸 Gana el Sevilla\n\n📈 Cuota @6,03\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570052|Goals Over/Under - Second Half|Over 1.5",
+      "1576551|Corners 1x2|Home",
+      "1565321|Total - Home|Over 1.5",
+      "1570481|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.67,
+      1.62,
+      1.57,
+      1.42
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-07-pick-seguro-6",
+    "fecha": "2026-12-07T16:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇪🇸 Cordoba – Las Palmas · 18:30\n\n🍀 Gana el Cordoba @1,73\n\n👨‍💻 El Cordoba ha ganado 3 de sus últimos 5 partidos.\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -23617,27 +24018,6 @@
     "cuotas": [
       1.73
     ]
-  },
-  {
-    "id": "2026-12-07-combi-loca",
-    "fecha": "2026-12-07T16:00",
-    "texto": "Y para los valientes, la loca del lunes 🤪🔥\n🍿 Para darle emoción al día, con calma en el stake\n\n🇮🇹 Venezia hace más tiros\n🇪🇸 Más de 1,5 goles en la 2ª parte del Cordoba–Las Palmas\n🇵🇹 União de Leiria marca 2 o más\n🇵🇹 União de Leiria hace más córners\n\n📈 Cuota @6,88\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550226|Shots.1x2|Home",
-      "1570052|Goals Over/Under - Second Half|Over 1.5",
-      "1576551|Total - Home|Over 1.5",
-      "1576551|Corners 1x2|Home"
-    ],
-    "cuotas": [
-      1.5,
-      1.67,
-      1.8,
-      1.62
-    ],
-    "solo_redes": true
   },
   {
     "id": "2026-12-07-semana-europa",
@@ -23662,7 +24042,7 @@
     "cuotas": [
       1.14,
       1.17,
-      1.53,
+      1.5,
       1.48,
       1.3,
       1.11,
@@ -23694,10 +24074,10 @@
     ],
     "cuotas": [
       1.17,
-      1.53,
-      1.8,
+      1.5,
+      1.85,
       1.14,
-      1.95,
+      2.0,
       1.73,
       1.85
     ],
@@ -23768,7 +24148,54 @@
   {
     "id": "2026-12-08-pick-seguro",
     "fecha": "2026-12-08T10:30",
-    "texto": "Vamos con el pick de hoy familia 🔥\n📈 De las que hemos estudiado bien\n\n⭐ AS Roma – Sporting CP · 21:00\n\n🍀 Luis Suarez (Sporting): 3+ tiros @1,50\n🧠 Stake 4/10\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n⭐ Manchester United – RB Leipzig · 21:00\n\n🍀 Bruno Fernandes (Man United): 3+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635696|Home Player Shots|Bruno Fernandes - 3"
+    ],
+    "cuotas": [
+      1.62
+    ]
+  },
+  {
+    "id": "2026-12-08-lista-europa-1",
+    "fecha": "2026-12-08T12:00",
+    "texto": "🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (1/2)\n🎉 Esta es por diversión: stake mínimo 🤏\n\n🇳🇱 Givairo Read (Feyenoord): 1+ tiros\n🇪🇸 Más de 1,5 goles en la 2ª parte del Villarreal–Sabah FA\n🇨🇿 Emmanuel Ayaosi (Slavia Praha): 1+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bruno Fernandes (Man United): 3+ tiros\n🇵🇹 Maximiliano Araujo (Sporting): 1+ tiros\n🇵🇹 Luis Suarez (Sporting): 3+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Man Utd–RB Leipzig\n🇪🇸 Más de 1,5 goles en la 2ª parte del Barcelona–Man City\n🇮🇹 Más de 1,5 goles en la 2ª parte del Napoli–Club Brugge KV\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Aston Villa–PSG\n\n👉 ¡Coge los que más te gusten! ✅",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635744|Away Player Shots|Givairo Read - 1",
+      "1635749|Goals Over/Under - Second Half|Over 1.5",
+      "1635633|Away Player Shots|Emmanuel Ayaosi - 1",
+      "1635696|Home Player Shots|Bruno Fernandes - 3",
+      "1635615|Away Player Shots|Maximiliano Araujo - 1",
+      "1635615|Away Player Shots|Luis Suarez - 3",
+      "1635696|Goals Over/Under - Second Half|Over 1.5",
+      "1635626|Goals Over/Under - Second Half|Over 1.5",
+      "1635699|Goals Over/Under - Second Half|Over 1.5",
+      "1635618|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.62,
+      1.44,
+      1.25,
+      1.62,
+      1.73,
+      1.5,
+      1.53,
+      1.4,
+      1.62,
+      1.67
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-08-pick-seguro-3",
+    "fecha": "2026-12-08T12:30",
+    "texto": "Vamos con el pick de hoy familia 🔥\n📈 De las que hemos estudiado bien\n\n⭐ AS Roma – Sporting CP · 21:00\n\n🍀 Luis Suarez (Sporting): 3+ tiros @1,50\n🧠 Stake 4/10\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -23780,42 +24207,9 @@
     ]
   },
   {
-    "id": "2026-12-08-lista-europa-1",
-    "fecha": "2026-12-08T12:00",
-    "texto": "🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (1/2)\n🎉 Esta es por diversión: stake mínimo 🤏\n\n🇳🇱 Givairo Read (Feyenoord): 1+ tiros\n🇪🇸 Más de 1,5 goles en la 2ª parte del Villarreal–Sabah FA\n🇨🇿 Emmanuel Ayaosi (Slavia Praha): 1+ tiros\n🇵🇹 Maximiliano Araujo (Sporting): 1+ tiros\n🇵🇹 Luis Suarez (Sporting): 3+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Man Utd–RB Leipzig\n🇪🇸 Más de 1,5 goles en la 2ª parte del Barcelona–Man City\n🇮🇹 Más de 1,5 goles en la 2ª parte del Napoli–Club Brugge KV\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Aston Villa–PSG\n🇪🇸 Barcelona marca 2 o más\n\n👉 ¡Coge los que más te gusten! ✅",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635744|Away Player Shots|Givairo Read - 1",
-      "1635749|Goals Over/Under - Second Half|Over 1.5",
-      "1635633|Away Player Shots|Emmanuel Ayaosi - 1",
-      "1635615|Away Player Shots|Maximiliano Araujo - 1",
-      "1635615|Away Player Shots|Luis Suarez - 3",
-      "1635696|Goals Over/Under - Second Half|Over 1.5",
-      "1635626|Goals Over/Under - Second Half|Over 1.5",
-      "1635699|Goals Over/Under - Second Half|Over 1.5",
-      "1635618|Goals Over/Under - Second Half|Over 1.5",
-      "1635626|Total - Home|Over 1.5"
-    ],
-    "cuotas": [
-      1.62,
-      1.44,
-      1.25,
-      1.73,
-      1.5,
-      1.53,
-      1.4,
-      1.62,
-      1.67,
-      1.36
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-08-pick-seguro-3",
-    "fecha": "2026-12-08T12:30",
-    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n⭐ Viking – Feyenoord · 18:45\n\n🍀 Givairo Read (Feyenoord): 1+ tiros @1,62\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "id": "2026-12-08-pick-seguro-4",
+    "fecha": "2026-12-08T13:30",
+    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n⭐ Viking – Feyenoord · 18:45\n\n🍀 Givairo Read (Feyenoord): 1+ tiros @1,62\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -23827,42 +24221,26 @@
     ]
   },
   {
-    "id": "2026-12-08-pick-seguro-4",
-    "fecha": "2026-12-08T13:30",
-    "texto": "Este lo tenemos claro 🔥\n📈 De las que hemos estudiado bien\n\n⭐ Barcelona – Manchester City · 21:00\n\n🍀 Elliot Anderson (Man City): 1+ tiros @1,50\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635626|Away Player Shots|Elliot Anderson - 1"
-    ],
-    "cuotas": [
-      1.5
-    ]
-  },
-  {
     "id": "2026-12-08-combi-tres",
     "fecha": "2026-12-08T13:30",
-    "texto": "Vamos con la combi del martes familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇨🇿 Emmanuel Ayaosi (Slavia Praha): 1+ tiros\n🇵🇹 Maximiliano Araujo (Sporting): 1+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Manchester United–RB Leipzig\n\n📈 Cuota @3,31\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con la combi del martes familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bruno Fernandes (Man United): 3+ tiros\n🇵🇹 Maximiliano Araujo (Sporting): 1+ tiros\n\n📈 Cuota @2,80\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635633|Away Player Shots|Emmanuel Ayaosi - 1",
-      "1635615|Away Player Shots|Maximiliano Araujo - 1",
-      "1635696|Goals Over/Under - Second Half|Over 1.5"
+      "1635696|Home Player Shots|Bruno Fernandes - 3",
+      "1635615|Away Player Shots|Maximiliano Araujo - 1"
     ],
     "cuotas": [
-      1.25,
-      1.73,
-      1.53
+      1.62,
+      1.73
     ],
     "solo_redes": true
   },
   {
     "id": "2026-12-08-pick-seguro-5",
     "fecha": "2026-12-08T15:00",
-    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n⭐ Manchester United – RB Leipzig · 21:00\n\n🍀 Brajan Gruda: 2+ remates @1,44\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 6 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 2,80 por 90 minutos.\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n⭐ Manchester United – RB Leipzig · 21:00\n\n🍀 Brajan Gruda: 2+ remates @1,44\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 6 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 2,80 por 90 minutos.\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -23876,7 +24254,7 @@
   {
     "id": "2026-12-08-lista-europa-2",
     "fecha": "2026-12-08T15:00",
-    "texto": "🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (2/2)\n🎉 Esta es por diversión: stake mínimo 🤏\n\n🇳🇱 Givairo Read (Feyenoord): 1+ tiros\n🇪🇸 Más de 1,5 goles en la 2ª parte del Villarreal–Sabah FA\n🇵🇹 Ivan Fresneda (Sporting): 1+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Elliot Anderson (Man City): 1+ tiros\n🇮🇹 AS Roma marca 2 o más\n🇨🇿 Emmanuel Ayaosi (Slavia Praha): 1+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Man Utd–RB Leipzig\n🇪🇸 Más de 1,5 goles en la 2ª parte del Barcelona–Man City\n🇮🇹 Más de 1,5 goles en la 2ª parte del Napoli–Club Brugge KV\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Aston Villa–PSG\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
+    "texto": "🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (2/2)\n🎉 Esta es por diversión: stake mínimo 🤏\n\n🇳🇱 Givairo Read (Feyenoord): 1+ tiros\n🇪🇸 Más de 1,5 goles en la 2ª parte del Villarreal–Sabah FA\n🇵🇹 Ivan Fresneda (Sporting): 1+ tiros\n🇮🇹 Más de 1,5 goles en la 2ª parte del AS Roma–Sporting CP\n🇨🇿 Emmanuel Ayaosi (Slavia Praha): 1+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bruno Fernandes (Man United): 3+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Man Utd–RB Leipzig\n🇪🇸 Más de 1,5 goles en la 2ª parte del Barcelona–Man City\n🇮🇹 Más de 1,5 goles en la 2ª parte del Napoli–Club Brugge KV\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Aston Villa–PSG\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -23884,9 +24262,9 @@
       "1635744|Away Player Shots|Givairo Read - 1",
       "1635749|Goals Over/Under - Second Half|Over 1.5",
       "1635615|Away Player Shots|Ivan Fresneda - 1",
-      "1635626|Away Player Shots|Elliot Anderson - 1",
-      "1635615|Total - Home|Over 1.5",
+      "1635615|Goals Over/Under - Second Half|Over 1.5",
       "1635633|Away Player Shots|Emmanuel Ayaosi - 1",
+      "1635696|Home Player Shots|Bruno Fernandes - 3",
       "1635696|Goals Over/Under - Second Half|Over 1.5",
       "1635626|Goals Over/Under - Second Half|Over 1.5",
       "1635699|Goals Over/Under - Second Half|Over 1.5",
@@ -23896,9 +24274,9 @@
       1.62,
       1.44,
       1.83,
-      1.5,
-      1.44,
+      1.67,
       1.25,
+      1.62,
       1.53,
       1.4,
       1.62,
@@ -23909,15 +24287,15 @@
   {
     "id": "2026-12-08-pick-seguro-2",
     "fecha": "2026-12-08T18:00",
-    "texto": "Os dejo el pick, familia 👇\n\n⭐ Manchester United – RB Leipzig · 21:00\n\n🍀 Más de 1,5 goles en la 2ª parte del Manchester United–RB Leipzig @1,53\n\n👨‍💻 Los partidos del Manchester United llevan 4,2 goles de media (últimos 8).\n👨‍💻 Los partidos del RB Leipzig llevan 4,8 goles de media (últimos 8).\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Este lo tenemos claro 🔥\n\n⭐ Barcelona – Manchester City · 21:00\n\n🍀 Más de 1,5 goles en la 2ª parte del Barcelona–Manchester City @1,40\n\n👨‍💻 Los partidos del Barcelona llevan 4,6 goles de media (últimos 8).\n👨‍💻 Los partidos del Manchester City llevan 3,0 goles de media (últimos 8).\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635696|Goals Over/Under - Second Half|Over 1.5"
+      "1635626|Goals Over/Under - Second Half|Over 1.5"
     ],
     "cuotas": [
-      1.53
+      1.4
     ]
   },
   {
@@ -24014,7 +24392,7 @@
   {
     "id": "2026-12-09-pick-seguro",
     "fecha": "2026-12-09T10:30",
-    "texto": "Este lo tenemos claro 🔥\n\n⭐ Arsenal – Real Madrid · 21:00\n\n🍀 Federico Valverde (Real Madrid): 1+ tiros @1,50\n🧠 Stake 4/10\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Este lo tenemos claro 🔥\n\n⭐ Arsenal – Real Madrid · 21:00\n\n🍀 Federico Valverde (Real Madrid): 1+ tiros @1,50\n🧠 Stake 4/10\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24028,21 +24406,7 @@
   {
     "id": "2026-12-09-pick-seguro-3",
     "fecha": "2026-12-09T12:30",
-    "texto": "Vamos con el pick de hoy familia 🔥\n\n⭐ Borussia Dortmund – Inter · 21:00\n\n🍀 Felix Nmecha (Dortmund): 2+ tiros @1,62\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635650|Home Player Shots|Felix Nmecha - 2"
-    ],
-    "cuotas": [
-      1.62
-    ]
-  },
-  {
-    "id": "2026-12-09-pick-seguro-4",
-    "fecha": "2026-12-09T13:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n\n⭐ Slovan Bratislava – Shakhtar Donetsk · 18:45\n\n🍀 Andraz Sporar (Slovan Bratislava): 2+ tiros @1,40\n🧠 Stake 4/10\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n⭐ Slovan Bratislava – Shakhtar Donetsk · 18:45\n\n🍀 Andraz Sporar (Slovan Bratislava): 2+ tiros @1,40\n🧠 Stake 4/10\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24054,20 +24418,32 @@
     ]
   },
   {
-    "id": "2026-12-09-combi-tres",
+    "id": "2026-12-09-pick-seguro-4",
     "fecha": "2026-12-09T13:30",
-    "texto": "Vamos con la combi del miércoles familia 🔥\n\n🇸🇰 Slovan Bratislava marca\n🇳🇱 Filip Kostic (PSV): 1+ tiros\n🇪🇸 Federico Valverde (Real Madrid): 1+ tiros\n\n📈 Cuota @3,11\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Este lo tenemos claro 🔥\n\n⭐ Arsenal – Real Madrid · 21:00\n\n🍀 Kylian Mbappe: 4+ remates @1,44\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 6 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 4,98 por 90 minutos.\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635732|Total - Home|Over 0.5",
-      "1635706|Home Player Shots|Filip Kostic - 1",
+      "1635610|Away Player Shots|Kylian Mbappe - 4"
+    ],
+    "cuotas": [
+      1.44
+    ]
+  },
+  {
+    "id": "2026-12-09-combi-tres",
+    "fecha": "2026-12-09T13:30",
+    "texto": "Vamos con la combi del miércoles familia 🔥\n\n🇪🇸 Más de 1,5 goles en la 2ª parte del Real Betis–Como\n🇪🇸 Federico Valverde (Real Madrid): 1+ tiros\n\n📈 Cuota @2,59\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635637|Goals Over/Under - Second Half|Over 1.5",
       "1635610|Away Player Shots|Federico Valverde - 1"
     ],
     "cuotas": [
-      1.44,
-      1.44,
+      1.73,
       1.5
     ],
     "solo_redes": true
@@ -24075,29 +24451,29 @@
   {
     "id": "2026-12-09-pick-seguro-5",
     "fecha": "2026-12-09T15:00",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n\n⭐ Slovan Bratislava – Shakhtar Donetsk · 18:45\n\n🍀 Slovan Bratislava marca @1,44\n\n👨‍💻 Los partidos del Slovan Bratislava llevan 3,4 goles de media (últimos 8).\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Este lo tenemos claro 🔥\n\n⭐ PSV Eindhoven – Atletico Madrid · 21:00\n\n🍀 Kodai Sano: 1+ remate @1,57\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,36 por 90 minutos.\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635732|Total - Home|Over 0.5"
+      "1635706|Home Player Shots|Kodai Sano - 1"
     ],
     "cuotas": [
-      1.44
+      1.57
     ]
   },
   {
     "id": "2026-12-09-pick-seguro-2",
     "fecha": "2026-12-09T18:00",
-    "texto": "Este lo tenemos claro 🔥\n🧠 Pensada con calma, sin prisas\n\n⭐ PSV Eindhoven – Atletico Madrid · 21:00\n\n🍀 Filip Kostic (PSV): 1+ tiros @1,44\n🧠 Stake 4/10\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Pensada con calma, sin prisas\n\n⭐ Borussia Dortmund – Inter · 21:00\n\n🍀 Nicolo Barella (Inter): 1+ tiros @1,33\n🧠 Stake 4/10\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635706|Home Player Shots|Filip Kostic - 1"
+      "1635650|Away Player Shots|Nicolo Barella - 1"
     ],
     "cuotas": [
-      1.44
+      1.33
     ]
   },
   {
@@ -24416,7 +24792,7 @@
   {
     "id": "2026-12-10-pick-seguro",
     "fecha": "2026-12-10T10:30",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🟠 AZ Alkmaar – Sturm Graz · 18:45\n\n🍀 Luca Weinhandl (Sturm Graz): 1+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🟠 AZ Alkmaar – Sturm Graz · 18:45\n\n🍀 Luca Weinhandl (Sturm Graz): 1+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24467,7 +24843,7 @@
   {
     "id": "2026-12-10-pick-seguro-3",
     "fecha": "2026-12-10T12:30",
-    "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n🟠 Ararat-Armenia – NEC Nijmegen · 18:45\n\n🍀 Artur Serobyan (Ararat-Armenia): 2+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n🟠 Ararat-Armenia – NEC Nijmegen · 18:45\n\n🍀 Artur Serobyan (Ararat-Armenia): 2+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24481,7 +24857,7 @@
   {
     "id": "2026-12-10-pick-seguro-4",
     "fecha": "2026-12-10T13:30",
-    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🟠 Bournemouth – Plzen · 21:00\n\n🍀 Amar Memic (Plzen): 1+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🟠 Bournemouth – Plzen · 21:00\n\n🍀 Amar Memic (Plzen): 1+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24495,26 +24871,24 @@
   {
     "id": "2026-12-10-combi-tres",
     "fecha": "2026-12-10T13:30",
-    "texto": "Vamos con la combi del jueves familia 🔥\n📋 Números en la mano antes de meterla\n\n🇦🇹 Jon Stankovic (Sturm Graz): 1+ tiros\n🇮🇱 Hapoel Beer Sheva marca\n🇵🇱 Michal Gurgul (Lech Poznan): 1+ tiros\n\n📈 Cuota @3,89",
+    "texto": "Vamos con la combi del jueves familia 🔥\n📋 Números en la mano antes de meterla\n\n🇦🇹 Luca Weinhandl (Sturm Graz): 1+ tiros\n🇨🇿 Amar Memic (Plzen): 1+ tiros\n\n📈 Cuota @2,62",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1636221|Away Player Shots|Jon Stankovic - 1",
-      "1636263|Total - Home|Over 0.5",
-      "1636281|Home Player Shots|Michal Gurgul - 1"
+      "1636221|Away Player Shots|Luca Weinhandl - 1",
+      "1636237|Away Player Shots|Amar Memic - 1"
     ],
     "cuotas": [
-      1.53,
       1.62,
-      1.57
+      1.62
     ],
     "solo_redes": true
   },
   {
     "id": "2026-12-10-pick-seguro-5",
     "fecha": "2026-12-10T15:00",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🟠 Lech Poznan – Ferencvarosi TC · 21:00\n\n🍀 Michal Gurgul (Lech Poznan): 1+ tiros @1,57\n🧠 Stake 4/10\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🟠 Lech Poznan – Ferencvarosi TC · 21:00\n\n🍀 Michal Gurgul (Lech Poznan): 1+ tiros @1,57\n🧠 Stake 4/10\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24528,42 +24902,40 @@
   {
     "id": "2026-12-10-lista-europa-2",
     "fecha": "2026-12-10T15:00",
-    "texto": "🏆⚽ COPAS EUROPEAS · 11 PICKS PARA HOY 🍀 (2/3)\n🎲 De las locas: stake bajito 🤏\n\n🇫🇮 KuPS marca\n🇬🇮 Lincoln Red Imps FC marca\n🇳🇱 Gana el AZ Alkmaar\n🇱🇻 Más de 1,5 goles en la 2ª parte del Riga–Atalanta\n🇫🇷 Mahamadou Nagida (Rennes): 1+ tiros\n🇩🇰 FC Copenhagen marca 2 o más\n🇳🇱 AZ Alkmaar marca 2 o más\n🇭🇺 Kristoffer Zachariassen (Ferencvarosi TC): 2+ tiros\n🇸🇮 Celje marca\n🇧🇬 Levski Sofia gana una parte\n🇮🇹 Gana el AC Milan\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
+    "texto": "🏆⚽ COPAS EUROPEAS · 10 PICKS PARA HOY 🍀 (2/3)\n🎲 De las locas: stake bajito 🤏\n\n🇫🇮 KuPS marca\n🇬🇮 Lincoln Red Imps FC marca\n🇱🇻 Más de 1,5 goles en la 2ª parte del Riga–Atalanta\n🇩🇰 FC Copenhagen marca 2 o más\n🇫🇷 Mahamadou Nagida (Rennes): 1+ tiros\n🇨🇾 Más de 1,5 goles en la 2ª parte del Omonia Nicosia–Celtic\n🇳🇱 Más de 1,5 goles en la 2ª parte del AZ Alkmaar–Sturm Graz\n🇭🇺 Kristoffer Zachariassen (Ferencvarosi TC): 2+ tiros\n🇸🇮 Celje marca\n🇧🇬 Levski Sofia gana una parte\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
       "1636441|Total - Home|Over 0.5",
       "1636443|Total - Home|Over 0.5",
-      "1636221|Match Winner|Home",
       "1636467|Goals Over/Under - Second Half|Over 1.5",
-      "1636323|Home Player Shots|Mahamadou Nagida - 1",
       "1636407|Total - Home|Over 1.5",
-      "1636221|Total - Home|Over 1.5",
+      "1636323|Home Player Shots|Mahamadou Nagida - 1",
+      "1636313|Goals Over/Under - Second Half|Over 1.5",
+      "1636221|Goals Over/Under - Second Half|Over 1.5",
       "1636281|Away Player Shots|Kristoffer Zachariassen - 2",
       "1636240|Total - Home|Over 0.5",
-      "1636284|To Win Either Half|Home",
-      "1636209|Match Winner|Home"
+      "1636284|To Win Either Half|Home"
     ],
     "cuotas": [
       1.44,
       1.62,
-      1.42,
       1.73,
-      1.53,
       1.67,
-      1.4,
+      1.53,
+      1.8,
+      1.73,
       1.4,
       1.53,
-      1.4,
-      1.8
+      1.4
     ],
     "solo_redes": true
   },
   {
     "id": "2026-12-10-pick-seguro-6",
     "fecha": "2026-12-10T16:30",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🟠 Hapoel Beer Sheva – Juventus · 18:45\n\n🍀 Hapoel Beer Sheva marca @1,62\n\n👨‍💻 Los partidos del Hapoel Beer Sheva llevan 3,0 goles de media (últimos 8).\n👨‍💻 Los partidos del Juventus llevan 3,2 goles de media (últimos 8).\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🟠 Hapoel Beer Sheva – Juventus · 18:45\n\n🍀 Hapoel Beer Sheva marca @1,62\n\n👨‍💻 Los partidos del Hapoel Beer Sheva llevan 3,0 goles de media (últimos 8).\n👨‍💻 Los partidos del Juventus llevan 3,2 goles de media (últimos 8).\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24577,32 +24949,32 @@
   {
     "id": "2026-12-10-lista-europa-3",
     "fecha": "2026-12-10T17:30",
-    "texto": "🏆⚽ COPAS EUROPEAS · 10 PICKS PARA HOY 🍀 (3/3)\n🎲 De las locas: stake bajito 🤏\n\n🇨🇾 Más de 1,5 goles en la 2ª parte del Omonia Nicosia–Celtic\n🇦🇲 Más de 1,5 goles en la 2ª parte del Ararat-Armenia–NEC Nijmegen\n🇳🇱 Más de 1,5 goles en la 2ª parte del AZ Alkmaar–Sturm Graz\n🇫🇷 Rennes marca 2 o más\n🇮🇱 Más de 1,5 goles en la 2ª parte del Hapoel Beer Sheva–Juventus\n🇬🇮 Más de 1,5 goles en la 2ª parte del Lincoln Red Imps FC–FC Midtjylland\n🇦🇹 Jon Stankovic (Sturm Graz): 1+ tiros\n🇦🇲 Artur Serobyan (Ararat-Armenia): 2+ tiros\n🇭🇷 Dion Beljo (Dinamo Zagreb): 2+ tiros\n🇱🇻 Riga marca\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
+    "texto": "🏆⚽ COPAS EUROPEAS · 10 PICKS PARA HOY 🍀 (3/3)\n🎲 De las locas: stake bajito 🤏\n\n🇦🇲 Más de 1,5 goles en la 2ª parte del Ararat-Armenia–NEC Nijmegen\n🇫🇷 Rennes marca 2 o más\n🇮🇱 Más de 1,5 goles en la 2ª parte del Hapoel Beer Sheva–Juventus\n🇬🇮 Más de 1,5 goles en la 2ª parte del Lincoln Red Imps FC–FC Midtjylland\n🇦🇹 Jon Stankovic (Sturm Graz): 1+ tiros\n🇦🇹 Luca Weinhandl (Sturm Graz): 1+ tiros\n🇦🇲 Artur Serobyan (Ararat-Armenia): 2+ tiros\n🇭🇷 Dion Beljo (Dinamo Zagreb): 2+ tiros\n🇱🇻 Riga marca\n🇳🇴 Brann marca\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1636313|Goals Over/Under - Second Half|Over 1.5",
       "1636216|Goals Over/Under - Second Half|Over 1.5",
-      "1636221|Goals Over/Under - Second Half|Over 1.5",
       "1636323|Total - Home|Over 1.5",
       "1636263|Goals Over/Under - Second Half|Over 1.5",
       "1636443|Goals Over/Under - Second Half|Over 1.5",
       "1636221|Away Player Shots|Jon Stankovic - 1",
+      "1636221|Away Player Shots|Luca Weinhandl - 1",
       "1636216|Home Player Shots|Artur Serobyan - 2",
       "1636323|Away Player Shots|Dion Beljo - 2",
-      "1636467|Total - Home|Over 0.5"
+      "1636467|Total - Home|Over 0.5",
+      "1636391|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.8,
       1.57,
-      1.73,
       1.67,
       1.67,
       1.67,
       1.53,
       1.62,
+      1.62,
       1.3,
+      1.4,
       1.4
     ],
     "solo_redes": true
@@ -24610,7 +24982,7 @@
   {
     "id": "2026-12-10-pick-seguro-2",
     "fecha": "2026-12-10T18:00",
-    "texto": "Vamos con otro pick 🍀\n\n🟢 Aarhus – Twente · 21:00\n\n🍀 Aarhus marca @1,36\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Aarhus llevan 2,9 goles de media (últimos 8).\n👨‍💻 Los partidos del Twente llevan 3,4 goles de media (últimos 8).\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n\n🟢 Aarhus – Twente · 21:00\n\n🍀 Aarhus marca @1,36\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Aarhus llevan 2,9 goles de media (últimos 8).\n👨‍💻 Los partidos del Twente llevan 3,4 goles de media (últimos 8).\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24656,42 +25028,6 @@
     "cuota_calculada": true
   },
   {
-    "id": "2026-12-10-combi-partido-1636221",
-    "fecha": "2026-12-10T18:10",
-    "texto": "Os dejo la combi del AZ Alkmaar – Sturm Graz 🟠🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Ro-Zangelo Daal: 2+ tiros\n🍀 Luca Weinhandl: 1+ tiros\n🍀 Gana el AZ Alkmaar\n🍀 AZ Alkmaar marca 2 o más\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @5,53 aprox.",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636221|Home Player Shots|Ro-Zangelo Daal - 2",
-      "1636221|Away Player Shots|Luca Weinhandl - 1",
-      "1636221|Match Winner|Home",
-      "1636221|Total - Home|Over 1.5",
-      "1636221|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.25,
-      1.62,
-      1.42,
-      1.4,
-      1.73
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "AZ Alkmaar",
-      "visitante": "Sturm Graz",
-      "id_l": 201,
-      "id_v": 637,
-      "logo_l": "https://media.api-sports.io/football/teams/201.png",
-      "logo_v": "https://media.api-sports.io/football/teams/637.png",
-      "fecha": "2026-12-10T18:45",
-      "liga": "Europa League"
-    },
-    "solo_redes": true,
-    "cuota_total": 5.53,
-    "cuota_calculada": true
-  },
-  {
     "id": "2026-12-10-combi-partido-1636313",
     "fecha": "2026-12-10T18:10",
     "texto": "Os dejo la combi del Omonia Nicosia – Celtic 🟠🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Panagiotis Andreou: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Omonia Nicosia o empate\n\n📈 Cuota @3,93 aprox.\n\n🔔 Activad las notificaciones 👀",
@@ -24724,9 +25060,70 @@
     "cuota_calculada": true
   },
   {
+    "id": "2026-12-11-ganadores-resto",
+    "fecha": "2026-12-11T00:00",
+    "texto": "🏆 PARTIDOS DE HOY - GANADORES\n\n1. 🇩🇪 Hamburgo - Win\n2. 🇮🇹 Frosinone - Win\n3. 🇫🇷 Toulouse - Win\n4. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Wrexham - Win",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1575253|Match Winner|Home",
+      "1550236|Match Winner|Away",
+      "1552847|Match Winner|Away",
+      "1563324|Match Winner|Away"
+    ],
+    "cuotas": [
+      2.2,
+      2.3,
+      1.85,
+      2.2
+    ],
+    "ganadores_img": {
+      "titulo": "PARTIDOS DE HOY",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/175.png",
+          "nombre": "Hamburgo",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/512.png",
+          "nombre": "Frosinone",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/96.png",
+          "nombre": "Toulouse",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/1837.png",
+          "nombre": "Wrexham",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿QUIÉN SE APUNTA?"
+    }
+  },
+  {
     "id": "2026-12-11-pick-seguro",
     "fecha": "2026-12-11T10:30",
-    "texto": "Vamos con otro pick 🍀\n\n🇫🇷 Auxerre – Toulouse · 20:45\n\n🍀 Auxerre marca @1,36\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Auxerre llevan 3,0 goles de media (últimos 8).\n👨‍💻 Los partidos del Toulouse llevan 2,8 goles de media (últimos 8).\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n\n🇫🇷 Auxerre – Toulouse · 20:45\n\n🍀 Auxerre marca @1,36\n\n👨‍💻 Los partidos del Auxerre llevan 3,0 goles de media (últimos 8).\n👨‍💻 Los partidos del Toulouse llevan 2,8 goles de media (últimos 8).\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24736,6 +25133,37 @@
     "cuotas": [
       1.36
     ]
+  },
+  {
+    "id": "2026-12-11-pick-seguro-3",
+    "fecha": "2026-12-11T12:30",
+    "texto": "Os dejo el pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bolton – Wrexham · 21:00\n\n🍀 Bolton o empate @1,67\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1563324|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.67
+    ]
+  },
+  {
+    "id": "2026-12-11-combi-tres",
+    "fecha": "2026-12-11T13:30",
+    "texto": "Vamos con la combi del viernes familia 🔥\n\n🇫🇷 Auxerre marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bolton o empate\n\n📈 Cuota @2,27\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552847|Total - Home|Over 0.5",
+      "1563324|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.36,
+      1.67
+    ],
+    "solo_redes": true
   },
   {
     "id": "2026-12-12-ganadores-premier",
@@ -24852,21 +25280,7 @@
   {
     "id": "2026-12-12-pick-seguro",
     "fecha": "2026-12-12T10:30",
-    "texto": "Os dejo el pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City – Chelsea · 18:30\n\n🍀 Más de 1,5 goles en la 2ª parte del Manchester City–Chelsea @1,62\n\n👨‍💻 Los partidos del Manchester City llevan 3,2 goles de media (últimos 8).\n👨‍💻 Los partidos del Chelsea llevan 2,9 goles de media (últimos 8).\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557515|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.62
-    ]
-  },
-  {
-    "id": "2026-12-12-pick-seguro-3",
-    "fecha": "2026-12-12T12:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇩🇪 Borussia Mönchengladbach – Eintracht Frankfurt · 18:30\n\n🍀 Fares Chaibi (Eintracht Frankfurt): 2+ tiros @1,53\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇩🇪 Borussia Mönchengladbach – Eintracht Frankfurt · 18:30\n\n🍀 Fares Chaibi (Eintracht Frankfurt): 2+ tiros @1,53\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24878,9 +25292,9 @@
     ]
   },
   {
-    "id": "2026-12-12-pick-seguro-4",
-    "fecha": "2026-12-12T13:30",
-    "texto": "Vamos con otro pick 🍀\n\n🇩🇪 SC Paderborn 07 – SV Elversberg · 15:30\n\n🍀 Santiago Castaneda (SC Paderborn 07): 1+ tiros @1,53\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "id": "2026-12-12-pick-seguro-3",
+    "fecha": "2026-12-12T12:30",
+    "texto": "Vamos con otro pick 🍀\n\n🇩🇪 SC Paderborn 07 – SV Elversberg · 15:30\n\n🍀 Santiago Castaneda (SC Paderborn 07): 1+ tiros @1,53\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24889,6 +25303,20 @@
     ],
     "cuotas": [
       1.53
+    ]
+  },
+  {
+    "id": "2026-12-12-pick-seguro-4",
+    "fecha": "2026-12-12T13:30",
+    "texto": "Os dejo el pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City – Chelsea · 18:30\n\n🍀 Más de 1,5 goles en la 2ª parte del Manchester City–Chelsea @1,62\n\n👨‍💻 Los partidos del Manchester City llevan 3,0 goles de media (últimos 8).\n👨‍💻 Los partidos del Chelsea llevan 2,9 goles de media (últimos 8).\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557515|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.62
     ]
   },
   {
@@ -24945,7 +25373,7 @@
   {
     "id": "2026-12-12-pick-seguro-5",
     "fecha": "2026-12-12T15:00",
-    "texto": "Este lo tenemos claro 🔥\n\n🇫🇷 Paris Saint Germain – Paris FC · 17:15\n\n🍀 Más de 1,5 goles en la 2ª parte del Paris Saint Germain–Paris FC @1,67\n\n👨‍💻 Los partidos del Paris Saint Germain llevan 3,5 goles de media (últimos 8).\n👨‍💻 Los partidos del Paris FC llevan 3,0 goles de media (últimos 8).\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Este lo tenemos claro 🔥\n\n🇫🇷 Paris Saint Germain – Paris FC · 17:15\n\n🍀 Más de 1,5 goles en la 2ª parte del Paris Saint Germain–Paris FC @1,67\n\n👨‍💻 Los partidos del Paris Saint Germain llevan 3,5 goles de media (últimos 8).\n👨‍💻 Los partidos del Paris FC llevan 2,6 goles de media (últimos 8).\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24959,7 +25387,7 @@
   {
     "id": "2026-12-12-pick-seguro-6",
     "fecha": "2026-12-12T16:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇫🇷 Stade Brestois 29 – Estac Troyes · 20:45\n\n🍀 Antoine Mille (Estac Troyes): 1+ tiros @1,57\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇫🇷 Stade Brestois 29 – Estac Troyes · 20:45\n\n🍀 Antoine Mille (Estac Troyes): 1+ tiros @1,57\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25290,7 +25718,7 @@
   {
     "id": "2026-12-13-pick-seguro",
     "fecha": "2026-12-13T10:30",
-    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🇪🇸 Malaga – Barcelona · 17:00\n\n🍀 Malaga marca @1,57\n\n👨‍💻 Los partidos del Malaga llevan 3,5 goles de media (últimos 8).\n👨‍💻 Los partidos del Barcelona llevan 4,4 goles de media (últimos 8).\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🇪🇸 Malaga – Barcelona · 17:00\n\n🍀 Malaga marca @1,57\n\n👨‍💻 Los partidos del Malaga llevan 3,5 goles de media (últimos 8).\n👨‍💻 Los partidos del Barcelona llevan 4,6 goles de media (últimos 8).\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25304,7 +25732,7 @@
   {
     "id": "2026-12-13-pick-seguro-3",
     "fecha": "2026-12-13T12:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n📈 De las que hemos estudiado bien\n\n🇪🇸 Real Madrid – Osasuna · 17:00\n\n🍀 Más de 1,5 goles en la 2ª parte del Real Madrid–Osasuna @1,50\n\n👨‍💻 Los partidos del Real Madrid llevan 3,8 goles de media (últimos 8).\n👨‍💻 Los partidos del Osasuna llevan 2,6 goles de media (últimos 8).\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n📈 De las que hemos estudiado bien\n\n🇪🇸 Real Madrid – Osasuna · 17:00\n\n🍀 Más de 1,5 goles en la 2ª parte del Real Madrid–Osasuna @1,50\n\n👨‍💻 Los partidos del Real Madrid llevan 3,8 goles de media (últimos 8).\n👨‍💻 Los partidos del Osasuna llevan 2,6 goles de media (últimos 8).\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25318,7 +25746,7 @@
   {
     "id": "2026-12-13-pick-seguro-4",
     "fecha": "2026-12-13T13:30",
-    "texto": "Vamos con el pick de hoy familia 🔥\n📈 De las que hemos estudiado bien\n\n🇪🇸 Elche – Sevilla · 17:00\n\n🍀 Elche marca @1,40\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Elche llevan 2,9 goles de media (últimos 8).\n👨‍💻 Los partidos del Sevilla llevan 3,9 goles de media (últimos 8).\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con el pick de hoy familia 🔥\n📈 De las que hemos estudiado bien\n\n🇪🇸 Elche – Sevilla · 17:00\n\n🍀 Elche marca @1,40\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Elche llevan 2,9 goles de media (últimos 8).\n👨‍💻 Los partidos del Sevilla llevan 3,9 goles de media (últimos 8).\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25349,7 +25777,7 @@
   {
     "id": "2026-12-13-pick-seguro-5",
     "fecha": "2026-12-13T15:00",
-    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n🇪🇸 Deportivo La Coruna – Athletic Club · 17:00\n\n🍀 Deportivo La Coruna marca @1,36\n\n👨‍💻 Los partidos del Deportivo La Coruna llevan 3,1 goles de media (últimos 8).\n👨‍💻 Los partidos del Athletic Club llevan 3,8 goles de media (últimos 8).\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n🇪🇸 Deportivo La Coruna – Athletic Club · 17:00\n\n🍀 Deportivo La Coruna marca @1,36\n\n👨‍💻 Los partidos del Deportivo La Coruna llevan 3,1 goles de media (últimos 8).\n👨‍💻 Los partidos del Athletic Club llevan 3,8 goles de media (últimos 8).\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25363,7 +25791,7 @@
   {
     "id": "2026-12-13-pick-seguro-2",
     "fecha": "2026-12-13T18:00",
-    "texto": "Vamos con otro pick 🍀\n\n🇩🇪 Werder Bremen – Bayer Leverkusen · 19:30\n\n🍀 Jarell Quansah (Leverkusen): 1+ tiros @1,57\n\n📊 Historial: 30 de 50 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n\n🇩🇪 Werder Bremen – Bayer Leverkusen · 19:30\n\n🍀 Jarell Quansah (Leverkusen): 1+ tiros @1,57\n\n📊 Historial: 31 de 51 en verde · -5 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25373,373 +25801,5 @@
     "cuotas": [
       1.57
     ]
-  },
-  {
-    "id": "2026-12-06-loca-th-0900-x100",
-    "fecha": "2026-12-06T09:00",
-    "texto": "🧨 COMBI POR 39,22 🧨\n\n🇮🇹 Lazio–Atalanta 15:00\n⏱️ +1,5 goles en la 2ª parte del Lazio–Atalanta · 🚀 Lazio marca 2+\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton–Fulham 15:00\n🦵 Jarrad Branthwaite comete 1+ faltas · 🏆 Everton gana una parte\n🇩🇪 FC Schalke 04–Borussia Dortmund 15:30\n🏆 Gana el Borussia Dortmund\n🇪🇸 Athletic Club–Real Madrid 16:15\n⏱️ +1,5 goles en la 2ª parte del Athletic Club–Real Madrid\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham–Arsenal 17:30\n⚖️ Tottenham o empate\n\n🎯 CUOTA 39,22 aprox. 💎 10€ → 392€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1550223|Goals Over/Under - Second Half|Over 1.5",
-      "1550223|Total - Home|Over 1.5",
-      "1557501|Player Fouls Committed|Jarrad Branthwaite - 1",
-      "1557501|To Win Either Half|Home",
-      "1575246|Match Winner|Away",
-      "1570474|Goals Over/Under - Second Half|Over 1.5",
-      "1557506|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      1.67,
-      1.62,
-      2.0,
-      1.73,
-      1.62,
-      1.67,
-      1.8
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 39.22,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-06-loca-th-1000-escudos",
-    "fecha": "2026-12-06T10:00",
-    "texto": "🔥 COMBI EVERTON – FULHAM 🔥\n\n⭐ Everton vs Fulham · 15:00\n\n🦵 James Garner comete 1+ faltas\n🦵 Calvin Bassey comete 1+ faltas\n⚖️ Fulham o empate\n\n🎯 CUOTA 3,48 aprox. 💎 10€ → 34,80€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1557501|Player Fouls Committed|James Garner - 1",
-      "1557501|Player Fouls Committed|Calvin Bassey - 1",
-      "1557501|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      1.4,
-      1.4,
-      1.57
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Everton",
-      "visitante": "Fulham",
-      "id_l": 45,
-      "id_v": 36,
-      "logo_l": "https://media.api-sports.io/football/teams/45.png",
-      "logo_v": "https://media.api-sports.io/football/teams/36.png",
-      "fecha": "2026-12-06T15:00",
-      "liga": "Premier League"
-    },
-    "cuota_total": 3.48,
-    "cuota_calculada": true,
-    "cuota_bet365": 3.48,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-06-loca-th-1200-escudos",
-    "fecha": "2026-12-06T12:00",
-    "texto": "🔥 COMBI ESTAC TROYES – LYON 🔥\n\n⭐ Estac Troyes vs Lyon · 15:00\n\n✅ 💨 Zachary Athekame: 1+ tiros\n✅ 💨 Keito Nakamura: 2+ tiros\n✅ 🥇 Gana el Lyon\n\n🎯 CUOTA 5,10 aprox. 💎 10€ → 51,00€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1552845|Away Player Shots|Zachary Athekame - 1",
-      "1552845|Away Player Shots|Keito Nakamura - 2",
-      "1552845|Match Winner|Away"
-    ],
-    "cuotas": [
-      1.73,
-      1.4,
-      1.95
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Estac Troyes",
-      "visitante": "Lyon",
-      "id_l": 110,
-      "id_v": 80,
-      "logo_l": "https://media.api-sports.io/football/teams/110.png",
-      "logo_v": "https://media.api-sports.io/football/teams/80.png",
-      "fecha": "2026-12-06T15:00",
-      "liga": "Ligue 1"
-    },
-    "cuota_total": 5.1,
-    "cuota_calculada": true,
-    "cuota_bet365": 5.1,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-06-loca-th-1300-escudos",
-    "fecha": "2026-12-06T13:00",
-    "texto": "⚡ COMBI RENNES – STADE BRESTOIS 29 ⚡\n\n⭐ Rennes vs Stade Brestois 29 · 17:15\n\n🔫 Pathe Mboup: 2+ tiros\n🔫 Ludovic Ajorque: 2+ tiros\n↔️ Ambos marcan\n👑 Stade Brestois 29 gana una parte\n\n🎯 CUOTA 6,79 aprox. 💎 10€ → 67,90€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1552842|Away Player Shots|Pathe Mboup - 2",
-      "1552842|Away Player Shots|Ludovic Ajorque - 2",
-      "1552842|Both Teams Score|Yes",
-      "1552842|To Win Either Half|Away"
-    ],
-    "cuotas": [
-      1.44,
-      1.4,
-      1.57,
-      2.1
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Rennes",
-      "visitante": "Stade Brestois 29",
-      "id_l": 94,
-      "id_v": 106,
-      "logo_l": "https://media.api-sports.io/football/teams/94.png",
-      "logo_v": "https://media.api-sports.io/football/teams/106.png",
-      "fecha": "2026-12-06T17:15",
-      "liga": "Ligue 1"
-    },
-    "cuota_total": 6.79,
-    "cuota_calculada": true,
-    "cuota_bet365": 6.79,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
-  },
-  {
-    "id": "2026-12-06-loca-th-1400-escudos",
-    "fecha": "2026-12-06T14:00",
-    "texto": "🚨 COMBI GETAFE – VALENCIA 🚨\n\n⭐ Getafe vs Valencia · 18:30\n\n✅ 🌋 Gol en la 2ª parte del Getafe–Valencia\n✅ ⚖️ Valencia o empate\n✅ 🌋 +1,5 goles\n\n🎯 CUOTA 2,65 aprox. 💎 10€ → 26,50€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1570477|Goals Over/Under - Second Half|Over 0.5",
-      "1570477|Double Chance|Draw/Away",
-      "1570477|Goals Over/Under|Over 1.5"
-    ],
-    "cuotas": [
-      1.4,
-      1.44,
-      1.57
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Getafe",
-      "visitante": "Valencia",
-      "id_l": 546,
-      "id_v": 532,
-      "logo_l": "https://media.api-sports.io/football/teams/546.png",
-      "logo_v": "https://media.api-sports.io/football/teams/532.png",
-      "fecha": "2026-12-06T18:30",
-      "liga": "La Liga"
-    },
-    "cuota_total": 2.65,
-    "cuota_calculada": true,
-    "cuota_bet365": 2.65,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-06-loca-th-1600-x50",
-    "fecha": "2026-12-06T16:00",
-    "texto": "💰🚀 LA DE x36,69 💰🚀\n\n🇪🇸 Athletic Club–Real Madrid 16:15\n💥 Kylian Mbappe marca\n🇫🇷 Rennes–Stade Brestois 29 17:15\n🔒 Stade Brestois 29 o empate\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham–Arsenal 17:30\n🦵 Mateus Fernandes comete 2+ faltas · 🔁 Ambos marcan\n🇮🇹 Juventus–Udinese 18:00\n💥 Juventus marca 2+\n🇪🇸 Getafe–Valencia 18:30\n💥 Valencia marca · 💣 +1,5 goles\n🇮🇹 AC Milan–Parma 20:45\n🔫 Enrico Del Prato: 1+ tiros\n\n🎯 CUOTA 36,69 aprox. 💎 10€ → 367€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1570474|Anytime Goal Scorer|Kylian Mbappe",
-      "1552842|Double Chance|Draw/Away",
-      "1557506|Player Fouls Committed|Mateus Fernandes - 2",
-      "1557506|Both Teams Score|Yes",
-      "1550222|Total - Home|Over 1.5",
-      "1570477|Total - Away|Over 0.5",
-      "1570477|Goals Over/Under|Over 1.5",
-      "1550217|Away Player Shots|Enrico Del Prato - 1"
-    ],
-    "cuotas": [
-      1.53,
-      1.73,
-      1.53,
-      1.75,
-      1.57,
-      1.5,
-      1.57,
-      1.67
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 36.69,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-06-loca-th-1700-tapados",
-    "fecha": "2026-12-06T17:00",
-    "texto": "🃏 LA DE LOS TAPADOS 🃏\n\nHoy vamos con los que nadie ve 👀\n\n🇫🇷 Rennes – Stade Brestois 29 ➜ ✅ 🔒 Stade Brestois 29 o empate @1,73\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Tottenham – Arsenal ➜ ✅ 🔒 Tottenham o empate @1,80\n🇮🇹 Juventus – Udinese ➜ ✅ 🔒 Udinese o empate @2,75\n🇪🇸 Atletico Madrid – Real Betis ➜ ✅ 🔒 Real Betis o empate @2,30\n\n🎯 CUOTA 19,70 💎 · 10€ → 197€\n\n🤫 Si sale esta, nos retiramos 🤫",
-    "sel": [
-      "1552842|Double Chance|Draw/Away",
-      "1557506|Double Chance|Home/Draw",
-      "1550222|Double Chance|Draw/Away",
-      "1570475|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      1.73,
-      1.8,
-      2.75,
-      2.3
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 19.7,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "ganadores_img": {
-      "titulo": "LA DE LOS TAPADOS",
-      "liga": null,
-      "filas": [
-        {
-          "pais": "France",
-          "bandera": "🇫🇷",
-          "escudo_url": "https://media.api-sports.io/football/teams/106.png",
-          "nombre": "Stade Brestois 29",
-          "pick": "O EMPATE",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/47.png",
-          "nombre": "Tottenham",
-          "pick": "O EMPATE",
-          "seleccion": false
-        },
-        {
-          "pais": "Italy",
-          "bandera": "🇮🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/494.png",
-          "nombre": "Udinese",
-          "pick": "O EMPATE",
-          "seleccion": false
-        },
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/543.png",
-          "nombre": "Real Betis",
-          "pick": "O EMPATE",
-          "seleccion": false
-        }
-      ],
-      "lema": null
-    }
-  },
-  {
-    "id": "2026-12-06-loca-th-1800-x500",
-    "fecha": "2026-12-06T18:00",
-    "texto": "🤑 COMBI x466 🤑\n\n🇪🇸 Getafe–Valencia 18:30\n📐 Getafe más de 4,5 córners · 💪 Valencia gana una parte\n🇮🇹 AC Milan–Parma 20:45\n🔥 +1,5 goles en la 2ª parte del AC Milan–Parma · 🚀 Parma marca · 🚀 Adrien Rabiot marca\n🇫🇷 Marseille–Nice 20:45\n💪 Nice gana una parte · 🚀 Amine Gouiri marca\n🇪🇸 Atletico Madrid–Real Betis 21:00\n📐 Real Betis más de 3,5 córners · 🤝 Real Betis o empate\n\n🎯 CUOTA 466 aprox. 💎 10€ → 4.662€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1570477|Home Corners Over/Under|Over 4.5",
-      "1570477|To Win Either Half|Away",
-      "1550217|Goals Over/Under - Second Half|Over 1.5",
-      "1550217|Total - Away|Over 0.5",
-      "1550217|Anytime Goal Scorer|Adrien Rabiot",
-      "1552839|To Win Either Half|Away",
-      "1552839|Anytime Goal Scorer|Amine Gouiri",
-      "1570475|Away Corners Over/Under|Over 3.5",
-      "1570475|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      1.8,
-      2.0,
-      1.8,
-      2.0,
-      2.75,
-      2.0,
-      2.25,
-      1.83,
-      2.3
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 466.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
-  },
-  {
-    "id": "2026-12-06-loca-th-1900-x100",
-    "fecha": "2026-12-06T19:00",
-    "texto": "💰🚀 COMBI POR 48,31 💰🚀\n\n🇮🇹 AC Milan–Parma 20:45\n✅ 🎯 Enrico Del Prato: 1+ tiros · ✅ 🔥 +1,5 goles en la 2ª parte del AC Milan–Parma\n🇫🇷 Marseille–Nice 20:45\n✅ 🎯 Mohamed Amoura: 2+ tiros · ✅ ⚡ Nice gana una parte\n🇪🇸 Atletico Madrid–Real Betis 21:00\n✅ ⚡ Real Betis gana una parte · ✅ 💥 Real Betis marca 2+\n\n🎯 CUOTA 48,31 aprox. 💎 10€ → 483€\n✅ 🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1550217|Away Player Shots|Enrico Del Prato - 1",
-      "1550217|Goals Over/Under - Second Half|Over 1.5",
-      "1552839|Away Player Shots|Mohamed Amoura - 2",
-      "1552839|To Win Either Half|Away",
-      "1570475|To Win Either Half|Away",
-      "1570475|Total - Away|Over 1.5"
-    ],
-    "cuotas": [
-      1.67,
-      1.8,
-      1.62,
-      2.0,
-      2.62,
-      3.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 48.31,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-06-loca-th-2000-x1000",
-    "fecha": "2026-12-06T20:00",
-    "texto": "🤑💸 LA MILLONARIA x263 🤑💸\n\n🇮🇹 AC Milan–Parma 20:45\n↔️ Ambos marcan · ↔️ Gana el AC Milan y ambos marcan · 💥 Adrien Rabiot marca\n🇫🇷 Marseille–Nice 20:45\n💥 Amine Gouiri marca · 🥇 Nice gana una parte\n🇪🇸 Atletico Madrid–Real Betis 21:00\n🔒 Real Betis o empate · 🚩 Real Betis más córners\n\n🎯 CUOTA 263 aprox. 💎 10€ → 2.632€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
-    "sel": [
-      "1550217|Both Teams Score|Yes",
-      "1550217|Results/Both Teams Score|Home/Yes",
-      "1550217|Anytime Goal Scorer|Adrien Rabiot",
-      "1552839|Anytime Goal Scorer|Amine Gouiri",
-      "1552839|To Win Either Half|Away",
-      "1570475|Double Chance|Draw/Away",
-      "1570475|Corners 1x2|Away"
-    ],
-    "cuotas": [
-      2.1,
-      2.88,
-      2.75,
-      2.25,
-      2.0,
-      2.3,
-      3.75
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 263.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
   }
 ]

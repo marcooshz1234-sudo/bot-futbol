@@ -1,10 +1,10 @@
 # Vizela – Farense
 **Segunda Liga** · Regular Season - 13 · 06/12/2026 15:00 (hora España) · Estadio do FC Vizela
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:26_
+_Actualizadas: 06/12 04:11_
 
 - **1X2:** 1 **2.35**  ·  X **3.10**  ·  2 **2.62**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.33**  ·  X2 **1.53**
@@ -12,7 +12,7 @@ _Actualizadas: 05/12 21:26_
 - **Goles más/menos:**
     - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.33** · menos **3.25**
-    - 2,5: más **2.08** · menos **1.73**
+    - 2,5: más **2.10** · menos **1.70**
     - 3,5: más **3.75** · menos **1.25**
     - 4,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**

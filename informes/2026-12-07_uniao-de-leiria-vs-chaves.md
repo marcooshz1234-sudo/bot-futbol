@@ -1,10 +1,10 @@
 # União de Leiria – Chaves
 **Segunda Liga** · Regular Season - 13 · 07/12/2026 19:00 (hora España) · Estádio Dr. Magalhães Pessoa
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:26_
+_Actualizadas: 06/12 04:11_
 
 - **1X2:** 1 **1.80**  ·  X **3.40**  ·  2 **3.80**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **1.83**
@@ -24,11 +24,11 @@ _Actualizadas: 05/12 21:26_
     - 0,5: más **1.17** · menos **5.00**
     - 1,5: más **1.80** · menos **1.91**
     - 2,5: más **3.50** · menos **1.28**
-    - 3,5: más **8.00** · menos **1.08**
+    - 3,5: más **9.00** · menos **1.07**
 - **Goles del visitante:**
-    - 0,5: más **1.40** · menos **2.75**
-    - 1,5: más **3.00** · menos **1.36**
-    - 2,5: más **8.00** · menos **1.08**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
     - 9: más **1.82** · menos **1.98**
     - 9,5: más **2.00** · menos **1.73**
@@ -36,9 +36,9 @@ _Actualizadas: 05/12 21:26_
 - **1X2 descanso:** 1 **2.40**  ·  X **2.30**  ·  2 **4.33**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
-    - 1,5: más **1.91** · menos **1.80**
+    - 1,5: más **2.00** · menos **1.73**
     - 2,5: más **4.00** · menos **1.22**
-    - 3,5: más **10.00** · menos **1.06**
+    - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
 - **To Win Either Half:** 1 **1.44**  ·  2 **2.38**
@@ -50,7 +50,7 @@ _Actualizadas: 05/12 21:26_
     - 5,5: más **2.20** · menos **1.62**
 - **Away Corners Over/Under:**
     - 3,5: más **1.73** · menos **2.00**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
 
 ## Estadísticas de equipo
 | | União de Leiria (total) | União de Leiria en casa | Chaves (total) | Chaves fuera |

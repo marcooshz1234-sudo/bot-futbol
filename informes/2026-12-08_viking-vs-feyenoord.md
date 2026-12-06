@@ -1,10 +1,10 @@
 # Viking – Feyenoord
 **Champions League** · League Stage - 6 · 08/12/2026 18:45 (hora España) · Lyse Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:27_
+_Actualizadas: 06/12 04:12_
 
 - **1X2:** 1 **2.50**  ·  X **4.00**  ·  2 **2.35**
 - **Doble oportunidad:** 1X **1.57**  ·  12 **1.22**  ·  X2 **1.50**
@@ -105,7 +105,8 @@ _Actualizadas: 05/12 21:27_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Viking:** S. Bjorshol (baja, Knee Injury); H. Falchener (baja, Red Card); K. Frimpong (baja, Off the Roster); M. Roseth (baja, Knee Injury); N. D'Agostino (duda, Knee Injury)
+**Feyenoord:** T. Beelen (baja, Broken Leg); J. Bos (baja, Knee Injury); B. Nieuwkoop (baja, Knee Injury); J. St. Juste (baja, Leg Injury); T. Wessels (baja, Knee Injury); G. Zechiel (baja, Knee Injury)
 
 ## Enfrentamientos directos recientes
 _Sin precedentes recientes._

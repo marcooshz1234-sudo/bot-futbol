@@ -1,12 +1,12 @@
 # Torreense – Sporting CP B
 **Segunda Liga** · Regular Season - 13 · 06/12/2026 19:00 (hora España) · Estadio Manuel Marques
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:26_
+_Actualizadas: 06/12 04:11_
 
-- **1X2:** 1 **2.20**  ·  X **3.10**  ·  2 **3.00**
+- **1X2:** 1 **2.25**  ·  X **3.10**  ·  2 **2.90**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.33**  ·  X2 **1.57**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.91**
 - **Goles más/menos:**
@@ -42,7 +42,7 @@ _Actualizadas: 05/12 21:26_
 - **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
 - **To Win Either Half:** 1 **1.73**  ·  2 **2.00**
 - **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **4.50**
-- **Win Both Halves:** 1 **8.00**  ·  2 **13.00**
+- **Win Both Halves:** 1 **8.00**  ·  2 **11.00**
 - **Results/Both Teams Score:** Home/Yes **4.75**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.50**  ·  Home/No **3.75**  ·  Draw/No **9.00**  ·  Away/No **5.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.25**
 - **Home Corners Over/Under:**

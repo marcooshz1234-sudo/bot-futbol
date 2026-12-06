@@ -1,104 +1,104 @@
 {
- "generado": "2026-12-05 21:30",
- "partidos": 3099,
+ "generado": "2026-12-06 04:14",
+ "partidos": 3110,
  "global": {
-  "n": 54329,
-  "frec_media": 0.7481,
+  "n": 54826,
+  "frec_media": 0.748,
   "real": 0.707,
-  "pendiente": 0.6844
+  "pendiente": 0.6864
  },
  "tipos": {
   "goles": {
-   "n": 11890,
+   "n": 11988,
    "frec_media": 0.7514,
-   "real": 0.7173,
-   "pendiente": 0.6257
+   "real": 0.7161,
+   "pendiente": 0.6359
   },
   "resultado": {
-   "n": 3361,
-   "frec_media": 0.6943,
-   "real": 0.6668,
-   "pendiente": 0.6619
+   "n": 3387,
+   "frec_media": 0.6941,
+   "real": 0.6667,
+   "pendiente": 0.6692
   },
   "tarjetas": {
-   "n": 5883,
-   "frec_media": 0.8046,
-   "real": 0.7979,
-   "pendiente": 0.7152
+   "n": 5932,
+   "frec_media": 0.8045,
+   "real": 0.798,
+   "pendiente": 0.7227
   },
   "tiros a puerta": {
-   "n": 7675,
-   "frec_media": 0.7553,
-   "real": 0.7403,
-   "pendiente": 0.6031
+   "n": 7750,
+   "frec_media": 0.7552,
+   "real": 0.7405,
+   "pendiente": 0.6068
   },
   "corners": {
-   "n": 6956,
+   "n": 7011,
    "frec_media": 0.7198,
-   "real": 0.6698,
-   "pendiente": 0.7194
+   "real": 0.6712,
+   "pendiente": 0.7202
   },
   "jugador:faltas_c": {
-   "n": 5670,
-   "frec_media": 0.7434,
-   "real": 0.6296,
-   "pendiente": 0.409
+   "n": 5728,
+   "frec_media": 0.7432,
+   "real": 0.6294,
+   "pendiente": 0.4016
   },
   "faltas": {
-   "n": 5392,
-   "frec_media": 0.7545,
-   "real": 0.7448,
-   "pendiente": 0.8083
+   "n": 5448,
+   "frec_media": 0.7546,
+   "real": 0.7445,
+   "pendiente": 0.8045
   },
   "paradas": {
-   "n": 3331,
-   "frec_media": 0.758,
-   "real": 0.7409,
-   "pendiente": 0.5909
+   "n": 3363,
+   "frec_media": 0.7579,
+   "real": 0.7407,
+   "pendiente": 0.5915
   },
   "jugador:a_puerta": {
-   "n": 1533,
+   "n": 1551,
    "frec_media": 0.7228,
-   "real": 0.5545,
-   "pendiente": 0.4162
+   "real": 0.5564,
+   "pendiente": 0.4324
   },
   "jugador:tiros": {
-   "n": 1562,
-   "frec_media": 0.7261,
-   "real": 0.6114,
-   "pendiente": 0.5494
+   "n": 1584,
+   "frec_media": 0.7256,
+   "real": 0.6124,
+   "pendiente": 0.5343
   },
   "fueras de juego": {
-   "n": 1076,
-   "frec_media": 0.7334,
-   "real": 0.6933,
-   "pendiente": 0.8464
+   "n": 1084,
+   "frec_media": 0.7336,
+   "real": 0.6956,
+   "pendiente": 0.8461
   }
  },
  "mercados": {
   "Goals Over/Under - Second Half|Over 0.5": {
-   "n": 1525,
-   "frec_media": 0.8153,
-   "real": 0.8111,
-   "pendiente": 0.0066
+   "n": 1536,
+   "frec_media": 0.8155,
+   "real": 0.8092,
+   "pendiente": 0.0052
   },
   "Total - Away|Over 0.5": {
-   "n": 1434,
-   "frec_media": 0.7706,
-   "real": 0.7113,
-   "pendiente": 0.4777
+   "n": 1444,
+   "frec_media": 0.7705,
+   "real": 0.7119,
+   "pendiente": 0.4837
   },
   "To Win Either Half|Away": {
-   "n": 562,
+   "n": 563,
    "frec_media": 0.6809,
-   "real": 0.5552,
-   "pendiente": 0.3522
+   "real": 0.556,
+   "pendiente": 0.3551
   },
   "Double Chance|Draw/Away": {
-   "n": 1000,
-   "frec_media": 0.7109,
-   "real": 0.631,
-   "pendiente": 0.5106
+   "n": 1005,
+   "frec_media": 0.7105,
+   "real": 0.6318,
+   "pendiente": 0.5027
   },
   "Match Winner|Away": {
    "n": 178,
@@ -107,117 +107,117 @@
    "pendiente": 0.5475
   },
   "Cards Over/Under|Over 2.5": {
-   "n": 1113,
+   "n": 1122,
    "frec_media": 0.7956,
-   "real": 0.8005,
-   "pendiente": 0.3559
+   "real": 0.7995,
+   "pendiente": 0.3836
   },
   "Cards Over/Under|Over 3.5": {
-   "n": 591,
-   "frec_media": 0.7261,
-   "real": 0.6853,
-   "pendiente": 0.9396
+   "n": 596,
+   "frec_media": 0.7258,
+   "real": 0.6862,
+   "pendiente": 0.9446
   },
   "Home Team Total Cards|Over 0.5": {
-   "n": 1248,
-   "frec_media": 0.887,
-   "real": 0.883,
-   "pendiente": 0.3497
+   "n": 1259,
+   "frec_media": 0.8868,
+   "real": 0.8824,
+   "pendiente": 0.3698
   },
   "Home Team Total Cards|Over 1.5": {
-   "n": 754,
-   "frec_media": 0.7214,
-   "real": 0.6605,
-   "pendiente": 0.3219
+   "n": 761,
+   "frec_media": 0.7211,
+   "real": 0.661,
+   "pendiente": 0.3387
   },
   "Away Team Total Cards|Over 0.5": {
-   "n": 1249,
-   "frec_media": 0.8838,
-   "real": 0.8975,
-   "pendiente": 0.3105
+   "n": 1260,
+   "frec_media": 0.8837,
+   "real": 0.8984,
+   "pendiente": 0.3058
   },
   "Away Team Total Cards|Over 1.5": {
-   "n": 737,
-   "frec_media": 0.7195,
-   "real": 0.7368,
-   "pendiente": 0.5609
+   "n": 742,
+   "frec_media": 0.7198,
+   "real": 0.7372,
+   "pendiente": 0.5752
   },
   "Both Teams to Receive a Card|Yes": {
-   "n": 1153,
-   "frec_media": 0.8069,
-   "real": 0.8049,
-   "pendiente": 0.4081
+   "n": 1162,
+   "frec_media": 0.807,
+   "real": 0.8055,
+   "pendiente": 0.4079
   },
   "Away Total ShotOnGoal|Over 2.5": {
-   "n": 1159,
-   "frec_media": 0.8045,
-   "real": 0.7343,
-   "pendiente": 0.532
+   "n": 1170,
+   "frec_media": 0.8039,
+   "real": 0.7342,
+   "pendiente": 0.5362
   },
   "Goals Over/Under|Over 1.5": {
-   "n": 1481,
-   "frec_media": 0.7905,
-   "real": 0.7893,
+   "n": 1491,
+   "frec_media": 0.7908,
+   "real": 0.7881,
    "pendiente": 0.0
   },
   "Goals Over/Under First Half|Over 0.5": {
-   "n": 1368,
+   "n": 1379,
    "frec_media": 0.7463,
-   "real": 0.739,
-   "pendiente": 0.1237
+   "real": 0.7389,
+   "pendiente": 0.1422
   },
   "Total - Home|Over 0.5": {
-   "n": 1412,
-   "frec_media": 0.7664,
-   "real": 0.8137,
-   "pendiente": 0.2417
+   "n": 1423,
+   "frec_media": 0.7667,
+   "real": 0.8117,
+   "pendiente": 0.2276
   },
   "Double Chance|Home/Draw": {
-   "n": 943,
-   "frec_media": 0.7088,
-   "real": 0.7603,
-   "pendiente": 0.7309
+   "n": 953,
+   "frec_media": 0.7089,
+   "real": 0.7597,
+   "pendiente": 0.7394
   },
   "To Win Either Half|Home": {
-   "n": 517,
-   "frec_media": 0.6754,
-   "real": 0.735,
-   "pendiente": 0.8322
+   "n": 524,
+   "frec_media": 0.6753,
+   "real": 0.7309,
+   "pendiente": 0.8597
   },
   "Goals Over/Under|Over 2.5": {
-   "n": 733,
+   "n": 739,
    "frec_media": 0.6919,
-   "real": 0.603,
-   "pendiente": 0.4941
+   "real": 0.6008,
+   "pendiente": 0.5245
   },
   "Both Teams Score|Yes": {
-   "n": 666,
-   "frec_media": 0.6737,
-   "real": 0.5736,
+   "n": 673,
+   "frec_media": 0.6734,
+   "real": 0.5721,
    "pendiente": 0.0
   },
   "Total - Home|Over 1.5": {
-   "n": 203,
-   "frec_media": 0.6638,
-   "real": 0.6207,
+   "n": 208,
+   "frec_media": 0.6628,
+   "real": 0.6154,
    "pendiente": 0.0
   },
   "Home Team Score a Goal (2nd Half)|Yes": {
-   "n": 610,
-   "frec_media": 0.6795,
-   "real": 0.6148,
-   "pendiente": 0.3385
+   "n": 619,
+   "frec_media": 0.6797,
+   "real": 0.6123,
+   "pendiente": 0.3902
   },
   "Away Team Score a Goal (2nd Half)|Yes": {
-   "n": 649,
-   "frec_media": 0.6781,
-   "real": 0.5532,
-   "pendiente": 0.1108
+   "n": 652,
+   "frec_media": 0.6779,
+   "real": 0.5521,
+   "pendiente": 0.1416
   },
   "Goals Over/Under - Second Half|Over 1.5": {
-   "n": 401,
-   "frec_media": 0.6744,
-   "real": 0.5362,
+   "n": 407,
+   "frec_media": 0.6737,
+   "real": 0.5332,
    "pendiente": 1.0
   },
   "Total - Away|Over 1.5": {
@@ -227,58 +227,58 @@
    "pendiente": 0.9938
   },
   "Corners Over Under|Over 7.5": {
-   "n": 1075,
-   "frec_media": 0.7536,
-   "real": 0.746,
-   "pendiente": 0.2213
+   "n": 1083,
+   "frec_media": 0.7534,
+   "real": 0.7479,
+   "pendiente": 0.2164
   },
   "Corners Over Under|Over 8.5": {
-   "n": 682,
-   "frec_media": 0.6969,
-   "real": 0.6217,
-   "pendiente": 0.3274
+   "n": 687,
+   "frec_media": 0.6971,
+   "real": 0.6245,
+   "pendiente": 0.3379
   },
   "Home Corners Over/Under|Over 3.5": {
-   "n": 764,
-   "frec_media": 0.713,
-   "real": 0.7513,
-   "pendiente": 0.7143
+   "n": 772,
+   "frec_media": 0.7129,
+   "real": 0.7526,
+   "pendiente": 0.7201
   },
   "Home Corners Over/Under|Over 4.5": {
-   "n": 318,
-   "frec_media": 0.6703,
-   "real": 0.6478,
+   "n": 320,
+   "frec_media": 0.67,
+   "real": 0.65,
    "pendiente": 1.0
   },
   "Away Corners Over/Under|Over 2.5": {
-   "n": 1173,
-   "frec_media": 0.8025,
-   "real": 0.7613,
-   "pendiente": 0.6173
+   "n": 1181,
+   "frec_media": 0.8026,
+   "real": 0.7621,
+   "pendiente": 0.6252
   },
   "Total ShotOnGoal|Over 6.5": {
-   "n": 1182,
-   "frec_media": 0.816,
-   "real": 0.8223,
-   "pendiente": 0.3507
+   "n": 1192,
+   "frec_media": 0.8161,
+   "real": 0.823,
+   "pendiente": 0.366
   },
   "Total ShotOnGoal|Over 7.5": {
-   "n": 992,
-   "frec_media": 0.7435,
-   "real": 0.7389,
-   "pendiente": 0.2996
+   "n": 1001,
+   "frec_media": 0.7436,
+   "real": 0.7393,
+   "pendiente": 0.3061
   },
   "Home Total ShotOnGoal|Over 2.5": {
-   "n": 1138,
-   "frec_media": 0.7966,
-   "real": 0.8664,
-   "pendiente": 0.3277
+   "n": 1149,
+   "frec_media": 0.7969,
+   "real": 0.8677,
+   "pendiente": 0.3302
   },
   "Away Total ShotOnGoal|Over 3.5": {
-   "n": 835,
-   "frec_media": 0.7248,
-   "real": 0.6228,
-   "pendiente": 0.8519
+   "n": 842,
+   "frec_media": 0.7245,
+   "real": 0.6211,
+   "pendiente": 0.8396
   },
   "ShotOnTarget 1x2|Away": {
    "n": 232,
@@ -287,40 +287,40 @@
    "pendiente": 0.5554
   },
   "Corners 1x2|Home": {
-   "n": 209,
-   "frec_media": 0.6641,
+   "n": 212,
+   "frec_media": 0.6638,
    "real": 0.6651,
    "pendiente": 1.0
   },
   "Home Total ShotOnGoal|Over 3.5": {
-   "n": 765,
-   "frec_media": 0.7215,
-   "real": 0.8013,
-   "pendiente": 0.1804
+   "n": 774,
+   "frec_media": 0.7212,
+   "real": 0.8023,
+   "pendiente": 0.1836
   },
   "jugador:faltas_c:1": {
-   "n": 5022,
-   "frec_media": 0.7521,
-   "real": 0.6591,
-   "pendiente": 0.3075
+   "n": 5076,
+   "frec_media": 0.7518,
+   "real": 0.6586,
+   "pendiente": 0.3013
   },
   "Away Corners Over/Under|Over 3.5": {
-   "n": 807,
+   "n": 812,
    "frec_media": 0.7132,
-   "real": 0.6357,
-   "pendiente": 0.6482
+   "real": 0.6367,
+   "pendiente": 0.6458
   },
   "Away Corners Over/Under|Over 4.5": {
-   "n": 342,
-   "frec_media": 0.6688,
-   "real": 0.5234,
-   "pendiente": 0.5344
+   "n": 346,
+   "frec_media": 0.6687,
+   "real": 0.5202,
+   "pendiente": 0.6268
   },
   "Total Corners (1st Half)|Over 3.5": {
-   "n": 805,
-   "frec_media": 0.704,
-   "real": 0.6398,
-   "pendiente": 0.255
+   "n": 814,
+   "frec_media": 0.7036,
+   "real": 0.6425,
+   "pendiente": 0.2399
   },
   "Total Corners (1st Half)|Over 4.5": {
    "n": 203,
@@ -335,142 +335,142 @@
    "pendiente": 1.0
   },
   "Cards Over/Under|Over 4.5": {
-   "n": 191,
-   "frec_media": 0.6999,
-   "real": 0.7016,
-   "pendiente": 0.4695
+   "n": 192,
+   "frec_media": 0.7002,
+   "real": 0.7031,
+   "pendiente": 0.4797
   },
   "Away Total ShotOnGoal|Over 4.5": {
-   "n": 322,
-   "frec_media": 0.6797,
-   "real": 0.5652,
-   "pendiente": 0.168
+   "n": 324,
+   "frec_media": 0.6795,
+   "real": 0.5648,
+   "pendiente": 0.142
   },
   "Fouls. Total|Over 19.5": {
-   "n": 1056,
+   "n": 1067,
    "frec_media": 0.7997,
-   "real": 0.8049,
-   "pendiente": 0.6683
+   "real": 0.8051,
+   "pendiente": 0.6803
   },
   "Fouls. Total|Over 21.5": {
-   "n": 721,
-   "frec_media": 0.7467,
-   "real": 0.7406,
-   "pendiente": 0.8828
+   "n": 728,
+   "frec_media": 0.7472,
+   "real": 0.7418,
+   "pendiente": 0.8775
   },
   "Fouls. Total|Over 23.5": {
-   "n": 344,
-   "frec_media": 0.7118,
-   "real": 0.6919,
-   "pendiente": 0.9659
+   "n": 349,
+   "frec_media": 0.7117,
+   "real": 0.6877,
+   "pendiente": 0.9165
   },
   "Fouls. Home Total|Over 9.5": {
-   "n": 964,
-   "frec_media": 0.7599,
-   "real": 0.7324,
-   "pendiente": 0.8897
+   "n": 973,
+   "frec_media": 0.7602,
+   "real": 0.7338,
+   "pendiente": 0.874
   },
   "Fouls. Away Total|Over 9.5": {
-   "n": 962,
+   "n": 971,
    "frec_media": 0.7617,
-   "real": 0.7588,
-   "pendiente": 0.8142
+   "real": 0.759,
+   "pendiente": 0.806
   },
   "Fouls. Away Total|Over 10.5": {
-   "n": 671,
-   "frec_media": 0.7257,
-   "real": 0.7273,
-   "pendiente": 0.5934
+   "n": 679,
+   "frec_media": 0.7254,
+   "real": 0.7246,
+   "pendiente": 0.604
   },
   "Saves O/U Home|Over 1.5": {
-   "n": 1080,
+   "n": 1089,
    "frec_media": 0.7986,
-   "real": 0.7417,
-   "pendiente": 0.4572
+   "real": 0.7401,
+   "pendiente": 0.4703
   },
   "Saves O/U Home|Over 2.5": {
-   "n": 562,
-   "frec_media": 0.6974,
-   "real": 0.5819,
-   "pendiente": 0.7753
+   "n": 567,
+   "frec_media": 0.697,
+   "real": 0.5802,
+   "pendiente": 0.7998
   },
   "Saves O/U Away|Over 1.5": {
-   "n": 1075,
+   "n": 1086,
    "frec_media": 0.7865,
-   "real": 0.8419,
-   "pendiente": 0.2149
+   "real": 0.8435,
+   "pendiente": 0.2127
   },
   "Fouls. Home Total|Over 10.5": {
-   "n": 674,
-   "frec_media": 0.7246,
-   "real": 0.6973,
-   "pendiente": 0.715
+   "n": 681,
+   "frec_media": 0.725,
+   "real": 0.696,
+   "pendiente": 0.6912
   },
   "jugador:faltas_c:2": {
-   "n": 648,
-   "frec_media": 0.6764,
-   "real": 0.4012,
+   "n": 652,
+   "frec_media": 0.6762,
+   "real": 0.4018,
    "pendiente": 0.0
   },
   "jugador:a_puerta:1": {
-   "n": 1533,
+   "n": 1551,
    "frec_media": 0.7228,
-   "real": 0.5545,
-   "pendiente": 0.4162
+   "real": 0.5564,
+   "pendiente": 0.4324
   },
   "jugador:tiros:2": {
-   "n": 1294,
-   "frec_media": 0.733,
-   "real": 0.6314,
-   "pendiente": 0.4425
+   "n": 1312,
+   "frec_media": 0.7324,
+   "real": 0.6319,
+   "pendiente": 0.4278
   },
   "ShotOnTarget 1x2|Home": {
-   "n": 193,
-   "frec_media": 0.6736,
-   "real": 0.7254,
-   "pendiente": 0.0047
+   "n": 197,
+   "frec_media": 0.6731,
+   "real": 0.7259,
+   "pendiente": 0.0025
   },
   "Offsides Total|Over 2.5": {
-   "n": 804,
-   "frec_media": 0.7489,
-   "real": 0.7139,
-   "pendiente": 0.751
+   "n": 810,
+   "frec_media": 0.7493,
+   "real": 0.716,
+   "pendiente": 0.755
   },
   "Saves O/U Away|Over 2.5": {
-   "n": 519,
-   "frec_media": 0.6958,
-   "real": 0.7264,
-   "pendiente": 0.2308
+   "n": 526,
+   "frec_media": 0.6954,
+   "real": 0.7262,
+   "pendiente": 0.1741
   },
   "jugador:tiros:3": {
-   "n": 268,
+   "n": 272,
    "frec_media": 0.6929,
-   "real": 0.5149,
-   "pendiente": 0.9143
+   "real": 0.5184,
+   "pendiente": 0.9061
   },
   "Corners Over Under|Over 9.5": {
-   "n": 283,
-   "frec_media": 0.6601,
-   "real": 0.5477,
+   "n": 286,
+   "frec_media": 0.6604,
+   "real": 0.5524,
    "pendiente": 0.0
   },
   "Total ShotOnGoal|Over 8.5": {
-   "n": 579,
-   "frec_media": 0.7003,
-   "real": 0.6477,
-   "pendiente": 0.0526
+   "n": 585,
+   "frec_media": 0.7,
+   "real": 0.6462,
+   "pendiente": 0.0369
   },
   "Match Winner|Home": {
-   "n": 161,
-   "frec_media": 0.6531,
-   "real": 0.6957,
+   "n": 164,
+   "frec_media": 0.6527,
+   "real": 0.6951,
    "pendiente": 1.0
   },
   "Home Total ShotOnGoal|Over 4.5": {
-   "n": 278,
-   "frec_media": 0.6845,
-   "real": 0.6871,
-   "pendiente": 0.4966
+   "n": 284,
+   "frec_media": 0.6833,
+   "real": 0.6866,
+   "pendiente": 0.4724
   },
   "Saves O/U Away|Over 3.5": {
    "n": 95,
@@ -485,108 +485,108 @@
    "pendiente": 1.0
   },
   "Offsides Total|Over 3.5": {
-   "n": 272,
-   "frec_media": 0.6873,
-   "real": 0.6324,
+   "n": 274,
+   "frec_media": 0.6872,
+   "real": 0.635,
    "pendiente": 1.0
   }
  },
  "contexto": {
   "total_abismo_medio": {
-   "n": 4765,
-   "residuo": -0.0026
+   "n": 4829,
+   "residuo": -0.0019
   },
   "peor_abismo_medio": {
-   "n": 1976,
-   "residuo": -0.0465
+   "n": 1999,
+   "residuo": -0.0476
   },
   "mejor_abismo_medio": {
-   "n": 3292,
-   "residuo": 0.0422
+   "n": 3337,
+   "residuo": 0.0427
   },
   "total_lejos_abajo": {
    "n": 1791,
-   "residuo": 0.0161
+   "residuo": 0.016
   },
   "peor_lejos_abajo": {
    "n": 828,
-   "residuo": -0.0087
+   "residuo": -0.0088
   },
   "mejor_lejos_abajo": {
    "n": 1144,
-   "residuo": 0.0135
+   "residuo": 0.0136
   },
   "total_igualado_arriba": {
-   "n": 1631,
-   "residuo": 0.0269
+   "n": 1674,
+   "residuo": 0.0311
   },
   "mejor_igualado_arriba": {
-   "n": 1031,
-   "residuo": 0.0219
+   "n": 1057,
+   "residuo": 0.0212
   },
   "peor_igualado_arriba": {
-   "n": 826,
-   "residuo": 0.021
+   "n": 859,
+   "residuo": 0.0219
   },
   "total_lejos_medio": {
-   "n": 3524,
-   "residuo": -0.0142
-  },
-  "mejor_lejos_medio": {
-   "n": 2307,
-   "residuo": 0.0068
-  },
-  "peor_lejos_medio": {
-   "n": 1726,
-   "residuo": -0.022
-  },
-  "total_igualado_medio": {
-   "n": 2483,
-   "residuo": 0.0048
-  },
-  "mejor_igualado_medio": {
-   "n": 1492,
+   "n": 3565,
    "residuo": -0.0157
   },
+  "mejor_lejos_medio": {
+   "n": 2334,
+   "residuo": 0.0047
+  },
+  "peor_lejos_medio": {
+   "n": 1751,
+   "residuo": -0.021
+  },
+  "total_igualado_medio": {
+   "n": 2521,
+   "residuo": 0.0042
+  },
+  "mejor_igualado_medio": {
+   "n": 1512,
+   "residuo": -0.0139
+  },
   "peor_igualado_medio": {
-   "n": 1375,
-   "residuo": -0.0043
+   "n": 1395,
+   "residuo": -0.0033
   },
   "total_igualado_abajo": {
-   "n": 2170,
-   "residuo": 0.0025
+   "n": 2188,
+   "residuo": 0.0008
   },
   "peor_igualado_abajo": {
-   "n": 1029,
-   "residuo": -0.022
+   "n": 1040,
+   "residuo": -0.0233
   },
   "mejor_igualado_abajo": {
-   "n": 1191,
-   "residuo": 0.0013
+   "n": 1200,
+   "residuo": 0.0019
   },
   "total_abismo_arriba": {
    "n": 69,
-   "residuo": 0.0055
+   "residuo": 0.0053
   },
   "total_abismo_abajo": {
-   "n": 245,
-   "residuo": 0.0346
+   "n": 269,
+   "residuo": 0.026
   },
   "mejor_abismo_abajo": {
-   "n": 161,
-   "residuo": -0.0524
+   "n": 178,
+   "residuo": -0.0517
   },
   "peor_abismo_abajo": {
-   "n": 102,
-   "residuo": 0.0527
+   "n": 115,
+   "residuo": 0.041
   },
   "total_lejos_arriba": {
    "n": 962,
-   "residuo": -0.0064
+   "residuo": -0.0063
   },
   "peor_lejos_arriba": {
    "n": 522,
-   "residuo": 0.0069
+   "residuo": 0.0066
   },
   "mejor_lejos_arriba": {
    "n": 616,
@@ -595,516 +595,520 @@
  },
  "contexto_tipo": {
   "goles|total_abismo_medio": {
-   "n": 1178,
-   "residuo": -0.0124
+   "n": 1196,
+   "residuo": -0.0119
   },
   "goles|peor_abismo_medio": {
-   "n": 225,
-   "residuo": -0.175
+   "n": 229,
+   "residuo": -0.1735
   },
   "goles|mejor_abismo_medio": {
-   "n": 496,
-   "residuo": 0.0828
+   "n": 504,
+   "residuo": 0.0833
   },
   "resultado|mejor_abismo_medio": {
-   "n": 546,
-   "residuo": 0.0901
+   "n": 554,
+   "residuo": 0.0907
   },
   "corners|total_abismo_medio": {
-   "n": 669,
-   "residuo": 0.0278
+   "n": 672,
+   "residuo": 0.0257
   },
   "corners|mejor_abismo_medio": {
-   "n": 383,
-   "residuo": 0.076
+   "n": 386,
+   "residuo": 0.0743
   },
   "tarjetas|peor_abismo_medio": {
-   "n": 382,
-   "residuo": 0.038
+   "n": 386,
+   "residuo": 0.0386
   },
   "tarjetas|mejor_abismo_medio": {
-   "n": 333,
-   "residuo": -0.0269
+   "n": 338,
+   "residuo": -0.0264
   },
   "tiros a puerta|total_abismo_medio": {
-   "n": 626,
-   "residuo": -0.0131
+   "n": 635,
+   "residuo": -0.0111
   },
   "tiros a puerta|mejor_abismo_medio": {
-   "n": 528,
-   "residuo": 0.0356
+   "n": 537,
+   "residuo": 0.0367
   },
   "faltas|total_abismo_medio": {
-   "n": 1047,
-   "residuo": -0.0197
+   "n": 1066,
+   "residuo": -0.0174
   },
   "fueras de juego|total_abismo_medio": {
-   "n": 244,
-   "residuo": 0.014
+   "n": 247,
+   "residuo": 0.0156
   },
   "paradas|total_abismo_medio": {
-   "n": 662,
-   "residuo": 0.0171
+   "n": 671,
+   "residuo": 0.0161
   },
   "jugador:faltas_c|peor_abismo_medio": {
-   "n": 540,
-   "residuo": 0.0081
+   "n": 547,
+   "residuo": 0.0054
   },
   "jugador:a_puerta|mejor_abismo_medio": {
-   "n": 194,
-   "residuo": 0.0484
+   "n": 197,
+   "residuo": 0.0472
   },
   "jugador:faltas_c|mejor_abismo_medio": {
-   "n": 613,
-   "residuo": -0.0285
+   "n": 620,
+   "residuo": -0.0269
   },
   "tarjetas|total_abismo_medio": {
-   "n": 339,
-   "residuo": -0.0063
+   "n": 342,
+   "residuo": -0.004
   },
   "tiros a puerta|peor_abismo_medio": {
-   "n": 309,
-   "residuo": -0.1432
+   "n": 313,
+   "residuo": -0.1405
   },
   "goles|total_lejos_abajo": {
    "n": 445,
-   "residuo": 0.0256
+   "residuo": 0.0266
   },
   "goles|peor_lejos_abajo": {
    "n": 110,
-   "residuo": 0.0098
+   "residuo": 0.011
   },
   "goles|mejor_lejos_abajo": {
    "n": 173,
-   "residuo": 0.002
+   "residuo": 0.0035
   },
   "resultado|mejor_lejos_abajo": {
    "n": 152,
-   "residuo": -0.0511
+   "residuo": -0.0506
   },
   "corners|total_lejos_abajo": {
    "n": 259,
-   "residuo": 0.014
+   "residuo": 0.0118
   },
   "corners|peor_lejos_abajo": {
    "n": 130,
-   "residuo": -0.0678
+   "residuo": -0.0688
   },
   "corners|mejor_lejos_abajo": {
    "n": 145,
-   "residuo": 0.0571
+   "residuo": 0.0568
   },
   "tarjetas|total_lejos_abajo": {
    "n": 124,
-   "residuo": -0.0028
+   "residuo": -0.003
   },
   "tarjetas|peor_lejos_abajo": {
    "n": 139,
-   "residuo": -0.0186
+   "residuo": -0.0188
   },
   "tarjetas|mejor_lejos_abajo": {
    "n": 134,
-   "residuo": -0.0073
+   "residuo": -0.0076
   },
   "tiros a puerta|total_lejos_abajo": {
    "n": 226,
-   "residuo": 0.0552
+   "residuo": 0.0551
   },
   "tiros a puerta|peor_lejos_abajo": {
    "n": 146,
-   "residuo": 0.027
+   "residuo": 0.0266
   },
   "tiros a puerta|mejor_lejos_abajo": {
    "n": 188,
-   "residuo": 0.0861
+   "residuo": 0.0859
   },
   "faltas|total_lejos_abajo": {
    "n": 400,
-   "residuo": -0.0162
+   "residuo": -0.0158
   },
   "paradas|total_lejos_abajo": {
    "n": 245,
-   "residuo": 0.0259
+   "residuo": 0.0261
   },
   "jugador:faltas_c|peor_lejos_abajo": {
    "n": 190,
-   "residuo": 0.0406
+   "residuo": 0.0408
   },
   "jugador:faltas_c|mejor_lejos_abajo": {
    "n": 223,
-   "residuo": -0.0181
+   "residuo": -0.0177
   },
   "jugador:a_puerta|mejor_lejos_abajo": {
    "n": 67,
-   "residuo": -0.002
+   "residuo": -0.0039
   },
   "goles|total_igualado_arriba": {
-   "n": 427,
-   "residuo": 0.0104
+   "n": 441,
+   "residuo": 0.0168
   },
   "goles|mejor_igualado_arriba": {
-   "n": 146,
-   "residuo": -0.0063
-  },
-  "goles|peor_igualado_arriba": {
-   "n": 114,
-   "residuo": 0.0075
-  },
-  "resultado|mejor_igualado_arriba": {
-   "n": 114,
-   "residuo": -0.0179
-  },
-  "corners|total_igualado_arriba": {
-   "n": 227,
-   "residuo": -0.0161
-  },
-  "corners|peor_igualado_arriba": {
-   "n": 103,
-   "residuo": -0.0069
-  },
-  "tiros a puerta|total_igualado_arriba": {
-   "n": 221,
-   "residuo": 0.03
-  },
-  "tiros a puerta|mejor_igualado_arriba": {
-   "n": 171,
-   "residuo": 0.0386
-  },
-  "tiros a puerta|peor_igualado_arriba": {
-   "n": 136,
-   "residuo": 0.06
-  },
-  "faltas|total_igualado_arriba": {
-   "n": 335,
-   "residuo": 0.0553
-  },
-  "fueras de juego|total_igualado_arriba": {
-   "n": 85,
-   "residuo": 0.0493
-  },
-  "paradas|total_igualado_arriba": {
-   "n": 233,
-   "residuo": 0.0436
-  },
-  "jugador:faltas_c|mejor_igualado_arriba": {
-   "n": 185,
-   "residuo": 0.0429
-  },
-  "jugador:faltas_c|peor_igualado_arriba": {
-   "n": 183,
-   "residuo": 0.0463
-  },
-  "jugador:a_puerta|peor_igualado_arriba": {
-   "n": 61,
-   "residuo": 0.0445
-  },
-  "goles|total_lejos_medio": {
-   "n": 893,
+   "n": 148,
    "residuo": -0.0012
   },
-  "goles|mejor_lejos_medio": {
-   "n": 329,
-   "residuo": 0.0137
+  "goles|peor_igualado_arriba": {
+   "n": 119,
+   "residuo": 0.0124
   },
-  "goles|peor_lejos_medio": {
-   "n": 205,
-   "residuo": -0.0591
+  "resultado|mejor_igualado_arriba": {
+   "n": 116,
+   "residuo": -0.0099
   },
-  "resultado|mejor_lejos_medio": {
-   "n": 290,
-   "residuo": 0.0036
+  "resultado|peor_igualado_arriba": {
+   "n": 50,
+   "residuo": -0.0732
   },
-  "corners|total_lejos_medio": {
-   "n": 489,
-   "residuo": -0.0049
+  "corners|total_igualado_arriba": {
+   "n": 232,
+   "residuo": -0.0105
   },
-  "corners|peor_lejos_medio": {
-   "n": 223,
-   "residuo": -0.087
-  },
-  "tarjetas|mejor_lejos_medio": {
-   "n": 262,
-   "residuo": -0.0316
-  },
-  "tarjetas|peor_lejos_medio": {
-   "n": 272,
-   "residuo": 0.0512
-  },
-  "tiros a puerta|total_lejos_medio": {
-   "n": 437,
-   "residuo": -0.0546
-  },
-  "tiros a puerta|mejor_lejos_medio": {
-   "n": 367,
+  "corners|peor_igualado_arriba": {
+   "n": 104,
    "residuo": -0.0047
   },
+  "tiros a puerta|total_igualado_arriba": {
+   "n": 228,
+   "residuo": 0.0368
+  },
+  "tiros a puerta|mejor_igualado_arriba": {
+   "n": 175,
+   "residuo": 0.0339
+  },
+  "tiros a puerta|peor_igualado_arriba": {
+   "n": 141,
+   "residuo": 0.0645
+  },
+  "faltas|total_igualado_arriba": {
+   "n": 342,
+   "residuo": 0.0614
+  },
+  "fueras de juego|total_igualado_arriba": {
+   "n": 86,
+   "residuo": 0.0509
+  },
+  "paradas|total_igualado_arriba": {
+   "n": 238,
+   "residuo": 0.044
+  },
+  "jugador:faltas_c|mejor_igualado_arriba": {
+   "n": 192,
+   "residuo": 0.039
+  },
+  "jugador:faltas_c|peor_igualado_arriba": {
+   "n": 193,
+   "residuo": 0.0493
+  },
+  "jugador:a_puerta|peor_igualado_arriba": {
+   "n": 62,
+   "residuo": 0.0483
+  },
+  "goles|total_lejos_medio": {
+   "n": 902,
+   "residuo": -0.0062
+  },
+  "goles|mejor_lejos_medio": {
+   "n": 334,
+   "residuo": 0.0043
+  },
+  "goles|peor_lejos_medio": {
+   "n": 207,
+   "residuo": -0.059
+  },
+  "resultado|mejor_lejos_medio": {
+   "n": 293,
+   "residuo": -0.0006
+  },
+  "corners|total_lejos_medio": {
+   "n": 497,
+   "residuo": -0.0015
+  },
+  "corners|peor_lejos_medio": {
+   "n": 229,
+   "residuo": -0.0859
+  },
+  "tarjetas|mejor_lejos_medio": {
+   "n": 264,
+   "residuo": -0.0339
+  },
+  "tarjetas|peor_lejos_medio": {
+   "n": 275,
+   "residuo": 0.0487
+  },
+  "tiros a puerta|total_lejos_medio": {
+   "n": 443,
+   "residuo": -0.0574
+  },
+  "tiros a puerta|mejor_lejos_medio": {
+   "n": 372,
+   "residuo": -0.0075
+  },
   "tiros a puerta|peor_lejos_medio": {
-   "n": 286,
-   "residuo": -0.0506
+   "n": 291,
+   "residuo": -0.0473
   },
   "faltas|total_lejos_medio": {
-   "n": 783,
-   "residuo": 0.0104
+   "n": 789,
+   "residuo": 0.0068
   },
   "fueras de juego|total_lejos_medio": {
-   "n": 171,
-   "residuo": -0.0615
+   "n": 174,
+   "residuo": -0.0579
   },
   "paradas|total_lejos_medio": {
-   "n": 506,
-   "residuo": -0.047
+   "n": 514,
+   "residuo": -0.0437
   },
   "jugador:faltas_c|mejor_lejos_medio": {
-   "n": 514,
-   "residuo": 0.0079
+   "n": 516,
+   "residuo": 0.0075
   },
   "jugador:a_puerta|mejor_lejos_medio": {
-   "n": 134,
-   "residuo": 0.0122
+   "n": 137,
+   "residuo": 0.0057
   },
   "jugador:tiros|mejor_lejos_medio": {
-   "n": 131,
-   "residuo": 0.0637
+   "n": 136,
+   "residuo": 0.0744
   },
   "jugador:a_puerta|peor_lejos_medio": {
-   "n": 114,
-   "residuo": -0.009
+   "n": 116,
+   "residuo": -0.012
   },
   "jugador:faltas_c|peor_lejos_medio": {
-   "n": 454,
-   "residuo": 0.0105
+   "n": 458,
+   "residuo": 0.0114
   },
   "corners|peor_abismo_medio": {
-   "n": 278,
-   "residuo": -0.0564
+   "n": 280,
+   "residuo": -0.0584
   },
   "jugador:tiros|mejor_abismo_medio": {
-   "n": 199,
-   "residuo": 0.0893
+   "n": 201,
+   "residuo": 0.091
   },
   "goles|total_igualado_medio": {
-   "n": 617,
-   "residuo": 0.0031
+   "n": 625,
+   "residuo": 0.0038
   },
   "goles|mejor_igualado_medio": {
-   "n": 199,
-   "residuo": 0.0206
+   "n": 200,
+   "residuo": 0.0232
   },
   "goles|peor_igualado_medio": {
-   "n": 177,
-   "residuo": -0.0416
+   "n": 181,
+   "residuo": -0.0439
   },
   "resultado|mejor_igualado_medio": {
-   "n": 155,
-   "residuo": -0.0005
+   "n": 157,
+   "residuo": -0.0009
   },
   "corners|total_igualado_medio": {
-   "n": 375,
-   "residuo": 0.079
+   "n": 382,
+   "residuo": 0.0788
   },
   "corners|mejor_igualado_medio": {
-   "n": 192,
-   "residuo": 0.0376
+   "n": 194,
+   "residuo": 0.0401
   },
   "corners|peor_igualado_medio": {
-   "n": 164,
-   "residuo": 0.0701
+   "n": 167,
+   "residuo": 0.073
   },
   "tarjetas|total_igualado_medio": {
-   "n": 171,
-   "residuo": 0.0037
+   "n": 176,
+   "residuo": 0.0095
   },
   "tarjetas|mejor_igualado_medio": {
-   "n": 186,
-   "residuo": -0.0224
+   "n": 190,
+   "residuo": -0.0198
   },
   "tarjetas|peor_igualado_medio": {
-   "n": 196,
-   "residuo": 0.0402
+   "n": 200,
+   "residuo": 0.043
   },
   "tiros a puerta|total_igualado_medio": {
-   "n": 301,
-   "residuo": -0.0433
+   "n": 302,
+   "residuo": -0.0458
   },
   "tiros a puerta|mejor_igualado_medio": {
-   "n": 244,
-   "residuo": -0.0472
+   "n": 247,
+   "residuo": -0.0508
   },
   "tiros a puerta|peor_igualado_medio": {
-   "n": 208,
-   "residuo": -0.065
+   "n": 210,
+   "residuo": -0.0632
   },
   "faltas|total_igualado_medio": {
-   "n": 552,
-   "residuo": 0.0033
+   "n": 563,
+   "residuo": 0.0018
   },
   "fueras de juego|total_igualado_medio": {
-   "n": 119,
-   "residuo": -0.0066
+   "n": 120,
+   "residuo": -0.007
   },
   "paradas|total_igualado_medio": {
-   "n": 348,
-   "residuo": -0.0237
+   "n": 353,
+   "residuo": -0.0278
   },
   "jugador:a_puerta|mejor_igualado_medio": {
-   "n": 84,
-   "residuo": 0.0158
+   "n": 85,
+   "residuo": 0.019
   },
   "jugador:faltas_c|mejor_igualado_medio": {
-   "n": 344,
-   "residuo": -0.0358
+   "n": 349,
+   "residuo": -0.0326
   },
   "jugador:faltas_c|peor_igualado_medio": {
-   "n": 341,
-   "residuo": 0.0215
+   "n": 344,
+   "residuo": 0.0219
   },
   "tarjetas|total_lejos_medio": {
-   "n": 245,
-   "residuo": 0.0143
+   "n": 246,
+   "residuo": 0.0116
   },
   "jugador:a_puerta|peor_abismo_medio": {
-   "n": 113,
-   "residuo": -0.0296
+   "n": 114,
+   "residuo": -0.0352
   },
   "jugador:tiros|peor_abismo_medio": {
-   "n": 114,
-   "residuo": -0.0491
+   "n": 115,
+   "residuo": -0.0552
   },
   "goles|total_igualado_abajo": {
-   "n": 530,
-   "residuo": -0.0024
+   "n": 534,
+   "residuo": -0.0035
   },
   "goles|peor_igualado_abajo": {
-   "n": 149,
-   "residuo": -0.0019
+   "n": 150,
+   "residuo": -0.0058
   },
   "goles|mejor_igualado_abajo": {
-   "n": 162,
-   "residuo": -0.0527
+   "n": 164,
+   "residuo": -0.0469
   },
   "resultado|mejor_igualado_abajo": {
-   "n": 126,
-   "residuo": -0.0187
+   "n": 127,
+   "residuo": -0.0153
   },
   "corners|total_igualado_abajo": {
-   "n": 303,
-   "residuo": -0.0222
+   "n": 305,
+   "residuo": -0.0221
   },
   "corners|mejor_igualado_abajo": {
-   "n": 153,
-   "residuo": 0.0337
+   "n": 154,
+   "residuo": 0.0347
   },
   "tarjetas|total_igualado_abajo": {
-   "n": 158,
-   "residuo": 0.0494
+   "n": 159,
+   "residuo": 0.0442
   },
   "tarjetas|peor_igualado_abajo": {
-   "n": 163,
-   "residuo": 0.0164
+   "n": 164,
+   "residuo": 0.0107
   },
   "tarjetas|mejor_igualado_abajo": {
-   "n": 163,
-   "residuo": 0.0207
+   "n": 164,
+   "residuo": 0.0208
   },
   "tiros a puerta|total_igualado_abajo": {
-   "n": 248,
-   "residuo": -0.0422
+   "n": 251,
+   "residuo": -0.0428
   },
   "tiros a puerta|peor_igualado_abajo": {
-   "n": 186,
-   "residuo": -0.0364
+   "n": 188,
+   "residuo": -0.0348
   },
   "tiros a puerta|mejor_igualado_abajo": {
-   "n": 204,
-   "residuo": 0.045
+   "n": 205,
+   "residuo": 0.0462
   },
   "faltas|total_igualado_abajo": {
-   "n": 518,
-   "residuo": 0.0387
+   "n": 524,
+   "residuo": 0.0342
   },
   "fueras de juego|total_igualado_abajo": {
    "n": 113,
-   "residuo": 0.0128
+   "residuo": 0.0108
   },
   "paradas|total_igualado_abajo": {
-   "n": 300,
-   "residuo": -0.0181
+   "n": 302,
+   "residuo": -0.0164
   },
   "jugador:faltas_c|peor_igualado_abajo": {
-   "n": 227,
-   "residuo": -0.0288
+   "n": 231,
+   "residuo": -0.0341
   },
   "jugador:faltas_c|mejor_igualado_abajo": {
-   "n": 262,
-   "residuo": -0.0318
+   "n": 265,
+   "residuo": -0.0345
   },
   "jugador:a_puerta|mejor_igualado_abajo": {
    "n": 58,
-   "residuo": 0.071
+   "residuo": 0.0693
   },
   "jugador:tiros|mejor_igualado_abajo": {
    "n": 63,
-   "residuo": -0.0173
+   "residuo": -0.019
   },
   "jugador:tiros|peor_igualado_medio": {
-   "n": 91,
-   "residuo": -0.0654
+   "n": 92,
+   "residuo": -0.0729
   },
   "jugador:a_puerta|peor_igualado_medio": {
-   "n": 90,
-   "residuo": -0.0225
+   "n": 91,
+   "residuo": -0.0197
   },
   "jugador:tiros|mejor_igualado_medio": {
-   "n": 88,
-   "residuo": -0.0904
+   "n": 90,
+   "residuo": -0.0799
   },
   "goles|total_abismo_abajo": {
-   "n": 61,
-   "residuo": -0.0634
+   "n": 68,
+   "residuo": -0.0969
   },
   "faltas|total_abismo_abajo": {
-   "n": 58,
-   "residuo": 0.0866
+   "n": 65,
+   "residuo": 0.0836
   },
   "fueras de juego|total_lejos_abajo": {
    "n": 92,
-   "residuo": 0.0201
+   "residuo": 0.018
   },
   "goles|total_lejos_arriba": {
    "n": 255,
-   "residuo": 0.0005
+   "residuo": 0.0016
   },
   "goles|peor_lejos_arriba": {
    "n": 50,
-   "residuo": -0.0473
+   "residuo": -0.0466
   },
   "goles|mejor_lejos_arriba": {
    "n": 93,
-   "residuo": 0.069
+   "residuo": 0.0707
   },
   "resultado|mejor_lejos_arriba": {
    "n": 94,
-   "residuo": 0.0642
+   "residuo": 0.0646
   },
   "corners|total_lejos_arriba": {
    "n": 130,
-   "residuo": -0.1395
+   "residuo": -0.1417
   },
   "corners|peor_lejos_arriba": {
    "n": 59,
-   "residuo": -0.132
+   "residuo": -0.1327
   },
   "corners|mejor_lejos_arriba": {
    "n": 72,
-   "residuo": -0.1483
+   "residuo": -0.1487
   },
   "tarjetas|total_lejos_arriba": {
    "n": 70,
-   "residuo": 0.0211
+   "residuo": 0.022
   },
   "tarjetas|peor_lejos_arriba": {
    "n": 75,
-   "residuo": 0.0222
+   "residuo": 0.0219
   },
   "tarjetas|mejor_lejos_arriba": {
    "n": 73,
@@ -1112,347 +1116,347 @@
   },
   "tiros a puerta|total_lejos_arriba": {
    "n": 114,
-   "residuo": -0.0099
+   "residuo": -0.0101
   },
   "tiros a puerta|peor_lejos_arriba": {
    "n": 83,
-   "residuo": -0.0067
+   "residuo": -0.0071
   },
   "tiros a puerta|mejor_lejos_arriba": {
    "n": 97,
-   "residuo": 0.0746
+   "residuo": 0.0741
   },
   "faltas|total_lejos_arriba": {
    "n": 201,
-   "residuo": 0.061
+   "residuo": 0.0614
   },
   "fueras de juego|total_lejos_arriba": {
    "n": 52,
-   "residuo": 0.0564
+   "residuo": 0.0544
   },
   "paradas|total_lejos_arriba": {
    "n": 140,
-   "residuo": -0.0263
+   "residuo": -0.0261
   },
   "jugador:faltas_c|peor_lejos_arriba": {
    "n": 152,
-   "residuo": 0.0981
+   "residuo": 0.0984
   },
   "jugador:faltas_c|mejor_lejos_arriba": {
    "n": 98,
-   "residuo": -0.0033
+   "residuo": -0.003
   },
   "corners|peor_igualado_abajo": {
    "n": 150,
-   "residuo": -0.0518
+   "residuo": -0.0527
   },
   "resultado|peor_igualado_medio": {
-   "n": 108,
-   "residuo": -0.0354
+   "n": 110,
+   "residuo": -0.029
   },
   "corners|mejor_igualado_arriba": {
-   "n": 127,
-   "residuo": 0.0086
+   "n": 130,
+   "residuo": 0.0087
   },
   "tarjetas|peor_igualado_arriba": {
-   "n": 119,
-   "residuo": 0.0209
+   "n": 123,
+   "residuo": 0.0203
   },
   "tarjetas|mejor_igualado_arriba": {
-   "n": 127,
-   "residuo": 0.0232
+   "n": 130,
+   "residuo": 0.027
   },
   "jugador:tiros|mejor_igualado_arriba": {
-   "n": 89,
-   "residuo": 0.0186
+   "n": 92,
+   "residuo": -0.0021
   },
   "jugador:a_puerta|mejor_igualado_arriba": {
-   "n": 72,
-   "residuo": 0.0734
+   "n": 74,
+   "residuo": 0.0797
   },
   "jugador:tiros|peor_igualado_arriba": {
-   "n": 64,
-   "residuo": -0.0267
+   "n": 67,
+   "residuo": -0.0389
   },
   "jugador:tiros|mejor_lejos_abajo": {
    "n": 62,
-   "residuo": 0.057
+   "residuo": 0.0557
   },
   "resultado|peor_igualado_abajo": {
    "n": 74,
-   "residuo": -0.0865
+   "residuo": -0.086
   },
   "corners|mejor_lejos_medio": {
-   "n": 280,
-   "residuo": 0.0216
+   "n": 282,
+   "residuo": 0.0233
   },
   "tarjetas|total_igualado_arriba": {
-   "n": 103,
-   "residuo": 0.0343
+   "n": 107,
+   "residuo": 0.0275
   },
   "jugador:tiros|peor_lejos_medio": {
-   "n": 115,
-   "residuo": -0.0451
+   "n": 117,
+   "residuo": -0.0381
   },
   "resultado|peor_lejos_medio": {
-   "n": 57,
-   "residuo": -0.0775
+   "n": 58,
+   "residuo": -0.0683
   }
  },
  "extra": {
   "forma_igual": {
-   "n": 15143,
+   "n": 15251,
    "residuo": -0.002
   },
   "bajas_ninguno": {
-   "n": 12254,
-   "residuo": 0.0028
+   "n": 12342,
+   "residuo": 0.0025
   },
   "forma_peor": {
-   "n": 5097,
-   "residuo": -0.0232
+   "n": 5165,
+   "residuo": -0.0229
   },
   "forma_mejor": {
-   "n": 8402,
+   "n": 8495,
    "residuo": 0.0176
   },
   "bajas_mias": {
-   "n": 5532,
-   "residuo": -0.0078
+   "n": 5606,
+   "residuo": -0.008
   },
   "bajas_rival": {
-   "n": 6324,
-   "residuo": 0.0049
+   "n": 6401,
+   "residuo": 0.0057
   },
   "bajas_ambos": {
-   "n": 2642,
-   "residuo": -0.0029
+   "n": 2672,
+   "residuo": -0.0034
   }
  },
  "extra_tipo": {
   "goles|forma_igual": {
-   "n": 2395,
-   "residuo": -0.0006
+   "n": 2408,
+   "residuo": -0.0011
   },
   "goles|bajas_ninguno": {
-   "n": 1679,
-   "residuo": 0.0116
+   "n": 1690,
+   "residuo": 0.0117
   },
   "resultado|forma_igual": {
-   "n": 1693,
-   "residuo": -0.0087
+   "n": 1701,
+   "residuo": -0.0085
   },
   "resultado|bajas_ninguno": {
-   "n": 1193,
-   "residuo": -0.0239
+   "n": 1201,
+   "residuo": -0.0237
   },
   "tarjetas|forma_igual": {
-   "n": 2105,
-   "residuo": 0.01
+   "n": 2117,
+   "residuo": 0.0103
   },
   "tarjetas|bajas_ninguno": {
-   "n": 1680,
-   "residuo": 0.0044
+   "n": 1691,
+   "residuo": 0.0049
   },
   "tiros a puerta|forma_igual": {
-   "n": 2395,
-   "residuo": 0.0016
+   "n": 2412,
+   "residuo": 0.0014
   },
   "tiros a puerta|bajas_ninguno": {
-   "n": 1988,
+   "n": 2001,
    "residuo": -0.002
   },
   "goles|forma_peor": {
-   "n": 730,
-   "residuo": -0.0691
+   "n": 737,
+   "residuo": -0.0655
   },
   "goles|forma_mejor": {
-   "n": 1438,
-   "residuo": 0.036
+   "n": 1456,
+   "residuo": 0.035
   },
   "resultado|forma_peor": {
-   "n": 154,
-   "residuo": -0.1182
+   "n": 157,
+   "residuo": -0.1139
   },
   "resultado|forma_mejor": {
-   "n": 1514,
-   "residuo": 0.0217
+   "n": 1529,
+   "residuo": 0.0211
   },
   "corners|forma_igual": {
-   "n": 1846,
-   "residuo": -0.017
+   "n": 1854,
+   "residuo": -0.0164
   },
   "jugador:faltas_c|forma_igual": {
-   "n": 3039,
-   "residuo": 0.0016
+   "n": 3070,
+   "residuo": 0.0015
   },
   "jugador:faltas_c|bajas_ninguno": {
-   "n": 2681,
-   "residuo": 0.0145
+   "n": 2707,
+   "residuo": 0.0146
   },
   "tarjetas|forma_mejor": {
-   "n": 905,
-   "residuo": -0.041
+   "n": 917,
+   "residuo": -0.0411
   },
   "tarjetas|forma_peor": {
-   "n": 978,
-   "residuo": 0.0165
+   "n": 988,
+   "residuo": 0.0162
   },
   "corners|bajas_ninguno": {
-   "n": 1499,
-   "residuo": -0.0088
+   "n": 1504,
+   "residuo": -0.009
   },
   "corners|forma_peor": {
-   "n": 653,
-   "residuo": -0.0326
+   "n": 666,
+   "residuo": -0.0335
   },
   "corners|forma_mejor": {
-   "n": 969,
-   "residuo": 0.0544
+   "n": 975,
+   "residuo": 0.054
   },
   "tiros a puerta|forma_mejor": {
-   "n": 1290,
-   "residuo": 0.0408
+   "n": 1306,
+   "residuo": 0.0412
   },
   "jugador:faltas_c|forma_peor": {
-   "n": 1197,
-   "residuo": 0.0171
-  },
-  "jugador:a_puerta|forma_peor": {
-   "n": 296,
-   "residuo": -0.0176
-  },
-  "jugador:a_puerta|bajas_ninguno": {
-   "n": 755,
-   "residuo": 0.0099
-  },
-  "jugador:tiros|forma_peor": {
-   "n": 277,
-   "residuo": -0.0117
-  },
-  "jugador:tiros|bajas_ninguno": {
-   "n": 779,
-   "residuo": 0.0078
-  },
-  "jugador:faltas_c|forma_mejor": {
-   "n": 1434,
-   "residuo": -0.0177
-  },
-  "jugador:a_puerta|forma_mejor": {
-   "n": 413,
-   "residuo": 0.0331
-  },
-  "jugador:tiros|forma_mejor": {
-   "n": 439,
-   "residuo": 0.0157
-  },
-  "jugador:tiros|forma_igual": {
-   "n": 846,
-   "residuo": -0.0043
-  },
-  "jugador:a_puerta|forma_igual": {
-   "n": 824,
-   "residuo": -0.0103
-  },
-  "goles|bajas_mias": {
-   "n": 809,
-   "residuo": -0.0307
-  },
-  "resultado|bajas_mias": {
-   "n": 521,
-   "residuo": -0.0075
-  },
-  "resultado|bajas_rival": {
-   "n": 651,
-   "residuo": 0.0502
-  },
-  "corners|bajas_rival": {
-   "n": 812,
+   "n": 1212,
    "residuo": 0.0164
   },
+  "jugador:a_puerta|forma_peor": {
+   "n": 299,
+   "residuo": -0.0151
+  },
+  "jugador:a_puerta|bajas_ninguno": {
+   "n": 761,
+   "residuo": 0.0088
+  },
+  "jugador:tiros|forma_peor": {
+   "n": 281,
+   "residuo": -0.0141
+  },
+  "jugador:tiros|bajas_ninguno": {
+   "n": 787,
+   "residuo": 0.0028
+  },
+  "jugador:faltas_c|forma_mejor": {
+   "n": 1446,
+   "residuo": -0.0171
+  },
+  "jugador:a_puerta|forma_mejor": {
+   "n": 418,
+   "residuo": 0.0338
+  },
+  "jugador:tiros|forma_mejor": {
+   "n": 448,
+   "residuo": 0.0176
+  },
+  "jugador:tiros|forma_igual": {
+   "n": 855,
+   "residuo": -0.0047
+  },
+  "jugador:a_puerta|forma_igual": {
+   "n": 834,
+   "residuo": -0.0115
+  },
+  "goles|bajas_mias": {
+   "n": 821,
+   "residuo": -0.031
+  },
+  "resultado|bajas_mias": {
+   "n": 527,
+   "residuo": -0.0044
+  },
+  "resultado|bajas_rival": {
+   "n": 660,
+   "residuo": 0.0498
+  },
+  "corners|bajas_rival": {
+   "n": 820,
+   "residuo": 0.0183
+  },
   "tiros a puerta|bajas_mias": {
-   "n": 969,
-   "residuo": 0.0039
+   "n": 981,
+   "residuo": 0.0042
   },
   "tiros a puerta|bajas_rival": {
-   "n": 1021,
+   "n": 1036,
    "residuo": 0.0115
   },
   "jugador:faltas_c|bajas_mias": {
-   "n": 1078,
-   "residuo": -0.0022
+   "n": 1092,
+   "residuo": -0.0037
   },
   "jugador:tiros|bajas_mias": {
-   "n": 264,
-   "residuo": 0.0036
+   "n": 268,
+   "residuo": 0.0046
   },
   "jugador:a_puerta|bajas_mias": {
-   "n": 270,
-   "residuo": 0.001
+   "n": 275,
+   "residuo": 0.0037
   },
   "jugador:faltas_c|bajas_rival": {
-   "n": 1388,
-   "residuo": -0.024
+   "n": 1400,
+   "residuo": -0.0233
   },
   "tiros a puerta|forma_peor": {
-   "n": 812,
+   "n": 825,
    "residuo": -0.0694
   },
   "goles|bajas_rival": {
-   "n": 842,
-   "residuo": 0.0121
+   "n": 853,
+   "residuo": 0.0128
   },
   "corners|bajas_mias": {
-   "n": 770,
-   "residuo": -0.0156
+   "n": 780,
+   "residuo": -0.0171
   },
   "tarjetas|bajas_rival": {
-   "n": 837,
-   "residuo": -0.0045
+   "n": 846,
+   "residuo": -0.0044
   },
   "tarjetas|bajas_mias": {
-   "n": 851,
-   "residuo": -0.0058
+   "n": 862,
+   "residuo": -0.0072
   },
   "jugador:a_puerta|bajas_rival": {
-   "n": 382,
-   "residuo": 0.0031
+   "n": 387,
+   "residuo": 0.0017
   },
   "jugador:tiros|bajas_rival": {
-   "n": 391,
-   "residuo": -0.0032
+   "n": 399,
+   "residuo": 0.0039
   },
   "goles|bajas_ambos": {
-   "n": 382,
-   "residuo": 0.0011
+   "n": 386,
+   "residuo": -0.0022
   },
   "resultado|bajas_ambos": {
-   "n": 269,
-   "residuo": 0.0589
+   "n": 272,
+   "residuo": 0.051
   },
   "corners|bajas_ambos": {
-   "n": 353,
+   "n": 357,
    "residuo": 0.0212
   },
   "tarjetas|bajas_ambos": {
-   "n": 386,
-   "residuo": -0.0154
+   "n": 389,
+   "residuo": -0.014
   },
   "tiros a puerta|bajas_ambos": {
-   "n": 475,
-   "residuo": -0.016
+   "n": 481,
+   "residuo": -0.0167
   },
   "jugador:faltas_c|bajas_ambos": {
-   "n": 523,
-   "residuo": -0.0059
+   "n": 529,
+   "residuo": -0.0054
   },
   "jugador:a_puerta|bajas_ambos": {
-   "n": 126,
-   "residuo": -0.0713
+   "n": 128,
+   "residuo": -0.0649
   },
   "jugador:tiros|bajas_ambos": {
-   "n": 128,
-   "residuo": -0.0453
+   "n": 130,
+   "residuo": -0.0394
   }
  }
 }

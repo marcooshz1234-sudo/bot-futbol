@@ -1,7 +1,7 @@
 # Lecce – Sassuolo
 **Serie A** · Regular Season - 15 · 12/12/2026 18:00 (hora España) · Stadio Via del Mare
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:28_
@@ -54,39 +54,39 @@ _Actualizadas: 05/12 21:28_
 ## Estadísticas de equipo
 | | Lecce (total) | Lecce en casa | Sassuolo (total) | Sassuolo fuera |
 |---|---|---|---|---|
-| Partidos analizados | 14 | 6 | 16 | 7 |
-| Forma (últimos 5) | DDEDD | DDDDV | DEDDD | DDDDD |
-| Balance | 3V 1E 10D | 1V 0E 5D | 3V 4E 9D | 0V 1E 6D |
+| Partidos analizados | 15 | 6 | 16 | 7 |
+| Forma (últimos 5) | VDDED | DDDDV | DEDDD | DDDDD |
+| Balance | 4V 1E 10D | 1V 0E 5D | 3V 4E 9D | 0V 1E 6D |
 | Goles a favor / partido | 0,93 | 1,00 | 1,31 | 1,00 |
-| Goles en contra / partido | 2,07 | 2,33 | 2,12 | 2,43 |
-| Goles a favor 1ª parte | 0,50 | 0,83 | 0,69 | 0,57 |
-| Goles a favor 2ª parte | 0,43 | 0,17 | 0,62 | 0,43 |
-| Goles en contra 1ª parte | 1,29 | 1,83 | 1,06 | 1,14 |
-| Goles en contra 2ª parte | 0,79 | 0,50 | 1,06 | 1,29 |
-| Más de 1,5 goles | 93% | 100% | 94% | 100% |
-| Más de 2,5 goles | 64% | 83% | 69% | 86% |
-| Más de 3,5 goles | 21% | 33% | 31% | 29% |
-| Ambos marcan | 43% | 67% | 69% | 71% |
-| Portería a cero | 14% | 0% | 12% | 0% |
-| Se queda sin marcar | 43% | 33% | 25% | 29% |
+| Goles en contra / partido | 1,93 | 2,33 | 2,12 | 2,43 |
+| Goles a favor 1ª parte | 0,53 | 0,83 | 0,69 | 0,57 |
+| Goles a favor 2ª parte | 0,40 | 0,17 | 0,62 | 0,43 |
+| Goles en contra 1ª parte | 1,20 | 1,83 | 1,06 | 1,14 |
+| Goles en contra 2ª parte | 0,73 | 0,50 | 1,06 | 1,29 |
+| Más de 1,5 goles | 87% | 100% | 94% | 100% |
+| Más de 2,5 goles | 60% | 83% | 69% | 86% |
+| Más de 3,5 goles | 20% | 33% | 31% | 29% |
+| Ambos marcan | 40% | 67% | 69% | 71% |
+| Portería a cero | 20% | 0% | 12% | 0% |
+| Se queda sin marcar | 40% | 33% | 25% | 29% |
 | xG a favor | 1,30 | 1,22 | 1,28 | 1,35 |
-| xG en contra | 1,87 | 2,06 | 1,90 | 1,87 |
-| Tiros / partido | 12,9 | 14,5 | 13,5 | 14,3 |
-| Tiros a puerta / partido | 4,7 | 5,0 | 4,4 | 4,6 |
-| Tiros recibidos | 13,8 | 12,0 | 15,8 | 17,9 |
-| Tiros a puerta recibidos | 5,6 | 5,5 | 6,6 | 6,9 |
-| Posesión media % | 42 | 45 | 48 | 47 |
-| Córners a favor | 5,1 | 6,2 | 3,9 | 4,3 |
-| Córners en contra | 4,1 | 3,0 | 5,8 | 6,9 |
+| xG en contra | 1,95 | 2,06 | 1,90 | 1,87 |
+| Tiros / partido | 12,4 | 14,5 | 13,5 | 14,3 |
+| Tiros a puerta / partido | 4,6 | 5,0 | 4,4 | 4,6 |
+| Tiros recibidos | 14,5 | 12,0 | 15,8 | 17,9 |
+| Tiros a puerta recibidos | 5,5 | 5,5 | 6,6 | 6,9 |
+| Posesión media % | 41 | 45 | 48 | 47 |
+| Córners a favor | 4,9 | 6,2 | 3,9 | 4,3 |
+| Córners en contra | 4,7 | 3,0 | 5,8 | 6,9 |
 | Córners a favor 1ª parte | 2,3 | 2,8 | 1,6 | 2,3 |
-| Córners a favor 2ª parte | 2,8 | 3,3 | 2,4 | 2,0 |
-| Córners totales del partido | 9,2 | 9,2 | 9,8 | 11,1 |
+| Córners a favor 2ª parte | 2,6 | 3,3 | 2,4 | 2,0 |
+| Córners totales del partido | 9,6 | 9,2 | 9,8 | 11,1 |
 | Córners totales 1ª parte | 4,0 | 3,7 | 4,2 | 5,0 |
-| Córners totales 2ª parte | 5,2 | 5,5 | 5,6 | 6,1 |
-| Más de 8,5 córners | 64% | 67% | 62% | 86% |
-| Más de 9,5 córners | 50% | 50% | 44% | 57% |
-| Más de 10,5 córners | 36% | 33% | 38% | 43% |
-| Faltas cometidas | 13,4 | 13,7 | 10,0 | 10,0 |
+| Córners totales 2ª parte | 5,6 | 5,5 | 5,6 | 6,1 |
+| Más de 8,5 córners | 67% | 67% | 62% | 86% |
+| Más de 9,5 córners | 53% | 50% | 44% | 57% |
+| Más de 10,5 córners | 40% | 33% | 38% | 43% |
+| Faltas cometidas | 13,1 | 13,7 | 10,0 | 10,0 |
 | Faltas recibidas | 10,0 | 10,0 | 11,9 | 11,7 |
 | Amarillas propias | 1,9 | 2,0 | 1,4 | 1,0 |
 | Amarillas del rival | 0,7 | 0,8 | 1,6 | 1,4 |
@@ -95,7 +95,7 @@ _Actualizadas: 05/12 21:28_
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Lecce | Recibe Lecce | Tarjetas Lecce | Goles Sassuolo | Recibe Sassuolo | Tarjetas Sassuolo |
 |---|---|---|---|---|---|---|
-| 1-15' | 4 | 6 | 2 | 3 | 5 | 0 |
+| 1-15' | 5 | 6 | 3 | 3 | 5 | 0 |
 | 16-30' | 1 | 9 | 0 | 3 | 6 | 0 |
 | 31-45' | 2 | 3 | 7 | 5 | 6 | 4 |
 | 46-60' | 1 | 2 | 5 | 2 | 8 | 6 |
@@ -118,36 +118,36 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Lecce
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Serie A | Napoli 0-1 Lecce | fuera | 3-12 | 5 (3) - 24 (4) | 1-0 |
 | 2026-11-30 | Serie A | Lecce 1-2 Atalanta | casa | 10-2 | 20 (8) - 8 (4) | 3-1 |
 | 2026-11-21 | Serie A | Lazio 3-0 Lecce | fuera | 3-9 | 10 (2) - 10 (6) | 2-1 |
 | 2026-11-07 | Serie A | Torino 1-1 Lecce | fuera | 5-4 | 6 (2) - 10 (3) | 2-0 |
 | 2026-11-01 | Serie A | Lecce 1-2 Genoa | casa | 6-3 | 18 (7) - 13 (3) | 2-1 |
 | 2026-10-29 | Serie A | Frosinone 5-1 Lecce | fuera | 3-10 | 15 (6) - 26 (9) | 3-0 |
-| 2026-10-25 | Serie A | Lecce 0-2 Juventus | casa | 5-3 | 16 (4) - 8 (2) | 1-0 |
 
 ## Jugadores de Lecce
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| W. Falcone | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
+| W. Falcone | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
 | Danilo Veiga | D | 14 | 1260 | 0 | 2 | 2 | 0,1 | 0 | 0,0 | 16 | 19 | 1,4 | 5 | 0 |
-| A. Gallo | D | 13 | 1125 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 1 | 0 | 0,0 | 0 | 0 |
+| A. Gallo | D | 14 | 1170 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 1 | 0 | 0,0 | 0 | 0 |
+| O. Ngom | M | 15 | 1012 | 0 | 0 | 9 | 0,6 | 4 | 0,3 | 19 | 6 | 0,4 | 2 | 0 |
+| J. Siebert | D | 14 | 980 | 1 | 1 | 7 | 0,5 | 1 | 0,1 | 17 | 5 | 0,4 | 4 | 0 |
+| Y. Maleh | M | 15 | 960 | 1 | 0 | 11 | 0,7 | 2 | 0,1 | 14 | 13 | 0,9 | 2 | 0 |
+| L. Coulibaly | M | 12 | 953 | 2 | 2 | 10 | 0,8 | 6 | 0,5 | 8 | 23 | 1,9 | 1 | 0 |
 | Tiago Gabriel | D | 12 | 931 | 2 | 1 | 10 | 0,8 | 2 | 0,2 | 11 | 12 | 1,0 | 1 | 0 |
-| O. Ngom | M | 14 | 922 | 0 | 0 | 9 | 0,6 | 4 | 0,3 | 19 | 5 | 0,4 | 2 | 0 |
-| J. Siebert | D | 13 | 890 | 1 | 0 | 7 | 0,5 | 1 | 0,1 | 16 | 5 | 0,4 | 4 | 0 |
-| Y. Maleh | M | 14 | 870 | 1 | 0 | 11 | 0,8 | 2 | 0,1 | 13 | 11 | 0,8 | 2 | 0 |
-| L. Coulibaly | M | 11 | 863 | 2 | 2 | 9 | 0,8 | 6 | 0,5 | 8 | 20 | 1,8 | 1 | 0 |
-| Kialonda Gaspar | D | 9 | 786 | 1 | 0 | 7 | 0,8 | 5 | 0,6 | 10 | 7 | 0,8 | 4 | 1 |
-| K. N’Dri | F | 14 | 751 | 2 | 0 | 21 | 1,5 | 12 | 0,9 | 14 | 16 | 1,1 | 1 | 0 |
+| Kialonda Gaspar | D | 10 | 876 | 1 | 0 | 7 | 0,7 | 5 | 0,5 | 11 | 8 | 0,8 | 5 | 1 |
+| K. N’Dri | F | 15 | 836 | 2 | 0 | 21 | 1,4 | 12 | 0,8 | 15 | 16 | 1,1 | 1 | 0 |
+| W. Geubbels | F | 10 | 620 | 1 | 0 | 21 | 2,1 | 8 | 0,8 | 10 | 3 | 0,3 | 0 | 0 |
 | A. Ahmed Fatah | M | 12 | 577 | 1 | 0 | 12 | 1,0 | 5 | 0,4 | 10 | 9 | 0,8 | 1 | 0 |
-| W. Geubbels | F | 9 | 548 | 0 | 0 | 20 | 2,2 | 7 | 0,8 | 10 | 2 | 0,2 | 0 | 0 |
 | Santiago Pierotti | F | 8 | 527 | 0 | 0 | 3 | 0,4 | 2 | 0,2 | 11 | 1 | 0,1 | 0 | 0 |
-| N. Štulić | F | 12 | 514 | 0 | 0 | 11 | 0,9 | 4 | 0,3 | 10 | 4 | 0,3 | 0 | 0 |
-| Joël Monteiro | F | 10 | 502 | 1 | 0 | 9 | 0,9 | 4 | 0,4 | 12 | 1 | 0,1 | 1 | 0 |
+| Joël Monteiro | F | 11 | 520 | 1 | 0 | 10 | 0,9 | 4 | 0,4 | 13 | 1 | 0,1 | 1 | 0 |
+| N. Štulić | F | 13 | 519 | 0 | 0 | 12 | 0,9 | 5 | 0,4 | 10 | 4 | 0,3 | 0 | 0 |
 | M. Kaba | M | 9 | 304 | 0 | 0 | 5 | 0,6 | 1 | 0,1 | 4 | 4 | 0,4 | 1 | 0 |
 | Paco Esteban | F | 9 | 277 | 0 | 0 | 8 | 0,9 | 3 | 0,3 | 8 | 7 | 0,8 | 1 | 0 |
 | Ivan Ilić | M | 5 | 256 | 0 | 2 | 2 | 0,4 | 0 | 0,0 | 3 | 1 | 0,2 | 2 | 0 |
+| C. Ndaba | D | 5 | 255 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
 | Olaf Gorter | M | 5 | 211 | 1 | 1 | 2 | 0,4 | 2 | 0,4 | 4 | 2 | 0,4 | 0 | 0 |
-| C. Ndaba | D | 4 | 210 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
 
 ## Últimos partidos de Sassuolo
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

@@ -1,7 +1,7 @@
 # Le Havre – Le Mans
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Stade Océane
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:28_
@@ -56,53 +56,53 @@ _Actualizadas: 05/12 21:28_
 ## Estadísticas de equipo
 | | Le Havre (total) | Le Havre en casa | Le Mans (total) | Le Mans fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 7 | 12 | 6 |
-| Forma (últimos 5) | DDDDD | DDDDE | VVEDE | VDEDE |
-| Balance | 0V 2E 10D | 0V 1E 6D | 3V 5E 4D | 1V 2E 3D |
-| Goles a favor / partido | 0,92 | 0,57 | 1,42 | 1,33 |
-| Goles en contra / partido | 2,33 | 2,29 | 1,83 | 2,00 |
-| Goles a favor 1ª parte | 0,17 | 0,14 | 0,58 | 0,33 |
-| Goles a favor 2ª parte | 0,75 | 0,43 | 0,83 | 1,00 |
-| Goles en contra 1ª parte | 0,92 | 1,00 | 0,83 | 1,17 |
-| Goles en contra 2ª parte | 1,42 | 1,29 | 1,00 | 0,83 |
-| Más de 1,5 goles | 75% | 71% | 100% | 100% |
-| Más de 2,5 goles | 58% | 57% | 67% | 50% |
-| Más de 3,5 goles | 50% | 43% | 42% | 50% |
-| Ambos marcan | 67% | 57% | 83% | 83% |
-| Portería a cero | 8% | 14% | 0% | 0% |
-| Se queda sin marcar | 33% | 43% | 17% | 17% |
-| xG a favor | 1,43 | 1,31 | 1,60 | 1,92 |
-| xG en contra | 2,13 | 2,33 | 1,84 | 2,16 |
-| Tiros / partido | 15,2 | 15,4 | 11,8 | 10,7 |
-| Tiros a puerta / partido | 4,5 | 4,6 | 4,2 | 3,8 |
-| Tiros recibidos | 14,0 | 14,9 | 14,1 | 15,0 |
-| Tiros a puerta recibidos | 6,1 | 7,1 | 5,2 | 6,0 |
-| Posesión media % | 47 | 46 | 46 | 42 |
-| Córners a favor | 4,8 | 5,4 | 3,4 | 3,3 |
-| Córners en contra | 4,2 | 3,6 | 5,3 | 5,0 |
-| Córners a favor 1ª parte | 2,6 | 2,7 | 1,7 | 2,0 |
-| Córners a favor 2ª parte | 2,2 | 2,7 | 1,8 | 1,3 |
-| Córners totales del partido | 9,1 | 9,0 | 8,8 | 8,3 |
-| Córners totales 1ª parte | 4,2 | 4,4 | 3,7 | 3,7 |
-| Córners totales 2ª parte | 4,8 | 4,6 | 5,1 | 4,7 |
-| Más de 8,5 córners | 58% | 57% | 42% | 17% |
-| Más de 9,5 córners | 50% | 57% | 33% | 17% |
-| Más de 10,5 córners | 25% | 29% | 33% | 17% |
-| Faltas cometidas | 14,8 | 14,4 | 14,5 | 13,7 |
-| Faltas recibidas | 15,0 | 15,0 | 11,0 | 11,0 |
-| Amarillas propias | 1,5 | 1,0 | 2,4 | 3,0 |
-| Amarillas del rival | 1,6 | 1,6 | 2,2 | 2,0 |
-| Rojas / partido | 0,33 | 0,29 | 0,08 | 0,17 |
+| Partidos analizados | 13 | 7 | 13 | 7 |
+| Forma (últimos 5) | VDDDD | DDDDE | EVVED | EVDED |
+| Balance | 1V 2E 10D | 0V 1E 6D | 3V 6E 4D | 1V 3E 3D |
+| Goles a favor / partido | 0,92 | 0,57 | 1,31 | 1,14 |
+| Goles en contra / partido | 2,15 | 2,29 | 1,69 | 1,71 |
+| Goles a favor 1ª parte | 0,23 | 0,14 | 0,54 | 0,29 |
+| Goles a favor 2ª parte | 0,69 | 0,43 | 0,77 | 0,86 |
+| Goles en contra 1ª parte | 0,85 | 1,00 | 0,77 | 1,00 |
+| Goles en contra 2ª parte | 1,31 | 1,29 | 0,92 | 0,71 |
+| Más de 1,5 goles | 69% | 71% | 92% | 86% |
+| Más de 2,5 goles | 54% | 57% | 62% | 43% |
+| Más de 3,5 goles | 46% | 43% | 38% | 43% |
+| Ambos marcan | 62% | 57% | 77% | 71% |
+| Portería a cero | 15% | 14% | 8% | 14% |
+| Se queda sin marcar | 31% | 43% | 23% | 29% |
+| xG a favor | 1,36 | 1,31 | 1,48 | 1,65 |
+| xG en contra | 2,13 | 2,33 | 1,83 | 2,10 |
+| Tiros / partido | 14,8 | 15,4 | 11,0 | 9,4 |
+| Tiros a puerta / partido | 4,4 | 4,6 | 3,9 | 3,3 |
+| Tiros recibidos | 14,8 | 14,9 | 14,4 | 15,4 |
+| Tiros a puerta recibidos | 6,0 | 7,1 | 5,5 | 6,4 |
+| Posesión media % | 46 | 46 | 44 | 40 |
+| Córners a favor | 4,8 | 5,4 | 3,2 | 3,0 |
+| Córners en contra | 4,6 | 3,6 | 5,3 | 5,0 |
+| Córners a favor 1ª parte | 2,5 | 2,7 | 1,6 | 1,9 |
+| Córners a favor 2ª parte | 2,2 | 2,7 | 1,6 | 1,1 |
+| Córners totales del partido | 9,4 | 9,0 | 8,5 | 8,0 |
+| Córners totales 1ª parte | 4,3 | 4,4 | 3,7 | 3,7 |
+| Córners totales 2ª parte | 5,1 | 4,6 | 4,8 | 4,3 |
+| Más de 8,5 córners | 62% | 57% | 38% | 14% |
+| Más de 9,5 córners | 54% | 57% | 31% | 14% |
+| Más de 10,5 córners | 31% | 29% | 31% | 14% |
+| Faltas cometidas | 15,2 | 14,4 | 14,2 | 13,3 |
+| Faltas recibidas | 14,6 | 15,0 | 11,1 | 11,1 |
+| Amarillas propias | 1,5 | 1,0 | 2,4 | 2,9 |
+| Amarillas del rival | 1,7 | 1,6 | 2,4 | 2,4 |
+| Rojas / partido | 0,31 | 0,29 | 0,08 | 0,14 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Le Havre | Recibe Le Havre | Tarjetas Le Havre | Goles Le Mans | Recibe Le Mans | Tarjetas Le Mans |
 |---|---|---|---|---|---|---|
-| 1-15' | 1 | 5 | 1 | 2 | 1 | 1 |
-| 16-30' | 1 | 4 | 1 | 1 | 2 | 3 |
+| 1-15' | 2 | 5 | 1 | 2 | 1 | 1 |
+| 16-30' | 1 | 4 | 2 | 1 | 2 | 3 |
 | 31-45' | 0 | 2 | 6 | 4 | 7 | 1 |
 | 46-60' | 0 | 7 | 2 | 5 | 4 | 7 |
-| 61-75' | 3 | 4 | 2 | 1 | 5 | 7 |
-| 76-90' | 6 | 6 | 10 | 5 | 3 | 11 |
+| 61-75' | 3 | 4 | 2 | 1 | 5 | 8 |
+| 76-90' | 6 | 6 | 10 | 5 | 3 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -119,67 +119,67 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Le Havre
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Ligue 1 | Lens 0-1 Le Havre | fuera | 4-9 | 9 (3) - 25 (5) | 1-3 |
 | 2026-11-28 | Ligue 1 | Le Havre 1-3 Strasbourg | casa | 5-3 | 10 (2) - 26 (14) | 0-2 |
 | 2026-11-20 | Ligue 1 | Estac Troyes 3-1 Le Havre | fuera | 0-7 | 7 (2) - 19 (7) | 3-2 |
 | 2026-11-08 | Ligue 1 | Le Havre 0-2 Lorient | casa | 5-0 | 21 (5) - 7 (3) | 1-3 |
 | 2026-10-30 | Ligue 1 | Le Havre 1-5 Paris Saint Germain | casa | 5-3 | 14 (5) - 15 (10) | 0-0 |
 | 2026-10-25 | Ligue 1 | Marseille 4-3 Le Havre | fuera | 3-4 | 21 (7) - 11 (5) | 3-1 |
-| 2026-10-18 | Ligue 1 | Le Havre 1-3 Auxerre | casa | 7-4 | 15 (6) - 13 (6) | 1-2 |
 
 ## Jugadores de Le Havre
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| A. Touba | D | 11 | 990 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 10 | 6 | 0,5 | 3 | 0 |
-| A. Richardson | M | 12 | 960 | 0 | 0 | 14 | 1,2 | 3 | 0,2 | 25 | 20 | 1,7 | 1 | 0 |
+| A. Touba | D | 12 | 1080 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 11 | 7 | 0,6 | 3 | 0 |
+| A. Richardson | M | 13 | 967 | 0 | 0 | 14 | 1,1 | 3 | 0,2 | 25 | 20 | 1,5 | 1 | 0 |
+| A. Seko | M | 11 | 961 | 0 | 1 | 8 | 0,7 | 0 | 0,0 | 12 | 3 | 0,3 | 2 | 0 |
 | S. Ebonog | M | 11 | 956 | 0 | 0 | 7 | 0,6 | 3 | 0,3 | 19 | 28 | 2,5 | 1 | 0 |
-| A. Seko | D | 10 | 871 | 0 | 1 | 8 | 0,8 | 0 | 0,0 | 11 | 3 | 0,3 | 2 | 0 |
+| D. Ouziad | D | 12 | 874 | 0 | 0 | 10 | 0,8 | 0 | 0,0 | 19 | 23 | 1,9 | 0 | 0 |
+| J. Maja | F | 13 | 849 | 5 | 0 | 25 | 1,9 | 14 | 1,1 | 11 | 12 | 0,9 | 1 | 0 |
 | J. Mwanga | M | 11 | 798 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 6 | 3 | 0,3 | 1 | 1 |
 | M. Samatta | M | 12 | 791 | 2 | 0 | 33 | 2,8 | 14 | 1,2 | 8 | 8 | 0,7 | 0 | 1 |
-| D. Ouziad | D | 11 | 784 | 0 | 0 | 10 | 0,9 | 0 | 0,0 | 15 | 20 | 1,8 | 0 | 0 |
-| J. Maja | F | 12 | 765 | 5 | 0 | 23 | 1,9 | 13 | 1,1 | 11 | 10 | 0,8 | 1 | 0 |
-| R. Ndiaye | M | 9 | 514 | 0 | 0 | 6 | 0,7 | 3 | 0,3 | 9 | 10 | 1,1 | 0 | 0 |
+| R. Ndiaye | M | 10 | 597 | 0 | 0 | 7 | 0,7 | 3 | 0,3 | 9 | 11 | 1,1 | 0 | 0 |
 | R. Fofana | F | 10 | 507 | 2 | 1 | 16 | 1,6 | 6 | 0,6 | 6 | 24 | 2,4 | 0 | 0 |
+| K. Mizuta | M | 10 | 491 | 0 | 2 | 9 | 0,9 | 1 | 0,1 | 14 | 5 | 0,5 | 0 | 0 |
+| S. Nakamura | M | 11 | 488 | 1 | 1 | 10 | 0,9 | 6 | 0,5 | 7 | 5 | 0,5 | 1 | 0 |
 | G. Gallon | G | 6 | 451 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| A. Bodart | G | 5 | 450 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| V. Sasso | D | 6 | 435 | 1 | 0 | 3 | 0,5 | 1 | 0,2 | 5 | 1 | 0,2 | 2 | 0 |
+| E. Jelert | D | 6 | 432 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 1 | 0,2 | 0 | 0 |
 | E. Koffi Vinette | M | 10 | 422 | 0 | 0 | 5 | 0,5 | 2 | 0,2 | 11 | 12 | 1,2 | 0 | 1 |
-| S. Nakamura | F | 10 | 409 | 1 | 1 | 8 | 0,8 | 5 | 0,5 | 5 | 3 | 0,3 | 1 | 0 |
-| K. Mizuta | F | 9 | 401 | 0 | 1 | 9 | 1,0 | 1 | 0,1 | 10 | 5 | 0,6 | 0 | 0 |
-| A. Bodart | G | 4 | 360 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| E. Jelert | D | 5 | 348 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 1 | 0,2 | 0 | 0 |
-| V. Sasso | D | 5 | 345 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 4 | 1 | 0,2 | 1 | 0 |
-| Lamine N'Diaye |  | 11 | 312 | 1 | 1 | 4 | 0,4 | 3 | 0,3 | 9 | 6 | 0,5 | 2 | 0 |
+| Bocar Wade |  | 12 | 318 | 1 | 1 | 4 | 0,3 | 3 | 0,2 | 9 | 6 | 0,5 | 2 | 0 |
 | Lionel Mpasi Nzau | G | 3 | 269 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 1 | 0 |
 | Timothee Pembele | M | 3 | 208 | 0 | 0 | 2 | 0,7 | 0 | 0,0 | 6 | 1 | 0,3 | 0 | 0 |
 
 ## Últimos partidos de Le Mans
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Ligue 1 | Paris FC 0-0 Le Mans | fuera | 1-5 | 2 (0) - 18 (9) | 2-5 |
 | 2026-11-28 | Ligue 1 | Le Mans 2-1 Lille | casa | 6-3 | 15 (5) - 10 (3) | 3-6 |
 | 2026-11-22 | Ligue 1 | Marseille 2-3 Le Mans | fuera | 5-2 | 19 (9) - 11 (5) | 4-3 |
 | 2026-11-08 | Ligue 1 | Le Mans 1-1 Monaco | casa | 8-7 | 19 (5) - 5 (3) | 0-0 |
 | 2026-10-31 | Ligue 1 | Estac Troyes 2-0 Le Mans | fuera | 2-4 | 3 (1) - 14 (8) | 4-3 |
 | 2026-10-25 | Ligue 1 | Auxerre 1-1 Le Mans | fuera | 1-7 | 11 (2) - 13 (5) | 2-1 |
-| 2026-10-16 | Ligue 1 | Le Mans 0-3 Toulouse | casa | 2-2 | 11 (1) - 13 (5) | 2-1 |
 
 ## Jugadores de Le Mans
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| L. Mafouta | F | 12 | 988 | 6 | 1 | 24 | 2,0 | 14 | 1,2 | 12 | 13 | 1,1 | 0 | 0 |
-| N. Kocik | G | 10 | 891 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,3 | 1 | 0 |
-| L. Bretelle | M | 11 | 854 | 0 | 2 | 2 | 0,2 | 0 | 0,0 | 13 | 14 | 1,3 | 0 | 0 |
-| S. Yohou | D | 10 | 826 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 12 | 4 | 0,4 | 2 | 0 |
-| L. Calodat | M | 12 | 817 | 1 | 2 | 9 | 0,8 | 6 | 0,5 | 5 | 12 | 1,0 | 0 | 0 |
+| L. Mafouta | F | 13 | 1069 | 6 | 1 | 24 | 1,8 | 14 | 1,1 | 12 | 15 | 1,2 | 1 | 0 |
+| N. Kocik | G | 11 | 981 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,3 | 1 | 0 |
+| L. Bretelle | M | 12 | 944 | 0 | 2 | 2 | 0,2 | 0 | 0,0 | 14 | 14 | 1,2 | 0 | 0 |
+| S. Yohou | D | 11 | 916 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 15 | 5 | 0,5 | 2 | 0 |
+| L. Calodat | M | 13 | 906 | 1 | 2 | 9 | 0,7 | 6 | 0,5 | 8 | 13 | 1,0 | 0 | 0 |
+| R. Bamba | D | 11 | 834 | 0 | 2 | 3 | 0,3 | 0 | 0,0 | 14 | 3 | 0,3 | 3 | 0 |
+| L. Buadés | M | 9 | 763 | 1 | 1 | 11 | 1,2 | 3 | 0,3 | 12 | 21 | 2,3 | 1 | 0 |
 | H. Voyer | D | 9 | 761 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 8 | 2 | 0,2 | 3 | 0 |
-| R. Bamba | D | 10 | 744 | 0 | 2 | 3 | 0,3 | 0 | 0,0 | 12 | 2 | 0,2 | 2 | 0 |
-| L. Buadés | M | 8 | 683 | 1 | 1 | 11 | 1,4 | 3 | 0,4 | 12 | 20 | 2,5 | 1 | 0 |
-| D. Guèye | F | 12 | 666 | 1 | 0 | 21 | 1,8 | 6 | 0,5 | 14 | 5 | 0,4 | 0 | 0 |
-| J. Vercruysse | M | 11 | 605 | 1 | 1 | 9 | 0,8 | 2 | 0,2 | 14 | 8 | 0,7 | 1 | 0 |
-| N. Boissé | D | 10 | 558 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 9 | 2 | 0,2 | 3 | 0 |
+| D. Guèye | F | 13 | 730 | 1 | 0 | 21 | 1,6 | 6 | 0,5 | 15 | 6 | 0,5 | 0 | 0 |
+| J. Vercruysse | M | 12 | 669 | 1 | 1 | 9 | 0,8 | 2 | 0,2 | 14 | 9 | 0,8 | 1 | 0 |
+| N. Boissé | D | 11 | 567 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 9 | 2 | 0,2 | 3 | 0 |
 | A. Lauray | M | 9 | 489 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 13 | 2 | 0,2 | 4 | 0 |
-| A. Rabillard | F | 10 | 406 | 1 | 0 | 4 | 0,4 | 2 | 0,2 | 8 | 5 | 0,5 | 1 | 0 |
+| A. Rabillard | F | 11 | 432 | 1 | 0 | 5 | 0,5 | 2 | 0,2 | 8 | 5 | 0,5 | 1 | 0 |
+| D. Traoré | M | 7 | 426 | 0 | 0 | 7 | 1,0 | 1 | 0,1 | 9 | 3 | 0,4 | 1 | 0 |
 | Adil Bourabaa | M | 5 | 398 | 3 | 2 | 5 | 1,0 | 3 | 0,6 | 6 | 5 | 1,0 | 1 | 0 |
-| D. Traoré | M | 6 | 336 | 0 | 0 | 7 | 1,2 | 1 | 0,2 | 8 | 3 | 0,5 | 1 | 0 |
+| Raúl Torrente | D | 7 | 380 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 3 | 4 | 0,6 | 1 | 0 |
 | H. Diallo | F | 7 | 295 | 1 | 0 | 4 | 0,6 | 2 | 0,3 | 7 | 7 | 1,0 | 1 | 0 |
-| Raúl Torrente | D | 6 | 290 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 3 | 4 | 0,7 | 1 | 0 |
 | D. Sidibé | D | 4 | 278 | 0 | 0 | 3 | 0,8 | 0 | 0,0 | 5 | 4 | 1,0 | 2 | 0 |
-| Y. Larouci | D | 6 | 241 | 0 | 0 | 4 | 0,7 | 2 | 0,3 | 2 | 4 | 0,7 | 0 | 0 |
+| Y. Larouci | D | 7 | 242 | 0 | 0 | 4 | 0,6 | 2 | 0,3 | 2 | 4 | 0,6 | 0 | 0 |
 | Ewan Hatfout | G | 3 | 189 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,7 | 0 | 0 |

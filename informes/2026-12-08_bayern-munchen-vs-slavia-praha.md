@@ -1,16 +1,16 @@
 # Bayern München – Slavia Praha
 **Champions League** · League Stage - 6 · 08/12/2026 21:00 (hora España) · Allianz Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:27_
+_Actualizadas: 06/12 04:12_
 
 - **1X2:** 1 **1.14**  ·  X **8.00**  ·  2 **17.00**
 - **Doble oportunidad:** 1X **1.02**  ·  12 **1.08**  ·  X2 **5.50**
 - **Ambos marcan:** Sí **1.75**  ·  No **2.00**
 - **Goles más/menos:**
-    - 1,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.07** · menos **9.00**
     - 2,5: más **1.25** · menos **4.00**
     - 3,5: más **1.62** · menos **2.30**
     - 4,5: más **2.38** · menos **1.57**
@@ -105,7 +105,8 @@ _Actualizadas: 05/12 21:27_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Bayern München:** A. Davies (baja, Hamstring Injury); S. Gnabry (baja, Muscle Injury); H. Kane (baja, Ankle Injury); K. Laimer (baja, Ankle Injury); J. Musiala (baja, Muscle Injury); M. Neuer (baja, Foot Injury); I. Saibari (baja, Ankle Injury); D. Upamecano (baja, Knee Injury); J. Urbig (baja, Head Injury)
+**Slavia Praha:** S. Chaloupek (baja, Muscle Injury); T. Chory (baja, Disciplinary Reasons); H. Kante (baja, Injury); O. Kolar (baja, Off the Roster); D. Moses (baja, Hamstring Injury); I. Ogbu (baja, Achilles Tendon Injury); A. Ouanda (baja, Injury); L. Provod (baja, Surgery); D. Sturm (baja, Muscle Injury); T. Diakite (duda, Health Problems)
 
 ## Enfrentamientos directos recientes
 _Sin precedentes recientes._

@@ -1,7 +1,7 @@
 # AZ Alkmaar – Sturm Graz
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · AFAS Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:25_
@@ -56,53 +56,53 @@ _Actualizadas: 05/12 15:25_
 ## Estadísticas de equipo
 | | AZ Alkmaar (total) | AZ Alkmaar en casa | Sturm Graz (total) | Sturm Graz fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 8 | 9 | 4 |
-| Forma (últimos 5) | EVVVD | VDDVV | DDVDE | DDDV |
-| Balance | 11V 3E 5D | 5V 1E 2D | 3V 1E 5D | 1V 0E 3D |
-| Goles a favor / partido | 2,16 | 2,00 | 1,11 | 0,75 |
-| Goles en contra / partido | 1,26 | 1,38 | 1,33 | 2,00 |
-| Goles a favor 1ª parte | 0,58 | 0,62 | 0,44 | 0,25 |
-| Goles a favor 2ª parte | 1,58 | 1,38 | 0,67 | 0,50 |
-| Goles en contra 1ª parte | 0,74 | 0,50 | 0,56 | 0,75 |
-| Goles en contra 2ª parte | 0,53 | 0,88 | 0,78 | 1,25 |
-| Más de 1,5 goles | 84% | 88% | 67% | 100% |
-| Más de 2,5 goles | 53% | 50% | 44% | 50% |
-| Más de 3,5 goles | 42% | 25% | 33% | 25% |
-| Ambos marcan | 58% | 62% | 22% | 25% |
-| Portería a cero | 21% | 25% | 44% | 25% |
-| Se queda sin marcar | 21% | 12% | 44% | 50% |
-| xG a favor | 2,04 | 2,52 | 1,53 | 0,86 |
-| xG en contra | 1,29 | 1,20 | 1,88 | 2,75 |
-| Tiros / partido | 17,0 | 17,1 | 14,9 | 10,0 |
-| Tiros a puerta / partido | 6,0 | 5,6 | 4,6 | 4,2 |
-| Tiros recibidos | 10,6 | 8,9 | 17,1 | 19,8 |
-| Tiros a puerta recibidos | 3,4 | 3,0 | 5,9 | 7,0 |
-| Posesión media % | 58 | 57 | 39 | 35 |
-| Córners a favor | 6,6 | 6,5 | 4,6 | 2,8 |
-| Córners en contra | 3,6 | 3,0 | 6,3 | 7,2 |
-| Córners a favor 1ª parte | 2,4 | 2,5 | 1,4 | 1,0 |
-| Córners a favor 2ª parte | 4,2 | 4,0 | 3,1 | 1,8 |
-| Córners totales del partido | 10,2 | 9,5 | 10,9 | 10,0 |
-| Córners totales 1ª parte | 4,1 | 3,8 | 4,6 | 4,0 |
+| Partidos analizados | 20 | 9 | 9 | 4 |
+| Forma (últimos 5) | DEVVV | DVDDV | DDVDE | DDDV |
+| Balance | 11V 3E 6D | 5V 1E 3D | 3V 1E 5D | 1V 0E 3D |
+| Goles a favor / partido | 2,10 | 1,89 | 1,11 | 0,75 |
+| Goles en contra / partido | 1,30 | 1,44 | 1,33 | 2,00 |
+| Goles a favor 1ª parte | 0,55 | 0,56 | 0,44 | 0,25 |
+| Goles a favor 2ª parte | 1,55 | 1,33 | 0,67 | 0,50 |
+| Goles en contra 1ª parte | 0,75 | 0,56 | 0,56 | 0,75 |
+| Goles en contra 2ª parte | 0,55 | 0,89 | 0,78 | 1,25 |
+| Más de 1,5 goles | 85% | 89% | 67% | 100% |
+| Más de 2,5 goles | 55% | 56% | 44% | 50% |
+| Más de 3,5 goles | 40% | 22% | 33% | 25% |
+| Ambos marcan | 60% | 67% | 22% | 25% |
+| Portería a cero | 20% | 22% | 44% | 25% |
+| Se queda sin marcar | 20% | 11% | 44% | 50% |
+| xG a favor | 2,06 | 2,49 | 1,53 | 0,86 |
+| xG en contra | 1,25 | 1,12 | 1,88 | 2,75 |
+| Tiros / partido | 16,9 | 16,9 | 14,9 | 10,0 |
+| Tiros a puerta / partido | 6,0 | 5,8 | 4,6 | 4,2 |
+| Tiros recibidos | 10,4 | 8,7 | 17,1 | 19,8 |
+| Tiros a puerta recibidos | 3,3 | 2,9 | 5,9 | 7,0 |
+| Posesión media % | 58 | 56 | 39 | 35 |
+| Córners a favor | 6,5 | 6,4 | 4,6 | 2,8 |
+| Córners en contra | 3,7 | 3,2 | 6,3 | 7,2 |
+| Córners a favor 1ª parte | 2,4 | 2,6 | 1,4 | 1,0 |
+| Córners a favor 2ª parte | 4,2 | 3,9 | 3,1 | 1,8 |
+| Córners totales del partido | 10,2 | 9,7 | 10,9 | 10,0 |
+| Córners totales 1ª parte | 4,1 | 3,9 | 4,6 | 4,0 |
 | Córners totales 2ª parte | 6,2 | 5,8 | 6,3 | 6,0 |
-| Más de 8,5 córners | 68% | 50% | 78% | 75% |
-| Más de 9,5 córners | 47% | 38% | 67% | 75% |
-| Más de 10,5 córners | 47% | 38% | 44% | 25% |
-| Faltas cometidas | 12,0 | 11,9 | 16,6 | 17,0 |
-| Faltas recibidas | 12,5 | 13,2 | 10,9 | 11,0 |
-| Amarillas propias | 1,5 | 1,2 | 2,0 | 2,5 |
-| Amarillas del rival | 1,7 | 1,6 | 1,4 | 0,8 |
+| Más de 8,5 córners | 70% | 56% | 78% | 75% |
+| Más de 9,5 córners | 50% | 44% | 67% | 75% |
+| Más de 10,5 córners | 50% | 44% | 44% | 25% |
+| Faltas cometidas | 11,9 | 11,8 | 16,6 | 17,0 |
+| Faltas recibidas | 12,6 | 13,2 | 10,9 | 11,0 |
+| Amarillas propias | 1,8 | 1,8 | 2,0 | 2,5 |
+| Amarillas del rival | 1,9 | 1,9 | 1,4 | 0,8 |
 | Rojas / partido | 0,00 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles AZ Alkmaar | Recibe AZ Alkmaar | Tarjetas AZ Alkmaar | Goles Sturm Graz | Recibe Sturm Graz | Tarjetas Sturm Graz |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 6 | 3 | 2 | 1 | 1 |
+| 1-15' | 3 | 7 | 3 | 2 | 1 | 1 |
 | 16-30' | 5 | 5 | 5 | 0 | 1 | 1 |
-| 31-45' | 3 | 3 | 3 | 3 | 3 | 2 |
-| 46-60' | 8 | 4 | 5 | 3 | 0 | 4 |
+| 31-45' | 3 | 3 | 5 | 3 | 3 | 2 |
+| 46-60' | 8 | 4 | 6 | 3 | 0 | 4 |
 | 61-75' | 8 | 2 | 5 | 2 | 3 | 4 |
-| 76-90' | 14 | 4 | 8 | 1 | 4 | 6 |
+| 76-90' | 15 | 5 | 13 | 1 | 4 | 6 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -115,35 +115,35 @@ _Sin precedentes recientes._
 ## Últimos partidos de AZ Alkmaar
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Eredivisie | AZ Alkmaar 1-2 PSV Eindhoven | casa | 6-5 | 15 (7) - 7 (2) | 6-4 |
 | 2026-11-29 | Eredivisie | PEC Zwolle 1-1 AZ Alkmaar | fuera | 11-2 | 23 (5) - 10 (3) | 1-2 |
 | 2026-11-26 | Europa League | Sparta Praha 2-4 AZ Alkmaar | fuera | 0-2 | 18 (6) - 19 (5) | 3-1 |
 | 2026-11-22 | Eredivisie | Sparta Rotterdam 1-5 AZ Alkmaar | fuera | 4-5 | 14 (8) - 11 (2) | 1-3 |
 | 2026-11-08 | Eredivisie | AZ Alkmaar 4-3 Groningen | casa | 7-0 | 19 (5) - 9 (5) | 1-2 |
 | 2026-11-05 | Europa League | AZ Alkmaar 1-2 Juventus | casa | 4-2 | 18 (3) - 9 (3) | 1-3 |
-| 2026-10-31 | Eredivisie | Ajax 1-0 AZ Alkmaar | fuera | 8-1 | 19 (5) - 9 (2) | 2-1 |
 
 ## Jugadores de AZ Alkmaar
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| J. De Busser | G | 19 | 1710 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,3 | 0 | 0 |
-| P. Koopmeiners | M | 19 | 1705 | 3 | 1 | 21 | 1,1 | 8 | 0,4 | 35 | 12 | 0,6 | 3 | 0 |
-| R. Daal | M | 19 | 1492 | 7 | 5 | 37 | 1,9 | 18 | 0,9 | 9 | 30 | 1,6 | 3 | 0 |
-| M. Meerdink | F | 18 | 1381 | 9 | 3 | 45 | 2,5 | 21 | 1,2 | 29 | 24 | 1,3 | 0 | 0 |
-| D. Kwakman | M | 18 | 1340 | 2 | 2 | 22 | 1,2 | 7 | 0,4 | 10 | 31 | 1,7 | 0 | 0 |
-| W. Goes | D | 17 | 1323 | 0 | 1 | 8 | 0,5 | 0 | 0,0 | 14 | 17 | 1,0 | 3 | 0 |
-| E. Dijkstra | D | 16 | 1263 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 6 | 14 | 0,9 | 1 | 0 |
-| M. Chávez | D | 16 | 1181 | 3 | 5 | 13 | 0,8 | 8 | 0,5 | 17 | 15 | 0,9 | 1 | 0 |
+| J. De Busser | G | 20 | 1800 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,2 | 1 | 0 |
+| P. Koopmeiners | M | 20 | 1795 | 3 | 2 | 25 | 1,2 | 9 | 0,5 | 36 | 12 | 0,6 | 4 | 0 |
+| R. Daal | F | 20 | 1582 | 7 | 5 | 37 | 1,9 | 18 | 0,9 | 10 | 32 | 1,6 | 3 | 0 |
+| M. Meerdink | F | 19 | 1471 | 10 | 3 | 48 | 2,5 | 23 | 1,2 | 31 | 28 | 1,5 | 0 | 0 |
+| D. Kwakman | M | 19 | 1430 | 2 | 2 | 23 | 1,2 | 7 | 0,4 | 10 | 31 | 1,6 | 0 | 0 |
+| W. Goes | D | 18 | 1407 | 0 | 1 | 8 | 0,4 | 0 | 0,0 | 15 | 18 | 1,0 | 3 | 0 |
+| E. Dijkstra | D | 17 | 1334 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 6 | 14 | 0,8 | 1 | 0 |
+| M. Chávez | D | 17 | 1252 | 3 | 5 | 13 | 0,8 | 8 | 0,5 | 18 | 16 | 0,9 | 1 | 0 |
 | L. Schouten | D | 14 | 1181 | 1 | 0 | 8 | 0,6 | 1 | 0,1 | 17 | 6 | 0,4 | 2 | 0 |
-| C. Stengs | M | 18 | 835 | 2 | 3 | 15 | 0,8 | 6 | 0,3 | 14 | 6 | 0,3 | 1 | 0 |
-| A. Oufkir | M | 18 | 722 | 5 | 0 | 21 | 1,2 | 12 | 0,7 | 19 | 12 | 0,7 | 7 | 0 |
+| C. Stengs | M | 19 | 865 | 2 | 3 | 17 | 0,9 | 7 | 0,4 | 14 | 7 | 0,4 | 2 | 0 |
+| W. Hoedt | D | 10 | 783 | 0 | 0 | 5 | 0,5 | 1 | 0,1 | 12 | 6 | 0,6 | 3 | 0 |
+| A. Oufkir | F | 19 | 782 | 5 | 0 | 24 | 1,3 | 15 | 0,8 | 20 | 13 | 0,7 | 7 | 0 |
+| J. Clasie | M | 14 | 727 | 2 | 0 | 8 | 0,6 | 2 | 0,1 | 3 | 0 | 0,0 | 1 | 0 |
 | V. Byskov | M | 14 | 704 | 1 | 3 | 19 | 1,4 | 8 | 0,6 | 3 | 11 | 0,8 | 0 | 0 |
-| W. Hoedt | D | 9 | 693 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 11 | 6 | 0,7 | 2 | 0 |
 | Weslley Patati | M | 13 | 663 | 3 | 1 | 24 | 1,8 | 9 | 0,7 | 15 | 15 | 1,2 | 3 | 0 |
-| J. Clasie | M | 13 | 637 | 2 | 0 | 8 | 0,6 | 2 | 0,2 | 2 | 0 | 0,0 | 0 | 0 |
-| M. de Wit | D | 11 | 536 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 6 | 3 | 0,3 | 1 | 0 |
+| M. de Wit | D | 12 | 555 | 0 | 0 | 4 | 0,3 | 0 | 0,0 | 6 | 4 | 0,3 | 1 | 0 |
 | K. Smit | M | 8 | 459 | 0 | 2 | 9 | 1,1 | 2 | 0,2 | 8 | 4 | 0,5 | 0 | 0 |
-| B. Kovacs | F | 10 | 314 | 0 | 1 | 16 | 1,6 | 2 | 0,2 | 4 | 10 | 1,0 | 0 | 0 |
-| D. Kasius | D | 9 | 261 | 0 | 0 | 6 | 0,7 | 1 | 0,1 | 1 | 2 | 0,2 | 1 | 0 |
+| B. Kovacs | F | 11 | 320 | 0 | 1 | 16 | 1,5 | 2 | 0,2 | 4 | 11 | 1,0 | 0 | 0 |
+| D. Kasius | D | 10 | 280 | 0 | 0 | 6 | 0,6 | 1 | 0,1 | 3 | 2 | 0,2 | 2 | 0 |
 | S. Maikuma | D | 9 | 200 | 1 | 1 | 2 | 0,2 | 2 | 0,2 | 5 | 4 | 0,4 | 1 | 0 |
 
 ## Últimos partidos de Sturm Graz

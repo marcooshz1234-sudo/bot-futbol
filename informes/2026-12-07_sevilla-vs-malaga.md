@@ -1,10 +1,10 @@
 # Sevilla – Malaga
 **LaLiga** · Regular Season - 15 · 07/12/2026 21:00 (hora España) · Estadio Ramón Sánchez-Pizjuán
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:26_
+_Actualizadas: 06/12 04:11_
 
 - **1X2:** 1 **1.42**  ·  X **4.50**  ·  2 **7.50**
 - **Doble oportunidad:** 1X **1.10**  ·  12 **1.18**  ·  X2 **2.75**
@@ -30,7 +30,7 @@ _Actualizadas: 05/12 21:26_
     - 0,5: más **1.73** · menos **2.00**
     - 1,5: más **5.00** · menos **1.17**
 - **Córners más/menos:**
-    - 9,5: más **1.91** · menos **1.80**
+    - 9,5: más **2.00** · menos **1.80**
 - **Córners 1X2:** 1 **1.30**  ·  X **9.50**  ·  2 **4.00**
 - **1X2 descanso:** 1 **1.91**  ·  X **2.40**  ·  2 **7.00**
 - **Goals Over/Under - Second Half:**

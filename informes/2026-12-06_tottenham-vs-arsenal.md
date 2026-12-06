@@ -1,10 +1,10 @@
 # Tottenham – Arsenal
 **Premier League** · Regular Season - 14 · 06/12/2026 17:30 (hora España) · Tottenham Hotspur Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:26_
+_Actualizadas: 06/12 04:11_
 
 - **1X2:** 1 **4.00**  ·  X **3.40**  ·  2 **1.95**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.30**  ·  X2 **1.22**

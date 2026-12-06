@@ -1,7 +1,7 @@
 # Malaga – Barcelona
 **LaLiga** · Regular Season - 16 · 13/12/2026 17:00 (hora España) · Estadio La Rosaleda
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:29_
@@ -55,42 +55,42 @@ _Actualizadas: 05/12 21:29_
 ## Estadísticas de equipo
 | | Malaga (total) | Malaga en casa | Barcelona (total) | Barcelona fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 7 | 20 | 10 |
+| Partidos analizados | 16 | 7 | 21 | 10 |
 | Forma (últimos 5) | VDDDD | DDDED | VVVVV | VVVDV |
-| Balance | 2V 5E 9D | 0V 3E 4D | 18V 0E 2D | 9V 0E 1D |
-| Goles a favor / partido | 1,06 | 1,29 | 3,80 | 3,90 |
-| Goles en contra / partido | 1,75 | 2,29 | 1,20 | 1,30 |
-| Goles a favor 1ª parte | 0,31 | 0,57 | 1,55 | 1,40 |
-| Goles a favor 2ª parte | 0,75 | 0,71 | 2,25 | 2,50 |
-| Goles en contra 1ª parte | 1,06 | 1,43 | 0,55 | 0,60 |
-| Goles en contra 2ª parte | 0,69 | 0,86 | 0,65 | 0,70 |
+| Balance | 2V 5E 9D | 0V 3E 4D | 19V 0E 2D | 9V 0E 1D |
+| Goles a favor / partido | 1,06 | 1,29 | 3,81 | 3,90 |
+| Goles en contra / partido | 1,75 | 2,29 | 1,19 | 1,30 |
+| Goles a favor 1ª parte | 0,31 | 0,57 | 1,52 | 1,40 |
+| Goles a favor 2ª parte | 0,75 | 0,71 | 2,29 | 2,50 |
+| Goles en contra 1ª parte | 1,06 | 1,43 | 0,52 | 0,60 |
+| Goles en contra 2ª parte | 0,69 | 0,86 | 0,67 | 0,70 |
 | Más de 1,5 goles | 81% | 86% | 100% | 100% |
 | Más de 2,5 goles | 44% | 57% | 95% | 100% |
-| Más de 3,5 goles | 25% | 43% | 70% | 90% |
-| Ambos marcan | 56% | 86% | 75% | 80% |
-| Portería a cero | 19% | 14% | 25% | 20% |
+| Más de 3,5 goles | 25% | 43% | 71% | 90% |
+| Ambos marcan | 56% | 86% | 76% | 80% |
+| Portería a cero | 19% | 14% | 24% | 20% |
 | Se queda sin marcar | 31% | 14% | 0% | 0% |
-| xG a favor | 1,03 | 1,44 | 3,10 | 3,16 |
+| xG a favor | 1,03 | 1,44 | 3,12 | 3,16 |
 | xG en contra | 1,85 | 2,13 | 1,10 | 1,38 |
 | Tiros / partido | 11,3 | 13,4 | 20,6 | 19,7 |
-| Tiros a puerta / partido | 3,4 | 4,6 | 8,4 | 8,6 |
+| Tiros a puerta / partido | 3,4 | 4,6 | 8,3 | 8,6 |
 | Tiros recibidos | 15,9 | 14,1 | 7,8 | 8,7 |
 | Tiros a puerta recibidos | 5,7 | 6,0 | 3,8 | 4,8 |
 | Posesión media % | 49 | 51 | 68 | 67 |
-| Córners a favor | 5,1 | 6,3 | 6,2 | 4,3 |
+| Córners a favor | 5,1 | 6,3 | 6,0 | 4,3 |
 | Córners en contra | 5,2 | 4,4 | 3,1 | 2,5 |
-| Córners a favor 1ª parte | 1,9 | 2,7 | 3,4 | 2,1 |
-| Córners a favor 2ª parte | 3,1 | 3,6 | 2,8 | 2,2 |
-| Córners totales del partido | 10,3 | 10,7 | 9,3 | 6,8 |
+| Córners a favor 1ª parte | 1,9 | 2,7 | 3,3 | 2,1 |
+| Córners a favor 2ª parte | 3,1 | 3,6 | 2,7 | 2,2 |
+| Córners totales del partido | 10,3 | 10,7 | 9,1 | 6,8 |
 | Córners totales 1ª parte | 4,7 | 4,9 | 5,0 | 3,4 |
-| Córners totales 2ª parte | 5,6 | 5,9 | 4,2 | 3,4 |
-| Más de 8,5 córners | 79% | 100% | 50% | 20% |
-| Más de 9,5 córners | 57% | 71% | 50% | 20% |
-| Más de 10,5 córners | 43% | 43% | 40% | 10% |
-| Faltas cometidas | 11,9 | 11,7 | 10,6 | 10,1 |
-| Faltas recibidas | 11,1 | 9,7 | 11,3 | 11,2 |
+| Córners totales 2ª parte | 5,6 | 5,9 | 4,1 | 3,4 |
+| Más de 8,5 córners | 79% | 100% | 48% | 20% |
+| Más de 9,5 córners | 57% | 71% | 48% | 20% |
+| Más de 10,5 córners | 43% | 43% | 38% | 10% |
+| Faltas cometidas | 11,9 | 11,7 | 10,7 | 10,1 |
+| Faltas recibidas | 11,1 | 9,7 | 11,4 | 11,2 |
 | Amarillas propias | 2,2 | 2,9 | 1,4 | 1,0 |
-| Amarillas del rival | 2,3 | 2,7 | 1,9 | 1,4 |
+| Amarillas del rival | 2,3 | 2,7 | 2,0 | 1,4 |
 | Rojas / partido | 0,07 | 0,14 | 0,05 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
@@ -98,10 +98,10 @@ _Actualizadas: 05/12 21:29_
 |---|---|---|---|---|---|---|
 | 1-15' | 1 | 2 | 0 | 10 | 5 | 1 |
 | 16-30' | 1 | 7 | 4 | 11 | 4 | 3 |
-| 31-45' | 3 | 8 | 10 | 10 | 2 | 6 |
-| 46-60' | 3 | 3 | 1 | 16 | 2 | 7 |
-| 61-75' | 3 | 3 | 8 | 14 | 3 | 5 |
-| 76-90' | 6 | 5 | 13 | 15 | 8 | 9 |
+| 31-45' | 3 | 8 | 10 | 11 | 2 | 6 |
+| 46-60' | 3 | 3 | 1 | 17 | 2 | 7 |
+| 61-75' | 3 | 3 | 8 | 15 | 3 | 5 |
+| 76-90' | 6 | 5 | 13 | 16 | 9 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -153,33 +153,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Barcelona
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | LaLiga | Barcelona 4-1 Celta Vigo | casa | 2-3 | 21 (6) - 8 (5) | 1-5 |
 | 2026-12-02 | LaLiga | Barcelona 2-1 Atletico Madrid | casa | 5-7 | 13 (7) - 10 (5) | 3-1 |
 | 2026-11-29 | LaLiga | Deportivo La Coruna 1-5 Barcelona | fuera | 8-4 | 23 (12) - 7 (5) | 2-1 |
 | 2026-11-25 | Champions League | Sabah FA 1-4 Barcelona | fuera | 6-4 | 25 (14) - 8 (3) | 0-1 |
 | 2026-11-22 | LaLiga | Barcelona 3-2 Villarreal | casa | 10-0 | 30 (9) - 4 (2) | 2-4 |
 | 2026-11-08 | LaLiga | Atletico Madrid 1-2 Barcelona | fuera | 2-4 | 19 (4) - 9 (4) | 1-3 |
-| 2026-11-03 | Champions League | Barcelona 3-0 Aston Villa | casa | 4-8 | 16 (8) - 9 (1) | 1-3 |
 
 ## Jugadores de Barcelona
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Joan García | G | 19 | 1665 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,3 | 0 | 0 |
+| Joan García | G | 20 | 1755 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,2 | 0 | 0 |
 | Lamine Yamal | M | 19 | 1597 | 15 | 15 | 86 | 4,5 | 32 | 1,7 | 23 | 37 | 1,9 | 4 | 0 |
-| Pedri | M | 20 | 1427 | 1 | 5 | 14 | 0,7 | 2 | 0,1 | 3 | 18 | 0,9 | 1 | 0 |
-| Gerard Martín | D | 18 | 1389 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 14 | 10 | 0,6 | 2 | 0 |
-| Pau Cubarsí Paredes | D | 15 | 1322 | 0 | 2 | 4 | 0,3 | 1 | 0,1 | 9 | 5 | 0,3 | 2 | 0 |
-| Raphinha | F | 18 | 1298 | 23 | 3 | 47 | 2,6 | 30 | 1,7 | 10 | 11 | 0,6 | 2 | 0 |
-| A. Gordon | M | 19 | 1217 | 5 | 5 | 41 | 2,2 | 25 | 1,3 | 15 | 12 | 0,6 | 1 | 0 |
-| Fermín | M | 17 | 1175 | 9 | 7 | 35 | 2,1 | 21 | 1,2 | 26 | 14 | 0,8 | 3 | 1 |
-| Rodri | M | 16 | 1058 | 1 | 1 | 5 | 0,3 | 2 | 0,1 | 11 | 12 | 0,8 | 1 | 0 |
-| João Cancelo | D | 17 | 959 | 2 | 3 | 15 | 0,9 | 6 | 0,4 | 13 | 5 | 0,3 | 4 | 0 |
-| Eric García | D | 13 | 932 | 1 | 0 | 10 | 0,8 | 3 | 0,2 | 8 | 4 | 0,3 | 0 | 0 |
-| K. Adeyemi | F | 19 | 738 | 5 | 2 | 32 | 1,7 | 14 | 0,7 | 8 | 21 | 1,1 | 2 | 0 |
+| Pedri | M | 21 | 1461 | 1 | 5 | 14 | 0,7 | 2 | 0,1 | 3 | 18 | 0,9 | 1 | 0 |
+| Pau Cubarsí Paredes | D | 16 | 1412 | 0 | 2 | 4 | 0,2 | 1 | 0,1 | 9 | 6 | 0,4 | 2 | 0 |
+| Gerard Martín | D | 19 | 1407 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 14 | 10 | 0,5 | 2 | 0 |
+| Raphinha | F | 19 | 1332 | 25 | 3 | 50 | 2,6 | 32 | 1,7 | 10 | 12 | 0,6 | 2 | 0 |
+| A. Gordon | F | 20 | 1289 | 6 | 5 | 45 | 2,2 | 26 | 1,3 | 17 | 13 | 0,7 | 1 | 0 |
+| Fermín | M | 18 | 1265 | 9 | 8 | 39 | 2,2 | 22 | 1,2 | 30 | 16 | 0,9 | 4 | 1 |
+| Rodri | M | 17 | 1130 | 1 | 1 | 7 | 0,4 | 2 | 0,1 | 12 | 12 | 0,7 | 1 | 0 |
+| João Cancelo | D | 18 | 1049 | 2 | 4 | 16 | 0,9 | 6 | 0,3 | 17 | 7 | 0,4 | 4 | 0 |
+| Eric García | D | 14 | 1012 | 1 | 0 | 10 | 0,7 | 3 | 0,2 | 9 | 4 | 0,3 | 0 | 0 |
+| K. Adeyemi | F | 20 | 828 | 5 | 3 | 36 | 1,8 | 14 | 0,7 | 8 | 25 | 1,2 | 2 | 0 |
+| J. Koundé | D | 13 | 755 | 1 | 1 | 5 | 0,4 | 3 | 0,2 | 7 | 7 | 0,5 | 0 | 0 |
+| Dani Olmo | M | 17 | 738 | 2 | 5 | 24 | 1,4 | 11 | 0,6 | 6 | 20 | 1,2 | 2 | 0 |
 | X. Espart | D | 9 | 724 | 2 | 2 | 7 | 0,8 | 3 | 0,3 | 15 | 6 | 0,7 | 1 | 0 |
-| Dani Olmo | M | 16 | 720 | 2 | 5 | 24 | 1,5 | 11 | 0,7 | 6 | 20 | 1,2 | 2 | 0 |
 | Marc Bernal | M | 15 | 674 | 0 | 2 | 8 | 0,5 | 1 | 0,1 | 15 | 8 | 0,5 | 2 | 0 |
-| J. Koundé | D | 12 | 665 | 1 | 1 | 5 | 0,4 | 3 | 0,2 | 6 | 7 | 0,6 | 0 | 0 |
 | A. Christensen | D | 10 | 557 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 8 | 2 | 0,2 | 0 | 0 |
-| Gabriel Jesus | F | 12 | 390 | 5 | 1 | 17 | 1,4 | 9 | 0,8 | 2 | 7 | 0,6 | 0 | 0 |
+| Gabriel Jesus | F | 13 | 446 | 5 | 1 | 18 | 1,4 | 9 | 0,7 | 2 | 8 | 0,6 | 0 | 0 |
+| Gavi | M | 14 | 416 | 1 | 0 | 4 | 0,3 | 4 | 0,3 | 11 | 4 | 0,3 | 0 | 0 |
 | F. de Jong | M | 7 | 382 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 4 | 3 | 0,4 | 0 | 0 |
-| Gavi | M | 13 | 360 | 0 | 0 | 2 | 0,2 | 2 | 0,2 | 10 | 3 | 0,2 | 0 | 0 |

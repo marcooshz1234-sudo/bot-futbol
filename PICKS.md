@@ -1,6 +1,6 @@
 # Picks del Analista
 
-_Generado el 2026-12-05 21:35 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
+_Generado el 2026-12-06 04:17 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Domingo 06/12
 
@@ -8,6 +8,12 @@ _Generado el 2026-12-05 21:35 (hora España). Cuotas de Bet365. Criterio: cuota 
 - AC Milan ve más de 0,5 tarjetas (1,57) · AC Milan 9/10 · Parma (en contra) 7/9
 - Lazio gana alguna de las dos partes (1,50) · Lazio 10/10 · Atalanta 7/10
 - Juventus ve más de 0,5 tarjetas (1,44) · Juventus 8/10 · Udinese (en contra) 7/10
+
+**🎯 Combi del partido Celta de Vigo II–Mallorca · cuota sumada 12,56**
+- Celta de Vigo II o empate (1,91) · Celta de Vigo II 6/10 · Mallorca 7/10
+- Más de 1,5 goles en la 2ª parte del Celta de Vigo II–Mallorca (2,00) · Celta de Vigo II 7/10 · Mallorca 6/10
+- Más de 9,5 córners en Celta de Vigo II–Mallorca (1,90) · Celta de Vigo II 8/10 · Mallorca 6/8
+- Mallorca ve más de 2,5 tarjetas (1,73) · Celta de Vigo II (en contra) 7/10 · Mallorca 7/10
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
@@ -33,12 +39,14 @@ _Generado el 2026-12-05 21:35 (hora España). Cuotas de Bet365. Criterio: cuota 
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
+| 20:45 | Gana el Stoke City | resultado | 2.30 | 70% | Lincoln 7/10 · Stoke City 7/10 |
 | 21:00 | Tenerife hace más de 3,5 córners | corners | 1.67 | 88% | Granada CF (en contra) 7/8 · Tenerife 7/8 |
 
 ## Jueves 10/12
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
+| 18:45 | Marseille gana alguna de las dos partes | resultado | 1.73 | 75% | Marseille 8/10 · Celta Vigo 7/10 |
 | 18:45 | Ambos marcan en SC Freiburg–Panathinaikos | goles | 1.67 | 85% | SC Freiburg 7/10 · Panathinaikos 10/10 |
 
 ## Viernes 11/12

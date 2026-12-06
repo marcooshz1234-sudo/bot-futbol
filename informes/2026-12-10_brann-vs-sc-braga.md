@@ -1,7 +1,7 @@
 # Brann – SC Braga
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Brann Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:25_
@@ -51,53 +51,53 @@ _Actualizadas: 05/12 15:25_
 ## Estadísticas de equipo
 | | Brann (total) | Brann en casa | SC Braga (total) | SC Braga fuera |
 |---|---|---|---|---|
-| Partidos analizados | 10 | 5 | 23 | 13 |
-| Forma (últimos 5) | DEVVV | DVVDV | EVVVE | EVVED |
-| Balance | 5V 3E 2D | 3V 0E 2D | 12V 6E 5D | 4V 6E 3D |
-| Goles a favor / partido | 2,10 | 1,80 | 1,30 | 0,77 |
-| Goles en contra / partido | 1,60 | 1,80 | 0,65 | 0,77 |
-| Goles a favor 1ª parte | 0,80 | 0,60 | 0,52 | 0,23 |
-| Goles a favor 2ª parte | 1,30 | 1,20 | 0,78 | 0,54 |
-| Goles en contra 1ª parte | 0,50 | 0,80 | 0,22 | 0,38 |
-| Goles en contra 2ª parte | 1,10 | 1,00 | 0,43 | 0,38 |
-| Más de 1,5 goles | 90% | 80% | 57% | 46% |
-| Más de 2,5 goles | 70% | 80% | 39% | 31% |
-| Más de 3,5 goles | 60% | 60% | 17% | 8% |
-| Ambos marcan | 90% | 80% | 26% | 31% |
-| Portería a cero | 0% | 0% | 65% | 54% |
-| Se queda sin marcar | 10% | 20% | 26% | 46% |
-| xG a favor | 1,79 | 2,00 | 1,55 | 1,51 |
-| xG en contra | 1,53 | 1,78 | 0,77 | 0,84 |
-| Tiros / partido | 13,0 | 15,5 | 15,5 | 14,2 |
-| Tiros a puerta / partido | 5,2 | 5,8 | 4,7 | 3,7 |
-| Tiros recibidos | 14,4 | 10,5 | 8,2 | 8,5 |
+| Partidos analizados | 10 | 5 | 24 | 13 |
+| Forma (últimos 5) | DEVVV | DVVDV | VEVVV | EVVED |
+| Balance | 5V 3E 2D | 3V 0E 2D | 13V 6E 5D | 4V 6E 3D |
+| Goles a favor / partido | 2,10 | 1,80 | 1,38 | 0,77 |
+| Goles en contra / partido | 1,60 | 1,80 | 0,71 | 0,77 |
+| Goles a favor 1ª parte | 0,80 | 0,60 | 0,58 | 0,23 |
+| Goles a favor 2ª parte | 1,30 | 1,20 | 0,79 | 0,54 |
+| Goles en contra 1ª parte | 0,50 | 0,80 | 0,25 | 0,38 |
+| Goles en contra 2ª parte | 1,10 | 1,00 | 0,46 | 0,38 |
+| Más de 1,5 goles | 90% | 80% | 58% | 46% |
+| Más de 2,5 goles | 70% | 80% | 42% | 31% |
+| Más de 3,5 goles | 60% | 60% | 21% | 8% |
+| Ambos marcan | 90% | 80% | 29% | 31% |
+| Portería a cero | 0% | 0% | 62% | 54% |
+| Se queda sin marcar | 10% | 20% | 25% | 46% |
+| xG a favor | 1,79 | 2,00 | 1,59 | 1,51 |
+| xG en contra | 1,53 | 1,78 | 0,84 | 0,84 |
+| Tiros / partido | 13,0 | 15,5 | 15,6 | 14,2 |
+| Tiros a puerta / partido | 5,2 | 5,8 | 4,8 | 3,7 |
+| Tiros recibidos | 14,4 | 10,5 | 8,5 | 8,5 |
 | Tiros a puerta recibidos | 5,0 | 4,5 | 2,6 | 3,3 |
 | Posesión media % | 49 | 34 | 57 | 56 |
-| Córners a favor | 6,6 | 9,5 | 5,3 | 5,2 |
-| Córners en contra | 4,2 | 3,0 | 2,4 | 2,7 |
-| Córners a favor 1ª parte | 2,0 | 2,5 | 1,8 | 1,5 |
-| Córners a favor 2ª parte | 2,2 | 2,5 | 3,0 | 3,4 |
-| Córners totales del partido | 10,9 | 12,5 | 7,8 | 7,9 |
-| Córners totales 1ª parte | 3,0 | 3,0 | 2,6 | 2,3 |
+| Córners a favor | 6,6 | 9,5 | 5,4 | 5,2 |
+| Córners en contra | 4,2 | 3,0 | 2,5 | 2,7 |
+| Córners a favor 1ª parte | 2,0 | 2,5 | 2,0 | 1,5 |
+| Córners a favor 2ª parte | 2,2 | 2,5 | 2,9 | 3,4 |
+| Córners totales del partido | 10,9 | 12,5 | 7,9 | 7,9 |
+| Córners totales 1ª parte | 3,0 | 3,0 | 2,7 | 2,3 |
 | Córners totales 2ª parte | 3,8 | 3,8 | 4,4 | 5,0 |
-| Más de 8,5 córners | 75% | 75% | 43% | 42% |
-| Más de 9,5 córners | 75% | 75% | 29% | 33% |
-| Más de 10,5 córners | 50% | 50% | 10% | 17% |
-| Faltas cometidas | 11,5 | 11,2 | 14,3 | 15,4 |
+| Más de 8,5 córners | 75% | 75% | 45% | 42% |
+| Más de 9,5 córners | 75% | 75% | 32% | 33% |
+| Más de 10,5 córners | 50% | 50% | 9% | 17% |
+| Faltas cometidas | 11,5 | 11,2 | 14,1 | 15,4 |
 | Faltas recibidas | 12,1 | 13,8 | 12,2 | 12,7 |
 | Amarillas propias | 1,8 | 1,5 | 1,8 | 1,8 |
 | Amarillas del rival | 2,4 | 2,2 | 2,2 | 2,3 |
-| Rojas / partido | 0,25 | 0,25 | 0,05 | 0,08 |
+| Rojas / partido | 0,25 | 0,25 | 0,09 | 0,08 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Brann | Recibe Brann | Tarjetas Brann | Goles SC Braga | Recibe SC Braga | Tarjetas SC Braga |
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 1 | 1 | 3 | 1 | 0 |
-| 16-30' | 2 | 3 | 2 | 4 | 2 | 5 |
-| 31-45' | 4 | 1 | 3 | 4 | 3 | 8 |
+| 16-30' | 2 | 3 | 2 | 5 | 3 | 5 |
+| 31-45' | 4 | 1 | 3 | 5 | 3 | 9 |
 | 46-60' | 4 | 4 | 4 | 5 | 3 | 2 |
-| 61-75' | 2 | 2 | 3 | 7 | 2 | 5 |
-| 76-90' | 7 | 5 | 7 | 8 | 4 | 23 |
+| 61-75' | 2 | 2 | 3 | 7 | 2 | 6 |
+| 76-90' | 7 | 5 | 7 | 9 | 5 | 23 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -144,33 +144,33 @@ _Sin precedentes recientes._
 ## Últimos partidos de SC Braga
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Primeira Liga | SC Braga 3-2 Arouca | casa | 7-3 | 17 (6) - 15 (3) | 1-3 |
 | 2026-11-30 | Primeira Liga | Casa Pia 1-1 SC Braga | fuera | 12-2 | 22 (4) - 10 (4) | 0-1 |
 | 2026-11-26 | Conference League | SC Braga 4-0 KuPS | casa | 7-3 | 23 (10) - 4 (2) | 1-2 |
 | 2026-11-21 | Taça de Portugal | Vitória SC 0-2 SC Braga | fuera | –-– | – (–) - – (–) | 3-1 |
 | 2026-11-08 | Primeira Liga | Rio Ave 0-1 SC Braga | fuera | 8-0 | 13 (2) - 4 (3) | 1-2 |
 | 2026-11-05 | Conference League | Aarhus 0-0 SC Braga | fuera | 7-2 | 26 (8) - 14 (5) | 2-2 |
-| 2026-11-01 | Primeira Liga | SC Braga 3-0 Famalicao | casa | 7-1 | 15 (4) - 4 (1) | 5-3 |
 
 ## Jugadores de SC Braga
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Bernardo Fontes | G | 18 | 1624 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,3 | 0 | 0 |
+| Bernardo Fontes | G | 19 | 1714 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,3 | 0 | 0 |
+| João Moutinho | M | 19 | 1440 | 0 | 0 | 10 | 0,5 | 1 | 0,1 | 22 | 16 | 0,8 | 3 | 0 |
+| Pau Victor | F | 19 | 1412 | 7 | 5 | 30 | 1,6 | 19 | 1,0 | 34 | 21 | 1,1 | 3 | 0 |
 | Víctor Gómez | D | 18 | 1398 | 1 | 2 | 17 | 0,9 | 3 | 0,2 | 11 | 11 | 0,6 | 1 | 0 |
-| João Moutinho | M | 18 | 1350 | 0 | 0 | 9 | 0,5 | 1 | 0,1 | 21 | 13 | 0,7 | 3 | 0 |
-| G. Lagerbielke | D | 15 | 1345 | 1 | 0 | 15 | 1,0 | 5 | 0,3 | 21 | 11 | 0,7 | 2 | 0 |
-| Pau Victor | M | 18 | 1326 | 7 | 4 | 29 | 1,6 | 18 | 1,0 | 33 | 21 | 1,2 | 3 | 0 |
-| Ricardo Horta | M | 12 | 946 | 2 | 0 | 24 | 2,0 | 6 | 0,5 | 3 | 6 | 0,5 | 1 | 0 |
-| J. Gorby | M | 13 | 913 | 0 | 2 | 5 | 0,4 | 2 | 0,2 | 11 | 5 | 0,4 | 3 | 0 |
+| G. Lagerbielke | D | 16 | 1361 | 1 | 0 | 15 | 0,9 | 5 | 0,3 | 21 | 11 | 0,7 | 2 | 0 |
+| Ricardo Horta | M | 13 | 1036 | 2 | 0 | 28 | 2,2 | 7 | 0,5 | 3 | 6 | 0,5 | 1 | 0 |
+| J. Gorby | M | 14 | 980 | 0 | 2 | 5 | 0,4 | 2 | 0,1 | 11 | 7 | 0,5 | 3 | 0 |
 | Vitor Carvalho | M | 12 | 886 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 10 | 8 | 0,7 | 2 | 0 |
 | Diogo Travassos | D | 13 | 835 | 0 | 0 | 10 | 0,8 | 6 | 0,5 | 18 | 13 | 1,0 | 2 | 1 |
+| M. Dorgeles | M | 16 | 805 | 1 | 1 | 22 | 1,4 | 7 | 0,4 | 8 | 8 | 0,5 | 0 | 0 |
 | E. Tıknaz | M | 13 | 786 | 0 | 2 | 4 | 0,3 | 2 | 0,2 | 15 | 9 | 0,7 | 2 | 0 |
-| M. Dorgeles | M | 15 | 719 | 1 | 1 | 20 | 1,3 | 7 | 0,5 | 7 | 7 | 0,5 | 0 | 0 |
-| Gabri Martínez | M | 14 | 712 | 2 | 1 | 19 | 1,4 | 9 | 0,6 | 11 | 15 | 1,1 | 3 | 0 |
-| Gabriel Silva | M | 12 | 690 | 0 | 1 | 15 | 1,2 | 6 | 0,5 | 10 | 26 | 2,2 | 0 | 0 |
-| Fran Navarro | F | 14 | 684 | 2 | 0 | 17 | 1,2 | 6 | 0,4 | 25 | 19 | 1,4 | 3 | 0 |
-| A. Barišić | D | 8 | 637 | 0 | 1 | 6 | 0,8 | 0 | 0,0 | 7 | 2 | 0,2 | 2 | 0 |
-| A. Bajrami | D | 9 | 598 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 16 | 3 | 0,3 | 2 | 0 |
-| Sergio Barcia | D | 10 | 597 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 14 | 6 | 0,6 | 3 | 0 |
-| B. Arrey-Mbi | D | 8 | 429 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 8 | 0 | 0,0 | 0 | 0 |
-| J. Milošević | F | 11 | 393 | 1 | 0 | 16 | 1,5 | 5 | 0,5 | 3 | 8 | 0,7 | 0 | 0 |
+| Gabri Martínez | M | 15 | 773 | 4 | 1 | 24 | 1,6 | 11 | 0,7 | 12 | 16 | 1,1 | 3 | 1 |
+| Fran Navarro | F | 15 | 751 | 2 | 0 | 18 | 1,2 | 7 | 0,5 | 26 | 19 | 1,3 | 3 | 0 |
+| A. Barišić | D | 9 | 727 | 0 | 1 | 7 | 0,8 | 0 | 0,0 | 7 | 4 | 0,4 | 2 | 0 |
+| Gabriel Silva | F | 13 | 713 | 1 | 1 | 16 | 1,2 | 7 | 0,5 | 11 | 27 | 2,1 | 0 | 0 |
+| Sergio Barcia | D | 11 | 671 | 0 | 0 | 5 | 0,5 | 0 | 0,0 | 17 | 7 | 0,6 | 4 | 0 |
+| A. Bajrami | D | 10 | 602 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 16 | 3 | 0,3 | 2 | 0 |
+| B. Arrey-Mbi | D | 9 | 519 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 9 | 0 | 0,0 | 0 | 0 |
+| J. Milošević | F | 12 | 397 | 1 | 0 | 16 | 1,3 | 5 | 0,4 | 3 | 8 | 0,7 | 0 | 0 |
 | D. Huseinbašić | M | 10 | 322 | 0 | 0 | 10 | 1,0 | 3 | 0,3 | 9 | 4 | 0,4 | 0 | 0 |

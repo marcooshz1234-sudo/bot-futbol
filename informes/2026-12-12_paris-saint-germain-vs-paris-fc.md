@@ -1,7 +1,7 @@
 # Paris Saint Germain – Paris FC
 **Ligue 1** · Regular Season - 14 · 12/12/2026 17:15 (hora España) · Parc des Princes
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:28_
@@ -57,41 +57,41 @@ _Actualizadas: 05/12 21:28_
 ## Estadísticas de equipo
 | | Paris Saint Germain (total) | Paris Saint Germain en casa | Paris FC (total) | Paris FC fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 12 | 6 |
-| Forma (últimos 5) | VVEVV | VEVVV | DVVVD | DVDDV |
-| Balance | 14V 3E 1D | 6V 1E 1D | 7V 2E 3D | 2V 1E 3D |
-| Goles a favor / partido | 2,83 | 2,62 | 1,75 | 0,83 |
-| Goles en contra / partido | 1,06 | 1,00 | 0,92 | 1,00 |
-| Goles a favor 1ª parte | 1,28 | 1,12 | 0,75 | 0,50 |
-| Goles a favor 2ª parte | 1,56 | 1,50 | 1,00 | 0,33 |
-| Goles en contra 1ª parte | 0,39 | 0,12 | 0,25 | 0,33 |
-| Goles en contra 2ª parte | 0,67 | 0,88 | 0,67 | 0,67 |
-| Más de 1,5 goles | 89% | 88% | 58% | 33% |
-| Más de 2,5 goles | 72% | 62% | 58% | 33% |
-| Más de 3,5 goles | 61% | 50% | 33% | 17% |
-| Ambos marcan | 67% | 62% | 42% | 33% |
-| Portería a cero | 33% | 38% | 42% | 33% |
-| Se queda sin marcar | 0% | 0% | 33% | 50% |
-| xG a favor | 2,60 | 2,85 | 1,86 | 1,56 |
-| xG en contra | 1,33 | 1,28 | 0,99 | 0,98 |
-| Tiros / partido | 20,0 | 21,9 | 14,2 | 12,8 |
-| Tiros a puerta / partido | 8,6 | 9,9 | 5,5 | 3,8 |
-| Tiros recibidos | 11,5 | 9,6 | 9,9 | 10,7 |
-| Tiros a puerta recibidos | 3,9 | 3,4 | 3,0 | 3,3 |
-| Posesión media % | 65 | 66 | 54 | 56 |
-| Córners a favor | 5,6 | 5,6 | 4,2 | 4,3 |
-| Córners en contra | 3,2 | 2,8 | 3,2 | 4,0 |
-| Córners a favor 1ª parte | 3,1 | 3,4 | 2,2 | 2,0 |
+| Partidos analizados | 18 | 8 | 13 | 6 |
+| Forma (últimos 5) | VVEVV | VEVVV | EDVVV | DVDDV |
+| Balance | 14V 3E 1D | 6V 1E 1D | 7V 3E 3D | 2V 1E 3D |
+| Goles a favor / partido | 2,83 | 2,62 | 1,62 | 0,83 |
+| Goles en contra / partido | 1,06 | 1,00 | 0,85 | 1,00 |
+| Goles a favor 1ª parte | 1,28 | 1,12 | 0,69 | 0,50 |
+| Goles a favor 2ª parte | 1,56 | 1,50 | 0,92 | 0,33 |
+| Goles en contra 1ª parte | 0,39 | 0,12 | 0,23 | 0,33 |
+| Goles en contra 2ª parte | 0,67 | 0,88 | 0,62 | 0,67 |
+| Más de 1,5 goles | 89% | 88% | 54% | 33% |
+| Más de 2,5 goles | 72% | 62% | 54% | 33% |
+| Más de 3,5 goles | 61% | 50% | 31% | 17% |
+| Ambos marcan | 67% | 62% | 38% | 33% |
+| Portería a cero | 33% | 38% | 46% | 33% |
+| Se queda sin marcar | 0% | 0% | 38% | 50% |
+| xG a favor | 2,60 | 2,85 | 1,85 | 1,56 |
+| xG en contra | 1,33 | 1,28 | 0,92 | 0,98 |
+| Tiros / partido | 20,0 | 21,9 | 14,5 | 12,8 |
+| Tiros a puerta / partido | 8,6 | 9,9 | 5,8 | 3,8 |
+| Tiros recibidos | 11,5 | 9,6 | 9,3 | 10,7 |
+| Tiros a puerta recibidos | 3,9 | 3,4 | 2,8 | 3,3 |
+| Posesión media % | 65 | 66 | 55 | 56 |
+| Córners a favor | 5,6 | 5,6 | 4,3 | 4,3 |
+| Córners en contra | 3,2 | 2,8 | 3,1 | 4,0 |
+| Córners a favor 1ª parte | 3,1 | 3,4 | 2,3 | 2,0 |
 | Córners a favor 2ª parte | 2,5 | 2,2 | 2,0 | 2,3 |
-| Córners totales del partido | 8,8 | 8,4 | 7,5 | 8,3 |
+| Córners totales del partido | 8,8 | 8,4 | 7,4 | 8,3 |
 | Córners totales 1ª parte | 4,6 | 4,9 | 3,5 | 4,2 |
-| Córners totales 2ª parte | 4,2 | 3,5 | 4,0 | 4,2 |
-| Más de 8,5 córners | 50% | 38% | 25% | 33% |
-| Más de 9,5 córners | 39% | 25% | 17% | 17% |
-| Más de 10,5 córners | 28% | 25% | 17% | 17% |
-| Faltas cometidas | 7,5 | 7,5 | 14,2 | 14,0 |
-| Faltas recibidas | 11,4 | 11,0 | 12,7 | 12,8 |
-| Amarillas propias | 0,8 | 0,6 | 2,2 | 2,5 |
+| Córners totales 2ª parte | 4,2 | 3,5 | 3,8 | 4,2 |
+| Más de 8,5 córners | 50% | 38% | 23% | 33% |
+| Más de 9,5 córners | 39% | 25% | 15% | 17% |
+| Más de 10,5 córners | 28% | 25% | 15% | 17% |
+| Faltas cometidas | 7,5 | 7,5 | 14,0 | 14,0 |
+| Faltas recibidas | 11,4 | 11,0 | 12,5 | 12,8 |
+| Amarillas propias | 0,8 | 0,6 | 2,4 | 2,5 |
 | Amarillas del rival | 1,8 | 1,5 | 1,8 | 1,8 |
 | Rojas / partido | 0,06 | 0,00 | 0,00 | 0,00 |
 
@@ -100,10 +100,10 @@ _Actualizadas: 05/12 21:28_
 |---|---|---|---|---|---|---|
 | 1-15' | 7 | 3 | 0 | 2 | 1 | 3 |
 | 16-30' | 7 | 3 | 0 | 3 | 2 | 2 |
-| 31-45' | 9 | 1 | 4 | 4 | 0 | 4 |
+| 31-45' | 9 | 1 | 4 | 4 | 0 | 5 |
 | 46-60' | 4 | 5 | 2 | 4 | 1 | 4 |
-| 61-75' | 12 | 3 | 4 | 4 | 4 | 5 |
-| 76-90' | 12 | 4 | 6 | 4 | 3 | 8 |
+| 61-75' | 12 | 3 | 4 | 4 | 4 | 7 |
+| 76-90' | 12 | 4 | 6 | 4 | 3 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -153,33 +153,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Paris FC
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Ligue 1 | Paris FC 0-0 Le Mans | casa | 5-1 | 18 (9) - 2 (0) | 5-2 |
 | 2026-11-27 | Ligue 1 | Stade Brestois 29 1-0 Paris FC | fuera | 5-3 | 18 (8) - 17 (3) | 3-2 |
 | 2026-11-22 | Ligue 1 | Paris FC 4-0 Angers | casa | 10-2 | 18 (9) - 9 (1) | 1-1 |
 | 2026-11-07 | Ligue 1 | Auxerre 0-1 Paris FC | fuera | 5-1 | 10 (3) - 7 (2) | 1-3 |
 | 2026-11-01 | Ligue 1 | Paris FC 3-1 Monaco | casa | 3-2 | 19 (10) - 9 (2) | 2-2 |
 | 2026-10-24 | Ligue 1 | Lens 2-1 Paris FC | fuera | 1-6 | 4 (1) - 9 (3) | 3-3 |
-| 2026-10-18 | Ligue 1 | Paris FC 4-3 Rennes | casa | 3-4 | 19 (9) - 12 (7) | 3-4 |
 
 ## Jugadores de Paris FC
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| D. Coppola | D | 12 | 1080 | 1 | 1 | 5 | 0,4 | 4 | 0,3 | 10 | 3 | 0,2 | 1 | 0 |
-| P. Lees-Melou | M | 12 | 1051 | 0 | 0 | 13 | 1,1 | 4 | 0,3 | 16 | 15 | 1,2 | 3 | 0 |
-| M. Lopez | M | 12 | 1006 | 3 | 2 | 7 | 0,6 | 4 | 0,3 | 8 | 7 | 0,6 | 2 | 0 |
-| K. Trapp | G | 11 | 990 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 4 | 0,4 | 0 | 0 |
-| L. Sinayoko | F | 11 | 959 | 9 | 5 | 25 | 2,3 | 19 | 1,7 | 15 | 14 | 1,3 | 2 | 0 |
-| P. Pagis | M | 12 | 936 | 2 | 3 | 19 | 1,6 | 8 | 0,7 | 15 | 20 | 1,7 | 1 | 0 |
-| I. Kebbal | M | 12 | 882 | 1 | 1 | 19 | 1,6 | 7 | 0,6 | 11 | 25 | 2,1 | 2 | 0 |
-| A. Camara | D | 10 | 741 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 10 | 4 | 0,4 | 0 | 0 |
-| L. Koleosho | M | 10 | 706 | 2 | 1 | 18 | 1,8 | 9 | 0,9 | 15 | 9 | 0,9 | 3 | 0 |
-| H. Traoré | D | 9 | 674 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 10 | 4 | 0,4 | 4 | 0 |
-| S. Chergui | D | 8 | 633 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 14 | 2 | 0,2 | 2 | 0 |
-| Otávio | D | 9 | 578 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 15 | 14 | 1,6 | 2 | 0 |
+| D. Coppola | D | 13 | 1170 | 1 | 1 | 6 | 0,5 | 5 | 0,4 | 10 | 3 | 0,2 | 1 | 0 |
+| P. Lees-Melou | M | 13 | 1141 | 0 | 0 | 16 | 1,2 | 6 | 0,5 | 18 | 15 | 1,2 | 3 | 0 |
+| M. Lopez | M | 13 | 1096 | 3 | 2 | 7 | 0,5 | 4 | 0,3 | 8 | 8 | 0,6 | 3 | 0 |
+| K. Trapp | G | 12 | 1080 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 4 | 0,3 | 1 | 0 |
+| L. Sinayoko | F | 12 | 1049 | 9 | 5 | 29 | 2,4 | 21 | 1,8 | 17 | 16 | 1,3 | 3 | 0 |
+| P. Pagis | M | 13 | 1026 | 2 | 3 | 22 | 1,7 | 8 | 0,6 | 15 | 22 | 1,7 | 1 | 0 |
+| I. Kebbal | M | 13 | 955 | 1 | 1 | 21 | 1,6 | 9 | 0,7 | 11 | 27 | 2,1 | 2 | 0 |
+| A. Camara | D | 11 | 815 | 0 | 0 | 7 | 0,6 | 3 | 0,3 | 10 | 4 | 0,4 | 0 | 0 |
+| L. Koleosho | M | 11 | 795 | 2 | 1 | 20 | 1,8 | 10 | 0,9 | 18 | 11 | 1,0 | 4 | 0 |
+| H. Traoré | D | 10 | 764 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 10 | 4 | 0,4 | 4 | 0 |
+| S. Chergui | D | 9 | 707 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 15 | 3 | 0,3 | 2 | 0 |
+| Otávio | D | 10 | 594 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 17 | 14 | 1,4 | 2 | 0 |
 | R. Matondo | M | 12 | 426 | 0 | 0 | 7 | 0,6 | 3 | 0,2 | 8 | 3 | 0,2 | 1 | 0 |
-| M. Simon | M | 9 | 350 | 0 | 1 | 5 | 0,6 | 2 | 0,2 | 3 | 6 | 0,7 | 0 | 0 |
+| M. Simon | F | 10 | 351 | 0 | 1 | 5 | 0,5 | 2 | 0,2 | 3 | 6 | 0,6 | 0 | 0 |
 | M. Mbow | D | 8 | 344 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 3 | 0,4 | 1 | 0 |
-| E. Zabi | M | 10 | 230 | 1 | 1 | 6 | 0,6 | 1 | 0,1 | 6 | 2 | 0,2 | 1 | 0 |
+| E. Zabi | M | 11 | 246 | 1 | 1 | 6 | 0,5 | 1 | 0,1 | 8 | 2 | 0,2 | 2 | 0 |
 | O. Nkambadio | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| J. Ikoné | F | 4 | 59 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 0 | 0 |
+| J. Ikoné | F | 5 | 76 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 0 | 0 |
 | E. Mbemba | D | 3 | 59 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | T. De Smet | D | 2 | 45 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 3 | 1,5 | 1 | 0 |

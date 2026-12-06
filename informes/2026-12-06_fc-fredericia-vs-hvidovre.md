@@ -1,10 +1,10 @@
 # FC Fredericia – Hvidovre
 **1. Division** · Regular Season - 17 · 06/12/2026 15:00 (hora España) · Monjasa Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:26_
+_Actualizadas: 06/12 04:11_
 
 - **1X2:** 1 **1.48**  ·  X **4.33**  ·  2 **6.00**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.20**  ·  X2 **2.50**
@@ -31,7 +31,10 @@ _Actualizadas: 05/12 21:26_
     - 0,5: más **1.44** · menos **2.62**
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **9.00** · menos **1.07**
-- **1X2 descanso:** 1 **1.95**  ·  X **2.62**  ·  2 **5.50**
+- **Córners más/menos:**
+    - 10,5: más **1.83** · menos **1.83**
+    - 11: más **2.00** · menos **1.80**
+- **1X2 descanso:** 1 **1.91**  ·  X **2.62**  ·  2 **5.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**
     - 1,5: más **1.67** · menos **2.10**
@@ -39,12 +42,13 @@ _Actualizadas: 05/12 21:26_
     - 3,5: más **7.00** · menos **1.10**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
 - **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
-- **To Win Either Half:** 1 **1.25**  ·  2 **2.75**
+- **To Win Either Half:** 1 **1.25**  ·  2 **3.00**
 - **To Score In Both Halves By Teams:** 1 **2.00**  ·  2 **5.00**
 - **Win Both Halves:** 1 **3.50**  ·  2 **21.00**
 - **Results/Both Teams Score:** Home/Yes **2.75**  ·  Draw/Yes **5.00**  ·  Away/Yes **9.00**  ·  Home/No **3.00**  ·  Draw/No **19.00**  ·  Away/No **13.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **3.40**
-- **Anytime Goal Scorer:** Svenn Crone **6.00**  ·  Emilio Simonsen **2.50**  ·  Ahmed Iljazovski **13.00**  ·  Alexander Lyng **2.38**  ·  Adam Nygaard **6.50**  ·  Malthe Ladefoged **6.50**  ·  Elias Hansborg-Sorensen **2.20**  ·  Emmanuel Aby **4.33**  ·  Asbjorn Bondergaard **1.83**  ·  Patrick Egelund **2.62**  ·  William Madsen **3.75**  ·  Daniel Haarbo **5.00**  ·  Felix Winther **5.00**  ·  Jonatan Lindekilde **4.33**  ·  Anders Dahl **5.50**  ·  Frederik Rieper **6.00**  ·  Alexander Johansen **5.00**  ·  Andreas Smed **5.50**  ·  Marius Papuga **8.00**  ·  Daniel Stenderup **13.00**  ·  Nicolaj Jungvig **13.00**  ·  Malte Killerich **15.00**  ·  Nicolai Clausen **15.00**  ·  Oliver Kjaergaard **5.00**  ·  Simon Okosun **6.50**  ·  Oliver Juul Jensen **11.00**  ·  Donavan Bagou **3.10**  ·  Abdoulie Njai **11.00**  ·  Casper Jorgensen **3.25**  ·  Haki Bedzeti **8.00**  ·  Nathan Huygevelde **6.00**  ·  Bork Bang-Kittilsen **2.62**  ·  Andreas Pyndt **5.00**  ·  Louka Prip **5.00**  ·  Jeppe Kudsk **7.50**  ·  Oliver Jensen **5.00**  ·  Nemo Thomsen **2.20**  ·  Lauritz Dauerhoj **6.50**  ·  Oliver Vest **9.00**  ·  Frederik Bunten **3.75**  ·  Roberto Risnaes **3.40**  ·  Louis Gronemann **13.00**  ·  Laurits Wallin **3.40**  ·  Morten Knudsen **7.50**  ·  Julius Lockhart **13.00**  ·  Zamir Aliji **7.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **3.40**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.38**  ·  Menos de 5 **2.10**
+- **Anytime Goal Scorer:** Svenn Crone **6.00**  ·  Emilio Simonsen **2.50**  ·  Ahmed Iljazovski **13.00**  ·  Alexander Lyng **2.38**  ·  Adam Nygaard **6.50**  ·  Malthe Ladefoged **6.50**  ·  Elias Hansborg-Sorensen **2.20**  ·  Emmanuel Aby **4.33**  ·  Asbjorn Bondergaard **1.83**  ·  Patrick Egelund **2.62**  ·  William Madsen **3.75**  ·  Daniel Haarbo **4.33**  ·  Felix Winther **4.33**  ·  Jonatan Lindekilde **4.00**  ·  Anders Dahl **5.50**  ·  Frederik Rieper **6.00**  ·  Alexander Johansen **5.00**  ·  Andreas Smed **5.50**  ·  Marius Papuga **8.00**  ·  Daniel Stenderup **13.00**  ·  Nicolaj Jungvig **13.00**  ·  Malte Killerich **15.00**  ·  Nicolai Clausen **15.00**  ·  Oliver Kjaergaard **5.00**  ·  Simon Okosun **6.50**  ·  Oliver Juul Jensen **11.00**  ·  Donavan Bagou **3.10**  ·  Abdoulie Njai **11.00**  ·  Casper Jorgensen **3.25**  ·  Haki Bedzeti **8.00**  ·  Nathan Huygevelde **6.00**  ·  Bork Bang-Kittilsen **2.62**  ·  Andreas Pyndt **5.00**  ·  Louka Prip **5.00**  ·  Jeppe Kudsk **7.50**  ·  Oliver Jensen **5.00**  ·  Nemo Thomsen **2.20**  ·  Lauritz Dauerhoj **6.50**  ·  Oliver Vest **9.00**  ·  Frederik Bunten **3.75**  ·  Roberto Risnaes **3.40**  ·  Louis Gronemann **13.00**  ·  Laurits Wallin **3.40**  ·  Morten Knudsen **7.50**  ·  Julius Lockhart **13.00**  ·  Zamir Aliji **7.50**
 
 ## Estadísticas de equipo
 | | FC Fredericia (total) | FC Fredericia en casa | Hvidovre (total) | Hvidovre fuera |

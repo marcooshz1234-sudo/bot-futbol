@@ -1,10 +1,10 @@
 # Vejle – Hobro
 **1. Division** · Regular Season - 17 · 06/12/2026 14:00 (hora España) · Vejle Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:25_
+_Actualizadas: 06/12 04:10_
 
 - **1X2:** 1 **1.33**  ·  X **4.75**  ·  2 **9.00**
 - **Doble oportunidad:** 1X **1.07**  ·  12 **1.18**  ·  X2 **3.25**
@@ -28,6 +28,8 @@ _Actualizadas: 05/12 21:25_
 - **Goles del visitante:**
     - 0,5: más **1.73** · menos **2.00**
     - 1,5: más **5.00** · menos **1.17**
+- **Córners más/menos:**
+    - 9,5: más **1.82** · menos **1.98**
 - **1X2 descanso:** 1 **1.73**  ·  X **2.62**  ·  2 **7.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
@@ -41,6 +43,7 @@ _Actualizadas: 05/12 21:25_
 - **Win Both Halves:** 1 **3.00**  ·  2 **34.00**
 - **Results/Both Teams Score:** Home/Yes **3.00**  ·  Draw/Yes **6.00**  ·  Away/Yes **17.00**  ·  Home/No **2.20**  ·  Draw/No **15.00**  ·  Away/No **17.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **4.50**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **2.88**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.75**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.90**  ·  Menos de 4.5 **1.90**
 - **Anytime Goal Scorer:** Mikkel Londal **6.00**  ·  Vedad Halilovic **6.00**  ·  Mikkel Duelund **1.95**  ·  Christian Sorensen **4.33**  ·  Lundrim Hetemi **5.00**  ·  Thomas Gundelund **6.50**  ·  Gunnar Vatnhamar **8.00**  ·  Bismark Edjeodji **3.25**  ·  Anders Noshe **9.00**  ·  Marco Bruhn **5.00**  ·  Gustav Marcussen **2.75**  ·  Lucas From **2.38**  ·  Oliver Klitten **7.00**  ·  Oscar Meedom **7.00**  ·  Mikkel Pedersen **8.00**  ·  Theo Hansen **8.00**  ·  Zander Hyltoft **11.00**  ·  Lukas Klitten **13.00**  ·  Frederik Dietz **13.00**  ·  Emil Jensen Sogaard **17.00**  ·  Marius Jacobsen **17.00**  ·  Oliver Dorph **17.00**  ·  Frederik Christensen **4.33**  ·  Mike Vestergaard **4.33**  ·  Christian Enemark **13.00**  ·  Giorgi Tabatadze **5.00**  ·  Runar Hauge **5.00**  ·  Max Jensen **3.25**  ·  Jonathan Lind **4.50**  ·  Wahidullah Faghir **2.20**  ·  Johan Karlsson **6.00**  ·  Lasse Nielsen **6.50**  ·  Onyebuchi Obasi **6.00**  ·  Lukas Falk **9.50**  ·  Eman Subasic **3.25**  ·  Nicolas Gammelgaard **3.25**  ·  Hjalte Dahl **8.00**  ·  Ransford Amoo **2.20**  ·  Hjalte Gitz **6.50**  ·  Tobias Bach **2.50**  ·  August Breum **4.50**  ·  Phillip Flak **13.00**  ·  Marcus Brolund **2.75**  ·  Jakob Sorensen **6.00**  ·  Mathias Jensen **4.33**  ·  Magnus Rosengreen **6.00**  ·  Valdemar Lund **8.00**  ·  Andrew Hjulsager **3.25**  ·  Jelle Duin **2.20**  ·  Martin Huldahl **6.00**  ·  Mikkel Kristensen **17.00**  ·  Sander Ravn **4.33**  ·  Abdoulaye Camara **3.25**
 
 ## Estadísticas de equipo

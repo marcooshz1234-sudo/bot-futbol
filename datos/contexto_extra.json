@@ -20,8 +20,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.5,
-   "temperatura": 13.2
+   "viento_kmh": 5.8,
+   "temperatura": 13.3
   }
  },
  "1575558": {
@@ -40,13 +40,13 @@
    "ultimo_europa": null,
    "dias_hasta": 4,
    "siguiente_europa": null,
-   "puesto": 7,
+   "puesto": 8,
    "de": 18
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.4,
-   "temperatura": 8.8
+   "viento_kmh": 6.9,
+   "temperatura": 8.7
   },
   "cuotas": {
    "Home": [
@@ -76,8 +76,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 14.6,
-   "temperatura": 13.2
+   "viento_kmh": 16.1,
+   "temperatura": 12.9
   }
  },
  "1570049": {
@@ -101,8 +101,33 @@
   },
   "tiempo": {
    "lluvia_mm": 0.5,
-   "viento_kmh": 8.8,
-   "temperatura": 12.6
+   "viento_kmh": 6.4,
+   "temperatura": 12.3
+  }
+ },
+ "1570048": {
+  "local": {
+   "nombre": "Burgos",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 6,
+   "de": 22
+  },
+  "visitante": {
+   "nombre": "Cadiz",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 21,
+   "de": 22
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 3.1,
+   "temperatura": 8.8
   }
  },
  "1575556": {
@@ -126,13 +151,44 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 8.7,
-   "temperatura": 12.8
+   "viento_kmh": 8.1,
+   "temperatura": 12.5
   },
   "cuotas": {
    "Away": [
     1.95,
     2.15
+   ]
+  }
+ },
+ "1575554": {
+  "local": {
+   "nombre": "Alverca",
+   "dias_desde": 9,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 9,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Moreirense",
+   "dias_desde": 9,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 10,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 10.0,
+   "temperatura": 13.5
+  },
+  "cuotas": {
+   "Home": [
+    1.75,
+    1.9
    ]
   }
  },
@@ -153,8 +209,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.1,
-   "temperatura": 6.4
+   "viento_kmh": 1.9,
+   "temperatura": 6.0
   }
  },
  "1552247": {
@@ -178,8 +234,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.1,
-   "viento_kmh": 6.8,
-   "temperatura": 5.9
+   "viento_kmh": 5.8,
+   "temperatura": 6.3
   },
   "arbitro": {
    "nombre": "Danny Makkelie",
@@ -189,8 +245,33 @@
   "cuotas": {
    "Home": [
     1.45,
-    1.57
+    1.6
    ]
+  }
+ },
+ "1576551": {
+  "local": {
+   "nombre": "União de Leiria",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": null,
+   "puesto": 9,
+   "de": 18
+  },
+  "visitante": {
+   "nombre": "Chaves",
+   "dias_desde": 9,
+   "ultimo_europa": null,
+   "dias_hasta": 7,
+   "siguiente_europa": null,
+   "puesto": 16,
+   "de": 18
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 4.1,
+   "temperatura": 13.4
   }
  },
  "1552839": {
@@ -200,7 +281,7 @@
    "ultimo_europa": null,
    "dias_hasta": 3,
    "siguiente_europa": "Europa League",
-   "puesto": 4,
+   "puesto": 5,
    "de": 18
   },
   "visitante": {
@@ -209,13 +290,13 @@
    "ultimo_europa": null,
    "dias_hasta": 6,
    "siguiente_europa": null,
-   "puesto": 6,
+   "puesto": 7,
    "de": 18
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.1,
-   "temperatura": 11.5
+   "viento_kmh": 4.0,
+   "temperatura": 11.3
   }
  },
  "1575246": {
@@ -239,8 +320,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.6,
-   "temperatura": 3.7
+   "viento_kmh": 8.6,
+   "temperatura": 3.9
   },
   "arbitro": {
    "nombre": "Sven Jablonski",
@@ -269,8 +350,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.3,
-   "temperatura": 12.3
+   "viento_kmh": 5.6,
+   "temperatura": 12.6
   }
  },
  "1575560": {
@@ -294,8 +375,28 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 12.2,
+   "viento_kmh": 11.9,
    "temperatura": 15.9
+  }
+ },
+ "1570481": {
+  "local": {
+   "nombre": "Sevilla",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 5,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Malaga",
+   "dias_desde": 4,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 20,
+   "de": 20
   }
  },
  "1552243": {
@@ -319,8 +420,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.0,
-   "temperatura": 8.2
+   "viento_kmh": 7.2,
+   "temperatura": 8.7
   },
   "arbitro": {
    "nombre": "Dennis Higler",
@@ -349,8 +450,33 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.1,
-   "temperatura": 0.3
+   "viento_kmh": 4.9,
+   "temperatura": -0.7
+  }
+ },
+ "1565321": {
+  "local": {
+   "nombre": "Dinamo Bucuresti",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 3,
+   "de": 16
+  },
+  "visitante": {
+   "nombre": "Oţelul",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 6,
+   "siguiente_europa": null,
+   "puesto": 14,
+   "de": 16
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 6.9,
+   "temperatura": -1.2
   }
  },
  "1608399": {
@@ -370,8 +496,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 1.1,
-   "temperatura": 7.1
+   "viento_kmh": 1.0,
+   "temperatura": 6.2
   }
  },
  "1570051": {
@@ -394,9 +520,9 @@
    "de": 22
   },
   "tiempo": {
-   "lluvia_mm": 0.5,
-   "viento_kmh": 6.5,
-   "temperatura": 15.7
+   "lluvia_mm": 0.7,
+   "viento_kmh": 7.5,
+   "temperatura": 15.3
   },
   "cuotas": {
    "Home": [
@@ -429,9 +555,9 @@
    "de": 16
   },
   "tiempo": {
-   "lluvia_mm": 0.0,
+   "lluvia_mm": 0.1,
    "viento_kmh": 1.8,
-   "temperatura": -2.2
+   "temperatura": -1.6
   }
  },
  "1576553": {
@@ -455,8 +581,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.4,
-   "temperatura": 14.6
+   "viento_kmh": 5.9,
+   "temperatura": 14.2
   }
  },
  "1576549": {
@@ -480,8 +606,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 12.2,
-   "temperatura": 12.0
+   "viento_kmh": 11.8,
+   "temperatura": 11.8
   }
  },
  "1570050": {
@@ -505,7 +631,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.2,
+   "viento_kmh": 1.8,
    "temperatura": 15.3
   }
  },
@@ -530,7 +656,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.0,
+   "viento_kmh": 1.1,
    "temperatura": 5.6
   },
   "arbitro": {
@@ -556,8 +682,33 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.5,
-   "temperatura": 8.8
+   "viento_kmh": 4.8,
+   "temperatura": 8.3
+  }
+ },
+ "1550226": {
+  "local": {
+   "nombre": "Venezia",
+   "dias_desde": 9,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": null,
+   "puesto": 20,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Sassuolo",
+   "dias_desde": 3,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": null,
+   "puesto": 17,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 6.0,
+   "temperatura": 6.0
   }
  },
  "1557504": {
@@ -581,8 +732,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.2,
-   "temperatura": 7.1
+   "viento_kmh": 3.2,
+   "temperatura": 7.7
   },
   "arbitro": {
    "nombre": "Paul Tierney",
@@ -597,7 +748,7 @@
    "ultimo_europa": null,
    "dias_hasta": 4,
    "siguiente_europa": "Europa League",
-   "puesto": 11,
+   "puesto": 12,
    "de": 18
   },
   "visitante": {
@@ -606,7 +757,7 @@
    "ultimo_europa": null,
    "dias_hasta": 6,
    "siguiente_europa": null,
-   "puesto": 5,
+   "puesto": 6,
    "de": 18
   },
   "cuotas": {
@@ -633,8 +784,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 0.5,
-   "temperatura": 7.1
+   "viento_kmh": 0.7,
+   "temperatura": 7.2
   }
  },
  "1570054": {
@@ -659,7 +810,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 1.8,
-   "temperatura": 6.9
+   "temperatura": 7.2
   }
  },
  "1557506": {
@@ -683,8 +834,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.2,
-   "temperatura": 9.7
+   "viento_kmh": 8.6,
+   "temperatura": 9.6
   },
   "arbitro": {
    "nombre": "Michael Oliver",
@@ -743,13 +894,38 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.9,
-   "temperatura": 10.4
+   "viento_kmh": 5.8,
+   "temperatura": 10.5
   },
   "arbitro": {
    "nombre": "Samuel Barrott",
    "partidos": 9,
    "tarjetas": 3.6
+  }
+ },
+ "1565325": {
+  "local": {
+   "nombre": "Sepsi OSK Sfantu Gheorghe",
+   "dias_desde": 9,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 10,
+   "de": 16
+  },
+  "visitante": {
+   "nombre": "Corvinul Hunedoara",
+   "dias_desde": 9,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 7,
+   "de": 16
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 11.9,
+   "temperatura": -4.6
   }
  },
  "1570053": {
@@ -773,7 +949,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 12.4,
+   "viento_kmh": 13.0,
    "temperatura": 12.4
   }
  },
@@ -798,8 +974,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.8,
-   "temperatura": -0.7
+   "viento_kmh": 6.5,
+   "temperatura": -0.9
   }
  },
  "1608396": {
@@ -819,8 +995,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.5,
-   "temperatura": 8.6
+   "viento_kmh": 4.9,
+   "temperatura": 7.7
   },
   "cuotas": {
    "Home": [
@@ -831,6 +1007,31 @@
     2.2,
     2.45
    ]
+  }
+ },
+ "1550219": {
+  "local": {
+   "nombre": "Fiorentina",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 18,
+   "de": 20
+  },
+  "visitante": {
+   "nombre": "Cagliari",
+   "dias_desde": 7,
+   "ultimo_europa": null,
+   "dias_hasta": 4,
+   "siguiente_europa": null,
+   "puesto": 12,
+   "de": 20
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 3.7,
+   "temperatura": 2.9
   }
  },
  "1563301": {
@@ -854,7 +1055,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.6,
+   "viento_kmh": 10.4,
    "temperatura": 8.5
   },
   "arbitro": {
@@ -884,8 +1085,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 14.8,
-   "temperatura": 14.2
+   "viento_kmh": 16.9,
+   "temperatura": 14.1
   }
  },
  "1576555": {
@@ -909,8 +1110,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 12.4,
-   "temperatura": 12.1
+   "viento_kmh": 9.6,
+   "temperatura": 11.7
   }
  },
  "1551390": {
@@ -959,13 +1160,13 @@
    "ultimo_europa": null,
    "dias_hasta": 6,
    "siguiente_europa": null,
-   "puesto": 6,
+   "puesto": 7,
    "de": 18
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 15.5,
-   "temperatura": 11.7
+   "viento_kmh": 14.7,
+   "temperatura": 11.6
   },
   "cuotas": {
    "Home": [
@@ -995,8 +1196,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.2,
-   "temperatura": 7.9
+   "viento_kmh": 6.5,
+   "temperatura": 8.2
   },
   "arbitro": {
    "nombre": "Joey Kooij",
@@ -1006,11 +1207,7 @@
   "cuotas": {
    "Home": [
     2.1,
-    2.45
-   ],
-   "Away": [
-    3.1,
-    2.75
+    2.35
    ]
   }
  },
@@ -1031,8 +1228,33 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.9,
-   "temperatura": 6.9
+   "viento_kmh": 4.3,
+   "temperatura": 6.7
+  }
+ },
+ "1570052": {
+  "local": {
+   "nombre": "Cordoba",
+   "dias_desde": 8,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 7,
+   "de": 22
+  },
+  "visitante": {
+   "nombre": "Las Palmas",
+   "dias_desde": 5,
+   "ultimo_europa": null,
+   "dias_hasta": 5,
+   "siguiente_europa": null,
+   "puesto": 8,
+   "de": 22
+  },
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 9.4,
+   "temperatura": 16.8
   }
  },
  "1570475": {
@@ -1056,8 +1278,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 8.2,
-   "temperatura": 6.9
+   "viento_kmh": 6.6,
+   "temperatura": 6.8
   }
  },
  "1570477": {
@@ -1081,13 +1303,13 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.6,
-   "temperatura": 9.1
+   "viento_kmh": 5.5,
+   "temperatura": 9.2
   },
   "cuotas": {
    "Home": [
     2.35,
-    2.7
+    2.62
    ],
    "Away": [
     3.3,
@@ -1112,8 +1334,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.9,
-   "temperatura": 9.7
+   "viento_kmh": 4.7,
+   "temperatura": 8.4
   }
  },
  "1565323": {
@@ -1157,8 +1379,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.2,
-   "temperatura": 10.7
+   "viento_kmh": 2.5,
+   "temperatura": 11.0
   }
  },
  "1550222": {
@@ -1182,8 +1404,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.6,
-   "temperatura": 5.9
+   "viento_kmh": 3.1,
+   "temperatura": 5.6
   }
  },
  "1550217": {
@@ -1207,8 +1429,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 1.1,
-   "temperatura": 3.5
+   "viento_kmh": 1.3,
+   "temperatura": 3.2
   },
   "arbitro": {
    "nombre": "Daniele Chiffi",
@@ -1232,13 +1454,13 @@
    "ultimo_europa": null,
    "dias_hasta": 4,
    "siguiente_europa": "Europa League",
-   "puesto": 7,
+   "puesto": 8,
    "de": 18
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.6,
-   "temperatura": 2.0
+   "viento_kmh": 8.4,
+   "temperatura": 2.1
   }
  }
 }

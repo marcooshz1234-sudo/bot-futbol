@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05 21:35",
+ "generado": "2026-12-06 04:17",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -89,7 +89,7 @@
       20
      ],
      "contexto": "total_lejos_arriba",
-     "prob_aprendida": 0.625
+     "prob_aprendida": 0.629
     },
     {
      "partido_id": 1570050,
@@ -109,6 +109,8 @@
      "valor_mercado": 0.018,
      "movimiento": 0.036,
      "cuota_inicial": 1.67,
+     "arbitro": "Damaso Arcediano Monescillo",
+     "arbitro_tarjetas": 6.0,
      "prob_xg": 0.628,
      "xg_esperado": 3.15,
      "posiciones": [
@@ -117,7 +119,7 @@
       22
      ],
      "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.603
+     "prob_aprendida": 0.608
     },
     {
      "partido_id": 1550222,
@@ -143,7 +145,7 @@
       20
      ],
      "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.607
+     "prob_aprendida": 0.606
     }
    ],
    "mejores_por_partido": [
@@ -219,6 +221,8 @@
      "valor_mercado": 0.018,
      "movimiento": 0.036,
      "cuota_inicial": 1.67,
+     "arbitro": "Damaso Arcediano Monescillo",
+     "arbitro_tarjetas": 6.0,
      "prob_xg": 0.628,
      "xg_esperado": 3.15,
      "posiciones": [
@@ -227,7 +231,7 @@
       22
      ],
      "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.603
+     "prob_aprendida": 0.608
     },
     {
      "partido_id": 1550222,
@@ -253,7 +257,7 @@
       20
      ],
      "contexto": "mejor_lejos_medio",
-     "prob_aprendida": 0.607
+     "prob_aprendida": 0.606
     }
    ],
    "combis": {
@@ -338,7 +342,7 @@
         20
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.607
+       "prob_aprendida": 0.606
       }
      ],
      "cuota": 3.39
@@ -375,7 +379,7 @@
         20
        ],
        "contexto": "total_lejos_arriba",
-       "prob_aprendida": 0.625
+       "prob_aprendida": 0.629
       },
       {
        "partido_id": 1550217,
@@ -392,7 +396,7 @@
        "frecuencia": 0.7,
        "ventaja": 0.2,
        "detalle": "AC Milan (en contra) 8/10 · Parma 6/10",
-       "valor_mercado": 0.0,
+       "valor_mercado": 0.01,
        "arbitro": "Daniele Chiffi",
        "arbitro_tarjetas": 3.2,
        "prob_xg": 0.725,
@@ -403,7 +407,7 @@
         20
        ],
        "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.534
+       "prob_aprendida": 0.54
       },
       {
        "partido_id": 1550222,
@@ -431,7 +435,7 @@
         20
        ],
        "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.46
+       "prob_aprendida": 0.474
       }
      ],
      "cuota": 7.35,
@@ -466,7 +470,7 @@
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.65
+       "prob_aprendida": 0.653
       },
       {
        "partido_id": 1570050,
@@ -483,16 +487,18 @@
        "frecuencia": 0.65,
        "ventaja": 0.126,
        "detalle": "Celta de Vigo II 6/10 · Mallorca 7/10",
-       "valor_mercado": -0.03,
+       "valor_mercado": 0.0,
        "movimiento": -0.021,
        "cuota_inicial": 1.95,
+       "arbitro": "Damaso Arcediano Monescillo",
+       "arbitro_tarjetas": 6.0,
        "posiciones": [
         19,
         9,
         22
        ],
        "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.668
+       "prob_aprendida": 0.647
       },
       {
        "partido_id": 1552845,
@@ -516,17 +522,138 @@
        "arbitro_tarjetas": 3.0,
        "posiciones": [
         16,
-        7,
+        8,
         18
        ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.575
+       "contexto": "peor_lejos_medio",
+       "prob_aprendida": 0.583
       }
      ],
      "cuota": 6.88
     }
    },
-   "combis_partido": []
+   "combis_partido": [
+    {
+     "picks": [
+      {
+       "partido_id": 1570050,
+       "fecha": "2026-12-06T14:00",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Celta de Vigo II",
+       "visitante": "Mallorca",
+       "mercado": "Double Chance",
+       "opcion": "Home/Draw",
+       "tipo": "resultado",
+       "texto": "Celta de Vigo II o empate",
+       "cuota": 1.91,
+       "frecuencia": 0.65,
+       "ventaja": 0.126,
+       "detalle": "Celta de Vigo II 6/10 · Mallorca 7/10",
+       "valor_mercado": 0.0,
+       "movimiento": -0.021,
+       "cuota_inicial": 1.95,
+       "arbitro": "Damaso Arcediano Monescillo",
+       "arbitro_tarjetas": 6.0,
+       "posiciones": [
+        19,
+        9,
+        22
+       ],
+       "contexto": "peor_abismo_medio",
+       "prob_aprendida": 0.647
+      },
+      {
+       "partido_id": 1570050,
+       "fecha": "2026-12-06T14:00",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Celta de Vigo II",
+       "visitante": "Mallorca",
+       "mercado": "Goals Over/Under - Second Half",
+       "opcion": "Over 1.5",
+       "tipo": "goles",
+       "texto": "Más de 1,5 goles en la 2ª parte del Celta de Vigo II–Mallorca",
+       "cuota": 2.0,
+       "frecuencia": 0.65,
+       "ventaja": 0.15,
+       "detalle": "Celta de Vigo II 7/10 · Mallorca 6/10",
+       "valor_mercado": 0.026,
+       "movimiento": 0.047,
+       "cuota_inicial": 1.91,
+       "arbitro": "Damaso Arcediano Monescillo",
+       "arbitro_tarjetas": 6.0,
+       "posiciones": [
+        19,
+        9,
+        22
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.592
+      },
+      {
+       "partido_id": 1570050,
+       "fecha": "2026-12-06T14:00",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Celta de Vigo II",
+       "visitante": "Mallorca",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 9.5",
+       "tipo": "corners",
+       "texto": "Más de 9,5 córners en Celta de Vigo II–Mallorca",
+       "cuota": 1.9,
+       "frecuencia": 0.778,
+       "ventaja": 0.251,
+       "detalle": "Celta de Vigo II 8/10 · Mallorca 6/8",
+       "valor_mercado": 0.016,
+       "movimiento": 0.0,
+       "cuota_inicial": 1.9,
+       "arbitro": "Damaso Arcediano Monescillo",
+       "arbitro_tarjetas": 6.0,
+       "posiciones": [
+        19,
+        9,
+        22
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.556
+      },
+      {
+       "partido_id": 1570050,
+       "fecha": "2026-12-06T14:00",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Celta de Vigo II",
+       "visitante": "Mallorca",
+       "mercado": "Away Team Total Cards",
+       "opcion": "Over 2.5",
+       "tipo": "tarjetas",
+       "texto": "Mallorca ve más de 2,5 tarjetas",
+       "cuota": 1.73,
+       "frecuencia": 0.7,
+       "ventaja": 0.122,
+       "detalle": "Celta de Vigo II (en contra) 7/10 · Mallorca 7/10",
+       "valor_mercado": 0.036,
+       "arbitro": "Damaso Arcediano Monescillo",
+       "arbitro_tarjetas": 6.0,
+       "posiciones": [
+        19,
+        9,
+        22
+       ],
+       "contexto": "mejor_abismo_medio",
+       "prob_aprendida": 0.481
+      }
+     ],
+     "cuota_sumada": 12.56,
+     "partido_id": 1570050,
+     "fecha": "2026-12-06T14:00",
+     "local": "Celta de Vigo II",
+     "visitante": "Mallorca",
+     "competicion": "Segunda"
+    }
+   ]
   },
   "2026-12-07": {
    "picks": [
@@ -548,7 +675,7 @@
      "valor_mercado": 0.006,
      "arbitro": "David Rafael Oliveira da Silva",
      "arbitro_tarjetas": 4.0,
-     "prob_aprendida": 0.616
+     "prob_aprendida": 0.627
     }
    ],
    "mejores_por_partido": [
@@ -570,7 +697,7 @@
      "valor_mercado": 0.006,
      "arbitro": "David Rafael Oliveira da Silva",
      "arbitro_tarjetas": 4.0,
-     "prob_aprendida": 0.616
+     "prob_aprendida": 0.627
     }
    ],
    "combis": {
@@ -580,7 +707,7 @@
     "doble": null
    },
    "estilos": {
-    "atreve": {
+    "tema": {
      "picks": [
       {
        "partido_id": 1570481,
@@ -608,60 +735,32 @@
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.592
+       "prob_aprendida": 0.596
       },
       {
-       "partido_id": 1570048,
-       "fecha": "2026-12-07T16:15",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Burgos",
-       "visitante": "Cadiz",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 9",
-       "tipo": "corners",
-       "texto": "Más de 9 córners en Burgos–Cadiz",
-       "cuota": 1.82,
-       "frecuencia": 0.688,
-       "ventaja": 0.138,
-       "detalle": "Burgos 6/8 · Cadiz 5/8",
-       "valor_mercado": 0.022,
-       "posiciones": [
-        6,
-        20,
-        22
-       ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.545
-      },
-      {
-       "partido_id": 1570052,
-       "fecha": "2026-12-07T18:30",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Cordoba",
-       "visitante": "Las Palmas",
-       "mercado": "Away Corners Over/Under",
-       "opcion": "Over 3.5",
-       "tipo": "corners",
-       "texto": "Las Palmas hace más de 3,5 córners",
-       "cuota": 2.1,
-       "frecuencia": 0.706,
-       "ventaja": 0.23,
-       "detalle": "Cordoba (en contra) 7/9 · Las Palmas 5/8",
-       "valor_mercado": 0.105,
-       "movimiento": 0.099,
-       "cuota_inicial": 1.91,
-       "posiciones": [
-        7,
-        8,
-        22
-       ],
-       "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.47
+       "partido_id": 1576551,
+       "fecha": "2026-12-07T19:00",
+       "competicion": "Segunda Liga",
+       "liga_id": 95,
+       "local": "União de Leiria",
+       "visitante": "Chaves",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en União de Leiria–Chaves",
+       "cuota": 1.67,
+       "frecuencia": 0.7,
+       "ventaja": 0.101,
+       "detalle": "União de Leiria 7/10 · Chaves 7/10",
+       "valor_mercado": 0.0,
+       "arbitro": "David Rafael Oliveira da Silva",
+       "arbitro_tarjetas": 4.0,
+       "prob_aprendida": 0.602
       }
      ],
-     "cuota": 7.64
+     "cuota": 3.34,
+     "titulo": "⚽ LUNES DE GOLES",
+     "tema": "goles"
     }
    },
    "combis_partido": []
@@ -683,8 +782,8 @@
      "frecuencia": 0.769,
      "ventaja": 0.055,
      "detalle": "Amarante 6/8 · AVS 4/5",
-     "valor_mercado": 0.014,
-     "prob_aprendida": 0.601
+     "valor_mercado": 0.037,
+     "prob_aprendida": 0.605
     }
    ],
    "mejores_por_partido": [
@@ -703,8 +802,8 @@
      "frecuencia": 0.769,
      "ventaja": 0.055,
      "detalle": "Amarante 6/8 · AVS 4/5",
-     "valor_mercado": 0.014,
-     "prob_aprendida": 0.601
+     "valor_mercado": 0.037,
+     "prob_aprendida": 0.605
     }
    ],
    "combis": {
@@ -714,26 +813,8 @@
     "doble": null
    },
    "estilos": {
-    "liga": {
+    "atreve": {
      "picks": [
-      {
-       "partido_id": 1635626,
-       "fecha": "2026-12-08T21:00",
-       "competicion": "Champions",
-       "liga_id": 2,
-       "local": "Barcelona",
-       "visitante": "Manchester City",
-       "mercado": "Both Teams To Score - Second Half",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en la 2ª parte del Barcelona–Manchester City",
-       "cuota": 2.0,
-       "frecuencia": 0.65,
-       "ventaja": 0.15,
-       "detalle": "Barcelona 6/10 · Manchester City 7/10",
-       "valor_mercado": 0.01,
-       "prob_aprendida": 0.61
-      },
       {
        "partido_id": 1635633,
        "fecha": "2026-12-08T21:00",
@@ -752,7 +833,25 @@
        "valor_mercado": 0.012,
        "prob_xg": 0.664,
        "xg_esperado": 3.39,
-       "prob_aprendida": 0.608
+       "prob_aprendida": 0.613
+      },
+      {
+       "partido_id": 1576548,
+       "fecha": "2026-12-08T15:00",
+       "competicion": "Segunda Liga",
+       "liga_id": 95,
+       "local": "Amarante",
+       "visitante": "AVS",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Amarante–AVS",
+       "cuota": 1.8,
+       "frecuencia": 0.7,
+       "ventaja": 0.144,
+       "detalle": "Amarante 8/10 · AVS 6/10",
+       "valor_mercado": 0.011,
+       "prob_aprendida": 0.604
       },
       {
        "partido_id": 1635699,
@@ -770,12 +869,10 @@
        "ventaja": 0.179,
        "detalle": "Napoli 7/10 · Club Brugge KV 3/5",
        "valor_mercado": -0.005,
-       "prob_aprendida": 0.52
+       "prob_aprendida": 0.527
       }
      ],
-     "cuota": 7.17,
-     "titulo": "⭐ COMBI CHAMPIONS",
-     "liga": "Champions"
+     "cuota": 6.46
     }
    },
    "combis_partido": []
@@ -783,31 +880,29 @@
   "2026-12-09": {
    "picks": [
     {
-     "partido_id": 1570010,
-     "fecha": "2026-12-09T21:00",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Granada CF",
-     "visitante": "Tenerife",
-     "mercado": "Away Corners Over/Under",
-     "opcion": "Over 3.5",
-     "tipo": "corners",
-     "texto": "Tenerife hace más de 3,5 córners",
-     "cuota": 1.67,
-     "frecuencia": 0.875,
-     "ventaja": 0.276,
-     "detalle": "Granada CF (en contra) 7/8 · Tenerife 7/8",
-     "valor_mercado": 0.044,
+     "partido_id": 1563320,
+     "fecha": "2026-12-09T20:45",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Lincoln",
+     "visitante": "Stoke City",
+     "mercado": "Match Winner",
+     "opcion": "Away",
+     "tipo": "resultado",
+     "texto": "Gana el Stoke City",
+     "cuota": 2.3,
+     "frecuencia": 0.7,
+     "ventaja": 0.265,
+     "detalle": "Lincoln 7/10 · Stoke City 7/10",
+     "valor_mercado": -0.004,
      "posiciones": [
+      21,
       3,
-      15,
-      22
+      24
      ],
-     "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.474
-    }
-   ],
-   "mejores_por_partido": [
+     "contexto": "mejor_abismo_medio",
+     "prob_aprendida": 0.534
+    },
     {
      "partido_id": 1570010,
      "fecha": "2026-12-09T21:00",
@@ -830,7 +925,57 @@
       22
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.474
+     "prob_aprendida": 0.488
+    }
+   ],
+   "mejores_por_partido": [
+    {
+     "partido_id": 1563320,
+     "fecha": "2026-12-09T20:45",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Lincoln",
+     "visitante": "Stoke City",
+     "mercado": "Match Winner",
+     "opcion": "Away",
+     "tipo": "resultado",
+     "texto": "Gana el Stoke City",
+     "cuota": 2.3,
+     "frecuencia": 0.7,
+     "ventaja": 0.265,
+     "detalle": "Lincoln 7/10 · Stoke City 7/10",
+     "valor_mercado": -0.004,
+     "posiciones": [
+      21,
+      3,
+      24
+     ],
+     "contexto": "mejor_abismo_medio",
+     "prob_aprendida": 0.534
+    },
+    {
+     "partido_id": 1570010,
+     "fecha": "2026-12-09T21:00",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "Granada CF",
+     "visitante": "Tenerife",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 3.5",
+     "tipo": "corners",
+     "texto": "Tenerife hace más de 3,5 córners",
+     "cuota": 1.67,
+     "frecuencia": 0.875,
+     "ventaja": 0.276,
+     "detalle": "Granada CF (en contra) 7/8 · Tenerife 7/8",
+     "valor_mercado": 0.044,
+     "posiciones": [
+      3,
+      15,
+      22
+     ],
+     "contexto": "peor_abismo_medio",
+     "prob_aprendida": 0.488
     }
    ],
    "combis": {
@@ -839,31 +984,103 @@
     "loca": null,
     "doble": null
    },
-   "estilos": {},
+   "estilos": {
+    "atreve": {
+     "picks": [
+      {
+       "partido_id": 1570003,
+       "fecha": "2026-12-09T21:00",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "FC Andorra",
+       "visitante": "Mallorca",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en FC Andorra–Mallorca",
+       "cuota": 1.73,
+       "frecuencia": 0.65,
+       "ventaja": 0.072,
+       "detalle": "FC Andorra 6/10 · Mallorca 7/10",
+       "valor_mercado": 0.048,
+       "prob_xg": 0.573,
+       "xg_esperado": 2.85,
+       "posiciones": [
+        21,
+        9,
+        22
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.595
+      },
+      {
+       "partido_id": 1563320,
+       "fecha": "2026-12-09T20:45",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Lincoln",
+       "visitante": "Stoke City",
+       "mercado": "Match Winner",
+       "opcion": "Away",
+       "tipo": "resultado",
+       "texto": "Gana el Stoke City",
+       "cuota": 2.3,
+       "frecuencia": 0.7,
+       "ventaja": 0.265,
+       "detalle": "Lincoln 7/10 · Stoke City 7/10",
+       "valor_mercado": -0.004,
+       "posiciones": [
+        21,
+        3,
+        24
+       ],
+       "contexto": "mejor_abismo_medio",
+       "prob_aprendida": 0.534
+      },
+      {
+       "partido_id": 1635740,
+       "fecha": "2026-12-09T21:00",
+       "competicion": "Champions",
+       "liga_id": 2,
+       "local": "VfB Stuttgart",
+       "visitante": "Lille",
+       "mercado": "Double Chance",
+       "opcion": "Draw/Away",
+       "tipo": "resultado",
+       "texto": "Lille o empate",
+       "cuota": 2.1,
+       "frecuencia": 0.65,
+       "ventaja": 0.174,
+       "detalle": "VfB Stuttgart 6/10 · Lille 7/10",
+       "valor_mercado": -0.023,
+       "prob_aprendida": 0.553
+      }
+     ],
+     "cuota": 8.36
+    }
+   },
    "combis_partido": []
   },
   "2026-12-10": {
    "picks": [
     {
-     "partido_id": 1636409,
+     "partido_id": 1636297,
      "fecha": "2026-12-10T18:45",
-     "competicion": "Conference",
-     "liga_id": 848,
-     "local": "SC Freiburg",
-     "visitante": "Panathinaikos",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
-     "tipo": "goles",
-     "texto": "Ambos marcan en SC Freiburg–Panathinaikos",
-     "cuota": 1.67,
-     "frecuencia": 0.85,
-     "ventaja": 0.251,
-     "detalle": "SC Freiburg 7/10 · Panathinaikos 10/10",
-     "valor_mercado": 0.018,
-     "prob_aprendida": 0.599
-    }
-   ],
-   "mejores_por_partido": [
+     "competicion": "Europa League",
+     "liga_id": 3,
+     "local": "Marseille",
+     "visitante": "Celta Vigo",
+     "mercado": "To Win Either Half",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Marseille gana alguna de las dos partes",
+     "cuota": 1.73,
+     "frecuencia": 0.75,
+     "ventaja": 0.172,
+     "detalle": "Marseille 8/10 · Celta Vigo 7/10",
+     "valor_mercado": -0.011,
+     "prob_aprendida": 0.658
+    },
     {
      "partido_id": 1636409,
      "fecha": "2026-12-10T18:45",
@@ -880,7 +1097,45 @@
      "ventaja": 0.251,
      "detalle": "SC Freiburg 7/10 · Panathinaikos 10/10",
      "valor_mercado": 0.018,
-     "prob_aprendida": 0.599
+     "prob_aprendida": 0.604
+    }
+   ],
+   "mejores_por_partido": [
+    {
+     "partido_id": 1636297,
+     "fecha": "2026-12-10T18:45",
+     "competicion": "Europa League",
+     "liga_id": 3,
+     "local": "Marseille",
+     "visitante": "Celta Vigo",
+     "mercado": "To Win Either Half",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Marseille gana alguna de las dos partes",
+     "cuota": 1.73,
+     "frecuencia": 0.75,
+     "ventaja": 0.172,
+     "detalle": "Marseille 8/10 · Celta Vigo 7/10",
+     "valor_mercado": -0.011,
+     "prob_aprendida": 0.658
+    },
+    {
+     "partido_id": 1636409,
+     "fecha": "2026-12-10T18:45",
+     "competicion": "Conference",
+     "liga_id": 848,
+     "local": "SC Freiburg",
+     "visitante": "Panathinaikos",
+     "mercado": "Both Teams Score",
+     "opcion": "Yes",
+     "tipo": "goles",
+     "texto": "Ambos marcan en SC Freiburg–Panathinaikos",
+     "cuota": 1.67,
+     "frecuencia": 0.85,
+     "ventaja": 0.251,
+     "detalle": "SC Freiburg 7/10 · Panathinaikos 10/10",
+     "valor_mercado": 0.018,
+     "prob_aprendida": 0.604
     }
    ],
    "combis": {
@@ -908,7 +1163,7 @@
        "ventaja": 0.292,
        "detalle": "Jagiellonia 6/9 · Crystal Palace 8/10",
        "valor_mercado": 0.023,
-       "prob_aprendida": 0.655
+       "prob_aprendida": 0.657
       },
       {
        "partido_id": 1636443,
@@ -928,7 +1183,7 @@
        "valor_mercado": 0.0,
        "movimiento": -0.03,
        "cuota_inicial": 1.67,
-       "prob_aprendida": 0.667
+       "prob_aprendida": 0.671
       }
      ],
      "cuota": 3.65,
@@ -967,11 +1222,11 @@
        "tipo": "resultado",
        "texto": "Marseille gana alguna de las dos partes",
        "cuota": 1.73,
-       "frecuencia": 0.7,
-       "ventaja": 0.122,
-       "detalle": "Marseille 8/10 · Celta Vigo 6/10",
+       "frecuencia": 0.75,
+       "ventaja": 0.172,
+       "detalle": "Marseille 8/10 · Celta Vigo 7/10",
        "valor_mercado": -0.011,
-       "prob_aprendida": 0.651
+       "prob_aprendida": 0.658
       },
       {
        "partido_id": 1636263,
@@ -989,7 +1244,7 @@
        "ventaja": 0.083,
        "detalle": "Hapoel Beer Sheva 7/10 · Juventus (en contra) 7/10",
        "valor_mercado": -0.018,
-       "prob_aprendida": 0.666
+       "prob_aprendida": 0.668
       }
      ],
      "cuota": 4.85,
@@ -1014,7 +1269,7 @@
        "ventaja": 0.226,
        "detalle": "SC Freiburg 7/10 · Panathinaikos 8/10",
        "valor_mercado": 0.0,
-       "prob_aprendida": 0.606
+       "prob_aprendida": 0.612
       },
       {
        "partido_id": 1636377,
@@ -1034,7 +1289,7 @@
        "valor_mercado": 0.011,
        "movimiento": 0.017,
        "cuota_inicial": 1.8,
-       "prob_aprendida": 0.599
+       "prob_aprendida": 0.604
       },
       {
        "partido_id": 1636433,
@@ -1054,7 +1309,7 @@
        "valor_mercado": 0.0,
        "movimiento": -0.02,
        "cuota_inicial": 2.5,
-       "prob_aprendida": 0.514
+       "prob_aprendida": 0.521
       }
      ],
      "cuota": 8.56
@@ -1086,7 +1341,7 @@
       20
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.519
+     "prob_aprendida": 0.523
     }
    ],
    "mejores_por_partido": [
@@ -1112,7 +1367,7 @@
       20
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.519
+     "prob_aprendida": 0.523
     }
    ],
    "combis": {
@@ -1143,12 +1398,12 @@
      "detalle": "Stade Brestois 29 6/10 · Estac Troyes 7/10",
      "valor_mercado": 0.0,
      "posiciones": [
-      5,
+      6,
       16,
       18
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.651
+     "prob_aprendida": 0.652
     }
    ],
    "mejores_por_partido": [
@@ -1169,12 +1424,12 @@
      "detalle": "Stade Brestois 29 6/10 · Estac Troyes 7/10",
      "valor_mercado": 0.0,
      "posiciones": [
-      5,
+      6,
       16,
       18
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.651
+     "prob_aprendida": 0.652
     }
    ],
    "combis": {
@@ -1198,17 +1453,17 @@
        "tipo": "resultado",
        "texto": "Chelsea o empate",
        "cuota": 2.5,
-       "frecuencia": 0.65,
-       "ventaja": 0.25,
-       "detalle": "Manchester City 7/10 · Chelsea 6/10",
+       "frecuencia": 0.7,
+       "ventaja": 0.3,
+       "detalle": "Manchester City 8/10 · Chelsea 6/10",
        "valor_mercado": 0.0,
        "posiciones": [
         2,
-        6,
+        7,
         20
        ],
-       "contexto": "peor_igualado_arriba",
-       "prob_aprendida": 0.525
+       "contexto": "peor_lejos_arriba",
+       "prob_aprendida": 0.534
       },
       {
        "partido_id": 1575249,
@@ -1232,93 +1487,12 @@
         18
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.515
+       "prob_aprendida": 0.519
       }
      ],
      "cuota": 5.88,
      "titulo": "✈️ SÁBADO DE LOS DE FUERA",
      "tema": "fuera"
-    },
-    "liga": {
-     "picks": [
-      {
-       "partido_id": 1552851,
-       "fecha": "2026-12-12T20:45",
-       "competicion": "Ligue 1",
-       "liga_id": 61,
-       "local": "Nice",
-       "visitante": "Lens",
-       "mercado": "Total - Home",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Nice marca 2 o más",
-       "cuota": 2.0,
-       "frecuencia": 0.65,
-       "ventaja": 0.15,
-       "detalle": "Nice 7/10 · Lens (en contra) 6/10",
-       "valor_mercado": 0.026,
-       "prob_xg": 0.523,
-       "xg_esperado": 3.29,
-       "posiciones": [
-        6,
-        9,
-        18
-       ],
-       "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.63
-      },
-      {
-       "partido_id": 1552848,
-       "fecha": "2026-12-12T20:45",
-       "competicion": "Ligue 1",
-       "liga_id": 61,
-       "local": "Stade Brestois 29",
-       "visitante": "Estac Troyes",
-       "mercado": "Match Winner",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Gana el Stade Brestois 29",
-       "cuota": 1.83,
-       "frecuencia": 0.65,
-       "ventaja": 0.104,
-       "detalle": "Stade Brestois 29 6/10 · Estac Troyes 7/10",
-       "valor_mercado": 0.0,
-       "posiciones": [
-        5,
-        16,
-        18
-       ],
-       "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.651
-      },
-      {
-       "partido_id": 1552849,
-       "fecha": "2026-12-12T20:45",
-       "competicion": "Ligue 1",
-       "liga_id": 61,
-       "local": "Le Havre",
-       "visitante": "Le Mans",
-       "mercado": "Goals Over/Under - Second Half",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Más de 1,5 goles en la 2ª parte del Le Havre–Le Mans",
-       "cuota": 1.91,
-       "frecuencia": 0.65,
-       "ventaja": 0.126,
-       "detalle": "Le Havre 7/10 · Le Mans 6/10",
-       "valor_mercado": -0.021,
-       "posiciones": [
-        18,
-        13,
-        18
-       ],
-       "contexto": "total_lejos_abajo",
-       "prob_aprendida": 0.617
-      }
-     ],
-     "cuota": 6.99,
-     "titulo": "🇫🇷 COMBI LIGUE 1",
-     "liga": "Ligue 1"
     }
    },
    "combis_partido": []
@@ -1341,15 +1515,15 @@
      "ventaja": 0.213,
      "detalle": "Malaga 8/10 · Barcelona (en contra) 9/10",
      "valor_mercado": -0.019,
-     "prob_xg": 0.667,
-     "xg_esperado": 3.38,
+     "prob_xg": 0.646,
+     "xg_esperado": 3.45,
      "posiciones": [
       20,
       1,
       20
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.648
+     "prob_aprendida": 0.646
     },
     {
      "partido_id": 1570488,
@@ -1375,7 +1549,7 @@
       20
      ],
      "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.595
+     "prob_aprendida": 0.597
     }
    ],
    "mejores_por_partido": [
@@ -1395,15 +1569,15 @@
      "ventaja": 0.213,
      "detalle": "Malaga 8/10 · Barcelona (en contra) 9/10",
      "valor_mercado": -0.019,
-     "prob_xg": 0.667,
-     "xg_esperado": 3.38,
+     "prob_xg": 0.646,
+     "xg_esperado": 3.45,
      "posiciones": [
       20,
       1,
       20
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.648
+     "prob_aprendida": 0.646
     },
     {
      "partido_id": 1570488,
@@ -1429,7 +1603,7 @@
       20
      ],
      "contexto": "total_abismo_medio",
-     "prob_aprendida": 0.595
+     "prob_aprendida": 0.597
     }
    ],
    "combis": {
@@ -1463,7 +1637,7 @@
         20
        ],
        "contexto": "total_igualado_arriba",
-       "prob_aprendida": 0.596
+       "prob_aprendida": 0.599
       },
       {
        "partido_id": 1550235,
@@ -1487,7 +1661,7 @@
         20
        ],
        "contexto": "total_igualado_abajo",
-       "prob_aprendida": 0.613
+       "prob_aprendida": 0.617
       },
       {
        "partido_id": 1550230,
@@ -1511,7 +1685,7 @@
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.531
+       "prob_aprendida": 0.542
       }
      ],
      "cuota": 6.19,
@@ -1542,7 +1716,7 @@
         20
        ],
        "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.65
+       "prob_aprendida": 0.653
       },
       {
        "partido_id": 1575255,
@@ -1566,7 +1740,7 @@
         18
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.671
+       "prob_aprendida": 0.673
       }
      ],
      "cuota": 4.4

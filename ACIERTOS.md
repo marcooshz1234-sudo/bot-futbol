@@ -1,17 +1,17 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 749 · aciertos: 466 (62%) · beneficio a 1 € por pick: -73.14 €
+Picks ya jugados: 753 · aciertos: 469 (62%) · beneficio a 1 € por pick: -72.01 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
-| goles | 164 | 253 | 65% | -19.55 € |
-| jugador | 160 | 247 | 65% | -26.33 € |
+| goles | 165 | 254 | 65% | -18.82 € |
+| jugador | 160 | 248 | 65% | -27.33 € |
 | resultado | 94 | 149 | 63% | -4.69 € |
 | tarjetas | 21 | 38 | 55% | -4.85 € |
 | tiros | 8 | 15 | 53% | -1.74 € |
-| corners | 18 | 38 | 47% | -8.42 € |
+| corners | 20 | 40 | 50% | -7.02 € |
 | fueras de juego | 1 | 7 | 14% | -5.56 € |
 | tiros a puerta | 0 | 2 | 0% | -2.00 € |
 
@@ -41,7 +41,7 @@ Picks ya jugados: 749 · aciertos: 466 (62%) · beneficio a 1 € por pick: -73.
 | Total - Home · Over 0.5 | 14 | 23 | 61% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
 | Match Winner · Away | 11 | 19 | 58% |
-| Total - Away · Over 0.5 | 28 | 50 | 56% |
+| Total - Away · Over 0.5 | 29 | 51 | 57% |
 | Shots.1x2 · Away | 5 | 9 | 56% |
 | Both Teams Score · Yes | 13 | 25 | 52% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
@@ -49,18 +49,18 @@ Picks ya jugados: 749 · aciertos: 466 (62%) · beneficio a 1 € por pick: -73.
 | To Win Either Half · Away | 6 | 13 | 46% |
 | Double Chance · Draw/Away | 13 | 29 | 45% |
 | Away Team Total Cards · Over 1.5 | 3 | 7 | 43% |
+| Away Corners Over/Under · Over 4.5 | 2 | 5 | 40% |
+| Corners Over Under · Over 9.5 | 2 | 5 | 40% |
 | Total Goals/Both Teams To Score · o/yes 2.5 | 3 | 8 | 38% |
 | Total Shots · Over 26.5 | 1 | 3 | 33% |
 | Player Fouls Committed · Koki Machida - 1 | 1 | 3 | 33% |
 | Away Corners Over/Under · Over 2.5 | 3 | 10 | 30% |
-| Away Corners Over/Under · Over 4.5 | 1 | 4 | 25% |
-| Corners Over Under · Over 9.5 | 1 | 4 | 25% |
 | Home Team Total Cards · Over 0.5 | 1 | 4 | 25% |
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 
 ## Últimos días
 
-### 2026-12-05 · 17/34
+### 2026-12-05 · 20/38
 - ❌ Más de 9,5 córners en FC Porto B–Academica · 1.73 (2-3)
 - ❌ Gana el Liverpool · 2.00 (3-0)
 - ✅ Josh Sheehan comete 1+ faltas · 1.28 (3-1)
@@ -95,6 +95,10 @@ Picks ya jugados: 749 · aciertos: 466 (62%) · beneficio a 1 € por pick: -73.
 - ❌ Niclas Fullkrug comete 1+ faltas · 1.25 (2-1)
 - ❌ Elias Baum comete 1+ faltas · 1.36 (2-1)
 - ❌ Eintracht Frankfurt ve más de 1,5 tarjetas · 1.53 (2-1)
+- ❌ Oumar Ngom comete 1+ faltas · 1.25 (0-1)
+- ✅ PEC Zwolle hace más de 4,5 córners · 1.73 (0-0)
+- ✅ Más de 9,5 córners en Fortuna Sittard–PEC Zwolle · 1.67 (0-0)
+- ✅ Celta Vigo marca · 1.73 (4-1)
 
 ### 2026-12-04 · 3/5
 - ❌ FCSB hace más de 4,5 córners · 1.73 (0-2)

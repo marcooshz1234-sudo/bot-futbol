@@ -1,7 +1,7 @@
 # 1899 Hoffenheim – Bayern München
 **Bundesliga** · Regular Season - 13 · 13/12/2026 17:30 (hora España) · SNP Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:29_

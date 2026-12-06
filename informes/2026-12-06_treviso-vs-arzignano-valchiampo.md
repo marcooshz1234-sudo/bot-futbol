@@ -1,10 +1,10 @@
 # Treviso – Arzignano Valchiampo
 **Serie C** · Girone A - 17 · 06/12/2026 12:30 (hora España) · Stadio Omobono Tenni
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
-_Actualizadas: 05/12 21:25_
+_Actualizadas: 06/12 04:10_
 
 - **1X2:** 1 **1.90**  ·  X **3.20**  ·  2 **3.80**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.28**  ·  X2 **1.80**
@@ -42,6 +42,7 @@ _Actualizadas: 05/12 21:25_
 - **Win Both Halves:** 1 **6.00**  ·  2 **17.00**
 - **Results/Both Teams Score:** Home/Yes **4.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **8.50**  ·  Home/No **3.25**  ·  Draw/No **8.50**  ·  Away/No **6.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.10**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.30**  ·  Menos de 4 **2.25**
 
 ## Estadísticas de equipo
 | | Treviso (total) | Treviso en casa | Arzignano Valchiampo (total) | Arzignano Valchiampo fuera |

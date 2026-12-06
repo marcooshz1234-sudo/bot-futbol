@@ -1,7 +1,7 @@
 # Lorient – Lille
 **Ligue 1** · Regular Season - 14 · 13/12/2026 15:00 (hora España) · Stade du Moustoir
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 15:27_
@@ -52,42 +52,42 @@ _Actualizadas: 05/12 15:27_
 ## Estadísticas de equipo
 | | Lorient (total) | Lorient en casa | Lille (total) | Lille fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 6 | 18 | 8 |
-| Forma (últimos 5) | DEVDE | EDVVE | EDVDV | DVEED |
-| Balance | 4V 4E 4D | 2V 2E 2D | 7V 5E 6D | 3V 2E 3D |
-| Goles a favor / partido | 0,83 | 1,00 | 1,22 | 1,00 |
-| Goles en contra / partido | 0,92 | 1,17 | 1,22 | 1,12 |
-| Goles a favor 1ª parte | 0,33 | 0,50 | 0,61 | 0,50 |
-| Goles a favor 2ª parte | 0,50 | 0,50 | 0,61 | 0,50 |
-| Goles en contra 1ª parte | 0,42 | 0,50 | 0,56 | 0,38 |
-| Goles en contra 2ª parte | 0,50 | 0,67 | 0,67 | 0,75 |
-| Más de 1,5 goles | 58% | 67% | 72% | 75% |
-| Más de 2,5 goles | 25% | 33% | 44% | 50% |
+| Partidos analizados | 13 | 6 | 18 | 8 |
+| Forma (últimos 5) | VDEVD | EDVVE | EDVDV | DVEED |
+| Balance | 5V 4E 4D | 2V 2E 2D | 7V 5E 6D | 3V 2E 3D |
+| Goles a favor / partido | 0,92 | 1,00 | 1,22 | 1,00 |
+| Goles en contra / partido | 0,85 | 1,17 | 1,22 | 1,12 |
+| Goles a favor 1ª parte | 0,31 | 0,50 | 0,61 | 0,50 |
+| Goles a favor 2ª parte | 0,62 | 0,50 | 0,61 | 0,50 |
+| Goles en contra 1ª parte | 0,38 | 0,50 | 0,56 | 0,38 |
+| Goles en contra 2ª parte | 0,46 | 0,67 | 0,67 | 0,75 |
+| Más de 1,5 goles | 62% | 67% | 72% | 75% |
+| Más de 2,5 goles | 23% | 33% | 44% | 50% |
 | Más de 3,5 goles | 8% | 17% | 17% | 0% |
-| Ambos marcan | 33% | 50% | 56% | 50% |
-| Portería a cero | 50% | 33% | 33% | 38% |
-| Se queda sin marcar | 33% | 17% | 17% | 25% |
-| xG a favor | 1,26 | 1,28 | 1,43 | 0,91 |
+| Ambos marcan | 31% | 50% | 56% | 50% |
+| Portería a cero | 54% | 33% | 33% | 38% |
+| Se queda sin marcar | 31% | 17% | 17% | 25% |
+| xG a favor | 1,32 | 1,28 | 1,43 | 0,91 |
 | xG en contra | 1,27 | 1,31 | 1,37 | 1,75 |
 | Tiros / partido | 9,9 | 11,5 | 12,2 | 9,6 |
-| Tiros a puerta / partido | 2,7 | 3,3 | 4,2 | 4,0 |
-| Tiros recibidos | 14,8 | 13,5 | 13,3 | 15,6 |
+| Tiros a puerta / partido | 2,8 | 3,3 | 4,2 | 4,0 |
+| Tiros recibidos | 15,2 | 13,5 | 13,3 | 15,6 |
 | Tiros a puerta recibidos | 4,7 | 3,3 | 4,3 | 5,1 |
-| Posesión media % | 46 | 48 | 50 | 47 |
-| Córners a favor | 3,7 | 4,5 | 3,9 | 2,8 |
-| Córners en contra | 5,6 | 4,7 | 4,8 | 5,8 |
-| Córners a favor 1ª parte | 1,9 | 2,3 | 1,6 | 1,4 |
-| Córners a favor 2ª parte | 1,8 | 2,2 | 2,3 | 1,4 |
-| Córners totales del partido | 9,2 | 9,2 | 8,7 | 8,5 |
-| Córners totales 1ª parte | 4,8 | 4,3 | 3,6 | 3,5 |
-| Córners totales 2ª parte | 4,4 | 4,8 | 5,1 | 5,0 |
-| Más de 8,5 córners | 50% | 50% | 50% | 50% |
-| Más de 9,5 córners | 50% | 50% | 33% | 25% |
-| Más de 10,5 córners | 42% | 33% | 22% | 12% |
-| Faltas cometidas | 10,0 | 9,7 | 10,7 | 10,9 |
-| Faltas recibidas | 15,1 | 15,7 | 13,9 | 13,5 |
+| Posesión media % | 45 | 48 | 50 | 47 |
+| Córners a favor | 3,6 | 4,5 | 3,9 | 2,8 |
+| Córners en contra | 5,9 | 4,7 | 4,8 | 5,8 |
+| Córners a favor 1ª parte | 2,0 | 2,3 | 1,6 | 1,4 |
+| Córners a favor 2ª parte | 1,6 | 2,2 | 2,3 | 1,4 |
+| Córners totales del partido | 9,5 | 9,2 | 8,7 | 8,5 |
+| Córners totales 1ª parte | 4,9 | 4,3 | 3,6 | 3,5 |
+| Córners totales 2ª parte | 4,6 | 4,8 | 5,1 | 5,0 |
+| Más de 8,5 córners | 54% | 50% | 50% | 50% |
+| Más de 9,5 córners | 54% | 50% | 33% | 25% |
+| Más de 10,5 córners | 46% | 33% | 22% | 12% |
+| Faltas cometidas | 10,1 | 9,7 | 10,7 | 10,9 |
+| Faltas recibidas | 14,6 | 15,7 | 13,9 | 13,5 |
 | Amarillas propias | 1,2 | 1,2 | 1,7 | 2,2 |
-| Amarillas del rival | 1,9 | 2,0 | 1,7 | 1,8 |
+| Amarillas del rival | 1,8 | 2,0 | 1,7 | 1,8 |
 | Rojas / partido | 0,00 | 0,00 | 0,11 | 0,12 |
 
 ## Goles y tarjetas por tramos de minutos
@@ -96,9 +96,9 @@ _Actualizadas: 05/12 15:27_
 | 1-15' | 0 | 1 | 2 | 4 | 4 | 0 |
 | 16-30' | 1 | 2 | 2 | 4 | 1 | 2 |
 | 31-45' | 3 | 2 | 0 | 3 | 5 | 5 |
-| 46-60' | 2 | 2 | 1 | 0 | 3 | 6 |
+| 46-60' | 4 | 2 | 1 | 0 | 3 | 6 |
 | 61-75' | 2 | 3 | 6 | 7 | 6 | 6 |
-| 76-90' | 2 | 1 | 4 | 4 | 3 | 15 |
+| 76-90' | 2 | 1 | 5 | 4 | 3 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -116,36 +116,36 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Lorient
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Ligue 1 | Strasbourg 0-2 Lorient | fuera | 3-10 | 10 (5) - 20 (5) | 1-0 |
 | 2026-11-28 | Ligue 1 | Paris Saint Germain 2-0 Lorient | fuera | 4-10 | 6 (1) - 26 (12) | 0-1 |
 | 2026-11-22 | Ligue 1 | Lorient 1-1 Rennes | casa | 7-5 | 12 (3) - 13 (3) | 2-2 |
 | 2026-11-08 | Ligue 1 | Le Havre 0-2 Lorient | fuera | 0-5 | 7 (3) - 21 (5) | 3-1 |
 | 2026-11-02 | Ligue 1 | Lorient 0-2 Stade Brestois 29 | casa | 8-2 | 15 (0) - 12 (4) | 1-1 |
 | 2026-10-25 | Ligue 1 | Angers 0-0 Lorient | fuera | 7-6 | 10 (1) - 8 (5) | 1-1 |
-| 2026-10-18 | Ligue 1 | Lorient 1-0 Monaco | casa | 3-4 | 9 (3) - 15 (4) | 2-4 |
 
 ## Jugadores de Lorient
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Y. Mvogo | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| M. Talbi | D | 12 | 1080 | 1 | 0 | 8 | 0,7 | 4 | 0,3 | 3 | 6 | 0,5 | 1 | 0 |
-| N. Cadiou | M | 12 | 1063 | 1 | 0 | 14 | 1,2 | 1 | 0,1 | 14 | 12 | 1,0 | 3 | 0 |
-| D. Sylla | M | 12 | 1054 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 9 | 20 | 1,7 | 0 | 0 |
+| Y. Mvogo | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| M. Talbi | D | 13 | 1170 | 1 | 0 | 9 | 0,7 | 4 | 0,3 | 3 | 6 | 0,5 | 1 | 0 |
+| N. Cadiou | M | 13 | 1147 | 1 | 0 | 16 | 1,2 | 2 | 0,2 | 14 | 12 | 0,9 | 3 | 0 |
+| D. Sylla | M | 13 | 1143 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 9 | 21 | 1,6 | 0 | 0 |
+| J. Makengo | M | 13 | 1110 | 2 | 0 | 17 | 1,3 | 6 | 0,5 | 12 | 38 | 2,9 | 3 | 0 |
 | N. Adjei | D | 12 | 1046 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 10 | 13 | 1,1 | 2 | 0 |
 | K. Kouassi | M | 12 | 1042 | 0 | 2 | 4 | 0,3 | 2 | 0,2 | 10 | 14 | 1,2 | 2 | 0 |
-| J. Makengo | M | 12 | 1021 | 2 | 0 | 17 | 1,4 | 6 | 0,5 | 10 | 36 | 3,0 | 2 | 0 |
-| A. Avom | M | 12 | 866 | 0 | 1 | 6 | 0,5 | 0 | 0,0 | 10 | 14 | 1,2 | 1 | 0 |
-| G. Bernardeau | M | 12 | 647 | 1 | 0 | 6 | 0,5 | 2 | 0,2 | 5 | 11 | 0,9 | 0 | 0 |
-| M. Kone | F | 11 | 479 | 1 | 1 | 13 | 1,2 | 7 | 0,6 | 11 | 9 | 0,8 | 0 | 0 |
-| S. Touré | D | 5 | 429 | 1 | 0 | 6 | 1,2 | 2 | 0,4 | 8 | 6 | 1,2 | 1 | 0 |
+| A. Avom | M | 13 | 956 | 0 | 1 | 6 | 0,5 | 0 | 0,0 | 10 | 16 | 1,2 | 1 | 0 |
+| G. Bernardeau | M | 13 | 648 | 1 | 0 | 6 | 0,5 | 2 | 0,2 | 5 | 11 | 0,8 | 0 | 0 |
+| M. Kone | F | 12 | 552 | 3 | 1 | 17 | 1,4 | 9 | 0,8 | 12 | 9 | 0,8 | 0 | 0 |
+| S. Touré | D | 6 | 519 | 1 | 0 | 7 | 1,2 | 2 | 0,3 | 13 | 6 | 1,0 | 1 | 0 |
+| T. Le Bris | M | 9 | 412 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 5 | 3 | 0,3 | 0 | 0 |
 | I. Baldé | F | 8 | 405 | 1 | 0 | 9 | 1,1 | 1 | 0,1 | 6 | 3 | 0,4 | 0 | 0 |
-| T. Le Bris | M | 8 | 322 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 5 | 3 | 0,4 | 0 | 0 |
-| S. Faye | M | 9 | 313 | 0 | 0 | 5 | 0,6 | 0 | 0,0 | 8 | 8 | 0,9 | 2 | 0 |
+| S. Faye | M | 10 | 386 | 0 | 0 | 7 | 0,7 | 2 | 0,2 | 9 | 10 | 1,0 | 2 | 0 |
 | N. Obaretin | D | 5 | 223 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 2 | 2 | 0,4 | 0 | 0 |
-| A. Tosin | F | 5 | 196 | 0 | 0 | 3 | 0,6 | 0 | 0,0 | 2 | 2 | 0,4 | 0 | 0 |
+| A. Tosin | F | 6 | 213 | 0 | 0 | 3 | 0,5 | 0 | 0,0 | 2 | 2 | 0,3 | 0 | 0 |
 | Panos Katseris | M | 5 | 177 | 0 | 3 | 1 | 0,2 | 1 | 0,2 | 1 | 2 | 0,4 | 1 | 0 |
-| N. Mbamba | M | 5 | 170 | 1 | 0 | 3 | 0,6 | 2 | 0,4 | 3 | 5 | 1,0 | 0 | 0 |
-| I. Jensen | F | 6 | 154 | 1 | 0 | 2 | 0,3 | 1 | 0,2 | 0 | 4 | 0,7 | 0 | 0 |
-| Alec Georgen | M | 2 | 96 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,5 | 0 | 0 |
+| N. Mbamba | M | 6 | 176 | 1 | 0 | 3 | 0,5 | 2 | 0,3 | 3 | 6 | 1,0 | 0 | 0 |
+| I. Jensen | F | 7 | 171 | 1 | 0 | 2 | 0,3 | 1 | 0,1 | 1 | 4 | 0,6 | 0 | 0 |
+| S. Kuzmić | D | 5 | 117 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 0 | 0,0 | 0 | 0 |
 
 ## Últimos partidos de Lille
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

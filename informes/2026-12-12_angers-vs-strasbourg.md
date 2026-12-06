@@ -1,7 +1,7 @@
 # Angers – Strasbourg
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Stade Raymond-Kopa
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:28_
@@ -54,53 +54,53 @@ _Actualizadas: 05/12 21:28_
 ## Estadísticas de equipo
 | | Angers (total) | Angers en casa | Strasbourg (total) | Strasbourg fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 7 | 12 | 7 |
-| Forma (últimos 5) | DDDDE | DDEDV | VDDVD | VDDDD |
-| Balance | 2V 2E 8D | 1V 1E 5D | 4V 1E 7D | 2V 0E 5D |
-| Goles a favor / partido | 0,92 | 1,00 | 1,75 | 1,71 |
-| Goles en contra / partido | 2,33 | 2,29 | 2,00 | 2,43 |
-| Goles a favor 1ª parte | 0,42 | 0,57 | 0,50 | 0,57 |
-| Goles a favor 2ª parte | 0,50 | 0,43 | 1,25 | 1,14 |
-| Goles en contra 1ª parte | 1,17 | 1,14 | 0,67 | 0,86 |
-| Goles en contra 2ª parte | 1,17 | 1,14 | 1,33 | 1,57 |
-| Más de 1,5 goles | 83% | 86% | 92% | 100% |
-| Más de 2,5 goles | 50% | 43% | 83% | 100% |
-| Más de 3,5 goles | 42% | 29% | 50% | 57% |
-| Ambos marcan | 42% | 43% | 75% | 71% |
-| Portería a cero | 25% | 29% | 0% | 0% |
-| Se queda sin marcar | 50% | 43% | 25% | 29% |
-| xG a favor | 1,21 | 1,46 | 1,55 | 1,33 |
-| xG en contra | 1,99 | 1,60 | 1,64 | 1,54 |
-| Tiros / partido | 11,9 | 13,3 | 13,9 | 12,4 |
-| Tiros a puerta / partido | 3,1 | 3,4 | 5,7 | 5,7 |
-| Tiros recibidos | 17,4 | 16,6 | 14,4 | 14,9 |
-| Tiros a puerta recibidos | 6,4 | 5,9 | 5,0 | 5,6 |
-| Posesión media % | 46 | 49 | 52 | 52 |
-| Córners a favor | 5,4 | 5,6 | 3,0 | 2,1 |
-| Córners en contra | 5,6 | 5,4 | 4,4 | 4,7 |
-| Córners a favor 1ª parte | 2,2 | 1,9 | 1,8 | 1,4 |
-| Córners a favor 2ª parte | 3,2 | 3,7 | 1,2 | 0,7 |
-| Córners totales del partido | 11,0 | 11,0 | 7,4 | 6,9 |
-| Córners totales 1ª parte | 5,6 | 5,1 | 3,8 | 4,0 |
-| Córners totales 2ª parte | 5,4 | 5,9 | 3,6 | 2,9 |
-| Más de 8,5 córners | 75% | 71% | 42% | 14% |
-| Más de 9,5 córners | 67% | 71% | 8% | 14% |
-| Más de 10,5 córners | 50% | 57% | 8% | 14% |
-| Faltas cometidas | 10,6 | 11,3 | 12,2 | 12,9 |
-| Faltas recibidas | 12,8 | 12,0 | 11,0 | 10,0 |
-| Amarillas propias | 1,5 | 1,7 | 1,8 | 2,0 |
+| Partidos analizados | 13 | 7 | 13 | 7 |
+| Forma (últimos 5) | DDDDD | DDEDV | DVDDV | VDDDD |
+| Balance | 2V 2E 9D | 1V 1E 5D | 4V 1E 8D | 2V 0E 5D |
+| Goles a favor / partido | 0,92 | 1,00 | 1,62 | 1,71 |
+| Goles en contra / partido | 2,31 | 2,29 | 2,00 | 2,43 |
+| Goles a favor 1ª parte | 0,46 | 0,57 | 0,46 | 0,57 |
+| Goles a favor 2ª parte | 0,46 | 0,43 | 1,15 | 1,14 |
+| Goles en contra 1ª parte | 1,15 | 1,14 | 0,62 | 0,86 |
+| Goles en contra 2ª parte | 1,15 | 1,14 | 1,38 | 1,57 |
+| Más de 1,5 goles | 85% | 86% | 92% | 100% |
+| Más de 2,5 goles | 54% | 43% | 77% | 100% |
+| Más de 3,5 goles | 38% | 29% | 46% | 57% |
+| Ambos marcan | 46% | 43% | 69% | 71% |
+| Portería a cero | 23% | 29% | 0% | 0% |
+| Se queda sin marcar | 46% | 43% | 31% | 29% |
+| xG a favor | 1,19 | 1,46 | 1,53 | 1,33 |
+| xG en contra | 1,89 | 1,60 | 1,67 | 1,54 |
+| Tiros / partido | 11,7 | 13,3 | 14,4 | 12,4 |
+| Tiros a puerta / partido | 3,1 | 3,4 | 5,6 | 5,7 |
+| Tiros recibidos | 16,9 | 16,6 | 14,1 | 14,9 |
+| Tiros a puerta recibidos | 6,2 | 5,9 | 5,0 | 5,6 |
+| Posesión media % | 45 | 49 | 53 | 52 |
+| Córners a favor | 5,1 | 5,6 | 3,5 | 2,1 |
+| Córners en contra | 5,8 | 5,4 | 4,3 | 4,7 |
+| Córners a favor 1ª parte | 2,2 | 1,9 | 1,9 | 1,4 |
+| Córners a favor 2ª parte | 2,9 | 3,7 | 1,6 | 0,7 |
+| Córners totales del partido | 10,9 | 11,0 | 7,8 | 6,9 |
+| Córners totales 1ª parte | 5,7 | 5,1 | 4,0 | 4,0 |
+| Córners totales 2ª parte | 5,2 | 5,9 | 3,8 | 2,9 |
+| Más de 8,5 córners | 77% | 71% | 46% | 14% |
+| Más de 9,5 córners | 69% | 71% | 15% | 14% |
+| Más de 10,5 córners | 46% | 57% | 15% | 14% |
+| Faltas cometidas | 10,5 | 11,3 | 12,0 | 12,9 |
+| Faltas recibidas | 12,9 | 12,0 | 11,0 | 10,0 |
+| Amarillas propias | 1,5 | 1,7 | 1,7 | 2,0 |
 | Amarillas del rival | 1,2 | 1,3 | 1,5 | 1,4 |
 | Rojas / partido | 0,08 | 0,00 | 0,08 | 0,14 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Angers | Recibe Angers | Tarjetas Angers | Goles Strasbourg | Recibe Strasbourg | Tarjetas Strasbourg |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 4 | 0 | 1 | 1 | 2 |
-| 16-30' | 1 | 3 | 3 | 1 | 2 | 2 |
+| 1-15' | 3 | 4 | 0 | 1 | 1 | 2 |
+| 16-30' | 1 | 4 | 4 | 1 | 2 | 2 |
 | 31-45' | 2 | 7 | 3 | 4 | 5 | 6 |
-| 46-60' | 3 | 4 | 2 | 5 | 3 | 4 |
-| 61-75' | 2 | 4 | 4 | 2 | 4 | 4 |
-| 76-90' | 1 | 6 | 7 | 8 | 9 | 7 |
+| 46-60' | 3 | 4 | 2 | 5 | 5 | 4 |
+| 61-75' | 2 | 4 | 5 | 2 | 4 | 4 |
+| 76-90' | 1 | 7 | 7 | 8 | 9 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -118,32 +118,32 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Angers
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Ligue 1 | Monaco 2-1 Angers | fuera | 1-9 | 9 (3) - 11 (4) | 2-1 |
 | 2026-11-28 | Ligue 1 | Angers 2-5 Lens | casa | 3-2 | 11 (4) - 22 (8) | 1-1 |
 | 2026-11-22 | Ligue 1 | Paris FC 4-0 Angers | fuera | 2-10 | 9 (1) - 18 (9) | 1-1 |
 | 2026-11-08 | Ligue 1 | Angers 0-2 Nice | casa | 6-4 | 12 (4) - 16 (8) | 3-1 |
 | 2026-11-01 | Ligue 1 | Lyon 2-0 Angers | fuera | 3-4 | 8 (2) - 21 (5) | 1-0 |
 | 2026-10-25 | Ligue 1 | Angers 0-0 Lorient | casa | 6-7 | 8 (5) - 10 (1) | 1-1 |
-| 2026-10-18 | Ligue 1 | Angers 2-5 Marseille | casa | 2-5 | 11 (3) - 21 (8) | 1-1 |
 
 ## Jugadores de Angers
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Anthony Lopes | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 0 | 0 |
-| B. van den Boomen | M | 12 | 1059 | 1 | 2 | 7 | 0,6 | 3 | 0,2 | 16 | 6 | 0,5 | 3 | 0 |
-| Y. Belkhdim | M | 12 | 994 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 18 | 10 | 0,8 | 2 | 0 |
-| A. Sbaï | F | 12 | 957 | 1 | 1 | 20 | 1,7 | 5 | 0,4 | 9 | 15 | 1,2 | 0 | 0 |
-| O. Camara | D | 11 | 934 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 6 | 3 | 0,3 | 2 | 0 |
-| J. Kalulu | D | 11 | 911 | 0 | 1 | 3 | 0,3 | 2 | 0,2 | 3 | 12 | 1,1 | 1 | 0 |
+| Anthony Lopes | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 0 | 0 |
+| B. van den Boomen | M | 13 | 1141 | 1 | 3 | 8 | 0,6 | 3 | 0,2 | 17 | 6 | 0,5 | 3 | 0 |
+| Y. Belkhdim | M | 13 | 1084 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 18 | 11 | 0,8 | 2 | 0 |
+| A. Sbaï | F | 13 | 1039 | 1 | 1 | 22 | 1,7 | 5 | 0,4 | 9 | 19 | 1,5 | 0 | 0 |
+| O. Camara | D | 12 | 1024 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 7 | 3 | 0,2 | 3 | 0 |
+| J. Kalulu | D | 12 | 1001 | 0 | 1 | 3 | 0,2 | 2 | 0,2 | 4 | 14 | 1,2 | 1 | 0 |
 | J. Lefort | D | 10 | 869 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 12 | 8 | 0,8 | 2 | 1 |
-| C. Arcus | D | 11 | 753 | 1 | 0 | 3 | 0,3 | 2 | 0,2 | 4 | 3 | 0,3 | 1 | 0 |
-| J. Allevinah | F | 12 | 695 | 0 | 0 | 12 | 1,0 | 5 | 0,4 | 9 | 17 | 1,4 | 2 | 0 |
-| A. El Ouazzani | F | 10 | 644 | 4 | 2 | 13 | 1,3 | 6 | 0,6 | 8 | 14 | 1,4 | 0 | 0 |
-| P. Peter | F | 11 | 577 | 2 | 0 | 16 | 1,5 | 7 | 0,6 | 5 | 15 | 1,4 | 1 | 0 |
-| L. Rao-Lisoa | D | 11 | 560 | 1 | 0 | 3 | 0,3 | 1 | 0,1 | 3 | 7 | 0,6 | 0 | 0 |
-| H. Belkebla | M | 7 | 482 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 8 | 6 | 0,9 | 1 | 0 |
-| A. Bermont | M | 8 | 255 | 0 | 0 | 4 | 0,5 | 0 | 0,0 | 7 | 6 | 0,8 | 1 | 0 |
-| E. Biumla | D | 4 | 215 | 0 | 0 | 2 | 0,5 | 1 | 0,2 | 3 | 5 | 1,2 | 1 | 0 |
-| M. Gernigon | D | 3 | 208 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 0 | 0 |
+| C. Arcus | D | 12 | 831 | 1 | 0 | 3 | 0,2 | 2 | 0,2 | 5 | 3 | 0,2 | 1 | 0 |
+| A. El Ouazzani | F | 11 | 716 | 5 | 2 | 15 | 1,4 | 8 | 0,7 | 8 | 18 | 1,6 | 0 | 0 |
+| J. Allevinah | F | 13 | 703 | 0 | 0 | 13 | 1,0 | 5 | 0,4 | 10 | 17 | 1,3 | 2 | 0 |
+| L. Rao-Lisoa | D | 12 | 632 | 1 | 0 | 5 | 0,4 | 2 | 0,2 | 4 | 7 | 0,6 | 0 | 0 |
+| P. Peter | F | 12 | 595 | 2 | 0 | 16 | 1,3 | 7 | 0,6 | 5 | 15 | 1,2 | 1 | 0 |
+| H. Belkebla | M | 8 | 572 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 8 | 7 | 0,9 | 1 | 0 |
+| E. Biumla | D | 5 | 305 | 0 | 0 | 2 | 0,4 | 1 | 0,2 | 4 | 7 | 1,4 | 2 | 0 |
+| A. Bermont | M | 9 | 263 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 7 | 6 | 0,7 | 1 | 0 |
+| M. Gernigon | D | 4 | 220 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 0 | 0 |
 | Djibirin Harouna | F | 10 | 168 | 1 | 0 | 6 | 0,6 | 2 | 0,2 | 4 | 5 | 0,5 | 0 | 0 |
 | U. Simbakoli | F | 9 | 163 | 0 | 0 | 10 | 1,1 | 2 | 0,2 | 5 | 5 | 0,6 | 1 | 0 |
 | Bané Diatta | M | 5 | 140 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 1,0 | 0 | 0 |
@@ -152,33 +152,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Strasbourg
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Ligue 1 | Strasbourg 0-2 Lorient | casa | 10-3 | 20 (5) - 10 (5) | 0-1 |
 | 2026-11-28 | Ligue 1 | Le Havre 1-3 Strasbourg | fuera | 3-5 | 26 (14) - 10 (2) | 2-0 |
 | 2026-11-21 | Ligue 1 | Strasbourg 0-1 Stade Brestois 29 | casa | 8-1 | 15 (5) - 16 (2) | 3-1 |
 | 2026-11-06 | Ligue 1 | Toulouse 3-1 Strasbourg | fuera | 1-7 | 9 (4) - 10 (5) | 3-3 |
 | 2026-11-01 | Ligue 1 | Strasbourg 5-1 Auxerre | casa | 5-0 | 19 (6) - 6 (2) | 0-4 |
 | 2026-10-25 | Ligue 1 | Rennes 3-0 Strasbourg | fuera | 4-2 | 12 (4) - 15 (5) | 3-1 |
-| 2026-10-17 | Ligue 1 | Strasbourg 1-3 Paris Saint Germain | casa | 3-6 | 17 (8) - 18 (7) | 2-0 |
 
 ## Jugadores de Strasbourg
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| F. Jörgensen | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
-| Gessime Yassine | M | 12 | 974 | 4 | 4 | 19 | 1,6 | 11 | 0,9 | 16 | 36 | 3,0 | 4 | 0 |
+| F. Jörgensen | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
+| Gessime Yassine | M | 13 | 1043 | 4 | 4 | 21 | 1,6 | 12 | 0,9 | 18 | 38 | 2,9 | 4 | 0 |
+| P. Diop | D | 13 | 804 | 0 | 0 | 12 | 0,9 | 6 | 0,5 | 10 | 6 | 0,5 | 3 | 0 |
 | G. Antwi | D | 9 | 799 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 9 | 2 | 0,2 | 0 | 0 |
+| Abdoul Karim Coulibaly | D | 11 | 756 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 4 | 1 | 0,1 | 1 | 0 |
 | Oso | D | 8 | 720 | 0 | 2 | 7 | 0,9 | 2 | 0,2 | 6 | 11 | 1,4 | 1 | 0 |
-| P. Diop | M | 12 | 714 | 0 | 0 | 12 | 1,0 | 6 | 0,5 | 9 | 6 | 0,5 | 3 | 0 |
-| G. Reyna | M | 11 | 669 | 3 | 0 | 11 | 1,0 | 6 | 0,5 | 7 | 10 | 0,9 | 1 | 0 |
-| Abdoul Karim Coulibaly | D | 10 | 666 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 4 | 1 | 0,1 | 1 | 0 |
+| G. Reyna | M | 12 | 705 | 3 | 0 | 11 | 0,9 | 6 | 0,5 | 7 | 11 | 0,9 | 1 | 0 |
+| L. Høgsberg | D | 9 | 648 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 8 | 0,9 | 0 | 0 |
 | J. Mitchell | D | 8 | 640 | 0 | 0 | 4 | 0,5 | 1 | 0,1 | 6 | 1 | 0,1 | 1 | 0 |
-| Diogo Sousa | M | 11 | 602 | 1 | 1 | 9 | 0,8 | 4 | 0,4 | 13 | 3 | 0,3 | 2 | 0 |
-| S. Nanasi | M | 9 | 565 | 1 | 3 | 15 | 1,7 | 8 | 0,9 | 3 | 3 | 0,3 | 1 | 0 |
-| L. Høgsberg | D | 8 | 558 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 6 | 0,8 | 0 | 0 |
-| S. El Mourabet | M | 10 | 537 | 1 | 0 | 6 | 0,6 | 2 | 0,2 | 6 | 6 | 0,6 | 0 | 1 |
+| S. Nanasi | M | 10 | 634 | 1 | 3 | 16 | 1,6 | 8 | 0,8 | 3 | 3 | 0,3 | 1 | 0 |
+| S. El Mourabet | M | 11 | 627 | 1 | 0 | 9 | 0,8 | 3 | 0,3 | 7 | 7 | 0,6 | 0 | 1 |
+| Diogo Sousa | M | 12 | 623 | 1 | 1 | 10 | 0,8 | 4 | 0,3 | 13 | 4 | 0,3 | 2 | 0 |
+| C. Harder | F | 11 | 593 | 3 | 1 | 16 | 1,5 | 9 | 0,8 | 15 | 8 | 0,7 | 1 | 0 |
 | I. Doukouré | D | 7 | 530 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 5 | 4 | 0,6 | 1 | 0 |
-| C. Harder | F | 10 | 524 | 3 | 1 | 14 | 1,4 | 8 | 0,8 | 15 | 7 | 0,7 | 1 | 0 |
 | Dário Essugo | M | 9 | 518 | 2 | 1 | 8 | 0,9 | 2 | 0,2 | 7 | 11 | 1,2 | 2 | 0 |
-| J. Ortega | F | 12 | 485 | 1 | 1 | 7 | 0,6 | 5 | 0,4 | 17 | 2 | 0,2 | 1 | 0 |
-| M. Godo | M | 5 | 310 | 1 | 0 | 12 | 2,4 | 5 | 1,0 | 3 | 8 | 1,6 | 0 | 0 |
-| S. Amo-Ameyaw | F | 10 | 307 | 2 | 1 | 11 | 1,1 | 7 | 0,7 | 4 | 4 | 0,4 | 1 | 0 |
+| J. Ortega | F | 13 | 506 | 1 | 1 | 8 | 0,6 | 5 | 0,4 | 18 | 2 | 0,2 | 1 | 0 |
+| M. Godo | M | 6 | 394 | 1 | 0 | 14 | 2,3 | 5 | 0,8 | 5 | 10 | 1,7 | 0 | 0 |
+| S. Amo-Ameyaw | F | 11 | 328 | 2 | 1 | 13 | 1,2 | 7 | 0,6 | 4 | 4 | 0,4 | 1 | 0 |
+| M. Del Blanco | D | 4 | 199 | 0 | 0 | 6 | 1,5 | 0 | 0,0 | 4 | 2 | 0,5 | 0 | 0 |
 | Andrew Omobamidele | D | 2 | 180 | 0 | 0 | 1 | 0,5 | 0 | 0,0 | 1 | 0 | 0,0 | 0 | 0 |
-| M. Del Blanco | D | 3 | 109 | 0 | 0 | 3 | 1,0 | 0 | 0,0 | 2 | 2 | 0,7 | 0 | 0 |

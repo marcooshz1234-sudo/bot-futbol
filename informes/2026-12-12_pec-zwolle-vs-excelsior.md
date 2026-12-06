@@ -1,7 +1,7 @@
 # PEC Zwolle – Excelsior
 **Eredivisie** · Regular Season - 16 · 12/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:28_
@@ -51,53 +51,53 @@ _Actualizadas: 05/12 21:28_
 ## Estadísticas de equipo
 | | PEC Zwolle (total) | PEC Zwolle en casa | Excelsior (total) | Excelsior fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 8 | 16 | 9 |
-| Forma (últimos 5) | EVEVD | EVDVD | EVVDD | EVVDD |
-| Balance | 4V 4E 7D | 2V 1E 5D | 6V 3E 7D | 4V 3E 2D |
-| Goles a favor / partido | 1,20 | 1,00 | 1,50 | 2,00 |
-| Goles en contra / partido | 1,87 | 2,12 | 2,00 | 1,33 |
-| Goles a favor 1ª parte | 0,60 | 0,50 | 0,75 | 1,11 |
-| Goles a favor 2ª parte | 0,60 | 0,50 | 0,75 | 0,89 |
-| Goles en contra 1ª parte | 0,87 | 0,88 | 0,88 | 0,56 |
-| Goles en contra 2ª parte | 1,00 | 1,25 | 1,12 | 0,78 |
-| Más de 1,5 goles | 87% | 75% | 81% | 89% |
-| Más de 2,5 goles | 53% | 50% | 75% | 78% |
-| Más de 3,5 goles | 40% | 38% | 44% | 56% |
-| Ambos marcan | 60% | 50% | 50% | 44% |
-| Portería a cero | 13% | 12% | 25% | 33% |
-| Se queda sin marcar | 27% | 38% | 25% | 22% |
-| xG a favor | 1,05 | 1,18 | 1,28 | 1,51 |
-| xG en contra | 1,68 | 1,76 | 1,81 | 1,48 |
+| Partidos analizados | 16 | 8 | 16 | 9 |
+| Forma (últimos 5) | EEVEV | EVDVD | EVVDD | EVVDD |
+| Balance | 4V 5E 7D | 2V 1E 5D | 6V 3E 7D | 4V 3E 2D |
+| Goles a favor / partido | 1,12 | 1,00 | 1,50 | 2,00 |
+| Goles en contra / partido | 1,75 | 2,12 | 2,00 | 1,33 |
+| Goles a favor 1ª parte | 0,56 | 0,50 | 0,75 | 1,11 |
+| Goles a favor 2ª parte | 0,56 | 0,50 | 0,75 | 0,89 |
+| Goles en contra 1ª parte | 0,81 | 0,88 | 0,88 | 0,56 |
+| Goles en contra 2ª parte | 0,94 | 1,25 | 1,12 | 0,78 |
+| Más de 1,5 goles | 81% | 75% | 81% | 89% |
+| Más de 2,5 goles | 50% | 50% | 75% | 78% |
+| Más de 3,5 goles | 38% | 38% | 44% | 56% |
+| Ambos marcan | 56% | 50% | 50% | 44% |
+| Portería a cero | 19% | 12% | 25% | 33% |
+| Se queda sin marcar | 31% | 38% | 25% | 22% |
+| xG a favor | 1,02 | 1,18 | 1,28 | 1,51 |
+| xG en contra | 1,66 | 1,76 | 1,81 | 1,48 |
 | Tiros / partido | 12,7 | 12,9 | 11,2 | 11,2 |
 | Tiros a puerta / partido | 4,3 | 4,5 | 3,8 | 4,6 |
-| Tiros recibidos | 18,1 | 16,6 | 14,8 | 15,6 |
-| Tiros a puerta recibidos | 6,0 | 5,5 | 5,3 | 4,6 |
+| Tiros recibidos | 17,9 | 16,6 | 14,8 | 15,6 |
+| Tiros a puerta recibidos | 5,8 | 5,5 | 5,3 | 4,6 |
 | Posesión media % | 43 | 44 | 43 | 41 |
-| Córners a favor | 4,9 | 5,1 | 4,3 | 3,9 |
+| Córners a favor | 5,1 | 5,1 | 4,3 | 3,9 |
 | Córners en contra | 6,9 | 6,6 | 5,1 | 5,7 |
-| Córners a favor 1ª parte | 2,5 | 2,5 | 2,0 | 1,8 |
-| Córners a favor 2ª parte | 2,3 | 2,6 | 2,3 | 2,1 |
-| Córners totales del partido | 11,8 | 11,8 | 9,4 | 9,6 |
-| Córners totales 1ª parte | 5,7 | 5,0 | 4,2 | 3,7 |
-| Córners totales 2ª parte | 6,1 | 6,8 | 5,1 | 5,8 |
-| Más de 8,5 córners | 93% | 100% | 56% | 67% |
-| Más de 9,5 córners | 73% | 100% | 44% | 56% |
-| Más de 10,5 córners | 60% | 75% | 31% | 44% |
-| Faltas cometidas | 11,1 | 11,8 | 11,6 | 13,7 |
-| Faltas recibidas | 9,8 | 10,2 | 8,0 | 8,8 |
-| Amarillas propias | 1,3 | 1,4 | 1,1 | 1,2 |
-| Amarillas del rival | 1,1 | 1,6 | 1,1 | 1,2 |
-| Rojas / partido | 0,07 | 0,12 | 0,06 | 0,00 |
+| Córners a favor 1ª parte | 2,6 | 2,5 | 2,0 | 1,8 |
+| Córners a favor 2ª parte | 2,4 | 2,6 | 2,3 | 2,1 |
+| Córners totales del partido | 11,9 | 11,8 | 9,4 | 9,6 |
+| Córners totales 1ª parte | 5,6 | 5,0 | 4,2 | 3,7 |
+| Córners totales 2ª parte | 6,3 | 6,8 | 5,1 | 5,8 |
+| Más de 8,5 córners | 94% | 100% | 56% | 67% |
+| Más de 9,5 córners | 75% | 100% | 44% | 56% |
+| Más de 10,5 córners | 62% | 75% | 31% | 44% |
+| Faltas cometidas | 11,0 | 11,8 | 11,6 | 13,7 |
+| Faltas recibidas | 9,7 | 10,2 | 8,0 | 8,8 |
+| Amarillas propias | 1,4 | 1,4 | 1,1 | 1,2 |
+| Amarillas del rival | 1,3 | 1,6 | 1,1 | 1,2 |
+| Rojas / partido | 0,06 | 0,12 | 0,06 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles PEC Zwolle | Recibe PEC Zwolle | Tarjetas PEC Zwolle | Goles Excelsior | Recibe Excelsior | Tarjetas Excelsior |
 |---|---|---|---|---|---|---|
 | 1-15' | 1 | 2 | 0 | 3 | 7 | 1 |
 | 16-30' | 4 | 7 | 3 | 2 | 0 | 1 |
-| 31-45' | 4 | 4 | 2 | 7 | 7 | 4 |
+| 31-45' | 4 | 4 | 3 | 7 | 7 | 4 |
 | 46-60' | 4 | 3 | 3 | 3 | 4 | 1 |
 | 61-75' | 3 | 5 | 2 | 4 | 7 | 4 |
-| 76-90' | 2 | 7 | 11 | 5 | 7 | 8 |
+| 76-90' | 2 | 7 | 12 | 5 | 7 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -115,34 +115,34 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de PEC Zwolle
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Eredivisie | Fortuna Sittard 0-0 PEC Zwolle | fuera | 8-6 | 13 (5) - 15 (3) | 2-4 |
 | 2026-11-29 | Eredivisie | PEC Zwolle 1-1 AZ Alkmaar | casa | 2-11 | 10 (3) - 23 (5) | 2-1 |
 | 2026-11-21 | Eredivisie | Telstar 1-3 PEC Zwolle | fuera | 7-11 | 12 (4) - 20 (6) | 1-0 |
 | 2026-11-06 | Eredivisie | Willem II 1-1 PEC Zwolle | fuera | 7-2 | 14 (2) - 13 (5) | 0-1 |
 | 2026-11-01 | Eredivisie | PEC Zwolle 1-0 ADO Den Haag | casa | 8-2 | 24 (5) - 12 (3) | 3-3 |
 | 2026-10-28 | KNVB Beker | PEC Zwolle 1-2 FC OSS | casa | 8-6 | 14 (6) - 7 (4) | 0-1 |
-| 2026-10-24 | Eredivisie | Utrecht 1-1 PEC Zwolle | fuera | 2-7 | 9 (5) - 23 (5) | 2-2 |
 
 ## Jugadores de PEC Zwolle
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| N. Viergever | D | 15 | 1350 | 1 | 0 | 4 | 0,3 | 1 | 0,1 | 7 | 3 | 0,2 | 0 | 0 |
+| N. Viergever | D | 16 | 1440 | 1 | 0 | 4 | 0,2 | 1 | 0,1 | 7 | 3 | 0,2 | 0 | 0 |
+| J. Schendelaar | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,1 | 0 | 0 |
+| O. Aertssen | D | 16 | 1310 | 0 | 0 | 7 | 0,4 | 0 | 0,0 | 12 | 11 | 0,7 | 2 | 0 |
+| T. Sommer | M | 15 | 1266 | 0 | 1 | 12 | 0,8 | 8 | 0,5 | 12 | 12 | 0,8 | 2 | 0 |
 | S. Graves | D | 14 | 1260 | 0 | 1 | 5 | 0,4 | 0 | 0,0 | 19 | 11 | 0,8 | 1 | 0 |
-| J. Schendelaar | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,1 | 0 | 0 |
-| O. Aertssen | D | 15 | 1220 | 0 | 0 | 7 | 0,5 | 0 | 0,0 | 11 | 10 | 0,7 | 2 | 0 |
-| T. Sommer | M | 14 | 1176 | 0 | 1 | 11 | 0,8 | 8 | 0,6 | 12 | 11 | 0,8 | 2 | 0 |
+| D. Mbayo | M | 16 | 1139 | 3 | 4 | 15 | 0,9 | 9 | 0,6 | 11 | 22 | 1,4 | 1 | 0 |
 | R. Thomas | M | 13 | 1088 | 0 | 0 | 7 | 0,5 | 3 | 0,2 | 17 | 15 | 1,2 | 1 | 0 |
-| D. Mbayo | M | 15 | 1078 | 3 | 4 | 14 | 0,9 | 9 | 0,6 | 9 | 21 | 1,4 | 0 | 0 |
-| D. van der Haar | D | 13 | 890 | 0 | 2 | 10 | 0,8 | 2 | 0,2 | 5 | 2 | 0,2 | 0 | 0 |
-| T. Oosting | M | 14 | 817 | 2 | 2 | 13 | 0,9 | 8 | 0,6 | 17 | 9 | 0,6 | 0 | 0 |
+| D. van der Haar | D | 14 | 980 | 0 | 2 | 12 | 0,9 | 3 | 0,2 | 5 | 2 | 0,1 | 0 | 0 |
+| T. Oosting | M | 15 | 846 | 2 | 2 | 13 | 0,9 | 8 | 0,5 | 18 | 10 | 0,7 | 0 | 0 |
 | Koen Kostons | F | 11 | 764 | 4 | 0 | 17 | 1,5 | 11 | 1,0 | 11 | 5 | 0,5 | 3 | 0 |
-| S. van Hooijdonk | F | 11 | 669 | 3 | 1 | 23 | 2,1 | 8 | 0,7 | 11 | 16 | 1,5 | 1 | 0 |
-| I. Cissoko | M | 12 | 492 | 2 | 1 | 11 | 0,9 | 5 | 0,4 | 8 | 15 | 1,2 | 3 | 0 |
+| S. van Hooijdonk | F | 12 | 759 | 3 | 1 | 27 | 2,2 | 10 | 0,8 | 13 | 17 | 1,4 | 1 | 0 |
+| I. Cissoko | M | 13 | 564 | 2 | 1 | 14 | 1,1 | 6 | 0,5 | 8 | 15 | 1,2 | 3 | 0 |
 | E. Sørensen | F | 11 | 462 | 2 | 0 | 7 | 0,6 | 3 | 0,3 | 5 | 8 | 0,7 | 0 | 0 |
+| N. Fichtinger | M | 8 | 454 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 2 | 0,2 | 0 | 0 |
 | S. Floranus | D | 7 | 442 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 7 | 2 | 0,3 | 3 | 1 |
-| Gilles van der Wal | M | 8 | 397 | 0 | 0 | 10 | 1,2 | 3 | 0,4 | 7 | 4 | 0,5 | 2 | 0 |
-| N. Fichtinger | M | 7 | 364 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 7 | 0 | 0,0 | 0 | 0 |
-| Y. Namli | M | 5 | 342 | 0 | 1 | 12 | 2,4 | 0 | 0,0 | 4 | 5 | 1,0 | 0 | 0 |
-| T. Velthuis | D | 9 | 217 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 0 | 0,0 | 0 | 0 |
+| Y. Namli | M | 6 | 432 | 0 | 1 | 14 | 2,3 | 1 | 0,2 | 6 | 6 | 1,0 | 1 | 0 |
+| Gilles van der Wal | M | 9 | 415 | 0 | 0 | 10 | 1,1 | 3 | 0,3 | 7 | 4 | 0,4 | 2 | 0 |
+| T. Velthuis | D | 10 | 307 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 4 | 0 | 0,0 | 0 | 0 |
 | Jan Bürger | D | 9 | 202 | 0 | 0 | 5 | 0,6 | 1 | 0,1 | 2 | 2 | 0,2 | 0 | 0 |
 | G. Reiziger | M | 8 | 148 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 4 | 1 | 0,1 | 2 | 0 |
 

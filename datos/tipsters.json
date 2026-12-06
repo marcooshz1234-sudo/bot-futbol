@@ -7811,7 +7811,12 @@
    "liga": "Ligue 1",
    "cuota_bet365": 1.45,
    "prob_cuota": 0.159
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   0,
+   0
+  ]
  },
  {
   "tipster": "MERIDIANPICKS 🌐",
@@ -7861,7 +7866,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.658
-  }
+  },
+  "estado": null,
+  "marcador": [
+   4,
+   1
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -7881,7 +7891,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.17,
    "prob_cuota": 0.862
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   4,
+   1
+  ]
  },
  {
   "tipster": "Messi apuestas",
@@ -7901,7 +7916,12 @@
    "liga": "Ligue 1",
    "cuota_bet365": 13.0,
    "prob_cuota": 0.2
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   0,
+   1
+  ]
  },
  {
   "tipster": "STAKE REAL | JB APUESTAS",
@@ -7921,7 +7941,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.17,
    "prob_cuota": 0.488
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   4,
+   1
+  ]
  },
  {
   "tipster": "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️",
@@ -7941,6 +7966,11 @@
    "liga": "La Liga",
    "cuota_bet365": 1.36,
    "prob_cuota": 0.719
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   4,
+   1
+  ]
  }
 ]

@@ -1,7 +1,7 @@
 # Rennes – Monaco
 **Ligue 1** · Regular Season - 14 · 13/12/2026 17:15 (hora España) · Roazhon Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 05/12 21:30._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 04:13._
 
 ## Cuotas Bet365
 _Actualizadas: 05/12 21:29_
@@ -55,40 +55,40 @@ _Actualizadas: 05/12 21:29_
 ## Estadísticas de equipo
 | | Rennes (total) | Rennes en casa | Monaco (total) | Monaco fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 8 | 18 | 10 |
-| Forma (últimos 5) | DDEDE | DEVVV | VVEEV | VVEDD |
-| Balance | 6V 5E 6D | 5V 2E 1D | 11V 5E 2D | 6V 2E 2D |
+| Partidos analizados | 17 | 8 | 19 | 10 |
+| Forma (últimos 5) | DDEDE | DEVVV | VVVEE | VVEDD |
+| Balance | 6V 5E 6D | 5V 2E 1D | 12V 5E 2D | 6V 2E 2D |
 | Goles a favor / partido | 1,71 | 2,00 | 1,89 | 1,70 |
-| Goles en contra / partido | 1,82 | 1,00 | 1,06 | 1,30 |
+| Goles en contra / partido | 1,82 | 1,00 | 1,05 | 1,30 |
 | Goles a favor 1ª parte | 0,94 | 1,00 | 0,89 | 0,80 |
 | Goles a favor 2ª parte | 0,76 | 1,00 | 1,00 | 0,90 |
-| Goles en contra 1ª parte | 1,00 | 0,50 | 0,44 | 0,60 |
-| Goles en contra 2ª parte | 0,82 | 0,50 | 0,61 | 0,70 |
+| Goles en contra 1ª parte | 1,00 | 0,50 | 0,47 | 0,60 |
+| Goles en contra 2ª parte | 0,82 | 0,50 | 0,58 | 0,70 |
 | Más de 1,5 goles | 82% | 75% | 89% | 80% |
-| Más de 2,5 goles | 76% | 75% | 56% | 60% |
-| Más de 3,5 goles | 53% | 38% | 33% | 40% |
-| Ambos marcan | 71% | 62% | 72% | 80% |
-| Portería a cero | 24% | 38% | 22% | 10% |
-| Se queda sin marcar | 18% | 12% | 6% | 10% |
-| xG a favor | 1,88 | 1,72 | 1,46 | 1,19 |
-| xG en contra | 2,00 | 1,34 | 1,14 | 1,37 |
+| Más de 2,5 goles | 76% | 75% | 58% | 60% |
+| Más de 3,5 goles | 53% | 38% | 32% | 40% |
+| Ambos marcan | 71% | 62% | 74% | 80% |
+| Portería a cero | 24% | 38% | 21% | 10% |
+| Se queda sin marcar | 18% | 12% | 5% | 10% |
+| xG a favor | 1,88 | 1,72 | 1,42 | 1,19 |
+| xG en contra | 2,00 | 1,34 | 1,12 | 1,37 |
 | Tiros / partido | 17,1 | 17,0 | 12,4 | 11,5 |
 | Tiros a puerta / partido | 5,9 | 6,0 | 4,8 | 4,4 |
-| Tiros recibidos | 13,1 | 11,2 | 12,7 | 16,4 |
-| Tiros a puerta recibidos | 4,6 | 3,9 | 4,2 | 5,4 |
-| Posesión media % | 53 | 52 | 52 | 50 |
-| Córners a favor | 6,0 | 6,0 | 4,1 | 3,9 |
-| Córners en contra | 4,8 | 4,8 | 4,9 | 5,3 |
-| Córners a favor 1ª parte | 2,6 | 2,9 | 1,7 | 1,5 |
-| Córners a favor 2ª parte | 3,4 | 3,1 | 2,4 | 2,4 |
+| Tiros recibidos | 13,1 | 11,2 | 12,5 | 16,4 |
+| Tiros a puerta recibidos | 4,6 | 3,9 | 4,1 | 5,4 |
+| Posesión media % | 53 | 52 | 53 | 50 |
+| Córners a favor | 6,0 | 6,0 | 4,4 | 3,9 |
+| Córners en contra | 4,8 | 4,8 | 4,7 | 5,3 |
+| Córners a favor 1ª parte | 2,6 | 2,9 | 1,9 | 1,5 |
+| Córners a favor 2ª parte | 3,4 | 3,1 | 2,5 | 2,4 |
 | Córners totales del partido | 10,8 | 10,8 | 9,1 | 9,2 |
-| Córners totales 1ª parte | 5,3 | 5,5 | 3,7 | 3,9 |
-| Córners totales 2ª parte | 5,5 | 5,2 | 5,4 | 5,3 |
-| Más de 8,5 córners | 71% | 62% | 50% | 60% |
-| Más de 9,5 córners | 59% | 50% | 44% | 50% |
-| Más de 10,5 córners | 53% | 38% | 39% | 50% |
-| Faltas cometidas | 12,1 | 11,8 | 11,9 | 12,2 |
-| Faltas recibidas | 12,4 | 12,4 | 11,9 | 12,2 |
+| Córners totales 1ª parte | 5,3 | 5,5 | 3,8 | 3,9 |
+| Córners totales 2ª parte | 5,5 | 5,2 | 5,3 | 5,3 |
+| Más de 8,5 córners | 71% | 62% | 53% | 60% |
+| Más de 9,5 córners | 59% | 50% | 47% | 50% |
+| Más de 10,5 córners | 53% | 38% | 37% | 50% |
+| Faltas cometidas | 12,1 | 11,8 | 12,1 | 12,2 |
+| Faltas recibidas | 12,4 | 12,4 | 11,7 | 12,2 |
 | Amarillas propias | 1,9 | 1,8 | 1,8 | 1,9 |
 | Amarillas del rival | 2,1 | 2,0 | 1,7 | 1,8 |
 | Rojas / partido | 0,06 | 0,00 | 0,00 | 0,00 |
@@ -96,12 +96,12 @@ _Actualizadas: 05/12 21:29_
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Rennes | Recibe Rennes | Tarjetas Rennes | Goles Monaco | Recibe Monaco | Tarjetas Monaco |
 |---|---|---|---|---|---|---|
-| 1-15' | 6 | 6 | 0 | 4 | 2 | 0 |
-| 16-30' | 4 | 6 | 3 | 4 | 2 | 2 |
+| 1-15' | 6 | 6 | 0 | 4 | 3 | 0 |
+| 16-30' | 4 | 6 | 3 | 5 | 2 | 2 |
 | 31-45' | 6 | 5 | 7 | 8 | 4 | 6 |
 | 46-60' | 3 | 3 | 9 | 5 | 5 | 9 |
-| 61-75' | 2 | 5 | 3 | 5 | 3 | 8 |
-| 76-90' | 8 | 7 | 13 | 8 | 3 | 9 |
+| 61-75' | 2 | 5 | 3 | 5 | 3 | 9 |
+| 76-90' | 8 | 7 | 13 | 9 | 3 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -153,33 +153,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Monaco
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-05 | Ligue 1 | Monaco 2-1 Angers | casa | 9-1 | 11 (4) - 9 (3) | 1-2 |
 | 2026-11-29 | Ligue 1 | Lyon 1-3 Monaco | fuera | 3-1 | 15 (6) - 13 (2) | 2-2 |
 | 2026-11-26 | Conference League | Heart Of Midlothian 2-3 Monaco | fuera | 7-4 | 16 (6) - 15 (7) | 4-2 |
 | 2026-11-21 | Ligue 1 | Monaco 1-1 Auxerre | casa | 3-0 | 15 (4) - 6 (2) | 0-1 |
 | 2026-11-08 | Ligue 1 | Le Mans 1-1 Monaco | fuera | 7-8 | 5 (3) - 19 (5) | 0-0 |
 | 2026-11-05 | Conference League | Monaco 2-0 FC Nordsjaelland | casa | 4-3 | 11 (5) - 3 (1) | 1-2 |
-| 2026-11-01 | Ligue 1 | Paris FC 3-1 Monaco | fuera | 2-3 | 9 (2) - 19 (10) | 2-2 |
 
 ## Jugadores de Monaco
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| L. Hrádecký | G | 18 | 1620 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
-| Sadibou Sané | D | 18 | 1547 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 13 | 8 | 0,4 | 0 | 0 |
-| L. Camara | M | 16 | 1409 | 2 | 1 | 13 | 0,8 | 4 | 0,2 | 20 | 50 | 3,1 | 3 | 0 |
-| Vanderson | M | 17 | 1324 | 1 | 2 | 10 | 0,6 | 4 | 0,2 | 24 | 9 | 0,5 | 4 | 0 |
-| D. Zakaria | M | 18 | 1290 | 0 | 0 | 10 | 0,6 | 4 | 0,2 | 13 | 7 | 0,4 | 2 | 0 |
-| E. Dier | D | 14 | 1228 | 1 | 1 | 6 | 0,4 | 2 | 0,1 | 12 | 3 | 0,2 | 1 | 0 |
-| Flávio Nazinho | D | 17 | 1118 | 1 | 3 | 4 | 0,2 | 2 | 0,1 | 23 | 16 | 0,9 | 3 | 0 |
+| L. Hrádecký | G | 19 | 1710 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
+| Sadibou Sané | D | 19 | 1637 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 14 | 8 | 0,4 | 0 | 0 |
+| L. Camara | M | 17 | 1499 | 2 | 1 | 13 | 0,8 | 4 | 0,2 | 22 | 53 | 3,1 | 3 | 0 |
+| Vanderson | M | 18 | 1414 | 1 | 3 | 10 | 0,6 | 4 | 0,2 | 27 | 10 | 0,6 | 5 | 0 |
+| D. Zakaria | M | 19 | 1352 | 0 | 0 | 10 | 0,5 | 4 | 0,2 | 13 | 7 | 0,4 | 2 | 0 |
+| E. Dier | D | 15 | 1318 | 1 | 1 | 7 | 0,5 | 2 | 0,1 | 13 | 3 | 0,2 | 1 | 0 |
+| Flávio Nazinho | D | 18 | 1163 | 1 | 3 | 4 | 0,2 | 2 | 0,1 | 24 | 17 | 0,9 | 3 | 0 |
 | Paris Josua  Brunner | F | 14 | 1071 | 8 | 1 | 34 | 2,4 | 18 | 1,3 | 14 | 18 | 1,3 | 0 | 0 |
 | A. Golovin | M | 14 | 1050 | 1 | 3 | 9 | 0,6 | 6 | 0,4 | 14 | 9 | 0,6 | 4 | 0 |
-| M. Abline | M | 15 | 804 | 3 | 2 | 30 | 2,0 | 10 | 0,7 | 11 | 17 | 1,1 | 1 | 0 |
-| J. Teze | D | 12 | 756 | 0 | 2 | 4 | 0,3 | 2 | 0,2 | 5 | 6 | 0,5 | 1 | 0 |
-| C. Mawissa Elebi | M | 10 | 584 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 7 | 4 | 0,4 | 2 | 0 |
+| M. Abline | M | 16 | 894 | 5 | 2 | 35 | 2,2 | 12 | 0,8 | 15 | 17 | 1,1 | 1 | 0 |
+| J. Teze | D | 13 | 819 | 0 | 2 | 4 | 0,3 | 2 | 0,2 | 5 | 6 | 0,5 | 1 | 0 |
+| C. Mawissa Elebi | M | 11 | 629 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 7 | 4 | 0,4 | 2 | 0 |
+| S. Idumbo-Muzambo | M | 9 | 593 | 1 | 3 | 9 | 1,0 | 3 | 0,3 | 3 | 10 | 1,1 | 0 | 0 |
+| E. Diop | M | 12 | 586 | 4 | 2 | 9 | 0,8 | 5 | 0,4 | 11 | 6 | 0,5 | 1 | 0 |
 | M. Detourbet | F | 14 | 578 | 1 | 2 | 10 | 0,7 | 4 | 0,3 | 12 | 11 | 0,8 | 3 | 0 |
-| Stanis Idumbo Muzambo | M | 8 | 566 | 1 | 2 | 9 | 1,1 | 3 | 0,4 | 3 | 9 | 1,1 | 0 | 0 |
-| E. Diop | M | 11 | 558 | 4 | 2 | 9 | 0,8 | 5 | 0,5 | 10 | 5 | 0,5 | 1 | 0 |
+| T. Minamino | M | 9 | 546 | 0 | 1 | 8 | 0,9 | 4 | 0,4 | 9 | 5 | 0,6 | 1 | 0 |
+| F. Balogun | F | 11 | 531 | 4 | 1 | 19 | 1,7 | 9 | 0,8 | 5 | 6 | 0,5 | 0 | 0 |
 | M. Coulibaly | M | 9 | 492 | 2 | 2 | 4 | 0,4 | 3 | 0,3 | 7 | 14 | 1,6 | 1 | 0 |
-| T. Minamino | M | 8 | 473 | 0 | 1 | 8 | 1,0 | 4 | 0,5 | 8 | 5 | 0,6 | 1 | 0 |
-| F. Balogun | F | 10 | 441 | 4 | 1 | 16 | 1,6 | 8 | 0,8 | 4 | 5 | 0,5 | 0 | 0 |
+| A. Soubeir | M | 11 | 211 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 7 | 1 | 0,1 | 2 | 0 |
 | Ansu Fati | M | 5 | 205 | 2 | 0 | 5 | 1,0 | 4 | 0,8 | 3 | 1 | 0,2 | 1 | 0 |
-| A. Soubeir | M | 10 | 194 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 7 | 1 | 0,1 | 2 | 0 |
