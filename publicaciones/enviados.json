@@ -1169,5 +1169,9 @@
   },
   "2026-12-07-pick-seguro-4": {
     "caducada": "cancelado"
+  },
+  "2026-12-06-pick-seguro": {
+    "enviado": "2026-12-06T10:30",
+    "mensaje_id": 761
   }
 }
