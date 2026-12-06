@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-06",
- "generado": "2026-12-06T17:01+01:00",
+ "generado": "2026-12-06T17:32+01:00",
  "rango": [
   "2026-12-06",
   "2026-12-09"
@@ -408,95 +408,6 @@
     }
    ],
    "cuota": 3.18
-  },
-  {
-   "equipo": "Juventus",
-   "liga": "Serie A",
-   "partido": "Juventus–Udinese",
-   "hora": "2026-12-06T18:00",
-   "logo": "https://media.api-sports.io/football/teams/496.png",
-   "patas": [
-    {
-     "sel": "1550222|Player Fouls Committed|Kerim Alajbegovic - 1",
-     "texto": "Kerim Alajbegovic: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,38 por 90' (1-1-2-1)",
-     "nota": 1.04,
-     "equipo": "Juventus",
-     "lado": "L",
-     "partido": "Juventus–Udinese",
-     "hora": "2026-12-06T18:00"
-    },
-    {
-     "sel": "1550222|Home Player Shots|Bremer - 1",
-     "texto": "Bremer: 1+ remate",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (1-2-2-1-0-1)",
-     "nota": 0.9000000000000001,
-     "equipo": "Juventus",
-     "lado": "L",
-     "partido": "Juventus–Udinese",
-     "hora": "2026-12-06T18:00"
-    }
-   ],
-   "cuota": 2.25
-  },
-  {
-   "equipo": "Udinese",
-   "liga": "Serie A",
-   "partido": "Juventus–Udinese",
-   "hora": "2026-12-06T18:00",
-   "logo": "https://media.api-sports.io/football/teams/494.png",
-   "patas": [
-    {
-     "sel": "1550222|Away Player Shots Total|Over 10.5",
-     "texto": "Udinese: más de 10,5 remates",
-     "cuota": 1.73,
-     "p": 0.9,
-     "dato": "ha superado la línea en 8 de sus últimos 8 (15-14-12-20-15-13-11-14)",
-     "nota": 1.1325,
-     "lado": "V",
-     "partido": "Juventus–Udinese",
-     "hora": "2026-12-06T18:00"
-    },
-    {
-     "sel": "1550222|Player Fouls Committed|Enzo Ebosse - 1",
-     "texto": "Enzo Ebosse: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,28 por 90' (1-1-0-1-2-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Udinese",
-     "lado": "V",
-     "partido": "Juventus–Udinese",
-     "hora": "2026-12-06T18:00"
-    },
-    {
-     "sel": "1550222|Total - Away|Over 0.5",
-     "texto": "Udinese marca",
-     "cuota": 1.8,
-     "p": 0.757,
-     "dato": "marca 1,5 por partido y el rival encaja 0,8",
-     "nota": 0.8776950690898995,
-     "partido": "Juventus–Udinese",
-     "hora": "2026-12-06T18:00"
-    },
-    {
-     "sel": "1550222|Player Fouls Committed|James Abankwah - 1",
-     "texto": "James Abankwah: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,94 por 90' (2-1-4-2-1-0)",
-     "nota": 0.864,
-     "equipo": "Udinese",
-     "lado": "V",
-     "partido": "Juventus–Udinese",
-     "hora": "2026-12-06T18:00"
-    }
-   ],
-   "cuota": 6.86
   },
   {
    "equipo": "Parma",
