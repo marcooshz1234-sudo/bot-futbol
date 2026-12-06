@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-06",
- "generado": "2026-12-06T11:47+01:00",
+ "generado": "2026-12-06T12:18+01:00",
  "rango": [
   "2026-12-06",
   "2026-12-09"
@@ -587,70 +587,6 @@
     }
    ],
    "cuota": 4.54
-  },
-  {
-   "equipo": "Genoa",
-   "liga": "Serie A",
-   "partido": "Genoa–Torino",
-   "hora": "2026-12-06T12:30",
-   "logo": "https://media.api-sports.io/football/teams/495.png",
-   "patas": [
-    {
-     "sel": "1550221|Player Fouls Committed|Junior Messias - 1",
-     "texto": "Junior Messias: comete 1+ falta",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,59 por 90' (2-2-0-1-1-2)",
-     "nota": 0.934,
-     "equipo": "Genoa",
-     "lado": "L",
-     "partido": "Genoa–Torino",
-     "hora": "2026-12-06T12:30"
-    },
-    {
-     "sel": "1550221|Shots.1x2|Home",
-     "texto": "Genoa remata más que el rival",
-     "cuota": 1.53,
-     "p": 0.765,
-     "dato": "16,9 remates de Genoa contra 12,4 del rival",
-     "nota": 0.8441416665235623,
-     "partido": "Genoa–Torino",
-     "hora": "2026-12-06T12:30"
-    }
-   ],
-   "cuota": 2.56
-  },
-  {
-   "equipo": "Torino",
-   "liga": "Serie A",
-   "partido": "Genoa–Torino",
-   "hora": "2026-12-06T12:30",
-   "logo": "https://media.api-sports.io/football/teams/503.png",
-   "patas": [
-    {
-     "sel": "1550221|Goalkeeper Saves|Lucas Perri - 2",
-     "texto": "Lucas Perri: 2+ paradas",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,50 por 90' (2-3-4-1-9-2)",
-     "nota": 0.934,
-     "equipo": "Torino",
-     "lado": "V",
-     "partido": "Genoa–Torino",
-     "hora": "2026-12-06T12:30"
-    },
-    {
-     "sel": "1550221|Away Corners Over/Under|Over 3.5",
-     "texto": "Torino: más de 3,5 córners",
-     "cuota": 1.62,
-     "p": 0.721,
-     "dato": "Torino saca 4,7 córners y el rival concede 5,1",
-     "nota": 0.7803857095754585,
-     "partido": "Genoa–Torino",
-     "hora": "2026-12-06T12:30"
-    }
-   ],
-   "cuota": 2.71
   },
   {
    "equipo": "Lazio",
@@ -1243,21 +1179,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550221|Goalkeeper Saves|Lucas Perri - 2",
-     "texto": "Lucas Perri: 2+ paradas",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,50 por 90' (2-3-4-1-9-2)",
-     "nota": 0.934,
-     "equipo": "Torino",
-     "lado": "V",
-     "partido": "Genoa–Torino",
-     "hora": "2026-12-06T12:30",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/495.png",
-     "logo_v": "https://media.api-sports.io/football/teams/503.png"
-    },
-    {
      "sel": "1570478|Player Fouls Committed|Asier Osambela - 2",
      "texto": "Asier Osambela: comete 2+ faltas",
      "cuota": 1.44,
@@ -1372,6 +1293,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
+     "sel": "1575247|Away Team Total Cards|Over 1.5",
+     "texto": "VfB Stuttgart ve 2 o más tarjetas",
+     "cuota": 1.5,
+     "p": 0.61,
+     "dato": "2,0 tarjetas de media para VfB Stuttgart en este cruce",
+     "nota": 0.61,
+     "partido": "SV Elversberg–VfB Stuttgart",
+     "hora": "2026-12-06T17:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/1660.png",
+     "logo_v": "https://media.api-sports.io/football/teams/172.png",
+     "solo_todo": true
+    },
+    {
      "sel": "1550222|Player Fouls Committed|Kerim Alajbegovic - 1",
      "texto": "Kerim Alajbegovic: comete 1+ falta",
      "cuota": 1.5,
@@ -1443,8 +1378,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 554.89,
-   "prob": 0.041
+   "cuota": 498.4,
+   "prob": 0.031
   },
   {
    "patas": [
@@ -1592,19 +1527,6 @@
   {
    "patas": [
     {
-     "sel": "1550221|Shots.1x2|Home",
-     "texto": "Genoa remata más que el rival",
-     "cuota": 1.53,
-     "p": 0.765,
-     "dato": "16,9 remates de Genoa contra 12,4 del rival",
-     "nota": 0.8441416665235623,
-     "partido": "Genoa–Torino",
-     "hora": "2026-12-06T12:30",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/495.png",
-     "logo_v": "https://media.api-sports.io/football/teams/503.png"
-    },
-    {
      "sel": "1552845|Home Team Total Cards|Over 1.5",
      "texto": "Estac Troyes ve 2 o más tarjetas",
      "cuota": 1.5,
@@ -1632,6 +1554,21 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/34.png",
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
+    },
+    {
+     "sel": "1550223|Player Fouls Committed|Eljif Elmas - 1",
+     "texto": "Eljif Elmas: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,70 por 90' (2-5-1-0-1-1)",
+     "nota": 0.864,
+     "equipo": "Atalanta",
+     "lado": "V",
+     "partido": "Lazio–Atalanta",
+     "hora": "2026-12-06T15:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/487.png",
+     "logo_v": "https://media.api-sports.io/football/teams/499.png"
     },
     {
      "sel": "1575246|Player Fouls Committed|Waldemar Anton - 1",
@@ -1721,8 +1658,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 32.11,
-   "prob": 0.072,
+   "cuota": 30.22,
+   "prob": 0.075,
    "clave": "dia-2026-12-06-b",
    "titulo": "📅 La del domingo · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -1817,21 +1754,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550221|Player Fouls Committed|Junior Messias - 1",
-     "texto": "Junior Messias: comete 1+ falta",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,59 por 90' (2-2-0-1-1-2)",
-     "nota": 0.934,
-     "equipo": "Genoa",
-     "lado": "L",
-     "partido": "Genoa–Torino",
-     "hora": "2026-12-06T12:30",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/495.png",
-     "logo_v": "https://media.api-sports.io/football/teams/503.png"
-    },
-    {
      "sel": "1570478|Total - Away|Over 0.5",
      "texto": "Elche marca",
      "cuota": 1.5,
@@ -1873,6 +1795,20 @@
      "liga": "Serie A",
      "logo_l": "https://media.api-sports.io/football/teams/487.png",
      "logo_v": "https://media.api-sports.io/football/teams/499.png"
+    },
+    {
+     "sel": "1557501|Away Team Total Cards|Over 1.5",
+     "texto": "Fulham ve 2 o más tarjetas",
+     "cuota": 1.53,
+     "p": 0.63,
+     "dato": "2,2 tarjetas de media para Fulham en este cruce",
+     "nota": 0.63,
+     "partido": "Everton–Fulham",
+     "hora": "2026-12-06T15:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/45.png",
+     "logo_v": "https://media.api-sports.io/football/teams/36.png",
+     "solo_todo": true
     },
     {
      "sel": "1575246|ShotOnTarget 1x2|Away",
@@ -2015,8 +1951,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 438.9,
-   "prob": 0.035
+   "cuota": 402.11,
+   "prob": 0.027
   },
   {
    "clave": "todo-2026-12-06-3",
@@ -2024,19 +1960,6 @@
    "expl": "Una pata de cada partido del domingo 6 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1550221|Shots.1x2|Home",
-     "texto": "Genoa remata más que el rival",
-     "cuota": 1.53,
-     "p": 0.765,
-     "dato": "16,9 remates de Genoa contra 12,4 del rival",
-     "nota": 0.8441416665235623,
-     "partido": "Genoa–Torino",
-     "hora": "2026-12-06T12:30",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/495.png",
-     "logo_v": "https://media.api-sports.io/football/teams/503.png"
-    },
     {
      "sel": "1570478|Goals Over/Under First Half|Over 0.5",
      "texto": "Gol en la 1ª parte",
@@ -2049,6 +1972,21 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/727.png",
      "logo_v": "https://media.api-sports.io/football/teams/797.png"
+    },
+    {
+     "sel": "1557501|Player Fouls Committed|Harrison Armstrong - 1",
+     "texto": "Harrison Armstrong: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,21 por 90' (2-1-1-2-0-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "Everton",
+     "lado": "L",
+     "partido": "Everton–Fulham",
+     "hora": "2026-12-06T15:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/45.png",
+     "logo_v": "https://media.api-sports.io/football/teams/36.png"
     },
     {
      "sel": "1557504|Away Player Shots|Thomas Meunier - 1",
@@ -2079,17 +2017,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/499.png"
     },
     {
-     "sel": "1557501|Away Team Total Cards|Over 1.5",
-     "texto": "Fulham ve 2 o más tarjetas",
-     "cuota": 1.53,
-     "p": 0.63,
-     "dato": "2,2 tarjetas de media para Fulham en este cruce",
-     "nota": 0.63,
-     "partido": "Everton–Fulham",
+     "sel": "1552845|Home Team Total Cards|Over 1.5",
+     "texto": "Estac Troyes ve 2 o más tarjetas",
+     "cuota": 1.5,
+     "p": 0.596,
+     "dato": "1,9 tarjetas de media para Estac Troyes en este cruce",
+     "nota": 0.596,
+     "partido": "Estac Troyes–Lyon",
      "hora": "2026-12-06T15:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/45.png",
-     "logo_v": "https://media.api-sports.io/football/teams/36.png",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/110.png",
+     "logo_v": "https://media.api-sports.io/football/teams/80.png",
      "solo_todo": true
     },
     {
@@ -2223,8 +2161,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 371.3,
-   "prob": 0.024
+   "cuota": 364.02,
+   "prob": 0.023
   },
   {
    "clave": "todo-2026-12-08",
