@@ -83,7 +83,7 @@
    "justa": 1.79,
    "ev": 0.025,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Trento",
@@ -93,6 +93,28 @@
    "cuota": 1.53,
    "justa": 1.51,
    "ev": 0.014,
+   "fuente": "Pinnacle",
+   "edad_h": 0.3
+  },
+  {
+   "local": "Rennes",
+   "visitante": "Stade Brestois 29",
+   "inicio": "2026-12-06T17:15",
+   "texto": "Rennes marca 2 o más",
+   "cuota": 1.83,
+   "justa": 1.82,
+   "ev": 0.005,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Alcione",
+   "visitante": "Pergolettese",
+   "inicio": "2026-12-06T17:30",
+   "texto": "Alcione marca 2 o más",
+   "cuota": 2.2,
+   "justa": 2.22,
+   "ev": -0.007,
    "fuente": "Pinnacle",
    "edad_h": 0.0
   },
@@ -105,7 +127,7 @@
    "justa": 2.22,
    "ev": -0.009,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Giana Erminio",
@@ -116,22 +138,33 @@
    "justa": 1.45,
    "ev": -0.009,
    "fuente": "Pinnacle",
+   "edad_h": 0.3
+  },
+  {
+   "local": "Vizela",
+   "visitante": "Farense",
+   "inicio": "2026-12-06T15:00",
+   "texto": "Farense o empate",
+   "cuota": 1.53,
+   "justa": 1.55,
+   "ev": -0.01,
+   "fuente": "Pinnacle",
    "edad_h": 0.0
   },
   {
-   "local": "Osasuna",
-   "visitante": "Elche",
-   "inicio": "2026-12-06T14:00",
-   "texto": "Ambos marcan en Osasuna–Elche",
-   "cuota": 1.95,
-   "justa": 1.99,
-   "ev": -0.02,
+   "local": "Castellón",
+   "visitante": "Almeria",
+   "inicio": "2026-12-06T16:15",
+   "texto": "Más de 1,5 goles en la 2ª parte del Castellón–Almeria",
+   "cuota": 2.0,
+   "justa": 2.03,
+   "ev": -0.016,
    "fuente": "las otras casas",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-06T11:03",
+  "hora": "2026-12-06T11:23",
   "revisadas": 0,
   "mejor": null
  },
