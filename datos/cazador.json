@@ -75,17 +75,6 @@
  },
  "top": [
   {
-   "local": "Estoril",
-   "visitante": "Vitória SC",
-   "inicio": "2026-12-06T19:00",
-   "texto": "Estoril o empate",
-   "cuota": 1.62,
-   "justa": 1.59,
-   "ev": 0.019,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
    "local": "Famalicao",
    "visitante": "Academico Viseu",
    "inicio": "2026-12-06T21:30",
@@ -105,7 +94,7 @@
    "justa": 1.59,
    "ev": -0.014,
    "fuente": "las otras casas",
-   "edad_h": 3.3
+   "edad_h": 3.8
   },
   {
    "local": "Famalicao",
@@ -120,7 +109,7 @@
   }
  ],
  "ultima": {
-  "hora": "2026-12-06T18:33",
+  "hora": "2026-12-06T19:02",
   "revisadas": 0,
   "mejor": null
  },
