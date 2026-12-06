@@ -94,7 +94,7 @@ def elegir_pool_(fecha, prob_min, comb_min, relajado=False):
             if f"{p['partido_id']}|{k}" in ya_tg or (not relajado and str(p["partido_id"]) in partidos_tg):
                 continue
             if any(x in k for x in FUERA) or p["fecha"] <= limite \
-                    or p.get("estimada") or C.suelto_no(p) or not (relajado or C.fijisimo(p)) \
+                    or p.get("estimada") or C.suelto_no(p) or C.mercado_flojo_tg(p) or not (relajado or C.fijisimo(p)) \
                     or (not relajado and C.dato_flojo(p)) \
                     or p.get("liga_id") in pausadas or es_sin_empate(p["mercado"], p["opcion"]) \
                     or (p.get("ventaja") or 0) < MIN_VENTAJA[0] \

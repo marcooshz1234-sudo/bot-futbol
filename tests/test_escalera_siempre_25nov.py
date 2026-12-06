@@ -12,7 +12,7 @@ class EscaleraSiempre(unittest.TestCase):
 
     def test_relajado_sin_fijisimo_pero_sin_dos_partes(self):
         src = open(E.__file__, encoding="utf-8").read()
-        self.assertIn("C.suelto_no(p) or not (relajado or C.fijisimo(p))", src)
+        self.assertIn("C.suelto_no(p) or C.mercado_flojo_tg(p) or not (relajado or C.fijisimo(p))", src)   # 06/12
 
 
 if __name__ == "__main__":

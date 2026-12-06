@@ -780,6 +780,19 @@ def dato_flojo(p):
     return False
 
 
+def mercado_flojo_tg(p):
+    """06/12 (Marcos «hazlo»): en los sueltos de Telegram del 20/11 al 5/12 fallaban sobre todo los remates de
+    jugador (4/12), las faltas de jugador (4/10), los goles de la 2.ª parte (2/6), ambos marcan (1/4) y «marca en
+    las dos partes» (0/2), frente a «equipo marca» 10/11, «gana» 8/12, «X o empate» y goles del partido 5/5 y
+    líneas de remates de equipo 3/4. Goles de la 2.ª parte, «las dos partes» y ambos marcan ya no van sueltos a
+    Telegram (ni a la escalera). Los de jugador siguen, pero solo salen con el jugador titular (alineacion_tg)."""
+    # Los de jugador (remates/faltas) sí, pero esperan a la alineación al publicar (alineacion_tg.py)
+    m = p.get("mercado", "")
+    if "Second Half" in m or "Both Halves" in m or m == "Both Teams Score":
+        return True
+    return False
+
+
 def tarjetas_altas(p):
     """03/11 (Marcos): «ambos reciben tarjeta en vez de tantas veces más de 4 tarjetas»: fuera las líneas de más de 3,5."""
     if p["mercado"] != "Cards Over/Under" or not str(p["opcion"]).startswith("Over"):
@@ -1999,7 +2012,7 @@ def pick_extra(pools, dia, hh_mm, hechos, ya=(), usados=(), relajado=0):
             and (not _excluido(p) or (_solo_pick(p) and p["prob_aprendida"] >= SEGURO["prob_solo_pick"]))
             and p["prob_aprendida"] >= SEGURO["prob_min"] - EXTRA_PICKS["relajo_prob"] * int(relajado)
             and (relajado < 2 or p["prob_aprendida"] * p["cuota"] >= 0.95)
-            and not suelto_no(p) and not dato_flojo(p) and not p.get("estimada") and (relajado or fijisimo(p))
+            and not suelto_no(p) and not dato_flojo(p) and not mercado_flojo_tg(p) and not p.get("estimada") and (relajado or fijisimo(p))
             and datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID) >= hora + timedelta(hours=1)
             and not choca(f"{p['partido_id']}|{p['mercado']}|{p['opcion']}", otras)]
     if not cand:
@@ -2154,7 +2167,7 @@ def _rescate(pools, hora, ya, hechos, otras, lo, hi, dia):
                 continue
             if p["prob_aprendida"] < RESCATE["prob_min"] or p["prob_aprendida"] * p["cuota"] < RESCATE["valor_min"]:
                 continue
-            if suelto_no(p) or p.get("estimada") or (dp is not None and dp < RESCATE["dato_min"]):
+            if suelto_no(p) or mercado_flojo_tg(p) or p.get("estimada") or (dp is not None and dp < RESCATE["dato_min"]):
                 continue
             if _excluido(p) and not _solo_pick(p):
                 continue
@@ -2222,7 +2235,7 @@ def pick_seguro(pools, dia, segundo=False, ya=()):
                 if lo <= p["cuota"] <= hi and p["partido_id"] != otro and (p["partido_id"], p["mercado"], p["opcion"]) not in ya
                 and tipo_pick(p) not in SEGURO["no_tipos"] and (tipo_pick(p) != tipo_otro or not distinto)
                 and (not _excluido(p) or (_solo_pick(p) and p["prob_aprendida"] >= max(prob_min, SEGURO["prob_solo_pick"])))
-                and p["prob_aprendida"] >= prob_min and not suelto_no(p) and not dato_flojo(p) and not p.get("estimada") and (fijisimo(p) or not fijo)
+                and p["prob_aprendida"] >= prob_min and not suelto_no(p) and not dato_flojo(p) and not mercado_flojo_tg(p) and not p.get("estimada") and (fijisimo(p) or not fijo)
                 and liga_conocida(p.get("liga_id"), p.get("partido_id"))   # 20/11: nada de partidos raros en Telegram
                 and datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID) >= hora + timedelta(hours=1)]
     cand = buscar(lo, hi, SEGURO["prob_min"])

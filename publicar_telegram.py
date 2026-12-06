@@ -402,6 +402,22 @@ def main(objetivo=None):
         if d_ and d_ > cuando.strftime("%Y-%m-%d"):   # 23/11: de otro día → cuenta desde las 21:00 de la víspera
             vispera = datetime.fromisoformat(d_ + "T" + HORA_MANANA).replace(tzinfo=MADRID) - timedelta(days=1)
             cuando = max(cuando, vispera)
+        # 06/12 (Marcos): los picks de jugador (remates, faltas…) esperan a la alineación y solo salen si es titular
+        try:
+            import alineacion_tg
+            al = alineacion_tg.estado(p, ahora) if cuando <= ahora else None
+        except Exception as e:
+            print("alineacion_tg:", e)
+            al = None
+        if al and al[0] == "espera":
+            continue
+        if al and al[0] == "no":
+            p["caducada"] = al[1]
+            cambios += 1
+            print(f"{p['id']}: no sale ({al[1]})")
+            continue
+        if al and al[0] == "sale":
+            cuando = ahora   # ha esperado a la alineación: no cuenta como retraso
         if cuando > ahora:
             continue
         if espera_buenos_dias(p, ahora):
