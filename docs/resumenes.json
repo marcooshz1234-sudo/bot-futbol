@@ -4697,14 +4697,14 @@
   },
   "2026-12-06": {
     "dia": "2026-12-06",
-    "total": 4,
+    "total": 5,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 4,
+      "pendiente": 5,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 4
+      "sin_resolver": 5
     },
     "combis": [
       {
@@ -4730,13 +4730,19 @@
         "titulo": "🧨 COMBI POR 39,22 🧨",
         "estado": "pendiente",
         "cuota": 39.22
+      },
+      {
+        "id": "2026-12-06-loca-th-1000-escudos",
+        "titulo": "🔥 COMBI EVERTON – FULHAM 🔥",
+        "estado": "pendiente",
+        "cuota": 3.48
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 21
+      "total": 24
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 🧨 COMBI POR 39,22 🧨 · 39,22 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 🧨 COMBI POR 39,22 🧨 · 39,22 · pendiente\n⏳ 🔥 COMBI EVERTON – FULHAM 🔥 · 3,48 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
   }
 }
