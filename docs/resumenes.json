@@ -4699,18 +4699,18 @@
     "dia": "2026-12-06",
     "total": 18,
     "cuentas": {
-      "verde": 0,
-      "rojo": 6,
+      "verde": 1,
+      "rojo": 8,
       "pendiente": 9,
-      "sin_datos": 3,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 12
+      "sin_resolver": 9
     },
     "combis": [
       {
         "id": "2026-12-06-ganadores-laliga",
         "titulo": "🏆 LALIGA - GANADORES",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -4746,7 +4746,7 @@
       {
         "id": "2026-12-06-escalera",
         "titulo": "🪜 Reto escalera · Día 1/7",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": null
       },
       {
@@ -4794,7 +4794,7 @@
       {
         "id": "2026-12-06-loca-th-1600-x50",
         "titulo": "💰🚀 LA DE x36,69 💰🚀",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 36.69
       },
       {
@@ -4817,10 +4817,10 @@
       }
     ],
     "picks": {
-      "verde": 9,
-      "rojo": 9,
+      "verde": 11,
+      "rojo": 11,
       "total": 54
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 6 EN VERDE 📊\n\n❔ 🏆 LALIGA - GANADORES · faltan datos\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 🧨 COMBI POR 39,22 🧨 · 39,22\n❌ 🔥 COMBI EVERTON – FULHAM 🔥 · 3,48\n⏳ Kylian Mbappe (Real Madrid): 4+ tiros · 1,36 · pendiente\n❔ 🪜 Reto escalera · Día 1/7 · faltan datos\n❌ 🔥 COMBI ESTAC TROYES – LYON 🔥 · 5,10\n❌ Más de 1,5 goles en la 2ª parte del Lazio–Atalanta · 1,67\n⏳ ⚡ COMBI RENNES – STADE BRESTOIS 29 ⚡ · 6,79 · pendiente\n⏳ David Hancko: 1+ remate · 1,50 · pendiente\n⏳ Vamos con la combi del domingo familia 🔥 · pendiente\n⏳ 🚨 COMBI GETAFE – VALENCIA 🚨 · 2,65 · pendiente\n⏳ El Valencia marca · 1,50 · pendiente\n❔ 💰🚀 LA DE x36,69 💰🚀 · 36,69 · faltan datos\n⏳ Mikel Merino: 2+ remates · 1,73 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 19,70 · pendiente\n⏳ 🤑 COMBI x466 🤑 · pendiente\n\n✅ 0 acertadas · ❌ 6 falladas · ⏳ 12 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 1 DE 9 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 🧨 COMBI POR 39,22 🧨 · 39,22\n❌ 🔥 COMBI EVERTON – FULHAM 🔥 · 3,48\n⏳ Kylian Mbappe (Real Madrid): 4+ tiros · 1,36 · pendiente\n✅ 🪜 Reto escalera · Día 1/7\n❌ 🔥 COMBI ESTAC TROYES – LYON 🔥 · 5,10\n❌ Más de 1,5 goles en la 2ª parte del Lazio–Atalanta · 1,67\n⏳ ⚡ COMBI RENNES – STADE BRESTOIS 29 ⚡ · 6,79 · pendiente\n⏳ David Hancko: 1+ remate · 1,50 · pendiente\n⏳ Vamos con la combi del domingo familia 🔥 · pendiente\n⏳ 🚨 COMBI GETAFE – VALENCIA 🚨 · 2,65 · pendiente\n⏳ El Valencia marca · 1,50 · pendiente\n❌ 💰🚀 LA DE x36,69 💰🚀 · 36,69\n⏳ Mikel Merino: 2+ remates · 1,73 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 19,70 · pendiente\n⏳ 🤑 COMBI x466 🤑 · pendiente\n\n✅ 1 acertadas · ❌ 8 falladas · ⏳ 9 sin resolver"
   }
 }

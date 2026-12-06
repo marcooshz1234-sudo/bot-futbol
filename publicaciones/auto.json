@@ -23760,12 +23760,12 @@
       "1570475|Corners 1x2|Away"
     ],
     "cuotas": [
-      2.1,
-      2.88,
-      2.75,
-      2.25,
-      2.0,
+      2.05,
+      3.0,
+      3.0,
       2.3,
+      2.1,
+      2.5,
       3.75
     ],
     "solo_en": [
@@ -23777,7 +23777,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-06T18:31"
   },
   {
     "id": "2026-12-07-ganadores-resto",
