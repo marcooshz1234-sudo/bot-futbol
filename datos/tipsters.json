@@ -7972,5 +7972,633 @@
    4,
    1
   ]
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/47852",
+  "dia": "2026-12-06",
+  "hora": "16:15",
+  "local": "Athletic Club",
+  "visitante": "Real Madrid",
+  "texto": "Crear apuesta: Real Madrid más de 4,5 tiros a puerta + gana el Real Madrid",
+  "mercado": "Crear apuesta",
+  "opcion": "Real Madrid +4.5 tiros a puerta + Gana Real Madrid",
+  "cuota": 1.71,
+  "stake": 3,
+  "argumento": [
+   "El Madrid necesita los tres puntos para no descolgarse del Barça y saldrá a mandar en San Mamés",
+   "Pasa de 4,5 tiros a puerta en todos sus últimos 10 partidos, con una media de unos 7 por encuentro",
+   "Ataque en buena forma: unos 2,5 goles por jornada en Liga"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1001468963672/47852"
+ },
+ {
+  "tipster": "STAKE REAL | JB APUESTAS",
+  "fuente": "-1001938149766/13351",
+  "dia": "2026-12-06",
+  "hora": "16:15",
+  "local": "Athletic Club",
+  "visitante": "Real Madrid",
+  "texto": "Crear apuesta: Madrid marca en la 2ª parte + Vinicius 1+ tiro a puerta + Bellingham 1+ tiro a puerta + Nico Williams 2+ remates + Courtois 2+ paradas + Huijsen 1+ falta recibida",
+  "mercado": "Crear apuesta",
+  "opcion": "Madrid +0.5 goles 2ª parte + Vinicius 1+ a puerta + Bellingham 1+ a puerta + Nico Williams 2+ remates + Courtois 2+ paradas + Huijsen 1+ falta recibida",
+  "cuota": 7.75,
+  "stake": null,
+  "argumento": [
+   "Partido que se espera cerrado al principio y más abierto tras el descanso, cuando el Madrid aprieta",
+   "Vinicius y Bellingham llegan finos y suelen probar portería en casi todos los partidos",
+   "El Athletic tira bastante en casa, así que Courtois tendrá trabajo; Huijsen saca el balón y recibe faltas"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1001938149766/13351"
+ },
+ {
+  "tipster": "ICARDI | PICKS",
+  "fuente": "-1002192352571/5515",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Lazio",
+  "visitante": "Atalanta",
+  "texto": "Oliver Provstgaard más de 0,5 remates",
+  "mercado": "Jugador remates",
+  "opcion": "Oliver Provstgaard Over 0.5",
+  "cuota": 1.72,
+  "stake": null,
+  "argumento": [
+   "Central que va bien de cabeza y ha rematado en 4 de sus últimos 5 partidos",
+   "La Lazio busca mucho el remate de cabeza y la Atalanta concede bastantes por arriba"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2542",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Newcastle",
+  "visitante": "Sunderland",
+  "texto": "Harvey Barnes 4+ remates + Joe Willock 4+ remates",
+  "mercado": "Crear apuesta",
+  "opcion": "Harvey Barnes 4+ remates + Joe Willock 4+ remates",
+  "cuota": 11.0,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2542"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2542",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Everton",
+  "visitante": "Fulham",
+  "texto": "Thierno Barry 4+ remates + Joshua King 4+ remates",
+  "mercado": "Crear apuesta",
+  "opcion": "Thierno Barry 4+ remates + Joshua King 4+ remates",
+  "cuota": 11.0,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2542"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2544",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Lazio",
+  "visitante": "Atalanta",
+  "texto": "Frattesi 2+ tiros a puerta + Isaksen 1+ tiro a puerta",
+  "mercado": "Crear apuesta",
+  "opcion": "Frattesi 2+ tiros a puerta + Isaksen 1+ tiro a puerta",
+  "cuota": 4.5,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2544"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2544",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Everton",
+  "visitante": "Fulham",
+  "texto": "Rodrigo Muniz 2+ tiros a puerta + Thierno Barry 1+ tiro a puerta",
+  "mercado": "Crear apuesta",
+  "opcion": "Rodrigo Muniz 2+ tiros a puerta + Thierno Barry 1+ tiro a puerta",
+  "cuota": 6.25,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2544"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2544",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Newcastle",
+  "visitante": "Sunderland",
+  "texto": "Harvey Barnes 2+ tiros a puerta",
+  "mercado": "Crear apuesta",
+  "opcion": "Harvey Barnes 2+ tiros a puerta",
+  "cuota": 3.75,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2544"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2546",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Troyes",
+  "visitante": "Lyon",
+  "texto": "Greif 5+ paradas",
+  "mercado": "Crear apuesta",
+  "opcion": "Greif 5+ paradas",
+  "cuota": 6.0,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2546"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2546",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Lazio",
+  "visitante": "Atalanta",
+  "texto": "Carnesecchi 6+ paradas",
+  "mercado": "Crear apuesta",
+  "opcion": "Carnesecchi 6+ paradas",
+  "cuota": 5.0,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2546"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2546",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Newcastle",
+  "visitante": "Sunderland",
+  "texto": "Robin Roefs 6+ paradas",
+  "mercado": "Crear apuesta",
+  "opcion": "Robin Roefs 6+ paradas",
+  "cuota": 7.0,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2546"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2548",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Lazio",
+  "visitante": "Atalanta",
+  "texto": "Carnesecchi 5+ paradas + Mandas 5+ paradas",
+  "mercado": "Crear apuesta",
+  "opcion": "Carnesecchi 5+ paradas + Mandas 5+ paradas",
+  "cuota": 12.0,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2548"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2548",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Troyes",
+  "visitante": "Lyon",
+  "texto": "Greif 4+ paradas + Konate 4+ paradas",
+  "mercado": "Crear apuesta",
+  "opcion": "Greif 4+ paradas + Konate 4+ paradas",
+  "cuota": 8.75,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2548"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2550",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Everton",
+  "visitante": "Fulham",
+  "texto": "Pickford 3+ paradas + Leno 3+ paradas",
+  "mercado": "Crear apuesta",
+  "opcion": "Pickford 3+ paradas + Leno 3+ paradas",
+  "cuota": 2.62,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2550"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2550",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Newcastle",
+  "visitante": "Sunderland",
+  "texto": "Hornicek 3+ paradas + Roefs 3+ paradas",
+  "mercado": "Crear apuesta",
+  "opcion": "Hornicek 3+ paradas + Roefs 3+ paradas",
+  "cuota": 2.35,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2550"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2550",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Troyes",
+  "visitante": "Lyon",
+  "texto": "Konate 3+ paradas + Greif 3+ paradas",
+  "mercado": "Crear apuesta",
+  "opcion": "Konate 3+ paradas + Greif 3+ paradas",
+  "cuota": 3.2,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2550"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2550",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Lazio",
+  "visitante": "Atalanta",
+  "texto": "Mandas 3+ paradas + Carnesecchi 3+ paradas",
+  "mercado": "Crear apuesta",
+  "opcion": "Mandas 3+ paradas + Carnesecchi 3+ paradas",
+  "cuota": 2.05,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2550"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2552",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Newcastle",
+  "visitante": "Sunderland",
+  "texto": "Harvey Barnes 4+ remates + Wilson Isidor 4+ remates",
+  "mercado": "Crear apuesta",
+  "opcion": "Harvey Barnes 4+ remates + Wilson Isidor 4+ remates",
+  "cuota": 8.0,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2552"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2552",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Lazio",
+  "visitante": "Atalanta",
+  "texto": "Krstovic 4+ remates + Frattesi 4+ remates",
+  "mercado": "Crear apuesta",
+  "opcion": "Krstovic 4+ remates + Frattesi 4+ remates",
+  "cuota": 8.25,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2552"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2554",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Newcastle",
+  "visitante": "Sunderland",
+  "texto": "Harvey Barnes 4+ remates",
+  "mercado": "Crear apuesta",
+  "opcion": "Harvey Barnes 4+ remates",
+  "cuota": 3.0,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2554"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2554",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Lazio",
+  "visitante": "Atalanta",
+  "texto": "Frattesi 4+ remates",
+  "mercado": "Crear apuesta",
+  "opcion": "Frattesi 4+ remates",
+  "cuota": 4.0,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2554"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2554",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Everton",
+  "visitante": "Fulham",
+  "texto": "Joshua King 4+ remates",
+  "mercado": "Crear apuesta",
+  "opcion": "Joshua King 4+ remates",
+  "cuota": 4.33,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2554"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2556",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Lazio",
+  "visitante": "Atalanta",
+  "texto": "De Ketelaere 3+ remates + Krstovic 3+ remates + Frattesi 3+ remates",
+  "mercado": "Crear apuesta",
+  "opcion": "De Ketelaere 3+ remates + Krstovic 3+ remates + Frattesi 3+ remates",
+  "cuota": 9.25,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2556"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2556",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Everton",
+  "visitante": "Fulham",
+  "texto": "Thierno Barry 3+ remates + Rodrigo Muniz 3+ remates + Dewsbury-Hall 3+ remates",
+  "mercado": "Crear apuesta",
+  "opcion": "Thierno Barry 3+ remates + Rodrigo Muniz 3+ remates + Dewsbury-Hall 3+ remates",
+  "cuota": 7.25,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2556"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2558",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Lazio",
+  "visitante": "Atalanta",
+  "texto": "Frattesi 2+ tiros a puerta + Krstovic 2+ tiros a puerta",
+  "mercado": "Crear apuesta",
+  "opcion": "Frattesi 2+ tiros a puerta + Krstovic 2+ tiros a puerta",
+  "cuota": 7.5,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2558"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2558",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Newcastle",
+  "visitante": "Sunderland",
+  "texto": "Harvey Barnes 2+ tiros a puerta",
+  "mercado": "Crear apuesta",
+  "opcion": "Harvey Barnes 2+ tiros a puerta",
+  "cuota": 3.75,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2558"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2558",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Everton",
+  "visitante": "Fulham",
+  "texto": "Rodrigo Muniz 2+ tiros a puerta",
+  "mercado": "Crear apuesta",
+  "opcion": "Rodrigo Muniz 2+ tiros a puerta",
+  "cuota": 4.0,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2558"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2562",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Everton",
+  "visitante": "Fulham",
+  "texto": "Sessegnon 4+ remates",
+  "mercado": "Crear apuesta",
+  "opcion": "Sessegnon 4+ remates",
+  "cuota": 6.0,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2562"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2562",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Lazio",
+  "visitante": "Atalanta",
+  "texto": "Frattesi 4+ remates",
+  "mercado": "Crear apuesta",
+  "opcion": "Frattesi 4+ remates",
+  "cuota": 3.75,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2562"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2562",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Newcastle",
+  "visitante": "Sunderland",
+  "texto": "Harvey Barnes 4+ remates",
+  "mercado": "Crear apuesta",
+  "opcion": "Harvey Barnes 4+ remates",
+  "cuota": 3.0,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2562"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2560",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Newcastle",
+  "visitante": "Sunderland",
+  "texto": "Harvey Barnes 2+ tiros a puerta",
+  "mercado": "Crear apuesta",
+  "opcion": "Harvey Barnes 2+ tiros a puerta",
+  "cuota": 3.75,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2560"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2560",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Everton",
+  "visitante": "Fulham",
+  "texto": "Rodrigo Muniz 2+ tiros a puerta",
+  "mercado": "Crear apuesta",
+  "opcion": "Rodrigo Muniz 2+ tiros a puerta",
+  "cuota": 4.0,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2560"
+ },
+ {
+  "tipster": "Messi apuestas",
+  "fuente": "-1004443249454/2560",
+  "dia": "2026-12-06",
+  "hora": "15:00",
+  "local": "Lazio",
+  "visitante": "Atalanta",
+  "texto": "Frattesi 2+ tiros a puerta",
+  "mercado": "Crear apuesta",
+  "opcion": "Frattesi 2+ tiros a puerta",
+  "cuota": 3.5,
+  "stake": null,
+  "argumento": [
+   "Boleto de cuota muy alta a remates/paradas de varios jugadores a la vez: mucho riesgo",
+   "Todo tiene que salir en partidos distintos"
+  ],
+  "argumento_propio": true,
+  "combinada": "-1004443249454/2560"
  }
 ]
