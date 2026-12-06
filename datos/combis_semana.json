@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-06",
- "generado": "2026-12-06T15:26+01:00",
+ "generado": "2026-12-06T15:57+01:00",
  "rango": [
   "2026-12-06",
   "2026-12-09"
@@ -211,52 +211,6 @@
  ],
  "equipos": [
   {
-   "equipo": "Athletic Club",
-   "liga": "LaLiga",
-   "partido": "Athletic Club–Real Madrid",
-   "hora": "2026-12-06T16:15",
-   "logo": "https://media.api-sports.io/football/teams/531.png",
-   "patas": [
-    {
-     "sel": "1570474|Home Player Shots|Nico Williams - 2",
-     "texto": "Nico Williams: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,98 por 90' (2-2-3-3-5-2)",
-     "nota": 0.976,
-     "equipo": "Athletic Club",
-     "lado": "L",
-     "partido": "Athletic Club–Real Madrid",
-     "hora": "2026-12-06T16:15"
-    },
-    {
-     "sel": "1570474|Home Player Shots|Alex Berenguer - 2",
-     "texto": "Alex Berenguer: 2+ remates",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,11 por 90' (5-2-5-3-1-2)",
-     "nota": 0.934,
-     "equipo": "Athletic Club",
-     "lado": "L",
-     "partido": "Athletic Club–Real Madrid",
-     "hora": "2026-12-06T16:15"
-    },
-    {
-     "sel": "1570474|Player Fouls Committed|Inigo Ruiz de Galarreta - 2",
-     "texto": "Inigo Ruiz de Galarreta: comete 2+ faltas",
-     "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,89 por 90' (4-2-0-2-3)",
-     "nota": 0.8025714285714286,
-     "equipo": "Athletic Club",
-     "lado": "L",
-     "partido": "Athletic Club–Real Madrid",
-     "hora": "2026-12-06T16:15"
-    }
-   ],
-   "cuota": 3.37
-  },
-  {
    "equipo": "Getafe",
    "liga": "LaLiga",
    "partido": "Getafe–Valencia",
@@ -328,53 +282,52 @@
    "logo": "https://media.api-sports.io/football/teams/543.png",
    "patas": [
     {
-     "sel": "1570475|Total - Away|Over 0.5",
-     "texto": "Real Betis marca",
-     "cuota": 1.4,
-     "p": 0.819,
-     "dato": "marca 1,8 por partido y el rival encaja 0,8",
-     "nota": 0.8720965982805551,
+     "sel": "1570475|Away Player Shots Total|Over 10.5",
+     "texto": "Real Betis: más de 10,5 remates",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "ha superado la línea en 7 de sus últimos 8 (23-11-18-29-6-17-14-25)",
+     "nota": 0.9460000000000001,
+     "lado": "V",
      "partido": "Atletico Madrid–Real Betis",
      "hora": "2026-12-06T21:00"
     },
     {
-     "sel": "1570475|Player Fouls Committed|Pablo Fornals - 1",
-     "texto": "Pablo Fornals: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 0,89 por 90' (0-1-1-1-1-1)",
-     "nota": 0.864,
-     "equipo": "Real Betis",
-     "lado": "V",
+     "sel": "1570475|Total - Away|Over 0.5",
+     "texto": "Real Betis marca",
+     "cuota": 1.53,
+     "p": 0.819,
+     "dato": "marca 1,8 por partido y el rival encaja 0,8",
+     "nota": 0.9393238211559881,
      "partido": "Atletico Madrid–Real Betis",
      "hora": "2026-12-06T21:00"
     },
     {
      "sel": "1570475|Away Player Shots|Nelson Deossa - 2",
      "texto": "Nelson Deossa: 2+ remates",
-     "cuota": 1.57,
+     "cuota": 1.67,
      "p": 0.764,
      "dato": "cumple 4/5 siendo titular · 2,16 por 90' (3-2-1-2-2)",
-     "nota": 0.8502500000000002,
+     "nota": 0.8684642857142858,
      "equipo": "Real Betis",
      "lado": "V",
      "partido": "Atletico Madrid–Real Betis",
      "hora": "2026-12-06T21:00"
     },
     {
-     "sel": "1570475|Goalkeeper Saves|Alvaro Valles - 2",
-     "texto": "Alvaro Valles: 2+ paradas",
-     "cuota": 1.4,
+     "sel": "1570475|Away Player Shots|Pablo Fornals - 1",
+     "texto": "Pablo Fornals: 1+ remate",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,03 por 90' (3-4-1-5-2-3)",
-     "nota": 0.84,
+     "dato": "cumple 5/6 siendo titular · 2,13 por 90' (1-6-3-0-1-1)",
+     "nota": 0.864,
      "equipo": "Real Betis",
      "lado": "V",
      "partido": "Atletico Madrid–Real Betis",
      "hora": "2026-12-06T21:00"
     }
    ],
-   "cuota": 4.43
+   "cuota": 6.37
   },
   {
    "equipo": "Sevilla",
@@ -544,6 +497,17 @@
    "logo": "https://media.api-sports.io/football/teams/494.png",
    "patas": [
     {
+     "sel": "1550222|Away Player Shots Total|Over 10.5",
+     "texto": "Udinese: más de 10,5 remates",
+     "cuota": 1.73,
+     "p": 0.9,
+     "dato": "ha superado la línea en 8 de sus últimos 8 (15-14-12-20-15-13-11-14)",
+     "nota": 1.1325,
+     "lado": "V",
+     "partido": "Juventus–Udinese",
+     "hora": "2026-12-06T18:00"
+    },
+    {
      "sel": "1550222|Player Fouls Committed|Enzo Ebosse - 1",
      "texto": "Enzo Ebosse: comete 1+ falta",
      "cuota": 1.53,
@@ -558,10 +522,10 @@
     {
      "sel": "1550222|Total - Away|Over 0.5",
      "texto": "Udinese marca",
-     "cuota": 1.73,
+     "cuota": 1.8,
      "p": 0.757,
      "dato": "marca 1,5 por partido y el rival encaja 0,8",
-     "nota": 0.8652112125540329,
+     "nota": 0.8776950690898995,
      "partido": "Juventus–Udinese",
      "hora": "2026-12-06T18:00"
     },
@@ -578,7 +542,7 @@
      "hora": "2026-12-06T18:00"
     }
    ],
-   "cuota": 3.81
+   "cuota": 6.86
   },
   {
    "equipo": "Parma",
@@ -818,50 +782,6 @@
    "cuota": 2.26
   },
   {
-   "equipo": "Barcelona",
-   "liga": "Champions League",
-   "partido": "Barcelona–Manchester City",
-   "hora": "2026-12-08T21:00",
-   "logo": "https://media.api-sports.io/football/teams/529.png",
-   "patas": [
-    {
-     "sel": "1635626|Home Player Shots|Xavi Espart - 1",
-     "texto": "Xavi Espart: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (1-1-1-1-0-2)",
-     "nota": 0.864,
-     "equipo": "Barcelona",
-     "lado": "L",
-     "partido": "Barcelona–Manchester City",
-     "hora": "2026-12-08T21:00"
-    },
-    {
-     "sel": "1635626|Home Player Shots|Marc Bernal - 1",
-     "texto": "Marc Bernal: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
-     "nota": 0.84,
-     "equipo": "Barcelona",
-     "lado": "L",
-     "partido": "Barcelona–Manchester City",
-     "hora": "2026-12-08T21:00"
-    },
-    {
-     "sel": "1635626|To Win Either Half|Home",
-     "texto": "Barcelona gana alguna de las dos partes",
-     "cuota": 1.44,
-     "p": 0.7,
-     "dato": "Barcelona: VVVVV en sus últimos 5",
-     "nota": 0.6918375168593056,
-     "partido": "Barcelona–Manchester City",
-     "hora": "2026-12-08T21:00"
-    }
-   ],
-   "cuota": 2.9
-  },
-  {
    "equipo": "Real Madrid",
    "liga": "Champions League",
    "partido": "Arsenal–Real Madrid",
@@ -904,21 +824,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570474|Home Player Shots|Nico Williams - 2",
-     "texto": "Nico Williams: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,98 por 90' (2-2-3-3-5-2)",
-     "nota": 0.976,
-     "equipo": "Athletic Club",
-     "lado": "L",
-     "partido": "Athletic Club–Real Madrid",
-     "hora": "2026-12-06T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/531.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png"
-    },
-    {
      "sel": "1552842|Away Player Shots|Raphael Le Guen - 1",
      "texto": "Raphael Le Guen: 1+ remate",
      "cuota": 1.53,
@@ -949,28 +854,26 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
-     "sel": "1575247|Both Teams Score|Yes",
-     "texto": "Ambos marcan (SV Elversberg–VfB Stuttgart)",
-     "cuota": 1.36,
-     "p": 0.625,
-     "dato": "marcan los dos en el 67% y el 27% de sus partidos",
-     "nota": 0.625,
+     "sel": "1575247|Home Corners Over/Under|Over 4.5",
+     "texto": "SV Elversberg: más de 4,5 córners",
+     "cuota": 1.67,
+     "p": 0.759,
+     "dato": "SV Elversberg saca 6,5 córners y el rival concede 6,2",
+     "nota": 0.8588895148409876,
      "partido": "SV Elversberg–VfB Stuttgart",
      "hora": "2026-12-06T17:30",
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/1660.png",
-     "logo_v": "https://media.api-sports.io/football/teams/172.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/172.png"
     },
     {
-     "sel": "1550222|Player Fouls Committed|Kerim Alajbegovic - 1",
-     "texto": "Kerim Alajbegovic: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,38 por 90' (1-1-2-1)",
-     "nota": 1.04,
-     "equipo": "Juventus",
-     "lado": "L",
+     "sel": "1550222|Away Player Shots Total|Over 10.5",
+     "texto": "Udinese: más de 10,5 remates",
+     "cuota": 1.73,
+     "p": 0.9,
+     "dato": "ha superado la línea en 8 de sus últimos 8 (15-14-12-20-15-13-11-14)",
+     "nota": 1.1325,
+     "lado": "V",
      "partido": "Juventus–Udinese",
      "hora": "2026-12-06T18:00",
      "liga": "Serie A",
@@ -991,12 +894,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
-     "sel": "1550217|Away Corners Over/Under|Over 2.5",
-     "texto": "Parma: más de 2,5 córners",
-     "cuota": 1.67,
-     "p": 0.747,
-     "dato": "Parma saca 3,3 córners y el rival concede 4,5",
-     "nota": 0.8365154366743466,
+     "sel": "1550217|Player Fouls Committed|Strahinja Pavlovic - 1",
+     "texto": "Strahinja Pavlovic: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-4-1-2-1-0)",
+     "nota": 0.9000000000000001,
+     "equipo": "AC Milan",
+     "lado": "L",
      "partido": "AC Milan–Parma",
      "hora": "2026-12-06T20:45",
      "liga": "Serie A",
@@ -1004,12 +909,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/523.png"
     },
     {
-     "sel": "1552839|Away Corners Over/Under|Over 3.5",
-     "texto": "Nice: más de 3,5 córners",
-     "cuota": 1.67,
-     "p": 0.735,
-     "dato": "Nice saca 6,4 córners y el rival concede 3,6",
-     "nota": 0.8146774454293412,
+     "sel": "1552839|Away Player Shots|Axel Witsel - 1",
+     "texto": "Axel Witsel: 1+ remate",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,09 por 90' (0-2-1-1-1-1)",
+     "nota": 0.9460000000000001,
+     "equipo": "Nice",
+     "lado": "V",
      "partido": "Marseille–Nice",
      "hora": "2026-12-06T20:45",
      "liga": "Ligue 1",
@@ -1019,10 +926,10 @@
     {
      "sel": "1570475|Total - Away|Over 0.5",
      "texto": "Real Betis marca",
-     "cuota": 1.4,
+     "cuota": 1.53,
      "p": 0.819,
      "dato": "marca 1,8 por partido y el rival encaja 0,8",
-     "nota": 0.8720965982805551,
+     "nota": 0.9393238211559881,
      "partido": "Atletico Madrid–Real Betis",
      "hora": "2026-12-06T21:00",
      "liga": "LaLiga",
@@ -1030,26 +937,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 43.39,
-   "prob": 0.13
+   "cuota": 44.64,
+   "prob": 0.214
   },
   {
    "patas": [
-    {
-     "sel": "1570474|Home Player Shots|Nico Williams - 2",
-     "texto": "Nico Williams: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,98 por 90' (2-2-3-3-5-2)",
-     "nota": 0.976,
-     "equipo": "Athletic Club",
-     "lado": "L",
-     "partido": "Athletic Club–Real Madrid",
-     "hora": "2026-12-06T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/531.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png"
-    },
     {
      "sel": "1552842|Away Player Shots|Raphael Le Guen - 1",
      "texto": "Raphael Le Guen: 1+ remate",
@@ -1111,6 +1003,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/494.png"
     },
     {
+     "sel": "1550222|Goals Over/Under First Half|Over 0.5",
+     "texto": "Gol en la 1ª parte",
+     "cuota": 1.4,
+     "p": 0.801,
+     "dato": "1,6 goles de media en las primeras partes de los dos",
+     "nota": 0.8418858602506065,
+     "partido": "Juventus–Udinese",
+     "hora": "2026-12-06T18:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/496.png",
+     "logo_v": "https://media.api-sports.io/football/teams/494.png"
+    },
+    {
      "sel": "1570477|Shots.1x2|Home",
      "texto": "Getafe remata más que el rival",
      "cuota": 1.57,
@@ -1141,10 +1046,10 @@
     {
      "sel": "1552839|Both Teams Score|Yes",
      "texto": "Ambos marcan (Marseille–Nice)",
-     "cuota": 1.44,
-     "p": 0.585,
+     "cuota": 1.57,
+     "p": 0.558,
      "dato": "marcan los dos en el 50% y el 40% de sus partidos",
-     "nota": 0.585,
+     "nota": 0.558,
      "partido": "Marseille–Nice",
      "hora": "2026-12-06T20:45",
      "liga": "Ligue 1",
@@ -1168,149 +1073,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 35.01,
-   "prob": 0.139,
+   "cuota": 38.17,
+   "prob": 0.121,
    "clave": "dia-2026-12-06-a",
    "titulo": "📅 La del domingo · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1570474|Player Fouls Committed|Dean Huijsen - 1",
-     "texto": "Dean Huijsen: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
-     "nota": 0.9140000000000001,
-     "equipo": "Real Madrid",
-     "lado": "V",
-     "partido": "Athletic Club–Real Madrid",
-     "hora": "2026-12-06T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/531.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png"
-    },
-    {
-     "sel": "1570474|Player Fouls Committed|Inigo Ruiz de Galarreta - 2",
-     "texto": "Inigo Ruiz de Galarreta: comete 2+ faltas",
-     "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,89 por 90' (4-2-0-2-3)",
-     "nota": 0.8025714285714286,
-     "equipo": "Athletic Club",
-     "lado": "L",
-     "partido": "Athletic Club–Real Madrid",
-     "hora": "2026-12-06T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/531.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png"
-    },
-    {
-     "sel": "1575247|Away Team Total Cards|Over 1.5",
-     "texto": "VfB Stuttgart ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.61,
-     "dato": "2,0 tarjetas de media para VfB Stuttgart en este cruce",
-     "nota": 0.61,
-     "partido": "SV Elversberg–VfB Stuttgart",
-     "hora": "2026-12-06T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/1660.png",
-     "logo_v": "https://media.api-sports.io/football/teams/172.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1550222|Player Fouls Committed|Enzo Ebosse - 1",
-     "texto": "Enzo Ebosse: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,28 por 90' (1-1-0-1-2-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Udinese",
-     "lado": "V",
-     "partido": "Juventus–Udinese",
-     "hora": "2026-12-06T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/496.png",
-     "logo_v": "https://media.api-sports.io/football/teams/494.png"
-    },
-    {
-     "sel": "1550222|Player Fouls Committed|James Abankwah - 1",
-     "texto": "James Abankwah: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,94 por 90' (2-1-4-2-1-0)",
-     "nota": 0.864,
-     "equipo": "Udinese",
-     "lado": "V",
-     "partido": "Juventus–Udinese",
-     "hora": "2026-12-06T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/496.png",
-     "logo_v": "https://media.api-sports.io/football/teams/494.png"
-    },
-    {
-     "sel": "1570477|Total - Home|Over 0.5",
-     "texto": "Getafe marca",
-     "cuota": 1.44,
-     "p": 0.721,
-     "dato": "marca 1,3 por partido y el rival encaja 0,8",
-     "nota": 0.7274350397508815,
-     "partido": "Getafe–Valencia",
-     "hora": "2026-12-06T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/546.png",
-     "logo_v": "https://media.api-sports.io/football/teams/532.png"
-    },
-    {
-     "sel": "1570477|Goals Over/Under First Half|Over 0.5",
-     "texto": "Gol en la 1ª parte",
-     "cuota": 1.57,
-     "p": 0.693,
-     "dato": "1,2 goles de media en las primeras partes de los dos",
-     "nota": 0.7225074515969808,
-     "partido": "Getafe–Valencia",
-     "hora": "2026-12-06T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/546.png",
-     "logo_v": "https://media.api-sports.io/football/teams/532.png"
-    },
-    {
-     "sel": "1570475|Total - Away|Over 0.5",
-     "texto": "Real Betis marca",
-     "cuota": 1.4,
-     "p": 0.819,
-     "dato": "marca 1,8 por partido y el rival encaja 0,8",
-     "nota": 0.8720965982805551,
-     "partido": "Atletico Madrid–Real Betis",
-     "hora": "2026-12-06T21:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/530.png",
-     "logo_v": "https://media.api-sports.io/football/teams/543.png"
-    },
-    {
-     "sel": "1570475|Player Fouls Committed|Pablo Fornals - 1",
-     "texto": "Pablo Fornals: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 0,89 por 90' (0-1-1-1-1-1)",
-     "nota": 0.864,
-     "equipo": "Real Betis",
-     "lado": "V",
-     "partido": "Atletico Madrid–Real Betis",
-     "hora": "2026-12-06T21:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/530.png",
-     "logo_v": "https://media.api-sports.io/football/teams/543.png"
-    }
-   ],
-   "cuota": 34.05,
-   "prob": 0.078,
-   "clave": "dia-2026-12-06-b",
-   "titulo": "📅 La del domingo · B",
-   "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
    "liga": "Varias"
   },
   {
@@ -1319,21 +1086,6 @@
    "expl": "Una pata de cada partido del domingo 6 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1570474|Player Fouls Committed|Dean Huijsen - 1",
-     "texto": "Dean Huijsen: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
-     "nota": 0.9140000000000001,
-     "equipo": "Real Madrid",
-     "lado": "V",
-     "partido": "Athletic Club–Real Madrid",
-     "hora": "2026-12-06T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/531.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png"
-    },
     {
      "sel": "1552842|Away Player Shots|Raphael Le Guen - 1",
      "texto": "Raphael Le Guen: 1+ remate",
@@ -1365,25 +1117,26 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
-     "sel": "1575247|Corners Over Under|Over 10.5",
-     "texto": "Más de 10,5 córners",
-     "cuota": 1.73,
-     "p": 0.712,
-     "dato": "12,6 córners de media en los partidos de los dos",
-     "nota": 0.7826140890695518,
+     "sel": "1575247|Both Teams Score|Yes",
+     "texto": "Ambos marcan (SV Elversberg–VfB Stuttgart)",
+     "cuota": 1.36,
+     "p": 0.625,
+     "dato": "marcan los dos en el 67% y el 27% de sus partidos",
+     "nota": 0.625,
      "partido": "SV Elversberg–VfB Stuttgart",
      "hora": "2026-12-06T17:30",
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/1660.png",
-     "logo_v": "https://media.api-sports.io/football/teams/172.png"
+     "logo_v": "https://media.api-sports.io/football/teams/172.png",
+     "solo_todo": true
     },
     {
-     "sel": "1550222|Home Player Shots|Bremer - 1",
-     "texto": "Bremer: 1+ remate",
+     "sel": "1550222|Player Fouls Committed|Kerim Alajbegovic - 1",
+     "texto": "Kerim Alajbegovic: comete 1+ falta",
      "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (1-2-2-1-0-1)",
-     "nota": 0.9000000000000001,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 1,38 por 90' (1-1-2-1)",
+     "nota": 1.04,
      "equipo": "Juventus",
      "lado": "L",
      "partido": "Juventus–Udinese",
@@ -1406,13 +1159,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
-     "sel": "1550217|Away Player Shots Total|Over 8.5",
-     "texto": "Parma: más de 8,5 remates",
-     "cuota": 1.73,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (9-25-10-8-6-11-17-14)",
-     "nota": 0.7594999999999998,
-     "lado": "V",
+     "sel": "1550217|Away Corners Over/Under|Over 2.5",
+     "texto": "Parma: más de 2,5 córners",
+     "cuota": 1.67,
+     "p": 0.747,
+     "dato": "Parma saca 3,3 córners y el rival concede 4,5",
+     "nota": 0.8365154366743466,
      "partido": "AC Milan–Parma",
      "hora": "2026-12-06T20:45",
      "liga": "Serie A",
@@ -1420,26 +1172,25 @@
      "logo_v": "https://media.api-sports.io/football/teams/523.png"
     },
     {
-     "sel": "1552839|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Marseille–Nice)",
-     "cuota": 1.44,
-     "p": 0.585,
-     "dato": "marcan los dos en el 50% y el 40% de sus partidos",
-     "nota": 0.585,
+     "sel": "1552839|Away Corners Over/Under|Over 3.5",
+     "texto": "Nice: más de 3,5 córners",
+     "cuota": 1.67,
+     "p": 0.735,
+     "dato": "Nice saca 6,4 córners y el rival concede 3,6",
+     "nota": 0.8146774454293412,
      "partido": "Marseille–Nice",
      "hora": "2026-12-06T20:45",
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/81.png",
-     "logo_v": "https://media.api-sports.io/football/teams/84.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/84.png"
     },
     {
-     "sel": "1570475|Goalkeeper Saves|Alvaro Valles - 2",
-     "texto": "Alvaro Valles: 2+ paradas",
-     "cuota": 1.4,
+     "sel": "1570475|Away Player Shots|Pablo Fornals - 1",
+     "texto": "Pablo Fornals: 1+ remate",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,03 por 90' (3-4-1-5-2-3)",
-     "nota": 0.84,
+     "dato": "cumple 5/6 siendo titular · 2,13 por 90' (1-6-3-0-1-1)",
+     "nota": 0.864,
      "equipo": "Real Betis",
      "lado": "V",
      "partido": "Atletico Madrid–Real Betis",
@@ -1449,8 +1200,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 47.9,
-   "prob": 0.076
+   "cuota": 27.62,
+   "prob": 0.123
   },
   {
    "clave": "todo-2026-12-06-3",
@@ -1458,21 +1209,6 @@
    "expl": "Una pata de cada partido del domingo 6 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1570474|Home Player Shots|Alex Berenguer - 2",
-     "texto": "Alex Berenguer: 2+ remates",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,11 por 90' (5-2-5-3-1-2)",
-     "nota": 0.934,
-     "equipo": "Athletic Club",
-     "lado": "L",
-     "partido": "Athletic Club–Real Madrid",
-     "hora": "2026-12-06T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/531.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png"
-    },
     {
      "sel": "1552842|Away Player Shots|Raphael Le Guen - 1",
      "texto": "Raphael Le Guen: 1+ remate",
@@ -1504,18 +1240,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/42.png"
     },
     {
-     "sel": "1575247|Away Team Total Cards|Over 1.5",
-     "texto": "VfB Stuttgart ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.61,
-     "dato": "2,0 tarjetas de media para VfB Stuttgart en este cruce",
-     "nota": 0.61,
+     "sel": "1575247|Corners Over Under|Over 10.5",
+     "texto": "Más de 10,5 córners",
+     "cuota": 1.73,
+     "p": 0.712,
+     "dato": "12,6 córners de media en los partidos de los dos",
+     "nota": 0.7826140890695518,
      "partido": "SV Elversberg–VfB Stuttgart",
      "hora": "2026-12-06T17:30",
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/1660.png",
-     "logo_v": "https://media.api-sports.io/football/teams/172.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/172.png"
     },
     {
      "sel": "1550222|Player Fouls Committed|Enzo Ebosse - 1",
@@ -1535,10 +1270,10 @@
     {
      "sel": "1570477|Goals Over/Under First Half|Over 0.5",
      "texto": "Gol en la 1ª parte",
-     "cuota": 1.57,
+     "cuota": 1.62,
      "p": 0.693,
      "dato": "1,2 goles de media en las primeras partes de los dos",
-     "nota": 0.7225074515969808,
+     "nota": 0.7298254831319525,
      "partido": "Getafe–Valencia",
      "hora": "2026-12-06T18:30",
      "liga": "LaLiga",
@@ -1546,14 +1281,13 @@
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
-     "sel": "1550217|Player Fouls Committed|Strahinja Pavlovic - 1",
-     "texto": "Strahinja Pavlovic: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-4-1-2-1-0)",
-     "nota": 0.9000000000000001,
-     "equipo": "AC Milan",
-     "lado": "L",
+     "sel": "1550217|Away Player Shots Total|Over 8.5",
+     "texto": "Parma: más de 8,5 remates",
+     "cuota": 1.73,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (9-25-10-8-6-11-17-14)",
+     "nota": 0.7594999999999998,
+     "lado": "V",
      "partido": "AC Milan–Parma",
      "hora": "2026-12-06T20:45",
      "liga": "Serie A",
@@ -1561,37 +1295,36 @@
      "logo_v": "https://media.api-sports.io/football/teams/523.png"
     },
     {
-     "sel": "1552839|Away Player Shots|Axel Witsel - 1",
-     "texto": "Axel Witsel: 1+ remate",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,09 por 90' (0-2-1-1-1-1)",
-     "nota": 0.9460000000000001,
-     "equipo": "Nice",
-     "lado": "V",
+     "sel": "1552839|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Marseille–Nice)",
+     "cuota": 1.57,
+     "p": 0.558,
+     "dato": "marcan los dos en el 50% y el 40% de sus partidos",
+     "nota": 0.558,
      "partido": "Marseille–Nice",
      "hora": "2026-12-06T20:45",
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/81.png",
-     "logo_v": "https://media.api-sports.io/football/teams/84.png"
+     "logo_v": "https://media.api-sports.io/football/teams/84.png",
+     "solo_todo": true
     },
     {
-     "sel": "1570475|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Atletico Madrid–Real Betis)",
-     "cuota": 1.57,
-     "p": 0.564,
-     "dato": "marcan los dos en el 33% y el 67% de sus partidos",
-     "nota": 0.564,
+     "sel": "1570475|Away Player Shots Total|Over 10.5",
+     "texto": "Real Betis: más de 10,5 remates",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "ha superado la línea en 7 de sus últimos 8 (23-11-18-29-6-17-14-25)",
+     "nota": 0.9460000000000001,
+     "lado": "V",
      "partido": "Atletico Madrid–Real Betis",
      "hora": "2026-12-06T21:00",
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/530.png",
-     "logo_v": "https://media.api-sports.io/football/teams/543.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 60.76,
-   "prob": 0.069
+   "cuota": 49.94,
+   "prob": 0.087
   },
   {
    "clave": "todo-2026-12-08",
@@ -1671,14 +1404,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/569.png"
     },
     {
-     "sel": "1635626|Home Player Shots|Marc Bernal - 1",
-     "texto": "Marc Bernal: 1+ remate",
-     "cuota": 1.4,
+     "sel": "1635626|Away Player Shots|Elliot Anderson - 1",
+     "texto": "Elliot Anderson: 1+ remate",
+     "cuota": 1.5,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
-     "nota": 0.84,
-     "equipo": "Barcelona",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-1-0-1-2-2)",
+     "nota": 0.9000000000000001,
+     "equipo": "Manchester City",
+     "lado": "V",
      "partido": "Barcelona–Manchester City",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -1716,10 +1449,10 @@
     {
      "sel": "1635633|Both Teams Score|Yes",
      "texto": "Ambos marcan (Bayern München–Slavia Praha)",
-     "cuota": 1.75,
-     "p": 0.565,
+     "cuota": 1.7,
+     "p": 0.573,
      "dato": "marcan los dos en el 70% y el 50% de sus partidos",
-     "nota": 0.565,
+     "nota": 0.573,
      "partido": "Bayern München–Slavia Praha",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -1728,8 +1461,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 49.34,
-   "prob": 0.087
+   "cuota": 51.35,
+   "prob": 0.089
   },
   {
    "patas": [
@@ -1775,14 +1508,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/228.png"
     },
     {
-     "sel": "1635626|Home Player Shots|Marc Bernal - 1",
-     "texto": "Marc Bernal: 1+ remate",
-     "cuota": 1.4,
+     "sel": "1635626|Away Player Shots|Elliot Anderson - 1",
+     "texto": "Elliot Anderson: 1+ remate",
+     "cuota": 1.5,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
-     "nota": 0.84,
-     "equipo": "Barcelona",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-1-0-1-2-2)",
+     "nota": 0.9000000000000001,
+     "equipo": "Manchester City",
+     "lado": "V",
      "partido": "Barcelona–Manchester City",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -1860,144 +1593,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/228.png"
     }
    ],
-   "cuota": 34.28,
+   "cuota": 36.73,
    "prob": 0.099,
    "clave": "dia-2026-12-08-a",
    "titulo": "📅 La del martes · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1635744|Double Chance|Home/Draw",
-     "texto": "Viking o empate",
-     "cuota": 1.57,
-     "p": 0.686,
-     "dato": "Viking: VEV en sus últimos 5",
-     "nota": 0.7105832170794556,
-     "partido": "Viking–Feyenoord",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/759.png",
-     "logo_v": "https://media.api-sports.io/football/teams/209.png"
-    },
-    {
-     "sel": "1635626|Home Player Shots|Xavi Espart - 1",
-     "texto": "Xavi Espart: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (1-1-1-1-0-2)",
-     "nota": 0.864,
-     "equipo": "Barcelona",
-     "lado": "L",
-     "partido": "Barcelona–Manchester City",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    },
-    {
-     "sel": "1635696|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.53,
-     "p": 0.733,
-     "dato": "2,6 goles de media en las segundas partes de los dos",
-     "nota": 0.7870656840261224,
-     "partido": "Manchester United–RB Leipzig",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/33.png",
-     "logo_v": "https://media.api-sports.io/football/teams/173.png"
-    },
-    {
-     "sel": "1635608|Double Chance|Home/Draw",
-     "texto": "AEK Athens FC o empate",
-     "cuota": 1.5,
-     "p": 0.721,
-     "dato": "AEK Athens FC: DVV en sus últimos 5",
-     "nota": 0.7610662789977933,
-     "partido": "AEK Athens FC–Galatasaray",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/575.png",
-     "logo_v": "https://media.api-sports.io/football/teams/645.png"
-    },
-    {
-     "sel": "1635618|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.44,
-     "p": 0.703,
-     "dato": "más de 2,5 goles en el 70% y el 80% de sus partidos",
-     "nota": 0.6971667463571211,
-     "partido": "Aston Villa–Paris Saint Germain",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/66.png",
-     "logo_v": "https://media.api-sports.io/football/teams/85.png"
-    },
-    {
-     "sel": "1635615|Both Teams Score|Yes",
-     "texto": "Ambos marcan (AS Roma–Sporting CP)",
-     "cuota": 1.53,
-     "p": 0.573,
-     "dato": "marcan los dos en el 44% y el 38% de sus partidos",
-     "nota": 0.573,
-     "partido": "AS Roma–Sporting CP",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/497.png",
-     "logo_v": "https://media.api-sports.io/football/teams/228.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1635626|Away Player Shots|Elliot Anderson - 1",
-     "texto": "Elliot Anderson: 1+ remate",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-1-0-1-2-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "Manchester City",
-     "lado": "V",
-     "partido": "Barcelona–Manchester City",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    },
-    {
-     "sel": "1635608|Both Teams Score|Yes",
-     "texto": "Ambos marcan (AEK Athens FC–Galatasaray)",
-     "cuota": 1.44,
-     "p": 0.681,
-     "dato": "marcan los dos en el 33% y el 100% de sus partidos",
-     "nota": 0.681,
-     "partido": "AEK Athens FC–Galatasaray",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/575.png",
-     "logo_v": "https://media.api-sports.io/football/teams/645.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1635618|Both Teams Score|Yes",
-     "texto": "Ambos marcan",
-     "cuota": 1.44,
-     "p": 0.696,
-     "dato": "marcan los dos en el 70% y el 70% de sus partidos",
-     "nota": 0.684506584961166,
-     "partido": "Aston Villa–Paris Saint Germain",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/66.png",
-     "logo_v": "https://media.api-sports.io/football/teams/85.png"
-    }
-   ],
-   "cuota": 35.56,
-   "prob": 0.044,
-   "clave": "dia-2026-12-08-b",
-   "titulo": "📅 La del martes · B",
-   "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
    "liga": "Varias"
   },
   {
@@ -2191,21 +1791,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
-     "sel": "1635626|Home Player Shots|Xavi Espart - 1",
-     "texto": "Xavi Espart: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (1-1-1-1-0-2)",
-     "nota": 0.864,
-     "equipo": "Barcelona",
-     "lado": "L",
-     "partido": "Barcelona–Manchester City",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    },
-    {
      "sel": "1635618|Away Player Shots|Achraf Hakimi - 2",
      "texto": "Achraf Hakimi: 2+ remates",
      "cuota": 1.8,
@@ -2234,12 +1819,26 @@
      "logo_v": "https://media.api-sports.io/football/teams/228.png"
     },
     {
+     "sel": "1635626|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Barcelona–Manchester City)",
+     "cuota": 1.25,
+     "p": 0.731,
+     "dato": "marcan los dos en el 73% y el 67% de sus partidos",
+     "nota": 0.731,
+     "partido": "Barcelona–Manchester City",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/529.png",
+     "logo_v": "https://media.api-sports.io/football/teams/50.png",
+     "solo_todo": true
+    },
+    {
      "sel": "1635608|Double Chance|Home/Draw",
      "texto": "AEK Athens FC o empate",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "p": 0.721,
      "dato": "AEK Athens FC: DVV en sus últimos 5",
-     "nota": 0.7610662789977933,
+     "nota": 0.7274479999292597,
      "partido": "AEK Athens FC–Galatasaray",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2262,10 +1861,10 @@
     {
      "sel": "1635633|Both Teams Score|Yes",
      "texto": "Ambos marcan (Bayern München–Slavia Praha)",
-     "cuota": 1.75,
-     "p": 0.565,
+     "cuota": 1.7,
+     "p": 0.573,
      "dato": "marcan los dos en el 70% y el 50% de sus partidos",
-     "nota": 0.565,
+     "nota": 0.573,
      "partido": "Bayern München–Slavia Praha",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2274,8 +1873,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 59.01,
-   "prob": 0.064
+   "cuota": 47.77,
+   "prob": 0.059
   },
   {
    "clave": "todo-2026-12-08-3",
@@ -2325,14 +1924,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
-     "sel": "1635626|Away Player Shots|Elliot Anderson - 1",
-     "texto": "Elliot Anderson: 1+ remate",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,25 por 90' (1-1-0-1-2-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "Manchester City",
-     "lado": "V",
+     "sel": "1635626|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.4,
+     "p": 0.72,
+     "dato": "2,5 goles de media en las segundas partes de los dos",
+     "nota": 0.7036766980785955,
      "partido": "Barcelona–Manchester City",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2397,10 +1994,10 @@
     {
      "sel": "1635633|Both Teams Score|Yes",
      "texto": "Ambos marcan (Bayern München–Slavia Praha)",
-     "cuota": 1.75,
-     "p": 0.565,
+     "cuota": 1.7,
+     "p": 0.573,
      "dato": "marcan los dos en el 70% y el 50% de sus partidos",
-     "nota": 0.565,
+     "nota": 0.573,
      "partido": "Bayern München–Slavia Praha",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2409,8 +2006,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 52.77,
-   "prob": 0.04
+   "cuota": 47.84,
+   "prob": 0.036
   },
   {
    "clave": "todo-2026-12-09",
