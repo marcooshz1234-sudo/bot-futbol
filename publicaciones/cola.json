@@ -5335,10 +5335,10 @@
     "redes": {
       "instagram_reel": null,
       "instagram_story": null,
-      "facebook": null
+      "facebook": null,
+      "threads": "18058538738812549"
     },
     "errores_redes": {
-      "threads": "400: An unknown error occurred",
       "instagram": "contenedor ERROR: ERROR"
     }
   }
