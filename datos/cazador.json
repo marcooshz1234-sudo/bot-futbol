@@ -83,7 +83,7 @@
    "justa": 2.09,
    "ev": 0.005,
    "fuente": "las otras casas",
-   "edad_h": 4.6
+   "edad_h": 4.9
   },
   {
    "local": "Giana Erminio",
@@ -94,7 +94,7 @@
    "justa": 2.22,
    "ev": -0.009,
    "fuente": "las otras casas",
-   "edad_h": 4.6
+   "edad_h": 4.9
   },
   {
    "local": "Trento",
@@ -105,11 +105,11 @@
    "justa": 1.86,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 4.6
+   "edad_h": 4.9
   }
  ],
  "ultima": {
-  "hora": "2026-12-06T01:59",
+  "hora": "2026-12-06T02:21",
   "revisadas": 0,
   "mejor": null
  },
