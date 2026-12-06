@@ -127,7 +127,8 @@
   "prensa-1570052-e2edfaf2": "2026-12-06T00:28",
   "prensa-1570052-adb28d2c": "2026-12-06T00:28",
   "bucle-directo-2026120601": "2026-12-06T01:09",
-  "bucle-cuotas_frescas-2026120601": "2026-12-06T01:09"
+  "bucle-cuotas_frescas-2026120601": "2026-12-06T01:09",
+  "prensa-1570475-f8ba4d38": "2026-12-06T01:22"
  },
  "abiertos": [
   {
@@ -135,12 +136,12 @@
    "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)"
   },
   {
-   "clave": "repe-2026-12-06-1550217|Away Player Shots|Enrico Del Prato - 1",
-   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1600-x50, loca-th-1900-x100)"
-  },
-  {
    "clave": "repe-2026-12-06-1570477|Goals Over/Under|Over 1.5",
    "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1400-escudos, loca-th-1600-x50)"
+  },
+  {
+   "clave": "repe-2026-12-06-1550217|Away Player Shots|Enrico Del Prato - 1",
+   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1600-x50, loca-th-1900-x100)"
   },
   {
    "clave": "repe-2026-12-06-1550217|Goals Over/Under - Second Half|Over 1.5",
@@ -155,24 +156,29 @@
    "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000)"
   },
   {
+   "clave": "prensa-1570475-f8ba4d38",
+   "t": "📰 Atletico Madrid–Real Betis: «1-2. Mijnans marca, se lesiona y el PSV gana en el 98 antes de recibir al Atlético Madrid» (www.abc.com.py) · tenemos 5 post(s) de este partido: pick-seguro-4, loca-th-1700-tapados, loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000"
+  },
+  {
    "clave": "prensa-1557506-028e1423",
    "t": "📰 Tottenham–Arsenal: «Nico Paz descarta al Arsenal» (Fichajes.net) · tenemos 3 post(s) de este partido: loca-th-0900-x100, loca-th-1600-x50, loca-th-1700-tapados"
   },
   {
    "clave": "bucle-directo-2026120601",
-   "t": "🔧 El paso «directo» del bot ha fallado 7 veces en la última hora"
-  },
-  {
-   "clave": "bucle-cuotas_frescas-2026120601",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 4 veces en la última hora"
+   "t": "🔧 El paso «directo» del bot ha fallado 4 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-06T01:09",
+ "revisado": "2026-12-06T01:22",
  "historial": [
+  {
+   "hora": "2026-12-06T01:22",
+   "t": "📰 Atletico Madrid–Real Betis: «1-2. Mijnans marca, se lesiona y el PSV gana en el 98 antes de recibir al Atlético Madrid» (www.abc.com.py) · tenemos 5 post(s) de este partido: pick-seguro-4, loca-th-1700-tapados, loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000",
+   "k": "prensa-1570475-f8ba4d38"
+  },
   {
    "hora": "2026-12-06T01:09",
    "t": "🔧 El paso «directo» del bot ha fallado 7 veces en la última hora",
@@ -467,11 +473,6 @@
    "hora": "2026-12-04T23:47",
    "t": "📰 Lille–Auxerre: «El Bayern tira de tercer portero con las bajas de Harry Kane, Jamal Musiala y Joshua Kimmich» (Lente Desportiva) · tenemos 1 post(s) de este partido: ganadores-ligue1",
    "k": "prensa-1552838-HKane"
-  },
-  {
-   "hora": "2026-12-04T22:46",
-   "t": "📰 Monza–Como: «Gasperini reporta molestia en el talón de Malen, a un gol del récord de Van Basten» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-resto",
-   "k": "prensa-1550224-DMalen"
   }
  ]
 }
