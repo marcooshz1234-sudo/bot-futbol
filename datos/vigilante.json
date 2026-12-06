@@ -153,12 +153,12 @@
    "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)"
   },
   {
-   "clave": "repe-2026-12-06-1570477|Goals Over/Under|Over 1.5",
-   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1400-escudos, loca-th-1600-x50)"
-  },
-  {
    "clave": "repe-2026-12-06-1550217|Away Player Shots|Enrico Del Prato - 1",
    "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1600-x50, loca-th-1900-x100)"
+  },
+  {
+   "clave": "repe-2026-12-06-1570477|Goals Over/Under|Over 1.5",
+   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1400-escudos, loca-th-1600-x50)"
   },
   {
    "clave": "repe-2026-12-06-1550217|Goals Over/Under - Second Half|Over 1.5",
@@ -193,7 +193,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-06T23:39",
+ "revisado": "2026-12-06T23:47",
  "historial": [
   {
    "hora": "2026-12-06T23:28",
