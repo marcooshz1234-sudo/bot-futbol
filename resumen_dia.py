@@ -322,8 +322,19 @@ def texto_corto(rp, dia, texto_largo=None):
     if texto_largo and '😤' in texto_largo:
         bloque = texto_largo[texto_largo.index('😤'):].split('\n\n')[0]
         lin += ['', bloque]
+    nota = nota_del_dia(dia)
+    if nota:   # 06/12 (Marcos): un mensaje suyo para ese día (p. ej. pedir perdón tras una mala racha)
+        lin += ['', nota]
     lin += ['', '🔔 Mañana más. Activad las notificaciones 👀']
     return '\n'.join(lin)
+
+
+def nota_del_dia(dia):
+    """06/12: «nota_resumen»: {"AAAA-MM-DD": "texto"} en publicaciones/control.json → va en el resumen de ese día."""
+    try:
+        return ((leer(RAIZ / 'publicaciones' / 'control.json', {}) or {}).get('nota_resumen') or {}).get(dia)
+    except Exception:
+        return None
 
 
 def foto_resumen(rp, dia, destino):
