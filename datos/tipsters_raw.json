@@ -11877,13 +11877,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16705",
-   "fecha": "2026-11-29T04:56",
-   "texto": "23/23 EDICIONES EN NOVIEMBRE ✅",
-   "foto": false,
-   "visto": "2026-11-29T04:58"
-  },
-  {
    "id": "-1001393609245/16704",
    "fecha": "2026-11-29T04:56",
    "texto": "",
@@ -13360,6 +13353,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-06T23:56"
+  },
+  {
+   "id": "-1001393609245/16911",
+   "fecha": "2026-12-07T00:13",
+   "texto": "ÚLTIMOS MINUTOS PARA ENTRAR 🔒",
+   "foto": false,
+   "visto": "2026-12-07T00:20"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -22340,37 +22340,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196827",
-   "fecha": "2026-12-02T12:53",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-02T13:03",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196827.jpg"
-  },
-  {
-   "id": "-1001233274610/196829",
-   "fecha": "2026-12-02T13:06",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-02T13:16"
-  },
-  {
-   "id": "-1001233274610/196831",
-   "fecha": "2026-12-02T13:07",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-02T13:16",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196831.jpg"
-  },
-  {
-   "id": "-1001233274610/196830",
-   "fecha": "2026-12-02T13:07",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-02T13:16",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196830.jpg"
-  },
-  {
    "id": "-1001233274610/196832",
    "fecha": "2026-12-02T13:08",
    "texto": "¡STAKAZO 10 PREMIUM! 🏆\n\n🎯🌏 Dardos - Modus Super Series:\n\n💶 Steve West hace Mas 180s\n\n📃 Volvemos a confiar nuevamente en Steve y sus mas 180s contra Mawson, exactamente igual que ayer y que ya nos pagó...",
@@ -23828,6 +23797,37 @@
    "texto": "¡OTRO STAKAZO NBA ACERTADO! 💰✅\n\n3 triples de Brooks para hacernos ganar otra vez. En NBA literalmente no tengo rival, acertamos todo 😁✅\n\n❗️VAMOS VAMOS VAMOS❗️",
    "foto": false,
    "visto": "2026-12-06T23:56"
+  },
+  {
+   "id": "-1001233274610/197032",
+   "fecha": "2026-12-07T00:17",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-07T00:19",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197032.jpg"
+  },
+  {
+   "id": "-1001233274610/197031",
+   "fecha": "2026-12-07T00:17",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-07T00:20",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197031.jpg"
+  },
+  {
+   "id": "-1001233274610/197033",
+   "fecha": "2026-12-07T00:18",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-07T00:19",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197033.jpg"
+  },
+  {
+   "id": "-1001233274610/197034",
+   "fecha": "2026-12-07T00:19",
+   "texto": "¡OTRO STAKAZO 10 NBA GRATIS! 🏆\n\n🏀🇺🇸 Baloncesto - Estados Unidos, NBA:\n\n💶 Walker Kessler coge 13 o mas rebotes",
+   "foto": false,
+   "visto": "2026-12-07T00:19"
   }
  ],
  "Pick Maestro": [
