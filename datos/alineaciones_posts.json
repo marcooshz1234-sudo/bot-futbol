@@ -1,8 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-25-pick-claude-5|1635703|Away Player Shots|Paulo Dybala - 2|D. Malen",
-  "clave|2026-11-25-pick-claude-8|1635703|Total - Away|Over 0.5|D. Malen",
-  "clave|2026-11-25-pick-seguro-2|1635682|Away Player Shots|Joshua Kimmich - 1|M. Olise",
   "clave|2026-11-25-pick-seguro-4|1635703|Home Player Shots|Achraf Hakimi - 2|D. Doué",
   "clave|2026-11-25-pick-seguro-5|1635682|Away Player Shots|Dayot Upamecano - 1|M. Olise",
   "clave|2026-11-26-combi-partido-1636244|1636244|Shots.1x2|Away|Evanilson",
@@ -476,6 +473,8 @@
   "clave|2026-12-05-pick-tip-1|1575241|Match Winner|Home|E. Fernández",
   "clave|2026-12-05-pick-tip-1|1575241|Match Winner|Home|P. Schick",
   "clave|2026-12-05-pick-tip-2|1550224|Match Winner|Away|Luis Milla",
+  "clave|2026-12-06-escalera|1570474|Total - Home|Over 0.5|Robert Navarro",
+  "clave|2026-12-06-ganadores-laliga|1570474|Match Winner|Away|Kylian Mbappé",
   "clave|2026-12-06-ganadores-premier|1557501|Match Winner|Home|H. Armstrong",
   "clave|2026-12-06-ganadores-premier|1557504|Match Winner|Home|Nico González",
   "clave|2026-12-06-ganadores-resto|1550221|Match Winner|Home|S. El Shaarawy",
@@ -486,6 +485,7 @@
   "clave|2026-12-06-loca-th-noche-2100-x100|1575246|Match Winner|Away|J. Ryerson",
   "clave|2026-12-06-loca-th-noche-2200-escudos|1550221|Home Player Shots|Johan Vasquez - 1|S. El Shaarawy",
   "clave|2026-12-06-loca-th-noche-2200-escudos|1550221|To Win Either Half|Home|S. El Shaarawy",
+  "clave|2026-12-06-pick-seguro|1570474|Away Player Shots|Kylian Mbappe - 4|Kylian Mbappé",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -6663,13 +6663,154 @@
    }
   },
   "1570474": {
-   "hora": "2026-12-06T15:42:14.640765+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-06T15:53:10.311829+01:00",
+   "xi": [
+    "Unai Simón",
+    "Hugo Rincón",
+    "Aitor Paredes",
+    "Aymeric Laporte",
+    "Yuri",
+    "Peio Canales",
+    "Beñat Gerenabarrena",
+    "Álex Berenguer",
+    "Oihan Sancet",
+    "Nico Williams",
+    "I. Williams",
+    "T. Courtois",
+    "F. Valverde",
+    "A. Rüdiger",
+    "D. Huijsen",
+    "Marc Cucurella",
+    "E. Camavinga",
+    "A. Tchouaméni",
+    "A. Güler",
+    "J. Bellingham",
+    "Y. Diomande",
+    "Vinícius Júnior"
+   ],
+   "banquillo": [
+    "T. Vizcay",
+    "Yeray",
+    "B. Larrea",
+    "Mikel Jauregizar",
+    "Álvaro Djaló",
+    "Jesús Areso",
+    "J. Louis-Jean",
+    "Robert Navarro",
+    "Álex Padilla",
+    "Beñat Prados",
+    "Alejandro Rego",
+    "Nico Serrano",
+    "Carlos Espí",
+    "D. Dumfries",
+    "T. Alexander-Arnold",
+    "Brahim Díaz",
+    "Álvaro Fernández",
+    "A. Lunin",
+    "Kylian Mbappé",
+    "F. Mendy",
+    "Éder Militão",
+    "Endrick",
+    "Bernardo Silva",
+    "Thiago Pitarch"
+   ],
+   "equipos": {
+    "531": [
+     {
+      "n": "Unai Simón",
+      "pos": "G"
+     },
+     {
+      "n": "Hugo Rincón",
+      "pos": "D"
+     },
+     {
+      "n": "Aitor Paredes",
+      "pos": "D"
+     },
+     {
+      "n": "Aymeric Laporte",
+      "pos": "D"
+     },
+     {
+      "n": "Yuri",
+      "pos": "D"
+     },
+     {
+      "n": "Peio Canales",
+      "pos": "M"
+     },
+     {
+      "n": "Beñat Gerenabarrena",
+      "pos": "M"
+     },
+     {
+      "n": "Álex Berenguer",
+      "pos": "M"
+     },
+     {
+      "n": "Oihan Sancet",
+      "pos": "M"
+     },
+     {
+      "n": "Nico Williams",
+      "pos": "M"
+     },
+     {
+      "n": "I. Williams",
+      "pos": "F"
+     }
+    ],
+    "541": [
+     {
+      "n": "T. Courtois",
+      "pos": "G"
+     },
+     {
+      "n": "F. Valverde",
+      "pos": "D"
+     },
+     {
+      "n": "A. Rüdiger",
+      "pos": "D"
+     },
+     {
+      "n": "D. Huijsen",
+      "pos": "D"
+     },
+     {
+      "n": "Marc Cucurella",
+      "pos": "D"
+     },
+     {
+      "n": "E. Camavinga",
+      "pos": "M"
+     },
+     {
+      "n": "A. Tchouaméni",
+      "pos": "M"
+     },
+     {
+      "n": "A. Güler",
+      "pos": "M"
+     },
+     {
+      "n": "J. Bellingham",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Diomande",
+      "pos": "M"
+     },
+     {
+      "n": "Vinícius Júnior",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1552842": {
-   "hora": "2026-12-06T15:42:14.640765+01:00",
+   "hora": "2026-12-06T15:53:10.311829+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
