@@ -4793,7 +4793,7 @@
       }
     ],
     "picks": {
-      "verde": 0,
+      "verde": 1,
       "rojo": 1,
       "total": 40
     },
