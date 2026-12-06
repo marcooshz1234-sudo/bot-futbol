@@ -127,9 +127,24 @@
   "prensa-1570475-7b5baa6a": "2026-12-06T08:07",
   "regla-cuota-2026-12-07-semana-europa": "2026-12-06T11:34",
   "regla-dia-2026-12-07-semana-europa": "2026-12-06T11:34",
-  "regla-orden-2026-12-07-semana-europa": "2026-12-06T11:34"
+  "regla-orden-2026-12-07-semana-europa": "2026-12-06T11:34",
+  "foto-2026-12-06-pick-extra-valencia": "2026-12-06T14:46",
+  "cuotamov-2026-12-06-loca-th-1900-x100-1570475|To Win Either Half|Away": "2026-12-06T14:46",
+  "cuotamov-2026-12-06-loca-th-1900-x100-1570475|Total - Away|Over 1.5": "2026-12-06T14:46"
  },
  "abiertos": [
+  {
+   "clave": "foto-2026-12-06-pick-extra-valencia",
+   "t": "🖼️ Sale a las 15:00 y su foto no está hecha (o es vieja): Vamos con otro pick, familia 👇"
+  },
+  {
+   "clave": "cuotamov-2026-12-06-loca-th-1900-x100-1570475|To Win Either Half|Away",
+   "t": "📉 Atletico Madrid–Real Betis Away: la cuota ha pasado de 2.62 a 3.25 (+24%) desde que se hizo «💰🚀 COMBI POR 48,31 💰🚀» (19:00). Suele haber una noticia detrás"
+  },
+  {
+   "clave": "cuotamov-2026-12-06-loca-th-1900-x100-1570475|Total - Away|Over 1.5",
+   "t": "📉 Atletico Madrid–Real Betis Over 1.5: la cuota ha pasado de 3.00 a 3.50 (+17%) desde que se hizo «💰🚀 COMBI POR 48,31 💰🚀» (19:00). Suele haber una noticia detrás"
+  },
   {
    "clave": "cuotabaja-2026-12-07-semana-europa",
    "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)"
@@ -175,8 +190,23 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-06T14:36",
+ "revisado": "2026-12-06T14:46",
  "historial": [
+  {
+   "hora": "2026-12-06T14:46",
+   "t": "🖼️ Sale a las 15:00 y su foto no está hecha (o es vieja): Vamos con otro pick, familia 👇",
+   "k": "foto-2026-12-06-pick-extra-valencia"
+  },
+  {
+   "hora": "2026-12-06T14:46",
+   "t": "📉 Atletico Madrid–Real Betis Away: la cuota ha pasado de 2.62 a 3.25 (+24%) desde que se hizo «💰🚀 COMBI POR 48,31 💰🚀» (19:00). Suele haber una noticia detrás",
+   "k": "cuotamov-2026-12-06-loca-th-1900-x100-1570475|To Win Either Half|Away"
+  },
+  {
+   "hora": "2026-12-06T14:46",
+   "t": "📉 Atletico Madrid–Real Betis Over 1.5: la cuota ha pasado de 3.00 a 3.50 (+17%) desde que se hizo «💰🚀 COMBI POR 48,31 💰🚀» (19:00). Suele haber una noticia detrás",
+   "k": "cuotamov-2026-12-06-loca-th-1900-x100-1570475|Total - Away|Over 1.5"
+  },
   {
    "hora": "2026-12-06T11:34",
    "t": "📏 Regla (cuota): una pata a 1.11 (mínimo 1.20 por pata) · «🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆» (23:30)",
@@ -461,21 +491,6 @@
    "hora": "2026-12-05T00:07",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0400-hora, loca-th-1100-escudos)",
    "k": "repe-2026-12-05-1575240|Both Teams Score|Yes"
-  },
-  {
-   "hora": "2026-12-05T00:07",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, combi-partido-1575244, loca-th-0400-hora)",
-   "k": "repe-2026-12-05-1575244|Away Player Shots|Said El Mala - 3"
-  },
-  {
-   "hora": "2026-12-05T00:07",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-escudos, combi-500, loca-th-0600-tapados)",
-   "k": "repe-2026-12-05-1557499|Double Chance|Home/Draw"
-  },
-  {
-   "hora": "2026-12-05T00:07",
-   "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575241, loca-th-0400-hora, loca-th-0500-x50)",
-   "k": "repe-2026-12-05-1575241|Home Player Shots|Jarell Quansah - 1"
   }
  ]
 }

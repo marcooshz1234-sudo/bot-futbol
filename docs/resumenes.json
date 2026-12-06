@@ -4512,11 +4512,11 @@
     "total": 28,
     "cuentas": {
       "verde": 5,
-      "rojo": 21,
+      "rojo": 23,
       "pendiente": 0,
-      "sin_datos": 2,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 2
+      "sin_resolver": 0
     },
     "combis": [
       {
@@ -4678,13 +4678,13 @@
       {
         "id": "2026-12-06-loca-th-noche-2100-x100",
         "titulo": "🤑 LA CENTENARIA x60,72 🤑",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 60.72
       },
       {
         "id": "2026-12-06-loca-th-noche-2200-escudos",
         "titulo": "💥 COMBI GENOA – TORINO 💥",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 5.05
       }
     ],
@@ -4693,18 +4693,18 @@
       "rojo": 42,
       "total": 82
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 5 DE 26 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 LIGUE 1 - GANADORES\n❌ 🤑 LA CENTENARIA x26,23 🤑 · 26,23\n❌ ⏳ TODO A LAS 15:30 ⏳ · 9,65\n❌ 🧨 COMBI x17,06 🧨 · 17,06\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 10,09\n❌ 💰🚀 LA LOCURA DE x92,30 💰🚀 · 92,30\n❌ ⚡ COMBI MONZA – COMO ⚡ · 6,19\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💥 COMBI CHELSEA – LIVERPOOL 💥 · 13,15\n❌ Anton Kade (FC Augsburg): 3+ tiros · 1,50\n❌ 🪜 Reto escalera · Día 1/7\n❌ Más de 1,5 goles en la 2ª parte del Racing Santander–Deportivo La Coruna · 1,73\n✅ 🔥 COMBI ASTON VILLA – CRYSTAL PALACE 🔥 · 4,63\n✅ Celta Vigo: más de 6,5 remates · 1,67\n✅ Vamos con la combi del sábado familia 🔥\n❌ 🔥 COMBI EINTRACHT FRANKFURT – WERDER BREMEN 🔥 · 6,12\n✅ Gana el Bayer Leverkusen · 1,36\n❌ Gana el Como · 1,45\n❌ Combi de 4 picks\n✅ 💥 COMBI LILLE – AUXERRE 💥 · 4,31\n❌ Jon Aramburu: comete 2+ faltas · 1,44\n❌ 🤝 LA COMBI DE LOS EMPATES 🤝 · 63,84\n❌ 💶 RETO: DE 1€ A 377€ 💶\n❌ 🎯 COMBI DE TIROS · BRENTFORD vs MANCHESTER CITY 🎯 · 3,24\n❔ 🤑 LA CENTENARIA x60,72 🤑 · 60,72 · faltan datos\n❔ 💥 COMBI GENOA – TORINO 💥 · 5,05 · faltan datos\n\n✅ 5 acertadas · ❌ 21 falladas · ⏳ 2 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 5 DE 28 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 LIGUE 1 - GANADORES\n❌ 🤑 LA CENTENARIA x26,23 🤑 · 26,23\n❌ ⏳ TODO A LAS 15:30 ⏳ · 9,65\n❌ 🧨 COMBI x17,06 🧨 · 17,06\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 10,09\n❌ 💰🚀 LA LOCURA DE x92,30 💰🚀 · 92,30\n❌ ⚡ COMBI MONZA – COMO ⚡ · 6,19\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 💥 COMBI CHELSEA – LIVERPOOL 💥 · 13,15\n❌ Anton Kade (FC Augsburg): 3+ tiros · 1,50\n❌ 🪜 Reto escalera · Día 1/7\n❌ Más de 1,5 goles en la 2ª parte del Racing Santander–Deportivo La Coruna · 1,73\n✅ 🔥 COMBI ASTON VILLA – CRYSTAL PALACE 🔥 · 4,63\n✅ Celta Vigo: más de 6,5 remates · 1,67\n✅ Vamos con la combi del sábado familia 🔥\n❌ 🔥 COMBI EINTRACHT FRANKFURT – WERDER BREMEN 🔥 · 6,12\n✅ Gana el Bayer Leverkusen · 1,36\n❌ Gana el Como · 1,45\n❌ Combi de 4 picks\n✅ 💥 COMBI LILLE – AUXERRE 💥 · 4,31\n❌ Jon Aramburu: comete 2+ faltas · 1,44\n❌ 🤝 LA COMBI DE LOS EMPATES 🤝 · 63,84\n❌ 💶 RETO: DE 1€ A 377€ 💶\n❌ 🎯 COMBI DE TIROS · BRENTFORD vs MANCHESTER CITY 🎯 · 3,24\n❌ 🤑 LA CENTENARIA x60,72 🤑 · 60,72\n❌ 💥 COMBI GENOA – TORINO 💥 · 5,05\n\n✅ 5 acertadas · ❌ 23 falladas · ⏳ 0 sin resolver"
   },
   "2026-12-06": {
     "dia": "2026-12-06",
     "total": 13,
     "cuentas": {
       "verde": 0,
-      "rojo": 0,
+      "rojo": 1,
       "pendiente": 12,
-      "sin_datos": 1,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 13
+      "sin_resolver": 12
     },
     "combis": [
       {
@@ -4722,7 +4722,7 @@
       {
         "id": "2026-12-06-ganadores-resto",
         "titulo": "🏆 PARTIDOS DE HOY - GANADORES",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -4788,9 +4788,9 @@
     ],
     "picks": {
       "verde": 0,
-      "rojo": 0,
+      "rojo": 1,
       "total": 39
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n❔ 🏆 PARTIDOS DE HOY - GANADORES · faltan datos\n⏳ 🧨 COMBI POR 39,22 🧨 · 39,22 · pendiente\n⏳ 🔥 COMBI EVERTON – FULHAM 🔥 · 3,48 · pendiente\n⏳ Kylian Mbappe (Real Madrid): 4+ tiros · 1,36 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🔥 COMBI ESTAC TROYES – LYON 🔥 · 5,10 · pendiente\n⏳ Más de 1,5 goles en la 2ª parte del Lazio–Atalanta · 1,67 · pendiente\n⏳ ⚡ COMBI RENNES – STADE BRESTOIS 29 ⚡ · 6,79 · pendiente\n⏳ David Hancko: 1+ remate · 1,50 · pendiente\n⏳ Vamos con la combi del domingo familia 🔥 · pendiente\n⏳ 🚨 COMBI GETAFE – VALENCIA 🚨 · 2,65 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 13 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 1 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n⏳ 🧨 COMBI POR 39,22 🧨 · 39,22 · pendiente\n⏳ 🔥 COMBI EVERTON – FULHAM 🔥 · 3,48 · pendiente\n⏳ Kylian Mbappe (Real Madrid): 4+ tiros · 1,36 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🔥 COMBI ESTAC TROYES – LYON 🔥 · 5,10 · pendiente\n⏳ Más de 1,5 goles en la 2ª parte del Lazio–Atalanta · 1,67 · pendiente\n⏳ ⚡ COMBI RENNES – STADE BRESTOIS 29 ⚡ · 6,79 · pendiente\n⏳ David Hancko: 1+ remate · 1,50 · pendiente\n⏳ Vamos con la combi del domingo familia 🔥 · pendiente\n⏳ 🚨 COMBI GETAFE – VALENCIA 🚨 · 2,65 · pendiente\n\n✅ 0 acertadas · ❌ 1 falladas · ⏳ 12 sin resolver"
   }
 }
