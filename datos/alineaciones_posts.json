@@ -1,9 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-26-combi-partido-1636244|1636244|Shots.1x2|Away|Evanilson",
-  "clave|2026-11-26-combi-tres|1636334|Away Player Shots|Artur Serobyan - 2|Sandro Lima",
-  "clave|2026-11-26-estrella-1636252|1636252|Away Player Shots|Orri Steinn Oskarsson - 3|L. Sučić",
-  "clave|2026-11-26-estrella-1636252|1636252|Away Player Shots|Orri Steinn Oskarsson - 3|O. Óskarsson",
   "clave|2026-11-26-estrella-1636255|1636255|To Win Either Half|Away|Afonso Moreira",
   "clave|2026-11-26-estrella-1636255|1636255|Total - Away|Over 1.5|Afonso Moreira",
   "clave|2026-11-26-ganadores-conference|1636381|Match Winner|Home|D. Klaassen",
@@ -477,9 +473,13 @@
   "clave|2026-12-06-ganadores-premier|1557504|Match Winner|Home|Nico González",
   "clave|2026-12-06-ganadores-premier|1557506|Match Winner|Away|V. Gyökeres",
   "clave|2026-12-06-ganadores-resto|1550221|Match Winner|Home|S. El Shaarawy",
+  "clave|2026-12-06-ganadores-resto|1550222|Match Winner|Home|Douglas Luiz",
+  "clave|2026-12-06-ganadores-resto|1550222|Match Winner|Home|R. Kolo Muani",
   "clave|2026-12-06-ganadores-resto|1575246|Match Winner|Away|J. Ryerson",
   "clave|2026-12-06-loca-th-0900-x100|1557501|To Win Either Half|Home|H. Armstrong",
   "clave|2026-12-06-loca-th-0900-x100|1575246|Match Winner|Away|J. Ryerson",
+  "clave|2026-12-06-loca-th-1600-x50|1550222|Total - Home|Over 1.5|Douglas Luiz",
+  "clave|2026-12-06-loca-th-1600-x50|1550222|Total - Home|Over 1.5|R. Kolo Muani",
   "clave|2026-12-06-loca-th-noche-2100-x100|1550221|To Win Either Half|Home|S. El Shaarawy",
   "clave|2026-12-06-loca-th-noche-2100-x100|1575246|Match Winner|Away|J. Ryerson",
   "clave|2026-12-06-loca-th-noche-2200-escudos|1550221|Home Player Shots|Johan Vasquez - 1|S. El Shaarawy",
@@ -7233,13 +7233,152 @@
    }
   },
   "1550222": {
-   "hora": "2026-12-06T17:30:18.486522+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-06T17:41:17.217043+01:00",
+   "xi": [
+    "G. Vicario",
+    "Z. Çelik",
+    "Bremer",
+    "L. Kelly",
+    "P. Kalulu",
+    "A. Cambiaso",
+    "T. Koopmeiners",
+    "Francisco Conceição",
+    "W. McKennie",
+    "Kerim-Sam Alajbegović",
+    "N. Woltemade",
+    "M. Okoye",
+    "J. Abankwah",
+    "C. Kabasele",
+    "O. Solet",
+    "M. Vojvoda",
+    "S. Lovrić",
+    "J. Karlström",
+    "Oier Zarraga",
+    "H. Kamara",
+    "N. Zaniolo",
+    "J. Ekkelenkamp"
+   ],
+   "banquillo": [
+    "Douglas Luiz",
+    "J. Ekhator",
+    "J. Boga",
+    "F. Gatti",
+    "N. González",
+    "J. Lucumí",
+    "Neto",
+    "C. Pinsoglio",
+    "D. Rugani",
+    "P. Sarr",
+    "E. Zhegrova",
+    "J. Arizala",
+    "V. Bayo",
+    "G. Chakvetadze",
+    "Unai Gómez",
+    "L. JovanoviÄ",
+    "L. Miller",
+    "B. Mrozek",
+    "D. Padelli",
+    "M. Palma",
+    "G. Vinciati",
+    "D. Alaba"
+   ],
+   "equipos": {
+    "496": [
+     {
+      "n": "G. Vicario",
+      "pos": "G"
+     },
+     {
+      "n": "Z. Çelik",
+      "pos": "D"
+     },
+     {
+      "n": "Bremer",
+      "pos": "D"
+     },
+     {
+      "n": "L. Kelly",
+      "pos": "D"
+     },
+     {
+      "n": "P. Kalulu",
+      "pos": "D"
+     },
+     {
+      "n": "A. Cambiaso",
+      "pos": "M"
+     },
+     {
+      "n": "T. Koopmeiners",
+      "pos": "M"
+     },
+     {
+      "n": "Francisco Conceição",
+      "pos": "M"
+     },
+     {
+      "n": "W. McKennie",
+      "pos": "M"
+     },
+     {
+      "n": "Kerim-Sam Alajbegović",
+      "pos": "M"
+     },
+     {
+      "n": "N. Woltemade",
+      "pos": "F"
+     }
+    ],
+    "494": [
+     {
+      "n": "M. Okoye",
+      "pos": "G"
+     },
+     {
+      "n": "J. Abankwah",
+      "pos": "D"
+     },
+     {
+      "n": "C. Kabasele",
+      "pos": "D"
+     },
+     {
+      "n": "O. Solet",
+      "pos": "D"
+     },
+     {
+      "n": "M. Vojvoda",
+      "pos": "M"
+     },
+     {
+      "n": "S. Lovrić",
+      "pos": "M"
+     },
+     {
+      "n": "J. Karlström",
+      "pos": "M"
+     },
+     {
+      "n": "Oier Zarraga",
+      "pos": "M"
+     },
+     {
+      "n": "H. Kamara",
+      "pos": "M"
+     },
+     {
+      "n": "N. Zaniolo",
+      "pos": "F"
+     },
+     {
+      "n": "J. Ekkelenkamp",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570477": {
-   "hora": "2026-12-06T17:30:18.486522+01:00",
+   "hora": "2026-12-06T17:41:17.217043+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
