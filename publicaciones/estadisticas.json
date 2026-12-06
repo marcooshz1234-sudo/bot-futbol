@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 17:59",
+ "actualizado": "2026-12-06 18:12",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4467,
-   "hoy": 5,
+   "seguidores": 4466,
+   "hoy": 4,
    "serie": [
     4430,
     4440,
@@ -24,7 +24,7 @@
     4450,
     4458,
     4462,
-    4467
+    4466
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5103,
- "total_hoy": 11,
+ "total": 5102,
+ "total_hoy": 10,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "18:00",
+  "hora": "19:00",
   "dia": "2026-12-06",
-  "titulo": "Combi x466"
+  "titulo": "Combi por 48,31"
  },
  "ayer": {
   "aciertos": 20,
@@ -336,7 +336,7 @@
   },
   "2026-12-06": {
    "instagram": 59,
-   "threads": 4467,
+   "threads": 4466,
    "facebook": 1,
    "telegram": 576
   }
