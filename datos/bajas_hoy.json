@@ -21939,12 +21939,6 @@
     "jugador": "S. Turati",
     "tipo": "Missing Fixture",
     "motivo": "Head Injury"
-   },
-   {
-    "equipo": 488,
-    "jugador": "K. Thorstvedt",
-    "tipo": "Questionable",
-    "motivo": "Inactive"
    }
   ],
   "1570052": [],
@@ -22058,7 +22052,7 @@
   ],
   "1575554": []
  },
- "ultima": "2026-12-06T22:01:44.562399+01:00",
+ "ultima": "2026-12-06T22:36:44.169914+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
