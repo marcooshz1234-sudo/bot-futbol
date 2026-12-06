@@ -23473,7 +23473,7 @@
       1.44,
       1.4,
       1.57,
-      2.1
+      2.0
     ],
     "solo_redes": true,
     "origen": "threads_locas",
@@ -23492,7 +23492,8 @@
     "cuota_bet365": 6.79,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-06T11:35"
   },
   {
     "id": "2026-12-06-pick-seguro-4",
