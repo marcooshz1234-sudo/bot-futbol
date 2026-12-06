@@ -5253,7 +5253,7 @@
   },
   {
     "id": "2026-12-06-verde-auto-2026-12-05-combi-tres",
-    "fecha": "2026-12-06T18:55",
+    "fecha": "2026-12-06T20:25",
     "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Gana el Rayo Vallecano\n✅ Lens ve más de 1,5 tarjetas\n\n📈 Cuota @3,01",
     "foto": "publicaciones/media/2026-12-06-verde-auto-2026-12-05-combi-tres.tarjeta.jpg",
     "origen": "bot",
@@ -5458,5 +5458,17 @@
     "verde_de": "2026-12-06-pick-extra-valencia",
     "enviado": "2026-12-06T20:15",
     "mensaje_id": 770
+  },
+  {
+    "id": "2026-12-06-verde-auto-2026-12-06-loca-th-1400-escudos",
+    "fecha": "2026-12-06T20:44",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Gol en la 2ª parte del Getafe–Valencia\n✅ Valencia o empate\n✅ Más de 1,5 goles en Getafe–Valencia\n\n📈 Cuota @2,65 aprox.",
+    "foto": "publicaciones/media/2026-12-06-verde-auto-2026-12-06-loca-th-1400-escudos.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-06-loca-th-1400-escudos",
+    "solo_redes": true
   }
 ]
