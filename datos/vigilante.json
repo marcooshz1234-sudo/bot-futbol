@@ -128,7 +128,8 @@
   "regla-estrella-2026-12-07-combi-multi": "2026-12-06T15:10",
   "regla-estrella-2026-12-07-combi-loca": "2026-12-06T15:10",
   "prensa-1552839-Pedri": "2026-12-06T15:37",
-  "prohibido-2026-12-06-pick-extra-milan-parma": "2026-12-06T18:51"
+  "prohibido-2026-12-06-pick-extra-milan-parma": "2026-12-06T18:51",
+  "redes-2026-12-07-loca-th-noche-2100-x100-threads": "2026-12-06T21:25"
  },
  "abiertos": [
   {
@@ -136,12 +137,16 @@
    "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)"
   },
   {
-   "clave": "repe-2026-12-06-1570477|Goals Over/Under|Over 1.5",
-   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1400-escudos, loca-th-1600-x50)"
+   "clave": "redes-2026-12-07-loca-th-noche-2100-x100-threads",
+   "t": "⏰ No ha salido en threads (21:00): 💯 LA CENTENARIA x74,38 💯"
   },
   {
    "clave": "repe-2026-12-06-1550217|Away Player Shots|Enrico Del Prato - 1",
    "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1600-x50, loca-th-1900-x100)"
+  },
+  {
+   "clave": "repe-2026-12-06-1570477|Goals Over/Under|Over 1.5",
+   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1400-escudos, loca-th-1600-x50)"
   },
   {
    "clave": "repe-2026-12-06-1550217|Goals Over/Under - Second Half|Over 1.5",
@@ -172,8 +177,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-06T21:14",
+ "revisado": "2026-12-06T21:25",
  "historial": [
+  {
+   "hora": "2026-12-06T21:25",
+   "t": "⏰ No ha salido en threads (21:00): 💯 LA CENTENARIA x74,38 💯",
+   "k": "redes-2026-12-07-loca-th-noche-2100-x100-threads"
+  },
   {
    "hora": "2026-12-06T18:51",
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under|Over 2.5): Vamos con uno bueno para esta noche 🔥",
@@ -468,11 +478,6 @@
    "hora": "2026-12-05T04:35",
    "t": "📰 Monaco–Angers: «Jordan Lefort, en duda para la visita del Angers al Monaco» (Tu Futbolero) · tenemos 2 post(s) de este partido: loca-th-0700-x500, loca-th-1900-reto",
    "k": "prensa-1552840-e5b8a713"
-  },
-  {
-   "hora": "2026-12-05T04:35",
-   "t": "📰 Napoli–Lecce: «De Bruyne no jugará con Napoli ante Lecce y define si va al banquillo» (懂球帝) · tenemos 2 post(s) de este partido: ganadores-resto, loca-th-1900-reto",
-   "k": "prensa-1550225-3a13ebb1"
   }
  ]
 }
