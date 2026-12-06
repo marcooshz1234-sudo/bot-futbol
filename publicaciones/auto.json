@@ -23695,12 +23695,12 @@
       1.8,
       2.0,
       1.8,
-      2.0,
-      2.75,
-      2.0,
-      2.25,
+      1.91,
+      3.0,
+      2.1,
+      2.3,
       1.83,
-      2.3
+      2.5
     ],
     "solo_en": [
       "threads"
@@ -23711,7 +23711,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-06T16:32"
   },
   {
     "id": "2026-12-06-loca-th-1900-x100",
