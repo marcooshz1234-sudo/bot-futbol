@@ -5242,7 +5242,14 @@
     "resultado": "verde",
     "verde_de": "2026-12-05-pick-seguro-4",
     "enviado": "2026-12-06T01:33",
-    "mensaje_id": 759
+    "mensaje_id": 759,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-06-verde-auto-2026-12-05-combi-tres",
@@ -5254,7 +5261,14 @@
     "facebook": "foto",
     "resultado": "verde",
     "verde_de": "2026-12-05-combi-tres",
-    "solo_redes": true
+    "solo_redes": true,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-05-balance-auto",
@@ -5269,6 +5283,13 @@
       "telegram"
     ],
     "enviado": "2026-12-06T01:24",
-    "mensaje_id": 758
+    "mensaje_id": 758,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
