@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-06",
- "generado": "2026-12-06T20:08+01:00",
+ "generado": "2026-12-06T20:40+01:00",
  "rango": [
   "2026-12-06",
   "2026-12-09"
@@ -211,95 +211,6 @@
  ],
  "equipos": [
   {
-   "equipo": "Atletico Madrid",
-   "liga": "LaLiga",
-   "partido": "Atletico Madrid–Real Betis",
-   "hora": "2026-12-06T21:00",
-   "logo": "https://media.api-sports.io/football/teams/530.png",
-   "patas": [
-    {
-     "sel": "1570475|Player Fouls Committed|Morten Hjulmand - 1",
-     "texto": "Morten Hjulmand: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,39 por 90' (1-1-1-1-1-3)",
-     "nota": 0.976,
-     "equipo": "Atletico Madrid",
-     "lado": "L",
-     "partido": "Atletico Madrid–Real Betis",
-     "hora": "2026-12-06T21:00"
-    },
-    {
-     "sel": "1570475|Player Fouls Committed|Ademola Lookman - 1",
-     "texto": "Ademola Lookman: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 1,42 por 90' (2-0-2-1-1)",
-     "nota": 0.7792857142857144,
-     "equipo": "Atletico Madrid",
-     "lado": "L",
-     "partido": "Atletico Madrid–Real Betis",
-     "hora": "2026-12-06T21:00"
-    }
-   ],
-   "cuota": 1.96
-  },
-  {
-   "equipo": "Real Betis",
-   "liga": "LaLiga",
-   "partido": "Atletico Madrid–Real Betis",
-   "hora": "2026-12-06T21:00",
-   "logo": "https://media.api-sports.io/football/teams/543.png",
-   "patas": [
-    {
-     "sel": "1570475|Away Player Shots Total|Over 10.5",
-     "texto": "Real Betis: más de 10,5 remates",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "ha superado la línea en 7 de sus últimos 8 (23-11-18-29-6-17-14-25)",
-     "nota": 0.9460000000000001,
-     "lado": "V",
-     "partido": "Atletico Madrid–Real Betis",
-     "hora": "2026-12-06T21:00"
-    },
-    {
-     "sel": "1570475|Total - Away|Over 0.5",
-     "texto": "Real Betis marca",
-     "cuota": 1.53,
-     "p": 0.819,
-     "dato": "marca 1,8 por partido y el rival encaja 0,8",
-     "nota": 0.9393238211559881,
-     "partido": "Atletico Madrid–Real Betis",
-     "hora": "2026-12-06T21:00"
-    },
-    {
-     "sel": "1570475|Away Player Shots|Nelson Deossa - 2",
-     "texto": "Nelson Deossa: 2+ remates",
-     "cuota": 1.67,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,16 por 90' (3-2-1-2-2)",
-     "nota": 0.8684642857142858,
-     "equipo": "Real Betis",
-     "lado": "V",
-     "partido": "Atletico Madrid–Real Betis",
-     "hora": "2026-12-06T21:00"
-    },
-    {
-     "sel": "1570475|Away Player Shots|Pablo Fornals - 1",
-     "texto": "Pablo Fornals: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,13 por 90' (1-6-3-0-1-1)",
-     "nota": 0.864,
-     "equipo": "Real Betis",
-     "lado": "V",
-     "partido": "Atletico Madrid–Real Betis",
-     "hora": "2026-12-06T21:00"
-    }
-   ],
-   "cuota": 6.37
-  },
-  {
    "equipo": "Sevilla",
    "liga": "LaLiga",
    "partido": "Sevilla–Malaga",
@@ -380,37 +291,6 @@
    "cuota": 3.18
   },
   {
-   "equipo": "Parma",
-   "liga": "Serie A",
-   "partido": "AC Milan–Parma",
-   "hora": "2026-12-06T20:45",
-   "logo": "https://media.api-sports.io/football/teams/523.png",
-   "patas": [
-    {
-     "sel": "1550217|Away Corners Over/Under|Over 2.5",
-     "texto": "Parma: más de 2,5 córners",
-     "cuota": 1.67,
-     "p": 0.747,
-     "dato": "Parma saca 3,3 córners y el rival concede 4,5",
-     "nota": 0.8365154366743466,
-     "partido": "AC Milan–Parma",
-     "hora": "2026-12-06T20:45"
-    },
-    {
-     "sel": "1550217|Away Player Shots Total|Over 8.5",
-     "texto": "Parma: más de 8,5 remates",
-     "cuota": 1.73,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (9-25-10-8-6-11-17-14)",
-     "nota": 0.7594999999999998,
-     "lado": "V",
-     "partido": "AC Milan–Parma",
-     "hora": "2026-12-06T20:45"
-    }
-   ],
-   "cuota": 2.89
-  },
-  {
    "equipo": "Venezia",
    "liga": "Serie A",
    "partido": "Venezia–Sassuolo",
@@ -475,38 +355,6 @@
     }
    ],
    "cuota": 2.02
-  },
-  {
-   "equipo": "Nice",
-   "liga": "Ligue 1",
-   "partido": "Marseille–Nice",
-   "hora": "2026-12-06T20:45",
-   "logo": "https://media.api-sports.io/football/teams/84.png",
-   "patas": [
-    {
-     "sel": "1552839|Away Player Shots|Axel Witsel - 1",
-     "texto": "Axel Witsel: 1+ remate",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,09 por 90' (0-2-1-1-1-1)",
-     "nota": 0.9460000000000001,
-     "equipo": "Nice",
-     "lado": "V",
-     "partido": "Marseille–Nice",
-     "hora": "2026-12-06T20:45"
-    },
-    {
-     "sel": "1552839|Away Corners Over/Under|Over 3.5",
-     "texto": "Nice: más de 3,5 córners",
-     "cuota": 1.67,
-     "p": 0.735,
-     "dato": "Nice saca 6,4 córners y el rival concede 3,6",
-     "nota": 0.8146774454293412,
-     "partido": "Marseille–Nice",
-     "hora": "2026-12-06T20:45"
-    }
-   ],
-   "cuota": 2.89
   },
   {
    "equipo": "Sabah FA",
