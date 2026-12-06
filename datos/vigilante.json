@@ -124,7 +124,10 @@
   "bucle-cuotas_frescas-2026120601": "2026-12-06T01:09",
   "prensa-1570475-f8ba4d38": "2026-12-06T01:22",
   "foto-2026-12-06-verde-auto-2026-12-05-pick-seguro-4": "2026-12-06T01:32",
-  "prensa-1570475-7b5baa6a": "2026-12-06T08:07"
+  "prensa-1570475-7b5baa6a": "2026-12-06T08:07",
+  "regla-cuota-2026-12-07-semana-europa": "2026-12-06T11:34",
+  "regla-dia-2026-12-07-semana-europa": "2026-12-06T11:34",
+  "regla-orden-2026-12-07-semana-europa": "2026-12-06T11:34"
  },
  "abiertos": [
   {
@@ -156,12 +159,39 @@
    "t": "📰 Tottenham–Arsenal: «Nico Paz descarta al Arsenal» (Fichajes.net) · tenemos 2 post(s) de este partido: loca-th-1600-x50, loca-th-1700-tapados"
   },
   {
+   "clave": "regla-cuota-2026-12-07-semana-europa",
+   "t": "📏 Regla (cuota): una pata a 1.11 (mínimo 1.20 por pata) · «🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆» (23:30)"
+  },
+  {
+   "clave": "regla-dia-2026-12-07-semana-europa",
+   "t": "📏 Regla (dia): combi con partidos de días distintos (si falla uno, se cae todo) · «🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆» (23:30)"
+  },
+  {
+   "clave": "regla-orden-2026-12-07-semana-europa",
+   "t": "📏 Regla (orden): patas no ordenadas por hora de inicio (02/11) · «🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆» (23:30)"
+  },
+  {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-06T11:23",
+ "revisado": "2026-12-06T11:34",
  "historial": [
+  {
+   "hora": "2026-12-06T11:34",
+   "t": "📏 Regla (cuota): una pata a 1.11 (mínimo 1.20 por pata) · «🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆» (23:30)",
+   "k": "regla-cuota-2026-12-07-semana-europa"
+  },
+  {
+   "hora": "2026-12-06T11:34",
+   "t": "📏 Regla (dia): combi con partidos de días distintos (si falla uno, se cae todo) · «🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆» (23:30)",
+   "k": "regla-dia-2026-12-07-semana-europa"
+  },
+  {
+   "hora": "2026-12-06T11:34",
+   "t": "📏 Regla (orden): patas no ordenadas por hora de inicio (02/11) · «🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆» (23:30)",
+   "k": "regla-orden-2026-12-07-semana-europa"
+  },
   {
    "hora": "2026-12-06T08:07",
    "t": "📰 Atletico Madrid–Real Betis: «Manuel Pellegrini duda que llegue a dirigir al Real Betis en el nuevo Benito Villamarín y respalda a Junior Fi» (Tribuna.com) · tenemos 6 post(s) de este partido: pick-seguro-4, pick-seguro-6, loca-th-1700-tapados, loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000",
@@ -446,21 +476,6 @@
    "hora": "2026-12-05T00:07",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (combi-partido-1575241, loca-th-0400-hora, loca-th-0500-x50)",
    "k": "repe-2026-12-05-1575241|Home Player Shots|Jarell Quansah - 1"
-  },
-  {
-   "hora": "2026-12-05T00:07",
-   "t": "📰 Chelsea–Liverpool: «Ronald Araujo superó el susto físico de una lesión, aunque su titularidad en Liverpool ante Chelsea corre peli» (El Observador) · tenemos 3 post(s) de este partido: ganadores-premier, loca-th-0300-x100, loca-th-1000-escudos",
-   "k": "prensa-1557500-76cd0829"
-  },
-  {
-   "hora": "2026-12-05T00:07",
-   "t": "📰 FC Andorra–Oviedo: «El Oviedo, con cuatro bajas para la visita al Andorra» (Diario AS) · tenemos 1 post(s) de este partido: combi-500",
-   "k": "prensa-1570047-b035e770"
-  },
-  {
-   "hora": "2026-12-05T00:07",
-   "t": "📰 Barcelona–Celta Vigo: «Flick: «La baja de Lamine Yamal no es buena, pero tenemos calidad en el equipo»» (EFE - Agencia de noticias) · tenemos 2 post(s) de este partido: loca-th-0500-x50, loca-th-1900-reto",
-   "k": "prensa-1570476-LamineYamal"
   }
  ]
 }
