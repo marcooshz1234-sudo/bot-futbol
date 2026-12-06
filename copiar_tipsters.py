@@ -107,7 +107,7 @@ def acierto_tipster(nombre):
 
 # 16/11 (Marcos: «la de Tipster Pérez… me gusta mucho»): sus picks se copian siempre (sin nota ni tope de 1,80);
 # solo se frena lo que bet365 ve por debajo del suelo y lo que va a favor de un equipo que no se juega nada
-FAVORITOS = {"tipsterperez"}
+FAVORITOS = {"tipsterperez", "tipsanalistas", "pabloanalista"}   # 06/12: los tres que nombró el 11/11
 
 
 def favorito(nombre):
@@ -293,6 +293,12 @@ def sin_seguir(pk):
     solo: espera el OK de Marcos, porque si sale no tendrá verde automático ni contará en el resumen."""
     if pk.get("partido_id") and not VARIAS.search(pk.get("texto") or ""):
         return {}
+    # 06/12 (Marcos: «lo más importante es copiar para el Telegram las sueltas de los canales potentes, que aciertan
+    # mucho»): de 26 copias desde el 29/11 solo salieron 6; 18 se quedaron esperando su OK, casi todas sueltas de
+    # partidos que el bot no tiene en sus calendarios (Copa, Turquía…). Las SUELTAS de un canal bueno (≥ 70 % o de los
+    # que él nombró) salen solas; su verde va a mano. Los «Crear apuesta» siguen esperando su OK
+    if not VARIAS.search(pk.get("texto") or "") and (tipster_bueno(pk) or favorito(pk.get("tipster"))):
+        return {"sin_seguimiento": True}
     por = ("es un «Crear apuesta» de varias condiciones" if VARIAS.search(pk.get("texto") or "")
            else "no encuentra el partido en sus calendarios")
     return {"requiere_ok": True,
