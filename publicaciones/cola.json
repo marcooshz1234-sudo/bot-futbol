@@ -5253,7 +5253,7 @@
   },
   {
     "id": "2026-12-06-verde-auto-2026-12-05-combi-tres",
-    "fecha": "2026-12-06T01:23",
+    "fecha": "2026-12-06T01:43",
     "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Gana el Rayo Vallecano\n✅ Lens ve más de 1,5 tarjetas\n\n📈 Cuota @3,01",
     "foto": "publicaciones/media/2026-12-06-verde-auto-2026-12-05-combi-tres.tarjeta.jpg",
     "origen": "bot",
@@ -5399,5 +5399,16 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-06-verde-auto-2026-12-06-escalera",
+    "fecha": "2026-12-06T18:44",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Athletic Club marca\n✅ Tottenham marca\n\n📈 Cuota @2,02\n💶 20,00€ → 40,40€",
+    "foto": "publicaciones/media/2026-12-06-verde-auto-2026-12-06-escalera.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-06-escalera"
   }
 ]
