@@ -502,147 +502,6 @@
   "mis|2026-11-05-marcos-crear-goles-120|1636250|Home Player Shots On Target Total|Camilo Duran - 1"
  ],
  "alineaciones": {
-  "1575239": {
-   "hora": "2026-12-04T20:04:20.537300+01:00",
-   "xi": [
-    "S. Ulreich",
-    "S. Boey",
-    "J. Tah",
-    "Kim Min-Jae",
-    "J. Stanišić",
-    "A. Pavlović",
-    "T. Bischof",
-    "M. Olise",
-    "L. Karl",
-    "N. Brown",
-    "N. Codjo-Evora",
-    "N. Noll",
-    "T. Scheller",
-    "F. Götze",
-    "M. Hansen",
-    "L. Curda",
-    "S. Castañeda",
-    "T. Baack",
-    "C. Lippmann",
-    "Ruben Müller",
-    "S. Marino",
-    "D. Zeitler"
-   ],
-   "banquillo": [
-    "Bara Ndiaye",
-    "D. Podar-Stiube",
-    "H. Ito",
-    "L. Díaz",
-    "David Daiber",
-    "M. Cardozo",
-    "T. Binder",
-    "Jannis Bärtl",
-    "B. Assomo",
-    "L. Ulrich",
-    "O. Batista Meier",
-    "M. Hoffmeier",
-    "N. Mohr",
-    "R. Philippe",
-    "M. Pieringer",
-    "M. Schubert",
-    "Jonah Benedict Sticker",
-    "S. Tigges"
-   ],
-   "equipos": {
-    "157": [
-     {
-      "n": "S. Ulreich",
-      "pos": "G"
-     },
-     {
-      "n": "S. Boey",
-      "pos": "D"
-     },
-     {
-      "n": "J. Tah",
-      "pos": "D"
-     },
-     {
-      "n": "Kim Min-Jae",
-      "pos": "D"
-     },
-     {
-      "n": "J. Stanišić",
-      "pos": "D"
-     },
-     {
-      "n": "A. Pavlović",
-      "pos": "M"
-     },
-     {
-      "n": "T. Bischof",
-      "pos": "M"
-     },
-     {
-      "n": "M. Olise",
-      "pos": "M"
-     },
-     {
-      "n": "L. Karl",
-      "pos": "M"
-     },
-     {
-      "n": "N. Brown",
-      "pos": "M"
-     },
-     {
-      "n": "N. Codjo-Evora",
-      "pos": "F"
-     }
-    ],
-    "185": [
-     {
-      "n": "N. Noll",
-      "pos": "G"
-     },
-     {
-      "n": "T. Scheller",
-      "pos": "D"
-     },
-     {
-      "n": "F. Götze",
-      "pos": "D"
-     },
-     {
-      "n": "M. Hansen",
-      "pos": "D"
-     },
-     {
-      "n": "L. Curda",
-      "pos": "M"
-     },
-     {
-      "n": "S. Castañeda",
-      "pos": "M"
-     },
-     {
-      "n": "T. Baack",
-      "pos": "M"
-     },
-     {
-      "n": "C. Lippmann",
-      "pos": "M"
-     },
-     {
-      "n": "Ruben Müller",
-      "pos": "M"
-     },
-     {
-      "n": "S. Marino",
-      "pos": "M"
-     },
-     {
-      "n": "D. Zeitler",
-      "pos": "F"
-     }
-    ]
-   }
-  },
   "1552844": {
    "hora": "2026-12-04T20:29:52.150322+01:00",
    "xi": [
@@ -7375,13 +7234,13 @@
    }
   },
   "1550217": {
-   "hora": "2026-12-06T19:54:33.963668+01:00",
+   "hora": "2026-12-06T20:04:45.907067+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1552839": {
-   "hora": "2026-12-06T19:54:33.963668+01:00",
+   "hora": "2026-12-06T20:04:45.907067+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
