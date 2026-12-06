@@ -5315,5 +5315,31 @@
       "threads": "17938608177147217",
       "instagram": "18130586600313819"
     }
+  },
+  {
+    "id": "2026-12-06-combi-larga-b",
+    "fecha": "2026-12-06T12:32",
+    "texto": "💣 SEGUNDA COMBI LARGA DEL DÍA · 12 PARTIDOS 💣\n\n➡️ 🇪🇸 Celta de Vigo II — BTTS\n➡️ 🇳🇱 Ajax — Win\n➡️ 🇮🇹 Giana Erminio — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle — Win\n➡️ 🇮🇹 Lazio — Over 2.5\n➡️ 🇪🇸 Athletic Club — BTTS\n➡️ 🇵🇹 Estrela — BTTS\n➡️ 🇫🇷 Rennes — Over 2.5\n➡️ 🇩🇪 VfB Stuttgart — X2\n➡️ 🇮🇹 Alcione — X1\n➡️ 🇪🇸 Valencia — X2\n➡️ 🇵🇹 Vitória SC — X2\n\n📈 Cuota @157 aprox.\n💶 10€ → 1.571€\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "texto_threads": "💣 SEGUNDA COMBI LARGA DEL DÍA · 12 PARTIDOS 💣\n\n➡️ 🇪🇸 Celta de Vigo II — BTTS\n➡️ 🇳🇱 Ajax — Win\n➡️ 🇮🇹 Giana Erminio — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle — Win\n➡️ 🇮🇹 Lazio — Over 2.5\n➡️ 🇪🇸 Athletic Club — BTTS\n➡️ 🇵🇹 Estrela — BTTS\n➡️ 🇫🇷 Rennes — Over 2.5\n➡️ 🇩🇪 VfB Stuttgart — X2\n➡️ 🇮🇹 Alcione — X1\n➡️ 🇪🇸 Valencia — X2\n➡️ 🇵🇹 Vitória SC — X2\n\n📈 Cuota @157 aprox.\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "solo_en": [
+      "threads",
+      "instagram"
+    ],
+    "sel": [],
+    "cuotas": [],
+    "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
+    "nota": "patas: 1570050|Both Teams Score|Yes · 1552243|Match Winner|Home · 1608396|Both Teams Score|Yes · 1557504|Match Winner|Home · 1550223|Goals Over/Under|Over 2.5 · 1570474|Both Teams Score|Yes · 1575557|Both Teams Score|Yes · 1552842|Goals Over/Under|Over 2.5 · 1575247|Double Chance|Draw/Away · 1608391|Double Chance|Home/Draw · 1570477|Double Chance|Draw/Away · 1575556|Double Chance|Draw/Away",
+    "redes": {
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    },
+    "errores_redes": {
+      "threads": "400: An unknown error occurred",
+      "instagram": "contenedor ERROR: ERROR"
+    }
   }
 ]
