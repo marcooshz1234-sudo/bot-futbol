@@ -125,7 +125,9 @@
   "prensa-1557501-5d6cae34": "2026-12-06T00:28",
   "prensa-1557506-Wesley": "2026-12-06T00:28",
   "prensa-1570052-e2edfaf2": "2026-12-06T00:28",
-  "prensa-1570052-adb28d2c": "2026-12-06T00:28"
+  "prensa-1570052-adb28d2c": "2026-12-06T00:28",
+  "bucle-directo-2026120601": "2026-12-06T01:09",
+  "bucle-cuotas_frescas-2026120601": "2026-12-06T01:09"
  },
  "abiertos": [
   {
@@ -154,23 +156,33 @@
   },
   {
    "clave": "prensa-1557506-028e1423",
-   "t": "📰 Tottenham–Arsenal: «Nico Paz descarta al Arsenal» (Fichajes.net) · tenemos 4 post(s) de este partido: ganadores-premier, loca-th-0900-x100, loca-th-1600-x50, loca-th-1700-tapados"
+   "t": "📰 Tottenham–Arsenal: «Nico Paz descarta al Arsenal» (Fichajes.net) · tenemos 3 post(s) de este partido: loca-th-0900-x100, loca-th-1600-x50, loca-th-1700-tapados"
   },
   {
-   "clave": "bucle-directo-2026120600",
-   "t": "🔧 El paso «directo» del bot ha fallado 9 veces en la última hora"
+   "clave": "bucle-directo-2026120601",
+   "t": "🔧 El paso «directo» del bot ha fallado 7 veces en la última hora"
   },
   {
-   "clave": "bucle-cuotas_frescas-2026120600",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 6 veces en la última hora"
+   "clave": "bucle-cuotas_frescas-2026120601",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 4 veces en la última hora"
   },
   {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-06T00:58",
+ "revisado": "2026-12-06T01:09",
  "historial": [
+  {
+   "hora": "2026-12-06T01:09",
+   "t": "🔧 El paso «directo» del bot ha fallado 7 veces en la última hora",
+   "k": "bucle-directo-2026120601"
+  },
+  {
+   "hora": "2026-12-06T01:09",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 4 veces en la última hora",
+   "k": "bucle-cuotas_frescas-2026120601"
+  },
   {
    "hora": "2026-12-06T00:28",
    "t": "📰 Everton–Fulham: «Everton también saca boletos: Limache baja al Conce y logra histórica clasificación a Copa Sudamericana» (RedGol) · tenemos 3 post(s) de este partido: ganadores-premier, loca-th-0900-x100, loca-th-1000-escudos",
@@ -460,16 +472,6 @@
    "hora": "2026-12-04T22:46",
    "t": "📰 Monza–Como: «Gasperini reporta molestia en el talón de Malen, a un gol del récord de Van Basten» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-resto",
    "k": "prensa-1550224-DMalen"
-  },
-  {
-   "hora": "2026-12-04T21:24",
-   "t": "📰 SC Freiburg–1899 Hoffenheim: «Nora Scherer renueva con el SC Freiburg pese a su lesión» (Tu Futbolero) · tenemos 2 post(s) de este partido: picks-manana, combi-500",
-   "k": "prensa-1575242-4e36c444"
-  },
-  {
-   "hora": "2026-12-04T20:30",
-   "t": "📰 Stoke City–QPR: «Stoke City-QPR, sábado: Stoke y QPR llegan con tres bajas» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500",
-   "k": "prensa-1563308-cdcd33d4"
   }
  ]
 }
