@@ -5457,7 +5457,14 @@
     "resultado": "verde",
     "verde_de": "2026-12-06-pick-extra-valencia",
     "enviado": "2026-12-06T20:15",
-    "mensaje_id": 770
+    "mensaje_id": 770,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-06-verde-auto-2026-12-06-loca-th-1400-escudos",
@@ -5469,6 +5476,14 @@
     "facebook": "foto",
     "resultado": "verde",
     "verde_de": "2026-12-06-loca-th-1400-escudos",
-    "solo_redes": true
+    "solo_redes": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18038818427850277",
+      "threads_enlace": "18414253639207559"
+    }
   }
 ]
