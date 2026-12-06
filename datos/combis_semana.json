@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-06",
- "generado": "2026-12-06T12:49+01:00",
+ "generado": "2026-12-06T13:19+01:00",
  "rango": [
   "2026-12-06",
   "2026-12-09"
@@ -919,40 +919,6 @@
    "cuota": 4.48
   },
   {
-   "equipo": "Stade Brestois 29",
-   "liga": "Ligue 1",
-   "partido": "Rennes–Stade Brestois 29",
-   "hora": "2026-12-06T17:15",
-   "logo": "https://media.api-sports.io/football/teams/106.png",
-   "patas": [
-    {
-     "sel": "1552842|Away Player Shots|Raphael Le Guen - 1",
-     "texto": "Raphael Le Guen: 1+ remate",
-     "cuota": 1.53,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,80 por 90' (3-2-2-1-1)",
-     "nota": 1.0472,
-     "equipo": "Stade Brestois 29",
-     "lado": "V",
-     "partido": "Rennes–Stade Brestois 29",
-     "hora": "2026-12-06T17:15"
-    },
-    {
-     "sel": "1552842|Away Player Shots|Pathe Mboup - 2",
-     "texto": "Pathe Mboup: 2+ remates",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,95 por 90' (2-3-4-4-3-0)",
-     "nota": 0.864,
-     "equipo": "Stade Brestois 29",
-     "lado": "V",
-     "partido": "Rennes–Stade Brestois 29",
-     "hora": "2026-12-06T17:15"
-    }
-   ],
-   "cuota": 2.2
-  },
-  {
    "equipo": "Nice",
    "liga": "Ligue 1",
    "partido": "Marseille–Nice",
@@ -1839,12 +1805,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/541.png"
     },
     {
-     "sel": "1552842|Away Player Shots|Pathe Mboup - 2",
-     "texto": "Pathe Mboup: 2+ remates",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,95 por 90' (2-3-4-4-3-0)",
-     "nota": 0.864,
+     "sel": "1552842|Away Player Shots|Raphael Le Guen - 1",
+     "texto": "Raphael Le Guen: 1+ remate",
+     "cuota": 1.53,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,80 por 90' (3-2-2-1-1)",
+     "nota": 1.0472,
      "equipo": "Stade Brestois 29",
      "lado": "V",
      "partido": "Rennes–Stade Brestois 29",
@@ -1951,8 +1917,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 402.11,
-   "prob": 0.027
+   "cuota": 427.24,
+   "prob": 0.03
   },
   {
    "clave": "todo-2026-12-06-3",
