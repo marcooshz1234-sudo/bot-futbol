@@ -21949,9 +21949,115 @@
   ],
   "1570052": [],
   "1576551": [],
-  "1565321": []
+  "1565321": [],
+  "1570481": [
+   {
+    "equipo": 536,
+    "jugador": "J. A. Carmona",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Leg"
+   },
+   {
+    "equipo": 536,
+    "jugador": "A. Gonzalez",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 536,
+    "jugador": "Marcao",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 536,
+    "jugador": "M. Sierra",
+    "tipo": "Missing Fixture",
+    "motivo": "Shoulder Injury"
+   },
+   {
+    "equipo": 535,
+    "jugador": "R. Garrido Hierro",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 535,
+    "jugador": "J. Lobete",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 535,
+    "jugador": "A. Ochoa",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 535,
+    "jugador": "C. Dotor",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury"
+   }
+  ],
+  "1550219": [
+   {
+    "equipo": 502,
+    "jugador": "F. Parisi",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 502,
+    "jugador": "M. Pongracic",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 502,
+    "jugador": "R. Sottil",
+    "tipo": "Missing Fixture",
+    "motivo": "Back Injury"
+   },
+   {
+    "equipo": 502,
+    "jugador": "Viery",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 502,
+    "jugador": "D. de Gea",
+    "tipo": "Questionable",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 490,
+    "jugador": "M. Felici",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 490,
+    "jugador": "J. Liteta",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 490,
+    "jugador": "Y. Mina",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 490,
+    "jugador": "R. Kofler",
+    "tipo": "Questionable",
+    "motivo": "Knee Injury"
+   }
+  ]
  },
- "ultima": "2026-12-06T14:29:47.303258+01:00",
+ "ultima": "2026-12-06T15:03:11.311876+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
