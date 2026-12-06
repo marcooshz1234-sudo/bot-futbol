@@ -11869,14 +11869,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16676",
-   "fecha": "2026-11-27T22:58",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-27T23:04",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16676.jpg"
-  },
-  {
    "id": "-1001393609245/16678",
    "fecha": "2026-11-28T08:55",
    "texto": "",
@@ -13354,6 +13346,13 @@
    "foto": true,
    "visto": "2026-12-06T05:13",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16881.jpg"
+  },
+  {
+   "id": "-1001393609245/16884",
+   "fecha": "2026-12-06T05:22",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-06T05:27"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -25473,54 +25472,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/2325",
-   "fecha": "2026-12-03T22:13",
-   "texto": "Dale king mogolico",
-   "foto": true,
-   "visto": "2026-12-03T22:18",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2325.jpg"
-  },
-  {
-   "id": "-1004443249454/2327",
-   "fecha": "2026-12-04T18:19",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/k5KFJ",
-   "foto": true,
-   "visto": "2026-12-04T18:23",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2327.jpg"
-  },
-  {
-   "id": "-1004443249454/2326",
-   "fecha": "2026-12-04T18:19",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-04T18:23",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2326.jpg"
-  },
-  {
-   "id": "-1004443249454/2329",
-   "fecha": "2026-12-04T18:23",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/k5KgV",
-   "foto": true,
-   "visto": "2026-12-04T18:33",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2329.jpg"
-  },
-  {
-   "id": "-1004443249454/2328",
-   "fecha": "2026-12-04T18:23",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-04T18:33",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2328.jpg"
-  },
-  {
-   "id": "-1004443249454/2331",
-   "fecha": "2026-12-04T18:25",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/k5KlC",
-   "foto": true,
-   "visto": "2026-12-04T18:33",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2331.jpg"
-  },
-  {
    "id": "-1004443249454/2330",
    "fecha": "2026-12-04T18:25",
    "texto": "",
@@ -27068,6 +27019,54 @@
    "foto": true,
    "visto": "2026-12-05T22:32",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2525.jpg"
+  },
+  {
+   "id": "-1004443249454/2527",
+   "fecha": "2026-12-06T05:20",
+   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kVF5K",
+   "foto": true,
+   "visto": "2026-12-06T05:27",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2527.jpg"
+  },
+  {
+   "id": "-1004443249454/2526",
+   "fecha": "2026-12-06T05:20",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-06T05:27",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2526.jpg"
+  },
+  {
+   "id": "-1004443249454/2531",
+   "fecha": "2026-12-06T05:21",
+   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kVFKX",
+   "foto": true,
+   "visto": "2026-12-06T05:27",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2531.jpg"
+  },
+  {
+   "id": "-1004443249454/2530",
+   "fecha": "2026-12-06T05:21",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-06T05:27",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2530.jpg"
+  },
+  {
+   "id": "-1004443249454/2529",
+   "fecha": "2026-12-06T05:21",
+   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kVF5t",
+   "foto": true,
+   "visto": "2026-12-06T05:27",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2529.jpg"
+  },
+  {
+   "id": "-1004443249454/2528",
+   "fecha": "2026-12-06T05:21",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-06T05:27",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2528.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
