@@ -5515,5 +5515,30 @@
     "origen": "claude",
     "directo": true,
     "nota": "06/12 23:30 Marcos: «si el contenido de mañana no es bueno, hazlo tú»"
+  },
+  {
+    "id": "2026-12-06-rojo-auto-2026-12-06-pick-seguro-4",
+    "fecha": "2026-12-06T23:23",
+    "texto": "Hoy no ha podido ser ❌\n\n❌ David Hancko: 1+ tiros (Atletico Madrid – Real Betis 5–6)\n\nAquí se marcan también los fallos. Mañana volvemos con todo 💪",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "rojo",
+    "rojo_de": "2026-12-06-pick-seguro-4",
+    "requiere_ok": true,
+    "sin_instagram": true
+  },
+  {
+    "id": "2026-12-06-balance-auto",
+    "fecha": "2026-12-06T23:23",
+    "texto": "📊 RESUMEN DEL DOMINGO 🍀\n\n✅ 2 de 5 picks en verde\n\n😤 Se nos escaparon:\n🔸 Más de 2,5 goles en AC Milan–Parma @1,62 · AC Milan 1–0 Parma\n🔸 Más de 1,5 goles en la 2ª parte del Lazio–Atalanta @1,67 · Lazio 2–2 Atalanta\n🔸 David Hancko: 1+ tiros @1,50 · Atletico Madrid 5–6 Real Betis (0 de 1 tiro)\n\n🙏 Chavales, os pedimos perdón. Llevamos unos días que no son los nuestros y no vale con decir que el fútbol es así. Ya hemos cambiado la forma de elegir los picks: menos relleno, solo datos fuertes y los de jugador solo con la alineación confirmada.\n💪 Tranquilos, que de aquí vamos para arriba y más fuertes que nunca. Gracias por seguir ahí.\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-06-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
