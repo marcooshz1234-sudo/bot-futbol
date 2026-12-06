@@ -5541,6 +5541,13 @@
       "telegram"
     ],
     "enviado": "2026-12-06T23:24",
-    "mensaje_id": 771
+    "mensaje_id": 771,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
