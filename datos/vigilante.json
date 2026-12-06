@@ -130,24 +130,35 @@
   "prensa-1552839-Pedri": "2026-12-06T15:37",
   "prohibido-2026-12-06-pick-extra-milan-parma": "2026-12-06T18:51",
   "redes-2026-12-07-loca-th-noche-2100-x100-threads": "2026-12-06T21:25",
-  "redes-2026-12-07-loca-th-noche-2200-x50-threads": "2026-12-06T22:25"
+  "redes-2026-12-07-loca-th-noche-2200-x50-threads": "2026-12-06T22:25",
+  "prohibido-2026-12-07-pick-extra-fiorentina": "2026-12-06T23:28",
+  "cuotabaja-2026-12-07-escalera": "2026-12-06T23:28",
+  "regla-cuota-2026-12-07-escalera": "2026-12-06T23:28"
  },
  "abiertos": [
   {
+   "clave": "prohibido-2026-12-07-pick-extra-fiorentina",
+   "t": "🚫 Lleva un mercado prohibido (Goals Over/Under|Over 2.5): Vamos con el primero del lunes 👇"
+  },
+  {
    "clave": "redes-2026-12-07-loca-th-noche-2200-x50-threads",
    "t": "⏰ No ha salido en threads (22:00): 🤑 LA DE x54,45 🤑"
+  },
+  {
+   "clave": "cuotabaja-2026-12-07-escalera",
+   "t": "🪫 No saldrá (una pata a 1.10 (mínimo 1.20 por pata)): 🪜 Reto escalera · Día 2/7 (11:00)"
   },
   {
    "clave": "cuotabaja-2026-12-07-semana-europa",
    "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)"
   },
   {
-   "clave": "repe-2026-12-06-1550217|Away Player Shots|Enrico Del Prato - 1",
-   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1600-x50, loca-th-1900-x100)"
-  },
-  {
    "clave": "repe-2026-12-06-1570477|Goals Over/Under|Over 1.5",
    "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1400-escudos, loca-th-1600-x50)"
+  },
+  {
+   "clave": "repe-2026-12-06-1550217|Away Player Shots|Enrico Del Prato - 1",
+   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1600-x50, loca-th-1900-x100)"
   },
   {
    "clave": "repe-2026-12-06-1550217|Goals Over/Under - Second Half|Over 1.5",
@@ -160,6 +171,10 @@
   {
    "clave": "repe-2026-12-06-1552839|To Win Either Half|Away",
    "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000)"
+  },
+  {
+   "clave": "regla-cuota-2026-12-07-escalera",
+   "t": "📏 Regla (cuota): una pata a 1.10 (mínimo 1.20 por pata) · «🪜 Reto escalera · Día 2/7» (11:00)"
   },
   {
    "clave": "regla-cuota-2026-12-07-semana-europa",
@@ -178,8 +193,23 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-06T23:17",
+ "revisado": "2026-12-06T23:28",
  "historial": [
+  {
+   "hora": "2026-12-06T23:28",
+   "t": "🚫 Lleva un mercado prohibido (Goals Over/Under|Over 2.5): Vamos con el primero del lunes 👇",
+   "k": "prohibido-2026-12-07-pick-extra-fiorentina"
+  },
+  {
+   "hora": "2026-12-06T23:28",
+   "t": "🪫 No saldrá (una pata a 1.10 (mínimo 1.20 por pata)): 🪜 Reto escalera · Día 2/7 (11:00)",
+   "k": "cuotabaja-2026-12-07-escalera"
+  },
+  {
+   "hora": "2026-12-06T23:28",
+   "t": "📏 Regla (cuota): una pata a 1.10 (mínimo 1.20 por pata) · «🪜 Reto escalera · Día 2/7» (11:00)",
+   "k": "regla-cuota-2026-12-07-escalera"
+  },
   {
    "hora": "2026-12-06T22:25",
    "t": "⏰ No ha salido en threads (22:00): 🤑 LA DE x54,45 🤑",
@@ -464,21 +494,6 @@
    "hora": "2026-12-05T04:35",
    "t": "🔁 05/12: el mismo pronóstico en 3 posts (escalera, loca-th-1100-escudos, combi-500)",
    "k": "repe-2026-12-05-1575240|Match Winner|Home"
-  },
-  {
-   "hora": "2026-12-05T04:35",
-   "t": "📰 Lens–Le Havre: «José Alberto pasa de rivalidad con el Dépor y lamenta la lesión de Pablo García» (El Desmarque) · tenemos 3 post(s) de este partido: loca-th-0500-x50, combi-tres, pick-seguro-6",
-   "k": "prensa-1552837-AleixGarcía"
-  },
-  {
-   "hora": "2026-12-05T04:35",
-   "t": "📰 Paris FC–Le Mans: «José Alberto pasa de rivalidad con el Dépor y lamenta la lesión de Pablo García» (El Desmarque) · tenemos 2 post(s) de este partido: loca-th-0500-x50, loca-th-0700-x500",
-   "k": "prensa-1552841-AleixGarcía"
-  },
-  {
-   "hora": "2026-12-05T04:35",
-   "t": "📰 FC Augsburg–1. FC Köln: «José Alberto pasa de rivalidad con el Dépor y lamenta la lesión de Pablo García» (El Desmarque) · tenemos 4 post(s) de este partido: loca-th-0600-tapados, loca-th-0700-x500, pick-seguro, combi-partido-1575244",
-   "k": "prensa-1575244-AleixGarcía"
   }
  ]
 }
