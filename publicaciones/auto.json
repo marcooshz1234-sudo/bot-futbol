@@ -25701,5 +25701,356 @@
     "cuotas": [
       1.57
     ]
+  },
+  {
+    "id": "2026-12-07-loca-th-0900-x100",
+    "fecha": "2026-12-07T09:00",
+    "texto": "💰🚀 LA CENTENARIA x118 💰🚀\n\n🇷🇴 Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara 16:00\n👑 Corvinul Hunedoara gana una parte\n🇪🇸 Burgos–Cadiz 16:15\n🚩 +9 córners · ↔️ Ambos marcan\n🇮🇹 Venezia–Sassuolo 18:30\n🦵 Kike Perez comete 2+ faltas\n🇪🇸 Cordoba–Las Palmas 18:30\n🧱 Las Palmas o empate\n🇷🇴 Dinamo Bucuresti–Oţelul 19:00\n↔️ Ambos marcan\n🇵🇹 União de Leiria–Chaves 19:00\n🧱 Chaves o empate\n🇵🇹 Alverca–Moreirense 21:15\n↔️ Ambos marcan\n\n🎯 CUOTA 118 aprox. 💎 10€ → 1.176€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1565325|To Win Either Half|Away",
+      "1570048|Corners Over Under|Over 9",
+      "1570048|Both Teams Score|Yes",
+      "1550226|Player Fouls Committed|Kike Perez - 2",
+      "1570052|Double Chance|Draw/Away",
+      "1565321|Both Teams Score|Yes",
+      "1576551|Double Chance|Draw/Away",
+      "1575554|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.67,
+      1.82,
+      1.83,
+      1.67,
+      2.0,
+      1.83,
+      1.83,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 118.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-07-loca-th-1000-x50",
+    "fecha": "2026-12-07T10:00",
+    "texto": "🧨 LA DE x47,64 🧨\n\n🇪🇸 Burgos–Cadiz 16:15\n💪 Burgos gana una parte · 🥅 Cadiz marca\n🇮🇹 Venezia–Sassuolo 18:30\n🦵 Kike Perez comete 2+ faltas\n🇷🇴 Dinamo Bucuresti–Oţelul 19:00\n🥅 Oţelul marca · 💣 +1,5 goles en la 2ª parte del Dinamo Bucuresti–Oţelul\n🇵🇹 União de Leiria–Chaves 19:00\n🚩 +9 córners\n🇮🇹 Fiorentina–Cagliari 20:45\n🥅 Cagliari marca\n🇵🇹 Alverca–Moreirense 21:15\n💪 Alverca gana una parte\n\n🎯 CUOTA 47,64 aprox. 💎 10€ → 476€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570048|To Win Either Half|Home",
+      "1570048|Total - Away|Over 0.5",
+      "1550226|Player Fouls Committed|Kike Perez - 2",
+      "1565321|Total - Away|Over 0.5",
+      "1565321|Goals Over/Under - Second Half|Over 1.5",
+      "1576551|Corners Over Under|Over 9",
+      "1550219|Total - Away|Over 0.5",
+      "1575554|To Win Either Half|Home"
+    ],
+    "cuotas": [
+      1.53,
+      1.53,
+      1.67,
+      1.62,
+      1.91,
+      1.82,
+      1.5,
+      1.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 47.64,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-07-loca-th-1200-escudos",
+    "fecha": "2026-12-07T12:00",
+    "texto": "⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡\n\n⭐ Sepsi OSK Sfantu Gheorghe vs Corvinul Hunedoara · 16:00\n\n✅ 👑 Corvinul Hunedoara gana una parte\n✅ 📈 +1,5 goles en la 2ª parte del Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara\n✅ 💥 Corvinul Hunedoara marca 2+\n\n🎯 CUOTA 3,89 aprox. 💎 10€ → 38,90€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1565325|To Win Either Half|Away",
+      "1565325|Goals Over/Under - Second Half|Over 1.5",
+      "1565325|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.67,
+      2.1,
+      2.2
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Sepsi OSK Sfantu Gheorghe",
+      "visitante": "Corvinul Hunedoara",
+      "id_l": 2585,
+      "id_v": 20034,
+      "logo_l": "https://media.api-sports.io/football/teams/2585.png",
+      "logo_v": "https://media.api-sports.io/football/teams/20034.png",
+      "fecha": "2026-12-07T16:00",
+      "liga": "Liga I"
+    },
+    "cuota_total": 3.89,
+    "cuota_calculada": true,
+    "cuota_bet365": 3.89,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-07-loca-th-1300-tapados",
+    "fecha": "2026-12-07T13:00",
+    "texto": "🕵️ LA DE LOS TAPADOS 🕵️\n\nHoy vamos con los que nadie ve 👀\n\n🇪🇸 Burgos – Cadiz ➜ 🛡️ Cadiz o empate @1,91\n🇪🇸 Cordoba – Las Palmas ➜ 🛡️ Las Palmas o empate @2,00\n🇵🇹 União de Leiria – Chaves ➜ 🛡️ Chaves o empate @1,83\n🇵🇹 Alverca – Moreirense ➜ 🛡️ Moreirense o empate @1,91\n\n🎯 CUOTA 13,35 💎 · 10€ → 134€\n\n🤫 Si sale esta, nos retiramos 🤫",
+    "sel": [
+      "1570048|Double Chance|Draw/Away",
+      "1570052|Double Chance|Draw/Away",
+      "1576551|Double Chance|Draw/Away",
+      "1575554|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.91,
+      2.0,
+      1.83,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 13.35,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true,
+    "ganadores_img": {
+      "titulo": "LA DE LOS TAPADOS",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/724.png",
+          "nombre": "Cadiz",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/534.png",
+          "nombre": "Las Palmas",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Portugal",
+          "bandera": "🇵🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/223.png",
+          "nombre": "Chaves",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Portugal",
+          "bandera": "🇵🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/215.png",
+          "nombre": "Moreirense",
+          "pick": "O EMPATE",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
+  },
+  {
+    "id": "2026-12-07-loca-th-1400-reto",
+    "fecha": "2026-12-07T14:00",
+    "texto": "💶 RETO: DE 1€ A 49,66€ 💶\n\n🇷🇴 Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara 16:00\n✅ 🔥 +1,5 goles en la 2ª parte del Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara\n🇪🇸 Burgos–Cadiz 16:15\n✅ 🥇 Cadiz gana una parte\n🇪🇸 Cordoba–Las Palmas 18:30\n✅ 🧱 Las Palmas o empate\n🇮🇹 Fiorentina–Cagliari 20:45\n✅ 🧱 Cagliari o empate\n🇵🇹 Alverca–Moreirense 21:15\n✅ 🔥 +1,5 goles en la 2ª parte del Alverca–Moreirense\n\n🎯 CUOTA 49,66 💎 1€ → 49,66€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1565325|Goals Over/Under - Second Half|Over 1.5",
+      "1570048|To Win Either Half|Away",
+      "1570052|Double Chance|Draw/Away",
+      "1550219|Double Chance|Draw/Away",
+      "1575554|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      2.1,
+      2.5,
+      2.0,
+      2.15,
+      2.2
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 49.66,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-07-loca-th-1700-escudos",
+    "fecha": "2026-12-07T17:00",
+    "texto": "⚡ COMBI ALVERCA – MOREIRENSE ⚡\n\n⭐ Alverca vs Moreirense · 21:15\n\n👑 Alverca gana una parte\n🚀 Moreirense marca\n💣 +1,5 goles en la 2ª parte del Alverca–Moreirense\n\n🎯 CUOTA 4,31 aprox. 💎 10€ → 43,10€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575554|To Win Either Half|Home",
+      "1575554|Total - Away|Over 0.5",
+      "1575554|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.5,
+      1.53,
+      2.2
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Alverca",
+      "visitante": "Moreirense",
+      "id_l": 4724,
+      "id_v": 215,
+      "logo_l": "https://media.api-sports.io/football/teams/4724.png",
+      "logo_v": "https://media.api-sports.io/football/teams/215.png",
+      "fecha": "2026-12-07T21:15",
+      "liga": "Primeira Liga"
+    },
+    "cuota_total": 4.31,
+    "cuota_calculada": true,
+    "cuota_bet365": 4.31,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-07-loca-th-1800-x100",
+    "fecha": "2026-12-07T18:00",
+    "texto": "🤑💸 LA CENTENARIA x99,47 🤑💸\n\n🇮🇹 Venezia–Sassuolo 18:30\n🔥 +1,5 goles en la 2ª parte del Venezia–Sassuolo\n🇪🇸 Cordoba–Las Palmas 18:30\n🔥 +1,5 goles en la 2ª parte del Cordoba–Las Palmas\n🇷🇴 Dinamo Bucuresti–Oţelul 19:00\n⚽ Ambos marcan\n🇵🇹 União de Leiria–Chaves 19:00\n⚽ Ambos marcan\n🇪🇸 Sevilla–Malaga 21:00\n⚽ Ambos marcan · 🔥 +1,5 goles en la 2ª parte del Sevilla–Malaga\n🇵🇹 Alverca–Moreirense 21:15\n🌀 +9 córners · 🤝 Moreirense o empate\n\n🎯 CUOTA 99,47 aprox. 💎 10€ → 995€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1550226|Goals Over/Under - Second Half|Over 1.5",
+      "1570052|Goals Over/Under - Second Half|Over 1.5",
+      "1565321|Both Teams Score|Yes",
+      "1576551|Both Teams Score|Yes",
+      "1570481|Both Teams Score|Yes",
+      "1570481|Goals Over/Under - Second Half|Over 1.5",
+      "1575554|Corners Over Under|Over 9",
+      "1575554|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.91,
+      1.67,
+      1.83,
+      1.67,
+      2.0,
+      2.0,
+      1.9,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 99.47,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-07-loca-th-1900-x50",
+    "fecha": "2026-12-07T19:00",
+    "texto": "🎰 LA DE x20,53 🎰\n\n🇮🇹 Fiorentina–Cagliari 20:45\n💥 Cagliari marca · 🥇 Cagliari gana una parte\n🇪🇸 Sevilla–Malaga 21:00\n💥 Malaga marca · ⏱️ +1,5 goles en la 2ª parte del Sevilla–Malaga\n🇵🇹 Alverca–Moreirense 21:15\n🥇 Alverca gana una parte · 💥 Moreirense marca\n\n🎯 CUOTA 20,53 aprox. 💎 10€ → 205€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1550219|Total - Away|Over 0.5",
+      "1550219|To Win Either Half|Away",
+      "1570481|Total - Away|Over 0.5",
+      "1570481|Goals Over/Under - Second Half|Over 1.5",
+      "1575554|To Win Either Half|Home",
+      "1575554|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.5,
+      2.62,
+      1.73,
+      2.0,
+      1.5,
+      1.53
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 20.53,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-07-loca-th-2000-tapados",
+    "fecha": "2026-12-07T20:00",
+    "texto": "🃏 LA DE LOS TAPADOS 🃏\n\nHoy vamos con los que nadie ve 👀\n\n🇮🇹 Fiorentina – Cagliari ➜ ✅ 🛡️ Cagliari o empate @2,15\n🇪🇸 Sevilla – Malaga ➜ ✅ 🛡️ Malaga o empate @2,75\n🇵🇹 Alverca – Moreirense ➜ ✅ 🛡️ Moreirense o empate @1,91\n\n🎯 CUOTA 11,29 💎 · 10€ → 113€\n\n🤫 Si sale esta, nos retiramos 🤫",
+    "sel": [
+      "1550219|Double Chance|Draw/Away",
+      "1570481|Double Chance|Draw/Away",
+      "1575554|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      2.15,
+      2.75,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 11.29,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "ganadores_img": {
+      "titulo": "LA DE LOS TAPADOS",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/490.png",
+          "nombre": "Cagliari",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/535.png",
+          "nombre": "Malaga",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Portugal",
+          "bandera": "🇵🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/215.png",
+          "nombre": "Moreirense",
+          "pick": "O EMPATE",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
   }
 ]

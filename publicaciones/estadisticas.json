@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 23:57",
+ "actualizado": "2026-12-07 00:07",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -16,14 +16,14 @@
   },
   "threads": {
    "seguidores": 4464,
-   "hoy": 2,
+   "hoy": 0,
    "serie": [
-    4430,
     4440,
     4448,
     4450,
     4458,
     4462,
+    4464,
     4464
    ]
   },
@@ -41,30 +41,30 @@
    ]
   },
   "telegram": {
-   "seguidores": 573,
-   "hoy": 3,
+   "seguidores": 572,
+   "hoy": -1,
    "serie": [
-    569,
     574,
     571,
     575,
     573,
     570,
-    573
+    573,
+    572
    ]
   }
  },
- "total": 5097,
- "total_hoy": 5,
+ "total": 5096,
+ "total_hoy": -1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "00:00",
+  "hora": "11:00",
   "dia": "2026-12-07",
-  "titulo": "Partidos de hoy - ganadores"
+  "titulo": "Reto escalera · día 2/7"
  },
  "ayer": {
-  "aciertos": 20,
-  "total": 38
+  "aciertos": 5,
+  "total": 15
  },
  "escalera": {
   "dia": 2,
@@ -339,16 +339,22 @@
    "threads": 4464,
    "facebook": 1,
    "telegram": 573
+  },
+  "2026-12-07": {
+   "instagram": 59,
+   "threads": 4464,
+   "facebook": 1,
+   "telegram": 572
   }
  },
  "tipos_instagram": {
-  "Cuota 3 (reel)": {
-   "posts": 2,
+  "Otros (reel)": {
+   "posts": 42,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Otros (reel)": {
-   "posts": 42,
+  "Cuota 3 (reel)": {
+   "posts": 2,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
