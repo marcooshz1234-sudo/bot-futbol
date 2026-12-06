@@ -23589,13 +23589,13 @@
       "1550217|Away Player Shots|Enrico Del Prato - 1"
     ],
     "cuotas": [
-      1.53,
+      1.57,
       1.73,
       1.53,
-      1.75,
-      1.57,
-      1.5,
-      1.57,
+      1.7,
+      1.62,
+      1.53,
+      1.62,
       1.67
     ],
     "solo_en": [
@@ -23607,7 +23607,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-06T14:35"
   },
   {
     "id": "2026-12-06-pick-seguro-6",
