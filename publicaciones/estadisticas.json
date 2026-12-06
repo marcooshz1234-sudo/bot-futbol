@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 10:50",
+ "actualizado": "2026-12-06 11:02",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,9 +58,9 @@
  "total_hoy": 5,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "11:00",
+  "hora": "12:00",
   "dia": "2026-12-06",
-  "titulo": "Reto escalera · día 1/7"
+  "titulo": "Combi estac troyes – lyon"
  },
  "ayer": {
   "aciertos": 20,
@@ -342,6 +342,11 @@
   }
  },
  "tipos_instagram": {
+  "Escalera (reel)": {
+   "posts": 7,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Cuota 3 (reel)": {
    "posts": 2,
    "likes_media": 0.0,
@@ -354,11 +359,6 @@
   },
   "Combi loca (reel)": {
    "posts": 6,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Escalera (reel)": {
-   "posts": 7,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },

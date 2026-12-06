@@ -4697,14 +4697,14 @@
   },
   "2026-12-06": {
     "dia": "2026-12-06",
-    "total": 6,
+    "total": 7,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 6,
+      "pendiente": 7,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 6
+      "sin_resolver": 7
     },
     "combis": [
       {
@@ -4742,13 +4742,19 @@
         "titulo": "Kylian Mbappe (Real Madrid): 4+ tiros",
         "estado": "pendiente",
         "cuota": 1.36
+      },
+      {
+        "id": "2026-12-06-escalera",
+        "titulo": "🪜 Reto escalera · Día 1/7",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 25
+      "total": 27
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 🧨 COMBI POR 39,22 🧨 · 39,22 · pendiente\n⏳ 🔥 COMBI EVERTON – FULHAM 🔥 · 3,48 · pendiente\n⏳ Kylian Mbappe (Real Madrid): 4+ tiros · 1,36 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 LALIGA - GANADORES · pendiente\n⏳ 🏆 PREMIER LEAGUE - GANADORES · pendiente\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 🧨 COMBI POR 39,22 🧨 · 39,22 · pendiente\n⏳ 🔥 COMBI EVERTON – FULHAM 🔥 · 3,48 · pendiente\n⏳ Kylian Mbappe (Real Madrid): 4+ tiros · 1,36 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 7 sin resolver"
   }
 }

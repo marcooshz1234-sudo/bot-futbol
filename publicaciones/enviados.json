@@ -1173,5 +1173,9 @@
   "2026-12-06-pick-seguro": {
     "enviado": "2026-12-06T10:30",
     "mensaje_id": 761
+  },
+  "2026-12-06-escalera": {
+    "enviado": "2026-12-06T11:00",
+    "mensaje_id": 762
   }
 }
