@@ -83,6 +83,17 @@
    "justa": 1.6,
    "ev": 0.015,
    "fuente": "Pinnacle",
+   "edad_h": 0.4
+  },
+  {
+   "local": "Famalicao",
+   "visitante": "Academico Viseu",
+   "inicio": "2026-12-06T21:30",
+   "texto": "Academico Viseu o empate",
+   "cuota": 1.8,
+   "justa": 1.8,
+   "ev": -0.002,
+   "fuente": "Pinnacle",
    "edad_h": 0.0
   },
   {
@@ -94,7 +105,7 @@
    "justa": 1.92,
    "ev": -0.003,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Alcione",
@@ -105,7 +116,7 @@
    "justa": 2.22,
    "ev": -0.007,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Rio Ave",
@@ -116,11 +127,22 @@
    "justa": 1.65,
    "ev": -0.019,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
+  },
+  {
+   "local": "Famalicao",
+   "visitante": "Academico Viseu",
+   "inicio": "2026-12-06T21:30",
+   "texto": "Ambos marcan en Famalicao–Academico Viseu",
+   "cuota": 1.91,
+   "justa": 1.95,
+   "ev": -0.02,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-06T14:46",
+  "hora": "2026-12-06T15:10",
   "revisadas": 0,
   "mejor": null
  },
