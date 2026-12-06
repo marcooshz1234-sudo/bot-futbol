@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-06",
- "generado": "2026-12-06T13:19+01:00",
+ "generado": "2026-12-06T13:51+01:00",
  "rango": [
   "2026-12-06",
   "2026-12-09"
@@ -336,18 +336,6 @@
      "hora": "2026-12-06T21:00"
     },
     {
-     "sel": "1570475|Home Player Shots|David Hancko - 1",
-     "texto": "David Hancko: 1+ remate",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-1-1-2-0)",
-     "nota": 0.9000000000000001,
-     "equipo": "Atletico Madrid",
-     "lado": "L",
-     "partido": "Atletico Madrid–Real Betis",
-     "hora": "2026-12-06T21:00"
-    },
-    {
      "sel": "1570475|Player Fouls Committed|Ademola Lookman - 1",
      "texto": "Ademola Lookman: comete 1+ falta",
      "cuota": 1.4,
@@ -360,7 +348,7 @@
      "hora": "2026-12-06T21:00"
     }
    ],
-   "cuota": 2.94
+   "cuota": 1.96
   },
   {
    "equipo": "Real Betis",
@@ -1145,21 +1133,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570478|Player Fouls Committed|Asier Osambela - 2",
-     "texto": "Asier Osambela: comete 2+ faltas",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,82 por 90' (3-2-2-3)",
-     "nota": 1.0015999999999998,
-     "equipo": "Osasuna",
-     "lado": "L",
-     "partido": "Osasuna–Elche",
-     "hora": "2026-12-06T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/727.png",
-     "logo_v": "https://media.api-sports.io/football/teams/797.png"
-    },
-    {
      "sel": "1550223|Player Fouls Committed|Gustav Isaksen - 1",
      "texto": "Gustav Isaksen: comete 1+ falta",
      "cuota": 1.53,
@@ -1231,6 +1204,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/165.png"
     },
     {
+     "sel": "1570474|Player Fouls Committed|Dean Huijsen - 1",
+     "texto": "Dean Huijsen: comete 1+ falta",
+     "cuota": 1.57,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
+     "nota": 0.9140000000000001,
+     "equipo": "Real Madrid",
+     "lado": "V",
+     "partido": "Athletic Club–Real Madrid",
+     "hora": "2026-12-06T16:15",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/531.png",
+     "logo_v": "https://media.api-sports.io/football/teams/541.png"
+    },
+    {
      "sel": "1552842|Away Player Shots|Raphael Le Guen - 1",
      "texto": "Raphael Le Guen: 1+ remate",
      "cuota": 1.53,
@@ -1273,14 +1261,12 @@
      "solo_todo": true
     },
     {
-     "sel": "1550222|Player Fouls Committed|Kerim Alajbegovic - 1",
-     "texto": "Kerim Alajbegovic: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,38 por 90' (1-1-2-1)",
-     "nota": 1.04,
-     "equipo": "Juventus",
-     "lado": "L",
+     "sel": "1550222|Total - Away|Over 0.5",
+     "texto": "Udinese marca",
+     "cuota": 1.73,
+     "p": 0.757,
+     "dato": "marca 1,5 por partido y el rival encaja 0,8",
+     "nota": 0.8652112125540329,
      "partido": "Juventus–Udinese",
      "hora": "2026-12-06T18:00",
      "liga": "Serie A",
@@ -1344,26 +1330,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 498.4,
-   "prob": 0.031
+   "cuota": 626.72,
+   "prob": 0.024
   },
   {
    "patas": [
-    {
-     "sel": "1570478|Player Fouls Committed|Asier Osambela - 2",
-     "texto": "Asier Osambela: comete 2+ faltas",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,82 por 90' (3-2-2-3)",
-     "nota": 1.0015999999999998,
-     "equipo": "Osasuna",
-     "lado": "L",
-     "partido": "Osasuna–Elche",
-     "hora": "2026-12-06T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/727.png",
-     "logo_v": "https://media.api-sports.io/football/teams/797.png"
-    },
     {
      "sel": "1550223|Player Fouls Committed|Gustav Isaksen - 1",
      "texto": "Gustav Isaksen: comete 1+ falta",
@@ -1408,6 +1379,21 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/45.png",
      "logo_v": "https://media.api-sports.io/football/teams/36.png"
+    },
+    {
+     "sel": "1575246|Player Fouls Committed|Waldemar Anton - 1",
+     "texto": "Waldemar Anton: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,69 por 90' (3-1-2-2-2-0)",
+     "nota": 0.864,
+     "equipo": "Borussia Dortmund",
+     "lado": "V",
+     "partido": "FC Schalke 04–Borussia Dortmund",
+     "hora": "2026-12-06T15:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/174.png",
+     "logo_v": "https://media.api-sports.io/football/teams/165.png"
     },
     {
      "sel": "1570474|Home Player Shots|Nico Williams - 2",
@@ -1484,7 +1470,7 @@
     }
    ],
    "cuota": 35.71,
-   "prob": 0.248,
+   "prob": 0.226,
    "clave": "dia-2026-12-06-a",
    "titulo": "📅 La del domingo · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -1537,19 +1523,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/499.png"
     },
     {
-     "sel": "1575246|Player Fouls Committed|Waldemar Anton - 1",
-     "texto": "Waldemar Anton: comete 1+ falta",
-     "cuota": 1.44,
+     "sel": "1570474|Player Fouls Committed|Dean Huijsen - 1",
+     "texto": "Dean Huijsen: comete 1+ falta",
+     "cuota": 1.57,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,69 por 90' (3-1-2-2-2-0)",
-     "nota": 0.864,
-     "equipo": "Borussia Dortmund",
+     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
+     "nota": 0.9140000000000001,
+     "equipo": "Real Madrid",
      "lado": "V",
-     "partido": "FC Schalke 04–Borussia Dortmund",
-     "hora": "2026-12-06T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/174.png",
-     "logo_v": "https://media.api-sports.io/football/teams/165.png"
+     "partido": "Athletic Club–Real Madrid",
+     "hora": "2026-12-06T16:15",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/531.png",
+     "logo_v": "https://media.api-sports.io/football/teams/541.png"
     },
     {
      "sel": "1557506|Player Fouls Committed|Mateus Fernandes - 2",
@@ -1624,7 +1610,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 30.22,
+   "cuota": 32.95,
    "prob": 0.075,
    "clave": "dia-2026-12-06-b",
    "titulo": "📅 La del domingo · B",
@@ -1720,19 +1706,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570478|Total - Away|Over 0.5",
-     "texto": "Elche marca",
-     "cuota": 1.5,
-     "p": 0.799,
-     "dato": "marca 1,9 por partido y el rival encaja 0,6",
-     "nota": 0.897993994529248,
-     "partido": "Osasuna–Elche",
-     "hora": "2026-12-06T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/727.png",
-     "logo_v": "https://media.api-sports.io/football/teams/797.png"
-    },
-    {
      "sel": "1557504|Away Player Shots|Jules Ahoka - 1",
      "texto": "Jules Ahoka: 1+ remate",
      "cuota": 1.4,
@@ -1746,21 +1719,6 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/34.png",
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
-    },
-    {
-     "sel": "1550223|Player Fouls Committed|Eljif Elmas - 1",
-     "texto": "Eljif Elmas: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,70 por 90' (2-5-1-0-1-1)",
-     "nota": 0.864,
-     "equipo": "Atalanta",
-     "lado": "V",
-     "partido": "Lazio–Atalanta",
-     "hora": "2026-12-06T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/487.png",
-     "logo_v": "https://media.api-sports.io/football/teams/499.png"
     },
     {
      "sel": "1557501|Away Team Total Cards|Over 1.5",
@@ -1777,6 +1735,34 @@
      "solo_todo": true
     },
     {
+     "sel": "1550223|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Lazio–Atalanta)",
+     "cuota": 1.44,
+     "p": 0.609,
+     "dato": "marcan los dos en el 57% y el 56% de sus partidos",
+     "nota": 0.609,
+     "partido": "Lazio–Atalanta",
+     "hora": "2026-12-06T15:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/487.png",
+     "logo_v": "https://media.api-sports.io/football/teams/499.png",
+     "solo_todo": true
+    },
+    {
+     "sel": "1552845|Home Team Total Cards|Over 1.5",
+     "texto": "Estac Troyes ve 2 o más tarjetas",
+     "cuota": 1.5,
+     "p": 0.596,
+     "dato": "1,9 tarjetas de media para Estac Troyes en este cruce",
+     "nota": 0.596,
+     "partido": "Estac Troyes–Lyon",
+     "hora": "2026-12-06T15:00",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/110.png",
+     "logo_v": "https://media.api-sports.io/football/teams/80.png",
+     "solo_todo": true
+    },
+    {
      "sel": "1575246|ShotOnTarget 1x2|Away",
      "texto": "Borussia Dortmund remata más a puerta",
      "cuota": 1.44,
@@ -1790,14 +1776,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/165.png"
     },
     {
-     "sel": "1570474|Player Fouls Committed|Dean Huijsen - 1",
-     "texto": "Dean Huijsen: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
-     "nota": 0.9140000000000001,
-     "equipo": "Real Madrid",
-     "lado": "V",
+     "sel": "1570474|Player Fouls Committed|Inigo Ruiz de Galarreta - 2",
+     "texto": "Inigo Ruiz de Galarreta: comete 2+ faltas",
+     "cuota": 1.44,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 2,89 por 90' (4-2-0-2-3)",
+     "nota": 0.8025714285714286,
+     "equipo": "Athletic Club",
+     "lado": "L",
      "partido": "Athletic Club–Real Madrid",
      "hora": "2026-12-06T16:15",
      "liga": "LaLiga",
@@ -1848,12 +1834,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/172.png"
     },
     {
-     "sel": "1550222|Total - Away|Over 0.5",
-     "texto": "Udinese marca",
-     "cuota": 1.73,
-     "p": 0.757,
-     "dato": "marca 1,5 por partido y el rival encaja 0,8",
-     "nota": 0.8652112125540329,
+     "sel": "1550222|Player Fouls Committed|Kerim Alajbegovic - 1",
+     "texto": "Kerim Alajbegovic: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 1,38 por 90' (1-1-2-1)",
+     "nota": 1.04,
+     "equipo": "Juventus",
+     "lado": "L",
      "partido": "Juventus–Udinese",
      "hora": "2026-12-06T18:00",
      "liga": "Serie A",
@@ -1902,14 +1890,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/84.png"
     },
     {
-     "sel": "1570475|Player Fouls Committed|Morten Hjulmand - 1",
-     "texto": "Morten Hjulmand: comete 1+ falta",
+     "sel": "1570475|Total - Away|Over 0.5",
+     "texto": "Real Betis marca",
      "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,39 por 90' (1-1-1-1-1-3)",
-     "nota": 0.976,
-     "equipo": "Atletico Madrid",
-     "lado": "L",
+     "p": 0.819,
+     "dato": "marca 1,8 por partido y el rival encaja 0,8",
+     "nota": 0.8720965982805551,
      "partido": "Atletico Madrid–Real Betis",
      "hora": "2026-12-06T21:00",
      "liga": "LaLiga",
@@ -1917,8 +1903,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 427.24,
-   "prob": 0.03
+   "cuota": 339.76,
+   "prob": 0.018
   },
   {
    "clave": "todo-2026-12-06-3",
@@ -1926,19 +1912,6 @@
    "expl": "Una pata de cada partido del domingo 6 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1570478|Goals Over/Under First Half|Over 0.5",
-     "texto": "Gol en la 1ª parte",
-     "cuota": 1.44,
-     "p": 0.702,
-     "dato": "1,2 goles de media en las primeras partes de los dos",
-     "nota": 0.6951006793805937,
-     "partido": "Osasuna–Elche",
-     "hora": "2026-12-06T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/727.png",
-     "logo_v": "https://media.api-sports.io/football/teams/797.png"
-    },
     {
      "sel": "1557501|Player Fouls Committed|Harrison Armstrong - 1",
      "texto": "Harrison Armstrong: comete 1+ falta",
@@ -1983,18 +1956,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/499.png"
     },
     {
-     "sel": "1552845|Home Team Total Cards|Over 1.5",
-     "texto": "Estac Troyes ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.596,
-     "dato": "1,9 tarjetas de media para Estac Troyes en este cruce",
-     "nota": 0.596,
+     "sel": "1552845|Total ShotOnGoal|Over 7.5",
+     "texto": "Más de 7,5 remates a puerta en el partido",
+     "cuota": 1.67,
+     "p": 0.699,
+     "dato": "9,2 remates a puerta de media entre los dos",
+     "nota": 0.7486658575847047,
      "partido": "Estac Troyes–Lyon",
      "hora": "2026-12-06T15:00",
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/110.png",
-     "logo_v": "https://media.api-sports.io/football/teams/80.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/80.png"
     },
     {
      "sel": "1575246|Player Fouls Committed|Waldemar Anton - 1",
@@ -2012,19 +1984,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/165.png"
     },
     {
-     "sel": "1570474|Player Fouls Committed|Inigo Ruiz de Galarreta - 2",
-     "texto": "Inigo Ruiz de Galarreta: comete 2+ faltas",
-     "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,89 por 90' (4-2-0-2-3)",
-     "nota": 0.8025714285714286,
-     "equipo": "Athletic Club",
-     "lado": "L",
+     "sel": "1570474|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Athletic Club–Real Madrid)",
+     "cuota": 1.57,
+     "p": 0.581,
+     "dato": "marcan los dos en el 43% y el 60% de sus partidos",
+     "nota": 0.581,
      "partido": "Athletic Club–Real Madrid",
      "hora": "2026-12-06T16:15",
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/531.png",
-     "logo_v": "https://media.api-sports.io/football/teams/541.png"
+     "logo_v": "https://media.api-sports.io/football/teams/541.png",
+     "solo_todo": true
     },
     {
      "sel": "1552842|Away Player Shots|Raphael Le Guen - 1",
@@ -2114,12 +2085,28 @@
      "logo_v": "https://media.api-sports.io/football/teams/523.png"
     },
     {
-     "sel": "1570475|Total - Away|Over 0.5",
-     "texto": "Real Betis marca",
+     "sel": "1552839|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Marseille–Nice)",
+     "cuota": 1.44,
+     "p": 0.585,
+     "dato": "marcan los dos en el 50% y el 40% de sus partidos",
+     "nota": 0.585,
+     "partido": "Marseille–Nice",
+     "hora": "2026-12-06T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/81.png",
+     "logo_v": "https://media.api-sports.io/football/teams/84.png",
+     "solo_todo": true
+    },
+    {
+     "sel": "1570475|Player Fouls Committed|Morten Hjulmand - 1",
+     "texto": "Morten Hjulmand: comete 1+ falta",
      "cuota": 1.4,
-     "p": 0.819,
-     "dato": "marca 1,8 por partido y el rival encaja 0,8",
-     "nota": 0.8720965982805551,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,39 por 90' (1-1-1-1-1-3)",
+     "nota": 0.976,
+     "equipo": "Atletico Madrid",
+     "lado": "L",
      "partido": "Atletico Madrid–Real Betis",
      "hora": "2026-12-06T21:00",
      "liga": "LaLiga",
@@ -2127,8 +2114,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     }
    ],
-   "cuota": 364.02,
-   "prob": 0.023
+   "cuota": 441.86,
+   "prob": 0.019
   },
   {
    "clave": "todo-2026-12-08",
