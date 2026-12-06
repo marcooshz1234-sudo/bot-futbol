@@ -20843,6 +20843,12 @@
   ],
   "1552247": [
    {
+    "equipo": 210,
+    "jugador": "M. Willemsen",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
     "equipo": 420,
     "jugador": "J. Amofa",
     "tipo": "Missing Fixture",
@@ -20853,6 +20859,18 @@
     "jugador": "S. Vink",
     "tipo": "Missing Fixture",
     "motivo": "Injury"
+   },
+   {
+    "equipo": 420,
+    "jugador": "M. Costarelli",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 420,
+    "jugador": "I. Hamache",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
    }
   ],
   "1608400": [],
@@ -21633,18 +21651,6 @@
     "motivo": "Foot Injury"
    },
    {
-    "equipo": 496,
-    "jugador": "J. Ekhator",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 496,
-    "jugador": "L. Kelly",
-    "tipo": "Questionable",
-    "motivo": "Ankle Injury"
-   },
-   {
     "equipo": 494,
     "jugador": "N. Bertola",
     "tipo": "Missing Fixture",
@@ -21701,6 +21707,12 @@
     "jugador": "C. Uche",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 546,
+    "jugador": "Djene",
+    "tipo": "Questionable",
+    "motivo": "Injury"
    },
    {
     "equipo": 532,
@@ -21866,7 +21878,7 @@
   ],
   "1575558": []
  },
- "ultima": "2026-12-06T08:58:02.727694+01:00",
+ "ultima": "2026-12-06T09:28:24.001519+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

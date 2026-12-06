@@ -97,17 +97,6 @@
    "edad_h": 0.0
   },
   {
-   "local": "Alcione",
-   "visitante": "Pergolettese",
-   "inicio": "2026-12-06T17:30",
-   "texto": "Alcione marca 2 o más",
-   "cuota": 2.2,
-   "justa": 2.22,
-   "ev": -0.007,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
-  },
-  {
    "local": "Giana Erminio",
    "visitante": "Novara",
    "inicio": "2026-12-06T14:30",
@@ -130,17 +119,6 @@
    "edad_h": 0.0
   },
   {
-   "local": "Castellón",
-   "visitante": "Almeria",
-   "inicio": "2026-12-06T16:15",
-   "texto": "Más de 1,5 goles en la 2ª parte del Castellón–Almeria",
-   "cuota": 2.0,
-   "justa": 2.03,
-   "ev": -0.016,
-   "fuente": "las otras casas",
-   "edad_h": 0.3
-  },
-  {
    "local": "Osasuna",
    "visitante": "Elche",
    "inicio": "2026-12-06T14:00",
@@ -153,7 +131,7 @@
   }
  ],
  "ultima": {
-  "hora": "2026-12-06T09:09",
+  "hora": "2026-12-06T09:29",
   "revisadas": 0,
   "mejor": null
  },
