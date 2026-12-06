@@ -11878,13 +11878,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16701",
-   "fecha": "2026-11-29T03:44",
-   "texto": "✅",
-   "foto": false,
-   "visto": "2026-11-29T03:51"
-  },
-  {
    "id": "-1001393609245/16702",
    "fecha": "2026-11-29T03:45",
    "texto": "",
@@ -13361,6 +13354,14 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-06T22:55"
+  },
+  {
+   "id": "-1001393609245/16906",
+   "fecha": "2026-12-06T23:18",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-06T23:19",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16906.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -22341,20 +22342,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196822",
-   "fecha": "2026-12-01T23:47",
-   "texto": "Podéis seguir accediendo a esta ☝️",
-   "foto": false,
-   "visto": "2026-12-01T23:54"
-  },
-  {
-   "id": "-1001233274610/196823",
-   "fecha": "2026-12-02T00:43",
-   "texto": "Volveremos a acertar el Stake 10 NBA otro dia mas? 🤔",
-   "foto": false,
-   "visto": "2026-12-02T00:55"
-  },
-  {
    "id": "-1001233274610/196824",
    "fecha": "2026-12-02T03:39",
    "texto": "6 asistencias al descanso. Muy buena pinta 😁",
@@ -23828,6 +23815,21 @@
    "texto": "🛍️ ¡LA GRAN INVERSIÓN NBA + CUOTÓN 10! (SOLO 1.99 EUROS 💰)\n\nQuiero hacer historia en Telegram haciendo Récord de Ventas. Por solo 1 euro os merece la pena y mucho... 🔥\n\n▪️LA GRAN INVERSIÓN 🏆\n\n▪️CUOTÓN 10 INCLUÍDO 📊\n\n▪️ESTÁN EN TODAS LAS CASAS 🏠\n\nhttps://store.kunfupay.com/cobrich/7f6rGrAQ",
    "foto": false,
    "visto": "2026-12-06T22:55"
+  },
+  {
+   "id": "-1001233274610/197025",
+   "fecha": "2026-12-06T23:11",
+   "texto": "Brooks ✅\n\nYa he publicado la oferta, entrad todos",
+   "foto": false,
+   "visto": "2026-12-06T23:20"
+  },
+  {
+   "id": "-1001233274610/197026",
+   "fecha": "2026-12-06T23:16",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-06T23:20",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197026.jpg"
   }
  ],
  "Pick Maestro": [
