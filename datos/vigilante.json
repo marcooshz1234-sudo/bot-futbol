@@ -140,14 +140,6 @@
  },
  "abiertos": [
   {
-   "clave": "cuotamov-2026-12-06-loca-th-1900-x100-1570475|To Win Either Half|Away",
-   "t": "📉 Atletico Madrid–Real Betis Away: la cuota ha pasado de 2.62 a 3.25 (+24%) desde que se hizo «💰🚀 COMBI POR 48,31 💰🚀» (19:00). Suele haber una noticia detrás"
-  },
-  {
-   "clave": "cuotamov-2026-12-06-loca-th-1900-x100-1570475|Total - Away|Over 1.5",
-   "t": "📉 Atletico Madrid–Real Betis Over 1.5: la cuota ha pasado de 3.00 a 3.50 (+17%) desde que se hizo «💰🚀 COMBI POR 48,31 💰🚀» (19:00). Suele haber una noticia detrás"
-  },
-  {
    "clave": "cuotabaja-2026-12-07-semana-europa",
    "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)"
   },
@@ -176,26 +168,6 @@
    "t": "📰 Tottenham–Arsenal: «Nico Paz descarta al Arsenal» (Fichajes.net) · tenemos 2 post(s) de este partido: loca-th-1600-x50, loca-th-1700-tapados"
   },
   {
-   "clave": "prensa-1550222-Pedri",
-   "t": "📰 Juventus–Udinese: «Pedri y Joao Cancelo también caen lesionados en el Barça: tiempo de baja de los dos futbolistas» (El Desmarque) · tenemos 3 post(s) de este partido: loca-th-1600-x50, pick-seguro-6, loca-th-1700-tapados"
-  },
-  {
-   "clave": "prensa-1550217-Pedri",
-   "t": "📰 AC Milan–Parma: «Pedri y Joao Cancelo también caen lesionados en el Barça: tiempo de baja de los dos futbolistas» (El Desmarque) · tenemos 4 post(s) de este partido: loca-th-1600-x50, loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000"
-  },
-  {
-   "clave": "estrella-2026-12-07-ganadores-resto-AleixGarcía",
-   "t": "⭐ Sevilla–Malaga: «García Plaza adelanta una posible baja importante en el Sevilla y manda un aviso contra el Málaga: \"Si no lo h» (Estadio Deportivo). «🏆 PARTIDOS DE HOY - GANADORES» (00:00) va a favor de ese equipo: te propongo quitarlo"
-  },
-  {
-   "clave": "estrella-2026-12-07-combi-multi-AleixGarcía",
-   "t": "⭐ Sevilla–Malaga: «García Plaza adelanta una posible baja importante en el Sevilla y manda un aviso contra el Málaga: \"Si no lo h» (Estadio Deportivo). «🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x30,28! 🍀» (14:30) va a favor de ese equipo: te propongo quitarlo"
-  },
-  {
-   "clave": "estrella-2026-12-07-combi-loca-AleixGarcía",
-   "t": "⭐ Sevilla–Malaga: «García Plaza adelanta una posible baja importante en el Sevilla y manda un aviso contra el Málaga: \"Si no lo h» (Estadio Deportivo). «Y para los valientes, la loca del lunes 🤪🔥» (16:00) va a favor de ese equipo: te propongo quitarlo"
-  },
-  {
    "clave": "regla-estrella-2026-12-07-combi-multi",
    "t": "📏 Regla (estrella): Match Winner|Home: a ese equipo le falta su estrella · «🔥⚽ COMBILOCAS — ¡COMBI DE 8 PARTIDOS x30,28! 🍀» (14:30)"
   },
@@ -220,7 +192,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-06T15:10",
+ "revisado": "2026-12-06T15:16",
  "historial": [
   {
    "hora": "2026-12-06T15:10",
