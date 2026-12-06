@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 09:49",
+ "actualizado": "2026-12-06 10:01",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,9 +58,9 @@
  "total_hoy": 5,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "10:00",
+  "hora": "10:30",
   "dia": "2026-12-06",
-  "titulo": "Combi everton – fulham"
+  "titulo": "Vamos con otro pick"
  },
  "ayer": {
   "aciertos": 20,
@@ -342,8 +342,13 @@
   }
  },
  "tipos_instagram": {
+  "Cuota 3 (reel)": {
+   "posts": 2,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
-   "posts": 43,
+   "posts": 42,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -359,11 +364,6 @@
   },
   "Combi de partido (reel)": {
    "posts": 3,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Cuota 3 (reel)": {
-   "posts": 1,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   }
