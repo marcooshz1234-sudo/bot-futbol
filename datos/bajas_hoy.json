@@ -21812,6 +21812,12 @@
     "jugador": "I. Losada",
     "tipo": "Missing Fixture",
     "motivo": "Coach's Decision"
+   },
+   {
+    "equipo": 543,
+    "jugador": "J. Morante",
+    "tipo": "Missing Fixture",
+    "motivo": "Coach's Decision"
    }
   ],
   "1550217": [
@@ -21866,7 +21872,7 @@
   ],
   "1575558": []
  },
- "ultima": "2026-12-06T02:44:27.136814+01:00",
+ "ultima": "2026-12-06T03:17:34.351097+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
