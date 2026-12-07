@@ -240,6 +240,7 @@ OTRAS_CASAS = re.compile(r"\bMyMatch\b|\bBet ?Builder\b", re.I)
 
 def limpiar(t):
     t = NOTAS.sub("", t)
+    t = re.sub(r"(?<=\d)\.(?=\d\b)", ",", t)   # 07/12: «Más de 2.5 goles» → 2,5, como en todo el canal
     return re.sub(r"\s+", " ", OTRAS_CASAS.sub("Crear apuesta", t)).strip()
 
 

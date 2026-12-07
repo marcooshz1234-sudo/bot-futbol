@@ -91,6 +91,10 @@ def escudo_club(nombre):
 def fila(pata, partido=None, partido_ok=False):
     """('Gana Suiza (Eslovenia – Suiza)', cuota) → {'nombre': 'Suiza', 'pick': 'GANA', …}."""
     t = re.sub(r"\s*\([^)]*\)\s*", " ", pata).strip()
+    # 07/12 (Marcos: foto de la copia Hibernian–Rangers con «EL PARTIDO» en vez del partido): «… en el partido» es el
+    # partido entero, no un equipo que se llame «el partido»; y la coma decimal como en el texto
+    t = re.sub(r"\s+en (?:el|este) partido$", "", t, flags=re.I)
+    t = re.sub(r"(?<=\d)\.(?=5\b)", ",", t)
     reglas = ((r"^(?:Gana )?(.+?)(?: gana)? por (\d+) o más goles$", lambda m: f"GANA DE {m.group(2)}+"),   # 16/11: hándicap
               (r"^(.+?) gana alguna (?:de las dos )?partes?$", lambda m: "GANA UNA PARTE"),
               (r"^Gana (?:el |la |los |las )?(.+)$", lambda m: "GANA"),
@@ -111,7 +115,8 @@ def fila(pata, partido=None, partido_ok=False):
                          (r"^(?:Partido )?ambos marcan$", lambda m: "AMBOS MARCAN")):
         m = re.match(patron, t, re.I)
         if m:
-            return {"nombre": nom, "pick": pick(m), "pais": None, "bandera": "⚽", "seleccion": False, "escudo": ""}
+            r = {"nombre": nom, "pick": pick(m), "pais": None, "bandera": "⚽", "seleccion": False, "escudo": ""}
+            return con_equipos(r, partido) if partido and " – " in str(partido) else r   # 07/12: con sus 2 escudos
     for patron, pick, n in ((r"^Menos de (\d+[,.]5) (goles|córners|tarjetas) en la 1ª parte del? (.+)$",
                              lambda m: f"-{m.group(1)} {m.group(2).upper()} 1ªP", 3),
                             (r"^Más de (\d+[,.]5) (goles|córners|tarjetas) en la ([12])ª parte del? (.+)$",   # 18/11: también la 2ª
