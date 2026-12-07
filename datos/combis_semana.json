@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-08",
- "generado": "2026-12-08T00:25+01:00",
+ "generado": "2026-12-08T00:56+01:00",
  "rango": [
   "2026-12-08",
   "2026-12-11"
@@ -478,16 +478,6 @@
    "logo": "https://media.api-sports.io/football/teams/13976.png",
    "patas": [
     {
-     "sel": "1635749|Total - Away|Over 0.5",
-     "texto": "Sabah FA marca",
-     "cuota": 1.62,
-     "p": 0.794,
-     "dato": "marca 1,2 por partido y el rival encaja 1,7",
-     "nota": 0.9133988147081821,
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45"
-    },
-    {
      "sel": "1635749|Away Player Shots|Umarali Rakhmonaliev - 1",
      "texto": "Umarali Rakhmonaliev: 1+ remate",
      "cuota": 1.44,
@@ -523,7 +513,7 @@
      "hora": "2026-12-08T18:45"
     }
    ],
-   "cuota": 6.05
+   "cuota": 3.73
   },
   {
    "equipo": "Viking",
