@@ -21888,12 +21888,6 @@
   "1550226": [
    {
     "equipo": 517,
-    "jugador": "T. Correia",
-    "tipo": "Missing Fixture",
-    "motivo": "Thigh Injury"
-   },
-   {
-    "equipo": 517,
     "jugador": "B. Franjic",
     "tipo": "Missing Fixture",
     "motivo": "Shoulder Injury"
@@ -21903,12 +21897,6 @@
     "jugador": "M. Sverko",
     "tipo": "Missing Fixture",
     "motivo": "Hip Injury"
-   },
-   {
-    "equipo": 517,
-    "jugador": "M. Moreno",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
    },
    {
     "equipo": 488,
@@ -22020,12 +22008,6 @@
     "motivo": "Thigh Injury"
    },
    {
-    "equipo": 502,
-    "jugador": "D. de Gea",
-    "tipo": "Questionable",
-    "motivo": "Calf Injury"
-   },
-   {
     "equipo": 490,
     "jugador": "M. Felici",
     "tipo": "Missing Fixture",
@@ -22051,9 +22033,10 @@
    }
   ],
   "1575554": [],
-  "1573656": []
+  "1573656": [],
+  "1573658": []
  },
- "ultima": "2026-12-07T06:33:01.110344+01:00",
+ "ultima": "2026-12-07T07:07:07.052550+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
