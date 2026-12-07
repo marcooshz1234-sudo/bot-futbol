@@ -24103,10 +24103,10 @@
     ],
     "cuotas": [
       2.1,
-      2.5,
+      2.38,
       2.0,
       2.15,
-      2.2
+      2.25
     ],
     "solo_en": [
       "threads"
@@ -24117,7 +24117,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-07T12:31"
   },
   {
     "id": "2026-12-07-combi-multi",
