@@ -17604,16 +17604,16 @@
   "opcion": "Home",
   "tipo": "corners",
   "texto": "União de Leiria hace más córners",
-  "cuota": 1.62,
+  "cuota": 1.57,
   "frecuencia": 0.833,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.032,
-  "movimiento": null,
-  "ventaja": 0.216,
-  "prob_aprendida": 0.597,
+  "valor_mercado": 0.0,
+  "movimiento": -0.031,
+  "ventaja": 0.196,
+  "prob_aprendida": 0.618,
   "acierto": null
  },
  "1570010|Away Corners Over/Under|Over 3.5": {
@@ -17744,10 +17744,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.037,
+  "valor_mercado": 0.014,
   "movimiento": null,
   "ventaja": 0.055,
-  "prob_aprendida": 0.585,
+  "prob_aprendida": 0.606,
   "acierto": null
  },
  "1636409|Both Teams Score|Yes": {
@@ -18122,6 +18122,28 @@
   "movimiento": null,
   "ventaja": 0.201,
   "prob_aprendida": 0.46,
+  "acierto": null
+ },
+ "1635749|Home Team Total Cards|Over 1.5": {
+  "partido_id": 1635749,
+  "fecha": "2026-12-08T18:45",
+  "competicion": "Champions",
+  "local": "Villarreal",
+  "visitante": "Sabah FA",
+  "mercado": "Home Team Total Cards",
+  "opcion": "Over 1.5",
+  "tipo": "tarjetas",
+  "texto": "Villarreal ve más de 1,5 tarjetas",
+  "cuota": 1.67,
+  "frecuencia": 0.789,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": -0.121,
+  "movimiento": null,
+  "ventaja": 0.191,
+  "prob_aprendida": 0.609,
   "acierto": null
  }
 }

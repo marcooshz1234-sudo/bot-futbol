@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07 09:03",
+ "generado": "2026-12-07 11:27",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -20,14 +20,16 @@
      "opcion": "Home",
      "tipo": "corners",
      "texto": "União de Leiria hace más córners",
-     "cuota": 1.62,
+     "cuota": 1.57,
      "frecuencia": 0.833,
-     "ventaja": 0.216,
+     "ventaja": 0.196,
      "detalle": "União de Leiria 5/6 · Chaves 5/6",
-     "valor_mercado": 0.032,
+     "valor_mercado": 0.0,
+     "movimiento": -0.031,
+     "cuota_inicial": 1.62,
      "arbitro": "David Rafael Oliveira da Silva",
      "arbitro_tarjetas": 4.0,
-     "prob_aprendida": 0.597
+     "prob_aprendida": 0.618
     }
    ],
    "mejores_por_partido": [
@@ -42,14 +44,16 @@
      "opcion": "Home",
      "tipo": "corners",
      "texto": "União de Leiria hace más córners",
-     "cuota": 1.62,
+     "cuota": 1.57,
      "frecuencia": 0.833,
-     "ventaja": 0.216,
+     "ventaja": 0.196,
      "detalle": "União de Leiria 5/6 · Chaves 5/6",
-     "valor_mercado": 0.032,
+     "valor_mercado": 0.0,
+     "movimiento": -0.031,
+     "cuota_inicial": 1.62,
      "arbitro": "David Rafael Oliveira da Silva",
      "arbitro_tarjetas": 4.0,
-     "prob_aprendida": 0.597
+     "prob_aprendida": 0.618
     }
    ],
    "combis": {
@@ -106,7 +110,7 @@
        "frecuencia": 0.688,
        "ventaja": 0.188,
        "detalle": "Burgos 6/8 · Cadiz 5/8",
-       "valor_mercado": 0.0,
+       "valor_mercado": -0.01,
        "arbitro": "Daniel Palencia Caballero",
        "arbitro_tarjetas": 7.0,
        "posiciones": [
@@ -132,7 +136,7 @@
        "frecuencia": 0.706,
        "ventaja": 0.182,
        "detalle": "Cordoba (en contra) 7/9 · Las Palmas 5/8",
-       "valor_mercado": 0.011,
+       "valor_mercado": 0.005,
        "movimiento": 0.0,
        "cuota_inicial": 1.91,
        "arbitro": "Gonzalo Romero Freixas",
@@ -154,6 +158,26 @@
   "2026-12-08": {
    "picks": [
     {
+     "partido_id": 1576548,
+     "fecha": "2026-12-08T15:00",
+     "competicion": "Segunda Liga",
+     "liga_id": 95,
+     "local": "Amarante",
+     "visitante": "AVS",
+     "mercado": "Corners 1x2",
+     "opcion": "Home",
+     "tipo": "corners",
+     "texto": "Amarante hace más córners",
+     "cuota": 1.4,
+     "frecuencia": 0.769,
+     "ventaja": 0.055,
+     "detalle": "Amarante 6/8 · AVS 4/5",
+     "valor_mercado": 0.014,
+     "arbitro": "Miguel Andre Monteiro Fonseca",
+     "arbitro_tarjetas": 6.5,
+     "prob_aprendida": 0.606
+    },
+    {
      "partido_id": 1563313,
      "fecha": "2026-12-08T20:45",
      "competicion": "Championship",
@@ -180,28 +204,48 @@
      "prob_aprendida": 0.612
     },
     {
-     "partido_id": 1576548,
-     "fecha": "2026-12-08T15:00",
-     "competicion": "Segunda Liga",
-     "liga_id": 95,
-     "local": "Amarante",
-     "visitante": "AVS",
-     "mercado": "Corners 1x2",
-     "opcion": "Home",
-     "tipo": "corners",
-     "texto": "Amarante hace más córners",
-     "cuota": 1.4,
-     "frecuencia": 0.769,
-     "ventaja": 0.055,
-     "detalle": "Amarante 6/8 · AVS 4/5",
-     "valor_mercado": 0.037,
-     "arbitro": "Miguel Andre Monteiro Fonseca",
-     "arbitro_tarjetas": 6.5,
-     "prob_aprendida": 0.585
+     "partido_id": 1635749,
+     "fecha": "2026-12-08T18:45",
+     "competicion": "Champions",
+     "liga_id": 2,
+     "local": "Villarreal",
+     "visitante": "Sabah FA",
+     "mercado": "Home Team Total Cards",
+     "opcion": "Over 1.5",
+     "tipo": "tarjetas",
+     "texto": "Villarreal ve más de 1,5 tarjetas",
+     "cuota": 1.67,
+     "frecuencia": 0.789,
+     "ventaja": 0.191,
+     "detalle": "Villarreal 8/9 · Sabah FA (en contra) 7/10",
+     "valor_mercado": -0.121,
+     "arbitro": "Irfan Peljto",
+     "arbitro_tarjetas": 4.6,
+     "prob_aprendida": 0.609
     }
    ],
    "mejores_por_partido": [
     {
+     "partido_id": 1576548,
+     "fecha": "2026-12-08T15:00",
+     "competicion": "Segunda Liga",
+     "liga_id": 95,
+     "local": "Amarante",
+     "visitante": "AVS",
+     "mercado": "Corners 1x2",
+     "opcion": "Home",
+     "tipo": "corners",
+     "texto": "Amarante hace más córners",
+     "cuota": 1.4,
+     "frecuencia": 0.769,
+     "ventaja": 0.055,
+     "detalle": "Amarante 6/8 · AVS 4/5",
+     "valor_mercado": 0.014,
+     "arbitro": "Miguel Andre Monteiro Fonseca",
+     "arbitro_tarjetas": 6.5,
+     "prob_aprendida": 0.606
+    },
+    {
      "partido_id": 1563313,
      "fecha": "2026-12-08T20:45",
      "competicion": "Championship",
@@ -228,24 +272,24 @@
      "prob_aprendida": 0.612
     },
     {
-     "partido_id": 1576548,
-     "fecha": "2026-12-08T15:00",
-     "competicion": "Segunda Liga",
-     "liga_id": 95,
-     "local": "Amarante",
-     "visitante": "AVS",
-     "mercado": "Corners 1x2",
-     "opcion": "Home",
-     "tipo": "corners",
-     "texto": "Amarante hace más córners",
-     "cuota": 1.4,
-     "frecuencia": 0.769,
-     "ventaja": 0.055,
-     "detalle": "Amarante 6/8 · AVS 4/5",
-     "valor_mercado": 0.037,
-     "arbitro": "Miguel Andre Monteiro Fonseca",
-     "arbitro_tarjetas": 6.5,
-     "prob_aprendida": 0.585
+     "partido_id": 1635749,
+     "fecha": "2026-12-08T18:45",
+     "competicion": "Champions",
+     "liga_id": 2,
+     "local": "Villarreal",
+     "visitante": "Sabah FA",
+     "mercado": "Home Team Total Cards",
+     "opcion": "Over 1.5",
+     "tipo": "tarjetas",
+     "texto": "Villarreal ve más de 1,5 tarjetas",
+     "cuota": 1.67,
+     "frecuencia": 0.789,
+     "ventaja": 0.191,
+     "detalle": "Villarreal 8/9 · Sabah FA (en contra) 7/10",
+     "valor_mercado": -0.121,
+     "arbitro": "Irfan Peljto",
+     "arbitro_tarjetas": 4.6,
+     "prob_aprendida": 0.609
     }
    ],
    "combis": {
@@ -272,7 +316,7 @@
        "frecuencia": 0.7,
        "ventaja": 0.122,
        "detalle": "West Brom 7/10 · Cardiff (en contra) 7/10",
-       "valor_mercado": 0.075,
+       "valor_mercado": 0.095,
        "arbitro": "Edward Duckworth",
        "arbitro_tarjetas": 3.6,
        "posiciones": [
@@ -282,6 +326,53 @@
        ],
        "contexto": "mejor_abismo_medio",
        "prob_aprendida": 0.578
+      },
+      {
+       "partido_id": 1635749,
+       "fecha": "2026-12-08T18:45",
+       "competicion": "Champions",
+       "liga_id": 2,
+       "local": "Villarreal",
+       "visitante": "Sabah FA",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 4",
+       "tipo": "corners",
+       "texto": "Más de 4 córners en la 1ª parte en Villarreal–Sabah FA",
+       "cuota": 1.95,
+       "frecuencia": 0.789,
+       "ventaja": 0.277,
+       "detalle": "Villarreal 8/9 · Sabah FA 7/10",
+       "valor_mercado": 0.275,
+       "arbitro": "Irfan Peljto",
+       "arbitro_tarjetas": 4.6,
+       "prob_aprendida": 0.537
+      }
+     ],
+     "cuota": 3.37,
+     "titulo": "🚩 MARTES DE CÓRNERS",
+     "tema": "corners"
+    },
+    "liga": {
+     "picks": [
+      {
+       "partido_id": 1635696,
+       "fecha": "2026-12-08T21:00",
+       "competicion": "Champions",
+       "liga_id": 2,
+       "local": "Manchester United",
+       "visitante": "RB Leipzig",
+       "mercado": "Home Team Total Cards",
+       "opcion": "Over 1.5",
+       "tipo": "tarjetas",
+       "texto": "Manchester United ve más de 1,5 tarjetas",
+       "cuota": 2.0,
+       "frecuencia": 0.75,
+       "ventaja": 0.25,
+       "detalle": "Manchester United 7/10 · RB Leipzig (en contra) 8/10",
+       "valor_mercado": 0.235,
+       "arbitro": "Davide Massa",
+       "arbitro_tarjetas": 2.6,
+       "prob_aprendida": 0.564
       },
       {
        "partido_id": 1635618,
@@ -302,14 +393,7 @@
        "arbitro": "Alejandro Hernandez",
        "arbitro_tarjetas": 4.6,
        "prob_aprendida": 0.527
-      }
-     ],
-     "cuota": 3.55,
-     "titulo": "🚩 MARTES DE CÓRNERS",
-     "tema": "corners"
-    },
-    "liga": {
-     "picks": [
+      },
       {
        "partido_id": 1635633,
        "fecha": "2026-12-08T21:00",
@@ -325,7 +409,7 @@
        "frecuencia": 0.667,
        "ventaja": 0.095,
        "detalle": "Bayern München 7/10 · Slavia Praha 3/5",
-       "valor_mercado": 0.012,
+       "valor_mercado": 0.006,
        "movimiento": 0.0,
        "cuota_inicial": 1.75,
        "arbitro": "Goga Kikacheishvili",
@@ -333,49 +417,9 @@
        "prob_xg": 0.664,
        "xg_esperado": 3.39,
        "prob_aprendida": 0.603
-      },
-      {
-       "partido_id": 1635618,
-       "fecha": "2026-12-08T21:00",
-       "competicion": "Champions",
-       "liga_id": 2,
-       "local": "Aston Villa",
-       "visitante": "Paris Saint Germain",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 3.5",
-       "tipo": "corners",
-       "texto": "Aston Villa hace más de 3,5 córners",
-       "cuota": 1.62,
-       "frecuencia": 0.65,
-       "ventaja": 0.033,
-       "detalle": "Aston Villa 7/10 · Paris Saint Germain (en contra) 6/10",
-       "valor_mercado": 0.032,
-       "arbitro": "Alejandro Hernandez",
-       "arbitro_tarjetas": 4.6,
-       "prob_aprendida": 0.578
-      },
-      {
-       "partido_id": 1635699,
-       "fecha": "2026-12-08T21:00",
-       "competicion": "Champions",
-       "liga_id": 2,
-       "local": "Napoli",
-       "visitante": "Club Brugge KV",
-       "mercado": "Double Chance",
-       "opcion": "Draw/Away",
-       "tipo": "resultado",
-       "texto": "Club Brugge KV o empate",
-       "cuota": 2.05,
-       "frecuencia": 0.667,
-       "ventaja": 0.179,
-       "detalle": "Napoli 7/10 · Club Brugge KV 3/5",
-       "valor_mercado": -0.005,
-       "arbitro": "Felix Zwayer",
-       "arbitro_tarjetas": 4.8,
-       "prob_aprendida": 0.524
       }
      ],
-     "cuota": 5.81,
+     "cuota": 7.17,
      "titulo": "⭐ COMBI CHAMPIONS",
      "liga": "Champions"
     },
@@ -428,27 +472,27 @@
        "prob_aprendida": 0.591
       },
       {
-       "partido_id": 1635618,
-       "fecha": "2026-12-08T21:00",
+       "partido_id": 1635749,
+       "fecha": "2026-12-08T18:45",
        "competicion": "Champions",
        "liga_id": 2,
-       "local": "Aston Villa",
-       "visitante": "Paris Saint Germain",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4.5",
+       "local": "Villarreal",
+       "visitante": "Sabah FA",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 9.5",
        "tipo": "corners",
-       "texto": "Más de 4,5 córners en la 1ª parte en Aston Villa–Paris Saint Germain",
-       "cuota": 2.08,
-       "frecuencia": 0.7,
-       "ventaja": 0.219,
-       "detalle": "Aston Villa 7/10 · Paris Saint Germain 7/10",
-       "valor_mercado": 0.04,
-       "arbitro": "Alejandro Hernandez",
+       "texto": "Más de 9,5 córners en Villarreal–Sabah FA",
+       "cuota": 2.0,
+       "frecuencia": 0.789,
+       "ventaja": 0.289,
+       "detalle": "Villarreal 8/9 · Sabah FA 7/10",
+       "valor_mercado": 0.136,
+       "arbitro": "Irfan Peljto",
        "arbitro_tarjetas": 4.6,
-       "prob_aprendida": 0.515
+       "prob_aprendida": 0.518
       }
      ],
-     "cuota": 6.48
+     "cuota": 6.23
     }
    },
    "combis_partido": []
@@ -544,12 +588,14 @@
        "opcion": "Draw/Away",
        "tipo": "resultado",
        "texto": "Lille o empate",
-       "cuota": 2.1,
+       "cuota": 1.95,
        "frecuencia": 0.65,
-       "ventaja": 0.174,
+       "ventaja": 0.137,
        "detalle": "VfB Stuttgart 6/10 · Lille 7/10",
-       "valor_mercado": -0.009,
-       "prob_aprendida": 0.523
+       "valor_mercado": -0.035,
+       "movimiento": -0.071,
+       "cuota_inicial": 2.1,
+       "prob_aprendida": 0.546
       },
       {
        "partido_id": 1635687,
@@ -570,7 +616,7 @@
        "prob_aprendida": 0.51
       }
      ],
-     "cuota": 7.69,
+     "cuota": 7.14,
      "titulo": "⭐ COMBI CHAMPIONS",
      "liga": "Champions"
     },
@@ -610,21 +656,21 @@
        "local": "Lincoln",
        "visitante": "Stoke City",
        "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4.5",
+       "opcion": "Over 4",
        "tipo": "corners",
-       "texto": "Más de 4,5 córners en la 1ª parte en Lincoln–Stoke City",
-       "cuota": 1.98,
+       "texto": "Más de 4 córners en la 1ª parte en Lincoln–Stoke City",
+       "cuota": 1.91,
        "frecuencia": 0.65,
-       "ventaja": 0.145,
+       "ventaja": 0.126,
        "detalle": "Lincoln 7/10 · Stoke City 6/10",
-       "valor_mercado": 0.053,
+       "valor_mercado": 0.273,
        "posiciones": [
         21,
         3,
         24
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.517
+       "prob_aprendida": 0.525
       },
       {
        "partido_id": 1563322,
@@ -641,7 +687,7 @@
        "frecuencia": 0.65,
        "ventaja": 0.094,
        "detalle": "Southampton 6/10 · Burnley 7/10",
-       "valor_mercado": 0.059,
+       "valor_mercado": 0.04,
        "posiciones": [
         5,
         22,
@@ -651,7 +697,7 @@
        "prob_aprendida": 0.516
       }
      ],
-     "cuota": 6.17
+     "cuota": 5.95
     }
    },
    "combis_partido": []

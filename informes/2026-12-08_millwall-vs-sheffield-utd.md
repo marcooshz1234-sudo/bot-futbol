@@ -1,10 +1,10 @@
 # Millwall – Sheffield Utd
 **Championship** · Regular Season - 20 · 08/12/2026 20:45 (hora España) · The Den
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 04:01_
+_Actualizadas: 07/12 11:23_
 
 - **1X2:** 1 **2.50**  ·  X **3.25**  ·  2 **2.80**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.33**  ·  X2 **1.50**
@@ -29,7 +29,7 @@ _Actualizadas: 07/12 04:01_
     - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
-    - 10,5: más **1.95** · menos **1.85**
+    - 10,5: más **1.83** · menos **1.83**
 - **Córners 1X2:** 1 **1.83**  ·  X **8.50**  ·  2 **2.25**
 - **Tarjetas más/menos:**
     - 3,5: más **1.73** · menos **2.00**

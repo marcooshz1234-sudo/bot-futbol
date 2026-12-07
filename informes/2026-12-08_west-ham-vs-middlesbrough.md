@@ -1,10 +1,10 @@
 # West Ham – Middlesbrough
 **Championship** · Regular Season - 20 · 08/12/2026 21:00 (hora España) · London Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 04:01_
+_Actualizadas: 07/12 11:23_
 
 - **1X2:** 1 **2.30**  ·  X **3.60**  ·  2 **2.80**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.57**
@@ -58,6 +58,7 @@ _Actualizadas: 07/12 04:01_
     - 1,5: más **1.50** · menos **2.50**
 - **Away Team Total Cards:**
     - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **2.50** · menos **1.50**
 - **Total ShotOnGoal:**
     - 9,5: más **1.83** · menos **1.83**
 - **ShotOnTarget 1x2:** 1 **1.83**  ·  X **7.50**  ·  2 **2.30**

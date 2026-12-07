@@ -1,16 +1,16 @@
 # Wrexham – Charlton
 **Championship** · Regular Season - 20 · 08/12/2026 20:45 (hora España) · Racecourse Ground
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 04:01_
+_Actualizadas: 07/12 11:23_
 
 - **1X2:** 1 **1.73**  ·  X **3.60**  ·  2 **4.75**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.28**  ·  X2 **2.05**
 - **Ambos marcan:** Sí **1.91**  ·  No **1.80**
 - **Goles más/menos:**
-    - 0,5: más **1.06** · menos **9.50**
+    - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.33** · menos **3.40**
     - 2,5: más **2.00** · menos **1.80**
     - 3,5: más **3.50** · menos **1.30**

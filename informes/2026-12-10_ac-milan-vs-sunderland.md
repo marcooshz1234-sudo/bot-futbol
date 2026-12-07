@@ -1,7 +1,7 @@
 # AC Milan – Sunderland
 **Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
 
 ## Cuotas Bet365
 _Actualizadas: 06/12 21:28_

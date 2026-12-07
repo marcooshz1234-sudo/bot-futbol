@@ -1,10 +1,10 @@
 # Swansea – Bolton
 **Championship** · Regular Season - 20 · 08/12/2026 20:45 (hora España) · Swansea.com Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 04:01_
+_Actualizadas: 07/12 11:23_
 
 - **1X2:** 1 **1.67**  ·  X **4.10**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.22**  ·  X2 **2.15**

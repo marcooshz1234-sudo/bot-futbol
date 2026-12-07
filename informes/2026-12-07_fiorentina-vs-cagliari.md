@@ -1,12 +1,12 @@
 # Fiorentina – Cagliari
 **Serie A** · Regular Season - 14 · 07/12/2026 20:45 (hora España) · Stadio Artemio Franchi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 04:01_
+_Actualizadas: 07/12 11:23_
 
-- **1X2:** 1 **1.67**  ·  X **3.90**  ·  2 **5.00**
+- **1X2:** 1 **1.70**  ·  X **3.80**  ·  2 **4.75**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.15**
 - **Ambos marcan:** Sí **1.70**  ·  No **2.05**
 - **Goles más/menos:**
@@ -128,7 +128,7 @@ _Actualizadas: 07/12 04:01_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Fiorentina:** F. Parisi (baja, Knee Injury - ACL); M. Pongracic (baja, Muscle Injury); R. Sottil (baja, Back Injury); Viery (baja, Thigh Injury); D. de Gea (duda, Calf Injury)
+**Fiorentina:** F. Parisi (baja, Knee Injury - ACL); M. Pongracic (baja, Muscle Injury); R. Sottil (baja, Back Injury); Viery (baja, Thigh Injury)
 **Cagliari:** M. Felici (baja, Knee Injury - ACL); R. Kofler (baja, Knee Injury); J. Liteta (baja, Knee Injury); Y. Mina (baja, Thigh Injury)
 
 ## Enfrentamientos directos recientes

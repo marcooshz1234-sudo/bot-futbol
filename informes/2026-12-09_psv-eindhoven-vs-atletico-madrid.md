@@ -1,13 +1,13 @@
 # PSV Eindhoven – Atletico Madrid
 **Champions League** · League Stage - 6 · 09/12/2026 21:00 (hora España) · Philips Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 04:02_
+_Actualizadas: 07/12 11:23_
 
 - **1X2:** 1 **3.40**  ·  X **3.90**  ·  2 **1.95**
-- **Doble oportunidad:** 1X **1.83**  ·  12 **1.22**  ·  X2 **1.28**
+- **Doble oportunidad:** 1X **1.80**  ·  12 **1.25**  ·  X2 **1.30**
 - **Ambos marcan:** Sí **1.40**  ·  No **2.75**
 - **Goles más/menos:**
     - 1,5: más **1.12** · menos **6.00**
@@ -123,7 +123,8 @@ _Actualizadas: 07/12 04:02_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**PSV Eindhoven:** Mauro Junior (baja, Groin Injury); A. Nagalo (baja, Injury); S. Ouaissa (baja, Muscle Injury); A. Plea (baja, Surgery); J. Schouten (baja, Knee Injury - ACL); S. Mijnans (duda, Injury)
+**PSV Eindhoven:** Mauro Junior (baja, Groin Injury); S. Mijnans (baja, Calf Injury); A. Nagalo (baja, Injury); S. Ouaissa (baja, Muscle Injury); A. Plea (baja, Surgery); J. Schouten (baja, Knee Injury - ACL)
+**Atletico Madrid:** A. Lookman (baja, Knee Injury); A. Sorloth (baja, Calf Injury); G. Simeone (duda, Injury)
 
 ## Enfrentamientos directos recientes
 - 2025-12-09 · UEFA Champions League: PSV Eindhoven 2-3 Atletico Madrid

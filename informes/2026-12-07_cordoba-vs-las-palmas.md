@@ -1,17 +1,17 @@
 # Cordoba – Las Palmas
 **Segunda División** · Regular Season - 17 · 07/12/2026 18:30 (hora España) · Estadio Nuevo Arcángel
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 04:01_
+_Actualizadas: 07/12 11:22_
 
-- **1X2:** 1 **1.75**  ·  X **4.00**  ·  2 **4.10**
+- **1X2:** 1 **1.75**  ·  X **4.00**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.22**  ·  X2 **2.00**
 - **Ambos marcan:** Sí **1.44**  ·  No **2.62**
 - **Goles más/menos:**
     - 1,5: más **1.12** · menos **6.00**
-    - 2,5: más **1.44** · menos **2.70**
+    - 2,5: más **1.48** · menos **2.60**
     - 3,5: más **2.10** · menos **1.67**
     - 4,5: más **3.50** · menos **1.28**
     - 5,5: más **6.50** · menos **1.11**

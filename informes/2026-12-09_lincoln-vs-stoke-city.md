@@ -1,10 +1,10 @@
 # Lincoln – Stoke City
 **Championship** · Regular Season - 20 · 09/12/2026 20:45 (hora España) · LNER stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 04:01_
+_Actualizadas: 07/12 11:23_
 
 - **1X2:** 1 **3.10**  ·  X **3.25**  ·  2 **2.30**
 - **Doble oportunidad:** 1X **1.57**  ·  12 **1.33**  ·  X2 **1.36**
@@ -28,7 +28,7 @@ _Actualizadas: 07/12 04:01_
     - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
 - **Córners más/menos:**
-    - 9,5: más **1.80** · menos **1.91**
+    - 9,5: más **1.80** · menos **2.00**
 - **Córners 1X2:** 1 **2.10**  ·  X **8.00**  ·  2 **1.95**
 - **Tarjetas más/menos:**
     - 4,5: más **1.83** · menos **1.83**

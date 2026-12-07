@@ -1,7 +1,7 @@
 # SC Paderborn 07 – SV Elversberg
 **Bundesliga** · Regular Season - 13 · 12/12/2026 15:30 (hora España) · Home Deluxe Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
 
 ## Cuotas Bet365
 _Actualizadas: 06/12 21:29_

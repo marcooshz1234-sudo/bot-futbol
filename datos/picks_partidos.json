@@ -775,7 +775,7 @@
     {
      "sel": "1570048|Total - Away|Over 0.5",
      "texto": "Cadiz marca",
-     "cuota": 1.53,
+     "cuota": 1.5,
      "prob": 0.48
     }
    ]
@@ -797,6 +797,12 @@
      "texto": "Venezia hace más tiros",
      "cuota": 1.5,
      "prob": 0.58
+    },
+    {
+     "sel": "1550226|Home Team Total Cards|Over 1.5",
+     "texto": "Venezia ve más de 1,5 tarjetas",
+     "cuota": 1.8,
+     "prob": 0.5
     }
    ]
   },
@@ -869,7 +875,7 @@
     {
      "sel": "1576551|Corners 1x2|Home",
      "texto": "União de Leiria hace más córners",
-     "cuota": 1.62,
+     "cuota": 1.57,
      "prob": 0.56
     },
     {
@@ -879,9 +885,15 @@
      "prob": 0.49
     },
     {
+     "sel": "1576551|Corners Over Under|Over 9",
+     "texto": "Más de 9 córners en União de Leiria–Chaves",
+     "cuota": 1.78,
+     "prob": 0.48
+    },
+    {
      "sel": "1576551|Both Teams Score|Yes",
      "texto": "Ambos marcan en União de Leiria–Chaves",
-     "cuota": 1.67,
+     "cuota": 1.73,
      "prob": 0.44
     }
    ]
@@ -973,16 +985,14 @@
    "visitante": "Malaga",
    "liga": "LaLiga",
    "datos": [
-    "El Sevilla ha ganado 4 de sus últimos 10.",
-    "El Malaga no ha ganado en 8 de sus últimos 10.",
-    "El Malaga solo ha ganado 1 de sus últimos 5."
+    "Javi Gracia, presentado como nuevo entrenador del Málaga CF (Málaga CF)"
    ],
    "picks": [
     {
-     "sel": "1570481|Match Winner|Home",
-     "texto": "Gana el Sevilla",
-     "cuota": 1.42,
-     "prob": 0.64
+     "sel": "1570481|Away Corners Over/Under|Over 2.5",
+     "texto": "Malaga hace más de 2,5 córners",
+     "cuota": 1.62,
+     "prob": 0.43
     }
    ]
   },
@@ -1003,6 +1013,12 @@
      "texto": "Más de 8,5 córners en Alverca–Moreirense",
      "cuota": 1.67,
      "prob": 0.49
+    },
+    {
+     "sel": "1575554|Total Corners (1st Half)|Over 4",
+     "texto": "Más de 4 córners en la 1ª parte en Alverca–Moreirense",
+     "cuota": 1.78,
+     "prob": 0.48
     },
     {
      "sel": "1575554|Total - Away|Over 0.5",
@@ -1068,11 +1084,27 @@
    "liga": "Champions",
    "datos": [
     "Los partidos del Villarreal llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Sabah FA llevan 4,1 goles de media (últimos 8).",
-    "El Sabah FA ha marcado en 9 de sus últimos 10.",
-    "El Villarreal ha encajado en 7 de sus últimos 10."
+    "Los partidos del Sabah FA llevan 4,1 goles de media (últimos 8)."
    ],
    "picks": [
+    {
+     "sel": "1635749|Player Fouls Committed|Pape Gueye - 1",
+     "texto": "Pape Gueye comete 1+ faltas",
+     "cuota": 1.44,
+     "prob": 0.95
+    },
+    {
+     "sel": "1635749|Player Fouls Committed|Tani Oluwaseyi - 1",
+     "texto": "Tani Oluwaseyi comete 1+ faltas",
+     "cuota": 1.5,
+     "prob": 0.82
+    },
+    {
+     "sel": "1635749|Player Fouls Committed|Logan Costa - 1",
+     "texto": "Logan Costa comete 1+ faltas",
+     "cuota": 1.57,
+     "prob": 0.82
+    },
     {
      "sel": "1635749|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Villarreal–Sabah FA",
@@ -1080,16 +1112,10 @@
      "prob": 0.55
     },
     {
-     "sel": "1635749|Total - Away|Over 0.5",
-     "texto": "Sabah FA marca",
-     "cuota": 1.62,
-     "prob": 0.48
-    },
-    {
-     "sel": "1635749|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Villarreal–Sabah FA",
+     "sel": "1635749|Home Team Total Cards|Over 1.5",
+     "texto": "Villarreal ve más de 1,5 tarjetas",
      "cuota": 1.67,
-     "prob": 0.45
+     "prob": 0.52
     }
    ]
   },
@@ -1126,8 +1152,8 @@
     {
      "sel": "1635744|Shots.1x2|Away",
      "texto": "Feyenoord hace más tiros",
-     "cuota": 1.67,
-     "prob": 0.47
+     "cuota": 1.73,
+     "prob": 0.48
     },
     {
      "sel": "1635744|Corners Over Under|Over 9.5",
@@ -1377,13 +1403,15 @@
    "datos": [
     "Los partidos del Aston Villa llevan 3,4 goles de media (últimos 8).",
     "Los partidos del Paris Saint Germain llevan 3,5 goles de media (últimos 8).",
-    "El árbitro (Alejandro Hernandez) saca 4,6 tarjetas por partido"
+    "El árbitro (Alejandro Hernandez) saca 4,6 tarjetas por partido",
+    "El Paris Saint Germain no ha perdido fuera en sus últimos 6 partidos (6V 0E).",
+    "El Aston Villa solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
     {
      "sel": "1635618|Home Player Shots|Joao Gomes - 1",
      "texto": "Joao Gomes: 1+ tiros",
-     "cuota": 1.83,
+     "cuota": 1.73,
      "prob": 0.79
     },
     {
@@ -1399,16 +1427,16 @@
      "prob": 0.52
     },
     {
+     "sel": "1635618|Shots.1x2|Away",
+     "texto": "Paris Saint Germain hace más tiros",
+     "cuota": 1.44,
+     "prob": 0.49
+    },
+    {
      "sel": "1635618|Both Teams Score|Yes",
      "texto": "Ambos marcan en Aston Villa–Paris Saint Germain",
      "cuota": 1.44,
      "prob": 0.47
-    },
-    {
-     "sel": "1635618|Corners 1x2|Away",
-     "texto": "Paris Saint Germain hace más córners",
-     "cuota": 1.67,
-     "prob": 0.4
     }
    ]
   },
@@ -1420,14 +1448,14 @@
    "liga": "Champions",
    "datos": [
     "Aficionados en protesta bloquean el autobús del United y obligan a retrasar partido ante Coventry (MSN)",
-    "United consigue triunfo en la Liga Premier tras protesta de aficionados que retrasó el partido (Los Angeles Times)",
-    "Los partidos del Manchester United llevan 4,2 goles de media (últimos 8)."
+    "Los partidos del Manchester United llevan 4,2 goles de media (últimos 8).",
+    "Los partidos del RB Leipzig llevan 4,8 goles de media (últimos 8)."
    ],
    "picks": [
     {
      "sel": "1635696|Home Player Shots|Bruno Fernandes - 3",
      "texto": "Bruno Fernandes: 3+ tiros",
-     "cuota": 1.62,
+     "cuota": 1.53,
      "prob": 0.87
     },
     {
@@ -1445,7 +1473,6 @@
    "visitante": "Manchester City",
    "liga": "Champions",
    "datos": [
-    "United consigue triunfo en la Liga Premier tras protesta de aficionados que retrasó el partido (Los Angeles Times)",
     "Los partidos del Barcelona llevan 4,6 goles de media (últimos 8).",
     "Los partidos del Manchester City llevan 3,0 goles de media (últimos 8)."
    ],
@@ -1459,7 +1486,7 @@
     {
      "sel": "1635626|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Barcelona–Manchester City",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "prob": 0.56
     },
     {
@@ -1601,40 +1628,36 @@
    "local": "AS Roma",
    "visitante": "Sporting CP",
    "liga": "Champions",
-   "datos": [
-    "El AS Roma ha marcado 2 o más en 9 de sus últimos 10.",
-    "El Sporting CP ha encajado 2 o más en 5 de sus últimos 10.",
-    "Los partidos del AS Roma llevan 4,5 goles de media (últimos 8)."
-   ],
+   "datos": [],
    "picks": [
     {
      "sel": "1635615|Home Player Shots|Matias Soule - 2",
      "texto": "Matias Soule: 2+ tiros",
-     "cuota": 1.25,
+     "cuota": 1.28,
      "prob": 0.95
     },
     {
      "sel": "1635615|Away Player Shots|Maximiliano Araujo - 1",
      "texto": "Maximiliano Araujo: 1+ tiros",
-     "cuota": 1.57,
+     "cuota": 1.62,
      "prob": 0.85
     },
     {
      "sel": "1635615|Away Player Shots|Luis Suarez - 3",
      "texto": "Luis Suarez: 3+ tiros",
-     "cuota": 1.8,
+     "cuota": 1.91,
      "prob": 0.85
+    },
+    {
+     "sel": "1635615|Player Fouls Committed|Gianluca Mancini - 2",
+     "texto": "Gianluca Mancini comete 2+ faltas",
+     "cuota": 1.57,
+     "prob": 0.82
     },
     {
      "sel": "1635615|Total - Home|Over 1.5",
      "texto": "AS Roma marca 2 o más",
      "cuota": 1.4,
-     "prob": 0.57
-    },
-    {
-     "sel": "1635615|Home Player Shots|Nahuel Molina - 1",
-     "texto": "Nahuel Molina: 1+ tiros",
-     "cuota": 1.36,
      "prob": 0.57
     }
    ]
@@ -1695,13 +1718,13 @@
     {
      "sel": "1563311|Match Winner|Home",
      "texto": "Gana el Birmingham",
-     "cuota": 1.5,
-     "prob": 0.6
+     "cuota": 1.48,
+     "prob": 0.59
     },
     {
      "sel": "1563311|Total - Home|Over 1.5",
      "texto": "Birmingham marca 2 o más",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "prob": 0.58
     },
     {
@@ -1713,7 +1736,7 @@
     {
      "sel": "1563311|Total - Away|Over 0.5",
      "texto": "Watford marca",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "prob": 0.46
     }
    ]
@@ -1881,14 +1904,23 @@
    "visitante": "Portsmouth",
    "liga": "Championship",
    "datos": [
+    "El Preston ha marcado en 8 de sus últimos 10.",
+    "El Portsmouth ha encajado en 7 de sus últimos 10.",
+    "Los partidos del Preston llevan 2,5 goles de media (últimos 8).",
     "El Preston no ha perdido en 6 de sus últimos 10.",
     "El Portsmouth solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
     {
+     "sel": "1563321|Total - Home|Over 0.5",
+     "texto": "Preston marca",
+     "cuota": 1.4,
+     "prob": 0.69
+    },
+    {
      "sel": "1563321|Double Chance|Home/Draw",
      "texto": "Preston o empate",
-     "cuota": 1.5,
+     "cuota": 1.53,
      "prob": 0.52
     },
     {
@@ -1916,7 +1948,13 @@
     {
      "sel": "1635610|Home Player Shots|Declan Rice - 1",
      "texto": "Declan Rice: 1+ tiros",
-     "cuota": 1.44,
+     "cuota": 1.33,
+     "prob": 0.82
+    },
+    {
+     "sel": "1635610|Player Fouls Committed|Jurrien Timber - 1",
+     "texto": "Jurrien Timber comete 1+ faltas",
+     "cuota": 1.25,
      "prob": 0.82
     },
     {
@@ -1926,16 +1964,10 @@
      "prob": 0.79
     },
     {
-     "sel": "1635610|Away Player Shots|Vinicius Jr. - 3",
-     "texto": "Vinicius Jr.: 3+ tiros",
-     "cuota": 1.91,
-     "prob": 0.79
-    },
-    {
-     "sel": "1635610|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Arsenal–Real Madrid",
-     "cuota": 1.5,
-     "prob": 0.48
+     "sel": "1635610|Away Player Shots|Vinicius Jr. - 2",
+     "texto": "Vinicius Jr.: 2+ tiros",
+     "cuota": 1.53,
+     "prob": 0.58
     }
    ]
   },
@@ -2034,22 +2066,22 @@
    ],
    "picks": [
     {
-     "sel": "1635650|Home Player Shots|Jobe Bellingham - 1",
-     "texto": "Jobe Bellingham: 1+ tiros",
-     "cuota": 1.25,
-     "prob": 0.85
+     "sel": "1635650|Home Player Shots|Felix Nmecha - 2",
+     "texto": "Felix Nmecha: 2+ tiros",
+     "cuota": 1.44,
+     "prob": 0.95
+    },
+    {
+     "sel": "1635650|Player Fouls Committed|Nicolo Barella - 1",
+     "texto": "Nicolo Barella comete 1+ faltas",
+     "cuota": 1.53,
+     "prob": 0.87
     },
     {
      "sel": "1635650|Away Player Shots|Nicolo Barella - 1",
      "texto": "Nicolo Barella: 1+ tiros",
      "cuota": 1.33,
      "prob": 0.85
-    },
-    {
-     "sel": "1635650|Home Player Shots|Felix Nmecha - 2",
-     "texto": "Felix Nmecha: 2+ tiros",
-     "cuota": 1.62,
-     "prob": 0.59
     },
     {
      "sel": "1635650|Goals Over/Under - Second Half|Over 1.5",
@@ -2073,15 +2105,10 @@
    "liga": "Champions",
    "datos": [
     "Los partidos del PSV Eindhoven llevan 4,6 goles de media (últimos 8).",
-    "Los partidos del Atletico Madrid llevan 3,9 goles de media (últimos 8)."
+    "Los partidos del Atletico Madrid llevan 3,9 goles de media (últimos 8).",
+    "El Atletico Madrid ha ganado 3 de sus últimos 5 partidos."
    ],
    "picks": [
-    {
-     "sel": "1635706|Player Fouls Committed|Giuliano Simeone - 1",
-     "texto": "Giuliano Simeone comete 1+ faltas",
-     "cuota": 1.5,
-     "prob": 0.87
-    },
     {
      "sel": "1635706|Player Fouls Committed|Guus Til - 1",
      "texto": "Guus Til comete 1+ faltas",
@@ -2120,6 +2147,12 @@
    ],
    "picks": [
     {
+     "sel": "1635740|Player Fouls Committed|Grischa Promel - 1",
+     "texto": "Grischa Promel comete 1+ faltas",
+     "cuota": 1.25,
+     "prob": 0.85
+    },
+    {
      "sel": "1635740|Both Teams Score|Yes",
      "texto": "Ambos marcan en VfB Stuttgart–Lille",
      "cuota": 1.5,
@@ -2135,15 +2168,32 @@
    "liga": "Champions",
    "datos": [
     "Los partidos del Lask Linz llevan 4,1 goles de media (últimos 7).",
-    "Los partidos del Fenerbahçe llevan 3,0 goles de media (últimos 8).",
-    "El Fenerbahçe no ha perdido en 9 de sus últimos 10."
+    "Los partidos del Fenerbahçe llevan 3,0 goles de media (últimos 8)."
    ],
    "picks": [
+    {
+     "sel": "1635676|Player Fouls Committed|Kerem Akturkoglu - 1",
+     "texto": "Kerem Akturkoglu comete 1+ faltas",
+     "cuota": 1.57,
+     "prob": 0.95
+    },
+    {
+     "sel": "1635676|Player Fouls Committed|Ngolo Kante - 1",
+     "texto": "Ngolo Kante comete 1+ faltas",
+     "cuota": 1.3,
+     "prob": 0.87
+    },
+    {
+     "sel": "1635676|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Lask Linz–Fenerbahçe",
+     "cuota": 1.73,
+     "prob": 0.48
+    },
     {
      "sel": "1635676|Both Teams Score|Yes",
      "texto": "Ambos marcan en Lask Linz–Fenerbahçe",
      "cuota": 1.44,
-     "prob": 0.47
+     "prob": 0.46
     },
     {
      "sel": "1635676|Double Chance|Draw/Away",
@@ -2160,17 +2210,23 @@
    "visitante": "Eibar",
    "liga": "Segunda",
    "datos": [
-    "El Castellón ha ganado 7 de sus últimos 10.",
-    "El Eibar no ha ganado en 8 de sus últimos 10.",
     "El Castellón no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
-    "El Castellón ha marcado 2 o más en 6 de sus últimos 10.",
-    "El Eibar ha encajado 2 o más en 4 de sus últimos 10."
+    "El Castellón ha ganado 4 de sus últimos 5 partidos.",
+    "El Eibar solo ha ganado 1 de sus últimos 5.",
+    "El Castellón ha ganado 7 de sus últimos 10.",
+    "El Eibar no ha ganado en 8 de sus últimos 10."
    ],
    "picks": [
     {
+     "sel": "1570006|To Win Either Half|Home",
+     "texto": "Castellón gana alguna de las dos partes",
+     "cuota": 1.36,
+     "prob": 0.6
+    },
+    {
      "sel": "1570006|Match Winner|Home",
      "texto": "Gana el Castellón",
-     "cuota": 1.6,
+     "cuota": 1.67,
      "prob": 0.58
     },
     {
@@ -2242,10 +2298,10 @@
      "prob": 0.51
     },
     {
-     "sel": "1563322|Total Corners (1st Half)|Over 4.5",
-     "texto": "Más de 4,5 córners en la 1ª parte en Southampton–Burnley",
-     "cuota": 1.8,
-     "prob": 0.48
+     "sel": "1563322|Total - Away|Over 0.5",
+     "texto": "Burnley marca",
+     "cuota": 1.36,
+     "prob": 0.49
     }
    ]
   },
@@ -2256,12 +2312,19 @@
    "visitante": "Mallorca",
    "liga": "Segunda",
    "datos": [
-    "El FC Andorra no ha perdido en 5 de sus últimos 10.",
-    "El Mallorca solo ha ganado 1 de sus últimos 5.",
+    "El Mallorca ha marcado en 7 de sus últimos 10.",
+    "El FC Andorra ha encajado en 6 de sus últimos 10.",
     "Los partidos del FC Andorra llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Mallorca llevan 1,8 goles de media (últimos 8)."
+    "El FC Andorra no ha perdido en 5 de sus últimos 10.",
+    "El Mallorca solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
+    {
+     "sel": "1570003|Total - Away|Over 0.5",
+     "texto": "Mallorca marca",
+     "cuota": 1.36,
+     "prob": 0.51
+    },
     {
      "sel": "1570003|Double Chance|Home/Draw",
      "texto": "FC Andorra o empate",
@@ -3589,6 +3652,40 @@
    ]
   },
   {
+   "partido_id": 1636240,
+   "fecha": "2026-12-10T18:45",
+   "local": "Celje",
+   "visitante": "Olympiakos Piraeus",
+   "liga": "Europa League",
+   "datos": [
+    "El Celje ha marcado en 7 de sus últimos 10.",
+    "El Olympiakos Piraeus ha encajado en 3 de sus últimos 7.",
+    "Los partidos del Celje llevan 2,6 goles de media (últimos 8).",
+    "El Olympiakos Piraeus ha ganado 3 de sus últimos 7.",
+    "El Celje no ha ganado en 8 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1636240|Total - Home|Over 0.5",
+     "texto": "Celje marca",
+     "cuota": 1.53,
+     "prob": 0.62
+    },
+    {
+     "sel": "1636240|Match Winner|Away",
+     "texto": "Gana el Olympiakos Piraeus",
+     "cuota": 1.57,
+     "prob": 0.45
+    },
+    {
+     "sel": "1636240|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Celje–Olympiakos Piraeus",
+     "cuota": 1.75,
+     "prob": 0.43
+    }
+   ]
+  },
+  {
    "partido_id": 1636407,
    "fecha": "2026-12-10T18:45",
    "local": "FC Copenhagen",
@@ -4220,40 +4317,6 @@
      "texto": "Beşiktaş hace 3+ córners",
      "cuota": 1.37,
      "prob": 0.44
-    }
-   ]
-  },
-  {
-   "partido_id": 1636240,
-   "fecha": "2026-12-10T21:00",
-   "local": "Celje",
-   "visitante": "Olympiakos Piraeus",
-   "liga": "Europa League",
-   "datos": [
-    "El Celje ha marcado en 7 de sus últimos 10.",
-    "El Olympiakos Piraeus ha encajado en 3 de sus últimos 7.",
-    "Los partidos del Celje llevan 2,6 goles de media (últimos 8).",
-    "El Olympiakos Piraeus ha ganado 3 de sus últimos 7.",
-    "El Celje no ha ganado en 8 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1636240|Total - Home|Over 0.5",
-     "texto": "Celje marca",
-     "cuota": 1.53,
-     "prob": 0.62
-    },
-    {
-     "sel": "1636240|Match Winner|Away",
-     "texto": "Gana el Olympiakos Piraeus",
-     "cuota": 1.57,
-     "prob": 0.45
-    },
-    {
-     "sel": "1636240|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Celje–Olympiakos Piraeus",
-     "cuota": 1.75,
-     "prob": 0.43
     }
    ]
   },

@@ -1,10 +1,10 @@
 # Napoli – Club Brugge KV
 **Champions League** · League Stage - 6 · 08/12/2026 21:00 (hora España) · Maradona Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 04:01_
+_Actualizadas: 07/12 11:23_
 
 - **1X2:** 1 **1.73**  ·  X **4.20**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.22**  ·  X2 **2.05**
@@ -122,7 +122,7 @@ _Actualizadas: 07/12 04:01_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Napoli:** Alisson Santos (baja, Muscle Injury); A. Buongiorno (baja, Knee Injury); S. Lobotka (baja, Ankle Injury); L. Marianucci (baja, Off the Roster); A. Meret (baja, Back Injury); A. Vergara (baja, Injury); K. De Bruyne (duda, Muscle Injury)
+**Napoli:** Alisson Santos (baja, Muscle Injury); A. Buongiorno (baja, Knee Injury); S. Lobotka (baja, Ankle Injury); L. Marianucci (baja, Off the Roster); A. Meret (baja, Back Injury); A. Vergara (baja, Injury)
 **Club Brugge KV:** J. Ordonez (baja, Foot Injury)
 
 ## Enfrentamientos directos recientes
