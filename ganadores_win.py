@@ -72,7 +72,9 @@ def candidatos(dia, minimo=None, excluir=()):
 FIJAS = (("laliga", {140}, 3), ("premier", {39}, 3), ("champions", {2}, 3), ("europa", {3}, 3), ("conference", {848}, 3), ("nations", {5}, 3),
          ("copa", {143}, 3), ("champions-fem", {525}, 3))
 ROTAN = (("seriea", {135}, 4), ("bundesliga", {78}, 4), ("ligue1", {61}, 4))
-HORAS = ((0, 0), (1, 0), (2, 0), (9, 0), (10, 0), (11, 0), (12, 0), (13, 0))
+# 07/12 (Marcos, con el «LUNES | WINNERS» de max.analista_ de 154 likes): el nuestro más visto (42.746) salió a las
+# 09:00; los de 00:00-02:00 apenas se ven. Ahora de día, repartidos
+HORAS = ((9, 0), (10, 30), (12, 0), (13, 30), (15, 0), (16, 30), (18, 0), (19, 30))
 MAX_FILAS = 10
 LLENAR = 8   # 12/11: las competiciones fijas se llenan hasta 8 filas si hay partidos
 
@@ -165,7 +167,9 @@ def post(dia, hora=HORA, excluir=(), sufijo="", sel=None, frase=None):
         lineas.append(f"{i}. {bandera} {nombre} - Win")
     from plantillas import lema as _lema
     frase = frase or _lema(f"{dia}-ganadores-{sufijo}")   # 12/11 (Marcos): no siempre «¿LA PINTAMOS DE VERDE?»
-    texto = f"🏆 {titulo} - GANADORES\n\n" + "\n".join(lineas) + f"\n\n🍀 {frase} 👀💚"
+    dias_es = ("LUNES", "MARTES", "MIÉRCOLES", "JUEVES", "VIERNES", "SÁBADO", "DOMINGO")
+    nombre_dia = dias_es[datetime.fromisoformat(dia).weekday()]
+    texto = f"🏆 {nombre_dia} | {titulo} - GANADORES ⚽\n\n" + "\n".join(lineas) + f"\n\n🍀 {frase} 👀💚"
     f = datetime.fromisoformat(dia).replace(tzinfo=MADRID, hour=hora[0], minute=hora[1])
     f = min(f, sel[0]["ini"] - timedelta(hours=1))
     return {"id": f"{dia}-ganadores-{sufijo}", "fecha": f.strftime("%Y-%m-%dT%H:%M"), "texto": texto, "foto": None,
