@@ -11878,14 +11878,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16709",
-   "fecha": "2026-11-29T15:24",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-29T15:25",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16709.jpg"
-  },
-  {
    "id": "-1001393609245/16711",
    "fecha": "2026-11-29T15:38",
    "texto": "✅🟨✅🟨✅🟨✅🟨✅🟨✅",
@@ -13359,6 +13351,14 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-07T08:01"
+  },
+  {
+   "id": "-1001393609245/16915",
+   "fecha": "2026-12-07T17:52",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-07T17:59",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16915.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -20858,27 +20858,6 @@
  ],
  "OC TIPSTER": [
   {
-   "id": "-1002538677212/5147",
-   "fecha": "2026-11-22T15:14",
-   "texto": "Lo malo es que le han sacado tarjeta, a ver si entra Mouriño por el 🙏",
-   "foto": false,
-   "visto": "2026-11-22T16:49"
-  },
-  {
-   "id": "-1002538677212/5146",
-   "fecha": "2026-11-22T15:14",
-   "texto": "Primera falta de Freeman ✅",
-   "foto": false,
-   "visto": "2026-11-22T16:49"
-  },
-  {
-   "id": "-1002538677212/5148",
-   "fecha": "2026-11-22T15:37",
-   "texto": "Segunda falta ✅✅✅",
-   "foto": false,
-   "visto": "2026-11-22T16:49"
-  },
-  {
    "id": "-1002538677212/5149",
    "fecha": "2026-11-22T15:38",
    "texto": "Que alguien le meta una patada a Bernal 🙏🙏🙏",
@@ -22351,6 +22330,28 @@
    "texto": "Es fácil que la roja nos joda todo, veremos la segunda parte pero pinta feo",
    "foto": false,
    "visto": "2026-12-06T17:17"
+  },
+  {
+   "id": "-1002538677212/5351",
+   "fecha": "2026-12-07T17:52",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-07T17:59",
+   "foto_ruta": "datos/tipsters_fotos/OC_TIPSTER_5351.jpg"
+  },
+  {
+   "id": "-1002538677212/5350",
+   "fecha": "2026-12-07T17:52",
+   "texto": "Hoy no dejaré nada por Tw, os dejo como recompensa el aumento de hoy para todos los que habéis entrado el canal y para los que lleváis más tiempo 🫡",
+   "foto": false,
+   "visto": "2026-12-07T17:59"
+  },
+  {
+   "id": "-1002538677212/5352",
+   "fecha": "2026-12-07T17:53",
+   "texto": "Si cuando salgan los onces veo algo con valor os lo dejo también 🤝",
+   "foto": false,
+   "visto": "2026-12-07T17:59"
   }
  ],
  "ApuestasCobrich - Canal Gratuito": [

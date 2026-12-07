@@ -8997,5 +8997,25 @@
    "La cuota mejora bastante la del simple 1 sin complicar mucho la apuesta"
   ],
   "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5351",
+  "dia": "2026-12-07",
+  "local": "Sevilla",
+  "visitante": "Malaga",
+  "partido_id": 1570481,
+  "texto": "Sevilla o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 7.5,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.1,
+   "prob_cuota": 0.133
+  }
  }
 ]
