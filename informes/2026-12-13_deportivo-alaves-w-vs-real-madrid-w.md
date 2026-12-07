@@ -1,7 +1,7 @@
 # Deportivo Alavés W – Real Madrid W
 **Liga F** · Regular Season - 14 · 13/12/2026 17:00 (hora España) · Estadio Mendizorrotza
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 04:03._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

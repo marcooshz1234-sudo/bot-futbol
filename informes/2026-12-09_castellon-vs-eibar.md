@@ -1,10 +1,10 @@
 # Castellón – Eibar
 **Segunda División** · Regular Season - 13 · 09/12/2026 21:00 (hora España) · Estadio Municipal de Castalia
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 04:03._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 07/12 04:02_
 
 - **1X2:** 1 **1.60**  ·  X **4.00**  ·  2 **4.75**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.22**  ·  X2 **2.30**
@@ -29,7 +29,7 @@ _Actualizadas: 06/12 21:28_
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
-    - 9,5: más **1.82** · menos **1.98**
+    - 9,5: más **1.80** · menos **1.91**
 - **Córners 1X2:** 1 **1.25**  ·  X **10.00**  ·  2 **4.75**
 - **1X2 descanso:** 1 **2.10**  ·  X **2.50**  ·  2 **5.00**
 - **Goals Over/Under - Second Half:**

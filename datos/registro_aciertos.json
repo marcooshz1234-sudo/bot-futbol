@@ -17545,7 +17545,8 @@
   "movimiento": -0.025,
   "ventaja": 0.189,
   "prob_aprendida": 0.617,
-  "acierto": null
+  "acierto": false,
+  "marcador": "1-0"
  },
  "1608391|Both Teams Score|Yes": {
   "partido_id": 1608391,
@@ -17612,7 +17613,7 @@
   "valor_mercado": 0.032,
   "movimiento": null,
   "ventaja": 0.216,
-  "prob_aprendida": 0.603,
+  "prob_aprendida": 0.597,
   "acierto": null
  },
  "1570010|Away Corners Over/Under|Over 3.5": {
@@ -17701,7 +17702,7 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.054,
-  "prob_aprendida": 0.636,
+  "prob_aprendida": 0.634,
   "acierto": null
  },
  "1550224|Shots.1x2|Away": {
@@ -17746,7 +17747,7 @@
   "valor_mercado": 0.037,
   "movimiento": null,
   "ventaja": 0.055,
-  "prob_aprendida": 0.59,
+  "prob_aprendida": 0.585,
   "acierto": null
  },
  "1636409|Both Teams Score|Yes": {
@@ -17790,7 +17791,7 @@
   "valor_mercado": -0.019,
   "movimiento": null,
   "ventaja": 0.213,
-  "prob_aprendida": 0.643,
+  "prob_aprendida": 0.64,
   "acierto": null
  },
  "1570488|Both Teams Score|Yes": {
@@ -17831,10 +17832,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.004,
+  "valor_mercado": -0.013,
   "movimiento": null,
   "ventaja": 0.265,
-  "prob_aprendida": 0.526,
+  "prob_aprendida": 0.528,
   "acierto": null
  },
  "1636297|To Win Either Half|Home": {
@@ -17848,15 +17849,15 @@
   "tipo": "resultado",
   "texto": "Marseille gana alguna de las dos partes",
   "cuota": 1.73,
-  "frecuencia": 0.75,
+  "frecuencia": 0.8,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
   "valor_mercado": -0.011,
   "movimiento": null,
-  "ventaja": 0.172,
-  "prob_aprendida": 0.65,
+  "ventaja": 0.222,
+  "prob_aprendida": 0.657,
   "acierto": null
  },
  "1563323|Match Winner|Home": {
@@ -17878,7 +17879,7 @@
   "valor_mercado": 0.024,
   "movimiento": null,
   "ventaja": 0.135,
-  "prob_aprendida": 0.612,
+  "prob_aprendida": 0.607,
   "acierto": null
  },
  "1563323|To Win Either Half|Home": {
@@ -17900,7 +17901,7 @@
   "valor_mercado": -0.018,
   "movimiento": null,
   "ventaja": 0.183,
-  "prob_aprendida": 0.658,
+  "prob_aprendida": 0.657,
   "acierto": null
  },
  "1563331|To Win Either Half|Home": {
@@ -17922,7 +17923,7 @@
   "valor_mercado": 0.125,
   "movimiento": null,
   "ventaja": 0.133,
-  "prob_aprendida": 0.653,
+  "prob_aprendida": 0.648,
   "acierto": null
  },
  "1575253|Match Winner|Home": {
@@ -17944,7 +17945,7 @@
   "valor_mercado": 0.004,
   "movimiento": 0.023,
   "ventaja": 0.156,
-  "prob_aprendida": 0.623,
+  "prob_aprendida": 0.621,
   "acierto": null
  },
  "1575249|Match Winner|Away": {
@@ -17966,7 +17967,7 @@
   "valor_mercado": -0.031,
   "movimiento": -0.064,
   "ventaja": 0.145,
-  "prob_aprendida": 0.536,
+  "prob_aprendida": 0.537,
   "acierto": null
  },
  "1575249|Away Corners Over/Under|Over 4.5": {
@@ -18054,7 +18055,29 @@
   "valor_mercado": 0.036,
   "movimiento": null,
   "ventaja": 0.211,
-  "prob_aprendida": 0.459,
+  "prob_aprendida": 0.455,
+  "acierto": null
+ },
+ "1563313|Home Team Total Cards|Over 1.5": {
+  "partido_id": 1563313,
+  "fecha": "2026-12-08T20:45",
+  "competicion": "Championship",
+  "local": "Millwall",
+  "visitante": "Sheffield Utd",
+  "mercado": "Home Team Total Cards",
+  "opcion": "Over 1.5",
+  "tipo": "tarjetas",
+  "texto": "Millwall ve más de 1,5 tarjetas",
+  "cuota": 1.73,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": -0.089,
+  "movimiento": null,
+  "ventaja": 0.172,
+  "prob_aprendida": 0.612,
   "acierto": null
  }
 }

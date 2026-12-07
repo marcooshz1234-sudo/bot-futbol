@@ -1,6 +1,6 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 768 · aciertos: 474 (62%) · beneficio a 1 € por pick: -79.48 €
+Picks ya jugados: 769 · aciertos: 474 (62%) · beneficio a 1 € por pick: -80.48 €
 
 ## Por tipo
 
@@ -9,8 +9,8 @@ Picks ya jugados: 768 · aciertos: 474 (62%) · beneficio a 1 € por pick: -79.
 | goles | 166 | 258 | 64% | -21.20 € |
 | jugador | 163 | 254 | 64% | -28.92 € |
 | resultado | 95 | 152 | 62% | -6.19 € |
-| tarjetas | 21 | 39 | 54% | -5.85 € |
 | tiros | 8 | 15 | 53% | -1.74 € |
+| tarjetas | 21 | 40 | 52% | -6.85 € |
 | corners | 20 | 41 | 49% | -8.02 € |
 | fueras de juego | 1 | 7 | 14% | -5.56 € |
 | tiros a puerta | 0 | 2 | 0% | -2.00 € |
@@ -57,11 +57,11 @@ Picks ya jugados: 768 · aciertos: 474 (62%) · beneficio a 1 € por pick: -79.
 | Player Fouls Committed · Koki Machida - 1 | 1 | 3 | 33% |
 | Away Corners Over/Under · Over 2.5 | 3 | 10 | 30% |
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
-| Home Team Total Cards · Over 0.5 | 1 | 5 | 20% |
+| Home Team Total Cards · Over 0.5 | 1 | 6 | 17% |
 
 ## Últimos días
 
-### 2026-12-06 · 5/15
+### 2026-12-06 · 5/16
 - ✅ Andrew Moran comete 1+ faltas · 1.57 (1-1)
 - ❌ Ambos marcan en Celta de Vigo II–Mallorca · 1.73 (0-1)
 - ❌ Giana Erminio o empate · 1.55 (0-1)
@@ -77,6 +77,7 @@ Picks ya jugados: 768 · aciertos: 474 (62%) · beneficio a 1 € por pick: -79.
 - ❌ Ambos marcan en Alcione–Pergolettese · 1.80 (0-0)
 - ❌ Christian Kabasele comete 1+ faltas · 1.36 (4-0)
 - ❌ Juventus ve más de 0,5 tarjetas · 1.44 (4-0)
+- ❌ AC Milan ve más de 0,5 tarjetas · 1.53 (1-0)
 
 ### 2026-12-05 · 20/38
 - ❌ Más de 9,5 córners en FC Porto B–Academica · 1.73 (2-3)

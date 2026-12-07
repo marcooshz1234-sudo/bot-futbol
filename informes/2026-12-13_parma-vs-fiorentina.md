@@ -1,7 +1,7 @@
 # Parma – Fiorentina
 **Serie A** · Regular Season - 15 · 13/12/2026 18:00 (hora España) · Stadio Ennio Tardini
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 04:03._
 
 ## Cuotas Bet365
 _Actualizadas: 06/12 21:31_
@@ -58,43 +58,43 @@ _Actualizadas: 06/12 21:31_
 ## Estadísticas de equipo
 | | Parma (total) | Parma en casa | Fiorentina (total) | Fiorentina fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 9 | 15 | 7 |
-| Forma (últimos 5) | DDDVE | DDEDV | DDEVE | DDVDD |
-| Balance | 3V 2E 10D | 2V 2E 5D | 4V 3E 8D | 2V 0E 5D |
-| Goles a favor / partido | 0,80 | 0,78 | 1,60 | 1,43 |
-| Goles en contra / partido | 1,80 | 1,67 | 2,00 | 2,29 |
-| Goles a favor 1ª parte | 0,27 | 0,33 | 0,53 | 0,43 |
-| Goles a favor 2ª parte | 0,53 | 0,44 | 1,07 | 1,00 |
-| Goles en contra 1ª parte | 0,67 | 0,67 | 0,93 | 1,00 |
-| Goles en contra 2ª parte | 1,13 | 1,00 | 1,07 | 1,29 |
-| Más de 1,5 goles | 87% | 78% | 93% | 86% |
-| Más de 2,5 goles | 60% | 44% | 87% | 86% |
-| Más de 3,5 goles | 7% | 11% | 47% | 43% |
-| Ambos marcan | 40% | 44% | 67% | 57% |
-| Portería a cero | 20% | 22% | 7% | 0% |
-| Se queda sin marcar | 47% | 44% | 27% | 43% |
-| xG a favor | 0,94 | 1,20 | 1,57 | 1,36 |
-| xG en contra | 2,05 | 1,85 | 1,51 | 1,63 |
-| Tiros / partido | 10,8 | 11,9 | 15,8 | 12,4 |
-| Tiros a puerta / partido | 3,7 | 3,9 | 5,4 | 5,1 |
+| Partidos analizados | 16 | 9 | 15 | 7 |
+| Forma (últimos 5) | DDDDV | DDEDV | DDEVE | DDVDD |
+| Balance | 3V 2E 11D | 2V 2E 5D | 4V 3E 8D | 2V 0E 5D |
+| Goles a favor / partido | 0,75 | 0,78 | 1,60 | 1,43 |
+| Goles en contra / partido | 1,75 | 1,67 | 2,00 | 2,29 |
+| Goles a favor 1ª parte | 0,25 | 0,33 | 0,53 | 0,43 |
+| Goles a favor 2ª parte | 0,50 | 0,44 | 1,07 | 1,00 |
+| Goles en contra 1ª parte | 0,62 | 0,67 | 0,93 | 1,00 |
+| Goles en contra 2ª parte | 1,12 | 1,00 | 1,07 | 1,29 |
+| Más de 1,5 goles | 81% | 78% | 93% | 86% |
+| Más de 2,5 goles | 56% | 44% | 87% | 86% |
+| Más de 3,5 goles | 6% | 11% | 47% | 43% |
+| Ambos marcan | 38% | 44% | 67% | 57% |
+| Portería a cero | 19% | 22% | 7% | 0% |
+| Se queda sin marcar | 50% | 44% | 27% | 43% |
+| xG a favor | 0,92 | 1,20 | 1,57 | 1,36 |
+| xG en contra | 2,00 | 1,85 | 1,51 | 1,63 |
+| Tiros / partido | 10,4 | 11,9 | 15,8 | 12,4 |
+| Tiros a puerta / partido | 3,4 | 3,9 | 5,4 | 5,1 |
 | Tiros recibidos | 18,3 | 15,8 | 13,4 | 14,9 |
-| Tiros a puerta recibidos | 6,0 | 5,6 | 5,0 | 5,3 |
+| Tiros a puerta recibidos | 5,9 | 5,6 | 5,0 | 5,3 |
 | Posesión media % | 40 | 42 | 47 | 47 |
-| Córners a favor | 3,8 | 4,1 | 4,8 | 3,7 |
-| Córners en contra | 7,1 | 6,2 | 4,2 | 3,4 |
-| Córners a favor 1ª parte | 2,1 | 1,9 | 2,1 | 1,7 |
-| Córners a favor 2ª parte | 1,7 | 2,2 | 2,7 | 2,0 |
+| Córners a favor | 3,6 | 4,1 | 4,8 | 3,7 |
+| Córners en contra | 7,3 | 6,2 | 4,2 | 3,4 |
+| Córners a favor 1ª parte | 2,0 | 1,9 | 2,1 | 1,7 |
+| Córners a favor 2ª parte | 1,6 | 2,2 | 2,7 | 2,0 |
 | Córners totales del partido | 10,9 | 10,3 | 9,0 | 7,1 |
 | Córners totales 1ª parte | 6,1 | 5,6 | 3,9 | 2,9 |
 | Córners totales 2ª parte | 4,8 | 4,8 | 5,1 | 4,3 |
-| Más de 8,5 córners | 67% | 56% | 47% | 14% |
-| Más de 9,5 córners | 53% | 33% | 33% | 14% |
-| Más de 10,5 córners | 53% | 33% | 20% | 0% |
+| Más de 8,5 córners | 69% | 56% | 47% | 14% |
+| Más de 9,5 córners | 56% | 33% | 33% | 14% |
+| Más de 10,5 córners | 56% | 33% | 20% | 0% |
 | Faltas cometidas | 10,5 | 11,4 | 12,0 | 11,4 |
-| Faltas recibidas | 12,9 | 13,0 | 12,3 | 11,7 |
+| Faltas recibidas | 12,6 | 13,0 | 12,3 | 11,7 |
 | Amarillas propias | 1,5 | 1,7 | 2,0 | 2,1 |
-| Amarillas del rival | 1,4 | 1,8 | 1,7 | 1,7 |
-| Rojas / partido | 0,07 | 0,11 | 0,00 | 0,00 |
+| Amarillas del rival | 1,3 | 1,8 | 1,7 | 1,7 |
+| Rojas / partido | 0,12 | 0,11 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Parma | Recibe Parma | Tarjetas Parma | Goles Fiorentina | Recibe Fiorentina | Tarjetas Fiorentina |
@@ -102,9 +102,9 @@ _Actualizadas: 06/12 21:31_
 | 1-15' | 0 | 3 | 3 | 2 | 3 | 3 |
 | 16-30' | 1 | 3 | 3 | 2 | 5 | 4 |
 | 31-45' | 3 | 4 | 4 | 4 | 6 | 3 |
-| 46-60' | 4 | 4 | 3 | 7 | 6 | 6 |
-| 61-75' | 0 | 7 | 3 | 5 | 5 | 7 |
-| 76-90' | 4 | 6 | 8 | 4 | 5 | 7 |
+| 46-60' | 4 | 4 | 4 | 7 | 6 | 6 |
+| 61-75' | 0 | 7 | 4 | 5 | 5 | 7 |
+| 76-90' | 4 | 7 | 9 | 4 | 5 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -122,36 +122,36 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Parma
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Serie A | AC Milan 1-0 Parma | fuera | 0-11 | 4 (0) - 19 (4) | 2-0 |
 | 2026-11-28 | Serie A | Frosinone 3-0 Parma | fuera | 5-10 | 14 (4) - 22 (10) | 3-1 |
 | 2026-11-21 | Serie A | Parma 1-5 AS Roma | casa | 3-8 | 17 (6) - 19 (9) | 1-0 |
 | 2026-11-07 | Serie A | Parma 1-2 Bologna | casa | 1-15 | 11 (2) - 33 (10) | 3-2 |
 | 2026-11-02 | Serie A | Atalanta 0-3 Parma | fuera | 5-8 | 6 (3) - 20 (6) | 0-0 |
 | 2026-10-28 | Serie A | Parma 0-0 Udinese | casa | 3-6 | 8 (2) - 20 (5) | 1-2 |
-| 2026-10-24 | Serie A | Lazio 2-1 Parma | fuera | 3-8 | 10 (4) - 21 (5) | 1-1 |
 
 ## Jugadores de Parma
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| E. Del Prato | D | 14 | 1260 | 0 | 0 | 13 | 0,9 | 1 | 0,1 | 5 | 7 | 0,5 | 4 | 0 |
-| M. Troilo | D | 14 | 1255 | 0 | 1 | 8 | 0,6 | 2 | 0,1 | 10 | 12 | 0,9 | 4 | 0 |
-| M. Keita | M | 15 | 1224 | 0 | 0 | 10 | 0,7 | 2 | 0,1 | 11 | 31 | 2,1 | 1 | 0 |
-| E. Valeri | M | 14 | 1122 | 0 | 0 | 5 | 0,4 | 3 | 0,2 | 6 | 10 | 0,7 | 1 | 0 |
-| E. Touré | F | 15 | 1100 | 0 | 2 | 17 | 1,1 | 7 | 0,5 | 14 | 11 | 0,7 | 0 | 0 |
+| E. Del Prato | M | 15 | 1350 | 0 | 0 | 14 | 0,9 | 1 | 0,1 | 5 | 7 | 0,5 | 4 | 0 |
+| M. Troilo | D | 15 | 1345 | 0 | 1 | 8 | 0,5 | 2 | 0,1 | 11 | 13 | 0,9 | 4 | 0 |
+| M. Keita | M | 16 | 1314 | 0 | 0 | 10 | 0,6 | 2 | 0,1 | 14 | 32 | 2,0 | 1 | 0 |
+| E. Valeri | M | 15 | 1212 | 0 | 0 | 5 | 0,3 | 3 | 0,2 | 6 | 13 | 0,9 | 1 | 0 |
+| E. Touré | F | 16 | 1122 | 0 | 2 | 18 | 1,1 | 7 | 0,4 | 14 | 12 | 0,8 | 0 | 0 |
 | S. Britschgi | D | 13 | 832 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 8 | 5 | 0,4 | 1 | 0 |
 | E. Corvi | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| S. Lontani | F | 13 | 648 | 5 | 0 | 20 | 1,5 | 7 | 0,5 | 7 | 13 | 1,0 | 1 | 0 |
-| V. Sierro | M | 9 | 633 | 1 | 1 | 4 | 0,4 | 2 | 0,2 | 12 | 5 | 0,6 | 1 | 0 |
-| G. Fabbian | M | 12 | 585 | 1 | 2 | 7 | 0,6 | 3 | 0,2 | 12 | 13 | 1,1 | 0 | 0 |
-| G. Daffara | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,3 | 0 | 0 |
+| S. Lontani | F | 14 | 706 | 5 | 0 | 20 | 1,4 | 7 | 0,5 | 8 | 13 | 0,9 | 1 | 0 |
+| V. Sierro | M | 10 | 655 | 1 | 1 | 4 | 0,4 | 2 | 0,2 | 12 | 5 | 0,5 | 1 | 0 |
+| G. Daffara | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,3 | 0 | 0 |
+| G. Fabbian | M | 13 | 617 | 1 | 2 | 7 | 0,5 | 3 | 0,2 | 14 | 13 | 1,0 | 1 | 1 |
+| C. Ordoñez | M | 12 | 580 | 0 | 0 | 8 | 0,7 | 0 | 0,0 | 5 | 8 | 0,7 | 0 | 0 |
+| N. Elphege | F | 11 | 550 | 1 | 1 | 12 | 1,1 | 3 | 0,3 | 8 | 4 | 0,4 | 1 | 0 |
 | D. Drobnic | D | 7 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 0 | 0,0 | 1 | 0 |
-| C. Ordoñez | M | 11 | 512 | 0 | 0 | 8 | 0,7 | 0 | 0,0 | 4 | 8 | 0,7 | 0 | 0 |
+| Diego Carlos | D | 7 | 508 | 0 | 0 | 4 | 0,6 | 2 | 0,3 | 7 | 1 | 0,1 | 1 | 0 |
 | Adrián Bernabé | M | 9 | 495 | 0 | 0 | 7 | 0,8 | 5 | 0,6 | 6 | 18 | 2,0 | 0 | 0 |
 | D. Romero | F | 10 | 490 | 2 | 0 | 18 | 1,8 | 10 | 1,0 | 8 | 10 | 1,0 | 1 | 0 |
-| N. Elphege | F | 10 | 465 | 1 | 1 | 11 | 1,1 | 3 | 0,3 | 7 | 3 | 0,3 | 1 | 0 |
-| Diego Carlos | D | 6 | 423 | 0 | 0 | 4 | 0,7 | 2 | 0,3 | 7 | 1 | 0,2 | 1 | 0 |
 | F. Carboni | M | 6 | 378 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 4 | 0 | 0,0 | 1 | 0 |
-| M. Frigan | F | 10 | 277 | 0 | 0 | 5 | 0,5 | 3 | 0,3 | 4 | 7 | 0,7 | 0 | 0 |
-| A. N&apos;Diaye | D | 4 | 234 | 0 | 0 | 2 | 0,5 | 1 | 0,2 | 4 | 6 | 1,5 | 0 | 1 |
+| A. N&apos;Diaye | D | 5 | 324 | 0 | 0 | 2 | 0,4 | 1 | 0,2 | 5 | 6 | 1,2 | 1 | 1 |
+| M. Frigan | F | 11 | 282 | 0 | 0 | 5 | 0,5 | 3 | 0,3 | 4 | 7 | 0,6 | 0 | 0 |
 
 ## Últimos partidos de Fiorentina
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

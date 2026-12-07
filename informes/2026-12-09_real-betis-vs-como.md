@@ -1,14 +1,14 @@
 # Real Betis – Como
 **Champions League** · League Stage - 6 · 09/12/2026 18:45 (hora España) · Estadio de La Cartuja
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 04:03._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:27_
+_Actualizadas: 07/12 04:01_
 
-- **1X2:** 1 **2.60**  ·  X **3.75**  ·  2 **2.50**
-- **Doble oportunidad:** 1X **1.53**  ·  12 **1.25**  ·  X2 **1.50**
-- **Ambos marcan:** Sí **1.50**  ·  No **2.50**
+- **1X2:** 1 **2.70**  ·  X **3.75**  ·  2 **2.40**
+- **Doble oportunidad:** 1X **1.53**  ·  12 **1.25**  ·  X2 **1.44**
+- **Ambos marcan:** Sí **1.44**  ·  No **2.62**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
     - 2,5: más **1.53** · menos **2.50**
@@ -22,13 +22,17 @@ _Actualizadas: 06/12 21:27_
 - **Goles del local:**
     - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **2.00** · menos **1.73**
-    - 2,5: más **4.00** · menos **1.22**
+    - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Goles del visitante:**
     - 0,5: más **1.18** · menos **4.50**
     - 1,5: más **1.83** · menos **1.83**
-    - 2,5: más **4.00** · menos **1.22**
+    - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **10.00** · menos **1.06**
+- **Córners más/menos:**
+    - 8,5: más **1.67** · menos **2.10**
+    - 9: más **1.95** · menos **1.85**
+- **Córners 1X2:** 1 **2.20**  ·  X **7.50**  ·  2 **1.91**
 - **1X2 descanso:** 1 **3.10**  ·  X **2.40**  ·  2 **2.88**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**
@@ -36,73 +40,91 @@ _Actualizadas: 06/12 21:27_
     - 2,5: más **3.40** · menos **1.30**
     - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **3.50**  ·  No **1.28**
-- **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
+- **Both Teams To Score - Second Half:** Sí **2.50**  ·  No **1.50**
 - **To Win Either Half:** 1 **1.80**  ·  2 **1.67**
-- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **3.00**
+- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **2.75**
 - **Win Both Halves:** 1 **9.00**  ·  2 **8.00**
-- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **4.00**  ·  Home/No **5.50**  ·  Draw/No **19.00**  ·  Away/No **5.50**
+- **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.00**  ·  Away/Yes **4.00**  ·  Home/No **6.00**  ·  Draw/No **17.00**  ·  Away/No **5.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.73**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.25**
-- **Away Player Shots On Target Total:** Martin Baturina **29.00**  ·  Valentin Gomez **34.00**  ·  Troy Parrott **15.00**  ·  Nelson Deossa **21.00**  ·  Nicolas Paz **17.00**  ·  Facundo Bernal **34.00**  ·  Abdessamad Ezzalzouli **29.00**  ·  Matteo Papaccioli **29.00**  ·  Junior Firpo **23.00**  ·  Maxence Caqueret **51.00**  ·  Cucho Hernandez **15.00**  ·  Yan Couto **81.00**  ·  Alberto Dossena **11.00**  ·  Edoardo Goldaniga **15.00**  ·  Lucas Da Cunha **41.00**  ·  Marc-Oliver Kempf **13.00**  ·  Antony **51.00**  ·  Alex Valle **67.00**  ·  Adrian Lahdo **29.00**  ·  Alarcon Isco **29.00**  ·  Hector Bellerin **126.00**  ·  Alvaro Fidalgo **41.00**  ·  Maximo Perrone **126.00**  ·  Jacobo Ramon **13.00**  ·  Mattia Liberali **34.00**  ·  Zebedee Kennedy **13.00**  ·  Luis Milla **101.00**  ·  Kevin Fustini **26.00**  ·  Cristian Mazzara **34.00**  ·  Aitor Ruibal **23.00**  ·  Diego Llorente **17.00**  ·  Giovani Lo Celso **34.00**  ·  Marc Roca **67.00**  ·  Pablo Fornals **41.00**  ·  Natan Bernardo **17.00**  ·  Angel Ortiz **67.00**  ·  Rodrigo Riquelme **81.00**  ·  Marc Bartra **21.00**  ·  Willy Kambwala **17.00**  ·  Samuele Ricci **51.00**  ·  Dani Ceballos **67.00**  ·  Francisco Garcia **126.00**  ·  Anastasios Douvikas **13.00**  ·  Trevoh Chalobah **15.00**  ·  Ivan Smolcic **26.00**  ·  Kaiki **29.00**
-- **Home Player Shots:** Abdessamad Ezzalzouli - 1 **1.03**  ·  Cucho Hernandez - 1 **1.02**  ·  Antony - 1 **1.03**  ·  Troy Parrott - 1 **1.02**  ·  Giovani Lo Celso - 1 **1.07**  ·  Aitor Ruibal - 1 **1.05**  ·  Nelson Deossa - 1 **1.01**  ·  Alarcon Isco - 1 **1.07**  ·  Rodrigo Riquelme - 1 **1.10**  ·  Facundo Bernal - 1 **1.20**  ·  Pablo Fornals - 1 **1.12**  ·  Alvaro Fidalgo - 1 **1.20**  ·  Marc Bartra - 1 **1.33**  ·  Marc Roca - 1 **1.53**  ·  Junior Firpo - 1 **1.73**  ·  Diego Llorente - 1 **1.67**  ·  Valentin Gomez - 1 **2.00**  ·  Natan Bernardo - 1 **2.20**  ·  Angel Ortiz - 1 **1.83**  ·  Francisco Garcia - 1 **2.25**  ·  Hector Bellerin - 1 **2.25**  ·  Abdessamad Ezzalzouli - 2 **1.18**  ·  Cucho Hernandez - 2 **1.14**  ·  Antony - 2 **1.18**  ·  Troy Parrott - 2 **1.17**  ·  Giovani Lo Celso - 2 **1.36**  ·  Aitor Ruibal - 2 **1.28**  ·  Nelson Deossa - 2 **1.08**  ·  Alarcon Isco - 2 **1.36**  ·  Rodrigo Riquelme - 2 **1.44**  ·  Facundo Bernal - 2 **1.83**  ·  Pablo Fornals - 2 **1.57**  ·  Alvaro Fidalgo - 2 **1.83**  ·  Marc Bartra - 2 **2.38**  ·  Marc Roca - 2 **3.40**  ·  Junior Firpo - 2 **4.33**  ·  Diego Llorente - 2 **3.75**  ·  Valentin Gomez - 2 **6.00**  ·  Natan Bernardo - 2 **6.50**  ·  Angel Ortiz - 2 **5.00**  ·  Francisco Garcia - 2 **8.00**  ·  Hector Bellerin - 2 **8.00**  ·  Abdessamad Ezzalzouli - 3 **1.57**  ·  Cucho Hernandez - 3 **1.44**  ·  Antony - 3 **1.57**  ·  Troy Parrott - 3 **1.50**  ·  Giovani Lo Celso - 3 **2.10**  ·  Aitor Ruibal - 3 **1.83**  ·  Nelson Deossa - 3 **1.28**  ·  Alarcon Isco - 3 **2.10**  ·  Rodrigo Riquelme - 3 **2.25**  ·  Facundo Bernal - 3 **3.75**  ·  Pablo Fornals - 3 **2.62**  ·  Alvaro Fidalgo - 3 **3.75**  ·  Marc Bartra - 3 **5.50**  ·  Marc Roca - 3 **9.00**  ·  Junior Firpo - 3 **13.00**  ·  Diego Llorente - 3 **11.00**  ·  Valentin Gomez - 3 **19.00**  ·  Natan Bernardo - 3 **21.00**  ·  Angel Ortiz - 3 **15.00**  ·  Francisco Garcia - 3 **21.00**  ·  Hector Bellerin - 3 **21.00**  ·  Abdessamad Ezzalzouli - 4 **2.25**  ·  Cucho Hernandez - 4 **2.10**  ·  Antony - 4 **2.38**  ·  Troy Parrott - 4 **2.20**  ·  Giovani Lo Celso - 4 **3.50**  ·  Aitor Ruibal - 4 **3.00**  ·  Nelson Deossa - 4 **1.67**  ·  Alarcon Isco - 4 **3.75**  ·  Rodrigo Riquelme - 4 **4.00**  ·  Facundo Bernal - 4 **8.00**  ·  Pablo Fornals - 4 **5.00**  ·  Alvaro Fidalgo - 4 **8.00**  ·  Marc Bartra - 4 **13.00**  ·  Abdessamad Ezzalzouli - 5 **3.75**  ·  Cucho Hernandez - 5 **3.40**  ·  Antony - 5 **3.75**  ·  Troy Parrott - 5 **3.50**  ·  Giovani Lo Celso - 5 **7.00**  ·  Aitor Ruibal - 5 **5.50**  ·  Nelson Deossa - 5 **2.50**  ·  Alarcon Isco - 5 **7.00**  ·  Rodrigo Riquelme - 5 **9.00**  ·  Facundo Bernal - 5 **19.00**  ·  Pablo Fornals - 5 **11.00**  ·  Alvaro Fidalgo - 5 **19.00**  ·  Abdessamad Ezzalzouli - 6 **7.00**  ·  Cucho Hernandez - 6 **6.00**  ·  Antony - 6 **7.00**  ·  Troy Parrott - 6 **6.50**  ·  Giovani Lo Celso - 6 **15.00**  ·  Aitor Ruibal - 6 **11.00**  ·  Nelson Deossa - 6 **4.00**  ·  Alarcon Isco - 6 **15.00**  ·  Rodrigo Riquelme - 6 **17.00**  ·  Pablo Fornals - 6 **21.00**  ·  Abdessamad Ezzalzouli - 7 **13.00**  ·  Cucho Hernandez - 7 **11.00**  ·  Antony - 7 **13.00**  ·  Troy Parrott - 7 **13.00**  ·  Giovani Lo Celso - 7 **21.00**  ·  Aitor Ruibal - 7 **21.00**  ·  Nelson Deossa - 7 **7.00**  ·  Abdessamad Ezzalzouli - 8 **21.00**  ·  Cucho Hernandez - 8 **21.00**  ·  Antony - 8 **21.00**  ·  Troy Parrott - 8 **21.00**  ·  Marc Roca - 4 **21.00**  ·  Diego Llorente - 4 **21.00**  ·  Dani Ceballos - 1 **1.53**  ·  Dani Ceballos - 2 **3.40**  ·  Dani Ceballos - 3 **9.00**  ·  Dani Ceballos - 4 **21.00**  ·  Alarcon Isco - 7 **21.00**  ·  Nelson Deossa - 8 **13.00**  ·  Jose Morante - 3 **3.75**  ·  Jose Morante - 1 **1.20**  ·  Jose Morante - 2 **1.83**  ·  Jose Morante - 4 **8.00**  ·  Jose Morante - 5 **19.00**  ·  Nelson Deossa - 9 **21.00**
-- **Away Player Shots:** Willy Kambwala - 1 **2.25**  ·  Willy Kambwala - 2 **8.00**  ·  Willy Kambwala - 3 **21.00**  ·  Martin Baturina - 1 **1.02**  ·  Mattia Liberali - 1 **1.10**  ·  Lucas Da Cunha - 1 **1.07**  ·  Kaiki - 1 **1.25**  ·  Luis Milla - 1 **1.18**  ·  Maxence Caqueret - 1 **1.20**  ·  Jacobo Ramon - 1 **1.33**  ·  Adrian Lahdo - 1 **1.25**  ·  Alberto Dossena - 1 **1.44**  ·  Alex Valle - 1 **1.53**  ·  Maximo Perrone - 1 **1.53**  ·  Marc-Oliver Kempf - 1 **1.50**  ·  Edoardo Goldaniga - 1 **1.73**  ·  Trevoh Chalobah - 1 **1.73**  ·  Yan Couto - 1 **1.53**  ·  Ivan Smolcic - 1 **1.83**  ·  Nicolas Paz - 2 **1.03**  ·  Anastasios Douvikas - 2 **1.04**  ·  Martin Baturina - 2 **1.14**  ·  Mattia Liberali - 2 **1.44**  ·  Lucas Da Cunha - 2 **1.40**  ·  Kaiki - 2 **2.00**  ·  Luis Milla - 2 **1.80**  ·  Maxence Caqueret - 2 **1.83**  ·  Jacobo Ramon - 2 **2.38**  ·  Adrian Lahdo - 2 **2.10**  ·  Alberto Dossena - 2 **3.00**  ·  Alex Valle - 2 **3.40**  ·  Maximo Perrone - 2 **3.40**  ·  Marc-Oliver Kempf - 2 **3.25**  ·  Edoardo Goldaniga - 2 **4.33**  ·  Trevoh Chalobah - 2 **4.33**  ·  Yan Couto - 2 **3.40**  ·  Ivan Smolcic - 2 **5.00**  ·  Nicolas Paz - 3 **1.11**  ·  Anastasios Douvikas - 3 **1.17**  ·  Martin Baturina - 3 **1.44**  ·  Mattia Liberali - 3 **2.25**  ·  Lucas Da Cunha - 3 **2.10**  ·  Kaiki - 3 **4.00**  ·  Luis Milla - 3 **3.40**  ·  Maxence Caqueret - 3 **3.50**  ·  Jacobo Ramon - 3 **5.50**  ·  Adrian Lahdo - 3 **4.33**  ·  Alberto Dossena - 3 **8.00**  ·  Alex Valle - 3 **9.00**  ·  Maximo Perrone - 3 **9.00**  ·  Marc-Oliver Kempf - 3 **8.00**  ·  Edoardo Goldaniga - 3 **13.00**  ·  Trevoh Chalobah - 3 **13.00**  ·  Yan Couto - 3 **9.00**  ·  Nicolas Paz - 4 **1.30**  ·  Anastasios Douvikas - 4 **1.40**  ·  Martin Baturina - 4 **2.10**  ·  Mattia Liberali - 4 **4.00**  ·  Lucas Da Cunha - 4 **3.75**  ·  Kaiki - 4 **10.00**  ·  Luis Milla - 4 **7.00**  ·  Maxence Caqueret - 4 **8.00**  ·  Jacobo Ramon - 4 **13.00**  ·  Nicolas Paz - 5 **1.67**  ·  Anastasios Douvikas - 5 **1.83**  ·  Martin Baturina - 5 **3.40**  ·  Mattia Liberali - 5 **9.00**  ·  Nicolas Paz - 6 **2.25**  ·  Anastasios Douvikas - 6 **2.75**  ·  Martin Baturina - 6 **6.00**  ·  Nicolas Paz - 7 **3.50**  ·  Anastasios Douvikas - 7 **4.33**  ·  Nicolas Paz - 8 **5.50**  ·  Nicolas Paz - 9 **10.00**  ·  Samuele Ricci - 1 **1.28**  ·  Samuele Ricci - 2 **2.20**  ·  Samuele Ricci - 3 **4.50**  ·  Samuele Ricci - 4 **11.00**  ·  Samuele Ricci - 5 **21.00**  ·  Ivan Smolcic - 3 **15.00**  ·  Alex Valle - 4 **21.00**  ·  Adrian Lahdo - 4 **10.00**  ·  Yan Couto - 4 **21.00**  ·  Maximo Perrone - 4 **21.00**  ·  Alberto Dossena - 4 **19.00**  ·  Marc-Oliver Kempf - 4 **21.00**  ·  Kaiki - 5 **21.00**  ·  Adrian Lahdo - 5 **21.00**  ·  Maxence Caqueret - 5 **17.00**  ·  Lucas Da Cunha - 5 **7.00**  ·  Anastasios Douvikas - 8 **7.00**  ·  Luis Milla - 5 **15.00**  ·  Mattia Liberali - 6 **17.00**  ·  Martin Baturina - 7 **11.00**  ·  Martin Baturina - 8 **21.00**  ·  Nicolas Paz - 10 **17.00**  ·  Lucas Da Cunha - 6 **15.00**  ·  Nicolas Paz - 11 **21.00**  ·  Lucas Da Cunha - 7 **21.00**  ·  Anastasios Douvikas - 9 **13.00**  ·  Anastasios Douvikas - 10 **21.00**  ·  Zebedee Kennedy - 1 **1.07**  ·  Matteo Papaccioli - 1 **1.25**  ·  Federico Grilli - 1 **1.50**  ·  Cristiano De Paoli - 1 **1.83**  ·  Zebedee Kennedy - 2 **1.36**  ·  Matteo Papaccioli - 2 **2.10**  ·  Federico Grilli - 2 **3.25**  ·  Cristiano De Paoli - 2 **5.00**  ·  Zebedee Kennedy - 3 **2.10**  ·  Matteo Papaccioli - 3 **4.33**  ·  Federico Grilli - 3 **8.00**  ·  Cristiano De Paoli - 3 **15.00**  ·  Zebedee Kennedy - 4 **3.75**  ·  Matteo Papaccioli - 4 **10.00**  ·  Federico Grilli - 4 **21.00**  ·  Zebedee Kennedy - 5 **7.00**  ·  Matteo Papaccioli - 5 **21.00**  ·  Zebedee Kennedy - 6 **15.00**  ·  Zebedee Kennedy - 7 **21.00**  ·  Kevin Fustini - 1 **1.07**  ·  Cristian Mazzara - 1 **1.11**  ·  Kevin Fustini - 2 **1.36**  ·  Cristian Mazzara - 2 **1.53**  ·  Kevin Fustini - 3 **2.00**  ·  Cristian Mazzara - 3 **2.50**  ·  Kevin Fustini - 4 **3.50**  ·  Cristian Mazzara - 4 **4.50**  ·  Kevin Fustini - 5 **6.50**  ·  Cristian Mazzara - 5 **10.00**  ·  Kevin Fustini - 6 **13.00**  ·  Cristian Mazzara - 6 **21.00**  ·  Kevin Fustini - 7 **21.00**
-- **Anytime Goal Scorer:** Martin Baturina **3.40**  ·  Valentin Gomez **13.00**  ·  Troy Parrott **2.40**  ·  Nelson Deossa **3.20**  ·  Nicolas Paz **2.75**  ·  Facundo Bernal **7.00**  ·  Abdessamad Ezzalzouli **3.50**  ·  Jose Morante **5.00**  ·  Matteo Papaccioli **5.50**  ·  Junior Firpo **9.50**  ·  Maxence Caqueret **5.50**  ·  Cucho Hernandez **2.60**  ·  Yan Couto **9.50**  ·  Alberto Dossena **8.50**  ·  Edoardo Goldaniga **11.00**  ·  Lucas Da Cunha **5.00**  ·  Marc-Oliver Kempf **9.50**  ·  Antony **3.20**  ·  Alex Valle **7.50**  ·  Adrian Lahdo **5.50**  ·  Alarcon Isco **3.50**  ·  Hector Bellerin **13.00**  ·  Alvaro Fidalgo **5.00**  ·  Maximo Perrone **7.50**  ·  Jacobo Ramon **7.50**  ·  Cristiano De Paoli **11.00**  ·  Mattia Liberali **3.75**  ·  Zebedee Kennedy **3.50**  ·  Luis Milla **5.50**  ·  Federico Grilli **7.50**  ·  Kevin Fustini **3.40**  ·  Cristian Mazzara **4.00**  ·  Aitor Ruibal **3.75**  ·  Diego Llorente **11.00**  ·  Giovani Lo Celso **4.00**  ·  Marc Roca **7.50**  ·  Pablo Fornals **4.50**  ·  Natan Bernardo **13.00**  ·  Angel Ortiz **11.00**  ·  Rodrigo Riquelme **4.50**  ·  Marc Bartra **7.00**  ·  Willy Kambwala **13.00**  ·  Samuele Ricci **7.00**  ·  Dani Ceballos **7.50**  ·  Francisco Garcia **13.00**  ·  Anastasios Douvikas **2.10**  ·  Trevoh Chalobah **9.50**  ·  Ivan Smolcic **11.00**  ·  Kaiki **8.50**
-- **Player to Score or Assist:** Martin Baturina **2.05**  ·  Valentin Gomez **8.00**  ·  Troy Parrott **2.05**  ·  Nelson Deossa **2.50**  ·  Nicolas Paz **1.80**  ·  Facundo Bernal **4.33**  ·  Abdessamad Ezzalzouli **2.25**  ·  Jose Morante **2.62**  ·  Matteo Papaccioli **3.40**  ·  Junior Firpo **3.40**  ·  Maxence Caqueret **3.20**  ·  Cucho Hernandez **2.00**  ·  Yan Couto **3.50**  ·  Alberto Dossena **3.75**  ·  Edoardo Goldaniga **8.00**  ·  Lucas Da Cunha **3.00**  ·  Marc-Oliver Kempf **7.00**  ·  Antony **2.05**  ·  Alex Valle **3.60**  ·  Adrian Lahdo **3.40**  ·  Alarcon Isco **2.25**  ·  Hector Bellerin **4.75**  ·  Alvaro Fidalgo **2.88**  ·  Maximo Perrone **4.00**  ·  Jacobo Ramon **6.00**  ·  Cristiano De Paoli **7.00**  ·  Mattia Liberali **2.50**  ·  Zebedee Kennedy **2.20**  ·  Luis Milla **2.75**  ·  Federico Grilli **5.00**  ·  Kevin Fustini **2.40**  ·  Cristian Mazzara **2.50**  ·  Aitor Ruibal **2.30**  ·  Diego Llorente **7.00**  ·  Giovani Lo Celso **2.38**  ·  Marc Roca **3.75**  ·  Pablo Fornals **2.40**  ·  Natan Bernardo **8.00**  ·  Angel Ortiz **4.75**  ·  Rodrigo Riquelme **2.75**  ·  Marc Bartra **5.00**  ·  Willy Kambwala **7.00**  ·  Samuele Ricci **4.00**  ·  Dani Ceballos **3.75**  ·  Francisco Garcia **4.75**  ·  Anastasios Douvikas **1.91**  ·  Trevoh Chalobah **7.00**  ·  Ivan Smolcic **6.00**  ·  Kaiki **4.33**
+- **Home Corners Over/Under:**
+    - 4,5: más **2.10** · menos **1.67**
+- **Away Corners Over/Under:**
+    - 4,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.20**  ·  Menos de 4 **2.30**
+- **Total ShotOnGoal:**
+    - 9,5: más **1.73** · menos **2.00**
+- **ShotOnTarget 1x2:** 1 **2.05**  ·  X **7.50**  ·  2 **2.05**
+- **Total Shots:**
+    - 26,5: más **1.73** · menos **2.00**
+    - 28,5: más **1.80** · menos **1.91**
+- **Shots.1x2:** 1 **2.00**  ·  X **15.00**  ·  2 **1.83**
+- **Away Player Shots On Target Total:** Martin Baturina **29.00**  ·  Valentin Gomez **34.00**  ·  Troy Parrott **15.00**  ·  Nelson Deossa **21.00**  ·  Nicolas Paz **17.00**  ·  Facundo Bernal **29.00**  ·  Abdessamad Ezzalzouli **29.00**  ·  Matteo Papaccioli **26.00**  ·  Junior Firpo **23.00**  ·  Maxence Caqueret **51.00**  ·  Cucho Hernandez **15.00**  ·  Yan Couto **81.00**  ·  Alberto Dossena **11.00**  ·  Edoardo Goldaniga **13.00**  ·  Lucas Da Cunha **41.00**  ·  Marc-Oliver Kempf **13.00**  ·  Antony **51.00**  ·  Alex Valle **67.00**  ·  Adrian Lahdo **26.00**  ·  Alarcon Isco **29.00**  ·  Hector Bellerin **126.00**  ·  Alvaro Fidalgo **41.00**  ·  Jayden Addai **29.00**  ·  Maximo Perrone **126.00**  ·  Jacobo Ramon **12.00**  ·  Mattia Liberali **34.00**  ·  Zebedee Kennedy **13.00**  ·  Ettore Broggian **26.00**  ·  Luis Milla **101.00**  ·  Kevin Fustini **26.00**  ·  Cristian Mazzara **34.00**  ·  Aitor Ruibal **23.00**  ·  Assane Diao **29.00**  ·  Diego Llorente **17.00**  ·  Giovani Lo Celso **34.00**  ·  Marc Roca **67.00**  ·  Pablo Fornals **41.00**  ·  Natan Bernardo **17.00**  ·  Angel Ortiz **67.00**  ·  Rodrigo Riquelme **81.00**  ·  Marc Bartra **21.00**  ·  Willy Kambwala **17.00**  ·  Samuele Ricci **51.00**  ·  Dani Ceballos **67.00**  ·  Francisco Garcia **126.00**  ·  Anastasios Douvikas **13.00**  ·  Trevoh Chalobah **15.00**  ·  Ivan Smolcic **26.00**  ·  Kaiki **29.00**
+- **Away Player Shots Total:**
+    - 13,5: más **1.83** · menos **1.83**
+    - 14,5: más **1.83** · menos **1.83**
+- **Home Player Shots:** Abdessamad Ezzalzouli - 1 **1.05**  ·  Cucho Hernandez - 1 **1.04**  ·  Antony - 1 **1.03**  ·  Troy Parrott - 1 **1.03**  ·  Giovani Lo Celso - 1 **1.14**  ·  Aitor Ruibal - 1 **1.25**  ·  Nelson Deossa - 1 **1.07**  ·  Alarcon Isco - 1 **1.11**  ·  Rodrigo Riquelme - 1 **1.10**  ·  Facundo Bernal - 1 **1.33**  ·  Pablo Fornals - 1 **1.30**  ·  Alvaro Fidalgo - 1 **1.57**  ·  Marc Bartra - 1 **1.73**  ·  Marc Roca - 1 **1.50**  ·  Junior Firpo - 1 **2.00**  ·  Diego Llorente - 1 **3.25**  ·  Valentin Gomez - 1 **2.00**  ·  Natan Bernardo - 1 **2.75**  ·  Angel Ortiz - 1 **2.20**  ·  Francisco Garcia - 1 **1.57**  ·  Hector Bellerin - 1 **2.50**  ·  Abdessamad Ezzalzouli - 2 **1.25**  ·  Cucho Hernandez - 2 **1.22**  ·  Antony - 2 **1.20**  ·  Troy Parrott - 2 **1.18**  ·  Giovani Lo Celso - 2 **1.62**  ·  Aitor Ruibal - 2 **2.00**  ·  Nelson Deossa - 2 **1.36**  ·  Alarcon Isco - 2 **1.50**  ·  Rodrigo Riquelme - 2 **1.44**  ·  Facundo Bernal - 2 **2.38**  ·  Pablo Fornals - 2 **2.25**  ·  Alvaro Fidalgo - 2 **3.50**  ·  Marc Bartra - 2 **4.00**  ·  Marc Roca - 2 **3.25**  ·  Junior Firpo - 2 **6.00**  ·  Diego Llorente - 2 **13.00**  ·  Valentin Gomez - 2 **6.00**  ·  Natan Bernardo - 2 **11.00**  ·  Angel Ortiz - 2 **7.00**  ·  Francisco Garcia - 2 **3.50**  ·  Hector Bellerin - 2 **9.00**  ·  Abdessamad Ezzalzouli - 3 **1.80**  ·  Cucho Hernandez - 3 **1.67**  ·  Antony - 3 **1.57**  ·  Troy Parrott - 3 **1.57**  ·  Giovani Lo Celso - 3 **2.75**  ·  Aitor Ruibal - 3 **4.00**  ·  Nelson Deossa - 3 **2.10**  ·  Alarcon Isco - 3 **2.50**  ·  Rodrigo Riquelme - 3 **2.38**  ·  Facundo Bernal - 3 **5.50**  ·  Pablo Fornals - 3 **5.00**  ·  Alvaro Fidalgo - 3 **9.00**  ·  Marc Bartra - 3 **11.00**  ·  Marc Roca - 3 **8.00**  ·  Junior Firpo - 3 **19.00**  ·  Diego Llorente - 3 **11.00**  ·  Valentin Gomez - 3 **19.00**  ·  Natan Bernardo - 3 **21.00**  ·  Angel Ortiz - 3 **21.00**  ·  Francisco Garcia - 3 **9.00**  ·  Hector Bellerin - 3 **21.00**  ·  Abdessamad Ezzalzouli - 4 **2.75**  ·  Cucho Hernandez - 4 **2.62**  ·  Antony - 4 **2.38**  ·  Troy Parrott - 4 **2.25**  ·  Giovani Lo Celso - 4 **5.50**  ·  Aitor Ruibal - 4 **10.00**  ·  Nelson Deossa - 4 **3.50**  ·  Alarcon Isco - 4 **4.50**  ·  Rodrigo Riquelme - 4 **4.33**  ·  Facundo Bernal - 4 **13.00**  ·  Pablo Fornals - 4 **11.00**  ·  Alvaro Fidalgo - 4 **21.00**  ·  Marc Bartra - 4 **13.00**  ·  Abdessamad Ezzalzouli - 5 **5.00**  ·  Cucho Hernandez - 5 **4.50**  ·  Antony - 5 **4.00**  ·  Troy Parrott - 5 **3.75**  ·  Giovani Lo Celso - 5 **13.00**  ·  Aitor Ruibal - 5 **21.00**  ·  Nelson Deossa - 5 **7.00**  ·  Alarcon Isco - 5 **10.00**  ·  Rodrigo Riquelme - 5 **9.00**  ·  Facundo Bernal - 5 **19.00**  ·  Pablo Fornals - 5 **21.00**  ·  Alvaro Fidalgo - 5 **19.00**  ·  Abdessamad Ezzalzouli - 6 **10.00**  ·  Cucho Hernandez - 6 **9.00**  ·  Antony - 6 **8.00**  ·  Troy Parrott - 6 **7.00**  ·  Giovani Lo Celso - 6 **21.00**  ·  Aitor Ruibal - 6 **11.00**  ·  Nelson Deossa - 6 **15.00**  ·  Alarcon Isco - 6 **19.00**  ·  Rodrigo Riquelme - 6 **19.00**  ·  Pablo Fornals - 6 **21.00**  ·  Abdessamad Ezzalzouli - 7 **19.00**  ·  Cucho Hernandez - 7 **17.00**  ·  Antony - 7 **15.00**  ·  Troy Parrott - 7 **13.00**  ·  Giovani Lo Celso - 7 **21.00**  ·  Aitor Ruibal - 7 **21.00**  ·  Nelson Deossa - 7 **21.00**  ·  Abdessamad Ezzalzouli - 8 **21.00**  ·  Cucho Hernandez - 8 **21.00**  ·  Antony - 8 **21.00**  ·  Troy Parrott - 8 **21.00**  ·  Marc Roca - 4 **21.00**  ·  Francisco Garcia - 4 **21.00**  ·  Diego Llorente - 4 **21.00**  ·  Dani Ceballos - 1 **1.20**  ·  Dani Ceballos - 2 **1.83**  ·  Dani Ceballos - 3 **3.50**  ·  Dani Ceballos - 4 **8.00**  ·  Dani Ceballos - 5 **17.00**  ·  Alarcon Isco - 7 **21.00**  ·  Nelson Deossa - 8 **13.00**  ·  Jose Morante - 3 **2.62**  ·  Jose Morante - 1 **1.11**  ·  Jose Morante - 2 **1.53**  ·  Jose Morante - 4 **5.00**  ·  Jose Morante - 5 **11.00**  ·  Jose Morante - 6 **21.00**  ·  Nelson Deossa - 9 **21.00**
+- **Away Player Shots:** Willy Kambwala - 1 **3.25**  ·  Willy Kambwala - 2 **13.00**  ·  Willy Kambwala - 3 **21.00**  ·  Nicolas Paz - 1 **1.01**  ·  Anastasios Douvikas - 1 **1.07**  ·  Martin Baturina - 1 **1.18**  ·  Mattia Liberali - 1 **1.28**  ·  Lucas Da Cunha - 1 **1.08**  ·  Kaiki - 1 **2.00**  ·  Luis Milla - 1 **1.44**  ·  Maxence Caqueret - 1 **1.44**  ·  Jacobo Ramon - 1 **1.40**  ·  Adrian Lahdo - 1 **1.44**  ·  Alberto Dossena - 1 **2.00**  ·  Alex Valle - 1 **1.67**  ·  Maximo Perrone - 1 **2.00**  ·  Marc-Oliver Kempf - 1 **1.73**  ·  Edoardo Goldaniga - 1 **3.25**  ·  Trevoh Chalobah - 1 **2.20**  ·  Yan Couto - 1 **1.53**  ·  Ivan Smolcic - 1 **2.00**  ·  Nicolas Paz - 2 **1.10**  ·  Anastasios Douvikas - 2 **1.33**  ·  Martin Baturina - 2 **1.83**  ·  Mattia Liberali - 2 **2.20**  ·  Lucas Da Cunha - 2 **1.40**  ·  Kaiki - 2 **6.00**  ·  Luis Milla - 2 **3.00**  ·  Maxence Caqueret - 2 **3.00**  ·  Jacobo Ramon - 2 **2.75**  ·  Adrian Lahdo - 2 **3.00**  ·  Alberto Dossena - 2 **6.00**  ·  Alex Valle - 2 **4.00**  ·  Maximo Perrone - 2 **6.00**  ·  Marc-Oliver Kempf - 2 **4.33**  ·  Edoardo Goldaniga - 2 **13.00**  ·  Trevoh Chalobah - 2 **7.00**  ·  Yan Couto - 2 **3.40**  ·  Ivan Smolcic - 2 **6.00**  ·  Nicolas Paz - 3 **1.33**  ·  Anastasios Douvikas - 3 **2.00**  ·  Martin Baturina - 3 **3.40**  ·  Mattia Liberali - 3 **4.50**  ·  Lucas Da Cunha - 3 **2.10**  ·  Kaiki - 3 **19.00**  ·  Luis Milla - 3 **8.00**  ·  Maxence Caqueret - 3 **8.00**  ·  Jacobo Ramon - 3 **6.50**  ·  Adrian Lahdo - 3 **8.00**  ·  Alberto Dossena - 3 **19.00**  ·  Alex Valle - 3 **11.00**  ·  Maximo Perrone - 3 **19.00**  ·  Marc-Oliver Kempf - 3 **13.00**  ·  Edoardo Goldaniga - 3 **13.00**  ·  Trevoh Chalobah - 3 **21.00**  ·  Yan Couto - 3 **9.00**  ·  Nicolas Paz - 4 **1.80**  ·  Anastasios Douvikas - 4 **3.40**  ·  Martin Baturina - 4 **7.00**  ·  Mattia Liberali - 4 **11.00**  ·  Lucas Da Cunha - 4 **3.75**  ·  Kaiki - 4 **10.00**  ·  Luis Milla - 4 **19.00**  ·  Maxence Caqueret - 4 **19.00**  ·  Jacobo Ramon - 4 **17.00**  ·  Nicolas Paz - 5 **2.62**  ·  Anastasios Douvikas - 5 **6.50**  ·  Martin Baturina - 5 **17.00**  ·  Mattia Liberali - 5 **21.00**  ·  Nicolas Paz - 6 **4.33**  ·  Anastasios Douvikas - 6 **13.00**  ·  Martin Baturina - 6 **6.00**  ·  Nicolas Paz - 7 **8.00**  ·  Anastasios Douvikas - 7 **21.00**  ·  Nicolas Paz - 8 **15.00**  ·  Nicolas Paz - 9 **21.00**  ·  Samuele Ricci - 1 **1.73**  ·  Samuele Ricci - 2 **4.33**  ·  Samuele Ricci - 3 **13.00**  ·  Samuele Ricci - 4 **11.00**  ·  Samuele Ricci - 5 **21.00**  ·  Ivan Smolcic - 3 **19.00**  ·  Alex Valle - 4 **21.00**  ·  Adrian Lahdo - 4 **19.00**  ·  Yan Couto - 4 **21.00**  ·  Maximo Perrone - 4 **21.00**  ·  Alberto Dossena - 4 **19.00**  ·  Marc-Oliver Kempf - 4 **21.00**  ·  Kaiki - 5 **21.00**  ·  Adrian Lahdo - 5 **21.00**  ·  Maxence Caqueret - 5 **17.00**  ·  Lucas Da Cunha - 5 **7.00**  ·  Anastasios Douvikas - 8 **7.00**  ·  Luis Milla - 5 **15.00**  ·  Mattia Liberali - 6 **17.00**  ·  Martin Baturina - 7 **11.00**  ·  Martin Baturina - 8 **21.00**  ·  Nicolas Paz - 10 **17.00**  ·  Lucas Da Cunha - 6 **15.00**  ·  Nicolas Paz - 11 **21.00**  ·  Lucas Da Cunha - 7 **21.00**  ·  Anastasios Douvikas - 9 **13.00**  ·  Anastasios Douvikas - 10 **21.00**  ·  Zebedee Kennedy - 1 **1.04**  ·  Matteo Papaccioli - 1 **1.44**  ·  Federico Grilli - 1 **1.40**  ·  Cristiano De Paoli - 1 **2.20**  ·  Zebedee Kennedy - 2 **1.25**  ·  Matteo Papaccioli - 2 **3.00**  ·  Federico Grilli - 2 **2.75**  ·  Cristiano De Paoli - 2 **7.00**  ·  Zebedee Kennedy - 3 **1.73**  ·  Matteo Papaccioli - 3 **8.00**  ·  Federico Grilli - 3 **6.50**  ·  Cristiano De Paoli - 3 **21.00**  ·  Zebedee Kennedy - 4 **2.62**  ·  Matteo Papaccioli - 4 **19.00**  ·  Federico Grilli - 4 **17.00**  ·  Zebedee Kennedy - 5 **4.50**  ·  Matteo Papaccioli - 5 **21.00**  ·  Zebedee Kennedy - 6 **9.00**  ·  Zebedee Kennedy - 7 **17.00**  ·  Kevin Fustini - 1 **1.08**  ·  Cristian Mazzara - 1 **1.28**  ·  Kevin Fustini - 2 **1.40**  ·  Cristian Mazzara - 2 **2.20**  ·  Kevin Fustini - 3 **2.10**  ·  Cristian Mazzara - 3 **4.50**  ·  Kevin Fustini - 4 **3.75**  ·  Cristian Mazzara - 4 **11.00**  ·  Kevin Fustini - 5 **8.00**  ·  Cristian Mazzara - 5 **21.00**  ·  Kevin Fustini - 6 **15.00**  ·  Cristian Mazzara - 6 **21.00**  ·  Kevin Fustini - 7 **21.00**
+- **Player Fouls Committed:** Willy Kambwala - 1 **1.40**  ·  Willy Kambwala - 2 **2.75**  ·  Willy Kambwala - 3 **7.00**  ·  Willy Kambwala - 4 **19.00**  ·  Abdessamad Ezzalzouli - 1 **1.44**  ·  Cucho Hernandez - 1 **1.30**  ·  Antony - 1 **1.40**  ·  Troy Parrott - 1 **1.67**  ·  Giovani Lo Celso - 1 **1.57**  ·  Aitor Ruibal - 1 **1.20**  ·  Nelson Deossa - 1 **1.20**  ·  Alarcon Isco - 1 **1.33**  ·  Rodrigo Riquelme - 1 **1.40**  ·  Facundo Bernal - 1 **1.25**  ·  Pablo Fornals - 1 **1.40**  ·  Alvaro Fidalgo - 1 **1.40**  ·  Marc Bartra - 1 **1.57**  ·  Marc Roca - 1 **1.14**  ·  Junior Firpo - 1 **1.12**  ·  Diego Llorente - 1 **1.44**  ·  Valentin Gomez - 1 **1.14**  ·  Natan Bernardo - 1 **1.44**  ·  Angel Ortiz - 1 **1.20**  ·  Francisco Garcia - 1 **1.30**  ·  Hector Bellerin - 1 **1.44**  ·  Abdessamad Ezzalzouli - 2 **3.25**  ·  Cucho Hernandez - 2 **2.38**  ·  Antony - 2 **2.75**  ·  Troy Parrott - 2 **4.33**  ·  Giovani Lo Celso - 2 **3.75**  ·  Aitor Ruibal - 2 **1.83**  ·  Nelson Deossa - 2 **1.91**  ·  Alarcon Isco - 2 **2.50**  ·  Rodrigo Riquelme - 2 **2.75**  ·  Facundo Bernal - 2 **2.10**  ·  Pablo Fornals - 2 **2.75**  ·  Alvaro Fidalgo - 2 **2.75**  ·  Marc Bartra - 2 **3.75**  ·  Marc Roca - 2 **1.67**  ·  Junior Firpo - 2 **1.57**  ·  Diego Llorente - 2 **3.00**  ·  Valentin Gomez - 2 **1.67**  ·  Natan Bernardo - 2 **3.25**  ·  Angel Ortiz - 2 **1.83**  ·  Francisco Garcia - 2 **2.38**  ·  Hector Bellerin - 2 **3.25**  ·  Abdessamad Ezzalzouli - 3 **8.00**  ·  Cucho Hernandez - 3 **5.50**  ·  Antony - 3 **7.00**  ·  Troy Parrott - 3 **13.00**  ·  Giovani Lo Celso - 3 **11.00**  ·  Aitor Ruibal - 3 **3.75**  ·  Nelson Deossa - 3 **3.75**  ·  Alarcon Isco - 3 **6.00**  ·  Rodrigo Riquelme - 3 **7.00**  ·  Facundo Bernal - 3 **4.50**  ·  Pablo Fornals - 3 **7.00**  ·  Alvaro Fidalgo - 3 **7.00**  ·  Marc Bartra - 3 **11.00**  ·  Marc Roca - 3 **3.00**  ·  Junior Firpo - 3 **2.75**  ·  Diego Llorente - 3 **8.00**  ·  Valentin Gomez - 3 **3.00**  ·  Natan Bernardo - 3 **8.00**  ·  Angel Ortiz - 3 **3.75**  ·  Francisco Garcia - 3 **5.50**  ·  Hector Bellerin - 3 **8.00**  ·  Abdessamad Ezzalzouli - 4 **21.00**  ·  Cucho Hernandez - 4 **13.00**  ·  Antony - 4 **19.00**  ·  Giovani Lo Celso - 4 **26.00**  ·  Aitor Ruibal - 4 **9.00**  ·  Nelson Deossa - 4 **9.00**  ·  Alarcon Isco - 4 **15.00**  ·  Rodrigo Riquelme - 4 **19.00**  ·  Facundo Bernal - 4 **11.00**  ·  Pablo Fornals - 4 **19.00**  ·  Alvaro Fidalgo - 4 **19.00**  ·  Marc Bartra - 4 **26.00**  ·  Aitor Ruibal - 5 **21.00**  ·  Nelson Deossa - 5 **21.00**  ·  Facundo Bernal - 5 **26.00**  ·  Nicolas Paz - 1 **1.12**  ·  Anastasios Douvikas - 1 **1.36**  ·  Martin Baturina - 1 **1.50**  ·  Mattia Liberali - 1 **1.17**  ·  Lucas Da Cunha - 1 **1.57**  ·  Kaiki - 1 **1.17**  ·  Luis Milla - 1 **1.57**  ·  Maxence Caqueret - 1 **1.18**  ·  Jacobo Ramon - 1 **1.44**  ·  Adrian Lahdo - 1 **1.20**  ·  Alberto Dossena - 1 **1.57**  ·  Alex Valle - 1 **1.30**  ·  Maximo Perrone - 1 **1.33**  ·  Marc-Oliver Kempf - 1 **1.62**  ·  Edoardo Goldaniga - 1 **1.25**  ·  Trevoh Chalobah - 1 **1.67**  ·  Yan Couto - 1 **1.30**  ·  Ivan Smolcic - 1 **1.17**  ·  Nicolas Paz - 2 **1.62**  ·  Anastasios Douvikas - 2 **2.62**  ·  Martin Baturina - 2 **3.40**  ·  Mattia Liberali - 2 **1.80**  ·  Lucas Da Cunha - 2 **3.75**  ·  Kaiki - 2 **1.80**  ·  Luis Milla - 2 **3.75**  ·  Maxence Caqueret - 2 **1.83**  ·  Jacobo Ramon - 2 **3.25**  ·  Adrian Lahdo - 2 **1.83**  ·  Alberto Dossena - 2 **3.75**  ·  Alex Valle - 2 **2.38**  ·  Maximo Perrone - 2 **2.50**  ·  Marc-Oliver Kempf - 2 **4.00**  ·  Edoardo Goldaniga - 2 **2.10**  ·  Trevoh Chalobah - 2 **4.33**  ·  Yan Couto - 2 **2.38**  ·  Ivan Smolcic - 2 **1.80**  ·  Nicolas Paz - 3 **2.75**  ·  Anastasios Douvikas - 3 **6.00**  ·  Martin Baturina - 3 **10.00**  ·  Mattia Liberali - 3 **3.40**  ·  Lucas Da Cunha - 3 **11.00**  ·  Kaiki - 3 **3.40**  ·  Luis Milla - 3 **11.00**  ·  Maxence Caqueret - 3 **3.50**  ·  Jacobo Ramon - 3 **8.00**  ·  Adrian Lahdo - 3 **3.75**  ·  Alberto Dossena - 3 **11.00**  ·  Alex Valle - 3 **5.50**  ·  Maximo Perrone - 3 **5.50**  ·  Marc-Oliver Kempf - 3 **11.00**  ·  Edoardo Goldaniga - 3 **4.50**  ·  Trevoh Chalobah - 3 **13.00**  ·  Yan Couto - 3 **5.50**  ·  Nicolas Paz - 4 **6.00**  ·  Anastasios Douvikas - 4 **17.00**  ·  Martin Baturina - 4 **26.00**  ·  Mattia Liberali - 4 **8.00**  ·  Lucas Da Cunha - 4 **26.00**  ·  Kaiki - 4 **8.00**  ·  Luis Milla - 4 **26.00**  ·  Maxence Caqueret - 4 **8.00**  ·  Jacobo Ramon - 4 **21.00**  ·  Nicolas Paz - 5 **13.00**  ·  Mattia Liberali - 5 **17.00**  ·  Nicolas Paz - 6 **26.00**  ·  Samuele Ricci - 1 **1.33**  ·  Samuele Ricci - 2 **2.50**  ·  Samuele Ricci - 3 **5.50**  ·  Samuele Ricci - 4 **15.00**  ·  Ivan Smolcic - 3 **3.40**  ·  Alex Valle - 4 **13.00**  ·  Ivan Smolcic - 4 **8.00**  ·  Adrian Lahdo - 4 **9.00**  ·  Yan Couto - 4 **13.00**  ·  Maximo Perrone - 4 **15.00**  ·  Edoardo Goldaniga - 4 **11.00**  ·  Alberto Dossena - 4 **26.00**  ·  Kaiki - 5 **17.00**  ·  Ivan Smolcic - 5 **17.00**  ·  Adrian Lahdo - 5 **21.00**  ·  Maxence Caqueret - 5 **19.00**  ·  Edoardo Goldaniga - 5 **26.00**  ·  Junior Firpo - 4 **5.50**  ·  Marc Roca - 4 **6.50**  ·  Angel Ortiz - 4 **9.00**  ·  Valentin Gomez - 4 **6.50**  ·  Francisco Garcia - 4 **13.00**  ·  Diego Llorente - 4 **21.00**  ·  Hector Bellerin - 4 **21.00**  ·  Junior Firpo - 5 **13.00**  ·  Marc Roca - 5 **15.00**  ·  Angel Ortiz - 5 **21.00**  ·  Valentin Gomez - 5 **15.00**  ·  Natan Bernardo - 4 **21.00**  ·  Junior Firpo - 6 **26.00**  ·  Dani Ceballos - 1 **1.30**  ·  Dani Ceballos - 2 **2.38**  ·  Dani Ceballos - 3 **5.50**  ·  Dani Ceballos - 4 **13.00**  ·  Jose Morante - 3 **7.00**  ·  Jose Morante - 1 **1.40**  ·  Jose Morante - 2 **2.75**  ·  Jose Morante - 4 **19.00**  ·  Zebedee Kennedy - 1 **1.62**  ·  Matteo Papaccioli - 1 **1.20**  ·  Federico Grilli - 1 **1.67**  ·  Cristiano De Paoli - 1 **1.83**  ·  Zebedee Kennedy - 2 **4.00**  ·  Matteo Papaccioli - 2 **1.83**  ·  Federico Grilli - 2 **4.33**  ·  Cristiano De Paoli - 2 **5.50**  ·  Zebedee Kennedy - 3 **11.00**  ·  Matteo Papaccioli - 3 **3.75**  ·  Federico Grilli - 3 **13.00**  ·  Cristiano De Paoli - 3 **17.00**  ·  Matteo Papaccioli - 4 **9.00**  ·  Matteo Papaccioli - 5 **21.00**  ·  Kevin Fustini - 1 **1.44**  ·  Cristian Mazzara - 1 **1.67**  ·  Kevin Fustini - 2 **3.00**  ·  Cristian Mazzara - 2 **4.33**  ·  Kevin Fustini - 3 **8.00**  ·  Cristian Mazzara - 3 **13.00**  ·  Kevin Fustini - 4 **21.00**
+- **Goalkeeper Saves:** Alvaro Valles - 2 **1.14**  ·  Alvaro Valles - 3 **1.50**  ·  Alvaro Valles - 4 **2.20**  ·  Alvaro Valles - 5 **3.75**  ·  Alvaro Valles - 6 **7.00**  ·  Jean Butez - 2 **1.12**  ·  Jean Butez - 3 **1.44**  ·  Jean Butez - 4 **2.10**  ·  Jean Butez - 5 **3.50**  ·  Jean Butez - 6 **6.50**
+- **Anytime Goal Scorer:** Martin Baturina **3.40**  ·  Valentin Gomez **13.00**  ·  Troy Parrott **2.40**  ·  Nelson Deossa **3.20**  ·  Nicolas Paz **2.75**  ·  Facundo Bernal **7.00**  ·  Abdessamad Ezzalzouli **3.50**  ·  Jose Morante **5.00**  ·  Matteo Papaccioli **5.50**  ·  Junior Firpo **9.50**  ·  Maxence Caqueret **5.50**  ·  Cucho Hernandez **2.60**  ·  Yan Couto **9.50**  ·  Alberto Dossena **8.50**  ·  Edoardo Goldaniga **11.00**  ·  Lucas Da Cunha **5.00**  ·  Marc-Oliver Kempf **9.50**  ·  Antony **3.20**  ·  Alex Valle **7.50**  ·  Adrian Lahdo **5.50**  ·  Alarcon Isco **3.50**  ·  Hector Bellerin **13.00**  ·  Alvaro Fidalgo **5.00**  ·  Jayden Addai **3.40**  ·  Maximo Perrone **7.50**  ·  Jacobo Ramon **7.50**  ·  Cristiano De Paoli **11.00**  ·  Mattia Liberali **3.75**  ·  Zebedee Kennedy **3.50**  ·  Ettore Broggian **4.00**  ·  Luis Milla **5.50**  ·  Federico Grilli **7.50**  ·  Kevin Fustini **3.40**  ·  Cristian Mazzara **4.00**  ·  Aitor Ruibal **3.75**  ·  Assane Diao **3.40**  ·  Diego Llorente **11.00**  ·  Giovani Lo Celso **4.00**  ·  Marc Roca **7.50**  ·  Pablo Fornals **4.50**  ·  Natan Bernardo **13.00**  ·  Angel Ortiz **11.00**  ·  Rodrigo Riquelme **4.50**  ·  Marc Bartra **7.00**  ·  Willy Kambwala **13.00**  ·  Samuele Ricci **7.00**  ·  Dani Ceballos **7.50**  ·  Francisco Garcia **13.00**  ·  Anastasios Douvikas **2.10**  ·  Trevoh Chalobah **9.50**  ·  Ivan Smolcic **11.00**  ·  Kaiki **8.50**
+- **Player to Score or Assist:** Martin Baturina **2.00**  ·  Valentin Gomez **8.00**  ·  Troy Parrott **2.00**  ·  Nelson Deossa **2.40**  ·  Nicolas Paz **1.80**  ·  Facundo Bernal **4.33**  ·  Abdessamad Ezzalzouli **2.25**  ·  Jose Morante **2.62**  ·  Matteo Papaccioli **3.20**  ·  Junior Firpo **3.40**  ·  Maxence Caqueret **3.20**  ·  Cucho Hernandez **2.00**  ·  Yan Couto **3.50**  ·  Alberto Dossena **3.75**  ·  Edoardo Goldaniga **8.00**  ·  Lucas Da Cunha **3.00**  ·  Marc-Oliver Kempf **7.00**  ·  Antony **2.05**  ·  Alex Valle **3.60**  ·  Adrian Lahdo **3.20**  ·  Alarcon Isco **2.25**  ·  Hector Bellerin **4.75**  ·  Alvaro Fidalgo **2.88**  ·  Jayden Addai **2.40**  ·  Maximo Perrone **4.00**  ·  Jacobo Ramon **6.00**  ·  Cristiano De Paoli **7.00**  ·  Mattia Liberali **2.50**  ·  Zebedee Kennedy **2.20**  ·  Ettore Broggian **2.50**  ·  Luis Milla **2.75**  ·  Federico Grilli **5.00**  ·  Kevin Fustini **2.40**  ·  Cristian Mazzara **2.50**  ·  Aitor Ruibal **2.30**  ·  Assane Diao **2.40**  ·  Diego Llorente **7.00**  ·  Giovani Lo Celso **2.38**  ·  Marc Roca **3.75**  ·  Pablo Fornals **2.40**  ·  Natan Bernardo **8.00**  ·  Angel Ortiz **4.75**  ·  Rodrigo Riquelme **2.75**  ·  Marc Bartra **4.75**  ·  Willy Kambwala **7.00**  ·  Samuele Ricci **4.00**  ·  Dani Ceballos **3.75**  ·  Francisco Garcia **4.75**  ·  Anastasios Douvikas **1.83**  ·  Trevoh Chalobah **7.00**  ·  Ivan Smolcic **6.00**  ·  Kaiki **4.00**
 
 ## Estadísticas de equipo
 | | Real Betis (total) | Real Betis en casa | Como (total) | Como fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 9 | 20 | 10 |
-| Forma (últimos 5) | VDVEV | DVVDV | DDVVV | DDVVV |
-| Balance | 14V 3E 4D | 7V 0E 2D | 13V 2E 5D | 5V 1E 4D |
-| Goles a favor / partido | 1,76 | 1,78 | 2,15 | 2,40 |
-| Goles en contra / partido | 1,24 | 1,22 | 1,00 | 1,50 |
-| Goles a favor 1ª parte | 0,71 | 0,67 | 0,90 | 1,10 |
-| Goles a favor 2ª parte | 1,05 | 1,11 | 1,25 | 1,30 |
-| Goles en contra 1ª parte | 0,38 | 0,22 | 0,55 | 1,10 |
-| Goles en contra 2ª parte | 0,86 | 1,00 | 0,45 | 0,40 |
-| Más de 1,5 goles | 67% | 44% | 85% | 100% |
-| Más de 2,5 goles | 48% | 44% | 50% | 60% |
-| Más de 3,5 goles | 33% | 33% | 35% | 50% |
-| Ambos marcan | 57% | 44% | 50% | 70% |
-| Portería a cero | 38% | 44% | 30% | 0% |
-| Se queda sin marcar | 10% | 11% | 25% | 30% |
-| xG a favor | 1,54 | 1,60 | 1,78 | 1,70 |
-| xG en contra | 1,59 | 1,56 | 1,14 | 1,52 |
-| Tiros / partido | 17,4 | 17,0 | 17,0 | 17,0 |
-| Tiros a puerta / partido | 6,3 | 6,7 | 5,9 | 6,3 |
+| Partidos analizados | 22 | 9 | 20 | 10 |
+| Forma (últimos 5) | VVDVE | DVVDV | DDVVV | DDVVV |
+| Balance | 15V 3E 4D | 7V 0E 2D | 13V 2E 5D | 5V 1E 4D |
+| Goles a favor / partido | 1,95 | 1,78 | 2,15 | 2,40 |
+| Goles en contra / partido | 1,41 | 1,22 | 1,00 | 1,50 |
+| Goles a favor 1ª parte | 0,73 | 0,67 | 0,90 | 1,10 |
+| Goles a favor 2ª parte | 1,23 | 1,11 | 1,25 | 1,30 |
+| Goles en contra 1ª parte | 0,45 | 0,22 | 0,55 | 1,10 |
+| Goles en contra 2ª parte | 0,95 | 1,00 | 0,45 | 0,40 |
+| Más de 1,5 goles | 68% | 44% | 85% | 100% |
+| Más de 2,5 goles | 50% | 44% | 50% | 60% |
+| Más de 3,5 goles | 36% | 33% | 35% | 50% |
+| Ambos marcan | 59% | 44% | 50% | 70% |
+| Portería a cero | 36% | 44% | 30% | 0% |
+| Se queda sin marcar | 9% | 11% | 25% | 30% |
+| xG a favor | 1,56 | 1,60 | 1,78 | 1,70 |
+| xG en contra | 1,68 | 1,56 | 1,14 | 1,52 |
+| Tiros / partido | 17,2 | 17,0 | 17,0 | 17,0 |
+| Tiros a puerta / partido | 6,4 | 6,7 | 5,9 | 6,3 |
 | Tiros recibidos | 13,9 | 12,4 | 11,6 | 14,2 |
-| Tiros a puerta recibidos | 4,7 | 4,8 | 3,3 | 4,1 |
-| Posesión media % | 54 | 52 | 62 | 60 |
-| Córners a favor | 5,5 | 5,8 | 5,6 | 5,3 |
-| Córners en contra | 4,8 | 4,1 | 3,9 | 4,6 |
+| Tiros a puerta recibidos | 4,8 | 4,8 | 3,3 | 4,1 |
+| Posesión media % | 53 | 52 | 62 | 60 |
+| Córners a favor | 5,4 | 5,8 | 5,6 | 5,3 |
+| Córners en contra | 5,0 | 4,1 | 3,9 | 4,6 |
 | Córners a favor 1ª parte | 2,8 | 3,3 | 2,6 | 2,5 |
-| Córners a favor 2ª parte | 2,4 | 2,4 | 3,0 | 2,8 |
-| Córners totales del partido | 10,3 | 9,9 | 9,4 | 9,9 |
+| Córners a favor 2ª parte | 2,3 | 2,4 | 3,0 | 2,8 |
+| Córners totales del partido | 10,4 | 9,9 | 9,4 | 9,9 |
 | Córners totales 1ª parte | 4,6 | 4,9 | 4,2 | 4,2 |
-| Córners totales 2ª parte | 5,3 | 5,0 | 5,3 | 5,7 |
-| Más de 8,5 córners | 62% | 56% | 60% | 70% |
-| Más de 9,5 córners | 52% | 44% | 45% | 50% |
-| Más de 10,5 córners | 43% | 44% | 35% | 40% |
-| Faltas cometidas | 10,6 | 10,7 | 9,0 | 9,0 |
+| Córners totales 2ª parte | 5,4 | 5,0 | 5,3 | 5,7 |
+| Más de 8,5 córners | 64% | 56% | 60% | 70% |
+| Más de 9,5 córners | 55% | 44% | 45% | 50% |
+| Más de 10,5 córners | 45% | 44% | 35% | 40% |
+| Faltas cometidas | 10,4 | 10,7 | 9,0 | 9,0 |
 | Faltas recibidas | 13,0 | 14,1 | 11,5 | 13,0 |
 | Amarillas propias | 2,1 | 2,6 | 1,1 | 0,9 |
-| Amarillas del rival | 2,8 | 3,1 | 1,8 | 1,8 |
-| Rojas / partido | 0,10 | 0,11 | 0,00 | 0,00 |
+| Amarillas del rival | 2,6 | 3,1 | 1,8 | 1,8 |
+| Rojas / partido | 0,09 | 0,11 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Real Betis | Recibe Real Betis | Tarjetas Real Betis | Goles Como | Recibe Como | Tarjetas Como |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 2 | 3 | 3 | 2 | 3 |
+| 1-15' | 3 | 3 | 3 | 3 | 2 | 3 |
 | 16-30' | 1 | 3 | 3 | 6 | 7 | 1 |
-| 31-45' | 11 | 3 | 6 | 9 | 2 | 4 |
-| 46-60' | 8 | 7 | 5 | 12 | 3 | 4 |
-| 61-75' | 4 | 6 | 8 | 3 | 2 | 4 |
-| 76-90' | 10 | 5 | 21 | 10 | 4 | 7 |
+| 31-45' | 12 | 4 | 6 | 9 | 2 | 4 |
+| 46-60' | 11 | 7 | 5 | 12 | 3 | 4 |
+| 61-75' | 4 | 8 | 8 | 3 | 2 | 4 |
+| 76-90' | 12 | 6 | 23 | 10 | 4 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Real Betis:** G. Lo Celso (baja, Knee Injury); I. Losada (baja, Coach's Decision)
+**Como:** E. Goldaniga (baja, Off the Roster); W. Kambwala (baja, Off the Roster); M. Kean (baja, Leg Injury); A. Lahdo (baja, Off the Roster); L. Milla (baja, Thigh Injury); J. Rodriguez (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes
 - 2025-08-06 · Friendlies Clubs: Real Betis 2-3 Como
@@ -110,35 +132,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Real Betis
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | LaLiga | Atletico Madrid 5-6 Real Betis | fuera | 3-8 | 13 (9) - 15 (7) | 2-0 |
 | 2026-12-01 | Copa del Rey | Extremadura 1924 1-3 Real Betis | fuera | 4-3 | 25 (7) - 13 (3) | 1-4 |
 | 2026-11-28 | LaLiga | Real Betis 0-1 Rayo Vallecano | casa | 9-2 | 14 (5) - 13 (4) | 4-2 |
 | 2026-11-24 | Champions League | Slovan Bratislava 0-2 Real Betis | fuera | 4-1 | 17 (6) - 10 (2) | 1-1 |
 | 2026-11-21 | LaLiga | Sevilla 1-1 Real Betis | fuera | 2-7 | 6 (3) - 25 (6) | 4-5 |
 | 2026-11-12 | Copa del Rey | Navalcarnero 2-3 Real Betis | fuera | 13-3 | 29 (11) - 12 (4) | 4-4 |
-| 2026-11-08 | LaLiga | Elche 0-2 Real Betis | fuera | 8-9 | 18 (9) - 13 (1) | 0-4 |
 
 ## Jugadores de Real Betis
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Álvaro Vallés | G | 19 | 1705 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| Natan | D | 17 | 1427 | 1 | 0 | 7 | 0,4 | 2 | 0,1 | 6 | 8 | 0,5 | 4 | 0 |
-| Fran García | D | 18 | 1314 | 0 | 2 | 5 | 0,3 | 2 | 0,1 | 8 | 19 | 1,1 | 1 | 0 |
-| Antony | F | 20 | 1307 | 1 | 1 | 43 | 2,1 | 21 | 1,1 | 13 | 20 | 1,0 | 0 | 0 |
-| Héctor Bellerín | D | 16 | 1274 | 0 | 1 | 7 | 0,4 | 4 | 0,2 | 9 | 5 | 0,3 | 3 | 0 |
-| Pablo Fornals | M | 18 | 1262 | 1 | 3 | 22 | 1,2 | 5 | 0,3 | 14 | 12 | 0,7 | 1 | 0 |
-| Marc Roca | M | 17 | 1213 | 0 | 1 | 10 | 0,6 | 3 | 0,2 | 28 | 19 | 1,1 | 3 | 0 |
-| A. Ezzalzouli | M | 15 | 1197 | 4 | 1 | 35 | 2,3 | 13 | 0,9 | 13 | 27 | 1,8 | 2 | 0 |
-| Isco | M | 19 | 1175 | 4 | 4 | 29 | 1,5 | 20 | 1,1 | 18 | 33 | 1,7 | 2 | 0 |
-| Marc Bartra | D | 14 | 1003 | 5 | 0 | 16 | 1,1 | 10 | 0,7 | 3 | 4 | 0,3 | 1 | 0 |
-| Troy Parrott | F | 17 | 848 | 2 | 2 | 18 | 1,1 | 5 | 0,3 | 8 | 9 | 0,5 | 0 | 0 |
+| Álvaro Vallés | G | 20 | 1795 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Natan | D | 18 | 1517 | 1 | 0 | 7 | 0,4 | 2 | 0,1 | 7 | 8 | 0,4 | 4 | 0 |
+| Fran García | D | 19 | 1404 | 0 | 2 | 6 | 0,3 | 2 | 0,1 | 8 | 21 | 1,1 | 1 | 0 |
+| Héctor Bellerín | D | 17 | 1351 | 0 | 2 | 8 | 0,5 | 5 | 0,3 | 9 | 6 | 0,4 | 3 | 0 |
+| Pablo Fornals | M | 19 | 1332 | 1 | 5 | 23 | 1,2 | 5 | 0,3 | 14 | 15 | 0,8 | 1 | 0 |
+| Antony | F | 21 | 1327 | 1 | 2 | 43 | 2,0 | 21 | 1,0 | 13 | 20 | 1,0 | 0 | 0 |
+| Marc Roca | M | 18 | 1303 | 0 | 1 | 10 | 0,6 | 3 | 0,2 | 29 | 19 | 1,1 | 3 | 0 |
+| A. Ezzalzouli | M | 16 | 1287 | 6 | 1 | 38 | 2,4 | 16 | 1,0 | 13 | 30 | 1,9 | 2 | 0 |
+| Isco | M | 20 | 1233 | 5 | 4 | 30 | 1,5 | 21 | 1,1 | 18 | 33 | 1,6 | 2 | 0 |
+| Marc Bartra | D | 15 | 1093 | 5 | 0 | 17 | 1,1 | 10 | 0,7 | 4 | 5 | 0,3 | 2 | 0 |
+| N. Deossa | M | 21 | 913 | 2 | 3 | 30 | 1,4 | 11 | 0,5 | 19 | 20 | 1,0 | 3 | 0 |
+| T. Parrott | F | 18 | 868 | 3 | 2 | 19 | 1,1 | 6 | 0,3 | 9 | 9 | 0,5 | 0 | 0 |
+| C. Hernández | F | 14 | 833 | 6 | 2 | 21 | 1,5 | 12 | 0,9 | 8 | 9 | 0,6 | 1 | 0 |
 | Valentín Gómez | D | 10 | 832 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 10 | 4 | 0,4 | 2 | 0 |
-| Nelson Deossa | M | 20 | 823 | 1 | 2 | 28 | 1,4 | 9 | 0,5 | 18 | 19 | 0,9 | 3 | 0 |
 | Rodrigo Riquelme | M | 17 | 803 | 6 | 1 | 26 | 1,5 | 14 | 0,8 | 8 | 16 | 0,9 | 1 | 0 |
-| Cucho Hernández | F | 13 | 763 | 5 | 2 | 19 | 1,5 | 11 | 0,8 | 8 | 8 | 0,6 | 1 | 0 |
 | Diego Llorente | D | 9 | 746 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 8 | 5 | 0,6 | 3 | 0 |
 | Facundo Bernal | M | 13 | 727 | 0 | 0 | 7 | 0,5 | 1 | 0,1 | 14 | 7 | 0,5 | 4 | 1 |
-| Angel Ortiz | D | 10 | 596 | 0 | 1 | 5 | 0,5 | 3 | 0,3 | 9 | 3 | 0,3 | 3 | 0 |
-| Dani Ceballos | M | 13 | 510 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 5 | 19 | 1,5 | 1 | 0 |
+| Ángel Ortiz | D | 11 | 609 | 0 | 1 | 5 | 0,5 | 3 | 0,3 | 9 | 3 | 0,3 | 3 | 0 |
+| Dani Ceballos | M | 14 | 542 | 0 | 2 | 1 | 0,1 | 0 | 0,0 | 6 | 19 | 1,4 | 2 | 0 |
 | Junior Firpo | D | 6 | 441 | 1 | 0 | 1 | 0,2 | 1 | 0,2 | 10 | 9 | 1,5 | 2 | 0 |
 
 ## Últimos partidos de Como

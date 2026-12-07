@@ -1,10 +1,10 @@
 # Manchester United – RB Leipzig
 **Champions League** · League Stage - 6 · 08/12/2026 21:00 (hora España) · Old Trafford
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 04:03._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:27_
+_Actualizadas: 07/12 04:01_
 
 - **1X2:** 1 **2.00**  ·  X **4.33**  ·  2 **3.10**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.20**  ·  X2 **1.80**
@@ -106,7 +106,7 @@ _Actualizadas: 06/12 21:27_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Manchester United:** C. Baleba (baja, Thigh Injury); M. Rashford (baja, Hip Injury); B. Sesko (baja, Leg Injury); Y. Tielemans (baja, Red Card); M. Ugarte (baja, Knee Injury); M. de Ligt (duda, Injury); L. Yoro (duda, Injury)
+**Manchester United:** C. Baleba (baja, Thigh Injury); M. Rashford (baja, Hip Injury); B. Sesko (baja, Leg Injury); Y. Tielemans (baja, Red Card); M. Ugarte (baja, Knee Injury - ACL); L. Yoro (baja, Hamstring Injury); M. de Ligt (duda, Injury); H. Maguire (duda, Injury); K. Mainoo (duda, Inactive); L. Martinez (duda, Inactive); L. Shaw (duda, Injury)
 **RB Leipzig:** M. Guiu (baja, Hamstring Injury); A. Ouedraogo (baja, Shoulder Injury); L. Zingerle (baja, Off the Roster); M. Esteve (duda, Injury)
 
 ## Enfrentamientos directos recientes

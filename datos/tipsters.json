@@ -8953,6 +8953,11 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.625
-  }
+  },
+  "estado": null,
+  "marcador": [
+   5,
+   6
+  ]
  }
 ]

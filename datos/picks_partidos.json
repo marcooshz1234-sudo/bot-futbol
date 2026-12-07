@@ -1,1182 +1,4 @@
 {
- "2026-12-05": [
-  {
-   "partido_id": 1557497,
-   "fecha": "2026-12-05T16:00",
-   "local": "Aston Villa",
-   "visitante": "Crystal Palace",
-   "liga": "Premier",
-   "datos": [
-    "El Aston Villa no ha perdido en casa en sus últimos 6 partidos (3V 3E).",
-    "El Aston Villa va 11º y el Crystal Palace 20º en la liga.",
-    "El Crystal Palace solo ha ganado 1 de sus últimos 5.",
-    "Los partidos del Aston Villa llevan 3,4 goles de media (últimos 8).",
-    "Los partidos del Crystal Palace llevan 3,8 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1557497|To Win Either Half|Home",
-     "texto": "Aston Villa gana alguna de las dos partes",
-     "cuota": 1.36,
-     "prob": 0.6
-    },
-    {
-     "sel": "1557497|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Aston Villa–Crystal Palace",
-     "cuota": 1.8,
-     "prob": 0.57
-    },
-    {
-     "sel": "1557497|Total - Home|Over 1.5",
-     "texto": "Aston Villa marca 2 o más",
-     "cuota": 1.57,
-     "prob": 0.57
-    },
-    {
-     "sel": "1557497|ShotOnTarget 1x2|Home",
-     "texto": "Aston Villa hace más tiros a puerta",
-     "cuota": 1.36,
-     "prob": 0.55
-    },
-    {
-     "sel": "1557497|Total - Away|Over 0.5",
-     "texto": "Crystal Palace marca",
-     "cuota": 1.44,
-     "prob": 0.51
-    }
-   ]
-  },
-  {
-   "partido_id": 1557502,
-   "fecha": "2026-12-05T16:00",
-   "local": "Leeds",
-   "visitante": "Ipswich",
-   "liga": "Premier",
-   "datos": [
-    "El Leeds no ha perdido en casa en sus últimos 6 partidos (4V 2E).",
-    "El Ipswich no ha ganado fuera en sus últimos 6 partidos.",
-    "El Leeds va 5º y el Ipswich 16º en la liga."
-   ],
-   "picks": [
-    {
-     "sel": "1557502|Match Winner|Home",
-     "texto": "Gana el Leeds",
-     "cuota": 1.45,
-     "prob": 0.66
-    },
-    {
-     "sel": "1557502|Home Team Total Cards|Over 1.5",
-     "texto": "Leeds ve más de 1,5 tarjetas",
-     "cuota": 1.67,
-     "prob": 0.6
-    },
-    {
-     "sel": "1557502|Player Fouls Committed|Sean Longstaff - 1",
-     "texto": "Sean Longstaff comete 1+ faltas",
-     "cuota": 1.36,
-     "prob": 0.59
-    },
-    {
-     "sel": "1557502|Corners 1x2|Home",
-     "texto": "Leeds hace más córners",
-     "cuota": 1.4,
-     "prob": 0.53
-    }
-   ]
-  },
-  {
-   "partido_id": 1557498,
-   "fecha": "2026-12-05T16:00",
-   "local": "Bournemouth",
-   "visitante": "Hull City",
-   "liga": "Premier",
-   "datos": [
-    "Los partidos del Bournemouth llevan 2,4 goles de media (últimos 8).",
-    "Los partidos del Hull City llevan 2,4 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1557498|Total - Home|Over 1.5",
-     "texto": "Bournemouth marca 2 o más",
-     "cuota": 1.44,
-     "prob": 0.56
-    },
-    {
-     "sel": "1557498|Away Corners Over/Under|Over 2.5",
-     "texto": "Hull City hace más de 2,5 córners",
-     "cuota": 1.57,
-     "prob": 0.42
-    },
-    {
-     "sel": "1557498|Away Team Total Cards|Over 2.5",
-     "texto": "Hull City ve más de 2,5 tarjetas",
-     "cuota": 1.62,
-     "prob": 0.41
-    }
-   ]
-  },
-  {
-   "partido_id": 1557503,
-   "fecha": "2026-12-05T16:00",
-   "local": "Manchester United",
-   "visitante": "Coventry",
-   "liga": "Premier",
-   "datos": [
-    "Protestas contra los Glazer paralizan al Manchester United y retrasan su partido ante el Coventry (Diario Las Américas)",
-    "Aficionados en protesta bloquean el autobús del United y obligan a retrasar partido ante Coventry (Los Angeles Times)",
-    "Los partidos del Manchester United llevan 4,2 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1557503|Home Team Total Cards|Over 1.5",
-     "texto": "Manchester United ve más de 1,5 tarjetas",
-     "cuota": 1.5,
-     "prob": 0.55
-    },
-    {
-     "sel": "1557503|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Manchester United–Coventry",
-     "cuota": 1.53,
-     "prob": 0.47
-    }
-   ]
-  },
-  {
-   "partido_id": 1563303,
-   "fecha": "2026-12-05T16:00",
-   "local": "Charlton",
-   "visitante": "Birmingham",
-   "liga": "Championship",
-   "datos": [
-    "Los partidos del Charlton llevan 2,8 goles de media (últimos 8).",
-    "Los partidos del Birmingham llevan 2,9 goles de media (últimos 8).",
-    "El Birmingham va 7º y el Charlton 16º en la liga."
-   ],
-   "picks": [
-    {
-     "sel": "1563303|Total - Home|Over 0.5",
-     "texto": "Charlton marca",
-     "cuota": 1.44,
-     "prob": 0.67
-    },
-    {
-     "sel": "1563303|Home Corners Over/Under|Over 3.5",
-     "texto": "Charlton hace más de 3,5 córners",
-     "cuota": 1.8,
-     "prob": 0.53
-    },
-    {
-     "sel": "1563303|Shots.1x2|Away",
-     "texto": "Birmingham hace más tiros",
-     "cuota": 1.57,
-     "prob": 0.48
-    },
-    {
-     "sel": "1563303|ShotOnTarget 1x2|Away",
-     "texto": "Birmingham hace más tiros a puerta",
-     "cuota": 1.67,
-     "prob": 0.4
-    }
-   ]
-  },
-  {
-   "partido_id": 1563302,
-   "fecha": "2026-12-05T16:00",
-   "local": "Cardiff",
-   "visitante": "Lincoln",
-   "liga": "Championship",
-   "datos": [
-    "El Lincoln no ha ganado fuera en sus últimos 6 partidos.",
-    "El Lincoln no ha ganado ninguno de sus últimos 5.",
-    "Los partidos del Cardiff llevan 4,2 goles de media (últimos 8).",
-    "Los partidos del Lincoln llevan 2,9 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1563302|Match Winner|Home",
-     "texto": "Gana el Cardiff",
-     "cuota": 1.75,
-     "prob": 0.61
-    },
-    {
-     "sel": "1563302|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Cardiff–Lincoln",
-     "cuota": 1.67,
-     "prob": 0.58
-    },
-    {
-     "sel": "1563302|Total - Home|Over 1.5",
-     "texto": "Cardiff marca 2 o más",
-     "cuota": 1.57,
-     "prob": 0.57
-    },
-    {
-     "sel": "1563302|Home Team Total Cards|Over 1.5",
-     "texto": "Cardiff ve más de 1,5 tarjetas",
-     "cuota": 1.62,
-     "prob": 0.55
-    },
-    {
-     "sel": "1563302|ShotOnTarget 1x2|Home",
-     "texto": "Cardiff hace más tiros a puerta",
-     "cuota": 1.4,
-     "prob": 0.54
-    }
-   ]
-  },
-  {
-   "partido_id": 1563306,
-   "fecha": "2026-12-05T16:00",
-   "local": "Portsmouth",
-   "visitante": "West Brom",
-   "liga": "Championship",
-   "datos": [
-    "Los partidos del Portsmouth llevan 2,0 goles de media (últimos 8).",
-    "Los partidos del West Brom llevan 2,8 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1563306|Total - Home|Over 0.5",
-     "texto": "Portsmouth marca",
-     "cuota": 1.44,
-     "prob": 0.67
-    },
-    {
-     "sel": "1563306|Home Team Total Cards|Over 1.5",
-     "texto": "Portsmouth ve más de 1,5 tarjetas",
-     "cuota": 1.62,
-     "prob": 0.57
-    },
-    {
-     "sel": "1563306|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Portsmouth–West Brom",
-     "cuota": 1.67,
-     "prob": 0.47
-    }
-   ]
-  },
-  {
-   "partido_id": 1563310,
-   "fecha": "2026-12-05T16:00",
-   "local": "Wolves",
-   "visitante": "Southampton",
-   "liga": "Championship",
-   "datos": [
-    "El Wolves no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
-    "El Wolves ha ganado 3 de sus últimos 5 partidos."
-   ],
-   "picks": [
-    {
-     "sel": "1563310|Home Player Shots|Ladislav Krejci - 1",
-     "texto": "Ladislav Krejci: 1+ tiros",
-     "cuota": 1.36,
-     "prob": 0.58
-    },
-    {
-     "sel": "1563310|Away Player Shots|Finn Azaz - 2",
-     "texto": "Finn Azaz: 2+ tiros",
-     "cuota": 1.62,
-     "prob": 0.57
-    },
-    {
-     "sel": "1563310|Home Team Total Cards|Over 1.5",
-     "texto": "Wolves ve más de 1,5 tarjetas",
-     "cuota": 1.5,
-     "prob": 0.56
-    },
-    {
-     "sel": "1563310|ShotOnTarget 1x2|Home",
-     "texto": "Wolves hace más tiros a puerta",
-     "cuota": 1.36,
-     "prob": 0.55
-    },
-    {
-     "sel": "1563310|Home Corners Over/Under|Over 5.5",
-     "texto": "Wolves hace más de 5,5 córners",
-     "cuota": 1.8,
-     "prob": 0.53
-    }
-   ]
-  },
-  {
-   "partido_id": 1563305,
-   "fecha": "2026-12-05T16:00",
-   "local": "Norwich",
-   "visitante": "Wrexham",
-   "liga": "Championship",
-   "datos": [
-    "Los partidos del Norwich llevan 3,4 goles de media (últimos 8).",
-    "Los partidos del Wrexham llevan 1,6 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1563305|ShotOnTarget 1x2|Home",
-     "texto": "Norwich hace más tiros a puerta",
-     "cuota": 1.4,
-     "prob": 0.54
-    },
-    {
-     "sel": "1563305|Corners 1x2|Home",
-     "texto": "Norwich hace más córners",
-     "cuota": 1.44,
-     "prob": 0.53
-    },
-    {
-     "sel": "1563305|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Norwich–Wrexham",
-     "cuota": 1.73,
-     "prob": 0.49
-    },
-    {
-     "sel": "1563305|Total - Away|Over 0.5",
-     "texto": "Wrexham marca",
-     "cuota": 1.44,
-     "prob": 0.48
-    }
-   ]
-  },
-  {
-   "partido_id": 1563308,
-   "fecha": "2026-12-05T16:00",
-   "local": "Stoke City",
-   "visitante": "QPR",
-   "liga": "Championship",
-   "datos": [
-    "El Stoke City va 3º y el QPR 8º en la liga.",
-    "El Stoke City ha ganado 4 de sus últimos 5 partidos.",
-    "Los partidos del Stoke City llevan 1,8 goles de media (últimos 8).",
-    "Los partidos del QPR llevan 2,6 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1563308|Home Team Total Cards|Over 1.5",
-     "texto": "Stoke City ve más de 1,5 tarjetas",
-     "cuota": 1.62,
-     "prob": 0.59
-    },
-    {
-     "sel": "1563308|Double Chance|Home/Draw",
-     "texto": "Stoke City o empate",
-     "cuota": 1.4,
-     "prob": 0.58
-    },
-    {
-     "sel": "1563308|Total - Away|Over 0.5",
-     "texto": "QPR marca",
-     "cuota": 1.36,
-     "prob": 0.48
-    },
-    {
-     "sel": "1563308|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Stoke City–QPR",
-     "cuota": 1.73,
-     "prob": 0.48
-    }
-   ]
-  },
-  {
-   "partido_id": 1565320,
-   "fecha": "2026-12-05T16:00",
-   "local": "Csikszereda",
-   "visitante": "Arges Pitesti",
-   "liga": "Liga I",
-   "datos": [],
-   "picks": [
-    {
-     "sel": "1565320|Total Corners (1st Half)|Over 4",
-     "texto": "Más de 4 córners en la 1ª parte en Csikszereda–Arges Pitesti",
-     "cuota": 1.72,
-     "prob": 0.48
-    }
-   ]
-  },
-  {
-   "partido_id": 1570480,
-   "fecha": "2026-12-05T16:15",
-   "local": "Rayo Vallecano",
-   "visitante": "Levante",
-   "liga": "LaLiga",
-   "datos": [
-    "El Levante no ha ganado fuera en sus últimos 6 partidos.",
-    "El Rayo Vallecano va 11º y el Levante 18º en la liga.",
-    "El Levante no ha ganado ninguno de sus últimos 5.",
-    "Los partidos del Rayo Vallecano llevan 2,8 goles de media (últimos 8).",
-    "Los partidos del Levante llevan 2,2 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1570480|Match Winner|Home",
-     "texto": "Gana el Rayo Vallecano",
-     "cuota": 1.8,
-     "prob": 0.59
-    },
-    {
-     "sel": "1570480|ShotOnTarget 1x2|Home",
-     "texto": "Rayo Vallecano hace más tiros a puerta",
-     "cuota": 1.44,
-     "prob": 0.54
-    },
-    {
-     "sel": "1570480|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Rayo Vallecano–Levante",
-     "cuota": 1.62,
-     "prob": 0.48
-    },
-    {
-     "sel": "1570480|Total - Away|Over 0.5",
-     "texto": "Levante marca",
-     "cuota": 1.4,
-     "prob": 0.47
-    }
-   ]
-  },
-  {
-   "partido_id": 1570056,
-   "fecha": "2026-12-05T16:15",
-   "local": "Sabadell",
-   "visitante": "Eibar",
-   "liga": "Segunda",
-   "datos": [
-    "Los partidos del Sabadell llevan 1,6 goles de media (últimos 8).",
-    "Los partidos del Eibar llevan 2,2 goles de media (últimos 8).",
-    "El Eibar solo ha ganado 1 de sus últimos 5.",
-    "El Eibar va 4º y el Sabadell 13º en la liga."
-   ],
-   "picks": [
-    {
-     "sel": "1570056|Total - Home|Over 0.5",
-     "texto": "Sabadell marca",
-     "cuota": 1.36,
-     "prob": 0.66
-    },
-    {
-     "sel": "1570056|Double Chance|Home/Draw",
-     "texto": "Sabadell o empate",
-     "cuota": 1.44,
-     "prob": 0.53
-    },
-    {
-     "sel": "1570056|Corners 1x2|Home",
-     "texto": "Sabadell hace más córners",
-     "cuota": 1.44,
-     "prob": 0.53
-    },
-    {
-     "sel": "1570056|Total - Away|Over 0.5",
-     "texto": "Eibar marca",
-     "cuota": 1.4,
-     "prob": 0.47
-    }
-   ]
-  },
-  {
-   "partido_id": 1575559,
-   "fecha": "2026-12-05T16:30",
-   "local": "Nacional",
-   "visitante": "Benfica",
-   "liga": "Primeira Liga",
-   "datos": [
-    "El Benfica va 2º y el Nacional 12º en la liga.",
-    "Los partidos del Nacional llevan 2,5 goles de media (últimos 8).",
-    "Los partidos del Benfica llevan 3,6 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1575559|Home Corners Over/Under|Over 2.5",
-     "texto": "Nacional hace más de 2,5 córners",
-     "cuota": 1.8,
-     "prob": 0.51
-    },
-    {
-     "sel": "1575559|To Score In Both Halves By Teams|Away",
-     "texto": "Benfica marca en las dos partes",
-     "cuota": 1.67,
-     "prob": 0.47
-    },
-    {
-     "sel": "1575559|Total - Away|Over 2.5",
-     "texto": "Benfica marca 3 o más",
-     "cuota": 1.67,
-     "prob": 0.38
-    }
-   ]
-  },
-  {
-   "partido_id": 1552251,
-   "fecha": "2026-12-05T16:30",
-   "local": "Willem II",
-   "visitante": "Feyenoord",
-   "liga": "Eredivisie",
-   "datos": [
-    "Los partidos del Willem II llevan 3,9 goles de media (últimos 8).",
-    "Los partidos del Feyenoord llevan 3,0 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1552251|Total - Home|Over 0.5",
-     "texto": "Willem II marca",
-     "cuota": 1.67,
-     "prob": 0.66
-    },
-    {
-     "sel": "1552251|Away Player Shots|Givairo Read - 1",
-     "texto": "Givairo Read: 1+ tiros",
-     "cuota": 1.4,
-     "prob": 0.58
-    },
-    {
-     "sel": "1552251|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Willem II–Feyenoord",
-     "cuota": 1.62,
-     "prob": 0.55
-    },
-    {
-     "sel": "1552251|Home Corners Over/Under|Over 2.5",
-     "texto": "Willem II hace más de 2,5 córners",
-     "cuota": 1.8,
-     "prob": 0.52
-    },
-    {
-     "sel": "1552251|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Willem II–Feyenoord",
-     "cuota": 1.8,
-     "prob": 0.49
-    }
-   ]
-  },
-  {
-   "partido_id": 1550220,
-   "fecha": "2026-12-05T18:00",
-   "local": "Frosinone",
-   "visitante": "Inter",
-   "liga": "Serie A",
-   "datos": [
-    "Los partidos del Frosinone llevan 5,0 goles de media (últimos 8).",
-    "Los partidos del Inter llevan 4,0 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1550220|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Frosinone–Inter",
-     "cuota": 1.44,
-     "prob": 0.55
-    }
-   ]
-  },
-  {
-   "partido_id": 1570482,
-   "fecha": "2026-12-05T18:30",
-   "local": "Villarreal",
-   "visitante": "Real Sociedad",
-   "liga": "LaLiga",
-   "datos": [
-    "Los partidos del Villarreal llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Real Sociedad llevan 3,5 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1570482|Total - Home|Over 1.5",
-     "texto": "Villarreal marca 2 o más",
-     "cuota": 1.53,
-     "prob": 0.56
-    },
-    {
-     "sel": "1570482|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Villarreal–Real Sociedad",
-     "cuota": 1.62,
-     "prob": 0.56
-    },
-    {
-     "sel": "1570482|Home Team Total Cards|Over 1.5",
-     "texto": "Villarreal ve más de 1,5 tarjetas",
-     "cuota": 1.5,
-     "prob": 0.56
-    },
-    {
-     "sel": "1570482|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Villarreal–Real Sociedad",
-     "cuota": 1.4,
-     "prob": 0.53
-    },
-    {
-     "sel": "1570482|Double Chance|Home/Draw",
-     "texto": "Villarreal o empate",
-     "cuota": 1.36,
-     "prob": 0.53
-    }
-   ]
-  },
-  {
-   "partido_id": 1575243,
-   "fecha": "2026-12-05T18:30",
-   "local": "Eintracht Frankfurt",
-   "visitante": "Werder Bremen",
-   "liga": "Bundesliga",
-   "datos": [
-    "Los partidos del Eintracht Frankfurt llevan 3,5 goles de media (últimos 8).",
-    "Los partidos del Werder Bremen llevan 3,8 goles de media (últimos 8).",
-    "El Eintracht Frankfurt no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
-    "El Eintracht Frankfurt ha ganado 3 de sus últimos 5 partidos."
-   ],
-   "picks": [
-    {
-     "sel": "1575243|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Eintracht Frankfurt–Werder Bremen",
-     "cuota": 1.62,
-     "prob": 0.57
-    },
-    {
-     "sel": "1575243|Total - Home|Over 1.5",
-     "texto": "Eintracht Frankfurt marca 2 o más",
-     "cuota": 1.67,
-     "prob": 0.57
-    },
-    {
-     "sel": "1575243|Home Team Total Cards|Over 1.5",
-     "texto": "Eintracht Frankfurt ve más de 1,5 tarjetas",
-     "cuota": 1.53,
-     "prob": 0.55
-    },
-    {
-     "sel": "1575243|Double Chance|Home/Draw",
-     "texto": "Eintracht Frankfurt o empate",
-     "cuota": 1.36,
-     "prob": 0.53
-    },
-    {
-     "sel": "1575243|Corners 1x2|Home",
-     "texto": "Eintracht Frankfurt hace más córners",
-     "cuota": 1.67,
-     "prob": 0.52
-    }
-   ]
-  },
-  {
-   "partido_id": 1557505,
-   "fecha": "2026-12-05T18:30",
-   "local": "Nottingham Forest",
-   "visitante": "Brighton",
-   "liga": "Premier",
-   "datos": [
-    "El Brighton solo ha ganado 1 de sus últimos 5.",
-    "El Brighton va 4º y el Nottingham Forest 15º en la liga."
-   ],
-   "picks": [
-    {
-     "sel": "1557505|Double Chance|Home/Draw",
-     "texto": "Nottingham Forest o empate",
-     "cuota": 1.62,
-     "prob": 0.51
-    },
-    {
-     "sel": "1557505|Shots.1x2|Away",
-     "texto": "Brighton hace más tiros",
-     "cuota": 1.67,
-     "prob": 0.47
-    }
-   ]
-  },
-  {
-   "partido_id": 1570047,
-   "fecha": "2026-12-05T18:30",
-   "local": "FC Andorra",
-   "visitante": "Oviedo",
-   "liga": "Segunda",
-   "datos": [
-    "Los partidos del FC Andorra llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Oviedo llevan 3,6 goles de media (últimos 8).",
-    "El Oviedo solo ha ganado 1 de sus últimos 5."
-   ],
-   "picks": [
-    {
-     "sel": "1570047|Both Teams Score|Yes",
-     "texto": "Ambos marcan en FC Andorra–Oviedo",
-     "cuota": 1.62,
-     "prob": 0.53
-    },
-    {
-     "sel": "1570047|Corners 1x2|Home",
-     "texto": "FC Andorra hace más córners",
-     "cuota": 1.5,
-     "prob": 0.52
-    }
-   ]
-  },
-  {
-   "partido_id": 1552249,
-   "fecha": "2026-12-05T18:45",
-   "local": "Sparta Rotterdam",
-   "visitante": "NEC Nijmegen",
-   "liga": "Eredivisie",
-   "datos": [
-    "Los partidos del Sparta Rotterdam llevan 4,2 goles de media (últimos 8).",
-    "Los partidos del NEC Nijmegen llevan 3,4 goles de media (últimos 8).",
-    "El NEC Nijmegen va 10º y el Sparta Rotterdam 15º en la liga.",
-    "El Sparta Rotterdam solo ha ganado 1 de sus últimos 5.",
-    "El NEC Nijmegen ha ganado 3 de sus últimos 5 partidos."
-   ],
-   "picks": [
-    {
-     "sel": "1552249|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Sparta Rotterdam–NEC Nijmegen",
-     "cuota": 1.62,
-     "prob": 0.58
-    },
-    {
-     "sel": "1552249|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Sparta Rotterdam–NEC Nijmegen",
-     "cuota": 1.36,
-     "prob": 0.53
-    },
-    {
-     "sel": "1552249|Double Chance|Home/Draw",
-     "texto": "Sparta Rotterdam o empate",
-     "cuota": 1.67,
-     "prob": 0.5
-    },
-    {
-     "sel": "1552249|Corners 1x2|Away",
-     "texto": "NEC Nijmegen hace más córners",
-     "cuota": 1.67,
-     "prob": 0.39
-    },
-    {
-     "sel": "1552249|Total - Away|Over 1.5",
-     "texto": "NEC Nijmegen marca 2 o más",
-     "cuota": 1.62,
-     "prob": 0.38
-    }
-   ]
-  },
-  {
-   "partido_id": 1575561,
-   "fecha": "2026-12-05T19:00",
-   "local": "Santa Clara",
-   "visitante": "FC Porto",
-   "liga": "Primeira Liga",
-   "datos": [
-    "Los partidos del Santa Clara llevan 2,5 goles de media (últimos 8).",
-    "Los partidos del FC Porto llevan 2,8 goles de media (últimos 8).",
-    "El FC Porto ha ganado 3 de sus últimos 5 partidos."
-   ],
-   "picks": [
-    {
-     "sel": "1575561|Total - Home|Over 0.5",
-     "texto": "Santa Clara marca",
-     "cuota": 1.73,
-     "prob": 0.6
-    },
-    {
-     "sel": "1575561|Home Corners Over/Under|Over 2.5",
-     "texto": "Santa Clara hace más de 2,5 córners",
-     "cuota": 1.62,
-     "prob": 0.53
-    },
-    {
-     "sel": "1575561|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en Santa Clara–FC Porto",
-     "cuota": 1.73,
-     "prob": 0.48
-    },
-    {
-     "sel": "1575561|Match Winner|Away",
-     "texto": "Gana el FC Porto",
-     "cuota": 1.45,
-     "prob": 0.46
-    },
-    {
-     "sel": "1575561|Total - Away|Over 1.5",
-     "texto": "FC Porto marca 2 o más",
-     "cuota": 1.62,
-     "prob": 0.35
-    }
-   ]
-  },
-  {
-   "partido_id": 1565319,
-   "fecha": "2026-12-05T19:00",
-   "local": "CFR 1907 Cluj",
-   "visitante": "Rapid",
-   "liga": "Liga I",
-   "datos": [
-    "Los partidos del CFR 1907 Cluj llevan 1,8 goles de media (últimos 8).",
-    "Los partidos del Rapid llevan 3,5 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1565319|Total - Home|Over 0.5",
-     "texto": "CFR 1907 Cluj marca",
-     "cuota": 1.5,
-     "prob": 0.66
-    },
-    {
-     "sel": "1565319|Both Teams Score|Yes",
-     "texto": "Ambos marcan en CFR 1907 Cluj–Rapid",
-     "cuota": 1.8,
-     "prob": 0.46
-    }
-   ]
-  },
-  {
-   "partido_id": 1552244,
-   "fecha": "2026-12-05T20:00",
-   "local": "AZ Alkmaar",
-   "visitante": "PSV Eindhoven",
-   "liga": "Eredivisie",
-   "datos": [
-    "Los partidos del AZ Alkmaar llevan 3,9 goles de media (últimos 8).",
-    "Los partidos del PSV Eindhoven llevan 4,4 goles de media (últimos 8).",
-    "El AZ Alkmaar ha ganado 3 de sus últimos 5 partidos."
-   ],
-   "picks": [
-    {
-     "sel": "1552244|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del AZ Alkmaar–PSV Eindhoven",
-     "cuota": 1.57,
-     "prob": 0.57
-    },
-    {
-     "sel": "1552244|Both Teams Score|Yes",
-     "texto": "Ambos marcan en AZ Alkmaar–PSV Eindhoven",
-     "cuota": 1.36,
-     "prob": 0.53
-    },
-    {
-     "sel": "1552244|Double Chance|Home/Draw",
-     "texto": "AZ Alkmaar o empate",
-     "cuota": 1.67,
-     "prob": 0.52
-    }
-   ]
-  },
-  {
-   "partido_id": 1552841,
-   "fecha": "2026-12-05T20:45",
-   "local": "Paris FC",
-   "visitante": "Le Mans",
-   "liga": "Ligue 1",
-   "datos": [
-    "El Paris FC no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
-    "El Paris FC va 2º y el Le Mans 13º en la liga.",
-    "El Paris FC ha ganado 3 de sus últimos 5 partidos.",
-    "Los partidos del Paris FC llevan 3,0 goles de media (últimos 8).",
-    "Los partidos del Le Mans llevan 3,0 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1552841|Match Winner|Home",
-     "texto": "Gana el Paris FC",
-     "cuota": 1.44,
-     "prob": 0.61
-    },
-    {
-     "sel": "1552841|Total - Home|Over 1.5",
-     "texto": "Paris FC marca 2 o más",
-     "cuota": 1.44,
-     "prob": 0.57
-    },
-    {
-     "sel": "1552841|Home Team Total Cards|Over 1.5",
-     "texto": "Paris FC ve más de 1,5 tarjetas",
-     "cuota": 1.53,
-     "prob": 0.56
-    },
-    {
-     "sel": "1552841|Corners 1x2|Home",
-     "texto": "Paris FC hace más córners",
-     "cuota": 1.36,
-     "prob": 0.52
-    },
-    {
-     "sel": "1552841|Total - Away|Over 0.5",
-     "texto": "Le Mans marca",
-     "cuota": 1.57,
-     "prob": 0.47
-    }
-   ]
-  },
-  {
-   "partido_id": 1552843,
-   "fecha": "2026-12-05T20:45",
-   "local": "Strasbourg",
-   "visitante": "Lorient",
-   "liga": "Ligue 1",
-   "datos": [
-    "Los partidos del Strasbourg llevan 3,5 goles de media (últimos 8).",
-    "Los partidos del Lorient llevan 1,6 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1552843|Home Team Total Cards|Over 1.5",
-     "texto": "Strasbourg ve más de 1,5 tarjetas",
-     "cuota": 1.67,
-     "prob": 0.55
-    },
-    {
-     "sel": "1552843|Total - Away|Over 0.5",
-     "texto": "Lorient marca",
-     "cuota": 1.4,
-     "prob": 0.49
-    }
-   ]
-  },
-  {
-   "partido_id": 1552837,
-   "fecha": "2026-12-05T20:45",
-   "local": "Lens",
-   "visitante": "Le Havre",
-   "liga": "Ligue 1",
-   "datos": [
-    "Los partidos del Lens llevan 4,1 goles de media (últimos 8).",
-    "Los partidos del Le Havre llevan 4,1 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1552837|Home Team Total Cards|Over 1.5",
-     "texto": "Lens ve más de 1,5 tarjetas",
-     "cuota": 1.67,
-     "prob": 0.59
-    },
-    {
-     "sel": "1552837|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Lens–Le Havre",
-     "cuota": 1.67,
-     "prob": 0.56
-    },
-    {
-     "sel": "1552837|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Lens–Le Havre",
-     "cuota": 1.73,
-     "prob": 0.47
-    },
-    {
-     "sel": "1552837|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Lens–Le Havre",
-     "cuota": 1.75,
-     "prob": 0.46
-    }
-   ]
-  },
-  {
-   "partido_id": 1552840,
-   "fecha": "2026-12-05T20:45",
-   "local": "Monaco",
-   "visitante": "Angers",
-   "liga": "Ligue 1",
-   "datos": [],
-   "picks": [
-    {
-     "sel": "1552840|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Monaco–Angers",
-     "cuota": 1.8,
-     "prob": 0.47
-    }
-   ]
-  },
-  {
-   "partido_id": 1550225,
-   "fecha": "2026-12-05T20:45",
-   "local": "Napoli",
-   "visitante": "Lecce",
-   "liga": "Serie A",
-   "datos": [
-    "Los partidos del Napoli llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Lecce llevan 3,1 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1550225|Home Team Total Cards|Over 0.5",
-     "texto": "Napoli ve más de 0,5 tarjetas",
-     "cuota": 1.8,
-     "prob": 0.57
-    },
-    {
-     "sel": "1550225|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Napoli–Lecce",
-     "cuota": 1.73,
-     "prob": 0.47
-    },
-    {
-     "sel": "1550225|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Napoli–Lecce",
-     "cuota": 1.75,
-     "prob": 0.45
-    }
-   ]
-  },
-  {
-   "partido_id": 1557499,
-   "fecha": "2026-12-05T21:00",
-   "local": "Brentford",
-   "visitante": "Manchester City",
-   "liga": "Premier",
-   "datos": [
-    "Manchester United consigue triunfo en la Liga Premier tras protesta de aficionados (Los Angeles Times)",
-    "¿Por qué se retrasó el Manchester United vs Coventry City? Aficionados protestan contra la directiva (beIN SPORTS)",
-    "Los partidos del Brentford llevan 3,0 goles de media (últimos 8).",
-    "El Manchester City va 2º y el Brentford 9º en la liga."
-   ],
-   "picks": [
-    {
-     "sel": "1557499|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Brentford–Manchester City",
-     "cuota": 1.73,
-     "prob": 0.57
-    },
-    {
-     "sel": "1557499|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Brentford–Manchester City",
-     "cuota": 1.44,
-     "prob": 0.5
-    },
-    {
-     "sel": "1557499|Shots.1x2|Away",
-     "texto": "Manchester City hace más tiros",
-     "cuota": 1.44,
-     "prob": 0.48
-    },
-    {
-     "sel": "1557499|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Brentford–Manchester City",
-     "cuota": 1.73,
-     "prob": 0.48
-    },
-    {
-     "sel": "1557499|ShotOnTarget 1x2|Away",
-     "texto": "Manchester City hace más tiros a puerta",
-     "cuota": 1.73,
-     "prob": 0.4
-    }
-   ]
-  },
-  {
-   "partido_id": 1570476,
-   "fecha": "2026-12-05T21:00",
-   "local": "Barcelona",
-   "visitante": "Celta Vigo",
-   "liga": "LaLiga",
-   "datos": [
-    "Los partidos del Barcelona llevan 4,4 goles de media (últimos 8).",
-    "Los partidos del Celta Vigo llevan 2,6 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1570476|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Barcelona–Celta Vigo",
-     "cuota": 1.53,
-     "prob": 0.57
-    },
-    {
-     "sel": "1570476|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Barcelona–Celta Vigo",
-     "cuota": 1.73,
-     "prob": 0.47
-    },
-    {
-     "sel": "1570476|Total - Away|Over 0.5",
-     "texto": "Celta Vigo marca",
-     "cuota": 1.8,
-     "prob": 0.46
-    },
-    {
-     "sel": "1570476|Away Corners Over/Under|Over 1.5",
-     "texto": "Celta Vigo hace más de 1,5 córners",
-     "cuota": 1.53,
-     "prob": 0.44
-    }
-   ]
-  },
-  {
-   "partido_id": 1570057,
-   "fecha": "2026-12-05T21:00",
-   "local": "Tenerife",
-   "visitante": "Eldense",
-   "liga": "Segunda",
-   "datos": [
-    "El Tenerife no ha perdido en casa en sus últimos 6 partidos (2V 4E).",
-    "El Tenerife ha ganado 3 de sus últimos 5 partidos.",
-    "Los partidos del Tenerife llevan 3,0 goles de media (últimos 8).",
-    "Los partidos del Eldense llevan 2,4 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1570057|Corners 1x2|Home",
-     "texto": "Tenerife hace más córners",
-     "cuota": 1.5,
-     "prob": 0.54
-    },
-    {
-     "sel": "1570057|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en Tenerife–Eldense",
-     "cuota": 1.73,
-     "prob": 0.5
-    },
-    {
-     "sel": "1570057|Total - Away|Over 0.5",
-     "texto": "Eldense marca",
-     "cuota": 1.57,
-     "prob": 0.46
-    }
-   ]
-  },
-  {
-   "partido_id": 1552248,
-   "fecha": "2026-12-05T21:00",
-   "local": "Fortuna Sittard",
-   "visitante": "PEC Zwolle",
-   "liga": "Eredivisie",
-   "datos": [
-    "El Fortuna Sittard va 7º y el PEC Zwolle 13º en la liga.",
-    "Los partidos del Fortuna Sittard llevan 2,5 goles de media (últimos 8).",
-    "Los partidos del PEC Zwolle llevan 2,5 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1552248|Double Chance|Home/Draw",
-     "texto": "Fortuna Sittard o empate",
-     "cuota": 1.36,
-     "prob": 0.54
-    },
-    {
-     "sel": "1552248|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Fortuna Sittard–PEC Zwolle",
-     "cuota": 1.57,
-     "prob": 0.48
-    }
-   ]
-  },
-  {
-   "partido_id": 1575555,
-   "fecha": "2026-12-05T21:30",
-   "local": "SC Braga",
-   "visitante": "Arouca",
-   "liga": "Primeira Liga",
-   "datos": [
-    "Los partidos del SC Braga llevan 1,9 goles de media (últimos 8).",
-    "Los partidos del Arouca llevan 2,2 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1575555|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en SC Braga–Arouca",
-     "cuota": 1.67,
-     "prob": 0.49
-    },
-    {
-     "sel": "1575555|Total - Away|Over 0.5",
-     "texto": "Arouca marca",
-     "cuota": 1.73,
-     "prob": 0.43
-    },
-    {
-     "sel": "1575555|Away Corners Over/Under|Over 2.5",
-     "texto": "Arouca hace más de 2,5 córners",
-     "cuota": 1.73,
-     "prob": 0.41
-    }
-   ]
-  }
- ],
  "2026-12-06": [
   {
    "partido_id": 1565323,
@@ -1904,8 +726,10 @@
    "visitante": "Corvinul Hunedoara",
    "liga": "Liga I",
    "datos": [
+    "El Sepsi OSK Sfantu Gheorghe ha marcado en 6 de sus últimos 10.",
+    "El Corvinul Hunedoara ha encajado en 7 de sus últimos 10.",
     "Los partidos del Sepsi OSK Sfantu Gheorghe llevan 2,5 goles de media (últimos 8).",
-    "Los partidos del Corvinul Hunedoara llevan 3,1 goles de media (últimos 8).",
+    "El Corvinul Hunedoara no ha perdido en 6 de sus últimos 10.",
     "El Corvinul Hunedoara ha ganado 4 de sus últimos 5 partidos."
    ],
    "picks": [
@@ -1919,13 +743,13 @@
      "sel": "1565325|Away Corners Over/Under|Over 4.5",
      "texto": "Corvinul Hunedoara hace más de 4,5 córners",
      "cuota": 1.73,
-     "prob": 0.43
+     "prob": 0.44
     },
     {
      "sel": "1565325|Double Chance|Draw/Away",
      "texto": "Corvinul Hunedoara o empate",
      "cuota": 1.36,
-     "prob": 0.4
+     "prob": 0.41
     }
    ]
   },
@@ -1936,11 +760,10 @@
    "visitante": "Cadiz",
    "liga": "Segunda",
    "datos": [
-    "El Burgos va 7º y el Cadiz 21º en la liga.",
     "El Cadiz solo ha ganado 1 de sus últimos 5.",
-    "Los partidos del Burgos llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del Cadiz llevan 3,1 goles de media (últimos 8).",
-    "Cadiz está en descenso (21º): se juega mucho"
+    "El Cadiz ha marcado en 8 de sus últimos 10.",
+    "El Burgos ha encajado en 8 de sus últimos 10.",
+    "Los partidos del Burgos llevan 3,6 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -1965,6 +788,7 @@
    "liga": "Serie A",
    "datos": [
     "El Sassuolo no ha ganado fuera en sus últimos 6 partidos.",
+    "El Elche anuncia la destitución de Martín Anselmi: cuarto relevo de entrenador en LALIGA EA Sports (El Desmarque)",
     "El Sassuolo no ha ganado ninguno de sus últimos 5."
    ],
    "picks": [
@@ -1972,7 +796,7 @@
      "sel": "1550226|Shots.1x2|Home",
      "texto": "Venezia hace más tiros",
      "cuota": 1.5,
-     "prob": 0.59
+     "prob": 0.58
     }
    ]
   },
@@ -1983,15 +807,17 @@
    "visitante": "Las Palmas",
    "liga": "Segunda",
    "datos": [
-    "El Cordoba ha ganado 3 de sus últimos 5 partidos.",
     "Los partidos del Cordoba llevan 3,4 goles de media (últimos 8).",
-    "Los partidos del Las Palmas llevan 2,6 goles de media (últimos 8)."
+    "Los partidos del Las Palmas llevan 2,6 goles de media (últimos 8).",
+    "El Cordoba ha marcado 2 o más en 7 de sus últimos 10.",
+    "El Las Palmas ha encajado 2 o más en 4 de sus últimos 10.",
+    "El Cordoba ha ganado 6 de sus últimos 10."
    ],
    "picks": [
     {
-     "sel": "1570052|Match Winner|Home",
-     "texto": "Gana el Cordoba",
-     "cuota": 1.75,
+     "sel": "1570052|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Cordoba–Las Palmas",
+     "cuota": 1.44,
      "prob": 0.58
     },
     {
@@ -2001,16 +827,22 @@
      "prob": 0.57
     },
     {
+     "sel": "1570052|Match Winner|Home",
+     "texto": "Gana el Cordoba",
+     "cuota": 1.75,
+     "prob": 0.56
+    },
+    {
      "sel": "1570052|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Cordoba–Las Palmas",
      "cuota": 1.67,
      "prob": 0.55
     },
     {
-     "sel": "1570052|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Cordoba–Las Palmas",
-     "cuota": 1.44,
-     "prob": 0.46
+     "sel": "1570052|Home Team Total Cards|Over 2.5",
+     "texto": "Cordoba ve más de 2,5 tarjetas",
+     "cuota": 1.57,
+     "prob": 0.53
     }
    ]
   },
@@ -2021,18 +853,18 @@
    "visitante": "Chaves",
    "liga": "Segunda Liga",
    "datos": [
-    "El União de Leiria va 9º y el Chaves 16º en la liga.",
+    "El União de Leiria ha marcado 2 o más en 6 de sus últimos 10.",
+    "El Chaves ha encajado 2 o más en 5 de sus últimos 10.",
     "Los partidos del União de Leiria llevan 2,8 goles de media (últimos 8).",
-    "Los partidos del Chaves llevan 2,6 goles de media (últimos 8).",
     "El Chaves no ha ganado ninguno de sus últimos 5.",
-    "Chaves está en descenso (16º): se juega mucho"
+    "El Chaves ha marcado en 7 de sus últimos 10."
    ],
    "picks": [
     {
      "sel": "1576551|Total - Home|Over 1.5",
      "texto": "União de Leiria marca 2 o más",
      "cuota": 1.8,
-     "prob": 0.58
+     "prob": 0.57
     },
     {
      "sel": "1576551|Corners 1x2|Home",
@@ -2061,11 +893,11 @@
    "visitante": "Oţelul",
    "liga": "Liga I",
    "datos": [
+    "El Dinamo Bucuresti ha ganado 6 de sus últimos 10.",
+    "El Oţelul no ha ganado en 9 de sus últimos 10.",
     "El Oţelul no ha ganado fuera en sus últimos 6 partidos.",
-    "El Dinamo Bucuresti va 3º y el Oţelul 14º en la liga.",
-    "El Oţelul solo ha ganado 1 de sus últimos 5.",
-    "Los partidos del Dinamo Bucuresti llevan 2,8 goles de media (últimos 8).",
-    "Los partidos del Oţelul llevan 3,1 goles de media (últimos 8)."
+    "El Dinamo Bucuresti ha marcado 2 o más en 7 de sus últimos 10.",
+    "El Oţelul ha encajado 2 o más en 4 de sus últimos 10."
    ],
    "picks": [
     {
@@ -2095,11 +927,11 @@
    "visitante": "Cagliari",
    "liga": "Serie A",
    "datos": [
+    "El Elche anuncia la destitución de Martín Anselmi: cuarto relevo de entrenador en LALIGA EA Sports (El Desmarque)",
     "El Cagliari solo ha ganado 1 de sus últimos 5.",
-    "Fiorentina está en descenso (18º): se juega mucho",
-    "El Cagliari va 12º y el Fiorentina 18º en la liga.",
-    "Los partidos del Fiorentina llevan 3,5 goles de media (últimos 8).",
-    "Los partidos del Cagliari llevan 2,6 goles de media (últimos 8)."
+    "El Cagliari ha marcado en 6 de sus últimos 10.",
+    "El Fiorentina ha encajado en 9 de sus últimos 10.",
+    "Los partidos del Fiorentina llevan 3,5 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -2130,7 +962,7 @@
      "sel": "1550219|Away Team Total Cards|Over 1.5",
      "texto": "Cagliari ve más de 1,5 tarjetas",
      "cuota": 1.53,
-     "prob": 0.42
+     "prob": 0.41
     }
    ]
   },
@@ -2141,8 +973,9 @@
    "visitante": "Malaga",
    "liga": "LaLiga",
    "datos": [
-    "El Sevilla va 5º y el Malaga 20º en la liga.",
-    "El Malaga solo ha ganado 1 de sus últimos 5."
+    "El Sevilla ha ganado 4 de sus últimos 10.",
+    "El Malaga no ha ganado en 8 de sus últimos 10.",
+    "Javi Gracia, presentado como nuevo entrenador del Málaga CF (Málaga CF)"
    ],
    "picks": [
     {
@@ -2160,15 +993,16 @@
    "visitante": "Moreirense",
    "liga": "Primeira Liga",
    "datos": [
-    "Los partidos del Alverca llevan 2,4 goles de media (últimos 8).",
-    "Los partidos del Moreirense llevan 2,2 goles de media (últimos 8)."
+    "El Moreirense ha marcado en 5 de sus últimos 10.",
+    "El Alverca ha encajado en 9 de sus últimos 10.",
+    "Los partidos del Alverca llevan 2,4 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1575554|Total Corners (1st Half)|Over 4",
-     "texto": "Más de 4 córners en la 1ª parte en Alverca–Moreirense",
-     "cuota": 1.78,
-     "prob": 0.48
+     "sel": "1575554|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Alverca–Moreirense",
+     "cuota": 1.67,
+     "prob": 0.49
     },
     {
      "sel": "1575554|Total - Away|Over 0.5",
@@ -2194,6 +1028,8 @@
    "liga": "Segunda Liga",
    "datos": [
     "El AVS no ha ganado ninguno de sus últimos 5.",
+    "El AVS ha marcado en 8 de sus últimos 10.",
+    "El Amarante ha encajado en 9 de sus últimos 10.",
     "Los partidos del Amarante llevan 2,6 goles de media (últimos 8).",
     "Los partidos del AVS llevan 3,5 goles de media (últimos 8)."
    ],
@@ -2232,7 +1068,9 @@
    "liga": "Champions",
    "datos": [
     "Los partidos del Villarreal llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Sabah FA llevan 4,1 goles de media (últimos 8)."
+    "Los partidos del Sabah FA llevan 4,1 goles de media (últimos 8).",
+    "El Sabah FA ha marcado en 9 de sus últimos 10.",
+    "El Villarreal ha encajado en 7 de sus últimos 10."
    ],
    "picks": [
     {
@@ -2262,20 +1100,40 @@
    "visitante": "Feyenoord",
    "liga": "Champions",
    "datos": [
-    "El Feyenoord no ha ganado ninguno de sus últimos 5."
+    "El Viking no ha perdido en 4 de sus últimos 7.",
+    "El Feyenoord no ha ganado ninguno de sus últimos 5.",
+    "El Viking solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
     {
-     "sel": "1635744|Away Player Shots|Givairo Read - 1",
-     "texto": "Givairo Read: 1+ tiros",
-     "cuota": 1.62,
-     "prob": 0.57
+     "sel": "1635744|Player Fouls Committed|Gianni Stensness - 1",
+     "texto": "Gianni Stensness comete 1+ faltas",
+     "cuota": 1.36,
+     "prob": 0.87
+    },
+    {
+     "sel": "1635744|Player Fouls Committed|Thijs Kraaijeveld - 1",
+     "texto": "Thijs Kraaijeveld comete 1+ faltas",
+     "cuota": 1.5,
+     "prob": 0.82
     },
     {
      "sel": "1635744|Double Chance|Home/Draw",
      "texto": "Viking o empate",
-     "cuota": 1.5,
-     "prob": 0.53
+     "cuota": 1.44,
+     "prob": 0.52
+    },
+    {
+     "sel": "1635744|Shots.1x2|Away",
+     "texto": "Feyenoord hace más tiros",
+     "cuota": 1.67,
+     "prob": 0.47
+    },
+    {
+     "sel": "1635744|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Viking–Feyenoord",
+     "cuota": 1.8,
+     "prob": 0.47
     }
    ]
   },
@@ -2287,20 +1145,41 @@
    "liga": "Championship",
    "datos": [
     "Los partidos del West Brom llevan 2,8 goles de media (últimos 8).",
-    "Los partidos del Cardiff llevan 4,2 goles de media (últimos 8)."
+    "Los partidos del Cardiff llevan 4,2 goles de media (últimos 8).",
+    "El Cardiff no ha ganado fuera en sus últimos 6 partidos.",
+    "El West Brom ha ganado 4 de sus últimos 5 partidos.",
+    "El árbitro (Edward Duckworth) saca 3,6 tarjetas por partido"
    ],
    "picks": [
     {
      "sel": "1563316|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del West Brom–Cardiff",
      "cuota": 1.73,
+     "prob": 0.56
+    },
+    {
+     "sel": "1563316|Home Corners Over/Under|Over 5.5",
+     "texto": "West Brom hace más de 5,5 córners",
+     "cuota": 1.73,
      "prob": 0.55
     },
     {
-     "sel": "1563316|Both Teams Score|Yes",
-     "texto": "Ambos marcan en West Brom–Cardiff",
-     "cuota": 1.53,
-     "prob": 0.47
+     "sel": "1563316|Corners 1x2|Home",
+     "texto": "West Brom hace más córners",
+     "cuota": 1.5,
+     "prob": 0.54
+    },
+    {
+     "sel": "1563316|Home Team Total Cards|Over 1.5",
+     "texto": "West Brom ve más de 1,5 tarjetas",
+     "cuota": 1.57,
+     "prob": 0.5
+    },
+    {
+     "sel": "1563316|Corners Over Under|Over 10.5",
+     "texto": "Más de 10,5 córners en West Brom–Cardiff",
+     "cuota": 1.8,
+     "prob": 0.48
     }
    ]
   },
@@ -2311,16 +1190,34 @@
    "visitante": "Norwich",
    "liga": "Championship",
    "datos": [
-    "El Blackburn ha ganado 3 de sus últimos 5 partidos.",
-    "Los partidos del Blackburn llevan 2,8 goles de media (últimos 8).",
-    "Los partidos del Norwich llevan 3,4 goles de media (últimos 8)."
+    "El árbitro (Farai Hallam) saca 4,0 tarjetas por partido",
+    "El Blackburn no ha perdido en 6 de sus últimos 10.",
+    "El Blackburn ha ganado 3 de sus últimos 5 partidos."
    ],
    "picks": [
+    {
+     "sel": "1563312|Home Team Total Cards|Over 1.5",
+     "texto": "Blackburn ve más de 1,5 tarjetas",
+     "cuota": 1.5,
+     "prob": 0.51
+    },
     {
      "sel": "1563312|Double Chance|Home/Draw",
      "texto": "Blackburn o empate",
      "cuota": 1.7,
      "prob": 0.5
+    },
+    {
+     "sel": "1563312|Shots.1x2|Away",
+     "texto": "Norwich hace más tiros",
+     "cuota": 1.5,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563312|Total Corners (1st Half)|Over 4.5",
+     "texto": "Más de 4,5 córners en la 1ª parte en Blackburn–Norwich",
+     "cuota": 1.78,
+     "prob": 0.48
     },
     {
      "sel": "1563312|Both Teams Score|Yes",
@@ -2342,6 +1239,12 @@
    ],
    "picks": [
     {
+     "sel": "1563315|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Swansea–Bolton",
+     "cuota": 1.73,
+     "prob": 0.48
+    },
+    {
      "sel": "1563315|Both Teams Score|Yes",
      "texto": "Ambos marcan en Swansea–Bolton",
      "cuota": 1.62,
@@ -2356,9 +1259,11 @@
    "visitante": "Charlton",
    "liga": "Championship",
    "datos": [
+    "El Wrexham ha ganado 4 de sus últimos 10.",
+    "El Charlton no ha ganado en 7 de sus últimos 10.",
     "El Charlton no ha ganado fuera en sus últimos 6 partidos.",
-    "Los partidos del Wrexham llevan 1,6 goles de media (últimos 8).",
-    "Los partidos del Charlton llevan 2,8 goles de media (últimos 8)."
+    "El Charlton ha marcado en 6 de sus últimos 10.",
+    "El Wrexham ha encajado en 7 de sus últimos 10."
    ],
    "picks": [
     {
@@ -2366,6 +1271,18 @@
      "texto": "Gana el Wrexham",
      "cuota": 1.73,
      "prob": 0.57
+    },
+    {
+     "sel": "1563318|Corners 1x2|Home",
+     "texto": "Wrexham hace más córners",
+     "cuota": 1.5,
+     "prob": 0.52
+    },
+    {
+     "sel": "1563318|Total Corners (1st Half)|Over 4.5",
+     "texto": "Más de 4,5 córners en la 1ª parte en Wrexham–Charlton",
+     "cuota": 1.8,
+     "prob": 0.48
     },
     {
      "sel": "1563318|Total - Away|Over 0.5",
@@ -2382,29 +1299,38 @@
    "visitante": "Wolves",
    "liga": "Championship",
    "datos": [
-    "Los partidos del QPR llevan 2,6 goles de media (últimos 8).",
-    "Los partidos del Wolves llevan 2,5 goles de media (últimos 8).",
-    "El Wolves va 1º y el QPR 8º en la liga.",
     "El Wolves ha ganado 3 de sus últimos 5 partidos."
    ],
    "picks": [
     {
      "sel": "1563314|Away Player Shots|Ladislav Krejci - 1",
      "texto": "Ladislav Krejci: 1+ tiros",
-     "cuota": 1.44,
+     "cuota": 1.62,
      "prob": 0.58
+    },
+    {
+     "sel": "1563314|Away Player Shots|Adam Armstrong - 2",
+     "texto": "Adam Armstrong: 2+ tiros",
+     "cuota": 1.62,
+     "prob": 0.58
+    },
+    {
+     "sel": "1563314|Shots.1x2|Away",
+     "texto": "Wolves hace más tiros",
+     "cuota": 1.73,
+     "prob": 0.48
+    },
+    {
+     "sel": "1563314|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en QPR–Wolves",
+     "cuota": 1.67,
+     "prob": 0.47
     },
     {
      "sel": "1563314|Both Teams Score|Yes",
      "texto": "Ambos marcan en QPR–Wolves",
      "cuota": 1.67,
      "prob": 0.43
-    },
-    {
-     "sel": "1563314|Double Chance|Draw/Away",
-     "texto": "Wolves o empate",
-     "cuota": 1.36,
-     "prob": 0.42
     }
    ]
   },
@@ -2415,12 +1341,19 @@
    "visitante": "Sheffield Utd",
    "liga": "Championship",
    "datos": [
+    "El árbitro (David Webb) saca 2,4 tarjetas por partido",
     "Los partidos del Millwall llevan 2,8 goles de media (últimos 8).",
     "Los partidos del Sheffield Utd llevan 2,6 goles de media (últimos 8).",
-    "El Sheffield Utd va 10º y el Millwall 17º en la liga.",
+    "El Sheffield Utd no ha perdido en 8 de sus últimos 10.",
     "El Millwall solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
+    {
+     "sel": "1563313|Home Team Total Cards|Over 1.5",
+     "texto": "Millwall ve más de 1,5 tarjetas",
+     "cuota": 1.73,
+     "prob": 0.53
+    },
     {
      "sel": "1563313|Both Teams Score|Yes",
      "texto": "Ambos marcan en Millwall–Sheffield Utd",
@@ -2459,10 +1392,22 @@
      "prob": 0.55
     },
     {
+     "sel": "1635618|Home Team Total Cards|Over 1.5",
+     "texto": "Aston Villa ve más de 1,5 tarjetas",
+     "cuota": 1.53,
+     "prob": 0.52
+    },
+    {
      "sel": "1635618|Both Teams Score|Yes",
      "texto": "Ambos marcan en Aston Villa–Paris Saint Germain",
      "cuota": 1.44,
      "prob": 0.47
+    },
+    {
+     "sel": "1635618|Corners 1x2|Away",
+     "texto": "Paris Saint Germain hace más córners",
+     "cuota": 1.67,
+     "prob": 0.4
     }
    ]
   },
@@ -2473,8 +1418,9 @@
    "visitante": "RB Leipzig",
    "liga": "Champions",
    "datos": [
-    "Los partidos del Manchester United llevan 4,2 goles de media (últimos 8).",
-    "Los partidos del RB Leipzig llevan 4,8 goles de media (últimos 8)."
+    "United consigue triunfo en la Liga Premier tras protesta de aficionados que retrasó el partido (Los Angeles Times)",
+    "Manchester United consigue triunfo en la Liga Premier tras protesta de aficionados (Hartford Courant)",
+    "Los partidos del Manchester United llevan 4,2 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -2498,15 +1444,28 @@
    "visitante": "Manchester City",
    "liga": "Champions",
    "datos": [
+    "United consigue triunfo en la Liga Premier tras protesta de aficionados que retrasó el partido (Los Angeles Times)",
     "Los partidos del Barcelona llevan 4,6 goles de media (últimos 8).",
     "Los partidos del Manchester City llevan 3,0 goles de media (últimos 8)."
    ],
    "picks": [
     {
+     "sel": "1635626|Player Fouls Committed|Anthony Gordon - 2",
+     "texto": "Anthony Gordon comete 2+ faltas",
+     "cuota": 2.0,
+     "prob": 0.85
+    },
+    {
      "sel": "1635626|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Barcelona–Manchester City",
      "cuota": 1.4,
      "prob": 0.56
+    },
+    {
+     "sel": "1635626|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Barcelona–Manchester City",
+     "cuota": 1.73,
+     "prob": 0.48
     }
    ]
   },
@@ -2516,39 +1475,37 @@
    "local": "Bayern München",
    "visitante": "Slavia Praha",
    "liga": "Champions",
-   "datos": [
-    "Los partidos del Bayern München llevan 2,8 goles de media (últimos 8)."
-   ],
+   "datos": [],
    "picks": [
     {
      "sel": "1635633|Home Player Shots|Tom Bischof - 2",
      "texto": "Tom Bischof: 2+ tiros",
-     "cuota": 1.25,
+     "cuota": 1.62,
      "prob": 0.95
     },
     {
      "sel": "1635633|Away Player Shots|Emmanuel Ayaosi - 1",
      "texto": "Emmanuel Ayaosi: 1+ tiros",
-     "cuota": 1.25,
+     "cuota": 1.3,
      "prob": 0.95
+    },
+    {
+     "sel": "1635633|Player Fouls Committed|Emmanuel Ayaosi - 1",
+     "texto": "Emmanuel Ayaosi comete 1+ faltas",
+     "cuota": 1.25,
+     "prob": 0.82
+    },
+    {
+     "sel": "1635633|Home Team Total Cards|Over 0.5",
+     "texto": "Bayern München ve más de 0,5 tarjetas",
+     "cuota": 1.53,
+     "prob": 0.57
     },
     {
      "sel": "1635633|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Bayern München–Slavia Praha",
      "cuota": 1.44,
      "prob": 0.54
-    },
-    {
-     "sel": "1635633|Total - Away|Over 0.5",
-     "texto": "Slavia Praha marca",
-     "cuota": 1.62,
-     "prob": 0.47
-    },
-    {
-     "sel": "1635633|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Bayern München–Slavia Praha",
-     "cuota": 1.7,
-     "prob": 0.46
     }
    ]
   },
@@ -2559,11 +1516,21 @@
    "visitante": "Galatasaray",
    "liga": "Champions",
    "datos": [
-    "Los partidos del AEK Athens FC llevan 3,0 goles de media (últimos 7).",
-    "El AEK Athens FC solo ha ganado 1 de sus últimos 5.",
-    "El Galatasaray ha ganado 3 de sus últimos 5 partidos."
+    "Los partidos del AEK Athens FC llevan 3,0 goles de media (últimos 7)."
    ],
    "picks": [
+    {
+     "sel": "1635608|Home Player Shots|Razvan Marin - 1",
+     "texto": "Razvan Marin: 1+ tiros",
+     "cuota": 1.28,
+     "prob": 0.82
+    },
+    {
+     "sel": "1635608|Player Fouls Committed|Ismail Jakobs - 1",
+     "texto": "Ismail Jakobs comete 1+ faltas",
+     "cuota": 1.44,
+     "prob": 0.82
+    },
     {
      "sel": "1635608|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del AEK Athens FC–Galatasaray",
@@ -2581,12 +1548,6 @@
      "texto": "Ambos marcan en AEK Athens FC–Galatasaray",
      "cuota": 1.44,
      "prob": 0.47
-    },
-    {
-     "sel": "1635608|Double Chance|Draw/Away",
-     "texto": "Galatasaray o empate",
-     "cuota": 1.5,
-     "prob": 0.41
     }
    ]
   },
@@ -2596,21 +1557,37 @@
    "local": "Napoli",
    "visitante": "Club Brugge KV",
    "liga": "Champions",
-   "datos": [
-    "Los partidos del Napoli llevan 2,5 goles de media (últimos 8)."
-   ],
+   "datos": [],
    "picks": [
+    {
+     "sel": "1635699|Player Fouls Committed|Freddie Potts - 1",
+     "texto": "Freddie Potts comete 1+ faltas",
+     "cuota": 1.28,
+     "prob": 0.95
+    },
+    {
+     "sel": "1635699|Away Player Shots|Carlos Forbs - 1",
+     "texto": "Carlos Forbs: 1+ tiros",
+     "cuota": 1.28,
+     "prob": 0.95
+    },
+    {
+     "sel": "1635699|Away Player Shots|Nicolo Tresoldi - 2",
+     "texto": "Nicolo Tresoldi: 2+ tiros",
+     "cuota": 1.3,
+     "prob": 0.95
+    },
+    {
+     "sel": "1635699|Shots.1x2|Home",
+     "texto": "Napoli hace más tiros",
+     "cuota": 1.4,
+     "prob": 0.59
+    },
     {
      "sel": "1635699|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Napoli–Club Brugge KV",
      "cuota": 1.62,
      "prob": 0.55
-    },
-    {
-     "sel": "1635699|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Napoli–Club Brugge KV",
-     "cuota": 1.44,
-     "prob": 0.46
     }
    ]
   },
@@ -2621,8 +1598,9 @@
    "visitante": "Sporting CP",
    "liga": "Champions",
    "datos": [
-    "Los partidos del AS Roma llevan 4,5 goles de media (últimos 8).",
-    "Los partidos del Sporting CP llevan 2,8 goles de media (últimos 8)."
+    "El AS Roma ha marcado 2 o más en 9 de sus últimos 10.",
+    "El Sporting CP ha encajado 2 o más en 5 de sus últimos 10.",
+    "Los partidos del AS Roma llevan 4,5 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -2664,15 +1642,29 @@
    "visitante": "Middlesbrough",
    "liga": "Championship",
    "datos": [
+    "El árbitro (Thomas Kirk) saca 4,3 tarjetas por partido",
+    "El West Ham no ha perdido en 6 de sus últimos 10.",
     "Los partidos del West Ham llevan 3,0 goles de media (últimos 8).",
     "Los partidos del Middlesbrough llevan 2,5 goles de media (últimos 8)."
    ],
    "picks": [
     {
+     "sel": "1563317|Home Team Total Cards|Over 1.5",
+     "texto": "West Ham ve más de 1,5 tarjetas",
+     "cuota": 1.5,
+     "prob": 0.51
+    },
+    {
      "sel": "1563317|Double Chance|Home/Draw",
      "texto": "West Ham o empate",
-     "cuota": 1.44,
+     "cuota": 1.4,
      "prob": 0.51
+    },
+    {
+     "sel": "1563317|Corners Over Under|Over 10.5",
+     "texto": "Más de 10,5 córners en West Ham–Middlesbrough",
+     "cuota": 1.8,
+     "prob": 0.47
     },
     {
      "sel": "1563317|Both Teams Score|Yes",
@@ -2689,11 +1681,11 @@
    "visitante": "Watford",
    "liga": "Championship",
    "datos": [
+    "El Birmingham ha ganado 6 de sus últimos 10.",
+    "El Watford no ha ganado en 8 de sus últimos 10.",
     "El Watford no ha ganado fuera en sus últimos 6 partidos.",
-    "El Birmingham va 7º y el Watford 21º en la liga.",
-    "El Watford no ha ganado ninguno de sus últimos 5.",
-    "Los partidos del Birmingham llevan 2,9 goles de media (últimos 8).",
-    "Los partidos del Watford llevan 1,9 goles de media (últimos 8)."
+    "El Birmingham ha marcado 2 o más en 7 de sus últimos 10.",
+    "El Watford ha encajado 2 o más en 4 de sus últimos 10."
    ],
    "picks": [
     {
@@ -2707,6 +1699,12 @@
      "texto": "Birmingham marca 2 o más",
      "cuota": 1.57,
      "prob": 0.58
+    },
+    {
+     "sel": "1563311|Home Team Total Cards|Over 1.5",
+     "texto": "Birmingham ve más de 1,5 tarjetas",
+     "cuota": 1.62,
+     "prob": 0.51
     },
     {
      "sel": "1563311|Total - Away|Over 0.5",
@@ -2725,22 +1723,39 @@
    "visitante": "Como",
    "liga": "Champions",
    "datos": [
-    "Los partidos del Real Betis llevan 2,6 goles de media (últimos 8).",
-    "Los partidos del Como llevan 2,9 goles de media (últimos 8).",
-    "El Como ha ganado 3 de sus últimos 5 partidos."
+    "Los partidos del Real Betis llevan 3,6 goles de media (últimos 8).",
+    "Los partidos del Como llevan 2,9 goles de media (últimos 8)."
    ],
    "picks": [
+    {
+     "sel": "1635637|Player Fouls Committed|Abdessamad Ezzalzouli - 1",
+     "texto": "Abdessamad Ezzalzouli comete 1+ faltas",
+     "cuota": 1.44,
+     "prob": 0.85
+    },
+    {
+     "sel": "1635637|Player Fouls Committed|Pablo Fornals - 1",
+     "texto": "Pablo Fornals comete 1+ faltas",
+     "cuota": 1.4,
+     "prob": 0.82
+    },
+    {
+     "sel": "1635637|Home Player Shots|Pablo Fornals - 1",
+     "texto": "Pablo Fornals: 1+ tiros",
+     "cuota": 1.3,
+     "prob": 0.79
+    },
     {
      "sel": "1635637|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Real Betis–Como",
      "cuota": 1.73,
-     "prob": 0.53
+     "prob": 0.54
     },
     {
-     "sel": "1635637|Double Chance|Draw/Away",
-     "texto": "Como o empate",
-     "cuota": 1.5,
-     "prob": 0.4
+     "sel": "1635637|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Real Betis–Como",
+     "cuota": 1.67,
+     "prob": 0.48
     }
    ]
   },
@@ -2750,15 +1765,30 @@
    "local": "Slovan Bratislava",
    "visitante": "Shakhtar Donetsk",
    "liga": "Champions",
-   "datos": [
-    "Los partidos del Slovan Bratislava llevan 3,4 goles de media (últimos 8).",
-    "El Slovan Bratislava no ha ganado ninguno de sus últimos 5."
-   ],
+   "datos": [],
    "picks": [
+    {
+     "sel": "1635732|Player Fouls Committed|Valeriy Bondar - 1",
+     "texto": "Valeriy Bondar comete 1+ faltas",
+     "cuota": 1.5,
+     "prob": 0.95
+    },
+    {
+     "sel": "1635732|Player Fouls Committed|Oleg Ocheretko - 1",
+     "texto": "Oleg Ocheretko comete 1+ faltas",
+     "cuota": 1.33,
+     "prob": 0.82
+    },
+    {
+     "sel": "1635732|Player Fouls Committed|Vinicius Tobias - 1",
+     "texto": "Vinicius Tobias comete 1+ faltas",
+     "cuota": 1.25,
+     "prob": 0.82
+    },
     {
      "sel": "1635732|Home Player Shots|Andraz Sporar - 2",
      "texto": "Andraz Sporar: 2+ tiros",
-     "cuota": 1.4,
+     "cuota": 1.33,
      "prob": 0.79
     },
     {
@@ -2766,12 +1796,6 @@
      "texto": "Slovan Bratislava marca",
      "cuota": 1.44,
      "prob": 0.65
-    },
-    {
-     "sel": "1635732|To Win Either Half|Away",
-     "texto": "Shakhtar Donetsk gana alguna de las dos partes",
-     "cuota": 1.36,
-     "prob": 0.47
     }
    ]
   },
@@ -2782,11 +1806,11 @@
    "visitante": "Stoke City",
    "liga": "Championship",
    "datos": [
+    "El Lincoln ha marcado en 5 de sus últimos 10.",
+    "El Stoke City ha encajado en 5 de sus últimos 10.",
     "Los partidos del Lincoln llevan 2,9 goles de media (últimos 8).",
-    "Los partidos del Stoke City llevan 1,8 goles de media (últimos 8).",
-    "El Stoke City va 3º y el Lincoln 20º en la liga.",
-    "El Lincoln no ha ganado ninguno de sus últimos 5.",
-    "El Stoke City ha ganado 4 de sus últimos 5 partidos."
+    "El Stoke City no ha perdido en 8 de sus últimos 10.",
+    "El Lincoln no ha ganado ninguno de sus últimos 5."
    ],
    "picks": [
     {
@@ -2800,6 +1824,12 @@
      "texto": "Ethan Galbraith: 1+ tiros",
      "cuota": 1.53,
      "prob": 0.59
+    },
+    {
+     "sel": "1563320|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Lincoln–Stoke City",
+     "cuota": 1.8,
+     "prob": 0.48
     },
     {
      "sel": "1563320|Double Chance|Draw/Away",
@@ -2816,14 +1846,27 @@
    "visitante": "Bristol City",
    "liga": "Championship",
    "datos": [
+    "El Derby no ha perdido en 4 de sus últimos 10.",
     "El Bristol City no ha ganado ninguno de sus últimos 5."
    ],
    "picks": [
+    {
+     "sel": "1563319|Home Corners Over/Under|Over 4.5",
+     "texto": "Derby hace más de 4,5 córners",
+     "cuota": 1.67,
+     "prob": 0.54
+    },
     {
      "sel": "1563319|Double Chance|Home/Draw",
      "texto": "Derby o empate",
      "cuota": 1.44,
      "prob": 0.52
+    },
+    {
+     "sel": "1563319|Away Team Total Cards|Over 1.5",
+     "texto": "Bristol City ve más de 1,5 tarjetas",
+     "cuota": 1.53,
+     "prob": 0.42
     }
    ]
   },
@@ -2834,22 +1877,21 @@
    "visitante": "Portsmouth",
    "liga": "Championship",
    "datos": [
-    "El Portsmouth solo ha ganado 1 de sus últimos 5.",
-    "Los partidos del Preston llevan 2,5 goles de media (últimos 8).",
-    "Los partidos del Portsmouth llevan 2,0 goles de media (últimos 8)."
+    "El Preston no ha perdido en 6 de sus últimos 10.",
+    "El Portsmouth solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
     {
      "sel": "1563321|Double Chance|Home/Draw",
      "texto": "Preston o empate",
-     "cuota": 1.44,
-     "prob": 0.51
+     "cuota": 1.5,
+     "prob": 0.52
     },
     {
-     "sel": "1563321|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Preston–Portsmouth",
-     "cuota": 1.73,
-     "prob": 0.46
+     "sel": "1563321|Away Team Total Cards|Over 1.5",
+     "texto": "Portsmouth ve más de 1,5 tarjetas",
+     "cuota": 1.67,
+     "prob": 0.43
     }
    ]
   },
@@ -2905,22 +1947,34 @@
    ],
    "picks": [
     {
+     "sel": "1635687|Player Fouls Committed|Milos Kerkez - 1",
+     "texto": "Milos Kerkez comete 1+ faltas",
+     "cuota": 1.25,
+     "prob": 0.95
+    },
+    {
+     "sel": "1635687|Player Fouls Committed|Victor Froholdt - 1",
+     "texto": "Victor Froholdt comete 1+ faltas",
+     "cuota": 1.3,
+     "prob": 0.87
+    },
+    {
+     "sel": "1635687|Home Player Shots|Virgil van Dijk - 1",
+     "texto": "Virgil van Dijk: 1+ tiros",
+     "cuota": 1.57,
+     "prob": 0.57
+    },
+    {
      "sel": "1635687|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Liverpool–FC Porto",
-     "cuota": 1.67,
+     "cuota": 1.73,
      "prob": 0.53
     },
     {
-     "sel": "1635687|Total - Away|Over 0.5",
-     "texto": "FC Porto marca",
-     "cuota": 1.44,
-     "prob": 0.5
-    },
-    {
-     "sel": "1635687|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Liverpool–FC Porto",
-     "cuota": 1.62,
-     "prob": 0.45
+     "sel": "1635687|Corners 1x2|Home",
+     "texto": "Liverpool hace más córners",
+     "cuota": 1.36,
+     "prob": 0.53
     }
    ]
   },
@@ -2930,29 +1984,37 @@
    "local": "Lens",
    "visitante": "Bodo/Glimt",
    "liga": "Champions",
-   "datos": [
-    "Los partidos del Lens llevan 3,9 goles de media (últimos 8).",
-    "Los partidos del Bodo/Glimt llevan 3,2 goles de media (últimos 8).",
-    "El Lens solo ha ganado 1 de sus últimos 5."
-   ],
+   "datos": [],
    "picks": [
     {
-     "sel": "1635680|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Lens–Bodo/Glimt",
-     "cuota": 1.57,
-     "prob": 0.53
+     "sel": "1635680|Player Fouls Committed|Florian Thauvin - 1",
+     "texto": "Florian Thauvin comete 1+ faltas",
+     "cuota": 1.83,
+     "prob": 0.89
     },
     {
-     "sel": "1635680|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Lens–Bodo/Glimt",
-     "cuota": 1.36,
-     "prob": 0.47
+     "sel": "1635680|Player Fouls Committed|Saud Abdulhamid - 1",
+     "texto": "Saud Abdulhamid comete 1+ faltas",
+     "cuota": 1.4,
+     "prob": 0.87
     },
     {
-     "sel": "1635680|Double Chance|Draw/Away",
-     "texto": "Bodo/Glimt o empate",
-     "cuota": 1.67,
-     "prob": 0.41
+     "sel": "1635680|Player Fouls Committed|Amadou Haidara - 1",
+     "texto": "Amadou Haidara comete 1+ faltas",
+     "cuota": 1.25,
+     "prob": 0.87
+    },
+    {
+     "sel": "1635680|Shots.1x2|Home",
+     "texto": "Lens hace más tiros",
+     "cuota": 1.4,
+     "prob": 0.59
+    },
+    {
+     "sel": "1635680|ShotOnTarget 1x2|Home",
+     "texto": "Lens hace más tiros a puerta",
+     "cuota": 1.73,
+     "prob": 0.54
     }
    ]
   },
@@ -2989,7 +2051,7 @@
      "sel": "1635650|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Borussia Dortmund–Inter",
      "cuota": 1.57,
-     "prob": 0.53
+     "prob": 0.54
     },
     {
      "sel": "1635650|Both Teams Score|Yes",
@@ -3007,14 +2069,38 @@
    "liga": "Champions",
    "datos": [
     "Los partidos del PSV Eindhoven llevan 4,6 goles de media (últimos 8).",
-    "Los partidos del Atletico Madrid llevan 2,6 goles de media (últimos 8)."
+    "Los partidos del Atletico Madrid llevan 3,9 goles de media (últimos 8)."
    ],
    "picks": [
+    {
+     "sel": "1635706|Player Fouls Committed|Giuliano Simeone - 1",
+     "texto": "Giuliano Simeone comete 1+ faltas",
+     "cuota": 1.5,
+     "prob": 0.87
+    },
+    {
+     "sel": "1635706|Player Fouls Committed|Guus Til - 1",
+     "texto": "Guus Til comete 1+ faltas",
+     "cuota": 1.28,
+     "prob": 0.87
+    },
+    {
+     "sel": "1635706|Player Fouls Committed|Marc Pubill - 1",
+     "texto": "Marc Pubill comete 1+ faltas",
+     "cuota": 1.5,
+     "prob": 0.82
+    },
     {
      "sel": "1635706|Both Teams Score|Yes",
      "texto": "Ambos marcan en PSV Eindhoven–Atletico Madrid",
      "cuota": 1.4,
-     "prob": 0.48
+     "prob": 0.47
+    },
+    {
+     "sel": "1635706|Corners 1x2|Away",
+     "texto": "Atletico Madrid hace más córners",
+     "cuota": 1.73,
+     "prob": 0.39
     }
    ]
   },
@@ -3045,7 +2131,8 @@
    "liga": "Champions",
    "datos": [
     "Los partidos del Lask Linz llevan 4,1 goles de media (últimos 7).",
-    "Los partidos del Fenerbahçe llevan 3,0 goles de media (últimos 8)."
+    "Los partidos del Fenerbahçe llevan 3,0 goles de media (últimos 8).",
+    "El Fenerbahçe no ha perdido en 9 de sus últimos 10."
    ],
    "picks": [
     {
@@ -3069,11 +2156,11 @@
    "visitante": "Eibar",
    "liga": "Segunda",
    "datos": [
+    "El Castellón ha ganado 7 de sus últimos 10.",
+    "El Eibar no ha ganado en 8 de sus últimos 10.",
     "El Castellón no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
-    "El Castellón ha ganado 4 de sus últimos 5 partidos.",
-    "El Eibar solo ha ganado 1 de sus últimos 5.",
-    "Los partidos del Castellón llevan 2,2 goles de media (últimos 8).",
-    "Los partidos del Eibar llevan 2,2 goles de media (últimos 8)."
+    "El Castellón ha marcado 2 o más en 6 de sus últimos 10.",
+    "El Eibar ha encajado 2 o más en 4 de sus últimos 10."
    ],
    "picks": [
     {
@@ -3102,7 +2189,7 @@
      "sel": "1570010|Corners Over Under|Over 8.5",
      "texto": "Más de 8,5 córners en Granada CF–Tenerife",
      "cuota": 1.73,
-     "prob": 0.48
+     "prob": 0.49
     },
     {
      "sel": "1570010|Away Corners Over/Under|Over 3.5",
@@ -3119,28 +2206,42 @@
    "visitante": "Burnley",
    "liga": "Championship",
    "datos": [
-    "El Southampton va 5º y el Burnley 22º en la liga.",
+    "El Southampton ha marcado 2 o más en 4 de sus últimos 10.",
+    "El Burnley ha encajado 2 o más en 6 de sus últimos 10.",
     "Los partidos del Southampton llevan 3,0 goles de media (últimos 8).",
-    "Los partidos del Burnley llevan 3,1 goles de media (últimos 8)."
+    "El Southampton no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
+    "El Burnley solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
     {
      "sel": "1563322|Away Player Shots|Largie Ramazani - 2",
      "texto": "Largie Ramazani: 2+ tiros",
-     "cuota": 1.44,
+     "cuota": 1.57,
      "prob": 0.58
     },
     {
      "sel": "1563322|Total - Home|Over 1.5",
      "texto": "Southampton marca 2 o más",
      "cuota": 1.53,
-     "prob": 0.58
+     "prob": 0.57
     },
     {
-     "sel": "1563322|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Southampton–Burnley",
-     "cuota": 1.5,
-     "prob": 0.46
+     "sel": "1563322|ShotOnTarget 1x2|Home",
+     "texto": "Southampton hace más tiros a puerta",
+     "cuota": 1.36,
+     "prob": 0.54
+    },
+    {
+     "sel": "1563322|Home Team Total Cards|Over 1.5",
+     "texto": "Southampton ve más de 1,5 tarjetas",
+     "cuota": 1.73,
+     "prob": 0.51
+    },
+    {
+     "sel": "1563322|Total Corners (1st Half)|Over 4.5",
+     "texto": "Más de 4,5 córners en la 1ª parte en Southampton–Burnley",
+     "cuota": 1.8,
+     "prob": 0.48
     }
    ]
   },
@@ -3151,6 +2252,7 @@
    "visitante": "Mallorca",
    "liga": "Segunda",
    "datos": [
+    "El FC Andorra no ha perdido en 5 de sus últimos 10.",
     "El Mallorca solo ha ganado 1 de sus últimos 5.",
     "Los partidos del FC Andorra llevan 3,1 goles de media (últimos 8).",
     "Los partidos del Mallorca llevan 1,8 goles de media (últimos 8)."
@@ -3159,7 +2261,7 @@
     {
      "sel": "1570003|Double Chance|Home/Draw",
      "texto": "FC Andorra o empate",
-     "cuota": 1.57,
+     "cuota": 1.44,
      "prob": 0.5
     },
     {
@@ -3179,7 +2281,7 @@
    "visitante": "FC Schalke 04",
    "liga": "Bundesliga",
    "datos": [
-    "El Hamburger SV va 11º y el FC Schalke 04 17º en la liga.",
+    "El Hamburger SV no ha perdido en 6 de sus últimos 10.",
     "El FC Schalke 04 no ha ganado ninguno de sus últimos 5."
    ],
    "picks": [
@@ -3198,6 +2300,8 @@
    "visitante": "Toulouse",
    "liga": "Ligue 1",
    "datos": [
+    "El Auxerre ha marcado en 8 de sus últimos 10.",
+    "El Toulouse ha encajado en 8 de sus últimos 10.",
     "Los partidos del Auxerre llevan 3,0 goles de media (últimos 8).",
     "Los partidos del Toulouse llevan 2,8 goles de media (últimos 8)."
    ],
@@ -3223,10 +2327,11 @@
    "visitante": "Frosinone",
    "liga": "Serie A",
    "datos": [
-    "El Frosinone va 6º y el Udinese 16º en la liga.",
+    "El Frosinone no ha perdido en 7 de sus últimos 10.",
     "El Udinese solo ha ganado 1 de sus últimos 5.",
-    "Los partidos del Udinese llevan 2,8 goles de media (últimos 8).",
-    "Los partidos del Frosinone llevan 5,0 goles de media (últimos 8)."
+    "El Frosinone ha marcado 2 o más en 7 de sus últimos 10.",
+    "El Udinese ha encajado 2 o más en 6 de sus últimos 10.",
+    "Los partidos del Udinese llevan 2,8 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -3250,6 +2355,7 @@
    "visitante": "Wrexham",
    "liga": "Championship",
    "datos": [
+    "El Bolton no ha perdido en 6 de sus últimos 10.",
     "Los partidos del Bolton llevan 4,0 goles de media (últimos 8).",
     "Los partidos del Wrexham llevan 1,6 goles de media (últimos 8)."
    ],
@@ -3277,9 +2383,11 @@
    "visitante": "Middlesbrough",
    "liga": "Championship",
    "datos": [
+    "El Preston ha marcado en 8 de sus últimos 10.",
+    "El Middlesbrough ha encajado en 7 de sus últimos 10.",
     "Los partidos del Preston llevan 2,5 goles de media (últimos 8).",
     "Los partidos del Middlesbrough llevan 2,5 goles de media (últimos 8).",
-    "El Middlesbrough va 4º y el Preston 23º en la liga."
+    "El Middlesbrough ha marcado 2 o más en 6 de sus últimos 10."
    ],
    "picks": [
     {
@@ -3304,7 +2412,7 @@
      "sel": "1563329|Total - Away|Over 1.5",
      "texto": "Middlesbrough marca 2 o más",
      "cuota": 1.44,
-     "prob": 0.36
+     "prob": 0.37
     }
    ]
   },
@@ -3315,11 +2423,11 @@
    "visitante": "Watford",
    "liga": "Championship",
    "datos": [
+    "El QPR ha ganado 4 de sus últimos 10.",
+    "El Watford no ha ganado en 8 de sus últimos 10.",
     "El QPR no ha perdido en casa en sus últimos 6 partidos (3V 3E).",
-    "El Watford no ha ganado fuera en sus últimos 6 partidos.",
-    "El QPR va 8º y el Watford 21º en la liga.",
-    "Los partidos del QPR llevan 2,6 goles de media (últimos 8).",
-    "Los partidos del Watford llevan 1,9 goles de media (últimos 8)."
+    "El Watford ha marcado en 5 de sus últimos 10.",
+    "El QPR ha encajado en 8 de sus últimos 10."
    ],
    "picks": [
     {
@@ -3368,8 +2476,8 @@
    "visitante": "Venezia",
    "liga": "Serie A",
    "datos": [
+    "El Cagliari no ha perdido en 4 de sus últimos 10.",
     "El Venezia no ha ganado fuera en sus últimos 6 partidos.",
-    "El Cagliari va 12º y el Venezia 20º en la liga.",
     "El Venezia solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
@@ -3388,8 +2496,11 @@
    "visitante": "SV Elversberg",
    "liga": "Bundesliga",
    "datos": [
+    "El SC Paderborn 07 ha marcado 2 o más en 4 de sus últimos 10.",
+    "El SV Elversberg ha encajado 2 o más en 6 de sus últimos 10.",
     "Los partidos del SC Paderborn 07 llevan 3,0 goles de media (últimos 8).",
-    "Los partidos del SV Elversberg llevan 4,2 goles de media (últimos 8)."
+    "Los partidos del SV Elversberg llevan 4,2 goles de media (últimos 8).",
+    "El SC Paderborn 07 no ha perdido en 6 de sus últimos 10."
    ],
    "picks": [
     {
@@ -3414,7 +2525,7 @@
      "sel": "1575256|Double Chance|Home/Draw",
      "texto": "SC Paderborn 07 o empate",
      "cuota": 1.4,
-     "prob": 0.51
+     "prob": 0.5
     },
     {
      "sel": "1575256|Total Corners (1st Half)|Over 4.5",
@@ -3432,7 +2543,9 @@
    "liga": "Bundesliga",
    "datos": [
     "Los partidos del VfB Stuttgart llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Union Berlin llevan 2,9 goles de media (últimos 8)."
+    "Los partidos del Union Berlin llevan 2,9 goles de media (últimos 8).",
+    "El Union Berlin ha marcado en 6 de sus últimos 10.",
+    "El VfB Stuttgart ha encajado en 7 de sus últimos 10."
    ],
    "picks": [
     {
@@ -3463,7 +2576,9 @@
    "liga": "Bundesliga",
    "datos": [
     "Los partidos del Borussia Dortmund llevan 3,0 goles de media (últimos 8).",
-    "Los partidos del FC Augsburg llevan 3,9 goles de media (últimos 8)."
+    "Los partidos del FC Augsburg llevan 3,9 goles de media (últimos 8).",
+    "El FC Augsburg ha marcado en sus 10 últimos.",
+    "El Borussia Dortmund ha encajado en 7 de sus últimos 10."
    ],
    "picks": [
     {
@@ -3507,7 +2622,8 @@
    "datos": [
     "Los partidos del 1. FC Köln llevan 3,2 goles de media (últimos 8).",
     "Los partidos del RB Leipzig llevan 4,8 goles de media (últimos 8).",
-    "El RB Leipzig va 5º y el 1. FC Köln 14º en la liga.",
+    "El RB Leipzig ha ganado 6 de sus últimos 10.",
+    "El 1. FC Köln no ha ganado en 7 de sus últimos 10.",
     "El 1. FC Köln solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
@@ -3569,8 +2685,9 @@
    "visitante": "Leeds",
    "liga": "Premier",
    "datos": [
-    "Los partidos del Liverpool llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Leeds llevan 2,2 goles de media (últimos 8)."
+    "El Leeds ha marcado en 6 de sus últimos 10.",
+    "El Liverpool ha encajado en 7 de sus últimos 10.",
+    "Los partidos del Liverpool llevan 3,1 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -3594,6 +2711,7 @@
    "visitante": "Brentford",
    "liga": "Premier",
    "datos": [
+    "El Fulham no ha perdido en 7 de sus últimos 10.",
     "Los partidos del Fulham llevan 2,1 goles de media (últimos 8).",
     "Los partidos del Brentford llevan 2,9 goles de media (últimos 8)."
    ],
@@ -3602,7 +2720,7 @@
      "sel": "1557511|Double Chance|Home/Draw",
      "texto": "Fulham o empate",
      "cuota": 1.5,
-     "prob": 0.51
+     "prob": 0.5
     },
     {
      "sel": "1557511|Both Teams Score|Yes",
@@ -3663,8 +2781,10 @@
    "visitante": "Birmingham",
    "liga": "Championship",
    "datos": [
+    "El Portsmouth ha marcado en 7 de sus últimos 10.",
+    "El Birmingham ha encajado en 6 de sus últimos 10.",
     "Los partidos del Portsmouth llevan 2,0 goles de media (últimos 8).",
-    "Los partidos del Birmingham llevan 2,9 goles de media (últimos 8)."
+    "El Portsmouth no ha perdido en 7 de sus últimos 10."
    ],
    "picks": [
     {
@@ -3688,6 +2808,8 @@
    "visitante": "Fortuna Sittard",
    "liga": "Eredivisie",
    "datos": [
+    "El Utrecht ha marcado 2 o más en 7 de sus últimos 10.",
+    "El Fortuna Sittard ha encajado 2 o más en 4 de sus últimos 10.",
     "Los partidos del Utrecht llevan 4,6 goles de media (últimos 8).",
     "Los partidos del Fortuna Sittard llevan 2,0 goles de media (últimos 8)."
    ],
@@ -3696,7 +2818,7 @@
      "sel": "1552258|Total - Home|Over 1.5",
      "texto": "Utrecht marca 2 o más",
      "cuota": 1.62,
-     "prob": 0.57
+     "prob": 0.56
     },
     {
      "sel": "1552258|Goals Over/Under - Second Half|Over 1.5",
@@ -3720,7 +2842,9 @@
    "liga": "Ligue 1",
    "datos": [
     "Los partidos del Paris Saint Germain llevan 3,5 goles de media (últimos 8).",
-    "Los partidos del Paris FC llevan 2,6 goles de media (últimos 8)."
+    "Los partidos del Paris FC llevan 2,6 goles de media (últimos 8).",
+    "El Paris FC ha marcado en 6 de sus últimos 10.",
+    "El Paris Saint Germain ha encajado en 5 de sus últimos 10."
    ],
    "picks": [
     {
@@ -3807,7 +2931,9 @@
    "liga": "Premier",
    "datos": [
     "Los partidos del Manchester City llevan 3,0 goles de media (últimos 8).",
-    "Los partidos del Chelsea llevan 2,9 goles de media (últimos 8)."
+    "Los partidos del Chelsea llevan 2,9 goles de media (últimos 8).",
+    "El Chelsea ha marcado en 8 de sus últimos 10.",
+    "El Manchester City ha encajado en 9 de sus últimos 10."
    ],
    "picks": [
     {
@@ -3837,11 +2963,11 @@
    "visitante": "GO Ahead Eagles",
    "liga": "Eredivisie",
    "datos": [
+    "El Heerenveen ha ganado 9 de sus últimos 10.",
+    "El GO Ahead Eagles no ha ganado en 5 de sus últimos 10.",
     "El Heerenveen no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
-    "El Heerenveen va 3º y el GO Ahead Eagles 8º en la liga.",
-    "El Heerenveen ha ganado 5 de sus últimos 5 partidos.",
-    "Los partidos del Heerenveen llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del GO Ahead Eagles llevan 3,5 goles de media (últimos 8)."
+    "El Heerenveen ha marcado 2 o más en 8 de sus últimos 10.",
+    "El GO Ahead Eagles ha encajado 2 o más en 6 de sus últimos 10."
    ],
    "picks": [
     {
@@ -3865,9 +2991,10 @@
    "visitante": "Lens",
    "liga": "Ligue 1",
    "datos": [
-    "El Nice ha ganado 4 de sus últimos 5 partidos.",
+    "El Nice no ha perdido en 6 de sus últimos 10.",
+    "El Nice ha ganado 3 de sus últimos 5 partidos.",
     "El Lens solo ha ganado 1 de sus últimos 5.",
-    "Los partidos del Nice llevan 3,9 goles de media (últimos 8).",
+    "Los partidos del Nice llevan 3,6 goles de media (últimos 8).",
     "Los partidos del Lens llevan 3,9 goles de media (últimos 8)."
    ],
    "picks": [
@@ -3875,7 +3002,7 @@
      "sel": "1552851|Double Chance|Home/Draw",
      "texto": "Nice o empate",
      "cuota": 1.44,
-     "prob": 0.52
+     "prob": 0.51
     },
     {
      "sel": "1552851|Both Teams Score|Yes",
@@ -3892,8 +3019,9 @@
    "visitante": "Bologna",
    "liga": "Serie A",
    "datos": [
-    "Los partidos del Como llevan 2,9 goles de media (últimos 8).",
-    "Los partidos del Bologna llevan 2,6 goles de media (últimos 8)."
+    "El Bologna ha marcado en 9 de sus últimos 10.",
+    "El Como ha encajado en 5 de sus últimos 10.",
+    "Los partidos del Como llevan 2,9 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -3919,8 +3047,8 @@
    "datos": [
     "Los partidos del Le Havre llevan 3,6 goles de media (últimos 8).",
     "Los partidos del Le Mans llevan 2,6 goles de media (últimos 8).",
+    "El Le Mans no ha perdido en 7 de sus últimos 10.",
     "El Le Havre no ha ganado en casa en sus últimos 6 partidos.",
-    "El Le Mans va 13º y el Le Havre 18º en la liga.",
     "El Le Havre solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
@@ -3945,8 +3073,9 @@
    "visitante": "Estac Troyes",
    "liga": "Ligue 1",
    "datos": [
-    "Los partidos del Stade Brestois 29 llevan 3,0 goles de media (últimos 8).",
-    "Los partidos del Estac Troyes llevan 2,6 goles de media (últimos 8)."
+    "El Estac Troyes ha marcado en 5 de sus últimos 10.",
+    "El Stade Brestois 29 ha encajado en 6 de sus últimos 10.",
+    "Los partidos del Stade Brestois 29 llevan 3,0 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -3976,6 +3105,8 @@
    "visitante": "Strasbourg",
    "liga": "Ligue 1",
    "datos": [
+    "El Angers ha marcado en 5 de sus últimos 10.",
+    "El Strasbourg ha encajado en sus 10 últimos.",
     "Los partidos del Angers llevan 3,9 goles de media (últimos 8).",
     "Los partidos del Strasbourg llevan 3,4 goles de media (últimos 8)."
    ],
@@ -4007,6 +3138,7 @@
    "visitante": "Excelsior",
    "liga": "Eredivisie",
    "datos": [
+    "El PEC Zwolle no ha perdido en 7 de sus últimos 10.",
     "Los partidos del PEC Zwolle llevan 2,4 goles de media (últimos 8).",
     "Los partidos del Excelsior llevan 3,2 goles de media (últimos 8)."
    ],
@@ -4034,10 +3166,11 @@
    "visitante": "Universitatea Craiova",
    "liga": "Conference",
    "datos": [
+    "El Kairat Almaty ha marcado en 5 de sus últimos 10.",
+    "El Universitatea Craiova ha encajado en 5 de sus últimos 10.",
     "Los partidos del Kairat Almaty llevan 2,4 goles de media (últimos 8).",
-    "Los partidos del Universitatea Craiova llevan 3,4 goles de media (últimos 8).",
-    "El Kairat Almaty solo ha ganado 1 de sus últimos 5.",
-    "El Universitatea Craiova ha ganado 3 de sus últimos 5 partidos."
+    "El Universitatea Craiova no ha perdido en 9 de sus últimos 10.",
+    "El Kairat Almaty solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
     {
@@ -4061,8 +3194,9 @@
    "visitante": "SC Braga",
    "liga": "Conference",
    "datos": [
-    "Los partidos del Brann llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del SC Braga llevan 2,2 goles de media (últimos 8)."
+    "El Brann ha marcado en 9 de sus últimos 10.",
+    "El SC Braga ha encajado en 4 de sus últimos 10.",
+    "Los partidos del Brann llevan 3,6 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -4081,7 +3215,9 @@
    "liga": "Europa League",
    "datos": [
     "Los partidos del AZ Alkmaar llevan 3,8 goles de media (últimos 8).",
-    "Los partidos del Sturm Graz llevan 2,2 goles de media (últimos 8)."
+    "Los partidos del Sturm Graz llevan 2,2 goles de media (últimos 8).",
+    "El Sturm Graz ha marcado en 5 de sus últimos 9.",
+    "El AZ Alkmaar ha encajado en 9 de sus últimos 10."
    ],
    "picks": [
     {
@@ -4117,6 +3253,8 @@
    "visitante": "FC Midtjylland",
    "liga": "Conference",
    "datos": [
+    "El Lincoln Red Imps FC ha marcado en 6 de sus últimos 10.",
+    "El FC Midtjylland ha encajado en 7 de sus últimos 10.",
     "Los partidos del Lincoln Red Imps FC llevan 2,5 goles de media (últimos 8).",
     "Los partidos del FC Midtjylland llevan 3,2 goles de media (últimos 8)."
    ],
@@ -4142,8 +3280,9 @@
    "visitante": "FK Jablonec",
    "liga": "Conference",
    "datos": [
-    "Los partidos del Trabzonspor llevan 2,8 goles de media (últimos 6).",
-    "Los partidos del FK Jablonec llevan 2,0 goles de media (últimos 8)."
+    "El FK Jablonec ha marcado en 8 de sus últimos 10.",
+    "El Trabzonspor ha encajado en 5 de sus últimos 6.",
+    "Los partidos del Trabzonspor llevan 2,8 goles de media (últimos 6)."
    ],
    "picks": [
     {
@@ -4161,6 +3300,8 @@
    "visitante": "Crystal Palace",
    "liga": "Europa League",
    "datos": [
+    "El Jagiellonia ha marcado en 7 de sus últimos 9.",
+    "El Crystal Palace ha encajado en 9 de sus últimos 10.",
     "Los partidos del Jagiellonia llevan 2,8 goles de media (últimos 8).",
     "Los partidos del Crystal Palace llevan 3,8 goles de media (últimos 8)."
    ],
@@ -4192,6 +3333,8 @@
    "visitante": "NEC Nijmegen",
    "liga": "Europa League",
    "datos": [
+    "El Ararat-Armenia ha marcado en 7 de sus últimos 10.",
+    "El NEC Nijmegen ha encajado en 9 de sus últimos 10.",
     "Los partidos del Ararat-Armenia llevan 3,1 goles de media (últimos 8).",
     "Los partidos del NEC Nijmegen llevan 3,4 goles de media (últimos 8)."
    ],
@@ -4236,7 +3379,8 @@
    "liga": "Europa League",
    "datos": [
     "Los partidos del Omonia Nicosia llevan 3,2 goles de media (últimos 8).",
-    "Los partidos del Celtic llevan 4,1 goles de media (últimos 7)."
+    "Los partidos del Celtic llevan 4,1 goles de media (últimos 7).",
+    "El Omonia Nicosia no ha perdido en 5 de sus últimos 10."
    ],
    "picks": [
     {
@@ -4272,6 +3416,8 @@
    "visitante": "Juventus",
    "liga": "Europa League",
    "datos": [
+    "El Hapoel Beer Sheva ha marcado en 7 de sus últimos 10.",
+    "El Juventus ha encajado en 6 de sus últimos 10.",
     "Los partidos del Hapoel Beer Sheva llevan 3,0 goles de media (últimos 8).",
     "Los partidos del Juventus llevan 3,5 goles de media (últimos 8)."
    ],
@@ -4309,8 +3455,9 @@
    "visitante": "Dinamo Zagreb",
    "liga": "Europa League",
    "datos": [
-    "Los partidos del Rennes llevan 3,9 goles de media (últimos 8).",
-    "Los partidos del Dinamo Zagreb llevan 2,8 goles de media (últimos 8)."
+    "El Rennes ha marcado 2 o más en 6 de sus últimos 10.",
+    "El Dinamo Zagreb ha encajado 2 o más en 5 de sus últimos 10.",
+    "Los partidos del Rennes llevan 3,9 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -4326,15 +3473,15 @@
      "prob": 0.58
     },
     {
-     "sel": "1636323|Total - Home|Over 1.5",
-     "texto": "Rennes marca 2 o más",
-     "cuota": 1.67,
-     "prob": 0.57
-    },
-    {
      "sel": "1636323|Home Player Shots|Mahamadou Nagida - 1",
      "texto": "Mahamadou Nagida: 1+ tiros",
      "cuota": 1.53,
+     "prob": 0.56
+    },
+    {
+     "sel": "1636323|Total - Home|Over 1.5",
+     "texto": "Rennes marca 2 o más",
+     "cuota": 1.67,
      "prob": 0.56
     },
     {
@@ -4352,6 +3499,7 @@
    "visitante": "Celta Vigo",
    "liga": "Europa League",
    "datos": [
+    "El Marseille no ha perdido en 8 de sus últimos 10.",
     "El Marseille ha ganado 4 de sus últimos 5 partidos.",
     "El Celta Vigo no ha ganado ninguno de sus últimos 5."
    ],
@@ -4371,8 +3519,11 @@
    "visitante": "FC Lugano",
    "liga": "Conference",
    "datos": [
+    "El FC Copenhagen ha marcado 2 o más en 8 de sus últimos 10.",
+    "El FC Lugano ha encajado 2 o más en 4 de sus últimos 10.",
     "Los partidos del FC Copenhagen llevan 3,2 goles de media (últimos 8).",
-    "Los partidos del FC Lugano llevan 3,5 goles de media (últimos 8)."
+    "El FC Lugano ha marcado en 9 de sus últimos 10.",
+    "El FC Copenhagen ha encajado en 7 de sus últimos 10."
    ],
    "picks": [
     {
@@ -4408,6 +3559,8 @@
    "visitante": "Atalanta",
    "liga": "Conference",
    "datos": [
+    "El Riga ha marcado en 8 de sus últimos 10.",
+    "El Atalanta ha encajado en 9 de sus últimos 10.",
     "Los partidos del Riga llevan 1,8 goles de media (últimos 8).",
     "Los partidos del Atalanta llevan 3,8 goles de media (últimos 8)."
    ],
@@ -4439,8 +3592,11 @@
    "visitante": "FK Crvena Zvezda",
    "liga": "Conference",
    "datos": [
+    "El FC Iberia 1999 ha marcado en 6 de sus últimos 10.",
+    "El FK Crvena Zvezda ha encajado en 7 de sus últimos 10.",
     "Los partidos del FC Iberia 1999 llevan 2,2 goles de media (últimos 8).",
-    "Los partidos del FK Crvena Zvezda llevan 3,2 goles de media (últimos 8)."
+    "Los partidos del FK Crvena Zvezda llevan 3,2 goles de media (últimos 8).",
+    "El FK Crvena Zvezda ha marcado 2 o más en 6 de sus últimos 10."
    ],
    "picks": [
     {
@@ -4470,6 +3626,7 @@
    "visitante": "1899 Hoffenheim",
    "liga": "Europa League",
    "datos": [
+    "El Anderlecht no ha perdido en 8 de sus últimos 10.",
     "El Anderlecht ha ganado 3 de sus últimos 5 partidos."
    ],
    "picks": [
@@ -4500,6 +3657,8 @@
    "visitante": "Panathinaikos",
    "liga": "Conference",
    "datos": [
+    "El Panathinaikos ha marcado en sus 10 últimos.",
+    "El SC Freiburg ha encajado en 7 de sus últimos 10.",
     "Los partidos del SC Freiburg llevan 2,4 goles de media (últimos 8).",
     "Los partidos del Panathinaikos llevan 3,6 goles de media (últimos 8)."
    ],
@@ -4531,8 +3690,9 @@
    "visitante": "CSKA Sofia",
    "liga": "Conference",
    "datos": [
-    "Los partidos del KuPS llevan 2,5 goles de media (últimos 8).",
-    "Los partidos del CSKA Sofia llevan 3,1 goles de media (últimos 8)."
+    "El KuPS ha marcado en 5 de sus últimos 10.",
+    "El CSKA Sofia ha encajado en 7 de sus últimos 10.",
+    "Los partidos del KuPS llevan 2,5 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -4556,9 +3716,9 @@
    "visitante": "Ferencvarosi TC",
    "liga": "Europa League",
    "datos": [
+    "El Ferencvarosi TC no ha perdido en sus 10 últimos.",
     "El Ferencvarosi TC no ha perdido fuera en sus últimos 6 partidos (5V 1E).",
-    "El Lech Poznan no ha ganado ninguno de sus últimos 5.",
-    "El Ferencvarosi TC ha ganado 4 de sus últimos 5 partidos."
+    "El Lech Poznan no ha ganado ninguno de sus últimos 5."
    ],
    "picks": [
     {
@@ -4595,7 +3755,9 @@
    "liga": "Conference",
    "datos": [
     "Los partidos del Heart Of Midlothian llevan 3,5 goles de media (últimos 8).",
-    "Los partidos del Borac Banja Luka llevan 2,8 goles de media (últimos 8)."
+    "Los partidos del Borac Banja Luka llevan 2,8 goles de media (últimos 8).",
+    "El Borac Banja Luka ha marcado en 8 de sus últimos 10.",
+    "El Heart Of Midlothian ha encajado en sus 10 últimos."
    ],
    "picks": [
     {
@@ -4625,8 +3787,9 @@
    "visitante": "Plzen",
    "liga": "Europa League",
    "datos": [
-    "Los partidos del Bournemouth llevan 2,4 goles de media (últimos 8).",
-    "Los partidos del Plzen llevan 3,3 goles de media (últimos 7)."
+    "El Plzen ha marcado en 5 de sus últimos 7.",
+    "El Bournemouth ha encajado en 5 de sus últimos 10.",
+    "Los partidos del Bournemouth llevan 2,4 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -4650,6 +3813,7 @@
    "visitante": "Pafos",
    "liga": "Conference",
    "datos": [
+    "El Mjallby AIF no ha perdido en 5 de sus últimos 10.",
     "El Pafos no ha ganado fuera en sus últimos 5 partidos.",
     "El Pafos solo ha ganado 1 de sus últimos 5."
    ],
@@ -4670,7 +3834,9 @@
    "liga": "Europa League",
    "datos": [
     "Los partidos del Real Sociedad llevan 3,5 goles de media (últimos 8).",
-    "Los partidos del Torreense llevan 2,8 goles de media (últimos 8)."
+    "Los partidos del Torreense llevan 2,8 goles de media (últimos 8).",
+    "El Torreense ha marcado en 8 de sus últimos 10.",
+    "El Real Sociedad ha encajado en 8 de sus últimos 10."
    ],
    "picks": [
     {
@@ -4793,9 +3959,11 @@
    "visitante": "Twente",
    "liga": "Conference",
    "datos": [
+    "El Aarhus ha marcado en 7 de sus últimos 10.",
+    "El Twente ha encajado en 7 de sus últimos 10.",
     "Los partidos del Aarhus llevan 2,9 goles de media (últimos 8).",
     "Los partidos del Twente llevan 3,8 goles de media (últimos 8).",
-    "El Aarhus solo ha ganado 1 de sus últimos 5."
+    "El Twente ha ganado 6 de sus últimos 10."
    ],
    "picks": [
     {
@@ -4831,6 +3999,7 @@
    "visitante": "FC Nordsjaelland",
    "liga": "Conference",
    "datos": [
+    "El HNK Hajduk Split no ha perdido en 7 de sus últimos 10.",
     "El HNK Hajduk Split ha ganado 3 de sus últimos 5 partidos."
    ],
    "picks": [
@@ -4849,8 +4018,9 @@
    "visitante": "Monaco",
    "liga": "Conference",
    "datos": [
-    "Los partidos del Brighton llevan 1,4 goles de media (últimos 8).",
-    "Los partidos del Monaco llevan 3,0 goles de media (últimos 8)."
+    "El Monaco ha marcado en 9 de sus últimos 10.",
+    "El Brighton ha encajado en 4 de sus últimos 10.",
+    "Los partidos del Brighton llevan 1,4 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -4869,8 +4039,9 @@
    "liga": "Europa League",
    "datos": [
     "El Lillestrom no ha ganado ninguno de sus últimos 5.",
-    "Los partidos del Levski Sofia llevan 1,6 goles de media (últimos 8).",
-    "Los partidos del Lillestrom llevan 2,1 goles de media (últimos 7)."
+    "El Lillestrom ha marcado en 3 de sus últimos 7.",
+    "El Levski Sofia ha encajado en 6 de sus últimos 10.",
+    "Los partidos del Levski Sofia llevan 1,6 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -4894,8 +4065,9 @@
    "visitante": "Kauno Žalgiris",
    "liga": "Conference",
    "datos": [
-    "Los partidos del Egnatia Rrogozhinë llevan 2,8 goles de media (últimos 8).",
-    "Los partidos del Kauno Žalgiris llevan 3,2 goles de media (últimos 8)."
+    "El Kauno Žalgiris ha marcado en 5 de sus últimos 10.",
+    "El Egnatia Rrogozhinë ha encajado en 9 de sus últimos 10.",
+    "Los partidos del Egnatia Rrogozhinë llevan 2,8 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -4912,7 +4084,9 @@
    "local": "FC Thun",
    "visitante": "Gent",
    "liga": "Conference",
-   "datos": [],
+   "datos": [
+    "El FC Thun no ha perdido en 4 de sus últimos 10."
+   ],
    "picks": [
     {
      "sel": "1636472|Double Chance|Home/Draw",
@@ -4935,6 +4109,8 @@
    "visitante": "Beşiktaş",
    "liga": "Europa League",
    "datos": [
+    "El Beşiktaş ha marcado en 9 de sus últimos 10.",
+    "El Bayer Leverkusen ha encajado en 8 de sus últimos 10.",
     "Los partidos del Bayer Leverkusen llevan 3,6 goles de media (últimos 8).",
     "Los partidos del Beşiktaş llevan 3,4 goles de media (últimos 8)."
    ],
@@ -4978,10 +4154,11 @@
    "visitante": "Olympiakos Piraeus",
    "liga": "Europa League",
    "datos": [
+    "El Celje ha marcado en 7 de sus últimos 10.",
+    "El Olympiakos Piraeus ha encajado en 3 de sus últimos 7.",
     "Los partidos del Celje llevan 2,6 goles de media (últimos 8).",
-    "Los partidos del Olympiakos Piraeus llevan 2,0 goles de media (últimos 7).",
-    "El Celje solo ha ganado 1 de sus últimos 5.",
-    "El Olympiakos Piraeus ha ganado 3 de sus últimos 5 partidos."
+    "El Olympiakos Piraeus ha ganado 3 de sus últimos 7.",
+    "El Celje no ha ganado en 8 de sus últimos 10."
    ],
    "picks": [
     {
@@ -5010,7 +4187,10 @@
    "local": "AC Milan",
    "visitante": "Sunderland",
    "liga": "Europa League",
-   "datos": [],
+   "datos": [
+    "El AC Milan ha ganado 5 de sus últimos 5 partidos.",
+    "El Sunderland solo ha ganado 1 de sus últimos 5."
+   ],
    "picks": [
     {
      "sel": "1636209|Away Player Shots|Chemsdine Talbi - 1",
@@ -5031,16 +4211,16 @@
      "prob": 0.85
     },
     {
-     "sel": "1636209|Home Player Shots|Ardon Jashari - 1",
-     "texto": "Ardon Jashari: 1+ tiros",
-     "cuota": 1.4,
-     "prob": 0.82
-    },
-    {
      "sel": "1636209|To Win Either Half|Home",
      "texto": "AC Milan gana alguna de las dos partes",
      "cuota": 1.4,
-     "prob": 0.61
+     "prob": 0.6
+    },
+    {
+     "sel": "1636209|Match Winner|Home",
+     "texto": "Gana el AC Milan",
+     "cuota": 1.7,
+     "prob": 0.57
     }
    ]
   }
@@ -5053,6 +4233,8 @@
    "visitante": "Telstar",
    "liga": "Eredivisie",
    "datos": [
+    "El Telstar ha marcado en 7 de sus últimos 10.",
+    "El PSV Eindhoven ha encajado en 7 de sus últimos 10.",
     "Los partidos del PSV Eindhoven llevan 4,6 goles de media (últimos 8).",
     "Los partidos del Telstar llevan 3,9 goles de media (últimos 8)."
    ],
@@ -5123,7 +4305,7 @@
      "sel": "1552254|Away Player Shots|Givairo Read - 1",
      "texto": "Givairo Read: 1+ tiros",
      "cuota": 1.53,
-     "prob": 0.57
+     "prob": 0.58
     },
     {
      "sel": "1552254|Both Teams Score|Yes",
@@ -5142,6 +4324,7 @@
    "datos": [
     "Los partidos del Willem II llevan 3,9 goles de media (últimos 8).",
     "Los partidos del ADO Den Haag llevan 3,6 goles de media (últimos 8).",
+    "El Willem II no ha perdido en 5 de sus últimos 10.",
     "El ADO Den Haag no ha ganado fuera en sus últimos 6 partidos.",
     "El ADO Den Haag solo ha ganado 1 de sus últimos 5."
    ],
@@ -5179,8 +4362,10 @@
    "visitante": "Lille",
    "liga": "Ligue 1",
    "datos": [
+    "El Lorient ha marcado en 7 de sus últimos 10.",
+    "El Lille ha encajado en 8 de sus últimos 10.",
     "Los partidos del Lorient llevan 1,5 goles de media (últimos 8).",
-    "Los partidos del Lille llevan 1,9 goles de media (últimos 8)."
+    "El Lorient no ha perdido en 7 de sus últimos 10."
    ],
    "picks": [
     {
@@ -5210,6 +4395,8 @@
    "visitante": "Bournemouth",
    "liga": "Premier",
    "datos": [
+    "El Bournemouth ha marcado en 8 de sus últimos 10.",
+    "El Arsenal ha encajado en 7 de sus últimos 10.",
     "Los partidos del Arsenal llevan 2,4 goles de media (últimos 8).",
     "Los partidos del Bournemouth llevan 2,4 goles de media (últimos 8)."
    ],
@@ -5235,8 +4422,10 @@
    "visitante": "Nottingham Forest",
    "liga": "Premier",
    "datos": [
+    "El Sunderland ha marcado en 6 de sus últimos 10.",
+    "El Nottingham Forest ha encajado en 9 de sus últimos 10.",
     "Los partidos del Sunderland llevan 1,9 goles de media (últimos 8).",
-    "Los partidos del Nottingham Forest llevan 2,2 goles de media (últimos 8)."
+    "El Sunderland no ha perdido en 6 de sus últimos 10."
    ],
    "picks": [
     {
@@ -5261,7 +4450,9 @@
    "liga": "Serie A",
    "datos": [
     "Los partidos del Inter llevan 4,0 goles de media (últimos 8).",
-    "Los partidos del Torino llevan 3,0 goles de media (últimos 8)."
+    "Los partidos del Torino llevan 3,0 goles de media (últimos 8).",
+    "El Torino ha marcado en 8 de sus últimos 10.",
+    "El Inter ha encajado en 4 de sus últimos 10."
    ],
    "picks": [
     {
@@ -5291,8 +4482,9 @@
    "visitante": "Everton",
    "liga": "Premier",
    "datos": [
-    "Los partidos del Brighton llevan 1,4 goles de media (últimos 8).",
-    "Los partidos del Everton llevan 3,0 goles de media (últimos 8)."
+    "El Everton ha marcado en 7 de sus últimos 10.",
+    "El Brighton ha encajado en 4 de sus últimos 10.",
+    "Los partidos del Brighton llevan 1,4 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -5312,7 +4504,7 @@
    "datos": [
     "Los partidos del FSV Mainz 05 llevan 3,4 goles de media (últimos 8).",
     "Los partidos del SC Freiburg llevan 2,4 goles de media (últimos 8).",
-    "El SC Freiburg va 4º y el FSV Mainz 05 9º en la liga.",
+    "El SC Freiburg no ha perdido en 9 de sus últimos 10.",
     "El SC Freiburg ha ganado 3 de sus últimos 5 partidos."
    ],
    "picks": [
@@ -5384,6 +4576,7 @@
    "visitante": "Celta Vigo",
    "liga": "LaLiga",
    "datos": [
+    "El Espanyol no ha perdido en 7 de sus últimos 10.",
     "El Celta Vigo no ha ganado ninguno de sus últimos 5.",
     "Los partidos del Espanyol llevan 1,8 goles de media (últimos 8).",
     "Los partidos del Celta Vigo llevan 2,9 goles de media (últimos 8)."
@@ -5416,6 +4609,7 @@
    "visitante": "Alaves",
    "liga": "LaLiga",
    "datos": [
+    "El Levante no ha perdido en 5 de sus últimos 10.",
     "Los partidos del Levante llevan 2,2 goles de media (últimos 8).",
     "Los partidos del Alaves llevan 3,6 goles de media (últimos 8)."
    ],
@@ -5447,8 +4641,10 @@
    "visitante": "Racing Santander",
    "liga": "LaLiga",
    "datos": [
-    "El Real Betis va 4º y el Racing Santander 9º en la liga.",
-    "Los partidos del Real Betis llevan 2,6 goles de media (últimos 8).",
+    "El Real Betis ha ganado 5 de sus últimos 10.",
+    "El Racing Santander no ha ganado en 5 de sus últimos 10.",
+    "El Real Betis ha ganado 3 de sus últimos 5 partidos.",
+    "Los partidos del Real Betis llevan 3,6 goles de media (últimos 8).",
     "Los partidos del Racing Santander llevan 3,4 goles de media (últimos 8)."
    ],
    "picks": [
@@ -5468,7 +4664,7 @@
      "sel": "1570484|Total - Away|Over 0.5",
      "texto": "Racing Santander marca",
      "cuota": 1.36,
-     "prob": 0.5
+     "prob": 0.51
     },
     {
      "sel": "1570484|Corners Over Under|Over 10.5",
@@ -5480,7 +4676,7 @@
      "sel": "1570484|Both Teams Score|Yes",
      "texto": "Ambos marcan en Real Betis–Racing Santander",
      "cuota": 1.44,
-     "prob": 0.45
+     "prob": 0.46
     }
    ]
   },
@@ -5491,8 +4687,10 @@
    "visitante": "Athletic Club",
    "liga": "LaLiga",
    "datos": [
+    "El Deportivo La Coruna ha marcado en 8 de sus últimos 10.",
+    "El Athletic Club ha encajado en 7 de sus últimos 10.",
     "Los partidos del Deportivo La Coruna llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Athletic Club llevan 3,5 goles de media (últimos 8)."
+    "El Deportivo La Coruna no ha perdido en 6 de sus últimos 10."
    ],
    "picks": [
     {
@@ -5535,7 +4733,9 @@
    "liga": "LaLiga",
    "datos": [
     "Los partidos del Villarreal llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Rayo Vallecano llevan 2,8 goles de media (últimos 8)."
+    "Los partidos del Rayo Vallecano llevan 2,8 goles de media (últimos 8).",
+    "El Rayo Vallecano ha marcado en 7 de sus últimos 10.",
+    "El Villarreal ha encajado en 7 de sus últimos 10."
    ],
    "picks": [
     {
@@ -5565,7 +4765,10 @@
    "visitante": "Sevilla",
    "liga": "LaLiga",
    "datos": [
+    "El Elche ha marcado en 5 de sus últimos 10.",
+    "El Sevilla ha encajado en 7 de sus últimos 10.",
     "Los partidos del Elche llevan 3,1 goles de media (últimos 8).",
+    "El Elche no ha perdido en 6 de sus últimos 10.",
     "Los partidos del Sevilla llevan 3,9 goles de media (últimos 8)."
    ],
    "picks": [
@@ -5603,7 +4806,9 @@
    "liga": "LaLiga",
    "datos": [
     "Los partidos del Real Madrid llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del Osasuna llevan 2,6 goles de media (últimos 8)."
+    "Los partidos del Osasuna llevan 2,6 goles de media (últimos 8).",
+    "El Osasuna ha marcado en 9 de sus últimos 10.",
+    "El Real Madrid ha encajado en 7 de sus últimos 10."
    ],
    "picks": [
     {
@@ -5627,6 +4832,8 @@
    "visitante": "Barcelona",
    "liga": "LaLiga",
    "datos": [
+    "El Malaga ha marcado en 8 de sus últimos 10.",
+    "El Barcelona ha encajado en 9 de sus últimos 10.",
     "Los partidos del Malaga llevan 3,5 goles de media (últimos 8).",
     "Los partidos del Barcelona llevan 4,6 goles de media (últimos 8)."
    ],
@@ -5659,7 +4866,7 @@
      "sel": "1570489|Both Teams Score|Yes",
      "texto": "Ambos marcan en Malaga–Barcelona",
      "cuota": 1.62,
-     "prob": 0.48
+     "prob": 0.47
     }
    ]
   },
@@ -5670,6 +4877,7 @@
    "visitante": "Monaco",
    "liga": "Ligue 1",
    "datos": [
+    "El Rennes no ha perdido en 5 de sus últimos 10.",
     "Los partidos del Rennes llevan 3,9 goles de media (últimos 8).",
     "Los partidos del Monaco llevan 3,0 goles de media (últimos 8)."
    ],
@@ -5684,7 +4892,7 @@
      "sel": "1552853|Double Chance|Home/Draw",
      "texto": "Rennes o empate",
      "cuota": 1.4,
-     "prob": 0.49
+     "prob": 0.48
     },
     {
      "sel": "1552853|Both Teams Score|Yes",
@@ -5702,7 +4910,9 @@
    "liga": "Premier",
    "datos": [
     "Los partidos del Coventry llevan 3,4 goles de media (últimos 8).",
-    "Los partidos del Aston Villa llevan 3,4 goles de media (últimos 8)."
+    "Los partidos del Aston Villa llevan 3,4 goles de media (últimos 8).",
+    "El Aston Villa ha marcado 2 o más en 5 de sus últimos 10.",
+    "El Coventry ha encajado 2 o más en 5 de sus últimos 10."
    ],
    "picks": [
     {
@@ -5751,9 +4961,11 @@
    "visitante": "Fiorentina",
    "liga": "Serie A",
    "datos": [
-    "Los partidos del Parma llevan 3,0 goles de media (últimos 8).",
-    "Los partidos del Fiorentina llevan 3,5 goles de media (últimos 8).",
-    "El Parma solo ha ganado 1 de sus últimos 5."
+    "El Parma ha marcado en 5 de sus últimos 10.",
+    "El Fiorentina ha encajado en 9 de sus últimos 10.",
+    "Los partidos del Parma llevan 2,8 goles de media (últimos 8).",
+    "El Parma solo ha ganado 1 de sus últimos 5.",
+    "Los partidos del Fiorentina llevan 3,5 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -5778,7 +4990,7 @@
      "sel": "1550235|Total - Away|Over 1.5",
      "texto": "Fiorentina marca 2 o más",
      "cuota": 1.62,
-     "prob": 0.36
+     "prob": 0.35
     }
    ]
   },
@@ -5834,7 +5046,9 @@
    "liga": "Premier",
    "datos": [
     "Los partidos del Crystal Palace llevan 3,8 goles de media (últimos 8).",
-    "Los partidos del Manchester United llevan 4,2 goles de media (últimos 8)."
+    "Los partidos del Manchester United llevan 4,2 goles de media (últimos 8).",
+    "El Manchester United ha marcado 2 o más en 4 de sus últimos 10.",
+    "El Crystal Palace ha encajado 2 o más en 7 de sus últimos 10."
    ],
    "picks": [
     {
@@ -5865,14 +5079,16 @@
    "liga": "Eredivisie",
    "datos": [
     "Los partidos del Ajax llevan 4,0 goles de media (últimos 8).",
-    "Los partidos del Cambuur llevan 4,4 goles de media (últimos 8)."
+    "Los partidos del Cambuur llevan 4,4 goles de media (últimos 8).",
+    "El Cambuur ha marcado en sus 10 últimos.",
+    "El Ajax ha encajado en 5 de sus últimos 10."
    ],
    "picks": [
     {
      "sel": "1552252|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Ajax–Cambuur",
      "cuota": 1.4,
-     "prob": 0.53
+     "prob": 0.54
     },
     {
      "sel": "1552252|Total - Away|Over 0.5",
@@ -5896,10 +5112,10 @@
    "liga": "Serie A",
    "datos": [
     "Los partidos del Napoli llevan 2,5 goles de media (últimos 8).",
-    "Los partidos del AC Milan llevan 3,8 goles de media (últimos 8).",
-    "El AC Milan va 4º y el Napoli 9º en la liga.",
+    "Los partidos del AC Milan llevan 3,6 goles de media (últimos 8).",
+    "El AC Milan no ha perdido en 7 de sus últimos 10.",
     "El Napoli solo ha ganado 1 de sus últimos 5.",
-    "El AC Milan ha ganado 4 de sus últimos 5 partidos."
+    "El AC Milan ha ganado 5 de sus últimos 5 partidos."
    ],
    "picks": [
     {
@@ -5918,13 +5134,13 @@
      "sel": "1550234|Both Teams Score|Yes",
      "texto": "Ambos marcan en Napoli–AC Milan",
      "cuota": 1.67,
-     "prob": 0.44
+     "prob": 0.42
     },
     {
      "sel": "1550234|Double Chance|Draw/Away",
      "texto": "AC Milan o empate",
      "cuota": 1.62,
-     "prob": 0.4
+     "prob": 0.41
     }
    ]
   }

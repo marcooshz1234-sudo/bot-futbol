@@ -1,21 +1,21 @@
 # Fiorentina – Cagliari
 **Serie A** · Regular Season - 14 · 07/12/2026 20:45 (hora España) · Stadio Artemio Franchi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 04:03._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:27_
+_Actualizadas: 07/12 04:01_
 
 - **1X2:** 1 **1.67**  ·  X **3.90**  ·  2 **5.00**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.15**
 - **Ambos marcan:** Sí **1.70**  ·  No **2.05**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **12.00**
+    - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.33**
     - 2,5: más **1.73** · menos **2.10**
     - 3,5: más **2.75** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
-    - 5,5: más **10.00** · menos **1.06**
+    - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.50** · menos **1.50**
@@ -129,7 +129,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Fiorentina:** F. Parisi (baja, Knee Injury - ACL); M. Pongracic (baja, Muscle Injury); R. Sottil (baja, Back Injury); Viery (baja, Thigh Injury); D. de Gea (duda, Calf Injury)
-**Cagliari:** M. Felici (baja, Knee Injury - ACL); J. Liteta (baja, Knee Injury); Y. Mina (baja, Thigh Injury); R. Kofler (duda, Knee Injury)
+**Cagliari:** M. Felici (baja, Knee Injury - ACL); R. Kofler (baja, Knee Injury); J. Liteta (baja, Knee Injury); Y. Mina (baja, Thigh Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-01-24 · Serie A: Fiorentina 1-2 Cagliari

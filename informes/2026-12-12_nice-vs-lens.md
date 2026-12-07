@@ -1,7 +1,7 @@
 # Nice – Lens
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Allianz Riviera
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 04:03._
 
 ## Cuotas Bet365
 _Actualizadas: 06/12 21:29_
@@ -59,39 +59,39 @@ _Actualizadas: 06/12 21:29_
 ## Estadísticas de equipo
 | | Nice (total) | Nice en casa | Lens (total) | Lens fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 7 | 18 | 9 |
-| Forma (últimos 5) | VDVVV | VDVVV | DVDED | VDDDV |
-| Balance | 6V 2E 4D | 4V 2E 1D | 6V 2E 10D | 3V 1E 5D |
-| Goles a favor / partido | 1,75 | 2,29 | 1,56 | 1,78 |
-| Goles en contra / partido | 1,33 | 1,29 | 2,11 | 2,00 |
-| Goles a favor 1ª parte | 0,92 | 1,29 | 0,44 | 0,56 |
-| Goles a favor 2ª parte | 0,83 | 1,00 | 1,11 | 1,22 |
-| Goles en contra 1ª parte | 0,83 | 0,86 | 0,89 | 0,89 |
-| Goles en contra 2ª parte | 0,50 | 0,43 | 1,22 | 1,11 |
-| Más de 1,5 goles | 83% | 86% | 83% | 89% |
-| Más de 2,5 goles | 67% | 71% | 72% | 89% |
-| Más de 3,5 goles | 25% | 43% | 39% | 56% |
-| Ambos marcan | 67% | 86% | 72% | 78% |
-| Portería a cero | 17% | 14% | 0% | 0% |
-| Se queda sin marcar | 25% | 14% | 28% | 22% |
-| xG a favor | 1,50 | 1,74 | 1,76 | 1,58 |
-| xG en contra | 1,61 | 1,48 | 1,68 | 1,76 |
+| Partidos analizados | 13 | 7 | 18 | 9 |
+| Forma (últimos 5) | DVDVV | VDVVV | DVDED | VDDDV |
+| Balance | 6V 2E 5D | 4V 2E 1D | 6V 2E 10D | 3V 1E 5D |
+| Goles a favor / partido | 1,62 | 2,29 | 1,56 | 1,78 |
+| Goles en contra / partido | 1,31 | 1,29 | 2,11 | 2,00 |
+| Goles a favor 1ª parte | 0,85 | 1,29 | 0,44 | 0,56 |
+| Goles a favor 2ª parte | 0,77 | 1,00 | 1,11 | 1,22 |
+| Goles en contra 1ª parte | 0,77 | 0,86 | 0,89 | 0,89 |
+| Goles en contra 2ª parte | 0,54 | 0,43 | 1,22 | 1,11 |
+| Más de 1,5 goles | 77% | 86% | 83% | 89% |
+| Más de 2,5 goles | 62% | 71% | 72% | 89% |
+| Más de 3,5 goles | 23% | 43% | 39% | 56% |
+| Ambos marcan | 62% | 86% | 72% | 78% |
+| Portería a cero | 15% | 14% | 0% | 0% |
+| Se queda sin marcar | 31% | 14% | 28% | 22% |
+| xG a favor | 1,45 | 1,74 | 1,76 | 1,58 |
+| xG en contra | 1,64 | 1,48 | 1,68 | 1,76 |
 | Tiros / partido | 12,1 | 11,6 | 15,9 | 15,7 |
 | Tiros a puerta / partido | 4,5 | 4,4 | 5,7 | 5,4 |
-| Tiros recibidos | 12,8 | 13,4 | 12,2 | 13,4 |
+| Tiros recibidos | 13,2 | 13,4 | 12,2 | 13,4 |
 | Tiros a puerta recibidos | 4,8 | 4,6 | 5,2 | 5,6 |
-| Posesión media % | 52 | 49 | 51 | 50 |
-| Córners a favor | 5,2 | 4,4 | 5,9 | 5,4 |
+| Posesión media % | 51 | 49 | 51 | 50 |
+| Córners a favor | 5,4 | 4,4 | 5,9 | 5,4 |
 | Córners en contra | 4,1 | 4,9 | 4,3 | 4,7 |
-| Córners a favor 1ª parte | 2,3 | 2,7 | 2,7 | 2,3 |
+| Córners a favor 1ª parte | 2,5 | 2,7 | 2,7 | 2,3 |
 | Córners a favor 2ª parte | 2,9 | 1,7 | 3,2 | 3,1 |
-| Córners totales del partido | 9,3 | 9,3 | 10,2 | 10,1 |
-| Córners totales 1ª parte | 4,2 | 5,4 | 4,8 | 4,6 |
-| Córners totales 2ª parte | 5,1 | 3,9 | 5,4 | 5,6 |
-| Más de 8,5 córners | 67% | 57% | 78% | 78% |
-| Más de 9,5 córners | 67% | 57% | 67% | 67% |
-| Más de 10,5 córners | 33% | 43% | 44% | 44% |
-| Faltas cometidas | 9,9 | 10,0 | 11,8 | 11,3 |
+| Córners totales del partido | 9,5 | 9,3 | 10,2 | 10,1 |
+| Córners totales 1ª parte | 4,3 | 5,4 | 4,8 | 4,6 |
+| Córners totales 2ª parte | 5,2 | 3,9 | 5,4 | 5,6 |
+| Más de 8,5 córners | 69% | 57% | 78% | 78% |
+| Más de 9,5 córners | 69% | 57% | 67% | 67% |
+| Más de 10,5 córners | 38% | 43% | 44% | 44% |
+| Faltas cometidas | 9,8 | 10,0 | 11,8 | 11,3 |
 | Faltas recibidas | 9,4 | 9,6 | 12,0 | 10,4 |
 | Amarillas propias | 2,2 | 2,0 | 2,0 | 1,9 |
 | Amarillas del rival | 1,2 | 1,0 | 1,2 | 1,2 |
@@ -105,7 +105,7 @@ _Actualizadas: 06/12 21:29_
 | 31-45' | 5 | 5 | 2 | 5 | 8 | 7 |
 | 46-60' | 1 | 2 | 5 | 7 | 8 | 6 |
 | 61-75' | 5 | 1 | 8 | 6 | 6 | 7 |
-| 76-90' | 4 | 3 | 9 | 7 | 8 | 15 |
+| 76-90' | 4 | 4 | 12 | 7 | 8 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -123,36 +123,36 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Nice
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Ligue 1 | Marseille 1-0 Nice | fuera | 7-4 | 12 (4) - 19 (5) | 3-2 |
 | 2026-11-28 | Ligue 1 | Nice 4-1 Estac Troyes | casa | 7-7 | 17 (7) - 12 (2) | 1-0 |
 | 2026-11-21 | Ligue 1 | Nice 2-3 Paris Saint Germain | casa | 1-5 | 4 (3) - 14 (5) | 2-0 |
 | 2026-11-08 | Ligue 1 | Angers 0-2 Nice | fuera | 4-6 | 16 (8) - 12 (4) | 1-3 |
 | 2026-10-30 | Ligue 1 | Nice 5-2 Rennes | casa | 4-7 | 17 (8) - 18 (9) | 4-3 |
 | 2026-10-23 | Ligue 1 | Stade Brestois 29 1-2 Nice | fuera | 7-3 | 9 (2) - 13 (7) | 5-3 |
-| 2026-10-18 | Ligue 1 | Lyon 2-1 Nice | fuera | 9-1 | 12 (5) - 8 (4) | 4-0 |
 
 ## Jugadores de Nice
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Y. Diouf | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,2 | 1 | 0 |
-| Y. Ndayishimiye | D | 12 | 1048 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 6 | 6 | 0,5 | 3 | 0 |
-| J. Clauss | M | 12 | 1017 | 3 | 4 | 18 | 1,5 | 9 | 0,8 | 4 | 4 | 0,3 | 0 | 0 |
-| E. Wahi | F | 11 | 854 | 9 | 2 | 25 | 2,3 | 16 | 1,5 | 2 | 14 | 1,3 | 4 | 0 |
-| N. Nkounkou | M | 10 | 837 | 0 | 2 | 9 | 0,9 | 4 | 0,4 | 13 | 4 | 0,4 | 2 | 0 |
-| Mohamed Abdelmonem | D | 11 | 827 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 9 | 10 | 0,9 | 3 | 0 |
+| Y. Diouf | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,2 | 1 | 0 |
+| Y. Ndayishimiye | D | 13 | 1138 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 6 | 6 | 0,5 | 4 | 0 |
+| J. Clauss | M | 13 | 1107 | 3 | 4 | 18 | 1,4 | 9 | 0,7 | 5 | 4 | 0,3 | 0 | 0 |
+| E. Wahi | F | 12 | 943 | 9 | 2 | 29 | 2,4 | 18 | 1,5 | 3 | 16 | 1,3 | 4 | 0 |
+| N. Nkounkou | M | 11 | 927 | 0 | 2 | 12 | 1,1 | 4 | 0,4 | 13 | 4 | 0,4 | 2 | 0 |
+| Mohamed Abdelmonem | D | 12 | 917 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 9 | 11 | 0,9 | 3 | 0 |
+| M. Amoura | M | 11 | 831 | 3 | 3 | 21 | 1,9 | 8 | 0,7 | 12 | 3 | 0,3 | 3 | 0 |
+| A. Witsel | M | 11 | 828 | 0 | 0 | 7 | 0,6 | 2 | 0,2 | 2 | 11 | 1,0 | 0 | 0 |
 | X. Mandza Tsiendi | D | 10 | 826 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 5 | 3 | 0,3 | 1 | 0 |
-| M. Amoura | M | 10 | 752 | 3 | 3 | 20 | 2,0 | 7 | 0,7 | 12 | 3 | 0,3 | 3 | 0 |
-| A. Witsel | M | 10 | 741 | 0 | 0 | 6 | 0,6 | 2 | 0,2 | 2 | 9 | 0,9 | 0 | 0 |
-| G. Hein | M | 12 | 713 | 0 | 3 | 5 | 0,4 | 3 | 0,2 | 3 | 5 | 0,4 | 0 | 0 |
-| D. Coulibaly | M | 11 | 658 | 0 | 0 | 5 | 0,5 | 2 | 0,2 | 11 | 7 | 0,6 | 1 | 0 |
-| H. Boudaoui | M | 8 | 598 | 0 | 0 | 7 | 0,9 | 0 | 0,0 | 15 | 14 | 1,8 | 1 | 0 |
+| G. Hein | M | 13 | 792 | 0 | 3 | 5 | 0,4 | 3 | 0,2 | 3 | 5 | 0,4 | 0 | 0 |
+| H. Boudaoui | M | 9 | 688 | 0 | 0 | 8 | 0,9 | 0 | 0,0 | 18 | 14 | 1,6 | 1 | 0 |
+| D. Coulibaly | M | 12 | 661 | 0 | 0 | 5 | 0,4 | 2 | 0,2 | 12 | 7 | 0,6 | 2 | 0 |
 | S. Diop | M | 12 | 591 | 2 | 3 | 9 | 0,8 | 5 | 0,4 | 8 | 6 | 0,5 | 3 | 0 |
-| A. Seidu | D | 6 | 401 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 5 | 8 | 1,3 | 1 | 0 |
-| N. Ngoumou | F | 9 | 196 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 0 | 2 | 0,2 | 0 | 0 |
+| A. Seidu | D | 7 | 491 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 7 | 10 | 1,4 | 2 | 0 |
+| N. Ngoumou | F | 10 | 197 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 0 | 2 | 0,2 | 0 | 0 |
 | Melvin Bard | M | 2 | 172 | 0 | 0 | 1 | 0,5 | 0 | 0,0 | 1 | 2 | 1,0 | 0 | 0 |
 | Antoine Mendy | D | 3 | 124 | 0 | 0 | 1 | 0,3 | 0 | 0,0 | 1 | 2 | 0,7 | 0 | 0 |
 | Everton Pereira | M | 3 | 115 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 2 | 0,7 | 0 | 0 |
-| A. Abdi | D | 5 | 87 | 1 | 0 | 2 | 0,4 | 1 | 0,2 | 3 | 1 | 0,2 | 0 | 0 |
-| M. Sanson | M | 5 | 74 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 4 | 2 | 0,4 | 0 | 0 |
+| A. Abdi | D | 6 | 98 | 1 | 0 | 3 | 0,5 | 1 | 0,2 | 4 | 2 | 0,3 | 0 | 0 |
+| M. Sanson | M | 6 | 85 | 0 | 0 | 2 | 0,3 | 1 | 0,2 | 4 | 2 | 0,3 | 0 | 0 |
 
 ## Últimos partidos de Lens
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

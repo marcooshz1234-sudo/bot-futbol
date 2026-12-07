@@ -1,0 +1,115 @@
+# Chaves – FC Porto B
+**Segunda Liga** · Regular Season - 14 · 14/12/2026 21:45 (hora España) · Estadio Municipal de Chaves
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 04:03._
+
+## Cuotas Bet365
+_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+
+## Estadísticas de equipo
+| | Chaves (total) | Chaves en casa | FC Porto B (total) | FC Porto B fuera |
+|---|---|---|---|---|
+| Partidos analizados | 15 | 7 | 12 | 6 |
+| Forma (últimos 5) | EEDDD | EDVVV | DEDDE | EDVDV |
+| Balance | 4V 4E 7D | 3V 2E 2D | 2V 3E 7D | 2V 1E 3D |
+| Goles a favor / partido | 1,13 | 1,57 | 1,08 | 1,17 |
+| Goles en contra / partido | 1,80 | 1,71 | 2,00 | 1,83 |
+| Goles a favor 1ª parte | 0,60 | 0,57 | 0,58 | 0,50 |
+| Goles a favor 2ª parte | 0,53 | 1,00 | 0,50 | 0,67 |
+| Goles en contra 1ª parte | 0,67 | 0,71 | 0,75 | 0,83 |
+| Goles en contra 2ª parte | 1,13 | 1,00 | 1,25 | 1,00 |
+| Más de 1,5 goles | 80% | 86% | 83% | 83% |
+| Más de 2,5 goles | 60% | 71% | 67% | 67% |
+| Más de 3,5 goles | 40% | 43% | 33% | 17% |
+| Ambos marcan | 67% | 86% | 58% | 50% |
+| Portería a cero | 13% | 14% | 8% | 17% |
+| Se queda sin marcar | 27% | 0% | 33% | 33% |
+| xG a favor | – | – | – | – |
+| xG en contra | – | – | – | – |
+| Tiros / partido | 8,2 | 9,0 | 9,7 | 8,0 |
+| Tiros a puerta / partido | 3,5 | 4,5 | 5,7 | 5,7 |
+| Tiros recibidos | 15,5 | 11,5 | 16,0 | 17,0 |
+| Tiros a puerta recibidos | 5,7 | 3,5 | 6,7 | 6,3 |
+| Posesión media % | 45 | 50 | 45 | 45 |
+| Córners a favor | 1,7 | 2,2 | 1,5 | 1,0 |
+| Córners en contra | 3,0 | 1,4 | 4,8 | 6,6 |
+| Córners a favor 1ª parte | 0,8 | 0,8 | 0,6 | 0,4 |
+| Córners a favor 2ª parte | 0,9 | 1,4 | 0,8 | 0,6 |
+| Córners totales del partido | 4,7 | 3,6 | 6,3 | 7,6 |
+| Córners totales 1ª parte | 2,3 | 1,4 | 3,4 | 3,8 |
+| Córners totales 2ª parte | 2,5 | 2,2 | 2,9 | 3,8 |
+| Más de 8,5 córners | 36% | 20% | 45% | 60% |
+| Más de 9,5 córners | 27% | 20% | 36% | 60% |
+| Más de 10,5 córners | 0% | 0% | 36% | 60% |
+| Faltas cometidas | 15,0 | – | – | – |
+| Faltas recibidas | 11,0 | – | – | – |
+| Amarillas propias | 2,6 | 2,2 | 3,0 | 3,2 |
+| Amarillas del rival | 1,7 | 2,2 | 3,2 | 3,8 |
+| Rojas / partido | 0,09 | 0,00 | 0,00 | 0,00 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Chaves | Recibe Chaves | Tarjetas Chaves | Goles FC Porto B | Recibe FC Porto B | Tarjetas FC Porto B |
+|---|---|---|---|---|---|---|
+| 1-15' | 4 | 4 | 2 | 0 | 2 | 2 |
+| 16-30' | 1 | 2 | 5 | 3 | 5 | 1 |
+| 31-45' | 4 | 4 | 13 | 4 | 2 | 7 |
+| 46-60' | 0 | 5 | 4 | 1 | 6 | 5 |
+| 61-75' | 3 | 4 | 7 | 2 | 1 | 3 |
+| 76-90' | 5 | 8 | 15 | 3 | 8 | 16 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-04-06 · Segunda Liga: FC Porto B 3-0 Chaves
+- 2025-11-08 · Segunda Liga: Chaves 0-1 FC Porto B
+- 2025-04-19 · Segunda Liga: FC Porto B 1-2 Chaves
+- 2024-12-08 · Segunda Liga: Chaves 2-1 FC Porto B
+- 2022-02-20 · Segunda Liga: FC Porto B 0-0 Chaves
+- 2021-09-19 · Segunda Liga: Chaves 4-2 FC Porto B
+
+## Últimos partidos de Chaves
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-11-28 | Segunda Liga | Chaves 1-1 Tondela | casa | 3-5 | 7 (4) - 12 (3) | 4-4 |
+| 2026-11-21 | Taça de Portugal | Maritimo 0-0 Chaves | fuera | –-– | – (–) - – (–) | –-– |
+| 2026-11-15 | Segunda Liga | Leixoes 2-0 Chaves | fuera | 2-7 | 3 (2) - 20 (6) | 5-1 |
+| 2026-11-07 | Segunda Liga | Chaves 2-3 Penafiel | casa | 8-2 | 11 (5) - 11 (4) | 1-1 |
+| 2026-10-31 | Segunda Liga | Benfica B 3-1 Chaves | fuera | 0-5 | 8 (4) - 15 (7) | 4-1 |
+| 2026-10-23 | Segunda Liga | Chaves 2-1 Vizela | casa | –-– | – (–) - – (–) | 4-2 |
+
+## Jugadores de Chaves
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| João Valido | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 1 | 0 |
+| Léo Alaba | D | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 2 | 2,0 | 0 | 0 |
+| Tiago Simões | D | 1 | 90 | 0 | 0 | 2 | 2,0 | 1 | 1,0 | 1 | 0 | 0,0 | 1 | 0 |
+| Ricardo Alves | D | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 2,0 | 0 | 0 |
+| Aílson Tavares | M | 1 | 90 | 0 | 0 | 1 | 1,0 | 0 | 0,0 | 2 | 1 | 1,0 | 0 | 0 |
+| Gilberto García | M | 1 | 90 | 0 | 0 | 1 | 1,0 | 1 | 1,0 | 1 | 0 | 0,0 | 0 | 0 |
+| Robyn Esajas | F | 1 | 80 | 0 | 0 | 3 | 3,0 | 1 | 1,0 | 0 | 1 | 1,0 | 0 | 0 |
+| Néstor Araujo | D | 1 | 70 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| André Rodrigues | M | 1 | 69 | 1 | 0 | 1 | 1,0 | 1 | 1,0 | 1 | 2 | 2,0 | 0 | 0 |
+| Wilson Tavares | F | 1 | 69 | 0 | 0 | 1 | 1,0 | 0 | 0,0 | 0 | 1 | 1,0 | 0 | 0 |
+| Costinha | F | 1 | 60 | 0 | 1 | 1 | 1,0 | 1 | 1,0 | 0 | 2 | 2,0 | 0 | 0 |
+| Marcos Andre | F | 1 | 30 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 0 | 0 |
+| Pedro Pelágio | M | 1 | 21 | 0 | 0 | 1 | 1,0 | 1 | 1,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Gabriel Souza | F | 1 | 21 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 0 | 0 |
+| Mamadou Tounkara | D | 1 | 20 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Kiko Pereira | D | 1 | 10 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 1 | 0 |
+
+## Últimos partidos de FC Porto B
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-05 | Segunda Liga | FC Porto B 2-3 Academica | casa | 3-6 | 14 (9) - 13 (8) | 0-3 |
+| 2026-11-29 | Segunda Liga | Felgueiras 1932 3-3 FC Porto B | fuera | 3-10 | 10 (6) - 16 (6) | 5-2 |
+| 2026-11-08 | Segunda Liga | FC Porto B 0-1 Portimonense | casa | 6-10 | 12 (4) - 15 (5) | 2-0 |
+| 2026-10-31 | Segunda Liga | Amarante 2-1 FC Porto B | fuera | 1-13 | 8 (5) - 19 (8) | 2-3 |
+| 2026-10-25 | Segunda Liga | FC Porto B 1-1 União de Leiria | casa | –-– | – (–) - – (–) | 3-4 |
+| 2026-10-10 | Segunda Liga | Leixoes 1-2 FC Porto B | fuera | 1-10 | 6 (6) - 16 (5) | 1-6 |
+
+## Jugadores de FC Porto B
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

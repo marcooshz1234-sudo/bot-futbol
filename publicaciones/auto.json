@@ -23781,42 +23781,6 @@
     "cuotas_revisadas": "2026-12-06T18:31"
   },
   {
-    "id": "2026-12-07-loca-th-noche-2200-x50",
-    "fecha": "2026-12-06T22:00",
-    "texto": "🤑 LA DE x54,45 🤑\n\n🇷🇴 Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara 16:00\n🏳️ Corvinul Hunedoara más de 4,5 córners\n🇪🇸 Burgos–Cadiz 16:15\n🥅 Cadiz marca · ⚡ Burgos gana una parte\n🇮🇹 Venezia–Sassuolo 18:30\n🦵 Kike Perez comete 2+ faltas\n🇷🇴 Dinamo Bucuresti–Oţelul 19:00\n🥅 Oţelul marca\n🇵🇹 União de Leiria–Chaves 19:00\n⚽ Ambos marcan\n🇪🇸 Sevilla–Malaga 21:00\n🥅 Malaga marca\n🇵🇹 Alverca–Moreirense 21:15\n🥅 Moreirense marca\n\n🎯 CUOTA 54,45 aprox. 💎 10€ → 544€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1565325|Away Corners Over/Under|Over 4.5",
-      "1570048|Total - Away|Over 0.5",
-      "1570048|To Win Either Half|Home",
-      "1550226|Player Fouls Committed|Kike Perez - 2",
-      "1565321|Total - Away|Over 0.5",
-      "1576551|Both Teams Score|Yes",
-      "1570481|Total - Away|Over 0.5",
-      "1575554|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.73,
-      1.53,
-      1.53,
-      1.67,
-      1.62,
-      1.67,
-      1.73,
-      1.53
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 54.45,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "solo_en": [
-      "threads"
-    ],
-    "sin_foto": true,
-    "sin_porque": true,
-    "cuotas_revisadas": "2026-12-06T20:32"
-  },
-  {
     "id": "2026-12-07-loca-th-noche-2300-escudos",
     "fecha": "2026-12-06T23:00",
     "texto": "⚡ COMBI UNIÃO DE LEIRIA – CHAVES ⚡\n\n⭐ União de Leiria vs Chaves · 19:00\n\n✅ 🦁 União de Leiria gana una parte\n✅ ⚽ Chaves marca\n✅ 🔥 +1,5 goles en la 2ª parte del União de Leiria–Chaves\n\n🎯 CUOTA 3,66 aprox. 💎 10€ → 36,60€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
@@ -23961,77 +23925,271 @@
     }
   },
   {
+    "id": "2026-12-07-loca-th-0900-x100",
+    "fecha": "2026-12-07T09:00",
+    "texto": "💰🚀 LA CENTENARIA x118 💰🚀\n\n🇷🇴 Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara 16:00\n👑 Corvinul Hunedoara gana una parte\n🇪🇸 Burgos–Cadiz 16:15\n🚩 +9 córners · ↔️ Ambos marcan\n🇮🇹 Venezia–Sassuolo 18:30\n🦵 Kike Perez comete 2+ faltas\n🇪🇸 Cordoba–Las Palmas 18:30\n🧱 Las Palmas o empate\n🇷🇴 Dinamo Bucuresti–Oţelul 19:00\n↔️ Ambos marcan\n🇵🇹 União de Leiria–Chaves 19:00\n🧱 Chaves o empate\n🇵🇹 Alverca–Moreirense 21:15\n↔️ Ambos marcan\n\n🎯 CUOTA 118 aprox. 💎 10€ → 1.176€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1565325|To Win Either Half|Away",
+      "1570048|Corners Over Under|Over 9",
+      "1570048|Both Teams Score|Yes",
+      "1550226|Player Fouls Committed|Kike Perez - 2",
+      "1570052|Double Chance|Draw/Away",
+      "1565321|Both Teams Score|Yes",
+      "1576551|Double Chance|Draw/Away",
+      "1575554|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.67,
+      1.82,
+      1.83,
+      1.67,
+      2.0,
+      1.83,
+      1.83,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 118.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-07-loca-th-1000-x50",
+    "fecha": "2026-12-07T10:00",
+    "texto": "🧨 LA DE x47,64 🧨\n\n🇪🇸 Burgos–Cadiz 16:15\n💪 Burgos gana una parte · 🥅 Cadiz marca\n🇮🇹 Venezia–Sassuolo 18:30\n🦵 Kike Perez comete 2+ faltas\n🇷🇴 Dinamo Bucuresti–Oţelul 19:00\n🥅 Oţelul marca · 💣 +1,5 goles en la 2ª parte del Dinamo Bucuresti–Oţelul\n🇵🇹 União de Leiria–Chaves 19:00\n🚩 +9 córners\n🇮🇹 Fiorentina–Cagliari 20:45\n🥅 Cagliari marca\n🇵🇹 Alverca–Moreirense 21:15\n💪 Alverca gana una parte\n\n🎯 CUOTA 47,64 aprox. 💎 10€ → 476€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570048|To Win Either Half|Home",
+      "1570048|Total - Away|Over 0.5",
+      "1550226|Player Fouls Committed|Kike Perez - 2",
+      "1565321|Total - Away|Over 0.5",
+      "1565321|Goals Over/Under - Second Half|Over 1.5",
+      "1576551|Corners Over Under|Over 9",
+      "1550219|Total - Away|Over 0.5",
+      "1575554|To Win Either Half|Home"
+    ],
+    "cuotas": [
+      1.53,
+      1.53,
+      1.67,
+      1.62,
+      1.91,
+      1.82,
+      1.5,
+      1.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 47.64,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
     "id": "2026-12-07-escalera",
     "fecha": "2026-12-07T11:00",
-    "texto": "🪜 Reto escalera · Día 2/7\n\n✅ Día 1 superado: 20,00€ → 40,40€\n\n🇪🇸 Cádiz marca (en Burgos, 16:15)\n🇪🇸 Córdoba marca (contra Las Palmas, 18:30)\n\n👨‍💻 El Córdoba ha marcado en sus 10 últimos partidos.\n👨‍💻 El Cádiz ha marcado en 8 de sus últimos 10 y el Burgos ha encajado en 8.\n\n📈 Cuota @1,68\n💶 40,40€ → 67,87€",
+    "texto": "🪜 Reto escalera · Día 2/7\n\n✅ Día 1 superado: 20,00€ → 40,40€\n\n🇵🇹 União de Leiria marca 2 o más\n\n📈 Cuota @1,80\n💶 40,40€ → 72,72€",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1570048|Total - Away|Over 0.5",
-      "1570052|Total - Home|Over 0.5"
+      "1576551|Total - Home|Over 1.5"
     ],
     "cuotas": [
-      1.53,
-      1.1
+      1.8
+    ]
+  },
+  {
+    "id": "2026-12-07-loca-th-1200-escudos",
+    "fecha": "2026-12-07T12:00",
+    "texto": "⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡\n\n⭐ Sepsi OSK Sfantu Gheorghe vs Corvinul Hunedoara · 16:00\n\n✅ 👑 Corvinul Hunedoara gana una parte\n✅ 📈 +1,5 goles en la 2ª parte del Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara\n✅ 💥 Corvinul Hunedoara marca 2+\n\n🎯 CUOTA 3,89 aprox. 💎 10€ → 38,90€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1565325|To Win Either Half|Away",
+      "1565325|Goals Over/Under - Second Half|Over 1.5",
+      "1565325|Total - Away|Over 1.5"
     ],
-    "nota": "06/12 23:30 Marcos: «hazlo tú el contenido de mañana» (antes: União de Leiria marca 2 o más, 6/10)"
+    "cuotas": [
+      1.67,
+      2.1,
+      2.2
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Sepsi OSK Sfantu Gheorghe",
+      "visitante": "Corvinul Hunedoara",
+      "id_l": 2585,
+      "id_v": 20034,
+      "logo_l": "https://media.api-sports.io/football/teams/2585.png",
+      "logo_v": "https://media.api-sports.io/football/teams/20034.png",
+      "fecha": "2026-12-07T16:00",
+      "liga": "Liga I"
+    },
+    "cuota_total": 3.89,
+    "cuota_calculada": true,
+    "cuota_bet365": 3.89,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   },
   {
     "id": "2026-12-07-pick-seguro-3",
     "fecha": "2026-12-07T12:30",
-    "texto": "Vamos con otro pick 🍀\n📊 Con datos detrás, nada de corazonadas\n\n🇮🇹 Venezia – Sassuolo · 18:30\n\n🍀 Antoine Hainaut: 1+ remate @1,53\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,00 por 90 minutos.\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇪🇸 Cordoba – Las Palmas · 18:30\n\n🍀 Gana el Cordoba @1,75\n\n👨‍💻 El Cordoba ha ganado 6 de sus últimos 10.\n👨‍💻 El Las Palmas no ha ganado en 5 de sus últimos 10.\n👨‍💻 El Cordoba ha ganado 3 de sus últimos 5 partidos.\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550226|Home Player Shots|Antoine Hainaut - 1"
+      "1570052|Match Winner|Home"
     ],
     "cuotas": [
-      1.53
+      1.75
     ]
+  },
+  {
+    "id": "2026-12-07-loca-th-1300-tapados",
+    "fecha": "2026-12-07T13:00",
+    "texto": "🕵️ LA DE LOS TAPADOS 🕵️\n\nHoy vamos con los que nadie ve 👀\n\n🇪🇸 Burgos – Cadiz ➜ 🛡️ Cadiz o empate @1,91\n🇪🇸 Cordoba – Las Palmas ➜ 🛡️ Las Palmas o empate @2,00\n🇵🇹 União de Leiria – Chaves ➜ 🛡️ Chaves o empate @1,83\n🇵🇹 Alverca – Moreirense ➜ 🛡️ Moreirense o empate @1,91\n\n🎯 CUOTA 13,35 💎 · 10€ → 134€\n\n🤫 Si sale esta, nos retiramos 🤫",
+    "sel": [
+      "1570048|Double Chance|Draw/Away",
+      "1570052|Double Chance|Draw/Away",
+      "1576551|Double Chance|Draw/Away",
+      "1575554|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.91,
+      2.0,
+      1.83,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 13.35,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true,
+    "ganadores_img": {
+      "titulo": "LA DE LOS TAPADOS",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/724.png",
+          "nombre": "Cadiz",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/534.png",
+          "nombre": "Las Palmas",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Portugal",
+          "bandera": "🇵🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/223.png",
+          "nombre": "Chaves",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Portugal",
+          "bandera": "🇵🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/215.png",
+          "nombre": "Moreirense",
+          "pick": "O EMPATE",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
   },
   {
     "id": "2026-12-07-combi-tres",
     "fecha": "2026-12-07T13:30",
-    "texto": "Vamos con la combi del lunes familia 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇪🇸 Más de 1,5 goles en la 2ª parte del Cordoba–Las Palmas\n🇵🇹 União de Leiria hace más córners\n\n📈 Cuota @2,71\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con la combi del lunes familia 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇪🇸 Gana el Cordoba\n🇵🇹 União de Leiria hace más córners\n\n📈 Cuota @2,83\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1570052|Goals Over/Under - Second Half|Over 1.5",
+      "1570052|Match Winner|Home",
       "1576551|Corners 1x2|Home"
     ],
     "cuotas": [
-      1.67,
+      1.75,
       1.62
     ],
     "solo_redes": true
   },
   {
+    "id": "2026-12-07-loca-th-1400-reto",
+    "fecha": "2026-12-07T14:00",
+    "texto": "💶 RETO: DE 1€ A 49,66€ 💶\n\n🇷🇴 Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara 16:00\n✅ 🔥 +1,5 goles en la 2ª parte del Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara\n🇪🇸 Burgos–Cadiz 16:15\n✅ 🥇 Cadiz gana una parte\n🇪🇸 Cordoba–Las Palmas 18:30\n✅ 🧱 Las Palmas o empate\n🇮🇹 Fiorentina–Cagliari 20:45\n✅ 🧱 Cagliari o empate\n🇵🇹 Alverca–Moreirense 21:15\n✅ 🔥 +1,5 goles en la 2ª parte del Alverca–Moreirense\n\n🎯 CUOTA 49,66 💎 1€ → 49,66€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1565325|Goals Over/Under - Second Half|Over 1.5",
+      "1570048|To Win Either Half|Away",
+      "1570052|Double Chance|Draw/Away",
+      "1550219|Double Chance|Draw/Away",
+      "1575554|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      2.1,
+      2.5,
+      2.0,
+      2.15,
+      2.2
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 49.66,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
     "id": "2026-12-07-combi-multi",
     "fecha": "2026-12-07T14:30",
-    "texto": "🔥⚽ COMBILOCAS — ¡COMBI DE 7 PARTIDOS x25,09! 🍀\n🤪 Para soñar un poco: con poquito dinero\n\n🇪🇸 Burgos hace más córners\n🇮🇹 Venezia hace más tiros\n🇪🇸 Gana el Cordoba\n🇷🇴 Gana el Dinamo Bucuresti\n🇵🇹 União de Leiria marca 2 o más\n🇮🇹 Fiorentina hace más córners\n🇵🇹 Más de 4 córners en la 1ª parte en Alverca–Moreirense\n\n🔔 Activad las notificaciones 👀",
+    "texto": "🔥⚽ COMBILOCAS — ¡COMBI DE 7 PARTIDOS x20,58! 🍀\n🤪 Para soñar un poco: con poquito dinero\n\n🇪🇸 Burgos hace más córners\n🇮🇹 Venezia hace más tiros\n🇪🇸 Cordoba marca 2 o más\n🇷🇴 Gana el Dinamo Bucuresti\n🇵🇹 União de Leiria marca 2 o más\n🇮🇹 Fiorentina hace más córners\n🇵🇹 Más de 8,5 córners en Alverca–Moreirense\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
       "1570048|Corners 1x2|Home",
       "1550226|Shots.1x2|Home",
-      "1570052|Match Winner|Home",
+      "1570052|Total - Home|Over 1.5",
       "1565321|Match Winner|Home",
       "1576551|Total - Home|Over 1.5",
       "1550219|Corners 1x2|Home",
-      "1575554|Total Corners (1st Half)|Over 4"
+      "1575554|Corners Over Under|Over 8.5"
     ],
     "cuotas": [
       1.44,
       1.5,
-      1.75,
+      1.53,
       1.48,
       1.8,
       1.4,
-      1.78
+      1.67
     ],
     "solo_redes": true
   },
@@ -24057,19 +24215,172 @@
     "solo_redes": true
   },
   {
+    "id": "2026-12-07-loca-th-1700-escudos",
+    "fecha": "2026-12-07T17:00",
+    "texto": "⚡ COMBI ALVERCA – MOREIRENSE ⚡\n\n⭐ Alverca vs Moreirense · 21:15\n\n👑 Alverca gana una parte\n🚀 Moreirense marca\n💣 +1,5 goles en la 2ª parte del Alverca–Moreirense\n\n🎯 CUOTA 4,31 aprox. 💎 10€ → 43,10€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575554|To Win Either Half|Home",
+      "1575554|Total - Away|Over 0.5",
+      "1575554|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.5,
+      1.53,
+      2.2
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Alverca",
+      "visitante": "Moreirense",
+      "id_l": 4724,
+      "id_v": 215,
+      "logo_l": "https://media.api-sports.io/football/teams/4724.png",
+      "logo_v": "https://media.api-sports.io/football/teams/215.png",
+      "fecha": "2026-12-07T21:15",
+      "liga": "Primeira Liga"
+    },
+    "cuota_total": 4.31,
+    "cuota_calculada": true,
+    "cuota_bet365": 4.31,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-07-loca-th-1800-x100",
+    "fecha": "2026-12-07T18:00",
+    "texto": "🤑💸 LA CENTENARIA x99,47 🤑💸\n\n🇮🇹 Venezia–Sassuolo 18:30\n🔥 +1,5 goles en la 2ª parte del Venezia–Sassuolo\n🇪🇸 Cordoba–Las Palmas 18:30\n🔥 +1,5 goles en la 2ª parte del Cordoba–Las Palmas\n🇷🇴 Dinamo Bucuresti–Oţelul 19:00\n⚽ Ambos marcan\n🇵🇹 União de Leiria–Chaves 19:00\n⚽ Ambos marcan\n🇪🇸 Sevilla–Malaga 21:00\n⚽ Ambos marcan · 🔥 +1,5 goles en la 2ª parte del Sevilla–Malaga\n🇵🇹 Alverca–Moreirense 21:15\n🌀 +9 córners · 🤝 Moreirense o empate\n\n🎯 CUOTA 99,47 aprox. 💎 10€ → 995€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1550226|Goals Over/Under - Second Half|Over 1.5",
+      "1570052|Goals Over/Under - Second Half|Over 1.5",
+      "1565321|Both Teams Score|Yes",
+      "1576551|Both Teams Score|Yes",
+      "1570481|Both Teams Score|Yes",
+      "1570481|Goals Over/Under - Second Half|Over 1.5",
+      "1575554|Corners Over Under|Over 9",
+      "1575554|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.91,
+      1.67,
+      1.83,
+      1.67,
+      2.0,
+      2.0,
+      1.9,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 99.47,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-07-loca-th-1900-x50",
+    "fecha": "2026-12-07T19:00",
+    "texto": "🎰 LA DE x20,53 🎰\n\n🇮🇹 Fiorentina–Cagliari 20:45\n💥 Cagliari marca · 🥇 Cagliari gana una parte\n🇪🇸 Sevilla–Malaga 21:00\n💥 Malaga marca · ⏱️ +1,5 goles en la 2ª parte del Sevilla–Malaga\n🇵🇹 Alverca–Moreirense 21:15\n🥇 Alverca gana una parte · 💥 Moreirense marca\n\n🎯 CUOTA 20,53 aprox. 💎 10€ → 205€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1550219|Total - Away|Over 0.5",
+      "1550219|To Win Either Half|Away",
+      "1570481|Total - Away|Over 0.5",
+      "1570481|Goals Over/Under - Second Half|Over 1.5",
+      "1575554|To Win Either Half|Home",
+      "1575554|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.5,
+      2.62,
+      1.73,
+      2.0,
+      1.5,
+      1.53
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 20.53,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-07-loca-th-2000-tapados",
+    "fecha": "2026-12-07T20:00",
+    "texto": "🃏 LA DE LOS TAPADOS 🃏\n\nHoy vamos con los que nadie ve 👀\n\n🇮🇹 Fiorentina – Cagliari ➜ ✅ 🛡️ Cagliari o empate @2,15\n🇪🇸 Sevilla – Malaga ➜ ✅ 🛡️ Malaga o empate @2,75\n🇵🇹 Alverca – Moreirense ➜ ✅ 🛡️ Moreirense o empate @1,91\n\n🎯 CUOTA 11,29 💎 · 10€ → 113€\n\n🤫 Si sale esta, nos retiramos 🤫",
+    "sel": [
+      "1550219|Double Chance|Draw/Away",
+      "1570481|Double Chance|Draw/Away",
+      "1575554|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      2.15,
+      2.75,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 11.29,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "ganadores_img": {
+      "titulo": "LA DE LOS TAPADOS",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/490.png",
+          "nombre": "Cagliari",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/535.png",
+          "nombre": "Malaga",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Portugal",
+          "bandera": "🇵🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/215.png",
+          "nombre": "Moreirense",
+          "pick": "O EMPATE",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
+  },
+  {
     "id": "2026-12-07-semana-europa",
     "fecha": "2026-12-07T23:30",
-    "texto": "🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆\n\n🏆 MARTES — CHAMPIONS LEAGUE\n🇪🇸 VILLARREAL — GANA\n🇩🇪 BAYERN — GANA\n🇮🇹 AS ROMA — GANA\n\n🏆 MIÉRCOLES — CHAMPIONS LEAGUE\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL — GANA\n🇺🇦 SHAKHTAR DONETSK — GANA\n🇪🇸 ATLÉTICO — GANA O EMPATA\n\n🏆 JUEVES — EUROPA LEAGUE\n🇵🇹 BENFICA — GANA\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 BOURNEMOUTH — GANA\n🇪🇸 REAL SOCIEDAD — GANA\n\n🏆 JUEVES — CONFERENCE LEAGUE\n🇪🇸 GETAFE — GANA\n🇩🇰 FC MIDTJYLLAND — GANA\n🇹🇷 TRABZONSPOR — GANA\n\n📊 ¿Cuántos aciertas tú? 👇💚",
+    "texto": "🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆\n\n🏆 MARTES — CHAMPIONS LEAGUE\n🇩🇪 BAYERN — GANA\n🇪🇸 VILLARREAL — GANA\n🇮🇹 AS ROMA — GANA\n\n🏆 MIÉRCOLES — CHAMPIONS LEAGUE\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL — GANA\n🇺🇦 SHAKHTAR DONETSK — GANA\n\n🏆 JUEVES — EUROPA LEAGUE\n🇵🇹 BENFICA — GANA\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 BOURNEMOUTH — GANA\n🇪🇸 REAL SOCIEDAD — GANA\n\n🏆 JUEVES — CONFERENCE LEAGUE\n🇪🇸 GETAFE — GANA\n🇩🇰 FC MIDTJYLLAND — GANA\n🇹🇷 TRABZONSPOR — GANA\n\n📊 ¿Cuántos aciertas tú? 👇💚",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635749|Match Winner|Home",
       "1635633|Match Winner|Home",
+      "1635749|Match Winner|Home",
       "1635615|Match Winner|Home",
       "1635687|Match Winner|Home",
       "1635732|Match Winner|Away",
-      "1635706|Double Chance|Draw/Away",
       "1636230|Match Winner|Home",
       "1636237|Match Winner|Home",
       "1636322|Match Winner|Home",
@@ -24078,12 +24389,11 @@
       "1636477|Match Winner|Home"
     ],
     "cuotas": [
-      1.17,
+      1.14,
       1.17,
       1.53,
       1.5,
       1.62,
-      1.3,
       1.11,
       1.2,
       1.22,
@@ -24114,8 +24424,8 @@
     "cuotas": [
       1.17,
       1.53,
-      1.85,
-      1.17,
+      2.0,
+      1.14,
       2.0,
       1.73,
       1.85
@@ -24187,7 +24497,7 @@
   {
     "id": "2026-12-08-pick-seguro",
     "fecha": "2026-12-08T10:30",
-    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n⭐ Manchester United – RB Leipzig · 21:00\n\n🍀 Bruno Fernandes (Man United): 3+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n⭐ Manchester United – RB Leipzig · 21:00\n\n🍀 Bruno Fernandes (Man United): 3+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24199,45 +24509,80 @@
     ]
   },
   {
-    "id": "2026-12-08-pick-seguro-3",
-    "fecha": "2026-12-08T12:30",
-    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n⭐ Viking – Feyenoord · 18:45\n\n🍀 Givairo Read (Feyenoord): 1+ tiros @1,62\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "id": "2026-12-08-lista-europa-1",
+    "fecha": "2026-12-08T12:00",
+    "texto": "🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (1/2)\n🎉 Esta es por diversión: stake mínimo 🤏\n\n🇳🇴 Gianni Stensness (Viking): 1+ falta\n🇳🇱 Thijs Kraaijeveld (Feyenoord): 1+ falta\n🇨🇿 Emmanuel Ayaosi (Slavia Praha): 1+ tiros\n🇧🇪 Freddie Potts (Club Brugge KV): 1+ falta\n🇧🇪 Carlos Forbs (Club Brugge KV): 1+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bruno Fernandes (Man United): 3+ tiros\n🇪🇸 Anthony Gordon (Barcelona) comete 2+ faltas\n🇵🇹 Maximiliano Araujo (Sporting): 1+ tiros\n🇵🇹 Luis Suarez (Sporting): 3+ tiros\n🇹🇷 Ismail Jakobs (Galatasaray): 1+ falta\n\n👉 ¡Coge los que más te gusten! ✅",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635744|Away Player Shots|Givairo Read - 1"
+      "1635744|Player Fouls Committed|Gianni Stensness - 1",
+      "1635744|Player Fouls Committed|Thijs Kraaijeveld - 1",
+      "1635633|Away Player Shots|Emmanuel Ayaosi - 1",
+      "1635699|Player Fouls Committed|Freddie Potts - 1",
+      "1635699|Away Player Shots|Carlos Forbs - 1",
+      "1635696|Home Player Shots|Bruno Fernandes - 3",
+      "1635626|Player Fouls Committed|Anthony Gordon - 2",
+      "1635615|Away Player Shots|Maximiliano Araujo - 1",
+      "1635615|Away Player Shots|Luis Suarez - 3",
+      "1635608|Player Fouls Committed|Ismail Jakobs - 1"
     ],
     "cuotas": [
-      1.62
+      1.36,
+      1.5,
+      1.3,
+      1.28,
+      1.28,
+      1.62,
+      2.0,
+      1.57,
+      1.8,
+      1.44
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-08-pick-seguro-3",
+    "fecha": "2026-12-08T12:30",
+    "texto": "Vamos con el pick de hoy familia 🔥\n📈 De las que hemos estudiado bien\n\n⭐ AS Roma – Sporting CP · 21:00\n\n🍀 Maximiliano Araujo (Sporting): 1+ tiros @1,57\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635615|Away Player Shots|Maximiliano Araujo - 1"
+    ],
+    "cuotas": [
+      1.57
     ]
   },
   {
     "id": "2026-12-08-pick-seguro-4",
     "fecha": "2026-12-08T13:30",
-    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n⭐ Manchester United – RB Leipzig · 21:00\n\n🍀 Brajan Gruda: 2+ remates @1,44\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 6 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 2,80 por 90 minutos.\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n⭐ Viking – Feyenoord · 18:45\n\n🍀 Thijs Kraaijeveld (Feyenoord) comete 1+ faltas @1,50\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635696|Away Player Shots|Brajan Gruda - 2"
+      "1635744|Player Fouls Committed|Thijs Kraaijeveld - 1"
     ],
     "cuotas": [
-      1.44
+      1.5
     ]
   },
   {
     "id": "2026-12-08-combi-tres",
     "fecha": "2026-12-08T13:30",
-    "texto": "Vamos con la combi del martes familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bruno Fernandes (Man United): 3+ tiros\n🇵🇹 Luis Suarez (Sporting): 3+ tiros\n\n📈 Cuota @2,92\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con la combi del martes familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇧🇪 Freddie Potts (Club Brugge KV) comete 1+ faltas\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bruno Fernandes (Man United): 3+ tiros\n🇵🇹 Luis Suarez (Sporting): 3+ tiros\n\n📈 Cuota @3,73\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
+      "1635699|Player Fouls Committed|Freddie Potts - 1",
       "1635696|Home Player Shots|Bruno Fernandes - 3",
       "1635615|Away Player Shots|Luis Suarez - 3"
     ],
     "cuotas": [
+      1.28,
       1.62,
       1.8
     ],
@@ -24246,30 +24591,97 @@
   {
     "id": "2026-12-08-pick-seguro-5",
     "fecha": "2026-12-08T15:00",
-    "texto": "Vamos con el pick de hoy familia 🔥\n📈 De las que hemos estudiado bien\n\n⭐ AS Roma – Sporting CP · 21:00\n\n🍀 Luis Suarez (Sporting): 3+ tiros @1,80\n🧠 Stake 4/10\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Este lo tenemos claro 🔥\n📈 De las que hemos estudiado bien\n\n⭐ AEK Athens FC – Galatasaray · 21:00\n\n🍀 Ismail Jakobs (Galatasaray) comete 1+ faltas @1,44\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635615|Away Player Shots|Luis Suarez - 3"
+      "1635608|Player Fouls Committed|Ismail Jakobs - 1"
     ],
     "cuotas": [
-      1.8
+      1.44
     ]
+  },
+  {
+    "id": "2026-12-08-lista-europa-2",
+    "fecha": "2026-12-08T15:00",
+    "texto": "🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (2/2)\n🎉 Esta es por diversión: stake mínimo 🤏\n\n🇳🇴 Gianni Stensness (Viking): 1+ falta\n🇳🇱 Thijs Kraaijeveld (Feyenoord): 1+ falta\n🇧🇪 Nicolo Tresoldi (Club Brugge KV): 2+ tiros\n🇨🇿 Emmanuel Ayaosi (Slavia Praha): 1+ falta\n🇮🇹 Napoli hace más tiros\n🇮🇹 AS Roma marca 2 o más\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bruno Fernandes (Man United): 3+ tiros\n🇪🇸 Anthony Gordon (Barcelona) comete 2+ faltas\n🇵🇹 Maximiliano Araujo (Sporting): 1+ tiros\n🇹🇷 Ismail Jakobs (Galatasaray): 1+ falta\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635744|Player Fouls Committed|Gianni Stensness - 1",
+      "1635744|Player Fouls Committed|Thijs Kraaijeveld - 1",
+      "1635699|Away Player Shots|Nicolo Tresoldi - 2",
+      "1635633|Player Fouls Committed|Emmanuel Ayaosi - 1",
+      "1635699|Shots.1x2|Home",
+      "1635615|Total - Home|Over 1.5",
+      "1635696|Home Player Shots|Bruno Fernandes - 3",
+      "1635626|Player Fouls Committed|Anthony Gordon - 2",
+      "1635615|Away Player Shots|Maximiliano Araujo - 1",
+      "1635608|Player Fouls Committed|Ismail Jakobs - 1"
+    ],
+    "cuotas": [
+      1.36,
+      1.5,
+      1.3,
+      1.25,
+      1.4,
+      1.4,
+      1.62,
+      2.0,
+      1.57,
+      1.44
+    ],
+    "solo_redes": true
   },
   {
     "id": "2026-12-08-pick-seguro-2",
     "fecha": "2026-12-08T18:00",
-    "texto": "Vamos con el pick de hoy familia 🔥\n\n⭐ AS Roma – Sporting CP · 21:00\n\n🍀 AS Roma marca 2 o más @1,40\n\n👨‍💻 Los partidos del AS Roma llevan 4,5 goles de media (últimos 8).\n👨‍💻 Los partidos del Sporting CP llevan 2,8 goles de media (últimos 8).\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con el pick de hoy familia 🔥\n\n⭐ Bayern München – Slavia Praha · 21:00\n\n🍀 Tom Bischof (Bayern): 2+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635615|Total - Home|Over 1.5"
+      "1635633|Home Player Shots|Tom Bischof - 2"
     ],
     "cuotas": [
-      1.4
+      1.62
     ]
+  },
+  {
+    "id": "2026-12-08-combi-partido-1635744",
+    "fecha": "2026-12-08T18:10",
+    "texto": "Os dejo la combi del Viking – Feyenoord ⭐🔥\n\n🍀 Gianni Stensness comete 1+ faltas\n🍀 Thijs Kraaijeveld comete 1+ faltas\n🍀 Viking o empate\n🍀 Feyenoord hace más tiros\n\n📈 Cuota @5,21 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635744|Player Fouls Committed|Gianni Stensness - 1",
+      "1635744|Player Fouls Committed|Thijs Kraaijeveld - 1",
+      "1635744|Double Chance|Home/Draw",
+      "1635744|Shots.1x2|Away"
+    ],
+    "cuotas": [
+      1.36,
+      1.5,
+      1.44,
+      1.67
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Viking",
+      "visitante": "Feyenoord",
+      "id_l": 759,
+      "id_v": 209,
+      "logo_l": "https://media.api-sports.io/football/teams/759.png",
+      "logo_v": "https://media.api-sports.io/football/teams/209.png",
+      "fecha": "2026-12-08T18:45",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 5.21,
+    "cuota_calculada": true
   },
   {
     "id": "2026-12-09-ganadores-champions",
@@ -24291,8 +24703,8 @@
     "cuotas": [
       1.62,
       2.25,
-      1.91,
-      2.3,
+      1.95,
+      2.25,
       1.5,
       1.73
     ],
@@ -24355,12 +24767,12 @@
   {
     "id": "2026-12-09-pick-seguro",
     "fecha": "2026-12-09T10:30",
-    "texto": "Este lo tenemos claro 🔥\n\n⭐ Arsenal – Real Madrid · 21:00\n\n🍀 Federico Valverde (Real Madrid): 1+ tiros @1,50\n🧠 Stake 4/10\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n⭐ Slovan Bratislava – Shakhtar Donetsk · 18:45\n\n🍀 Valeriy Bondar (Shakhtar Donetsk) comete 1+ faltas @1,50\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635610|Away Player Shots|Federico Valverde - 1"
+      "1635732|Player Fouls Committed|Valeriy Bondar - 1"
     ],
     "cuotas": [
       1.5
@@ -24369,44 +24781,44 @@
   {
     "id": "2026-12-09-pick-seguro-3",
     "fecha": "2026-12-09T12:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n\n⭐ Slovan Bratislava – Shakhtar Donetsk · 18:45\n\n🍀 Andraz Sporar (Slovan Bratislava): 2+ tiros @1,40\n🧠 Stake 4/10\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Este lo tenemos claro 🔥\n\n⭐ PSV Eindhoven – Atletico Madrid · 21:00\n\n🍀 Giuliano Simeone (Atlético) comete 1+ faltas @1,50\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635732|Home Player Shots|Andraz Sporar - 2"
+      "1635706|Player Fouls Committed|Giuliano Simeone - 1"
     ],
     "cuotas": [
-      1.4
+      1.5
     ]
   },
   {
     "id": "2026-12-09-pick-seguro-4",
     "fecha": "2026-12-09T13:30",
-    "texto": "Este lo tenemos claro 🔥\n\n⭐ Arsenal – Real Madrid · 21:00\n\n🍀 Kylian Mbappe: 4+ remates @1,44\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 6 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 4,98 por 90 minutos.\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con el pick de hoy familia 🔥\n\n⭐ Borussia Dortmund – Inter · 21:00\n\n🍀 Felix Nmecha (Dortmund): 2+ tiros @1,62\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635610|Away Player Shots|Kylian Mbappe - 4"
+      "1635650|Home Player Shots|Felix Nmecha - 2"
     ],
     "cuotas": [
-      1.44
+      1.62
     ]
   },
   {
     "id": "2026-12-09-combi-tres",
     "fecha": "2026-12-09T13:30",
-    "texto": "Vamos con la combi del miércoles familia 🔥\n\n🇸🇰 Slovan Bratislava marca\n🇪🇸 Vinicius Jr. (Real Madrid): 3+ tiros\n\n📈 Cuota @2,75\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con la combi del miércoles familia 🔥\n\n🇫🇷 Florian Thauvin (Lens) comete 1+ faltas\n🇪🇸 Vinicius Jr. (Real Madrid): 3+ tiros\n\n📈 Cuota @3,50\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635732|Total - Home|Over 0.5",
+      "1635680|Player Fouls Committed|Florian Thauvin - 1",
       "1635610|Away Player Shots|Vinicius Jr. - 3"
     ],
     "cuotas": [
-      1.44,
+      1.83,
       1.91
     ],
     "solo_redes": true
@@ -24414,30 +24826,146 @@
   {
     "id": "2026-12-09-pick-seguro-5",
     "fecha": "2026-12-09T15:00",
-    "texto": "Este lo tenemos claro 🔥\n\n⭐ PSV Eindhoven – Atletico Madrid · 21:00\n\n🍀 Kodai Sano: 1+ remate @1,57\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,36 por 90 minutos.\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n⭐ Liverpool – FC Porto · 21:00\n\n🍀 Virgil van Dijk (Liverpool): 1+ tiros @1,57\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635706|Home Player Shots|Kodai Sano - 1"
+      "1635687|Home Player Shots|Virgil van Dijk - 1"
     ],
     "cuotas": [
       1.57
     ]
   },
   {
-    "id": "2026-12-09-pick-seguro-2",
-    "fecha": "2026-12-09T18:00",
-    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Pensada con calma, sin prisas\n\n⭐ Borussia Dortmund – Inter · 21:00\n\n🍀 Nicolo Barella (Inter): 1+ tiros @1,33\n🧠 Stake 4/10\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "id": "2026-12-09-pick-seguro-6",
+    "fecha": "2026-12-09T16:30",
+    "texto": "Os dejo el pick, familia 👇\n\n⭐ Lens – Bodo/Glimt · 21:00\n\n🍀 Saud Abdulhamid (Lens) comete 1+ faltas @1,40\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635650|Away Player Shots|Nicolo Barella - 1"
+      "1635680|Player Fouls Committed|Saud Abdulhamid - 1"
     ],
     "cuotas": [
-      1.33
+      1.4
     ]
+  },
+  {
+    "id": "2026-12-09-pick-seguro-2",
+    "fecha": "2026-12-09T18:00",
+    "texto": "Este lo tenemos claro 🔥\n🧠 Pensada con calma, sin prisas\n\n⭐ Arsenal – Real Madrid · 21:00\n\n🍀 Jude Bellingham (Real Madrid): 2+ tiros @1,53\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635610|Away Player Shots|Jude Bellingham - 2"
+    ],
+    "cuotas": [
+      1.53
+    ]
+  },
+  {
+    "id": "2026-12-09-combi-partido-1635637",
+    "fecha": "2026-12-09T18:10",
+    "texto": "Os dejo la combi del Real Betis – Como ⭐🔥\n🎲 De las locas: stake bajito 🤏\n\n🍀 Abdessamad Ezzalzouli comete 1+ faltas\n🍀 Pablo Fornals: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Como o empate\n\n📈 Cuota @5,24 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635637|Player Fouls Committed|Abdessamad Ezzalzouli - 1",
+      "1635637|Home Player Shots|Pablo Fornals - 1",
+      "1635637|Goals Over/Under - Second Half|Over 1.5",
+      "1635637|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.44,
+      1.3,
+      1.73,
+      1.44
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Real Betis",
+      "visitante": "Como",
+      "id_l": 543,
+      "id_v": 895,
+      "logo_l": "https://media.api-sports.io/football/teams/543.png",
+      "logo_v": "https://media.api-sports.io/football/teams/895.png",
+      "fecha": "2026-12-09T18:45",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 5.24,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-09-combi-partido-1635732",
+    "fecha": "2026-12-09T18:10",
+    "texto": "Os dejo la combi del Slovan Bratislava – Shakhtar Donetsk ⭐🔥\n🎲 De las locas: stake bajito 🤏\n\n🍀 Valeriy Bondar comete 1+ faltas\n🍀 Oleg Ocheretko comete 1+ faltas\n🍀 Andraz Sporar: 2+ tiros\n🍀 Slovan Bratislava marca\n\n📈 Cuota @3,57 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635732|Player Fouls Committed|Valeriy Bondar - 1",
+      "1635732|Player Fouls Committed|Oleg Ocheretko - 1",
+      "1635732|Home Player Shots|Andraz Sporar - 2",
+      "1635732|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.5,
+      1.33,
+      1.33,
+      1.44
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Slovan Bratislava",
+      "visitante": "Shakhtar Donetsk",
+      "id_l": 656,
+      "id_v": 550,
+      "logo_l": "https://media.api-sports.io/football/teams/656.png",
+      "logo_v": "https://media.api-sports.io/football/teams/550.png",
+      "fecha": "2026-12-09T18:45",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 3.57,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-09-combi-partido-1635680",
+    "fecha": "2026-12-09T20:25",
+    "texto": "Os dejo la combi del Lens – Bodo/Glimt ⭐🔥\n🎲 De las locas: stake bajito 🤏\n\n🍀 Florian Thauvin comete 1+ faltas\n🍀 Saud Abdulhamid comete 1+ faltas\n🍀 Lens hace más tiros a puerta\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @7,40 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635680|Player Fouls Committed|Florian Thauvin - 1",
+      "1635680|Player Fouls Committed|Saud Abdulhamid - 1",
+      "1635680|ShotOnTarget 1x2|Home",
+      "1635680|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.83,
+      1.4,
+      1.73,
+      1.57
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Lens",
+      "visitante": "Bodo/Glimt",
+      "id_l": 116,
+      "id_v": 327,
+      "logo_l": "https://media.api-sports.io/football/teams/116.png",
+      "logo_v": "https://media.api-sports.io/football/teams/327.png",
+      "fecha": "2026-12-09T21:00",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 7.4,
+    "cuota_calculada": true
   },
   {
     "id": "2026-12-10-ganadores-europa",
@@ -24745,7 +25273,7 @@
   {
     "id": "2026-12-10-pick-seguro",
     "fecha": "2026-12-10T10:30",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🟠 AC Milan – Sunderland · 21:00\n\n🍀 Trai Hume (Sunderland): 1+ tiros @1,57\n🧠 Stake 4/10\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🟠 AC Milan – Sunderland · 21:00\n\n🍀 Trai Hume (Sunderland): 1+ tiros @1,57\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24794,7 +25322,7 @@
   {
     "id": "2026-12-10-pick-seguro-3",
     "fecha": "2026-12-10T12:30",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🟠 AZ Alkmaar – Sturm Graz · 18:45\n\n🍀 Luca Weinhandl (Sturm Graz): 1+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🟠 AZ Alkmaar – Sturm Graz · 18:45\n\n🍀 Luca Weinhandl (Sturm Graz): 1+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24808,7 +25336,7 @@
   {
     "id": "2026-12-10-pick-seguro-4",
     "fecha": "2026-12-10T13:30",
-    "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n🟠 Ararat-Armenia – NEC Nijmegen · 18:45\n\n🍀 Artur Serobyan (Ararat-Armenia): 2+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n🟠 Ararat-Armenia – NEC Nijmegen · 18:45\n\n🍀 Artur Serobyan (Ararat-Armenia): 2+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24839,7 +25367,7 @@
   {
     "id": "2026-12-10-pick-seguro-5",
     "fecha": "2026-12-10T15:00",
-    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🟠 Bournemouth – Plzen · 21:00\n\n🍀 Amar Memic (Plzen): 1+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con el pick de hoy familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🟠 Bournemouth – Plzen · 21:00\n\n🍀 Amar Memic (Plzen): 1+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24853,7 +25381,7 @@
   {
     "id": "2026-12-10-lista-europa-2",
     "fecha": "2026-12-10T15:00",
-    "texto": "🏆⚽ COPAS EUROPEAS · 11 PICKS PARA HOY 🍀 (2/3)\n🎲 De las locas: stake bajito 🤏\n\n🇦🇲 Ararat-Armenia marca\n🇮🇱 Hapoel Beer Sheva marca\n🇫🇮 KuPS marca\n🇬🇮 Lincoln Red Imps FC marca\n🇩🇰 FC Copenhagen marca 2 o más\n🇫🇷 Rennes marca 2 o más\n🇫🇷 Mahamadou Nagida (Rennes): 1+ tiros\n🇦🇹 Jon Stankovic (Sturm Graz): 1+ tiros\n🇦🇹 Luca Weinhandl (Sturm Graz): 1+ tiros\n🇦🇲 Artur Serobyan (Ararat-Armenia): 2+ tiros\n🇭🇺 Kristoffer Zachariassen (Ferencvarosi TC): 2+ tiros\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
+    "texto": "🏆⚽ COPAS EUROPEAS · 12 PICKS PARA HOY 🍀 (2/3)\n🎲 De las locas: stake bajito 🤏\n\n🇦🇲 Ararat-Armenia marca\n🇮🇱 Hapoel Beer Sheva marca\n🇫🇮 KuPS marca\n🇬🇮 Lincoln Red Imps FC marca\n🇩🇰 FC Copenhagen marca 2 o más\n🇫🇷 Mahamadou Nagida (Rennes): 1+ tiros\n🇫🇷 Rennes marca 2 o más\n🇦🇹 Jon Stankovic (Sturm Graz): 1+ tiros\n🇦🇹 Luca Weinhandl (Sturm Graz): 1+ tiros\n🇭🇺 Kristoffer Zachariassen (Ferencvarosi TC): 2+ tiros\n🇸🇮 Celje marca\n🇮🇹 AC Milan gana una parte\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24863,12 +25391,13 @@
       "1636441|Total - Home|Over 0.5",
       "1636443|Total - Home|Over 0.5",
       "1636407|Total - Home|Over 1.5",
-      "1636323|Total - Home|Over 1.5",
       "1636323|Home Player Shots|Mahamadou Nagida - 1",
+      "1636323|Total - Home|Over 1.5",
       "1636221|Away Player Shots|Jon Stankovic - 1",
       "1636221|Away Player Shots|Luca Weinhandl - 1",
-      "1636216|Home Player Shots|Artur Serobyan - 2",
-      "1636281|Away Player Shots|Kristoffer Zachariassen - 2"
+      "1636281|Away Player Shots|Kristoffer Zachariassen - 2",
+      "1636240|Total - Home|Over 0.5",
+      "1636209|To Win Either Half|Home"
     ],
     "cuotas": [
       1.44,
@@ -24876,11 +25405,12 @@
       1.44,
       1.62,
       1.67,
+      1.53,
       1.67,
       1.53,
+      1.62,
+      1.4,
       1.53,
-      1.62,
-      1.62,
       1.4
     ],
     "solo_redes": true
@@ -24888,7 +25418,7 @@
   {
     "id": "2026-12-10-pick-seguro-6",
     "fecha": "2026-12-10T16:30",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🟠 Lech Poznan – Ferencvarosi TC · 21:00\n\n🍀 Michal Gurgul (Lech Poznan): 1+ tiros @1,57\n🧠 Stake 4/10\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n🟠 Lech Poznan – Ferencvarosi TC · 21:00\n\n🍀 Michal Gurgul (Lech Poznan): 1+ tiros @1,57\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24902,11 +25432,12 @@
   {
     "id": "2026-12-10-lista-europa-3",
     "fecha": "2026-12-10T17:30",
-    "texto": "🏆⚽ COPAS EUROPEAS · 13 PICKS PARA HOY 🍀 (3/3)\n🎲 De las locas: stake bajito 🤏\n\n🇭🇷 Dion Beljo (Dinamo Zagreb): 2+ tiros\n🇱🇻 Riga marca\n🇳🇴 Brann marca\n🇬🇪 FC Iberia 1999 marca\n🇵🇱 Jagiellonia marca\n🇦🇲 Ararat-Armenia marca\n🇮🇱 Hapoel Beer Sheva marca\n🇫🇮 KuPS marca\n🇬🇮 Lincoln Red Imps FC marca\n🇮🇹 Gana el AC Milan\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Trai Hume (Sunderland): 1+ tiros\n🇵🇱 Michal Gurgul (Lech Poznan): 1+ tiros\n🇭🇺 Mariano Gomez (Ferencvarosi TC): 1+ tiros\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
+    "texto": "🏆⚽ COPAS EUROPEAS · 13 PICKS PARA HOY 🍀 (3/3)\n🎲 De las locas: stake bajito 🤏\n\n🇦🇲 Artur Serobyan (Ararat-Armenia): 2+ tiros\n🇭🇷 Dion Beljo (Dinamo Zagreb): 2+ tiros\n🇱🇻 Riga marca\n🇳🇴 Brann marca\n🇬🇪 FC Iberia 1999 marca\n🇵🇱 Jagiellonia marca\n🇦🇲 Ararat-Armenia marca\n🇮🇱 Hapoel Beer Sheva marca\n🇫🇮 KuPS marca\n🇮🇹 Gana el AC Milan\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Trai Hume (Sunderland): 1+ tiros\n🇵🇱 Michal Gurgul (Lech Poznan): 1+ tiros\n🇭🇺 Mariano Gomez (Ferencvarosi TC): 1+ tiros\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
+      "1636216|Home Player Shots|Artur Serobyan - 2",
       "1636323|Away Player Shots|Dion Beljo - 2",
       "1636467|Total - Home|Over 0.5",
       "1636391|Total - Home|Over 0.5",
@@ -24915,13 +25446,13 @@
       "1636216|Total - Home|Over 0.5",
       "1636263|Total - Home|Over 0.5",
       "1636441|Total - Home|Over 0.5",
-      "1636443|Total - Home|Over 0.5",
       "1636209|Match Winner|Home",
       "1636209|Away Player Shots|Trai Hume - 1",
       "1636281|Home Player Shots|Michal Gurgul - 1",
       "1636281|Away Player Shots|Mariano Gomez - 1"
     ],
     "cuotas": [
+      1.62,
       1.3,
       1.4,
       1.36,
@@ -24930,7 +25461,6 @@
       1.44,
       1.62,
       1.44,
-      1.62,
       1.7,
       1.57,
       1.57,
@@ -24941,7 +25471,7 @@
   {
     "id": "2026-12-10-pick-seguro-2",
     "fecha": "2026-12-10T18:00",
-    "texto": "Vamos con otro pick 🍀\n\n🟢 Aarhus – Twente · 21:00\n\n🍀 Aarhus marca @1,36\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Aarhus llevan 2,9 goles de media (últimos 8).\n👨‍💻 Los partidos del Twente llevan 3,8 goles de media (últimos 8).\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n\n🟢 Aarhus – Twente · 21:00\n\n🍀 Aarhus marca @1,36\n🧠 Stake 3/10\n\n👨‍💻 El Aarhus ha marcado en 7 de sus últimos 10.\n👨‍💻 El Twente ha encajado en 7 de sus últimos 10.\n👨‍💻 Los partidos del Aarhus llevan 2,9 goles de media (últimos 8).\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25082,7 +25612,7 @@
   {
     "id": "2026-12-11-pick-seguro",
     "fecha": "2026-12-11T10:30",
-    "texto": "Vamos con otro pick 🍀\n\n🇫🇷 Auxerre – Toulouse · 20:45\n\n🍀 Auxerre marca @1,40\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Auxerre llevan 3,0 goles de media (últimos 8).\n👨‍💻 Los partidos del Toulouse llevan 2,8 goles de media (últimos 8).\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n\n🇫🇷 Auxerre – Toulouse · 20:45\n\n🍀 Auxerre marca @1,40\n🧠 Stake 3/10\n\n👨‍💻 El Auxerre ha marcado en 8 de sus últimos 10.\n👨‍💻 El Toulouse ha encajado en 8 de sus últimos 10.\n👨‍💻 Los partidos del Auxerre llevan 3,0 goles de media (últimos 8).\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25208,7 +25738,7 @@
   {
     "id": "2026-12-12-pick-seguro",
     "fecha": "2026-12-12T10:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇩🇪 Borussia Mönchengladbach – Eintracht Frankfurt · 18:30\n\n🍀 Fares Chaibi (Eintracht Frankfurt): 2+ tiros @1,53\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇩🇪 Borussia Mönchengladbach – Eintracht Frankfurt · 18:30\n\n🍀 Fares Chaibi (Eintracht Frankfurt): 2+ tiros @1,53\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25222,7 +25752,7 @@
   {
     "id": "2026-12-12-pick-seguro-3",
     "fecha": "2026-12-12T12:30",
-    "texto": "Vamos con otro pick 🍀\n\n🇩🇪 SC Paderborn 07 – SV Elversberg · 15:30\n\n🍀 Santiago Castaneda (SC Paderborn 07): 1+ tiros @1,53\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n\n🇩🇪 SC Paderborn 07 – SV Elversberg · 15:30\n\n🍀 Santiago Castaneda (SC Paderborn 07): 1+ tiros @1,53\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25236,7 +25766,7 @@
   {
     "id": "2026-12-12-pick-seguro-4",
     "fecha": "2026-12-12T13:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇫🇷 Stade Brestois 29 – Estac Troyes · 20:45\n\n🍀 Antoine Mille (Estac Troyes): 1+ tiros @1,57\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇫🇷 Stade Brestois 29 – Estac Troyes · 20:45\n\n🍀 Antoine Mille (Estac Troyes): 1+ tiros @1,57\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25618,7 +26148,7 @@
   {
     "id": "2026-12-13-pick-seguro",
     "fecha": "2026-12-13T10:30",
-    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🇪🇸 Malaga – Barcelona · 17:00\n\n🍀 Malaga marca @1,57\n\n👨‍💻 Los partidos del Malaga llevan 3,5 goles de media (últimos 8).\n👨‍💻 Los partidos del Barcelona llevan 4,6 goles de media (últimos 8).\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🇪🇸 Malaga – Barcelona · 17:00\n\n🍀 Malaga marca @1,57\n\n👨‍💻 El Malaga ha marcado en 8 de sus últimos 10.\n👨‍💻 El Barcelona ha encajado en 9 de sus últimos 10.\n👨‍💻 Los partidos del Malaga llevan 3,5 goles de media (últimos 8).\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25632,7 +26162,7 @@
   {
     "id": "2026-12-13-pick-seguro-3",
     "fecha": "2026-12-13T12:30",
-    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n🇪🇸 Deportivo La Coruna – Athletic Club · 17:00\n\n🍀 Deportivo La Coruna marca @1,36\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Deportivo La Coruna llevan 3,1 goles de media (últimos 8).\n👨‍💻 Los partidos del Athletic Club llevan 3,5 goles de media (últimos 8).\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n🇪🇸 Deportivo La Coruna – Athletic Club · 17:00\n\n🍀 Deportivo La Coruna marca @1,36\n🧠 Stake 3/10\n\n👨‍💻 El Deportivo La Coruna ha marcado en 8 de sus últimos 10.\n👨‍💻 El Athletic Club ha encajado en 7 de sus últimos 10.\n👨‍💻 Los partidos del Deportivo La Coruna llevan 3,1 goles de media (últimos 8).\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25646,15 +26176,15 @@
   {
     "id": "2026-12-13-pick-seguro-4",
     "fecha": "2026-12-13T13:30",
-    "texto": "Este lo tenemos claro 🔥\n📈 De las que hemos estudiado bien\n\n🇮🇹 Parma – Fiorentina · 18:00\n\n🍀 Parma marca @1,44\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Parma llevan 3,0 goles de media (últimos 8).\n👨‍💻 Los partidos del Fiorentina llevan 3,5 goles de media (últimos 8).\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Sunderland – Nottingham Forest · 15:00\n\n🍀 Sunderland marca @1,40\n\n👨‍💻 El Sunderland ha marcado en 6 de sus últimos 10.\n👨‍💻 El Nottingham Forest ha encajado en 9 de sus últimos 10.\n👨‍💻 Los partidos del Sunderland llevan 1,9 goles de media (últimos 8).\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550235|Total - Home|Over 0.5"
+      "1557516|Total - Home|Over 0.5"
     ],
     "cuotas": [
-      1.44
+      1.4
     ]
   },
   {
@@ -25677,7 +26207,7 @@
   {
     "id": "2026-12-13-pick-seguro-5",
     "fecha": "2026-12-13T15:00",
-    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🇪🇸 Malaga – Barcelona · 17:00\n\n🍀 Malaga hace más de 2,5 córners @1,67\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🇪🇸 Malaga – Barcelona · 17:00\n\n🍀 Malaga hace más de 2,5 córners @1,67\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25691,7 +26221,7 @@
   {
     "id": "2026-12-13-pick-seguro-2",
     "fecha": "2026-12-13T18:00",
-    "texto": "Vamos con otro pick 🍀\n\n🇩🇪 Werder Bremen – Bayer Leverkusen · 19:30\n\n🍀 Jarell Quansah (Leverkusen): 1+ tiros @1,57\n\n📊 Historial: 31 de 52 en verde · -7 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n\n🇩🇪 Werder Bremen – Bayer Leverkusen · 19:30\n\n🍀 Jarell Quansah (Leverkusen): 1+ tiros @1,57\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25701,356 +26231,5 @@
     "cuotas": [
       1.57
     ]
-  },
-  {
-    "id": "2026-12-07-loca-th-0900-x100",
-    "fecha": "2026-12-07T09:00",
-    "texto": "💰🚀 LA CENTENARIA x118 💰🚀\n\n🇷🇴 Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara 16:00\n👑 Corvinul Hunedoara gana una parte\n🇪🇸 Burgos–Cadiz 16:15\n🚩 +9 córners · ↔️ Ambos marcan\n🇮🇹 Venezia–Sassuolo 18:30\n🦵 Kike Perez comete 2+ faltas\n🇪🇸 Cordoba–Las Palmas 18:30\n🧱 Las Palmas o empate\n🇷🇴 Dinamo Bucuresti–Oţelul 19:00\n↔️ Ambos marcan\n🇵🇹 União de Leiria–Chaves 19:00\n🧱 Chaves o empate\n🇵🇹 Alverca–Moreirense 21:15\n↔️ Ambos marcan\n\n🎯 CUOTA 118 aprox. 💎 10€ → 1.176€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
-    "sel": [
-      "1565325|To Win Either Half|Away",
-      "1570048|Corners Over Under|Over 9",
-      "1570048|Both Teams Score|Yes",
-      "1550226|Player Fouls Committed|Kike Perez - 2",
-      "1570052|Double Chance|Draw/Away",
-      "1565321|Both Teams Score|Yes",
-      "1576551|Double Chance|Draw/Away",
-      "1575554|Both Teams Score|Yes"
-    ],
-    "cuotas": [
-      1.67,
-      1.82,
-      1.83,
-      1.67,
-      2.0,
-      1.83,
-      1.83,
-      1.91
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 118.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-07-loca-th-1000-x50",
-    "fecha": "2026-12-07T10:00",
-    "texto": "🧨 LA DE x47,64 🧨\n\n🇪🇸 Burgos–Cadiz 16:15\n💪 Burgos gana una parte · 🥅 Cadiz marca\n🇮🇹 Venezia–Sassuolo 18:30\n🦵 Kike Perez comete 2+ faltas\n🇷🇴 Dinamo Bucuresti–Oţelul 19:00\n🥅 Oţelul marca · 💣 +1,5 goles en la 2ª parte del Dinamo Bucuresti–Oţelul\n🇵🇹 União de Leiria–Chaves 19:00\n🚩 +9 córners\n🇮🇹 Fiorentina–Cagliari 20:45\n🥅 Cagliari marca\n🇵🇹 Alverca–Moreirense 21:15\n💪 Alverca gana una parte\n\n🎯 CUOTA 47,64 aprox. 💎 10€ → 476€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1570048|To Win Either Half|Home",
-      "1570048|Total - Away|Over 0.5",
-      "1550226|Player Fouls Committed|Kike Perez - 2",
-      "1565321|Total - Away|Over 0.5",
-      "1565321|Goals Over/Under - Second Half|Over 1.5",
-      "1576551|Corners Over Under|Over 9",
-      "1550219|Total - Away|Over 0.5",
-      "1575554|To Win Either Half|Home"
-    ],
-    "cuotas": [
-      1.53,
-      1.53,
-      1.67,
-      1.62,
-      1.91,
-      1.82,
-      1.5,
-      1.5
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 47.64,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-07-loca-th-1200-escudos",
-    "fecha": "2026-12-07T12:00",
-    "texto": "⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡\n\n⭐ Sepsi OSK Sfantu Gheorghe vs Corvinul Hunedoara · 16:00\n\n✅ 👑 Corvinul Hunedoara gana una parte\n✅ 📈 +1,5 goles en la 2ª parte del Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara\n✅ 💥 Corvinul Hunedoara marca 2+\n\n🎯 CUOTA 3,89 aprox. 💎 10€ → 38,90€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1565325|To Win Either Half|Away",
-      "1565325|Goals Over/Under - Second Half|Over 1.5",
-      "1565325|Total - Away|Over 1.5"
-    ],
-    "cuotas": [
-      1.67,
-      2.1,
-      2.2
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Sepsi OSK Sfantu Gheorghe",
-      "visitante": "Corvinul Hunedoara",
-      "id_l": 2585,
-      "id_v": 20034,
-      "logo_l": "https://media.api-sports.io/football/teams/2585.png",
-      "logo_v": "https://media.api-sports.io/football/teams/20034.png",
-      "fecha": "2026-12-07T16:00",
-      "liga": "Liga I"
-    },
-    "cuota_total": 3.89,
-    "cuota_calculada": true,
-    "cuota_bet365": 3.89,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-07-loca-th-1300-tapados",
-    "fecha": "2026-12-07T13:00",
-    "texto": "🕵️ LA DE LOS TAPADOS 🕵️\n\nHoy vamos con los que nadie ve 👀\n\n🇪🇸 Burgos – Cadiz ➜ 🛡️ Cadiz o empate @1,91\n🇪🇸 Cordoba – Las Palmas ➜ 🛡️ Las Palmas o empate @2,00\n🇵🇹 União de Leiria – Chaves ➜ 🛡️ Chaves o empate @1,83\n🇵🇹 Alverca – Moreirense ➜ 🛡️ Moreirense o empate @1,91\n\n🎯 CUOTA 13,35 💎 · 10€ → 134€\n\n🤫 Si sale esta, nos retiramos 🤫",
-    "sel": [
-      "1570048|Double Chance|Draw/Away",
-      "1570052|Double Chance|Draw/Away",
-      "1576551|Double Chance|Draw/Away",
-      "1575554|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      1.91,
-      2.0,
-      1.83,
-      1.91
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 13.35,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true,
-    "ganadores_img": {
-      "titulo": "LA DE LOS TAPADOS",
-      "liga": null,
-      "filas": [
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/724.png",
-          "nombre": "Cadiz",
-          "pick": "O EMPATE",
-          "seleccion": false
-        },
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/534.png",
-          "nombre": "Las Palmas",
-          "pick": "O EMPATE",
-          "seleccion": false
-        },
-        {
-          "pais": "Portugal",
-          "bandera": "🇵🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/223.png",
-          "nombre": "Chaves",
-          "pick": "O EMPATE",
-          "seleccion": false
-        },
-        {
-          "pais": "Portugal",
-          "bandera": "🇵🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/215.png",
-          "nombre": "Moreirense",
-          "pick": "O EMPATE",
-          "seleccion": false
-        }
-      ],
-      "lema": null
-    }
-  },
-  {
-    "id": "2026-12-07-loca-th-1400-reto",
-    "fecha": "2026-12-07T14:00",
-    "texto": "💶 RETO: DE 1€ A 49,66€ 💶\n\n🇷🇴 Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara 16:00\n✅ 🔥 +1,5 goles en la 2ª parte del Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara\n🇪🇸 Burgos–Cadiz 16:15\n✅ 🥇 Cadiz gana una parte\n🇪🇸 Cordoba–Las Palmas 18:30\n✅ 🧱 Las Palmas o empate\n🇮🇹 Fiorentina–Cagliari 20:45\n✅ 🧱 Cagliari o empate\n🇵🇹 Alverca–Moreirense 21:15\n✅ 🔥 +1,5 goles en la 2ª parte del Alverca–Moreirense\n\n🎯 CUOTA 49,66 💎 1€ → 49,66€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1565325|Goals Over/Under - Second Half|Over 1.5",
-      "1570048|To Win Either Half|Away",
-      "1570052|Double Chance|Draw/Away",
-      "1550219|Double Chance|Draw/Away",
-      "1575554|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      2.1,
-      2.5,
-      2.0,
-      2.15,
-      2.2
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 49.66,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-07-loca-th-1700-escudos",
-    "fecha": "2026-12-07T17:00",
-    "texto": "⚡ COMBI ALVERCA – MOREIRENSE ⚡\n\n⭐ Alverca vs Moreirense · 21:15\n\n👑 Alverca gana una parte\n🚀 Moreirense marca\n💣 +1,5 goles en la 2ª parte del Alverca–Moreirense\n\n🎯 CUOTA 4,31 aprox. 💎 10€ → 43,10€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1575554|To Win Either Half|Home",
-      "1575554|Total - Away|Over 0.5",
-      "1575554|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.5,
-      1.53,
-      2.2
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Alverca",
-      "visitante": "Moreirense",
-      "id_l": 4724,
-      "id_v": 215,
-      "logo_l": "https://media.api-sports.io/football/teams/4724.png",
-      "logo_v": "https://media.api-sports.io/football/teams/215.png",
-      "fecha": "2026-12-07T21:15",
-      "liga": "Primeira Liga"
-    },
-    "cuota_total": 4.31,
-    "cuota_calculada": true,
-    "cuota_bet365": 4.31,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-07-loca-th-1800-x100",
-    "fecha": "2026-12-07T18:00",
-    "texto": "🤑💸 LA CENTENARIA x99,47 🤑💸\n\n🇮🇹 Venezia–Sassuolo 18:30\n🔥 +1,5 goles en la 2ª parte del Venezia–Sassuolo\n🇪🇸 Cordoba–Las Palmas 18:30\n🔥 +1,5 goles en la 2ª parte del Cordoba–Las Palmas\n🇷🇴 Dinamo Bucuresti–Oţelul 19:00\n⚽ Ambos marcan\n🇵🇹 União de Leiria–Chaves 19:00\n⚽ Ambos marcan\n🇪🇸 Sevilla–Malaga 21:00\n⚽ Ambos marcan · 🔥 +1,5 goles en la 2ª parte del Sevilla–Malaga\n🇵🇹 Alverca–Moreirense 21:15\n🌀 +9 córners · 🤝 Moreirense o empate\n\n🎯 CUOTA 99,47 aprox. 💎 10€ → 995€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1550226|Goals Over/Under - Second Half|Over 1.5",
-      "1570052|Goals Over/Under - Second Half|Over 1.5",
-      "1565321|Both Teams Score|Yes",
-      "1576551|Both Teams Score|Yes",
-      "1570481|Both Teams Score|Yes",
-      "1570481|Goals Over/Under - Second Half|Over 1.5",
-      "1575554|Corners Over Under|Over 9",
-      "1575554|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      1.91,
-      1.67,
-      1.83,
-      1.67,
-      2.0,
-      2.0,
-      1.9,
-      1.91
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 99.47,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-07-loca-th-1900-x50",
-    "fecha": "2026-12-07T19:00",
-    "texto": "🎰 LA DE x20,53 🎰\n\n🇮🇹 Fiorentina–Cagliari 20:45\n💥 Cagliari marca · 🥇 Cagliari gana una parte\n🇪🇸 Sevilla–Malaga 21:00\n💥 Malaga marca · ⏱️ +1,5 goles en la 2ª parte del Sevilla–Malaga\n🇵🇹 Alverca–Moreirense 21:15\n🥇 Alverca gana una parte · 💥 Moreirense marca\n\n🎯 CUOTA 20,53 aprox. 💎 10€ → 205€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1550219|Total - Away|Over 0.5",
-      "1550219|To Win Either Half|Away",
-      "1570481|Total - Away|Over 0.5",
-      "1570481|Goals Over/Under - Second Half|Over 1.5",
-      "1575554|To Win Either Half|Home",
-      "1575554|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.5,
-      2.62,
-      1.73,
-      2.0,
-      1.5,
-      1.53
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 20.53,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
-  },
-  {
-    "id": "2026-12-07-loca-th-2000-tapados",
-    "fecha": "2026-12-07T20:00",
-    "texto": "🃏 LA DE LOS TAPADOS 🃏\n\nHoy vamos con los que nadie ve 👀\n\n🇮🇹 Fiorentina – Cagliari ➜ ✅ 🛡️ Cagliari o empate @2,15\n🇪🇸 Sevilla – Malaga ➜ ✅ 🛡️ Malaga o empate @2,75\n🇵🇹 Alverca – Moreirense ➜ ✅ 🛡️ Moreirense o empate @1,91\n\n🎯 CUOTA 11,29 💎 · 10€ → 113€\n\n🤫 Si sale esta, nos retiramos 🤫",
-    "sel": [
-      "1550219|Double Chance|Draw/Away",
-      "1570481|Double Chance|Draw/Away",
-      "1575554|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      2.15,
-      2.75,
-      1.91
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 11.29,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "ganadores_img": {
-      "titulo": "LA DE LOS TAPADOS",
-      "liga": null,
-      "filas": [
-        {
-          "pais": "Italy",
-          "bandera": "🇮🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/490.png",
-          "nombre": "Cagliari",
-          "pick": "O EMPATE",
-          "seleccion": false
-        },
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/535.png",
-          "nombre": "Malaga",
-          "pick": "O EMPATE",
-          "seleccion": false
-        },
-        {
-          "pais": "Portugal",
-          "bandera": "🇵🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/215.png",
-          "nombre": "Moreirense",
-          "pick": "O EMPATE",
-          "seleccion": false
-        }
-      ],
-      "lema": null
-    }
   }
 ]

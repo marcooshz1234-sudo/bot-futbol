@@ -1,7 +1,7 @@
 # Real Betis – Racing Santander
 **LaLiga** · Regular Season - 16 · 13/12/2026 17:00 (hora España) · Estadio de La Cartuja
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 04:03._
 
 ## Cuotas Bet365
 _Actualizadas: 06/12 21:30_
@@ -61,53 +61,53 @@ _Actualizadas: 06/12 21:30_
 ## Estadísticas de equipo
 | | Real Betis (total) | Real Betis en casa | Racing Santander (total) | Racing Santander fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 9 | 17 | 9 |
-| Forma (últimos 5) | VDVEV | DVVDV | DDVVV | DVVVD |
-| Balance | 14V 3E 4D | 7V 0E 2D | 7V 2E 8D | 3V 0E 6D |
-| Goles a favor / partido | 1,76 | 1,78 | 1,59 | 1,33 |
-| Goles en contra / partido | 1,24 | 1,22 | 2,24 | 2,56 |
-| Goles a favor 1ª parte | 0,71 | 0,67 | 0,76 | 0,33 |
-| Goles a favor 2ª parte | 1,05 | 1,11 | 0,82 | 1,00 |
-| Goles en contra 1ª parte | 0,38 | 0,22 | 1,29 | 1,44 |
-| Goles en contra 2ª parte | 0,86 | 1,00 | 0,94 | 1,11 |
-| Más de 1,5 goles | 67% | 44% | 94% | 89% |
-| Más de 2,5 goles | 48% | 44% | 82% | 67% |
-| Más de 3,5 goles | 33% | 33% | 53% | 56% |
-| Ambos marcan | 57% | 44% | 71% | 56% |
-| Portería a cero | 38% | 44% | 6% | 11% |
-| Se queda sin marcar | 10% | 11% | 24% | 33% |
-| xG a favor | 1,54 | 1,60 | 1,66 | 1,29 |
-| xG en contra | 1,59 | 1,56 | 2,16 | 2,70 |
-| Tiros / partido | 17,4 | 17,0 | 13,5 | 10,9 |
-| Tiros a puerta / partido | 6,3 | 6,7 | 5,3 | 4,4 |
+| Partidos analizados | 22 | 9 | 17 | 9 |
+| Forma (últimos 5) | VVDVE | DVVDV | DDVVV | DVVVD |
+| Balance | 15V 3E 4D | 7V 0E 2D | 7V 2E 8D | 3V 0E 6D |
+| Goles a favor / partido | 1,95 | 1,78 | 1,59 | 1,33 |
+| Goles en contra / partido | 1,41 | 1,22 | 2,24 | 2,56 |
+| Goles a favor 1ª parte | 0,73 | 0,67 | 0,76 | 0,33 |
+| Goles a favor 2ª parte | 1,23 | 1,11 | 0,82 | 1,00 |
+| Goles en contra 1ª parte | 0,45 | 0,22 | 1,29 | 1,44 |
+| Goles en contra 2ª parte | 0,95 | 1,00 | 0,94 | 1,11 |
+| Más de 1,5 goles | 68% | 44% | 94% | 89% |
+| Más de 2,5 goles | 50% | 44% | 82% | 67% |
+| Más de 3,5 goles | 36% | 33% | 53% | 56% |
+| Ambos marcan | 59% | 44% | 71% | 56% |
+| Portería a cero | 36% | 44% | 6% | 11% |
+| Se queda sin marcar | 9% | 11% | 24% | 33% |
+| xG a favor | 1,56 | 1,60 | 1,66 | 1,29 |
+| xG en contra | 1,68 | 1,56 | 2,16 | 2,70 |
+| Tiros / partido | 17,2 | 17,0 | 13,5 | 10,9 |
+| Tiros a puerta / partido | 6,4 | 6,7 | 5,3 | 4,4 |
 | Tiros recibidos | 13,9 | 12,4 | 17,5 | 18,6 |
-| Tiros a puerta recibidos | 4,7 | 4,8 | 6,1 | 6,7 |
-| Posesión media % | 54 | 52 | 49 | 50 |
-| Córners a favor | 5,5 | 5,8 | 5,1 | 3,9 |
-| Córners en contra | 4,8 | 4,1 | 8,3 | 8,6 |
+| Tiros a puerta recibidos | 4,8 | 4,8 | 6,1 | 6,7 |
+| Posesión media % | 53 | 52 | 49 | 50 |
+| Córners a favor | 5,4 | 5,8 | 5,1 | 3,9 |
+| Córners en contra | 5,0 | 4,1 | 8,3 | 8,6 |
 | Córners a favor 1ª parte | 2,8 | 3,3 | 2,3 | 1,7 |
-| Córners a favor 2ª parte | 2,4 | 2,4 | 2,8 | 2,1 |
-| Córners totales del partido | 10,3 | 9,9 | 13,4 | 12,4 |
+| Córners a favor 2ª parte | 2,3 | 2,4 | 2,8 | 2,1 |
+| Córners totales del partido | 10,4 | 9,9 | 13,4 | 12,4 |
 | Córners totales 1ª parte | 4,6 | 4,9 | 6,1 | 5,7 |
-| Córners totales 2ª parte | 5,3 | 5,0 | 7,3 | 6,7 |
-| Más de 8,5 córners | 62% | 56% | 93% | 86% |
-| Más de 9,5 córners | 52% | 44% | 87% | 71% |
-| Más de 10,5 córners | 43% | 44% | 73% | 71% |
-| Faltas cometidas | 10,6 | 10,7 | 12,0 | 11,1 |
+| Córners totales 2ª parte | 5,4 | 5,0 | 7,3 | 6,7 |
+| Más de 8,5 córners | 64% | 56% | 93% | 86% |
+| Más de 9,5 córners | 55% | 44% | 87% | 71% |
+| Más de 10,5 córners | 45% | 44% | 73% | 71% |
+| Faltas cometidas | 10,4 | 10,7 | 12,0 | 11,1 |
 | Faltas recibidas | 13,0 | 14,1 | 13,7 | 14,3 |
 | Amarillas propias | 2,1 | 2,6 | 2,3 | 2,7 |
-| Amarillas del rival | 2,8 | 3,1 | 2,4 | 2,4 |
-| Rojas / partido | 0,10 | 0,11 | 0,07 | 0,00 |
+| Amarillas del rival | 2,6 | 3,1 | 2,4 | 2,4 |
+| Rojas / partido | 0,09 | 0,11 | 0,07 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Real Betis | Recibe Real Betis | Tarjetas Real Betis | Goles Racing Santander | Recibe Racing Santander | Tarjetas Racing Santander |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 2 | 3 | 4 | 4 | 3 |
+| 1-15' | 3 | 3 | 3 | 4 | 4 | 3 |
 | 16-30' | 1 | 3 | 3 | 5 | 7 | 7 |
-| 31-45' | 11 | 3 | 6 | 4 | 11 | 9 |
-| 46-60' | 8 | 7 | 5 | 5 | 4 | 3 |
-| 61-75' | 4 | 6 | 8 | 5 | 4 | 9 |
-| 76-90' | 10 | 5 | 21 | 4 | 8 | 8 |
+| 31-45' | 12 | 4 | 6 | 4 | 11 | 9 |
+| 46-60' | 11 | 7 | 5 | 5 | 4 | 3 |
+| 61-75' | 4 | 8 | 8 | 5 | 4 | 9 |
+| 76-90' | 12 | 6 | 23 | 4 | 8 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -123,35 +123,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Real Betis
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | LaLiga | Atletico Madrid 5-6 Real Betis | fuera | 3-8 | 13 (9) - 15 (7) | 2-0 |
 | 2026-12-01 | Copa del Rey | Extremadura 1924 1-3 Real Betis | fuera | 4-3 | 25 (7) - 13 (3) | 1-4 |
 | 2026-11-28 | LaLiga | Real Betis 0-1 Rayo Vallecano | casa | 9-2 | 14 (5) - 13 (4) | 4-2 |
 | 2026-11-24 | Champions League | Slovan Bratislava 0-2 Real Betis | fuera | 4-1 | 17 (6) - 10 (2) | 1-1 |
 | 2026-11-21 | LaLiga | Sevilla 1-1 Real Betis | fuera | 2-7 | 6 (3) - 25 (6) | 4-5 |
 | 2026-11-12 | Copa del Rey | Navalcarnero 2-3 Real Betis | fuera | 13-3 | 29 (11) - 12 (4) | 4-4 |
-| 2026-11-08 | LaLiga | Elche 0-2 Real Betis | fuera | 8-9 | 18 (9) - 13 (1) | 0-4 |
 
 ## Jugadores de Real Betis
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Álvaro Vallés | G | 19 | 1705 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| Natan | D | 17 | 1427 | 1 | 0 | 7 | 0,4 | 2 | 0,1 | 6 | 8 | 0,5 | 4 | 0 |
-| Fran García | D | 18 | 1314 | 0 | 2 | 5 | 0,3 | 2 | 0,1 | 8 | 19 | 1,1 | 1 | 0 |
-| Antony | F | 20 | 1307 | 1 | 1 | 43 | 2,1 | 21 | 1,1 | 13 | 20 | 1,0 | 0 | 0 |
-| Héctor Bellerín | D | 16 | 1274 | 0 | 1 | 7 | 0,4 | 4 | 0,2 | 9 | 5 | 0,3 | 3 | 0 |
-| Pablo Fornals | M | 18 | 1262 | 1 | 3 | 22 | 1,2 | 5 | 0,3 | 14 | 12 | 0,7 | 1 | 0 |
-| Marc Roca | M | 17 | 1213 | 0 | 1 | 10 | 0,6 | 3 | 0,2 | 28 | 19 | 1,1 | 3 | 0 |
-| A. Ezzalzouli | M | 15 | 1197 | 4 | 1 | 35 | 2,3 | 13 | 0,9 | 13 | 27 | 1,8 | 2 | 0 |
-| Isco | M | 19 | 1175 | 4 | 4 | 29 | 1,5 | 20 | 1,1 | 18 | 33 | 1,7 | 2 | 0 |
-| Marc Bartra | D | 14 | 1003 | 5 | 0 | 16 | 1,1 | 10 | 0,7 | 3 | 4 | 0,3 | 1 | 0 |
-| Troy Parrott | F | 17 | 848 | 2 | 2 | 18 | 1,1 | 5 | 0,3 | 8 | 9 | 0,5 | 0 | 0 |
+| Álvaro Vallés | G | 20 | 1795 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Natan | D | 18 | 1517 | 1 | 0 | 7 | 0,4 | 2 | 0,1 | 7 | 8 | 0,4 | 4 | 0 |
+| Fran García | D | 19 | 1404 | 0 | 2 | 6 | 0,3 | 2 | 0,1 | 8 | 21 | 1,1 | 1 | 0 |
+| Héctor Bellerín | D | 17 | 1351 | 0 | 2 | 8 | 0,5 | 5 | 0,3 | 9 | 6 | 0,4 | 3 | 0 |
+| Pablo Fornals | M | 19 | 1332 | 1 | 5 | 23 | 1,2 | 5 | 0,3 | 14 | 15 | 0,8 | 1 | 0 |
+| Antony | F | 21 | 1327 | 1 | 2 | 43 | 2,0 | 21 | 1,0 | 13 | 20 | 1,0 | 0 | 0 |
+| Marc Roca | M | 18 | 1303 | 0 | 1 | 10 | 0,6 | 3 | 0,2 | 29 | 19 | 1,1 | 3 | 0 |
+| A. Ezzalzouli | M | 16 | 1287 | 6 | 1 | 38 | 2,4 | 16 | 1,0 | 13 | 30 | 1,9 | 2 | 0 |
+| Isco | M | 20 | 1233 | 5 | 4 | 30 | 1,5 | 21 | 1,1 | 18 | 33 | 1,6 | 2 | 0 |
+| Marc Bartra | D | 15 | 1093 | 5 | 0 | 17 | 1,1 | 10 | 0,7 | 4 | 5 | 0,3 | 2 | 0 |
+| N. Deossa | M | 21 | 913 | 2 | 3 | 30 | 1,4 | 11 | 0,5 | 19 | 20 | 1,0 | 3 | 0 |
+| T. Parrott | F | 18 | 868 | 3 | 2 | 19 | 1,1 | 6 | 0,3 | 9 | 9 | 0,5 | 0 | 0 |
+| C. Hernández | F | 14 | 833 | 6 | 2 | 21 | 1,5 | 12 | 0,9 | 8 | 9 | 0,6 | 1 | 0 |
 | Valentín Gómez | D | 10 | 832 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 10 | 4 | 0,4 | 2 | 0 |
-| Nelson Deossa | M | 20 | 823 | 1 | 2 | 28 | 1,4 | 9 | 0,5 | 18 | 19 | 0,9 | 3 | 0 |
 | Rodrigo Riquelme | M | 17 | 803 | 6 | 1 | 26 | 1,5 | 14 | 0,8 | 8 | 16 | 0,9 | 1 | 0 |
-| Cucho Hernández | F | 13 | 763 | 5 | 2 | 19 | 1,5 | 11 | 0,8 | 8 | 8 | 0,6 | 1 | 0 |
 | Diego Llorente | D | 9 | 746 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 8 | 5 | 0,6 | 3 | 0 |
 | Facundo Bernal | M | 13 | 727 | 0 | 0 | 7 | 0,5 | 1 | 0,1 | 14 | 7 | 0,5 | 4 | 1 |
-| Angel Ortiz | D | 10 | 596 | 0 | 1 | 5 | 0,5 | 3 | 0,3 | 9 | 3 | 0,3 | 3 | 0 |
-| Dani Ceballos | M | 13 | 510 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 5 | 19 | 1,5 | 1 | 0 |
+| Ángel Ortiz | D | 11 | 609 | 0 | 1 | 5 | 0,5 | 3 | 0,3 | 9 | 3 | 0,3 | 3 | 0 |
+| Dani Ceballos | M | 14 | 542 | 0 | 2 | 1 | 0,1 | 0 | 0,0 | 6 | 19 | 1,4 | 2 | 0 |
 | Junior Firpo | D | 6 | 441 | 1 | 0 | 1 | 0,2 | 1 | 0,2 | 10 | 9 | 1,5 | 2 | 0 |
 
 ## Últimos partidos de Racing Santander

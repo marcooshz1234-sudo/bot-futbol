@@ -1,5 +1,51 @@
 # Lecciones del bot
 
+## 2026-12-06
+
+```
+🧠 LECCIONES DEL 06/12
+Picks del bot: 5 ✅ · 11 ❌ · 3 sin resultado
+
+❌ Lo que falló en lo publicado:
+• Ambos marcan en AC Milan–Parma → 1 de 2 equipos que marcan
+• Amine Gouiri marca → 0 de 1 gol
+• David Hancko: 1+ tiros → 0 de 1 tiro
+• Everton gana alguna de las dos partes → Marcador: 2–2
+• Gana el AC Milan y ambos marcan → Marcador: 1–0
+• Gana el Arsenal → Marcador: 1–1
+• Gana el Everton → Marcador: 2–2
+• Gana el Genoa → Marcador: 2–2
+• Gana el Lazio → Marcador: 2–2
+• Gana el Newcastle → Marcador: 0–1
+• Gana el Real Madrid → Marcador: 1–1
+• Gana el VfB Stuttgart → Marcador: 5–2
+• James Garner comete 1+ faltas → 0 de 1 falta
+• Jarrad Branthwaite comete 1+ faltas → 0 de 1 falta
+• Keito Nakamura: 2+ tiros → 0 de 2 tiros
+
+❌ Fallos de los picks del bot y por qué:
+• Gana el Lazio — resultado 2-2
+• Más de 1,5 goles en la 2ª parte del Lazio–Atalanta — partido cerrado (2-2): faltó 1 gol en la 2ª parte
+• Más de 4 córners en la 1ª parte en Lazio–Atalanta — no llegó a la línea (2-2)
+• Giana Erminio o empate — resultado 0-1
+• Ambos marcan en Celta de Vigo II–Mallorca — solo marcó un equipo o ninguno (0-1)
+• David Affengruber comete 1+ faltas — jugó 90′ e hizo 0 (necesitaba 1)
+• James Garner comete 1+ faltas — jugó 90′ e hizo 0 (necesitaba 1)
+• Christian Kabasele comete 1+ faltas — jugó 90′ e hizo 0 (necesitaba 1)
+• AC Milan ve más de 0,5 tarjetas — no llegó a la línea (1-0)
+• Ambos marcan en Alcione–Pergolettese — solo marcó un equipo o ninguno (0-0)
+• Juventus ve más de 0,5 tarjetas — no llegó a la línea (4-0)
+
+⚠️ Partidos donde cayeron varios picks a la vez (van ligados, no conviene meter dos del mismo partido en distintas combis): Lazio–Atalanta, Everton–Fulham, Juventus–Udinese
+
+📐 Modelo: 474/769 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 70% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo tipo tarjetas: 21/40 (-11 pts)
+⬇️ castigo mercado Home Team Total Cards|Over 0.5: 1/6 (-10 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-05
 
 ```

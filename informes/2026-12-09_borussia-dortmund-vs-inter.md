@@ -1,10 +1,10 @@
 # Borussia Dortmund – Inter
 **Champions League** · League Stage - 6 · 09/12/2026 21:00 (hora España) · Signal Iduna Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 04:03._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:27_
+_Actualizadas: 07/12 04:02_
 
 - **1X2:** 1 **2.50**  ·  X **3.50**  ·  2 **2.70**
 - **Doble oportunidad:** 1X **1.50**  ·  12 **1.28**  ·  X2 **1.50**

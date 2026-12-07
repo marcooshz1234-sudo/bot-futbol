@@ -1,6 +1,6 @@
 # Picks del Analista
 
-_Generado el 2026-12-06 21:34 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
+_Generado el 2026-12-07 04:06 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Lunes 07/12
 
@@ -12,6 +12,7 @@ _Generado el 2026-12-06 21:34 (hora España). Cuotas de Bet365. Criterio: cuota 
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
+| 20:45 | Millwall ve más de 1,5 tarjetas | tarjetas | 1.73 | 75% | Millwall 8/10 · Sheffield Utd (en contra) 7/10 |
 | 15:00 | Amarante hace más córners | corners | 1.40 | 77% | Amarante 6/8 · AVS 4/5 |
 
 ## Miércoles 09/12
@@ -24,7 +25,7 @@ _Generado el 2026-12-06 21:34 (hora España). Cuotas de Bet365. Criterio: cuota 
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
-| 18:45 | Marseille gana alguna de las dos partes | resultado | 1.73 | 75% | Marseille 8/10 · Celta Vigo 7/10 |
+| 18:45 | Marseille gana alguna de las dos partes | resultado | 1.73 | 80% | Marseille 9/10 · Celta Vigo 7/10 |
 
 ## Viernes 11/12
 

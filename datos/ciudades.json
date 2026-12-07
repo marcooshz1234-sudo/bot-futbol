@@ -1373,5 +1373,30 @@
  "Florence|Italy": [
   43.77925,
   11.24626
- ]
+ ],
+ "Alcala de Henares|Spain": [
+  40.48205,
+  -3.35996
+ ],
+ "Birmingham|World": [
+  52.48142,
+  -1.89983
+ ],
+ "Villarreal|World": [
+  38.72572,
+  -7.21533
+ ],
+ "Munich|World": [
+  48.13743,
+  11.57549
+ ],
+ "Nea Filadelfeia|World": [
+  38.03491,
+  23.73811
+ ],
+ "Naples|World": [
+  40.85216,
+  14.26811
+ ],
+ "Stavanger|World": null
 }

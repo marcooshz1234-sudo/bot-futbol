@@ -1,10 +1,10 @@
 # União de Leiria – Chaves
 **Segunda Liga** · Regular Season - 13 · 07/12/2026 19:00 (hora España) · Estádio Dr. Magalhães Pessoa
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 06/12 21:31._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 04:03._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:27_
+_Actualizadas: 07/12 04:01_
 
 - **1X2:** 1 **1.80**  ·  X **3.40**  ·  2 **3.80**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **1.83**
@@ -50,7 +50,7 @@ _Actualizadas: 06/12 21:27_
     - 5,5: más **2.20** · menos **1.62**
 - **Away Corners Over/Under:**
     - 3,5: más **1.73** · menos **2.00**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.72**  ·  Menos de 4 **2.08**
 
 ## Estadísticas de equipo
 | | União de Leiria (total) | União de Leiria en casa | Chaves (total) | Chaves fuera |
