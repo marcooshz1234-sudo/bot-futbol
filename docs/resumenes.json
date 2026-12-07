@@ -4721,14 +4721,14 @@
   },
   "2026-12-07": {
     "dia": "2026-12-07",
-    "total": 20,
+    "total": 21,
     "cuentas": {
       "verde": 3,
       "rojo": 8,
-      "pendiente": 9,
+      "pendiente": 10,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 9
+      "sin_resolver": 10
     },
     "combis": [
       {
@@ -4850,6 +4850,12 @@
         "titulo": "🧨 COMBI POR 54,54 🧨",
         "estado": "pendiente",
         "cuota": 54.54
+      },
+      {
+        "id": "2026-12-08-loca-th-noche-2200-lista-corners",
+        "titulo": "🚩 CÓRNERS DE MAÑANA 🚩",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
@@ -4857,6 +4863,6 @@
       "rojo": 7,
       "total": 47
     },
-    "texto": "📊 BALANCE DEL LUNES: 3 DE 11 EN VERDE 📊\n\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n⏳ 💰🚀 LA CENTENARIA x118 💰🚀 · pendiente\n❌ 🧨 LA DE x47,64 🧨 · 47,64\n✅ 🪜 Reto escalera · Día 2/7\n❌ ⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡ · 3,89\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 13,35\n✅ Más de 2,5 goles · 1,73\n❌ 💶 RETO: DE 1€ A 49,66€ 💶 · 49,66\n✅ Otro que nos gusta 🔥 · 1,53\n❌ 🧨 LA CENTENARIA x45,62 🧨 · 45,62\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚡ COMBI ALVERCA – MOREIRENSE ⚡ · 4,31 · pendiente\n⏳ 💥 COMBI ALVERCA – MOREIRENSE 💥 · 4,35 · pendiente\n⏳ Málaga más de 2,5 córners · 1,62 · pendiente\n❌ 🤑💸 LA CENTENARIA x99,47 🤑💸 · 99,47\n❌ 🎰 LA DE x49,87 🎰 · 49,87\n⏳ 🎰 LA DE x20,53 🎰 · 20,53 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 11,29 · pendiente\n⏳ 💶 RETO: DE 1€ A 906€ 💶 · pendiente\n⏳ 🧨 COMBI POR 54,54 🧨 · 54,54 · pendiente\n\n✅ 3 acertadas · ❌ 8 falladas · ⏳ 9 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 3 DE 11 EN VERDE 📊\n\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n⏳ 💰🚀 LA CENTENARIA x118 💰🚀 · pendiente\n❌ 🧨 LA DE x47,64 🧨 · 47,64\n✅ 🪜 Reto escalera · Día 2/7\n❌ ⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡ · 3,89\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 13,35\n✅ Más de 2,5 goles · 1,73\n❌ 💶 RETO: DE 1€ A 49,66€ 💶 · 49,66\n✅ Otro que nos gusta 🔥 · 1,53\n❌ 🧨 LA CENTENARIA x45,62 🧨 · 45,62\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚡ COMBI ALVERCA – MOREIRENSE ⚡ · 4,31 · pendiente\n⏳ 💥 COMBI ALVERCA – MOREIRENSE 💥 · 4,35 · pendiente\n⏳ Málaga más de 2,5 córners · 1,62 · pendiente\n❌ 🤑💸 LA CENTENARIA x99,47 🤑💸 · 99,47\n❌ 🎰 LA DE x49,87 🎰 · 49,87\n⏳ 🎰 LA DE x20,53 🎰 · 20,53 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 11,29 · pendiente\n⏳ 💶 RETO: DE 1€ A 906€ 💶 · pendiente\n⏳ 🧨 COMBI POR 54,54 🧨 · 54,54 · pendiente\n⏳ 🚩 CÓRNERS DE MAÑANA 🚩 · pendiente\n\n✅ 3 acertadas · ❌ 8 falladas · ⏳ 10 sin resolver"
   }
 }

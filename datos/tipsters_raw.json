@@ -22437,13 +22437,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196862",
-   "fecha": "2026-12-03T02:21",
-   "texto": "¿Os acordáis de LA GRAN INVERSIÓN por solo 1 euro? 😅✅\n\nhttps://t.me/+2EVk9OsKSD00Zjk0",
-   "foto": false,
-   "visto": "2026-12-03T02:25"
-  },
-  {
    "id": "-1001233274610/196861",
    "fecha": "2026-12-03T02:21",
    "texto": "",
@@ -23927,6 +23920,14 @@
    "texto": "TOCA VOLVER A HACERLO 🏆",
    "foto": false,
    "visto": "2026-12-07T21:20"
+  },
+  {
+   "id": "-1001233274610/197063",
+   "fecha": "2026-12-07T21:59",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-07T22:03",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197063.jpg"
   }
  ],
  "Pick Maestro": [
