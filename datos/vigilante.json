@@ -154,12 +154,12 @@
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1900-x50, loca-th-1830-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1565325|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1400-reto, loca-th-1500-escudos)"
-  },
-  {
    "clave": "repe-2026-12-07-1565325|To Win Either Half|Away",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1500-escudos, loca-th-1530-x100)"
+  },
+  {
+   "clave": "repe-2026-12-07-1565325|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1400-reto, loca-th-1500-escudos)"
   },
   {
    "clave": "repe-2026-12-07-1575554|Double Chance|Draw/Away",
@@ -210,7 +210,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-07T19:04",
+ "revisado": "2026-12-07T19:15",
  "historial": [
   {
    "hora": "2026-12-07T17:35",
