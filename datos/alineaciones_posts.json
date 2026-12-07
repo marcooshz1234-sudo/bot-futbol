@@ -502,151 +502,6 @@
   "mis|2026-11-05-marcos-crear-goles-120|1636250|Home Player Shots On Target Total|Camilo Duran - 1"
  ],
  "alineaciones": {
-  "1570480": {
-   "hora": "2026-12-05T15:48:56.688406+01:00",
-   "xi": [
-    "E. Audero",
-    "A. Rațiu",
-    "F. Lejeune",
-    "P. Ciss",
-    "Adrià Pedrosa",
-    "Pedro Díaz",
-    "G. Bouare",
-    "Unai López",
-    "Isi Palazón",
-    "Jorge de Frutos",
-    "Álvaro García",
-    "M. Ryan",
-    "Nacho Pérez",
-    "A. Mandi",
-    "Dela",
-    "M. Santos",
-    "Víctor García",
-    "Reque",
-    "Jon Ander Olasagasti",
-    "T. Fernández",
-    "Iván Romero",
-    "Brugui"
-   ],
-   "banquillo": [
-    "Rayane Belid",
-    "Dani Cárdenas",
-    "Pelayo Fernández",
-    "M. Kumbulla",
-    "R. Nteka",
-    "Fran Pérez",
-    "G. Tsitaishvili",
-    "Óscar Valentín",
-    "J. Vertrouwd",
-    "Alemão",
-    "I. Balliu",
-    "Hugo Sotelo",
-    "P. Ratkov",
-    "Primo",
-    "Ifeanyi Ndukwe",
-    "Yanis Musuayi",
-    "Etta Eyong",
-    "Pablo Cuñat",
-    "Paco Cortés",
-    "Jorge Cabello",
-    "E. Bardeli",
-    "A. Tape"
-   ],
-   "equipos": {
-    "728": [
-     {
-      "n": "E. Audero",
-      "pos": "G"
-     },
-     {
-      "n": "A. Rațiu",
-      "pos": "D"
-     },
-     {
-      "n": "F. Lejeune",
-      "pos": "D"
-     },
-     {
-      "n": "P. Ciss",
-      "pos": "D"
-     },
-     {
-      "n": "Adrià Pedrosa",
-      "pos": "D"
-     },
-     {
-      "n": "Pedro Díaz",
-      "pos": "M"
-     },
-     {
-      "n": "G. Bouare",
-      "pos": "M"
-     },
-     {
-      "n": "Unai López",
-      "pos": "M"
-     },
-     {
-      "n": "Isi Palazón",
-      "pos": "F"
-     },
-     {
-      "n": "Jorge de Frutos",
-      "pos": "F"
-     },
-     {
-      "n": "Álvaro García",
-      "pos": "F"
-     }
-    ],
-    "539": [
-     {
-      "n": "M. Ryan",
-      "pos": "G"
-     },
-     {
-      "n": "Nacho Pérez",
-      "pos": "D"
-     },
-     {
-      "n": "A. Mandi",
-      "pos": "D"
-     },
-     {
-      "n": "Dela",
-      "pos": "D"
-     },
-     {
-      "n": "M. Santos",
-      "pos": "D"
-     },
-     {
-      "n": "Víctor García",
-      "pos": "M"
-     },
-     {
-      "n": "Reque",
-      "pos": "M"
-     },
-     {
-      "n": "Jon Ander Olasagasti",
-      "pos": "M"
-     },
-     {
-      "n": "T. Fernández",
-      "pos": "M"
-     },
-     {
-      "n": "Iván Romero",
-      "pos": "F"
-     },
-     {
-      "n": "Brugui",
-      "pos": "F"
-     }
-    ]
-   }
-  },
   "1552838": {
    "hora": "2026-12-05T16:46:42.412929+01:00",
    "xi": [
@@ -4950,10 +4805,151 @@
    }
   },
   "1570048": {
-   "hora": "2026-12-07T15:39:48.247394+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-07T15:50:03.216602+01:00",
+   "xi": [
+    "Ander Cantero",
+    "Álex",
+    "Oier Luengo",
+    "Sergio González",
+    "Brais Martínez",
+    "Alberto Dadie",
+    "P. Galdames",
+    "Unai Vencedor",
+    "Javi Llabrés",
+    "Curro Sánchez",
+    "Álex Forés",
+    "David Gil",
+    "Javi Castro",
+    "N. Ukwuije",
+    "M. Rivera",
+    "Sergio Arribas",
+    "Borja Vazquez",
+    "Jandro Orellana",
+    "Damián Rodríguez",
+    "Antonio Cordero",
+    "Álvaro García",
+    "Urko Izeta"
+   ],
+   "banquillo": [
+    "Marcelo Expósito",
+    "Fermin Garcia",
+    "José Gragera",
+    "David Hernáiz García",
+    "Bruno Iribarne",
+    "Jon Karrikaburu",
+    "S. Lencinas",
+    "I. Martinez",
+    "Víctor Mollejo",
+    "Grego",
+    "Saúl del Cerro",
+    "K. Appin",
+    "B. Kovačević",
+    "V. Kopotun",
+    "G. Gocholeishvili",
+    "Manu Fernández",
+    "Jokin Ezkieta",
+    "J. Diaz Peregrina",
+    "M. Doué",
+    "Raúl Martínez Martínez",
+    "A. Moueffek",
+    "G. Petit",
+    "Ibon Sánchez",
+    "E. Aghama"
+   ],
+   "equipos": {
+    "9580": [
+     {
+      "n": "Ander Cantero",
+      "pos": "G"
+     },
+     {
+      "n": "Álex",
+      "pos": "D"
+     },
+     {
+      "n": "Oier Luengo",
+      "pos": "D"
+     },
+     {
+      "n": "Sergio González",
+      "pos": "D"
+     },
+     {
+      "n": "Brais Martínez",
+      "pos": "D"
+     },
+     {
+      "n": "Alberto Dadie",
+      "pos": "M"
+     },
+     {
+      "n": "P. Galdames",
+      "pos": "M"
+     },
+     {
+      "n": "Unai Vencedor",
+      "pos": "M"
+     },
+     {
+      "n": "Javi Llabrés",
+      "pos": "M"
+     },
+     {
+      "n": "Curro Sánchez",
+      "pos": "F"
+     },
+     {
+      "n": "Álex Forés",
+      "pos": "F"
+     }
+    ],
+    "724": [
+     {
+      "n": "David Gil",
+      "pos": "G"
+     },
+     {
+      "n": "Javi Castro",
+      "pos": "D"
+     },
+     {
+      "n": "N. Ukwuije",
+      "pos": "D"
+     },
+     {
+      "n": "M. Rivera",
+      "pos": "D"
+     },
+     {
+      "n": "Sergio Arribas",
+      "pos": "D"
+     },
+     {
+      "n": "Borja Vazquez",
+      "pos": "M"
+     },
+     {
+      "n": "Jandro Orellana",
+      "pos": "M"
+     },
+     {
+      "n": "Damián Rodríguez",
+      "pos": "M"
+     },
+     {
+      "n": "Antonio Cordero",
+      "pos": "M"
+     },
+     {
+      "n": "Álvaro García",
+      "pos": "F"
+     },
+     {
+      "n": "Urko Izeta",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
