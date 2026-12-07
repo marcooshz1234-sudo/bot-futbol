@@ -1,10 +1,10 @@
 # SC Freiburg – Panathinaikos
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Europa-Park Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 07/12 19:24_
 
 - **1X2:** 1 **1.75**  ·  X **3.70**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.28**  ·  X2 **2.00**
@@ -12,7 +12,7 @@ _Actualizadas: 06/12 21:28_
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.00**
-    - 2,5: más **1.73** · menos **2.08**
+    - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **2.75** · menos **1.40**
     - 4,5: más **5.50** · menos **1.14**
     - 5,5: más **11.00** · menos **1.05**

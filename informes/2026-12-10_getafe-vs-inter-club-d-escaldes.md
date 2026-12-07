@@ -1,17 +1,17 @@
 # Getafe – Inter Club d'Escaldes
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Coliseum
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 07/12 19:24_
 
 - **1X2:** 1 **1.18**  ·  X **7.00**  ·  2 **13.00**
 - **Doble oportunidad:** 1X **1.04**  ·  12 **1.10**  ·  X2 **4.50**
 - **Ambos marcan:** Sí **2.38**  ·  No **1.53**
 - **Goles más/menos:**
     - 1,5: más **1.18** · menos **4.50**
-    - 2,5: más **1.57** · menos **2.35**
+    - 2,5: más **1.60** · menos **2.30**
     - 3,5: más **2.50** · menos **1.50**
     - 4,5: más **4.33** · menos **1.20**
     - 5,5: más **9.00** · menos **1.07**

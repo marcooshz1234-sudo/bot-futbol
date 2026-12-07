@@ -1,10 +1,10 @@
 # Bayern München – Slavia Praha
 **Champions League** · League Stage - 6 · 08/12/2026 21:00 (hora España) · Allianz Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 11:23_
+_Actualizadas: 07/12 19:23_
 
 - **1X2:** 1 **1.14**  ·  X **8.00**  ·  2 **17.00**
 - **Doble oportunidad:** 1X **1.02**  ·  12 **1.08**  ·  X2 **5.50**

@@ -1,10 +1,10 @@
 # Riga – Atalanta
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Skonto stadions
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 07/12 19:24_
 
 - **1X2:** 1 **4.50**  ·  X **4.33**  ·  2 **1.62**
 - **Doble oportunidad:** 1X **2.25**  ·  12 **1.20**  ·  X2 **1.18**
@@ -31,7 +31,7 @@ _Actualizadas: 06/12 21:28_
     - 3,5: más **5.50** · menos **1.14**
     - 4,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **1.91** · menos **1.80**
+    - 9,5: más **2.00** · menos **1.80**
 - **1X2 descanso:** 1 **4.75**  ·  X **2.50**  ·  2 **2.10**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**

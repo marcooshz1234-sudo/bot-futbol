@@ -19,9 +19,9 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.1,
-   "viento_kmh": 10.4,
-   "temperatura": 9.0
+   "lluvia_mm": 0.3,
+   "viento_kmh": 13.0,
+   "temperatura": 8.6
   },
   "arbitro": {
    "nombre": "Edward Duckworth",
@@ -50,8 +50,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.6,
-   "temperatura": 10.9
+   "viento_kmh": 2.4,
+   "temperatura": 11.7
   }
  },
  "1635618": {
@@ -71,13 +71,13 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 11.2,
-   "temperatura": 9.5
+   "viento_kmh": 11.9,
+   "temperatura": 9.1
   },
   "arbitro": {
    "nombre": "Alejandro Hernandez",
-   "partidos": 8,
-   "tarjetas": 4.6
+   "partidos": 6,
+   "tarjetas": 3.7
   }
  },
  "1635749": {
@@ -85,7 +85,7 @@
    "nombre": "Villarreal",
    "dias_desde": 3,
    "ultimo_europa": null,
-   "dias_hasta": 4,
+   "dias_hasta": 3,
    "siguiente_europa": null
   },
   "visitante": {
@@ -97,8 +97,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.7,
-   "temperatura": 14.2
+   "viento_kmh": 5.0,
+   "temperatura": 14.5
   },
   "arbitro": {
    "nombre": "Irfan Peljto",
@@ -127,33 +127,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.6,
-   "temperatura": 10.6
-  }
- },
- "1570048": {
-  "local": {
-   "nombre": "Burgos",
-   "dias_desde": 3,
-   "ultimo_europa": null,
-   "dias_hasta": 6,
-   "siguiente_europa": null,
-   "puesto": 7,
-   "de": 22
-  },
-  "visitante": {
-   "nombre": "Cadiz",
-   "dias_desde": 4,
-   "ultimo_europa": null,
-   "dias_hasta": 6,
-   "siguiente_europa": null,
-   "puesto": 21,
-   "de": 22
-  },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 4.5,
-   "temperatura": 9.9
+   "viento_kmh": 5.9,
+   "temperatura": 11.0
   }
  },
  "1575554": {
@@ -177,8 +152,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 10.1,
-   "temperatura": 13.6
+   "viento_kmh": 9.4,
+   "temperatura": 14.2
   }
  },
  "1563312": {
@@ -201,39 +176,14 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 21.2,
-   "temperatura": 10.1
+   "lluvia_mm": 0.2,
+   "viento_kmh": 17.6,
+   "temperatura": 10.0
   },
   "arbitro": {
    "nombre": "Farai Hallam",
    "partidos": 8,
    "tarjetas": 4.0
-  }
- },
- "1576551": {
-  "local": {
-   "nombre": "União de Leiria",
-   "dias_desde": 4,
-   "ultimo_europa": null,
-   "dias_hasta": 4,
-   "siguiente_europa": null,
-   "puesto": 9,
-   "de": 18
-  },
-  "visitante": {
-   "nombre": "Chaves",
-   "dias_desde": 9,
-   "ultimo_europa": null,
-   "dias_hasta": 7,
-   "siguiente_europa": null,
-   "puesto": 16,
-   "de": 18
-  },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 5.8,
-   "temperatura": 13.0
   }
  },
  "1573662": {
@@ -257,8 +207,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.4,
-   "temperatura": 7.5
+   "viento_kmh": 1.8,
+   "temperatura": 8.7
   }
  },
  "1563315": {
@@ -281,9 +231,9 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.5,
-   "viento_kmh": 17.3,
-   "temperatura": 11.6
+   "lluvia_mm": 1.0,
+   "viento_kmh": 16.9,
+   "temperatura": 11.4
   },
   "arbitro": {
    "nombre": "Oliver Langford",
@@ -296,7 +246,7 @@
    "nombre": "Sevilla",
    "dias_desde": 4,
    "ultimo_europa": null,
-   "dias_hasta": 5,
+   "dias_hasta": 4,
    "siguiente_europa": null,
    "puesto": 5,
    "de": 20
@@ -305,35 +255,10 @@
    "nombre": "Malaga",
    "dias_desde": 4,
    "ultimo_europa": null,
-   "dias_hasta": 5,
+   "dias_hasta": 4,
    "siguiente_europa": null,
    "puesto": 20,
    "de": 20
-  }
- },
- "1565321": {
-  "local": {
-   "nombre": "Dinamo Bucuresti",
-   "dias_desde": 7,
-   "ultimo_europa": null,
-   "dias_hasta": 5,
-   "siguiente_europa": null,
-   "puesto": 3,
-   "de": 16
-  },
-  "visitante": {
-   "nombre": "Oţelul",
-   "dias_desde": 8,
-   "ultimo_europa": null,
-   "dias_hasta": 6,
-   "siguiente_europa": null,
-   "puesto": 14,
-   "de": 16
-  },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 7.1,
-   "temperatura": -0.8
   }
  },
  "1563317": {
@@ -356,8 +281,8 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 1.3,
-   "viento_kmh": 11.5,
+   "lluvia_mm": 1.2,
+   "viento_kmh": 10.1,
    "temperatura": 8.7
   },
   "arbitro": {
@@ -386,9 +311,9 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.2,
-   "viento_kmh": 9.4,
-   "temperatura": 10.6
+   "lluvia_mm": 0.0,
+   "viento_kmh": 6.5,
+   "temperatura": 10.9
   },
   "arbitro": {
    "nombre": "Lewis Smith",
@@ -412,9 +337,9 @@
    "siguiente_europa": null
   },
   "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 14.8,
-   "temperatura": 10.7
+   "lluvia_mm": 0.2,
+   "viento_kmh": 14.0,
+   "temperatura": 10.6
   },
   "arbitro": {
    "nombre": "Davide Massa",
@@ -442,8 +367,8 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.2,
-   "viento_kmh": 9.0,
+   "lluvia_mm": 0.3,
+   "viento_kmh": 8.3,
    "temperatura": 8.9
   },
   "arbitro": {
@@ -452,37 +377,12 @@
    "tarjetas": 4.3
   }
  },
- "1550226": {
-  "local": {
-   "nombre": "Venezia",
-   "dias_desde": 9,
-   "ultimo_europa": null,
-   "dias_hasta": 4,
-   "siguiente_europa": null,
-   "puesto": 20,
-   "de": 20
-  },
-  "visitante": {
-   "nombre": "Sassuolo",
-   "dias_desde": 3,
-   "ultimo_europa": null,
-   "dias_hasta": 4,
-   "siguiente_europa": null,
-   "puesto": 17,
-   "de": 20
-  },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 4.2,
-   "temperatura": 5.9
-  }
- },
  "1635626": {
   "local": {
    "nombre": "Barcelona",
    "dias_desde": 3,
    "ultimo_europa": null,
-   "dias_hasta": 4,
+   "dias_hasta": 3,
    "siguiente_europa": null
   },
   "visitante": {
@@ -495,7 +395,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 6.0,
-   "temperatura": 7.4
+   "temperatura": 8.2
   },
   "arbitro": {
    "nombre": "Clement Turpin",
@@ -505,7 +405,7 @@
   "cuotas": {
    "Home": [
     1.75,
-    1.95
+    1.91
    ]
   }
  },
@@ -550,9 +450,9 @@
    "siguiente_europa": "Champions"
   },
   "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 4.5,
-   "temperatura": 0.4
+   "lluvia_mm": 0.4,
+   "viento_kmh": 6.2,
+   "temperatura": 0.1
   },
   "arbitro": {
    "nombre": "Goga Kikacheishvili",
@@ -580,39 +480,14 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.2,
-   "viento_kmh": 9.0,
+   "lluvia_mm": 0.3,
+   "viento_kmh": 8.3,
    "temperatura": 8.9
   },
   "arbitro": {
    "nombre": "David Webb",
    "partidos": 7,
    "tarjetas": 2.4
-  }
- },
- "1565325": {
-  "local": {
-   "nombre": "Sepsi OSK Sfantu Gheorghe",
-   "dias_desde": 9,
-   "ultimo_europa": null,
-   "dias_hasta": 5,
-   "siguiente_europa": null,
-   "puesto": 11,
-   "de": 16
-  },
-  "visitante": {
-   "nombre": "Corvinul Hunedoara",
-   "dias_desde": 9,
-   "ultimo_europa": null,
-   "dias_hasta": 5,
-   "siguiente_europa": null,
-   "puesto": 7,
-   "de": 16
-  },
-  "tiempo": {
-   "lluvia_mm": 0.1,
-   "viento_kmh": 13.0,
-   "temperatura": -4.5
   }
  },
  "1573658": {
@@ -636,8 +511,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.7,
-   "temperatura": 12.6
+   "viento_kmh": 5.2,
+   "temperatura": 12.5
   }
  },
  "1576548": {
@@ -662,7 +537,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 2.6,
-   "temperatura": 15.8
+   "temperatura": 16.5
   }
  },
  "1635608": {
@@ -682,8 +557,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.0,
-   "temperatura": 4.7
+   "viento_kmh": 3.6,
+   "temperatura": 4.4
   },
   "arbitro": {
    "nombre": "Sandro Schärer",
@@ -713,32 +588,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 4.2,
-   "temperatura": 2.8
-  }
- },
- "1570052": {
-  "local": {
-   "nombre": "Cordoba",
-   "dias_desde": 8,
-   "ultimo_europa": null,
-   "dias_hasta": 5,
-   "siguiente_europa": null,
-   "puesto": 8,
-   "de": 22
-  },
-  "visitante": {
-   "nombre": "Las Palmas",
-   "dias_desde": 5,
-   "ultimo_europa": null,
-   "dias_hasta": 5,
-   "siguiente_europa": null,
-   "puesto": 9,
-   "de": 22
-  },
-  "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 9.2,
-   "temperatura": 16.7
+   "temperatura": 3.5
   }
  },
  "1635699": {
@@ -758,8 +608,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.1,
-   "temperatura": 9.8
+   "viento_kmh": 4.5,
+   "temperatura": 9.9
   },
   "arbitro": {
    "nombre": "Felix Zwayer",
@@ -784,8 +634,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.2,
-   "temperatura": 4.1
+   "viento_kmh": 3.7,
+   "temperatura": 4.0
   },
   "arbitro": {
    "nombre": "Istvan Kovacs",
@@ -822,7 +672,7 @@
   "cuotas": {
    "Away": [
     2.35,
-    2.7
+    2.8
    ]
   }
  },
@@ -847,8 +697,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.9,
-   "temperatura": 6.2
+   "viento_kmh": 3.7,
+   "temperatura": 5.9
   }
  }
 }

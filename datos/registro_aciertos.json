@@ -17774,7 +17774,7 @@
  },
  "1570489|Total - Home|Over 0.5": {
   "partido_id": 1570489,
-  "fecha": "2026-12-13T17:00",
+  "fecha": "2026-12-12T18:30",
   "competicion": "LaLiga",
   "local": "Malaga",
   "visitante": "Barcelona",
@@ -17989,12 +17989,12 @@
   "valor_mercado": 0.006,
   "movimiento": null,
   "ventaja": 0.222,
-  "prob_aprendida": 0.483,
+  "prob_aprendida": 0.484,
   "acierto": null
  },
  "1570490|Total - Away|Over 0.5": {
   "partido_id": 1570490,
-  "fecha": "2026-12-13T17:00",
+  "fecha": "2026-12-13T21:00",
   "competicion": "LaLiga",
   "local": "Real Madrid",
   "visitante": "Osasuna",
@@ -18038,7 +18038,7 @@
  },
  "1570485|Away Corners Over/Under|Over 4.5": {
   "partido_id": 1570485,
-  "fecha": "2026-12-13T17:00",
+  "fecha": "2026-12-13T16:15",
   "competicion": "LaLiga",
   "local": "Deportivo La Coruna",
   "visitante": "Athletic Club",
@@ -18055,7 +18055,7 @@
   "valor_mercado": 0.036,
   "movimiento": null,
   "ventaja": 0.211,
-  "prob_aprendida": 0.455,
+  "prob_aprendida": 0.456,
   "acierto": null
  },
  "1563313|Home Team Total Cards|Over 1.5": {
@@ -18121,7 +18121,7 @@
   "valor_mercado": 0.071,
   "movimiento": null,
   "ventaja": 0.201,
-  "prob_aprendida": 0.46,
+  "prob_aprendida": 0.461,
   "acierto": null
  },
  "1635749|Home Team Total Cards|Over 1.5": {

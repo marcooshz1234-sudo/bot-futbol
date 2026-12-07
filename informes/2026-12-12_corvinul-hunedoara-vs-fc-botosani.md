@@ -1,7 +1,7 @@
 # Corvinul Hunedoara – FC Botosani
 **Liga I** · Regular Season - 19 · 12/12/2026 16:00 (hora España) · Petre Libardi Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Corvinul Hunedoara (total) | Corvinul Hunedoara en casa | FC Botosani (total) | FC Botosani fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 9 | 18 | 9 |
-| Forma (últimos 5) | VVVVD | VVDVD | DDEED | DDDDE |
-| Balance | 8V 4E 5D | 5V 2E 2D | 3V 7E 8D | 0V 3E 6D |
-| Goles a favor / partido | 1,35 | 1,67 | 1,28 | 0,89 |
-| Goles en contra / partido | 1,00 | 1,00 | 1,78 | 2,22 |
-| Goles a favor 1ª parte | 0,47 | 0,56 | 0,67 | 0,33 |
-| Goles a favor 2ª parte | 0,88 | 1,11 | 0,61 | 0,56 |
-| Goles en contra 1ª parte | 0,24 | 0,33 | 0,89 | 1,22 |
-| Goles en contra 2ª parte | 0,76 | 0,67 | 0,89 | 1,00 |
-| Más de 1,5 goles | 76% | 89% | 83% | 89% |
-| Más de 2,5 goles | 41% | 56% | 56% | 67% |
-| Más de 3,5 goles | 18% | 11% | 44% | 44% |
-| Ambos marcan | 29% | 44% | 61% | 67% |
-| Portería a cero | 41% | 33% | 28% | 11% |
-| Se queda sin marcar | 41% | 22% | 22% | 33% |
+| Partidos analizados | 18 | 9 | 18 | 9 |
+| Forma (últimos 5) | VVVVV | VVDVD | DDEED | DDDDE |
+| Balance | 9V 4E 5D | 5V 2E 2D | 3V 7E 8D | 0V 3E 6D |
+| Goles a favor / partido | 1,39 | 1,67 | 1,28 | 0,89 |
+| Goles en contra / partido | 0,94 | 1,00 | 1,78 | 2,22 |
+| Goles a favor 1ª parte | 0,50 | 0,56 | 0,67 | 0,33 |
+| Goles a favor 2ª parte | 0,89 | 1,11 | 0,61 | 0,56 |
+| Goles en contra 1ª parte | 0,22 | 0,33 | 0,89 | 1,22 |
+| Goles en contra 2ª parte | 0,72 | 0,67 | 0,89 | 1,00 |
+| Más de 1,5 goles | 78% | 89% | 83% | 89% |
+| Más de 2,5 goles | 39% | 56% | 56% | 67% |
+| Más de 3,5 goles | 17% | 11% | 44% | 44% |
+| Ambos marcan | 28% | 44% | 61% | 67% |
+| Portería a cero | 44% | 33% | 28% | 11% |
+| Se queda sin marcar | 39% | 22% | 22% | 33% |
 | xG a favor | 1,68 | 1,84 | 1,98 | 1,41 |
 | xG en contra | 1,60 | 1,43 | 2,05 | 2,61 |
-| Tiros / partido | 15,3 | 16,3 | 12,0 | 10,2 |
-| Tiros a puerta / partido | 4,8 | 5,3 | 3,6 | 2,4 |
-| Tiros recibidos | 15,2 | 13,9 | 15,6 | 17,3 |
-| Tiros a puerta recibidos | 4,9 | 4,8 | 5,3 | 6,1 |
-| Posesión media % | 48 | 49 | 53 | 49 |
+| Tiros / partido | 15,1 | 16,3 | 12,0 | 10,2 |
+| Tiros a puerta / partido | 4,7 | 5,3 | 3,6 | 2,4 |
+| Tiros recibidos | 15,4 | 13,9 | 15,6 | 17,3 |
+| Tiros a puerta recibidos | 5,1 | 4,8 | 5,3 | 6,1 |
+| Posesión media % | 49 | 49 | 53 | 49 |
 | Córners a favor | 5,3 | 5,9 | 4,5 | 3,3 |
-| Córners en contra | 4,1 | 3,7 | 4,6 | 6,0 |
+| Córners en contra | 4,0 | 3,7 | 4,6 | 6,0 |
 | Córners a favor 1ª parte | 2,8 | 3,0 | 2,1 | 1,6 |
 | Córners a favor 2ª parte | 2,5 | 2,9 | 2,4 | 1,8 |
-| Córners totales del partido | 9,4 | 9,6 | 9,1 | 9,3 |
-| Córners totales 1ª parte | 5,0 | 5,0 | 4,7 | 5,2 |
+| Córners totales del partido | 9,3 | 9,6 | 9,1 | 9,3 |
+| Córners totales 1ª parte | 4,9 | 5,0 | 4,7 | 5,2 |
 | Córners totales 2ª parte | 4,4 | 4,6 | 4,4 | 4,1 |
-| Más de 8,5 córners | 53% | 56% | 61% | 56% |
-| Más de 9,5 córners | 41% | 44% | 39% | 44% |
-| Más de 10,5 córners | 35% | 44% | 39% | 44% |
+| Más de 8,5 córners | 56% | 56% | 61% | 56% |
+| Más de 9,5 córners | 39% | 44% | 39% | 44% |
+| Más de 10,5 córners | 33% | 44% | 39% | 44% |
 | Faltas cometidas | 14,2 | 12,7 | 11,4 | 10,0 |
-| Faltas recibidas | 9,9 | 9,2 | 13,2 | 11,2 |
+| Faltas recibidas | 9,8 | 9,2 | 13,2 | 11,2 |
 | Amarillas propias | 1,9 | 1,0 | 2,3 | 2,3 |
-| Amarillas del rival | 2,4 | 1,9 | 2,5 | 1,7 |
-| Rojas / partido | 0,12 | 0,00 | 0,22 | 0,33 |
+| Amarillas del rival | 2,3 | 1,9 | 2,5 | 1,7 |
+| Rojas / partido | 0,17 | 0,00 | 0,22 | 0,33 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Corvinul Hunedoara | Recibe Corvinul Hunedoara | Tarjetas Corvinul Hunedoara | Goles FC Botosani | Recibe FC Botosani | Tarjetas FC Botosani |
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 2 | 3 | 5 | 5 | 3 |
-| 16-30' | 3 | 1 | 3 | 4 | 7 | 8 |
+| 16-30' | 4 | 1 | 4 | 4 | 7 | 8 |
 | 31-45' | 3 | 1 | 3 | 3 | 4 | 5 |
-| 46-60' | 1 | 4 | 9 | 3 | 3 | 8 |
+| 46-60' | 2 | 4 | 9 | 3 | 3 | 8 |
 | 61-75' | 9 | 4 | 10 | 4 | 7 | 4 |
-| 76-90' | 5 | 5 | 7 | 4 | 6 | 18 |
+| 76-90' | 5 | 5 | 8 | 4 | 6 | 18 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -69,35 +69,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Corvinul Hunedoara
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | Liga I | Sepsi OSK Sfantu Gheorghe 0-2 Corvinul Hunedoara | fuera | 6-3 | 12 (4) - 18 (7) | 1-1 |
 | 2026-11-28 | Liga I | Corvinul Hunedoara 2-1 Farul Constanta | casa | 8-5 | 14 (7) - 18 (10) | 1-2 |
 | 2026-11-21 | Liga I | Csikszereda 0-4 Corvinul Hunedoara | fuera | 4-2 | 17 (9) - 13 (3) | 0-1 |
 | 2026-11-07 | Liga I | FCSB 0-1 Corvinul Hunedoara | fuera | 3-5 | 10 (3) - 21 (11) | 3-1 |
 | 2026-10-31 | Liga I | Corvinul Hunedoara 2-0 Arges Pitesti | casa | 8-5 | 13 (3) - 13 (4) | 0-2 |
 | 2026-10-23 | Liga I | Corvinul Hunedoara 0-3 Universitatea Cluj | casa | 10-3 | 19 (4) - 10 (5) | 0-4 |
-| 2026-10-17 | Liga I | Rapid 2-0 Corvinul Hunedoara | fuera | 4-0 | 14 (2) - 9 (4) | 3-2 |
 
 ## Jugadores de Corvinul Hunedoara
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Flavius Iacob | D | 16 | 1439 | 0 | 0 | 10 | 0,6 | 3 | 0,2 | 29 | 16 | 1,0 | 4 | 0 |
+| Flavius Iacob | M | 17 | 1529 | 0 | 1 | 10 | 0,6 | 3 | 0,2 | 29 | 16 | 0,9 | 4 | 0 |
+| Emmanuel Yeboah | F | 17 | 1435 | 2 | 2 | 22 | 1,3 | 8 | 0,5 | 46 | 13 | 0,8 | 4 | 0 |
+| Antoniu Manolache | D | 17 | 1411 | 1 | 1 | 7 | 0,4 | 1 | 0,1 | 9 | 9 | 0,5 | 2 | 1 |
 | Alexandru Neacșa | D | 17 | 1398 | 0 | 2 | 7 | 0,4 | 0 | 0,0 | 24 | 12 | 0,7 | 4 | 0 |
-| Emmanuel Yeboah | M | 16 | 1345 | 1 | 2 | 20 | 1,2 | 7 | 0,4 | 42 | 12 | 0,8 | 4 | 0 |
-| Antoniu Manolache | D | 16 | 1321 | 1 | 1 | 5 | 0,3 | 1 | 0,1 | 8 | 8 | 0,5 | 2 | 0 |
-| Nicolae Pîrvulescu | M | 17 | 1278 | 4 | 1 | 37 | 2,2 | 16 | 0,9 | 12 | 22 | 1,3 | 3 | 0 |
-| Andrej Fábry | M | 16 | 1182 | 3 | 3 | 22 | 1,4 | 10 | 0,6 | 11 | 8 | 0,5 | 0 | 0 |
+| Nicolae Pîrvulescu | M | 18 | 1367 | 4 | 1 | 39 | 2,2 | 17 | 0,9 | 13 | 22 | 1,2 | 4 | 0 |
+| Andrej Fábry | F | 17 | 1264 | 3 | 3 | 22 | 1,3 | 10 | 0,6 | 13 | 9 | 0,5 | 0 | 0 |
 | Codruț Sandu | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
-| Ion Cărăruș | M | 15 | 1052 | 2 | 1 | 6 | 0,4 | 5 | 0,3 | 17 | 12 | 0,8 | 2 | 1 |
-| Mihajlo Ivančević | D | 13 | 1008 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 14 | 1 | 0,1 | 3 | 0 |
-| Sérgio Ribeiro | F | 15 | 988 | 2 | 0 | 11 | 0,7 | 6 | 0,4 | 11 | 10 | 0,7 | 3 | 0 |
-| Ángel Gillard | F | 17 | 873 | 3 | 2 | 30 | 1,8 | 11 | 0,6 | 21 | 13 | 0,8 | 1 | 0 |
+| Ion Cărăruș | M | 16 | 1134 | 2 | 1 | 6 | 0,4 | 5 | 0,3 | 18 | 12 | 0,8 | 2 | 1 |
+| Mihajlo Ivančević | D | 14 | 1098 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 15 | 4 | 0,3 | 3 | 0 |
+| Sérgio Ribeiro | F | 16 | 996 | 2 | 0 | 11 | 0,7 | 6 | 0,4 | 11 | 10 | 0,6 | 3 | 0 |
+| Ángel Gillard | F | 18 | 955 | 3 | 3 | 30 | 1,7 | 11 | 0,6 | 21 | 13 | 0,7 | 1 | 0 |
 | Renato Espinosa | F | 15 | 632 | 2 | 1 | 13 | 0,9 | 5 | 0,3 | 11 | 13 | 0,9 | 0 | 0 |
-| Denis Hrezdac | M | 11 | 545 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 7 | 7 | 0,6 | 2 | 0 |
+| Denis Hrezdac | M | 12 | 553 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 8 | 7 | 0,6 | 2 | 0 |
 | Florin Ilie | D | 9 | 522 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 3 | 0 | 0,0 | 1 | 0 |
-| Mario Bratu | F | 12 | 469 | 1 | 1 | 16 | 1,3 | 5 | 0,4 | 8 | 3 | 0,2 | 0 | 0 |
-| Adrian Frânculescu | G | 4 | 360 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Roger Ferreira | M | 7 | 321 | 0 | 1 | 4 | 0,6 | 2 | 0,3 | 4 | 5 | 0,7 | 1 | 0 |
-| Mo Abualnadi | D | 8 | 311 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 9 | 1 | 0,1 | 2 | 1 |
-| Gideon Goodlad | M | 13 | 212 | 2 | 0 | 9 | 0,7 | 5 | 0,4 | 2 | 7 | 0,5 | 1 | 0 |
+| Mario Bratu | F | 13 | 477 | 1 | 1 | 16 | 1,2 | 5 | 0,4 | 8 | 3 | 0,2 | 0 | 0 |
+| Adrian Frânculescu | G | 5 | 450 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Roger Ferreira | M | 8 | 410 | 1 | 1 | 5 | 0,6 | 3 | 0,4 | 5 | 8 | 1,0 | 1 | 0 |
+| Mo Abualnadi | D | 9 | 401 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 11 | 1 | 0,1 | 2 | 1 |
+| Gideon Goodlad | M | 14 | 213 | 2 | 0 | 9 | 0,6 | 5 | 0,4 | 2 | 7 | 0,5 | 1 | 0 |
 | Dragoș Albu | M | 5 | 163 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 1 | 0,2 | 0 | 0 |
 
 ## Últimos partidos de FC Botosani

@@ -1,7 +1,7 @@
 # Levski Sofia – Lillestrom
 **Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · National Stadium Vasil Levski
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
 
 ## Cuotas Bet365
 _Actualizadas: 06/12 21:28_

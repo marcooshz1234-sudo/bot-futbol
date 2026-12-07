@@ -1,10 +1,49 @@
 # Sevilla W – Granada
-**Liga F** · Regular Season - 13 · 09/12/2026 20:00 (hora España) · Estadio Jesus Navas
+**Liga F** · Regular Season - 13 · 09/12/2026 20:00 (hora España) · Estadio Guadalquivir
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 07/12 19:24_
+
+- **1X2:** 1 **1.67**  ·  X **3.50**  ·  2 **4.20**
+- **Doble oportunidad:** 1X **1.17**  ·  12 **1.22**  ·  X2 **2.00**
+- **Ambos marcan:** Sí **1.83**  ·  No **1.83**
+- **Goles más/menos:**
+    - 1,5: más **1.28** · menos **3.50**
+    - 2,5: más **1.90** · menos **1.90**
+    - 3,5: más **3.25** · menos **1.33**
+    - 4,5: más **6.00** · menos **1.11**
+    - 5,5: más **9.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.10**
+- **Goles del local:**
+    - 0,5: más **1.17** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **7.00** · menos **1.08**
+- **Goles del visitante:**
+    - 0,5: más **1.53** · menos **2.38**
+    - 1,5: más **3.75** · menos **1.25**
+    - 2,5: más **8.50** · menos **1.05**
+- **Córners más/menos:**
+    - 8,5: más **1.83** · menos **1.83**
+- **1X2 descanso:** 1 **2.20**  ·  X **2.25**  ·  2 **4.75**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **1.40**  ·  2 **2.62**
+- **To Score In Both Halves By Teams:** 1 **2.75**  ·  2 **6.00**
+- **Win Both Halves:** 1 **5.00**  ·  2 **19.00**
+- **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **5.00**  ·  Away/Yes **8.50**  ·  Home/No **2.75**  ·  Draw/No **11.00**  ·  Away/No **8.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.38**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.40**  ·  Menos de 4 **2.20**
 
 ## Estadísticas de equipo
 | | Sevilla W (total) | Sevilla W en casa | Granada (total) | Granada fuera |

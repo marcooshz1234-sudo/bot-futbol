@@ -1,13 +1,13 @@
 # Lincoln Red Imps FC – FC Midtjylland
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Europa Point Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 07/12 19:24_
 
-- **1X2:** 1 **8.50**  ·  X **5.00**  ·  2 **1.33**
-- **Doble oportunidad:** 1X **3.25**  ·  12 **1.17**  ·  X2 **1.08**
+- **1X2:** 1 **9.00**  ·  X **5.00**  ·  2 **1.33**
+- **Doble oportunidad:** 1X **3.25**  ·  12 **1.17**  ·  X2 **1.07**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
     - 1,5: más **1.12** · menos **6.00**
@@ -46,7 +46,7 @@ _Actualizadas: 06/12 21:28_
 - **Win Both Halves:** 1 **29.00**  ·  2 **2.75**
 - **Results/Both Teams Score:** Home/Yes **13.00**  ·  Draw/Yes **6.00**  ·  Away/Yes **2.62**  ·  Home/No **17.00**  ·  Draw/No **19.00**  ·  Away/No **2.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **4.50**  ·  u/yes 2.5 **10.00**  ·  u/no 2.5 **3.40**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.88**  ·  Más de 4.5 **1.90**  ·  Menos de 4.5 **1.90**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.90**  ·  Menos de 4.5 **1.90**
 - **Away Player Shots On Target Total:** Gue-Sung Cho **8.50**  ·  Edward Chilufya **13.00**  ·  Denil Castillo **34.00**  ·  Ousmane Diao **10.00**  ·  Pedro Bravo **29.00**  ·  Victor Bak Jensen **51.00**  ·  Mads Sorensen **15.00**  ·  David Martinez **29.00**  ·  Friday Etim **5.50**  ·  Alamara Djabi **19.00**  ·  Kjell-Arik Watjen **26.00**  ·  Mikael Uhre **21.00**  ·  Julius Emefile **23.00**  ·  Mikel Gogorza **9.00**  ·  Rasmus Kristensen **23.00**  ·  Martin Erlic **12.00**  ·  Hyun-seok Hong **23.00**  ·  Philip Billing **29.00**
 - **Anytime Goal Scorer:** Gue-Sung Cho **2.20**  ·  Alvaro Romero **6.50**  ·  Magnus Jensen **4.75**  ·  Mileta Rajovic **1.80**  ·  Edward Chilufya **2.20**  ·  Sofus Johannesen **4.00**  ·  Denil Castillo **4.00**  ·  Ousmane Diao **5.50**  ·  Pedro Bravo **6.00**  ·  Victor Bak Jensen **6.00**  ·  Mads Sorensen **7.50**  ·  David Martinez **2.50**  ·  Lee Casciaro **4.75**  ·  Graeme Torrilla **11.00**  ·  Ethan Britto **8.00**  ·  Ethan Jolley **13.00**  ·  Bernardo Lopes **15.00**  ·  Friday Etim **1.80**  ·  Alamara Djabi **4.00**  ·  Toni Garcia **8.00**  ·  Kike Gomez **4.33**  ·  Christian Rutjens **21.00**  ·  Gonzalez Nano **9.00**  ·  Armando Mandi **11.00**  ·  Martinez Joe **11.00**  ·  Ayman El Ghobashy **4.00**  ·  Kjell-Arik Watjen **4.33**  ·  Mikael Uhre **2.20**  ·  Andreas Maxso **8.00**  ·  Julius Emefile **2.62**  ·  Stanley Iheanacho **2.20**  ·  Beni Junior Dje **5.50**  ·  Julliani Eersteling **13.00**  ·  Yussef Flalhi Idrissi **6.50**  ·  Leon Mason **6.50**  ·  Facundo Alvarez **6.50**  ·  Manu Toledano **4.00**  ·  Nico Pinto **6.50**  ·  Frederik Vestergaard **4.00**  ·  Joseph Okuaghare **4.75**  ·  Aly Coulibaly **8.00**  ·  Jay Coombes **15.00**  ·  Cardoza Tomas Gabri **15.00**  ·  Mikel Gogorza **2.38**  ·  Abdou Aziz Ndiaye **5.50**  ·  Rasmus Kristensen **6.00**  ·  Martin Erlic **8.00**  ·  Hyun-seok Hong **2.62**  ·  Philip Billing **4.00**  ·  Alex Mula **6.50**
 

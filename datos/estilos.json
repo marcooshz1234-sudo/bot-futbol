@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07 12:39",
+ "generado": "2026-12-07 19:25",
  "estilos": {
   "datos-rachas": {
    "nota": 0.959,
@@ -128,9 +128,9 @@
    "verdes": 0
   },
   "combi-500": {
-   "nota": 1.25,
+   "nota": 1.375,
    "posts_threads": 1,
-   "resultados": 1,
+   "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1575204": {
@@ -218,7 +218,7 @@
    "verdes": 0
   },
   "pick-seguro": {
-   "nota": 3.229,
+   "nota": 2.929,
    "posts_threads": 11,
    "resultados": 2,
    "verdes": 1
@@ -1154,9 +1154,9 @@
    "verdes": 0
   },
   "loca-th-1440-escudos": {
-   "nota": 1.156,
+   "nota": 1.281,
    "posts_threads": 3,
-   "resultados": 1,
+   "resultados": 0,
    "verdes": 0
   },
   "estrella-1636255": {
@@ -1190,9 +1190,9 @@
    "verdes": 0
   },
   "estrella-1575235": {
-   "nota": 0.798,
+   "nota": 0.923,
    "posts_threads": 1,
-   "resultados": 1,
+   "resultados": 0,
    "verdes": 0
   },
   "loca-th-1520-reto": {

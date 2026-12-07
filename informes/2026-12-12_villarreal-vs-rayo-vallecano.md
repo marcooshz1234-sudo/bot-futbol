@@ -1,0 +1,187 @@
+# Villarreal – Rayo Vallecano
+**LaLiga** · Regular Season - 16 · 12/12/2026 16:15 (hora España) · Estadio de la Ceramica
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+
+## Cuotas Bet365
+_Actualizadas: 06/12 21:30_
+
+- **1X2:** 1 **1.60**  ·  X **4.10**  ·  2 **5.00**
+- **Doble oportunidad:** 1X **1.17**  ·  12 **1.22**  ·  X2 **2.30**
+- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
+- **Goles más/menos:**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.57** · menos **2.38**
+    - 3,5: más **2.38** · menos **1.57**
+    - 4,5: más **4.33** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del local:**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.53** · menos **2.38**
+    - 2,5: más **2.62** · menos **1.44**
+    - 3,5: más **5.50** · menos **1.14**
+    - 4,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
+- **Córners más/menos:**
+    - 10,5: más **1.83** · menos **1.83**
+- **1X2 descanso:** 1 **2.10**  ·  X **2.50**  ·  2 **5.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **1.33**  ·  2 **2.62**
+- **To Score In Both Halves By Teams:** 1 **2.20**  ·  2 **5.00**
+- **Win Both Halves:** 1 **4.00**  ·  2 **19.00**
+- **Results/Both Teams Score:** Home/Yes **3.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **8.00**  ·  Home/No **3.25**  ·  Draw/No **17.00**  ·  Away/No **11.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **3.10**
+- **Home Corners Over/Under:**
+    - 6,5: más **1.83** · menos **1.83**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.73** · menos **2.00**
+- **Away Player Shots On Target Total:** Alexandre Alemao **8.50**  ·  Jozhua Vertrouwd **26.00**  ·  Luiz Felipe **26.00**  ·  Ivan Balliu **201.00**  ·  Nicolas Pepe **21.00**  ·  Georges Mikautadze **19.00**  ·  Pathe Ciss **11.00**  ·  Santiago Mourino **8.50**  ·  Giorgi Tsitaishvili **67.00**  ·  Mujaid Sadick **26.00**  ·  Moreno Gerard **21.00**  ·  Ayoze Perez **10.00**  ·  Alvaro Garcia **34.00**  ·  Isi Palazon **41.00**  ·  Pedro Diaz **41.00**  ·  Oscar Valentin **81.00**  ·  Pelayo Fernandez **21.00**  ·  Fran Perez **41.00**  ·  Adria Pedrosa **26.00**  ·  Tajon Buchanan **23.00**  ·  Santiago Comesana **26.00**  ·  Tani Oluwaseyi **11.00**  ·  Alex Freeman **9.50**  ·  Nathan-Dylan Saliba **26.00**  ·  Carlos Macia **15.00**  ·  Alberto Moleiro **17.00**  ·  Cheikh Thiam **41.00**  ·  Bouare Gnangoro **11.00**  ·  Ilias Akhomach **26.00**  ·  Pape Gueye **19.00**  ·  Sergi Cardona **29.00**  ·  Andrei Ratiu **101.00**  ·  Florian Lejeune **17.00**  ·  Jorge De Frutos **26.00**  ·  Sergio Camello **29.00**  ·  Renato Veiga **23.00**  ·  Pau Navarro **11.00**  ·  Logan Costa **17.00**  ·  Randy Nteka **19.00**  ·  Juan Foyth **15.00**  ·  Cabrera Unai Lopez **81.00**  ·  Alassane Diatta **21.00**  ·  Carlos Romero **41.00**  ·  Marash Kumbulla **21.00**  ·  Rayane Belaid **41.00**
+- **Home Player Shots:** Nathan-Dylan Saliba - 1 **1.33**  ·  Nathan-Dylan Saliba - 2 **2.38**  ·  Nathan-Dylan Saliba - 3 **5.50**  ·  Nathan-Dylan Saliba - 4 **13.00**  ·  Alberto Moleiro - 1 **1.01**  ·  Ayoze Perez - 1 **1.02**  ·  Moreno Gerard - 1 **1.02**  ·  Nicolas Pepe - 1 **1.01**  ·  Tani Oluwaseyi - 1 **1.02**  ·  Ilias Akhomach - 1 **1.02**  ·  Cheikh Thiam - 1 **1.33**  ·  Pape Gueye - 1 **1.07**  ·  Tajon Buchanan - 1 **1.05**  ·  Alex Freeman - 1 **1.33**  ·  Carlos Romero - 1 **1.17**  ·  Santiago Comesana - 1 **1.33**  ·  Carlos Macia - 1 **1.33**  ·  Sergi Cardona - 1 **1.28**  ·  Renato Veiga - 1 **1.40**  ·  Santiago Mourino - 1 **1.40**  ·  Pau Navarro - 1 **1.53**  ·  Logan Costa - 1 **1.73**  ·  Juan Foyth - 1 **1.83**  ·  Georges Mikautadze - 2 **1.03**  ·  Alberto Moleiro - 2 **1.10**  ·  Ayoze Perez - 2 **1.12**  ·  Moreno Gerard - 2 **1.12**  ·  Nicolas Pepe - 2 **1.10**  ·  Tani Oluwaseyi - 2 **1.14**  ·  Ilias Akhomach - 2 **1.17**  ·  Cheikh Thiam - 2 **2.38**  ·  Pape Gueye - 2 **1.36**  ·  Tajon Buchanan - 2 **1.25**  ·  Alex Freeman - 2 **2.38**  ·  Carlos Romero - 2 **1.73**  ·  Santiago Comesana - 2 **2.38**  ·  Carlos Macia - 2 **2.38**  ·  Sergi Cardona - 2 **2.20**  ·  Renato Veiga - 2 **2.62**  ·  Santiago Mourino - 2 **2.62**  ·  Pau Navarro - 2 **3.40**  ·  Logan Costa - 2 **4.33**  ·  Juan Foyth - 2 **5.00**  ·  Georges Mikautadze - 3 **1.12**  ·  Alberto Moleiro - 3 **1.30**  ·  Ayoze Perez - 3 **1.40**  ·  Moreno Gerard - 3 **1.40**  ·  Nicolas Pepe - 3 **1.33**  ·  Tani Oluwaseyi - 3 **1.44**  ·  Ilias Akhomach - 3 **1.53**  ·  Cheikh Thiam - 3 **5.00**  ·  Pape Gueye - 3 **2.10**  ·  Tajon Buchanan - 3 **1.73**  ·  Alex Freeman - 3 **5.50**  ·  Carlos Romero - 3 **3.25**  ·  Santiago Comesana - 3 **5.50**  ·  Carlos Macia - 3 **5.00**  ·  Sergi Cardona - 3 **4.50**  ·  Renato Veiga - 3 **6.00**  ·  Santiago Mourino - 3 **6.00**  ·  Pau Navarro - 3 **9.00**  ·  Logan Costa - 3 **13.00**  ·  Juan Foyth - 3 **15.00**  ·  Georges Mikautadze - 4 **1.33**  ·  Alberto Moleiro - 4 **1.73**  ·  Ayoze Perez - 4 **1.91**  ·  Moreno Gerard - 4 **1.91**  ·  Nicolas Pepe - 4 **1.80**  ·  Tani Oluwaseyi - 4 **2.00**  ·  Ilias Akhomach - 4 **2.20**  ·  Cheikh Thiam - 4 **13.00**  ·  Pape Gueye - 4 **3.75**  ·  Tajon Buchanan - 4 **2.75**  ·  Alex Freeman - 4 **13.00**  ·  Carlos Romero - 4 **6.50**  ·  Santiago Comesana - 4 **13.00**  ·  Carlos Macia - 4 **13.00**  ·  Sergi Cardona - 4 **11.00**  ·  Renato Veiga - 4 **15.00**  ·  Santiago Mourino - 4 **15.00**  ·  Georges Mikautadze - 5 **1.73**  ·  Alberto Moleiro - 5 **2.62**  ·  Ayoze Perez - 5 **3.00**  ·  Moreno Gerard - 5 **3.00**  ·  Nicolas Pepe - 5 **2.62**  ·  Tani Oluwaseyi - 5 **3.40**  ·  Ilias Akhomach - 5 **3.75**  ·  Cheikh Thiam - 5 **21.00**  ·  Pape Gueye - 5 **7.00**  ·  Tajon Buchanan - 5 **5.00**  ·  Georges Mikautadze - 6 **2.38**  ·  Alberto Moleiro - 6 **4.33**  ·  Ayoze Perez - 6 **5.00**  ·  Moreno Gerard - 6 **5.00**  ·  Nicolas Pepe - 6 **4.33**  ·  Tani Oluwaseyi - 6 **5.50**  ·  Ilias Akhomach - 6 **6.50**  ·  Pape Gueye - 6 **15.00**  ·  Tajon Buchanan - 6 **10.00**  ·  Georges Mikautadze - 7 **3.50**  ·  Alberto Moleiro - 7 **8.00**  ·  Ayoze Perez - 7 **10.00**  ·  Moreno Gerard - 7 **10.00**  ·  Nicolas Pepe - 7 **8.00**  ·  Tani Oluwaseyi - 7 **11.00**  ·  Ilias Akhomach - 7 **13.00**  ·  Georges Mikautadze - 8 **6.00**  ·  Alberto Moleiro - 8 **13.00**  ·  Ayoze Perez - 8 **17.00**  ·  Moreno Gerard - 8 **17.00**  ·  Nicolas Pepe - 8 **15.00**  ·  Georges Mikautadze - 9 **10.00**  ·  Georges Mikautadze - 10 **17.00**  ·  Pau Navarro - 4 **21.00**  ·  Sergi Cardona - 5 **21.00**  ·  Carlos Macia - 5 **21.00**  ·  Carlos Romero - 5 **15.00**  ·  Tani Oluwaseyi - 8 **19.00**  ·  Alassane Diatta - 2 **1.67**  ·  Nizar El Jmili - 3 **2.20**  ·  Alassane Diatta - 1 **1.14**  ·  Nizar El Jmili - 1 **1.08**  ·  Nizar El Jmili - 2 **1.40**  ·  Alassane Diatta - 3 **3.00**  ·  Nizar El Jmili - 4 **3.75**  ·  Alassane Diatta - 4 **6.00**  ·  Nizar El Jmili - 5 **8.00**  ·  Alassane Diatta - 5 **13.00**  ·  Nizar El Jmili - 6 **15.00**  ·  Ilias Akhomach - 8 **21.00**  ·  Alberto Moleiro - 9 **21.00**  ·  Nicolas Pepe - 9 **21.00**  ·  Georges Mikautadze - 11 **21.00**  ·  Alassane Diatta - 6 **21.00**  ·  Pape Gueye - 7 **21.00**  ·  Tajon Buchanan - 7 **19.00**  ·  Jose Gaitan Diaz - 1 **1.05**  ·  Jose Gaitan Diaz - 2 **1.28**  ·  Jose Gaitan Diaz - 3 **1.83**  ·  Jose Gaitan Diaz - 4 **3.00**  ·  Jose Gaitan Diaz - 5 **5.50**  ·  Jose Gaitan Diaz - 6 **11.00**  ·  Jose Gaitan Diaz - 7 **21.00**
+- **Away Player Shots:** Pedro Diaz - 3 **2.62**  ·  Pedro Diaz - 4 **5.00**  ·  Pedro Diaz - 5 **11.00**  ·  Pedro Diaz - 6 **21.00**  ·  Pedro Diaz - 2 **1.57**  ·  Mujaid Sadick - 1 **2.50**  ·  Mujaid Sadick - 2 **9.00**  ·  Mujaid Sadick - 3 **21.00**  ·  Adria Pedrosa - 1 **1.57**  ·  Adria Pedrosa - 2 **3.50**  ·  Adria Pedrosa - 3 **10.00**  ·  Adria Pedrosa - 4 **21.00**  ·  Sergio Camello - 1 **1.02**  ·  Alexandre Alemao - 1 **1.05**  ·  Jorge De Frutos - 1 **1.08**  ·  Randy Nteka - 1 **1.11**  ·  Alvaro Garcia - 1 **1.06**  ·  Isi Palazon - 1 **1.11**  ·  Fran Perez - 1 **1.12**  ·  Pedro Diaz - 1 **1.12**  ·  Florian Lejeune - 1 **1.40**  ·  Cabrera Unai Lopez - 1 **1.44**  ·  Pathe Ciss - 1 **1.53**  ·  Andrei Ratiu - 1 **2.00**  ·  Jozhua Vertrouwd - 1 **1.83**  ·  Oscar Valentin - 1 **2.25**  ·  Luiz Felipe - 1 **2.50**  ·  Pelayo Fernandez - 1 **2.50**  ·  Ivan Balliu - 1 **3.00**  ·  Sergio Camello - 2 **1.17**  ·  Alexandre Alemao - 2 **1.28**  ·  Jorge De Frutos - 2 **1.40**  ·  Randy Nteka - 2 **1.53**  ·  Alvaro Garcia - 2 **1.33**  ·  Isi Palazon - 2 **1.50**  ·  Fran Perez - 2 **1.62**  ·  Florian Lejeune - 2 **2.62**  ·  Cabrera Unai Lopez - 2 **3.00**  ·  Pathe Ciss - 2 **3.40**  ·  Andrei Ratiu - 2 **6.00**  ·  Jozhua Vertrouwd - 2 **5.00**  ·  Oscar Valentin - 2 **8.00**  ·  Luiz Felipe - 2 **9.00**  ·  Pelayo Fernandez - 2 **9.00**  ·  Ivan Balliu - 2 **11.00**  ·  Sergio Camello - 3 **1.53**  ·  Alexandre Alemao - 3 **1.80**  ·  Jorge De Frutos - 3 **2.20**  ·  Randy Nteka - 3 **2.50**  ·  Alvaro Garcia - 3 **1.91**  ·  Isi Palazon - 3 **2.50**  ·  Fran Perez - 3 **2.75**  ·  Florian Lejeune - 3 **6.00**  ·  Cabrera Unai Lopez - 3 **7.00**  ·  Pathe Ciss - 3 **9.00**  ·  Andrei Ratiu - 3 **19.00**  ·  Jozhua Vertrouwd - 3 **15.00**  ·  Sergio Camello - 4 **2.20**  ·  Alexandre Alemao - 4 **3.00**  ·  Jorge De Frutos - 4 **3.75**  ·  Randy Nteka - 4 **4.50**  ·  Alvaro Garcia - 4 **3.40**  ·  Isi Palazon - 4 **4.50**  ·  Fran Perez - 4 **5.50**  ·  Florian Lejeune - 4 **15.00**  ·  Sergio Camello - 5 **3.75**  ·  Alexandre Alemao - 5 **5.50**  ·  Jorge De Frutos - 5 **8.00**  ·  Randy Nteka - 5 **10.00**  ·  Alvaro Garcia - 5 **6.50**  ·  Isi Palazon - 5 **10.00**  ·  Sergio Camello - 6 **6.50**  ·  Alvaro Garcia - 6 **13.00**  ·  Alvaro Garcia - 7 **21.00**  ·  Alexandre Alemao - 6 **11.00**  ·  Oscar Valentin - 3 **21.00**  ·  Pelayo Fernandez - 3 **21.00**  ·  Luiz Felipe - 3 **21.00**  ·  Pathe Ciss - 4 **21.00**  ·  Cabrera Unai Lopez - 4 **19.00**  ·  Randy Nteka - 6 **21.00**  ·  Ivan Alonso - 1 **1.20**  ·  Giorgi Tsitaishvili - 1 **1.25**  ·  Marco de Las Sias - 1 **1.83**  ·  Marash Kumbulla - 1 **2.50**  ·  Ivan Alonso - 2 **1.83**  ·  Giorgi Tsitaishvili - 2 **2.10**  ·  Marco de Las Sias - 2 **5.00**  ·  Marash Kumbulla - 2 **9.00**  ·  Ivan Alonso - 3 **3.50**  ·  Giorgi Tsitaishvili - 3 **4.33**  ·  Marco de Las Sias - 3 **15.00**  ·  Marash Kumbulla - 3 **21.00**  ·  Ivan Alonso - 4 **8.00**  ·  Giorgi Tsitaishvili - 4 **10.00**  ·  Fran Perez - 5 **11.00**  ·  Ivan Alonso - 5 **17.00**  ·  Giorgi Tsitaishvili - 5 **21.00**  ·  Jorge De Frutos - 6 **15.00**  ·  Isi Palazon - 6 **19.00**  ·  Fran Perez - 6 **21.00**  ·  Alexandre Alemao - 7 **21.00**  ·  Sergio Camello - 7 **13.00**  ·  Sergio Camello - 8 **21.00**  ·  Bouare Gnangoro - 1 **1.14**  ·  Bouare Gnangoro - 2 **1.67**  ·  Bouare Gnangoro - 3 **3.00**  ·  Bouare Gnangoro - 4 **6.00**  ·  Bouare Gnangoro - 5 **13.00**  ·  Rayane Belaid - 1 **1.33**  ·  Rayane Belaid - 2 **2.38**  ·  Rayane Belaid - 3 **5.50**  ·  Rayane Belaid - 4 **13.00**  ·  Bouare Gnangoro - 6 **21.00**
+- **Anytime Goal Scorer:** Alexandre Alemao **3.40**  ·  Jozhua Vertrouwd **11.00**  ·  Luiz Felipe **17.00**  ·  Ivan Balliu **21.00**  ·  Nicolas Pepe **2.30**  ·  Georges Mikautadze **2.00**  ·  Pathe Ciss **7.50**  ·  Santiago Mourino **6.50**  ·  Giorgi Tsitaishvili **7.00**  ·  Mujaid Sadick **17.00**  ·  Moreno Gerard **2.20**  ·  Ayoze Perez **2.20**  ·  Alvaro Garcia **4.00**  ·  Isi Palazon **5.00**  ·  Pedro Diaz **4.50**  ·  Oscar Valentin **13.00**  ·  Pelayo Fernandez **17.00**  ·  Fran Perez **5.00**  ·  Adria Pedrosa **11.00**  ·  Tajon Buchanan **3.25**  ·  Santiago Comesana **6.00**  ·  Tani Oluwaseyi **2.30**  ·  Alex Freeman **6.00**  ·  Nathan-Dylan Saliba **6.00**  ·  Carlos Macia **6.00**  ·  Jose Gaitan Diaz **3.10**  ·  Alberto Moleiro **2.75**  ·  Ivan Alonso **5.00**  ·  Cheikh Thiam **6.00**  ·  Nizar El Jmili **3.60**  ·  Bouare Gnangoro **4.50**  ·  Ilias Akhomach **2.75**  ·  Pape Gueye **4.50**  ·  Sergi Cardona **6.50**  ·  Andrei Ratiu **13.00**  ·  Florian Lejeune **8.50**  ·  Jorge De Frutos **3.60**  ·  Sergio Camello **3.10**  ·  Renato Veiga **7.00**  ·  Pau Navarro **7.50**  ·  Logan Costa **9.50**  ·  Randy Nteka **4.00**  ·  Juan Foyth **11.00**  ·  Marco de Las Sias **11.00**  ·  Cabrera Unai Lopez **8.50**  ·  Alassane Diatta **4.50**  ·  Carlos Romero **5.00**  ·  Marash Kumbulla **17.00**  ·  Rayane Belaid **6.00**
+- **Player to Score or Assist:** Alexandre Alemao **2.75**  ·  Jozhua Vertrouwd **5.00**  ·  Luiz Felipe **8.00**  ·  Ivan Balliu **8.50**  ·  Nicolas Pepe **1.67**  ·  Georges Mikautadze **1.57**  ·  Pathe Ciss **4.33**  ·  Santiago Mourino **3.75**  ·  Giorgi Tsitaishvili **4.00**  ·  Mujaid Sadick **11.00**  ·  Moreno Gerard **1.73**  ·  Ayoze Perez **1.73**  ·  Alvaro Garcia **2.62**  ·  Isi Palazon **3.20**  ·  Pedro Diaz **3.10**  ·  Oscar Valentin **7.00**  ·  Pelayo Fernandez **9.50**  ·  Fran Perez **3.10**  ·  Adria Pedrosa **5.50**  ·  Tajon Buchanan **2.10**  ·  Santiago Comesana **3.10**  ·  Tani Oluwaseyi **1.67**  ·  Alex Freeman **3.00**  ·  Nathan-Dylan Saliba **3.20**  ·  Carlos Macia **3.20**  ·  Jose Gaitan Diaz **1.95**  ·  Alberto Moleiro **1.83**  ·  Ivan Alonso **3.20**  ·  Cheikh Thiam **2.60**  ·  Nizar El Jmili **2.05**  ·  Bouare Gnangoro **3.00**  ·  Ilias Akhomach **1.91**  ·  Pape Gueye **2.88**  ·  Sergi Cardona **3.50**  ·  Andrei Ratiu **4.75**  ·  Florian Lejeune **5.50**  ·  Jorge De Frutos **2.75**  ·  Sergio Camello **2.50**  ·  Renato Veiga **4.50**  ·  Pau Navarro **4.75**  ·  Logan Costa **7.00**  ·  Randy Nteka **2.88**  ·  Juan Foyth **5.00**  ·  Marco de Las Sias **7.50**  ·  Cabrera Unai Lopez **4.00**  ·  Alassane Diatta **2.88**  ·  Carlos Romero **2.88**  ·  Marash Kumbulla **11.00**  ·  Rayane Belaid **3.40**
+
+## Estadísticas de equipo
+| | Villarreal (total) | Villarreal en casa | Rayo Vallecano (total) | Rayo Vallecano fuera |
+|---|---|---|---|---|
+| Partidos analizados | 22 | 9 | 16 | 9 |
+| Forma (últimos 5) | VVVVD | VVDDE | VEVDD | EVDVE |
+| Balance | 10V 3E 9D | 4V 1E 4D | 6V 4E 6D | 2V 3E 4D |
+| Goles a favor / partido | 1,82 | 1,56 | 1,56 | 1,56 |
+| Goles en contra / partido | 1,59 | 1,67 | 1,81 | 2,22 |
+| Goles a favor 1ª parte | 0,82 | 0,56 | 0,75 | 0,67 |
+| Goles a favor 2ª parte | 1,00 | 1,00 | 0,81 | 0,89 |
+| Goles en contra 1ª parte | 0,77 | 1,00 | 0,81 | 0,89 |
+| Goles en contra 2ª parte | 0,82 | 0,67 | 1,00 | 1,33 |
+| Más de 1,5 goles | 77% | 78% | 81% | 78% |
+| Más de 2,5 goles | 73% | 67% | 62% | 56% |
+| Más de 3,5 goles | 55% | 56% | 31% | 44% |
+| Ambos marcan | 64% | 56% | 69% | 78% |
+| Portería a cero | 18% | 22% | 12% | 11% |
+| Se queda sin marcar | 23% | 33% | 19% | 11% |
+| xG a favor | 1,68 | 1,90 | 1,41 | 1,41 |
+| xG en contra | 1,43 | 1,24 | 1,50 | 1,62 |
+| Tiros / partido | 14,6 | 17,4 | 15,9 | 15,3 |
+| Tiros a puerta / partido | 5,2 | 5,7 | 5,1 | 4,6 |
+| Tiros recibidos | 13,1 | 11,8 | 14,3 | 14,9 |
+| Tiros a puerta recibidos | 4,0 | 4,2 | 4,8 | 5,6 |
+| Posesión media % | 55 | 57 | 52 | 52 |
+| Córners a favor | 5,9 | 7,0 | 5,8 | 5,2 |
+| Córners en contra | 5,5 | 4,0 | 5,3 | 5,6 |
+| Córners a favor 1ª parte | 3,4 | 4,0 | 2,4 | 1,9 |
+| Córners a favor 2ª parte | 2,5 | 3,0 | 3,4 | 3,2 |
+| Córners totales del partido | 11,4 | 11,0 | 11,1 | 10,8 |
+| Córners totales 1ª parte | 6,2 | 6,4 | 5,0 | 5,0 |
+| Córners totales 2ª parte | 5,2 | 4,6 | 6,1 | 5,7 |
+| Más de 8,5 córners | 76% | 67% | 62% | 67% |
+| Más de 9,5 córners | 71% | 67% | 62% | 67% |
+| Más de 10,5 córners | 62% | 56% | 62% | 67% |
+| Faltas cometidas | 11,8 | 10,7 | 12,4 | 12,0 |
+| Faltas recibidas | 12,1 | 10,3 | 12,4 | 11,2 |
+| Amarillas propias | 2,7 | 2,0 | 2,6 | 2,7 |
+| Amarillas del rival | 2,3 | 1,9 | 2,2 | 2,8 |
+| Rojas / partido | 0,10 | 0,00 | 0,19 | 0,11 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Villarreal | Recibe Villarreal | Tarjetas Villarreal | Goles Rayo Vallecano | Recibe Rayo Vallecano | Tarjetas Rayo Vallecano |
+|---|---|---|---|---|---|---|
+| 1-15' | 5 | 5 | 4 | 4 | 2 | 3 |
+| 16-30' | 7 | 3 | 2 | 4 | 7 | 4 |
+| 31-45' | 6 | 9 | 11 | 4 | 4 | 7 |
+| 46-60' | 6 | 4 | 9 | 8 | 5 | 1 |
+| 61-75' | 6 | 5 | 9 | 2 | 3 | 11 |
+| 76-90' | 10 | 9 | 25 | 3 | 8 | 20 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-05-17 · La Liga: Rayo Vallecano 2-0 Villarreal
+- 2025-11-01 · La Liga: Villarreal 4-0 Rayo Vallecano
+- 2025-02-22 · La Liga: Rayo Vallecano 0-1 Villarreal
+- 2024-12-18 · La Liga: Villarreal 1-1 Rayo Vallecano
+- 2024-04-28 · La Liga: Villarreal 3-0 Rayo Vallecano
+- 2023-09-24 · La Liga: Rayo Vallecano 1-1 Villarreal
+
+## Últimos partidos de Villarreal
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-05 | LaLiga | Villarreal 3-1 Real Sociedad | casa | 8-6 | 19 (7) - 12 (2) | 1-1 |
+| 2026-12-02 | Copa del Rey | Sestao River 1-2 Villarreal | fuera | 8-3 | 12 (5) - 6 (2) | 6-4 |
+| 2026-11-29 | LaLiga | Celta Vigo 1-2 Villarreal | fuera | 2-3 | 5 (2) - 11 (3) | 6-1 |
+| 2026-11-25 | Champions League | Slavia Praha 0-1 Villarreal | fuera | 0-13 | 7 (5) - 13 (1) | 4-2 |
+| 2026-11-22 | LaLiga | Barcelona 3-2 Villarreal | fuera | 0-10 | 4 (2) - 30 (9) | 4-2 |
+| 2026-11-08 | LaLiga | Villarreal 2-0 Getafe | casa | 9-4 | 22 (7) - 9 (1) | 2-2 |
+
+## Jugadores de Villarreal
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Renato Veiga | D | 18 | 1581 | 0 | 1 | 6 | 0,3 | 0 | 0,0 | 15 | 2 | 0,1 | 5 | 0 |
+| P. Gueye | M | 19 | 1523 | 3 | 1 | 30 | 1,6 | 10 | 0,5 | 21 | 41 | 2,2 | 3 | 1 |
+| P. Gulácsi | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| S. Mouriño | D | 18 | 1254 | 2 | 0 | 8 | 0,4 | 6 | 0,3 | 25 | 12 | 0,7 | 7 | 0 |
+| T. Buchanan | M | 18 | 1220 | 3 | 0 | 33 | 1,8 | 14 | 0,8 | 18 | 32 | 1,8 | 5 | 0 |
+| Alberto Moleiro | F | 21 | 1211 | 2 | 6 | 25 | 1,2 | 8 | 0,4 | 11 | 5 | 0,2 | 3 | 0 |
+| Santi Comesaña | M | 20 | 1210 | 0 | 1 | 2 | 0,1 | 2 | 0,1 | 32 | 13 | 0,7 | 5 | 0 |
+| G. Mikautadze | F | 20 | 1164 | 8 | 2 | 36 | 1,8 | 22 | 1,1 | 6 | 20 | 1,0 | 2 | 0 |
+| A. Freeman | D | 20 | 1106 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 7 | 15 | 0,8 | 2 | 0 |
+| Carlos Romero | D | 15 | 942 | 2 | 0 | 9 | 0,6 | 3 | 0,2 | 7 | 10 | 0,7 | 3 | 0 |
+| Ayoze Pérez | F | 20 | 931 | 4 | 6 | 19 | 0,9 | 12 | 0,6 | 15 | 21 | 1,1 | 3 | 0 |
+| Sergi Cardona | D | 16 | 926 | 1 | 1 | 7 | 0,4 | 3 | 0,2 | 20 | 18 | 1,1 | 5 | 0 |
+| Pau Navarro | D | 12 | 866 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 11 | 4 | 0,3 | 3 | 1 |
+| T. Oluwaseyi | M | 16 | 735 | 3 | 0 | 17 | 1,1 | 8 | 0,5 | 11 | 6 | 0,4 | 0 | 0 |
+| C. Macia | M | 14 | 731 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 11 | 6 | 0,4 | 2 | 0 |
+| Nicolas Pépé | M | 12 | 670 | 2 | 1 | 16 | 1,3 | 9 | 0,8 | 2 | 7 | 0,6 | 1 | 0 |
+| Luiz Júnior | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Gerard Moreno | F | 16 | 628 | 2 | 2 | 13 | 0,8 | 5 | 0,3 | 6 | 4 | 0,2 | 0 | 0 |
+| Logan Costa | D | 7 | 623 | 0 | 0 | 5 | 0,7 | 1 | 0,1 | 6 | 3 | 0,4 | 2 | 0 |
+| N. Saliba | M | 10 | 554 | 0 | 1 | 6 | 0,6 | 1 | 0,1 | 11 | 10 | 1,0 | 1 | 0 |
+
+## Últimos partidos de Rayo Vallecano
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-05 | LaLiga | Rayo Vallecano 2-1 Levante | casa | 10-6 | 24 (7) - 14 (4) | 2-0 |
+| 2026-12-01 | Copa del Rey | Europa Fc 4-4 Rayo Vallecano | fuera | 0-1 | 4 (4) - 6 (5) | 5-2 |
+| 2026-11-28 | LaLiga | Real Betis 0-1 Rayo Vallecano | fuera | 2-9 | 13 (4) - 14 (5) | 2-4 |
+| 2026-11-21 | LaLiga | Rayo Vallecano 0-1 Valencia | casa | 8-5 | 21 (5) - 11 (2) | 2-1 |
+| 2026-11-08 | LaLiga | Real Sociedad 1-0 Rayo Vallecano | fuera | 6-7 | 11 (3) - 17 (3) | 2-2 |
+| 2026-10-31 | LaLiga | Rayo Vallecano 3-0 Celta Vigo | casa | 4-3 | 14 (8) - 11 (0) | 2-1 |
+
+## Jugadores de Rayo Vallecano
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| F. Lejeune | D | 15 | 1266 | 0 | 0 | 24 | 1,6 | 6 | 0,4 | 18 | 14 | 0,9 | 2 | 1 |
+| P. Ciss | D | 13 | 1170 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 17 | 11 | 0,8 | 6 | 0 |
+| Unai López | M | 14 | 1144 | 1 | 3 | 14 | 1,0 | 4 | 0,3 | 13 | 12 | 0,9 | 4 | 0 |
+| A. Rațiu | D | 12 | 1026 | 1 | 2 | 9 | 0,8 | 3 | 0,2 | 7 | 12 | 1,0 | 0 | 0 |
+| Sergio Camello | F | 15 | 1014 | 7 | 2 | 34 | 2,3 | 16 | 1,1 | 17 | 19 | 1,3 | 5 | 0 |
+| Jorge de Frutos | M | 14 | 1009 | 5 | 2 | 17 | 1,2 | 12 | 0,9 | 20 | 16 | 1,1 | 1 | 1 |
+| Álvaro García | M | 14 | 955 | 4 | 4 | 17 | 1,2 | 6 | 0,4 | 7 | 4 | 0,3 | 3 | 0 |
+| E. Audero | G | 10 | 900 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Adrià Pedrosa | D | 12 | 897 | 1 | 1 | 9 | 0,8 | 3 | 0,2 | 13 | 10 | 0,8 | 2 | 0 |
+| G. Tsitaishvili | F | 13 | 760 | 0 | 1 | 20 | 1,5 | 5 | 0,4 | 4 | 12 | 0,9 | 4 | 0 |
+| Pedro Díaz | M | 14 | 760 | 0 | 0 | 28 | 2,0 | 6 | 0,4 | 6 | 11 | 0,8 | 0 | 0 |
+| Óscar Valentín | M | 13 | 716 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 13 | 9 | 0,7 | 2 | 0 |
+| Mujaid Sadick | D | 9 | 705 | 1 | 0 | 3 | 0,3 | 2 | 0,2 | 2 | 1 | 0,1 | 0 | 0 |
+| G. Bouare | M | 13 | 608 | 0 | 1 | 4 | 0,3 | 2 | 0,2 | 10 | 9 | 0,7 | 3 | 0 |
+| Iván Balliu | D | 10 | 522 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 4 | 0,4 | 1 | 0 |
+| Isi Palazón | F | 10 | 483 | 0 | 2 | 10 | 1,0 | 3 | 0,3 | 6 | 10 | 1,0 | 1 | 0 |
+| Dani Cárdenas | G | 5 | 450 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
+| Alemão | F | 14 | 423 | 3 | 0 | 11 | 0,8 | 6 | 0,4 | 10 | 11 | 0,8 | 3 | 0 |
+| R. Nteka | M | 9 | 370 | 1 | 0 | 7 | 0,8 | 3 | 0,3 | 8 | 6 | 0,7 | 1 | 0 |
+| Jozhua Vertrouwd | D | 7 | 293 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 7 | 2 | 0,3 | 0 | 0 |

@@ -1,21 +1,21 @@
 # QPR – Wolves
 **Championship** · Regular Season - 20 · 08/12/2026 20:45 (hora España) · Loftus Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 11:23_
+_Actualizadas: 07/12 19:23_
 
 - **1X2:** 1 **3.20**  ·  X **3.25**  ·  2 **2.25**
 - **Doble oportunidad:** 1X **1.62**  ·  12 **1.33**  ·  X2 **1.36**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
-    - 0,5: más **1.05** · menos **11.00**
-    - 1,5: más **1.25** · menos **4.00**
+    - 0,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.28** · menos **3.75**
     - 2,5: más **1.91** · menos **1.91**
     - 3,5: más **3.20** · menos **1.36**
     - 4,5: más **6.00** · menos **1.12**
-    - 5,5: más **11.00** · menos **1.05**
+    - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.62** · menos **1.44**
@@ -30,9 +30,9 @@ _Actualizadas: 07/12 11:23_
     - 2,5: más **4.50** · menos **1.18**
     - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **1.67** · menos **2.10**
-    - 10: más **1.90** · menos **1.90**
-- **Córners 1X2:** 1 **1.95**  ·  X **8.00**  ·  2 **2.05**
+    - 9,5: más **1.73** · menos **2.00**
+    - 10: más **2.00** · menos **1.80**
+- **Córners 1X2:** 1 **2.10**  ·  X **8.00**  ·  2 **1.95**
 - **Tarjetas más/menos:**
     - 3,5: más **1.62** · menos **2.20**
 - **1X2 descanso:** 1 **3.60**  ·  X **2.20**  ·  2 **2.75**
@@ -49,10 +49,10 @@ _Actualizadas: 07/12 11:23_
 - **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.33**  ·  Home/No **6.00**  ·  Draw/No **11.00**  ·  Away/No **4.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.50**
 - **Home Corners Over/Under:**
-    - 4,5: más **1.67** · menos **2.10**
+    - 4,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
     - 4,5: más **1.73** · menos **2.00**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.60**  ·  Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.85**  ·  Menos de 4.5 **1.95**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.92**  ·  Menos de 4.5 **1.88**
 - **Home Team Total Cards:**
     - 2,5: más **2.38** · menos **1.53**
 - **Away Team Total Cards:**

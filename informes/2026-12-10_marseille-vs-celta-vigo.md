@@ -1,10 +1,10 @@
 # Marseille – Celta Vigo
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 07/12 19:24_
 
 - **1X2:** 1 **2.38**  ·  X **3.40**  ·  2 **2.88**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.30**  ·  X2 **1.53**

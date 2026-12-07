@@ -1,10 +1,52 @@
 # Atletico Madrid W – Granad. Tenerife W
 **Liga F** · Regular Season - 13 · 08/12/2026 16:00 (hora España) · Centro Deportivo Wanda
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 07/12 19:23_
+
+- **1X2:** 1 **1.38**  ·  X **4.33**  ·  2 **6.25**
+- **Doble oportunidad:** 1X **1.08**  ·  12 **1.14**  ·  X2 **2.75**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.91**
+- **Goles más/menos:**
+    - 1,5: más **1.17** · menos **4.50**
+    - 2,5: más **1.57** · menos **2.35**
+    - 3,5: más **2.38** · menos **1.53**
+    - 4,5: más **4.00** · menos **1.22**
+    - 5,5: más **7.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **4.50** · menos **1.17**
+    - 3,5: más **9.00** · menos **1.04**
+- **Goles del local:**
+    - 0,5: más **1.08** · menos **7.00**
+    - 1,5: más **1.44** · menos **2.62**
+    - 2,5: más **2.25** · menos **1.57**
+    - 3,5: más **4.33** · menos **1.20**
+    - 4,5: más **8.00** · menos **1.06**
+- **Goles del visitante:**
+    - 0,5: más **1.62** · menos **2.20**
+    - 1,5: más **4.00** · menos **1.22**
+    - 2,5: más **9.00** · menos **1.04**
+- **Córners más/menos:**
+    - 8,5: más **2.00** · menos **1.73**
+- **1X2 descanso:** 1 **1.80**  ·  X **2.60**  ·  2 **6.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **1.22**  ·  2 **3.40**
+- **To Score In Both Halves By Teams:** 1 **2.00**  ·  2 **7.00**
+- **Win Both Halves:** 1 **3.40**  ·  2 **26.00**
+- **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **5.50**  ·  Away/Yes **11.00**  ·  Home/No **2.50**  ·  Draw/No **17.00**  ·  Away/No **13.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **2.88**
+- **Total Corners (1st Half):**
+    - 3,5: más **1.72** · menos **2.08**
 
 ## Estadísticas de equipo
 | | Atletico Madrid W (total) | Atletico Madrid W en casa | Granad. Tenerife W (total) | Granad. Tenerife W fuera |
