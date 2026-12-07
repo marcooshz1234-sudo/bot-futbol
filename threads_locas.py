@@ -957,6 +957,16 @@ NOCHE = {"desde": (21, 0), "hasta": (23, 30), "escudos": 1}   # 16/11 (Marcos): 
 MANANA = ((" HOY", " MAÑANA"), ("DEL DÍA", "DE MAÑANA"), ("Hoy vamos", "Mañana vamos"), (" hoy", " mañana"))
 
 
+def solo_telegram(p):
+    """07/12: los picks sueltos de Telegram (y la escalera de un solo pick, los aciertos…) no salen en Threads
+    (redes.pick_suelto, 16/11) pero ocupaban su hueco: hoy 4 picks de Telegram dejaban 4 medias horas sin nada."""
+    try:
+        import redes as R
+        return bool(R.pick_suelto(p) or R.resultado_sin_cuoton(p))
+    except Exception:
+        return "-pick-" in p.get("id", "")
+
+
 def posts_noche(hoy, ahora=None):
     """16/11 (Marcos: «sí»): de 21:00 a 23:30, cada 30 min, posts locos con los partidos de MAÑANA (cuando ya han
     empezado los de hoy no salía nada hasta la madrugada). Id del día de los partidos («…-loca-th-noche-»)."""
@@ -974,7 +984,7 @@ def posts_noche(hoy, ahora=None):
     for f in ("auto.json", "cola.json"):
         for p in leer(PUB / f, []) or []:
             if p.get("fecha", "")[:10] == hoy and "threads" in (p.get("solo_en") or ["threads"]) \
-                    and not re.search(r"verde|rojo|balance|resumen", p["id"]):
+                    and not re.search(r"verde|rojo|balance|resumen", p["id"]) and not solo_telegram(p):
                 ya.append(datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID))
     previos, con_esc = previos_de(manana)
     salida = []
@@ -1002,7 +1012,7 @@ def posts(dia, desde=None, sin_locas=False):
             if sin_locas and "-loca-th-" in p["id"] and not any((p.get("redes") or {}).values()):
                 continue
             if p.get("fecha", "")[:10] == dia and "threads" in (p.get("solo_en") or ["threads"]) \
-                    and not re.search(r"verde|rojo|balance|resumen", p["id"]):
+                    and not re.search(r"verde|rojo|balance|resumen", p["id"]) and not solo_telegram(p):
                 from bot import MADRID
                 ya.append(datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID))
     previos, con_esc = previos_de(dia)

@@ -18,3 +18,13 @@ class GanadoresDeDia(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HuecosThreads(unittest.TestCase):
+    """07/12: los picks sueltos de Telegram ocupaban huecos de Threads aunque no salen allí."""
+    def test_pick_suelto_no_ocupa(self):
+        import threads_locas as T
+        self.assertTrue(T.solo_telegram({"id": "2026-12-07-pick-extra-cadiz", "sel": ["1|Total - Away|Over 0.5"],
+                                         "texto": "🍀 El Cádiz marca @1,53"}))
+        self.assertFalse(T.solo_telegram({"id": "2026-12-07-loca-th-1300-x100", "sel": ["1|a|b", "2|c|d"],
+                                          "texto": "🍀 a\n🍀 b"}))
