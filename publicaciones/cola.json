@@ -5514,7 +5514,8 @@
     "foto": null,
     "origen": "claude",
     "directo": true,
-    "nota": "06/12 23:30 Marcos: «si el contenido de mañana no es bueno, hazlo tú»"
+    "nota": "06/12 23:30 Marcos: «si el contenido de mañana no es bueno, hazlo tú»",
+    "caducada": "cancelado"
   },
   {
     "id": "2026-12-06-rojo-auto-2026-12-06-pick-seguro-4",
