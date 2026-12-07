@@ -331,9 +331,11 @@ def mismo_pick_tg(p, texto=None, posts=None):
         env = leer(RAIZ / "publicaciones" / "enviados.json", {}) or {}
         posts = [{**x, "mensaje_id": x.get("mensaje_id") or (env.get(x["id"]) or {}).get("mensaje_id")}
                  for x in (leer(RAIZ / "publicaciones" / "cola.json", []) or []) + (leer(RAIZ / "publicaciones" / "auto.json", []) or [])]
+    b = leer(RAIZ / "publicaciones" / "borrados.json", []) or []   # 07/12: lo que Marcos borró no cuenta (Hibernian
+    borrados = set(b if isinstance(b, list) else b)                   # corregido no salía por el original borrado)
     for x in posts:
         if x.get("id", "")[:10] == p.get("id", "")[:10] and x.get("id") != p.get("id") and x.get("mensaje_id") \
-                and _clave_pick(x.get("texto")) == k:
+                and x.get("id") not in borrados and _clave_pick(x.get("texto")) == k:
             return f"el mismo pick ya salió hoy en Telegram ({x['id']})"
     return None
 
