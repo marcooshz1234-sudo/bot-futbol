@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-07",
- "generado": "2026-12-07T21:52+01:00",
+ "generado": "2026-12-07T22:22+01:00",
  "rango": [
   "2026-12-07",
   "2026-12-10"
@@ -488,16 +488,6 @@
      "hora": "2026-12-08T18:45"
     },
     {
-     "sel": "1635749|Away Corners Over/Under|Over 2.5",
-     "texto": "Sabah FA: más de 2,5 córners",
-     "cuota": 1.67,
-     "p": 0.762,
-     "dato": "Sabah FA saca 4,0 córners y el rival concede 4,0",
-     "nota": 0.8640804343092461,
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45"
-    },
-    {
      "sel": "1635749|Away Player Shots|Umarali Rakhmonaliev - 1",
      "texto": "Umarali Rakhmonaliev: 1+ remate",
      "cuota": 1.44,
@@ -533,7 +523,7 @@
      "hora": "2026-12-08T18:45"
     }
    ],
-   "cuota": 10.1
+   "cuota": 6.05
   },
   {
    "equipo": "Viking",
@@ -610,38 +600,6 @@
     }
    ],
    "cuota": 3.21
-  },
-  {
-   "equipo": "Aston Villa",
-   "liga": "Champions League",
-   "partido": "Aston Villa–Paris Saint Germain",
-   "hora": "2026-12-08T21:00",
-   "logo": "https://media.api-sports.io/football/teams/66.png",
-   "patas": [
-    {
-     "sel": "1635618|Home Player Shots|Joao Gomes - 1",
-     "texto": "Joao Gomes: 1+ remate",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-1-0-1-3-1)",
-     "nota": 0.9460000000000001,
-     "equipo": "Aston Villa",
-     "lado": "L",
-     "partido": "Aston Villa–Paris Saint Germain",
-     "hora": "2026-12-08T21:00"
-    },
-    {
-     "sel": "1635618|Home Corners Over/Under|Over 3.5",
-     "texto": "Aston Villa: más de 3,5 córners",
-     "cuota": 1.62,
-     "p": 0.742,
-     "dato": "Aston Villa saca 6,6 córners y el rival concede 3,5",
-     "nota": 0.8188801126069775,
-     "partido": "Aston Villa–Paris Saint Germain",
-     "hora": "2026-12-08T21:00"
-    }
-   ],
-   "cuota": 2.8
   },
   {
    "equipo": "Paris Saint Germain",
@@ -1519,17 +1477,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/209.png"
     },
     {
-     "sel": "1635749|Away Corners Over/Under|Over 2.5",
-     "texto": "Sabah FA: más de 2,5 córners",
+     "sel": "1635749|Home Team Total Cards|Over 1.5",
+     "texto": "Villarreal ve 2 o más tarjetas",
      "cuota": 1.67,
-     "p": 0.762,
-     "dato": "Sabah FA saca 4,0 córners y el rival concede 4,0",
-     "nota": 0.8640804343092461,
+     "p": 0.592,
+     "dato": "2,1 tarjetas de media para Villarreal en este cruce",
+     "nota": 0.592,
      "partido": "Villarreal–Sabah FA",
      "hora": "2026-12-08T18:45",
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/13976.png"
+     "logo_v": "https://media.api-sports.io/football/teams/13976.png",
+     "solo_todo": true
     },
     {
      "sel": "1635633|Player Fouls Committed|Tom Bischof - 1",
@@ -1573,6 +1532,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/228.png"
     },
     {
+     "sel": "1635618|Home Player Shots|Joao Gomes - 1",
+     "texto": "Joao Gomes: 1+ remate",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-1-0-1-3-1)",
+     "nota": 0.9460000000000001,
+     "equipo": "Aston Villa",
+     "lado": "L",
+     "partido": "Aston Villa–Paris Saint Germain",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/66.png",
+     "logo_v": "https://media.api-sports.io/football/teams/85.png"
+    },
+    {
      "sel": "1635626|Home Player Shots|Marc Bernal - 1",
      "texto": "Marc Bernal: 1+ remate",
      "cuota": 1.73,
@@ -1588,34 +1562,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
-     "sel": "1635696|Home Player Shots|Bruno Fernandes - 3",
-     "texto": "Bruno Fernandes: 3+ remates",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,51 por 90' (1-4-3-5-3-5)",
-     "nota": 0.9060000000000001,
-     "equipo": "Manchester United",
-     "lado": "L",
-     "partido": "Manchester United–RB Leipzig",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/33.png",
-     "logo_v": "https://media.api-sports.io/football/teams/173.png"
-    },
-    {
-     "sel": "1635618|Home Corners Over/Under|Over 3.5",
-     "texto": "Aston Villa: más de 3,5 córners",
-     "cuota": 1.62,
-     "p": 0.742,
-     "dato": "Aston Villa saca 6,6 córners y el rival concede 3,5",
-     "nota": 0.8188801126069775,
-     "partido": "Aston Villa–Paris Saint Germain",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/66.png",
-     "logo_v": "https://media.api-sports.io/football/teams/85.png"
-    },
-    {
      "sel": "1635608|Goals Over/Under|Over 2.5",
      "texto": "Más de 2,5 goles",
      "cuota": 1.57,
@@ -1627,10 +1573,23 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/575.png",
      "logo_v": "https://media.api-sports.io/football/teams/645.png"
+    },
+    {
+     "sel": "1635696|Shots.1x2|Home",
+     "texto": "Manchester United remata más que el rival",
+     "cuota": 1.5,
+     "p": 0.685,
+     "dato": "17,3 remates de Manchester United contra 14,0 del rival",
+     "nota": 0.6985681251071265,
+     "partido": "Manchester United–RB Leipzig",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/33.png",
+     "logo_v": "https://media.api-sports.io/football/teams/173.png"
     }
    ],
-   "cuota": 55.08,
-   "prob": 0.144
+   "cuota": 57.66,
+   "prob": 0.103
   },
   {
    "patas": [
@@ -2068,17 +2027,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/13976.png"
     },
     {
-     "sel": "1635744|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners",
-     "cuota": 1.8,
-     "p": 0.758,
-     "dato": "12,0 córners de media en los partidos de los dos",
-     "nota": 0.8794548928260265,
+     "sel": "1635744|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Viking–Feyenoord)",
+     "cuota": 1.33,
+     "p": 0.756,
+     "dato": "marcan los dos en el 100% y el 60% de sus partidos",
+     "nota": 0.756,
      "partido": "Viking–Feyenoord",
      "hora": "2026-12-08T18:45",
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/759.png",
-     "logo_v": "https://media.api-sports.io/football/teams/209.png"
+     "logo_v": "https://media.api-sports.io/football/teams/209.png",
+     "solo_todo": true
     },
     {
      "sel": "1635633|Home Team Total Cards|Over 0.5",
@@ -2121,6 +2081,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/228.png"
     },
     {
+     "sel": "1635618|Away Player Shots|Ferran Torres - 3",
+     "texto": "Ferran Torres: 3+ remates",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,67 por 90' (3-4-3-4-3-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "Paris Saint Germain",
+     "lado": "V",
+     "partido": "Aston Villa–Paris Saint Germain",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/66.png",
+     "logo_v": "https://media.api-sports.io/football/teams/85.png"
+    },
+    {
      "sel": "1635626|Player Fouls Committed|Raphinha - 1",
      "texto": "Raphinha: comete 1+ falta",
      "cuota": 1.73,
@@ -2151,21 +2126,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
-     "sel": "1635618|Home Player Shots|Joao Gomes - 1",
-     "texto": "Joao Gomes: 1+ remate",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-1-0-1-3-1)",
-     "nota": 0.9460000000000001,
-     "equipo": "Aston Villa",
-     "lado": "L",
-     "partido": "Aston Villa–Paris Saint Germain",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/66.png",
-     "logo_v": "https://media.api-sports.io/football/teams/85.png"
-    },
-    {
      "sel": "1635608|Double Chance|Home/Draw",
      "texto": "AEK Athens FC o empate",
      "cuota": 1.5,
@@ -2179,7 +2139,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/645.png"
     }
    ],
-   "cuota": 67.7,
+   "cuota": 44.24,
    "prob": 0.126
   },
   {
@@ -2189,18 +2149,17 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1635744|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Viking–Feyenoord)",
-     "cuota": 1.33,
-     "p": 0.756,
-     "dato": "marcan los dos en el 100% y el 60% de sus partidos",
-     "nota": 0.756,
+     "sel": "1635744|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.53,
+     "p": 0.751,
+     "dato": "2,7 goles de media en las segundas partes de los dos",
+     "nota": 0.8201143990530642,
      "partido": "Viking–Feyenoord",
      "hora": "2026-12-08T18:45",
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/759.png",
-     "logo_v": "https://media.api-sports.io/football/teams/209.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/209.png"
     },
     {
      "sel": "1635749|Away Player Shots Total|Over 9.5",
@@ -2247,14 +2206,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
-     "sel": "1635696|Away Player Shots|Willi Orban - 1",
-     "texto": "Willi Orban: 1+ remate",
-     "cuota": 1.67,
+     "sel": "1635696|Home Player Shots|Bruno Fernandes - 3",
+     "texto": "Bruno Fernandes: 3+ remates",
+     "cuota": 1.53,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,18 por 90' (1-2-0-2-1-1)",
-     "nota": 0.934,
-     "equipo": "RB Leipzig",
-     "lado": "V",
+     "dato": "cumple 5/6 siendo titular · 3,51 por 90' (1-4-3-5-3-5)",
+     "nota": 0.9060000000000001,
+     "equipo": "Manchester United",
+     "lado": "L",
      "partido": "Manchester United–RB Leipzig",
      "hora": "2026-12-08T21:00",
      "liga": "Champions League",
@@ -2262,12 +2221,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
-     "sel": "1635618|Away Player Shots|Ferran Torres - 3",
-     "texto": "Ferran Torres: 3+ remates",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,67 por 90' (3-4-3-4-3-1)",
-     "nota": 0.9060000000000001,
+     "sel": "1635618|Away Player Shots|Achraf Hakimi - 2",
+     "texto": "Achraf Hakimi: 2+ remates",
+     "cuota": 1.73,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 2,22 por 90' (1-2-2-2-3)",
+     "nota": 0.8793928571428572,
      "equipo": "Paris Saint Germain",
      "lado": "V",
      "partido": "Aston Villa–Paris Saint Germain",
@@ -2317,8 +2276,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 49.96,
-   "prob": 0.078
+   "cuota": 59.54,
+   "prob": 0.074
   },
   {
    "clave": "todo-2026-12-09",
