@@ -73,21 +73,9 @@
    "post": "2026-12-02-cuotaza-1648195-f6e283"
   }
  },
- "top": [
-  {
-   "local": "Burgos",
-   "visitante": "Cadiz",
-   "inicio": "2026-12-07T16:15",
-   "texto": "Cadiz o empate",
-   "cuota": 1.91,
-   "justa": 1.94,
-   "ev": -0.017,
-   "fuente": "las otras casas",
-   "edad_h": 6.8
-  }
- ],
+ "top": [],
  "ultima": {
-  "hora": "2026-12-07T04:13",
+  "hora": "2026-12-07T04:55",
   "revisadas": 0,
   "mejor": null
  },
