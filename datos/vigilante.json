@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-07",
  "vistos": {
-  "bucle-lector_canales-2026120417": "2026-12-04T17:48",
   "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3": "2026-12-04T20:00",
   "cuotamov-2026-12-05-loca-th-noche-2100-x100-1575243|Player Fouls Committed|Robin Koch - 1": "2026-12-04T20:12",
   "foto-2026-12-04-pick-extra-espanyol-marca": "2026-12-04T20:22",
@@ -147,24 +146,24 @@
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (pick-extra-malaga-corners, loca-th-1630-lista-corners, loca-th-1830-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1565321|Total - Away|Over 0.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
+   "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1900-x50, loca-th-1830-x50)"
   },
   {
    "clave": "repe-2026-12-07-1575554|To Win Either Half|Home",
    "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1000-x50, loca-th-1700-escudos, loca-th-1900-x50, loca-th-1730-escudos, loca-th-1830-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1900-x50, loca-th-1830-x50)"
-  },
-  {
-   "clave": "repe-2026-12-07-1565325|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1400-reto, loca-th-1500-escudos)"
+   "clave": "repe-2026-12-07-1565321|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
   },
   {
    "clave": "repe-2026-12-07-1565325|To Win Either Half|Away",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1500-escudos, loca-th-1530-x100)"
+  },
+  {
+   "clave": "repe-2026-12-07-1565325|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1400-reto, loca-th-1500-escudos)"
   },
   {
    "clave": "repe-2026-12-07-1575554|Double Chance|Draw/Away",
@@ -183,12 +182,12 @@
    "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1700-escudos, loca-th-1900-x50, loca-th-1730-escudos, loca-th-1830-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1570481|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1900-x50, loca-th-2030-reto)"
-  },
-  {
    "clave": "repe-2026-12-07-1576551|Both Teams Score|Yes",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1530-x100, loca-th-1830-x50)"
+  },
+  {
+   "clave": "repe-2026-12-07-1570481|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1900-x50, loca-th-2030-reto)"
   },
   {
    "clave": "repe-2026-12-07-1570481|Double Chance|Draw/Away",
@@ -215,7 +214,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-07T17:43",
+ "revisado": "2026-12-07T17:53",
  "historial": [
   {
    "hora": "2026-12-07T17:35",

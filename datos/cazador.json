@@ -73,9 +73,21 @@
    "post": "2026-12-02-cuotaza-1648195-f6e283"
   }
  },
- "top": [],
+ "top": [
+  {
+   "local": "Sevilla",
+   "visitante": "Malaga",
+   "inicio": "2026-12-07T21:00",
+   "texto": "Sevilla marca 2 o más",
+   "cuota": 1.57,
+   "justa": 1.6,
+   "ev": -0.02,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  }
+ ],
  "ultima": {
-  "hora": "2026-12-07T17:24",
+  "hora": "2026-12-07T17:53",
   "revisadas": 0,
   "mejor": null
  },
