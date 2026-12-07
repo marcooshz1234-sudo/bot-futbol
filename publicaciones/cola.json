@@ -5691,7 +5691,10 @@
       "instagram_reel": null,
       "instagram_story": null,
       "facebook": null
-    }
+    },
+    "foto_tg": "publicaciones/media/2026-12-07-pick-extra-malaga-corners.tg.jpg",
+    "enviado": "2026-12-07T19:30",
+    "mensaje_id": 781
   },
   {
     "id": "2026-12-07-pick-tip-3",
@@ -5734,6 +5737,13 @@
     "foto_tg": "publicaciones/media/2026-12-07-pick-tip-3b.tg.jpg",
     "aviso_sin_sel": true,
     "enviado": "2026-12-07T19:14",
-    "mensaje_id": 780
+    "mensaje_id": 780,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
