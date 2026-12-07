@@ -11881,13 +11881,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16713",
-   "fecha": "2026-11-29T16:02",
-   "texto": "✅🟨✅🟨✅🟨✅🟨✅🟨✅",
-   "foto": false,
-   "visto": "2026-11-29T16:11"
-  },
-  {
    "id": "-1001393609245/16714",
    "fecha": "2026-11-29T16:15",
    "texto": "",
@@ -13361,6 +13354,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-07T18:33"
+  },
+  {
+   "id": "-1001393609245/16919",
+   "fecha": "2026-12-07T19:12",
+   "texto": "ÚLTIMOS MINUTOS PARA ENTRAR 🔒",
+   "foto": false,
+   "visto": "2026-12-07T19:24"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -16339,13 +16339,6 @@
  ],
  "STAKE REAL | JB APUESTAS": [
   {
-   "id": "-1001938149766/13192",
-   "fecha": "2026-11-30T15:14",
-   "texto": "NUEVA SEMANA 🇪🇸\n\nFeliz lunes muchachos, arranca una nueva semana y yo estoy más motivado que nunca. Hoy hay muchísimo fútbol, y Miércoles como sabéis, juegan 🇪🇸 y 🇪🇸, por lo que se vienen días de hacer mucho dinero. 💵",
-   "foto": false,
-   "visto": "2026-11-30T15:17"
-  },
-  {
    "id": "-1001938149766/13191",
    "fecha": "2026-11-30T15:14",
    "texto": "",
@@ -17831,6 +17824,14 @@
    "texto": "El stakazo del VENEZIA ya es verde en tan solo 20 minutos….",
    "foto": false,
    "visto": "2026-12-07T18:56"
+  },
+  {
+   "id": "-1001938149766/13395",
+   "fecha": "2026-12-07T19:23",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-07T19:24",
+   "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13395.jpg"
   }
  ],
  "ENZO TIPSTER🇦🇷": [
@@ -20859,28 +20860,6 @@
  ],
  "OC TIPSTER": [
   {
-   "id": "-1002538677212/5150",
-   "fecha": "2026-11-22T15:57",
-   "texto": "STAKE 1.5 ❌\n\nLamentable partido del Villarreal que se ha adelantado 0-2 en 2 únicos tiros y después no ha salido de su área. La apuesta era buena y la volvería a hacer porque tenía mucho valor y así es como se gana a la larga, pero se ha dado la única situación posible que nos hacía fallar la apuesta, que era que el villarreal se pusiese con una ventaja amplia rápido y se encerrase pronto. Importante la gestión del bank, por eso insisto, seguimos trabajando🫡",
-   "foto": false,
-   "visto": "2026-11-22T16:49"
-  },
-  {
-   "id": "-1002538677212/5151",
-   "fecha": "2026-11-22T16:06",
-   "texto": "A una falta aquí…",
-   "foto": false,
-   "visto": "2026-11-22T16:49"
-  },
-  {
-   "id": "-1002538677212/5153",
-   "fecha": "2026-11-22T16:07",
-   "texto": "Os dejo esto para el 🇪🇸🇪🇸",
-   "foto": true,
-   "visto": "2026-11-22T16:49",
-   "foto_ruta": "datos/tipsters_fotos/OC_TIPSTER_5153.jpg"
-  },
-  {
    "id": "-1002538677212/5152",
    "fecha": "2026-11-22T16:07",
    "texto": "Y aquí nos entra la cuota 1.50 y 3.40 ✅✅✅",
@@ -22353,6 +22332,27 @@
    "foto": true,
    "visto": "2026-12-07T19:09",
    "foto_ruta": "datos/tipsters_fotos/OC_TIPSTER_5353.jpg"
+  },
+  {
+   "id": "-1002538677212/5354",
+   "fecha": "2026-12-07T19:17",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-07T19:24"
+  },
+  {
+   "id": "-1002538677212/5355",
+   "fecha": "2026-12-07T19:21",
+   "texto": "En el fijado tenéis el recuento desde que empezamos, sin editar cuotas, ni cantidades, con picks simples la mayoría, sin juntar 4 bobadas que sacaría cualquiera sin análisis en su casa y sobre todo GRATIS, vosotros mismos podéis subir y veréis tanto los aciertos como los fallos\n\nNo compréis humo ni os dejéis engañar por mucha de la basura que hay en el sector🫡",
+   "foto": false,
+   "visto": "2026-12-07T19:24"
+  },
+  {
+   "id": "-1002538677212/5356",
+   "fecha": "2026-12-07T19:22",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-07T19:24"
   }
  ],
  "ApuestasCobrich - Canal Gratuito": [

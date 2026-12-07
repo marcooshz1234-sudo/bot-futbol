@@ -122,7 +122,8 @@
   "prensa-1635618-d38a953e": "2026-12-07T15:31",
   "redes-2026-12-07-combi-loca-threads-instagram": "2026-12-07T16:21",
   "prensa-1635633-HKane": "2026-12-07T17:24",
-  "repe-2026-12-07-1570481|Away Corners Over/Under|Over 2.5": "2026-12-07T17:35"
+  "repe-2026-12-07-1570481|Away Corners Over/Under|Over 2.5": "2026-12-07T17:35",
+  "prensa-1635699-ARabiot": "2026-12-07T19:24"
  },
  "abiertos": [
   {
@@ -142,12 +143,12 @@
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (pick-extra-malaga-corners, loca-th-1630-lista-corners, loca-th-1830-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1565321|Total - Away|Over 0.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
-  },
-  {
    "clave": "repe-2026-12-07-1575554|To Win Either Half|Home",
    "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1000-x50, loca-th-1700-escudos, loca-th-1900-x50, loca-th-1730-escudos, loca-th-1830-x50)"
+  },
+  {
+   "clave": "repe-2026-12-07-1565321|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
   },
   {
    "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
@@ -190,6 +191,10 @@
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-2000-tapados, loca-th-1930-tapados, loca-th-2030-reto)"
   },
   {
+   "clave": "prensa-1635699-ARabiot",
+   "t": "📰 Napoli–Club Brugge KV: «Rabiot sufre lesión en el muslo izquierdo y estará fuera varias semanas con el Milan» (懂球帝) · tenemos 4 post(s) de este partido: ganadores-champions, lista-europa-1, lista-europa-2, combi-partido-1635699"
+  },
+  {
    "clave": "regla-cuota-2026-12-07-semana-europa",
    "t": "📏 Regla (cuota): una pata a 1.11 (mínimo 1.20 por pata) · «🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆» (23:30)"
   },
@@ -210,8 +215,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-07T19:15",
+ "revisado": "2026-12-07T19:24",
  "historial": [
+  {
+   "hora": "2026-12-07T19:24",
+   "t": "📰 Napoli–Club Brugge KV: «Rabiot sufre lesión en el muslo izquierdo y estará fuera varias semanas con el Milan» (懂球帝) · tenemos 4 post(s) de este partido: ganadores-champions, lista-europa-1, lista-europa-2, combi-partido-1635699",
+   "k": "prensa-1635699-ARabiot"
+  },
   {
    "hora": "2026-12-07T17:35",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (pick-extra-malaga-corners, loca-th-1630-lista-corners, loca-th-1830-x50)",
@@ -506,11 +516,6 @@
    "hora": "2026-12-06T01:09",
    "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 4 veces en la última hora",
    "k": "bucle-cuotas_frescas-2026120601"
-  },
-  {
-   "hora": "2026-12-06T00:28",
-   "t": "📰 Everton–Fulham: «Everton también saca boletos: Limache baja al Conce y logra histórica clasificación a Copa Sudamericana» (RedGol) · tenemos 3 post(s) de este partido: ganadores-premier, loca-th-0900-x100, loca-th-1000-escudos",
-   "k": "prensa-1557501-5d6cae34"
   }
  ]
 }
