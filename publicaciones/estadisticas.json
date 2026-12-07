@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 09:50",
+ "actualizado": "2026-12-07 10:01",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4462,
-   "hoy": -2,
+   "seguidores": 4461,
+   "hoy": -3,
    "serie": [
     4440,
     4448,
@@ -24,7 +24,7 @@
     4458,
     4462,
     4464,
-    4462
+    4461
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5094,
- "total_hoy": -3,
+ "total": 5093,
+ "total_hoy": -4,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "10:00",
+  "hora": "11:00",
   "dia": "2026-12-07",
-  "titulo": "La de x47,64"
+  "titulo": "Reto escalera · día 2/7"
  },
  "ayer": {
   "aciertos": 5,
@@ -342,7 +342,7 @@
   },
   "2026-12-07": {
    "instagram": 59,
-   "threads": 4462,
+   "threads": 4461,
    "facebook": 1,
    "telegram": 572
   }
