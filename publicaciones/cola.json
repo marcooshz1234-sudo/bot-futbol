@@ -5757,7 +5757,14 @@
     "resultado": "verde",
     "verde_de": "2026-12-07-pick-extra-cordoba",
     "enviado": "2026-12-07T21:35",
-    "mensaje_id": 782
+    "mensaje_id": 782,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-07-verde-auto-2026-12-07-escalera",
@@ -5768,6 +5775,15 @@
     "directo": true,
     "facebook": "foto",
     "resultado": "verde",
-    "verde_de": "2026-12-07-escalera"
+    "verde_de": "2026-12-07-escalera",
+    "enviado": "2026-12-07T21:45",
+    "mensaje_id": 783,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "17920252476511196"
+    }
   }
 ]
