@@ -263,6 +263,14 @@ def post_suelto(pk, ini, ahora, n):
     # bot al publicar (publicar_telegram.con_porque: forma, tabla, rachas, qué se juega).
     args = [a for a in pk.get("argumento") or [] if len(a) > 25 and not re.match(r"sin argumento", a, re.I)][:3] \
         if pk.get("argumento_propio") else []
+    # 07/12 (Marcos: «que salgan solos pero con argumentos»): una copia sin sel (partido que el bot no tiene) no
+    # recibe el porqué al publicar; si no trae argumentos propios, se sacan con los últimos 10 de cada equipo
+    if not args and not pk.get("partido_id") and not VARIAS.search(pk.get("texto") or ""):
+        try:
+            import datos_copia
+            args = datos_copia.lineas(pk, ahora=ahora)
+        except Exception as e:
+            print("copiar_tipsters (datos_copia):", str(e)[:150])
     try:
         from combis_dia import nombre_es
     except Exception:
@@ -285,10 +293,10 @@ def post_suelto(pk, ini, ahora, n):
             "cuotas": [pk.get("cuota")] if pk.get("partido_id") and pk.get("cuota")
                       and not VARIAS.search(pk.get("texto") or "") else [],   # sin cuotas la app no lo corrige
             "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-            **sin_seguir(pk)}
+            **sin_seguir(pk, con_argumentos=bool(args))}
 
 
-def sin_seguir(pk):
+def sin_seguir(pk, con_argumentos=True):
     """19/11 (Marcos: «revisa que no falta nada»; las copias del 18/11 y la de las 13:42 del 19/11 salieron sin sel):
     lo que el bot no puede seguir (no encuentra el partido, o un «Crear apuesta» de varias condiciones) no sale
     solo: espera el OK de Marcos, porque si sale no tendrá verde automático ni contará en el resumen."""
@@ -298,10 +306,12 @@ def sin_seguir(pk):
     # mucho»): de 26 copias desde el 29/11 solo salieron 6; 18 se quedaron esperando su OK, casi todas sueltas de
     # partidos que el bot no tiene en sus calendarios (Copa, Turquía…). Las SUELTAS de un canal bueno (≥ 70 % o de los
     # que él nombró) salen solas; su verde va a mano. Los «Crear apuesta» siguen esperando su OK
-    if not VARIAS.search(pk.get("texto") or "") and (tipster_bueno(pk) or favorito(pk.get("tipster"))):
+    # 07/12 (Marcos: «que salgan solos pero con argumentos»): sin argumentos (ni suyos ni con datos) espera su OK
+    if not VARIAS.search(pk.get("texto") or "") and (tipster_bueno(pk) or favorito(pk.get("tipster"))) \
+            and con_argumentos:
         return {"sin_seguimiento": True}
     por = ("es un «Crear apuesta» de varias condiciones" if VARIAS.search(pk.get("texto") or "")
-           else "no encuentra el partido en sus calendarios")
+           else "no encuentra el partido en sus calendarios" + ("" if con_argumentos else " y no tiene argumentos"))
     return {"requiere_ok": True,
             "aviso": f"⚠️ El bot no puede seguir esta copia ({por}): si sale, su verde y el resumen van a mano."}
 
