@@ -5549,5 +5549,35 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-07-pick-extra-cadiz",
+    "fecha": "2026-12-07T14:30",
+    "sel": [
+      "1570048|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.53
+    ],
+    "texto": "Otro que nos gusta 🔥\n\n🇪🇸 Burgos – Cádiz · 16:15\n\n🍀 El Cádiz marca @1,53\n\n👨‍💻 El Cádiz ha marcado en 8 de sus últimos 10 partidos.\n👨‍💻 El Burgos ha encajado en 8 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "nota": "07/12 10:09 Marcos: escalera de una sola cosa (Málaga marca); los otros, sueltos"
+  },
+  {
+    "id": "2026-12-07-pick-extra-cordoba",
+    "fecha": "2026-12-07T16:30",
+    "sel": [
+      "1570052|Goals Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "texto": "Vamos con este 👇\n\n🇪🇸 Córdoba – Las Palmas · 18:30\n\n🍀 Más de 2,5 goles @1,44\n\n👨‍💻 Más de 2,5 goles en 8 de los últimos 10 partidos del Córdoba.\n👨‍💻 El Córdoba ha marcado en sus 10 últimos y Las Palmas ha marcado en 8.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "nota": "07/12 10:09 Marcos: escalera de una sola cosa (Málaga marca); los otros, sueltos"
   }
 ]
