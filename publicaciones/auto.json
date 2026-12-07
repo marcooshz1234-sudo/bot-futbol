@@ -27145,7 +27145,7 @@
     ],
     "cuotas": [
       1.73,
-      1.53
+      1.5
     ],
     "solo_en": [
       "threads"
@@ -27156,7 +27156,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-08T00:35"
   },
   {
     "id": "2026-12-08-loca-th-0300-x50",
