@@ -5502,7 +5502,14 @@
     "nota": "06/12 23:30 Marcos: «si el contenido de mañana no es bueno, hazlo tú»",
     "foto_tg": "publicaciones/media/2026-12-07-pick-extra-fiorentina.tg.jpg",
     "enviado": "2026-12-07T13:30",
-    "mensaje_id": 774
+    "mensaje_id": 774,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-07-pick-extra-malaga",
@@ -5600,7 +5607,14 @@
     "foto_tg": "publicaciones/media/2026-12-07-pick-tip-1.tg.jpg",
     "aviso_sin_sel": true,
     "enviado": "2026-12-07T13:43",
-    "mensaje_id": 775
+    "mensaje_id": 775,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-07-pick-tip-2",
