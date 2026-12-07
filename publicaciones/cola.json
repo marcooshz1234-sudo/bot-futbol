@@ -5858,8 +5858,7 @@
     "origen": "claude",
     "directo": true,
     "solo_en": [
-      "telegram",
-      "threads"
+      "telegram"
     ],
     "sin_instagram": true,
     "facebook": "texto",
