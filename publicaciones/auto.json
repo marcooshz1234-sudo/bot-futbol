@@ -26599,5 +26599,252 @@
     "cuotas": [
       1.57
     ]
+  },
+  {
+    "id": "2026-12-07-loca-th-1500-escudos",
+    "fecha": "2026-12-07T15:00",
+    "texto": "⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡\n\n⭐ Sepsi OSK Sfantu Gheorghe vs Corvinul Hunedoara · 16:00\n\n✅ 🦁 Corvinul Hunedoara gana una parte\n✅ 💣 +1,5 goles en la 2ª parte del Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara\n✅ ☄️ Corvinul Hunedoara marca 2+\n\n🎯 CUOTA 3,89 aprox. 💎 10€ → 38,90€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1565325|To Win Either Half|Away",
+      "1565325|Goals Over/Under - Second Half|Over 1.5",
+      "1565325|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.67,
+      2.1,
+      2.2
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Sepsi OSK Sfantu Gheorghe",
+      "visitante": "Corvinul Hunedoara",
+      "id_l": 2585,
+      "id_v": 20034,
+      "logo_l": "https://media.api-sports.io/football/teams/2585.png",
+      "logo_v": "https://media.api-sports.io/football/teams/20034.png",
+      "fecha": "2026-12-07T16:00",
+      "liga": "Liga I"
+    },
+    "cuota_total": 3.89,
+    "cuota_calculada": true,
+    "cuota_bet365": 3.89,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-07-loca-th-1530-x100",
+    "fecha": "2026-12-07T15:30",
+    "texto": "🧨 LA CENTENARIA x45,62 🧨\n\n🇷🇴 Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara 16:00\n⚡ Corvinul Hunedoara gana una parte\n🇪🇸 Burgos–Cadiz 16:15\n⚽ Ambos marcan\n🇮🇹 Venezia–Sassuolo 18:30\n🦵 Kike Perez comete 2+ faltas\n🇪🇸 Cordoba–Las Palmas 18:30\n📈 +1,5 goles en la 2ª parte del Cordoba–Las Palmas\n🇷🇴 Dinamo Bucuresti–Oţelul 19:00\n💥 Oţelul marca\n🇵🇹 União de Leiria–Chaves 19:00\n⚽ Ambos marcan\n🇵🇹 Alverca–Moreirense 21:15\n🤝 Moreirense o empate\n\n🎯 CUOTA 45,62 💎 10€ → 456€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1565325|To Win Either Half|Away",
+      "1570048|Both Teams Score|Yes",
+      "1550226|Player Fouls Committed|Kike Perez - 2",
+      "1570052|Goals Over/Under - Second Half|Over 1.5",
+      "1565321|Total - Away|Over 0.5",
+      "1576551|Both Teams Score|Yes",
+      "1575554|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.67,
+      1.83,
+      1.67,
+      1.67,
+      1.62,
+      1.73,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 45.62,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-07-loca-th-1630-lista-corners",
+    "fecha": "2026-12-07T16:30",
+    "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n1. 🇵🇹 União de Leiria–Chaves ➜ União de Leiria más córners @1,57\n2. 🇪🇸 Sevilla–Malaga ➜ Malaga más de 2,5 córners @1,62\n3. 🇵🇹 Alverca–Moreirense ➜ +8,5 córners @1,67\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1576551|Corners 1x2|Home",
+      "1570481|Away Corners Over/Under|Over 2.5",
+      "1575554|Corners Over Under|Over 8.5"
+    ],
+    "cuotas": [
+      1.57,
+      1.62,
+      1.67
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-07-loca-th-1730-escudos",
+    "fecha": "2026-12-07T17:30",
+    "texto": "💥 COMBI ALVERCA – MOREIRENSE 💥\n\n⭐ Alverca vs Moreirense · 21:15\n\n🦁 Alverca gana una parte\n🚀 Moreirense marca\n🌋 +1,5 goles en la 2ª parte del Alverca–Moreirense\n\n🎯 CUOTA 4,35 aprox. 💎 10€ → 43,50€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575554|To Win Either Half|Home",
+      "1575554|Total - Away|Over 0.5",
+      "1575554|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.5,
+      1.53,
+      2.25
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Alverca",
+      "visitante": "Moreirense",
+      "id_l": 4724,
+      "id_v": 215,
+      "logo_l": "https://media.api-sports.io/football/teams/4724.png",
+      "logo_v": "https://media.api-sports.io/football/teams/215.png",
+      "fecha": "2026-12-07T21:15",
+      "liga": "Primeira Liga"
+    },
+    "cuota_total": 4.35,
+    "cuota_calculada": true,
+    "cuota_bet365": 4.35,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-07-loca-th-1830-x50",
+    "fecha": "2026-12-07T18:30",
+    "texto": "🎰 LA DE x49,87 🎰\n\n🇷🇴 Dinamo Bucuresti–Oţelul 19:00\n✅ 🚀 Oţelul marca · ✅ ⏱️ +1,5 goles en la 2ª parte del Dinamo Bucuresti–Oţelul\n🇵🇹 União de Leiria–Chaves 19:00\n✅ 📐 +9 córners · ✅ 🔁 Ambos marcan\n🇮🇹 Fiorentina–Cagliari 20:45\n✅ 🚀 Cagliari marca\n🇪🇸 Sevilla–Malaga 21:00\n✅ 📐 Malaga más de 2,5 córners\n🇵🇹 Alverca–Moreirense 21:15\n✅ 👑 Alverca gana una parte · ✅ 🚀 Moreirense marca\n\n🎯 CUOTA 49,87 aprox. 💎 10€ → 499€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1565321|Total - Away|Over 0.5",
+      "1565321|Goals Over/Under - Second Half|Over 1.5",
+      "1576551|Corners Over Under|Over 9",
+      "1576551|Both Teams Score|Yes",
+      "1550219|Total - Away|Over 0.5",
+      "1570481|Away Corners Over/Under|Over 2.5",
+      "1575554|To Win Either Half|Home",
+      "1575554|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.62,
+      1.91,
+      1.78,
+      1.73,
+      1.5,
+      1.62,
+      1.5,
+      1.53
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 49.87,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-07-loca-th-1930-tapados",
+    "fecha": "2026-12-07T19:30",
+    "texto": "🫣 LA DE LOS TAPADOS 🫣\n\nHoy vamos con los que nadie ve 👀\n\n🇮🇹 Fiorentina – Cagliari ➜ 🛡️ Cagliari o empate @2,15\n🇪🇸 Sevilla – Malaga ➜ 🛡️ Malaga o empate @2,75\n🇵🇹 Alverca – Moreirense ➜ 🛡️ Moreirense o empate @1,91\n\n🎯 CUOTA 11,29 💎 · 10€ → 113€\n\n🤫 Si sale esta, nos retiramos 🤫",
+    "sel": [
+      "1550219|Double Chance|Draw/Away",
+      "1570481|Double Chance|Draw/Away",
+      "1575554|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      2.15,
+      2.75,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 11.29,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "ganadores_img": {
+      "titulo": "LA DE LOS TAPADOS",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/490.png",
+          "nombre": "Cagliari",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/535.png",
+          "nombre": "Malaga",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Portugal",
+          "bandera": "🇵🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/215.png",
+          "nombre": "Moreirense",
+          "pick": "O EMPATE",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
+  },
+  {
+    "id": "2026-12-07-loca-th-2030-reto",
+    "fecha": "2026-12-07T20:30",
+    "texto": "💶 RETO: DE 1€ A 906€ 💶\n\n🇮🇹 Fiorentina–Cagliari 20:45\n✅ 🔒 Cagliari o empate\n🇪🇸 Sevilla–Malaga 21:00\n✅ ⏱️ +1,5 goles en la 2ª parte del Sevilla–Malaga · ✅ 🔒 Malaga o empate · ✅ 📐 Malaga más córners\n🇵🇹 Alverca–Moreirense 21:15\n✅ 📐 +9,5 córners · ✅ ⏱️ +1,5 goles en la 2ª parte del Alverca–Moreirense · ✅ ☄️ Dawda Camara marca\n\n🎯 CUOTA 906 aprox. 💎 1€ → 906€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1550219|Double Chance|Draw/Away",
+      "1570481|Goals Over/Under - Second Half|Over 1.5",
+      "1570481|Double Chance|Draw/Away",
+      "1570481|Corners 1x2|Away",
+      "1575554|Corners Over Under|Over 9.5",
+      "1575554|Goals Over/Under - Second Half|Over 1.5",
+      "1575554|Anytime Goal Scorer|Dawda Camara"
+    ],
+    "cuotas": [
+      2.15,
+      2.0,
+      2.75,
+      4.5,
+      2.1,
+      2.25,
+      2.88
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 906.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
