@@ -5650,5 +5650,18 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-07-verde-auto-2026-12-07-pick-extra-cadiz",
+    "fecha": "2026-12-07T16:41",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ El Cádiz marca\n\n📈 Cuota @1,53",
+    "foto": "publicaciones/media/2026-12-07-verde-auto-2026-12-07-pick-extra-cadiz.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-07-pick-extra-cadiz",
+    "enviado": "2026-12-07T16:42",
+    "mensaje_id": 778
   }
 ]
