@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 23:52",
+ "actualizado": "2026-12-08 00:02",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -16,14 +16,14 @@
   },
   "threads": {
    "seguidores": 4455,
-   "hoy": -9,
+   "hoy": 0,
    "serie": [
-    4440,
     4448,
     4450,
     4458,
     4462,
     4464,
+    4455,
     4455
    ]
   },
@@ -42,30 +42,27 @@
   },
   "telegram": {
    "seguidores": 571,
-   "hoy": -2,
+   "hoy": 0,
    "serie": [
-    574,
     571,
     575,
     573,
     570,
     573,
+    571,
     571
    ]
   }
  },
  "total": 5086,
- "total_hoy": -11,
+ "total_hoy": 0,
  "likes_hoy": 0,
  "proximo": {
   "hora": "09:00",
   "dia": "2026-12-08",
   "titulo": "Martes | champions league - ganadores"
  },
- "ayer": {
-  "aciertos": 5,
-  "total": 16
- },
+ "ayer": null,
  "escalera": {
   "dia": 2,
   "de": 7,
@@ -341,6 +338,12 @@
    "telegram": 573
   },
   "2026-12-07": {
+   "instagram": 59,
+   "threads": 4455,
+   "facebook": 1,
+   "telegram": 571
+  },
+  "2026-12-08": {
    "instagram": 59,
    "threads": 4455,
    "facebook": 1,
