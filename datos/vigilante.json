@@ -1,7 +1,6 @@
 {
  "informe": "2026-12-07",
  "vistos": {
-  "prensa-1550224-DMalen": "2026-12-04T22:46",
   "prensa-1552838-HKane": "2026-12-04T23:47",
   "repe-2026-12-05-1557500|Away Player Shots|Virgil van Dijk - 1": "2026-12-05T00:07",
   "repe-2026-12-05-1575240|Both Teams Score|Yes": "2026-12-05T00:07",
@@ -122,24 +121,25 @@
   "redes-2026-12-07-loca-th-2000-tapados-threads": "2026-12-07T21:21",
   "redes-2026-12-07-loca-th-2030-reto-threads": "2026-12-07T21:21",
   "regla-estrella-2026-12-08-loca-th-noche-2230-escudos": "2026-12-07T21:21",
-  "foto-2026-12-07-verde-auto-2026-12-07-escalera": "2026-12-07T21:42"
+  "foto-2026-12-07-verde-auto-2026-12-07-escalera": "2026-12-07T21:42",
+  "redes-2026-12-08-loca-th-noche-2230-escudos-threads-instagram": "2026-12-07T22:51"
  },
  "abiertos": [
-  {
-   "clave": "redes-2026-12-07-loca-th-2000-tapados-threads",
-   "t": "⏰ No ha salido en threads (20:00): 🃏 LA DE LOS TAPADOS 🃏"
-  },
-  {
-   "clave": "redes-2026-12-07-loca-th-2030-reto-threads",
-   "t": "⏰ No ha salido en threads (20:30): 💶 RETO: DE 1€ A 906€ 💶 · error: caducado: no salió a tiempo"
-  },
   {
    "clave": "cuotabaja-2026-12-07-semana-europa",
    "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)"
   },
   {
+   "clave": "redes-2026-12-08-loca-th-noche-2230-escudos-threads-instagram",
+   "t": "⏰ No ha salido en threads ni instagram (22:30): 💥 COMBI BARCELONA – MANCHESTER CITY 💥"
+  },
+  {
    "clave": "repe-2026-12-07-1570481|Away Corners Over/Under|Over 2.5",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (pick-extra-malaga-corners, loca-th-1630-lista-corners, loca-th-1830-x50)"
+  },
+  {
+   "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1830-x50, loca-th-1900-x50)"
   },
   {
    "clave": "repe-2026-12-07-1575554|To Win Either Half|Home",
@@ -150,16 +150,12 @@
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1830-x50, loca-th-1900-x50)"
+   "clave": "repe-2026-12-07-1565325|To Win Either Half|Away",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1500-escudos, loca-th-1530-x100)"
   },
   {
    "clave": "repe-2026-12-07-1565325|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1400-reto, loca-th-1500-escudos)"
-  },
-  {
-   "clave": "repe-2026-12-07-1565325|To Win Either Half|Away",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1500-escudos, loca-th-1530-x100)"
   },
   {
    "clave": "repe-2026-12-07-1575554|Double Chance|Draw/Away",
@@ -210,8 +206,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-07T22:41",
+ "revisado": "2026-12-07T22:51",
  "historial": [
+  {
+   "hora": "2026-12-07T22:51",
+   "t": "⏰ No ha salido en threads ni instagram (22:30): 💥 COMBI BARCELONA – MANCHESTER CITY 💥",
+   "k": "redes-2026-12-08-loca-th-noche-2230-escudos-threads-instagram"
+  },
   {
    "hora": "2026-12-07T21:42",
    "t": "🖼️ Sale a las 21:45 y su foto no está hecha (o es vieja): PARA DENTRO SEÑORES ✅🤑",
@@ -506,11 +507,6 @@
    "hora": "2026-12-06T11:34",
    "t": "📏 Regla (orden): patas no ordenadas por hora de inicio (02/11) · «🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆» (23:30)",
    "k": "regla-orden-2026-12-07-semana-europa"
-  },
-  {
-   "hora": "2026-12-06T08:07",
-   "t": "📰 Atletico Madrid–Real Betis: «Manuel Pellegrini duda que llegue a dirigir al Real Betis en el nuevo Benito Villamarín y respalda a Junior Fi» (Tribuna.com) · tenemos 6 post(s) de este partido: pick-seguro-4, pick-seguro-6, loca-th-1700-tapados, loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000",
-   "k": "prensa-1570475-7b5baa6a"
   }
  ]
 }
