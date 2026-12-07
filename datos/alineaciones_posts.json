@@ -502,852 +502,6 @@
   "mis|2026-11-05-marcos-crear-goles-120|1636250|Home Player Shots On Target Total|Camilo Duran - 1"
  ],
  "alineaciones": {
-  "1557497": {
-   "hora": "2026-12-05T15:32:45.820362+01:00",
-   "xi": [
-    "Z. Suzuki",
-    "M. Cash",
-    "V. Lindelöf",
-    "Pau Torres",
-    "I. Maatsen",
-    "T. Harwood-Bellis",
-    "João Gomes",
-    "J.  McGinn",
-    "E. Buendía",
-    "J. Manzambi",
-    "N. Jackson",
-    "D. Henderson",
-    "C. Richards",
-    "A. Disasi",
-    "J. Canvot",
-    "Óscar Mingueza",
-    "A. Wharton",
-    "D. Kamada",
-    "B. Chilwell",
-    "D. Osorio",
-    "Yeremy Pino",
-    "J. Mateta"
-   ],
-   "banquillo": [
-    "Brian Madjo",
-    "I. Mbaye",
-    "Alysson Edward",
-    "L. Goretzka",
-    "B. Kamara",
-    "R. Barkley",
-    "M. Cissé",
-    "A. Wan-Bissaka",
-    "M. Bizot",
-    "J. Strand Larsen",
-    "E. Nketiah",
-    "W. Benítez",
-    "A. Khalaili",
-    "J. Lerma",
-    "W. Hughes",
-    "Q. Timber",
-    "Z. Gozo",
-    "D. McNeil"
-   ],
-   "equipos": {
-    "66": [
-     {
-      "n": "Z. Suzuki",
-      "pos": "G"
-     },
-     {
-      "n": "M. Cash",
-      "pos": "D"
-     },
-     {
-      "n": "V. Lindelöf",
-      "pos": "D"
-     },
-     {
-      "n": "Pau Torres",
-      "pos": "D"
-     },
-     {
-      "n": "I. Maatsen",
-      "pos": "D"
-     },
-     {
-      "n": "T. Harwood-Bellis",
-      "pos": "M"
-     },
-     {
-      "n": "João Gomes",
-      "pos": "M"
-     },
-     {
-      "n": "J.  McGinn",
-      "pos": "M"
-     },
-     {
-      "n": "E. Buendía",
-      "pos": "M"
-     },
-     {
-      "n": "J. Manzambi",
-      "pos": "M"
-     },
-     {
-      "n": "N. Jackson",
-      "pos": "F"
-     }
-    ],
-    "52": [
-     {
-      "n": "D. Henderson",
-      "pos": "G"
-     },
-     {
-      "n": "C. Richards",
-      "pos": "D"
-     },
-     {
-      "n": "A. Disasi",
-      "pos": "D"
-     },
-     {
-      "n": "J. Canvot",
-      "pos": "D"
-     },
-     {
-      "n": "Óscar Mingueza",
-      "pos": "M"
-     },
-     {
-      "n": "A. Wharton",
-      "pos": "M"
-     },
-     {
-      "n": "D. Kamada",
-      "pos": "M"
-     },
-     {
-      "n": "B. Chilwell",
-      "pos": "M"
-     },
-     {
-      "n": "D. Osorio",
-      "pos": "M"
-     },
-     {
-      "n": "Yeremy Pino",
-      "pos": "M"
-     },
-     {
-      "n": "J. Mateta",
-      "pos": "F"
-     }
-    ]
-   }
-  },
-  "1557503": {
-   "hora": "2026-12-05T15:32:45.820362+01:00",
-   "xi": [
-    "S. Lammens",
-    "Diogo Dalot",
-    "L. Yoro",
-    "H. Maguire",
-    "L. Shaw",
-    "Y. Tielemans",
-    "Andrey Santos",
-    "B. Mbeumo",
-    "Bruno Fernandes",
-    "M. Mount",
-    "Matheus Cunha",
-    "C. Rushworth",
-    "M. van Ewijk",
-    "B. Thomas",
-    "E. Pinnock",
-    "S. Mfuni",
-    "M. Grimes",
-    "V. Torp",
-    "T. Sakamoto",
-    "J. Rudoni",
-    "Y. Gboho",
-    "B. Thomas-Asante"
-   ],
-   "banquillo": [
-    "M. de Ligt",
-    "P. Dorgu",
-    "A. Diallo",
-    "K. Darlow",
-    "T. Fletcher",
-    "A. Heaven",
-    "S. Lacey",
-    "N. Mazraoui",
-    "J. Zirkzee",
-    "S. Cherif",
-    "J. Dasilva",
-    "G. Hamer",
-    "J. Latibeaudiere",
-    "E. Mason-Clark",
-    "F. Onyeka",
-    "E. Simms",
-    "D. Bentley",
-    "L. Tchaouna"
-   ],
-   "equipos": {
-    "33": [
-     {
-      "n": "S. Lammens",
-      "pos": "G"
-     },
-     {
-      "n": "Diogo Dalot",
-      "pos": "D"
-     },
-     {
-      "n": "L. Yoro",
-      "pos": "D"
-     },
-     {
-      "n": "H. Maguire",
-      "pos": "D"
-     },
-     {
-      "n": "L. Shaw",
-      "pos": "D"
-     },
-     {
-      "n": "Y. Tielemans",
-      "pos": "M"
-     },
-     {
-      "n": "Andrey Santos",
-      "pos": "M"
-     },
-     {
-      "n": "B. Mbeumo",
-      "pos": "M"
-     },
-     {
-      "n": "Bruno Fernandes",
-      "pos": "M"
-     },
-     {
-      "n": "M. Mount",
-      "pos": "M"
-     },
-     {
-      "n": "Matheus Cunha",
-      "pos": "F"
-     }
-    ],
-    "1346": [
-     {
-      "n": "C. Rushworth",
-      "pos": "G"
-     },
-     {
-      "n": "M. van Ewijk",
-      "pos": "D"
-     },
-     {
-      "n": "B. Thomas",
-      "pos": "D"
-     },
-     {
-      "n": "E. Pinnock",
-      "pos": "D"
-     },
-     {
-      "n": "S. Mfuni",
-      "pos": "D"
-     },
-     {
-      "n": "M. Grimes",
-      "pos": "M"
-     },
-     {
-      "n": "V. Torp",
-      "pos": "M"
-     },
-     {
-      "n": "T. Sakamoto",
-      "pos": "M"
-     },
-     {
-      "n": "J. Rudoni",
-      "pos": "M"
-     },
-     {
-      "n": "Y. Gboho",
-      "pos": "M"
-     },
-     {
-      "n": "B. Thomas-Asante",
-      "pos": "F"
-     }
-    ]
-   }
-  },
-  "1557502": {
-   "hora": "2026-12-05T15:32:45.820362+01:00",
-   "xi": [
-    "J. Trafford",
-    "J. Justin",
-    "N. Elvedi",
-    "T. Muharemović",
-    "J. Bogle",
-    "E. Ampadu",
-    "A. Tanaka",
-    "G. Gudmundsson",
-    "S. Longstaff",
-    "N. Okafor",
-    "D. Calvert-Lewin",
-    "C. Walton",
-    "I. Diop",
-    "D. O&apos;Shea",
-    "J. Greaves",
-    "A. Ouattara",
-    "S. Lukić",
-    "Florentino",
-    "L. Davis",
-    "A. Fatawu",
-    "J. Enciso",
-    "Emersonn"
-   ],
-   "banquillo": [
-    "L. Nmecha",
-    "B. Aaronson",
-    "H. Wilson",
-    "A. Stach",
-    "I. Gruev",
-    "J. Bijol",
-    "J. Rodon",
-    "M. Bard",
-    "M. Zetterer",
-    "Z. Flemming",
-    "C. Akpom",
-    "D. Maeda",
-    "J. Philogene",
-    "J. Clarke",
-    "A. Matusiwa",
-    "C. Kipré",
-    "K. Scherpen",
-    "M. Núñez"
-   ],
-   "equipos": {
-    "63": [
-     {
-      "n": "J. Trafford",
-      "pos": "G"
-     },
-     {
-      "n": "J. Justin",
-      "pos": "D"
-     },
-     {
-      "n": "N. Elvedi",
-      "pos": "D"
-     },
-     {
-      "n": "T. Muharemović",
-      "pos": "D"
-     },
-     {
-      "n": "J. Bogle",
-      "pos": "M"
-     },
-     {
-      "n": "E. Ampadu",
-      "pos": "M"
-     },
-     {
-      "n": "A. Tanaka",
-      "pos": "M"
-     },
-     {
-      "n": "G. Gudmundsson",
-      "pos": "M"
-     },
-     {
-      "n": "S. Longstaff",
-      "pos": "M"
-     },
-     {
-      "n": "N. Okafor",
-      "pos": "M"
-     },
-     {
-      "n": "D. Calvert-Lewin",
-      "pos": "F"
-     }
-    ],
-    "57": [
-     {
-      "n": "C. Walton",
-      "pos": "G"
-     },
-     {
-      "n": "I. Diop",
-      "pos": "D"
-     },
-     {
-      "n": "D. O&apos;Shea",
-      "pos": "D"
-     },
-     {
-      "n": "J. Greaves",
-      "pos": "D"
-     },
-     {
-      "n": "A. Ouattara",
-      "pos": "M"
-     },
-     {
-      "n": "S. Lukić",
-      "pos": "M"
-     },
-     {
-      "n": "Florentino",
-      "pos": "M"
-     },
-     {
-      "n": "L. Davis",
-      "pos": "M"
-     },
-     {
-      "n": "A. Fatawu",
-      "pos": "M"
-     },
-     {
-      "n": "J. Enciso",
-      "pos": "M"
-     },
-     {
-      "n": "Emersonn",
-      "pos": "F"
-     }
-    ]
-   }
-  },
-  "1563310": {
-   "hora": "2026-12-05T15:32:45.820362+01:00",
-   "xi": [
-    "José Sá",
-    "K. Trippier",
-    "Y. Mosquera",
-    "L. Krejčí",
-    "Hugo Bueno",
-    "André",
-    "J. James",
-    "M. Mane",
-    "T. Doyle",
-    "R. Saïd",
-    "A. Armstrong",
-    "Daniel Peretz",
-    "J. Bree",
-    "J. Stephens",
-    "K. Schlotterbeck",
-    "R. Manning",
-    "Cameron Bragg",
-    "J. Ward-Prowse",
-    "T. Fellows",
-    "F. Azaz",
-    "S. Edozie",
-    "C. Larin"
-   ],
-   "banquillo": [
-    "J. Bellegarde",
-    "Rodrigo Gomes",
-    "Fer López",
-    "M. Munetsi",
-    "S. Neave",
-    "J. Tchatchoua",
-    "Toti Gomes",
-    "B. Traoré",
-    "João Virgínia",
-    "C. Jander",
-    "G. Long",
-    "D. Mubama",
-    "M. Roerslev",
-    "Welington",
-    "Barnaby Williams",
-    "N. Wood-Gordon",
-    "L. Dobbin",
-    "Z. Abbott"
-   ],
-   "equipos": {
-    "39": [
-     {
-      "n": "José Sá",
-      "pos": "G"
-     },
-     {
-      "n": "K. Trippier",
-      "pos": "D"
-     },
-     {
-      "n": "Y. Mosquera",
-      "pos": "D"
-     },
-     {
-      "n": "L. Krejčí",
-      "pos": "D"
-     },
-     {
-      "n": "Hugo Bueno",
-      "pos": "D"
-     },
-     {
-      "n": "André",
-      "pos": "M"
-     },
-     {
-      "n": "J. James",
-      "pos": "M"
-     },
-     {
-      "n": "M. Mane",
-      "pos": "M"
-     },
-     {
-      "n": "T. Doyle",
-      "pos": "M"
-     },
-     {
-      "n": "R. Saïd",
-      "pos": "M"
-     },
-     {
-      "n": "A. Armstrong",
-      "pos": "F"
-     }
-    ],
-    "41": [
-     {
-      "n": "Daniel Peretz",
-      "pos": "G"
-     },
-     {
-      "n": "J. Bree",
-      "pos": "D"
-     },
-     {
-      "n": "J. Stephens",
-      "pos": "D"
-     },
-     {
-      "n": "K. Schlotterbeck",
-      "pos": "D"
-     },
-     {
-      "n": "R. Manning",
-      "pos": "D"
-     },
-     {
-      "n": "Cameron Bragg",
-      "pos": "M"
-     },
-     {
-      "n": "J. Ward-Prowse",
-      "pos": "M"
-     },
-     {
-      "n": "T. Fellows",
-      "pos": "M"
-     },
-     {
-      "n": "F. Azaz",
-      "pos": "M"
-     },
-     {
-      "n": "S. Edozie",
-      "pos": "M"
-     },
-     {
-      "n": "C. Larin",
-      "pos": "F"
-     }
-    ]
-   }
-  },
-  "1557498": {
-   "hora": "2026-12-05T15:32:45.820362+01:00",
-   "xi": [
-    "Đ. Petrović",
-    "A. Smith",
-    "J. Hill",
-    "António Silva",
-    "A. Truffert",
-    "T. Adams",
-    "A. Scott",
-    "Rayan",
-    "J. Kluivert",
-    "M. Tavernier",
-    "Evanilson",
-    "K. Tzolakis",
-    "B. Norton-Cuffy",
-    "S. Ajayi",
-    "J. Egan",
-    "N. Mendy",
-    "R. Giles",
-    "L. Gourna-Douath",
-    "M. Crooks",
-    "R. Slater",
-    "S. Thomas",
-    "M. Cho"
-   ],
-   "banquillo": [
-    "R. Christie",
-    "A. Adli",
-    "Á. Rodríguez",
-    "E. Kroupi",
-    "M. Di Gregorio",
-    "J. Soler",
-    "B. Diakité",
-    "L. Cook",
-    "D. Brooks",
-    "L. Coyle",
-    "C. Hughes",
-    "P. McNair",
-    "L. Herrington",
-    "M. Belloumi",
-    "J. Hjertø-Dahl",
-    "C. Mouzakitis",
-    "J. Butland",
-    "Ilyas  Ansah"
-   ],
-   "equipos": {
-    "35": [
-     {
-      "n": "Đ. Petrović",
-      "pos": "G"
-     },
-     {
-      "n": "A. Smith",
-      "pos": "D"
-     },
-     {
-      "n": "J. Hill",
-      "pos": "D"
-     },
-     {
-      "n": "António Silva",
-      "pos": "D"
-     },
-     {
-      "n": "A. Truffert",
-      "pos": "D"
-     },
-     {
-      "n": "T. Adams",
-      "pos": "M"
-     },
-     {
-      "n": "A. Scott",
-      "pos": "M"
-     },
-     {
-      "n": "Rayan",
-      "pos": "M"
-     },
-     {
-      "n": "J. Kluivert",
-      "pos": "M"
-     },
-     {
-      "n": "M. Tavernier",
-      "pos": "M"
-     },
-     {
-      "n": "Evanilson",
-      "pos": "F"
-     }
-    ],
-    "64": [
-     {
-      "n": "K. Tzolakis",
-      "pos": "G"
-     },
-     {
-      "n": "B. Norton-Cuffy",
-      "pos": "D"
-     },
-     {
-      "n": "S. Ajayi",
-      "pos": "D"
-     },
-     {
-      "n": "J. Egan",
-      "pos": "D"
-     },
-     {
-      "n": "N. Mendy",
-      "pos": "D"
-     },
-     {
-      "n": "R. Giles",
-      "pos": "D"
-     },
-     {
-      "n": "L. Gourna-Douath",
-      "pos": "M"
-     },
-     {
-      "n": "M. Crooks",
-      "pos": "M"
-     },
-     {
-      "n": "R. Slater",
-      "pos": "M"
-     },
-     {
-      "n": "S. Thomas",
-      "pos": "M"
-     },
-     {
-      "n": "M. Cho",
-      "pos": "F"
-     }
-    ]
-   }
-  },
-  "1563308": {
-   "hora": "2026-12-05T15:32:45.820362+01:00",
-   "xi": [
-    "V. Johansson",
-    "B. Wilmot",
-    "Mohammed Olabosun Lawal",
-    "L. Graham",
-    "B. Johnson",
-    "J. McGlynn",
-    "E. Galbraith",
-    "L. Bombino",
-    "M. Manhoef",
-    "G. Hirst",
-    "J. Devenny",
-    "P. Charles",
-    "T. Lamptey",
-    "R. Edwards",
-    "J. Clarke-Salter",
-    "D. Cirkin",
-    "K. Poku",
-    "N. Madsen",
-    "G. Kamara",
-    "I. Chair",
-    "R. Kone",
-    "R. Burrell"
-   ],
-   "banquillo": [
-    "Bae Jun-Ho",
-    "R. Boženík",
-    "A. Cresswell",
-    "S. Gallagher",
-    "J. Griffiths",
-    "S. Ingelsson",
-    "T. Rigo",
-    "M. Talovierov",
-    "J. Tchamadeu",
-    "K. Adamson",
-    "K. Dembélé",
-    "B. Kemper",
-    "L. Morrison",
-    "K. Saito",
-    "P. Smyth",
-    "H. Vale",
-    "J. Varane",
-    "C. Ward"
-   ],
-   "equipos": {
-    "75": [
-     {
-      "n": "V. Johansson",
-      "pos": "G"
-     },
-     {
-      "n": "B. Wilmot",
-      "pos": "D"
-     },
-     {
-      "n": "Mohammed Olabosun Lawal",
-      "pos": "D"
-     },
-     {
-      "n": "L. Graham",
-      "pos": "D"
-     },
-     {
-      "n": "B. Johnson",
-      "pos": "M"
-     },
-     {
-      "n": "J. McGlynn",
-      "pos": "M"
-     },
-     {
-      "n": "E. Galbraith",
-      "pos": "M"
-     },
-     {
-      "n": "L. Bombino",
-      "pos": "M"
-     },
-     {
-      "n": "M. Manhoef",
-      "pos": "F"
-     },
-     {
-      "n": "G. Hirst",
-      "pos": "F"
-     },
-     {
-      "n": "J. Devenny",
-      "pos": "F"
-     }
-    ],
-    "72": [
-     {
-      "n": "P. Charles",
-      "pos": "G"
-     },
-     {
-      "n": "T. Lamptey",
-      "pos": "D"
-     },
-     {
-      "n": "R. Edwards",
-      "pos": "D"
-     },
-     {
-      "n": "J. Clarke-Salter",
-      "pos": "D"
-     },
-     {
-      "n": "D. Cirkin",
-      "pos": "D"
-     },
-     {
-      "n": "K. Poku",
-      "pos": "M"
-     },
-     {
-      "n": "N. Madsen",
-      "pos": "M"
-     },
-     {
-      "n": "G. Kamara",
-      "pos": "M"
-     },
-     {
-      "n": "I. Chair",
-      "pos": "M"
-     },
-     {
-      "n": "R. Kone",
-      "pos": "F"
-     },
-     {
-      "n": "R. Burrell",
-      "pos": "F"
-     }
-    ]
-   }
-  },
   "1570480": {
    "hora": "2026-12-05T15:48:56.688406+01:00",
    "xi": [
@@ -1492,18 +646,6 @@
      }
     ]
    }
-  },
-  "1575559": {
-   "hora": "2026-12-05T15:32:45.820362+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
-  },
-  "1552251": {
-   "hora": "2026-12-05T15:32:45.820362+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
   },
   "1552838": {
    "hora": "2026-12-05T16:46:42.412929+01:00",
@@ -5665,10 +4807,147 @@
    }
   },
   "1565325": {
-   "hora": "2026-12-07T15:23:31.271343+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-07T15:34:39.908091+01:00",
+   "xi": [
+    "David Lazar",
+    "Gustavo Cascardo",
+    "Daniel Vîrtej",
+    "Setigui Karamoko",
+    "Fábio Vianna",
+    "Doru Andrei",
+    "Nicolae Păun",
+    "Raul Cîmpean",
+    "Robert Silaghi",
+    "Dimitri Oberlin",
+    "Boris Cmiljanić",
+    "Adrian Frânculescu",
+    "Mihajlo Ivančević",
+    "Antoniu Manolache",
+    "Mo Abualnadi",
+    "Flavius Iacob",
+    "Ion Cărăruș",
+    "Roger Ferreira",
+    "Nicolae Pîrvulescu",
+    "Emmanuel Yeboah",
+    "Ángel Gillard",
+    "Andrej Fábry"
+   ],
+   "banquillo": [
+    "Szilárd Gyenge",
+    "Bogdan Vătăjelu",
+    "Bogdan Oteliță",
+    "Alin Dobrosavlevici",
+    "Lindsay Rose",
+    "Nacho Heras",
+    "Giovani Ghimfuș",
+    "Victor Daguin",
+    "Hunor Batzula",
+    "Moses Mawa",
+    "Carl Davordzie",
+    "Codruț Sandu",
+    "Dragoș Albu",
+    "Denis Hrezdac",
+    "Mario Bratu",
+    "Ronaldo Deaconu",
+    "Sérgio Ribeiro",
+    "Gideon Goodlad",
+    "Muhammed Hayatu",
+    "Renato Espinosa"
+   ],
+   "equipos": {
+    "2585": [
+     {
+      "n": "David Lazar",
+      "pos": "G"
+     },
+     {
+      "n": "Gustavo Cascardo",
+      "pos": "D"
+     },
+     {
+      "n": "Daniel Vîrtej",
+      "pos": "D"
+     },
+     {
+      "n": "Setigui Karamoko",
+      "pos": "D"
+     },
+     {
+      "n": "Fábio Vianna",
+      "pos": "D"
+     },
+     {
+      "n": "Doru Andrei",
+      "pos": "M"
+     },
+     {
+      "n": "Nicolae Păun",
+      "pos": "M"
+     },
+     {
+      "n": "Raul Cîmpean",
+      "pos": "M"
+     },
+     {
+      "n": "Robert Silaghi",
+      "pos": "M"
+     },
+     {
+      "n": "Dimitri Oberlin",
+      "pos": "F"
+     },
+     {
+      "n": "Boris Cmiljanić",
+      "pos": "F"
+     }
+    ],
+    "20034": [
+     {
+      "n": "Adrian Frânculescu",
+      "pos": "G"
+     },
+     {
+      "n": "Mihajlo Ivančević",
+      "pos": "D"
+     },
+     {
+      "n": "Antoniu Manolache",
+      "pos": "D"
+     },
+     {
+      "n": "Mo Abualnadi",
+      "pos": "D"
+     },
+     {
+      "n": "Flavius Iacob",
+      "pos": "M"
+     },
+     {
+      "n": "Ion Cărăruș",
+      "pos": "M"
+     },
+     {
+      "n": "Roger Ferreira",
+      "pos": "M"
+     },
+     {
+      "n": "Nicolae Pîrvulescu",
+      "pos": "M"
+     },
+     {
+      "n": "Emmanuel Yeboah",
+      "pos": "F"
+     },
+     {
+      "n": "Ángel Gillard",
+      "pos": "F"
+     },
+     {
+      "n": "Andrej Fábry",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570048": {
    "hora": "2026-12-07T15:29:13.081818+01:00",

@@ -24180,7 +24180,7 @@
     "cuotas": [
       1.5,
       1.53,
-      2.2
+      2.25
     ],
     "solo_redes": true,
     "origen": "threads_locas",
@@ -24199,7 +24199,8 @@
     "cuota_bet365": 4.31,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-07T15:34"
   },
   {
     "id": "2026-12-07-loca-th-1800-x100",
