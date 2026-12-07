@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 13:59",
+ "actualizado": "2026-12-07 14:09",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4461,
-   "hoy": -3,
+   "seguidores": 4460,
+   "hoy": -4,
    "serie": [
     4440,
     4448,
@@ -24,7 +24,7 @@
     4458,
     4462,
     4464,
-    4461
+    4460
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5093,
- "total_hoy": -4,
+ "total": 5092,
+ "total_hoy": -5,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "14:00",
+  "hora": "14:30",
   "dia": "2026-12-07",
-  "titulo": "Reto de 1 a 49,66"
+  "titulo": "Otro que nos gusta"
  },
  "ayer": {
   "aciertos": 5,
@@ -342,7 +342,7 @@
   },
   "2026-12-07": {
    "instagram": 59,
-   "threads": 4461,
+   "threads": 4460,
    "facebook": 1,
    "telegram": 572
   }
