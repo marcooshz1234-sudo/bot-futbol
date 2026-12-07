@@ -137,20 +137,16 @@
    "t": "⏰ No ha salido en threads ni instagram (22:30): 💥 COMBI BARCELONA – MANCHESTER CITY 💥"
   },
   {
-   "clave": "check-2026-12-07-resumen-threads",
-   "t": "✅ Lleva ✅ en patas que aún no se han jugado (parece ganada): 🔥 6 DE 7 EN VERDE HOY EN TELEGRAM 🔥"
-  },
-  {
    "clave": "repe-2026-12-07-1570481|Away Corners Over/Under|Over 2.5",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (pick-extra-malaga-corners, loca-th-1630-lista-corners, loca-th-1830-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1830-x50, loca-th-1900-x50)"
-  },
-  {
    "clave": "repe-2026-12-07-1565321|Total - Away|Over 0.5",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
+  },
+  {
+   "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1830-x50, loca-th-1900-x50)"
   },
   {
    "clave": "repe-2026-12-07-1575554|To Win Either Half|Home",
@@ -205,7 +201,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-07T23:34",
+ "revisado": "2026-12-07T23:45",
  "historial": [
   {
    "hora": "2026-12-07T23:24",
