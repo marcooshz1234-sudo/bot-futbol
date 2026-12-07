@@ -5670,5 +5670,27 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-07-pick-extra-malaga-corners",
+    "fecha": "2026-12-07T19:30",
+    "sel": [
+      "1570481|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.62
+    ],
+    "texto": "Vamos con este 👇\n\n🇪🇸 Sevilla – Málaga · 21:00\n\n🍀 Málaga más de 2,5 córners @1,62\n\n👨‍💻 El Málaga ha sacado 3 o más córners en 6 de sus últimos 8 de liga.\n👨‍💻 El Sevilla ha concedido 3 o más en casa en 5 de sus últimos 7.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "nota": "07/12 17:32 Marcos: mete los córners del Málaga en Telegram",
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
