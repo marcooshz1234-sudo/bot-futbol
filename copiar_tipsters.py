@@ -307,9 +307,9 @@ def sin_seguir(pk, con_argumentos=True):
     # partidos que el bot no tiene en sus calendarios (Copa, Turquía…). Las SUELTAS de un canal bueno (≥ 70 % o de los
     # que él nombró) salen solas; su verde va a mano. Los «Crear apuesta» siguen esperando su OK
     # 07/12 (Marcos: «que salgan solos pero con argumentos»): sin argumentos (ni suyos ni con datos) espera su OK
-    if not VARIAS.search(pk.get("texto") or "") and (tipster_bueno(pk) or favorito(pk.get("tipster"))) \
-            and con_argumentos:
-        return {"sin_seguimiento": True}
+    # 07/12 23:19 (Marcos, tras el «5 de 5» que no contaba Hibernian ni Wisla: «vuelvo a hacer el botón copias…
+    # que no la admita si no tiene 5 grandes ligas o tiene buenos datos»): sin partido en los datos del bot ya no sale
+    # sola, NUNCA: espera su botón. Claude se las cuenta cuando hable con él («el bot quiere subir estas»)
     por = ("es un «Crear apuesta» de varias condiciones" if VARIAS.search(pk.get("texto") or "")
            else "no encuentra el partido en sus calendarios" + ("" if con_argumentos else " y no tiene argumentos"))
     return {"requiere_ok": True,

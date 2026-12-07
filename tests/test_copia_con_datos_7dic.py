@@ -37,19 +37,18 @@ INI = datetime(2026, 12, 7, 21, 0, tzinfo=MADRID)
 
 
 class Copia(unittest.TestCase):
-    def test_sin_argumentos_saca_datos_y_sale_sola(self):
+    def test_sin_argumentos_saca_datos_y_espera_ok(self):
         with mock.patch.object(D, "lineas", return_value=["Más de 2,5 goles en 7 de los últimos 10 del Hibernian."]):
             p = C.post_suelto(dict(PK), INI, AHORA, 1)
         self.assertIn("7 de los últimos 10", p["texto"])
-        self.assertTrue(p.get("sin_seguimiento"))
-        self.assertFalse(p.get("requiere_ok"))
+        self.assertTrue(p.get("requiere_ok"))   # 07/12 23:19: sin datos del bot, siempre su botón
 
     def test_con_sus_argumentos_se_quedan(self):
         pk = dict(PK, argumento_propio=True, argumento=["El Rangers llega lanzado, con cinco victorias seguidas"])
         with mock.patch.object(D, "lineas", side_effect=AssertionError("no hace falta")):
             p = C.post_suelto(pk, INI, AHORA, 1)
         self.assertIn("cinco victorias seguidas", p["texto"])
-        self.assertTrue(p.get("sin_seguimiento"))
+        self.assertTrue(p.get("requiere_ok"))
 
     def test_sin_nada_espera_ok(self):
         with mock.patch.object(D, "lineas", return_value=[]):
