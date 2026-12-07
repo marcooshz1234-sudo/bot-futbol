@@ -120,7 +120,9 @@
   "prensa-1570481-AleixGarcía": "2026-12-07T00:08",
   "estrella-2026-12-08-ganadores-champions-Pedri": "2026-12-07T00:28",
   "prensa-1635618-LamineYamal": "2026-12-07T00:28",
-  "claves-2026-12-01": "2026-12-07T00:38"
+  "claves-2026-12-01": "2026-12-07T00:38",
+  "prensa-1550219-KylianMbappé": "2026-12-07T02:20",
+  "prensa-1550226-KylianMbappé": "2026-12-07T02:20"
  },
  "abiertos": [
   {
@@ -148,12 +150,12 @@
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-0900-x100, loca-th-1000-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1570048|Total - Away|Over 0.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, escalera, loca-th-1000-x50)"
-  },
-  {
    "clave": "repe-2026-12-07-1575554|Total - Away|Over 0.5",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-1700-escudos, loca-th-1900-x50)"
+  },
+  {
+   "clave": "repe-2026-12-07-1570048|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, escalera, loca-th-1000-x50)"
   },
   {
    "clave": "repe-2026-12-07-1570052|Goals Over/Under - Second Half|Over 1.5",
@@ -172,8 +174,16 @@
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1300-tapados, loca-th-1800-x100, loca-th-2000-tapados)"
   },
   {
+   "clave": "prensa-1550219-KylianMbappé",
+   "t": "📰 Fiorentina–Cagliari: «José Mourinho explica la lesión de Mbappé y por qué escogió a Vinicius en San Mamés: \"No puedo dar garantías\"» (El Desmarque) · tenemos 6 post(s) de este partido: pick-extra-fiorentina, combi-multi, loca-th-1000-x50, loca-th-1400-reto, loca-th-1900-x50, loca-th-2000-tapados"
+  },
+  {
    "clave": "prensa-1570052-e2edfaf2",
    "t": "📰 Cordoba–Las Palmas: «Edward Cedeño, UD Las Palmas, está cerca de volver después de casi un año lesionado» (Panamá América) · tenemos 8 post(s) de este partido: escalera, combi-tres, combi-multi, combi-loca, loca-th-0900-x100, loca-th-1300-tapados, loca-th-1400-reto, loca-th-1800-x100"
+  },
+  {
+   "clave": "prensa-1550226-KylianMbappé",
+   "t": "📰 Venezia–Sassuolo: «José Mourinho explica la lesión de Mbappé y por qué escogió a Vinicius en San Mamés: \"No puedo dar garantías\"» (El Desmarque) · tenemos 5 post(s) de este partido: combi-multi, combi-loca, loca-th-0900-x100, loca-th-1000-x50, loca-th-1800-x100"
   },
   {
    "clave": "regla-cuota-2026-12-07-escalera",
@@ -196,8 +206,18 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-07T02:11",
+ "revisado": "2026-12-07T02:20",
  "historial": [
+  {
+   "hora": "2026-12-07T02:20",
+   "t": "📰 Fiorentina–Cagliari: «José Mourinho explica la lesión de Mbappé y por qué escogió a Vinicius en San Mamés: \"No puedo dar garantías\"» (El Desmarque) · tenemos 6 post(s) de este partido: pick-extra-fiorentina, combi-multi, loca-th-1000-x50, loca-th-1400-reto, loca-th-1900-x50, loca-th-2000-tapados",
+   "k": "prensa-1550219-KylianMbappé"
+  },
+  {
+   "hora": "2026-12-07T02:20",
+   "t": "📰 Venezia–Sassuolo: «José Mourinho explica la lesión de Mbappé y por qué escogió a Vinicius en San Mamés: \"No puedo dar garantías\"» (El Desmarque) · tenemos 5 post(s) de este partido: combi-multi, combi-loca, loca-th-0900-x100, loca-th-1000-x50, loca-th-1800-x100",
+   "k": "prensa-1550226-KylianMbappé"
+  },
   {
    "hora": "2026-12-07T00:38",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)",
@@ -487,16 +507,6 @@
    "hora": "2026-12-05T21:53",
    "t": "📰 AC Milan–Parma: «Gasperini reporta molestia en el talón de Malen, a un gol del récord de Van Basten» (懂球帝) · tenemos 4 post(s) de este partido: picks-manana, ganadores-resto, escalera, combi-tres",
    "k": "prensa-1550217-DMalen"
-  },
-  {
-   "hora": "2026-12-05T21:43",
-   "t": "🔧 El paso «directo» del bot ha fallado 3 veces en la última hora",
-   "k": "bucle-directo-2026120521"
-  },
-  {
-   "hora": "2026-12-05T21:32",
-   "t": "📉 Quedan 2 de 7500 peticiones a la API de fútbol hoy: si se acaban, el bot no tendrá cuotas ni resultados hasta mañana",
-   "k": "api-2026-12-05"
   }
  ]
 }
