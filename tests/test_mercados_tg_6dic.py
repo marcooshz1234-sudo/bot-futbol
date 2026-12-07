@@ -27,3 +27,17 @@ class MercadosTelegram(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+# 07/12: estos tests no miran el registro real de familias (familias.py), que cambia cada día
+from unittest import mock as _mock
+import familias as _familias
+_p = _mock.patch.object(_familias, "tabla", lambda: {})
+
+
+def setUpModule():
+    _p.start()
+
+
+def tearDownModule():
+    _p.stop()

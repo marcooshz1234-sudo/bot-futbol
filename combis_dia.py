@@ -794,6 +794,15 @@ def mercado_flojo_tg(p):
     m = p.get("mercado", "")
     if "Second Half" in m or "Both Halves" in m or m == "Both Teams Score":
         return True
+    # 07/12 (Marcos: «arregla el bot para que haga los mejores picks»): fuera las familias que, con todo lo que el bot
+    # lleva apuntado (registro_aciertos), aciertan MENOS de lo que ya dice su cuota (faltas de jugador 58 % a cuota
+    # de 70 %, doble oportunidad 55 % / 70 %, equipo marca 57 % / 69 %…). Se recalcula sola: ver familias.py
+    try:
+        import familias
+        if not familias.apta(p):
+            return True
+    except Exception as e:
+        print("familias:", e)
     return False
 
 

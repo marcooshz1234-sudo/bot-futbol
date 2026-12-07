@@ -76,3 +76,17 @@ class UnPickPorPartidoAlGenerar(unittest.TestCase):
              mock.patch("plantillas.choca", return_value=False):
             self.assertIsNone(C.pick_extra([[otro]], "2026-11-28", (13, 30), [base]))
             self.assertIsNotNone(C.pick_extra([[dict(otro, partido_id=10)]], "2026-11-28", (13, 30), [base]))
+
+
+# 07/12: estos tests no miran el registro real de familias (familias.py), que cambia cada día
+from unittest import mock as _mock
+import familias as _familias
+_p = _mock.patch.object(_familias, "tabla", lambda: {})
+
+
+def setUpModule():
+    _p.start()
+
+
+def tearDownModule():
+    _p.stop()
