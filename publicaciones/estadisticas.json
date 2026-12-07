@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 16:51",
+ "actualizado": "2026-12-07 17:02",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,7 +58,7 @@
  "total_hoy": -10,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "17:00",
+  "hora": "17:30",
   "dia": "2026-12-07",
   "titulo": "Combi alverca – moreirense"
  },
@@ -348,6 +348,11 @@
   }
  },
  "tipos_instagram": {
+  "Otros (reel)": {
+   "posts": 42,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Cuota 3 (reel)": {
    "posts": 3,
    "likes_media": 0.0,
@@ -355,11 +360,6 @@
   },
   "Escalera (reel)": {
    "posts": 8,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Otros (reel)": {
-   "posts": 42,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },

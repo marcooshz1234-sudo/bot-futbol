@@ -5662,6 +5662,13 @@
     "resultado": "verde",
     "verde_de": "2026-12-07-pick-extra-cadiz",
     "enviado": "2026-12-07T16:42",
-    "mensaje_id": 778
+    "mensaje_id": 778,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]

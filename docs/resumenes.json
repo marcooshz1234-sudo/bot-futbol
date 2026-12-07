@@ -4721,14 +4721,14 @@
   },
   "2026-12-07": {
     "dia": "2026-12-07",
-    "total": 11,
+    "total": 12,
     "cuentas": {
       "verde": 1,
       "rojo": 0,
-      "pendiente": 10,
+      "pendiente": 11,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 10
+      "sin_resolver": 11
     },
     "combis": [
       {
@@ -4796,13 +4796,19 @@
         "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-07-loca-th-1700-escudos",
+        "titulo": "⚡ COMBI ALVERCA – MOREIRENSE ⚡",
+        "estado": "pendiente",
+        "cuota": 4.31
       }
     ],
     "picks": {
       "verde": 2,
       "rojo": 0,
-      "total": 36
+      "total": 37
     },
-    "texto": "📊 BALANCE DEL LUNES: 1 DE 1 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x118 💰🚀 · pendiente\n⏳ 🧨 LA DE x47,64 🧨 · 47,64 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ ⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡ · 3,89 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 13,35 · pendiente\n⏳ Más de 2,5 goles · 1,73 · pendiente\n⏳ 💶 RETO: DE 1€ A 49,66€ 💶 · 49,66 · pendiente\n✅ Otro que nos gusta 🔥 · 1,53\n⏳ 🧨 LA CENTENARIA x45,62 🧨 · 45,62 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 10 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 1 DE 1 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x118 💰🚀 · pendiente\n⏳ 🧨 LA DE x47,64 🧨 · 47,64 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ ⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡ · 3,89 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 13,35 · pendiente\n⏳ Más de 2,5 goles · 1,73 · pendiente\n⏳ 💶 RETO: DE 1€ A 49,66€ 💶 · 49,66 · pendiente\n✅ Otro que nos gusta 🔥 · 1,53\n⏳ 🧨 LA CENTENARIA x45,62 🧨 · 45,62 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚡ COMBI ALVERCA – MOREIRENSE ⚡ · 4,31 · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 11 sin resolver"
   }
 }
