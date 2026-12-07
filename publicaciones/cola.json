@@ -5798,6 +5798,13 @@
     "resultado": "verde",
     "verde_de": "2026-12-07-pick-extra-fiorentina",
     "enviado": "2026-12-07T21:57",
-    "mensaje_id": 784
+    "mensaje_id": 784,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
