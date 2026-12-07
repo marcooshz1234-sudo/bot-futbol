@@ -1,8 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-26-ganadores-europa|1636270|Match Winner|Home|T. Lemperle",
-  "clave|2026-11-26-ganadores-europa|1636277|Match Winner|Home|T. Koopmeiners",
-  "clave|2026-11-26-ganadores-europa|1636294|Match Winner|Home|T. Tessmann",
   "clave|2026-11-26-ganadores-europa|1636315|Match Winner|Away|Georgiy Sudakov",
   "clave|2026-11-26-ganadores-europa|1636315|Match Winner|Away|Gianluca Prestianni",
   "clave|2026-11-26-ganadores-europa|1636334|Match Winner|Home|A. Barry",
@@ -484,8 +481,11 @@
   "clave|2026-12-06-pick-seguro-6|1557506|Away Player Shots|Mikel Merino - 2|V. Gyökeres",
   "clave|2026-12-06-pick-seguro|1570474|Away Player Shots|Kylian Mbappe - 4|Kylian Mbappé",
   "clave|2026-12-07-combi-loca|1550226|Shots.1x2|Home|T. Bašić",
+  "clave|2026-12-07-combi-loca|1565321|Total - Home|Over 1.5|Danny Armstrong",
   "clave|2026-12-07-combi-multi|1550226|Shots.1x2|Home|T. Bašić",
+  "clave|2026-12-07-combi-multi|1565321|Match Winner|Home|Danny Armstrong",
   "clave|2026-12-07-ganadores-resto|1550226|Match Winner|Home|T. Bašić",
+  "clave|2026-12-07-ganadores-resto|1565321|Match Winner|Home|Danny Armstrong",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -4536,16 +4536,291 @@
    }
   },
   "1576551": {
-   "hora": "2026-12-07T18:29:35.962309+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-07T18:38:12.623861+01:00",
+   "xi": [
+    "J. Odehnal",
+    "Maga",
+    "Miguel Nóbrega",
+    "Zé Pedro",
+    "Marc Baró",
+    "Ibrahima",
+    "E. Kouassi",
+    "Diogo Martins",
+    "Pablo Fernández",
+    "Juan Muñoz",
+    "D. Loppy",
+    "João Valido",
+    "Léo Alabá",
+    "Bruno Rodrigues",
+    "Ricardo Alves",
+    "Aarón Romero",
+    "Gilberto García",
+    "Aílson Tavares",
+    "R. Esajas",
+    "João Teixeira",
+    "André Rodrigues",
+    "W. Tavares"
+   ],
+   "banquillo": [
+    "S. Lukisa",
+    "P. Oliveira",
+    "David Takacs",
+    "Jair da Silva",
+    "Diogo Amado",
+    "Bernardo Gomes",
+    "Coquinho",
+    "H. Masaki",
+    "Quilma",
+    "L. Kapilevich",
+    "Christian Joel",
+    "M. Gudžulić",
+    "GB",
+    "Branislav·Gavrilovic",
+    "M. Tounkara",
+    "Tiago Simões",
+    "B. Eboudjé",
+    "D. Yearwood",
+    "M. Fofana",
+    "Roberto",
+    "Costinha"
+   ],
+   "equipos": {
+    "4662": [
+     {
+      "n": "J. Odehnal",
+      "pos": "G"
+     },
+     {
+      "n": "Maga",
+      "pos": "D"
+     },
+     {
+      "n": "Miguel Nóbrega",
+      "pos": "D"
+     },
+     {
+      "n": "Zé Pedro",
+      "pos": "D"
+     },
+     {
+      "n": "Marc Baró",
+      "pos": "D"
+     },
+     {
+      "n": "Ibrahima",
+      "pos": "M"
+     },
+     {
+      "n": "E. Kouassi",
+      "pos": "M"
+     },
+     {
+      "n": "Diogo Martins",
+      "pos": "M"
+     },
+     {
+      "n": "Pablo Fernández",
+      "pos": "F"
+     },
+     {
+      "n": "Juan Muñoz",
+      "pos": "F"
+     },
+     {
+      "n": "D. Loppy",
+      "pos": "M"
+     }
+    ],
+    "223": [
+     {
+      "n": "João Valido",
+      "pos": "G"
+     },
+     {
+      "n": "Léo Alabá",
+      "pos": "D"
+     },
+     {
+      "n": "Bruno Rodrigues",
+      "pos": "D"
+     },
+     {
+      "n": "Ricardo Alves",
+      "pos": "D"
+     },
+     {
+      "n": "Aarón Romero",
+      "pos": "D"
+     },
+     {
+      "n": "Gilberto García",
+      "pos": "M"
+     },
+     {
+      "n": "Aílson Tavares",
+      "pos": "M"
+     },
+     {
+      "n": "R. Esajas",
+      "pos": "F"
+     },
+     {
+      "n": "João Teixeira",
+      "pos": "M"
+     },
+     {
+      "n": "André Rodrigues",
+      "pos": "M"
+     },
+     {
+      "n": "W. Tavares",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1565321": {
-   "hora": "2026-12-07T18:29:35.962309+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-07T18:38:12.623861+01:00",
+   "xi": [
+    "Alexandru Roșca",
+    "Darío Benavides",
+    "Martín Pascual",
+    "Nikita Stoinov",
+    "Răzvan Radu",
+    "Ianis Tarbă",
+    "Alberto Soro",
+    "Andrei Mărginean",
+    "Diogo Pinto",
+    "Dean Zandbergen",
+    "Mamoudou Karamoko",
+    "Cosmin Dur-Bozoancă",
+    "Habib Sylla",
+    "Dominick Zator",
+    "Paul Iacob",
+    "Kazu",
+    "Andrei Ciobanu",
+    "Teodor Lungu",
+    "Pedro Nuno",
+    "Matei Frunză",
+    "João Paulino",
+    "Andrézinho"
+   ],
+   "banquillo": [
+    "Costin Ungureanu",
+    "Mario Din-Licaciu",
+    "Ștefan Opriș",
+    "David Irimia",
+    "Matteo Duțu",
+    "Imran Fetai",
+    "Cristian Mihai",
+    "Cătălin Cîrjan",
+    "Adrian Mazilu",
+    "Alexandru Musi",
+    "Oliver Hintsa",
+    "Mario Contra",
+    "Miguel Silva",
+    "Giannis Christopoulos",
+    "Cojoc Adrian",
+    "Denis Bordun",
+    "Alexandru Bălănică",
+    "Cristian Neicu",
+    "Patrick Fernandes",
+    "Zé Turbo"
+   ],
+   "equipos": {
+    "635": [
+     {
+      "n": "Alexandru Roșca",
+      "pos": "G"
+     },
+     {
+      "n": "Darío Benavides",
+      "pos": "D"
+     },
+     {
+      "n": "Martín Pascual",
+      "pos": "D"
+     },
+     {
+      "n": "Nikita Stoinov",
+      "pos": "D"
+     },
+     {
+      "n": "Răzvan Radu",
+      "pos": "D"
+     },
+     {
+      "n": "Ianis Tarbă",
+      "pos": "M"
+     },
+     {
+      "n": "Alberto Soro",
+      "pos": "M"
+     },
+     {
+      "n": "Andrei Mărginean",
+      "pos": "M"
+     },
+     {
+      "n": "Diogo Pinto",
+      "pos": "M"
+     },
+     {
+      "n": "Dean Zandbergen",
+      "pos": "F"
+     },
+     {
+      "n": "Mamoudou Karamoko",
+      "pos": "F"
+     }
+    ],
+    "6886": [
+     {
+      "n": "Cosmin Dur-Bozoancă",
+      "pos": "G"
+     },
+     {
+      "n": "Habib Sylla",
+      "pos": "D"
+     },
+     {
+      "n": "Dominick Zator",
+      "pos": "D"
+     },
+     {
+      "n": "Paul Iacob",
+      "pos": "D"
+     },
+     {
+      "n": "Kazu",
+      "pos": "D"
+     },
+     {
+      "n": "Andrei Ciobanu",
+      "pos": "M"
+     },
+     {
+      "n": "Teodor Lungu",
+      "pos": "M"
+     },
+     {
+      "n": "Pedro Nuno",
+      "pos": "M"
+     },
+     {
+      "n": "Matei Frunză",
+      "pos": "F"
+     },
+     {
+      "n": "João Paulino",
+      "pos": "F"
+     },
+     {
+      "n": "Andrézinho",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
