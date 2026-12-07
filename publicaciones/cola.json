@@ -5883,6 +5883,13 @@
     "facebook": "foto",
     "resultado": "verde",
     "verde_de": "2026-12-07-loca-th-1700-escudos",
-    "solo_redes": true
+    "solo_redes": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18140478979737017"
+    }
   }
 ]
