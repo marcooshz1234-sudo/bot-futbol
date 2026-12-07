@@ -121,7 +121,8 @@
   "repe-2026-12-07-1570481|Double Chance|Draw/Away": "2026-12-07T13:07",
   "redes-2026-12-07-combi-tres-threads-instagram": "2026-12-07T13:59",
   "redes-2026-12-07-combi-multi-threads-instagram": "2026-12-07T14:58",
-  "prensa-1635618-d38a953e": "2026-12-07T15:31"
+  "prensa-1635618-d38a953e": "2026-12-07T15:31",
+  "redes-2026-12-07-combi-loca-threads-instagram": "2026-12-07T16:21"
  },
  "abiertos": [
   {
@@ -135,6 +136,10 @@
   {
    "clave": "redes-2026-12-07-combi-multi-threads-instagram",
    "t": "⏰ No ha salido en threads ni instagram (14:30): 🔥⚽ COMBILOCAS — ¡COMBI DE 7 PARTIDOS x20,58! 🍀"
+  },
+  {
+   "clave": "redes-2026-12-07-combi-loca-threads-instagram",
+   "t": "⏰ No ha salido en threads ni instagram (16:00): Y para los valientes, la loca del lunes 🤪🔥"
   },
   {
    "clave": "cuotabaja-2026-12-07-semana-europa",
@@ -209,8 +214,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-07T16:10",
+ "revisado": "2026-12-07T16:21",
  "historial": [
+  {
+   "hora": "2026-12-07T16:21",
+   "t": "⏰ No ha salido en threads ni instagram (16:00): Y para los valientes, la loca del lunes 🤪🔥",
+   "k": "redes-2026-12-07-combi-loca-threads-instagram"
+  },
   {
    "hora": "2026-12-07T15:31",
    "t": "📰 Aston Villa–Paris Saint Germain: «Las Bajas Que Preocupan Al PSG Antes De Visitar Al Aston Villa» (La Red 106.1 FM) · tenemos 2 post(s) de este partido: ganadores-champions, estrella-1635618",
@@ -505,11 +515,6 @@
    "hora": "2026-12-06T00:28",
    "t": "📰 Cordoba–Las Palmas: «Edward Cedeño, UD Las Palmas, está cerca de volver después de casi un año lesionado» (Panamá América) · tenemos 1 post(s) de este partido: ganadores-resto",
    "k": "prensa-1570052-e2edfaf2"
-  },
-  {
-   "hora": "2026-12-06T00:28",
-   "t": "📰 Cordoba–Las Palmas: «El artillero del Fútbol chileciteño jugará en Belgrano de Córdoba» (Nueva Rioja) · tenemos 1 post(s) de este partido: ganadores-resto",
-   "k": "prensa-1570052-adb28d2c"
   }
  ]
 }
