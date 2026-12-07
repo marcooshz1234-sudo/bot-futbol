@@ -232,10 +232,45 @@ def mercado_prohibido(post):
             or any(k in pid for k in ("verde", "rojo", "balance", "ganadores", "marcadores")):
         return None
     from picks import excluido
+    porteros = [s for s in post.get("sel") or [] if es_paradas(str(s).split("|")[1] if "|" in str(s) else "")]
     for s in post.get("sel") or []:
         partes = str(s).split("|")
         if len(partes) == 3 and excluido(partes[1], partes[2]):
+            if es_paradas(partes[1]):
+                m = paradas_no(partes, len(porteros))
+                if not m:
+                    continue
+                return f"paradas: {m}"
             return f"mercado prohibido en nuestras combis: {partes[1]} {partes[2]}"
+    return None
+
+
+# 07/12 (Marcos: «las paradas del portero prohibidas, esa norma hay que cambiarla, con matices»; «sí» a los matices):
+# en las combis que hacemos a mano, paradas sí, pero solo 2+ o 3+, una por combi y con las líneas de la API
+# coherentes (1+ más baja que 2+, y esa que 3+): el fallo antiguo era la línea desplazada. Los datos del portero
+# (8 de sus 10 últimos) y que sea titular los mira Claude al hacerla. El generador automático sigue sin paradas.
+def es_paradas(mercado):
+    return "Saves" in mercado or "Goalkeeper" in mercado
+
+
+def paradas_no(partes, n_porteros):
+    fid, mercado, opcion = partes
+    m = re.match(r"^(.+?) - (\d+)$", opcion.strip())
+    if not m or int(m.group(2)) not in (2, 3):
+        return f"solo 2+ o 3+ paradas ({opcion})"
+    if n_porteros > 1:
+        return "como mucho una pata de paradas por combi"
+    ex = leer(EXTRA / f"{fid}.json", {}) or {}
+    lineas = {}
+    for o, c in (ex.get("cuotas") or {}).get(mercado) or []:
+        mm = re.match(r"^(.+?) - (\d+)$", str(o).strip())
+        if mm and mm.group(1) == m.group(1) and c:
+            lineas[int(mm.group(2))] = float(c)
+    if int(m.group(2)) not in lineas:
+        return f"sin cuota de la API para {opcion}"
+    orden = [lineas[k] for k in sorted(lineas) if k <= int(m.group(2)) + 1]   # solo alrededor de la suya
+    if any(a >= b for a, b in zip(orden, orden[1:])):
+        return f"líneas de la API raras para {m.group(1)} ({lineas}): puede estar desplazada"
     return None
 
 
