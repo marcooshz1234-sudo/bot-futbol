@@ -5596,7 +5596,11 @@
     "sel": [],
     "cuotas": [],
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-    "sin_seguimiento": true
+    "sin_seguimiento": true,
+    "foto_tg": "publicaciones/media/2026-12-07-pick-tip-1.tg.jpg",
+    "aviso_sin_sel": true,
+    "enviado": "2026-12-07T13:43",
+    "mensaje_id": 775
   },
   {
     "id": "2026-12-07-pick-tip-2",
