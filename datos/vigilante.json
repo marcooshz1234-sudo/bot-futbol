@@ -142,16 +142,16 @@
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (pick-extra-malaga-corners, loca-th-1630-lista-corners, loca-th-1830-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1565321|Total - Away|Over 0.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
-  },
-  {
    "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1830-x50, loca-th-1900-x50)"
   },
   {
    "clave": "repe-2026-12-07-1575554|To Win Either Half|Home",
    "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1000-x50, loca-th-1700-escudos, loca-th-1730-escudos, loca-th-1830-x50, loca-th-1900-x50)"
+  },
+  {
+   "clave": "repe-2026-12-07-1565321|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
   },
   {
    "clave": "repe-2026-12-07-1565325|Goals Over/Under - Second Half|Over 1.5",
@@ -166,12 +166,12 @@
    "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1300-tapados, loca-th-1530-x100, loca-th-1800-x100, loca-th-1930-tapados, loca-th-2000-tapados)"
   },
   {
-   "clave": "repe-2026-12-07-1575554|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1700-escudos, loca-th-1730-escudos, loca-th-2030-reto)"
-  },
-  {
    "clave": "repe-2026-12-07-1550219|Double Chance|Draw/Away",
    "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1930-tapados, loca-th-2000-tapados, loca-th-2030-reto)"
+  },
+  {
+   "clave": "repe-2026-12-07-1575554|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1700-escudos, loca-th-1730-escudos, loca-th-2030-reto)"
   },
   {
    "clave": "repe-2026-12-07-1576551|Both Teams Score|Yes",
@@ -206,15 +206,11 @@
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Os dejo la combi del Villarreal – Sabah FA ⭐🔥» (18:10)"
   },
   {
-   "clave": "regla-estrella-2026-12-08-loca-th-noche-2230-escudos",
-   "t": "📏 Regla (estrella): Total - Home|Over 1.5: a ese equipo le falta su estrella · «💥 COMBI BARCELONA – MANCHESTER CITY 💥» (22:30)"
-  },
-  {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-07T22:20",
+ "revisado": "2026-12-07T22:31",
  "historial": [
   {
    "hora": "2026-12-07T21:42",
