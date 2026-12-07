@@ -26836,7 +26836,7 @@
       "1575554|Anytime Goal Scorer|Dawda Camara"
     ],
     "cuotas": [
-      2.15,
+      2.05,
       2.0,
       2.75,
       4.5,
@@ -26853,6 +26853,7 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-07T19:01"
   }
 ]
