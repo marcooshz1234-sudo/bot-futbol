@@ -4721,14 +4721,14 @@
   },
   "2026-12-07": {
     "dia": "2026-12-07",
-    "total": 13,
+    "total": 14,
     "cuentas": {
       "verde": 1,
       "rojo": 0,
-      "pendiente": 12,
+      "pendiente": 13,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 12
+      "sin_resolver": 13
     },
     "combis": [
       {
@@ -4808,6 +4808,12 @@
         "titulo": "💥 COMBI ALVERCA – MOREIRENSE 💥",
         "estado": "pendiente",
         "cuota": 4.35
+      },
+      {
+        "id": "2026-12-07-pick-extra-malaga-corners",
+        "titulo": "Málaga más de 2,5 córners",
+        "estado": "pendiente",
+        "cuota": 1.62
       }
     ],
     "picks": {
@@ -4815,6 +4821,6 @@
       "rojo": 0,
       "total": 37
     },
-    "texto": "📊 BALANCE DEL LUNES: 1 DE 1 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x118 💰🚀 · pendiente\n⏳ 🧨 LA DE x47,64 🧨 · 47,64 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ ⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡ · 3,89 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 13,35 · pendiente\n⏳ Más de 2,5 goles · 1,73 · pendiente\n⏳ 💶 RETO: DE 1€ A 49,66€ 💶 · 49,66 · pendiente\n✅ Otro que nos gusta 🔥 · 1,53\n⏳ 🧨 LA CENTENARIA x45,62 🧨 · 45,62 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚡ COMBI ALVERCA – MOREIRENSE ⚡ · 4,31 · pendiente\n⏳ 💥 COMBI ALVERCA – MOREIRENSE 💥 · 4,35 · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 12 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 1 DE 1 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x118 💰🚀 · pendiente\n⏳ 🧨 LA DE x47,64 🧨 · 47,64 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ ⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡ · 3,89 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 13,35 · pendiente\n⏳ Más de 2,5 goles · 1,73 · pendiente\n⏳ 💶 RETO: DE 1€ A 49,66€ 💶 · 49,66 · pendiente\n✅ Otro que nos gusta 🔥 · 1,53\n⏳ 🧨 LA CENTENARIA x45,62 🧨 · 45,62 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚡ COMBI ALVERCA – MOREIRENSE ⚡ · 4,31 · pendiente\n⏳ 💥 COMBI ALVERCA – MOREIRENSE 💥 · 4,35 · pendiente\n⏳ Málaga más de 2,5 córners · 1,62 · pendiente\n\n✅ 1 acertadas · ❌ 0 falladas · ⏳ 13 sin resolver"
   }
 }

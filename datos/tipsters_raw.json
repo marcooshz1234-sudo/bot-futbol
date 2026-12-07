@@ -22355,20 +22355,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196856",
-   "fecha": "2026-12-02T23:49",
-   "texto": "Seguid entrando, cada vez queda menos... 🔥",
-   "foto": false,
-   "visto": "2026-12-02T23:53"
-  },
-  {
-   "id": "-1001233274610/196857",
-   "fecha": "2026-12-02T23:56",
-   "texto": "¡ÚLTIMOS 30 MINUTOS PARA ENTRAR! 🚨\n\nCuota 10 + LA GRAN INVERSIÓN 👀\n\nhttps://store.kunfupay.com/cobrich/cgiUak0A",
-   "foto": false,
-   "visto": "2026-12-03T00:06"
-  },
-  {
    "id": "-1001233274610/196858",
    "fecha": "2026-12-03T00:26",
    "texto": "👀 Empieza en una hora. Aprovechad 🔥",
@@ -23842,6 +23828,22 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-07T17:05"
+  },
+  {
+   "id": "-1001233274610/197059",
+   "fecha": "2026-12-07T17:27",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-07T17:37",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197059.jpg"
+  },
+  {
+   "id": "-1001233274610/197058",
+   "fecha": "2026-12-07T17:27",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-07T17:37",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197058.jpg"
   }
  ],
  "Pick Maestro": [
