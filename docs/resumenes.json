@@ -4572,11 +4572,11 @@
     "total": 22,
     "cuentas": {
       "verde": 3,
-      "rojo": 16,
+      "rojo": 17,
       "pendiente": 2,
-      "sin_datos": 1,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 3
+      "sin_resolver": 2
     },
     "combis": [
       {
@@ -4708,7 +4708,7 @@
       {
         "id": "2026-12-07-loca-th-noche-2300-escudos",
         "titulo": "⚡ COMBI UNIÃO DE LEIRIA – CHAVES ⚡",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 3.66
       }
     ],
@@ -4717,24 +4717,24 @@
       "rojo": 26,
       "total": 61
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 3 DE 19 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 🧨 COMBI POR 39,22 🧨 · 39,22\n❌ 🔥 COMBI EVERTON – FULHAM 🔥 · 3,48\n⏳ Kylian Mbappe (Real Madrid): 4+ tiros · 1,36 · pendiente\n✅ 🪜 Reto escalera · Día 1/7\n❌ 🔥 COMBI ESTAC TROYES – LYON 🔥 · 5,10\n❌ Más de 1,5 goles en la 2ª parte del Lazio–Atalanta · 1,67\n❌ ⚡ COMBI RENNES – STADE BRESTOIS 29 ⚡ · 6,79\n❌ David Hancko: 1+ remate · 1,50\n❌ Vamos con la combi del domingo familia 🔥\n✅ 🚨 COMBI GETAFE – VALENCIA 🚨 · 2,65\n✅ El Valencia marca · 1,50\n❌ 💰🚀 LA DE x36,69 💰🚀 · 36,69\n⏳ Mikel Merino: 2+ remates · 1,73 · pendiente\n❌ 🃏 LA DE LOS TAPADOS 🃏 · 19,70\n❌ 🤑 COMBI x466 🤑\n❌ 💰🚀 COMBI POR 48,31 💰🚀 · 48,31\n❌ Más de 2,5 goles · 1,62\n❌ 🤑💸 LA MILLONARIA x263 🤑💸\n❔ ⚡ COMBI UNIÃO DE LEIRIA – CHAVES ⚡ · 3,66 · faltan datos\n\n✅ 3 acertadas · ❌ 16 falladas · ⏳ 3 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 3 DE 20 EN VERDE 📊\n\n❌ 🏆 LALIGA - GANADORES\n❌ 🏆 PREMIER LEAGUE - GANADORES\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n❌ 🧨 COMBI POR 39,22 🧨 · 39,22\n❌ 🔥 COMBI EVERTON – FULHAM 🔥 · 3,48\n⏳ Kylian Mbappe (Real Madrid): 4+ tiros · 1,36 · pendiente\n✅ 🪜 Reto escalera · Día 1/7\n❌ 🔥 COMBI ESTAC TROYES – LYON 🔥 · 5,10\n❌ Más de 1,5 goles en la 2ª parte del Lazio–Atalanta · 1,67\n❌ ⚡ COMBI RENNES – STADE BRESTOIS 29 ⚡ · 6,79\n❌ David Hancko: 1+ remate · 1,50\n❌ Vamos con la combi del domingo familia 🔥\n✅ 🚨 COMBI GETAFE – VALENCIA 🚨 · 2,65\n✅ El Valencia marca · 1,50\n❌ 💰🚀 LA DE x36,69 💰🚀 · 36,69\n⏳ Mikel Merino: 2+ remates · 1,73 · pendiente\n❌ 🃏 LA DE LOS TAPADOS 🃏 · 19,70\n❌ 🤑 COMBI x466 🤑\n❌ 💰🚀 COMBI POR 48,31 💰🚀 · 48,31\n❌ Más de 2,5 goles · 1,62\n❌ 🤑💸 LA MILLONARIA x263 🤑💸\n❌ ⚡ COMBI UNIÃO DE LEIRIA – CHAVES ⚡ · 3,66\n\n✅ 3 acertadas · ❌ 17 falladas · ⏳ 2 sin resolver"
   },
   "2026-12-07": {
     "dia": "2026-12-07",
     "total": 20,
     "cuentas": {
       "verde": 2,
-      "rojo": 3,
-      "pendiente": 9,
-      "sin_datos": 6,
+      "rojo": 8,
+      "pendiente": 10,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 15
+      "sin_resolver": 10
     },
     "combis": [
       {
         "id": "2026-12-07-ganadores-resto",
         "titulo": "🏆 PARTIDOS DE HOY - GANADORES",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -4746,7 +4746,7 @@
       {
         "id": "2026-12-07-loca-th-1000-x50",
         "titulo": "🧨 LA DE x47,64 🧨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 47.64
       },
       {
@@ -4788,13 +4788,13 @@
       {
         "id": "2026-12-07-loca-th-1530-x100",
         "titulo": "🧨 LA CENTENARIA x45,62 🧨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 45.62
       },
       {
         "id": "2026-12-07-loca-th-1630-lista-corners",
         "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": null
       },
       {
@@ -4818,13 +4818,13 @@
       {
         "id": "2026-12-07-loca-th-1800-x100",
         "titulo": "🤑💸 LA CENTENARIA x99,47 🤑💸",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 99.47
       },
       {
         "id": "2026-12-07-loca-th-1830-x50",
         "titulo": "🎰 LA DE x49,87 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 49.87
       },
       {
@@ -4853,10 +4853,10 @@
       }
     ],
     "picks": {
-      "verde": 11,
-      "rojo": 2,
+      "verde": 22,
+      "rojo": 7,
       "total": 47
     },
-    "texto": "📊 BALANCE DEL LUNES: 2 DE 5 EN VERDE 📊\n\n❔ 🏆 PARTIDOS DE HOY - GANADORES · faltan datos\n⏳ 💰🚀 LA CENTENARIA x118 💰🚀 · pendiente\n❔ 🧨 LA DE x47,64 🧨 · 47,64 · faltan datos\n✅ 🪜 Reto escalera · Día 2/7\n❌ ⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡ · 3,89\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 13,35\n⏳ Más de 2,5 goles · 1,73 · pendiente\n❌ 💶 RETO: DE 1€ A 49,66€ 💶 · 49,66\n✅ Otro que nos gusta 🔥 · 1,53\n❔ 🧨 LA CENTENARIA x45,62 🧨 · 45,62 · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n⏳ ⚡ COMBI ALVERCA – MOREIRENSE ⚡ · 4,31 · pendiente\n⏳ 💥 COMBI ALVERCA – MOREIRENSE 💥 · 4,35 · pendiente\n⏳ Málaga más de 2,5 córners · 1,62 · pendiente\n❔ 🤑💸 LA CENTENARIA x99,47 🤑💸 · 99,47 · faltan datos\n❔ 🎰 LA DE x49,87 🎰 · 49,87 · faltan datos\n⏳ 🎰 LA DE x20,53 🎰 · 20,53 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 11,29 · pendiente\n⏳ 💶 RETO: DE 1€ A 906€ 💶 · pendiente\n⏳ 🧨 COMBI POR 54,54 🧨 · 54,54 · pendiente\n\n✅ 2 acertadas · ❌ 3 falladas · ⏳ 15 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 2 DE 10 EN VERDE 📊\n\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n⏳ 💰🚀 LA CENTENARIA x118 💰🚀 · pendiente\n❌ 🧨 LA DE x47,64 🧨 · 47,64\n✅ 🪜 Reto escalera · Día 2/7\n❌ ⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡ · 3,89\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 13,35\n⏳ Más de 2,5 goles · 1,73 · pendiente\n❌ 💶 RETO: DE 1€ A 49,66€ 💶 · 49,66\n✅ Otro que nos gusta 🔥 · 1,53\n❌ 🧨 LA CENTENARIA x45,62 🧨 · 45,62\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚡ COMBI ALVERCA – MOREIRENSE ⚡ · 4,31 · pendiente\n⏳ 💥 COMBI ALVERCA – MOREIRENSE 💥 · 4,35 · pendiente\n⏳ Málaga más de 2,5 córners · 1,62 · pendiente\n❌ 🤑💸 LA CENTENARIA x99,47 🤑💸 · 99,47\n❌ 🎰 LA DE x49,87 🎰 · 49,87\n⏳ 🎰 LA DE x20,53 🎰 · 20,53 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 11,29 · pendiente\n⏳ 💶 RETO: DE 1€ A 906€ 💶 · pendiente\n⏳ 🧨 COMBI POR 54,54 🧨 · 54,54 · pendiente\n\n✅ 2 acertadas · ❌ 8 falladas · ⏳ 10 sin resolver"
   }
 }
