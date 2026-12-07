@@ -1333,21 +1333,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47666",
-   "fecha": "2026-12-01T16:04",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-01T16:05",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47666.jpg"
-  },
-  {
-   "id": "-1001468963672/47667",
-   "fecha": "2026-12-01T16:05",
-   "texto": "✅¿QUÉ ES ÉLITE PÉREZ? ⚽️\n\n🔘 Son mis apuestas de máxima confianza, rentabilidad y exclusividad ⭐ (acceso limitado) \n\nHoy tenéis una promoción que nos encanta sacar, el día de hoy es perfecto para ganar dinero desde el sofá. 💥\n\n✔️ Apuesta de máxima confianza\n✔️ En todas la casas de apuestas\n✔️ Análisis al máximo detalle\n✔️ Cuoton 2.50 con un valor muy alto",
-   "foto": false,
-   "visto": "2026-12-01T16:05"
-  },
-  {
    "id": "-1001468963672/47669",
    "fecha": "2026-12-01T16:38",
    "texto": "¡ OBLIGADOS A ENTRAR Y GANAR  ! ✅\n\n✅ Son las apuestas donde más confianza depositamos y más dinero ganamos\n\n✅ Está analizado al 100% mi es día de ganar mucho dinero\n\n✅ Para obtener rentabilidad en las apuestas deportivas debéis comprar todos los STAKE que ofrecemos a diario",
@@ -2818,6 +2803,21 @@
    "foto": true,
    "visto": "2026-12-07T01:22",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47879.jpg"
+  },
+  {
+   "id": "-1001468963672/47882",
+   "fecha": "2026-12-07T01:46",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-07T01:53"
+  },
+  {
+   "id": "-1001468963672/47881",
+   "fecha": "2026-12-07T01:46",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-07T01:53",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47881.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -22340,13 +22340,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196832",
-   "fecha": "2026-12-02T13:08",
-   "texto": "¡STAKAZO 10 PREMIUM! 🏆\n\n🎯🌏 Dardos - Modus Super Series:\n\n💶 Steve West hace Mas 180s\n\n📃 Volvemos a confiar nuevamente en Steve y sus mas 180s contra Mawson, exactamente igual que ayer y que ya nos pagó...",
-   "foto": false,
-   "visto": "2026-12-02T13:16"
-  },
-  {
    "id": "-1001233274610/196833",
    "fecha": "2026-12-02T14:18",
    "texto": "",
@@ -23828,6 +23821,13 @@
    "texto": "¡OTRO STAKAZO 10 NBA GRATIS! 🏆\n\n🏀🇺🇸 Baloncesto - Estados Unidos, NBA:\n\n💶 Walker Kessler coge 13 o mas rebotes",
    "foto": false,
    "visto": "2026-12-07T00:19"
+  },
+  {
+   "id": "-1001233274610/197035",
+   "fecha": "2026-12-07T01:49",
+   "texto": "Terrible Kessler hoy. Atentos al descanso",
+   "foto": false,
+   "visto": "2026-12-07T01:53"
   }
  ],
  "Pick Maestro": [
