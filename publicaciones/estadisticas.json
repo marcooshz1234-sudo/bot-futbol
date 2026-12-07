@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 10:52",
+ "actualizado": "2026-12-07 11:03",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,9 +58,9 @@
  "total_hoy": -4,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "11:00",
+  "hora": "12:00",
   "dia": "2026-12-07",
-  "titulo": "Reto escalera · día 2/7"
+  "titulo": "Combi sepsi osk sfantu gheorghe – corv"
  },
  "ayer": {
   "aciertos": 5,
@@ -348,6 +348,11 @@
   }
  },
  "tipos_instagram": {
+  "Escalera (reel)": {
+   "posts": 8,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
    "posts": 42,
    "likes_media": 0.0,
@@ -358,18 +363,13 @@
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Escalera (reel)": {
-   "posts": 7,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
   "Combi loca (reel)": {
    "posts": 6,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Combi de partido (reel)": {
-   "posts": 3,
+   "posts": 2,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   }
