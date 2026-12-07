@@ -5758,5 +5758,16 @@
     "verde_de": "2026-12-07-pick-extra-cordoba",
     "enviado": "2026-12-07T21:35",
     "mensaje_id": 782
+  },
+  {
+    "id": "2026-12-07-verde-auto-2026-12-07-escalera",
+    "fecha": "2026-12-07T21:45",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Malaga marca\n\n📈 Cuota @1,73\n💶 40,40€ → 69,89€",
+    "foto": "publicaciones/media/2026-12-07-verde-auto-2026-12-07-escalera.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-07-escalera"
   }
 ]
