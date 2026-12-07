@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 19:24",
+ "actualizado": "2026-12-07 19:35",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4454,
-   "hoy": -10,
+   "seguidores": 4455,
+   "hoy": -9,
    "serie": [
     4440,
     4448,
@@ -24,7 +24,7 @@
     4458,
     4462,
     4464,
-    4454
+    4455
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5086,
- "total_hoy": -11,
+ "total": 5087,
+ "total_hoy": -10,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "19:30",
+  "hora": "20:00",
   "dia": "2026-12-07",
-  "titulo": "Vamos con este"
+  "titulo": "La de los tapados"
  },
  "ayer": {
   "aciertos": 5,
@@ -342,7 +342,7 @@
   },
   "2026-12-07": {
    "instagram": 59,
-   "threads": 4454,
+   "threads": 4455,
    "facebook": 1,
    "telegram": 572
   }
