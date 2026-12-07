@@ -122,7 +122,8 @@
   "redes-2026-12-07-loca-th-2030-reto-threads": "2026-12-07T21:21",
   "regla-estrella-2026-12-08-loca-th-noche-2230-escudos": "2026-12-07T21:21",
   "foto-2026-12-07-verde-auto-2026-12-07-escalera": "2026-12-07T21:42",
-  "redes-2026-12-08-loca-th-noche-2230-escudos-threads-instagram": "2026-12-07T22:51"
+  "redes-2026-12-08-loca-th-noche-2230-escudos-threads-instagram": "2026-12-07T22:51",
+  "prensa-1635626-a5989171": "2026-12-07T23:13"
  },
  "abiertos": [
   {
@@ -142,12 +143,12 @@
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1830-x50, loca-th-1900-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1565321|Total - Away|Over 0.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
-  },
-  {
    "clave": "repe-2026-12-07-1575554|To Win Either Half|Home",
    "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1000-x50, loca-th-1700-escudos, loca-th-1730-escudos, loca-th-1830-x50, loca-th-1900-x50)"
+  },
+  {
+   "clave": "repe-2026-12-07-1565321|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
   },
   {
    "clave": "repe-2026-12-07-1565325|To Win Either Half|Away",
@@ -162,12 +163,12 @@
    "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1300-tapados, loca-th-1530-x100, loca-th-1800-x100, loca-th-1930-tapados, loca-th-2000-tapados)"
   },
   {
-   "clave": "repe-2026-12-07-1550219|Double Chance|Draw/Away",
-   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1930-tapados, loca-th-2000-tapados, loca-th-2030-reto)"
-  },
-  {
    "clave": "repe-2026-12-07-1575554|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1700-escudos, loca-th-1730-escudos, loca-th-2030-reto)"
+  },
+  {
+   "clave": "repe-2026-12-07-1550219|Double Chance|Draw/Away",
+   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1930-tapados, loca-th-2000-tapados, loca-th-2030-reto)"
   },
   {
    "clave": "repe-2026-12-07-1576551|Both Teams Score|Yes",
@@ -184,6 +185,14 @@
   {
    "clave": "repe-2026-12-07-1570481|Double Chance|Draw/Away",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1930-tapados, loca-th-2000-tapados, loca-th-2030-reto)"
+  },
+  {
+   "clave": "prensa-1635633-HKane",
+   "t": "📰 Bayern München–Slavia Praha: ««¡Es una pena, sin duda!»: Jindrich Trpisovsky lamenta que Harry Kane y Manuel Neuer no jueguen ante el Slavia» (Goal.com) · tenemos 6 post(s) de este partido: semana-europa, ganadores-champions, lista-europa-1, combi-tres, lista-europa-2, pick-seguro-2"
+  },
+  {
+   "clave": "prensa-1635626-a5989171",
+   "t": "📰 Barcelona–Manchester City: «Kovačić viaja a Barcelona con City, pero sigue siendo duda» (KarloBag.eu) · tenemos 4 post(s) de este partido: ganadores-champions, lista-europa-1, combi-tres, lista-europa-2"
   },
   {
    "clave": "regla-cuota-2026-12-07-semana-europa",
@@ -206,8 +215,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-07T23:01",
+ "revisado": "2026-12-07T23:13",
  "historial": [
+  {
+   "hora": "2026-12-07T23:13",
+   "t": "📰 Barcelona–Manchester City: «Kovačić viaja a Barcelona con City, pero sigue siendo duda» (KarloBag.eu) · tenemos 4 post(s) de este partido: ganadores-champions, lista-europa-1, combi-tres, lista-europa-2",
+   "k": "prensa-1635626-a5989171"
+  },
   {
    "hora": "2026-12-07T22:51",
    "t": "⏰ No ha salido en threads ni instagram (22:30): 💥 COMBI BARCELONA – MANCHESTER CITY 💥",
@@ -502,11 +516,6 @@
    "hora": "2026-12-06T11:34",
    "t": "📏 Regla (dia): combi con partidos de días distintos (si falla uno, se cae todo) · «🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆» (23:30)",
    "k": "regla-dia-2026-12-07-semana-europa"
-  },
-  {
-   "hora": "2026-12-06T11:34",
-   "t": "📏 Regla (orden): patas no ordenadas por hora de inicio (02/11) · «🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆» (23:30)",
-   "k": "regla-orden-2026-12-07-semana-europa"
   }
  ]
 }
