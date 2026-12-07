@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 11:54",
+ "actualizado": "2026-12-07 12:04",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,9 +58,9 @@
  "total_hoy": -4,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:00",
+  "hora": "13:00",
   "dia": "2026-12-07",
-  "titulo": "Combi sepsi osk sfantu gheorghe – corv"
+  "titulo": "La de los tapados"
  },
  "ayer": {
   "aciertos": 5,
@@ -348,6 +348,11 @@
   }
  },
  "tipos_instagram": {
+  "Cuota 3 (reel)": {
+   "posts": 3,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Escalera (reel)": {
    "posts": 8,
    "likes_media": 0.0,
@@ -358,18 +363,13 @@
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Cuota 3 (reel)": {
-   "posts": 2,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
   "Combi loca (reel)": {
    "posts": 6,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Combi de partido (reel)": {
-   "posts": 2,
+   "posts": 1,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   }
