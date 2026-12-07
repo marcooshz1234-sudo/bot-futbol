@@ -122,7 +122,8 @@
   "repe-2026-12-07-1576551|Both Teams Score|Yes": "2026-12-07T13:07",
   "repe-2026-12-07-1570481|Double Chance|Draw/Away": "2026-12-07T13:07",
   "redes-2026-12-07-combi-tres-threads-instagram": "2026-12-07T13:59",
-  "redes-2026-12-07-combi-multi-threads-instagram": "2026-12-07T14:58"
+  "redes-2026-12-07-combi-multi-threads-instagram": "2026-12-07T14:58",
+  "prensa-1635618-d38a953e": "2026-12-07T15:31"
  },
  "abiertos": [
   {
@@ -146,48 +147,52 @@
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1900-x50, loca-th-1830-x50)"
-  },
-  {
    "clave": "repe-2026-12-07-1575554|To Win Either Half|Home",
    "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1000-x50, loca-th-1700-escudos, loca-th-1900-x50, loca-th-1730-escudos, loca-th-1830-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1565325|To Win Either Half|Away",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1500-escudos, loca-th-1530-x100)"
+   "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1900-x50, loca-th-1830-x50)"
   },
   {
    "clave": "repe-2026-12-07-1565325|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1400-reto, loca-th-1500-escudos)"
   },
   {
-   "clave": "repe-2026-12-07-1575554|Double Chance|Draw/Away",
-   "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1300-tapados, loca-th-1800-x100, loca-th-2000-tapados, loca-th-1530-x100, loca-th-1930-tapados)"
+   "clave": "repe-2026-12-07-1565325|To Win Either Half|Away",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1500-escudos, loca-th-1530-x100)"
   },
   {
-   "clave": "repe-2026-12-07-1550219|Double Chance|Draw/Away",
-   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-2000-tapados, loca-th-1930-tapados, loca-th-2030-reto)"
+   "clave": "repe-2026-12-07-1575554|Double Chance|Draw/Away",
+   "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1300-tapados, loca-th-1800-x100, loca-th-2000-tapados, loca-th-1530-x100, loca-th-1930-tapados)"
   },
   {
    "clave": "repe-2026-12-07-1575554|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1700-escudos, loca-th-1730-escudos, loca-th-2030-reto)"
   },
   {
-   "clave": "repe-2026-12-07-1575554|Total - Away|Over 0.5",
-   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1700-escudos, loca-th-1900-x50, loca-th-1730-escudos, loca-th-1830-x50)"
+   "clave": "repe-2026-12-07-1550219|Double Chance|Draw/Away",
+   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-2000-tapados, loca-th-1930-tapados, loca-th-2030-reto)"
   },
   {
-   "clave": "repe-2026-12-07-1576551|Both Teams Score|Yes",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1530-x100, loca-th-1830-x50)"
+   "clave": "repe-2026-12-07-1575554|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1700-escudos, loca-th-1900-x50, loca-th-1730-escudos, loca-th-1830-x50)"
   },
   {
    "clave": "repe-2026-12-07-1570481|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1900-x50, loca-th-2030-reto)"
   },
   {
+   "clave": "repe-2026-12-07-1576551|Both Teams Score|Yes",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1530-x100, loca-th-1830-x50)"
+  },
+  {
    "clave": "repe-2026-12-07-1570481|Double Chance|Draw/Away",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-2000-tapados, loca-th-1930-tapados, loca-th-2030-reto)"
+  },
+  {
+   "clave": "prensa-1635618-d38a953e",
+   "t": "📰 Aston Villa–Paris Saint Germain: «Las Bajas Que Preocupan Al PSG Antes De Visitar Al Aston Villa» (La Red 106.1 FM) · tenemos 2 post(s) de este partido: ganadores-champions, estrella-1635618"
   },
   {
    "clave": "regla-cuota-2026-12-07-semana-europa",
@@ -210,8 +215,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-07T15:19",
+ "revisado": "2026-12-07T15:31",
  "historial": [
+  {
+   "hora": "2026-12-07T15:31",
+   "t": "📰 Aston Villa–Paris Saint Germain: «Las Bajas Que Preocupan Al PSG Antes De Visitar Al Aston Villa» (La Red 106.1 FM) · tenemos 2 post(s) de este partido: ganadores-champions, estrella-1635618",
+   "k": "prensa-1635618-d38a953e"
+  },
   {
    "hora": "2026-12-07T14:58",
    "t": "⏰ No ha salido en threads ni instagram (14:30): 🔥⚽ COMBILOCAS — ¡COMBI DE 7 PARTIDOS x20,58! 🍀",
@@ -506,11 +516,6 @@
    "hora": "2026-12-06T00:28",
    "t": "📰 Cordoba–Las Palmas: «El artillero del Fútbol chileciteño jugará en Belgrano de Córdoba» (Nueva Rioja) · tenemos 1 post(s) de este partido: ganadores-resto",
    "k": "prensa-1570052-adb28d2c"
-  },
-  {
-   "hora": "2026-12-06T00:07",
-   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1400-escudos, loca-th-1600-x50)",
-   "k": "repe-2026-12-06-1570477|Goals Over/Under|Over 1.5"
   }
  ]
 }
