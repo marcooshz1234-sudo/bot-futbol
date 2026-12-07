@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-07",
- "generado": "2026-12-07T09:42+01:00",
+ "generado": "2026-12-07T10:13+01:00",
  "rango": [
   "2026-12-07",
   "2026-12-10"
@@ -481,72 +481,6 @@
     }
    ],
    "cuota": 3.18
-  },
-  {
-   "equipo": "Venezia",
-   "liga": "Serie A",
-   "partido": "Venezia–Sassuolo",
-   "hora": "2026-12-07T18:30",
-   "logo": "https://media.api-sports.io/football/teams/517.png",
-   "patas": [
-    {
-     "sel": "1550226|Player Fouls Committed|Kike Perez - 2",
-     "texto": "Kike Perez: comete 2+ faltas",
-     "cuota": 1.67,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,20 por 90' (2-2-2-2-2-2)",
-     "nota": 1.0808,
-     "equipo": "Venezia",
-     "lado": "L",
-     "partido": "Venezia–Sassuolo",
-     "hora": "2026-12-07T18:30"
-    },
-    {
-     "sel": "1550226|Home Player Shots|Antoine Hainaut - 1",
-     "texto": "Antoine Hainaut: 1+ remate",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-1-1-2-0)",
-     "nota": 0.9060000000000001,
-     "equipo": "Venezia",
-     "lado": "L",
-     "partido": "Venezia–Sassuolo",
-     "hora": "2026-12-07T18:30"
-    }
-   ],
-   "cuota": 2.56
-  },
-  {
-   "equipo": "Cagliari",
-   "liga": "Serie A",
-   "partido": "Fiorentina–Cagliari",
-   "hora": "2026-12-07T20:45",
-   "logo": "https://media.api-sports.io/football/teams/490.png",
-   "patas": [
-    {
-     "sel": "1550219|Player Fouls Committed|Paul Mendy - 2",
-     "texto": "Paul Mendy: comete 2+ faltas",
-     "cuota": 1.4,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,41 por 90' (1-2-2-3-2)",
-     "nota": 0.7792857142857144,
-     "equipo": "Cagliari",
-     "lado": "V",
-     "partido": "Fiorentina–Cagliari",
-     "hora": "2026-12-07T20:45"
-    },
-    {
-     "sel": "1550219|Total - Away|Over 0.5",
-     "texto": "Cagliari marca",
-     "cuota": 1.5,
-     "p": 0.729,
-     "dato": "marca 1,0 por partido y el rival encaja 1,8",
-     "nota": 0.7750153536708468,
-     "partido": "Fiorentina–Cagliari",
-     "hora": "2026-12-07T20:45"
-    }
-   ],
-   "cuota": 2.1
   },
   {
    "equipo": "Sabah FA",
