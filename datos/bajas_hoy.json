@@ -22041,19 +22041,7 @@
   "1635749": [
    {
     "equipo": 533,
-    "jugador": "I. Akhomach",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 533,
     "jugador": "A. Diatta",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 533,
-    "jugador": "J. Foyth",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
    },
@@ -22122,6 +22110,12 @@
    },
    {
     "equipo": 209,
+    "jugador": "A. Hadj Moussa",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 209,
     "jugador": "B. Nieuwkoop",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
@@ -22135,12 +22129,6 @@
    {
     "equipo": 209,
     "jugador": "T. Wessels",
-    "tipo": "Missing Fixture",
-    "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 209,
-    "jugador": "G. Zechiel",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    }
@@ -22547,6 +22535,12 @@
     "jugador": "A. Longoni",
     "tipo": "Missing Fixture",
     "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 85,
+    "jugador": "F. Ruiz",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
    }
   ],
   "1563317": [
@@ -22602,6 +22596,12 @@
    },
    {
     "equipo": 33,
+    "jugador": "L. Martinez",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 33,
     "jugador": "M. Rashford",
     "tipo": "Missing Fixture",
     "motivo": "Hip Injury"
@@ -22640,19 +22640,13 @@
     "equipo": 33,
     "jugador": "K. Mainoo",
     "tipo": "Questionable",
-    "motivo": "Inactive"
+    "motivo": "Illness"
    },
    {
-    "equipo": 33,
-    "jugador": "L. Martinez",
-    "tipo": "Questionable",
-    "motivo": "Inactive"
-   },
-   {
-    "equipo": 33,
-    "jugador": "L. Shaw",
-    "tipo": "Questionable",
-    "motivo": "Injury"
+    "equipo": 173,
+    "jugador": "M. Esteve",
+    "tipo": "Missing Fixture",
+    "motivo": "Face Injury"
    },
    {
     "equipo": 173,
@@ -22668,21 +22662,15 @@
    },
    {
     "equipo": 173,
+    "jugador": "N. Seiwald",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 173,
     "jugador": "L. Zingerle",
     "tipo": "Missing Fixture",
     "motivo": "Off the Roster"
-   },
-   {
-    "equipo": 173,
-    "jugador": "M. Esteve",
-    "tipo": "Questionable",
-    "motivo": "Face Injury"
-   },
-   {
-    "equipo": 173,
-    "jugador": "N. Seiwald",
-    "tipo": "Questionable",
-    "motivo": "Calf Injury"
    }
   ],
   "1635626": [
@@ -22691,12 +22679,6 @@
     "jugador": "R. Bardghji",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
-   },
-   {
-    "equipo": 529,
-    "jugador": "M. Bernal",
-    "tipo": "Missing Fixture",
-    "motivo": "Injury"
    },
    {
     "equipo": 529,
@@ -22727,18 +22709,6 @@
     "jugador": "Pedri",
     "tipo": "Missing Fixture",
     "motivo": "Groin Injury"
-   },
-   {
-    "equipo": 529,
-    "jugador": "J. Cancelo",
-    "tipo": "Questionable",
-    "motivo": "Injury"
-   },
-   {
-    "equipo": 50,
-    "jugador": "M. Kovacic",
-    "tipo": "Questionable",
-    "motivo": "Injury"
    }
   ],
   "1563311": [
@@ -22782,12 +22752,6 @@
   "1635633": [
    {
     "equipo": 157,
-    "jugador": "A. Davies",
-    "tipo": "Missing Fixture",
-    "motivo": "Hamstring Injury"
-   },
-   {
-    "equipo": 157,
     "jugador": "S. Gnabry",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
@@ -22825,13 +22789,13 @@
    {
     "equipo": 157,
     "jugador": "D. Upamecano",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Knee Injury"
    },
    {
     "equipo": 157,
     "jugador": "J. Urbig",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Head Injury"
    },
    {
@@ -22911,6 +22875,12 @@
    },
    {
     "equipo": 492,
+    "jugador": "David Neres",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 492,
     "jugador": "S. Lobotka",
     "tipo": "Missing Fixture",
     "motivo": "Ankle Injury"
@@ -22979,7 +22949,7 @@
    }
   ]
  },
- "ultima": "2026-12-07T22:55:25.569052+01:00",
+ "ultima": "2026-12-07T23:26:36.683910+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
