@@ -1,9 +1,6 @@
 {
  "informe": "2026-12-07",
  "vistos": {
-  "redes-2026-12-04-combi-tres-threads-instagram": "2026-12-04T13:51",
-  "prensa-1570480-40e8ca83": "2026-12-04T13:51",
-  "prensa-1550225-ff650cbd": "2026-12-04T13:51",
   "prensa-1550218-LamineYamal": "2026-12-04T15:43",
   "prensa-1550218-DMalen": "2026-12-04T15:43",
   "prensa-1575559-b7fa4466": "2026-12-04T16:46",
@@ -123,7 +120,8 @@
   "repe-2026-12-07-1550219|Double Chance|Draw/Away": "2026-12-07T13:07",
   "repe-2026-12-07-1570481|Goals Over/Under - Second Half|Over 1.5": "2026-12-07T13:07",
   "repe-2026-12-07-1576551|Both Teams Score|Yes": "2026-12-07T13:07",
-  "repe-2026-12-07-1570481|Double Chance|Draw/Away": "2026-12-07T13:07"
+  "repe-2026-12-07-1570481|Double Chance|Draw/Away": "2026-12-07T13:07",
+  "redes-2026-12-07-combi-tres-threads-instagram": "2026-12-07T13:59"
  },
  "abiertos": [
   {
@@ -131,52 +129,56 @@
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under|Over 2.5): Vamos con este 👇"
   },
   {
+   "clave": "redes-2026-12-07-combi-tres-threads-instagram",
+   "t": "⏰ No ha salido en threads ni instagram (13:30): Vamos con la combi del lunes familia 🔥"
+  },
+  {
    "clave": "cuotabaja-2026-12-07-semana-europa",
    "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)"
-  },
-  {
-   "clave": "repe-2026-12-07-1575554|To Win Either Half|Home",
-   "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1000-x50, loca-th-1700-escudos, loca-th-1900-x50, loca-th-1730-escudos, loca-th-1830-x50)"
-  },
-  {
-   "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1900-x50, loca-th-1830-x50)"
   },
   {
    "clave": "repe-2026-12-07-1565321|Total - Away|Over 0.5",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1565325|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1400-reto, loca-th-1500-escudos)"
+   "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1900-x50, loca-th-1830-x50)"
+  },
+  {
+   "clave": "repe-2026-12-07-1575554|To Win Either Half|Home",
+   "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1000-x50, loca-th-1700-escudos, loca-th-1900-x50, loca-th-1730-escudos, loca-th-1830-x50)"
   },
   {
    "clave": "repe-2026-12-07-1565325|To Win Either Half|Away",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1500-escudos, loca-th-1530-x100)"
   },
   {
-   "clave": "repe-2026-12-07-1575554|Double Chance|Draw/Away",
-   "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1300-tapados, loca-th-1800-x100, loca-th-2000-tapados, loca-th-1530-x100, loca-th-1930-tapados)"
+   "clave": "repe-2026-12-07-1565325|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1400-reto, loca-th-1500-escudos)"
   },
   {
-   "clave": "repe-2026-12-07-1575554|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1700-escudos, loca-th-1730-escudos, loca-th-2030-reto)"
+   "clave": "repe-2026-12-07-1575554|Double Chance|Draw/Away",
+   "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1300-tapados, loca-th-1800-x100, loca-th-2000-tapados, loca-th-1530-x100, loca-th-1930-tapados)"
   },
   {
    "clave": "repe-2026-12-07-1550219|Double Chance|Draw/Away",
    "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-2000-tapados, loca-th-1930-tapados, loca-th-2030-reto)"
   },
   {
+   "clave": "repe-2026-12-07-1575554|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1700-escudos, loca-th-1730-escudos, loca-th-2030-reto)"
+  },
+  {
    "clave": "repe-2026-12-07-1575554|Total - Away|Over 0.5",
    "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1700-escudos, loca-th-1900-x50, loca-th-1730-escudos, loca-th-1830-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1576551|Both Teams Score|Yes",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1530-x100, loca-th-1830-x50)"
-  },
-  {
    "clave": "repe-2026-12-07-1570481|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1900-x50, loca-th-2030-reto)"
+  },
+  {
+   "clave": "repe-2026-12-07-1576551|Both Teams Score|Yes",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1530-x100, loca-th-1830-x50)"
   },
   {
    "clave": "repe-2026-12-07-1570481|Double Chance|Draw/Away",
@@ -203,8 +205,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-07T13:48",
+ "revisado": "2026-12-07T13:59",
  "historial": [
+  {
+   "hora": "2026-12-07T13:59",
+   "t": "⏰ No ha salido en threads ni instagram (13:30): Vamos con la combi del lunes familia 🔥",
+   "k": "redes-2026-12-07-combi-tres-threads-instagram"
+  },
   {
    "hora": "2026-12-07T13:07",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)",
@@ -499,11 +506,6 @@
    "hora": "2026-12-06T00:07",
    "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1600-x50, loca-th-1900-x100)",
    "k": "repe-2026-12-06-1550217|Away Player Shots|Enrico Del Prato - 1"
-  },
-  {
-   "hora": "2026-12-06T00:07",
-   "t": "🔁 06/12: el mismo pronóstico en 3 posts (combi-tres, loca-th-1800-x500, loca-th-1900-x100)",
-   "k": "repe-2026-12-06-1550217|Goals Over/Under - Second Half|Over 1.5"
   }
  ]
 }
