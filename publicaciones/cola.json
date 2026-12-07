@@ -5818,7 +5818,14 @@
     "resultado": "verde",
     "verde_de": "2026-12-07-pick-extra-malaga-corners",
     "enviado": "2026-12-07T23:15",
-    "mensaje_id": 786
+    "mensaje_id": 786,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-07-balance-auto",
@@ -5832,6 +5839,15 @@
     "solo_en": [
       "telegram",
       "threads"
-    ]
+    ],
+    "enviado": "2026-12-07T23:16",
+    "mensaje_id": 787,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18082462070404973"
+    }
   }
 ]
