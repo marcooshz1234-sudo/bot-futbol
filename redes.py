@@ -148,7 +148,7 @@ def resultado_sin_cuoton(p):
         return False
     # 04/12 (Marcos: «sí a todo»): el «9 de 13» de la semana fue el 2.º post más visto (25.400). El resumen del día va
     # también a Threads cuando es bueno: 3 o más en verde y al menos el 60 %
-    m = re.search(r"(\d+) de (\d+)", p.get("texto") or "")
+    m = re.search(r"(\d+) de (\d+)", p.get("texto") or "", re.I)   # 07/12: «6 DE 7» en mayúsculas no salía
     if re.search(r"-(balance|resumen)(-|$)", pid) and m and int(m.group(1)) >= 3 and int(m.group(1)) >= 0.6 * int(m.group(2)):
         return False
     if (p.get("resultado") == "verde" or "verde" in pid) and "rojo" not in pid:
