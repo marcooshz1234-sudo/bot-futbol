@@ -10,7 +10,7 @@
    "prob_cuota": 0.311
   },
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 28,
+   "n": 29,
    "verdes": 16,
    "rojos": 4,
    "nulos": 0,
@@ -55,7 +55,7 @@
    "prob_cuota": 1.771
   },
   "TipsAnalistas": {
-   "n": 18,
+   "n": 19,
    "verdes": 10,
    "rojos": 6,
    "nulos": 0,
@@ -247,7 +247,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 49,
+   "n": 50,
    "verdes": 32,
    "rojos": 13,
    "nulos": 0,
@@ -310,7 +310,7 @@
    "prob_cuota": 3.633
   },
   "Total - Home Over 1.5": {
-   "n": 8,
+   "n": 9,
    "verdes": 3,
    "rojos": 3,
    "nulos": 0,
@@ -1408,7 +1408,7 @@
  },
  "equipo": {
   "—": {
-   "n": 225,
+   "n": 226,
    "verdes": 53,
    "rojos": 26,
    "nulos": 0,
@@ -1586,6 +1586,13 @@
    "unidades": 0.3,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.769
+  },
+  "Sevilla": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   },
   "Celta Vigo": {
    "n": 1,
@@ -2007,18 +2014,11 @@
    "unidades": -1.0,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.476
-  },
-  "Sevilla": {
-   "n": 1,
-   "verdes": 0,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 201,
+   "n": 203,
    "verdes": 83,
    "rojos": 34,
    "nulos": 0,
@@ -2092,7 +2092,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 117,
+   "n": 118,
    "verdes": 43,
    "rojos": 24,
    "nulos": 0,
@@ -2128,7 +2128,7 @@
    "prob_cuota": 15.606
   },
   "?": {
-   "n": 36,
+   "n": 37,
    "verdes": 19,
    "rojos": 8,
    "nulos": 0,
@@ -2155,7 +2155,7 @@
    "prob_cuota": 28.296
   },
   "La Liga": {
-   "n": 40,
+   "n": 42,
    "verdes": 11,
    "rojos": 5,
    "nulos": 0,
@@ -2299,7 +2299,7 @@
    "prob_cuota": 34.24
   },
   "local": {
-   "n": 78,
+   "n": 80,
    "verdes": 45,
    "rojos": 24,
    "nulos": 0,
@@ -2319,7 +2319,7 @@
  },
  "por_que": {
   "—": {
-   "n": 259,
+   "n": 261,
    "verdes": 73,
    "rojos": 47,
    "nulos": 0,
@@ -2393,7 +2393,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 326,
+   "n": 328,
    "verdes": 113,
    "rojos": 56,
    "nulos": 0,

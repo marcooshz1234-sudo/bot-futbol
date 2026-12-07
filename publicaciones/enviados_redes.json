@@ -6523,5 +6523,17 @@
    "facebook": null,
    "threads": "18100130090445818"
   }
+ },
+ "2026-12-07-loca-th-2030-reto": {
+  "redes": {
+   "instagram": null,
+   "instagram_reel": null,
+   "instagram_story": null,
+   "facebook": null,
+   "threads": null
+  },
+  "errores_redes": {
+   "threads": "caducado: no salió a tiempo"
+  }
  }
 }

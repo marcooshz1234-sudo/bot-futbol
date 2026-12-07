@@ -1,10 +1,6 @@
 {
  "informe": "2026-12-07",
  "vistos": {
-  "repe-2026-12-05-1575244|Home Player Shots|Anton Kade - 3": "2026-12-04T20:00",
-  "cuotamov-2026-12-05-loca-th-noche-2100-x100-1575243|Player Fouls Committed|Robin Koch - 1": "2026-12-04T20:12",
-  "foto-2026-12-04-pick-extra-espanyol-marca": "2026-12-04T20:22",
-  "prensa-1563308-cdcd33d4": "2026-12-04T20:30",
   "prensa-1575242-4e36c444": "2026-12-04T21:24",
   "prensa-1550224-DMalen": "2026-12-04T22:46",
   "prensa-1552838-HKane": "2026-12-04T23:47",
@@ -123,12 +119,19 @@
   "redes-2026-12-07-combi-loca-threads-instagram": "2026-12-07T16:21",
   "prensa-1635633-HKane": "2026-12-07T17:24",
   "repe-2026-12-07-1570481|Away Corners Over/Under|Over 2.5": "2026-12-07T17:35",
-  "prensa-1635699-ARabiot": "2026-12-07T19:24"
+  "prensa-1635699-ARabiot": "2026-12-07T19:24",
+  "redes-2026-12-07-loca-th-2000-tapados-threads": "2026-12-07T21:21",
+  "redes-2026-12-07-loca-th-2030-reto-threads": "2026-12-07T21:21",
+  "regla-estrella-2026-12-08-loca-th-noche-2230-escudos": "2026-12-07T21:21"
  },
  "abiertos": [
   {
-   "clave": "redes-2026-12-07-combi-loca-threads-instagram",
-   "t": "⏰ No ha salido en threads ni instagram (16:00): Y para los valientes, la loca del lunes 🤪🔥"
+   "clave": "redes-2026-12-07-loca-th-2000-tapados-threads",
+   "t": "⏰ No ha salido en threads (20:00): 🃏 LA DE LOS TAPADOS 🃏"
+  },
+  {
+   "clave": "redes-2026-12-07-loca-th-2030-reto-threads",
+   "t": "⏰ No ha salido en threads (20:30): 💶 RETO: DE 1€ A 906€ 💶 · error: caducado: no salió a tiempo"
   },
   {
    "clave": "cuotabaja-2026-12-07-semana-europa",
@@ -139,12 +142,12 @@
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (pick-extra-malaga-corners, loca-th-1630-lista-corners, loca-th-1830-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1575554|To Win Either Half|Home",
-   "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1000-x50, loca-th-1700-escudos, loca-th-1900-x50, loca-th-1730-escudos, loca-th-1830-x50)"
+   "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1830-x50, loca-th-1900-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1900-x50, loca-th-1830-x50)"
+   "clave": "repe-2026-12-07-1575554|To Win Either Half|Home",
+   "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1000-x50, loca-th-1700-escudos, loca-th-1730-escudos, loca-th-1830-x50, loca-th-1900-x50)"
   },
   {
    "clave": "repe-2026-12-07-1565321|Total - Away|Over 0.5",
@@ -160,31 +163,31 @@
   },
   {
    "clave": "repe-2026-12-07-1575554|Double Chance|Draw/Away",
-   "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1300-tapados, loca-th-1800-x100, loca-th-2000-tapados, loca-th-1530-x100, loca-th-1930-tapados)"
-  },
-  {
-   "clave": "repe-2026-12-07-1550219|Double Chance|Draw/Away",
-   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-2000-tapados, loca-th-1930-tapados, loca-th-2030-reto)"
+   "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1300-tapados, loca-th-1530-x100, loca-th-1800-x100, loca-th-1930-tapados, loca-th-2000-tapados)"
   },
   {
    "clave": "repe-2026-12-07-1575554|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1700-escudos, loca-th-1730-escudos, loca-th-2030-reto)"
   },
   {
+   "clave": "repe-2026-12-07-1550219|Double Chance|Draw/Away",
+   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1930-tapados, loca-th-2000-tapados, loca-th-2030-reto)"
+  },
+  {
+   "clave": "repe-2026-12-07-1576551|Both Teams Score|Yes",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1530-x100, loca-th-1800-x100, loca-th-1830-x50)"
+  },
+  {
    "clave": "repe-2026-12-07-1575554|Total - Away|Over 0.5",
-   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1700-escudos, loca-th-1900-x50, loca-th-1730-escudos, loca-th-1830-x50)"
+   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1700-escudos, loca-th-1730-escudos, loca-th-1830-x50, loca-th-1900-x50)"
   },
   {
    "clave": "repe-2026-12-07-1570481|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1900-x50, loca-th-2030-reto)"
   },
   {
-   "clave": "repe-2026-12-07-1576551|Both Teams Score|Yes",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1530-x100, loca-th-1830-x50)"
-  },
-  {
    "clave": "repe-2026-12-07-1570481|Double Chance|Draw/Away",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-2000-tapados, loca-th-1930-tapados, loca-th-2030-reto)"
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1930-tapados, loca-th-2000-tapados, loca-th-2030-reto)"
   },
   {
    "clave": "regla-cuota-2026-12-07-semana-europa",
@@ -203,12 +206,31 @@
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Os dejo la combi del Villarreal – Sabah FA ⭐🔥» (18:10)"
   },
   {
+   "clave": "regla-estrella-2026-12-08-loca-th-noche-2230-escudos",
+   "t": "📏 Regla (estrella): Total - Home|Over 1.5: a ese equipo le falta su estrella · «💥 COMBI BARCELONA – MANCHESTER CITY 💥» (22:30)"
+  },
+  {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-07T19:35",
+ "revisado": "2026-12-07T21:21",
  "historial": [
+  {
+   "hora": "2026-12-07T21:21",
+   "t": "⏰ No ha salido en threads (20:00): 🃏 LA DE LOS TAPADOS 🃏",
+   "k": "redes-2026-12-07-loca-th-2000-tapados-threads"
+  },
+  {
+   "hora": "2026-12-07T21:21",
+   "t": "⏰ No ha salido en threads (20:30): 💶 RETO: DE 1€ A 906€ 💶 · error: caducado: no salió a tiempo",
+   "k": "redes-2026-12-07-loca-th-2030-reto-threads"
+  },
+  {
+   "hora": "2026-12-07T21:21",
+   "t": "📏 Regla (estrella): Total - Home|Over 1.5: a ese equipo le falta su estrella · «💥 COMBI BARCELONA – MANCHESTER CITY 💥» (22:30)",
+   "k": "regla-estrella-2026-12-08-loca-th-noche-2230-escudos"
+  },
   {
    "hora": "2026-12-07T19:24",
    "t": "📰 Napoli–Club Brugge KV: «Rabiot sufre lesión en el muslo izquierdo y estará fuera varias semanas con el Milan» (懂球帝) · tenemos 4 post(s) de este partido: ganadores-champions, lista-europa-1, lista-europa-2, combi-partido-1635699",
@@ -493,21 +515,6 @@
    "hora": "2026-12-06T01:32",
    "t": "🖼️ Sale a las 01:33 y su foto no está hecha (o es vieja): PARA DENTRO SEÑORES ✅🤑",
    "k": "foto-2026-12-06-verde-auto-2026-12-05-pick-seguro-4"
-  },
-  {
-   "hora": "2026-12-06T01:22",
-   "t": "📰 Atletico Madrid–Real Betis: «1-2. Mijnans marca, se lesiona y el PSV gana en el 98 antes de recibir al Atlético Madrid» (www.abc.com.py) · tenemos 5 post(s) de este partido: pick-seguro-4, loca-th-1700-tapados, loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000",
-   "k": "prensa-1570475-f8ba4d38"
-  },
-  {
-   "hora": "2026-12-06T01:09",
-   "t": "🔧 El paso «directo» del bot ha fallado 7 veces en la última hora",
-   "k": "bucle-directo-2026120601"
-  },
-  {
-   "hora": "2026-12-06T01:09",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 4 veces en la última hora",
-   "k": "bucle-cuotas_frescas-2026120601"
   }
  ]
 }

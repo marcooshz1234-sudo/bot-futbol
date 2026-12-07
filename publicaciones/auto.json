@@ -26959,5 +26959,106 @@
     "fijo": true,
     "directo": true,
     "nota": "07/12 19:58 Marcos: «sí» (paradas con matices) y súbela a Threads con escudos. Titulares comprobados (capturas de Marcos y eldesmarque)."
+  },
+  {
+    "id": "2026-12-08-loca-th-noche-2130-x100",
+    "fecha": "2026-12-07T21:30",
+    "texto": "🧨 COMBI POR 54,54 🧨\n\n🇬🇷 AEK ATHENS FC – GALATASARAY · 21:00\n✅ Galatasaray gana una parte\n\n🇮🇹 AS ROMA – SPORTING · 21:00\n✅ Luis Suarez: 3+ tiros\n✅ +1,5 goles en la 2ª parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ASTON VILLA – PSG · 21:00\n✅ Gana el PSG\n\n🇩🇪 BAYERN MÜNCHEN – SLAVIA PRAHA · 21:00\n✅ Ambos marcan\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – RB LEIPZIG · 21:00\n✅ RB Leipzig o empate\n\n🇮🇹 NAPOLI – CLUB BRUGGE KV · 21:00\n✅ +1,5 goles en la 2ª parte\n\n💰 CUOTA 54,54 aprox. · 10€ → 545€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1635608|To Win Either Half|Away",
+      "1635615|Away Player Shots|Luis Suarez - 3",
+      "1635615|Goals Over/Under - Second Half|Over 1.5",
+      "1635618|Match Winner|Away",
+      "1635633|Both Teams Score|Yes",
+      "1635696|Double Chance|Draw/Away",
+      "1635699|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.73,
+      1.91,
+      1.62,
+      1.9,
+      1.75,
+      1.83,
+      1.62
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 54.54,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-08-loca-th-noche-2200-lista-corners",
+    "fecha": "2026-12-07T22:00",
+    "texto": "🚩 CÓRNERS DE MAÑANA 🚩\n\n🇪🇸 VILLARREAL – SABAH FA · 18:45\n✅ Sabah FA +2,5 córners @1,67\n\n🇳🇴 VIKING – FEYENOORD · 18:45\n✅ +9,5 córners @1,80\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ASTON VILLA – PSG · 21:00\n✅ Aston Villa +3,5 córners @1,62\n\n🇪🇸 BARCELONA – MAN. CITY · 21:00\n✅ +9,5 córners @1,73\n\n🇩🇪 BAYERN MÜNCHEN – SLAVIA PRAHA · 21:00\n✅ Slavia Praha +2,5 córners @1,83\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1635744|Corners Over Under|Over 9.5",
+      "1635749|Away Corners Over/Under|Over 2.5",
+      "1635618|Home Corners Over/Under|Over 3.5",
+      "1635626|Corners Over Under|Over 9.5",
+      "1635633|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.8,
+      1.67,
+      1.62,
+      1.73,
+      1.83
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-08-loca-th-noche-2230-escudos",
+    "fecha": "2026-12-07T22:30",
+    "texto": "💥 COMBI BARCELONA – MANCHESTER CITY 💥\n\n⭐ Barcelona vs Manchester City · 21:00\n\n✅ 🚀 Barcelona marca 2+\n✅ 📈 +1,5 goles en la 2ª parte del Barcelona–Manchester City\n✅ 🏹 Erling Haaland: 3+ tiros\n✅ 🏹 Anthony Gordon: 3+ tiros\n✅ 🏹 Enzo Fernandez: 2+ tiros\n✅ 🚀 Erling Haaland marca\n\n🎯 CUOTA 9,28 aprox. 💎 10€ → 92,80€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1635626|Total - Home|Over 1.5",
+      "1635626|Goals Over/Under - Second Half|Over 1.5",
+      "1635626|Away Player Shots|Erling Haaland - 3",
+      "1635626|Home Player Shots|Anthony Gordon - 3",
+      "1635626|Away Player Shots|Enzo Fernandez - 2",
+      "1635626|Anytime Goal Scorer|Erling Haaland"
+    ],
+    "cuotas": [
+      1.44,
+      1.44,
+      1.53,
+      1.73,
+      1.91,
+      1.83
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 9.28,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_redes": true,
+    "tarjeta": {
+      "local": "Barcelona",
+      "visitante": "Manchester City",
+      "id_l": 529,
+      "id_v": 50,
+      "logo_l": "https://media.api-sports.io/football/teams/529.png",
+      "logo_v": "https://media.api-sports.io/football/teams/50.png",
+      "fecha": "2026-12-08T21:00",
+      "liga": "UEFA Champions League"
+    },
+    "cuota_total": 9.28,
+    "cuota_calculada": true
   }
 ]

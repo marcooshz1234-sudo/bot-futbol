@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 19:35",
+ "actualizado": "2026-12-07 21:20",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4455,
-   "hoy": -9,
+   "seguidores": 4456,
+   "hoy": -8,
    "serie": [
     4440,
     4448,
@@ -24,7 +24,7 @@
     4458,
     4462,
     4464,
-    4455
+    4456
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5087,
- "total_hoy": -10,
+ "total": 5088,
+ "total_hoy": -9,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "20:00",
+  "hora": "23:00",
   "dia": "2026-12-07",
-  "titulo": "La de los tapados"
+  "titulo": "3 picks para mañana"
  },
  "ayer": {
   "aciertos": 5,
@@ -342,7 +342,7 @@
   },
   "2026-12-07": {
    "instagram": 59,
-   "threads": 4455,
+   "threads": 4456,
    "facebook": 1,
    "telegram": 572
   }

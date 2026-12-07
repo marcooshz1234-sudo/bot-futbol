@@ -75,19 +75,19 @@
  },
  "top": [
   {
-   "local": "Sevilla",
-   "visitante": "Malaga",
-   "inicio": "2026-12-07T21:00",
-   "texto": "Sevilla marca 2 o más",
-   "cuota": 1.57,
-   "justa": 1.6,
-   "ev": -0.02,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "local": "Real Madrid W",
+   "visitante": "Madrid CFF W",
+   "inicio": "2026-12-08T19:00",
+   "texto": "Madrid CFF W marca",
+   "cuota": 1.8,
+   "justa": 1.82,
+   "ev": -0.01,
+   "fuente": "las otras casas",
+   "edad_h": 2.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-07T19:24",
+  "hora": "2026-12-07T21:21",
   "revisadas": 0,
   "mejor": null
  },
