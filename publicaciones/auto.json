@@ -24280,7 +24280,7 @@
       "1575554|Double Chance|Draw/Away"
     ],
     "cuotas": [
-      2.15,
+      2.05,
       2.75,
       1.91
     ],
@@ -24323,7 +24323,8 @@
         }
       ],
       "lema": null
-    }
+    },
+    "cuotas_revisadas": "2026-12-07T18:33"
   },
   {
     "id": "2026-12-08-picks-manana",
