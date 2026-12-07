@@ -1,7 +1,7 @@
 # Rennes – Dinamo Zagreb
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Roazhon Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 08:43._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
 
 ## Cuotas Bet365
 _Actualizadas: 06/12 21:28_

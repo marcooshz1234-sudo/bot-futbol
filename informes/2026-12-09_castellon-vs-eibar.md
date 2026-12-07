@@ -1,7 +1,7 @@
 # Castellón – Eibar
 **Segunda División** · Regular Season - 13 · 09/12/2026 21:00 (hora España) · Estadio Municipal de Castalia
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 08:43._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
 
 ## Cuotas Bet365
 _Actualizadas: 07/12 04:02_

@@ -1,7 +1,7 @@
 # Slovan Bratislava – Shakhtar Donetsk
 **Champions League** · League Stage - 6 · 09/12/2026 18:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 08:43._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
 
 ## Cuotas Bet365
 _Actualizadas: 07/12 04:01_

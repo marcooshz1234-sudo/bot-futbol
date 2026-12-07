@@ -1,7 +1,7 @@
 # Cardiff – Southampton
 **Championship** · Regular Season - 21 · 12/12/2026 16:00 (hora España) · Cardiff City Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 08:43._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 09:00._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
