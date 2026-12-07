@@ -267,7 +267,7 @@ def vestir(texto, semilla, ticks):
     patron_flecha = re.compile(r"(➜ )(" + MARCAS + r")\ufe0f? ([^·➜\n]+?)(?=$| · )")
     for i in range(1, len(lineas)):
         l = lineas[i]
-        if re.search(r"CUOTA|¿|Si sale|Todo se decide|Sin alineaciones|Para valientes|Goles y victoria", l):
+        if re.search(r"CUOTA|¿|¡|Si sale|Todo se decide|Sin alineaciones|Para valientes|Goles y victoria", l):
             continue   # ni la cuota ni el cierre
         if re.match(r"^⚽ [^➜·]+?[–-][^➜·]+? \d{1,2}:\d\d$", l):   # la línea del partido nunca con ⚽ (se confundía con las patas)
             lineas[i] = "🆚" + l[1:]
@@ -286,6 +286,61 @@ def _linea(partido, p):
     t = _corto(partido, p)
     e = "🦵" if "falta" in t.lower() else emoji_pick(t)
     return f"{e} {t}"
+
+
+# 07/12 (Marcos: «no se sabe ni qué es de fútbol… solo emojis y texto en 2 líneas… bandera, el nombre del equipo con
+# mayúsculas… todo con orden, en líneas, bien separadito»; aprobado el ejemplo «Así perfecto»): cada partido es un
+# bloque: «🇪🇸 SEVILLA – MÁLAGA · 21:00», debajo una pata por línea con ✅ (sin emoji por pata ni el partido repetido)
+# y una línea en blanco entre partidos.
+NOMBRE_CORTO = {"dinamo bucuresti": "Dinamo", "fcsb": "FCSB", "uniao de leiria": "Leiria", "união de leiria": "Leiria",
+                "sepsi osk sfantu gheorghe": "Sepsi", "corvinul hunedoara": "Corvinul", "malaga": "Málaga",
+                "cadiz": "Cádiz", "cordoba": "Córdoba", "almeria": "Almería", "atletico madrid": "Atlético",
+                "deportivo la coruna": "Deportivo", "manchester city": "Man. City", "manchester united": "Man. United",
+                "borussia dortmund": "Dortmund", "bayer leverkusen": "Leverkusen", "paris saint germain": "PSG",
+                "nottingham forest": "Nott. Forest", "wolverhampton wanderers": "Wolves", "borussia monchengladbach": "M'gladbach",
+                "oţelul": "Oțelul", "otelul": "Oțelul", "athletic club": "Athletic", "real sociedad": "Real Sociedad",
+                "rayo vallecano": "Rayo", "sporting cp": "Sporting", "union berlin": "Unión Berlín"}
+
+
+def nombre_corto(eq):
+    try:
+        from combis_dia import nombre_es
+        eq = nombre_es(eq)
+    except Exception:
+        pass
+    k = eq.lower().strip()
+    if k in NOMBRE_CORTO:
+        return NOMBRE_CORTO[k]
+    if len(eq) > 16:   # «Sepsi OSK Sfantu Gheorghe» → la palabra más larga con sentido
+        for w in eq.split():
+            if len(w) >= 4 and w.upper() not in {"REAL", "CLUB", "SPORT", "UNIÃO", "UNIAO", "ATHLETIC", "SPORTING"}:
+                return w
+    return eq
+
+
+def cabeza(pt, hora=True):
+    t = f"{_bandera_pt(pt)} {nombre_corto(pt['local']).upper()} – {nombre_corto(pt['visitante']).upper()}"
+    return f"{t} · {pt['ini'].strftime('%H:%M')}" if hora else t
+
+
+def pata_limpia(pt, p):
+    """La pata sin el partido detrás ni emoji: «+1,5 goles en la 2ª parte», «Málaga +2,5 córners»."""
+    t = _corto(pt, p)
+    for a, b in ((pt["local"], nombre_corto(pt["local"])), (pt["visitante"], nombre_corto(pt["visitante"]))):
+        t = re.sub(r"\s+(?:del?|en(?: el)?)\s+" + re.escape(pt["local"]) + r"\s*[–-]\s*" + re.escape(pt["visitante"]) + r"\s*$", "", t)
+        t = t.replace(a, b)
+    t = re.sub(r"^[^\w+¡¿]+\s*", "", _abreviar(t)).replace("más de ", "+").replace(" más córners", " más córners")
+    return t[0].upper() + t[1:] if t else t
+
+
+def bloques(grupos, con_cuota=False):
+    """[(pt, [patas])] → líneas: cabeza del partido, ✅ una pata por línea y una línea en blanco entre partidos."""
+    out = []
+    for pt, ps in grupos:
+        out.append(cabeza(pt))
+        out += [f"✅ {pata_limpia(pt, p)}" + (f" @{coma(p['cuota'])}" if con_cuota else "") for p in ps]
+        out.append("")
+    return out[:-1]
 
 
 def variadas(patas):
@@ -482,10 +537,8 @@ def texto_combi(objetivo, sel, cuota, misma, semilla):
     por = {}
     for pt, p in sorted(sel, key=lambda x: (x[0]["ini"], x[0]["fid"])):
         por.setdefault(pt["fid"], (pt, []))[1].append(p)
-    for pt, ps in por.values():
-        lineas.append(f"{_bandera_pt(pt)} {pt['local']}–{pt['visitante']} {pt['ini'].strftime('%H:%M')}")
-        lineas.append(" · ".join(_abreviar(_linea(pt, p)) for p in ps))
-    lineas += ["", f"🎯 CUOTA {coma(cuota)}{' aprox.' if misma else ''} 💎 10€ → {coma(cuota * 10)}€",
+    lineas += bloques(list(por.values()))   # 07/12: un bloque por partido
+    lineas += ["", f"💰 CUOTA {coma(cuota)}{' aprox.' if misma else ''} · 10€ → {coma(cuota * 10)}€",
                CIERRES[rnd % len(CIERRES)]]
     return "\n".join(lineas)
 
@@ -535,9 +588,7 @@ def lista(partidos, clave, titulo, mercados, usados):
         return None
     filas = filas[:10]
     while True:
-        lineas = [titulo, ""]
-        for i, (pt, p) in enumerate(filas, 1):
-            lineas.append(f"{i}. {_bandera_pt(pt)} {pt['local']}–{pt['visitante']} ➜ {_abreviar(_corto(pt, p))} @{coma(p['cuota'])}")
+        lineas = [titulo, ""] + bloques([(pt, [p]) for pt, p in filas], con_cuota=True)   # 07/12: en bloques
         lineas += ["", "👇 ¿Con cuál os quedáis? 👇"]
         if len("\n".join(lineas)) <= MAX_CARACTERES or len(filas) <= 3:
             break
@@ -592,11 +643,8 @@ def gana_y_ambos(partidos, semilla, usados):
         return None
     cuota = cuota_bet(filas)
     lineas = ["⚽🏆 GANA Y AMBOS MARCAN 🏆⚽", ""]
-    for pt, p in filas:
-        lineas.append(f"{_bandera_pt(pt)} {pt['local']} – {pt['visitante']} · {pt['ini'].strftime('%H:%M')}")
-        lineas += [f"🏆 {p['texto']}", ""]   # 16/11: nunca ✅ antes de jugarse (parece ganada)
-    lineas.pop()
-    lineas += ["", f"🎯 CUOTA {coma(cuota)} 💎 · 10€ → {coma(cuota * 10)}€", "", "🔥 Goles y victoria: así nos gusta 🔥"]
+    lineas += bloques([(pt, [p]) for pt, p in filas])   # 07/12: en bloques
+    lineas += ["", f"💰 CUOTA {coma(cuota)} · 10€ → {coma(cuota * 10)}€", "", "🔥 Goles y victoria: así nos gusta 🔥"]
     return filas, cuota, "\n".join(lineas)
 
 
@@ -657,9 +705,8 @@ def empates(partidos, semilla, usados):
         return None
     cuota = cuota_bet(filas)
     lineas = ["🤝 LA COMBI DE LOS EMPATES 🤝", ""]
-    lineas += [f"{_bandera_pt(pt)} {pt['local']} – {pt['visitante']} · {pt['ini'].strftime('%H:%M')} ➜ 🤝 Empate @{coma(p['cuota'])}"
-               for pt, p in filas]
-    lineas += ["", f"🎯 CUOTA {coma(cuota)} 💎 · 10€ → {coma(cuota * 10)}€", "", "😮‍💨 Para valientes 😮‍💨"]
+    lineas += bloques([(pt, [p]) for pt, p in filas], con_cuota=True)   # 07/12: en bloques
+    lineas += ["", f"💰 CUOTA {coma(cuota)} · 10€ → {coma(cuota * 10)}€", "", "😮‍💨 Para valientes 😮‍💨"]
     return filas, cuota, "\n".join(lineas)
 
 
@@ -679,8 +726,8 @@ def misma_hora(partidos, semilla, usados):
         return None
     cuota = cuota_bet(sel)
     lineas = [f"⏰ TODO A LAS {hora.strftime('%H:%M')} ⏰", ""]
-    lineas += [f"{_bandera_pt(pt)} {pt['local']} – {pt['visitante']} ➜ {_linea(pt, p)}" for pt, p in sel]
-    lineas += ["", f"🎯 CUOTA {coma(cuota)} 💎 · 10€ → {coma(cuota * 10)}€", "", "⏳ Todo se decide a la vez 🔥"]
+    lineas += bloques([(pt, [p]) for pt, p in sel])   # 07/12: en bloques
+    lineas += ["", f"💰 CUOTA {coma(cuota)} · 10€ → {coma(cuota * 10)}€", "", "⏳ Todo se decide a la vez 🔥"]
     return sel, cuota, "\n".join(lineas)
 
 
@@ -706,8 +753,8 @@ def tapados(partidos, semilla, usados):
         return None
     cuota = cuota_bet(filas)
     lineas = ["🐶 LA DE LOS TAPADOS 🐶", "", "Hoy vamos con los que nadie ve 👀", ""]
-    lineas += [f"{_bandera_pt(pt)} {pt['local']} – {pt['visitante']} ➜ 🛡️ {p['texto']} @{coma(p['cuota'])}" for pt, p in filas]
-    lineas += ["", f"🎯 CUOTA {coma(cuota)} 💎 · 10€ → {coma(cuota * 10)}€", "", "🤫 Si sale esta, nos retiramos 🤫"]
+    lineas += bloques([(pt, [p]) for pt, p in filas], con_cuota=True)   # 07/12: en bloques
+    lineas += ["", f"💰 CUOTA {coma(cuota)} · 10€ → {coma(cuota * 10)}€", "", "🤫 Si sale esta, nos retiramos 🤫"]
     return filas, cuota, "\n".join(lineas)
 
 
@@ -720,7 +767,7 @@ def reto_euro(partidos, semilla, usados):
     misma = len({pt["fid"] for pt, _ in sel}) < len(sel)
     t = t.split("\n")
     t[0] = f"💶 RETO: DE 1€ A {coma(cuota)}€ 💶"
-    t = [l if not l.startswith("🎯 CUOTA") else f"🎯 CUOTA {coma(cuota)}{' aprox.' if misma else ''} 💎 1€ → {coma(cuota)}€" for l in t]
+    t = [l if not l.startswith("💰 CUOTA") else f"💰 CUOTA {coma(cuota)}{' aprox.' if misma else ''} · 1€ → {coma(cuota)}€" for l in t]
     return sel, cuota, "\n".join(t)
 
 

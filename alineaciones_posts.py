@@ -144,7 +144,7 @@ def quitar_patas(p, indices, cuotas):
     texto = re.sub(r"\n{3,}", "\n\n", "\n".join(nuevas))
     texto = re.sub(r"(🎯 Cuota total: )\d+,\d\d", lambda m: m.group(1) + num(total), texto)
     texto = re.sub(r"(🎯 Cuota aprox\.: )\d+,\d\d", lambda m: m.group(1) + num(total), texto)
-    texto = re.sub(r"(🎯 CUOTA )\d+,\d\d", lambda m: m.group(1) + num(total), texto)
+    texto = re.sub(r"((?:🎯|💰) CUOTA )\d+,\d\d", lambda m: m.group(1) + num(total), texto)
     texto = re.sub(r"(Cuota total aprox\.: )\d+,\d\d", lambda m: m.group(1) + num(total), texto)
     texto = re.sub(r"(💶 10€ → )\d+,\d\d€", lambda m: m.group(1) + num(total * 10) + "€", texto)
     r = {"texto": texto, "sel": sel}
@@ -241,7 +241,7 @@ def sustituto(fid, mercado, opcion, al):
 def poner_total(texto, total):
     texto = re.sub(r"(🎯 Cuota total: )\d+,\d\d", lambda m: m.group(1) + num(total), texto)
     texto = re.sub(r"(🎯 Cuota aprox\.: )\d+,\d\d", lambda m: m.group(1) + num(total), texto)
-    texto = re.sub(r"(🎯 CUOTA )\d+,\d\d", lambda m: m.group(1) + num(total), texto)
+    texto = re.sub(r"((?:🎯|💰) CUOTA )\d+,\d\d", lambda m: m.group(1) + num(total), texto)
     texto = re.sub(r"(Cuota total aprox\.: )\d+,\d\d", lambda m: m.group(1) + num(total), texto)
     return re.sub(r"(💶 10€ → )\d+,\d\d€", lambda m: m.group(1) + num(total * 10) + "€", texto)
 

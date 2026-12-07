@@ -99,7 +99,7 @@ def main():
         lineas[0] = re.sub(r"x\d+,\d\d", f"x{num(total)}", lineas[0], count=1)
         texto = "\n".join(lineas)
         texto = re.sub(r"🎯 Cuota total: \d+,\d\d", f"🎯 Cuota total: {num(total)}", texto)
-        texto = re.sub(r"🎯 CUOTA \d+,\d\d", f"🎯 CUOTA {num(total)}", texto)
+        texto = re.sub(r"(🎯|💰) CUOTA \d+,\d\d", lambda m: f"{m.group(1)} CUOTA {num(total)}", texto)   # 07/12: 💰 en Threads
         texto = re.sub(r"Cuota @\d+,\d\d", f"Cuota @{num(total)}", texto)   # 09/11: estilo nuevo
         if len(p.get("sel") or []) == 1:   # 10/11: pick del día «🍀 … @1,62» (no si es la cuota aproximada de un tipster)
             texto = re.sub(r"^(🍀 [^\n]*@)\d+,\d\d(?! \(aprox)", lambda m: m.group(1) + num(total), texto, flags=re.M)
