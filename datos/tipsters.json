@@ -8959,5 +8959,43 @@
    5,
    6
   ]
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/101865",
+  "dia": "2026-12-07",
+  "hora": "19:00",
+  "local": "Wisla Plock",
+  "visitante": "Slask Wroclaw",
+  "texto": "Más de 2.5 goles en el partido",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": 1.72,
+  "stake": 3,
+  "argumento": [
+   "El Slask llega hundido, con cuatro derrotas en sus últimos cinco partidos, y encaja con facilidad",
+   "El Wisla Plock en casa suele ir a por el partido y viene de sumar puntos con regularidad",
+   "Un visitante en mala racha que tendrá que arriesgar abre el partido a un marcador con varios goles"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "STAKE REAL | JB APUESTAS",
+  "fuente": "-1001938149766/13380",
+  "dia": "2026-12-07",
+  "hora": "19:00",
+  "local": "Viborg",
+  "visitante": "Sonderjyske",
+  "texto": "Crear apuesta: Viborg gana + más de 1 gol",
+  "mercado": "Crear apuesta",
+  "opcion": "Viborg gana + Más de 1 gol",
+  "cuota": 1.55,
+  "stake": 2,
+  "argumento": [
+   "El Viborg juega en su estadio y las casas lo ven claro favorito",
+   "Si el Viborg gana, casi seguro habrá al menos dos goles, así que la segunda pata apenas añade riesgo",
+   "La cuota mejora bastante la del simple 1 sin complicar mucho la apuesta"
+  ],
+  "argumento_propio": true
  }
 ]

@@ -5583,5 +5583,34 @@
     "origen": "claude",
     "directo": true,
     "nota": "07/12 10:09 Marcos: escalera de una sola cosa (Málaga marca); los otros, sueltos"
+  },
+  {
+    "id": "2026-12-07-pick-tip-1",
+    "fecha": "2026-12-07T13:43",
+    "texto": "Vamos con otro pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🍀 Más de 2.5 goles en el partido @1,72\n\n⚽ Wisla Plock – Slask Wroclaw · hoy 19:00\n\n👨‍💻 El Slask llega hundido, con cuatro derrotas en sus últimos cinco partidos, y encaja con facilidad\n👨‍💻 El Wisla Plock en casa suele ir a por el partido y viene de sumar puntos con regularidad\n👨‍💻 Un visitante en mala racha que tendrá que arriesgar abre el partido a un marcador con varios goles\n\n🧠 Stake 3/10",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "sin_seguimiento": true
+  },
+  {
+    "id": "2026-12-07-pick-tip-2",
+    "fecha": "2026-12-07T13:43",
+    "texto": "Os dejo otro pick que pinta muy bien 👀\n🧠 Pensada con calma, sin prisas\n\n🍀 Crear apuesta: Viborg gana + más de 1 gol @1,55\n\n⚽ Viborg – Sonderjyske · hoy 19:00\n\n👨‍💻 El Viborg juega en su estadio y las casas lo ven claro favorito\n👨‍💻 Si el Viborg gana, casi seguro habrá al menos dos goles, así que la segunda pata apenas añade riesgo\n👨‍💻 La cuota mejora bastante la del simple 1 sin complicar mucho la apuesta",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   }
 ]
