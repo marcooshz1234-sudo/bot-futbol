@@ -24018,9 +24018,9 @@
       "1575554|Double Chance|Draw/Away"
     ],
     "cuotas": [
-      1.91,
+      1.8,
       2.0,
-      1.83,
+      1.91,
       1.91
     ],
     "solo_en": [
@@ -24070,7 +24070,8 @@
         }
       ],
       "lema": null
-    }
+    },
+    "cuotas_revisadas": "2026-12-07T11:30"
   },
   {
     "id": "2026-12-07-combi-tres",
