@@ -121,7 +121,8 @@
   "redes-2026-12-07-combi-tres-threads-instagram": "2026-12-07T13:59",
   "redes-2026-12-07-combi-multi-threads-instagram": "2026-12-07T14:58",
   "prensa-1635618-d38a953e": "2026-12-07T15:31",
-  "redes-2026-12-07-combi-loca-threads-instagram": "2026-12-07T16:21"
+  "redes-2026-12-07-combi-loca-threads-instagram": "2026-12-07T16:21",
+  "prensa-1635633-HKane": "2026-12-07T17:24"
  },
  "abiertos": [
   {
@@ -141,36 +142,36 @@
    "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)"
   },
   {
-   "clave": "repe-2026-12-07-1565321|Total - Away|Over 0.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
-  },
-  {
    "clave": "repe-2026-12-07-1575554|To Win Either Half|Home",
    "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1000-x50, loca-th-1700-escudos, loca-th-1900-x50, loca-th-1730-escudos, loca-th-1830-x50)"
+  },
+  {
+   "clave": "repe-2026-12-07-1565321|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
   },
   {
    "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1900-x50, loca-th-1830-x50)"
   },
   {
-   "clave": "repe-2026-12-07-1565325|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1400-reto, loca-th-1500-escudos)"
-  },
-  {
    "clave": "repe-2026-12-07-1565325|To Win Either Half|Away",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1500-escudos, loca-th-1530-x100)"
+  },
+  {
+   "clave": "repe-2026-12-07-1565325|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1400-reto, loca-th-1500-escudos)"
   },
   {
    "clave": "repe-2026-12-07-1575554|Double Chance|Draw/Away",
    "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1300-tapados, loca-th-1800-x100, loca-th-2000-tapados, loca-th-1530-x100, loca-th-1930-tapados)"
   },
   {
-   "clave": "repe-2026-12-07-1575554|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1700-escudos, loca-th-1730-escudos, loca-th-2030-reto)"
-  },
-  {
    "clave": "repe-2026-12-07-1550219|Double Chance|Draw/Away",
    "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-2000-tapados, loca-th-1930-tapados, loca-th-2030-reto)"
+  },
+  {
+   "clave": "repe-2026-12-07-1575554|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1700-escudos, loca-th-1730-escudos, loca-th-2030-reto)"
   },
   {
    "clave": "repe-2026-12-07-1575554|Total - Away|Over 0.5",
@@ -187,6 +188,10 @@
   {
    "clave": "repe-2026-12-07-1570481|Double Chance|Draw/Away",
    "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-2000-tapados, loca-th-1930-tapados, loca-th-2030-reto)"
+  },
+  {
+   "clave": "prensa-1635633-HKane",
+   "t": "📰 Bayern München–Slavia Praha: «Tuchel dice que Kane va \"un poco adelantado\" en su recuperación de la lesión del muslo» (懂球帝) · tenemos 6 post(s) de este partido: semana-europa, ganadores-champions, lista-europa-1, combi-tres, lista-europa-2, pick-seguro-2"
   },
   {
    "clave": "regla-cuota-2026-12-07-semana-europa",
@@ -209,8 +214,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-07T17:12",
+ "revisado": "2026-12-07T17:24",
  "historial": [
+  {
+   "hora": "2026-12-07T17:24",
+   "t": "📰 Bayern München–Slavia Praha: «Tuchel dice que Kane va \"un poco adelantado\" en su recuperación de la lesión del muslo» (懂球帝) · tenemos 6 post(s) de este partido: semana-europa, ganadores-champions, lista-europa-1, combi-tres, lista-europa-2, pick-seguro-2",
+   "k": "prensa-1635633-HKane"
+  },
   {
    "hora": "2026-12-07T16:21",
    "t": "⏰ No ha salido en threads ni instagram (16:00): Y para los valientes, la loca del lunes 🤪🔥",
@@ -505,11 +515,6 @@
    "hora": "2026-12-06T00:28",
    "t": "📰 Tottenham–Arsenal: «Destiny Udogie, en el radar de la Roma tras la lesión de Wesley» (Tu Futbolero) · tenemos 4 post(s) de este partido: ganadores-premier, loca-th-0900-x100, loca-th-1600-x50, loca-th-1700-tapados",
    "k": "prensa-1557506-Wesley"
-  },
-  {
-   "hora": "2026-12-06T00:28",
-   "t": "📰 Cordoba–Las Palmas: «Edward Cedeño, UD Las Palmas, está cerca de volver después de casi un año lesionado» (Panamá América) · tenemos 1 post(s) de este partido: ganadores-resto",
-   "k": "prensa-1570052-e2edfaf2"
   }
  ]
 }
