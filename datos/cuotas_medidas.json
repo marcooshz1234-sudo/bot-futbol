@@ -9043,5 +9043,43 @@
   "multiplicando": 5.049,
   "aj": 0.8138739797326073,
   "parejas": []
+ },
+ {
+  "id": "2026-12-07-loca-th-1500-escudos",
+  "fecha": "2026-12-07T15:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1565325|To Win Either Half|Away",
+   "1565325|Goals Over/Under - Second Half|Over 1.5",
+   "1565325|Total - Away|Over 1.5"
+  ],
+  "cuotas": [
+   1.67,
+   2.1,
+   2.2
+  ],
+  "real": 3.89,
+  "multiplicando": 7.715,
+  "aj": 0.4115477650477242,
+  "parejas": []
+ },
+ {
+  "id": "2026-12-07-loca-th-1730-escudos",
+  "fecha": "2026-12-07T17:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575554|To Win Either Half|Home",
+   "1575554|Total - Away|Over 0.5",
+   "1575554|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.5,
+   1.53,
+   2.25
+  ],
+  "real": 4.35,
+  "multiplicando": 5.164,
+  "aj": 0.7996428758494023,
+  "parejas": []
  }
 ]

@@ -4721,14 +4721,14 @@
   },
   "2026-12-07": {
     "dia": "2026-12-07",
-    "total": 5,
+    "total": 6,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 5,
+      "pendiente": 6,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -4760,13 +4760,19 @@
         "titulo": "⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡",
         "estado": "pendiente",
         "cuota": 3.89
+      },
+      {
+        "id": "2026-12-07-loca-th-1300-tapados",
+        "titulo": "🕵️ LA DE LOS TAPADOS 🕵️",
+        "estado": "pendiente",
+        "cuota": 13.35
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 21
+      "total": 25
     },
-    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x118 💰🚀 · pendiente\n⏳ 🧨 LA DE x47,64 🧨 · 47,64 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ ⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡ · 3,89 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ 💰🚀 LA CENTENARIA x118 💰🚀 · pendiente\n⏳ 🧨 LA DE x47,64 🧨 · 47,64 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ ⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡ · 3,89 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 13,35 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
   }
 }

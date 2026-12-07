@@ -114,7 +114,16 @@
   "prensa-1550226-Pedri": "2026-12-07T03:13",
   "prensa-1570052-4b23ecf5": "2026-12-07T07:50",
   "prohibido-2026-12-07-pick-extra-cordoba": "2026-12-07T10:12",
-  "regla-escudos-2026-12-08-combi-partido-1635749": "2026-12-07T11:43"
+  "regla-escudos-2026-12-08-combi-partido-1635749": "2026-12-07T11:43",
+  "repe-2026-12-07-1565321|Total - Away|Over 0.5": "2026-12-07T13:07",
+  "repe-2026-12-07-1550219|Total - Away|Over 0.5": "2026-12-07T13:07",
+  "repe-2026-12-07-1565325|To Win Either Half|Away": "2026-12-07T13:07",
+  "repe-2026-12-07-1565325|Goals Over/Under - Second Half|Over 1.5": "2026-12-07T13:07",
+  "repe-2026-12-07-1575554|Goals Over/Under - Second Half|Over 1.5": "2026-12-07T13:07",
+  "repe-2026-12-07-1550219|Double Chance|Draw/Away": "2026-12-07T13:07",
+  "repe-2026-12-07-1570481|Goals Over/Under - Second Half|Over 1.5": "2026-12-07T13:07",
+  "repe-2026-12-07-1576551|Both Teams Score|Yes": "2026-12-07T13:07",
+  "repe-2026-12-07-1570481|Double Chance|Draw/Away": "2026-12-07T13:07"
  },
  "abiertos": [
   {
@@ -130,12 +139,52 @@
    "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)"
   },
   {
+   "clave": "repe-2026-12-07-1565321|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)"
+  },
+  {
    "clave": "repe-2026-12-07-1575554|To Win Either Half|Home",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1700-escudos, loca-th-1900-x50)"
+   "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1000-x50, loca-th-1700-escudos, loca-th-1900-x50, loca-th-1730-escudos, loca-th-1830-x50)"
+  },
+  {
+   "clave": "repe-2026-12-07-1550219|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1900-x50, loca-th-1830-x50)"
+  },
+  {
+   "clave": "repe-2026-12-07-1565325|To Win Either Half|Away",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1500-escudos, loca-th-1530-x100)"
+  },
+  {
+   "clave": "repe-2026-12-07-1565325|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1400-reto, loca-th-1500-escudos)"
   },
   {
    "clave": "repe-2026-12-07-1575554|Double Chance|Draw/Away",
-   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1300-tapados, loca-th-1800-x100, loca-th-2000-tapados)"
+   "t": "🔁 07/12: el mismo pronóstico en 5 posts (loca-th-1300-tapados, loca-th-1800-x100, loca-th-2000-tapados, loca-th-1530-x100, loca-th-1930-tapados)"
+  },
+  {
+   "clave": "repe-2026-12-07-1575554|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1700-escudos, loca-th-1730-escudos, loca-th-2030-reto)"
+  },
+  {
+   "clave": "repe-2026-12-07-1550219|Double Chance|Draw/Away",
+   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-2000-tapados, loca-th-1930-tapados, loca-th-2030-reto)"
+  },
+  {
+   "clave": "repe-2026-12-07-1575554|Total - Away|Over 0.5",
+   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1700-escudos, loca-th-1900-x50, loca-th-1730-escudos, loca-th-1830-x50)"
+  },
+  {
+   "clave": "repe-2026-12-07-1570481|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1900-x50, loca-th-2030-reto)"
+  },
+  {
+   "clave": "repe-2026-12-07-1576551|Both Teams Score|Yes",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1530-x100, loca-th-1830-x50)"
+  },
+  {
+   "clave": "repe-2026-12-07-1570481|Double Chance|Draw/Away",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-2000-tapados, loca-th-1930-tapados, loca-th-2030-reto)"
   },
   {
    "clave": "regla-cuota-2026-12-07-semana-europa",
@@ -158,8 +207,53 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-07T12:56",
+ "revisado": "2026-12-07T13:07",
  "historial": [
+  {
+   "hora": "2026-12-07T13:07",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1530-x100, loca-th-1830-x50)",
+   "k": "repe-2026-12-07-1565321|Total - Away|Over 0.5"
+  },
+  {
+   "hora": "2026-12-07T13:07",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1000-x50, loca-th-1900-x50, loca-th-1830-x50)",
+   "k": "repe-2026-12-07-1550219|Total - Away|Over 0.5"
+  },
+  {
+   "hora": "2026-12-07T13:07",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1500-escudos, loca-th-1530-x100)",
+   "k": "repe-2026-12-07-1565325|To Win Either Half|Away"
+  },
+  {
+   "hora": "2026-12-07T13:07",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1200-escudos, loca-th-1400-reto, loca-th-1500-escudos)",
+   "k": "repe-2026-12-07-1565325|Goals Over/Under - Second Half|Over 1.5"
+  },
+  {
+   "hora": "2026-12-07T13:07",
+   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-1700-escudos, loca-th-1730-escudos, loca-th-2030-reto)",
+   "k": "repe-2026-12-07-1575554|Goals Over/Under - Second Half|Over 1.5"
+  },
+  {
+   "hora": "2026-12-07T13:07",
+   "t": "🔁 07/12: el mismo pronóstico en 4 posts (loca-th-1400-reto, loca-th-2000-tapados, loca-th-1930-tapados, loca-th-2030-reto)",
+   "k": "repe-2026-12-07-1550219|Double Chance|Draw/Away"
+  },
+  {
+   "hora": "2026-12-07T13:07",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1900-x50, loca-th-2030-reto)",
+   "k": "repe-2026-12-07-1570481|Goals Over/Under - Second Half|Over 1.5"
+  },
+  {
+   "hora": "2026-12-07T13:07",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-1800-x100, loca-th-1530-x100, loca-th-1830-x50)",
+   "k": "repe-2026-12-07-1576551|Both Teams Score|Yes"
+  },
+  {
+   "hora": "2026-12-07T13:07",
+   "t": "🔁 07/12: el mismo pronóstico en 3 posts (loca-th-2000-tapados, loca-th-1930-tapados, loca-th-2030-reto)",
+   "k": "repe-2026-12-07-1570481|Double Chance|Draw/Away"
+  },
   {
    "hora": "2026-12-07T11:43",
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Os dejo la combi del Villarreal – Sabah FA ⭐🔥» (18:10)",
@@ -414,51 +508,6 @@
    "hora": "2026-12-06T00:07",
    "t": "🔁 06/12: el mismo pronóstico en 3 posts (combi-tres, loca-th-1800-x500, loca-th-1900-x100)",
    "k": "repe-2026-12-06-1550217|Goals Over/Under - Second Half|Over 1.5"
-  },
-  {
-   "hora": "2026-12-06T00:07",
-   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-1700-tapados, loca-th-1800-x500, loca-th-2000-x1000)",
-   "k": "repe-2026-12-06-1570475|Double Chance|Draw/Away"
-  },
-  {
-   "hora": "2026-12-06T00:07",
-   "t": "🔁 06/12: el mismo pronóstico en 3 posts (loca-th-1800-x500, loca-th-1900-x100, loca-th-2000-x1000)",
-   "k": "repe-2026-12-06-1552839|To Win Either Half|Away"
-  },
-  {
-   "hora": "2026-12-06T00:07",
-   "t": "📰 Juventus–Udinese: «Juan David Cabal y un tormento con las lesiones: Juventus confirma cirugía tras nueva recaída física» (Claro Sports) · tenemos 3 post(s) de este partido: ganadores-resto, loca-th-1600-x50, loca-th-1700-tapados",
-   "k": "prensa-1550222-188745fb"
-  },
-  {
-   "hora": "2026-12-06T00:07",
-   "t": "📰 Athletic Club–Real Madrid: «Mourinho confirma las altas y bajas del Real Madrid para el duelo ante el Athletic Club» (Mundo Deportivo) · tenemos 4 post(s) de este partido: pick-seguro, pick-seguro-3, loca-th-0900-x100, loca-th-1600-x50",
-   "k": "prensa-1570474-a16b1b4f"
-  },
-  {
-   "hora": "2026-12-06T00:07",
-   "t": "📰 Getafe–Valencia: «Zubeldia no podrá jugar contra el Getafe por sanción» (Noticias de Gipuzkoa) · tenemos 3 post(s) de este partido: loca-th-1400-escudos, loca-th-1600-x50, loca-th-1800-x500",
-   "k": "prensa-1570477-423e1755"
-  },
-  {
-   "hora": "2026-12-06T00:07",
-   "t": "📰 Getafe–Valencia: «Mario Martos, una lesión, un gesto del Valencia CF y una declaración de amor que emociona: \"Para siempre\"» (El Desmarque) · tenemos 3 post(s) de este partido: loca-th-1400-escudos, loca-th-1600-x50, loca-th-1800-x500",
-   "k": "prensa-1570477-eb842835"
-  },
-  {
-   "hora": "2026-12-06T00:07",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora",
-   "k": "bucle-cuotas_frescas-2026120600"
-  },
-  {
-   "hora": "2026-12-06T00:07",
-   "t": "🔧 El paso «directo» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-directo-2026120600"
-  },
-  {
-   "hora": "2026-12-05T23:39",
-   "t": "🪫 No saldrá (una pata a 1.11 (mínimo 1.20 por pata)): 🏆🔥 LOS PICKS DE LA SEMANA · COMBILOCAS 🔥🏆 (23:30)",
-   "k": "cuotabaja-2026-12-07-semana-europa"
   }
  ]
 }
