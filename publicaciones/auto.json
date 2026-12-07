@@ -26647,7 +26647,7 @@
       "1575554|Double Chance|Draw/Away"
     ],
     "cuotas": [
-      1.67,
+      1.57,
       1.83,
       1.67,
       1.67,
@@ -26664,7 +26664,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-07T15:18"
   },
   {
     "id": "2026-12-07-loca-th-1630-lista-corners",
