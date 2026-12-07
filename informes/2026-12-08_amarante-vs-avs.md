@@ -1,7 +1,7 @@
 # Amarante – AVS
 **Segunda Liga** · Regular Season - 13 · 08/12/2026 15:00 (hora España) · Municipal de Amarante
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 04:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 08:43._
 
 ## Cuotas Bet365
 _Actualizadas: 07/12 04:01_

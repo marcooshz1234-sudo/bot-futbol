@@ -1,6 +1,6 @@
 # Próximos partidos
 
-_Actualizado el 07/12/2026 04:03 (hora España). Partidos guardados en la base de datos: 3155._
+_Actualizado el 07/12/2026 08:43 (hora España). Partidos guardados en la base de datos: 3155._
 
 
 ## Lunes 07/12
@@ -124,7 +124,7 @@ _Actualizado el 07/12/2026 04:03 (hora España). Partidos guardados en la base d
 - 16:00 · Premier League · [Ipswich – Newcastle](informes/2026-12-12_ipswich-vs-newcastle.md) · 1X2: 3.25 / 3.60 / 2.05
 - 16:00 · Championship · [Wolves – Millwall](informes/2026-12-12_wolves-vs-millwall.md)
 - 16:00 · Championship · [Cardiff – Southampton](informes/2026-12-12_cardiff-vs-southampton.md)
-- 16:00 · Championship · [West Ham – Bristol City](informes/2026-12-12_west-ham-vs-bristol-city.md)
+- 16:00 · Championship · [West Ham – Bristol City](informes/2026-12-12_west-ham-vs-bristol-city.md) · 1X2: 1.40 / 4.50 / 6.50
 - 16:00 · Championship · [Sheffield Utd – Burnley](informes/2026-12-12_sheffield-utd-vs-burnley.md) · 1X2: 1.85 / 3.70 / 3.70
 - 16:00 · Championship · [Blackburn – Derby](informes/2026-12-12_blackburn-vs-derby.md) · 1X2: 2.15 / 3.30 / 3.25
 - 16:00 · Championship · [Charlton – Swansea](informes/2026-12-12_charlton-vs-swansea.md)

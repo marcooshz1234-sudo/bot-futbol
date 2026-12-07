@@ -1,7 +1,7 @@
 # Aston Villa – Paris Saint Germain
 **Champions League** · League Stage - 6 · 08/12/2026 21:00 (hora España) · Villa Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 04:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 08:43._
 
 ## Cuotas Bet365
 _Actualizadas: 07/12 04:01_

@@ -927,11 +927,11 @@
    "visitante": "Cagliari",
    "liga": "Serie A",
    "datos": [
-    "El Elche anuncia la destitución de Martín Anselmi: cuarto relevo de entrenador en LALIGA EA Sports (El Desmarque)",
     "El Cagliari solo ha ganado 1 de sus últimos 5.",
     "El Cagliari ha marcado en 6 de sus últimos 10.",
     "El Fiorentina ha encajado en 9 de sus últimos 10.",
-    "Los partidos del Fiorentina llevan 3,5 goles de media (últimos 8)."
+    "Los partidos del Fiorentina llevan 3,5 goles de media (últimos 8).",
+    "Los partidos del Cagliari llevan 2,6 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -1376,7 +1376,8 @@
    "liga": "Champions",
    "datos": [
     "Los partidos del Aston Villa llevan 3,4 goles de media (últimos 8).",
-    "Los partidos del Paris Saint Germain llevan 3,5 goles de media (últimos 8)."
+    "Los partidos del Paris Saint Germain llevan 3,5 goles de media (últimos 8).",
+    "El árbitro (Alejandro Hernandez) saca 4,6 tarjetas por partido"
    ],
    "picks": [
     {
@@ -1418,8 +1419,8 @@
    "visitante": "RB Leipzig",
    "liga": "Champions",
    "datos": [
+    "Aficionados en protesta bloquean el autobús del United y obligan a retrasar partido ante Coventry (MSN)",
     "United consigue triunfo en la Liga Premier tras protesta de aficionados que retrasó el partido (Los Angeles Times)",
-    "Manchester United consigue triunfo en la Liga Premier tras protesta de aficionados (Hartford Courant)",
     "Los partidos del Manchester United llevan 4,2 goles de media (últimos 8)."
    ],
    "picks": [
@@ -1475,7 +1476,9 @@
    "local": "Bayern München",
    "visitante": "Slavia Praha",
    "liga": "Champions",
-   "datos": [],
+   "datos": [
+    "El árbitro (Goga Kikacheishvili) saca 2,2 tarjetas por partido"
+   ],
    "picks": [
     {
      "sel": "1635633|Home Player Shots|Tom Bischof - 2",
@@ -1516,7 +1519,8 @@
    "visitante": "Galatasaray",
    "liga": "Champions",
    "datos": [
-    "Los partidos del AEK Athens FC llevan 3,0 goles de media (últimos 7)."
+    "Los partidos del AEK Athens FC llevan 3,0 goles de media (últimos 7).",
+    "El árbitro (Sandro Schärer) saca 3,0 tarjetas por partido"
    ],
    "picks": [
     {
@@ -2367,6 +2371,12 @@
      "prob": 0.51
     },
     {
+     "sel": "1563324|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Bolton–Wrexham",
+     "cuota": 1.73,
+     "prob": 0.48
+    },
+    {
      "sel": "1563324|Both Teams Score|Yes",
      "texto": "Ambos marcan en Bolton–Wrexham",
      "cuota": 1.62,
@@ -2386,8 +2396,7 @@
     "El Preston ha marcado en 8 de sus últimos 10.",
     "El Middlesbrough ha encajado en 7 de sus últimos 10.",
     "Los partidos del Preston llevan 2,5 goles de media (últimos 8).",
-    "Los partidos del Middlesbrough llevan 2,5 goles de media (últimos 8).",
-    "El Middlesbrough ha marcado 2 o más en 6 de sus últimos 10."
+    "Los partidos del Middlesbrough llevan 2,5 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -2401,6 +2410,12 @@
      "texto": "Callum Brittain: 1+ tiros",
      "cuota": 1.53,
      "prob": 0.59
+    },
+    {
+     "sel": "1563329|Corners Over Under|Over 10.5",
+     "texto": "Más de 10,5 córners en Preston–Middlesbrough",
+     "cuota": 1.73,
+     "prob": 0.48
     },
     {
      "sel": "1563329|Both Teams Score|Yes",
@@ -2437,6 +2452,12 @@
      "prob": 0.58
     },
     {
+     "sel": "1563330|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en QPR–Watford",
+     "cuota": 1.73,
+     "prob": 0.48
+    },
+    {
      "sel": "1563330|Total - Away|Over 0.5",
      "texto": "Watford marca",
      "cuota": 1.53,
@@ -2460,6 +2481,12 @@
      "texto": "Ethan Galbraith: 1+ tiros",
      "cuota": 1.53,
      "prob": 0.58
+    },
+    {
+     "sel": "1563332|Total Corners (1st Half)|Over 4.5",
+     "texto": "Más de 4,5 córners en la 1ª parte en Stoke City–West Brom",
+     "cuota": 1.78,
+     "prob": 0.47
     },
     {
      "sel": "1563332|Both Teams Score|Yes",
@@ -2737,15 +2764,56 @@
    "visitante": "Derby",
    "liga": "Championship",
    "datos": [
+    "El Derby ha marcado en 5 de sus últimos 10.",
+    "El Blackburn ha encajado en 6 de sus últimos 10.",
     "Los partidos del Blackburn llevan 2,8 goles de media (últimos 8).",
     "Los partidos del Derby llevan 2,8 goles de media (últimos 8)."
    ],
    "picks": [
     {
+     "sel": "1563323|Total - Away|Over 0.5",
+     "texto": "Derby marca",
+     "cuota": 1.36,
+     "prob": 0.48
+    },
+    {
      "sel": "1563323|Both Teams Score|Yes",
      "texto": "Ambos marcan en Blackburn–Derby",
      "cuota": 1.73,
      "prob": 0.43
+    }
+   ]
+  },
+  {
+   "partido_id": 1563333,
+   "fecha": "2026-12-12T16:00",
+   "local": "West Ham",
+   "visitante": "Bristol City",
+   "liga": "Championship",
+   "datos": [
+    "El Bristol City ha marcado en 4 de sus últimos 10.",
+    "El West Ham ha encajado en 7 de sus últimos 10.",
+    "Los partidos del West Ham llevan 3,0 goles de media (últimos 8).",
+    "Los partidos del Bristol City llevan 3,0 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563333|Total Corners (1st Half)|Over 5",
+     "texto": "Más de 5 córners en la 1ª parte en West Ham–Bristol City",
+     "cuota": 1.8,
+     "prob": 0.47
+    },
+    {
+     "sel": "1563333|Total - Away|Over 0.5",
+     "texto": "Bristol City marca",
+     "cuota": 1.57,
+     "prob": 0.46
+    },
+    {
+     "sel": "1563333|Both Teams Score|Yes",
+     "texto": "Ambos marcan en West Ham–Bristol City",
+     "cuota": 1.73,
+     "prob": 0.44
     }
    ]
   },
@@ -2756,6 +2824,8 @@
    "visitante": "Burnley",
    "liga": "Championship",
    "datos": [
+    "El Burnley ha marcado en 8 de sus últimos 10.",
+    "El Sheffield Utd ha encajado en 7 de sus últimos 10.",
     "Los partidos del Sheffield Utd llevan 2,6 goles de media (últimos 8).",
     "Los partidos del Burnley llevan 3,1 goles de media (últimos 8)."
    ],
@@ -2763,13 +2833,19 @@
     {
      "sel": "1563331|Away Player Shots|Largie Ramazani - 2",
      "texto": "Largie Ramazani: 2+ tiros",
-     "cuota": 1.4,
+     "cuota": 1.53,
      "prob": 0.58
+    },
+    {
+     "sel": "1563331|Total - Away|Over 0.5",
+     "texto": "Burnley marca",
+     "cuota": 1.36,
+     "prob": 0.5
     },
     {
      "sel": "1563331|Both Teams Score|Yes",
      "texto": "Ambos marcan en Sheffield Utd–Burnley",
-     "cuota": 1.57,
+     "cuota": 1.62,
      "prob": 0.45
     }
    ]

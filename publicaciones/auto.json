@@ -24046,15 +24046,15 @@
   {
     "id": "2026-12-07-pick-seguro-3",
     "fecha": "2026-12-07T12:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n\n🇪🇸 Cordoba – Las Palmas · 18:30\n\n🍀 Gana el Cordoba @1,75\n\n👨‍💻 El Cordoba ha ganado 6 de sus últimos 10.\n👨‍💻 El Las Palmas no ha ganado en 5 de sus últimos 10.\n👨‍💻 El Cordoba ha ganado 3 de sus últimos 5 partidos.\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con otro pick 🍀\n📊 Con datos detrás, nada de corazonadas\n\n🇮🇹 Venezia – Sassuolo · 18:30\n\n🍀 Antoine Hainaut: 1+ remate @1,53\n🧠 Stake 4/10\n\n👨‍💻 Lo ha conseguido en 5 de sus últimos 6 partidos de titular.\n👨‍💻 Promedia 1,00 por 90 minutos.\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1570052|Match Winner|Home"
+      "1550226|Home Player Shots|Antoine Hainaut - 1"
     ],
     "cuotas": [
-      1.75
+      1.53
     ]
   },
   {
@@ -24499,7 +24499,7 @@
   {
     "id": "2026-12-08-pick-seguro",
     "fecha": "2026-12-08T10:30",
-    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n⭐ Manchester United – RB Leipzig · 21:00\n\n🍀 Bruno Fernandes (Man United): 3+ tiros @1,62\n🧠 Stake 4/10\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
+    "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n⭐ Manchester United – RB Leipzig · 21:00\n\n🍀 Bruno Fernandes (Man United): 3+ tiros @1,62\n🧠 Stake 4/10\n\n👨‍💻 Aficionados en protesta bloquean el autobús del United y obligan a retrasar partido ante Coventry (MSN)\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -24683,6 +24683,74 @@
     },
     "solo_redes": true,
     "cuota_total": 5.21,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-08-estrella-1635699",
+    "fecha": "2026-12-08T20:25",
+    "texto": "Hoy hay partidazo: Napoli 🆚 Club Brugge KV ⭐⭐\n🍿 Para darle emoción al día, con calma en el stake\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Freddie Potts comete 1+ faltas\n🍀 Carlos Forbs: 1+ tiros\n🍀 Nicolo Tresoldi: 2+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @3,57 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635699|Player Fouls Committed|Freddie Potts - 1",
+      "1635699|Away Player Shots|Carlos Forbs - 1",
+      "1635699|Away Player Shots|Nicolo Tresoldi - 2",
+      "1635699|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.28,
+      1.28,
+      1.3,
+      1.62
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Napoli",
+      "visitante": "Club Brugge KV",
+      "id_l": 492,
+      "id_v": 569,
+      "logo_l": "https://media.api-sports.io/football/teams/492.png",
+      "logo_v": "https://media.api-sports.io/football/teams/569.png",
+      "fecha": "2026-12-08T21:00",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 3.57,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-08-estrella-1635608",
+    "fecha": "2026-12-08T20:25",
+    "texto": "Hoy hay partidazo: AEK Athens FC 🆚 Galatasaray ⭐⭐\n🍿 Para darle emoción al día, con calma en el stake\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Razvan Marin: 1+ tiros\n🍀 Ismail Jakobs comete 1+ faltas\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Ambos ven tarjeta\n\n📈 Cuota @4,64 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635608|Home Player Shots|Razvan Marin - 1",
+      "1635608|Player Fouls Committed|Ismail Jakobs - 1",
+      "1635608|Goals Over/Under - Second Half|Over 1.5",
+      "1635608|Both Teams Cards|Yes"
+    ],
+    "cuotas": [
+      1.28,
+      1.44,
+      1.73,
+      1.37
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "AEK Athens FC",
+      "visitante": "Galatasaray",
+      "id_l": 575,
+      "id_v": 645,
+      "logo_l": "https://media.api-sports.io/football/teams/575.png",
+      "logo_v": "https://media.api-sports.io/football/teams/645.png",
+      "fecha": "2026-12-08T21:00",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.64,
     "cuota_calculada": true
   },
   {
@@ -24967,6 +25035,74 @@
     },
     "solo_redes": true,
     "cuota_total": 7.4,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-09-estrella-1635650",
+    "fecha": "2026-12-09T20:25",
+    "texto": "Hoy hay partidazo: Borussia Dortmund 🆚 Inter ⭐⭐\n🍿 Para darle emoción al día, con calma en el stake\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Jobe Bellingham: 1+ tiros\n🍀 Nicolo Barella: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Inter o empate\n\n📈 Cuota @4,14 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635650|Home Player Shots|Jobe Bellingham - 1",
+      "1635650|Away Player Shots|Nicolo Barella - 1",
+      "1635650|Goals Over/Under - Second Half|Over 1.5",
+      "1635650|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.25,
+      1.33,
+      1.57,
+      1.5
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Borussia Dortmund",
+      "visitante": "Inter",
+      "id_l": 165,
+      "id_v": 505,
+      "logo_l": "https://media.api-sports.io/football/teams/165.png",
+      "logo_v": "https://media.api-sports.io/football/teams/505.png",
+      "fecha": "2026-12-09T21:00",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.14,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-09-estrella-1635687",
+    "fecha": "2026-12-09T20:25",
+    "texto": "Hoy hay partidazo: Liverpool 🆚 FC Porto ⭐⭐\n🍿 Para darle emoción al día, con calma en el stake\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Milos Kerkez comete 1+ faltas\n🍀 Victor Froholdt comete 1+ faltas\n🍀 Virgil van Dijk: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @4,69 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635687|Player Fouls Committed|Milos Kerkez - 1",
+      "1635687|Player Fouls Committed|Victor Froholdt - 1",
+      "1635687|Home Player Shots|Virgil van Dijk - 1",
+      "1635687|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.25,
+      1.3,
+      1.57,
+      1.73
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Liverpool",
+      "visitante": "FC Porto",
+      "id_l": 40,
+      "id_v": 212,
+      "logo_l": "https://media.api-sports.io/football/teams/40.png",
+      "logo_v": "https://media.api-sports.io/football/teams/212.png",
+      "fecha": "2026-12-09T21:00",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.69,
     "cuota_calculada": true
   },
   {
@@ -25551,6 +25687,40 @@
     "cuota_calculada": true
   },
   {
+    "id": "2026-12-10-estrella-1636226",
+    "fecha": "2026-12-10T20:25",
+    "texto": "Hoy hay partidazo: Bayer Leverkusen 🆚 Beşiktaş 🟠⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Afonso Moreira: 2+ tiros\n🍀 Jarell Quansah: 1+ tiros\n🍀 Beşiktaş marca\n🍀 Beşiktaş hace 3+ córners\n\n📈 Cuota @3,49 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636226|Home Player Shots|Afonso Moreira - 2",
+      "1636226|Home Player Shots|Jarell Quansah - 1",
+      "1636226|Total - Away|Over 0.5",
+      "1636226|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.25,
+      1.44,
+      1.36,
+      1.37
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Bayer Leverkusen",
+      "visitante": "Beşiktaş",
+      "id_l": 168,
+      "id_v": 549,
+      "logo_l": "https://media.api-sports.io/football/teams/168.png",
+      "logo_v": "https://media.api-sports.io/football/teams/549.png",
+      "fecha": "2026-12-10T21:00",
+      "liga": "Europa League"
+    },
+    "solo_redes": true,
+    "cuota_total": 3.49,
+    "cuota_calculada": true
+  },
+  {
     "id": "2026-12-11-ganadores-resto",
     "fecha": "2026-12-11T00:00",
     "texto": "🏆 PARTIDOS DE HOY - GANADORES\n\n1. 🇩🇪 Hamburgo - Win\n2. 🇮🇹 Frosinone - Win\n3. 🇫🇷 Toulouse - Win\n4. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Wrexham - Win",
@@ -25828,6 +25998,72 @@
     },
     "solo_redes": true,
     "cuota_total": 4.54,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-12-estrella-1575250",
+    "fecha": "2026-12-12T14:55",
+    "texto": "Hoy hay partidazo: Borussia Dortmund 🆚 FC Augsburg 🇩🇪⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (15:30) 🔥\n\n🍀 Fabian Rieder: 1+ tiros\n🍀 Anton Kade: 2+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 FC Augsburg hace más de 2,5 córners\n\n📈 Cuota @4,46 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575250|Away Player Shots|Fabian Rieder - 1",
+      "1575250|Away Player Shots|Anton Kade - 2",
+      "1575250|Goals Over/Under - Second Half|Over 1.5",
+      "1575250|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.25,
+      1.4,
+      1.53,
+      1.62
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Borussia Dortmund",
+      "visitante": "FC Augsburg",
+      "id_l": 165,
+      "id_v": 170,
+      "logo_l": "https://media.api-sports.io/football/teams/165.png",
+      "logo_v": "https://media.api-sports.io/football/teams/170.png",
+      "fecha": "2026-12-12T15:30",
+      "liga": "Bundesliga"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.46,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-12-estrella-1575254",
+    "fecha": "2026-12-12T14:55",
+    "texto": "Hoy hay partidazo: 1. FC Köln 🆚 RB Leipzig 🇩🇪⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (15:30) 🔥\n\n🍀 Said El Mala: 3+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Gana el RB Leipzig\n\n📈 Cuota @4,07 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575254|Home Player Shots|Said El Mala - 3",
+      "1575254|Goals Over/Under - Second Half|Over 1.5",
+      "1575254|Match Winner|Away"
+    ],
+    "cuotas": [
+      1.28,
+      1.53,
+      1.8
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "1. FC Köln",
+      "visitante": "RB Leipzig",
+      "id_l": 192,
+      "id_v": 173,
+      "logo_l": "https://media.api-sports.io/football/teams/192.png",
+      "logo_v": "https://media.api-sports.io/football/teams/173.png",
+      "fecha": "2026-12-12T15:30",
+      "liga": "Bundesliga"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.07,
     "cuota_calculada": true
   },
   {
@@ -26207,6 +26443,37 @@
     "solo_redes": true
   },
   {
+    "id": "2026-12-13-estrella-1570489",
+    "fecha": "2026-12-13T14:00",
+    "texto": "Hoy hay partidazo: Malaga 🆚 Barcelona 🇪🇸⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (17:00) 🔥\n\n🍀 Malaga marca\n🍀 Malaga hace más de 2,5 córners\n🍀 Malaga hace 8+ tiros\n\n📈 Cuota @3,76 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570489|Total - Home|Over 0.5",
+      "1570489|Home Corners Over/Under|Over 2.5",
+      "1570489|Shots. Home Total|Over 7.5"
+    ],
+    "cuotas": [
+      1.57,
+      1.67,
+      1.37
+    ],
+    "tarjeta": {
+      "local": "Malaga",
+      "visitante": "Barcelona",
+      "id_l": 535,
+      "id_v": 529,
+      "logo_l": "https://media.api-sports.io/football/teams/535.png",
+      "logo_v": "https://media.api-sports.io/football/teams/529.png",
+      "fecha": "2026-12-13T17:00",
+      "liga": "LaLiga"
+    },
+    "solo_redes": true,
+    "cuota_total": 3.76,
+    "cuota_calculada": true
+  },
+  {
     "id": "2026-12-13-pick-seguro-5",
     "fecha": "2026-12-13T15:00",
     "texto": "Os dejo el pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🇪🇸 Malaga – Barcelona · 17:00\n\n🍀 Malaga hace más de 2,5 córners @1,67\n\n📊 Historial: 30 de 52 en verde · -10 %\n\n🔞 Juega con cabeza",
@@ -26219,6 +26486,38 @@
     "cuotas": [
       1.67
     ]
+  },
+  {
+    "id": "2026-12-13-estrella-1570485",
+    "fecha": "2026-12-13T16:25",
+    "texto": "Hoy hay partidazo: Deportivo La Coruna 🆚 Athletic Club 🇪🇸⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (17:00) 🔥\n\n🍀 Alex Berenguer: 2+ tiros\n🍀 Deportivo La Coruna marca\n🍀 Deportivo La Coruna o empate\n\n📈 Cuota @3,23 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570485|Away Player Shots|Alex Berenguer - 2",
+      "1570485|Total - Home|Over 0.5",
+      "1570485|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.57,
+      1.36,
+      1.62
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Deportivo La Coruna",
+      "visitante": "Athletic Club",
+      "id_l": 544,
+      "id_v": 531,
+      "logo_l": "https://media.api-sports.io/football/teams/544.png",
+      "logo_v": "https://media.api-sports.io/football/teams/531.png",
+      "fecha": "2026-12-13T17:00",
+      "liga": "LaLiga"
+    },
+    "solo_redes": true,
+    "cuota_total": 3.23,
+    "cuota_calculada": true
   },
   {
     "id": "2026-12-13-pick-seguro-2",

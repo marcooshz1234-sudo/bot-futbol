@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07 04:06",
+ "generado": "2026-12-07 08:46",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -79,6 +79,8 @@
        "valor_mercado": 0.021,
        "movimiento": 0.0,
        "cuota_inicial": 1.95,
+       "arbitro": "Francisco Jose Hernandez Maeso",
+       "arbitro_tarjetas": 5.0,
        "prob_xg": 0.593,
        "xg_esperado": 2.96,
        "posiciones": [
@@ -105,6 +107,8 @@
        "ventaja": 0.188,
        "detalle": "Burgos 6/8 · Cadiz 5/8",
        "valor_mercado": 0.0,
+       "arbitro": "Daniel Palencia Caballero",
+       "arbitro_tarjetas": 7.0,
        "posiciones": [
         7,
         20,
@@ -131,6 +135,8 @@
        "valor_mercado": 0.011,
        "movimiento": 0.0,
        "cuota_inicial": 1.91,
+       "arbitro": "Gonzalo Romero Freixas",
+       "arbitro_tarjetas": null,
        "posiciones": [
         8,
         9,
@@ -293,6 +299,8 @@
        "ventaja": 0.212,
        "detalle": "Aston Villa 7/10 · Paris Saint Germain 7/10",
        "valor_mercado": 0.165,
+       "arbitro": "Alejandro Hernandez",
+       "arbitro_tarjetas": 4.6,
        "prob_aprendida": 0.527
       }
      ],
@@ -320,6 +328,8 @@
        "valor_mercado": 0.012,
        "movimiento": 0.0,
        "cuota_inicial": 1.75,
+       "arbitro": "Goga Kikacheishvili",
+       "arbitro_tarjetas": 2.2,
        "prob_xg": 0.664,
        "xg_esperado": 3.39,
        "prob_aprendida": 0.603
@@ -340,6 +350,8 @@
        "ventaja": 0.033,
        "detalle": "Aston Villa 7/10 · Paris Saint Germain (en contra) 6/10",
        "valor_mercado": 0.032,
+       "arbitro": "Alejandro Hernandez",
+       "arbitro_tarjetas": 4.6,
        "prob_aprendida": 0.578
       },
       {
@@ -358,6 +370,8 @@
        "ventaja": 0.179,
        "detalle": "Napoli 7/10 · Club Brugge KV 3/5",
        "valor_mercado": -0.005,
+       "arbitro": "Felix Zwayer",
+       "arbitro_tarjetas": 4.8,
        "prob_aprendida": 0.524
       }
      ],
@@ -429,6 +443,8 @@
        "ventaja": 0.219,
        "detalle": "Aston Villa 7/10 · Paris Saint Germain 7/10",
        "valor_mercado": 0.04,
+       "arbitro": "Alejandro Hernandez",
+       "arbitro_tarjetas": 4.6,
        "prob_aprendida": 0.515
       }
      ],
@@ -929,30 +945,6 @@
   "2026-12-12": {
    "picks": [
     {
-     "partido_id": 1563331,
-     "fecha": "2026-12-12T16:00",
-     "competicion": "Championship",
-     "liga_id": 40,
-     "local": "Sheffield Utd",
-     "visitante": "Burnley",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Sheffield Utd gana alguna de las dos partes",
-     "cuota": 1.62,
-     "frecuencia": 0.75,
-     "ventaja": 0.133,
-     "detalle": "Sheffield Utd 8/10 · Burnley 7/10",
-     "valor_mercado": 0.125,
-     "posiciones": [
-      10,
-      22,
-      24
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.648
-    },
-    {
      "partido_id": 1563323,
      "fecha": "2026-12-12T16:00",
      "competicion": "Championship",
@@ -1025,6 +1017,30 @@
      "prob_aprendida": 0.657
     },
     {
+     "partido_id": 1563333,
+     "fecha": "2026-12-12T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "West Ham",
+     "visitante": "Bristol City",
+     "mercado": "Corners 1x2",
+     "opcion": "Home",
+     "tipo": "corners",
+     "texto": "West Ham hace más córners",
+     "cuota": 1.28,
+     "frecuencia": 0.8,
+     "ventaja": 0.019,
+     "detalle": "West Ham 9/10 · Bristol City 7/10",
+     "valor_mercado": 0.041,
+     "posiciones": [
+      9,
+      19,
+      24
+     ],
+     "contexto": "total_lejos_medio",
+     "prob_aprendida": 0.656
+    },
+    {
      "partido_id": 1575249,
      "fecha": "2026-12-12T18:30",
      "competicion": "Bundesliga",
@@ -1049,6 +1065,30 @@
      ],
      "contexto": "mejor_abismo_medio",
      "prob_aprendida": 0.537
+    },
+    {
+     "partido_id": 1563332,
+     "fecha": "2026-12-12T13:30",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Stoke City",
+     "visitante": "West Brom",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "West Brom hace más de 4,5 córners",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "Stoke City (en contra) 8/10 · West Brom 8/10",
+     "valor_mercado": 0.071,
+     "posiciones": [
+      3,
+      2,
+      24
+     ],
+     "contexto": "mejor_igualado_arriba",
+     "prob_aprendida": 0.46
     },
     {
      "partido_id": 1575249,
@@ -1076,30 +1116,6 @@
     }
    ],
    "mejores_por_partido": [
-    {
-     "partido_id": 1563331,
-     "fecha": "2026-12-12T16:00",
-     "competicion": "Championship",
-     "liga_id": 40,
-     "local": "Sheffield Utd",
-     "visitante": "Burnley",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Sheffield Utd gana alguna de las dos partes",
-     "cuota": 1.62,
-     "frecuencia": 0.75,
-     "ventaja": 0.133,
-     "detalle": "Sheffield Utd 8/10 · Burnley 7/10",
-     "valor_mercado": 0.125,
-     "posiciones": [
-      10,
-      22,
-      24
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.648
-    },
     {
      "partido_id": 1563323,
      "fecha": "2026-12-12T16:00",
@@ -1149,6 +1165,30 @@
      "prob_aprendida": 0.634
     },
     {
+     "partido_id": 1563333,
+     "fecha": "2026-12-12T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "West Ham",
+     "visitante": "Bristol City",
+     "mercado": "Corners 1x2",
+     "opcion": "Home",
+     "tipo": "corners",
+     "texto": "West Ham hace más córners",
+     "cuota": 1.28,
+     "frecuencia": 0.8,
+     "ventaja": 0.019,
+     "detalle": "West Ham 9/10 · Bristol City 7/10",
+     "valor_mercado": 0.041,
+     "posiciones": [
+      9,
+      19,
+      24
+     ],
+     "contexto": "total_lejos_medio",
+     "prob_aprendida": 0.656
+    },
+    {
      "partido_id": 1575249,
      "fecha": "2026-12-12T18:30",
      "competicion": "Bundesliga",
@@ -1173,73 +1213,36 @@
      ],
      "contexto": "mejor_abismo_medio",
      "prob_aprendida": 0.537
+    },
+    {
+     "partido_id": 1563332,
+     "fecha": "2026-12-12T13:30",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Stoke City",
+     "visitante": "West Brom",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "West Brom hace más de 4,5 córners",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "Stoke City (en contra) 8/10 · West Brom 8/10",
+     "valor_mercado": 0.071,
+     "posiciones": [
+      3,
+      2,
+      24
+     ],
+     "contexto": "mejor_igualado_arriba",
+     "prob_aprendida": 0.46
     }
    ],
    "combis": {
     "segura": null,
     "cuota_3": null,
-    "loca": null,
-    "doble": null
-   },
-   "estilos": {
-    "tema": {
-     "picks": [
-      {
-       "partido_id": 1557515,
-       "fecha": "2026-12-12T18:30",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Manchester City",
-       "visitante": "Chelsea",
-       "mercado": "Double Chance",
-       "opcion": "Draw/Away",
-       "tipo": "resultado",
-       "texto": "Chelsea o empate",
-       "cuota": 2.5,
-       "frecuencia": 0.7,
-       "ventaja": 0.3,
-       "detalle": "Manchester City 8/10 · Chelsea 6/10",
-       "valor_mercado": 0.0,
-       "posiciones": [
-        2,
-        7,
-        20
-       ],
-       "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.529
-      },
-      {
-       "partido_id": 1575249,
-       "fecha": "2026-12-12T18:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "Borussia Mönchengladbach",
-       "visitante": "Eintracht Frankfurt",
-       "mercado": "Match Winner",
-       "opcion": "Away",
-       "tipo": "resultado",
-       "texto": "Gana el Eintracht Frankfurt",
-       "cuota": 2.2,
-       "frecuencia": 0.6,
-       "ventaja": 0.145,
-       "detalle": "Borussia Mönchengladbach 6/10 · Eintracht Frankfurt 6/10",
-       "valor_mercado": -0.031,
-       "movimiento": -0.064,
-       "cuota_inicial": 2.35,
-       "posiciones": [
-        18,
-        7,
-        18
-       ],
-       "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.537
-      }
-     ],
-     "cuota": 5.5,
-     "titulo": "✈️ SÁBADO DE LOS DE FUERA",
-     "tema": "fuera"
-    },
-    "atreve": {
+    "loca": {
      "picks": [
       {
        "partido_id": 1563323,
@@ -1290,6 +1293,112 @@
        "prob_aprendida": 0.634
       },
       {
+       "partido_id": 1563333,
+       "fecha": "2026-12-12T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "West Ham",
+       "visitante": "Bristol City",
+       "mercado": "Corners 1x2",
+       "opcion": "Home",
+       "tipo": "corners",
+       "texto": "West Ham hace más córners",
+       "cuota": 1.28,
+       "frecuencia": 0.8,
+       "ventaja": 0.019,
+       "detalle": "West Ham 9/10 · Bristol City 7/10",
+       "valor_mercado": 0.041,
+       "posiciones": [
+        9,
+        19,
+        24
+       ],
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.656
+      },
+      {
+       "partido_id": 1575249,
+       "fecha": "2026-12-12T18:30",
+       "competicion": "Bundesliga",
+       "liga_id": 78,
+       "local": "Borussia Mönchengladbach",
+       "visitante": "Eintracht Frankfurt",
+       "mercado": "Match Winner",
+       "opcion": "Away",
+       "tipo": "resultado",
+       "texto": "Gana el Eintracht Frankfurt",
+       "cuota": 2.2,
+       "frecuencia": 0.6,
+       "ventaja": 0.145,
+       "detalle": "Borussia Mönchengladbach 6/10 · Eintracht Frankfurt 6/10",
+       "valor_mercado": -0.031,
+       "movimiento": -0.064,
+       "cuota_inicial": 2.35,
+       "posiciones": [
+        18,
+        7,
+        18
+       ],
+       "contexto": "mejor_abismo_medio",
+       "prob_aprendida": 0.537
+      },
+      {
+       "partido_id": 1563332,
+       "fecha": "2026-12-12T13:30",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Stoke City",
+       "visitante": "West Brom",
+       "mercado": "Away Corners Over/Under",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "West Brom hace más de 4,5 córners",
+       "cuota": 1.67,
+       "frecuencia": 0.8,
+       "ventaja": 0.201,
+       "detalle": "Stoke City (en contra) 8/10 · West Brom 8/10",
+       "valor_mercado": 0.071,
+       "posiciones": [
+        3,
+        2,
+        24
+       ],
+       "contexto": "mejor_igualado_arriba",
+       "prob_aprendida": 0.46
+      }
+     ],
+     "cuota": 18.5
+    },
+    "doble": null
+   },
+   "estilos": {
+    "atreve": {
+     "picks": [
+      {
+       "partido_id": 1557515,
+       "fecha": "2026-12-12T18:30",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Manchester City",
+       "visitante": "Chelsea",
+       "mercado": "Double Chance",
+       "opcion": "Draw/Away",
+       "tipo": "resultado",
+       "texto": "Chelsea o empate",
+       "cuota": 2.5,
+       "frecuencia": 0.7,
+       "ventaja": 0.3,
+       "detalle": "Manchester City 8/10 · Chelsea 6/10",
+       "valor_mercado": 0.0,
+       "posiciones": [
+        2,
+        7,
+        20
+       ],
+       "contexto": "peor_lejos_arriba",
+       "prob_aprendida": 0.529
+      },
+      {
        "partido_id": 1575249,
        "fecha": "2026-12-12T18:30",
        "competicion": "Bundesliga",
@@ -1314,7 +1423,7 @@
        "prob_aprendida": 0.532
       }
      ],
-     "cuota": 7.48
+     "cuota": 4.75
     }
    },
    "combis_partido": []
