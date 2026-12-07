@@ -1,7 +1,7 @@
 # Real Betis – Como
 **Champions League** · League Stage - 6 · 09/12/2026 18:45 (hora España) · Estadio de La Cartuja
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
 
 ## Cuotas Bet365
 _Actualizadas: 07/12 11:23_

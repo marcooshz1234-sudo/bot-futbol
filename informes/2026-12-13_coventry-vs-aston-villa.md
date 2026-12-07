@@ -1,7 +1,7 @@
 # Coventry – Aston Villa
 **Premier League** · Regular Season - 15 · 13/12/2026 17:30 (hora España) · Coventry Building Society Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
 
 ## Cuotas Bet365
 _Actualizadas: 06/12 21:31_

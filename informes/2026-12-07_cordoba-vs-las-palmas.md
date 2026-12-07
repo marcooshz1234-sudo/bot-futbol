@@ -1,7 +1,7 @@
 # Cordoba – Las Palmas
 **Segunda División** · Regular Season - 17 · 07/12/2026 18:30 (hora España) · Estadio Nuevo Arcángel
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
 
 ## Cuotas Bet365
 _Actualizadas: 07/12 11:22_

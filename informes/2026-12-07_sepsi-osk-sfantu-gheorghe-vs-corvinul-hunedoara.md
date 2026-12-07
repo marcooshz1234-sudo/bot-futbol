@@ -1,7 +1,7 @@
 # Sepsi OSK Sfantu Gheorghe – Corvinul Hunedoara
 **Liga I** · Regular Season - 18 · 07/12/2026 16:00 (hora España) · Stadionul Sepsi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
 
 ## Cuotas Bet365
 _Actualizadas: 07/12 11:22_

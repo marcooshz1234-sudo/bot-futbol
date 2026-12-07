@@ -1,7 +1,7 @@
 # Real Sociedad – Torreense
 **Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · Anoeta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 11:24._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 12:39._
 
 ## Cuotas Bet365
 _Actualizadas: 06/12 21:28_
