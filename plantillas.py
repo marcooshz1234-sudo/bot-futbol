@@ -378,7 +378,7 @@ def texto_seguro(p, dia=""):
 
 
 # 04/12 (Marcos: «sí a todo»): el «partidazo» (estrella) se quita de Threads: mediana 388 visitas
-FUERA_ESTRELLA = True
+FUERA_ESTRELLA = False   # 07/12: vuelve (Marcos: «ponlo igual que estaba antes»)
 
 
 def texto_estrella(cp, cuota):

@@ -11,14 +11,11 @@ import plantillas as PL  # noqa: E402
 
 
 class PlanThreads(unittest.TestCase):
-    def test_tope_diario(self):
-        self.assertEqual(R.MAX_THREADS_DIA, 15)
-
-    def test_sin_formatos_flojos(self):
-        for k in T.FUERA_THREADS:
-            self.assertNotIn(k, T.ROTACION)
-            self.assertEqual(T.MAX_DIA[k], 0)
-        self.assertTrue(PL.FUERA_ESTRELLA)
+    def test_como_antes_del_4dic(self):   # 07/12 (Marcos: «en Threads, a punta pala como antes»)
+        self.assertGreaterEqual(R.MAX_THREADS_DIA, 999)
+        for k in ("ganaambos", "duelo", "lista"):
+            self.assertIn(k, T.ROTACION)
+        self.assertFalse(PL.FUERA_ESTRELLA)
 
     def test_resumen_bueno_a_threads(self):
         self.assertFalse(R.resultado_sin_cuoton({"id": "2026-12-04-balance-auto", "texto": "✅ HOY: 5 de 7 EN VERDE"}))
@@ -44,6 +41,6 @@ class CupoDeTarde(unittest.TestCase):
         from datetime import datetime
         from bot import MADRID
         horas = [h.strftime("%H:%M") for h in T.huecos("2026-12-05", datetime(2026, 12, 5, 0, 0, tzinfo=MADRID))]
-        self.assertFalse(any("01:00" <= h < "09:00" for h in horas))
+        self.assertTrue(any("01:00" <= h < "09:00" for h in horas))   # 07/12: vuelve la madrugada
         src = (Path(__file__).resolve().parent.parent / "redes.py").read_text(encoding="utf-8")
         self.assertIn('x["fecha"][11:16] >= "08:00"', src)

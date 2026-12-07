@@ -42,7 +42,7 @@ REEL_TRAS = timedelta(minutes=10)
 INSTAGRAM_SOLO_REEL = True
 FACEBOOK_ACTIVO = False   # 26/10: pausado a petición del dueño; poner True para volver a publicar
 INSTAGRAM_HISTORIAS = ("verde", "picks-manana", "datos-manana", "combi-partido", "combi-500")   # 26/10: estos también como historia
-MAX_THREADS_DIA = 15      # 04/12 (Marcos: «sí a todo»): 12-15 al día; con 30-40 cada post se veía la mitad
+MAX_THREADS_DIA = 999     # 07/12 (Marcos: «en Threads, contenido a punta pala como antes»): sin tope otra vez
 PRIORITARIOS = ("verde", "balance", "picks-manana", "datos-manana", "combi-loca", "combi-doble", "combi-partido",
                 "datos-rachas", "datos-finde")   # salen aunque se llegue al tope (los de fútbol sin apuesta, para que sean ~30 %)
 LIMITE_THREADS = 500
