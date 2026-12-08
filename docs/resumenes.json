@@ -4745,14 +4745,14 @@
   },
   "2026-12-08": {
     "dia": "2026-12-08",
-    "total": 3,
+    "total": 4,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 3,
+      "pendiente": 4,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 3
+      "sin_resolver": 4
     },
     "combis": [
       {
@@ -4772,13 +4772,19 @@
         "titulo": "⚔️ EL DUELO DE TIROS ⚔️",
         "estado": "pendiente",
         "cuota": 2.7
+      },
+      {
+        "id": "2026-12-08-loca-th-0500-tapados",
+        "titulo": "🃏 LA DE LOS TAPADOS 🃏",
+        "estado": "pendiente",
+        "cuota": 9.83
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 13
+      "total": 16
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 COMBI POR 27,75 🤑💸 · 27,75 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,70 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 3 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 COMBI POR 27,75 🤑💸 · 27,75 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,70 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 9,83 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 4 sin resolver"
   }
 }
