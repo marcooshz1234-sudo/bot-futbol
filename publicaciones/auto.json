@@ -25540,7 +25540,7 @@
   {
     "id": "2026-12-08-estrella-1635615",
     "fecha": "2026-12-08T20:25",
-    "texto": "Hoy hay partidazo: AS Roma 🆚 Sporting CP ⭐⭐\n🍿 Para darle emoción al día, con calma en el stake\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Matias Soule: 2+ tiros\n🍀 Maximiliano Araujo: 1+ tiros\n🍀 Luis Suarez: 3+ tiros\n🍀 Gianluca Mancini comete 2+ faltas\n🍀 AS Roma marca 2 o más\n\n📈 Cuota @6,46 aprox.",
+    "texto": "Hoy hay partidazo: AS Roma 🆚 Sporting CP ⭐⭐\n🍿 Para darle emoción al día, con calma en el stake\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Matias Soule: 2+ tiros\n🍀 Maximiliano Araujo: 1+ tiros\n🍀 Luis Suarez: 3+ tiros\n🍀 Gianluca Mancini comete 2+ faltas\n🍀 AS Roma marca 2 o más\n\n📈 Cuota @5,71 aprox.",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25552,10 +25552,10 @@
       "1635615|Total - Home|Over 1.5"
     ],
     "cuotas": [
-      1.28,
+      1.22,
       1.33,
       1.83,
-      1.57,
+      1.33,
       1.4
     ],
     "espera_alineacion": true,
@@ -25571,7 +25571,8 @@
     },
     "solo_redes": true,
     "cuota_total": 6.46,
-    "cuota_calculada": true
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-08T19:14"
   },
   {
     "id": "2026-12-09-ganadores-champions",
