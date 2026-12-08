@@ -6730,5 +6730,14 @@
    "instagram": "17999356890100762",
    "threads_enlace": "17957064273313179"
   }
+ },
+ "2026-12-08-lista-europa-2": {
+  "redes": {
+   "instagram_reel": null,
+   "instagram": "18158047531546265"
+  },
+  "errores_redes": {
+   "threads": "518 caracteres (máx. 500)"
+  }
  }
 }
