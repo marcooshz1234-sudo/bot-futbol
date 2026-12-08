@@ -964,6 +964,13 @@ def _primer_partido_escalera(dia):
     return min((x["fecha"] for x in act.get("picks") or []), default="")
 
 
+def a_mano(p):
+    """08/12: la recogida de las 17:12 rehízo auto.json y se llevó por delante lo puesto a mano por Claude con OK de
+    Marcos (Sabah córners, Read, Sporting, la combi de tiros y la lista de Champions): solo se conservaba lo «fijo».
+    Ahora también lo que no es de aquí: puesto por Claude/Marcos o con nota («directo» lo llevan todos: no sirve)."""
+    return bool(p.get("fijo") or p.get("origen") in ("claude", "marcos") or p.get("nota"))
+
+
 def main():
     picks = leer(DATOS / "picks.json")
     if not picks:
@@ -1017,7 +1024,7 @@ def main():
             nuevos[p["id"]] = p
     # conservar los ya publicados para que quede registro, y los fijados a mano
     for pid, p in anteriores.items():
-        if pid in publicados or (p.get("fijo") and p["fecha"] > ahora):
+        if pid in publicados or (a_mano(p) and p["fecha"] > ahora):
             nuevos.setdefault(pid, p)
 
     lista_final = sorted(nuevos.values(), key=lambda p: p["fecha"])
