@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-08",
- "generado": "2026-12-08T15:53+01:00",
+ "generado": "2026-12-08T16:26+01:00",
  "rango": [
   "2026-12-08",
   "2026-12-11"
@@ -2179,6 +2179,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/560.png"
     },
     {
+     "sel": "1635699|Player Fouls Committed|Kevin De Bruyne - 1",
+     "texto": "Kevin De Bruyne: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
+     "nota": 0.9000000000000001,
+     "equipo": "Napoli",
+     "lado": "L",
+     "partido": "Napoli–Club Brugge KV",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/492.png",
+     "logo_v": "https://media.api-sports.io/football/teams/569.png"
+    },
+    {
      "sel": "1635618|Away Player Shots|Ferran Torres - 3",
      "texto": "Ferran Torres: 3+ remates",
      "cuota": 1.53,
@@ -2207,21 +2222,6 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/529.png",
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    },
-    {
-     "sel": "1635699|Player Fouls Committed|Kevin De Bruyne - 1",
-     "texto": "Kevin De Bruyne: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
-     "nota": 0.9000000000000001,
-     "equipo": "Napoli",
-     "lado": "L",
-     "partido": "Napoli–Club Brugge KV",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/569.png"
     },
     {
      "sel": "1635696|Away Player Shots|Ridle Baku - 1",
@@ -2331,21 +2331,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/228.png"
     },
     {
-     "sel": "1635626|Player Fouls Committed|Marc Guehi - 1",
-     "texto": "Marc Guehi: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (2-2-0-1-2-1)",
-     "nota": 0.9060000000000001,
-     "equipo": "Manchester City",
-     "lado": "V",
-     "partido": "Barcelona–Manchester City",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    },
-    {
      "sel": "1635699|Player Fouls Committed|Rafa Marin - 1",
      "texto": "Rafa Marin: comete 1+ falta",
      "cuota": 1.44,
@@ -2359,6 +2344,21 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/492.png",
      "logo_v": "https://media.api-sports.io/football/teams/569.png"
+    },
+    {
+     "sel": "1635626|Player Fouls Committed|Marc Guehi - 1",
+     "texto": "Marc Guehi: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (2-2-0-1-2-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "Manchester City",
+     "lado": "V",
+     "partido": "Barcelona–Manchester City",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/529.png",
+     "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
      "sel": "1635696|Away Player Shots|Willi Orban - 1",
