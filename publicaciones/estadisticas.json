@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 17:27",
+ "actualizado": "2026-12-08 17:37",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4458,
-   "hoy": 3,
+   "seguidores": 4459,
+   "hoy": 4,
    "serie": [
     4448,
     4450,
@@ -24,7 +24,7 @@
     4462,
     4464,
     4455,
-    4458
+    4459
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5090,
- "total_hoy": 4,
+ "total": 5091,
+ "total_hoy": 5,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "17:30",
+  "hora": "18:10",
   "dia": "2026-12-08",
-  "titulo": "La de x45,61"
+  "titulo": "Os dejo la combi del villarreal – saba"
  },
  "ayer": {
   "aciertos": 1,
@@ -348,7 +348,7 @@
   },
   "2026-12-08": {
    "instagram": 59,
-   "threads": 4458,
+   "threads": 4459,
    "facebook": 1,
    "telegram": 572
   }
