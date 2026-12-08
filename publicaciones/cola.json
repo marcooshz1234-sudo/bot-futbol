@@ -6075,5 +6075,35 @@
     "rehecho_bajas": true,
     "forzar": false,
     "alineacion_ok": true
+  },
+  {
+    "id": "2026-12-08-pick-tip-3",
+    "fecha": "2026-12-08T18:42",
+    "texto": "Vamos con otro pick, familia 👇\n📊 Con datos detrás, nada de corazonadas\n\n🍀 Gana el Barcelona @1,88\n\n⚽ Barcelona – Manchester City · hoy 21:00\n\n👨‍💻 El Barça llega en racha: cinco triunfos seguidos y muy goleador en esta Champions\n👨‍💻 El City se ha atascado últimamente, con varios empates en sus partidos recientes\n👨‍💻 Históricamente al Barça se le han dado bien los cruces europeos contra el City",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-08-pick-tip-4",
+    "fecha": "2026-12-08T18:42",
+    "texto": "Vamos con otro pick, familia 👇\n📈 De las que hemos estudiado bien\n\n🍀 Crear apuesta: PSG o empate y gol en la 1ª parte @1,57\n\n⚽ Aston Villa – PSG · hoy 21:00\n\n👨‍💻 El PSG llega como favorito en las cuotas y con mejor forma reciente que el Villa\n👨‍💻 Cubrir el empate da margen en un campo complicado como Villa Park\n👨‍💻 Dos equipos con pegada: que haya al menos un gol antes del descanso es lo habitual\n\n🧠 Stake 3/10",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   }
 ]

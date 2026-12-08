@@ -9226,5 +9226,44 @@
    "prob_pinnacle": 0.839,
    "valor_pinnacle": 0.56
   }
+ },
+ {
+  "tipster": "TipsAnalistas",
+  "fuente": "Tipsanalistas/37217",
+  "dia": "2026-12-08",
+  "hora": "21:00",
+  "local": "Barcelona",
+  "visitante": "Manchester City",
+  "texto": "Gana el Barcelona",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.88,
+  "stake": null,
+  "argumento": [
+   "El Barça llega en racha: cinco triunfos seguidos y muy goleador en esta Champions",
+   "El City se ha atascado últimamente, con varios empates en sus partidos recientes",
+   "Históricamente al Barça se le han dado bien los cruces europeos contra el City"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/101970",
+  "dia": "2026-12-08",
+  "hora": "21:00",
+  "local": "Aston Villa",
+  "visitante": "PSG",
+  "texto": "Crear apuesta: PSG o empate y gol en la 1ª parte",
+  "mercado": "Crear apuesta",
+  "opcion": "Empate o PSG + Más de 0.5 goles 1ª mitad",
+  "cuota": 1.57,
+  "stake": 3,
+  "combinada": true,
+  "argumento": [
+   "El PSG llega como favorito en las cuotas y con mejor forma reciente que el Villa",
+   "Cubrir el empate da margen en un campo complicado como Villa Park",
+   "Dos equipos con pegada: que haya al menos un gol antes del descanso es lo habitual"
+  ],
+  "argumento_propio": true
  }
 ]
