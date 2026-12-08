@@ -9335,5 +9335,25 @@
    "prob_pinnacle": 0.329,
    "valor_pinnacle": -0.375
   }
+ },
+ {
+  "tipster": "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️",
+  "fuente": "-1002181392017/15794",
+  "dia": "2026-12-08",
+  "local": "AS Roma",
+  "visitante": "Sporting CP",
+  "partido_id": 1635615,
+  "texto": "Gana el AS Roma",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.52,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 1.53,
+   "prob_cuota": 0.658
+  }
  }
 ]

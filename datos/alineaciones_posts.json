@@ -502,295 +502,6 @@
   "mis|2026-11-05-marcos-crear-goles-120|1636250|Home Player Shots On Target Total|Camilo Duran - 1"
  ],
  "alineaciones": {
-  "1550217": {
-   "hora": "2026-12-06T20:15:54.010075+01:00",
-   "xi": [
-    "M. Maignan",
-    "F. Tomori",
-    "K. De Winter",
-    "S. Bocoum",
-    "Diego Moreira",
-    "Y. Musah",
-    "L. Modrić",
-    "D. Bartesaghi",
-    "A. Rabiot",
-    "C. Pulišić",
-    "Gonçalo Ramos",
-    "G. Daffara",
-    "Diego Carlos",
-    "M. Troilo",
-    "A. N&apos;Diaye",
-    "E. Del Prato",
-    "C. Ordoñez",
-    "H. Nicolussi",
-    "M. Keita",
-    "E. Valeri",
-    "N. Elphege",
-    "S. Lontani"
-   ],
-   "banquillo": [
-    "L. Torriani",
-    "F. Terracciano",
-    "M. Pittarella",
-    "S. Pavlović",
-    "L. Ossola",
-    "A. Jashari",
-    "O. Hutchinson",
-    "P. Estupiñán",
-    "C. Comotto",
-    "A. Cissè",
-    "F. Camarda",
-    "F. Carboni",
-    "E. Touré",
-    "E. Corvi",
-    "B. Cremaschi",
-    "Ousmane Diallo",
-    "D. Drobnic",
-    "M. Frigan",
-    "S. Ghidotti",
-    "Abdou Konate",
-    "D. Romero",
-    "V. Sierro",
-    "Adrián Bernabé",
-    "P. Almqvist",
-    "G. Fabbian"
-   ],
-   "equipos": {
-    "489": [
-     {
-      "n": "M. Maignan",
-      "pos": "G"
-     },
-     {
-      "n": "F. Tomori",
-      "pos": "D"
-     },
-     {
-      "n": "K. De Winter",
-      "pos": "D"
-     },
-     {
-      "n": "S. Bocoum",
-      "pos": "D"
-     },
-     {
-      "n": "Diego Moreira",
-      "pos": "M"
-     },
-     {
-      "n": "Y. Musah",
-      "pos": "M"
-     },
-     {
-      "n": "L. Modrić",
-      "pos": "M"
-     },
-     {
-      "n": "D. Bartesaghi",
-      "pos": "M"
-     },
-     {
-      "n": "A. Rabiot",
-      "pos": "M"
-     },
-     {
-      "n": "C. Pulišić",
-      "pos": "M"
-     },
-     {
-      "n": "Gonçalo Ramos",
-      "pos": "F"
-     }
-    ],
-    "523": [
-     {
-      "n": "G. Daffara",
-      "pos": "G"
-     },
-     {
-      "n": "Diego Carlos",
-      "pos": "D"
-     },
-     {
-      "n": "M. Troilo",
-      "pos": "D"
-     },
-     {
-      "n": "A. N&apos;Diaye",
-      "pos": "D"
-     },
-     {
-      "n": "E. Del Prato",
-      "pos": "M"
-     },
-     {
-      "n": "C. Ordoñez",
-      "pos": "M"
-     },
-     {
-      "n": "H. Nicolussi",
-      "pos": "M"
-     },
-     {
-      "n": "M. Keita",
-      "pos": "M"
-     },
-     {
-      "n": "E. Valeri",
-      "pos": "M"
-     },
-     {
-      "n": "N. Elphege",
-      "pos": "F"
-     },
-     {
-      "n": "S. Lontani",
-      "pos": "F"
-     }
-    ]
-   }
-  },
-  "1552839": {
-   "hora": "2026-12-06T20:15:54.010075+01:00",
-   "xi": [
-    "J. de Lange",
-    "T. Weah",
-    "C. Egan-Riley",
-    "N. Aguerd",
-    "U. Garcia",
-    "T. Nnadi",
-    "P. Højbjerg",
-    "A. Harit",
-    "H. Abdelli",
-    "Igor Paixão",
-    "A. Gouiri",
-    "Y. Diouf",
-    "A. Seidu",
-    "Y. Ndayishimiye",
-    "Mohamed Abdelmonem",
-    "J. Clauss",
-    "H. Boudaoui",
-    "A. Witsel",
-    "N. Nkounkou",
-    "G. Hein",
-    "M. Amoura",
-    "E. Wahi"
-   ],
-   "banquillo": [
-    "T. Vermot",
-    "K. Abdallah",
-    "K. Bezahaf",
-    "A. Gomes",
-    "Nouhoum Kamissoko",
-    "G. Kondogbia",
-    "B. Meité",
-    "U. Lamare El Kadmiri",
-    "N. Maupay",
-    "A. Camara",
-    "D. Coulibaly",
-    "A. Abdi",
-    "I. Jansson",
-    "H. Koutoune",
-    "X. Mandza Tsiendi",
-    "N. Ngoumou",
-    "T. Boulhendi",
-    "M. Sanson"
-   ],
-   "equipos": {
-    "81": [
-     {
-      "n": "J. de Lange",
-      "pos": "G"
-     },
-     {
-      "n": "T. Weah",
-      "pos": "D"
-     },
-     {
-      "n": "C. Egan-Riley",
-      "pos": "D"
-     },
-     {
-      "n": "N. Aguerd",
-      "pos": "D"
-     },
-     {
-      "n": "U. Garcia",
-      "pos": "D"
-     },
-     {
-      "n": "T. Nnadi",
-      "pos": "M"
-     },
-     {
-      "n": "P. Højbjerg",
-      "pos": "M"
-     },
-     {
-      "n": "A. Harit",
-      "pos": "M"
-     },
-     {
-      "n": "H. Abdelli",
-      "pos": "M"
-     },
-     {
-      "n": "Igor Paixão",
-      "pos": "M"
-     },
-     {
-      "n": "A. Gouiri",
-      "pos": "F"
-     }
-    ],
-    "84": [
-     {
-      "n": "Y. Diouf",
-      "pos": "G"
-     },
-     {
-      "n": "A. Seidu",
-      "pos": "D"
-     },
-     {
-      "n": "Y. Ndayishimiye",
-      "pos": "D"
-     },
-     {
-      "n": "Mohamed Abdelmonem",
-      "pos": "D"
-     },
-     {
-      "n": "J. Clauss",
-      "pos": "M"
-     },
-     {
-      "n": "H. Boudaoui",
-      "pos": "M"
-     },
-     {
-      "n": "A. Witsel",
-      "pos": "M"
-     },
-     {
-      "n": "N. Nkounkou",
-      "pos": "M"
-     },
-     {
-      "n": "G. Hein",
-      "pos": "M"
-     },
-     {
-      "n": "M. Amoura",
-      "pos": "M"
-     },
-     {
-      "n": "E. Wahi",
-      "pos": "F"
-     }
-    ]
-   }
-  },
   "1570475": {
    "hora": "2026-12-06T20:44:22.799411+01:00",
    "xi": [
@@ -2267,43 +1978,43 @@
    }
   },
   "1635618": {
-   "hora": "2026-12-08T20:08:41.546473+01:00",
+   "hora": "2026-12-08T20:19:43.670603+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1635699": {
-   "hora": "2026-12-08T20:08:41.546473+01:00",
+   "hora": "2026-12-08T20:19:43.670603+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1635626": {
-   "hora": "2026-12-08T20:08:41.546473+01:00",
+   "hora": "2026-12-08T20:19:43.670603+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1635633": {
-   "hora": "2026-12-08T20:08:41.546473+01:00",
+   "hora": "2026-12-08T20:19:43.670603+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1635696": {
-   "hora": "2026-12-08T20:08:41.546473+01:00",
+   "hora": "2026-12-08T20:19:43.670603+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1635615": {
-   "hora": "2026-12-08T20:08:41.546473+01:00",
+   "hora": "2026-12-08T20:19:43.670603+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1635608": {
-   "hora": "2026-12-08T20:08:41.546473+01:00",
+   "hora": "2026-12-08T20:19:43.670603+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}

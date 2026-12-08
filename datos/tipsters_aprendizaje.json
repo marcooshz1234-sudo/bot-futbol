@@ -116,7 +116,7 @@
    "prob_cuota": 2.178
   },
   "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️": {
-   "n": 10,
+   "n": 11,
    "verdes": 5,
    "rojos": 0,
    "nulos": 0,
@@ -247,7 +247,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 54,
+   "n": 55,
    "verdes": 33,
    "rojos": 13,
    "nulos": 0,
@@ -2058,11 +2058,18 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "AS Roma": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 210,
+   "n": 211,
    "verdes": 86,
    "rojos": 34,
    "nulos": 0,
@@ -2136,7 +2143,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 123,
+   "n": 124,
    "verdes": 44,
    "rojos": 24,
    "nulos": 0,
@@ -2208,7 +2215,7 @@
    "prob_cuota": 10.215
   },
   "UEFA Champions League": {
-   "n": 33,
+   "n": 34,
    "verdes": 7,
    "rojos": 4,
    "nulos": 0,
@@ -2343,7 +2350,7 @@
    "prob_cuota": 34.24
   },
   "local": {
-   "n": 85,
+   "n": 86,
    "verdes": 48,
    "rojos": 24,
    "nulos": 0,
@@ -2363,7 +2370,7 @@
  },
  "por_que": {
   "—": {
-   "n": 272,
+   "n": 273,
    "verdes": 76,
    "rojos": 47,
    "nulos": 0,
@@ -2437,7 +2444,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 336,
+   "n": 337,
    "verdes": 116,
    "rojos": 56,
    "nulos": 0,
