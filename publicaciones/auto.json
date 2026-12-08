@@ -25353,11 +25353,11 @@
     ],
     "cuotas": [
       1.5,
-      1.5,
-      1.5,
+      1.53,
+      1.53,
       1.67,
-      1.73,
-      1.8
+      1.8,
+      1.83
     ],
     "solo_redes": true,
     "origen": "threads_locas",
@@ -25377,7 +25377,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-08T17:19"
+    "cuotas_revisadas": "2026-12-08T17:57"
   },
   {
     "id": "2026-12-08-loca-th-1900-tapados",
