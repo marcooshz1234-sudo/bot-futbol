@@ -25171,12 +25171,13 @@
       1.25,
       1.4,
       1.4,
-      1.62,
+      1.53,
       1.28,
       1.44,
       2.0
     ],
-    "solo_redes": true
+    "solo_redes": true,
+    "cuotas_revisadas": "2026-12-08T13:33"
   },
   {
     "id": "2026-12-08-pick-seguro-6",
