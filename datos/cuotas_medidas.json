@@ -9699,5 +9699,81 @@
     1.0
    ]
   ]
+ },
+ {
+  "id": "2026-12-09-loca-th-0200-duelo",
+  "fecha": "2026-12-09T02:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1635610|Home Player Shots|Noni Madueke - 2",
+   "1635610|Away Player Shots|Vinicius Jr. - 2"
+  ],
+  "cuotas": [
+   1.4,
+   1.53
+  ],
+  "real": 2.18,
+  "multiplicando": 2.142,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-09-loca-th-0800-tiros",
+  "fecha": "2026-12-09T08:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1635610|Away Player Shots|Federico Valverde - 1",
+   "1635610|Away Player Shots|Vinicius Jr. - 2",
+   "1635610|Home Player Shots|Noni Madueke - 2"
+  ],
+  "cuotas": [
+   1.5,
+   1.53,
+   1.4
+  ],
+  "real": 3.24,
+  "multiplicando": 3.213,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-09-loca-th-1000-duelo",
+  "fecha": "2026-12-09T10:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1635650|Home Player Shots|Felix Nmecha - 2",
+   "1635650|Away Player Shots|Marcus Thuram - 3"
+  ],
+  "cuotas": [
+   1.44,
+   1.44
+  ],
+  "real": 2.11,
+  "multiplicando": 2.074,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
  }
 ]
