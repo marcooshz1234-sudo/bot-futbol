@@ -11973,21 +11973,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16740",
-   "fecha": "2026-11-30T23:31",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-30T23:39",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16740.jpg"
-  },
-  {
-   "id": "-1001393609245/16741",
-   "fecha": "2026-11-30T23:32",
-   "texto": "ÚLTIMOS SABONIS VS NO ☝️☝️☝️",
-   "foto": false,
-   "visto": "2026-11-30T23:39"
-  },
-  {
    "id": "-1001393609245/16742",
    "fecha": "2026-11-30T23:33",
    "texto": "",
@@ -13454,6 +13439,21 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-08T00:11"
+  },
+  {
+   "id": "-1001393609245/16951",
+   "fecha": "2026-12-08T04:01",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T04:09",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16951.jpg"
+  },
+  {
+   "id": "-1001393609245/16950",
+   "fecha": "2026-12-08T04:01",
+   "texto": "✅",
+   "foto": false,
+   "visto": "2026-12-08T04:09"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
