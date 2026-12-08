@@ -24870,7 +24870,7 @@
       "1635633|Away Player Shots|Emmanuel Ayaosi - 2"
     ],
     "cuotas": [
-      1.62,
+      1.44,
       2.25
     ],
     "solo_en": [
@@ -24882,7 +24882,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-08T08:31"
   },
   {
     "id": "2026-12-08-loca-th-1030-x100",
