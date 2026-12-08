@@ -79,21 +79,9 @@
    "post": "2026-12-08-cuotaza-1635696-edc3d9-200"
   }
  },
- "top": [
-  {
-   "local": "FC Andorra",
-   "visitante": "Mallorca",
-   "inicio": "2026-12-09T21:00",
-   "texto": "Ambos marcan en FC Andorra–Mallorca",
-   "cuota": 1.8,
-   "justa": 1.83,
-   "ev": -0.018,
-   "fuente": "las otras casas",
-   "edad_h": 7.9
-  }
- ],
+ "top": [],
  "ultima": {
-  "hora": "2026-12-09T00:05",
+  "hora": "2026-12-09T00:25",
   "revisadas": 0,
   "mejor": null
  },
