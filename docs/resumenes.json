@@ -4602,11 +4602,11 @@
     "total": 21,
     "cuentas": {
       "verde": 6,
-      "rojo": 13,
+      "rojo": 14,
       "pendiente": 1,
-      "sin_datos": 1,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 2
+      "sin_resolver": 1
     },
     "combis": [
       {
@@ -4726,7 +4726,7 @@
       {
         "id": "2026-12-08-loca-th-noche-2130-x100",
         "titulo": "🧨 COMBI POR 54,54 🧨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 54.54
       },
       {
@@ -4741,18 +4741,18 @@
       "rojo": 13,
       "total": 44
     },
-    "texto": "📊 BALANCE DEL LUNES: 6 DE 19 EN VERDE 📊\n\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n⏳ 💰🚀 LA CENTENARIA x118 💰🚀 · pendiente\n❌ 🧨 LA DE x47,64 🧨 · 47,64\n✅ 🪜 Reto escalera · Día 2/7\n❌ ⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡ · 3,89\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 13,35\n✅ Más de 2,5 goles · 1,73\n❌ 💶 RETO: DE 1€ A 49,66€ 💶 · 49,66\n✅ Otro que nos gusta 🔥 · 1,53\n❌ 🧨 LA CENTENARIA x45,62 🧨 · 45,62\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n✅ ⚡ COMBI ALVERCA – MOREIRENSE ⚡ · 4,31\n✅ 💥 COMBI ALVERCA – MOREIRENSE 💥 · 4,35\n✅ Málaga más de 2,5 córners · 1,62\n❌ 🤑💸 LA CENTENARIA x99,47 🤑💸 · 99,47\n❌ 🎰 LA DE x49,87 🎰 · 49,87\n❌ 🎰 LA DE x20,53 🎰 · 20,53\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 11,29\n❌ 💶 RETO: DE 1€ A 906€ 💶\n❔ 🧨 COMBI POR 54,54 🧨 · 54,54 · faltan datos\n❌ 🚩 CÓRNERS DE MAÑANA 🚩\n\n✅ 6 acertadas · ❌ 13 falladas · ⏳ 2 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 6 DE 20 EN VERDE 📊\n\n❌ 🏆 PARTIDOS DE HOY - GANADORES\n⏳ 💰🚀 LA CENTENARIA x118 💰🚀 · pendiente\n❌ 🧨 LA DE x47,64 🧨 · 47,64\n✅ 🪜 Reto escalera · Día 2/7\n❌ ⚡ COMBI SEPSI OSK SFANTU GHEORGHE – CORVINUL HUNEDOARA ⚡ · 3,89\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 13,35\n✅ Más de 2,5 goles · 1,73\n❌ 💶 RETO: DE 1€ A 49,66€ 💶 · 49,66\n✅ Otro que nos gusta 🔥 · 1,53\n❌ 🧨 LA CENTENARIA x45,62 🧨 · 45,62\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n✅ ⚡ COMBI ALVERCA – MOREIRENSE ⚡ · 4,31\n✅ 💥 COMBI ALVERCA – MOREIRENSE 💥 · 4,35\n✅ Málaga más de 2,5 córners · 1,62\n❌ 🤑💸 LA CENTENARIA x99,47 🤑💸 · 99,47\n❌ 🎰 LA DE x49,87 🎰 · 49,87\n❌ 🎰 LA DE x20,53 🎰 · 20,53\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 11,29\n❌ 💶 RETO: DE 1€ A 906€ 💶\n❌ 🧨 COMBI POR 54,54 🧨 · 54,54\n❌ 🚩 CÓRNERS DE MAÑANA 🚩\n\n✅ 6 acertadas · ❌ 14 falladas · ⏳ 1 sin resolver"
   },
   "2026-12-08": {
     "dia": "2026-12-08",
     "total": 29,
     "cuentas": {
       "verde": 0,
-      "rojo": 3,
-      "pendiente": 4,
-      "sin_datos": 22,
+      "rojo": 19,
+      "pendiente": 3,
+      "sin_datos": 7,
       "no_jugo": 0,
-      "sin_resolver": 26
+      "sin_resolver": 10
     },
     "combis": [
       {
@@ -4770,7 +4770,7 @@
       {
         "id": "2026-12-08-loca-th-0200-duelo",
         "titulo": "⚔️ EL DUELO DE TIROS ⚔️",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 2.7
       },
       {
@@ -4782,31 +4782,31 @@
       {
         "id": "2026-12-08-loca-th-0600-x500",
         "titulo": "🧨 LA LOCURA DE x60,26 🧨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 60.26
       },
       {
         "id": "2026-12-08-loca-th-0800-reto",
         "titulo": "💶 RETO: DE 1€ A 435€ 💶",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-08-ganadores-champions",
         "titulo": "🏆 MARTES | CHAMPIONS LEAGUE - GANADORES ⚽",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-08-loca-th-0930-tiros",
         "titulo": "🎯 COMBI DE TIROS · BARCELONA vs MANCHESTER CITY 🎯",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 5.09
       },
       {
         "id": "2026-12-08-loca-th-1000-duelo",
         "titulo": "🥊 EL DUELO DE TIROS 🥊",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 3.71
       },
       {
@@ -4818,13 +4818,13 @@
       {
         "id": "2026-12-08-loca-th-1130-x50",
         "titulo": "🤑 COMBI x47,87 🤑",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 47.87
       },
       {
         "id": "2026-12-08-escalera",
         "titulo": "🪜 Reto escalera · Día 3/7",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -4836,25 +4836,25 @@
       {
         "id": "2026-12-08-loca-th-1230-x500",
         "titulo": "🧨 LA LOCURA DE x295 🧨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-08-loca-th-1300-x1000",
         "titulo": "🎰 LA MILLONARIA x471 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-08-pick-seguro-4",
         "titulo": "Más de 1,5 goles en la 2ª parte",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 1.5
       },
       {
         "id": "2026-12-08-combi-tres",
         "titulo": "Vamos con la combi del martes familia 🔥",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -4866,7 +4866,7 @@
       {
         "id": "2026-12-08-loca-th-1530-x100",
         "titulo": "🎰 COMBI POR 25,51 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 25.51
       },
       {
@@ -4878,19 +4878,19 @@
       {
         "id": "2026-12-08-loca-th-1700-escudos",
         "titulo": "⚡ COMBI BARCELONA – MANCHESTER CITY ⚡",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 7.81
       },
       {
         "id": "2026-12-08-loca-th-1730-x50",
         "titulo": "💰🚀 LA DE x45,61 💰🚀",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 45.61
       },
       {
         "id": "2026-12-08-loca-th-1930-x500",
         "titulo": "🤑💸 COMBI x112 🤑💸",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -4908,7 +4908,7 @@
       {
         "id": "2026-12-08-combi-partido-1635608",
         "titulo": "Combi de 5 picks",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -4931,10 +4931,10 @@
       }
     ],
     "picks": {
-      "verde": 14,
-      "rojo": 2,
+      "verde": 26,
+      "rojo": 19,
       "total": 76
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 3 EN VERDE 📊\n\n❔ 🤑💸 COMBI POR 27,75 🤑💸 · 27,75 · faltan datos\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❔ ⚔️ EL DUELO DE TIROS ⚔️ · 2,70 · faltan datos\n❔ 🃏 LA DE LOS TAPADOS 🃏 · 9,83 · faltan datos\n❔ 🧨 LA LOCURA DE x60,26 🧨 · 60,26 · faltan datos\n❔ 💶 RETO: DE 1€ A 435€ 💶 · faltan datos\n❔ 🏆 MARTES | CHAMPIONS LEAGUE - GANADORES ⚽ · faltan datos\n❔ 🎯 COMBI DE TIROS · BARCELONA vs MANCHESTER CITY 🎯 · 5,09 · faltan datos\n❔ 🥊 EL DUELO DE TIROS 🥊 · 3,71 · faltan datos\n❔ 🤑 COMBI POR 37,18 🤑 · 37,18 · faltan datos\n❔ 🤑 COMBI x47,87 🤑 · 47,87 · faltan datos\n❔ 🪜 Reto escalera · Día 3/7 · faltan datos\n❌ 🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (1/2)\n❔ 🧨 LA LOCURA DE x295 🧨 · faltan datos\n❔ 🎰 LA MILLONARIA x471 🎰 · faltan datos\n❔ Más de 1,5 goles en la 2ª parte · 1,50 · faltan datos\n❔ Vamos con la combi del martes familia 🔥 · faltan datos\n❌ 🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (2/2)\n❔ 🎰 COMBI POR 25,51 🎰 · 25,51 · faltan datos\n⏳ Más de 3,5 goles en Barcelona–Manchester City · 1,80 · pendiente\n❔ ⚡ COMBI BARCELONA – MANCHESTER CITY ⚡ · 7,81 · faltan datos\n❔ 💰🚀 LA DE x45,61 💰🚀 · 45,61 · faltan datos\n❔ 🤑💸 COMBI x112 🤑💸 · faltan datos\n❔ Otro de Champions, familia 👇 · 1,44 · faltan datos\n❔ 🎯 COMBI DE TIROS DE CHAMPIONS 🎯 · 2,14 · faltan datos\n⏳ Combi de 5 picks · pendiente\n⏳ Hoy hay partidazo: AS Roma 🆚 Sporting CP ⭐⭐ · pendiente\n❔ Hoy hay partidazo: Napoli 🆚 Club Brugge KV ⭐⭐ · faltan datos\n⏳ 🚩 CÓRNERS DE MAÑANA 🚩 · pendiente\n\n✅ 0 acertadas · ❌ 3 falladas · ⏳ 26 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 19 EN VERDE 📊\n\n❔ 🤑💸 COMBI POR 27,75 🤑💸 · 27,75 · faltan datos\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚔️ EL DUELO DE TIROS ⚔️ · 2,70\n❔ 🃏 LA DE LOS TAPADOS 🃏 · 9,83 · faltan datos\n❌ 🧨 LA LOCURA DE x60,26 🧨 · 60,26\n❌ 💶 RETO: DE 1€ A 435€ 💶\n❌ 🏆 MARTES | CHAMPIONS LEAGUE - GANADORES ⚽\n❌ 🎯 COMBI DE TIROS · BARCELONA vs MANCHESTER CITY 🎯 · 5,09\n❌ 🥊 EL DUELO DE TIROS 🥊 · 3,71\n❔ 🤑 COMBI POR 37,18 🤑 · 37,18 · faltan datos\n❌ 🤑 COMBI x47,87 🤑 · 47,87\n❌ 🪜 Reto escalera · Día 3/7\n❌ 🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (1/2)\n❌ 🧨 LA LOCURA DE x295 🧨\n❌ 🎰 LA MILLONARIA x471 🎰\n❌ Más de 1,5 goles en la 2ª parte · 1,50\n❌ Vamos con la combi del martes familia 🔥\n❌ 🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (2/2)\n❌ 🎰 COMBI POR 25,51 🎰 · 25,51\n⏳ Más de 3,5 goles en Barcelona–Manchester City · 1,80 · pendiente\n❌ ⚡ COMBI BARCELONA – MANCHESTER CITY ⚡ · 7,81\n❌ 💰🚀 LA DE x45,61 💰🚀 · 45,61\n❌ 🤑💸 COMBI x112 🤑💸\n❔ Otro de Champions, familia 👇 · 1,44 · faltan datos\n❔ 🎯 COMBI DE TIROS DE CHAMPIONS 🎯 · 2,14 · faltan datos\n❔ Combi de 5 picks · faltan datos\n⏳ Hoy hay partidazo: AS Roma 🆚 Sporting CP ⭐⭐ · pendiente\n❔ Hoy hay partidazo: Napoli 🆚 Club Brugge KV ⭐⭐ · faltan datos\n⏳ 🚩 CÓRNERS DE MAÑANA 🚩 · pendiente\n\n✅ 0 acertadas · ❌ 19 falladas · ⏳ 10 sin resolver"
   }
 }

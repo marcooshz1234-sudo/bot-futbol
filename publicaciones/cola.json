@@ -6299,5 +6299,17 @@
       "threads": "ya-publicado",
       "instagram": "ya-publicado"
     }
+  },
+  {
+    "id": "2026-12-08-rojo-auto-2026-12-08-pick-seguro-4",
+    "fecha": "2026-12-08T23:09",
+    "texto": "Hoy no ha podido ser ❌\n\n❌ Más de 1,5 goles en la 2ª parte del Manchester United–RB Leipzig (Manchester United – RB Leipzig 1–1)\n\nAquí se marcan también los fallos. Mañana volvemos con todo 💪",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "rojo",
+    "rojo_de": "2026-12-08-pick-seguro-4",
+    "requiere_ok": true,
+    "sin_instagram": true
   }
 ]
