@@ -559,6 +559,14 @@ def tiros_partido(partidos, semilla, usados):
     """Combi de solo tiros/faltas de jugadores de un partido (3-5 jugadores habituales)."""
     for pt in sorted(partidos, key=lambda pt: -sum(1 for p in pt["patas"] if p["familia"] == "jugador")):
         js = [p for p in pt["patas"] if p["familia"] == "jugador" and libre(pt["fid"], p["mercado"], p["opcion"], usados)]
+        # 08/12: «Tresoldi 3+ tiros» y «Tresoldi 4+ tiros» en la misma combi: un jugador, una pata (la de línea más baja)
+        vistos, unicos = set(), []
+        for p in sorted(js, key=lambda p: p["cuota"]):
+            j = re.sub(r"\s*-\s*\d+\s*$", "", str(p.get("opcion") or "")).strip().lower()
+            if j not in vistos:
+                vistos.add(j)
+                unicos.append(p)
+        js = [p for p in js if p in unicos]
         if len(js) < 3:
             continue
         js = js[:5]
