@@ -24713,7 +24713,7 @@
     ],
     "cuotas": [
       2.25,
-      2.38,
+      2.25,
       2.62,
       2.1,
       1.91,
@@ -24731,7 +24731,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": true,
-    "cuotas_revisadas": "2026-12-08T07:07"
+    "cuotas_revisadas": "2026-12-08T07:50"
   },
   {
     "id": "2026-12-08-ganadores-champions",
