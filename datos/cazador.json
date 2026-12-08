@@ -89,7 +89,7 @@
    "justa": 1.49,
    "ev": 0.339,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Aston Villa",
@@ -100,7 +100,7 @@
    "justa": 1.86,
    "ev": 0.024,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "AEK Athens FC",
@@ -111,7 +111,7 @@
    "justa": 1.49,
    "ev": 0.007,
    "fuente": "Pinnacle",
-   "edad_h": 4.5
+   "edad_h": 0.0
   },
   {
    "local": "Barcelona",
@@ -122,18 +122,7 @@
    "justa": 1.82,
    "ev": 0.003,
    "fuente": "Pinnacle",
-   "edad_h": 4.5
-  },
-  {
-   "local": "Bayern München",
-   "visitante": "Slavia Praha",
-   "inicio": "2026-12-08T21:00",
-   "texto": "Ambos marcan en Bayern München–Slavia Praha",
-   "cuota": 1.75,
-   "justa": 1.75,
-   "ev": 0.0,
-   "fuente": "las otras casas",
-   "edad_h": 4.5
+   "edad_h": 0.0
   },
   {
    "local": "Atletico Madrid W",
@@ -144,33 +133,22 @@
    "justa": 1.83,
    "ev": -0.001,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
-   "local": "Napoli",
-   "visitante": "Club Brugge KV",
-   "inicio": "2026-12-08T21:00",
-   "texto": "Más de 1,5 goles en la 2ª parte del Napoli–Club Brugge KV",
+   "local": "Viking",
+   "visitante": "Feyenoord",
+   "inicio": "2026-12-08T18:45",
+   "texto": "Viking marca 2 o más",
    "cuota": 1.62,
-   "justa": 1.62,
-   "ev": -0.003,
-   "fuente": "las otras casas",
-   "edad_h": 4.5
-  },
-  {
-   "local": "Bayern München",
-   "visitante": "Slavia Praha",
-   "inicio": "2026-12-08T21:00",
-   "texto": "Slavia Praha marca",
-   "cuota": 1.67,
-   "justa": 1.68,
-   "ev": -0.004,
-   "fuente": "las otras casas",
-   "edad_h": 4.5
+   "justa": 1.64,
+   "ev": -0.013,
+   "fuente": "Pinnacle",
+   "edad_h": 0.4
   }
  ],
  "ultima": {
-  "hora": "2026-12-08T13:47",
+  "hora": "2026-12-08T14:09",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1635696,
@@ -184,7 +162,7 @@
    "justa": 1.49,
    "ev": 0.339,
    "fuente": "Pinnacle",
-   "edad_h": 0.0,
+   "edad_h": 0.4,
    "texto": "Gana el Manchester United"
   }
  },
