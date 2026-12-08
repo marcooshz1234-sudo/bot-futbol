@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08 01:39",
+ "generado": "2026-12-08 02:57",
  "picks_usados": 771,
  "aciertos": 475,
  "prometido_medio": 0.707,
@@ -849,10 +849,10 @@
    "cuota_implicita": 0.588
   },
   "Corners 1x2|Away": {
-   "ajuste": 0.0138,
-   "n": 20,
+   "ajuste": 0.0237,
+   "n": 19,
    "aciertos": 11,
-   "cuota_implicita": 0.506
+   "cuota_implicita": 0.521
   },
   "Double Chance|Home/Draw": {
    "ajuste": 0.0474,
@@ -921,10 +921,10 @@
    "cuota_implicita": 0.556
   },
   "Corners Over Under|Over": {
-   "ajuste": -0.1292,
-   "n": 61,
+   "ajuste": -0.1228,
+   "n": 60,
    "aciertos": 25,
-   "cuota_implicita": 0.553
+   "cuota_implicita": 0.555
   },
   "Goals Over/Under First Half|Over 0.5": {
    "ajuste": -0.0637,
@@ -1065,10 +1065,10 @@
    "cuota_implicita": 0.45
   },
   "Anytime Goal Scorer": {
-   "ajuste": -0.0866,
-   "n": 53,
-   "aciertos": 18,
-   "cuota_implicita": 0.453
+   "ajuste": -0.1005,
+   "n": 52,
+   "aciertos": 17,
+   "cuota_implicita": 0.455
   },
   "Total - Home|Over 2.5": {
    "ajuste": 0.0394,
@@ -7031,11 +7031,6 @@
   },
   "equipo|Moreirense|Total|Over 0.5": {
    "ajuste": 0.038,
-   "n": 1,
-   "aciertos": 1
-  },
-  "jugador|Dawda Camara|goles": {
-   "ajuste": 0.0715,
    "n": 1,
    "aciertos": 1
   },

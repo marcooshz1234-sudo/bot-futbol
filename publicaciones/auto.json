@@ -24583,42 +24583,6 @@
     "cuotas_revisadas": "2026-12-08T00:35"
   },
   {
-    "id": "2026-12-08-loca-th-0300-x50",
-    "fecha": "2026-12-08T03:00",
-    "texto": "🤑 COMBI x37,81 🤑\n\n🇬🇷 AEK ATHENS FC – GALATASARAY · 21:00\n✅ Galatasaray o empate\n\n🇮🇹 AS ROMA – SPORTING · 21:00\n✅ +1,5 goles en la 2ª parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ASTON VILLA – PSG · 21:00\n✅ PSG +4,5 córners\n✅ PSG marca 2+\n\n🇩🇪 BAYERN MÜNCHEN – SLAVIA PRAHA · 21:00\n✅ Tom Bischof: 2+ tiros\n✅ Slavia Praha marca\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – RB LEIPZIG · 21:00\n✅ +1,5 goles en la 2ª parte\n✅ RB Leipzig marca 2+\n\n💰 CUOTA 37,81 aprox. · 10€ → 378€\n👇 ¿Cuál quitaríais? 👇",
-    "sel": [
-      "1635608|Double Chance|Draw/Away",
-      "1635615|Goals Over/Under - Second Half|Over 1.5",
-      "1635618|Away Corners Over/Under|Over 4.5",
-      "1635618|Total - Away|Over 1.5",
-      "1635633|Home Player Shots|Tom Bischof - 2",
-      "1635633|Total - Away|Over 0.5",
-      "1635696|Goals Over/Under - Second Half|Over 1.5",
-      "1635696|Total - Away|Over 1.5"
-    ],
-    "cuotas": [
-      1.5,
-      1.62,
-      1.62,
-      1.57,
-      1.44,
-      1.67,
-      1.5,
-      1.83
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 37.81,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true,
-    "cuotas_revisadas": "2026-12-08T01:32"
-  },
-  {
     "id": "2026-12-08-loca-th-0500-tapados",
     "fecha": "2026-12-08T05:00",
     "texto": "🃏 LA DE LOS TAPADOS 🃏\n\nHoy vamos con los que nadie ve 👀\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. UNITED – RB LEIPZIG · 21:00\n✅ RB Leipzig o empate @1,83\n\n🇮🇹 NAPOLI – CLUB BRUGGE KV · 21:00\n✅ Club Brugge KV o empate @2,05\n\n🇮🇹 AS ROMA – SPORTING · 21:00\n✅ Sporting o empate @2,62\n\n💰 CUOTA 9,83 · 10€ → 98,30€\n\n🤫 Si sale esta, nos retiramos 🤫",
@@ -25924,7 +25888,7 @@
   {
     "id": "2026-12-10-lista-europa-1",
     "fecha": "2026-12-10T12:00",
-    "texto": "🏆⚽ COPAS EUROPEAS · 11 PICKS PARA HOY 🍀 (1/2)\n🎲 De las locas: stake bajito 🤏\n\n🇰🇿 Kairat Almaty marca\n🇦🇹 Jon Stankovic (Sturm Graz): 1+ tiros\n🇦🇹 Luca Weinhandl (Sturm Graz): 1+ tiros\n🇦🇲 Artur Serobyan (Ararat-Armenia): 2+ tiros\n🇭🇷 Dion Beljo (Dinamo Zagreb): 2+ tiros\n🇱🇻 Riga marca\n🇳🇴 Brann marca\n🇵🇱 Jagiellonia marca\n🇬🇪 FC Iberia 1999 marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Trai Hume (Sunderland): 1+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Jules Ahoka (Sunderland): 1+ tiros\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
+    "texto": "🏆⚽ COPAS EUROPEAS · 12 PICKS PARA HOY 🍀 (1/2)\n🎲 De las locas: stake bajito 🤏\n\n🇰🇿 Kairat Almaty marca\n🇦🇹 Jon Stankovic (Sturm Graz): 1+ tiros\n🇦🇹 Luca Weinhandl (Sturm Graz): 1+ tiros\n🇦🇲 Artur Serobyan (Ararat-Armenia): 2+ tiros\n🇭🇷 Dion Beljo (Dinamo Zagreb): 2+ tiros\n🇱🇻 Riga marca\n🇳🇴 Brann marca\n🇵🇱 Jagiellonia marca\n🇬🇪 FC Iberia 1999 marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Trai Hume (Sunderland): 1+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Jules Ahoka (Sunderland): 1+ tiros\n🇨🇿 Amar Memic (Plzen): 1+ tiros\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25939,7 +25903,8 @@
       "1636271|Total - Home|Over 0.5",
       "1636425|Total - Home|Over 0.5",
       "1636209|Away Player Shots|Trai Hume - 1",
-      "1636209|Away Player Shots|Jules Ahoka - 1"
+      "1636209|Away Player Shots|Jules Ahoka - 1",
+      "1636237|Away Player Shots|Amar Memic - 1"
     ],
     "cuotas": [
       1.36,
@@ -25952,7 +25917,8 @@
       1.4,
       1.44,
       1.57,
-      1.91
+      1.91,
+      1.62
     ],
     "solo_redes": true
   },

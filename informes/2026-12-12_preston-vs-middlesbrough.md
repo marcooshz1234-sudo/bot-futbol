@@ -1,7 +1,7 @@
 # Preston – Middlesbrough
 **Championship** · Regular Season - 21 · 12/12/2026 13:30 (hora España) · Deepdale
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
 
 ## Cuotas Bet365
 _Actualizadas: 07/12 08:42_

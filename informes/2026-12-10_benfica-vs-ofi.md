@@ -1,7 +1,7 @@
 # Benfica – OFI
 **Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · Estádio da Luz
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:35_

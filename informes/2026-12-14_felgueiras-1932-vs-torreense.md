@@ -1,7 +1,7 @@
 # Felgueiras 1932 – Torreense
 **Segunda Liga** · Regular Season - 14 · 14/12/2026 19:45 (hora España) · Stadion Dr. Machado de Matos
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

@@ -1,7 +1,7 @@
 # Universitatea Cluj – CFR 1907 Cluj
 **Liga I** · Regular Season - 19 · 11/12/2026 19:00 (hora España) · Cluj Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
