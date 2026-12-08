@@ -6133,7 +6133,7 @@
   },
   {
     "id": "2026-12-08-combi-tiros-champions",
-    "fecha": "2026-12-08T20:23",
+    "fecha": "2026-12-08T20:25",
     "foto": null,
     "origen": "claude",
     "directo": true,
@@ -6153,7 +6153,7 @@
       "instagram": "18425083222087425"
     },
     "titulares_confirmados": true,
-    "caducada": "combi: en Telegram solo picks sueltos (Marcos 20/11)"
+    "pedida": true
   },
   {
     "id": "2026-12-08-pick-tip-5",
