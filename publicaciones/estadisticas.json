@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 01:45",
+ "actualizado": "2026-12-08 02:27",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,17 +58,20 @@
  "total_hoy": 1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "02:00",
+  "hora": "03:00",
   "dia": "2026-12-08",
-  "titulo": "El duelo de tiros"
+  "titulo": "Combi x37,81"
  },
- "ayer": null,
+ "ayer": {
+  "aciertos": 1,
+  "total": 2
+ },
  "escalera": {
-  "dia": 2,
+  "dia": 3,
   "de": 7,
-  "stake": 40.4,
-  "objetivo": 69.89,
-  "fecha": "2026-12-07"
+  "stake": 69.89,
+  "objetivo": 125.8,
+  "fecha": "2026-12-10"
  },
  "historial": {
   "2026-10-23": {
