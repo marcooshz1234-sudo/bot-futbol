@@ -25389,9 +25389,9 @@
       "1635699|Double Chance|Draw/Away"
     ],
     "cuotas": [
-      2.62,
+      2.38,
       1.8,
-      2.0
+      1.95
     ],
     "solo_en": [
       "threads"
@@ -25432,7 +25432,8 @@
         }
       ],
       "lema": null
-    }
+    },
+    "cuotas_revisadas": "2026-12-08T17:30"
   },
   {
     "id": "2026-12-08-loca-th-1930-x500",
