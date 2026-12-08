@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-08",
- "generado": "2026-12-08T21:11+01:00",
+ "generado": "2026-12-08T21:42+01:00",
  "rango": [
   "2026-12-08",
   "2026-12-11"
@@ -64,18 +64,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/212.png"
     },
     {
-     "sel": "1635676|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners",
-     "cuota": 1.73,
-     "p": 0.834,
-     "dato": "13,0 córners de media en los partidos de los dos",
-     "nota": 1.0097608501087503,
-     "partido": "Lask Linz–Fenerbahçe",
-     "hora": "2026-12-09T21:00",
-     "logo_l": "https://media.api-sports.io/football/teams/1026.png",
-     "logo_v": "https://media.api-sports.io/football/teams/611.png"
-    },
-    {
      "sel": "1635680|Player Fouls Committed|Saud Abdulhamid - 1",
      "texto": "Saud Abdulhamid: comete 1+ falta",
      "cuota": 1.4,
@@ -101,10 +89,22 @@
      "hora": "2026-12-09T21:00",
      "logo_l": "https://media.api-sports.io/football/teams/165.png",
      "logo_v": "https://media.api-sports.io/football/teams/505.png"
+    },
+    {
+     "sel": "1635676|Home Corners Over/Under|Over 4.5",
+     "texto": "Lask Linz: más de 4,5 córners",
+     "cuota": 1.67,
+     "p": 0.808,
+     "dato": "Lask Linz saca 7,0 córners y el rival concede 6,6",
+     "nota": 0.9486233464841984,
+     "partido": "Lask Linz–Fenerbahçe",
+     "hora": "2026-12-09T21:00",
+     "logo_l": "https://media.api-sports.io/football/teams/1026.png",
+     "logo_v": "https://media.api-sports.io/football/teams/611.png"
     }
    ],
-   "cuota": 26.79,
-   "media": 1.0280814351580163,
+   "cuota": 25.86,
+   "media": 1.0193475060687949,
    "dia": "2026-12-09"
   },
   {
@@ -1142,12 +1142,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     },
     {
-     "sel": "1635676|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners",
-     "cuota": 1.73,
-     "p": 0.834,
-     "dato": "13,0 córners de media en los partidos de los dos",
-     "nota": 1.0097608501087503,
+     "sel": "1635676|Home Corners Over/Under|Over 4.5",
+     "texto": "Lask Linz: más de 4,5 córners",
+     "cuota": 1.67,
+     "p": 0.808,
+     "dato": "Lask Linz saca 7,0 córners y el rival concede 6,6",
+     "nota": 0.9486233464841984,
      "partido": "Lask Linz–Fenerbahçe",
      "hora": "2026-12-09T21:00",
      "liga": "Champions League",
@@ -1210,8 +1210,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/505.png"
     }
    ],
-   "cuota": 75.46,
-   "prob": 0.165
+   "cuota": 72.84,
+   "prob": 0.16
   },
   {
    "patas": [
@@ -1667,19 +1667,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/541.png"
     },
     {
-     "sel": "1635676|Home Corners Over/Under|Over 4.5",
-     "texto": "Lask Linz: más de 4,5 córners",
-     "cuota": 1.67,
-     "p": 0.808,
-     "dato": "Lask Linz saca 7,0 córners y el rival concede 6,6",
-     "nota": 0.9486233464841984,
-     "partido": "Lask Linz–Fenerbahçe",
-     "hora": "2026-12-09T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/1026.png",
-     "logo_v": "https://media.api-sports.io/football/teams/611.png"
-    },
-    {
      "sel": "1635687|Goalkeeper Saves|Alisson Becker - 2",
      "texto": "Alisson Becker: 2+ paradas",
      "cuota": 1.4,
@@ -1710,6 +1697,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/505.png"
     },
     {
+     "sel": "1635676|Double Chance|Home/Draw",
+     "texto": "Lask Linz o empate",
+     "cuota": 1.57,
+     "p": 0.785,
+     "dato": "Lask Linz: VDV en sus últimos 5",
+     "nota": 0.887889268763819,
+     "partido": "Lask Linz–Fenerbahçe",
+     "hora": "2026-12-09T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/1026.png",
+     "logo_v": "https://media.api-sports.io/football/teams/611.png"
+    },
+    {
      "sel": "1635680|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte",
      "cuota": 1.57,
@@ -1736,8 +1736,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/79.png"
     }
    ],
-   "cuota": 47.7,
-   "prob": 0.127
+   "cuota": 44.85,
+   "prob": 0.124
   },
   {
    "clave": "todo-2026-12-09-3",
@@ -1804,21 +1804,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     },
     {
-     "sel": "1635740|Player Fouls Committed|Finn Jeltsch - 1",
-     "texto": "Finn Jeltsch: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,62 por 90' (1-1-0-2-3-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "VfB Stuttgart",
-     "lado": "L",
-     "partido": "VfB Stuttgart–Lille",
-     "hora": "2026-12-09T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/172.png",
-     "logo_v": "https://media.api-sports.io/football/teams/79.png"
-    },
-    {
      "sel": "1635610|Home Player Shots|Mikel Merino - 2",
      "texto": "Mikel Merino: 2+ remates",
      "cuota": 1.67,
@@ -1848,19 +1833,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/505.png"
     },
     {
-     "sel": "1635676|Double Chance|Home/Draw",
-     "texto": "Lask Linz o empate",
-     "cuota": 1.57,
-     "p": 0.785,
-     "dato": "Lask Linz: VDV en sus últimos 5",
-     "nota": 0.887889268763819,
-     "partido": "Lask Linz–Fenerbahçe",
-     "hora": "2026-12-09T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/1026.png",
-     "logo_v": "https://media.api-sports.io/football/teams/611.png"
-    },
-    {
      "sel": "1635680|Corners 1x2|Home",
      "texto": "Lens saca más córners",
      "cuota": 1.73,
@@ -1872,10 +1844,37 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/116.png",
      "logo_v": "https://media.api-sports.io/football/teams/327.png"
+    },
+    {
+     "sel": "1635676|Away Corners Over/Under|Over 4.5",
+     "texto": "Fenerbahçe: más de 4,5 córners",
+     "cuota": 1.8,
+     "p": 0.741,
+     "dato": "Fenerbahçe saca 6,4 córners y el rival concede 6,0",
+     "nota": 0.8475629990844018,
+     "partido": "Lask Linz–Fenerbahçe",
+     "hora": "2026-12-09T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/1026.png",
+     "logo_v": "https://media.api-sports.io/football/teams/611.png"
+    },
+    {
+     "sel": "1635740|Both Teams Score|Yes",
+     "texto": "Ambos marcan (VfB Stuttgart–Lille)",
+     "cuota": 1.5,
+     "p": 0.601,
+     "dato": "marcan los dos en el 75% y el 50% de sus partidos",
+     "nota": 0.601,
+     "partido": "VfB Stuttgart–Lille",
+     "hora": "2026-12-09T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/172.png",
+     "logo_v": "https://media.api-sports.io/football/teams/79.png",
+     "solo_todo": true
     }
    ],
-   "cuota": 73.45,
-   "prob": 0.108
+   "cuota": 84.21,
+   "prob": 0.077
   },
   {
    "clave": "todo-2026-12-10",
