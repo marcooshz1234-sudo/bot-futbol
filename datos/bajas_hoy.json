@@ -23558,6 +23558,12 @@
   "1635650": [
    {
     "equipo": 165,
+    "jugador": "W. Anton",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 165,
     "jugador": "E. Can",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
@@ -23597,18 +23603,6 @@
     "jugador": "D. Svensson",
     "tipo": "Missing Fixture",
     "motivo": "Hip Injury"
-   },
-   {
-    "equipo": 165,
-    "jugador": "W. Anton",
-    "tipo": "Questionable",
-    "motivo": "Illness"
-   },
-   {
-    "equipo": 165,
-    "jugador": "J. Ryerson",
-    "tipo": "Questionable",
-    "motivo": "Illness"
    },
    {
     "equipo": 505,
@@ -23789,6 +23783,12 @@
     "jugador": "D. Zagadou",
     "tipo": "Missing Fixture",
     "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 172,
+    "jugador": "R. Hendriks",
+    "tipo": "Questionable",
+    "motivo": "Foot Injury"
    },
    {
     "equipo": 79,
@@ -23982,7 +23982,7 @@
    }
   ]
  },
- "ultima": "2026-12-08T16:51:58.609298+01:00",
+ "ultima": "2026-12-08T17:25:05.393782+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
