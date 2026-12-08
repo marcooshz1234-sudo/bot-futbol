@@ -5892,5 +5892,37 @@
       "threads": "18140478979737017",
       "threads_enlace": "18122321945059540"
     }
+  },
+  {
+    "id": "2026-12-08-cuotaza-1635696-edc3d9",
+    "fecha": "2026-12-08T09:20",
+    "texto": "🚨 CUOTAZA EN BET365 🚨\n\n⚽ Manchester United – RB Leipzig · 21:00\n\n🍀 Gana el Manchester United @1,95\n\n👀 Lo normal sería @1,49: está mal puesta. Corred antes de que la bajen ⚡\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "cazador",
+    "directo": true,
+    "requiere_ok": true,
+    "aviso": "🚨 CUOTAZA: Manchester United – RB Leipzig (21:00)\nGana el Manchester United @1,95 en bet365; lo justo según Pinnacle es @1,49 (+31%).\n⚠️ Cuotas de hace 8 h: compruébala en bet365 antes.\n¿La subimos? Solo sale si le das a Publicar.",
+    "sin_instagram": true,
+    "sel": [
+      "1635696|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.95
+    ],
+    "cuotaza": {
+      "partido_id": 1635696,
+      "local": "Manchester United",
+      "visitante": "RB Leipzig",
+      "inicio": "2026-12-08T21:00",
+      "liga": "UEFA Champions League",
+      "mercado": "Match Winner",
+      "opcion": "Home",
+      "cuota": 1.95,
+      "justa": 1.49,
+      "ev": 0.306,
+      "fuente": "Pinnacle",
+      "edad_h": 7.8,
+      "texto": "Gana el Manchester United"
+    }
   }
 ]
