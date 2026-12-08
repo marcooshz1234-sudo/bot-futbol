@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 00:25",
+ "actualizado": "2026-12-09 00:36",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 572,
-   "hoy": 0,
+   "seguidores": 571,
+   "hoy": -1,
    "serie": [
     575,
     573,
@@ -50,17 +50,17 @@
     573,
     571,
     572,
-    572
+    571
    ]
   }
  },
- "total": 5092,
- "total_hoy": 0,
+ "total": 5091,
+ "total_hoy": -1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "00:30",
+  "hora": "01:00",
   "dia": "2026-12-09",
-  "titulo": "La centenaria x55,70"
+  "titulo": "Córners del día"
  },
  "ayer": {
   "aciertos": 1,
@@ -356,7 +356,7 @@
    "instagram": 59,
    "threads": 4460,
    "facebook": 1,
-   "telegram": 572
+   "telegram": 571
   }
  },
  "tipos_instagram": {
