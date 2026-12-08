@@ -24900,10 +24900,10 @@
     "cuotas": [
       2.1,
       1.73,
-      1.83,
+      1.8,
       1.67,
-      1.83,
-      1.83
+      1.8,
+      1.8
     ],
     "solo_en": [
       "threads"
@@ -24914,7 +24914,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-08T09:04"
   },
   {
     "id": "2026-12-08-loca-th-1130-x50",
