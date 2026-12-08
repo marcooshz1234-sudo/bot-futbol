@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-08",
- "generado": "2026-12-08T18:03+01:00",
+ "generado": "2026-12-08T18:33+01:00",
  "rango": [
   "2026-12-08",
   "2026-12-11"
@@ -9,34 +9,6 @@
   {
    "liga": "Champions League",
    "patas": [
-    {
-     "sel": "1635749|Player Fouls Committed|Tajon Buchanan - 1",
-     "texto": "Tajon Buchanan: comete 1+ falta",
-     "cuota": 1.62,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,05 por 90' (1-1-2-3)",
-     "nota": 1.0688,
-     "equipo": "Villarreal",
-     "lado": "L",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/13976.png"
-    },
-    {
-     "sel": "1635744|Player Fouls Committed|Peter Christiansen - 2",
-     "texto": "Peter Christiansen: comete 2+ faltas",
-     "cuota": 1.5,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,02 por 90' (2-2-2-2)",
-     "nota": 1.04,
-     "equipo": "Viking",
-     "lado": "L",
-     "partido": "Viking–Feyenoord",
-     "hora": "2026-12-08T18:45",
-     "logo_l": "https://media.api-sports.io/football/teams/759.png",
-     "logo_v": "https://media.api-sports.io/football/teams/209.png"
-    },
     {
      "sel": "1635696|Away Player Shots|Brajan Gruda - 2",
      "texto": "Brajan Gruda: 2+ remates",
@@ -103,10 +75,22 @@
      "hora": "2026-12-08T21:00",
      "logo_l": "https://media.api-sports.io/football/teams/66.png",
      "logo_v": "https://media.api-sports.io/football/teams/85.png"
+    },
+    {
+     "sel": "1635608|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.62,
+     "p": 0.728,
+     "dato": "más de 2,5 goles en el 67% y el 100% de sus partidos",
+     "nota": 0.7928567154020773,
+     "partido": "AEK Athens FC–Galatasaray",
+     "hora": "2026-12-08T21:00",
+     "logo_l": "https://media.api-sports.io/football/teams/575.png",
+     "logo_v": "https://media.api-sports.io/football/teams/645.png"
     }
    ],
-   "cuota": 31.19,
-   "media": 1.02026498679283,
+   "cuota": 20.79,
+   "media": 0.9709852704919811,
    "dia": "2026-12-08"
   },
   {
@@ -403,129 +387,6 @@
   }
  ],
  "equipos": [
-  {
-   "equipo": "Villarreal",
-   "liga": "Champions League",
-   "partido": "Villarreal–Sabah FA",
-   "hora": "2026-12-08T18:45",
-   "logo": "https://media.api-sports.io/football/teams/533.png",
-   "patas": [
-    {
-     "sel": "1635749|Player Fouls Committed|Tajon Buchanan - 1",
-     "texto": "Tajon Buchanan: comete 1+ falta",
-     "cuota": 1.62,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,05 por 90' (1-1-2-3)",
-     "nota": 1.0688,
-     "equipo": "Villarreal",
-     "lado": "L",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45"
-    },
-    {
-     "sel": "1635749|Player Fouls Committed|Renato Veiga - 1",
-     "texto": "Renato Veiga: comete 1+ falta",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,50 por 90' (2-1-2-0-2-2)",
-     "nota": 0.9240000000000002,
-     "equipo": "Villarreal",
-     "lado": "L",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45"
-    },
-    {
-     "sel": "1635749|Player Fouls Committed|Santiago Comesana - 2",
-     "texto": "Santiago Comesana: comete 2+ faltas",
-     "cuota": 1.57,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,87 por 90' (0-3-4-3-2-3)",
-     "nota": 0.9140000000000001,
-     "equipo": "Villarreal",
-     "lado": "L",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45"
-    }
-   ],
-   "cuota": 4.12
-  },
-  {
-   "equipo": "Sabah FA",
-   "liga": "Champions League",
-   "partido": "Villarreal–Sabah FA",
-   "hora": "2026-12-08T18:45",
-   "logo": "https://media.api-sports.io/football/teams/13976.png",
-   "patas": [
-    {
-     "sel": "1635749|Away Player Shots|Umarali Rakhmonaliev - 1",
-     "texto": "Umarali Rakhmonaliev: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,92 por 90' (3-1-1-4-0-2)",
-     "nota": 0.864,
-     "equipo": "Sabah FA",
-     "lado": "V",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45"
-    },
-    {
-     "sel": "1635749|Away Player Shots|Joy-Lance Mickels - 2",
-     "texto": "Joy-Lance Mickels: 2+ remates",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,30 por 90' (2-8-2-6-2-1)",
-     "nota": 0.864,
-     "equipo": "Sabah FA",
-     "lado": "V",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45"
-    },
-    {
-     "sel": "1635749|Away Player Shots Total|Over 9.5",
-     "texto": "Sabah FA: más de 9,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (29-8-35-11-13-13-16-8)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45"
-    }
-   ],
-   "cuota": 3.73
-  },
-  {
-   "equipo": "Viking",
-   "liga": "Champions League",
-   "partido": "Viking–Feyenoord",
-   "hora": "2026-12-08T18:45",
-   "logo": "https://media.api-sports.io/football/teams/759.png",
-   "patas": [
-    {
-     "sel": "1635744|Player Fouls Committed|Peter Christiansen - 2",
-     "texto": "Peter Christiansen: comete 2+ faltas",
-     "cuota": 1.5,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,02 por 90' (2-2-2-2)",
-     "nota": 1.04,
-     "equipo": "Viking",
-     "lado": "L",
-     "partido": "Viking–Feyenoord",
-     "hora": "2026-12-08T18:45"
-    },
-    {
-     "sel": "1635744|Total - Home|Over 1.5",
-     "texto": "Viking marca 2 o más",
-     "cuota": 1.53,
-     "p": 0.735,
-     "dato": "marca 3,3 por partido y el rival encaja 1,9",
-     "nota": 0.7921547534200029,
-     "partido": "Viking–Feyenoord",
-     "hora": "2026-12-08T18:45"
-    }
-   ],
-   "cuota": 2.29
-  },
   {
    "equipo": "Manchester United",
    "liga": "Champions League",
@@ -1574,35 +1435,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1635744|Player Fouls Committed|Peter Christiansen - 2",
-     "texto": "Peter Christiansen: comete 2+ faltas",
-     "cuota": 1.5,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,02 por 90' (2-2-2-2)",
-     "nota": 1.04,
-     "equipo": "Viking",
-     "lado": "L",
-     "partido": "Viking–Feyenoord",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/759.png",
-     "logo_v": "https://media.api-sports.io/football/teams/209.png"
-    },
-    {
-     "sel": "1635749|Away Player Shots Total|Over 9.5",
-     "texto": "Sabah FA: más de 9,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (29-8-35-11-13-13-16-8)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/13976.png"
-    },
-    {
      "sel": "1635633|Player Fouls Committed|Tom Bischof - 1",
      "texto": "Tom Bischof: comete 1+ falta",
      "cuota": 1.4,
@@ -1661,6 +1493,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/85.png"
     },
     {
+     "sel": "1635626|Player Fouls Committed|Raphinha - 1",
+     "texto": "Raphinha: comete 1+ falta",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,28 por 90' (1-1-1-3-0-1)",
+     "nota": 0.9460000000000001,
+     "equipo": "Barcelona",
+     "lado": "L",
+     "partido": "Barcelona–Manchester City",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/529.png",
+     "logo_v": "https://media.api-sports.io/football/teams/50.png"
+    },
+    {
      "sel": "1635608|Goals Over/Under|Over 2.5",
      "texto": "Más de 2,5 goles",
      "cuota": 1.62,
@@ -1672,19 +1519,6 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/575.png",
      "logo_v": "https://media.api-sports.io/football/teams/645.png"
-    },
-    {
-     "sel": "1635626|Away Team Total Cards|Over 1.5",
-     "texto": "Manchester City ve más de 1,5 tarjetas",
-     "cuota": 1.53,
-     "p": 0.692,
-     "dato": "Manchester City ve 2,2 amarillas por partido",
-     "nota": 0.7146015623102357,
-     "partido": "Barcelona–Manchester City",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
      "sel": "1635615|Both Teams Score|Yes",
@@ -1701,41 +1535,11 @@
      "solo_todo": true
     }
    ],
-   "cuota": 60.26,
-   "prob": 0.096
+   "cuota": 25.24,
+   "prob": 0.18
   },
   {
    "patas": [
-    {
-     "sel": "1635744|Player Fouls Committed|Peter Christiansen - 2",
-     "texto": "Peter Christiansen: comete 2+ faltas",
-     "cuota": 1.5,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,02 por 90' (2-2-2-2)",
-     "nota": 1.04,
-     "equipo": "Viking",
-     "lado": "L",
-     "partido": "Viking–Feyenoord",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/759.png",
-     "logo_v": "https://media.api-sports.io/football/teams/209.png"
-    },
-    {
-     "sel": "1635749|Player Fouls Committed|Santiago Comesana - 2",
-     "texto": "Santiago Comesana: comete 2+ faltas",
-     "cuota": 1.57,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,87 por 90' (0-3-4-3-2-3)",
-     "nota": 0.9140000000000001,
-     "equipo": "Villarreal",
-     "lado": "L",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/13976.png"
-    },
     {
      "sel": "1635633|Player Fouls Committed|Tom Bischof - 1",
      "texto": "Tom Bischof: comete 1+ falta",
@@ -1837,59 +1641,6 @@
      "logo_l": "https://media.api-sports.io/football/teams/497.png",
      "logo_v": "https://media.api-sports.io/football/teams/228.png",
      "solo_todo": true
-    }
-   ],
-   "cuota": 38.17,
-   "prob": 0.106,
-   "clave": "dia-2026-12-08-a",
-   "titulo": "📅 La del martes · A",
-   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1635749|Away Player Shots|Umarali Rakhmonaliev - 1",
-     "texto": "Umarali Rakhmonaliev: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,92 por 90' (3-1-1-4-0-2)",
-     "nota": 0.864,
-     "equipo": "Sabah FA",
-     "lado": "V",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/13976.png"
-    },
-    {
-     "sel": "1635744|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.53,
-     "p": 0.751,
-     "dato": "2,7 goles de media en las segundas partes de los dos",
-     "nota": 0.8201143990530642,
-     "partido": "Viking–Feyenoord",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/759.png",
-     "logo_v": "https://media.api-sports.io/football/teams/209.png"
-    },
-    {
-     "sel": "1635749|Away Player Shots|Joy-Lance Mickels - 2",
-     "texto": "Joy-Lance Mickels: 2+ remates",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,30 por 90' (2-8-2-6-2-1)",
-     "nota": 0.864,
-     "equipo": "Sabah FA",
-     "lado": "V",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/13976.png"
     },
     {
      "sel": "1635633|Home Team Total Cards|Over 0.5",
@@ -1918,132 +1669,17 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/33.png",
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
-    },
-    {
-     "sel": "1635699|Player Fouls Committed|Rafa Marin - 1",
-     "texto": "Rafa Marin: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (0-1-1-3-1-1)",
-     "nota": 0.864,
-     "equipo": "Napoli",
-     "lado": "L",
-     "partido": "Napoli–Club Brugge KV",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/569.png"
-    },
-    {
-     "sel": "1635626|Player Fouls Committed|Ruben Dias - 1",
-     "texto": "Ruben Dias: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,83 por 90' (3-0-1-4-2-1)",
-     "nota": 0.864,
-     "equipo": "Manchester City",
-     "lado": "V",
-     "partido": "Barcelona–Manchester City",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    },
-    {
-     "sel": "1635618|Cards Over/Under|Over 2.5",
-     "texto": "Más de 2,5 tarjetas en el partido",
-     "cuota": 1.57,
-     "p": 0.747,
-     "dato": "3,9 tarjetas de media entre los dos",
-     "nota": 0.8191716918058359,
-     "partido": "Aston Villa–Paris Saint Germain",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/66.png",
-     "logo_v": "https://media.api-sports.io/football/teams/85.png"
-    },
-    {
-     "sel": "1635608|Both Teams Score|Yes",
-     "texto": "Ambos marcan (AEK Athens FC–Galatasaray)",
-     "cuota": 1.5,
-     "p": 0.668,
-     "dato": "marcan los dos en el 33% y el 100% de sus partidos",
-     "nota": 0.668,
-     "partido": "AEK Athens FC–Galatasaray",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/575.png",
-     "logo_v": "https://media.api-sports.io/football/teams/645.png",
-     "solo_todo": true
     }
    ],
-   "cuota": 33.19,
-   "prob": 0.107,
-   "clave": "dia-2026-12-08-b",
-   "titulo": "📅 La del martes · B",
-   "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
+   "cuota": 34.72,
+   "prob": 0.105,
+   "clave": "dia-2026-12-08-a",
+   "titulo": "📅 La del martes · A",
+   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
    "liga": "Varias"
   },
   {
    "patas": [
-    {
-     "sel": "1635749|Results/Both Teams Score|Home/Yes",
-     "texto": "Gana Villarreal y ambos marcan",
-     "cuota": 2.2,
-     "p": 0.352,
-     "dato": "Villarreal: VVDDE en sus últimos 5 · se esperan 1,9-1,4 goles",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/13976.png"
-    },
-    {
-     "sel": "1635633|Results/Both Teams Score|Home/Yes",
-     "texto": "Gana Bayern München y ambos marcan",
-     "cuota": 2.1,
-     "p": 0.435,
-     "dato": "Bayern München: VVEEV en sus últimos 5 · se esperan 3,0-0,9 goles",
-     "partido": "Bayern München–Slavia Praha",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/157.png",
-     "logo_v": "https://media.api-sports.io/football/teams/560.png"
-    },
-    {
-     "sel": "1635626|Results/Both Teams Score|Home/Yes",
-     "texto": "Gana Barcelona y ambos marcan",
-     "cuota": 2.88,
-     "p": 0.355,
-     "dato": "Barcelona: VVVVV en sus últimos 5 · se esperan 2,5-1,5 goles",
-     "partido": "Barcelona–Manchester City",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    }
-   ],
-   "cuota": 13.31,
-   "prob": 0.054,
-   "clave": "tema-2026-12-08-gana_btts",
-   "titulo": "⚽🏆 Gana y ambos marcan · martes",
-   "expl": "El favorito gana y marcan los dos · @10-15",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1635744|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Viking–Feyenoord)",
-     "cuota": 1.33,
-     "p": 0.756,
-     "dato": "marcan los dos en el 100% y el 60% de sus partidos",
-     "partido": "Viking–Feyenoord",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/759.png",
-     "logo_v": "https://media.api-sports.io/football/teams/209.png"
-    },
     {
      "sel": "1635696|Both Teams Score|Yes",
      "texto": "Ambos marcan (Manchester United–RB Leipzig)",
@@ -2115,83 +1751,25 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/157.png",
      "logo_v": "https://media.api-sports.io/football/teams/560.png"
+    },
+    {
+     "sel": "1635615|Both Teams Score|Yes",
+     "texto": "Ambos marcan (AS Roma–Sporting CP)",
+     "cuota": 1.5,
+     "p": 0.579,
+     "dato": "marcan los dos en el 44% y el 38% de sus partidos",
+     "partido": "AS Roma–Sporting CP",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/497.png",
+     "logo_v": "https://media.api-sports.io/football/teams/228.png"
     }
    ],
-   "cuota": 10.94,
-   "prob": 0.073,
+   "cuota": 12.34,
+   "prob": 0.056,
    "clave": "tema-2026-12-08-btts",
    "titulo": "⚽⚽ Ambos marcan · martes",
    "expl": "Partidos en los que marcan los dos · @10-15",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1635744|Away Team Total Cards|Over 1.5",
-     "texto": "Feyenoord ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.624,
-     "dato": "2,1 tarjetas de media para Feyenoord en este cruce",
-     "partido": "Viking–Feyenoord",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/759.png",
-     "logo_v": "https://media.api-sports.io/football/teams/209.png"
-    },
-    {
-     "sel": "1635749|Home Team Total Cards|Over 1.5",
-     "texto": "Villarreal ve 2 o más tarjetas",
-     "cuota": 1.73,
-     "p": 0.582,
-     "dato": "2,1 tarjetas de media para Villarreal en este cruce",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/13976.png"
-    },
-    {
-     "sel": "1635618|Cards Over/Under|Over 2.5",
-     "texto": "Más de 2,5 tarjetas (Aston Villa–Paris Saint Germain)",
-     "cuota": 1.57,
-     "p": 0.673,
-     "dato": "3,9 tarjetas de media entre los dos",
-     "partido": "Aston Villa–Paris Saint Germain",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/66.png",
-     "logo_v": "https://media.api-sports.io/football/teams/85.png"
-    },
-    {
-     "sel": "1635626|Away Team Total Cards|Over 1.5",
-     "texto": "Manchester City ve 2 o más tarjetas",
-     "cuota": 1.53,
-     "p": 0.653,
-     "dato": "2,4 tarjetas de media para Manchester City en este cruce",
-     "partido": "Barcelona–Manchester City",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    },
-    {
-     "sel": "1635633|Cards Over/Under|Over 2.5",
-     "texto": "Más de 2,5 tarjetas (Bayern München–Slavia Praha)",
-     "cuota": 1.8,
-     "p": 0.614,
-     "dato": "3,6 tarjetas de media entre los dos",
-     "partido": "Bayern München–Slavia Praha",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/157.png",
-     "logo_v": "https://media.api-sports.io/football/teams/560.png"
-    }
-   ],
-   "cuota": 11.22,
-   "prob": 0.098,
-   "clave": "tema-2026-12-08-tarjetas",
-   "titulo": "🟨 Tarjetas · martes",
-   "expl": "Equipos y partidos con tarjetas · @10-15",
    "liga": "Varias"
   },
   {
@@ -2200,33 +1778,6 @@
    "expl": "Una pata de cada partido del martes 8 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1635744|Total Shots|Over 29.5",
-     "texto": "Más de 29,5 remates en el partido",
-     "cuota": 1.8,
-     "p": 0.711,
-     "dato": "32,8 remates de media entre los dos",
-     "nota": 0.7910662455942655,
-     "partido": "Viking–Feyenoord",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/759.png",
-     "logo_v": "https://media.api-sports.io/football/teams/209.png"
-    },
-    {
-     "sel": "1635749|Home Team Total Cards|Over 1.5",
-     "texto": "Villarreal ve 2 o más tarjetas",
-     "cuota": 1.73,
-     "p": 0.582,
-     "dato": "2,1 tarjetas de media para Villarreal en este cruce",
-     "nota": 0.582,
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/13976.png",
-     "solo_todo": true
-    },
     {
      "sel": "1635633|Home Team Total Cards|Over 0.5",
      "texto": "Bayern München ve más de 0,5 tarjetas",
@@ -2328,8 +1879,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 70.52,
-   "prob": 0.059
+   "cuota": 22.65,
+   "prob": 0.142
   },
   {
    "clave": "todo-2026-12-08-3",
@@ -2337,35 +1888,6 @@
    "expl": "Una pata de cada partido del martes 8 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1635749|Away Player Shots|Umarali Rakhmonaliev - 1",
-     "texto": "Umarali Rakhmonaliev: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,92 por 90' (3-1-1-4-0-2)",
-     "nota": 0.864,
-     "equipo": "Sabah FA",
-     "lado": "V",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/13976.png"
-    },
-    {
-     "sel": "1635744|Away Team Total Cards|Over 1.5",
-     "texto": "Feyenoord ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.624,
-     "dato": "2,1 tarjetas de media para Feyenoord en este cruce",
-     "nota": 0.624,
-     "partido": "Viking–Feyenoord",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/759.png",
-     "logo_v": "https://media.api-sports.io/football/teams/209.png",
-     "solo_todo": true
-    },
     {
      "sel": "1635633|Away Player Shots Total|Over 8.5",
      "texto": "Slavia Praha: más de 8,5 remates",
@@ -2411,21 +1933,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
-     "sel": "1635626|Player Fouls Committed|Raphinha - 1",
-     "texto": "Raphinha: comete 1+ falta",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,28 por 90' (1-1-1-3-0-1)",
-     "nota": 0.9460000000000001,
-     "equipo": "Barcelona",
-     "lado": "L",
-     "partido": "Barcelona–Manchester City",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/529.png",
-     "logo_v": "https://media.api-sports.io/football/teams/50.png"
-    },
-    {
      "sel": "1635618|Cards Over/Under|Over 2.5",
      "texto": "Más de 2,5 tarjetas en el partido",
      "cuota": 1.57,
@@ -2437,6 +1944,19 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/66.png",
      "logo_v": "https://media.api-sports.io/football/teams/85.png"
+    },
+    {
+     "sel": "1635626|Away Team Total Cards|Over 1.5",
+     "texto": "Manchester City ve más de 1,5 tarjetas",
+     "cuota": 1.53,
+     "p": 0.692,
+     "dato": "Manchester City ve 2,2 amarillas por partido",
+     "nota": 0.7146015623102357,
+     "partido": "Barcelona–Manchester City",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/529.png",
+     "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
      "sel": "1635608|Both Teams Score|Yes",
@@ -2467,8 +1987,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 46.04,
-   "prob": 0.063
+   "cuota": 18.85,
+   "prob": 0.11
   },
   {
    "clave": "todo-2026-12-09",
