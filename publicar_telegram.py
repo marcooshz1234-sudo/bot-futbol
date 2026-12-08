@@ -283,7 +283,14 @@ def con_porque(p, texto):
         from bot import EXTRA
         from nombres import espanol
         hist = P.historial()
-        for s_ in p["sel"][:3]:
+        # 08/12: si el pick es de los que el bot elige por datos (picks_datos), sus dos líneas de los últimos 10
+        try:
+            import picks_datos as PD
+            for s_ in p["sel"][:3]:
+                frases += PD.argumentos_sel(s_)
+        except Exception as e:
+            print("con_porque (datos):", e)
+        for s_ in ([] if frases else p["sel"][:3]):
             fid, mercado, opcion = (str(s_).split("|") + ["", ""])[:3]
             ex = json.loads((EXTRA / f"{fid}.json").read_text(encoding="utf-8")) if (EXTRA / f"{fid}.json").exists() else {}
             pa = ex.get("partido") or {}

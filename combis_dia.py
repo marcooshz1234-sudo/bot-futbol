@@ -1992,6 +1992,42 @@ def espana_extra(p, dia):
     return ESPANA_EXTRA if p.get("liga_id") == 140 else 0.0   # 27/11: siempre, no solo en días de grandes
 
 
+# 08/12 (Marcos: «enseña al bot a hacerlo como nosotros»): antes que el modelo, los picks por DATOS de los últimos 10
+# de los dos equipos en todos los mercados (picks_datos.py), como se hicieron a mano los 7 de Champions del 8/12.
+# Un partido, un pick; como mucho 2 de jugador al día (esos esperan a la alineación al publicar: alineacion_tg).
+def pick_por_datos(dia, hora, partidos_ya=(), ya=(), otras=(), hechos=(), lo=1.35, hi=1.80):
+    try:
+        import picks_datos as PD
+        from plantillas import choca
+        cands = PD.candidatos(dia, 1.35, 1.80)
+    except Exception as e:
+        print("picks_datos:", str(e)[:150])
+        return None
+    jug_hoy = sum(1 for q in hechos if tipo_pick(q) == "jugador" or q.get("tipo") == "jugador")
+    # variedad y Europa: en día de Champions/Europa, sus partidos primero (+0,05); y cada mercado que ya salió hoy
+    # resta 0,04 (el 9/12 salían 4 «marca menos de…»)
+    import familias as _F
+    fam_hoy = [_F.familia(q) for q in hechos]
+    hay_europa = any(p.get("liga_id") in PD.EUROPA for p in cands)
+
+    def valor(p):
+        return (p["fuerza"] + (0.05 if hay_europa and p.get("liga_id") in PD.EUROPA else 0)
+                - 0.04 * fam_hoy.count(_F.familia(p)), p["cuota"])
+    for p in sorted(cands, key=valor, reverse=True):
+        if not (lo <= p["cuota"] <= hi) or int(p["partido_id"]) in partidos_ya:
+            continue
+        if (int(p["partido_id"]), p["mercado"], p["opcion"]) in ya:
+            continue
+        if p["tipo"] == "jugador" and jug_hoy >= PD.MAX_JUGADOR_DIA:
+            continue
+        if datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID) < hora + timedelta(hours=1):
+            continue
+        if choca(f"{p['partido_id']}|{p['mercado']}|{p['opcion']}", list(otras)):
+            continue
+        return dict(p)
+    return None
+
+
 def pick_extra(pools, dia, hh_mm, hechos, ya=(), usados=(), relajado=0):
     """16/11: (pick, hora) de un pick más para Telegram si hay una cuota buena de verdad: misma cuota y probabilidad
     que el pick del día (sin plan B), que no choque con lo de hoy y mejor de un mercado que no haya salido hoy."""
@@ -2017,6 +2053,9 @@ def pick_extra(pools, dia, hh_mm, hechos, ya=(), usados=(), relajado=0):
     # 27/11: un partido, un pick al día en Telegram también al generar (el sábado iban «Gana el Nice» y «Nice marca 2+»;
     # al publicar, el 2.º se habría caído y el día se quedaba con uno menos)
     partidos_ya = {int(a) for a, _, _ in ya} | {int(p["partido_id"]) for p in hechos}
+    pd_ = pick_por_datos(dia, hora, partidos_ya, ya, otras, hechos) if dia >= "2026-12-09" else None   # 08/12: primero, por datos
+    if pd_:
+        return pd_, hora
     if relajado >= 3:
         return _rescate(pools, hora, ya, hechos, otras, lo, hi, dia)
     cand = [p for pool in pools for p in pool
@@ -2243,6 +2282,10 @@ def pick_seguro(pools, dia, segundo=False, ya=()):
             t = None
         if t and not (tipo_otro and tipo_pick(t) == tipo_otro):
             return t, hora
+    if dia >= "2026-12-09":   # 08/12: por datos antes que el modelo (desde mañana; hoy está hecho a mano)
+        pd_ = pick_por_datos(dia, hora, {int(otro)} if otro else set(), ya, (), [segundo] if segundo else [])
+        if pd_:
+            return pd_, hora
     def buscar(lo, hi, prob_min, fijo=True, distinto=True):
         return [p for pool in pools for p in pool
                 if lo <= p["cuota"] <= hi and p["partido_id"] != otro and (p["partido_id"], p["mercado"], p["opcion"]) not in ya

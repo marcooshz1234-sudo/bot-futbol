@@ -147,6 +147,20 @@ def elegir(dia, compartir=False, fecha=None):
     """Dos picks de partidos distintos con cuota total en rango, los más fiables primero.
     No comparte selección con la combi segura del mismo día; si así no sale ninguna pareja, se permite
     (26/10: ese día la escalera se quedó sin escalón por esa regla)."""
+    if fecha and fecha >= "2026-12-09":
+        # 08/12 (Marcos: «enseña al bot a hacerlo como nosotros»; 07/12: «mejor UNA cosa de @1,6 a @2,1»): primero,
+        # por datos de los últimos 10 de los dos equipos (picks_datos), sin jugadores (la escalera no espera alineación)
+        try:
+            import picks_datos as PD
+            cs = PD.candidatos(fecha, 1.60, 2.10)
+            eu = any(p.get("liga_id") in PD.EUROPA for p in cs)
+            cs = sorted(cs, key=lambda p: (p["fuerza"] + (0.05 if eu and p.get("liga_id") in PD.EUROPA else 0),
+                                           p["cuota"]), reverse=True)
+            for p in cs:
+                if p["tipo"] != "jugador" and p["fuerza"] >= 0.70:
+                    return None, [dict(p)], round(p["cuota"], 2)
+        except Exception as e:
+            print("escalera (datos):", str(e)[:150])
     if fecha:
         try:
             r = elegir_pool(fecha)

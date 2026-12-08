@@ -874,6 +874,9 @@ def posts_del_dia(dia, d):
                        "cuotas": [p.get("cuota") for p in picks]})
         if espera:
             salida[-1]["espera_alineacion"] = True
+        # 08/12: norma del 07/12 (Marcos): la escalera es UNA cosa de @1,60 a @2,10 → puede pasar del tope de 1,80
+        if tipo == "escalera" and len(picks) == 1 and 1.80 < float(picks[0].get("cuota") or 0) <= 2.10:
+            salida[-1]["excepcion_cuota"] = True
         if tipo == "combi-partido" and tarjeta:
             salida[-1]["tarjeta"] = tarjeta
         if tipo in tarjetas and tarjetas[tipo]:
