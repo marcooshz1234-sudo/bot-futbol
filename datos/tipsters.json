@@ -9273,5 +9273,45 @@
    "Dos equipos con pegada: que haya al menos un gol antes del descanso es lo habitual"
   ],
   "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5365",
+  "dia": "2026-12-08",
+  "local": "Bayern München",
+  "visitante": "Slavia Praha",
+  "partido_id": 1635633,
+  "texto": "Empate en Bayern München–Slavia Praha",
+  "mercado": "Match Winner",
+  "opcion": "Draw",
+  "cuota": 1.62,
+  "stake": 1,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 8.5,
+   "prob_cuota": 0.617
+  }
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5365",
+  "dia": "2026-12-08",
+  "local": "Bayern München",
+  "visitante": "Slavia Praha",
+  "partido_id": 1635633,
+  "texto": "Gana el Bayern München",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.62,
+  "stake": 1,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 1.18,
+   "prob_cuota": 0.617
+  }
  }
 ]

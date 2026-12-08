@@ -36,6 +36,15 @@
    "resueltos_con_cuota": 15,
    "prob_cuota": 11.604
   },
+  "OC TIPSTER": {
+   "n": 23,
+   "verdes": 3,
+   "rojos": 2,
+   "nulos": 0,
+   "unidades": 6.85,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 1.904
+  },
   "MERIDIANPICKS 🌐": {
    "n": 21,
    "verdes": 7,
@@ -44,15 +53,6 @@
    "unidades": -2.44,
    "resueltos_con_cuota": 14,
    "prob_cuota": 6.497
-  },
-  "OC TIPSTER": {
-   "n": 21,
-   "verdes": 3,
-   "rojos": 2,
-   "nulos": 0,
-   "unidades": 6.85,
-   "resueltos_con_cuota": 5,
-   "prob_cuota": 1.904
   },
   "TipsAnalistas": {
    "n": 20,
@@ -247,7 +247,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 53,
+   "n": 54,
    "verdes": 33,
    "rojos": 13,
    "nulos": 0,
@@ -447,6 +447,15 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Match Winner Draw": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": -1.0,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.581
   },
   "Crear apuesta Ilic 3+ remates + Burke 3+ remates": {
    "n": 2,
@@ -862,15 +871,6 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
-  },
-  "Match Winner Draw": {
-   "n": 1,
-   "verdes": 0,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": -1.0,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.581
   },
   "Corners Over Under - Home Over 3.0": {
    "n": 1,
@@ -1436,13 +1436,22 @@
  },
  "equipo": {
   "—": {
-   "n": 230,
+   "n": 231,
    "verdes": 54,
    "rojos": 26,
    "nulos": 0,
    "unidades": 10.37,
    "resueltos_con_cuota": 69,
    "prob_cuota": 44.416
+  },
+  "Bayern München": {
+   "n": 8,
+   "verdes": 2,
+   "rojos": 4,
+   "nulos": 0,
+   "unidades": -0.7,
+   "resueltos_con_cuota": 4,
+   "prob_cuota": 2.11
   },
   "Barcelona": {
    "n": 8,
@@ -1470,15 +1479,6 @@
    "unidades": 0.11,
    "resueltos_con_cuota": 4,
    "prob_cuota": 2.772
-  },
-  "Bayern München": {
-   "n": 7,
-   "verdes": 2,
-   "rojos": 4,
-   "nulos": 0,
-   "unidades": -0.7,
-   "resueltos_con_cuota": 4,
-   "prob_cuota": 2.11
   },
   "Real Betis": {
    "n": 4,
@@ -2055,7 +2055,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 207,
+   "n": 209,
    "verdes": 86,
    "rojos": 34,
    "nulos": 0,
@@ -2129,7 +2129,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 121,
+   "n": 123,
    "verdes": 44,
    "rojos": 24,
    "nulos": 0,
@@ -2200,6 +2200,15 @@
    "resueltos_con_cuota": 17,
    "prob_cuota": 10.215
   },
+  "UEFA Champions League": {
+   "n": 32,
+   "verdes": 7,
+   "rojos": 4,
+   "nulos": 0,
+   "unidades": -0.97,
+   "resueltos_con_cuota": 11,
+   "prob_cuota": 7.233
+  },
   "Copa del Rey": {
    "n": 31,
    "verdes": 16,
@@ -2208,15 +2217,6 @@
    "unidades": 7.2,
    "resueltos_con_cuota": 22,
    "prob_cuota": 14.02
-  },
-  "UEFA Champions League": {
-   "n": 30,
-   "verdes": 7,
-   "rojos": 4,
-   "nulos": 0,
-   "unidades": -0.97,
-   "resueltos_con_cuota": 11,
-   "prob_cuota": 7.233
   },
   "Premier League": {
    "n": 27,
@@ -2327,7 +2327,7 @@
  },
  "lado": {
   "partido": {
-   "n": 210,
+   "n": 211,
    "verdes": 42,
    "rojos": 20,
    "nulos": 0,
@@ -2336,7 +2336,7 @@
    "prob_cuota": 34.24
   },
   "local": {
-   "n": 84,
+   "n": 85,
    "verdes": 48,
    "rojos": 24,
    "nulos": 0,
@@ -2356,7 +2356,7 @@
  },
  "por_que": {
   "—": {
-   "n": 269,
+   "n": 271,
    "verdes": 76,
    "rojos": 47,
    "nulos": 0,
@@ -2430,7 +2430,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 334,
+   "n": 336,
    "verdes": 116,
    "rojos": 56,
    "nulos": 0,
