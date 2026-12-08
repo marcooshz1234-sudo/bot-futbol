@@ -9091,5 +9091,25 @@
    6,
    1
   ]
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/197",
+  "dia": "2026-12-08",
+  "local": "Villarreal",
+  "visitante": "Sabah FA",
+  "partido_id": 1635749,
+  "texto": "Gana el Villarreal",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.9,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 1.18,
+   "prob_cuota": 0.526
+  }
  }
 ]

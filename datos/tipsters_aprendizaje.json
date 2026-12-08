@@ -63,6 +63,15 @@
    "resueltos_con_cuota": 12,
    "prob_cuota": 6.961
   },
+  "MERIDIANPICKS 🌐": {
+   "n": 19,
+   "verdes": 7,
+   "rojos": 11,
+   "nulos": 0,
+   "unidades": -2.44,
+   "resueltos_con_cuota": 14,
+   "prob_cuota": 6.497
+  },
   "TipsPro🤙": {
    "n": 18,
    "verdes": 10,
@@ -71,15 +80,6 @@
    "unidades": 2.08,
    "resueltos_con_cuota": 9,
    "prob_cuota": 6.645
-  },
-  "MERIDIANPICKS 🌐": {
-   "n": 18,
-   "verdes": 7,
-   "rojos": 11,
-   "nulos": 0,
-   "unidades": -2.44,
-   "resueltos_con_cuota": 14,
-   "prob_cuota": 6.497
   },
   "ICARDI | PICKS": {
    "n": 14,
@@ -247,7 +247,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 50,
+   "n": 51,
    "verdes": 33,
    "rojos": 13,
    "nulos": 0,
@@ -1497,6 +1497,15 @@
    "resueltos_con_cuota": 3,
    "prob_cuota": 1.719
   },
+  "Villarreal": {
+   "n": 3,
+   "verdes": 2,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.3,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.769
+  },
   "Atletico Madrid": {
    "n": 2,
    "verdes": 1,
@@ -1577,15 +1586,6 @@
    "unidades": 0.25,
    "resueltos_con_cuota": 2,
    "prob_cuota": 0.603
-  },
-  "Villarreal": {
-   "n": 2,
-   "verdes": 2,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.3,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.769
   },
   "Sevilla": {
    "n": 2,
@@ -2020,7 +2020,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 203,
+   "n": 204,
    "verdes": 86,
    "rojos": 34,
    "nulos": 0,
@@ -2121,7 +2121,7 @@
    "prob_cuota": 33.702
   },
   "1,80-2,20": {
-   "n": 43,
+   "n": 44,
    "verdes": 19,
    "rojos": 11,
    "nulos": 0,
@@ -2193,7 +2193,7 @@
    "prob_cuota": 2.205
   },
   "UEFA Champions League": {
-   "n": 23,
+   "n": 24,
    "verdes": 7,
    "rojos": 4,
    "nulos": 0,
@@ -2301,7 +2301,7 @@
    "prob_cuota": 34.24
   },
   "local": {
-   "n": 80,
+   "n": 81,
    "verdes": 48,
    "rojos": 24,
    "nulos": 0,
@@ -2321,7 +2321,7 @@
  },
  "por_que": {
   "—": {
-   "n": 261,
+   "n": 262,
    "verdes": 76,
    "rojos": 47,
    "nulos": 0,
@@ -2395,7 +2395,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 328,
+   "n": 329,
    "verdes": 116,
    "rojos": 56,
    "nulos": 0,
