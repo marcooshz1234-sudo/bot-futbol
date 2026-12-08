@@ -25448,12 +25448,12 @@
       "1635699|Double Chance|Draw/Away"
     ],
     "cuotas": [
-      2.6,
-      2.38,
-      2.1,
+      2.75,
+      2.5,
+      2.25,
       2.25,
       1.91,
-      2.0
+      1.95
     ],
     "solo_en": [
       "threads"
@@ -25464,7 +25464,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-08T18:02"
   },
   {
     "id": "2026-12-08-combi-partido-1635608",

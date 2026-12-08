@@ -100,7 +100,7 @@
    "justa": 1.82,
    "ev": -0.011,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Barcelona",
@@ -111,18 +111,7 @@
    "justa": 1.82,
    "ev": -0.013,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
-  },
-  {
-   "local": "Real Madrid W",
-   "visitante": "Madrid CFF W",
-   "inicio": "2026-12-08T19:00",
-   "texto": "Más de 1,5 goles en la 2ª parte del Real Madrid W–Madrid CFF W",
-   "cuota": 1.53,
-   "justa": 1.56,
-   "ev": -0.016,
-   "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "FC Andorra",
@@ -133,11 +122,11 @@
    "justa": 1.83,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 1.5
+   "edad_h": 1.9
   }
  ],
  "ultima": {
-  "hora": "2026-12-08T17:37",
+  "hora": "2026-12-08T18:04",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1635696,
