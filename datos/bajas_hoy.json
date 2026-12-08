@@ -22662,13 +22662,13 @@
     "equipo": 70,
     "jugador": "R. McGree",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive"
+    "motivo": "Injury"
    },
    {
     "equipo": 70,
     "jugador": "M. Peart-Harris",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive"
+    "motivo": "Hamstring Injury"
    },
    {
     "equipo": 70,
@@ -23970,7 +23970,7 @@
    }
   ]
  },
- "ultima": "2026-12-08T19:04:34.614538+01:00",
+ "ultima": "2026-12-08T19:35:43.438205+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
