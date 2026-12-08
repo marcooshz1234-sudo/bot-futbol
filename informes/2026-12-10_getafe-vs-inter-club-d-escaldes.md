@@ -1,52 +1,57 @@
 # Getafe – Inter Club d'Escaldes
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Coliseum Alfonso Pérez
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:35_
+_Actualizadas: 08/12 09:19_
 
 - **1X2:** 1 **1.18**  ·  X **7.00**  ·  2 **13.00**
 - **Doble oportunidad:** 1X **1.04**  ·  12 **1.10**  ·  X2 **4.50**
-- **Ambos marcan:** Sí **2.38**  ·  No **1.53**
+- **Ambos marcan:** Sí **2.50**  ·  No **1.50**
 - **Goles más/menos:**
-    - 1,5: más **1.18** · menos **4.50**
-    - 2,5: más **1.60** · menos **2.30**
-    - 3,5: más **2.50** · menos **1.50**
-    - 4,5: más **4.33** · menos **1.20**
-    - 5,5: más **9.00** · menos **1.07**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.65** · menos **2.20**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **4.50** · menos **1.18**
+    - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.25** · menos **1.57**
+    - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
-    - 0,5: más **1.05** · menos **11.00**
-    - 1,5: más **1.30** · menos **3.40**
-    - 2,5: más **1.91** · menos **1.80**
-    - 3,5: más **3.50** · menos **1.28**
-    - 4,5: más **7.00** · menos **1.10**
+    - 0,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.33** · menos **3.25**
+    - 2,5: más **2.10** · menos **1.67**
+    - 3,5: más **3.75** · menos **1.25**
+    - 4,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
     - 0,5: más **2.20** · menos **1.62**
     - 1,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
     - 9: más **1.88** · menos **1.92**
     - 9,5: más **2.10** · menos **1.67**
-- **1X2 descanso:** 1 **1.57**  ·  X **2.75**  ·  2 **12.00**
+- **Córners 1X2:** 1 **1.30**  ·  X **9.50**  ·  2 **4.33**
+- **1X2 descanso:** 1 **1.62**  ·  X **2.75**  ·  2 **12.00**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
-    - 3,5: más **9.00** · menos **1.07**
-- **Both Teams Score - First Half:** Sí **6.00**  ·  No **1.12**
-- **Both Teams To Score - Second Half:** Sí **4.33**  ·  No **1.20**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **6.50**  ·  No **1.11**
+- **Both Teams To Score - Second Half:** Sí **4.50**  ·  No **1.18**
 - **To Win Either Half:** 1 **1.12**  ·  2 **5.50**
-- **To Score In Both Halves By Teams:** 1 **1.80**  ·  2 **13.00**
-- **Win Both Halves:** 1 **2.38**  ·  2 **67.00**
-- **Results/Both Teams Score:** Home/Yes **3.20**  ·  Draw/Yes **9.50**  ·  Away/Yes **23.00**  ·  Home/No **1.73**  ·  Draw/No **17.00**  ·  Away/No **19.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.75**  ·  o/no 2.5 **3.20**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **2.62**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
-- **Away Player Shots On Target Total:** Zaid Romero **10.00**  ·  Ivan Azon **5.50**  ·  Francho Serrano **9.00**  ·  Andres Garcia **19.00**  ·  Sebastian Boselli **15.00**  ·  Mancha Davinchi **26.00**  ·  Jean Valou **17.00**  ·  Martin Satriano **4.75**  ·  Enes Unal **6.50**  ·  Moya Borja Mayoral **6.00**  ·  Mario Martin **12.00**  ·  Kiko Femenia **34.00**  ·  Ibrahima Danfakha **7.00**  ·  Ebrahima Drammeh **10.00**  ·  Nemanja Gudelj **13.00**  ·  Jesus Martinez **34.00**  ·  Marc Jurado **301.00**  ·  Johan Mojica **41.00**  ·  Dani Carvajal **26.00**  ·  Mady Macalou **15.00**  ·  Bafode Gassama **12.00**  ·  Orel Mangala **41.00**  ·  Abdelkabir Abqar **8.00**  ·  Saba Sazonov **9.50**  ·  Ramon Terrats **23.00**  ·  Alberto Risco **26.00**  ·  Dakonam Djene **8.50**
-- **Anytime Goal Scorer:** Zaid Romero **6.50**  ·  Ivan Azon **2.05**  ·  Francho Serrano **2.88**  ·  Andres Garcia **4.00**  ·  David Lopez **13.00**  ·  Juan Camara **8.00**  ·  Sebastian Boselli **7.00**  ·  Angel De La Torre **8.00**  ·  Alex Sanchez **26.00**  ·  Marc Rodriguez **21.00**  ·  Robin Lafarge **29.00**  ·  Mancha Davinchi **6.00**  ·  Jean Valou **7.00**  ·  Martin Satriano **2.05**  ·  Enes Unal **1.83**  ·  Moya Borja Mayoral **1.57**  ·  Mario Martin **2.50**  ·  Kiko Femenia **7.00**  ·  Marcos Pachon **1.83**  ·  Ibrahima Danfakha **2.20**  ·  Ebrahima Drammeh **2.20**  ·  Nemanja Gudelj **4.50**  ·  Jesus Martinez **4.00**  ·  Maurizio Pochettino **9.00**  ·  Marc Jurado **29.00**  ·  Antonio Otegui **17.00**  ·  Faysal Chouaib **6.00**  ·  Anwar Hernandez **26.00**  ·  Soule Sidibe **8.00**  ·  Lamine Diaby **13.00**  ·  Borja Arellano **6.00**  ·  Alex Aizbitarte Kaxe **5.00**  ·  Hermann Rafinha **6.00**  ·  Madueno Victor Alonso **8.00**  ·  Yerai Davila **8.00**  ·  Domingo Berlanga **9.00**  ·  Pablo Molina **13.00**  ·  Jaouad Erraji **26.00**  ·  Kleber Leite Filho **21.00**  ·  Marc Vargas **21.00**  ·  Alex Prelado **6.50**  ·  Torres Jilmar **17.00**  ·  Johan Mojica **5.00**  ·  Dani Carvajal **8.00**  ·  Arnau Luque Martos **17.00**  ·  Mady Macalou **4.50**  ·  Bafode Gassama **7.00**  ·  Orel Mangala **5.00**  ·  Adrian Gomes **21.00**  ·  Abdelkabir Abqar **7.00**  ·  Saba Sazonov **7.00**  ·  Ramon Terrats **2.62**  ·  Alberto Risco **2.88**  ·  Dakonam Djene **7.00**
+- **To Score In Both Halves By Teams:** 1 **1.83**  ·  2 **15.00**
+- **Win Both Halves:** 1 **2.50**  ·  2 **51.00**
+- **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **10.00**  ·  Away/Yes **21.00**  ·  Home/No **1.73**  ·  Draw/No **15.00**  ·  Away/No **17.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.88**  ·  o/no 2.5 **3.40**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **2.50**
+- **Home Corners Over/Under:**
+    - 5,5: más **1.73** · menos **2.00**
+- **Away Corners Over/Under:**
+    - 2,5: más **1.62** · menos **2.20**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
+- **Away Player Shots On Target Total:** Zaid Romero **10.00**  ·  Ivan Azon **5.50**  ·  Francho Serrano **9.50**  ·  Andres Garcia **19.00**  ·  Sebastian Boselli **15.00**  ·  Mancha Davinchi **29.00**  ·  Jean Valou **19.00**  ·  Martin Satriano **5.00**  ·  Enes Unal **7.00**  ·  Moya Borja Mayoral **6.50**  ·  Mario Martin **12.00**  ·  Kiko Femenia **34.00**  ·  Ibrahima Danfakha **7.00**  ·  Ebrahima Drammeh **11.00**  ·  Nemanja Gudelj **13.00**  ·  Jesus Martinez **34.00**  ·  Marc Jurado **301.00**  ·  Johan Mojica **51.00**  ·  Dani Carvajal **29.00**  ·  Mady Macalou **15.00**  ·  Bafode Gassama **12.00**  ·  Orel Mangala **51.00**  ·  Abdelkabir Abqar **8.50**  ·  Saba Sazonov **10.00**  ·  Ramon Terrats **26.00**  ·  Alberto Risco **26.00**  ·  Dakonam Djene **9.00**
+- **Anytime Goal Scorer:** Zaid Romero **7.00**  ·  Ivan Azon **2.10**  ·  Francho Serrano **2.88**  ·  Andres Garcia **4.00**  ·  David Lopez **15.00**  ·  Juan Camara **8.00**  ·  Sebastian Boselli **7.50**  ·  Angel De La Torre **8.00**  ·  Alex Sanchez **26.00**  ·  Marc Rodriguez **23.00**  ·  Robin Lafarge **34.00**  ·  Mancha Davinchi **6.00**  ·  Jean Valou **7.50**  ·  Martin Satriano **2.10**  ·  Enes Unal **1.91**  ·  Moya Borja Mayoral **1.67**  ·  Mario Martin **2.60**  ·  Kiko Femenia **7.50**  ·  Marcos Pachon **1.91**  ·  Ibrahima Danfakha **2.25**  ·  Ebrahima Drammeh **2.25**  ·  Nemanja Gudelj **4.75**  ·  Jesus Martinez **4.00**  ·  Maurizio Pochettino **9.00**  ·  Marc Jurado **34.00**  ·  Antonio Otegui **17.00**  ·  Faysal Chouaib **6.00**  ·  Anwar Hernandez **26.00**  ·  Soule Sidibe **7.50**  ·  Lamine Diaby **15.00**  ·  Borja Arellano **6.00**  ·  Alex Aizbitarte Kaxe **4.75**  ·  Hermann Rafinha **6.00**  ·  Madueno Victor Alonso **7.50**  ·  Yerai Davila **7.50**  ·  Domingo Berlanga **9.00**  ·  Pablo Molina **15.00**  ·  Jaouad Erraji **26.00**  ·  Kleber Leite Filho **23.00**  ·  Marc Vargas **23.00**  ·  Alex Prelado **7.00**  ·  Torres Jilmar **17.00**  ·  Johan Mojica **5.50**  ·  Dani Carvajal **8.00**  ·  Arnau Luque Martos **17.00**  ·  Mady Macalou **4.75**  ·  Bafode Gassama **7.50**  ·  Orel Mangala **5.50**  ·  Adrian Gomes **23.00**  ·  Abdelkabir Abqar **7.50**  ·  Saba Sazonov **7.50**  ·  Ramon Terrats **2.75**  ·  Alberto Risco **2.88**  ·  Dakonam Djene **7.50**
 
 ## Estadísticas de equipo
 | | Getafe (total) | Getafe en casa | Inter Club d'Escaldes (total) | Inter Club d'Escaldes fuera |

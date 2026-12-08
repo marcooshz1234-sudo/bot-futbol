@@ -1,10 +1,10 @@
 # Deportivo de La Coruña W – Real Sociedad W
 **Liga F** · Regular Season - 13 · 09/12/2026 18:00 (hora España) · Cidade Deportiva de Abegondo
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:34_
+_Actualizadas: 08/12 09:18_
 
 - **1X2:** 1 **3.40**  ·  X **3.50**  ·  2 **1.85**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.22**  ·  X2 **1.25**

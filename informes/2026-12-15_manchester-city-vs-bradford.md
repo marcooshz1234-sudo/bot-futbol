@@ -1,10 +1,52 @@
 # Manchester City – Bradford
 **Carabao Cup** · Quarter-finals · 15/12/2026 20:45 (hora España) · Etihad Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 08/12 09:20_
+
+- **1X2:** 1 **1.11**  ·  X **9.50**  ·  2 **17.00**
+- **Doble oportunidad:** 1X **1.02**  ·  12 **1.07**  ·  X2 **6.50**
+- **Ambos marcan:** Sí **1.95**  ·  No **1.80**
+- **Goles más/menos:**
+    - 1,5: más **1.06** · menos **10.00**
+    - 2,5: más **1.25** · menos **4.00**
+    - 3,5: más **1.62** · menos **2.20**
+    - 4,5: más **2.38** · menos **1.53**
+    - 5,5: más **4.00** · menos **1.22**
+    - 6,5: más **7.00** · menos **1.10**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **8.00** · menos **1.08**
+- **Goles del local:**
+    - 1,5: más **1.14** · menos **5.50**
+    - 2,5: más **1.44** · menos **2.62**
+    - 3,5: más **2.10** · menos **1.67**
+    - 4,5: más **3.50** · menos **1.28**
+    - 5,5: más **7.00** · menos **1.10**
+- **Goles del visitante:**
+    - 0,5: más **1.83** · menos **1.83**
+    - 1,5: más **5.50** · menos **1.14**
+- **1X2 descanso:** 1 **1.36**  ·  X **3.60**  ·  2 **13.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.44** · menos **2.62**
+    - 2,5: más **2.38** · menos **1.53**
+    - 3,5: más **4.50** · menos **1.18**
+    - 4,5: más **11.00** · menos **1.05**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **1.06**  ·  2 **6.50**
+- **To Score In Both Halves By Teams:** 1 **1.44**  ·  2 **10.00**
+- **Win Both Halves:** 1 **1.83**  ·  2 **67.00**
+- **Results/Both Teams Score:** Home/Yes **2.38**  ·  Draw/Yes **11.00**  ·  Away/Yes **23.00**  ·  Home/No **1.91**  ·  Draw/No **34.00**  ·  Away/No **29.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **2.75**  ·  u/yes 2.5 **21.00**  ·  u/no 2.5 **4.50**
+- **Away Player Shots On Target Total:** Allan Andrade **19.00**  ·  Ayyoub Bouaddi **23.00**  ·  Antoni Sarcevic **67.00**  ·  Bobby Pointon **51.00**  ·  Aden Baldwin **101.00**  ·  Vitor Reis **17.00**  ·  Jeremy Doku **23.00**  ·  Reece Welch **41.00**  ·  Marc Guehi **12.00**  ·  Will Swan **29.00**  ·  Nick Powell **26.00**  ·  Callum Connolly **51.00**  ·  Ibou Touray **301.00**  ·  Josh Neufville **81.00**  ·  George Lapslie **51.00**  ·  Stephen Humphrys **26.00**  ·  Adam Phillips **51.00**  ·  Corey O'Keeffe **251.00**  ·  Rayan Ait Nouri **34.00**  ·  Ruben Dias **12.00**  ·  Enzo Fernandez **13.00**  ·  Ryan McAidoo **13.00**  ·  Kieran Morgan **51.00**  ·  Kayden Jackson **21.00**  ·  Rayan Cherki **21.00**  ·  Abduqodir Khusanov **21.00**  ·  Jake Beesley **17.00**  ·  Matthew Pennington **29.00**  ·  Macaulay Gillesphey **34.00**  ·  Matheus Nunes **34.00**  ·  Hayden Matthews **51.00**  ·  Floyd Samba **8.00**  ·  Elliot Anderson **34.00**  ·  Erling Haaland **4.00**  ·  Josko Gvardiol **10.00**  ·  Mateo Kovacic **41.00**  ·  Phil Foden **23.00**  ·  Rico Lewis **67.00**  ·  Dexter Oliver **6.50**  ·  Iliman-Cheikh Ndiaye **21.00**  ·  Nico O'Reilly **15.00**  ·  Kaden Braithwaite **15.00**  ·  Henry Cartwright **126.00**  ·  George Pratt **26.00**
+- **Anytime Goal Scorer:** Allan Andrade **2.40**  ·  Ayyoub Bouaddi **6.50**  ·  Antoni Sarcevic **7.00**  ·  Bobby Pointon **6.50**  ·  Aden Baldwin **26.00**  ·  Vitor Reis **7.00**  ·  Jeremy Doku **2.75**  ·  Reece Welch **26.00**  ·  Marc Guehi **7.00**  ·  Will Swan **5.50**  ·  Nick Powell **7.00**  ·  Callum Connolly **26.00**  ·  Ibou Touray **29.00**  ·  Josh Neufville **9.00**  ·  George Lapslie **6.50**  ·  Stephen Humphrys **5.00**  ·  Adam Phillips **6.50**  ·  Corey O'Keeffe **26.00**  ·  Rayan Ait Nouri **3.75**  ·  Ruben Dias **8.00**  ·  Enzo Fernandez **3.40**  ·  Ryan McAidoo **2.75**  ·  Kieran Morgan **11.00**  ·  Kayden Jackson **8.00**  ·  Rayan Cherki **2.30**  ·  Abduqodir Khusanov **8.00**  ·  Jake Beesley **5.00**  ·  Matthew Pennington **17.00**  ·  Macaulay Gillesphey **17.00**  ·  Matheus Nunes **7.00**  ·  Hayden Matthews **26.00**  ·  Floyd Samba **1.73**  ·  Elliot Anderson **5.50**  ·  Erling Haaland **1.33**  ·  Josko Gvardiol **6.50**  ·  Mateo Kovacic **4.75**  ·  Phil Foden **2.10**  ·  Rico Lewis **8.00**  ·  Dexter Oliver **2.10**  ·  Iliman-Cheikh Ndiaye **2.40**  ·  Nico O'Reilly **4.75**  ·  Kaden Braithwaite **6.50**  ·  Henry Cartwright **13.00**  ·  George Pratt **21.00**
+- **Player to Score or Assist:** Allan Andrade **1.53**  ·  Ayyoub Bouaddi **2.25**  ·  Antoni Sarcevic **4.33**  ·  Bobby Pointon **3.75**  ·  Aden Baldwin **19.00**  ·  Vitor Reis **4.33**  ·  Jeremy Doku **1.53**  ·  Reece Welch **7.00**  ·  Marc Guehi **4.00**  ·  Will Swan **4.00**  ·  Nick Powell **5.50**  ·  Callum Connolly **15.00**  ·  Ibou Touray **9.50**  ·  Josh Neufville **4.50**  ·  George Lapslie **4.33**  ·  Stephen Humphrys **3.75**  ·  Adam Phillips **3.60**  ·  Corey O'Keeffe **7.50**  ·  Rayan Ait Nouri **1.95**  ·  Ruben Dias **5.00**  ·  Enzo Fernandez **1.80**  ·  Ryan McAidoo **1.73**  ·  Kieran Morgan **6.00**  ·  Kayden Jackson **5.50**  ·  Rayan Cherki **1.28**  ·  Abduqodir Khusanov **5.00**  ·  Jake Beesley **3.75**  ·  Matthew Pennington **13.00**  ·  Macaulay Gillesphey **9.50**  ·  Matheus Nunes **2.60**  ·  Hayden Matthews **15.00**  ·  Floyd Samba **1.33**  ·  Elliot Anderson **2.40**  ·  Erling Haaland **1.18**  ·  Josko Gvardiol **3.40**  ·  Mateo Kovacic **2.25**  ·  Phil Foden **1.44**  ·  Rico Lewis **2.50**  ·  Dexter Oliver **1.57**  ·  Iliman-Cheikh Ndiaye **1.44**  ·  Nico O'Reilly **2.50**  ·  Kaden Braithwaite **4.00**  ·  Henry Cartwright **8.00**
 
 ## Estadísticas de equipo
 | | Manchester City (total) | Manchester City en casa | Bradford (total) | Bradford fuera |

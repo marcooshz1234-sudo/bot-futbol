@@ -1,10 +1,10 @@
 # QPR – Watford
 **Championship** · Regular Season - 21 · 12/12/2026 13:30 (hora España) · Loftus Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 08:42_
+_Actualizadas: 08/12 09:19_
 
 - **1X2:** 1 **1.53**  ·  X **4.00**  ·  2 **5.50**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.22**  ·  X2 **2.38**

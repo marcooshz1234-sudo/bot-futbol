@@ -1,13 +1,13 @@
 # FC Thun – Gent
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Visana Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:36_
+_Actualizadas: 08/12 09:19_
 
-- **1X2:** 1 **3.10**  ·  X **3.60**  ·  2 **2.15**
-- **Doble oportunidad:** 1X **1.67**  ·  12 **1.28**  ·  X2 **1.36**
+- **1X2:** 1 **3.70**  ·  X **3.75**  ·  2 **1.91**
+- **Doble oportunidad:** 1X **1.83**  ·  12 **1.25**  ·  X2 **1.28**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
@@ -21,31 +21,36 @@ _Actualizadas: 08/12 01:36_
     - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.00** · menos **1.12**
 - **Goles del local:**
-    - 0,5: más **1.30** · menos **3.40**
-    - 1,5: más **2.50** · menos **1.50**
-    - 2,5: más **6.00** · menos **1.12**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **7.00** · menos **1.10**
 - **Goles del visitante:**
-    - 0,5: más **1.18** · menos **4.50**
-    - 1,5: más **1.91** · menos **1.80**
-    - 2,5: más **4.00** · menos **1.22**
-    - 3,5: más **10.00** · menos **1.06**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
-    - 9,5: más **1.82** · menos **1.98**
-- **1X2 descanso:** 1 **3.60**  ·  X **2.30**  ·  2 **2.62**
+    - 9,5: más **1.80** · menos **1.91**
+- **Córners 1X2:** 1 **1.95**  ·  X **8.00**  ·  2 **2.05**
+- **1X2 descanso:** 1 **4.00**  ·  X **2.30**  ·  2 **2.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
-    - 1,5: más **1.83** · menos **1.83**
+    - 1,5: más **1.91** · menos **1.80**
     - 2,5: más **4.00** · menos **1.22**
     - 3,5: más **10.00** · menos **1.06**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
 - **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
-- **To Win Either Half:** 1 **2.00**  ·  2 **1.57**
-- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **3.00**
-- **Win Both Halves:** 1 **11.00**  ·  2 **6.50**
-- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.00**  ·  Home/No **6.50**  ·  Draw/No **13.00**  ·  Away/No **4.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.75**
+- **To Win Either Half:** 1 **2.20**  ·  2 **1.50**
+- **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **2.75**
+- **Win Both Halves:** 1 **15.00**  ·  2 **5.50**
+- **Results/Both Teams Score:** Home/Yes **6.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.60**  ·  Home/No **7.00**  ·  Draw/No **13.00**  ·  Away/No **3.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.75**
+- **Home Corners Over/Under:**
+    - 4,5: más **1.73** · menos **2.00**
+- **Away Corners Over/Under:**
+    - 4,5: más **1.83** · menos **1.83**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.98**  ·  Menos de 4.5 **1.82**
-- **Anytime Goal Scorer:** Aime Omgba **3.75**  ·  Laszlo Benes **5.50**  ·  Maksim Paskotsi **12.00**  ·  Mattias Kait **7.50**  ·  Patrik Kristal **6.00**  ·  Nicolas Burgy **10.00**  ·  Mohammed El Adfaoui **10.00**  ·  Mamadou Diallo **10.00**  ·  Nico Maier **5.50**  ·  Riccardo Braschi **3.25**  ·  Mouhamed Ngom **10.00**  ·  Olivier Mambwa **15.00**  ·  Abdoul Ayinde **8.00**  ·  Michel Ange Balikwisha **3.10**  ·  Max Dean **2.40**  ·  Momodou Sonko **4.00**  ·  Tibe De Vlieger **4.75**  ·  Matisse Samoise **6.00**  ·  Mathias Delorge-Knieper **8.00**  ·  Tiago Araujo **7.00**  ·  Gilles De Meyer **10.00**  ·  Christian Burgess **15.00**  ·  Furkan Dursun **3.00**  ·  Moctar Diop **2.75**  ·  Ibrahima Cisse **3.25**  ·  Matties Volckaert **7.00**  ·  Noah Christoffersson **3.25**  ·  Tom Strannegard **8.00**  ·  Mats Seiler **12.00**  ·  Abdelkahar Kadri **4.50**  ·  El Hadji Seck **4.75**  ·  Nils Reichmuth **4.75**  ·  Marc Gutbub **3.25**  ·  Jan Bamert **12.00**  ·  Dorian Derbaci **6.00**  ·  Nassim Zoukit **7.00**  ·  Justin Roth **10.00**  ·  Ashvin Balaruban **12.00**  ·  Adam Ilic **5.50**  ·  Fabio Fehr **8.00**  ·  Marco Burki **15.00**  ·  Lucien Dahler **12.00**  ·  Simon Lengen **3.25**  ·  Louis Passavant **12.00**  ·  Josue Vergara **2.40**  ·  Fabio Saiz **6.00**  ·  Abubakar Abdullahi **3.10**  ·  Ali Sylla **2.75**  ·  Gyano Vanderdonck **4.50**  ·  Siebe van der Heyden **10.00**  ·  Brighton Labeau **3.00**  ·  Leonardo Da Silva Lopes **7.00**  ·  Kyrell Wilson **3.75**  ·  Bi Goore **2.60**
+- **Anytime Goal Scorer:** Aime Omgba **3.40**  ·  Laszlo Benes **5.50**  ·  Maksim Paskotsi **12.00**  ·  Mattias Kait **7.50**  ·  Patrik Kristal **6.00**  ·  Nicolas Burgy **12.00**  ·  Mohammed El Adfaoui **9.50**  ·  Mamadou Diallo **9.50**  ·  Nico Maier **5.50**  ·  Riccardo Braschi **3.60**  ·  Mouhamed Ngom **9.50**  ·  Olivier Mambwa **15.00**  ·  Abdoul Ayinde **7.50**  ·  Michel Ange Balikwisha **3.00**  ·  Max Dean **2.30**  ·  Momodou Sonko **3.75**  ·  Tibe De Vlieger **4.75**  ·  Matisse Samoise **6.00**  ·  Mathias Delorge-Knieper **7.50**  ·  Tiago Araujo **6.00**  ·  Gilles De Meyer **9.50**  ·  Christian Burgess **15.00**  ·  Furkan Dursun **3.10**  ·  Moctar Diop **2.60**  ·  Ibrahima Cisse **3.10**  ·  Matties Volckaert **6.00**  ·  Noah Christoffersson **3.60**  ·  Tom Strannegard **9.50**  ·  Mats Seiler **12.00**  ·  Abdelkahar Kadri **4.00**  ·  El Hadji Seck **4.75**  ·  Nils Reichmuth **5.50**  ·  Marc Gutbub **3.60**  ·  Jan Bamert **12.00**  ·  Dorian Derbaci **6.00**  ·  Nassim Zoukit **7.50**  ·  Justin Roth **12.00**  ·  Ashvin Balaruban **12.00**  ·  Adam Ilic **5.50**  ·  Fabio Fehr **9.50**  ·  Marco Burki **15.00**  ·  Lucien Dahler **12.00**  ·  Simon Lengen **3.60**  ·  Louis Passavant **12.00**  ·  Josue Vergara **2.40**  ·  Fabio Saiz **6.00**  ·  Abubakar Abdullahi **3.00**  ·  Ali Sylla **2.60**  ·  Gyano Vanderdonck **4.00**  ·  Siebe van der Heyden **9.50**  ·  Brighton Labeau **3.10**  ·  Leonardo Da Silva Lopes **6.00**  ·  Kyrell Wilson **3.40**  ·  Bi Goore **2.60**
 
 ## Estadísticas de equipo
 | | FC Thun (total) | FC Thun en casa | Gent (total) | Gent fuera |

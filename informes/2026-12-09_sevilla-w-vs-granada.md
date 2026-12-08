@@ -1,10 +1,10 @@
 # Sevilla W – Granada
 **Liga F** · Regular Season - 13 · 09/12/2026 20:00 (hora España) · Estadio Guadalquivir
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:35_
+_Actualizadas: 08/12 09:18_
 
 - **1X2:** 1 **1.67**  ·  X **3.50**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.22**  ·  X2 **2.00**
@@ -43,7 +43,7 @@ _Actualizadas: 08/12 01:35_
 - **Win Both Halves:** 1 **5.00**  ·  2 **19.00**
 - **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **5.00**  ·  Away/Yes **8.50**  ·  Home/No **2.75**  ·  Draw/No **11.00**  ·  Away/No **8.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.38**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.02**  ·  Menos de 4 **1.78**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.40**  ·  Menos de 4 **2.20**
 
 ## Estadísticas de equipo
 | | Sevilla W (total) | Sevilla W en casa | Granada (total) | Granada fuera |

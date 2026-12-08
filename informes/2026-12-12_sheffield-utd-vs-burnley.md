@@ -1,10 +1,10 @@
 # Sheffield Utd – Burnley
 **Championship** · Regular Season - 21 · 12/12/2026 16:00 (hora España) · Bramall Lane
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 08:42_
+_Actualizadas: 08/12 09:19_
 
 - **1X2:** 1 **1.85**  ·  X **3.70**  ·  2 **3.70**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.28**  ·  X2 **1.91**

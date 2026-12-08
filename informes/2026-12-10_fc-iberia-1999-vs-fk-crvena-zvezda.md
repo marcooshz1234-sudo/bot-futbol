@@ -1,17 +1,17 @@
 # FC Iberia 1999 – FK Crvena Zvezda
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Mikheil Meskhi Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:35_
+_Actualizadas: 08/12 09:19_
 
-- **1X2:** 1 **5.25**  ·  X **4.10**  ·  2 **1.57**
-- **Doble oportunidad:** 1X **2.30**  ·  12 **1.22**  ·  X2 **1.17**
-- **Ambos marcan:** Sí **1.67**  ·  No **2.10**
+- **1X2:** 1 **6.00**  ·  X **4.33**  ·  2 **1.50**
+- **Doble oportunidad:** 1X **2.50**  ·  12 **1.20**  ·  X2 **1.12**
+- **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
     - 1,5: más **1.18** · menos **4.50**
-    - 2,5: más **1.62** · menos **2.25**
+    - 2,5: más **1.60** · menos **2.30**
     - 3,5: más **2.50** · menos **1.50**
     - 4,5: más **4.33** · menos **1.20**
     - 5,5: más **9.00** · menos **1.07**
@@ -20,34 +20,39 @@ _Actualizadas: 08/12 01:35_
     - 1,5: más **2.25** · menos **1.57**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
-    - 0,5: más **1.44** · menos **2.62**
-    - 1,5: más **3.40** · menos **1.30**
-    - 2,5: más **10.00** · menos **1.06**
+    - 0,5: más **1.50** · menos **2.50**
+    - 1,5: más **3.50** · menos **1.28**
+    - 2,5: más **11.00** · menos **1.05**
 - **Goles del visitante:**
-    - 0,5: más **1.11** · menos **6.50**
-    - 1,5: más **1.57** · menos **2.25**
-    - 2,5: más **2.75** · menos **1.40**
-    - 3,5: más **6.00** · menos **1.12**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.50** · menos **2.50**
+    - 2,5: más **2.62** · menos **1.44**
+    - 3,5: más **5.50** · menos **1.14**
     - 4,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
     - 9: más **1.82** · menos **1.98**
     - 9,5: más **2.00** · menos **1.73**
-- **1X2 descanso:** 1 **5.00**  ·  X **2.50**  ·  2 **2.10**
+- **Córners 1X2:** 1 **3.20**  ·  X **8.50**  ·  2 **1.44**
+- **1X2 descanso:** 1 **5.50**  ·  X **2.50**  ·  2 **2.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.83** · menos **1.83**
-    - 2,5: más **3.75** · menos **1.25**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **9.00** · menos **1.07**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
-- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
-- **To Win Either Half:** 1 **2.75**  ·  2 **1.33**
-- **To Score In Both Halves By Teams:** 1 **5.50**  ·  2 **2.25**
-- **Win Both Halves:** 1 **21.00**  ·  2 **4.00**
-- **Results/Both Teams Score:** Home/Yes **8.50**  ·  Draw/Yes **5.00**  ·  Away/Yes **3.10**  ·  Home/No **10.00**  ·  Draw/No **15.00**  ·  Away/No **3.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **2.88**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
-- **Away Player Shots On Target Total:** Rade Krunic **29.00**  ·  Timi Elsnik **51.00**  ·  Vasilije Kostov **23.00**  ·  Vladimir Lucic **23.00**  ·  Adem Avdic **41.00**  ·  Prado Rodrigao **15.00**  ·  Milos Veljkovic **26.00**  ·  Franklin Tebo **15.00**  ·  Phillip Cancar **26.00**  ·  Aleksandar Katai **29.00**  ·  Mirko Ivanic **10.00**  ·  Tomas Handel **51.00**  ·  Kim Ye-Geon **17.00**  ·  Bamba Dieng **7.00**  ·  Mahmudu Bajo **13.00**  ·  Marko Arnautovic **13.00**  ·  Mihailo Ristic **26.00**
-- **Anytime Goal Scorer:** Sebastian Figueredo **12.00**  ·  Rade Krunic **6.50**  ·  Mohammad Abu Fani **5.50**  ·  Timi Elsnik **6.00**  ·  Vakho Bedoshvili **6.50**  ·  Loizos Loizou **2.62**  ·  Zviad Natchkebia **5.50**  ·  Vasilije Kostov **3.60**  ·  Vladimir Lucic **3.60**  ·  Adem Avdic **6.50**  ·  Prado Rodrigao **12.00**  ·  Yuta Nakayama **6.50**  ·  Kristiyan Balov **2.50**  ·  Milos Veljkovic **12.00**  ·  Franklin Tebo **10.00**  ·  Muhammed Cham Saracevic **3.60**  ·  Phillip Cancar **13.00**  ·  Osman Bukari **3.60**  ·  Aleksandar Katai **2.38**  ·  Mirko Ivanic **2.62**  ·  Stefan Gudelj **10.00**  ·  Tomas Handel **5.50**  ·  Derrick Luckassen **10.00**  ·  Dimitrije Saric **2.88**  ·  Nikoloz Dadiani **9.00**  ·  Nika Sikharulashvili **4.00**  ·  Giorgi Kutsia **8.00**  ·  Andria Bartishvili **4.50**  ·  Bakar Kardava **10.00**  ·  Giorgi Kobuladze **12.00**  ·  Matej Strika **7.00**  ·  Lado Chikhradze **4.00**  ·  Amiran Dzagania **4.00**  ·  Matej Gashtarov **5.50**  ·  Kim Ye-Geon **2.62**  ·  Stephen Ende **4.33**  ·  Daniel Kvartskhava **6.50**  ·  Ibrahim Alhassan **7.00**  ·  Eldar Kuliyev **9.00**  ·  Jemal-Giorgi Jinjolava **10.00**  ·  Alexander Amisulashvili **13.00**  ·  Jean-Marc Tiboue **12.00**  ·  Nikoloz Bochorishvili **13.00**  ·  Bamba Dieng **2.20**  ·  Mahmudu Bajo **5.50**  ·  Marko Arnautovic **2.05**  ·  Mihailo Ristic **7.00**  ·  Vahid Selimovic **13.00**  ·  Lucas Cafe **4.50**  ·  Giorgi Beridze **7.00**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **3.00**  ·  2 **1.28**
+- **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **2.20**
+- **Win Both Halves:** 1 **23.00**  ·  2 **3.75**
+- **Results/Both Teams Score:** Home/Yes **9.50**  ·  Draw/Yes **5.50**  ·  Away/Yes **3.00**  ·  Home/No **11.00**  ·  Draw/No **15.00**  ·  Away/No **2.75**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **2.88**
+- **Home Corners Over/Under:**
+    - 3,5: más **1.83** · menos **1.83**
+- **Away Corners Over/Under:**
+    - 5,5: más **2.00** · menos **1.73**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.50**
+- **Away Player Shots On Target Total:** Rade Krunic **29.00**  ·  Timi Elsnik **51.00**  ·  Vasilije Kostov **21.00**  ·  Vladimir Lucic **21.00**  ·  Adem Avdic **41.00**  ·  Prado Rodrigao **15.00**  ·  Milos Veljkovic **26.00**  ·  Franklin Tebo **13.00**  ·  Phillip Cancar **26.00**  ·  Aleksandar Katai **29.00**  ·  Mirko Ivanic **9.50**  ·  Tomas Handel **41.00**  ·  Kim Ye-Geon **15.00**  ·  Bamba Dieng **6.50**  ·  Mahmudu Bajo **13.00**  ·  Marko Arnautovic **12.00**  ·  Mihailo Ristic **26.00**
+- **Anytime Goal Scorer:** Sebastian Figueredo **13.00**  ·  Rade Krunic **6.50**  ·  Mohammad Abu Fani **5.00**  ·  Timi Elsnik **6.00**  ·  Vakho Bedoshvili **6.50**  ·  Loizos Loizou **2.62**  ·  Zviad Natchkebia **6.00**  ·  Vasilije Kostov **3.50**  ·  Vladimir Lucic **3.50**  ·  Adem Avdic **6.50**  ·  Prado Rodrigao **11.00**  ·  Yuta Nakayama **6.50**  ·  Kristiyan Balov **2.50**  ·  Milos Veljkovic **11.00**  ·  Franklin Tebo **10.00**  ·  Muhammed Cham Saracevic **3.50**  ·  Phillip Cancar **13.00**  ·  Osman Bukari **3.50**  ·  Aleksandar Katai **2.38**  ·  Mirko Ivanic **2.50**  ·  Stefan Gudelj **10.00**  ·  Tomas Handel **5.00**  ·  Derrick Luckassen **10.00**  ·  Dimitrije Saric **2.88**  ·  Nikoloz Dadiani **9.00**  ·  Nika Sikharulashvili **4.33**  ·  Giorgi Kutsia **8.00**  ·  Andria Bartishvili **5.00**  ·  Bakar Kardava **10.00**  ·  Giorgi Kobuladze **13.00**  ·  Matej Strika **7.00**  ·  Lado Chikhradze **4.33**  ·  Amiran Dzagania **4.33**  ·  Matej Gashtarov **5.00**  ·  Kim Ye-Geon **2.50**  ·  Stephen Ende **4.50**  ·  Daniel Kvartskhava **6.50**  ·  Ibrahim Alhassan **7.00**  ·  Eldar Kuliyev **9.00**  ·  Jemal-Giorgi Jinjolava **11.00**  ·  Alexander Amisulashvili **13.00**  ·  Jean-Marc Tiboue **13.00**  ·  Nikoloz Bochorishvili **13.00**  ·  Bamba Dieng **2.05**  ·  Mahmudu Bajo **5.00**  ·  Marko Arnautovic **1.95**  ·  Mihailo Ristic **7.00**  ·  Vahid Selimovic **13.00**  ·  Lucas Cafe **5.00**  ·  Giorgi Beridze **7.00**
 
 ## Estadísticas de equipo
 | | FC Iberia 1999 (total) | FC Iberia 1999 en casa | FK Crvena Zvezda (total) | FK Crvena Zvezda fuera |

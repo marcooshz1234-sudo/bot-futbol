@@ -1,7 +1,7 @@
 # Academico Viseu – Arouca
 **Primeira Liga** · Regular Season - 14 · 11/12/2026 21:15 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:36_

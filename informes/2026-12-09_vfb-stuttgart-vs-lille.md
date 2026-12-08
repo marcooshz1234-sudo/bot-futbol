@@ -1,10 +1,10 @@
 # VfB Stuttgart – Lille
 **Champions League** · League Stage - 6 · 09/12/2026 21:00 (hora España) · MHP Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:35_
+_Actualizadas: 08/12 09:18_
 
 - **1X2:** 1 **1.80**  ·  X **4.10**  ·  2 **3.90**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.22**  ·  X2 **1.95**

@@ -1,10 +1,10 @@
 # Derby – Bristol City
 **Championship** · Regular Season - 20 · 09/12/2026 20:45 (hora España) · Pride Park Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:35_
+_Actualizadas: 08/12 09:18_
 
 - **1X2:** 1 **2.60**  ·  X **3.25**  ·  2 **2.70**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.50**

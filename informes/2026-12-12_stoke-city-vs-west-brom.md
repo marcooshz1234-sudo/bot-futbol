@@ -1,10 +1,10 @@
 # Stoke City – West Brom
 **Championship** · Regular Season - 21 · 12/12/2026 13:30 (hora España) · Bet365 Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 08:42_
+_Actualizadas: 08/12 09:19_
 
 - **1X2:** 1 **2.55**  ·  X **3.25**  ·  2 **2.62**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.50**
@@ -28,7 +28,7 @@ _Actualizadas: 07/12 08:42_
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **6.50** · menos **1.11**
 - **Córners más/menos:**
-    - 10,5: más **2.00** · menos **1.80**
+    - 10,5: más **1.91** · menos **1.80**
 - **Córners 1X2:** 1 **1.95**  ·  X **8.00**  ·  2 **2.05**
 - **1X2 descanso:** 1 **3.20**  ·  X **2.10**  ·  2 **3.40**
 - **Goals Over/Under - Second Half:**

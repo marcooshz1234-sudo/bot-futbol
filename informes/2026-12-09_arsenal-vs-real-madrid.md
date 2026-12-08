@@ -1,10 +1,10 @@
 # Arsenal – Real Madrid
 **Champions League** · League Stage - 6 · 09/12/2026 21:00 (hora España) · Emirates Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:35_
+_Actualizadas: 08/12 09:18_
 
 - **1X2:** 1 **2.15**  ·  X **4.00**  ·  2 **2.88**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.22**  ·  X2 **1.67**
@@ -138,7 +138,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Arsenal:** B. Saka (baja, Thigh Injury); M. Zubimendi (baja, Muscle Injury)
-**Real Madrid:** R. Asencio (baja, Broken Leg); I. Konate (baja, Muscle Injury); Rodrygo (baja, Knee Injury - ACL); K. Mbappe (duda, Leg Injury)
+**Real Madrid:** R. Asencio (baja, Broken Leg); I. Konate (baja, Muscle Injury); F. Mendy (baja, Off the Roster); Rodrygo (baja, Knee Injury - ACL)
 
 ## Enfrentamientos directos recientes
 - 2025-04-16 · UEFA Champions League: Real Madrid 1-2 Arsenal

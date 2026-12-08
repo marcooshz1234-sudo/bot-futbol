@@ -1,10 +1,10 @@
 # Atletico Madrid W – Granad. Tenerife W
 **Liga F** · Regular Season - 13 · 08/12/2026 16:00 (hora España) · Centro Deportivo Wanda
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:34_
+_Actualizadas: 08/12 09:17_
 
 - **1X2:** 1 **1.38**  ·  X **4.33**  ·  2 **6.25**
 - **Doble oportunidad:** 1X **1.08**  ·  12 **1.14**  ·  X2 **2.75**
@@ -32,7 +32,7 @@ _Actualizadas: 08/12 01:34_
     - 2,5: más **9.00** · menos **1.04**
 - **Córners más/menos:**
     - 8: más **1.82** · menos **1.98**
-    - 8,5: más **2.00** · menos **1.73**
+    - 8,5: más **2.00** · menos **1.80**
 - **1X2 descanso:** 1 **1.80**  ·  X **2.60**  ·  2 **6.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
@@ -46,7 +46,7 @@ _Actualizadas: 08/12 01:34_
 - **Win Both Halves:** 1 **3.40**  ·  2 **26.00**
 - **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **5.50**  ·  Away/Yes **11.00**  ·  Home/No **2.50**  ·  Draw/No **17.00**  ·  Away/No **13.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **2.88**
-- **Total Corners (1st Half):** Más de 3.5 **1.72**  ·  Menos de 3.5 **2.08**  ·  Exactamente 4 **5.00**  ·  Más de 4 **2.50**  ·  Menos de 4 **2.05**
+- **Total Corners (1st Half):** Más de 3.5 **1.72**  ·  Menos de 3.5 **2.08**  ·  Exactamente 4 **5.00**  ·  Más de 4 **2.02**  ·  Menos de 4 **1.78**
 
 ## Estadísticas de equipo
 | | Atletico Madrid W (total) | Atletico Madrid W en casa | Granad. Tenerife W (total) | Granad. Tenerife W fuera |

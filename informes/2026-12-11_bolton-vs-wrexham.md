@@ -1,10 +1,10 @@
 # Bolton – Wrexham
 **Championship** · Regular Season - 21 · 11/12/2026 21:00 (hora España) · Toughsheet Community Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 08:42_
+_Actualizadas: 08/12 09:19_
 
 - **1X2:** 1 **2.90**  ·  X **3.40**  ·  2 **2.20**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.30**  ·  X2 **1.40**

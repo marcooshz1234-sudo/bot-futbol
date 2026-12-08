@@ -1,15 +1,16 @@
 # FC Levante Badalona W – Valencia W
 **Liga F** · Regular Season - 13 · 08/12/2026 13:00 (hora España) · Municipal Les Planes
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 02:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:34_
+_Actualizadas: 08/12 09:17_
 
-- **1X2:** 1 **1.67**  ·  X **3.50**  ·  2 **4.20**
+- **1X2:** 1 **1.70**  ·  X **3.50**  ·  2 **4.10**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.22**  ·  X2 **2.00**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
+    - 0,5: más **1.05** · menos **8.50**
     - 1,5: más **1.25** · menos **3.75**
     - 2,5: más **1.85** · menos **1.95**
     - 3,5: más **3.25** · menos **1.33**
@@ -29,7 +30,7 @@ _Actualizadas: 08/12 01:34_
     - 1,5: más **3.50** · menos **1.28**
     - 2,5: más **8.50** · menos **1.05**
 - **Córners más/menos:**
-    - 8,5: más **1.91** · menos **1.80**
+    - 8,5: más **1.98** · menos **1.82**
 - **1X2 descanso:** 1 **2.20**  ·  X **2.25**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -43,7 +44,7 @@ _Actualizadas: 08/12 01:34_
 - **Win Both Halves:** 1 **5.00**  ·  2 **19.00**
 - **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **5.00**  ·  Away/Yes **8.50**  ·  Home/No **2.75**  ·  Draw/No **11.00**  ·  Away/No **8.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.40**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.02**  ·  Menos de 4 **1.78**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.40**  ·  Menos de 4 **2.10**
 
 ## Estadísticas de equipo
 | | FC Levante Badalona W (total) | FC Levante Badalona W en casa | Valencia W (total) | Valencia W fuera |
