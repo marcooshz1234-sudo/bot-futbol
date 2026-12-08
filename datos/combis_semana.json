@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-08",
- "generado": "2026-12-08T11:44+01:00",
+ "generado": "2026-12-08T12:17+01:00",
  "rango": [
   "2026-12-08",
   "2026-12-11"
@@ -445,21 +445,9 @@
      "lado": "L",
      "partido": "Villarreal–Sabah FA",
      "hora": "2026-12-08T18:45"
-    },
-    {
-     "sel": "1635749|Player Fouls Committed|Logan Costa - 1",
-     "texto": "Logan Costa: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-1-0-2-1)",
-     "nota": 0.9140000000000001,
-     "equipo": "Villarreal",
-     "lado": "L",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45"
     }
    ],
-   "cuota": 6.88
+   "cuota": 4.38
   },
   {
    "equipo": "Sabah FA",
@@ -1743,14 +1731,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/209.png"
     },
     {
-     "sel": "1635749|Player Fouls Committed|Logan Costa - 1",
-     "texto": "Logan Costa: comete 1+ falta",
-     "cuota": 1.57,
+     "sel": "1635749|Away Player Shots|Umarali Rakhmonaliev - 1",
+     "texto": "Umarali Rakhmonaliev: 1+ remate",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-1-0-2-1)",
-     "nota": 0.9140000000000001,
-     "equipo": "Villarreal",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 1,92 por 90' (3-1-1-4-0-2)",
+     "nota": 0.864,
+     "equipo": "Sabah FA",
+     "lado": "V",
      "partido": "Villarreal–Sabah FA",
      "hora": "2026-12-08T18:45",
      "liga": "Champions League",
@@ -1857,7 +1845,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/645.png"
     }
    ],
-   "cuota": 36.64,
+   "cuota": 33.61,
    "prob": 0.152,
    "clave": "dia-2026-12-08-a",
    "titulo": "📅 La del martes · A",
@@ -1867,11 +1855,11 @@
   {
    "patas": [
     {
-     "sel": "1635749|Away Player Shots|Umarali Rakhmonaliev - 1",
-     "texto": "Umarali Rakhmonaliev: 1+ remate",
+     "sel": "1635749|Away Player Shots|Joy-Lance Mickels - 2",
+     "texto": "Joy-Lance Mickels: 2+ remates",
      "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,92 por 90' (3-1-1-4-0-2)",
+     "dato": "cumple 5/6 siendo titular · 3,30 por 90' (2-8-2-6-2-1)",
      "nota": 0.864,
      "equipo": "Sabah FA",
      "lado": "V",
