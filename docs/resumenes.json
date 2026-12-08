@@ -4745,14 +4745,14 @@
   },
   "2026-12-08": {
     "dia": "2026-12-08",
-    "total": 4,
+    "total": 5,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 4,
+      "pendiente": 5,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 4
+      "sin_resolver": 5
     },
     "combis": [
       {
@@ -4778,13 +4778,19 @@
         "titulo": "🃏 LA DE LOS TAPADOS 🃏",
         "estado": "pendiente",
         "cuota": 9.83
+      },
+      {
+        "id": "2026-12-08-loca-th-0600-x500",
+        "titulo": "🧨 LA LOCURA DE x60,26 🧨",
+        "estado": "pendiente",
+        "cuota": 60.26
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 16
+      "total": 21
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 COMBI POR 27,75 🤑💸 · 27,75 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,70 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 9,83 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 COMBI POR 27,75 🤑💸 · 27,75 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,70 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 9,83 · pendiente\n⏳ 🧨 LA LOCURA DE x60,26 🧨 · 60,26 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
   }
 }
