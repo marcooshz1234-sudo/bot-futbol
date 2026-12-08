@@ -1,7 +1,7 @@
 # Preston – Portsmouth
 **Championship** · Regular Season - 20 · 09/12/2026 20:45 (hora España) · Deepdale Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 16:10_

@@ -1,13 +1,9 @@
 # Próximos partidos
 
-_Actualizado el 08/12/2026 16:11 (hora España). Partidos guardados en la base de datos: 3166._
+_Actualizado el 08/12/2026 19:16 (hora España). Partidos guardados en la base de datos: 3168._
 
 
 ## Martes 08/12
-- 18:00 · Liga F · [Barcelona W – Espanyol W](informes/2026-12-08_barcelona-w-vs-espanyol-w.md) · 1X2: 1.03 / 17.00 / 41.00
-- 18:45 · Champions League · [Villarreal – Sabah FA](informes/2026-12-08_villarreal-vs-sabah-fa.md) · 1X2: 1.17 / 7.50 / 15.00
-- 18:45 · Champions League · [Viking – Feyenoord](informes/2026-12-08_viking-vs-feyenoord.md) · 1X2: 2.15 / 3.90 / 3.00
-- 19:00 · Liga F · [Real Madrid W – Madrid CFF W](informes/2026-12-08_real-madrid-w-vs-madrid-cff-w.md) · 1X2: 1.17 / 7.00 / 12.00
 - 20:45 · Championship · [Millwall – Sheffield Utd](informes/2026-12-08_millwall-vs-sheffield-utd.md) · 1X2: 2.50 / 3.25 / 2.80
 - 20:45 · Championship · [West Brom – Cardiff](informes/2026-12-08_west-brom-vs-cardiff.md) · 1X2: 1.62 / 4.10 / 5.00
 - 20:45 · Championship · [Blackburn – Norwich](informes/2026-12-08_blackburn-vs-norwich.md) · 1X2: 3.30 / 3.50 / 2.05
@@ -226,3 +222,10 @@ _Actualizado el 08/12/2026 16:11 (hora España). Partidos guardados en la base d
 - 21:00 · Copa del Rey · [Zaragoza – Barcelona](informes/2026-12-15_zaragoza-vs-barcelona.md)
 - 21:00 · Copa del Rey · [FC Cartagena – Sevilla](informes/2026-12-15_fc-cartagena-vs-sevilla.md)
 - 21:00 · Copa del Rey · [Antequera – Villarreal](informes/2026-12-15_antequera-vs-villarreal.md)
+
+## Miércoles 16/12
+- 18:45 · KNVB Beker · [GVVV Veenendaal – Feyenoord](informes/2026-12-16_gvvv-veenendaal-vs-feyenoord.md)
+- 19:00 · Copa del Rey · [Girona – Alaves](informes/2026-12-16_girona-vs-alaves.md)
+- 19:00 · Copa del Rey · [Castellón – Albacete](informes/2026-12-16_castellon-vs-albacete.md)
+- 19:00 · Copa del Rey · [Reddis – Real Sociedad](informes/2026-12-16_reddis-vs-real-sociedad.md)
+- 19:00 · Taça de Portugal · [Maritimo – Lusitânia Lourosa](informes/2026-12-16_maritimo-vs-lusitania-lourosa.md)

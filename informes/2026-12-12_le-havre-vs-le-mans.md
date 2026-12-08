@@ -1,7 +1,7 @@
 # Le Havre – Le Mans
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Stade Océane
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:37_

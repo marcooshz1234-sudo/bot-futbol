@@ -1,7 +1,7 @@
 # Manchester United – RB Leipzig
 **Champions League** · League Stage - 6 · 08/12/2026 21:00 (hora España) · Old Trafford
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 16:09_

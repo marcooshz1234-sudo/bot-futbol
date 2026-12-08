@@ -10,7 +10,7 @@
    "prob_cuota": 0.311
   },
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 30,
+   "n": 31,
    "verdes": 17,
    "rojos": 4,
    "nulos": 0,
@@ -54,6 +54,15 @@
    "resueltos_con_cuota": 5,
    "prob_cuota": 1.904
   },
+  "TipsAnalistas": {
+   "n": 20,
+   "verdes": 11,
+   "rojos": 6,
+   "nulos": 0,
+   "unidades": 0.2,
+   "resueltos_con_cuota": 12,
+   "prob_cuota": 6.961
+  },
   "Lafiebredelpick": {
    "n": 20,
    "verdes": 10,
@@ -62,15 +71,6 @@
    "unidades": -0.53,
    "resueltos_con_cuota": 3,
    "prob_cuota": 2.453
-  },
-  "TipsAnalistas": {
-   "n": 19,
-   "verdes": 11,
-   "rojos": 6,
-   "nulos": 0,
-   "unidades": 0.2,
-   "resueltos_con_cuota": 12,
-   "prob_cuota": 6.961
   },
   "TipsPro🤙": {
    "n": 18,
@@ -247,7 +247,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 52,
+   "n": 53,
    "verdes": 33,
    "rojos": 13,
    "nulos": 0,
@@ -1425,17 +1425,33 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Crear apuesta Empate o PSG + Más de 0.5 goles 1ª mitad": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "equipo": {
   "—": {
-   "n": 229,
+   "n": 230,
    "verdes": 54,
    "rojos": 26,
    "nulos": 0,
    "unidades": 10.37,
    "resueltos_con_cuota": 69,
    "prob_cuota": 44.416
+  },
+  "Barcelona": {
+   "n": 8,
+   "verdes": 5,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 2.91,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 3.276
   },
   "Almeria": {
    "n": 7,
@@ -1463,15 +1479,6 @@
    "unidades": -0.7,
    "resueltos_con_cuota": 4,
    "prob_cuota": 2.11
-  },
-  "Barcelona": {
-   "n": 7,
-   "verdes": 5,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 2.91,
-   "resueltos_con_cuota": 5,
-   "prob_cuota": 3.276
   },
   "Real Betis": {
    "n": 4,
@@ -2057,7 +2064,7 @@
    "prob_cuota": 55.737
   },
   "goles": {
-   "n": 84,
+   "n": 86,
    "verdes": 22,
    "rojos": 14,
    "nulos": 0,
@@ -2066,7 +2073,7 @@
    "prob_cuota": 25.33
   },
   "casa/fuera": {
-   "n": 78,
+   "n": 79,
    "verdes": 20,
    "rojos": 13,
    "nulos": 0,
@@ -2084,7 +2091,7 @@
    "prob_cuota": 11.774
   },
   "racha": {
-   "n": 29,
+   "n": 30,
    "verdes": 6,
    "rojos": 7,
    "nulos": 0,
@@ -2122,7 +2129,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 120,
+   "n": 121,
    "verdes": 44,
    "rojos": 24,
    "nulos": 0,
@@ -2149,7 +2156,7 @@
    "prob_cuota": 33.702
   },
   "1,80-2,20": {
-   "n": 46,
+   "n": 47,
    "verdes": 19,
    "rojos": 11,
    "nulos": 0,
@@ -2167,7 +2174,7 @@
  },
  "liga": {
   "?": {
-   "n": 72,
+   "n": 73,
    "verdes": 25,
    "rojos": 7,
    "nulos": 0,
@@ -2203,7 +2210,7 @@
    "prob_cuota": 14.02
   },
   "UEFA Champions League": {
-   "n": 29,
+   "n": 30,
    "verdes": 7,
    "rojos": 4,
    "nulos": 0,
@@ -2320,7 +2327,7 @@
  },
  "lado": {
   "partido": {
-   "n": 209,
+   "n": 210,
    "verdes": 42,
    "rojos": 20,
    "nulos": 0,
@@ -2329,7 +2336,7 @@
    "prob_cuota": 34.24
   },
   "local": {
-   "n": 83,
+   "n": 84,
    "verdes": 48,
    "rojos": 24,
    "nulos": 0,
@@ -2349,7 +2356,7 @@
  },
  "por_que": {
   "—": {
-   "n": 267,
+   "n": 269,
    "verdes": 76,
    "rojos": 47,
    "nulos": 0,
@@ -2423,7 +2430,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 333,
+   "n": 334,
    "verdes": 116,
    "rojos": 56,
    "nulos": 0,
@@ -2432,7 +2439,7 @@
    "prob_cuota": 90.895
   },
   "sin valor": {
-   "n": 7,
+   "n": 8,
    "verdes": 5,
    "rojos": 2,
    "nulos": 0,

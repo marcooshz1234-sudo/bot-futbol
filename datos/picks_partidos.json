@@ -331,54 +331,6 @@
  ],
  "2026-12-08": [
   {
-   "partido_id": 1573656,
-   "fecha": "2026-12-08T12:00",
-   "local": "Athletic Club W",
-   "visitante": "Deportivo Alavés W",
-   "liga": "Liga F",
-   "datos": [
-    "El Athletic Club W no ha perdido en casa en sus últimos 6 partidos (2V 4E).",
-    "El Deportivo Alavés W no ha ganado fuera en sus últimos 6 partidos.",
-    "El Deportivo Alavés W solo ha ganado 1 de sus últimos 5.",
-    "El Deportivo Alavés W ha marcado en 7 de sus últimos 10.",
-    "El Athletic Club W ha encajado en 8 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1573656|To Win Either Half|Home",
-     "texto": "Athletic Club W gana alguna de las dos partes",
-     "cuota": 1.36,
-     "prob": 0.59
-    },
-    {
-     "sel": "1573656|Total - Away|Over 0.5",
-     "texto": "Deportivo Alavés W marca",
-     "cuota": 1.57,
-     "prob": 0.49
-    }
-   ]
-  },
-  {
-   "partido_id": 1573658,
-   "fecha": "2026-12-08T13:00",
-   "local": "FC Levante Badalona W",
-   "visitante": "Valencia W",
-   "liga": "Liga F",
-   "datos": [
-    "El Valencia W ha marcado en 5 de sus últimos 10.",
-    "El FC Levante Badalona W ha encajado en 9 de sus últimos 10.",
-    "Los partidos del FC Levante Badalona W llevan 4,0 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1573658|Total - Away|Over 0.5",
-     "texto": "Valencia W marca",
-     "cuota": 1.53,
-     "prob": 0.5
-    }
-   ]
-  },
-  {
    "partido_id": 1576548,
    "fecha": "2026-12-08T15:00",
    "local": "Amarante",
@@ -386,23 +338,23 @@
    "liga": "Segunda Liga",
    "datos": [
     "El AVS no ha ganado ninguno de sus últimos 5.",
-    "El AVS ha marcado en 8 de sus últimos 10.",
+    "El AVS ha marcado en 9 de sus últimos 10.",
     "El Amarante ha encajado en 9 de sus últimos 10.",
     "Los partidos del Amarante llevan 2,6 goles de media (últimos 8).",
-    "Los partidos del AVS llevan 3,5 goles de media (últimos 8)."
+    "Los partidos del AVS llevan 3,4 goles de media (últimos 8)."
    ],
    "picks": [
     {
      "sel": "1576548|Corners 1x2|Home",
      "texto": "Amarante hace más córners",
      "cuota": 1.4,
-     "prob": 0.56
+     "prob": 0.57
     },
     {
      "sel": "1576548|Home Corners Over/Under|Over 5.5",
      "texto": "Amarante hace más de 5,5 córners",
      "cuota": 1.8,
-     "prob": 0.54
+     "prob": 0.56
     },
     {
      "sel": "1576548|Total - Away|Over 0.5",
@@ -414,7 +366,7 @@
      "sel": "1576548|Both Teams Score|Yes",
      "texto": "Ambos marcan en Amarante–AVS",
      "cuota": 1.8,
-     "prob": 0.43
+     "prob": 0.44
     }
    ]
   },
@@ -425,12 +377,19 @@
    "visitante": "Granad. Tenerife W",
    "liga": "Liga F",
    "datos": [
+    "El Atletico Madrid W ha ganado 8 de sus últimos 10.",
+    "El Granad. Tenerife W no ha ganado en 5 de sus últimos 10.",
+    "El Atletico Madrid W no ha perdido en casa en sus últimos 6 partidos (6V 0E).",
     "El Granad. Tenerife W ha marcado en 8 de sus últimos 10.",
-    "El Atletico Madrid W ha encajado en 6 de sus últimos 10.",
-    "Los partidos del Atletico Madrid W llevan 3,5 goles de media (últimos 8).",
-    "Los partidos del Granad. Tenerife W llevan 3,5 goles de media (últimos 8)."
+    "El Atletico Madrid W ha encajado en 5 de sus últimos 10."
    ],
    "picks": [
+    {
+     "sel": "1573657|Match Winner|Home",
+     "texto": "Gana el Atletico Madrid W",
+     "cuota": 1.38,
+     "prob": 0.59
+    },
     {
      "sel": "1573657|Total - Away|Over 0.5",
      "texto": "Granad. Tenerife W marca",
@@ -441,7 +400,7 @@
      "sel": "1573657|Both Teams Score|Yes",
      "texto": "Ambos marcan en Atletico Madrid W–Granad. Tenerife W",
      "cuota": 1.8,
-     "prob": 0.45
+     "prob": 0.44
     }
    ]
   },
@@ -452,39 +411,29 @@
    "visitante": "Sabah FA",
    "liga": "Champions",
    "datos": [
+    "El Sabah FA ha marcado en 9 de sus últimos 10.",
+    "El Villarreal ha encajado en 7 de sus últimos 10.",
     "Los partidos del Villarreal llevan 3,1 goles de media (últimos 8).",
     "Los partidos del Sabah FA llevan 4,1 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1635749|Player Fouls Committed|Pape Gueye - 1",
-     "texto": "Pape Gueye comete 1+ faltas",
-     "cuota": 1.36,
-     "prob": 0.95
-    },
-    {
-     "sel": "1635749|Player Fouls Committed|Tani Oluwaseyi - 1",
-     "texto": "Tani Oluwaseyi comete 1+ faltas",
-     "cuota": 1.25,
-     "prob": 0.81
-    },
-    {
-     "sel": "1635749|Player Fouls Committed|Logan Costa - 1",
-     "texto": "Logan Costa comete 1+ faltas",
-     "cuota": 1.57,
-     "prob": 0.81
-    },
-    {
-     "sel": "1635749|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Villarreal–Sabah FA",
-     "cuota": 1.44,
-     "prob": 0.55
-    },
-    {
      "sel": "1635749|Home Team Total Cards|Over 1.5",
      "texto": "Villarreal ve más de 1,5 tarjetas",
      "cuota": 1.73,
      "prob": 0.52
+    },
+    {
+     "sel": "1635749|Total - Away|Over 0.5",
+     "texto": "Sabah FA marca",
+     "cuota": 1.62,
+     "prob": 0.48
+    },
+    {
+     "sel": "1635749|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Villarreal–Sabah FA",
+     "cuota": 1.75,
+     "prob": 0.45
     }
    ]
   },
@@ -496,7 +445,6 @@
    "liga": "Champions",
    "datos": [
     "El Viking no ha perdido en 4 de sus últimos 7.",
-    "La cuota de que gane Viking ha bajado de 2,5 a 2,15: el mercado lo ve más claro",
     "El Feyenoord no ha ganado ninguno de sus últimos 5."
    ],
    "picks": [
@@ -544,7 +492,7 @@
      "sel": "1573662|Total - Home|Over 2.5",
      "texto": "Real Madrid W marca 3 o más",
      "cuota": 1.57,
-     "prob": 0.57
+     "prob": 0.58
     },
     {
      "sel": "1573662|Goals Over/Under - Second Half|Over 1.5",
@@ -563,6 +511,121 @@
      "texto": "Ambos marcan en Real Madrid W–Madrid CFF W",
      "cuota": 1.8,
      "prob": 0.44
+    }
+   ]
+  },
+  {
+   "partido_id": 1563316,
+   "fecha": "2026-12-08T20:45",
+   "local": "West Brom",
+   "visitante": "Cardiff",
+   "liga": "Championship",
+   "datos": [
+    "Los partidos del West Brom llevan 2,8 goles de media (últimos 8).",
+    "Los partidos del Cardiff llevan 4,2 goles de media (últimos 8).",
+    "El Cardiff no ha ganado fuera en sus últimos 6 partidos.",
+    "El West Brom ha ganado 4 de sus últimos 5 partidos.",
+    "El árbitro (Edward Duckworth) saca 3,6 tarjetas por partido"
+   ],
+   "picks": [
+    {
+     "sel": "1563316|Home Corners Over/Under|Over 5.5",
+     "texto": "West Brom hace más de 5,5 córners",
+     "cuota": 1.73,
+     "prob": 0.56
+    },
+    {
+     "sel": "1563316|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del West Brom–Cardiff",
+     "cuota": 1.73,
+     "prob": 0.56
+    },
+    {
+     "sel": "1563316|Corners 1x2|Home",
+     "texto": "West Brom hace más córners",
+     "cuota": 1.5,
+     "prob": 0.55
+    },
+    {
+     "sel": "1563316|Home Team Total Cards|Over 1.5",
+     "texto": "West Brom ve más de 1,5 tarjetas",
+     "cuota": 1.57,
+     "prob": 0.5
+    },
+    {
+     "sel": "1563316|Total - Away|Over 0.5",
+     "texto": "Cardiff marca",
+     "cuota": 1.4,
+     "prob": 0.5
+    }
+   ]
+  },
+  {
+   "partido_id": 1563312,
+   "fecha": "2026-12-08T20:45",
+   "local": "Blackburn",
+   "visitante": "Norwich",
+   "liga": "Championship",
+   "datos": [
+    "El árbitro (Farai Hallam) saca 4,0 tarjetas por partido",
+    "Los partidos del Blackburn llevan 2,8 goles de media (últimos 8).",
+    "Los partidos del Norwich llevan 3,4 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563312|Home Team Total Cards|Over 1.5",
+     "texto": "Blackburn ve más de 1,5 tarjetas",
+     "cuota": 1.5,
+     "prob": 0.51
+    },
+    {
+     "sel": "1563312|Total Corners (1st Half)|Over 4.5",
+     "texto": "Más de 4,5 córners en la 1ª parte en Blackburn–Norwich",
+     "cuota": 1.78,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563312|Shots.1x2|Away",
+     "texto": "Norwich hace más tiros",
+     "cuota": 1.5,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563312|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Blackburn–Norwich",
+     "cuota": 1.62,
+     "prob": 0.45
+    },
+    {
+     "sel": "1563312|Corners 1x2|Away",
+     "texto": "Norwich hace más córners",
+     "cuota": 1.73,
+     "prob": 0.43
+    }
+   ]
+  },
+  {
+   "partido_id": 1563315,
+   "fecha": "2026-12-08T20:45",
+   "local": "Swansea",
+   "visitante": "Bolton",
+   "liga": "Championship",
+   "datos": [
+    "Los partidos del Swansea llevan 4,0 goles de media (últimos 8).",
+    "Los partidos del Bolton llevan 4,0 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563315|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Swansea–Bolton",
+     "cuota": 1.73,
+     "prob": 0.48
+    },
+    {
+     "sel": "1563315|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Swansea–Bolton",
+     "cuota": 1.67,
+     "prob": 0.46
     }
    ]
   },
@@ -590,44 +653,19 @@
      "sel": "1563318|Corners 1x2|Home",
      "texto": "Wrexham hace más córners",
      "cuota": 1.5,
-     "prob": 0.52
+     "prob": 0.53
     },
     {
      "sel": "1563318|Total Corners (1st Half)|Over 4.5",
      "texto": "Más de 4,5 córners en la 1ª parte en Wrexham–Charlton",
      "cuota": 1.8,
-     "prob": 0.48
+     "prob": 0.49
     },
     {
      "sel": "1563318|Total - Away|Over 0.5",
      "texto": "Charlton marca",
      "cuota": 1.62,
      "prob": 0.47
-    }
-   ]
-  },
-  {
-   "partido_id": 1563315,
-   "fecha": "2026-12-08T20:45",
-   "local": "Swansea",
-   "visitante": "Bolton",
-   "liga": "Championship",
-   "datos": [
-    "Los partidos del Swansea llevan 4,0 goles de media (últimos 8).",
-    "Los partidos del Bolton llevan 4,0 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1563315|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Swansea–Bolton",
-     "cuota": 1.73,
-     "prob": 0.48
-    },
-    {
-     "sel": "1563315|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Swansea–Bolton",
-     "cuota": 1.67,
-     "prob": 0.46
     }
    ]
   },
@@ -698,132 +736,153 @@
    ]
   },
   {
-   "partido_id": 1563312,
-   "fecha": "2026-12-08T20:45",
-   "local": "Blackburn",
-   "visitante": "Norwich",
-   "liga": "Championship",
-   "datos": [
-    "El árbitro (Farai Hallam) saca 4,0 tarjetas por partido",
-    "Los partidos del Blackburn llevan 2,8 goles de media (últimos 8).",
-    "Los partidos del Norwich llevan 3,4 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1563312|Home Team Total Cards|Over 1.5",
-     "texto": "Blackburn ve más de 1,5 tarjetas",
-     "cuota": 1.5,
-     "prob": 0.51
-    },
-    {
-     "sel": "1563312|Shots.1x2|Away",
-     "texto": "Norwich hace más tiros",
-     "cuota": 1.5,
-     "prob": 0.49
-    },
-    {
-     "sel": "1563312|Total Corners (1st Half)|Over 4.5",
-     "texto": "Más de 4,5 córners en la 1ª parte en Blackburn–Norwich",
-     "cuota": 1.78,
-     "prob": 0.49
-    },
-    {
-     "sel": "1563312|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Blackburn–Norwich",
-     "cuota": 1.62,
-     "prob": 0.44
-    },
-    {
-     "sel": "1563312|Corners 1x2|Away",
-     "texto": "Norwich hace más córners",
-     "cuota": 1.73,
-     "prob": 0.43
-    }
-   ]
-  },
-  {
-   "partido_id": 1563316,
-   "fecha": "2026-12-08T20:45",
-   "local": "West Brom",
-   "visitante": "Cardiff",
-   "liga": "Championship",
-   "datos": [
-    "Los partidos del West Brom llevan 2,8 goles de media (últimos 8).",
-    "Los partidos del Cardiff llevan 4,2 goles de media (últimos 8).",
-    "El Cardiff no ha ganado fuera en sus últimos 6 partidos.",
-    "El West Brom ha ganado 4 de sus últimos 5 partidos.",
-    "El Cardiff ha marcado en 7 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1563316|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del West Brom–Cardiff",
-     "cuota": 1.73,
-     "prob": 0.56
-    },
-    {
-     "sel": "1563316|Home Corners Over/Under|Over 5.5",
-     "texto": "West Brom hace más de 5,5 córners",
-     "cuota": 1.73,
-     "prob": 0.56
-    },
-    {
-     "sel": "1563316|Corners 1x2|Home",
-     "texto": "West Brom hace más córners",
-     "cuota": 1.5,
-     "prob": 0.54
-    },
-    {
-     "sel": "1563316|Total - Away|Over 0.5",
-     "texto": "Cardiff marca",
-     "cuota": 1.4,
-     "prob": 0.5
-    },
-    {
-     "sel": "1563316|Home Team Total Cards|Over 1.5",
-     "texto": "West Brom ve más de 1,5 tarjetas",
-     "cuota": 1.57,
-     "prob": 0.5
-    }
-   ]
-  },
-  {
-   "partido_id": 1635615,
+   "partido_id": 1635618,
    "fecha": "2026-12-08T21:00",
-   "local": "AS Roma",
-   "visitante": "Sporting CP",
+   "local": "Aston Villa",
+   "visitante": "Paris Saint Germain",
    "liga": "Champions",
-   "datos": [],
+   "datos": [
+    "Los partidos del Aston Villa llevan 3,4 goles de media (últimos 8).",
+    "Los partidos del Paris Saint Germain llevan 3,5 goles de media (últimos 8).",
+    "El árbitro (Alejandro Hernandez) saca 4,4 tarjetas por partido"
+   ],
    "picks": [
     {
-     "sel": "1635615|Home Player Shots|Matias Soule - 2",
-     "texto": "Matias Soule: 2+ tiros",
+     "sel": "1635618|Home Player Shots|Joao Gomes - 1",
+     "texto": "Joao Gomes: 1+ tiros",
+     "cuota": 1.83,
+     "prob": 0.79
+    },
+    {
+     "sel": "1635618|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Aston Villa–Paris Saint Germain",
+     "cuota": 1.67,
+     "prob": 0.55
+    },
+    {
+     "sel": "1635618|Home Team Total Cards|Over 1.5",
+     "texto": "Aston Villa ve más de 1,5 tarjetas",
+     "cuota": 1.57,
+     "prob": 0.52
+    },
+    {
+     "sel": "1635618|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Aston Villa–Paris Saint Germain",
+     "cuota": 1.44,
+     "prob": 0.46
+    },
+    {
+     "sel": "1635618|Corners 1x2|Away",
+     "texto": "Paris Saint Germain hace más córners",
+     "cuota": 1.67,
+     "prob": 0.4
+    }
+   ]
+  },
+  {
+   "partido_id": 1635696,
+   "fecha": "2026-12-08T21:00",
+   "local": "Manchester United",
+   "visitante": "RB Leipzig",
+   "liga": "Champions",
+   "datos": [
+    "El técnico del United ante las protestas: \"No vamos a cambiar\" (Flashscore.es)",
+    "\"Estamos en medio de una tormenta\": nuevo mensaje de Pochettino tras la protesta de los hinchas de Manchest... (DSports)",
+    "Los partidos del Manchester United llevan 4,2 goles de media (últimos 8).",
+    "El RB Leipzig ha marcado 2 o más en 9 de sus últimos 10.",
+    "El Manchester United ha encajado 2 o más en 9 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1635696|Home Player Shots|Bruno Fernandes - 3",
+     "texto": "Bruno Fernandes: 3+ tiros",
      "cuota": 1.28,
+     "prob": 0.87
+    },
+    {
+     "sel": "1635696|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Manchester United–RB Leipzig",
+     "cuota": 1.5,
+     "prob": 0.58
+    },
+    {
+     "sel": "1635696|Total - Away|Over 1.5",
+     "texto": "RB Leipzig marca 2 o más",
+     "cuota": 1.8,
+     "prob": 0.4
+    }
+   ]
+  },
+  {
+   "partido_id": 1635626,
+   "fecha": "2026-12-08T21:00",
+   "local": "Barcelona",
+   "visitante": "Manchester City",
+   "liga": "Champions",
+   "datos": [
+    "Los partidos del Barcelona llevan 4,6 goles de media (últimos 8).",
+    "Los partidos del Manchester City llevan 3,0 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1635626|Player Fouls Committed|Anthony Gordon - 2",
+     "texto": "Anthony Gordon comete 2+ faltas",
+     "cuota": 2.0,
+     "prob": 0.84
+    },
+    {
+     "sel": "1635626|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Barcelona–Manchester City",
+     "cuota": 1.5,
+     "prob": 0.56
+    },
+    {
+     "sel": "1635626|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Barcelona–Manchester City",
+     "cuota": 1.73,
+     "prob": 0.49
+    }
+   ]
+  },
+  {
+   "partido_id": 1635633,
+   "fecha": "2026-12-08T21:00",
+   "local": "Bayern München",
+   "visitante": "Slavia Praha",
+   "liga": "Champions",
+   "datos": [
+    "El árbitro (Goga Kikacheishvili) saca 2,2 tarjetas por partido"
+   ],
+   "picks": [
+    {
+     "sel": "1635633|Home Player Shots|Tom Bischof - 2",
+     "texto": "Tom Bischof: 2+ tiros",
+     "cuota": 1.44,
      "prob": 0.95
     },
     {
-     "sel": "1635615|Away Player Shots|Maximiliano Araujo - 1",
-     "texto": "Maximiliano Araujo: 1+ tiros",
-     "cuota": 1.33,
-     "prob": 0.85
+     "sel": "1635633|Away Player Shots|Emmanuel Ayaosi - 1",
+     "texto": "Emmanuel Ayaosi: 1+ tiros",
+     "cuota": 1.3,
+     "prob": 0.95
     },
     {
-     "sel": "1635615|Away Player Shots|Luis Suarez - 3",
-     "texto": "Luis Suarez: 3+ tiros",
-     "cuota": 1.83,
-     "prob": 0.85
-    },
-    {
-     "sel": "1635615|Player Fouls Committed|Gianluca Mancini - 2",
-     "texto": "Gianluca Mancini comete 2+ faltas",
-     "cuota": 1.57,
+     "sel": "1635633|Player Fouls Committed|Emmanuel Ayaosi - 1",
+     "texto": "Emmanuel Ayaosi comete 1+ faltas",
+     "cuota": 1.25,
      "prob": 0.81
     },
     {
-     "sel": "1635615|Total - Home|Over 1.5",
-     "texto": "AS Roma marca 2 o más",
-     "cuota": 1.4,
+     "sel": "1635633|Home Team Total Cards|Over 0.5",
+     "texto": "Bayern München ve más de 0,5 tarjetas",
+     "cuota": 1.53,
      "prob": 0.57
+    },
+    {
+     "sel": "1635633|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Bayern München–Slavia Praha",
+     "cuota": 1.4,
+     "prob": 0.54
     }
    ]
   },
@@ -871,132 +930,6 @@
    ]
   },
   {
-   "partido_id": 1635626,
-   "fecha": "2026-12-08T21:00",
-   "local": "Barcelona",
-   "visitante": "Manchester City",
-   "liga": "Champions",
-   "datos": [
-    "El Barcelona no ha perdido en 8 de sus últimos 10.",
-    "El Barcelona ha ganado 5 de sus últimos 5 partidos.",
-    "El Manchester City solo ha ganado 1 de sus últimos 5.",
-    "Los partidos del Barcelona llevan 4,6 goles de media (últimos 8).",
-    "Los partidos del Manchester City llevan 3,0 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1635626|Player Fouls Committed|Anthony Gordon - 2",
-     "texto": "Anthony Gordon comete 2+ faltas",
-     "cuota": 2.0,
-     "prob": 0.84
-    },
-    {
-     "sel": "1635626|Double Chance|Home/Draw",
-     "texto": "Barcelona o empate",
-     "cuota": 1.36,
-     "prob": 0.63
-    },
-    {
-     "sel": "1635626|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Barcelona–Manchester City",
-     "cuota": 1.5,
-     "prob": 0.56
-    },
-    {
-     "sel": "1635626|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Barcelona–Manchester City",
-     "cuota": 1.73,
-     "prob": 0.48
-    }
-   ]
-  },
-  {
-   "partido_id": 1635633,
-   "fecha": "2026-12-08T21:00",
-   "local": "Bayern München",
-   "visitante": "Slavia Praha",
-   "liga": "Champions",
-   "datos": [
-    "El árbitro (Goga Kikacheishvili) saca 2,2 tarjetas por partido"
-   ],
-   "picks": [
-    {
-     "sel": "1635633|Home Player Shots|Tom Bischof - 2",
-     "texto": "Tom Bischof: 2+ tiros",
-     "cuota": 1.44,
-     "prob": 0.95
-    },
-    {
-     "sel": "1635633|Away Player Shots|Emmanuel Ayaosi - 1",
-     "texto": "Emmanuel Ayaosi: 1+ tiros",
-     "cuota": 1.3,
-     "prob": 0.95
-    },
-    {
-     "sel": "1635633|Player Fouls Committed|Emmanuel Ayaosi - 1",
-     "texto": "Emmanuel Ayaosi comete 1+ faltas",
-     "cuota": 1.25,
-     "prob": 0.81
-    },
-    {
-     "sel": "1635633|Home Team Total Cards|Over 0.5",
-     "texto": "Bayern München ve más de 0,5 tarjetas",
-     "cuota": 1.53,
-     "prob": 0.57
-    },
-    {
-     "sel": "1635633|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Bayern München–Slavia Praha",
-     "cuota": 1.4,
-     "prob": 0.54
-    }
-   ]
-  },
-  {
-   "partido_id": 1635618,
-   "fecha": "2026-12-08T21:00",
-   "local": "Aston Villa",
-   "visitante": "Paris Saint Germain",
-   "liga": "Champions",
-   "datos": [
-    "Los partidos del Aston Villa llevan 3,4 goles de media (últimos 8).",
-    "Los partidos del Paris Saint Germain llevan 3,5 goles de media (últimos 8).",
-    "El árbitro (Alejandro Hernandez) saca 4,4 tarjetas por partido"
-   ],
-   "picks": [
-    {
-     "sel": "1635618|Home Player Shots|Joao Gomes - 1",
-     "texto": "Joao Gomes: 1+ tiros",
-     "cuota": 1.83,
-     "prob": 0.79
-    },
-    {
-     "sel": "1635618|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Aston Villa–Paris Saint Germain",
-     "cuota": 1.67,
-     "prob": 0.55
-    },
-    {
-     "sel": "1635618|Home Team Total Cards|Over 1.5",
-     "texto": "Aston Villa ve más de 1,5 tarjetas",
-     "cuota": 1.57,
-     "prob": 0.52
-    },
-    {
-     "sel": "1635618|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Aston Villa–Paris Saint Germain",
-     "cuota": 1.44,
-     "prob": 0.46
-    },
-    {
-     "sel": "1635618|Corners 1x2|Away",
-     "texto": "Paris Saint Germain hace más córners",
-     "cuota": 1.67,
-     "prob": 0.4
-    }
-   ]
-  },
-  {
    "partido_id": 1635699,
    "fecha": "2026-12-08T21:00",
    "local": "Napoli",
@@ -1022,7 +955,7 @@
      "sel": "1635699|Shots.1x2|Home",
      "texto": "Napoli hace más tiros",
      "cuota": 1.4,
-     "prob": 0.59
+     "prob": 0.6
     },
     {
      "sel": "1635699|Goals Over/Under - Second Half|Over 1.5",
@@ -1039,36 +972,42 @@
    ]
   },
   {
-   "partido_id": 1635696,
+   "partido_id": 1635615,
    "fecha": "2026-12-08T21:00",
-   "local": "Manchester United",
-   "visitante": "RB Leipzig",
+   "local": "AS Roma",
+   "visitante": "Sporting CP",
    "liga": "Champions",
-   "datos": [
-    "\"Estamos en medio de una tormenta\": nuevo mensaje de Pochettino tras la protesta de los hinchas de Manchest... (DSports)",
-    "Los partidos del Manchester United llevan 4,2 goles de media (últimos 8).",
-    "Los partidos del RB Leipzig llevan 4,8 goles de media (últimos 8).",
-    "El RB Leipzig ha marcado 2 o más en 9 de sus últimos 10.",
-    "El Manchester United ha encajado 2 o más en 9 de sus últimos 10."
-   ],
+   "datos": [],
    "picks": [
     {
-     "sel": "1635696|Home Player Shots|Bruno Fernandes - 3",
-     "texto": "Bruno Fernandes: 3+ tiros",
+     "sel": "1635615|Home Player Shots|Matias Soule - 2",
+     "texto": "Matias Soule: 2+ tiros",
      "cuota": 1.28,
-     "prob": 0.87
+     "prob": 0.95
     },
     {
-     "sel": "1635696|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Manchester United–RB Leipzig",
-     "cuota": 1.5,
+     "sel": "1635615|Away Player Shots|Maximiliano Araujo - 1",
+     "texto": "Maximiliano Araujo: 1+ tiros",
+     "cuota": 1.33,
+     "prob": 0.85
+    },
+    {
+     "sel": "1635615|Away Player Shots|Luis Suarez - 3",
+     "texto": "Luis Suarez: 3+ tiros",
+     "cuota": 1.83,
+     "prob": 0.85
+    },
+    {
+     "sel": "1635615|Player Fouls Committed|Gianluca Mancini - 2",
+     "texto": "Gianluca Mancini comete 2+ faltas",
+     "cuota": 1.57,
+     "prob": 0.81
+    },
+    {
+     "sel": "1635615|Total - Home|Over 1.5",
+     "texto": "AS Roma marca 2 o más",
+     "cuota": 1.4,
      "prob": 0.58
-    },
-    {
-     "sel": "1635696|Total - Away|Over 1.5",
-     "texto": "RB Leipzig marca 2 o más",
-     "cuota": 1.8,
-     "prob": 0.4
     }
    ]
   },
@@ -1185,6 +1124,50 @@
    ]
   },
   {
+   "partido_id": 1635637,
+   "fecha": "2026-12-09T18:45",
+   "local": "Real Betis",
+   "visitante": "Como",
+   "liga": "Champions",
+   "datos": [
+    "La Peña Deportiva destituye a Ramiro como técnico del primer equipo (Cadena SER)",
+    "Los partidos del Real Betis llevan 3,6 goles de media (últimos 8).",
+    "Los partidos del Como llevan 2,9 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1635637|Player Fouls Committed|Abdessamad Ezzalzouli - 1",
+     "texto": "Abdessamad Ezzalzouli comete 1+ faltas",
+     "cuota": 1.44,
+     "prob": 0.84
+    },
+    {
+     "sel": "1635637|Player Fouls Committed|Pablo Fornals - 1",
+     "texto": "Pablo Fornals comete 1+ faltas",
+     "cuota": 1.4,
+     "prob": 0.81
+    },
+    {
+     "sel": "1635637|Home Player Shots|Pablo Fornals - 1",
+     "texto": "Pablo Fornals: 1+ tiros",
+     "cuota": 1.3,
+     "prob": 0.79
+    },
+    {
+     "sel": "1635637|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Real Betis–Como",
+     "cuota": 1.73,
+     "prob": 0.54
+    },
+    {
+     "sel": "1635637|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Real Betis–Como",
+     "cuota": 1.67,
+     "prob": 0.49
+    }
+   ]
+  },
+  {
    "partido_id": 1635732,
    "fecha": "2026-12-09T18:45",
    "local": "Slovan Bratislava",
@@ -1227,50 +1210,6 @@
    ]
   },
   {
-   "partido_id": 1635637,
-   "fecha": "2026-12-09T18:45",
-   "local": "Real Betis",
-   "visitante": "Como",
-   "liga": "Champions",
-   "datos": [
-    "La Peña Deportiva destituye a Ramiro como técnico del primer equipo (Cadena SER)",
-    "Los partidos del Real Betis llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del Como llevan 2,9 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1635637|Player Fouls Committed|Abdessamad Ezzalzouli - 1",
-     "texto": "Abdessamad Ezzalzouli comete 1+ faltas",
-     "cuota": 1.44,
-     "prob": 0.84
-    },
-    {
-     "sel": "1635637|Player Fouls Committed|Pablo Fornals - 1",
-     "texto": "Pablo Fornals comete 1+ faltas",
-     "cuota": 1.4,
-     "prob": 0.81
-    },
-    {
-     "sel": "1635637|Home Player Shots|Pablo Fornals - 1",
-     "texto": "Pablo Fornals: 1+ tiros",
-     "cuota": 1.3,
-     "prob": 0.79
-    },
-    {
-     "sel": "1635637|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Real Betis–Como",
-     "cuota": 1.73,
-     "prob": 0.54
-    },
-    {
-     "sel": "1635637|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en Real Betis–Como",
-     "cuota": 1.67,
-     "prob": 0.48
-    }
-   ]
-  },
-  {
    "partido_id": 1573661,
    "fecha": "2026-12-09T19:00",
    "local": "Eibar W",
@@ -1288,13 +1227,13 @@
      "sel": "1573661|Total - Home|Over 0.5",
      "texto": "Eibar W marca",
      "cuota": 1.4,
-     "prob": 0.68
+     "prob": 0.69
     },
     {
      "sel": "1573661|Double Chance|Home/Draw",
      "texto": "Eibar W o empate",
      "cuota": 1.6,
-     "prob": 0.49
+     "prob": 0.5
     },
     {
      "sel": "1573661|Both Teams Score|Yes",
@@ -1321,40 +1260,6 @@
      "texto": "Granada marca",
      "cuota": 1.5,
      "prob": 0.48
-    }
-   ]
-  },
-  {
-   "partido_id": 1563321,
-   "fecha": "2026-12-09T20:45",
-   "local": "Preston",
-   "visitante": "Portsmouth",
-   "liga": "Championship",
-   "datos": [
-    "El Preston ha marcado en 8 de sus últimos 10.",
-    "El Portsmouth ha encajado en 7 de sus últimos 10.",
-    "Los partidos del Preston llevan 2,5 goles de media (últimos 8).",
-    "El Preston no ha perdido en 6 de sus últimos 10.",
-    "El Portsmouth solo ha ganado 1 de sus últimos 5."
-   ],
-   "picks": [
-    {
-     "sel": "1563321|Total - Home|Over 0.5",
-     "texto": "Preston marca",
-     "cuota": 1.36,
-     "prob": 0.69
-    },
-    {
-     "sel": "1563321|Double Chance|Home/Draw",
-     "texto": "Preston o empate",
-     "cuota": 1.53,
-     "prob": 0.52
-    },
-    {
-     "sel": "1563321|Away Team Total Cards|Over 1.5",
-     "texto": "Portsmouth ve más de 1,5 tarjetas",
-     "cuota": 1.67,
-     "prob": 0.43
     }
    ]
   },
@@ -1408,7 +1313,7 @@
      "sel": "1563319|Home Corners Over/Under|Over 4.5",
      "texto": "Derby hace más de 4,5 córners",
      "cuota": 1.67,
-     "prob": 0.54
+     "prob": 0.55
     },
     {
      "sel": "1563319|Double Chance|Home/Draw",
@@ -1421,6 +1326,80 @@
      "texto": "Bristol City ve más de 1,5 tarjetas",
      "cuota": 1.53,
      "prob": 0.42
+    }
+   ]
+  },
+  {
+   "partido_id": 1563321,
+   "fecha": "2026-12-09T20:45",
+   "local": "Preston",
+   "visitante": "Portsmouth",
+   "liga": "Championship",
+   "datos": [
+    "El Preston ha marcado en 8 de sus últimos 10.",
+    "El Portsmouth ha encajado en 7 de sus últimos 10.",
+    "Los partidos del Preston llevan 2,5 goles de media (últimos 8).",
+    "El Preston no ha perdido en 6 de sus últimos 10.",
+    "El Portsmouth solo ha ganado 1 de sus últimos 5."
+   ],
+   "picks": [
+    {
+     "sel": "1563321|Total - Home|Over 0.5",
+     "texto": "Preston marca",
+     "cuota": 1.36,
+     "prob": 0.7
+    },
+    {
+     "sel": "1563321|Double Chance|Home/Draw",
+     "texto": "Preston o empate",
+     "cuota": 1.53,
+     "prob": 0.52
+    },
+    {
+     "sel": "1563321|Away Team Total Cards|Over 1.5",
+     "texto": "Portsmouth ve más de 1,5 tarjetas",
+     "cuota": 1.67,
+     "prob": 0.43
+    }
+   ]
+  },
+  {
+   "partido_id": 1635610,
+   "fecha": "2026-12-09T21:00",
+   "local": "Arsenal",
+   "visitante": "Real Madrid",
+   "liga": "Champions",
+   "datos": [],
+   "picks": [
+    {
+     "sel": "1635610|Away Player Shots|Jude Bellingham - 2",
+     "texto": "Jude Bellingham: 2+ tiros",
+     "cuota": 1.53,
+     "prob": 0.95
+    },
+    {
+     "sel": "1635610|Home Player Shots|Declan Rice - 1",
+     "texto": "Declan Rice: 1+ tiros",
+     "cuota": 1.33,
+     "prob": 0.82
+    },
+    {
+     "sel": "1635610|Player Fouls Committed|Jurrien Timber - 1",
+     "texto": "Jurrien Timber comete 1+ faltas",
+     "cuota": 1.25,
+     "prob": 0.81
+    },
+    {
+     "sel": "1635610|Away Player Shots|Federico Valverde - 1",
+     "texto": "Federico Valverde: 1+ tiros",
+     "cuota": 1.5,
+     "prob": 0.79
+    },
+    {
+     "sel": "1635610|Away Player Shots|Vinicius Jr. - 2",
+     "texto": "Vinicius Jr.: 2+ tiros",
+     "cuota": 1.53,
+     "prob": 0.58
     }
    ]
   },
@@ -1507,81 +1486,6 @@
    ]
   },
   {
-   "partido_id": 1635740,
-   "fecha": "2026-12-09T21:00",
-   "local": "VfB Stuttgart",
-   "visitante": "Lille",
-   "liga": "Champions",
-   "datos": [
-    "El árbitro (Donatas Rumsas) saca 3,7 tarjetas por partido",
-    "Los partidos del VfB Stuttgart llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Lille llevan 1,9 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1635740|Player Fouls Committed|Grischa Promel - 1",
-     "texto": "Grischa Promel comete 1+ faltas",
-     "cuota": 1.25,
-     "prob": 0.84
-    },
-    {
-     "sel": "1635740|Home Team Total Cards|Over 1.5",
-     "texto": "VfB Stuttgart ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "prob": 0.51
-    },
-    {
-     "sel": "1635740|Both Teams Score|Yes",
-     "texto": "Ambos marcan en VfB Stuttgart–Lille",
-     "cuota": 1.5,
-     "prob": 0.46
-    }
-   ]
-  },
-  {
-   "partido_id": 1635706,
-   "fecha": "2026-12-09T21:00",
-   "local": "PSV Eindhoven",
-   "visitante": "Atletico Madrid",
-   "liga": "Champions",
-   "datos": [
-    "Los partidos del PSV Eindhoven llevan 4,6 goles de media (últimos 8).",
-    "Los partidos del Atletico Madrid llevan 3,9 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1635706|Player Fouls Committed|Giuliano Simeone - 1",
-     "texto": "Giuliano Simeone comete 1+ faltas",
-     "cuota": 1.5,
-     "prob": 0.87
-    },
-    {
-     "sel": "1635706|Player Fouls Committed|Guus Til - 1",
-     "texto": "Guus Til comete 1+ faltas",
-     "cuota": 1.28,
-     "prob": 0.87
-    },
-    {
-     "sel": "1635706|Player Fouls Committed|Marc Pubill - 1",
-     "texto": "Marc Pubill comete 1+ faltas",
-     "cuota": 1.5,
-     "prob": 0.81
-    },
-    {
-     "sel": "1635706|Both Teams Score|Yes",
-     "texto": "Ambos marcan en PSV Eindhoven–Atletico Madrid",
-     "cuota": 1.4,
-     "prob": 0.47
-    },
-    {
-     "sel": "1635706|Corners 1x2|Away",
-     "texto": "Atletico Madrid hace más córners",
-     "cuota": 1.73,
-     "prob": 0.39
-    }
-   ]
-  },
-  {
    "partido_id": 1635650,
    "fecha": "2026-12-09T21:00",
    "local": "Borussia Dortmund",
@@ -1625,42 +1529,77 @@
    ]
   },
   {
-   "partido_id": 1635610,
+   "partido_id": 1635706,
    "fecha": "2026-12-09T21:00",
-   "local": "Arsenal",
-   "visitante": "Real Madrid",
+   "local": "PSV Eindhoven",
+   "visitante": "Atletico Madrid",
    "liga": "Champions",
-   "datos": [],
+   "datos": [
+    "Los partidos del PSV Eindhoven llevan 4,6 goles de media (últimos 8).",
+    "Los partidos del Atletico Madrid llevan 3,9 goles de media (últimos 8)."
+   ],
    "picks": [
     {
-     "sel": "1635610|Away Player Shots|Jude Bellingham - 2",
-     "texto": "Jude Bellingham: 2+ tiros",
-     "cuota": 1.53,
-     "prob": 0.95
+     "sel": "1635706|Player Fouls Committed|Giuliano Simeone - 1",
+     "texto": "Giuliano Simeone comete 1+ faltas",
+     "cuota": 1.5,
+     "prob": 0.87
     },
     {
-     "sel": "1635610|Home Player Shots|Declan Rice - 1",
-     "texto": "Declan Rice: 1+ tiros",
-     "cuota": 1.33,
-     "prob": 0.82
+     "sel": "1635706|Player Fouls Committed|Guus Til - 1",
+     "texto": "Guus Til comete 1+ faltas",
+     "cuota": 1.28,
+     "prob": 0.87
     },
     {
-     "sel": "1635610|Player Fouls Committed|Jurrien Timber - 1",
-     "texto": "Jurrien Timber comete 1+ faltas",
-     "cuota": 1.25,
+     "sel": "1635706|Player Fouls Committed|Marc Pubill - 1",
+     "texto": "Marc Pubill comete 1+ faltas",
+     "cuota": 1.5,
      "prob": 0.81
     },
     {
-     "sel": "1635610|Away Player Shots|Federico Valverde - 1",
-     "texto": "Federico Valverde: 1+ tiros",
-     "cuota": 1.5,
-     "prob": 0.79
+     "sel": "1635706|Both Teams Score|Yes",
+     "texto": "Ambos marcan en PSV Eindhoven–Atletico Madrid",
+     "cuota": 1.4,
+     "prob": 0.47
     },
     {
-     "sel": "1635610|Away Player Shots|Vinicius Jr. - 2",
-     "texto": "Vinicius Jr.: 2+ tiros",
-     "cuota": 1.53,
-     "prob": 0.57
+     "sel": "1635706|Corners 1x2|Away",
+     "texto": "Atletico Madrid hace más córners",
+     "cuota": 1.73,
+     "prob": 0.4
+    }
+   ]
+  },
+  {
+   "partido_id": 1635740,
+   "fecha": "2026-12-09T21:00",
+   "local": "VfB Stuttgart",
+   "visitante": "Lille",
+   "liga": "Champions",
+   "datos": [
+    "El árbitro (Donatas Rumsas) saca 3,7 tarjetas por partido",
+    "Los partidos del VfB Stuttgart llevan 3,1 goles de media (últimos 8).",
+    "Los partidos del Lille llevan 1,9 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1635740|Player Fouls Committed|Grischa Promel - 1",
+     "texto": "Grischa Promel comete 1+ faltas",
+     "cuota": 1.25,
+     "prob": 0.84
+    },
+    {
+     "sel": "1635740|Home Team Total Cards|Over 1.5",
+     "texto": "VfB Stuttgart ve más de 1,5 tarjetas",
+     "cuota": 1.73,
+     "prob": 0.51
+    },
+    {
+     "sel": "1635740|Both Teams Score|Yes",
+     "texto": "Ambos marcan en VfB Stuttgart–Lille",
+     "cuota": 1.5,
+     "prob": 0.46
     }
    ]
   },
@@ -1691,7 +1630,7 @@
      "sel": "1635676|Corners Over Under|Over 9.5",
      "texto": "Más de 9,5 córners en Lask Linz–Fenerbahçe",
      "cuota": 1.73,
-     "prob": 0.48
+     "prob": 0.49
     },
     {
      "sel": "1635676|Both Teams Score|Yes",
@@ -1704,6 +1643,58 @@
      "texto": "Fenerbahçe o empate",
      "cuota": 1.4,
      "prob": 0.41
+    }
+   ]
+  },
+  {
+   "partido_id": 1570006,
+   "fecha": "2026-12-09T21:00",
+   "local": "Castellón",
+   "visitante": "Eibar",
+   "liga": "Segunda",
+   "datos": [
+    "El Castellón ha ganado 7 de sus últimos 10.",
+    "El Eibar no ha ganado en 8 de sus últimos 10.",
+    "El Castellón no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
+    "El Castellón ha marcado 2 o más en 6 de sus últimos 10.",
+    "El Eibar ha encajado 2 o más en 4 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1570006|Match Winner|Home",
+     "texto": "Gana el Castellón",
+     "cuota": 1.57,
+     "prob": 0.59
+    },
+    {
+     "sel": "1570006|Total - Home|Over 1.5",
+     "texto": "Castellón marca 2 o más",
+     "cuota": 1.62,
+     "prob": 0.58
+    }
+   ]
+  },
+  {
+   "partido_id": 1570010,
+   "fecha": "2026-12-09T21:00",
+   "local": "Granada CF",
+   "visitante": "Tenerife",
+   "liga": "Segunda",
+   "datos": [
+    "El partido contra el Andorra de Copa se jugará en césped artificial (Radio Marca Tenerife)"
+   ],
+   "picks": [
+    {
+     "sel": "1570010|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Granada CF–Tenerife",
+     "cuota": 1.73,
+     "prob": 0.49
+    },
+    {
+     "sel": "1570010|Away Corners Over/Under|Over 3.5",
+     "texto": "Tenerife hace más de 3,5 córners",
+     "cuota": 1.67,
+     "prob": 0.47
     }
    ]
   },
@@ -1725,7 +1716,7 @@
      "sel": "1563322|Total - Home|Over 1.5",
      "texto": "Southampton marca 2 o más",
      "cuota": 1.53,
-     "prob": 0.57
+     "prob": 0.58
     },
     {
      "sel": "1563322|ShotOnTarget 1x2|Home",
@@ -1740,15 +1731,15 @@
      "prob": 0.51
     },
     {
-     "sel": "1563322|Total - Away|Over 0.5",
-     "texto": "Burnley marca",
-     "cuota": 1.36,
-     "prob": 0.48
-    },
-    {
      "sel": "1563322|Total Corners (1st Half)|Over 4.5",
      "texto": "Más de 4,5 córners en la 1ª parte en Southampton–Burnley",
      "cuota": 1.8,
+     "prob": 0.49
+    },
+    {
+     "sel": "1563322|Total - Away|Over 0.5",
+     "texto": "Burnley marca",
+     "cuota": 1.36,
      "prob": 0.48
     }
    ]
@@ -1784,58 +1775,6 @@
      "texto": "Ambos marcan en FC Andorra–Mallorca",
      "cuota": 1.8,
      "prob": 0.44
-    }
-   ]
-  },
-  {
-   "partido_id": 1570010,
-   "fecha": "2026-12-09T21:00",
-   "local": "Granada CF",
-   "visitante": "Tenerife",
-   "liga": "Segunda",
-   "datos": [
-    "El partido contra el Andorra de Copa se jugará en césped artificial (Radio Marca Tenerife)"
-   ],
-   "picks": [
-    {
-     "sel": "1570010|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en Granada CF–Tenerife",
-     "cuota": 1.73,
-     "prob": 0.49
-    },
-    {
-     "sel": "1570010|Away Corners Over/Under|Over 3.5",
-     "texto": "Tenerife hace más de 3,5 córners",
-     "cuota": 1.67,
-     "prob": 0.46
-    }
-   ]
-  },
-  {
-   "partido_id": 1570006,
-   "fecha": "2026-12-09T21:00",
-   "local": "Castellón",
-   "visitante": "Eibar",
-   "liga": "Segunda",
-   "datos": [
-    "El Castellón ha ganado 7 de sus últimos 10.",
-    "El Eibar no ha ganado en 8 de sus últimos 10.",
-    "El Castellón no ha perdido en casa en sus últimos 6 partidos (5V 1E).",
-    "El Castellón ha marcado 2 o más en 6 de sus últimos 10.",
-    "El Eibar ha encajado 2 o más en 4 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1570006|Match Winner|Home",
-     "texto": "Gana el Castellón",
-     "cuota": 1.57,
-     "prob": 0.58
-    },
-    {
-     "sel": "1570006|Total - Home|Over 1.5",
-     "texto": "Castellón marca 2 o más",
-     "cuota": 1.62,
-     "prob": 0.58
     }
    ]
   }
@@ -1880,34 +1819,6 @@
    ]
   },
   {
-   "partido_id": 1550236,
-   "fecha": "2026-12-11T20:45",
-   "local": "Udinese",
-   "visitante": "Frosinone",
-   "liga": "Serie A",
-   "datos": [
-    "El Frosinone no ha perdido en 7 de sus últimos 10.",
-    "El Udinese solo ha ganado 1 de sus últimos 5.",
-    "El Frosinone ha marcado 2 o más en 7 de sus últimos 10.",
-    "El Udinese ha encajado 2 o más en 6 de sus últimos 10.",
-    "Los partidos del Udinese llevan 2,8 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1550236|Double Chance|Draw/Away",
-     "texto": "Frosinone o empate",
-     "cuota": 1.36,
-     "prob": 0.42
-    },
-    {
-     "sel": "1550236|Total - Away|Over 1.5",
-     "texto": "Frosinone marca 2 o más",
-     "cuota": 1.73,
-     "prob": 0.37
-    }
-   ]
-  },
-  {
    "partido_id": 1552847,
    "fecha": "2026-12-11T20:45",
    "local": "Auxerre",
@@ -1927,10 +1838,44 @@
      "prob": 0.67
     },
     {
+     "sel": "1552847|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Auxerre–Toulouse",
+     "cuota": 1.67,
+     "prob": 0.47
+    },
+    {
      "sel": "1552847|Both Teams Score|Yes",
      "texto": "Ambos marcan en Auxerre–Toulouse",
      "cuota": 1.67,
      "prob": 0.44
+    }
+   ]
+  },
+  {
+   "partido_id": 1550236,
+   "fecha": "2026-12-11T20:45",
+   "local": "Udinese",
+   "visitante": "Frosinone",
+   "liga": "Serie A",
+   "datos": [
+    "El Frosinone no ha perdido en 7 de sus últimos 10.",
+    "El Udinese solo ha ganado 1 de sus últimos 5.",
+    "El Frosinone ha marcado 2 o más en 7 de sus últimos 10.",
+    "El Udinese ha encajado 2 o más en 6 de sus últimos 10.",
+    "Los partidos del Udinese llevan 2,8 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1550236|Double Chance|Draw/Away",
+     "texto": "Frosinone o empate",
+     "cuota": 1.36,
+     "prob": 0.41
+    },
+    {
+     "sel": "1550236|Total - Away|Over 1.5",
+     "texto": "Frosinone marca 2 o más",
+     "cuota": 1.73,
+     "prob": 0.37
     }
    ]
   },
@@ -1958,7 +1903,7 @@
      "sel": "1570486|Home Corners Over/Under|Over 2.5",
      "texto": "Elche hace 3+ córners",
      "cuota": 1.37,
-     "prob": 0.52
+     "prob": 0.53
     },
     {
      "sel": "1570486|Double Chance|Home/Draw",
@@ -2067,37 +2012,6 @@
    ]
   },
   {
-   "partido_id": 1563332,
-   "fecha": "2026-12-12T13:30",
-   "local": "Stoke City",
-   "visitante": "West Brom",
-   "liga": "Championship",
-   "datos": [
-    "Los partidos del Stoke City llevan 1,8 goles de media (últimos 8).",
-    "Los partidos del West Brom llevan 2,8 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1563332|Home Player Shots|Ethan Galbraith - 1",
-     "texto": "Ethan Galbraith: 1+ tiros",
-     "cuota": 1.53,
-     "prob": 0.58
-    },
-    {
-     "sel": "1563332|Total Corners (1st Half)|Over 4.5",
-     "texto": "Más de 4,5 córners en la 1ª parte en Stoke City–West Brom",
-     "cuota": 1.78,
-     "prob": 0.48
-    },
-    {
-     "sel": "1563332|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Stoke City–West Brom",
-     "cuota": 1.8,
-     "prob": 0.46
-    }
-   ]
-  },
-  {
    "partido_id": 1563329,
    "fecha": "2026-12-12T13:30",
    "local": "Preston",
@@ -2138,7 +2052,7 @@
      "sel": "1563329|Total - Away|Over 1.5",
      "texto": "Middlesbrough marca 2 o más",
      "cuota": 1.44,
-     "prob": 0.36
+     "prob": 0.37
     }
    ]
   },
@@ -2160,18 +2074,49 @@
      "sel": "1563330|Match Winner|Home",
      "texto": "Gana el QPR",
      "cuota": 1.53,
-     "prob": 0.58
+     "prob": 0.59
     },
     {
      "sel": "1563330|Corners Over Under|Over 9.5",
      "texto": "Más de 9,5 córners en QPR–Watford",
      "cuota": 1.73,
-     "prob": 0.48
+     "prob": 0.49
     },
     {
      "sel": "1563330|Total - Away|Over 0.5",
      "texto": "Watford marca",
      "cuota": 1.53,
+     "prob": 0.46
+    }
+   ]
+  },
+  {
+   "partido_id": 1563332,
+   "fecha": "2026-12-12T13:30",
+   "local": "Stoke City",
+   "visitante": "West Brom",
+   "liga": "Championship",
+   "datos": [
+    "Los partidos del Stoke City llevan 1,8 goles de media (últimos 8).",
+    "Los partidos del West Brom llevan 2,8 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563332|Home Player Shots|Ethan Galbraith - 1",
+     "texto": "Ethan Galbraith: 1+ tiros",
+     "cuota": 1.53,
+     "prob": 0.58
+    },
+    {
+     "sel": "1563332|Total Corners (1st Half)|Over 4.5",
+     "texto": "Más de 4,5 córners en la 1ª parte en Stoke City–West Brom",
+     "cuota": 1.78,
+     "prob": 0.48
+    },
+    {
+     "sel": "1563332|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Stoke City–West Brom",
+     "cuota": 1.8,
      "prob": 0.46
     }
    ]
@@ -2262,85 +2207,6 @@
    ]
   },
   {
-   "partido_id": 1575250,
-   "fecha": "2026-12-12T15:30",
-   "local": "Borussia Dortmund",
-   "visitante": "FC Augsburg",
-   "liga": "Bundesliga",
-   "datos": [
-    "El Borussia Dortmund ha marcado 2 o más en 5 de sus últimos 10.",
-    "El FC Augsburg ha encajado 2 o más en 5 de sus últimos 10.",
-    "Los partidos del Borussia Dortmund llevan 3,0 goles de media (últimos 8).",
-    "Los partidos del FC Augsburg llevan 3,9 goles de media (últimos 8).",
-    "El FC Augsburg ha marcado en sus 10 últimos."
-   ],
-   "picks": [
-    {
-     "sel": "1575250|Home Player Shots|Felix Nmecha - 2",
-     "texto": "Felix Nmecha: 2+ tiros",
-     "cuota": 1.4,
-     "prob": 0.57
-    },
-    {
-     "sel": "1575250|Total - Home|Over 1.5",
-     "texto": "Borussia Dortmund marca 2 o más",
-     "cuota": 1.36,
-     "prob": 0.56
-    },
-    {
-     "sel": "1575250|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Borussia Dortmund–FC Augsburg",
-     "cuota": 1.57,
-     "prob": 0.56
-    },
-    {
-     "sel": "1575250|Total - Away|Over 0.5",
-     "texto": "FC Augsburg marca",
-     "cuota": 1.36,
-     "prob": 0.52
-    },
-    {
-     "sel": "1575250|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Borussia Dortmund–FC Augsburg",
-     "cuota": 1.5,
-     "prob": 0.47
-    }
-   ]
-  },
-  {
-   "partido_id": 1575251,
-   "fecha": "2026-12-12T15:30",
-   "local": "VfB Stuttgart",
-   "visitante": "Union Berlin",
-   "liga": "Bundesliga",
-   "datos": [
-    "Los partidos del VfB Stuttgart llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Union Berlin llevan 2,9 goles de media (últimos 8).",
-    "El Union Berlin ha marcado en 6 de sus últimos 10.",
-    "El VfB Stuttgart ha encajado en 7 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1575251|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del VfB Stuttgart–Union Berlin",
-     "cuota": 1.57,
-     "prob": 0.53
-    },
-    {
-     "sel": "1575251|Total - Away|Over 0.5",
-     "texto": "Union Berlin marca",
-     "cuota": 1.44,
-     "prob": 0.48
-    },
-    {
-     "sel": "1575251|Both Teams Score|Yes",
-     "texto": "Ambos marcan en VfB Stuttgart–Union Berlin",
-     "cuota": 1.57,
-     "prob": 0.45
-    }
-   ]
-  },
-  {
    "partido_id": 1575256,
    "fecha": "2026-12-12T15:30",
    "local": "SC Paderborn 07",
@@ -2387,6 +2253,85 @@
    ]
   },
   {
+   "partido_id": 1575251,
+   "fecha": "2026-12-12T15:30",
+   "local": "VfB Stuttgart",
+   "visitante": "Union Berlin",
+   "liga": "Bundesliga",
+   "datos": [
+    "Los partidos del VfB Stuttgart llevan 3,1 goles de media (últimos 8).",
+    "Los partidos del Union Berlin llevan 2,9 goles de media (últimos 8).",
+    "El Union Berlin ha marcado en 6 de sus últimos 10.",
+    "El VfB Stuttgart ha encajado en 7 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1575251|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del VfB Stuttgart–Union Berlin",
+     "cuota": 1.57,
+     "prob": 0.53
+    },
+    {
+     "sel": "1575251|Total - Away|Over 0.5",
+     "texto": "Union Berlin marca",
+     "cuota": 1.44,
+     "prob": 0.48
+    },
+    {
+     "sel": "1575251|Both Teams Score|Yes",
+     "texto": "Ambos marcan en VfB Stuttgart–Union Berlin",
+     "cuota": 1.57,
+     "prob": 0.45
+    }
+   ]
+  },
+  {
+   "partido_id": 1575250,
+   "fecha": "2026-12-12T15:30",
+   "local": "Borussia Dortmund",
+   "visitante": "FC Augsburg",
+   "liga": "Bundesliga",
+   "datos": [
+    "El Borussia Dortmund ha marcado 2 o más en 5 de sus últimos 10.",
+    "El FC Augsburg ha encajado 2 o más en 5 de sus últimos 10.",
+    "Los partidos del Borussia Dortmund llevan 3,0 goles de media (últimos 8).",
+    "Los partidos del FC Augsburg llevan 3,9 goles de media (últimos 8).",
+    "El FC Augsburg ha marcado en sus 10 últimos."
+   ],
+   "picks": [
+    {
+     "sel": "1575250|Home Player Shots|Felix Nmecha - 2",
+     "texto": "Felix Nmecha: 2+ tiros",
+     "cuota": 1.4,
+     "prob": 0.58
+    },
+    {
+     "sel": "1575250|Total - Home|Over 1.5",
+     "texto": "Borussia Dortmund marca 2 o más",
+     "cuota": 1.36,
+     "prob": 0.56
+    },
+    {
+     "sel": "1575250|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Borussia Dortmund–FC Augsburg",
+     "cuota": 1.57,
+     "prob": 0.56
+    },
+    {
+     "sel": "1575250|Total - Away|Over 0.5",
+     "texto": "FC Augsburg marca",
+     "cuota": 1.36,
+     "prob": 0.52
+    },
+    {
+     "sel": "1575250|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Borussia Dortmund–FC Augsburg",
+     "cuota": 1.5,
+     "prob": 0.47
+    }
+   ]
+  },
+  {
    "partido_id": 1575254,
    "fecha": "2026-12-12T15:30",
    "local": "1. FC Köln",
@@ -2422,33 +2367,32 @@
      "sel": "1575254|Corners 1x2|Away",
      "texto": "RB Leipzig hace más córners",
      "cuota": 1.62,
-     "prob": 0.39
+     "prob": 0.4
     }
    ]
   },
   {
-   "partido_id": 1557511,
+   "partido_id": 1557513,
    "fecha": "2026-12-12T16:00",
-   "local": "Fulham",
-   "visitante": "Brentford",
+   "local": "Ipswich",
+   "visitante": "Newcastle",
    "liga": "Premier",
    "datos": [
-    "El Fulham no ha perdido en 7 de sus últimos 10.",
-    "Los partidos del Fulham llevan 2,1 goles de media (últimos 8).",
-    "Los partidos del Brentford llevan 2,9 goles de media (últimos 8)."
+    "Los partidos del Ipswich llevan 3,1 goles de media (últimos 8).",
+    "Los partidos del Newcastle llevan 2,2 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1557511|Double Chance|Home/Draw",
-     "texto": "Fulham o empate",
-     "cuota": 1.57,
-     "prob": 0.51
+     "sel": "1557513|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Ipswich–Newcastle",
+     "cuota": 1.8,
+     "prob": 0.54
     },
     {
-     "sel": "1557511|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Fulham–Brentford",
-     "cuota": 1.62,
-     "prob": 0.46
+     "sel": "1557513|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Ipswich–Newcastle",
+     "cuota": 1.57,
+     "prob": 0.45
     }
    ]
   },
@@ -2479,27 +2423,28 @@
    ]
   },
   {
-   "partido_id": 1557513,
+   "partido_id": 1557511,
    "fecha": "2026-12-12T16:00",
-   "local": "Ipswich",
-   "visitante": "Newcastle",
+   "local": "Fulham",
+   "visitante": "Brentford",
    "liga": "Premier",
    "datos": [
-    "Los partidos del Ipswich llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Newcastle llevan 2,2 goles de media (últimos 8)."
+    "El Fulham no ha perdido en 7 de sus últimos 10.",
+    "Los partidos del Fulham llevan 2,1 goles de media (últimos 8).",
+    "Los partidos del Brentford llevan 2,9 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1557513|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Ipswich–Newcastle",
-     "cuota": 1.8,
-     "prob": 0.54
+     "sel": "1557511|Double Chance|Home/Draw",
+     "texto": "Fulham o empate",
+     "cuota": 1.57,
+     "prob": 0.51
     },
     {
-     "sel": "1557513|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Ipswich–Newcastle",
-     "cuota": 1.57,
-     "prob": 0.45
+     "sel": "1557511|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Fulham–Brentford",
+     "cuota": 1.62,
+     "prob": 0.46
     }
    ]
   },
@@ -2531,33 +2476,6 @@
    ]
   },
   {
-   "partido_id": 1563328,
-   "fecha": "2026-12-12T16:00",
-   "local": "Portsmouth",
-   "visitante": "Birmingham",
-   "liga": "Championship",
-   "datos": [
-    "El Portsmouth ha marcado en 7 de sus últimos 10.",
-    "El Birmingham ha encajado en 6 de sus últimos 10.",
-    "Los partidos del Portsmouth llevan 2,0 goles de media (últimos 8).",
-    "El Portsmouth no ha perdido en 7 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1563328|Total - Home|Over 0.5",
-     "texto": "Portsmouth marca",
-     "cuota": 1.36,
-     "prob": 0.69
-    },
-    {
-     "sel": "1563328|Double Chance|Home/Draw",
-     "texto": "Portsmouth o empate",
-     "cuota": 1.67,
-     "prob": 0.5
-    }
-   ]
-  },
-  {
    "partido_id": 1563333,
    "fecha": "2026-12-12T16:00",
    "local": "West Ham",
@@ -2574,7 +2492,7 @@
      "sel": "1563333|Total Corners (1st Half)|Over 5",
      "texto": "Más de 5 córners en la 1ª parte en West Ham–Bristol City",
      "cuota": 1.8,
-     "prob": 0.47
+     "prob": 0.48
     },
     {
      "sel": "1563333|Total - Away|Over 0.5",
@@ -2620,6 +2538,33 @@
      "texto": "Ambos marcan en Sheffield Utd–Burnley",
      "cuota": 1.62,
      "prob": 0.45
+    }
+   ]
+  },
+  {
+   "partido_id": 1563328,
+   "fecha": "2026-12-12T16:00",
+   "local": "Portsmouth",
+   "visitante": "Birmingham",
+   "liga": "Championship",
+   "datos": [
+    "El Portsmouth ha marcado en 7 de sus últimos 10.",
+    "El Birmingham ha encajado en 6 de sus últimos 10.",
+    "Los partidos del Portsmouth llevan 2,0 goles de media (últimos 8).",
+    "El Portsmouth no ha perdido en 7 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1563328|Total - Home|Over 0.5",
+     "texto": "Portsmouth marca",
+     "cuota": 1.36,
+     "prob": 0.69
+    },
+    {
+     "sel": "1563328|Double Chance|Home/Draw",
+     "texto": "Portsmouth o empate",
+     "cuota": 1.67,
+     "prob": 0.51
     }
    ]
   },
@@ -2697,46 +2642,6 @@
    ]
   },
   {
-   "partido_id": 1575566,
-   "fecha": "2026-12-12T16:30",
-   "local": "Estoril",
-   "visitante": "Santa Clara",
-   "liga": "Primeira Liga",
-   "datos": [
-    "El Estoril ha marcado en 6 de sus últimos 10.",
-    "El Santa Clara ha encajado en 5 de sus últimos 10.",
-    "Los partidos del Estoril llevan 3,2 goles de media (últimos 8).",
-    "El Santa Clara no ha perdido en 7 de sus últimos 10.",
-    "El Estoril no ha ganado en casa en sus últimos 6 partidos."
-   ],
-   "picks": [
-    {
-     "sel": "1575566|Total - Home|Over 0.5",
-     "texto": "Estoril marca",
-     "cuota": 1.36,
-     "prob": 0.64
-    },
-    {
-     "sel": "1575566|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en Estoril–Santa Clara",
-     "cuota": 1.67,
-     "prob": 0.49
-    },
-    {
-     "sel": "1575566|Double Chance|Draw/Away",
-     "texto": "Santa Clara o empate",
-     "cuota": 1.4,
-     "prob": 0.43
-    },
-    {
-     "sel": "1575566|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Estoril–Santa Clara",
-     "cuota": 1.8,
-     "prob": 0.41
-    }
-   ]
-  },
-  {
    "partido_id": 1552258,
    "fecha": "2026-12-12T16:30",
    "local": "Utrecht",
@@ -2766,7 +2671,7 @@
      "sel": "1552258|Corners 1x2|Home",
      "texto": "Utrecht hace más córners",
      "cuota": 1.36,
-     "prob": 0.53
+     "prob": 0.54
     },
     {
      "sel": "1552258|Total - Away|Over 0.5",
@@ -2779,6 +2684,46 @@
      "texto": "Más de 4,5 córners en la 1ª parte en Utrecht–Fortuna Sittard",
      "cuota": 1.78,
      "prob": 0.48
+    }
+   ]
+  },
+  {
+   "partido_id": 1575566,
+   "fecha": "2026-12-12T16:30",
+   "local": "Estoril",
+   "visitante": "Santa Clara",
+   "liga": "Primeira Liga",
+   "datos": [
+    "El Estoril ha marcado en 6 de sus últimos 10.",
+    "El Santa Clara ha encajado en 5 de sus últimos 10.",
+    "Los partidos del Estoril llevan 3,2 goles de media (últimos 8).",
+    "El Santa Clara no ha perdido en 7 de sus últimos 10.",
+    "El Estoril no ha ganado en casa en sus últimos 6 partidos."
+   ],
+   "picks": [
+    {
+     "sel": "1575566|Total - Home|Over 0.5",
+     "texto": "Estoril marca",
+     "cuota": 1.36,
+     "prob": 0.64
+    },
+    {
+     "sel": "1575566|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Estoril–Santa Clara",
+     "cuota": 1.67,
+     "prob": 0.5
+    },
+    {
+     "sel": "1575566|Double Chance|Draw/Away",
+     "texto": "Santa Clara o empate",
+     "cuota": 1.4,
+     "prob": 0.43
+    },
+    {
+     "sel": "1575566|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Estoril–Santa Clara",
+     "cuota": 1.8,
+     "prob": 0.41
     }
    ]
   },
@@ -2838,12 +2783,55 @@
      "sel": "1550233|Home Corners Over/Under|Over 4.5",
      "texto": "Lecce hace más de 4,5 córners",
      "cuota": 1.73,
-     "prob": 0.51
+     "prob": 0.52
     },
     {
      "sel": "1550233|Both Teams Score|Yes",
      "texto": "Ambos marcan en Lecce–Sassuolo",
      "cuota": 1.67,
+     "prob": 0.42
+    }
+   ]
+  },
+  {
+   "partido_id": 1575249,
+   "fecha": "2026-12-12T18:30",
+   "local": "Borussia Mönchengladbach",
+   "visitante": "Eintracht Frankfurt",
+   "liga": "Bundesliga",
+   "datos": [
+    "Los partidos del Borussia Mönchengladbach llevan 3,1 goles de media (últimos 8).",
+    "Los partidos del Eintracht Frankfurt llevan 3,5 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1575249|Away Player Shots|Fares Chaibi - 2",
+     "texto": "Fares Chaibi: 2+ tiros",
+     "cuota": 1.4,
+     "prob": 0.58
+    },
+    {
+     "sel": "1575249|Home Player Shots|Joseph Scally - 1",
+     "texto": "Joseph Scally: 1+ tiros",
+     "cuota": 1.4,
+     "prob": 0.56
+    },
+    {
+     "sel": "1575249|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Borussia Mönchengladbach–Eintracht Frankfurt",
+     "cuota": 1.62,
+     "prob": 0.53
+    },
+    {
+     "sel": "1575249|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Borussia Mönchengladbach–Eintracht Frankfurt",
+     "cuota": 1.4,
+     "prob": 0.47
+    },
+    {
+     "sel": "1575249|Double Chance|Draw/Away",
+     "texto": "Eintracht Frankfurt o empate",
+     "cuota": 1.4,
      "prob": 0.42
     }
    ]
@@ -2910,7 +2898,7 @@
      "sel": "1570489|Home Corners Over/Under|Over 2.5",
      "texto": "Malaga hace más de 2,5 córners",
      "cuota": 1.67,
-     "prob": 0.53
+     "prob": 0.54
     },
     {
      "sel": "1570489|Shots. Home Total|Over 7.5",
@@ -2923,49 +2911,6 @@
      "texto": "Ambos marcan en Malaga–Barcelona",
      "cuota": 1.7,
      "prob": 0.48
-    }
-   ]
-  },
-  {
-   "partido_id": 1575249,
-   "fecha": "2026-12-12T18:30",
-   "local": "Borussia Mönchengladbach",
-   "visitante": "Eintracht Frankfurt",
-   "liga": "Bundesliga",
-   "datos": [
-    "Los partidos del Borussia Mönchengladbach llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Eintracht Frankfurt llevan 3,5 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1575249|Away Player Shots|Fares Chaibi - 2",
-     "texto": "Fares Chaibi: 2+ tiros",
-     "cuota": 1.4,
-     "prob": 0.58
-    },
-    {
-     "sel": "1575249|Home Player Shots|Joseph Scally - 1",
-     "texto": "Joseph Scally: 1+ tiros",
-     "cuota": 1.4,
-     "prob": 0.56
-    },
-    {
-     "sel": "1575249|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Borussia Mönchengladbach–Eintracht Frankfurt",
-     "cuota": 1.62,
-     "prob": 0.53
-    },
-    {
-     "sel": "1575249|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Borussia Mönchengladbach–Eintracht Frankfurt",
-     "cuota": 1.4,
-     "prob": 0.47
-    },
-    {
-     "sel": "1575249|Double Chance|Draw/Away",
-     "texto": "Eintracht Frankfurt o empate",
-     "cuota": 1.4,
-     "prob": 0.42
     }
    ]
   },
@@ -3026,7 +2971,7 @@
      "sel": "1552255|Match Winner|Home",
      "texto": "Gana el Heerenveen",
      "cuota": 1.73,
-     "prob": 0.59
+     "prob": 0.6
     },
     {
      "sel": "1552255|Total - Home|Over 1.5",
@@ -3099,73 +3044,6 @@
    ]
   },
   {
-   "partido_id": 1552849,
-   "fecha": "2026-12-12T20:45",
-   "local": "Le Havre",
-   "visitante": "Le Mans",
-   "liga": "Ligue 1",
-   "datos": [
-    "Los partidos del Le Havre llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del Le Mans llevan 2,6 goles de media (últimos 8).",
-    "El Le Mans no ha perdido en 7 de sus últimos 10.",
-    "El Le Havre no ha ganado en casa en sus últimos 6 partidos.",
-    "El Le Havre solo ha ganado 1 de sus últimos 5."
-   ],
-   "picks": [
-    {
-     "sel": "1552849|Corners 1x2|Home",
-     "texto": "Le Havre hace más córners",
-     "cuota": 1.73,
-     "prob": 0.52
-    },
-    {
-     "sel": "1552849|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Le Havre–Le Mans",
-     "cuota": 1.62,
-     "prob": 0.45
-    },
-    {
-     "sel": "1552849|Double Chance|Draw/Away",
-     "texto": "Le Mans o empate",
-     "cuota": 1.5,
-     "prob": 0.41
-    }
-   ]
-  },
-  {
-   "partido_id": 1552846,
-   "fecha": "2026-12-12T20:45",
-   "local": "Angers",
-   "visitante": "Strasbourg",
-   "liga": "Ligue 1",
-   "datos": [
-    "El Angers ha marcado en 5 de sus últimos 10.",
-    "El Strasbourg ha encajado en sus 10 últimos.",
-    "Los partidos del Angers llevan 3,9 goles de media (últimos 8).",
-    "Los partidos del Strasbourg llevan 3,4 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1552846|Total - Home|Over 0.5",
-     "texto": "Angers marca",
-     "cuota": 1.36,
-     "prob": 0.68
-    },
-    {
-     "sel": "1552846|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en Angers–Strasbourg",
-     "cuota": 1.73,
-     "prob": 0.47
-    },
-    {
-     "sel": "1552846|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Angers–Strasbourg",
-     "cuota": 1.62,
-     "prob": 0.46
-    }
-   ]
-  },
-  {
    "partido_id": 1550229,
    "fecha": "2026-12-12T20:45",
    "local": "Como",
@@ -3205,6 +3083,40 @@
    ]
   },
   {
+   "partido_id": 1552849,
+   "fecha": "2026-12-12T20:45",
+   "local": "Le Havre",
+   "visitante": "Le Mans",
+   "liga": "Ligue 1",
+   "datos": [
+    "Los partidos del Le Havre llevan 3,6 goles de media (últimos 8).",
+    "Los partidos del Le Mans llevan 2,6 goles de media (últimos 8).",
+    "El Le Mans no ha perdido en 7 de sus últimos 10.",
+    "El Le Havre no ha ganado en casa en sus últimos 6 partidos.",
+    "El Le Havre solo ha ganado 1 de sus últimos 5."
+   ],
+   "picks": [
+    {
+     "sel": "1552849|Corners 1x2|Home",
+     "texto": "Le Havre hace más córners",
+     "cuota": 1.73,
+     "prob": 0.52
+    },
+    {
+     "sel": "1552849|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Le Havre–Le Mans",
+     "cuota": 1.62,
+     "prob": 0.45
+    },
+    {
+     "sel": "1552849|Double Chance|Draw/Away",
+     "texto": "Le Mans o empate",
+     "cuota": 1.5,
+     "prob": 0.41
+    }
+   ]
+  },
+  {
    "partido_id": 1552848,
    "fecha": "2026-12-12T20:45",
    "local": "Stade Brestois 29",
@@ -3240,13 +3152,46 @@
      "sel": "1552848|Corners Over Under|Over 8.5",
      "texto": "Más de 8,5 córners en Stade Brestois 29–Estac Troyes",
      "cuota": 1.8,
-     "prob": 0.47
+     "prob": 0.48
     },
     {
      "sel": "1552848|Total - Away|Over 0.5",
      "texto": "Estac Troyes marca",
      "cuota": 1.5,
      "prob": 0.47
+    }
+   ]
+  },
+  {
+   "partido_id": 1552846,
+   "fecha": "2026-12-12T20:45",
+   "local": "Angers",
+   "visitante": "Strasbourg",
+   "liga": "Ligue 1",
+   "datos": [
+    "El Angers ha marcado en 5 de sus últimos 10.",
+    "El Strasbourg ha encajado en sus 10 últimos.",
+    "Los partidos del Angers llevan 3,9 goles de media (últimos 8).",
+    "Los partidos del Strasbourg llevan 3,4 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1552846|Total - Home|Over 0.5",
+     "texto": "Angers marca",
+     "cuota": 1.36,
+     "prob": 0.68
+    },
+    {
+     "sel": "1552846|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Angers–Strasbourg",
+     "cuota": 1.73,
+     "prob": 0.47
+    },
+    {
+     "sel": "1552846|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Angers–Strasbourg",
+     "cuota": 1.62,
+     "prob": 0.46
     }
    ]
   },
@@ -3297,38 +3242,6 @@
    ]
   },
   {
-   "partido_id": 1552260,
-   "fecha": "2026-12-12T21:00",
-   "local": "PEC Zwolle",
-   "visitante": "Excelsior",
-   "liga": "Eredivisie",
-   "datos": [
-    "El PEC Zwolle no ha perdido en 7 de sus últimos 10.",
-    "Los partidos del PEC Zwolle llevan 2,4 goles de media (últimos 8).",
-    "Los partidos del Excelsior llevan 3,2 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1552260|Corners 1x2|Home",
-     "texto": "PEC Zwolle hace más córners",
-     "cuota": 1.8,
-     "prob": 0.54
-    },
-    {
-     "sel": "1552260|Double Chance|Home/Draw",
-     "texto": "PEC Zwolle o empate",
-     "cuota": 1.44,
-     "prob": 0.52
-    },
-    {
-     "sel": "1552260|Both Teams Score|Yes",
-     "texto": "Ambos marcan en PEC Zwolle–Excelsior",
-     "cuota": 1.57,
-     "prob": 0.45
-    }
-   ]
-  },
-  {
    "partido_id": 1570064,
    "fecha": "2026-12-12T21:00",
    "local": "Las Palmas",
@@ -3358,19 +3271,51 @@
      "sel": "1570064|Total - Home|Over 1.5",
      "texto": "Las Palmas marca 2 o más",
      "cuota": 1.57,
-     "prob": 0.58
-    },
-    {
-     "sel": "1570064|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Las Palmas–Celta de Vigo II",
-     "cuota": 1.8,
-     "prob": 0.54
+     "prob": 0.59
     },
     {
      "sel": "1570064|Corners 1x2|Home",
      "texto": "Las Palmas hace más córners",
      "cuota": 1.4,
      "prob": 0.54
+    },
+    {
+     "sel": "1570064|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Las Palmas–Celta de Vigo II",
+     "cuota": 1.8,
+     "prob": 0.54
+    }
+   ]
+  },
+  {
+   "partido_id": 1552260,
+   "fecha": "2026-12-12T21:00",
+   "local": "PEC Zwolle",
+   "visitante": "Excelsior",
+   "liga": "Eredivisie",
+   "datos": [
+    "El PEC Zwolle no ha perdido en 7 de sus últimos 10.",
+    "Los partidos del PEC Zwolle llevan 2,4 goles de media (últimos 8).",
+    "Los partidos del Excelsior llevan 3,2 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1552260|Corners 1x2|Home",
+     "texto": "PEC Zwolle hace más córners",
+     "cuota": 1.8,
+     "prob": 0.55
+    },
+    {
+     "sel": "1552260|Double Chance|Home/Draw",
+     "texto": "PEC Zwolle o empate",
+     "cuota": 1.44,
+     "prob": 0.52
+    },
+    {
+     "sel": "1552260|Both Teams Score|Yes",
+     "texto": "Ambos marcan en PEC Zwolle–Excelsior",
+     "cuota": 1.57,
+     "prob": 0.45
     }
    ]
   },
@@ -3384,8 +3329,8 @@
     "El GIL Vicente ha marcado en 7 de sus últimos 10.",
     "El Sporting CP ha encajado en 5 de sus últimos 10.",
     "Los partidos del GIL Vicente llevan 2,8 goles de media (últimos 8).",
-    "Los partidos del Sporting CP llevan 2,8 goles de media (últimos 8).",
-    "El Sporting CP ha ganado 3 de sus últimos 5 partidos."
+    "El Sporting CP ha ganado 3 de sus últimos 5 partidos.",
+    "Los partidos del Sporting CP llevan 2,8 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -3401,15 +3346,15 @@
      "prob": 0.58
     },
     {
-     "sel": "1575568|Both Teams Score|Yes",
-     "texto": "Ambos marcan en GIL Vicente–Sporting CP",
-     "cuota": 1.8,
-     "prob": 0.42
-    },
-    {
      "sel": "1575568|Corners 1x2|Away",
      "texto": "Sporting CP hace más córners",
      "cuota": 1.44,
+     "prob": 0.42
+    },
+    {
+     "sel": "1575568|Both Teams Score|Yes",
+     "texto": "Ambos marcan en GIL Vicente–Sporting CP",
+     "cuota": 1.8,
      "prob": 0.42
     }
    ]
@@ -3451,79 +3396,100 @@
    ]
   },
   {
-   "partido_id": 1636313,
+   "partido_id": 1636391,
    "fecha": "2026-12-10T18:45",
-   "local": "Omonia Nicosia",
-   "visitante": "Celtic",
-   "liga": "Europa League",
+   "local": "Brann",
+   "visitante": "SC Braga",
+   "liga": "Conference",
    "datos": [
-    "Los partidos del Omonia Nicosia llevan 3,2 goles de media (últimos 8).",
-    "Los partidos del Celtic llevan 4,1 goles de media (últimos 7).",
-    "El Omonia Nicosia no ha perdido en 5 de sus últimos 10."
+    "El Brann ha marcado en 9 de sus últimos 10.",
+    "El SC Braga ha encajado en 4 de sus últimos 10.",
+    "Los partidos del Brann llevan 3,6 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1636313|Home Player Shots|Panagiotis Andreou - 1",
-     "texto": "Panagiotis Andreou: 1+ tiros",
-     "cuota": 1.33,
-     "prob": 0.87
-    },
-    {
-     "sel": "1636313|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Omonia Nicosia–Celtic",
-     "cuota": 1.8,
-     "prob": 0.53
-    },
-    {
-     "sel": "1636313|Double Chance|Home/Draw",
-     "texto": "Omonia Nicosia o empate",
-     "cuota": 1.67,
-     "prob": 0.5
-    },
-    {
-     "sel": "1636313|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Omonia Nicosia–Celtic",
-     "cuota": 1.5,
-     "prob": 0.46
-    },
-    {
-     "sel": "1636313|Corners 1x2|Away",
-     "texto": "Celtic hace más córners",
-     "cuota": 1.8,
-     "prob": 0.41
+     "sel": "1636391|Total - Home|Over 0.5",
+     "texto": "Brann marca",
+     "cuota": 1.36,
+     "prob": 0.69
     }
    ]
   },
   {
-   "partido_id": 1636467,
+   "partido_id": 1636221,
    "fecha": "2026-12-10T18:45",
-   "local": "Riga",
-   "visitante": "Atalanta",
-   "liga": "Conference",
+   "local": "AZ Alkmaar",
+   "visitante": "Sturm Graz",
+   "liga": "Europa League",
    "datos": [
-    "El Riga ha marcado en 8 de sus últimos 10.",
-    "El Atalanta ha encajado en 9 de sus últimos 10.",
-    "Los partidos del Riga llevan 1,8 goles de media (últimos 8).",
-    "Los partidos del Atalanta llevan 3,8 goles de media (últimos 8)."
+    "El AZ Alkmaar ha ganado 3 de sus últimos 5 partidos.",
+    "El Sturm Graz solo ha ganado 1 de sus últimos 5.",
+    "Los partidos del AZ Alkmaar llevan 3,8 goles de media (últimos 8).",
+    "Los partidos del Sturm Graz llevan 2,2 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1636467|Total - Home|Over 0.5",
-     "texto": "Riga marca",
-     "cuota": 1.4,
-     "prob": 0.69
+     "sel": "1636221|Away Player Shots|Jon Stankovic - 1",
+     "texto": "Jon Stankovic: 1+ tiros",
+     "cuota": 1.53,
+     "prob": 0.85
     },
     {
-     "sel": "1636467|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Riga–Atalanta",
+     "sel": "1636221|Away Player Shots|Luca Weinhandl - 1",
+     "texto": "Luca Weinhandl: 1+ tiros",
+     "cuota": 1.62,
+     "prob": 0.85
+    },
+    {
+     "sel": "1636221|Corners 1x2|Home",
+     "texto": "AZ Alkmaar hace más córners",
+     "cuota": 1.4,
+     "prob": 0.54
+    },
+    {
+     "sel": "1636221|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del AZ Alkmaar–Sturm Graz",
+     "cuota": 1.73,
+     "prob": 0.53
+    },
+    {
+     "sel": "1636221|Total - Away|Over 0.5",
+     "texto": "Sturm Graz marca",
+     "cuota": 1.53,
+     "prob": 0.48
+    }
+   ]
+  },
+  {
+   "partido_id": 1636443,
+   "fecha": "2026-12-10T18:45",
+   "local": "Lincoln Red Imps FC",
+   "visitante": "FC Midtjylland",
+   "liga": "Conference",
+   "datos": [
+    "El Lincoln Red Imps FC ha marcado en 6 de sus últimos 10.",
+    "El FC Midtjylland ha encajado en 7 de sus últimos 10.",
+    "Los partidos del Lincoln Red Imps FC llevan 2,5 goles de media (últimos 8).",
+    "Los partidos del FC Midtjylland llevan 3,2 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1636443|Total - Home|Over 0.5",
+     "texto": "Lincoln Red Imps FC marca",
+     "cuota": 1.62,
+     "prob": 0.64
+    },
+    {
+     "sel": "1636443|Home Corners Over/Under|Over 2.5",
+     "texto": "Lincoln Red Imps FC hace más de 2,5 córners",
      "cuota": 1.73,
      "prob": 0.54
     },
     {
-     "sel": "1636467|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Riga–Atalanta",
-     "cuota": 1.57,
-     "prob": 0.47
+     "sel": "1636443|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Lincoln Red Imps FC–FC Midtjylland",
+     "cuota": 1.67,
+     "prob": 0.53
     }
    ]
   },
@@ -3565,165 +3531,7 @@
      "sel": "1636477|Away Corners Over/Under|Over 3.5",
      "texto": "FK Jablonec hace más de 3,5 córners",
      "cuota": 1.67,
-     "prob": 0.43
-    }
-   ]
-  },
-  {
-   "partido_id": 1636240,
-   "fecha": "2026-12-10T18:45",
-   "local": "Celje",
-   "visitante": "Olympiakos Piraeus",
-   "liga": "Europa League",
-   "datos": [
-    "El Celje ha marcado en 7 de sus últimos 10.",
-    "El Olympiakos Piraeus ha encajado en 3 de sus últimos 7.",
-    "Los partidos del Celje llevan 2,6 goles de media (últimos 8).",
-    "Los partidos del Olympiakos Piraeus llevan 2,0 goles de media (últimos 7).",
-    "El Celje solo ha ganado 1 de sus últimos 5."
-   ],
-   "picks": [
-    {
-     "sel": "1636240|Total - Home|Over 0.5",
-     "texto": "Celje marca",
-     "cuota": 1.53,
-     "prob": 0.62
-    },
-    {
-     "sel": "1636240|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Celje–Olympiakos Piraeus",
-     "cuota": 1.8,
-     "prob": 0.43
-    },
-    {
-     "sel": "1636240|Corners 1x2|Away",
-     "texto": "Olympiakos Piraeus hace más córners",
-     "cuota": 1.4,
-     "prob": 0.41
-    }
-   ]
-  },
-  {
-   "partido_id": 1636221,
-   "fecha": "2026-12-10T18:45",
-   "local": "AZ Alkmaar",
-   "visitante": "Sturm Graz",
-   "liga": "Europa League",
-   "datos": [
-    "El AZ Alkmaar ha ganado 3 de sus últimos 5 partidos.",
-    "El Sturm Graz solo ha ganado 1 de sus últimos 5.",
-    "Los partidos del AZ Alkmaar llevan 3,8 goles de media (últimos 8).",
-    "Los partidos del Sturm Graz llevan 2,2 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1636221|Away Player Shots|Jon Stankovic - 1",
-     "texto": "Jon Stankovic: 1+ tiros",
-     "cuota": 1.53,
-     "prob": 0.85
-    },
-    {
-     "sel": "1636221|Away Player Shots|Luca Weinhandl - 1",
-     "texto": "Luca Weinhandl: 1+ tiros",
-     "cuota": 1.62,
-     "prob": 0.85
-    },
-    {
-     "sel": "1636221|Corners 1x2|Home",
-     "texto": "AZ Alkmaar hace más córners",
-     "cuota": 1.4,
-     "prob": 0.53
-    },
-    {
-     "sel": "1636221|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del AZ Alkmaar–Sturm Graz",
-     "cuota": 1.73,
-     "prob": 0.53
-    },
-    {
-     "sel": "1636221|Total - Away|Over 0.5",
-     "texto": "Sturm Graz marca",
-     "cuota": 1.53,
-     "prob": 0.48
-    }
-   ]
-  },
-  {
-   "partido_id": 1636409,
-   "fecha": "2026-12-10T18:45",
-   "local": "SC Freiburg",
-   "visitante": "Panathinaikos",
-   "liga": "Conference",
-   "datos": [
-    "El Panathinaikos ha marcado en sus 10 últimos.",
-    "El SC Freiburg ha encajado en 7 de sus últimos 10.",
-    "Los partidos del SC Freiburg llevan 2,4 goles de media (últimos 8).",
-    "Los partidos del Panathinaikos llevan 3,6 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1636409|Total - Away|Over 0.5",
-     "texto": "Panathinaikos marca",
-     "cuota": 1.44,
-     "prob": 0.51
-    },
-    {
-     "sel": "1636409|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en SC Freiburg–Panathinaikos",
-     "cuota": 1.8,
-     "prob": 0.49
-    },
-    {
-     "sel": "1636409|Both Teams Score|Yes",
-     "texto": "Ambos marcan en SC Freiburg–Panathinaikos",
-     "cuota": 1.73,
-     "prob": 0.45
-    }
-   ]
-  },
-  {
-   "partido_id": 1636407,
-   "fecha": "2026-12-10T18:45",
-   "local": "FC Copenhagen",
-   "visitante": "FC Lugano",
-   "liga": "Conference",
-   "datos": [
-    "El FC Copenhagen ha marcado 2 o más en 8 de sus últimos 10.",
-    "El FC Lugano ha encajado 2 o más en 4 de sus últimos 10.",
-    "Los partidos del FC Copenhagen llevan 3,2 goles de media (últimos 8).",
-    "El FC Copenhagen no ha perdido en casa en sus últimos 5 partidos (5V 0E).",
-    "El FC Copenhagen ha ganado 3 de sus últimos 5 partidos."
-   ],
-   "picks": [
-    {
-     "sel": "1636407|Total - Home|Over 1.5",
-     "texto": "FC Copenhagen marca 2 o más",
-     "cuota": 1.73,
-     "prob": 0.57
-    },
-    {
-     "sel": "1636407|Corners 1x2|Home",
-     "texto": "FC Copenhagen hace más córners",
-     "cuota": 1.5,
-     "prob": 0.53
-    },
-    {
-     "sel": "1636407|Total - Away|Over 0.5",
-     "texto": "FC Lugano marca",
-     "cuota": 1.4,
-     "prob": 0.5
-    },
-    {
-     "sel": "1636407|Total Corners (1st Half)|Over 4",
-     "texto": "Más de 4 córners en la 1ª parte en FC Copenhagen–FC Lugano",
-     "cuota": 1.75,
-     "prob": 0.47
-    },
-    {
-     "sel": "1636407|Both Teams Score|Yes",
-     "texto": "Ambos marcan en FC Copenhagen–FC Lugano",
-     "cuota": 1.67,
-     "prob": 0.45
+     "prob": 0.44
     }
    ]
   },
@@ -3756,44 +3564,13 @@
      "sel": "1636271|Total - Home|Over 0.5",
      "texto": "Jagiellonia marca",
      "cuota": 1.4,
-     "prob": 0.66
+     "prob": 0.67
     },
     {
      "sel": "1636271|Both Teams Score|Yes",
      "texto": "Ambos marcan en Jagiellonia–Crystal Palace",
      "cuota": 1.57,
      "prob": 0.45
-    }
-   ]
-  },
-  {
-   "partido_id": 1636214,
-   "fecha": "2026-12-10T18:45",
-   "local": "Anderlecht",
-   "visitante": "1899 Hoffenheim",
-   "liga": "Europa League",
-   "datos": [
-    "El Anderlecht no ha perdido en 8 de sus últimos 10.",
-    "El Anderlecht ha ganado 3 de sus últimos 5 partidos."
-   ],
-   "picks": [
-    {
-     "sel": "1636214|Away Player Shots|Adam Daghim - 2",
-     "texto": "Adam Daghim: 2+ tiros",
-     "cuota": 1.3,
-     "prob": 0.79
-    },
-    {
-     "sel": "1636214|Double Chance|Home/Draw",
-     "texto": "Anderlecht o empate",
-     "cuota": 1.5,
-     "prob": 0.51
-    },
-    {
-     "sel": "1636214|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Anderlecht–1899 Hoffenheim",
-     "cuota": 1.73,
-     "prob": 0.47
     }
    ]
   },
@@ -3843,89 +3620,46 @@
    ]
   },
   {
-   "partido_id": 1636425,
+   "partido_id": 1636313,
    "fecha": "2026-12-10T18:45",
-   "local": "FC Iberia 1999",
-   "visitante": "FK Crvena Zvezda",
-   "liga": "Conference",
-   "datos": [
-    "El FC Iberia 1999 ha marcado en 6 de sus últimos 10.",
-    "El FK Crvena Zvezda ha encajado en 7 de sus últimos 10.",
-    "Los partidos del FC Iberia 1999 llevan 2,2 goles de media (últimos 8).",
-    "Los partidos del FK Crvena Zvezda llevan 3,2 goles de media (últimos 8).",
-    "El FK Crvena Zvezda ha marcado 2 o más en 6 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1636425|Total - Home|Over 0.5",
-     "texto": "FC Iberia 1999 marca",
-     "cuota": 1.5,
-     "prob": 0.65
-    },
-    {
-     "sel": "1636425|Both Teams Score|Yes",
-     "texto": "Ambos marcan en FC Iberia 1999–FK Crvena Zvezda",
-     "cuota": 1.73,
-     "prob": 0.42
-    },
-    {
-     "sel": "1636425|Total - Away|Over 1.5",
-     "texto": "FK Crvena Zvezda marca 2 o más",
-     "cuota": 1.5,
-     "prob": 0.36
-    }
-   ]
-  },
-  {
-   "partido_id": 1636443,
-   "fecha": "2026-12-10T18:45",
-   "local": "Lincoln Red Imps FC",
-   "visitante": "FC Midtjylland",
-   "liga": "Conference",
-   "datos": [
-    "El Lincoln Red Imps FC ha marcado en 6 de sus últimos 10.",
-    "El FC Midtjylland ha encajado en 7 de sus últimos 10.",
-    "Los partidos del Lincoln Red Imps FC llevan 2,5 goles de media (últimos 8).",
-    "Los partidos del FC Midtjylland llevan 3,2 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1636443|Total - Home|Over 0.5",
-     "texto": "Lincoln Red Imps FC marca",
-     "cuota": 1.62,
-     "prob": 0.64
-    },
-    {
-     "sel": "1636443|Home Corners Over/Under|Over 2.5",
-     "texto": "Lincoln Red Imps FC hace más de 2,5 córners",
-     "cuota": 1.73,
-     "prob": 0.53
-    },
-    {
-     "sel": "1636443|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Lincoln Red Imps FC–FC Midtjylland",
-     "cuota": 1.67,
-     "prob": 0.53
-    }
-   ]
-  },
-  {
-   "partido_id": 1636297,
-   "fecha": "2026-12-10T18:45",
-   "local": "Marseille",
-   "visitante": "Celta Vigo",
+   "local": "Omonia Nicosia",
+   "visitante": "Celtic",
    "liga": "Europa League",
    "datos": [
-    "El Marseille no ha perdido en 8 de sus últimos 10.",
-    "El Marseille ha ganado 4 de sus últimos 5 partidos.",
-    "El Celta Vigo no ha ganado ninguno de sus últimos 5."
+    "Los partidos del Omonia Nicosia llevan 3,2 goles de media (últimos 8).",
+    "Los partidos del Celtic llevan 4,1 goles de media (últimos 7).",
+    "El Omonia Nicosia no ha perdido en 5 de sus últimos 10."
    ],
    "picks": [
     {
-     "sel": "1636297|Double Chance|Home/Draw",
-     "texto": "Marseille o empate",
-     "cuota": 1.36,
-     "prob": 0.54
+     "sel": "1636313|Home Player Shots|Panagiotis Andreou - 1",
+     "texto": "Panagiotis Andreou: 1+ tiros",
+     "cuota": 1.33,
+     "prob": 0.87
+    },
+    {
+     "sel": "1636313|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Omonia Nicosia–Celtic",
+     "cuota": 1.8,
+     "prob": 0.53
+    },
+    {
+     "sel": "1636313|Double Chance|Home/Draw",
+     "texto": "Omonia Nicosia o empate",
+     "cuota": 1.67,
+     "prob": 0.51
+    },
+    {
+     "sel": "1636313|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Omonia Nicosia–Celtic",
+     "cuota": 1.5,
+     "prob": 0.46
+    },
+    {
+     "sel": "1636313|Corners 1x2|Away",
+     "texto": "Celtic hace más córners",
+     "cuota": 1.8,
+     "prob": 0.41
     }
    ]
   },
@@ -4001,7 +3735,7 @@
      "sel": "1636323|Total - Home|Over 1.5",
      "texto": "Rennes marca 2 o más",
      "cuota": 1.67,
-     "prob": 0.56
+     "prob": 0.57
     },
     {
      "sel": "1636323|Home Player Shots|Mahamadou Nagida - 1",
@@ -4018,22 +3752,233 @@
    ]
   },
   {
-   "partido_id": 1636391,
+   "partido_id": 1636297,
    "fecha": "2026-12-10T18:45",
-   "local": "Brann",
-   "visitante": "SC Braga",
-   "liga": "Conference",
+   "local": "Marseille",
+   "visitante": "Celta Vigo",
+   "liga": "Europa League",
    "datos": [
-    "El Brann ha marcado en 9 de sus últimos 10.",
-    "El SC Braga ha encajado en 4 de sus últimos 10.",
-    "Los partidos del Brann llevan 3,6 goles de media (últimos 8)."
+    "El Marseille no ha perdido en 8 de sus últimos 10.",
+    "El Marseille ha ganado 4 de sus últimos 5 partidos.",
+    "El Celta Vigo no ha ganado ninguno de sus últimos 5."
    ],
    "picks": [
     {
-     "sel": "1636391|Total - Home|Over 0.5",
-     "texto": "Brann marca",
+     "sel": "1636297|Double Chance|Home/Draw",
+     "texto": "Marseille o empate",
      "cuota": 1.36,
+     "prob": 0.54
+    }
+   ]
+  },
+  {
+   "partido_id": 1636240,
+   "fecha": "2026-12-10T18:45",
+   "local": "Celje",
+   "visitante": "Olympiakos Piraeus",
+   "liga": "Europa League",
+   "datos": [
+    "El Celje ha marcado en 7 de sus últimos 10.",
+    "El Olympiakos Piraeus ha encajado en 3 de sus últimos 7.",
+    "Los partidos del Celje llevan 2,6 goles de media (últimos 8).",
+    "Los partidos del Olympiakos Piraeus llevan 2,0 goles de media (últimos 7).",
+    "El Celje solo ha ganado 1 de sus últimos 5."
+   ],
+   "picks": [
+    {
+     "sel": "1636240|Total - Home|Over 0.5",
+     "texto": "Celje marca",
+     "cuota": 1.53,
+     "prob": 0.62
+    },
+    {
+     "sel": "1636240|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Celje–Olympiakos Piraeus",
+     "cuota": 1.8,
+     "prob": 0.43
+    },
+    {
+     "sel": "1636240|Corners 1x2|Away",
+     "texto": "Olympiakos Piraeus hace más córners",
+     "cuota": 1.4,
+     "prob": 0.41
+    }
+   ]
+  },
+  {
+   "partido_id": 1636407,
+   "fecha": "2026-12-10T18:45",
+   "local": "FC Copenhagen",
+   "visitante": "FC Lugano",
+   "liga": "Conference",
+   "datos": [
+    "El FC Copenhagen ha marcado 2 o más en 8 de sus últimos 10.",
+    "El FC Lugano ha encajado 2 o más en 4 de sus últimos 10.",
+    "Los partidos del FC Copenhagen llevan 3,2 goles de media (últimos 8).",
+    "El FC Copenhagen no ha perdido en casa en sus últimos 5 partidos (5V 0E).",
+    "El FC Copenhagen ha ganado 3 de sus últimos 5 partidos."
+   ],
+   "picks": [
+    {
+     "sel": "1636407|Total - Home|Over 1.5",
+     "texto": "FC Copenhagen marca 2 o más",
+     "cuota": 1.73,
+     "prob": 0.58
+    },
+    {
+     "sel": "1636407|Corners 1x2|Home",
+     "texto": "FC Copenhagen hace más córners",
+     "cuota": 1.5,
+     "prob": 0.53
+    },
+    {
+     "sel": "1636407|Total - Away|Over 0.5",
+     "texto": "FC Lugano marca",
+     "cuota": 1.4,
+     "prob": 0.5
+    },
+    {
+     "sel": "1636407|Total Corners (1st Half)|Over 4",
+     "texto": "Más de 4 córners en la 1ª parte en FC Copenhagen–FC Lugano",
+     "cuota": 1.75,
+     "prob": 0.48
+    },
+    {
+     "sel": "1636407|Both Teams Score|Yes",
+     "texto": "Ambos marcan en FC Copenhagen–FC Lugano",
+     "cuota": 1.67,
+     "prob": 0.45
+    }
+   ]
+  },
+  {
+   "partido_id": 1636467,
+   "fecha": "2026-12-10T18:45",
+   "local": "Riga",
+   "visitante": "Atalanta",
+   "liga": "Conference",
+   "datos": [
+    "El Riga ha marcado en 8 de sus últimos 10.",
+    "El Atalanta ha encajado en 9 de sus últimos 10.",
+    "Los partidos del Riga llevan 1,8 goles de media (últimos 8).",
+    "Los partidos del Atalanta llevan 3,8 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1636467|Total - Home|Over 0.5",
+     "texto": "Riga marca",
+     "cuota": 1.4,
      "prob": 0.69
+    },
+    {
+     "sel": "1636467|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Riga–Atalanta",
+     "cuota": 1.73,
+     "prob": 0.54
+    },
+    {
+     "sel": "1636467|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Riga–Atalanta",
+     "cuota": 1.57,
+     "prob": 0.47
+    }
+   ]
+  },
+  {
+   "partido_id": 1636425,
+   "fecha": "2026-12-10T18:45",
+   "local": "FC Iberia 1999",
+   "visitante": "FK Crvena Zvezda",
+   "liga": "Conference",
+   "datos": [
+    "El FC Iberia 1999 ha marcado en 6 de sus últimos 10.",
+    "El FK Crvena Zvezda ha encajado en 7 de sus últimos 10.",
+    "Los partidos del FC Iberia 1999 llevan 2,2 goles de media (últimos 8).",
+    "Los partidos del FK Crvena Zvezda llevan 3,2 goles de media (últimos 8).",
+    "El FK Crvena Zvezda ha marcado 2 o más en 6 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1636425|Total - Home|Over 0.5",
+     "texto": "FC Iberia 1999 marca",
+     "cuota": 1.5,
+     "prob": 0.66
+    },
+    {
+     "sel": "1636425|Both Teams Score|Yes",
+     "texto": "Ambos marcan en FC Iberia 1999–FK Crvena Zvezda",
+     "cuota": 1.73,
+     "prob": 0.42
+    },
+    {
+     "sel": "1636425|Total - Away|Over 1.5",
+     "texto": "FK Crvena Zvezda marca 2 o más",
+     "cuota": 1.5,
+     "prob": 0.36
+    }
+   ]
+  },
+  {
+   "partido_id": 1636214,
+   "fecha": "2026-12-10T18:45",
+   "local": "Anderlecht",
+   "visitante": "1899 Hoffenheim",
+   "liga": "Europa League",
+   "datos": [
+    "El Anderlecht no ha perdido en 8 de sus últimos 10.",
+    "El Anderlecht ha ganado 3 de sus últimos 5 partidos."
+   ],
+   "picks": [
+    {
+     "sel": "1636214|Away Player Shots|Adam Daghim - 2",
+     "texto": "Adam Daghim: 2+ tiros",
+     "cuota": 1.3,
+     "prob": 0.79
+    },
+    {
+     "sel": "1636214|Double Chance|Home/Draw",
+     "texto": "Anderlecht o empate",
+     "cuota": 1.5,
+     "prob": 0.51
+    },
+    {
+     "sel": "1636214|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Anderlecht–1899 Hoffenheim",
+     "cuota": 1.73,
+     "prob": 0.48
+    }
+   ]
+  },
+  {
+   "partido_id": 1636409,
+   "fecha": "2026-12-10T18:45",
+   "local": "SC Freiburg",
+   "visitante": "Panathinaikos",
+   "liga": "Conference",
+   "datos": [
+    "El Panathinaikos ha marcado en sus 10 últimos.",
+    "El SC Freiburg ha encajado en 7 de sus últimos 10.",
+    "Los partidos del SC Freiburg llevan 2,4 goles de media (últimos 8).",
+    "Los partidos del Panathinaikos llevan 3,6 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1636409|Total - Away|Over 0.5",
+     "texto": "Panathinaikos marca",
+     "cuota": 1.44,
+     "prob": 0.51
+    },
+    {
+     "sel": "1636409|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en SC Freiburg–Panathinaikos",
+     "cuota": 1.8,
+     "prob": 0.49
+    },
+    {
+     "sel": "1636409|Both Teams Score|Yes",
+     "texto": "Ambos marcan en SC Freiburg–Panathinaikos",
+     "cuota": 1.73,
+     "prob": 0.45
     }
    ]
   },
@@ -4059,7 +4004,78 @@
      "sel": "1636441|Home Corners Over/Under|Over 2.5",
      "texto": "KuPS hace 3+ córners",
      "cuota": 1.37,
-     "prob": 0.54
+     "prob": 0.55
+    }
+   ]
+  },
+  {
+   "partido_id": 1636281,
+   "fecha": "2026-12-10T21:00",
+   "local": "Lech Poznan",
+   "visitante": "Ferencvarosi TC",
+   "liga": "Europa League",
+   "datos": [
+    "El Ferencvarosi TC no ha perdido en sus 10 últimos.",
+    "El Ferencvarosi TC no ha perdido fuera en sus últimos 6 partidos (5V 1E).",
+    "El Lech Poznan no ha ganado ninguno de sus últimos 5."
+   ],
+   "picks": [
+    {
+     "sel": "1636281|Home Player Shots|Michal Gurgul - 1",
+     "texto": "Michal Gurgul: 1+ tiros",
+     "cuota": 1.8,
+     "prob": 0.79
+    },
+    {
+     "sel": "1636281|Away Player Shots|Mariano Gomez - 1",
+     "texto": "Mariano Gomez: 1+ tiros",
+     "cuota": 1.33,
+     "prob": 0.79
+    },
+    {
+     "sel": "1636281|Away Player Shots|Kristoffer Zachariassen - 2",
+     "texto": "Kristoffer Zachariassen: 2+ tiros",
+     "cuota": 1.33,
+     "prob": 0.79
+    },
+    {
+     "sel": "1636281|Double Chance|Draw/Away",
+     "texto": "Ferencvarosi TC o empate",
+     "cuota": 1.36,
+     "prob": 0.41
+    }
+   ]
+  },
+  {
+   "partido_id": 1636422,
+   "fecha": "2026-12-10T21:00",
+   "local": "Heart Of Midlothian",
+   "visitante": "Borac Banja Luka",
+   "liga": "Conference",
+   "datos": [
+    "Los partidos del Heart Of Midlothian llevan 3,5 goles de media (últimos 8).",
+    "Los partidos del Borac Banja Luka llevan 2,8 goles de media (últimos 8).",
+    "El Borac Banja Luka ha marcado en 8 de sus últimos 10.",
+    "El Heart Of Midlothian ha encajado en sus 10 últimos."
+   ],
+   "picks": [
+    {
+     "sel": "1636422|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Heart Of Midlothian–Borac Banja Luka",
+     "cuota": 1.73,
+     "prob": 0.55
+    },
+    {
+     "sel": "1636422|Total - Away|Over 0.5",
+     "texto": "Borac Banja Luka marca",
+     "cuota": 1.53,
+     "prob": 0.5
+    },
+    {
+     "sel": "1636422|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Heart Of Midlothian–Borac Banja Luka",
+     "cuota": 1.67,
+     "prob": 0.45
     }
    ]
   },
@@ -4088,67 +4104,81 @@
      "prob": 0.79
     },
     {
-     "sel": "1636237|Total - Away|Over 0.5",
-     "texto": "Plzen marca",
-     "cuota": 1.73,
-     "prob": 0.45
-    },
-    {
      "sel": "1636237|Away Corners Over/Under|Over 2.5",
      "texto": "Plzen hace más de 2,5 córners",
      "cuota": 1.62,
      "prob": 0.45
+    },
+    {
+     "sel": "1636237|Total - Away|Over 0.5",
+     "texto": "Plzen marca",
+     "cuota": 1.73,
+     "prob": 0.45
     }
    ]
   },
   {
-   "partido_id": 1636472,
+   "partido_id": 1636451,
    "fecha": "2026-12-10T21:00",
-   "local": "FC Thun",
-   "visitante": "Gent",
+   "local": "Mjallby AIF",
+   "visitante": "Pafos",
    "liga": "Conference",
    "datos": [
-    "El FC Thun ha marcado en 6 de sus últimos 10.",
-    "El Gent ha encajado en 4 de sus últimos 10.",
-    "Los partidos del FC Thun llevan 3,6 goles de media (últimos 8)."
+    "El Pafos no ha ganado fuera en sus últimos 5 partidos.",
+    "El Pafos solo ha ganado 1 de sus últimos 5.",
+    "El Mjallby AIF no ha perdido en 5 de sus últimos 10."
    ],
    "picks": [
     {
-     "sel": "1636472|Total - Home|Over 0.5",
-     "texto": "FC Thun marca",
-     "cuota": 1.36,
-     "prob": 0.66
+     "sel": "1636451|Corners 1x2|Home",
+     "texto": "Mjallby AIF hace más córners",
+     "cuota": 1.8,
+     "prob": 0.53
     },
     {
-     "sel": "1636472|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en FC Thun–Gent",
-     "cuota": 1.8,
-     "prob": 0.48
+     "sel": "1636451|Double Chance|Home/Draw",
+     "texto": "Mjallby AIF o empate",
+     "cuota": 1.44,
+     "prob": 0.52
     }
    ]
   },
   {
-   "partido_id": 1636292,
+   "partido_id": 1636322,
    "fecha": "2026-12-10T21:00",
-   "local": "Lyon",
-   "visitante": "Union St. Gilloise",
+   "local": "Real Sociedad",
+   "visitante": "Torreense",
    "liga": "Europa League",
    "datos": [
-    "Los partidos del Lyon llevan 2,0 goles de media (últimos 8).",
-    "Los partidos del Union St. Gilloise llevan 3,9 goles de media (últimos 7)."
+    "Los partidos del Real Sociedad llevan 3,5 goles de media (últimos 8).",
+    "Los partidos del Torreense llevan 2,8 goles de media (últimos 8).",
+    "El Torreense ha marcado en 8 de sus últimos 10.",
+    "El Real Sociedad ha encajado en 8 de sus últimos 10."
    ],
    "picks": [
     {
-     "sel": "1636292|Home Player Shots|Tanner Tessmann - 1",
-     "texto": "Tanner Tessmann: 1+ tiros",
-     "cuota": 1.28,
-     "prob": 0.85
+     "sel": "1636322|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Real Sociedad–Torreense",
+     "cuota": 1.53,
+     "prob": 0.53
     },
     {
-     "sel": "1636292|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Lyon–Union St. Gilloise",
+     "sel": "1636322|Total - Away|Over 0.5",
+     "texto": "Torreense marca",
      "cuota": 1.67,
-     "prob": 0.45
+     "prob": 0.48
+    },
+    {
+     "sel": "1636322|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Real Sociedad–Torreense",
+     "cuota": 1.67,
+     "prob": 0.47
+    },
+    {
+     "sel": "1636322|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Real Sociedad–Torreense",
+     "cuota": 1.8,
+     "prob": 0.44
     }
    ]
   },
@@ -4174,7 +4204,69 @@
      "sel": "1636331|Corners 1x2|Home",
      "texto": "Red Bull Salzburg hace más córners",
      "cuota": 1.62,
-     "prob": 0.53
+     "prob": 0.54
+    }
+   ]
+  },
+  {
+   "partido_id": 1636230,
+   "fecha": "2026-12-10T21:00",
+   "local": "Benfica",
+   "visitante": "OFI",
+   "liga": "Europa League",
+   "datos": [
+    "Los partidos del Benfica llevan 3,6 goles de media (últimos 8).",
+    "Los partidos del OFI llevan 2,6 goles de media (últimos 7)."
+   ],
+   "picks": [
+    {
+     "sel": "1636230|Home Player Shots|Alexander Bah - 1",
+     "texto": "Alexander Bah: 1+ tiros",
+     "cuota": 1.4,
+     "prob": 0.82
+    },
+    {
+     "sel": "1636230|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Benfica–OFI",
+     "cuota": 1.44,
+     "prob": 0.54
+    },
+    {
+     "sel": "1636230|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en Benfica–OFI",
+     "cuota": 1.67,
+     "prob": 0.47
+    },
+    {
+     "sel": "1636230|Total Corners (1st Half)|Over 4.5",
+     "texto": "Más de 4,5 córners en la 1ª parte en Benfica–OFI",
+     "cuota": 1.75,
+     "prob": 0.47
+    }
+   ]
+  },
+  {
+   "partido_id": 1636292,
+   "fecha": "2026-12-10T21:00",
+   "local": "Lyon",
+   "visitante": "Union St. Gilloise",
+   "liga": "Europa League",
+   "datos": [
+    "Los partidos del Lyon llevan 2,0 goles de media (últimos 8).",
+    "Los partidos del Union St. Gilloise llevan 3,9 goles de media (últimos 7)."
+   ],
+   "picks": [
+    {
+     "sel": "1636292|Home Player Shots|Tanner Tessmann - 1",
+     "texto": "Tanner Tessmann: 1+ tiros",
+     "cuota": 1.28,
+     "prob": 0.85
+    },
+    {
+     "sel": "1636292|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Lyon–Union St. Gilloise",
+     "cuota": 1.67,
+     "prob": 0.45
     }
    ]
   },
@@ -4214,13 +4306,131 @@
      "sel": "1636377|Away Corners Over/Under|Over 4.5",
      "texto": "Twente hace más de 4,5 córners",
      "cuota": 1.67,
-     "prob": 0.43
+     "prob": 0.44
     },
     {
      "sel": "1636377|Corners 1x2|Away",
      "texto": "Twente hace más córners",
      "cuota": 1.73,
-     "prob": 0.41
+     "prob": 0.42
+    }
+   ]
+  },
+  {
+   "partido_id": 1636418,
+   "fecha": "2026-12-10T21:00",
+   "local": "HNK Hajduk Split",
+   "visitante": "FC Nordsjaelland",
+   "liga": "Conference",
+   "datos": [
+    "El HNK Hajduk Split no ha perdido en 7 de sus últimos 10.",
+    "El HNK Hajduk Split ha ganado 3 de sus últimos 5 partidos."
+   ],
+   "picks": [
+    {
+     "sel": "1636418|Double Chance|Home/Draw",
+     "texto": "HNK Hajduk Split o empate",
+     "cuota": 1.36,
+     "prob": 0.51
+    }
+   ]
+  },
+  {
+   "partido_id": 1636394,
+   "fecha": "2026-12-10T21:00",
+   "local": "Brighton",
+   "visitante": "Monaco",
+   "liga": "Conference",
+   "datos": [
+    "El Monaco ha marcado en 9 de sus últimos 10.",
+    "El Brighton ha encajado en 4 de sus últimos 10.",
+    "Los partidos del Brighton llevan 1,4 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1636394|Home Team Total Cards|Over 1.5",
+     "texto": "Brighton ve más de 1,5 tarjetas",
+     "cuota": 1.73,
+     "prob": 0.53
+    },
+    {
+     "sel": "1636394|Total - Away|Over 0.5",
+     "texto": "Monaco marca",
+     "cuota": 1.44,
+     "prob": 0.5
+    }
+   ]
+  },
+  {
+   "partido_id": 1636284,
+   "fecha": "2026-12-10T21:00",
+   "local": "Levski Sofia",
+   "visitante": "Lillestrom",
+   "liga": "Europa League",
+   "datos": [
+    "El Lillestrom no ha ganado ninguno de sus últimos 5.",
+    "El Lillestrom ha marcado en 3 de sus últimos 7.",
+    "El Levski Sofia ha encajado en 6 de sus últimos 10.",
+    "Los partidos del Levski Sofia llevan 1,6 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1636284|To Win Either Half|Home",
+     "texto": "Levski Sofia gana alguna de las dos partes",
+     "cuota": 1.4,
+     "prob": 0.6
+    },
+    {
+     "sel": "1636284|Total - Away|Over 0.5",
+     "texto": "Lillestrom marca",
+     "cuota": 1.53,
+     "prob": 0.45
+    }
+   ]
+  },
+  {
+   "partido_id": 1636403,
+   "fecha": "2026-12-10T21:00",
+   "local": "Egnatia Rrogozhinë",
+   "visitante": "Kauno Žalgiris",
+   "liga": "Conference",
+   "datos": [
+    "El Kauno Žalgiris ha marcado en 5 de sus últimos 10.",
+    "El Egnatia Rrogozhinë ha encajado en 9 de sus últimos 10.",
+    "Los partidos del Egnatia Rrogozhinë llevan 2,8 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1636403|Total - Away|Over 0.5",
+     "texto": "Kauno Žalgiris marca",
+     "cuota": 1.44,
+     "prob": 0.46
+    }
+   ]
+  },
+  {
+   "partido_id": 1636472,
+   "fecha": "2026-12-10T21:00",
+   "local": "FC Thun",
+   "visitante": "Gent",
+   "liga": "Conference",
+   "datos": [
+    "El FC Thun ha marcado en 6 de sus últimos 10.",
+    "El Gent ha encajado en 4 de sus últimos 10.",
+    "Los partidos del FC Thun llevan 3,6 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1636472|Total - Home|Over 0.5",
+     "texto": "FC Thun marca",
+     "cuota": 1.36,
+     "prob": 0.66
+    },
+    {
+     "sel": "1636472|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners en FC Thun–Gent",
+     "cuota": 1.8,
+     "prob": 0.48
     }
    ]
   },
@@ -4265,72 +4475,7 @@
      "sel": "1636226|Away Corners Over/Under|Over 2.5",
      "texto": "Beşiktaş hace 3+ córners",
      "cuota": 1.37,
-     "prob": 0.44
-    }
-   ]
-  },
-  {
-   "partido_id": 1636394,
-   "fecha": "2026-12-10T21:00",
-   "local": "Brighton",
-   "visitante": "Monaco",
-   "liga": "Conference",
-   "datos": [
-    "El Monaco ha marcado en 9 de sus últimos 10.",
-    "El Brighton ha encajado en 4 de sus últimos 10.",
-    "Los partidos del Brighton llevan 1,4 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1636394|Home Team Total Cards|Over 1.5",
-     "texto": "Brighton ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "prob": 0.53
-    },
-    {
-     "sel": "1636394|Total - Away|Over 0.5",
-     "texto": "Monaco marca",
-     "cuota": 1.44,
-     "prob": 0.5
-    }
-   ]
-  },
-  {
-   "partido_id": 1636418,
-   "fecha": "2026-12-10T21:00",
-   "local": "HNK Hajduk Split",
-   "visitante": "FC Nordsjaelland",
-   "liga": "Conference",
-   "datos": [
-    "El HNK Hajduk Split no ha perdido en 7 de sus últimos 10.",
-    "El HNK Hajduk Split ha ganado 3 de sus últimos 5 partidos."
-   ],
-   "picks": [
-    {
-     "sel": "1636418|Double Chance|Home/Draw",
-     "texto": "HNK Hajduk Split o empate",
-     "cuota": 1.36,
-     "prob": 0.51
-    }
-   ]
-  },
-  {
-   "partido_id": 1636403,
-   "fecha": "2026-12-10T21:00",
-   "local": "Egnatia Rrogozhinë",
-   "visitante": "Kauno Žalgiris",
-   "liga": "Conference",
-   "datos": [
-    "El Kauno Žalgiris ha marcado en 5 de sus últimos 10.",
-    "El Egnatia Rrogozhinë ha encajado en 9 de sus últimos 10.",
-    "Los partidos del Egnatia Rrogozhinë llevan 2,8 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1636403|Total - Away|Over 0.5",
-     "texto": "Kauno Žalgiris marca",
-     "cuota": 1.44,
-     "prob": 0.46
+     "prob": 0.45
     }
    ]
   },
@@ -4370,207 +4515,7 @@
      "sel": "1636209|Corners Over Under|Over 8.5",
      "texto": "Más de 8,5 córners en AC Milan–Sunderland",
      "cuota": 1.73,
-     "prob": 0.47
-    }
-   ]
-  },
-  {
-   "partido_id": 1636322,
-   "fecha": "2026-12-10T21:00",
-   "local": "Real Sociedad",
-   "visitante": "Torreense",
-   "liga": "Europa League",
-   "datos": [
-    "Los partidos del Real Sociedad llevan 3,5 goles de media (últimos 8).",
-    "Los partidos del Torreense llevan 2,8 goles de media (últimos 8).",
-    "El Torreense ha marcado en 8 de sus últimos 10.",
-    "El Real Sociedad ha encajado en 8 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1636322|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Real Sociedad–Torreense",
-     "cuota": 1.53,
-     "prob": 0.53
-    },
-    {
-     "sel": "1636322|Total - Away|Over 0.5",
-     "texto": "Torreense marca",
-     "cuota": 1.67,
      "prob": 0.48
-    },
-    {
-     "sel": "1636322|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Real Sociedad–Torreense",
-     "cuota": 1.67,
-     "prob": 0.47
-    },
-    {
-     "sel": "1636322|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Real Sociedad–Torreense",
-     "cuota": 1.8,
-     "prob": 0.44
-    }
-   ]
-  },
-  {
-   "partido_id": 1636451,
-   "fecha": "2026-12-10T21:00",
-   "local": "Mjallby AIF",
-   "visitante": "Pafos",
-   "liga": "Conference",
-   "datos": [
-    "El Pafos no ha ganado fuera en sus últimos 5 partidos.",
-    "El Pafos solo ha ganado 1 de sus últimos 5.",
-    "El Mjallby AIF no ha perdido en 5 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1636451|Corners 1x2|Home",
-     "texto": "Mjallby AIF hace más córners",
-     "cuota": 1.8,
-     "prob": 0.53
-    },
-    {
-     "sel": "1636451|Double Chance|Home/Draw",
-     "texto": "Mjallby AIF o empate",
-     "cuota": 1.44,
-     "prob": 0.52
-    }
-   ]
-  },
-  {
-   "partido_id": 1636284,
-   "fecha": "2026-12-10T21:00",
-   "local": "Levski Sofia",
-   "visitante": "Lillestrom",
-   "liga": "Europa League",
-   "datos": [
-    "El Lillestrom no ha ganado ninguno de sus últimos 5.",
-    "El Lillestrom ha marcado en 3 de sus últimos 7.",
-    "El Levski Sofia ha encajado en 6 de sus últimos 10.",
-    "Los partidos del Levski Sofia llevan 1,6 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1636284|To Win Either Half|Home",
-     "texto": "Levski Sofia gana alguna de las dos partes",
-     "cuota": 1.4,
-     "prob": 0.6
-    },
-    {
-     "sel": "1636284|Total - Away|Over 0.5",
-     "texto": "Lillestrom marca",
-     "cuota": 1.53,
-     "prob": 0.45
-    }
-   ]
-  },
-  {
-   "partido_id": 1636422,
-   "fecha": "2026-12-10T21:00",
-   "local": "Heart Of Midlothian",
-   "visitante": "Borac Banja Luka",
-   "liga": "Conference",
-   "datos": [
-    "Los partidos del Heart Of Midlothian llevan 3,5 goles de media (últimos 8).",
-    "Los partidos del Borac Banja Luka llevan 2,8 goles de media (últimos 8).",
-    "El Borac Banja Luka ha marcado en 8 de sus últimos 10.",
-    "El Heart Of Midlothian ha encajado en sus 10 últimos."
-   ],
-   "picks": [
-    {
-     "sel": "1636422|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Heart Of Midlothian–Borac Banja Luka",
-     "cuota": 1.73,
-     "prob": 0.55
-    },
-    {
-     "sel": "1636422|Total - Away|Over 0.5",
-     "texto": "Borac Banja Luka marca",
-     "cuota": 1.53,
-     "prob": 0.5
-    },
-    {
-     "sel": "1636422|Both Teams Score|Yes",
-     "texto": "Ambos marcan en Heart Of Midlothian–Borac Banja Luka",
-     "cuota": 1.67,
-     "prob": 0.45
-    }
-   ]
-  },
-  {
-   "partido_id": 1636281,
-   "fecha": "2026-12-10T21:00",
-   "local": "Lech Poznan",
-   "visitante": "Ferencvarosi TC",
-   "liga": "Europa League",
-   "datos": [
-    "El Ferencvarosi TC no ha perdido en sus 10 últimos.",
-    "El Ferencvarosi TC no ha perdido fuera en sus últimos 6 partidos (5V 1E).",
-    "El Lech Poznan no ha ganado ninguno de sus últimos 5."
-   ],
-   "picks": [
-    {
-     "sel": "1636281|Home Player Shots|Michal Gurgul - 1",
-     "texto": "Michal Gurgul: 1+ tiros",
-     "cuota": 1.8,
-     "prob": 0.79
-    },
-    {
-     "sel": "1636281|Away Player Shots|Mariano Gomez - 1",
-     "texto": "Mariano Gomez: 1+ tiros",
-     "cuota": 1.33,
-     "prob": 0.79
-    },
-    {
-     "sel": "1636281|Away Player Shots|Kristoffer Zachariassen - 2",
-     "texto": "Kristoffer Zachariassen: 2+ tiros",
-     "cuota": 1.33,
-     "prob": 0.79
-    },
-    {
-     "sel": "1636281|Double Chance|Draw/Away",
-     "texto": "Ferencvarosi TC o empate",
-     "cuota": 1.36,
-     "prob": 0.41
-    }
-   ]
-  },
-  {
-   "partido_id": 1636230,
-   "fecha": "2026-12-10T21:00",
-   "local": "Benfica",
-   "visitante": "OFI",
-   "liga": "Europa League",
-   "datos": [
-    "Los partidos del Benfica llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del OFI llevan 2,6 goles de media (últimos 7)."
-   ],
-   "picks": [
-    {
-     "sel": "1636230|Home Player Shots|Alexander Bah - 1",
-     "texto": "Alexander Bah: 1+ tiros",
-     "cuota": 1.4,
-     "prob": 0.82
-    },
-    {
-     "sel": "1636230|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Benfica–OFI",
-     "cuota": 1.44,
-     "prob": 0.54
-    },
-    {
-     "sel": "1636230|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners en Benfica–OFI",
-     "cuota": 1.67,
-     "prob": 0.47
-    },
-    {
-     "sel": "1636230|Total Corners (1st Half)|Over 4.5",
-     "texto": "Más de 4,5 córners en la 1ª parte en Benfica–OFI",
-     "cuota": 1.75,
-     "prob": 0.47
     }
    ]
   }
@@ -4645,7 +4590,7 @@
      "sel": "1550232|Corners Over Under|Over 8.5",
      "texto": "Más de 8,5 córners en Lazio–AS Roma",
      "cuota": 1.67,
-     "prob": 0.48
+     "prob": 0.49
     },
     {
      "sel": "1550232|Both Teams Score|Yes",
@@ -4702,7 +4647,7 @@
      "sel": "1552254|Home Corners Over/Under|Over 3.5",
      "texto": "Groningen hace más de 3,5 córners",
      "cuota": 1.8,
-     "prob": 0.54
+     "prob": 0.55
     },
     {
      "sel": "1552254|Both Teams Score|Yes",
@@ -4739,15 +4684,48 @@
      "prob": 0.51
     },
     {
+     "sel": "1552259|Total Corners (1st Half)|Over 4.5",
+     "texto": "Más de 4,5 córners en la 1ª parte en Willem II–ADO Den Haag",
+     "cuota": 1.8,
+     "prob": 0.48
+    },
+    {
      "sel": "1552259|Both Teams Score|Yes",
      "texto": "Ambos marcan en Willem II–ADO Den Haag",
      "cuota": 1.57,
      "prob": 0.48
+    }
+   ]
+  },
+  {
+   "partido_id": 1552850,
+   "fecha": "2026-12-13T15:00",
+   "local": "Lorient",
+   "visitante": "Lille",
+   "liga": "Ligue 1",
+   "datos": [
+    "El Lorient ha marcado en 7 de sus últimos 10.",
+    "El Lille ha encajado en 8 de sus últimos 10.",
+    "Los partidos del Lorient llevan 1,5 goles de media (últimos 8).",
+    "El Lorient no ha perdido en 7 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1552850|Total - Home|Over 0.5",
+     "texto": "Lorient marca",
+     "cuota": 1.44,
+     "prob": 0.65
     },
     {
-     "sel": "1552259|Total Corners (1st Half)|Over 4.5",
-     "texto": "Más de 4,5 córners en la 1ª parte en Willem II–ADO Den Haag",
-     "cuota": 1.8,
+     "sel": "1552850|Double Chance|Home/Draw",
+     "texto": "Lorient o empate",
+     "cuota": 1.57,
+     "prob": 0.51
+    },
+    {
+     "sel": "1552850|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Lorient–Lille",
+     "cuota": 1.67,
      "prob": 0.48
     }
    ]
@@ -4776,6 +4754,33 @@
      "texto": "Ambos marcan en Arsenal–Bournemouth",
      "cuota": 1.8,
      "prob": 0.44
+    }
+   ]
+  },
+  {
+   "partido_id": 1557516,
+   "fecha": "2026-12-13T15:00",
+   "local": "Sunderland",
+   "visitante": "Nottingham Forest",
+   "liga": "Premier",
+   "datos": [
+    "El Sunderland ha marcado en 6 de sus últimos 10.",
+    "El Nottingham Forest ha encajado en 9 de sus últimos 10.",
+    "Los partidos del Sunderland llevan 1,9 goles de media (últimos 8).",
+    "El Sunderland no ha perdido en 6 de sus últimos 10."
+   ],
+   "picks": [
+    {
+     "sel": "1557516|Total - Home|Over 0.5",
+     "texto": "Sunderland marca",
+     "cuota": 1.4,
+     "prob": 0.65
+    },
+    {
+     "sel": "1557516|Double Chance|Home/Draw",
+     "texto": "Sunderland o empate",
+     "cuota": 1.57,
+     "prob": 0.52
     }
    ]
   },
@@ -4833,66 +4838,6 @@
    ]
   },
   {
-   "partido_id": 1552850,
-   "fecha": "2026-12-13T15:00",
-   "local": "Lorient",
-   "visitante": "Lille",
-   "liga": "Ligue 1",
-   "datos": [
-    "El Lorient ha marcado en 7 de sus últimos 10.",
-    "El Lille ha encajado en 8 de sus últimos 10.",
-    "Los partidos del Lorient llevan 1,5 goles de media (últimos 8).",
-    "El Lorient no ha perdido en 7 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1552850|Total - Home|Over 0.5",
-     "texto": "Lorient marca",
-     "cuota": 1.44,
-     "prob": 0.65
-    },
-    {
-     "sel": "1552850|Double Chance|Home/Draw",
-     "texto": "Lorient o empate",
-     "cuota": 1.57,
-     "prob": 0.51
-    },
-    {
-     "sel": "1552850|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en Lorient–Lille",
-     "cuota": 1.67,
-     "prob": 0.47
-    }
-   ]
-  },
-  {
-   "partido_id": 1557516,
-   "fecha": "2026-12-13T15:00",
-   "local": "Sunderland",
-   "visitante": "Nottingham Forest",
-   "liga": "Premier",
-   "datos": [
-    "El Sunderland ha marcado en 6 de sus últimos 10.",
-    "El Nottingham Forest ha encajado en 9 de sus últimos 10.",
-    "Los partidos del Sunderland llevan 1,9 goles de media (últimos 8).",
-    "El Sunderland no ha perdido en 6 de sus últimos 10."
-   ],
-   "picks": [
-    {
-     "sel": "1557516|Total - Home|Over 0.5",
-     "texto": "Sunderland marca",
-     "cuota": 1.4,
-     "prob": 0.65
-    },
-    {
-     "sel": "1557516|Double Chance|Home/Draw",
-     "texto": "Sunderland o empate",
-     "cuota": 1.57,
-     "prob": 0.52
-    }
-   ]
-  },
-  {
    "partido_id": 1575252,
    "fecha": "2026-12-13T15:30",
    "local": "FSV Mainz 05",
@@ -4909,7 +4854,7 @@
      "sel": "1575252|Home Corners Over/Under|Over 4.5",
      "texto": "FSV Mainz 05 hace más de 4,5 córners",
      "cuota": 1.73,
-     "prob": 0.5
+     "prob": 0.51
     },
     {
      "sel": "1575252|Both Teams Score|Yes",
@@ -4960,51 +4905,13 @@
      "sel": "1570485|Away Corners Over/Under|Over 4.5",
      "texto": "Athletic Club hace más de 4,5 córners",
      "cuota": 1.73,
-     "prob": 0.43
+     "prob": 0.44
     },
     {
      "sel": "1570485|Both Teams Score|Yes",
      "texto": "Ambos marcan en Deportivo La Coruna–Athletic Club",
      "cuota": 1.75,
      "prob": 0.43
-    }
-   ]
-  },
-  {
-   "partido_id": 1575570,
-   "fecha": "2026-12-13T16:30",
-   "local": "Moreirense",
-   "visitante": "Famalicao",
-   "liga": "Primeira Liga",
-   "datos": [
-    "El Moreirense ha marcado en 5 de sus últimos 10.",
-    "El Famalicao ha encajado en 7 de sus últimos 10.",
-    "Los partidos del Moreirense llevan 2,5 goles de media (últimos 8)."
-   ],
-   "picks": [
-    {
-     "sel": "1575570|Total - Home|Over 0.5",
-     "texto": "Moreirense marca",
-     "cuota": 1.44,
-     "prob": 0.67
-    },
-    {
-     "sel": "1575570|Home Player Shots|Dinis Pinto - 1",
-     "texto": "Dinis Pinto: 1+ tiros",
-     "cuota": 1.67,
-     "prob": 0.57
-    },
-    {
-     "sel": "1575570|Both Teams Cards|Yes",
-     "texto": "Ambos ven tarjeta en Moreirense–Famalicao",
-     "cuota": 1.37,
-     "prob": 0.49
-    },
-    {
-     "sel": "1575570|Corners Over Under|Over 8.5",
-     "texto": "Más de 8,5 córners en Moreirense–Famalicao",
-     "cuota": 1.73,
-     "prob": 0.48
     }
    ]
   },
@@ -5025,7 +4932,7 @@
      "sel": "1575565|Double Chance|Home/Draw",
      "texto": "Casa Pia o empate",
      "cuota": 1.36,
-     "prob": 0.5
+     "prob": 0.51
     },
     {
      "sel": "1575565|Total - Away|Over 0.5",
@@ -5037,7 +4944,45 @@
      "sel": "1575565|Corners Over Under|Over 9.5",
      "texto": "Más de 9,5 córners en Casa Pia–Nacional",
      "cuota": 1.73,
-     "prob": 0.48
+     "prob": 0.49
+    }
+   ]
+  },
+  {
+   "partido_id": 1575570,
+   "fecha": "2026-12-13T16:30",
+   "local": "Moreirense",
+   "visitante": "Famalicao",
+   "liga": "Primeira Liga",
+   "datos": [
+    "El Moreirense ha marcado en 5 de sus últimos 10.",
+    "El Famalicao ha encajado en 7 de sus últimos 10.",
+    "Los partidos del Moreirense llevan 2,5 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1575570|Total - Home|Over 0.5",
+     "texto": "Moreirense marca",
+     "cuota": 1.44,
+     "prob": 0.68
+    },
+    {
+     "sel": "1575570|Home Player Shots|Dinis Pinto - 1",
+     "texto": "Dinis Pinto: 1+ tiros",
+     "cuota": 1.67,
+     "prob": 0.57
+    },
+    {
+     "sel": "1575570|Both Teams Cards|Yes",
+     "texto": "Ambos ven tarjeta en Moreirense–Famalicao",
+     "cuota": 1.37,
+     "prob": 0.49
+    },
+    {
+     "sel": "1575570|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Moreirense–Famalicao",
+     "cuota": 1.73,
+     "prob": 0.49
     }
    ]
   },
@@ -5094,7 +5039,7 @@
      "sel": "1552853|Double Chance|Home/Draw",
      "texto": "Rennes o empate",
      "cuota": 1.4,
-     "prob": 0.48
+     "prob": 0.49
     },
     {
      "sel": "1552853|Both Teams Score|Yes",
@@ -5174,7 +5119,7 @@
      "sel": "1550235|Total - Home|Over 0.5",
      "texto": "Parma marca",
      "cuota": 1.5,
-     "prob": 0.66
+     "prob": 0.67
     },
     {
      "sel": "1550235|To Win Either Half|Away",
@@ -5192,7 +5137,7 @@
      "sel": "1550235|Corners 1x2|Away",
      "texto": "Fiorentina hace más córners",
      "cuota": 1.5,
-     "prob": 0.41
+     "prob": 0.42
     },
     {
      "sel": "1550235|Total - Away|Over 1.5",
@@ -5281,7 +5226,7 @@
      "sel": "1575571|Corners 1x2|Home",
      "texto": "Vitória SC hace más córners",
      "cuota": 1.62,
-     "prob": 0.54
+     "prob": 0.55
     },
     {
      "sel": "1575571|Total - Away|Over 0.5",
@@ -5391,7 +5336,7 @@
      "sel": "1552252|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Ajax–Cambuur",
      "cuota": 1.44,
-     "prob": 0.53
+     "prob": 0.54
     },
     {
      "sel": "1552252|Total - Away|Over 0.5",

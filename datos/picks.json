@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08 16:14",
+ "generado": "2026-12-08 19:19",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -10,72 +10,6 @@
   "2026-12-08": {
    "picks": [
     {
-     "partido_id": 1635749,
-     "fecha": "2026-12-08T18:45",
-     "competicion": "Champions",
-     "liga_id": 2,
-     "local": "Villarreal",
-     "visitante": "Sabah FA",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 9.5",
-     "tipo": "corners",
-     "texto": "Más de 9,5 córners en Villarreal–Sabah FA",
-     "cuota": 1.73,
-     "frecuencia": 0.789,
-     "ventaja": 0.211,
-     "detalle": "Villarreal 8/9 · Sabah FA 7/10",
-     "valor_mercado": 0.012,
-     "movimiento": -0.135,
-     "cuota_inicial": 2.0,
-     "arbitro": "Irfan Peljto",
-     "arbitro_tarjetas": 4.6,
-     "prob_aprendida": 0.544
-    },
-    {
-     "partido_id": 1635749,
-     "fecha": "2026-12-08T18:45",
-     "competicion": "Champions",
-     "liga_id": 2,
-     "local": "Villarreal",
-     "visitante": "Sabah FA",
-     "mercado": "Total Corners (1st Half)",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "Más de 4,5 córners en la 1ª parte en Villarreal–Sabah FA",
-     "cuota": 1.78,
-     "frecuencia": 0.789,
-     "ventaja": 0.228,
-     "detalle": "Villarreal 8/9 · Sabah FA 7/10",
-     "valor_mercado": -0.033,
-     "movimiento": -0.101,
-     "cuota_inicial": 1.98,
-     "arbitro": "Irfan Peljto",
-     "arbitro_tarjetas": 4.6,
-     "prob_aprendida": 0.566
-    },
-    {
-     "partido_id": 1635749,
-     "fecha": "2026-12-08T18:45",
-     "competicion": "Champions",
-     "liga_id": 2,
-     "local": "Villarreal",
-     "visitante": "Sabah FA",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 1.5",
-     "tipo": "tarjetas",
-     "texto": "Villarreal ve más de 1,5 tarjetas",
-     "cuota": 1.73,
-     "frecuencia": 0.789,
-     "ventaja": 0.211,
-     "detalle": "Villarreal 8/9 · Sabah FA (en contra) 7/10",
-     "valor_mercado": -0.011,
-     "movimiento": 0.036,
-     "cuota_inicial": 1.67,
-     "arbitro": "Irfan Peljto",
-     "arbitro_tarjetas": 4.6,
-     "prob_aprendida": 0.59
-    },
-    {
      "partido_id": 1563313,
      "fecha": "2026-12-08T20:45",
      "competicion": "Championship",
@@ -99,27 +33,7 @@
       24
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.614
-    },
-    {
-     "partido_id": 1635749,
-     "fecha": "2026-12-08T18:45",
-     "competicion": "Champions",
-     "liga_id": 2,
-     "local": "Villarreal",
-     "visitante": "Sabah FA",
-     "mercado": "Away Corners Over/Under",
-     "opcion": "Over 2.5",
-     "tipo": "corners",
-     "texto": "Sabah FA hace más de 2,5 córners",
-     "cuota": 1.67,
-     "frecuencia": 0.895,
-     "ventaja": 0.296,
-     "detalle": "Villarreal (en contra) 9/9 · Sabah FA 8/10",
-     "valor_mercado": 0.121,
-     "arbitro": "Irfan Peljto",
-     "arbitro_tarjetas": 4.6,
-     "prob_aprendida": 0.498
+     "prob_aprendida": 0.616
     },
     {
      "partido_id": 1563314,
@@ -144,33 +58,11 @@
       24
      ],
      "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.534
+     "prob_aprendida": 0.536
     }
    ],
    "mejores_por_partido": [
     {
-     "partido_id": 1635749,
-     "fecha": "2026-12-08T18:45",
-     "competicion": "Champions",
-     "liga_id": 2,
-     "local": "Villarreal",
-     "visitante": "Sabah FA",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 9.5",
-     "tipo": "corners",
-     "texto": "Más de 9,5 córners en Villarreal–Sabah FA",
-     "cuota": 1.73,
-     "frecuencia": 0.789,
-     "ventaja": 0.211,
-     "detalle": "Villarreal 8/9 · Sabah FA 7/10",
-     "valor_mercado": 0.012,
-     "movimiento": -0.135,
-     "cuota_inicial": 2.0,
-     "arbitro": "Irfan Peljto",
-     "arbitro_tarjetas": 4.6,
-     "prob_aprendida": 0.544
-    },
-    {
      "partido_id": 1563313,
      "fecha": "2026-12-08T20:45",
      "competicion": "Championship",
@@ -194,7 +86,7 @@
       24
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.614
+     "prob_aprendida": 0.616
     },
     {
      "partido_id": 1563314,
@@ -219,7 +111,7 @@
       24
      ],
      "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.534
+     "prob_aprendida": 0.536
     }
    ],
    "combis": {
@@ -255,30 +147,30 @@
         24
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.583
+       "prob_aprendida": 0.592
       },
       {
-       "partido_id": 1635749,
-       "fecha": "2026-12-08T18:45",
+       "partido_id": 1635618,
+       "fecha": "2026-12-08T21:00",
        "competicion": "Champions",
        "liga_id": 2,
-       "local": "Villarreal",
-       "visitante": "Sabah FA",
+       "local": "Aston Villa",
+       "visitante": "Paris Saint Germain",
        "mercado": "Total Corners (1st Half)",
        "opcion": "Over 4",
        "tipo": "corners",
-       "texto": "Más de 4 córners en la 1ª parte en Villarreal–Sabah FA",
-       "cuota": 1.95,
-       "frecuencia": 0.789,
-       "ventaja": 0.277,
-       "detalle": "Villarreal 8/9 · Sabah FA 7/10",
-       "valor_mercado": 0.275,
-       "arbitro": "Irfan Peljto",
-       "arbitro_tarjetas": 4.6,
-       "prob_aprendida": 0.541
+       "texto": "Más de 4 córners en la 1ª parte en Aston Villa–Paris Saint Germain",
+       "cuota": 2.05,
+       "frecuencia": 0.7,
+       "ventaja": 0.212,
+       "detalle": "Aston Villa 7/10 · Paris Saint Germain 7/10",
+       "valor_mercado": 0.199,
+       "arbitro": "Alejandro Hernandez",
+       "arbitro_tarjetas": 4.4,
+       "prob_aprendida": 0.536
       }
      ],
-     "cuota": 3.37,
+     "cuota": 3.55,
      "titulo": "🚩 MARTES DE CÓRNERS",
      "tema": "corners"
     },
@@ -302,7 +194,7 @@
        "valor_mercado": 0.053,
        "arbitro": "Davide Massa",
        "arbitro_tarjetas": 2.7,
-       "prob_aprendida": 0.565
+       "prob_aprendida": 0.568
       },
       {
        "partido_id": 1635618,
@@ -311,68 +203,48 @@
        "liga_id": 2,
        "local": "Aston Villa",
        "visitante": "Paris Saint Germain",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 3.5",
        "tipo": "corners",
-       "texto": "Más de 4 córners en la 1ª parte en Aston Villa–Paris Saint Germain",
-       "cuota": 2.05,
-       "frecuencia": 0.7,
-       "ventaja": 0.212,
-       "detalle": "Aston Villa 7/10 · Paris Saint Germain 7/10",
-       "valor_mercado": 0.199,
+       "texto": "Aston Villa hace más de 3,5 córners",
+       "cuota": 1.62,
+       "frecuencia": 0.65,
+       "ventaja": 0.033,
+       "detalle": "Aston Villa 7/10 · Paris Saint Germain (en contra) 6/10",
+       "valor_mercado": 0.045,
        "arbitro": "Alejandro Hernandez",
        "arbitro_tarjetas": 4.4,
-       "prob_aprendida": 0.531
+       "prob_aprendida": 0.592
       },
       {
-       "partido_id": 1635749,
-       "fecha": "2026-12-08T18:45",
+       "partido_id": 1635699,
+       "fecha": "2026-12-08T21:00",
        "competicion": "Champions",
        "liga_id": 2,
-       "local": "Villarreal",
-       "visitante": "Sabah FA",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 9.5",
-       "tipo": "corners",
-       "texto": "Más de 9,5 córners en Villarreal–Sabah FA",
-       "cuota": 1.73,
-       "frecuencia": 0.789,
-       "ventaja": 0.211,
-       "detalle": "Villarreal 8/9 · Sabah FA 7/10",
-       "valor_mercado": 0.012,
-       "movimiento": -0.135,
-       "cuota_inicial": 2.0,
-       "arbitro": "Irfan Peljto",
-       "arbitro_tarjetas": 4.6,
-       "prob_aprendida": 0.544
+       "local": "Napoli",
+       "visitante": "Club Brugge KV",
+       "mercado": "Double Chance",
+       "opcion": "Draw/Away",
+       "tipo": "resultado",
+       "texto": "Club Brugge KV o empate",
+       "cuota": 1.95,
+       "frecuencia": 0.667,
+       "ventaja": 0.154,
+       "detalle": "Napoli 7/10 · Club Brugge KV 3/5",
+       "valor_mercado": -0.025,
+       "movimiento": -0.049,
+       "cuota_inicial": 2.05,
+       "arbitro": "Felix Zwayer",
+       "arbitro_tarjetas": 4.1,
+       "prob_aprendida": 0.545
       }
      ],
-     "cuota": 7.09,
+     "cuota": 6.32,
      "titulo": "⭐ COMBI CHAMPIONS",
      "liga": "Champions"
     },
     "atreve": {
      "picks": [
-      {
-       "partido_id": 1573662,
-       "fecha": "2026-12-08T19:00",
-       "competicion": "Liga F",
-       "liga_id": 142,
-       "local": "Real Madrid W",
-       "visitante": "Madrid CFF W",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en Real Madrid W–Madrid CFF W",
-       "cuota": 1.8,
-       "frecuencia": 0.7,
-       "ventaja": 0.144,
-       "detalle": "Real Madrid W 8/10 · Madrid CFF W 6/10",
-       "valor_mercado": 0.071,
-       "arbitro": "Sven Jablonski",
-       "arbitro_tarjetas": 2.8,
-       "prob_aprendida": 0.571
-      },
       {
        "partido_id": 1563316,
        "fecha": "2026-12-08T20:45",
@@ -397,32 +269,56 @@
         24
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.593
+       "prob_aprendida": 0.592
       },
       {
-       "partido_id": 1635749,
-       "fecha": "2026-12-08T18:45",
+       "partido_id": 1635618,
+       "fecha": "2026-12-08T21:00",
        "competicion": "Champions",
        "liga_id": 2,
-       "local": "Villarreal",
-       "visitante": "Sabah FA",
+       "local": "Aston Villa",
+       "visitante": "Paris Saint Germain",
        "mercado": "Total Corners (1st Half)",
        "opcion": "Over 4.5",
        "tipo": "corners",
-       "texto": "Más de 4,5 córners en la 1ª parte en Villarreal–Sabah FA",
-       "cuota": 1.78,
-       "frecuencia": 0.789,
-       "ventaja": 0.228,
-       "detalle": "Villarreal 8/9 · Sabah FA 7/10",
-       "valor_mercado": -0.033,
-       "movimiento": -0.101,
-       "cuota_inicial": 1.98,
-       "arbitro": "Irfan Peljto",
-       "arbitro_tarjetas": 4.6,
-       "prob_aprendida": 0.566
+       "texto": "Más de 4,5 córners en la 1ª parte en Aston Villa–Paris Saint Germain",
+       "cuota": 2.08,
+       "frecuencia": 0.7,
+       "ventaja": 0.219,
+       "detalle": "Aston Villa 7/10 · Paris Saint Germain 7/10",
+       "valor_mercado": 0.051,
+       "arbitro": "Alejandro Hernandez",
+       "arbitro_tarjetas": 4.4,
+       "prob_aprendida": 0.523
+      },
+      {
+       "partido_id": 1563313,
+       "fecha": "2026-12-08T20:45",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Millwall",
+       "visitante": "Sheffield Utd",
+       "mercado": "Home Team Total Cards",
+       "opcion": "Over 1.5",
+       "tipo": "tarjetas",
+       "texto": "Millwall ve más de 1,5 tarjetas",
+       "cuota": 1.73,
+       "frecuencia": 0.75,
+       "ventaja": 0.172,
+       "detalle": "Millwall 8/10 · Sheffield Utd (en contra) 7/10",
+       "valor_mercado": -0.089,
+       "arbitro": "David Webb",
+       "arbitro_tarjetas": 2.4,
+       "posiciones": [
+        17,
+        10,
+        24
+       ],
+       "contexto": "peor_lejos_medio",
+       "prob_aprendida": 0.616
       }
      ],
-     "cuota": 5.54
+     "cuota": 6.23
     }
    },
    "combis_partido": []
@@ -453,7 +349,7 @@
       24
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.529
+     "prob_aprendida": 0.526
     },
     {
      "partido_id": 1635610,
@@ -472,7 +368,7 @@
      "detalle": "Arsenal 9/10 · Real Madrid 8/10",
      "arbitro": "Sven Jablonski",
      "arbitro_tarjetas": 2.8,
-     "prob_aprendida": 0.492
+     "prob_aprendida": 0.493
     }
    ],
    "mejores_por_partido": [
@@ -500,7 +396,7 @@
       24
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.529
+     "prob_aprendida": 0.526
     },
     {
      "partido_id": 1635610,
@@ -519,7 +415,7 @@
      "detalle": "Arsenal 9/10 · Real Madrid 8/10",
      "arbitro": "Sven Jablonski",
      "arbitro_tarjetas": 2.8,
-     "prob_aprendida": 0.492
+     "prob_aprendida": 0.493
     }
    ],
    "combis": {
@@ -549,7 +445,27 @@
        "valor_mercado": -0.024,
        "arbitro": "Halil Umut Meler",
        "arbitro_tarjetas": 4.3,
-       "prob_aprendida": 0.679
+       "prob_aprendida": 0.68
+      },
+      {
+       "partido_id": 1635680,
+       "fecha": "2026-12-09T21:00",
+       "competicion": "Champions",
+       "liga_id": 2,
+       "local": "Lens",
+       "visitante": "Bodo/Glimt",
+       "mercado": "Home Team Total Cards",
+       "opcion": "Over 1.5",
+       "tipo": "tarjetas",
+       "texto": "Lens ve más de 1,5 tarjetas",
+       "cuota": 1.67,
+       "frecuencia": 0.684,
+       "ventaja": 0.085,
+       "detalle": "Lens 7/10 · Bodo/Glimt (en contra) 6/9",
+       "valor_mercado": 0.031,
+       "arbitro": "Danny Makkelie",
+       "arbitro_tarjetas": 3.0,
+       "prob_aprendida": 0.564
       },
       {
        "partido_id": 1635740,
@@ -571,27 +487,7 @@
        "cuota_inicial": 2.1,
        "arbitro": "Donatas Rumsas",
        "arbitro_tarjetas": 3.7,
-       "prob_aprendida": 0.545
-      },
-      {
-       "partido_id": 1635680,
-       "fecha": "2026-12-09T21:00",
-       "competicion": "Champions",
-       "liga_id": 2,
-       "local": "Lens",
-       "visitante": "Bodo/Glimt",
-       "mercado": "Home Team Total Cards",
-       "opcion": "Over 1.5",
-       "tipo": "tarjetas",
-       "texto": "Lens ve más de 1,5 tarjetas",
-       "cuota": 1.67,
-       "frecuencia": 0.684,
-       "ventaja": 0.085,
-       "detalle": "Lens 7/10 · Bodo/Glimt (en contra) 6/9",
-       "valor_mercado": 0.031,
-       "arbitro": "Danny Makkelie",
-       "arbitro_tarjetas": 3.0,
-       "prob_aprendida": 0.56
+       "prob_aprendida": 0.544
       }
      ],
      "cuota": 6.51,
@@ -648,7 +544,7 @@
         22
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.568
+       "prob_aprendida": 0.57
       },
       {
        "partido_id": 1563320,
@@ -674,7 +570,7 @@
         24
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.528
+       "prob_aprendida": 0.534
       }
      ],
      "cuota": 6.19
@@ -718,7 +614,7 @@
      "ventaja": 0.183,
      "detalle": "Hapoel Beer Sheva 8/10 · Juventus (en contra) 8/10",
      "valor_mercado": 0.059,
-     "prob_aprendida": 0.58
+     "prob_aprendida": 0.588
     },
     {
      "partido_id": 1636409,
@@ -756,7 +652,7 @@
      "ventaja": 0.113,
      "detalle": "Ararat-Armenia 8/10 · NEC Nijmegen (en contra) 7/10",
      "valor_mercado": 0.047,
-     "prob_aprendida": 0.574
+     "prob_aprendida": 0.582
     },
     {
      "partido_id": 1636394,
@@ -773,7 +669,7 @@
      "frecuencia": 0.85,
      "ventaja": 0.272,
      "detalle": "Brighton 10/10 · Monaco (en contra) 7/10",
-     "prob_aprendida": 0.537
+     "prob_aprendida": 0.539
     }
    ],
    "mejores_por_partido": [
@@ -811,7 +707,7 @@
      "ventaja": 0.183,
      "detalle": "Hapoel Beer Sheva 8/10 · Juventus (en contra) 8/10",
      "valor_mercado": 0.059,
-     "prob_aprendida": 0.58
+     "prob_aprendida": 0.588
     },
     {
      "partido_id": 1636409,
@@ -849,7 +745,7 @@
      "ventaja": 0.113,
      "detalle": "Ararat-Armenia 8/10 · NEC Nijmegen (en contra) 7/10",
      "valor_mercado": 0.047,
-     "prob_aprendida": 0.574
+     "prob_aprendida": 0.582
     },
     {
      "partido_id": 1636394,
@@ -866,7 +762,7 @@
      "frecuencia": 0.85,
      "ventaja": 0.272,
      "detalle": "Brighton 10/10 · Monaco (en contra) 7/10",
-     "prob_aprendida": 0.537
+     "prob_aprendida": 0.539
     }
    ],
    "combis": {
@@ -908,7 +804,7 @@
        "ventaja": 0.183,
        "detalle": "Hapoel Beer Sheva 8/10 · Juventus (en contra) 8/10",
        "valor_mercado": 0.059,
-       "prob_aprendida": 0.58
+       "prob_aprendida": 0.588
       },
       {
        "partido_id": 1636409,
@@ -946,7 +842,7 @@
        "ventaja": 0.113,
        "detalle": "Ararat-Armenia 8/10 · NEC Nijmegen (en contra) 7/10",
        "valor_mercado": 0.047,
-       "prob_aprendida": 0.574
+       "prob_aprendida": 0.582
       },
       {
        "partido_id": 1636394,
@@ -963,7 +859,7 @@
        "frecuencia": 0.85,
        "ventaja": 0.272,
        "detalle": "Brighton 10/10 · Monaco (en contra) 7/10",
-       "prob_aprendida": 0.537
+       "prob_aprendida": 0.539
       }
      ],
      "cuota": 13.17
@@ -991,7 +887,7 @@
        "valor_mercado": 0.023,
        "movimiento": -0.022,
        "cuota_inicial": 2.25,
-       "prob_aprendida": 0.627
+       "prob_aprendida": 0.629
       },
       {
        "partido_id": 1636467,
@@ -1009,7 +905,7 @@
        "ventaja": 0.268,
        "detalle": "Riga 5/8 · Atalanta (en contra) 8/10",
        "valor_mercado": 0.164,
-       "prob_aprendida": 0.585
+       "prob_aprendida": 0.592
       }
      ],
      "cuota": 4.84,
@@ -1034,7 +930,7 @@
        "ventaja": 0.172,
        "detalle": "Anderlecht 9/10 · 1899 Hoffenheim 6/10",
        "valor_mercado": 0.0,
-       "prob_aprendida": 0.65
+       "prob_aprendida": 0.651
       },
       {
        "partido_id": 1636263,
@@ -1052,7 +948,7 @@
        "ventaja": 0.033,
        "detalle": "Hapoel Beer Sheva 7/10 · Juventus (en contra) 6/10",
        "valor_mercado": -0.053,
-       "prob_aprendida": 0.68
+       "prob_aprendida": 0.682
       },
       {
        "partido_id": 1636322,
@@ -1072,7 +968,7 @@
        "valor_mercado": 0.029,
        "movimiento": 0.029,
        "cuota_inicial": 1.75,
-       "prob_aprendida": 0.562
+       "prob_aprendida": 0.563
       }
      ],
      "cuota": 5.04,
@@ -1099,7 +995,7 @@
        "valor_mercado": 0.01,
        "movimiento": 0.047,
        "cuota_inicial": 1.91,
-       "prob_aprendida": 0.602
+       "prob_aprendida": 0.601
       },
       {
        "partido_id": 1636377,
@@ -1119,7 +1015,7 @@
        "valor_mercado": 0.0,
        "movimiento": 0.017,
        "cuota_inicial": 1.8,
-       "prob_aprendida": 0.595
+       "prob_aprendida": 0.594
       },
       {
        "partido_id": 1636394,
@@ -1139,7 +1035,7 @@
        "valor_mercado": -0.052,
        "movimiento": 0.0,
        "cuota_inicial": 2.38,
-       "prob_aprendida": 0.55
+       "prob_aprendida": 0.548
       }
      ],
      "cuota": 8.71
@@ -1173,7 +1069,7 @@
       18
      ],
      "contexto": "mejor_lejos_abajo",
-     "prob_aprendida": 0.643
+     "prob_aprendida": 0.644
     },
     {
      "partido_id": 1550236,
@@ -1199,7 +1095,7 @@
       20
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.538
+     "prob_aprendida": 0.536
     }
    ],
    "mejores_por_partido": [
@@ -1227,7 +1123,7 @@
       18
      ],
      "contexto": "mejor_lejos_abajo",
-     "prob_aprendida": 0.643
+     "prob_aprendida": 0.644
     },
     {
      "partido_id": 1550236,
@@ -1253,7 +1149,7 @@
       20
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.538
+     "prob_aprendida": 0.536
     }
    ],
    "combis": {
@@ -1289,7 +1185,7 @@
         18
        ],
        "contexto": "mejor_lejos_abajo",
-       "prob_aprendida": 0.643
+       "prob_aprendida": 0.644
       },
       {
        "partido_id": 1550236,
@@ -1315,7 +1211,7 @@
         20
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.538
+       "prob_aprendida": 0.536
       }
      ],
      "cuota": 4.73,
@@ -1349,7 +1245,7 @@
       24
      ],
      "contexto": "mejor_abismo_abajo",
-     "prob_aprendida": 0.609
+     "prob_aprendida": 0.611
     },
     {
      "partido_id": 1552848,
@@ -1399,7 +1295,31 @@
       24
      ],
      "contexto": "mejor_abismo_abajo",
-     "prob_aprendida": 0.661
+     "prob_aprendida": 0.662
+    },
+    {
+     "partido_id": 1563333,
+     "fecha": "2026-12-12T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "West Ham",
+     "visitante": "Bristol City",
+     "mercado": "Corners 1x2",
+     "opcion": "Home",
+     "tipo": "corners",
+     "texto": "West Ham hace más córners",
+     "cuota": 1.28,
+     "frecuencia": 0.8,
+     "ventaja": 0.019,
+     "detalle": "West Ham 9/10 · Bristol City 7/10",
+     "valor_mercado": 0.041,
+     "posiciones": [
+      9,
+      19,
+      24
+     ],
+     "contexto": "total_lejos_medio",
+     "prob_aprendida": 0.666
     },
     {
      "partido_id": 1570489,
@@ -1427,31 +1347,7 @@
       20
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.663
-    },
-    {
-     "partido_id": 1563333,
-     "fecha": "2026-12-12T16:00",
-     "competicion": "Championship",
-     "liga_id": 40,
-     "local": "West Ham",
-     "visitante": "Bristol City",
-     "mercado": "Corners 1x2",
-     "opcion": "Home",
-     "tipo": "corners",
-     "texto": "West Ham hace más córners",
-     "cuota": 1.28,
-     "frecuencia": 0.8,
-     "ventaja": 0.019,
-     "detalle": "West Ham 9/10 · Bristol City 7/10",
-     "valor_mercado": 0.041,
-     "posiciones": [
-      9,
-      19,
-      24
-     ],
-     "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.658
+     "prob_aprendida": 0.665
     },
     {
      "partido_id": 1575249,
@@ -1477,7 +1373,7 @@
       18
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.535
+     "prob_aprendida": 0.532
     },
     {
      "partido_id": 1570059,
@@ -1501,7 +1397,7 @@
       22
      ],
      "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.554
+     "prob_aprendida": 0.557
     },
     {
      "partido_id": 1552852,
@@ -1525,7 +1421,7 @@
       18
      ],
      "contexto": "peor_igualado_arriba",
-     "prob_aprendida": 0.483
+     "prob_aprendida": 0.487
     },
     {
      "partido_id": 1563332,
@@ -1549,7 +1445,7 @@
       24
      ],
      "contexto": "mejor_igualado_arriba",
-     "prob_aprendida": 0.463
+     "prob_aprendida": 0.469
     },
     {
      "partido_id": 1575249,
@@ -1573,7 +1469,7 @@
       18
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.487
+     "prob_aprendida": 0.489
     },
     {
      "partido_id": 1552848,
@@ -1597,7 +1493,7 @@
       18
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.464
+     "prob_aprendida": 0.469
     }
    ],
    "mejores_por_partido": [
@@ -1623,7 +1519,7 @@
       24
      ],
      "contexto": "mejor_abismo_abajo",
-     "prob_aprendida": 0.609
+     "prob_aprendida": 0.611
     },
     {
      "partido_id": 1552848,
@@ -1652,6 +1548,30 @@
      "prob_aprendida": 0.636
     },
     {
+     "partido_id": 1563333,
+     "fecha": "2026-12-12T16:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "West Ham",
+     "visitante": "Bristol City",
+     "mercado": "Corners 1x2",
+     "opcion": "Home",
+     "tipo": "corners",
+     "texto": "West Ham hace más córners",
+     "cuota": 1.28,
+     "frecuencia": 0.8,
+     "ventaja": 0.019,
+     "detalle": "West Ham 9/10 · Bristol City 7/10",
+     "valor_mercado": 0.041,
+     "posiciones": [
+      9,
+      19,
+      24
+     ],
+     "contexto": "total_lejos_medio",
+     "prob_aprendida": 0.666
+    },
+    {
      "partido_id": 1570489,
      "fecha": "2026-12-12T18:30",
      "competicion": "LaLiga",
@@ -1677,31 +1597,7 @@
       20
      ],
      "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.663
-    },
-    {
-     "partido_id": 1563333,
-     "fecha": "2026-12-12T16:00",
-     "competicion": "Championship",
-     "liga_id": 40,
-     "local": "West Ham",
-     "visitante": "Bristol City",
-     "mercado": "Corners 1x2",
-     "opcion": "Home",
-     "tipo": "corners",
-     "texto": "West Ham hace más córners",
-     "cuota": 1.28,
-     "frecuencia": 0.8,
-     "ventaja": 0.019,
-     "detalle": "West Ham 9/10 · Bristol City 7/10",
-     "valor_mercado": 0.041,
-     "posiciones": [
-      9,
-      19,
-      24
-     ],
-     "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.658
+     "prob_aprendida": 0.665
     },
     {
      "partido_id": 1575249,
@@ -1727,7 +1623,7 @@
       18
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.535
+     "prob_aprendida": 0.532
     },
     {
      "partido_id": 1570059,
@@ -1751,7 +1647,7 @@
       22
      ],
      "contexto": "total_lejos_abajo",
-     "prob_aprendida": 0.554
+     "prob_aprendida": 0.557
     },
     {
      "partido_id": 1552852,
@@ -1775,7 +1671,7 @@
       18
      ],
      "contexto": "peor_igualado_arriba",
-     "prob_aprendida": 0.483
+     "prob_aprendida": 0.487
     },
     {
      "partido_id": 1563332,
@@ -1799,7 +1695,7 @@
       24
      ],
      "contexto": "mejor_igualado_arriba",
-     "prob_aprendida": 0.463
+     "prob_aprendida": 0.469
     }
    ],
    "combis": {
@@ -1829,7 +1725,7 @@
         24
        ],
        "contexto": "mejor_abismo_abajo",
-       "prob_aprendida": 0.609
+       "prob_aprendida": 0.611
       },
       {
        "partido_id": 1552848,
@@ -1858,6 +1754,30 @@
        "prob_aprendida": 0.636
       },
       {
+       "partido_id": 1563333,
+       "fecha": "2026-12-12T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "West Ham",
+       "visitante": "Bristol City",
+       "mercado": "Corners 1x2",
+       "opcion": "Home",
+       "tipo": "corners",
+       "texto": "West Ham hace más córners",
+       "cuota": 1.28,
+       "frecuencia": 0.8,
+       "ventaja": 0.019,
+       "detalle": "West Ham 9/10 · Bristol City 7/10",
+       "valor_mercado": 0.041,
+       "posiciones": [
+        9,
+        19,
+        24
+       ],
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.666
+      },
+      {
        "partido_id": 1570489,
        "fecha": "2026-12-12T18:30",
        "competicion": "LaLiga",
@@ -1883,31 +1803,7 @@
         20
        ],
        "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.663
-      },
-      {
-       "partido_id": 1563333,
-       "fecha": "2026-12-12T16:00",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "West Ham",
-       "visitante": "Bristol City",
-       "mercado": "Corners 1x2",
-       "opcion": "Home",
-       "tipo": "corners",
-       "texto": "West Ham hace más córners",
-       "cuota": 1.28,
-       "frecuencia": 0.8,
-       "ventaja": 0.019,
-       "detalle": "West Ham 9/10 · Bristol City 7/10",
-       "valor_mercado": 0.041,
-       "posiciones": [
-        9,
-        19,
-        24
-       ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.658
+       "prob_aprendida": 0.665
       },
       {
        "partido_id": 1570059,
@@ -1931,7 +1827,7 @@
         22
        ],
        "contexto": "total_lejos_abajo",
-       "prob_aprendida": 0.554
+       "prob_aprendida": 0.557
       }
      ],
      "cuota": 13.89
@@ -1963,7 +1859,7 @@
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.53
+       "prob_aprendida": 0.527
       },
       {
        "partido_id": 1575249,
@@ -1989,7 +1885,7 @@
         18
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.535
+       "prob_aprendida": 0.532
       }
      ],
      "cuota": 5.5,
@@ -2022,7 +1918,7 @@
         22
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.642
+       "prob_aprendida": 0.645
       },
       {
        "partido_id": 1575566,
@@ -2046,7 +1942,7 @@
         18
        ],
        "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.6
+       "prob_aprendida": 0.605
       },
       {
        "partido_id": 1570488,
@@ -2070,7 +1966,7 @@
         20
        ],
        "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.58
+       "prob_aprendida": 0.578
       }
      ],
      "cuota": 7.34
@@ -2099,7 +1995,7 @@
         24
        ],
        "contexto": "mejor_abismo_abajo",
-       "prob_aprendida": 0.609
+       "prob_aprendida": 0.611
       },
       {
        "partido_id": 1552848,
@@ -2151,7 +2047,7 @@
         22
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.642
+       "prob_aprendida": 0.645
       },
       {
        "partido_id": 1552851,
@@ -2175,7 +2071,7 @@
         18
        ],
        "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.642
+       "prob_aprendida": 0.643
       },
       {
        "partido_id": 1575566,
@@ -2199,7 +2095,31 @@
         18
        ],
        "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.6
+       "prob_aprendida": 0.605
+      },
+      {
+       "partido_id": 1563333,
+       "fecha": "2026-12-12T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "West Ham",
+       "visitante": "Bristol City",
+       "mercado": "Corners 1x2",
+       "opcion": "Home",
+       "tipo": "corners",
+       "texto": "West Ham hace más córners",
+       "cuota": 1.28,
+       "frecuencia": 0.8,
+       "ventaja": 0.019,
+       "detalle": "West Ham 9/10 · Bristol City 7/10",
+       "valor_mercado": 0.041,
+       "posiciones": [
+        9,
+        19,
+        24
+       ],
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.666
       },
       {
        "partido_id": 1570489,
@@ -2227,55 +2147,31 @@
         20
        ],
        "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.663
+       "prob_aprendida": 0.665
       },
       {
-       "partido_id": 1563333,
-       "fecha": "2026-12-12T16:00",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "West Ham",
-       "visitante": "Bristol City",
-       "mercado": "Corners 1x2",
-       "opcion": "Home",
+       "partido_id": 1552260,
+       "fecha": "2026-12-12T21:00",
+       "competicion": "Eredivisie",
+       "liga_id": 88,
+       "local": "PEC Zwolle",
+       "visitante": "Excelsior",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 4.5",
        "tipo": "corners",
-       "texto": "West Ham hace más córners",
-       "cuota": 1.28,
-       "frecuencia": 0.8,
-       "ventaja": 0.019,
-       "detalle": "West Ham 9/10 · Bristol City 7/10",
-       "valor_mercado": 0.041,
+       "texto": "PEC Zwolle hace más de 4,5 córners",
+       "cuota": 1.67,
+       "frecuencia": 0.7,
+       "ventaja": 0.101,
+       "detalle": "PEC Zwolle 8/10 · Excelsior (en contra) 6/10",
+       "valor_mercado": 0.012,
        "posiciones": [
-        9,
-        19,
-        24
+        12,
+        13,
+        18
        ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.658
-      },
-      {
-       "partido_id": 1570488,
-       "fecha": "2026-12-12T14:00",
-       "competicion": "LaLiga",
-       "liga_id": 140,
-       "local": "Levante",
-       "visitante": "Alaves",
-       "mercado": "Goals Over/Under - Second Half",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Más de 1,5 goles en la 2ª parte del Levante–Alaves",
-       "cuota": 2.1,
-       "frecuencia": 0.65,
-       "ventaja": 0.174,
-       "detalle": "Levante 7/10 · Alaves 6/10",
-       "valor_mercado": -0.009,
-       "posiciones": [
-        18,
-        9,
-        20
-       ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.58
+       "contexto": "mejor_igualado_medio",
+       "prob_aprendida": 0.612
       },
       {
        "partido_id": 1557511,
@@ -2301,58 +2197,58 @@
         20
        ],
        "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.643
+       "prob_aprendida": 0.645
       },
       {
-       "partido_id": 1552260,
-       "fecha": "2026-12-12T21:00",
-       "competicion": "Eredivisie",
-       "liga_id": 88,
-       "local": "PEC Zwolle",
-       "visitante": "Excelsior",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "PEC Zwolle hace más de 4,5 córners",
-       "cuota": 1.67,
-       "frecuencia": 0.7,
-       "ventaja": 0.101,
-       "detalle": "PEC Zwolle 8/10 · Excelsior (en contra) 6/10",
-       "valor_mercado": 0.012,
+       "partido_id": 1570488,
+       "fecha": "2026-12-12T14:00",
+       "competicion": "LaLiga",
+       "liga_id": 140,
+       "local": "Levante",
+       "visitante": "Alaves",
+       "mercado": "Goals Over/Under - Second Half",
+       "opcion": "Over 1.5",
+       "tipo": "goles",
+       "texto": "Más de 1,5 goles en la 2ª parte del Levante–Alaves",
+       "cuota": 2.1,
+       "frecuencia": 0.65,
+       "ventaja": 0.174,
+       "detalle": "Levante 7/10 · Alaves 6/10",
+       "valor_mercado": -0.009,
        "posiciones": [
-        12,
-        13,
-        18
-       ],
-       "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.606
-      },
-      {
-       "partido_id": 1557515,
-       "fecha": "2026-12-12T18:30",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Manchester City",
-       "visitante": "Chelsea",
-       "mercado": "Double Chance",
-       "opcion": "Draw/Away",
-       "tipo": "resultado",
-       "texto": "Chelsea o empate",
-       "cuota": 2.5,
-       "frecuencia": 0.7,
-       "ventaja": 0.3,
-       "detalle": "Manchester City 8/10 · Chelsea 6/10",
-       "valor_mercado": 0.004,
-       "posiciones": [
-        2,
-        7,
+        18,
+        9,
         20
        ],
-       "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.53
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.578
+      },
+      {
+       "partido_id": 1550233,
+       "fecha": "2026-12-12T18:00",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Lecce",
+       "visitante": "Sassuolo",
+       "mercado": "Corners 1x2",
+       "opcion": "Home",
+       "tipo": "corners",
+       "texto": "Lecce hace más córners",
+       "cuota": 1.73,
+       "frecuencia": 0.65,
+       "ventaja": 0.072,
+       "detalle": "Lecce 7/10 · Sassuolo 6/10",
+       "valor_mercado": 0.0,
+       "posiciones": [
+        15,
+        18,
+        20
+       ],
+       "contexto": "total_igualado_abajo",
+       "prob_aprendida": 0.592
       }
      ],
-     "cuota": 626.87
+     "cuota": 433.79
     }
    },
    "combis_partido": []
@@ -2383,31 +2279,7 @@
       20
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.567
-    },
-    {
-     "partido_id": 1550232,
-     "fecha": "2026-12-13T12:30",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Lazio",
-     "visitante": "AS Roma",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 8.5",
-     "tipo": "corners",
-     "texto": "Más de 8,5 córners en Lazio–AS Roma",
-     "cuota": 1.67,
-     "frecuencia": 0.75,
-     "ventaja": 0.151,
-     "detalle": "Lazio 8/10 · AS Roma 7/10",
-     "valor_mercado": 0.0,
-     "posiciones": [
-      1,
-      2,
-      20
-     ],
-     "contexto": "total_igualado_arriba",
-     "prob_aprendida": 0.543
+     "prob_aprendida": 0.566
     },
     {
      "partido_id": 1575565,
@@ -2431,7 +2303,31 @@
       18
      ],
      "contexto": "total_igualado_abajo",
-     "prob_aprendida": 0.541
+     "prob_aprendida": 0.545
+    },
+    {
+     "partido_id": 1550232,
+     "fecha": "2026-12-13T12:30",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Lazio",
+     "visitante": "AS Roma",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 8.5",
+     "tipo": "corners",
+     "texto": "Más de 8,5 córners en Lazio–AS Roma",
+     "cuota": 1.67,
+     "frecuencia": 0.75,
+     "ventaja": 0.151,
+     "detalle": "Lazio 8/10 · AS Roma 7/10",
+     "valor_mercado": 0.0,
+     "posiciones": [
+      1,
+      2,
+      20
+     ],
+     "contexto": "total_igualado_arriba",
+     "prob_aprendida": 0.546
     },
     {
      "partido_id": 1570068,
@@ -2455,7 +2351,7 @@
       22
      ],
      "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.505
+     "prob_aprendida": 0.508
     },
     {
      "partido_id": 1570485,
@@ -2479,7 +2375,7 @@
       20
      ],
      "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.456
+     "prob_aprendida": 0.461
     }
    ],
    "mejores_por_partido": [
@@ -2507,31 +2403,7 @@
       20
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.567
-    },
-    {
-     "partido_id": 1550232,
-     "fecha": "2026-12-13T12:30",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Lazio",
-     "visitante": "AS Roma",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 8.5",
-     "tipo": "corners",
-     "texto": "Más de 8,5 córners en Lazio–AS Roma",
-     "cuota": 1.67,
-     "frecuencia": 0.75,
-     "ventaja": 0.151,
-     "detalle": "Lazio 8/10 · AS Roma 7/10",
-     "valor_mercado": 0.0,
-     "posiciones": [
-      1,
-      2,
-      20
-     ],
-     "contexto": "total_igualado_arriba",
-     "prob_aprendida": 0.543
+     "prob_aprendida": 0.566
     },
     {
      "partido_id": 1575565,
@@ -2555,7 +2427,31 @@
       18
      ],
      "contexto": "total_igualado_abajo",
-     "prob_aprendida": 0.541
+     "prob_aprendida": 0.545
+    },
+    {
+     "partido_id": 1550232,
+     "fecha": "2026-12-13T12:30",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Lazio",
+     "visitante": "AS Roma",
+     "mercado": "Corners Over Under",
+     "opcion": "Over 8.5",
+     "tipo": "corners",
+     "texto": "Más de 8,5 córners en Lazio–AS Roma",
+     "cuota": 1.67,
+     "frecuencia": 0.75,
+     "ventaja": 0.151,
+     "detalle": "Lazio 8/10 · AS Roma 7/10",
+     "valor_mercado": 0.0,
+     "posiciones": [
+      1,
+      2,
+      20
+     ],
+     "contexto": "total_igualado_arriba",
+     "prob_aprendida": 0.546
     },
     {
      "partido_id": 1570068,
@@ -2579,7 +2475,7 @@
       22
      ],
      "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.505
+     "prob_aprendida": 0.508
     },
     {
      "partido_id": 1570485,
@@ -2603,7 +2499,7 @@
       20
      ],
      "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.456
+     "prob_aprendida": 0.461
     }
    ],
    "combis": {
@@ -2639,7 +2535,7 @@
         22
        ],
        "contexto": "total_igualado_arriba",
-       "prob_aprendida": 0.572
+       "prob_aprendida": 0.573
       },
       {
        "partido_id": 1570068,
@@ -2689,7 +2585,7 @@
         22
        ],
        "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.526
+       "prob_aprendida": 0.524
       }
      ],
      "cuota": 7.88,

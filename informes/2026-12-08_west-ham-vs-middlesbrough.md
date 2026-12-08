@@ -1,7 +1,7 @@
 # West Ham – Middlesbrough
 **Championship** · Regular Season - 20 · 08/12/2026 21:00 (hora España) · London Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 16:09_

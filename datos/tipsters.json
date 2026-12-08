@@ -9244,7 +9244,15 @@
    "El City se ha atascado últimamente, con varios empates en sus partidos recientes",
    "Históricamente al Barça se le han dado bien los cruces europeos contra el City"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1635626,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 2.0,
+   "prob_cuota": 0.532,
+   "prob_pinnacle": 0.452,
+   "valor_pinnacle": -0.151
+  }
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",

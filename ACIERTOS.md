@@ -1,6 +1,6 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 771 · aciertos: 475 (62%) · beneficio a 1 € por pick: -80.91 €
+Picks ya jugados: 772 · aciertos: 476 (62%) · beneficio a 1 € por pick: -80.51 €
 
 ## Por tipo
 
@@ -11,7 +11,7 @@ Picks ya jugados: 771 · aciertos: 475 (62%) · beneficio a 1 € por pick: -80.
 | resultado | 95 | 152 | 62% | -6.19 € |
 | tiros | 8 | 15 | 53% | -1.74 € |
 | tarjetas | 21 | 40 | 52% | -6.85 € |
-| corners | 21 | 42 | 50% | -7.45 € |
+| corners | 22 | 43 | 51% | -7.05 € |
 | fueras de juego | 1 | 7 | 14% | -5.56 € |
 | tiros a puerta | 0 | 2 | 0% | -2.00 € |
 
@@ -60,6 +60,9 @@ Picks ya jugados: 771 · aciertos: 475 (62%) · beneficio a 1 € por pick: -80.
 | Home Team Total Cards · Over 0.5 | 1 | 6 | 17% |
 
 ## Últimos días
+
+### 2026-12-08 · 1/1
+- ✅ Amarante hace más córners · 1.40 (1-1)
 
 ### 2026-12-07 · 1/2
 - ✅ União de Leiria hace más córners · 1.57 (2-4)
@@ -142,7 +145,4 @@ Picks ya jugados: 771 · aciertos: 475 (62%) · beneficio a 1 € por pick: -80.
 - ❌ Nottingham Forest hace más tiros · 1.40 (1-1)
 - ✅ Eintracht Frankfurt ve más de 1,5 tarjetas · 1.50 (5-2)
 - ✅ Everton hace más de 3,5 córners · 1.62 (2-1)
-
-### 2026-12-01 · 1/1
-- ✅ Dayot Upamecano: 1+ tiros · 1.40 (6-1)
 
