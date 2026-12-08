@@ -1222,5 +1222,29 @@
     "enviado": "2026-12-08T16:30",
     "mensaje_id": 794,
     "foto_tg": "publicaciones/media/2026-12-08-pick-seguro-6.tg.jpg"
+  },
+  "2026-12-12-pick-seguro": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-12-pick-seguro-4": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-12-pick-seguro-6": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-12-pick-seguro-9": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-13-pick-seguro": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-13-pick-seguro-6": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-13-pick-seguro-2": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-13-pick-seguro-8": {
+    "caducada": "fuera de las 5 grandes"
   }
 }
