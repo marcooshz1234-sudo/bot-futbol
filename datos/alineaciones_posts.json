@@ -502,151 +502,6 @@
   "mis|2026-11-05-marcos-crear-goles-120|1636250|Home Player Shots On Target Total|Camilo Duran - 1"
  ],
  "alineaciones": {
-  "1550222": {
-   "hora": "2026-12-06T17:41:17.217043+01:00",
-   "xi": [
-    "G. Vicario",
-    "Z. Çelik",
-    "Bremer",
-    "L. Kelly",
-    "P. Kalulu",
-    "A. Cambiaso",
-    "T. Koopmeiners",
-    "Francisco Conceição",
-    "W. McKennie",
-    "Kerim-Sam Alajbegović",
-    "N. Woltemade",
-    "M. Okoye",
-    "J. Abankwah",
-    "C. Kabasele",
-    "O. Solet",
-    "M. Vojvoda",
-    "S. Lovrić",
-    "J. Karlström",
-    "Oier Zarraga",
-    "H. Kamara",
-    "N. Zaniolo",
-    "J. Ekkelenkamp"
-   ],
-   "banquillo": [
-    "Douglas Luiz",
-    "J. Ekhator",
-    "J. Boga",
-    "F. Gatti",
-    "N. González",
-    "J. Lucumí",
-    "Neto",
-    "C. Pinsoglio",
-    "D. Rugani",
-    "P. Sarr",
-    "E. Zhegrova",
-    "J. Arizala",
-    "V. Bayo",
-    "G. Chakvetadze",
-    "Unai Gómez",
-    "L. JovanoviÄ",
-    "L. Miller",
-    "B. Mrozek",
-    "D. Padelli",
-    "M. Palma",
-    "G. Vinciati",
-    "D. Alaba"
-   ],
-   "equipos": {
-    "496": [
-     {
-      "n": "G. Vicario",
-      "pos": "G"
-     },
-     {
-      "n": "Z. Çelik",
-      "pos": "D"
-     },
-     {
-      "n": "Bremer",
-      "pos": "D"
-     },
-     {
-      "n": "L. Kelly",
-      "pos": "D"
-     },
-     {
-      "n": "P. Kalulu",
-      "pos": "D"
-     },
-     {
-      "n": "A. Cambiaso",
-      "pos": "M"
-     },
-     {
-      "n": "T. Koopmeiners",
-      "pos": "M"
-     },
-     {
-      "n": "Francisco Conceição",
-      "pos": "M"
-     },
-     {
-      "n": "W. McKennie",
-      "pos": "M"
-     },
-     {
-      "n": "Kerim-Sam Alajbegović",
-      "pos": "M"
-     },
-     {
-      "n": "N. Woltemade",
-      "pos": "F"
-     }
-    ],
-    "494": [
-     {
-      "n": "M. Okoye",
-      "pos": "G"
-     },
-     {
-      "n": "J. Abankwah",
-      "pos": "D"
-     },
-     {
-      "n": "C. Kabasele",
-      "pos": "D"
-     },
-     {
-      "n": "O. Solet",
-      "pos": "D"
-     },
-     {
-      "n": "M. Vojvoda",
-      "pos": "M"
-     },
-     {
-      "n": "S. Lovrić",
-      "pos": "M"
-     },
-     {
-      "n": "J. Karlström",
-      "pos": "M"
-     },
-     {
-      "n": "Oier Zarraga",
-      "pos": "M"
-     },
-     {
-      "n": "H. Kamara",
-      "pos": "M"
-     },
-     {
-      "n": "N. Zaniolo",
-      "pos": "F"
-     },
-     {
-      "n": "J. Ekkelenkamp",
-      "pos": "F"
-     }
-    ]
-   }
-  },
   "1570477": {
    "hora": "2026-12-06T18:15:12.628094+01:00",
    "xi": [
@@ -2261,13 +2116,13 @@
    }
   },
   "1635744": {
-   "hora": "2026-12-08T17:30:22.519832+01:00",
+   "hora": "2026-12-08T17:41:29.457483+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1635749": {
-   "hora": "2026-12-08T17:30:22.519832+01:00",
+   "hora": "2026-12-08T17:41:29.457483+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
