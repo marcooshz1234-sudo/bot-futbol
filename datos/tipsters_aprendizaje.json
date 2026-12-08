@@ -10,7 +10,7 @@
    "prob_cuota": 0.311
   },
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 29,
+   "n": 30,
    "verdes": 17,
    "rojos": 4,
    "nulos": 0,
@@ -19,7 +19,7 @@
    "prob_cuota": 13.314
   },
   "Tipster Pérez": {
-   "n": 25,
+   "n": 26,
    "verdes": 9,
    "rojos": 5,
    "nulos": 0,
@@ -36,6 +36,24 @@
    "resueltos_con_cuota": 15,
    "prob_cuota": 11.604
   },
+  "MERIDIANPICKS 🌐": {
+   "n": 21,
+   "verdes": 7,
+   "rojos": 11,
+   "nulos": 0,
+   "unidades": -2.44,
+   "resueltos_con_cuota": 14,
+   "prob_cuota": 6.497
+  },
+  "OC TIPSTER": {
+   "n": 21,
+   "verdes": 3,
+   "rojos": 2,
+   "nulos": 0,
+   "unidades": 6.85,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 1.904
+  },
   "Lafiebredelpick": {
    "n": 20,
    "verdes": 10,
@@ -45,15 +63,6 @@
    "resueltos_con_cuota": 3,
    "prob_cuota": 2.453
   },
-  "OC TIPSTER": {
-   "n": 20,
-   "verdes": 3,
-   "rojos": 2,
-   "nulos": 0,
-   "unidades": 6.85,
-   "resueltos_con_cuota": 5,
-   "prob_cuota": 1.904
-  },
   "TipsAnalistas": {
    "n": 19,
    "verdes": 11,
@@ -62,15 +71,6 @@
    "unidades": 0.2,
    "resueltos_con_cuota": 12,
    "prob_cuota": 6.961
-  },
-  "MERIDIANPICKS 🌐": {
-   "n": 19,
-   "verdes": 7,
-   "rojos": 11,
-   "nulos": 0,
-   "unidades": -2.44,
-   "resueltos_con_cuota": 14,
-   "prob_cuota": 6.497
   },
   "TipsPro🤙": {
    "n": 18,
@@ -247,7 +247,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 51,
+   "n": 52,
    "verdes": 33,
    "rojos": 13,
    "nulos": 0,
@@ -274,7 +274,7 @@
    "prob_cuota": 9.983
   },
   "Double Chance Home/Draw": {
-   "n": 13,
+   "n": 14,
    "verdes": 10,
    "rojos": 3,
    "nulos": 0,
@@ -1404,11 +1404,32 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Away Team Goals Over 0.5": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Más de 2.5 goles + Ambos marcan": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Barcelona o empate + Ambos marcan + Barcelona más de 3 córners + Gordon 1+ remates a puerta + Fermín López 2+ remates + Adeyemi 2+ remates + Ndiaye 2+ remates + Elliot Anderson 1+ remates": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "equipo": {
   "—": {
-   "n": 226,
+   "n": 229,
    "verdes": 54,
    "rojos": 26,
    "nulos": 0,
@@ -1434,6 +1455,15 @@
    "resueltos_con_cuota": 4,
    "prob_cuota": 2.772
   },
+  "Bayern München": {
+   "n": 7,
+   "verdes": 2,
+   "rojos": 4,
+   "nulos": 0,
+   "unidades": -0.7,
+   "resueltos_con_cuota": 4,
+   "prob_cuota": 2.11
+  },
   "Barcelona": {
    "n": 7,
    "verdes": 5,
@@ -1442,15 +1472,6 @@
    "unidades": 2.91,
    "resueltos_con_cuota": 5,
    "prob_cuota": 3.276
-  },
-  "Bayern München": {
-   "n": 6,
-   "verdes": 2,
-   "rojos": 4,
-   "nulos": 0,
-   "unidades": -0.7,
-   "resueltos_con_cuota": 4,
-   "prob_cuota": 2.11
   },
   "Real Betis": {
    "n": 4,
@@ -2016,11 +2037,18 @@
    "unidades": -1.0,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.476
+  },
+  "Manchester United": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 204,
+   "n": 207,
    "verdes": 86,
    "rojos": 34,
    "nulos": 0,
@@ -2029,7 +2057,7 @@
    "prob_cuota": 55.737
   },
   "goles": {
-   "n": 82,
+   "n": 84,
    "verdes": 22,
    "rojos": 14,
    "nulos": 0,
@@ -2038,7 +2066,7 @@
    "prob_cuota": 25.33
   },
   "casa/fuera": {
-   "n": 77,
+   "n": 78,
    "verdes": 20,
    "rojos": 13,
    "nulos": 0,
@@ -2056,7 +2084,7 @@
    "prob_cuota": 11.774
   },
   "racha": {
-   "n": 28,
+   "n": 29,
    "verdes": 6,
    "rojos": 7,
    "nulos": 0,
@@ -2094,7 +2122,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 118,
+   "n": 120,
    "verdes": 44,
    "rojos": 24,
    "nulos": 0,
@@ -2103,7 +2131,7 @@
    "prob_cuota": 42.868
   },
   ">2,20": {
-   "n": 82,
+   "n": 83,
    "verdes": 8,
    "rojos": 8,
    "nulos": 0,
@@ -2121,7 +2149,7 @@
    "prob_cuota": 33.702
   },
   "1,80-2,20": {
-   "n": 44,
+   "n": 46,
    "verdes": 19,
    "rojos": 11,
    "nulos": 0,
@@ -2174,6 +2202,15 @@
    "resueltos_con_cuota": 22,
    "prob_cuota": 14.02
   },
+  "UEFA Champions League": {
+   "n": 29,
+   "verdes": 7,
+   "rojos": 4,
+   "nulos": 0,
+   "unidades": -0.97,
+   "resueltos_con_cuota": 11,
+   "prob_cuota": 7.233
+  },
   "Premier League": {
    "n": 27,
    "verdes": 4,
@@ -2191,15 +2228,6 @@
    "unidades": -1.34,
    "resueltos_con_cuota": 5,
    "prob_cuota": 2.205
-  },
-  "UEFA Champions League": {
-   "n": 24,
-   "verdes": 7,
-   "rojos": 4,
-   "nulos": 0,
-   "unidades": -0.97,
-   "resueltos_con_cuota": 11,
-   "prob_cuota": 7.233
   },
   "Bundesliga": {
    "n": 19,
@@ -2292,7 +2320,7 @@
  },
  "lado": {
   "partido": {
-   "n": 206,
+   "n": 209,
    "verdes": 42,
    "rojos": 20,
    "nulos": 0,
@@ -2301,7 +2329,7 @@
    "prob_cuota": 34.24
   },
   "local": {
-   "n": 81,
+   "n": 83,
    "verdes": 48,
    "rojos": 24,
    "nulos": 0,
@@ -2321,7 +2349,7 @@
  },
  "por_que": {
   "—": {
-   "n": 262,
+   "n": 267,
    "verdes": 76,
    "rojos": 47,
    "nulos": 0,
@@ -2395,7 +2423,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 329,
+   "n": 333,
    "verdes": 116,
    "rojos": 56,
    "nulos": 0,
@@ -2413,7 +2441,7 @@
    "prob_cuota": 4.533
   },
   "con valor": {
-   "n": 5,
+   "n": 6,
    "verdes": 4,
    "rojos": 1,
    "nulos": 0,

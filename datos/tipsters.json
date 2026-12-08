@@ -9129,7 +9129,12 @@
    "El Villarreal deja la portería a cero pocas veces, solo en torno a un 30%",
    "Con el Villarreal volcado, el Sabah tendrá espacios para alguna contra clara"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1635749,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "prob_cuota": 0.602
+  }
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -9148,7 +9153,12 @@
    "El Feyenoord también suele marcar fuera, así que ambos tienen gol",
    "Partido abierto entre dos equipos que conceden con facilidad"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1635744,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "prob_cuota": 0.667
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -9168,6 +9178,53 @@
    "Las dos defensas conceden ocasiones, así que el gol de ambos encaja",
    "Los rematadores elegidos vienen cumpliendo esas líneas en la mayoría de sus últimos partidos"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1635626,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "prob_cuota": 0.098
+  }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/201",
+  "dia": "2026-12-08",
+  "local": "Bayern München",
+  "visitante": "Slavia Praha",
+  "partido_id": 1635633,
+  "texto": "Gana el Bayern München",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.95,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 1.2,
+   "prob_cuota": 0.513
+  }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/203",
+  "dia": "2026-12-08",
+  "local": "Manchester United",
+  "visitante": "RB Leipzig",
+  "partido_id": 1635696,
+  "texto": "Manchester United o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.86,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 1.33,
+   "prob_cuota": 0.538,
+   "prob_pinnacle": 0.839,
+   "valor_pinnacle": 0.56
+  }
  }
 ]
