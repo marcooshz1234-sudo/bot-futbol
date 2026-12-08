@@ -6336,6 +6336,12 @@
     "facebook": "foto",
     "resultado": "verde",
     "verde_de": "2026-12-08-combi-partido-1635608",
-    "solo_redes": true
+    "solo_redes": true,
+    "redes": {
+      "threads": "17957529651290118",
+      "instagram": "18118738336864229",
+      "instagram_story": "18060545411579806",
+      "threads_enlace": "18144169828544793"
+    }
   }
 ]
