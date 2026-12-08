@@ -22110,6 +22110,12 @@
    },
    {
     "equipo": 209,
+    "jugador": "T. Delianidis",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 209,
     "jugador": "A. Hadj Moussa",
     "tipo": "Missing Fixture",
     "motivo": "Inactive"
@@ -22961,7 +22967,7 @@
    }
   ]
  },
- "ultima": "2026-12-08T06:55:39.471750+01:00",
+ "ultima": "2026-12-08T07:29:38.598030+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
