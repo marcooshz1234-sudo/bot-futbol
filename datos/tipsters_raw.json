@@ -12023,14 +12023,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16775",
-   "fecha": "2026-12-01T22:40",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-01T22:50",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16775.jpg"
-  },
-  {
    "id": "-1001393609245/16776",
    "fecha": "2026-12-02T01:06",
    "texto": "",
@@ -13509,6 +13501,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-08T23:36"
+  },
+  {
+   "id": "-1001393609245/16985",
+   "fecha": "2026-12-09T00:12",
+   "texto": "ÚLTIMOS MINUTOS PARA ENTRAR 🔒",
+   "foto": false,
+   "visto": "2026-12-09T00:13"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -17988,13 +17987,6 @@
  ],
  "ENZO TIPSTER🇦🇷": [
   {
-   "id": "-1002819019921/6938",
-   "fecha": "2026-11-29T15:46",
-   "texto": "💔💔💔💔💔",
-   "foto": false,
-   "visto": "2026-11-29T15:46"
-  },
-  {
    "id": "-1002819019921/6939",
    "fecha": "2026-11-29T15:46",
    "texto": "",
@@ -19472,6 +19464,14 @@
    "texto": "🏀NBA | 🏀Atlanta Hawks vs Boston Celtics🏀\n\n\n➡️ Total +212.5 PUNTOS\n\n📊 CUOTA 1.59- STAKE 1\n\n🫡Apuesta Realizada en Melbet . ⚽️Haz click en este enlace para registrarte y conseguir un bono.\n\n📊COD PROMOCIONAL: TIPSTER2026",
    "foto": false,
    "visto": "2026-12-08T23:04"
+  },
+  {
+   "id": "-1002819019921/7146",
+   "fecha": "2026-12-09T00:07",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-09T00:13",
+   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7146.jpg"
   }
  ],
  "Rayan Stakes Daily": [
@@ -21145,6 +21145,13 @@
    "foto": true,
    "visto": "2026-12-08T14:34",
    "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__205.jpg"
+  },
+  {
+   "id": "-1003548284566/207",
+   "fecha": "2026-12-09T00:03",
+   "texto": "GENTE DÍA DURO DE CHAMPIONS… 🫠🫠",
+   "foto": false,
+   "visto": "2026-12-09T00:13"
   }
  ],
  "OC TIPSTER": [
