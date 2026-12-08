@@ -9111,5 +9111,63 @@
    "cuota_bet365": 1.18,
    "prob_cuota": 0.526
   }
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/47910",
+  "dia": "2026-12-08",
+  "hora": "18:45",
+  "local": "Villarreal",
+  "visitante": "Sabah",
+  "texto": "Sabah marca al menos un gol",
+  "mercado": "Away Team Goals",
+  "opcion": "Over 0.5",
+  "cuota": 1.66,
+  "stake": 3,
+  "argumento": [
+   "El Sabah ha visto puerta en casi todos sus partidos de la temporada",
+   "El Villarreal deja la portería a cero pocas veces, solo en torno a un 30%",
+   "Con el Villarreal volcado, el Sabah tendrá espacios para alguna contra clara"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/101939",
+  "dia": "2026-12-08",
+  "hora": "18:45",
+  "local": "Viking",
+  "visitante": "Feyenoord",
+  "texto": "Crear apuesta: más de 2.5 goles y ambos marcan",
+  "mercado": "Crear apuesta",
+  "opcion": "Más de 2.5 goles + Ambos marcan",
+  "cuota": 1.5,
+  "stake": 3,
+  "argumento": [
+   "El Viking promedia más de tres goles por partido",
+   "El Feyenoord también suele marcar fuera, así que ambos tienen gol",
+   "Partido abierto entre dos equipos que conceden con facilidad"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "-1002538677212/5364",
+  "dia": "2026-12-08",
+  "hora": "21:00",
+  "local": "Barcelona",
+  "visitante": "Manchester City",
+  "texto": "Crear apuesta: Barça o empate, ambos marcan, Barça +3 córners, Gordon 1+ a puerta, Fermín 2+ remates, Adeyemi 2+ remates, Ndiaye 2+ remates, Anderson 1+ remate",
+  "mercado": "Crear apuesta",
+  "opcion": "Barcelona o empate + Ambos marcan + Barcelona más de 3 córners + Gordon 1+ remates a puerta + Fermín López 2+ remates + Adeyemi 2+ remates + Ndiaye 2+ remates + Elliot Anderson 1+ remates",
+  "cuota": 10.25,
+  "stake": null,
+  "combinada": true,
+  "argumento": [
+   "El Barça llega en racha de victorias y en casa es muy fiable, mientras el City gana poco últimamente",
+   "Las dos defensas conceden ocasiones, así que el gol de ambos encaja",
+   "Los rematadores elegidos vienen cumpliendo esas líneas en la mayoría de sus últimos partidos"
+  ],
+  "argumento_propio": true
  }
 ]

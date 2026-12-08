@@ -6006,5 +6006,35 @@
       "edad_h": 0.0,
       "texto": "Gana el Manchester United"
     }
+  },
+  {
+    "id": "2026-12-08-pick-tip-1",
+    "fecha": "2026-12-08T13:42",
+    "texto": "Pick que no podía faltar hoy ⚽\n📋 Números en la mano antes de meterla\n\n🍀 Sabah marca al menos un gol @1,66\n\n⚽ Villarreal – Sabah · hoy 18:45\n\n👨‍💻 El Sabah ha visto puerta en casi todos sus partidos de la temporada\n👨‍💻 El Villarreal deja la portería a cero pocas veces, solo en torno a un 30%\n👨‍💻 Con el Villarreal volcado, el Sabah tendrá espacios para alguna contra clara\n\n🧠 Stake 3/10",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-08-pick-tip-2",
+    "fecha": "2026-12-08T13:42",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n🧠 Esta va con cabeza: analizada\n\n🍀 Crear apuesta: más de 2,5 goles y ambos marcan @1,50\n\n⚽ Viking – Feyenoord · hoy 18:45\n\n👨‍💻 El Viking promedia más de tres goles por partido\n👨‍💻 El Feyenoord también suele marcar fuera, así que ambos tienen gol\n👨‍💻 Partido abierto entre dos equipos que conceden con facilidad\n\n🧠 Stake 3/10",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   }
 ]
