@@ -25912,22 +25912,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/2537",
-   "fecha": "2026-12-06T06:27",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kVGDj",
-   "foto": true,
-   "visto": "2026-12-06T06:31",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2537.jpg"
-  },
-  {
-   "id": "-1004443249454/2536",
-   "fecha": "2026-12-06T06:27",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-06T06:31",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2536.jpg"
-  },
-  {
    "id": "-1004443249454/2539",
    "fecha": "2026-12-06T06:28",
    "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kVGYJ",
@@ -27498,24 +27482,25 @@
    "foto": true,
    "visto": "2026-12-08T16:26",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2740.jpg"
+  },
+  {
+   "id": "-1004443249454/2742",
+   "fecha": "2026-12-08T16:39",
+   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kcFn7",
+   "foto": true,
+   "visto": "2026-12-08T16:47",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2742.jpg"
+  },
+  {
+   "id": "-1004443249454/2741",
+   "fecha": "2026-12-08T16:39",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T16:47",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2741.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
-  {
-   "id": "-1002685171001/11265",
-   "fecha": "2026-11-30T17:03",
-   "texto": "VAMOS AL LÍO FAMILIA🔥⬇️",
-   "foto": false,
-   "visto": "2026-11-30T17:06"
-  },
-  {
-   "id": "-1002685171001/11266",
-   "fecha": "2026-11-30T17:46",
-   "texto": "➡️ATALANTA GANARÁ CUALQUIER MITAD\n\n➡️CHARLES DE KETELAERE 2+REMATES\n\n📊CUOTA 2.00\n\n*🔞 JUEGO RESPONSABLE*",
-   "foto": true,
-   "visto": "2026-11-30T17:52",
-   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11266.jpg"
-  },
   {
    "id": "-1002685171001/11267",
    "fecha": "2026-11-30T17:53",
@@ -28979,6 +28964,20 @@
    "texto": "DESDE QUE LES VEA ACTIVOS EMPEZAMOS CON EL DIA🔥💪🏽",
    "foto": false,
    "visto": "2026-12-08T15:50"
+  },
+  {
+   "id": "-1002685171001/11475",
+   "fecha": "2026-12-08T16:44",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-08T16:47"
+  },
+  {
+   "id": "-1002685171001/11476",
+   "fecha": "2026-12-08T16:45",
+   "texto": "⬆️AGRADECERÍA QUE VOTARAN TODOS⬆️",
+   "foto": false,
+   "visto": "2026-12-08T16:47"
   }
  ]
 }
