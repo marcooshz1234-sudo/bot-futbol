@@ -25990,46 +25990,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/2544",
-   "fecha": "2026-12-06T08:31",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-06T08:34",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2544.jpg"
-  },
-  {
-   "id": "-1004443249454/2547",
-   "fecha": "2026-12-06T09:08",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kVMZy",
-   "foto": true,
-   "visto": "2026-12-06T09:08",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2547.jpg"
-  },
-  {
-   "id": "-1004443249454/2546",
-   "fecha": "2026-12-06T09:08",
-   "texto": "Atajadas",
-   "foto": true,
-   "visto": "2026-12-06T09:08",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2546.jpg"
-  },
-  {
-   "id": "-1004443249454/2549",
-   "fecha": "2026-12-06T09:08",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kVMZk",
-   "foto": true,
-   "visto": "2026-12-06T09:21",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2549.jpg"
-  },
-  {
-   "id": "-1004443249454/2548",
-   "fecha": "2026-12-06T09:08",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-06T09:21",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2548.jpg"
-  },
-  {
    "id": "-1004443249454/2551",
    "fecha": "2026-12-06T09:09",
    "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kVMZ6",
@@ -27576,23 +27536,49 @@
    "foto": true,
    "visto": "2026-12-08T19:49",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2748.jpg"
+  },
+  {
+   "id": "-1004443249454/2751",
+   "fecha": "2026-12-08T20:08",
+   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kFQ2V",
+   "foto": true,
+   "visto": "2026-12-08T20:10",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2751.jpg"
+  },
+  {
+   "id": "-1004443249454/2750",
+   "fecha": "2026-12-08T20:08",
+   "texto": "Rearmando",
+   "foto": true,
+   "visto": "2026-12-08T20:10",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2750.jpg"
+  },
+  {
+   "id": "-1004443249454/2752",
+   "fecha": "2026-12-08T20:09",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T20:10",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2752.jpg"
+  },
+  {
+   "id": "-1004443249454/2754",
+   "fecha": "2026-12-08T20:10",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T20:10",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2754.jpg"
+  },
+  {
+   "id": "-1004443249454/2753",
+   "fecha": "2026-12-08T20:10",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T20:10",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2753.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
-  {
-   "id": "-1002685171001/11273",
-   "fecha": "2026-11-30T23:14",
-   "texto": "VAMOS CON LA NBA💪🏽\nTENEMOS 30% DE AUMENTO PARA LAKERS-HOUSTON\nCOMBINADA?🤔",
-   "foto": false,
-   "visto": "2026-11-30T23:27"
-  },
-  {
-   "id": "-1002685171001/11274",
-   "fecha": "2026-11-30T23:39",
-   "texto": "NOS FALLA EL ESPANYOL Y LAS FALTAS RECIBIDAS A SATRIANO, ESTUVIMOS CERCA SEÑORES!",
-   "foto": false,
-   "visto": "2026-11-30T23:39"
-  },
   {
    "id": "-1002685171001/11275",
    "fecha": "2026-12-01T00:30",
@@ -29056,6 +29042,22 @@
    "texto": "VAMOS AL LÍO SEÑORES⬇️",
    "foto": false,
    "visto": "2026-12-08T19:49"
+  },
+  {
+   "id": "-1002685171001/11485",
+   "fecha": "2026-12-08T20:08",
+   "texto": "➡️GALATASARAY VICTORIA SIN EMPATE\n\n📊CUOTA 1.90\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-08T20:10",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11485.jpg"
+  },
+  {
+   "id": "-1002685171001/11486",
+   "fecha": "2026-12-08T20:09",
+   "texto": "➡️PSG GANADOR DEL PARTIDO\n\n📊CUOTA 2.05\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-08T20:10",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11486.jpg"
   }
  ]
 }

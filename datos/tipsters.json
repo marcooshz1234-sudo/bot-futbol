@@ -9313,5 +9313,27 @@
    "cuota_bet365": 1.18,
    "prob_cuota": 0.617
   }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11485",
+  "dia": "2026-12-08",
+  "local": "AEK Athens FC",
+  "visitante": "Galatasaray",
+  "partido_id": 1635608,
+  "texto": "Gana el Galatasaray",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 1.9,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 2.9,
+   "prob_cuota": 0.526,
+   "prob_pinnacle": 0.329,
+   "valor_pinnacle": -0.375
+  }
  }
 ]

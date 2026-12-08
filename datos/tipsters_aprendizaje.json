@@ -124,6 +124,15 @@
    "resueltos_con_cuota": 5,
    "prob_cuota": 3.788
   },
+  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
+   "n": 9,
+   "verdes": 6,
+   "rojos": 2,
+   "nulos": 0,
+   "unidades": 2.96,
+   "resueltos_con_cuota": 8,
+   "prob_cuota": 4.473
+  },
   "TipsPro": {
    "n": 8,
    "verdes": 5,
@@ -141,15 +150,6 @@
    "unidades": -4.39,
    "resueltos_con_cuota": 6,
    "prob_cuota": 3.77
-  },
-  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
-   "n": 8,
-   "verdes": 6,
-   "rojos": 2,
-   "nulos": 0,
-   "unidades": 2.96,
-   "resueltos_con_cuota": 8,
-   "prob_cuota": 4.473
   },
   "MAX ANALISTA": {
    "n": 7,
@@ -265,7 +265,7 @@
    "prob_cuota": 13.399
   },
   "Match Winner Away": {
-   "n": 23,
+   "n": 24,
    "verdes": 14,
    "rojos": 9,
    "nulos": 0,
@@ -2051,11 +2051,18 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Galatasaray": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 209,
+   "n": 210,
    "verdes": 86,
    "rojos": 34,
    "nulos": 0,
@@ -2156,7 +2163,7 @@
    "prob_cuota": 33.702
   },
   "1,80-2,20": {
-   "n": 47,
+   "n": 48,
    "verdes": 19,
    "rojos": 11,
    "nulos": 0,
@@ -2201,7 +2208,7 @@
    "prob_cuota": 10.215
   },
   "UEFA Champions League": {
-   "n": 32,
+   "n": 33,
    "verdes": 7,
    "rojos": 4,
    "nulos": 0,
@@ -2345,7 +2352,7 @@
    "prob_cuota": 36.841
   },
   "visitante": {
-   "n": 54,
+   "n": 55,
    "verdes": 35,
    "rojos": 15,
    "nulos": 0,
@@ -2356,7 +2363,7 @@
  },
  "por_que": {
   "—": {
-   "n": 271,
+   "n": 272,
    "verdes": 76,
    "rojos": 47,
    "nulos": 0,
@@ -2439,7 +2446,7 @@
    "prob_cuota": 90.895
   },
   "sin valor": {
-   "n": 8,
+   "n": 9,
    "verdes": 5,
    "rojos": 2,
    "nulos": 0,
