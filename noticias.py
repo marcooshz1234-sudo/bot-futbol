@@ -238,6 +238,10 @@ def razones(fid, pick=None):
         # 23/11 (salió «El homenaje más sentido a Jesús de Miguel… sobre el césped del Bernabéu» como porqué del Madrid)
         if re.search(NO_RAZON, norm(n.get("titulo"))):
             continue
+        # 08/12 (salió «Cunha: las protestas de la afición del United son comunes en Brasil… (懂球帝)» como porqué
+        # del Man. United–Leipzig): fuera los periódicos que no escriben con nuestro alfabeto (chinos, árabes…)
+        if re.search(r"[^\x00-\u024F\u2000-\u206F\s]", f"{n.get('titulo') or ''}{n.get('fuente') or ''}"):
+            continue
         for t, peso in (("campo", 4), ("aplazado", 3), ("entrenador", 3), ("crisis", 4)):
             if t == "crisis" and nuestro and t in n.get("tipos", []) and norm(n.get("equipo")) == norm(nuestro):
                 break
