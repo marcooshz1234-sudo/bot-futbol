@@ -6636,5 +6636,14 @@
    "threads": "18099389012699640",
    "threads_enlace": "18133092706861124"
   }
+ },
+ "2026-12-08-ganadores-champions": {
+  "redes": {
+   "instagram_reel": null
+  },
+  "errores_redes": {
+   "threads": "400: An unknown error occurred",
+   "instagram": "contenedor ERROR: ERROR"
+  }
  }
 }
