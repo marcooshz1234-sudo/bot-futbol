@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-08",
- "generado": "2026-12-08T14:51+01:00",
+ "generado": "2026-12-08T15:22+01:00",
  "rango": [
   "2026-12-08",
   "2026-12-11"
@@ -690,17 +690,17 @@
      "hora": "2026-12-08T21:00"
     },
     {
-     "sel": "1635699|Shots.1x2|Home",
-     "texto": "Napoli remata más que el rival",
-     "cuota": 1.4,
-     "p": 0.807,
-     "dato": "22,2 remates de Napoli contra 14,8 del rival",
-     "nota": 0.8521018896870884,
+     "sel": "1635699|ShotOnTarget 1x2|Home",
+     "texto": "Napoli remata más a puerta",
+     "cuota": 1.44,
+     "p": 0.786,
+     "dato": "8,2 remates a puerta de Napoli contra 4,8 del rival",
+     "nota": 0.8400872516696898,
      "partido": "Napoli–Club Brugge KV",
      "hora": "2026-12-08T21:00"
     }
    ],
-   "cuota": 3.02
+   "cuota": 3.11
   },
   {
    "equipo": "Barcelona",
@@ -1774,19 +1774,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/228.png"
     },
     {
-     "sel": "1635699|Shots.1x2|Home",
-     "texto": "Napoli remata más que el rival",
-     "cuota": 1.4,
-     "p": 0.807,
-     "dato": "22,2 remates de Napoli contra 14,8 del rival",
-     "nota": 0.8521018896870884,
-     "partido": "Napoli–Club Brugge KV",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/569.png"
-    },
-    {
      "sel": "1635696|Player Fouls Committed|Willi Orban - 1",
      "texto": "Willi Orban: comete 1+ falta",
      "cuota": 1.57,
@@ -1817,6 +1804,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/85.png"
     },
     {
+     "sel": "1635699|Player Fouls Committed|Kevin De Bruyne - 1",
+     "texto": "Kevin De Bruyne: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
+     "nota": 0.9000000000000001,
+     "equipo": "Napoli",
+     "lado": "L",
+     "partido": "Napoli–Club Brugge KV",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/492.png",
+     "logo_v": "https://media.api-sports.io/football/teams/569.png"
+    },
+    {
      "sel": "1635626|Player Fouls Committed|Marc Guehi - 1",
      "texto": "Marc Guehi: comete 1+ falta",
      "cuota": 1.53,
@@ -1845,8 +1847,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/645.png"
     }
    ],
-   "cuota": 33.61,
-   "prob": 0.152,
+   "cuota": 36.01,
+   "prob": 0.15,
    "clave": "dia-2026-12-08-a",
    "titulo": "📅 La del martes · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -1911,12 +1913,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
-     "sel": "1635699|Player Fouls Committed|Kevin De Bruyne - 1",
-     "texto": "Kevin De Bruyne: comete 1+ falta",
-     "cuota": 1.5,
+     "sel": "1635699|Player Fouls Committed|Rafa Marin - 1",
+     "texto": "Rafa Marin: comete 1+ falta",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
-     "nota": 0.9000000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (0-1-1-3-1-1)",
+     "nota": 0.864,
      "equipo": "Napoli",
      "lado": "L",
      "partido": "Napoli–Club Brugge KV",
@@ -1982,7 +1984,7 @@
      "solo_todo": true
     }
    ],
-   "cuota": 34.57,
+   "cuota": 33.19,
    "prob": 0.071,
    "clave": "dia-2026-12-08-b",
    "titulo": "📅 La del martes · B",
@@ -2136,21 +2138,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1635749|Away Player Shots|Umarali Rakhmonaliev - 1",
-     "texto": "Umarali Rakhmonaliev: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,92 por 90' (3-1-1-4-0-2)",
-     "nota": 0.864,
-     "equipo": "Sabah FA",
-     "lado": "V",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/13976.png"
-    },
-    {
      "sel": "1635744|Both Teams Score|Yes",
      "texto": "Ambos marcan (Viking–Feyenoord)",
      "cuota": 1.33,
@@ -2165,6 +2152,20 @@
      "solo_todo": true
     },
     {
+     "sel": "1635749|Away Player Shots Total|Over 9.5",
+     "texto": "Sabah FA: más de 9,5 remates",
+     "cuota": 1.8,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (29-8-35-11-13-13-16-8)",
+     "nota": 0.7699999999999999,
+     "lado": "V",
+     "partido": "Villarreal–Sabah FA",
+     "hora": "2026-12-08T18:45",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/533.png",
+     "logo_v": "https://media.api-sports.io/football/teams/13976.png"
+    },
+    {
      "sel": "1635633|Home Team Total Cards|Over 0.5",
      "texto": "Bayern München ve más de 0,5 tarjetas",
      "cuota": 1.53,
@@ -2176,19 +2177,6 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/157.png",
      "logo_v": "https://media.api-sports.io/football/teams/560.png"
-    },
-    {
-     "sel": "1635699|Shots.1x2|Home",
-     "texto": "Napoli remata más que el rival",
-     "cuota": 1.4,
-     "p": 0.807,
-     "dato": "22,2 remates de Napoli contra 14,8 del rival",
-     "nota": 0.8521018896870884,
-     "partido": "Napoli–Club Brugge KV",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/569.png"
     },
     {
      "sel": "1635618|Away Player Shots|Ferran Torres - 3",
@@ -2221,12 +2209,27 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
-     "sel": "1635696|Player Fouls Committed|Willi Orban - 1",
-     "texto": "Willi Orban: comete 1+ falta",
-     "cuota": 1.57,
+     "sel": "1635699|Player Fouls Committed|Kevin De Bruyne - 1",
+     "texto": "Kevin De Bruyne: comete 1+ falta",
+     "cuota": 1.5,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (1-2-2-1-0-2)",
-     "nota": 0.9140000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
+     "nota": 0.9000000000000001,
+     "equipo": "Napoli",
+     "lado": "L",
+     "partido": "Napoli–Club Brugge KV",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/492.png",
+     "logo_v": "https://media.api-sports.io/football/teams/569.png"
+    },
+    {
+     "sel": "1635696|Away Player Shots|Ridle Baku - 1",
+     "texto": "Ridle Baku: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,43 por 90' (2-1-2-0-2-1)",
+     "nota": 0.84,
      "equipo": "RB Leipzig",
      "lado": "V",
      "partido": "Manchester United–RB Leipzig",
@@ -2263,8 +2266,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 40.15,
-   "prob": 0.089
+   "cuota": 47.95,
+   "prob": 0.077
   },
   {
    "clave": "todo-2026-12-08-3",
@@ -2272,6 +2275,21 @@
    "expl": "Una pata de cada partido del martes 8 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
+    {
+     "sel": "1635749|Player Fouls Committed|Tajon Buchanan - 1",
+     "texto": "Tajon Buchanan: comete 1+ falta",
+     "cuota": 1.62,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 2,05 por 90' (1-1-2-3)",
+     "nota": 1.0688,
+     "equipo": "Villarreal",
+     "lado": "L",
+     "partido": "Villarreal–Sabah FA",
+     "hora": "2026-12-08T18:45",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/533.png",
+     "logo_v": "https://media.api-sports.io/football/teams/13976.png"
+    },
     {
      "sel": "1635744|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte",
@@ -2284,20 +2302,6 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/759.png",
      "logo_v": "https://media.api-sports.io/football/teams/209.png"
-    },
-    {
-     "sel": "1635749|Away Player Shots Total|Over 9.5",
-     "texto": "Sabah FA: más de 9,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (29-8-35-11-13-13-16-8)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Villarreal–Sabah FA",
-     "hora": "2026-12-08T18:45",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/13976.png"
     },
     {
      "sel": "1635633|Away Player Shots Total|Over 8.5",
@@ -2342,12 +2346,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
-     "sel": "1635699|Player Fouls Committed|Kevin De Bruyne - 1",
-     "texto": "Kevin De Bruyne: comete 1+ falta",
-     "cuota": 1.5,
+     "sel": "1635699|Player Fouls Committed|Rafa Marin - 1",
+     "texto": "Rafa Marin: comete 1+ falta",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
-     "nota": 0.9000000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (0-1-1-3-1-1)",
+     "nota": 0.864,
      "equipo": "Napoli",
      "lado": "L",
      "partido": "Napoli–Club Brugge KV",
@@ -2357,12 +2361,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/569.png"
     },
     {
-     "sel": "1635696|Away Player Shots|Ridle Baku - 1",
-     "texto": "Ridle Baku: 1+ remate",
-     "cuota": 1.4,
+     "sel": "1635696|Away Player Shots|Willi Orban - 1",
+     "texto": "Willi Orban: 1+ remate",
+     "cuota": 1.67,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,43 por 90' (2-1-2-0-2-1)",
-     "nota": 0.84,
+     "dato": "cumple 5/6 siendo titular · 1,18 por 90' (1-2-0-2-1-1)",
+     "nota": 0.934,
      "equipo": "RB Leipzig",
      "lado": "V",
      "partido": "Manchester United–RB Leipzig",
@@ -2401,8 +2405,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 57.2,
-   "prob": 0.097
+   "cuota": 58.96,
+   "prob": 0.122
   },
   {
    "clave": "todo-2026-12-09",
