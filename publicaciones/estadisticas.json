@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 15:19",
+ "actualizado": "2026-12-08 15:29",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 571,
-   "hoy": 0,
+   "seguidores": 572,
+   "hoy": 1,
    "serie": [
     571,
     575,
@@ -50,17 +50,17 @@
     570,
     573,
     571,
-    571
+    572
    ]
   }
  },
- "total": 5089,
- "total_hoy": 3,
+ "total": 5090,
+ "total_hoy": 4,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "16:30",
+  "hora": "15:30",
   "dia": "2026-12-08",
-  "titulo": "Este lo tenemos claro"
+  "titulo": "Combi por 25,51"
  },
  "ayer": {
   "aciertos": 1,
@@ -350,7 +350,7 @@
    "instagram": 59,
    "threads": 4458,
    "facebook": 1,
-   "telegram": 571
+   "telegram": 572
   }
  },
  "tipos_instagram": {

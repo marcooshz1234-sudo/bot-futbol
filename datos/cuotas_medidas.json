@@ -9409,5 +9409,191 @@
     0.97
    ]
   ]
+ },
+ {
+  "id": "2026-12-08-loca-th-1630-duelo",
+  "fecha": "2026-12-08T16:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1635626|Home Player Shots|Anthony Gordon - 3",
+   "1635626|Away Player Shots|Erling Haaland - 3"
+  ],
+  "cuotas": [
+   1.73,
+   1.5
+  ],
+  "real": 2.64,
+  "multiplicando": 2.595,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-08-loca-th-1700-escudos",
+  "fecha": "2026-12-08T17:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1635626|Total - Home|Over 1.5",
+   "1635626|Goals Over/Under - Second Half|Over 1.5",
+   "1635626|Away Player Shots|Erling Haaland - 3",
+   "1635626|Away Player Shots|Enzo Fernandez - 2",
+   "1635626|Home Player Shots|Anthony Gordon - 3",
+   "1635626|Anytime Goal Scorer|Erling Haaland"
+  ],
+  "cuotas": [
+   1.44,
+   1.44,
+   1.5,
+   1.67,
+   1.73,
+   1.8
+  ],
+  "real": 7.81,
+  "multiplicando": 16.175,
+  "aj": 0.8097081416855095,
+  "parejas": [
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ],
+   [
+    "goleador+goles/partido",
+    0.88
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goleador+goles/partido",
+    0.88
+   ],
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-08-loca-th-1830-escudos",
+  "fecha": "2026-12-08T18:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1635626|Total - Home|Over 1.5",
+   "1635626|Goals Over/Under - Second Half|Over 1.5",
+   "1635626|Away Player Shots|Erling Haaland - 3",
+   "1635626|Away Player Shots|Enzo Fernandez - 2",
+   "1635626|Home Player Shots|Anthony Gordon - 3",
+   "1635626|Anytime Goal Scorer|Erling Haaland"
+  ],
+  "cuotas": [
+   1.44,
+   1.5,
+   1.5,
+   1.67,
+   1.73,
+   1.8
+  ],
+  "real": 8.13,
+  "multiplicando": 16.849,
+  "aj": 0.8097081416855095,
+  "parejas": [
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ],
+   [
+    "goleador+goles/partido",
+    0.88
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goleador+goles/partido",
+    0.88
+   ],
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ]
+  ]
  }
 ]
