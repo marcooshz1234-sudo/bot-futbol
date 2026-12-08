@@ -131,7 +131,8 @@
   "prohibido-2026-12-08-pick-seguro-4": "2026-12-08T02:27",
   "cuotamov-2026-12-08-loca-th-1430-tiros-1635699|Away Player Shots|Carlos Forbs - 2": "2026-12-08T02:27",
   "prohibido-2026-12-08-pick-seguro-6": "2026-12-08T02:27",
-  "repe-2026-12-08-1635615|Away Player Shots|Luis Suarez - 3": "2026-12-08T10:12"
+  "repe-2026-12-08-1635615|Away Player Shots|Luis Suarez - 3": "2026-12-08T10:12",
+  "prensa-1635696-1ab5802d": "2026-12-08T10:23"
  },
  "abiertos": [
   {
@@ -151,12 +152,12 @@
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under|Over 3.5): Este lo tenemos claro 🔥"
   },
   {
-   "clave": "repe-2026-12-08-1635696|Double Chance|Draw/Away",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-0500-tapados, loca-th-1030-x100)"
-  },
-  {
    "clave": "repe-2026-12-08-1635699|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-0030-x100, estrella-1635699)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635696|Double Chance|Draw/Away",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-0500-tapados, loca-th-1030-x100)"
   },
   {
    "clave": "repe-2026-12-08-1635608|To Win Either Half|Away",
@@ -167,15 +168,15 @@
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, combi-tres, estrella-1635615)"
   },
   {
-   "clave": "repe-2026-12-08-1635744|Corners Over Under|Over 9.5",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners)"
-  },
-  {
    "clave": "repe-2026-12-08-1635626|Corners Over Under|Over 9.5",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners)"
   },
   {
    "clave": "repe-2026-12-08-1635633|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635744|Corners Over Under|Over 9.5",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners)"
   },
   {
@@ -187,24 +188,24 @@
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, combi-partido-1635749)"
   },
   {
-   "clave": "repe-2026-12-08-1635696|To Win Either Half|Away",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0600-x500, loca-th-0800-reto)"
-  },
-  {
    "clave": "repe-2026-12-08-1635749|Total - Away|Over 0.5",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-1130-x50, combi-partido-1635749)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635696|To Win Either Half|Away",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0600-x500, loca-th-0800-reto)"
   },
   {
    "clave": "repe-2026-12-08-1635699|Double Chance|Draw/Away",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-0800-reto, loca-th-1300-x1000)"
   },
   {
-   "clave": "repe-2026-12-08-1635626|To Score In Both Halves By Teams|Home",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0800-reto, loca-th-1300-x1000)"
-  },
-  {
    "clave": "repe-2026-12-08-1635749|Results/Both Teams Score|Home/Yes",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1030-x100, loca-th-1230-x500)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635626|To Score In Both Halves By Teams|Home",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0800-reto, loca-th-1300-x1000)"
   },
   {
    "clave": "repe-2026-12-08-1635699|Away Player Shots|Carlos Forbs - 2",
@@ -215,12 +216,12 @@
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-1030-x100, loca-th-1230-x500, loca-th-1430-tiros)"
   },
   {
-   "clave": "prensa-1635699-ARabiot",
-   "t": "📰 Napoli–Club Brugge KV: «Rabiot sufre lesión en el muslo izquierdo y estará fuera varias semanas con el Milan» (懂球帝) · tenemos 7 post(s) de este partido: loca-th-1030-x100, lista-europa-1, loca-th-1230-x500, loca-th-1300-x1000, loca-th-1430-tiros, lista-europa-2, estrella-1635699"
+   "clave": "prensa-1635696-1ab5802d",
+   "t": "📰 Manchester United–RB Leipzig: «Pochettino critica a la Premier League por la lesión de Leny Yoro en Manchester United» (懂球帝) · tenemos 6 post(s) de este partido: loca-th-1030-x100, loca-th-1130-x50, lista-europa-1, loca-th-1230-x500, pick-seguro-4, lista-europa-2"
   },
   {
-   "clave": "prensa-1635618-LamineYamal",
-   "t": "📰 Aston Villa–Paris Saint Germain: «Ni el Balón de Oro se salva: la ola de lesiones que golpea a Harry Kane, Lamine Yamal y el fútbol europeo | El» (El Colombiano) · tenemos 3 post(s) de este partido: loca-th-1130-x50, loca-th-1230-x500, loca-th-1300-x1000"
+   "clave": "prensa-1635699-ARabiot",
+   "t": "📰 Napoli–Club Brugge KV: «Rabiot sufre lesión en el muslo izquierdo y estará fuera varias semanas con el Milan» (懂球帝) · tenemos 7 post(s) de este partido: loca-th-1030-x100, lista-europa-1, loca-th-1230-x500, loca-th-1300-x1000, loca-th-1430-tiros, lista-europa-2, estrella-1635699"
   },
   {
    "clave": "regla-escudos-2026-12-08-combi-partido-1635749",
@@ -231,8 +232,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-08T10:12",
+ "revisado": "2026-12-08T10:23",
  "historial": [
+  {
+   "hora": "2026-12-08T10:23",
+   "t": "📰 Manchester United–RB Leipzig: «Pochettino critica a la Premier League por la lesión de Leny Yoro en Manchester United» (懂球帝) · tenemos 6 post(s) de este partido: loca-th-1030-x100, loca-th-1130-x50, lista-europa-1, loca-th-1230-x500, pick-seguro-4, lista-europa-2",
+   "k": "prensa-1635696-1ab5802d"
+  },
   {
    "hora": "2026-12-08T10:12",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, combi-tres, estrella-1635615)",
@@ -527,11 +533,6 @@
    "hora": "2026-12-07T03:13",
    "t": "📰 Fiorentina–Cagliari: «Pedri y Joao Cancelo también caen lesionados en el Barça: tiempo de baja de los dos futbolistas» (El Desmarque) · tenemos 6 post(s) de este partido: pick-extra-fiorentina, combi-multi, loca-th-1000-x50, loca-th-1400-reto, loca-th-1900-x50, loca-th-2000-tapados",
    "k": "prensa-1550219-Pedri"
-  },
-  {
-   "hora": "2026-12-07T03:13",
-   "t": "📰 Venezia–Sassuolo: «Pedri y Joao Cancelo también caen lesionados en el Barça: tiempo de baja de los dos futbolistas» (El Desmarque) · tenemos 5 post(s) de este partido: combi-multi, combi-loca, loca-th-0900-x100, loca-th-1000-x50, loca-th-1800-x100",
-   "k": "prensa-1550226-Pedri"
   }
  ]
 }
