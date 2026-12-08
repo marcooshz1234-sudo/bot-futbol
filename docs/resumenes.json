@@ -1,60 +1,4 @@
 {
-  "2026-11-09": {
-    "dia": "2026-11-09",
-    "total": 6,
-    "cuentas": {
-      "verde": 1,
-      "rojo": 5,
-      "pendiente": 0,
-      "sin_datos": 0,
-      "no_jugo": 0,
-      "sin_resolver": 0
-    },
-    "combis": [
-      {
-        "id": "2026-11-09-escalera",
-        "titulo": "🪜 RETO ESCALERA · DÍA 2/7 · x1,73 🍀",
-        "estado": "rojo",
-        "cuota": 1.73
-      },
-      {
-        "id": "2026-11-09-combi-tres",
-        "titulo": "🔥⚽ COMBILOCAS — ¡COMBI DEL LUNES x2,73! 🍀",
-        "estado": "rojo",
-        "cuota": 2.73
-      },
-      {
-        "id": "2026-11-09-combi-loca",
-        "titulo": "🤪🔥 COMBILOCAS — ¡LA LOCA DEL LUNES x6,58! 🤪",
-        "estado": "rojo",
-        "cuota": 6.58
-      },
-      {
-        "id": "2026-11-09-combi-partido-1565299",
-        "titulo": "✅ COMBI LOCAS | LIGA I",
-        "estado": "verde",
-        "cuota": 3.79
-      },
-      {
-        "id": "2026-11-09-combi-partido-1570013",
-        "titulo": "✅ COMBI LOCAS | SEGUNDA",
-        "estado": "rojo",
-        "cuota": 4.12
-      },
-      {
-        "id": "2026-11-09-combi-partido-1570011",
-        "titulo": "✅ COMBI LOCAS | SEGUNDA",
-        "estado": "rojo",
-        "cuota": 3.83
-      }
-    ],
-    "picks": {
-      "verde": 10,
-      "rojo": 6,
-      "total": 16
-    },
-    "texto": "📊 BALANCE DEL LUNES: 1 DE 6 EN VERDE 📊\n\n❌ 🪜 RETO ESCALERA · DÍA 2/7 · x1,73 🍀 · 1,73\n❌ 🔥⚽ COMBILOCAS — ¡COMBI DEL LUNES x2,73! 🍀 · 2,73\n❌ 🤪🔥 COMBILOCAS — ¡LA LOCA DEL LUNES x6,58! 🤪 · 6,58\n✅ ✅ COMBI LOCAS | LIGA I · 3,79\n❌ ✅ COMBI LOCAS | SEGUNDA · 4,12\n❌ ✅ COMBI LOCAS | SEGUNDA · 3,83\n\n✅ 1 acertadas · ❌ 5 falladas · ⏳ 0 sin resolver"
-  },
   "2026-11-10": {
     "dia": "2026-11-10",
     "total": 6,
@@ -4936,5 +4880,31 @@
       "total": 76
     },
     "texto": "📊 BALANCE DEL MARTES: 1 DE 26 EN VERDE 📊\n\n❌ 🤑💸 COMBI POR 27,75 🤑💸 · 27,75\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚔️ EL DUELO DE TIROS ⚔️ · 2,70\n❌ 🃏 LA DE LOS TAPADOS 🃏 · 9,83\n❌ 🧨 LA LOCURA DE x60,26 🧨 · 60,26\n❌ 💶 RETO: DE 1€ A 435€ 💶\n❌ 🏆 MARTES | CHAMPIONS LEAGUE - GANADORES ⚽\n❌ 🎯 COMBI DE TIROS · BARCELONA vs MANCHESTER CITY 🎯 · 5,09\n❌ 🥊 EL DUELO DE TIROS 🥊 · 3,71\n❌ 🤑 COMBI POR 37,18 🤑 · 37,18\n❌ 🤑 COMBI x47,87 🤑 · 47,87\n❌ 🪜 Reto escalera · Día 3/7\n❌ 🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (1/2)\n❌ 🧨 LA LOCURA DE x295 🧨\n❌ 🎰 LA MILLONARIA x471 🎰\n❌ Más de 1,5 goles en la 2ª parte · 1,50\n❌ Vamos con la combi del martes familia 🔥\n❌ 🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (2/2)\n❌ 🎰 COMBI POR 25,51 🎰 · 25,51\n⏳ Más de 3,5 goles en Barcelona–Manchester City · 1,80 · pendiente\n❌ ⚡ COMBI BARCELONA – MANCHESTER CITY ⚡ · 7,81\n❌ 💰🚀 LA DE x45,61 💰🚀 · 45,61\n❌ 🤑💸 COMBI x112 🤑💸\n❌ Otro de Champions, familia 👇 · 1,44\n❌ 🎯 COMBI DE TIROS DE CHAMPIONS 🎯 · 2,14\n✅ Combi de 5 picks\n⏳ Hoy hay partidazo: AS Roma 🆚 Sporting CP ⭐⭐ · pendiente\n❌ Hoy hay partidazo: Napoli 🆚 Club Brugge KV ⭐⭐\n⏳ 🚩 CÓRNERS DE MAÑANA 🚩 · pendiente\n\n✅ 1 acertadas · ❌ 25 falladas · ⏳ 3 sin resolver"
+  },
+  "2026-12-09": {
+    "dia": "2026-12-09",
+    "total": 1,
+    "cuentas": {
+      "verde": 0,
+      "rojo": 0,
+      "pendiente": 1,
+      "sin_datos": 0,
+      "no_jugo": 0,
+      "sin_resolver": 1
+    },
+    "combis": [
+      {
+        "id": "2026-12-09-loca-th-0030-x100",
+        "titulo": "🎰 LA CENTENARIA x55,70 🎰",
+        "estado": "pendiente",
+        "cuota": 55.7
+      }
+    ],
+    "picks": {
+      "verde": 0,
+      "rojo": 0,
+      "total": 7
+    },
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x55,70 🎰 · 55,70 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
   }
 }

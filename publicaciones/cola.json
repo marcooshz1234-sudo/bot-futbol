@@ -6360,6 +6360,13 @@
     "facebook": "texto",
     "nota": "09/12 00:05 Marcos: «ponlo» (tras el 0 de 5 de Champions; sustituye al «Hoy no ha podido ser» del bot)",
     "enviado": "2026-12-09T00:07",
-    "mensaje_id": 798
+    "mensaje_id": 798,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
