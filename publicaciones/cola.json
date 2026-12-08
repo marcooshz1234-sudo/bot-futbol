@@ -6310,7 +6310,8 @@
     "resultado": "rojo",
     "rojo_de": "2026-12-08-pick-seguro-4",
     "requiere_ok": true,
-    "sin_instagram": true
+    "sin_instagram": true,
+    "caducada": "cancelado"
   },
   {
     "id": "2026-12-08-casi-auto-2026-12-08-loca-th-1030-x100",
@@ -6357,6 +6358,8 @@
     "sin_instagram": true,
     "sin_tarjeta": true,
     "facebook": "texto",
-    "nota": "09/12 00:05 Marcos: «ponlo» (tras el 0 de 5 de Champions; sustituye al «Hoy no ha podido ser» del bot)"
+    "nota": "09/12 00:05 Marcos: «ponlo» (tras el 0 de 5 de Champions; sustituye al «Hoy no ha podido ser» del bot)",
+    "enviado": "2026-12-09T00:07",
+    "mensaje_id": 798
   }
 ]
