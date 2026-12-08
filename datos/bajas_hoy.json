@@ -23096,14 +23096,14 @@
    },
    {
     "equipo": 656,
-    "jugador": "A. Yirajang",
+    "jugador": "A. Sporar",
     "tipo": "Missing Fixture",
-    "motivo": "Injury"
+    "motivo": "Muscle Injury"
    },
    {
     "equipo": 656,
-    "jugador": "K. Wimmer",
-    "tipo": "Questionable",
+    "jugador": "A. Yirajang",
+    "tipo": "Missing Fixture",
     "motivo": "Injury"
    },
    {
@@ -23976,7 +23976,7 @@
    }
   ]
  },
- "ultima": "2026-12-08T22:47:49.788486+01:00",
+ "ultima": "2026-12-08T23:22:22.786332+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

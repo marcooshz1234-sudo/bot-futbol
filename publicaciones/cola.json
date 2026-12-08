@@ -6311,5 +6311,31 @@
     "rojo_de": "2026-12-08-pick-seguro-4",
     "requiere_ok": true,
     "sin_instagram": true
+  },
+  {
+    "id": "2026-12-08-casi-auto-2026-12-08-loca-th-1030-x100",
+    "fecha": "2026-12-08T23:23",
+    "texto": "😱 SE NOS ESCAPÓ POR UNA 😱\n\n💎 Combi x35,38 · 5 de 6 ✅\n❌ Solo falló: Galatasaray gana alguna de las dos partes\n\n🔥 La próxima entra. ¿Os subís? 👇",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "casi",
+    "casi_de": "2026-12-08-loca-th-1030-x100",
+    "requiere_ok": true,
+    "solo_en": [
+      "threads"
+    ]
+  },
+  {
+    "id": "2026-12-08-verde-auto-2026-12-08-combi-partido-1635608",
+    "fecha": "2026-12-08T23:23",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Razvan Marin: 1+ tiros\n✅ Ismail Jakobs comete 1+ faltas\n✅ Más de 1,5 goles en la 2ª parte del AEK Athens FC–Galatasaray\n✅ Ambos ven tarjeta en AEK Athens FC–Galatasaray\n✅ Ambos marcan en AEK Athens FC–Galatasaray\n\n📈 Cuota @5,53 aprox.",
+    "foto": "publicaciones/media/2026-12-08-verde-auto-2026-12-08-combi-partido-1635608.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-08-combi-partido-1635608",
+    "solo_redes": true
   }
 ]

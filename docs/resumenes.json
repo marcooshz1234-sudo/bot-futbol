@@ -4747,12 +4747,12 @@
     "dia": "2026-12-08",
     "total": 29,
     "cuentas": {
-      "verde": 0,
-      "rojo": 24,
+      "verde": 1,
+      "rojo": 25,
       "pendiente": 3,
-      "sin_datos": 2,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 3
     },
     "combis": [
       {
@@ -4812,7 +4812,7 @@
       {
         "id": "2026-12-08-loca-th-1030-x100",
         "titulo": "🤑 COMBI POR 37,18 🤑",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 37.18
       },
       {
@@ -4908,7 +4908,7 @@
       {
         "id": "2026-12-08-combi-partido-1635608",
         "titulo": "Combi de 5 picks",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": null
       },
       {
@@ -4931,10 +4931,10 @@
       }
     ],
     "picks": {
-      "verde": 34,
-      "rojo": 34,
+      "verde": 40,
+      "rojo": 36,
       "total": 76
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 24 EN VERDE 📊\n\n❌ 🤑💸 COMBI POR 27,75 🤑💸 · 27,75\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚔️ EL DUELO DE TIROS ⚔️ · 2,70\n❌ 🃏 LA DE LOS TAPADOS 🃏 · 9,83\n❌ 🧨 LA LOCURA DE x60,26 🧨 · 60,26\n❌ 💶 RETO: DE 1€ A 435€ 💶\n❌ 🏆 MARTES | CHAMPIONS LEAGUE - GANADORES ⚽\n❌ 🎯 COMBI DE TIROS · BARCELONA vs MANCHESTER CITY 🎯 · 5,09\n❌ 🥊 EL DUELO DE TIROS 🥊 · 3,71\n❔ 🤑 COMBI POR 37,18 🤑 · 37,18 · faltan datos\n❌ 🤑 COMBI x47,87 🤑 · 47,87\n❌ 🪜 Reto escalera · Día 3/7\n❌ 🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (1/2)\n❌ 🧨 LA LOCURA DE x295 🧨\n❌ 🎰 LA MILLONARIA x471 🎰\n❌ Más de 1,5 goles en la 2ª parte · 1,50\n❌ Vamos con la combi del martes familia 🔥\n❌ 🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (2/2)\n❌ 🎰 COMBI POR 25,51 🎰 · 25,51\n⏳ Más de 3,5 goles en Barcelona–Manchester City · 1,80 · pendiente\n❌ ⚡ COMBI BARCELONA – MANCHESTER CITY ⚡ · 7,81\n❌ 💰🚀 LA DE x45,61 💰🚀 · 45,61\n❌ 🤑💸 COMBI x112 🤑💸\n❌ Otro de Champions, familia 👇 · 1,44\n❌ 🎯 COMBI DE TIROS DE CHAMPIONS 🎯 · 2,14\n❔ Combi de 5 picks · faltan datos\n⏳ Hoy hay partidazo: AS Roma 🆚 Sporting CP ⭐⭐ · pendiente\n❌ Hoy hay partidazo: Napoli 🆚 Club Brugge KV ⭐⭐\n⏳ 🚩 CÓRNERS DE MAÑANA 🚩 · pendiente\n\n✅ 0 acertadas · ❌ 24 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 1 DE 26 EN VERDE 📊\n\n❌ 🤑💸 COMBI POR 27,75 🤑💸 · 27,75\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚔️ EL DUELO DE TIROS ⚔️ · 2,70\n❌ 🃏 LA DE LOS TAPADOS 🃏 · 9,83\n❌ 🧨 LA LOCURA DE x60,26 🧨 · 60,26\n❌ 💶 RETO: DE 1€ A 435€ 💶\n❌ 🏆 MARTES | CHAMPIONS LEAGUE - GANADORES ⚽\n❌ 🎯 COMBI DE TIROS · BARCELONA vs MANCHESTER CITY 🎯 · 5,09\n❌ 🥊 EL DUELO DE TIROS 🥊 · 3,71\n❌ 🤑 COMBI POR 37,18 🤑 · 37,18\n❌ 🤑 COMBI x47,87 🤑 · 47,87\n❌ 🪜 Reto escalera · Día 3/7\n❌ 🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (1/2)\n❌ 🧨 LA LOCURA DE x295 🧨\n❌ 🎰 LA MILLONARIA x471 🎰\n❌ Más de 1,5 goles en la 2ª parte · 1,50\n❌ Vamos con la combi del martes familia 🔥\n❌ 🏆⚽ CHAMPIONS · 10 PICKS PARA HOY 🍀 (2/2)\n❌ 🎰 COMBI POR 25,51 🎰 · 25,51\n⏳ Más de 3,5 goles en Barcelona–Manchester City · 1,80 · pendiente\n❌ ⚡ COMBI BARCELONA – MANCHESTER CITY ⚡ · 7,81\n❌ 💰🚀 LA DE x45,61 💰🚀 · 45,61\n❌ 🤑💸 COMBI x112 🤑💸\n❌ Otro de Champions, familia 👇 · 1,44\n❌ 🎯 COMBI DE TIROS DE CHAMPIONS 🎯 · 2,14\n✅ Combi de 5 picks\n⏳ Hoy hay partidazo: AS Roma 🆚 Sporting CP ⭐⭐ · pendiente\n❌ Hoy hay partidazo: Napoli 🆚 Club Brugge KV ⭐⭐\n⏳ 🚩 CÓRNERS DE MAÑANA 🚩 · pendiente\n\n✅ 1 acertadas · ❌ 25 falladas · ⏳ 3 sin resolver"
   }
 }
