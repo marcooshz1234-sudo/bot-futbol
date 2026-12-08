@@ -156,24 +156,32 @@
    "t": "✅ Lleva ✅ en patas que aún no se han jugado (parece ganada): Uno de tiros en Champions 👇"
   },
   {
-   "clave": "repe-2026-12-08-1635608|To Win Either Half|Away",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-0030-x100, loca-th-1030-x100)"
+   "clave": "repe-2026-12-08-1635699|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-0030-x100, estrella-1635699)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635618|Match Winner|Away",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-1230-x500, escalera)"
   },
   {
    "clave": "repe-2026-12-08-1635615|Away Player Shots|Luis Suarez - 3",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, combi-tres, estrella-1635615)"
   },
   {
-   "clave": "repe-2026-12-08-1635699|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-0030-x100, estrella-1635699)"
-  },
-  {
    "clave": "repe-2026-12-08-1635696|Double Chance|Draw/Away",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-0500-tapados, loca-th-1030-x100)"
   },
   {
-   "clave": "repe-2026-12-08-1635618|Match Winner|Away",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-1230-x500, escalera)"
+   "clave": "repe-2026-12-08-1635608|To Win Either Half|Away",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-0030-x100, loca-th-1030-x100)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635749|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, combi-partido-1635749, pick-extra-sabah)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635744|Corners Over Under|Over 9.5",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners)"
   },
   {
    "clave": "repe-2026-12-08-1635626|Corners Over Under|Over 9.5",
@@ -188,14 +196,6 @@
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners)"
   },
   {
-   "clave": "repe-2026-12-08-1635744|Corners Over Under|Over 9.5",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners)"
-  },
-  {
-   "clave": "repe-2026-12-08-1635749|Away Corners Over/Under|Over 2.5",
-   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, combi-partido-1635749, pick-extra-sabah)"
-  },
-  {
    "clave": "repe-2026-12-08-1635696|To Win Either Half|Away",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0600-x500, loca-th-0800-reto)"
   },
@@ -208,12 +208,12 @@
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-0800-reto, loca-th-1300-x1000)"
   },
   {
-   "clave": "repe-2026-12-08-1635749|Results/Both Teams Score|Home/Yes",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1030-x100, loca-th-1230-x500)"
-  },
-  {
    "clave": "repe-2026-12-08-1635626|To Score In Both Halves By Teams|Home",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0800-reto, loca-th-1300-x1000)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635749|Results/Both Teams Score|Home/Yes",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1030-x100, loca-th-1230-x500)"
   },
   {
    "clave": "prensa-1635699-ARabiot",
@@ -224,10 +224,6 @@
    "t": "📰 Bayern München–Slavia Praha: «Tuchel dice que Kane va \"un poco adelantado\" en su recuperación de la lesión del muslo» (懂球帝) · tenemos 1 post(s) de este partido: combi-tiros-champions"
   },
   {
-   "clave": "prensa-1635744-AngelPérez",
-   "t": "📰 Viking–Feyenoord: «Florentino Pérez recibe el alta tras ser operado: \"Iniciará un periodo de convalecencia domiciliaria\"» (El Desmarque) · tenemos 1 post(s) de este partido: pick-extra-read"
-  },
-  {
    "clave": "regla-escudos-2026-12-08-combi-partido-1635749",
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Os dejo la combi del Villarreal – Sabah FA ⭐🔥» (18:10)"
   },
@@ -236,7 +232,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-08T15:08",
+ "revisado": "2026-12-08T15:19",
  "historial": [
   {
    "hora": "2026-12-08T15:08",
