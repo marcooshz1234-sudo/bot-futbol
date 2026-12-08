@@ -24712,14 +24712,14 @@
       "1635699|Anytime Goal Scorer|Nicolo Tresoldi"
     ],
     "cuotas": [
-      2.35,
       2.25,
+      2.38,
       2.62,
       2.1,
+      1.91,
+      1.73,
       2.0,
-      2.2,
-      2.05,
-      2.4
+      2.3
     ],
     "solo_en": [
       "threads"
@@ -24730,7 +24730,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-08T06:31"
   },
   {
     "id": "2026-12-08-ganadores-champions",
