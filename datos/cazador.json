@@ -89,7 +89,18 @@
    "justa": 1.49,
    "ev": 0.306,
    "fuente": "Pinnacle",
-   "edad_h": 2.1
+   "edad_h": 0.0
+  },
+  {
+   "local": "Bayern München",
+   "visitante": "Slavia Praha",
+   "inicio": "2026-12-08T21:00",
+   "texto": "Slavia Praha marca",
+   "cuota": 1.67,
+   "justa": 1.61,
+   "ev": 0.035,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   },
   {
    "local": "Aston Villa",
@@ -100,7 +111,7 @@
    "justa": 1.86,
    "ev": 0.024,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "AEK Athens FC",
@@ -111,7 +122,7 @@
    "justa": 1.49,
    "ev": 0.007,
    "fuente": "Pinnacle",
-   "edad_h": 2.1
+   "edad_h": 0.0
   },
   {
    "local": "Atletico Madrid W",
@@ -122,7 +133,7 @@
    "justa": 1.8,
    "ev": 0.003,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Barcelona",
@@ -133,18 +144,18 @@
    "justa": 1.82,
    "ev": 0.003,
    "fuente": "Pinnacle",
-   "edad_h": 2.1
+   "edad_h": 0.0
   },
   {
-   "local": "Bayern München",
-   "visitante": "Slavia Praha",
+   "local": "AS Roma",
+   "visitante": "Sporting CP",
    "inicio": "2026-12-08T21:00",
-   "texto": "Ambos marcan en Bayern München–Slavia Praha",
-   "cuota": 1.75,
-   "justa": 1.75,
-   "ev": 0.0,
-   "fuente": "las otras casas",
-   "edad_h": 2.1
+   "texto": "Sporting CP marca",
+   "cuota": 1.44,
+   "justa": 1.44,
+   "ev": -0.0,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   },
   {
    "local": "Atletico Madrid W",
@@ -155,22 +166,11 @@
    "justa": 1.83,
    "ev": -0.001,
    "fuente": "las otras casas",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Napoli",
-   "visitante": "Club Brugge KV",
-   "inicio": "2026-12-08T21:00",
-   "texto": "Más de 1,5 goles en la 2ª parte del Napoli–Club Brugge KV",
-   "cuota": 1.62,
-   "justa": 1.62,
-   "ev": -0.003,
-   "fuente": "las otras casas",
-   "edad_h": 2.1
+   "edad_h": 0.4
   }
  ],
  "ultima": {
-  "hora": "2026-12-08T11:24",
+  "hora": "2026-12-08T11:46",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1635696,
@@ -184,7 +184,7 @@
    "justa": 1.49,
    "ev": 0.306,
    "fuente": "Pinnacle",
-   "edad_h": 2.1,
+   "edad_h": 0.0,
    "texto": "Gana el Manchester United"
   }
  },
