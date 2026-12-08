@@ -1,10 +1,10 @@
 # Lech Poznan – Ferencvarosi TC
-**Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · Stadion Poznan
+**Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · Stadion Miejski
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **2.70**  ·  X **3.30**  ·  2 **2.55**
 - **Doble oportunidad:** 1X **1.50**  ·  12 **1.33**  ·  X2 **1.44**
@@ -106,7 +106,8 @@ _Actualizadas: 06/12 21:28_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Lech Poznan:** A. Douglas (baja, Ankle Injury); A. Gholizadeh (baja, Knee Injury - ACL); F. Jagiello (baja, Inactive); W. Monka (baja, Knee Injury - ACL); J. Moutinho (baja, Broken Leg); P. Rodriguez (baja, Inactive); M. Ishak (duda, Muscle Injury)
+**Ferencvarosi TC:** E. Botka (baja, Inactive); B. Nagy (baja, Off the Roster); B. Otvos (baja, Knee Injury); I. Pappoe (baja, Off the Roster); G. Szecsi (baja, Off the Roster); B. Yusuf (baja, Red Card)
 
 ## Enfrentamientos directos recientes
 _Sin precedentes recientes._

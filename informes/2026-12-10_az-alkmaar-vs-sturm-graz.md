@@ -1,10 +1,10 @@
 # AZ Alkmaar – Sturm Graz
-**Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · AFAS Stadion
+**Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · AFAS Stadion（Alkmaar）
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 19:24_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **1.38**  ·  X **4.75**  ·  2 **7.00**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.18**  ·  X2 **2.75**
@@ -107,7 +107,8 @@ _Actualizadas: 07/12 19:24_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**AZ Alkmaar:** J. Hornkamp (baja, Injury); S. Resink (baja, Knee Injury - ACL); L. Schouten (baja, Injury); K. Smit (baja, Groin Injury); Weslley Patati (baja, Injury); A. Oufkir (duda, Injury)
+**Sturm Graz:** N. Geyrhofer (baja, Off the Roster); L. Grgic (baja, Knee Injury - ACL); D. Khudyakov (baja, Leg Injury); S. Wlodarczyk (baja, Off the Roster); A. Malic (duda, Inactive)
 
 ## Enfrentamientos directos recientes
 _Sin precedentes recientes._

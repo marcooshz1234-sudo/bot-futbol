@@ -1,10 +1,10 @@
 # Jagiellonia – Crystal Palace
-**Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Chorten Arena
+**Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Stadion Miejski w Białymstoku
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 19:24_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **5.00**  ·  X **4.10**  ·  2 **1.62**
 - **Doble oportunidad:** 1X **2.25**  ·  12 **1.22**  ·  X2 **1.17**
@@ -106,7 +106,8 @@ _Actualizadas: 07/12 19:24_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Jagiellonia:** D. Drachal (baja, Off the Roster); C. Polak (baja, Off the Roster); D. Rallis (baja, Off the Roster); Z. Zalewski (baja, Off the Roster); Y. Sylla (duda, Inactive)
+**Crystal Palace:** C. Doucoure (baja, Off the Roster); Z. Gozo (baja, Off the Roster); E. Guessand (baja, Off the Roster); J. Lerma (baja, Off the Roster); Y. Pino (baja, Yellow Cards); C. Riad (baja, Knee Injury - ACL); I. Sarr (baja, Groin Injury); T. Tomiyasu (baja, Calf Injury); T. Mitchell (duda, Injury)
 
 ## Enfrentamientos directos recientes
 _Sin precedentes recientes._

@@ -1,10 +1,10 @@
 # Hapoel Beer Sheva – Juventus
-**Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Superbet Arena - Giulesti
+**Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Giulești
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 19:24_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **8.50**  ·  X **5.50**  ·  2 **1.33**
 - **Doble oportunidad:** 1X **3.25**  ·  12 **1.14**  ·  X2 **1.08**
@@ -107,7 +107,8 @@ _Actualizadas: 07/12 19:24_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Hapoel Beer Sheva:** D. Biton (baja, Heart Problems); Lucas Ventura (baja, Muscle Injury); O. Marciano (baja, Injury); Y. Stoyanov (baja, Off the Roster)
+**Juventus:** J. Cabal (baja, Thigh Injury); K. Grabara (baja, Knee Injury - ACL); M. Locatelli (baja, Knee Injury); A. Milik (baja, Inactive); D. Rugani (baja, Off the Roster); K. Thuram (baja, Knee Injury); K. Yildiz (baja, Foot Injury); E. Zhegrova (baja, Off the Roster)
 
 ## Enfrentamientos directos recientes
 _Sin precedentes recientes._

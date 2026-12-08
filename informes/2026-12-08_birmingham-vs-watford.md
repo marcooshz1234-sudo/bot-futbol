@@ -1,10 +1,10 @@
 # Birmingham – Watford
 **Championship** · Regular Season - 20 · 08/12/2026 21:00 (hora España) · St. Andrew's Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 19:24_
+_Actualizadas: 08/12 01:34_
 
 - **1X2:** 1 **1.48**  ·  X **4.33**  ·  2 **6.00**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.20**  ·  X2 **2.62**

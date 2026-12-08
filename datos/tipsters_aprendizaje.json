@@ -11,12 +11,12 @@
   },
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
    "n": 29,
-   "verdes": 16,
+   "verdes": 17,
    "rojos": 4,
    "nulos": 0,
-   "unidades": 5.55,
-   "resueltos_con_cuota": 20,
-   "prob_cuota": 12.712
+   "unidades": 6.21,
+   "resueltos_con_cuota": 21,
+   "prob_cuota": 13.314
   },
   "Tipster Pérez": {
    "n": 25,
@@ -47,16 +47,16 @@
   },
   "OC TIPSTER": {
    "n": 20,
-   "verdes": 2,
+   "verdes": 3,
    "rojos": 2,
    "nulos": 0,
-   "unidades": 0.35,
-   "resueltos_con_cuota": 4,
-   "prob_cuota": 1.771
+   "unidades": 6.85,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 1.904
   },
   "TipsAnalistas": {
    "n": 19,
-   "verdes": 10,
+   "verdes": 11,
    "rojos": 6,
    "nulos": 0,
    "unidades": 0.2,
@@ -248,12 +248,12 @@
  "mercado": {
   "Match Winner Home": {
    "n": 50,
-   "verdes": 32,
+   "verdes": 33,
    "rojos": 13,
    "nulos": 0,
-   "unidades": 6.5,
-   "resueltos_con_cuota": 39,
-   "prob_cuota": 23.863
+   "unidades": 7.16,
+   "resueltos_con_cuota": 40,
+   "prob_cuota": 24.465
   },
   "Goals Over/Under Over 2.5": {
    "n": 28,
@@ -275,12 +275,12 @@
   },
   "Double Chance Home/Draw": {
    "n": 13,
-   "verdes": 9,
+   "verdes": 10,
    "rojos": 3,
    "nulos": 0,
-   "unidades": 1.72,
-   "resueltos_con_cuota": 9,
-   "prob_cuota": 6.361
+   "unidades": 8.22,
+   "resueltos_con_cuota": 10,
+   "prob_cuota": 6.494
   },
   "Goals Over/Under Over 1.5": {
    "n": 13,
@@ -311,7 +311,7 @@
   },
   "Total - Home Over 1.5": {
    "n": 9,
-   "verdes": 3,
+   "verdes": 4,
    "rojos": 3,
    "nulos": 0,
    "unidades": 1.32,
@@ -1409,7 +1409,7 @@
  "equipo": {
   "—": {
    "n": 226,
-   "verdes": 53,
+   "verdes": 54,
    "rojos": 26,
    "nulos": 0,
    "unidades": 10.37,
@@ -1589,10 +1589,12 @@
   },
   "Sevilla": {
    "n": 2,
-   "verdes": 0,
+   "verdes": 2,
    "rojos": 0,
    "nulos": 0,
-   "unidades": 0.0
+   "unidades": 7.16,
+   "resueltos_con_cuota": 2,
+   "prob_cuota": 0.735
   },
   "Celta Vigo": {
    "n": 1,
@@ -2019,12 +2021,12 @@
  "razon": {
   "sin razón": {
    "n": 203,
-   "verdes": 83,
+   "verdes": 86,
    "rojos": 34,
    "nulos": 0,
-   "unidades": 23.26,
-   "resueltos_con_cuota": 93,
-   "prob_cuota": 55.002
+   "unidades": 30.42,
+   "resueltos_con_cuota": 95,
+   "prob_cuota": 55.737
   },
   "goles": {
    "n": 82,
@@ -2093,21 +2095,21 @@
  "cuota": {
   "1,50-1,80": {
    "n": 118,
-   "verdes": 43,
+   "verdes": 44,
    "rojos": 24,
    "nulos": 0,
-   "unidades": 1.69,
-   "resueltos_con_cuota": 67,
-   "prob_cuota": 42.266
+   "unidades": 2.35,
+   "resueltos_con_cuota": 68,
+   "prob_cuota": 42.868
   },
   ">2,20": {
    "n": 82,
-   "verdes": 7,
+   "verdes": 8,
    "rojos": 8,
    "nulos": 0,
-   "unidades": 8.1,
-   "resueltos_con_cuota": 15,
-   "prob_cuota": 5.099
+   "unidades": 14.6,
+   "resueltos_con_cuota": 16,
+   "prob_cuota": 5.232
   },
   "<1,50": {
    "n": 60,
@@ -2129,7 +2131,7 @@
   },
   "?": {
    "n": 37,
-   "verdes": 19,
+   "verdes": 20,
    "rojos": 8,
    "nulos": 0,
    "unidades": 0.0
@@ -2156,12 +2158,12 @@
   },
   "La Liga": {
    "n": 42,
-   "verdes": 11,
+   "verdes": 14,
    "rojos": 5,
    "nulos": 0,
-   "unidades": 3.15,
-   "resueltos_con_cuota": 15,
-   "prob_cuota": 9.48
+   "unidades": 10.31,
+   "resueltos_con_cuota": 17,
+   "prob_cuota": 10.215
   },
   "Copa del Rey": {
    "n": 31,
@@ -2300,12 +2302,12 @@
   },
   "local": {
    "n": 80,
-   "verdes": 45,
+   "verdes": 48,
    "rojos": 24,
    "nulos": 0,
-   "unidades": 5.9,
-   "resueltos_con_cuota": 57,
-   "prob_cuota": 36.106
+   "unidades": 13.06,
+   "resueltos_con_cuota": 59,
+   "prob_cuota": 36.841
   },
   "visitante": {
    "n": 54,
@@ -2320,12 +2322,12 @@
  "por_que": {
   "—": {
    "n": 261,
-   "verdes": 73,
+   "verdes": 76,
    "rojos": 47,
    "nulos": 0,
-   "unidades": 9.69,
-   "resueltos_con_cuota": 105,
-   "prob_cuota": 62.691
+   "unidades": 16.85,
+   "resueltos_con_cuota": 107,
+   "prob_cuota": 63.426
   },
   "goles": {
    "n": 43,
@@ -2394,12 +2396,12 @@
  "valor_pinnacle": {
   "?": {
    "n": 328,
-   "verdes": 113,
+   "verdes": 116,
    "rojos": 56,
    "nulos": 0,
-   "unidades": 13.36,
-   "resueltos_con_cuota": 143,
-   "prob_cuota": 90.16
+   "unidades": 20.52,
+   "resueltos_con_cuota": 145,
+   "prob_cuota": 90.895
   },
   "sin valor": {
    "n": 7,

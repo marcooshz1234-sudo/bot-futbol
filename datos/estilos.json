@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-07 19:25",
+ "generado": "2026-12-08 01:39",
  "estilos": {
   "datos-rachas": {
-   "nota": 0.959,
+   "nota": 0.962,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-segura": {
-   "nota": 0.916,
+   "nota": 0.917,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -20,13 +20,13 @@
    "verdes": 0
   },
   "combi-tema": {
-   "nota": 0.923,
+   "nota": 0.925,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "datos-manana": {
-   "nota": 0.926,
+   "nota": 0.928,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -38,8 +38,8 @@
    "verdes": 0
   },
   "escalera": {
-   "nota": 1.007,
-   "posts_threads": 37,
+   "nota": 1.008,
+   "posts_threads": 38,
    "resultados": 2,
    "verdes": 0
   },
@@ -50,37 +50,37 @@
    "verdes": 0
   },
   "combi-tres": {
-   "nota": 1.369,
+   "nota": 1.393,
    "posts_threads": 21,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1550167": {
-   "nota": 1.141,
+   "nota": 1.151,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1640387": {
-   "nota": 1.158,
+   "nota": 1.169,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1640383": {
-   "nota": 1.106,
+   "nota": 1.114,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1550171": {
-   "nota": 1.145,
+   "nota": 1.156,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1550172": {
-   "nota": 1.143,
+   "nota": 1.153,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -92,37 +92,37 @@
    "verdes": 0
   },
   "combi-partido-1640385": {
-   "nota": 0.953,
+   "nota": 0.956,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1550169": {
-   "nota": 0.961,
+   "nota": 0.964,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1575211": {
-   "nota": 0.943,
+   "nota": 0.946,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1570442": {
-   "nota": 0.958,
+   "nota": 0.961,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1563233": {
-   "nota": 0.922,
+   "nota": 0.924,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1552802": {
-   "nota": 0.937,
+   "nota": 0.94,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -134,151 +134,151 @@
    "verdes": 0
   },
   "combi-partido-1575204": {
-   "nota": 0.959,
-   "posts_threads": 1,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "combi-partido-1557454": {
-   "nota": 0.974,
-   "posts_threads": 1,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "combi-loca": {
-   "nota": 1.054,
-   "posts_threads": 10,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "combi-partido-1550186": {
-   "nota": 0.97,
-   "posts_threads": 1,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "combi-partido-1557456": {
-   "nota": 0.981,
-   "posts_threads": 1,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "combi-partido-1575203": {
-   "nota": 0.985,
-   "posts_threads": 1,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "combi-partido-1550177": {
-   "nota": 0.947,
-   "posts_threads": 1,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "combi-partido-1552210": {
-   "nota": 0.933,
-   "posts_threads": 1,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "combi-partido-1550183": {
-   "nota": 0.988,
-   "posts_threads": 1,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "combi-partido-1575207": {
    "nota": 0.963,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
-  "combi-partido-1570440": {
-   "nota": 1.051,
+  "combi-partido-1557454": {
+   "nota": 0.978,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
-  "combi-partido-1570437": {
+  "combi-loca": {
+   "nota": 1.07,
+   "posts_threads": 10,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "combi-partido-1550186": {
+   "nota": 0.974,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "combi-partido-1557456": {
+   "nota": 0.985,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "combi-partido-1575203": {
+   "nota": 0.99,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "combi-partido-1550177": {
+   "nota": 0.949,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "combi-partido-1552210": {
+   "nota": 0.935,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "combi-partido-1550183": {
+   "nota": 0.993,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "combi-partido-1575207": {
    "nota": 0.967,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
+  "combi-partido-1570440": {
+   "nota": 1.058,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "combi-partido-1570437": {
+   "nota": 0.971,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
   "combi-partido-1550182": {
-   "nota": 1.023,
+   "nota": 1.028,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1570433": {
-   "nota": 0.944,
+   "nota": 0.947,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "pick-seguro": {
-   "nota": 2.929,
+   "nota": 2.855,
    "posts_threads": 11,
    "resultados": 2,
    "verdes": 1
   },
   "combi-partido-1570436": {
-   "nota": 1.282,
+   "nota": 1.298,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1569998": {
-   "nota": 1.002,
+   "nota": 1.007,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "lista-europa-2": {
-   "nota": 1.492,
+   "nota": 1.507,
    "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1635677": {
-   "nota": 1.209,
+   "nota": 1.222,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "lista-europa-1": {
-   "nota": 1.318,
+   "nota": 1.337,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "combi-multi": {
-   "nota": 1.42,
+   "nota": 1.443,
    "posts_threads": 8,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1635745": {
-   "nota": 1.061,
+   "nota": 1.068,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1635656": {
-   "nota": 1.046,
+   "nota": 1.052,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1635651": {
-   "nota": 1.079,
+   "nota": 1.087,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "lista-europa-3": {
-   "nota": 1.017,
+   "nota": 1.022,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -290,25 +290,25 @@
    "verdes": 0
   },
   "combi-partido-1636254": {
-   "nota": 1.252,
+   "nota": 1.266,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1636229": {
-   "nota": 1.19,
+   "nota": 1.202,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1636223": {
-   "nota": 1.039,
+   "nota": 1.045,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1636219": {
-   "nota": 1.038,
+   "nota": 1.044,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -320,13 +320,13 @@
    "verdes": 0
   },
   "combi-partido-1570450": {
-   "nota": 0.97,
+   "nota": 0.974,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1575539": {
-   "nota": 0.943,
+   "nota": 0.945,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -350,7 +350,7 @@
    "verdes": 0
   },
   "combi-partido-1557457": {
-   "nota": 1.227,
+   "nota": 1.24,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -362,43 +362,43 @@
    "verdes": 0
   },
   "combi-partido-1570005": {
-   "nota": 1.225,
+   "nota": 1.238,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1557457": {
-   "nota": 1.195,
+   "nota": 1.207,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1570448": {
-   "nota": 1.213,
+   "nota": 1.226,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1557465": {
-   "nota": 1.35,
+   "nota": 1.368,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1550187": {
-   "nota": 1.319,
+   "nota": 1.336,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1552815": {
-   "nota": 1.33,
+   "nota": 1.347,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1552221": {
-   "nota": 1.285,
+   "nota": 1.301,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -410,7 +410,7 @@
    "verdes": 0
   },
   "combi-partido-1552222": {
-   "nota": 1.061,
+   "nota": 1.068,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -422,37 +422,37 @@
    "verdes": 0
   },
   "estrella-1557464": {
-   "nota": 1.313,
+   "nota": 1.329,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1570011": {
-   "nota": 1.044,
+   "nota": 1.053,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1575544": {
-   "nota": 1.074,
+   "nota": 1.082,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1550189": {
-   "nota": 1.106,
+   "nota": 1.115,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1570443": {
-   "nota": 1.336,
+   "nota": 1.353,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1575538": {
-   "nota": 0.97,
+   "nota": 0.974,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -464,7 +464,7 @@
    "verdes": 0
   },
   "pick-seguro-2": {
-   "nota": 0.914,
+   "nota": 0.921,
    "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
@@ -476,25 +476,25 @@
    "verdes": 0
   },
   "loca-th-1000-x500": {
-   "nota": 1.023,
+   "nota": 1.028,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1130-lista-gana": {
-   "nota": 1.0,
+   "nota": 1.005,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1300-reto": {
-   "nota": 0.962,
+   "nota": 0.965,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-m": {
-   "nota": 1.248,
+   "nota": 1.262,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -506,32 +506,32 @@
    "verdes": 0
   },
   "loca-th-1430-lista-corners": {
-   "nota": 0.999,
+   "nota": 1.004,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1500-duelo": {
-   "nota": 0.963,
+   "nota": 0.969,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1530-x100": {
-   "nota": 1.375,
-   "posts_threads": 1,
+   "nota": 1.239,
+   "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-m-1528990": {
-   "nota": 1.106,
+   "nota": 1.114,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1700-escudos": {
-   "nota": 1.337,
-   "posts_threads": 9,
+   "nota": 1.305,
+   "posts_threads": 10,
    "resultados": 0,
    "verdes": 0
   },
@@ -548,31 +548,31 @@
    "verdes": 0
   },
   "loca-th-1900-x50": {
-   "nota": 1.015,
-   "posts_threads": 1,
+   "nota": 0.95,
+   "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1930-tapados": {
-   "nota": 1.22,
-   "posts_threads": 1,
+   "nota": 1.107,
+   "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-2000-lista-corners": {
-   "nota": 0.947,
+   "nota": 0.95,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-2030-ganaambos": {
-   "nota": 1.218,
+   "nota": 1.231,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-noche-2100-x100": {
-   "nota": 0.675,
+   "nota": 0.679,
    "posts_threads": 16,
    "resultados": 0,
    "verdes": 0
@@ -590,25 +590,25 @@
    "verdes": 0
   },
   "loca-th-0900-reto": {
-   "nota": 1.029,
+   "nota": 1.035,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-0930-tiros": {
-   "nota": 1.15,
+   "nota": 1.163,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1000-lista-corners": {
-   "nota": 1.144,
+   "nota": 1.154,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1130-duelo": {
-   "nota": 0.946,
+   "nota": 0.951,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
@@ -626,61 +626,61 @@
    "verdes": 0
   },
   "loca-th-1300-tapados": {
-   "nota": 1.094,
-   "posts_threads": 2,
+   "nota": 1.066,
+   "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1400-lista-corners": {
-   "nota": 1.098,
+   "nota": 1.107,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1430-x500": {
-   "nota": 1.045,
+   "nota": 1.051,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1530-lista-corners": {
-   "nota": 1.041,
+   "nota": 1.048,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1600-x500": {
-   "nota": 1.374,
+   "nota": 1.385,
    "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1630-escudos": {
-   "nota": 1.177,
+   "nota": 1.196,
    "posts_threads": 5,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1730-lista-corners": {
-   "nota": 0.99,
+   "nota": 0.994,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1830-tiros": {
-   "nota": 1.062,
+   "nota": 1.069,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1900-x1000": {
-   "nota": 1.352,
+   "nota": 1.373,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1300-x100": {
-   "nota": 1.281,
+   "nota": 1.297,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -692,73 +692,73 @@
    "verdes": 0
   },
   "loca-th-1430-escudos": {
-   "nota": 1.272,
+   "nota": 1.275,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1500-escudos": {
-   "nota": 1.284,
+   "nota": 1.297,
    "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1530-lista-ambos": {
-   "nota": 0.985,
+   "nota": 0.989,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1545-goleadoras": {
-   "nota": 0.966,
+   "nota": 0.969,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1600-duelo": {
-   "nota": 0.936,
+   "nota": 0.938,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1730-x50": {
-   "nota": 1.139,
+   "nota": 1.149,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1745-sustos-copa": {
-   "nota": 1.066,
+   "nota": 1.073,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1800-x500": {
-   "nota": 0.889,
+   "nota": 0.892,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1830-lista-corners": {
-   "nota": 0.945,
+   "nota": 0.948,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1900-tiros": {
-   "nota": 0.954,
+   "nota": 0.957,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1930-duelo": {
-   "nota": 0.9,
+   "nota": 0.901,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-2000-tiros": {
-   "nota": 0.897,
+   "nota": 0.9,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
@@ -770,73 +770,73 @@
    "verdes": 0
   },
   "loca-th-1100-duelo": {
-   "nota": 0.934,
+   "nota": 0.936,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1130-hora": {
-   "nota": 1.291,
+   "nota": 1.295,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1400-x500": {
-   "nota": 1.14,
+   "nota": 1.153,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1530-duelo": {
-   "nota": 0.933,
+   "nota": 0.935,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1630-x100": {
-   "nota": 0.973,
+   "nota": 0.977,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1900-lista-corners": {
-   "nota": 0.856,
+   "nota": 0.86,
    "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1930-ganaambos": {
-   "nota": 1.297,
+   "nota": 1.3,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-0800-lista-corners": {
-   "nota": 0.929,
+   "nota": 0.931,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-0900-empates": {
-   "nota": 1.011,
+   "nota": 1.016,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1000-reto": {
-   "nota": 1.191,
+   "nota": 1.205,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1100-tiros": {
-   "nota": 0.95,
+   "nota": 0.953,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1200-hora": {
-   "nota": 1.208,
+   "nota": 1.22,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -848,187 +848,187 @@
    "verdes": 0
   },
   "loca-th-1400-lista-ambos": {
-   "nota": 0.96,
+   "nota": 0.964,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1600-escudos": {
-   "nota": 0.907,
+   "nota": 0.911,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1830-x1000": {
-   "nota": 0.976,
+   "nota": 0.983,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-noche-2130-x100": {
-   "nota": 0.8,
-   "posts_threads": 2,
+   "nota": 0.75,
+   "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-0800-x500": {
-   "nota": 1.506,
+   "nota": 1.509,
    "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
   },
   "ganadores-resto": {
-   "nota": 1.201,
+   "nota": 1.209,
    "posts_threads": 2,
    "resultados": 2,
    "verdes": 0
   },
   "loca-th-0920-escudos": {
-   "nota": 1.106,
+   "nota": 1.114,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-0940-lista-corners": {
-   "nota": 0.992,
+   "nota": 0.996,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1000-escudos": {
-   "nota": 0.916,
+   "nota": 0.931,
    "posts_threads": 4,
    "resultados": 2,
    "verdes": 0
   },
   "loca-th-1100-escudos": {
-   "nota": 1.014,
+   "nota": 1.022,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1120-escudos": {
-   "nota": 1.051,
+   "nota": 1.058,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1140-escudos": {
-   "nota": 1.044,
+   "nota": 1.05,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1557474": {
-   "nota": 1.324,
+   "nota": 1.341,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1400-escudos": {
-   "nota": 0.99,
+   "nota": 1.001,
    "posts_threads": 4,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1420-escudos": {
-   "nota": 0.972,
+   "nota": 0.981,
    "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1520-empates": {
-   "nota": 1.11,
+   "nota": 1.118,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-0800-escudos": {
-   "nota": 1.02,
+   "nota": 1.03,
    "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-0900-x500": {
-   "nota": 0.997,
+   "nota": 1.004,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-0920-lista-corners": {
-   "nota": 0.936,
+   "nota": 0.946,
    "posts_threads": 2,
    "resultados": 1,
    "verdes": 0
   },
   "loca-th-1200-escudos": {
-   "nota": 0.979,
-   "posts_threads": 2,
+   "nota": 0.934,
+   "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1300-escudos": {
-   "nota": 0.959,
+   "nota": 0.968,
    "posts_threads": 4,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1557473": {
-   "nota": 0.961,
+   "nota": 0.965,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1720-escudos": {
-   "nota": 1.161,
+   "nota": 1.175,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1740-escudos": {
-   "nota": 1.1,
+   "nota": 1.111,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1820-lista-gana": {
-   "nota": 0.961,
+   "nota": 0.964,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1840-duelo": {
-   "nota": 0.89,
+   "nota": 0.894,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1900-tapados": {
-   "nota": 0.958,
+   "nota": 0.961,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1920-lista-corners": {
-   "nota": 0.914,
+   "nota": 0.919,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1940-x500": {
-   "nota": 0.971,
+   "nota": 0.977,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1550198": {
-   "nota": 0.935,
+   "nota": 0.937,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-noche-2100-ganaambos": {
-   "nota": 0.9,
+   "nota": 0.901,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -1040,49 +1040,49 @@
    "verdes": 0
   },
   "loca-th-1030-x500": {
-   "nota": 1.142,
+   "nota": 1.152,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-0800-reto": {
-   "nota": 1.395,
+   "nota": 1.42,
    "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-0900-tiros": {
-   "nota": 1.134,
+   "nota": 1.149,
    "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1130-x100": {
-   "nota": 1.279,
+   "nota": 1.294,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1400-x50": {
-   "nota": 1.326,
+   "nota": 1.33,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1635692": {
-   "nota": 0.979,
+   "nota": 0.983,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-0800-tiros": {
-   "nota": 1.031,
+   "nota": 1.037,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-0930-x100": {
-   "nota": 1.081,
+   "nota": 1.089,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -1094,85 +1094,85 @@
    "verdes": 0
   },
   "loca-th-1100-x50": {
-   "nota": 1.039,
-   "posts_threads": 1,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "loca-th-1130-x500": {
-   "nota": 1.101,
-   "posts_threads": 1,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "loca-th-1200-x1000": {
-   "nota": 1.094,
-   "posts_threads": 1,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "estrella-1635735": {
-   "nota": 0.963,
-   "posts_threads": 1,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "loca-th-0900-lista-corners": {
-   "nota": 1.002,
-   "posts_threads": 2,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "loca-th-0920-empates": {
-   "nota": 1.348,
-   "posts_threads": 2,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "loca-th-1000-tiros": {
-   "nota": 1.13,
-   "posts_threads": 2,
-   "resultados": 0,
-   "verdes": 0
-  },
-  "loca-th-1100-lista-ambos": {
    "nota": 1.045,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
+  "loca-th-1130-x500": {
+   "nota": 1.109,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-1200-x1000": {
+   "nota": 1.103,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "estrella-1635735": {
+   "nota": 0.966,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-0900-lista-corners": {
+   "nota": 1.01,
+   "posts_threads": 2,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-0920-empates": {
+   "nota": 1.353,
+   "posts_threads": 2,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-1000-tiros": {
+   "nota": 1.142,
+   "posts_threads": 2,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-1100-lista-ambos": {
+   "nota": 1.052,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
   "loca-th-1140-x100": {
-   "nota": 1.106,
+   "nota": 1.115,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1420-tapados": {
-   "nota": 1.056,
+   "nota": 1.062,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1440-escudos": {
-   "nota": 1.281,
+   "nota": 1.288,
    "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1636255": {
-   "nota": 1.294,
+   "nota": 1.31,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1940-x100": {
-   "nota": 1.166,
+   "nota": 1.177,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1636301": {
-   "nota": 0.97,
+   "nota": 0.973,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -1184,163 +1184,163 @@
    "verdes": 0
   },
   "estrella-1557485": {
-   "nota": 0.947,
+   "nota": 0.95,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1575235": {
-   "nota": 0.923,
+   "nota": 0.925,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1520-reto": {
-   "nota": 0.966,
+   "nota": 0.969,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1540-tiros": {
-   "nota": 0.933,
+   "nota": 0.935,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1600-lista-corners": {
-   "nota": 0.924,
+   "nota": 0.926,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1620-duelo": {
-   "nota": 0.906,
+   "nota": 0.907,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1640-escudos": {
-   "nota": 0.92,
+   "nota": 0.924,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1700-x100": {
-   "nota": 1.088,
+   "nota": 1.096,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1740-x50": {
-   "nota": 1.013,
+   "nota": 1.148,
    "posts_threads": 1,
-   "resultados": 1,
+   "resultados": 0,
    "verdes": 0
   },
   "estrella-1575231": {
-   "nota": 0.951,
+   "nota": 0.954,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1820-x500": {
-   "nota": 0.911,
+   "nota": 0.912,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1840-x1000": {
-   "nota": 0.932,
+   "nota": 0.934,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1900-x100": {
-   "nota": 0.961,
+   "nota": 0.968,
    "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-2000-x50": {
-   "nota": 0.947,
+   "nota": 0.955,
    "posts_threads": 1,
    "resultados": 1,
    "verdes": 0
   },
   "loca-th-2020-hora": {
-   "nota": 0.956,
+   "nota": 0.959,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1550213": {
-   "nota": 0.973,
+   "nota": 0.977,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1500-lista-ambos": {
-   "nota": 0.936,
+   "nota": 0.938,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1520-duelo": {
-   "nota": 0.937,
+   "nota": 0.94,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1557477": {
-   "nota": 0.931,
+   "nota": 0.933,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1720-lista-corners": {
-   "nota": 0.922,
+   "nota": 0.923,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1740-x500": {
-   "nota": 1.17,
+   "nota": 1.181,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1800-lista-corners": {
-   "nota": 0.91,
+   "nota": 0.912,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1820-x100": {
-   "nota": 0.963,
+   "nota": 0.967,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1840-tiros": {
-   "nota": 0.962,
+   "nota": 0.966,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1575230": {
-   "nota": 0.927,
+   "nota": 0.929,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1920-x100": {
-   "nota": 1.056,
+   "nota": 1.063,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-2020-x100": {
-   "nota": 1.025,
+   "nota": 1.03,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -1358,13 +1358,13 @@
    "verdes": 0
   },
   "loca-th-1730-x500": {
-   "nota": 1.006,
+   "nota": 1.011,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1550212": {
-   "nota": 0.993,
+   "nota": 0.997,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -1376,37 +1376,37 @@
    "verdes": 0
   },
   "loca-th-1100-x100": {
-   "nota": 0.985,
+   "nota": 0.989,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1200-x50": {
-   "nota": 0.978,
+   "nota": 0.982,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1530-x1000": {
-   "nota": 0.997,
+   "nota": 1.001,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1930-tiros": {
-   "nota": 1.102,
+   "nota": 1.11,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1557495": {
-   "nota": 0.919,
+   "nota": 0.921,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "estrella-1570555": {
-   "nota": 0.9,
+   "nota": 0.901,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -1418,7 +1418,7 @@
    "verdes": 0
   },
   "estrella-1552844": {
-   "nota": 0.904,
+   "nota": 0.905,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
@@ -1436,31 +1436,31 @@
    "verdes": 0
   },
   "combi-partido-1575244": {
-   "nota": 0.928,
+   "nota": 0.93,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1700-empates": {
-   "nota": 0.924,
+   "nota": 0.926,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1900-reto": {
-   "nota": 0.956,
+   "nota": 0.959,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "combi-partido-1550225": {
-   "nota": 0.918,
+   "nota": 0.92,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-0900-x100": {
-   "nota": 0.856,
+   "nota": 0.86,
    "posts_threads": 1,
    "resultados": 1,
    "verdes": 0
@@ -1472,19 +1472,49 @@
    "verdes": 0
   },
   "loca-th-1600-x50": {
-   "nota": 0.947,
+   "nota": 0.949,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-1700-tapados": {
-   "nota": 0.979,
+   "nota": 0.983,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0
   },
   "loca-th-2000-x1000": {
-   "nota": 0.93,
+   "nota": 0.932,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-1000-x50": {
+   "nota": 0.927,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-1400-reto": {
+   "nota": 0.944,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-1630-lista-corners": {
+   "nota": 0.95,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-1800-x100": {
+   "nota": 0.946,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-1830-x50": {
+   "nota": 0.901,
    "posts_threads": 1,
    "resultados": 0,
    "verdes": 0

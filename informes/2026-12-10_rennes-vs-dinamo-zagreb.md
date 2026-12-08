@@ -1,10 +1,10 @@
 # Rennes – Dinamo Zagreb
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Roazhon Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 19:24_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **1.73**  ·  X **4.10**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.22**  ·  X2 **2.05**
@@ -104,7 +104,8 @@ _Actualizadas: 07/12 19:24_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Rennes:** M. Camara (baja, Ankle Injury); Q. Merlin (baja, Groin Injury); B. Samba (baja, Injury); A. Sishuba (baja, Off the Roster)
+**Dinamo Zagreb:** I. Nevistic (baja, Off the Roster); N. Nsoki (baja, Off the Roster); A. Stojakovic (baja, Off the Roster); P. Tabinas (baja, Off the Roster); F. Topic (baja, Off the Roster)
 
 ## Enfrentamientos directos recientes
 _Sin precedentes recientes._

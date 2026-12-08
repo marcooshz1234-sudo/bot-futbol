@@ -17477,7 +17477,8 @@
   "movimiento": null,
   "ventaja": 0.031,
   "prob_aprendida": 0.588,
-  "acierto": null
+  "acierto": false,
+  "marcador": "6-1"
  },
  "1575242|Home Team Total Cards|Over 1.5": {
   "partido_id": 1575242,
@@ -17614,7 +17615,8 @@
   "movimiento": -0.031,
   "ventaja": 0.196,
   "prob_aprendida": 0.618,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-4"
  },
  "1570010|Away Corners Over/Under|Over 3.5": {
   "partido_id": 1570010,
@@ -17648,16 +17650,16 @@
   "opcion": "Away",
   "tipo": "resultado",
   "texto": "Gana el Frosinone",
-  "cuota": 2.3,
+  "cuota": 2.1,
   "frecuencia": 0.65,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.009,
-  "movimiento": null,
-  "ventaja": 0.215,
-  "prob_aprendida": 0.523,
+  "valor_mercado": -0.023,
+  "movimiento": -0.087,
+  "ventaja": 0.174,
+  "prob_aprendida": 0.538,
   "acierto": null
  },
  "1557498|Away Corners Over/Under|Over 2.5": {
@@ -17693,16 +17695,16 @@
   "opcion": "Home",
   "tipo": "resultado",
   "texto": "Gana el Stade Brestois 29",
-  "cuota": 1.83,
+  "cuota": 1.75,
   "frecuencia": 0.6,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.0,
-  "movimiento": null,
-  "ventaja": 0.054,
-  "prob_aprendida": 0.634,
+  "valor_mercado": -0.017,
+  "movimiento": -0.044,
+  "ventaja": 0.029,
+  "prob_aprendida": 0.636,
   "acierto": null
  },
  "1550224|Shots.1x2|Away": {
@@ -17747,7 +17749,7 @@
   "valor_mercado": 0.014,
   "movimiento": null,
   "ventaja": 0.055,
-  "prob_aprendida": 0.606,
+  "prob_aprendida": 0.614,
   "acierto": null
  },
  "1636409|Both Teams Score|Yes": {
@@ -17782,16 +17784,16 @@
   "opcion": "Over 0.5",
   "tipo": "goles",
   "texto": "Malaga marca",
-  "cuota": 1.57,
-  "frecuencia": 0.85,
+  "cuota": 1.62,
+  "frecuencia": 0.9,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.019,
-  "movimiento": null,
-  "ventaja": 0.213,
-  "prob_aprendida": 0.64,
+  "valor_mercado": -0.047,
+  "movimiento": 0.032,
+  "ventaja": 0.283,
+  "prob_aprendida": 0.663,
   "acierto": null
  },
  "1570488|Both Teams Score|Yes": {
@@ -17832,10 +17834,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.013,
+  "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.265,
-  "prob_aprendida": 0.528,
+  "prob_aprendida": 0.529,
   "acierto": null
  },
  "1636297|To Win Either Half|Home": {
@@ -17857,7 +17859,7 @@
   "valor_mercado": -0.011,
   "movimiento": null,
   "ventaja": 0.222,
-  "prob_aprendida": 0.657,
+  "prob_aprendida": 0.659,
   "acierto": null
  },
  "1563323|Match Winner|Home": {
@@ -17879,7 +17881,7 @@
   "valor_mercado": 0.024,
   "movimiento": null,
   "ventaja": 0.135,
-  "prob_aprendida": 0.607,
+  "prob_aprendida": 0.609,
   "acierto": null
  },
  "1563323|To Win Either Half|Home": {
@@ -17901,7 +17903,7 @@
   "valor_mercado": -0.018,
   "movimiento": null,
   "ventaja": 0.183,
-  "prob_aprendida": 0.657,
+  "prob_aprendida": 0.661,
   "acierto": null
  },
  "1563331|To Win Either Half|Home": {
@@ -17942,10 +17944,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.004,
+  "valor_mercado": -0.022,
   "movimiento": 0.023,
   "ventaja": 0.156,
-  "prob_aprendida": 0.621,
+  "prob_aprendida": 0.643,
   "acierto": null
  },
  "1575249|Match Winner|Away": {
@@ -17964,10 +17966,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.031,
+  "valor_mercado": -0.022,
   "movimiento": -0.064,
   "ventaja": 0.145,
-  "prob_aprendida": 0.537,
+  "prob_aprendida": 0.535,
   "acierto": null
  },
  "1575249|Away Corners Over/Under|Over 4.5": {
@@ -17989,7 +17991,7 @@
   "valor_mercado": 0.006,
   "movimiento": null,
   "ventaja": 0.222,
-  "prob_aprendida": 0.484,
+  "prob_aprendida": 0.487,
   "acierto": null
  },
  "1570490|Total - Away|Over 0.5": {
@@ -18011,7 +18013,7 @@
   "valor_mercado": -0.027,
   "movimiento": null,
   "ventaja": 0.244,
-  "prob_aprendida": 0.569,
+  "prob_aprendida": 0.567,
   "acierto": null
  },
  "1550232|Corners Over Under|Over 8.5": {
@@ -18033,7 +18035,7 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.151,
-  "prob_aprendida": 0.54,
+  "prob_aprendida": 0.543,
   "acierto": null
  },
  "1570485|Away Corners Over/Under|Over 4.5": {
@@ -18077,7 +18079,7 @@
   "valor_mercado": -0.089,
   "movimiento": null,
   "ventaja": 0.172,
-  "prob_aprendida": 0.612,
+  "prob_aprendida": 0.614,
   "acierto": null
  },
  "1563333|Corners 1x2|Home": {
@@ -18099,7 +18101,7 @@
   "valor_mercado": 0.041,
   "movimiento": null,
   "ventaja": 0.019,
-  "prob_aprendida": 0.656,
+  "prob_aprendida": 0.658,
   "acierto": null
  },
  "1563332|Away Corners Over/Under|Over 4.5": {
@@ -18121,7 +18123,7 @@
   "valor_mercado": 0.071,
   "movimiento": null,
   "ventaja": 0.201,
-  "prob_aprendida": 0.461,
+  "prob_aprendida": 0.463,
   "acierto": null
  },
  "1635749|Home Team Total Cards|Over 1.5": {
@@ -18134,16 +18136,82 @@
   "opcion": "Over 1.5",
   "tipo": "tarjetas",
   "texto": "Villarreal ve más de 1,5 tarjetas",
-  "cuota": 1.67,
+  "cuota": 1.73,
   "frecuencia": 0.789,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.121,
+  "valor_mercado": -0.011,
+  "movimiento": 0.036,
+  "ventaja": 0.211,
+  "prob_aprendida": 0.59,
+  "acierto": null
+ },
+ "1635610|Offsides Total|Over 2.5": {
+  "partido_id": 1635610,
+  "fecha": "2026-12-09T21:00",
+  "competicion": "Champions",
+  "local": "Arsenal",
+  "visitante": "Real Madrid",
+  "mercado": "Offsides Total",
+  "opcion": "Over 2.5",
+  "tipo": "fueras de juego",
+  "texto": "Más de 2,5 fueras de juego en Arsenal–Real Madrid",
+  "cuota": 1.57,
+  "frecuencia": 0.85,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": null,
   "movimiento": null,
-  "ventaja": 0.191,
-  "prob_aprendida": 0.609,
+  "ventaja": 0.213,
+  "prob_aprendida": 0.492,
+  "acierto": null
+ },
+ "1552852|Away Corners Over/Under|Over 2.5": {
+  "partido_id": 1552852,
+  "fecha": "2026-12-12T17:15",
+  "competicion": "Ligue 1",
+  "local": "Paris Saint Germain",
+  "visitante": "Paris FC",
+  "mercado": "Away Corners Over/Under",
+  "opcion": "Over 2.5",
+  "tipo": "corners",
+  "texto": "Paris FC hace más de 2,5 córners",
+  "cuota": 1.73,
+  "frecuencia": 0.85,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.055,
+  "movimiento": null,
+  "ventaja": 0.272,
+  "prob_aprendida": 0.483,
+  "acierto": null
+ },
+ "1552848|Away Corners Over/Under|Over 3.5": {
+  "partido_id": 1552848,
+  "fecha": "2026-12-12T20:45",
+  "competicion": "Ligue 1",
+  "local": "Stade Brestois 29",
+  "visitante": "Estac Troyes",
+  "mercado": "Away Corners Over/Under",
+  "opcion": "Over 3.5",
+  "tipo": "corners",
+  "texto": "Estac Troyes hace más de 3,5 córners",
+  "cuota": 1.67,
+  "frecuencia": 0.85,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.031,
+  "movimiento": null,
+  "ventaja": 0.251,
+  "prob_aprendida": 0.464,
   "acierto": null
  }
 }

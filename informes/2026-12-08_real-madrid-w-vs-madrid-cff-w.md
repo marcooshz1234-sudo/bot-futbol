@@ -1,10 +1,10 @@
 # Real Madrid W – Madrid CFF W
 **Liga F** · Regular Season - 13 · 08/12/2026 19:00 (hora España) · Ciudad Real Madrid
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 19:23_
+_Actualizadas: 08/12 01:34_
 
 - **1X2:** 1 **1.17**  ·  X **7.00**  ·  2 **12.00**
 - **Doble oportunidad:** 1X **1.01**  ·  12 **1.08**  ·  X2 **4.50**
@@ -23,13 +23,13 @@ _Actualizadas: 07/12 19:23_
     - 3,5: más **7.00** · menos **1.08**
 - **Goles del local:**
     - 1,5: más **1.17** · menos **4.50**
-    - 2,5: más **1.53** · menos **2.38**
-    - 3,5: más **2.38** · menos **1.53**
-    - 4,5: más **4.00** · menos **1.22**
-    - 5,5: más **7.00** · menos **1.08**
+    - 2,5: más **1.57** · menos **2.25**
+    - 3,5: más **2.50** · menos **1.50**
+    - 4,5: más **4.33** · menos **1.20**
+    - 5,5: más **7.50** · menos **1.07**
 - **Goles del visitante:**
-    - 0,5: más **1.80** · menos **1.91**
-    - 1,5: más **4.50** · menos **1.17**
+    - 0,5: más **1.73** · menos **2.00**
+    - 1,5: más **4.33** · menos **1.20**
 - **Córners más/menos:**
     - 9,5: más **2.00** · menos **1.80**
 - **1X2 descanso:** 1 **1.44**  ·  X **3.25**  ·  2 **8.50**
@@ -46,6 +46,7 @@ _Actualizadas: 07/12 19:23_
 - **Win Both Halves:** 1 **2.20**  ·  2 **51.00**
 - **Results/Both Teams Score:** Home/Yes **2.38**  ·  Draw/Yes **8.00**  ·  Away/Yes **17.00**  ·  Home/No **2.20**  ·  Draw/No **29.00**  ·  Away/No **26.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **3.20**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **4.33**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.98**  ·  Menos de 4.5 **1.82**
 
 ## Estadísticas de equipo
 | | Real Madrid W (total) | Real Madrid W en casa | Madrid CFF W (total) | Madrid CFF W fuera |

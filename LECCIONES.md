@@ -1,5 +1,39 @@
 # Lecciones del bot
 
+## 2026-12-07
+
+```
+🧠 LECCIONES DEL 07/12
+Picks del bot: 1 ✅ · 1 ❌
+
+❌ Lo que falló en lo publicado:
+• Ambos marcan en Dinamo Bucuresti–Oţelul → 1 de 2 equipos que marcan
+• Cadiz o empate → Marcador: 4–3
+• Cagliari gana alguna de las dos partes → Marcador: 3–1
+• Cagliari o empate → Marcador: 3–1
+• Gana el União de Leiria → Marcador: 2–4
+• Las Palmas o empate → Marcador: 4–1
+• Malaga hace más córners → Córners: 5 – 4
+• Malaga o empate → Marcador: 6–1
+• Moreirense o empate → Marcador: 4–2
+• Más de 1,5 goles en la 2ª parte del Dinamo Bucuresti–Oţelul → Marcador: 3–0
+• Más de 1,5 goles en la 2ª parte del Sepsi OSK Sfantu Gheorghe–Corvinul Hunedoara → Marcador: 0–2
+• Más de 8,5 córners en Alverca–Moreirense → 4 de 9 córners
+• Más de 9 córners en Alverca–Moreirense → 4 de 10 córners
+• Más de 9,5 córners en Alverca–Moreirense → 4 de 10 córners
+• Oţelul marca → 0 de 1 gol
+
+❌ Fallos de los picks del bot y por qué:
+• Kike Salas comete 1+ faltas — jugó 90′ e hizo 0 (necesitaba 1)
+
+📐 Modelo: 475/771 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 70% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo tipo jugador:faltas_c: 84/141 (-11 pts)
+⬇️ castigo liga Segunda Liga: 1/3 (-4 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-06
 
 ```

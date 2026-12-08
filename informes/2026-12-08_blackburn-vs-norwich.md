@@ -1,10 +1,10 @@
 # Blackburn – Norwich
 **Championship** · Regular Season - 20 · 08/12/2026 20:45 (hora España) · Ewood Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 19:23_
+_Actualizadas: 08/12 01:34_
 
 - **1X2:** 1 **3.25**  ·  X **3.50**  ·  2 **2.10**
 - **Doble oportunidad:** 1X **1.70**  ·  12 **1.28**  ·  X2 **1.33**

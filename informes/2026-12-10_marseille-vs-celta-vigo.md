@@ -1,10 +1,10 @@
 # Marseille – Celta Vigo
-**Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España)
+**Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Orange Vélodrome
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 19:24_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **2.38**  ·  X **3.40**  ·  2 **2.88**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.30**  ·  X2 **1.53**
@@ -104,7 +104,8 @@ _Actualizadas: 07/12 19:24_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Marseille:** D. Cornelius (baja, Hip Injury); Emerson (baja, Knee Injury)
+**Celta Vigo:** A. Nunez (baja, Surgery); M. Roman (baja, Knee Injury); I. Aspas (duda, Muscle Injury)
 
 ## Enfrentamientos directos recientes
 _Sin precedentes recientes._

@@ -1,10 +1,10 @@
 # Benfica – OFI
-**Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España)
+**Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · Estádio da Luz
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **1.11**  ·  X **8.50**  ·  2 **17.00**
 - **Doble oportunidad:** 1X **1.02**  ·  12 **1.08**  ·  X2 **6.50**
@@ -109,7 +109,8 @@ _Actualizadas: 06/12 21:28_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Benfica:** L. Barreiro (baja, Thigh Injury); E. Barrenechea (baja, Knee Injury); J. Duran (baja, Leg Injury)
+**OFI:** I. Apostolakis (baja, Inactive); A. Chatzigiovanis (baja, Off the Roster); L. Dickmann (baja, Injury); B. Gonzalez (baja, Inactive); K. Kodro (baja, Injury); N. Marinakis (baja, Off the Roster); A. Poungouras (baja, Inactive)
 
 ## Enfrentamientos directos recientes
 _Sin precedentes recientes._

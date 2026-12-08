@@ -9016,7 +9016,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.1,
    "prob_cuota": 0.133
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   6,
+   1
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -9055,7 +9060,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.57,
    "prob_cuota": 0.637
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   6,
+   1
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -9075,6 +9085,11 @@
    "liga": "La Liga",
    "cuota_bet365": 1.42,
    "prob_cuota": 0.602
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   6,
+   1
+  ]
  }
 ]

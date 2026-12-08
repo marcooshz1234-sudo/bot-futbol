@@ -1,10 +1,10 @@
 # Atalanta – Genoa
 **Serie A** · Regular Season - 15 · 14/12/2026 18:30 (hora España) · New Balance Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:31_
+_Actualizadas: 08/12 01:38_
 
 - **1X2:** 1 **1.75**  ·  X **3.60**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **2.00**
@@ -12,10 +12,10 @@ _Actualizadas: 06/12 21:31_
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.33**
-    - 2,5: más **1.73** · menos **2.10**
+    - 2,5: más **1.67** · menos **2.20**
     - 3,5: más **2.75** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
-    - 5,5: más **11.00** · menos **1.05**
+    - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.50** · menos **1.50**
@@ -31,6 +31,7 @@ _Actualizadas: 06/12 21:31_
     - 2,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
     - 9,5: más **1.95** · menos **1.85**
+- **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.10**
 - **1X2 descanso:** 1 **2.30**  ·  X **2.30**  ·  2 **4.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
@@ -44,6 +45,10 @@ _Actualizadas: 06/12 21:31_
 - **Win Both Halves:** 1 **5.00**  ·  2 **17.00**
 - **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **7.50**  ·  Home/No **3.25**  ·  Draw/No **13.00**  ·  Away/No **8.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.62**
+- **Home Corners Over/Under:**
+    - 5,5: más **1.91** · menos **1.80**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.80** · menos **1.91**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
 - **Away Player Shots On Target Total:** Javison Idele **23.00**  ·  Giacomo Raspadori **13.00**  ·  Leo Ostigard **15.00**  ·  Mikael Egill Ellertsson **51.00**  ·  Mario Mitaj **41.00**  ·  Sebastian Otoa **17.00**  ·  Franck Kessie **34.00**  ·  Hamed Traore **51.00**  ·  Milutin Osmajic **17.00**  ·  Robinho Junior **51.00**  ·  Alexsandro Amorim **67.00**  ·  Cody Drameh **41.00**  ·  Elias Havel **19.00**  ·  Johan Vasquez **21.00**  ·  Giorgio Scalvini **13.00**  ·  Jacopo Mirra **15.00**  ·  Matteo Plaia **15.00**  ·  Samuel Wiafe **26.00**  ·  Mamedi Doucoure **29.00**  ·  Gael Lafont **51.00**  ·  Lukas Klisys **29.00**  ·  David Puczka **51.00**  ·  Franz-Ethan Meichtry **51.00**  ·  Marcelo Vaz **51.00**  ·  Digne Pounga **34.00**  ·  Vitinha Oliveira **13.00**  ·  Jonathan Rowe **19.00**  ·  Nicola Zalewski **29.00**  ·  Stephan El Shaarawy **41.00**  ·  Tommaso Baldanzi **41.00**  ·  Djibril Sow **21.00**  ·  Eljif Elmas **29.00**  ·  Gianluca Gaetano **41.00**  ·  Alessandro Marcandalli **23.00**  ·  Charles De Ketelaere **8.50**  ·  Davide Zappacosta **67.00**  ·  Lazar Samardzic **34.00**  ·  Mario Pasalic **23.00**  ·  Morten Frendrup **67.00**  ·  Raoul Bellanova **23.00**  ·  Sead Kolasinac **41.00**  ·  Stefano Sabelli **101.00**  ·  Junior Messias **21.00**  ·  Lorenzo Bernasconi **26.00**  ·  Ederson Silva **41.00**  ·  Kamaldeen Sulemana **26.00**  ·  Kingsley Ehizibue **81.00**  ·  Nikola Krstovic **7.50**  ·  Thomas Kristensen **15.00**  ·  Lorenzo Venturino **41.00**  ·  Gianluca Scamacca **8.50**  ·  Relja Obric **12.00**
 - **Home Player Shots:** Nikola Krstovic - 1 **1.02**  ·  Giacomo Raspadori - 1 **1.04**  ·  Charles De Ketelaere - 1 **1.03**  ·  Eljif Elmas - 1 **1.11**  ·  Davide Zappacosta - 1 **1.53**  ·  Nicola Zalewski - 1 **1.07**  ·  Jonathan Rowe - 1 **1.02**  ·  Kamaldeen Sulemana - 1 **1.07**  ·  Mario Pasalic - 1 **1.25**  ·  Lazar Samardzic - 1 **1.06**  ·  Gianluca Gaetano - 1 **1.18**  ·  Ederson Silva - 1 **1.18**  ·  Raoul Bellanova - 1 **1.44**  ·  Giorgio Scalvini - 1 **1.73**  ·  Lorenzo Bernasconi - 1 **1.73**  ·  Relja Obric - 1 **1.73**  ·  Sead Kolasinac - 1 **2.10**  ·  Gianluca Scamacca - 2 **1.07**  ·  Nikola Krstovic - 2 **1.14**  ·  Giacomo Raspadori - 2 **1.22**  ·  Charles De Ketelaere - 2 **1.20**  ·  Eljif Elmas - 2 **1.50**  ·  Davide Zappacosta - 2 **3.40**  ·  Nicola Zalewski - 2 **1.40**  ·  Jonathan Rowe - 2 **1.17**  ·  Kamaldeen Sulemana - 2 **1.40**  ·  Mario Pasalic - 2 **2.10**  ·  Lazar Samardzic - 2 **1.33**  ·  Gianluca Gaetano - 2 **1.83**  ·  Ederson Silva - 2 **1.80**  ·  Raoul Bellanova - 2 **3.00**  ·  Giorgio Scalvini - 2 **4.33**  ·  Lorenzo Bernasconi - 2 **4.33**  ·  Relja Obric - 2 **4.33**  ·  Sead Kolasinac - 2 **6.50**  ·  Gianluca Scamacca - 3 **1.25**  ·  Nikola Krstovic - 3 **1.44**  ·  Giacomo Raspadori - 3 **1.67**  ·  Charles De Ketelaere - 3 **1.57**  ·  Eljif Elmas - 3 **2.50**  ·  Davide Zappacosta - 3 **9.00**  ·  Nicola Zalewski - 3 **2.10**  ·  Jonathan Rowe - 3 **1.50**  ·  Kamaldeen Sulemana - 3 **2.10**  ·  Mario Pasalic - 3 **4.33**  ·  Lazar Samardzic - 3 **1.91**  ·  Gianluca Gaetano - 3 **3.40**  ·  Ederson Silva - 3 **3.40**  ·  Raoul Bellanova - 3 **7.00**  ·  Giorgio Scalvini - 3 **13.00**  ·  Lorenzo Bernasconi - 3 **13.00**  ·  Relja Obric - 3 **13.00**  ·  Sead Kolasinac - 3 **21.00**  ·  Gianluca Scamacca - 4 **1.62**  ·  Nikola Krstovic - 4 **2.00**  ·  Giacomo Raspadori - 4 **2.62**  ·  Charles De Ketelaere - 4 **2.38**  ·  Eljif Elmas - 4 **4.50**  ·  Davide Zappacosta - 4 **21.00**  ·  Nicola Zalewski - 4 **3.75**  ·  Jonathan Rowe - 4 **2.20**  ·  Kamaldeen Sulemana - 4 **3.75**  ·  Mario Pasalic - 4 **10.00**  ·  Lazar Samardzic - 4 **3.40**  ·  Gianluca Gaetano - 4 **7.00**  ·  Ederson Silva - 4 **7.00**  ·  Raoul Bellanova - 4 **19.00**  ·  Gianluca Scamacca - 5 **2.25**  ·  Nikola Krstovic - 5 **3.40**  ·  Giacomo Raspadori - 5 **4.50**  ·  Charles De Ketelaere - 5 **4.00**  ·  Eljif Elmas - 5 **10.00**  ·  Nicola Zalewski - 5 **7.00**  ·  Jonathan Rowe - 5 **3.50**  ·  Kamaldeen Sulemana - 5 **7.00**  ·  Mario Pasalic - 5 **21.00**  ·  Lazar Samardzic - 5 **6.50**  ·  Gianluca Gaetano - 5 **17.00**  ·  Ederson Silva - 5 **15.00**  ·  Gianluca Scamacca - 6 **3.50**  ·  Nikola Krstovic - 6 **5.50**  ·  Giacomo Raspadori - 6 **9.00**  ·  Charles De Ketelaere - 6 **8.00**  ·  Eljif Elmas - 6 **19.00**  ·  Nicola Zalewski - 6 **15.00**  ·  Jonathan Rowe - 6 **6.00**  ·  Kamaldeen Sulemana - 6 **15.00**  ·  Lazar Samardzic - 6 **13.00**  ·  Gianluca Scamacca - 7 **6.00**  ·  Nikola Krstovic - 7 **11.00**  ·  Giacomo Raspadori - 7 **17.00**  ·  Charles De Ketelaere - 7 **15.00**  ·  Gianluca Scamacca - 8 **11.00**  ·  Nikola Krstovic - 8 **19.00**  ·  Gianluca Scamacca - 9 **19.00**  ·  Jonathan Rowe - 7 **11.00**  ·  Nicola Zalewski - 7 **21.00**  ·  Jonathan Rowe - 8 **21.00**  ·  Charles De Ketelaere - 8 **21.00**  ·  Franck Kessie - 1 **1.17**  ·  Franck Kessie - 2 **1.80**  ·  Franck Kessie - 3 **3.25**  ·  Franck Kessie - 4 **7.00**  ·  Franck Kessie - 5 **15.00**  ·  Thomas Kristensen - 1 **1.62**  ·  Thomas Kristensen - 2 **3.75**  ·  Thomas Kristensen - 3 **10.00**  ·  Thomas Kristensen - 4 **21.00**  ·  Lazar Samardzic - 7 **21.00**  ·  Kamaldeen Sulemana - 7 **21.00**  ·  Jacopo Mirra - 1 **1.73**  ·  Jacopo Mirra - 2 **4.00**  ·  Jacopo Mirra - 3 **13.00**  ·  Javison Idele - 1 **1.25**  ·  Javison Idele - 2 **2.10**  ·  Digne Pounga - 1 **1.17**  ·  Matteo Plaia - 1 **1.73**  ·  Digne Pounga - 2 **1.80**  ·  Matteo Plaia - 2 **4.00**  ·  Digne Pounga - 3 **3.25**  ·  Javison Idele - 3 **4.33**  ·  Matteo Plaia - 3 **13.00**  ·  Digne Pounga - 4 **7.00**  ·  Javison Idele - 4 **10.00**  ·  Digne Pounga - 5 **15.00**  ·  Sergej Levak - 1 **1.11**  ·  Andrea Bonanomi - 2 **1.67**  ·  Isaac Isoa - 2 **4.00**  ·  Sergej Levak - 2 **1.50**  ·  Andrea Bonanomi - 3 **3.00**  ·  Isaac Isoa - 3 **13.00**  ·  Sergej Levak - 3 **2.50**  ·  Andrea Bonanomi - 4 **6.00**  ·  Sergej Levak - 4 **4.50**  ·  Andrea Bonanomi - 5 **13.00**  ·  Sergej Levak - 5 **10.00**  ·  Javison Idele - 5 **21.00**  ·  Andrea Bonanomi - 6 **21.00**  ·  Sergej Levak - 6 **19.00**  ·  Andrea Bonanomi - 1 **1.14**  ·  Isaac Isoa - 1 **1.73**  ·  Federico Steffanoni - 1 **1.30**  ·  Albert Navarro - 1 **1.73**  ·  Federico Steffanoni - 2 **2.38**  ·  Albert Navarro - 2 **4.33**  ·  Federico Steffanoni - 3 **5.00**  ·  Albert Navarro - 3 **13.00**  ·  Federico Steffanoni - 4 **13.00**  ·  Federico Steffanoni - 5 **21.00**

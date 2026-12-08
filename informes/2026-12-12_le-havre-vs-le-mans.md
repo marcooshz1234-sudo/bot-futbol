@@ -1,20 +1,20 @@
 # Le Havre – Le Mans
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Stade Océane
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:29_
+_Actualizadas: 08/12 01:37_
 
-- **1X2:** 1 **2.60**  ·  X **3.40**  ·  2 **2.60**
+- **1X2:** 1 **2.62**  ·  X **3.40**  ·  2 **2.55**
 - **Doble oportunidad:** 1X **1.50**  ·  12 **1.30**  ·  X2 **1.50**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.22** · menos **4.33**
-    - 2,5: más **1.73** · menos **2.10**
-    - 3,5: más **2.75** · menos **1.44**
-    - 4,5: más **5.00** · menos **1.17**
+    - 0,5: más **1.04** · menos **12.00**
+    - 1,5: más **1.25** · menos **4.00**
+    - 2,5: más **1.80** · menos **2.00**
+    - 3,5: más **3.00** · menos **1.40**
+    - 4,5: más **5.50** · menos **1.14**
     - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
@@ -33,6 +33,7 @@ _Actualizadas: 06/12 21:29_
 - **Córners más/menos:**
     - 8,5: más **1.73** · menos **2.00**
     - 9: más **2.02** · menos **1.78**
+- **Córners 1X2:** 1 **1.73**  ·  X **7.50**  ·  2 **2.40**
 - **1X2 descanso:** 1 **3.10**  ·  X **2.30**  ·  2 **3.10**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**

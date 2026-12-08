@@ -1,10 +1,10 @@
 # Ararat-Armenia – NEC Nijmegen
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Vazgen Sargsyan Republican Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 19:24_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **7.00**  ·  X **4.75**  ·  2 **1.40**
 - **Doble oportunidad:** 1X **2.75**  ·  12 **1.18**  ·  X2 **1.10**
@@ -107,7 +107,8 @@ _Actualizadas: 07/12 19:24_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Ararat-Armenia:** P. Ayongo (baja, Off the Roster)
+**NEC Nijmegen:** M. Bakker (baja, Off the Roster); I. Hansen-Aaroen (baja, Off the Roster); B. Nuytinck (baja, Ankle Injury); P. Sandler (baja, Injury); P. Schuurs (baja, Hamstring Injury); T. Storm (baja, Injury); A. Tahaui (baja, Off the Roster)
 
 ## Enfrentamientos directos recientes
 _Sin precedentes recientes._

@@ -1,10 +1,10 @@
 # Egnatia Rrogozhinë – Kauno Žalgiris
-**Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Demrozi Stadium
+**Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Egnatia Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 08/12 01:36_
 
 - **1X2:** 1 **1.80**  ·  X **3.60**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **1.95**

@@ -1,10 +1,10 @@
 # Crystal Palace – Manchester United
 **Premier League** · Regular Season - 15 · 13/12/2026 20:00 (hora España) · Selhurst Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:31_
+_Actualizadas: 08/12 01:38_
 
 - **1X2:** 1 **3.30**  ·  X **3.90**  ·  2 **2.00**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.25**  ·  X2 **1.33**
@@ -12,7 +12,7 @@ _Actualizadas: 06/12 21:31_
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
     - 2,5: más **1.57** · menos **2.38**
-    - 3,5: más **2.50** · menos **1.53**
+    - 3,5: más **2.38** · menos **1.57**
     - 4,5: más **4.33** · menos **1.22**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**

@@ -1,10 +1,10 @@
 # Lorient – Lille
 **Ligue 1** · Regular Season - 14 · 13/12/2026 15:00 (hora España) · Stade du Moustoir
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:30_
+_Actualizadas: 08/12 01:37_
 
 - **1X2:** 1 **3.10**  ·  X **3.10**  ·  2 **2.30**
 - **Doble oportunidad:** 1X **1.57**  ·  12 **1.36**  ·  X2 **1.36**
@@ -30,6 +30,7 @@ _Actualizadas: 06/12 21:30_
 - **Córners más/menos:**
     - 8,5: más **1.67** · menos **2.10**
     - 9: más **1.95** · menos **1.85**
+- **Córners 1X2:** 1 **2.40**  ·  X **7.50**  ·  2 **1.73**
 - **1X2 descanso:** 1 **3.75**  ·  X **2.00**  ·  2 **3.10**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.33** · menos **3.25**

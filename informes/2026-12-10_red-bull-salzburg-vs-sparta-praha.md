@@ -1,10 +1,10 @@
 # Red Bull Salzburg – Sparta Praha
 **Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · Red Bull Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **1.95**  ·  X **3.60**  ·  2 **3.70**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.28**  ·  X2 **1.80**
@@ -104,7 +104,8 @@ _Actualizadas: 06/12 21:28_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Red Bull Salzburg:** K. Boma (baja, Calf Injury); A. Chase (baja, Off the Roster); S. Kitano (baja, Ankle Injury); J. Lindstrom (baja, Thigh Injury); F. Matijasevic (baja, Off the Roster); J. Mellberg (baja, Muscle Injury); J. Moser (baja, Off the Roster); J. Omoregie (baja, Achilles Tendon Injury); D. Schmid (baja, Knee Injury); H. Tabakovic (baja, Knee Injury)
+**Sparta Praha:** E. Cobbaut (baja, Off the Roster); O. Penxa (baja, Knee Injury); H. Sochurek (baja, Surgery); E. Uchenna (baja, Groin Injury); V. Vitalyos (duda, Concussion)
 
 ## Enfrentamientos directos recientes
 - 2024-09-18 · UEFA Champions League: Sparta Praha 3-0 Red Bull Salzburg

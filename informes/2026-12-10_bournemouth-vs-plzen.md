@@ -1,10 +1,10 @@
 # Bournemouth – Plzen
 **Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · Vitality Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **1.20**  ·  X **7.00**  ·  2 **11.00**
 - **Doble oportunidad:** 1X **1.05**  ·  12 **1.10**  ·  X2 **4.33**
@@ -108,7 +108,8 @@ _Actualizadas: 06/12 21:28_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Bournemouth:** M. Aarons (baja, Off the Roster); J. Araujo (baja, Thigh Injury); B. Diakite (baja, Red Card); F. Forster (baja, Off the Roster); B. Gannon-Doak (baja, Off the Roster); D. Jebbison (baja, Off the Roster); V. Milosavljevic (baja, Off the Roster); J. Sanchez (baja, Ankle Injury); A. Toth (baja, Muscle Injury)
+**Plzen:** V. Jemelka (baja, Knee Injury); M. Tvrdon (baja, Off the Roster)
 
 ## Enfrentamientos directos recientes
 _Sin precedentes recientes._

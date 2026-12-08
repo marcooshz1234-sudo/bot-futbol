@@ -1,10 +1,10 @@
 # AC Milan – Sunderland
-**Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España)
+**Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · San Siro/Giuseppe Meazza
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **1.70**  ·  X **3.80**  ·  2 **4.75**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.25**  ·  X2 **2.10**
@@ -106,7 +106,8 @@ _Actualizadas: 06/12 21:28_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**AC Milan:** W. Bondo (baja, Off the Roster); S. Chukwueze (baja, Hip Injury); M. Gabbia (baja, Thigh Injury); M. Gila (baja, Knee Injury); R. Loftus-Cheek (baja, Thigh Injury); N. Perera (baja, Suspended); A. Rabiot (baja, Thigh Injury); A. Saelemaekers (baja, Ankle Injury)
+**Sunderland:** O. Alderete (baja, Illness); J. Angulo (baja, Off the Roster); D. Ballard (baja, Muscle Injury); B. Brobbey (baja, Muscle Injury); A. Browne (baja, Off the Roster); H. Diarra (baja, Muscle Injury); M. Ellborg (baja, Off the Roster); E. Le Fee (baja, Muscle Injury); R. Mundle (baja, Knee Injury); J. Ta Bi (baja, Off the Roster); G. Xhaka (baja, Calf Injury)
 
 ## Enfrentamientos directos recientes
 _Sin precedentes recientes._

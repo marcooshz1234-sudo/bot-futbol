@@ -1,18 +1,17 @@
 # Atletico Madrid – Valencia
 **LaLiga** · Regular Season - 16 · 13/12/2026 14:00 (hora España) · Metropolitano Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:30_
+_Actualizadas: 08/12 01:37_
 
 - **1X2:** 1 **1.30**  ·  X **5.25**  ·  2 **9.00**
 - **Doble oportunidad:** 1X **1.07**  ·  12 **1.17**  ·  X2 **3.40**
 - **Ambos marcan:** Sí **2.10**  ·  No **1.67**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.33**
-    - 2,5: más **1.73** · menos **2.10**
+    - 2,5: más **1.67** · menos **2.20**
     - 3,5: más **2.75** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
     - 5,5: más **10.00** · menos **1.06**
@@ -31,6 +30,7 @@ _Actualizadas: 06/12 21:30_
     - 1,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
     - 9,5: más **1.80** · menos **1.91**
+- **Córners 1X2:** 1 **1.14**  ·  X **11.00**  ·  2 **6.50**
 - **1X2 descanso:** 1 **1.73**  ·  X **2.50**  ·  2 **8.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**

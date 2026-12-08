@@ -1398,5 +1398,37 @@
   40.85216,
   14.26811
  ],
- "Stavanger|World": null
+ "Stavanger|World": null,
+ "Seville|World": [
+  41.01006,
+  -81.86236
+ ],
+ "Liverpool|World": [
+  53.41058,
+  -2.97794
+ ],
+ "Lens|World": [
+  50.43302,
+  2.82791
+ ],
+ "Abegondo|Spain": [
+  43.21667,
+  -8.28333
+ ],
+ "Dortmund|World": [
+  51.51494,
+  7.466
+ ],
+ "Eindhoven|World": [
+  51.44083,
+  5.47778
+ ],
+ "Stuttgart|World": [
+  48.78232,
+  9.17702
+ ],
+ "Coria del Rio|Spain": [
+  37.28766,
+  -6.0541
+ ]
 }

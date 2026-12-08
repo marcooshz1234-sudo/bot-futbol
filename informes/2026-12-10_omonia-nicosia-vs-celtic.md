@@ -1,10 +1,10 @@
 # Omonia Nicosia – Celtic
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · GSP Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 19:24_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **3.10**  ·  X **3.60**  ·  2 **2.15**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.28**  ·  X2 **1.36**
@@ -105,7 +105,8 @@ _Actualizadas: 07/12 19:24_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Omonia Nicosia:** L. Brouwers (baja, Inactive); A. Christou (baja, Inactive); F. Kitsos (baja, Inactive); L. Satka (baja, Inactive)
+**Celtic:** M. Baur (baja, Ankle Injury); L. Emenalo (baja, Off the Roster); A. Johnston (baja, Leg Injury); S. Mheuka (baja, Off the Roster); C. Osmand (baja, Hamstring Injury); J. van den Berg (baja, Off the Roster); K. Hogh (duda, Head Injury)
 
 ## Enfrentamientos directos recientes
 _Sin precedentes recientes._

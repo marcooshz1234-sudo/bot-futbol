@@ -1,7 +1,7 @@
 # Cordoba – Castellón
 **Segunda División** · Regular Season - 18 · 13/12/2026 18:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,42 +9,42 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Cordoba (total) | Cordoba en casa | Castellón (total) | Castellón fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 7 | 18 | 11 |
-| Forma (últimos 5) | VVEVE | VVVVD | VVEVV | VEVEV |
-| Balance | 8V 2E 7D | 5V 0E 2D | 13V 4E 1D | 8V 2E 1D |
-| Goles a favor / partido | 1,88 | 2,00 | 1,94 | 1,73 |
-| Goles en contra / partido | 1,71 | 1,14 | 0,28 | 0,36 |
-| Goles a favor 1ª parte | 1,00 | 1,14 | 0,89 | 0,82 |
-| Goles a favor 2ª parte | 0,88 | 0,86 | 1,06 | 0,91 |
-| Goles en contra 1ª parte | 0,53 | 0,14 | 0,17 | 0,27 |
-| Goles en contra 2ª parte | 1,18 | 1,00 | 0,11 | 0,09 |
+| Partidos analizados | 18 | 8 | 18 | 11 |
+| Forma (últimos 5) | VVVEV | VVVVV | VVEVV | VEVEV |
+| Balance | 9V 2E 7D | 6V 0E 2D | 13V 4E 1D | 8V 2E 1D |
+| Goles a favor / partido | 2,00 | 2,25 | 1,94 | 1,73 |
+| Goles en contra / partido | 1,67 | 1,12 | 0,28 | 0,36 |
+| Goles a favor 1ª parte | 0,94 | 1,00 | 0,89 | 0,82 |
+| Goles a favor 2ª parte | 1,06 | 1,25 | 1,06 | 0,91 |
+| Goles en contra 1ª parte | 0,50 | 0,12 | 0,17 | 0,27 |
+| Goles en contra 2ª parte | 1,17 | 1,00 | 0,11 | 0,09 |
 | Más de 1,5 goles | 94% | 100% | 72% | 64% |
-| Más de 2,5 goles | 82% | 71% | 39% | 45% |
-| Más de 3,5 goles | 53% | 29% | 17% | 9% |
-| Ambos marcan | 71% | 43% | 22% | 27% |
-| Portería a cero | 24% | 43% | 72% | 64% |
-| Se queda sin marcar | 6% | 14% | 17% | 18% |
-| xG a favor | 1,65 | 1,70 | 1,81 | 1,83 |
-| xG en contra | 1,59 | 1,15 | 0,96 | 0,92 |
-| Tiros / partido | 15,9 | 16,3 | 13,8 | 14,2 |
-| Tiros a puerta / partido | 5,6 | 6,0 | 4,6 | 4,8 |
-| Tiros recibidos | 12,7 | 10,4 | 8,7 | 9,1 |
-| Tiros a puerta recibidos | 4,4 | 3,3 | 2,8 | 3,1 |
+| Más de 2,5 goles | 83% | 75% | 39% | 45% |
+| Más de 3,5 goles | 56% | 38% | 17% | 9% |
+| Ambos marcan | 72% | 50% | 22% | 27% |
+| Portería a cero | 22% | 38% | 72% | 64% |
+| Se queda sin marcar | 6% | 12% | 17% | 18% |
+| xG a favor | 1,73 | 1,86 | 1,81 | 1,83 |
+| xG en contra | 1,56 | 1,16 | 0,96 | 0,92 |
+| Tiros / partido | 16,1 | 16,6 | 13,8 | 14,2 |
+| Tiros a puerta / partido | 5,7 | 6,1 | 4,6 | 4,8 |
+| Tiros recibidos | 12,6 | 10,6 | 8,7 | 9,1 |
+| Tiros a puerta recibidos | 4,4 | 3,5 | 2,8 | 3,1 |
 | Posesión media % | 55 | 55 | 61 | 60 |
-| Córners a favor | 6,4 | 7,9 | 4,6 | 4,7 |
-| Córners en contra | 3,7 | 3,6 | 3,1 | 2,6 |
-| Córners a favor 1ª parte | 3,4 | 4,7 | 2,1 | 2,2 |
-| Córners a favor 2ª parte | 3,0 | 3,1 | 2,6 | 2,5 |
-| Córners totales del partido | 10,1 | 11,4 | 7,7 | 7,4 |
-| Córners totales 1ª parte | 5,1 | 6,7 | 3,6 | 3,4 |
-| Córners totales 2ª parte | 5,0 | 4,7 | 4,1 | 4,0 |
-| Más de 8,5 córners | 69% | 86% | 50% | 45% |
-| Más de 9,5 córners | 50% | 57% | 39% | 36% |
-| Más de 10,5 córners | 44% | 57% | 22% | 36% |
-| Faltas cometidas | 16,6 | 17,6 | 12,3 | 12,2 |
-| Faltas recibidas | 13,7 | 13,4 | 14,3 | 14,7 |
-| Amarillas propias | 3,4 | 3,4 | 2,2 | 2,3 |
-| Amarillas del rival | 2,9 | 3,7 | 3,0 | 3,2 |
+| Córners a favor | 6,2 | 7,2 | 4,6 | 4,7 |
+| Córners en contra | 3,6 | 3,5 | 3,1 | 2,6 |
+| Córners a favor 1ª parte | 3,4 | 4,4 | 2,1 | 2,2 |
+| Córners a favor 2ª parte | 2,9 | 2,9 | 2,6 | 2,5 |
+| Córners totales del partido | 9,9 | 10,8 | 7,7 | 7,4 |
+| Córners totales 1ª parte | 5,1 | 6,4 | 3,6 | 3,4 |
+| Córners totales 2ª parte | 4,8 | 4,4 | 4,1 | 4,0 |
+| Más de 8,5 córners | 65% | 75% | 50% | 45% |
+| Más de 9,5 córners | 47% | 50% | 39% | 36% |
+| Más de 10,5 córners | 41% | 50% | 22% | 36% |
+| Faltas cometidas | 17,1 | 18,5 | 12,3 | 12,2 |
+| Faltas recibidas | 13,4 | 12,9 | 14,3 | 14,7 |
+| Amarillas propias | 3,2 | 3,0 | 2,2 | 2,3 |
+| Amarillas del rival | 2,9 | 3,6 | 3,0 | 3,2 |
 | Rojas / partido | 0,12 | 0,00 | 0,17 | 0,27 |
 
 ## Goles y tarjetas por tramos de minutos
@@ -53,9 +53,9 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 | 1-15' | 8 | 3 | 2 | 6 | 2 | 0 |
 | 16-30' | 6 | 4 | 4 | 6 | 0 | 1 |
 | 31-45' | 3 | 2 | 13 | 4 | 1 | 6 |
-| 46-60' | 7 | 3 | 9 | 7 | 1 | 15 |
-| 61-75' | 4 | 7 | 12 | 7 | 0 | 3 |
-| 76-90' | 4 | 10 | 25 | 5 | 1 | 17 |
+| 46-60' | 8 | 3 | 9 | 7 | 1 | 15 |
+| 61-75' | 6 | 8 | 12 | 7 | 0 | 3 |
+| 76-90' | 5 | 10 | 25 | 5 | 1 | 17 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -73,36 +73,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Cordoba
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | Segunda División | Cordoba 4-1 Las Palmas | casa | 3-3 | 19 (7) - 12 (5) | 0-3 |
 | 2026-11-29 | Segunda División | Cadiz 1-3 Cordoba | fuera | 7-2 | 19 (9) - 16 (2) | 4-3 |
 | 2026-11-22 | Segunda División | Cordoba 3-0 Oviedo | casa | 7-4 | 15 (8) - 6 (2) | 3-5 |
 | 2026-11-14 | Segunda División | Mallorca 3-3 Cordoba | fuera | 3-8 | 14 (4) - 16 (7) | 5-1 |
 | 2026-11-07 | Segunda División | Cordoba 3-0 AD Ceuta FC | casa | 11-5 | 14 (7) - 12 (5) | 3-2 |
 | 2026-10-31 | Segunda División | Celta de Vigo II 2-2 Cordoba | fuera | 7-4 | 11 (5) - 17 (7) | 2-3 |
-| 2026-10-27 | Copa del Rey | Atlético Paso 3-1 Cordoba | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Cordoba
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Isma Ruiz | M | 15 | 1345 | 2 | 1 | 10 | 0,7 | 5 | 0,3 | 17 | 21 | 1,4 | 2 | 1 |
+| Isma Ruiz | M | 16 | 1435 | 2 | 1 | 12 | 0,8 | 5 | 0,3 | 18 | 22 | 1,4 | 2 | 1 |
+| Rubén Alves | D | 16 | 1269 | 2 | 0 | 6 | 0,4 | 2 | 0,1 | 17 | 9 | 0,6 | 3 | 0 |
 | Dani Tasende | D | 15 | 1213 | 0 | 1 | 7 | 0,5 | 4 | 0,3 | 21 | 23 | 1,5 | 5 | 0 |
-| Rubén Alves | D | 15 | 1185 | 2 | 0 | 6 | 0,4 | 2 | 0,1 | 15 | 9 | 0,6 | 3 | 0 |
-| Eder García | M | 15 | 1109 | 4 | 3 | 21 | 1,4 | 10 | 0,7 | 13 | 17 | 1,1 | 3 | 0 |
-| Daniel Budesca | D | 14 | 1101 | 1 | 2 | 12 | 0,9 | 4 | 0,3 | 16 | 3 | 0,2 | 4 | 0 |
-| Percan | F | 16 | 1096 | 6 | 4 | 36 | 2,2 | 15 | 0,9 | 23 | 15 | 0,9 | 3 | 0 |
-| Cristian Carracedo | F | 13 | 1046 | 1 | 4 | 13 | 1,0 | 10 | 0,8 | 8 | 17 | 1,3 | 4 | 0 |
-| Diego Bri | F | 15 | 1015 | 4 | 3 | 27 | 1,8 | 12 | 0,8 | 26 | 23 | 1,5 | 4 | 0 |
-| Adnane Ghailan | M | 15 | 953 | 3 | 3 | 24 | 1,6 | 7 | 0,5 | 23 | 7 | 0,5 | 2 | 0 |
-| Iker Álvarez | G | 10 | 900 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 2 | 0,2 | 1 | 0 |
-| Juan Gutiérrez | D | 12 | 865 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 16 | 7 | 0,6 | 4 | 0 |
+| Daniel Budesca | D | 15 | 1191 | 1 | 2 | 12 | 0,8 | 4 | 0,3 | 16 | 3 | 0,2 | 4 | 0 |
+| Eder García | M | 16 | 1183 | 4 | 3 | 22 | 1,4 | 10 | 0,6 | 17 | 18 | 1,1 | 3 | 0 |
+| Percan | F | 17 | 1169 | 8 | 4 | 41 | 2,4 | 17 | 1,0 | 23 | 16 | 0,9 | 3 | 0 |
+| Cristian Carracedo | F | 14 | 1136 | 2 | 6 | 15 | 1,1 | 11 | 0,8 | 13 | 19 | 1,4 | 4 | 0 |
+| Diego Bri | F | 16 | 1082 | 4 | 4 | 30 | 1,9 | 13 | 0,8 | 28 | 24 | 1,5 | 4 | 0 |
+| Adnane Ghailan | M | 16 | 1037 | 3 | 3 | 26 | 1,6 | 7 | 0,4 | 27 | 7 | 0,4 | 2 | 0 |
+| Iker Álvarez | G | 11 | 990 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 2 | 0,2 | 1 | 0 |
+| Juan Gutiérrez | D | 13 | 955 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 17 | 7 | 0,5 | 4 | 0 |
 | Álex Martín | D | 10 | 637 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 11 | 7 | 0,7 | 4 | 1 |
-| Youssouf Diarra | M | 7 | 569 | 1 | 0 | 3 | 0,4 | 2 | 0,3 | 11 | 5 | 0,7 | 2 | 0 |
+| Y. Diarra | M | 8 | 585 | 1 | 0 | 3 | 0,4 | 2 | 0,2 | 12 | 5 | 0,6 | 2 | 0 |
 | Guilherme Fernandes | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,3 | 0 | 0 |
-| Enol Rodríguez | F | 12 | 333 | 1 | 1 | 12 | 1,0 | 2 | 0,2 | 7 | 10 | 0,8 | 1 | 0 |
+| Enol Rodríguez | F | 13 | 350 | 1 | 2 | 12 | 0,9 | 2 | 0,2 | 8 | 11 | 0,8 | 1 | 0 |
 | V. Sanchez | F | 10 | 307 | 2 | 0 | 12 | 1,2 | 5 | 0,5 | 13 | 8 | 0,8 | 2 | 0 |
 | Egoitz Muñoz | D | 7 | 307 | 0 | 1 | 2 | 0,3 | 0 | 0,0 | 14 | 3 | 0,4 | 2 | 0 |
-| Kevin Villodres | F | 10 | 274 | 1 | 0 | 9 | 0,9 | 5 | 0,5 | 8 | 6 | 0,6 | 2 | 0 |
+| Carlos Albarrán | D | 9 | 299 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 8 | 1 | 0,1 | 0 | 0 |
+| Kevin Villodres | F | 11 | 297 | 2 | 0 | 12 | 1,1 | 7 | 0,6 | 9 | 7 | 0,6 | 2 | 0 |
 | S. El Jebari | F | 7 | 272 | 1 | 0 | 6 | 0,9 | 2 | 0,3 | 3 | 10 | 1,4 | 1 | 0 |
-| D. Caceres | M | 10 | 229 | 0 | 0 | 4 | 0,4 | 3 | 0,3 | 9 | 4 | 0,4 | 3 | 0 |
 
 ## Últimos partidos de Castellón
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

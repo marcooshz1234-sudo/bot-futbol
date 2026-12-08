@@ -1,10 +1,10 @@
 # QPR – Wolves
 **Championship** · Regular Season - 20 · 08/12/2026 20:45 (hora España) · Loftus Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 19:23_
+_Actualizadas: 08/12 01:34_
 
 - **1X2:** 1 **3.20**  ·  X **3.25**  ·  2 **2.25**
 - **Doble oportunidad:** 1X **1.62**  ·  12 **1.33**  ·  X2 **1.36**

@@ -1,10 +1,10 @@
 # Lyon – Union St. Gilloise
-**Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · Parc Olympique Lyonnais
+**Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · Groupama Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **2.15**  ·  X **3.50**  ·  2 **3.25**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.28**  ·  X2 **1.67**
@@ -105,7 +105,8 @@ _Actualizadas: 06/12 21:28_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Lyon:** M. Bidstrup (baja, Foot Injury); L. Diarra (baja, Injury); J. Duranville (baja, Inactive); A. Gomes Rodriguez (baja, Muscle Injury); C. Mata (baja, Muscle Injury); T. Morton (baja, Groin Injury); L. Openda (baja, Leg Injury); M. Ouedraogo (baja, Knee Injury - ACL); P. Sulc (baja, Knee Injury)
+**Union St. Gilloise:** A. Ait El Hadj (baja, Off the Roster); M. Biondic (baja, Knee Injury); N. Havenaar (baja, Inactive); K. Mac Allister (baja, Knee Injury - ACL); I. Pavlic (baja, Off the Roster)
 
 ## Enfrentamientos directos recientes
 _Sin precedentes recientes._

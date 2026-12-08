@@ -1,10 +1,10 @@
 # Brighton – Monaco
-**Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Amex Stadium
+**Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · American Express Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **1.60**  ·  X **4.50**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.18**  ·  X2 **2.30**
@@ -21,7 +21,7 @@ _Actualizadas: 06/12 21:28_
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
     - 0,5: más **1.11** · menos **6.50**
-    - 1,5: más **1.53** · menos **2.38**
+    - 1,5: más **1.57** · menos **2.25**
     - 2,5: más **2.62** · menos **1.44**
     - 3,5: más **5.50** · menos **1.14**
     - 4,5: más **13.00** · menos **1.04**

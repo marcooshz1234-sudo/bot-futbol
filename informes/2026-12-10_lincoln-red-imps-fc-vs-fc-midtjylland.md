@@ -1,10 +1,10 @@
 # Lincoln Red Imps FC – FC Midtjylland
-**Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Europa Point Stadium
+**Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Victoria Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 07/12 19:24_
+_Actualizadas: 08/12 01:35_
 
 - **1X2:** 1 **9.00**  ·  X **5.00**  ·  2 **1.33**
 - **Doble oportunidad:** 1X **3.25**  ·  12 **1.17**  ·  X2 **1.07**

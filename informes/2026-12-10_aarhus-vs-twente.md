@@ -1,19 +1,19 @@
 # Aarhus – Twente
-**Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Cepheus Park
+**Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Vejlby Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:28_
+_Actualizadas: 08/12 01:36_
 
 - **1X2:** 1 **3.90**  ·  X **3.90**  ·  2 **1.80**
 - **Doble oportunidad:** 1X **1.95**  ·  12 **1.25**  ·  X2 **1.25**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
-    - 1,5: más **1.18** · menos **4.50**
-    - 2,5: más **1.62** · menos **2.25**
-    - 3,5: más **2.50** · menos **1.50**
-    - 4,5: más **4.50** · menos **1.18**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.67** · menos **2.15**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
     - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**

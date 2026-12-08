@@ -1,17 +1,17 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 769 · aciertos: 474 (62%) · beneficio a 1 € por pick: -80.48 €
+Picks ya jugados: 771 · aciertos: 475 (62%) · beneficio a 1 € por pick: -80.91 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
 | goles | 166 | 258 | 64% | -21.20 € |
-| jugador | 163 | 254 | 64% | -28.92 € |
+| jugador | 163 | 255 | 64% | -29.92 € |
 | resultado | 95 | 152 | 62% | -6.19 € |
 | tiros | 8 | 15 | 53% | -1.74 € |
 | tarjetas | 21 | 40 | 52% | -6.85 € |
-| corners | 20 | 41 | 49% | -8.02 € |
+| corners | 21 | 42 | 50% | -7.45 € |
 | fueras de juego | 1 | 7 | 14% | -5.56 € |
 | tiros a puerta | 0 | 2 | 0% | -2.00 € |
 
@@ -60,6 +60,10 @@ Picks ya jugados: 769 · aciertos: 474 (62%) · beneficio a 1 € por pick: -80.
 | Home Team Total Cards · Over 0.5 | 1 | 6 | 17% |
 
 ## Últimos días
+
+### 2026-12-07 · 1/2
+- ✅ União de Leiria hace más córners · 1.57 (2-4)
+- ❌ Kike Salas comete 1+ faltas · 1.30 (6-1)
 
 ### 2026-12-06 · 5/16
 - ✅ Andrew Moran comete 1+ faltas · 1.57 (1-1)
@@ -141,10 +145,4 @@ Picks ya jugados: 769 · aciertos: 474 (62%) · beneficio a 1 € por pick: -80.
 
 ### 2026-12-01 · 1/1
 - ✅ Dayot Upamecano: 1+ tiros · 1.40 (6-1)
-
-### 2026-11-30 · 3/4
-- ✅ Ambos marcan en Oviedo–Celta de Vigo II · 1.80 (2-2)
-- ✅ Más de 9,5 córners en Oviedo–Celta de Vigo II · 1.73 (2-2)
-- ❌ Cagliari marca · 1.53 (0-1)
-- ✅ SC Braga hace más córners · 1.28 (1-1)
 

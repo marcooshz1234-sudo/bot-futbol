@@ -1,10 +1,10 @@
 # Sunderland – Nottingham Forest
 **Premier League** · Regular Season - 15 · 13/12/2026 15:00 (hora España) · Stadium of Light
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
-_Actualizadas: 06/12 21:30_
+_Actualizadas: 08/12 01:37_
 
 - **1X2:** 1 **3.10**  ·  X **3.25**  ·  2 **2.30**
 - **Doble oportunidad:** 1X **1.57**  ·  12 **1.33**  ·  X2 **1.36**
@@ -12,7 +12,7 @@ _Actualizadas: 06/12 21:30_
 - **Goles más/menos:**
     - 0,5: más **1.07** · menos **9.00**
     - 1,5: más **1.36** · menos **3.20**
-    - 2,5: más **2.10** · menos **1.73**
+    - 2,5: más **2.20** · menos **1.67**
     - 3,5: más **4.00** · menos **1.25**
     - 4,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**

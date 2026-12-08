@@ -1,7 +1,7 @@
 # FC Voluntari – Dinamo Bucuresti
 **Liga I** · Regular Season - 19 · 13/12/2026 16:45 (hora España) · Stadionul Anghel Iordanescu
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 07/12 19:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 01:38._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,51 +9,51 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | FC Voluntari (total) | FC Voluntari en casa | Dinamo Bucuresti (total) | Dinamo Bucuresti fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 9 | 17 | 9 |
-| Forma (últimos 5) | DEEDD | EDDDV | DDDVE | DDEVV |
-| Balance | 2V 4E 12D | 2V 3E 4D | 10V 3E 4D | 3V 3E 3D |
-| Goles a favor / partido | 1,00 | 1,00 | 1,94 | 1,33 |
-| Goles en contra / partido | 2,06 | 1,33 | 0,88 | 1,22 |
-| Goles a favor 1ª parte | 0,44 | 0,56 | 0,82 | 0,67 |
-| Goles a favor 2ª parte | 0,56 | 0,44 | 1,12 | 0,67 |
-| Goles en contra 1ª parte | 1,00 | 0,67 | 0,47 | 0,78 |
-| Goles en contra 2ª parte | 1,06 | 0,67 | 0,41 | 0,44 |
-| Más de 1,5 goles | 78% | 67% | 82% | 78% |
-| Más de 2,5 goles | 72% | 56% | 53% | 44% |
-| Más de 3,5 goles | 39% | 22% | 35% | 33% |
-| Ambos marcan | 61% | 56% | 53% | 67% |
-| Portería a cero | 17% | 33% | 35% | 22% |
-| Se queda sin marcar | 28% | 22% | 12% | 11% |
+| Partidos analizados | 18 | 9 | 18 | 9 |
+| Forma (últimos 5) | DEEDD | EDDDV | VDDDV | DDEVV |
+| Balance | 2V 4E 12D | 2V 3E 4D | 11V 3E 4D | 3V 3E 3D |
+| Goles a favor / partido | 1,00 | 1,00 | 2,00 | 1,33 |
+| Goles en contra / partido | 2,06 | 1,33 | 0,83 | 1,22 |
+| Goles a favor 1ª parte | 0,44 | 0,56 | 0,89 | 0,67 |
+| Goles a favor 2ª parte | 0,56 | 0,44 | 1,11 | 0,67 |
+| Goles en contra 1ª parte | 1,00 | 0,67 | 0,44 | 0,78 |
+| Goles en contra 2ª parte | 1,06 | 0,67 | 0,39 | 0,44 |
+| Más de 1,5 goles | 78% | 67% | 83% | 78% |
+| Más de 2,5 goles | 72% | 56% | 56% | 44% |
+| Más de 3,5 goles | 39% | 22% | 33% | 33% |
+| Ambos marcan | 61% | 56% | 50% | 67% |
+| Portería a cero | 17% | 33% | 39% | 22% |
+| Se queda sin marcar | 28% | 22% | 11% | 11% |
 | xG a favor | 1,40 | 1,73 | 2,22 | 1,74 |
 | xG en contra | 2,44 | 2,17 | 0,86 | 1,01 |
-| Tiros / partido | 14,1 | 16,6 | 18,5 | 17,9 |
-| Tiros a puerta / partido | 4,3 | 5,1 | 5,4 | 4,6 |
-| Tiros recibidos | 17,7 | 14,7 | 9,9 | 10,0 |
+| Tiros / partido | 14,1 | 16,6 | 18,2 | 17,9 |
+| Tiros a puerta / partido | 4,3 | 5,1 | 5,5 | 4,6 |
+| Tiros recibidos | 17,7 | 14,7 | 10,1 | 10,0 |
 | Tiros a puerta recibidos | 5,1 | 3,3 | 3,7 | 3,9 |
 | Posesión media % | 46 | 47 | 58 | 62 |
-| Córners a favor | 4,1 | 5,6 | 6,1 | 5,7 |
-| Córners en contra | 5,1 | 4,0 | 3,4 | 3,6 |
-| Córners a favor 1ª parte | 1,7 | 2,0 | 2,9 | 2,7 |
+| Córners a favor | 4,1 | 5,6 | 5,9 | 5,7 |
+| Córners en contra | 5,1 | 4,0 | 3,5 | 3,6 |
+| Córners a favor 1ª parte | 1,7 | 2,0 | 2,8 | 2,7 |
 | Córners a favor 2ª parte | 2,3 | 3,6 | 3,2 | 3,0 |
-| Córners totales del partido | 9,2 | 9,6 | 9,5 | 9,2 |
-| Córners totales 1ª parte | 4,5 | 3,9 | 4,7 | 4,8 |
+| Córners totales del partido | 9,2 | 9,6 | 9,4 | 9,2 |
+| Córners totales 1ª parte | 4,5 | 3,9 | 4,6 | 4,8 |
 | Córners totales 2ª parte | 4,7 | 5,7 | 4,8 | 4,4 |
-| Más de 8,5 córners | 50% | 44% | 76% | 67% |
-| Más de 9,5 córners | 39% | 44% | 41% | 44% |
-| Más de 10,5 córners | 33% | 44% | 35% | 33% |
-| Faltas cometidas | 9,8 | 9,9 | 10,9 | 10,6 |
-| Faltas recibidas | 11,7 | 11,8 | 11,4 | 13,1 |
-| Amarillas propias | 1,9 | 1,8 | 2,6 | 2,2 |
+| Más de 8,5 córners | 50% | 44% | 78% | 67% |
+| Más de 9,5 córners | 39% | 44% | 39% | 44% |
+| Más de 10,5 córners | 33% | 44% | 33% | 33% |
+| Faltas cometidas | 9,8 | 9,9 | 11,1 | 10,6 |
+| Faltas recibidas | 11,7 | 11,8 | 11,6 | 13,1 |
+| Amarillas propias | 1,9 | 1,8 | 2,4 | 2,2 |
 | Amarillas del rival | 1,3 | 1,3 | 2,5 | 2,4 |
-| Rojas / partido | 0,11 | 0,00 | 0,12 | 0,00 |
+| Rojas / partido | 0,11 | 0,00 | 0,11 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles FC Voluntari | Recibe FC Voluntari | Tarjetas FC Voluntari | Goles Dinamo Bucuresti | Recibe Dinamo Bucuresti | Tarjetas Dinamo Bucuresti |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 5 | 5 | 2 | 3 | 3 |
 | 16-30' | 3 | 8 | 1 | 3 | 2 | 3 |
-| 31-45' | 1 | 5 | 2 | 9 | 3 | 9 |
-| 46-60' | 3 | 6 | 7 | 4 | 2 | 6 |
+| 31-45' | 1 | 5 | 2 | 11 | 3 | 9 |
+| 46-60' | 3 | 6 | 7 | 5 | 2 | 6 |
 | 61-75' | 5 | 4 | 5 | 4 | 2 | 13 |
 | 76-90' | 2 | 9 | 17 | 11 | 3 | 12 |
 
@@ -107,33 +107,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Dinamo Bucuresti
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | Liga I | Dinamo Bucuresti 3-0 Oţelul | casa | 3-6 | 14 (7) - 14 (3) | 0-3 |
 | 2026-11-30 | Liga I | Universitatea Craiova 3-1 Dinamo Bucuresti | fuera | 4-1 | 14 (2) - 10 (6) | 2-2 |
 | 2026-11-21 | Liga I | Dinamo Bucuresti 0-1 Petrolul Ploiesti | casa | 10-1 | 19 (2) - 8 (3) | 4-2 |
 | 2026-11-06 | Liga I | Arges Pitesti 2-1 Dinamo Bucuresti | fuera | 7-6 | 20 (5) - 8 (3) | 1-5 |
 | 2026-11-01 | Liga I | Dinamo Bucuresti 2-0 Uta Arad | casa | 7-2 | 17 (4) - 13 (4) | 2-3 |
 | 2026-10-25 | Liga I | CFR 1907 Cluj 2-2 Dinamo Bucuresti | fuera | 9-4 | 24 (7) - 10 (4) | 4-4 |
-| 2026-10-16 | Liga I | Dinamo Bucuresti 2-0 FC Botosani | casa | 7-4 | 24 (7) - 7 (2) | 3-4 |
 
 ## Jugadores de Dinamo Bucuresti
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Alberto Soro | M | 18 | 1563 | 4 | 4 | 21 | 1,2 | 9 | 0,5 | 13 | 22 | 1,2 | 3 | 0 |
+| Nikita Stoinov | D | 17 | 1534 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 6 | 17 | 1,0 | 1 | 0 |
 | Raul Opruț | D | 17 | 1523 | 0 | 0 | 9 | 0,5 | 1 | 0,1 | 15 | 13 | 0,8 | 4 | 0 |
 | Alaa Bellaarouch | G | 17 | 1507 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 3 | 0 |
-| Alberto Soro | M | 17 | 1473 | 4 | 4 | 21 | 1,2 | 9 | 0,5 | 12 | 18 | 1,1 | 3 | 0 |
-| Nikita Stoinov | D | 16 | 1444 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 6 | 15 | 0,9 | 1 | 0 |
-| Martín Pascual | D | 16 | 1413 | 5 | 0 | 20 | 1,2 | 8 | 0,5 | 25 | 16 | 1,0 | 4 | 0 |
-| Cătălin Cîrjan | M | 16 | 1389 | 4 | 2 | 26 | 1,6 | 10 | 0,6 | 21 | 9 | 0,6 | 4 | 1 |
+| Martín Pascual | D | 17 | 1503 | 5 | 0 | 21 | 1,2 | 8 | 0,5 | 27 | 17 | 1,0 | 4 | 0 |
+| Cătălin Cîrjan | M | 17 | 1412 | 4 | 2 | 27 | 1,6 | 11 | 0,6 | 23 | 9 | 0,5 | 4 | 1 |
+| Andrei Mărginean | M | 16 | 1367 | 1 | 0 | 21 | 1,3 | 4 | 0,2 | 22 | 10 | 0,6 | 3 | 0 |
 | Danny Armstrong | M | 17 | 1317 | 6 | 10 | 35 | 2,1 | 18 | 1,1 | 10 | 23 | 1,4 | 4 | 0 |
-| Andrei Mărginean | M | 15 | 1285 | 1 | 0 | 21 | 1,4 | 4 | 0,3 | 21 | 9 | 0,6 | 3 | 0 |
-| David Irimia | D | 15 | 1226 | 0 | 1 | 4 | 0,3 | 1 | 0,1 | 20 | 10 | 0,7 | 3 | 0 |
-| Mamoudou Karamoko | F | 14 | 832 | 2 | 2 | 27 | 1,9 | 11 | 0,8 | 5 | 20 | 1,4 | 0 | 0 |
-| Dean Zandbergen | F | 10 | 721 | 3 | 1 | 24 | 2,4 | 10 | 1,0 | 14 | 5 | 0,5 | 1 | 0 |
-| Alexandru Musi | F | 11 | 588 | 2 | 0 | 15 | 1,4 | 5 | 0,5 | 8 | 9 | 0,8 | 3 | 1 |
-| Diogo Pinto | M | 10 | 398 | 2 | 0 | 9 | 0,9 | 4 | 0,4 | 3 | 6 | 0,6 | 1 | 0 |
+| David Irimia | D | 16 | 1249 | 0 | 1 | 4 | 0,2 | 1 | 0,1 | 21 | 10 | 0,6 | 3 | 0 |
+| Mamoudou Karamoko | F | 15 | 874 | 3 | 2 | 28 | 1,9 | 12 | 0,8 | 6 | 20 | 1,3 | 0 | 0 |
+| Dean Zandbergen | F | 11 | 811 | 4 | 1 | 26 | 2,4 | 12 | 1,1 | 15 | 6 | 0,5 | 1 | 0 |
+| Alexandru Musi | M | 12 | 636 | 3 | 0 | 18 | 1,5 | 6 | 0,5 | 9 | 10 | 0,8 | 3 | 1 |
+| Diogo Pinto | M | 11 | 465 | 2 | 2 | 10 | 0,9 | 4 | 0,4 | 3 | 7 | 0,6 | 1 | 0 |
 | Alexandru Pop | M | 8 | 380 | 1 | 1 | 6 | 0,8 | 5 | 0,6 | 5 | 7 | 0,9 | 0 | 0 |
 | Matthias Verreth | M | 9 | 334 | 0 | 0 | 5 | 0,6 | 2 | 0,2 | 2 | 1 | 0,1 | 0 | 0 |
-| Oliver Hintsa | F | 13 | 288 | 1 | 3 | 4 | 0,3 | 1 | 0,1 | 4 | 4 | 0,3 | 1 | 0 |
-| Ianis Tarbă | F | 13 | 184 | 0 | 3 | 7 | 0,5 | 1 | 0,1 | 6 | 8 | 0,6 | 2 | 0 |
-| Darío Benavides | D | 10 | 177 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 6 | 0,6 | 0 | 0 |
+| Oliver Hintsa | F | 14 | 296 | 1 | 3 | 4 | 0,3 | 1 | 0,1 | 4 | 4 | 0,3 | 1 | 0 |
+| Darío Benavides | D | 11 | 267 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 7 | 0,6 | 0 | 0 |
+| Ianis Tarbă | M | 14 | 251 | 0 | 3 | 10 | 0,7 | 3 | 0,2 | 9 | 11 | 0,8 | 2 | 0 |
 | Imran Fetai | D | 4 | 176 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 1 | 0 |
-| Adrian Mazilu | F | 6 | 91 | 1 | 0 | 3 | 0,5 | 2 | 0,3 | 4 | 0 | 0,0 | 2 | 0 |
+| Alexandru Roșca | G | 2 | 117 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
