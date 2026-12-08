@@ -83,7 +83,7 @@
    "justa": 1.49,
    "ev": 0.306,
    "fuente": "Pinnacle",
-   "edad_h": 5.5
+   "edad_h": 5.9
   },
   {
    "local": "Aston Villa",
@@ -94,7 +94,7 @@
    "justa": 1.86,
    "ev": 0.024,
    "fuente": "Pinnacle",
-   "edad_h": 5.5
+   "edad_h": 5.9
   },
   {
    "local": "AEK Athens FC",
@@ -105,7 +105,7 @@
    "justa": 1.49,
    "ev": 0.007,
    "fuente": "Pinnacle",
-   "edad_h": 5.5
+   "edad_h": 5.9
   },
   {
    "local": "Barcelona",
@@ -116,7 +116,7 @@
    "justa": 1.82,
    "ev": 0.003,
    "fuente": "Pinnacle",
-   "edad_h": 5.5
+   "edad_h": 5.9
   },
   {
    "local": "Atletico Madrid W",
@@ -127,11 +127,11 @@
    "justa": 1.83,
    "ev": -0.016,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-08T07:06",
+  "hora": "2026-12-08T07:27",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1635696,
@@ -145,7 +145,7 @@
    "justa": 1.49,
    "ev": 0.306,
    "fuente": "Pinnacle",
-   "edad_h": 5.5,
+   "edad_h": 5.9,
    "texto": "Gana el Manchester United"
   }
  },
