@@ -146,36 +146,49 @@
   "redes-2026-12-08-datos-champions-threads": "2026-12-08T16:03",
   "prensa-1635650-ae587f10": "2026-12-08T16:03",
   "cuotabaja-2026-12-08-pick-extra-read": "2026-12-08T16:21",
-  "regla-cuota-2026-12-08-pick-extra-read": "2026-12-08T16:21"
+  "regla-cuota-2026-12-08-pick-extra-read": "2026-12-08T16:21",
+  "prohibido-2026-12-09-pick-seguro": "2026-12-08T17:17",
+  "prohibido-2026-12-09-pick-seguro-6": "2026-12-08T17:17",
+  "prohibido-2026-12-09-pick-seguro-8": "2026-12-08T17:17",
+  "prohibido-2026-12-09-pick-seguro-9": "2026-12-08T17:17",
+  "prohibido-2026-12-10-pick-seguro": "2026-12-08T17:17",
+  "prohibido-2026-12-10-pick-seguro-3": "2026-12-08T17:17",
+  "prohibido-2026-12-10-pick-seguro-6": "2026-12-08T17:17",
+  "repe-2026-12-08-1635626|Goals Over/Under - Second Half|Over 1.5": "2026-12-08T17:17",
+  "prensa-1635618-f0673dd1": "2026-12-08T17:17"
  },
  "abiertos": [
   {
-   "clave": "check-2026-12-08-combi-tiros-champions",
-   "t": "✅ Lleva ✅ en patas que aún no se han jugado (parece ganada): 🎯 COMBI DE TIROS DE CHAMPIONS 🎯"
+   "clave": "prohibido-2026-12-09-pick-seguro",
+   "t": "🚫 Lleva un mercado prohibido (Total - Home|Under 2.5): Vamos con el pick de hoy familia 🔥"
   },
   {
-   "clave": "check-2026-12-08-pick-extra-read",
-   "t": "✅ Lleva ✅ en patas que aún no se han jugado (parece ganada): Uno de tiros en Champions 👇"
+   "clave": "prohibido-2026-12-09-pick-seguro-6",
+   "t": "🚫 Lleva un mercado prohibido (Goals Over/Under|Under 3.5): Vamos con otro pick 🍀"
   },
   {
-   "clave": "cuotabaja-2026-12-08-pick-extra-read",
-   "t": "🪫 No saldrá (cuota 1.33 por debajo de 1.35): Uno de tiros en Champions 👇 (17:50)"
+   "clave": "prohibido-2026-12-09-pick-seguro-8",
+   "t": "🚫 Lleva un mercado prohibido (Total - Away|Under 2.5): Este lo tenemos claro 🔥"
   },
   {
-   "clave": "redes-2026-12-08-datos-champions-threads",
-   "t": "⏰ No ha salido en threads (15:35): 📊 CHAMPIONS SEGÚN LOS DATOS 📊"
+   "clave": "prohibido-2026-12-09-pick-seguro-9",
+   "t": "🚫 Lleva un mercado prohibido (Total - Home|Under 2.5): Este lo tenemos claro 🔥"
   },
   {
-   "clave": "repe-2026-12-08-1635618|Match Winner|Away",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-1230-x500, escalera)"
+   "clave": "prohibido-2026-12-10-pick-seguro",
+   "t": "🚫 Lleva un mercado prohibido (Total - Away|Under 2.5): Pick de hoy, con datos detrás 📊"
+  },
+  {
+   "clave": "prohibido-2026-12-10-pick-seguro-3",
+   "t": "🚫 Lleva un mercado prohibido (Home Corners Over/Under|Under 7.5): Pick que nos gusta mucho para hoy 👀"
+  },
+  {
+   "clave": "prohibido-2026-12-10-pick-seguro-6",
+   "t": "🚫 Lleva un mercado prohibido (Goals Over/Under First Half|Under 1.5): Este lo tenemos claro 🔥"
   },
   {
    "clave": "repe-2026-12-08-1635615|Away Player Shots|Luis Suarez - 3",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, combi-tres, estrella-1635615)"
-  },
-  {
-   "clave": "repe-2026-12-08-1635699|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-0030-x100, estrella-1635699)"
   },
   {
    "clave": "repe-2026-12-08-1635608|To Win Either Half|Away",
@@ -186,8 +199,8 @@
    "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-x100, loca-th-0500-tapados, loca-th-1030-x100, loca-th-1900-tapados)"
   },
   {
-   "clave": "repe-2026-12-08-1635618|Home Corners Over/Under|Over 3.5",
-   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners, loca-th-1600-lista-corners)"
+   "clave": "repe-2026-12-08-1635618|Match Winner|Away",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, escalera, loca-th-1230-x500)"
   },
   {
    "clave": "repe-2026-12-08-1635626|Corners Over Under|Over 9.5",
@@ -198,35 +211,39 @@
    "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners, loca-th-1600-lista-corners)"
   },
   {
-   "clave": "repe-2026-12-08-1635749|Away Corners Over/Under|Over 2.5",
-   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, combi-partido-1635749, pick-extra-sabah)"
-  },
-  {
    "clave": "repe-2026-12-08-1635744|Corners Over Under|Over 9.5",
    "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners, loca-th-1600-lista-corners)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635618|Home Corners Over/Under|Over 3.5",
+   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners, loca-th-1600-lista-corners)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635749|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, combi-partido-1635749)"
   },
   {
    "clave": "repe-2026-12-08-1635696|To Win Either Half|Away",
    "t": "🔁 08/12: el mismo pronóstico en 5 posts (loca-th-0030-x100, loca-th-0600-x500, loca-th-0800-reto, loca-th-1730-x50, loca-th-1930-x500)"
   },
   {
-   "clave": "repe-2026-12-08-1635626|Anytime Goal Scorer|Erling Haaland",
-   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-0030-x100, loca-th-1030-x100, loca-th-1700-escudos, loca-th-1830-escudos)"
+   "clave": "repe-2026-12-08-1635749|Total - Away|Over 0.5",
+   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-0030-x100, loca-th-1130-x50, loca-th-1730-x50, combi-partido-1635749)"
   },
   {
-   "clave": "repe-2026-12-08-1635749|Total - Away|Over 0.5",
-   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-0030-x100, loca-th-1130-x50, combi-partido-1635749, loca-th-1730-x50)"
+   "clave": "repe-2026-12-08-1635626|Anytime Goal Scorer|Erling Haaland",
+   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-0030-x100, loca-th-1030-x100, loca-th-1700-escudos, loca-th-1830-escudos)"
   },
   {
    "clave": "repe-2026-12-08-1635633|Total - Away|Over 0.5",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-1030-x100, loca-th-1530-x100)"
   },
   {
-   "clave": "repe-2026-12-08-1635626|Away Player Shots|Erling Haaland - 3",
+   "clave": "repe-2026-12-08-1635626|Home Player Shots|Anthony Gordon - 3",
    "t": "🔁 08/12: el mismo pronóstico en 5 posts (loca-th-0200-duelo, loca-th-0930-tiros, loca-th-1630-duelo, loca-th-1700-escudos, loca-th-1830-escudos)"
   },
   {
-   "clave": "repe-2026-12-08-1635626|Home Player Shots|Anthony Gordon - 3",
+   "clave": "repe-2026-12-08-1635626|Away Player Shots|Erling Haaland - 3",
    "t": "🔁 08/12: el mismo pronóstico en 5 posts (loca-th-0200-duelo, loca-th-0930-tiros, loca-th-1630-duelo, loca-th-1700-escudos, loca-th-1830-escudos)"
   },
   {
@@ -234,20 +251,20 @@
    "t": "🔁 08/12: el mismo pronóstico en 5 posts (loca-th-0500-tapados, loca-th-0800-reto, loca-th-1300-x1000, loca-th-1900-tapados, loca-th-1930-x500)"
   },
   {
+   "clave": "repe-2026-12-08-1635626|To Score In Both Halves By Teams|Home",
+   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-0600-x500, loca-th-0800-reto, loca-th-1300-x1000, loca-th-1930-x500)"
+  },
+  {
    "clave": "repe-2026-12-08-1635633|Away Player Shots|Emmanuel Ayaosi - 2",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1000-duelo, loca-th-1930-x500)"
   },
   {
+   "clave": "repe-2026-12-08-1635696|Total - Away|Over 1.5",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1230-x500, loca-th-1530-x100)"
+  },
+  {
    "clave": "repe-2026-12-08-1635749|Results/Both Teams Score|Home/Yes",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1030-x100, loca-th-1230-x500)"
-  },
-  {
-   "clave": "repe-2026-12-08-1635696|Total - Away|Over 1.5",
-   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-0600-x500, loca-th-1230-x500, loca-th-1530-x100, datos-champions)"
-  },
-  {
-   "clave": "repe-2026-12-08-1635626|To Score In Both Halves By Teams|Home",
-   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-0600-x500, loca-th-0800-reto, loca-th-1300-x1000, loca-th-1930-x500)"
   },
   {
    "clave": "repe-2026-12-08-1635699|Away Player Shots|Carlos Forbs - 2",
@@ -270,24 +287,77 @@
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-1130-x50, pick-seguro-4, loca-th-1730-x50)"
   },
   {
+   "clave": "repe-2026-12-08-1635626|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-1700-escudos, loca-th-1830-escudos, estrella-1635626)"
+  },
+  {
+   "clave": "prensa-1635618-f0673dd1",
+   "t": "📰 Aston Villa–Paris Saint Germain: «Aston Villa y PSG chocan en la Champions con bajas clave en ambos planteles» (懂球帝) · tenemos 2 post(s) de este partido: loca-th-1730-x50, loca-th-1930-x500"
+  },
+  {
+   "clave": "prensa-1635699-ARabiot",
+   "t": "📰 Napoli–Club Brugge KV: «Rabiot sufre lesión en el muslo izquierdo y estará fuera varias semanas con el Milan» (懂球帝) · tenemos 3 post(s) de este partido: loca-th-1730-x50, loca-th-1900-tapados, loca-th-1930-x500"
+  },
+  {
    "clave": "prensa-1635633-HKane",
-   "t": "📰 Bayern München–Slavia Praha: «Tuchel dice que Kane va \"un poco adelantado\" en su recuperación de la lesión del muslo» (懂球帝) · tenemos 2 post(s) de este partido: combi-tiros-champions, loca-th-1930-x500"
+   "t": "📰 Bayern München–Slavia Praha: «Tuchel dice que Kane va \"un poco adelantado\" en su recuperación de la lesión del muslo» (懂球帝) · tenemos 1 post(s) de este partido: loca-th-1930-x500"
   },
   {
    "clave": "regla-escudos-2026-12-08-combi-partido-1635749",
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Os dejo la combi del Villarreal – Sabah FA ⭐🔥» (18:10)"
   },
   {
-   "clave": "regla-cuota-2026-12-08-pick-extra-read",
-   "t": "📏 Regla (cuota): cuota 1.33 por debajo de 1.35 · «Uno de tiros en Champions 👇» (17:50)"
-  },
-  {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-08T17:04",
+ "revisado": "2026-12-08T17:17",
  "historial": [
+  {
+   "hora": "2026-12-08T17:17",
+   "t": "🚫 Lleva un mercado prohibido (Total - Home|Under 2.5): Vamos con el pick de hoy familia 🔥",
+   "k": "prohibido-2026-12-09-pick-seguro"
+  },
+  {
+   "hora": "2026-12-08T17:17",
+   "t": "🚫 Lleva un mercado prohibido (Goals Over/Under|Under 3.5): Vamos con otro pick 🍀",
+   "k": "prohibido-2026-12-09-pick-seguro-6"
+  },
+  {
+   "hora": "2026-12-08T17:17",
+   "t": "🚫 Lleva un mercado prohibido (Total - Away|Under 2.5): Este lo tenemos claro 🔥",
+   "k": "prohibido-2026-12-09-pick-seguro-8"
+  },
+  {
+   "hora": "2026-12-08T17:17",
+   "t": "🚫 Lleva un mercado prohibido (Total - Home|Under 2.5): Este lo tenemos claro 🔥",
+   "k": "prohibido-2026-12-09-pick-seguro-9"
+  },
+  {
+   "hora": "2026-12-08T17:17",
+   "t": "🚫 Lleva un mercado prohibido (Total - Away|Under 2.5): Pick de hoy, con datos detrás 📊",
+   "k": "prohibido-2026-12-10-pick-seguro"
+  },
+  {
+   "hora": "2026-12-08T17:17",
+   "t": "🚫 Lleva un mercado prohibido (Home Corners Over/Under|Under 7.5): Pick que nos gusta mucho para hoy 👀",
+   "k": "prohibido-2026-12-10-pick-seguro-3"
+  },
+  {
+   "hora": "2026-12-08T17:17",
+   "t": "🚫 Lleva un mercado prohibido (Goals Over/Under First Half|Under 1.5): Este lo tenemos claro 🔥",
+   "k": "prohibido-2026-12-10-pick-seguro-6"
+  },
+  {
+   "hora": "2026-12-08T17:17",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-1700-escudos, loca-th-1830-escudos, estrella-1635626)",
+   "k": "repe-2026-12-08-1635626|Goals Over/Under - Second Half|Over 1.5"
+  },
+  {
+   "hora": "2026-12-08T17:17",
+   "t": "📰 Aston Villa–Paris Saint Germain: «Aston Villa y PSG chocan en la Champions con bajas clave en ambos planteles» (懂球帝) · tenemos 2 post(s) de este partido: loca-th-1730-x50, loca-th-1930-x500",
+   "k": "prensa-1635618-f0673dd1"
+  },
   {
    "hora": "2026-12-08T16:21",
    "t": "🪫 No saldrá (cuota 1.33 por debajo de 1.35): Uno de tiros en Champions 👇 (17:50)",
@@ -542,51 +612,6 @@
    "hora": "2026-12-08T00:03",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0800-reto, loca-th-1300-x1000)",
    "k": "repe-2026-12-08-1635626|To Score In Both Halves By Teams|Home"
-  },
-  {
-   "hora": "2026-12-08T00:03",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1300-x1000, loca-th-1430-tiros)",
-   "k": "repe-2026-12-08-1635699|Away Player Shots|Carlos Forbs - 2"
-  },
-  {
-   "hora": "2026-12-08T00:03",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-1030-x100, loca-th-1230-x500, loca-th-1430-tiros)",
-   "k": "repe-2026-12-08-1635699|Away Player Shots|Nicolo Tresoldi - 3"
-  },
-  {
-   "hora": "2026-12-08T00:03",
-   "t": "⭐ Barcelona–Manchester City: «Barcelona vs Manchester City: Jordi Roura advierte por las bajas de Yamal, Pedri y De Jong» (365Scores). «🏆 MARTES | CHAMPIONS LEAGUE - GANADORES ⚽» (09:00) va a favor de ese equipo: te propongo quitarlo",
-   "k": "estrella-2026-12-08-ganadores-champions-LamineYamal"
-  },
-  {
-   "hora": "2026-12-07T23:24",
-   "t": "⏰ No ha salido en threads ni instagram (23:00): 🔥⚽ COMBILOCAS — ¡3 PICKS PARA MAÑANA! 🍀",
-   "k": "redes-2026-12-08-picks-manana-threads-instagram"
-  },
-  {
-   "hora": "2026-12-07T23:24",
-   "t": "✅ Lleva ✅ en patas que aún no se han jugado (parece ganada): 🔥 6 DE 7 EN VERDE HOY EN TELEGRAM 🔥",
-   "k": "check-2026-12-07-resumen-threads"
-  },
-  {
-   "hora": "2026-12-07T23:13",
-   "t": "📰 Barcelona–Manchester City: «Kovačić viaja a Barcelona con City, pero sigue siendo duda» (KarloBag.eu) · tenemos 4 post(s) de este partido: ganadores-champions, lista-europa-1, combi-tres, lista-europa-2",
-   "k": "prensa-1635626-a5989171"
-  },
-  {
-   "hora": "2026-12-07T22:51",
-   "t": "⏰ No ha salido en threads ni instagram (22:30): 💥 COMBI BARCELONA – MANCHESTER CITY 💥",
-   "k": "redes-2026-12-08-loca-th-noche-2230-escudos-threads-instagram"
-  },
-  {
-   "hora": "2026-12-07T21:42",
-   "t": "🖼️ Sale a las 21:45 y su foto no está hecha (o es vieja): PARA DENTRO SEÑORES ✅🤑",
-   "k": "foto-2026-12-07-verde-auto-2026-12-07-escalera"
-  },
-  {
-   "hora": "2026-12-07T21:21",
-   "t": "⏰ No ha salido en threads (20:00): 🃏 LA DE LOS TAPADOS 🃏",
-   "k": "redes-2026-12-07-loca-th-2000-tapados-threads"
   }
  ]
 }
