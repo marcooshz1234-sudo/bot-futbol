@@ -27199,5 +27199,22 @@
     "texto": "🪜 Reto escalera · Día 3/7\n\n✅ Día 2 superado: 40,40€ → 69,89€\n\n🇫🇷 Gana el PSG (en Villa Park, 21:00)\n\n👨‍💻 El PSG ha ganado 9 de sus últimos 10 y no ha perdido ninguno.\n👨‍💻 El Aston Villa solo ha ganado 2 de sus últimos 10.\n\n📈 Cuota @1,85\n💶 69,89€ → 129,30€",
     "excepcion_cuota": true,
     "nota": "08/12 11:19 Marcos: «¿y la escalera?». Norma del 07/12: escalera de una cosa @1,6–2,1 → excepción al tope de 1,80"
+  },
+  {
+    "id": "2026-12-08-combi-tiros-champions",
+    "fecha": "2026-12-08T20:00",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1635633|Home Player Shots|Dayot Upamecano - 1",
+      "1635615|Home Player Shots|Nahuel Molina - 1"
+    ],
+    "cuotas": [
+      1.53,
+      1.4
+    ],
+    "texto": "🎯 COMBI DE TIROS DE CHAMPIONS 🎯\n\n🇩🇪 BAYERN – SLAVIA PRAGA · 21:00\n✅ Upamecano 1+ tiro @1,53\n👨‍💻 Ha tirado en sus 7 últimos partidos de titular (7/7)\n\n🇮🇹 ROMA – SPORTING · 21:00\n✅ Nahuel Molina 1+ tiro @1,40\n👨‍💻 Ha tirado en sus 6 últimos partidos de titular (6/6)\n\n💰 CUOTA 2,14\n✅ Alineaciones confirmadas: los dos son titulares\n\n🔞 Juega con cabeza",
+    "nota": "08/12 11:28 Marcos: «la de dos está bien»; solo con los dos titulares (alineacion_tg)"
   }
 ]

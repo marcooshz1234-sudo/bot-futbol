@@ -20,9 +20,15 @@ ULTIMO = timedelta(minutes=10)     # a partir de aquí, sin alineación no sale
 CADA = timedelta(minutes=8)        # no pedir el mismo partido más a menudo
 
 
+def _de_jugador(s):
+    partes = str(s).split("|", 2)
+    return len(partes) == 3 and "Player" in partes[1] and " - " in partes[2]
+
+
 def es_de_jugador(p):
-    sel = p.get("sel") or []
-    return len(sel) == 1 and "Player" in sel[0].split("|")[1] and " - " in sel[0].split("|", 2)[2]
+    # 08/12 (Marcos: combi de tiros Upamecano + Molina «asegurarse de que son titulares»): también combis con
+    # varias patas de jugador (antes solo el pick suelto de una pata)
+    return any(_de_jugador(s) for s in p.get("sel") or [])
 
 
 def _jugador_y_partido(p):
@@ -64,9 +70,21 @@ def titulares(fid, ahora, api=None):
 
 
 def estado(p, ahora, api=None):
-    """None si no es pick de jugador. Si lo es: ("espera", hora_desde) / ("sale", None) / ("no", motivo)."""
+    """None si no es pick de jugador. Si lo es: ("espera", hora_desde) / ("sale", None) / ("no", motivo).
+    Con varias patas de jugador: sale solo si TODOS son titulares; con uno que no, no sale."""
     if not es_de_jugador(p):
         return None
+    patas = [s for s in p.get("sel") or [] if _de_jugador(s)]
+    if len(patas) > 1:
+        res = [estado(dict(p, sel=[s]), ahora, api) for s in patas]
+        no = next((r for r in res if r and r[0] == "no"), None)
+        if no:
+            return no
+        esp = [r for r in res if r and r[0] == "espera"]
+        if esp:
+            return max(esp, key=lambda r: r[1] or ahora)
+        return ("sale", None)
+    p = dict(p, sel=patas)
     fid, jugador = _jugador_y_partido(p)
     ini = inicio(fid)
     if not ini:
