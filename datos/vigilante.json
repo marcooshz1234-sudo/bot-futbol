@@ -156,12 +156,12 @@
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (pick-seguro-2, loca-th-0300-x50, loca-th-1000-duelo)"
   },
   {
-   "clave": "repe-2026-12-08-1635749|Total - Away|Over 0.5",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (combi-partido-1635749, loca-th-0030-x100, loca-th-1130-x50)"
-  },
-  {
    "clave": "repe-2026-12-08-1635749|Away Corners Over/Under|Over 2.5",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (combi-partido-1635749, loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635749|Total - Away|Over 0.5",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (combi-partido-1635749, loca-th-0030-x100, loca-th-1130-x50)"
   },
   {
    "clave": "repe-2026-12-08-1635699|Goals Over/Under - Second Half|Over 1.5",
@@ -184,7 +184,7 @@
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners)"
   },
   {
-   "clave": "repe-2026-12-08-1635618|Home Corners Over/Under|Over 3.5",
+   "clave": "repe-2026-12-08-1635744|Corners Over Under|Over 9.5",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners)"
   },
   {
@@ -192,28 +192,28 @@
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners)"
   },
   {
-   "clave": "repe-2026-12-08-1635744|Corners Over Under|Over 9.5",
+   "clave": "repe-2026-12-08-1635618|Home Corners Over/Under|Over 3.5",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners)"
-  },
-  {
-   "clave": "repe-2026-12-08-1635626|Anytime Goal Scorer|Erling Haaland",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-escudos, loca-th-0030-x100, loca-th-1030-x100)"
-  },
-  {
-   "clave": "repe-2026-12-08-1635626|Home Player Shots|Anthony Gordon - 3",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-escudos, loca-th-0200-duelo, loca-th-0930-tiros)"
   },
   {
    "clave": "repe-2026-12-08-1635626|Away Player Shots|Erling Haaland - 3",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-escudos, loca-th-0200-duelo, loca-th-0930-tiros)"
   },
   {
-   "clave": "repe-2026-12-08-1635633|Total - Away|Over 0.5",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0300-x50, loca-th-1030-x100)"
+   "clave": "repe-2026-12-08-1635626|Home Player Shots|Anthony Gordon - 3",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-escudos, loca-th-0200-duelo, loca-th-0930-tiros)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635626|Anytime Goal Scorer|Erling Haaland",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-escudos, loca-th-0030-x100, loca-th-1030-x100)"
   },
   {
    "clave": "repe-2026-12-08-1635696|To Win Either Half|Away",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0600-x500, loca-th-0800-reto)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635633|Total - Away|Over 0.5",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0300-x50, loca-th-1030-x100)"
   },
   {
    "clave": "repe-2026-12-08-1635696|Total - Away|Over 1.5",
@@ -224,12 +224,12 @@
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-0800-reto, loca-th-1300-x1000)"
   },
   {
-   "clave": "repe-2026-12-08-1635626|To Score In Both Halves By Teams|Home",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0800-reto, loca-th-1300-x1000)"
-  },
-  {
    "clave": "repe-2026-12-08-1635749|Results/Both Teams Score|Home/Yes",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1030-x100, loca-th-1230-x500)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635626|To Score In Both Halves By Teams|Home",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0800-reto, loca-th-1300-x1000)"
   },
   {
    "clave": "repe-2026-12-08-1635699|Away Player Shots|Carlos Forbs - 2",
@@ -256,14 +256,6 @@
    "t": "📰 Aston Villa–Paris Saint Germain: «Ni el Balón de Oro se salva: la ola de lesiones que golpea a Harry Kane, Lamine Yamal y el fútbol europeo | El» (El Colombiano) · tenemos 8 post(s) de este partido: ganadores-champions, estrella-1635618, loca-th-0300-x50, loca-th-0700-lista-corners, loca-th-0800-reto, loca-th-1130-x50, loca-th-1230-x500, loca-th-1300-x1000"
   },
   {
-   "clave": "prensa-1635610-KylianMbappé",
-   "t": "📰 Arsenal–Real Madrid: «Mbappé recibe buenas noticias sobre su lesión antes del viaje del Real Madrid al Arsenal» (Tribuna.com) · tenemos 2 post(s) de este partido: ganadores-champions, pick-seguro-3"
-  },
-  {
-   "clave": "prensa-1635687-96c26be0",
-   "t": "📰 Liverpool–FC Porto: «¡Nada le sale! Santi Giménez se lesiona el tobillo y no entrenó con el Porto este lunes» (Estadio Deportes) · tenemos 1 post(s) de este partido: ganadores-champions"
-  },
-  {
    "clave": "regla-escudos-2026-12-08-combi-partido-1635749",
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Os dejo la combi del Villarreal – Sabah FA ⭐🔥» (18:10)"
   },
@@ -272,7 +264,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-08T01:15",
+ "revisado": "2026-12-08T01:26",
  "historial": [
   {
    "hora": "2026-12-08T01:15",
