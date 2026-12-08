@@ -6105,5 +6105,37 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-08-pick-extra-sporting",
+    "fecha": "2026-12-08T19:55",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1635615|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "texto": "Otro de Champions, familia 👇\n📈 De las que hemos estudiado bien\n\n⭐ Roma – Sporting · 21:00\n\n🍀 El Sporting marca @1,44\n\n👨‍💻 El Sporting ha marcado en 9 de sus últimos 10.\n👨‍💻 La Roma ha encajado en 7 de sus últimos 10.\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "nota": "08/12 10:52 Marcos: quita Birmingham y mete un par más de Champions · 19:52 repuesto en cola: la recogida de las 17:12 lo borró de auto.json"
+  },
+  {
+    "id": "2026-12-08-combi-tiros-champions",
+    "fecha": "2026-12-08T20:00",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1635633|Home Player Shots|Dayot Upamecano - 1",
+      "1635615|Home Player Shots|Nahuel Molina - 1"
+    ],
+    "cuotas": [
+      1.53,
+      1.4
+    ],
+    "texto": "🎯 COMBI DE TIROS DE CHAMPIONS 🎯\n\n🇩🇪 BAYERN – SLAVIA PRAGA · 21:00\n✅ Upamecano 1+ tiro @1,53\n👨‍💻 Ha tirado en sus 7 últimos partidos de titular (7/7)\n\n🇮🇹 ROMA – SPORTING · 21:00\n✅ Nahuel Molina 1+ tiro @1,40\n👨‍💻 Ha tirado en sus 6 últimos partidos de titular (6/6)\n\n💰 CUOTA 2,14\n✅ Alineaciones confirmadas: los dos son titulares\n\n🔞 Juega con cabeza",
+    "nota": "08/12 11:28 Marcos: «la de dos está bien»; solo con los dos titulares (alineacion_tg) · 19:52 repuesto en cola: la recogida de las 17:12 lo borró de auto.json"
   }
 ]
