@@ -153,18 +153,6 @@
    "t": "✅ Lleva ✅ en patas que aún no se han jugado (parece ganada): Uno de tiros en Champions 👇"
   },
   {
-   "clave": "repe-2026-12-08-1635699|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-0030-x100, estrella-1635699)"
-  },
-  {
-   "clave": "repe-2026-12-08-1635608|To Win Either Half|Away",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-0030-x100, loca-th-1030-x100)"
-  },
-  {
-   "clave": "repe-2026-12-08-1635615|Away Player Shots|Luis Suarez - 3",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, combi-tres, estrella-1635615)"
-  },
-  {
    "clave": "repe-2026-12-08-1635618|Match Winner|Away",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-1230-x500, escalera)"
   },
@@ -173,8 +161,16 @@
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-0500-tapados, loca-th-1030-x100)"
   },
   {
-   "clave": "repe-2026-12-08-1635626|Corners Over Under|Over 9.5",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners)"
+   "clave": "repe-2026-12-08-1635699|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-0030-x100, estrella-1635699)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635615|Away Player Shots|Luis Suarez - 3",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, combi-tres, estrella-1635615)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635608|To Win Either Half|Away",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, loca-th-0030-x100, loca-th-1030-x100)"
   },
   {
    "clave": "repe-2026-12-08-1635618|Home Corners Over/Under|Over 3.5",
@@ -186,6 +182,10 @@
   },
   {
    "clave": "repe-2026-12-08-1635633|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635626|Corners Over Under|Over 9.5",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners)"
   },
   {
@@ -205,16 +205,12 @@
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0500-tapados, loca-th-0800-reto, loca-th-1300-x1000)"
   },
   {
-   "clave": "repe-2026-12-08-1635626|To Score In Both Halves By Teams|Home",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0800-reto, loca-th-1300-x1000)"
-  },
-  {
    "clave": "repe-2026-12-08-1635749|Results/Both Teams Score|Home/Yes",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1030-x100, loca-th-1230-x500)"
   },
   {
-   "clave": "prensa-1635633-AngelPérez",
-   "t": "📰 Bayern München–Slavia Praha: «Florentino Pérez recibe el alta tras ser operado: \"Iniciará un periodo de convalecencia domiciliaria\"» (El Desmarque) · tenemos 2 post(s) de este partido: lista-europa-2, combi-tiros-champions"
+   "clave": "repe-2026-12-08-1635626|To Score In Both Halves By Teams|Home",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-0800-reto, loca-th-1300-x1000)"
   },
   {
    "clave": "prensa-1635633-HKane",
@@ -233,7 +229,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-08T13:15",
+ "revisado": "2026-12-08T13:25",
  "historial": [
   {
    "hora": "2026-12-08T13:15",
