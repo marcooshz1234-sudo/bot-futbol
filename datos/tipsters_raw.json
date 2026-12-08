@@ -25982,22 +25982,6 @@
  ],
  "Messi apuestas": [
   {
-   "id": "-1004443249454/2542",
-   "fecha": "2026-12-06T08:30",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-06T08:34",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2542.jpg"
-  },
-  {
-   "id": "-1004443249454/2545",
-   "fecha": "2026-12-06T08:31",
-   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kVL7l",
-   "foto": true,
-   "visto": "2026-12-06T08:34",
-   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2545.jpg"
-  },
-  {
    "id": "-1004443249454/2544",
    "fecha": "2026-12-06T08:31",
    "texto": "",
@@ -27568,16 +27552,25 @@
    "foto": true,
    "visto": "2026-12-08T18:17",
    "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2747.jpg"
+  },
+  {
+   "id": "-1004443249454/2749",
+   "fecha": "2026-12-08T19:47",
+   "texto": "Agregar a su boleto de apuestas: https://www.bet365.bet.ar/s/r/kcDcd",
+   "foto": true,
+   "visto": "2026-12-08T19:49",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2749.jpg"
+  },
+  {
+   "id": "-1004443249454/2748",
+   "fecha": "2026-12-08T19:47",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T19:49",
+   "foto_ruta": "datos/tipsters_fotos/Messi_apuestas_2748.jpg"
   }
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
-  {
-   "id": "-1002685171001/11272",
-   "fecha": "2026-11-30T20:37",
-   "texto": "MONEDAS A ESTA CUOTA 26⬇️\n\nhttps://www.threads.com/share/BAtMUkvGnI",
-   "foto": false,
-   "visto": "2026-11-30T20:43"
-  },
   {
    "id": "-1002685171001/11273",
    "fecha": "2026-11-30T23:14",
@@ -29048,6 +29041,13 @@
    "texto": "VAMOS AL LÍO SEÑORES🔥\nQUIERO VERLOS ACTIVOS Y EMPEZAMOS!",
    "foto": false,
    "visto": "2026-12-08T19:27"
+  },
+  {
+   "id": "-1002685171001/11484",
+   "fecha": "2026-12-08T19:45",
+   "texto": "VAMOS AL LÍO SEÑORES⬇️",
+   "foto": false,
+   "visto": "2026-12-08T19:49"
   }
  ]
 }
