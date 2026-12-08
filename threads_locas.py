@@ -25,6 +25,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).parent
 PUB = RAIZ / "publicaciones"
+DATOS = RAIZ / "datos"
 DIA_INI, DIA_FIN = 9, 1          # de 09:00 a 01:00 cada 30 min; de 01:00 a 09:00 cada hora
 HUECO_DIA, HUECO_NOCHE = 30, 60   # 07/12: otra vez cada media hora (Marcos)
 MARGEN_INICIO = 15               # el partido tiene que empezar al menos 15 min después del post
@@ -1062,9 +1063,12 @@ def posts_noche(hoy, ahora=None):
 def posts(dia, desde=None, sin_locas=False):
     """Los posts para publicaciones/auto.json (solo Threads). sin_locas: no cuentan las locas ya puestas (rehacer)."""
     ya = []
+    cancelados = set((leer(PUB / "control.json", {}) or {}).get("cancelados") or [])   # 08/12: no ocupan hueco
     for f in ("auto.json", "cola.json"):
         for p in leer(PUB / f, []) or []:
             if sin_locas and "-loca-th-" in p["id"] and not any((p.get("redes") or {}).values()):
+                continue
+            if p["id"] in cancelados:
                 continue
             if p.get("fecha", "")[:10] == dia and "threads" in (p.get("solo_en") or ["threads"]) \
                     and not re.search(r"verde|rojo|balance|resumen", p["id"]) and not solo_telegram(p):
@@ -1156,6 +1160,33 @@ def guardar(ps):
     (PUB / "auto.json").write_text(json.dumps(auto, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+RELLENO = DATOS / "locas_relleno.json"
+RELLENO_CADA = 60   # minutos
+
+
+def rellenar(hoy, ahora=None):
+    """07-08/12 (Marcos: «arregla el bot para que vuelva a seguir subiendo como antes, un montón de cosas al día en
+    Threads»): el plan se hacía una vez al día y los huecos que quedaban (posts cancelados, partidos que entran tarde,
+    un plan corto) se quedaban vacíos: dos tardes seguidas sin nada de 13:30 a 18:00. Ahora, cada hora de 8 a 22,
+    se rehace el plan desde dentro de 20 min y se guardan solo los posts nuevos (los que ya hay no se tocan)."""
+    from bot import MADRID
+    ahora = ahora or datetime.now(MADRID)
+    if not (8 <= ahora.hour < 22):
+        return []
+    est = leer(RELLENO, {}) or {}
+    ult = est.get(hoy)
+    if ult and (ahora - datetime.fromisoformat(ult)).total_seconds() < RELLENO_CADA * 60:
+        return []
+    ps = posts(hoy, desde=ahora + timedelta(minutes=20))
+    ids = {p["id"] for p in leer(PUB / "auto.json", []) or []}
+    nuevos = [p for p in ps if p["id"] not in ids]
+    if nuevos:
+        guardar(nuevos)
+        print(f"threads_locas: {len(nuevos)} huecos rellenados ({', '.join(p['fecha'][11:] for p in nuevos)})")
+    RELLENO.write_text(json.dumps({hoy: ahora.isoformat(timespec="minutes")}) + "\n", encoding="utf-8")
+    return nuevos
+
+
 if __name__ == "__main__":
     from bot import MADRID
     hoy = datetime.now(MADRID).strftime("%Y-%m-%d")
@@ -1165,6 +1196,8 @@ if __name__ == "__main__":
             ps = posts(hoy)
             guardar(ps)
             print(f"threads_locas: {len(ps)} posts para {hoy}")
+        else:
+            rellenar(hoy)
         manana = (datetime.now(MADRID) + timedelta(days=1)).strftime("%Y-%m-%d")
         if datetime.now(MADRID).hour >= 20 and not any(p["id"].startswith(f"{manana}-loca-th-noche-") for p in auto):
             ps = posts_noche(hoy)   # 16/11: la noche, con lo de mañana
