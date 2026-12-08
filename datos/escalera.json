@@ -47845,38 +47845,30 @@
   }
  ],
  "actual": {
-  "dia": "2026-12-10",
+  "dia": "2026-12-08",
   "escalon": 3,
   "stake": 69.89,
-  "cuota": 1.8,
+  "cuota": 1.85,
+  "manual": true,
+  "hora": "11:30",
   "picks": [
    {
-    "partido_id": 1636377,
-    "fecha": "2026-12-10T21:00",
-    "competicion": "Conference",
-    "liga_id": 848,
-    "local": "Aarhus",
-    "visitante": "Twente",
+    "partido_id": 1635618,
+    "fecha": "2026-12-08T21:00",
+    "competicion": "Champions",
+    "liga_id": 2,
+    "local": "Aston Villa",
+    "visitante": "Paris Saint Germain",
     "mercado": "Match Winner",
     "opcion": "Away",
     "tipo": "resultado",
-    "texto": "Gana el Twente",
-    "cuota": 1.8,
-    "frecuencia": 0.55,
-    "ventaja": -0.006,
-    "detalle": "Aarhus 5/10 · Twente 6/10",
-    "contexto": null,
-    "forma": "forma_igual",
-    "bajas": "bajas_ninguno",
-    "claves_fuera": {
-     "406": [],
-     "415": []
-    },
-    "prob_aprendida": 0.452,
-    "prob_sin_calibrar": 0.4438812426029224
+    "texto": "Gana el PSG",
+    "cuota": 1.85,
+    "frecuencia": 0.9,
+    "detalle": "Paris Saint Germain 9/10 · Aston Villa 8/10 sin ganar",
+    "ventaja": 0
    }
   ],
-  "hora": null,
   "anterior": {
    "dia": "2026-12-07",
    "escalon": 2,
