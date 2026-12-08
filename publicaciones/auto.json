@@ -27380,7 +27380,7 @@
       1.62,
       1.5,
       1.62,
-      1.57,
+      1.62,
       1.62,
       1.5,
       1.91,
@@ -27395,7 +27395,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-08T16:00"
   },
   {
     "id": "2026-12-08-loca-th-1900-tapados",
