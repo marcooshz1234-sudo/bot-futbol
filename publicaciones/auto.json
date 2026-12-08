@@ -24845,9 +24845,9 @@
       "1635626|Away Player Shots|Enzo Fernandez - 2"
     ],
     "cuotas": [
-      1.53,
+      1.5,
       1.73,
-      1.91
+      1.67
     ],
     "solo_en": [
       "threads"
@@ -24858,7 +24858,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-08T08:01"
   },
   {
     "id": "2026-12-08-loca-th-1000-duelo",
