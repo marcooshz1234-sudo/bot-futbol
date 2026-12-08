@@ -27525,7 +27525,7 @@
       "1635626|Anytime Goal Scorer|Erling Haaland"
     ],
     "cuotas": [
-      1.44,
+      1.5,
       1.5,
       1.5,
       1.67,
@@ -27549,6 +27549,7 @@
     "cuota_bet365": 8.13,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-08T17:01"
   }
 ]
