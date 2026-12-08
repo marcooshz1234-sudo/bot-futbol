@@ -6038,5 +6038,42 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-08-combi-partido-1635749",
+    "fecha": "2026-12-08T18:18",
+    "texto": "Os dejo la combi del Villarreal – Sabah FA ⭐🔥\n\n🍀 Pape Gueye comete 1+ faltas\n🍀 Logan Costa comete 1+ faltas\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Sabah FA hace más de 2,5 córners\n\n📈 Cuota @5,52 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635749|Player Fouls Committed|Pape Gueye - 1",
+      "1635749|Player Fouls Committed|Logan Costa - 1",
+      "1635749|Goals Over/Under - Second Half|Over 1.5",
+      "1635749|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.36,
+      1.57,
+      1.44,
+      1.67
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Villarreal",
+      "visitante": "Sabah FA",
+      "id_l": 533,
+      "id_v": 13976,
+      "logo_l": "https://media.api-sports.io/football/teams/533.png",
+      "logo_v": "https://media.api-sports.io/football/teams/13976.png",
+      "fecha": "2026-12-08T18:45",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 5.52,
+    "cuota_calculada": true,
+    "rehecho_bajas": true,
+    "forzar": false,
+    "alineacion_ok": true
   }
 ]
