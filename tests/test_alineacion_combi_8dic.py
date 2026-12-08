@@ -32,3 +32,8 @@ class Combi(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Confirmados(unittest.TestCase):
+    def test_titulares_confirmados_a_mano(self):
+        self.assertEqual(A.estado(dict(P, titulares_confirmados=True), AHORA), ("sale", None))

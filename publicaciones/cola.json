@@ -6133,7 +6133,7 @@
   },
   {
     "id": "2026-12-08-combi-tiros-champions",
-    "fecha": "2026-12-08T20:00",
+    "fecha": "2026-12-08T20:23",
     "foto": null,
     "origen": "claude",
     "directo": true,
@@ -6151,7 +6151,8 @@
       "instagram_reel": null,
       "threads": "17929842231206058",
       "instagram": "18425083222087425"
-    }
+    },
+    "titulares_confirmados": true
   },
   {
     "id": "2026-12-08-pick-tip-5",

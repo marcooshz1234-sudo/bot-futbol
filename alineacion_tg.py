@@ -74,6 +74,9 @@ def estado(p, ahora, api=None):
     Con varias patas de jugador: sale solo si TODOS son titulares; con uno que no, no sale."""
     if not es_de_jugador(p):
         return None
+    # 08/12 (Marcos: «métela rápido»): titulares ya comprobados a mano (UEFA/prensa) y la API sin alineación aún
+    if p.get("titulares_confirmados"):
+        return ("sale", None)
     patas = [s for s in p.get("sel") or [] if _de_jugador(s)]
     if len(patas) > 1:
         res = [estado(dict(p, sel=[s]), ahora, api) for s in patas]
