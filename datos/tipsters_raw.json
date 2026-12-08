@@ -22618,13 +22618,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196885",
-   "fecha": "2026-12-03T16:03",
-   "texto": "¡VAMOS CON OTRO STAKAZO GRATIS! 🏆\n\n🎯🌏 Dardos - Modus Super Series:\n\n💶 Johnny Haines hace Mas 180s",
-   "foto": false,
-   "visto": "2026-12-03T16:04"
-  },
-  {
    "id": "-1001233274610/196886",
    "fecha": "2026-12-03T19:16",
    "texto": "",
@@ -24107,6 +24100,14 @@
    "texto": "¡STAKAZO TOTALMENTE GRATIS! 🎁\n\n🏀🇪🇸 Baloncesto - Liga Endesa:\n\n💶 Real Madrid -6.5 Hándicap 1a Mitad",
    "foto": false,
    "visto": "2026-12-08T16:03"
+  },
+  {
+   "id": "-1001233274610/197087",
+   "fecha": "2026-12-08T18:49",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T18:51",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197087.jpg"
   }
  ],
  "Pick Maestro": [
