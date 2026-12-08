@@ -23091,9 +23091,72 @@
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
    }
-  ]
+  ],
+  "1570410": [
+   {
+    "equipo": 728,
+    "jugador": "A. Batalla",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken calfbone"
+   },
+   {
+    "equipo": 531,
+    "jugador": "A. Djalo",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 531,
+    "jugador": "U. Egiluz",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 531,
+    "jugador": "O. Sancet",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 531,
+    "jugador": "N. Williams",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 728,
+    "jugador": "A. Batalla",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken calfbone"
+   },
+   {
+    "equipo": 531,
+    "jugador": "A. Djalo",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 531,
+    "jugador": "U. Egiluz",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 531,
+    "jugador": "O. Sancet",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 531,
+    "jugador": "N. Williams",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   }
+  ],
+  "1573663": []
  },
- "ultima": "2026-12-08T13:33:41.174867+01:00",
+ "ultima": "2026-12-08T14:10:38.362881+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
