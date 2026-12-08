@@ -6154,7 +6154,9 @@
     },
     "titulares_confirmados": true,
     "pedida": true,
-    "sin_tarjeta": true
+    "sin_tarjeta": true,
+    "enviado": "2026-12-08T20:31",
+    "mensaje_id": 797
   },
   {
     "id": "2026-12-08-pick-tip-5",
@@ -6173,5 +6175,129 @@
     ],
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "caducada": "mismo partido que 2026-12-08-pick-extra-sporting"
+  },
+  {
+    "id": "2026-12-08-combi-partido-1635608",
+    "fecha": "2026-12-08T20:30",
+    "texto": "Os dejo la combi del AEK Athens FC – Galatasaray ⭐🔥\n\n🍀 Razvan Marin: 1+ tiros\n🍀 Ismail Jakobs comete 1+ faltas\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Ambos ven tarjeta\n🍀 Ambos marcan\n\n📈 Cuota @5,53 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635608|Home Player Shots|Razvan Marin - 1",
+      "1635608|Player Fouls Committed|Ismail Jakobs - 1",
+      "1635608|Goals Over/Under - Second Half|Over 1.5",
+      "1635608|Both Teams Cards|Yes",
+      "1635608|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.3,
+      1.36,
+      1.8,
+      1.37,
+      1.53
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "AEK Athens FC",
+      "visitante": "Galatasaray",
+      "id_l": 575,
+      "id_v": 645,
+      "logo_l": "https://media.api-sports.io/football/teams/575.png",
+      "logo_v": "https://media.api-sports.io/football/teams/645.png",
+      "fecha": "2026-12-08T21:00",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 6.71,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-08T19:32",
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado",
+      "instagram_story": "17975628774193539"
+    }
+  },
+  {
+    "id": "2026-12-08-estrella-1635615",
+    "fecha": "2026-12-08T20:30",
+    "texto": "Hoy hay partidazo: AS Roma 🆚 Sporting CP ⭐⭐\n🍿 Para darle emoción al día, con calma en el stake\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Matias Soule: 2+ tiros\n🍀 Maximiliano Araujo: 1+ tiros\n🍀 Luis Suarez: 3+ tiros\n🍀 Gianluca Mancini comete 2+ faltas\n🍀 AS Roma marca 2 o más\n\n📈 Cuota @5,71 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635615|Home Player Shots|Matias Soule - 2",
+      "1635615|Away Player Shots|Maximiliano Araujo - 1",
+      "1635615|Away Player Shots|Luis Suarez - 3",
+      "1635615|Player Fouls Committed|Gianluca Mancini - 2",
+      "1635615|Total - Home|Over 1.5"
+    ],
+    "cuotas": [
+      1.22,
+      1.33,
+      1.83,
+      1.33,
+      1.4
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "AS Roma",
+      "visitante": "Sporting CP",
+      "id_l": 497,
+      "id_v": 228,
+      "logo_l": "https://media.api-sports.io/football/teams/497.png",
+      "logo_v": "https://media.api-sports.io/football/teams/228.png",
+      "fecha": "2026-12-08T21:00",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 6.46,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-08T19:14",
+    "alineacion_ok": true,
+    "caducada": "no titular: Gianluca Mancini"
+  },
+  {
+    "id": "2026-12-08-estrella-1635699",
+    "fecha": "2026-12-08T20:30",
+    "texto": "Hoy hay partidazo: Napoli 🆚 Club Brugge KV ⭐⭐\n🍿 Para darle emoción al día, con calma en el stake\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Freddie Potts comete 1+ faltas\n🍀 Nicolo Tresoldi: 2+ tiros\n🍀 Napoli hace más tiros\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @3,23 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635699|Player Fouls Committed|Freddie Potts - 1",
+      "1635699|Away Player Shots|Nicolo Tresoldi - 2",
+      "1635699|Shots.1x2|Home",
+      "1635699|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.28,
+      1.28,
+      1.44,
+      1.5
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Napoli",
+      "visitante": "Club Brugge KV",
+      "id_l": 492,
+      "id_v": 569,
+      "logo_l": "https://media.api-sports.io/football/teams/492.png",
+      "logo_v": "https://media.api-sports.io/football/teams/569.png",
+      "fecha": "2026-12-08T21:00",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 3.57,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-08T19:32",
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado"
+    }
   }
 ]

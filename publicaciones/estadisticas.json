@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 20:17",
+ "actualizado": "2026-12-08 20:30",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,9 +58,9 @@
  "total_hoy": 6,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "20:25",
+  "hora": "21:30",
   "dia": "2026-12-08",
-  "titulo": "Os dejo la combi del aek athens fc – g"
+  "titulo": "Córners de mañana"
  },
  "ayer": {
   "aciertos": 1,
@@ -354,8 +354,13 @@
   }
  },
  "tipos_instagram": {
+  "Combi de partido (reel)": {
+   "posts": 2,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
-   "posts": 42,
+   "posts": 41,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -375,7 +380,7 @@
    "comentarios_media": 0.0
   },
   "Combi loca (reel)": {
-   "posts": 6,
+   "posts": 5,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   }
