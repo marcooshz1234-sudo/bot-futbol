@@ -52,14 +52,18 @@ jobs:
           # 26/10: las tareas van por reloj, no por número de vuelta (con vueltas lentas el directo y la app
           # solo se actualizaban una vez por ejecución) y se guarda cada 5 min como mucho
           paso() { local n=$1 t=$2; shift 2; local i=$(date +%s); local r=0; timeout -k 15 "$t" python -u "$@" || r=$?; echo "$(date -u +%H:%M:%S) $n ${r} $(( $(date +%s) - i ))s" >> datos/bucle_log.txt; [ $r -eq 0 ] || echo "Fallo en $n ($r)"; return 0; }
+          # 08/12 (buenos días repetido): al devolver el autostash tras la recogida de las 09:30 hubo conflicto y el repo se
+          # quedó con archivos sin resolver 40 min: no se guardó nada y el relevo volvió a publicar el buenos días. Si pasa,
+          # gana lo del bucle (el estado vivo: lo publicado), se limpia el índice y se tira el stash ya aplicado
+          sanear() { local u; u=$(git diff --name-only --diff-filter=U 2>/dev/null); if [ -n "$u" ]; then git checkout --theirs -- $u 2>/dev/null; git reset -q 2>/dev/null; git stash drop -q 2>/dev/null; echo "$(date -u +%H:%M:%S) conflicto_resuelto $(echo $u | tr ' ' ',')" >> datos/bucle_log.txt; fi; }
           # 03/11: las tareas lentas (cada 10 min) tardaban hasta 20 min y no se publicaba nada mientras: entre medias se publica
           # 12/11: el git pull de pub() no tenía tiempo máximo y el bucle se quedó colgado 35 min sin publicar nada
-          pub() { timeout 90 git pull --rebase --autostash -X theirs -q 2>/dev/null || timeout 30 git rebase --abort 2>/dev/null; paso alineaciones_espera 110 alineaciones_espera.py; paso publicar_telegram 180 publicar_telegram.py; paso redes 420 redes.py; }
+          pub() { timeout 90 git pull --rebase --autostash -X theirs -q 2>/dev/null || timeout 30 git rebase --abort 2>/dev/null; sanear; paso alineaciones_espera 110 alineaciones_espera.py; paso publicar_telegram 180 publicar_telegram.py; paso redes 420 redes.py; }
           fin=$(( $(date +%s) + 50*60 ))
           ult_5=0; ult_2=0; ult_app=0; ult_10=0; ult_commit=$(date +%s)
           while [ "$(date +%s)" -lt "$fin" ]; do
             ahora=$(date +%s)
-            i=$(date +%s); timeout 90 git pull --rebase --autostash -X theirs -q || git rebase --abort || true; echo "$(date -u +%H:%M:%S) git_pull - $(( $(date +%s) - i ))s" >> datos/bucle_log.txt
+            i=$(date +%s); timeout 90 git pull --rebase --autostash -X theirs -q || git rebase --abort || true; sanear; echo "$(date -u +%H:%M:%S) git_pull - $(( $(date +%s) - i ))s" >> datos/bucle_log.txt
             timeout 60 python -u reparar_json.py || true
             paso incidencias 180 incidencias.py
             if [ $(( ahora - ult_5 )) -ge 300 ]; then ult_5=$ahora; paso cuotas_frescas 240 cuotas_frescas.py; paso alineaciones_posts 240 alineaciones_posts.py; paso bajas_hoy 240 bajas_hoy.py; fi
@@ -75,7 +79,7 @@ jobs:
             # se guarda al momento si cambia algo de los posts; lo demás (app, directo) cada 5 min
             if ! git diff --cached --quiet && { ! git diff --cached --quiet -- publicaciones || [ $(( $(date +%s) - ult_commit )) -ge 300 ] || [ "$(date +%s)" -ge $(( fin - 90 )) ]; }; then
               git commit -q -m "Telegram: cola actualizada $(date -u +'%Y-%m-%d %H:%M')"
-              for i in 1 2 3; do timeout 90 git pull --rebase --autostash -X theirs -q && timeout 90 git push -q && break; git rebase --abort 2>/dev/null; sleep 5; done
+              for i in 1 2 3; do timeout 90 git pull --rebase --autostash -X theirs -q && timeout 90 git push -q && break; git rebase --abort 2>/dev/null; sanear; sleep 5; done
               # 03/11: si no se puede guardar 3 veces seguidas, aviso al móvil (una vez por tanda): sin estado guardado se repiten posts
               if git status -sb | head -1 | grep -q ahead; then
                 n=$(( $(cat /tmp/fallos_push 2>/dev/null || echo 0) + 1 )); echo $n > /tmp/fallos_push
