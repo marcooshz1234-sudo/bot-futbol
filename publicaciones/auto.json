@@ -25115,9 +25115,9 @@
       "1635699|Away Player Shots|Nicolo Tresoldi - 4"
     ],
     "cuotas": [
-      1.83,
-      2.2,
-      3.0
+      1.8,
+      1.73,
+      2.75
     ],
     "solo_en": [
       "threads"
@@ -25128,7 +25128,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-08T13:00"
   },
   {
     "id": "2026-12-08-pick-seguro-5",

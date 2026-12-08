@@ -22966,9 +22966,134 @@
     "motivo": "Knee Injury"
    }
   ],
-  "1573660": []
+  "1573660": [],
+  "1635732": [
+   {
+    "equipo": 656,
+    "jugador": "M. Kianga",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 656,
+    "jugador": "M. Kukharevych",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 656,
+    "jugador": "J. Medvedev",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 656,
+    "jugador": "A. Mustafic",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 550,
+    "jugador": "Eguinaldo",
+    "tipo": "Missing Fixture",
+    "motivo": "Shoulder Injury"
+   },
+   {
+    "equipo": 550,
+    "jugador": "Kaua Elias",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 550,
+    "jugador": "V. Korniyenko",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 550,
+    "jugador": "Pedrinho",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 550,
+    "jugador": "T. Puzankov",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 550,
+    "jugador": "M. Shved",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 550,
+    "jugador": "D. Tvardovskyi",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   }
+  ],
+  "1573661": [],
+  "1635637": [
+   {
+    "equipo": 543,
+    "jugador": "G. Lo Celso",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 543,
+    "jugador": "I. Losada",
+    "tipo": "Missing Fixture",
+    "motivo": "Coach's Decision"
+   },
+   {
+    "equipo": 895,
+    "jugador": "J. Addai",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 895,
+    "jugador": "E. Goldaniga",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 895,
+    "jugador": "W. Kambwala",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 895,
+    "jugador": "M. Kean",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 895,
+    "jugador": "A. Lahdo",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 895,
+    "jugador": "L. Milla",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 895,
+    "jugador": "J. Rodriguez",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   }
+  ]
  },
- "ultima": "2026-12-08T12:26:17.240209+01:00",
+ "ultima": "2026-12-08T13:00:35.975749+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
