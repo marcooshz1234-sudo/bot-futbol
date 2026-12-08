@@ -6343,5 +6343,20 @@
       "instagram_story": "18060545411579806",
       "threads_enlace": "18144169828544793"
     }
+  },
+  {
+    "id": "2026-12-08-resumen-dia-malo",
+    "fecha": "2026-12-09T00:07",
+    "texto": "Hoy no ha salido, familia ❌\n\nNoche muy rara en Champions: 0-0 en Roma, el Leipzig tirando 24 veces para empatar en Old Trafford y el Bayern perdiendo 3-5 en casa.\n\nAquí se enseñan los aciertos y también los fallos. No escondemos nada.\n\nMañana volvemos con picks más filtrados: solo lo que se ha cumplido 8 de cada 10 veces o más. 💪",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "sin_tarjeta": true,
+    "facebook": "texto",
+    "nota": "09/12 00:05 Marcos: «ponlo» (tras el 0 de 5 de Champions; sustituye al «Hoy no ha podido ser» del bot)"
   }
 ]
