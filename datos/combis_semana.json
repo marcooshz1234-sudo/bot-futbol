@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-08",
- "generado": "2026-12-08T08:44+01:00",
+ "generado": "2026-12-08T09:15+01:00",
  "rango": [
   "2026-12-08",
   "2026-12-11"
@@ -1836,19 +1836,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/50.png"
     },
     {
-     "sel": "1635615|Match Winner|Home",
-     "texto": "Gana AS Roma",
-     "cuota": 1.48,
-     "p": 0.745,
-     "dato": "AS Roma: VVVVV en sus últimos 5",
-     "nota": 0.7930818763130739,
-     "partido": "AS Roma–Sporting CP",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/497.png",
-     "logo_v": "https://media.api-sports.io/football/teams/228.png"
-    },
-    {
      "sel": "1635608|Double Chance|Home/Draw",
      "texto": "AEK Athens FC o empate",
      "cuota": 1.5,
@@ -1873,10 +1860,24 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/66.png",
      "logo_v": "https://media.api-sports.io/football/teams/85.png"
+    },
+    {
+     "sel": "1635615|Both Teams Score|Yes",
+     "texto": "Ambos marcan (AS Roma–Sporting CP)",
+     "cuota": 1.57,
+     "p": 0.565,
+     "dato": "marcan los dos en el 44% y el 38% de sus partidos",
+     "nota": 0.565,
+     "partido": "AS Roma–Sporting CP",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/497.png",
+     "logo_v": "https://media.api-sports.io/football/teams/228.png",
+     "solo_todo": true
     }
    ],
-   "cuota": 33.44,
-   "prob": 0.101,
+   "cuota": 35.47,
+   "prob": 0.077,
    "clave": "dia-2026-12-08-b",
    "titulo": "📅 La del martes · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2129,19 +2130,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
-     "sel": "1635615|Match Winner|Home",
-     "texto": "Gana AS Roma",
-     "cuota": 1.48,
-     "p": 0.745,
-     "dato": "AS Roma: VVVVV en sus últimos 5",
-     "nota": 0.7930818763130739,
-     "partido": "AS Roma–Sporting CP",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/497.png",
-     "logo_v": "https://media.api-sports.io/football/teams/228.png"
-    },
-    {
      "sel": "1635608|Double Chance|Home/Draw",
      "texto": "AEK Athens FC o empate",
      "cuota": 1.5,
@@ -2153,10 +2141,24 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/575.png",
      "logo_v": "https://media.api-sports.io/football/teams/645.png"
+    },
+    {
+     "sel": "1635615|Both Teams Score|Yes",
+     "texto": "Ambos marcan (AS Roma–Sporting CP)",
+     "cuota": 1.57,
+     "p": 0.565,
+     "dato": "marcan los dos en el 44% y el 38% de sus partidos",
+     "nota": 0.565,
+     "partido": "AS Roma–Sporting CP",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/497.png",
+     "logo_v": "https://media.api-sports.io/football/teams/228.png",
+     "solo_todo": true
     }
    ],
-   "cuota": 38.16,
-   "prob": 0.117
+   "cuota": 40.49,
+   "prob": 0.089
   },
   {
    "clave": "todo-2026-12-08-3",
@@ -2204,6 +2206,19 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/157.png",
      "logo_v": "https://media.api-sports.io/football/teams/560.png"
+    },
+    {
+     "sel": "1635615|Total - Away|Over 0.5",
+     "texto": "Sporting CP marca",
+     "cuota": 1.44,
+     "p": 0.822,
+     "dato": "marca 1,9 por partido y el rival encaja 1,0",
+     "nota": 0.9010421275333752,
+     "partido": "AS Roma–Sporting CP",
+     "hora": "2026-12-08T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/497.png",
+     "logo_v": "https://media.api-sports.io/football/teams/228.png"
     },
     {
      "sel": "1635626|Player Fouls Committed|Marc Guehi - 1",
@@ -2278,24 +2293,10 @@
      "logo_l": "https://media.api-sports.io/football/teams/575.png",
      "logo_v": "https://media.api-sports.io/football/teams/645.png",
      "solo_todo": true
-    },
-    {
-     "sel": "1635615|Both Teams Score|Yes",
-     "texto": "Ambos marcan (AS Roma–Sporting CP)",
-     "cuota": 1.57,
-     "p": 0.565,
-     "dato": "marcan los dos en el 44% y el 38% de sus partidos",
-     "nota": 0.565,
-     "partido": "AS Roma–Sporting CP",
-     "hora": "2026-12-08T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/497.png",
-     "logo_v": "https://media.api-sports.io/football/teams/228.png",
-     "solo_todo": true
     }
    ],
-   "cuota": 65.43,
-   "prob": 0.068
+   "cuota": 60.01,
+   "prob": 0.099
   },
   {
    "clave": "todo-2026-12-09",
