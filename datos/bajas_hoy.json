@@ -22722,12 +22722,6 @@
    },
    {
     "equipo": 33,
-    "jugador": "H. Maguire",
-    "tipo": "Questionable",
-    "motivo": "Injury"
-   },
-   {
-    "equipo": 33,
     "jugador": "K. Mainoo",
     "tipo": "Questionable",
     "motivo": "Illness"
@@ -23102,6 +23096,12 @@
    },
    {
     "equipo": 656,
+    "jugador": "A. Yirajang",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 656,
     "jugador": "K. Wimmer",
     "tipo": "Questionable",
     "motivo": "Injury"
@@ -23126,6 +23126,12 @@
    },
    {
     "equipo": 550,
+    "jugador": "G. Mendoza",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 550,
     "jugador": "Pedrinho",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
@@ -23147,12 +23153,6 @@
     "jugador": "D. Tvardovskyi",
     "tipo": "Missing Fixture",
     "motivo": "Off the Roster"
-   },
-   {
-    "equipo": 550,
-    "jugador": "G. Mendoza",
-    "tipo": "Missing Fixture",
-    "motivo": "Ankle Injury"
    }
   ],
   "1573661": [],
@@ -23370,12 +23370,6 @@
    },
    {
     "equipo": 541,
-    "jugador": "I. Konate",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 541,
     "jugador": "F. Mendy",
     "tipo": "Missing Fixture",
     "motivo": "Off the Roster"
@@ -23385,12 +23379,6 @@
     "jugador": "Rodrygo",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
-   },
-   {
-    "equipo": 541,
-    "jugador": "A. Rudiger",
-    "tipo": "Questionable",
-    "motivo": "Injury"
    }
   ],
   "1635687": [
@@ -23426,12 +23414,6 @@
    },
    {
     "equipo": 40,
-    "jugador": "C. Gakpo",
-    "tipo": "Missing Fixture",
-    "motivo": "Calf Injury"
-   },
-   {
-    "equipo": 40,
     "jugador": "R. Gravenberch",
     "tipo": "Missing Fixture",
     "motivo": "Heel Injury"
@@ -23449,10 +23431,22 @@
     "motivo": "Leg Injury"
    },
    {
+    "equipo": 40,
+    "jugador": "C. Gakpo",
+    "tipo": "Questionable",
+    "motivo": "Calf Injury"
+   },
+   {
     "equipo": 212,
     "jugador": "G. De Carvalho",
     "tipo": "Missing Fixture",
     "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 212,
+    "jugador": "S. Gimenez",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
    },
    {
     "equipo": 212,
@@ -23471,12 +23465,6 @@
     "jugador": "V. Sousa",
     "tipo": "Missing Fixture",
     "motivo": "Leg Injury"
-   },
-   {
-    "equipo": 212,
-    "jugador": "S. Gimenez",
-    "tipo": "Questionable",
-    "motivo": "Ankle Injury"
    }
   ],
   "1563320": [
@@ -23982,7 +23970,7 @@
    }
   ]
  },
- "ultima": "2026-12-08T18:29:59.232454+01:00",
+ "ultima": "2026-12-08T19:04:34.614538+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
