@@ -1,10 +1,10 @@
 # St. Truiden – Ajax
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Stayen
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 09:19_
+_Actualizadas: 08/12 16:10_
 
 - **1X2:** 1 **3.50**  ·  X **3.70**  ·  2 **1.95**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.28**  ·  X2 **1.28**
@@ -13,8 +13,8 @@ _Actualizadas: 08/12 09:19_
     - 1,5: más **1.17** · menos **5.00**
     - 2,5: más **1.57** · menos **2.35**
     - 3,5: más **2.38** · menos **1.53**
-    - 4,5: más **4.33** · menos **1.20**
-    - 5,5: más **9.00** · menos **1.07**
+    - 4,5: más **4.00** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.25** · menos **1.57**

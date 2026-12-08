@@ -1,12 +1,12 @@
 # Liverpool – FC Porto
 **Champions League** · League Stage - 6 · 09/12/2026 21:00 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 09:18_
+_Actualizadas: 08/12 16:10_
 
-- **1X2:** 1 **1.50**  ·  X **4.50**  ·  2 **6.00**
+- **1X2:** 1 **1.48**  ·  X **4.50**  ·  2 **6.25**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.18**  ·  X2 **2.50**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
@@ -32,7 +32,7 @@ _Actualizadas: 08/12 09:18_
     - 1,5: más **3.40** · menos **1.30**
     - 2,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
-    - 9,5: más **1.80** · menos **2.00**
+    - 9,5: más **1.80** · menos **1.91**
 - **Córners 1X2:** 1 **1.36**  ·  X **9.00**  ·  2 **3.60**
 - **Tarjetas más/menos:**
     - 3,5: más **1.80** · menos **1.91**
@@ -137,7 +137,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Liverpool:** C. Bradley (baja, Knee Injury); F. Chiesa (baja, Off the Roster); H. Ekitike (baja, Achilles Tendon Injury); W. Endo (baja, Off the Roster); J. Frimpong (baja, Illness); C. Gakpo (baja, Calf Injury); R. Gravenberch (baja, Heel Injury); G. Leoni (baja, Knee Injury); A. Nallo (baja, Leg Injury)
-**FC Porto:** G. De Carvalho (baja, Off the Roster); D. Prpic (baja, Off the Roster); C. Smalling (baja, Knee Injury); V. Sousa (baja, Leg Injury)
+**FC Porto:** G. De Carvalho (baja, Off the Roster); D. Prpic (baja, Off the Roster); C. Smalling (baja, Knee Injury); V. Sousa (baja, Leg Injury); S. Gimenez (duda, Ankle Injury)
 
 ## Enfrentamientos directos recientes
 - 2021-11-24 · UEFA Champions League: Liverpool 2-0 FC Porto

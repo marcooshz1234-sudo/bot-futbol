@@ -1,10 +1,10 @@
 # Mjallby AIF – Pafos
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Strandvallen
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 09:19_
+_Actualizadas: 08/12 16:10_
 
 - **1X2:** 1 **2.45**  ·  X **3.50**  ·  2 **2.70**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.28**  ·  X2 **1.53**

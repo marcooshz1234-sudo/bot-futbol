@@ -1,10 +1,10 @@
 # HNK Hajduk Split – FC Nordsjaelland
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Stadion Poljud
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 09:19_
+_Actualizadas: 08/12 16:10_
 
 - **1X2:** 1 **2.20**  ·  X **3.40**  ·  2 **3.10**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.30**  ·  X2 **1.67**
@@ -49,7 +49,7 @@ _Actualizadas: 08/12 09:19_
     - 4,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
     - 4,5: más **2.20** · menos **1.62**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.98**  ·  Menos de 4 **1.82**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.38**  ·  Menos de 4 **2.20**
 - **Away Player Shots On Target Total:** Victor Nelsson **17.00**  ·  Marin Soticek **17.00**  ·  Khalil Fayad **51.00**  ·  Leander Dendoncker **29.00**  ·  Alexander Lind **10.00**  ·  Carlos Martin **19.00**  ·  Ola Solbakken **34.00**  ·  Leite Dali **17.00**
 - **Anytime Goal Scorer:** Stephen Acquah **12.00**  ·  Markus Walker **4.75**  ·  Etnik Brruti **5.50**  ·  Hjalte Rasmussen **4.50**  ·  Villum Berthelsen **3.60**  ·  Alberto del Moral **7.00**  ·  Adrion Pajaziti **7.00**  ·  Justin Janssen **6.50**  ·  Mark Christensen **6.50**  ·  Peter Ankersen **12.00**  ·  Noah Markmann **15.00**  ·  Victor Nelsson **12.00**  ·  Souleymane Alio **3.00**  ·  Prince Amoako **3.25**  ·  Malte Heyde **7.50**  ·  Ibrahim Adel **3.25**  ·  Bassel Jradi **4.50**  ·  Josip Basic **7.00**  ·  Marin Soticek **3.50**  ·  Ron Raci **12.00**  ·  Villads Rutkjaer **7.50**  ·  Victor Gustafsen **7.50**  ·  Khalil Fayad **6.50**  ·  Mathieu Acapandie **12.00**  ·  Leander Dendoncker **7.50**  ·  Alexander Lind **3.00**  ·  Carlos Martin **3.00**  ·  Alec Van Hoorenbeeck **12.00**  ·  Nicklas Rojkjaer **4.75**  ·  Runar Norheim **5.50**  ·  Dennis Hadzikadunic **12.00**  ·  Tobias Salquist **15.00**  ·  Mamadou Sadio **4.33**  ·  Matej Tuka **7.50**  ·  Mouekinga Kone **3.00**  ·  Dario Maresic **12.00**  ·  Marko Livaja **2.62**  ·  Dario Melnjak **5.50**  ·  Simun Hrgovic **10.00**  ·  Michele Sego **3.00**  ·  Luka Hodak **12.00**  ·  Roko Gabric **12.00**  ·  Roko Brajkovic **12.00**  ·  Marino Skelin **10.00**  ·  Adam Guram **3.75**  ·  Andjelo Sutalo **4.50**  ·  William Faber **3.25**  ·  Marco Fossati **5.50**  ·  Ola Solbakken **3.60**  ·  Abdoulie Sanyang **3.50**  ·  Leite Dali **3.50**  ·  Juho Lahteenmaki **5.50**
 

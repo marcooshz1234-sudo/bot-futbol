@@ -1,10 +1,10 @@
 # Levski Sofia – Lillestrom
 **Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · Vasil Levski National Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 09:19_
+_Actualizadas: 08/12 16:10_
 
 - **1X2:** 1 **1.70**  ·  X **3.80**  ·  2 **5.00**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.10**
@@ -30,7 +30,7 @@ _Actualizadas: 08/12 09:19_
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.90** · menos **1.90**
 - **Córners 1X2:** 1 **1.36**  ·  X **9.00**  ·  2 **3.75**
 - **1X2 descanso:** 1 **2.25**  ·  X **2.30**  ·  2 **5.00**
 - **Goals Over/Under - Second Half:**

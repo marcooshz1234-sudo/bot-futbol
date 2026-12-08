@@ -1,15 +1,14 @@
 # Picks del Analista
 
-_Generado el 2026-12-08 09:24 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
+_Generado el 2026-12-08 16:14 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Martes 08/12
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
-| 18:45 | Más de 4,5 córners en la 1ª parte en Villarreal–Sabah FA | corners | 1.78 | 79% | Villarreal 8/9 · Sabah FA 7/10 |
 | 18:45 | Más de 9,5 córners en Villarreal–Sabah FA | corners | 1.73 | 79% | Villarreal 8/9 · Sabah FA 7/10 |
+| 18:45 | Más de 4,5 córners en la 1ª parte en Villarreal–Sabah FA | corners | 1.78 | 79% | Villarreal 8/9 · Sabah FA 7/10 |
 | 18:45 | Villarreal ve más de 1,5 tarjetas | tarjetas | 1.73 | 79% | Villarreal 8/9 · Sabah FA (en contra) 7/10 |
-| 15:00 | Amarante hace más córners | corners | 1.40 | 77% | Amarante 6/8 · AVS 4/5 |
 | 20:45 | Millwall ve más de 1,5 tarjetas | tarjetas | 1.73 | 75% | Millwall 8/10 · Sheffield Utd (en contra) 7/10 |
 | 18:45 | Sabah FA hace más de 2,5 córners | corners | 1.67 | 90% | Villarreal (en contra) 9/9 · Sabah FA 8/10 |
 | 20:45 | QPR ve más de 1,5 tarjetas | tarjetas | 1.50 | 80% | QPR 7/10 · Wolves (en contra) 9/10 |
@@ -25,18 +24,18 @@ _Generado el 2026-12-08 09:24 (hora España). Cuotas de Bet365. Criterio: cuota 
 
 **🤪 Combi loca · cuota 13,17**
 - Marseille gana alguna de las dos partes (1,73) · Marseille 9/10 · Celta Vigo 7/10
-- Ambos marcan en SC Freiburg–Panathinaikos (1,73) · SC Freiburg 7/10 · Panathinaikos 10/10
-- Brighton ve más de 1,5 tarjetas (1,73) · Brighton 10/10 · Monaco (en contra) 7/10
 - Hapoel Beer Sheva hace más de 2,5 córners (1,62) · Hapoel Beer Sheva 8/10 · Juventus (en contra) 8/10
+- Ambos marcan en SC Freiburg–Panathinaikos (1,73) · SC Freiburg 7/10 · Panathinaikos 10/10
 - Ararat-Armenia hace más de 2,5 córners (1,57) · Ararat-Armenia 8/10 · NEC Nijmegen (en contra) 7/10
+- Brighton ve más de 1,5 tarjetas (1,73) · Brighton 10/10 · Monaco (en contra) 7/10
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
 | 18:45 | Marseille gana alguna de las dos partes | resultado | 1.73 | 80% | Marseille 9/10 · Celta Vigo 7/10 |
-| 18:45 | Ambos marcan en SC Freiburg–Panathinaikos | goles | 1.73 | 85% | SC Freiburg 7/10 · Panathinaikos 10/10 |
-| 21:00 | Brighton ve más de 1,5 tarjetas | tarjetas | 1.73 | 85% | Brighton 10/10 · Monaco (en contra) 7/10 |
 | 18:45 | Hapoel Beer Sheva hace más de 2,5 córners | corners | 1.62 | 80% | Hapoel Beer Sheva 8/10 · Juventus (en contra) 8/10 |
+| 18:45 | Ambos marcan en SC Freiburg–Panathinaikos | goles | 1.73 | 85% | SC Freiburg 7/10 · Panathinaikos 10/10 |
 | 18:45 | Ararat-Armenia hace más de 2,5 córners | corners | 1.57 | 75% | Ararat-Armenia 8/10 · NEC Nijmegen (en contra) 7/10 |
+| 21:00 | Brighton ve más de 1,5 tarjetas | tarjetas | 1.73 | 85% | Brighton 10/10 · Monaco (en contra) 7/10 |
 
 ## Viernes 11/12
 

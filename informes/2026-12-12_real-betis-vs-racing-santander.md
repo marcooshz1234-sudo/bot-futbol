@@ -1,7 +1,7 @@
 # Real Betis – Racing Santander
 **LaLiga** · Regular Season - 16 · 12/12/2026 21:00 (hora España) · Estadio de La Cartuja
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:37_

@@ -1,10 +1,10 @@
 # Lens – Bodo/Glimt
 **Champions League** · League Stage - 6 · 09/12/2026 21:00 (hora España) · Stade Bollaert-Delelis
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 09:18_
+_Actualizadas: 08/12 16:10_
 
 - **1X2:** 1 **2.25**  ·  X **4.00**  ·  2 **2.75**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.22**  ·  X2 **1.62**
@@ -13,7 +13,7 @@ _Actualizadas: 08/12 09:18_
     - 1,5: más **1.11** · menos **6.50**
     - 2,5: más **1.40** · menos **3.00**
     - 3,5: más **2.00** · menos **1.80**
-    - 4,5: más **3.20** · menos **1.36**
+    - 4,5: más **3.40** · menos **1.33**
     - 5,5: más **5.50** · menos **1.14**
     - 6,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
@@ -62,11 +62,11 @@ _Actualizadas: 08/12 09:18_
 - **Total ShotOnGoal:**
     - 9,5: más **1.73** · menos **2.00**
     - 10,5: más **2.00** · menos **1.73**
-- **ShotOnTarget 1x2:** 1 **1.73**  ·  X **7.50**  ·  2 **2.50**
+- **ShotOnTarget 1x2:** 1 **1.73**  ·  X **8.00**  ·  2 **2.50**
 - **Total Shots:**
     - 26,5: más **1.73** · menos **2.00**
     - 27,5: más **2.00** · menos **1.73**
-- **Shots.1x2:** 1 **1.22**  ·  X **17.00**  ·  2 **4.00**
+- **Shots.1x2:** 1 **1.25**  ·  X **17.00**  ·  2 **4.00**
 - **Away Player Shots On Target Total:** Souleymane Sagnan **15.00**  ·  Abdallah Sima **7.00**  ·  Jens Hauge **29.00**  ·  Patrick Berg **41.00**  ·  Jhoanner Chavez **23.00**  ·  Andrija Bulatovic **15.00**  ·  Joel Mvuka **19.00**  ·  Florian Sotoca **8.00**  ·  Ruben Aguilar **21.00**  ·  Kyllian Antonio **17.00**  ·  Jonathan Gradit **15.00**  ·  Franjo Ivanovic **21.00**  ·  Samson Baidoo **15.00**  ·  Michal Skoras **15.00**  ·  Odsonne Edouard **6.50**  ·  Yacine Titraoui **21.00**  ·  Ola Brynhildsen **19.00**  ·  Andreas Helmersen **6.50**  ·  Mickael Cuisance **19.00**  ·  Haitam Aleesami **41.00**  ·  Joshua Kitolano **19.00**  ·  Ole Didrik Blomberg **15.00**  ·  Ulrik Saltnes **13.00**  ·  Fredrik Sjovold **41.00**  ·  Sondre Auklend **29.00**  ·  Isak Maatta **15.00**  ·  Sondre Fet **51.00**  ·  Fredrik Andre Bjorkan **41.00**  ·  Jostein Gundersen **21.00**  ·  Odin Luras Bjortuft **13.00**  ·  Villads Nielsen **23.00**  ·  Magnus Riisnaes **41.00**  ·  Hindrin Chooly **29.00**  ·  Pierre Ganiou **15.00**  ·  Mezian Mesloub **15.00**  ·  Assan Sanyang **51.00**  ·  Leopold Joursky **19.00**  ·  Jean-Clair Todibo **15.00**  ·  Saud Abdulhamid **26.00**  ·  Amadou Haidara **15.00**  ·  Florian Thauvin **21.00**  ·  Matthieu Udol **34.00**  ·  Thorgan Hazard **12.00**  ·  Nidel Celik **15.00**
 - **Away Player Shots Total:**
     - 10,5: más **1.83** · menos **1.83**

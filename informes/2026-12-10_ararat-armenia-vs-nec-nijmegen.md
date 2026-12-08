@@ -1,24 +1,24 @@
 # Ararat-Armenia – NEC Nijmegen
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Vazgen Sargsyan Republican Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 09:18_
+_Actualizadas: 08/12 16:10_
 
 - **1X2:** 1 **7.00**  ·  X **5.00**  ·  2 **1.40**
 - **Doble oportunidad:** 1X **2.75**  ·  12 **1.17**  ·  X2 **1.10**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
-    - 1,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.12** · menos **6.00**
     - 2,5: más **1.40** · menos **3.00**
     - 3,5: más **2.00** · menos **1.80**
-    - 4,5: más **3.20** · menos **1.36**
+    - 4,5: más **3.40** · menos **1.33**
     - 5,5: más **5.50** · menos **1.14**
     - 6,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.20** · menos **4.33**
-    - 1,5: más **1.91** · menos **1.80**
+    - 1,5: más **2.00** · menos **1.73**
     - 2,5: más **4.00** · menos **1.22**
     - 3,5: más **11.00** · menos **1.05**
 - **Goles del local:**
@@ -34,6 +34,8 @@ _Actualizadas: 08/12 09:18_
 - **Córners más/menos:**
     - 9,5: más **2.00** · menos **1.80**
 - **Córners 1X2:** 1 **4.33**  ·  X **9.50**  ·  2 **1.28**
+- **Tarjetas más/menos:**
+    - 3,5: más **1.67** · menos **2.10**
 - **1X2 descanso:** 1 **6.00**  ·  X **2.75**  ·  2 **1.83**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.12** · menos **6.00**
@@ -43,7 +45,7 @@ _Actualizadas: 08/12 09:18_
 - **Both Teams Score - First Half:** Sí **3.50**  ·  No **1.28**
 - **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
 - **To Win Either Half:** 1 **3.25**  ·  2 **1.22**
-- **To Score In Both Halves By Teams:** 1 **5.00**  ·  2 **1.83**
+- **To Score In Both Halves By Teams:** 1 **5.50**  ·  2 **1.83**
 - **Win Both Halves:** 1 **26.00**  ·  2 **3.25**
 - **Results/Both Teams Score:** Home/Yes **10.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **2.50**  ·  Home/No **15.00**  ·  Draw/No **21.00**  ·  Away/No **3.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **3.75**

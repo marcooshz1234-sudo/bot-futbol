@@ -18230,7 +18230,7 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.038,
+  "valor_mercado": -0.033,
   "movimiento": -0.101,
   "ventaja": 0.228,
   "prob_aprendida": 0.566,
@@ -18252,10 +18252,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.03,
+  "valor_mercado": 0.012,
   "movimiento": -0.135,
   "ventaja": 0.211,
-  "prob_aprendida": 0.52,
+  "prob_aprendida": 0.544,
   "acierto": null
  },
  "1635749|Away Corners Over/Under|Over 2.5": {
@@ -18340,10 +18340,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": null,
+  "valor_mercado": 0.059,
   "movimiento": null,
   "ventaja": 0.183,
-  "prob_aprendida": 0.546,
+  "prob_aprendida": 0.58,
   "acierto": null
  },
  "1636216|Home Corners Over/Under|Over 2.5": {
@@ -18362,10 +18362,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": null,
+  "valor_mercado": 0.047,
   "movimiento": null,
   "ventaja": 0.113,
-  "prob_aprendida": 0.54,
+  "prob_aprendida": 0.574,
   "acierto": null
  },
  "1570059|Corners Over Under|Over 8.5": {

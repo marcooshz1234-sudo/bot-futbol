@@ -1,10 +1,10 @@
 # Lask Linz – Fenerbahçe
 **Champions League** · League Stage - 6 · 09/12/2026 21:00 (hora España) · Raiffeisen Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 09:18_
+_Actualizadas: 08/12 16:10_
 
 - **1X2:** 1 **2.88**  ·  X **3.75**  ·  2 **2.30**
 - **Doble oportunidad:** 1X **1.57**  ·  12 **1.25**  ·  X2 **1.40**
@@ -129,7 +129,7 @@ _Actualizadas: 08/12 09:18_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Lask Linz:** A. Andrade (baja, Ankle Injury); K. Cheikne (baja, Off the Roster); R. Harakate (baja, Knee Injury - ACL); A. Smakaj (baja, Off the Roster)
+**Lask Linz:** A. Andrade (baja, Ankle Injury); K. Cheikne (baja, Off the Roster); R. Harakate (baja, Knee Injury - ACL); A. Smakaj (baja, Off the Roster); L. Jungwirth (duda, Rib Injury)
 **Fenerbahçe:** M. Asensio (baja, Knee Injury); A. Diouf (baja, Off the Roster); A. Fall (baja, Off the Roster); J. Oosterwolde (baja, Achilles Tendon Injury); M. Yandas (baja, Off the Roster)
 
 ## Enfrentamientos directos recientes

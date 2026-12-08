@@ -1,18 +1,18 @@
 # Barcelona W – Espanyol W
 **Liga F** · Regular Season - 13 · 08/12/2026 18:00 (hora España) · Spotify Camp Nou
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 09:17_
+_Actualizadas: 08/12 16:09_
 
 - **1X2:** 1 **1.03**  ·  X **17.00**  ·  2 **41.00**
 - **Goles más/menos:**
-    - 2,5: más **1.12** · menos **5.50**
+    - 2,5: más **1.11** · menos **6.00**
 - **Córners más/menos:**
     - 10,5: más **1.73** · menos **2.00**
     - 11: más **1.92** · menos **1.88**
-- **1X2 descanso:** 1 **1.14**  ·  X **5.50**  ·  2 **26.00**
+- **1X2 descanso:** 1 **1.17**  ·  X **5.50**  ·  2 **19.00**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.00**  ·  Menos de 5 **2.50**  ·  Más de 5.5 **2.02**  ·  Menos de 5.5 **1.78**
 
 ## Estadísticas de equipo

@@ -1,10 +1,10 @@
 # Real Madrid W – Madrid CFF W
 **Liga F** · Regular Season - 13 · 08/12/2026 19:00 (hora España) · Ciudad Real Madrid
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 09:20._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 16:11._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 09:17_
+_Actualizadas: 08/12 16:09_
 
 - **1X2:** 1 **1.17**  ·  X **7.00**  ·  2 **12.00**
 - **Doble oportunidad:** 1X **1.01**  ·  12 **1.08**  ·  X2 **4.50**
@@ -12,9 +12,9 @@ _Actualizadas: 08/12 09:17_
 - **Goles más/menos:**
     - 1,5: más **1.07** · menos **7.50**
     - 2,5: más **1.28** · menos **3.50**
-    - 3,5: más **1.73** · menos **2.00**
-    - 4,5: más **2.62** · menos **1.44**
-    - 5,5: más **4.33** · menos **1.20**
+    - 3,5: más **1.67** · menos **2.10**
+    - 4,5: más **2.50** · menos **1.50**
+    - 5,5: más **4.00** · menos **1.22**
     - 6,5: más **7.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.14** · menos **5.00**
@@ -31,7 +31,7 @@ _Actualizadas: 08/12 09:17_
     - 0,5: más **1.73** · menos **2.00**
     - 1,5: más **4.33** · menos **1.20**
 - **Córners más/menos:**
-    - 9,5: más **1.91** · menos **1.80**
+    - 9,5: más **2.00** · menos **1.80**
 - **1X2 descanso:** 1 **1.44**  ·  X **3.25**  ·  2 **8.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.10** · menos **7.00**

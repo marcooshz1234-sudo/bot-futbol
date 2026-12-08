@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08 09:21",
+ "generado": "2026-12-08 16:12",
  "picks_usados": 771,
  "aciertos": 475,
  "prometido_medio": 0.707,
@@ -19,11 +19,11 @@
    "n": 258,
    "partidos": 75.0,
    "aciertos": 166,
-   "prometido": 0.727,
+   "prometido": 0.728,
    "cuota_implicita": 0.708
   },
   "resultado": {
-   "ajuste": -0.0281,
+   "ajuste": -0.0282,
    "n": 152,
    "partidos": 52.7,
    "aciertos": 95,
@@ -113,11 +113,11 @@
    "cuota_implicita": 0.765
   },
   "Total - Away|Over 0.5": {
-   "ajuste": -0.0476,
+   "ajuste": -0.0477,
    "n": 51,
    "partidos": 13.2,
    "aciertos": 29,
-   "prometido": 0.743,
+   "prometido": 0.744,
    "cuota_implicita": 0.714
   },
   "Double Chance|Home/Away": {
@@ -185,7 +185,7 @@
    "cuota_implicita": 0.717
   },
   "Match Winner|Home": {
-   "ajuste": 0.0423,
+   "ajuste": 0.0424,
    "n": 30,
    "partidos": 13.1,
    "aciertos": 19,
@@ -197,7 +197,7 @@
    "n": 8,
    "partidos": 1.3,
    "aciertos": 3,
-   "prometido": 0.725,
+   "prometido": 0.726,
    "cuota_implicita": 0.622
   },
   "Goals Over/Under|Over 2.5": {
@@ -205,7 +205,7 @@
    "n": 20,
    "partidos": 2.9,
    "aciertos": 15,
-   "prometido": 0.67,
+   "prometido": 0.669,
    "cuota_implicita": 0.682
   },
   "Total Shots|Over 26.5": {
@@ -265,7 +265,7 @@
    "cuota_implicita": 0.69
   },
   "To Win Either Half|Away": {
-   "ajuste": -0.0189,
+   "ajuste": -0.0188,
    "n": 13,
    "partidos": 3.0,
    "aciertos": 6,
@@ -297,11 +297,11 @@
    "cuota_implicita": 0.675
   },
   "Goals Over/Under - Second Half|Over 1.5": {
-   "ajuste": 0.0593,
+   "ajuste": 0.0592,
    "n": 20,
    "partidos": 9.2,
    "aciertos": 14,
-   "prometido": 0.664,
+   "prometido": 0.665,
    "cuota_implicita": 0.586
   },
   "Cards Over/Under|Over 4.5": {
@@ -543,7 +543,7 @@
    "n": 138,
    "partidos": 35.0,
    "aciertos": 89,
-   "prometido": 0.719,
+   "prometido": 0.72,
    "cuota_implicita": 0.708
   },
   "Ligue 1": {
@@ -571,7 +571,7 @@
    "cuota_implicita": 0.698
   },
   "Bundesliga": {
-   "ajuste": 0.0061,
+   "ajuste": 0.006,
    "n": 99,
    "partidos": 29.2,
    "aciertos": 59,
@@ -599,7 +599,7 @@
    "n": 38,
    "partidos": 12.9,
    "aciertos": 24,
-   "prometido": 0.698,
+   "prometido": 0.699,
    "cuota_implicita": 0.671
   },
   "Segunda": {
@@ -639,7 +639,7 @@
    "n": 48,
    "partidos": 11.7,
    "aciertos": 24,
-   "prometido": 0.683,
+   "prometido": 0.684,
    "cuota_implicita": 0.697
   },
   "Conference": {
@@ -663,7 +663,7 @@
    "n": 2,
    "partidos": 1.4,
    "aciertos": 2,
-   "prometido": 0.849,
+   "prometido": 0.85,
    "cuota_implicita": 0.736
   },
   "Liga F": {
@@ -671,7 +671,7 @@
    "n": 2,
    "partidos": 1.3,
    "aciertos": 1,
-   "prometido": 0.707,
+   "prometido": 0.708,
    "cuota_implicita": 0.61
   },
   "Serie C": {
