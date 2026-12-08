@@ -5923,6 +5923,8 @@
       "fuente": "Pinnacle",
       "edad_h": 7.8,
       "texto": "Gana el Manchester United"
-    }
+    },
+    "caducada": true,
+    "nota": " · caducada sola: 60 min sin aprobar"
   }
 ]
