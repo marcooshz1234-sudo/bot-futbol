@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-09",
- "generado": "2026-12-09T00:17+01:00",
+ "generado": "2026-12-09T00:47+01:00",
  "rango": [
   "2026-12-09",
   "2026-12-12"
@@ -853,19 +853,9 @@
      "lado": "L",
      "partido": "PSV Eindhoven–Atletico Madrid",
      "hora": "2026-12-09T21:00"
-    },
-    {
-     "sel": "1635706|Double Chance|Home/Draw",
-     "texto": "PSV Eindhoven o empate",
-     "cuota": 1.8,
-     "p": 0.748,
-     "dato": "PSV Eindhoven: VDVEV en sus últimos 5",
-     "nota": 0.8605463665215827,
-     "partido": "PSV Eindhoven–Atletico Madrid",
-     "hora": "2026-12-09T21:00"
     }
    ],
-   "cuota": 10.92
+   "cuota": 6.07
   },
   {
    "equipo": "Atletico Madrid",
