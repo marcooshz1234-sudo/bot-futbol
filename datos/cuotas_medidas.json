@@ -9595,5 +9595,87 @@
     0.97
    ]
   ]
+ },
+ {
+  "id": "2026-12-08-loca-th-2000-escudos",
+  "fecha": "2026-12-08T20:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1635626|Total - Home|Over 1.5",
+   "1635626|Goals Over/Under - Second Half|Over 1.5",
+   "1635626|Away Player Shots|Erling Haaland - 3",
+   "1635626|Away Player Shots|Enzo Fernandez - 2",
+   "1635626|Home Player Shots|Anthony Gordon - 3",
+   "1635626|Anytime Goal Scorer|Erling Haaland"
+  ],
+  "cuotas": [
+   1.5,
+   1.5,
+   1.5,
+   1.67,
+   1.73,
+   1.8
+  ],
+  "real": 8.46,
+  "multiplicando": 17.551,
+  "aj": 0.8072267763195823,
+  "parejas": [
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ],
+   [
+    "goleador+goles/partido",
+    0.88
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goleador+goles/partido",
+    0.88
+   ],
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ]
+  ]
  }
 ]

@@ -27776,5 +27776,44 @@
     "cuotas": [
       1.67
     ]
+  },
+  {
+    "id": "2026-12-08-loca-th-2000-escudos",
+    "fecha": "2026-12-08T20:00",
+    "texto": "⚡ COMBI BARCELONA – MANCHESTER CITY ⚡\n\n⭐ Barcelona vs Manchester City · 21:00\n\n✅ 💥 Barcelona marca 2+\n✅ 💣 +1,5 goles en la 2ª parte del Barcelona–Manchester City\n✅ 🎳 Erling Haaland: 3+ tiros\n✅ 🎳 Enzo Fernandez: 2+ tiros\n✅ 🎳 Anthony Gordon: 3+ tiros\n✅ 💥 Erling Haaland marca\n\n🎯 CUOTA 8,46 aprox. 💎 10€ → 84,60€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1635626|Total - Home|Over 1.5",
+      "1635626|Goals Over/Under - Second Half|Over 1.5",
+      "1635626|Away Player Shots|Erling Haaland - 3",
+      "1635626|Away Player Shots|Enzo Fernandez - 2",
+      "1635626|Home Player Shots|Anthony Gordon - 3",
+      "1635626|Anytime Goal Scorer|Erling Haaland"
+    ],
+    "cuotas": [
+      1.5,
+      1.5,
+      1.5,
+      1.67,
+      1.73,
+      1.8
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Barcelona",
+      "visitante": "Manchester City",
+      "id_l": 529,
+      "id_v": 50,
+      "logo_l": "https://media.api-sports.io/football/teams/529.png",
+      "logo_v": "https://media.api-sports.io/football/teams/50.png",
+      "fecha": "2026-12-08T21:00",
+      "liga": "UEFA Champions League"
+    },
+    "cuota_total": 8.46,
+    "cuota_calculada": true,
+    "cuota_bet365": 8.46,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
