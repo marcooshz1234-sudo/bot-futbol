@@ -24753,14 +24753,14 @@
       "1635618|Match Winner|Away"
     ],
     "cuotas": [
-      2.3,
+      2.25,
       1.17,
       1.48,
       1.91,
-      1.14,
+      1.2,
       1.95,
       1.75,
-      1.9
+      1.85
     ],
     "ganadores_img": {
       "titulo": "CHAMPIONS LEAGUE",
@@ -24832,7 +24832,8 @@
         }
       ],
       "lema": "¿CUÁL FALLA?"
-    }
+    },
+    "cuotas_revisadas": "2026-12-08T07:36"
   },
   {
     "id": "2026-12-08-loca-th-0930-tiros",
