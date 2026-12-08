@@ -13600,22 +13600,6 @@
  ],
  "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️": [
   {
-   "id": "-1002181392017/15568",
-   "fecha": "2026-11-22T20:22",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-22T20:36",
-   "foto_ruta": "datos/tipsters_fotos/__15568.jpg"
-  },
-  {
-   "id": "-1002181392017/15567",
-   "fecha": "2026-11-22T20:22",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-22T20:37",
-   "foto_ruta": "datos/tipsters_fotos/__15567.jpg"
-  },
-  {
    "id": "-1002181392017/15566",
    "fecha": "2026-11-22T20:22",
    "texto": "",
@@ -15107,6 +15091,21 @@
    "foto": true,
    "visto": "2026-12-08T16:36",
    "foto_ruta": "datos/tipsters_fotos/__15783.jpg"
+  },
+  {
+   "id": "-1002181392017/15787",
+   "fecha": "2026-12-08T17:17",
+   "texto": "LAS PLAZAS VUELAN ✈️",
+   "foto": false,
+   "visto": "2026-12-08T17:27"
+  },
+  {
+   "id": "-1002181392017/15786",
+   "fecha": "2026-12-08T17:17",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T17:27",
+   "foto_ruta": "datos/tipsters_fotos/__15786.jpg"
   }
  ],
  "INSIDER Tenis": [
