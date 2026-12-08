@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 11:24",
+ "actualizado": "2026-12-08 11:35",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,9 +58,9 @@
  "total_hoy": 3,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "11:30",
+  "hora": "12:00",
   "dia": "2026-12-08",
-  "titulo": "Combi x47,87"
+  "titulo": "Champions · 10 picks para hoy (1/2)"
  },
  "ayer": {
   "aciertos": 1,
@@ -355,12 +355,7 @@
  },
  "tipos_instagram": {
   "Otros (reel)": {
-   "posts": 42,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Cuota 3 (reel)": {
-   "posts": 3,
+   "posts": 43,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -369,13 +364,13 @@
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Combi loca (reel)": {
-   "posts": 6,
+  "Cuota 3 (reel)": {
+   "posts": 3,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Combi de partido (reel)": {
-   "posts": 1,
+  "Combi loca (reel)": {
+   "posts": 6,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   }
