@@ -25448,7 +25448,7 @@
       "1635699|Double Chance|Draw/Away"
     ],
     "cuotas": [
-      2.75,
+      2.9,
       2.5,
       2.25,
       2.25,
@@ -25465,12 +25465,12 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-08T18:08"
+    "cuotas_revisadas": "2026-12-08T19:09"
   },
   {
     "id": "2026-12-08-combi-partido-1635608",
     "fecha": "2026-12-08T20:25",
-    "texto": "Os dejo la combi del AEK Athens FC – Galatasaray ⭐🔥\n\n🍀 Razvan Marin: 1+ tiros\n🍀 Ismail Jakobs comete 1+ faltas\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Ambos ven tarjeta\n🍀 Ambos marcan\n\n📈 Cuota @6,71 aprox.",
+    "texto": "Os dejo la combi del AEK Athens FC – Galatasaray ⭐🔥\n\n🍀 Razvan Marin: 1+ tiros\n🍀 Ismail Jakobs comete 1+ faltas\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Ambos ven tarjeta\n🍀 Ambos marcan\n\n📈 Cuota @5,53 aprox.",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25486,7 +25486,7 @@
       1.36,
       1.8,
       1.37,
-      1.5
+      1.53
     ],
     "espera_alineacion": true,
     "tarjeta": {
@@ -25501,7 +25501,8 @@
     },
     "solo_redes": true,
     "cuota_total": 6.71,
-    "cuota_calculada": true
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-08T19:09"
   },
   {
     "id": "2026-12-08-estrella-1635626",
