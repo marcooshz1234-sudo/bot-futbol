@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 11:53",
+ "actualizado": "2026-12-08 12:03",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 571,
-   "hoy": 0,
+   "seguidores": 572,
+   "hoy": 1,
    "serie": [
     571,
     575,
@@ -50,17 +50,17 @@
     570,
     573,
     571,
-    571
+    572
    ]
   }
  },
- "total": 5088,
- "total_hoy": 2,
+ "total": 5089,
+ "total_hoy": 3,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:00",
+  "hora": "12:30",
   "dia": "2026-12-08",
-  "titulo": "Champions · 10 picks para hoy (1/2)"
+  "titulo": "La locura de x295"
  },
  "ayer": {
   "aciertos": 1,
@@ -350,12 +350,17 @@
    "instagram": 59,
    "threads": 4457,
    "facebook": 1,
-   "telegram": 571
+   "telegram": 572
   }
  },
  "tipos_instagram": {
+  "Picks (reel)": {
+   "posts": 1,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
-   "posts": 43,
+   "posts": 42,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
