@@ -4745,14 +4745,14 @@
   },
   "2026-12-08": {
     "dia": "2026-12-08",
-    "total": 10,
+    "total": 12,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 10,
+      "pendiente": 12,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 10
+      "sin_resolver": 12
     },
     "combis": [
       {
@@ -4814,13 +4814,25 @@
         "titulo": "🤑 COMBI POR 37,18 🤑",
         "estado": "pendiente",
         "cuota": 37.18
+      },
+      {
+        "id": "2026-12-08-loca-th-1130-x50",
+        "titulo": "🤑 COMBI x47,87 🤑",
+        "estado": "pendiente",
+        "cuota": 47.87
+      },
+      {
+        "id": "2026-12-08-escalera",
+        "titulo": "🪜 Reto escalera · Día 3/7",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 36
+      "total": 43
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 COMBI POR 27,75 🤑💸 · 27,75 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,70 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 9,83 · pendiente\n⏳ 🧨 LA LOCURA DE x60,26 🧨 · 60,26 · pendiente\n⏳ 💶 RETO: DE 1€ A 435€ 💶 · pendiente\n⏳ 🏆 MARTES | CHAMPIONS LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🎯 COMBI DE TIROS · BARCELONA vs MANCHESTER CITY 🎯 · 5,09 · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 3,71 · pendiente\n⏳ 🤑 COMBI POR 37,18 🤑 · 37,18 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 10 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑💸 COMBI POR 27,75 🤑💸 · 27,75 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,70 · pendiente\n⏳ 🃏 LA DE LOS TAPADOS 🃏 · 9,83 · pendiente\n⏳ 🧨 LA LOCURA DE x60,26 🧨 · 60,26 · pendiente\n⏳ 💶 RETO: DE 1€ A 435€ 💶 · pendiente\n⏳ 🏆 MARTES | CHAMPIONS LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🎯 COMBI DE TIROS · BARCELONA vs MANCHESTER CITY 🎯 · 5,09 · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 3,71 · pendiente\n⏳ 🤑 COMBI POR 37,18 🤑 · 37,18 · pendiente\n⏳ 🤑 COMBI x47,87 🤑 · 47,87 · pendiente\n⏳ 🪜 Reto escalera · Día 3/7 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 12 sin resolver"
   }
 }
