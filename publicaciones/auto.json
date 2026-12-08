@@ -25016,14 +25016,14 @@
       "1635699|Anytime Goal Scorer|Scott McTominay"
     ],
     "cuotas": [
-      2.5,
+      2.38,
       2.1,
       2.0,
-      1.9,
-      1.91,
+      1.95,
       1.83,
-      2.38,
-      2.4
+      1.8,
+      2.25,
+      2.6
     ],
     "solo_en": [
       "threads"
@@ -25034,7 +25034,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-08T11:01"
   },
   {
     "id": "2026-12-08-loca-th-1300-x1000",
