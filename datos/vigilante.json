@@ -160,12 +160,17 @@
   "repe-2026-12-08-1635626|Total - Home|Over 1.5": "2026-12-08T17:54",
   "prensa-1635699-6deb6872": "2026-12-08T18:14",
   "redes-2026-12-08-combi-partido-1635749-threads-instagram": "2026-12-08T18:45",
-  "prensa-1570010-d7819dd9": "2026-12-08T19:08"
+  "prensa-1570010-d7819dd9": "2026-12-08T19:08",
+  "cuotamov-2026-12-08-estrella-1635615-1635615|Player Fouls Committed|Gianluca Mancini - 2": "2026-12-08T19:18"
  },
  "abiertos": [
   {
    "clave": "redes-2026-12-08-combi-partido-1635749-threads-instagram",
    "t": "⏰ No ha salido en threads ni instagram (18:18): Os dejo la combi del Villarreal – Sabah FA ⭐🔥"
+  },
+  {
+   "clave": "cuotamov-2026-12-08-estrella-1635615-1635615|Player Fouls Committed|Gianluca Mancini - 2",
+   "t": "📉 AS Roma–Sporting CP Gianluca Mancini - 2: la cuota ha pasado de 1.33 a 1.57 (+18%) desde que se hizo «Hoy hay partidazo: AS Roma 🆚 Sporting CP ⭐⭐» (20:25). Suele haber una noticia detrás"
   },
   {
    "clave": "prohibido-2026-12-09-pick-seguro",
@@ -200,16 +205,16 @@
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (combi-partido-1635749, loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners)"
   },
   {
+   "clave": "repe-2026-12-08-1635696|Double Chance|Draw/Away",
+   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-x100, loca-th-0500-tapados, loca-th-1030-x100, loca-th-1900-tapados)"
+  },
+  {
    "clave": "repe-2026-12-08-1635615|Away Player Shots|Luis Suarez - 3",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x100, combi-tres, estrella-1635615)"
   },
   {
    "clave": "repe-2026-12-08-1635608|To Win Either Half|Away",
    "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-x100, loca-th-0030-x100, loca-th-1030-x100, loca-th-1530-x100)"
-  },
-  {
-   "clave": "repe-2026-12-08-1635696|Double Chance|Draw/Away",
-   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-x100, loca-th-0500-tapados, loca-th-1030-x100, loca-th-1900-tapados)"
   },
   {
    "clave": "repe-2026-12-08-1635618|Match Winner|Away",
@@ -224,20 +229,16 @@
    "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners, loca-th-1600-lista-corners)"
   },
   {
-   "clave": "repe-2026-12-08-1635744|Corners Over Under|Over 9.5",
+   "clave": "repe-2026-12-08-1635618|Home Corners Over/Under|Over 3.5",
    "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners, loca-th-1600-lista-corners)"
   },
   {
-   "clave": "repe-2026-12-08-1635618|Home Corners Over/Under|Over 3.5",
+   "clave": "repe-2026-12-08-1635744|Corners Over Under|Over 9.5",
    "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-lista-corners, loca-th-0100-lista-corners, loca-th-0700-lista-corners, loca-th-1600-lista-corners)"
   },
   {
    "clave": "repe-2026-12-08-1635749|Total - Away|Over 0.5",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-1130-x50, loca-th-1730-x50)"
-  },
-  {
-   "clave": "repe-2026-12-08-1635626|Anytime Goal Scorer|Erling Haaland",
-   "t": "🔁 08/12: el mismo pronóstico en 5 posts (loca-th-0030-x100, loca-th-1030-x100, loca-th-1700-escudos, loca-th-1830-escudos, loca-th-2000-escudos)"
   },
   {
    "clave": "repe-2026-12-08-1635696|To Win Either Half|Away",
@@ -246,6 +247,10 @@
   {
    "clave": "repe-2026-12-08-1635633|Total - Away|Over 0.5",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-1030-x100, loca-th-1530-x100)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635626|Anytime Goal Scorer|Erling Haaland",
+   "t": "🔁 08/12: el mismo pronóstico en 5 posts (loca-th-0030-x100, loca-th-1030-x100, loca-th-1700-escudos, loca-th-1830-escudos, loca-th-2000-escudos)"
   },
   {
    "clave": "repe-2026-12-08-1635626|Home Player Shots|Anthony Gordon - 3",
@@ -260,28 +265,28 @@
    "t": "🔁 08/12: el mismo pronóstico en 5 posts (loca-th-0500-tapados, loca-th-0800-reto, loca-th-1300-x1000, loca-th-1900-tapados, loca-th-1930-x500)"
   },
   {
-   "clave": "repe-2026-12-08-1635696|Total - Away|Over 1.5",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1230-x500, loca-th-1530-x100)"
-  },
-  {
    "clave": "repe-2026-12-08-1635626|To Score In Both Halves By Teams|Home",
    "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-0600-x500, loca-th-0800-reto, loca-th-1300-x1000, loca-th-1930-x500)"
   },
   {
-   "clave": "repe-2026-12-08-1635633|Away Player Shots|Emmanuel Ayaosi - 2",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1000-duelo, loca-th-1930-x500)"
+   "clave": "repe-2026-12-08-1635696|Total - Away|Over 1.5",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1230-x500, loca-th-1530-x100)"
   },
   {
    "clave": "repe-2026-12-08-1635749|Results/Both Teams Score|Home/Yes",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1030-x100, loca-th-1230-x500)"
   },
   {
-   "clave": "repe-2026-12-08-1635699|Away Player Shots|Carlos Forbs - 2",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1300-x1000, loca-th-1730-x50)"
+   "clave": "repe-2026-12-08-1635633|Away Player Shots|Emmanuel Ayaosi - 2",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1000-duelo, loca-th-1930-x500)"
   },
   {
    "clave": "repe-2026-12-08-1635618|To Score In Both Halves By Teams|Away",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1300-x1000, loca-th-1930-x500)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635699|Away Player Shots|Carlos Forbs - 2",
+   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1300-x1000, loca-th-1730-x50)"
   },
   {
    "clave": "repe-2026-12-08-1635626|Away Player Shots|Enzo Fernandez - 2",
@@ -296,12 +301,12 @@
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-1130-x50, pick-seguro-4, loca-th-1730-x50)"
   },
   {
-   "clave": "repe-2026-12-08-1635626|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-1700-escudos, loca-th-1830-escudos, estrella-1635626, loca-th-2000-escudos)"
-  },
-  {
    "clave": "repe-2026-12-08-1635626|Total - Home|Over 1.5",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-1700-escudos, loca-th-1830-escudos, loca-th-2000-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-08-1635626|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-1700-escudos, loca-th-1830-escudos, estrella-1635626, loca-th-2000-escudos)"
   },
   {
    "clave": "prensa-1635633-HKane",
@@ -312,16 +317,17 @@
    "t": "📰 Napoli–Club Brugge KV: «Rabiot sufre lesión en el muslo izquierdo y estará fuera varias semanas con el Milan» (懂球帝) · tenemos 1 post(s) de este partido: loca-th-1930-x500"
   },
   {
-   "clave": "prensa-1570010-d7819dd9",
-   "t": "📰 Granada CF–Tenerife: «El Granada CF prepara la visita del Tenerife con dos bajas sensibles en defensa» (Ideal) · tenemos 1 post(s) de este partido: pick-seguro-4"
-  },
-  {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-08T19:08",
+ "revisado": "2026-12-08T19:18",
  "historial": [
+  {
+   "hora": "2026-12-08T19:18",
+   "t": "📉 AS Roma–Sporting CP Gianluca Mancini - 2: la cuota ha pasado de 1.33 a 1.57 (+18%) desde que se hizo «Hoy hay partidazo: AS Roma 🆚 Sporting CP ⭐⭐» (20:25). Suele haber una noticia detrás",
+   "k": "cuotamov-2026-12-08-estrella-1635615-1635615|Player Fouls Committed|Gianluca Mancini - 2"
+  },
   {
    "hora": "2026-12-08T19:08",
    "t": "📰 Granada CF–Tenerife: «El Granada CF prepara la visita del Tenerife con dos bajas sensibles en defensa» (Ideal) · tenemos 1 post(s) de este partido: pick-seguro-4",
@@ -616,11 +622,6 @@
    "hora": "2026-12-08T00:03",
    "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-escudos, loca-th-0200-duelo, loca-th-0930-tiros)",
    "k": "repe-2026-12-08-1635626|Home Player Shots|Anthony Gordon - 3"
-  },
-  {
-   "hora": "2026-12-08T00:03",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0300-x50, loca-th-1030-x100)",
-   "k": "repe-2026-12-08-1635633|Total - Away|Over 0.5"
   }
  ]
 }
