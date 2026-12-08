@@ -1421,28 +1421,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47685",
-   "fecha": "2026-12-02T15:33",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-02T15:38"
-  },
-  {
-   "id": "-1001468963672/47687",
-   "fecha": "2026-12-02T15:37",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-02T15:38"
-  },
-  {
-   "id": "-1001468963672/47686",
-   "fecha": "2026-12-02T15:37",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-02T15:38",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47686.jpg"
-  },
-  {
    "id": "-1001468963672/47688",
    "fecha": "2026-12-02T15:38",
    "texto": "🫂 ¡Esteremos 10 días aquí, dando lo mejor!",
@@ -2908,6 +2886,29 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-07T23:46"
+  },
+  {
+   "id": "-1001468963672/47903",
+   "fecha": "2026-12-08T10:02",
+   "texto": "☕️ ¡BUENOS DÍAS! #TEAMPEREZ \nMirar la dinámica actual del canal 👀\n\n✅ Bayern Múnich + Bilbao\n✅ Atlético Madrid - Más 8.5 Remates \n✅ Cuota @2.30.\n✅ Málaga + Sevilla \n✅ Ambos equipos recibirán tarjeta \n✅ +0 Tarjetas Barcelona + Menos 4.5 goles\n🔻 Real Madrid + 4.5 Remates a puerta\n✅ LIVE \n✅ Más 2 Córners \n\n¿Qué tenemos hoy? \n🇪🇺 CHAMPIONS LEAGUE🤞🏽",
+   "foto": false,
+   "visto": "2026-12-08T10:11"
+  },
+  {
+   "id": "-1001468963672/47905",
+   "fecha": "2026-12-08T10:04",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T10:11",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47905.jpg"
+  },
+  {
+   "id": "-1001468963672/47904",
+   "fecha": "2026-12-08T10:04",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T10:11",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47904.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -5255,36 +5256,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/101728",
-   "fecha": "2026-12-05T13:33",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-05T13:34",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101728.jpg"
-  },
-  {
-   "id": "-1001550157115/101729",
-   "fecha": "2026-12-05T14:22",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-05T14:24",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101729.jpg"
-  },
-  {
-   "id": "-1001550157115/101730",
-   "fecha": "2026-12-05T14:24",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-05T14:24"
-  },
-  {
-   "id": "-1001550157115/101731",
-   "fecha": "2026-12-05T14:26",
-   "texto": "🔥💰 Después de horas de trabajo y análisis profundo he decidido dar un paso más y crear este grupo PREMIUM de máximo valor, pensado únicamente para quienes buscan apostar con criterio, confianza y disciplina.\n\nEn este grupo solo entran mis mejores lecturas, aquellas apuestas que realmente marcan la diferencia y que solo comparto cuando el contexto, los números y el mercado se alinean. Hablamos de stake 15, máxima confianza, y de una combinada premium cuidadosamente filtrada, diseñada para sacar verdadero valor al mercado. 💰",
-   "foto": false,
-   "visto": "2026-12-05T14:34"
-  },
-  {
    "id": "-1001550157115/101733",
    "fecha": "2026-12-05T14:35",
    "texto": "",
@@ -6745,6 +6716,36 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-08T09:22"
+  },
+  {
+   "id": "-1001550157115/101933",
+   "fecha": "2026-12-08T09:24",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T10:11",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101933.jpg"
+  },
+  {
+   "id": "-1001550157115/101932",
+   "fecha": "2026-12-08T09:24",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T10:11",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101932.jpg"
+  },
+  {
+   "id": "-1001550157115/101931",
+   "fecha": "2026-12-08T09:24",
+   "texto": "¡VUELVE LA LIGA DE CAMPEONES EQUIPOOOOO! ⭐🇪🇺\n\nVamos a por una gran jornada de Champions League con partidazos de altísimo nivel donde hay mucho en juego. Ayer volvimos a cerrar otra gran jornada de análisis deportivo por aquí, y sacamos también nuestra combinada premium cuoton 5! Muy contento con las lecturas que seguimos haciendo cada día. Desde ya analizando el mercado al máximo, fabricaremos los mejores números en esta jornada de Champions. Disciplina, enfoque y mentalidad ganadora.🚀🤝",
+   "foto": false,
+   "visto": "2026-12-08T10:11"
+  },
+  {
+   "id": "-1001550157115/101934",
+   "fecha": "2026-12-08T09:50",
+   "texto": "⚽️🇪🇺 ¡HOY ES DÍA DE CHAMPIONS LEAGUE!\n\nTenemos nueve encuentros por delante, auténticos partidazos y un mercado repleto de oportunidades interesantes. Una jornada que merece especial atención por el potencial de sus cuotas. Desde primera hora estamos trabajando para identificar las mejores selecciones.\n\n¡Máxima atención al canal y notificaciones activadas! 🔥",
+   "foto": false,
+   "visto": "2026-12-08T10:11"
   }
  ],
  "MisterBasquet 🏀": [
@@ -20994,6 +20995,20 @@
    "foto": true,
    "visto": "2026-12-08T01:19",
    "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__194.jpg"
+  },
+  {
+   "id": "-1003548284566/195",
+   "fecha": "2026-12-08T09:44",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-08T10:11"
+  },
+  {
+   "id": "-1003548284566/196",
+   "fecha": "2026-12-08T09:48",
+   "texto": "BUENOS DÍAS FAMILIA ☀️\n\nAyer día de verdes 2/2 en fútbol y 2/2 en NBA ✅✅✅\n\nHoy tenemos Champions y venimos con buenas sensaciones 🔥\n\nVAMOS A POR EL DÍA DE HOY 💪🏻💪🏻💪🏻",
+   "foto": false,
+   "visto": "2026-12-08T10:11"
   }
  ],
  "OC TIPSTER": [
@@ -22493,37 +22508,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196876",
-   "fecha": "2026-12-03T12:06",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-03T12:10",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196876.jpg"
-  },
-  {
-   "id": "-1001233274610/196875",
-   "fecha": "2026-12-03T12:06",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-03T12:10"
-  },
-  {
-   "id": "-1001233274610/196874",
-   "fecha": "2026-12-03T12:06",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-03T12:10",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196874.jpg"
-  },
-  {
-   "id": "-1001233274610/196877",
-   "fecha": "2026-12-03T12:07",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-03T12:10",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196877.jpg"
-  },
-  {
    "id": "-1001233274610/196878",
    "fecha": "2026-12-03T12:41",
    "texto": "¡STAKAZO 10 PREMIUM! 🏆\n\n🎯🌏 Dardos - Modus Super Series:\n\n💶 Jim McEwan hace Mas 0.5 180s\n\n📃 Las casas están infravalorando en exceso a Jim simplemente porque hace un mes tuvo una mala semana de Modus, nada mas. Este jugador acostumbra a meter 2/3 180s de media cada vez que ha venido a la Modus. Su última actuació fue mala, si, pero ha pasado ya un mes y no tiene nada que ver. Un solo 180 y ✅",
@@ -23983,6 +23967,37 @@
    "texto": "Que pena el Blowout. Hield iba en camino de cumplir fácil y se quedó en 3 😅",
    "foto": false,
    "visto": "2026-12-08T09:11"
+  },
+  {
+   "id": "-1001233274610/197077",
+   "fecha": "2026-12-08T09:44",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-08T10:11"
+  },
+  {
+   "id": "-1001233274610/197076",
+   "fecha": "2026-12-08T09:44",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T10:11",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197076.jpg"
+  },
+  {
+   "id": "-1001233274610/197078",
+   "fecha": "2026-12-08T09:45",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T10:11",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197078.jpg"
+  },
+  {
+   "id": "-1001233274610/197079",
+   "fecha": "2026-12-08T09:46",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-08T10:11",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197079.jpg"
   }
  ],
  "Pick Maestro": [

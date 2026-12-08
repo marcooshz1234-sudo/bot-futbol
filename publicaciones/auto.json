@@ -24933,13 +24933,13 @@
     ],
     "cuotas": [
       1.83,
-      1.62,
-      1.91,
-      1.5,
+      1.57,
+      1.73,
+      1.44,
       1.57,
       1.67,
       1.75,
-      1.53
+      1.5
     ],
     "solo_en": [
       "threads"
@@ -24950,7 +24950,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-08T10:10"
   },
   {
     "id": "2026-12-08-lista-europa-1",
