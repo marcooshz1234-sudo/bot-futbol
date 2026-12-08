@@ -20,6 +20,17 @@ from bot import EXTRA, MADRID, leer
 N = 10
 MIN_EQUIPO = 0.70
 MIN_JUGADOR = 0.80
+# 08/12: noche de 0 de 5 en Champions (0-0 en Roma, 1-1 en Old Trafford, Bayern 3-5): los últimos 10 de liga pesan
+# menos contra rivales de Champions, así que allí el listón sube a 8/10 por equipo y 9/10 por jugador (Marcos: «sí»)
+MIN_CHAMPIONS = {"equipo": 0.80, "jugador": 0.90}
+CHAMPIONS = 2
+
+
+def minimos(liga_id):
+    """(mínimo de equipo, mínimo de jugador) para una liga."""
+    if liga_id == CHAMPIONS:
+        return MIN_CHAMPIONS["equipo"], MIN_CHAMPIONS["jugador"]
+    return MIN_EQUIPO, MIN_JUGADOR
 CASOS_EQ, CASOS_JUG = 6, 6
 EUROPA = {2, 3, 848}
 # fuera de Telegram por normas de Marcos: tarjetas (nunca sueltas), 2.ª parte y «las dos partes» (06/12)
@@ -167,6 +178,7 @@ def de_partido(ex, hist, lo=1.35, hi=1.80):
             "por_datos": True}
     out = []
     jl = jv = None
+    min_eq, min_jug = minimos(base["liga_id"])
     # 08/12: los datos de un equipo vienen de SU liga: el Midtjylland «marca menos de 2,5» (8/10) contra el Lincoln Red
     # Imps de Gibraltar no vale. Si un equipo es muy favorito (gana a @1,60 o menos), nada de «menos goles» de su lado
     # ni del partido, ni de que el débil marque o puntúe
@@ -199,7 +211,7 @@ def de_partido(ex, hist, lo=1.35, hi=1.80):
                 if len(vals) < CASOS_JUG:
                     continue
                 a = sum(v >= k for v in vals)
-                if a / len(vals) < MIN_JUGADOR:
+                if a / len(vals) < min_jug:
                     continue
                 que = {"a_puerta": "tiro a puerta", "faltas_c": "falta", "tiros": "tiro"}[campo]
                 que += "s" if k > 1 and not que.endswith("a puerta") else ""
@@ -222,7 +234,7 @@ def de_partido(ex, hist, lo=1.35, hi=1.80):
             if a[1] < CASOS_EQ or b[1] < CASOS_EQ - 1:
                 continue
             pa_, pb = a[0] / a[1], b[0] / b[1]
-            if min(pa_, pb) < MIN_EQUIPO:
+            if min(pa_, pb) < min_eq:
                 continue
             # primero el equipo del pick (o el local si es de partido), luego el rival
             (e1, c1), (e2, c2) = ((Vn, b), (Ln, a)) if lado == "visitante" else ((Ln, a), (Vn, b))
