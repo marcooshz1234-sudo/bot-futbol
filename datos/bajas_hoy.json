@@ -22709,6 +22709,12 @@
     "jugador": "Pedri",
     "tipo": "Missing Fixture",
     "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 50,
+    "jugador": "R. Cherki",
+    "tipo": "Questionable",
+    "motivo": "Illness"
    }
   ],
   "1563311": [
@@ -22812,6 +22818,12 @@
    },
    {
     "equipo": 560,
+    "jugador": "T. Diakite",
+    "tipo": "Missing Fixture",
+    "motivo": "Health Problems"
+   },
+   {
+    "equipo": 560,
     "jugador": "H. Kante",
     "tipo": "Missing Fixture",
     "motivo": "Injury"
@@ -22851,12 +22863,6 @@
     "jugador": "D. Sturm",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 560,
-    "jugador": "T. Diakite",
-    "tipo": "Questionable",
-    "motivo": "Health Problems"
    }
   ],
   "1635608": [],
@@ -22943,13 +22949,19 @@
    },
    {
     "equipo": 228,
+    "jugador": "F. Ioannidis",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 228,
     "jugador": "N. Santos",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    }
   ]
  },
- "ultima": "2026-12-08T02:59:48.638826+01:00",
+ "ultima": "2026-12-08T03:34:19.670058+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
