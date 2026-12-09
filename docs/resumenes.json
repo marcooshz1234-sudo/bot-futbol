@@ -4883,14 +4883,14 @@
   },
   "2026-12-09": {
     "dia": "2026-12-09",
-    "total": 3,
+    "total": 4,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 3,
+      "pendiente": 4,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 3
+      "sin_resolver": 4
     },
     "combis": [
       {
@@ -4910,13 +4910,19 @@
         "titulo": "🤺 EL DUELO DE TIROS 🤺",
         "estado": "pendiente",
         "cuota": 2.18
+      },
+      {
+        "id": "2026-12-09-loca-th-0300-x50",
+        "titulo": "🎰 COMBI x31,73 🎰",
+        "estado": "pendiente",
+        "cuota": 31.73
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 13
+      "total": 17
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x55,70 🎰 · 55,70 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,18 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 3 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x55,70 🎰 · 55,70 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,18 · pendiente\n⏳ 🎰 COMBI x31,73 🎰 · 31,73 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 4 sin resolver"
   }
 }
