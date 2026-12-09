@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-10",
- "generado": "2026-12-10T00:13+01:00",
+ "generado": "2026-12-10T00:44+01:00",
  "rango": [
   "2026-12-10",
   "2026-12-13"
@@ -1580,38 +1580,6 @@
    "cuota": 2.27
   },
   {
-   "equipo": "Omonia Nicosia",
-   "liga": "Europa League",
-   "partido": "Omonia Nicosia–Celtic",
-   "hora": "2026-12-10T18:45",
-   "logo": "https://media.api-sports.io/football/teams/3402.png",
-   "patas": [
-    {
-     "sel": "1636313|Double Chance|Home/Draw",
-     "texto": "Omonia Nicosia o empate",
-     "cuota": 1.67,
-     "p": 0.818,
-     "dato": "Omonia Nicosia: DVVVV en sus últimos 5",
-     "nota": 0.9679420651490369,
-     "partido": "Omonia Nicosia–Celtic",
-     "hora": "2026-12-10T18:45"
-    },
-    {
-     "sel": "1636313|Home Player Shots|Jaden Montnor - 2",
-     "texto": "Jaden Montnor: 2+ remates",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,59 por 90' (5-0-3-2-2-2)",
-     "nota": 0.934,
-     "equipo": "Omonia Nicosia",
-     "lado": "L",
-     "partido": "Omonia Nicosia–Celtic",
-     "hora": "2026-12-10T18:45"
-    }
-   ],
-   "cuota": 2.79
-  },
-  {
    "equipo": "Ararat-Armenia",
    "liga": "Europa League",
    "partido": "Ararat-Armenia–NEC Nijmegen",
@@ -2581,14 +2549,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
-     "sel": "1636313|Home Player Shots|Jaden Montnor - 2",
-     "texto": "Jaden Montnor: 2+ remates",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,59 por 90' (5-0-3-2-2-2)",
-     "nota": 0.934,
-     "equipo": "Omonia Nicosia",
-     "lado": "L",
+     "sel": "1636313|Corners Over Under|Over 9.5",
+     "texto": "Más de 9,5 córners",
+     "cuota": 1.73,
+     "p": 0.791,
+     "dato": "12,4 córners de media en los partidos de los dos",
+     "nota": 0.9288607052913052,
      "partido": "Omonia Nicosia–Celtic",
      "hora": "2026-12-10T18:45",
      "liga": "Europa League",
@@ -2694,7 +2660,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/651.png"
     }
    ],
-   "cuota": 454.81,
+   "cuota": 471.15,
    "prob": 0.054
   },
   {
@@ -2769,19 +2735,6 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/201.png",
      "logo_v": "https://media.api-sports.io/football/teams/637.png"
-    },
-    {
-     "sel": "1636313|Corners Over Under|Over 9.5",
-     "texto": "Más de 9,5 córners",
-     "cuota": 1.73,
-     "p": 0.791,
-     "dato": "12,4 córners de media en los partidos de los dos",
-     "nota": 0.9288607052913052,
-     "partido": "Omonia Nicosia–Celtic",
-     "hora": "2026-12-10T18:45",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/3402.png",
-     "logo_v": "https://media.api-sports.io/football/teams/247.png"
     },
     {
      "sel": "1636417|Away Corners Over/Under|Over 2.5",
@@ -2892,10 +2845,23 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/168.png",
      "logo_v": "https://media.api-sports.io/football/teams/549.png"
+    },
+    {
+     "sel": "1636394|Corners 1x2|Home",
+     "texto": "Brighton saca más córners",
+     "cuota": 1.44,
+     "p": 0.767,
+     "dato": "6,2 córners de Brighton contra 3,5 del rival",
+     "nota": 0.8065788433631503,
+     "partido": "Brighton–Monaco",
+     "hora": "2026-12-10T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/51.png",
+     "logo_v": "https://media.api-sports.io/football/teams/91.png"
     }
    ],
-   "cuota": 611.26,
-   "prob": 0.061
+   "cuota": 508.79,
+   "prob": 0.059
   },
   {
    "clave": "todo-2026-12-12",
