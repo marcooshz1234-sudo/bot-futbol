@@ -46,7 +46,7 @@
    "prob_cuota": 3.138
   },
   "MERIDIANPICKS 🌐": {
-   "n": 21,
+   "n": 22,
    "verdes": 9,
    "rojos": 12,
    "nulos": 0,
@@ -274,7 +274,7 @@
    "prob_cuota": 10.509
   },
   "Double Chance Home/Draw": {
-   "n": 15,
+   "n": 16,
    "verdes": 11,
    "rojos": 3,
    "nulos": 0,
@@ -1481,7 +1481,7 @@
    "prob_cuota": 2.772
   },
   "Real Betis": {
-   "n": 5,
+   "n": 6,
    "verdes": 2,
    "rojos": 2,
    "nulos": 0,
@@ -2075,7 +2075,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 213,
+   "n": 214,
    "verdes": 88,
    "rojos": 39,
    "nulos": 0,
@@ -2176,7 +2176,7 @@
    "prob_cuota": 33.702
   },
   "1,80-2,20": {
-   "n": 48,
+   "n": 49,
    "verdes": 22,
    "rojos": 13,
    "nulos": 0,
@@ -2221,7 +2221,7 @@
    "prob_cuota": 10.215
   },
   "UEFA Champions League": {
-   "n": 37,
+   "n": 38,
    "verdes": 10,
    "rojos": 9,
    "nulos": 0,
@@ -2356,7 +2356,7 @@
    "prob_cuota": 34.857
   },
   "local": {
-   "n": 87,
+   "n": 88,
    "verdes": 51,
    "rojos": 27,
    "nulos": 0,
@@ -2376,7 +2376,7 @@
  },
  "por_que": {
   "—": {
-   "n": 276,
+   "n": 277,
    "verdes": 79,
    "rojos": 52,
    "nulos": 0,
@@ -2450,7 +2450,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 340,
+   "n": 341,
    "verdes": 117,
    "rojos": 60,
    "nulos": 0,

@@ -9478,5 +9478,25 @@
    "liga": "UEFA Champions League",
    "prob_cuota": 0.833
   }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/210",
+  "dia": "2026-12-09",
+  "local": "Real Betis",
+  "visitante": "Como",
+  "partido_id": 1635637,
+  "texto": "Real Betis o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.86,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 1.53,
+   "prob_cuota": 0.538
+  }
  }
 ]
