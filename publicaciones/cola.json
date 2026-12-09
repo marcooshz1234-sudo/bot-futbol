@@ -6401,5 +6401,43 @@
       "texto": "Real Madrid o empate"
     },
     "caducada": "cancelado"
+  },
+  {
+    "id": "2026-12-09-pick-claude-arsenal-btts",
+    "fecha": "2026-12-09T11:15",
+    "texto": "Empezamos el día con este pick de Champions 🔥\n\n🇪🇺 Arsenal – Real Madrid · 21:00\n\n🍀 Ambos marcan @1,53\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "sel": [
+      "1635610|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.53
+    ],
+    "nota": "09/12 10:57 Marcos: «voy metiendo estas ya… esas dos primeras me gustan»"
+  },
+  {
+    "id": "2026-12-09-pick-claude-psv-mas25",
+    "fecha": "2026-12-09T12:30",
+    "texto": "Otro pick de Champions que nos gusta mucho 👀\n\n🇪🇺 PSV – Atlético de Madrid · 21:00\n\n🍀 Más de 2,5 goles @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "sel": [
+      "1635706|Goals Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "nota": "09/12 10:57 Marcos: «voy metiendo estas ya… esas dos primeras me gustan»"
   }
 ]
