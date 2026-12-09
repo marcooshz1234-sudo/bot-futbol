@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 09:00",
+ "actualizado": "2026-12-09 09:10",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -360,6 +360,11 @@
   }
  },
  "tipos_instagram": {
+  "Otros (reel)": {
+   "posts": 41,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros": {
    "posts": 1,
    "likes_media": 0.0,
@@ -367,11 +372,6 @@
   },
   "Combi de partido (reel)": {
    "posts": 2,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Otros (reel)": {
-   "posts": 41,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
