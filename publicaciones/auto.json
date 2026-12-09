@@ -26179,7 +26179,7 @@
     "cuotas": [
       2.5,
       1.91,
-      2.25,
+      2.3,
       1.83,
       1.83,
       1.95,
@@ -26196,7 +26196,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": true,
-    "cuotas_revisadas": "2026-12-09T11:30"
+    "cuotas_revisadas": "2026-12-09T12:18"
   },
   {
     "id": "2026-12-09-combi-tres",
