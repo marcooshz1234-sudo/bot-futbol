@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-09",
- "generado": "2026-12-09T14:52+01:00",
+ "generado": "2026-12-09T15:22+01:00",
  "rango": [
   "2026-12-09",
   "2026-12-12"
@@ -24,16 +24,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/550.png"
     },
     {
-     "sel": "1635687|Total - Away|Over 0.5",
-     "texto": "FC Porto marca",
-     "cuota": 1.5,
-     "p": 0.903,
-     "dato": "marca 2,1 por partido y el rival encaja 1,2",
-     "nota": 1.0811140075554584,
-     "partido": "Liverpool–FC Porto",
-     "hora": "2026-12-09T21:00",
-     "logo_l": "https://media.api-sports.io/football/teams/40.png",
-     "logo_v": "https://media.api-sports.io/football/teams/212.png"
+     "sel": "1635637|Home Player Shots|Marc Bartra - 1",
+     "texto": "Marc Bartra: 1+ remate",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (3-4-1-0-1-1)",
+     "nota": 0.9460000000000001,
+     "equipo": "Real Betis",
+     "lado": "L",
+     "partido": "Real Betis–Como",
+     "hora": "2026-12-09T18:45",
+     "logo_l": "https://media.api-sports.io/football/teams/543.png",
+     "logo_v": "https://media.api-sports.io/football/teams/895.png"
     },
     {
      "sel": "1635610|Away Player Shots|Kylian Mbappe - 4",
@@ -103,8 +105,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/611.png"
     }
    ],
-   "cuota": 26.94,
-   "media": 1.024933907719951,
+   "cuota": 31.07,
+   "media": 1.0056319066405996,
    "dia": "2026-12-09"
   },
   {
@@ -997,37 +999,6 @@
    "cuota": 2.71
   },
   {
-   "equipo": "FC Porto",
-   "liga": "Champions League",
-   "partido": "Liverpool–FC Porto",
-   "hora": "2026-12-09T21:00",
-   "logo": "https://media.api-sports.io/football/teams/212.png",
-   "patas": [
-    {
-     "sel": "1635687|Total - Away|Over 0.5",
-     "texto": "FC Porto marca",
-     "cuota": 1.5,
-     "p": 0.903,
-     "dato": "marca 2,1 por partido y el rival encaja 1,2",
-     "nota": 1.0811140075554584,
-     "partido": "Liverpool–FC Porto",
-     "hora": "2026-12-09T21:00"
-    },
-    {
-     "sel": "1635687|Away Player Shots Total|Over 9.5",
-     "texto": "FC Porto: más de 9,5 remates",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "ha superado la línea en 7 de sus últimos 8 (14-12-24-19-12-9-16-16)",
-     "nota": 0.9460000000000001,
-     "lado": "V",
-     "partido": "Liverpool–FC Porto",
-     "hora": "2026-12-09T21:00"
-    }
-   ],
-   "cuota": 2.59
-  },
-  {
    "equipo": "Arsenal",
    "liga": "Champions League",
    "partido": "Arsenal–Real Madrid",
@@ -1836,19 +1807,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/895.png"
     },
     {
-     "sel": "1635687|Total - Away|Over 0.5",
-     "texto": "FC Porto marca",
-     "cuota": 1.5,
-     "p": 0.903,
-     "dato": "marca 2,1 por partido y el rival encaja 1,2",
-     "nota": 1.0811140075554584,
-     "partido": "Liverpool–FC Porto",
-     "hora": "2026-12-09T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/40.png",
-     "logo_v": "https://media.api-sports.io/football/teams/212.png"
-    },
-    {
      "sel": "1635610|Away Player Shots|Kylian Mbappe - 4",
      "texto": "Kylian Mbappe: 4+ remates",
      "cuota": 1.67,
@@ -1875,6 +1833,20 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/1026.png",
      "logo_v": "https://media.api-sports.io/football/teams/611.png"
+    },
+    {
+     "sel": "1635687|Away Player Shots Total|Over 9.5",
+     "texto": "FC Porto: más de 9,5 remates",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "ha superado la línea en 7 de sus últimos 8 (14-12-24-19-12-9-16-16)",
+     "nota": 0.9460000000000001,
+     "lado": "V",
+     "partido": "Liverpool–FC Porto",
+     "hora": "2026-12-09T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/40.png",
+     "logo_v": "https://media.api-sports.io/football/teams/212.png"
     },
     {
      "sel": "1635650|Player Fouls Committed|Carlos Augusto - 1",
@@ -1907,12 +1879,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     },
     {
-     "sel": "1635680|ShotOnTarget 1x2|Home",
-     "texto": "Lens remata más a puerta",
-     "cuota": 1.73,
-     "p": 0.78,
-     "dato": "7,0 remates a puerta de Lens contra 4,0 del rival",
-     "nota": 0.9081633478520679,
+     "sel": "1635680|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.62,
+     "p": 0.767,
+     "dato": "2,8 goles de media en las segundas partes de los dos",
+     "nota": 0.8646566146644906,
      "partido": "Lens–Bodo/Glimt",
      "hora": "2026-12-09T21:00",
      "liga": "Champions League",
@@ -1933,8 +1905,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/79.png"
     }
    ],
-   "cuota": 63.23,
-   "prob": 0.146
+   "cuota": 68.29,
+   "prob": 0.127
   },
   {
    "patas": [
@@ -1965,19 +1937,6 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/656.png",
      "logo_v": "https://media.api-sports.io/football/teams/550.png"
-    },
-    {
-     "sel": "1635687|Total - Away|Over 0.5",
-     "texto": "FC Porto marca",
-     "cuota": 1.5,
-     "p": 0.903,
-     "dato": "marca 2,1 por partido y el rival encaja 1,2",
-     "nota": 1.0811140075554584,
-     "partido": "Liverpool–FC Porto",
-     "hora": "2026-12-09T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/40.png",
-     "logo_v": "https://media.api-sports.io/football/teams/212.png"
     },
     {
      "sel": "1635610|Player Fouls Committed|Ezri Konsa - 1",
@@ -2066,10 +2025,25 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/1026.png",
      "logo_v": "https://media.api-sports.io/football/teams/611.png"
+    },
+    {
+     "sel": "1635610|Player Fouls Committed|Dean Huijsen - 1",
+     "texto": "Dean Huijsen: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
+     "nota": 0.9000000000000001,
+     "equipo": "Real Madrid",
+     "lado": "V",
+     "partido": "Arsenal–Real Madrid",
+     "hora": "2026-12-09T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/42.png",
+     "logo_v": "https://media.api-sports.io/football/teams/541.png"
     }
    ],
    "cuota": 31.96,
-   "prob": 0.184,
+   "prob": 0.163,
    "clave": "dia-2026-12-09-a",
    "titulo": "📅 La del miércoles · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -2122,14 +2096,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     },
     {
-     "sel": "1635610|Player Fouls Committed|Dean Huijsen - 1",
-     "texto": "Dean Huijsen: comete 1+ falta",
+     "sel": "1635610|Player Fouls Committed|Gabriel Magalhaes - 1",
+     "texto": "Gabriel Magalhaes: comete 1+ falta",
      "cuota": 1.5,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
+     "dato": "cumple 5/6 siendo titular · 0,84 por 90' (1-1-1-0-1-1)",
      "nota": 0.9000000000000001,
-     "equipo": "Real Madrid",
-     "lado": "V",
+     "equipo": "Arsenal",
+     "lado": "L",
      "partido": "Arsenal–Real Madrid",
      "hora": "2026-12-09T21:00",
      "liga": "Champions League",
@@ -2441,8 +2415,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     },
     {
-     "sel": "1635687|Away Player Shots Total|Over 9.5",
-     "texto": "FC Porto: más de 9,5 remates",
+     "sel": "1635687|Away Player Shots Total|Over 10.5",
+     "texto": "FC Porto: más de 10,5 remates",
      "cuota": 1.73,
      "p": 0.8,
      "dato": "ha superado la línea en 7 de sus últimos 8 (14-12-24-19-12-9-16-16)",
@@ -2482,19 +2456,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/611.png"
     },
     {
-     "sel": "1635680|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.62,
-     "p": 0.767,
-     "dato": "2,8 goles de media en las segundas partes de los dos",
-     "nota": 0.8646566146644906,
-     "partido": "Lens–Bodo/Glimt",
-     "hora": "2026-12-09T21:00",
-     "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/116.png",
-     "logo_v": "https://media.api-sports.io/football/teams/327.png"
-    },
-    {
      "sel": "1635740|Away Player Shots|Ayase Ueda - 3",
      "texto": "Ayase Ueda: 3+ remates",
      "cuota": 1.62,
@@ -2508,10 +2469,23 @@
      "liga": "Champions League",
      "logo_l": "https://media.api-sports.io/football/teams/172.png",
      "logo_v": "https://media.api-sports.io/football/teams/79.png"
+    },
+    {
+     "sel": "1635680|Corners 1x2|Home",
+     "texto": "Lens saca más córners",
+     "cuota": 1.73,
+     "p": 0.749,
+     "dato": "5,7 córners de Lens contra 3,2 del rival",
+     "nota": 0.8516620525768326,
+     "partido": "Lens–Bodo/Glimt",
+     "hora": "2026-12-09T21:00",
+     "liga": "Champions League",
+     "logo_l": "https://media.api-sports.io/football/teams/116.png",
+     "logo_v": "https://media.api-sports.io/football/teams/327.png"
     }
    ],
-   "cuota": 77.51,
-   "prob": 0.15
+   "cuota": 82.77,
+   "prob": 0.147
   },
   {
    "clave": "todo-2026-12-09-3",
@@ -2562,8 +2536,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/530.png"
     },
     {
-     "sel": "1635687|Away Player Shots Total|Over 10.5",
-     "texto": "FC Porto: más de 10,5 remates",
+     "sel": "1635687|Away Player Shots Total|Over 9.5",
+     "texto": "FC Porto: más de 9,5 remates",
      "cuota": 1.73,
      "p": 0.8,
      "dato": "ha superado la línea en 7 de sus últimos 8 (14-12-24-19-12-9-16-16)",
@@ -2605,17 +2579,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/541.png"
     },
     {
-     "sel": "1635680|Corners 1x2|Home",
-     "texto": "Lens saca más córners",
-     "cuota": 1.73,
-     "p": 0.749,
-     "dato": "5,7 córners de Lens contra 3,2 del rival",
-     "nota": 0.8516620525768326,
-     "partido": "Lens–Bodo/Glimt",
+     "sel": "1635740|Player Fouls Committed|Finn Jeltsch - 1",
+     "texto": "Finn Jeltsch: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,62 por 90' (1-1-0-2-3-2)",
+     "nota": 0.9000000000000001,
+     "equipo": "VfB Stuttgart",
+     "lado": "L",
+     "partido": "VfB Stuttgart–Lille",
      "hora": "2026-12-09T21:00",
      "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/116.png",
-     "logo_v": "https://media.api-sports.io/football/teams/327.png"
+     "logo_l": "https://media.api-sports.io/football/teams/172.png",
+     "logo_v": "https://media.api-sports.io/football/teams/79.png"
     },
     {
      "sel": "1635676|Away Corners Over/Under|Over 4.5",
@@ -2631,22 +2607,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/611.png"
     },
     {
-     "sel": "1635740|Both Teams Score|Yes",
-     "texto": "Ambos marcan (VfB Stuttgart–Lille)",
-     "cuota": 1.44,
-     "p": 0.614,
-     "dato": "marcan los dos en el 75% y el 50% de sus partidos",
-     "nota": 0.614,
-     "partido": "VfB Stuttgart–Lille",
+     "sel": "1635680|Both Teams Score|Yes",
+     "texto": "Ambos marcan",
+     "cuota": 1.4,
+     "p": 0.736,
+     "dato": "marcan los dos en el 67% y el 75% de sus partidos",
+     "nota": 0.7316897043200224,
+     "partido": "Lens–Bodo/Glimt",
      "hora": "2026-12-09T21:00",
      "liga": "Champions League",
-     "logo_l": "https://media.api-sports.io/football/teams/172.png",
-     "logo_v": "https://media.api-sports.io/football/teams/79.png",
-     "solo_todo": true
+     "logo_l": "https://media.api-sports.io/football/teams/116.png",
+     "logo_v": "https://media.api-sports.io/football/teams/327.png"
     }
    ],
-   "cuota": 74.76,
-   "prob": 0.08
+   "cuota": 63.02,
+   "prob": 0.102
   },
   {
    "clave": "todo-2026-12-10",
