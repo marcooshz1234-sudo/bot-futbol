@@ -6473,5 +6473,24 @@
       "threads": "17959293681038257",
       "instagram": "18126972641035468"
     }
+  },
+  {
+    "id": "2026-12-09-pick-claude-porto-marca",
+    "fecha": "2026-12-09T13:30",
+    "texto": "Vamos con otro de Champions 🔥\n\n🇪🇺 Liverpool – Oporto · 21:00\n\n🍀 El Oporto marca @1,50\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "sel": [
+      "1635687|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "nota": "09/12 12:02 Marcos: «sí» (StatsHub: Porto marcó en 9/10, Liverpool encajó en 7/10)"
   }
 ]
