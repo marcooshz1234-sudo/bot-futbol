@@ -6582,5 +6582,20 @@
       "threads": "18149380525608465",
       "instagram": "18121366436463458"
     }
+  },
+  {
+    "id": "2026-12-09-combi-tip-1",
+    "fecha": "2026-12-09T13:42",
+    "texto": "Os dejo una combinada que pinta bien 👀\n📈 De las que hemos estudiado bien\n\n🍀 Real Madrid marca @1,28\n🍀 Dortmund marca @1,20\n\n📈 Cuota @1,54",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   }
 ]

@@ -9430,5 +9430,43 @@
    "cuota_bet365": 1.5,
    "prob_cuota": 0.667
   }
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/47966",
+  "dia": "2026-12-09",
+  "hora": "21:00",
+  "local": "Arsenal",
+  "visitante": "Real Madrid",
+  "texto": "Real Madrid marca",
+  "mercado": "Away Team Goals",
+  "opcion": "Over 0.5",
+  "cuota": 1.28,
+  "stake": 3,
+  "combinada": "perez-47966",
+  "argumento": [
+   "El Madrid ha visto puerta en todos sus partidos de esta temporada",
+   "El Arsenal solo deja la portería a cero en torno a uno de cada tres partidos"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/47966",
+  "dia": "2026-12-09",
+  "hora": "21:00",
+  "local": "Borussia Dortmund",
+  "visitante": "Inter",
+  "texto": "Dortmund marca",
+  "mercado": "Home Team Goals",
+  "opcion": "Over 0.5",
+  "cuota": 1.2,
+  "stake": 3,
+  "combinada": "perez-47966",
+  "argumento": [
+   "En casa el Dortmund suele generar mucho y marcar con regularidad",
+   "Partido de Champions con los dos equipos obligados a buscar puntos"
+  ],
+  "argumento_propio": true
  }
 ]
