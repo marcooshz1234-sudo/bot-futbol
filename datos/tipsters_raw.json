@@ -1,34 +1,6 @@
 {
  "TipsAnalistas": [
   {
-   "id": "Tipsanalistas/37007",
-   "fecha": "2026-11-08T13:05",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-10T01:12"
-  },
-  {
-   "id": "Tipsanalistas/37008",
-   "fecha": "2026-11-08T13:05",
-   "texto": "Vamos con la del partidazo de hoy familia 🔥\n\n🍀 Atlético o empate\n\n👨‍💻Argumento:\n\n• El Atlético llega con 8 victorias seguidas en Liga y en el Metropolitano se hace muy fuerte\n\n• Al Barça le faltan Rodri, Olmo, Espart y Bardghji, Koundé es duda y De Jong no está al 100%\n\n• Si el Atleti gana, se pone líder antes del parón. Con el 1X el empate también nos vale",
-   "foto": false,
-   "visto": "2026-11-10T01:12"
-  },
-  {
-   "id": "Tipsanalistas/37009",
-   "fecha": "2026-11-08T15:26",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-10T01:12"
-  },
-  {
-   "id": "Tipsanalistas/37010",
-   "fecha": "2026-11-08T15:26",
-   "texto": "•Voy con esta en directo",
-   "foto": true,
-   "visto": "2026-11-10T01:12"
-  },
-  {
    "id": "Tipsanalistas/37011",
    "fecha": "2026-11-08T17:15",
    "texto": "",
@@ -1468,6 +1440,37 @@
    "texto": "✅✅A cobrar señores! Disfrutarlo mañana más por aquí y todo gratis!✅✅",
    "foto": false,
    "visto": "2026-12-08T23:04"
+  },
+  {
+   "id": "Tipsanalistas/37221",
+   "fecha": "2026-12-09T18:54",
+   "texto": "",
+   "foto": true,
+   "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37221.jpg",
+   "visto": "2026-12-09T20:02"
+  },
+  {
+   "id": "Tipsanalistas/37222",
+   "fecha": "2026-12-09T18:54",
+   "texto": "",
+   "foto": true,
+   "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37222.jpg",
+   "visto": "2026-12-09T20:02"
+  },
+  {
+   "id": "Tipsanalistas/37223",
+   "fecha": "2026-12-09T18:54",
+   "texto": "",
+   "foto": true,
+   "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37223.jpg",
+   "visto": "2026-12-09T20:02"
+  },
+  {
+   "id": "Tipsanalistas/37224",
+   "fecha": "2026-12-09T18:54",
+   "texto": "Vamos con estas 2 perlas para hoy \n\n🍀Empate o Preston (11 bajas en el rival)\n🍀Empate o Madrid \n\nMe encantan ambas! Responsabilidad",
+   "foto": false,
+   "visto": "2026-12-09T20:02"
   }
  ],
  "Tipster Pérez": [
