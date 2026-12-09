@@ -28765,5 +28765,38 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-09-loca-th-1100-x100",
+    "fecha": "2026-12-09T11:00",
+    "texto": "🧨 COMBI POR 51,58 🧨\n\n🇪🇸 REAL BETIS – COMO · 18:45\n✅ +1,5 goles en la 2ª parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ARSENAL – REAL MADRID · 21:00\n✅ Real Madrid gana una parte\n\n🇩🇪 DORTMUND – INTER · 21:00\n✅ Inter gana una parte\n\n🇦🇹 LASK LINZ – FENERBAHÇE · 21:00\n✅ Fenerbahçe gana una parte\n\n🇫🇷 LENS – BODO/GLIMT · 21:00\n✅ Florian Thauvin comete 1+ faltas\n\n🇳🇱 PSV EINDHOVEN – ATLÉTICO · 21:00\n✅ PSV Eindhoven o empate\n\n🇩🇪 VFB STUTTGART – LILLE · 21:00\n✅ Lille o empate\n\n💰 CUOTA 51,58 · 10€ → 516€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1635637|Goals Over/Under - Second Half|Over 1.5",
+      "1635610|To Win Either Half|Away",
+      "1635650|To Win Either Half|Away",
+      "1635676|To Win Either Half|Away",
+      "1635680|Player Fouls Committed|Florian Thauvin - 1",
+      "1635706|Double Chance|Home/Draw",
+      "1635740|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.73,
+      1.91,
+      1.73,
+      1.62,
+      1.62,
+      1.8,
+      1.91
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 51.58,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
