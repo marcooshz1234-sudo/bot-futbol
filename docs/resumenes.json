@@ -4886,11 +4886,11 @@
     "total": 36,
     "cuentas": {
       "verde": 0,
-      "rojo": 0,
-      "pendiente": 18,
-      "sin_datos": 18,
+      "rojo": 5,
+      "pendiente": 20,
+      "sin_datos": 11,
       "no_jugo": 0,
-      "sin_resolver": 36
+      "sin_resolver": 31
     },
     "combis": [
       {
@@ -4926,7 +4926,7 @@
       {
         "id": "2026-12-09-loca-th-0600-x500",
         "titulo": "🎰 LA LOCURA DE x223 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -4938,7 +4938,7 @@
       {
         "id": "2026-12-09-ganadores-champions",
         "titulo": "🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": null
       },
       {
@@ -4980,7 +4980,7 @@
       {
         "id": "2026-12-09-loca-th-1200-tapados",
         "titulo": "🕵️ LA DE LOS TAPADOS 🕵️",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 10.97
       },
       {
@@ -5010,7 +5010,7 @@
       {
         "id": "2026-12-09-loca-th-1400-x1000",
         "titulo": "🤑 COMBI x366 🤑",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -5040,7 +5040,7 @@
       {
         "id": "2026-12-09-loca-th-1630-reto",
         "titulo": "💶 RETO: DE 1€ A 698€ 💶",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -5070,7 +5070,7 @@
       {
         "id": "2026-12-09-combi-claude-th-ganadores",
         "titulo": "🏆 LOS QUE GANAN ESTA NOCHE 🏆",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": 8.9
       },
       {
@@ -5082,7 +5082,7 @@
       {
         "id": "2026-12-09-loca-th-1830-reto",
         "titulo": "💶 RETO: DE 1€ A 267€ 💶",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -5111,10 +5111,10 @@
       }
     ],
     "picks": {
-      "verde": 0,
-      "rojo": 0,
+      "verde": 1,
+      "rojo": 2,
       "total": 66
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n❔ 🎰 LA CENTENARIA x55,70 🎰 · 55,70 · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,18 · pendiente\n❔ 🎰 COMBI x31,73 🎰 · 31,73 · faltan datos\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 9,50 · pendiente\n❔ 🎰 LA LOCURA DE x223 🎰 · faltan datos\n⏳ 🎯 COMBI DE TIROS · ARSENAL vs REAL MADRID 🎯 · 3,24 · pendiente\n❔ 🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽ · faltan datos\n❔ 🎰 COMBI POR 51,58 🎰 · 51,58 · faltan datos\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n❔ 🤑💸 LA CENTENARIA x35,09 🤑💸 · 35,09 · faltan datos\n⏳ 🧨 COMBI POR 51,58 🧨 · 51,58 · pendiente\n⏳ Ambos marcan · 1,53 · pendiente\n⏳ 🧨 COMBI x31,11 🧨 · 31,11 · pendiente\n❔ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,97 · faltan datos\n❔ Real Betis o empate · 1,50 · faltan datos\n⏳ Más de 2,5 goles · 1,44 · pendiente\n⏳ 🤑💸 COMBI x329 🤑💸 · pendiente\n⏳ Vamos con la combi del miércoles familia 🔥 · pendiente\n❔ 🤑 COMBI x366 🤑 · faltan datos\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,18 · pendiente\n⏳ Pick de córners para la Champions 🚩 · 1,53 · pendiente\n❔ 🤑💸 LA DE x30,29 🤑💸 · 30,29 · faltan datos\n❔ 🤑 COMBI POR 45,91 🤑 · 45,91 · faltan datos\n❔ 💶 RETO: DE 1€ A 698€ 💶 · faltan datos\n❔ 🎯 COMBI DE JUGADORES PARA LA CHAMPIONS 🎯 · 6,61 · faltan datos\n⏳ 🤑 LA LOCURA DE x265 🤑 · pendiente\n❔ Más de 9,5 tiros a puerta · 1,80 · faltan datos\n❔ 🎟️ ESTA LA LLEVO YO 🔥 · 1,80 · faltan datos\n❔ 🏆 LOS QUE GANAN ESTA NOCHE 🏆 · 8,90 · faltan datos\n⏳ Combi de 4 picks · pendiente\n❔ 💶 RETO: DE 1€ A 267€ 💶 · faltan datos\n⏳ Más de 2,5 goles en Lask Linz–Fenerbahçe · 1,44 · pendiente\n⏳ Combi de 5 picks · pendiente\n⏳ Hoy hay partidazo: Arsenal 🆚 Real Madrid ⭐⭐ · pendiente\n⏳ Hoy hay partidazo: Borussia Dortmund 🆚 Inter ⭐⭐ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 36 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 5 EN VERDE 📊\n\n❔ 🎰 LA CENTENARIA x55,70 🎰 · 55,70 · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,18 · pendiente\n❔ 🎰 COMBI x31,73 🎰 · 31,73 · faltan datos\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 9,50 · pendiente\n❌ 🎰 LA LOCURA DE x223 🎰\n⏳ 🎯 COMBI DE TIROS · ARSENAL vs REAL MADRID 🎯 · 3,24 · pendiente\n⏳ 🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽ · pendiente\n❔ 🎰 COMBI POR 51,58 🎰 · 51,58 · faltan datos\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n❔ 🤑💸 LA CENTENARIA x35,09 🤑💸 · 35,09 · faltan datos\n⏳ 🧨 COMBI POR 51,58 🧨 · 51,58 · pendiente\n⏳ Ambos marcan · 1,53 · pendiente\n⏳ 🧨 COMBI x31,11 🧨 · 31,11 · pendiente\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,97\n❔ Real Betis o empate · 1,50 · faltan datos\n⏳ Más de 2,5 goles · 1,44 · pendiente\n⏳ 🤑💸 COMBI x329 🤑💸 · pendiente\n⏳ Vamos con la combi del miércoles familia 🔥 · pendiente\n❌ 🤑 COMBI x366 🤑\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,18 · pendiente\n⏳ Pick de córners para la Champions 🚩 · 1,53 · pendiente\n❔ 🤑💸 LA DE x30,29 🤑💸 · 30,29 · faltan datos\n❔ 🤑 COMBI POR 45,91 🤑 · 45,91 · faltan datos\n❌ 💶 RETO: DE 1€ A 698€ 💶\n❔ 🎯 COMBI DE JUGADORES PARA LA CHAMPIONS 🎯 · 6,61 · faltan datos\n⏳ 🤑 LA LOCURA DE x265 🤑 · pendiente\n❔ Más de 9,5 tiros a puerta · 1,80 · faltan datos\n❔ 🎟️ ESTA LA LLEVO YO 🔥 · 1,80 · faltan datos\n⏳ 🏆 LOS QUE GANAN ESTA NOCHE 🏆 · 8,90 · pendiente\n⏳ Combi de 4 picks · pendiente\n❌ 💶 RETO: DE 1€ A 267€ 💶\n⏳ Más de 2,5 goles en Lask Linz–Fenerbahçe · 1,44 · pendiente\n⏳ Combi de 5 picks · pendiente\n⏳ Hoy hay partidazo: Arsenal 🆚 Real Madrid ⭐⭐ · pendiente\n⏳ Hoy hay partidazo: Borussia Dortmund 🆚 Inter ⭐⭐ · pendiente\n\n✅ 0 acertadas · ❌ 5 falladas · ⏳ 31 sin resolver"
   }
 }
