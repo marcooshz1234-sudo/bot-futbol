@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 23:52",
+ "actualizado": "2026-12-10 00:03",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -16,14 +16,14 @@
   },
   "threads": {
    "seguidores": 4469,
-   "hoy": 9,
+   "hoy": 0,
    "serie": [
-    4450,
     4458,
     4462,
     4464,
     4455,
     4460,
+    4469,
     4469
    ]
   },
@@ -42,30 +42,27 @@
   },
   "telegram": {
    "seguidores": 569,
-   "hoy": -3,
+   "hoy": 0,
    "serie": [
-    575,
     573,
     570,
     573,
     571,
     572,
+    569,
     569
    ]
   }
  },
  "total": 5098,
- "total_hoy": 6,
+ "total_hoy": 0,
  "likes_hoy": 0,
  "proximo": {
   "hora": "09:00",
   "dia": "2026-12-10",
   "titulo": "Jueves | europa league - ganadores"
  },
- "ayer": {
-  "aciertos": 6,
-  "total": 7
- },
+ "ayer": null,
  "escalera": {
   "dia": 2,
   "de": 7,
@@ -353,6 +350,12 @@
    "telegram": 572
   },
   "2026-12-09": {
+   "instagram": 59,
+   "threads": 4469,
+   "facebook": 1,
+   "telegram": 569
+  },
+  "2026-12-10": {
    "instagram": 59,
    "threads": 4469,
    "facebook": 1,
