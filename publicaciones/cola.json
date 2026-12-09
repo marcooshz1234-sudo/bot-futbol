@@ -6422,7 +6422,14 @@
     "nota": "09/12 10:57 Marcos: «voy metiendo estas ya… esas dos primeras me gustan»",
     "foto_tg": "publicaciones/media/2026-12-09-pick-claude-arsenal-btts.tg.jpg",
     "enviado": "2026-12-09T11:15",
-    "mensaje_id": 800
+    "mensaje_id": 800,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-09-pick-claude-psv-mas25",

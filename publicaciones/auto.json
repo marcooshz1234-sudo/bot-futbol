@@ -26179,12 +26179,12 @@
     "cuotas": [
       2.5,
       1.91,
-      2.3,
+      2.25,
       1.83,
       1.83,
       1.95,
-      2.0,
-      2.25
+      2.1,
+      2.1
     ],
     "solo_en": [
       "threads"
@@ -26195,7 +26195,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-09T11:30"
   },
   {
     "id": "2026-12-09-combi-tres",
