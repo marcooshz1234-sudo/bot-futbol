@@ -9410,5 +9410,25 @@
    0,
    0
   ]
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/102012",
+  "dia": "2026-12-09",
+  "local": "Real Betis",
+  "visitante": "Como",
+  "partido_id": 1635637,
+  "texto": "Real Betis o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.5,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 1.5,
+   "prob_cuota": 0.667
+  }
  }
 ]

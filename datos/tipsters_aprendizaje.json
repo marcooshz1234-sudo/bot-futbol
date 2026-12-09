@@ -10,7 +10,7 @@
    "prob_cuota": 0.311
   },
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 31,
+   "n": 32,
    "verdes": 17,
    "rojos": 4,
    "nulos": 0,
@@ -274,7 +274,7 @@
    "prob_cuota": 10.509
   },
   "Double Chance Home/Draw": {
-   "n": 14,
+   "n": 15,
    "verdes": 11,
    "rojos": 3,
    "nulos": 0,
@@ -1481,7 +1481,7 @@
    "prob_cuota": 2.772
   },
   "Real Betis": {
-   "n": 4,
+   "n": 5,
    "verdes": 2,
    "rojos": 2,
    "nulos": 0,
@@ -2075,7 +2075,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 211,
+   "n": 212,
    "verdes": 88,
    "rojos": 39,
    "nulos": 0,
@@ -2149,7 +2149,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 124,
+   "n": 125,
    "verdes": 44,
    "rojos": 27,
    "nulos": 0,
@@ -2221,7 +2221,7 @@
    "prob_cuota": 10.215
   },
   "UEFA Champions League": {
-   "n": 34,
+   "n": 35,
    "verdes": 10,
    "rojos": 9,
    "nulos": 0,
@@ -2356,7 +2356,7 @@
    "prob_cuota": 34.857
   },
   "local": {
-   "n": 86,
+   "n": 87,
    "verdes": 51,
    "rojos": 27,
    "nulos": 0,
@@ -2376,7 +2376,7 @@
  },
  "por_que": {
   "—": {
-   "n": 273,
+   "n": 274,
    "verdes": 79,
    "rojos": 52,
    "nulos": 0,
@@ -2450,7 +2450,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 337,
+   "n": 338,
    "verdes": 117,
    "rojos": 60,
    "nulos": 0,

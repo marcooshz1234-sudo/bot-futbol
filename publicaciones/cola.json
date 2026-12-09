@@ -6132,6 +6132,24 @@
     }
   },
   {
+    "id": "2026-12-08-pick-tip-5",
+    "fecha": "2026-12-08T20:24",
+    "texto": "Pick que no podía faltar hoy ⚽\n🧠 Esta va con cabeza: analizada\n\n🍀 Gana el AS Roma @1,53\n\n⚽ AS Roma – Sporting CP · hoy 21:00",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [
+      "1635615|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.53
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "caducada": "mismo partido que 2026-12-08-pick-extra-sporting"
+  },
+  {
     "id": "2026-12-08-combi-tiros-champions",
     "fecha": "2026-12-08T20:25",
     "foto": null,
@@ -6157,24 +6175,6 @@
     "sin_tarjeta": true,
     "enviado": "2026-12-08T20:31",
     "mensaje_id": 797
-  },
-  {
-    "id": "2026-12-08-pick-tip-5",
-    "fecha": "2026-12-08T20:24",
-    "texto": "Pick que no podía faltar hoy ⚽\n🧠 Esta va con cabeza: analizada\n\n🍀 Gana el AS Roma @1,53\n\n⚽ AS Roma – Sporting CP · hoy 21:00",
-    "foto": null,
-    "origen": "tipster",
-    "directo": true,
-    "forzar": true,
-    "tipster_bueno": true,
-    "sel": [
-      "1635615|Match Winner|Home"
-    ],
-    "cuotas": [
-      1.53
-    ],
-    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-    "caducada": "mismo partido que 2026-12-08-pick-extra-sporting"
   },
   {
     "id": "2026-12-08-combi-partido-1635608",
@@ -6432,25 +6432,6 @@
     }
   },
   {
-    "id": "2026-12-09-pick-claude-psv-mas25",
-    "fecha": "2026-12-09T12:30",
-    "texto": "Otro pick de Champions que nos gusta mucho 👀\n\n🇪🇺 PSV – Atlético de Madrid · 21:00\n\n🍀 Más de 2,5 goles @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "sel": [
-      "1635706|Goals Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.44
-    ],
-    "nota": "09/12 10:57 Marcos: «voy metiendo estas ya… esas dos primeras me gustan»"
-  },
-  {
     "id": "2026-12-09-combi-larga-a",
     "fecha": "2026-12-09T11:33",
     "texto": "🔥 COMBI LARGA DEL DÍA · 8 PARTIDOS 🔥\n\n➡️ 🇪🇸 Deportivo — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Preston — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Lincoln — Ambos tarjeta\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal — Over 1.5\n➡️ 🇩🇪 Borussia Dortmund — Over 2.5\n➡️ 🇪🇸 Atlético — X2\n➡️ 🇪🇸 Granada — X1\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Southampton — BTTS\n\n📈 Cuota @19,56 aprox.\n💶 10€ → 196€\n\n🍀 ¿La pintamos de verde? 👀💚",
@@ -6473,6 +6454,42 @@
       "threads": "17959293681038257",
       "instagram": "18126972641035468"
     }
+  },
+  {
+    "id": "2026-12-09-pick-tip-1",
+    "fecha": "2026-12-09T12:04",
+    "texto": "Este nos encanta para hoy 🔥\n\n🍀 Real Betis o empate @1,50\n\n⚽ Real Betis – Como · hoy 18:45",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [
+      "1635637|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)"
+  },
+  {
+    "id": "2026-12-09-pick-claude-psv-mas25",
+    "fecha": "2026-12-09T12:30",
+    "texto": "Otro pick de Champions que nos gusta mucho 👀\n\n🇪🇺 PSV – Atlético de Madrid · 21:00\n\n🍀 Más de 2,5 goles @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "sel": [
+      "1635706|Goals Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "nota": "09/12 10:57 Marcos: «voy metiendo estas ya… esas dos primeras me gustan»"
   },
   {
     "id": "2026-12-09-pick-claude-porto-marca",
