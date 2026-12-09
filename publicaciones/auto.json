@@ -28424,9 +28424,9 @@
       1.62,
       1.67,
       1.62,
-      1.73,
       1.8,
-      1.67
+      1.8,
+      1.62
     ],
     "origen": "threads_locas",
     "cuota_bet365": 30.12,
@@ -28437,7 +28437,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-09T20:10"
   },
   {
     "id": "2026-12-10-loca-th-noche-2130-ganaambos",
