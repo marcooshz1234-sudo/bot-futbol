@@ -6695,5 +6695,25 @@
     "nota": "09/12 17:35 Marcos: «mételo con esta foto» (su boleto de bet365, recortado sin el importe)",
     "enviado": "2026-12-09T17:40",
     "mensaje_id": 806
+  },
+  {
+    "id": "2026-12-09-boleto-betis-tiros-th",
+    "fecha": "2026-12-09T17:43",
+    "texto": "🎟️ ESTA LA LLEVO YO 🔥\n\n🇪🇺 REAL BETIS – COMO · 18:45\n🎯 Más de 9,5 tiros a puerta\n\n💰 CUOTA 1,80 · 40€ → 72€\n🙋 ¿QUIÉN SE SUBE CONMIGO? 👇",
+    "foto": "publicaciones/media/2026-12-09-boleto-betis-tiros-th.jpg",
+    "origen": "marcos",
+    "directo": true,
+    "solo_en": [
+      "threads"
+    ],
+    "sel": [
+      "1635637|Total ShotOnGoal|Over 9.5"
+    ],
+    "cuotas": [
+      1.8
+    ],
+    "sin_porque": true,
+    "enlace_telegram": true,
+    "nota": "09/12 17:41 Marcos: «súbela a Threads con el dinero como está»"
   }
 ]
