@@ -4883,14 +4883,14 @@
   },
   "2026-12-09": {
     "dia": "2026-12-09",
-    "total": 38,
+    "total": 39,
     "cuentas": {
       "verde": 2,
       "rojo": 11,
-      "pendiente": 23,
+      "pendiente": 24,
       "sin_datos": 2,
       "no_jugo": 0,
-      "sin_resolver": 25
+      "sin_resolver": 26
     },
     "combis": [
       {
@@ -5120,6 +5120,12 @@
         "titulo": "💥🏆 GANA Y AMBOS MARCAN 💥🏆",
         "estado": "pendiente",
         "cuota": 36.0
+      },
+      {
+        "id": "2026-12-10-loca-th-noche-2200-lista-ambos",
+        "titulo": "⚽ AMBOS MARCAN MAÑANA ⚽",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
@@ -5127,6 +5133,6 @@
       "rojo": 4,
       "total": 66
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 2 DE 13 EN VERDE 📊\n\n❌ 🎰 LA CENTENARIA x55,70 🎰 · 55,70\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,18 · pendiente\n❔ 🎰 COMBI x31,73 🎰 · 31,73 · faltan datos\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 9,50 · pendiente\n❌ 🎰 LA LOCURA DE x223 🎰\n⏳ 🎯 COMBI DE TIROS · ARSENAL vs REAL MADRID 🎯 · 3,24 · pendiente\n⏳ 🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽ · pendiente\n❌ 🎰 COMBI POR 51,58 🎰 · 51,58\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n❌ 🤑💸 LA CENTENARIA x35,09 🤑💸 · 35,09\n⏳ 🧨 COMBI POR 51,58 🧨 · 51,58 · pendiente\n✅ Ambos marcan · 1,53\n⏳ 🧨 COMBI x31,11 🧨 · 31,11 · pendiente\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,97\n✅ Real Betis o empate · 1,50\n⏳ Más de 2,5 goles · 1,44 · pendiente\n⏳ 🤑💸 COMBI x329 🤑💸 · pendiente\n⏳ Vamos con la combi del miércoles familia 🔥 · pendiente\n❌ 🤑 COMBI x366 🤑\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,18 · pendiente\n⏳ Pick de córners para la Champions 🚩 · 1,53 · pendiente\n❔ 🤑💸 LA DE x30,29 🤑💸 · 30,29 · faltan datos\n❌ 🤑 COMBI POR 45,91 🤑 · 45,91\n❌ 💶 RETO: DE 1€ A 698€ 💶\n⏳ 🎯 COMBI DE JUGADORES PARA LA CHAMPIONS 🎯 · 6,61 · pendiente\n⏳ 🤑 LA LOCURA DE x265 🤑 · pendiente\n❌ Más de 9,5 tiros a puerta · 1,80\n❌ 🎟️ ESTA LA LLEVO YO 🔥 · 1,80\n⏳ 🏆 LOS QUE GANAN ESTA NOCHE 🏆 · 8,90 · pendiente\n⏳ Combi de 4 picks · pendiente\n❌ 💶 RETO: DE 1€ A 267€ 💶\n⏳ Más de 2,5 goles en Lask Linz–Fenerbahçe · 1,44 · pendiente\n⏳ Combi de 5 picks · pendiente\n⏳ Hoy hay partidazo: Arsenal 🆚 Real Madrid ⭐⭐ · pendiente\n⏳ Hoy hay partidazo: Borussia Dortmund 🆚 Inter ⭐⭐ · pendiente\n⏳ 💰🚀 COMBI POR 30,12 💰🚀 · 30,12 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 36,00 · pendiente\n\n✅ 2 acertadas · ❌ 11 falladas · ⏳ 25 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 2 DE 13 EN VERDE 📊\n\n❌ 🎰 LA CENTENARIA x55,70 🎰 · 55,70\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,18 · pendiente\n❔ 🎰 COMBI x31,73 🎰 · 31,73 · faltan datos\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 9,50 · pendiente\n❌ 🎰 LA LOCURA DE x223 🎰\n⏳ 🎯 COMBI DE TIROS · ARSENAL vs REAL MADRID 🎯 · 3,24 · pendiente\n⏳ 🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽ · pendiente\n❌ 🎰 COMBI POR 51,58 🎰 · 51,58\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n❌ 🤑💸 LA CENTENARIA x35,09 🤑💸 · 35,09\n⏳ 🧨 COMBI POR 51,58 🧨 · 51,58 · pendiente\n✅ Ambos marcan · 1,53\n⏳ 🧨 COMBI x31,11 🧨 · 31,11 · pendiente\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,97\n✅ Real Betis o empate · 1,50\n⏳ Más de 2,5 goles · 1,44 · pendiente\n⏳ 🤑💸 COMBI x329 🤑💸 · pendiente\n⏳ Vamos con la combi del miércoles familia 🔥 · pendiente\n❌ 🤑 COMBI x366 🤑\n⏳ ⚔️ EL DUELO DE TIROS ⚔️ · 2,18 · pendiente\n⏳ Pick de córners para la Champions 🚩 · 1,53 · pendiente\n❔ 🤑💸 LA DE x30,29 🤑💸 · 30,29 · faltan datos\n❌ 🤑 COMBI POR 45,91 🤑 · 45,91\n❌ 💶 RETO: DE 1€ A 698€ 💶\n⏳ 🎯 COMBI DE JUGADORES PARA LA CHAMPIONS 🎯 · 6,61 · pendiente\n⏳ 🤑 LA LOCURA DE x265 🤑 · pendiente\n❌ Más de 9,5 tiros a puerta · 1,80\n❌ 🎟️ ESTA LA LLEVO YO 🔥 · 1,80\n⏳ 🏆 LOS QUE GANAN ESTA NOCHE 🏆 · 8,90 · pendiente\n⏳ Combi de 4 picks · pendiente\n❌ 💶 RETO: DE 1€ A 267€ 💶\n⏳ Más de 2,5 goles en Lask Linz–Fenerbahçe · 1,44 · pendiente\n⏳ Combi de 5 picks · pendiente\n⏳ Hoy hay partidazo: Arsenal 🆚 Real Madrid ⭐⭐ · pendiente\n⏳ Hoy hay partidazo: Borussia Dortmund 🆚 Inter ⭐⭐ · pendiente\n⏳ 💰🚀 COMBI POR 30,12 💰🚀 · 30,12 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 36,00 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n\n✅ 2 acertadas · ❌ 11 falladas · ⏳ 26 sin resolver"
   }
 }
