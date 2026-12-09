@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-09",
- "generado": "2026-12-09T22:43+01:00",
+ "generado": "2026-12-09T23:13+01:00",
  "rango": [
   "2026-12-09",
   "2026-12-12"
@@ -1100,36 +1100,6 @@
    "cuota": 2.26
   },
   {
-   "equipo": "Celje",
-   "liga": "Europa League",
-   "partido": "Celje–Olympiakos Piraeus",
-   "hora": "2026-12-10T18:45",
-   "logo": "https://media.api-sports.io/football/teams/4360.png",
-   "patas": [
-    {
-     "sel": "1636240|Home Team Total Cards|Over 1.5",
-     "texto": "Celje ve más de 1,5 tarjetas",
-     "cuota": 1.5,
-     "p": 0.777,
-     "dato": "Celje ve 4,0 amarillas por partido",
-     "nota": 0.860273888105776,
-     "partido": "Celje–Olympiakos Piraeus",
-     "hora": "2026-12-10T18:45"
-    },
-    {
-     "sel": "1636240|Total - Home|Over 0.5",
-     "texto": "Celje marca",
-     "cuota": 1.53,
-     "p": 0.704,
-     "dato": "marca 1,2 por partido y el rival encaja 0,7",
-     "nota": 0.7360429736684351,
-     "partido": "Celje–Olympiakos Piraeus",
-     "hora": "2026-12-10T18:45"
-    }
-   ],
-   "cuota": 2.29
-  },
-  {
    "equipo": "Ferencvarosi TC",
    "liga": "Europa League",
    "partido": "Lech Poznan–Ferencvarosi TC",
@@ -2192,6 +2162,19 @@
    "liga": "Varias",
    "patas": [
     {
+     "sel": "1636409|Total - Away|Over 0.5",
+     "texto": "Panathinaikos marca",
+     "cuota": 1.44,
+     "p": 0.928,
+     "dato": "marca 2,6 por partido y el rival encaja 1,3",
+     "nota": 1.083795128811754,
+     "partido": "SC Freiburg–Panathinaikos",
+     "hora": "2026-12-10T18:45",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/160.png",
+     "logo_v": "https://media.api-sports.io/football/teams/617.png"
+    },
+    {
      "sel": "1636263|Home Corners Over/Under|Over 2.5",
      "texto": "Hapoel Beer Sheva: más de 2,5 córners",
      "cuota": 1.62,
@@ -2272,30 +2255,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/3342.png"
     },
     {
-     "sel": "1636409|Both Teams Score|Yes",
+     "sel": "1636407|Both Teams Score|Yes",
      "texto": "Ambos marcan",
-     "cuota": 1.73,
-     "p": 0.781,
-     "dato": "marcan los dos en el 82% y el 100% de sus partidos",
-     "nota": 0.9106386065573762,
-     "partido": "SC Freiburg–Panathinaikos",
+     "cuota": 1.62,
+     "p": 0.772,
+     "dato": "marcan los dos en el 80% y el 80% de sus partidos",
+     "nota": 0.8725699342439508,
+     "partido": "FC Copenhagen–FC Lugano",
      "hora": "2026-12-10T18:45",
      "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/160.png",
-     "logo_v": "https://media.api-sports.io/football/teams/617.png"
-    },
-    {
-     "sel": "1636240|Home Team Total Cards|Over 1.5",
-     "texto": "Celje ve más de 1,5 tarjetas",
-     "cuota": 1.5,
-     "p": 0.777,
-     "dato": "Celje ve 4,0 amarillas por partido",
-     "nota": 0.860273888105776,
-     "partido": "Celje–Olympiakos Piraeus",
-     "hora": "2026-12-10T18:45",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/4360.png",
-     "logo_v": "https://media.api-sports.io/football/teams/553.png"
+     "logo_l": "https://media.api-sports.io/football/teams/400.png",
+     "logo_v": "https://media.api-sports.io/football/teams/606.png"
     },
     {
      "sel": "1636284|Away Player Shots|Ylldren Ibrahimaj - 1",
@@ -2382,8 +2352,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/549.png"
     }
    ],
-   "cuota": 679.96,
-   "prob": 0.051
+   "cuota": 611.26,
+   "prob": 0.061
   },
   {
    "clave": "todo-2026-12-12",

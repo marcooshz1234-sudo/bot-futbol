@@ -7116,5 +7116,61 @@
       "threads": "17960879877272987",
       "threads_enlace": "18113458459903407"
     }
+  },
+  {
+    "id": "2026-12-09-casi-auto-2026-12-09-loca-th-0300-x50",
+    "fecha": "2026-12-09T23:16",
+    "texto": "😱 SE NOS ESCAPÓ POR UNA 😱\n\n💎 Combi x34,72 · 5 de 7 ✅\n❌ Solo falló: Bodo/Glimt o empate\n\n🔥 La próxima entra. ¿Os subís? 👇",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "casi",
+    "casi_de": "2026-12-09-loca-th-0300-x50",
+    "requiere_ok": true,
+    "solo_en": [
+      "threads"
+    ]
+  },
+  {
+    "id": "2026-12-09-casi-auto-2026-12-09-loca-th-1500-x50",
+    "fecha": "2026-12-09T23:16",
+    "texto": "😱 SE NOS ESCAPÓ POR UNA 😱\n\n💎 Combi x31,68 · 5 de 7 ✅\n❌ Solo falló: Bodo/Glimt o empate\n\n🔥 La próxima entra. ¿Os subís? 👇",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "casi",
+    "casi_de": "2026-12-09-loca-th-1500-x50",
+    "requiere_ok": true,
+    "solo_en": [
+      "threads"
+    ]
+  },
+  {
+    "id": "2026-12-09-verde-auto-2026-12-09-combi-claude-th-jugadores",
+    "fecha": "2026-12-09T23:16",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Pablo Fornals comete 1+ faltas\n✅ Jude Bellingham: 2+ tiros\n✅ Inter hace más de 3,5 córners\n✅ Robin Le Normand comete 1+ faltas\n✅ Saud Abdulhamid comete 1+ faltas\n\n📈 Cuota @6,61",
+    "foto": "publicaciones/media/2026-12-09-verde-auto-2026-12-09-combi-claude-th-jugadores.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-09-combi-claude-th-jugadores",
+    "solo_en": [
+      "threads"
+    ]
+  },
+  {
+    "id": "2026-12-09-balance-auto",
+    "fecha": "2026-12-09T23:16",
+    "texto": "📊 RESUMEN DEL MIÉRCOLES 🍀\n\n✅ 5 de 7 picks en verde\n💶 10 € a cada pick → +6,20 €\n\n😤 Se nos escaparon:\n🔸 Más de 2,5 goles en PSV Eindhoven–Atletico Madrid @1,44 · PSV Eindhoven 1–1 Atletico Madrid\n🔸 Más de 9,5 tiros a puerta en Real Betis–Como @1,80 · Real Betis 0–0 Como (3 de 10 tiros a puerta)\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-09-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram",
+      "threads"
+    ]
   }
 ]
