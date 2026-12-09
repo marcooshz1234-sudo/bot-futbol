@@ -26289,12 +26289,12 @@
     ],
     "cuotas": [
       1.5,
-      1.53,
+      1.62,
       1.73,
       1.62,
-      1.57,
+      1.53,
       1.5,
-      2.0
+      2.1
     ],
     "solo_en": [
       "threads"
@@ -26305,7 +26305,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-09T13:35"
   },
   {
     "id": "2026-12-09-loca-th-1530-x100",
