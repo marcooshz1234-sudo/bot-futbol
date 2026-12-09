@@ -22671,13 +22671,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196939",
-   "fecha": "2026-12-04T16:43",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-04T16:51"
-  },
-  {
    "id": "-1001233274610/196938",
    "fecha": "2026-12-04T16:43",
    "texto": "",
@@ -24161,6 +24154,14 @@
    "texto": "En 30 minutos saco Pack 2X1 🥇",
    "foto": false,
    "visto": "2026-12-09T16:36"
+  },
+  {
+   "id": "-1001233274610/197140",
+   "fecha": "2026-12-09T16:56",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-09T16:58",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197140.jpg"
   }
  ],
  "Pick Maestro": [
