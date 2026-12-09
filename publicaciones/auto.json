@@ -26055,9 +26055,9 @@
       "1635740|Double Chance|Draw/Away"
     ],
     "cuotas": [
-      2.25,
-      2.5,
-      1.95
+      2.2,
+      2.62,
+      1.83
     ],
     "solo_en": [
       "threads"
@@ -26098,7 +26098,8 @@
         }
       ],
       "lema": null
-    }
+    },
+    "cuotas_revisadas": "2026-12-09T10:34"
   },
   {
     "id": "2026-12-09-pick-seguro-3",
