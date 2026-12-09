@@ -9429,7 +9429,12 @@
    "liga": "UEFA Champions League",
    "cuota_bet365": 1.5,
    "prob_cuota": 0.667
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   0,
+   0
+  ]
  },
  {
   "tipster": "Tipster Pérez",
@@ -9497,7 +9502,12 @@
    "liga": "UEFA Champions League",
    "cuota_bet365": 1.53,
    "prob_cuota": 0.538
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   0,
+   0
+  ]
  },
  {
   "tipster": "ApuestasCobrich - Canal Gratuito",
@@ -9627,6 +9637,46 @@
    "liga": "UEFA Champions League",
    "cuota_bet365": 1.5,
    "prob_cuota": 0.546
+  }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11511",
+  "dia": "2026-12-09",
+  "local": "Borussia Dortmund",
+  "visitante": "Inter",
+  "partido_id": 1635650,
+  "texto": "Más de 2,5 goles en Borussia Dortmund–Inter",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": 2.2,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 1.5,
+   "prob_cuota": 0.455
+  }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11511",
+  "dia": "2026-12-09",
+  "local": "Borussia Dortmund",
+  "visitante": "Inter",
+  "partido_id": 1635650,
+  "texto": "Inter o empate",
+  "mercado": "Double Chance",
+  "opcion": "Draw/Away",
+  "cuota": 2.2,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 1.4,
+   "prob_cuota": 0.455
   }
  }
 ]
