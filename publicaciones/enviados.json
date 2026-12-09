@@ -1264,5 +1264,44 @@
   },
   "2026-12-12-pick-seguro-7": {
     "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-09-pick-seguro": {
+    "caducada": "cancelado"
+  },
+  "2026-12-09-escalera": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-09-pick-seguro-3": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-09-pick-seguro-4": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-09-pick-seguro-5": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-09-pick-seguro-6": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-09-pick-seguro-7": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-09-pick-seguro-2": {
+    "caducada": "cancelado"
+  },
+  "2026-12-10-pick-seguro-5": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-10-pick-seguro-7": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-11-pick-seguro": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-11-pick-seguro-3": {
+    "caducada": "fuera de las 5 grandes"
+  },
+  "2026-12-11-pick-seguro-5": {
+    "caducada": "fuera de las 5 grandes"
   }
 }
