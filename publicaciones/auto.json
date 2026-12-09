@@ -26555,13 +26555,13 @@
       "1635740|To Win Either Half|Away"
     ],
     "cuotas": [
-      2.62,
+      2.75,
       2.5,
       2.2,
-      2.2,
-      2.3,
-      2.1,
-      2.1
+      2.05,
+      2.25,
+      2.25,
+      2.0
     ],
     "solo_en": [
       "threads"
@@ -26572,7 +26572,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-09T17:00"
   },
   {
     "id": "2026-12-09-loca-th-1900-lista-corners",
