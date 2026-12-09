@@ -1,10 +1,10 @@
 # AZ Alkmaar – NEC Nijmegen
 **Eredivisie** · Regular Season - 16 · 13/12/2026 16:45 (hora España) · AFAS Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:37_
+_Actualizadas: 09/12 04:46_
 
 - **1X2:** 1 **1.60**  ·  X **4.33**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.20**  ·  X2 **2.30**
@@ -13,28 +13,28 @@ _Actualizadas: 08/12 01:37_
     - 1,5: más **1.10** · menos **7.00**
     - 2,5: más **1.36** · menos **3.10**
     - 3,5: más **1.83** · menos **1.83**
-    - 4,5: más **3.00** · menos **1.36**
+    - 4,5: más **3.25** · menos **1.33**
     - 5,5: más **5.50** · menos **1.14**
     - 6,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.83** · menos **1.83**
-    - 2,5: más **3.75** · menos **1.25**
-    - 3,5: más **9.00** · menos **1.07**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
 - **Goles del local:**
-    - 0,5: más **1.05** · menos **11.00**
-    - 1,5: más **1.30** · menos **3.40**
-    - 2,5: más **1.91** · menos **1.80**
-    - 3,5: más **3.50** · menos **1.28**
-    - 4,5: más **7.00** · menos **1.10**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.40** · menos **2.75**
+    - 2,5: más **2.20** · menos **1.62**
+    - 3,5: más **4.33** · menos **1.20**
+    - 4,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**
-    - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **6.50** · menos **1.11**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
     - 9,5: más **1.67** · menos **2.10**
     - 10: más **1.92** · menos **1.88**
-- **Córners 1X2:** 1 **1.44**  ·  X **9.00**  ·  2 **3.10**
+- **Córners 1X2:** 1 **1.50**  ·  X **9.00**  ·  2 **3.10**
 - **1X2 descanso:** 1 **2.05**  ·  X **2.75**  ·  2 **4.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.11** · menos **6.50**

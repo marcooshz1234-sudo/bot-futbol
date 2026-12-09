@@ -1,10 +1,10 @@
 # Inter – Torino
 **Serie A** · Regular Season - 15 · 13/12/2026 15:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:37_
+_Actualizadas: 09/12 04:46_
 
 - **1X2:** 1 **1.22**  ·  X **6.00**  ·  2 **11.00**
 - **Doble oportunidad:** 1X **1.05**  ·  12 **1.12**  ·  X2 **4.00**
@@ -32,7 +32,7 @@ _Actualizadas: 08/12 01:37_
     - 0,5: más **1.73** · menos **2.00**
     - 1,5: más **4.50** · menos **1.18**
 - **Córners más/menos:**
-    - 9,5: más **1.88** · menos **1.92**
+    - 9,5: más **1.83** · menos **1.83**
 - **Córners 1X2:** 1 **1.14**  ·  X **11.00**  ·  2 **6.50**
 - **1X2 descanso:** 1 **1.57**  ·  X **3.00**  ·  2 **8.50**
 - **Goals Over/Under - Second Half:**

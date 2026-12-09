@@ -1,6 +1,6 @@
 # Picks del Analista
 
-_Generado el 2026-12-09 01:42 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
+_Generado el 2026-12-09 04:52 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Miércoles 09/12
 
@@ -36,32 +36,34 @@ _Generado el 2026-12-09 01:42 (hora España). Cuotas de Bet365. Criterio: cuota 
 
 ## Sábado 12/12
 
-**🤪 Combi loca · cuota 9,99**
+**🤪 Combi loca · cuota 10,98**
 - Gana el Stade Brestois 29 (1,75) · Stade Brestois 29 5/10 · Estac Troyes 7/10
 - Blackburn gana alguna de las dos partes (1,62) · Blackburn 7/10 · Derby 9/10
 - West Ham hace más córners (1,28) · West Ham 9/10 · Bristol City 7/10
-- Malaga marca (1,62) · Malaga 9/10 · Barcelona (en contra) 9/10
 - Ambos marcan en Levante–Alaves (1,70) · Levante 7/10 · Alaves 8/10
+- Más de 8,5 córners en Cadiz–Sabadell (1,78) · Cadiz 6/8 · Sabadell 6/8
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
 | 20:45 | Gana el Stade Brestois 29 | resultado | 1.75 | 60% | Stade Brestois 29 5/10 · Estac Troyes 7/10 |
 | 16:00 | Blackburn gana alguna de las dos partes | resultado | 1.62 | 80% | Blackburn 7/10 · Derby 9/10 |
 | 16:00 | West Ham hace más córners | corners | 1.28 | 80% | West Ham 9/10 · Bristol City 7/10 |
-| 18:30 | Malaga marca | goles | 1.62 | 90% | Malaga 9/10 · Barcelona (en contra) 9/10 |
 | 14:00 | Ambos marcan en Levante–Alaves | goles | 1.70 | 75% | Levante 7/10 · Alaves 8/10 |
 | 16:15 | Más de 8,5 córners en Cadiz–Sabadell | corners | 1.78 | 75% | Cadiz 6/8 · Sabadell 6/8 |
 | 18:30 | Gana el Eintracht Frankfurt | resultado | 2.20 | 60% | Borussia Mönchengladbach 6/10 · Eintracht Frankfurt 6/10 |
+| 18:30 | Ambos marcan en Malaga–Barcelona | goles | 1.75 | 80% | Malaga 7/10 · Barcelona 9/10 |
+| 16:00 | Ipswich ve más de 1,5 tarjetas | tarjetas | 1.73 | 80% | Ipswich 8/10 · Newcastle (en contra) 8/10 |
 | 13:30 | West Brom hace más de 4,5 córners | corners | 1.67 | 80% | Stoke City (en contra) 8/10 · West Brom 8/10 |
-| 18:30 | Eintracht Frankfurt hace más de 4,5 córners | corners | 1.73 | 80% | Borussia Mönchengladbach (en contra) 9/10 · Eintracht Frankfurt 7/10 |
 | 20:45 | Estac Troyes hace más de 3,5 córners | corners | 1.67 | 85% | Stade Brestois 29 (en contra) 9/10 · Estac Troyes 8/10 |
+| 16:00 | Leeds hace más de 3,5 córners | corners | 1.80 | 75% | Liverpool (en contra) 8/10 · Leeds 7/10 |
+| 18:30 | Eintracht Frankfurt hace más de 4,5 córners | corners | 1.67 | 80% | Borussia Mönchengladbach (en contra) 9/10 · Eintracht Frankfurt 7/10 |
 
 ## Domingo 13/12
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
-| 21:00 | Osasuna marca | goles | 1.80 | 80% | Real Madrid (en contra) 7/10 · Osasuna 9/10 |
 | 16:30 | Más de 9,5 córners en Casa Pia–Nacional | corners | 1.73 | 76% | Casa Pia 6/8 · Nacional 7/9 |
+| 21:00 | Osasuna marca | goles | 1.80 | 80% | Real Madrid (en contra) 7/10 · Osasuna 9/10 |
 | 12:30 | Más de 8,5 córners en Lazio–AS Roma | corners | 1.67 | 75% | Lazio 8/10 · AS Roma 7/10 |
-| 21:00 | Tenerife hace más de 3,5 córners | corners | 1.62 | 81% | Valladolid (en contra) 6/8 · Tenerife 7/8 |
 | 16:15 | Athletic Club hace más de 4,5 córners | corners | 1.73 | 79% | Deportivo La Coruna (en contra) 7/9 · Athletic Club 8/10 |
+| 21:00 | Tenerife hace más de 3,5 córners | corners | 1.62 | 81% | Valladolid (en contra) 6/8 · Tenerife 7/8 |

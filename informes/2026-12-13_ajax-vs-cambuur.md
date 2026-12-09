@@ -1,10 +1,10 @@
 # Ajax – Cambuur
 **Eredivisie** · Regular Season - 16 · 13/12/2026 20:00 (hora España) · Johan Cruijff Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:38_
+_Actualizadas: 09/12 04:47_
 
 - **1X2:** 1 **1.27**  ·  X **6.00**  ·  2 **8.00**
 - **Doble oportunidad:** 1X **1.08**  ·  12 **1.12**  ·  X2 **3.75**
@@ -44,8 +44,8 @@ _Actualizadas: 08/12 01:38_
     - 4,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **3.40**  ·  No **1.30**
 - **Both Teams To Score - Second Half:** Sí **2.50**  ·  No **1.50**
-- **To Win Either Half:** 1 **1.12**  ·  2 **3.75**
-- **To Score In Both Halves By Teams:** 1 **1.53**  ·  2 **5.00**
+- **To Win Either Half:** 1 **1.14**  ·  2 **3.50**
+- **To Score In Both Halves By Teams:** 1 **1.57**  ·  2 **5.00**
 - **Win Both Halves:** 1 **2.50**  ·  2 **29.00**
 - **Results/Both Teams Score:** Home/Yes **2.10**  ·  Draw/Yes **6.50**  ·  Away/Yes **11.00**  ·  Home/No **2.75**  ·  Draw/No **34.00**  ·  Away/No **21.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.67**  ·  o/no 2.5 **4.33**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **4.75**

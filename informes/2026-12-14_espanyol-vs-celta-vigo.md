@@ -1,10 +1,10 @@
 # Espanyol – Celta Vigo
 **LaLiga** · Regular Season - 16 · 14/12/2026 21:00 (hora España) · RCDE Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:38_
+_Actualizadas: 09/12 04:47_
 
 - **1X2:** 1 **2.55**  ·  X **3.20**  ·  2 **2.75**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.36**  ·  X2 **1.50**

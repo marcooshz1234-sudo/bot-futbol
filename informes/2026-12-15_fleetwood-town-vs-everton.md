@@ -1,10 +1,49 @@
 # Fleetwood Town – Everton
 **Carabao Cup** · Quarter-finals · 15/12/2026 20:45 (hora España) · Highbury Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 09/12 04:47_
+
+- **1X2:** 1 **11.00**  ·  X **5.75**  ·  2 **1.25**
+- **Doble oportunidad:** 1X **3.75**  ·  12 **1.14**  ·  X2 **1.05**
+- **Ambos marcan:** Sí **2.20**  ·  No **1.62**
+- **Goles más/menos:**
+    - 1,5: más **1.18** · menos **4.50**
+    - 2,5: más **1.60** · menos **2.30**
+    - 3,5: más **2.50** · menos **1.50**
+    - 4,5: más **4.33** · menos **1.20**
+    - 5,5: más **9.00** · menos **1.07**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del local:**
+    - 0,5: más **2.00** · menos **1.73**
+    - 1,5: más **6.50** · menos **1.11**
+- **Goles del visitante:**
+    - 0,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.10** · menos **1.67**
+    - 3,5: más **3.75** · menos **1.25**
+    - 4,5: más **9.00** · menos **1.07**
+- **1X2 descanso:** 1 **10.00**  ·  X **2.75**  ·  2 **1.62**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
+- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
+- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
+- **To Win Either Half:** 1 **5.00**  ·  2 **1.14**
+- **To Score In Both Halves By Teams:** 1 **11.00**  ·  2 **1.83**
+- **Win Both Halves:** 1 **51.00**  ·  2 **2.62**
+- **Results/Both Teams Score:** Home/Yes **21.00**  ·  Draw/Yes **7.50**  ·  Away/Yes **3.20**  ·  Home/No **17.00**  ·  Draw/No **15.00**  ·  Away/No **1.83**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **3.75**  ·  u/yes 2.5 **12.00**  ·  u/no 2.5 **2.62**
+- **Away Player Shots On Target Total:** Harrison Neal **81.00**  ·  Jake Batty **34.00**  ·  Ronan Coughlan **21.00**  ·  Mark Helm **26.00**  ·  Finley Potter **29.00**  ·  Rhys Bennett **29.00**  ·  Hayden Hackney **34.00**  ·  Adam Murphy **51.00**  ·  Conor Haughey **34.00**  ·  Carlos Alcaraz **29.00**  ·  Lewis McCann **29.00**  ·  Ched Evans **13.00**  ·  William Davies **15.00**  ·  Ainsley Maitland-Niles **51.00**  ·  Danny Andrew **151.00**  ·  Crispin McLean **34.00**  ·  Rafaele Cirino **126.00**  ·  Merlin Rohl **34.00**  ·  Vitaliy Mykolenko **67.00**  ·  Christian Norgaard **23.00**  ·  Braiden Graham **11.00**  ·  Kiernan Dewsbury-Hall **23.00**  ·  Jack Grealish **26.00**  ·  Jake O'Brien **11.00**  ·  James Garner **41.00**  ·  James Tarkowski **8.50**  ·  Jarrad Branthwaite **9.50**  ·  Michael Keane **8.50**  ·  Tyler Dibling **21.00**  ·  Brennan Johnson **17.00**  ·  Tyrique George **15.00**  ·  Thierno Barry **5.00**  ·  Harrison Armstrong **29.00**  ·  Shaun Rooney **23.00**
+- **Anytime Goal Scorer:** Harrison Neal **15.00**  ·  Jake Batty **12.00**  ·  Kane Thompson-Sommers **15.00**  ·  Ronan Coughlan **5.50**  ·  Mark Helm **7.50**  ·  Finley Potter **17.00**  ·  Kayden Hughes **21.00**  ·  Rhys Bennett **17.00**  ·  Hayden Hackney **4.00**  ·  Adam Murphy **12.00**  ·  Conor Haughey **21.00**  ·  Carlos Alcaraz **3.50**  ·  Lewis McCann **7.50**  ·  Ched Evans **5.50**  ·  William Davies **5.50**  ·  Ainsley Maitland-Niles **6.00**  ·  Andy Cannon **15.00**  ·  Danny Andrew **17.00**  ·  Crispin McLean **10.00**  ·  Rafaele Cirino **17.00**  ·  Merlin Rohl **4.00**  ·  Vitaliy Mykolenko **7.50**  ·  Christian Norgaard **6.00**  ·  Braiden Graham **2.38**  ·  Muhammad Oladiti **17.00**  ·  David Animasaun **5.50**  ·  Noah Sawkins **6.50**  ·  Sean Costelloe **15.00**  ·  Josh Robertson **8.00**  ·  Kiernan Dewsbury-Hall **2.75**  ·  Muhsi Bamba **15.00**  ·  Jack Grealish **3.00**  ·  Jake O'Brien **6.50**  ·  James Garner **4.33**  ·  James Tarkowski **6.00**  ·  Jarrad Branthwaite **6.50**  ·  Michael Keane **6.00**  ·  Tyler Dibling **3.50**  ·  Brennan Johnson **2.75**  ·  Tyrique George **2.38**  ·  Thierno Barry **1.83**  ·  Harrison Armstrong **4.75**  ·  Shaun Rooney **15.00**  ·  Aaron Loupalo-Bi **6.00**  ·  Jesse Dempsey **21.00**  ·  Joshua Thomas **6.00**
+- **Player to Score or Assist:** Harrison Neal **8.00**  ·  Jake Batty **7.00**  ·  Kane Thompson-Sommers **9.50**  ·  Ronan Coughlan **4.00**  ·  Mark Helm **4.75**  ·  Finley Potter **11.00**  ·  Kayden Hughes **15.00**  ·  Rhys Bennett **11.00**  ·  Hayden Hackney **2.25**  ·  Adam Murphy **7.00**  ·  Conor Haughey **13.00**  ·  Carlos Alcaraz **1.95**  ·  Lewis McCann **5.00**  ·  Ched Evans **3.75**  ·  William Davies **4.00**  ·  Ainsley Maitland-Niles **2.50**  ·  Andy Cannon **7.00**  ·  Danny Andrew **11.00**  ·  Crispin McLean **5.00**  ·  Rafaele Cirino **7.50**  ·  Merlin Rohl **2.25**  ·  Vitaliy Mykolenko **3.75**  ·  Christian Norgaard **3.10**  ·  Braiden Graham **1.91**  ·  Muhammad Oladiti **11.00**  ·  David Animasaun **4.33**  ·  Noah Sawkins **5.00**  ·  Sean Costelloe **9.00**  ·  Josh Robertson **5.00**  ·  Kiernan Dewsbury-Hall **1.73**  ·  Jack Grealish **1.57**  ·  Jake O'Brien **4.33**  ·  James Garner **2.10**  ·  James Tarkowski **4.33**  ·  Jarrad Branthwaite **4.75**  ·  Michael Keane **4.33**  ·  Tyler Dibling **2.10**  ·  Brennan Johnson **1.95**  ·  Tyrique George **1.73**  ·  Thierno Barry **1.57**  ·  Harrison Armstrong **2.62**  ·  Shaun Rooney **8.50**  ·  Aaron Loupalo-Bi **4.00**  ·  Jesse Dempsey **15.00**  ·  Joshua Thomas **4.00**
 
 ## Estadísticas de equipo
 | | Fleetwood Town (total) | Fleetwood Town en casa | Everton (total) | Everton fuera |

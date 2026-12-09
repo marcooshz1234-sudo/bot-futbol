@@ -292,10 +292,9 @@
  },
  "Aliyar Agayev": {
   "tarjetas": [
-   2,
-   1
+   8
   ],
-  "act": "2026-11-15"
+  "act": "2026-12-09"
  },
  "Balazs Berke": {
   "tarjetas": [
@@ -347,10 +346,9 @@
  },
  "Martin Matosa": {
   "tarjetas": [
-   3,
-   5
+   6
   ],
-  "act": "2026-11-16"
+  "act": "2026-12-09"
  },
  "Marco Guida": {
   "tarjetas": [
@@ -1387,6 +1385,80 @@
    1,
    2,
    5
+  ],
+  "act": "2026-12-09"
+ },
+ "Marton Rusz": {
+  "tarjetas": [
+   0
+  ],
+  "act": "2026-12-09"
+ },
+ "Anastasios Papapetrou": {
+  "tarjetas": [
+   7,
+   5,
+   8,
+   4,
+   3,
+   0,
+   2,
+   6
+  ],
+  "act": "2026-12-09"
+ },
+ "Radu Marian Petrescu": {
+  "tarjetas": [
+   5,
+   0,
+   5,
+   4,
+   4,
+   4,
+   5
+  ],
+  "act": "2026-12-09"
+ },
+ "Danilo Nikolic": {
+  "tarjetas": [
+   2,
+   5
+  ],
+  "act": "2026-12-09"
+ },
+ "David Dickinson": {
+  "tarjetas": [
+   2,
+   3,
+   5
+  ],
+  "act": "2026-12-09"
+ },
+ "Mohammad Usman Aslam": {
+  "tarjetas": [
+   5,
+   2
+  ],
+  "act": "2026-12-09"
+ },
+ "Urs Schnyder": {
+  "tarjetas": [
+   4,
+   2,
+   6,
+   4
+  ],
+  "act": "2026-12-09"
+ },
+ "Giorgi Kruashvili": {
+  "tarjetas": [
+   3,
+   5,
+   4,
+   4,
+   6,
+   2,
+   6
   ],
   "act": "2026-12-09"
  }

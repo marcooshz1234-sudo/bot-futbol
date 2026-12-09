@@ -1,7 +1,7 @@
 # Europa Fc – Malaga
-**Copa del Rey** · Round of 32 · 15/12/2026 19:00 (hora España)
+**Copa del Rey** · Round of 32 · 15/12/2026 19:00 (hora España) · Nou Sardenya Municipal Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

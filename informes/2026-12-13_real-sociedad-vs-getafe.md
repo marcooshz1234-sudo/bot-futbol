@@ -1,10 +1,10 @@
 # Real Sociedad – Getafe
 **LaLiga** · Regular Season - 16 · 13/12/2026 18:30 (hora España) · Anoeta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:37_
+_Actualizadas: 09/12 04:46_
 
 - **1X2:** 1 **1.57**  ·  X **4.10**  ·  2 **5.25**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.22**  ·  X2 **2.30**

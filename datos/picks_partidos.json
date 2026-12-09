@@ -1813,7 +1813,7 @@
     {
      "sel": "1570488|Double Chance|Home/Draw",
      "texto": "Levante o empate",
-     "cuota": 1.44,
+     "cuota": 1.5,
      "prob": 0.48
     },
     {
@@ -1906,7 +1906,7 @@
     {
      "sel": "1575256|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del SC Paderborn 07–SV Elversberg",
-     "cuota": 1.73,
+     "cuota": 1.67,
      "prob": 0.52
     },
     {
@@ -1930,12 +1930,19 @@
    "visitante": "Union Berlin",
    "liga": "Bundesliga",
    "datos": [
+    "El VfB Stuttgart ha ganado 4 de sus últimos 10.",
+    "El Union Berlin no ha ganado en 9 de sus últimos 10.",
+    "El Union Berlin no ha ganado fuera en sus últimos 6 partidos.",
     "Los partidos del VfB Stuttgart llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Union Berlin llevan 2,9 goles de media (últimos 8).",
-    "El Union Berlin ha marcado en 6 de sus últimos 10.",
-    "El VfB Stuttgart ha encajado en 7 de sus últimos 10."
+    "Los partidos del Union Berlin llevan 2,9 goles de media (últimos 8)."
    ],
    "picks": [
+    {
+     "sel": "1575251|Match Winner|Home",
+     "texto": "Gana el VfB Stuttgart",
+     "cuota": 1.36,
+     "prob": 0.55
+    },
     {
      "sel": "1575251|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del VfB Stuttgart–Union Berlin",
@@ -1951,7 +1958,7 @@
     {
      "sel": "1575251|Both Teams Score|Yes",
      "texto": "Ambos marcan en VfB Stuttgart–Union Berlin",
-     "cuota": 1.57,
+     "cuota": 1.62,
      "prob": 0.45
     }
    ]
@@ -1973,8 +1980,8 @@
     {
      "sel": "1575250|Home Player Shots|Felix Nmecha - 2",
      "texto": "Felix Nmecha: 2+ tiros",
-     "cuota": 1.4,
-     "prob": 0.57
+     "cuota": 1.67,
+     "prob": 0.58
     },
     {
      "sel": "1575250|Goals Over/Under - Second Half|Over 1.5",
@@ -2017,6 +2024,12 @@
    ],
    "picks": [
     {
+     "sel": "1575254|Home Player Shots|Said El Mala - 3",
+     "texto": "Said El Mala: 3+ tiros",
+     "cuota": 1.44,
+     "prob": 0.55
+    },
+    {
      "sel": "1575254|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del 1. FC Köln–RB Leipzig",
      "cuota": 1.53,
@@ -2049,21 +2062,34 @@
    "visitante": "Newcastle",
    "liga": "Premier",
    "datos": [
+    "El Ipswich no ha ganado ninguno de sus últimos 5.",
     "Los partidos del Ipswich llevan 3,1 goles de media (últimos 8).",
     "Los partidos del Newcastle llevan 2,2 goles de media (últimos 8)."
    ],
    "picks": [
     {
-     "sel": "1557513|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Ipswich–Newcastle",
-     "cuota": 1.8,
+     "sel": "1557513|Home Team Total Cards|Over 1.5",
+     "texto": "Ipswich ve más de 1,5 tarjetas",
+     "cuota": 1.73,
      "prob": 0.54
+    },
+    {
+     "sel": "1557513|Shots.1x2|Away",
+     "texto": "Newcastle hace más tiros",
+     "cuota": 1.67,
+     "prob": 0.49
     },
     {
      "sel": "1557513|Both Teams Score|Yes",
      "texto": "Ambos marcan en Ipswich–Newcastle",
      "cuota": 1.57,
      "prob": 0.45
+    },
+    {
+     "sel": "1557513|Corners 1x2|Away",
+     "texto": "Newcastle hace más córners",
+     "cuota": 1.62,
+     "prob": 0.43
     }
    ]
   },
@@ -2079,6 +2105,12 @@
     "Los partidos del Liverpool llevan 3,1 goles de media (últimos 8)."
    ],
    "picks": [
+    {
+     "sel": "1557514|Home Player Shots|Virgil van Dijk - 1",
+     "texto": "Virgil van Dijk: 1+ tiros",
+     "cuota": 1.67,
+     "prob": 0.57
+    },
     {
      "sel": "1557514|Away Player Shots|Jayden Bogle - 1",
      "texto": "Jayden Bogle: 1+ tiros",
@@ -2177,6 +2209,39 @@
      "texto": "Ambos marcan en West Ham–Bristol City",
      "cuota": 1.73,
      "prob": 0.44
+    }
+   ]
+  },
+  {
+   "partido_id": 1563326,
+   "fecha": "2026-12-12T16:00",
+   "local": "Charlton",
+   "visitante": "Swansea",
+   "liga": "Championship",
+   "datos": [
+    "El Charlton ha marcado en 5 de sus últimos 10.",
+    "El Swansea ha encajado en 8 de sus últimos 10.",
+    "Los partidos del Charlton llevan 2,5 goles de media (últimos 8).",
+    "Los partidos del Swansea llevan 3,8 goles de media (últimos 8)."
+   ],
+   "picks": [
+    {
+     "sel": "1563326|Total - Home|Over 0.5",
+     "texto": "Charlton marca",
+     "cuota": 1.36,
+     "prob": 0.66
+    },
+    {
+     "sel": "1563326|Both Teams Score|Yes",
+     "texto": "Ambos marcan en Charlton–Swansea",
+     "cuota": 1.67,
+     "prob": 0.43
+    },
+    {
+     "sel": "1563326|Corners 1x2|Away",
+     "texto": "Swansea hace más córners",
+     "cuota": 1.73,
+     "prob": 0.42
     }
    ]
   },
@@ -2422,7 +2487,7 @@
     {
      "sel": "1552852|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Paris Saint Germain–Paris FC",
-     "cuota": 1.62,
+     "cuota": 1.67,
      "prob": 0.52
     },
     {
@@ -2434,8 +2499,8 @@
     {
      "sel": "1552852|Total - Away|Over 0.5",
      "texto": "Paris FC marca",
-     "cuota": 1.44,
-     "prob": 0.48
+     "cuota": 1.5,
+     "prob": 0.47
     }
    ]
   },
@@ -2455,19 +2520,19 @@
     {
      "sel": "1550233|Corners 1x2|Home",
      "texto": "Lecce hace más córners",
-     "cuota": 1.73,
+     "cuota": 1.62,
      "prob": 0.54
     },
     {
      "sel": "1550233|Home Corners Over/Under|Over 4.5",
      "texto": "Lecce hace más de 4,5 córners",
-     "cuota": 1.73,
+     "cuota": 1.67,
      "prob": 0.53
     },
     {
      "sel": "1550233|Both Teams Score|Yes",
      "texto": "Ambos marcan en Lecce–Sassuolo",
-     "cuota": 1.67,
+     "cuota": 1.62,
      "prob": 0.42
     }
    ]
@@ -2480,7 +2545,10 @@
    "liga": "Bundesliga",
    "datos": [
     "Los partidos del Borussia Mönchengladbach llevan 3,1 goles de media (últimos 8).",
-    "Los partidos del Eintracht Frankfurt llevan 3,5 goles de media (últimos 8)."
+    "Los partidos del Eintracht Frankfurt llevan 3,5 goles de media (últimos 8).",
+    "El Eintracht Frankfurt no ha perdido en 8 de sus últimos 10.",
+    "El Borussia Mönchengladbach no ha ganado ninguno de sus últimos 5.",
+    "El Eintracht Frankfurt ha ganado 3 de sus últimos 5 partidos."
    ],
    "picks": [
     {
@@ -2490,21 +2558,15 @@
      "prob": 0.58
     },
     {
-     "sel": "1575249|Home Player Shots|Joseph Scally - 1",
-     "texto": "Joseph Scally: 1+ tiros",
-     "cuota": 1.4,
-     "prob": 0.56
-    },
-    {
      "sel": "1575249|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del Borussia Mönchengladbach–Eintracht Frankfurt",
-     "cuota": 1.62,
+     "cuota": 1.57,
      "prob": 0.53
     },
     {
      "sel": "1575249|Both Teams Score|Yes",
      "texto": "Ambos marcan en Borussia Mönchengladbach–Eintracht Frankfurt",
-     "cuota": 1.4,
+     "cuota": 1.36,
      "prob": 0.47
     },
     {
@@ -2512,6 +2574,12 @@
      "texto": "Eintracht Frankfurt o empate",
      "cuota": 1.4,
      "prob": 0.41
+    },
+    {
+     "sel": "1575249|Total - Away|Over 1.5",
+     "texto": "Eintracht Frankfurt marca 2 o más",
+     "cuota": 1.67,
+     "prob": 0.37
     }
    ]
   },
@@ -2537,14 +2605,20 @@
     {
      "sel": "1557515|Total - Away|Over 0.5",
      "texto": "Chelsea marca",
-     "cuota": 1.4,
+     "cuota": 1.36,
      "prob": 0.52
+    },
+    {
+     "sel": "1557515|Total Corners (1st Half)|Over 4.5",
+     "texto": "Más de 4,5 córners en la 1ª parte en Manchester City–Chelsea",
+     "cuota": 1.78,
+     "prob": 0.49
     },
     {
      "sel": "1557515|Both Teams Score|Yes",
      "texto": "Ambos marcan en Manchester City–Chelsea",
-     "cuota": 1.53,
-     "prob": 0.46
+     "cuota": 1.5,
+     "prob": 0.47
     }
    ]
   },
@@ -2564,8 +2638,8 @@
     {
      "sel": "1570489|Total - Home|Over 0.5",
      "texto": "Malaga marca",
-     "cuota": 1.62,
-     "prob": 0.66
+     "cuota": 1.67,
+     "prob": 0.65
     },
     {
      "sel": "1570489|Home Corners Over/Under|Over 2.5",
@@ -2588,7 +2662,7 @@
     {
      "sel": "1570489|Total Corners (1st Half)|Over 4.5",
      "texto": "Más de 4,5 córners en la 1ª parte en Malaga–Barcelona",
-     "cuota": 1.8,
+     "cuota": 1.78,
      "prob": 0.49
     }
    ]
@@ -2701,13 +2775,19 @@
    "visitante": "Lens",
    "liga": "Ligue 1",
    "datos": [
+    "Los partidos del Nice llevan 3,6 goles de media (últimos 8).",
+    "Los partidos del Lens llevan 3,9 goles de media (últimos 8).",
     "El Nice no ha perdido en 6 de sus últimos 10.",
     "El Nice ha ganado 3 de sus últimos 5 partidos.",
-    "El Lens solo ha ganado 1 de sus últimos 5.",
-    "Los partidos del Nice llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del Lens llevan 3,9 goles de media (últimos 8)."
+    "El Lens solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
+    {
+     "sel": "1552851|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte del Nice–Lens",
+     "cuota": 1.8,
+     "prob": 0.52
+    },
     {
      "sel": "1552851|Double Chance|Home/Draw",
      "texto": "Nice o empate",
@@ -2717,8 +2797,8 @@
     {
      "sel": "1552851|Both Teams Score|Yes",
      "texto": "Ambos marcan en Nice–Lens",
-     "cuota": 1.57,
-     "prob": 0.45
+     "cuota": 1.53,
+     "prob": 0.46
     }
    ]
   },
@@ -2738,14 +2818,8 @@
     {
      "sel": "1550229|Corners 1x2|Home",
      "texto": "Como hace más córners",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "prob": 0.53
-    },
-    {
-     "sel": "1550229|Total Corners (1st Half)|Over 4",
-     "texto": "Más de 4 córners en la 1ª parte en Como–Bologna",
-     "cuota": 1.78,
-     "prob": 0.48
     },
     {
      "sel": "1550229|Total - Away|Over 0.5",
@@ -2776,6 +2850,12 @@
    ],
    "picks": [
     {
+     "sel": "1552849|Away Player Shots|Daouda Traore - 1",
+     "texto": "Daouda Traore: 1+ tiros",
+     "cuota": 1.4,
+     "prob": 0.56
+    },
+    {
      "sel": "1552849|Corners 1x2|Home",
      "texto": "Le Havre hace más córners",
      "cuota": 1.73,
@@ -2790,7 +2870,7 @@
     {
      "sel": "1552849|Double Chance|Draw/Away",
      "texto": "Le Mans o empate",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "prob": 0.4
     }
    ]
@@ -2822,12 +2902,6 @@
      "prob": 0.57
     },
     {
-     "sel": "1552848|Away Player Shots|Antoine Mille - 1",
-     "texto": "Antoine Mille: 1+ tiros",
-     "cuota": 1.57,
-     "prob": 0.56
-    },
-    {
      "sel": "1552848|Total - Away|Over 0.5",
      "texto": "Estac Troyes marca",
      "cuota": 1.5,
@@ -2851,6 +2925,7 @@
     "El Angers ha marcado en 5 de sus últimos 10.",
     "El Strasbourg ha encajado en sus 10 últimos.",
     "Los partidos del Angers llevan 3,9 goles de media (últimos 8).",
+    "El Angers no ha ganado ninguno de sus últimos 5.",
     "Los partidos del Strasbourg llevan 3,4 goles de media (últimos 8)."
    ],
    "picks": [
@@ -2861,16 +2936,28 @@
      "prob": 0.68
     },
     {
+     "sel": "1552846|Shots.1x2|Away",
+     "texto": "Strasbourg hace más tiros",
+     "cuota": 1.5,
+     "prob": 0.47
+    },
+    {
      "sel": "1552846|Both Teams Score|Yes",
      "texto": "Ambos marcan en Angers–Strasbourg",
      "cuota": 1.62,
-     "prob": 0.46
+     "prob": 0.45
     },
     {
      "sel": "1552846|Corners Over Under|Over 8.5",
      "texto": "Más de 8,5 córners en Angers–Strasbourg",
      "cuota": 1.73,
      "prob": 0.42
+    },
+    {
+     "sel": "1552846|ShotOnTarget 1x2|Away",
+     "texto": "Strasbourg hace más tiros a puerta",
+     "cuota": 1.5,
+     "prob": 0.39
     }
    ]
   },
@@ -2987,7 +3074,7 @@
     {
      "sel": "1552260|Double Chance|Home/Draw",
      "texto": "PEC Zwolle o empate",
-     "cuota": 1.44,
+     "cuota": 1.4,
      "prob": 0.52
     },
     {
@@ -3014,7 +3101,7 @@
     {
      "sel": "1575568|Total - Home|Over 0.5",
      "texto": "GIL Vicente marca",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "prob": 0.65
     },
     {
@@ -3693,7 +3780,9 @@
    "local": "Lech Poznan",
    "visitante": "Ferencvarosi TC",
    "liga": "Europa League",
-   "datos": [],
+   "datos": [
+    "El árbitro (Andris Treimanis) saca 3,4 tarjetas por partido"
+   ],
    "picks": [
     {
      "sel": "1636281|Home Player Shots|Michal Gurgul - 1",
@@ -4019,6 +4108,7 @@
    "visitante": "Monaco",
    "liga": "Conference",
    "datos": [
+    "El árbitro (Balazs Berke) saca 2,8 tarjetas por partido",
     "El Monaco ha marcado en 9 de sus últimos 10.",
     "El Brighton ha encajado en 4 de sus últimos 10.",
     "Los partidos del Brighton llevan 1,4 goles de media (últimos 8)."
@@ -4213,7 +4303,7 @@
     {
      "sel": "1552256|Total - Away|Over 0.5",
      "texto": "Telstar marca",
-     "cuota": 1.5,
+     "cuota": 1.62,
      "prob": 0.48
     },
     {
@@ -4232,10 +4322,7 @@
    "liga": "Serie A",
    "datos": [
     "Los partidos del Lazio llevan 3,6 goles de media (últimos 8).",
-    "Los partidos del AS Roma llevan 3,8 goles de media (últimos 8).",
-    "El Lazio no ha perdido en sus 10 últimos.",
-    "El Lazio no ha perdido en casa en sus últimos 6 partidos (4V 2E).",
-    "El Lazio ha ganado 3 de sus últimos 5 partidos."
+    "Los partidos del AS Roma llevan 3,8 goles de media (últimos 8)."
    ],
    "picks": [
     {
@@ -4245,15 +4332,9 @@
      "prob": 0.53
     },
     {
-     "sel": "1550232|Double Chance|Home/Draw",
-     "texto": "Lazio o empate",
-     "cuota": 1.7,
-     "prob": 0.52
-    },
-    {
      "sel": "1550232|Both Teams Score|Yes",
      "texto": "Ambos marcan en Lazio–AS Roma",
-     "cuota": 1.5,
+     "cuota": 1.53,
      "prob": 0.45
     }
    ]
@@ -4292,7 +4373,8 @@
    "liga": "Eredivisie",
    "datos": [
     "Los partidos del Groningen llevan 4,1 goles de media (últimos 8).",
-    "Los partidos del Feyenoord llevan 3,4 goles de media (últimos 8)."
+    "Los partidos del Feyenoord llevan 3,4 goles de media (últimos 8).",
+    "El Groningen no ha ganado ninguno de sus últimos 5."
    ],
    "picks": [
     {
@@ -4306,6 +4388,12 @@
      "texto": "Ambos marcan en Groningen–Feyenoord",
      "cuota": 1.4,
      "prob": 0.5
+    },
+    {
+     "sel": "1552254|Corners 1x2|Away",
+     "texto": "Feyenoord hace más córners",
+     "cuota": 1.4,
+     "prob": 0.41
     }
    ]
   },
@@ -4316,19 +4404,13 @@
    "visitante": "ADO Den Haag",
    "liga": "Eredivisie",
    "datos": [
-    "Los partidos del Willem II llevan 3,9 goles de media (últimos 8).",
-    "Los partidos del ADO Den Haag llevan 3,6 goles de media (últimos 8).",
     "El Willem II no ha perdido en 5 de sus últimos 10.",
     "El ADO Den Haag no ha ganado fuera en sus últimos 6 partidos.",
-    "El ADO Den Haag solo ha ganado 1 de sus últimos 5."
+    "El ADO Den Haag solo ha ganado 1 de sus últimos 5.",
+    "Los partidos del Willem II llevan 3,9 goles de media (últimos 8).",
+    "Los partidos del ADO Den Haag llevan 3,6 goles de media (últimos 8)."
    ],
    "picks": [
-    {
-     "sel": "1552259|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte del Willem II–ADO Den Haag",
-     "cuota": 1.73,
-     "prob": 0.54
-    },
     {
      "sel": "1552259|Double Chance|Home/Draw",
      "texto": "Willem II o empate",
@@ -4371,7 +4453,7 @@
     {
      "sel": "1552850|Double Chance|Home/Draw",
      "texto": "Lorient o empate",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "prob": 0.51
     },
     {
@@ -4398,7 +4480,7 @@
     {
      "sel": "1557507|Total - Away|Over 0.5",
      "texto": "Bournemouth marca",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "prob": 0.48
     },
     {
@@ -4419,20 +4501,33 @@
     "El Sunderland ha marcado en 6 de sus últimos 10.",
     "El Nottingham Forest ha encajado en 9 de sus últimos 10.",
     "Los partidos del Sunderland llevan 1,9 goles de media (últimos 8).",
-    "El Sunderland no ha perdido en 6 de sus últimos 10."
+    "El Sunderland no ha perdido en 6 de sus últimos 10.",
+    "El Sunderland solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
     {
      "sel": "1557516|Total - Home|Over 0.5",
      "texto": "Sunderland marca",
-     "cuota": 1.4,
-     "prob": 0.65
+     "cuota": 1.44,
+     "prob": 0.64
+    },
+    {
+     "sel": "1557516|Home Player Shots|Jules Ahoka - 1",
+     "texto": "Jules Ahoka: 1+ tiros",
+     "cuota": 1.36,
+     "prob": 0.58
     },
     {
      "sel": "1557516|Double Chance|Home/Draw",
      "texto": "Sunderland o empate",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "prob": 0.52
+    },
+    {
+     "sel": "1557516|Shots.1x2|Away",
+     "texto": "Nottingham Forest hace más tiros",
+     "cuota": 1.8,
+     "prob": 0.48
     }
    ]
   },
@@ -4476,11 +4571,24 @@
    "visitante": "Everton",
    "liga": "Premier",
    "datos": [
+    "El Everton solo ha ganado 1 de sus últimos 5.",
     "El Everton ha marcado en 7 de sus últimos 10.",
     "El Brighton ha encajado en 4 de sus últimos 10.",
     "Los partidos del Brighton llevan 1,4 goles de media (últimos 8)."
    ],
    "picks": [
+    {
+     "sel": "1557508|Corners 1x2|Home",
+     "texto": "Brighton hace más córners",
+     "cuota": 1.36,
+     "prob": 0.54
+    },
+    {
+     "sel": "1557508|Home Team Total Cards|Over 1.5",
+     "texto": "Brighton ve más de 1,5 tarjetas",
+     "cuota": 1.73,
+     "prob": 0.53
+    },
     {
      "sel": "1557508|Total - Away|Over 0.5",
      "texto": "Everton marca",
@@ -4517,7 +4625,7 @@
     {
      "sel": "1575252|Double Chance|Draw/Away",
      "texto": "SC Freiburg o empate",
-     "cuota": 1.5,
+     "cuota": 1.53,
      "prob": 0.4
     }
    ]
@@ -4645,6 +4753,8 @@
    "visitante": "NEC Nijmegen",
    "liga": "Eredivisie",
    "datos": [
+    "El AZ Alkmaar ha marcado 2 o más en 5 de sus últimos 10.",
+    "El NEC Nijmegen ha encajado 2 o más en 5 de sus últimos 10.",
     "Los partidos del AZ Alkmaar llevan 3,8 goles de media (últimos 8).",
     "Los partidos del NEC Nijmegen llevan 3,4 goles de media (últimos 8)."
    ],
@@ -4654,6 +4764,12 @@
      "texto": "Noe Lebreton: 2+ tiros",
      "cuota": 1.53,
      "prob": 0.58
+    },
+    {
+     "sel": "1552253|Total - Home|Over 1.5",
+     "texto": "AZ Alkmaar marca 2 o más",
+     "cuota": 1.4,
+     "prob": 0.57
     },
     {
      "sel": "1552253|Goals Over/Under - Second Half|Over 1.5",
@@ -4713,10 +4829,34 @@
    ],
    "picks": [
     {
+     "sel": "1557509|Shots.1x2|Away",
+     "texto": "Aston Villa hace más tiros",
+     "cuota": 1.62,
+     "prob": 0.48
+    },
+    {
      "sel": "1557509|Both Teams Score|Yes",
      "texto": "Ambos marcan en Coventry–Aston Villa",
      "cuota": 1.57,
      "prob": 0.46
+    },
+    {
+     "sel": "1557509|Corners 1x2|Away",
+     "texto": "Aston Villa hace más córners",
+     "cuota": 1.62,
+     "prob": 0.42
+    },
+    {
+     "sel": "1557509|Away Team Total Cards|Over 1.5",
+     "texto": "Aston Villa ve más de 1,5 tarjetas",
+     "cuota": 1.62,
+     "prob": 0.41
+    },
+    {
+     "sel": "1557509|ShotOnTarget 1x2|Away",
+     "texto": "Aston Villa hace más tiros a puerta",
+     "cuota": 1.67,
+     "prob": 0.4
     }
    ]
   },
@@ -4732,10 +4872,28 @@
    ],
    "picks": [
     {
+     "sel": "1575248|Player Fouls Committed|Fisnik Asllani - 1",
+     "texto": "Fisnik Asllani comete 1+ faltas",
+     "cuota": 1.53,
+     "prob": 0.53
+    },
+    {
+     "sel": "1575248|Player Fouls Committed|Leon Avdullahu - 1",
+     "texto": "Leon Avdullahu comete 1+ faltas",
+     "cuota": 1.4,
+     "prob": 0.53
+    },
+    {
      "sel": "1575248|Goals Over/Under - Second Half|Over 1.5",
      "texto": "Más de 1,5 goles en la 2ª parte del 1899 Hoffenheim–Bayern München",
      "cuota": 1.44,
      "prob": 0.52
+    },
+    {
+     "sel": "1575248|Shots.1x2|Away",
+     "texto": "Bayern München hace más tiros",
+     "cuota": 1.4,
+     "prob": 0.48
     }
    ]
   },
@@ -4933,8 +5091,7 @@
    "datos": [
     "Los partidos del Crystal Palace llevan 3,8 goles de media (últimos 8).",
     "Los partidos del Manchester United llevan 4,2 goles de media (últimos 8).",
-    "El Manchester United ha marcado 2 o más en 4 de sus últimos 10.",
-    "El Crystal Palace ha encajado 2 o más en 7 de sus últimos 10."
+    "El Crystal Palace solo ha ganado 1 de sus últimos 5."
    ],
    "picks": [
     {
@@ -4944,16 +5101,28 @@
      "prob": 0.55
     },
     {
+     "sel": "1557510|Shots.1x2|Away",
+     "texto": "Manchester United hace más tiros",
+     "cuota": 1.57,
+     "prob": 0.49
+    },
+    {
      "sel": "1557510|Both Teams Score|Yes",
      "texto": "Ambos marcan en Crystal Palace–Manchester United",
      "cuota": 1.53,
      "prob": 0.44
     },
     {
-     "sel": "1557510|Total - Away|Over 1.5",
-     "texto": "Manchester United marca 2 o más",
-     "cuota": 1.73,
-     "prob": 0.36
+     "sel": "1557510|ShotOnTarget 1x2|Away",
+     "texto": "Manchester United hace más tiros a puerta",
+     "cuota": 1.67,
+     "prob": 0.41
+    },
+    {
+     "sel": "1557510|Double Chance|Draw/Away",
+     "texto": "Manchester United o empate",
+     "cuota": 1.36,
+     "prob": 0.4
     }
    ]
   },

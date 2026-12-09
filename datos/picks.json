@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09 01:42",
+ "generado": "2026-12-09 04:52",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -284,6 +284,8 @@
      "ventaja": 0.222,
      "detalle": "Marseille 9/10 · Celta Vigo 7/10",
      "valor_mercado": -0.011,
+     "arbitro": "Giorgi Kruashvili",
+     "arbitro_tarjetas": 4.0,
      "prob_aprendida": 0.66
     },
     {
@@ -302,6 +304,8 @@
      "ventaja": 0.183,
      "detalle": "Hapoel Beer Sheva 8/10 · Juventus (en contra) 8/10",
      "valor_mercado": 0.059,
+     "arbitro": "Julian Weinberger",
+     "arbitro_tarjetas": 4.2,
      "prob_aprendida": 0.6
     },
     {
@@ -320,6 +324,8 @@
      "ventaja": 0.272,
      "detalle": "Brighton 10/10 · Monaco (en contra) 7/10",
      "valor_mercado": -0.049,
+     "arbitro": "Balazs Berke",
+     "arbitro_tarjetas": 2.8,
      "prob_aprendida": 0.628
     },
     {
@@ -360,6 +366,8 @@
      "ventaja": 0.113,
      "detalle": "Ararat-Armenia 8/10 · NEC Nijmegen (en contra) 7/10",
      "valor_mercado": 0.047,
+     "arbitro": "Ondrej Berka",
+     "arbitro_tarjetas": 4.2,
      "prob_aprendida": 0.593
     },
     {
@@ -378,6 +386,8 @@
      "ventaja": 0.147,
      "detalle": "Bournemouth (en contra) 7/10 · Plzen 6/7",
      "valor_mercado": 0.11,
+     "arbitro": "Anastasios Papapetrou",
+     "arbitro_tarjetas": 6.7,
      "prob_aprendida": 0.489
     },
     {
@@ -396,6 +406,8 @@
      "ventaja": 0.172,
      "detalle": "Lech Poznan (en contra) 8/10 · Ferencvarosi TC 7/10",
      "valor_mercado": 0.036,
+     "arbitro": "Andris Treimanis",
+     "arbitro_tarjetas": 3.4,
      "prob_aprendida": 0.461
     }
    ],
@@ -416,6 +428,8 @@
      "ventaja": 0.222,
      "detalle": "Marseille 9/10 · Celta Vigo 7/10",
      "valor_mercado": -0.011,
+     "arbitro": "Giorgi Kruashvili",
+     "arbitro_tarjetas": 4.0,
      "prob_aprendida": 0.66
     },
     {
@@ -434,6 +448,8 @@
      "ventaja": 0.183,
      "detalle": "Hapoel Beer Sheva 8/10 · Juventus (en contra) 8/10",
      "valor_mercado": 0.059,
+     "arbitro": "Julian Weinberger",
+     "arbitro_tarjetas": 4.2,
      "prob_aprendida": 0.6
     },
     {
@@ -452,6 +468,8 @@
      "ventaja": 0.272,
      "detalle": "Brighton 10/10 · Monaco (en contra) 7/10",
      "valor_mercado": -0.049,
+     "arbitro": "Balazs Berke",
+     "arbitro_tarjetas": 2.8,
      "prob_aprendida": 0.628
     },
     {
@@ -492,6 +510,8 @@
      "ventaja": 0.113,
      "detalle": "Ararat-Armenia 8/10 · NEC Nijmegen (en contra) 7/10",
      "valor_mercado": 0.047,
+     "arbitro": "Ondrej Berka",
+     "arbitro_tarjetas": 4.2,
      "prob_aprendida": 0.593
     },
     {
@@ -510,6 +530,8 @@
      "ventaja": 0.147,
      "detalle": "Bournemouth (en contra) 7/10 · Plzen 6/7",
      "valor_mercado": 0.11,
+     "arbitro": "Anastasios Papapetrou",
+     "arbitro_tarjetas": 6.7,
      "prob_aprendida": 0.489
     },
     {
@@ -528,6 +550,8 @@
      "ventaja": 0.172,
      "detalle": "Lech Poznan (en contra) 8/10 · Ferencvarosi TC 7/10",
      "valor_mercado": 0.036,
+     "arbitro": "Andris Treimanis",
+     "arbitro_tarjetas": 3.4,
      "prob_aprendida": 0.461
     }
    ],
@@ -552,6 +576,8 @@
        "ventaja": 0.222,
        "detalle": "Marseille 9/10 · Celta Vigo 7/10",
        "valor_mercado": -0.011,
+       "arbitro": "Giorgi Kruashvili",
+       "arbitro_tarjetas": 4.0,
        "prob_aprendida": 0.66
       },
       {
@@ -570,6 +596,8 @@
        "ventaja": 0.183,
        "detalle": "Hapoel Beer Sheva 8/10 · Juventus (en contra) 8/10",
        "valor_mercado": 0.059,
+       "arbitro": "Julian Weinberger",
+       "arbitro_tarjetas": 4.2,
        "prob_aprendida": 0.6
       },
       {
@@ -588,6 +616,8 @@
        "ventaja": 0.272,
        "detalle": "Brighton 10/10 · Monaco (en contra) 7/10",
        "valor_mercado": -0.049,
+       "arbitro": "Balazs Berke",
+       "arbitro_tarjetas": 2.8,
        "prob_aprendida": 0.628
       },
       {
@@ -628,6 +658,8 @@
        "ventaja": 0.113,
        "detalle": "Ararat-Armenia 8/10 · NEC Nijmegen (en contra) 7/10",
        "valor_mercado": 0.047,
+       "arbitro": "Ondrej Berka",
+       "arbitro_tarjetas": 4.2,
        "prob_aprendida": 0.593
       }
      ],
@@ -656,6 +688,8 @@
        "valor_mercado": 0.023,
        "movimiento": -0.022,
        "cuota_inicial": 2.25,
+       "arbitro": "Jasper Vergoote",
+       "arbitro_tarjetas": 3.0,
        "prob_aprendida": 0.632
       },
       {
@@ -701,6 +735,8 @@
        "ventaja": 0.172,
        "detalle": "Anderlecht 9/10 · 1899 Hoffenheim 6/10",
        "valor_mercado": 0.0,
+       "arbitro": "Jesus Gil Manzano",
+       "arbitro_tarjetas": 5.3,
        "prob_aprendida": 0.652
       },
       {
@@ -719,6 +755,8 @@
        "ventaja": 0.033,
        "detalle": "Hapoel Beer Sheva 7/10 · Juventus (en contra) 6/10",
        "valor_mercado": -0.053,
+       "arbitro": "Julian Weinberger",
+       "arbitro_tarjetas": 4.2,
        "prob_aprendida": 0.684
       },
       {
@@ -739,6 +777,8 @@
        "valor_mercado": 0.029,
        "movimiento": 0.029,
        "cuota_inicial": 1.75,
+       "arbitro": "Aliyar Agayev",
+       "arbitro_tarjetas": 8.0,
        "prob_aprendida": 0.565
       }
      ],
@@ -788,6 +828,8 @@
        "valor_mercado": 0.005,
        "movimiento": 0.017,
        "cuota_inicial": 1.8,
+       "arbitro": "Danilo Nikolic",
+       "arbitro_tarjetas": 3.5,
        "prob_aprendida": 0.6
       },
       {
@@ -956,7 +998,7 @@
      "frecuencia": 0.6,
      "ventaja": 0.029,
      "detalle": "Stade Brestois 29 5/10 · Estac Troyes 7/10",
-     "valor_mercado": -0.017,
+     "valor_mercado": -0.028,
      "movimiento": -0.044,
      "cuota_inicial": 1.83,
      "posiciones": [
@@ -965,7 +1007,7 @@
       18
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.638
+     "prob_aprendida": 0.662
     },
     {
      "partido_id": 1563323,
@@ -1014,34 +1056,6 @@
      ],
      "contexto": "total_lejos_medio",
      "prob_aprendida": 0.677
-    },
-    {
-     "partido_id": 1570489,
-     "fecha": "2026-12-12T18:30",
-     "competicion": "LaLiga",
-     "liga_id": 140,
-     "local": "Malaga",
-     "visitante": "Barcelona",
-     "mercado": "Total - Home",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Malaga marca",
-     "cuota": 1.62,
-     "frecuencia": 0.9,
-     "ventaja": 0.283,
-     "detalle": "Malaga 9/10 · Barcelona (en contra) 9/10",
-     "valor_mercado": -0.047,
-     "movimiento": 0.032,
-     "cuota_inicial": 1.57,
-     "prob_xg": 0.648,
-     "xg_esperado": 3.44,
-     "posiciones": [
-      20,
-      1,
-      20
-     ],
-     "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.667
     },
     {
      "partido_id": 1570488,
@@ -1108,7 +1122,7 @@
      "frecuencia": 0.6,
      "ventaja": 0.145,
      "detalle": "Borussia Mönchengladbach 6/10 · Eintracht Frankfurt 6/10",
-     "valor_mercado": -0.022,
+     "valor_mercado": -0.043,
      "movimiento": -0.064,
      "cuota_inicial": 2.35,
      "posiciones": [
@@ -1118,6 +1132,57 @@
      ],
      "contexto": "mejor_abismo_medio",
      "prob_aprendida": 0.538
+    },
+    {
+     "partido_id": 1570489,
+     "fecha": "2026-12-12T18:30",
+     "competicion": "LaLiga",
+     "liga_id": 140,
+     "local": "Malaga",
+     "visitante": "Barcelona",
+     "mercado": "Both Teams Score",
+     "opcion": "Yes",
+     "tipo": "goles",
+     "texto": "Ambos marcan en Malaga–Barcelona",
+     "cuota": 1.75,
+     "frecuencia": 0.8,
+     "ventaja": 0.229,
+     "detalle": "Malaga 7/10 · Barcelona 9/10",
+     "valor_mercado": 0.017,
+     "movimiento": 0.08,
+     "cuota_inicial": 1.62,
+     "prob_xg": 0.589,
+     "xg_esperado": 3.44,
+     "posiciones": [
+      20,
+      1,
+      20
+     ],
+     "contexto": "total_abismo_medio",
+     "prob_aprendida": 0.588
+    },
+    {
+     "partido_id": 1557513,
+     "fecha": "2026-12-12T16:00",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Ipswich",
+     "visitante": "Newcastle",
+     "mercado": "Home Team Total Cards",
+     "opcion": "Over 1.5",
+     "tipo": "tarjetas",
+     "texto": "Ipswich ve más de 1,5 tarjetas",
+     "cuota": 1.73,
+     "frecuencia": 0.8,
+     "ventaja": 0.222,
+     "detalle": "Ipswich 8/10 · Newcastle (en contra) 8/10",
+     "posiciones": [
+      17,
+      12,
+      20
+     ],
+     "contexto": "peor_lejos_abajo",
+     "prob_aprendida": 0.536
     },
     {
      "partido_id": 1563332,
@@ -1144,30 +1209,6 @@
      "prob_aprendida": 0.483
     },
     {
-     "partido_id": 1575249,
-     "fecha": "2026-12-12T18:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "Borussia Mönchengladbach",
-     "visitante": "Eintracht Frankfurt",
-     "mercado": "Away Corners Over/Under",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "Eintracht Frankfurt hace más de 4,5 córners",
-     "cuota": 1.73,
-     "frecuencia": 0.8,
-     "ventaja": 0.222,
-     "detalle": "Borussia Mönchengladbach (en contra) 9/10 · Eintracht Frankfurt 7/10",
-     "valor_mercado": 0.006,
-     "posiciones": [
-      18,
-      7,
-      18
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.504
-    },
-    {
      "partido_id": 1552848,
      "fecha": "2026-12-12T20:45",
      "competicion": "Ligue 1",
@@ -1182,7 +1223,7 @@
      "frecuencia": 0.85,
      "ventaja": 0.251,
      "detalle": "Stade Brestois 29 (en contra) 9/10 · Estac Troyes 8/10",
-     "valor_mercado": 0.031,
+     "valor_mercado": 0.071,
      "posiciones": [
       7,
       16,
@@ -1190,6 +1231,56 @@
      ],
      "contexto": "peor_abismo_medio",
      "prob_aprendida": 0.482
+    },
+    {
+     "partido_id": 1557514,
+     "fecha": "2026-12-12T16:00",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Liverpool",
+     "visitante": "Leeds",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 3.5",
+     "tipo": "corners",
+     "texto": "Leeds hace más de 3,5 córners",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Liverpool (en contra) 8/10 · Leeds 7/10",
+     "valor_mercado": 0.029,
+     "posiciones": [
+      3,
+      5,
+      20
+     ],
+     "contexto": "peor_igualado_arriba",
+     "prob_aprendida": 0.489
+    },
+    {
+     "partido_id": 1575249,
+     "fecha": "2026-12-12T18:30",
+     "competicion": "Bundesliga",
+     "liga_id": 78,
+     "local": "Borussia Mönchengladbach",
+     "visitante": "Eintracht Frankfurt",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "Eintracht Frankfurt hace más de 4,5 córners",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "Borussia Mönchengladbach (en contra) 9/10 · Eintracht Frankfurt 7/10",
+     "valor_mercado": 0.025,
+     "movimiento": -0.035,
+     "cuota_inicial": 1.73,
+     "posiciones": [
+      18,
+      7,
+      18
+     ],
+     "contexto": "mejor_abismo_medio",
+     "prob_aprendida": 0.479
     }
    ],
    "mejores_por_partido": [
@@ -1208,7 +1299,7 @@
      "frecuencia": 0.6,
      "ventaja": 0.029,
      "detalle": "Stade Brestois 29 5/10 · Estac Troyes 7/10",
-     "valor_mercado": -0.017,
+     "valor_mercado": -0.028,
      "movimiento": -0.044,
      "cuota_inicial": 1.83,
      "posiciones": [
@@ -1217,7 +1308,7 @@
       18
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.638
+     "prob_aprendida": 0.662
     },
     {
      "partido_id": 1563323,
@@ -1266,34 +1357,6 @@
      ],
      "contexto": "total_lejos_medio",
      "prob_aprendida": 0.677
-    },
-    {
-     "partido_id": 1570489,
-     "fecha": "2026-12-12T18:30",
-     "competicion": "LaLiga",
-     "liga_id": 140,
-     "local": "Malaga",
-     "visitante": "Barcelona",
-     "mercado": "Total - Home",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Malaga marca",
-     "cuota": 1.62,
-     "frecuencia": 0.9,
-     "ventaja": 0.283,
-     "detalle": "Malaga 9/10 · Barcelona (en contra) 9/10",
-     "valor_mercado": -0.047,
-     "movimiento": 0.032,
-     "cuota_inicial": 1.57,
-     "prob_xg": 0.648,
-     "xg_esperado": 3.44,
-     "posiciones": [
-      20,
-      1,
-      20
-     ],
-     "contexto": "peor_abismo_medio",
-     "prob_aprendida": 0.667
     },
     {
      "partido_id": 1570488,
@@ -1360,7 +1423,7 @@
      "frecuencia": 0.6,
      "ventaja": 0.145,
      "detalle": "Borussia Mönchengladbach 6/10 · Eintracht Frankfurt 6/10",
-     "valor_mercado": -0.022,
+     "valor_mercado": -0.043,
      "movimiento": -0.064,
      "cuota_inicial": 2.35,
      "posiciones": [
@@ -1370,6 +1433,57 @@
      ],
      "contexto": "mejor_abismo_medio",
      "prob_aprendida": 0.538
+    },
+    {
+     "partido_id": 1570489,
+     "fecha": "2026-12-12T18:30",
+     "competicion": "LaLiga",
+     "liga_id": 140,
+     "local": "Malaga",
+     "visitante": "Barcelona",
+     "mercado": "Both Teams Score",
+     "opcion": "Yes",
+     "tipo": "goles",
+     "texto": "Ambos marcan en Malaga–Barcelona",
+     "cuota": 1.75,
+     "frecuencia": 0.8,
+     "ventaja": 0.229,
+     "detalle": "Malaga 7/10 · Barcelona 9/10",
+     "valor_mercado": 0.017,
+     "movimiento": 0.08,
+     "cuota_inicial": 1.62,
+     "prob_xg": 0.589,
+     "xg_esperado": 3.44,
+     "posiciones": [
+      20,
+      1,
+      20
+     ],
+     "contexto": "total_abismo_medio",
+     "prob_aprendida": 0.588
+    },
+    {
+     "partido_id": 1557513,
+     "fecha": "2026-12-12T16:00",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Ipswich",
+     "visitante": "Newcastle",
+     "mercado": "Home Team Total Cards",
+     "opcion": "Over 1.5",
+     "tipo": "tarjetas",
+     "texto": "Ipswich ve más de 1,5 tarjetas",
+     "cuota": 1.73,
+     "frecuencia": 0.8,
+     "ventaja": 0.222,
+     "detalle": "Ipswich 8/10 · Newcastle (en contra) 8/10",
+     "posiciones": [
+      17,
+      12,
+      20
+     ],
+     "contexto": "peor_lejos_abajo",
+     "prob_aprendida": 0.536
     },
     {
      "partido_id": 1563332,
@@ -1394,6 +1508,30 @@
      ],
      "contexto": "mejor_igualado_arriba",
      "prob_aprendida": 0.483
+    },
+    {
+     "partido_id": 1557514,
+     "fecha": "2026-12-12T16:00",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Liverpool",
+     "visitante": "Leeds",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 3.5",
+     "tipo": "corners",
+     "texto": "Leeds hace más de 3,5 córners",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Liverpool (en contra) 8/10 · Leeds 7/10",
+     "valor_mercado": 0.029,
+     "posiciones": [
+      3,
+      5,
+      20
+     ],
+     "contexto": "peor_igualado_arriba",
+     "prob_aprendida": 0.489
     }
    ],
    "combis": {
@@ -1416,7 +1554,7 @@
        "frecuencia": 0.6,
        "ventaja": 0.029,
        "detalle": "Stade Brestois 29 5/10 · Estac Troyes 7/10",
-       "valor_mercado": -0.017,
+       "valor_mercado": -0.028,
        "movimiento": -0.044,
        "cuota_inicial": 1.83,
        "posiciones": [
@@ -1425,7 +1563,7 @@
         18
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.638
+       "prob_aprendida": 0.662
       },
       {
        "partido_id": 1563323,
@@ -1476,34 +1614,6 @@
        "prob_aprendida": 0.677
       },
       {
-       "partido_id": 1570489,
-       "fecha": "2026-12-12T18:30",
-       "competicion": "LaLiga",
-       "liga_id": 140,
-       "local": "Malaga",
-       "visitante": "Barcelona",
-       "mercado": "Total - Home",
-       "opcion": "Over 0.5",
-       "tipo": "goles",
-       "texto": "Malaga marca",
-       "cuota": 1.62,
-       "frecuencia": 0.9,
-       "ventaja": 0.283,
-       "detalle": "Malaga 9/10 · Barcelona (en contra) 9/10",
-       "valor_mercado": -0.047,
-       "movimiento": 0.032,
-       "cuota_inicial": 1.57,
-       "prob_xg": 0.648,
-       "xg_esperado": 3.44,
-       "posiciones": [
-        20,
-        1,
-        20
-       ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.667
-      },
-      {
        "partido_id": 1570488,
        "fecha": "2026-12-12T14:00",
        "competicion": "LaLiga",
@@ -1528,9 +1638,33 @@
        ],
        "contexto": "total_lejos_medio",
        "prob_aprendida": 0.588
+      },
+      {
+       "partido_id": 1570059,
+       "fecha": "2026-12-12T16:15",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Cadiz",
+       "visitante": "Sabadell",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 8.5",
+       "tipo": "corners",
+       "texto": "Más de 8,5 córners en Cadiz–Sabadell",
+       "cuota": 1.78,
+       "frecuencia": 0.75,
+       "ventaja": 0.188,
+       "detalle": "Cadiz 6/8 · Sabadell 6/8",
+       "valor_mercado": 0.017,
+       "posiciones": [
+        20,
+        13,
+        22
+       ],
+       "contexto": "total_lejos_abajo",
+       "prob_aprendida": 0.578
       }
      ],
-     "cuota": 9.99
+     "cuota": 10.98
     },
     "doble": null
    },
@@ -1548,47 +1682,47 @@
        "opcion": "Draw/Away",
        "tipo": "resultado",
        "texto": "Chelsea o empate",
-       "cuota": 2.5,
+       "cuota": 2.38,
        "frecuencia": 0.7,
-       "ventaja": 0.3,
+       "ventaja": 0.28,
        "detalle": "Manchester City 8/10 · Chelsea 6/10",
-       "valor_mercado": 0.004,
+       "valor_mercado": -0.029,
+       "movimiento": -0.048,
+       "cuota_inicial": 2.5,
        "posiciones": [
         2,
         7,
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.534
+       "prob_aprendida": 0.559
       },
       {
-       "partido_id": 1575249,
-       "fecha": "2026-12-12T18:30",
-       "competicion": "Bundesliga",
-       "liga_id": 78,
-       "local": "Borussia Mönchengladbach",
-       "visitante": "Eintracht Frankfurt",
+       "partido_id": 1575566,
+       "fecha": "2026-12-12T16:30",
+       "competicion": "Primeira Liga",
+       "liga_id": 94,
+       "local": "Estoril",
+       "visitante": "Santa Clara",
        "mercado": "Match Winner",
        "opcion": "Away",
        "tipo": "resultado",
-       "texto": "Gana el Eintracht Frankfurt",
-       "cuota": 2.2,
+       "texto": "Gana el Santa Clara",
+       "cuota": 2.38,
        "frecuencia": 0.6,
-       "ventaja": 0.145,
-       "detalle": "Borussia Mönchengladbach 6/10 · Eintracht Frankfurt 6/10",
-       "valor_mercado": -0.022,
-       "movimiento": -0.064,
-       "cuota_inicial": 2.35,
+       "ventaja": 0.18,
+       "detalle": "Estoril 7/10 · Santa Clara 5/10",
+       "valor_mercado": -0.048,
        "posiciones": [
         18,
-        7,
+        4,
         18
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.538
+       "prob_aprendida": 0.551
       }
      ],
-     "cuota": 5.5,
+     "cuota": 5.66,
      "titulo": "✈️ SÁBADO DE LOS DE FUERA",
      "tema": "fuera"
     },
@@ -1655,21 +1789,23 @@
        "opcion": "Over 1.5",
        "tipo": "goles",
        "texto": "Más de 1,5 goles en la 2ª parte del Levante–Alaves",
-       "cuota": 2.1,
+       "cuota": 2.0,
        "frecuencia": 0.65,
-       "ventaja": 0.174,
+       "ventaja": 0.15,
        "detalle": "Levante 7/10 · Alaves 6/10",
-       "valor_mercado": -0.009,
+       "valor_mercado": -0.057,
+       "movimiento": -0.048,
+       "cuota_inicial": 2.1,
        "posiciones": [
         18,
         9,
         20
        ],
        "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.583
+       "prob_aprendida": 0.607
       }
      ],
-     "cuota": 7.34
+     "cuota": 6.99
     },
     "500": {
      "picks": [
@@ -1688,7 +1824,7 @@
        "frecuencia": 0.6,
        "ventaja": 0.029,
        "detalle": "Stade Brestois 29 5/10 · Estac Troyes 7/10",
-       "valor_mercado": -0.017,
+       "valor_mercado": -0.028,
        "movimiento": -0.044,
        "cuota_inicial": 1.83,
        "posiciones": [
@@ -1697,7 +1833,7 @@
         18
        ],
        "contexto": "mejor_abismo_medio",
-       "prob_aprendida": 0.638
+       "prob_aprendida": 0.662
       },
       {
        "partido_id": 1563323,
@@ -1846,32 +1982,56 @@
        "prob_aprendida": 0.644
       },
       {
-       "partido_id": 1570489,
-       "fecha": "2026-12-12T18:30",
-       "competicion": "LaLiga",
-       "liga_id": 140,
-       "local": "Malaga",
-       "visitante": "Barcelona",
-       "mercado": "Total - Home",
-       "opcion": "Over 0.5",
-       "tipo": "goles",
-       "texto": "Malaga marca",
+       "partido_id": 1550233,
+       "fecha": "2026-12-12T18:00",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Lecce",
+       "visitante": "Sassuolo",
+       "mercado": "Corners 1x2",
+       "opcion": "Home",
+       "tipo": "corners",
+       "texto": "Lecce hace más córners",
        "cuota": 1.62,
-       "frecuencia": 0.9,
-       "ventaja": 0.283,
-       "detalle": "Malaga 9/10 · Barcelona (en contra) 9/10",
-       "valor_mercado": -0.047,
-       "movimiento": 0.032,
-       "cuota_inicial": 1.57,
-       "prob_xg": 0.648,
-       "xg_esperado": 3.44,
+       "frecuencia": 0.65,
+       "ventaja": 0.033,
+       "detalle": "Lecce 7/10 · Sassuolo 6/10",
+       "valor_mercado": -0.03,
+       "movimiento": -0.064,
+       "cuota_inicial": 1.73,
        "posiciones": [
-        20,
-        1,
+        15,
+        18,
         20
        ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.667
+       "contexto": "total_igualado_abajo",
+       "prob_aprendida": 0.629
+      },
+      {
+       "partido_id": 1570488,
+       "fecha": "2026-12-12T14:00",
+       "competicion": "LaLiga",
+       "liga_id": 140,
+       "local": "Levante",
+       "visitante": "Alaves",
+       "mercado": "Goals Over/Under - Second Half",
+       "opcion": "Over 1.5",
+       "tipo": "goles",
+       "texto": "Más de 1,5 goles en la 2ª parte del Levante–Alaves",
+       "cuota": 2.0,
+       "frecuencia": 0.65,
+       "ventaja": 0.15,
+       "detalle": "Levante 7/10 · Alaves 6/10",
+       "valor_mercado": -0.057,
+       "movimiento": -0.048,
+       "cuota_inicial": 2.1,
+       "posiciones": [
+        18,
+        9,
+        20
+       ],
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.607
       },
       {
        "partido_id": 1557511,
@@ -1900,54 +2060,6 @@
        "prob_aprendida": 0.648
       },
       {
-       "partido_id": 1570488,
-       "fecha": "2026-12-12T14:00",
-       "competicion": "LaLiga",
-       "liga_id": 140,
-       "local": "Levante",
-       "visitante": "Alaves",
-       "mercado": "Goals Over/Under - Second Half",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Más de 1,5 goles en la 2ª parte del Levante–Alaves",
-       "cuota": 2.1,
-       "frecuencia": 0.65,
-       "ventaja": 0.174,
-       "detalle": "Levante 7/10 · Alaves 6/10",
-       "valor_mercado": -0.009,
-       "posiciones": [
-        18,
-        9,
-        20
-       ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.583
-      },
-      {
-       "partido_id": 1550233,
-       "fecha": "2026-12-12T18:00",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Lecce",
-       "visitante": "Sassuolo",
-       "mercado": "Corners 1x2",
-       "opcion": "Home",
-       "tipo": "corners",
-       "texto": "Lecce hace más córners",
-       "cuota": 1.73,
-       "frecuencia": 0.65,
-       "ventaja": 0.072,
-       "detalle": "Lecce 7/10 · Sassuolo 6/10",
-       "valor_mercado": 0.0,
-       "posiciones": [
-        15,
-        18,
-        20
-       ],
-       "contexto": "total_igualado_abajo",
-       "prob_aprendida": 0.605
-      },
-      {
        "partido_id": 1557515,
        "fecha": "2026-12-12T18:30",
        "competicion": "Premier",
@@ -1958,21 +2070,23 @@
        "opcion": "Draw/Away",
        "tipo": "resultado",
        "texto": "Chelsea o empate",
-       "cuota": 2.5,
+       "cuota": 2.38,
        "frecuencia": 0.7,
-       "ventaja": 0.3,
+       "ventaja": 0.28,
        "detalle": "Manchester City 8/10 · Chelsea 6/10",
-       "valor_mercado": 0.004,
+       "valor_mercado": -0.029,
+       "movimiento": -0.048,
+       "cuota_inicial": 2.5,
        "posiciones": [
         2,
         7,
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.534
+       "prob_aprendida": 0.559
       }
      ],
-     "cuota": 817.15
+     "cuota": 428.25
     }
    },
    "combis_partido": []
@@ -1980,32 +2094,6 @@
   "2026-12-13": {
    "picks": [
     {
-     "partido_id": 1570490,
-     "fecha": "2026-12-13T21:00",
-     "competicion": "LaLiga",
-     "liga_id": 140,
-     "local": "Real Madrid",
-     "visitante": "Osasuna",
-     "mercado": "Total - Away",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Osasuna marca",
-     "cuota": 1.8,
-     "frecuencia": 0.8,
-     "ventaja": 0.244,
-     "detalle": "Real Madrid (en contra) 7/10 · Osasuna 9/10",
-     "valor_mercado": -0.027,
-     "prob_xg": 0.729,
-     "xg_esperado": 3.31,
-     "posiciones": [
-      2,
-      11,
-      20
-     ],
-     "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.57
-    },
-    {
      "partido_id": 1575565,
      "fecha": "2026-12-13T16:30",
      "competicion": "Primeira Liga",
@@ -2030,6 +2118,32 @@
      "prob_aprendida": 0.564
     },
     {
+     "partido_id": 1570490,
+     "fecha": "2026-12-13T21:00",
+     "competicion": "LaLiga",
+     "liga_id": 140,
+     "local": "Real Madrid",
+     "visitante": "Osasuna",
+     "mercado": "Total - Away",
+     "opcion": "Over 0.5",
+     "tipo": "goles",
+     "texto": "Osasuna marca",
+     "cuota": 1.8,
+     "frecuencia": 0.8,
+     "ventaja": 0.244,
+     "detalle": "Real Madrid (en contra) 7/10 · Osasuna 9/10",
+     "valor_mercado": -0.043,
+     "prob_xg": 0.729,
+     "xg_esperado": 3.31,
+     "posiciones": [
+      2,
+      11,
+      20
+     ],
+     "contexto": "peor_lejos_medio",
+     "prob_aprendida": 0.57
+    },
+    {
      "partido_id": 1550232,
      "fecha": "2026-12-13T12:30",
      "competicion": "Serie A",
@@ -2044,14 +2158,38 @@
      "frecuencia": 0.75,
      "ventaja": 0.151,
      "detalle": "Lazio 8/10 · AS Roma 7/10",
-     "valor_mercado": 0.0,
+     "valor_mercado": 0.025,
      "posiciones": [
       1,
       2,
       20
      ],
      "contexto": "total_igualado_arriba",
-     "prob_aprendida": 0.564
+     "prob_aprendida": 0.54
+    },
+    {
+     "partido_id": 1570485,
+     "fecha": "2026-12-13T16:15",
+     "competicion": "LaLiga",
+     "liga_id": 140,
+     "local": "Deportivo La Coruna",
+     "visitante": "Athletic Club",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "Athletic Club hace más de 4,5 córners",
+     "cuota": 1.73,
+     "frecuencia": 0.789,
+     "ventaja": 0.211,
+     "detalle": "Deportivo La Coruna (en contra) 7/9 · Athletic Club 8/10",
+     "valor_mercado": 0.075,
+     "posiciones": [
+      12,
+      8,
+      20
+     ],
+     "contexto": "mejor_igualado_medio",
+     "prob_aprendida": 0.473
     },
     {
      "partido_id": 1570068,
@@ -2076,60 +2214,10 @@
      ],
      "contexto": "peor_igualado_medio",
      "prob_aprendida": 0.523
-    },
-    {
-     "partido_id": 1570485,
-     "fecha": "2026-12-13T16:15",
-     "competicion": "LaLiga",
-     "liga_id": 140,
-     "local": "Deportivo La Coruna",
-     "visitante": "Athletic Club",
-     "mercado": "Away Corners Over/Under",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "Athletic Club hace más de 4,5 córners",
-     "cuota": 1.73,
-     "frecuencia": 0.789,
-     "ventaja": 0.211,
-     "detalle": "Deportivo La Coruna (en contra) 7/9 · Athletic Club 8/10",
-     "valor_mercado": 0.036,
-     "posiciones": [
-      12,
-      8,
-      20
-     ],
-     "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.473
     }
    ],
    "mejores_por_partido": [
     {
-     "partido_id": 1570490,
-     "fecha": "2026-12-13T21:00",
-     "competicion": "LaLiga",
-     "liga_id": 140,
-     "local": "Real Madrid",
-     "visitante": "Osasuna",
-     "mercado": "Total - Away",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Osasuna marca",
-     "cuota": 1.8,
-     "frecuencia": 0.8,
-     "ventaja": 0.244,
-     "detalle": "Real Madrid (en contra) 7/10 · Osasuna 9/10",
-     "valor_mercado": -0.027,
-     "prob_xg": 0.729,
-     "xg_esperado": 3.31,
-     "posiciones": [
-      2,
-      11,
-      20
-     ],
-     "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.57
-    },
-    {
      "partido_id": 1575565,
      "fecha": "2026-12-13T16:30",
      "competicion": "Primeira Liga",
@@ -2154,6 +2242,32 @@
      "prob_aprendida": 0.564
     },
     {
+     "partido_id": 1570490,
+     "fecha": "2026-12-13T21:00",
+     "competicion": "LaLiga",
+     "liga_id": 140,
+     "local": "Real Madrid",
+     "visitante": "Osasuna",
+     "mercado": "Total - Away",
+     "opcion": "Over 0.5",
+     "tipo": "goles",
+     "texto": "Osasuna marca",
+     "cuota": 1.8,
+     "frecuencia": 0.8,
+     "ventaja": 0.244,
+     "detalle": "Real Madrid (en contra) 7/10 · Osasuna 9/10",
+     "valor_mercado": -0.043,
+     "prob_xg": 0.729,
+     "xg_esperado": 3.31,
+     "posiciones": [
+      2,
+      11,
+      20
+     ],
+     "contexto": "peor_lejos_medio",
+     "prob_aprendida": 0.57
+    },
+    {
      "partido_id": 1550232,
      "fecha": "2026-12-13T12:30",
      "competicion": "Serie A",
@@ -2168,14 +2282,38 @@
      "frecuencia": 0.75,
      "ventaja": 0.151,
      "detalle": "Lazio 8/10 · AS Roma 7/10",
-     "valor_mercado": 0.0,
+     "valor_mercado": 0.025,
      "posiciones": [
       1,
       2,
       20
      ],
      "contexto": "total_igualado_arriba",
-     "prob_aprendida": 0.564
+     "prob_aprendida": 0.54
+    },
+    {
+     "partido_id": 1570485,
+     "fecha": "2026-12-13T16:15",
+     "competicion": "LaLiga",
+     "liga_id": 140,
+     "local": "Deportivo La Coruna",
+     "visitante": "Athletic Club",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "Athletic Club hace más de 4,5 córners",
+     "cuota": 1.73,
+     "frecuencia": 0.789,
+     "ventaja": 0.211,
+     "detalle": "Deportivo La Coruna (en contra) 7/9 · Athletic Club 8/10",
+     "valor_mercado": 0.075,
+     "posiciones": [
+      12,
+      8,
+      20
+     ],
+     "contexto": "mejor_igualado_medio",
+     "prob_aprendida": 0.473
     },
     {
      "partido_id": 1570068,
@@ -2200,30 +2338,6 @@
      ],
      "contexto": "peor_igualado_medio",
      "prob_aprendida": 0.523
-    },
-    {
-     "partido_id": 1570485,
-     "fecha": "2026-12-13T16:15",
-     "competicion": "LaLiga",
-     "liga_id": 140,
-     "local": "Deportivo La Coruna",
-     "visitante": "Athletic Club",
-     "mercado": "Away Corners Over/Under",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "Athletic Club hace más de 4,5 córners",
-     "cuota": 1.73,
-     "frecuencia": 0.789,
-     "ventaja": 0.211,
-     "detalle": "Deportivo La Coruna (en contra) 7/9 · Athletic Club 8/10",
-     "valor_mercado": 0.036,
-     "posiciones": [
-      12,
-      8,
-      20
-     ],
-     "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.473
     }
    ],
    "combis": {
@@ -2234,89 +2348,6 @@
    },
    "estilos": {
     "liga": {
-     "picks": [
-      {
-       "partido_id": 1570066,
-       "fecha": "2026-12-13T18:30",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Mallorca",
-       "visitante": "Burgos",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en Mallorca–Burgos",
-       "cuota": 2.1,
-       "frecuencia": 0.65,
-       "ventaja": 0.174,
-       "detalle": "Mallorca 7/10 · Burgos 6/10",
-       "valor_mercado": 0.034,
-       "prob_xg": 0.586,
-       "xg_esperado": 2.9,
-       "posiciones": [
-        8,
-        5,
-        22
-       ],
-       "contexto": "total_igualado_arriba",
-       "prob_aprendida": 0.579
-      },
-      {
-       "partido_id": 1570068,
-       "fecha": "2026-12-13T21:00",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Valladolid",
-       "visitante": "Tenerife",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en Valladolid–Tenerife",
-       "cuota": 1.83,
-       "frecuencia": 0.65,
-       "ventaja": 0.104,
-       "detalle": "Valladolid 6/10 · Tenerife 7/10",
-       "valor_mercado": -0.011,
-       "prob_xg": 0.559,
-       "xg_esperado": 2.77,
-       "posiciones": [
-        11,
-        15,
-        22
-       ],
-       "contexto": "total_igualado_medio",
-       "prob_aprendida": 0.597
-      },
-      {
-       "partido_id": 1570061,
-       "fecha": "2026-12-13T14:00",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Eibar",
-       "visitante": "Sporting Gijon",
-       "mercado": "Double Chance",
-       "opcion": "Draw/Away",
-       "tipo": "resultado",
-       "texto": "Sporting Gijon o empate",
-       "cuota": 2.05,
-       "frecuencia": 0.7,
-       "ventaja": 0.212,
-       "detalle": "Eibar 8/10 · Sporting Gijon 6/10",
-       "valor_mercado": 0.0,
-       "posiciones": [
-        7,
-        10,
-        22
-       ],
-       "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.529
-      }
-     ],
-     "cuota": 7.88,
-     "titulo": "🇪🇸 COMBI SEGUNDA",
-     "liga": "Segunda"
-    },
-    "atreve": {
      "picks": [
       {
        "partido_id": 1557509,
@@ -2343,6 +2374,63 @@
        "prob_aprendida": 0.657
       },
       {
+       "partido_id": 1557516,
+       "fecha": "2026-12-13T15:00",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Sunderland",
+       "visitante": "Nottingham Forest",
+       "mercado": "Double Chance",
+       "opcion": "Home/Draw",
+       "tipo": "resultado",
+       "texto": "Sunderland o empate",
+       "cuota": 1.53,
+       "frecuencia": 0.7,
+       "ventaja": 0.046,
+       "detalle": "Sunderland 6/10 · Nottingham Forest 8/10",
+       "valor_mercado": -0.025,
+       "movimiento": -0.025,
+       "cuota_inicial": 1.57,
+       "posiciones": [
+        18,
+        15,
+        20
+       ],
+       "contexto": "peor_igualado_abajo",
+       "prob_aprendida": 0.675
+      },
+      {
+       "partido_id": 1557510,
+       "fecha": "2026-12-13T20:00",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Crystal Palace",
+       "visitante": "Manchester United",
+       "mercado": "Goals Over/Under - Second Half",
+       "opcion": "Over 1.5",
+       "tipo": "goles",
+       "texto": "Más de 1,5 goles en la 2ª parte del Crystal Palace–Manchester United",
+       "cuota": 1.8,
+       "frecuencia": 0.65,
+       "ventaja": 0.094,
+       "detalle": "Crystal Palace 6/10 · Manchester United 7/10",
+       "valor_mercado": -0.006,
+       "posiciones": [
+        20,
+        19,
+        20
+       ],
+       "contexto": "total_igualado_abajo",
+       "prob_aprendida": 0.593
+      }
+     ],
+     "cuota": 6.06,
+     "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 COMBI PREMIER",
+     "liga": "Premier"
+    },
+    "atreve": {
+     "picks": [
+      {
        "partido_id": 1575255,
        "fecha": "2026-12-13T19:30",
        "competicion": "Bundesliga",
@@ -2367,9 +2455,59 @@
        ],
        "contexto": "peor_igualado_arriba",
        "prob_aprendida": 0.639
+      },
+      {
+       "partido_id": 1575565,
+       "fecha": "2026-12-13T16:30",
+       "competicion": "Primeira Liga",
+       "liga_id": 94,
+       "local": "Casa Pia",
+       "visitante": "Nacional",
+       "mercado": "To Win Either Half",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Casa Pia gana alguna de las dos partes",
+       "cuota": 1.73,
+       "frecuencia": 0.65,
+       "ventaja": 0.072,
+       "detalle": "Casa Pia 6/10 · Nacional 7/10",
+       "valor_mercado": -0.011,
+       "posiciones": [
+        15,
+        13,
+        18
+       ],
+       "contexto": "peor_igualado_abajo",
+       "prob_aprendida": 0.646
+      },
+      {
+       "partido_id": 1570066,
+       "fecha": "2026-12-13T18:30",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Mallorca",
+       "visitante": "Burgos",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Mallorca–Burgos",
+       "cuota": 2.1,
+       "frecuencia": 0.65,
+       "ventaja": 0.174,
+       "detalle": "Mallorca 7/10 · Burgos 6/10",
+       "valor_mercado": 0.034,
+       "prob_xg": 0.586,
+       "xg_esperado": 2.9,
+       "posiciones": [
+        8,
+        5,
+        22
+       ],
+       "contexto": "total_igualado_arriba",
+       "prob_aprendida": 0.579
       }
      ],
-     "cuota": 4.62
+     "cuota": 7.63
     }
    },
    "combis_partido": []

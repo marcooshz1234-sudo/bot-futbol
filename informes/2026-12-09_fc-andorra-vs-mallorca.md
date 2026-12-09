@@ -1,7 +1,7 @@
 # FC Andorra – Mallorca
 **Segunda División** · Regular Season - 13 · 09/12/2026 21:00 (hora España) · Estadi de la FAF
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 01:35_

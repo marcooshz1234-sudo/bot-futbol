@@ -1,7 +1,7 @@
 # Celje – Olympiakos Piraeus
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Stadion Z’dežele
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 01:35_
