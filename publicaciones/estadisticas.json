@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 20:52",
+ "actualizado": "2026-12-09 21:02",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4468,
-   "hoy": 8,
+   "seguidores": 4469,
+   "hoy": 9,
    "serie": [
     4450,
     4458,
@@ -24,7 +24,7 @@
     4464,
     4455,
     4460,
-    4468
+    4469
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5098,
- "total_hoy": 6,
+ "total": 5099,
+ "total_hoy": 7,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "21:00",
+  "hora": "21:30",
   "dia": "2026-12-09",
-  "titulo": "Combi por 30,12"
+  "titulo": "Gana y ambos marcan"
  },
  "ayer": {
   "aciertos": 6,
@@ -354,7 +354,7 @@
   },
   "2026-12-09": {
    "instagram": 59,
-   "threads": 4468,
+   "threads": 4469,
    "facebook": 1,
    "telegram": 570
   }

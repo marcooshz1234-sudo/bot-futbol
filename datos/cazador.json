@@ -87,17 +87,6 @@
  },
  "top": [
   {
-   "local": "Arsenal",
-   "visitante": "Real Madrid",
-   "inicio": "2026-12-09T21:00",
-   "texto": "Real Madrid o empate",
-   "cuota": 1.67,
-   "justa": 1.26,
-   "ev": 0.326,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
    "local": "Real Sociedad",
    "visitante": "Torreense",
    "inicio": "2026-12-10T21:00",
@@ -106,27 +95,13 @@
    "justa": 1.99,
    "ev": -0.02,
    "fuente": "las otras casas",
-   "edad_h": 3.5
+   "edad_h": 4.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-09T20:33",
-  "revisadas": 1,
-  "mejor": {
-   "partido_id": 1635610,
-   "local": "Arsenal",
-   "visitante": "Real Madrid",
-   "inicio": "2026-12-09T21:00",
-   "liga": "UEFA Champions League",
-   "mercado": "Double Chance",
-   "opcion": "Draw/Away",
-   "cuota": 1.67,
-   "justa": 1.26,
-   "ev": 0.326,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0,
-   "texto": "Real Madrid o empate"
-  }
+  "hora": "2026-12-09T21:03",
+  "revisadas": 0,
+  "mejor": null
  },
  "historial": [
   {
