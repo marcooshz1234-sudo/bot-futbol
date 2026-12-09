@@ -24016,6 +24016,12 @@
    },
    {
     "equipo": 637,
+    "jugador": "A. Kayombo",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 637,
     "jugador": "D. Khudyakov",
     "tipo": "Missing Fixture",
     "motivo": "Leg Injury"
@@ -24126,6 +24132,12 @@
    {
     "equipo": 3683,
     "jugador": "P. Ayongo",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 3683,
+    "jugador": "M. Ayvazyan",
     "tipo": "Missing Fixture",
     "motivo": "Off the Roster"
    },
@@ -24394,12 +24406,6 @@
     "jugador": "A. Nunez",
     "tipo": "Missing Fixture",
     "motivo": "Surgery"
-   },
-   {
-    "equipo": 538,
-    "jugador": "M. Roman",
-    "tipo": "Missing Fixture",
-    "motivo": "Knee Injury"
    }
   ],
   "1636240": [
@@ -24557,6 +24563,12 @@
     "jugador": "V. Gendrey",
     "tipo": "Missing Fixture",
     "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 167,
+    "jugador": "K. Gjasula",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
    },
    {
     "equipo": 167,
@@ -24842,6 +24854,12 @@
    },
    {
     "equipo": 628,
+    "jugador": "J. Grimaldo",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 628,
     "jugador": "O. Penxa",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
@@ -24867,7 +24885,7 @@
    {
     "equipo": 628,
     "jugador": "V. Vitalyos",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Concussion"
    }
   ],
@@ -25236,7 +25254,7 @@
    }
   ]
  },
- "ultima": "2026-12-09T18:34:57.941242+01:00",
+ "ultima": "2026-12-09T19:09:47.376356+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
