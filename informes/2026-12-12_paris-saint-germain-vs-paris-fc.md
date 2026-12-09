@@ -1,7 +1,7 @@
 # Paris Saint Germain – Paris FC
 **Ligue 1** · Regular Season - 14 · 12/12/2026 17:15 (hora España) · Parc des Princes
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:36_
@@ -62,53 +62,53 @@ _Actualizadas: 08/12 01:36_
 ## Estadísticas de equipo
 | | Paris Saint Germain (total) | Paris Saint Germain en casa | Paris FC (total) | Paris FC fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 13 | 6 |
-| Forma (últimos 5) | VVEVV | VEVVV | EDVVV | DVDDV |
-| Balance | 14V 3E 1D | 6V 1E 1D | 7V 3E 3D | 2V 1E 3D |
-| Goles a favor / partido | 2,83 | 2,62 | 1,62 | 0,83 |
-| Goles en contra / partido | 1,06 | 1,00 | 0,85 | 1,00 |
-| Goles a favor 1ª parte | 1,28 | 1,12 | 0,69 | 0,50 |
-| Goles a favor 2ª parte | 1,56 | 1,50 | 0,92 | 0,33 |
-| Goles en contra 1ª parte | 0,39 | 0,12 | 0,23 | 0,33 |
-| Goles en contra 2ª parte | 0,67 | 0,88 | 0,62 | 0,67 |
+| Partidos analizados | 19 | 8 | 13 | 6 |
+| Forma (últimos 5) | EVVEV | VEVVV | EDVVV | DVDDV |
+| Balance | 14V 4E 1D | 6V 1E 1D | 7V 3E 3D | 2V 1E 3D |
+| Goles a favor / partido | 2,74 | 2,62 | 1,62 | 0,83 |
+| Goles en contra / partido | 1,05 | 1,00 | 0,85 | 1,00 |
+| Goles a favor 1ª parte | 1,21 | 1,12 | 0,69 | 0,50 |
+| Goles a favor 2ª parte | 1,53 | 1,50 | 0,92 | 0,33 |
+| Goles en contra 1ª parte | 0,42 | 0,12 | 0,23 | 0,33 |
+| Goles en contra 2ª parte | 0,63 | 0,88 | 0,62 | 0,67 |
 | Más de 1,5 goles | 89% | 88% | 54% | 33% |
-| Más de 2,5 goles | 72% | 62% | 54% | 33% |
-| Más de 3,5 goles | 61% | 50% | 31% | 17% |
-| Ambos marcan | 67% | 62% | 38% | 33% |
-| Portería a cero | 33% | 38% | 46% | 33% |
+| Más de 2,5 goles | 68% | 62% | 54% | 33% |
+| Más de 3,5 goles | 58% | 50% | 31% | 17% |
+| Ambos marcan | 68% | 62% | 38% | 33% |
+| Portería a cero | 32% | 38% | 46% | 33% |
 | Se queda sin marcar | 0% | 0% | 38% | 50% |
-| xG a favor | 2,60 | 2,85 | 1,85 | 1,56 |
-| xG en contra | 1,33 | 1,28 | 0,92 | 0,98 |
-| Tiros / partido | 20,0 | 21,9 | 14,5 | 12,8 |
-| Tiros a puerta / partido | 8,6 | 9,9 | 5,8 | 3,8 |
-| Tiros recibidos | 11,5 | 9,6 | 9,3 | 10,7 |
-| Tiros a puerta recibidos | 3,9 | 3,4 | 2,8 | 3,3 |
+| xG a favor | 2,55 | 2,85 | 1,85 | 1,56 |
+| xG en contra | 1,35 | 1,28 | 0,92 | 0,98 |
+| Tiros / partido | 19,6 | 21,9 | 14,5 | 12,8 |
+| Tiros a puerta / partido | 8,2 | 9,9 | 5,8 | 3,8 |
+| Tiros recibidos | 11,9 | 9,6 | 9,3 | 10,7 |
+| Tiros a puerta recibidos | 4,1 | 3,4 | 2,8 | 3,3 |
 | Posesión media % | 65 | 66 | 55 | 56 |
 | Córners a favor | 5,6 | 5,6 | 4,3 | 4,3 |
-| Córners en contra | 3,2 | 2,8 | 3,1 | 4,0 |
+| Córners en contra | 3,4 | 2,8 | 3,1 | 4,0 |
 | Córners a favor 1ª parte | 3,1 | 3,4 | 2,3 | 2,0 |
 | Córners a favor 2ª parte | 2,5 | 2,2 | 2,0 | 2,3 |
-| Córners totales del partido | 8,8 | 8,4 | 7,4 | 8,3 |
-| Córners totales 1ª parte | 4,6 | 4,9 | 3,5 | 4,2 |
-| Córners totales 2ª parte | 4,2 | 3,5 | 3,8 | 4,2 |
-| Más de 8,5 córners | 50% | 38% | 23% | 33% |
-| Más de 9,5 córners | 39% | 25% | 15% | 17% |
-| Más de 10,5 córners | 28% | 25% | 15% | 17% |
-| Faltas cometidas | 7,5 | 7,5 | 14,0 | 14,0 |
+| Córners totales del partido | 8,9 | 8,4 | 7,4 | 8,3 |
+| Córners totales 1ª parte | 4,5 | 4,9 | 3,5 | 4,2 |
+| Córners totales 2ª parte | 4,4 | 3,5 | 3,8 | 4,2 |
+| Más de 8,5 córners | 53% | 38% | 23% | 33% |
+| Más de 9,5 córners | 42% | 25% | 15% | 17% |
+| Más de 10,5 córners | 32% | 25% | 15% | 17% |
+| Faltas cometidas | 7,6 | 7,5 | 14,0 | 14,0 |
 | Faltas recibidas | 11,4 | 11,0 | 12,5 | 12,8 |
 | Amarillas propias | 0,8 | 0,6 | 2,4 | 2,5 |
 | Amarillas del rival | 1,8 | 1,5 | 1,8 | 1,8 |
-| Rojas / partido | 0,06 | 0,00 | 0,00 | 0,00 |
+| Rojas / partido | 0,05 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Paris Saint Germain | Recibe Paris Saint Germain | Tarjetas Paris Saint Germain | Goles Paris FC | Recibe Paris FC | Tarjetas Paris FC |
 |---|---|---|---|---|---|---|
 | 1-15' | 7 | 3 | 0 | 2 | 1 | 3 |
 | 16-30' | 7 | 3 | 0 | 3 | 2 | 2 |
-| 31-45' | 9 | 1 | 4 | 4 | 0 | 5 |
-| 46-60' | 4 | 5 | 2 | 4 | 1 | 4 |
+| 31-45' | 9 | 2 | 4 | 4 | 0 | 5 |
+| 46-60' | 4 | 5 | 3 | 4 | 1 | 4 |
 | 61-75' | 12 | 3 | 4 | 4 | 4 | 7 |
-| 76-90' | 12 | 4 | 6 | 4 | 3 | 10 |
+| 76-90' | 13 | 4 | 7 | 4 | 3 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -124,33 +124,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Paris Saint Germain
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | Champions League | Aston Villa 1-1 Paris Saint Germain | fuera | 5-7 | 13 (1) - 20 (7) | 2-2 |
 | 2026-12-04 | Ligue 1 | Toulouse 0-2 Paris Saint Germain | fuera | 8-5 | 18 (5) - 8 (2) | 1-2 |
 | 2026-11-28 | Ligue 1 | Paris Saint Germain 2-0 Lorient | casa | 10-4 | 26 (12) - 6 (1) | 1-0 |
 | 2026-11-25 | Champions League | Paris Saint Germain 2-2 AS Roma | casa | 3-4 | 15 (4) - 13 (4) | 0-2 |
 | 2026-11-21 | Ligue 1 | Nice 2-3 Paris Saint Germain | fuera | 5-1 | 14 (5) - 4 (3) | 0-2 |
 | 2026-11-07 | Ligue 1 | Paris Saint Germain 1-0 Estac Troyes | casa | 6-1 | 15 (7) - 8 (3) | 1-2 |
-| 2026-11-03 | Champions League | Villarreal 0-6 Paris Saint Germain | fuera | 8-4 | 22 (12) - 14 (2) | 1-4 |
 
 ## Jugadores de Paris Saint Germain
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M. Safonov | G | 18 | 1620 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 7 | 0,4 | 0 | 0 |
-| Vitinha | M | 16 | 1263 | 3 | 2 | 20 | 1,2 | 10 | 0,6 | 8 | 4 | 0,2 | 2 | 0 |
-| W. Pacho | D | 15 | 1182 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 5 | 0,3 | 0 | 0 |
-| A. Hakimi | D | 15 | 1157 | 3 | 4 | 26 | 1,7 | 11 | 0,7 | 3 | 18 | 1,2 | 1 | 0 |
-| W. Zaïre-Emery | D | 16 | 1145 | 0 | 2 | 12 | 0,8 | 4 | 0,2 | 4 | 7 | 0,4 | 1 | 0 |
-| Ferran Torres | F | 18 | 1045 | 9 | 1 | 35 | 1,9 | 23 | 1,3 | 3 | 19 | 1,1 | 0 | 0 |
+| M. Safonov | G | 19 | 1710 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 7 | 0,4 | 0 | 0 |
+| Vitinha | M | 17 | 1353 | 3 | 3 | 24 | 1,4 | 10 | 0,6 | 8 | 4 | 0,2 | 3 | 0 |
+| W. Pacho | D | 16 | 1272 | 1 | 0 | 2 | 0,1 | 1 | 0,1 | 6 | 6 | 0,4 | 1 | 0 |
+| A. Hakimi | D | 16 | 1247 | 3 | 4 | 29 | 1,8 | 11 | 0,7 | 6 | 22 | 1,4 | 1 | 0 |
+| W. Zaïre-Emery | D | 17 | 1235 | 0 | 2 | 12 | 0,7 | 4 | 0,2 | 6 | 8 | 0,5 | 1 | 0 |
+| Ferran Torres | F | 19 | 1090 | 9 | 1 | 36 | 1,9 | 23 | 1,2 | 4 | 19 | 1,0 | 0 | 0 |
+| João Neves | M | 15 | 1071 | 1 | 2 | 20 | 1,3 | 7 | 0,5 | 20 | 13 | 0,9 | 0 | 0 |
+| M. Akliouche | M | 18 | 1046 | 2 | 3 | 19 | 1,1 | 9 | 0,5 | 17 | 10 | 0,6 | 1 | 0 |
 | Fabián Ruiz | M | 14 | 1036 | 4 | 3 | 22 | 1,6 | 11 | 0,8 | 3 | 7 | 0,5 | 1 | 0 |
-| M. Akliouche | M | 17 | 1001 | 2 | 3 | 18 | 1,1 | 9 | 0,5 | 17 | 10 | 0,6 | 1 | 0 |
-| João Neves | M | 14 | 981 | 1 | 2 | 20 | 1,4 | 7 | 0,5 | 19 | 13 | 0,9 | 0 | 0 |
-| I. Zabarnyi | D | 11 | 931 | 3 | 0 | 6 | 0,5 | 4 | 0,4 | 5 | 3 | 0,3 | 1 | 0 |
-| L. Hernández | D | 15 | 883 | 1 | 0 | 4 | 0,3 | 2 | 0,1 | 9 | 11 | 0,7 | 1 | 0 |
+| I. Zabarnyi | D | 12 | 1021 | 3 | 0 | 6 | 0,5 | 4 | 0,3 | 6 | 3 | 0,2 | 1 | 0 |
+| L. Hernández | D | 16 | 899 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 9 | 13 | 0,8 | 1 | 0 |
 | D. Doué | F | 13 | 788 | 5 | 3 | 30 | 2,3 | 16 | 1,2 | 13 | 15 | 1,2 | 0 | 0 |
 | Marquinhos | D | 10 | 781 | 3 | 0 | 4 | 0,4 | 4 | 0,4 | 5 | 2 | 0,2 | 1 | 0 |
-| M. Godts | M | 15 | 638 | 2 | 3 | 17 | 1,1 | 7 | 0,5 | 5 | 15 | 1,0 | 0 | 0 |
-| O. Dembélé | M | 12 | 592 | 6 | 6 | 38 | 3,2 | 17 | 1,4 | 5 | 1 | 0,1 | 0 | 0 |
-| Senny Mayulu | M | 11 | 584 | 5 | 3 | 17 | 1,5 | 9 | 0,8 | 8 | 12 | 1,1 | 0 | 1 |
-| Nuno Mendes | D | 8 | 561 | 0 | 1 | 11 | 1,4 | 5 | 0,6 | 5 | 22 | 2,8 | 1 | 0 |
+| M. Godts | F | 16 | 667 | 2 | 3 | 17 | 1,1 | 7 | 0,4 | 5 | 15 | 0,9 | 0 | 0 |
+| O. Dembélé | F | 13 | 666 | 6 | 6 | 40 | 3,1 | 17 | 1,3 | 5 | 1 | 0,1 | 0 | 0 |
+| Senny Mayulu | M | 12 | 645 | 5 | 3 | 18 | 1,5 | 9 | 0,8 | 9 | 12 | 1,0 | 0 | 1 |
+| Nuno Mendes | M | 9 | 635 | 0 | 1 | 11 | 1,2 | 5 | 0,6 | 5 | 24 | 2,7 | 1 | 0 |
 | K. Kvaratskhelia | F | 9 | 460 | 1 | 1 | 18 | 2,0 | 8 | 0,9 | 3 | 7 | 0,8 | 0 | 0 |
 | Pedro Fernández | M | 10 | 412 | 0 | 1 | 6 | 0,6 | 4 | 0,4 | 8 | 7 | 0,7 | 1 | 0 |
 | Beraldo | D | 13 | 319 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 1 | 1 | 0,1 | 1 | 0 |

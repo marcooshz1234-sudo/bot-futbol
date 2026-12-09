@@ -1430,5 +1430,75 @@
  "Coria del Rio|Spain": [
   37.28766,
   -6.0541
+ ],
+ "Alkmaar|World": [
+  52.63167,
+  4.74861
+ ],
+ "Poznan|World": [
+  52.40692,
+  16.92993
+ ],
+ "Getafe|World": [
+  40.30571,
+  -3.73295
+ ],
+ "Bournemouth|World": [
+  50.72048,
+  -1.8795
+ ],
+ "Hallevik|World": [
+  56.01667,
+  14.7
+ ],
+ "San Sebastian|World": [
+  43.31283,
+  -1.97499
+ ],
+ "Aarhus|World": [
+  56.15674,
+  10.21076
+ ],
+ "Falmer|World": [
+  50.86529,
+  -0.07733
+ ],
+ "Sophia|World": [
+  37.70761,
+  -81.25066
+ ],
+ "Trabzon|World": [
+  41.005,
+  39.72694
+ ],
+ "Bialystok|World": [
+  53.13333,
+  23.16433
+ ],
+ "Rrogozhine|World": [
+  41.07639,
+  19.66528
+ ],
+ "Saint Redon|World": null,
+ "Nicosia|World": [
+  35.17284,
+  33.35397
+ ],
+ "Thun|World": [
+  46.75118,
+  7.62166
+ ],
+ "Rennes|World": [
+  48.11109,
+  -1.67431
+ ],
+ "Bayer Leverkusen|World": null,
+ "Celje|World": [
+  46.23092,
+  15.26044
+ ],
+ "Kuopio|World": [
+  62.89238,
+  27.67703
  ]
 }

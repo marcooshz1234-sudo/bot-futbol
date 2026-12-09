@@ -1,7 +1,7 @@
 # Villarreal – Rayo Vallecano
 **LaLiga** · Regular Season - 16 · 12/12/2026 16:15 (hora España) · Estadio de la Ceramica
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:36_
@@ -59,53 +59,53 @@ _Actualizadas: 08/12 01:36_
 ## Estadísticas de equipo
 | | Villarreal (total) | Villarreal en casa | Rayo Vallecano (total) | Rayo Vallecano fuera |
 |---|---|---|---|---|
-| Partidos analizados | 22 | 9 | 16 | 9 |
-| Forma (últimos 5) | VVVVD | VVDDE | VEVDD | EVDVE |
-| Balance | 10V 3E 9D | 4V 1E 4D | 6V 4E 6D | 2V 3E 4D |
-| Goles a favor / partido | 1,82 | 1,56 | 1,56 | 1,56 |
-| Goles en contra / partido | 1,59 | 1,67 | 1,81 | 2,22 |
-| Goles a favor 1ª parte | 0,82 | 0,56 | 0,75 | 0,67 |
-| Goles a favor 2ª parte | 1,00 | 1,00 | 0,81 | 0,89 |
-| Goles en contra 1ª parte | 0,77 | 1,00 | 0,81 | 0,89 |
-| Goles en contra 2ª parte | 0,82 | 0,67 | 1,00 | 1,33 |
-| Más de 1,5 goles | 77% | 78% | 81% | 78% |
-| Más de 2,5 goles | 73% | 67% | 62% | 56% |
-| Más de 3,5 goles | 55% | 56% | 31% | 44% |
-| Ambos marcan | 64% | 56% | 69% | 78% |
-| Portería a cero | 18% | 22% | 12% | 11% |
-| Se queda sin marcar | 23% | 33% | 19% | 11% |
-| xG a favor | 1,68 | 1,90 | 1,41 | 1,41 |
-| xG en contra | 1,43 | 1,24 | 1,50 | 1,62 |
-| Tiros / partido | 14,6 | 17,4 | 15,9 | 15,3 |
-| Tiros a puerta / partido | 5,2 | 5,7 | 5,1 | 4,6 |
-| Tiros recibidos | 13,1 | 11,8 | 14,3 | 14,9 |
-| Tiros a puerta recibidos | 4,0 | 4,2 | 4,8 | 5,6 |
+| Partidos analizados | 23 | 10 | 16 | 9 |
+| Forma (últimos 5) | VVVVV | VVVDD | VEVDD | EVDVE |
+| Balance | 11V 3E 9D | 5V 1E 4D | 6V 4E 6D | 2V 3E 4D |
+| Goles a favor / partido | 1,91 | 1,80 | 1,56 | 1,56 |
+| Goles en contra / partido | 1,61 | 1,70 | 1,81 | 2,22 |
+| Goles a favor 1ª parte | 0,87 | 0,70 | 0,75 | 0,67 |
+| Goles a favor 2ª parte | 1,04 | 1,10 | 0,81 | 0,89 |
+| Goles en contra 1ª parte | 0,78 | 1,00 | 0,81 | 0,89 |
+| Goles en contra 2ª parte | 0,83 | 0,70 | 1,00 | 1,33 |
+| Más de 1,5 goles | 78% | 80% | 81% | 78% |
+| Más de 2,5 goles | 74% | 70% | 62% | 56% |
+| Más de 3,5 goles | 57% | 60% | 31% | 44% |
+| Ambos marcan | 65% | 60% | 69% | 78% |
+| Portería a cero | 17% | 20% | 12% | 11% |
+| Se queda sin marcar | 22% | 30% | 19% | 11% |
+| xG a favor | 1,83 | 2,20 | 1,41 | 1,41 |
+| xG en contra | 1,42 | 1,25 | 1,50 | 1,62 |
+| Tiros / partido | 15,0 | 18,2 | 15,9 | 15,3 |
+| Tiros a puerta / partido | 5,4 | 6,1 | 5,1 | 4,6 |
+| Tiros recibidos | 13,2 | 12,0 | 14,3 | 14,9 |
+| Tiros a puerta recibidos | 4,1 | 4,4 | 4,8 | 5,6 |
 | Posesión media % | 55 | 57 | 52 | 52 |
-| Córners a favor | 5,9 | 7,0 | 5,8 | 5,2 |
-| Córners en contra | 5,5 | 4,0 | 5,3 | 5,6 |
+| Córners a favor | 6,0 | 7,0 | 5,8 | 5,2 |
+| Córners en contra | 5,4 | 3,9 | 5,3 | 5,6 |
 | Córners a favor 1ª parte | 3,4 | 4,0 | 2,4 | 1,9 |
 | Córners a favor 2ª parte | 2,5 | 3,0 | 3,4 | 3,2 |
-| Córners totales del partido | 11,4 | 11,0 | 11,1 | 10,8 |
-| Córners totales 1ª parte | 6,2 | 6,4 | 5,0 | 5,0 |
+| Córners totales del partido | 11,4 | 10,9 | 11,1 | 10,8 |
+| Córners totales 1ª parte | 6,1 | 6,3 | 5,0 | 5,0 |
 | Córners totales 2ª parte | 5,2 | 4,6 | 6,1 | 5,7 |
-| Más de 8,5 córners | 76% | 67% | 62% | 67% |
-| Más de 9,5 córners | 71% | 67% | 62% | 67% |
-| Más de 10,5 córners | 62% | 56% | 62% | 67% |
-| Faltas cometidas | 11,8 | 10,7 | 12,4 | 12,0 |
-| Faltas recibidas | 12,1 | 10,3 | 12,4 | 11,2 |
-| Amarillas propias | 2,7 | 2,0 | 2,6 | 2,7 |
-| Amarillas del rival | 2,3 | 1,9 | 2,2 | 2,8 |
-| Rojas / partido | 0,10 | 0,00 | 0,19 | 0,11 |
+| Más de 8,5 córners | 77% | 70% | 62% | 67% |
+| Más de 9,5 córners | 73% | 70% | 62% | 67% |
+| Más de 10,5 córners | 59% | 50% | 62% | 67% |
+| Faltas cometidas | 11,8 | 10,8 | 12,4 | 12,0 |
+| Faltas recibidas | 12,1 | 10,4 | 12,4 | 11,2 |
+| Amarillas propias | 2,7 | 2,2 | 2,6 | 2,7 |
+| Amarillas del rival | 2,2 | 1,7 | 2,2 | 2,8 |
+| Rojas / partido | 0,14 | 0,10 | 0,19 | 0,11 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Villarreal | Recibe Villarreal | Tarjetas Villarreal | Goles Rayo Vallecano | Recibe Rayo Vallecano | Tarjetas Rayo Vallecano |
 |---|---|---|---|---|---|---|
-| 1-15' | 5 | 5 | 4 | 4 | 2 | 3 |
-| 16-30' | 7 | 3 | 2 | 4 | 7 | 4 |
+| 1-15' | 7 | 5 | 5 | 4 | 2 | 3 |
+| 16-30' | 7 | 4 | 2 | 4 | 7 | 4 |
 | 31-45' | 6 | 9 | 11 | 4 | 4 | 7 |
-| 46-60' | 6 | 4 | 9 | 8 | 5 | 1 |
-| 61-75' | 6 | 5 | 9 | 2 | 3 | 11 |
-| 76-90' | 10 | 9 | 25 | 3 | 8 | 20 |
+| 46-60' | 6 | 4 | 10 | 8 | 5 | 1 |
+| 61-75' | 7 | 6 | 10 | 2 | 3 | 11 |
+| 76-90' | 11 | 9 | 26 | 3 | 8 | 20 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -123,35 +123,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Villarreal
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | Champions League | Villarreal 4-2 Sabah FA | casa | 7-3 | 25 (10) - 14 (6) | 4-0 |
 | 2026-12-05 | LaLiga | Villarreal 3-1 Real Sociedad | casa | 8-6 | 19 (7) - 12 (2) | 1-1 |
 | 2026-12-02 | Copa del Rey | Sestao River 1-2 Villarreal | fuera | 8-3 | 12 (5) - 6 (2) | 6-4 |
 | 2026-11-29 | LaLiga | Celta Vigo 1-2 Villarreal | fuera | 2-3 | 5 (2) - 11 (3) | 6-1 |
 | 2026-11-25 | Champions League | Slavia Praha 0-1 Villarreal | fuera | 0-13 | 7 (5) - 13 (1) | 4-2 |
 | 2026-11-22 | LaLiga | Barcelona 3-2 Villarreal | fuera | 0-10 | 4 (2) - 30 (9) | 4-2 |
-| 2026-11-08 | LaLiga | Villarreal 2-0 Getafe | casa | 9-4 | 22 (7) - 9 (1) | 2-2 |
 
 ## Jugadores de Villarreal
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| P. Gueye | M | 20 | 1613 | 4 | 1 | 33 | 1,6 | 11 | 0,6 | 21 | 44 | 2,2 | 3 | 1 |
 | Renato Veiga | D | 18 | 1581 | 0 | 1 | 6 | 0,3 | 0 | 0,0 | 15 | 2 | 0,1 | 5 | 0 |
-| P. Gueye | M | 19 | 1523 | 3 | 1 | 30 | 1,6 | 10 | 0,5 | 21 | 41 | 2,2 | 3 | 1 |
+| Santi Comesaña | M | 21 | 1300 | 0 | 1 | 3 | 0,1 | 3 | 0,1 | 33 | 13 | 0,6 | 5 | 0 |
 | P. Gulácsi | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| S. Mouriño | D | 18 | 1254 | 2 | 0 | 8 | 0,4 | 6 | 0,3 | 25 | 12 | 0,7 | 7 | 0 |
-| T. Buchanan | M | 18 | 1220 | 3 | 0 | 33 | 1,8 | 14 | 0,8 | 18 | 32 | 1,8 | 5 | 0 |
+| S. Mouriño | D | 19 | 1256 | 2 | 0 | 8 | 0,4 | 6 | 0,3 | 25 | 12 | 0,6 | 7 | 0 |
+| T. Buchanan | M | 19 | 1237 | 3 | 0 | 35 | 1,8 | 14 | 0,7 | 18 | 32 | 1,7 | 5 | 0 |
 | Alberto Moleiro | F | 21 | 1211 | 2 | 6 | 25 | 1,2 | 8 | 0,4 | 11 | 5 | 0,2 | 3 | 0 |
-| Santi Comesaña | M | 20 | 1210 | 0 | 1 | 2 | 0,1 | 2 | 0,1 | 32 | 13 | 0,7 | 5 | 0 |
-| G. Mikautadze | F | 20 | 1164 | 8 | 2 | 36 | 1,8 | 22 | 1,1 | 6 | 20 | 1,0 | 2 | 0 |
-| A. Freeman | D | 20 | 1106 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 7 | 15 | 0,8 | 2 | 0 |
-| Carlos Romero | D | 15 | 942 | 2 | 0 | 9 | 0,6 | 3 | 0,2 | 7 | 10 | 0,7 | 3 | 0 |
-| Ayoze Pérez | F | 20 | 931 | 4 | 6 | 19 | 0,9 | 12 | 0,6 | 15 | 21 | 1,1 | 3 | 0 |
-| Sergi Cardona | D | 16 | 926 | 1 | 1 | 7 | 0,4 | 3 | 0,2 | 20 | 18 | 1,1 | 5 | 0 |
-| Pau Navarro | D | 12 | 866 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 11 | 4 | 0,3 | 3 | 1 |
-| T. Oluwaseyi | M | 16 | 735 | 3 | 0 | 17 | 1,1 | 8 | 0,5 | 11 | 6 | 0,4 | 0 | 0 |
-| C. Macia | M | 14 | 731 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 11 | 6 | 0,4 | 2 | 0 |
-| Nicolas Pépé | M | 12 | 670 | 2 | 1 | 16 | 1,3 | 9 | 0,8 | 2 | 7 | 0,6 | 1 | 0 |
-| Luiz Júnior | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| Gerard Moreno | F | 16 | 628 | 2 | 2 | 13 | 0,8 | 5 | 0,3 | 6 | 4 | 0,2 | 0 | 0 |
-| Logan Costa | D | 7 | 623 | 0 | 0 | 5 | 0,7 | 1 | 0,1 | 6 | 3 | 0,4 | 2 | 0 |
+| A. Freeman | D | 21 | 1196 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 7 | 15 | 0,7 | 2 | 0 |
+| G. Mikautadze | F | 21 | 1191 | 9 | 3 | 38 | 1,8 | 24 | 1,1 | 7 | 21 | 1,0 | 2 | 0 |
+| Ayoze Pérez | F | 21 | 994 | 6 | 6 | 23 | 1,1 | 14 | 0,7 | 15 | 21 | 1,0 | 3 | 0 |
+| Carlos Romero | D | 16 | 984 | 2 | 0 | 10 | 0,6 | 3 | 0,2 | 9 | 10 | 0,6 | 4 | 1 |
+| Sergi Cardona | D | 17 | 971 | 1 | 1 | 7 | 0,4 | 3 | 0,2 | 22 | 18 | 1,1 | 6 | 0 |
+| Pau Navarro | D | 13 | 956 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 15 | 4 | 0,3 | 3 | 1 |
+| T. Oluwaseyi | F | 17 | 808 | 3 | 0 | 22 | 1,3 | 9 | 0,5 | 12 | 7 | 0,4 | 1 | 0 |
+| C. Macia | M | 15 | 758 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 11 | 7 | 0,5 | 2 | 0 |
+| N. Pépé | M | 13 | 758 | 2 | 2 | 20 | 1,5 | 10 | 0,8 | 2 | 9 | 0,7 | 1 | 0 |
+| Luíz Júnior | G | 8 | 720 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Logan Costa | D | 8 | 713 | 0 | 0 | 6 | 0,8 | 2 | 0,2 | 6 | 3 | 0,4 | 2 | 0 |
+| Gerard Moreno | F | 17 | 691 | 2 | 3 | 15 | 0,9 | 6 | 0,4 | 7 | 6 | 0,4 | 0 | 0 |
 | N. Saliba | M | 10 | 554 | 0 | 1 | 6 | 0,6 | 1 | 0,1 | 11 | 10 | 1,0 | 1 | 0 |
 
 ## Últimos partidos de Rayo Vallecano

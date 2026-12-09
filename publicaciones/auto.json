@@ -25432,46 +25432,6 @@
     "cuotas_revisadas": "2026-12-08T19:09"
   },
   {
-    "id": "2026-12-08-loca-th-2000-escudos",
-    "fecha": "2026-12-08T20:00",
-    "texto": "⚡ COMBI BARCELONA – MANCHESTER CITY ⚡\n\n⭐ Barcelona vs Manchester City · 21:00\n\n✅ 💥 Barcelona marca 2+\n✅ 💣 +1,5 goles en la 2ª parte del Barcelona–Manchester City\n✅ 🎳 Erling Haaland: 3+ tiros\n✅ 🎳 Enzo Fernandez: 2+ tiros\n✅ 🎳 Anthony Gordon: 3+ tiros\n✅ 💥 Erling Haaland marca\n\n🎯 CUOTA 8,46 aprox. 💎 10€ → 84,60€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1635626|Total - Home|Over 1.5",
-      "1635626|Goals Over/Under - Second Half|Over 1.5",
-      "1635626|Away Player Shots|Erling Haaland - 3",
-      "1635626|Away Player Shots|Enzo Fernandez - 2",
-      "1635626|Home Player Shots|Anthony Gordon - 3",
-      "1635626|Anytime Goal Scorer|Erling Haaland"
-    ],
-    "cuotas": [
-      1.5,
-      1.53,
-      1.53,
-      1.67,
-      1.8,
-      1.83
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Barcelona",
-      "visitante": "Manchester City",
-      "id_l": 529,
-      "id_v": 50,
-      "logo_l": "https://media.api-sports.io/football/teams/529.png",
-      "logo_v": "https://media.api-sports.io/football/teams/50.png",
-      "fecha": "2026-12-08T21:00",
-      "liga": "UEFA Champions League"
-    },
-    "cuota_total": 8.46,
-    "cuota_calculada": true,
-    "cuota_bet365": 8.46,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-08T18:36"
-  },
-  {
     "id": "2026-12-08-combi-partido-1635608",
     "fecha": "2026-12-08T20:25",
     "texto": "Os dejo la combi del AEK Athens FC – Galatasaray ⭐🔥\n\n🍀 Razvan Marin: 1+ tiros\n🍀 Ismail Jakobs comete 1+ faltas\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Ambos ven tarjeta\n🍀 Ambos marcan\n\n📈 Cuota @5,53 aprox.",
@@ -25579,2213 +25539,6 @@
     "cuota_total": 3.57,
     "cuota_calculada": true,
     "cuotas_revisadas": "2026-12-08T19:32"
-  },
-  {
-    "id": "2026-12-09-ganadores-champions",
-    "fecha": "2026-12-09T09:00",
-    "texto": "🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽\n\n1. 🇺🇦 Shakhtar Donetsk - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal - Win\n3. 🇪🇸 Atlético - Win\n4. 🇹🇷 Fenerbahçe - Win\n5. 🇫🇷 Lens - Win\n6. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool - Win\n7. 🇩🇪 Stuttgart - Win",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "solo_redes": true,
-    "forzar": true,
-    "sel": [
-      "1635732|Match Winner|Away",
-      "1635610|Match Winner|Home",
-      "1635706|Match Winner|Away",
-      "1635676|Match Winner|Away",
-      "1635680|Match Winner|Home",
-      "1635687|Match Winner|Home",
-      "1635740|Match Winner|Home"
-    ],
-    "cuotas": [
-      1.62,
-      2.2,
-      2.0,
-      2.3,
-      2.25,
-      1.48,
-      1.83
-    ],
-    "ganadores_img": {
-      "titulo": "CHAMPIONS LEAGUE",
-      "liga": 2,
-      "filas": [
-        {
-          "pais": "Ukraine",
-          "bandera": "🇺🇦",
-          "escudo_url": "https://media.api-sports.io/football/teams/550.png",
-          "nombre": "Shakhtar Donetsk",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/42.png",
-          "nombre": "Arsenal",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/530.png",
-          "nombre": "Atlético",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Turkey",
-          "bandera": "🇹🇷",
-          "escudo_url": "https://media.api-sports.io/football/teams/611.png",
-          "nombre": "Fenerbahçe",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "France",
-          "bandera": "🇫🇷",
-          "escudo_url": "https://media.api-sports.io/football/teams/116.png",
-          "nombre": "Lens",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/40.png",
-          "nombre": "Liverpool",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Germany",
-          "bandera": "🇩🇪",
-          "escudo_url": "https://media.api-sports.io/football/teams/172.png",
-          "nombre": "Stuttgart",
-          "pick": "WIN",
-          "seleccion": false
-        }
-      ],
-      "lema": "¿QUIÉN SE APUNTA?"
-    }
-  },
-  {
-    "id": "2026-12-09-pick-seguro",
-    "fecha": "2026-12-09T10:30",
-    "texto": "Vamos con el pick de hoy familia 🔥\n\n⚽ VfB Stuttgart – Lille · 21:00\n\n🍀 VfB Stuttgart marca menos de 2,5 @1,40\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635740|Total - Home|Under 2.5"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
-    "id": "2026-12-09-pick-seguro-3",
-    "fecha": "2026-12-09T12:30",
-    "texto": "Este lo tenemos claro 🔥\n\n⚽ Arsenal – Real Madrid · 21:00\n\n🍀 Kylian Mbappe: 4+ tiros @1,67\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635610|Away Player Shots|Kylian Mbappe - 4"
-    ],
-    "cuotas": [
-      1.67
-    ]
-  },
-  {
-    "id": "2026-12-09-pick-seguro-4",
-    "fecha": "2026-12-09T13:30",
-    "texto": "Vamos con el pick de hoy familia 🔥\n\n⚽ Granada CF – Tenerife · 21:00\n\n🍀 Tenerife saca 4 o más córners @1,67\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570010|Away Corners Over/Under|Over 3.5"
-    ],
-    "cuotas": [
-      1.67
-    ]
-  },
-  {
-    "id": "2026-12-09-combi-tres",
-    "fecha": "2026-12-09T13:30",
-    "texto": "Vamos con la combi del miércoles familia 🔥\n\n🇺🇦 Valeriy Bondar (Shakhtar Donetsk) comete 1+ faltas\n🇩🇪 Felix Nmecha (Dortmund): 2+ tiros\n🇫🇷 Florian Thauvin (Lens) comete 1+ faltas\n\n📈 Cuota @3,95\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635732|Player Fouls Committed|Valeriy Bondar - 1",
-      "1635650|Home Player Shots|Felix Nmecha - 2",
-      "1635680|Player Fouls Committed|Florian Thauvin - 1"
-    ],
-    "cuotas": [
-      1.5,
-      1.44,
-      1.83
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-09-pick-seguro-5",
-    "fecha": "2026-12-09T15:00",
-    "texto": "Vamos con el pick de hoy familia 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Lincoln – Stoke City · 20:45\n\n🍀 Stoke City o empate @1,36\n🧠 Stake 4/10\n\n👨‍💻 El Stoke City no ha perdido en 8 de sus últimos 10.\n👨‍💻 El Lincoln no ha ganado ninguno de sus últimos 5.\n👨‍💻 El Stoke City ha ganado 4 de sus últimos 5 partidos.\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1563320|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      1.36
-    ]
-  },
-  {
-    "id": "2026-12-09-pick-seguro-6",
-    "fecha": "2026-12-09T16:30",
-    "texto": "Vamos con otro pick 🍀\n\n⚽ Real Betis – Como · 18:45\n\n🍀 Menos de 3,5 goles en Real Betis–Como @1,62\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Real Betis llevan 3,6 goles de media (últimos 8).\n👨‍💻 Los partidos del Como llevan 2,9 goles de media (últimos 8).\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635637|Goals Over/Under|Under 3.5"
-    ],
-    "cuotas": [
-      1.62
-    ]
-  },
-  {
-    "id": "2026-12-09-pick-seguro-7",
-    "fecha": "2026-12-09T17:15",
-    "texto": "Pick de hoy, con datos detrás 📊\n\n⚽ Liverpool – FC Porto · 21:00\n\n🍀 FC Porto marca @1,44\n🧠 Stake 3/10\n\n👨‍💻 El FC Porto ha marcado en 9 de sus últimos 10.\n👨‍💻 El Liverpool ha encajado en 7 de sus últimos 10.\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635687|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.44
-    ]
-  },
-  {
-    "id": "2026-12-09-pick-seguro-2",
-    "fecha": "2026-12-09T18:00",
-    "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n⚽ Lens – Bodo/Glimt · 21:00\n\n🍀 Saud Abdulhamid: 1+ falta @1,40\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635680|Player Fouls Committed|Saud Abdulhamid - 1"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
-    "id": "2026-12-09-combi-partido-1635732",
-    "fecha": "2026-12-09T18:10",
-    "texto": "Os dejo la combi del Slovan Bratislava – Shakhtar Donetsk ⭐🔥\n🎲 De las locas: stake bajito 🤏\n\n🍀 Valeriy Bondar comete 1+ faltas\n🍀 Oleg Ocheretko comete 1+ faltas\n🍀 Slovan Bratislava marca\n🍀 Shakhtar Donetsk hace más tiros a puerta\n\n📈 Cuota @4,39 aprox.",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635732|Player Fouls Committed|Valeriy Bondar - 1",
-      "1635732|Player Fouls Committed|Oleg Ocheretko - 1",
-      "1635732|Total - Home|Over 0.5",
-      "1635732|ShotOnTarget 1x2|Away"
-    ],
-    "cuotas": [
-      1.5,
-      1.33,
-      1.44,
-      1.44
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Slovan Bratislava",
-      "visitante": "Shakhtar Donetsk",
-      "id_l": 656,
-      "id_v": 550,
-      "logo_l": "https://media.api-sports.io/football/teams/656.png",
-      "logo_v": "https://media.api-sports.io/football/teams/550.png",
-      "fecha": "2026-12-09T18:45",
-      "liga": "Champions"
-    },
-    "solo_redes": true,
-    "cuota_total": 4.39,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-09-combi-partido-1635637",
-    "fecha": "2026-12-09T18:10",
-    "texto": "Os dejo la combi del Real Betis – Como ⭐🔥\n🎲 De las locas: stake bajito 🤏\n\n🍀 Abdessamad Ezzalzouli comete 1+ faltas\n🍀 Pablo Fornals: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Como o empate\n\n📈 Cuota @5,47 aprox.",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635637|Player Fouls Committed|Abdessamad Ezzalzouli - 1",
-      "1635637|Home Player Shots|Pablo Fornals - 1",
-      "1635637|Goals Over/Under - Second Half|Over 1.5",
-      "1635637|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      1.44,
-      1.3,
-      1.73,
-      1.5
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Real Betis",
-      "visitante": "Como",
-      "id_l": 543,
-      "id_v": 895,
-      "logo_l": "https://media.api-sports.io/football/teams/543.png",
-      "logo_v": "https://media.api-sports.io/football/teams/895.png",
-      "fecha": "2026-12-09T18:45",
-      "liga": "Champions"
-    },
-    "solo_redes": true,
-    "cuota_total": 5.47,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-09-pick-seguro-8",
-    "fecha": "2026-12-09T19:00",
-    "texto": "Este lo tenemos claro 🔥\n\n⚽ PSV Eindhoven – Atletico Madrid · 21:00\n\n🍀 Atletico Madrid marca menos de 2,5 @1,40\n🧠 Stake 3/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635706|Total - Away|Under 2.5"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
-    "id": "2026-12-09-pick-seguro-9",
-    "fecha": "2026-12-09T20:00",
-    "texto": "Este lo tenemos claro 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Southampton – Burnley · 21:00\n\n🍀 Southampton marca menos de 2,5 @1,44\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1563322|Total - Home|Under 2.5"
-    ],
-    "cuotas": [
-      1.44
-    ]
-  },
-  {
-    "id": "2026-12-09-combi-partido-1635680",
-    "fecha": "2026-12-09T20:25",
-    "texto": "Os dejo la combi del Lens – Bodo/Glimt ⭐🔥\n🎲 De las locas: stake bajito 🤏\n\n🍀 Florian Thauvin comete 1+ faltas\n🍀 Saud Abdulhamid comete 1+ faltas\n🍀 Lens hace más tiros a puerta\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @7,40 aprox.",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635680|Player Fouls Committed|Florian Thauvin - 1",
-      "1635680|Player Fouls Committed|Saud Abdulhamid - 1",
-      "1635680|ShotOnTarget 1x2|Home",
-      "1635680|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.83,
-      1.4,
-      1.73,
-      1.57
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Lens",
-      "visitante": "Bodo/Glimt",
-      "id_l": 116,
-      "id_v": 327,
-      "logo_l": "https://media.api-sports.io/football/teams/116.png",
-      "logo_v": "https://media.api-sports.io/football/teams/327.png",
-      "fecha": "2026-12-09T21:00",
-      "liga": "Champions"
-    },
-    "solo_redes": true,
-    "cuota_total": 7.4,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-09-estrella-1635650",
-    "fecha": "2026-12-09T20:25",
-    "texto": "Hoy hay partidazo: Borussia Dortmund 🆚 Inter ⭐⭐\n🍿 Para darle emoción al día, con calma en el stake\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Felix Nmecha: 2+ tiros\n🍀 Nicolo Barella: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Inter o empate\n\n📈 Cuota @5,12 aprox.",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635650|Home Player Shots|Felix Nmecha - 2",
-      "1635650|Away Player Shots|Nicolo Barella - 1",
-      "1635650|Goals Over/Under - Second Half|Over 1.5",
-      "1635650|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      1.44,
-      1.33,
-      1.62,
-      1.5
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Borussia Dortmund",
-      "visitante": "Inter",
-      "id_l": 165,
-      "id_v": 505,
-      "logo_l": "https://media.api-sports.io/football/teams/165.png",
-      "logo_v": "https://media.api-sports.io/football/teams/505.png",
-      "fecha": "2026-12-09T21:00",
-      "liga": "Champions"
-    },
-    "solo_redes": true,
-    "cuota_total": 5.12,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-09-estrella-1635687",
-    "fecha": "2026-12-09T20:25",
-    "texto": "Hoy hay partidazo: Liverpool 🆚 FC Porto ⭐⭐\n🍿 Para darle emoción al día, con calma en el stake\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Milos Kerkez comete 1+ faltas\n🍀 Victor Froholdt comete 1+ faltas\n🍀 Virgil van Dijk: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @4,69 aprox.",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1635687|Player Fouls Committed|Milos Kerkez - 1",
-      "1635687|Player Fouls Committed|Victor Froholdt - 1",
-      "1635687|Home Player Shots|Virgil van Dijk - 1",
-      "1635687|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.25,
-      1.3,
-      1.57,
-      1.73
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Liverpool",
-      "visitante": "FC Porto",
-      "id_l": 40,
-      "id_v": 212,
-      "logo_l": "https://media.api-sports.io/football/teams/40.png",
-      "logo_v": "https://media.api-sports.io/football/teams/212.png",
-      "fecha": "2026-12-09T21:00",
-      "liga": "Champions"
-    },
-    "solo_redes": true,
-    "cuota_total": 4.69,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-10-ganadores-europa",
-    "fecha": "2026-12-10T09:00",
-    "texto": "🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽\n\n1. 🇳🇱 AZ - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace - Win\n3. 🇮🇹 Juventus - Win\n4. 🇳🇱 NEC - Win\n5. 🇬🇷 Olympiakos Piraeus - Win\n6. 🇩🇪 Leverkusen - Win\n7. 🇵🇹 Benfica - Win\n8. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bournemouth - Win\n9. 🇧🇬 Levski Sofia - Win\n10. 🇪🇸 Real Sociedad - Win\n\n🍀 ¿QUIÉN SE APUNTA? 👀💚",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "solo_redes": true,
-    "forzar": true,
-    "sel": [
-      "1636221|Match Winner|Home",
-      "1636271|Match Winner|Away",
-      "1636263|Match Winner|Away",
-      "1636216|Match Winner|Away",
-      "1636240|Match Winner|Away",
-      "1636226|Match Winner|Home",
-      "1636230|Match Winner|Home",
-      "1636237|Match Winner|Home",
-      "1636284|Match Winner|Home",
-      "1636322|Match Winner|Home"
-    ],
-    "cuotas": [
-      1.4,
-      1.65,
-      1.28,
-      1.4,
-      1.53,
-      1.53,
-      1.12,
-      1.2,
-      1.7,
-      1.2
-    ],
-    "ganadores_img": {
-      "titulo": "EUROPA LEAGUE",
-      "liga": 3,
-      "filas": [
-        {
-          "pais": "Netherlands",
-          "bandera": "🇳🇱",
-          "escudo_url": "https://media.api-sports.io/football/teams/201.png",
-          "nombre": "AZ",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/52.png",
-          "nombre": "Crystal Palace",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Italy",
-          "bandera": "🇮🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/496.png",
-          "nombre": "Juventus",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Netherlands",
-          "bandera": "🇳🇱",
-          "escudo_url": "https://media.api-sports.io/football/teams/413.png",
-          "nombre": "NEC",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Greece",
-          "bandera": "🇬🇷",
-          "escudo_url": "https://media.api-sports.io/football/teams/553.png",
-          "nombre": "Olympiakos Piraeus",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Germany",
-          "bandera": "🇩🇪",
-          "escudo_url": "https://media.api-sports.io/football/teams/168.png",
-          "nombre": "Leverkusen",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Portugal",
-          "bandera": "🇵🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/211.png",
-          "nombre": "Benfica",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/35.png",
-          "nombre": "Bournemouth",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Bulgaria",
-          "bandera": "🇧🇬",
-          "escudo_url": "https://media.api-sports.io/football/teams/646.png",
-          "nombre": "Levski Sofia",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/548.png",
-          "nombre": "Real Sociedad",
-          "pick": "WIN",
-          "seleccion": false
-        }
-      ],
-      "lema": "¿QUIÉN SE APUNTA?"
-    }
-  },
-  {
-    "id": "2026-12-10-pick-seguro",
-    "fecha": "2026-12-10T10:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n⚽ Jagiellonia – Crystal Palace · 18:45\n\n🍀 Crystal Palace marca menos de 2,5 @1,44\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636271|Total - Away|Under 2.5"
-    ],
-    "cuotas": [
-      1.44
-    ]
-  },
-  {
-    "id": "2026-12-10-ganadores-conference",
-    "fecha": "2026-12-10T10:30",
-    "texto": "🏆 JUEVES | CONFERENCE LEAGUE - GANADORES ⚽\n\n1. 🇮🇹 Atalanta - Win\n2. 🇧🇬 CSKA Sofia - Win\n3. 🇩🇰 Copenhague - Win\n4. 🇩🇰 FC Midtjylland - Win\n5. 🇷🇸 Estrella Roja - Win\n6. 🇪🇸 Getafe - Win\n7. 🇹🇷 Trabzonspor - Win\n8. 🇳🇱 Ajax - Win\n9. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton - Win\n10. 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Heart Of Midlothian - Win\n\n🍀 ¿NOS LA JUGAMOS? 👀💚",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "solo_redes": true,
-    "forzar": true,
-    "sel": [
-      "1636467|Match Winner|Away",
-      "1636441|Match Winner|Away",
-      "1636407|Match Winner|Home",
-      "1636443|Match Winner|Away",
-      "1636425|Match Winner|Away",
-      "1636417|Match Winner|Home",
-      "1636477|Match Winner|Home",
-      "1636470|Match Winner|Away",
-      "1636394|Match Winner|Home",
-      "1636422|Match Winner|Home"
-    ],
-    "cuotas": [
-      1.62,
-      1.73,
-      1.8,
-      1.33,
-      1.5,
-      1.18,
-      1.5,
-      1.95,
-      1.5,
-      1.44
-    ],
-    "ganadores_img": {
-      "titulo": "CONFERENCE LEAGUE",
-      "liga": 848,
-      "filas": [
-        {
-          "pais": "Italy",
-          "bandera": "🇮🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/499.png",
-          "nombre": "Atalanta",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Bulgaria",
-          "bandera": "🇧🇬",
-          "escudo_url": "https://media.api-sports.io/football/teams/853.png",
-          "nombre": "CSKA Sofia",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Denmark",
-          "bandera": "🇩🇰",
-          "escudo_url": "https://media.api-sports.io/football/teams/400.png",
-          "nombre": "Copenhague",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Denmark",
-          "bandera": "🇩🇰",
-          "escudo_url": "https://media.api-sports.io/football/teams/397.png",
-          "nombre": "FC Midtjylland",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Serbia",
-          "bandera": "🇷🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/598.png",
-          "nombre": "Estrella Roja",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/546.png",
-          "nombre": "Getafe",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Turkey",
-          "bandera": "🇹🇷",
-          "escudo_url": "https://media.api-sports.io/football/teams/998.png",
-          "nombre": "Trabzonspor",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Netherlands",
-          "bandera": "🇳🇱",
-          "escudo_url": "https://media.api-sports.io/football/teams/194.png",
-          "nombre": "Ajax",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/51.png",
-          "nombre": "Brighton",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Scotland",
-          "bandera": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/254.png",
-          "nombre": "Heart Of Midlothian",
-          "pick": "WIN",
-          "seleccion": false
-        }
-      ],
-      "lema": "¿NOS LA JUGAMOS?"
-    }
-  },
-  {
-    "id": "2026-12-10-lista-europa-1",
-    "fecha": "2026-12-10T12:00",
-    "texto": "🏆⚽ COPAS EUROPEAS · 11 PICKS PARA HOY 🍀 (1/2)\n🎲 De las locas: stake bajito 🤏\n\n🇰🇿 Kairat Almaty marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Adam Wharton (Crystal Palace): 1+ falta\n🇦🇹 Jon Stankovic (Sturm Graz): 1+ tiros\n🇦🇹 Luca Weinhandl (Sturm Graz): 1+ tiros\n🇦🇲 Artur Serobyan (Ararat-Armenia): 2+ tiros\n🇭🇷 Dion Beljo (Dinamo Zagreb): 2+ tiros\n🇱🇻 Riga marca\n🇳🇴 Brann marca\n🇵🇱 Jagiellonia marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Trai Hume (Sunderland): 1+ falta\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Jules Ahoka (Sunderland): 1+ tiros\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636433|Total - Home|Over 0.5",
-      "1636271|Player Fouls Committed|Adam Wharton - 1",
-      "1636221|Away Player Shots|Jon Stankovic - 1",
-      "1636221|Away Player Shots|Luca Weinhandl - 1",
-      "1636216|Home Player Shots|Artur Serobyan - 2",
-      "1636323|Away Player Shots|Dion Beljo - 2",
-      "1636467|Total - Home|Over 0.5",
-      "1636391|Total - Home|Over 0.5",
-      "1636271|Total - Home|Over 0.5",
-      "1636209|Player Fouls Committed|Trai Hume - 1",
-      "1636209|Away Player Shots|Jules Ahoka - 1"
-    ],
-    "cuotas": [
-      1.36,
-      1.33,
-      1.53,
-      1.62,
-      1.44,
-      1.25,
-      1.4,
-      1.36,
-      1.4,
-      1.28,
-      1.57
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-10-ganadores-resto",
-    "fecha": "2026-12-10T12:00",
-    "texto": "🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Celtic - Win\n2. 🇫🇷 Marseille - Win\n3. 🇫🇷 Rennes - Win\n4. 🇮🇹 Milan - Win\n5. 🇫🇷 Lyon - Win\n6. 🇦🇹 Red Bull Salzburg - Win",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "solo_redes": true,
-    "forzar": true,
-    "sel": [
-      "1636313|Match Winner|Away",
-      "1636297|Match Winner|Home",
-      "1636323|Match Winner|Home",
-      "1636209|Match Winner|Home",
-      "1636292|Match Winner|Home",
-      "1636331|Match Winner|Home"
-    ],
-    "cuotas": [
-      2.15,
-      2.3,
-      1.75,
-      1.73,
-      2.2,
-      1.91
-    ],
-    "ganadores_img": {
-      "titulo": "EUROPA LEAGUE",
-      "liga": 3,
-      "filas": [
-        {
-          "pais": "Scotland",
-          "bandera": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/247.png",
-          "nombre": "Celtic",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "France",
-          "bandera": "🇫🇷",
-          "escudo_url": "https://media.api-sports.io/football/teams/81.png",
-          "nombre": "Marseille",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "France",
-          "bandera": "🇫🇷",
-          "escudo_url": "https://media.api-sports.io/football/teams/94.png",
-          "nombre": "Rennes",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Italy",
-          "bandera": "🇮🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/489.png",
-          "nombre": "Milan",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "France",
-          "bandera": "🇫🇷",
-          "escudo_url": "https://media.api-sports.io/football/teams/80.png",
-          "nombre": "Lyon",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Austria",
-          "bandera": "🇦🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/571.png",
-          "nombre": "Red Bull Salzburg",
-          "pick": "WIN",
-          "seleccion": false
-        }
-      ],
-      "lema": "¿CUÁL FALLA?"
-    }
-  },
-  {
-    "id": "2026-12-10-pick-seguro-3",
-    "fecha": "2026-12-10T12:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n⚽ Real Sociedad – Torreense · 21:00\n\n🍀 Real Sociedad saca menos de 7,5 córners @1,67\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636322|Home Corners Over/Under|Under 7.5"
-    ],
-    "cuotas": [
-      1.67
-    ]
-  },
-  {
-    "id": "2026-12-10-pick-seguro-4",
-    "fecha": "2026-12-10T13:30",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n⚽ Hapoel Beer Sheva – Juventus · 18:45\n\n🍀 Hapoel Beer Sheva saca 3 o más córners @1,62\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636263|Home Corners Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.62
-    ]
-  },
-  {
-    "id": "2026-12-10-combi-tres",
-    "fecha": "2026-12-10T13:30",
-    "texto": "Vamos con la combi del jueves familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Adam Wharton (Crystal Palace) comete 1+ faltas\n🇦🇹 Luca Weinhandl (Sturm Graz): 1+ tiros\n🇵🇱 Michal Gurgul (Lech Poznan): 1+ tiros\n\n📈 Cuota @3,88",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636271|Player Fouls Committed|Adam Wharton - 1",
-      "1636221|Away Player Shots|Luca Weinhandl - 1",
-      "1636281|Home Player Shots|Michal Gurgul - 1"
-    ],
-    "cuotas": [
-      1.33,
-      1.62,
-      1.8
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-10-pick-seguro-5",
-    "fecha": "2026-12-10T15:00",
-    "texto": "Este lo tenemos claro 🔥\n🧠 Pensada con calma, sin prisas\n\n⚽ Heart Of Midlothian – Borac Banja Luka · 21:00\n\n🍀 Borac Banja Luka marca @1,53\n🧠 Stake 4/10\n\n👨‍💻 El Borac Banja Luka ha marcado en 8 de sus últimos 10.\n👨‍💻 El Heart Of Midlothian ha encajado en sus 10 últimos.\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636422|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.53
-    ]
-  },
-  {
-    "id": "2026-12-10-lista-europa-2",
-    "fecha": "2026-12-10T15:00",
-    "texto": "🏆⚽ COPAS EUROPEAS · 13 PICKS PARA HOY 🍀 (2/2)\n🎲 De las locas: stake bajito 🤏\n\n🇦🇲 Ararat-Armenia marca\n🇬🇪 FC Iberia 1999 marca\n🇫🇮 KuPS marca\n🇮🇱 Hapoel Beer Sheva marca\n🇬🇮 Lincoln Red Imps FC marca\n🇸🇮 Celje marca\n🇩🇰 FC Copenhagen marca 2 o más\n🇫🇷 Rennes marca 2 o más\n🇫🇷 Mahamadou Nagida (Rennes): 1+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Trai Hume (Sunderland): 1+ tiros\n🇭🇺 Kristoffer Zachariassen (Ferencvarosi TC): 2+ tiros\n🇨🇿 Amar Memic (Plzen): 1+ tiros\n🇨🇭 FC Thun marca\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636216|Total - Home|Over 0.5",
-      "1636425|Total - Home|Over 0.5",
-      "1636441|Total - Home|Over 0.5",
-      "1636263|Total - Home|Over 0.5",
-      "1636443|Total - Home|Over 0.5",
-      "1636240|Total - Home|Over 0.5",
-      "1636407|Total - Home|Over 1.5",
-      "1636323|Total - Home|Over 1.5",
-      "1636323|Home Player Shots|Mahamadou Nagida - 1",
-      "1636209|Away Player Shots|Trai Hume - 1",
-      "1636281|Away Player Shots|Kristoffer Zachariassen - 2",
-      "1636237|Away Player Shots|Amar Memic - 1",
-      "1636472|Total - Home|Over 0.5"
-    ],
-    "cuotas": [
-      1.44,
-      1.5,
-      1.44,
-      1.62,
-      1.62,
-      1.53,
-      1.73,
-      1.67,
-      1.4,
-      1.57,
-      1.33,
-      1.44,
-      1.36
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-10-pick-seguro-6",
-    "fecha": "2026-12-10T16:30",
-    "texto": "Este lo tenemos claro 🔥\n🧠 Pensada con calma, sin prisas\n\n⚽ Levski Sofia – Lillestrom · 21:00\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Levski Sofia–Lillestrom @1,44\n🧠 Stake 4/10\n\n👨‍💻 Los partidos del Levski Sofia llevan 1,6 goles de media (últimos 8).\n👨‍💻 Los partidos del Lillestrom llevan 2,1 goles de media (últimos 7).\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636284|Goals Over/Under First Half|Under 1.5"
-    ],
-    "cuotas": [
-      1.44
-    ]
-  },
-  {
-    "id": "2026-12-10-pick-seguro-7",
-    "fecha": "2026-12-10T17:15",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n⚽ Riga – Atalanta · 18:45\n\n🍀 Riga marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Riga ha marcado en 8 de sus últimos 10.\n👨‍💻 El Atalanta ha encajado en 9 de sus últimos 10.\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636467|Total - Home|Over 0.5"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
-    "id": "2026-12-10-pick-seguro-2",
-    "fecha": "2026-12-10T18:00",
-    "texto": "Pick de hoy, con datos detrás 📊\n\n⚽ Bayer Leverkusen – Beşiktaş · 21:00\n\n🍀 Jarell Quansah: 1+ tiro @1,44\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636226|Home Player Shots|Jarell Quansah - 1"
-    ],
-    "cuotas": [
-      1.44
-    ]
-  },
-  {
-    "id": "2026-12-10-combi-partido-1636216",
-    "fecha": "2026-12-10T18:10",
-    "texto": "Os dejo la combi del Ararat-Armenia – NEC Nijmegen 🟠🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Artur Serobyan: 2+ tiros\n🍀 Ararat-Armenia marca\n🍀 Ararat-Armenia hace más de 2,5 córners\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @4,70 aprox.",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636216|Home Player Shots|Artur Serobyan - 2",
-      "1636216|Total - Home|Over 0.5",
-      "1636216|Home Corners Over/Under|Over 2.5",
-      "1636216|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.44,
-      1.44,
-      1.57,
-      1.57
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Ararat-Armenia",
-      "visitante": "NEC Nijmegen",
-      "id_l": 3683,
-      "id_v": 413,
-      "logo_l": "https://media.api-sports.io/football/teams/3683.png",
-      "logo_v": "https://media.api-sports.io/football/teams/413.png",
-      "fecha": "2026-12-10T18:45",
-      "liga": "Europa League"
-    },
-    "solo_redes": true,
-    "cuota_total": 4.7,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-10-combi-partido-1636313",
-    "fecha": "2026-12-10T18:10",
-    "texto": "Os dejo la combi del Omonia Nicosia – Celtic 🟠🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Panagiotis Andreou: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Omonia Nicosia o empate\n\n📈 Cuota @3,93 aprox.\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636313|Home Player Shots|Panagiotis Andreou - 1",
-      "1636313|Goals Over/Under - Second Half|Over 1.5",
-      "1636313|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      1.33,
-      1.8,
-      1.67
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Omonia Nicosia",
-      "visitante": "Celtic",
-      "id_l": 3402,
-      "id_v": 247,
-      "logo_l": "https://media.api-sports.io/football/teams/3402.png",
-      "logo_v": "https://media.api-sports.io/football/teams/247.png",
-      "fecha": "2026-12-10T18:45",
-      "liga": "Europa League"
-    },
-    "solo_redes": true,
-    "cuota_total": 3.93,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-10-estrella-1636263",
-    "fecha": "2026-12-10T18:10",
-    "texto": "Hoy hay partidazo: Hapoel Beer Sheva 🆚 Juventus 🟠⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (18:45) 🔥\n\n🍀 Amankwah Forson: 1+ tiros\n🍀 Bremer: 1+ tiros\n🍀 Hapoel Beer Sheva marca\n🍀 Hapoel Beer Sheva hace más de 2,5 córners\n\n📈 Cuota @4,60 aprox.",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636263|Home Player Shots|Amankwah Forson - 1",
-      "1636263|Away Player Shots|Bremer - 1",
-      "1636263|Total - Home|Over 0.5",
-      "1636263|Home Corners Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.33,
-      1.4,
-      1.62,
-      1.62
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Hapoel Beer Sheva",
-      "visitante": "Juventus",
-      "id_l": 563,
-      "id_v": 496,
-      "logo_l": "https://media.api-sports.io/football/teams/563.png",
-      "logo_v": "https://media.api-sports.io/football/teams/496.png",
-      "fecha": "2026-12-10T18:45",
-      "liga": "Europa League"
-    },
-    "solo_redes": true,
-    "cuota_total": 4.6,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-10-pick-seguro-8",
-    "fecha": "2026-12-10T19:00",
-    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n⚽ AC Milan – Sunderland · 21:00\n\n🍀 Jules Ahoka: 1+ tiro @1,57\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636209|Away Player Shots|Jules Ahoka - 1"
-    ],
-    "cuotas": [
-      1.57
-    ]
-  },
-  {
-    "id": "2026-12-10-pick-seguro-9",
-    "fecha": "2026-12-10T20:00",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n⚽ Red Bull Salzburg – Sparta Praha · 21:00\n\n🍀 Red Bull Salzburg gana una parte @1,50\n🧠 Stake 3/10\n\n👨‍💻 El Sparta Praha solo ha ganado 1 de sus últimos 5.\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636331|To Win Either Half|Home"
-    ],
-    "cuotas": [
-      1.5
-    ]
-  },
-  {
-    "id": "2026-12-10-combi-partido-1636237",
-    "fecha": "2026-12-10T20:25",
-    "texto": "Os dejo la combi del Bournemouth – Plzen 🟠🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Amar Memic: 1+ tiros\n🍀 Plzen hace más de 2,5 córners\n🍀 Plzen marca\n\n📈 Cuota @3,64 aprox.\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1636237|Away Player Shots|Amar Memic - 1",
-      "1636237|Away Corners Over/Under|Over 2.5",
-      "1636237|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.44,
-      1.62,
-      1.73
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Bournemouth",
-      "visitante": "Plzen",
-      "id_l": 35,
-      "id_v": 567,
-      "logo_l": "https://media.api-sports.io/football/teams/35.png",
-      "logo_v": "https://media.api-sports.io/football/teams/567.png",
-      "fecha": "2026-12-10T21:00",
-      "liga": "Europa League"
-    },
-    "solo_redes": true,
-    "cuota_total": 3.64,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-11-ganadores-resto",
-    "fecha": "2026-12-11T09:00",
-    "texto": "🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽\n\n1. 🇩🇪 Hamburgo - Win\n2. 🇮🇹 Frosinone - Win\n3. 🇫🇷 Toulouse - Win\n4. 🇪🇸 Sevilla - Win",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "solo_redes": true,
-    "forzar": true,
-    "sel": [
-      "1575253|Match Winner|Home",
-      "1550236|Match Winner|Away",
-      "1552847|Match Winner|Away",
-      "1570486|Match Winner|Away"
-    ],
-    "cuotas": [
-      2.25,
-      2.1,
-      1.83,
-      2.2
-    ],
-    "ganadores_img": {
-      "titulo": "PARTIDOS DE HOY",
-      "liga": null,
-      "filas": [
-        {
-          "pais": "Germany",
-          "bandera": "🇩🇪",
-          "escudo_url": "https://media.api-sports.io/football/teams/175.png",
-          "nombre": "Hamburgo",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Italy",
-          "bandera": "🇮🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/512.png",
-          "nombre": "Frosinone",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "France",
-          "bandera": "🇫🇷",
-          "escudo_url": "https://media.api-sports.io/football/teams/96.png",
-          "nombre": "Toulouse",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/536.png",
-          "nombre": "Sevilla",
-          "pick": "WIN",
-          "seleccion": false
-        }
-      ],
-      "lema": "¿QUIÉN SE APUNTA?"
-    }
-  },
-  {
-    "id": "2026-12-11-pick-seguro",
-    "fecha": "2026-12-11T10:30",
-    "texto": "Vamos con otro pick 🍀\n\n🇫🇷 Auxerre – Toulouse · 20:45\n\n🍀 Auxerre marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Auxerre ha marcado en 8 de sus últimos 10.\n👨‍💻 El Toulouse ha encajado en 8 de sus últimos 10.\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1552847|Total - Home|Over 0.5"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
-    "id": "2026-12-11-pick-seguro-3",
-    "fecha": "2026-12-11T12:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇮🇹 Udinese – Frosinone · 20:45\n\n🍀 Frosinone gana una parte @1,57\n🧠 Stake 3/10\n\n👨‍💻 El Udinese solo ha ganado 1 de sus últimos 5.\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550236|To Win Either Half|Away"
-    ],
-    "cuotas": [
-      1.57
-    ]
-  },
-  {
-    "id": "2026-12-11-pick-seguro-4",
-    "fecha": "2026-12-11T13:30",
-    "texto": "Vamos con otro pick 🍀\n\n⚽ Almeria – Albacete · 20:30\n\n🍀 Menos de 3,5 goles en Almeria–Albacete @1,50\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Almeria llevan 2,0 goles de media (últimos 8).\n👨‍💻 Los partidos del Albacete llevan 2,4 goles de media (últimos 8).\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570058|Goals Over/Under|Under 3.5"
-    ],
-    "cuotas": [
-      1.5
-    ]
-  },
-  {
-    "id": "2026-12-11-combi-tres",
-    "fecha": "2026-12-11T13:30",
-    "texto": "Vamos con la combi del viernes familia 🔥\n\n🇩🇪 Hamburger SV o empate\n🇫🇷 Auxerre marca\n🇪🇸 Elche marca\n\n📈 Cuota @2,67\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575253|Double Chance|Home/Draw",
-      "1552847|Total - Home|Over 0.5",
-      "1570486|Total - Home|Over 0.5"
-    ],
-    "cuotas": [
-      1.36,
-      1.4,
-      1.4
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-11-pick-seguro-5",
-    "fecha": "2026-12-11T15:00",
-    "texto": "Vamos con otro pick 🍀\n\n🇵🇹 Academico Viseu – Arouca · 21:15\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Academico Viseu–Arouca @1,44\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Academico Viseu llevan 2,5 goles de media (últimos 8).\n👨‍💻 Los partidos del Arouca llevan 2,4 goles de media (últimos 8).\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575563|Goals Over/Under First Half|Under 1.5"
-    ],
-    "cuotas": [
-      1.44
-    ]
-  },
-  {
-    "id": "2026-12-11-pick-seguro-2",
-    "fecha": "2026-12-11T18:00",
-    "texto": "Pick de hoy, con datos detrás 📊\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n⚽ Elche – Sevilla · 21:00\n\n🍀 Sevilla o empate @1,36\n🧠 Stake 4/10\n\n👨‍💻 El Sevilla no ha perdido en 8 de sus últimos 10.\n👨‍💻 El Elche no ha ganado en casa en sus últimos 6 partidos.\n👨‍💻 El Elche no ha ganado ninguno de sus últimos 5.\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570486|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      1.36
-    ]
-  },
-  {
-    "id": "2026-12-12-picks-manana",
-    "fecha": "2026-12-11T23:00",
-    "texto": "🔥⚽ COMBILOCAS — ¡3 PICKS PARA MAÑANA! 🍀\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 West Ham hace más córners\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Blackburn gana alguna de las dos partes\n🇫🇷 Gana el Stade Brestois 29\n\n⚽ ¡Cógelos sueltos o combínalos! ✅\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1563333|Corners 1x2|Home",
-      "1563323|To Win Either Half|Home",
-      "1552848|Match Winner|Home"
-    ],
-    "cuotas": [
-      1.28,
-      1.62,
-      1.75
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-12-ganadores-laliga",
-    "fecha": "2026-12-12T09:00",
-    "texto": "🏆 SÁBADO | LALIGA - GANADORES ⚽\n\n1. 🇪🇸 Villarreal - Win\n2. 🇪🇸 Barcelona - Win\n3. 🇪🇸 Betis - Win",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "solo_redes": true,
-    "forzar": true,
-    "sel": [
-      "1570492|Match Winner|Home",
-      "1570489|Match Winner|Away",
-      "1570484|Match Winner|Home"
-    ],
-    "cuotas": [
-      1.6,
-      1.14,
-      1.38
-    ],
-    "ganadores_img": {
-      "titulo": "LALIGA",
-      "liga": 140,
-      "filas": [
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/533.png",
-          "nombre": "Villarreal",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/529.png",
-          "nombre": "Barcelona",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/543.png",
-          "nombre": "Betis",
-          "pick": "WIN",
-          "seleccion": false
-        }
-      ],
-      "lema": "¿PLENO HOY?"
-    }
-  },
-  {
-    "id": "2026-12-12-pick-seguro",
-    "fecha": "2026-12-12T10:30",
-    "texto": "Este lo tenemos claro 🔥\n\n🇳🇱 Utrecht – Fortuna Sittard · 16:30\n\n🍀 Fortuna Sittard marca @1,36\n🧠 Stake 4/10\n\n👨‍💻 El Fortuna Sittard ha marcado en 9 de sus últimos 10.\n👨‍💻 El Utrecht ha encajado en 9 de sus últimos 10.\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1552258|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.36
-    ]
-  },
-  {
-    "id": "2026-12-12-ganadores-premier",
-    "fecha": "2026-12-12T10:30",
-    "texto": "🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool - Win\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle - Win\n4. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man City - Win",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "solo_redes": true,
-    "forzar": true,
-    "sel": [
-      "1557511|Match Winner|Away",
-      "1557514|Match Winner|Home",
-      "1557513|Match Winner|Away",
-      "1557515|Match Winner|Home"
-    ],
-    "cuotas": [
-      2.3,
-      1.8,
-      1.95,
-      1.5
-    ],
-    "ganadores_img": {
-      "titulo": "PREMIER LEAGUE",
-      "liga": 39,
-      "filas": [
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/55.png",
-          "nombre": "Brentford",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/40.png",
-          "nombre": "Liverpool",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/34.png",
-          "nombre": "Newcastle",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/50.png",
-          "nombre": "Man City",
-          "pick": "WIN",
-          "seleccion": false
-        }
-      ],
-      "lema": "¿LA PINTAMOS DE VERDE?"
-    }
-  },
-  {
-    "id": "2026-12-12-combi-500",
-    "fecha": "2026-12-12T12:00",
-    "texto": "Vamos con la combi del día familia 🔥\n\n🇪🇸 Más de 1,5 goles en la 2ª parte del Levante–Alaves\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Gana el Blackburn\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 West Ham hace más córners\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Fulham o empate\n🇵🇹 Estoril hace más de 4,5 córners\n🇮🇹 Lecce hace más córners\n🇪🇸 Oviedo marca 2 o más\n🇪🇸 Malaga marca\n🇫🇷 Gana el Stade Brestois 29\n🇫🇷 Nice gana alguna de las dos partes\n🇳🇱 PEC Zwolle hace más de 4,5 córners\n\n📈 Cuota @433,79\n\n🔔 Activad las notificaciones 👀\n\nℹ️ No hace falta coger todos los picks: es info de los que hemos analizado entre todos los partidos. Quédate con los que más te gusten 👌",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570488|Goals Over/Under - Second Half|Over 1.5",
-      "1563323|Match Winner|Home",
-      "1563333|Corners 1x2|Home",
-      "1557511|Double Chance|Home/Draw",
-      "1575566|Home Corners Over/Under|Over 4.5",
-      "1550233|Corners 1x2|Home",
-      "1570067|Total - Home|Over 1.5",
-      "1570489|Total - Home|Over 0.5",
-      "1552848|Match Winner|Home",
-      "1552851|To Win Either Half|Home",
-      "1552260|Home Corners Over/Under|Over 4.5"
-    ],
-    "cuotas": [
-      2.1,
-      2.15,
-      1.28,
-      1.57,
-      1.91,
-      1.73,
-      1.83,
-      1.62,
-      1.75,
-      1.67,
-      1.67
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-12-ganadores-resto",
-    "fecha": "2026-12-12T12:00",
-    "texto": "🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽\n\n1. 🇩🇪 Dortmund - Win\n2. 🇩🇪 Stuttgart - Win\n3. 🇫🇷 PSG - Win\n4. 🇮🇹 Como - Win",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "solo_redes": true,
-    "forzar": true,
-    "sel": [
-      "1575250|Match Winner|Home",
-      "1575251|Match Winner|Home",
-      "1552852|Match Winner|Home",
-      "1550229|Match Winner|Home"
-    ],
-    "cuotas": [
-      1.48,
-      1.33,
-      1.44,
-      1.55
-    ],
-    "ganadores_img": {
-      "titulo": "PARTIDOS DE HOY",
-      "liga": null,
-      "filas": [
-        {
-          "pais": "Germany",
-          "bandera": "🇩🇪",
-          "escudo_url": "https://media.api-sports.io/football/teams/165.png",
-          "nombre": "Dortmund",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Germany",
-          "bandera": "🇩🇪",
-          "escudo_url": "https://media.api-sports.io/football/teams/172.png",
-          "nombre": "Stuttgart",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "France",
-          "bandera": "🇫🇷",
-          "escudo_url": "https://media.api-sports.io/football/teams/85.png",
-          "nombre": "PSG",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Italy",
-          "bandera": "🇮🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/895.png",
-          "nombre": "Como",
-          "pick": "WIN",
-          "seleccion": false
-        }
-      ],
-      "lema": "¿CUÁNTOS ACERTAMOS HOY?"
-    }
-  },
-  {
-    "id": "2026-12-12-pick-seguro-3",
-    "fecha": "2026-12-12T12:30",
-    "texto": "Este lo tenemos claro 🔥\n\n🇫🇷 Paris Saint Germain – Paris FC · 17:15\n\n🍀 Pierre Lees-Melou: 1+ tiro @1,44\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1552852|Away Player Shots|Pierre Lees-Melou - 1"
-    ],
-    "cuotas": [
-      1.44
-    ]
-  },
-  {
-    "id": "2026-12-12-pick-seguro-4",
-    "fecha": "2026-12-12T13:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇩🇪 Borussia Mönchengladbach – Eintracht Frankfurt · 18:30\n\n🍀 Eintracht Frankfurt o empate @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Eintracht Frankfurt no ha perdido en 8 de sus últimos 10.\n👨‍💻 El Borussia Mönchengladbach no ha ganado ninguno de sus últimos 5.\n👨‍💻 El Eintracht Frankfurt ha ganado 3 de sus últimos 5 partidos.\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575249|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
-    "id": "2026-12-12-combi-tres",
-    "fecha": "2026-12-12T13:30",
-    "texto": "Vamos con la combi del sábado familia 🔥\n\n🇪🇸 Malaga marca\n🇫🇷 Stade Brestois 29 marca 2 o más\n\n📈 Cuota @2,92",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570489|Total - Home|Over 0.5",
-      "1552848|Total - Home|Over 1.5"
-    ],
-    "cuotas": [
-      1.62,
-      1.8
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-12-combi-partido-1575256",
-    "fecha": "2026-12-12T14:55",
-    "texto": "Os dejo la combi del SC Paderborn 07 – SV Elversberg 🇩🇪🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Santiago Castaneda: 1+ tiros\n🍀 SC Paderborn 07 marca 2 o más\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 SC Paderborn 07 o empate\n\n📈 Cuota @4,83 aprox.",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575256|Home Player Shots|Santiago Castaneda - 1",
-      "1575256|Total - Home|Over 1.5",
-      "1575256|Goals Over/Under - Second Half|Over 1.5",
-      "1575256|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      1.53,
-      1.8,
-      1.73,
-      1.4
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "SC Paderborn 07",
-      "visitante": "SV Elversberg",
-      "id_l": 185,
-      "id_v": 1660,
-      "logo_l": "https://media.api-sports.io/football/teams/185.png",
-      "logo_v": "https://media.api-sports.io/football/teams/1660.png",
-      "fecha": "2026-12-12T15:30",
-      "liga": "Bundesliga"
-    },
-    "solo_redes": true,
-    "cuota_total": 4.83,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-12-combi-partido-1575250",
-    "fecha": "2026-12-12T14:55",
-    "texto": "Os dejo la combi del Borussia Dortmund – FC Augsburg 🇩🇪🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Felix Nmecha: 2+ tiros\n🍀 Borussia Dortmund marca 2 o más\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 FC Augsburg hace más de 2,5 córners\n\n📈 Cuota @4,72 aprox.",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575250|Home Player Shots|Felix Nmecha - 2",
-      "1575250|Total - Home|Over 1.5",
-      "1575250|Goals Over/Under - Second Half|Over 1.5",
-      "1575250|Away Corners Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.4,
-      1.36,
-      1.57,
-      1.62
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Borussia Dortmund",
-      "visitante": "FC Augsburg",
-      "id_l": 165,
-      "id_v": 170,
-      "logo_l": "https://media.api-sports.io/football/teams/165.png",
-      "logo_v": "https://media.api-sports.io/football/teams/170.png",
-      "fecha": "2026-12-12T15:30",
-      "liga": "Bundesliga"
-    },
-    "solo_redes": true,
-    "cuota_total": 4.72,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-12-pick-seguro-5",
-    "fecha": "2026-12-12T15:00",
-    "texto": "Os dejo el pick, familia 👇\n\n🇵🇹 Estoril – Santa Clara · 16:30\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Estoril–Santa Clara @1,36\n🧠 Stake 4/10\n\n👨‍💻 Los partidos del Estoril llevan 3,2 goles de media (últimos 8).\n👨‍💻 Los partidos del Santa Clara llevan 2,5 goles de media (últimos 8).\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575566|Goals Over/Under First Half|Under 1.5"
-    ],
-    "cuotas": [
-      1.36
-    ]
-  },
-  {
-    "id": "2026-12-12-estrella-1570489",
-    "fecha": "2026-12-12T15:30",
-    "texto": "Hoy hay partidazo: Malaga 🆚 Barcelona 🇪🇸⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (18:30) 🔥\n\n🍀 Malaga marca\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Malaga hace más de 2,5 córners\n🍀 Malaga hace 8+ tiros\n\n📈 Cuota @5,66 aprox.",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570489|Total - Home|Over 0.5",
-      "1570489|Goals Over/Under - Second Half|Over 1.5",
-      "1570489|Home Corners Over/Under|Over 2.5",
-      "1570489|Shots. Home Total|Over 7.5"
-    ],
-    "cuotas": [
-      1.62,
-      1.44,
-      1.67,
-      1.37
-    ],
-    "tarjeta": {
-      "local": "Malaga",
-      "visitante": "Barcelona",
-      "id_l": 535,
-      "id_v": 529,
-      "logo_l": "https://media.api-sports.io/football/teams/535.png",
-      "logo_v": "https://media.api-sports.io/football/teams/529.png",
-      "fecha": "2026-12-12T18:30",
-      "liga": "LaLiga"
-    },
-    "solo_redes": true,
-    "cuota_total": 5.66,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-12-pick-seguro-6",
-    "fecha": "2026-12-12T16:30",
-    "texto": "Os dejo el pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City – Chelsea · 18:30\n\n🍀 Chelsea marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Chelsea ha marcado en 8 de sus últimos 10.\n👨‍💻 El Manchester City ha encajado en 9 de sus últimos 10.\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1557515|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
-    "id": "2026-12-12-estrella-1552852",
-    "fecha": "2026-12-12T16:40",
-    "texto": "Hoy hay partidazo: Paris Saint Germain 🆚 Paris FC 🇫🇷⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (17:15) 🔥\n\n🍀 Luca Koleosho: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Paris FC marca\n🍀 Paris FC hace más de 2,5 córners\n\n📈 Cuota @5,18 aprox.\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1552852|Away Player Shots|Luca Koleosho - 1",
-      "1552852|Goals Over/Under - Second Half|Over 1.5",
-      "1552852|Total - Away|Over 0.5",
-      "1552852|Away Corners Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.33,
-      1.62,
-      1.44,
-      1.73
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Paris Saint Germain",
-      "visitante": "Paris FC",
-      "id_l": 85,
-      "id_v": 114,
-      "logo_l": "https://media.api-sports.io/football/teams/85.png",
-      "logo_v": "https://media.api-sports.io/football/teams/114.png",
-      "fecha": "2026-12-12T17:15",
-      "liga": "Ligue 1"
-    },
-    "solo_redes": true,
-    "cuota_total": 5.18,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-12-pick-seguro-7",
-    "fecha": "2026-12-12T17:15",
-    "texto": "Este lo tenemos claro 🔥\n\n⚽ Malaga – Barcelona · 18:30\n\n🍀 Malaga saca 3 o más córners @1,67\n🧠 Stake 3/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570489|Home Corners Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.67
-    ]
-  },
-  {
-    "id": "2026-12-12-combi-partido-1575249",
-    "fecha": "2026-12-12T17:55",
-    "texto": "Os dejo la combi del Borussia Mönchengladbach – Eintracht Frankfurt 🇩🇪🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Fares Chaibi: 2+ tiros\n🍀 Joseph Scally: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Eintracht Frankfurt o empate\n🍀 Eintracht Frankfurt marca 2 o más\n\n📈 Cuota @5,50 aprox.",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575249|Away Player Shots|Fares Chaibi - 2",
-      "1575249|Home Player Shots|Joseph Scally - 1",
-      "1575249|Goals Over/Under - Second Half|Over 1.5",
-      "1575249|Double Chance|Draw/Away",
-      "1575249|Total - Away|Over 1.5"
-    ],
-    "cuotas": [
-      1.4,
-      1.4,
-      1.62,
-      1.4,
-      1.67
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Borussia Mönchengladbach",
-      "visitante": "Eintracht Frankfurt",
-      "id_l": 163,
-      "id_v": 169,
-      "logo_l": "https://media.api-sports.io/football/teams/163.png",
-      "logo_v": "https://media.api-sports.io/football/teams/169.png",
-      "fecha": "2026-12-12T18:30",
-      "liga": "Bundesliga"
-    },
-    "solo_redes": true,
-    "cuota_total": 5.5,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-12-pick-seguro-2",
-    "fecha": "2026-12-12T18:00",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n🇫🇷 Stade Brestois 29 – Estac Troyes · 20:45\n\n🍀 Estac Troyes saca 4 o más córners @1,67\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1552848|Away Corners Over/Under|Over 3.5"
-    ],
-    "cuotas": [
-      1.67
-    ]
-  },
-  {
-    "id": "2026-12-12-pick-seguro-8",
-    "fecha": "2026-12-12T19:00",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇫🇷 Nice – Lens · 20:45\n\n🍀 Más de 2,5 goles en Nice–Lens @1,67\n🧠 Stake 3/10\n\n👨‍💻 Más de 2,5 goles en 7 de los últimos 10 partidos del Nice.\n👨‍💻 Y en 7 de los últimos 10 del Lens.\n👨‍💻 Los partidos del Nice llevan 3,6 goles de media (últimos 8).\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1552851|Goals Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.67
-    ]
-  },
-  {
-    "id": "2026-12-12-pick-seguro-9",
-    "fecha": "2026-12-12T20:00",
-    "texto": "Os dejo el pick, familia 👇\n\n⚽ Las Palmas – Celta de Vigo II · 21:00\n\n🍀 Las Palmas marca menos de 2,5 @1,40\n🧠 Stake 3/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570064|Total - Home|Under 2.5"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
-    "id": "2026-12-13-ganadores-laliga",
-    "fecha": "2026-12-13T09:00",
-    "texto": "🏆 DOMINGO | LALIGA - GANADORES ⚽\n\n1. 🇪🇸 Atlético - Win\n2. 🇪🇸 Athletic Club - Win\n3. 🇪🇸 Real Sociedad - Win\n4. 🇪🇸 Real Madrid - Win\n\n🍀 ¿TODO VERDE HOY? 👀💚",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "solo_redes": true,
-    "forzar": true,
-    "sel": [
-      "1570483|Match Winner|Home",
-      "1570485|Match Winner|Away",
-      "1570491|Match Winner|Home",
-      "1570490|Match Winner|Home"
-    ],
-    "cuotas": [
-      1.3,
-      2.2,
-      1.57,
-      1.12
-    ],
-    "ganadores_img": {
-      "titulo": "LALIGA",
-      "liga": 140,
-      "filas": [
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/530.png",
-          "nombre": "Atlético",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/531.png",
-          "nombre": "Athletic Club",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/548.png",
-          "nombre": "Real Sociedad",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Spain",
-          "bandera": "🇪🇸",
-          "escudo_url": "https://media.api-sports.io/football/teams/541.png",
-          "nombre": "Real Madrid",
-          "pick": "WIN",
-          "seleccion": false
-        }
-      ],
-      "lema": "¿TODO VERDE HOY?"
-    }
-  },
-  {
-    "id": "2026-12-13-pick-seguro",
-    "fecha": "2026-12-13T10:30",
-    "texto": "Vamos con el pick de hoy familia 🔥\n📈 De las que hemos estudiado bien\n\n⚽ Mallorca – Burgos · 18:30\n\n🍀 Javi Llabres: 1+ tiro @1,40\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570066|Away Player Shots|Javi Llabres - 1"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
-    "id": "2026-12-13-ganadores-premier",
-    "fecha": "2026-12-13T10:30",
-    "texto": "🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton - Win\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Nottingham Forest - Win\n4. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Aston Villa - Win\n5. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man United - Win",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "solo_redes": true,
-    "forzar": true,
-    "sel": [
-      "1557507|Match Winner|Home",
-      "1557508|Match Winner|Home",
-      "1557516|Match Winner|Away",
-      "1557509|Match Winner|Away",
-      "1557510|Match Winner|Away"
-    ],
-    "cuotas": [
-      1.6,
-      1.57,
-      2.3,
-      1.9,
-      2.0
-    ],
-    "ganadores_img": {
-      "titulo": "PREMIER LEAGUE",
-      "liga": 39,
-      "filas": [
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/42.png",
-          "nombre": "Arsenal",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/51.png",
-          "nombre": "Brighton",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/65.png",
-          "nombre": "Nottingham Forest",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/66.png",
-          "nombre": "Aston Villa",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "England",
-          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-          "escudo_url": "https://media.api-sports.io/football/teams/33.png",
-          "nombre": "Man United",
-          "pick": "WIN",
-          "seleccion": false
-        }
-      ],
-      "lema": "¿QUIÉN SE APUNTA?"
-    }
-  },
-  {
-    "id": "2026-12-13-ganadores-resto",
-    "fecha": "2026-12-13T11:30",
-    "texto": "🏆 DOMINGO | PARTIDOS DE HOY - GANADORES ⚽\n\n1. 🇮🇹 Roma - Win\n2. 🇮🇹 Inter - Win\n3. 🇫🇷 Lille - Win\n4. 🇫🇷 Rennes - Win\n5. 🇩🇪 Bayern - Win\n6. 🇮🇹 Fiorentina - Win\n7. 🇩🇪 Leverkusen - Win\n8. 🇫🇷 Lyon - Win\n9. 🇮🇹 Napoli - Win",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "solo_redes": true,
-    "forzar": true,
-    "sel": [
-      "1550232|Match Winner|Away",
-      "1550230|Match Winner|Home",
-      "1552850|Match Winner|Away",
-      "1552853|Match Winner|Home",
-      "1575248|Match Winner|Away",
-      "1550235|Match Winner|Away",
-      "1575255|Match Winner|Away",
-      "1552854|Match Winner|Home",
-      "1550234|Match Winner|Home"
-    ],
-    "cuotas": [
-      2.1,
-      1.22,
-      2.3,
-      2.25,
-      1.48,
-      1.67,
-      1.85,
-      2.05,
-      2.25
-    ],
-    "ganadores_img": {
-      "titulo": "PARTIDOS DE HOY",
-      "liga": null,
-      "filas": [
-        {
-          "pais": "Italy",
-          "bandera": "🇮🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/497.png",
-          "nombre": "Roma",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Italy",
-          "bandera": "🇮🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/505.png",
-          "nombre": "Inter",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "France",
-          "bandera": "🇫🇷",
-          "escudo_url": "https://media.api-sports.io/football/teams/79.png",
-          "nombre": "Lille",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "France",
-          "bandera": "🇫🇷",
-          "escudo_url": "https://media.api-sports.io/football/teams/94.png",
-          "nombre": "Rennes",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Germany",
-          "bandera": "🇩🇪",
-          "escudo_url": "https://media.api-sports.io/football/teams/157.png",
-          "nombre": "Bayern",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Italy",
-          "bandera": "🇮🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/502.png",
-          "nombre": "Fiorentina",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Germany",
-          "bandera": "🇩🇪",
-          "escudo_url": "https://media.api-sports.io/football/teams/168.png",
-          "nombre": "Leverkusen",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "France",
-          "bandera": "🇫🇷",
-          "escudo_url": "https://media.api-sports.io/football/teams/80.png",
-          "nombre": "Lyon",
-          "pick": "WIN",
-          "seleccion": false
-        },
-        {
-          "pais": "Italy",
-          "bandera": "🇮🇹",
-          "escudo_url": "https://media.api-sports.io/football/teams/492.png",
-          "nombre": "Napoli",
-          "pick": "WIN",
-          "seleccion": false
-        }
-      ],
-      "lema": "¿NOS LA JUGAMOS?"
-    }
-  },
-  {
-    "id": "2026-12-13-estrella-1550232",
-    "fecha": "2026-12-13T11:55",
-    "texto": "Hoy hay partidazo: Lazio 🆚 AS Roma 🇮🇹⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (12:30) 🔥\n\n🍀 Nahuel Molina: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Lazio o empate\n\n📈 Cuota @5,68 aprox.\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550232|Away Player Shots|Nahuel Molina - 1",
-      "1550232|Goals Over/Under - Second Half|Over 1.5",
-      "1550232|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      1.62,
-      1.8,
-      1.7
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Lazio",
-      "visitante": "AS Roma",
-      "id_l": 487,
-      "id_v": 497,
-      "logo_l": "https://media.api-sports.io/football/teams/487.png",
-      "logo_v": "https://media.api-sports.io/football/teams/497.png",
-      "fecha": "2026-12-13T12:30",
-      "liga": "Serie A"
-    },
-    "solo_redes": true,
-    "cuota_total": 5.68,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-13-pick-seguro-3",
-    "fecha": "2026-12-13T12:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n📈 De las que hemos estudiado bien\n\n🇩🇪 1899 Hoffenheim – Bayern München · 17:30\n\n🍀 Dayot Upamecano: 1+ tiro @1,67\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575248|Away Player Shots|Dayot Upamecano - 1"
-    ],
-    "cuotas": [
-      1.67
-    ]
-  },
-  {
-    "id": "2026-12-13-pick-seguro-4",
-    "fecha": "2026-12-13T13:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n📈 De las que hemos estudiado bien\n\n🇫🇷 Rennes – Monaco · 17:15\n\n🍀 Monaco o empate @1,62\n🧠 Stake 4/10\n\n👨‍💻 El Monaco no ha perdido en 8 de sus últimos 10.\n👨‍💻 El Rennes solo ha ganado 1 de sus últimos 5.\n👨‍💻 El Monaco ha ganado 3 de sus últimos 5 partidos.\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1552853|Double Chance|Draw/Away"
-    ],
-    "cuotas": [
-      1.62
-    ]
-  },
-  {
-    "id": "2026-12-13-combi-tres",
-    "fecha": "2026-12-13T13:30",
-    "texto": "Vamos con la combi del domingo familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇮🇹 Parma marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Crystal Palace–Manchester United\n\n📈 Cuota @2,70",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550235|Total - Home|Over 0.5",
-      "1557510|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.5,
-      1.8
-    ],
-    "solo_redes": true
-  },
-  {
-    "id": "2026-12-13-pick-seguro-5",
-    "fecha": "2026-12-13T15:00",
-    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n⚽ Deportivo La Coruna – Athletic Club · 16:15\n\n🍀 Athletic Club saca 5 o más córners @1,73\n🧠 Stake 4/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570485|Away Corners Over/Under|Over 4.5"
-    ],
-    "cuotas": [
-      1.73
-    ]
-  },
-  {
-    "id": "2026-12-13-estrella-1570485",
-    "fecha": "2026-12-13T15:40",
-    "texto": "Hoy hay partidazo: Deportivo La Coruna 🆚 Athletic Club 🇪🇸⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (16:15) 🔥\n\n🍀 Alex Berenguer: 2+ tiros\n🍀 Deportivo La Coruna marca\n🍀 Deportivo La Coruna o empate\n\n📈 Cuota @3,33 aprox.\n\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570485|Away Player Shots|Alex Berenguer - 2",
-      "1570485|Total - Home|Over 0.5",
-      "1570485|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      1.57,
-      1.36,
-      1.67
-    ],
-    "espera_alineacion": true,
-    "tarjeta": {
-      "local": "Deportivo La Coruna",
-      "visitante": "Athletic Club",
-      "id_l": 544,
-      "id_v": 531,
-      "logo_l": "https://media.api-sports.io/football/teams/544.png",
-      "logo_v": "https://media.api-sports.io/football/teams/531.png",
-      "fecha": "2026-12-13T16:15",
-      "liga": "LaLiga"
-    },
-    "solo_redes": true,
-    "cuota_total": 3.33,
-    "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-13-pick-seguro-6",
-    "fecha": "2026-12-13T16:30",
-    "texto": "Este lo tenemos claro 🔥\n📈 De las que hemos estudiado bien\n\n🇮🇹 Parma – Fiorentina · 18:00\n\n🍀 Más de 2,5 goles en Parma–Fiorentina @1,73\n🧠 Stake 4/10\n\n👨‍💻 Más de 2,5 goles en 8 de los últimos 10 partidos del Parma.\n👨‍💻 Y en 8 de los últimos 10 del Fiorentina.\n👨‍💻 Los partidos del Parma llevan 2,8 goles de media (últimos 8).\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550235|Goals Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.73
-    ]
-  },
-  {
-    "id": "2026-12-13-pick-seguro-7",
-    "fecha": "2026-12-13T17:15",
-    "texto": "Vamos con el pick de hoy familia 🔥\n📈 De las que hemos estudiado bien\n\n🇵🇹 Vitória SC – Alverca · 19:00\n\n🍀 Vitória SC marca menos de 1,5 @1,73\n🧠 Stake 3/10\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575571|Total - Home|Under 1.5"
-    ],
-    "cuotas": [
-      1.73
-    ]
-  },
-  {
-    "id": "2026-12-13-pick-seguro-2",
-    "fecha": "2026-12-13T18:00",
-    "texto": "Vamos con otro pick 🍀\n\n🇩🇪 Werder Bremen – Bayer Leverkusen · 19:30\n\n🍀 Más de 2,5 goles en Werder Bremen–Bayer Leverkusen @1,40\n🧠 Stake 4/10\n\n👨‍💻 Más de 2,5 goles en 8 de los últimos 10 partidos del Werder Bremen.\n👨‍💻 Y en 8 de los últimos 10 del Bayer Leverkusen.\n👨‍💻 Los partidos del Werder Bremen llevan 3,8 goles de media (últimos 8).\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1575255|Goals Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.4
-    ]
-  },
-  {
-    "id": "2026-12-13-pick-seguro-8",
-    "fecha": "2026-12-13T19:00",
-    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n🇫🇷 Lyon – Marseille · 20:45\n\n🍀 Menos de 3,5 goles en Lyon–Marseille @1,50\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Lyon llevan 2,0 goles de media (últimos 8).\n👨‍💻 Los partidos del Marseille llevan 2,8 goles de media (últimos 8).\n\n📊 Historial: 29 de 51 en verde · -11 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1552854|Goals Over/Under|Under 3.5"
-    ],
-    "cuotas": [
-      1.5
-    ]
   },
   {
     "id": "2026-12-09-loca-th-noche-2130-lista-corners",
@@ -28081,6 +25834,97 @@
     "enlace_telegram": false
   },
   {
+    "id": "2026-12-09-ganadores-champions",
+    "fecha": "2026-12-09T09:00",
+    "texto": "🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽\n\n1. 🇺🇦 Shakhtar Donetsk - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal - Win\n3. 🇪🇸 Atlético - Win\n4. 🇹🇷 Fenerbahçe - Win\n5. 🇫🇷 Lens - Win\n6. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool - Win\n7. 🇩🇪 Stuttgart - Win",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1635732|Match Winner|Away",
+      "1635610|Match Winner|Home",
+      "1635706|Match Winner|Away",
+      "1635676|Match Winner|Away",
+      "1635680|Match Winner|Home",
+      "1635687|Match Winner|Home",
+      "1635740|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.62,
+      2.15,
+      1.95,
+      2.3,
+      2.35,
+      1.48,
+      1.85
+    ],
+    "ganadores_img": {
+      "titulo": "CHAMPIONS LEAGUE",
+      "liga": 2,
+      "filas": [
+        {
+          "pais": "Ukraine",
+          "bandera": "🇺🇦",
+          "escudo_url": "https://media.api-sports.io/football/teams/550.png",
+          "nombre": "Shakhtar Donetsk",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/42.png",
+          "nombre": "Arsenal",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/530.png",
+          "nombre": "Atlético",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Turkey",
+          "bandera": "🇹🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/611.png",
+          "nombre": "Fenerbahçe",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/116.png",
+          "nombre": "Lens",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/40.png",
+          "nombre": "Liverpool",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/172.png",
+          "nombre": "Stuttgart",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿QUIÉN SE APUNTA?"
+    }
+  },
+  {
     "id": "2026-12-09-loca-th-1000-duelo",
     "fecha": "2026-12-09T10:00",
     "texto": "🥊 EL DUELO DE TIROS 🥊\n\n⭐ Borussia Dortmund vs Inter · 21:00\n\n🎯 Felix Nmecha: 2+ tiros (Borussia Dortmund)\n🎯 Marcus Thuram: 3+ tiros (Inter)\n\n🎯 CUOTA 2,11 aprox. 💎 · 10€ → 21,10€\n\n👇 ¿Quién dispara más? 👇",
@@ -28102,6 +25946,20 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-09-pick-seguro",
+    "fecha": "2026-12-09T10:30",
+    "texto": "Vamos con el pick de hoy familia 🔥\n\n⚽ VfB Stuttgart – Lille · 21:00\n\n🍀 VfB Stuttgart marca menos de 2,5 @1,36\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635740|Total - Home|Under 2.5"
+    ],
+    "cuotas": [
+      1.36
+    ]
   },
   {
     "id": "2026-12-09-loca-th-1030-x100",
@@ -28133,6 +25991,20 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-09-escalera",
+    "fecha": "2026-12-09T11:00",
+    "texto": "🪜 Reto escalera · Día 1/7\n📋 Números en la mano antes de meterla\n\nNos quedamos a las puertas 😮‍💨 Ayer, en el día 3 y con 69,89€ en juego, se torció. Duele, pero aquí no se para: volvemos desde 20€ y a por los 7 días 🔥\n\n🇪🇸 Tenerife saca 4 o más córners\n\n📈 Cuota @1,67\n💶 20,00€ → 33,40€",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570010|Away Corners Over/Under|Over 3.5"
+    ],
+    "cuotas": [
+      1.67
+    ]
   },
   {
     "id": "2026-12-09-loca-th-1130-x50",
@@ -28223,6 +26095,20 @@
     }
   },
   {
+    "id": "2026-12-09-pick-seguro-3",
+    "fecha": "2026-12-09T12:30",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Preston – Portsmouth · 20:45\n\n🍀 Terry Devlin: 1+ tiro @1,50\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1563321|Away Player Shots|Terry Devlin - 1"
+    ],
+    "cuotas": [
+      1.5
+    ]
+  },
+  {
     "id": "2026-12-09-loca-th-1300-x500",
     "fecha": "2026-12-09T13:00",
     "texto": "🤑💸 COMBI x329 🤑💸\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ARSENAL – REAL MADRID · 21:00\n✅ Vinicius Jr.: 3+ tiros\n✅ Real Madrid gana una parte\n\n🇦🇹 LASK LINZ – FENERBAHÇE · 21:00\n✅ Gana el Fenerbahçe\n\n🇫🇷 LENS – BODO/GLIMT · 21:00\n✅ Bodo/Glimt marca 2+\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – FC PORTO · 21:00\n✅ FC Porto +3,5 córners\n✅ Alexander Isak marca\n\n🇳🇱 PSV EINDHOVEN – ATLÉTICO · 21:00\n✅ PSV Eindhoven gana una parte\n\n🇩🇪 VFB STUTTGART – LILLE · 21:00\n✅ Lille gana una parte\n\n💰 CUOTA 329 aprox. · 10€ → 3.294€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
@@ -28258,6 +26144,39 @@
     "enlace_telegram": true
   },
   {
+    "id": "2026-12-09-pick-seguro-4",
+    "fecha": "2026-12-09T13:30",
+    "texto": "Vamos con otro pick 🍀\n\n⚽ Castellón – Eibar · 21:00\n\n🍀 Menos de 3,5 goles en Castellón–Eibar @1,36\n🧠 Stake 4/10\n\n👨‍💻 Los partidos del Castellón llevan 2,2 goles de media (últimos 8).\n👨‍💻 Los partidos del Eibar llevan 2,2 goles de media (últimos 8).\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570006|Goals Over/Under|Under 3.5"
+    ],
+    "cuotas": [
+      1.36
+    ]
+  },
+  {
+    "id": "2026-12-09-combi-tres",
+    "fecha": "2026-12-09T13:30",
+    "texto": "Vamos con la combi del miércoles familia 🔥\n\n🇺🇦 Valeriy Bondar (Shakhtar Donetsk) comete 1+ faltas\n🇫🇷 Florian Thauvin (Lens) comete 1+ faltas\n🇪🇸 Federico Valverde (Real Madrid): 1+ tiros\n\n📈 Cuota @3,65\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635732|Player Fouls Committed|Valeriy Bondar - 1",
+      "1635680|Player Fouls Committed|Florian Thauvin - 1",
+      "1635610|Away Player Shots|Federico Valverde - 1"
+    ],
+    "cuotas": [
+      1.5,
+      1.62,
+      1.5
+    ],
+    "solo_redes": true
+  },
+  {
     "id": "2026-12-09-loca-th-1400-x1000",
     "fecha": "2026-12-09T14:00",
     "texto": "🤑 COMBI x366 🤑\n\n🇸🇰 SLOVAN – SHAKHTAR DONETSK · 18:45\n✅ Slovan gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ARSENAL – REAL MADRID · 21:00\n✅ Vinicius Jr.: 3+ tiros\n\n🇦🇹 LASK LINZ – FENERBAHÇE · 21:00\n✅ Mason Greenwood marca\n✅ Gana el Fenerbahçe\n\n🇫🇷 LENS – BODO/GLIMT · 21:00\n✅ Gana el Bodo/Glimt\n\n🇳🇱 PSV EINDHOVEN – ATLÉTICO · 21:00\n✅ PSV Eindhoven marca 2+\n\n🇩🇪 VFB STUTTGART – LILLE · 21:00\n✅ Lille gana una parte\n\n💰 CUOTA 366 aprox. · 10€ → 3.663€\n👇 ¿Cuál quitaríais? 👇",
@@ -28289,6 +26208,34 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-09-pick-seguro-5",
+    "fecha": "2026-12-09T15:00",
+    "texto": "Vamos con el pick de hoy familia 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Lincoln – Stoke City · 20:45\n\n🍀 Stoke City o empate @1,36\n🧠 Stake 4/10\n\n👨‍💻 El Stoke City no ha perdido en 8 de sus últimos 10.\n👨‍💻 El Lincoln no ha ganado ninguno de sus últimos 5.\n👨‍💻 El Stoke City ha ganado 4 de sus últimos 5 partidos.\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1563320|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.36
+    ]
+  },
+  {
+    "id": "2026-12-09-pick-seguro-6",
+    "fecha": "2026-12-09T16:30",
+    "texto": "Este lo tenemos claro 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Southampton – Burnley · 21:00\n\n🍀 Southampton marca menos de 2,5 @1,44\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1563322|Total - Home|Under 2.5"
+    ],
+    "cuotas": [
+      1.44
+    ]
   },
   {
     "id": "2026-12-09-loca-th-1630-reto",
@@ -28326,6 +26273,68 @@
     "enlace_telegram": false
   },
   {
+    "id": "2026-12-09-pick-seguro-7",
+    "fecha": "2026-12-09T17:15",
+    "texto": "Este lo tenemos claro 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Derby – Bristol City · 20:45\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Derby–Bristol City @1,40\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Derby llevan 2,8 goles de media (últimos 8).\n👨‍💻 Los partidos del Bristol City llevan 3,0 goles de media (últimos 8).\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1563319|Goals Over/Under First Half|Under 1.5"
+    ],
+    "cuotas": [
+      1.4
+    ]
+  },
+  {
+    "id": "2026-12-09-pick-seguro-2",
+    "fecha": "2026-12-09T18:00",
+    "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n⚽ Lens – Bodo/Glimt · 21:00\n\n🍀 Saud Abdulhamid: 1+ falta @1,40\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635680|Player Fouls Committed|Saud Abdulhamid - 1"
+    ],
+    "cuotas": [
+      1.4
+    ]
+  },
+  {
+    "id": "2026-12-09-combi-partido-1635637",
+    "fecha": "2026-12-09T18:10",
+    "texto": "Os dejo la combi del Real Betis – Como ⭐🔥\n🎲 De las locas: stake bajito 🤏\n\n🍀 Abdessamad Ezzalzouli comete 1+ faltas\n🍀 Pablo Fornals: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Como o empate\n\n📈 Cuota @5,47 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635637|Player Fouls Committed|Abdessamad Ezzalzouli - 1",
+      "1635637|Home Player Shots|Pablo Fornals - 1",
+      "1635637|Goals Over/Under - Second Half|Over 1.5",
+      "1635637|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.44,
+      1.3,
+      1.73,
+      1.5
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Real Betis",
+      "visitante": "Como",
+      "id_l": 543,
+      "id_v": 895,
+      "logo_l": "https://media.api-sports.io/football/teams/543.png",
+      "logo_v": "https://media.api-sports.io/football/teams/895.png",
+      "fecha": "2026-12-09T18:45",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 5.47,
+    "cuota_calculada": true
+  },
+  {
     "id": "2026-12-09-loca-th-1900-lista-corners",
     "fecha": "2026-12-09T19:00",
     "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – FC PORTO · 21:00\n✅ +9,5 córners @1,80\n\n🇩🇪 VFB STUTTGART – LILLE · 21:00\n✅ Lille +3,5 córners @1,80\n\n🇦🇹 LASK LINZ – FENERBAHÇE · 21:00\n✅ +9,5 córners @1,73\n\n👇 ¿Con cuál os quedáis? 👇",
@@ -28349,5 +26358,1965 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-09-combi-partido-1635680",
+    "fecha": "2026-12-09T20:25",
+    "texto": "Os dejo la combi del Lens – Bodo/Glimt ⭐🔥\n🎲 De las locas: stake bajito 🤏\n\n🍀 Florian Thauvin comete 1+ faltas\n🍀 Saud Abdulhamid comete 1+ faltas\n🍀 Lens hace más tiros a puerta\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @6,55 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635680|Player Fouls Committed|Florian Thauvin - 1",
+      "1635680|Player Fouls Committed|Saud Abdulhamid - 1",
+      "1635680|ShotOnTarget 1x2|Home",
+      "1635680|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.62,
+      1.4,
+      1.73,
+      1.57
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Lens",
+      "visitante": "Bodo/Glimt",
+      "id_l": 116,
+      "id_v": 327,
+      "logo_l": "https://media.api-sports.io/football/teams/116.png",
+      "logo_v": "https://media.api-sports.io/football/teams/327.png",
+      "fecha": "2026-12-09T21:00",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 6.55,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-09-combi-partido-1635687",
+    "fecha": "2026-12-09T20:25",
+    "texto": "Os dejo la combi del Liverpool – FC Porto ⭐🔥\n🎲 De las locas: stake bajito 🤏\n\n🍀 Milos Kerkez comete 1+ faltas\n🍀 Victor Froholdt comete 1+ faltas\n🍀 Virgil van Dijk: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 FC Porto marca\n\n📈 Cuota @7,12 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635687|Player Fouls Committed|Milos Kerkez - 1",
+      "1635687|Player Fouls Committed|Victor Froholdt - 1",
+      "1635687|Home Player Shots|Virgil van Dijk - 1",
+      "1635687|Goals Over/Under - Second Half|Over 1.5",
+      "1635687|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.25,
+      1.3,
+      1.57,
+      1.73,
+      1.5
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Liverpool",
+      "visitante": "FC Porto",
+      "id_l": 40,
+      "id_v": 212,
+      "logo_l": "https://media.api-sports.io/football/teams/40.png",
+      "logo_v": "https://media.api-sports.io/football/teams/212.png",
+      "fecha": "2026-12-09T21:00",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 7.12,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-09-estrella-1635610",
+    "fecha": "2026-12-09T20:25",
+    "texto": "Hoy hay partidazo: Arsenal 🆚 Real Madrid ⭐⭐\n🍿 Para darle emoción al día, con calma en el stake\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Jude Bellingham: 2+ tiros\n🍀 Declan Rice: 1+ tiros\n🍀 Jurrien Timber comete 1+ faltas\n🍀 Federico Valverde: 1+ tiros\n🍀 Real Madrid o empate\n\n📈 Cuota @6,07 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635610|Away Player Shots|Jude Bellingham - 2",
+      "1635610|Home Player Shots|Declan Rice - 1",
+      "1635610|Player Fouls Committed|Jurrien Timber - 1",
+      "1635610|Away Player Shots|Federico Valverde - 1",
+      "1635610|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.53,
+      1.33,
+      1.25,
+      1.5,
+      1.7
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Arsenal",
+      "visitante": "Real Madrid",
+      "id_l": 42,
+      "id_v": 541,
+      "logo_l": "https://media.api-sports.io/football/teams/42.png",
+      "logo_v": "https://media.api-sports.io/football/teams/541.png",
+      "fecha": "2026-12-09T21:00",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 6.07,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-09-estrella-1635650",
+    "fecha": "2026-12-09T20:25",
+    "texto": "Hoy hay partidazo: Borussia Dortmund 🆚 Inter ⭐⭐\n🍿 Para darle emoción al día, con calma en el stake\n\nVamos con la combi del partido estrella (21:00) 🔥\n\n🍀 Nicolo Barella: 1+ tiros\n🍀 Felix Nmecha: 2+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Inter o empate\n\n📈 Cuota @5,12 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635650|Away Player Shots|Nicolo Barella - 1",
+      "1635650|Home Player Shots|Felix Nmecha - 2",
+      "1635650|Goals Over/Under - Second Half|Over 1.5",
+      "1635650|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.33,
+      1.44,
+      1.62,
+      1.5
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Borussia Dortmund",
+      "visitante": "Inter",
+      "id_l": 165,
+      "id_v": 505,
+      "logo_l": "https://media.api-sports.io/football/teams/165.png",
+      "logo_v": "https://media.api-sports.io/football/teams/505.png",
+      "fecha": "2026-12-09T21:00",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 5.12,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-10-picks-manana",
+    "fecha": "2026-12-09T23:00",
+    "texto": "🔥⚽ COMBILOCAS — ¡3 PICKS PARA MAÑANA! 🍀\n\n🇫🇷 Marseille gana alguna de las dos partes\n🇩🇪 Ambos marcan en SC Freiburg–Panathinaikos\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton ve más de 1,5 tarjetas\n\n⚽ ¡Cógelos sueltos o combínalos! ✅",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636297|To Win Either Half|Home",
+      "1636409|Both Teams Score|Yes",
+      "1636394|Home Team Total Cards|Over 1.5"
+    ],
+    "cuotas": [
+      1.73,
+      1.73,
+      1.73
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-10-ganadores-europa",
+    "fecha": "2026-12-10T09:00",
+    "texto": "🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽\n\n1. 🇳🇱 AZ - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace - Win\n3. 🇮🇹 Juventus - Win\n4. 🇳🇱 NEC - Win\n5. 🇬🇷 Olympiakos Piraeus - Win\n6. 🇩🇪 Leverkusen - Win\n7. 🇵🇹 Benfica - Win\n8. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bournemouth - Win\n9. 🇧🇬 Levski Sofia - Win\n10. 🇪🇸 Real Sociedad - Win\n\n🍀 ¿QUIÉN SE APUNTA? 👀💚",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1636221|Match Winner|Home",
+      "1636271|Match Winner|Away",
+      "1636263|Match Winner|Away",
+      "1636216|Match Winner|Away",
+      "1636240|Match Winner|Away",
+      "1636226|Match Winner|Home",
+      "1636230|Match Winner|Home",
+      "1636237|Match Winner|Home",
+      "1636284|Match Winner|Home",
+      "1636322|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.4,
+      1.65,
+      1.28,
+      1.4,
+      1.53,
+      1.53,
+      1.12,
+      1.22,
+      1.7,
+      1.2
+    ],
+    "ganadores_img": {
+      "titulo": "EUROPA LEAGUE",
+      "liga": 3,
+      "filas": [
+        {
+          "pais": "Netherlands",
+          "bandera": "🇳🇱",
+          "escudo_url": "https://media.api-sports.io/football/teams/201.png",
+          "nombre": "AZ",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/52.png",
+          "nombre": "Crystal Palace",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/496.png",
+          "nombre": "Juventus",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Netherlands",
+          "bandera": "🇳🇱",
+          "escudo_url": "https://media.api-sports.io/football/teams/413.png",
+          "nombre": "NEC",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Greece",
+          "bandera": "🇬🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/553.png",
+          "nombre": "Olympiakos Piraeus",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/168.png",
+          "nombre": "Leverkusen",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Portugal",
+          "bandera": "🇵🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/211.png",
+          "nombre": "Benfica",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/35.png",
+          "nombre": "Bournemouth",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Bulgaria",
+          "bandera": "🇧🇬",
+          "escudo_url": "https://media.api-sports.io/football/teams/646.png",
+          "nombre": "Levski Sofia",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/548.png",
+          "nombre": "Real Sociedad",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿QUIÉN SE APUNTA?"
+    }
+  },
+  {
+    "id": "2026-12-10-pick-seguro",
+    "fecha": "2026-12-10T10:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n🧠 Pensada con calma, sin prisas\n\n⚽ Jagiellonia – Crystal Palace · 18:45\n\n🍀 Crystal Palace marca menos de 2,5 @1,44\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636271|Total - Away|Under 2.5"
+    ],
+    "cuotas": [
+      1.44
+    ]
+  },
+  {
+    "id": "2026-12-10-ganadores-conference",
+    "fecha": "2026-12-10T10:30",
+    "texto": "🏆 JUEVES | CONFERENCE LEAGUE - GANADORES ⚽\n\n1. 🇮🇹 Atalanta - Win\n2. 🇧🇬 CSKA Sofia - Win\n3. 🇩🇰 FC Midtjylland - Win\n4. 🇷🇸 Estrella Roja - Win\n5. 🇪🇸 Getafe - Win\n6. 🇩🇪 Friburgo - Win\n7. 🇹🇷 Trabzonspor - Win\n8. 🇳🇱 Ajax - Win\n9. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton - Win\n10. 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Heart Of Midlothian - Win\n\n🍀 ¿NOS LA JUGAMOS? 👀💚",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1636467|Match Winner|Away",
+      "1636441|Match Winner|Away",
+      "1636443|Match Winner|Away",
+      "1636425|Match Winner|Away",
+      "1636417|Match Winner|Home",
+      "1636409|Match Winner|Home",
+      "1636477|Match Winner|Home",
+      "1636470|Match Winner|Away",
+      "1636394|Match Winner|Home",
+      "1636422|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.62,
+      1.73,
+      1.3,
+      1.5,
+      1.18,
+      1.8,
+      1.44,
+      1.95,
+      1.5,
+      1.42
+    ],
+    "ganadores_img": {
+      "titulo": "CONFERENCE LEAGUE",
+      "liga": 848,
+      "filas": [
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/499.png",
+          "nombre": "Atalanta",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Bulgaria",
+          "bandera": "🇧🇬",
+          "escudo_url": "https://media.api-sports.io/football/teams/853.png",
+          "nombre": "CSKA Sofia",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Denmark",
+          "bandera": "🇩🇰",
+          "escudo_url": "https://media.api-sports.io/football/teams/397.png",
+          "nombre": "FC Midtjylland",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Serbia",
+          "bandera": "🇷🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/598.png",
+          "nombre": "Estrella Roja",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/546.png",
+          "nombre": "Getafe",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/160.png",
+          "nombre": "Friburgo",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Turkey",
+          "bandera": "🇹🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/998.png",
+          "nombre": "Trabzonspor",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Netherlands",
+          "bandera": "🇳🇱",
+          "escudo_url": "https://media.api-sports.io/football/teams/194.png",
+          "nombre": "Ajax",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/51.png",
+          "nombre": "Brighton",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Scotland",
+          "bandera": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/254.png",
+          "nombre": "Heart Of Midlothian",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿NOS LA JUGAMOS?"
+    }
+  },
+  {
+    "id": "2026-12-10-lista-europa-1",
+    "fecha": "2026-12-10T12:00",
+    "texto": "🏆⚽ COPAS EUROPEAS · 11 PICKS PARA HOY 🍀 (1/3)\n🎲 De las locas: stake bajito 🤏\n\n🇰🇿 Kairat Almaty marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Adam Wharton (Crystal Palace): 1+ falta\n🇦🇹 Jon Stankovic (Sturm Graz): 1+ tiros\n🇦🇹 Luca Weinhandl (Sturm Graz): 1+ tiros\n🇦🇲 Artur Serobyan (Ararat-Armenia): 2+ tiros\n🇭🇷 Dion Beljo (Dinamo Zagreb): 2+ tiros\n🇱🇻 Riga marca\n🇳🇴 Brann marca\n🇵🇱 Jagiellonia marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Trai Hume (Sunderland): 1+ falta\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Jules Ahoka (Sunderland): 1+ tiros\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636433|Total - Home|Over 0.5",
+      "1636271|Player Fouls Committed|Adam Wharton - 1",
+      "1636221|Away Player Shots|Jon Stankovic - 1",
+      "1636221|Away Player Shots|Luca Weinhandl - 1",
+      "1636216|Home Player Shots|Artur Serobyan - 2",
+      "1636323|Away Player Shots|Dion Beljo - 2",
+      "1636467|Total - Home|Over 0.5",
+      "1636391|Total - Home|Over 0.5",
+      "1636271|Total - Home|Over 0.5",
+      "1636209|Player Fouls Committed|Trai Hume - 1",
+      "1636209|Away Player Shots|Jules Ahoka - 1"
+    ],
+    "cuotas": [
+      1.36,
+      1.33,
+      1.53,
+      1.62,
+      1.44,
+      1.25,
+      1.4,
+      1.4,
+      1.4,
+      1.28,
+      1.57
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-10-ganadores-resto",
+    "fecha": "2026-12-10T12:00",
+    "texto": "🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Celtic - Win\n2. 🇫🇷 Marseille - Win\n3. 🇫🇷 Rennes - Win\n4. 🇮🇹 Milan - Win\n5. 🇫🇷 Lyon - Win\n6. 🇦🇹 Red Bull Salzburg - Win",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1636313|Match Winner|Away",
+      "1636297|Match Winner|Home",
+      "1636323|Match Winner|Home",
+      "1636209|Match Winner|Home",
+      "1636292|Match Winner|Home",
+      "1636331|Match Winner|Home"
+    ],
+    "cuotas": [
+      2.15,
+      2.3,
+      1.75,
+      1.73,
+      2.2,
+      1.91
+    ],
+    "ganadores_img": {
+      "titulo": "EUROPA LEAGUE",
+      "liga": 3,
+      "filas": [
+        {
+          "pais": "Scotland",
+          "bandera": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/247.png",
+          "nombre": "Celtic",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/81.png",
+          "nombre": "Marseille",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/94.png",
+          "nombre": "Rennes",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/489.png",
+          "nombre": "Milan",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/80.png",
+          "nombre": "Lyon",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Austria",
+          "bandera": "🇦🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/571.png",
+          "nombre": "Red Bull Salzburg",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿CUÁL FALLA?"
+    }
+  },
+  {
+    "id": "2026-12-10-pick-seguro-3",
+    "fecha": "2026-12-10T12:30",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n⚽ Real Sociedad – Torreense · 21:00\n\n🍀 Real Sociedad saca menos de 7,5 córners @1,67\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636322|Home Corners Over/Under|Under 7.5"
+    ],
+    "cuotas": [
+      1.67
+    ]
+  },
+  {
+    "id": "2026-12-10-pick-seguro-4",
+    "fecha": "2026-12-10T13:30",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n⚽ Hapoel Beer Sheva – Juventus · 18:45\n\n🍀 Hapoel Beer Sheva saca 3 o más córners @1,62\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636263|Home Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.62
+    ]
+  },
+  {
+    "id": "2026-12-10-combi-tres",
+    "fecha": "2026-12-10T13:30",
+    "texto": "Vamos con la combi del jueves familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Adam Wharton (Crystal Palace) comete 1+ faltas\n🇦🇹 Luca Weinhandl (Sturm Graz): 1+ tiros\n🇵🇱 Michal Gurgul (Lech Poznan): 1+ tiros\n\n📈 Cuota @3,88",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636271|Player Fouls Committed|Adam Wharton - 1",
+      "1636221|Away Player Shots|Luca Weinhandl - 1",
+      "1636281|Home Player Shots|Michal Gurgul - 1"
+    ],
+    "cuotas": [
+      1.33,
+      1.62,
+      1.8
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-10-pick-seguro-5",
+    "fecha": "2026-12-10T15:00",
+    "texto": "Este lo tenemos claro 🔥\n🧠 Pensada con calma, sin prisas\n\n⚽ Heart Of Midlothian – Borac Banja Luka · 21:00\n\n🍀 Borac Banja Luka marca @1,53\n🧠 Stake 4/10\n\n👨‍💻 El Borac Banja Luka ha marcado en 8 de sus últimos 10.\n👨‍💻 El Heart Of Midlothian ha encajado en sus 10 últimos.\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636422|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.53
+    ]
+  },
+  {
+    "id": "2026-12-10-lista-europa-2",
+    "fecha": "2026-12-10T15:00",
+    "texto": "🏆⚽ COPAS EUROPEAS · 12 PICKS PARA HOY 🍀 (2/3)\n🎲 De las locas: stake bajito 🤏\n\n🇦🇲 Ararat-Armenia marca\n🇬🇪 FC Iberia 1999 marca\n🇫🇮 KuPS marca\n🇮🇱 Hapoel Beer Sheva marca\n🇬🇮 Lincoln Red Imps FC marca\n🇸🇮 Celje marca\n🇩🇰 FC Copenhagen marca 2 o más\n🇫🇷 Rennes marca 2 o más\n🇫🇷 Mahamadou Nagida (Rennes): 1+ tiros\n🇫🇮 KuPS hace 3+ córners\n🇮🇱 Hapoel Beer Sheva hace más de 2,5 córners\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Trai Hume (Sunderland): 1+ tiros\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636216|Total - Home|Over 0.5",
+      "1636425|Total - Home|Over 0.5",
+      "1636441|Total - Home|Over 0.5",
+      "1636263|Total - Home|Over 0.5",
+      "1636443|Total - Home|Over 0.5",
+      "1636240|Total - Home|Over 0.5",
+      "1636407|Total - Home|Over 1.5",
+      "1636323|Total - Home|Over 1.5",
+      "1636323|Home Player Shots|Mahamadou Nagida - 1",
+      "1636441|Home Corners Over/Under|Over 2.5",
+      "1636263|Home Corners Over/Under|Over 2.5",
+      "1636209|Away Player Shots|Trai Hume - 1"
+    ],
+    "cuotas": [
+      1.44,
+      1.53,
+      1.44,
+      1.62,
+      1.62,
+      1.53,
+      1.8,
+      1.67,
+      1.4,
+      1.37,
+      1.62,
+      1.57
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-10-pick-seguro-6",
+    "fecha": "2026-12-10T16:30",
+    "texto": "Este lo tenemos claro 🔥\n🧠 Pensada con calma, sin prisas\n\n⚽ Levski Sofia – Lillestrom · 21:00\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Levski Sofia–Lillestrom @1,44\n🧠 Stake 4/10\n\n👨‍💻 Los partidos del Levski Sofia llevan 1,6 goles de media (últimos 8).\n👨‍💻 Los partidos del Lillestrom llevan 2,1 goles de media (últimos 7).\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636284|Goals Over/Under First Half|Under 1.5"
+    ],
+    "cuotas": [
+      1.44
+    ]
+  },
+  {
+    "id": "2026-12-10-pick-seguro-7",
+    "fecha": "2026-12-10T17:15",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n⚽ Riga – Atalanta · 18:45\n\n🍀 Riga marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Riga ha marcado en 8 de sus últimos 10.\n👨‍💻 El Atalanta ha encajado en 9 de sus últimos 10.\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636467|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.4
+    ]
+  },
+  {
+    "id": "2026-12-10-lista-europa-3",
+    "fecha": "2026-12-10T17:30",
+    "texto": "🏆⚽ COPAS EUROPEAS · 10 PICKS PARA HOY 🍀 (3/3)\n🎲 De las locas: stake bajito 🤏\n\n🇬🇮 Lincoln Red Imps FC hace más de 2,5 córners\n🇦🇲 Ararat-Armenia hace más de 2,5 córners\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Adam Wharton (Crystal Palace): 1+ falta\n🇦🇹 Jon Stankovic (Sturm Graz): 1+ tiros\n🇦🇹 Luca Weinhandl (Sturm Graz): 1+ tiros\n🇦🇲 Artur Serobyan (Ararat-Armenia): 2+ tiros\n🇭🇷 Dion Beljo (Dinamo Zagreb): 2+ tiros\n🇱🇻 Riga marca\n🇳🇴 Brann marca\n🏴󠁧󠁢󠁳󠁣󠁴󠁿 Más de 1,5 goles en la 2ª parte del Heart Of Midlothian–Borac Banja Luka\n\n👉 ¡Coge los que más te gusten! ✅\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636443|Home Corners Over/Under|Over 2.5",
+      "1636216|Home Corners Over/Under|Over 2.5",
+      "1636271|Player Fouls Committed|Adam Wharton - 1",
+      "1636221|Away Player Shots|Jon Stankovic - 1",
+      "1636221|Away Player Shots|Luca Weinhandl - 1",
+      "1636216|Home Player Shots|Artur Serobyan - 2",
+      "1636323|Away Player Shots|Dion Beljo - 2",
+      "1636467|Total - Home|Over 0.5",
+      "1636391|Total - Home|Over 0.5",
+      "1636422|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.73,
+      1.57,
+      1.33,
+      1.53,
+      1.62,
+      1.44,
+      1.25,
+      1.4,
+      1.4,
+      1.73
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-10-pick-seguro-2",
+    "fecha": "2026-12-10T18:00",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n⚽ Bayer Leverkusen – Beşiktaş · 21:00\n\n🍀 Jarell Quansah: 1+ tiro @1,44\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636226|Home Player Shots|Jarell Quansah - 1"
+    ],
+    "cuotas": [
+      1.44
+    ]
+  },
+  {
+    "id": "2026-12-10-combi-partido-1636216",
+    "fecha": "2026-12-10T18:10",
+    "texto": "Os dejo la combi del Ararat-Armenia – NEC Nijmegen 🟠🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Artur Serobyan: 2+ tiros\n🍀 Ararat-Armenia marca\n🍀 Ararat-Armenia hace más de 2,5 córners\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @4,70 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636216|Home Player Shots|Artur Serobyan - 2",
+      "1636216|Total - Home|Over 0.5",
+      "1636216|Home Corners Over/Under|Over 2.5",
+      "1636216|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.44,
+      1.44,
+      1.57,
+      1.57
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Ararat-Armenia",
+      "visitante": "NEC Nijmegen",
+      "id_l": 3683,
+      "id_v": 413,
+      "logo_l": "https://media.api-sports.io/football/teams/3683.png",
+      "logo_v": "https://media.api-sports.io/football/teams/413.png",
+      "fecha": "2026-12-10T18:45",
+      "liga": "Europa League"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.7,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-10-combi-partido-1636313",
+    "fecha": "2026-12-10T18:10",
+    "texto": "Os dejo la combi del Omonia Nicosia – Celtic 🟠🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Panagiotis Andreou: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Omonia Nicosia o empate\n\n📈 Cuota @3,94 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636313|Home Player Shots|Panagiotis Andreou - 1",
+      "1636313|Goals Over/Under - Second Half|Over 1.5",
+      "1636313|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.33,
+      1.8,
+      1.67
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Omonia Nicosia",
+      "visitante": "Celtic",
+      "id_l": 3402,
+      "id_v": 247,
+      "logo_l": "https://media.api-sports.io/football/teams/3402.png",
+      "logo_v": "https://media.api-sports.io/football/teams/247.png",
+      "fecha": "2026-12-10T18:45",
+      "liga": "Europa League"
+    },
+    "solo_redes": true,
+    "cuota_total": 3.94,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-10-estrella-1636263",
+    "fecha": "2026-12-10T18:10",
+    "texto": "Hoy hay partidazo: Hapoel Beer Sheva 🆚 Juventus 🟠⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (18:45) 🔥\n\n🍀 Amankwah Forson: 1+ tiros\n🍀 Bremer: 1+ tiros\n🍀 Hapoel Beer Sheva marca\n🍀 Hapoel Beer Sheva hace más de 2,5 córners\n\n📈 Cuota @4,60 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636263|Home Player Shots|Amankwah Forson - 1",
+      "1636263|Away Player Shots|Bremer - 1",
+      "1636263|Total - Home|Over 0.5",
+      "1636263|Home Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.33,
+      1.4,
+      1.62,
+      1.62
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Hapoel Beer Sheva",
+      "visitante": "Juventus",
+      "id_l": 563,
+      "id_v": 496,
+      "logo_l": "https://media.api-sports.io/football/teams/563.png",
+      "logo_v": "https://media.api-sports.io/football/teams/496.png",
+      "fecha": "2026-12-10T18:45",
+      "liga": "Europa League"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.6,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-10-pick-seguro-8",
+    "fecha": "2026-12-10T19:00",
+    "texto": "Vamos con otro pick 🍀\n🧠 Pensada con calma, sin prisas\n\n⚽ AC Milan – Sunderland · 21:00\n\n🍀 Jules Ahoka: 1+ tiro @1,57\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636209|Away Player Shots|Jules Ahoka - 1"
+    ],
+    "cuotas": [
+      1.57
+    ]
+  },
+  {
+    "id": "2026-12-10-pick-seguro-9",
+    "fecha": "2026-12-10T20:00",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n⚽ Red Bull Salzburg – Sparta Praha · 21:00\n\n🍀 Red Bull Salzburg gana una parte @1,50\n🧠 Stake 3/10\n\n👨‍💻 El Sparta Praha solo ha ganado 1 de sus últimos 5.\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636331|To Win Either Half|Home"
+    ],
+    "cuotas": [
+      1.5
+    ]
+  },
+  {
+    "id": "2026-12-10-combi-partido-1636237",
+    "fecha": "2026-12-10T20:25",
+    "texto": "Os dejo la combi del Bournemouth – Plzen 🟠🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Amar Memic: 1+ tiros\n🍀 Plzen hace más de 2,5 córners\n🍀 Plzen marca\n\n📈 Cuota @3,64 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636237|Away Player Shots|Amar Memic - 1",
+      "1636237|Away Corners Over/Under|Over 2.5",
+      "1636237|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.44,
+      1.62,
+      1.73
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Bournemouth",
+      "visitante": "Plzen",
+      "id_l": 35,
+      "id_v": 567,
+      "logo_l": "https://media.api-sports.io/football/teams/35.png",
+      "logo_v": "https://media.api-sports.io/football/teams/567.png",
+      "fecha": "2026-12-10T21:00",
+      "liga": "Europa League"
+    },
+    "solo_redes": true,
+    "cuota_total": 3.64,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-11-ganadores-resto",
+    "fecha": "2026-12-11T09:00",
+    "texto": "🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽\n\n1. 🇩🇪 Hamburgo - Win\n2. 🇮🇹 Frosinone - Win\n3. 🇫🇷 Toulouse - Win\n4. 🇪🇸 Sevilla - Win",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1575253|Match Winner|Home",
+      "1550236|Match Winner|Away",
+      "1552847|Match Winner|Away",
+      "1570486|Match Winner|Away"
+    ],
+    "cuotas": [
+      2.25,
+      2.1,
+      1.83,
+      2.05
+    ],
+    "ganadores_img": {
+      "titulo": "PARTIDOS DE HOY",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/175.png",
+          "nombre": "Hamburgo",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/512.png",
+          "nombre": "Frosinone",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/96.png",
+          "nombre": "Toulouse",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/536.png",
+          "nombre": "Sevilla",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿QUIÉN SE APUNTA?"
+    }
+  },
+  {
+    "id": "2026-12-11-pick-seguro",
+    "fecha": "2026-12-11T10:30",
+    "texto": "Vamos con otro pick 🍀\n\n⚽ Almeria – Albacete · 20:30\n\n🍀 Albacete marca @1,44\n🧠 Stake 4/10\n\n👨‍💻 El Albacete ha marcado en 8 de sus últimos 10.\n👨‍💻 El Almeria ha encajado en 7 de sus últimos 10.\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570058|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.44
+    ]
+  },
+  {
+    "id": "2026-12-11-pick-seguro-3",
+    "fecha": "2026-12-11T12:30",
+    "texto": "Os dejo el pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bolton – Wrexham · 21:00\n\n🍀 Ben Whiteman: 1+ tiro @1,57\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1563324|Away Player Shots|Ben Whiteman - 1"
+    ],
+    "cuotas": [
+      1.57
+    ]
+  },
+  {
+    "id": "2026-12-11-pick-seguro-4",
+    "fecha": "2026-12-11T13:30",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇮🇹 Udinese – Frosinone · 20:45\n\n🍀 Frosinone gana una parte @1,57\n🧠 Stake 3/10\n\n👨‍💻 El Udinese solo ha ganado 1 de sus últimos 5.\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550236|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      1.57
+    ]
+  },
+  {
+    "id": "2026-12-11-pick-seguro-5",
+    "fecha": "2026-12-11T15:00",
+    "texto": "Vamos con otro pick 🍀\n\n🇵🇹 Academico Viseu – Arouca · 21:15\n\n🍀 Arouca marca menos de 1,5 @1,57\n🧠 Stake 3/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575563|Total - Away|Under 1.5"
+    ],
+    "cuotas": [
+      1.57
+    ]
+  },
+  {
+    "id": "2026-12-11-pick-seguro-2",
+    "fecha": "2026-12-11T18:00",
+    "texto": "Vamos con otro pick 🍀\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🇫🇷 Auxerre – Toulouse · 20:45\n\n🍀 Auxerre marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Auxerre ha marcado en 8 de sus últimos 10.\n👨‍💻 El Toulouse ha encajado en 8 de sus últimos 10.\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552847|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.4
+    ]
+  },
+  {
+    "id": "2026-12-12-picks-manana",
+    "fecha": "2026-12-11T23:00",
+    "texto": "🔥⚽ COMBILOCAS — ¡3 PICKS PARA MAÑANA! 🍀\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 West Ham hace más córners\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Blackburn gana alguna de las dos partes\n🇫🇷 Gana el Stade Brestois 29\n\n⚽ ¡Cógelos sueltos o combínalos! ✅\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1563333|Corners 1x2|Home",
+      "1563323|To Win Either Half|Home",
+      "1552848|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.28,
+      1.62,
+      1.75
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-12-ganadores-laliga",
+    "fecha": "2026-12-12T09:00",
+    "texto": "🏆 SÁBADO | LALIGA - GANADORES ⚽\n\n1. 🇪🇸 Villarreal - Win\n2. 🇪🇸 Barcelona - Win\n3. 🇪🇸 Betis - Win",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1570492|Match Winner|Home",
+      "1570489|Match Winner|Away",
+      "1570484|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.6,
+      1.14,
+      1.38
+    ],
+    "ganadores_img": {
+      "titulo": "LALIGA",
+      "liga": 140,
+      "filas": [
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/533.png",
+          "nombre": "Villarreal",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/529.png",
+          "nombre": "Barcelona",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/543.png",
+          "nombre": "Betis",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿PLENO HOY?"
+    }
+  },
+  {
+    "id": "2026-12-12-pick-seguro",
+    "fecha": "2026-12-12T10:30",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 QPR – Watford · 13:30\n\n🍀 Edo Kayembe: 1+ tiro @1,53\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1563330|Away Player Shots|Edo Kayembe - 1"
+    ],
+    "cuotas": [
+      1.53
+    ]
+  },
+  {
+    "id": "2026-12-12-ganadores-premier",
+    "fecha": "2026-12-12T10:30",
+    "texto": "🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brentford - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool - Win\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Newcastle - Win\n4. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man City - Win",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1557511|Match Winner|Away",
+      "1557514|Match Winner|Home",
+      "1557513|Match Winner|Away",
+      "1557515|Match Winner|Home"
+    ],
+    "cuotas": [
+      2.3,
+      1.8,
+      1.95,
+      1.5
+    ],
+    "ganadores_img": {
+      "titulo": "PREMIER LEAGUE",
+      "liga": 39,
+      "filas": [
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/55.png",
+          "nombre": "Brentford",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/40.png",
+          "nombre": "Liverpool",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/34.png",
+          "nombre": "Newcastle",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/50.png",
+          "nombre": "Man City",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿LA PINTAMOS DE VERDE?"
+    }
+  },
+  {
+    "id": "2026-12-12-combi-500",
+    "fecha": "2026-12-12T12:00",
+    "texto": "Vamos con la combi del día familia 🔥\n\n🇪🇸 Más de 1,5 goles en la 2ª parte del Levante–Alaves\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Blackburn gana alguna de las dos partes\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 West Ham hace más córners\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Fulham o empate\n🇵🇹 Estoril hace más de 4,5 córners\n🇮🇹 Lecce hace más córners\n🇪🇸 Oviedo marca 2 o más\n🇪🇸 Malaga marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea o empate\n🇫🇷 Gana el Stade Brestois 29\n🇫🇷 Nice gana alguna de las dos partes\n🇳🇱 PEC Zwolle hace más de 4,5 córners\n\n📈 Cuota @817,15\n\n🔔 Activad las notificaciones 👀\n\nℹ️ No hace falta coger todos los picks: es info de los que hemos analizado entre todos los partidos. Quédate con los que más te gusten 👌",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570488|Goals Over/Under - Second Half|Over 1.5",
+      "1563323|To Win Either Half|Home",
+      "1563333|Corners 1x2|Home",
+      "1557511|Double Chance|Home/Draw",
+      "1575566|Home Corners Over/Under|Over 4.5",
+      "1550233|Corners 1x2|Home",
+      "1570067|Total - Home|Over 1.5",
+      "1570489|Total - Home|Over 0.5",
+      "1557515|Double Chance|Draw/Away",
+      "1552848|Match Winner|Home",
+      "1552851|To Win Either Half|Home",
+      "1552260|Home Corners Over/Under|Over 4.5"
+    ],
+    "cuotas": [
+      2.1,
+      1.62,
+      1.28,
+      1.57,
+      1.91,
+      1.73,
+      1.83,
+      1.62,
+      2.5,
+      1.75,
+      1.67,
+      1.67
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-12-ganadores-resto",
+    "fecha": "2026-12-12T12:00",
+    "texto": "🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽\n\n1. 🇩🇪 Dortmund - Win\n2. 🇩🇪 Stuttgart - Win\n3. 🇫🇷 PSG - Win\n4. 🇮🇹 Como - Win",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1575250|Match Winner|Home",
+      "1575251|Match Winner|Home",
+      "1552852|Match Winner|Home",
+      "1550229|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.48,
+      1.33,
+      1.44,
+      1.55
+    ],
+    "ganadores_img": {
+      "titulo": "PARTIDOS DE HOY",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/165.png",
+          "nombre": "Dortmund",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/172.png",
+          "nombre": "Stuttgart",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/85.png",
+          "nombre": "PSG",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/895.png",
+          "nombre": "Como",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿CUÁNTOS ACERTAMOS HOY?"
+    }
+  },
+  {
+    "id": "2026-12-12-pick-seguro-3",
+    "fecha": "2026-12-12T12:30",
+    "texto": "Este lo tenemos claro 🔥\n\n🇫🇷 Paris Saint Germain – Paris FC · 17:15\n\n🍀 Pierre Lees-Melou: 1+ tiro @1,44\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552852|Away Player Shots|Pierre Lees-Melou - 1"
+    ],
+    "cuotas": [
+      1.44
+    ]
+  },
+  {
+    "id": "2026-12-12-pick-seguro-4",
+    "fecha": "2026-12-12T13:30",
+    "texto": "Vamos con el pick de hoy familia 🔥\n\n⚽ Oviedo – Real Sociedad II · 18:30\n\n🍀 Gol en la 1.ª parte de Oviedo–Real Sociedad II @1,36\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570067|Goals Over/Under First Half|Over 0.5"
+    ],
+    "cuotas": [
+      1.36
+    ]
+  },
+  {
+    "id": "2026-12-12-combi-tres",
+    "fecha": "2026-12-12T13:30",
+    "texto": "Vamos con la combi del sábado familia 🔥\n\n🇪🇸 Malaga marca\n🇫🇷 Stade Brestois 29 marca 2 o más\n\n📈 Cuota @2,92",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570489|Total - Home|Over 0.5",
+      "1552848|Total - Home|Over 1.5"
+    ],
+    "cuotas": [
+      1.62,
+      1.8
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-12-combi-partido-1575256",
+    "fecha": "2026-12-12T14:55",
+    "texto": "Os dejo la combi del SC Paderborn 07 – SV Elversberg 🇩🇪🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Santiago Castaneda: 1+ tiros\n🍀 SC Paderborn 07 marca 2 o más\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 SC Paderborn 07 o empate\n\n📈 Cuota @4,83 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575256|Home Player Shots|Santiago Castaneda - 1",
+      "1575256|Total - Home|Over 1.5",
+      "1575256|Goals Over/Under - Second Half|Over 1.5",
+      "1575256|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.53,
+      1.8,
+      1.73,
+      1.4
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "SC Paderborn 07",
+      "visitante": "SV Elversberg",
+      "id_l": 185,
+      "id_v": 1660,
+      "logo_l": "https://media.api-sports.io/football/teams/185.png",
+      "logo_v": "https://media.api-sports.io/football/teams/1660.png",
+      "fecha": "2026-12-12T15:30",
+      "liga": "Bundesliga"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.83,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-12-combi-partido-1575250",
+    "fecha": "2026-12-12T14:55",
+    "texto": "Os dejo la combi del Borussia Dortmund – FC Augsburg 🇩🇪🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Felix Nmecha: 2+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Borussia Dortmund marca 2 o más\n🍀 FC Augsburg hace más de 2,5 córners\n\n📈 Cuota @4,72 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575250|Home Player Shots|Felix Nmecha - 2",
+      "1575250|Goals Over/Under - Second Half|Over 1.5",
+      "1575250|Total - Home|Over 1.5",
+      "1575250|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.57,
+      1.36,
+      1.62
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Borussia Dortmund",
+      "visitante": "FC Augsburg",
+      "id_l": 165,
+      "id_v": 170,
+      "logo_l": "https://media.api-sports.io/football/teams/165.png",
+      "logo_v": "https://media.api-sports.io/football/teams/170.png",
+      "fecha": "2026-12-12T15:30",
+      "liga": "Bundesliga"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.72,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-12-pick-seguro-5",
+    "fecha": "2026-12-12T15:00",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n⚽ Cadiz – Sabadell · 16:15\n\n🍀 Más de 8,5 córners en Cadiz–Sabadell @1,78\n🧠 Stake 3/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570059|Corners Over Under|Over 8.5"
+    ],
+    "cuotas": [
+      1.78
+    ]
+  },
+  {
+    "id": "2026-12-12-estrella-1570489",
+    "fecha": "2026-12-12T15:30",
+    "texto": "Hoy hay partidazo: Malaga 🆚 Barcelona 🇪🇸⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (18:30) 🔥\n\n🍀 Malaga marca\n🍀 Malaga hace más de 2,5 córners\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Malaga hace 8+ tiros\n\n📈 Cuota @5,66 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570489|Total - Home|Over 0.5",
+      "1570489|Home Corners Over/Under|Over 2.5",
+      "1570489|Goals Over/Under - Second Half|Over 1.5",
+      "1570489|Shots. Home Total|Over 7.5"
+    ],
+    "cuotas": [
+      1.62,
+      1.67,
+      1.44,
+      1.37
+    ],
+    "tarjeta": {
+      "local": "Malaga",
+      "visitante": "Barcelona",
+      "id_l": 535,
+      "id_v": 529,
+      "logo_l": "https://media.api-sports.io/football/teams/535.png",
+      "logo_v": "https://media.api-sports.io/football/teams/529.png",
+      "fecha": "2026-12-12T18:30",
+      "liga": "LaLiga"
+    },
+    "solo_redes": true,
+    "cuota_total": 5.66,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-12-pick-seguro-6",
+    "fecha": "2026-12-12T16:30",
+    "texto": "Este lo tenemos claro 🔥\n\n⚽ Malaga – Barcelona · 18:30\n\n🍀 Malaga saca 3 o más córners @1,67\n🧠 Stake 3/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570489|Home Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.67
+    ]
+  },
+  {
+    "id": "2026-12-12-estrella-1552852",
+    "fecha": "2026-12-12T16:40",
+    "texto": "Hoy hay partidazo: Paris Saint Germain 🆚 Paris FC 🇫🇷⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (17:15) 🔥\n\n🍀 Luca Koleosho: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Paris FC hace más de 2,5 córners\n🍀 Paris FC marca\n\n📈 Cuota @5,18 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552852|Away Player Shots|Luca Koleosho - 1",
+      "1552852|Goals Over/Under - Second Half|Over 1.5",
+      "1552852|Away Corners Over/Under|Over 2.5",
+      "1552852|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.33,
+      1.62,
+      1.73,
+      1.44
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Paris Saint Germain",
+      "visitante": "Paris FC",
+      "id_l": 85,
+      "id_v": 114,
+      "logo_l": "https://media.api-sports.io/football/teams/85.png",
+      "logo_v": "https://media.api-sports.io/football/teams/114.png",
+      "fecha": "2026-12-12T17:15",
+      "liga": "Ligue 1"
+    },
+    "solo_redes": true,
+    "cuota_total": 5.18,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-12-pick-seguro-7",
+    "fecha": "2026-12-12T17:15",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇫🇷 Nice – Lens · 20:45\n\n🍀 Más de 2,5 goles en Nice–Lens @1,67\n🧠 Stake 3/10\n\n👨‍💻 Más de 2,5 goles en 7 de los últimos 10 partidos del Nice.\n👨‍💻 Y en 7 de los últimos 10 del Lens.\n👨‍💻 Los partidos del Nice llevan 3,6 goles de media (últimos 8).\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552851|Goals Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.67
+    ]
+  },
+  {
+    "id": "2026-12-12-combi-partido-1575249",
+    "fecha": "2026-12-12T17:55",
+    "texto": "Os dejo la combi del Borussia Mönchengladbach – Eintracht Frankfurt 🇩🇪🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Fares Chaibi: 2+ tiros\n🍀 Joseph Scally: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Eintracht Frankfurt o empate\n🍀 Eintracht Frankfurt marca 2 o más\n\n📈 Cuota @5,50 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575249|Away Player Shots|Fares Chaibi - 2",
+      "1575249|Home Player Shots|Joseph Scally - 1",
+      "1575249|Goals Over/Under - Second Half|Over 1.5",
+      "1575249|Double Chance|Draw/Away",
+      "1575249|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.4,
+      1.62,
+      1.4,
+      1.67
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Borussia Mönchengladbach",
+      "visitante": "Eintracht Frankfurt",
+      "id_l": 163,
+      "id_v": 169,
+      "logo_l": "https://media.api-sports.io/football/teams/163.png",
+      "logo_v": "https://media.api-sports.io/football/teams/169.png",
+      "fecha": "2026-12-12T18:30",
+      "liga": "Bundesliga"
+    },
+    "solo_redes": true,
+    "cuota_total": 5.5,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-12-pick-seguro-2",
+    "fecha": "2026-12-12T18:00",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n🧠 Pensada con calma, sin prisas\n\n🇫🇷 Stade Brestois 29 – Estac Troyes · 20:45\n\n🍀 Estac Troyes saca 4 o más córners @1,67\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552848|Away Corners Over/Under|Over 3.5"
+    ],
+    "cuotas": [
+      1.67
+    ]
+  },
+  {
+    "id": "2026-12-12-pick-seguro-8",
+    "fecha": "2026-12-12T19:00",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇳🇱 PEC Zwolle – Excelsior · 21:00\n\n🍀 Excelsior marca menos de 1,5 @1,57\n🧠 Stake 3/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552260|Total - Away|Under 1.5"
+    ],
+    "cuotas": [
+      1.57
+    ]
+  },
+  {
+    "id": "2026-12-12-pick-seguro-9",
+    "fecha": "2026-12-12T20:00",
+    "texto": "Os dejo el pick, familia 👇\n\n⚽ Real Betis – Racing Santander · 21:00\n\n🍀 Racing Santander marca @1,36\n🧠 Stake 3/10\n\n👨‍💻 El Racing Santander ha marcado en 8 de sus últimos 10.\n👨‍💻 El Real Betis ha encajado en 7 de sus últimos 10.\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570484|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.36
+    ]
+  },
+  {
+    "id": "2026-12-13-ganadores-laliga",
+    "fecha": "2026-12-13T09:00",
+    "texto": "🏆 DOMINGO | LALIGA - GANADORES ⚽\n\n1. 🇪🇸 Atlético - Win\n2. 🇪🇸 Athletic Club - Win\n3. 🇪🇸 Real Sociedad - Win\n4. 🇪🇸 Real Madrid - Win\n\n🍀 ¿TODO VERDE HOY? 👀💚",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1570483|Match Winner|Home",
+      "1570485|Match Winner|Away",
+      "1570491|Match Winner|Home",
+      "1570490|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.3,
+      2.2,
+      1.57,
+      1.12
+    ],
+    "ganadores_img": {
+      "titulo": "LALIGA",
+      "liga": 140,
+      "filas": [
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/530.png",
+          "nombre": "Atlético",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/531.png",
+          "nombre": "Athletic Club",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/548.png",
+          "nombre": "Real Sociedad",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/541.png",
+          "nombre": "Real Madrid",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿TODO VERDE HOY?"
+    }
+  },
+  {
+    "id": "2026-12-13-pick-seguro",
+    "fecha": "2026-12-13T10:30",
+    "texto": "Vamos con el pick de hoy familia 🔥\n📈 De las que hemos estudiado bien\n\n⚽ Mallorca – Burgos · 18:30\n\n🍀 Javi Llabres: 1+ tiro @1,40\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570066|Away Player Shots|Javi Llabres - 1"
+    ],
+    "cuotas": [
+      1.4
+    ]
+  },
+  {
+    "id": "2026-12-13-ganadores-premier",
+    "fecha": "2026-12-13T10:30",
+    "texto": "🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n\n1. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal - Win\n2. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Brighton - Win\n3. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Nottingham Forest - Win\n4. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Aston Villa - Win\n5. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man United - Win",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1557507|Match Winner|Home",
+      "1557508|Match Winner|Home",
+      "1557516|Match Winner|Away",
+      "1557509|Match Winner|Away",
+      "1557510|Match Winner|Away"
+    ],
+    "cuotas": [
+      1.6,
+      1.57,
+      2.3,
+      1.9,
+      2.0
+    ],
+    "ganadores_img": {
+      "titulo": "PREMIER LEAGUE",
+      "liga": 39,
+      "filas": [
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/42.png",
+          "nombre": "Arsenal",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/51.png",
+          "nombre": "Brighton",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/65.png",
+          "nombre": "Nottingham Forest",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/66.png",
+          "nombre": "Aston Villa",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/33.png",
+          "nombre": "Man United",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿QUIÉN SE APUNTA?"
+    }
+  },
+  {
+    "id": "2026-12-13-ganadores-resto",
+    "fecha": "2026-12-13T11:30",
+    "texto": "🏆 DOMINGO | PARTIDOS DE HOY - GANADORES ⚽\n\n1. 🇮🇹 Roma - Win\n2. 🇮🇹 Inter - Win\n3. 🇫🇷 Lille - Win\n4. 🇫🇷 Rennes - Win\n5. 🇩🇪 Bayern - Win\n6. 🇮🇹 Fiorentina - Win\n7. 🇩🇪 Leverkusen - Win\n8. 🇫🇷 Lyon - Win\n9. 🇮🇹 Napoli - Win",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_redes": true,
+    "forzar": true,
+    "sel": [
+      "1550232|Match Winner|Away",
+      "1550230|Match Winner|Home",
+      "1552850|Match Winner|Away",
+      "1552853|Match Winner|Home",
+      "1575248|Match Winner|Away",
+      "1550235|Match Winner|Away",
+      "1575255|Match Winner|Away",
+      "1552854|Match Winner|Home",
+      "1550234|Match Winner|Home"
+    ],
+    "cuotas": [
+      2.1,
+      1.22,
+      2.3,
+      2.25,
+      1.48,
+      1.67,
+      1.85,
+      2.05,
+      2.25
+    ],
+    "ganadores_img": {
+      "titulo": "PARTIDOS DE HOY",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/497.png",
+          "nombre": "Roma",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/505.png",
+          "nombre": "Inter",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/79.png",
+          "nombre": "Lille",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/94.png",
+          "nombre": "Rennes",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/157.png",
+          "nombre": "Bayern",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/502.png",
+          "nombre": "Fiorentina",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/168.png",
+          "nombre": "Leverkusen",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/80.png",
+          "nombre": "Lyon",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/492.png",
+          "nombre": "Napoli",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": "¿NOS LA JUGAMOS?"
+    }
+  },
+  {
+    "id": "2026-12-13-estrella-1550232",
+    "fecha": "2026-12-13T11:55",
+    "texto": "Hoy hay partidazo: Lazio 🆚 AS Roma 🇮🇹⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (12:30) 🔥\n\n🍀 Nahuel Molina: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Lazio o empate\n\n📈 Cuota @5,68 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550232|Away Player Shots|Nahuel Molina - 1",
+      "1550232|Goals Over/Under - Second Half|Over 1.5",
+      "1550232|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.62,
+      1.8,
+      1.7
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Lazio",
+      "visitante": "AS Roma",
+      "id_l": 487,
+      "id_v": 497,
+      "logo_l": "https://media.api-sports.io/football/teams/487.png",
+      "logo_v": "https://media.api-sports.io/football/teams/497.png",
+      "fecha": "2026-12-13T12:30",
+      "liga": "Serie A"
+    },
+    "solo_redes": true,
+    "cuota_total": 5.68,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-13-pick-seguro-3",
+    "fecha": "2026-12-13T12:30",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n📈 De las que hemos estudiado bien\n\n🇩🇪 1899 Hoffenheim – Bayern München · 17:30\n\n🍀 Dayot Upamecano: 1+ tiro @1,67\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575248|Away Player Shots|Dayot Upamecano - 1"
+    ],
+    "cuotas": [
+      1.67
+    ]
+  },
+  {
+    "id": "2026-12-13-pick-seguro-4",
+    "fecha": "2026-12-13T13:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n📈 De las que hemos estudiado bien\n\n🇫🇷 Rennes – Monaco · 17:15\n\n🍀 Monaco o empate @1,62\n🧠 Stake 4/10\n\n👨‍💻 El Monaco no ha perdido en 8 de sus últimos 10.\n👨‍💻 El Rennes solo ha ganado 1 de sus últimos 5.\n👨‍💻 El Monaco ha ganado 3 de sus últimos 5 partidos.\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552853|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.62
+    ]
+  },
+  {
+    "id": "2026-12-13-combi-tres",
+    "fecha": "2026-12-13T13:30",
+    "texto": "Vamos con la combi del domingo familia 🔥\n🧠 Pensada con calma, sin prisas\n\n🇮🇹 Parma marca\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Más de 1,5 goles en la 2ª parte del Crystal Palace–Manchester United\n\n📈 Cuota @2,70",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550235|Total - Home|Over 0.5",
+      "1557510|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.5,
+      1.8
+    ],
+    "solo_redes": true
+  },
+  {
+    "id": "2026-12-13-pick-seguro-5",
+    "fecha": "2026-12-13T15:00",
+    "texto": "Este lo tenemos claro 🔥\n📈 De las que hemos estudiado bien\n\n⚽ Valladolid – Tenerife · 21:00\n\n🍀 Tenerife marca @1,44\n🧠 Stake 4/10\n\n👨‍💻 El Tenerife ha marcado en 8 de sus últimos 10.\n👨‍💻 El Valladolid ha encajado en 8 de sus últimos 10.\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570068|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.44
+    ]
+  },
+  {
+    "id": "2026-12-13-estrella-1570485",
+    "fecha": "2026-12-13T15:40",
+    "texto": "Hoy hay partidazo: Deportivo La Coruna 🆚 Athletic Club 🇪🇸⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (16:15) 🔥\n\n🍀 Alex Berenguer: 2+ tiros\n🍀 Deportivo La Coruna marca\n🍀 Deportivo La Coruna o empate\n\n📈 Cuota @3,33 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1570485|Away Player Shots|Alex Berenguer - 2",
+      "1570485|Total - Home|Over 0.5",
+      "1570485|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.57,
+      1.36,
+      1.67
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Deportivo La Coruna",
+      "visitante": "Athletic Club",
+      "id_l": 544,
+      "id_v": 531,
+      "logo_l": "https://media.api-sports.io/football/teams/544.png",
+      "logo_v": "https://media.api-sports.io/football/teams/531.png",
+      "fecha": "2026-12-13T16:15",
+      "liga": "LaLiga"
+    },
+    "solo_redes": true,
+    "cuota_total": 3.33,
+    "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-13-pick-seguro-6",
+    "fecha": "2026-12-13T16:30",
+    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n🇵🇹 FC Porto – Estrela · 21:30\n\n🍀 Menos de 1,5 goles en la 1.ª parte de FC Porto–Estrela @1,67\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del FC Porto llevan 2,8 goles de media (últimos 8).\n👨‍💻 Los partidos del Estrela llevan 2,2 goles de media (últimos 8).\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575567|Goals Over/Under First Half|Under 1.5"
+    ],
+    "cuotas": [
+      1.67
+    ]
+  },
+  {
+    "id": "2026-12-13-pick-seguro-7",
+    "fecha": "2026-12-13T17:15",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n📈 De las que hemos estudiado bien\n\n🇮🇹 Napoli – AC Milan · 20:45\n\n🍀 AC Milan o empate @1,62\n🧠 Stake 3/10\n\n👨‍💻 El AC Milan no ha perdido en 7 de sus últimos 10.\n👨‍💻 El AC Milan ha ganado 5 de sus últimos 5 partidos.\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550234|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.62
+    ]
+  },
+  {
+    "id": "2026-12-13-pick-seguro-2",
+    "fecha": "2026-12-13T18:00",
+    "texto": "Os dejo el pick, familia 👇\n\n🇳🇱 Ajax – Cambuur · 20:00\n\n🍀 Cambuur saca 3 o más córners @1,67\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552252|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.67
+    ]
   }
 ]

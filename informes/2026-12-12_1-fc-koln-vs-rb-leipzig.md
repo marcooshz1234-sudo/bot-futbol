@@ -1,7 +1,7 @@
 # 1. FC Köln – RB Leipzig
 **Bundesliga** · Regular Season - 13 · 12/12/2026 15:30 (hora España) · RheinEnergieStadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:36_
@@ -64,53 +64,53 @@ _Actualizadas: 08/12 01:36_
 ## Estadísticas de equipo
 | | 1. FC Köln (total) | 1. FC Köln en casa | RB Leipzig (total) | RB Leipzig fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 7 | 20 | 11 |
-| Forma (últimos 5) | DDVED | VDVEV | DVEVV | VEVVV |
-| Balance | 5V 4E 6D | 4V 2E 1D | 12V 1E 7D | 5V 1E 5D |
-| Goles a favor / partido | 1,67 | 2,43 | 2,80 | 2,36 |
-| Goles en contra / partido | 1,53 | 0,86 | 1,80 | 2,45 |
-| Goles a favor 1ª parte | 0,53 | 0,86 | 1,00 | 0,64 |
-| Goles a favor 2ª parte | 1,13 | 1,57 | 1,80 | 1,73 |
-| Goles en contra 1ª parte | 0,67 | 0,43 | 0,80 | 1,18 |
-| Goles en contra 2ª parte | 0,87 | 0,43 | 1,00 | 1,27 |
+| Partidos analizados | 15 | 7 | 21 | 12 |
+| Forma (últimos 5) | DDVED | VDVEV | EDVEV | EVEVV |
+| Balance | 5V 4E 6D | 4V 2E 1D | 12V 2E 7D | 5V 2E 5D |
+| Goles a favor / partido | 1,67 | 2,43 | 2,71 | 2,25 |
+| Goles en contra / partido | 1,53 | 0,86 | 1,76 | 2,33 |
+| Goles a favor 1ª parte | 0,53 | 0,86 | 0,95 | 0,58 |
+| Goles a favor 2ª parte | 1,13 | 1,57 | 1,76 | 1,67 |
+| Goles en contra 1ª parte | 0,67 | 0,43 | 0,81 | 1,17 |
+| Goles en contra 2ª parte | 0,87 | 0,43 | 0,95 | 1,17 |
 | Más de 1,5 goles | 87% | 86% | 95% | 100% |
-| Más de 2,5 goles | 60% | 71% | 85% | 82% |
-| Más de 3,5 goles | 33% | 43% | 75% | 73% |
-| Ambos marcan | 67% | 57% | 60% | 73% |
-| Portería a cero | 20% | 43% | 35% | 18% |
-| Se queda sin marcar | 20% | 14% | 5% | 9% |
-| xG a favor | 1,72 | 1,90 | 2,19 | 2,16 |
-| xG en contra | 1,56 | 1,41 | 1,71 | 1,99 |
-| Tiros / partido | 14,1 | 15,9 | 17,6 | 17,4 |
+| Más de 2,5 goles | 60% | 71% | 81% | 75% |
+| Más de 3,5 goles | 33% | 43% | 71% | 67% |
+| Ambos marcan | 67% | 57% | 62% | 75% |
+| Portería a cero | 20% | 43% | 33% | 17% |
+| Se queda sin marcar | 20% | 14% | 5% | 8% |
+| xG a favor | 1,72 | 1,90 | 2,20 | 2,18 |
+| xG en contra | 1,56 | 1,41 | 1,68 | 1,92 |
+| Tiros / partido | 14,1 | 15,9 | 18,0 | 18,2 |
 | Tiros a puerta / partido | 4,9 | 6,3 | 6,7 | 6,2 |
-| Tiros recibidos | 14,7 | 15,6 | 13,6 | 14,5 |
-| Tiros a puerta recibidos | 5,1 | 5,0 | 5,6 | 6,0 |
+| Tiros recibidos | 14,7 | 15,6 | 13,3 | 14,0 |
+| Tiros a puerta recibidos | 5,1 | 5,0 | 5,6 | 5,9 |
 | Posesión media % | 50 | 48 | 54 | 54 |
-| Córners a favor | 4,9 | 5,1 | 5,8 | 6,3 |
-| Córners en contra | 5,7 | 6,1 | 5,5 | 5,4 |
-| Córners a favor 1ª parte | 2,6 | 2,6 | 2,5 | 2,8 |
-| Córners a favor 2ª parte | 2,3 | 2,6 | 3,2 | 3,3 |
-| Córners totales del partido | 10,7 | 11,3 | 11,4 | 11,6 |
+| Córners a favor | 4,9 | 5,1 | 5,8 | 6,2 |
+| Córners en contra | 5,7 | 6,1 | 5,4 | 5,1 |
+| Córners a favor 1ª parte | 2,6 | 2,6 | 2,6 | 2,9 |
+| Córners a favor 2ª parte | 2,3 | 2,6 | 3,1 | 3,1 |
+| Córners totales del partido | 10,7 | 11,3 | 11,2 | 11,2 |
 | Córners totales 1ª parte | 5,4 | 5,4 | 4,8 | 4,6 |
-| Córners totales 2ª parte | 5,3 | 5,9 | 6,5 | 6,7 |
-| Más de 8,5 córners | 67% | 71% | 75% | 73% |
-| Más de 9,5 córners | 60% | 71% | 65% | 64% |
-| Más de 10,5 córners | 47% | 71% | 55% | 55% |
-| Faltas cometidas | 9,3 | 9,0 | 11,1 | 10,6 |
-| Faltas recibidas | 10,9 | 13,3 | 12,4 | 12,4 |
-| Amarillas propias | 2,0 | 1,9 | 1,4 | 1,5 |
-| Amarillas del rival | 2,2 | 2,6 | 1,9 | 1,7 |
-| Rojas / partido | 0,00 | 0,00 | 0,10 | 0,18 |
+| Córners totales 2ª parte | 5,3 | 5,9 | 6,3 | 6,4 |
+| Más de 8,5 córners | 67% | 71% | 71% | 67% |
+| Más de 9,5 córners | 60% | 71% | 62% | 58% |
+| Más de 10,5 córners | 47% | 71% | 52% | 50% |
+| Faltas cometidas | 9,3 | 9,0 | 11,3 | 11,1 |
+| Faltas recibidas | 10,9 | 13,3 | 12,6 | 12,8 |
+| Amarillas propias | 2,0 | 1,9 | 1,5 | 1,7 |
+| Amarillas del rival | 2,2 | 2,6 | 1,9 | 1,8 |
+| Rojas / partido | 0,00 | 0,00 | 0,10 | 0,17 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles 1. FC Köln | Recibe 1. FC Köln | Tarjetas 1. FC Köln | Goles RB Leipzig | Recibe RB Leipzig | Tarjetas RB Leipzig |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 4 | 1 | 7 | 7 | 4 |
 | 16-30' | 3 | 2 | 0 | 4 | 2 | 5 |
-| 31-45' | 2 | 4 | 6 | 9 | 7 | 4 |
+| 31-45' | 2 | 4 | 6 | 9 | 8 | 4 |
 | 46-60' | 4 | 2 | 8 | 8 | 8 | 4 |
-| 61-75' | 5 | 6 | 4 | 9 | 3 | 7 |
-| 76-90' | 8 | 5 | 12 | 19 | 9 | 9 |
+| 61-75' | 5 | 6 | 4 | 10 | 3 | 8 |
+| 76-90' | 8 | 5 | 12 | 19 | 9 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -162,33 +162,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de RB Leipzig
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | Champions League | Manchester United 1-1 RB Leipzig | fuera | 5-2 | 28 (7) - 8 (5) | 3-2 |
 | 2026-12-05 | Bundesliga | RB Leipzig 1-3 FSV Mainz 05 | casa | 6-6 | 18 (6) - 17 (7) | 0-2 |
 | 2026-12-02 | DFB-Pokal | Bayer Leverkusen 4-5 RB Leipzig | fuera | 10-11 | 18 (7) - 21 (4) | 1-5 |
 | 2026-11-29 | Bundesliga | SC Freiburg 2-2 RB Leipzig | fuera | 4-4 | 16 (6) - 13 (3) | 3-0 |
 | 2026-11-24 | Champions League | RB Leipzig 3-1 Lens | casa | 8-4 | 15 (6) - 11 (3) | 1-4 |
 | 2026-11-21 | Bundesliga | Union Berlin 1-5 RB Leipzig | fuera | 8-4 | 32 (10) - 13 (8) | 2-2 |
-| 2026-11-07 | Bundesliga | RB Leipzig 5-2 FC Augsburg | casa | 2-2 | 17 (7) - 13 (8) | 1-2 |
 
 ## Jugadores de RB Leipzig
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| W. Orbán | D | 20 | 1807 | 2 | 1 | 23 | 1,1 | 4 | 0,2 | 14 | 14 | 0,7 | 1 | 0 |
-| D. Raum | D | 18 | 1601 | 2 | 4 | 7 | 0,4 | 6 | 0,3 | 17 | 5 | 0,3 | 2 | 0 |
-| A. Nusa | M | 20 | 1482 | 9 | 9 | 46 | 2,3 | 25 | 1,2 | 7 | 29 | 1,4 | 3 | 0 |
-| M. Vandevoordt | G | 16 | 1434 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 0 | 0 |
-| N. El Aynaoui | M | 18 | 1350 | 0 | 1 | 14 | 0,8 | 2 | 0,1 | 16 | 17 | 0,9 | 5 | 0 |
-| E. Banzuzi | M | 18 | 1320 | 4 | 3 | 24 | 1,3 | 9 | 0,5 | 33 | 23 | 1,3 | 3 | 0 |
-| C. Lukeba | D | 15 | 1280 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 6 | 4 | 0,3 | 1 | 0 |
-| B. Gruda | F | 18 | 1201 | 3 | 7 | 27 | 1,5 | 11 | 0,6 | 23 | 27 | 1,5 | 3 | 1 |
-| R. Baku | D | 17 | 1163 | 5 | 0 | 22 | 1,3 | 12 | 0,7 | 14 | 16 | 0,9 | 1 | 0 |
-| Rômulo | F | 16 | 1022 | 6 | 0 | 26 | 1,6 | 15 | 0,9 | 13 | 12 | 0,8 | 0 | 0 |
-| T. Gomis | M | 20 | 989 | 4 | 5 | 38 | 1,9 | 13 | 0,7 | 5 | 19 | 0,9 | 0 | 0 |
-| C. Nkunku | M | 16 | 941 | 7 | 5 | 21 | 1,3 | 14 | 0,9 | 18 | 19 | 1,2 | 1 | 0 |
+| W. Orbán | D | 21 | 1897 | 2 | 1 | 24 | 1,1 | 4 | 0,2 | 15 | 14 | 0,7 | 1 | 0 |
+| D. Raum | D | 19 | 1691 | 2 | 4 | 7 | 0,4 | 6 | 0,3 | 19 | 5 | 0,3 | 3 | 0 |
+| A. Nusa | M | 21 | 1572 | 9 | 9 | 52 | 2,5 | 26 | 1,2 | 7 | 33 | 1,6 | 3 | 0 |
+| M. Vandevoordt | G | 17 | 1524 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 0 | 0 |
+| N. El Aynaoui | M | 19 | 1440 | 0 | 1 | 14 | 0,7 | 2 | 0,1 | 17 | 19 | 1,0 | 5 | 0 |
+| E. Banzuzi | M | 19 | 1401 | 4 | 3 | 27 | 1,4 | 10 | 0,5 | 38 | 27 | 1,4 | 4 | 0 |
+| C. Lukeba | D | 16 | 1370 | 0 | 0 | 4 | 0,2 | 0 | 0,0 | 6 | 4 | 0,2 | 1 | 0 |
+| B. Gruda | M | 19 | 1291 | 3 | 8 | 32 | 1,7 | 12 | 0,6 | 23 | 31 | 1,6 | 3 | 1 |
+| R. Baku | D | 18 | 1250 | 6 | 0 | 25 | 1,4 | 13 | 0,7 | 14 | 17 | 0,9 | 1 | 0 |
+| Rômulo | F | 17 | 1089 | 6 | 0 | 28 | 1,6 | 15 | 0,9 | 16 | 13 | 0,8 | 0 | 0 |
+| T. Gomis | F | 21 | 1012 | 4 | 5 | 39 | 1,9 | 14 | 0,7 | 5 | 20 | 1,0 | 0 | 0 |
+| C. Nkunku | F | 17 | 950 | 7 | 5 | 22 | 1,3 | 15 | 0,9 | 18 | 19 | 1,1 | 1 | 0 |
 | N. Seiwald | M | 17 | 737 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 14 | 1 | 0,1 | 1 | 1 |
-| R. Reitz | M | 15 | 660 | 4 | 1 | 9 | 0,6 | 5 | 0,3 | 8 | 18 | 1,2 | 2 | 0 |
-| B. Henrichs | D | 15 | 610 | 1 | 1 | 8 | 0,5 | 2 | 0,1 | 9 | 8 | 0,5 | 1 | 0 |
+| R. Reitz | M | 16 | 669 | 4 | 1 | 9 | 0,6 | 5 | 0,3 | 8 | 18 | 1,1 | 2 | 0 |
+| B. Henrichs | D | 16 | 613 | 1 | 1 | 8 | 0,5 | 2 | 0,1 | 9 | 8 | 0,5 | 1 | 0 |
 | M. Estève | D | 9 | 528 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
-| C. Baumgartner | M | 11 | 421 | 5 | 1 | 18 | 1,6 | 7 | 0,6 | 8 | 5 | 0,5 | 3 | 0 |
+| C. Baumgartner | M | 12 | 502 | 5 | 1 | 22 | 1,8 | 8 | 0,7 | 12 | 5 | 0,4 | 4 | 0 |
 | A. MaksimoviÄ | M | 10 | 403 | 2 | 2 | 4 | 0,4 | 3 | 0,3 | 2 | 3 | 0,3 | 0 | 0 |
 | Ø. Nyland | G | 4 | 390 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,5 | 1 | 0 |
 | Max Finkgräfe | D | 6 | 261 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 4 | 6 | 1,0 | 0 | 0 |

@@ -1,5 +1,38 @@
 # Lecciones del bot
 
+## 2026-12-08
+
+```
+🧠 LECCIONES DEL 08/12
+Picks del bot: 6 ✅ · 1 ❌
+
+❌ Lo que falló en lo publicado:
+• AS Roma marca 2 o más → 0 de 2 goles
+• Anthony Gordon comete 2+ faltas → 1 de 2 faltas
+• Anthony Gordon: 3+ tiros → 1 de 3 tiros
+• Bruno Fernandes: 3+ tiros → 1 de 3 tiros
+• Club Brugge KV gana alguna de las dos partes → Marcador: 2–1
+• Club Brugge KV marca 2 o más → 1 de 2 goles
+• Club Brugge KV o empate → Marcador: 2–1
+• Emmanuel Ayaosi: 1+ tiros → 0 de 1 tiro
+• Emmanuel Ayaosi: 2+ tiros → 0 de 2 tiros
+• Erling Haaland: 3+ tiros → 2 de 3 tiros
+• Freddie Potts comete 1+ faltas → 0 de 1 falta
+• Galatasaray gana alguna de las dos partes → Marcador: 3–3
+• Gana el AS Roma → Marcador: 0–0
+• Gana el Bayern München → Marcador: 3–5
+• Gana el Galatasaray → Marcador: 3–3
+
+❌ Fallos de los picks del bot y por qué:
+• QPR ve más de 1,5 tarjetas — no llegó a la línea (0-1)
+
+📐 Modelo: 481/778 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 69% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo liga Champions: 28/52 (-4 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-07
 
 ```

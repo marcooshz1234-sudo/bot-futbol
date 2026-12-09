@@ -1,7 +1,7 @@
 # Coventry – Aston Villa
 **Premier League** · Regular Season - 15 · 13/12/2026 17:30 (hora España) · Coventry Building Society Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:37_
@@ -50,40 +50,40 @@ _Actualizadas: 08/12 01:37_
 ## Estadísticas de equipo
 | | Coventry (total) | Coventry en casa | Aston Villa (total) | Aston Villa fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 8 | 21 | 11 |
-| Forma (últimos 5) | DVDVD | VVVDV | EVEDE | EDEDD |
-| Balance | 6V 0E 10D | 4V 0E 4D | 8V 7E 6D | 4V 3E 4D |
-| Goles a favor / partido | 1,31 | 1,62 | 1,71 | 1,45 |
-| Goles en contra / partido | 2,00 | 1,75 | 1,62 | 2,00 |
-| Goles a favor 1ª parte | 0,56 | 0,88 | 0,90 | 1,00 |
-| Goles a favor 2ª parte | 0,75 | 0,75 | 0,81 | 0,45 |
-| Goles en contra 1ª parte | 0,94 | 0,62 | 0,76 | 1,00 |
+| Partidos analizados | 16 | 8 | 22 | 11 |
+| Forma (últimos 5) | DVDVD | VVVDV | EEVED | EDEDD |
+| Balance | 6V 0E 10D | 4V 0E 4D | 8V 8E 6D | 4V 3E 4D |
+| Goles a favor / partido | 1,31 | 1,62 | 1,68 | 1,45 |
+| Goles en contra / partido | 2,00 | 1,75 | 1,59 | 2,00 |
+| Goles a favor 1ª parte | 0,56 | 0,88 | 0,91 | 1,00 |
+| Goles a favor 2ª parte | 0,75 | 0,75 | 0,77 | 0,45 |
+| Goles en contra 1ª parte | 0,94 | 0,62 | 0,73 | 1,00 |
 | Goles en contra 2ª parte | 1,06 | 1,12 | 0,86 | 1,00 |
-| Más de 1,5 goles | 75% | 75% | 76% | 73% |
-| Más de 2,5 goles | 69% | 62% | 71% | 73% |
-| Más de 3,5 goles | 56% | 62% | 48% | 55% |
-| Ambos marcan | 50% | 50% | 57% | 45% |
-| Portería a cero | 12% | 12% | 19% | 18% |
-| Se queda sin marcar | 38% | 38% | 33% | 45% |
-| xG a favor | 1,15 | 1,40 | 1,65 | 1,65 |
-| xG en contra | 1,73 | 1,52 | 1,62 | 1,84 |
-| Tiros / partido | 11,8 | 13,2 | 14,5 | 13,7 |
+| Más de 1,5 goles | 75% | 75% | 77% | 73% |
+| Más de 2,5 goles | 69% | 62% | 68% | 73% |
+| Más de 3,5 goles | 56% | 62% | 45% | 55% |
+| Ambos marcan | 50% | 50% | 59% | 45% |
+| Portería a cero | 12% | 12% | 18% | 18% |
+| Se queda sin marcar | 38% | 38% | 32% | 45% |
+| xG a favor | 1,15 | 1,40 | 1,66 | 1,65 |
+| xG en contra | 1,73 | 1,52 | 1,63 | 1,84 |
+| Tiros / partido | 11,8 | 13,2 | 14,8 | 13,7 |
 | Tiros a puerta / partido | 4,2 | 5,1 | 5,0 | 4,4 |
-| Tiros recibidos | 16,8 | 15,1 | 14,5 | 16,5 |
-| Tiros a puerta recibidos | 5,1 | 4,5 | 4,8 | 5,5 |
+| Tiros recibidos | 16,8 | 15,1 | 14,4 | 16,5 |
+| Tiros a puerta recibidos | 5,1 | 4,5 | 4,6 | 5,5 |
 | Posesión media % | 43 | 43 | 50 | 48 |
-| Córners a favor | 3,6 | 3,9 | 5,3 | 4,1 |
+| Córners a favor | 3,6 | 3,9 | 5,4 | 4,1 |
 | Córners en contra | 5,2 | 5,4 | 4,7 | 5,1 |
 | Córners a favor 1ª parte | 1,6 | 1,8 | 3,0 | 2,3 |
-| Córners a favor 2ª parte | 2,0 | 2,1 | 2,2 | 1,8 |
+| Córners a favor 2ª parte | 2,0 | 2,1 | 2,4 | 1,8 |
 | Córners totales del partido | 8,8 | 9,2 | 10,0 | 9,2 |
 | Córners totales 1ª parte | 4,0 | 3,9 | 5,1 | 4,6 |
-| Córners totales 2ª parte | 4,8 | 5,4 | 4,8 | 4,5 |
-| Más de 8,5 córners | 50% | 50% | 67% | 64% |
-| Más de 9,5 córners | 38% | 50% | 48% | 36% |
-| Más de 10,5 córners | 19% | 25% | 48% | 36% |
-| Faltas cometidas | 11,2 | 10,6 | 11,3 | 11,1 |
-| Faltas recibidas | 12,1 | 11,5 | 13,8 | 13,9 |
+| Córners totales 2ª parte | 4,8 | 5,4 | 5,0 | 4,5 |
+| Más de 8,5 córners | 50% | 50% | 68% | 64% |
+| Más de 9,5 córners | 38% | 50% | 50% | 36% |
+| Más de 10,5 córners | 19% | 25% | 50% | 36% |
+| Faltas cometidas | 11,2 | 10,6 | 11,2 | 11,1 |
+| Faltas recibidas | 12,1 | 11,5 | 13,6 | 13,9 |
 | Amarillas propias | 1,2 | 1,0 | 2,2 | 2,6 |
 | Amarillas del rival | 1,4 | 1,8 | 2,7 | 2,4 |
 | Rojas / partido | 0,06 | 0,12 | 0,05 | 0,09 |
@@ -93,10 +93,10 @@ _Actualizadas: 08/12 01:37_
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 6 | 2 | 7 | 6 | 6 |
 | 16-30' | 3 | 4 | 4 | 4 | 6 | 3 |
-| 31-45' | 2 | 5 | 2 | 8 | 4 | 11 |
+| 31-45' | 2 | 5 | 2 | 9 | 4 | 11 |
 | 46-60' | 6 | 6 | 4 | 5 | 7 | 8 |
-| 61-75' | 1 | 5 | 4 | 6 | 4 | 3 |
-| 76-90' | 5 | 6 | 6 | 6 | 8 | 19 |
+| 61-75' | 1 | 5 | 4 | 6 | 4 | 4 |
+| 76-90' | 5 | 6 | 6 | 6 | 9 | 20 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -144,33 +144,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Aston Villa
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | Champions League | Aston Villa 1-1 Paris Saint Germain | casa | 7-5 | 20 (7) - 13 (1) | 2-2 |
 | 2026-12-05 | Premier League | Aston Villa 3-3 Crystal Palace | casa | 12-0 | 22 (7) - 5 (4) | 1-5 |
 | 2026-12-02 | Premier League | Aston Villa 2-1 Everton | casa | 9-6 | 14 (4) - 14 (3) | 3-4 |
 | 2026-11-28 | Premier League | Ipswich 2-2 Aston Villa | fuera | 7-4 | 21 (8) - 14 (5) | 5-2 |
 | 2026-11-24 | Champions League | Galatasaray 1-0 Aston Villa | fuera | 1-5 | 4 (0) - 9 (2) | 4-2 |
 | 2026-11-21 | Premier League | Aston Villa 0-0 Sunderland | casa | 7-2 | 19 (7) - 7 (1) | 2-2 |
-| 2026-11-08 | Premier League | Manchester United 4-4 Aston Villa | fuera | 1-8 | 12 (6) - 26 (9) | 1-1 |
 
 ## Jugadores de Aston Villa
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Z. Suzuki | G | 19 | 1665 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 1 | 0 |
-| V. Lindelöf | D | 18 | 1620 | 0 | 0 | 3 | 0,2 | 2 | 0,1 | 8 | 1 | 0,1 | 0 | 0 |
-| J.  McGinn | M | 21 | 1576 | 3 | 4 | 22 | 1,0 | 9 | 0,4 | 25 | 43 | 2,0 | 5 | 0 |
-| N. Jackson | F | 19 | 1434 | 9 | 1 | 45 | 2,4 | 21 | 1,1 | 9 | 13 | 0,7 | 4 | 0 |
-| B. Kamara | M | 17 | 1421 | 0 | 2 | 6 | 0,4 | 1 | 0,1 | 31 | 35 | 2,1 | 1 | 0 |
-| I. Maatsen | D | 15 | 1320 | 0 | 0 | 13 | 0,9 | 3 | 0,2 | 15 | 13 | 0,9 | 5 | 0 |
-| Pau Torres | D | 15 | 1192 | 0 | 3 | 10 | 0,7 | 3 | 0,2 | 5 | 6 | 0,4 | 1 | 0 |
-| E. Buendía | M | 18 | 1107 | 3 | 1 | 36 | 2,0 | 9 | 0,5 | 19 | 24 | 1,3 | 6 | 0 |
+| Z. Suzuki | G | 20 | 1755 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 1 | 0 |
+| V. Lindelöf | D | 19 | 1710 | 0 | 0 | 4 | 0,2 | 2 | 0,1 | 8 | 1 | 0,1 | 0 | 0 |
+| J.  McGinn | M | 22 | 1649 | 3 | 4 | 24 | 1,1 | 11 | 0,5 | 26 | 45 | 2,0 | 6 | 0 |
+| N. Jackson | F | 20 | 1524 | 9 | 1 | 49 | 2,5 | 22 | 1,1 | 9 | 14 | 0,7 | 4 | 0 |
+| B. Kamara | M | 18 | 1511 | 0 | 2 | 7 | 0,4 | 1 | 0,1 | 33 | 36 | 2,0 | 2 | 0 |
+| I. Maatsen | D | 16 | 1410 | 0 | 0 | 15 | 0,9 | 3 | 0,2 | 16 | 13 | 0,8 | 5 | 0 |
+| Pau Torres | D | 16 | 1282 | 0 | 3 | 10 | 0,6 | 3 | 0,2 | 6 | 6 | 0,4 | 1 | 0 |
+| E. Buendía | M | 19 | 1124 | 3 | 1 | 36 | 1,9 | 9 | 0,5 | 22 | 25 | 1,3 | 6 | 0 |
+| J. Manzambi | M | 16 | 1055 | 3 | 5 | 31 | 1,9 | 12 | 0,8 | 3 | 32 | 2,0 | 1 | 0 |
+| João Gomes | M | 17 | 1024 | 2 | 2 | 7 | 0,4 | 4 | 0,2 | 24 | 24 | 1,4 | 7 | 1 |
 | M. Cash | D | 14 | 1015 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 21 | 14 | 1,0 | 6 | 0 |
-| João Gomes | M | 16 | 1013 | 2 | 2 | 7 | 0,4 | 4 | 0,2 | 24 | 24 | 1,5 | 7 | 1 |
-| J. Manzambi | M | 15 | 982 | 3 | 4 | 29 | 1,9 | 11 | 0,7 | 3 | 29 | 1,9 | 1 | 0 |
-| Alysson Edward | F | 20 | 823 | 4 | 1 | 20 | 1,0 | 7 | 0,3 | 14 | 12 | 0,6 | 3 | 0 |
+| Alysson Edward | F | 21 | 834 | 4 | 1 | 20 | 1,0 | 7 | 0,3 | 14 | 12 | 0,6 | 3 | 0 |
 | Tyrone Mings | D | 10 | 801 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 5 | 4 | 0,4 | 1 | 0 |
 | R. Barkley | M | 20 | 773 | 4 | 2 | 18 | 0,9 | 9 | 0,5 | 15 | 9 | 0,5 | 2 | 0 |
-| T. Harwood-Bellis | M | 8 | 653 | 0 | 0 | 6 | 0,8 | 2 | 0,2 | 3 | 8 | 1,0 | 0 | 0 |
+| T. Harwood-Bellis | D | 9 | 743 | 0 | 0 | 6 | 0,7 | 2 | 0,2 | 4 | 9 | 1,0 | 0 | 0 |
+| I. Mbaye | M | 18 | 659 | 1 | 5 | 24 | 1,3 | 10 | 0,6 | 6 | 9 | 0,5 | 0 | 0 |
 | A. Wan-Bissaka | D | 10 | 616 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 3 | 0,3 | 1 | 0 |
-| I. Mbaye | F | 17 | 580 | 1 | 5 | 19 | 1,1 | 8 | 0,5 | 5 | 9 | 0,5 | 0 | 0 |
-| George Hemmings | M | 11 | 576 | 0 | 1 | 9 | 0,8 | 2 | 0,2 | 13 | 7 | 0,6 | 0 | 0 |
-| L. Goretzka | M | 13 | 450 | 1 | 0 | 12 | 0,9 | 2 | 0,2 | 11 | 9 | 0,7 | 1 | 0 |
+| George Hemmings | M | 12 | 593 | 0 | 1 | 9 | 0,8 | 2 | 0,2 | 13 | 7 | 0,6 | 0 | 0 |
+| L. Goretzka | M | 14 | 529 | 2 | 0 | 15 | 1,1 | 3 | 0,2 | 11 | 9 | 0,6 | 1 | 0 |
 | Matteo Ruggeri | D | 5 | 248 | 0 | 0 | 2 | 0,4 | 0 | 0,0 | 1 | 1 | 0,2 | 0 | 0 |

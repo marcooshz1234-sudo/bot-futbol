@@ -1,7 +1,7 @@
 # Hull City – Tottenham
 **Premier League** · Regular Season - 15 · 14/12/2026 21:00 (hora España) · MKM Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:38_

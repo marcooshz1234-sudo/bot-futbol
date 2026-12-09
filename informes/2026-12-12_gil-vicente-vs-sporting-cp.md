@@ -1,7 +1,7 @@
 # GIL Vicente – Sporting CP
 **Primeira Liga** · Regular Season - 14 · 12/12/2026 21:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:37_
@@ -60,53 +60,53 @@ _Actualizadas: 08/12 01:37_
 ## Estadísticas de equipo
 | | GIL Vicente (total) | GIL Vicente en casa | Sporting CP (total) | Sporting CP fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 8 | 19 | 8 |
-| Forma (últimos 5) | DVVVE | VVEDE | VDEVV | DVVVV |
-| Balance | 8V 3E 4D | 4V 2E 2D | 12V 4E 3D | 5V 2E 1D |
-| Goles a favor / partido | 1,33 | 1,38 | 2,16 | 1,88 |
-| Goles en contra / partido | 0,87 | 0,62 | 1,11 | 0,75 |
-| Goles a favor 1ª parte | 0,40 | 0,62 | 0,89 | 0,75 |
-| Goles a favor 2ª parte | 0,93 | 0,75 | 1,26 | 1,12 |
-| Goles en contra 1ª parte | 0,40 | 0,25 | 0,42 | 0,38 |
-| Goles en contra 2ª parte | 0,47 | 0,38 | 0,68 | 0,38 |
-| Más de 1,5 goles | 53% | 50% | 89% | 88% |
-| Más de 2,5 goles | 40% | 25% | 63% | 38% |
-| Más de 3,5 goles | 27% | 25% | 58% | 38% |
-| Ambos marcan | 47% | 38% | 58% | 38% |
-| Portería a cero | 33% | 38% | 37% | 50% |
-| Se queda sin marcar | 33% | 38% | 5% | 12% |
-| xG a favor | 1,28 | 1,40 | 1,93 | 1,73 |
-| xG en contra | 0,90 | 0,71 | 1,09 | 1,18 |
-| Tiros / partido | 14,0 | 15,3 | 14,5 | 13,4 |
-| Tiros a puerta / partido | 3,7 | 4,3 | 5,3 | 5,6 |
-| Tiros recibidos | 10,8 | 9,9 | 10,9 | 12,2 |
-| Tiros a puerta recibidos | 2,6 | 2,6 | 3,3 | 3,5 |
-| Posesión media % | 52 | 54 | 58 | 57 |
-| Córners a favor | 3,8 | 3,9 | 4,8 | 3,2 |
-| Córners en contra | 4,4 | 3,9 | 3,3 | 4,2 |
-| Córners a favor 1ª parte | 1,6 | 1,6 | 3,0 | 1,5 |
-| Córners a favor 2ª parte | 2,2 | 2,3 | 1,8 | 1,8 |
-| Córners totales del partido | 8,2 | 7,7 | 8,1 | 7,5 |
-| Córners totales 1ª parte | 4,3 | 4,3 | 4,3 | 3,1 |
-| Córners totales 2ª parte | 3,9 | 3,4 | 3,8 | 4,4 |
-| Más de 8,5 córners | 38% | 29% | 44% | 38% |
-| Más de 9,5 córners | 23% | 14% | 28% | 0% |
-| Más de 10,5 córners | 15% | 14% | 28% | 0% |
-| Faltas cometidas | 13,9 | 13,4 | 12,4 | 13,2 |
-| Faltas recibidas | 13,4 | 14,0 | 12,8 | 11,2 |
-| Amarillas propias | 2,1 | 1,3 | 1,8 | 1,5 |
-| Amarillas del rival | 2,1 | 1,4 | 2,6 | 1,6 |
+| Partidos analizados | 15 | 8 | 20 | 9 |
+| Forma (últimos 5) | DVVVE | VVEDE | EVDEV | EDVVV |
+| Balance | 8V 3E 4D | 4V 2E 2D | 12V 5E 3D | 5V 3E 1D |
+| Goles a favor / partido | 1,33 | 1,38 | 2,05 | 1,67 |
+| Goles en contra / partido | 0,87 | 0,62 | 1,05 | 0,67 |
+| Goles a favor 1ª parte | 0,40 | 0,62 | 0,85 | 0,67 |
+| Goles a favor 2ª parte | 0,93 | 0,75 | 1,20 | 1,00 |
+| Goles en contra 1ª parte | 0,40 | 0,25 | 0,40 | 0,33 |
+| Goles en contra 2ª parte | 0,47 | 0,38 | 0,65 | 0,33 |
+| Más de 1,5 goles | 53% | 50% | 85% | 78% |
+| Más de 2,5 goles | 40% | 25% | 60% | 33% |
+| Más de 3,5 goles | 27% | 25% | 55% | 33% |
+| Ambos marcan | 47% | 38% | 55% | 33% |
+| Portería a cero | 33% | 38% | 40% | 56% |
+| Se queda sin marcar | 33% | 38% | 10% | 22% |
+| xG a favor | 1,28 | 1,40 | 1,91 | 1,71 |
+| xG en contra | 0,90 | 0,71 | 1,08 | 1,16 |
+| Tiros / partido | 14,0 | 15,3 | 14,4 | 13,3 |
+| Tiros a puerta / partido | 3,7 | 4,3 | 5,2 | 5,4 |
+| Tiros recibidos | 10,8 | 9,9 | 11,0 | 12,3 |
+| Tiros a puerta recibidos | 2,6 | 2,6 | 3,3 | 3,4 |
+| Posesión media % | 52 | 54 | 58 | 55 |
+| Córners a favor | 3,8 | 3,9 | 4,7 | 3,3 |
+| Córners en contra | 4,4 | 3,9 | 3,5 | 4,4 |
+| Córners a favor 1ª parte | 1,6 | 1,6 | 2,9 | 1,4 |
+| Córners a favor 2ª parte | 2,2 | 2,3 | 1,8 | 1,9 |
+| Córners totales del partido | 8,2 | 7,7 | 8,2 | 7,8 |
+| Córners totales 1ª parte | 4,3 | 4,3 | 4,3 | 3,2 |
+| Córners totales 2ª parte | 3,9 | 3,4 | 3,9 | 4,6 |
+| Más de 8,5 córners | 38% | 29% | 47% | 44% |
+| Más de 9,5 córners | 23% | 14% | 32% | 11% |
+| Más de 10,5 córners | 15% | 14% | 26% | 0% |
+| Faltas cometidas | 13,9 | 13,4 | 12,5 | 13,4 |
+| Faltas recibidas | 13,4 | 14,0 | 13,2 | 12,3 |
+| Amarillas propias | 2,1 | 1,3 | 1,9 | 1,9 |
+| Amarillas del rival | 2,1 | 1,4 | 2,7 | 1,9 |
 | Rojas / partido | 0,08 | 0,14 | 0,11 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles GIL Vicente | Recibe GIL Vicente | Tarjetas GIL Vicente | Goles Sporting CP | Recibe Sporting CP | Tarjetas Sporting CP |
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 1 | 1 | 6 | 3 | 1 |
-| 16-30' | 3 | 2 | 7 | 7 | 2 | 6 |
-| 31-45' | 1 | 3 | 6 | 5 | 2 | 4 |
-| 46-60' | 6 | 3 | 9 | 10 | 2 | 4 |
+| 16-30' | 3 | 2 | 7 | 7 | 2 | 7 |
+| 31-45' | 1 | 3 | 6 | 5 | 2 | 5 |
+| 46-60' | 6 | 3 | 9 | 10 | 2 | 5 |
 | 61-75' | 3 | 1 | 5 | 8 | 7 | 7 |
-| 76-90' | 5 | 3 | 7 | 5 | 5 | 13 |
+| 76-90' | 5 | 3 | 7 | 5 | 5 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -158,33 +158,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Sporting CP
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | Champions League | AS Roma 0-0 Sporting CP | fuera | 4-6 | 13 (4) - 13 (3) | 5-4 |
 | 2026-12-04 | Primeira Liga | Sporting CP 3-2 Maritimo | casa | 6-5 | 23 (7) - 12 (2) | 1-6 |
 | 2026-11-29 | Primeira Liga | FC Porto 2-0 Sporting CP | fuera | 4-2 | 8 (3) - 16 (7) | 1-2 |
 | 2026-11-25 | Champions League | Sporting CP 2-2 Manchester United | casa | 3-2 | 11 (4) - 7 (2) | 2-3 |
 | 2026-11-21 | Taça de Portugal | Sporting CP 4-0 UD da Serra | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-07 | Primeira Liga | Sporting CP 1-0 Moreirense | casa | 8-4 | 19 (5) - 9 (2) | 0-0 |
-| 2026-11-03 | Champions League | Shakhtar Donetsk 0-1 Sporting CP | fuera | 2-7 | 11 (3) - 14 (4) | 1-1 |
 
 ## Jugadores de Sporting CP
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sergi Altimira | M | 18 | 1612 | 1 | 1 | 13 | 0,7 | 4 | 0,2 | 25 | 21 | 1,2 | 3 | 0 |
-| Gonçalo Inácio | D | 17 | 1530 | 1 | 0 | 6 | 0,4 | 2 | 0,1 | 12 | 11 | 0,6 | 3 | 0 |
-| M. Araújo | D | 17 | 1456 | 2 | 2 | 24 | 1,4 | 10 | 0,6 | 25 | 25 | 1,5 | 5 | 0 |
-| L. Suárez | F | 18 | 1343 | 15 | 1 | 54 | 3,0 | 22 | 1,2 | 24 | 19 | 1,1 | 5 | 0 |
-| I. Doumbia | M | 17 | 1319 | 2 | 2 | 18 | 1,1 | 2 | 0,1 | 18 | 4 | 0,2 | 2 | 0 |
-| Iván Fresneda | D | 18 | 1298 | 0 | 4 | 10 | 0,6 | 5 | 0,3 | 22 | 11 | 0,6 | 1 | 0 |
-| Geny Catamo | M | 18 | 1142 | 3 | 4 | 20 | 1,1 | 10 | 0,6 | 10 | 29 | 1,6 | 3 | 0 |
+| Sergi Altimira | M | 19 | 1702 | 1 | 1 | 13 | 0,7 | 4 | 0,2 | 26 | 24 | 1,3 | 4 | 0 |
+| Gonçalo Inácio | D | 18 | 1620 | 1 | 0 | 8 | 0,4 | 3 | 0,2 | 14 | 11 | 0,6 | 3 | 0 |
+| M. Araújo | M | 18 | 1546 | 2 | 2 | 24 | 1,3 | 10 | 0,6 | 26 | 26 | 1,4 | 6 | 0 |
+| L. Suárez | F | 19 | 1428 | 15 | 1 | 56 | 2,9 | 22 | 1,2 | 30 | 24 | 1,3 | 5 | 0 |
+| I. Doumbia | M | 18 | 1404 | 2 | 2 | 19 | 1,1 | 3 | 0,2 | 18 | 6 | 0,3 | 2 | 0 |
+| Iván Fresneda | M | 19 | 1388 | 0 | 4 | 11 | 0,6 | 5 | 0,3 | 23 | 12 | 0,6 | 1 | 0 |
+| Geny Catamo | M | 19 | 1157 | 3 | 4 | 21 | 1,1 | 10 | 0,5 | 10 | 30 | 1,6 | 3 | 0 |
+| Rui Silva | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
 | Eduardo Quaresma | D | 13 | 973 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 12 | 5 | 0,4 | 3 | 1 |
-| Rui Silva | G | 10 | 900 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| R. Zalazar | M | 13 | 737 | 3 | 1 | 13 | 1,0 | 6 | 0,5 | 5 | 9 | 0,7 | 0 | 0 |
+| S. Andersen | M | 16 | 794 | 0 | 1 | 7 | 0,4 | 1 | 0,1 | 18 | 14 | 0,9 | 1 | 0 |
+| Luis Guilherme | M | 16 | 753 | 2 | 0 | 13 | 0,8 | 6 | 0,4 | 4 | 12 | 0,8 | 0 | 0 |
+| R. Zalazar | M | 14 | 742 | 3 | 1 | 14 | 1,0 | 7 | 0,5 | 5 | 9 | 0,6 | 0 | 0 |
 | Kaique | G | 8 | 720 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,4 | 0 | 0 |
-| S. Andersen | M | 15 | 704 | 0 | 1 | 5 | 0,3 | 0 | 0,0 | 18 | 10 | 0,7 | 1 | 0 |
-| Luis Guilherme | F | 15 | 678 | 2 | 0 | 12 | 0,8 | 6 | 0,4 | 3 | 11 | 0,7 | 0 | 0 |
 | Flávio Gonçalves | F | 13 | 665 | 3 | 1 | 12 | 0,9 | 7 | 0,5 | 7 | 13 | 1,0 | 1 | 0 |
 | N. Irankunda | F | 14 | 614 | 0 | 2 | 17 | 1,2 | 4 | 0,3 | 9 | 17 | 1,2 | 2 | 0 |
 | F. Ioannidis | F | 15 | 433 | 2 | 2 | 14 | 0,9 | 5 | 0,3 | 8 | 9 | 0,6 | 0 | 0 |
-| Z. Debast | D | 6 | 410 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 5 | 2 | 0,3 | 0 | 1 |
+| Z. Debast | D | 7 | 425 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 5 | 2 | 0,3 | 0 | 1 |
+| Ibrahima Ba | D | 6 | 375 | 0 | 0 | 4 | 0,7 | 0 | 0,0 | 2 | 6 | 1,0 | 2 | 0 |
 | G. Vagiannidis | D | 7 | 322 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 7 | 7 | 1,0 | 0 | 0 |
-| Ibrahima Ba | D | 5 | 285 | 0 | 0 | 3 | 0,6 | 0 | 0,0 | 1 | 6 | 1,2 | 1 | 0 |
-| João Simões | M | 7 | 240 | 0 | 1 | 4 | 0,6 | 2 | 0,3 | 3 | 2 | 0,3 | 1 | 0 |
+| João Simões | M | 8 | 245 | 0 | 1 | 4 | 0,5 | 2 | 0,2 | 4 | 2 | 0,2 | 2 | 0 |

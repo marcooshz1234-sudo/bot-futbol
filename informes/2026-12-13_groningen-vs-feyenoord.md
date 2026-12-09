@@ -1,7 +1,7 @@
 # Groningen – Feyenoord
 **Eredivisie** · Regular Season - 16 · 13/12/2026 14:30 (hora España) · Euroborg
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:37_
@@ -61,53 +61,53 @@ _Actualizadas: 08/12 01:37_
 ## Estadísticas de equipo
 | | Groningen (total) | Groningen en casa | Feyenoord (total) | Feyenoord fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 9 | 20 | 10 |
-| Forma (últimos 5) | EEDDD | EDDDD | DEDDD | DDEDV |
-| Balance | 4V 5E 7D | 2V 2E 5D | 8V 5E 7D | 5V 1E 4D |
-| Goles a favor / partido | 2,00 | 1,67 | 2,15 | 2,50 |
-| Goles en contra / partido | 2,19 | 2,22 | 1,70 | 1,90 |
-| Goles a favor 1ª parte | 1,19 | 0,89 | 1,10 | 1,30 |
-| Goles a favor 2ª parte | 0,81 | 0,78 | 1,05 | 1,20 |
-| Goles en contra 1ª parte | 1,00 | 1,22 | 0,75 | 0,70 |
-| Goles en contra 2ª parte | 1,19 | 1,00 | 0,95 | 1,20 |
-| Más de 1,5 goles | 100% | 100% | 80% | 70% |
-| Más de 2,5 goles | 75% | 78% | 60% | 60% |
-| Más de 3,5 goles | 62% | 56% | 55% | 60% |
-| Ambos marcan | 88% | 78% | 60% | 60% |
-| Portería a cero | 6% | 11% | 20% | 20% |
-| Se queda sin marcar | 6% | 11% | 20% | 20% |
-| xG a favor | 1,85 | 1,86 | 1,97 | 2,01 |
-| xG en contra | 1,98 | 1,69 | 1,18 | 1,37 |
-| Tiros / partido | 16,4 | 20,1 | 17,0 | 15,0 |
-| Tiros a puerta / partido | 6,4 | 6,3 | 6,2 | 6,2 |
-| Tiros recibidos | 13,4 | 10,3 | 13,2 | 16,3 |
-| Tiros a puerta recibidos | 5,3 | 4,9 | 4,9 | 5,8 |
-| Posesión media % | 52 | 58 | 54 | 50 |
+| Partidos analizados | 16 | 9 | 21 | 11 |
+| Forma (últimos 5) | EEDDD | EDDDD | DDEDD | DDDED |
+| Balance | 4V 5E 7D | 2V 2E 5D | 8V 5E 8D | 5V 1E 5D |
+| Goles a favor / partido | 2,00 | 1,67 | 2,14 | 2,45 |
+| Goles en contra / partido | 2,19 | 2,22 | 1,76 | 2,00 |
+| Goles a favor 1ª parte | 1,19 | 0,89 | 1,10 | 1,27 |
+| Goles a favor 2ª parte | 0,81 | 0,78 | 1,05 | 1,18 |
+| Goles en contra 1ª parte | 1,00 | 1,22 | 0,81 | 0,82 |
+| Goles en contra 2ª parte | 1,19 | 1,00 | 0,95 | 1,18 |
+| Más de 1,5 goles | 100% | 100% | 81% | 73% |
+| Más de 2,5 goles | 75% | 78% | 62% | 64% |
+| Más de 3,5 goles | 62% | 56% | 57% | 64% |
+| Ambos marcan | 88% | 78% | 62% | 64% |
+| Portería a cero | 6% | 11% | 19% | 18% |
+| Se queda sin marcar | 6% | 11% | 19% | 18% |
+| xG a favor | 1,85 | 1,86 | 1,98 | 2,03 |
+| xG en contra | 1,98 | 1,69 | 1,26 | 1,50 |
+| Tiros / partido | 16,4 | 20,1 | 17,2 | 15,5 |
+| Tiros a puerta / partido | 6,4 | 6,3 | 6,1 | 6,2 |
+| Tiros recibidos | 13,4 | 10,3 | 13,6 | 16,8 |
+| Tiros a puerta recibidos | 5,3 | 4,9 | 5,0 | 6,0 |
+| Posesión media % | 52 | 58 | 54 | 51 |
 | Córners a favor | 4,5 | 5,9 | 5,8 | 4,6 |
 | Córners en contra | 4,8 | 3,2 | 3,8 | 4,1 |
-| Córners a favor 1ª parte | 1,9 | 2,3 | 2,9 | 2,4 |
-| Córners a favor 2ª parte | 2,6 | 3,6 | 3,0 | 2,2 |
-| Córners totales del partido | 9,2 | 9,1 | 9,6 | 8,7 |
+| Córners a favor 1ª parte | 1,9 | 2,3 | 2,8 | 2,3 |
+| Córners a favor 2ª parte | 2,6 | 3,6 | 3,0 | 2,4 |
+| Córners totales del partido | 9,2 | 9,1 | 9,5 | 8,7 |
 | Córners totales 1ª parte | 3,9 | 3,6 | 4,3 | 4,3 |
-| Córners totales 2ª parte | 5,4 | 5,6 | 5,2 | 4,4 |
-| Más de 8,5 córners | 62% | 67% | 65% | 50% |
-| Más de 9,5 córners | 38% | 44% | 50% | 40% |
-| Más de 10,5 córners | 31% | 33% | 45% | 40% |
-| Faltas cometidas | 10,8 | 9,9 | 9,3 | 10,2 |
-| Faltas recibidas | 11,4 | 12,3 | 12,6 | 10,6 |
-| Amarillas propias | 1,2 | 1,0 | 1,1 | 1,5 |
+| Córners totales 2ª parte | 5,4 | 5,6 | 5,2 | 4,5 |
+| Más de 8,5 córners | 62% | 67% | 67% | 55% |
+| Más de 9,5 córners | 38% | 44% | 48% | 36% |
+| Más de 10,5 córners | 31% | 33% | 43% | 36% |
+| Faltas cometidas | 10,8 | 9,9 | 9,6 | 10,5 |
+| Faltas recibidas | 11,4 | 12,3 | 12,7 | 11,0 |
+| Amarillas propias | 1,2 | 1,0 | 1,2 | 1,6 |
 | Amarillas del rival | 1,8 | 2,6 | 1,7 | 1,3 |
 | Rojas / partido | 0,12 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Groningen | Recibe Groningen | Tarjetas Groningen | Goles Feyenoord | Recibe Feyenoord | Tarjetas Feyenoord |
 |---|---|---|---|---|---|---|
-| 1-15' | 7 | 6 | 2 | 6 | 6 | 1 |
-| 16-30' | 6 | 3 | 3 | 7 | 4 | 2 |
+| 1-15' | 7 | 6 | 2 | 6 | 7 | 1 |
+| 16-30' | 6 | 3 | 3 | 8 | 5 | 2 |
 | 31-45' | 6 | 7 | 4 | 9 | 5 | 5 |
 | 46-60' | 5 | 6 | 3 | 8 | 7 | 4 |
-| 61-75' | 3 | 6 | 2 | 9 | 4 | 7 |
-| 76-90' | 5 | 7 | 9 | 4 | 8 | 4 |
+| 61-75' | 3 | 6 | 2 | 9 | 4 | 8 |
+| 76-90' | 5 | 7 | 9 | 5 | 9 | 6 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -159,33 +159,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Feyenoord
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | Champions League | Viking 3-2 Feyenoord | fuera | 5-4 | 21 (6) - 22 (8) | 3-1 |
 | 2026-12-05 | Eredivisie | Willem II 1-0 Feyenoord | fuera | 7-2 | 18 (5) - 18 (6) | 1-1 |
 | 2026-11-29 | Eredivisie | Feyenoord 1-1 Ajax | casa | 8-2 | 16 (4) - 10 (5) | 0-1 |
 | 2026-11-24 | Champions League | Feyenoord 0-1 FC Porto | casa | 8-4 | 21 (7) - 9 (3) | 2-4 |
 | 2026-11-21 | Eredivisie | Feyenoord 2-3 Excelsior | casa | 8-4 | 16 (3) - 9 (5) | 0-2 |
 | 2026-11-08 | Eredivisie | Heerenveen 5-3 Feyenoord | fuera | 1-4 | 9 (3) - 18 (9) | 0-1 |
-| 2026-11-03 | Champions League | Feyenoord 0-3 Inter | casa | 5-4 | 11 (2) - 11 (6) | 1-2 |
 
 ## Jugadores de Feyenoord
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Mika Màrmol | D | 20 | 1768 | 0 | 1 | 9 | 0,5 | 0 | 0,0 | 16 | 17 | 0,8 | 1 | 0 |
-| G. Read | D | 20 | 1718 | 1 | 5 | 21 | 1,1 | 6 | 0,3 | 17 | 31 | 1,6 | 1 | 0 |
-| G. Zechiël | M | 19 | 1596 | 6 | 4 | 30 | 1,6 | 15 | 0,8 | 15 | 17 | 0,9 | 3 | 0 |
-| L. Valente | F | 20 | 1593 | 6 | 3 | 31 | 1,6 | 14 | 0,7 | 11 | 25 | 1,2 | 0 | 0 |
+| Mika Màrmol | D | 21 | 1858 | 0 | 1 | 11 | 0,5 | 0 | 0,0 | 18 | 19 | 0,9 | 1 | 0 |
+| G. Read | D | 21 | 1808 | 2 | 5 | 23 | 1,1 | 8 | 0,4 | 17 | 31 | 1,5 | 1 | 0 |
+| L. Valente | M | 21 | 1683 | 7 | 3 | 34 | 1,6 | 16 | 0,8 | 12 | 25 | 1,2 | 1 | 0 |
+| G. Zechiël | M | 20 | 1607 | 6 | 4 | 30 | 1,5 | 15 | 0,8 | 15 | 17 | 0,8 | 3 | 0 |
 | A. Hadj-Moussa | F | 18 | 1592 | 8 | 2 | 48 | 2,7 | 23 | 1,3 | 7 | 26 | 1,4 | 2 | 0 |
 | T. Ernst | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| C. Vanhoutte | M | 19 | 1385 | 0 | 1 | 7 | 0,4 | 1 | 0,1 | 21 | 15 | 0,8 | 5 | 0 |
-| O. Targhalline | M | 18 | 1304 | 0 | 1 | 13 | 0,7 | 2 | 0,1 | 14 | 23 | 1,3 | 2 | 0 |
-| Nacho Ferri | F | 19 | 1197 | 7 | 3 | 36 | 1,9 | 19 | 1,0 | 22 | 32 | 1,7 | 1 | 0 |
-| T. Watanabe | D | 16 | 1020 | 0 | 1 | 8 | 0,5 | 3 | 0,2 | 10 | 3 | 0,2 | 1 | 0 |
-| Javi López | D | 16 | 1013 | 1 | 0 | 13 | 0,8 | 1 | 0,1 | 12 | 10 | 0,6 | 2 | 0 |
+| C. Vanhoutte | M | 20 | 1464 | 0 | 1 | 8 | 0,4 | 2 | 0,1 | 25 | 17 | 0,8 | 6 | 0 |
+| O. Targhalline | M | 19 | 1394 | 0 | 1 | 16 | 0,8 | 2 | 0,1 | 16 | 23 | 1,2 | 3 | 0 |
+| Nacho Ferri | F | 20 | 1276 | 7 | 3 | 40 | 2,0 | 20 | 1,0 | 22 | 33 | 1,6 | 1 | 0 |
+| Javi López | D | 17 | 1103 | 1 | 0 | 13 | 0,8 | 1 | 0,1 | 13 | 13 | 0,8 | 2 | 0 |
+| T. Watanabe | D | 17 | 1084 | 0 | 1 | 8 | 0,5 | 3 | 0,2 | 12 | 3 | 0,2 | 1 | 0 |
 | J. St. Juste | D | 11 | 912 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 8 | 7 | 0,6 | 0 | 0 |
-| T. Kraaijeveld | D | 13 | 649 | 0 | 0 | 3 | 0,2 | 2 | 0,2 | 5 | 3 | 0,2 | 1 | 0 |
-| G. Diarra | F | 12 | 485 | 2 | 2 | 26 | 2,2 | 9 | 0,8 | 8 | 6 | 0,5 | 2 | 0 |
+| T. Kraaijeveld | D | 14 | 675 | 0 | 0 | 3 | 0,2 | 2 | 0,1 | 5 | 4 | 0,3 | 1 | 0 |
+| G. Diarra | F | 13 | 496 | 2 | 2 | 28 | 2,2 | 9 | 0,7 | 9 | 6 | 0,5 | 2 | 0 |
 | S. Steijn | M | 12 | 414 | 4 | 1 | 25 | 2,1 | 13 | 1,1 | 2 | 3 | 0,2 | 1 | 0 |
+| F. Kastenmeier | G | 4 | 365 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
 | A. Ueda | F | 4 | 308 | 3 | 1 | 15 | 3,8 | 6 | 1,5 | 2 | 6 | 1,5 | 0 | 0 |
 | S. van Persie | F | 12 | 289 | 0 | 0 | 9 | 0,8 | 2 | 0,2 | 5 | 1 | 0,1 | 0 | 0 |
-| F. Kastenmeier | G | 3 | 275 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,3 | 0 | 0 |
+| J. Schaken | F | 7 | 236 | 1 | 2 | 4 | 0,6 | 2 | 0,3 | 1 | 0 | 0,0 | 0 | 0 |
 | T. van den Elshout | M | 12 | 224 | 0 | 0 | 8 | 0,7 | 3 | 0,2 | 6 | 3 | 0,2 | 0 | 0 |
-| J. Schaken | F | 6 | 157 | 1 | 1 | 2 | 0,3 | 2 | 0,3 | 1 | 0 | 0,0 | 0 | 0 |

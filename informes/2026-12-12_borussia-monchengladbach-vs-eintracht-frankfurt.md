@@ -1,7 +1,7 @@
 # Borussia Mönchengladbach – Eintracht Frankfurt
 **Bundesliga** · Regular Season - 13 · 12/12/2026 18:30 (hora España) · Borussia-Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:36_

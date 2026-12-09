@@ -1,7 +1,7 @@
 # 1899 Hoffenheim – Bayern München
 **Bundesliga** · Regular Season - 13 · 13/12/2026 17:30 (hora España) · SNP Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:37_
@@ -62,53 +62,53 @@ _Actualizadas: 08/12 01:37_
 ## Estadísticas de equipo
 | | 1899 Hoffenheim (total) | 1899 Hoffenheim en casa | Bayern München (total) | Bayern München fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 9 | 20 | 10 |
-| Forma (últimos 5) | EDVDV | DVVVV | VVEDE | EDVVV |
-| Balance | 7V 3E 9D | 5V 0E 4D | 12V 7E 1D | 5V 4E 1D |
+| Partidos analizados | 19 | 9 | 21 | 10 |
+| Forma (últimos 5) | EDVDV | DVVVV | DVVED | EDVVV |
+| Balance | 7V 3E 9D | 5V 0E 4D | 12V 7E 2D | 5V 4E 1D |
 | Goles a favor / partido | 1,63 | 2,11 | 3,00 | 1,90 |
-| Goles en contra / partido | 1,63 | 1,78 | 1,00 | 1,10 |
-| Goles a favor 1ª parte | 0,74 | 0,67 | 1,15 | 0,70 |
-| Goles a favor 2ª parte | 0,89 | 1,44 | 1,85 | 1,20 |
-| Goles en contra 1ª parte | 0,63 | 0,67 | 0,40 | 0,40 |
-| Goles en contra 2ª parte | 1,00 | 1,11 | 0,60 | 0,70 |
-| Más de 1,5 goles | 95% | 100% | 85% | 80% |
-| Más de 2,5 goles | 68% | 100% | 75% | 70% |
-| Más de 3,5 goles | 42% | 56% | 60% | 40% |
-| Ambos marcan | 63% | 67% | 70% | 70% |
-| Portería a cero | 16% | 22% | 30% | 30% |
+| Goles en contra / partido | 1,63 | 1,78 | 1,19 | 1,10 |
+| Goles a favor 1ª parte | 0,74 | 0,67 | 1,14 | 0,70 |
+| Goles a favor 2ª parte | 0,89 | 1,44 | 1,86 | 1,20 |
+| Goles en contra 1ª parte | 0,63 | 0,67 | 0,52 | 0,40 |
+| Goles en contra 2ª parte | 1,00 | 1,11 | 0,67 | 0,70 |
+| Más de 1,5 goles | 95% | 100% | 86% | 80% |
+| Más de 2,5 goles | 68% | 100% | 76% | 70% |
+| Más de 3,5 goles | 42% | 56% | 62% | 40% |
+| Ambos marcan | 63% | 67% | 71% | 70% |
+| Portería a cero | 16% | 22% | 29% | 30% |
 | Se queda sin marcar | 21% | 11% | 10% | 20% |
-| xG a favor | 1,74 | 1,93 | 2,88 | 2,48 |
-| xG en contra | 1,60 | 1,80 | 1,08 | 1,06 |
+| xG a favor | 1,74 | 1,93 | 2,82 | 2,48 |
+| xG en contra | 1,60 | 1,80 | 1,07 | 1,06 |
 | Tiros / partido | 17,6 | 17,9 | 21,6 | 20,5 |
 | Tiros a puerta / partido | 5,3 | 5,9 | 8,4 | 6,8 |
-| Tiros recibidos | 14,1 | 14,7 | 9,8 | 9,5 |
+| Tiros recibidos | 14,1 | 14,7 | 9,7 | 9,5 |
 | Tiros a puerta recibidos | 4,5 | 4,6 | 3,4 | 2,9 |
 | Posesión media % | 55 | 51 | 64 | 68 |
-| Córners a favor | 7,3 | 7,7 | 7,2 | 7,8 |
-| Córners en contra | 5,1 | 5,0 | 3,1 | 3,8 |
+| Córners a favor | 7,3 | 7,7 | 7,5 | 7,8 |
+| Córners en contra | 5,1 | 5,0 | 3,0 | 3,8 |
 | Córners a favor 1ª parte | 2,8 | 3,7 | 3,4 | 3,7 |
-| Córners a favor 2ª parte | 4,4 | 4,0 | 3,9 | 4,1 |
-| Córners totales del partido | 12,4 | 12,7 | 10,3 | 11,6 |
-| Córners totales 1ª parte | 4,7 | 5,2 | 4,8 | 5,6 |
-| Córners totales 2ª parte | 7,6 | 7,4 | 5,5 | 6,0 |
-| Más de 8,5 córners | 89% | 89% | 55% | 60% |
-| Más de 9,5 córners | 84% | 89% | 50% | 60% |
-| Más de 10,5 córners | 68% | 67% | 50% | 60% |
-| Faltas cometidas | 13,7 | 13,8 | 8,8 | 8,4 |
-| Faltas recibidas | 10,2 | 9,8 | 8,4 | 8,9 |
-| Amarillas propias | 1,9 | 2,0 | 1,1 | 1,1 |
+| Córners a favor 2ª parte | 4,4 | 4,0 | 4,0 | 4,1 |
+| Córners totales del partido | 12,4 | 12,7 | 10,5 | 11,6 |
+| Córners totales 1ª parte | 4,7 | 5,2 | 4,9 | 5,6 |
+| Córners totales 2ª parte | 7,6 | 7,4 | 5,7 | 6,0 |
+| Más de 8,5 córners | 89% | 89% | 57% | 60% |
+| Más de 9,5 córners | 84% | 89% | 52% | 60% |
+| Más de 10,5 córners | 68% | 67% | 52% | 60% |
+| Faltas cometidas | 13,7 | 13,8 | 8,7 | 8,4 |
+| Faltas recibidas | 10,2 | 9,8 | 8,1 | 8,9 |
+| Amarillas propias | 1,9 | 2,0 | 1,0 | 1,1 |
 | Amarillas del rival | 1,9 | 1,7 | 1,6 | 1,6 |
 | Rojas / partido | 0,21 | 0,33 | 0,10 | 0,20 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles 1899 Hoffenheim | Recibe 1899 Hoffenheim | Tarjetas 1899 Hoffenheim | Goles Bayern München | Recibe Bayern München | Tarjetas Bayern München |
 |---|---|---|---|---|---|---|
-| 1-15' | 6 | 2 | 2 | 7 | 5 | 1 |
-| 16-30' | 3 | 6 | 4 | 9 | 1 | 0 |
-| 31-45' | 5 | 4 | 7 | 7 | 2 | 3 |
-| 46-60' | 5 | 5 | 3 | 12 | 2 | 5 |
-| 61-75' | 5 | 5 | 11 | 13 | 4 | 8 |
-| 76-90' | 7 | 9 | 16 | 12 | 6 | 7 |
+| 1-15' | 6 | 2 | 2 | 8 | 5 | 1 |
+| 16-30' | 3 | 6 | 4 | 9 | 2 | 0 |
+| 31-45' | 5 | 4 | 7 | 7 | 4 | 3 |
+| 46-60' | 5 | 5 | 3 | 13 | 2 | 5 |
+| 61-75' | 5 | 5 | 11 | 13 | 5 | 8 |
+| 76-90' | 7 | 9 | 16 | 13 | 7 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -160,33 +160,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Bayern München
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | Champions League | Bayern München 3-5 Slavia Praha | casa | 13-1 | 23 (9) - 7 (5) | 0-0 |
 | 2026-12-04 | Bundesliga | Bayern München 1-0 SC Paderborn 07 | casa | 7-4 | 23 (8) - 18 (6) | 2-1 |
 | 2026-12-01 | DFB-Pokal | Bayern München 6-1 Hertha BSC | casa | 5-3 | 33 (20) - 12 (5) | 1-1 |
 | 2026-11-28 | Bundesliga | Hamburger SV 0-0 Bayern München | fuera | 4-4 | 11 (0) - 9 (3) | 0-3 |
 | 2026-11-25 | Champions League | Lille 2-1 Bayern München | fuera | 4-3 | 12 (7) - 15 (3) | 1-0 |
 | 2026-11-20 | Bundesliga | Bayern München 1-1 1. FC Köln | casa | 5-0 | 17 (1) - 7 (4) | 1-2 |
-| 2026-11-07 | Bundesliga | FSV Mainz 05 1-2 Bayern München | fuera | 8-7 | 26 (9) - 11 (1) | 1-0 |
 
 ## Jugadores de Bayern München
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M. Olise | M | 17 | 1379 | 13 | 6 | 62 | 3,6 | 37 | 2,2 | 7 | 38 | 2,2 | 3 | 1 |
-| D. Upamecano | D | 16 | 1325 | 5 | 0 | 18 | 1,1 | 12 | 0,8 | 20 | 3 | 0,2 | 3 | 0 |
-| J. Kimmich | M | 16 | 1315 | 2 | 5 | 19 | 1,2 | 8 | 0,5 | 2 | 15 | 0,9 | 1 | 1 |
-| J. Stanišić | D | 19 | 1305 | 0 | 1 | 10 | 0,5 | 2 | 0,1 | 6 | 8 | 0,4 | 3 | 0 |
-| A. Pavlović | M | 17 | 1296 | 5 | 1 | 14 | 0,8 | 10 | 0,6 | 19 | 10 | 0,6 | 2 | 0 |
+| M. Olise | M | 18 | 1469 | 14 | 6 | 66 | 3,7 | 39 | 2,2 | 9 | 38 | 2,1 | 3 | 1 |
+| D. Upamecano | D | 17 | 1415 | 5 | 0 | 20 | 1,2 | 12 | 0,7 | 22 | 4 | 0,2 | 3 | 0 |
+| J. Kimmich | M | 17 | 1405 | 2 | 6 | 21 | 1,2 | 8 | 0,5 | 2 | 15 | 0,9 | 1 | 1 |
+| A. Pavlović | M | 18 | 1386 | 5 | 3 | 16 | 0,9 | 11 | 0,6 | 19 | 10 | 0,6 | 2 | 0 |
+| J. Stanišić | D | 20 | 1374 | 0 | 1 | 11 | 0,6 | 3 | 0,1 | 6 | 8 | 0,4 | 3 | 0 |
 | J. Tah | D | 17 | 1273 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 11 | 2 | 0,1 | 1 | 0 |
 | H. Kane | F | 15 | 1182 | 10 | 11 | 53 | 3,5 | 20 | 1,3 | 5 | 13 | 0,9 | 0 | 0 |
+| N. Brown | D | 20 | 1146 | 3 | 3 | 21 | 1,1 | 12 | 0,6 | 8 | 9 | 0,5 | 1 | 0 |
+| T. Bischof | M | 20 | 1119 | 1 | 5 | 29 | 1,4 | 12 | 0,6 | 16 | 13 | 0,7 | 0 | 0 |
 | K. Laimer | M | 15 | 1105 | 2 | 1 | 16 | 1,1 | 7 | 0,5 | 26 | 12 | 0,8 | 5 | 0 |
-| N. Brown | M | 19 | 1101 | 3 | 3 | 20 | 1,1 | 11 | 0,6 | 8 | 9 | 0,5 | 1 | 0 |
-| T. Bischof | M | 19 | 1074 | 1 | 5 | 28 | 1,5 | 12 | 0,6 | 16 | 12 | 0,6 | 0 | 0 |
 | J. Urbig | G | 12 | 1006 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
-| L. Karl | M | 19 | 911 | 3 | 3 | 33 | 1,7 | 8 | 0,4 | 3 | 1 | 0,1 | 0 | 0 |
-| Kim Min-Jae | D | 13 | 911 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 10 | 0 | 0,0 | 1 | 0 |
-| L. Díaz | F | 14 | 862 | 5 | 1 | 26 | 1,9 | 16 | 1,1 | 14 | 10 | 0,7 | 0 | 0 |
-| A. Davies | D | 14 | 854 | 3 | 3 | 8 | 0,6 | 4 | 0,3 | 3 | 13 | 0,9 | 0 | 0 |
+| Kim Min-Jae | D | 14 | 1001 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 11 | 0 | 0,0 | 1 | 0 |
+| L. Karl | F | 20 | 1001 | 4 | 3 | 34 | 1,7 | 9 | 0,5 | 4 | 1 | 0,1 | 0 | 0 |
+| L. Díaz | M | 15 | 952 | 5 | 1 | 32 | 2,1 | 17 | 1,1 | 14 | 10 | 0,7 | 0 | 0 |
+| A. Davies | D | 15 | 875 | 3 | 3 | 8 | 0,5 | 4 | 0,3 | 3 | 13 | 0,9 | 0 | 0 |
 | M. Neuer | G | 8 | 674 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
 | I. Saibari | M | 13 | 630 | 3 | 3 | 28 | 2,2 | 11 | 0,8 | 10 | 3 | 0,2 | 1 | 0 |
-| H. Ito | D | 8 | 293 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 2 | 1 | 0,1 | 0 | 0 |
+| H. Ito | D | 9 | 338 | 1 | 0 | 4 | 0,4 | 2 | 0,2 | 2 | 1 | 0,1 | 0 | 0 |
 | S. Gnabry | M | 7 | 272 | 1 | 0 | 7 | 1,0 | 3 | 0,4 | 1 | 0 | 0,0 | 0 | 0 |
 | S. Boey | D | 8 | 260 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 4 | 3 | 0,4 | 0 | 0 |

@@ -17659,7 +17659,7 @@
   "valor_mercado": -0.023,
   "movimiento": -0.087,
   "ventaja": 0.174,
-  "prob_aprendida": 0.536,
+  "prob_aprendida": 0.541,
   "acierto": null
  },
  "1557498|Away Corners Over/Under|Over 2.5": {
@@ -17704,7 +17704,7 @@
   "valor_mercado": -0.017,
   "movimiento": -0.044,
   "ventaja": 0.029,
-  "prob_aprendida": 0.636,
+  "prob_aprendida": 0.638,
   "acierto": null
  },
  "1550224|Shots.1x2|Away": {
@@ -17772,7 +17772,7 @@
   "valor_mercado": 0.018,
   "movimiento": 0.036,
   "ventaja": 0.272,
-  "prob_aprendida": 0.596,
+  "prob_aprendida": 0.601,
   "acierto": null
  },
  "1570489|Total - Home|Over 0.5": {
@@ -17794,12 +17794,12 @@
   "valor_mercado": -0.047,
   "movimiento": 0.032,
   "ventaja": 0.283,
-  "prob_aprendida": 0.665,
+  "prob_aprendida": 0.667,
   "acierto": null
  },
  "1570488|Both Teams Score|Yes": {
   "partido_id": 1570488,
-  "fecha": "2026-12-13T17:00",
+  "fecha": "2026-12-12T14:00",
   "competicion": "LaLiga",
   "local": "Levante",
   "visitante": "Alaves",
@@ -17813,10 +17813,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.012,
+  "valor_mercado": 0.018,
   "movimiento": null,
   "ventaja": 0.162,
-  "prob_aprendida": 0.598,
+  "prob_aprendida": 0.588,
   "acierto": null
  },
  "1563320|Match Winner|Away": {
@@ -17829,16 +17829,16 @@
   "opcion": "Away",
   "tipo": "resultado",
   "texto": "Gana el Stoke City",
-  "cuota": 2.3,
+  "cuota": 2.25,
   "frecuencia": 0.7,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.0,
-  "movimiento": null,
-  "ventaja": 0.265,
-  "prob_aprendida": 0.526,
+  "valor_mercado": -0.026,
+  "movimiento": -0.022,
+  "ventaja": 0.256,
+  "prob_aprendida": 0.558,
   "acierto": null
  },
  "1636297|To Win Either Half|Home": {
@@ -17860,7 +17860,7 @@
   "valor_mercado": -0.011,
   "movimiento": null,
   "ventaja": 0.222,
-  "prob_aprendida": 0.659,
+  "prob_aprendida": 0.66,
   "acierto": null
  },
  "1563323|Match Winner|Home": {
@@ -17904,7 +17904,7 @@
   "valor_mercado": -0.018,
   "movimiento": null,
   "ventaja": 0.183,
-  "prob_aprendida": 0.662,
+  "prob_aprendida": 0.665,
   "acierto": null
  },
  "1563331|To Win Either Half|Home": {
@@ -17970,7 +17970,7 @@
   "valor_mercado": -0.022,
   "movimiento": -0.064,
   "ventaja": 0.145,
-  "prob_aprendida": 0.532,
+  "prob_aprendida": 0.538,
   "acierto": null
  },
  "1575249|Away Corners Over/Under|Over 4.5": {
@@ -17992,7 +17992,7 @@
   "valor_mercado": 0.006,
   "movimiento": null,
   "ventaja": 0.222,
-  "prob_aprendida": 0.489,
+  "prob_aprendida": 0.504,
   "acierto": null
  },
  "1570490|Total - Away|Over 0.5": {
@@ -18014,7 +18014,7 @@
   "valor_mercado": -0.027,
   "movimiento": null,
   "ventaja": 0.244,
-  "prob_aprendida": 0.566,
+  "prob_aprendida": 0.57,
   "acierto": null
  },
  "1550232|Corners Over Under|Over 8.5": {
@@ -18036,7 +18036,7 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.151,
-  "prob_aprendida": 0.546,
+  "prob_aprendida": 0.564,
   "acierto": null
  },
  "1570485|Away Corners Over/Under|Over 4.5": {
@@ -18058,7 +18058,7 @@
   "valor_mercado": 0.036,
   "movimiento": null,
   "ventaja": 0.211,
-  "prob_aprendida": 0.461,
+  "prob_aprendida": 0.473,
   "acierto": null
  },
  "1563313|Home Team Total Cards|Over 1.5": {
@@ -18081,7 +18081,8 @@
   "movimiento": null,
   "ventaja": 0.172,
   "prob_aprendida": 0.616,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-2"
  },
  "1563333|Corners 1x2|Home": {
   "partido_id": 1563333,
@@ -18102,7 +18103,7 @@
   "valor_mercado": 0.041,
   "movimiento": null,
   "ventaja": 0.019,
-  "prob_aprendida": 0.666,
+  "prob_aprendida": 0.677,
   "acierto": null
  },
  "1563332|Away Corners Over/Under|Over 4.5": {
@@ -18124,7 +18125,7 @@
   "valor_mercado": 0.113,
   "movimiento": null,
   "ventaja": 0.201,
-  "prob_aprendida": 0.469,
+  "prob_aprendida": 0.483,
   "acierto": null
  },
  "1635749|Home Team Total Cards|Over 1.5": {
@@ -18147,7 +18148,8 @@
   "movimiento": 0.036,
   "ventaja": 0.211,
   "prob_aprendida": 0.59,
-  "acierto": null
+  "acierto": true,
+  "marcador": "4-2"
  },
  "1635610|Offsides Total|Over 2.5": {
   "partido_id": 1635610,
@@ -18168,7 +18170,7 @@
   "valor_mercado": null,
   "movimiento": null,
   "ventaja": 0.213,
-  "prob_aprendida": 0.493,
+  "prob_aprendida": 0.498,
   "acierto": null
  },
  "1552852|Away Corners Over/Under|Over 2.5": {
@@ -18212,7 +18214,7 @@
   "valor_mercado": 0.031,
   "movimiento": null,
   "ventaja": 0.251,
-  "prob_aprendida": 0.469,
+  "prob_aprendida": 0.482,
   "acierto": null
  },
  "1635749|Total Corners (1st Half)|Over 4.5": {
@@ -18235,7 +18237,8 @@
   "movimiento": -0.101,
   "ventaja": 0.228,
   "prob_aprendida": 0.566,
-  "acierto": null
+  "acierto": true,
+  "marcador": "4-2"
  },
  "1635749|Corners Over Under|Over 9.5": {
   "partido_id": 1635749,
@@ -18257,7 +18260,8 @@
   "movimiento": -0.135,
   "ventaja": 0.211,
   "prob_aprendida": 0.544,
-  "acierto": null
+  "acierto": true,
+  "marcador": "4-2"
  },
  "1635749|Away Corners Over/Under|Over 2.5": {
   "partido_id": 1635749,
@@ -18279,7 +18283,8 @@
   "movimiento": null,
   "ventaja": 0.296,
   "prob_aprendida": 0.498,
-  "acierto": null
+  "acierto": true,
+  "marcador": "4-2"
  },
  "1563314|Home Team Total Cards|Over 1.5": {
   "partido_id": 1563314,
@@ -18301,7 +18306,8 @@
   "movimiento": null,
   "ventaja": 0.133,
   "prob_aprendida": 0.536,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-1"
  },
  "1636394|Home Team Total Cards|Over 1.5": {
   "partido_id": 1636394,
@@ -18319,10 +18325,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": null,
+  "valor_mercado": -0.049,
   "movimiento": null,
   "ventaja": 0.272,
-  "prob_aprendida": 0.539,
+  "prob_aprendida": 0.628,
   "acierto": null
  },
  "1636263|Home Corners Over/Under|Over 2.5": {
@@ -18344,7 +18350,7 @@
   "valor_mercado": 0.059,
   "movimiento": null,
   "ventaja": 0.183,
-  "prob_aprendida": 0.588,
+  "prob_aprendida": 0.6,
   "acierto": null
  },
  "1636216|Home Corners Over/Under|Over 2.5": {
@@ -18366,7 +18372,7 @@
   "valor_mercado": 0.047,
   "movimiento": null,
   "ventaja": 0.113,
-  "prob_aprendida": 0.582,
+  "prob_aprendida": 0.593,
   "acierto": null
  },
  "1570059|Corners Over Under|Over 8.5": {
@@ -18388,7 +18394,7 @@
   "valor_mercado": 0.017,
   "movimiento": null,
   "ventaja": 0.188,
-  "prob_aprendida": 0.557,
+  "prob_aprendida": 0.578,
   "acierto": null
  },
  "1575565|Corners Over Under|Over 9.5": {
@@ -18410,7 +18416,7 @@
   "valor_mercado": -0.011,
   "movimiento": null,
   "ventaja": 0.187,
-  "prob_aprendida": 0.545,
+  "prob_aprendida": 0.564,
   "acierto": null
  },
  "1570068|Away Corners Over/Under|Over 3.5": {
@@ -18432,7 +18438,51 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.195,
-  "prob_aprendida": 0.508,
+  "prob_aprendida": 0.523,
+  "acierto": null
+ },
+ "1636237|Away Corners Over/Under|Over 2.5": {
+  "partido_id": 1636237,
+  "fecha": "2026-12-10T21:00",
+  "competicion": "Europa League",
+  "local": "Bournemouth",
+  "visitante": "Plzen",
+  "mercado": "Away Corners Over/Under",
+  "opcion": "Over 2.5",
+  "tipo": "corners",
+  "texto": "Plzen hace más de 2,5 córners",
+  "cuota": 1.62,
+  "frecuencia": 0.765,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.11,
+  "movimiento": null,
+  "ventaja": 0.147,
+  "prob_aprendida": 0.489,
+  "acierto": null
+ },
+ "1636281|Away Team Total Cards|Over 1.5": {
+  "partido_id": 1636281,
+  "fecha": "2026-12-10T21:00",
+  "competicion": "Europa League",
+  "local": "Lech Poznan",
+  "visitante": "Ferencvarosi TC",
+  "mercado": "Away Team Total Cards",
+  "opcion": "Over 1.5",
+  "tipo": "tarjetas",
+  "texto": "Ferencvarosi TC ve más de 1,5 tarjetas",
+  "cuota": 1.73,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.036,
+  "movimiento": null,
+  "ventaja": 0.172,
+  "prob_aprendida": 0.461,
   "acierto": null
  }
 }

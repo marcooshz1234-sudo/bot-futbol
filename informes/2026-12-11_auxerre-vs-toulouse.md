@@ -1,20 +1,20 @@
 # Auxerre – Toulouse
 **Ligue 1** · Regular Season - 14 · 11/12/2026 20:45 (hora España) · Stade de l'Abbé-Deschamps
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:36_
+_Actualizadas: 09/12 01:35_
 
 - **1X2:** 1 **4.00**  ·  X **3.60**  ·  2 **1.83**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.28**  ·  X2 **1.22**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.22** · menos **4.33**
-    - 2,5: más **1.73** · menos **2.10**
-    - 3,5: más **2.75** · menos **1.44**
-    - 4,5: más **5.00** · menos **1.17**
+    - 0,5: más **1.05** · menos **11.00**
+    - 1,5: más **1.25** · menos **4.00**
+    - 2,5: más **1.80** · menos **2.00**
+    - 3,5: más **3.00** · menos **1.40**
+    - 4,5: más **5.50** · menos **1.14**
     - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
@@ -112,7 +112,8 @@ _Actualizadas: 08/12 01:36_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Auxerre:** B. Okoh (baja, Jumpers Knee)
+**Auxerre:** K. Danois (baja, Hip Injury); A. Diousse (baja, Knee Injury); R. Faivre (baja, Hamstring Injury); S. Fofana (baja, Groin Injury); D. Namaso (baja, Ankle Injury); B. Okoh (baja, Knee Injury - ACL); L. Sy (baja, Knee Injury); A. Tuanzebe (baja, Red Card)
+**Toulouse:** G. Bakhouche Piernas (baja, Inactive); R. Nicolaisen (baja, Knee Injury); D. Odogu (baja, Inactive); I. Diallo (duda, Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-02-01 · Ligue 1: Toulouse 0-0 Auxerre

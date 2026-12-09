@@ -1,7 +1,7 @@
 # Lazio – AS Roma
 **Serie A** · Regular Season - 15 · 13/12/2026 12:30 (hora España) · Stadio Olimpico
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:37_
@@ -59,53 +59,53 @@ _Actualizadas: 08/12 01:37_
 ## Estadísticas de equipo
 | | Lazio (total) | Lazio en casa | AS Roma (total) | AS Roma fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 8 | 19 | 10 |
-| Forma (últimos 5) | EVVEV | EVVVV | DVEVV | DEVDV |
-| Balance | 11V 3E 1D | 5V 2E 1D | 11V 5E 3D | 4V 4E 2D |
-| Goles a favor / partido | 2,13 | 1,88 | 2,74 | 2,40 |
-| Goles en contra / partido | 0,93 | 1,12 | 1,16 | 1,30 |
-| Goles a favor 1ª parte | 1,07 | 1,00 | 1,37 | 1,30 |
-| Goles a favor 2ª parte | 1,07 | 0,88 | 1,37 | 1,10 |
-| Goles en contra 1ª parte | 0,33 | 0,38 | 0,26 | 0,30 |
-| Goles en contra 2ª parte | 0,60 | 0,75 | 0,89 | 1,00 |
-| Más de 1,5 goles | 87% | 88% | 89% | 80% |
-| Más de 2,5 goles | 67% | 75% | 74% | 60% |
-| Más de 3,5 goles | 27% | 38% | 63% | 60% |
-| Ambos marcan | 60% | 62% | 53% | 60% |
-| Portería a cero | 33% | 25% | 42% | 30% |
-| Se queda sin marcar | 7% | 12% | 11% | 20% |
-| xG a favor | 1,55 | 1,53 | 2,38 | 2,18 |
-| xG en contra | 1,29 | 1,20 | 1,39 | 1,66 |
-| Tiros / partido | 14,6 | 14,8 | 17,9 | 14,4 |
-| Tiros a puerta / partido | 4,7 | 4,8 | 6,4 | 5,2 |
+| Partidos analizados | 15 | 8 | 20 | 10 |
+| Forma (últimos 5) | EVVEV | EVVVV | EDVEV | DEVDV |
+| Balance | 11V 3E 1D | 5V 2E 1D | 11V 6E 3D | 4V 4E 2D |
+| Goles a favor / partido | 2,13 | 1,88 | 2,60 | 2,40 |
+| Goles en contra / partido | 0,93 | 1,12 | 1,10 | 1,30 |
+| Goles a favor 1ª parte | 1,07 | 1,00 | 1,30 | 1,30 |
+| Goles a favor 2ª parte | 1,07 | 0,88 | 1,30 | 1,10 |
+| Goles en contra 1ª parte | 0,33 | 0,38 | 0,25 | 0,30 |
+| Goles en contra 2ª parte | 0,60 | 0,75 | 0,85 | 1,00 |
+| Más de 1,5 goles | 87% | 88% | 85% | 80% |
+| Más de 2,5 goles | 67% | 75% | 70% | 60% |
+| Más de 3,5 goles | 27% | 38% | 60% | 60% |
+| Ambos marcan | 60% | 62% | 50% | 60% |
+| Portería a cero | 33% | 25% | 45% | 30% |
+| Se queda sin marcar | 7% | 12% | 15% | 20% |
+| xG a favor | 1,55 | 1,53 | 2,31 | 2,18 |
+| xG en contra | 1,29 | 1,20 | 1,40 | 1,66 |
+| Tiros / partido | 14,6 | 14,8 | 17,6 | 14,4 |
+| Tiros a puerta / partido | 4,7 | 4,8 | 6,2 | 5,2 |
 | Tiros recibidos | 11,9 | 11,6 | 12,2 | 13,5 |
 | Tiros a puerta recibidos | 4,7 | 4,8 | 4,5 | 5,4 |
 | Posesión media % | 56 | 59 | 57 | 53 |
 | Córners a favor | 5,7 | 5,9 | 5,9 | 5,2 |
-| Córners en contra | 4,0 | 3,4 | 3,3 | 3,1 |
-| Córners a favor 1ª parte | 2,4 | 2,2 | 3,1 | 2,5 |
-| Córners a favor 2ª parte | 3,3 | 3,6 | 2,8 | 2,7 |
+| Córners en contra | 4,0 | 3,4 | 3,4 | 3,1 |
+| Córners a favor 1ª parte | 2,4 | 2,2 | 3,0 | 2,5 |
+| Córners a favor 2ª parte | 3,3 | 3,6 | 2,9 | 2,7 |
 | Córners totales del partido | 9,7 | 9,2 | 9,2 | 8,3 |
 | Córners totales 1ª parte | 4,6 | 4,1 | 4,3 | 3,9 |
-| Córners totales 2ª parte | 5,1 | 5,1 | 4,9 | 4,4 |
-| Más de 8,5 córners | 73% | 62% | 53% | 50% |
-| Más de 9,5 córners | 67% | 62% | 42% | 40% |
-| Más de 10,5 córners | 53% | 50% | 42% | 40% |
-| Faltas cometidas | 11,1 | 11,1 | 12,3 | 13,6 |
-| Faltas recibidas | 12,1 | 12,2 | 9,1 | 9,0 |
-| Amarillas propias | 1,5 | 1,6 | 1,8 | 2,3 |
-| Amarillas del rival | 2,4 | 2,0 | 1,5 | 1,4 |
+| Córners totales 2ª parte | 5,1 | 5,1 | 5,0 | 4,4 |
+| Más de 8,5 córners | 73% | 62% | 55% | 50% |
+| Más de 9,5 córners | 67% | 62% | 45% | 40% |
+| Más de 10,5 córners | 53% | 50% | 40% | 40% |
+| Faltas cometidas | 11,1 | 11,1 | 12,7 | 13,6 |
+| Faltas recibidas | 12,1 | 12,2 | 9,3 | 9,0 |
+| Amarillas propias | 1,5 | 1,6 | 1,9 | 2,3 |
+| Amarillas del rival | 2,4 | 2,0 | 1,7 | 1,4 |
 | Rojas / partido | 0,07 | 0,12 | 0,05 | 0,10 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Lazio | Recibe Lazio | Tarjetas Lazio | Goles AS Roma | Recibe AS Roma | Tarjetas AS Roma |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 1 | 0 | 7 | 1 | 1 |
-| 16-30' | 5 | 3 | 5 | 10 | 2 | 2 |
+| 16-30' | 5 | 3 | 5 | 10 | 2 | 3 |
 | 31-45' | 7 | 1 | 4 | 9 | 2 | 6 |
-| 46-60' | 7 | 3 | 3 | 8 | 7 | 11 |
-| 61-75' | 4 | 4 | 3 | 7 | 1 | 8 |
-| 76-90' | 5 | 2 | 8 | 12 | 9 | 9 |
+| 46-60' | 7 | 3 | 3 | 8 | 7 | 12 |
+| 61-75' | 4 | 4 | 3 | 7 | 1 | 9 |
+| 76-90' | 5 | 2 | 8 | 12 | 9 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -157,33 +157,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de AS Roma
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | Champions League | AS Roma 0-0 Sporting CP | casa | 6-4 | 13 (3) - 13 (4) | 4-5 |
 | 2026-12-04 | Serie A | Bologna 1-0 AS Roma | fuera | 10-3 | 21 (4) - 13 (7) | 5-1 |
 | 2026-11-29 | Serie A | AS Roma 4-0 Monza | casa | 3-4 | 19 (8) - 15 (3) | 2-1 |
 | 2026-11-25 | Champions League | Paris Saint Germain 2-2 AS Roma | fuera | 4-3 | 13 (4) - 15 (4) | 2-0 |
 | 2026-11-21 | Serie A | Parma 1-5 AS Roma | fuera | 8-3 | 19 (9) - 17 (6) | 0-1 |
 | 2026-11-07 | Serie A | AS Roma 3-0 Sassuolo | casa | 12-1 | 28 (9) - 6 (1) | 0-0 |
-| 2026-11-03 | Champions League | Manchester United 3-2 AS Roma | fuera | 1-3 | 7 (4) - 15 (6) | 3-3 |
 
 ## Jugadores de AS Roma
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Hermoso | D | 17 | 1300 | 4 | 0 | 16 | 0,9 | 7 | 0,4 | 16 | 13 | 0,8 | 2 | 0 |
+| Hermoso | D | 18 | 1390 | 4 | 0 | 17 | 0,9 | 7 | 0,4 | 18 | 13 | 0,7 | 3 | 0 |
+| M. Soulé | M | 20 | 1333 | 6 | 6 | 41 | 2,0 | 18 | 0,9 | 1 | 14 | 0,7 | 4 | 0 |
+| B. Cristante | M | 16 | 1318 | 2 | 1 | 20 | 1,2 | 4 | 0,2 | 25 | 8 | 0,5 | 3 | 0 |
 | Wesley | M | 18 | 1273 | 0 | 5 | 6 | 0,3 | 1 | 0,1 | 18 | 17 | 0,9 | 2 | 0 |
-| B. Cristante | M | 15 | 1262 | 2 | 1 | 20 | 1,3 | 4 | 0,3 | 23 | 8 | 0,5 | 3 | 0 |
-| M. Soulé | F | 19 | 1243 | 6 | 6 | 40 | 2,1 | 18 | 0,9 | 1 | 13 | 0,7 | 4 | 0 |
-| D. Malen | F | 18 | 1169 | 18 | 5 | 60 | 3,3 | 34 | 1,9 | 11 | 13 | 0,7 | 3 | 1 |
-| E. Ndicka | D | 16 | 1150 | 1 | 0 | 8 | 0,5 | 1 | 0,1 | 21 | 13 | 0,8 | 1 | 0 |
-| G. Mancini | D | 16 | 1116 | 0 | 2 | 8 | 0,5 | 4 | 0,2 | 29 | 6 | 0,4 | 3 | 0 |
-| N. Molina | M | 15 | 983 | 1 | 2 | 15 | 1,0 | 4 | 0,3 | 6 | 2 | 0,1 | 0 | 0 |
-| M. de Roon | M | 14 | 923 | 1 | 0 | 2 | 0,1 | 1 | 0,1 | 14 | 5 | 0,4 | 3 | 0 |
-| M. Svilar | G | 10 | 900 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
-| L. Balerdi | D | 14 | 875 | 2 | 0 | 12 | 0,9 | 6 | 0,4 | 21 | 5 | 0,4 | 3 | 0 |
-| P. Dybala | M | 12 | 842 | 0 | 4 | 28 | 2,3 | 10 | 0,8 | 4 | 20 | 1,7 | 0 | 0 |
-| Rodrigo Mora | M | 16 | 812 | 5 | 3 | 23 | 1,4 | 11 | 0,7 | 0 | 2 | 0,1 | 0 | 0 |
-| N. Pisilli | M | 18 | 805 | 4 | 0 | 14 | 0,8 | 8 | 0,4 | 9 | 1 | 0,1 | 3 | 0 |
-| M. Koné | M | 12 | 789 | 2 | 1 | 13 | 1,1 | 3 | 0,2 | 13 | 10 | 0,8 | 2 | 0 |
-| E. Lulli | D | 12 | 783 | 2 | 2 | 6 | 0,5 | 2 | 0,2 | 8 | 9 | 0,8 | 1 | 0 |
+| D. Malen | F | 19 | 1259 | 18 | 5 | 62 | 3,3 | 34 | 1,8 | 12 | 14 | 0,7 | 4 | 1 |
+| E. Ndicka | D | 17 | 1240 | 1 | 0 | 8 | 0,5 | 1 | 0,1 | 25 | 17 | 1,0 | 1 | 0 |
+| G. Mancini | D | 17 | 1118 | 0 | 2 | 9 | 0,5 | 5 | 0,3 | 29 | 6 | 0,4 | 3 | 0 |
+| N. Molina | M | 16 | 1066 | 1 | 2 | 15 | 0,9 | 4 | 0,2 | 6 | 2 | 0,1 | 0 | 0 |
+| M. Svilar | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
+| L. Balerdi | D | 15 | 963 | 2 | 0 | 13 | 0,9 | 6 | 0,4 | 25 | 6 | 0,4 | 4 | 0 |
+| M. de Roon | M | 15 | 957 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 16 | 5 | 0,3 | 3 | 0 |
+| P. Dybala | F | 13 | 887 | 0 | 4 | 30 | 2,3 | 10 | 0,8 | 4 | 20 | 1,5 | 0 | 0 |
+| E. Lulli | M | 13 | 873 | 2 | 2 | 6 | 0,5 | 2 | 0,2 | 9 | 12 | 0,9 | 2 | 0 |
+| Rodrigo Mora | M | 17 | 857 | 5 | 3 | 26 | 1,5 | 13 | 0,8 | 0 | 3 | 0,2 | 0 | 0 |
+| M. Koné | M | 13 | 845 | 2 | 1 | 14 | 1,1 | 3 | 0,2 | 16 | 12 | 0,9 | 2 | 0 |
+| N. Pisilli | M | 19 | 839 | 4 | 0 | 14 | 0,7 | 8 | 0,4 | 9 | 2 | 0,1 | 3 | 0 |
 | P. Gollini | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | S. Castro | F | 14 | 523 | 2 | 2 | 22 | 1,6 | 4 | 0,3 | 19 | 10 | 0,7 | 0 | 0 |
-| D. Ghilardi | D | 12 | 401 | 1 | 3 | 5 | 0,4 | 2 | 0,2 | 7 | 5 | 0,4 | 1 | 0 |
+| D. Ghilardi | D | 13 | 408 | 1 | 3 | 5 | 0,4 | 2 | 0,2 | 9 | 5 | 0,4 | 1 | 0 |
 | D. Rensch | M | 10 | 343 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 3 | 0,3 | 2 | 0 |

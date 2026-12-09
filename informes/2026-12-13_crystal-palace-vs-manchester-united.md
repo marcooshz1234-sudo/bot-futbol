@@ -1,7 +1,7 @@
 # Crystal Palace – Manchester United
 **Premier League** · Regular Season - 15 · 13/12/2026 20:00 (hora España) · Selhurst Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 01:38_
@@ -50,52 +50,52 @@ _Actualizadas: 08/12 01:38_
 ## Estadísticas de equipo
 | | Crystal Palace (total) | Crystal Palace en casa | Manchester United (total) | Manchester United fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 10 | 20 | 10 |
-| Forma (últimos 5) | EDDVD | DVDED | VDDED | DEDDD |
-| Balance | 6V 4E 11D | 4V 1E 5D | 4V 6E 10D | 0V 4E 6D |
-| Goles a favor / partido | 1,57 | 1,90 | 1,50 | 0,80 |
-| Goles en contra / partido | 2,00 | 1,80 | 2,15 | 2,20 |
-| Goles a favor 1ª parte | 0,67 | 0,70 | 0,60 | 0,10 |
-| Goles a favor 2ª parte | 0,90 | 1,20 | 0,90 | 0,70 |
-| Goles en contra 1ª parte | 0,90 | 0,70 | 0,90 | 0,80 |
-| Goles en contra 2ª parte | 1,10 | 1,10 | 1,25 | 1,40 |
+| Partidos analizados | 21 | 10 | 21 | 10 |
+| Forma (últimos 5) | EDDVD | DVDED | EVDDE | DEDDD |
+| Balance | 6V 4E 11D | 4V 1E 5D | 4V 7E 10D | 0V 4E 6D |
+| Goles a favor / partido | 1,57 | 1,90 | 1,48 | 0,80 |
+| Goles en contra / partido | 2,00 | 1,80 | 2,10 | 2,20 |
+| Goles a favor 1ª parte | 0,67 | 0,70 | 0,62 | 0,10 |
+| Goles a favor 2ª parte | 0,90 | 1,20 | 0,86 | 0,70 |
+| Goles en contra 1ª parte | 0,90 | 0,70 | 0,86 | 0,80 |
+| Goles en contra 2ª parte | 1,10 | 1,10 | 1,24 | 1,40 |
 | Más de 1,5 goles | 90% | 100% | 95% | 100% |
-| Más de 2,5 goles | 71% | 80% | 65% | 50% |
-| Más de 3,5 goles | 57% | 60% | 55% | 40% |
-| Ambos marcan | 62% | 70% | 60% | 60% |
+| Más de 2,5 goles | 71% | 80% | 62% | 50% |
+| Más de 3,5 goles | 57% | 60% | 52% | 40% |
+| Ambos marcan | 62% | 70% | 62% | 60% |
 | Portería a cero | 19% | 20% | 5% | 0% |
-| Se queda sin marcar | 24% | 10% | 35% | 40% |
-| xG a favor | 1,40 | 1,81 | 1,77 | 1,15 |
-| xG en contra | 1,96 | 2,03 | 1,92 | 2,05 |
-| Tiros / partido | 10,6 | 13,1 | 17,1 | 14,1 |
+| Se queda sin marcar | 24% | 10% | 33% | 40% |
+| xG a favor | 1,40 | 1,81 | 1,75 | 1,15 |
+| xG en contra | 1,96 | 2,03 | 1,94 | 2,05 |
+| Tiros / partido | 10,6 | 13,1 | 16,7 | 14,1 |
 | Tiros a puerta / partido | 4,0 | 4,7 | 5,4 | 3,8 |
-| Tiros recibidos | 16,9 | 16,2 | 12,4 | 14,2 |
+| Tiros recibidos | 16,9 | 16,2 | 13,2 | 14,2 |
 | Tiros a puerta recibidos | 5,9 | 5,8 | 5,2 | 6,4 |
 | Posesión media % | 45 | 50 | 52 | 50 |
-| Córners a favor | 3,1 | 4,3 | 5,2 | 5,1 |
+| Córners a favor | 3,1 | 4,3 | 5,1 | 5,1 |
 | Córners en contra | 6,7 | 5,6 | 4,0 | 4,3 |
 | Córners a favor 1ª parte | 1,4 | 2,2 | 2,0 | 1,9 |
-| Córners a favor 2ª parte | 1,7 | 2,1 | 3,2 | 3,2 |
-| Córners totales del partido | 9,8 | 9,9 | 9,2 | 9,4 |
+| Córners a favor 2ª parte | 1,7 | 2,1 | 3,1 | 3,2 |
+| Córners totales del partido | 9,8 | 9,9 | 9,1 | 9,4 |
 | Córners totales 1ª parte | 3,8 | 4,2 | 3,8 | 3,5 |
-| Córners totales 2ª parte | 6,0 | 5,7 | 5,4 | 5,9 |
-| Más de 8,5 córners | 67% | 80% | 50% | 30% |
-| Más de 9,5 córners | 52% | 60% | 30% | 30% |
-| Más de 10,5 córners | 38% | 40% | 25% | 30% |
-| Faltas cometidas | 10,9 | 10,0 | 11,2 | 10,5 |
-| Faltas recibidas | 10,1 | 11,9 | 12,6 | 11,9 |
-| Amarillas propias | 1,9 | 1,7 | 1,9 | 2,0 |
+| Córners totales 2ª parte | 6,0 | 5,7 | 5,3 | 5,9 |
+| Más de 8,5 córners | 67% | 80% | 48% | 30% |
+| Más de 9,5 córners | 52% | 60% | 29% | 30% |
+| Más de 10,5 córners | 38% | 40% | 24% | 30% |
+| Faltas cometidas | 10,9 | 10,0 | 11,5 | 10,5 |
+| Faltas recibidas | 10,1 | 11,9 | 12,7 | 11,9 |
+| Amarillas propias | 1,9 | 1,7 | 2,0 | 2,0 |
 | Amarillas del rival | 1,9 | 2,7 | 2,0 | 1,9 |
-| Rojas / partido | 0,14 | 0,20 | 0,25 | 0,40 |
+| Rojas / partido | 0,14 | 0,20 | 0,24 | 0,40 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Crystal Palace | Recibe Crystal Palace | Tarjetas Crystal Palace | Goles Manchester United | Recibe Manchester United | Tarjetas Manchester United |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 8 | 1 | 4 | 7 | 1 |
 | 16-30' | 1 | 4 | 3 | 3 | 5 | 4 |
-| 31-45' | 9 | 7 | 8 | 5 | 6 | 7 |
-| 46-60' | 8 | 8 | 8 | 5 | 8 | 6 |
-| 61-75' | 3 | 3 | 11 | 4 | 6 | 8 |
+| 31-45' | 9 | 7 | 8 | 6 | 6 | 7 |
+| 46-60' | 8 | 8 | 8 | 5 | 8 | 8 |
+| 61-75' | 3 | 3 | 11 | 4 | 7 | 8 |
 | 76-90' | 8 | 12 | 12 | 9 | 11 | 20 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -148,33 +148,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Manchester United
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | Champions League | Manchester United 1-1 RB Leipzig | casa | 2-5 | 8 (5) - 28 (7) | 2-3 |
 | 2026-12-05 | Premier League | Manchester United 3-1 Coventry | casa | 4-5 | 24 (10) - 10 (6) | 1-2 |
 | 2026-12-02 | Premier League | Newcastle 2-1 Manchester United | fuera | 3-4 | 13 (3) - 12 (5) | 3-3 |
 | 2026-11-28 | Premier League | Manchester United 0-4 Brentford | casa | 5-5 | 25 (8) - 12 (4) | 3-1 |
 | 2026-11-25 | Champions League | Sporting CP 2-2 Manchester United | fuera | 2-3 | 7 (2) - 11 (4) | 3-2 |
 | 2026-11-22 | Premier League | Liverpool 4-0 Manchester United | fuera | 5-15 | 10 (3) - 28 (11) | 0-1 |
-| 2026-11-08 | Premier League | Manchester United 4-4 Aston Villa | casa | 8-1 | 26 (9) - 12 (6) | 1-1 |
 
 ## Jugadores de Manchester United
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| S. Lammens | G | 19 | 1710 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,1 | 1 | 0 |
-| Bruno Fernandes | M | 19 | 1601 | 9 | 4 | 53 | 2,8 | 19 | 1,0 | 15 | 17 | 0,9 | 4 | 0 |
-| B. Mbeumo | M | 20 | 1532 | 4 | 2 | 34 | 1,7 | 18 | 0,9 | 13 | 18 | 0,9 | 2 | 0 |
+| S. Lammens | G | 20 | 1800 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,1 | 1 | 0 |
+| Bruno Fernandes | M | 20 | 1691 | 9 | 4 | 54 | 2,7 | 20 | 1,0 | 16 | 19 | 0,9 | 4 | 0 |
+| B. Mbeumo | M | 21 | 1622 | 4 | 2 | 36 | 1,7 | 19 | 0,9 | 15 | 20 | 1,0 | 2 | 0 |
+| Diogo Dalot | D | 20 | 1423 | 0 | 1 | 15 | 0,8 | 2 | 0,1 | 19 | 4 | 0,2 | 2 | 0 |
 | Y. Tielemans | M | 19 | 1391 | 1 | 3 | 16 | 0,8 | 5 | 0,3 | 15 | 34 | 1,8 | 1 | 1 |
-| Diogo Dalot | D | 19 | 1386 | 0 | 1 | 15 | 0,8 | 2 | 0,1 | 16 | 4 | 0,2 | 2 | 0 |
-| H. Maguire | D | 17 | 1367 | 0 | 0 | 16 | 0,9 | 5 | 0,3 | 13 | 15 | 0,9 | 6 | 0 |
-| Matheus Cunha | F | 19 | 1121 | 6 | 2 | 30 | 1,6 | 18 | 0,9 | 20 | 28 | 1,5 | 0 | 1 |
+| H. Maguire | D | 18 | 1382 | 0 | 0 | 17 | 0,9 | 6 | 0,3 | 13 | 15 | 0,8 | 6 | 0 |
+| Matheus Cunha | M | 20 | 1196 | 6 | 2 | 31 | 1,6 | 18 | 0,9 | 21 | 29 | 1,4 | 0 | 1 |
 | K. Mainoo | M | 15 | 1104 | 0 | 1 | 7 | 0,5 | 2 | 0,1 | 10 | 12 | 0,8 | 1 | 0 |
 | Lisandro Martínez | D | 15 | 1078 | 1 | 0 | 8 | 0,5 | 4 | 0,3 | 15 | 4 | 0,3 | 2 | 1 |
 | L. Yoro | D | 16 | 1074 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 13 | 5 | 0,3 | 1 | 2 |
+| Andrey Santos | M | 15 | 762 | 0 | 0 | 4 | 0,3 | 2 | 0,1 | 12 | 20 | 1,3 | 4 | 0 |
 | A. Diallo | M | 11 | 697 | 0 | 2 | 19 | 1,7 | 7 | 0,6 | 4 | 11 | 1,0 | 0 | 0 |
-| Andrey Santos | M | 14 | 672 | 0 | 0 | 4 | 0,3 | 2 | 0,1 | 11 | 18 | 1,3 | 4 | 0 |
-| N. Mazraoui | D | 11 | 606 | 0 | 1 | 4 | 0,4 | 0 | 0,0 | 8 | 6 | 0,5 | 0 | 0 |
-| L. Shaw | D | 8 | 605 | 1 | 1 | 3 | 0,4 | 1 | 0,1 | 5 | 1 | 0,1 | 2 | 0 |
-| A. Heaven | D | 10 | 524 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 9 | 10 | 1,0 | 3 | 0 |
-| M. Mount | M | 14 | 521 | 1 | 0 | 14 | 1,0 | 2 | 0,1 | 8 | 13 | 0,9 | 0 | 0 |
+| N. Mazraoui | D | 12 | 681 | 0 | 1 | 4 | 0,3 | 0 | 0,0 | 11 | 6 | 0,5 | 1 | 0 |
+| L. Shaw | D | 9 | 658 | 1 | 1 | 3 | 0,3 | 1 | 0,1 | 7 | 1 | 0,1 | 3 | 0 |
+| A. Heaven | D | 11 | 614 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 9 | 14 | 1,3 | 3 | 0 |
+| M. Mount | M | 15 | 608 | 2 | 0 | 16 | 1,1 | 4 | 0,3 | 10 | 15 | 1,0 | 0 | 0 |
+| P. Dorgu | D | 13 | 535 | 1 | 3 | 10 | 0,8 | 3 | 0,2 | 15 | 12 | 0,9 | 3 | 0 |
+| J. Zirkzee | F | 16 | 521 | 2 | 1 | 19 | 1,2 | 7 | 0,4 | 12 | 8 | 0,5 | 1 | 0 |
 | Marcus Rashford | M | 8 | 502 | 0 | 0 | 13 | 1,6 | 6 | 0,8 | 5 | 8 | 1,0 | 1 | 0 |
-| P. Dorgu | D | 12 | 498 | 1 | 3 | 10 | 0,8 | 3 | 0,2 | 14 | 11 | 0,9 | 3 | 0 |
-| J. Zirkzee | F | 15 | 468 | 2 | 0 | 19 | 1,3 | 7 | 0,5 | 12 | 8 | 0,5 | 1 | 0 |
-| C. Baleba | M | 7 | 397 | 0 | 0 | 7 | 1,0 | 1 | 0,1 | 7 | 10 | 1,4 | 1 | 0 |
+| M. de Ligt | D | 6 | 428 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 4 | 3 | 0,5 | 1 | 0 |

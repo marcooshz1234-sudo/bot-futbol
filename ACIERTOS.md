@@ -1,6 +1,6 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 772 · aciertos: 476 (62%) · beneficio a 1 € por pick: -80.51 €
+Picks ya jugados: 778 · aciertos: 481 (62%) · beneficio a 1 € por pick: -77.87 €
 
 ## Por tipo
 
@@ -9,9 +9,9 @@ Picks ya jugados: 772 · aciertos: 476 (62%) · beneficio a 1 € por pick: -80.
 | goles | 166 | 258 | 64% | -21.20 € |
 | jugador | 163 | 255 | 64% | -29.92 € |
 | resultado | 95 | 152 | 62% | -6.19 € |
+| corners | 25 | 46 | 54% | -4.87 € |
+| tarjetas | 23 | 43 | 53% | -6.39 € |
 | tiros | 8 | 15 | 53% | -1.74 € |
-| tarjetas | 21 | 40 | 52% | -6.85 € |
-| corners | 22 | 43 | 51% | -7.05 € |
 | fueras de juego | 1 | 7 | 14% | -5.56 € |
 | tiros a puerta | 0 | 2 | 0% | -2.00 € |
 
@@ -22,6 +22,7 @@ Picks ya jugados: 772 · aciertos: 476 (62%) · beneficio a 1 € por pick: -80.
 | Player Fouls Committed · Jayden Bogle - 1 | 3 | 3 | 100% |
 | Player Fouls Committed · Omar Marmoush - 1 | 3 | 3 | 100% |
 | Player Fouls Committed · James Hill - 1 | 3 | 3 | 100% |
+| Total Corners (1st Half) · Over 4.5 | 3 | 3 | 100% |
 | To Win Either Half · Home | 13 | 15 | 87% |
 | Goals Over/Under · Over 1.5 | 33 | 42 | 79% |
 | Goals Over/Under · Over 2.5 | 15 | 20 | 75% |
@@ -37,7 +38,7 @@ Picks ya jugados: 772 · aciertos: 476 (62%) · beneficio a 1 € por pick: -80.
 | Player Fouls Committed · Adrien Truffert - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Calvin Bassey - 1 | 2 | 3 | 67% |
 | Corners 1x2 · Away | 2 | 3 | 67% |
-| Home Team Total Cards · Over 1.5 | 15 | 23 | 65% |
+| Home Team Total Cards · Over 1.5 | 17 | 26 | 65% |
 | Match Winner · Home | 19 | 30 | 63% |
 | Total - Home · Over 0.5 | 14 | 23 | 61% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
@@ -45,24 +46,30 @@ Picks ya jugados: 772 · aciertos: 476 (62%) · beneficio a 1 € por pick: -80.
 | Total - Away · Over 0.5 | 29 | 51 | 57% |
 | Shots.1x2 · Away | 5 | 9 | 56% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
+| Corners Over Under · Over 9.5 | 3 | 6 | 50% |
 | Player Fouls Committed · Evanilson - 1 | 2 | 4 | 50% |
 | Both Teams Score · Yes | 13 | 27 | 48% |
 | To Win Either Half · Away | 6 | 13 | 46% |
 | Double Chance · Draw/Away | 13 | 29 | 45% |
 | Away Team Total Cards · Over 1.5 | 3 | 7 | 43% |
 | Away Corners Over/Under · Over 4.5 | 2 | 5 | 40% |
-| Corners Over Under · Over 9.5 | 2 | 5 | 40% |
 | Total Goals/Both Teams To Score · o/yes 2.5 | 3 | 8 | 38% |
+| Away Corners Over/Under · Over 2.5 | 4 | 11 | 36% |
 | Total Shots · Over 26.5 | 1 | 3 | 33% |
 | Player Fouls Committed · Koki Machida - 1 | 1 | 3 | 33% |
-| Away Corners Over/Under · Over 2.5 | 3 | 10 | 30% |
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 | Home Team Total Cards · Over 0.5 | 1 | 6 | 17% |
 
 ## Últimos días
 
-### 2026-12-08 · 1/1
+### 2026-12-08 · 6/7
 - ✅ Amarante hace más córners · 1.40 (1-1)
+- ✅ Villarreal ve más de 1,5 tarjetas · 1.73 (4-2)
+- ✅ Más de 4,5 córners en la 1ª parte en Villarreal–Sabah FA · 1.78 (4-2)
+- ✅ Más de 9,5 córners en Villarreal–Sabah FA · 1.73 (4-2)
+- ✅ Sabah FA hace más de 2,5 córners · 1.67 (4-2)
+- ✅ Millwall ve más de 1,5 tarjetas · 1.73 (2-2)
+- ❌ QPR ve más de 1,5 tarjetas · 1.50 (0-1)
 
 ### 2026-12-07 · 1/2
 - ✅ União de Leiria hace más córners · 1.57 (2-4)

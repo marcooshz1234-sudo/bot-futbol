@@ -1,7 +1,7 @@
 # Stoke City – West Brom
 **Championship** · Regular Season - 21 · 12/12/2026 13:30 (hora España) · Bet365 Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
 _Actualizadas: 08/12 09:19_
@@ -57,41 +57,41 @@ _Actualizadas: 08/12 09:19_
 ## Estadísticas de equipo
 | | Stoke City (total) | Stoke City en casa | West Brom (total) | West Brom fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 12 | 21 | 12 |
-| Forma (últimos 5) | VDVVV | VVVVE | VVVEV | VVEVE |
-| Balance | 13V 3E 5D | 8V 2E 2D | 12V 5E 4D | 7V 2E 3D |
-| Goles a favor / partido | 1,48 | 1,58 | 1,76 | 1,92 |
+| Partidos analizados | 21 | 12 | 22 | 12 |
+| Forma (últimos 5) | VDVVV | VVVVE | EVVVE | VVEVE |
+| Balance | 13V 3E 5D | 8V 2E 2D | 12V 6E 4D | 7V 2E 3D |
+| Goles a favor / partido | 1,48 | 1,58 | 1,73 | 1,92 |
 | Goles en contra / partido | 1,00 | 0,67 | 1,05 | 1,25 |
-| Goles a favor 1ª parte | 0,81 | 0,92 | 0,67 | 0,75 |
-| Goles a favor 2ª parte | 0,67 | 0,67 | 1,10 | 1,17 |
-| Goles en contra 1ª parte | 0,29 | 0,17 | 0,43 | 0,33 |
-| Goles en contra 2ª parte | 0,71 | 0,50 | 0,62 | 0,92 |
-| Más de 1,5 goles | 71% | 67% | 76% | 83% |
-| Más de 2,5 goles | 52% | 42% | 52% | 67% |
-| Más de 3,5 goles | 19% | 17% | 38% | 50% |
-| Ambos marcan | 57% | 42% | 67% | 75% |
-| Portería a cero | 38% | 58% | 24% | 17% |
-| Se queda sin marcar | 10% | 8% | 10% | 8% |
-| xG a favor | 1,08 | 1,24 | 1,78 | 1,69 |
-| xG en contra | 1,39 | 1,05 | 1,29 | 1,54 |
-| Tiros / partido | 12,0 | 12,7 | 13,4 | 12,0 |
-| Tiros a puerta / partido | 3,9 | 4,0 | 4,5 | 4,5 |
-| Tiros recibidos | 14,1 | 11,8 | 11,3 | 13,3 |
-| Tiros a puerta recibidos | 4,2 | 3,8 | 3,7 | 4,5 |
+| Goles a favor 1ª parte | 0,81 | 0,92 | 0,68 | 0,75 |
+| Goles a favor 2ª parte | 0,67 | 0,67 | 1,05 | 1,17 |
+| Goles en contra 1ª parte | 0,29 | 0,17 | 0,41 | 0,33 |
+| Goles en contra 2ª parte | 0,71 | 0,50 | 0,64 | 0,92 |
+| Más de 1,5 goles | 71% | 67% | 77% | 83% |
+| Más de 2,5 goles | 52% | 42% | 50% | 67% |
+| Más de 3,5 goles | 19% | 17% | 36% | 50% |
+| Ambos marcan | 57% | 42% | 68% | 75% |
+| Portería a cero | 38% | 58% | 23% | 17% |
+| Se queda sin marcar | 10% | 8% | 9% | 8% |
+| xG a favor | 1,08 | 1,24 | 1,80 | 1,69 |
+| xG en contra | 1,39 | 1,05 | 1,26 | 1,54 |
+| Tiros / partido | 12,0 | 12,7 | 13,6 | 12,0 |
+| Tiros a puerta / partido | 3,9 | 4,0 | 4,6 | 4,5 |
+| Tiros recibidos | 14,1 | 11,8 | 11,6 | 13,3 |
+| Tiros a puerta recibidos | 4,2 | 3,8 | 3,6 | 4,5 |
 | Posesión media % | 46 | 49 | 56 | 53 |
 | Córners a favor | 4,1 | 4,6 | 5,6 | 5,1 |
-| Córners en contra | 5,4 | 4,3 | 5,1 | 5,5 |
+| Córners en contra | 5,4 | 4,3 | 5,3 | 5,5 |
 | Córners a favor 1ª parte | 2,4 | 2,6 | 2,5 | 2,2 |
 | Córners a favor 2ª parte | 1,7 | 2,0 | 3,1 | 2,8 |
-| Córners totales del partido | 9,5 | 8,9 | 10,7 | 10,6 |
-| Córners totales 1ª parte | 4,8 | 4,4 | 4,6 | 4,7 |
+| Córners totales del partido | 9,5 | 8,9 | 10,9 | 10,6 |
+| Córners totales 1ª parte | 4,8 | 4,4 | 4,8 | 4,7 |
 | Córners totales 2ª parte | 4,8 | 4,5 | 6,1 | 5,9 |
-| Más de 8,5 córners | 57% | 50% | 76% | 75% |
-| Más de 9,5 córners | 48% | 33% | 62% | 67% |
-| Más de 10,5 córners | 38% | 25% | 52% | 50% |
-| Faltas cometidas | 13,0 | 12,4 | 10,3 | 10,2 |
-| Faltas recibidas | 11,3 | 11,3 | 13,3 | 13,1 |
-| Amarillas propias | 2,0 | 1,6 | 1,7 | 1,6 |
+| Más de 8,5 córners | 57% | 50% | 77% | 75% |
+| Más de 9,5 córners | 48% | 33% | 64% | 67% |
+| Más de 10,5 córners | 38% | 25% | 55% | 50% |
+| Faltas cometidas | 13,0 | 12,4 | 10,5 | 10,2 |
+| Faltas recibidas | 11,3 | 11,3 | 13,4 | 13,1 |
+| Amarillas propias | 2,0 | 1,6 | 1,6 | 1,6 |
 | Amarillas del rival | 2,1 | 2,3 | 1,9 | 1,6 |
 | Rojas / partido | 0,14 | 0,08 | 0,05 | 0,08 |
 
@@ -99,11 +99,11 @@ _Actualizadas: 08/12 09:19_
 | Tramo | Goles Stoke City | Recibe Stoke City | Tarjetas Stoke City | Goles West Brom | Recibe West Brom | Tarjetas West Brom |
 |---|---|---|---|---|---|---|
 | 1-15' | 5 | 2 | 1 | 2 | 3 | 3 |
-| 16-30' | 6 | 3 | 6 | 9 | 2 | 3 |
+| 16-30' | 6 | 3 | 6 | 10 | 2 | 3 |
 | 31-45' | 6 | 1 | 14 | 3 | 4 | 10 |
-| 46-60' | 7 | 3 | 3 | 5 | 4 | 5 |
+| 46-60' | 7 | 3 | 3 | 5 | 5 | 5 |
 | 61-75' | 2 | 4 | 10 | 7 | 4 | 8 |
-| 76-90' | 5 | 8 | 12 | 11 | 5 | 9 |
+| 76-90' | 5 | 8 | 12 | 11 | 5 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -155,33 +155,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de West Brom
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | Championship | West Brom 1-1 Cardiff | casa | 6-9 | 18 (7) - 17 (2) | 1-1 |
 | 2026-12-05 | Championship | Portsmouth 0-2 West Brom | fuera | 5-6 | 10 (4) - 10 (2) | 0-3 |
 | 2026-11-28 | Championship | West Brom 1-0 Bristol City | casa | 10-4 | 17 (4) - 7 (1) | 1-1 |
 | 2026-11-25 | Championship | Bolton 1-3 West Brom | fuera | 4-1 | 10 (7) - 10 (2) | 3-1 |
 | 2026-11-21 | Championship | Swansea 2-2 West Brom | fuera | 8-1 | 20 (8) - 12 (6) | 3-5 |
 | 2026-11-07 | Championship | West Brom 3-0 Millwall | casa | 7-4 | 18 (6) - 6 (2) | 1-2 |
-| 2026-11-03 | Championship | West Brom 1-1 Southampton | casa | 3-5 | 17 (5) - 10 (3) | 2-1 |
 
 ## Jugadores de West Brom
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M. O’Leary | G | 20 | 1804 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 0 | 0 |
-| C. Styles | D | 21 | 1803 | 3 | 2 | 14 | 0,7 | 7 | 0,3 | 14 | 19 | 0,9 | 2 | 0 |
+| M. O’Leary | G | 21 | 1894 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 0 | 0 |
+| C. Styles | D | 22 | 1893 | 3 | 2 | 16 | 0,7 | 7 | 0,3 | 15 | 19 | 0,9 | 2 | 0 |
+| J. Molumby | M | 21 | 1588 | 1 | 1 | 23 | 1,1 | 6 | 0,3 | 14 | 24 | 1,1 | 2 | 0 |
+| G. Campbell | D | 19 | 1577 | 0 | 0 | 6 | 0,3 | 1 | 0,1 | 11 | 12 | 0,6 | 2 | 0 |
+| J. Morgan | M | 22 | 1529 | 8 | 5 | 45 | 2,0 | 19 | 0,9 | 34 | 33 | 1,5 | 3 | 0 |
 | I. Price | M | 18 | 1517 | 9 | 3 | 41 | 2,3 | 25 | 1,4 | 7 | 21 | 1,2 | 1 | 0 |
-| J. Molumby | M | 20 | 1498 | 1 | 1 | 22 | 1,1 | 6 | 0,3 | 12 | 23 | 1,1 | 2 | 0 |
-| G. Campbell | D | 18 | 1487 | 0 | 0 | 5 | 0,3 | 0 | 0,0 | 11 | 11 | 0,6 | 2 | 0 |
-| J. Morgan | M | 21 | 1457 | 8 | 5 | 41 | 2,0 | 16 | 0,8 | 32 | 30 | 1,4 | 3 | 0 |
+| C. Mepham | D | 17 | 1333 | 0 | 0 | 5 | 0,3 | 2 | 0,1 | 14 | 5 | 0,3 | 2 | 0 |
 | O. Diakité | M | 17 | 1317 | 0 | 0 | 18 | 1,1 | 1 | 0,1 | 16 | 24 | 1,4 | 5 | 0 |
-| C. Mepham | D | 16 | 1243 | 0 | 0 | 5 | 0,3 | 2 | 0,1 | 10 | 4 | 0,2 | 2 | 0 |
-| F. Myhre | F | 18 | 1150 | 5 | 3 | 16 | 0,9 | 8 | 0,4 | 13 | 14 | 0,8 | 0 | 0 |
-| R. Nzingoula | M | 19 | 1110 | 1 | 0 | 14 | 0,7 | 3 | 0,2 | 23 | 23 | 1,2 | 6 | 0 |
-| N. Phillips | D | 16 | 1066 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 7 | 12 | 0,8 | 4 | 0 |
+| F. Myhre | F | 19 | 1213 | 5 | 3 | 17 | 0,9 | 8 | 0,4 | 13 | 16 | 0,8 | 0 | 0 |
+| R. Nzingoula | M | 20 | 1200 | 1 | 0 | 15 | 0,8 | 3 | 0,1 | 25 | 24 | 1,2 | 6 | 0 |
+| N. Phillips | D | 17 | 1156 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 9 | 14 | 0,8 | 5 | 0 |
+| A. Heggebø | F | 20 | 1007 | 7 | 1 | 24 | 1,2 | 10 | 0,5 | 18 | 13 | 0,7 | 0 | 0 |
 | B. Pereira | D | 12 | 959 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 17 | 17 | 1,4 | 5 | 1 |
-| A. Heggebø | F | 19 | 928 | 6 | 1 | 23 | 1,2 | 9 | 0,5 | 17 | 13 | 0,7 | 0 | 0 |
 | Harry Whitwell | M | 17 | 927 | 2 | 2 | 9 | 0,5 | 6 | 0,4 | 14 | 23 | 1,4 | 3 | 0 |
 | Nolan Galves | D | 7 | 558 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 3 | 5 | 0,7 | 0 | 0 |
-| B. Stewart | F | 17 | 469 | 1 | 0 | 6 | 0,4 | 3 | 0,2 | 6 | 7 | 0,4 | 1 | 0 |
-| C. Townsend | D | 9 | 457 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 3 | 0,3 | 0 | 0 |
-| K. Tunde | M | 11 | 369 | 0 | 1 | 13 | 1,2 | 5 | 0,5 | 7 | 9 | 0,8 | 0 | 0 |
-| Tobias Christopher Collyer | M | 6 | 311 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 1 | 0,2 | 0 | 0 |
+| B. Stewart | F | 18 | 487 | 1 | 0 | 7 | 0,4 | 3 | 0,2 | 6 | 8 | 0,4 | 1 | 0 |
+| C. Townsend | D | 10 | 468 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 3 | 0,3 | 0 | 0 |
+| K. Tunde | M | 12 | 432 | 0 | 1 | 14 | 1,2 | 5 | 0,4 | 8 | 9 | 0,8 | 0 | 0 |
+| Tobias Christopher Collyer | M | 7 | 327 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 1 | 0,1 | 0 | 0 |
 | Matt Ingram | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |

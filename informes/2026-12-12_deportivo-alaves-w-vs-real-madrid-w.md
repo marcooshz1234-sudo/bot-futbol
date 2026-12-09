@@ -1,7 +1,7 @@
 # Deportivo Alavés W – Real Madrid W
 **Liga F** · Regular Season - 14 · 12/12/2026 20:30 (hora España) · Estadio Mendizorrotza
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Deportivo Alavés W (total) | Deportivo Alavés W en casa | Real Madrid W (total) | Real Madrid W fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 6 | 19 | 9 |
-| Forma (últimos 5) | EDVED | VEEDV | VVEVE | VEVED |
-| Balance | 3V 3E 6D | 3V 2E 1D | 12V 6E 1D | 5V 3E 1D |
-| Goles a favor / partido | 0,92 | 1,17 | 2,37 | 2,33 |
-| Goles en contra / partido | 1,58 | 1,50 | 1,47 | 1,78 |
-| Goles a favor 1ª parte | 0,50 | 0,67 | 0,95 | 1,11 |
-| Goles a favor 2ª parte | 0,42 | 0,50 | 1,42 | 1,22 |
-| Goles en contra 1ª parte | 0,50 | 0,83 | 0,74 | 1,00 |
-| Goles en contra 2ª parte | 1,08 | 0,67 | 0,74 | 0,78 |
+| Partidos analizados | 12 | 6 | 20 | 9 |
+| Forma (últimos 5) | EDVED | VEEDV | VVVEV | VEVED |
+| Balance | 3V 3E 6D | 3V 2E 1D | 13V 6E 1D | 5V 3E 1D |
+| Goles a favor / partido | 0,92 | 1,17 | 2,65 | 2,33 |
+| Goles en contra / partido | 1,58 | 1,50 | 1,40 | 1,78 |
+| Goles a favor 1ª parte | 0,50 | 0,67 | 1,05 | 1,11 |
+| Goles a favor 2ª parte | 0,42 | 0,50 | 1,60 | 1,22 |
+| Goles en contra 1ª parte | 0,50 | 0,83 | 0,70 | 1,00 |
+| Goles en contra 2ª parte | 1,08 | 0,67 | 0,70 | 0,78 |
 | Más de 1,5 goles | 67% | 83% | 95% | 100% |
-| Más de 2,5 goles | 42% | 33% | 68% | 56% |
-| Más de 3,5 goles | 25% | 17% | 58% | 56% |
-| Ambos marcan | 50% | 50% | 74% | 67% |
-| Portería a cero | 17% | 33% | 21% | 22% |
-| Se queda sin marcar | 33% | 17% | 11% | 11% |
+| Más de 2,5 goles | 42% | 33% | 70% | 56% |
+| Más de 3,5 goles | 25% | 17% | 60% | 56% |
+| Ambos marcan | 50% | 50% | 70% | 67% |
+| Portería a cero | 17% | 33% | 25% | 22% |
+| Se queda sin marcar | 33% | 17% | 10% | 11% |
 | xG a favor | – | – | 3,63 | 1,33 |
 | xG en contra | – | – | 1,47 | 2,65 |
 | Tiros / partido | – | – | 17,8 | 12,0 |
@@ -50,12 +50,12 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Deportivo Alavés W | Recibe Deportivo Alavés W | Tarjetas Deportivo Alavés W | Goles Real Madrid W | Recibe Real Madrid W | Tarjetas Real Madrid W |
 |---|---|---|---|---|---|---|
-| 1-15' | 0 | 0 | 2 | 6 | 2 | 1 |
+| 1-15' | 0 | 0 | 2 | 7 | 2 | 1 |
 | 16-30' | 5 | 3 | 1 | 4 | 3 | 7 |
-| 31-45' | 1 | 3 | 2 | 8 | 9 | 6 |
+| 31-45' | 1 | 3 | 2 | 10 | 9 | 6 |
 | 46-60' | 1 | 3 | 8 | 5 | 6 | 4 |
-| 61-75' | 2 | 2 | 2 | 8 | 3 | 4 |
-| 76-90' | 2 | 8 | 9 | 14 | 5 | 11 |
+| 61-75' | 2 | 2 | 2 | 12 | 3 | 4 |
+| 76-90' | 2 | 8 | 9 | 15 | 5 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -85,12 +85,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Real Madrid W
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | Liga F | Real Madrid W 8-0 Madrid CFF W | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-22 | Liga F | Granada 1-5 Real Madrid W | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-18 | Champions Femenina | Real Madrid W 3-1 Inter Milano W | casa | 12-5 | 30 (12) - 14 (2) | 2-2 |
 | 2026-11-14 | Liga F | Real Madrid W 3-3 FC Levante Badalona W | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-10 | Champions Femenina | Real Madrid W 3-0 Paris FC W | casa | 5-1 | 23 (9) - 8 (2) | 2-0 |
 | 2026-11-07 | Liga F | Athletic Club W 1-1 Real Madrid W | fuera | –-– | – (–) - – (–) | –-– |
-| 2026-11-01 | Liga F | Sevilla W 1-3 Real Madrid W | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Real Madrid W
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

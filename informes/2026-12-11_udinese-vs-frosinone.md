@@ -1,10 +1,10 @@
 # Udinese – Frosinone
-**Serie A** · Regular Season - 15 · 11/12/2026 20:45 (hora España) · Bluenergy Stadium - Stadio Friuli
+**Serie A** · Regular Season - 15 · 11/12/2026 20:45 (hora España) · Bluenergy Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 01:36_
+_Actualizadas: 09/12 01:35_
 
 - **1X2:** 1 **3.10**  ·  X **3.70**  ·  2 **2.10**
 - **Doble oportunidad:** 1X **1.70**  ·  12 **1.28**  ·  X2 **1.36**
@@ -112,7 +112,8 @@ _Actualizadas: 08/12 01:36_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Udinese:** N. Bertola (baja, Thigh Injury); K. Davis (baja, Thigh Injury); E. Ebosse (baja, Ankle Injury); I. Gueye (baja, Ankle Injury); J. Piotrowski (baja, Calf Injury); A. Zanoli (baja, Thigh Injury)
+**Frosinone:** D. Birligea (baja, Thigh Injury); G. Kvernadze (baja, Calf Injury)
 
 ## Enfrentamientos directos recientes
 - 2024-05-26 · Serie A: Frosinone 0-1 Udinese

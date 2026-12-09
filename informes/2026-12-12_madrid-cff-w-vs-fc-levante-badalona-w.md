@@ -1,7 +1,7 @@
 # Madrid CFF W – FC Levante Badalona W
 **Liga F** · Regular Season - 14 · 12/12/2026 15:30 (hora España) · Estadio Fernando Torres
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 08/12 19:16._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 01:37._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Madrid CFF W (total) | Madrid CFF W en casa | FC Levante Badalona W (total) | FC Levante Badalona W fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 6 | 13 | 7 |
-| Forma (últimos 5) | VDDVE | DVEVV | VVEDD | EDDEV |
-| Balance | 6V 2E 4D | 4V 1E 1D | 4V 3E 6D | 2V 2E 3D |
-| Goles a favor / partido | 1,75 | 1,83 | 1,31 | 1,71 |
-| Goles en contra / partido | 2,00 | 1,17 | 2,00 | 2,00 |
-| Goles a favor 1ª parte | 1,00 | 0,83 | 0,31 | 0,29 |
-| Goles a favor 2ª parte | 0,75 | 1,00 | 1,00 | 1,43 |
-| Goles en contra 1ª parte | 1,00 | 0,50 | 0,62 | 0,29 |
-| Goles en contra 2ª parte | 1,00 | 0,67 | 1,38 | 1,71 |
-| Más de 1,5 goles | 83% | 67% | 69% | 71% |
-| Más de 2,5 goles | 83% | 67% | 69% | 71% |
-| Más de 3,5 goles | 67% | 50% | 54% | 57% |
-| Ambos marcan | 67% | 67% | 46% | 57% |
-| Portería a cero | 25% | 33% | 15% | 14% |
-| Se queda sin marcar | 8% | 0% | 46% | 29% |
+| Partidos analizados | 13 | 6 | 13 | 7 |
+| Forma (últimos 5) | DVDDV | DVEVV | VVEDD | EDDEV |
+| Balance | 6V 2E 5D | 4V 1E 1D | 4V 3E 6D | 2V 2E 3D |
+| Goles a favor / partido | 1,62 | 1,83 | 1,31 | 1,71 |
+| Goles en contra / partido | 2,46 | 1,17 | 2,00 | 2,00 |
+| Goles a favor 1ª parte | 0,92 | 0,83 | 0,31 | 0,29 |
+| Goles a favor 2ª parte | 0,69 | 1,00 | 1,00 | 1,43 |
+| Goles en contra 1ª parte | 1,15 | 0,50 | 0,62 | 0,29 |
+| Goles en contra 2ª parte | 1,31 | 0,67 | 1,38 | 1,71 |
+| Más de 1,5 goles | 85% | 67% | 69% | 71% |
+| Más de 2,5 goles | 85% | 67% | 69% | 71% |
+| Más de 3,5 goles | 69% | 50% | 54% | 57% |
+| Ambos marcan | 62% | 67% | 46% | 57% |
+| Portería a cero | 23% | 33% | 15% | 14% |
+| Se queda sin marcar | 15% | 0% | 46% | 29% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -50,12 +50,12 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Madrid CFF W | Recibe Madrid CFF W | Tarjetas Madrid CFF W | Goles FC Levante Badalona W | Recibe FC Levante Badalona W | Tarjetas FC Levante Badalona W |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 1 | 0 | 2 | 4 | 0 |
+| 1-15' | 3 | 2 | 0 | 2 | 4 | 0 |
 | 16-30' | 3 | 5 | 1 | 0 | 1 | 0 |
-| 31-45' | 6 | 6 | 5 | 2 | 3 | 4 |
+| 31-45' | 6 | 8 | 6 | 2 | 3 | 4 |
 | 46-60' | 2 | 2 | 2 | 3 | 3 | 5 |
-| 61-75' | 5 | 6 | 4 | 5 | 9 | 8 |
-| 76-90' | 2 | 4 | 16 | 5 | 6 | 6 |
+| 61-75' | 5 | 10 | 4 | 5 | 9 | 8 |
+| 76-90' | 2 | 5 | 17 | 5 | 6 | 6 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -73,12 +73,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Madrid CFF W
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | Liga F | Real Madrid W 8-0 Madrid CFF W | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-22 | Liga F | Granad. Tenerife W 0-3 Madrid CFF W | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Liga F | Madrid CFF W 2-3 Edf Logrono W | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-08 | Liga F | Barcelona W 5-1 Madrid CFF W | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-10-31 | Liga F | Madrid CFF W 2-1 Deportivo de La Coruña W | casa | –-– | – (–) - – (–) | –-– |
 | 2026-10-25 | Liga F | Eibar W 2-2 Madrid CFF W | fuera | –-– | – (–) - – (–) | –-– |
-| 2026-10-18 | Liga F | Atletico Madrid W 4-0 Madrid CFF W | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Madrid CFF W
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
