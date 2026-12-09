@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 22:53",
+ "actualizado": "2026-12-09 23:00",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 570,
-   "hoy": -2,
+   "seguidores": 569,
+   "hoy": -3,
    "serie": [
     575,
     573,
@@ -50,17 +50,17 @@
     573,
     571,
     572,
-    570
+    569
    ]
   }
  },
- "total": 5099,
- "total_hoy": 7,
+ "total": 5098,
+ "total_hoy": 6,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "23:00",
+  "hora": "23:30",
   "dia": "2026-12-09",
-  "titulo": "5 picks para mañana"
+  "titulo": "Combi rennes – dinamo zagreb"
  },
  "ayer": {
   "aciertos": 6,
@@ -356,7 +356,7 @@
    "instagram": 59,
    "threads": 4469,
    "facebook": 1,
-   "telegram": 570
+   "telegram": 569
   }
  },
  "tipos_instagram": {
