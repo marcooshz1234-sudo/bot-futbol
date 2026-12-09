@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-09",
- "generado": "2026-12-09T21:39+01:00",
+ "generado": "2026-12-09T22:11+01:00",
  "rango": [
   "2026-12-09",
   "2026-12-12"
@@ -299,7 +299,7 @@
      "texto": "Jorge De Frutos: 2+ remates",
      "cuota": 1.67,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,72 por 90' (3-3-2-4-2-1)",
+     "dato": "cumple 5/6 siendo titular · 2,48 por 90' (3-2-4-2-1-2)",
      "nota": 0.934,
      "equipo": "Rayo Vallecano",
      "lado": "V",
@@ -345,9 +345,21 @@
      "nota": 0.9212487094758987,
      "partido": "Malaga–Barcelona",
      "hora": "2026-12-12T18:30"
+    },
+    {
+     "sel": "1570489|Home Player Shots|Carlos Dotor - 1",
+     "texto": "Carlos Dotor: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,46 por 90' (1-0-2-1-3-1)",
+     "nota": 0.864,
+     "equipo": "Malaga",
+     "lado": "L",
+     "partido": "Malaga–Barcelona",
+     "hora": "2026-12-12T18:30"
     }
    ],
-   "cuota": 2.79
+   "cuota": 4.02
   },
   {
    "equipo": "Brentford",
@@ -932,6 +944,36 @@
     }
    ],
    "cuota": 2.89
+  },
+  {
+   "equipo": "Le Havre",
+   "liga": "Ligue 1",
+   "partido": "Le Havre–Le Mans",
+   "hora": "2026-12-12T20:45",
+   "logo": "https://media.api-sports.io/football/teams/111.png",
+   "patas": [
+    {
+     "sel": "1552849|Shots.1x2|Home",
+     "texto": "Le Havre remata más que el rival",
+     "cuota": 1.73,
+     "p": 0.699,
+     "dato": "15,4 remates de Le Havre contra 12,2 del rival",
+     "nota": 0.7581579455851756,
+     "partido": "Le Havre–Le Mans",
+     "hora": "2026-12-12T20:45"
+    },
+    {
+     "sel": "1552849|Corners 1x2|Home",
+     "texto": "Le Havre saca más córners",
+     "cuota": 1.73,
+     "p": 0.684,
+     "dato": "5,2 córners de Le Havre contra 3,3 del rival",
+     "nota": 0.7296436978629608,
+     "partido": "Le Havre–Le Mans",
+     "hora": "2026-12-12T20:45"
+    }
+   ],
+   "cuota": 2.99
   },
   {
    "equipo": "Jagiellonia",
@@ -2770,19 +2812,19 @@
      "solo_todo": true
     },
     {
-     "sel": "1557511|Player Fouls Committed|Keane Lewis-Potter - 1",
-     "texto": "Keane Lewis-Potter: comete 1+ falta",
-     "cuota": 1.57,
+     "sel": "1570489|Home Player Shots|Carlos Dotor - 1",
+     "texto": "Carlos Dotor: 1+ remate",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,75 por 90' (1-4-2-1-1-0)",
-     "nota": 0.9140000000000001,
-     "equipo": "Brentford",
-     "lado": "V",
-     "partido": "Fulham–Brentford",
-     "hora": "2026-12-12T16:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/36.png",
-     "logo_v": "https://media.api-sports.io/football/teams/55.png"
+     "dato": "cumple 5/6 siendo titular · 1,46 por 90' (1-0-2-1-3-1)",
+     "nota": 0.864,
+     "equipo": "Malaga",
+     "lado": "L",
+     "partido": "Malaga–Barcelona",
+     "hora": "2026-12-12T18:30",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/535.png",
+     "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
      "sel": "1575249|Double Chance|Draw/Away",
@@ -2815,10 +2857,10 @@
     {
      "sel": "1552849|Double Chance|Draw/Away",
      "texto": "Le Mans o empate",
-     "cuota": 1.44,
+     "cuota": 1.4,
      "p": 0.747,
      "dato": "Le Mans: EVDED en sus últimos 5",
-     "nota": 0.7726274352538487,
+     "nota": 0.7496899069369435,
      "partido": "Le Havre–Le Mans",
      "hora": "2026-12-12T20:45",
      "liga": "Ligue 1",
@@ -2829,9 +2871,9 @@
      "sel": "1570484|Both Teams Score|Yes",
      "texto": "Ambos marcan (Real Betis–Racing Santander)",
      "cuota": 1.44,
-     "p": 0.611,
-     "dato": "marcan los dos en el 44% y el 56% de sus partidos",
-     "nota": 0.611,
+     "p": 0.6,
+     "dato": "marcan los dos en el 40% y el 56% de sus partidos",
+     "nota": 0.6,
      "partido": "Real Betis–Racing Santander",
      "hora": "2026-12-12T21:00",
      "liga": "LaLiga",
@@ -2840,8 +2882,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 35.18,
-   "prob": 0.068,
+   "cuota": 31.37,
+   "prob": 0.067,
    "clave": "dia-2026-12-12-b",
    "titulo": "📅 La del sábado · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2864,8 +2906,8 @@
     {
      "sel": "1570489|Results/Both Teams Score|Away/Yes",
      "texto": "Gana Barcelona y ambos marcan",
-     "cuota": 2.2,
-     "p": 0.448,
+     "cuota": 2.25,
+     "p": 0.444,
      "dato": "Barcelona: VVVDV en sus últimos 5 · se esperan 1,3-3,1 goles",
      "partido": "Malaga–Barcelona",
      "hora": "2026-12-12T18:30",
@@ -2877,8 +2919,8 @@
      "sel": "1570484|Results/Both Teams Score|Home/Yes",
      "texto": "Gana Real Betis y ambos marcan",
      "cuota": 2.25,
-     "p": 0.374,
-     "dato": "Real Betis: DVVDV en sus últimos 5 · se esperan 2,2-1,3 goles",
+     "p": 0.365,
+     "dato": "Real Betis: EDVVD en sus últimos 5 · se esperan 2,1-1,2 goles",
      "partido": "Real Betis–Racing Santander",
      "hora": "2026-12-12T21:00",
      "liga": "LaLiga",
@@ -2886,8 +2928,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 11.88,
-   "prob": 0.065,
+   "cuota": 12.15,
+   "prob": 0.063,
    "clave": "tema-2026-12-12-gana_btts",
    "titulo": "⚽🏆 Gana y ambos marcan · sábado",
    "expl": "El favorito gana y marcan los dos · @10-15",
@@ -3072,7 +3114,7 @@
      "texto": "Jorge De Frutos: 2+ remates",
      "cuota": 1.67,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,72 por 90' (3-3-2-4-2-1)",
+     "dato": "cumple 5/6 siendo titular · 2,48 por 90' (3-2-4-2-1-2)",
      "nota": 0.934,
      "equipo": "Rayo Vallecano",
      "lado": "V",
@@ -3081,21 +3123,6 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/533.png",
      "logo_v": "https://media.api-sports.io/football/teams/728.png"
-    },
-    {
-     "sel": "1552852|Home Player Shots|Achraf Hakimi - 2",
-     "texto": "Achraf Hakimi: 2+ remates",
-     "cuota": 1.62,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,22 por 90' (1-2-2-2-3)",
-     "nota": 0.8593571428571429,
-     "equipo": "Paris Saint Germain",
-     "lado": "L",
-     "partido": "Paris Saint Germain–Paris FC",
-     "hora": "2026-12-12T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/85.png",
-     "logo_v": "https://media.api-sports.io/football/teams/114.png"
     },
     {
      "sel": "1550233|Home Corners Over/Under|Over 4.5",
@@ -3111,12 +3138,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/488.png"
     },
     {
-     "sel": "1570489|Total - Home|Over 0.5",
-     "texto": "Malaga marca",
-     "cuota": 1.67,
-     "p": 0.793,
-     "dato": "marca 1,3 por partido y el rival encaja 1,3",
-     "nota": 0.9212487094758987,
+     "sel": "1570489|Home Player Shots|Carlos Dotor - 1",
+     "texto": "Carlos Dotor: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,46 por 90' (1-0-2-1-3-1)",
+     "nota": 0.864,
+     "equipo": "Malaga",
+     "lado": "L",
      "partido": "Malaga–Barcelona",
      "hora": "2026-12-12T18:30",
      "liga": "LaLiga",
@@ -3139,6 +3168,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/49.png"
     },
     {
+     "sel": "1575249|Away Player Shots Total|Over 14.5",
+     "texto": "Eintracht Frankfurt: más de 14,5 remates",
+     "cuota": 1.8,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (8-12-15-16-21-20-16-27)",
+     "nota": 0.7699999999999999,
+     "lado": "V",
+     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
+     "hora": "2026-12-12T18:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/163.png",
+     "logo_v": "https://media.api-sports.io/football/teams/169.png"
+    },
+    {
      "sel": "1550229|Away Player Shots|Tommaso Pobega - 1",
      "texto": "Tommaso Pobega: 1+ remate",
      "cuota": 1.5,
@@ -3154,12 +3197,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/500.png"
     },
     {
-     "sel": "1552848|ShotOnTarget 1x2|Home",
-     "texto": "Stade Brestois 29 remata más a puerta",
-     "cuota": 1.44,
-     "p": 0.781,
-     "dato": "5,7 remates a puerta de Stade Brestois 29 contra 2,9 del rival",
-     "nota": 0.8308318393181292,
+     "sel": "1552848|Home Player Shots|Pathe Mboup - 2",
+     "texto": "Pathe Mboup: 2+ remates",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 2,95 por 90' (2-3-4-4-3-0)",
+     "nota": 0.84,
+     "equipo": "Stade Brestois 29",
+     "lado": "L",
      "partido": "Stade Brestois 29–Estac Troyes",
      "hora": "2026-12-12T20:45",
      "liga": "Ligue 1",
@@ -3180,8 +3225,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
     }
    ],
-   "cuota": 490.02,
-   "prob": 0.041
+   "cuota": 456.44,
+   "prob": 0.038
   },
   {
    "clave": "todo-2026-12-12-3",
@@ -3189,19 +3234,6 @@
    "expl": "Una pata de cada partido del sábado 12 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1570488|Both Teams Score|Yes",
-     "texto": "Ambos marcan",
-     "cuota": 1.7,
-     "p": 0.691,
-     "dato": "marcan los dos en el 86% y el 67% de sus partidos",
-     "nota": 0.7379055509973741,
-     "partido": "Levante–Alaves",
-     "hora": "2026-12-12T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/539.png",
-     "logo_v": "https://media.api-sports.io/football/teams/542.png"
-    },
     {
      "sel": "1550228|Double Chance|Home/Draw",
      "texto": "Cagliari o empate",
@@ -3276,6 +3308,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/55.png"
     },
     {
+     "sel": "1557513|Corners 1x2|Away",
+     "texto": "Newcastle saca más córners",
+     "cuota": 1.62,
+     "p": 0.711,
+     "dato": "5,8 córners de Newcastle contra 3,5 del rival",
+     "nota": 0.7636413873751988,
+     "partido": "Ipswich–Newcastle",
+     "hora": "2026-12-12T16:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/57.png",
+     "logo_v": "https://media.api-sports.io/football/teams/34.png"
+    },
+    {
      "sel": "1570492|Total - Away|Over 0.5",
      "texto": "Rayo Vallecano marca",
      "cuota": 1.4,
@@ -3317,12 +3362,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/49.png"
     },
     {
-     "sel": "1570489|Both Teams Score|Yes",
-     "texto": "Ambos marcan",
-     "cuota": 1.75,
-     "p": 0.747,
-     "dato": "marcan los dos en el 86% y el 80% de sus partidos",
-     "nota": 0.8499011116519465,
+     "sel": "1570489|Away Player Shots|Marc Bernal - 1",
+     "texto": "Marc Bernal: 1+ remate",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
+     "nota": 0.9060000000000001,
+     "equipo": "Barcelona",
+     "lado": "V",
      "partido": "Malaga–Barcelona",
      "hora": "2026-12-12T18:30",
      "liga": "LaLiga",
@@ -3330,13 +3377,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
-     "sel": "1575249|Away Player Shots Total|Over 14.5",
-     "texto": "Eintracht Frankfurt: más de 14,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (8-12-15-16-21-20-16-27)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
+     "sel": "1575249|Double Chance|Draw/Away",
+     "texto": "Eintracht Frankfurt o empate",
+     "cuota": 1.4,
+     "p": 0.73,
+     "dato": "Eintracht Frankfurt: EEVDD en sus últimos 5",
+     "nota": 0.720498425527553,
      "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
      "hora": "2026-12-12T18:30",
      "liga": "Bundesliga",
@@ -3359,6 +3405,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/500.png"
     },
     {
+     "sel": "1552848|ShotOnTarget 1x2|Home",
+     "texto": "Stade Brestois 29 remata más a puerta",
+     "cuota": 1.44,
+     "p": 0.781,
+     "dato": "5,7 remates a puerta de Stade Brestois 29 contra 2,9 del rival",
+     "nota": 0.8308318393181292,
+     "partido": "Stade Brestois 29–Estac Troyes",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/106.png",
+     "logo_v": "https://media.api-sports.io/football/teams/110.png"
+    },
+    {
      "sel": "1552851|Double Chance|Home/Draw",
      "texto": "Nice o empate",
      "cuota": 1.44,
@@ -3370,24 +3429,10 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/84.png",
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
-    },
-    {
-     "sel": "1552848|Away Player Shots Total|Over 10.5",
-     "texto": "Estac Troyes: más de 10,5 remates",
-     "cuota": 1.73,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (15-12-8-14-8-19-12-16)",
-     "nota": 0.7594999999999998,
-     "lado": "V",
-     "partido": "Stade Brestois 29–Estac Troyes",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/106.png",
-     "logo_v": "https://media.api-sports.io/football/teams/110.png"
     }
    ],
-   "cuota": 613.66,
-   "prob": 0.028
+   "cuota": 331.0,
+   "prob": 0.036
   }
  ],
  "otras_ligas": false,
