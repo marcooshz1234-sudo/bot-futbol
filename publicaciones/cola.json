@@ -6473,7 +6473,14 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "foto_tg": "publicaciones/media/2026-12-09-pick-tip-1.tg.jpg",
     "enviado": "2026-12-09T12:04",
-    "mensaje_id": 801
+    "mensaje_id": 801,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-09-pick-claude-psv-mas25",
@@ -6492,7 +6499,17 @@
     "cuotas": [
       1.44
     ],
-    "nota": "09/12 10:57 Marcos: «voy metiendo estas ya… esas dos primeras me gustan»"
+    "nota": "09/12 10:57 Marcos: «voy metiendo estas ya… esas dos primeras me gustan»",
+    "foto_tg": "publicaciones/media/2026-12-09-pick-claude-psv-mas25.tg.jpg",
+    "enviado": "2026-12-09T12:30",
+    "mensaje_id": 802,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-09-pick-claude-porto-marca",
