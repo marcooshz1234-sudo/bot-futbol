@@ -1,10 +1,49 @@
 # Crystal Palace – Sunderland
 **Carabao Cup** · Quarter-finals · 15/12/2026 20:45 (hora España) · Selhurst Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 09/12 11:00_
+
+- **1X2:** 1 **2.00**  ·  X **3.50**  ·  2 **3.60**
+- **Doble oportunidad:** 1X **1.28**  ·  12 **1.28**  ·  X2 **1.80**
+- **Ambos marcan:** Sí **1.75**  ·  No **2.00**
+- **Goles más/menos:**
+    - 0,5: más **1.05** · menos **11.00**
+    - 1,5: más **1.28** · menos **3.50**
+    - 2,5: más **1.95** · menos **1.85**
+    - 3,5: más **3.25** · menos **1.33**
+    - 4,5: más **6.50** · menos **1.11**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **7.00** · menos **1.10**
+- **Goles del local:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del visitante:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **9.00** · menos **1.07**
+- **1X2 descanso:** 1 **2.60**  ·  X **2.20**  ·  2 **4.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **1.53**  ·  2 **2.25**
+- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **5.00**
+- **Win Both Halves:** 1 **6.00**  ·  2 **15.00**
+- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **7.00**  ·  Home/No **3.50**  ·  Draw/No **11.00**  ·  Away/No **6.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.38**
+- **Away Player Shots On Target Total:** Zavier Gozo **21.00**  ·  Thomas Meunier **51.00**  ·  Quinten Timber **41.00**  ·  Anan Khalaili **41.00**  ·  Malick Fofana **34.00**  ·  Trai Hume **34.00**  ·  Dario Osorio **41.00**  ·  Evann Guessand **9.00**  ·  Oscar Mingueza **67.00**  ·  Brian Brobbey **9.00**  ·  Ismaila Sarr **12.00**  ·  Habib Diarra **34.00**  ·  Timur Tutierov **15.00**  ·  Jack Whittaker **41.00**  ·  Jenson Jones **81.00**  ·  Wilson Isidor **21.00**  ·  Chris Rigg **51.00**  ·  Alan Browne **51.00**  ·  Luke O'Nien **34.00**  ·  Kevin Danso **26.00**  ·  Dayann Methalie **41.00**  ·  Jaydee Canvot **21.00**  ·  Nilson Angulo **29.00**  ·  Chemsdine Talbi **41.00**  ·  Noah Sadiki **81.00**  ·  Cheick Doucoure **67.00**  ·  Enzo Le Fee **41.00**  ·  Reinildo Mandava **23.00**  ·  George King **23.00**  ·  Jocelin Ta Bi **41.00**  ·  Finn Geragusyan **9.00**  ·  Jules Ahoka **34.00**  ·  Tom Proctor **51.00**  ·  Adam Wharton **67.00**  ·  Chris Richards **13.00**  ·  Daichi Kamada **51.00**  ·  Felix Scott **51.00**  ·  Eddie Nketiah **13.00**  ·  Jean-Philippe Mateta **7.50**  ·  Jefferson Lerma **26.00**  ·  Tyrick Mitchell **81.00**  ·  Will Hughes **81.00**  ·  Omar Alderete **17.00**  ·  Sebastian Williams **41.00**  ·  Axel Disasi **21.00**  ·  Nathanael James Kalembo **51.00**  ·  Charlie Walker-Smith **10.00**  ·  Dwight McNeil **41.00**  ·  Ben Chilwell **51.00**  ·  Yeremy Pino **26.00**  ·  Honest Ahanor **21.00**  ·  Trey Ogunsuyi **15.00**  ·  Takehiro Tomiyasu **29.00**  ·  Jorgen Larsen **9.00**  ·  Granit Xhaka **81.00**  ·  Nordi Mukiele **23.00**  ·  Juan Angulo **8.50**
+- **Anytime Goal Scorer:** Zavier Gozo **4.33**  ·  Thomas Meunier **10.00**  ·  Quinten Timber **7.50**  ·  Anan Khalaili **5.00**  ·  Malick Fofana **4.00**  ·  Trai Hume **7.50**  ·  Dario Osorio **4.33**  ·  Evann Guessand **3.25**  ·  Oscar Mingueza **8.00**  ·  Brian Brobbey **3.25**  ·  Ismaila Sarr **3.10**  ·  Habib Diarra **6.00**  ·  Timur Tutierov **4.33**  ·  Jack Whittaker **7.50**  ·  Jenson Jones **11.00**  ·  Wilson Isidor **3.25**  ·  Chris Rigg **6.50**  ·  Alan Browne **8.00**  ·  Luke O'Nien **13.00**  ·  Kevin Danso **15.00**  ·  Dayann Methalie **10.00**  ·  Jaydee Canvot **11.00**  ·  Nilson Angulo **5.00**  ·  Chemsdine Talbi **5.00**  ·  Noah Sadiki **9.00**  ·  Cheick Doucoure **8.00**  ·  Enzo Le Fee **5.00**  ·  Reinildo Mandava **15.00**  ·  George King **13.00**  ·  Jocelin Ta Bi **6.50**  ·  Finn Geragusyan **3.75**  ·  Jules Ahoka **11.00**  ·  Tom Proctor **6.50**  ·  Adam Wharton **8.00**  ·  Chris Richards **11.00**  ·  Daichi Kamada **5.00**  ·  Felix Scott **6.50**  ·  Eddie Nketiah **2.75**  ·  Jean-Philippe Mateta **2.20**  ·  Jefferson Lerma **7.50**  ·  Tyrick Mitchell **10.00**  ·  Will Hughes **9.00**  ·  Omar Alderete **11.00**  ·  Sebastian Williams **7.50**  ·  Axel Disasi **13.00**  ·  Nathanael James Kalembo **8.00**  ·  Charlie Walker-Smith **8.00**  ·  Dwight McNeil **5.00**  ·  Ben Chilwell **8.00**  ·  Yeremy Pino **4.33**  ·  Honest Ahanor **11.00**  ·  Trey Ogunsuyi **3.25**  ·  Takehiro Tomiyasu **13.00**  ·  Jorgen Larsen **2.40**  ·  Granit Xhaka **9.00**  ·  Nordi Mukiele **13.00**  ·  Juan Angulo **3.50**
+- **Player to Score or Assist:** Zavier Gozo **2.62**  ·  Thomas Meunier **5.00**  ·  Quinten Timber **3.10**  ·  Anan Khalaili **3.00**  ·  Malick Fofana **2.60**  ·  Trai Hume **4.50**  ·  Dario Osorio **2.62**  ·  Evann Guessand **2.20**  ·  Oscar Mingueza **3.40**  ·  Brian Brobbey **2.60**  ·  Ismaila Sarr **2.20**  ·  Habib Diarra **4.00**  ·  Timur Tutierov **2.75**  ·  Jack Whittaker **3.75**  ·  Jenson Jones **7.00**  ·  Wilson Isidor **2.75**  ·  Chris Rigg **3.75**  ·  Alan Browne **4.75**  ·  Luke O'Nien **5.50**  ·  Kevin Danso **9.00**  ·  Dayann Methalie **5.00**  ·  Jaydee Canvot **7.00**  ·  Nilson Angulo **3.25**  ·  Chemsdine Talbi **3.10**  ·  Noah Sadiki **5.50**  ·  Cheick Doucoure **4.50**  ·  Enzo Le Fee **3.00**  ·  Reinildo Mandava **8.00**  ·  George King **7.50**  ·  Jocelin Ta Bi **3.75**  ·  Finn Geragusyan **2.88**  ·  Jules Ahoka **6.00**  ·  Tom Proctor **3.40**  ·  Adam Wharton **3.60**  ·  Chris Richards **7.00**  ·  Daichi Kamada **3.00**  ·  Felix Scott **3.10**  ·  Eddie Nketiah **2.10**  ·  Jean-Philippe Mateta **1.83**  ·  Jefferson Lerma **3.75**  ·  Tyrick Mitchell **5.00**  ·  Will Hughes **4.00**  ·  Omar Alderete **8.00**  ·  Sebastian Williams **3.10**  ·  Axel Disasi **9.50**  ·  Nathanael James Kalembo **3.60**  ·  Charlie Walker-Smith **5.00**  ·  Dwight McNeil **2.50**  ·  Ben Chilwell **3.40**  ·  Yeremy Pino **2.40**  ·  Honest Ahanor **6.00**  ·  Trey Ogunsuyi **2.40**  ·  Takehiro Tomiyasu **5.00**  ·  Jorgen Larsen **1.91**  ·  Granit Xhaka **3.75**  ·  Nordi Mukiele **4.33**  ·  Juan Angulo **2.75**
 
 ## Estadísticas de equipo
 | | Crystal Palace (total) | Crystal Palace en casa | Sunderland (total) | Sunderland fuera |

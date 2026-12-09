@@ -1,38 +1,38 @@
 # Egnatia Rrogozhinë – Kauno Žalgiris
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Egnatia Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 01:35_
+_Actualizadas: 09/12 10:59_
 
-- **1X2:** 1 **1.80**  ·  X **3.60**  ·  2 **4.20**
-- **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **1.95**
+- **1X2:** 1 **1.75**  ·  X **3.50**  ·  2 **4.75**
+- **Doble oportunidad:** 1X **1.18**  ·  12 **1.28**  ·  X2 **2.00**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **13.00**
+    - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.25** · menos **3.75**
     - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **3.00** · menos **1.36**
     - 4,5: más **5.50** · menos **1.14**
-    - 5,5: más **13.00** · menos **1.04**
+    - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **6.50** · menos **1.11**
 - **Goles del local:**
-    - 0,5: más **1.17** · menos **5.00**
+    - 0,5: más **1.14** · menos **5.50**
     - 1,5: más **1.80** · menos **1.91**
     - 2,5: más **3.50** · menos **1.28**
-    - 3,5: más **9.00** · menos **1.07**
+    - 3,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
     - 0,5: más **1.44** · menos **2.62**
-    - 1,5: más **3.25** · menos **1.33**
-    - 2,5: más **9.00** · menos **1.07**
+    - 1,5: más **3.40** · menos **1.30**
+    - 2,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
     - 9,5: más **2.00** · menos **1.80**
 - **Córners 1X2:** 1 **1.25**  ·  X **10.00**  ·  2 **4.75**
-- **1X2 descanso:** 1 **2.38**  ·  X **2.30**  ·  2 **4.50**
+- **1X2 descanso:** 1 **2.38**  ·  X **2.30**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.00** · menos **1.73**
@@ -40,17 +40,17 @@ _Actualizadas: 09/12 01:35_
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **1.44**  ·  2 **2.38**
-- **To Score In Both Halves By Teams:** 1 **2.75**  ·  2 **5.00**
-- **Win Both Halves:** 1 **5.50**  ·  2 **17.00**
-- **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **4.75**  ·  Away/Yes **7.50**  ·  Home/No **3.25**  ·  Draw/No **12.00**  ·  Away/No **8.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.50**
+- **To Win Either Half:** 1 **1.44**  ·  2 **2.50**
+- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **5.50**
+- **Win Both Halves:** 1 **5.00**  ·  2 **17.00**
+- **Results/Both Teams Score:** Home/Yes **3.60**  ·  Draw/Yes **4.50**  ·  Away/Yes **8.50**  ·  Home/No **3.25**  ·  Draw/No **11.00**  ·  Away/No **9.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.60**
 - **Home Corners Over/Under:**
     - 6,5: más **2.10** · menos **1.67**
 - **Away Corners Over/Under:**
     - 2,5: más **1.67** · menos **2.10**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
-- **Anytime Goal Scorer:** Deivid Hoxha **2.62**  ·  Fedor Cernych **5.00**  ·  Rokas Lekiatas **12.00**  ·  Vykintas Slivka **9.50**  ·  Gratas Sirgedas **8.00**  ·  Numan Ajetovikj **8.50**  ·  Fabien Ourega **5.00**  ·  Amine Benchaib **5.00**  ·  Aldayr Hernandez **15.00**  ·  Tautvydas Burdzilauskas **9.50**  ·  Nosa Iyobosa Edokpolor **11.00**  ·  Anton Tolordava **15.00**  ·  Anthony Kalik **8.00**  ·  Luca Racic **15.00**  ·  Zamiq Aliyev **12.00**  ·  Franco Baldassarra **8.00**  ·  Ibrahim Diabate **5.50**  ·  Ivan Fiolic **6.50**  ·  Lirim Kastrati **15.00**  ·  Eneo Bitri **8.00**  ·  Motiejus Burba **5.00**  ·  Alessandro Albanese **3.00**  ·  Marko Konatar **15.00**  ·  Eljon Sota **8.50**  ·  Ildi Gruda **3.00**  ·  Altin Kryeziu **9.50**  ·  Karim Loukili **3.50**  ·  Joris Moutachy **15.00**  ·  Geralb Smajli **11.00**  ·  Edison Ndreca **8.00**  ·  Albano Aleksi **8.50**  ·  Leon Krekovic **5.00**  ·  Jurguens Montenegro **2.62**  ·  Daniel Adjessa **2.50**  ·  Alessandro Kacbufi **11.00**  ·  Andrey Yago **8.50**  ·  Guillem Jaime **9.50**  ·  Leonardo Ribeiro **4.33**  ·  Reis Bakalli **5.00**  ·  Vejas Pocius **6.50**  ·  Adomas Uzkurnys **9.50**  ·  da Silva Fernando Medeiros **4.33**  ·  Gabriel Debeljuh **3.75**  ·  Yukiyoshi Karashima **7.00**  ·  Abner Renan Oliveira **4.00**  ·  Ledio Beqja **8.50**
+- **Anytime Goal Scorer:** Deivid Hoxha **2.62**  ·  Fedor Cernych **5.50**  ·  Rokas Lekiatas **12.00**  ·  Vykintas Slivka **9.50**  ·  Gratas Sirgedas **7.50**  ·  Numan Ajetovikj **8.50**  ·  Fabien Ourega **5.50**  ·  Amine Benchaib **5.00**  ·  Aldayr Hernandez **15.00**  ·  Tautvydas Burdzilauskas **11.00**  ·  Nosa Iyobosa Edokpolor **11.00**  ·  Anton Tolordava **15.00**  ·  Anthony Kalik **7.50**  ·  Luca Racic **15.00**  ·  Zamiq Aliyev **12.00**  ·  Franco Baldassarra **7.50**  ·  Ibrahim Diabate **5.50**  ·  Ivan Fiolic **6.50**  ·  Lirim Kastrati **15.00**  ·  Eneo Bitri **7.50**  ·  Motiejus Burba **5.00**  ·  Alessandro Albanese **3.00**  ·  Marko Konatar **15.00**  ·  Eljon Sota **8.50**  ·  Ildi Gruda **3.00**  ·  Altin Kryeziu **9.50**  ·  Karim Loukili **3.50**  ·  Joris Moutachy **15.00**  ·  Geralb Smajli **11.00**  ·  Edison Ndreca **7.50**  ·  Albano Aleksi **8.50**  ·  Leon Krekovic **5.00**  ·  Jurguens Montenegro **2.62**  ·  Daniel Adjessa **2.50**  ·  Alessandro Kacbufi **11.00**  ·  Andrey Yago **8.50**  ·  Guillem Jaime **9.50**  ·  Leonardo Ribeiro **4.50**  ·  Reis Bakalli **5.00**  ·  Vejas Pocius **6.50**  ·  Adomas Uzkurnys **9.50**  ·  da Silva Fernando Medeiros **4.33**  ·  Gabriel Debeljuh **3.75**  ·  Yukiyoshi Karashima **7.00**  ·  Abner Renan Oliveira **3.75**  ·  Ledio Beqja **8.50**
 
 ## Estadísticas de equipo
 | | Egnatia Rrogozhinë (total) | Egnatia Rrogozhinë en casa | Kauno Žalgiris (total) | Kauno Žalgiris fuera |

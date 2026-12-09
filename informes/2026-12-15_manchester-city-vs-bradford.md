@@ -1,10 +1,10 @@
 # Manchester City – Bradford
 **Carabao Cup** · Quarter-finals · 15/12/2026 20:45 (hora España) · Etihad Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 09:20_
+_Actualizadas: 09/12 11:00_
 
 - **1X2:** 1 **1.11**  ·  X **9.50**  ·  2 **17.00**
 - **Doble oportunidad:** 1X **1.02**  ·  12 **1.07**  ·  X2 **6.50**

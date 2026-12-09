@@ -1,16 +1,15 @@
 # Deportivo de La Coruña W – Real Sociedad W
 **Liga F** · Regular Season - 13 · 09/12/2026 18:00 (hora España) · Cidade Deportiva de Abegondo
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 01:34_
+_Actualizadas: 09/12 10:58_
 
-- **1X2:** 1 **3.40**  ·  X **3.50**  ·  2 **1.83**
+- **1X2:** 1 **3.30**  ·  X **3.50**  ·  2 **1.85**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.22**  ·  X2 **1.25**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **9.00**
     - 1,5: más **1.25** · menos **3.75**
     - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **3.00** · menos **1.36**
@@ -40,11 +39,11 @@ _Actualizadas: 09/12 01:34_
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
 - **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
-- **To Win Either Half:** 1 **2.25**  ·  2 **1.50**
-- **To Score In Both Halves By Teams:** 1 **5.00**  ·  2 **3.00**
-- **Win Both Halves:** 1 **15.00**  ·  2 **5.50**
-- **Results/Both Teams Score:** Home/Yes **7.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **3.75**  ·  Home/No **6.50**  ·  Draw/No **12.00**  ·  Away/No **3.40**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.50**
+- **To Win Either Half:** 1 **2.20**  ·  2 **1.50**
+- **To Score In Both Halves By Teams:** 1 **4.50**  ·  2 **3.00**
+- **Win Both Halves:** 1 **15.00**  ·  2 **6.00**
+- **Results/Both Teams Score:** Home/Yes **6.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **3.75**  ·  Home/No **6.50**  ·  Draw/No **12.00**  ·  Away/No **3.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.50**
 - **Total Corners (1st Half):** Más de 3.5 **1.75**  ·  Menos de 3.5 **2.05**  ·  Exactamente 4 **5.00**  ·  Más de 4 **2.60**  ·  Menos de 4 **2.05**
 
 ## Estadísticas de equipo

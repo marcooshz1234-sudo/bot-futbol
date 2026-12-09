@@ -1,38 +1,38 @@
 # KuPS – CSKA Sofia
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Savon Sanomat Areena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 01:35_
+_Actualizadas: 09/12 10:59_
 
-- **1X2:** 1 **4.50**  ·  X **3.60**  ·  2 **1.73**
-- **Doble oportunidad:** 1X **2.05**  ·  12 **1.28**  ·  X2 **1.18**
+- **1X2:** 1 **4.33**  ·  X **3.60**  ·  2 **1.80**
+- **Doble oportunidad:** 1X **1.95**  ·  12 **1.28**  ·  X2 **1.20**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.00**
     - 2,5: más **1.73** · menos **2.08**
-    - 3,5: más **2.75** · menos **1.40**
-    - 4,5: más **5.50** · menos **1.14**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
     - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.62** · menos **1.44**
+    - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.50** · menos **1.11**
 - **Goles del local:**
-    - 0,5: más **1.44** · menos **2.62**
-    - 1,5: más **3.25** · menos **1.33**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
     - 2,5: más **9.00** · menos **1.07**
 - **Goles del visitante:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.73** · menos **2.00**
     - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
     - 9,5: más **1.90** · menos **1.90**
 - **Córners 1X2:** 1 **2.88**  ·  X **8.50**  ·  2 **1.57**
-- **1X2 descanso:** 1 **4.50**  ·  X **2.30**  ·  2 **2.38**
+- **1X2 descanso:** 1 **4.33**  ·  X **2.30**  ·  2 **2.38**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **1.91** · menos **1.80**
@@ -42,16 +42,16 @@ _Actualizadas: 09/12 01:35_
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
 - **To Win Either Half:** 1 **2.38**  ·  2 **1.44**
 - **To Score In Both Halves By Teams:** 1 **5.00**  ·  2 **2.62**
-- **Win Both Halves:** 1 **17.00**  ·  2 **5.50**
-- **Results/Both Teams Score:** Home/Yes **7.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.60**  ·  Home/No **8.00**  ·  Draw/No **12.00**  ·  Away/No **3.40**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.62**
+- **Win Both Halves:** 1 **17.00**  ·  2 **5.00**
+- **Results/Both Teams Score:** Home/Yes **7.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.50**  ·  Home/No **8.00**  ·  Draw/No **12.00**  ·  Away/No **3.40**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.62**
 - **Home Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
 - **Away Corners Over/Under:**
     - 5,5: más **2.00** · menos **1.73**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
 - **Away Player Shots On Target Total:** Leo Pereira Augusto **26.00**  ·  Facundo Rodriguez **21.00**  ·  Angelo Martino **17.00**  ·  Ayman Aiki **26.00**  ·  Jean-Philippe Gbamin **51.00**  ·  Julius Eskesen **34.00**  ·  Tamimou Ouorou **126.00**
-- **Anytime Goal Scorer:** David Pastor **9.50**  ·  Saikou Touray **9.50**  ·  Leo Pereira Augusto **3.00**  ·  Facundo Rodriguez **8.50**  ·  Max Ebong **7.00**  ·  Barry Cotter **7.50**  ·  Ioannis Pittas **2.10**  ·  Clinton Antwi **12.00**  ·  Joslyn Luyeye-Lutumba **4.50**  ·  Petteri Pennanen **4.75**  ·  Saku Savolainen **7.50**  ·  Isaac Solet **4.75**  ·  Jaime Moreno **3.25**  ·  Arttu Heinonen **4.75**  ·  Taneli Hamalainen **15.00**  ·  Bruno Jordao **6.50**  ·  Rasmus Tikkanen **10.00**  ·  Piotr Parzyszek **3.75**  ·  Arttu Lotjonen **15.00**  ·  Samuel Pasanen **7.50**  ·  Bob Armah **7.50**  ·  Mohamed Brahimi **3.00**  ·  Angelo Martino **6.50**  ·  Ayman Aiki **4.33**  ·  Jean-Philippe Gbamin **9.50**  ·  Leandro Godoy **2.00**  ·  Petko Panayotov **4.50**  ·  James Eto'o **7.00**  ·  Andrey Yordanov **5.50**  ·  Teodor Ivanov **10.00**  ·  Julius Eskesen **6.50**  ·  Gustav Engvall **3.00**  ·  Calvin Kabuye **4.75**  ·  Alex Tunchev **8.50**  ·  Joel Zwarts **2.30**  ·  Akseli Puukko **7.00**  ·  Valentin Roman Gasc **6.50**  ·  Vasil Kaymakanov **2.30**  ·  Niilo Kujasalo **7.00**  ·  Brahima Magassa **15.00**  ·  Kasim Adams **15.00**  ·  Saku Heiskanen **15.00**  ·  Dinis Almeida **9.50**  ·  Catalin Itu **4.33**  ·  Tommi Jyry **7.50**  ·  Tamimou Ouorou **7.50**  ·  Stefano Sensi **4.75**  ·  Ricardo Jorginho **7.00**  ·  Georgi Chorbadzhiyski **4.33**
+- **Anytime Goal Scorer:** David Pastor **9.50**  ·  Saikou Touray **9.50**  ·  Leo Pereira Augusto **3.00**  ·  Facundo Rodriguez **8.50**  ·  Max Ebong **7.00**  ·  Barry Cotter **7.50**  ·  Ioannis Pittas **2.10**  ·  Clinton Antwi **12.00**  ·  Joslyn Luyeye-Lutumba **4.50**  ·  Petteri Pennanen **4.75**  ·  Saku Savolainen **7.50**  ·  Isaac Solet **4.75**  ·  Jaime Moreno **3.25**  ·  Arttu Heinonen **4.75**  ·  Taneli Hamalainen **15.00**  ·  Bruno Jordao **6.00**  ·  Rasmus Tikkanen **10.00**  ·  Piotr Parzyszek **3.75**  ·  Arttu Lotjonen **15.00**  ·  Samuel Pasanen **7.50**  ·  Bob Armah **7.50**  ·  Mohamed Brahimi **3.00**  ·  Angelo Martino **6.00**  ·  Ayman Aiki **4.00**  ·  Jean-Philippe Gbamin **9.50**  ·  Leandro Godoy **1.95**  ·  Petko Panayotov **4.50**  ·  James Eto'o **7.00**  ·  Andrey Yordanov **5.50**  ·  Teodor Ivanov **10.00**  ·  Julius Eskesen **6.00**  ·  Gustav Engvall **3.00**  ·  Calvin Kabuye **4.75**  ·  Alex Tunchev **8.50**  ·  Joel Zwarts **2.30**  ·  Akseli Puukko **7.00**  ·  Valentin Roman Gasc **6.00**  ·  Vasil Kaymakanov **2.30**  ·  Niilo Kujasalo **7.00**  ·  Brahima Magassa **15.00**  ·  Kasim Adams **15.00**  ·  Saku Heiskanen **15.00**  ·  Dinis Almeida **9.50**  ·  Catalin Itu **4.00**  ·  Tommi Jyry **7.50**  ·  Tamimou Ouorou **7.50**  ·  Stefano Sensi **4.75**  ·  Ricardo Jorginho **7.00**  ·  Georgi Chorbadzhiyski **4.00**
 
 ## Estadísticas de equipo
 | | KuPS (total) | KuPS en casa | CSKA Sofia (total) | CSKA Sofia fuera |

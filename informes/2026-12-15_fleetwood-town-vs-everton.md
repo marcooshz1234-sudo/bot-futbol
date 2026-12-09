@@ -1,7 +1,7 @@
 # Fleetwood Town – Everton
 **Carabao Cup** · Quarter-finals · 15/12/2026 20:45 (hora España) · Highbury Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 04:47_

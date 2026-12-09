@@ -1,10 +1,50 @@
 # Liverpool – Bournemouth
 **Carabao Cup** · Quarter-finals · 15/12/2026 20:45 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 09/12 11:00_
+
+- **1X2:** 1 **1.70**  ·  X **3.80**  ·  2 **4.50**
+- **Doble oportunidad:** 1X **1.18**  ·  12 **1.25**  ·  X2 **2.10**
+- **Ambos marcan:** Sí **1.70**  ·  No **2.05**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.70** · menos **2.10**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **7.00** · menos **1.10**
+- **Goles del visitante:**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.40** · menos **1.30**
+    - 2,5: más **10.00** · menos **1.06**
+- **1X2 descanso:** 1 **2.20**  ·  X **2.38**  ·  2 **5.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **1.36**  ·  2 **2.62**
+- **To Score In Both Halves By Teams:** 1 **2.50**  ·  2 **5.50**
+- **Win Both Halves:** 1 **4.33**  ·  2 **19.00**
+- **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **4.75**  ·  Away/Yes **8.50**  ·  Home/No **3.00**  ·  Draw/No **13.00**  ·  Away/No **9.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.62**
+- **Away Player Shots On Target Total:** Bradley Barcola **26.00**  ·  Alvaro Rodriguez **11.00**  ·  Lewis Koumas **9.50**  ·  Konstantinos Tsimikas **101.00**  ·  Luke Chambers **41.00**  ·  Ben Doak **34.00**  ·  Antonio Silva **21.00**  ·  Eli Junior Kroupi **15.00**  ·  Julio Soler **151.00**  ·  Bafode Diakite **21.00**  ·  Daniel Jebbison **13.00**  ·  Adrien Truffert **151.00**  ·  Ronald Araujo **12.00**  ·  Juanlu Sanchez **101.00**  ·  Tyler Adams **101.00**  ·  Veljko Milosavljevic **34.00**  ·  Alexis Mac Allister **23.00**  ·  Cody Gakpo **15.00**  ·  Dominik Szoboszlai **41.00**  ·  Federico Chiesa **15.00**  ·  Joe Gomez **21.00**  ·  Ryan Gravenberch **51.00**  ·  Virgil van Dijk **11.00**  ·  Wataru Endo **29.00**  ·  Adam Smith **201.00**  ·  Alex Scott **81.00**  ·  Justin Kluivert **101.00**  ·  Lewis Cook **126.00**  ·  Marcus Tavernier **29.00**  ·  Milos Kerkez **81.00**  ·  Ryan Christie **81.00**  ·  Alexander Isak **8.50**  ·  Rayan Vitor **29.00**  ·  David Brooks **34.00**  ·  James Hill **19.00**  ·  Evanilson **15.00**  ·  Amine Adli **29.00**  ·  Florian Wirtz **34.00**  ·  Jeremie Frimpong **101.00**  ·  Trey Nyoni **23.00**  ·  James McConnell **29.00**  ·  Victor Munoz **41.00**  ·  Jayden Danns **10.00**  ·  Rio Ngumoha **19.00**  ·  Jeremy Jacquet **17.00**
+- **Anytime Goal Scorer:** Bradley Barcola **3.00**  ·  Alvaro Rodriguez **4.50**  ·  Lewis Koumas **2.40**  ·  Konstantinos Tsimikas **10.00**  ·  Luke Chambers **9.00**  ·  Ben Doak **6.00**  ·  Antonio Silva **15.00**  ·  Eli Junior Kroupi **3.00**  ·  Julio Soler **23.00**  ·  Bafode Diakite **15.00**  ·  Daniel Jebbison **4.00**  ·  Adrien Truffert **17.00**  ·  Ronald Araujo **9.00**  ·  Juanlu Sanchez **12.00**  ·  Tyler Adams **17.00**  ·  Veljko Milosavljevic **17.00**  ·  Alexis Mac Allister **6.00**  ·  Cody Gakpo **3.00**  ·  Dominik Szoboszlai **4.50**  ·  Federico Chiesa **3.10**  ·  Joe Gomez **12.00**  ·  Ryan Gravenberch **6.00**  ·  Virgil van Dijk **8.00**  ·  Wataru Endo **7.50**  ·  Adam Smith **23.00**  ·  Alex Scott **9.00**  ·  Justin Kluivert **5.50**  ·  Lewis Cook **15.00**  ·  Marcus Tavernier **4.75**  ·  Milos Kerkez **9.00**  ·  Ryan Christie **9.00**  ·  Alexander Isak **2.30**  ·  Rayan Vitor **4.75**  ·  David Brooks **5.50**  ·  James Hill **15.00**  ·  Evanilson **3.60**  ·  Amine Adli **6.00**  ·  Florian Wirtz **4.50**  ·  Jeremie Frimpong **9.00**  ·  Trey Nyoni **6.00**  ·  James McConnell **6.00**  ·  Victor Munoz **4.50**  ·  Jayden Danns **3.00**  ·  Rio Ngumoha **3.75**  ·  Jeremy Jacquet **10.00**
+- **Player to Score or Assist:** Bradley Barcola **1.83**  ·  Alvaro Rodriguez **2.88**  ·  Lewis Koumas **1.80**  ·  Konstantinos Tsimikas **4.00**  ·  Luke Chambers **3.75**  ·  Ben Doak **3.60**  ·  Antonio Silva **9.00**  ·  Eli Junior Kroupi **2.30**  ·  Julio Soler **12.00**  ·  Bafode Diakite **7.00**  ·  Daniel Jebbison **2.88**  ·  Adrien Truffert **5.50**  ·  Ronald Araujo **5.50**  ·  Juanlu Sanchez **5.00**  ·  Tyler Adams **10.00**  ·  Veljko Milosavljevic **12.00**  ·  Alexis Mac Allister **2.88**  ·  Cody Gakpo **1.95**  ·  Dominik Szoboszlai **2.05**  ·  Federico Chiesa **1.95**  ·  Joe Gomez **4.33**  ·  Ryan Gravenberch **3.40**  ·  Virgil van Dijk **4.50**  ·  Wataru Endo **4.33**  ·  Adam Smith **12.00**  ·  Alex Scott **5.00**  ·  Justin Kluivert **3.20**  ·  Lewis Cook **6.00**  ·  Marcus Tavernier **2.88**  ·  Milos Kerkez **4.33**  ·  Ryan Christie **4.50**  ·  Alexander Isak **1.80**  ·  Rayan Vitor **3.00**  ·  David Brooks **3.20**  ·  James Hill **9.00**  ·  Evanilson **2.50**  ·  Amine Adli **3.50**  ·  Florian Wirtz **2.20**  ·  Jeremie Frimpong **3.00**  ·  Trey Nyoni **3.75**  ·  James McConnell **2.60**  ·  Victor Munoz **2.50**  ·  Jayden Danns **2.05**  ·  Rio Ngumoha **2.25**  ·  Jeremy Jacquet **5.50**
 
 ## Estadísticas de equipo
 | | Liverpool (total) | Liverpool en casa | Bournemouth (total) | Bournemouth fuera |

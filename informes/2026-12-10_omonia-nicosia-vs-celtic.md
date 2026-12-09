@@ -1,10 +1,10 @@
 # Omonia Nicosia – Celtic
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · GSP Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 01:35_
+_Actualizadas: 09/12 10:59_
 
 - **1X2:** 1 **3.10**  ·  X **3.75**  ·  2 **2.15**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.25**  ·  X2 **1.36**

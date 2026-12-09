@@ -1,12 +1,12 @@
 # Brighton – Monaco
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · American Express Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 01:35_
+_Actualizadas: 09/12 10:59_
 
-- **1X2:** 1 **1.50**  ·  X **4.75**  ·  2 **5.25**
+- **1X2:** 1 **1.48**  ·  X **4.75**  ·  2 **5.50**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.18**  ·  X2 **2.50**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
@@ -24,17 +24,17 @@ _Actualizadas: 09/12 01:35_
     - 1,5: más **1.50** · menos **2.50**
     - 2,5: más **2.50** · menos **1.50**
     - 3,5: más **5.00** · menos **1.17**
-    - 4,5: más **13.00** · menos **1.04**
+    - 4,5: más **11.00** · menos **1.05**
 - **Goles del visitante:**
-    - 0,5: más **1.50** · menos **2.50**
+    - 0,5: más **1.53** · menos **2.38**
     - 1,5: más **3.50** · menos **1.28**
-    - 2,5: más **10.00** · menos **1.06**
+    - 2,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
-    - 9,5: más **1.91** · menos **1.80**
+    - 9,5: más **2.00** · menos **1.80**
 - **Córners 1X2:** 1 **1.44**  ·  X **8.50**  ·  2 **3.20**
 - **Tarjetas más/menos:**
     - 3,5: más **1.67** · menos **2.10**
-- **1X2 descanso:** 1 **2.00**  ·  X **2.50**  ·  2 **5.50**
+- **1X2 descanso:** 1 **1.95**  ·  X **2.50**  ·  2 **6.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
     - 1,5: más **1.80** · menos **1.91**
@@ -43,10 +43,10 @@ _Actualizadas: 09/12 01:35_
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
 - **To Win Either Half:** 1 **1.28**  ·  2 **3.00**
-- **To Score In Both Halves By Teams:** 1 **2.20**  ·  2 **6.00**
-- **Win Both Halves:** 1 **3.75**  ·  2 **23.00**
-- **Results/Both Teams Score:** Home/Yes **3.00**  ·  Draw/Yes **6.00**  ·  Away/Yes **8.50**  ·  Home/No **2.75**  ·  Draw/No **17.00**  ·  Away/No **11.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **2.88**
+- **To Score In Both Halves By Teams:** 1 **2.10**  ·  2 **6.00**
+- **Win Both Halves:** 1 **3.50**  ·  2 **23.00**
+- **Results/Both Teams Score:** Home/Yes **3.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **9.50**  ·  Home/No **2.62**  ·  Draw/No **17.00**  ·  Away/No **11.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **2.88**
 - **Home Corners Over/Under:**
     - 5,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**
@@ -56,8 +56,8 @@ _Actualizadas: 09/12 01:35_
     - 1,5: más **1.73** · menos **2.00**
 - **Away Team Total Cards:**
     - 2,5: más **2.25** · menos **1.57**
-- **Away Player Shots On Target Total:** Vanderson Campos **34.00**  ·  Maxim De Cuyper **29.00**  ·  Jaouen Hadjam **17.00**  ·  Mika Biereth **13.00**  ·  Ibrahim Osman **26.00**  ·  Olivier Boscagli **41.00**  ·  Denis Zakaria **13.00**  ·  Folarin Balogun **15.00**  ·  Lamine Camara **81.00**  ·  Mohammed Salisu **21.00**  ·  Takumi Minamino **34.00**  ·  Diego Gomez **29.00**  ·  Ferdi Kadioglu **51.00**  ·  Pape Cabral **29.00**  ·  Zadok Yohanna **15.00**  ·  Michael Svoboda **12.00**  ·  Ilane Toure **26.00**  ·  Oluwafemi Azeez **26.00**  ·  Matthis Abline **21.00**  ·  Pascal Struijk **12.00**  ·  Jordan Teze **34.00**  ·  Christian Mawissa Elebi **23.00**  ·  Edan Diop **26.00**  ·  Alexandr Golovin **34.00**  ·  Nehemiah Oriola **29.00**  ·  Promise David **13.00**  ·  Paris Brunner **9.50**  ·  Luka Vuskovic **8.50**  ·  Malick Yalcouye **15.00**  ·  Flavio Nazinho **21.00**  ·  Joao Pedro Costinha **51.00**  ·  Stanis Idumbo-Muzambo **29.00**  ·  Mamadou Coulibaly **29.00**  ·  Mathys Detourbet **29.00**  ·  Safouane Benzahra **19.00**  ·  Anis Soubeir **34.00**  ·  Shane Nti **26.00**  ·  Younes Ibrahim **15.00**  ·  Melvin Gomes **17.00**  ·  Matt O'Riley **13.00**  ·  Samuel Nibombe **26.00**  ·  Georginio Rutter **9.00**  ·  Jack Hinshelwood **10.00**  ·  Lewis Dunk **11.00**  ·  Mats Wieffer **19.00**  ·  Yankuba Minteh **26.00**  ·  Yasin Ayari **34.00**  ·  Charalampos Kostoulas **7.00**  ·  Eric Dier **21.00**  ·  Chema Andres **10.00**  ·  Pascal Gross **26.00**  ·  Sadibou Sane **21.00**
-- **Anytime Goal Scorer:** Vanderson Campos **11.00**  ·  Maxim De Cuyper **3.50**  ·  Jaouen Hadjam **5.00**  ·  Mika Biereth **4.33**  ·  Ibrahim Osman **2.88**  ·  Olivier Boscagli **10.00**  ·  Denis Zakaria **8.00**  ·  Folarin Balogun **3.25**  ·  Lamine Camara **10.00**  ·  Mohammed Salisu **13.00**  ·  Takumi Minamino **6.00**  ·  Diego Gomez **3.25**  ·  Ferdi Kadioglu **6.00**  ·  Pape Cabral **6.50**  ·  Zadok Yohanna **3.00**  ·  Michael Svoboda **8.00**  ·  Ilane Toure **11.00**  ·  Oluwafemi Azeez **3.25**  ·  Matthis Abline **3.60**  ·  Pascal Struijk **8.00**  ·  Jordan Teze **10.00**  ·  Christian Mawissa Elebi **17.00**  ·  Edan Diop **7.00**  ·  Alexandr Golovin **6.00**  ·  Nehemiah Oriola **3.25**  ·  Promise David **2.38**  ·  Paris Brunner **3.00**  ·  Luka Vuskovic **6.50**  ·  Malick Yalcouye **3.25**  ·  Flavio Nazinho **10.00**  ·  Joao Pedro Costinha **8.00**  ·  Stanis Idumbo-Muzambo **6.50**  ·  Mamadou Coulibaly **7.00**  ·  Mathys Detourbet **7.00**  ·  Safouane Benzahra **5.00**  ·  Anis Soubeir **10.00**  ·  Shane Nti **3.00**  ·  Younes Ibrahim **3.25**  ·  Ilies Belmokhtar **7.00**  ·  Melvin Gomes **13.00**  ·  Matt O'Riley **4.00**  ·  Samuel Nibombe **11.00**  ·  Georginio Rutter **2.38**  ·  Jack Hinshelwood **3.50**  ·  Lewis Dunk **8.00**  ·  Mats Wieffer **6.50**  ·  Yankuba Minteh **3.00**  ·  Yasin Ayari **4.00**  ·  Charalampos Kostoulas **2.20**  ·  Eric Dier **13.00**  ·  Chema Andres **4.33**  ·  Pascal Gross **3.00**  ·  Sadibou Sane **13.00**
+- **Away Player Shots On Target Total:** Vanderson Campos **34.00**  ·  Maxim De Cuyper **29.00**  ·  Jaouen Hadjam **17.00**  ·  Mika Biereth **13.00**  ·  Ibrahim Osman **26.00**  ·  Olivier Boscagli **41.00**  ·  Denis Zakaria **13.00**  ·  Folarin Balogun **17.00**  ·  Lamine Camara **81.00**  ·  Mohammed Salisu **26.00**  ·  Takumi Minamino **41.00**  ·  Diego Gomez **29.00**  ·  Ferdi Kadioglu **51.00**  ·  Pape Cabral **29.00**  ·  Zadok Yohanna **15.00**  ·  Michael Svoboda **12.00**  ·  Ilane Toure **26.00**  ·  Oluwafemi Azeez **23.00**  ·  Matthis Abline **23.00**  ·  Pascal Struijk **12.00**  ·  Jordan Teze **41.00**  ·  Christian Mawissa Elebi **23.00**  ·  Edan Diop **26.00**  ·  Alexandr Golovin **41.00**  ·  Nehemiah Oriola **29.00**  ·  Promise David **13.00**  ·  Paris Brunner **10.00**  ·  Luka Vuskovic **8.50**  ·  Malick Yalcouye **15.00**  ·  Flavio Nazinho **21.00**  ·  Joao Pedro Costinha **51.00**  ·  Stanis Idumbo-Muzambo **29.00**  ·  Mamadou Coulibaly **29.00**  ·  Mathys Detourbet **29.00**  ·  Safouane Benzahra **19.00**  ·  Anis Soubeir **34.00**  ·  Shane Nti **26.00**  ·  Younes Ibrahim **15.00**  ·  Melvin Gomes **17.00**  ·  Matt O'Riley **13.00**  ·  Samuel Nibombe **26.00**  ·  Georginio Rutter **9.00**  ·  Jack Hinshelwood **10.00**  ·  Lewis Dunk **11.00**  ·  Mats Wieffer **19.00**  ·  Yankuba Minteh **26.00**  ·  Yasin Ayari **34.00**  ·  Charalampos Kostoulas **7.00**  ·  Eric Dier **21.00**  ·  Chema Andres **10.00**  ·  Pascal Gross **26.00**  ·  Sadibou Sane **26.00**
+- **Anytime Goal Scorer:** Vanderson Campos **11.00**  ·  Maxim De Cuyper **3.40**  ·  Jaouen Hadjam **5.00**  ·  Mika Biereth **4.33**  ·  Ibrahim Osman **2.88**  ·  Olivier Boscagli **10.00**  ·  Denis Zakaria **8.00**  ·  Folarin Balogun **3.40**  ·  Lamine Camara **10.00**  ·  Mohammed Salisu **17.00**  ·  Takumi Minamino **6.50**  ·  Diego Gomez **3.10**  ·  Ferdi Kadioglu **6.00**  ·  Pape Cabral **6.50**  ·  Zadok Yohanna **3.00**  ·  Michael Svoboda **8.00**  ·  Ilane Toure **11.00**  ·  Oluwafemi Azeez **3.10**  ·  Matthis Abline **4.00**  ·  Pascal Struijk **8.00**  ·  Jordan Teze **11.00**  ·  Christian Mawissa Elebi **17.00**  ·  Edan Diop **7.00**  ·  Alexandr Golovin **6.50**  ·  Nehemiah Oriola **3.10**  ·  Promise David **2.38**  ·  Paris Brunner **3.10**  ·  Luka Vuskovic **6.50**  ·  Malick Yalcouye **3.10**  ·  Flavio Nazinho **10.00**  ·  Joao Pedro Costinha **8.00**  ·  Stanis Idumbo-Muzambo **6.50**  ·  Mamadou Coulibaly **7.00**  ·  Mathys Detourbet **7.00**  ·  Safouane Benzahra **5.00**  ·  Anis Soubeir **10.00**  ·  Shane Nti **3.00**  ·  Younes Ibrahim **3.10**  ·  Ilies Belmokhtar **7.00**  ·  Melvin Gomes **13.00**  ·  Matt O'Riley **4.00**  ·  Samuel Nibombe **11.00**  ·  Georginio Rutter **2.38**  ·  Jack Hinshelwood **3.40**  ·  Lewis Dunk **8.00**  ·  Mats Wieffer **6.50**  ·  Yankuba Minteh **3.00**  ·  Yasin Ayari **4.00**  ·  Charalampos Kostoulas **2.20**  ·  Eric Dier **13.00**  ·  Chema Andres **4.33**  ·  Pascal Gross **3.00**  ·  Sadibou Sane **17.00**
 
 ## Estadísticas de equipo
 | | Brighton (total) | Brighton en casa | Monaco (total) | Monaco fuera |

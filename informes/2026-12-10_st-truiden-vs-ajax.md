@@ -1,18 +1,18 @@
 # St. Truiden – Ajax
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Stayen
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 04:47._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 01:35_
+_Actualizadas: 09/12 10:59_
 
-- **1X2:** 1 **3.50**  ·  X **3.70**  ·  2 **1.95**
-- **Doble oportunidad:** 1X **1.80**  ·  12 **1.28**  ·  X2 **1.28**
-- **Ambos marcan:** Sí **1.53**  ·  No **2.38**
+- **1X2:** 1 **3.50**  ·  X **3.75**  ·  2 **1.95**
+- **Doble oportunidad:** 1X **1.80**  ·  12 **1.25**  ·  X2 **1.28**
+- **Ambos marcan:** Sí **1.50**  ·  No **2.50**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.57** · menos **2.35**
-    - 3,5: más **2.38** · menos **1.53**
+    - 2,5: más **1.53** · menos **2.40**
+    - 3,5: más **2.25** · menos **1.57**
     - 4,5: más **4.00** · menos **1.22**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
@@ -29,28 +29,28 @@ _Actualizadas: 09/12 01:35_
     - 2,5: más **3.40** · menos **1.30**
     - 3,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
-    - 9,5: más **1.95** · menos **1.85**
-- **Córners 1X2:** 1 **2.10**  ·  X **8.00**  ·  2 **1.95**
+    - 9,5: más **1.83** · menos **1.83**
+- **Córners 1X2:** 1 **2.20**  ·  X **8.00**  ·  2 **1.91**
 - **1X2 descanso:** 1 **3.75**  ·  X **2.40**  ·  2 **2.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
+    - 1,5: más **1.73** · menos **2.00**
     - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
-- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
-- **To Win Either Half:** 1 **2.00**  ·  2 **1.53**
+- **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
+- **To Win Either Half:** 1 **2.10**  ·  2 **1.50**
 - **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **2.62**
 - **Win Both Halves:** 1 **13.00**  ·  2 **6.00**
-- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **3.50**  ·  Home/No **7.00**  ·  Draw/No **17.00**  ·  Away/No **4.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.10**
+- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **3.40**  ·  Home/No **8.00**  ·  Draw/No **17.00**  ·  Away/No **4.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.10**
 - **Home Corners Over/Under:**
     - 4,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**
-    - 4,5: más **1.83** · menos **1.83**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
-- **Away Player Shots On Target Total:** Oscar Gloukh **29.00**  ·  Thilo Kehrer **15.00**  ·  Kota Takai **21.00**  ·  Sofyan Amrabat **29.00**  ·  Jofre Torrents **34.00**  ·  Jeremy Kandje Mbambi **12.00**  ·  Alejandro Monserrate **15.00**  ·  Caio Henrique **81.00**  ·  Toluwalase Arokodare **5.50**  ·  Davy Klaassen **17.00**  ·  Youri Baas **15.00**  ·  Anton Gaaei **41.00**  ·  Owen Wijndal **81.00**  ·  Dies Janse **17.00**  ·  Oliver Valaker Edvardsen **13.00**  ·  Marcos Leonardo **12.00**  ·  Nathanael Mbuku **26.00**  ·  Jorthy Mokio **19.00**  ·  Steven Berghuis **51.00**  ·  Daley Blind **81.00**  ·  Viktor Tsygankov **41.00**  ·  Simon Adingra **34.00**  ·  Yves Bissouma **51.00**  ·  Lucas Rosa **67.00**  ·  Julian Brandt **34.00**  ·  Diego Pugno **9.50**  ·  Aaron Bouwman **12.00**  ·  Rayane Bounida **29.00**
-- **Anytime Goal Scorer:** Oscar Gloukh **3.10**  ·  Thilo Kehrer **8.50**  ·  Samed Bazdar **2.75**  ·  Visar Musliu **13.00**  ·  Shogo Taniguchi **11.00**  ·  Kota Takai **11.00**  ·  Kaito Matsuzawa **5.00**  ·  Ryan Merlen **6.00**  ·  Illyes Benachour **3.60**  ·  Jay-David Mbalanda **2.50**  ·  Sofyan Amrabat **6.50**  ·  Jofre Torrents **7.00**  ·  Jeremy Kandje Mbambi **8.50**  ·  Alejandro Monserrate **4.00**  ·  Taiga Hata **7.00**  ·  Ryotaro Araki **3.60**  ·  Caio Henrique **9.50**  ·  Toluwalase Arokodare **2.30**  ·  Robert-Jan Vanwesemael **8.50**  ·  Alouis Diriken **8.00**  ·  Wolke Janssens **11.00**  ·  Abdoulage Sissako **8.00**  ·  Joederik Pupe **8.50**  ·  Ilias Sebaoui **4.00**  ·  Davy Klaassen **4.50**  ·  Youri Baas **8.00**  ·  Anton Gaaei **8.00**  ·  Owen Wijndal **8.00**  ·  Dies Janse **9.50**  ·  Oumar Diouf **2.75**  ·  Oliver Valaker Edvardsen **3.40**  ·  Arbnor Muja **3.60**  ·  Marcos Leonardo **2.50**  ·  Nathanael Mbuku **4.33**  ·  Abdellah Ouazane **4.00**  ·  Nelson Ishiwatari **4.33**  ·  Shion Shinkawa **3.60**  ·  Mohamed Abdalla **3.60**  ·  Frederic Soelle **2.75**  ·  Jorthy Mokio **6.50**  ·  Steven Berghuis **4.50**  ·  Daley Blind **13.00**  ·  Viktor Tsygankov **3.10**  ·  Simon Adingra **3.60**  ·  Yves Bissouma **6.50**  ·  Lucas Rosa **8.00**  ·  Julian Brandt **3.00**  ·  Diego Pugno **2.50**  ·  Aaron Bouwman **7.00**  ·  Rayane Bounida **3.40**
+    - 4,5: más **1.73** · menos **2.00**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
+- **Away Player Shots On Target Total:** Oscar Gloukh **29.00**  ·  Thilo Kehrer **15.00**  ·  Kota Takai **21.00**  ·  Sofyan Amrabat **29.00**  ·  Jofre Torrents **34.00**  ·  Jeremy Kandje Mbambi **12.00**  ·  Alejandro Monserrate **15.00**  ·  Caio Henrique **81.00**  ·  Toluwalase Arokodare **5.50**  ·  Davy Klaassen **17.00**  ·  Youri Baas **15.00**  ·  Anton Gaaei **41.00**  ·  Owen Wijndal **81.00**  ·  Dies Janse **15.00**  ·  Oliver Valaker Edvardsen **13.00**  ·  Marcos Leonardo **12.00**  ·  Nathanael Mbuku **26.00**  ·  Jorthy Mokio **19.00**  ·  Steven Berghuis **51.00**  ·  Daley Blind **81.00**  ·  Viktor Tsygankov **41.00**  ·  Simon Adingra **34.00**  ·  Yves Bissouma **51.00**  ·  Lucas Rosa **67.00**  ·  Julian Brandt **34.00**  ·  Diego Pugno **9.50**  ·  Aaron Bouwman **12.00**  ·  Rayane Bounida **29.00**
+- **Anytime Goal Scorer:** Oscar Gloukh **3.10**  ·  Thilo Kehrer **8.50**  ·  Samed Bazdar **2.88**  ·  Visar Musliu **13.00**  ·  Shogo Taniguchi **11.00**  ·  Kota Takai **11.00**  ·  Kaito Matsuzawa **5.00**  ·  Ryan Merlen **6.00**  ·  Illyes Benachour **3.60**  ·  Jay-David Mbalanda **2.50**  ·  Sofyan Amrabat **6.50**  ·  Jofre Torrents **7.00**  ·  Jeremy Kandje Mbambi **8.50**  ·  Alejandro Monserrate **3.75**  ·  Taiga Hata **7.00**  ·  Ryotaro Araki **3.75**  ·  Caio Henrique **9.50**  ·  Toluwalase Arokodare **2.30**  ·  Robert-Jan Vanwesemael **8.50**  ·  Alouis Diriken **7.50**  ·  Wolke Janssens **11.00**  ·  Abdoulage Sissako **7.50**  ·  Joederik Pupe **8.50**  ·  Ilias Sebaoui **3.75**  ·  Davy Klaassen **4.50**  ·  Youri Baas **7.50**  ·  Anton Gaaei **7.50**  ·  Owen Wijndal **7.50**  ·  Dies Janse **9.50**  ·  Oumar Diouf **2.88**  ·  Oliver Valaker Edvardsen **3.40**  ·  Arbnor Muja **3.60**  ·  Marcos Leonardo **2.50**  ·  Nathanael Mbuku **4.33**  ·  Abdellah Ouazane **3.75**  ·  Nelson Ishiwatari **4.33**  ·  Shion Shinkawa **3.60**  ·  Mohamed Abdalla **3.60**  ·  Frederic Soelle **2.88**  ·  Jorthy Mokio **6.50**  ·  Steven Berghuis **4.50**  ·  Daley Blind **13.00**  ·  Viktor Tsygankov **3.10**  ·  Simon Adingra **3.60**  ·  Yves Bissouma **6.50**  ·  Lucas Rosa **7.50**  ·  Julian Brandt **2.88**  ·  Diego Pugno **2.50**  ·  Aaron Bouwman **7.00**  ·  Rayane Bounida **3.40**
 
 ## Estadísticas de equipo
 | | St. Truiden (total) | St. Truiden en casa | Ajax (total) | Ajax fuera |
