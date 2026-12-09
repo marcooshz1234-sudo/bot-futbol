@@ -127,6 +127,8 @@ def pick_suelto(p):
     pid = p.get("id", "")
     if re.search(r"ganadores|lista|loca-th|escalera|verde|rojo|balance|resumen", pid) or p.get("tarjeta"):
         return False
+    if "-boleto-" in pid:   # 09/12: los boletos de Marcos van a Threads con su captura aunque sean de una pata (16/11)
+        return False
     if not p.get("sel") and (p.get("origen") == "tipster" or "-tip-" in pid):
         # 16/11: copia de un canal sin sel (Crear apuesta de un partido): salió en Threads e Instagram
         try:
