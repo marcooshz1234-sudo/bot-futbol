@@ -22,17 +22,15 @@ class GrandesLigas(unittest.TestCase):
 
     def test_dia_de_grandes(self):
         self.assertTrue(G.dia_de_grandes("2026-11-21", self.tmp))
-        self.assertFalse(G.dia_de_grandes("2026-11-25", self.tmp))   # 1 partido solo no basta
-        (self.tmp / "calendario_39.json").write_text(json.dumps([fx(30 + i, 39, "2026-11-27T20:00:00+00:00") for i in range(4)]))
-        G._CACHE.clear()
-        self.assertFalse(G.dia_de_grandes("2026-11-27", self.tmp))   # 27/11: viernes con 4 partidos, se rellena con otras ligas
+        self.assertTrue(G.dia_de_grandes("2026-11-25", self.tmp))    # 09/12 (Marcos): basta un partido
+        self.assertFalse(G.dia_de_grandes("2026-11-26", self.tmp))
 
     def test_eredivisie_fuera_en_dia_de_grandes(self):
         ere = {"sel": ["999|To Score In Both Halves By Teams|Home"]}   # Feyenoord–Excelsior
         self.assertTrue(G.fuera_de_grandes(ere, "2026-11-21", self.tmp))
         self.assertFalse(G.fuera_de_grandes({"sel": ["1|Match Winner|Home"]}, "2026-11-21", self.tmp))
         self.assertFalse(G.fuera_de_grandes({"sel": []}, "2026-11-21", self.tmp))          # verdes, resúmenes…
-        self.assertFalse(G.fuera_de_grandes(ere, "2026-11-25", self.tmp))                 # entre semana sin grandes
+        self.assertFalse(G.fuera_de_grandes(ere, "2026-11-26", self.tmp))                 # día sin grandes
         self.assertTrue(G.fuera_de_grandes({"sel": ["1|a|b", "999|a|b"]}, "2026-11-21", self.tmp))   # combi mezclada
         self.assertFalse(G.fuera_de_grandes(dict(ere, fuera_ok=True), "2026-11-21", self.tmp))         # pedido por Marcos
 
@@ -45,7 +43,7 @@ class GrandesLigas(unittest.TestCase):
     def test_generadores(self):
         self.assertFalse(G.liga_permitida(88, "2026-11-21", self.tmp))
         self.assertTrue(G.liga_permitida(140, "2026-11-21", self.tmp))
-        self.assertTrue(G.liga_permitida(88, "2026-11-25", self.tmp))
+        self.assertTrue(G.liga_permitida(88, "2026-11-26", self.tmp))
 
     def test_laliga_por_delante(self):
         import combis_dia as C

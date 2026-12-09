@@ -277,6 +277,12 @@ def candidatos(dia, lo=1.35, hi=1.80):
             continue
         if not liga_conocida((pa.get("league") or {}).get("id"), str(pa["fixture"]["id"])):
             continue
+        try:   # 09/12 (Marcos): día de Champions/Europa → solo ellas; día de grandes → solo grandes
+            import grandes_ligas
+            if not grandes_ligas.liga_permitida((pa.get("league") or {}).get("id"), dia):
+                continue
+        except Exception as e:
+            print("liga_permitida:", e)
         try:
             out += de_partido(ex, hist, lo, hi)
         except Exception as e:

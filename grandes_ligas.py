@@ -12,7 +12,13 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent
 GRANDES5 = (140, 39, 135, 78, 61)
 EUROPA = (2, 3, 848)
-MIN_PARTIDOS = 8           # 27/11: con 8 o más partidos de las 5 grandes, el día es «de grandes». Antes con 2: los
+# 09/12 (Marcos): «los días que haya Champions o Europa League, solo picks de esa competición. Días sin nada de las 5
+# grandes ni de esas competiciones, sí Championship, Segunda… Pero si hay primera, Champions, Europa… ningún pick de
+# otra competición». Escalones: 1) Champions/Europa League → solo ellas; 2) un partido de las 5 grandes o de la
+# Conference → solo esas; 3) si no, cualquier liga
+TOPE = (2, 3)
+SEGUNDO = GRANDES5 + (848,)
+MIN_PARTIDOS = 1           # 09/12: basta uno (antes 8). 27/11: con 8 o más partidos de las 5 grandes, el día es «de grandes». Antes con 2: los
                            # viernes y lunes (3-5 partidos) se quedaban en 3 picks («hoy muy poco contenido», 23 y 27/11)
 _CACHE = {}
 
@@ -21,7 +27,7 @@ def _calendario(datos=None):
     datos = Path(datos or RAIZ / "datos")
     clave = str(datos)
     if clave not in _CACHE:
-        ids, dias = {}, {}
+        ids, dias, tope = {}, {}, {}
         for liga in GRANDES5 + EUROPA:
             try:
                 fx = json.loads((datos / f"calendario_{liga}.json").read_text(encoding="utf-8"))
@@ -35,14 +41,26 @@ def _calendario(datos=None):
                 except Exception:
                     continue
                 ids[fid] = liga
-                if liga in GRANDES5:
+                if liga in SEGUNDO:
                     dias[dia] = dias.get(dia, 0) + 1
-        _CACHE[clave] = (ids, dias)
+                if liga in TOPE:
+                    tope[dia] = tope.get(dia, 0) + 1
+        _CACHE[clave] = (ids, dias, tope)
     return _CACHE[clave]
 
 
 def dia_de_grandes(dia, datos=None):
     return _calendario(datos)[1].get(dia, 0) >= MIN_PARTIDOS
+
+
+def permitidas(dia, datos=None):
+    """Ligas permitidas en Telegram ese día, o None si vale cualquiera."""
+    cal = _calendario(datos)
+    if cal[2].get(dia, 0):
+        return set(TOPE)
+    if cal[1].get(dia, 0) >= MIN_PARTIDOS:
+        return set(SEGUNDO)
+    return None
 
 
 def liga_de(fid, datos=None):
@@ -67,11 +85,13 @@ def fuera_de_grandes(p, dia, datos=None):
     sel = [s for s in (p.get("sel") or []) if s]
     if p.get("fuera_ok"):   # 23/11: Marcos lo ha pedido aunque sea de otra liga (p. ej. Ceuta–Almería, Segunda)
         return False
-    if not sel or not dia_de_grandes(dia, datos):
+    ok = permitidas(dia, datos)
+    if not sel or ok is None:
         return False
-    return any(liga_de(s.split("|")[0], datos) is None for s in sel)
+    return any(liga_de(s.split("|")[0], datos) not in ok for s in sel)
 
 
 def liga_permitida(liga_id, dia, datos=None):
     """Para los generadores: en un día de grandes, solo las 5 grandes y Europa."""
-    return not dia_de_grandes(dia, datos) or liga_id in GRANDES5 + EUROPA
+    ok = permitidas(dia, datos)
+    return ok is None or liga_id in ok
