@@ -10538,20 +10538,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/45098",
-   "fecha": "2026-11-23T21:04",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-23T21:12"
-  },
-  {
-   "id": "-1001299202120/45102",
-   "fecha": "2026-11-23T23:07",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-23T23:16"
-  },
-  {
    "id": "-1001299202120/45103",
    "fecha": "2026-11-23T23:17",
    "texto": "",
@@ -12023,6 +12009,22 @@
    "texto": "Ultimos 5 minutos VIP 🔥😆 Rápido 💨",
    "foto": false,
    "visto": "2026-12-09T13:55"
+  },
+  {
+   "id": "-1001299202120/45314",
+   "fecha": "2026-12-09T14:07",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-09T14:08",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45314.jpg"
+  },
+  {
+   "id": "-1001299202120/45315",
+   "fecha": "2026-12-09T14:08",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-09T14:08",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45315.jpg"
   }
  ],
  "PABLO ANALISTA": [
@@ -26089,6 +26091,21 @@
    "foto": true,
    "visto": "2026-12-08T20:00",
    "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5534.jpg"
+  },
+  {
+   "id": "-1002192352571/5535",
+   "fecha": "2026-12-09T14:03",
+   "texto": "https://x.com/IcardiPicks/status/2130649425403883880?s=20",
+   "foto": true,
+   "visto": "2026-12-09T14:08",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5535.jpg"
+  },
+  {
+   "id": "-1002192352571/5536",
+   "fecha": "2026-12-09T14:04",
+   "texto": "Lo normal es que juegue por la izquierda, veremos a ver las alineaciones...",
+   "foto": false,
+   "visto": "2026-12-09T14:08"
   }
  ],
  "Messi apuestas": [
