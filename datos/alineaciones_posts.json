@@ -1,44 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-26-loca-th-noche-2300-x50|1636329|Total - Away|Over 0.5|P. Wålemark",
-  "clave|2026-11-26-loca-th-noche-2330-escudos|1636252|Away Player Shots|Luka Sucic - 2|L. Sučić",
-  "clave|2026-11-26-loca-th-noche-2330-escudos|1636252|Away Player Shots|Luka Sucic - 2|O. Óskarsson",
-  "clave|2026-11-26-loca-th-noche-2330-escudos|1636252|To Win Either Half|Away|L. Sučić",
-  "clave|2026-11-26-loca-th-noche-2330-escudos|1636252|To Win Either Half|Away|O. Óskarsson",
-  "clave|2026-11-26-pick-seguro-3|1636252|Away Player Shots|Orri Steinn Oskarsson - 3|L. Sučić",
-  "clave|2026-11-26-pick-seguro-3|1636252|Away Player Shots|Orri Steinn Oskarsson - 3|O. Óskarsson",
-  "clave|2026-11-26-pick-seguro|1636334|Away Player Shots|Artur Serobyan - 2|Sandro Lima",
-  "clave|2026-11-26-pick-tip-1|1636244|Total - Away|Over 1.5|Evanilson",
-  "clave|2026-11-27-combi-tres|1550216|Total - Home|Over 0.5|T. Bašić",
-  "clave|2026-11-27-escalera|1550216|Total - Home|Over 0.5|T. Bašić",
-  "clave|2026-11-27-ganadores-resto|1550216|Match Winner|Away|Juan Miranda",
-  "clave|2026-11-27-ganadores-resto|1550216|Match Winner|Away|N. Cambiaghi",
-  "clave|2026-11-27-ganadores-resto|1552830|Match Winner|Away|I. Kebbal",
-  "clave|2026-11-27-ganadores-resto|1575237|Match Winner|Home|M. Grüll",
-  "clave|2026-11-27-loca-th-0500-x500|1550216|Match Winner|Away|Juan Miranda",
-  "clave|2026-11-27-loca-th-0500-x500|1550216|Match Winner|Away|N. Cambiaghi",
-  "clave|2026-11-27-loca-th-0500-x500|1575237|Anytime Goal Scorer|Niclas Fullkrug|M. Grüll",
-  "clave|2026-11-27-loca-th-0800-reto|1550216|Match Winner|Away|Juan Miranda",
-  "clave|2026-11-27-loca-th-0800-reto|1550216|Match Winner|Away|N. Cambiaghi",
-  "clave|2026-11-27-loca-th-1230-x500|1550216|Match Winner|Away|Juan Miranda",
-  "clave|2026-11-27-loca-th-1230-x500|1550216|Match Winner|Away|N. Cambiaghi",
-  "clave|2026-11-27-loca-th-1230-x500|1550216|Total - Away|Over 1.5|Juan Miranda",
-  "clave|2026-11-27-loca-th-1230-x500|1550216|Total - Away|Over 1.5|N. Cambiaghi",
-  "clave|2026-11-27-loca-th-1230-x500|1575237|Anytime Goal Scorer|Niclas Fullkrug|M. Grüll",
-  "clave|2026-11-27-loca-th-1630-escudos|1550216|Away Player Shots|Jens Odgaard - 2|Juan Miranda",
-  "clave|2026-11-27-loca-th-1630-escudos|1550216|Away Player Shots|Jens Odgaard - 2|N. Cambiaghi",
-  "clave|2026-11-27-loca-th-1630-escudos|1550216|To Win Either Half|Away|Juan Miranda",
-  "clave|2026-11-27-loca-th-1630-escudos|1550216|To Win Either Half|Away|N. Cambiaghi",
-  "clave|2026-11-27-loca-th-1630-escudos|1550216|Total - Away|Over 1.5|Juan Miranda",
-  "clave|2026-11-27-loca-th-1630-escudos|1550216|Total - Away|Over 1.5|N. Cambiaghi",
-  "clave|2026-11-28-combi-tres|1570469|Total - Home|Over 0.5|Carlos Dotor",
-  "clave|2026-11-28-escalera|1552828|Total - Home|Over 0.5|A. Sbaï",
-  "clave|2026-11-28-estrella-1575235|1575235|Away Player Shots|Dayot Upamecano - 1|H. Kane",
-  "clave|2026-11-28-estrella-1575235|1575235|Away Player Shots|Dayot Upamecano - 1|M. Olise",
-  "clave|2026-11-28-estrella-1575235|1575235|Away Player Shots|Joshua Kimmich - 1|H. Kane",
-  "clave|2026-11-28-estrella-1575235|1575235|Away Player Shots|Joshua Kimmich - 1|M. Olise",
-  "clave|2026-11-28-estrella-1575235|1575235|Home Player Shots|Zakaria El Ouahdi - 1|M. Muheim",
-  "clave|2026-11-28-ganadores-laliga|1570469|Match Winner|Away|Robert Navarro",
   "clave|2026-11-28-ganadores-premier|1557482|Match Winner|Away|L. Goretzka",
   "clave|2026-11-28-ganadores-premier|1557483|Match Winner|Home|A. Stach",
   "clave|2026-11-28-ganadores-resto|1550211|Match Winner|Home|F. Esposito",
@@ -480,12 +441,51 @@
   "clave|2026-12-08-loca-th-2000-escudos|1635626|Total - Home|Over 1.5|Lamine Yamal",
   "clave|2026-12-08-loca-th-noche-2130-x100|1635618|Match Winner|Away|Fabián Ruiz",
   "clave|2026-12-08-loca-th-noche-2130-x100|1635618|Match Winner|Away|M. Godts",
+  "clave|2026-12-09-combi-claude-th-ganadores|1635650|Away Player Shots Total|Over 13.5|F. Esposito",
+  "clave|2026-12-09-combi-claude-th-ganadores|1635687|Match Winner|Home|D. Szoboszlai",
+  "clave|2026-12-09-combi-partido-1635687|1635687|Home Player Shots|Virgil van Dijk - 1|D. Szoboszlai",
   "clave|2026-12-09-combi-partido-1635732|1635732|Total - Home|Over 0.5|Cristian Jesús Martínez",
   "clave|2026-12-09-combi-partido-1635732|1635732|Total - Home|Over 0.5|Tigran Barseghyan",
+  "clave|2026-12-09-estrella-1635610|1635610|Home Player Shots|Declan Rice - 1|E. Eze",
+  "clave|2026-12-09-estrella-1635610|1635610|Home Player Shots|Declan Rice - 1|K. Havertz",
+  "clave|2026-12-09-estrella-1635650|1635650|Away Player Shots|Nicolo Barella - 1|F. Esposito",
+  "clave|2026-12-09-ganadores-champions|1635610|Match Winner|Home|E. Eze",
+  "clave|2026-12-09-ganadores-champions|1635610|Match Winner|Home|K. Havertz",
+  "clave|2026-12-09-ganadores-champions|1635687|Match Winner|Home|D. Szoboszlai",
+  "clave|2026-12-09-loca-th-0030-x100|1635650|To Win Either Half|Away|F. Esposito",
+  "clave|2026-12-09-loca-th-0200-duelo|1635610|Home Player Shots|Noni Madueke - 2|E. Eze",
+  "clave|2026-12-09-loca-th-0200-duelo|1635610|Home Player Shots|Noni Madueke - 2|K. Havertz",
+  "clave|2026-12-09-loca-th-0300-x50|1635650|To Win Either Half|Away|F. Esposito",
+  "clave|2026-12-09-loca-th-0600-x500|1635706|To Win Either Half|Home|S. Mijnans",
+  "clave|2026-12-09-loca-th-0600-x500|1635706|Total - Home|Over 1.5|S. Mijnans",
+  "clave|2026-12-09-loca-th-0800-tiros|1635610|Home Player Shots|Noni Madueke - 2|E. Eze",
+  "clave|2026-12-09-loca-th-0800-tiros|1635610|Home Player Shots|Noni Madueke - 2|K. Havertz",
+  "clave|2026-12-09-loca-th-0930-x100|1635650|To Win Either Half|Away|F. Esposito",
+  "clave|2026-12-09-loca-th-1000-duelo|1635650|Away Player Shots|Marcus Thuram - 3|F. Esposito",
+  "clave|2026-12-09-loca-th-1030-x100|1635650|To Win Either Half|Away|F. Esposito",
+  "clave|2026-12-09-loca-th-1030-x100|1635706|To Win Either Half|Home|S. Mijnans",
+  "clave|2026-12-09-loca-th-1130-x50|1635650|Anytime Goal Scorer|Marcus Thuram|F. Esposito",
+  "clave|2026-12-09-loca-th-1130-x50|1635687|Home Player Shots|Virgil van Dijk - 1|D. Szoboszlai",
+  "clave|2026-12-09-loca-th-1300-x500|1635706|To Win Either Half|Home|S. Mijnans",
+  "clave|2026-12-09-loca-th-1400-x1000|1635706|Total - Home|Over 1.5|S. Mijnans",
   "clave|2026-12-09-loca-th-1400-x1000|1635732|To Win Either Half|Home|Cristian Jesús Martínez",
   "clave|2026-12-09-loca-th-1400-x1000|1635732|To Win Either Half|Home|Tigran Barseghyan",
+  "clave|2026-12-09-loca-th-1430-duelo|1635610|Home Player Shots|Noni Madueke - 2|E. Eze",
+  "clave|2026-12-09-loca-th-1430-duelo|1635610|Home Player Shots|Noni Madueke - 2|K. Havertz",
+  "clave|2026-12-09-loca-th-1500-x50|1635650|To Win Either Half|Away|F. Esposito",
+  "clave|2026-12-09-loca-th-1500-x50|1635706|To Win Either Half|Home|S. Mijnans",
+  "clave|2026-12-09-loca-th-1530-x100|1635650|To Win Either Half|Away|F. Esposito",
+  "clave|2026-12-09-loca-th-1630-reto|1635650|Anytime Goal Scorer|Marcus Thuram|F. Esposito",
+  "clave|2026-12-09-loca-th-1630-reto|1635706|Anytime Goal Scorer|Guus Til|S. Mijnans",
+  "clave|2026-12-09-loca-th-1630-reto|1635706|Total - Home|Over 1.5|S. Mijnans",
+  "clave|2026-12-09-loca-th-1830-reto|1635650|Anytime Goal Scorer|Marcus Thuram|F. Esposito",
+  "clave|2026-12-09-loca-th-1830-reto|1635706|Total - Home|Over 1.5|S. Mijnans",
   "clave|2026-12-09-loca-th-1830-reto|1635732|To Win Either Half|Home|Cristian Jesús Martínez",
   "clave|2026-12-09-loca-th-1830-reto|1635732|To Win Either Half|Home|Tigran Barseghyan",
+  "clave|2026-12-09-loca-th-1930-tiros|1635610|Home Player Shots|Noni Madueke - 2|E. Eze",
+  "clave|2026-12-09-loca-th-1930-tiros|1635610|Home Player Shots|Noni Madueke - 2|K. Havertz",
+  "clave|2026-12-09-loca-th-noche-2200-duelo|1635610|Home Player Shots|Noni Madueke - 2|E. Eze",
+  "clave|2026-12-09-loca-th-noche-2200-duelo|1635610|Home Player Shots|Noni Madueke - 2|K. Havertz",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -2246,52 +2246,1163 @@
    }
   },
   "1635610": {
-   "hora": "2026-12-09T20:20:57.565825+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-09T20:34:37.030232+01:00",
+   "xi": [
+    "David Raya",
+    "J. Timber",
+    "E. Konsa",
+    "Gabriel Magalhães",
+    "P. Hincapié",
+    "D. Rice",
+    "M. Lewis-Skelly",
+    "N. Madueke",
+    "M. Ødegaard",
+    "C. Tzolis",
+    "V. Gyökeres",
+    "T. Courtois",
+    "F. Valverde",
+    "I. Konaté",
+    "D. Huijsen",
+    "Marc Cucurella",
+    "A. Tchouaméni",
+    "E. Camavinga",
+    "A. Güler",
+    "J. Bellingham",
+    "Y. Diomande",
+    "Kylian Mbappé"
+   ],
+   "banquillo": [
+    "Kepa",
+    "R. Calafiori",
+    "M. Dowman",
+    "E. Eze",
+    "Bruno Guimarães",
+    "K. Havertz",
+    "Mikel Merino",
+    "I. Meslier",
+    "Cristhian Mosquera",
+    "W. Saliba",
+    "B. White",
+    "Vinícius Júnior",
+    "Bernardo Silva",
+    "A. Rüdiger",
+    "Thiago Pitarch",
+    "A. Lunin",
+    "Carlos Espí",
+    "Endrick",
+    "Éder Militão",
+    "D. Dumfries",
+    "Brahim Díaz",
+    "T. Alexander-Arnold",
+    "Álvaro Fernández"
+   ],
+   "equipos": {
+    "42": [
+     {
+      "n": "David Raya",
+      "pos": "G"
+     },
+     {
+      "n": "J. Timber",
+      "pos": "D"
+     },
+     {
+      "n": "E. Konsa",
+      "pos": "D"
+     },
+     {
+      "n": "Gabriel Magalhães",
+      "pos": "D"
+     },
+     {
+      "n": "P. Hincapié",
+      "pos": "D"
+     },
+     {
+      "n": "D. Rice",
+      "pos": "M"
+     },
+     {
+      "n": "M. Lewis-Skelly",
+      "pos": "M"
+     },
+     {
+      "n": "N. Madueke",
+      "pos": "M"
+     },
+     {
+      "n": "M. Ødegaard",
+      "pos": "M"
+     },
+     {
+      "n": "C. Tzolis",
+      "pos": "M"
+     },
+     {
+      "n": "V. Gyökeres",
+      "pos": "F"
+     }
+    ],
+    "541": [
+     {
+      "n": "T. Courtois",
+      "pos": "G"
+     },
+     {
+      "n": "F. Valverde",
+      "pos": "D"
+     },
+     {
+      "n": "I. Konaté",
+      "pos": "D"
+     },
+     {
+      "n": "D. Huijsen",
+      "pos": "D"
+     },
+     {
+      "n": "Marc Cucurella",
+      "pos": "D"
+     },
+     {
+      "n": "A. Tchouaméni",
+      "pos": "M"
+     },
+     {
+      "n": "E. Camavinga",
+      "pos": "M"
+     },
+     {
+      "n": "A. Güler",
+      "pos": "M"
+     },
+     {
+      "n": "J. Bellingham",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Diomande",
+      "pos": "M"
+     },
+     {
+      "n": "Kylian Mbappé",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1635680": {
-   "hora": "2026-12-09T20:20:57.565825+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-09T20:34:37.030232+01:00",
+   "xi": [
+    "R. Risser",
+    "I. Ganiou",
+    "S. Baidoo",
+    "J. Todibo",
+    "Saud Abdulhamid",
+    "A. Bulatović",
+    "Y. Titraoui",
+    "M. Udol",
+    "F. Thauvin",
+    "F. Ivanović",
+    "F. Sotoca",
+    "N. Haikin",
+    "F. Sjøvold",
+    "O. Bjørtuft",
+    "H. Aleesami",
+    "F. Bjørkan",
+    "S. Auklend",
+    "P. Berg",
+    "S. Fet",
+    "O. Didrik Blomberg",
+    "O. Brynhildsen",
+    "J. Hauge"
+   ],
+   "banquillo": [
+    "M. Cuisance",
+    "K. Antonio",
+    "M. Gorgelin",
+    "J. Gradit",
+    "R. Gurtner",
+    "A. Haidara",
+    "T. Hazard",
+    "J. Kadile",
+    "M. Soares",
+    "A. Sima",
+    "M. Skóraś",
+    "R. Aguilar",
+    "I. Sjong",
+    "U. Saltnes",
+    "M. Riisnæs",
+    "V. Nielsen",
+    "J. Mvuka",
+    "I. Määttä",
+    "J. Kitolano",
+    "A. Helmersen",
+    "J. Gundersen",
+    "M. L. Andersen"
+   ],
+   "equipos": {
+    "116": [
+     {
+      "n": "R. Risser",
+      "pos": "G"
+     },
+     {
+      "n": "I. Ganiou",
+      "pos": "D"
+     },
+     {
+      "n": "S. Baidoo",
+      "pos": "D"
+     },
+     {
+      "n": "J. Todibo",
+      "pos": "D"
+     },
+     {
+      "n": "Saud Abdulhamid",
+      "pos": "M"
+     },
+     {
+      "n": "A. Bulatović",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Titraoui",
+      "pos": "M"
+     },
+     {
+      "n": "M. Udol",
+      "pos": "M"
+     },
+     {
+      "n": "F. Thauvin",
+      "pos": "F"
+     },
+     {
+      "n": "F. Ivanović",
+      "pos": "F"
+     },
+     {
+      "n": "F. Sotoca",
+      "pos": "F"
+     }
+    ],
+    "327": [
+     {
+      "n": "N. Haikin",
+      "pos": "G"
+     },
+     {
+      "n": "F. Sjøvold",
+      "pos": "D"
+     },
+     {
+      "n": "O. Bjørtuft",
+      "pos": "D"
+     },
+     {
+      "n": "H. Aleesami",
+      "pos": "D"
+     },
+     {
+      "n": "F. Bjørkan",
+      "pos": "D"
+     },
+     {
+      "n": "S. Auklend",
+      "pos": "M"
+     },
+     {
+      "n": "P. Berg",
+      "pos": "M"
+     },
+     {
+      "n": "S. Fet",
+      "pos": "M"
+     },
+     {
+      "n": "O. Didrik Blomberg",
+      "pos": "F"
+     },
+     {
+      "n": "O. Brynhildsen",
+      "pos": "F"
+     },
+     {
+      "n": "J. Hauge",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1635650": {
-   "hora": "2026-12-09T20:20:57.565825+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-09T20:34:37.030232+01:00",
+   "xi": [
+    "G. Kobel",
+    "Kouakou Joane Gadou",
+    "F. Mané",
+    "N. Schlotterbeck",
+    "J. Ryerson",
+    "F. Nmecha",
+    "J. Veerman",
+    "R. Bensebaïni",
+    "E. Nwaneri",
+    "C. Chukwuemeka",
+    "S. Guirassy",
+    "Josep Martínez",
+    "B. Pavard",
+    "M. Akanji",
+    "Y. Bisseck",
+    "A. Diouf",
+    "N. Barella",
+    "P. Sučić",
+    "P. Zieliński",
+    "F. Dimarco",
+    "Lautaro Martínez",
+    "M. Thuram"
+   ],
+   "banquillo": [
+    "M. Adje",
+    "Fábio Silva",
+    "J. Riedl",
+    "Kauã Prates",
+    "A. Meyer",
+    "P. Drewes",
+    "E. de Pina Duarte dos Santos",
+    "J. Bellingham",
+    "M. Beier",
+    "M. Albert",
+    "A. Stanković",
+    "D. Spence",
+    "I. Provedel",
+    "H. Mkhitaryan",
+    "Luis Henrique",
+    "C. Jones",
+    "F. Esposito",
+    "R. Di Gennaro",
+    "L. Bovio",
+    "A. Bonny",
+    "J. Stones",
+    "F. Stante"
+   ],
+   "equipos": {
+    "165": [
+     {
+      "n": "G. Kobel",
+      "pos": "G"
+     },
+     {
+      "n": "Kouakou Joane Gadou",
+      "pos": "D"
+     },
+     {
+      "n": "F. Mané",
+      "pos": "D"
+     },
+     {
+      "n": "N. Schlotterbeck",
+      "pos": "D"
+     },
+     {
+      "n": "J. Ryerson",
+      "pos": "M"
+     },
+     {
+      "n": "F. Nmecha",
+      "pos": "M"
+     },
+     {
+      "n": "J. Veerman",
+      "pos": "M"
+     },
+     {
+      "n": "R. Bensebaïni",
+      "pos": "M"
+     },
+     {
+      "n": "E. Nwaneri",
+      "pos": "M"
+     },
+     {
+      "n": "C. Chukwuemeka",
+      "pos": "M"
+     },
+     {
+      "n": "S. Guirassy",
+      "pos": "F"
+     }
+    ],
+    "505": [
+     {
+      "n": "Josep Martínez",
+      "pos": "G"
+     },
+     {
+      "n": "B. Pavard",
+      "pos": "D"
+     },
+     {
+      "n": "M. Akanji",
+      "pos": "D"
+     },
+     {
+      "n": "Y. Bisseck",
+      "pos": "D"
+     },
+     {
+      "n": "A. Diouf",
+      "pos": "M"
+     },
+     {
+      "n": "N. Barella",
+      "pos": "M"
+     },
+     {
+      "n": "P. Sučić",
+      "pos": "M"
+     },
+     {
+      "n": "P. Zieliński",
+      "pos": "M"
+     },
+     {
+      "n": "F. Dimarco",
+      "pos": "M"
+     },
+     {
+      "n": "Lautaro Martínez",
+      "pos": "F"
+     },
+     {
+      "n": "M. Thuram",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1635687": {
-   "hora": "2026-12-09T20:20:57.565825+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-09T20:34:37.030232+01:00",
+   "xi": [
+    "Alisson Becker",
+    "R. Araújo",
+    "J. Jacquet",
+    "J. Gomez",
+    "K. Tsimikas",
+    "T. Nyoni",
+    "A. Mac Allister",
+    "R. Ngumoha",
+    "F. Wirtz",
+    "B. Barcola",
+    "L. Koumas",
+    "Diogo Costa",
+    "Alberto Baio",
+    "J. Bednarek",
+    "J. Kiwior",
+    "Z. Sanusi",
+    "Victor Mow Froholdt",
+    "P. Rosario",
+    "Gabri Veiga",
+    "William",
+    "Samu",
+    "Pepê Aquino"
+   ],
+   "banquillo": [
+    "F. Woodman",
+    "L. Chambers",
+    "J. Danns",
+    "J. Frimpong",
+    "C. Gakpo",
+    "A. Isak",
+    "M. Kerkez",
+    "G. Mamardashvili",
+    "J. McConnell",
+    "Víctor Muñoz",
+    "D. Szoboszlai",
+    "Andorinha",
+    "Martim Fernandes",
+    "S. Fofana",
+    "Hwang In-Beom",
+    "Francisco Moura",
+    "N. Pérez",
+    "O. Pietuszewski",
+    "Borja Sainz",
+    "Souza",
+    "A. Varela",
+    "André Silva",
+    "Cláudio Ramos"
+   ],
+   "equipos": {
+    "40": [
+     {
+      "n": "Alisson Becker",
+      "pos": "G"
+     },
+     {
+      "n": "R. Araújo",
+      "pos": "D"
+     },
+     {
+      "n": "J. Jacquet",
+      "pos": "D"
+     },
+     {
+      "n": "J. Gomez",
+      "pos": "D"
+     },
+     {
+      "n": "K. Tsimikas",
+      "pos": "D"
+     },
+     {
+      "n": "T. Nyoni",
+      "pos": "M"
+     },
+     {
+      "n": "A. Mac Allister",
+      "pos": "M"
+     },
+     {
+      "n": "R. Ngumoha",
+      "pos": "M"
+     },
+     {
+      "n": "F. Wirtz",
+      "pos": "M"
+     },
+     {
+      "n": "B. Barcola",
+      "pos": "M"
+     },
+     {
+      "n": "L. Koumas",
+      "pos": "F"
+     }
+    ],
+    "212": [
+     {
+      "n": "Diogo Costa",
+      "pos": "G"
+     },
+     {
+      "n": "Alberto Baio",
+      "pos": "D"
+     },
+     {
+      "n": "J. Bednarek",
+      "pos": "D"
+     },
+     {
+      "n": "J. Kiwior",
+      "pos": "D"
+     },
+     {
+      "n": "Z. Sanusi",
+      "pos": "D"
+     },
+     {
+      "n": "Victor Mow Froholdt",
+      "pos": "M"
+     },
+     {
+      "n": "P. Rosario",
+      "pos": "M"
+     },
+     {
+      "n": "Gabri Veiga",
+      "pos": "M"
+     },
+     {
+      "n": "William",
+      "pos": "F"
+     },
+     {
+      "n": "Samu",
+      "pos": "F"
+     },
+     {
+      "n": "Pepê Aquino",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1635706": {
-   "hora": "2026-12-09T20:20:57.565825+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-09T20:34:37.030232+01:00",
+   "xi": [
+    "M. Kovář",
+    "S. Dest",
+    "L. Geertruida",
+    "A. Obispo",
+    "Yarek Gasiorowski",
+    "K. Sano",
+    "G. Til",
+    "P. Wanner",
+    "I. Perišić",
+    "R. Pepi",
+    "R. van Bommel",
+    "J. Oblak",
+    "M. Llorente",
+    "Marc Pubill",
+    "Robin Le Normand",
+    "Álex Grimaldo",
+    "G. Simeone",
+    "Koke",
+    "J. Cardoso",
+    "Pablo Barrios",
+    "Álex Baena",
+    "J. Álvarez"
+   ],
+   "banquillo": [
+    "E. Bajraktarevic",
+    "N. Fernandez",
+    "R. Flamingo",
+    "F. Kostić",
+    "S. Lammers",
+    "D. Man",
+    "N. Olij",
+    "A. Santos",
+    "K. Sildillia",
+    "T. Smolenaars",
+    "O. Vargas",
+    "Arnau Ortiz",
+    "J. Musso",
+    "Rodrigo Mendoza",
+    "Dani MartÃ­nez",
+    "Lee Kang-In",
+    "R. Hueso",
+    "M. Hjulmand",
+    "D. Hancko",
+    "Salvador Esquivel",
+    "J. David"
+   ],
+   "equipos": {
+    "197": [
+     {
+      "n": "M. Kovář",
+      "pos": "G"
+     },
+     {
+      "n": "S. Dest",
+      "pos": "D"
+     },
+     {
+      "n": "L. Geertruida",
+      "pos": "D"
+     },
+     {
+      "n": "A. Obispo",
+      "pos": "D"
+     },
+     {
+      "n": "Yarek Gasiorowski",
+      "pos": "D"
+     },
+     {
+      "n": "K. Sano",
+      "pos": "M"
+     },
+     {
+      "n": "G. Til",
+      "pos": "M"
+     },
+     {
+      "n": "P. Wanner",
+      "pos": "M"
+     },
+     {
+      "n": "I. Perišić",
+      "pos": "F"
+     },
+     {
+      "n": "R. Pepi",
+      "pos": "F"
+     },
+     {
+      "n": "R. van Bommel",
+      "pos": "F"
+     }
+    ],
+    "530": [
+     {
+      "n": "J. Oblak",
+      "pos": "G"
+     },
+     {
+      "n": "M. Llorente",
+      "pos": "D"
+     },
+     {
+      "n": "Marc Pubill",
+      "pos": "D"
+     },
+     {
+      "n": "Robin Le Normand",
+      "pos": "D"
+     },
+     {
+      "n": "Álex Grimaldo",
+      "pos": "D"
+     },
+     {
+      "n": "G. Simeone",
+      "pos": "M"
+     },
+     {
+      "n": "Koke",
+      "pos": "M"
+     },
+     {
+      "n": "J. Cardoso",
+      "pos": "M"
+     },
+     {
+      "n": "Pablo Barrios",
+      "pos": "M"
+     },
+     {
+      "n": "Álex Baena",
+      "pos": "F"
+     },
+     {
+      "n": "J. Álvarez",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1635676": {
-   "hora": "2026-12-09T20:20:57.565825+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-09T20:34:37.030232+01:00",
+   "xi": [
+    "T. Schützenauer",
+    "X. Mbuyamba",
+    "Alemão",
+    "M. Freckleton",
+    "K. Jørgensen",
+    "S. Horvath",
+    "M. Bogarde",
+    "Y. Dibango",
+    "M. Usor",
+    "R. Ljubičić",
+    "S. Adeniran",
+    "Ederson",
+    "M. Müldür",
+    "M. Škriniar",
+    "N. Aké",
+    "A. Brown",
+    "M. Guendouzi",
+    "İ. Yüksek",
+    "N. Kanté",
+    "M. Greenwood",
+    "V. Muriqi",
+    "N. Dorgeles"
+   ],
+   "banquillo": [
+    "G. Bello",
+    "K. Daněk",
+    "Daniel Elfadli",
+    "F. Flecker",
+    "S. Kalajdzic",
+    "N. Kane",
+    "Christof Katzmayr",
+    "C. Lang",
+    "Fabian Schillinger",
+    "K. Aktürkoğlu",
+    "T. Çetin",
+    "Y. Demir",
+    "B. Elmaz",
+    "M. Günok",
+    "İ. Kahveci",
+    "R. Lukaku",
+    "L. Mercan",
+    "K. Peprah Oppong",
+    "Nélson Semedo",
+    "O. Aydın"
+   ],
+   "equipos": {
+    "1026": [
+     {
+      "n": "T. Schützenauer",
+      "pos": "G"
+     },
+     {
+      "n": "X. Mbuyamba",
+      "pos": "D"
+     },
+     {
+      "n": "Alemão",
+      "pos": "D"
+     },
+     {
+      "n": "M. Freckleton",
+      "pos": "D"
+     },
+     {
+      "n": "K. Jørgensen",
+      "pos": "M"
+     },
+     {
+      "n": "S. Horvath",
+      "pos": "M"
+     },
+     {
+      "n": "M. Bogarde",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Dibango",
+      "pos": "M"
+     },
+     {
+      "n": "M. Usor",
+      "pos": "F"
+     },
+     {
+      "n": "R. Ljubičić",
+      "pos": "F"
+     },
+     {
+      "n": "S. Adeniran",
+      "pos": "F"
+     }
+    ],
+    "611": [
+     {
+      "n": "Ederson",
+      "pos": "G"
+     },
+     {
+      "n": "M. Müldür",
+      "pos": "D"
+     },
+     {
+      "n": "M. Škriniar",
+      "pos": "D"
+     },
+     {
+      "n": "N. Aké",
+      "pos": "D"
+     },
+     {
+      "n": "A. Brown",
+      "pos": "D"
+     },
+     {
+      "n": "M. Guendouzi",
+      "pos": "M"
+     },
+     {
+      "n": "İ. Yüksek",
+      "pos": "M"
+     },
+     {
+      "n": "N. Kanté",
+      "pos": "M"
+     },
+     {
+      "n": "M. Greenwood",
+      "pos": "F"
+     },
+     {
+      "n": "V. Muriqi",
+      "pos": "F"
+     },
+     {
+      "n": "N. Dorgeles",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570006": {
-   "hora": "2026-12-09T20:20:57.565825+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-09T20:34:37.030232+01:00",
+   "xi": [
+    "R. Matthys",
+    "J. Mellot",
+    "I. Kostis",
+    "A. Sienra",
+    "Pablo Santiago",
+    "Álvaro Martín",
+    "M. Orozco",
+    "Iñigo Córdoba",
+    "Israel Suero",
+    "A. Gala",
+    "Ousmane Camara",
+    "Jon Mikel",
+    "Sergio Cubero",
+    "Peru Nolaskoain",
+    "Unai Elgezabal",
+    "M. Arana",
+    "Aleix Garrido",
+    "Ander Madariaga",
+    "Malcom Adu",
+    "Jon Magunazelaia",
+    "Eric Pérez",
+    "Jon Bautista"
+   ],
+   "banquillo": [
+    "F. Ceccherini",
+    "Hamza Bellari",
+    "Martín Conde",
+    "Varo García",
+    "Barri",
+    "D. Muale Nzanza",
+    "Juanjo Nieto",
+    "A. Saipi",
+    "A. Jakobsen",
+    "Raúl Sánchez",
+    "J. Vlak",
+    "Lucas Alcázar",
+    "Imanol García de Albéniz",
+    "Jair Amador",
+    "Anaitz Arbilla",
+    "Pejiño",
+    "Iván Gil",
+    "Jon Guruzeta",
+    "Carlos Lumbreras",
+    "Luis López",
+    "Lucas Nuñez",
+    "Olaetxea",
+    "Álvaro Rodríguez"
+   ],
+   "equipos": {
+    "5254": [
+     {
+      "n": "R. Matthys",
+      "pos": "G"
+     },
+     {
+      "n": "J. Mellot",
+      "pos": "D"
+     },
+     {
+      "n": "I. Kostis",
+      "pos": "D"
+     },
+     {
+      "n": "A. Sienra",
+      "pos": "D"
+     },
+     {
+      "n": "Pablo Santiago",
+      "pos": "M"
+     },
+     {
+      "n": "Álvaro Martín",
+      "pos": "M"
+     },
+     {
+      "n": "M. Orozco",
+      "pos": "M"
+     },
+     {
+      "n": "Iñigo Córdoba",
+      "pos": "M"
+     },
+     {
+      "n": "Israel Suero",
+      "pos": "M"
+     },
+     {
+      "n": "A. Gala",
+      "pos": "M"
+     },
+     {
+      "n": "Ousmane Camara",
+      "pos": "F"
+     }
+    ],
+    "545": [
+     {
+      "n": "Jon Mikel",
+      "pos": "G"
+     },
+     {
+      "n": "Sergio Cubero",
+      "pos": "D"
+     },
+     {
+      "n": "Peru Nolaskoain",
+      "pos": "D"
+     },
+     {
+      "n": "Unai Elgezabal",
+      "pos": "D"
+     },
+     {
+      "n": "M. Arana",
+      "pos": "D"
+     },
+     {
+      "n": "Aleix Garrido",
+      "pos": "M"
+     },
+     {
+      "n": "Ander Madariaga",
+      "pos": "M"
+     },
+     {
+      "n": "Malcom Adu",
+      "pos": "M"
+     },
+     {
+      "n": "Jon Magunazelaia",
+      "pos": "M"
+     },
+     {
+      "n": "Eric Pérez",
+      "pos": "M"
+     },
+     {
+      "n": "Jon Bautista",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1635740": {
-   "hora": "2026-12-09T20:20:57.565825+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-09T20:34:37.030232+01:00",
+   "xi": [
+    "D. Seimen",
+    "J. Vagnoman",
+    "A. Al Dakhil",
+    "L. Jaquez",
+    "R. Hendriks",
+    "N. Nartey",
+    "A. Stiller",
+    "B. El Khannouss",
+    "D. Undav",
+    "C. Führich",
+    "E. Demirović",
+    "B. Özer",
+    "N. Ngoy",
+    "Alexsandro Ribeiro",
+    "I. Cossier",
+    "R. Perraud",
+    "N. Mukau",
+    "N. Bentaleb",
+    "B. André",
+    "S. Diaoune",
+    "A. Ueda",
+    "H. Haraldsson"
+   ],
+   "banquillo": [
+    "L. Assignon",
+    "F. Bredlow",
+    "M. Funk",
+    "Finn Jeltsch",
+    "A. Karazor",
+    "J. Leweling",
+    "D. Pejčinović",
+    "G. Prömel",
+    "L. Sauer",
+    "Tiago Tomás",
+    "C. Verdonk",
+    "L. Srdanovic",
+    "T. Sajous",
+    "O. Sahraoui",
+    "G. Perrin",
+    "E. Mbappé",
+    "M. Kjærgaard",
+    "M. Goffi",
+    "O. Giroud",
+    "O. Gill",
+    "D. Bakwa"
+   ],
+   "equipos": {
+    "172": [
+     {
+      "n": "D. Seimen",
+      "pos": "G"
+     },
+     {
+      "n": "J. Vagnoman",
+      "pos": "D"
+     },
+     {
+      "n": "A. Al Dakhil",
+      "pos": "D"
+     },
+     {
+      "n": "L. Jaquez",
+      "pos": "D"
+     },
+     {
+      "n": "R. Hendriks",
+      "pos": "D"
+     },
+     {
+      "n": "N. Nartey",
+      "pos": "M"
+     },
+     {
+      "n": "A. Stiller",
+      "pos": "M"
+     },
+     {
+      "n": "B. El Khannouss",
+      "pos": "M"
+     },
+     {
+      "n": "D. Undav",
+      "pos": "M"
+     },
+     {
+      "n": "C. Führich",
+      "pos": "M"
+     },
+     {
+      "n": "E. Demirović",
+      "pos": "F"
+     }
+    ],
+    "79": [
+     {
+      "n": "B. Özer",
+      "pos": "G"
+     },
+     {
+      "n": "N. Ngoy",
+      "pos": "D"
+     },
+     {
+      "n": "Alexsandro Ribeiro",
+      "pos": "D"
+     },
+     {
+      "n": "I. Cossier",
+      "pos": "D"
+     },
+     {
+      "n": "R. Perraud",
+      "pos": "D"
+     },
+     {
+      "n": "N. Mukau",
+      "pos": "M"
+     },
+     {
+      "n": "N. Bentaleb",
+      "pos": "M"
+     },
+     {
+      "n": "B. André",
+      "pos": "M"
+     },
+     {
+      "n": "S. Diaoune",
+      "pos": "F"
+     },
+     {
+      "n": "A. Ueda",
+      "pos": "F"
+     },
+     {
+      "n": "H. Haraldsson",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
