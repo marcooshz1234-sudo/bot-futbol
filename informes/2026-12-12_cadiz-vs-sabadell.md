@@ -1,7 +1,7 @@
 # Cadiz – Sabadell
 **Segunda División** · Regular Season - 18 · 12/12/2026 16:15 (hora España) · JP Financial Estadio
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 17:02_

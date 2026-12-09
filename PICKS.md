@@ -1,14 +1,6 @@
 # Picks del Analista
 
-_Generado el 2026-12-09 17:07 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
-
-## Miércoles 09/12
-
-| Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
-|---|---|---|---|---|---|
-| 20:45 | Gana el Stoke City | resultado | 2.25 | 70% | Lincoln 7/10 · Stoke City 7/10 |
-| 21:00 | Real Madrid hace más de 1,5 fueras de juego | fueras de juego | 1.67 | 85% | Arsenal (en contra) 7/10 · Real Madrid 10/10 |
-| 21:00 | Más de 2,5 fueras de juego en Arsenal–Real Madrid | fueras de juego | 1.57 | 85% | Arsenal 9/10 · Real Madrid 8/10 |
+_Generado el 2026-12-09 21:55 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Jueves 10/12
 

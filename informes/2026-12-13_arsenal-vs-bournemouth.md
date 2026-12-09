@@ -1,7 +1,7 @@
 # Arsenal – Bournemouth
 **Premier League** · Regular Season - 15 · 13/12/2026 15:00 (hora España) · Emirates Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 04:46_

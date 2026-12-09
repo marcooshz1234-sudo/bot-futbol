@@ -1,7 +1,7 @@
 # Deportivo La Coruna – Athletic Club
 **LaLiga** · Regular Season - 16 · 13/12/2026 16:15 (hora España) · Estadio Municipal de Riazor
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 04:46_
@@ -60,53 +60,53 @@ _Actualizadas: 09/12 04:46_
 ## Estadísticas de equipo
 | | Deportivo La Coruna (total) | Deportivo La Coruna en casa | Athletic Club (total) | Athletic Club fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 7 | 16 | 8 |
-| Forma (últimos 5) | VVDDE | DVEED | EVVDE | VVEVD |
-| Balance | 6V 6E 5D | 2V 3E 2D | 7V 5E 4D | 4V 2E 2D |
-| Goles a favor / partido | 1,47 | 1,29 | 1,75 | 2,00 |
-| Goles en contra / partido | 1,47 | 1,57 | 1,06 | 1,25 |
-| Goles a favor 1ª parte | 0,71 | 0,57 | 0,88 | 1,25 |
-| Goles a favor 2ª parte | 0,76 | 0,71 | 0,88 | 0,75 |
-| Goles en contra 1ª parte | 0,76 | 0,71 | 0,44 | 0,62 |
-| Goles en contra 2ª parte | 0,71 | 0,86 | 0,62 | 0,62 |
-| Más de 1,5 goles | 82% | 86% | 81% | 88% |
-| Más de 2,5 goles | 53% | 43% | 44% | 38% |
-| Más de 3,5 goles | 35% | 29% | 31% | 38% |
-| Ambos marcan | 76% | 86% | 50% | 50% |
-| Portería a cero | 12% | 0% | 38% | 38% |
-| Se queda sin marcar | 18% | 14% | 25% | 25% |
-| xG a favor | 1,16 | 1,27 | 1,76 | 1,93 |
-| xG en contra | 1,46 | 1,31 | 1,19 | 1,87 |
-| Tiros / partido | 11,2 | 12,1 | 16,2 | 16,1 |
-| Tiros a puerta / partido | 4,2 | 4,9 | 5,1 | 5,4 |
-| Tiros recibidos | 14,8 | 12,9 | 10,6 | 13,2 |
-| Tiros a puerta recibidos | 5,0 | 5,4 | 3,5 | 4,2 |
-| Posesión media % | 47 | 45 | 56 | 56 |
-| Córners a favor | 5,2 | 5,3 | 6,1 | 6,0 |
-| Córners en contra | 5,9 | 5,0 | 4,4 | 4,9 |
+| Partidos analizados | 17 | 7 | 17 | 9 |
+| Forma (últimos 5) | VVDDE | DVEED | VEVVD | VVVEV |
+| Balance | 6V 6E 5D | 2V 3E 2D | 8V 5E 4D | 5V 2E 2D |
+| Goles a favor / partido | 1,47 | 1,29 | 1,94 | 2,33 |
+| Goles en contra / partido | 1,47 | 1,57 | 1,00 | 1,11 |
+| Goles a favor 1ª parte | 0,71 | 0,57 | 0,94 | 1,33 |
+| Goles a favor 2ª parte | 0,76 | 0,71 | 1,00 | 1,00 |
+| Goles en contra 1ª parte | 0,76 | 0,71 | 0,41 | 0,56 |
+| Goles en contra 2ª parte | 0,71 | 0,86 | 0,59 | 0,56 |
+| Más de 1,5 goles | 82% | 86% | 82% | 89% |
+| Más de 2,5 goles | 53% | 43% | 47% | 44% |
+| Más de 3,5 goles | 35% | 29% | 35% | 44% |
+| Ambos marcan | 76% | 86% | 47% | 44% |
+| Portería a cero | 12% | 0% | 41% | 44% |
+| Se queda sin marcar | 18% | 14% | 24% | 22% |
+| xG a favor | 1,16 | 1,27 | 1,77 | 1,93 |
+| xG en contra | 1,46 | 1,31 | 1,16 | 1,72 |
+| Tiros / partido | 11,2 | 12,1 | 15,8 | 15,3 |
+| Tiros a puerta / partido | 4,2 | 4,9 | 5,2 | 5,4 |
+| Tiros recibidos | 14,8 | 12,9 | 10,8 | 13,4 |
+| Tiros a puerta recibidos | 5,0 | 5,4 | 3,6 | 4,4 |
+| Posesión media % | 47 | 45 | 56 | 55 |
+| Córners a favor | 5,2 | 5,3 | 6,1 | 6,1 |
+| Córners en contra | 5,9 | 5,0 | 4,3 | 4,7 |
 | Córners a favor 1ª parte | 2,1 | 1,9 | 3,1 | 3,6 |
-| Córners a favor 2ª parte | 3,1 | 3,4 | 2,9 | 2,4 |
-| Córners totales del partido | 11,1 | 10,3 | 10,4 | 10,9 |
+| Córners a favor 2ª parte | 3,1 | 3,4 | 3,0 | 2,6 |
+| Córners totales del partido | 11,1 | 10,3 | 10,4 | 10,8 |
 | Córners totales 1ª parte | 5,1 | 5,1 | 5,0 | 5,6 |
 | Córners totales 2ª parte | 6,0 | 5,1 | 5,4 | 5,2 |
-| Más de 8,5 córners | 69% | 57% | 62% | 62% |
-| Más de 9,5 córners | 69% | 57% | 62% | 62% |
-| Más de 10,5 córners | 38% | 29% | 56% | 50% |
-| Faltas cometidas | 12,0 | 12,7 | 12,4 | 11,1 |
-| Faltas recibidas | 12,4 | 10,7 | 12,8 | 13,5 |
+| Más de 8,5 córners | 69% | 57% | 65% | 67% |
+| Más de 9,5 córners | 69% | 57% | 65% | 67% |
+| Más de 10,5 córners | 38% | 29% | 53% | 44% |
+| Faltas cometidas | 12,0 | 12,7 | 12,7 | 11,9 |
+| Faltas recibidas | 12,4 | 10,7 | 12,5 | 12,9 |
 | Amarillas propias | 2,0 | 1,4 | 2,2 | 2,0 |
-| Amarillas del rival | 2,3 | 2,3 | 2,0 | 1,8 |
-| Rojas / partido | 0,19 | 0,29 | 0,12 | 0,12 |
+| Amarillas del rival | 2,3 | 2,3 | 1,9 | 1,7 |
+| Rojas / partido | 0,19 | 0,29 | 0,12 | 0,11 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Deportivo La Coruna | Recibe Deportivo La Coruna | Tarjetas Deportivo La Coruna | Goles Athletic Club | Recibe Athletic Club | Tarjetas Athletic Club |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 4 | 3 | 1 | 1 | 1 |
 | 16-30' | 3 | 5 | 5 | 5 | 3 | 3 |
-| 31-45' | 6 | 4 | 5 | 8 | 3 | 5 |
+| 31-45' | 6 | 4 | 5 | 10 | 3 | 6 |
 | 46-60' | 3 | 4 | 4 | 3 | 5 | 6 |
-| 61-75' | 4 | 2 | 2 | 3 | 1 | 8 |
-| 76-90' | 6 | 6 | 17 | 8 | 3 | 14 |
+| 61-75' | 4 | 2 | 2 | 5 | 1 | 8 |
+| 76-90' | 6 | 6 | 17 | 9 | 3 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -158,33 +158,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Athletic Club
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | LaLiga | Rayo Vallecano 0-5 Athletic Club | fuera | 7-3 | 9 (6) - 15 (6) | 2-1 |
 | 2026-12-06 | LaLiga | Athletic Club 1-1 Real Madrid | casa | 8-4 | 18 (5) - 9 (3) | 6-2 |
 | 2026-12-01 | Copa del Rey | Numancia 0-2 Athletic Club | fuera | 5-2 | 21 (6) - 7 (0) | 2-3 |
 | 2026-11-28 | LaLiga | Malaga 3-4 Athletic Club | fuera | 5-9 | 15 (8) - 18 (5) | 3-1 |
 | 2026-11-20 | LaLiga | Athletic Club 0-1 Espanyol | casa | 9-2 | 17 (6) - 6 (3) | 3-1 |
 | 2026-11-07 | LaLiga | Osasuna 1-1 Athletic Club | fuera | 4-6 | 16 (4) - 17 (5) | 1-3 |
-| 2026-11-01 | LaLiga | Athletic Club 2-1 Real Sociedad | casa | 5-8 | 13 (3) - 14 (5) | 2-3 |
 
 ## Jugadores de Athletic Club
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Unai Simón | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Aymeric Laporte | D | 13 | 1090 | 1 | 0 | 7 | 0,5 | 1 | 0,1 | 7 | 7 | 0,5 | 1 | 1 |
-| I. Williams | F | 14 | 1035 | 3 | 3 | 30 | 2,1 | 13 | 0,9 | 14 | 18 | 1,3 | 2 | 0 |
-| Yuri | D | 12 | 993 | 1 | 0 | 20 | 1,7 | 3 | 0,2 | 8 | 5 | 0,4 | 3 | 1 |
-| Álex Berenguer | M | 15 | 988 | 5 | 5 | 25 | 1,7 | 10 | 0,7 | 18 | 15 | 1,0 | 1 | 0 |
-| Nico Williams | M | 13 | 886 | 3 | 2 | 31 | 2,4 | 8 | 0,6 | 13 | 15 | 1,2 | 2 | 0 |
-| Robert Navarro | M | 14 | 881 | 3 | 1 | 17 | 1,2 | 10 | 0,7 | 7 | 11 | 0,8 | 2 | 0 |
-| Peio Canales | M | 13 | 855 | 0 | 0 | 10 | 0,8 | 3 | 0,2 | 10 | 12 | 0,9 | 0 | 0 |
-| Beñat Gerenabarrena | M | 13 | 794 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 20 | 14 | 1,1 | 5 | 0 |
+| Unai Simón | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Aymeric Laporte | D | 14 | 1155 | 2 | 0 | 8 | 0,6 | 2 | 0,1 | 8 | 7 | 0,5 | 1 | 1 |
+| I. Williams | F | 15 | 1116 | 3 | 4 | 31 | 2,1 | 13 | 0,9 | 14 | 20 | 1,3 | 2 | 0 |
+| Álex Berenguer | M | 16 | 1078 | 6 | 6 | 27 | 1,7 | 11 | 0,7 | 20 | 16 | 1,0 | 1 | 0 |
+| Yuri | D | 13 | 1018 | 1 | 0 | 21 | 1,6 | 3 | 0,2 | 8 | 5 | 0,4 | 3 | 1 |
+| Robert Navarro | M | 15 | 941 | 3 | 1 | 17 | 1,1 | 10 | 0,7 | 8 | 11 | 0,7 | 2 | 0 |
+| Nico Williams | F | 14 | 916 | 3 | 2 | 31 | 2,2 | 8 | 0,6 | 14 | 15 | 1,1 | 2 | 0 |
+| Peio Canales | M | 14 | 880 | 0 | 0 | 10 | 0,7 | 3 | 0,2 | 10 | 13 | 0,9 | 0 | 0 |
+| Aitor Paredes | D | 12 | 870 | 2 | 0 | 3 | 0,2 | 2 | 0,2 | 8 | 3 | 0,2 | 1 | 0 |
+| Beñat Gerenabarrena | M | 14 | 854 | 1 | 0 | 4 | 0,3 | 3 | 0,2 | 21 | 16 | 1,1 | 6 | 0 |
+| Oihan Sancet | M | 13 | 804 | 3 | 1 | 22 | 1,7 | 10 | 0,8 | 9 | 15 | 1,2 | 2 | 0 |
 | Hugo Rincón | D | 10 | 782 | 1 | 0 | 5 | 0,5 | 1 | 0,1 | 13 | 21 | 2,1 | 2 | 0 |
-| Aitor Paredes | D | 11 | 780 | 2 | 0 | 3 | 0,3 | 2 | 0,2 | 6 | 3 | 0,3 | 1 | 0 |
-| Oihan Sancet | M | 12 | 769 | 2 | 0 | 21 | 1,8 | 9 | 0,8 | 8 | 14 | 1,2 | 2 | 0 |
-| Yeray Álvarez | D | 10 | 644 | 0 | 1 | 6 | 0,6 | 0 | 0,0 | 5 | 4 | 0,4 | 1 | 0 |
-| Iñigo Ruiz de Galarreta | M | 12 | 588 | 0 | 1 | 6 | 0,5 | 1 | 0,1 | 15 | 11 | 0,9 | 6 | 0 |
-| Jesús Areso | D | 9 | 565 | 0 | 1 | 4 | 0,4 | 3 | 0,3 | 5 | 10 | 1,1 | 1 | 0 |
-| Mikel Jauregizar | M | 9 | 482 | 1 | 2 | 9 | 1,0 | 4 | 0,4 | 11 | 5 | 0,6 | 0 | 0 |
-| Johaneko Louis Jean | D | 12 | 434 | 0 | 0 | 9 | 0,8 | 3 | 0,2 | 9 | 4 | 0,3 | 1 | 0 |
+| Yeray | D | 11 | 669 | 0 | 1 | 6 | 0,5 | 0 | 0,0 | 5 | 4 | 0,4 | 1 | 0 |
+| Ruíz de Galarreta | M | 13 | 663 | 1 | 1 | 7 | 0,5 | 2 | 0,2 | 17 | 11 | 0,8 | 6 | 0 |
+| Jesús Areso | D | 10 | 655 | 0 | 1 | 4 | 0,4 | 3 | 0,3 | 8 | 11 | 1,1 | 2 | 0 |
+| J. Louis-Jean | D | 13 | 499 | 0 | 0 | 9 | 0,7 | 3 | 0,2 | 10 | 4 | 0,3 | 1 | 0 |
+| Mikel Jauregizar | M | 10 | 497 | 1 | 2 | 9 | 0,9 | 4 | 0,4 | 12 | 5 | 0,5 | 0 | 0 |
+| Beñat Prados | M | 9 | 330 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 2 | 0,2 | 3 | 0 |
 | Maroan Sannadi | F | 8 | 315 | 1 | 0 | 9 | 1,1 | 3 | 0,4 | 4 | 10 | 1,2 | 0 | 0 |
-| Beñat Prados | M | 8 | 300 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 6 | 2 | 0,2 | 3 | 0 |
-| Dani Vivian | D | 3 | 270 | 0 | 0 | 1 | 0,3 | 0 | 0,0 | 3 | 4 | 1,3 | 0 | 0 |
+| Alejandro Rego | M | 8 | 291 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 1 | 4 | 0,5 | 0 | 0 |

@@ -1,7 +1,7 @@
 # Auxerre – Toulouse
 **Ligue 1** · Regular Season - 14 · 11/12/2026 20:45 (hora España) · Stade de l'Abbé-Deschamps
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 17:01_

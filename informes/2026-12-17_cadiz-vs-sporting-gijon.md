@@ -1,0 +1,139 @@
+# Cadiz – Sporting Gijon
+**Copa del Rey** · Round of 32 · 17/12/2026 19:00 (hora España) · JP Financial Estadio
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+
+## Cuotas Bet365
+_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+
+## Estadísticas de equipo
+| | Cadiz (total) | Cadiz en casa | Sporting Gijon (total) | Sporting Gijon fuera |
+|---|---|---|---|---|
+| Partidos analizados | 19 | 9 | 19 | 10 |
+| Forma (últimos 5) | DVDVE | DDVDV | EVDDE | VDEVV |
+| Balance | 5V 5E 9D | 2V 2E 5D | 9V 3E 7D | 6V 1E 3D |
+| Goles a favor / partido | 1,53 | 1,22 | 1,16 | 1,50 |
+| Goles en contra / partido | 1,47 | 1,22 | 1,11 | 1,10 |
+| Goles a favor 1ª parte | 0,42 | 0,33 | 0,42 | 0,40 |
+| Goles a favor 2ª parte | 1,11 | 0,89 | 0,74 | 1,10 |
+| Goles en contra 1ª parte | 0,74 | 0,78 | 0,53 | 0,50 |
+| Goles en contra 2ª parte | 0,74 | 0,44 | 0,58 | 0,60 |
+| Más de 1,5 goles | 84% | 67% | 63% | 70% |
+| Más de 2,5 goles | 63% | 56% | 42% | 50% |
+| Más de 3,5 goles | 37% | 33% | 26% | 40% |
+| Ambos marcan | 68% | 56% | 32% | 30% |
+| Portería a cero | 16% | 22% | 37% | 40% |
+| Se queda sin marcar | 21% | 33% | 42% | 30% |
+| xG a favor | 1,23 | 1,50 | 1,22 | 1,13 |
+| xG en contra | 1,38 | 1,34 | 1,12 | 1,22 |
+| Tiros / partido | 11,5 | 13,6 | 12,5 | 10,6 |
+| Tiros a puerta / partido | 3,6 | 3,7 | 4,3 | 3,4 |
+| Tiros recibidos | 14,7 | 14,8 | 11,5 | 12,8 |
+| Tiros a puerta recibidos | 4,9 | 4,8 | 3,7 | 4,1 |
+| Posesión media % | 48 | 48 | 51 | 47 |
+| Córners a favor | 3,7 | 4,9 | 3,9 | 3,1 |
+| Córners en contra | 5,3 | 5,8 | 4,3 | 4,2 |
+| Córners a favor 1ª parte | 1,0 | 1,2 | 1,8 | 1,6 |
+| Córners a favor 2ª parte | 2,7 | 3,7 | 2,1 | 1,5 |
+| Córners totales del partido | 9,0 | 10,7 | 8,2 | 7,3 |
+| Córners totales 1ª parte | 4,1 | 4,4 | 4,1 | 3,4 |
+| Córners totales 2ª parte | 4,9 | 6,2 | 4,2 | 3,9 |
+| Más de 8,5 córners | 61% | 78% | 47% | 50% |
+| Más de 9,5 córners | 50% | 56% | 32% | 30% |
+| Más de 10,5 córners | 28% | 44% | 32% | 30% |
+| Faltas cometidas | 12,9 | 13,1 | 12,5 | 12,5 |
+| Faltas recibidas | 14,2 | 14,0 | 13,4 | 12,8 |
+| Amarillas propias | 3,2 | 3,6 | 2,7 | 2,9 |
+| Amarillas del rival | 2,6 | 3,0 | 2,6 | 2,4 |
+| Rojas / partido | 0,00 | 0,00 | 0,21 | 0,20 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Cadiz | Recibe Cadiz | Tarjetas Cadiz | Goles Sporting Gijon | Recibe Sporting Gijon | Tarjetas Sporting Gijon |
+|---|---|---|---|---|---|---|
+| 1-15' | 2 | 2 | 5 | 3 | 4 | 2 |
+| 16-30' | 5 | 4 | 7 | 3 | 3 | 9 |
+| 31-45' | 1 | 8 | 8 | 2 | 3 | 11 |
+| 46-60' | 6 | 5 | 4 | 2 | 4 | 13 |
+| 61-75' | 5 | 6 | 9 | 6 | 0 | 10 |
+| 76-90' | 10 | 3 | 28 | 6 | 7 | 14 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-10-11 · Segunda División: Cadiz 0-1 Sporting Gijon
+- 2026-04-19 · Segunda División: Sporting Gijon 3-0 Cadiz
+- 2026-01-09 · Segunda División: Cadiz 3-2 Sporting Gijon
+- 2025-04-25 · Segunda División: Cadiz 1-0 Sporting Gijon
+- 2024-11-02 · Segunda División: Sporting Gijon 2-0 Cadiz
+- 2022-01-15 · Copa del Rey: Sporting Gijon 0-0 Cadiz
+
+## Últimos partidos de Cadiz
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-07 | Segunda División | Burgos 4-3 Cadiz | fuera | 3-7 | 13 (5) - 19 (7) | 3-2 |
+| 2026-12-02 | Copa del Rey | AD Ceuta FC 1-2 Cadiz | fuera | –-– | – (–) - – (–) | 5-6 |
+| 2026-11-29 | Segunda División | Cadiz 1-3 Cordoba | casa | 2-7 | 16 (2) - 19 (9) | 3-4 |
+| 2026-11-21 | Segunda División | Real Sociedad II 0-3 Cadiz | fuera | 1-7 | 10 (5) - 10 (1) | 2-3 |
+| 2026-11-15 | Segunda División | Eibar 1-1 Cadiz | fuera | 2-4 | 8 (5) - 18 (9) | 2-1 |
+| 2026-11-07 | Segunda División | Cadiz 1-2 Oviedo | casa | 7-4 | 15 (4) - 11 (4) | 4-5 |
+
+## Jugadores de Cadiz
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Antonio Cordero | M | 17 | 1292 | 6 | 4 | 34 | 2,0 | 14 | 0,8 | 15 | 18 | 1,1 | 2 | 0 |
+| Javi Castro | D | 13 | 1125 | 1 | 0 | 5 | 0,4 | 3 | 0,2 | 11 | 19 | 1,5 | 4 | 0 |
+| Ibon Sánchez | M | 16 | 1028 | 2 | 2 | 8 | 0,5 | 2 | 0,1 | 11 | 5 | 0,3 | 2 | 0 |
+| D. A. Zarate Hidalgo | M | 13 | 970 | 0 | 1 | 7 | 0,5 | 2 | 0,2 | 10 | 9 | 0,7 | 4 | 0 |
+| Urko Izeta | M | 16 | 933 | 4 | 1 | 19 | 1,2 | 9 | 0,6 | 8 | 11 | 0,7 | 1 | 0 |
+| Sergio Arribas | M | 12 | 917 | 0 | 0 | 8 | 0,7 | 3 | 0,2 | 17 | 5 | 0,4 | 5 | 0 |
+| Damián Rodríguez | M | 14 | 873 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 14 | 14 | 1,0 | 5 | 0 |
+| Borja Vazquez | M | 17 | 862 | 4 | 2 | 24 | 1,4 | 7 | 0,4 | 33 | 29 | 1,7 | 4 | 0 |
+| Jokin Ezkieta | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Álvaro García | F | 11 | 730 | 2 | 1 | 19 | 1,7 | 8 | 0,7 | 11 | 17 | 1,5 | 4 | 0 |
+| David Gil | G | 8 | 720 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,4 | 0 | 0 |
+| J. Diaz Peregrina | D | 10 | 684 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 6 | 9 | 0,9 | 2 | 0 |
+| N. Ukwuije | D | 8 | 626 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 2 | 0,2 | 1 | 0 |
+| Manu Fernández | D | 7 | 612 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 6 | 3 | 0,4 | 1 | 0 |
+| M. Doué | M | 8 | 586 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 16 | 2,0 | 3 | 0 |
+| V. Kopotun | F | 13 | 584 | 2 | 1 | 13 | 1,0 | 8 | 0,6 | 15 | 12 | 0,9 | 1 | 0 |
+| Jandro Orellana | M | 9 | 570 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 4 | 1 | 0,1 | 2 | 0 |
+| B. Kovačević | D | 10 | 544 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 5 | 1 | 0,1 | 2 | 0 |
+| M. Rivera | D | 6 | 491 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 5 | 5 | 0,8 | 3 | 0 |
+| G. Gocholeishvili | D | 8 | 466 | 0 | 0 | 5 | 0,6 | 2 | 0,2 | 4 | 11 | 1,4 | 1 | 0 |
+
+## Últimos partidos de Sporting Gijon
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-06 | Segunda División | Sporting Gijon 0-0 Granada CF | casa | 9-2 | 19 (6) - 4 (0) | 1-4 |
+| 2026-12-02 | Copa del Rey | Sabadell 0-3 Sporting Gijon | fuera | –-– | – (–) - – (–) | 4-5 |
+| 2026-11-29 | Segunda División | Almeria 1-0 Sporting Gijon | fuera | 4-2 | 8 (3) - 9 (3) | 3-2 |
+| 2026-11-22 | Segunda División | Sporting Gijon 0-2 Las Palmas | casa | 3-5 | 12 (4) - 13 (6) | 5-4 |
+| 2026-11-14 | Segunda División | Real Sociedad II 2-2 Sporting Gijon | fuera | 6-6 | 13 (4) - 18 (4) | 2-2 |
+| 2026-11-08 | Segunda División | Sporting Gijon 1-2 Valladolid | casa | 9-6 | 21 (6) - 15 (6) | 4-3 |
+
+## Jugadores de Sporting Gijon
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Rubén Yáñez | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
+| Guille Rosas | D | 16 | 1423 | 3 | 1 | 15 | 0,9 | 8 | 0,5 | 12 | 6 | 0,4 | 5 | 0 |
+| Álex Corredera | M | 16 | 1354 | 1 | 2 | 8 | 0,5 | 5 | 0,3 | 18 | 29 | 1,8 | 2 | 1 |
+| Andrés Cuenca | D | 16 | 1315 | 0 | 2 | 9 | 0,6 | 1 | 0,1 | 26 | 7 | 0,4 | 2 | 0 |
+| J. Otero | M | 13 | 1017 | 1 | 1 | 22 | 1,7 | 8 | 0,6 | 18 | 26 | 2,0 | 1 | 1 |
+| Aimar Duñabeitia | D | 12 | 977 | 2 | 0 | 10 | 0,8 | 5 | 0,4 | 8 | 12 | 1,0 | 3 | 0 |
+| Jorge Sáenz | D | 10 | 847 | 0 | 0 | 9 | 0,9 | 3 | 0,3 | 16 | 13 | 1,3 | 3 | 0 |
+| N. Iosifov | D | 12 | 809 | 1 | 2 | 9 | 0,8 | 4 | 0,3 | 7 | 24 | 2,0 | 1 | 0 |
+| César Gelabert | F | 10 | 805 | 1 | 0 | 9 | 0,9 | 3 | 0,3 | 6 | 9 | 0,9 | 1 | 1 |
+| Gaspar Campos | M | 12 | 803 | 0 | 1 | 16 | 1,3 | 8 | 0,7 | 15 | 9 | 0,8 | 4 | 0 |
+| Pablo Vázquez | D | 9 | 748 | 0 | 0 | 10 | 1,1 | 2 | 0,2 | 7 | 2 | 0,2 | 3 | 0 |
+| A. Sarco | F | 14 | 665 | 3 | 0 | 18 | 1,3 | 7 | 0,5 | 9 | 13 | 0,9 | 1 | 0 |
+| Nacho Martín | M | 11 | 621 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 10 | 9 | 0,8 | 2 | 0 |
+| M. Rodriguez | M | 7 | 535 | 0 | 0 | 4 | 0,6 | 2 | 0,3 | 6 | 1 | 0,1 | 3 | 0 |
+| E. Gularte | D | 6 | 467 | 0 | 0 | 3 | 0,5 | 0 | 0,0 | 8 | 3 | 0,5 | 1 | 0 |
+| Enol Prendes | F | 10 | 464 | 0 | 0 | 8 | 0,8 | 2 | 0,2 | 3 | 15 | 1,5 | 1 | 0 |
+| Pablo García | D | 13 | 397 | 1 | 1 | 1 | 0,1 | 1 | 0,1 | 2 | 1 | 0,1 | 1 | 0 |
+| Hugo Guillamón | M | 8 | 278 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 7 | 0,9 | 3 | 1 |
+| Diego Matabuena Álvarez |  | 7 | 273 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 4 | 8 | 1,1 | 0 | 0 |
+| A. Ferrari | F | 4 | 230 | 0 | 0 | 9 | 2,2 | 3 | 0,8 | 7 | 4 | 1,0 | 2 | 0 |

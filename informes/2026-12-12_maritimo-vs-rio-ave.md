@@ -1,10 +1,10 @@
 # Maritimo – Rio Ave
 **Primeira Liga** · Regular Season - 14 · 12/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 11:00_
+_Actualizadas: 09/12 21:49_
 
 - **1X2:** 1 **2.05**  ·  X **3.30**  ·  2 **3.30**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.33**  ·  X2 **1.73**

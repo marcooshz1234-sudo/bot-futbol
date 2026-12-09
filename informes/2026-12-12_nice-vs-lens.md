@@ -1,10 +1,10 @@
 # Nice – Lens
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Allianz Riviera
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 04:46_
+_Actualizadas: 09/12 21:49_
 
 - **1X2:** 1 **2.35**  ·  X **3.75**  ·  2 **2.70**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.25**  ·  X2 **1.57**

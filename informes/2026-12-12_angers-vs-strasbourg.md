@@ -1,10 +1,10 @@
 # Angers – Strasbourg
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Stade Raymond-Kopa
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 04:46_
+_Actualizadas: 09/12 21:49_
 
 - **1X2:** 1 **3.90**  ·  X **3.70**  ·  2 **1.85**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.28**  ·  X2 **1.25**

@@ -1,7 +1,7 @@
 # West Ham – Bristol City
 **Championship** · Regular Season - 21 · 12/12/2026 16:00 (hora España) · London Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 17:02_

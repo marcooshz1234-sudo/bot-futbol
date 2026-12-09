@@ -1,7 +1,7 @@
 # Aarhus – Twente
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Vejlby Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 17:01_

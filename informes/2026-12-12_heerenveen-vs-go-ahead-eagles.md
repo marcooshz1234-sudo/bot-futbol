@@ -1,10 +1,10 @@
 # Heerenveen – GO Ahead Eagles
 **Eredivisie** · Regular Season - 16 · 12/12/2026 18:45 (hora España) · Abe Lenstra Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 04:46_
+_Actualizadas: 09/12 21:49_
 
 - **1X2:** 1 **1.73**  ·  X **4.10**  ·  2 **4.10**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.22**  ·  X2 **2.05**

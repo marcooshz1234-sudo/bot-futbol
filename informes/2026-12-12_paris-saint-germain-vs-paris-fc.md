@@ -1,10 +1,10 @@
 # Paris Saint Germain – Paris FC
 **Ligue 1** · Regular Season - 14 · 12/12/2026 17:15 (hora España) · Parc des Princes
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 04:45_
+_Actualizadas: 09/12 21:49_
 
 - **1X2:** 1 **1.40**  ·  X **5.00**  ·  2 **6.25**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.17**  ·  X2 **2.75**

@@ -12036,14 +12036,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16811",
-   "fecha": "2026-12-03T20:06",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-03T20:09",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16811.jpg"
-  },
-  {
    "id": "-1001393609245/16812",
    "fecha": "2026-12-03T20:07",
    "texto": "🏆COPA DEL REY ESPAÑOLA🏆\n\n👑 Real Jaén vs Valencia🇪🇸\n\n✅ Resultado final : Valencia\n\n📊 CUOTA 1.70 💰 STAKE 1\n\n🔞Juega con responsabilidad.",
@@ -13519,11 +13511,19 @@
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17016.jpg"
   },
   {
-   "id": "-1001393609245/17017",
-   "fecha": "2026-12-09T21:48",
+   "id": "-1001393609245/17019",
+   "fecha": "2026-12-09T21:51",
    "texto": "✅🏆✅🏆✅🏆✅🏆✅🏆✅",
    "foto": false,
-   "visto": "2026-12-09T21:48"
+   "visto": "2026-12-09T21:52"
+  },
+  {
+   "id": "-1001393609245/17018",
+   "fecha": "2026-12-09T21:51",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-09T21:52",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17018.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -22691,21 +22691,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/196949",
-   "fecha": "2026-12-04T21:11",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-04T21:17",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_196949.jpg"
-  },
-  {
-   "id": "-1001233274610/196950",
-   "fecha": "2026-12-04T21:15",
-   "texto": "¡LA JORNADA MODUS SUPER SERIES MAS BARATA DE LA HISTORIA! 🛍️\n\n🚀 Volvemos con nuestra competición estrella y con la que mas dinero hemos ganado. El momento ha llegado 🔥\n\n▪️STAKAZO 10 TOP ☑️\n▪️STAKAZO 10 TOP ☑️\n▪️STAKAZO 10 TOP ☑️\n▪️CUOTÓN 3.60 PREMIUM 📊\n\nToda la jornada por solo 10€ 💰\n\nhttps://store.kunfupay.com/cobrich/G8vcnprW",
-   "foto": false,
-   "visto": "2026-12-04T21:17"
-  },
-  {
    "id": "-1001233274610/196951",
    "fecha": "2026-12-04T21:55",
    "texto": "",
@@ -24179,7 +24164,23 @@
    "fecha": "2026-12-09T21:46",
    "texto": "",
    "foto": false,
-   "visto": "2026-12-09T21:48"
+   "visto": "2026-12-09T21:52"
+  },
+  {
+   "id": "-1001233274610/197152",
+   "fecha": "2026-12-09T21:49",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-09T21:52",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197152.jpg"
+  },
+  {
+   "id": "-1001233274610/197153",
+   "fecha": "2026-12-09T21:50",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-09T21:52",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197153.jpg"
   }
  ],
  "Pick Maestro": [

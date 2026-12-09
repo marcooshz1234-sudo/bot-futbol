@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09 17:07",
+ "generado": "2026-12-09 21:55",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -7,288 +7,6 @@
   "ultimos_partidos": 10
  },
  "dias": {
-  "2026-12-09": {
-   "picks": [
-    {
-     "partido_id": 1563320,
-     "fecha": "2026-12-09T20:45",
-     "competicion": "Championship",
-     "liga_id": 40,
-     "local": "Lincoln",
-     "visitante": "Stoke City",
-     "mercado": "Match Winner",
-     "opcion": "Away",
-     "tipo": "resultado",
-     "texto": "Gana el Stoke City",
-     "cuota": 2.25,
-     "frecuencia": 0.7,
-     "ventaja": 0.256,
-     "detalle": "Lincoln 7/10 · Stoke City 7/10",
-     "valor_mercado": -0.004,
-     "movimiento": -0.022,
-     "cuota_inicial": 2.3,
-     "arbitro": "Matthew Corlett",
-     "arbitro_tarjetas": 5.0,
-     "posiciones": [
-      21,
-      4,
-      24
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.532
-    },
-    {
-     "partido_id": 1635610,
-     "fecha": "2026-12-09T21:00",
-     "competicion": "Champions",
-     "liga_id": 2,
-     "local": "Arsenal",
-     "visitante": "Real Madrid",
-     "mercado": "Offsides Away Total",
-     "opcion": "Over 1.5",
-     "tipo": "fueras de juego",
-     "texto": "Real Madrid hace más de 1,5 fueras de juego",
-     "cuota": 1.67,
-     "frecuencia": 0.85,
-     "ventaja": 0.251,
-     "detalle": "Arsenal (en contra) 7/10 · Real Madrid 10/10",
-     "movimiento": -0.205,
-     "cuota_inicial": 2.1,
-     "arbitro": "Sven Jablonski",
-     "arbitro_tarjetas": 2.6,
-     "prob_aprendida": 0.5
-    },
-    {
-     "partido_id": 1635610,
-     "fecha": "2026-12-09T21:00",
-     "competicion": "Champions",
-     "liga_id": 2,
-     "local": "Arsenal",
-     "visitante": "Real Madrid",
-     "mercado": "Offsides Total",
-     "opcion": "Over 2.5",
-     "tipo": "fueras de juego",
-     "texto": "Más de 2,5 fueras de juego en Arsenal–Real Madrid",
-     "cuota": 1.57,
-     "frecuencia": 0.85,
-     "ventaja": 0.213,
-     "detalle": "Arsenal 9/10 · Real Madrid 8/10",
-     "arbitro": "Sven Jablonski",
-     "arbitro_tarjetas": 2.6,
-     "prob_aprendida": 0.498
-    }
-   ],
-   "mejores_por_partido": [
-    {
-     "partido_id": 1563320,
-     "fecha": "2026-12-09T20:45",
-     "competicion": "Championship",
-     "liga_id": 40,
-     "local": "Lincoln",
-     "visitante": "Stoke City",
-     "mercado": "Match Winner",
-     "opcion": "Away",
-     "tipo": "resultado",
-     "texto": "Gana el Stoke City",
-     "cuota": 2.25,
-     "frecuencia": 0.7,
-     "ventaja": 0.256,
-     "detalle": "Lincoln 7/10 · Stoke City 7/10",
-     "valor_mercado": -0.004,
-     "movimiento": -0.022,
-     "cuota_inicial": 2.3,
-     "arbitro": "Matthew Corlett",
-     "arbitro_tarjetas": 5.0,
-     "posiciones": [
-      21,
-      4,
-      24
-     ],
-     "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.532
-    },
-    {
-     "partido_id": 1635610,
-     "fecha": "2026-12-09T21:00",
-     "competicion": "Champions",
-     "liga_id": 2,
-     "local": "Arsenal",
-     "visitante": "Real Madrid",
-     "mercado": "Offsides Away Total",
-     "opcion": "Over 1.5",
-     "tipo": "fueras de juego",
-     "texto": "Real Madrid hace más de 1,5 fueras de juego",
-     "cuota": 1.67,
-     "frecuencia": 0.85,
-     "ventaja": 0.251,
-     "detalle": "Arsenal (en contra) 7/10 · Real Madrid 10/10",
-     "movimiento": -0.205,
-     "cuota_inicial": 2.1,
-     "arbitro": "Sven Jablonski",
-     "arbitro_tarjetas": 2.6,
-     "prob_aprendida": 0.5
-    }
-   ],
-   "combis": {
-    "segura": null,
-    "cuota_3": null,
-    "loca": null,
-    "doble": null
-   },
-   "estilos": {
-    "liga": {
-     "picks": [
-      {
-       "partido_id": 1635706,
-       "fecha": "2026-12-09T21:00",
-       "competicion": "Champions",
-       "liga_id": 2,
-       "local": "PSV Eindhoven",
-       "visitante": "Atletico Madrid",
-       "mercado": "To Win Either Half",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "PSV Eindhoven gana alguna de las dos partes",
-       "cuota": 2.2,
-       "frecuencia": 0.75,
-       "ventaja": 0.295,
-       "detalle": "PSV Eindhoven 9/10 · Atletico Madrid 6/10",
-       "valor_mercado": 0.023,
-       "movimiento": 0.1,
-       "cuota_inicial": 2.0,
-       "arbitro": "Halil Umut Meler",
-       "arbitro_tarjetas": 4.3,
-       "prob_aprendida": 0.644
-      },
-      {
-       "partido_id": 1635680,
-       "fecha": "2026-12-09T21:00",
-       "competicion": "Champions",
-       "liga_id": 2,
-       "local": "Lens",
-       "visitante": "Bodo/Glimt",
-       "mercado": "Home Team Total Cards",
-       "opcion": "Over 1.5",
-       "tipo": "tarjetas",
-       "texto": "Lens ve más de 1,5 tarjetas",
-       "cuota": 1.67,
-       "frecuencia": 0.684,
-       "ventaja": 0.085,
-       "detalle": "Lens 7/10 · Bodo/Glimt (en contra) 6/9",
-       "valor_mercado": 0.031,
-       "arbitro": "Danny Makkelie",
-       "arbitro_tarjetas": 3.0,
-       "prob_aprendida": 0.568
-      },
-      {
-       "partido_id": 1635610,
-       "fecha": "2026-12-09T21:00",
-       "competicion": "Champions",
-       "liga_id": 2,
-       "local": "Arsenal",
-       "visitante": "Real Madrid",
-       "mercado": "To Win Either Half",
-       "opcion": "Away",
-       "tipo": "resultado",
-       "texto": "Real Madrid gana alguna de las dos partes",
-       "cuota": 1.91,
-       "frecuencia": 0.7,
-       "ventaja": 0.176,
-       "detalle": "Arsenal 6/10 · Real Madrid 8/10",
-       "valor_mercado": -0.021,
-       "movimiento": 0.044,
-       "cuota_inicial": 1.83,
-       "arbitro": "Sven Jablonski",
-       "arbitro_tarjetas": 2.6,
-       "prob_aprendida": 0.547
-      }
-     ],
-     "cuota": 7.02,
-     "titulo": "⭐ COMBI CHAMPIONS",
-     "liga": "Champions"
-    },
-    "atreve": {
-     "picks": [
-      {
-       "partido_id": 1563320,
-       "fecha": "2026-12-09T20:45",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Lincoln",
-       "visitante": "Stoke City",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4",
-       "tipo": "corners",
-       "texto": "Más de 4 córners en la 1ª parte en Lincoln–Stoke City",
-       "cuota": 1.91,
-       "frecuencia": 0.65,
-       "ventaja": 0.126,
-       "detalle": "Lincoln 7/10 · Stoke City 6/10",
-       "valor_mercado": 0.194,
-       "arbitro": "Matthew Corlett",
-       "arbitro_tarjetas": 5.0,
-       "posiciones": [
-        21,
-        4,
-        24
-       ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.553
-      },
-      {
-       "partido_id": 1573661,
-       "fecha": "2026-12-09T19:00",
-       "competicion": "Liga F",
-       "liga_id": 142,
-       "local": "Eibar W",
-       "visitante": "Edf Logrono W",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en Eibar W–Edf Logrono W",
-       "cuota": 1.8,
-       "frecuencia": 0.7,
-       "ventaja": 0.144,
-       "detalle": "Eibar W 7/10 · Edf Logrono W 7/10",
-       "valor_mercado": -0.011,
-       "movimiento": -0.058,
-       "cuota_inicial": 1.91,
-       "arbitro": "Alicia Espinosa Rios",
-       "arbitro_tarjetas": null,
-       "prob_aprendida": 0.6
-      },
-      {
-       "partido_id": 1563322,
-       "fecha": "2026-12-09T21:00",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "Southampton",
-       "visitante": "Burnley",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "Más de 4,5 córners en la 1ª parte en Southampton–Burnley",
-       "cuota": 1.8,
-       "frecuencia": 0.65,
-       "ventaja": 0.094,
-       "detalle": "Southampton 6/10 · Burnley 7/10",
-       "valor_mercado": 0.059,
-       "arbitro": "Andrew Kitchen",
-       "arbitro_tarjetas": 3.5,
-       "posiciones": [
-        5,
-        22,
-        24
-       ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.543
-      }
-     ],
-     "cuota": 6.19
-    }
-   },
-   "combis_partido": []
-  },
   "2026-12-10": {
    "picks": [
     {
@@ -373,7 +91,7 @@
      "valor_mercado": -0.049,
      "arbitro": "Balazs Berke",
      "arbitro_tarjetas": 2.8,
-     "prob_aprendida": 0.628
+     "prob_aprendida": 0.627
     },
     {
      "partido_id": 1636409,
@@ -435,7 +153,7 @@
      "valor_mercado": 0.032,
      "arbitro": "Aliyar Agayev",
      "arbitro_tarjetas": 8.0,
-     "prob_aprendida": 0.564
+     "prob_aprendida": 0.563
     },
     {
      "partido_id": 1636322,
@@ -457,7 +175,7 @@
      "cuota_inicial": 1.67,
      "arbitro": "Aliyar Agayev",
      "arbitro_tarjetas": 8.0,
-     "prob_aprendida": 0.572
+     "prob_aprendida": 0.573
     },
     {
      "partido_id": 1636237,
@@ -603,7 +321,7 @@
      "valor_mercado": -0.049,
      "arbitro": "Balazs Berke",
      "arbitro_tarjetas": 2.8,
-     "prob_aprendida": 0.628
+     "prob_aprendida": 0.627
     },
     {
      "partido_id": 1636409,
@@ -665,7 +383,7 @@
      "valor_mercado": 0.032,
      "arbitro": "Aliyar Agayev",
      "arbitro_tarjetas": 8.0,
-     "prob_aprendida": 0.564
+     "prob_aprendida": 0.563
     },
     {
      "partido_id": 1636237,
@@ -794,7 +512,7 @@
        "valor_mercado": -0.049,
        "arbitro": "Balazs Berke",
        "arbitro_tarjetas": 2.8,
-       "prob_aprendida": 0.628
+       "prob_aprendida": 0.627
       }
      ],
      "cuota": 3.5
@@ -881,7 +599,7 @@
        "valor_mercado": 0.032,
        "arbitro": "Aliyar Agayev",
        "arbitro_tarjetas": 8.0,
-       "prob_aprendida": 0.564
+       "prob_aprendida": 0.563
       },
       {
        "partido_id": 1636240,
@@ -953,7 +671,7 @@
        "cuota_inicial": 1.67,
        "arbitro": "Bastein Dechepy",
        "arbitro_tarjetas": 1.0,
-       "prob_aprendida": 0.673
+       "prob_aprendida": 0.672
       }
      ],
      "cuota": 3.67,
@@ -1002,7 +720,7 @@
        "cuota_inicial": 1.62,
        "arbitro": "Julian Weinberger",
        "arbitro_tarjetas": 4.2,
-       "prob_aprendida": 0.685
+       "prob_aprendida": 0.684
       },
       {
        "partido_id": 1636322,
@@ -1423,7 +1141,7 @@
       20
      ],
      "contexto": "peor_lejos_abajo",
-     "prob_aprendida": 0.536
+     "prob_aprendida": 0.535
     },
     {
      "partido_id": 1552848,
@@ -1494,7 +1212,7 @@
       24
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.536
+     "prob_aprendida": 0.535
     },
     {
      "partido_id": 1563332,
@@ -1518,7 +1236,7 @@
       24
      ],
      "contexto": "mejor_igualado_arriba",
-     "prob_aprendida": 0.483
+     "prob_aprendida": 0.484
     },
     {
      "partido_id": 1575249,
@@ -1790,7 +1508,7 @@
       20
      ],
      "contexto": "peor_lejos_abajo",
-     "prob_aprendida": 0.536
+     "prob_aprendida": 0.535
     },
     {
      "partido_id": 1557514,
@@ -1837,7 +1555,7 @@
       24
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.536
+     "prob_aprendida": 0.535
     },
     {
      "partido_id": 1563332,
@@ -1861,7 +1579,7 @@
       24
      ],
      "contexto": "mejor_igualado_arriba",
-     "prob_aprendida": 0.483
+     "prob_aprendida": 0.484
     }
    ],
    "combis": {
@@ -1939,7 +1657,7 @@
         24
        ],
        "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.536
+       "prob_aprendida": 0.535
       }
      ],
      "cuota": 3.36
@@ -2098,7 +1816,7 @@
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.559
+       "prob_aprendida": 0.56
       },
       {
        "partido_id": 1575566,
@@ -2359,30 +2077,6 @@
        "prob_aprendida": 0.649
       },
       {
-       "partido_id": 1552260,
-       "fecha": "2026-12-12T21:00",
-       "competicion": "Eredivisie",
-       "liga_id": 88,
-       "local": "PEC Zwolle",
-       "visitante": "Excelsior",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "PEC Zwolle hace más de 4,5 córners",
-       "cuota": 1.67,
-       "frecuencia": 0.7,
-       "ventaja": 0.101,
-       "detalle": "PEC Zwolle 8/10 · Excelsior (en contra) 6/10",
-       "valor_mercado": 0.012,
-       "posiciones": [
-        12,
-        13,
-        18
-       ],
-       "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.628
-      },
-      {
        "partido_id": 1552851,
        "fecha": "2026-12-12T20:45",
        "competicion": "Ligue 1",
@@ -2483,6 +2177,30 @@
        "prob_aprendida": 0.607
       },
       {
+       "partido_id": 1552260,
+       "fecha": "2026-12-12T21:00",
+       "competicion": "Eredivisie",
+       "liga_id": 88,
+       "local": "PEC Zwolle",
+       "visitante": "Excelsior",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "PEC Zwolle hace más de 4,5 córners",
+       "cuota": 1.67,
+       "frecuencia": 0.7,
+       "ventaja": 0.101,
+       "detalle": "PEC Zwolle 8/10 · Excelsior (en contra) 6/10",
+       "valor_mercado": 0.031,
+       "posiciones": [
+        12,
+        13,
+        18
+       ],
+       "contexto": "mejor_igualado_medio",
+       "prob_aprendida": 0.605
+      },
+      {
        "partido_id": 1557515,
        "fecha": "2026-12-12T18:30",
        "competicion": "Premier",
@@ -2506,7 +2224,7 @@
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.559
+       "prob_aprendida": 0.56
       },
       {
        "partido_id": 1563325,
@@ -2694,10 +2412,10 @@
      "valor_mercado": 0.075,
      "posiciones": [
       12,
-      8,
+      6,
       20
      ],
-     "contexto": "mejor_igualado_medio",
+     "contexto": "mejor_lejos_medio",
      "prob_aprendida": 0.473
     }
    ],
@@ -2854,10 +2572,10 @@
      "valor_mercado": 0.075,
      "posiciones": [
       12,
-      8,
+      6,
       20
      ],
-     "contexto": "mejor_igualado_medio",
+     "contexto": "mejor_lejos_medio",
      "prob_aprendida": 0.473
     }
    ],

@@ -1,7 +1,7 @@
 # Real Sociedad W – Atletico Madrid W
 **Liga F** · Regular Season - 14 · 13/12/2026 12:00 (hora España) · Instalaciones de Zubieta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Real Sociedad W (total) | Real Sociedad W en casa | Atletico Madrid W (total) | Atletico Madrid W fuera |
 |---|---|---|---|---|
-| Partidos analizados | 14 | 8 | 13 | 7 |
-| Forma (últimos 5) | VDVEE | VDEVD | VVVVE | VVEVD |
-| Balance | 4V 4E 6D | 2V 2E 4D | 9V 1E 3D | 3V 1E 3D |
-| Goles a favor / partido | 1,21 | 1,12 | 2,15 | 2,00 |
-| Goles en contra / partido | 1,79 | 1,88 | 1,08 | 2,00 |
-| Goles a favor 1ª parte | 0,71 | 0,50 | 1,08 | 1,00 |
-| Goles a favor 2ª parte | 0,50 | 0,62 | 1,08 | 1,00 |
-| Goles en contra 1ª parte | 0,79 | 0,75 | 0,54 | 1,00 |
-| Goles en contra 2ª parte | 1,00 | 1,12 | 0,54 | 1,00 |
-| Más de 1,5 goles | 71% | 75% | 77% | 100% |
-| Más de 2,5 goles | 43% | 38% | 69% | 86% |
-| Más de 3,5 goles | 29% | 25% | 46% | 57% |
-| Ambos marcan | 64% | 62% | 54% | 100% |
-| Portería a cero | 21% | 12% | 46% | 0% |
-| Se queda sin marcar | 21% | 25% | 0% | 0% |
+| Partidos analizados | 15 | 8 | 13 | 7 |
+| Forma (últimos 5) | EVDVE | VDEVD | VVVVE | VVEVD |
+| Balance | 4V 5E 6D | 2V 2E 4D | 9V 1E 3D | 3V 1E 3D |
+| Goles a favor / partido | 1,27 | 1,12 | 2,15 | 2,00 |
+| Goles en contra / partido | 1,80 | 1,88 | 1,08 | 2,00 |
+| Goles a favor 1ª parte | 0,67 | 0,50 | 1,08 | 1,00 |
+| Goles a favor 2ª parte | 0,60 | 0,62 | 1,08 | 1,00 |
+| Goles en contra 1ª parte | 0,87 | 0,75 | 0,54 | 1,00 |
+| Goles en contra 2ª parte | 0,93 | 1,12 | 0,54 | 1,00 |
+| Más de 1,5 goles | 73% | 75% | 77% | 100% |
+| Más de 2,5 goles | 47% | 38% | 69% | 86% |
+| Más de 3,5 goles | 33% | 25% | 46% | 57% |
+| Ambos marcan | 67% | 62% | 54% | 100% |
+| Portería a cero | 20% | 12% | 46% | 0% |
+| Se queda sin marcar | 20% | 25% | 0% | 0% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | 4,0 | 4,0 | – | – |
@@ -50,12 +50,12 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Real Sociedad W | Recibe Real Sociedad W | Tarjetas Real Sociedad W | Goles Atletico Madrid W | Recibe Atletico Madrid W | Tarjetas Atletico Madrid W |
 |---|---|---|---|---|---|---|
-| 1-15' | 4 | 2 | 0 | 4 | 3 | 2 |
-| 16-30' | 4 | 7 | 3 | 4 | 1 | 1 |
-| 31-45' | 2 | 2 | 5 | 6 | 3 | 2 |
+| 1-15' | 4 | 3 | 0 | 4 | 3 | 2 |
+| 16-30' | 4 | 7 | 5 | 4 | 1 | 1 |
+| 31-45' | 2 | 3 | 6 | 6 | 3 | 2 |
 | 46-60' | 4 | 4 | 4 | 4 | 1 | 8 |
-| 61-75' | 1 | 4 | 2 | 6 | 3 | 3 |
-| 76-90' | 2 | 6 | 11 | 4 | 3 | 5 |
+| 61-75' | 2 | 4 | 2 | 6 | 3 | 3 |
+| 76-90' | 3 | 6 | 11 | 4 | 3 | 5 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -73,12 +73,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Real Sociedad W
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | Liga F | Deportivo de La Coruña W 2-2 Real Sociedad W | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-22 | Liga F | Real Sociedad W 1-0 Sevilla W | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Liga F | Real Sociedad W 1-4 Athletic Club W | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-07 | Liga F | Eibar W 1-2 Real Sociedad W | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-01 | Liga F | Deportivo Alavés W 1-1 Real Sociedad W | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-10-24 | Liga F | Real Sociedad W 1-1 Espanyol W | casa | –-– | – (–) - – (–) | –-– |
-| 2026-10-18 | Liga F | Real Sociedad W 2-1 Barcelona W | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Real Sociedad W
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

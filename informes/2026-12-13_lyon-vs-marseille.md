@@ -1,7 +1,7 @@
 # Lyon – Marseille
 **Ligue 1** · Regular Season - 14 · 13/12/2026 20:45 (hora España) · Parc Olympique Lyonnais
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 04:47_
