@@ -89,11 +89,11 @@
    "justa": 1.26,
    "ev": 0.35,
    "fuente": "Pinnacle",
-   "edad_h": 2.8
+   "edad_h": 3.1
   }
  ],
  "ultima": {
-  "hora": "2026-12-09T04:20",
+  "hora": "2026-12-09T04:40",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1635610,
@@ -107,7 +107,7 @@
    "justa": 1.26,
    "ev": 0.35,
    "fuente": "Pinnacle",
-   "edad_h": 2.8,
+   "edad_h": 3.1,
    "texto": "Real Madrid o empate"
   }
  },
