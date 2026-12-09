@@ -23408,12 +23408,6 @@
    },
    {
     "equipo": 40,
-    "jugador": "J. Frimpong",
-    "tipo": "Missing Fixture",
-    "motivo": "Illness"
-   },
-   {
-    "equipo": 40,
     "jugador": "R. Gravenberch",
     "tipo": "Missing Fixture",
     "motivo": "Heel Injury"
@@ -23970,7 +23964,7 @@
    }
   ]
  },
- "ultima": "2026-12-09T06:34:03.838401+01:00",
+ "ultima": "2026-12-09T07:08:27.079722+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
