@@ -7129,5 +7129,37 @@
    "facebook": null,
    "threads": "ya-publicado"
   }
+ },
+ "2026-12-09-combi-partido-1635680": {
+  "redes": {
+   "instagram_reel": null,
+   "threads": "17977729674207428",
+   "instagram": "18124099111978959"
+  },
+  "errores_redes": {
+   "instagram_story": "400: Media ID is not available"
+  }
+ },
+ "2026-12-09-combi-partido-1635687": {
+  "redes": {
+   "instagram_reel": null,
+   "threads": "18112058465263251",
+   "instagram": "18120720845034923",
+   "instagram_story": "18112201601630457"
+  }
+ },
+ "2026-12-09-estrella-1635610": {
+  "redes": {
+   "instagram_reel": null,
+   "threads": "17962655016017052",
+   "instagram": "18124905953053757"
+  }
+ },
+ "2026-12-09-estrella-1635650": {
+  "redes": {
+   "instagram_reel": null,
+   "threads": "18084428285551995",
+   "instagram": "17939648988419958"
+  }
  }
 }

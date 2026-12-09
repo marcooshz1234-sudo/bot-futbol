@@ -36,6 +36,15 @@
    "resueltos_con_cuota": 15,
    "prob_cuota": 11.604
   },
+  "MERIDIANPICKS 🌐": {
+   "n": 23,
+   "verdes": 9,
+   "rojos": 12,
+   "nulos": 0,
+   "unidades": -1.68,
+   "resueltos_con_cuota": 17,
+   "prob_cuota": 8.074
+  },
   "OC TIPSTER": {
    "n": 23,
    "verdes": 3,
@@ -44,15 +53,6 @@
    "unidades": 4.85,
    "resueltos_con_cuota": 7,
    "prob_cuota": 3.138
-  },
-  "MERIDIANPICKS 🌐": {
-   "n": 22,
-   "verdes": 9,
-   "rojos": 12,
-   "nulos": 0,
-   "unidades": -1.68,
-   "resueltos_con_cuota": 17,
-   "prob_cuota": 8.074
   },
   "TipsAnalistas": {
    "n": 20,
@@ -274,7 +274,7 @@
    "prob_cuota": 10.509
   },
   "Double Chance Home/Draw": {
-   "n": 16,
+   "n": 17,
    "verdes": 11,
    "rojos": 3,
    "nulos": 0,
@@ -2078,11 +2078,18 @@
    "unidades": -1.0,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.658
+  },
+  "Lens": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 217,
+   "n": 218,
    "verdes": 88,
    "rojos": 39,
    "nulos": 0,
@@ -2183,7 +2190,7 @@
    "prob_cuota": 33.702
   },
   "1,80-2,20": {
-   "n": 51,
+   "n": 52,
    "verdes": 22,
    "rojos": 13,
    "nulos": 0,
@@ -2219,7 +2226,7 @@
    "prob_cuota": 28.296
   },
   "UEFA Champions League": {
-   "n": 43,
+   "n": 44,
    "verdes": 10,
    "rojos": 9,
    "nulos": 0,
@@ -2363,7 +2370,7 @@
    "prob_cuota": 34.857
   },
   "local": {
-   "n": 88,
+   "n": 89,
    "verdes": 51,
    "rojos": 27,
    "nulos": 0,
@@ -2383,7 +2390,7 @@
  },
  "por_que": {
   "—": {
-   "n": 282,
+   "n": 283,
    "verdes": 79,
    "rojos": 52,
    "nulos": 0,
@@ -2457,7 +2464,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 346,
+   "n": 347,
    "verdes": 117,
    "rojos": 60,
    "nulos": 0,

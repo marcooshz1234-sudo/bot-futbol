@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 20:18",
+ "actualizado": "2026-12-09 20:31",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,9 +58,9 @@
  "total_hoy": 5,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "20:25",
+  "hora": "21:00",
   "dia": "2026-12-09",
-  "titulo": "Os dejo la combi del lens – bodo/glimt"
+  "titulo": "Combi por 30,12"
  },
  "ayer": {
   "aciertos": 6,
@@ -360,23 +360,23 @@
   }
  },
  "tipos_instagram": {
-  "Combi loca (reel)": {
+  "Combi de partido (reel)": {
    "posts": 4,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Otros (reel)": {
-   "posts": 42,
+  "Combi loca (reel)": {
+   "posts": 6,
    "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
+  "Otros (reel)": {
+   "posts": 39,
+   "likes_media": 0.1,
    "comentarios_media": 0.0
   },
   "Otros": {
    "posts": 1,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Combi de partido (reel)": {
-   "posts": 2,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -386,7 +386,7 @@
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
-   "posts": 6,
+   "posts": 5,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },

@@ -9608,5 +9608,25 @@
    "cuota_bet365": 1.44,
    "prob_cuota": 0.694
   }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/213",
+  "dia": "2026-12-09",
+  "local": "Lens",
+  "visitante": "Bodo/Glimt",
+  "partido_id": 1635680,
+  "texto": "Lens o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.83,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 1.5,
+   "prob_cuota": 0.546
+  }
  }
 ]
