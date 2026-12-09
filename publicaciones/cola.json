@@ -6694,7 +6694,14 @@
     "pedida": true,
     "nota": "09/12 17:35 Marcos: «mételo con esta foto» (su boleto de bet365, recortado sin el importe)",
     "enviado": "2026-12-09T17:40",
-    "mensaje_id": 806
+    "mensaje_id": 806,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-09-boleto-betis-tiros-th",
@@ -6714,6 +6721,13 @@
     ],
     "sin_porque": true,
     "enlace_telegram": true,
-    "nota": "09/12 17:41 Marcos: «súbela a Threads con el dinero como está»"
+    "nota": "09/12 17:41 Marcos: «súbela a Threads con el dinero como está»",
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18038930996671237"
+    }
   }
 ]
