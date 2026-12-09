@@ -5308,22 +5308,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/101841",
-   "fecha": "2026-12-06T20:12",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-06T20:24",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101841.jpg"
-  },
-  {
-   "id": "-1001550157115/101840",
-   "fecha": "2026-12-06T20:12",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-06T20:24",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101840.jpg"
-  },
-  {
    "id": "-1001550157115/101839",
    "fecha": "2026-12-06T20:12",
    "texto": "",
@@ -6805,6 +6789,21 @@
    "foto": true,
    "visto": "2026-12-09T18:05",
    "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102042.jpg"
+  },
+  {
+   "id": "-1001550157115/102044",
+   "fecha": "2026-12-09T18:26",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-09T18:27",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102044.jpg"
+  },
+  {
+   "id": "-1001550157115/102043",
+   "fecha": "2026-12-09T18:26",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-09T18:27"
   }
  ],
  "MisterBasquet 🏀": [
@@ -16497,13 +16496,6 @@
  ],
  "STAKE REAL | JB APUESTAS": [
   {
-   "id": "-1001938149766/13270",
-   "fecha": "2026-12-03T15:26",
-   "texto": "BUENOS DÍAS ☀️ \n\nHoy no hay demasiado mercado, pero tenemos algún que otro partido de 🇪🇸 que me encanta y que vamos a aprovechar de la mejor forma posible. 💪🏼",
-   "foto": false,
-   "visto": "2026-12-03T15:30"
-  },
-  {
    "id": "-1001938149766/13271",
    "fecha": "2026-12-03T15:27",
    "texto": "",
@@ -17988,6 +17980,13 @@
    "foto": true,
    "visto": "2026-12-09T17:04",
    "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13471.jpg"
+  },
+  {
+   "id": "-1001938149766/13472",
+   "fecha": "2026-12-09T18:19",
+   "texto": "👆 ÚLTIMA PLAZA PARA EL ERROR DE CUOTA, ESTO COMIENZA YA 👆",
+   "foto": false,
+   "visto": "2026-12-09T18:27"
   }
  ],
  "ENZO TIPSTER🇦🇷": [
@@ -25031,6 +25030,22 @@
    "foto": true,
    "visto": "2026-12-08T21:38",
    "foto_ruta": "datos/tipsters_fotos/Pick_Maestro_287.jpg"
+  },
+  {
+   "id": "-1003556259193/289",
+   "fecha": "2026-12-09T18:20",
+   "texto": "https://x.com/picksbeets/status/2130713991584338095?s=52\nSi la sigues❤️",
+   "foto": true,
+   "visto": "2026-12-09T18:27",
+   "foto_ruta": "datos/tipsters_fotos/Pick_Maestro_289.jpg"
+  },
+  {
+   "id": "-1003556259193/290",
+   "fecha": "2026-12-09T18:25",
+   "texto": "https://x.com/picksbeets/status/2130715495758545127?s=52",
+   "foto": true,
+   "visto": "2026-12-09T18:27",
+   "foto_ruta": "datos/tipsters_fotos/Pick_Maestro_290.jpg"
   }
  ],
  "ICARDI | PICKS": [
