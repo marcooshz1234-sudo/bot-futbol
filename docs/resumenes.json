@@ -4883,14 +4883,14 @@
   },
   "2026-12-09": {
     "dia": "2026-12-09",
-    "total": 15,
+    "total": 16,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 15,
+      "pendiente": 16,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 15
+      "sin_resolver": 16
     },
     "combis": [
       {
@@ -4982,13 +4982,19 @@
         "titulo": "🕵️ LA DE LOS TAPADOS 🕵️",
         "estado": "pendiente",
         "cuota": 10.97
+      },
+      {
+        "id": "2026-12-09-pick-tip-1",
+        "titulo": "Real Betis o empate",
+        "estado": "pendiente",
+        "cuota": 1.5
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 39
+      "total": 40
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x55,70 🎰 · 55,70 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,18 · pendiente\n⏳ 🎰 COMBI x31,73 🎰 · 31,73 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 9,50 · pendiente\n⏳ 🎰 LA LOCURA DE x223 🎰 · pendiente\n⏳ 🎯 COMBI DE TIROS · ARSENAL vs REAL MADRID 🎯 · 3,24 · pendiente\n⏳ 🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🎰 COMBI POR 51,58 🎰 · 51,58 · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ 🤑💸 LA CENTENARIA x35,09 🤑💸 · 35,09 · pendiente\n⏳ 🧨 COMBI POR 51,58 🧨 · 51,58 · pendiente\n⏳ Ambos marcan · 1,53 · pendiente\n⏳ 🧨 COMBI x31,11 🧨 · 31,11 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,97 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 15 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x55,70 🎰 · 55,70 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,18 · pendiente\n⏳ 🎰 COMBI x31,73 🎰 · 31,73 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 9,50 · pendiente\n⏳ 🎰 LA LOCURA DE x223 🎰 · pendiente\n⏳ 🎯 COMBI DE TIROS · ARSENAL vs REAL MADRID 🎯 · 3,24 · pendiente\n⏳ 🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🎰 COMBI POR 51,58 🎰 · 51,58 · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ 🤑💸 LA CENTENARIA x35,09 🤑💸 · 35,09 · pendiente\n⏳ 🧨 COMBI POR 51,58 🧨 · 51,58 · pendiente\n⏳ Ambos marcan · 1,53 · pendiente\n⏳ 🧨 COMBI x31,11 🧨 · 31,11 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,97 · pendiente\n⏳ Real Betis o empate · 1,50 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 16 sin resolver"
   }
 }
