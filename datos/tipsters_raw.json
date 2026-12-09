@@ -10539,21 +10539,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/45105",
-   "fecha": "2026-11-24T12:23",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-24T12:32",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_45105.jpg"
-  },
-  {
-   "id": "-1001299202120/45107",
-   "fecha": "2026-11-24T12:24",
-   "texto": "MI PLAN HOY 🌭 ATENTOS \nDía 2 aquí 🇦🇹 Visitar Viena ☀️ \n🤩18:45 hasta 23:00 ver Champions",
-   "foto": false,
-   "visto": "2026-11-24T12:32"
-  },
-  {
    "id": "-1001299202120/45108",
    "fecha": "2026-11-24T14:26",
    "texto": "",
@@ -12026,31 +12011,24 @@
    "foto": true,
    "visto": "2026-12-09T14:18",
    "foto_ruta": "datos/tipsters_fotos/INSIDER_45318.jpg"
+  },
+  {
+   "id": "-1001299202120/45320",
+   "fecha": "2026-12-09T19:19",
+   "texto": "👉🏼Vamos a buscar Goles hoy 🔥\n🍀 +1.5 Goles Arsenal - Madrid\n🍀 +2.5 Goles LASK - Fenerbahçe \n\nAtentos , podemos tener más ⚽️",
+   "foto": false,
+   "visto": "2026-12-09T19:25"
+  },
+  {
+   "id": "-1001299202120/45319",
+   "fecha": "2026-12-09T19:19",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-09T19:25",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45319.jpg"
   }
  ],
  "PABLO ANALISTA": [
-  {
-   "id": "-1001393609245/16796",
-   "fecha": "2026-12-02T23:02",
-   "texto": "✅🇪🇸✅🇪🇸✅🇪🇸✅🇪🇸✅🇪🇸✅",
-   "foto": false,
-   "visto": "2026-12-02T23:05"
-  },
-  {
-   "id": "-1001393609245/16795",
-   "fecha": "2026-12-02T23:02",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-02T23:05",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16795.jpg"
-  },
-  {
-   "id": "-1001393609245/16797",
-   "fecha": "2026-12-02T23:15",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-02T23:20"
-  },
   {
    "id": "-1001393609245/16799",
    "fecha": "2026-12-02T23:16",
@@ -13517,6 +13495,28 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-09T18:37"
+  },
+  {
+   "id": "-1001393609245/17006",
+   "fecha": "2026-12-09T19:23",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-09T19:25",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17006.jpg"
+  },
+  {
+   "id": "-1001393609245/17005",
+   "fecha": "2026-12-09T19:23",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-09T19:25"
+  },
+  {
+   "id": "-1001393609245/17007",
+   "fecha": "2026-12-09T19:24",
+   "texto": "LIVE STAKE 1 REAL BETIS VS COMO 🏆",
+   "foto": false,
+   "visto": "2026-12-09T19:25"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [

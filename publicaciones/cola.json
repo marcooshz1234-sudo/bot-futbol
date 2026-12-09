@@ -6803,5 +6803,22 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-09-pick-tip-4",
+    "fecha": "2026-12-09T19:27",
+    "texto": "Os dejo otro pick que pinta muy bien 👀\n\n🍀 Más de 2,5 goles en Lask Linz–Fenerbahçe @1,44\n\n⚽ Lask Linz – Fenerbahçe · hoy 21:00",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [
+      "1635676|Goals Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)"
   }
 ]

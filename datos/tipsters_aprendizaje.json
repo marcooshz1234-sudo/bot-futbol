@@ -10,7 +10,7 @@
    "prob_cuota": 0.311
   },
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 32,
+   "n": 33,
    "verdes": 17,
    "rojos": 4,
    "nulos": 0,
@@ -28,7 +28,7 @@
    "prob_cuota": 10.006
   },
   "INSIDER": {
-   "n": 24,
+   "n": 26,
    "verdes": 17,
    "rojos": 4,
    "nulos": 0,
@@ -170,7 +170,7 @@
    "prob_cuota": 1.509
   },
   "PABLO ANALISTA": {
-   "n": 5,
+   "n": 6,
    "verdes": 3,
    "rojos": 1,
    "nulos": 0,
@@ -186,7 +186,7 @@
    "unidades": 0.0
   },
   "ApuestasCobrich - Canal Gratuito": {
-   "n": 3,
+   "n": 4,
    "verdes": 0,
    "rojos": 2,
    "nulos": 0,
@@ -256,7 +256,7 @@
    "prob_cuota": 27.311
   },
   "Goals Over/Under Over 2.5": {
-   "n": 28,
+   "n": 29,
    "verdes": 14,
    "rojos": 9,
    "nulos": 0,
@@ -283,7 +283,7 @@
    "prob_cuota": 7.032
   },
   "Goals Over/Under Over 1.5": {
-   "n": 13,
+   "n": 14,
    "verdes": 10,
    "rojos": 1,
    "nulos": 0,
@@ -416,6 +416,15 @@
    "nulos": 0,
    "unidades": 0.0
   },
+  "To Win Either Half Away": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": -1.0,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.735
+  },
   "First Half Winner Away": {
    "n": 2,
    "verdes": 0,
@@ -472,6 +481,13 @@
    "unidades": 0.0
   },
   "Ganará cualquier mitad Espanyol": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta Más de 0.5 goles 1ª mitad + Más de 2.5 goles": {
    "n": 2,
    "verdes": 0,
    "rojos": 0,
@@ -550,15 +566,6 @@
    "unidades": 0.51,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.662
-  },
-  "To Win Either Half Away": {
-   "n": 1,
-   "verdes": 0,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": -1.0,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.735
   },
   "Asian Handicap Home -1.5": {
    "n": 1,
@@ -1077,13 +1084,6 @@
    "nulos": 0,
    "unidades": 0.0
   },
-  "Crear apuesta Más de 0.5 goles 1ª mitad + Más de 2.5 goles": {
-   "n": 1,
-   "verdes": 0,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.0
-  },
   "Crear apuesta Tottenham gana cualquier mitad + más remates + más córners + props jugadores": {
    "n": 1,
    "verdes": 0,
@@ -1432,11 +1432,18 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Player Shots On Target Lautaro Martinez Over 1.5": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "equipo": {
   "—": {
-   "n": 233,
+   "n": 237,
    "verdes": 54,
    "rojos": 27,
    "nulos": 0,
@@ -1578,6 +1585,15 @@
    "unidades": 0.77,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.565
+  },
+  "Real Madrid": {
+   "n": 2,
+   "verdes": 1,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.53,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.654
   },
   "Como": {
    "n": 2,
@@ -1858,15 +1874,6 @@
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.877
   },
-  "Real Madrid": {
-   "n": 1,
-   "verdes": 1,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.53,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.654
-  },
   "Lumezzane": {
    "n": 1,
    "verdes": 0,
@@ -2075,7 +2082,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 214,
+   "n": 217,
    "verdes": 88,
    "rojos": 39,
    "nulos": 0,
@@ -2084,7 +2091,7 @@
    "prob_cuota": 59.732
   },
   "goles": {
-   "n": 87,
+   "n": 88,
    "verdes": 23,
    "rojos": 14,
    "nulos": 0,
@@ -2093,7 +2100,7 @@
    "prob_cuota": 25.862
   },
   "casa/fuera": {
-   "n": 80,
+   "n": 81,
    "verdes": 20,
    "rojos": 13,
    "nulos": 0,
@@ -2102,7 +2109,7 @@
    "prob_cuota": 19.676
   },
   "motivación": {
-   "n": 32,
+   "n": 33,
    "verdes": 13,
    "rojos": 6,
    "nulos": 0,
@@ -2149,7 +2156,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 125,
+   "n": 126,
    "verdes": 44,
    "rojos": 27,
    "nulos": 0,
@@ -2176,7 +2183,7 @@
    "prob_cuota": 33.702
   },
   "1,80-2,20": {
-   "n": 49,
+   "n": 51,
    "verdes": 22,
    "rojos": 13,
    "nulos": 0,
@@ -2185,7 +2192,7 @@
    "prob_cuota": 18.241
   },
   "?": {
-   "n": 37,
+   "n": 39,
    "verdes": 20,
    "rojos": 8,
    "nulos": 0,
@@ -2211,6 +2218,15 @@
    "resueltos_con_cuota": 44,
    "prob_cuota": 28.296
   },
+  "UEFA Champions League": {
+   "n": 43,
+   "verdes": 10,
+   "rojos": 9,
+   "nulos": 0,
+   "unidades": -3.33,
+   "resueltos_con_cuota": 19,
+   "prob_cuota": 11.76
+  },
   "La Liga": {
    "n": 42,
    "verdes": 14,
@@ -2219,15 +2235,6 @@
    "unidades": 10.31,
    "resueltos_con_cuota": 17,
    "prob_cuota": 10.215
-  },
-  "UEFA Champions League": {
-   "n": 38,
-   "verdes": 10,
-   "rojos": 9,
-   "nulos": 0,
-   "unidades": -3.33,
-   "resueltos_con_cuota": 19,
-   "prob_cuota": 11.76
   },
   "Copa del Rey": {
    "n": 31,
@@ -2347,7 +2354,7 @@
  },
  "lado": {
   "partido": {
-   "n": 213,
+   "n": 217,
    "verdes": 42,
    "rojos": 21,
    "nulos": 0,
@@ -2365,7 +2372,7 @@
    "prob_cuota": 40.225
   },
   "visitante": {
-   "n": 55,
+   "n": 56,
    "verdes": 35,
    "rojos": 16,
    "nulos": 0,
@@ -2376,7 +2383,7 @@
  },
  "por_que": {
   "—": {
-   "n": 277,
+   "n": 282,
    "verdes": 79,
    "rojos": 52,
    "nulos": 0,
@@ -2450,7 +2457,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 341,
+   "n": 346,
    "verdes": 117,
    "rojos": 60,
    "nulos": 0,

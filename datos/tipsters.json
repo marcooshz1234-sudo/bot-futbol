@@ -9515,7 +9515,12 @@
    "Lautaro es quien más dispara del Inter y suele acabar las jugadas",
    "El Dortmund en casa juega abierto y deja espacios para atacar"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1635650,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "prob_cuota": 0.526
+  }
  },
  {
   "tipster": "PABLO ANALISTA",
@@ -9533,7 +9538,13 @@
    "El Madrid ha ganado al menos una mitad en 16 de sus últimos 20 partidos",
    "Le basta con imponerse en un tramo de 45 minutos, no hace falta ganar el partido"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1635610,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 1.91,
+   "prob_cuota": 0.526
+  }
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -9551,6 +9562,51 @@
    "El Fenerbahçe tiene mucha pegada y sus partidos suelen tener goles",
    "El LASK necesita puntos y saldrá a por el partido, lo que abre el juego"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1635676,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "prob_cuota": 0.637
+  }
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45320",
+  "dia": "2026-12-09",
+  "local": "Arsenal",
+  "visitante": "Real Madrid",
+  "partido_id": 1635610,
+  "texto": "Más de 1,5 goles en Arsenal–Real Madrid",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 1.5",
+  "cuota": null,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 1.22,
+   "prob_cuota": 0.82
+  }
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45320",
+  "dia": "2026-12-09",
+  "local": "Lask Linz",
+  "visitante": "Fenerbahçe",
+  "partido_id": 1635676,
+  "texto": "Más de 2,5 goles en Lask Linz–Fenerbahçe",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": null,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 1.44,
+   "prob_cuota": 0.694
+  }
  }
 ]
