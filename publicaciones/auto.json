@@ -26460,7 +26460,7 @@
   {
     "id": "2026-12-09-pick-seguro-2",
     "fecha": "2026-12-09T18:00",
-    "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n⚽ Lens – Bodo/Glimt · 21:00\n\n🍀 Saud Abdulhamid: 1+ falta @1,40\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Os dejo el pick, familia 👇\n🧠 Pensada con calma, sin prisas\n\n⚽ Lens – Bodo/Glimt · 21:00\n\n🍀 Saud Abdulhamid: 1+ falta @1,25\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -26468,8 +26468,9 @@
       "1635680|Player Fouls Committed|Saud Abdulhamid - 1"
     ],
     "cuotas": [
-      1.4
-    ]
+      1.25
+    ],
+    "cuotas_revisadas": "2026-12-09T17:57"
   },
   {
     "id": "2026-12-09-combi-partido-1635732",
@@ -26524,7 +26525,7 @@
       2.2,
       2.05,
       2.25,
-      2.25,
+      2.38,
       2.0
     ],
     "solo_en": [
@@ -26537,7 +26538,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-09T17:00"
+    "cuotas_revisadas": "2026-12-09T17:57"
   },
   {
     "id": "2026-12-09-loca-th-1900-lista-corners",
