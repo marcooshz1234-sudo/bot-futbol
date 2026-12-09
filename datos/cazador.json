@@ -95,7 +95,7 @@
    "justa": 1.26,
    "ev": 0.287,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Sevilla W",
@@ -106,7 +106,7 @@
    "justa": 1.85,
    "ev": 0.03,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Castellón",
@@ -117,7 +117,7 @@
    "justa": 1.66,
    "ev": 0.007,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "FC Andorra",
@@ -128,7 +128,7 @@
    "justa": 1.51,
    "ev": -0.009,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Castellón",
@@ -139,7 +139,7 @@
    "justa": 1.6,
    "ev": -0.02,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Real Sociedad",
@@ -150,11 +150,11 @@
    "justa": 1.99,
    "ev": -0.02,
    "fuente": "las otras casas",
-   "edad_h": 5.5
+   "edad_h": 5.9
   }
  ],
  "ultima": {
-  "hora": "2026-12-09T16:31",
+  "hora": "2026-12-09T16:52",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1635610,
@@ -168,7 +168,7 @@
    "justa": 1.26,
    "ev": 0.287,
    "fuente": "Pinnacle",
-   "edad_h": 0.4,
+   "edad_h": 0.0,
    "texto": "Real Madrid o empate"
   }
  },
