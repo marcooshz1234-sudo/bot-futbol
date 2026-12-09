@@ -6737,5 +6737,41 @@
       "threads": "18038930996671237",
       "threads_enlace": "18421271422088202"
     }
+  },
+  {
+    "id": "2026-12-09-combi-partido-1635732",
+    "fecha": "2026-12-09T18:15",
+    "texto": "Os dejo la combi del Slovan Bratislava – Shakhtar Donetsk ⭐🔥\n🎲 De las locas: stake bajito 🤏\n\n🍀 Valeriy Bondar comete 1+ faltas\n🍀 Oleg Ocheretko comete 1+ faltas\n🍀 Slovan Bratislava marca\n🍀 Shakhtar Donetsk hace más tiros a puerta\n\n📈 Cuota @4,57 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1635732|Player Fouls Committed|Valeriy Bondar - 1",
+      "1635732|Player Fouls Committed|Oleg Ocheretko - 1",
+      "1635732|Total - Home|Over 0.5",
+      "1635732|ShotOnTarget 1x2|Away"
+    ],
+    "cuotas": [
+      1.5,
+      1.33,
+      1.5,
+      1.44
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Slovan Bratislava",
+      "visitante": "Shakhtar Donetsk",
+      "id_l": 656,
+      "id_v": 550,
+      "logo_l": "https://media.api-sports.io/football/teams/656.png",
+      "logo_v": "https://media.api-sports.io/football/teams/550.png",
+      "fecha": "2026-12-09T18:45",
+      "liga": "Champions"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.57,
+    "cuota_calculada": true,
+    "alineacion_ok": true,
+    "caducada": "no titular: Valeriy Bondar"
   }
 ]

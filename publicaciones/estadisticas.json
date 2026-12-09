@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 18:05",
+ "actualizado": "2026-12-09 18:16",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -58,9 +58,9 @@
  "total_hoy": 4,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "18:10",
+  "hora": "18:30",
   "dia": "2026-12-09",
-  "titulo": "Os dejo la combi del slovan bratislava"
+  "titulo": "Reto de 1 a 267"
  },
  "ayer": {
   "aciertos": 6,
@@ -360,6 +360,11 @@
   }
  },
  "tipos_instagram": {
+  "Combi loca (reel)": {
+   "posts": 4,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
    "posts": 42,
    "likes_media": 0.0,
@@ -387,11 +392,6 @@
   },
   "Cuota 3 (reel)": {
    "posts": 3,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Combi loca (reel)": {
-   "posts": 4,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   }
