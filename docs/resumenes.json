@@ -4883,14 +4883,14 @@
   },
   "2026-12-09": {
     "dia": "2026-12-09",
-    "total": 12,
+    "total": 13,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 12,
+      "pendiente": 13,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 12
+      "sin_resolver": 13
     },
     "combis": [
       {
@@ -4964,6 +4964,12 @@
         "titulo": "🧨 COMBI POR 51,58 🧨",
         "estado": "pendiente",
         "cuota": 51.58
+      },
+      {
+        "id": "2026-12-09-pick-claude-arsenal-btts",
+        "titulo": "Ambos marcan",
+        "estado": "pendiente",
+        "cuota": 1.53
       }
     ],
     "picks": {
@@ -4971,6 +4977,6 @@
       "rojo": 0,
       "total": 35
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x55,70 🎰 · 55,70 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,18 · pendiente\n⏳ 🎰 COMBI x31,73 🎰 · 31,73 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 9,50 · pendiente\n⏳ 🎰 LA LOCURA DE x223 🎰 · pendiente\n⏳ 🎯 COMBI DE TIROS · ARSENAL vs REAL MADRID 🎯 · 3,24 · pendiente\n⏳ 🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🎰 COMBI POR 51,58 🎰 · 51,58 · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ 🤑💸 LA CENTENARIA x35,09 🤑💸 · 35,09 · pendiente\n⏳ 🧨 COMBI POR 51,58 🧨 · 51,58 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 12 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x55,70 🎰 · 55,70 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,18 · pendiente\n⏳ 🎰 COMBI x31,73 🎰 · 31,73 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 9,50 · pendiente\n⏳ 🎰 LA LOCURA DE x223 🎰 · pendiente\n⏳ 🎯 COMBI DE TIROS · ARSENAL vs REAL MADRID 🎯 · 3,24 · pendiente\n⏳ 🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🎰 COMBI POR 51,58 🎰 · 51,58 · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ 🤑💸 LA CENTENARIA x35,09 🤑💸 · 35,09 · pendiente\n⏳ 🧨 COMBI POR 51,58 🧨 · 51,58 · pendiente\n⏳ Ambos marcan · 1,53 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 13 sin resolver"
   }
 }
