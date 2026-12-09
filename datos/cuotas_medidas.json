@@ -9829,5 +9829,73 @@
     1.0
    ]
   ]
+ },
+ {
+  "id": "2026-12-10-loca-th-noche-2230-duelo",
+  "fecha": "2026-12-09T22:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1636323|Home Player Shots|Mahamadou Nagida - 2",
+   "1636323|Away Player Shots|Luka Stojkovic - 2"
+  ],
+  "cuotas": [
+   2.62,
+   1.53
+  ],
+  "real": 4.09,
+  "multiplicando": 4.009,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-10-loca-th-noche-2330-escudos",
+  "fecha": "2026-12-09T23:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1636323|Away Player Shots|Luka Stojkovic - 2",
+   "1636323|Total - Away|Over 0.5",
+   "1636323|Home Player Shots|Mahamadou Nagida - 2",
+   "1636323|Anytime Goal Scorer|Boulaye Dia"
+  ],
+  "cuotas": [
+   1.53,
+   1.4,
+   2.62,
+   2.0
+  ],
+  "real": 7.42,
+  "multiplicando": 11.224,
+  "aj": null,
+  "parejas": [
+   [
+    "goles+jugador/mismo",
+    0.9
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "goleador+goles/partido",
+    0.88
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ]
+  ]
  }
 ]
