@@ -26423,14 +26423,14 @@
       "1635706|Anytime Goal Scorer|Guus Til"
     ],
     "cuotas": [
-      2.25,
+      2.2,
       2.0,
-      2.3,
+      2.2,
       2.1,
+      2.05,
+      2.62,
       2.25,
-      2.5,
-      2.1,
-      3.0
+      3.1
     ],
     "solo_en": [
       "threads"
@@ -26441,7 +26441,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-09T15:01"
   },
   {
     "id": "2026-12-09-loca-th-1700-x500",
