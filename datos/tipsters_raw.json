@@ -5308,13 +5308,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/101838",
-   "fecha": "2026-12-06T19:02",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-06T19:11"
-  },
-  {
    "id": "-1001550157115/101841",
    "fecha": "2026-12-06T20:12",
    "texto": "",
@@ -6804,6 +6797,14 @@
    "texto": "EL GRUPO PREMIUM CHAMPIONS DE HOY VIENE CARGADO. 💼💡\n\nHemos preparado una selección muy trabajada para esta jornada. Nada de improvisaciones: datos, estadísticas, contexto competitivo y una cuota que nos parece especialmente atractiva.\n\n➡️ ÚNETE AQUÍ: https://mypago.net/shop/grupoviptrader",
    "foto": false,
    "visto": "2026-12-09T17:49"
+  },
+  {
+   "id": "-1001550157115/102042",
+   "fecha": "2026-12-09T17:50",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-09T18:05",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102042.jpg"
   }
  ],
  "MisterBasquet 🏀": [
@@ -27711,14 +27712,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11296",
-   "fecha": "2026-12-02T00:32",
-   "texto": "➡️LEBRON JAMES 30+PTS+AST+REB\n\n➡️EDGECOMBE 8+AST+REB\n\n📊CUOTA 2.05\n\n*🔞 JUEGO RESPONSABLE*",
-   "foto": true,
-   "visto": "2026-12-02T00:40",
-   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11296.jpg"
-  },
-  {
    "id": "-1002685171001/11297",
    "fecha": "2026-12-02T00:33",
    "texto": "REVISEN EL THREADS!",
@@ -29187,6 +29180,13 @@
    "foto": true,
    "visto": "2026-12-09T13:30",
    "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11506.jpg"
+  },
+  {
+   "id": "-1002685171001/11507",
+   "fecha": "2026-12-09T18:00",
+   "texto": "VAMOS AL LÍO⬇️",
+   "foto": false,
+   "visto": "2026-12-09T18:05"
   }
  ]
 }
