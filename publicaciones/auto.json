@@ -26233,11 +26233,11 @@
     "cuotas": [
       2.62,
       2.5,
-      2.25,
+      2.05,
       2.3,
-      2.75,
-      2.1,
-      2.25
+      2.6,
+      2.25,
+      2.1
     ],
     "solo_en": [
       "threads"
@@ -26248,7 +26248,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-09T12:34"
   },
   {
     "id": "2026-12-09-loca-th-1430-duelo",
