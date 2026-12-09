@@ -1,7 +1,7 @@
 # Rennes – Monaco
 **Ligue 1** · Regular Season - 14 · 13/12/2026 17:15 (hora España) · Roazhon Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 04:46_

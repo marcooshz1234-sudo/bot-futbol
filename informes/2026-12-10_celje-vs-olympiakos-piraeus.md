@@ -1,20 +1,20 @@
 # Celje – Olympiakos Piraeus
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Stadion Z’dežele
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 10:59_
+_Actualizadas: 09/12 17:00_
 
-- **1X2:** 1 **5.75**  ·  X **4.33**  ·  2 **1.53**
+- **1X2:** 1 **6.00**  ·  X **4.33**  ·  2 **1.50**
 - **Doble oportunidad:** 1X **2.38**  ·  12 **1.20**  ·  X2 **1.14**
-- **Ambos marcan:** Sí **1.75**  ·  No **2.00**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.22** · menos **4.33**
+    - 1,5: más **1.20** · menos **4.50**
     - 2,5: más **1.67** · menos **2.20**
-    - 3,5: más **2.75** · menos **1.44**
-    - 4,5: más **5.00** · menos **1.17**
+    - 3,5: más **2.62** · menos **1.50**
+    - 4,5: más **4.50** · menos **1.20**
     - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.30** · menos **3.40**

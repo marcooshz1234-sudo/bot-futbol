@@ -1,10 +1,10 @@
 # Utrecht – Fortuna Sittard
 **Eredivisie** · Regular Season - 16 · 12/12/2026 16:30 (hora España) · Stadion Galgenwaard
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 04:45_
+_Actualizadas: 09/12 17:02_
 
 - **1X2:** 1 **1.70**  ·  X **3.90**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.25**  ·  X2 **2.10**

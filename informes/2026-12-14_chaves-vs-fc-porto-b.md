@@ -1,12 +1,13 @@
 # Chaves – FC Porto B
 **Segunda Liga** · Regular Season - 14 · 14/12/2026 21:45 (hora España) · Estadio Municipal de Chaves
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
-_Actualizadas: 08/12 16:11_
+_Actualizadas: 09/12 17:02_
 
 - **1X2:** 1 **1.80**  ·  X **3.30**  ·  2 **3.90**
+- **Doble oportunidad:** 1X **1.22**  ·  12 **1.30**  ·  X2 **1.83**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **12.00**
@@ -15,7 +16,40 @@ _Actualizadas: 08/12 16:11_
     - 3,5: más **2.75** · menos **1.40**
     - 4,5: más **5.50** · menos **1.14**
     - 5,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
+- **Goles del local:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
+- **Goles del visitante:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **9.00** · menos **1.07**
+- **Córners más/menos:**
+    - 9,5: más **2.00** · menos **1.80**
+- **Córners 1X2:** 1 **1.36**  ·  X **9.00**  ·  2 **3.60**
+- **1X2 descanso:** 1 **2.40**  ·  X **2.30**  ·  2 **4.33**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **11.00** · menos **1.05**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **1.50**  ·  2 **2.25**
+- **To Score In Both Halves By Teams:** 1 **2.75**  ·  2 **5.00**
+- **Win Both Halves:** 1 **5.50**  ·  2 **15.00**
 - **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **4.50**  ·  Away/Yes **7.50**  ·  Home/No **3.40**  ·  Draw/No **12.00**  ·  Away/No **8.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.60**
+- **Home Corners Over/Under:**
+    - 5,5: más **1.80** · menos **1.91**
+- **Away Corners Over/Under:**
+    - 3,5: más **2.00** · menos **1.73**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
 
 ## Estadísticas de equipo
 | | Chaves (total) | Chaves en casa | FC Porto B (total) | FC Porto B fuera |

@@ -1,10 +1,10 @@
 # VfB Stuttgart – Union Berlin
 **Bundesliga** · Regular Season - 13 · 12/12/2026 15:30 (hora España) · MHPArena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 04:45_
+_Actualizadas: 09/12 17:01_
 
 - **1X2:** 1 **1.36**  ·  X **5.25**  ·  2 **6.50**
 - **Doble oportunidad:** 1X **1.11**  ·  12 **1.17**  ·  X2 **3.00**

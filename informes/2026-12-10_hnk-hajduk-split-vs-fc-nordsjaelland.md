@@ -1,10 +1,10 @@
 # HNK Hajduk Split – FC Nordsjaelland
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Stadion Poljud
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 10:59_
+_Actualizadas: 09/12 17:01_
 
 - **1X2:** 1 **2.25**  ·  X **3.40**  ·  2 **3.10**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.30**  ·  X2 **1.62**

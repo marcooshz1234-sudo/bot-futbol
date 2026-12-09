@@ -1,7 +1,7 @@
 # Arosa – Atletico Madrid
 **Copa del Rey** · Round of 32 · 16/12/2026 21:00 (hora España) · Estadio Municipal da Lomba
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

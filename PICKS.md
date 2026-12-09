@@ -1,12 +1,13 @@
 # Picks del Analista
 
-_Generado el 2026-12-09 11:04 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
+_Generado el 2026-12-09 17:07 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Miércoles 09/12
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
 | 20:45 | Gana el Stoke City | resultado | 2.25 | 70% | Lincoln 7/10 · Stoke City 7/10 |
+| 21:00 | Real Madrid hace más de 1,5 fueras de juego | fueras de juego | 1.67 | 85% | Arsenal (en contra) 7/10 · Real Madrid 10/10 |
 | 21:00 | Más de 2,5 fueras de juego en Arsenal–Real Madrid | fueras de juego | 1.57 | 85% | Arsenal 9/10 · Real Madrid 8/10 |
 
 ## Jueves 10/12
@@ -41,7 +42,7 @@ _Generado el 2026-12-09 11:04 (hora España). Cuotas de Bet365. Criterio: cuota 
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
-| 20:45 | Gana el Frosinone | resultado | 2.00 | 65% | Udinese 7/10 · Frosinone 6/10 |
+| 20:45 | Gana el Frosinone | resultado | 2.10 | 65% | Udinese 7/10 · Frosinone 6/10 |
 
 ## Sábado 12/12
 
@@ -68,10 +69,10 @@ _Generado el 2026-12-09 11:04 (hora España). Cuotas de Bet365. Criterio: cuota 
 | 18:30 | Gana el Eintracht Frankfurt | resultado | 2.20 | 60% | Borussia Mönchengladbach 6/10 · Eintracht Frankfurt 6/10 |
 | 18:30 | Ambos marcan en Malaga–Barcelona | goles | 1.75 | 80% | Malaga 7/10 · Barcelona 9/10 |
 | 16:00 | Ipswich ve más de 1,5 tarjetas | tarjetas | 1.73 | 80% | Ipswich 8/10 · Newcastle (en contra) 8/10 |
-| 13:30 | West Brom hace más de 4,5 córners | corners | 1.67 | 80% | Stoke City (en contra) 8/10 · West Brom 8/10 |
 | 20:45 | Estac Troyes hace más de 3,5 córners | corners | 1.67 | 85% | Stade Brestois 29 (en contra) 9/10 · Estac Troyes 8/10 |
 | 16:00 | Leeds hace más de 3,5 córners | corners | 1.80 | 75% | Liverpool (en contra) 8/10 · Leeds 7/10 |
 | 16:00 | Portsmouth ve más de 1,5 tarjetas | tarjetas | 1.50 | 75% | Portsmouth 8/10 · Birmingham (en contra) 7/10 |
+| 13:30 | West Brom hace más de 4,5 córners | corners | 1.67 | 80% | Stoke City (en contra) 8/10 · West Brom 8/10 |
 | 18:30 | Eintracht Frankfurt hace más de 4,5 córners | corners | 1.67 | 80% | Borussia Mönchengladbach (en contra) 9/10 · Eintracht Frankfurt 7/10 |
 | 16:00 | Blackburn ve más de 1,5 tarjetas | tarjetas | 1.50 | 75% | Blackburn 8/10 · Derby (en contra) 7/10 |
 

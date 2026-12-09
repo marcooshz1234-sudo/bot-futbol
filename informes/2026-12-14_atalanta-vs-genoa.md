@@ -1,7 +1,7 @@
 # Atalanta – Genoa
 **Serie A** · Regular Season - 15 · 14/12/2026 18:30 (hora España) · New Balance Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 04:47_

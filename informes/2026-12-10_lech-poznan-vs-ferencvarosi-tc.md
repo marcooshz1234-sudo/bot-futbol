@@ -1,10 +1,10 @@
 # Lech Poznan – Ferencvarosi TC
 **Europa League** · League Stage - 6 · 10/12/2026 21:00 (hora España) · Stadion Miejski
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 10:59_
+_Actualizadas: 09/12 17:01_
 
 - **1X2:** 1 **2.80**  ·  X **3.40**  ·  2 **2.50**
 - **Doble oportunidad:** 1X **1.50**  ·  12 **1.30**  ·  X2 **1.40**

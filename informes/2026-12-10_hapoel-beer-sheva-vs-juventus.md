@@ -1,10 +1,10 @@
 # Hapoel Beer Sheva – Juventus
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Giulești
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 10:59_
+_Actualizadas: 09/12 17:00_
 
 - **1X2:** 1 **10.00**  ·  X **5.75**  ·  2 **1.27**
 - **Doble oportunidad:** 1X **3.75**  ·  12 **1.14**  ·  X2 **1.06**
@@ -31,7 +31,7 @@ _Actualizadas: 09/12 10:59_
     - 3,5: más **3.40** · menos **1.30**
     - 4,5: más **7.00** · menos **1.10**
 - **Córners más/menos:**
-    - 9,5: más **1.95** · menos **1.85**
+    - 9,5: más **1.83** · menos **1.83**
 - **Córners 1X2:** 1 **4.75**  ·  X **10.00**  ·  2 **1.25**
 - **Tarjetas más/menos:**
     - 3,5: más **1.91** · menos **1.80**

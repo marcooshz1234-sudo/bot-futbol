@@ -1,10 +1,10 @@
 # Liverpool – Leeds
 **Premier League** · Regular Season - 15 · 12/12/2026 16:00 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 04:45_
+_Actualizadas: 09/12 17:02_
 
 - **1X2:** 1 **1.80**  ·  X **3.75**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.25**  ·  X2 **1.95**

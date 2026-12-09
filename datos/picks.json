@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09 11:04",
+ "generado": "2026-12-09 17:07",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -24,7 +24,7 @@
      "frecuencia": 0.7,
      "ventaja": 0.256,
      "detalle": "Lincoln 7/10 · Stoke City 7/10",
-     "valor_mercado": -0.022,
+     "valor_mercado": -0.004,
      "movimiento": -0.022,
      "cuota_inicial": 2.3,
      "arbitro": "Matthew Corlett",
@@ -35,7 +35,28 @@
       24
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.558
+     "prob_aprendida": 0.532
+    },
+    {
+     "partido_id": 1635610,
+     "fecha": "2026-12-09T21:00",
+     "competicion": "Champions",
+     "liga_id": 2,
+     "local": "Arsenal",
+     "visitante": "Real Madrid",
+     "mercado": "Offsides Away Total",
+     "opcion": "Over 1.5",
+     "tipo": "fueras de juego",
+     "texto": "Real Madrid hace más de 1,5 fueras de juego",
+     "cuota": 1.67,
+     "frecuencia": 0.85,
+     "ventaja": 0.251,
+     "detalle": "Arsenal (en contra) 7/10 · Real Madrid 10/10",
+     "movimiento": -0.205,
+     "cuota_inicial": 2.1,
+     "arbitro": "Sven Jablonski",
+     "arbitro_tarjetas": 2.6,
+     "prob_aprendida": 0.5
     },
     {
      "partido_id": 1635610,
@@ -73,7 +94,7 @@
      "frecuencia": 0.7,
      "ventaja": 0.256,
      "detalle": "Lincoln 7/10 · Stoke City 7/10",
-     "valor_mercado": -0.022,
+     "valor_mercado": -0.004,
      "movimiento": -0.022,
      "cuota_inicial": 2.3,
      "arbitro": "Matthew Corlett",
@@ -84,7 +105,7 @@
       24
      ],
      "contexto": "mejor_abismo_medio",
-     "prob_aprendida": 0.558
+     "prob_aprendida": 0.532
     },
     {
      "partido_id": 1635610,
@@ -93,17 +114,19 @@
      "liga_id": 2,
      "local": "Arsenal",
      "visitante": "Real Madrid",
-     "mercado": "Offsides Total",
-     "opcion": "Over 2.5",
+     "mercado": "Offsides Away Total",
+     "opcion": "Over 1.5",
      "tipo": "fueras de juego",
-     "texto": "Más de 2,5 fueras de juego en Arsenal–Real Madrid",
-     "cuota": 1.57,
+     "texto": "Real Madrid hace más de 1,5 fueras de juego",
+     "cuota": 1.67,
      "frecuencia": 0.85,
-     "ventaja": 0.213,
-     "detalle": "Arsenal 9/10 · Real Madrid 8/10",
+     "ventaja": 0.251,
+     "detalle": "Arsenal (en contra) 7/10 · Real Madrid 10/10",
+     "movimiento": -0.205,
+     "cuota_inicial": 2.1,
      "arbitro": "Sven Jablonski",
      "arbitro_tarjetas": 2.6,
-     "prob_aprendida": 0.498
+     "prob_aprendida": 0.5
     }
    ],
    "combis": {
@@ -126,16 +149,16 @@
        "opcion": "Home",
        "tipo": "resultado",
        "texto": "PSV Eindhoven gana alguna de las dos partes",
-       "cuota": 2.1,
+       "cuota": 2.2,
        "frecuencia": 0.75,
-       "ventaja": 0.274,
+       "ventaja": 0.295,
        "detalle": "PSV Eindhoven 9/10 · Atletico Madrid 6/10",
-       "valor_mercado": -0.023,
-       "movimiento": 0.05,
+       "valor_mercado": 0.023,
+       "movimiento": 0.1,
        "cuota_inicial": 2.0,
        "arbitro": "Halil Umut Meler",
        "arbitro_tarjetas": 4.3,
-       "prob_aprendida": 0.688
+       "prob_aprendida": 0.644
       },
       {
        "partido_id": 1635680,
@@ -180,34 +203,12 @@
        "prob_aprendida": 0.547
       }
      ],
-     "cuota": 6.7,
+     "cuota": 7.02,
      "titulo": "⭐ COMBI CHAMPIONS",
      "liga": "Champions"
     },
     "atreve": {
      "picks": [
-      {
-       "partido_id": 1573661,
-       "fecha": "2026-12-09T19:00",
-       "competicion": "Liga F",
-       "liga_id": 142,
-       "local": "Eibar W",
-       "visitante": "Edf Logrono W",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en Eibar W–Edf Logrono W",
-       "cuota": 1.8,
-       "frecuencia": 0.7,
-       "ventaja": 0.144,
-       "detalle": "Eibar W 7/10 · Edf Logrono W 7/10",
-       "valor_mercado": 0.017,
-       "movimiento": -0.058,
-       "cuota_inicial": 1.91,
-       "arbitro": "Alicia Espinosa Rios",
-       "arbitro_tarjetas": null,
-       "prob_aprendida": 0.6
-      },
       {
        "partido_id": 1563320,
        "fecha": "2026-12-09T20:45",
@@ -235,35 +236,55 @@
        "prob_aprendida": 0.553
       },
       {
-       "partido_id": 1570003,
-       "fecha": "2026-12-09T21:00",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "FC Andorra",
-       "visitante": "Mallorca",
+       "partido_id": 1573661,
+       "fecha": "2026-12-09T19:00",
+       "competicion": "Liga F",
+       "liga_id": 142,
+       "local": "Eibar W",
+       "visitante": "Edf Logrono W",
        "mercado": "Both Teams Score",
        "opcion": "Yes",
        "tipo": "goles",
-       "texto": "Ambos marcan en FC Andorra–Mallorca",
-       "cuota": 1.83,
+       "texto": "Ambos marcan en Eibar W–Edf Logrono W",
+       "cuota": 1.8,
+       "frecuencia": 0.7,
+       "ventaja": 0.144,
+       "detalle": "Eibar W 7/10 · Edf Logrono W 7/10",
+       "valor_mercado": -0.011,
+       "movimiento": -0.058,
+       "cuota_inicial": 1.91,
+       "arbitro": "Alicia Espinosa Rios",
+       "arbitro_tarjetas": null,
+       "prob_aprendida": 0.6
+      },
+      {
+       "partido_id": 1563322,
+       "fecha": "2026-12-09T21:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Southampton",
+       "visitante": "Burnley",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "Más de 4,5 córners en la 1ª parte en Southampton–Burnley",
+       "cuota": 1.8,
        "frecuencia": 0.65,
-       "ventaja": 0.104,
-       "detalle": "FC Andorra 6/10 · Mallorca 7/10",
-       "valor_mercado": 0.017,
-       "movimiento": 0.058,
-       "cuota_inicial": 1.73,
-       "prob_xg": 0.565,
-       "xg_esperado": 2.79,
+       "ventaja": 0.094,
+       "detalle": "Southampton 6/10 · Burnley 7/10",
+       "valor_mercado": 0.059,
+       "arbitro": "Andrew Kitchen",
+       "arbitro_tarjetas": 3.5,
        "posiciones": [
-        21,
-        8,
-        22
+        5,
+        22,
+        24
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.597
+       "prob_aprendida": 0.543
       }
      ],
-     "cuota": 6.29
+     "cuota": 6.19
     }
    },
    "combis_partido": []
@@ -942,28 +963,6 @@
     "liga": {
      "picks": [
       {
-       "partido_id": 1636263,
-       "fecha": "2026-12-10T18:45",
-       "competicion": "Europa League",
-       "liga_id": 3,
-       "local": "Hapoel Beer Sheva",
-       "visitante": "Juventus",
-       "mercado": "Total - Home",
-       "opcion": "Over 0.5",
-       "tipo": "goles",
-       "texto": "Hapoel Beer Sheva marca",
-       "cuota": 1.67,
-       "frecuencia": 0.65,
-       "ventaja": 0.051,
-       "detalle": "Hapoel Beer Sheva 7/10 · Juventus (en contra) 6/10",
-       "valor_mercado": -0.023,
-       "movimiento": 0.031,
-       "cuota_inicial": 1.62,
-       "arbitro": "Julian Weinberger",
-       "arbitro_tarjetas": 4.2,
-       "prob_aprendida": 0.685
-      },
-      {
        "partido_id": 1636214,
        "fecha": "2026-12-10T18:45",
        "competicion": "Europa League",
@@ -982,6 +981,28 @@
        "arbitro": "Jesus Gil Manzano",
        "arbitro_tarjetas": 5.3,
        "prob_aprendida": 0.652
+      },
+      {
+       "partido_id": 1636263,
+       "fecha": "2026-12-10T18:45",
+       "competicion": "Europa League",
+       "liga_id": 3,
+       "local": "Hapoel Beer Sheva",
+       "visitante": "Juventus",
+       "mercado": "Total - Home",
+       "opcion": "Over 0.5",
+       "tipo": "goles",
+       "texto": "Hapoel Beer Sheva marca",
+       "cuota": 1.67,
+       "frecuencia": 0.65,
+       "ventaja": 0.051,
+       "detalle": "Hapoel Beer Sheva 7/10 · Juventus (en contra) 6/10",
+       "valor_mercado": -0.035,
+       "movimiento": 0.031,
+       "cuota_inicial": 1.62,
+       "arbitro": "Julian Weinberger",
+       "arbitro_tarjetas": 4.2,
+       "prob_aprendida": 0.685
       },
       {
        "partido_id": 1636322,
@@ -1073,12 +1094,12 @@
      "opcion": "Away",
      "tipo": "resultado",
      "texto": "Gana el Frosinone",
-     "cuota": 2.0,
+     "cuota": 2.1,
      "frecuencia": 0.65,
-     "ventaja": 0.15,
+     "ventaja": 0.174,
      "detalle": "Udinese 7/10 · Frosinone 6/10",
-     "valor_mercado": -0.048,
-     "movimiento": -0.13,
+     "valor_mercado": -0.023,
+     "movimiento": -0.087,
      "cuota_inicial": 2.3,
      "posiciones": [
       19,
@@ -1101,12 +1122,12 @@
      "opcion": "Away",
      "tipo": "resultado",
      "texto": "Gana el Frosinone",
-     "cuota": 2.0,
+     "cuota": 2.1,
      "frecuencia": 0.65,
-     "ventaja": 0.15,
+     "ventaja": 0.174,
      "detalle": "Udinese 7/10 · Frosinone 6/10",
-     "valor_mercado": -0.048,
-     "movimiento": -0.13,
+     "valor_mercado": -0.023,
+     "movimiento": -0.087,
      "cuota_inicial": 2.3,
      "posiciones": [
       19,
@@ -1123,7 +1144,62 @@
     "loca": null,
     "doble": null
    },
-   "estilos": {},
+   "estilos": {
+    "atreve": {
+     "picks": [
+      {
+       "partido_id": 1550236,
+       "fecha": "2026-12-11T20:45",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Udinese",
+       "visitante": "Frosinone",
+       "mercado": "Match Winner",
+       "opcion": "Away",
+       "tipo": "resultado",
+       "texto": "Gana el Frosinone",
+       "cuota": 2.1,
+       "frecuencia": 0.65,
+       "ventaja": 0.174,
+       "detalle": "Udinese 7/10 · Frosinone 6/10",
+       "valor_mercado": -0.023,
+       "movimiento": -0.087,
+       "cuota_inicial": 2.3,
+       "posiciones": [
+        19,
+        6,
+        20
+       ],
+       "contexto": "mejor_abismo_medio",
+       "prob_aprendida": 0.541
+      },
+      {
+       "partido_id": 1563324,
+       "fecha": "2026-12-11T21:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Bolton",
+       "visitante": "Wrexham",
+       "mercado": "ShotOnTarget 1x2",
+       "opcion": "Home",
+       "tipo": "tiros a puerta",
+       "texto": "Bolton hace más tiros a puerta",
+       "cuota": 1.95,
+       "frecuencia": 0.7,
+       "ventaja": 0.187,
+       "detalle": "Bolton 7/10 · Wrexham 7/10",
+       "posiciones": [
+        14,
+        10,
+        24
+       ],
+       "contexto": "total_igualado_medio",
+       "prob_aprendida": 0.552
+      }
+     ],
+     "cuota": 4.09
+    }
+   },
    "combis_partido": []
   },
   "2026-12-12": {
@@ -1193,14 +1269,14 @@
      "frecuencia": 0.8,
      "ventaja": 0.019,
      "detalle": "West Ham 9/10 · Bristol City 7/10",
-     "valor_mercado": 0.041,
+     "valor_mercado": -0.015,
      "posiciones": [
       12,
       19,
       24
      ],
      "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.677
+     "prob_aprendida": 0.698
     },
     {
      "partido_id": 1576562,
@@ -1350,30 +1426,6 @@
      "prob_aprendida": 0.536
     },
     {
-     "partido_id": 1563332,
-     "fecha": "2026-12-12T13:30",
-     "competicion": "Championship",
-     "liga_id": 40,
-     "local": "Stoke City",
-     "visitante": "West Brom",
-     "mercado": "Away Corners Over/Under",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "West Brom hace más de 4,5 córners",
-     "cuota": 1.67,
-     "frecuencia": 0.8,
-     "ventaja": 0.201,
-     "detalle": "Stoke City (en contra) 8/10 · West Brom 8/10",
-     "valor_mercado": 0.113,
-     "posiciones": [
-      4,
-      3,
-      24
-     ],
-     "contexto": "mejor_igualado_arriba",
-     "prob_aprendida": 0.483
-    },
-    {
      "partido_id": 1552848,
      "fecha": "2026-12-12T20:45",
      "competicion": "Ligue 1",
@@ -1443,6 +1495,30 @@
      ],
      "contexto": "peor_lejos_medio",
      "prob_aprendida": 0.536
+    },
+    {
+     "partido_id": 1563332,
+     "fecha": "2026-12-12T13:30",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Stoke City",
+     "visitante": "West Brom",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "West Brom hace más de 4,5 córners",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "Stoke City (en contra) 8/10 · West Brom 8/10",
+     "valor_mercado": 0.044,
+     "posiciones": [
+      4,
+      3,
+      24
+     ],
+     "contexto": "mejor_igualado_arriba",
+     "prob_aprendida": 0.483
     },
     {
      "partido_id": 1575249,
@@ -1560,14 +1636,14 @@
      "frecuencia": 0.8,
      "ventaja": 0.019,
      "detalle": "West Ham 9/10 · Bristol City 7/10",
-     "valor_mercado": 0.041,
+     "valor_mercado": -0.015,
      "posiciones": [
       12,
       19,
       24
      ],
      "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.677
+     "prob_aprendida": 0.698
     },
     {
      "partido_id": 1576562,
@@ -1717,30 +1793,6 @@
      "prob_aprendida": 0.536
     },
     {
-     "partido_id": 1563332,
-     "fecha": "2026-12-12T13:30",
-     "competicion": "Championship",
-     "liga_id": 40,
-     "local": "Stoke City",
-     "visitante": "West Brom",
-     "mercado": "Away Corners Over/Under",
-     "opcion": "Over 4.5",
-     "tipo": "corners",
-     "texto": "West Brom hace más de 4,5 córners",
-     "cuota": 1.67,
-     "frecuencia": 0.8,
-     "ventaja": 0.201,
-     "detalle": "Stoke City (en contra) 8/10 · West Brom 8/10",
-     "valor_mercado": 0.113,
-     "posiciones": [
-      4,
-      3,
-      24
-     ],
-     "contexto": "mejor_igualado_arriba",
-     "prob_aprendida": 0.483
-    },
-    {
      "partido_id": 1557514,
      "fecha": "2026-12-12T16:00",
      "competicion": "Premier",
@@ -1786,6 +1838,30 @@
      ],
      "contexto": "peor_lejos_medio",
      "prob_aprendida": 0.536
+    },
+    {
+     "partido_id": 1563332,
+     "fecha": "2026-12-12T13:30",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Stoke City",
+     "visitante": "West Brom",
+     "mercado": "Away Corners Over/Under",
+     "opcion": "Over 4.5",
+     "tipo": "corners",
+     "texto": "West Brom hace más de 4,5 córners",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "Stoke City (en contra) 8/10 · West Brom 8/10",
+     "valor_mercado": 0.044,
+     "posiciones": [
+      4,
+      3,
+      24
+     ],
+     "contexto": "mejor_igualado_arriba",
+     "prob_aprendida": 0.483
     }
    ],
    "combis": {
@@ -1833,14 +1909,14 @@
        "frecuencia": 0.8,
        "ventaja": 0.019,
        "detalle": "West Ham 9/10 · Bristol City 7/10",
-       "valor_mercado": 0.041,
+       "valor_mercado": -0.015,
        "posiciones": [
         12,
         19,
         24
        ],
        "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.677
+       "prob_aprendida": 0.698
       },
       {
        "partido_id": 1563328,
@@ -2066,18 +2142,20 @@
        "opcion": "Over 10.5",
        "tipo": "corners",
        "texto": "Más de 10,5 córners en Cardiff–Southampton",
-       "cuota": 1.88,
+       "cuota": 1.83,
        "frecuencia": 0.7,
-       "ventaja": 0.168,
+       "ventaja": 0.154,
        "detalle": "Cardiff 7/10 · Southampton 7/10",
-       "valor_mercado": -0.005,
+       "valor_mercado": -0.032,
+       "movimiento": -0.027,
+       "cuota_inicial": 1.88,
        "posiciones": [
         18,
         5,
         24
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.582
+       "prob_aprendida": 0.607
       },
       {
        "partido_id": 1563326,
@@ -2127,12 +2205,30 @@
        "prob_aprendida": 0.518
       }
      ],
-     "cuota": 7.05,
+     "cuota": 6.87,
      "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 COMBI CHAMPIONSHIP",
      "liga": "Championship"
     },
     "atreve": {
      "picks": [
+      {
+       "partido_id": 1576563,
+       "fecha": "2026-12-12T15:00",
+       "competicion": "Segunda Liga",
+       "liga_id": 95,
+       "local": "Penafiel",
+       "visitante": "Leixoes",
+       "mercado": "Match Winner",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Gana el Penafiel",
+       "cuota": 2.55,
+       "frecuencia": 0.6,
+       "ventaja": 0.208,
+       "detalle": "Penafiel 5/10 · Leixoes 7/10",
+       "valor_mercado": -0.027,
+       "prob_aprendida": 0.666
+      },
       {
        "partido_id": 1575566,
        "fecha": "2026-12-12T16:30",
@@ -2156,61 +2252,9 @@
        ],
        "contexto": "peor_abismo_medio",
        "prob_aprendida": 0.622
-      },
-      {
-       "partido_id": 1570067,
-       "fecha": "2026-12-12T18:30",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Oviedo",
-       "visitante": "Real Sociedad II",
-       "mercado": "Total - Home",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Oviedo marca 2 o más",
-       "cuota": 1.83,
-       "frecuencia": 0.65,
-       "ventaja": 0.104,
-       "detalle": "Oviedo 7/10 · Real Sociedad II (en contra) 6/10",
-       "valor_mercado": -0.042,
-       "prob_xg": 0.368,
-       "xg_esperado": 2.97,
-       "posiciones": [
-        12,
-        18,
-        22
-       ],
-       "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.649
-      },
-      {
-       "partido_id": 1570488,
-       "fecha": "2026-12-12T14:00",
-       "competicion": "LaLiga",
-       "liga_id": 140,
-       "local": "Levante",
-       "visitante": "Alaves",
-       "mercado": "Goals Over/Under - Second Half",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Más de 1,5 goles en la 2ª parte del Levante–Alaves",
-       "cuota": 2.0,
-       "frecuencia": 0.65,
-       "ventaja": 0.15,
-       "detalle": "Levante 7/10 · Alaves 6/10",
-       "valor_mercado": -0.057,
-       "movimiento": -0.048,
-       "cuota_inicial": 2.1,
-       "posiciones": [
-        18,
-        9,
-        20
-       ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.607
       }
      ],
-     "cuota": 6.99
+     "cuota": 4.87
     },
     "500": {
      "picks": [
@@ -2315,30 +2359,6 @@
        "prob_aprendida": 0.649
       },
       {
-       "partido_id": 1563333,
-       "fecha": "2026-12-12T16:00",
-       "competicion": "Championship",
-       "liga_id": 40,
-       "local": "West Ham",
-       "visitante": "Bristol City",
-       "mercado": "Corners 1x2",
-       "opcion": "Home",
-       "tipo": "corners",
-       "texto": "West Ham hace más córners",
-       "cuota": 1.28,
-       "frecuencia": 0.8,
-       "ventaja": 0.019,
-       "detalle": "West Ham 9/10 · Bristol City 7/10",
-       "valor_mercado": 0.041,
-       "posiciones": [
-        12,
-        19,
-        24
-       ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.677
-      },
-      {
        "partido_id": 1552260,
        "fecha": "2026-12-12T21:00",
        "competicion": "Eredivisie",
@@ -2385,6 +2405,30 @@
        ],
        "contexto": "mejor_igualado_medio",
        "prob_aprendida": 0.644
+      },
+      {
+       "partido_id": 1563333,
+       "fecha": "2026-12-12T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "West Ham",
+       "visitante": "Bristol City",
+       "mercado": "Corners 1x2",
+       "opcion": "Home",
+       "tipo": "corners",
+       "texto": "West Ham hace más córners",
+       "cuota": 1.28,
+       "frecuencia": 0.8,
+       "ventaja": 0.019,
+       "detalle": "West Ham 9/10 · Bristol City 7/10",
+       "valor_mercado": -0.015,
+       "posiciones": [
+        12,
+        19,
+        24
+       ],
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.698
       },
       {
        "partido_id": 1550233,
@@ -2439,32 +2483,6 @@
        "prob_aprendida": 0.607
       },
       {
-       "partido_id": 1557511,
-       "fecha": "2026-12-12T16:00",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Fulham",
-       "visitante": "Brentford",
-       "mercado": "Double Chance",
-       "opcion": "Home/Draw",
-       "tipo": "resultado",
-       "texto": "Fulham o empate",
-       "cuota": 1.57,
-       "frecuencia": 0.7,
-       "ventaja": 0.063,
-       "detalle": "Fulham 7/10 · Brentford 7/10",
-       "valor_mercado": 0.0,
-       "movimiento": 0.047,
-       "cuota_inicial": 1.5,
-       "posiciones": [
-        16,
-        6,
-        20
-       ],
-       "contexto": "peor_abismo_medio",
-       "prob_aprendida": 0.648
-      },
-      {
        "partido_id": 1557515,
        "fecha": "2026-12-12T18:30",
        "competicion": "Premier",
@@ -2489,9 +2507,35 @@
        ],
        "contexto": "peor_lejos_arriba",
        "prob_aprendida": 0.559
+      },
+      {
+       "partido_id": 1563325,
+       "fecha": "2026-12-12T16:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Cardiff",
+       "visitante": "Southampton",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 10.5",
+       "tipo": "corners",
+       "texto": "Más de 10,5 córners en Cardiff–Southampton",
+       "cuota": 1.83,
+       "frecuencia": 0.7,
+       "ventaja": 0.154,
+       "detalle": "Cardiff 7/10 · Southampton 7/10",
+       "valor_mercado": -0.032,
+       "movimiento": -0.027,
+       "cuota_inicial": 1.88,
+       "posiciones": [
+        18,
+        5,
+        24
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.607
       }
      ],
-     "cuota": 428.25
+     "cuota": 499.18
     }
    },
    "combis_partido": []

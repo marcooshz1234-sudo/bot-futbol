@@ -1,10 +1,10 @@
 # FC Iberia 1999 – FK Crvena Zvezda
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Mikheil Meskhi Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 10:59_
+_Actualizadas: 09/12 17:01_
 
 - **1X2:** 1 **6.00**  ·  X **4.33**  ·  2 **1.50**
 - **Doble oportunidad:** 1X **2.50**  ·  12 **1.20**  ·  X2 **1.12**

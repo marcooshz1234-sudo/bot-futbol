@@ -1,10 +1,55 @@
 # Universitatea Cluj – CFR 1907 Cluj
 **Liga I** · Regular Season - 19 · 11/12/2026 19:00 (hora España) · Cluj Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 09/12 17:01_
+
+- **1X2:** 1 **1.57**  ·  X **3.90**  ·  2 **5.00**
+- **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.30**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.91**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.22** · menos **4.00**
+    - 2,5: más **1.73** · menos **2.08**
+    - 3,5: más **2.75** · menos **1.40**
+    - 4,5: más **5.50** · menos **1.14**
+    - 5,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.50** · menos **1.11**
+- **Goles del local:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **7.00** · menos **1.10**
+- **Goles del visitante:**
+    - 0,5: más **1.53** · menos **2.38**
+    - 1,5: más **3.50** · menos **1.28**
+    - 2,5: más **11.00** · menos **1.05**
+- **Córners más/menos:**
+    - 9,5: más **1.80** · menos **2.00**
+- **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.00**
+- **1X2 descanso:** 1 **2.10**  ·  X **2.38**  ·  2 **5.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **1.36**  ·  2 **2.75**
+- **To Score In Both Halves By Teams:** 1 **2.50**  ·  2 **6.00**
+- **Win Both Halves:** 1 **4.33**  ·  2 **21.00**
+- **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **5.00**  ·  Away/Yes **9.00**  ·  Home/No **2.75**  ·  Draw/No **13.00**  ·  Away/No **9.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **2.60**
+- **Home Corners Over/Under:**
+    - 5,5: más **1.83** · menos **1.83**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.67** · menos **2.10**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.92**  ·  Menos de 4.5 **1.88**
 
 ## Estadísticas de equipo
 | | Universitatea Cluj (total) | Universitatea Cluj en casa | CFR 1907 Cluj (total) | CFR 1907 Cluj fuera |

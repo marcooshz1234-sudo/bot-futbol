@@ -1,10 +1,10 @@
 # AZ Alkmaar – Sturm Graz
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · AFAS Stadion（Alkmaar）
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 10:59_
+_Actualizadas: 09/12 17:00_
 
 - **1X2:** 1 **1.40**  ·  X **5.25**  ·  2 **6.50**
 - **Doble oportunidad:** 1X **1.11**  ·  12 **1.17**  ·  X2 **2.75**

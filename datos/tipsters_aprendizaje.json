@@ -19,7 +19,7 @@
    "prob_cuota": 13.314
   },
   "Tipster Pérez": {
-   "n": 26,
+   "n": 28,
    "verdes": 9,
    "rojos": 5,
    "nulos": 0,
@@ -402,6 +402,13 @@
    "nulos": 0,
    "unidades": 0.0
   },
+  "Home Team Goals Over 0.5": {
+   "n": 3,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
   "Crear apuesta Harvey Barnes 2+ tiros a puerta": {
    "n": 3,
    "verdes": 0,
@@ -471,13 +478,6 @@
    "nulos": 0,
    "unidades": 0.0
   },
-  "Home Team Goals Over 0.5": {
-   "n": 2,
-   "verdes": 0,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.0
-  },
   "Crear apuesta Harvey Barnes 4+ remates": {
    "n": 2,
    "verdes": 0,
@@ -493,6 +493,13 @@
    "unidades": 0.0
   },
   "Crear apuesta Rodrigo Muniz 2+ tiros a puerta": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Away Team Goals Over 0.5": {
    "n": 2,
    "verdes": 0,
    "rojos": 0,
@@ -1405,13 +1412,6 @@
    "nulos": 0,
    "unidades": 0.0
   },
-  "Away Team Goals Over 0.5": {
-   "n": 1,
-   "verdes": 0,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.0
-  },
   "Crear apuesta Más de 2.5 goles + Ambos marcan": {
    "n": 1,
    "verdes": 0,
@@ -1436,7 +1436,7 @@
  },
  "equipo": {
   "—": {
-   "n": 231,
+   "n": 233,
    "verdes": 54,
    "rojos": 27,
    "nulos": 0,
@@ -2075,7 +2075,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 212,
+   "n": 213,
    "verdes": 88,
    "rojos": 39,
    "nulos": 0,
@@ -2084,7 +2084,7 @@
    "prob_cuota": 59.732
   },
   "goles": {
-   "n": 86,
+   "n": 87,
    "verdes": 23,
    "rojos": 14,
    "nulos": 0,
@@ -2093,7 +2093,7 @@
    "prob_cuota": 25.862
   },
   "casa/fuera": {
-   "n": 79,
+   "n": 80,
    "verdes": 20,
    "rojos": 13,
    "nulos": 0,
@@ -2167,7 +2167,7 @@
    "prob_cuota": 5.232
   },
   "<1,50": {
-   "n": 60,
+   "n": 62,
    "verdes": 34,
    "rojos": 8,
    "nulos": 0,
@@ -2221,7 +2221,7 @@
    "prob_cuota": 10.215
   },
   "UEFA Champions League": {
-   "n": 35,
+   "n": 37,
    "verdes": 10,
    "rojos": 9,
    "nulos": 0,
@@ -2347,7 +2347,7 @@
  },
  "lado": {
   "partido": {
-   "n": 211,
+   "n": 213,
    "verdes": 42,
    "rojos": 21,
    "nulos": 0,
@@ -2376,7 +2376,7 @@
  },
  "por_que": {
   "—": {
-   "n": 274,
+   "n": 276,
    "verdes": 79,
    "rojos": 52,
    "nulos": 0,
@@ -2450,7 +2450,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 338,
+   "n": 340,
    "verdes": 117,
    "rojos": 60,
    "nulos": 0,

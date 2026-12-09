@@ -1,10 +1,10 @@
 # Kairat Almaty – Universitatea Craiova
 **Conference League** · League Stage - 5 · 10/12/2026 16:30 (hora España) · Almaty Ortalyk Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 10:59_
+_Actualizadas: 09/12 17:00_
 
 - **1X2:** 1 **3.00**  ·  X **3.25**  ·  2 **2.38**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.33**  ·  X2 **1.36**

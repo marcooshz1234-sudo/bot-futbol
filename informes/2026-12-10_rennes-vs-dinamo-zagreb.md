@@ -1,17 +1,17 @@
 # Rennes – Dinamo Zagreb
 **Europa League** · League Stage - 6 · 10/12/2026 18:45 (hora España) · Roazhon Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 10:59_
+_Actualizadas: 09/12 17:00_
 
 - **1X2:** 1 **1.75**  ·  X **4.10**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.22**  ·  X2 **2.00**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 1,5: más **1.20** · menos **4.50**
-    - 2,5: más **1.67** · menos **2.20**
+    - 2,5: más **1.62** · menos **2.30**
     - 3,5: más **2.62** · menos **1.50**
     - 4,5: más **4.50** · menos **1.20**
     - 5,5: más **9.00** · menos **1.07**

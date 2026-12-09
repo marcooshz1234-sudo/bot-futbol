@@ -9448,7 +9448,12 @@
    "El Madrid ha visto puerta en todos sus partidos de esta temporada",
    "El Arsenal solo deja la portería a cero en torno a uno de cada tres partidos"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1635610,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "prob_cuota": 0.781
+  }
  },
  {
   "tipster": "Tipster Pérez",
@@ -9467,6 +9472,11 @@
    "En casa el Dortmund suele generar mucho y marcar con regularidad",
    "Partido de Champions con los dos equipos obligados a buscar puntos"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1635650,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "prob_cuota": 0.833
+  }
  }
 ]

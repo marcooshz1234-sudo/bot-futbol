@@ -1,10 +1,10 @@
 # Eibar W – Edf Logrono W
 **Liga F** · Regular Season - 13 · 09/12/2026 19:00 (hora España) · Unbe Sports Complex
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 11:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 17:03._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 10:58_
+_Actualizadas: 09/12 17:00_
 
 - **1X2:** 1 **3.00**  ·  X **3.30**  ·  2 **2.10**
 - **Doble oportunidad:** 1X **1.60**  ·  12 **1.25**  ·  X2 **1.30**
@@ -12,9 +12,9 @@ _Actualizadas: 09/12 10:58_
 - **Goles más/menos:**
     - 0,5: más **1.06** · menos **8.00**
     - 1,5: más **1.33** · menos **3.25**
-    - 2,5: más **2.05** · menos **1.75**
-    - 3,5: más **3.75** · menos **1.25**
-    - 4,5: más **7.00** · menos **1.08**
+    - 2,5: más **2.00** · menos **1.80**
+    - 3,5: más **3.50** · menos **1.28**
+    - 4,5: más **6.50** · menos **1.10**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.62** · menos **1.44**
@@ -44,7 +44,7 @@ _Actualizadas: 09/12 10:58_
 - **Win Both Halves:** 1 **13.00**  ·  2 **7.00**
 - **Results/Both Teams Score:** Home/Yes **6.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **4.50**  ·  Home/No **5.50**  ·  Draw/No **10.00**  ·  Away/No **3.75**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.30**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.25**  ·  Menos de 4 **2.30**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.88**  ·  Menos de 4 **1.92**
 
 ## Estadísticas de equipo
 | | Eibar W (total) | Eibar W en casa | Edf Logrono W (total) | Edf Logrono W fuera |
