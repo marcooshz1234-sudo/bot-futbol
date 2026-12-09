@@ -146,8 +146,9 @@ def revisar(ahora=None):
         # 5. mercados prohibidos
         try:
             from picks import excluido
+            from bot import mercado_prohibido   # 09/12: igual que al publicar (el pick suelto puede llevar +2,5)
             malos = [s for s in p.get("sel") or [] if s.count("|") >= 2 and excluido(*str(s).split("|")[1:3])]
-            if malos:
+            if malos and mercado_prohibido(p):
                 out.append((f"prohibido-{p['id']}", f"🚫 Lleva un mercado prohibido ({malos[0].split('|', 1)[1]}): {cab}"))
         except ImportError:
             pass
