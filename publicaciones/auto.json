@@ -26172,21 +26172,20 @@
   {
     "id": "2026-12-09-combi-tres",
     "fecha": "2026-12-09T13:30",
-    "texto": "Vamos con la combi del miércoles familia 🔥\n\n🇺🇦 Valeriy Bondar (Shakhtar Donetsk) comete 1+ faltas\n🇫🇷 Florian Thauvin (Lens) comete 1+ faltas\n🇪🇸 Federico Valverde (Real Madrid): 1+ tiros\n\n📈 Cuota @3,65\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con la combi del miércoles familia 🔥\n\n🇫🇷 Florian Thauvin (Lens) comete 1+ faltas\n🇪🇸 Federico Valverde (Real Madrid): 1+ tiros\n\n📈 Cuota @3,65\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1635732|Player Fouls Committed|Valeriy Bondar - 1",
       "1635680|Player Fouls Committed|Florian Thauvin - 1",
       "1635610|Away Player Shots|Federico Valverde - 1"
     ],
     "cuotas": [
-      1.5,
       1.62,
       1.5
     ],
-    "solo_redes": true
+    "solo_redes": true,
+    "revisado_alineaciones": "2026-12-09T18:24"
   },
   {
     "id": "2026-12-09-loca-th-1400-x1000",
