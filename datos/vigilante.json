@@ -201,11 +201,11 @@
    "t": "🔁 09/12: el mismo pronóstico en 4 posts (pick-claude-arsenal-btts, loca-th-0300-x50, loca-th-1130-x50, loca-th-1500-x50)"
   },
   {
-   "clave": "repe-2026-12-09-1635687|Corners Over Under|Over 9.5",
+   "clave": "repe-2026-12-09-1635676|Corners Over Under|Over 9.5",
    "t": "🔁 09/12: el mismo pronóstico en 6 posts (loca-th-noche-2130-lista-corners, loca-th-0100-lista-corners, loca-th-1230-lista-corners, loca-th-1730-lista-corners, loca-th-1900-lista-corners, loca-th-2000-lista-corners)"
   },
   {
-   "clave": "repe-2026-12-09-1635676|Corners Over Under|Over 9.5",
+   "clave": "repe-2026-12-09-1635740|Away Corners Over/Under|Over 3.5",
    "t": "🔁 09/12: el mismo pronóstico en 6 posts (loca-th-noche-2130-lista-corners, loca-th-0100-lista-corners, loca-th-1230-lista-corners, loca-th-1730-lista-corners, loca-th-1900-lista-corners, loca-th-2000-lista-corners)"
   },
   {
@@ -213,24 +213,32 @@
    "t": "🔁 09/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-lista-corners, loca-th-0100-lista-corners, loca-th-1230-lista-corners, loca-th-1730-lista-corners)"
   },
   {
-   "clave": "repe-2026-12-09-1635740|Away Corners Over/Under|Over 3.5",
+   "clave": "repe-2026-12-09-1635687|Corners Over Under|Over 9.5",
    "t": "🔁 09/12: el mismo pronóstico en 6 posts (loca-th-noche-2130-lista-corners, loca-th-0100-lista-corners, loca-th-1230-lista-corners, loca-th-1730-lista-corners, loca-th-1900-lista-corners, loca-th-2000-lista-corners)"
-  },
-  {
-   "clave": "repe-2026-12-09-1635610|Home Player Shots|Noni Madueke - 2",
-   "t": "🔁 09/12: el mismo pronóstico en 5 posts (loca-th-noche-2200-duelo, loca-th-0200-duelo, loca-th-0800-tiros, loca-th-1430-duelo, loca-th-1930-tiros)"
   },
   {
    "clave": "repe-2026-12-09-1635610|Away Player Shots|Vinicius Jr. - 2",
    "t": "🔁 09/12: el mismo pronóstico en 5 posts (loca-th-noche-2200-duelo, loca-th-0200-duelo, loca-th-0800-tiros, loca-th-1430-duelo, loca-th-1930-tiros)"
   },
   {
+   "clave": "repe-2026-12-09-1635610|Home Player Shots|Noni Madueke - 2",
+   "t": "🔁 09/12: el mismo pronóstico en 5 posts (loca-th-noche-2200-duelo, loca-th-0200-duelo, loca-th-0800-tiros, loca-th-1430-duelo, loca-th-1930-tiros)"
+  },
+  {
+   "clave": "repe-2026-12-09-1635680|Player Fouls Committed|Florian Thauvin - 1",
+   "t": "🔁 09/12: el mismo pronóstico en 5 posts (loca-th-0030-x100, loca-th-0930-x100, combi-tres, loca-th-1530-x100, combi-partido-1635680)"
+  },
+  {
+   "clave": "repe-2026-12-09-1635650|To Win Either Half|Away",
+   "t": "🔁 09/12: el mismo pronóstico en 6 posts (loca-th-0030-x100, loca-th-0300-x50, loca-th-0930-x100, loca-th-1030-x100, loca-th-1500-x50, loca-th-1530-x100)"
+  },
+  {
    "clave": "repe-2026-12-09-1635637|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 09/12: el mismo pronóstico en 4 posts (loca-th-0030-x100, loca-th-0930-x100, loca-th-1030-x100, loca-th-1530-x100)"
   },
   {
-   "clave": "repe-2026-12-09-1635680|Double Chance|Draw/Away",
-   "t": "🔁 09/12: el mismo pronóstico en 4 posts (loca-th-0030-x100, loca-th-0300-x50, loca-th-0500-tapados, loca-th-1500-x50)"
+   "clave": "repe-2026-12-09-1635610|Double Chance|Draw/Away",
+   "t": "🔁 09/12: el mismo pronóstico en 6 posts (loca-th-0030-x100, loca-th-0500-tapados, loca-th-1030-x100, loca-th-1530-x100, loca-th-1600-tapados, estrella-1635610)"
   },
   {
    "clave": "repe-2026-12-09-1635706|Double Chance|Home/Draw",
@@ -241,16 +249,12 @@
    "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-1030-x100, loca-th-1300-x500)"
   },
   {
-   "clave": "repe-2026-12-09-1635680|Player Fouls Committed|Florian Thauvin - 1",
-   "t": "🔁 09/12: el mismo pronóstico en 5 posts (loca-th-0030-x100, loca-th-0930-x100, combi-tres, loca-th-1530-x100, combi-partido-1635680)"
+   "clave": "repe-2026-12-09-1635680|Double Chance|Draw/Away",
+   "t": "🔁 09/12: el mismo pronóstico en 4 posts (loca-th-0030-x100, loca-th-0300-x50, loca-th-0500-tapados, loca-th-1500-x50)"
   },
   {
-   "clave": "repe-2026-12-09-1635610|Double Chance|Draw/Away",
-   "t": "🔁 09/12: el mismo pronóstico en 6 posts (loca-th-0030-x100, loca-th-0500-tapados, loca-th-1030-x100, loca-th-1530-x100, loca-th-1600-tapados, estrella-1635610)"
-  },
-  {
-   "clave": "repe-2026-12-09-1635650|To Win Either Half|Away",
-   "t": "🔁 09/12: el mismo pronóstico en 6 posts (loca-th-0030-x100, loca-th-0300-x50, loca-th-0930-x100, loca-th-1030-x100, loca-th-1500-x50, loca-th-1530-x100)"
+   "clave": "repe-2026-12-09-1635676|To Win Either Half|Away",
+   "t": "🔁 09/12: el mismo pronóstico en 5 posts (loca-th-0300-x50, loca-th-0930-x100, loca-th-1130-x50, loca-th-1500-x50, loca-th-1530-x100)"
   },
   {
    "clave": "repe-2026-12-09-1635732|Player Fouls Committed|Valeriy Bondar - 1",
@@ -261,32 +265,28 @@
    "t": "🔁 09/12: el mismo pronóstico en 4 posts (loca-th-0300-x50, loca-th-0600-x500, loca-th-0930-x100, loca-th-1300-x500)"
   },
   {
-   "clave": "repe-2026-12-09-1635676|To Win Either Half|Away",
-   "t": "🔁 09/12: el mismo pronóstico en 5 posts (loca-th-0300-x50, loca-th-0930-x100, loca-th-1130-x50, loca-th-1500-x50, loca-th-1530-x100)"
-  },
-  {
    "clave": "repe-2026-12-09-1635740|Double Chance|Draw/Away",
    "t": "🔁 09/12: el mismo pronóstico en 6 posts (loca-th-0500-tapados, loca-th-0600-x500, loca-th-0930-x100, loca-th-1200-tapados, loca-th-1530-x100, loca-th-1600-tapados)"
-  },
-  {
-   "clave": "repe-2026-12-09-1635706|Total - Home|Over 1.5",
-   "t": "🔁 09/12: el mismo pronóstico en 4 posts (loca-th-0600-x500, loca-th-1400-x1000, loca-th-1630-reto, loca-th-1830-reto)"
-  },
-  {
-   "clave": "repe-2026-12-09-1635680|Total - Away|Over 1.5",
-   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1130-x50, loca-th-1300-x500)"
   },
   {
    "clave": "repe-2026-12-09-1635732|Double Chance|Home/Draw",
    "t": "🔁 09/12: el mismo pronóstico en 4 posts (loca-th-0600-x500, loca-th-1200-tapados, loca-th-1600-tapados, loca-th-1630-reto)"
   },
   {
-   "clave": "repe-2026-12-09-1635610|Away Player Shots|Vinicius Jr. - 3",
-   "t": "🔁 09/12: el mismo pronóstico en 4 posts (loca-th-0600-x500, loca-th-1300-x500, loca-th-1400-x1000, loca-th-1830-reto)"
+   "clave": "repe-2026-12-09-1635706|Total - Home|Over 1.5",
+   "t": "🔁 09/12: el mismo pronóstico en 4 posts (loca-th-0600-x500, loca-th-1400-x1000, loca-th-1630-reto, loca-th-1830-reto)"
   },
   {
    "clave": "repe-2026-12-09-1635706|To Win Either Half|Home",
    "t": "🔁 09/12: el mismo pronóstico en 4 posts (loca-th-0600-x500, loca-th-1030-x100, loca-th-1300-x500, loca-th-1500-x50)"
+  },
+  {
+   "clave": "repe-2026-12-09-1635680|Total - Away|Over 1.5",
+   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1130-x50, loca-th-1300-x500)"
+  },
+  {
+   "clave": "repe-2026-12-09-1635610|Away Player Shots|Vinicius Jr. - 3",
+   "t": "🔁 09/12: el mismo pronóstico en 4 posts (loca-th-0600-x500, loca-th-1300-x500, loca-th-1400-x1000, loca-th-1830-reto)"
   },
   {
    "clave": "repe-2026-12-09-1635610|Away Player Shots|Federico Valverde - 1",
@@ -297,11 +297,11 @@
    "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-1130-x50, loca-th-1630-reto, loca-th-1830-reto)"
   },
   {
-   "clave": "repe-2026-12-09-1635740|To Win Either Half|Away",
+   "clave": "repe-2026-12-09-1635676|Match Winner|Away",
    "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-1300-x500, loca-th-1400-x1000, loca-th-1830-reto)"
   },
   {
-   "clave": "repe-2026-12-09-1635676|Match Winner|Away",
+   "clave": "repe-2026-12-09-1635740|To Win Either Half|Away",
    "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-1300-x500, loca-th-1400-x1000, loca-th-1830-reto)"
   },
   {
@@ -333,7 +333,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-09T17:43",
+ "revisado": "2026-12-09T17:53",
  "historial": [
   {
    "hora": "2026-12-09T17:23",
