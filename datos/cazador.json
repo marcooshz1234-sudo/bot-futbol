@@ -95,7 +95,7 @@
    "justa": 1.26,
    "ev": 0.287,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Castellón",
@@ -105,6 +105,17 @@
    "cuota": 1.67,
    "justa": 1.66,
    "ev": 0.007,
+   "fuente": "Pinnacle",
+   "edad_h": 0.3
+  },
+  {
+   "local": "FC Andorra",
+   "visitante": "Mallorca",
+   "inicio": "2026-12-09T21:00",
+   "texto": "Mallorca o empate",
+   "cuota": 1.5,
+   "justa": 1.51,
+   "ev": -0.009,
    "fuente": "Pinnacle",
    "edad_h": 0.0
   },
@@ -117,7 +128,7 @@
    "justa": 2.03,
    "ev": -0.014,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Preston",
@@ -128,18 +139,7 @@
    "justa": 1.59,
    "ev": -0.014,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "VfB Stuttgart",
-   "visitante": "Lille",
-   "inicio": "2026-12-09T21:00",
-   "texto": "Lille o empate",
-   "cuota": 1.91,
-   "justa": 1.94,
-   "ev": -0.017,
-   "fuente": "las otras casas",
-   "edad_h": 3.8
+   "edad_h": 0.3
   },
   {
    "local": "Castellón",
@@ -150,11 +150,22 @@
    "justa": 1.6,
    "ev": -0.02,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
+  },
+  {
+   "local": "Real Sociedad",
+   "visitante": "Torreense",
+   "inicio": "2026-12-10T21:00",
+   "texto": "Ambos marcan en Real Sociedad–Torreense",
+   "cuota": 1.95,
+   "justa": 1.99,
+   "ev": -0.02,
+   "fuente": "las otras casas",
+   "edad_h": 4.2
   }
  ],
  "ultima": {
-  "hora": "2026-12-09T14:48",
+  "hora": "2026-12-09T15:09",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1635610,
@@ -168,7 +179,7 @@
    "justa": 1.26,
    "ev": 0.287,
    "fuente": "Pinnacle",
-   "edad_h": 0.0,
+   "edad_h": 0.3,
    "texto": "Real Madrid o empate"
   }
  },
