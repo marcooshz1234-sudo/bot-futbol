@@ -9498,5 +9498,59 @@
    "cuota_bet365": 1.53,
    "prob_cuota": 0.538
   }
+ },
+ {
+  "tipster": "ApuestasCobrich - Canal Gratuito",
+  "fuente": "-1001233274610/197144",
+  "dia": "2026-12-09",
+  "hora": "21:00",
+  "local": "Borussia Dortmund",
+  "visitante": "Inter",
+  "texto": "Lautaro Martínez 2+ remates a puerta",
+  "mercado": "Player Shots On Target",
+  "opcion": "Lautaro Martinez Over 1.5",
+  "cuota": 1.9,
+  "stake": null,
+  "argumento": [
+   "Lautaro es quien más dispara del Inter y suele acabar las jugadas",
+   "El Dortmund en casa juega abierto y deja espacios para atacar"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "PABLO ANALISTA",
+  "fuente": "-1001393609245/16999",
+  "dia": "2026-12-09",
+  "hora": "21:00",
+  "local": "Arsenal",
+  "visitante": "Real Madrid",
+  "texto": "Real Madrid gana alguna de las dos partes",
+  "mercado": "To Win Either Half",
+  "opcion": "Away",
+  "cuota": 1.9,
+  "stake": null,
+  "argumento": [
+   "El Madrid ha ganado al menos una mitad en 16 de sus últimos 20 partidos",
+   "Le basta con imponerse en un tramo de 45 minutos, no hace falta ganar el partido"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/102044",
+  "dia": "2026-12-09",
+  "hora": "21:00",
+  "local": "LASK Linz",
+  "visitante": "Fenerbahce",
+  "texto": "Crear apuesta: gol en la 1ª parte y más de 2,5 goles",
+  "mercado": "Crear apuesta",
+  "opcion": "Más de 0.5 goles 1ª mitad + Más de 2.5 goles",
+  "cuota": 1.57,
+  "stake": null,
+  "argumento": [
+   "El Fenerbahçe tiene mucha pegada y sus partidos suelen tener goles",
+   "El LASK necesita puntos y saldrá a por el partido, lo que abre el juego"
+  ],
+  "argumento_propio": true
  }
 ]
