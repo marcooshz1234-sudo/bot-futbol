@@ -6597,5 +6597,63 @@
     "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true,
+    "enlace_telegram": false,
+    "nota": "09/12 13:56 Marcos: «dale» (combis de Threads con StatsHub)",
+    "id": "2026-12-09-combi-claude-th-jugadores",
+    "fecha": "2026-12-09T17:00",
+    "texto": "🎯 COMBI DE JUGADORES PARA LA CHAMPIONS 🎯\n\n🇪🇸 BETIS – COMO · 18:45\n✅ Fornals: 1+ falta\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 ARSENAL – REAL MADRID · 21:00\n✅ Bellingham: 2+ tiros\n\n🇩🇪 DORTMUND – INTER · 21:00\n✅ Inter: 4+ córners\n\n🇳🇱 PSV – ATLÉTICO · 21:00\n✅ Le Normand: 1+ falta\n\n🇫🇷 LENS – BODØ/GLIMT · 21:00\n✅ Abdulhamid: 1+ falta\n\n💰 CUOTA 6,61 · 10€ → 66€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1635637|Player Fouls Committed|Pablo Fornals - 1",
+      "1635610|Away Player Shots|Jude Bellingham - 2",
+      "1635650|Away Corners Over/Under|Over 3.5",
+      "1635706|Player Fouls Committed|Robin Le Normand - 1",
+      "1635680|Player Fouls Committed|Saud Abdulhamid - 1"
+    ],
+    "cuotas": [
+      1.4,
+      1.53,
+      1.53,
+      1.44,
+      1.4
+    ],
+    "cuota_bet365": 6.61
+  },
+  {
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true,
+    "enlace_telegram": false,
+    "nota": "09/12 13:56 Marcos: «dale» (combis de Threads con StatsHub)",
+    "id": "2026-12-09-combi-claude-th-ganadores",
+    "fecha": "2026-12-09T18:00",
+    "texto": "🏆 LOS QUE GANAN ESTA NOCHE 🏆\n\n🇸🇰 SLOVAN – SHAKHTAR · 18:45\n✅ Gana el Shakhtar\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – OPORTO · 21:00\n✅ Gana el Liverpool\n\n🇩🇪 DORTMUND – INTER · 21:00\n✅ Inter: 14+ tiros\n\n🇩🇪 STUTTGART – LILLE · 21:00\n✅ Gana el Stuttgart\n\n💰 CUOTA 8,90 · 10€ → 89€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1635732|Match Winner|Away",
+      "1635687|Match Winner|Home",
+      "1635650|Away Player Shots Total|Over 13.5",
+      "1635740|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.67,
+      1.48,
+      1.8,
+      2.0
+    ],
+    "cuota_bet365": 8.9
   }
 ]
