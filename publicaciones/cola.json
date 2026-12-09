@@ -7060,5 +7060,61 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-09-verde-auto-2026-12-09-pick-claude-porto-marca",
+    "fecha": "2026-12-09T23:10",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Ambos marcan\n\n📈 Cuota @1,62\n\nA cobrar señores 🤑",
+    "foto": "publicaciones/media/2026-12-09-verde-auto-2026-12-09-pick-claude-porto-marca.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-09-pick-claude-porto-marca",
+    "solo_en": [
+      "telegram"
+    ],
+    "enviado": "2026-12-09T23:10",
+    "mensaje_id": 812,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
+    "id": "2026-12-09-verde-auto-2026-12-09-pick-tip-4",
+    "fecha": "2026-12-09T23:20",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Más de 2,5 goles en Lask Linz–Fenerbahçe\n\n📈 Cuota @1,44",
+    "foto": "publicaciones/media/2026-12-09-verde-auto-2026-12-09-pick-tip-4.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-09-pick-tip-4"
+  },
+  {
+    "id": "2026-12-09-verde-auto-2026-12-09-loca-th-noche-2200-duelo",
+    "fecha": "2026-12-09T23:10",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Noni Madueke: 2+ tiros\n🔵 Vinicius Jr.: 2+ tiros (no se jugó: no cuenta)\n\n📈 Cuota @1,40\n\nSeguimos sumando 📈",
+    "foto": "publicaciones/media/2026-12-09-verde-auto-2026-12-09-loca-th-noche-2200-duelo.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-09-loca-th-noche-2200-duelo",
+    "solo_en": [
+      "threads"
+    ],
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "17960879877272987",
+      "threads_enlace": "18113458459903407"
+    }
   }
 ]
