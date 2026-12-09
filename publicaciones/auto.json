@@ -25953,7 +25953,7 @@
   {
     "id": "2026-12-09-pick-seguro",
     "fecha": "2026-12-09T10:30",
-    "texto": "Vamos con el pick de hoy familia 🔥\n\n⚽ VfB Stuttgart – Lille · 21:00\n\n🍀 VfB Stuttgart marca menos de 2,5 @1,36\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con el pick de hoy familia 🔥\n\n⚽ VfB Stuttgart – Lille · 21:00\n\n🍀 VfB Stuttgart marca menos de 2,5 @1,40\n🧠 Stake 4/10\n\n📊 Historial: 29 de 52 en verde · -13 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -25961,8 +25961,9 @@
       "1635740|Total - Home|Under 2.5"
     ],
     "cuotas": [
-      1.36
-    ]
+      1.4
+    ],
+    "cuotas_revisadas": "2026-12-09T09:03"
   },
   {
     "id": "2026-12-09-loca-th-1030-x100",
@@ -25977,12 +25978,12 @@
       "1635706|To Win Either Half|Home"
     ],
     "cuotas": [
-      1.73,
+      1.67,
       1.67,
       1.73,
-      1.8,
+      1.73,
       1.95,
-      2.0
+      2.1
     ],
     "solo_en": [
       "threads"
@@ -25993,7 +25994,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-09T09:03"
   },
   {
     "id": "2026-12-09-escalera",
