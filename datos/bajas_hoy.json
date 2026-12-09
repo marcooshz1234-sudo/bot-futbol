@@ -24800,6 +24800,12 @@
    },
    {
     "equipo": 571,
+    "jugador": "T. Drexler",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 571,
     "jugador": "S. Kitano",
     "tipo": "Missing Fixture",
     "motivo": "Ankle Injury"
@@ -25125,6 +25131,18 @@
     "motivo": "Muscle Injury"
    },
    {
+    "equipo": 168,
+    "jugador": "M. Diaby",
+    "tipo": "Questionable",
+    "motivo": "Knock"
+   },
+   {
+    "equipo": 549,
+    "jugador": "E. Agbadou",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Ankle"
+   },
+   {
     "equipo": 549,
     "jugador": "C. Keles",
     "tipo": "Missing Fixture",
@@ -25132,9 +25150,15 @@
    },
    {
     "equipo": 549,
-    "jugador": "M. Rashica",
+    "jugador": "M. Murillo",
     "tipo": "Missing Fixture",
-    "motivo": "Off the Roster"
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 549,
+    "jugador": "D. Vlahovic",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
    }
   ],
   "1636209": [
@@ -25254,7 +25278,7 @@
    }
   ]
  },
- "ultima": "2026-12-09T22:54:37.760985+01:00",
+ "ultima": "2026-12-09T23:30:26.700513+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

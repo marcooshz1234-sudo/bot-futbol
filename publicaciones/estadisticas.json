@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 23:20",
+ "actualizado": "2026-12-09 23:31",
  "redes": {
   "instagram": {
    "seguidores": 59,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4469,
-   "hoy": 9,
+   "seguidores": 4468,
+   "hoy": 8,
    "serie": [
     4450,
     4458,
@@ -24,7 +24,7 @@
     4464,
     4455,
     4460,
-    4469
+    4468
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5098,
- "total_hoy": 6,
+ "total": 5097,
+ "total_hoy": 5,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "23:30",
-  "dia": "2026-12-09",
-  "titulo": "Combi rennes – dinamo zagreb"
+  "hora": "09:00",
+  "dia": "2026-12-10",
+  "titulo": "Jueves | europa league - ganadores"
  },
  "ayer": {
   "aciertos": 6,
@@ -354,12 +354,17 @@
   },
   "2026-12-09": {
    "instagram": 59,
-   "threads": 4469,
+   "threads": 4468,
    "facebook": 1,
    "telegram": 569
   }
  },
  "tipos_instagram": {
+  "Otros (reel)": {
+   "posts": 39,
+   "likes_media": 0.1,
+   "comentarios_media": 0.0
+  },
   "Combi loca (reel)": {
    "posts": 7,
    "likes_media": 0.0,
@@ -368,11 +373,6 @@
   "Combi de partido (reel)": {
    "posts": 4,
    "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Otros (reel)": {
-   "posts": 39,
-   "likes_media": 0.1,
    "comentarios_media": 0.0
   },
   "Otros": {
