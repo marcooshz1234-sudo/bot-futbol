@@ -28,7 +28,7 @@
    "prob_cuota": 10.006
   },
   "INSIDER": {
-   "n": 26,
+   "n": 27,
    "verdes": 17,
    "rojos": 4,
    "nulos": 0,
@@ -283,7 +283,7 @@
    "prob_cuota": 8.237
   },
   "Goals Over/Under Over 1.5": {
-   "n": 14,
+   "n": 15,
    "verdes": 10,
    "rojos": 1,
    "nulos": 0,
@@ -1443,7 +1443,7 @@
  },
  "equipo": {
   "—": {
-   "n": 238,
+   "n": 239,
    "verdes": 54,
    "rojos": 27,
    "nulos": 0,
@@ -2089,7 +2089,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 220,
+   "n": 221,
    "verdes": 90,
    "rojos": 39,
    "nulos": 0,
@@ -2163,7 +2163,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 126,
+   "n": 127,
    "verdes": 45,
    "rojos": 27,
    "nulos": 0,
@@ -2226,7 +2226,7 @@
    "prob_cuota": 28.296
   },
   "UEFA Champions League": {
-   "n": 46,
+   "n": 47,
    "verdes": 12,
    "rojos": 9,
    "nulos": 0,
@@ -2361,7 +2361,7 @@
  },
  "lado": {
   "partido": {
-   "n": 218,
+   "n": 219,
    "verdes": 42,
    "rojos": 21,
    "nulos": 0,
@@ -2390,7 +2390,7 @@
  },
  "por_que": {
   "—": {
-   "n": 285,
+   "n": 286,
    "verdes": 81,
    "rojos": 52,
    "nulos": 0,
@@ -2464,7 +2464,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 349,
+   "n": 350,
    "verdes": 119,
    "rojos": 60,
    "nulos": 0,

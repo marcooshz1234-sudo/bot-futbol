@@ -10545,21 +10545,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/45109",
-   "fecha": "2026-11-24T14:38",
-   "texto": "👉 Tenéis otra en INSTAGRAM 😎",
-   "foto": false,
-   "visto": "2026-11-24T14:39"
-  },
-  {
-   "id": "-1001299202120/45111",
-   "fecha": "2026-11-24T22:23",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-24T22:34",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_45111.jpg"
-  },
-  {
    "id": "-1001299202120/45110",
    "fecha": "2026-11-24T22:23",
    "texto": "",
@@ -12032,46 +12017,24 @@
    "texto": "👀 ¡ Ayer avisé arriba en mensaje ! \n👀 ¡ Hoy avisé en Vídeomensaje !\nHABÍA REGALO PREMIUM 🤑SALE SOBRADA",
    "foto": false,
    "visto": "2026-12-09T20:41"
+  },
+  {
+   "id": "-1001299202120/45322",
+   "fecha": "2026-12-09T21:58",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-09T21:59",
+   "foto_ruta": "datos/tipsters_fotos/INSIDER_45322.jpg"
+  },
+  {
+   "id": "-1001299202120/45323",
+   "fecha": "2026-12-09T21:59",
+   "texto": "LIVE 🍀Fenerbahce marca +1.5 Gol 😍",
+   "foto": false,
+   "visto": "2026-12-09T21:59"
   }
  ],
  "PABLO ANALISTA": [
-  {
-   "id": "-1001393609245/16812",
-   "fecha": "2026-12-03T20:07",
-   "texto": "🏆COPA DEL REY ESPAÑOLA🏆\n\n👑 Real Jaén vs Valencia🇪🇸\n\n✅ Resultado final : Valencia\n\n📊 CUOTA 1.70 💰 STAKE 1\n\n🔞Juega con responsabilidad.",
-   "foto": false,
-   "visto": "2026-12-03T20:09"
-  },
-  {
-   "id": "-1001393609245/16813",
-   "fecha": "2026-12-03T20:09",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-03T20:09",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16813.jpg"
-  },
-  {
-   "id": "-1001393609245/16814",
-   "fecha": "2026-12-03T20:14",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-03T20:22"
-  },
-  {
-   "id": "-1001393609245/16815",
-   "fecha": "2026-12-03T20:15",
-   "texto": "APUESTA COPA DEL REY ESPAÑA 🏆",
-   "foto": false,
-   "visto": "2026-12-03T20:22"
-  },
-  {
-   "id": "-1001393609245/16816",
-   "fecha": "2026-12-03T22:15",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-03T22:18",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16816.jpg"
-  },
   {
    "id": "-1001393609245/16818",
    "fecha": "2026-12-03T22:28",
@@ -13511,19 +13474,55 @@
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17016.jpg"
   },
   {
-   "id": "-1001393609245/17019",
-   "fecha": "2026-12-09T21:51",
+   "id": "-1001393609245/17017",
+   "fecha": "2026-12-09T21:48",
    "texto": "✅🏆✅🏆✅🏆✅🏆✅🏆✅",
    "foto": false,
-   "visto": "2026-12-09T21:52"
+   "visto": "2026-12-09T21:48"
   },
   {
    "id": "-1001393609245/17018",
    "fecha": "2026-12-09T21:51",
    "texto": "",
    "foto": true,
-   "visto": "2026-12-09T21:52",
+   "visto": "2026-12-09T21:59",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17018.jpg"
+  },
+  {
+   "id": "-1001393609245/17020",
+   "fecha": "2026-12-09T21:54",
+   "texto": "https://www.instagram.com/reel/DgvexzloKJ1/?knvt=MWs4Z3o0MXhsNXY0aw==\n\nHA VUELTO EL MADRID 2014 ???",
+   "foto": false,
+   "visto": "2026-12-09T21:59"
+  },
+  {
+   "id": "-1001393609245/17023",
+   "fecha": "2026-12-09T21:56",
+   "texto": "✅🏆✅🏆✅🏆✅🏆✅🏆✅",
+   "foto": false,
+   "visto": "2026-12-09T21:59"
+  },
+  {
+   "id": "-1001393609245/17022",
+   "fecha": "2026-12-09T21:56",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-09T21:59",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17022.jpg"
+  },
+  {
+   "id": "-1001393609245/17021",
+   "fecha": "2026-12-09T21:56",
+   "texto": "✅🏆✅🏆✅🏆✅🏆✅🏆✅",
+   "foto": false,
+   "visto": "2026-12-09T21:59"
+  },
+  {
+   "id": "-1001393609245/17024",
+   "fecha": "2026-12-09T21:58",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-09T21:59"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -24164,14 +24163,14 @@
    "fecha": "2026-12-09T21:46",
    "texto": "",
    "foto": false,
-   "visto": "2026-12-09T21:52"
+   "visto": "2026-12-09T21:48"
   },
   {
    "id": "-1001233274610/197152",
    "fecha": "2026-12-09T21:49",
    "texto": "",
    "foto": true,
-   "visto": "2026-12-09T21:52",
+   "visto": "2026-12-09T21:59",
    "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197152.jpg"
   },
   {
@@ -24179,7 +24178,7 @@
    "fecha": "2026-12-09T21:50",
    "texto": "",
    "foto": true,
-   "visto": "2026-12-09T21:52",
+   "visto": "2026-12-09T21:59",
    "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197153.jpg"
   }
  ],

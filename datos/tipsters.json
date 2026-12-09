@@ -9678,5 +9678,25 @@
    "cuota_bet365": 1.4,
    "prob_cuota": 0.455
   }
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45322",
+  "dia": "2026-12-09",
+  "local": "Lask Linz",
+  "visitante": "Fenerbahçe",
+  "partido_id": 1635676,
+  "texto": "Más de 1,5 goles en Lask Linz–Fenerbahçe",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 1.5",
+  "cuota": 1.55,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Champions League",
+   "cuota_bet365": 1.14,
+   "prob_cuota": 0.645
+  }
  }
 ]

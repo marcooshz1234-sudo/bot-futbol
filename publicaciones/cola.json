@@ -7029,6 +7029,13 @@
       "telegram"
     ],
     "enviado": "2026-12-09T21:40",
-    "mensaje_id": 810
+    "mensaje_id": 810,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
