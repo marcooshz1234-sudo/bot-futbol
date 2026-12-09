@@ -4883,14 +4883,14 @@
   },
   "2026-12-09": {
     "dia": "2026-12-09",
-    "total": 11,
+    "total": 12,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 11,
+      "pendiente": 12,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 11
+      "sin_resolver": 12
     },
     "combis": [
       {
@@ -4958,6 +4958,12 @@
         "titulo": "🤑💸 LA CENTENARIA x35,09 🤑💸",
         "estado": "pendiente",
         "cuota": 35.09
+      },
+      {
+        "id": "2026-12-09-loca-th-1100-x100",
+        "titulo": "🧨 COMBI POR 51,58 🧨",
+        "estado": "pendiente",
+        "cuota": 51.58
       }
     ],
     "picks": {
@@ -4965,6 +4971,6 @@
       "rojo": 0,
       "total": 35
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x55,70 🎰 · 55,70 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,18 · pendiente\n⏳ 🎰 COMBI x31,73 🎰 · 31,73 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 9,50 · pendiente\n⏳ 🎰 LA LOCURA DE x223 🎰 · pendiente\n⏳ 🎯 COMBI DE TIROS · ARSENAL vs REAL MADRID 🎯 · 3,24 · pendiente\n⏳ 🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🎰 COMBI POR 51,58 🎰 · 51,58 · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ 🤑💸 LA CENTENARIA x35,09 🤑💸 · 35,09 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 11 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 LA CENTENARIA x55,70 🎰 · 55,70 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,18 · pendiente\n⏳ 🎰 COMBI x31,73 🎰 · 31,73 · pendiente\n⏳ 🫣 LA DE LOS TAPADOS 🫣 · 9,50 · pendiente\n⏳ 🎰 LA LOCURA DE x223 🎰 · pendiente\n⏳ 🎯 COMBI DE TIROS · ARSENAL vs REAL MADRID 🎯 · 3,24 · pendiente\n⏳ 🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🎰 COMBI POR 51,58 🎰 · 51,58 · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ 🤑💸 LA CENTENARIA x35,09 🤑💸 · 35,09 · pendiente\n⏳ 🧨 COMBI POR 51,58 🧨 · 51,58 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 12 sin resolver"
   }
 }
