@@ -6368,5 +6368,37 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-09-cuotaza-1635610-6e1b50",
+    "fecha": "2026-12-09T09:01",
+    "texto": "🚨 CUOTAZA EN BET365 🚨\n\n⚽ Arsenal – Real Madrid · 21:00\n\n🍀 Real Madrid o empate @1,67\n\n👀 Lo normal sería @1,26: está mal puesta. Corred antes de que la bajen ⚡\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "cazador",
+    "directo": true,
+    "requiere_ok": true,
+    "aviso": "🚨 CUOTAZA: Arsenal – Real Madrid (21:00)\nReal Madrid o empate @1,67 en bet365; lo justo según Pinnacle es @1,26 (+33%).\n¿La subimos? Solo sale si le das a Publicar.",
+    "sin_instagram": true,
+    "sel": [
+      "1635610|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.67
+    ],
+    "cuotaza": {
+      "partido_id": 1635610,
+      "local": "Arsenal",
+      "visitante": "Real Madrid",
+      "inicio": "2026-12-09T21:00",
+      "liga": "UEFA Champions League",
+      "mercado": "Double Chance",
+      "opcion": "Draw/Away",
+      "cuota": 1.67,
+      "justa": 1.26,
+      "ev": 0.326,
+      "fuente": "Pinnacle",
+      "edad_h": 0.0,
+      "texto": "Real Madrid o empate"
+    }
   }
 ]
