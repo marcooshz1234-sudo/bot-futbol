@@ -95,7 +95,7 @@
    "justa": 1.26,
    "ev": 0.326,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Southampton",
@@ -106,7 +106,7 @@
    "justa": 1.69,
    "ev": -0.01,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Preston",
@@ -117,11 +117,11 @@
    "justa": 1.59,
    "ev": -0.014,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-09T10:32",
+  "hora": "2026-12-09T10:52",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1635610,
@@ -135,7 +135,7 @@
    "justa": 1.26,
    "ev": 0.326,
    "fuente": "Pinnacle",
-   "edad_h": 0.4,
+   "edad_h": 0.0,
    "texto": "Real Madrid o empate"
   }
  },
