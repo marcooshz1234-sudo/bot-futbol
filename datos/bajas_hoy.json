@@ -23963,9 +23963,630 @@
     "motivo": "Broken Collarbone"
    }
   ],
-  "1636433": []
+  "1636433": [],
+  "1636391": [],
+  "1636221": [
+   {
+    "equipo": 201,
+    "jugador": "J. Hornkamp",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 201,
+    "jugador": "S. Resink",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 201,
+    "jugador": "L. Schouten",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 201,
+    "jugador": "K. Smit",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 201,
+    "jugador": "Weslley Patati",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 201,
+    "jugador": "A. Oufkir",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 637,
+    "jugador": "N. Geyrhofer",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 637,
+    "jugador": "L. Grgic",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 637,
+    "jugador": "D. Khudyakov",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 637,
+    "jugador": "S. Wlodarczyk",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 637,
+    "jugador": "A. Malic",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   }
+  ],
+  "1636443": [],
+  "1636417": [],
+  "1636477": [],
+  "1636271": [
+   {
+    "equipo": 336,
+    "jugador": "D. Drachal",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 336,
+    "jugador": "C. Polak",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 336,
+    "jugador": "D. Rallis",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 336,
+    "jugador": "Z. Zalewski",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 336,
+    "jugador": "Y. Sylla",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 52,
+    "jugador": "C. Doucoure",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 52,
+    "jugador": "Z. Gozo",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 52,
+    "jugador": "E. Guessand",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 52,
+    "jugador": "J. Lerma",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 52,
+    "jugador": "Y. Pino",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 52,
+    "jugador": "C. Riad",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 52,
+    "jugador": "I. Sarr",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 52,
+    "jugador": "T. Tomiyasu",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 52,
+    "jugador": "T. Mitchell",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   }
+  ],
+  "1636216": [
+   {
+    "equipo": 3683,
+    "jugador": "P. Ayongo",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 413,
+    "jugador": "M. Bakker",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 413,
+    "jugador": "I. Hansen-Aaroen",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 413,
+    "jugador": "B. Nuytinck",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 413,
+    "jugador": "P. Sandler",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 413,
+    "jugador": "P. Schuurs",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 413,
+    "jugador": "T. Storm",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 413,
+    "jugador": "A. Tahaui",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   }
+  ],
+  "1636313": [
+   {
+    "equipo": 3402,
+    "jugador": "L. Brouwers",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 3402,
+    "jugador": "A. Christou",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 3402,
+    "jugador": "F. Kitsos",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 3402,
+    "jugador": "L. Satka",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 247,
+    "jugador": "M. Baur",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 247,
+    "jugador": "L. Emenalo",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 247,
+    "jugador": "A. Johnston",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 247,
+    "jugador": "S. Mheuka",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 247,
+    "jugador": "C. Osmand",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 247,
+    "jugador": "J. van den Berg",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 247,
+    "jugador": "K. Hogh",
+    "tipo": "Questionable",
+    "motivo": "Head Injury"
+   }
+  ],
+  "1636263": [
+   {
+    "equipo": 563,
+    "jugador": "D. Biton",
+    "tipo": "Missing Fixture",
+    "motivo": "Heart Problems"
+   },
+   {
+    "equipo": 563,
+    "jugador": "Lucas Ventura",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 563,
+    "jugador": "O. Marciano",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 563,
+    "jugador": "Y. Stoyanov",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 496,
+    "jugador": "J. Cabal",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 496,
+    "jugador": "K. Grabara",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 496,
+    "jugador": "M. Locatelli",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 496,
+    "jugador": "A. Milik",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 496,
+    "jugador": "D. Rugani",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 496,
+    "jugador": "K. Thuram",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 496,
+    "jugador": "K. Yildiz",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 496,
+    "jugador": "E. Zhegrova",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   }
+  ],
+  "1636323": [
+   {
+    "equipo": 94,
+    "jugador": "M. Camara",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 94,
+    "jugador": "Q. Merlin",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 94,
+    "jugador": "B. Samba",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 94,
+    "jugador": "A. Sishuba",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 620,
+    "jugador": "I. Nevistic",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 620,
+    "jugador": "N. Nsoki",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 620,
+    "jugador": "A. Stojakovic",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 620,
+    "jugador": "P. Tabinas",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 620,
+    "jugador": "F. Topic",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   }
+  ],
+  "1636297": [
+   {
+    "equipo": 81,
+    "jugador": "D. Cornelius",
+    "tipo": "Missing Fixture",
+    "motivo": "Hip Injury"
+   },
+   {
+    "equipo": 81,
+    "jugador": "Emerson",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 538,
+    "jugador": "I. Aspas",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 538,
+    "jugador": "A. Nunez",
+    "tipo": "Missing Fixture",
+    "motivo": "Surgery"
+   },
+   {
+    "equipo": 538,
+    "jugador": "M. Roman",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   }
+  ],
+  "1636240": [
+   {
+    "equipo": 4360,
+    "jugador": "I. Calusic",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 4360,
+    "jugador": "J. Pisek",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 4360,
+    "jugador": "R. Pozeg",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 4360,
+    "jugador": "Z. L. Sega",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 4360,
+    "jugador": "P. Sirvys",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 4360,
+    "jugador": "S. Sluga",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 4360,
+    "jugador": "A. Tutyskinas",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 4360,
+    "jugador": "D. Vuklisevic",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 553,
+    "jugador": "L. Bailey",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 553,
+    "jugador": "Chiquinho",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 553,
+    "jugador": "C. Fernandes Silva",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 553,
+    "jugador": "A. El Kaabi",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Leg"
+   },
+   {
+    "equipo": 553,
+    "jugador": "S. Hezze",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 553,
+    "jugador": "M. Mouandilmadji",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 553,
+    "jugador": "B. Popovic",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 553,
+    "jugador": "G. Puerta",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 553,
+    "jugador": "J. Roca",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 553,
+    "jugador": "L. Scipioni",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 553,
+    "jugador": "Y. Yazici",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   }
+  ],
+  "1636407": [],
+  "1636467": [],
+  "1636425": [],
+  "1636214": [
+   {
+    "equipo": 554,
+    "jugador": "I. Camara",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 554,
+    "jugador": "L. Hey",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Leg"
+   },
+   {
+    "equipo": 554,
+    "jugador": "I. Koutsoupias",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 167,
+    "jugador": "N. De Cat",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 167,
+    "jugador": "L. Engelns",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 167,
+    "jugador": "V. Gendrey",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 167,
+    "jugador": "A. Hajdari",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 167,
+    "jugador": "R. Hranac",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 167,
+    "jugador": "Bernardo",
+    "tipo": "Questionable",
+    "motivo": "Eye Injury"
+   },
+   {
+    "equipo": 167,
+    "jugador": "W. Burger",
+    "tipo": "Questionable",
+    "motivo": "Rib Injury"
+   }
+  ],
+  "1636409": [],
+  "1636441": []
  },
- "ultima": "2026-12-09T12:34:53.332535+01:00",
+ "ultima": "2026-12-09T13:05:07.261155+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
