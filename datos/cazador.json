@@ -79,11 +79,37 @@
    "post": "2026-12-08-cuotaza-1635696-edc3d9-200"
   }
  },
- "top": [],
+ "top": [
+  {
+   "local": "Arsenal",
+   "visitante": "Real Madrid",
+   "inicio": "2026-12-09T21:00",
+   "texto": "Real Madrid o empate",
+   "cuota": 1.7,
+   "justa": 1.26,
+   "ev": 0.35,
+   "fuente": "Pinnacle",
+   "edad_h": 0.4
+  }
+ ],
  "ultima": {
-  "hora": "2026-12-09T01:36",
-  "revisadas": 0,
-  "mejor": null
+  "hora": "2026-12-09T01:57",
+  "revisadas": 1,
+  "mejor": {
+   "partido_id": 1635610,
+   "local": "Arsenal",
+   "visitante": "Real Madrid",
+   "inicio": "2026-12-09T21:00",
+   "liga": "UEFA Champions League",
+   "mercado": "Double Chance",
+   "opcion": "Draw/Away",
+   "cuota": 1.7,
+   "justa": 1.26,
+   "ev": 0.35,
+   "fuente": "Pinnacle",
+   "edad_h": 0.4,
+   "texto": "Real Madrid o empate"
+  }
  },
  "historial": [
   {

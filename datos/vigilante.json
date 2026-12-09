@@ -168,7 +168,12 @@
   "prensa-1635732-AngelPérez": "2026-12-09T01:05",
   "prensa-1635610-18ba4269": "2026-12-09T01:05",
   "prensa-1635676-AngelPérez": "2026-12-09T01:05",
-  "prensa-1635740-AngelPérez": "2026-12-09T01:05"
+  "prensa-1635740-AngelPérez": "2026-12-09T01:05",
+  "prohibido-2026-12-09-pick-seguro-4": "2026-12-09T01:57",
+  "prohibido-2026-12-09-pick-seguro-7": "2026-12-09T01:57",
+  "repe-2026-12-09-1635610|Away Player Shots|Federico Valverde - 1": "2026-12-09T01:57",
+  "prensa-1636263-5abee4fb": "2026-12-09T01:57",
+  "prensa-1636209-ARabiot": "2026-12-09T01:57"
  },
  "abiertos": [
   {
@@ -176,16 +181,16 @@
    "t": "🚫 Lleva un mercado prohibido (Total - Home|Under 2.5): Vamos con el pick de hoy familia 🔥"
   },
   {
-   "clave": "prohibido-2026-12-09-pick-seguro-6",
+   "clave": "prohibido-2026-12-09-pick-seguro-4",
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under|Under 3.5): Vamos con otro pick 🍀"
   },
   {
-   "clave": "prohibido-2026-12-09-pick-seguro-8",
-   "t": "🚫 Lleva un mercado prohibido (Total - Away|Under 2.5): Este lo tenemos claro 🔥"
+   "clave": "prohibido-2026-12-09-pick-seguro-6",
+   "t": "🚫 Lleva un mercado prohibido (Total - Home|Under 2.5): Este lo tenemos claro 🔥"
   },
   {
-   "clave": "prohibido-2026-12-09-pick-seguro-9",
-   "t": "🚫 Lleva un mercado prohibido (Total - Home|Under 2.5): Este lo tenemos claro 🔥"
+   "clave": "prohibido-2026-12-09-pick-seguro-7",
+   "t": "🚫 Lleva un mercado prohibido (Goals Over/Under First Half|Under 1.5): Este lo tenemos claro 🔥"
   },
   {
    "clave": "prohibido-2026-12-10-pick-seguro",
@@ -200,22 +205,6 @@
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under First Half|Under 1.5): Este lo tenemos claro 🔥"
   },
   {
-   "clave": "repe-2026-12-09-1635732|Player Fouls Committed|Valeriy Bondar - 1",
-   "t": "🔁 09/12: el mismo pronóstico en 3 posts (combi-tres, combi-partido-1635732, loca-th-0300-x50)"
-  },
-  {
-   "clave": "repe-2026-12-09-1635680|Player Fouls Committed|Florian Thauvin - 1",
-   "t": "🔁 09/12: el mismo pronóstico en 3 posts (combi-tres, combi-partido-1635680, loca-th-0030-x100)"
-  },
-  {
-   "clave": "repe-2026-12-09-1635650|Home Player Shots|Felix Nmecha - 2",
-   "t": "🔁 09/12: el mismo pronóstico en 3 posts (combi-tres, estrella-1635650, loca-th-1000-duelo)"
-  },
-  {
-   "clave": "repe-2026-12-09-1635637|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 09/12: el mismo pronóstico en 3 posts (combi-partido-1635637, loca-th-0030-x100, loca-th-1030-x100)"
-  },
-  {
    "clave": "repe-2026-12-09-1635740|Away Corners Over/Under|Over 3.5",
    "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-lista-corners, loca-th-0100-lista-corners, loca-th-1900-lista-corners)"
   },
@@ -228,16 +217,32 @@
    "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-lista-corners, loca-th-0100-lista-corners, loca-th-1900-lista-corners)"
   },
   {
-   "clave": "repe-2026-12-09-1635610|Away Player Shots|Vinicius Jr. - 2",
-   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-duelo, loca-th-0200-duelo, loca-th-0800-tiros)"
-  },
-  {
    "clave": "repe-2026-12-09-1635610|Home Player Shots|Noni Madueke - 2",
    "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-duelo, loca-th-0200-duelo, loca-th-0800-tiros)"
   },
   {
+   "clave": "repe-2026-12-09-1635610|Away Player Shots|Vinicius Jr. - 2",
+   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-duelo, loca-th-0200-duelo, loca-th-0800-tiros)"
+  },
+  {
+   "clave": "repe-2026-12-09-1635637|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-1030-x100, combi-partido-1635637)"
+  },
+  {
+   "clave": "repe-2026-12-09-1635610|Double Chance|Draw/Away",
+   "t": "🔁 09/12: el mismo pronóstico en 4 posts (loca-th-0030-x100, loca-th-0500-tapados, loca-th-1030-x100, estrella-1635610)"
+  },
+  {
    "clave": "repe-2026-12-09-1635706|Double Chance|Home/Draw",
    "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0300-x50, loca-th-0500-tapados)"
+  },
+  {
+   "clave": "repe-2026-12-09-1635680|Player Fouls Committed|Florian Thauvin - 1",
+   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, combi-tres, combi-partido-1635680)"
+  },
+  {
+   "clave": "repe-2026-12-09-1635687|Anytime Goal Scorer|Alexander Isak",
+   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-1030-x100, loca-th-1300-x500)"
   },
   {
    "clave": "repe-2026-12-09-1635650|To Win Either Half|Away",
@@ -246,14 +251,6 @@
   {
    "clave": "repe-2026-12-09-1635680|Double Chance|Draw/Away",
    "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0300-x50, loca-th-0500-tapados)"
-  },
-  {
-   "clave": "repe-2026-12-09-1635687|Anytime Goal Scorer|Alexander Isak",
-   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-1030-x100, loca-th-1300-x500)"
-  },
-  {
-   "clave": "repe-2026-12-09-1635610|Double Chance|Draw/Away",
-   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0500-tapados, loca-th-1030-x100)"
   },
   {
    "clave": "repe-2026-12-09-1635610|To Win Either Half|Away",
@@ -268,48 +265,85 @@
    "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1200-tapados, loca-th-1630-reto)"
   },
   {
-   "clave": "repe-2026-12-09-1635706|To Win Either Half|Home",
-   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1030-x100, loca-th-1300-x500)"
-  },
-  {
-   "clave": "repe-2026-12-09-1635680|Total - Away|Over 1.5",
-   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1130-x50, loca-th-1300-x500)"
+   "clave": "repe-2026-12-09-1635610|Away Player Shots|Vinicius Jr. - 3",
+   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1300-x500, loca-th-1400-x1000)"
   },
   {
    "clave": "repe-2026-12-09-1635706|Total - Home|Over 1.5",
    "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1400-x1000, loca-th-1630-reto)"
   },
   {
-   "clave": "repe-2026-12-09-1635610|Away Player Shots|Vinicius Jr. - 3",
-   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1300-x500, loca-th-1400-x1000)"
+   "clave": "repe-2026-12-09-1635680|Total - Away|Over 1.5",
+   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1130-x50, loca-th-1300-x500)"
   },
   {
-   "clave": "prensa-1635706-09a48490",
-   "t": "📰 PSV Eindhoven–Atletico Madrid: «El 'Cuti' Romero, baja ante el PSV Eindhoven» (Mundo Deportivo) · tenemos 10 post(s) de este partido: ganadores-champions, pick-seguro-8, loca-th-0300-x50, loca-th-0500-tapados, loca-th-0600-x500, loca-th-1030-x100, loca-th-1130-x50, loca-th-1300-x500, loca-th-1400-x1000, loca-th-1630-reto"
+   "clave": "repe-2026-12-09-1635706|To Win Either Half|Home",
+   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1030-x100, loca-th-1300-x500)"
   },
   {
-   "clave": "prensa-1635676-78d02816",
-   "t": "📰 Lask Linz–Fenerbahçe: «Fenerbahçe repudia a Aslı Duru y Burcu Hakyemez por broma sobre lesión de Melissa Vargas» (懂球帝) · tenemos 7 post(s) de este partido: ganadores-champions, loca-th-0300-x50, loca-th-1130-x50, loca-th-1300-x500, loca-th-1400-x1000, loca-th-1630-reto, loca-th-1900-lista-corners"
-  },
-  {
-   "clave": "prensa-1570010-d7819dd9",
-   "t": "📰 Granada CF–Tenerife: «El Granada CF prepara la visita del Tenerife con dos bajas sensibles en defensa» (Ideal) · tenemos 1 post(s) de este partido: pick-seguro-4"
+   "clave": "repe-2026-12-09-1635610|Away Player Shots|Federico Valverde - 1",
+   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0800-tiros, combi-tres, estrella-1635610)"
   },
   {
    "clave": "prensa-1635650-a60fd793",
-   "t": "📰 Borussia Dortmund–Inter: «Inter: Bisseck confirmado para Dortmund y duda en ataque; Bastoni sigue fuera» (懂球帝) · tenemos 7 post(s) de este partido: combi-tres, estrella-1635650, loca-th-0300-x50, loca-th-1000-duelo, loca-th-1030-x100, loca-th-1130-x50, loca-th-1630-reto"
+   "t": "📰 Borussia Dortmund–Inter: «Inter: Bisseck confirmado para Dortmund y duda en ataque; Bastoni sigue fuera» (懂球帝) · tenemos 6 post(s) de este partido: loca-th-0300-x50, loca-th-1000-duelo, loca-th-1030-x100, loca-th-1130-x50, loca-th-1630-reto, estrella-1635650"
+  },
+  {
+   "clave": "prensa-1635676-78d02816",
+   "t": "📰 Lask Linz–Fenerbahçe: «Fenerbahçe repudia a Aslı Duru y Burcu Hakyemez por broma sobre lesión de Melissa Vargas» (懂球帝) · tenemos 7 post(s) de este partido: loca-th-0300-x50, ganadores-champions, loca-th-1130-x50, loca-th-1300-x500, loca-th-1400-x1000, loca-th-1630-reto, loca-th-1900-lista-corners"
+  },
+  {
+   "clave": "prensa-1635706-09a48490",
+   "t": "📰 PSV Eindhoven–Atletico Madrid: «El 'Cuti' Romero, baja ante el PSV Eindhoven» (Mundo Deportivo) · tenemos 9 post(s) de este partido: loca-th-0300-x50, loca-th-0500-tapados, loca-th-0600-x500, ganadores-champions, loca-th-1030-x100, loca-th-1130-x50, loca-th-1300-x500, loca-th-1400-x1000, loca-th-1630-reto"
   },
   {
    "clave": "prensa-1635637-5d74f72c",
-   "t": "📰 Real Betis–Como: «Moise Kean y Luis Milla, bajas confirmadas en el Como ante el Betis» (MARCA) · tenemos 4 post(s) de este partido: pick-seguro-6, combi-partido-1635637, loca-th-0600-x500, loca-th-1030-x100"
+   "t": "📰 Real Betis–Como: «Moise Kean y Luis Milla, bajas confirmadas en el Como ante el Betis» (MARCA) · tenemos 3 post(s) de este partido: loca-th-0600-x500, loca-th-1030-x100, combi-partido-1635637"
+  },
+  {
+   "clave": "prensa-1570010-d7819dd9",
+   "t": "📰 Granada CF–Tenerife: «El Granada CF prepara la visita del Tenerife con dos bajas sensibles en defensa» (Ideal) · tenemos 1 post(s) de este partido: escalera"
+  },
+  {
+   "clave": "prensa-1636263-5abee4fb",
+   "t": "📰 Hapoel Beer Sheva–Juventus: «Futuro de Teun Koopmeiners en Juventus, en duda con dos años de contrato» (懂球帝) · tenemos 2 post(s) de este partido: ganadores-europa, pick-seguro-4"
+  },
+  {
+   "clave": "prensa-1636209-ARabiot",
+   "t": "📰 AC Milan–Sunderland: «Rabiot, baja un mes en Milan por lesión en el bíceps femoral; apunta al Roma» (懂球帝) · tenemos 2 post(s) de este partido: lista-europa-1, ganadores-resto"
   },
   {
    "clave": "claves-2026-12-01",
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-09T01:47",
+ "revisado": "2026-12-09T01:57",
  "historial": [
+  {
+   "hora": "2026-12-09T01:57",
+   "t": "🚫 Lleva un mercado prohibido (Goals Over/Under|Under 3.5): Vamos con otro pick 🍀",
+   "k": "prohibido-2026-12-09-pick-seguro-4"
+  },
+  {
+   "hora": "2026-12-09T01:57",
+   "t": "🚫 Lleva un mercado prohibido (Goals Over/Under First Half|Under 1.5): Este lo tenemos claro 🔥",
+   "k": "prohibido-2026-12-09-pick-seguro-7"
+  },
+  {
+   "hora": "2026-12-09T01:57",
+   "t": "🔁 09/12: el mismo pronóstico en 3 posts (loca-th-0800-tiros, combi-tres, estrella-1635610)",
+   "k": "repe-2026-12-09-1635610|Away Player Shots|Federico Valverde - 1"
+  },
+  {
+   "hora": "2026-12-09T01:57",
+   "t": "📰 Hapoel Beer Sheva–Juventus: «Futuro de Teun Koopmeiners en Juventus, en duda con dos años de contrato» (懂球帝) · tenemos 2 post(s) de este partido: ganadores-europa, pick-seguro-4",
+   "k": "prensa-1636263-5abee4fb"
+  },
+  {
+   "hora": "2026-12-09T01:57",
+   "t": "📰 AC Milan–Sunderland: «Rabiot, baja un mes en Milan por lesión en el bíceps femoral; apunta al Roma» (懂球帝) · tenemos 2 post(s) de este partido: lista-europa-1, ganadores-resto",
+   "k": "prensa-1636209-ARabiot"
+  },
   {
    "hora": "2026-12-09T01:05",
    "t": "📰 Slovan Bratislava–Shakhtar Donetsk: «Florentino Pérez recibe el alta tras ser operado: \"Iniciará un periodo de convalecencia domiciliaria\"» (El Desmarque) · tenemos 8 post(s) de este partido: ganadores-champions, combi-tres, combi-partido-1635732, loca-th-0300-x50, loca-th-0600-x500, loca-th-1200-tapados, loca-th-1400-x1000, loca-th-1630-reto",
@@ -584,31 +618,6 @@
    "hora": "2026-12-08T15:30",
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under First Half|Under 2.5): 📊 CHAMPIONS SEGÚN LOS DATOS 📊",
    "k": "prohibido-2026-12-08-datos-champions"
-  },
-  {
-   "hora": "2026-12-08T15:30",
-   "t": "✅ Lleva ✅ en patas que aún no se han jugado (parece ganada): 📊 CHAMPIONS SEGÚN LOS DATOS 📊",
-   "k": "check-2026-12-08-datos-champions"
-  },
-  {
-   "hora": "2026-12-08T15:30",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1000-duelo, loca-th-1930-x500)",
-   "k": "repe-2026-12-08-1635633|Away Player Shots|Emmanuel Ayaosi - 2"
-  },
-  {
-   "hora": "2026-12-08T15:30",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-0800-reto, loca-th-1300-x1000, loca-th-1930-x500)",
-   "k": "repe-2026-12-08-1635618|To Score In Both Halves By Teams|Away"
-  },
-  {
-   "hora": "2026-12-08T15:30",
-   "t": "🔁 08/12: el mismo pronóstico en 4 posts (loca-th-0930-tiros, loca-th-1530-x100, loca-th-1700-escudos, loca-th-1830-escudos)",
-   "k": "repe-2026-12-08-1635626|Away Player Shots|Enzo Fernandez - 2"
-  },
-  {
-   "hora": "2026-12-08T15:30",
-   "t": "🔁 08/12: el mismo pronóstico en 3 posts (loca-th-1130-x50, loca-th-1530-x100, loca-th-1600-lista-corners)",
-   "k": "repe-2026-12-08-1635749|Corners Over Under|Over 9.5"
   }
  ]
 }
