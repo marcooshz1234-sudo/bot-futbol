@@ -107,10 +107,21 @@
    "ev": -0.01,
    "fuente": "Pinnacle",
    "edad_h": 0.0
+  },
+  {
+   "local": "Preston",
+   "visitante": "Portsmouth",
+   "inicio": "2026-12-09T20:45",
+   "texto": "Preston o empate",
+   "cuota": 1.57,
+   "justa": 1.59,
+   "ev": -0.014,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-09T09:01",
+  "hora": "2026-12-09T09:27",
   "revisadas": 1,
   "mejor": {
    "partido_id": 1635610,
