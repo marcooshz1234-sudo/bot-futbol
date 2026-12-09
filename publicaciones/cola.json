@@ -7037,5 +7037,21 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-09-verde-auto-2026-12-09-pick-claude-inter-corners",
+    "fecha": "2026-12-09T22:39",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ El Inter saca 4 o más córners\n\n📈 Cuota @1,53",
+    "foto": "publicaciones/media/2026-12-09-verde-auto-2026-12-09-pick-claude-inter-corners.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-09-pick-claude-inter-corners",
+    "solo_en": [
+      "telegram"
+    ],
+    "enviado": "2026-12-09T22:39",
+    "mensaje_id": 811
   }
 ]
