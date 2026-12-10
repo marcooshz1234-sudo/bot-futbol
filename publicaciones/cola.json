@@ -7599,7 +7599,42 @@
       "instagram_reel": null,
       "instagram_story": null,
       "facebook": null,
-      "threads": "18448169845195547"
+      "threads": "18448169845195547",
+      "threads_enlace": "18132594640867665"
     }
+  },
+  {
+    "id": "2026-12-10-combi-partido-1636237",
+    "fecha": "2026-12-10T20:30",
+    "texto": "Os dejo la combi del Bournemouth – Plzen 🟠🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Amar Memic: 1+ tiros\n🍀 Plzen hace más de 2,5 córners\n🍀 Plzen marca\n\n📈 Cuota @3,22 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636237|Away Player Shots|Amar Memic - 1",
+      "1636237|Away Corners Over/Under|Over 2.5",
+      "1636237|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.33,
+      1.62,
+      1.73
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Bournemouth",
+      "visitante": "Plzen",
+      "id_l": 35,
+      "id_v": 567,
+      "logo_l": "https://media.api-sports.io/football/teams/35.png",
+      "logo_v": "https://media.api-sports.io/football/teams/567.png",
+      "fecha": "2026-12-10T21:00",
+      "liga": "Europa League"
+    },
+    "solo_redes": true,
+    "cuota_total": 3.55,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-10T18:55",
+    "alineacion_ok": true
   }
 ]
