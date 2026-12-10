@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-10",
- "generado": "2026-12-10T17:21+01:00",
+ "generado": "2026-12-10T17:51+01:00",
  "rango": [
   "2026-12-10",
   "2026-12-13"
@@ -111,18 +111,6 @@
    "liga": "Conference League",
    "patas": [
     {
-     "sel": "1636467|Total - Home|Over 0.5",
-     "texto": "Riga marca",
-     "cuota": 1.53,
-     "p": 0.924,
-     "dato": "marca 2,2 por partido y el rival encaja 1,6",
-     "nota": 1.1250108550535276,
-     "partido": "Riga–Atalanta",
-     "hora": "2026-12-10T18:45",
-     "logo_l": "https://media.api-sports.io/football/teams/10124.png",
-     "logo_v": "https://media.api-sports.io/football/teams/499.png"
-    },
-    {
      "sel": "1636391|Home Corners Over/Under|Over 3.5",
      "texto": "Brann: más de 3,5 córners",
      "cuota": 1.62,
@@ -171,6 +159,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/617.png"
     },
     {
+     "sel": "1636407|Both Teams Score|Yes",
+     "texto": "Ambos marcan",
+     "cuota": 1.67,
+     "p": 0.772,
+     "dato": "marcan los dos en el 80% y el 80% de sus partidos",
+     "nota": 0.8818595742196959,
+     "partido": "FC Copenhagen–FC Lugano",
+     "hora": "2026-12-10T18:45",
+     "logo_l": "https://media.api-sports.io/football/teams/400.png",
+     "logo_v": "https://media.api-sports.io/football/teams/606.png"
+    },
+    {
      "sel": "1636403|To Win Either Half|Home",
      "texto": "Egnatia Rrogozhinë gana alguna de las dos partes",
      "cuota": 1.4,
@@ -195,8 +195,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/3403.png"
     }
    ],
-   "cuota": 26.29,
-   "media": 1.004815610511007,
+   "cuota": 28.69,
+   "media": 0.970079713249031,
    "dia": "2026-12-10"
   },
   {
@@ -2104,36 +2104,6 @@
    "cuota": 2.02
   },
   {
-   "equipo": "Brann",
-   "liga": "Conference League",
-   "partido": "Brann–SC Braga",
-   "hora": "2026-12-10T18:45",
-   "logo": "https://media.api-sports.io/football/teams/319.png",
-   "patas": [
-    {
-     "sel": "1636391|Home Corners Over/Under|Over 3.5",
-     "texto": "Brann: más de 3,5 córners",
-     "cuota": 1.62,
-     "p": 0.857,
-     "dato": "Brann saca 9,5 córners y el rival concede 2,7",
-     "nota": 1.0280732363924412,
-     "partido": "Brann–SC Braga",
-     "hora": "2026-12-10T18:45"
-    },
-    {
-     "sel": "1636391|Total - Home|Over 0.5",
-     "texto": "Brann marca",
-     "cuota": 1.4,
-     "p": 0.762,
-     "dato": "marca 1,8 por partido y el rival encaja 0,8",
-     "nota": 0.7748470039128226,
-     "partido": "Brann–SC Braga",
-     "hora": "2026-12-10T18:45"
-    }
-   ],
-   "cuota": 2.27
-  },
-  {
    "equipo": "Twente",
    "liga": "Conference League",
    "partido": "Aarhus–Twente",
@@ -2242,19 +2212,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1636467|Total - Home|Over 0.5",
-     "texto": "Riga marca",
-     "cuota": 1.53,
-     "p": 0.924,
-     "dato": "marca 2,2 por partido y el rival encaja 1,6",
-     "nota": 1.1250108550535276,
-     "partido": "Riga–Atalanta",
-     "hora": "2026-12-10T18:45",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/10124.png",
-     "logo_v": "https://media.api-sports.io/football/teams/499.png"
-    },
-    {
      "sel": "1636240|Away Player Shots|Jota Silva - 3",
      "texto": "Jota Silva: 3+ remates",
      "cuota": 1.53,
@@ -2322,6 +2279,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/413.png"
     },
     {
+     "sel": "1636271|Player Fouls Committed|Chris Richards - 1",
+     "texto": "Chris Richards: comete 1+ falta",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 0,83 por 90' (1-1-0-1-1-1)",
+     "nota": 0.9460000000000001,
+     "equipo": "Crystal Palace",
+     "lado": "V",
+     "partido": "Jagiellonia–Crystal Palace",
+     "hora": "2026-12-10T18:45",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/336.png",
+     "logo_v": "https://media.api-sports.io/football/teams/52.png"
+    },
+    {
      "sel": "1636263|Away Player Shots|Bremer - 1",
      "texto": "Bremer: 1+ remate",
      "cuota": 1.4,
@@ -2337,19 +2309,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
     },
     {
-     "sel": "1636271|Player Fouls Committed|Chris Richards - 1",
-     "texto": "Chris Richards: comete 1+ falta",
-     "cuota": 1.73,
+     "sel": "1636297|Away Player Shots|Alvaro Nunez - 1",
+     "texto": "Alvaro Nunez: 1+ remate",
+     "cuota": 1.8,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 0,83 por 90' (1-1-0-1-1-1)",
-     "nota": 0.9460000000000001,
-     "equipo": "Crystal Palace",
+     "dato": "cumple 5/6 siendo titular · 1,04 por 90' (0-1-2-1-1-1)",
+     "nota": 0.96,
+     "equipo": "Celta Vigo",
      "lado": "V",
-     "partido": "Jagiellonia–Crystal Palace",
+     "partido": "Marseille–Celta Vigo",
      "hora": "2026-12-10T18:45",
      "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/336.png",
-     "logo_v": "https://media.api-sports.io/football/teams/52.png"
+     "logo_l": "https://media.api-sports.io/football/teams/81.png",
+     "logo_v": "https://media.api-sports.io/football/teams/538.png"
     },
     {
      "sel": "1636403|To Win Either Half|Home",
@@ -2435,24 +2407,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
     }
    ],
-   "cuota": 473.73,
-   "prob": 0.104
+   "cuota": 557.33,
+   "prob": 0.09
   },
   {
    "patas": [
-    {
-     "sel": "1636467|Total - Home|Over 0.5",
-     "texto": "Riga marca",
-     "cuota": 1.53,
-     "p": 0.924,
-     "dato": "marca 2,2 por partido y el rival encaja 1,6",
-     "nota": 1.1250108550535276,
-     "partido": "Riga–Atalanta",
-     "hora": "2026-12-10T18:45",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/10124.png",
-     "logo_v": "https://media.api-sports.io/football/teams/499.png"
-    },
     {
      "sel": "1636240|Away Player Shots|Jota Silva - 3",
      "texto": "Jota Silva: 3+ remates",
@@ -2467,19 +2426,6 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/4360.png",
      "logo_v": "https://media.api-sports.io/football/teams/553.png"
-    },
-    {
-     "sel": "1636271|Total - Home|Over 0.5",
-     "texto": "Jagiellonia marca",
-     "cuota": 1.4,
-     "p": 0.82,
-     "dato": "marca 2,2 por partido y el rival encaja 2,2",
-     "nota": 0.8747195128888055,
-     "partido": "Jagiellonia–Crystal Palace",
-     "hora": "2026-12-10T18:45",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/336.png",
-     "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
      "sel": "1636216|Total - Home|Over 0.5",
@@ -2579,10 +2525,36 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/347.png",
      "logo_v": "https://media.api-sports.io/football/teams/651.png"
+    },
+    {
+     "sel": "1636226|Total - Away|Over 0.5",
+     "texto": "Beşiktaş marca",
+     "cuota": 1.4,
+     "p": 0.788,
+     "dato": "marca 1,6 por partido y el rival encaja 1,4",
+     "nota": 0.8203393638738345,
+     "partido": "Bayer Leverkusen–Beşiktaş",
+     "hora": "2026-12-10T21:00",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/168.png",
+     "logo_v": "https://media.api-sports.io/football/teams/549.png"
+    },
+    {
+     "sel": "1636394|Total - Away|Over 0.5",
+     "texto": "Monaco marca",
+     "cuota": 1.57,
+     "p": 0.759,
+     "dato": "marca 1,7 por partido y el rival encaja 0,2",
+     "nota": 0.8400180992672125,
+     "partido": "Brighton–Monaco",
+     "hora": "2026-12-10T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/51.png",
+     "logo_v": "https://media.api-sports.io/football/teams/91.png"
     }
    ],
-   "cuota": 37.59,
-   "prob": 0.193,
+   "cuota": 38.58,
+   "prob": 0.153,
    "clave": "dia-2026-12-10-a",
    "titulo": "📅 La del jueves · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -2590,19 +2562,6 @@
   },
   {
    "patas": [
-    {
-     "sel": "1636391|Total - Home|Over 0.5",
-     "texto": "Brann marca",
-     "cuota": 1.4,
-     "p": 0.762,
-     "dato": "marca 1,8 por partido y el rival encaja 0,8",
-     "nota": 0.7748470039128226,
-     "partido": "Brann–SC Braga",
-     "hora": "2026-12-10T18:45",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/319.png",
-     "logo_v": "https://media.api-sports.io/football/teams/217.png"
-    },
     {
      "sel": "1636297|Double Chance|Home/Draw",
      "texto": "Marseille o empate",
@@ -2657,30 +2616,18 @@
      "solo_todo": true
     },
     {
-     "sel": "1636226|Total - Away|Over 0.5",
-     "texto": "Beşiktaş marca",
-     "cuota": 1.4,
-     "p": 0.788,
-     "dato": "marca 1,6 por partido y el rival encaja 1,4",
-     "nota": 0.8203393638738345,
-     "partido": "Bayer Leverkusen–Beşiktaş",
-     "hora": "2026-12-10T21:00",
+     "sel": "1636214|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Anderlecht–1899 Hoffenheim)",
+     "cuota": 1.44,
+     "p": 0.619,
+     "dato": "marcan los dos en el 60% y el 60% de sus partidos",
+     "nota": 0.619,
+     "partido": "Anderlecht–1899 Hoffenheim",
+     "hora": "2026-12-10T18:45",
      "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/168.png",
-     "logo_v": "https://media.api-sports.io/football/teams/549.png"
-    },
-    {
-     "sel": "1636394|Total - Away|Over 0.5",
-     "texto": "Monaco marca",
-     "cuota": 1.57,
-     "p": 0.759,
-     "dato": "marca 1,7 por partido y el rival encaja 0,2",
-     "nota": 0.8400180992672125,
-     "partido": "Brighton–Monaco",
-     "hora": "2026-12-10T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/51.png",
-     "logo_v": "https://media.api-sports.io/football/teams/91.png"
+     "logo_l": "https://media.api-sports.io/football/teams/554.png",
+     "logo_v": "https://media.api-sports.io/football/teams/167.png",
+     "solo_todo": true
     },
     {
      "sel": "1636377|To Win Either Half|Away",
@@ -2708,10 +2655,39 @@
      "logo_l": "https://media.api-sports.io/football/teams/735.png",
      "logo_v": "https://media.api-sports.io/football/teams/194.png",
      "solo_todo": true
+    },
+    {
+     "sel": "1636331|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Red Bull Salzburg–Sparta Praha)",
+     "cuota": 1.5,
+     "p": 0.587,
+     "dato": "los dos marcan con facilidad",
+     "nota": 0.587,
+     "partido": "Red Bull Salzburg–Sparta Praha",
+     "hora": "2026-12-10T21:00",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/571.png",
+     "logo_v": "https://media.api-sports.io/football/teams/628.png",
+     "solo_todo": true
+    },
+    {
+     "sel": "1636209|Player Fouls Committed|Strahinja Pavlovic - 1",
+     "texto": "Strahinja Pavlovic: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-4-1-2-1-0)",
+     "nota": 0.84,
+     "equipo": "AC Milan",
+     "lado": "L",
+     "partido": "AC Milan–Sunderland",
+     "hora": "2026-12-10T21:00",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/489.png",
+     "logo_v": "https://media.api-sports.io/football/teams/746.png"
     }
    ],
-   "cuota": 34.41,
-   "prob": 0.048,
+   "cuota": 33.81,
+   "prob": 0.031,
    "clave": "dia-2026-12-10-b",
    "titulo": "📅 La del jueves · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2904,19 +2880,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/853.png"
     },
     {
-     "sel": "1636271|Total - Home|Over 0.5",
-     "texto": "Jagiellonia marca",
-     "cuota": 1.4,
-     "p": 0.82,
-     "dato": "marca 2,2 por partido y el rival encaja 2,2",
-     "nota": 0.8747195128888055,
-     "partido": "Jagiellonia–Crystal Palace",
-     "hora": "2026-12-10T18:45",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/336.png",
-     "logo_v": "https://media.api-sports.io/football/teams/52.png"
-    },
-    {
      "sel": "1636216|Total - Home|Over 0.5",
      "texto": "Ararat-Armenia marca",
      "cuota": 1.44,
@@ -2928,6 +2891,21 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/3683.png",
      "logo_v": "https://media.api-sports.io/football/teams/413.png"
+    },
+    {
+     "sel": "1636271|Player Fouls Committed|Chris Richards - 1",
+     "texto": "Chris Richards: comete 1+ falta",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 0,83 por 90' (1-1-0-1-1-1)",
+     "nota": 0.9460000000000001,
+     "equipo": "Crystal Palace",
+     "lado": "V",
+     "partido": "Jagiellonia–Crystal Palace",
+     "hora": "2026-12-10T18:45",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/336.png",
+     "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
      "sel": "1636263|Away Player Shots|Bremer - 1",
@@ -2943,21 +2921,6 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/563.png",
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
-    },
-    {
-     "sel": "1636297|Away Player Shots|Alvaro Nunez - 1",
-     "texto": "Alvaro Nunez: 1+ remate",
-     "cuota": 1.8,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,04 por 90' (0-1-2-1-1-1)",
-     "nota": 0.96,
-     "equipo": "Celta Vigo",
-     "lado": "V",
-     "partido": "Marseille–Celta Vigo",
-     "hora": "2026-12-10T18:45",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/81.png",
-     "logo_v": "https://media.api-sports.io/football/teams/538.png"
     },
     {
      "sel": "1636313|Corners Over Under|Over 9.5",
@@ -3069,10 +3032,23 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/168.png",
      "logo_v": "https://media.api-sports.io/football/teams/549.png"
+    },
+    {
+     "sel": "1636451|To Win Either Half|Home",
+     "texto": "Mjallby AIF gana alguna de las dos partes",
+     "cuota": 1.73,
+     "p": 0.784,
+     "dato": "Mjallby AIF: VVDDV en sus últimos 5",
+     "nota": 0.9158344814459978,
+     "partido": "Mjallby AIF–Pafos",
+     "hora": "2026-12-10T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/2240.png",
+     "logo_v": "https://media.api-sports.io/football/teams/3403.png"
     }
    ],
-   "cuota": 572.72,
-   "prob": 0.066
+   "cuota": 680.19,
+   "prob": 0.063
   },
   {
    "clave": "todo-2026-12-10-3",
@@ -3122,21 +3098,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/413.png"
     },
     {
-     "sel": "1636263|Away Player Shots|Bremer - 1",
-     "texto": "Bremer: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,33 por 90' (2-2-1-0-1-2)",
-     "nota": 0.84,
-     "equipo": "Juventus",
-     "lado": "V",
-     "partido": "Hapoel Beer Sheva–Juventus",
-     "hora": "2026-12-10T18:45",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/563.png",
-     "logo_v": "https://media.api-sports.io/football/teams/496.png"
-    },
-    {
      "sel": "1636271|Player Fouls Committed|Chris Richards - 1",
      "texto": "Chris Richards: comete 1+ falta",
      "cuota": 1.73,
@@ -3150,6 +3111,21 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/336.png",
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
+    },
+    {
+     "sel": "1636263|Away Player Shots|Bremer - 1",
+     "texto": "Bremer: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,33 por 90' (2-2-1-0-1-2)",
+     "nota": 0.84,
+     "equipo": "Juventus",
+     "lado": "V",
+     "partido": "Hapoel Beer Sheva–Juventus",
+     "hora": "2026-12-10T18:45",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/563.png",
+     "logo_v": "https://media.api-sports.io/football/teams/496.png"
     },
     {
      "sel": "1636417|Away Corners Over/Under|Over 2.5",
@@ -3191,19 +3167,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/606.png"
     },
     {
-     "sel": "1636391|Total - Home|Over 0.5",
-     "texto": "Brann marca",
-     "cuota": 1.4,
-     "p": 0.762,
-     "dato": "marca 1,8 por partido y el rival encaja 0,8",
-     "nota": 0.7748470039128226,
-     "partido": "Brann–SC Braga",
-     "hora": "2026-12-10T18:45",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/319.png",
-     "logo_v": "https://media.api-sports.io/football/teams/217.png"
-    },
-    {
      "sel": "1636284|Away Player Shots|Ylldren Ibrahimaj - 1",
      "texto": "Ylldren Ibrahimaj: 1+ remate",
      "cuota": 1.67,
@@ -3234,19 +3197,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/567.png"
     },
     {
-     "sel": "1636451|To Win Either Half|Home",
-     "texto": "Mjallby AIF gana alguna de las dos partes",
-     "cuota": 1.73,
-     "p": 0.784,
-     "dato": "Mjallby AIF: VVDDV en sus últimos 5",
-     "nota": 0.9158344814459978,
-     "partido": "Mjallby AIF–Pafos",
-     "hora": "2026-12-10T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/2240.png",
-     "logo_v": "https://media.api-sports.io/football/teams/3403.png"
-    },
-    {
      "sel": "1636403|Total - Home|Over 1.5",
      "texto": "Egnatia Rrogozhinë marca 2 o más",
      "cuota": 1.73,
@@ -3271,10 +3221,36 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/168.png",
      "logo_v": "https://media.api-sports.io/football/teams/549.png"
+    },
+    {
+     "sel": "1636394|Total - Away|Over 0.5",
+     "texto": "Monaco marca",
+     "cuota": 1.57,
+     "p": 0.759,
+     "dato": "marca 1,7 por partido y el rival encaja 0,2",
+     "nota": 0.8400180992672125,
+     "partido": "Brighton–Monaco",
+     "hora": "2026-12-10T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/51.png",
+     "logo_v": "https://media.api-sports.io/football/teams/91.png"
+    },
+    {
+     "sel": "1636230|Home Corners Over/Under|Over 6.5",
+     "texto": "Benfica: más de 6,5 córners",
+     "cuota": 1.73,
+     "p": 0.754,
+     "dato": "Benfica saca 9,2 córners y el rival concede 8,0",
+     "nota": 0.8608134185727548,
+     "partido": "Benfica–OFI",
+     "hora": "2026-12-10T21:00",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/211.png",
+     "logo_v": "https://media.api-sports.io/football/teams/1124.png"
     }
    ],
-   "cuota": 680.19,
-   "prob": 0.046
+   "cuota": 762.79,
+   "prob": 0.044
   },
   {
    "clave": "todo-2026-12-12",
