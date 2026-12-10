@@ -17999,14 +17999,6 @@
  ],
  "ENZO TIPSTER🇦🇷": [
   {
-   "id": "-1002819019921/6983",
-   "fecha": "2026-12-01T04:54",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-01T05:03",
-   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__6983.jpg"
-  },
-  {
    "id": "-1002819019921/6986",
    "fecha": "2026-12-01T04:55",
    "texto": "",
@@ -19486,6 +19478,13 @@
    "foto": true,
    "visto": "2026-12-10T23:18",
    "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7192.jpg"
+  },
+  {
+   "id": "-1002819019921/7194",
+   "fecha": "2026-12-10T23:18",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-10T23:28"
   }
  ],
  "Rayan Stakes Daily": [
