@@ -7505,5 +7505,19 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-10-verde-auto-2026-12-10-pick-claude-lugano",
+    "fecha": "2026-12-10T19:13",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ El Lugano marca\n\n📈 Cuota @1,40",
+    "foto": "publicaciones/media/2026-12-10-verde-auto-2026-12-10-pick-claude-lugano.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-10-pick-claude-lugano",
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]

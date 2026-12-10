@@ -28620,7 +28620,7 @@
       1.73,
       1.73,
       1.83,
-      1.83
+      2.0
     ],
     "solo_en": [
       "threads"
@@ -28631,7 +28631,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-10T19:12"
   },
   {
     "id": "2026-12-11-ganadores-resto",
