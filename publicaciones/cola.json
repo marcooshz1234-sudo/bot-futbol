@@ -7551,5 +7551,24 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-10-pick-claude-union",
+    "fecha": "2026-12-10T20:10",
+    "texto": "Último de la noche europea 👀\n\n🇪🇺 Lyon – Union Saint-Gilloise · 21:00\n\n🍀 Union o empate @1,53\n🧠 Stake 3/10\n\n📊 El Union no ha perdido en sus últimos 10 partidos fuera de casa (8 victorias y 2 empates) y el Lyon sale sin tres de sus delanteros.\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "sel": [
+      "1636292|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.53
+    ],
+    "nota": "10/12 20:08 Marcos: «mételo» (revisado con alineaciones confirmadas: Lyon sin Openda, Šulc ni Gomes; Union invicto fuera)"
   }
 ]
