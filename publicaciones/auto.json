@@ -28551,13 +28551,13 @@
       "1636331|To Win Either Half|Away"
     ],
     "cuotas": [
-      2.6,
-      2.38,
+      2.88,
+      2.75,
       2.5,
       1.92,
       1.95,
-      1.83,
-      2.38,
+      2.0,
+      2.25,
       2.1
     ],
     "solo_en": [
@@ -28569,7 +28569,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-10T18:32"
   },
   {
     "id": "2026-12-10-combi-partido-1636237",
