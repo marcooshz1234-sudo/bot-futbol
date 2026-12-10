@@ -95,11 +95,22 @@
    "justa": 1.68,
    "ev": -0.005,
    "fuente": "Pinnacle",
-   "edad_h": 2.6
+   "edad_h": 0.0
+  },
+  {
+   "local": "Brann",
+   "visitante": "SC Braga",
+   "inicio": "2026-12-10T18:45",
+   "texto": "SC Braga marca 2 o más",
+   "cuota": 1.73,
+   "justa": 1.76,
+   "ev": -0.017,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-10T06:42",
+  "hora": "2026-12-10T07:05",
   "revisadas": 0,
   "mejor": null
  },
