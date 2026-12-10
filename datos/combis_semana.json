@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-10",
- "generado": "2026-12-10T16:51+01:00",
+ "generado": "2026-12-10T17:21+01:00",
  "rango": [
   "2026-12-10",
   "2026-12-13"
@@ -123,18 +123,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/499.png"
     },
     {
-     "sel": "1636409|Total - Away|Over 0.5",
-     "texto": "Panathinaikos marca",
-     "cuota": 1.44,
-     "p": 0.928,
-     "dato": "marca 2,6 por partido y el rival encaja 1,3",
-     "nota": 1.083795128811754,
-     "partido": "SC Freiburg–Panathinaikos",
-     "hora": "2026-12-10T18:45",
-     "logo_l": "https://media.api-sports.io/football/teams/160.png",
-     "logo_v": "https://media.api-sports.io/football/teams/617.png"
-    },
-    {
      "sel": "1636391|Home Corners Over/Under|Over 3.5",
      "texto": "Brann: más de 3,5 córners",
      "cuota": 1.62,
@@ -171,6 +159,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/3342.png"
     },
     {
+     "sel": "1636409|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.8,
+     "p": 0.788,
+     "dato": "más de 2,5 goles en el 82% y el 100% de sus partidos",
+     "nota": 0.936467180570078,
+     "partido": "SC Freiburg–Panathinaikos",
+     "hora": "2026-12-10T18:45",
+     "logo_l": "https://media.api-sports.io/football/teams/160.png",
+     "logo_v": "https://media.api-sports.io/football/teams/617.png"
+    },
+    {
      "sel": "1636403|To Win Either Half|Home",
      "texto": "Egnatia Rrogozhinë gana alguna de las dos partes",
      "cuota": 1.4,
@@ -195,8 +195,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/3403.png"
     }
    ],
-   "cuota": 21.03,
-   "media": 1.0258624602598179,
+   "cuota": 26.29,
+   "media": 1.004815610511007,
    "dia": "2026-12-10"
   },
   {
@@ -2242,19 +2242,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1636409|Total - Away|Over 0.5",
-     "texto": "Panathinaikos marca",
-     "cuota": 1.44,
-     "p": 0.928,
-     "dato": "marca 2,6 por partido y el rival encaja 1,3",
-     "nota": 1.083795128811754,
-     "partido": "SC Freiburg–Panathinaikos",
-     "hora": "2026-12-10T18:45",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/160.png",
-     "logo_v": "https://media.api-sports.io/football/teams/617.png"
-    },
-    {
      "sel": "1636467|Total - Home|Over 0.5",
      "texto": "Riga marca",
      "cuota": 1.53,
@@ -2431,26 +2418,28 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/80.png",
      "logo_v": "https://media.api-sports.io/football/teams/1393.png"
+    },
+    {
+     "sel": "1636209|Player Fouls Committed|Strahinja Pavlovic - 1",
+     "texto": "Strahinja Pavlovic: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-4-1-2-1-0)",
+     "nota": 0.84,
+     "equipo": "AC Milan",
+     "lado": "L",
+     "partido": "AC Milan–Sunderland",
+     "hora": "2026-12-10T21:00",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/489.png",
+     "logo_v": "https://media.api-sports.io/football/teams/746.png"
     }
    ],
-   "cuota": 487.26,
-   "prob": 0.121
+   "cuota": 473.73,
+   "prob": 0.104
   },
   {
    "patas": [
-    {
-     "sel": "1636409|Total - Away|Over 0.5",
-     "texto": "Panathinaikos marca",
-     "cuota": 1.44,
-     "p": 0.928,
-     "dato": "marca 2,6 por partido y el rival encaja 1,3",
-     "nota": 1.083795128811754,
-     "partido": "SC Freiburg–Panathinaikos",
-     "hora": "2026-12-10T18:45",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/160.png",
-     "logo_v": "https://media.api-sports.io/football/teams/617.png"
-    },
     {
      "sel": "1636467|Total - Home|Over 0.5",
      "texto": "Riga marca",
@@ -2575,10 +2564,25 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/35.png",
      "logo_v": "https://media.api-sports.io/football/teams/567.png"
+    },
+    {
+     "sel": "1636281|Away Player Shots|Kristoffer Zachariassen - 2",
+     "texto": "Kristoffer Zachariassen: 2+ remates",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 2,88 por 90' (2-4-4-0-2-5)",
+     "nota": 0.84,
+     "equipo": "Ferencvarosi TC",
+     "lado": "V",
+     "partido": "Lech Poznan–Ferencvarosi TC",
+     "hora": "2026-12-10T21:00",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/347.png",
+     "logo_v": "https://media.api-sports.io/football/teams/651.png"
     }
    ],
-   "cuota": 38.67,
-   "prob": 0.224,
+   "cuota": 37.59,
+   "prob": 0.193,
    "clave": "dia-2026-12-10-a",
    "titulo": "📅 La del jueves · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -2653,21 +2657,6 @@
      "solo_todo": true
     },
     {
-     "sel": "1636281|Away Player Shots|Kristoffer Zachariassen - 2",
-     "texto": "Kristoffer Zachariassen: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,88 por 90' (2-4-4-0-2-5)",
-     "nota": 0.84,
-     "equipo": "Ferencvarosi TC",
-     "lado": "V",
-     "partido": "Lech Poznan–Ferencvarosi TC",
-     "hora": "2026-12-10T21:00",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/347.png",
-     "logo_v": "https://media.api-sports.io/football/teams/651.png"
-    },
-    {
      "sel": "1636226|Total - Away|Over 0.5",
      "texto": "Beşiktaş marca",
      "cuota": 1.4,
@@ -2705,10 +2694,24 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/406.png",
      "logo_v": "https://media.api-sports.io/football/teams/415.png"
+    },
+    {
+     "sel": "1636470|Both Teams Score|Yes",
+     "texto": "Ambos marcan (St. Truiden–Ajax)",
+     "cuota": 1.44,
+     "p": 0.621,
+     "dato": "marcan los dos en el 33% y el 83% de sus partidos",
+     "nota": 0.621,
+     "partido": "St. Truiden–Ajax",
+     "hora": "2026-12-10T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/735.png",
+     "logo_v": "https://media.api-sports.io/football/teams/194.png",
+     "solo_todo": true
     }
    ],
-   "cuota": 33.45,
-   "prob": 0.062,
+   "cuota": 34.41,
+   "prob": 0.048,
    "clave": "dia-2026-12-10-b",
    "titulo": "📅 La del jueves · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -3011,6 +3014,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/321.png"
     },
     {
+     "sel": "1636209|Home Player Shots|Diego Moreira - 2",
+     "texto": "Diego Moreira: 2+ remates",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 3,50 por 90' (3-5-3-4-3-2)",
+     "nota": 1.0015999999999998,
+     "equipo": "AC Milan",
+     "lado": "L",
+     "partido": "AC Milan–Sunderland",
+     "hora": "2026-12-10T21:00",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/489.png",
+     "logo_v": "https://media.api-sports.io/football/teams/746.png"
+    },
+    {
      "sel": "1636237|Away Player Shots Total|Over 6.5",
      "texto": "Plzen: más de 6,5 remates",
      "cuota": 1.67,
@@ -3023,21 +3041,6 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/35.png",
      "logo_v": "https://media.api-sports.io/football/teams/567.png"
-    },
-    {
-     "sel": "1636209|Player Fouls Committed|Strahinja Pavlovic - 1",
-     "texto": "Strahinja Pavlovic: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-4-1-2-1-0)",
-     "nota": 0.84,
-     "equipo": "AC Milan",
-     "lado": "L",
-     "partido": "AC Milan–Sunderland",
-     "hora": "2026-12-10T21:00",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/489.png",
-     "logo_v": "https://media.api-sports.io/football/teams/746.png"
     },
     {
      "sel": "1636281|Away Player Shots|Kristoffer Zachariassen - 2",
@@ -3068,8 +3071,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/549.png"
     }
    ],
-   "cuota": 556.81,
-   "prob": 0.06
+   "cuota": 572.72,
+   "prob": 0.066
   },
   {
    "clave": "todo-2026-12-10-3",
@@ -3077,19 +3080,6 @@
    "expl": "Una pata de cada partido del jueves 10 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1636409|Total - Away|Over 0.5",
-     "texto": "Panathinaikos marca",
-     "cuota": 1.44,
-     "p": 0.928,
-     "dato": "marca 2,6 por partido y el rival encaja 1,3",
-     "nota": 1.083795128811754,
-     "partido": "SC Freiburg–Panathinaikos",
-     "hora": "2026-12-10T18:45",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/160.png",
-     "logo_v": "https://media.api-sports.io/football/teams/617.png"
-    },
     {
      "sel": "1636240|Away Player Shots|Jota Silva - 3",
      "texto": "Jota Silva: 3+ remates",
@@ -3175,6 +3165,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/3342.png"
     },
     {
+     "sel": "1636409|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.8,
+     "p": 0.788,
+     "dato": "más de 2,5 goles en el 82% y el 100% de sus partidos",
+     "nota": 0.936467180570078,
+     "partido": "SC Freiburg–Panathinaikos",
+     "hora": "2026-12-10T18:45",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/160.png",
+     "logo_v": "https://media.api-sports.io/football/teams/617.png"
+    },
+    {
      "sel": "1636407|Both Teams Score|Yes",
      "texto": "Ambos marcan",
      "cuota": 1.67,
@@ -3186,6 +3189,19 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/400.png",
      "logo_v": "https://media.api-sports.io/football/teams/606.png"
+    },
+    {
+     "sel": "1636391|Total - Home|Over 0.5",
+     "texto": "Brann marca",
+     "cuota": 1.4,
+     "p": 0.762,
+     "dato": "marca 1,8 por partido y el rival encaja 0,8",
+     "nota": 0.7748470039128226,
+     "partido": "Brann–SC Braga",
+     "hora": "2026-12-10T18:45",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/319.png",
+     "logo_v": "https://media.api-sports.io/football/teams/217.png"
     },
     {
      "sel": "1636284|Away Player Shots|Ylldren Ibrahimaj - 1",
@@ -3201,21 +3217,6 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/646.png",
      "logo_v": "https://media.api-sports.io/football/teams/321.png"
-    },
-    {
-     "sel": "1636209|Home Player Shots|Diego Moreira - 2",
-     "texto": "Diego Moreira: 2+ remates",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 3,50 por 90' (3-5-3-4-3-2)",
-     "nota": 1.0015999999999998,
-     "equipo": "AC Milan",
-     "lado": "L",
-     "partido": "AC Milan–Sunderland",
-     "hora": "2026-12-10T21:00",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/489.png",
-     "logo_v": "https://media.api-sports.io/football/teams/746.png"
     },
     {
      "sel": "1636237|Player Fouls Committed|Adam Smith - 1",
@@ -3272,8 +3273,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/549.png"
     }
    ],
-   "cuota": 559.7,
-   "prob": 0.063
+   "cuota": 680.19,
+   "prob": 0.046
   },
   {
    "clave": "todo-2026-12-12",
