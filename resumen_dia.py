@@ -313,12 +313,10 @@ def euros(v):
 def texto_corto(rp, dia, texto_largo=None):
     """El texto debajo de la foto: el «x de y», el dinero y, si hubo, «😤 Se nos escaparon» (del texto de siempre)."""
     v, n = sum(x[2] == 'verde' for x in rp), len(rp)
-    g = ganancia(rp)
     fecha = datetime.fromisoformat(dia)
     lin = [f"📊 RESUMEN DEL {DIAS[fecha.weekday()]} 🍀", '',
            (f"🔥 PLENO: {v} de {n} en verde" if v == n and n >= 3 else f"✅ {v} de {n} picks en verde")]
-    if g is not None and g > 0:
-        lin.append(f"💶 {APUESTA} € a cada pick → {euros(g)}")
+    # 10/12 (Marcos): nada de «10 € a cada pick → +X €» en el resumen del canal («queda feísimo»)
     if texto_largo and '😤' in texto_largo:
         bloque = texto_largo[texto_largo.index('😤'):].split('\n\n')[0]
         lin += ['', bloque]
@@ -338,15 +336,14 @@ def nota_del_dia(dia):
 
 
 def foto_resumen(rp, dia, destino):
-    """La foto: como la de los verdes (fotos.verde_lista), con las banderas de cada partido, «8/8» y el dinero."""
+    """La foto: como la de los verdes (fotos.verde_lista), con las banderas de cada partido y «8/8» (10/12: sin dinero)."""
     import fotos
     filas = filas_resumen(rp)
     if not filas:
         return None
     v, n = sum(x[2] == 'verde' for x in rp), len(rp)
-    g = ganancia(rp)
     fecha = datetime.fromisoformat(dia)
-    cajas = [("EN VERDE", f"{v}/{n}")] + ([(f"{APUESTA} € A CADA PICK", euros(g))] if g is not None and g > 0 else [])
+    cajas = [("EN VERDE", f"{v}/{n}")]   # 10/12 (Marcos): sin la caja del dinero
     lema = "¡PLENO! 🔥" if v == n and n >= 3 else "MAÑANA MÁS 🍀"
     html = fotos.verde_lista(filas[:10], f"RESUMEN DEL {DIAS[fecha.weekday()]}", None, None, alto=1350, cajas=cajas, lema=lema)
     from playwright.sync_api import sync_playwright

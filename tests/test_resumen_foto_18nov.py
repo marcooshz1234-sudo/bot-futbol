@@ -27,7 +27,7 @@ class ResumenFoto18Nov(unittest.TestCase):
         rp = [post(str(i), ["x"], 1.5) for i in range(3)]
         t = R.texto_corto(rp, "2026-11-17")
         self.assertIn("🔥 PLENO: 3 de 3 en verde", t)
-        self.assertIn("+15,00 €", t)
+        self.assertNotIn("€", t)   # 10/12: sin el dinero
         self.assertNotIn("sueltos", t)
 
     def test_fallos_pasan_al_texto(self):
