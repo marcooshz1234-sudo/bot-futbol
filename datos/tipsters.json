@@ -9848,5 +9848,25 @@
    "liga": "UEFA Europa League",
    "prob_cuota": 0.649
   }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/219",
+  "dia": "2026-12-10",
+  "local": "Marseille",
+  "visitante": "Celta Vigo",
+  "partido_id": 1636297,
+  "texto": "Marseille o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.9,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Europa League",
+   "cuota_bet365": 1.36,
+   "prob_cuota": 0.526
+  }
  }
 ]

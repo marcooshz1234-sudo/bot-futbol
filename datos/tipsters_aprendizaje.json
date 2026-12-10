@@ -37,7 +37,7 @@
    "prob_cuota": 12.249
   },
   "MERIDIANPICKS 🌐": {
-   "n": 23,
+   "n": 24,
    "verdes": 11,
    "rojos": 12,
    "nulos": 0,
@@ -274,7 +274,7 @@
    "prob_cuota": 10.509
   },
   "Double Chance Home/Draw": {
-   "n": 17,
+   "n": 18,
    "verdes": 14,
    "rojos": 3,
    "nulos": 0,
@@ -2108,11 +2108,18 @@
    "unidades": 0.83,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.546
+  },
+  "Marseille": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 223,
+   "n": 224,
    "verdes": 95,
    "rojos": 40,
    "nulos": 0,
@@ -2213,7 +2220,7 @@
    "prob_cuota": 33.702
   },
   "1,80-2,20": {
-   "n": 52,
+   "n": 53,
    "verdes": 24,
    "rojos": 13,
    "nulos": 0,
@@ -2303,7 +2310,7 @@
    "prob_cuota": 3.152
   },
   "UEFA Europa League": {
-   "n": 12,
+   "n": 13,
    "verdes": 3,
    "rojos": 3,
    "nulos": 0,
@@ -2393,7 +2400,7 @@
    "prob_cuota": 35.957
   },
   "local": {
-   "n": 89,
+   "n": 90,
    "verdes": 54,
    "rojos": 27,
    "nulos": 0,
@@ -2413,7 +2420,7 @@
  },
  "por_que": {
   "—": {
-   "n": 290,
+   "n": 291,
    "verdes": 86,
    "rojos": 53,
    "nulos": 0,
@@ -2487,7 +2494,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 354,
+   "n": 355,
    "verdes": 124,
    "rojos": 61,
    "nulos": 0,
