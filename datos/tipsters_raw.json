@@ -19706,14 +19706,6 @@
  ],
  "MERIDIANPICKS 🌐": [
   {
-   "id": "-1003548284566/17",
-   "fecha": "2026-11-15T22:48",
-   "texto": "✅✅✅",
-   "foto": true,
-   "visto": "2026-11-17T00:21",
-   "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__17.jpg"
-  },
-  {
    "id": "-1003548284566/18",
    "fecha": "2026-11-16T02:41",
    "texto": "✅✅✅",
@@ -21188,6 +21180,13 @@
    "foto": true,
    "visto": "2026-12-10T20:11",
    "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__221.jpg"
+  },
+  {
+   "id": "-1003548284566/222",
+   "fecha": "2026-12-10T20:15",
+   "texto": "Familia, le metemos suave a esto y vamos con todo más tarde con la NBA 🔥💪🏻",
+   "foto": false,
+   "visto": "2026-12-10T20:24"
   }
  ],
  "OC TIPSTER": [
@@ -22688,21 +22687,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/197030",
-   "fecha": "2026-12-06T23:52",
-   "texto": "¡OTRO STAKAZO NBA ACERTADO! 💰✅\n\n3 triples de Brooks para hacernos ganar otra vez. En NBA literalmente no tengo rival, acertamos todo 😁✅\n\n❗️VAMOS VAMOS VAMOS❗️",
-   "foto": false,
-   "visto": "2026-12-06T23:56"
-  },
-  {
-   "id": "-1001233274610/197032",
-   "fecha": "2026-12-07T00:17",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-07T00:19",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197032.jpg"
-  },
-  {
    "id": "-1001233274610/197031",
    "fecha": "2026-12-07T00:17",
    "texto": "",
@@ -24170,6 +24154,21 @@
    "texto": "☝️ Aquí tenéis lo que todos estábais esperando, vuelve la NBA 🤩\n\nRecordad que llevamos 80% ✅ de acierto en esta competición, otro nivel... 😁",
    "foto": false,
    "visto": "2026-12-10T20:11"
+  },
+  {
+   "id": "-1001233274610/197236",
+   "fecha": "2026-12-10T20:17",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-10T20:24",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197236.jpg"
+  },
+  {
+   "id": "-1001233274610/197237",
+   "fecha": "2026-12-10T20:20",
+   "texto": "☝️Os dejo esta ampliación a 2.35 🏀🇺🇸",
+   "foto": false,
+   "visto": "2026-12-10T20:24"
   }
  ],
  "Pick Maestro": [
