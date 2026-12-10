@@ -29856,13 +29856,13 @@
       "1570486|Total - Home|Over 1.5"
     ],
     "cuotas": [
-      1.67,
-      3.25,
+      1.73,
+      3.4,
       1.73,
       1.73,
       1.67,
       1.7,
-      3.4
+      3.25
     ],
     "solo_en": [
       "threads"
@@ -29873,7 +29873,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-11T00:10"
   },
   {
     "id": "2026-12-11-loca-th-0100-x50",
@@ -29888,12 +29889,12 @@
       "1570486|Anytime Goal Scorer|Fernando Nino"
     ],
     "cuotas": [
-      2.35,
+      2.3,
       1.73,
       1.73,
       1.5,
       1.67,
-      3.4
+      3.25
     ],
     "solo_en": [
       "threads"
@@ -29904,7 +29905,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-11T00:10"
   },
   {
     "id": "2026-12-11-loca-th-0200-x500",
