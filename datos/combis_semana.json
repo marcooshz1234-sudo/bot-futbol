@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-10",
- "generado": "2026-12-10T12:09+01:00",
+ "generado": "2026-12-10T12:39+01:00",
  "rango": [
   "2026-12-10",
   "2026-12-13"
@@ -2066,38 +2066,6 @@
     }
    ],
    "cuota": 2.26
-  },
-  {
-   "equipo": "Ferencvarosi TC",
-   "liga": "Europa League",
-   "partido": "Lech Poznan–Ferencvarosi TC",
-   "hora": "2026-12-10T21:00",
-   "logo": "https://media.api-sports.io/football/teams/651.png",
-   "patas": [
-    {
-     "sel": "1636281|Away Player Shots|Kristoffer Zachariassen - 2",
-     "texto": "Kristoffer Zachariassen: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,88 por 90' (2-4-4-0-2-5)",
-     "nota": 0.84,
-     "equipo": "Ferencvarosi TC",
-     "lado": "V",
-     "partido": "Lech Poznan–Ferencvarosi TC",
-     "hora": "2026-12-10T21:00"
-    },
-    {
-     "sel": "1636281|Double Chance|Draw/Away",
-     "texto": "Ferencvarosi TC o empate",
-     "cuota": 1.4,
-     "p": 0.724,
-     "dato": "Ferencvarosi TC: VVVEV en sus últimos 5",
-     "nota": 0.7112198821789044,
-     "partido": "Lech Poznan–Ferencvarosi TC",
-     "hora": "2026-12-10T21:00"
-    }
-   ],
-   "cuota": 1.96
   },
   {
    "equipo": "AC Milan",
