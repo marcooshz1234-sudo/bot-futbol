@@ -238,8 +238,12 @@
    "t": "⏰ No ha salido en threads ni instagram (23:30): 🔥 COMBI AUXERRE – TOULOUSE 🔥"
   },
   {
-   "clave": "repe-2026-12-11-1550236|Player Fouls Committed|Patrizio Masini - 2",
-   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2230-tiros, loca-th-noche-2300-x100)"
+   "clave": "repe-2026-12-11-1575253|To Win Either Half|Home",
+   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2300-x100, loca-th-0030-x100)"
+  },
+  {
+   "clave": "repe-2026-12-11-1552847|Both Teams Score|Yes",
+   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2300-x100, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-11-1552847|Anytime Goal Scorer|Casper Tengstedt",
@@ -250,16 +254,20 @@
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2300-x100, loca-th-1700-escudos)"
   },
   {
-   "clave": "repe-2026-12-11-1552847|Both Teams Score|Yes",
-   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2300-x100, loca-th-0030-x100)"
-  },
-  {
    "clave": "repe-2026-12-11-1570486|Total - Away|Over 1.5",
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2130-x500, loca-th-noche-2200-reto)"
   },
   {
-   "clave": "repe-2026-12-11-1575253|To Win Either Half|Home",
-   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2300-x100, loca-th-0030-x100)"
+   "clave": "repe-2026-12-11-1550236|Player Fouls Committed|Patrizio Masini - 2",
+   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2230-tiros, loca-th-noche-2300-x100)"
+  },
+  {
+   "clave": "repe-2026-12-11-1575253|Match Winner|Home",
+   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2200-reto, loca-th-0100-x50)"
+  },
+  {
+   "clave": "repe-2026-12-11-1550236|Match Winner|Away",
+   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2200-reto, loca-th-1630-escudos)"
   },
   {
    "clave": "repe-2026-12-11-1552847|Double Chance|Home/Draw",
@@ -270,24 +278,16 @@
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-0200-x500, loca-th-0400-x500)"
   },
   {
-   "clave": "repe-2026-12-11-1575253|Match Winner|Home",
-   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2200-reto, loca-th-0100-x50)"
-  },
-  {
    "clave": "repe-2026-12-11-1570486|Match Winner|Away",
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2300-x100, loca-th-1700-escudos)"
   },
   {
-   "clave": "repe-2026-12-11-1550236|Match Winner|Away",
-   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2200-reto, loca-th-1630-escudos)"
+   "clave": "repe-2026-12-11-1570486|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2200-reto, loca-th-1700-escudos)"
   },
   {
    "clave": "repe-2026-12-11-1552847|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2200-reto, loca-th-noche-2330-escudos)"
-  },
-  {
-   "clave": "repe-2026-12-11-1570486|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2200-reto, loca-th-1700-escudos)"
   },
   {
    "clave": "repe-2026-12-11-1570486|Away Corners Over/Under|Over 4.5",
@@ -302,6 +302,10 @@
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-escudos, loca-th-0100-x50, loca-th-0300-x50)"
   },
   {
+   "clave": "repe-2026-12-11-1550236|Total - Away|Over 1.5",
+   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0100-x50, loca-th-1630-escudos)"
+  },
+  {
    "clave": "repe-2026-12-11-1575253|To Score In Both Halves By Teams|Home",
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0300-x50, loca-th-0600-x100)"
   },
@@ -312,10 +316,6 @@
   {
    "clave": "repe-2026-12-11-1552847|Home Corners Over/Under|Over 3.5",
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0100-x50, loca-th-0300-x50)"
-  },
-  {
-   "clave": "repe-2026-12-11-1550236|Total - Away|Over 1.5",
-   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0100-x50, loca-th-1630-escudos)"
   },
   {
    "clave": "repe-2026-12-11-1550236|To Score In Both Halves By Teams|Away",
@@ -330,34 +330,6 @@
    "t": "📰 Auxerre–Toulouse: «Auxerre-Toulouse el viernes: el Auxerre llega con siete bajas» (Tu Futbolero) · tenemos 7 post(s) de este partido: ganadores-resto, loca-th-0030-x100, loca-th-0100-x50, loca-th-0200-x500, loca-th-0300-x50, loca-th-0400-x500, loca-th-0600-x100"
   },
   {
-   "clave": "prensa-1570486-a2e3b198",
-   "t": "📰 Elche–Sevilla: «Ejuke y Castrín: uno solo renovaría a la baja y el otro pediría más al Sevilla FC» (JaviSFC) · tenemos 9 post(s) de este partido: ganadores-resto, combi-tres, pick-seguro-2, loca-th-0030-x100, loca-th-0100-x50, loca-th-0200-x500, loca-th-0400-x500, loca-th-0600-x100, loca-th-1700-escudos"
-  },
-  {
-   "clave": "prensa-1570492-00c7ceaf",
-   "t": "📰 Villarreal–Rayo Vallecano: «El Villarreal pierde a Buchanan por lesión hasta el año que viene» (castellonaldia.elmundo.es) · tenemos 1 post(s) de este partido: ganadores-laliga"
-  },
-  {
-   "clave": "estrella-2026-12-12-ganadores-laliga-LamineYamal",
-   "t": "⭐ Malaga–Barcelona: «Barcelona no fichará en el mercado de invierno pese a las bajas de Pedri, Lamine Yamal y De Jong» (懂球帝). «🏆 SÁBADO | LALIGA - GANADORES ⚽» (09:00) va a favor de ese equipo: te propongo quitarlo"
-  },
-  {
-   "clave": "prensa-1557514-0c3b802d",
-   "t": "📰 Liverpool–Leeds: «Alineaciones de Liverpool 4-0 Man Utd: once titular, bajas y lesionados | Premier League» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-premier"
-  },
-  {
-   "clave": "prensa-1552851-73b6ccf9",
-   "t": "📰 Nice–Lens: «Lens recibe a Bodø/Glimt en la jornada 6 de la Champions League con bajas en ambos equipos» (懂球帝) · tenemos 1 post(s) de este partido: combi-500"
-  },
-  {
-   "clave": "prensa-1550229-1373dec7",
-   "t": "📰 Como–Bologna: «El Barça confía en Frenkie de Jong como central pese a su lesión» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-resto"
-  },
-  {
-   "clave": "prensa-1550229-984a3f98",
-   "t": "📰 Como–Bologna: «Antony, lesionado frente al Como» (MARCA) · tenemos 1 post(s) de este partido: ganadores-resto"
-  },
-  {
    "clave": "regla-formato-2026-12-12-picks-manana",
    "t": "📏 Regla (formato): «Combina máximo 2 o 3» solo con 5 picks o más (02/11) · «🔥⚽ COMBILOCAS — ¡5 PICKS PARA MAÑANA! 🍀» (23:00)"
   },
@@ -366,7 +338,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-11T00:06",
+ "revisado": "2026-12-11T00:16",
  "historial": [
   {
    "hora": "2026-12-11T00:06",

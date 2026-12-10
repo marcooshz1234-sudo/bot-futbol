@@ -1,9 +1,9 @@
 {
- "dia": "2026-12-10",
- "generado": "2026-12-10T23:39+01:00",
+ "dia": "2026-12-11",
+ "generado": "2026-12-11T00:12+01:00",
  "rango": [
-  "2026-12-10",
-  "2026-12-13"
+  "2026-12-11",
+  "2026-12-14"
  ],
  "combis": [
   {
@@ -612,6 +612,74 @@
    "cuota": 4.13
   },
   {
+   "equipo": "Espanyol",
+   "liga": "LaLiga",
+   "partido": "Espanyol–Celta Vigo",
+   "hora": "2026-12-14T21:00",
+   "logo": "https://media.api-sports.io/football/teams/540.png",
+   "patas": [
+    {
+     "sel": "1570487|Home Player Shots|Roberto Fernandez - 3",
+     "texto": "Roberto Fernandez: 3+ remates",
+     "cuota": 1.57,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 2,78 por 90' (3-0-3-3-4-3)",
+     "nota": 0.9140000000000001,
+     "equipo": "Espanyol",
+     "lado": "L",
+     "partido": "Espanyol–Celta Vigo",
+     "hora": "2026-12-14T21:00"
+    },
+    {
+     "sel": "1570487|Player Fouls Committed|Leandro Cabrera - 1",
+     "texto": "Leandro Cabrera: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,42 por 90' (3-1-2-1-0-2)",
+     "nota": 0.84,
+     "equipo": "Espanyol",
+     "lado": "L",
+     "partido": "Espanyol–Celta Vigo",
+     "hora": "2026-12-14T21:00"
+    }
+   ],
+   "cuota": 2.2
+  },
+  {
+   "equipo": "Celta Vigo",
+   "liga": "LaLiga",
+   "partido": "Espanyol–Celta Vigo",
+   "hora": "2026-12-14T21:00",
+   "logo": "https://media.api-sports.io/football/teams/538.png",
+   "patas": [
+    {
+     "sel": "1570487|Player Fouls Committed|Alvaro Nunez - 1",
+     "texto": "Alvaro Nunez: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,55 por 90' (1-1-1-1-1-4)",
+     "nota": 1.0015999999999998,
+     "equipo": "Celta Vigo",
+     "lado": "V",
+     "partido": "Espanyol–Celta Vigo",
+     "hora": "2026-12-14T21:00"
+    },
+    {
+     "sel": "1570487|Away Player Shots|Angel Arcos - 1",
+     "texto": "Angel Arcos: 1+ remate",
+     "cuota": 1.67,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,44 por 90' (2-1-1-3-0-1)",
+     "nota": 0.934,
+     "equipo": "Celta Vigo",
+     "lado": "V",
+     "partido": "Espanyol–Celta Vigo",
+     "hora": "2026-12-14T21:00"
+    }
+   ],
+   "cuota": 2.4
+  },
+  {
    "equipo": "Brentford",
    "liga": "Premier League",
    "partido": "Fulham–Brentford",
@@ -1098,6 +1166,84 @@
    "cuota": 3.49
   },
   {
+   "equipo": "Hull City",
+   "liga": "Premier League",
+   "partido": "Hull City–Tottenham",
+   "hora": "2026-12-14T21:00",
+   "logo": "https://media.api-sports.io/football/teams/64.png",
+   "patas": [
+    {
+     "sel": "1557512|Player Fouls Committed|Matt Crooks - 2",
+     "texto": "Matt Crooks: comete 2+ faltas",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 3,08 por 90' (2-3-2-3)",
+     "nota": 1.0015999999999998,
+     "equipo": "Hull City",
+     "lado": "L",
+     "partido": "Hull City–Tottenham",
+     "hora": "2026-12-14T21:00"
+    },
+    {
+     "sel": "1557512|Total - Home|Over 0.5",
+     "texto": "Hull City marca",
+     "cuota": 1.5,
+     "p": 0.792,
+     "dato": "marca 1,4 por partido y el rival encaja 1,1",
+     "nota": 0.8854307393220231,
+     "partido": "Hull City–Tottenham",
+     "hora": "2026-12-14T21:00"
+    },
+    {
+     "sel": "1557512|Player Fouls Committed|Mohamed Belloumi - 1",
+     "texto": "Mohamed Belloumi: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,48 por 90' (2-1-0-1-3-1)",
+     "nota": 0.84,
+     "equipo": "Hull City",
+     "lado": "L",
+     "partido": "Hull City–Tottenham",
+     "hora": "2026-12-14T21:00"
+    }
+   ],
+   "cuota": 3.02
+  },
+  {
+   "equipo": "Tottenham",
+   "liga": "Premier League",
+   "partido": "Hull City–Tottenham",
+   "hora": "2026-12-14T21:00",
+   "logo": "https://media.api-sports.io/football/teams/47.png",
+   "patas": [
+    {
+     "sel": "1557512|Player Fouls Committed|Jan Paul van Hecke - 1",
+     "texto": "Jan Paul van Hecke: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,33 por 90' (1-2-1-2-0-2)",
+     "nota": 0.9060000000000001,
+     "equipo": "Tottenham",
+     "lado": "V",
+     "partido": "Hull City–Tottenham",
+     "hora": "2026-12-14T21:00"
+    },
+    {
+     "sel": "1557512|Player Fouls Committed|Pedro Porro - 1",
+     "texto": "Pedro Porro: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 2,43 por 90' (0-3-2-4-1-3)",
+     "nota": 0.84,
+     "equipo": "Tottenham",
+     "lado": "V",
+     "partido": "Hull City–Tottenham",
+     "hora": "2026-12-14T21:00"
+    }
+   ],
+   "cuota": 2.14
+  },
+  {
    "equipo": "Udinese",
    "liga": "Serie A",
    "partido": "Udinese–Frosinone",
@@ -1269,6 +1415,78 @@
     }
    ],
    "cuota": 4.19
+  },
+  {
+   "equipo": "Juventus",
+   "liga": "Serie A",
+   "partido": "Juventus–Monza",
+   "hora": "2026-12-14T20:45",
+   "logo": "https://media.api-sports.io/football/teams/496.png",
+   "patas": [
+    {
+     "sel": "1550231|Match Winner|Home",
+     "texto": "Gana Juventus",
+     "cuota": 1.4,
+     "p": 0.86,
+     "dato": "Juventus: VVVVV en sus últimos 5",
+     "nota": 0.942561734638155,
+     "partido": "Juventus–Monza",
+     "hora": "2026-12-14T20:45"
+    },
+    {
+     "sel": "1550231|Total - Home|Over 1.5",
+     "texto": "Juventus marca 2 o más",
+     "cuota": 1.5,
+     "p": 0.718,
+     "dato": "marca 2,5 por partido y el rival encaja 2,5",
+     "nota": 0.7561402829969177,
+     "partido": "Juventus–Monza",
+     "hora": "2026-12-14T20:45"
+    }
+   ],
+   "cuota": 2.1
+  },
+  {
+   "equipo": "Monza",
+   "liga": "Serie A",
+   "partido": "Juventus–Monza",
+   "hora": "2026-12-14T20:45",
+   "logo": "https://media.api-sports.io/football/teams/1579.png",
+   "patas": [
+    {
+     "sel": "1550231|Away Player Shots|Gustavo Varela - 2",
+     "texto": "Gustavo Varela: 2+ remates",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 4,33 por 90' (6-1-5-4-4-5)",
+     "nota": 0.84,
+     "equipo": "Monza",
+     "lado": "V",
+     "partido": "Juventus–Monza",
+     "hora": "2026-12-14T20:45"
+    },
+    {
+     "sel": "1550231|Total - Away|Over 0.5",
+     "texto": "Monza marca",
+     "cuota": 1.73,
+     "p": 0.742,
+     "dato": "marca 1,1 por partido y el rival encaja 0,7",
+     "nota": 0.8373344517125689,
+     "partido": "Juventus–Monza",
+     "hora": "2026-12-14T20:45"
+    },
+    {
+     "sel": "1550231|Away Corners Over/Under|Over 2.5",
+     "texto": "Monza: más de 2,5 córners",
+     "cuota": 1.62,
+     "p": 0.739,
+     "dato": "Monza saca 4,5 córners y el rival concede 3,2",
+     "nota": 0.8137417351868558,
+     "partido": "Juventus–Monza",
+     "hora": "2026-12-14T20:45"
+    }
+   ],
+   "cuota": 3.92
   },
   {
    "equipo": "FC Augsburg",
