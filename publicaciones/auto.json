@@ -28089,8 +28089,8 @@
       "1636323|Away Player Shots|Luka Stojkovic - 2"
     ],
     "cuotas": [
-      2.62,
-      1.53
+      2.25,
+      1.4
     ],
     "solo_en": [
       "threads"
@@ -28101,7 +28101,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-10T14:33"
   },
   {
     "id": "2026-12-10-loca-th-1620-escudos",
