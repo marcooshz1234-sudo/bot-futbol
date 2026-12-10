@@ -7543,6 +7543,13 @@
       "telegram"
     ],
     "enviado": "2026-12-10T19:41",
-    "mensaje_id": 821
+    "mensaje_id": 821,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
