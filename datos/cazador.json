@@ -85,32 +85,9 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [
-  {
-   "local": "Heart Of Midlothian",
-   "visitante": "Borac Banja Luka",
-   "inicio": "2026-12-10T21:00",
-   "texto": "Gana el Heart Of Midlothian",
-   "cuota": 1.55,
-   "justa": 1.53,
-   "ev": 0.013,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Levski Sofia",
-   "visitante": "Lillestrom",
-   "inicio": "2026-12-10T21:00",
-   "texto": "Ambos marcan en Levski Sofia–Lillestrom",
-   "cuota": 1.95,
-   "justa": 1.97,
-   "ev": -0.009,
-   "fuente": "las otras casas",
-   "edad_h": 0.0
-  }
- ],
+ "top": [],
  "ultima": {
-  "hora": "2026-12-10T20:34",
+  "hora": "2026-12-10T20:55",
   "revisadas": 0,
   "mejor": null
  },
