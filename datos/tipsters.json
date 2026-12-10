@@ -9868,5 +9868,24 @@
    "cuota_bet365": 1.36,
    "prob_cuota": 0.526
   }
+ },
+ {
+  "tipster": "TipsAnalistas",
+  "fuente": "Tipsanalistas/37228",
+  "dia": "2026-12-10",
+  "hora": "21:00",
+  "local": "AC Milan",
+  "visitante": "Sunderland",
+  "texto": "Gana el Milan",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.85,
+  "stake": null,
+  "argumento": [
+   "El Milan encadena cinco victorias y pelea arriba en la Serie A",
+   "Al Sunderland le faltan varias piezas importantes como Xhaka, Le Fée, Ballard y Mundle",
+   "El Milan necesita los tres puntos para acercarse a los puestos de cabeza en Europa League"
+  ],
+  "argumento_propio": true
  }
 ]

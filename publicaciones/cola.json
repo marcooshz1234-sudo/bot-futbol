@@ -7490,5 +7490,20 @@
     "cuota_calculada": true,
     "cuotas_revisadas": "2026-12-10T16:43",
     "alineacion_ok": true
+  },
+  {
+    "id": "2026-12-10-pick-tip-3",
+    "fecha": "2026-12-10T18:41",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n🍀 Gana el Milan @1,85\n\n⚽ AC Milan – Sunderland · hoy 21:00\n\n👨‍💻 El Milan encadena cinco victorias y pelea arriba en la Serie A\n👨‍💻 Al Sunderland le faltan varias piezas importantes como Xhaka, Le Fée, Ballard y Mundle\n👨‍💻 El Milan necesita los tres puntos para acercarse a los puestos de cabeza en Europa League",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   }
 ]
