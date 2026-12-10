@@ -7270,5 +7270,31 @@
       1.4
     ],
     "nota": "10/12 12:06 Marcos: «súbelos» (revisados con nivel de liga y datos europeos)"
+  },
+  {
+    "id": "2026-12-10-combi-larga-b",
+    "fecha": "2026-12-10T12:31",
+    "texto": "💣 SEGUNDA COMBI LARGA DEL DÍA · 12 PARTIDOS 💣\n\n➡️ 🇫🇷 Marseille — X1\n➡️ 🇳🇱 AZ Alkmaar — Win\n➡️ 🇧🇪 Anderlecht — Over 2.5\n➡️ 🇨🇾 Omonia Nicosia — BTTS\n➡️ 🇸🇮 Celje — Ambos tarjeta\n➡️ 🇵🇹 SC Braga — X2\n➡️ 🇪🇸 Getafe — Over 1.5\n➡️ 🇹🇷 Trabzonspor — Win\n➡️ 🇬🇪 Iberia 1999 — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bournemouth — Over 2.5\n➡️ 🇩🇪 Bayer Leverkusen — Win\n➡️ 🇮🇹 AC Milan — X1\n\n📈 Cuota @53,08 aprox.\n💶 10€ → 531€\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "texto_threads": "💣 SEGUNDA COMBI LARGA DEL DÍA · 12 PARTIDOS 💣\n\n➡️ 🇫🇷 Marseille — X1\n➡️ 🇳🇱 AZ Alkmaar — Win\n➡️ 🇧🇪 Anderlecht — Over 2.5\n➡️ 🇨🇾 Omonia Nicosia — BTTS\n➡️ 🇸🇮 Celje — Ambos tarjeta\n➡️ 🇵🇹 SC Braga — X2\n➡️ 🇪🇸 Getafe — Over 1.5\n➡️ 🇹🇷 Trabzonspor — Win\n➡️ 🇬🇪 Iberia 1999 — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bournemouth — Over 2.5\n➡️ 🇩🇪 Bayer Leverkusen — Win\n➡️ 🇮🇹 AC Milan — X1\n\n📈 Cuota @53,08 aprox.\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "solo_en": [
+      "threads",
+      "instagram"
+    ],
+    "sel": [],
+    "cuotas": [],
+    "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
+    "nota": "patas: 1636297|Double Chance|Home/Draw · 1636221|Match Winner|Home · 1636214|Goals Over/Under|Over 2.5 · 1636313|Both Teams Score|Yes · 1636240|Ambos tarjeta|Sí · 1636391|Double Chance|Draw/Away · 1636417|Goals Over/Under|Over 1.5 · 1636477|Match Winner|Home · 1636425|Both Teams Score|Yes · 1636237|Goals Over/Under|Over 2.5 · 1636226|Match Winner|Home · 1636209|Double Chance|Home/Draw",
+    "redes": {
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    },
+    "errores_redes": {
+      "threads": "400: An unknown error occurred",
+      "instagram": "contenedor ERROR: ERROR"
+    }
   }
 ]
