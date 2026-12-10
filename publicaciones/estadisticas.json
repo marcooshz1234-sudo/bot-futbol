@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 16:39",
+ "actualizado": "2026-12-10 16:49",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -58,9 +58,9 @@
  "total_hoy": 8,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "16:40",
+  "hora": "17:00",
   "dia": "2026-12-10",
-  "titulo": "Combi red bull salzburg – sparta praha"
+  "titulo": "Combi lech poznan – ferencvarosi tc"
  },
  "ayer": {
   "aciertos": 3,
@@ -366,6 +366,11 @@
   }
  },
  "tipos_instagram": {
+  "Otros (reel)": {
+   "posts": 39,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Combi loca (reel)": {
    "posts": 6,
    "likes_media": 0.0,
@@ -373,11 +378,6 @@
   },
   "Cuota 3 (reel)": {
    "posts": 4,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Otros (reel)": {
-   "posts": 39,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
