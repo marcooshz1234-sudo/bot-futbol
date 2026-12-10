@@ -5089,12 +5089,12 @@
     "dia": "2026-12-10",
     "total": 38,
     "cuentas": {
-      "verde": 4,
-      "rojo": 22,
+      "verde": 5,
+      "rojo": 28,
       "pendiente": 5,
-      "sin_datos": 7,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 12
+      "sin_resolver": 5
     },
     "combis": [
       {
@@ -5184,7 +5184,7 @@
       {
         "id": "2026-12-10-pick-claude-ferencvaros",
         "titulo": "Ferencváros o empate",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 1.4
       },
       {
@@ -5238,7 +5238,7 @@
       {
         "id": "2026-12-10-loca-th-1640-escudos",
         "titulo": "🔥 COMBI RED BULL SALZBURG – SPARTA PRAHA 🔥",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 2.52
       },
       {
@@ -5262,7 +5262,7 @@
       {
         "id": "2026-12-10-loca-th-1740-escudos",
         "titulo": "🚨 COMBI RED BULL SALZBURG – SPARTA PRAHA 🚨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 2.52
       },
       {
@@ -5274,25 +5274,25 @@
       {
         "id": "2026-12-10-loca-th-1900-x100",
         "titulo": "🤑💸 LA CENTENARIA x106 🤑💸",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-10-loca-th-1920-x50",
         "titulo": "🤑 LA DE x50,18 🤑",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 50.18
       },
       {
         "id": "2026-12-10-loca-th-2000-x500",
         "titulo": "🧨 LA LOCURA DE x315 🧨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-10-pick-claude-union",
         "titulo": "Último de la noche europea 👀",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": 1.53
       },
       {
@@ -5327,10 +5327,10 @@
       }
     ],
     "picks": {
-      "verde": 40,
-      "rojo": 25,
+      "verde": 49,
+      "rojo": 42,
       "total": 112
     },
-    "texto": "📊 BALANCE DEL JUEVES: 4 DE 26 EN VERDE 📊\n\n❌ 🧨 LA CENTENARIA x22,79 🧨 · 22,79\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 36,00\n✅ ⚽ AMBOS MARCAN HOY ⚽\n✅ 🥊 EL DUELO DE TIROS 🥊 · 4,09\n❌ 🧨 COMBI x37,91 🧨 · 37,91\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 15,43\n❌ 🧨 COMBI x176 🧨\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 52,97\n❌ 🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽\n❌ 🧨 COMBI POR 39,21 🧨 · 39,21\n❌ 💰🚀 COMBI POR 24,46 💰🚀 · 24,46\n❌ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 40,53\n❌ 🤑 LA DE x39,58 🤑 · 39,58\n❔ Ferencváros o empate · 1,40 · faltan datos\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 21,99\n✅ El Lugano marca · 1,40\n❌ Vamos con la combi del jueves familia 🔥\n❌ 🧨 LA CENTENARIA x90,76 🧨 · 90,76\n❌ 💥 COMBI AZ ALKMAAR – STURM GRAZ 💥 · 3,67\n❌ ⚡ COMBI AZ ALKMAAR – STURM GRAZ ⚡ · 3,65\n❌ 🏆⚽ COPAS EUROPEAS · 12 PICKS PARA HOY 🍀 (2/3)\n❌ 🎰 LA DE x51,44 🎰 · 51,44\n❔ 🔥 COMBI RED BULL SALZBURG – SPARTA PRAHA 🔥 · 2,52 · faltan datos\n✅ Uno más para la noche europea 👀 · 1,44\n❌ 🤑 LA LOCURA DE x192 🤑\n❌ 🏆⚽ COPAS EUROPEAS · 10 PICKS PARA HOY 🍀 (3/3)\n❔ 🚨 COMBI RED BULL SALZBURG – SPARTA PRAHA 🚨 · 2,52 · faltan datos\n❌ Combi de 3 picks\n❔ 🤑💸 LA CENTENARIA x106 🤑💸 · faltan datos\n❔ 🤑 LA DE x50,18 🤑 · 50,18 · faltan datos\n❔ 🧨 LA LOCURA DE x315 🧨 · faltan datos\n❔ Último de la noche europea 👀 · 1,53 · faltan datos\n⏳ 🤑💸 LA DE x62,62 🤑💸 · 62,62 · pendiente\n⏳ 🎰 COMBI x305 🎰 · pendiente\n⏳ 💶 RETO: DE 1€ A 505€ 💶 · pendiente\n⏳ 🎯 COMBI DE TIROS · UDINESE vs FROSINONE 🎯 · 3,18 · pendiente\n⏳ 🤑💸 LA CENTENARIA x57,32 🤑💸 · 57,32 · pendiente\n\n✅ 4 acertadas · ❌ 22 falladas · ⏳ 12 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 5 DE 33 EN VERDE 📊\n\n❌ 🧨 LA CENTENARIA x22,79 🧨 · 22,79\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 36,00\n✅ ⚽ AMBOS MARCAN HOY ⚽\n✅ 🥊 EL DUELO DE TIROS 🥊 · 4,09\n❌ 🧨 COMBI x37,91 🧨 · 37,91\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 15,43\n❌ 🧨 COMBI x176 🧨\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 52,97\n❌ 🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽\n❌ 🧨 COMBI POR 39,21 🧨 · 39,21\n❌ 💰🚀 COMBI POR 24,46 💰🚀 · 24,46\n❌ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 40,53\n❌ 🤑 LA DE x39,58 🤑 · 39,58\n❌ Ferencváros o empate · 1,40\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 21,99\n✅ El Lugano marca · 1,40\n❌ Vamos con la combi del jueves familia 🔥\n❌ 🧨 LA CENTENARIA x90,76 🧨 · 90,76\n❌ 💥 COMBI AZ ALKMAAR – STURM GRAZ 💥 · 3,67\n❌ ⚡ COMBI AZ ALKMAAR – STURM GRAZ ⚡ · 3,65\n❌ 🏆⚽ COPAS EUROPEAS · 12 PICKS PARA HOY 🍀 (2/3)\n❌ 🎰 LA DE x51,44 🎰 · 51,44\n❌ 🔥 COMBI RED BULL SALZBURG – SPARTA PRAHA 🔥 · 2,52\n✅ Uno más para la noche europea 👀 · 1,44\n❌ 🤑 LA LOCURA DE x192 🤑\n❌ 🏆⚽ COPAS EUROPEAS · 10 PICKS PARA HOY 🍀 (3/3)\n❌ 🚨 COMBI RED BULL SALZBURG – SPARTA PRAHA 🚨 · 2,52\n❌ Combi de 3 picks\n❌ 🤑💸 LA CENTENARIA x106 🤑💸\n❌ 🤑 LA DE x50,18 🤑 · 50,18\n❌ 🧨 LA LOCURA DE x315 🧨\n✅ Último de la noche europea 👀 · 1,53\n⏳ 🤑💸 LA DE x62,62 🤑💸 · 62,62 · pendiente\n⏳ 🎰 COMBI x305 🎰 · pendiente\n⏳ 💶 RETO: DE 1€ A 505€ 💶 · pendiente\n⏳ 🎯 COMBI DE TIROS · UDINESE vs FROSINONE 🎯 · 3,18 · pendiente\n⏳ 🤑💸 LA CENTENARIA x57,32 🤑💸 · 57,32 · pendiente\n\n✅ 5 acertadas · ❌ 28 falladas · ⏳ 5 sin resolver"
   }
 }

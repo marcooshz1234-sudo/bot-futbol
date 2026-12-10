@@ -7700,5 +7700,19 @@
       "threads": "18037270190910259",
       "threads_enlace": "17908284138671996"
     }
+  },
+  {
+    "id": "2026-12-10-verde-auto-2026-12-10-pick-claude-union",
+    "fecha": "2026-12-10T23:10",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Union o empate\n\n📈 Cuota @1,53\n\nA cobrar señores 🤑",
+    "foto": "publicaciones/media/2026-12-10-verde-auto-2026-12-10-pick-claude-union.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-10-pick-claude-union",
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
