@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 10:27",
+ "actualizado": "2026-12-10 10:38",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 571,
-   "hoy": 2,
+   "seguidores": 570,
+   "hoy": 1,
    "serie": [
     573,
     570,
@@ -50,17 +50,17 @@
     571,
     572,
     569,
-    571
+    570
    ]
   }
  },
- "total": 5101,
- "total_hoy": 3,
+ "total": 5100,
+ "total_hoy": 2,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "10:30",
+  "hora": "11:20",
   "dia": "2026-12-10",
-  "titulo": "Jueves | europa league - ganadores"
+  "titulo": "Gana y ambos marcan"
  },
  "ayer": {
   "aciertos": 3,
@@ -362,17 +362,17 @@
    "instagram": 60,
    "threads": 4469,
    "facebook": 1,
-   "telegram": 571
+   "telegram": 570
   }
  },
  "tipos_instagram": {
   "Otros (reel)": {
-   "posts": 40,
-   "likes_media": 0.1,
+   "posts": 41,
+   "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Combi loca (reel)": {
-   "posts": 6,
+   "posts": 5,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },

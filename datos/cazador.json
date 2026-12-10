@@ -90,16 +90,49 @@
    "local": "Brann",
    "visitante": "SC Braga",
    "inicio": "2026-12-10T18:45",
+   "texto": "SC Braga marca 2 o más",
+   "cuota": 1.73,
+   "justa": 1.73,
+   "ev": -0.001,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Bayer Leverkusen",
+   "visitante": "Beşiktaş",
+   "inicio": "2026-12-10T21:00",
+   "texto": "Bayer Leverkusen marca 3 o más",
+   "cuota": 2.1,
+   "justa": 2.11,
+   "ev": -0.005,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Brann",
+   "visitante": "SC Braga",
+   "inicio": "2026-12-10T18:45",
    "texto": "Ambos marcan en Brann–SC Braga",
    "cuota": 1.67,
    "justa": 1.68,
    "ev": -0.005,
    "fuente": "Pinnacle",
-   "edad_h": 6.2
+   "edad_h": 0.0
+  },
+  {
+   "local": "FC Thun",
+   "visitante": "Gent",
+   "inicio": "2026-12-10T21:00",
+   "texto": "Ambos marcan en FC Thun–Gent",
+   "cuota": 1.62,
+   "justa": 1.65,
+   "ev": -0.016,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-10T10:17",
+  "hora": "2026-12-10T10:38",
   "revisadas": 0,
   "mejor": null
  },
