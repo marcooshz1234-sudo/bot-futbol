@@ -85,9 +85,21 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [],
+ "top": [
+  {
+   "local": "Brann",
+   "visitante": "SC Braga",
+   "inicio": "2026-12-10T18:45",
+   "texto": "Ambos marcan en Brann–SC Braga",
+   "cuota": 1.67,
+   "justa": 1.68,
+   "ev": -0.005,
+   "fuente": "Pinnacle",
+   "edad_h": 0.4
+  }
+ ],
  "ultima": {
-  "hora": "2026-12-10T04:08",
+  "hora": "2026-12-10T04:28",
   "revisadas": 0,
   "mejor": null
  },

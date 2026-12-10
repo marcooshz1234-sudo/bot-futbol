@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 04:18",
+ "actualizado": "2026-12-10 04:28",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -62,7 +62,10 @@
   "dia": "2026-12-10",
   "titulo": "La de los tapados"
  },
- "ayer": null,
+ "ayer": {
+  "aciertos": 3,
+  "total": 4
+ },
  "escalera": {
   "dia": 2,
   "de": 7,
