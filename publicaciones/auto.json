@@ -27413,7 +27413,7 @@
       1.62,
       1.73,
       1.62,
-      1.8,
+      1.83,
       1.73
     ],
     "solo_en": [
@@ -27425,7 +27425,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-10T08:34"
   },
   {
     "id": "2026-12-10-pick-seguro",
