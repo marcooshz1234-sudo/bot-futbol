@@ -7222,5 +7222,43 @@
       "threads": "17930193633202262",
       "instagram": "17908856844602880"
     }
+  },
+  {
+    "id": "2026-12-10-pick-claude-ferencvaros",
+    "fecha": "2026-12-10T12:20",
+    "texto": "Empezamos el día con este pick de Europa League 🔥\n\n🇪🇺 Lech Poznan – Ferencváros · 21:00\n\n🍀 Ferencváros o empate @1,40\n🧠 Stake 4/10\n\n📊 El Ferencváros lleva 10 partidos seguidos fuera sin perder, también en Europa: ganó en Milán y en Celtic.\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "sel": [
+      "1636281|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "nota": "10/12 12:06 Marcos: «súbelos» (revisados con nivel de liga y datos europeos)"
+  },
+  {
+    "id": "2026-12-10-pick-claude-lugano",
+    "fecha": "2026-12-10T13:30",
+    "texto": "Otro pick europeo que nos gusta mucho 👀\n\n🇪🇺 Copenhague – Lugano · 18:45\n\n🍀 El Lugano marca @1,40\n🧠 Stake 4/10\n\n📊 El Lugano ha marcado en 9 de sus últimos 10 partidos europeos y en 8 de sus últimos 10 en total.\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "sel": [
+      "1636407|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "nota": "10/12 12:06 Marcos: «súbelos» (revisados con nivel de liga y datos europeos)"
   }
 ]
