@@ -28524,7 +28524,7 @@
       1.67,
       1.57,
       1.7,
-      2.5,
+      2.38,
       1.73,
       1.91
     ],
@@ -28537,7 +28537,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-10T22:24"
   },
   {
     "id": "2026-12-11-loca-th-noche-2330-escudos",
@@ -28551,7 +28552,7 @@
     ],
     "cuotas": [
       1.44,
-      1.44,
+      1.5,
       1.44,
       2.0
     ],
@@ -28572,7 +28573,8 @@
       "liga": "Ligue 1"
     },
     "cuota_total": 5.82,
-    "cuota_calculada": true
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-10T22:24"
   },
   {
     "id": "2026-12-11-ganadores-resto",
