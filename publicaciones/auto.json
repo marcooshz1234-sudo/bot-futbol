@@ -28558,8 +28558,8 @@
       1.92,
       1.95,
       2.0,
-      2.25,
-      2.1
+      2.2,
+      2.0
     ],
     "solo_en": [
       "threads"
@@ -28571,7 +28571,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-10T19:29"
+    "cuotas_revisadas": "2026-12-10T19:56"
   },
   {
     "id": "2026-12-10-combi-partido-1636237",
