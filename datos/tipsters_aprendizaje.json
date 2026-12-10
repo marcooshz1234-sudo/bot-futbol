@@ -97,6 +97,15 @@
    "resueltos_con_cuota": 5,
    "prob_cuota": 3.203
   },
+  "STAKE REAL | JB APUESTAS": {
+   "n": 12,
+   "verdes": 4,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 3.38,
+   "resueltos_con_cuota": 4,
+   "prob_cuota": 2.178
+  },
   "CRIMINALPICKS🕵🏻‍♂️": {
    "n": 12,
    "verdes": 6,
@@ -105,15 +114,6 @@
    "unidades": 2.7,
    "resueltos_con_cuota": 10,
    "prob_cuota": 4.813
-  },
-  "STAKE REAL | JB APUESTAS": {
-   "n": 11,
-   "verdes": 4,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 3.38,
-   "resueltos_con_cuota": 4,
-   "prob_cuota": 2.178
   },
   "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️": {
    "n": 11,
@@ -247,7 +247,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 57,
+   "n": 58,
    "verdes": 35,
    "rojos": 16,
    "nulos": 0,
@@ -1670,6 +1670,13 @@
    "resueltos_con_cuota": 2,
    "prob_cuota": 0.735
   },
+  "Real Sociedad": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
   "Celta Vigo": {
    "n": 1,
    "verdes": 1,
@@ -2117,18 +2124,11 @@
    "unidades": 0.9,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.526
-  },
-  "Real Sociedad": {
-   "n": 1,
-   "verdes": 0,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 225,
+   "n": 226,
    "verdes": 96,
    "rojos": 40,
    "nulos": 0,
@@ -2229,7 +2229,7 @@
    "prob_cuota": 33.702
   },
   "1,80-2,20": {
-   "n": 54,
+   "n": 55,
    "verdes": 25,
    "rojos": 13,
    "nulos": 0,
@@ -2319,7 +2319,7 @@
    "prob_cuota": 3.152
   },
   "UEFA Europa League": {
-   "n": 15,
+   "n": 16,
    "verdes": 5,
    "rojos": 3,
    "nulos": 0,
@@ -2409,7 +2409,7 @@
    "prob_cuota": 36.624
   },
   "local": {
-   "n": 92,
+   "n": 93,
    "verdes": 55,
    "rojos": 27,
    "nulos": 0,
@@ -2429,7 +2429,7 @@
  },
  "por_que": {
   "—": {
-   "n": 293,
+   "n": 294,
    "verdes": 88,
    "rojos": 53,
    "nulos": 0,
@@ -2503,7 +2503,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 357,
+   "n": 358,
    "verdes": 126,
    "rojos": 61,
    "nulos": 0,

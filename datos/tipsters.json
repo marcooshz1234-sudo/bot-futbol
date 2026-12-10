@@ -9923,5 +9923,25 @@
    "cuota_bet365": 1.14,
    "prob_cuota": 0.602
   }
+ },
+ {
+  "tipster": "STAKE REAL | JB APUESTAS",
+  "fuente": "-1001938149766/13491",
+  "dia": "2026-12-10",
+  "local": "Real Sociedad",
+  "visitante": "Torreense",
+  "partido_id": 1636322,
+  "texto": "Gana el Real Sociedad",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.83,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Europa League",
+   "cuota_bet365": 1.14,
+   "prob_cuota": 0.546
+  }
  }
 ]
