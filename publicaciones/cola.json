@@ -7746,5 +7746,19 @@
       "facebook": null,
       "threads": "18292531396295796"
     }
+  },
+  {
+    "id": "2026-12-10-casi-auto-2026-12-10-loca-th-noche-2100-x100",
+    "fecha": "2026-12-10T23:24",
+    "texto": "😱 SE NOS ESCAPÓ POR UNA 😱\n\n💎 Combi x36,12 · 6 de 7 ✅\n❌ Solo falló: Evanilson marca\n\n🔥 La próxima entra. ¿Os subís? 👇",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "casi",
+    "casi_de": "2026-12-10-loca-th-noche-2100-x100",
+    "requiere_ok": true,
+    "solo_en": [
+      "threads"
+    ]
   }
 ]
