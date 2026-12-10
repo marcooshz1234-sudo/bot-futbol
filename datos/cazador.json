@@ -87,17 +87,6 @@
  },
  "top": [
   {
-   "local": "Rennes",
-   "visitante": "Dinamo Zagreb",
-   "inicio": "2026-12-10T18:45",
-   "texto": "Rennes marca 2 o más",
-   "cuota": 1.67,
-   "justa": 1.64,
-   "ev": 0.017,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
-  },
-  {
    "local": "Brann",
    "visitante": "SC Braga",
    "inicio": "2026-12-10T18:45",
@@ -105,28 +94,6 @@
    "cuota": 1.67,
    "justa": 1.65,
    "ev": 0.014,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Rennes",
-   "visitante": "Dinamo Zagreb",
-   "inicio": "2026-12-10T18:45",
-   "texto": "Dinamo Zagreb marca",
-   "cuota": 1.4,
-   "justa": 1.38,
-   "ev": 0.013,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Heart Of Midlothian",
-   "visitante": "Borac Banja Luka",
-   "inicio": "2026-12-10T21:00",
-   "texto": "Gana el Heart Of Midlothian",
-   "cuota": 1.53,
-   "justa": 1.53,
-   "ev": 0.0,
    "fuente": "Pinnacle",
    "edad_h": 0.0
   },
@@ -139,18 +106,7 @@
    "justa": 2.11,
    "ev": -0.005,
    "fuente": "las otras casas",
-   "edad_h": 4.2
-  },
-  {
-   "local": "Benfica",
-   "visitante": "OFI",
-   "inicio": "2026-12-10T21:00",
-   "texto": "Benfica marca 4 o más",
-   "cuota": 2.2,
-   "justa": 2.22,
-   "ev": -0.008,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 4.7
   },
   {
    "local": "Brann",
@@ -161,7 +117,7 @@
    "justa": 1.85,
    "ev": -0.012,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Riga",
@@ -172,11 +128,33 @@
    "justa": 1.82,
    "ev": -0.013,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.0
+  },
+  {
+   "local": "FC Thun",
+   "visitante": "Gent",
+   "inicio": "2026-12-10T21:00",
+   "texto": "Ambos marcan en FC Thun–Gent",
+   "cuota": 1.62,
+   "justa": 1.65,
+   "ev": -0.016,
+   "fuente": "las otras casas",
+   "edad_h": 4.7
+  },
+  {
+   "local": "Brann",
+   "visitante": "SC Braga",
+   "inicio": "2026-12-10T18:45",
+   "texto": "Brann marca",
+   "cuota": 1.4,
+   "justa": 1.43,
+   "ev": -0.018,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-10T15:06",
+  "hora": "2026-12-10T15:36",
   "revisadas": 0,
   "mejor": null
  },
