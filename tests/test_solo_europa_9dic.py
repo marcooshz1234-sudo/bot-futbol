@@ -26,7 +26,8 @@ class SoloEuropa(unittest.TestCase):
         G._CACHE.clear()
 
     def test_dia_de_champions(self):
-        self.assertEqual(G.permitidas("2026-12-09", self.tmp), {2, 3})
+        self.assertEqual(G.permitidas("2026-12-09", self.tmp), {2, 3, 848})
+        self.assertTrue(G.liga_permitida(848, "2026-12-09", self.tmp))   # 10/12: la Conference también
         self.assertTrue(G.liga_permitida(2, "2026-12-09", self.tmp))
         self.assertFalse(G.liga_permitida(140, "2026-12-09", self.tmp))   # ni LaLiga
         self.assertFalse(G.liga_permitida(40, "2026-12-09", self.tmp))    # ni Championship

@@ -223,7 +223,7 @@
 - 20/11 (Marcos): combis de un partido por pata (~@1,50 cada pata) con el dato del jugador siendo titular, preparadas con días de antelación (viernes el finde, martes entre semana) porque las cuotas bajan. Marcos las monta y manda la captura; se suben a Threads, X y Telegram (Telegram, 1 al día como mucho). Sin «recibirá falta» (sin cuota en la API).
 - 21/11 Telegram: los días que juegan las 5 grandes ligas, SOLO contenido de ellas (nada de Eredivisie, Championship, Segunda, Portugal…), y mayormente LaLiga.
 - ~~27/11: «día de las 5 grandes» = 8 o más partidos de ellas (fin de semana). Viernes y lunes con 3-5 partidos se rellena con otras ligas buenas para llegar a 7-10 picks.~~ (sustituido el 09/12)
-- 🏆 **Escalones de competición en Telegram** (09/12, Marcos): día con **Champions o Europa League → solo picks de esas**. Día con algún partido de las **5 grandes (o Conference) → solo de esas**. Solo si no hay nada de eso, Championship, Segunda… (grandes_ligas.permitidas)
+- 🏆 **Escalones de competición en Telegram** (09/12, Marcos): día con **Champions, Europa League o Conference → solo picks de esas** (10/12: «competiciones europeas»). Día con algún partido de las **5 grandes (o Conference) → solo de esas**. Solo si no hay nada de eso, Championship, Segunda… (grandes_ligas.permitidas)
 - 22/11 App, combis: cada día «Todo el día» (todos los partidos) y dos más (A y B) de @30-40 con patas de @1,40-1,60.
 - 22/11 API-Football: avisar a Marcos ANTES de que caduque la suscripción (3 días antes, al móvil) y en cuanto pase al plan gratis.
 - 22/11 Combi de @10 o más acertada (Threads o Telegram) → post de «combi acertada» en Telegram y FIJADO en el canal.

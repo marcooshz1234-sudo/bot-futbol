@@ -16,7 +16,7 @@ EUROPA = (2, 3, 848)
 # grandes ni de esas competiciones, sí Championship, Segunda… Pero si hay primera, Champions, Europa… ningún pick de
 # otra competición». Escalones: 1) Champions/Europa League → solo ellas; 2) un partido de las 5 grandes o de la
 # Conference → solo esas; 3) si no, cualquier liga
-TOPE = (2, 3)
+TOPE = (2, 3, 848)   # 10/12 (Marcos): «competiciones europeas» = Champions, Europa League y Conference
 SEGUNDO = GRANDES5 + (848,)
 MIN_PARTIDOS = 1           # 09/12: basta uno (antes 8). 27/11: con 8 o más partidos de las 5 grandes, el día es «de grandes». Antes con 2: los
                            # viernes y lunes (3-5 partidos) se quedaban en 3 picks («hoy muy poco contenido», 23 y 27/11)
