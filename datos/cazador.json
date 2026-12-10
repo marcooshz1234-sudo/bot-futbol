@@ -85,21 +85,9 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [
-  {
-   "local": "Real Sociedad",
-   "visitante": "Torreense",
-   "inicio": "2026-12-10T21:00",
-   "texto": "Ambos marcan en Real Sociedad–Torreense",
-   "cuota": 1.95,
-   "justa": 1.99,
-   "ev": -0.02,
-   "fuente": "las otras casas",
-   "edad_h": 7.7
-  }
- ],
+ "top": [],
  "ultima": {
-  "hora": "2026-12-10T00:46",
+  "hora": "2026-12-10T01:06",
   "revisadas": 0,
   "mejor": null
  },
