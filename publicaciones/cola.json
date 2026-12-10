@@ -7349,5 +7349,24 @@
     "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-10-pick-claude-panathinaikos",
+    "fecha": "2026-12-10T17:15",
+    "texto": "Uno más para la noche europea 👀\n\n🇪🇺 Friburgo – Panathinaikos · 18:45\n\n🍀 El Panathinaikos marca @1,44\n🧠 Stake 3/10\n\n📊 El Panathinaikos ha marcado en sus 10 partidos de Conference y el Friburgo ha encajado en 8 de sus últimos 10 en casa.\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "sel": [
+      "1636409|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "nota": "10/12 17:11 Marcos: «vale» (revisión completa: forma casa/fuera, bajas, nivel de liga; cuota bet365 1.44)"
   }
 ]
