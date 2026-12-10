@@ -5087,14 +5087,14 @@
   },
   "2026-12-10": {
     "dia": "2026-12-10",
-    "total": 21,
+    "total": 22,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 21,
+      "pendiente": 22,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 21
+      "sin_resolver": 22
     },
     "combis": [
       {
@@ -5222,13 +5222,19 @@
         "titulo": "⚡ COMBI AZ ALKMAAR – STURM GRAZ ⚡",
         "estado": "pendiente",
         "cuota": 3.65
+      },
+      {
+        "id": "2026-12-10-lista-europa-2",
+        "titulo": "🏆⚽ COPAS EUROPEAS · 12 PICKS PARA HOY 🍀 (2/3)",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 75
+      "total": 85
     },
-    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🧨 LA CENTENARIA x22,79 🧨 · 22,79 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 36,00 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 4,09 · pendiente\n⏳ 🧨 COMBI x37,91 🧨 · 37,91 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 15,43 · pendiente\n⏳ 🧨 COMBI x176 🧨 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 52,97 · pendiente\n⏳ 🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🧨 COMBI POR 39,21 🧨 · 39,21 · pendiente\n⏳ 💰🚀 COMBI POR 24,46 💰🚀 · 24,46 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 40,53 · pendiente\n⏳ 🤑 LA DE x39,58 🤑 · 39,58 · pendiente\n⏳ Ferencváros o empate · 1,40 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 21,99 · pendiente\n⏳ El Lugano marca · 1,40 · pendiente\n⏳ Vamos con la combi del jueves familia 🔥 · pendiente\n⏳ 🧨 LA CENTENARIA x90,76 🧨 · 90,76 · pendiente\n⏳ 💥 COMBI AZ ALKMAAR – STURM GRAZ 💥 · 3,67 · pendiente\n⏳ ⚡ COMBI AZ ALKMAAR – STURM GRAZ ⚡ · 3,65 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 21 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🧨 LA CENTENARIA x22,79 🧨 · 22,79 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 36,00 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 4,09 · pendiente\n⏳ 🧨 COMBI x37,91 🧨 · 37,91 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 15,43 · pendiente\n⏳ 🧨 COMBI x176 🧨 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 52,97 · pendiente\n⏳ 🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🧨 COMBI POR 39,21 🧨 · 39,21 · pendiente\n⏳ 💰🚀 COMBI POR 24,46 💰🚀 · 24,46 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 40,53 · pendiente\n⏳ 🤑 LA DE x39,58 🤑 · 39,58 · pendiente\n⏳ Ferencváros o empate · 1,40 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 21,99 · pendiente\n⏳ El Lugano marca · 1,40 · pendiente\n⏳ Vamos con la combi del jueves familia 🔥 · pendiente\n⏳ 🧨 LA CENTENARIA x90,76 🧨 · 90,76 · pendiente\n⏳ 💥 COMBI AZ ALKMAAR – STURM GRAZ 💥 · 3,67 · pendiente\n⏳ ⚡ COMBI AZ ALKMAAR – STURM GRAZ ⚡ · 3,65 · pendiente\n⏳ 🏆⚽ COPAS EUROPEAS · 12 PICKS PARA HOY 🍀 (2/3) · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 22 sin resolver"
   }
 }
