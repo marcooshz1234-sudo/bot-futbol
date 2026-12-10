@@ -1,5 +1,40 @@
 # Lecciones del bot
 
+## 2026-12-09
+
+```
+🧠 LECCIONES DEL 09/12
+Picks del bot: 3 ✅ · 1 ❌
+
+❌ Lo que falló en lo publicado:
+• Alexander Isak marca → 0 de 1 gol
+• Bodo/Glimt gana alguna de las dos partes → Marcador: 4–0
+• Bodo/Glimt marca 2 o más → 0 de 2 goles
+• Bodo/Glimt o empate → Marcador: 4–0
+• FC Porto hace más de 3,5 córners → 3 de 4 córners
+• Federico Valverde: 1+ tiros → 0 de 1 tiro
+• Florian Thauvin comete 1+ faltas → 0 de 1 falta
+• Gana el Arsenal → Marcador: 2–4
+• Gana el Atletico Madrid → Marcador: 1–1
+• Gana el Bodo/Glimt → Marcador: 4–0
+• Gana el Fenerbahçe → Marcador: 2–2
+• Gana el Liverpool → Marcador: 1–2
+• Gana el VfB Stuttgart → Marcador: 0–1
+• Guus Til marca → 0 de 1 gol
+• Inter o empate → Marcador: 2–1
+
+❌ Fallos de los picks del bot y por qué:
+• Gana el Stoke City — resultado 2-0
+
+📐 Modelo: 484/782 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 69% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo tipo fueras de juego: 3/9 (-7 pts)
+⬆️ premio mercado Away Corners Over/Under|Over 3.5: 8/11 (+4 pts)
+⬇️ castigo liga Champions: 30/54 (-3 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-08
 
 ```

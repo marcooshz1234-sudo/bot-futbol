@@ -1,16 +1,16 @@
 # Le Havre – Le Mans
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Stade Océane
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 21:49_
+_Actualizadas: 10/12 04:09_
 
-- **1X2:** 1 **2.90**  ·  X **3.40**  ·  2 **2.38**
+- **1X2:** 1 **2.75**  ·  X **3.40**  ·  2 **2.50**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.30**  ·  X2 **1.40**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **12.00**
+    - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.25** · menos **4.00**
     - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **3.00** · menos **1.40**
@@ -21,18 +21,20 @@ _Actualizadas: 09/12 21:49_
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **6.50** · menos **1.11**
 - **Goles del local:**
-    - 0,5: más **1.25** · menos **3.75**
+    - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.25** · menos **1.57**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del visitante:**
     - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.10** · menos **1.67**
+    - 1,5: más **2.20** · menos **1.62**
     - 2,5: más **5.00** · menos **1.17**
     - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
     - 8,5: más **1.73** · menos **2.00**
     - 9: más **2.02** · menos **1.78**
 - **Córners 1X2:** 1 **1.73**  ·  X **7.50**  ·  2 **2.40**
+- **Tarjetas más/menos:**
+    - 4,5: más **1.83** · menos **1.83**
 - **1X2 descanso:** 1 **3.25**  ·  X **2.25**  ·  2 **3.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
@@ -51,11 +53,17 @@ _Actualizadas: 09/12 21:49_
 - **Away Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.90**  ·  Menos de 4 **1.90**
+- **Home Team Total Cards:**
+    - 2,5: más **2.20** · menos **1.62**
+- **Away Team Total Cards:**
+    - 2,5: más **2.10** · menos **1.67**
+- **Total ShotOnGoal:**
+    - 8,5: más **1.73** · menos **2.00**
 - **ShotOnTarget 1x2:** 1 **2.05**  ·  X **7.00**  ·  2 **2.05**
 - **Total Shots:**
     - 25,5: más **1.83** · menos **1.83**
 - **Shots.1x2:** 1 **1.73**  ·  X **15.00**  ·  2 **2.10**
-- **Away Player Shots On Target Total:** Rayan Fofana **12.00**  ·  Stephan Zagadou **21.00**  ·  Ayumu Seko **19.00**  ·  Lucas Bretelle **19.00**  ·  Louis Mafouta **6.50**  ·  Simon Ebonog **29.00**  ·  Rayan Bamba **23.00**  ·  Guy Zohouri **21.00**  ·  Enzo Koffi **17.00**  ·  Josh Maja **19.00**  ·  Andy Logbo **12.00**  ·  Ismail Bouneb **21.00**  ·  Daren Mosengo **21.00**  ·  Rassoul Ndiaye **19.00**  ·  Matheo Bodmer **51.00**  ·  Timothee Pembele **26.00**  ·  Yasser Larouci **21.00**  ·  Junior Mwanga **51.00**  ·  Djibril Sidibe **34.00**  ·  Billal Brahimi **10.00**  ·  Ally Samatta **10.00**  ·  Thomas Rousseau **51.00**  ·  Lucas Calodat **23.00**  ·  Lucas Buades **13.00**  ·  Daouda Traore **23.00**  ·  Jean Vercruysse **19.00**  ·  William Harhouz **8.50**  ·  Lenny Videira **19.00**  ·  Adnane Kharroubi **10.00**  ·  Habib Diallo **10.00**  ·  Amir Richardson **51.00**  ·  Joan Tincres **10.00**  ·  Kaito Mizuta **23.00**  ·  Vincent Sasso **12.00**  ·  Noa Boisse **17.00**  ·  Erwan Colas **13.00**  ·  Theo Eyoum **19.00**  ·  Dame Gueye **7.50**  ·  Edwin Quarshie **21.00**  ·  Antoine Rabillard **7.00**  ·  Martin Rossignol **15.00**  ·  Harold Voyer **17.00**  ·  Samuel Yohou **13.00**  ·  Alexandre Lauray **19.00**  ·  Sota Nakamura **15.00**
+- **Away Player Shots On Target Total:** Rayan Fofana **12.00**  ·  Stephan Zagadou **21.00**  ·  Ayumu Seko **19.00**  ·  Lucas Bretelle **19.00**  ·  Louis Mafouta **6.50**  ·  Simon Ebonog **29.00**  ·  Rayan Bamba **23.00**  ·  Guy Zohouri **21.00**  ·  Enzo Koffi **17.00**  ·  Josh Maja **19.00**  ·  Andy Logbo **12.00**  ·  Ismail Bouneb **21.00**  ·  Daren Mosengo **21.00**  ·  Rassoul Ndiaye **19.00**  ·  Matheo Bodmer **51.00**  ·  Timothee Pembele **26.00**  ·  Yasser Larouci **21.00**  ·  Junior Mwanga **51.00**  ·  Djibril Sidibe **34.00**  ·  Billal Brahimi **10.00**  ·  Ally Samatta **10.00**  ·  Thomas Rousseau **51.00**  ·  Lucas Calodat **23.00**  ·  Lucas Buades **13.00**  ·  Daouda Traore **23.00**  ·  Jean Vercruysse **19.00**  ·  William Harhouz **8.50**  ·  Lenny Videira **19.00**  ·  Adnane Kharroubi **10.00**  ·  Habib Diallo **11.00**  ·  Amir Richardson **51.00**  ·  Joan Tincres **10.00**  ·  Kaito Mizuta **23.00**  ·  Vincent Sasso **12.00**  ·  Noa Boisse **17.00**  ·  Erwan Colas **13.00**  ·  Theo Eyoum **19.00**  ·  Dame Gueye **7.50**  ·  Edwin Quarshie **21.00**  ·  Antoine Rabillard **7.50**  ·  Martin Rossignol **15.00**  ·  Harold Voyer **17.00**  ·  Samuel Yohou **13.00**  ·  Alexandre Lauray **19.00**  ·  Sota Nakamura **15.00**
 - **Away Player Shots Total:**
     - 11,5: más **1.73** · menos **2.00**
 - **Home Player Shots:** Elias Jelert - 1 **2.38**  ·  Elias Jelert - 2 **8.00**  ·  Elias Jelert - 3 **21.00**  ·  Ahmed Touba - 1 **1.80**  ·  Ahmed Touba - 2 **4.50**  ·  Ahmed Touba - 3 **13.00**  ·  Rayan Fofana - 1 **1.06**  ·  Rayan Fofana - 2 **1.33**  ·  Rayan Fofana - 3 **1.91**  ·  Rayan Fofana - 4 **3.25**  ·  Rayan Fofana - 5 **6.00**  ·  Rayan Fofana - 6 **13.00**  ·  Rayan Fofana - 7 **21.00**  ·  Josh Maja - 1 **1.12**  ·  Ally Samatta - 1 **1.04**  ·  Andy Logbo - 1 **1.08**  ·  Sota Nakamura - 1 **1.08**  ·  Rassoul Ndiaye - 1 **1.28**  ·  Enzo Koffi - 1 **1.14**  ·  Ismail Bouneb - 1 **1.33**  ·  Kaito Mizuta - 1 **1.12**  ·  Amir Richardson - 1 **1.28**  ·  Guy Zohouri - 1 **2.00**  ·  Vincent Sasso - 1 **1.80**  ·  Junior Mwanga - 1 **1.50**  ·  Simon Ebonog - 1 **1.40**  ·  Ayumu Seko - 1 **1.80**  ·  Daren Mosengo - 1 **1.33**  ·  Djibril Ouziad - 1 **1.20**  ·  Timothee Pembele - 1 **1.50**  ·  Stephan Zagadou - 1 **3.00**  ·  Josh Maja - 2 **1.57**  ·  Ally Samatta - 2 **1.22**  ·  Andy Logbo - 2 **1.40**  ·  Sota Nakamura - 2 **1.40**  ·  Rassoul Ndiaye - 2 **2.20**  ·  Enzo Koffi - 2 **1.62**  ·  Ismail Bouneb - 2 **2.50**  ·  Kaito Mizuta - 2 **1.57**  ·  Amir Richardson - 2 **2.20**  ·  Guy Zohouri - 2 **6.00**  ·  Vincent Sasso - 2 **4.50**  ·  Junior Mwanga - 2 **3.25**  ·  Simon Ebonog - 2 **2.75**  ·  Ayumu Seko - 2 **4.50**  ·  Daren Mosengo - 2 **2.50**  ·  Djibril Ouziad - 2 **1.83**  ·  Timothee Pembele - 2 **3.25**  ·  Stephan Zagadou - 2 **11.00**  ·  Josh Maja - 3 **2.62**  ·  Ally Samatta - 3 **1.67**  ·  Andy Logbo - 3 **2.20**  ·  Sota Nakamura - 3 **2.20**  ·  Rassoul Ndiaye - 3 **4.50**  ·  Enzo Koffi - 3 **2.75**  ·  Ismail Bouneb - 3 **5.50**  ·  Kaito Mizuta - 3 **2.62**  ·  Amir Richardson - 3 **4.50**  ·  Guy Zohouri - 3 **19.00**  ·  Vincent Sasso - 3 **13.00**  ·  Junior Mwanga - 3 **8.00**  ·  Simon Ebonog - 3 **6.50**  ·  Ayumu Seko - 3 **13.00**  ·  Daren Mosengo - 3 **5.50**  ·  Djibril Ouziad - 3 **3.50**  ·  Timothee Pembele - 3 **8.00**  ·  Josh Maja - 4 **5.00**  ·  Ally Samatta - 4 **2.50**  ·  Andy Logbo - 4 **4.00**  ·  Sota Nakamura - 4 **4.00**  ·  Rassoul Ndiaye - 4 **11.00**  ·  Enzo Koffi - 4 **5.50**  ·  Ismail Bouneb - 4 **13.00**  ·  Kaito Mizuta - 4 **5.00**  ·  Amir Richardson - 4 **11.00**  ·  Josh Maja - 5 **11.00**  ·  Ally Samatta - 5 **4.33**  ·  Andy Logbo - 5 **8.00**  ·  Sota Nakamura - 5 **8.00**  ·  Josh Maja - 6 **21.00**  ·  Vincent Sasso - 4 **15.00**  ·  Elias Jelert - 4 **21.00**  ·  Stephan Zagadou - 3 **19.00**  ·  Guy Zohouri - 4 **15.00**  ·  Junior Mwanga - 4 **21.00**  ·  Simon Ebonog - 4 **17.00**  ·  Rassoul Ndiaye - 5 **21.00**  ·  Enzo Koffi - 5 **13.00**  ·  Ismail Bouneb - 5 **13.00**  ·  Kaito Mizuta - 5 **11.00**  ·  Ally Samatta - 6 **8.00**  ·  Andy Logbo - 6 **17.00**  ·  Sota Nakamura - 6 **17.00**  ·  Josh Maja - 7 **21.00**  ·  Ayumu Seko - 4 **21.00**  ·  Amir Richardson - 5 **21.00**  ·  Rassoul Ndiaye - 6 **21.00**  ·  Enzo Koffi - 6 **21.00**  ·  Ally Samatta - 7 **17.00**  ·  Kaito Mizuta - 6 **21.00**  ·  Ismail Bouneb - 6 **21.00**  ·  Andy Logbo - 7 **21.00**  ·  Daren Mosengo - 4 **13.00**  ·  Djibril Ouziad - 4 **8.00**  ·  Hakim Dongopandji - 1 **1.14**  ·  Mohamed Lamine N'Diaye - 1 **2.00**  ·  Hakim Dongopandji - 2 **1.62**  ·  Mohamed Lamine N'Diaye - 2 **6.00**  ·  Hakim Dongopandji - 3 **2.75**  ·  Mohamed Lamine N'Diaye - 3 **19.00**  ·  Hakim Dongopandji - 4 **5.50**  ·  Hakim Dongopandji - 5 **13.00**  ·  Mohamed Lamine N'Diaye - 4 **21.00**  ·  Sota Nakamura - 7 **21.00**  ·  Ally Samatta - 8 **21.00**  ·  Timothee Pembele - 4 **21.00**  ·  Djibril Ouziad - 5 **17.00**  ·  Hakim Dongopandji - 6 **21.00**  ·  Matheo Bodmer - 1 **1.28**  ·  Thomas Rousseau - 1 **1.28**  ·  Matheo Bodmer - 2 **2.20**  ·  Thomas Rousseau - 2 **2.20**  ·  Matheo Bodmer - 3 **4.50**  ·  Thomas Rousseau - 3 **4.50**  ·  Matheo Bodmer - 4 **11.00**  ·  Thomas Rousseau - 4 **11.00**  ·  Matheo Bodmer - 5 **21.00**  ·  Thomas Rousseau - 5 **21.00**
@@ -118,7 +126,8 @@ _Actualizadas: 09/12 21:49_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Le Havre:** F. Mambimbi (baja, Achilles Tendon Problems); Stephan Zagadou (baja, Jumpers Knee)
+**Le Havre:** F. Mambimbi (baja, Achilles Tendon Injury); L. Mpasi-Nzau (baja, Achilles Tendon Injury); T. Pembele (baja, Muscle Injury); M. Samatta (baja, Red Card); S. Zagadou (baja, Knee Injury); H. Dongopandji (duda, Injury); S. Ebonog (duda, Ankle Injury); D. Mosengo (duda, Ankle Injury)
+**Le Mans:** A. Bourabaa (baja, Ankle Injury); D. Sidibe (baja, Foot Injury); L. Buades (duda, Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-08-15 · Friendlies Clubs: Le Mans 0-1 Le Havre

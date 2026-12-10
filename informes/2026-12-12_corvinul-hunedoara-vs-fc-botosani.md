@@ -1,10 +1,55 @@
 # Corvinul Hunedoara – FC Botosani
 **Liga I** · Regular Season - 19 · 12/12/2026 16:00 (hora España) · Petre Libardi Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 10/12 04:08_
+
+- **1X2:** 1 **1.75**  ·  X **3.70**  ·  2 **4.00**
+- **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **2.00**
+- **Ambos marcan:** Sí **1.67**  ·  No **2.10**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.70** · menos **2.10**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **8.00** · menos **1.08**
+- **Goles del visitante:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **8.00** · menos **1.08**
+- **Córners más/menos:**
+    - 9,5: más **2.00** · menos **1.80**
+- **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.00**
+- **1X2 descanso:** 1 **2.38**  ·  X **2.38**  ·  2 **4.33**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
+- **To Win Either Half:** 1 **1.44**  ·  2 **2.38**
+- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **4.50**
+- **Win Both Halves:** 1 **5.00**  ·  2 **15.00**
+- **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **7.00**  ·  Home/No **3.40**  ·  Draw/No **13.00**  ·  Away/No **8.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.75**
+- **Home Corners Over/Under:**
+    - 5,5: más **2.00** · menos **1.73**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.80** · menos **1.91**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
 
 ## Estadísticas de equipo
 | | Corvinul Hunedoara (total) | Corvinul Hunedoara en casa | FC Botosani (total) | FC Botosani fuera |

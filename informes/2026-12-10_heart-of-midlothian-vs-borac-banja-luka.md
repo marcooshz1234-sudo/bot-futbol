@@ -1,24 +1,24 @@
 # Heart Of Midlothian – Borac Banja Luka
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Tynecastle Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 17:01_
+_Actualizadas: 10/12 04:08_
 
-- **1X2:** 1 **1.40**  ·  X **4.75**  ·  2 **7.00**
-- **Doble oportunidad:** 1X **1.10**  ·  12 **1.18**  ·  X2 **2.75**
+- **1X2:** 1 **1.42**  ·  X **4.75**  ·  2 **6.50**
+- **Doble oportunidad:** 1X **1.11**  ·  12 **1.18**  ·  X2 **2.75**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 1,5: más **1.14** · menos **5.50**
     - 2,5: más **1.50** · menos **2.50**
     - 3,5: más **2.20** · menos **1.62**
     - 4,5: más **3.75** · menos **1.25**
-    - 5,5: más **7.00** · menos **1.10**
+    - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.10** · menos **1.67**
-    - 2,5: más **4.50** · menos **1.18**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
     - 3,5: más **13.00** · menos **1.04**
 - **Goles del local:**
     - 0,5: más **1.07** · menos **9.00**
@@ -38,7 +38,7 @@ _Actualizadas: 09/12 17:01_
     - 0,5: más **1.14** · menos **5.50**
     - 1,5: más **1.73** · menos **2.00**
     - 2,5: más **3.40** · menos **1.30**
-    - 3,5: más **7.00** · menos **1.10**
+    - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
 - **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
 - **To Win Either Half:** 1 **1.22**  ·  2 **3.25**

@@ -1,10 +1,10 @@
 # Lusitânia Lourosa – Tondela
-**Segunda Liga** · Regular Season - 14 · 12/12/2026 19:00 (hora España)
+**Segunda Liga** · Regular Season - 14 · 12/12/2026 19:00 (hora España) · Estadio Do Lusitania
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 21:49_
+_Actualizadas: 10/12 04:09_
 
 - **1X2:** 1 **2.50**  ·  X **3.10**  ·  2 **2.55**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.44**
@@ -28,7 +28,7 @@ _Actualizadas: 09/12 21:49_
     - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.88** · menos **1.92**
 - **Córners 1X2:** 1 **1.73**  ·  X **8.00**  ·  2 **2.40**
 - **1X2 descanso:** 1 **3.25**  ·  X **2.10**  ·  2 **3.25**
 - **Goals Over/Under - Second Half:**

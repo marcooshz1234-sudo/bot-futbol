@@ -1,21 +1,20 @@
 # Brann – SC Braga
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Brann Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 17:00_
+_Actualizadas: 10/12 04:07_
 
 - **1X2:** 1 **4.20**  ·  X **3.75**  ·  2 **1.80**
 - **Doble oportunidad:** 1X **1.95**  ·  12 **1.25**  ·  X2 **1.22**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.22** · menos **4.00**
-    - 2,5: más **1.70** · menos **2.10**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.67** · menos **2.15**
     - 3,5: más **2.62** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
-    - 5,5: más **11.00** · menos **1.05**
+    - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.30** · menos **3.40**
     - 1,5: más **2.50** · menos **1.50**
@@ -23,35 +22,37 @@ _Actualizadas: 09/12 17:00_
 - **Goles del local:**
     - 0,5: más **1.40** · menos **2.75**
     - 1,5: más **3.00** · menos **1.36**
-    - 2,5: más **8.00** · menos **1.08**
+    - 2,5: más **9.00** · menos **1.07**
 - **Goles del visitante:**
     - 0,5: más **1.14** · menos **5.50**
     - 1,5: más **1.73** · menos **2.00**
     - 2,5: más **3.40** · menos **1.30**
     - 3,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
-    - 9,5: más **1.92** · menos **1.88**
-- **Córners 1X2:** 1 **2.30**  ·  X **8.00**  ·  2 **1.80**
-- **1X2 descanso:** 1 **4.33**  ·  X **2.38**  ·  2 **2.38**
+    - 9,5: más **1.83** · menos **1.83**
+- **Córners 1X2:** 1 **2.62**  ·  X **8.00**  ·  2 **1.62**
+- **1X2 descanso:** 1 **4.50**  ·  X **2.38**  ·  2 **2.30**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
-    - 1,5: más **1.91** · menos **1.80**
+    - 1,5: más **1.83** · menos **1.83**
     - 2,5: más **4.00** · menos **1.22**
     - 3,5: más **10.00** · menos **1.06**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
 - **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
 - **To Win Either Half:** 1 **2.38**  ·  2 **1.44**
 - **To Score In Both Halves By Teams:** 1 **5.00**  ·  2 **2.62**
-- **Win Both Halves:** 1 **15.00**  ·  2 **5.00**
-- **Results/Both Teams Score:** Home/Yes **7.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **3.50**  ·  Home/No **8.00**  ·  Draw/No **13.00**  ·  Away/No **3.40**
+- **Win Both Halves:** 1 **17.00**  ·  2 **5.00**
+- **Results/Both Teams Score:** Home/Yes **7.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.50**  ·  Home/No **8.00**  ·  Draw/No **13.00**  ·  Away/No **3.40**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.75**
 - **Home Corners Over/Under:**
-    - 4,5: más **2.00** · menos **1.73**
+    - 3,5: más **1.62** · menos **2.20**
+    - 4,5: más **2.20** · menos **1.62**
 - **Away Corners Over/Under:**
     - 4,5: más **1.67** · menos **2.10**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
-- **Away Player Shots On Target Total:** Ruben Furtado **29.00**  ·  Denis Huseinbasic **29.00**  ·  Adrian Barisic **17.00**  ·  Saevar Magnusson **23.00**  ·  Mario Dorgeles **34.00**  ·  Yanis da Rocha **19.00**  ·  Joao Aragao **34.00**  ·  Diego Rodrigues **34.00**  ·  Bard Finne **15.00**  ·  Gustaf Lagerbielke **15.00**  ·  Pau Victor **10.00**  ·  Niklas Castro **17.00**  ·  Fredrik Knudsen **41.00**  ·  Noah Holm **9.00**  ·  Gabriel Martinez **51.00**  ·  Tomas Marques **41.00**  ·  Adrian Bajrami **21.00**  ·  Luz Ricardo Horta **26.00**  ·  Fran Navarro **6.00**  ·  Felipe Joao Moutinho **51.00**  ·  Jean-Baptiste Gorby **51.00**  ·  Vitor Carvalho **21.00**  ·  Bright Arrey-Mbi **34.00**  ·  Victor Gomez **67.00**  ·  Teixeira Luisinho **17.00**  ·  Diogo Travassos **67.00**  ·  Demir Tiknaz **21.00**  ·  Jovan Milosevic **6.50**  ·  Flinto Costa **23.00**  ·  Diogo Lobo **67.00**  ·  Jonas Wind **9.50**  ·  Gabriel Silva Vieira **23.00**
-- **Anytime Goal Scorer:** Niklas Jensen Wassberg **8.00**  ·  Ruben Furtado **3.40**  ·  Julian Laegreid **4.00**  ·  Denis Huseinbasic **3.40**  ·  Adrian Barisic **10.00**  ·  Saevar Magnusson **3.75**  ·  Kristall Ingason **3.75**  ·  Mario Dorgeles **4.00**  ·  Yanis da Rocha **9.00**  ·  Joao Aragao **4.00**  ·  Diego Rodrigues **6.00**  ·  Vetle Dragsnes **15.00**  ·  Bard Finne **3.75**  ·  Kristian Eriksen **3.75**  ·  Gustaf Lagerbielke **9.00**  ·  Pau Victor **2.10**  ·  Neraysho Kasanwirjo **10.00**  ·  Niklas Castro **3.75**  ·  Joachim Soltvedt **4.75**  ·  Ulrik Mathisen **6.00**  ·  Fredrik Knudsen **15.00**  ·  Noah Holm **3.25**  ·  Gabriel Martinez **3.10**  ·  Leo Cornic **10.00**  ·  Tomas Marques **9.00**  ·  Adrian Bajrami **10.00**  ·  Luz Ricardo Horta **2.40**  ·  Fran Navarro **2.30**  ·  Felipe Joao Moutinho **4.75**  ·  Jean-Baptiste Gorby **6.00**  ·  Vitor Carvalho **7.50**  ·  Bright Arrey-Mbi **9.00**  ·  Victor Gomez **9.00**  ·  Teixeira Luisinho **3.40**  ·  Diogo Travassos **7.00**  ·  Demir Tiknaz **6.00**  ·  Sergio Barcia **7.50**  ·  Jovan Milosevic **2.60**  ·  Brage Haugen **9.00**  ·  Sondre Vindenes **8.00**  ·  Joao Trovisco **3.00**  ·  Andreas Wilhelmsen **15.00**  ·  Jonas Torsvik **10.00**  ·  Flinto Costa **2.60**  ·  Diogo Lobo **7.00**  ·  Torjus Mellingen **10.00**  ·  Jonas Wind **2.40**  ·  Gabriel Silva Vieira **2.60**
+    - 5,5: más **2.00** · menos **1.73**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.98**  ·  Menos de 4.5 **1.82**
+- **Away Player Shots On Target Total:** Ruben Furtado **29.00**  ·  Denis Huseinbasic **29.00**  ·  Adrian Barisic **17.00**  ·  Saevar Magnusson **26.00**  ·  Mario Dorgeles **34.00**  ·  Yanis da Rocha **19.00**  ·  Joao Aragao **34.00**  ·  Diego Rodrigues **34.00**  ·  Bard Finne **15.00**  ·  Gustaf Lagerbielke **15.00**  ·  Pau Victor **10.00**  ·  Niklas Castro **19.00**  ·  Fredrik Knudsen **41.00**  ·  Noah Holm **9.00**  ·  Gabriel Martinez **51.00**  ·  Tomas Marques **41.00**  ·  Adrian Bajrami **21.00**  ·  Luz Ricardo Horta **26.00**  ·  Fran Navarro **5.50**  ·  Felipe Joao Moutinho **51.00**  ·  Jean-Baptiste Gorby **51.00**  ·  Vitor Carvalho **21.00**  ·  Bright Arrey-Mbi **34.00**  ·  Victor Gomez **67.00**  ·  Teixeira Luisinho **17.00**  ·  Diogo Travassos **51.00**  ·  Demir Tiknaz **21.00**  ·  Jovan Milosevic **6.50**  ·  Flinto Costa **23.00**  ·  Diogo Lobo **51.00**  ·  Jonas Wind **9.00**  ·  Gabriel Silva Vieira **23.00**
+- **Anytime Goal Scorer:** Niklas Jensen Wassberg **8.00**  ·  Ruben Furtado **3.40**  ·  Julian Laegreid **4.00**  ·  Denis Huseinbasic **3.40**  ·  Adrian Barisic **10.00**  ·  Saevar Magnusson **4.00**  ·  Kristall Ingason **3.75**  ·  Mario Dorgeles **4.00**  ·  Yanis da Rocha **9.00**  ·  Joao Aragao **4.00**  ·  Diego Rodrigues **6.00**  ·  Vetle Dragsnes **15.00**  ·  Bard Finne **3.75**  ·  Kristian Eriksen **3.75**  ·  Gustaf Lagerbielke **9.00**  ·  Pau Victor **2.10**  ·  Neraysho Kasanwirjo **10.00**  ·  Niklas Castro **3.75**  ·  Joachim Soltvedt **4.75**  ·  Ulrik Mathisen **6.00**  ·  Fredrik Knudsen **15.00**  ·  Noah Holm **3.25**  ·  Gabriel Martinez **3.10**  ·  Leo Cornic **10.00**  ·  Tomas Marques **9.00**  ·  Adrian Bajrami **10.00**  ·  Luz Ricardo Horta **2.40**  ·  Fran Navarro **2.25**  ·  Felipe Joao Moutinho **4.75**  ·  Jean-Baptiste Gorby **6.00**  ·  Vitor Carvalho **7.50**  ·  Bright Arrey-Mbi **9.00**  ·  Victor Gomez **9.00**  ·  Teixeira Luisinho **3.40**  ·  Diogo Travassos **7.00**  ·  Demir Tiknaz **6.00**  ·  Sergio Barcia **7.50**  ·  Jovan Milosevic **2.60**  ·  Brage Haugen **9.00**  ·  Sondre Vindenes **9.00**  ·  Joao Trovisco **2.88**  ·  Andreas Wilhelmsen **15.00**  ·  Jonas Torsvik **10.00**  ·  Flinto Costa **2.60**  ·  Diogo Lobo **7.00**  ·  Torjus Mellingen **10.00**  ·  Jonas Wind **2.40**  ·  Gabriel Silva Vieira **2.60**
 
 ## Estadísticas de equipo
 | | Brann (total) | Brann en casa | SC Braga (total) | SC Braga fuera |

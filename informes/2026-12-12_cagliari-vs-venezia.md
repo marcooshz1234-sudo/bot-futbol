@@ -1,10 +1,10 @@
 # Cagliari – Venezia
 **Serie A** · Regular Season - 15 · 12/12/2026 15:00 (hora España) · Unipol Domus
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 17:01_
+_Actualizadas: 10/12 04:08_
 
 - **1X2:** 1 **2.40**  ·  X **3.25**  ·  2 **2.75**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.33**  ·  X2 **1.53**
@@ -108,8 +108,8 @@ _Actualizadas: 09/12 17:01_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Cagliari:** Riyad Idrissi (baja, Jumpers Knee)
-**Venezia:** M. Šverko (baja, Hip Injury)
+**Cagliari:** A. Deiola (baja, Yellow Cards); M. Felici (baja, Knee Injury - ACL); R. Kofler (baja, Knee Injury); J. Liteta (baja, Knee Injury); P. Mendy (baja, Red Card); Y. Mina (baja, Thigh Injury)
+**Venezia:** B. Franjic (baja, Shoulder Injury); M. Sverko (baja, Hip Injury)
 
 ## Enfrentamientos directos recientes
 - 2025-05-18 · Serie A: Cagliari 3-0 Venezia

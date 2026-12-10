@@ -1,7 +1,7 @@
 # Valladolid – Tenerife
 **Segunda División** · Regular Season - 18 · 13/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 11:00_
@@ -58,53 +58,53 @@ _Actualizadas: 09/12 11:00_
 ## Estadísticas de equipo
 | | Valladolid (total) | Valladolid en casa | Tenerife (total) | Tenerife fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 8 | 18 | 9 |
-| Forma (últimos 5) | DDVED | VDVDV | EVDEV | VDVEE |
-| Balance | 7V 4E 8D | 5V 0E 3D | 6V 8E 4D | 3V 3E 3D |
-| Goles a favor / partido | 1,42 | 2,25 | 1,39 | 1,67 |
-| Goles en contra / partido | 1,37 | 1,50 | 1,39 | 2,11 |
-| Goles a favor 1ª parte | 0,95 | 1,50 | 0,83 | 0,78 |
-| Goles a favor 2ª parte | 0,47 | 0,75 | 0,56 | 0,89 |
-| Goles en contra 1ª parte | 0,47 | 0,75 | 0,56 | 0,89 |
-| Goles en contra 2ª parte | 0,89 | 0,75 | 0,83 | 1,22 |
-| Más de 1,5 goles | 74% | 75% | 83% | 100% |
-| Más de 2,5 goles | 47% | 75% | 39% | 67% |
-| Más de 3,5 goles | 32% | 62% | 33% | 56% |
-| Ambos marcan | 53% | 50% | 61% | 78% |
-| Portería a cero | 16% | 25% | 22% | 0% |
-| Se queda sin marcar | 32% | 25% | 22% | 22% |
-| xG a favor | 1,49 | 2,09 | 1,01 | 0,73 |
-| xG en contra | 1,51 | 1,64 | 1,20 | 1,32 |
-| Tiros / partido | 13,2 | 13,9 | 10,3 | 9,4 |
-| Tiros a puerta / partido | 5,3 | 5,2 | 3,1 | 3,0 |
-| Tiros recibidos | 13,4 | 14,8 | 11,6 | 12,9 |
-| Tiros a puerta recibidos | 4,6 | 5,2 | 3,4 | 4,7 |
-| Posesión media % | 48 | 46 | 42 | 43 |
-| Córners a favor | 5,2 | 5,2 | 4,2 | 4,2 |
-| Córners en contra | 4,3 | 4,5 | 3,4 | 2,8 |
+| Partidos analizados | 19 | 8 | 19 | 10 |
+| Forma (últimos 5) | DDVED | VDVDV | VEVDE | VVDVE |
+| Balance | 7V 4E 8D | 5V 0E 3D | 7V 8E 4D | 4V 3E 3D |
+| Goles a favor / partido | 1,42 | 2,25 | 1,42 | 1,70 |
+| Goles en contra / partido | 1,37 | 1,50 | 1,32 | 1,90 |
+| Goles a favor 1ª parte | 0,95 | 1,50 | 0,84 | 0,80 |
+| Goles a favor 2ª parte | 0,47 | 0,75 | 0,58 | 0,90 |
+| Goles en contra 1ª parte | 0,47 | 0,75 | 0,53 | 0,80 |
+| Goles en contra 2ª parte | 0,89 | 0,75 | 0,79 | 1,10 |
+| Más de 1,5 goles | 74% | 75% | 84% | 100% |
+| Más de 2,5 goles | 47% | 75% | 37% | 60% |
+| Más de 3,5 goles | 32% | 62% | 32% | 50% |
+| Ambos marcan | 53% | 50% | 58% | 70% |
+| Portería a cero | 16% | 25% | 26% | 10% |
+| Se queda sin marcar | 32% | 25% | 21% | 20% |
+| xG a favor | 1,49 | 2,09 | 1,04 | 0,83 |
+| xG en contra | 1,51 | 1,64 | 1,20 | 1,30 |
+| Tiros / partido | 13,2 | 13,9 | 10,5 | 9,9 |
+| Tiros a puerta / partido | 5,3 | 5,2 | 3,3 | 3,4 |
+| Tiros recibidos | 13,4 | 14,8 | 12,1 | 13,8 |
+| Tiros a puerta recibidos | 4,6 | 5,2 | 3,5 | 4,8 |
+| Posesión media % | 48 | 46 | 41 | 42 |
+| Córners a favor | 5,2 | 5,2 | 4,3 | 4,4 |
+| Córners en contra | 4,3 | 4,5 | 3,5 | 3,0 |
 | Córners a favor 1ª parte | 2,7 | 2,4 | 1,9 | 2,2 |
-| Córners a favor 2ª parte | 2,4 | 2,9 | 2,2 | 2,0 |
-| Córners totales del partido | 9,5 | 9,8 | 7,6 | 7,0 |
+| Córners a favor 2ª parte | 2,4 | 2,9 | 2,3 | 2,2 |
+| Córners totales del partido | 9,5 | 9,8 | 7,8 | 7,4 |
 | Córners totales 1ª parte | 4,4 | 3,9 | 3,9 | 4,3 |
-| Córners totales 2ª parte | 5,1 | 5,9 | 3,7 | 2,7 |
-| Más de 8,5 córners | 61% | 62% | 50% | 44% |
-| Más de 9,5 córners | 56% | 62% | 39% | 33% |
-| Más de 10,5 córners | 39% | 50% | 28% | 22% |
-| Faltas cometidas | 13,5 | 11,8 | 13,4 | 12,1 |
-| Faltas recibidas | 14,5 | 15,0 | 13,4 | 15,0 |
-| Amarillas propias | 3,1 | 2,4 | 2,3 | 2,4 |
-| Amarillas del rival | 2,9 | 3,1 | 2,6 | 2,1 |
-| Rojas / partido | 0,22 | 0,25 | 0,22 | 0,22 |
+| Córners totales 2ª parte | 5,1 | 5,9 | 3,9 | 3,1 |
+| Más de 8,5 córners | 61% | 62% | 53% | 50% |
+| Más de 9,5 córners | 56% | 62% | 42% | 40% |
+| Más de 10,5 córners | 39% | 50% | 32% | 30% |
+| Faltas cometidas | 13,5 | 11,8 | 13,6 | 12,6 |
+| Faltas recibidas | 14,5 | 15,0 | 13,6 | 15,1 |
+| Amarillas propias | 3,1 | 2,4 | 2,4 | 2,6 |
+| Amarillas del rival | 2,9 | 3,1 | 2,5 | 2,0 |
+| Rojas / partido | 0,22 | 0,25 | 0,21 | 0,20 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Valladolid | Recibe Valladolid | Tarjetas Valladolid | Goles Tenerife | Recibe Tenerife | Tarjetas Tenerife |
 |---|---|---|---|---|---|---|
-| 1-15' | 6 | 4 | 4 | 5 | 4 | 6 |
-| 16-30' | 6 | 3 | 11 | 4 | 5 | 6 |
+| 1-15' | 6 | 4 | 4 | 6 | 4 | 7 |
+| 16-30' | 6 | 3 | 11 | 4 | 5 | 7 |
 | 31-45' | 6 | 2 | 11 | 6 | 1 | 8 |
-| 46-60' | 5 | 5 | 8 | 4 | 3 | 6 |
+| 46-60' | 5 | 5 | 8 | 4 | 3 | 7 |
 | 61-75' | 2 | 6 | 6 | 4 | 6 | 6 |
-| 76-90' | 2 | 6 | 22 | 2 | 6 | 17 |
+| 76-90' | 2 | 6 | 22 | 3 | 6 | 18 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -156,33 +156,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Tenerife
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | Segunda División | Granada CF 0-2 Tenerife | fuera | 6-5 | 13 (6) - 20 (5) | 4-1 |
 | 2026-12-05 | Segunda División | Tenerife 1-1 Eldense | casa | 5-5 | 13 (4) - 12 (2) | 5-3 |
 | 2026-12-02 | Copa del Rey | Eldense 1-2 Tenerife | fuera | –-– | – (–) - – (–) | 1-1 |
 | 2026-11-28 | Segunda División | Albacete 4-0 Tenerife | fuera | 10-4 | 11 (4) - 13 (8) | 3-1 |
 | 2026-11-21 | Segunda División | Tenerife 0-0 Mallorca | casa | 8-5 | 10 (2) - 10 (2) | 2-3 |
 | 2026-11-18 | Copa del Rey | Badajoz 2-5 Tenerife | fuera | –-– | – (–) - – (–) | 1-3 |
-| 2026-11-15 | Segunda División | Tenerife 2-0 AD Ceuta FC | casa | 5-7 | 11 (5) - 15 (2) | 2-2 |
 
 ## Jugadores de Tenerife
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| David Rodríguez | D | 16 | 1426 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 12 | 18 | 1,1 | 4 | 0 |
-| A. Landázuri | D | 15 | 1350 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 8 | 14 | 0,9 | 2 | 0 |
-| Dani Martín | G | 15 | 1345 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 1 |
+| David Rodríguez | D | 17 | 1516 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 14 | 18 | 1,1 | 5 | 0 |
+| A. Landázuri | D | 16 | 1440 | 0 | 0 | 6 | 0,4 | 2 | 0,1 | 8 | 14 | 0,9 | 2 | 0 |
+| Dani Martín | G | 16 | 1435 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 1 |
+| Nacho Gil | M | 15 | 1189 | 2 | 5 | 16 | 1,1 | 6 | 0,4 | 22 | 46 | 3,1 | 3 | 0 |
 | Enric Gallego | F | 15 | 1182 | 9 | 1 | 44 | 2,9 | 15 | 1,0 | 46 | 17 | 1,1 | 5 | 1 |
-| Nacho Gil | M | 14 | 1120 | 2 | 5 | 16 | 1,1 | 6 | 0,4 | 21 | 42 | 3,0 | 3 | 0 |
-| Juanjo | M | 14 | 895 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 14 | 9 | 0,6 | 4 | 1 |
-| César Álvarez | D | 11 | 863 | 0 | 0 | 6 | 0,5 | 0 | 0,0 | 5 | 13 | 1,2 | 2 | 0 |
-| Fabricio | M | 14 | 836 | 1 | 2 | 8 | 0,6 | 5 | 0,4 | 17 | 2 | 0,1 | 3 | 0 |
+| Juanjo | M | 15 | 964 | 0 | 0 | 4 | 0,3 | 2 | 0,1 | 15 | 10 | 0,7 | 4 | 1 |
+| César Álvarez | M | 12 | 953 | 0 | 0 | 7 | 0,6 | 0 | 0,0 | 7 | 13 | 1,1 | 2 | 0 |
+| Fabricio | M | 15 | 857 | 2 | 2 | 9 | 0,6 | 6 | 0,4 | 17 | 2 | 0,1 | 3 | 0 |
 | José León | D | 8 | 720 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 5 | 2 | 0,2 | 0 | 0 |
-| Jesús Álvarez | M | 11 | 684 | 1 | 0 | 9 | 0,8 | 3 | 0,3 | 10 | 8 | 0,7 | 3 | 0 |
-| C. Gomis | F | 12 | 657 | 2 | 0 | 8 | 0,7 | 6 | 0,5 | 16 | 11 | 0,9 | 0 | 0 |
+| Jesús Álvarez | M | 12 | 705 | 1 | 0 | 9 | 0,8 | 3 | 0,2 | 11 | 9 | 0,8 | 4 | 0 |
+| C. Gomis | F | 13 | 702 | 2 | 0 | 10 | 0,8 | 8 | 0,6 | 19 | 13 | 1,0 | 1 | 0 |
 | VÃ­ctor Moreno | M | 10 | 641 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 6 | 5 | 0,5 | 1 | 0 |
+| Jorge Moreno | D | 10 | 640 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 9 | 2 | 0,2 | 4 | 0 |
 | N. Viereck | D | 7 | 585 | 1 | 0 | 2 | 0,3 | 2 | 0,3 | 9 | 0 | 0,0 | 2 | 0 |
-| Jorge Moreno | D | 9 | 550 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 8 | 2 | 0,2 | 3 | 0 |
-| Noel López | F | 12 | 529 | 0 | 0 | 7 | 0,6 | 3 | 0,2 | 3 | 10 | 0,8 | 0 | 0 |
-| A. Krdžalić | F | 12 | 366 | 0 | 1 | 5 | 0,4 | 0 | 0,0 | 5 | 8 | 0,7 | 2 | 0 |
-| Gerard Valentín | M | 8 | 361 | 0 | 1 | 4 | 0,5 | 2 | 0,2 | 10 | 8 | 1,0 | 2 | 0 |
+| Noel López | F | 13 | 534 | 0 | 0 | 7 | 0,5 | 3 | 0,2 | 4 | 10 | 0,8 | 0 | 0 |
+| Gerard Valentín | M | 9 | 446 | 0 | 1 | 6 | 0,7 | 2 | 0,2 | 10 | 9 | 1,0 | 2 | 0 |
+| A. Krdžalić | M | 13 | 442 | 1 | 1 | 6 | 0,5 | 1 | 0,1 | 7 | 9 | 0,7 | 2 | 0 |
 | Daniel Fernández | M | 8 | 324 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 6 | 11 | 1,4 | 2 | 0 |
+| R. Jureškin | M | 4 | 293 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 4 | 5 | 1,2 | 0 | 0 |
 | Iván Chapela | F | 8 | 292 | 1 | 1 | 5 | 0,6 | 1 | 0,1 | 4 | 7 | 0,9 | 2 | 0 |
-| M. Pečar | M | 9 | 241 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 4 | 4 | 0,4 | 0 | 0 |

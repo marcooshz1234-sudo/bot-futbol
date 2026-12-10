@@ -1,6 +1,6 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 778 · aciertos: 481 (62%) · beneficio a 1 € por pick: -77.87 €
+Picks ya jugados: 782 · aciertos: 484 (62%) · beneficio a 1 € por pick: -76.96 €
 
 ## Por tipo
 
@@ -8,11 +8,11 @@ Picks ya jugados: 778 · aciertos: 481 (62%) · beneficio a 1 € por pick: -77.
 |---|---|---|---|---|
 | goles | 166 | 258 | 64% | -21.20 € |
 | jugador | 163 | 255 | 64% | -29.92 € |
-| resultado | 95 | 152 | 62% | -6.19 € |
-| corners | 25 | 46 | 54% | -4.87 € |
+| resultado | 95 | 153 | 62% | -7.19 € |
+| corners | 26 | 47 | 55% | -4.20 € |
 | tarjetas | 23 | 43 | 53% | -6.39 € |
 | tiros | 8 | 15 | 53% | -1.74 € |
-| fueras de juego | 1 | 7 | 14% | -5.56 € |
+| fueras de juego | 3 | 9 | 33% | -4.32 € |
 | tiros a puerta | 0 | 2 | 0% | -2.00 € |
 
 ## Por mercado (mín. 3 picks)
@@ -27,9 +27,9 @@ Picks ya jugados: 778 · aciertos: 481 (62%) · beneficio a 1 € por pick: -77.
 | Goals Over/Under · Over 1.5 | 33 | 42 | 79% |
 | Goals Over/Under · Over 2.5 | 15 | 20 | 75% |
 | Double Chance · Home/Draw | 16 | 22 | 73% |
+| Away Corners Over/Under · Over 3.5 | 8 | 11 | 73% |
 | Total - Home · Over 1.5 | 5 | 7 | 71% |
 | Double Chance · Home/Away | 17 | 24 | 71% |
-| Away Corners Over/Under · Over 3.5 | 7 | 10 | 70% |
 | Goals Over/Under - Second Half · Over 1.5 | 14 | 20 | 70% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
 | Away Player Shots · Nicolo Barella - 1 | 2 | 3 | 67% |
@@ -42,9 +42,9 @@ Picks ya jugados: 778 · aciertos: 481 (62%) · beneficio a 1 € por pick: -77.
 | Match Winner · Home | 19 | 30 | 63% |
 | Total - Home · Over 0.5 | 14 | 23 | 61% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
-| Match Winner · Away | 11 | 19 | 58% |
 | Total - Away · Over 0.5 | 29 | 51 | 57% |
 | Shots.1x2 · Away | 5 | 9 | 56% |
+| Match Winner · Away | 11 | 20 | 55% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
 | Corners Over Under · Over 9.5 | 3 | 6 | 50% |
 | Player Fouls Committed · Evanilson - 1 | 2 | 4 | 50% |
@@ -56,11 +56,18 @@ Picks ya jugados: 778 · aciertos: 481 (62%) · beneficio a 1 € por pick: -77.
 | Total Goals/Both Teams To Score · o/yes 2.5 | 3 | 8 | 38% |
 | Away Corners Over/Under · Over 2.5 | 4 | 11 | 36% |
 | Total Shots · Over 26.5 | 1 | 3 | 33% |
+| Offsides Total · Over 2.5 | 1 | 3 | 33% |
 | Player Fouls Committed · Koki Machida - 1 | 1 | 3 | 33% |
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 | Home Team Total Cards · Over 0.5 | 1 | 6 | 17% |
 
 ## Últimos días
+
+### 2026-12-09 · 3/4
+- ❌ Gana el Stoke City · 2.25 (2-0)
+- ✅ Tenerife hace más de 3,5 córners · 1.67 (0-2)
+- ✅ Más de 2,5 fueras de juego en Arsenal–Real Madrid · 1.57 (2-4)
+- ✅ Real Madrid hace más de 1,5 fueras de juego · 1.67 (2-4)
 
 ### 2026-12-08 · 6/7
 - ✅ Amarante hace más córners · 1.40 (1-1)
@@ -146,10 +153,4 @@ Picks ya jugados: 778 · aciertos: 481 (62%) · beneficio a 1 € por pick: -77.
 - ✅ Omar Marmoush comete 1+ faltas · 1.33 (1-1)
 - ✅ Calvin Bassey comete 1+ faltas · 1.40 (1-1)
 - ✅ David Affengruber comete 1+ faltas · 1.36 (1-1)
-
-### 2026-12-02 · 2/4
-- ❌ Real Sociedad marca · 1.33 (0-4)
-- ❌ Nottingham Forest hace más tiros · 1.40 (1-1)
-- ✅ Eintracht Frankfurt ve más de 1,5 tarjetas · 1.50 (5-2)
-- ✅ Everton hace más de 3,5 córners · 1.62 (2-1)
 

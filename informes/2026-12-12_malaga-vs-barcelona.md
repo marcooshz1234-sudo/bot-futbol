@@ -1,10 +1,10 @@
 # Malaga – Barcelona
-**LaLiga** · Regular Season - 16 · 12/12/2026 18:30 (hora España) · Estadio La Rosaleda
+**LaLiga** · Regular Season - 16 · 12/12/2026 18:30 (hora España) · La Rosaleda
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 21:49_
+_Actualizadas: 10/12 04:09_
 
 - **1X2:** 1 **15.00**  ·  X **7.50**  ·  2 **1.14**
 - **Doble oportunidad:** 1X **5.50**  ·  12 **1.10**  ·  X2 **1.03**
@@ -123,7 +123,8 @@ _Actualizadas: 09/12 21:49_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Malaga:** C. Dotor (baja, Muscle Injury); R. Garrido (baja, Hamstring Injury); J. Lobete (baja, Knee Injury - ACL); A. Ochoa (baja, Knee Injury)
+**Barcelona:** R. Bardghji (baja, Knee Injury - ACL); A. Christensen (baja, Muscle Injury); F. de Jong (baja, Calf Injury); X. Espart (baja, Ankle Injury); Lamine Yamal (baja, Hamstring Injury); Pedri (baja, Groin Injury)
 
 ## Enfrentamientos directos recientes
 - 2018-03-10 · La Liga: Malaga 0-2 Barcelona

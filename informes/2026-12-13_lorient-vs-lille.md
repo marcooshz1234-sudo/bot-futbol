@@ -1,7 +1,7 @@
 # Lorient – Lille
 **Ligue 1** · Regular Season - 14 · 13/12/2026 15:00 (hora España) · Stade du Moustoir
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 04:46_
@@ -57,52 +57,52 @@ _Actualizadas: 09/12 04:46_
 ## Estadísticas de equipo
 | | Lorient (total) | Lorient en casa | Lille (total) | Lille fuera |
 |---|---|---|---|---|
-| Partidos analizados | 13 | 6 | 18 | 8 |
-| Forma (últimos 5) | VDEVD | EDVVE | EDVDV | DVEED |
-| Balance | 5V 4E 4D | 2V 2E 2D | 7V 5E 6D | 3V 2E 3D |
-| Goles a favor / partido | 0,92 | 1,00 | 1,22 | 1,00 |
-| Goles en contra / partido | 0,85 | 1,17 | 1,22 | 1,12 |
-| Goles a favor 1ª parte | 0,31 | 0,50 | 0,61 | 0,50 |
-| Goles a favor 2ª parte | 0,62 | 0,50 | 0,61 | 0,50 |
-| Goles en contra 1ª parte | 0,38 | 0,50 | 0,56 | 0,38 |
-| Goles en contra 2ª parte | 0,46 | 0,67 | 0,67 | 0,75 |
-| Más de 1,5 goles | 62% | 67% | 72% | 75% |
-| Más de 2,5 goles | 23% | 33% | 44% | 50% |
-| Más de 3,5 goles | 8% | 17% | 17% | 0% |
-| Ambos marcan | 31% | 50% | 56% | 50% |
-| Portería a cero | 54% | 33% | 33% | 38% |
-| Se queda sin marcar | 31% | 17% | 17% | 25% |
-| xG a favor | 1,32 | 1,28 | 1,43 | 0,91 |
-| xG en contra | 1,27 | 1,31 | 1,37 | 1,75 |
-| Tiros / partido | 9,9 | 11,5 | 12,2 | 9,6 |
-| Tiros a puerta / partido | 2,8 | 3,3 | 4,2 | 4,0 |
-| Tiros recibidos | 15,2 | 13,5 | 13,3 | 15,6 |
-| Tiros a puerta recibidos | 4,7 | 3,3 | 4,3 | 5,1 |
+| Partidos analizados | 13 | 6 | 19 | 9 |
+| Forma (últimos 5) | VDEVD | EDVVE | VEDVD | VDVEE |
+| Balance | 5V 4E 4D | 2V 2E 2D | 8V 5E 6D | 4V 2E 3D |
+| Goles a favor / partido | 0,92 | 1,00 | 1,21 | 1,00 |
+| Goles en contra / partido | 0,85 | 1,17 | 1,16 | 1,00 |
+| Goles a favor 1ª parte | 0,31 | 0,50 | 0,63 | 0,56 |
+| Goles a favor 2ª parte | 0,62 | 0,50 | 0,58 | 0,44 |
+| Goles en contra 1ª parte | 0,38 | 0,50 | 0,53 | 0,33 |
+| Goles en contra 2ª parte | 0,46 | 0,67 | 0,63 | 0,67 |
+| Más de 1,5 goles | 62% | 67% | 68% | 67% |
+| Más de 2,5 goles | 23% | 33% | 42% | 44% |
+| Más de 3,5 goles | 8% | 17% | 16% | 0% |
+| Ambos marcan | 31% | 50% | 53% | 44% |
+| Portería a cero | 54% | 33% | 37% | 44% |
+| Se queda sin marcar | 31% | 17% | 16% | 22% |
+| xG a favor | 1,32 | 1,28 | 1,41 | 0,94 |
+| xG en contra | 1,27 | 1,31 | 1,35 | 1,66 |
+| Tiros / partido | 9,9 | 11,5 | 12,2 | 10,0 |
+| Tiros a puerta / partido | 2,8 | 3,3 | 4,2 | 4,1 |
+| Tiros recibidos | 15,2 | 13,5 | 13,3 | 15,2 |
+| Tiros a puerta recibidos | 4,7 | 3,3 | 4,1 | 4,6 |
 | Posesión media % | 45 | 48 | 50 | 47 |
-| Córners a favor | 3,6 | 4,5 | 3,9 | 2,8 |
-| Córners en contra | 5,9 | 4,7 | 4,8 | 5,8 |
-| Córners a favor 1ª parte | 2,0 | 2,3 | 1,6 | 1,4 |
+| Córners a favor | 3,6 | 4,5 | 3,8 | 2,8 |
+| Córners en contra | 5,9 | 4,7 | 5,1 | 6,1 |
+| Córners a favor 1ª parte | 2,0 | 2,3 | 1,6 | 1,3 |
 | Córners a favor 2ª parte | 1,6 | 2,2 | 2,3 | 1,4 |
-| Córners totales del partido | 9,5 | 9,2 | 8,7 | 8,5 |
-| Córners totales 1ª parte | 4,9 | 4,3 | 3,6 | 3,5 |
-| Córners totales 2ª parte | 4,6 | 4,8 | 5,1 | 5,0 |
-| Más de 8,5 córners | 54% | 50% | 50% | 50% |
-| Más de 9,5 córners | 54% | 50% | 33% | 25% |
-| Más de 10,5 córners | 46% | 33% | 22% | 12% |
+| Córners totales del partido | 9,5 | 9,2 | 8,9 | 8,9 |
+| Córners totales 1ª parte | 4,9 | 4,3 | 3,6 | 3,6 |
+| Córners totales 2ª parte | 4,6 | 4,8 | 5,3 | 5,3 |
+| Más de 8,5 córners | 54% | 50% | 53% | 56% |
+| Más de 9,5 córners | 54% | 50% | 37% | 33% |
+| Más de 10,5 córners | 46% | 33% | 26% | 22% |
 | Faltas cometidas | 10,1 | 9,7 | 10,7 | 10,9 |
-| Faltas recibidas | 14,6 | 15,7 | 13,9 | 13,5 |
-| Amarillas propias | 1,2 | 1,2 | 1,7 | 2,2 |
+| Faltas recibidas | 14,6 | 15,7 | 14,1 | 13,9 |
+| Amarillas propias | 1,2 | 1,2 | 1,7 | 2,3 |
 | Amarillas del rival | 1,8 | 2,0 | 1,7 | 1,8 |
-| Rojas / partido | 0,00 | 0,00 | 0,11 | 0,12 |
+| Rojas / partido | 0,00 | 0,00 | 0,11 | 0,11 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Lorient | Recibe Lorient | Tarjetas Lorient | Goles Lille | Recibe Lille | Tarjetas Lille |
 |---|---|---|---|---|---|---|
-| 1-15' | 0 | 1 | 2 | 4 | 4 | 0 |
+| 1-15' | 0 | 1 | 2 | 5 | 4 | 0 |
 | 16-30' | 1 | 2 | 2 | 4 | 1 | 2 |
 | 31-45' | 3 | 2 | 0 | 3 | 5 | 5 |
 | 46-60' | 4 | 2 | 1 | 0 | 3 | 6 |
-| 61-75' | 2 | 3 | 6 | 7 | 6 | 6 |
+| 61-75' | 2 | 3 | 6 | 7 | 6 | 9 |
 | 76-90' | 2 | 1 | 5 | 4 | 3 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -155,33 +155,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Lille
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | Champions League | VfB Stuttgart 0-1 Lille | fuera | 3-9 | 13 (5) - 12 (0) | 3-2 |
 | 2026-12-05 | Ligue 1 | Lille 1-1 Auxerre | casa | 9-3 | 32 (5) - 8 (3) | 2-5 |
 | 2026-11-28 | Ligue 1 | Le Mans 2-1 Lille | fuera | 3-6 | 10 (3) - 15 (5) | 6-3 |
 | 2026-11-25 | Champions League | Lille 2-1 Bayern München | casa | 3-4 | 15 (3) - 12 (7) | 0-1 |
 | 2026-11-21 | Ligue 1 | Lille 0-1 Lyon | casa | 7-7 | 14 (5) - 9 (6) | 0-1 |
 | 2026-11-08 | Ligue 1 | Rennes 1-2 Lille | fuera | 2-7 | 8 (3) - 15 (2) | 3-0 |
-| 2026-11-03 | Champions League | Bodo/Glimt 0-0 Lille | fuera | 4-3 | 9 (2) - 4 (4) | 1-0 |
 
 ## Jugadores de Lille
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| B. Özer | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 7 | 0,4 | 1 | 0 |
-| N. Ngoy | D | 17 | 1530 | 1 | 2 | 9 | 0,5 | 3 | 0,2 | 12 | 16 | 0,9 | 2 | 0 |
-| H. Haraldsson | F | 18 | 1443 | 1 | 1 | 14 | 0,8 | 6 | 0,3 | 14 | 32 | 1,8 | 2 | 0 |
-| Alexsandro Ribeiro | D | 15 | 1350 | 1 | 1 | 9 | 0,6 | 1 | 0,1 | 8 | 14 | 0,9 | 0 | 0 |
-| N. Bentaleb | M | 17 | 1317 | 0 | 1 | 13 | 0,8 | 4 | 0,2 | 16 | 11 | 0,6 | 2 | 0 |
-| B. André | M | 16 | 1203 | 0 | 0 | 13 | 0,8 | 4 | 0,2 | 23 | 23 | 1,4 | 3 | 0 |
-| N. Mukau | M | 17 | 1131 | 0 | 0 | 7 | 0,4 | 2 | 0,1 | 14 | 11 | 0,6 | 1 | 0 |
-| R. Perraud | D | 15 | 1032 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 10 | 17 | 1,1 | 3 | 0 |
+| N. Ngoy | D | 18 | 1620 | 1 | 2 | 9 | 0,5 | 3 | 0,2 | 13 | 18 | 1,0 | 3 | 0 |
+| B. Özer | G | 18 | 1620 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 7 | 0,4 | 1 | 0 |
+| H. Haraldsson | M | 19 | 1522 | 1 | 1 | 16 | 0,8 | 7 | 0,4 | 15 | 33 | 1,7 | 2 | 0 |
+| Alexsandro Ribeiro | D | 16 | 1440 | 1 | 1 | 10 | 0,6 | 2 | 0,1 | 10 | 17 | 1,1 | 1 | 0 |
+| N. Bentaleb | M | 18 | 1407 | 0 | 1 | 13 | 0,7 | 4 | 0,2 | 17 | 13 | 0,7 | 2 | 0 |
+| B. André | M | 17 | 1293 | 0 | 0 | 13 | 0,8 | 4 | 0,2 | 24 | 24 | 1,4 | 3 | 0 |
+| N. Mukau | M | 18 | 1221 | 0 | 0 | 7 | 0,4 | 2 | 0,1 | 14 | 11 | 0,6 | 1 | 0 |
+| R. Perraud | D | 16 | 1117 | 0 | 0 | 7 | 0,4 | 1 | 0,1 | 10 | 19 | 1,2 | 4 | 0 |
 | E. Mbappé | F | 14 | 869 | 2 | 1 | 17 | 1,2 | 12 | 0,9 | 12 | 16 | 1,1 | 1 | 1 |
+| A. Ueda | F | 11 | 764 | 7 | 0 | 30 | 2,7 | 15 | 1,4 | 12 | 6 | 0,5 | 0 | 0 |
 | D. Bakwa | F | 15 | 751 | 2 | 1 | 15 | 1,0 | 6 | 0,4 | 15 | 17 | 1,1 | 1 | 0 |
 | M. Goffi | D | 10 | 730 | 0 | 0 | 7 | 0,7 | 1 | 0,1 | 9 | 8 | 0,8 | 3 | 0 |
-| A. Ueda | F | 10 | 679 | 6 | 0 | 26 | 2,6 | 13 | 1,3 | 10 | 6 | 0,6 | 0 | 0 |
-| S. Diaoune | F | 11 | 617 | 3 | 2 | 19 | 1,7 | 5 | 0,5 | 8 | 13 | 1,2 | 0 | 0 |
-| C. Verdonk | D | 14 | 596 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 14 | 3 | 0,2 | 2 | 0 |
+| S. Diaoune | M | 12 | 706 | 3 | 3 | 21 | 1,8 | 6 | 0,5 | 9 | 16 | 1,3 | 0 | 0 |
+| C. Verdonk | D | 15 | 601 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 15 | 3 | 0,2 | 2 | 0 |
 | Tiago Santos | D | 7 | 562 | 2 | 0 | 9 | 1,3 | 6 | 0,9 | 7 | 15 | 2,1 | 0 | 0 |
-| O. Giroud | F | 17 | 524 | 3 | 2 | 14 | 0,8 | 5 | 0,3 | 5 | 6 | 0,4 | 2 | 0 |
+| O. Giroud | F | 18 | 525 | 3 | 2 | 14 | 0,8 | 5 | 0,3 | 5 | 6 | 0,3 | 2 | 0 |
 | T. Nianzou | D | 7 | 505 | 0 | 1 | 4 | 0,6 | 1 | 0,1 | 3 | 4 | 0,6 | 0 | 1 |
-| M. Kjærgaard | M | 12 | 346 | 0 | 2 | 7 | 0,6 | 2 | 0,2 | 3 | 3 | 0,2 | 2 | 0 |
+| M. Kjærgaard | M | 13 | 357 | 0 | 2 | 8 | 0,6 | 2 | 0,2 | 3 | 3 | 0,2 | 2 | 0 |
+| I. Cossier | D | 7 | 321 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 5 | 0,7 | 1 | 0 |
 | B. Önal | F | 8 | 266 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 3 | 5 | 0,6 | 1 | 0 |
-| I. Cossier | D | 6 | 231 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 4 | 0,7 | 1 | 0 |

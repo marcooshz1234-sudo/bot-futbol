@@ -1,7 +1,7 @@
 # Liverpool – Bournemouth
 **Carabao Cup** · Quarter-finals · 15/12/2026 20:45 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 11:00_
@@ -49,53 +49,53 @@ _Actualizadas: 09/12 11:00_
 ## Estadísticas de equipo
 | | Liverpool (total) | Liverpool en casa | Bournemouth (total) | Bournemouth fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 11 | 21 | 9 |
-| Forma (últimos 5) | DVEVV | VVDEV | DEVVV | VVVVV |
-| Balance | 12V 5E 4D | 6V 3E 2D | 13V 4E 4D | 6V 1E 2D |
-| Goles a favor / partido | 2,00 | 1,82 | 1,90 | 2,00 |
-| Goles en contra / partido | 1,29 | 1,18 | 0,95 | 1,56 |
-| Goles a favor 1ª parte | 0,90 | 0,91 | 0,95 | 1,00 |
-| Goles a favor 2ª parte | 1,10 | 0,91 | 0,95 | 1,00 |
-| Goles en contra 1ª parte | 0,57 | 0,64 | 0,38 | 0,67 |
-| Goles en contra 2ª parte | 0,71 | 0,55 | 0,57 | 0,89 |
-| Más de 1,5 goles | 86% | 82% | 90% | 100% |
-| Más de 2,5 goles | 67% | 64% | 67% | 100% |
-| Más de 3,5 goles | 38% | 36% | 24% | 33% |
-| Ambos marcan | 57% | 55% | 48% | 89% |
-| Portería a cero | 29% | 27% | 43% | 11% |
-| Se queda sin marcar | 19% | 27% | 14% | 0% |
-| xG a favor | 1,92 | 1,95 | 1,98 | 1,56 |
-| xG en contra | 1,38 | 1,25 | 1,23 | 1,51 |
-| Tiros / partido | 17,3 | 16,6 | 16,6 | 12,0 |
-| Tiros a puerta / partido | 5,2 | 5,1 | 5,8 | 5,0 |
-| Tiros recibidos | 13,5 | 12,3 | 10,8 | 12,7 |
-| Tiros a puerta recibidos | 4,2 | 3,5 | 3,1 | 4,1 |
+| Partidos analizados | 22 | 12 | 21 | 9 |
+| Forma (últimos 5) | DDVEV | DVVDE | DEVVV | VVVVV |
+| Balance | 12V 5E 5D | 6V 3E 3D | 13V 4E 4D | 6V 1E 2D |
+| Goles a favor / partido | 1,95 | 1,75 | 1,90 | 2,00 |
+| Goles en contra / partido | 1,32 | 1,25 | 0,95 | 1,56 |
+| Goles a favor 1ª parte | 0,86 | 0,83 | 0,95 | 1,00 |
+| Goles a favor 2ª parte | 1,09 | 0,92 | 0,95 | 1,00 |
+| Goles en contra 1ª parte | 0,55 | 0,58 | 0,38 | 0,67 |
+| Goles en contra 2ª parte | 0,77 | 0,67 | 0,57 | 0,89 |
+| Más de 1,5 goles | 86% | 83% | 90% | 100% |
+| Más de 2,5 goles | 68% | 67% | 67% | 100% |
+| Más de 3,5 goles | 36% | 33% | 24% | 33% |
+| Ambos marcan | 59% | 58% | 48% | 89% |
+| Portería a cero | 27% | 25% | 43% | 11% |
+| Se queda sin marcar | 18% | 25% | 14% | 0% |
+| xG a favor | 1,94 | 1,97 | 1,98 | 1,56 |
+| xG en contra | 1,39 | 1,27 | 1,23 | 1,51 |
+| Tiros / partido | 17,5 | 17,0 | 16,6 | 12,0 |
+| Tiros a puerta / partido | 5,3 | 5,2 | 5,8 | 5,0 |
+| Tiros recibidos | 13,5 | 12,4 | 10,8 | 12,7 |
+| Tiros a puerta recibidos | 4,1 | 3,5 | 3,1 | 4,1 |
 | Posesión media % | 55 | 54 | 51 | 44 |
-| Córners a favor | 6,8 | 6,8 | 5,6 | 4,9 |
-| Córners en contra | 4,6 | 4,8 | 3,9 | 4,7 |
-| Córners a favor 1ª parte | 3,7 | 3,6 | 2,8 | 2,8 |
-| Córners a favor 2ª parte | 3,0 | 3,2 | 2,8 | 2,1 |
+| Córners a favor | 6,8 | 6,9 | 5,6 | 4,9 |
+| Córners en contra | 4,5 | 4,7 | 3,9 | 4,7 |
+| Córners a favor 1ª parte | 3,7 | 3,7 | 2,8 | 2,8 |
+| Córners a favor 2ª parte | 3,1 | 3,2 | 2,8 | 2,1 |
 | Córners totales del partido | 11,3 | 11,6 | 9,5 | 9,6 |
 | Córners totales 1ª parte | 5,9 | 5,4 | 4,1 | 4,1 |
-| Córners totales 2ª parte | 5,4 | 6,3 | 5,3 | 5,4 |
-| Más de 8,5 córners | 76% | 82% | 57% | 67% |
-| Más de 9,5 córners | 71% | 73% | 48% | 44% |
-| Más de 10,5 córners | 67% | 73% | 29% | 44% |
-| Faltas cometidas | 12,7 | 13,2 | 13,2 | 14,3 |
+| Córners totales 2ª parte | 5,4 | 6,2 | 5,3 | 5,4 |
+| Más de 8,5 córners | 77% | 83% | 57% | 67% |
+| Más de 9,5 córners | 73% | 75% | 48% | 44% |
+| Más de 10,5 córners | 68% | 75% | 29% | 44% |
+| Faltas cometidas | 12,9 | 13,4 | 13,2 | 14,3 |
 | Faltas recibidas | 10,0 | 9,6 | 12,9 | 12,3 |
-| Amarillas propias | 1,9 | 1,8 | 2,4 | 2,6 |
-| Amarillas del rival | 1,9 | 1,7 | 2,3 | 2,2 |
-| Rojas / partido | 0,10 | 0,09 | 0,10 | 0,22 |
+| Amarillas propias | 2,0 | 1,9 | 2,4 | 2,6 |
+| Amarillas del rival | 2,0 | 1,9 | 2,3 | 2,2 |
+| Rojas / partido | 0,09 | 0,08 | 0,10 | 0,22 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Liverpool | Recibe Liverpool | Tarjetas Liverpool | Goles Bournemouth | Recibe Bournemouth | Tarjetas Bournemouth |
 |---|---|---|---|---|---|---|
 | 1-15' | 7 | 2 | 4 | 7 | 2 | 2 |
-| 16-30' | 6 | 7 | 6 | 4 | 3 | 11 |
+| 16-30' | 6 | 7 | 7 | 4 | 3 | 11 |
 | 31-45' | 7 | 3 | 5 | 9 | 3 | 11 |
-| 46-60' | 7 | 1 | 12 | 7 | 4 | 6 |
-| 61-75' | 8 | 7 | 7 | 4 | 4 | 10 |
-| 76-90' | 8 | 7 | 11 | 9 | 4 | 14 |
+| 46-60' | 8 | 1 | 12 | 7 | 4 | 6 |
+| 61-75' | 8 | 7 | 8 | 4 | 4 | 10 |
+| 76-90' | 8 | 9 | 12 | 9 | 4 | 14 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -113,35 +113,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Liverpool
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | Champions League | Liverpool 1-2 FC Porto | casa | 8-3 | 21 (7) - 14 (3) | 3-4 |
 | 2026-12-05 | Premier League | Chelsea 3-0 Liverpool | fuera | 3-7 | 9 (2) - 23 (10) | 3-4 |
 | 2026-12-02 | Premier League | Liverpool 2-1 Sunderland | casa | 10-2 | 27 (7) - 10 (2) | 1-1 |
 | 2026-11-29 | Premier League | Everton 1-1 Liverpool | fuera | 9-5 | 21 (3) - 14 (4) | 1-2 |
 | 2026-11-25 | Champions League | Club Brugge KV 0-3 Liverpool | fuera | 4-8 | 13 (4) - 17 (5) | 0-0 |
 | 2026-11-22 | Premier League | Liverpool 4-0 Manchester United | casa | 15-5 | 28 (11) - 10 (3) | 1-0 |
-| 2026-11-08 | Premier League | Crystal Palace 1-3 Liverpool | fuera | 7-4 | 20 (8) - 19 (7) | 4-2 |
 
 ## Jugadores de Liverpool
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Alisson Becker | G | 19 | 1710 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 1 | 0 |
-| J. Jacquet | D | 21 | 1694 | 0 | 0 | 10 | 0,5 | 2 | 0,1 | 21 | 13 | 0,6 | 2 | 0 |
+| Alisson Becker | G | 20 | 1800 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 2 | 0 |
+| J. Jacquet | D | 22 | 1784 | 0 | 0 | 11 | 0,5 | 2 | 0,1 | 22 | 16 | 0,7 | 3 | 0 |
 | V. van Dijk | D | 20 | 1647 | 0 | 0 | 16 | 0,8 | 5 | 0,2 | 13 | 8 | 0,4 | 3 | 0 |
-| F. Wirtz | M | 20 | 1517 | 5 | 6 | 35 | 1,8 | 16 | 0,8 | 27 | 19 | 0,9 | 1 | 0 |
-| M. Kerkez | D | 18 | 1404 | 0 | 0 | 4 | 0,2 | 1 | 0,1 | 28 | 27 | 1,5 | 4 | 0 |
-| R. Araújo | D | 20 | 1401 | 2 | 1 | 18 | 0,9 | 5 | 0,2 | 11 | 3 | 0,1 | 5 | 0 |
-| A. Mac Allister | M | 21 | 1381 | 5 | 1 | 32 | 1,5 | 11 | 0,5 | 23 | 19 | 0,9 | 7 | 0 |
-| A. Isak | F | 19 | 1313 | 10 | 1 | 45 | 2,4 | 17 | 0,9 | 5 | 11 | 0,6 | 1 | 0 |
-| D. Szoboszlai | M | 16 | 1230 | 5 | 2 | 35 | 2,2 | 15 | 0,9 | 20 | 9 | 0,6 | 1 | 0 |
-| B. Barcola | M | 19 | 1191 | 4 | 4 | 35 | 1,8 | 10 | 0,5 | 17 | 6 | 0,3 | 4 | 1 |
-| C. Gakpo | M | 12 | 898 | 3 | 6 | 17 | 1,4 | 7 | 0,6 | 15 | 16 | 1,3 | 0 | 0 |
-| R. Ngumoha | F | 19 | 897 | 1 | 4 | 16 | 0,8 | 2 | 0,1 | 8 | 22 | 1,2 | 0 | 0 |
-| T. Nyoni | M | 18 | 836 | 1 | 0 | 12 | 0,7 | 1 | 0,1 | 11 | 3 | 0,2 | 2 | 0 |
-| Víctor Muñoz | M | 17 | 815 | 3 | 1 | 21 | 1,2 | 7 | 0,4 | 16 | 15 | 0,9 | 3 | 0 |
+| F. Wirtz | M | 21 | 1607 | 6 | 6 | 40 | 1,9 | 19 | 0,9 | 29 | 19 | 0,9 | 1 | 0 |
+| R. Araújo | D | 21 | 1491 | 2 | 1 | 19 | 0,9 | 5 | 0,2 | 12 | 3 | 0,1 | 5 | 0 |
+| A. Mac Allister | M | 22 | 1465 | 5 | 1 | 34 | 1,5 | 12 | 0,5 | 24 | 21 | 1,0 | 7 | 0 |
+| M. Kerkez | D | 19 | 1409 | 0 | 0 | 4 | 0,2 | 1 | 0,1 | 29 | 27 | 1,4 | 4 | 0 |
+| A. Isak | F | 20 | 1338 | 10 | 1 | 47 | 2,4 | 17 | 0,8 | 5 | 11 | 0,6 | 1 | 0 |
+| B. Barcola | M | 20 | 1264 | 4 | 5 | 38 | 1,9 | 12 | 0,6 | 17 | 7 | 0,3 | 4 | 1 |
+| D. Szoboszlai | M | 17 | 1236 | 5 | 2 | 35 | 2,1 | 15 | 0,9 | 20 | 9 | 0,5 | 1 | 0 |
+| R. Ngumoha | M | 20 | 962 | 1 | 4 | 17 | 0,8 | 3 | 0,1 | 9 | 23 | 1,1 | 1 | 0 |
+| T. Nyoni | M | 19 | 926 | 1 | 0 | 13 | 0,7 | 1 | 0,1 | 13 | 3 | 0,2 | 2 | 0 |
+| C. Gakpo | F | 13 | 915 | 3 | 6 | 17 | 1,3 | 7 | 0,5 | 15 | 17 | 1,3 | 0 | 0 |
+| Víctor Muñoz | F | 18 | 840 | 3 | 1 | 21 | 1,2 | 7 | 0,4 | 17 | 15 | 0,8 | 3 | 0 |
 | R. Gravenberch | M | 12 | 663 | 0 | 1 | 6 | 0,5 | 3 | 0,2 | 13 | 11 | 0,9 | 2 | 1 |
+| K. Tsimikas | D | 11 | 577 | 0 | 3 | 3 | 0,3 | 1 | 0,1 | 11 | 7 | 0,6 | 0 | 0 |
 | J. Frimpong | D | 12 | 575 | 1 | 2 | 3 | 0,2 | 1 | 0,1 | 10 | 4 | 0,3 | 2 | 0 |
-| L. Koumas | F | 19 | 493 | 1 | 1 | 10 | 0,5 | 6 | 0,3 | 9 | 4 | 0,2 | 1 | 0 |
-| K. Tsimikas | D | 10 | 492 | 0 | 3 | 2 | 0,2 | 1 | 0,1 | 11 | 7 | 0,7 | 0 | 0 |
-| J. Gomez | D | 10 | 271 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 2 | 3 | 0,3 | 0 | 0 |
+| L. Koumas | F | 20 | 558 | 1 | 1 | 12 | 0,6 | 6 | 0,3 | 14 | 4 | 0,2 | 1 | 0 |
+| J. Gomez | D | 11 | 361 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 3 | 4 | 0,4 | 0 | 0 |
 | G. Mamardashvili | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,5 | 0 | 0 |
 
 ## Últimos partidos de Bournemouth

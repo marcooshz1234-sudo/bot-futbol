@@ -9458,7 +9458,12 @@
   "analisis": {
    "liga": "UEFA Champions League",
    "prob_cuota": 0.781
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   4
+  ]
  },
  {
   "tipster": "Tipster Pérez",
@@ -9482,7 +9487,12 @@
   "analisis": {
    "liga": "UEFA Champions League",
    "prob_cuota": 0.833
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "MERIDIANPICKS 🌐",
@@ -9530,7 +9540,12 @@
   "analisis": {
    "liga": "UEFA Champions League",
    "prob_cuota": 0.526
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "PABLO ANALISTA",
@@ -9554,7 +9569,12 @@
    "liga": "UEFA Champions League",
    "cuota_bet365": 1.91,
    "prob_cuota": 0.526
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   4
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -9577,7 +9597,12 @@
   "analisis": {
    "liga": "UEFA Champions League",
    "prob_cuota": 0.637
-  }
+  },
+  "estado": null,
+  "marcador": [
+   2,
+   2
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -9597,7 +9622,12 @@
    "liga": "UEFA Champions League",
    "cuota_bet365": 1.22,
    "prob_cuota": 0.82
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   4
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -9617,7 +9647,12 @@
    "liga": "UEFA Champions League",
    "cuota_bet365": 1.44,
    "prob_cuota": 0.694
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   2
+  ]
  },
  {
   "tipster": "MERIDIANPICKS 🌐",
@@ -9637,7 +9672,12 @@
    "liga": "UEFA Champions League",
    "cuota_bet365": 1.5,
    "prob_cuota": 0.546
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   4,
+   0
+  ]
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -9657,7 +9697,12 @@
    "liga": "UEFA Champions League",
    "cuota_bet365": 1.5,
    "prob_cuota": 0.455
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -9677,7 +9722,12 @@
    "liga": "UEFA Champions League",
    "cuota_bet365": 1.4,
    "prob_cuota": 0.455
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -9697,6 +9747,11 @@
    "liga": "UEFA Champions League",
    "cuota_bet365": 1.14,
    "prob_cuota": 0.645
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   2
+  ]
  }
 ]

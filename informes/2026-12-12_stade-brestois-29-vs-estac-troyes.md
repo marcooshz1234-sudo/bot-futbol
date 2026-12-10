@@ -1,10 +1,10 @@
 # Stade Brestois 29 – Estac Troyes
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Stade Francis-Le-Blé
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 21:49_
+_Actualizadas: 10/12 04:09_
 
 - **1X2:** 1 **1.75**  ·  X **3.60**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.28**  ·  X2 **2.00**
@@ -119,7 +119,8 @@ _Actualizadas: 09/12 21:49_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Stade Brestois 29:** M. Diambou (baja, Muscle Injury); R. Le Guen (baja, Broken Leg); B. Locko (duda, Injury)
+**Estac Troyes:** N. Donkor (baja, Injury); P. Gozzi (baja, Hamstring Injury); Y. Kone (baja, Knee Injury); J. Le Douaron (baja, Calf Injury); Y. Titi (baja, Muscle Injury); I. Boura (duda, Muscle Injury); R. Ripart (duda, Injury)
 
 ## Enfrentamientos directos recientes
 - 2025-02-04 · Coupe de France: Estac Troyes 1-2 Stade Brestois 29

@@ -17638,7 +17638,8 @@
   "movimiento": null,
   "ventaja": 0.276,
   "prob_aprendida": 0.488,
-  "acierto": null
+  "acierto": true,
+  "marcador": "0-2"
  },
  "1550236|Match Winner|Away": {
   "partido_id": 1550236,
@@ -17659,7 +17660,7 @@
   "valor_mercado": -0.023,
   "movimiento": -0.087,
   "ventaja": 0.174,
-  "prob_aprendida": 0.541,
+  "prob_aprendida": 0.535,
   "acierto": null
  },
  "1557498|Away Corners Over/Under|Over 2.5": {
@@ -17704,7 +17705,7 @@
   "valor_mercado": -0.028,
   "movimiento": -0.044,
   "ventaja": 0.029,
-  "prob_aprendida": 0.662,
+  "prob_aprendida": 0.658,
   "acierto": null
  },
  "1550224|Shots.1x2|Away": {
@@ -17839,7 +17840,8 @@
   "movimiento": -0.022,
   "ventaja": 0.256,
   "prob_aprendida": 0.532,
-  "acierto": null
+  "acierto": false,
+  "marcador": "2-0"
  },
  "1636297|To Win Either Half|Home": {
   "partido_id": 1636297,
@@ -17851,16 +17853,16 @@
   "opcion": "Home",
   "tipo": "resultado",
   "texto": "Marseille gana alguna de las dos partes",
-  "cuota": 1.62,
+  "cuota": 1.73,
   "frecuencia": 0.8,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.03,
-  "movimiento": -0.064,
-  "ventaja": 0.183,
-  "prob_aprendida": 0.682,
+  "valor_mercado": 0.018,
+  "movimiento": 0.0,
+  "ventaja": 0.222,
+  "prob_aprendida": 0.656,
   "acierto": null
  },
  "1563323|Match Winner|Home": {
@@ -17896,15 +17898,15 @@
   "tipo": "resultado",
   "texto": "Blackburn gana alguna de las dos partes",
   "cuota": 1.62,
-  "frecuencia": 0.8,
+  "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
   "valor_mercado": -0.018,
   "movimiento": null,
-  "ventaja": 0.183,
-  "prob_aprendida": 0.665,
+  "ventaja": 0.133,
+  "prob_aprendida": 0.655,
   "acierto": null
  },
  "1563331|To Win Either Half|Home": {
@@ -17992,7 +17994,7 @@
   "valor_mercado": 0.025,
   "movimiento": -0.035,
   "ventaja": 0.201,
-  "prob_aprendida": 0.479,
+  "prob_aprendida": 0.485,
   "acierto": null
  },
  "1570490|Total - Away|Over 0.5": {
@@ -18014,7 +18016,7 @@
   "valor_mercado": -0.043,
   "movimiento": null,
   "ventaja": 0.244,
-  "prob_aprendida": 0.57,
+  "prob_aprendida": 0.567,
   "acierto": null
  },
  "1550232|Corners Over Under|Over 8.5": {
@@ -18036,7 +18038,7 @@
   "valor_mercado": 0.025,
   "movimiento": null,
   "ventaja": 0.151,
-  "prob_aprendida": 0.54,
+  "prob_aprendida": 0.549,
   "acierto": null
  },
  "1570485|Away Corners Over/Under|Over 4.5": {
@@ -18058,7 +18060,7 @@
   "valor_mercado": 0.075,
   "movimiento": null,
   "ventaja": 0.211,
-  "prob_aprendida": 0.473,
+  "prob_aprendida": 0.478,
   "acierto": null
  },
  "1563313|Home Team Total Cards|Over 1.5": {
@@ -18095,15 +18097,15 @@
   "tipo": "corners",
   "texto": "West Ham hace más córners",
   "cuota": 1.28,
-  "frecuencia": 0.8,
+  "frecuencia": 0.85,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.015,
+  "valor_mercado": 0.041,
   "movimiento": null,
-  "ventaja": 0.019,
-  "prob_aprendida": 0.698,
+  "ventaja": 0.069,
+  "prob_aprendida": 0.694,
   "acierto": null
  },
  "1563332|Away Corners Over/Under|Over 4.5": {
@@ -18125,7 +18127,7 @@
   "valor_mercado": 0.044,
   "movimiento": null,
   "ventaja": 0.201,
-  "prob_aprendida": 0.484,
+  "prob_aprendida": 0.49,
   "acierto": null
  },
  "1635749|Home Team Total Cards|Over 1.5": {
@@ -18171,7 +18173,8 @@
   "movimiento": null,
   "ventaja": 0.213,
   "prob_aprendida": 0.498,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-4"
  },
  "1552852|Away Corners Over/Under|Over 2.5": {
   "partido_id": 1552852,
@@ -18214,7 +18217,7 @@
   "valor_mercado": 0.071,
   "movimiento": null,
   "ventaja": 0.251,
-  "prob_aprendida": 0.482,
+  "prob_aprendida": 0.486,
   "acierto": null
  },
  "1635749|Total Corners (1st Half)|Over 4.5": {
@@ -18328,7 +18331,7 @@
   "valor_mercado": -0.049,
   "movimiento": null,
   "ventaja": 0.272,
-  "prob_aprendida": 0.627,
+  "prob_aprendida": 0.63,
   "acierto": null
  },
  "1636263|Home Corners Over/Under|Over 2.5": {
@@ -18350,7 +18353,7 @@
   "valor_mercado": 0.059,
   "movimiento": null,
   "ventaja": 0.183,
-  "prob_aprendida": 0.6,
+  "prob_aprendida": 0.606,
   "acierto": null
  },
  "1636216|Home Corners Over/Under|Over 2.5": {
@@ -18372,7 +18375,7 @@
   "valor_mercado": 0.047,
   "movimiento": null,
   "ventaja": 0.113,
-  "prob_aprendida": 0.593,
+  "prob_aprendida": 0.599,
   "acierto": null
  },
  "1570059|Corners Over Under|Over 8.5": {
@@ -18385,16 +18388,16 @@
   "opcion": "Over 8.5",
   "tipo": "corners",
   "texto": "Más de 8,5 córners en Cadiz–Sabadell",
-  "cuota": 1.73,
+  "cuota": 1.78,
   "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.018,
-  "movimiento": -0.028,
-  "ventaja": 0.172,
-  "prob_aprendida": 0.577,
+  "valor_mercado": 0.047,
+  "movimiento": 0.0,
+  "ventaja": 0.188,
+  "prob_aprendida": 0.566,
   "acierto": null
  },
  "1575565|Corners Over Under|Over 9.5": {
@@ -18416,7 +18419,7 @@
   "valor_mercado": -0.011,
   "movimiento": null,
   "ventaja": 0.187,
-  "prob_aprendida": 0.564,
+  "prob_aprendida": 0.571,
   "acierto": null
  },
  "1570068|Away Corners Over/Under|Over 3.5": {
@@ -18438,7 +18441,7 @@
   "valor_mercado": -0.036,
   "movimiento": null,
   "ventaja": 0.195,
-  "prob_aprendida": 0.549,
+  "prob_aprendida": 0.553,
   "acierto": null
  },
  "1636237|Away Corners Over/Under|Over 2.5": {
@@ -18457,10 +18460,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.11,
+  "valor_mercado": 0.157,
   "movimiento": null,
   "ventaja": 0.147,
-  "prob_aprendida": 0.489,
+  "prob_aprendida": 0.494,
   "acierto": null
  },
  "1636281|Away Team Total Cards|Over 1.5": {
@@ -18479,10 +18482,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.036,
+  "valor_mercado": 0.068,
   "movimiento": null,
   "ventaja": 0.172,
-  "prob_aprendida": 0.461,
+  "prob_aprendida": 0.462,
   "acierto": null
  },
  "1570489|Both Teams Score|Yes": {
@@ -18504,7 +18507,7 @@
   "valor_mercado": 0.017,
   "movimiento": 0.08,
   "ventaja": 0.229,
-  "prob_aprendida": 0.588,
+  "prob_aprendida": 0.586,
   "acierto": null
  },
  "1557513|Home Team Total Cards|Over 1.5": {
@@ -18526,7 +18529,7 @@
   "valor_mercado": null,
   "movimiento": null,
   "ventaja": 0.222,
-  "prob_aprendida": 0.535,
+  "prob_aprendida": 0.54,
   "acierto": null
  },
  "1557514|Away Corners Over/Under|Over 3.5": {
@@ -18548,7 +18551,7 @@
   "valor_mercado": 0.029,
   "movimiento": null,
   "ventaja": 0.194,
-  "prob_aprendida": 0.489,
+  "prob_aprendida": 0.495,
   "acierto": null
  },
  "1636230|Corners 1x2|Home": {
@@ -18583,16 +18586,16 @@
   "opcion": "Over 1.5",
   "tipo": "tarjetas",
   "texto": "Real Sociedad ve más de 1,5 tarjetas",
-  "cuota": 1.62,
+  "cuota": 1.73,
   "frecuencia": 0.8,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.032,
-  "movimiento": null,
-  "ventaja": 0.183,
-  "prob_aprendida": 0.563,
+  "valor_mercado": 0.006,
+  "movimiento": 0.068,
+  "ventaja": 0.222,
+  "prob_aprendida": 0.585,
   "acierto": null
  },
  "1636322|Total - Away|Over 0.5": {
@@ -18633,7 +18636,7 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.102,
+  "valor_mercado": -0.074,
   "movimiento": null,
   "ventaja": 0.098,
   "prob_aprendida": 0.608,
@@ -18658,7 +18661,7 @@
   "valor_mercado": -0.028,
   "movimiento": null,
   "ventaja": 0.172,
-  "prob_aprendida": 0.625,
+  "prob_aprendida": 0.627,
   "acierto": null
  },
  "1563328|Home Team Total Cards|Over 1.5": {
@@ -18677,10 +18680,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": null,
+  "valor_mercado": -0.032,
   "movimiento": null,
   "ventaja": 0.083,
-  "prob_aprendida": 0.535,
+  "prob_aprendida": 0.626,
   "acierto": null
  },
  "1563323|Home Team Total Cards|Over 1.5": {
@@ -18724,7 +18727,7 @@
   "valor_mercado": 0.018,
   "movimiento": null,
   "ventaja": 0.222,
-  "prob_aprendida": 0.519,
+  "prob_aprendida": 0.521,
   "acierto": null
  },
  "1576565|Away Corners Over/Under|Over 3.5": {
@@ -18746,7 +18749,7 @@
   "valor_mercado": 0.048,
   "movimiento": null,
   "ventaja": 0.268,
-  "prob_aprendida": 0.501,
+  "prob_aprendida": 0.508,
   "acierto": null
  },
  "1635610|Offsides Away Total|Over 1.5": {
@@ -18769,6 +18772,73 @@
   "movimiento": -0.205,
   "ventaja": 0.251,
   "prob_aprendida": 0.5,
+  "acierto": true,
+  "marcador": "2-4"
+ },
+ "1636467|Total - Home|Over 0.5": {
+  "partido_id": 1636467,
+  "fecha": "2026-12-10T18:45",
+  "competicion": "Conference",
+  "local": "Riga",
+  "visitante": "Atalanta",
+  "mercado": "Total - Home",
+  "opcion": "Over 0.5",
+  "tipo": "goles",
+  "texto": "Riga marca",
+  "cuota": 1.44,
+  "frecuencia": 0.85,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": -0.04,
+  "movimiento": 0.029,
+  "ventaja": 0.156,
+  "prob_aprendida": 0.706,
+  "acierto": null
+ },
+ "1565327|Match Winner|Home": {
+  "partido_id": 1565327,
+  "fecha": "2026-12-12T16:00",
+  "competicion": "Liga I",
+  "local": "Corvinul Hunedoara",
+  "visitante": "FC Botosani",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "tipo": "resultado",
+  "texto": "Gana el Corvinul Hunedoara",
+  "cuota": 1.75,
+  "frecuencia": 0.65,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": -0.028,
+  "movimiento": null,
+  "ventaja": 0.079,
+  "prob_aprendida": 0.668,
+  "acierto": null
+ },
+ "1563329|ShotOnTarget 1x2|Away": {
+  "partido_id": 1563329,
+  "fecha": "2026-12-12T13:30",
+  "competicion": "Championship",
+  "local": "Preston",
+  "visitante": "Middlesbrough",
+  "mercado": "ShotOnTarget 1x2",
+  "opcion": "Away",
+  "tipo": "tiros a puerta",
+  "texto": "Middlesbrough hace más tiros a puerta",
+  "cuota": 1.3,
+  "frecuencia": 0.8,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": null,
+  "movimiento": null,
+  "ventaja": 0.031,
+  "prob_aprendida": 0.493,
   "acierto": null
  }
 }

@@ -1,13 +1,13 @@
 # Brighton – Monaco
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · American Express Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 17:01_
+_Actualizadas: 10/12 04:08_
 
 - **1X2:** 1 **1.48**  ·  X **4.75**  ·  2 **5.50**
-- **Doble oportunidad:** 1X **1.17**  ·  12 **1.18**  ·  X2 **2.50**
+- **Doble oportunidad:** 1X **1.14**  ·  12 **1.18**  ·  X2 **2.62**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
@@ -30,8 +30,8 @@ _Actualizadas: 09/12 17:01_
     - 1,5: más **3.50** · menos **1.28**
     - 2,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
-    - 9,5: más **2.00** · menos **1.80**
-- **Córners 1X2:** 1 **1.44**  ·  X **8.50**  ·  2 **3.20**
+    - 9,5: más **1.91** · menos **1.80**
+- **Córners 1X2:** 1 **1.36**  ·  X **9.00**  ·  2 **3.60**
 - **Tarjetas más/menos:**
     - 3,5: más **1.67** · menos **2.10**
 - **1X2 descanso:** 1 **1.95**  ·  X **2.50**  ·  2 **6.00**
@@ -48,10 +48,10 @@ _Actualizadas: 09/12 17:01_
 - **Results/Both Teams Score:** Home/Yes **3.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **9.50**  ·  Home/No **2.62**  ·  Draw/No **17.00**  ·  Away/No **11.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **2.88**
 - **Home Corners Over/Under:**
-    - 5,5: más **1.83** · menos **1.83**
+    - 5,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
-    - 3,5: más **1.83** · menos **1.83**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
+    - 3,5: más **2.00** · menos **1.73**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
 - **Home Team Total Cards:**
     - 1,5: más **1.73** · menos **2.00**
 - **Away Team Total Cards:**

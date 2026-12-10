@@ -1,10 +1,10 @@
 # Paris Saint Germain – Paris FC
 **Ligue 1** · Regular Season - 14 · 12/12/2026 17:15 (hora España) · Parc des Princes
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 21:49_
+_Actualizadas: 10/12 04:09_
 
 - **1X2:** 1 **1.40**  ·  X **5.00**  ·  2 **6.25**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.17**  ·  X2 **2.75**
@@ -113,7 +113,8 @@ _Actualizadas: 09/12 21:49_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Paris FC:** N. Sangui (baja, Muscle Bruise)
+**Paris Saint Germain:** D. Doue (baja, Knee Injury - ACL); K. Kvaratskhelia (baja, Knee Injury - ACL); A. Longoni (baja, Thigh Injury); S. Mayulu (baja, Red Card); F. Ruiz (baja, Thigh Injury)
+**Paris FC:** N. Sangui (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-05-17 · Ligue 1: Paris FC 2-1 Paris Saint Germain

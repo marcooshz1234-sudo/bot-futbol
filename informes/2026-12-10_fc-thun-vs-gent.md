@@ -1,21 +1,21 @@
 # FC Thun – Gent
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Visana Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 17:01_
+_Actualizadas: 10/12 04:08_
 
 - **1X2:** 1 **3.70**  ·  X **3.75**  ·  2 **1.91**
 - **Doble oportunidad:** 1X **1.83**  ·  12 **1.25**  ·  X2 **1.28**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.22** · menos **4.00**
+    - 1,5: más **1.20** · menos **4.33**
     - 2,5: más **1.70** · menos **2.10**
     - 3,5: más **2.62** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
-    - 5,5: más **11.00** · menos **1.05**
+    - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.50** · menos **1.50**
@@ -30,7 +30,7 @@ _Actualizadas: 09/12 17:01_
     - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
-    - 9,5: más **1.82** · menos **1.98**
+    - 9,5: más **1.80** · menos **1.91**
 - **Córners 1X2:** 1 **1.95**  ·  X **8.00**  ·  2 **2.05**
 - **1X2 descanso:** 1 **4.00**  ·  X **2.30**  ·  2 **2.50**
 - **Goals Over/Under - Second Half:**

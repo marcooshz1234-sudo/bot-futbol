@@ -1,12 +1,12 @@
 # Stoke City – West Brom
-**Championship** · Regular Season - 21 · 12/12/2026 13:30 (hora España) · Bet365 Stadium
+**Championship** · Regular Season - 21 · 12/12/2026 13:30 (hora España) · bet365 Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 17:01_
+_Actualizadas: 10/12 04:08_
 
-- **1X2:** 1 **2.55**  ·  X **3.25**  ·  2 **2.62**
+- **1X2:** 1 **3.00**  ·  X **3.25**  ·  2 **2.38**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.50**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.91**
 - **Goles más/menos:**
@@ -31,6 +31,7 @@ _Actualizadas: 09/12 17:01_
     - 10,5: más **2.00** · menos **1.80**
 - **Córners 1X2:** 1 **1.95**  ·  X **8.00**  ·  2 **2.05**
 - **Tarjetas más/menos:**
+    - 3,5: más **1.62** · menos **2.20**
     - 4,5: más **1.91** · menos **1.80**
 - **1X2 descanso:** 1 **3.20**  ·  X **2.10**  ·  2 **3.40**
 - **Goals Over/Under - Second Half:**
@@ -51,8 +52,10 @@ _Actualizadas: 09/12 17:01_
     - 4,5: más **1.67** · menos **2.10**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.50**  ·  Menos de 5 **2.00**  ·  Más de 4.5 **1.78**  ·  Menos de 4.5 **2.02**
 - **Home Team Total Cards:**
+    - 1,5: más **1.53** · menos **2.38**
     - 2,5: más **2.38** · menos **1.53**
 - **Away Team Total Cards:**
+    - 1,5: más **1.50** · menos **2.50**
     - 2,5: más **2.20** · menos **1.62**
 - **Total ShotOnGoal:**
     - 7,5: más **1.83** · menos **1.83**
@@ -60,7 +63,7 @@ _Actualizadas: 09/12 17:01_
 - **Total Shots:**
     - 24,5: más **1.91** · menos **1.80**
 - **Shots.1x2:** 1 **1.83**  ·  X **15.00**  ·  2 **2.00**
-- **Away Player Shots On Target Total:** Robert Bozenik **9.00**  ·  Felix Myhre **29.00**  ·  Michael Johnston **34.00**  ·  Jayson Molumby **51.00**  ·  Chris Mepham **26.00**  ·  Ethan Galbraith **101.00**  ·  Luke Graham **17.00**  ·  Tammer Bany **26.00**  ·  Luca Bombino **67.00**  ·  Callum Styles **126.00**  ·  Ousmane Diakite **51.00**  ·  Sam Gallagher **9.50**  ·  Million Manhoef **34.00**  ·  Jun-ho Bae **51.00**  ·  Ben Pearson **101.00**  ·  Eric Junior Bocat **34.00**  ·  Junior Tchamadeu **67.00**  ·  Ben Gibson **17.00**  ·  Ben Wilmot **13.00**  ·  Freddie Anderson **15.00**  ·  Nathaniel Phillips **15.00**  ·  Svante Ingelsson **67.00**  ·  Rabby Nzingoula **34.00**  ·  Brayann Pereira **26.00**  ·  Aune Heggebo **10.00**  ·  Jack McGlynn **29.00**  ·  George Campbell **21.00**  ·  Kareem Tunde **29.00**  ·  Djibril Soumare **29.00**  ·  Matthew Crowther **29.00**  ·  Alfie Maughan **41.00**  ·  Rio Parmar **23.00**  ·  Justin Devenny **21.00**  ·  Aaron Cresswell **101.00**  ·  Toby Collyer **51.00**  ·  Bosun Lawal **17.00**  ·  Harry Whitwell **34.00**  ·  Ben Johnson **51.00**  ·  Conor Townsend **126.00**  ·  George Hirst **11.00**  ·  Barney Stewart **15.00**  ·  Lamine Cisse **21.00**  ·  Jimmy-Jay Morgan **15.00**  ·  Maksym Talovierov **19.00**
+- **Away Player Shots On Target Total:** Robert Bozenik **9.50**  ·  Felix Myhre **29.00**  ·  Michael Johnston **34.00**  ·  Jayson Molumby **51.00**  ·  Chris Mepham **21.00**  ·  Ethan Galbraith **101.00**  ·  Luke Graham **21.00**  ·  Tammer Bany **26.00**  ·  Luca Bombino **81.00**  ·  Callum Styles **151.00**  ·  Ousmane Diakite **51.00**  ·  Sam Gallagher **10.00**  ·  Million Manhoef **41.00**  ·  Jun-ho Bae **67.00**  ·  Ben Pearson **126.00**  ·  Eric Junior Bocat **41.00**  ·  Junior Tchamadeu **81.00**  ·  Ben Gibson **19.00**  ·  Ben Wilmot **17.00**  ·  Freddie Anderson **17.00**  ·  Nathaniel Phillips **13.00**  ·  Svante Ingelsson **81.00**  ·  Rabby Nzingoula **34.00**  ·  Brayann Pereira **23.00**  ·  Aune Heggebo **10.00**  ·  Jack McGlynn **34.00**  ·  George Campbell **19.00**  ·  Kareem Tunde **29.00**  ·  Djibril Soumare **34.00**  ·  Matthew Crowther **29.00**  ·  Alfie Maughan **41.00**  ·  Rio Parmar **23.00**  ·  Justin Devenny **23.00**  ·  Aaron Cresswell **126.00**  ·  Toby Collyer **51.00**  ·  Bosun Lawal **17.00**  ·  Harry Whitwell **41.00**  ·  Ben Johnson **67.00**  ·  Conor Townsend **101.00**  ·  George Hirst **12.00**  ·  Barney Stewart **15.00**  ·  Lamine Cisse **21.00**  ·  Jimmy-Jay Morgan **13.00**  ·  Maksym Talovierov **21.00**
 - **Away Player Shots Total:**
     - 11,5: más **1.80** · menos **1.91**
 - **Home Player Shots:** Jack McGlynn - 1 **1.10**  ·  Jack McGlynn - 2 **1.44**  ·  Jack McGlynn - 3 **2.25**  ·  Jack McGlynn - 4 **4.33**  ·  Jack McGlynn - 5 **9.00**  ·  Jack McGlynn - 6 **19.00**  ·  Jack McGlynn - 7 **21.00**  ·  George Hirst - 1 **1.12**  ·  Robert Bozenik - 1 **1.08**  ·  Sam Gallagher - 1 **1.18**  ·  Lamine Cisse - 1 **1.06**  ·  Million Manhoef - 1 **1.18**  ·  Jun-Ho Bae - 1 **1.33**  ·  Tomas Rigo - 1 **1.30**  ·  Djibril Soumare - 1 **1.50**  ·  Ethan Galbraith - 1 **1.28**  ·  Svante Ingelsson - 1 **1.44**  ·  Ben Johnson - 1 **1.44**  ·  Bosun Lawal - 1 **1.62**  ·  Eric Junior Bocat - 1 **1.30**  ·  Ben Pearson - 1 **2.50**  ·  Ben Wilmot - 1 **2.10**  ·  Ben Gibson - 1 **2.00**  ·  Junior Tchamadeu - 1 **2.50**  ·  Luke Graham - 1 **2.75**  ·  Maksym Talovierov - 1 **2.00**  ·  George Hirst - 2 **1.62**  ·  Robert Bozenik - 2 **1.40**  ·  Sam Gallagher - 2 **1.80**  ·  Lamine Cisse - 2 **1.33**  ·  Million Manhoef - 2 **1.80**  ·  Jun-Ho Bae - 2 **2.38**  ·  Tomas Rigo - 2 **2.25**  ·  Djibril Soumare - 2 **3.25**  ·  Ethan Galbraith - 2 **2.20**  ·  Svante Ingelsson - 2 **2.75**  ·  Ben Johnson - 2 **3.00**  ·  Bosun Lawal - 2 **3.75**  ·  Eric Junior Bocat - 2 **2.25**  ·  Ben Pearson - 2 **9.00**  ·  Ben Wilmot - 2 **6.50**  ·  Ben Gibson - 2 **5.50**  ·  Junior Tchamadeu - 2 **9.00**  ·  Luke Graham - 2 **10.00**  ·  Maksym Talovierov - 2 **5.50**  ·  George Hirst - 3 **2.75**  ·  Robert Bozenik - 3 **2.10**  ·  Sam Gallagher - 3 **3.40**  ·  Lamine Cisse - 3 **1.91**  ·  Million Manhoef - 3 **3.40**  ·  Jun-Ho Bae - 3 **5.50**  ·  Tomas Rigo - 3 **5.00**  ·  Djibril Soumare - 3 **8.00**  ·  Ethan Galbraith - 3 **4.50**  ·  Svante Ingelsson - 3 **7.00**  ·  Ben Johnson - 3 **7.00**  ·  Bosun Lawal - 3 **10.00**  ·  Eric Junior Bocat - 3 **5.00**  ·  Ben Pearson - 3 **21.00**  ·  Ben Wilmot - 3 **19.00**  ·  George Hirst - 4 **5.50**  ·  Robert Bozenik - 4 **3.75**  ·  Sam Gallagher - 4 **7.00**  ·  Lamine Cisse - 4 **3.25**  ·  Million Manhoef - 4 **7.00**  ·  Jun-Ho Bae - 4 **13.00**  ·  Tomas Rigo - 4 **11.00**  ·  Djibril Soumare - 4 **21.00**  ·  Ethan Galbraith - 4 **11.00**  ·  George Hirst - 5 **11.00**  ·  Robert Bozenik - 5 **7.00**  ·  Sam Gallagher - 5 **15.00**  ·  Lamine Cisse - 5 **6.00**  ·  Million Manhoef - 5 **15.00**  ·  George Hirst - 6 **21.00**  ·  Robert Bozenik - 6 **15.00**  ·  Sam Gallagher - 6 **21.00**  ·  Luca Bombino - 1 **2.10**  ·  Luca Bombino - 2 **6.50**  ·  Luca Bombino - 3 **19.00**  ·  Justin Devenny - 1 **1.08**  ·  Justin Devenny - 2 **1.44**  ·  Justin Devenny - 3 **2.25**  ·  Justin Devenny - 4 **4.00**  ·  Justin Devenny - 5 **8.00**  ·  Justin Devenny - 6 **17.00**  ·  Ben Gibson - 3 **17.00**  ·  Junior Tchamadeu - 3 **21.00**  ·  Luke Graham - 3 **21.00**  ·  Maksym Talovierov - 3 **17.00**  ·  Svante Ingelsson - 4 **17.00**  ·  Bosun Lawal - 4 **21.00**  ·  George Hirst - 7 **21.00**  ·  Robert Bozenik - 7 **21.00**  ·  Lamine Cisse - 6 **13.00**  ·  Million Manhoef - 6 **21.00**  ·  Eric Junior Bocat - 4 **11.00**  ·  Ben Johnson - 4 **19.00**  ·  Ethan Galbraith - 5 **21.00**  ·  Tomas Rigo - 5 **21.00**  ·  Lamine Cisse - 7 **21.00**  ·  Justin Devenny - 7 **21.00**  ·  Eric Junior Bocat - 5 **21.00**  ·  Ben Wilmot - 4 **21.00**
@@ -73,52 +76,52 @@ _Actualizadas: 09/12 17:01_
 ## Estadísticas de equipo
 | | Stoke City (total) | Stoke City en casa | West Brom (total) | West Brom fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 12 | 22 | 12 |
-| Forma (últimos 5) | VDVVV | VVVVE | EVVVE | VVEVE |
-| Balance | 13V 3E 5D | 8V 2E 2D | 12V 6E 4D | 7V 2E 3D |
-| Goles a favor / partido | 1,48 | 1,58 | 1,73 | 1,92 |
-| Goles en contra / partido | 1,00 | 0,67 | 1,05 | 1,25 |
-| Goles a favor 1ª parte | 0,81 | 0,92 | 0,68 | 0,75 |
-| Goles a favor 2ª parte | 0,67 | 0,67 | 1,05 | 1,17 |
-| Goles en contra 1ª parte | 0,29 | 0,17 | 0,41 | 0,33 |
-| Goles en contra 2ª parte | 0,71 | 0,50 | 0,64 | 0,92 |
-| Más de 1,5 goles | 71% | 67% | 77% | 83% |
-| Más de 2,5 goles | 52% | 42% | 50% | 67% |
-| Más de 3,5 goles | 19% | 17% | 36% | 50% |
-| Ambos marcan | 57% | 42% | 68% | 75% |
-| Portería a cero | 38% | 58% | 23% | 17% |
-| Se queda sin marcar | 10% | 8% | 9% | 8% |
-| xG a favor | 1,08 | 1,24 | 1,80 | 1,69 |
-| xG en contra | 1,39 | 1,05 | 1,26 | 1,54 |
-| Tiros / partido | 12,0 | 12,7 | 13,6 | 12,0 |
+| Partidos analizados | 22 | 12 | 22 | 12 |
+| Forma (últimos 5) | DVDVV | VVVVE | EVVVE | VVEVE |
+| Balance | 13V 3E 6D | 8V 2E 2D | 12V 6E 4D | 7V 2E 3D |
+| Goles a favor / partido | 1,41 | 1,58 | 1,73 | 1,92 |
+| Goles en contra / partido | 1,05 | 0,67 | 1,05 | 1,25 |
+| Goles a favor 1ª parte | 0,77 | 0,92 | 0,68 | 0,75 |
+| Goles a favor 2ª parte | 0,64 | 0,67 | 1,05 | 1,17 |
+| Goles en contra 1ª parte | 0,36 | 0,17 | 0,41 | 0,33 |
+| Goles en contra 2ª parte | 0,68 | 0,50 | 0,64 | 0,92 |
+| Más de 1,5 goles | 73% | 67% | 77% | 83% |
+| Más de 2,5 goles | 50% | 42% | 50% | 67% |
+| Más de 3,5 goles | 18% | 17% | 36% | 50% |
+| Ambos marcan | 55% | 42% | 68% | 75% |
+| Portería a cero | 36% | 58% | 23% | 17% |
+| Se queda sin marcar | 14% | 8% | 9% | 8% |
+| xG a favor | 1,05 | 1,24 | 1,80 | 1,69 |
+| xG en contra | 1,38 | 1,05 | 1,26 | 1,54 |
+| Tiros / partido | 11,9 | 12,7 | 13,6 | 12,0 |
 | Tiros a puerta / partido | 3,9 | 4,0 | 4,6 | 4,5 |
-| Tiros recibidos | 14,1 | 11,8 | 11,6 | 13,3 |
-| Tiros a puerta recibidos | 4,2 | 3,8 | 3,6 | 4,5 |
-| Posesión media % | 46 | 49 | 56 | 53 |
-| Córners a favor | 4,1 | 4,6 | 5,6 | 5,1 |
-| Córners en contra | 5,4 | 4,3 | 5,3 | 5,5 |
+| Tiros recibidos | 14,2 | 11,8 | 11,6 | 13,3 |
+| Tiros a puerta recibidos | 4,4 | 3,8 | 3,6 | 4,5 |
+| Posesión media % | 47 | 49 | 56 | 53 |
+| Córners a favor | 4,3 | 4,6 | 5,6 | 5,1 |
+| Córners en contra | 5,3 | 4,3 | 5,3 | 5,5 |
 | Córners a favor 1ª parte | 2,4 | 2,6 | 2,5 | 2,2 |
-| Córners a favor 2ª parte | 1,7 | 2,0 | 3,1 | 2,8 |
-| Córners totales del partido | 9,5 | 8,9 | 10,9 | 10,6 |
-| Córners totales 1ª parte | 4,8 | 4,4 | 4,8 | 4,7 |
-| Córners totales 2ª parte | 4,8 | 4,5 | 6,1 | 5,9 |
-| Más de 8,5 córners | 57% | 50% | 77% | 75% |
-| Más de 9,5 córners | 48% | 33% | 64% | 67% |
-| Más de 10,5 córners | 38% | 25% | 55% | 50% |
+| Córners a favor 2ª parte | 1,9 | 2,0 | 3,1 | 2,8 |
+| Córners totales del partido | 9,6 | 8,9 | 10,9 | 10,6 |
+| Córners totales 1ª parte | 4,7 | 4,4 | 4,8 | 4,7 |
+| Córners totales 2ª parte | 4,9 | 4,5 | 6,1 | 5,9 |
+| Más de 8,5 córners | 59% | 50% | 77% | 75% |
+| Más de 9,5 córners | 50% | 33% | 64% | 67% |
+| Más de 10,5 córners | 41% | 25% | 55% | 50% |
 | Faltas cometidas | 13,0 | 12,4 | 10,5 | 10,2 |
-| Faltas recibidas | 11,3 | 11,3 | 13,4 | 13,1 |
+| Faltas recibidas | 11,2 | 11,3 | 13,4 | 13,1 |
 | Amarillas propias | 2,0 | 1,6 | 1,6 | 1,6 |
-| Amarillas del rival | 2,1 | 2,3 | 1,9 | 1,6 |
+| Amarillas del rival | 2,0 | 2,3 | 1,9 | 1,6 |
 | Rojas / partido | 0,14 | 0,08 | 0,05 | 0,08 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Stoke City | Recibe Stoke City | Tarjetas Stoke City | Goles West Brom | Recibe West Brom | Tarjetas West Brom |
 |---|---|---|---|---|---|---|
 | 1-15' | 5 | 2 | 1 | 2 | 3 | 3 |
-| 16-30' | 6 | 3 | 6 | 10 | 2 | 3 |
-| 31-45' | 6 | 1 | 14 | 3 | 4 | 10 |
-| 46-60' | 7 | 3 | 3 | 5 | 5 | 5 |
-| 61-75' | 2 | 4 | 10 | 7 | 4 | 8 |
+| 16-30' | 6 | 4 | 7 | 10 | 2 | 3 |
+| 31-45' | 6 | 2 | 14 | 3 | 4 | 10 |
+| 46-60' | 7 | 3 | 4 | 5 | 5 | 5 |
+| 61-75' | 2 | 4 | 11 | 7 | 4 | 8 |
 | 76-90' | 5 | 8 | 12 | 11 | 5 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -137,35 +140,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Stoke City
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | Championship | Lincoln 2-0 Stoke City | fuera | 9-2 | 11 (3) - 15 (8) | 3-1 |
 | 2026-12-05 | Championship | Stoke City 1-0 QPR | casa | 4-6 | 17 (5) - 15 (4) | 1-2 |
 | 2026-11-28 | Championship | West Ham 1-0 Stoke City | fuera | 2-10 | 8 (5) - 19 (7) | 2-1 |
 | 2026-11-25 | Championship | Stoke City 2-1 Millwall | casa | 2-5 | 20 (6) - 14 (4) | 1-4 |
 | 2026-11-21 | Championship | Stoke City 1-0 Birmingham | casa | 7-4 | 15 (5) - 11 (4) | 2-2 |
 | 2026-11-07 | Championship | Portsmouth 1-2 Stoke City | fuera | 0-7 | 4 (3) - 8 (3) | 3-3 |
-| 2026-11-03 | Championship | Blackburn 1-2 Stoke City | fuera | 5-6 | 11 (3) - 14 (3) | 4-3 |
 
 ## Jugadores de Stoke City
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| B. Wilmot | D | 21 | 1852 | 3 | 0 | 12 | 0,6 | 4 | 0,2 | 22 | 15 | 0,7 | 2 | 0 |
-| V. Johansson | G | 20 | 1807 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 7 | 0,3 | 1 | 0 |
-| L. Graham | D | 19 | 1717 | 1 | 0 | 6 | 0,3 | 1 | 0,1 | 23 | 21 | 1,1 | 4 | 0 |
-| B. Johnson | M | 19 | 1683 | 1 | 0 | 13 | 0,7 | 9 | 0,5 | 16 | 15 | 0,8 | 0 | 0 |
-| E. Galbraith | M | 19 | 1624 | 3 | 4 | 22 | 1,2 | 11 | 0,6 | 22 | 17 | 0,9 | 6 | 0 |
+| B. Wilmot | D | 22 | 1942 | 3 | 0 | 12 | 0,5 | 4 | 0,2 | 22 | 16 | 0,7 | 2 | 0 |
+| V. Johansson | G | 21 | 1897 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 7 | 0,3 | 1 | 0 |
+| L. Graham | D | 20 | 1807 | 1 | 0 | 6 | 0,3 | 1 | 0,1 | 25 | 21 | 1,1 | 4 | 0 |
+| B. Johnson | M | 20 | 1744 | 1 | 0 | 14 | 0,7 | 10 | 0,5 | 16 | 16 | 0,8 | 0 | 0 |
+| E. Galbraith | M | 20 | 1692 | 3 | 4 | 23 | 1,1 | 11 | 0,6 | 22 | 17 | 0,8 | 6 | 0 |
 | El Hadji Djibril Soumaré | M | 18 | 1267 | 0 | 1 | 7 | 0,4 | 1 | 0,1 | 24 | 22 | 1,2 | 3 | 0 |
-| J. McGlynn | M | 15 | 1156 | 5 | 3 | 22 | 1,5 | 12 | 0,8 | 9 | 8 | 0,5 | 1 | 0 |
-| J. Devenny | F | 15 | 1042 | 2 | 0 | 21 | 1,4 | 6 | 0,4 | 13 | 12 | 0,8 | 2 | 0 |
+| J. McGlynn | M | 16 | 1246 | 5 | 3 | 24 | 1,5 | 13 | 0,8 | 10 | 9 | 0,6 | 2 | 0 |
+| J. Devenny | M | 16 | 1103 | 2 | 0 | 22 | 1,4 | 6 | 0,4 | 13 | 13 | 0,8 | 2 | 0 |
 | E. Bocat | D | 13 | 958 | 2 | 2 | 9 | 0,7 | 3 | 0,2 | 3 | 10 | 0,8 | 1 | 0 |
-| G. Hirst | F | 19 | 891 | 5 | 1 | 20 | 1,1 | 10 | 0,5 | 20 | 6 | 0,3 | 3 | 0 |
-| L. Bombino | M | 14 | 691 | 0 | 1 | 8 | 0,6 | 2 | 0,1 | 13 | 19 | 1,4 | 1 | 1 |
+| G. Hirst | F | 20 | 952 | 5 | 1 | 22 | 1,1 | 10 | 0,5 | 22 | 6 | 0,3 | 3 | 0 |
+| L. Bombino | M | 15 | 781 | 0 | 1 | 9 | 0,6 | 2 | 0,1 | 14 | 20 | 1,3 | 1 | 1 |
+| M. Manhoef | M | 13 | 720 | 0 | 1 | 11 | 0,8 | 4 | 0,3 | 10 | 6 | 0,5 | 0 | 0 |
 | Bae Jun-Ho | M | 12 | 646 | 0 | 1 | 6 | 0,5 | 0 | 0,0 | 7 | 14 | 1,2 | 2 | 0 |
-| M. Manhoef | F | 12 | 630 | 0 | 1 | 8 | 0,7 | 3 | 0,2 | 9 | 6 | 0,5 | 0 | 0 |
-| Mohammed Olabosun Lawal | D | 10 | 584 | 0 | 0 | 6 | 0,6 | 0 | 0,0 | 9 | 4 | 0,4 | 3 | 0 |
-| R. Boženík | F | 16 | 584 | 3 | 1 | 19 | 1,2 | 6 | 0,4 | 28 | 9 | 0,6 | 2 | 0 |
+| Mohammed Olabosun Lawal | D | 11 | 629 | 0 | 0 | 6 | 0,5 | 0 | 0,0 | 11 | 5 | 0,5 | 4 | 0 |
+| R. Boženík | F | 17 | 613 | 3 | 1 | 19 | 1,1 | 6 | 0,4 | 29 | 11 | 0,6 | 2 | 0 |
+| S. Gallagher | F | 13 | 526 | 2 | 1 | 9 | 0,7 | 5 | 0,4 | 18 | 5 | 0,4 | 2 | 0 |
+| M. Talovierov | D | 12 | 524 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 8 | 1 | 0,1 | 2 | 1 |
 | B. Lawal | D | 6 | 521 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 4 | 3 | 0,5 | 2 | 0 |
 | L. Cissé | F | 9 | 505 | 1 | 1 | 10 | 1,1 | 2 | 0,2 | 3 | 14 | 1,6 | 0 | 0 |
-| S. Gallagher | F | 12 | 497 | 2 | 1 | 9 | 0,8 | 5 | 0,4 | 16 | 5 | 0,4 | 2 | 0 |
-| M. Talovierov | D | 11 | 479 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 7 | 1 | 0,1 | 2 | 1 |
 | Sorba Thomas | M | 5 | 457 | 0 | 1 | 5 | 1,0 | 2 | 0,4 | 3 | 9 | 1,8 | 1 | 0 |
 
 ## Últimos partidos de West Brom

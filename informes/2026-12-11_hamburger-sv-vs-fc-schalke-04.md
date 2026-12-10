@@ -1,10 +1,10 @@
 # Hamburger SV – FC Schalke 04
 **Bundesliga** · Regular Season - 13 · 11/12/2026 20:30 (hora España) · Volksparkstadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 17:01_
+_Actualizadas: 10/12 04:08_
 
 - **1X2:** 1 **2.30**  ·  X **3.50**  ·  2 **3.00**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.28**  ·  X2 **1.57**
@@ -31,7 +31,7 @@ _Actualizadas: 09/12 17:01_
     - 2,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
     - 9,5: más **1.83** · menos **1.83**
-- **Córners 1X2:** 1 **2.00**  ·  X **8.00**  ·  2 **2.00**
+- **Córners 1X2:** 1 **1.80**  ·  X **8.00**  ·  2 **2.30**
 - **1X2 descanso:** 1 **2.88**  ·  X **2.30**  ·  2 **3.40**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
@@ -46,9 +46,9 @@ _Actualizadas: 09/12 17:01_
 - **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.00**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **13.00**  ·  Away/No **6.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.75**
 - **Home Corners Over/Under:**
-    - 4,5: más **1.83** · menos **1.83**
+    - 4,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
-    - 4,5: más **1.83** · menos **1.83**
+    - 4,5: más **2.00** · menos **1.73**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
 - **Total ShotOnGoal:**
     - 8,5: más **1.67** · menos **2.10**
@@ -120,7 +120,7 @@ _Actualizadas: 09/12 17:01_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Hamburger SV:** M. Muheim (baja, Calf Injury); B. Nadir (baja, Muscle Injury); W. Omari (baja, Ankle Injury); Y. Poulsen (baja, Thigh Injury); N. Remberg (baja, Knee Injury - ACL); F. Vieira (duda, Injury)
+**Hamburger SV:** M. Muheim (baja, Calf Injury); B. Nadir (baja, Muscle Injury); W. Omari (baja, Ankle Injury); I. Pherai (baja, Illness); Y. Poulsen (baja, Thigh Injury); N. Remberg (baja, Knee Injury - ACL)
 **FC Schalke 04:** J. Dina Ebimbe (baja, Thigh Injury); B. Lasme (baja, Thigh Injury); R. Schallenberg (baja, Leg Injury); S. Tanaka (baja, Illness); L. Vozar (baja, Thigh Injury); M. Wober (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes

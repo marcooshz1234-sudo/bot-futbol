@@ -1,24 +1,23 @@
 # FC Copenhagen – FC Lugano
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Parken Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 17:00_
+_Actualizadas: 10/12 04:07_
 
-- **1X2:** 1 **1.85**  ·  X **3.70**  ·  2 **3.90**
-- **Doble oportunidad:** 1X **1.25**  ·  12 **1.28**  ·  X2 **1.91**
-- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
+- **1X2:** 1 **1.83**  ·  X **3.70**  ·  2 **4.00**
+- **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **1.91**
+- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.20** · menos **4.33**
-    - 2,5: más **1.70** · menos **2.10**
-    - 3,5: más **2.62** · menos **1.44**
-    - 4,5: más **5.00** · menos **1.17**
-    - 5,5: más **11.00** · menos **1.05**
+    - 1,5: más **1.18** · menos **4.50**
+    - 2,5: más **1.65** · menos **2.20**
+    - 3,5: más **2.50** · menos **1.50**
+    - 4,5: más **4.50** · menos **1.18**
+    - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.30** · menos **3.40**
-    - 1,5: más **2.50** · menos **1.50**
+    - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **6.00** · menos **1.12**
 - **Goles del local:**
     - 0,5: más **1.14** · menos **5.50**
@@ -26,33 +25,33 @@ _Actualizadas: 09/12 17:00_
     - 2,5: más **3.40** · menos **1.30**
     - 3,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
-    - 0,5: más **1.40** · menos **2.75**
+    - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.75** · menos **1.40**
-    - 2,5: más **8.00** · menos **1.08**
+    - 2,5: más **7.00** · menos **1.10**
 - **Córners más/menos:**
     - 9: más **1.85** · menos **1.95**
     - 9,5: más **2.10** · menos **1.67**
-- **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.10**
+- **Córners 1X2:** 1 **1.44**  ·  X **8.50**  ·  2 **3.40**
 - **1X2 descanso:** 1 **2.38**  ·  X **2.38**  ·  2 **4.33**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.18** · menos **4.50**
     - 1,5: más **1.83** · menos **1.83**
     - 2,5: más **3.75** · menos **1.25**
-    - 3,5: más **10.00** · menos **1.06**
+    - 3,5: más **9.00** · menos **1.07**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
-- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
 - **To Win Either Half:** 1 **1.44**  ·  2 **2.25**
-- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **4.50**
+- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **4.33**
 - **Win Both Halves:** 1 **5.50**  ·  2 **15.00**
-- **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **7.00**  ·  Home/No **3.50**  ·  Draw/No **13.00**  ·  Away/No **8.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.75**
+- **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **4.50**  ·  Away/Yes **7.00**  ·  Home/No **3.50**  ·  Draw/No **15.00**  ·  Away/No **8.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.88**
 - **Home Corners Over/Under:**
-    - 5,5: más **2.00** · menos **1.73**
+    - 5,5: más **1.91** · menos **1.80**
 - **Away Corners Over/Under:**
-    - 3,5: más **1.83** · menos **1.83**
+    - 3,5: más **2.00** · menos **1.73**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.78**  ·  Menos de 4 **2.02**
-- **Away Player Shots On Target Total:** Alex Kral **23.00**  ·  Mads Madsen **19.00**  ·  Mohamed Elyounoussi **11.00**  ·  Andreas Cornelius **7.00**  ·  Magnus Mattsson **17.00**  ·  Thomas Delaney **41.00**  ·  Rodrigo Huescas **34.00**  ·  Marcos Lopez **34.00**  ·  William Clem **21.00**  ·  Dominik Sarapata **21.00**  ·  Viktor Dadason **6.50**  ·  Maher Carrizo **17.00**  ·  Junnosuke Suzuki **17.00**  ·  Birger Meling **34.00**  ·  Robert Silva **34.00**  ·  Gabriel Pereira dos Santos **13.00**
-- **Anytime Goal Scorer:** Joel Bichsel **12.00**  ·  Alex Kral **6.00**  ·  Ezgjan Alioski **5.50**  ·  Mads Madsen **4.33**  ·  Felix Beijmo **9.00**  ·  Mohamed Elyounoussi **2.40**  ·  Andreas Cornelius **2.40**  ·  Magnus Mattsson **3.40**  ·  Thomas Delaney **7.00**  ·  Rodrigo Huescas **7.50**  ·  Marcos Lopez **8.00**  ·  William Clem **6.00**  ·  Thapelo Maseko **4.33**  ·  Ahmed Kendouci **7.50**  ·  Dominik Sarapata **4.00**  ·  Damian Kelvin **12.00**  ·  Albian Ajeti **3.10**  ·  Beckham Castro **4.00**  ·  Joao Victor Carbone **12.00**  ·  Viktor Dadason **3.25**  ·  Maher Carrizo **3.40**  ·  Junnosuke Suzuki **8.00**  ·  Asger Sorensen **8.00**  ·  Claudio Cassano **4.75**  ·  Akos Markgraf **10.00**  ·  Dereck Moncada **4.00**  ·  Elias Pihlstrom **4.75**  ·  Geovanni Vianney **3.40**  ·  Daniel Dos Santos **3.75**  ·  Renato Steffen **5.50**  ·  Yanis Cimignani **5.50**  ·  Uran Bislimi **7.50**  ·  Anto Grgic **7.50**  ·  Antonios Papadopoulos **12.00**  ·  Lars Lukas Mai **15.00**  ·  Martim Marques **12.00**  ·  Mattia Zanotti **12.00**  ·  Khung-hyun Lee **8.00**  ·  Henrik Haraldsen **10.00**  ·  Marvin Nasnas **4.00**  ·  Gunner Olsen **3.25**  ·  Nicolo Puddu **4.75**  ·  Jason Parente **5.50**  ·  Bekhruzdjon Karimov **9.00**  ·  Gjan Ajdin **10.00**  ·  Christian Raffa **4.33**  ·  Birger Meling **8.00**  ·  Kevin Behrens **3.10**  ·  Hannes Delcroix **10.00**  ·  Hunor Nemeth **7.00**  ·  Kenay Myrie **7.00**  ·  Robert Silva **4.00**  ·  Gabriel Pereira dos Santos **9.00**
+- **Away Player Shots On Target Total:** Alex Kral **23.00**  ·  Mads Madsen **19.00**  ·  Mohamed Elyounoussi **10.00**  ·  Andreas Cornelius **7.00**  ·  Magnus Mattsson **17.00**  ·  Thomas Delaney **41.00**  ·  Rodrigo Huescas **34.00**  ·  Marcos Lopez **34.00**  ·  William Clem **19.00**  ·  Dominik Sarapata **19.00**  ·  Viktor Dadason **6.00**  ·  Maher Carrizo **17.00**  ·  Junnosuke Suzuki **15.00**  ·  Birger Meling **34.00**  ·  Robert Silva **34.00**  ·  Gabriel Pereira dos Santos **13.00**
+- **Anytime Goal Scorer:** Joel Bichsel **12.00**  ·  Alex Kral **6.00**  ·  Ezgjan Alioski **5.50**  ·  Mads Madsen **4.33**  ·  Felix Beijmo **9.00**  ·  Mohamed Elyounoussi **2.38**  ·  Andreas Cornelius **2.38**  ·  Magnus Mattsson **3.40**  ·  Thomas Delaney **6.50**  ·  Rodrigo Huescas **7.50**  ·  Marcos Lopez **8.00**  ·  William Clem **6.00**  ·  Thapelo Maseko **4.33**  ·  Ahmed Kendouci **7.50**  ·  Dominik Sarapata **4.00**  ·  Damian Kelvin **12.00**  ·  Albian Ajeti **3.00**  ·  Beckham Castro **4.00**  ·  Joao Victor Carbone **12.00**  ·  Viktor Dadason **3.20**  ·  Maher Carrizo **3.40**  ·  Junnosuke Suzuki **8.00**  ·  Asger Sorensen **8.00**  ·  Claudio Cassano **4.75**  ·  Akos Markgraf **10.00**  ·  Dereck Moncada **4.00**  ·  Elias Pihlstrom **4.75**  ·  Geovanni Vianney **3.40**  ·  Daniel Dos Santos **3.60**  ·  Renato Steffen **5.50**  ·  Yanis Cimignani **5.50**  ·  Uran Bislimi **7.50**  ·  Anto Grgic **7.50**  ·  Antonios Papadopoulos **12.00**  ·  Lars Lukas Mai **15.00**  ·  Martim Marques **12.00**  ·  Mattia Zanotti **12.00**  ·  Khung-hyun Lee **8.00**  ·  Henrik Haraldsen **10.00**  ·  Marvin Nasnas **4.00**  ·  Gunner Olsen **3.20**  ·  Nicolo Puddu **4.75**  ·  Jason Parente **5.50**  ·  Bekhruzdjon Karimov **9.00**  ·  Gjan Ajdin **10.00**  ·  Christian Raffa **4.33**  ·  Birger Meling **8.00**  ·  Kevin Behrens **3.00**  ·  Hannes Delcroix **10.00**  ·  Hunor Nemeth **6.50**  ·  Kenay Myrie **6.50**  ·  Robert Silva **4.00**  ·  Gabriel Pereira dos Santos **9.00**
 
 ## Estadísticas de equipo
 | | FC Copenhagen (total) | FC Copenhagen en casa | FC Lugano (total) | FC Lugano fuera |

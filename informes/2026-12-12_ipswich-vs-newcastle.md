@@ -1,10 +1,10 @@
 # Ipswich – Newcastle
-**Premier League** · Regular Season - 15 · 12/12/2026 16:00 (hora España) · Portman Road
+**Premier League** · Regular Season - 15 · 12/12/2026 16:00 (hora España) · Portman Road Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 17:02_
+_Actualizadas: 10/12 04:08_
 
 - **1X2:** 1 **3.50**  ·  X **3.60**  ·  2 **1.95**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.28**  ·  X2 **1.28**
@@ -125,7 +125,8 @@ _Actualizadas: 09/12 17:02_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Ipswich:** E. Palacios (baja, Hamstring Injury); D. Furlong (duda, Knee Injury)
+**Newcastle:** A. Dedic (baja, Red Card); E. Jaouen (baja, Muscle Injury); V. Livramento (baja, Hamstring Injury); S. Steur (baja, Illness)
 
 ## Enfrentamientos directos recientes
 - 2025-04-26 · Premier League: Newcastle 3-0 Ipswich

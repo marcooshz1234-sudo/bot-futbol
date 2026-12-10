@@ -1,12 +1,12 @@
 # FC Iberia 1999 – FK Crvena Zvezda
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Mikheil Meskhi Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 17:01_
+_Actualizadas: 10/12 04:07_
 
-- **1X2:** 1 **6.00**  ·  X **4.33**  ·  2 **1.50**
+- **1X2:** 1 **6.00**  ·  X **4.75**  ·  2 **1.45**
 - **Doble oportunidad:** 1X **2.50**  ·  12 **1.20**  ·  X2 **1.12**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
@@ -50,7 +50,7 @@ _Actualizadas: 09/12 17:01_
     - 3,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**
     - 5,5: más **2.00** · menos **1.73**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.72**  ·  Menos de 4 **2.08**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.50**
 - **Away Player Shots On Target Total:** Rade Krunic **29.00**  ·  Timi Elsnik **51.00**  ·  Vasilije Kostov **21.00**  ·  Vladimir Lucic **21.00**  ·  Adem Avdic **41.00**  ·  Prado Rodrigao **15.00**  ·  Milos Veljkovic **26.00**  ·  Franklin Tebo **15.00**  ·  Phillip Cancar **34.00**  ·  Aleksandar Katai **29.00**  ·  Mirko Ivanic **9.50**  ·  Tomas Handel **51.00**  ·  Kim Ye-Geon **15.00**  ·  Bamba Dieng **6.50**  ·  Mahmudu Bajo **13.00**  ·  Marko Arnautovic **12.00**  ·  Mihailo Ristic **26.00**
 - **Anytime Goal Scorer:** Sebastian Figueredo **13.00**  ·  Rade Krunic **6.50**  ·  Mohammad Abu Fani **4.50**  ·  Timi Elsnik **6.00**  ·  Vakho Bedoshvili **6.50**  ·  Loizos Loizou **2.62**  ·  Zviad Natchkebia **6.00**  ·  Vasilije Kostov **3.50**  ·  Vladimir Lucic **3.50**  ·  Adem Avdic **6.50**  ·  Prado Rodrigao **12.00**  ·  Yuta Nakayama **6.50**  ·  Kristiyan Balov **2.38**  ·  Milos Veljkovic **12.00**  ·  Franklin Tebo **10.00**  ·  Muhammed Cham Saracevic **3.50**  ·  Phillip Cancar **17.00**  ·  Osman Bukari **3.50**  ·  Aleksandar Katai **2.38**  ·  Mirko Ivanic **2.50**  ·  Stefan Gudelj **10.00**  ·  Tomas Handel **5.50**  ·  Derrick Luckassen **10.00**  ·  Dimitrije Saric **2.88**  ·  Nikoloz Dadiani **9.00**  ·  Nika Sikharulashvili **4.33**  ·  Giorgi Kutsia **8.00**  ·  Andria Bartishvili **5.50**  ·  Bakar Kardava **10.00**  ·  Giorgi Kobuladze **13.00**  ·  Matej Strika **7.00**  ·  Lado Chikhradze **4.33**  ·  Amiran Dzagania **4.33**  ·  Matej Gashtarov **5.50**  ·  Kim Ye-Geon **2.50**  ·  Stephen Ende **4.50**  ·  Daniel Kvartskhava **6.50**  ·  Ibrahim Alhassan **7.00**  ·  Eldar Kuliyev **9.00**  ·  Jemal-Giorgi Jinjolava **12.00**  ·  Alexander Amisulashvili **17.00**  ·  Jean-Marc Tiboue **13.00**  ·  Nikoloz Bochorishvili **17.00**  ·  Bamba Dieng **2.05**  ·  Mahmudu Bajo **5.50**  ·  Marko Arnautovic **2.00**  ·  Mihailo Ristic **7.00**  ·  Vahid Selimovic **17.00**  ·  Lucas Cafe **5.50**  ·  Giorgi Beridze **7.00**
 

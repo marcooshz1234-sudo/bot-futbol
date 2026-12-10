@@ -1,16 +1,16 @@
 # Mjallby AIF – Pafos
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Strandvallen
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 17:01_
+_Actualizadas: 10/12 04:08_
 
-- **1X2:** 1 **2.50**  ·  X **3.25**  ·  2 **2.80**
+- **1X2:** 1 **2.40**  ·  X **3.25**  ·  2 **2.90**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.33**  ·  X2 **1.50**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 0,5: más **1.06** · menos **10.00**
+    - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.28** · menos **3.50**
     - 2,5: más **1.95** · menos **1.85**
     - 3,5: más **3.25** · menos **1.33**
@@ -46,7 +46,9 @@ _Actualizadas: 09/12 17:01_
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.40**
 - **Home Corners Over/Under:**
     - 4,5: más **1.73** · menos **2.00**
+    - 5,5: más **2.10** · menos **1.67**
 - **Away Corners Over/Under:**
+    - 3,5: más **1.67** · menos **2.10**
     - 4,5: más **2.10** · menos **1.67**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.50**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
 - **Away Player Shots On Target Total:** Afonso Patrao **13.00**  ·  Ken Sema **67.00**  ·  Jaja Brito **26.00**  ·  David Luiz **19.00**  ·  Georgios Michael **41.00**  ·  Yoram Zague **67.00**  ·  Jonatas Noro **41.00**  ·  Pedro Rodrigues Pepe **67.00**  ·  Vlad Dragomir **51.00**  ·  Domingos Quina **67.00**  ·  David Goldar **15.00**  ·  Ivan Sunjic **81.00**  ·  Joao Correia **29.00**  ·  Anderson Silva **21.00**  ·  Alexandre Brito **34.00**  ·  Lele **15.00**  ·  Bruno Felipe **51.00**

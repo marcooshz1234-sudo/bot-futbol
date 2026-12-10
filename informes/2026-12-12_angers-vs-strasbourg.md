@@ -1,10 +1,10 @@
 # Angers – Strasbourg
-**Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Stade Raymond-Kopa
+**Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Stade Raymond Kopa
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 21:49_
+_Actualizadas: 10/12 04:09_
 
 - **1X2:** 1 **3.90**  ·  X **3.70**  ·  2 **1.85**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.28**  ·  X2 **1.25**
@@ -119,7 +119,7 @@ _Actualizadas: 09/12 21:49_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Strasbourg:** J. Panichelli (baja, Jumpers Knee)
+**Strasbourg:** G. Antwi (baja, Muscle Injury); F. Balde (baja, Leg Injury); I. Doukoure (baja, Ankle Injury); D. Essugo (baja, Knee Injury); Oso (baja, Injury); J. Panichelli (baja, Knee Injury - ACL)
 
 ## Enfrentamientos directos recientes
 - 2026-05-10 · Ligue 1: Angers 1-1 Strasbourg

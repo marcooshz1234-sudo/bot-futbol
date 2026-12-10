@@ -1,7 +1,7 @@
 # Lazio – AS Roma
 **Serie A** · Regular Season - 15 · 13/12/2026 12:30 (hora España) · Stadio Olimpico
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
 _Actualizadas: 09/12 04:46_

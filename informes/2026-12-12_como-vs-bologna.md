@@ -1,10 +1,10 @@
 # Como – Bologna
 **Serie A** · Regular Season - 15 · 12/12/2026 20:45 (hora España) · Stadio Giuseppe Sinigaglia
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 21:49_
+_Actualizadas: 10/12 04:09_
 
 - **1X2:** 1 **1.55**  ·  X **4.00**  ·  2 **5.50**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.22**  ·  X2 **2.38**
@@ -112,7 +112,8 @@ _Actualizadas: 09/12 21:49_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Como:** M. Kean (baja, Leg Injury); L. Milla (baja, Thigh Injury); J. Rodriguez (baja, Muscle Injury)
+**Bologna:** O. El Azzouzi (baja, Thigh Injury); J. Enem (baja, Achilles Tendon Injury); E. Holm (baja, Thigh Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-01-10 · Serie A: Como 1-1 Bologna

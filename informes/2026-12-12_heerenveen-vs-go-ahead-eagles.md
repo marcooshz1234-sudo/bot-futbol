@@ -1,18 +1,18 @@
 # Heerenveen – GO Ahead Eagles
 **Eredivisie** · Regular Season - 16 · 12/12/2026 18:45 (hora España) · Abe Lenstra Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 09/12 21:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 21:49_
+_Actualizadas: 10/12 04:09_
 
 - **1X2:** 1 **1.73**  ·  X **4.10**  ·  2 **4.10**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.22**  ·  X2 **2.05**
 - **Ambos marcan:** Sí **1.40**  ·  No **2.75**
 - **Goles más/menos:**
     - 1,5: más **1.10** · menos **7.00**
-    - 2,5: más **1.36** · menos **3.10**
-    - 3,5: más **1.83** · menos **1.83**
+    - 2,5: más **1.40** · menos **2.88**
+    - 3,5: más **1.91** · menos **1.80**
     - 4,5: más **3.25** · menos **1.33**
     - 5,5: más **5.50** · menos **1.14**
     - 6,5: más **11.00** · menos **1.05**
@@ -113,7 +113,8 @@ _Actualizadas: 09/12 21:49_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Heerenveen:** M. Willemsen (duda, Inactive)
+**GO Ahead Eagles:** R. Margaret (baja, Injury); P. Saathof (baja, Knee Injury - ACL); D. James (duda, Inactive); M. Meulensteen (duda, Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-02-11 · Eredivisie: GO Ahead Eagles 1-3 Heerenveen
