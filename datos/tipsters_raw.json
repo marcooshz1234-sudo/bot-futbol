@@ -12035,28 +12035,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16827",
-   "fecha": "2026-12-04T22:13",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-04T22:19",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16827.jpg"
-  },
-  {
-   "id": "-1001393609245/16829",
-   "fecha": "2026-12-04T22:15",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-04T22:19"
-  },
-  {
-   "id": "-1001393609245/16830",
-   "fecha": "2026-12-04T22:17",
-   "texto": "CUARTOS DE FINAL NBA CUP 🏀",
-   "foto": false,
-   "visto": "2026-12-04T22:19"
-  },
-  {
    "id": "-1001393609245/16832",
    "fecha": "2026-12-04T22:46",
    "texto": "",
@@ -13522,6 +13500,28 @@
    "texto": "APUESTA DEL JUEVES DE NBA 🏀",
    "foto": false,
    "visto": "2026-12-10T01:17"
+  },
+  {
+   "id": "-1001393609245/17037",
+   "fecha": "2026-12-10T21:49",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-10T21:52",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17037.jpg"
+  },
+  {
+   "id": "-1001393609245/17036",
+   "fecha": "2026-12-10T21:49",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-10T21:52"
+  },
+  {
+   "id": "-1001393609245/17038",
+   "fecha": "2026-12-10T21:50",
+   "texto": "LIVE STAKE 1 REAL SOCIEDAD 🇪🇸",
+   "foto": false,
+   "visto": "2026-12-10T21:52"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [

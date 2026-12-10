@@ -9824,7 +9824,12 @@
    "liga": "UEFA Europa League",
    "cuota_bet365": 1.5,
    "prob_cuota": 0.667
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   4
+  ]
  },
  {
   "tipster": "TipsPro",
@@ -9867,7 +9872,12 @@
    "liga": "UEFA Europa League",
    "cuota_bet365": 1.36,
    "prob_cuota": 0.526
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   1
+  ]
  },
  {
   "tipster": "TipsAnalistas",
@@ -9886,6 +9896,32 @@
    "Al Sunderland le faltan varias piezas importantes como Xhaka, Le Fée, Ballard y Mundle",
    "El Milan necesita los tres puntos para acercarse a los puestos de cabeza en Europa League"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1636209,
+  "analisis": {
+   "liga": "UEFA Europa League",
+   "cuota_bet365": 1.8,
+   "prob_cuota": 0.541
+  }
+ },
+ {
+  "tipster": "PABLO ANALISTA",
+  "fuente": "-1001393609245/17037",
+  "dia": "2026-12-10",
+  "local": "Real Sociedad",
+  "visitante": "Torreense",
+  "partido_id": 1636322,
+  "texto": "Gana el Real Sociedad",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.66,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "UEFA Europa League",
+   "cuota_bet365": 1.14,
+   "prob_cuota": 0.602
+  }
  }
 ]
