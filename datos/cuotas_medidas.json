@@ -10007,5 +10007,115 @@
     0.97
    ]
   ]
+ },
+ {
+  "id": "2026-12-10-loca-th-1420-escudos",
+  "fecha": "2026-12-10T14:20",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1636221|Away Player Shots|Jon Stankovic - 1",
+   "1636221|Total - Away|Over 0.5",
+   "1636221|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.53,
+   1.53,
+   1.73
+  ],
+  "real": 3.67,
+  "multiplicando": 4.05,
+  "aj": 0.837043376178289,
+  "parejas": [
+   [
+    "goles+jugador/mismo",
+    0.9
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-10-loca-th-1600-duelo",
+  "fecha": "2026-12-10T16:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1636323|Home Player Shots|Mahamadou Nagida - 2",
+   "1636323|Away Player Shots|Luka Stojkovic - 2"
+  ],
+  "cuotas": [
+   2.62,
+   1.53
+  ],
+  "real": 4.09,
+  "multiplicando": 4.009,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-10-loca-th-1620-escudos",
+  "fecha": "2026-12-10T16:20",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1636281|Home Player Shots|Michal Gurgul - 1",
+   "1636281|Away Player Shots|Kristoffer Zachariassen - 2",
+   "1636281|Double Chance|Draw/Away"
+  ],
+  "cuotas": [
+   1.8,
+   1.4,
+   1.4
+  ],
+  "real": 4.03,
+  "multiplicando": 3.528,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "jugador+resultado/contrario",
+    1.0
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-10-loca-th-1740-escudos",
+  "fecha": "2026-12-10T17:40",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1636331|Away Player Shots|Josimar Alcocer - 2",
+   "1636331|To Win Either Half|Home",
+   "1636331|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.53,
+   1.5,
+   1.73
+  ],
+  "real": 4.2,
+  "multiplicando": 3.97,
+  "aj": 0.9637637207455951,
+  "parejas": [
+   [
+    "jugador+resultado/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
  }
 ]
