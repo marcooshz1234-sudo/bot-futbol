@@ -1,29 +1,29 @@
 {
- "actualizado": "2026-12-10 23:55",
+ "actualizado": "2026-12-11 00:06",
  "redes": {
   "instagram": {
    "seguidores": 60,
-   "hoy": 1,
+   "hoy": 0,
    "serie": [
     59,
     59,
     59,
     59,
     59,
-    59,
+    60,
     60
    ]
   },
   "threads": {
    "seguidores": 4477,
-   "hoy": 8,
+   "hoy": 0,
    "serie": [
-    4458,
     4462,
     4464,
     4455,
     4460,
     4469,
+    4477,
     4477
    ]
   },
@@ -42,20 +42,20 @@
   },
   "telegram": {
    "seguidores": 567,
-   "hoy": -2,
+   "hoy": 0,
    "serie": [
-    573,
     570,
     573,
     571,
     572,
     569,
+    567,
     567
    ]
   }
  },
  "total": 5105,
- "total_hoy": 7,
+ "total_hoy": 0,
  "likes_hoy": 0,
  "proximo": {
   "hora": "09:00",
@@ -63,8 +63,8 @@
   "titulo": "Viernes | partidos de hoy - ganadores"
  },
  "ayer": {
-  "aciertos": 3,
-  "total": 4
+  "aciertos": 6,
+  "total": 7
  },
  "escalera": {
   "dia": 2,
@@ -359,6 +359,12 @@
    "telegram": 569
   },
   "2026-12-10": {
+   "instagram": 60,
+   "threads": 4477,
+   "facebook": 1,
+   "telegram": 567
+  },
+  "2026-12-11": {
    "instagram": 60,
    "threads": 4477,
    "facebook": 1,

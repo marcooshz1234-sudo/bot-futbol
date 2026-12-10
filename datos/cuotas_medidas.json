@@ -10183,5 +10183,89 @@
     0.99
    ]
   ]
+ },
+ {
+  "id": "2026-12-11-loca-th-1630-escudos",
+  "fecha": "2026-12-11T16:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1550236|Player Fouls Committed|Ilario Monterisi - 2",
+   "1550236|Away Player Shots|Fares Ghedjemis - 3",
+   "1550236|Total - Away|Over 1.5",
+   "1550236|Match Winner|Away"
+  ],
+  "cuotas": [
+   1.4,
+   1.44,
+   1.73,
+   2.15
+  ],
+  "real": 6.12,
+  "multiplicando": 7.499,
+  "aj": 0.6331302179548095,
+  "parejas": [
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-11-loca-th-1700-escudos",
+  "fecha": "2026-12-11T17:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1570486|Away Player Shots|Gabriel Suazo - 1",
+   "1570486|Player Fouls Committed|Lucas Stassin - 1",
+   "1570486|Match Winner|Away",
+   "1570486|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.73,
+   1.4,
+   1.91,
+   2.1
+  ],
+  "real": 10.52,
+  "multiplicando": 9.715,
+  "aj": 0.8979532756205529,
+  "parejas": [
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
  }
 ]
