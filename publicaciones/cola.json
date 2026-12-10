@@ -7715,7 +7715,14 @@
       "telegram"
     ],
     "enviado": "2026-12-10T23:11",
-    "mensaje_id": 823
+    "mensaje_id": 823,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-10-balance-auto",
@@ -7729,6 +7736,15 @@
     "solo_en": [
       "telegram",
       "threads"
-    ]
+    ],
+    "enviado": "2026-12-10T23:15",
+    "mensaje_id": 824,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18292531396295796"
+    }
   }
 ]
