@@ -95,7 +95,7 @@
    "justa": 1.64,
    "ev": 0.017,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Brann",
@@ -106,7 +106,7 @@
    "justa": 1.65,
    "ev": 0.014,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Rennes",
@@ -116,17 +116,6 @@
    "cuota": 1.4,
    "justa": 1.38,
    "ev": 0.013,
-   "fuente": "Pinnacle",
-   "edad_h": 0.4
-  },
-  {
-   "local": "Heart Of Midlothian",
-   "visitante": "Borac Banja Luka",
-   "inicio": "2026-12-10T21:00",
-   "texto": "Gana el Heart Of Midlothian",
-   "cuota": 1.53,
-   "justa": 1.53,
-   "ev": 0.0,
    "fuente": "Pinnacle",
    "edad_h": 0.0
   },
@@ -139,18 +128,7 @@
    "justa": 2.11,
    "ev": -0.005,
    "fuente": "las otras casas",
-   "edad_h": 5.7
-  },
-  {
-   "local": "Benfica",
-   "visitante": "OFI",
-   "inicio": "2026-12-10T21:00",
-   "texto": "Benfica marca 4 o más",
-   "cuota": 2.2,
-   "justa": 2.22,
-   "ev": -0.008,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 6.2
   },
   {
    "local": "Brann",
@@ -161,7 +139,7 @@
    "justa": 1.85,
    "ev": -0.012,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Riga",
@@ -172,11 +150,33 @@
    "justa": 1.82,
    "ev": -0.013,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
+  },
+  {
+   "local": "FC Thun",
+   "visitante": "Gent",
+   "inicio": "2026-12-10T21:00",
+   "texto": "Ambos marcan en FC Thun–Gent",
+   "cuota": 1.62,
+   "justa": 1.65,
+   "ev": -0.016,
+   "fuente": "las otras casas",
+   "edad_h": 6.2
+  },
+  {
+   "local": "Brann",
+   "visitante": "SC Braga",
+   "inicio": "2026-12-10T18:45",
+   "texto": "Brann marca",
+   "cuota": 1.4,
+   "justa": 1.43,
+   "ev": -0.018,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-10T16:39",
+  "hora": "2026-12-10T17:08",
   "revisadas": 0,
   "mejor": null
  },

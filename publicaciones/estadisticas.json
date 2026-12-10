@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 16:57",
+ "actualizado": "2026-12-10 17:07",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4475,
-   "hoy": 6,
+   "seguidores": 4476,
+   "hoy": 7,
    "serie": [
     4458,
     4462,
@@ -24,7 +24,7 @@
     4455,
     4460,
     4469,
-    4475
+    4476
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5106,
- "total_hoy": 8,
+ "total": 5107,
+ "total_hoy": 9,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "17:00",
+  "hora": "17:20",
   "dia": "2026-12-10",
-  "titulo": "Combi lech poznan – ferencvarosi tc"
+  "titulo": "La locura de x192"
  },
  "ayer": {
   "aciertos": 3,
@@ -360,7 +360,7 @@
   },
   "2026-12-10": {
    "instagram": 60,
-   "threads": 4475,
+   "threads": 4476,
    "facebook": 1,
    "telegram": 570
   }
