@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-10",
- "generado": "2026-12-10T06:55+01:00",
+ "generado": "2026-12-10T07:26+01:00",
  "rango": [
   "2026-12-10",
   "2026-12-13"
@@ -1548,66 +1548,6 @@
    "cuota": 3.61
   },
   {
-   "equipo": "Jagiellonia",
-   "liga": "Europa League",
-   "partido": "Jagiellonia–Crystal Palace",
-   "hora": "2026-12-10T18:45",
-   "logo": "https://media.api-sports.io/football/teams/336.png",
-   "patas": [
-    {
-     "sel": "1636271|Home Corners Over/Under|Over 3.5",
-     "texto": "Jagiellonia: más de 3,5 córners",
-     "cuota": 1.67,
-     "p": 0.768,
-     "dato": "Jagiellonia saca 2,8 córners y el rival concede 7,7",
-     "nota": 0.8758860306298805,
-     "partido": "Jagiellonia–Crystal Palace",
-     "hora": "2026-12-10T18:45"
-    },
-    {
-     "sel": "1636271|Total - Home|Over 0.5",
-     "texto": "Jagiellonia marca",
-     "cuota": 1.4,
-     "p": 0.82,
-     "dato": "marca 2,2 por partido y el rival encaja 2,2",
-     "nota": 0.8747195128888055,
-     "partido": "Jagiellonia–Crystal Palace",
-     "hora": "2026-12-10T18:45"
-    }
-   ],
-   "cuota": 2.34
-  },
-  {
-   "equipo": "Ararat-Armenia",
-   "liga": "Europa League",
-   "partido": "Ararat-Armenia–NEC Nijmegen",
-   "hora": "2026-12-10T18:45",
-   "logo": "https://media.api-sports.io/football/teams/3683.png",
-   "patas": [
-    {
-     "sel": "1636216|Total - Home|Over 0.5",
-     "texto": "Ararat-Armenia marca",
-     "cuota": 1.44,
-     "p": 0.807,
-     "dato": "marca 1,3 por partido y el rival encaja 1,7",
-     "nota": 0.875579326108234,
-     "partido": "Ararat-Armenia–NEC Nijmegen",
-     "hora": "2026-12-10T18:45"
-    },
-    {
-     "sel": "1636216|Home Corners Over/Under|Over 2.5",
-     "texto": "Ararat-Armenia: más de 2,5 córners",
-     "cuota": 1.57,
-     "p": 0.706,
-     "dato": "Ararat-Armenia saca 3,7 córners y el rival concede 3,6",
-     "nota": 0.746224002613327,
-     "partido": "Ararat-Armenia–NEC Nijmegen",
-     "hora": "2026-12-10T18:45"
-    }
-   ],
-   "cuota": 2.26
-  },
-  {
    "equipo": "Ferencvarosi TC",
    "liga": "Europa League",
    "partido": "Lech Poznan–Ferencvarosi TC",
@@ -1853,19 +1793,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/553.png"
     },
     {
-     "sel": "1636221|Corners 1x2|Home",
-     "texto": "AZ Alkmaar saca más córners",
-     "cuota": 1.4,
-     "p": 0.858,
-     "dato": "6,8 córners de AZ Alkmaar contra 3,0 del rival",
-     "nota": 0.9380954585038271,
-     "partido": "AZ Alkmaar–Sturm Graz",
-     "hora": "2026-12-10T18:45",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/201.png",
-     "logo_v": "https://media.api-sports.io/football/teams/637.png"
-    },
-    {
      "sel": "1636391|Home Corners Over/Under|Over 3.5",
      "texto": "Brann: más de 3,5 córners",
      "cuota": 1.62,
@@ -1916,6 +1843,19 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/3402.png",
      "logo_v": "https://media.api-sports.io/football/teams/247.png"
+    },
+    {
+     "sel": "1636425|Total - Home|Over 0.5",
+     "texto": "FC Iberia 1999 marca",
+     "cuota": 1.53,
+     "p": 0.813,
+     "dato": "marca 1,2 por partido y el rival encaja 2,0",
+     "nota": 0.9281085725744265,
+     "partido": "FC Iberia 1999–FK Crvena Zvezda",
+     "hora": "2026-12-10T18:45",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/3502.png",
+     "logo_v": "https://media.api-sports.io/football/teams/598.png"
     },
     {
      "sel": "1636403|To Win Either Half|Home",
@@ -1999,8 +1939,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/1393.png"
     }
    ],
-   "cuota": 482.05,
-   "prob": 0.15
+   "cuota": 526.81,
+   "prob": 0.142
   },
   {
    "patas": [
@@ -2046,19 +1986,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/553.png"
     },
     {
-     "sel": "1636221|Corners 1x2|Home",
-     "texto": "AZ Alkmaar saca más córners",
-     "cuota": 1.4,
-     "p": 0.858,
-     "dato": "6,8 córners de AZ Alkmaar contra 3,0 del rival",
-     "nota": 0.9380954585038271,
-     "partido": "AZ Alkmaar–Sturm Graz",
-     "hora": "2026-12-10T18:45",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/201.png",
-     "logo_v": "https://media.api-sports.io/football/teams/637.png"
-    },
-    {
      "sel": "1636271|Total - Home|Over 0.5",
      "texto": "Jagiellonia marca",
      "cuota": 1.4,
@@ -2096,6 +2023,21 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/3683.png",
      "logo_v": "https://media.api-sports.io/football/teams/413.png"
+    },
+    {
+     "sel": "1636221|Away Player Shots|Luca Weinhandl - 1",
+     "texto": "Luca Weinhandl: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (0-1-2-1-3-2)",
+     "nota": 0.864,
+     "equipo": "Sturm Graz",
+     "lado": "V",
+     "partido": "AZ Alkmaar–Sturm Graz",
+     "hora": "2026-12-10T18:45",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/201.png",
+     "logo_v": "https://media.api-sports.io/football/teams/637.png"
     },
     {
      "sel": "1636263|Away Player Shots|Bremer - 1",
@@ -2139,8 +2081,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/3403.png"
     }
    ],
-   "cuota": 38.67,
-   "prob": 0.222,
+   "cuota": 39.77,
+   "prob": 0.207,
    "clave": "dia-2026-12-10-a",
    "titulo": "📅 La del jueves · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -2438,19 +2380,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/853.png"
     },
     {
-     "sel": "1636425|Total - Home|Over 0.5",
-     "texto": "FC Iberia 1999 marca",
-     "cuota": 1.53,
-     "p": 0.813,
-     "dato": "marca 1,2 por partido y el rival encaja 2,0",
-     "nota": 0.9281085725744265,
-     "partido": "FC Iberia 1999–FK Crvena Zvezda",
-     "hora": "2026-12-10T18:45",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/3502.png",
-     "logo_v": "https://media.api-sports.io/football/teams/598.png"
-    },
-    {
      "sel": "1636216|Total - Home|Over 0.5",
      "texto": "Ararat-Armenia marca",
      "cuota": 1.44,
@@ -2494,21 +2423,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
     },
     {
-     "sel": "1636297|Away Player Shots|Alvaro Nunez - 1",
-     "texto": "Alvaro Nunez: 1+ remate",
-     "cuota": 1.8,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,04 por 90' (0-1-2-1-1-1)",
-     "nota": 0.96,
-     "equipo": "Celta Vigo",
-     "lado": "V",
-     "partido": "Marseille–Celta Vigo",
-     "hora": "2026-12-10T18:45",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/81.png",
-     "logo_v": "https://media.api-sports.io/football/teams/538.png"
-    },
-    {
      "sel": "1636271|Player Fouls Committed|Chris Richards - 1",
      "texto": "Chris Richards: comete 1+ falta",
      "cuota": 1.73,
@@ -2522,6 +2436,21 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/336.png",
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
+    },
+    {
+     "sel": "1636297|Away Player Shots|Alvaro Nunez - 1",
+     "texto": "Alvaro Nunez: 1+ remate",
+     "cuota": 1.8,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,04 por 90' (0-1-2-1-1-1)",
+     "nota": 0.96,
+     "equipo": "Celta Vigo",
+     "lado": "V",
+     "partido": "Marseille–Celta Vigo",
+     "hora": "2026-12-10T18:45",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/81.png",
+     "logo_v": "https://media.api-sports.io/football/teams/538.png"
     },
     {
      "sel": "1636313|Corners Over Under|Over 9.5",
@@ -2620,10 +2549,23 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/347.png",
      "logo_v": "https://media.api-sports.io/football/teams/651.png"
+    },
+    {
+     "sel": "1636226|Total - Away|Over 0.5",
+     "texto": "Beşiktaş marca",
+     "cuota": 1.4,
+     "p": 0.788,
+     "dato": "marca 1,6 por partido y el rival encaja 1,4",
+     "nota": 0.8203393638738345,
+     "partido": "Bayer Leverkusen–Beşiktaş",
+     "hora": "2026-12-10T21:00",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/168.png",
+     "logo_v": "https://media.api-sports.io/football/teams/549.png"
     }
    ],
-   "cuota": 636.95,
-   "prob": 0.055
+   "cuota": 582.83,
+   "prob": 0.053
   },
   {
    "clave": "todo-2026-12-10-3",
@@ -2684,6 +2626,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
+     "sel": "1636216|Total - Home|Over 0.5",
+     "texto": "Ararat-Armenia marca",
+     "cuota": 1.44,
+     "p": 0.807,
+     "dato": "marca 1,3 por partido y el rival encaja 1,7",
+     "nota": 0.875579326108234,
+     "partido": "Ararat-Armenia–NEC Nijmegen",
+     "hora": "2026-12-10T18:45",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/3683.png",
+     "logo_v": "https://media.api-sports.io/football/teams/413.png"
+    },
+    {
      "sel": "1636221|Away Player Shots|Luca Weinhandl - 1",
      "texto": "Luca Weinhandl: 1+ remate",
      "cuota": 1.44,
@@ -2723,19 +2678,6 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/400.png",
      "logo_v": "https://media.api-sports.io/football/teams/606.png"
-    },
-    {
-     "sel": "1636391|Total - Home|Over 0.5",
-     "texto": "Brann marca",
-     "cuota": 1.4,
-     "p": 0.762,
-     "dato": "marca 1,8 por partido y el rival encaja 0,8",
-     "nota": 0.7748470039128226,
-     "partido": "Brann–SC Braga",
-     "hora": "2026-12-10T18:45",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/319.png",
-     "logo_v": "https://media.api-sports.io/football/teams/217.png"
     },
     {
      "sel": "1636284|Away Player Shots|Ylldren Ibrahimaj - 1",
@@ -2783,19 +2725,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/567.png"
     },
     {
-     "sel": "1636226|Total - Away|Over 0.5",
-     "texto": "Beşiktaş marca",
-     "cuota": 1.4,
-     "p": 0.788,
-     "dato": "marca 1,6 por partido y el rival encaja 1,4",
-     "nota": 0.8203393638738345,
-     "partido": "Bayer Leverkusen–Beşiktaş",
-     "hora": "2026-12-10T21:00",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/168.png",
-     "logo_v": "https://media.api-sports.io/football/teams/549.png"
-    },
-    {
      "sel": "1636451|To Win Either Half|Home",
      "texto": "Mjallby AIF gana alguna de las dos partes",
      "cuota": 1.8,
@@ -2820,10 +2749,23 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/3327.png",
      "logo_v": "https://media.api-sports.io/football/teams/3872.png"
+    },
+    {
+     "sel": "1636226|Corners 1x2|Home",
+     "texto": "Bayer Leverkusen saca más córners",
+     "cuota": 1.4,
+     "p": 0.773,
+     "dato": "6,9 córners de Bayer Leverkusen contra 4,0 del rival",
+     "nota": 0.793401826731028,
+     "partido": "Bayer Leverkusen–Beşiktaş",
+     "hora": "2026-12-10T21:00",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/168.png",
+     "logo_v": "https://media.api-sports.io/football/teams/549.png"
     }
    ],
-   "cuota": 494.19,
-   "prob": 0.06
+   "cuota": 508.31,
+   "prob": 0.062
   },
   {
    "clave": "todo-2026-12-12",
