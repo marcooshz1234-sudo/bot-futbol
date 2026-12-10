@@ -1,13 +1,13 @@
 # Levante – Alaves
 **LaLiga** · Regular Season - 16 · 12/12/2026 14:00 (hora España) · Estadio Ciudad de Valencia
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 04:08_
+_Actualizadas: 10/12 10:57_
 
-- **1X2:** 1 **2.60**  ·  X **3.30**  ·  2 **2.60**
-- **Doble oportunidad:** 1X **1.50**  ·  12 **1.33**  ·  X2 **1.50**
+- **1X2:** 1 **2.70**  ·  X **3.25**  ·  2 **2.70**
+- **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.44**
 - **Ambos marcan:** Sí **1.70**  ·  No **2.05**
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **11.00**
@@ -45,12 +45,12 @@ _Actualizadas: 10/12 04:08_
 - **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **3.75**
 - **Win Both Halves:** 1 **9.00**  ·  2 **9.00**
 - **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.00**  ·  Home/No **4.50**  ·  Draw/No **11.00**  ·  Away/No **4.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.40**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.50**
 - **Home Corners Over/Under:**
     - 4,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**
     - 4,5: más **2.00** · menos **1.73**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.40**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.78**  ·  Menos de 4 **2.02**
 - **Total ShotOnGoal:**
     - 9,5: más **2.00** · menos **1.73**
 - **ShotOnTarget 1x2:** 1 **1.91**  ·  X **7.50**  ·  2 **2.25**

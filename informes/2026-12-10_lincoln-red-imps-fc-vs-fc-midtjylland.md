@@ -1,18 +1,18 @@
 # Lincoln Red Imps FC – FC Midtjylland
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Victoria Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 04:07_
+_Actualizadas: 10/12 10:56_
 
 - **1X2:** 1 **11.00**  ·  X **5.50**  ·  2 **1.27**
-- **Doble oportunidad:** 1X **3.50**  ·  12 **1.17**  ·  X2 **1.06**
+- **Doble oportunidad:** 1X **3.75**  ·  12 **1.14**  ·  X2 **1.05**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.91**
 - **Goles más/menos:**
     - 1,5: más **1.12** · menos **6.00**
     - 2,5: más **1.44** · menos **2.70**
-    - 3,5: más **2.10** · menos **1.67**
+    - 3,5: más **2.00** · menos **1.73**
     - 4,5: más **3.50** · menos **1.28**
     - 5,5: más **6.50** · menos **1.11**
     - 6,5: más **13.00** · menos **1.04**
@@ -22,37 +22,37 @@ _Actualizadas: 10/12 04:07_
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Goles del local:**
-    - 0,5: más **1.67** · menos **2.10**
-    - 1,5: más **4.33** · menos **1.20**
+    - 0,5: más **1.73** · menos **2.00**
+    - 1,5: más **4.50** · menos **1.18**
 - **Goles del visitante:**
     - 0,5: más **1.05** · menos **11.00**
-    - 1,5: más **1.30** · menos **3.40**
-    - 2,5: más **1.91** · menos **1.80**
-    - 3,5: más **3.50** · menos **1.28**
-    - 4,5: más **7.00** · menos **1.10**
+    - 1,5: más **1.28** · menos **3.50**
+    - 2,5: más **1.83** · menos **1.83**
+    - 3,5: más **3.40** · menos **1.30**
+    - 4,5: más **6.50** · menos **1.11**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.67** · menos **2.10**
 - **Córners 1X2:** 1 **5.50**  ·  X **11.00**  ·  2 **1.18**
-- **1X2 descanso:** 1 **7.50**  ·  X **2.88**  ·  2 **1.67**
+- **1X2 descanso:** 1 **8.50**  ·  X **2.88**  ·  2 **1.62**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.14** · menos **5.50**
-    - 1,5: más **1.67** · menos **2.10**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.62** · menos **2.20**
     - 2,5: más **3.00** · menos **1.36**
     - 3,5: más **6.50** · menos **1.11**
 - **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **4.00**  ·  2 **1.17**
-- **To Score In Both Halves By Teams:** 1 **8.00**  ·  2 **1.80**
-- **Win Both Halves:** 1 **41.00**  ·  2 **2.62**
-- **Results/Both Teams Score:** Home/Yes **15.00**  ·  Draw/Yes **6.00**  ·  Away/Yes **2.62**  ·  Home/No **19.00**  ·  Draw/No **19.00**  ·  Away/No **2.25**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **4.00**  ·  u/yes 2.5 **10.00**  ·  u/no 2.5 **3.40**
+- **To Win Either Half:** 1 **4.33**  ·  2 **1.14**
+- **To Score In Both Halves By Teams:** 1 **8.00**  ·  2 **1.73**
+- **Win Both Halves:** 1 **41.00**  ·  2 **2.50**
+- **Results/Both Teams Score:** Home/Yes **17.00**  ·  Draw/Yes **6.50**  ·  Away/Yes **2.62**  ·  Home/No **21.00**  ·  Draw/No **19.00**  ·  Away/No **2.20**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **3.75**  ·  u/yes 2.5 **11.00**  ·  u/no 2.5 **3.40**
 - **Home Corners Over/Under:**
-    - 2,5: más **1.73** · menos **2.00**
+    - 2,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
-    - 6,5: más **1.83** · menos **1.83**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.88**  ·  Exactamente 5 **5.50**  ·  Más de 5 **2.75**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.90**  ·  Menos de 4.5 **1.90**
-- **Away Player Shots On Target Total:** Gue-Sung Cho **7.50**  ·  Edward Chilufya **13.00**  ·  Denil Castillo **34.00**  ·  Ousmane Diao **9.50**  ·  Pedro Bravo **29.00**  ·  Victor Bak Jensen **51.00**  ·  Mads Sorensen **13.00**  ·  David Martinez **29.00**  ·  Friday Etim **5.50**  ·  Alamara Djabi **17.00**  ·  Kjell-Arik Watjen **26.00**  ·  Mikael Uhre **19.00**  ·  Julius Emefile **23.00**  ·  Mikel Gogorza **9.00**  ·  Rasmus Kristensen **23.00**  ·  Martin Erlic **12.00**  ·  Hyun-seok Hong **23.00**  ·  Philip Billing **29.00**
-- **Anytime Goal Scorer:** Gue-Sung Cho **2.05**  ·  Alvaro Romero **7.00**  ·  Magnus Jensen **4.75**  ·  Mileta Rajovic **1.73**  ·  Edward Chilufya **2.20**  ·  Sofus Johannesen **3.60**  ·  Denil Castillo **3.60**  ·  Ousmane Diao **5.50**  ·  Pedro Bravo **6.00**  ·  Victor Bak Jensen **6.00**  ·  Mads Sorensen **6.50**  ·  David Martinez **2.30**  ·  Lee Casciaro **4.75**  ·  Graeme Torrilla **10.00**  ·  Ethan Britto **8.00**  ·  Ethan Jolley **15.00**  ·  Bernardo Lopes **15.00**  ·  Friday Etim **1.73**  ·  Alamara Djabi **3.60**  ·  Toni Garcia **8.00**  ·  Kike Gomez **4.75**  ·  Christian Rutjens **21.00**  ·  Gonzalez Nano **9.00**  ·  Armando Mandi **10.00**  ·  Martinez Joe **10.00**  ·  Ayman El Ghobashy **4.33**  ·  Kjell-Arik Watjen **4.33**  ·  Mikael Uhre **2.05**  ·  Andreas Maxso **8.00**  ·  Julius Emefile **2.62**  ·  Stanley Iheanacho **2.20**  ·  Beni Junior Dje **5.50**  ·  Julliani Eersteling **15.00**  ·  Yussef Flalhi Idrissi **7.00**  ·  Leon Mason **6.50**  ·  Facundo Alvarez **7.00**  ·  Manu Toledano **4.33**  ·  Nico Pinto **7.00**  ·  Frederik Vestergaard **3.60**  ·  Joseph Okuaghare **4.75**  ·  Aly Coulibaly **8.00**  ·  Jay Coombes **15.00**  ·  Cardoza Tomas Gabri **15.00**  ·  Mikel Gogorza **2.30**  ·  Abdou Aziz Ndiaye **5.50**  ·  Rasmus Kristensen **6.00**  ·  Martin Erlic **8.00**  ·  Hyun-seok Hong **2.62**  ·  Philip Billing **3.60**  ·  Alex Mula **7.00**
+    - 6,5: más **1.67** · menos **2.10**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.88**  ·  Exactamente 5 **5.50**  ·  Más de 5 **2.75**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.88**  ·  Menos de 4.5 **1.92**
+- **Away Player Shots On Target Total:** Gue-Sung Cho **7.50**  ·  Edward Chilufya **13.00**  ·  Denil Castillo **34.00**  ·  Ousmane Diao **9.50**  ·  Pedro Bravo **29.00**  ·  Victor Bak Jensen **51.00**  ·  Mads Sorensen **13.00**  ·  David Martinez **29.00**  ·  Friday Etim **5.50**  ·  Alamara Djabi **17.00**  ·  Kjell-Arik Watjen **26.00**  ·  Mikael Uhre **19.00**  ·  Julius Emefile **23.00**  ·  Mikel Gogorza **9.00**  ·  Rasmus Kristensen **23.00**  ·  Martin Erlic **11.00**  ·  Hyun-seok Hong **23.00**  ·  Philip Billing **26.00**
+- **Anytime Goal Scorer:** Gue-Sung Cho **2.05**  ·  Alvaro Romero **7.00**  ·  Magnus Jensen **4.33**  ·  Mileta Rajovic **1.73**  ·  Edward Chilufya **2.20**  ·  Sofus Johannesen **3.60**  ·  Denil Castillo **3.60**  ·  Ousmane Diao **5.50**  ·  Pedro Bravo **6.00**  ·  Victor Bak Jensen **6.00**  ·  Mads Sorensen **6.50**  ·  David Martinez **2.30**  ·  Lee Casciaro **5.50**  ·  Graeme Torrilla **12.00**  ·  Ethan Britto **9.00**  ·  Ethan Jolley **15.00**  ·  Bernardo Lopes **15.00**  ·  Friday Etim **1.73**  ·  Alamara Djabi **3.60**  ·  Toni Garcia **9.00**  ·  Kike Gomez **4.75**  ·  Christian Rutjens **21.00**  ·  Gonzalez Nano **9.00**  ·  Armando Mandi **12.00**  ·  Martinez Joe **12.00**  ·  Ayman El Ghobashy **4.33**  ·  Kjell-Arik Watjen **4.33**  ·  Mikael Uhre **2.05**  ·  Andreas Maxso **8.00**  ·  Julius Emefile **2.60**  ·  Stanley Iheanacho **2.20**  ·  Beni Junior Dje **5.50**  ·  Julliani Eersteling **15.00**  ·  Yussef Flalhi Idrissi **7.00**  ·  Leon Mason **7.00**  ·  Facundo Alvarez **7.00**  ·  Manu Toledano **4.33**  ·  Nico Pinto **7.00**  ·  Frederik Vestergaard **3.60**  ·  Joseph Okuaghare **4.33**  ·  Aly Coulibaly **9.00**  ·  Jay Coombes **15.00**  ·  Cardoza Tomas Gabri **15.00**  ·  Mikel Gogorza **2.30**  ·  Abdou Aziz Ndiaye **5.50**  ·  Rasmus Kristensen **6.00**  ·  Martin Erlic **8.00**  ·  Hyun-seok Hong **2.60**  ·  Philip Billing **3.60**  ·  Alex Mula **7.00**
 
 ## Estadísticas de equipo
 | | Lincoln Red Imps FC (total) | Lincoln Red Imps FC en casa | FC Midtjylland (total) | FC Midtjylland fuera |

@@ -1,14 +1,14 @@
 # HNK Hajduk Split – FC Nordsjaelland
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Stadion Poljud
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 04:08_
+_Actualizadas: 10/12 10:57_
 
-- **1X2:** 1 **2.25**  ·  X **3.40**  ·  2 **3.10**
+- **1X2:** 1 **2.35**  ·  X **3.40**  ·  2 **2.90**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.30**  ·  X2 **1.62**
-- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.22** · menos **4.00**
@@ -18,8 +18,8 @@ _Actualizadas: 10/12 04:08_
     - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.50** · menos **1.50**
-    - 2,5: más **6.00** · menos **1.12**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
 - **Goles del local:**
     - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **2.00** · menos **1.73**
@@ -32,26 +32,26 @@ _Actualizadas: 10/12 04:08_
 - **Córners más/menos:**
     - 8,5: más **1.82** · menos **1.98**
 - **Córners 1X2:** 1 **1.91**  ·  X **7.50**  ·  2 **2.20**
-- **1X2 descanso:** 1 **2.88**  ·  X **2.30**  ·  2 **3.40**
+- **1X2 descanso:** 1 **2.88**  ·  X **2.25**  ·  2 **3.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.18** · menos **4.50**
     - 1,5: más **1.83** · menos **1.83**
     - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **10.00** · menos **1.06**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
-- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
-- **To Win Either Half:** 1 **1.67**  ·  2 **1.83**
-- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **3.75**
-- **Win Both Halves:** 1 **7.00**  ·  2 **10.00**
-- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **4.00**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **13.00**  ·  Away/No **6.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.75**
+- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
+- **To Win Either Half:** 1 **1.67**  ·  2 **1.91**
+- **To Score In Both Halves By Teams:** 1 **3.40**  ·  2 **3.75**
+- **Win Both Halves:** 1 **8.00**  ·  2 **11.00**
+- **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.00**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **12.00**  ·  Away/No **6.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.62**
 - **Home Corners Over/Under:**
     - 4,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
     - 4,5: más **2.20** · menos **1.62**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.98**  ·  Menos de 4 **1.82**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.38**  ·  Menos de 4 **2.20**
 - **Away Player Shots On Target Total:** Victor Nelsson **17.00**  ·  Marin Soticek **17.00**  ·  Khalil Fayad **51.00**  ·  Leander Dendoncker **29.00**  ·  Alexander Lind **10.00**  ·  Carlos Martin **19.00**  ·  Ola Solbakken **34.00**  ·  Leite Dali **17.00**
-- **Anytime Goal Scorer:** Stephen Acquah **12.00**  ·  Markus Walker **4.75**  ·  Etnik Brruti **5.50**  ·  Hjalte Rasmussen **4.00**  ·  Villum Berthelsen **3.60**  ·  Alberto del Moral **7.00**  ·  Adrion Pajaziti **7.00**  ·  Justin Janssen **6.00**  ·  Mark Christensen **6.00**  ·  Peter Ankersen **12.00**  ·  Noah Markmann **15.00**  ·  Victor Nelsson **12.00**  ·  Souleymane Alio **2.88**  ·  Prince Amoako **3.25**  ·  Malte Heyde **7.00**  ·  Ibrahim Adel **3.25**  ·  Bassel Jradi **4.50**  ·  Josip Basic **7.00**  ·  Marin Soticek **3.60**  ·  Ron Raci **12.00**  ·  Villads Rutkjaer **7.50**  ·  Victor Gustafsen **7.50**  ·  Khalil Fayad **6.00**  ·  Mathieu Acapandie **12.00**  ·  Leander Dendoncker **7.50**  ·  Alexander Lind **2.88**  ·  Carlos Martin **2.88**  ·  Alec Van Hoorenbeeck **12.00**  ·  Nicklas Rojkjaer **4.75**  ·  Runar Norheim **5.50**  ·  Dennis Hadzikadunic **12.00**  ·  Tobias Salquist **15.00**  ·  Mamadou Sadio **3.75**  ·  Matej Tuka **7.50**  ·  Mouekinga Kone **2.88**  ·  Dario Maresic **12.00**  ·  Marko Livaja **2.60**  ·  Dario Melnjak **5.50**  ·  Simun Hrgovic **10.00**  ·  Michele Sego **2.88**  ·  Luka Hodak **12.00**  ·  Roko Gabric **12.00**  ·  Roko Brajkovic **12.00**  ·  Marino Skelin **10.00**  ·  Adam Guram **3.75**  ·  Andjelo Sutalo **4.50**  ·  William Faber **3.25**  ·  Marco Fossati **5.50**  ·  Ola Solbakken **3.60**  ·  Abdoulie Sanyang **3.60**  ·  Leite Dali **3.60**  ·  Juho Lahteenmaki **5.50**
+- **Anytime Goal Scorer:** Stephen Acquah **12.00**  ·  Markus Walker **5.00**  ·  Etnik Brruti **5.50**  ·  Hjalte Rasmussen **4.50**  ·  Villum Berthelsen **3.60**  ·  Alberto del Moral **7.00**  ·  Adrion Pajaziti **7.00**  ·  Justin Janssen **6.50**  ·  Mark Christensen **6.50**  ·  Peter Ankersen **12.00**  ·  Noah Markmann **15.00**  ·  Victor Nelsson **12.00**  ·  Souleymane Alio **3.00**  ·  Prince Amoako **3.40**  ·  Malte Heyde **7.00**  ·  Ibrahim Adel **3.40**  ·  Bassel Jradi **4.50**  ·  Josip Basic **7.00**  ·  Marin Soticek **3.60**  ·  Ron Raci **12.00**  ·  Villads Rutkjaer **7.50**  ·  Victor Gustafsen **7.50**  ·  Khalil Fayad **6.50**  ·  Mathieu Acapandie **12.00**  ·  Leander Dendoncker **7.50**  ·  Alexander Lind **3.00**  ·  Carlos Martin **3.00**  ·  Alec Van Hoorenbeeck **12.00**  ·  Nicklas Rojkjaer **5.00**  ·  Runar Norheim **5.50**  ·  Dennis Hadzikadunic **12.00**  ·  Tobias Salquist **15.00**  ·  Mamadou Sadio **3.75**  ·  Matej Tuka **7.50**  ·  Mouekinga Kone **3.00**  ·  Dario Maresic **12.00**  ·  Marko Livaja **2.62**  ·  Dario Melnjak **5.50**  ·  Simun Hrgovic **10.00**  ·  Michele Sego **3.00**  ·  Luka Hodak **12.00**  ·  Roko Gabric **12.00**  ·  Roko Brajkovic **12.00**  ·  Marino Skelin **10.00**  ·  Adam Guram **3.75**  ·  Andjelo Sutalo **4.50**  ·  William Faber **3.40**  ·  Marco Fossati **5.50**  ·  Ola Solbakken **3.60**  ·  Abdoulie Sanyang **3.60**  ·  Leite Dali **3.60**  ·  Juho Lahteenmaki **5.50**
 
 ## Estadísticas de equipo
 | | HNK Hajduk Split (total) | HNK Hajduk Split en casa | FC Nordsjaelland (total) | FC Nordsjaelland fuera |

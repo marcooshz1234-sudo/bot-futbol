@@ -1,14 +1,14 @@
 # Riga – Atalanta
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Skonto
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 04:07_
+_Actualizadas: 10/12 10:57_
 
-- **1X2:** 1 **5.50**  ·  X **4.50**  ·  2 **1.50**
-- **Doble oportunidad:** 1X **2.30**  ·  12 **1.18**  ·  X2 **1.17**
-- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
+- **1X2:** 1 **6.00**  ·  X **4.75**  ·  2 **1.45**
+- **Doble oportunidad:** 1X **2.50**  ·  12 **1.18**  ·  X2 **1.14**
+- **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
     - 2,5: más **1.53** · menos **2.40**
@@ -21,39 +21,39 @@ _Actualizadas: 10/12 04:07_
     - 2,5: más **5.00** · menos **1.17**
     - 3,5: más **13.00** · menos **1.04**
 - **Goles del local:**
-    - 0,5: más **1.44** · menos **2.62**
-    - 1,5: más **3.25** · menos **1.33**
-    - 2,5: más **9.00** · menos **1.07**
+    - 0,5: más **1.53** · menos **2.38**
+    - 1,5: más **3.50** · menos **1.28**
+    - 2,5: más **11.00** · menos **1.05**
 - **Goles del visitante:**
-    - 0,5: más **1.10** · menos **7.00**
-    - 1,5: más **1.50** · menos **2.50**
-    - 2,5: más **2.62** · menos **1.44**
-    - 3,5: más **5.50** · menos **1.14**
-    - 4,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.44** · menos **2.62**
+    - 2,5: más **2.38** · menos **1.53**
+    - 3,5: más **4.50** · menos **1.18**
+    - 4,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
-    - 9,5: más **2.00** · menos **1.80**
-- **Córners 1X2:** 1 **2.50**  ·  X **8.00**  ·  2 **1.73**
-- **1X2 descanso:** 1 **5.00**  ·  X **2.50**  ·  2 **2.05**
+    - 9,5: más **1.82** · menos **1.98**
+- **Córners 1X2:** 1 **2.50**  ·  X **8.00**  ·  2 **1.67**
+- **1X2 descanso:** 1 **6.00**  ·  X **2.60**  ·  2 **1.91**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.17** · menos **5.00**
     - 1,5: más **1.73** · menos **2.00**
     - 2,5: más **3.40** · menos **1.30**
     - 3,5: más **8.00** · menos **1.08**
-- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
 - **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
-- **To Win Either Half:** 1 **2.62**  ·  2 **1.30**
-- **To Score In Both Halves By Teams:** 1 **5.00**  ·  2 **2.20**
-- **Win Both Halves:** 1 **21.00**  ·  2 **4.00**
-- **Results/Both Teams Score:** Home/Yes **8.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **2.88**  ·  Home/No **11.00**  ·  Draw/No **17.00**  ·  Away/No **3.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **3.10**
+- **To Win Either Half:** 1 **3.25**  ·  2 **1.25**
+- **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **2.10**
+- **Win Both Halves:** 1 **23.00**  ·  2 **3.50**
+- **Results/Both Teams Score:** Home/Yes **10.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **2.88**  ·  Home/No **13.00**  ·  Draw/No **17.00**  ·  Away/No **2.62**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **3.00**
 - **Home Corners Over/Under:**
     - 4,5: más **2.10** · menos **1.67**
 - **Away Corners Over/Under:**
     - 4,5: más **1.73** · menos **2.00**
     - 5,5: más **2.10** · menos **1.67**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
-- **Away Player Shots On Target Total:** Javison Idele **21.00**  ·  Giacomo Raspadori **12.00**  ·  Franck Kessie **34.00**  ·  Andres Salazar **81.00**  ·  Giorgio Scalvini **11.00**  ·  Jacopo Mirra **13.00**  ·  Matteo Plaia **13.00**  ·  Digne Pounga **34.00**  ·  Jonathan Rowe **17.00**  ·  Nicola Zalewski **26.00**  ·  Eljif Elmas **26.00**  ·  Gianluca Gaetano **41.00**  ·  Charles De Ketelaere **7.50**  ·  Davide Zappacosta **51.00**  ·  Lazar Samardzic **29.00**  ·  Mario Pasalic **21.00**  ·  Raoul Bellanova **21.00**  ·  Sead Kolasinac **29.00**  ·  Lorenzo Bernasconi **21.00**  ·  Ederson Silva **41.00**  ·  Kamaldeen Sulemana **23.00**  ·  Nikola Krstovic **6.00**  ·  Thomas Kristensen **13.00**  ·  Gianluca Scamacca **7.50**  ·  Relja Obric **10.00**
-- **Anytime Goal Scorer:** Javison Idele **5.00**  ·  Giacomo Raspadori **2.50**  ·  Antonijs Cernomordijs **13.00**  ·  Raivis Jurkovskis **13.00**  ·  Maksims Tonisevs **13.00**  ·  Orlando Galo **4.50**  ·  Franck Kessie **4.50**  ·  Abdulrahman Taiwo **4.33**  ·  Ahmed Ankrah **13.00**  ·  Iago Siqueira **4.33**  ·  Meissa Diop **7.00**  ·  Karl Gameni Wassom **11.00**  ·  Baba Musah **17.00**  ·  Andres Salazar **8.50**  ·  Coli Saco **13.00**  ·  Giorgio Scalvini **7.50**  ·  Jacopo Mirra **7.50**  ·  Matteo Plaia **7.50**  ·  Sergej Levak **3.50**  ·  Albert Navarro **9.50**  ·  Federico Steffanoni **5.00**  ·  Junior Reginaldo **3.40**  ·  Moreira Pedrinho **6.00**  ·  Godinho Paulo **9.50**  ·  Raki Aouani **6.00**  ·  Martins Caio **4.33**  ·  Samuel Pedro **3.75**  ·  Digne Pounga **4.50**  ·  Andrea Bonanomi **3.75**  ·  Isaac Isoa **7.50**  ·  Jonathan Rowe **2.60**  ·  Muhammed Badamosi **3.20**  ·  Nicola Zalewski **3.10**  ·  Eljif Elmas **3.50**  ·  Gianluca Gaetano **5.00**  ·  Charles De Ketelaere **2.75**  ·  Davide Zappacosta **6.50**  ·  Lazar Samardzic **3.50**  ·  Mario Pasalic **5.00**  ·  Raoul Bellanova **7.00**  ·  Sead Kolasinac **11.00**  ·  Lorenzo Bernasconi **7.50**  ·  Ederson Silva **5.00**  ·  Kamaldeen Sulemana **3.10**  ·  Salah Oulad M'Hand **5.00**  ·  Nikola Krstovic **1.95**  ·  Thomas Kristensen **9.50**  ·  Gianluca Scamacca **2.00**  ·  Relja Obric **7.50**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.95**  ·  Menos de 4.5 **1.85**
+- **Away Player Shots On Target Total:** Javison Idele **19.00**  ·  Giacomo Raspadori **11.00**  ·  Franck Kessie **29.00**  ·  Andres Salazar **81.00**  ·  Giorgio Scalvini **11.00**  ·  Jacopo Mirra **13.00**  ·  Matteo Plaia **13.00**  ·  Digne Pounga **29.00**  ·  Jonathan Rowe **17.00**  ·  Nicola Zalewski **23.00**  ·  Eljif Elmas **26.00**  ·  Gianluca Gaetano **41.00**  ·  Charles De Ketelaere **7.50**  ·  Davide Zappacosta **51.00**  ·  Lazar Samardzic **29.00**  ·  Mario Pasalic **19.00**  ·  Raoul Bellanova **21.00**  ·  Sead Kolasinac **29.00**  ·  Lorenzo Bernasconi **21.00**  ·  Ederson Silva **34.00**  ·  Kamaldeen Sulemana **23.00**  ·  Nikola Krstovic **6.00**  ·  Thomas Kristensen **13.00**  ·  Gianluca Scamacca **7.50**  ·  Relja Obric **10.00**
+- **Anytime Goal Scorer:** Javison Idele **4.50**  ·  Giacomo Raspadori **2.30**  ·  Antonijs Cernomordijs **17.00**  ·  Raivis Jurkovskis **17.00**  ·  Maksims Tonisevs **17.00**  ·  Orlando Galo **5.00**  ·  Franck Kessie **4.00**  ·  Abdulrahman Taiwo **4.50**  ·  Ahmed Ankrah **17.00**  ·  Iago Siqueira **4.50**  ·  Meissa Diop **7.00**  ·  Karl Gameni Wassom **11.00**  ·  Baba Musah **17.00**  ·  Andres Salazar **9.50**  ·  Coli Saco **17.00**  ·  Giorgio Scalvini **7.50**  ·  Jacopo Mirra **7.50**  ·  Matteo Plaia **7.50**  ·  Sergej Levak **3.40**  ·  Albert Navarro **9.50**  ·  Federico Steffanoni **5.00**  ·  Junior Reginaldo **3.75**  ·  Moreira Pedrinho **6.50**  ·  Godinho Paulo **11.00**  ·  Raki Aouani **6.50**  ·  Martins Caio **4.50**  ·  Samuel Pedro **4.00**  ·  Digne Pounga **4.00**  ·  Andrea Bonanomi **3.75**  ·  Isaac Isoa **7.50**  ·  Jonathan Rowe **2.60**  ·  Muhammed Badamosi **3.50**  ·  Nicola Zalewski **2.88**  ·  Eljif Elmas **3.40**  ·  Gianluca Gaetano **5.00**  ·  Charles De Ketelaere **2.60**  ·  Davide Zappacosta **6.50**  ·  Lazar Samardzic **3.40**  ·  Mario Pasalic **4.50**  ·  Raoul Bellanova **7.00**  ·  Sead Kolasinac **11.00**  ·  Lorenzo Bernasconi **7.50**  ·  Ederson Silva **4.50**  ·  Kamaldeen Sulemana **2.88**  ·  Salah Oulad M'Hand **5.50**  ·  Nikola Krstovic **1.83**  ·  Thomas Kristensen **9.50**  ·  Gianluca Scamacca **1.95**  ·  Relja Obric **7.50**
 
 ## Estadísticas de equipo
 | | Riga (total) | Riga en casa | Atalanta (total) | Atalanta fuera |

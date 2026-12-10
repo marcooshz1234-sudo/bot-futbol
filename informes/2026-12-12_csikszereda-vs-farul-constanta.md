@@ -1,16 +1,16 @@
 # Csikszereda – Farul Constanta
 **Liga I** · Regular Season - 19 · 12/12/2026 13:30 (hora España) · Stadionul Municipal
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 04:08_
+_Actualizadas: 10/12 10:57_
 
 - **1X2:** 1 **3.60**  ·  X **3.50**  ·  2 **1.90**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.28**  ·  X2 **1.28**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **12.00**
+    - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.25** · menos **3.75**
     - 2,5: más **1.85** · menos **1.95**
     - 3,5: más **3.00** · menos **1.36**

@@ -1,18 +1,18 @@
 # Kairat Almaty – Universitatea Craiova
 **Conference League** · League Stage - 5 · 10/12/2026 16:30 (hora España) · Almaty Ortalyk Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 04:07_
+_Actualizadas: 10/12 10:56_
 
-- **1X2:** 1 **3.00**  ·  X **3.25**  ·  2 **2.38**
-- **Doble oportunidad:** 1X **1.53**  ·  12 **1.33**  ·  X2 **1.36**
+- **1X2:** 1 **3.50**  ·  X **3.30**  ·  2 **2.10**
+- **Doble oportunidad:** 1X **1.57**  ·  12 **1.33**  ·  X2 **1.36**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
     - 0,5: más **1.07** · menos **9.00**
-    - 1,5: más **1.33** · menos **3.25**
-    - 2,5: más **2.08** · menos **1.73**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.10** · menos **1.70**
     - 3,5: más **3.75** · menos **1.25**
     - 4,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
@@ -21,7 +21,7 @@ _Actualizadas: 10/12 04:07_
     - 2,5: más **9.00** · menos **1.07**
 - **Goles del local:**
     - 0,5: más **1.40** · menos **2.75**
-    - 1,5: más **2.75** · menos **1.40**
+    - 1,5: más **3.00** · menos **1.36**
     - 2,5: más **8.00** · menos **1.08**
 - **Goles del visitante:**
     - 0,5: más **1.30** · menos **3.40**
@@ -31,7 +31,7 @@ _Actualizadas: 10/12 04:07_
     - 8,5: más **1.73** · menos **2.00**
     - 9: más **2.00** · menos **1.80**
 - **Córners 1X2:** 1 **1.91**  ·  X **7.50**  ·  2 **2.20**
-- **1X2 descanso:** 1 **3.60**  ·  X **2.10**  ·  2 **3.10**
+- **1X2 descanso:** 1 **3.75**  ·  X **2.10**  ·  2 **3.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.25** · menos **1.57**
@@ -39,18 +39,18 @@ _Actualizadas: 10/12 04:07_
 - **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
 - **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
 - **To Win Either Half:** 1 **2.00**  ·  2 **1.73**
-- **To Score In Both Halves By Teams:** 1 **4.50**  ·  2 **4.00**
-- **Win Both Halves:** 1 **11.00**  ·  2 **9.00**
-- **Results/Both Teams Score:** Home/Yes **6.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.00**  ·  Home/No **5.00**  ·  Draw/No **9.00**  ·  Away/No **3.75**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.20**
+- **To Score In Both Halves By Teams:** 1 **5.00**  ·  2 **4.00**
+- **Win Both Halves:** 1 **11.00**  ·  2 **8.00**
+- **Results/Both Teams Score:** Home/Yes **6.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.00**  ·  Home/No **5.00**  ·  Draw/No **8.50**  ·  Away/No **3.75**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.10**
 - **Home Corners Over/Under:**
     - 4,5: más **1.91** · menos **1.80**
 - **Away Corners Over/Under:**
     - 3,5: más **1.62** · menos **2.20**
     - 4,5: más **2.20** · menos **1.62**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.25**  ·  Menos de 4 **2.30**
-- **Away Player Shots On Target Total:** Edmilson de Paula **17.00**  ·  Aleksandr Martynovich **21.00**  ·  Olzhas Baybek **26.00**  ·  Damir Kasabulat **34.00**  ·  Luis Mata **67.00**  ·  Adilet Sadybekov **29.00**  ·  Alexander Mrynskiy **34.00**  ·  Jorge Jorginho **19.00**  ·  Adrian Rus **21.00**  ·  Baptiste Roux **23.00**  ·  Erkin Tapalov **67.00**
-- **Anytime Goal Scorer:** Edmilson de Paula **3.50**  ·  Aleksandr Martynovich **17.00**  ·  Oiva Jukkola **5.50**  ·  David Matei **8.50**  ·  Tudor Baluta **9.50**  ·  Oleksandr Romanchuk **12.00**  ·  Nicusor Bancu **12.00**  ·  Jaakko Oksanen **8.50**  ·  Ronaldo Webster **13.00**  ·  Steven Nsimba **2.88**  ·  Monday Etim **3.50**  ·  Ramazan Bagdat **3.50**  ·  Olzhas Baybek **7.00**  ·  Ismail Bekbolat **4.00**  ·  Damir Kasabulat **13.00**  ·  Lev Kurgin **11.00**  ·  Luis Mata **11.00**  ·  Adilet Sadybekov **11.00**  ·  Aleksandr Shirobokov **9.50**  ·  Alexandru Cicaldau **6.00**  ·  Alexander Mrynskiy **8.00**  ·  Azamat Tuyakbayev **4.75**  ·  Heriberto Tavares **4.75**  ·  Jorge Jorginho **4.00**  ·  Adrian Rus **13.00**  ·  Assad Al Hamlawi **2.88**  ·  Alexandru Cretu **11.00**  ·  Mansur Birkurmanov **3.75**  ·  Mukhamedali Abish **5.00**  ·  Gustavo Mendonca **8.50**  ·  Baptiste Roux **12.00**  ·  Marc Gual **4.00**  ·  Adlan Nurgaliev **11.00**  ·  Karim Makhametzhan **8.50**  ·  Joao Lameira **8.50**  ·  Samuel Teles **8.50**  ·  Carlos Mora **5.00**  ·  Stefan Baiaram **2.88**  ·  Vladimir Screciu **9.50**  ·  Luca Basceanu **4.75**  ·  Lucas Africo **13.00**  ·  Nikola Stevanovic **12.00**  ·  Erkin Tapalov **13.00**  ·  Simon Elisor **2.88**
+- **Away Player Shots On Target Total:** Edmilson de Paula **17.00**  ·  Aleksandr Martynovich **21.00**  ·  Olzhas Baybek **26.00**  ·  Damir Kasabulat **34.00**  ·  Luis Mata **67.00**  ·  Adilet Sadybekov **29.00**  ·  Alexander Mrynskiy **34.00**  ·  Jorge Jorginho **21.00**  ·  Adrian Rus **21.00**  ·  Baptiste Roux **23.00**  ·  Erkin Tapalov **67.00**
+- **Anytime Goal Scorer:** Edmilson de Paula **3.50**  ·  Aleksandr Martynovich **17.00**  ·  Oiva Jukkola **5.50**  ·  David Matei **7.50**  ·  Tudor Baluta **9.50**  ·  Oleksandr Romanchuk **12.00**  ·  Nicusor Bancu **12.00**  ·  Jaakko Oksanen **8.50**  ·  Ronaldo Webster **13.00**  ·  Steven Nsimba **2.88**  ·  Monday Etim **3.50**  ·  Ramazan Bagdat **3.50**  ·  Olzhas Baybek **7.00**  ·  Ismail Bekbolat **3.75**  ·  Damir Kasabulat **13.00**  ·  Lev Kurgin **10.00**  ·  Luis Mata **10.00**  ·  Adilet Sadybekov **10.00**  ·  Aleksandr Shirobokov **9.50**  ·  Alexandru Cicaldau **6.00**  ·  Alexander Mrynskiy **7.50**  ·  Azamat Tuyakbayev **4.75**  ·  Heriberto Tavares **4.33**  ·  Jorge Jorginho **4.00**  ·  Adrian Rus **13.00**  ·  Assad Al Hamlawi **2.88**  ·  Alexandru Cretu **10.00**  ·  Mansur Birkurmanov **3.60**  ·  Mukhamedali Abish **5.00**  ·  Gustavo Mendonca **8.50**  ·  Baptiste Roux **12.00**  ·  Marc Gual **3.75**  ·  Adlan Nurgaliev **10.00**  ·  Karim Makhametzhan **8.50**  ·  Joao Lameira **7.50**  ·  Samuel Teles **7.50**  ·  Carlos Mora **5.00**  ·  Stefan Baiaram **2.88**  ·  Vladimir Screciu **9.50**  ·  Luca Basceanu **4.33**  ·  Lucas Africo **13.00**  ·  Nikola Stevanovic **12.00**  ·  Erkin Tapalov **13.00**  ·  Simon Elisor **2.88**
 
 ## Estadísticas de equipo
 | | Kairat Almaty (total) | Kairat Almaty en casa | Universitatea Craiova (total) | Universitatea Craiova fuera |

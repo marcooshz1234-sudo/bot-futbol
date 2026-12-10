@@ -1,12 +1,12 @@
 # Lecce – Sassuolo
 **Serie A** · Regular Season - 15 · 12/12/2026 18:00 (hora España) · Stadio Via del Mare
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 04:09_
+_Actualizadas: 10/12 10:58_
 
-- **1X2:** 1 **2.50**  ·  X **3.40**  ·  2 **2.62**
+- **1X2:** 1 **2.60**  ·  X **3.40**  ·  2 **2.70**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.30**  ·  X2 **1.50**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
@@ -31,7 +31,7 @@ _Actualizadas: 10/12 04:09_
     - 2,5: más **5.50** · menos **1.14**
 - **Córners más/menos:**
     - 9: más **1.90** · menos **1.90**
-    - 9,5: más **1.91** · menos **1.80**
+    - 9,5: más **2.00** · menos **1.80**
 - **Córners 1X2:** 1 **1.62**  ·  X **8.00**  ·  2 **2.62**
 - **1X2 descanso:** 1 **3.10**  ·  X **2.25**  ·  2 **3.20**
 - **Goals Over/Under - Second Half:**

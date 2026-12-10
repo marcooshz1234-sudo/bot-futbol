@@ -1,48 +1,47 @@
 # Mjallby AIF – Pafos
 **Conference League** · League Stage - 5 · 10/12/2026 21:00 (hora España) · Strandvallen
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 04:08_
+_Actualizadas: 10/12 10:57_
 
-- **1X2:** 1 **2.40**  ·  X **3.25**  ·  2 **2.90**
-- **Doble oportunidad:** 1X **1.40**  ·  12 **1.33**  ·  X2 **1.50**
-- **Ambos marcan:** Sí **1.73**  ·  No **2.00**
+- **1X2:** 1 **2.30**  ·  X **3.25**  ·  2 **3.10**
+- **Doble oportunidad:** 1X **1.40**  ·  12 **1.33**  ·  X2 **1.53**
+- **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.28** · menos **3.50**
     - 2,5: más **1.95** · menos **1.85**
     - 3,5: más **3.25** · menos **1.33**
     - 4,5: más **6.50** · menos **1.11**
-    - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **7.00** · menos **1.10**
 - **Goles del local:**
-    - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.25** · menos **1.57**
-    - 2,5: más **5.50** · menos **1.14**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
 - **Goles del visitante:**
-    - 0,5: más **1.30** · menos **3.40**
-    - 1,5: más **2.50** · menos **1.50**
-    - 2,5: más **6.00** · menos **1.12**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
 - **Córners más/menos:**
     - 9,5: más **2.00** · menos **1.80**
-- **Córners 1X2:** 1 **1.80**  ·  X **8.00**  ·  2 **2.38**
-- **1X2 descanso:** 1 **3.10**  ·  X **2.20**  ·  2 **3.40**
+- **Córners 1X2:** 1 **1.62**  ·  X **8.00**  ·  2 **2.75**
+- **1X2 descanso:** 1 **3.00**  ·  X **2.20**  ·  2 **3.40**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
-    - 1,5: más **2.10** · menos **1.67**
-    - 2,5: más **4.50** · menos **1.18**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
-- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **1.80**  ·  2 **1.83**
-- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **4.00**
-- **Win Both Halves:** 1 **9.00**  ·  2 **10.00**
-- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **10.00**  ·  Away/No **5.00**
+- **To Win Either Half:** 1 **1.73**  ·  2 **1.91**
+- **To Score In Both Halves By Teams:** 1 **3.50**  ·  2 **4.00**
+- **Win Both Halves:** 1 **8.00**  ·  2 **11.00**
+- **Results/Both Teams Score:** Home/Yes **4.75**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **10.00**  ·  Away/No **5.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.40**
 - **Home Corners Over/Under:**
     - 4,5: más **1.73** · menos **2.00**
@@ -51,8 +50,8 @@ _Actualizadas: 10/12 04:08_
     - 3,5: más **1.67** · menos **2.10**
     - 4,5: más **2.10** · menos **1.67**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.50**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
-- **Away Player Shots On Target Total:** Afonso Patrao **13.00**  ·  Ken Sema **67.00**  ·  Jaja Brito **26.00**  ·  David Luiz **19.00**  ·  Georgios Michael **41.00**  ·  Yoram Zague **67.00**  ·  Jonatas Noro **41.00**  ·  Pedro Rodrigues Pepe **67.00**  ·  Vlad Dragomir **51.00**  ·  Domingos Quina **67.00**  ·  David Goldar **15.00**  ·  Ivan Sunjic **81.00**  ·  Joao Correia **29.00**  ·  Anderson Silva **21.00**  ·  Alexandre Brito **34.00**  ·  Lele **15.00**  ·  Bruno Felipe **51.00**
-- **Anytime Goal Scorer:** Ian Hoffmann **6.00**  ·  Afonso Patrao **3.25**  ·  Aki Samuelsen **3.25**  ·  Olle Nilsson **3.75**  ·  Olle Lindberg **6.50**  ·  Ken Sema **8.00**  ·  Martin Agnarsson **10.00**  ·  Nicholas Ioannou **10.00**  ·  Moumi Ngamaleu **3.75**  ·  Ali Youssef **3.10**  ·  Max Nielsen **8.00**  ·  Jaja Brito **3.60**  ·  David Luiz **8.50**  ·  Georgios Michael **6.50**  ·  Yoram Zague **10.00**  ·  Mads Enggard **8.00**  ·  Jeppe Kjaer **3.25**  ·  Jacob Bergstrom **2.88**  ·  Tony Miettinen **11.00**  ·  Villiam Granath **4.33**  ·  Ludvig Tidstrand **4.33**  ·  Viktor Gustafsson **4.33**  ·  Isak Andersen **6.50**  ·  Timo Stavitski **6.50**  ·  Jesper Gustavsson **8.00**  ·  Tom Pettersson **11.00**  ·  Abdullah Iqbal **13.00**  ·  Axel Noren **10.00**  ·  Romeo Leandersson **7.50**  ·  Goncalo Guga **6.50**  ·  Ludvig Svanberg **11.00**  ·  Samy Mmaee **13.00**  ·  Teo Helge **6.50**  ·  Jonatas Noro **13.00**  ·  Pedro Rodrigues Pepe **8.00**  ·  Vlad Dragomir **6.00**  ·  Domingos Quina **6.00**  ·  Christos Efzona **8.50**  ·  David Goldar **8.00**  ·  Ivan Sunjic **7.50**  ·  Joao Correia **5.00**  ·  Dani Hodzic **8.00**  ·  Murad Mammadov **6.00**  ·  Melinos Kais **4.33**  ·  Philip Abrahamsson **4.33**  ·  Paul Colley **3.25**  ·  Edon Murseli **3.10**  ·  Anderson Silva **3.25**  ·  Alexandre Brito **10.00**  ·  Kosmas Ioannou **15.00**  ·  Mans Isaksson **6.50**  ·  Biel **5.00**  ·  Lele **3.25**  ·  Bruno Felipe **6.50**
+- **Away Player Shots On Target Total:** Afonso Patrao **13.00**  ·  Ken Sema **67.00**  ·  Jaja Brito **26.00**  ·  David Luiz **19.00**  ·  Georgios Michael **41.00**  ·  Yoram Zague **67.00**  ·  Jonatas Noro **41.00**  ·  Pedro Rodrigues Pepe **67.00**  ·  Vlad Dragomir **51.00**  ·  Domingos Quina **67.00**  ·  David Goldar **15.00**  ·  Ivan Sunjic **81.00**  ·  Joao Correia **29.00**  ·  Anderson Silva **21.00**  ·  Alexandre Brito **34.00**  ·  Lele **17.00**  ·  Bruno Felipe **51.00**
+- **Anytime Goal Scorer:** Ian Hoffmann **6.00**  ·  Afonso Patrao **3.50**  ·  Aki Samuelsen **3.10**  ·  Olle Nilsson **3.75**  ·  Olle Lindberg **6.50**  ·  Ken Sema **8.00**  ·  Martin Agnarsson **10.00**  ·  Nicholas Ioannou **10.00**  ·  Moumi Ngamaleu **4.00**  ·  Ali Youssef **2.88**  ·  Max Nielsen **8.00**  ·  Jaja Brito **3.75**  ·  David Luiz **8.50**  ·  Georgios Michael **6.50**  ·  Yoram Zague **10.00**  ·  Mads Enggard **8.00**  ·  Jeppe Kjaer **3.10**  ·  Jacob Bergstrom **2.75**  ·  Tony Miettinen **11.00**  ·  Villiam Granath **4.33**  ·  Ludvig Tidstrand **4.33**  ·  Viktor Gustafsson **4.33**  ·  Isak Andersen **6.50**  ·  Timo Stavitski **6.50**  ·  Jesper Gustavsson **8.00**  ·  Tom Pettersson **11.00**  ·  Abdullah Iqbal **13.00**  ·  Axel Noren **10.00**  ·  Romeo Leandersson **7.50**  ·  Goncalo Guga **6.50**  ·  Ludvig Svanberg **11.00**  ·  Samy Mmaee **13.00**  ·  Teo Helge **6.50**  ·  Jonatas Noro **13.00**  ·  Pedro Rodrigues Pepe **8.00**  ·  Vlad Dragomir **6.00**  ·  Domingos Quina **6.00**  ·  Christos Efzona **8.50**  ·  David Goldar **8.00**  ·  Ivan Sunjic **7.50**  ·  Joao Correia **5.00**  ·  Dani Hodzic **8.00**  ·  Murad Mammadov **6.00**  ·  Melinos Kais **4.33**  ·  Philip Abrahamsson **4.33**  ·  Paul Colley **3.10**  ·  Edon Murseli **2.88**  ·  Anderson Silva **3.50**  ·  Alexandre Brito **10.00**  ·  Kosmas Ioannou **15.00**  ·  Mans Isaksson **6.50**  ·  Biel **5.00**  ·  Lele **3.50**  ·  Bruno Felipe **6.50**
 
 ## Estadísticas de equipo
 | | Mjallby AIF (total) | Mjallby AIF en casa | Pafos (total) | Pafos fuera |

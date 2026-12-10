@@ -1,19 +1,19 @@
 # Trabzonspor – FK Jablonec
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Papara Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 04:07_
+_Actualizadas: 10/12 10:56_
 
-- **1X2:** 1 **1.42**  ·  X **4.50**  ·  2 **7.00**
+- **1X2:** 1 **1.38**  ·  X **4.75**  ·  2 **7.50**
 - **Doble oportunidad:** 1X **1.10**  ·  12 **1.18**  ·  X2 **2.75**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 1,5: más **1.14** · menos **5.50**
     - 2,5: más **1.53** · menos **2.40**
-    - 3,5: más **2.25** · menos **1.57**
-    - 4,5: más **4.00** · menos **1.22**
+    - 3,5: más **2.20** · menos **1.62**
+    - 4,5: más **3.75** · menos **1.25**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
@@ -27,11 +27,11 @@ _Actualizadas: 10/12 04:07_
     - 3,5: más **4.33** · menos **1.20**
     - 4,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**
-    - 0,5: más **1.53** · menos **2.38**
+    - 0,5: más **1.57** · menos **2.25**
     - 1,5: más **3.75** · menos **1.25**
-    - 2,5: más **11.00** · menos **1.05**
+    - 2,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **1.80** · menos **2.00**
+    - 9,5: más **1.80** · menos **1.91**
 - **Córners 1X2:** 1 **1.57**  ·  X **8.50**  ·  2 **2.75**
 - **1X2 descanso:** 1 **1.83**  ·  X **2.62**  ·  2 **6.00**
 - **Goals Over/Under - Second Half:**
@@ -44,15 +44,15 @@ _Actualizadas: 10/12 04:07_
 - **To Win Either Half:** 1 **1.22**  ·  2 **3.25**
 - **To Score In Both Halves By Teams:** 1 **2.00**  ·  2 **6.00**
 - **Win Both Halves:** 1 **3.40**  ·  2 **26.00**
-- **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **5.50**  ·  Away/Yes **11.00**  ·  Home/No **2.62**  ·  Draw/No **17.00**  ·  Away/No **13.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **3.10**
+- **Results/Both Teams Score:** Home/Yes **2.75**  ·  Draw/Yes **5.50**  ·  Away/Yes **11.00**  ·  Home/No **2.62**  ·  Draw/No **17.00**  ·  Away/No **13.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **3.10**
 - **Home Corners Over/Under:**
     - 5,5: más **1.91** · menos **1.80**
 - **Away Corners Over/Under:**
     - 3,5: más **1.62** · menos **2.20**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.83**  ·  Menos de 4 **2.88**  ·  Más de 4.5 **1.90**  ·  Menos de 4.5 **1.90**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.88**  ·  Más de 4.5 **1.90**  ·  Menos de 4.5 **1.90**
 - **Away Player Shots On Target Total:** Aral Simsir **29.00**  ·  Sidny Cabral **81.00**  ·  Noah Saviolo **8.00**  ·  Cenk Ozkacar **11.00**  ·  Batista Mendy **23.00**  ·  Ruslan Malinovsky **21.00**  ·  Gluda Dju Franculino **12.00**  ·  Martin Cedidla **15.00**  ·  Filip Zorvan **51.00**  ·  Mohamed Salah **21.00**
-- **Anytime Goal Scorer:** Yigithan Cubukcu **5.00**  ·  Ernest Muci **2.88**  ·  Aral Simsir **3.40**  ·  Samet Akaydin **5.50**  ·  David Nykrin **17.00**  ·  Vakhtang Tchanturishvili **7.00**  ·  Metehan Mimaroglu **2.88**  ·  Sidny Cabral **9.50**  ·  Noah Saviolo **3.40**  ·  Taha Ince **6.50**  ·  Benjamin Bouchouari **5.50**  ·  Chibuike Nwaiwu **7.50**  ·  Cenk Ozkacar **7.00**  ·  Mustafa Eskihellac **5.00**  ·  Ozan Tufan **7.00**  ·  Stefan Savic **7.00**  ·  Batista Mendy **5.00**  ·  Cihan Canak **3.75**  ·  Arseniy Batagov **6.50**  ·  Mehmet Nayir **2.40**  ·  Ruslan Malinovsky **2.40**  ·  Melih Kabasakal **5.50**  ·  Evzen Maly **17.00**  ·  Oguzhan Ertem **3.40**  ·  Wagner Pina **5.50**  ·  Lamin Jawo **4.00**  ·  Saidou Alioum **7.50**  ·  Dusan Pavlovic **17.00**  ·  Michal Kukucka **2.88**  ·  Ali Habesoglu **2.10**  ·  Gluda Dju Franculino **1.91**  ·  Adam Kubat **9.50**  ·  Kuzey Akcay **6.50**  ·  Hakan Yilmaz **3.40**  ·  Ahmet Guren **2.10**  ·  Fabinho **6.50**  ·  Dominik Holly **7.50**  ·  Jan Chramosta **4.50**  ·  Matej Polidar **8.50**  ·  Martin Cedidla **9.50**  ·  Daniel Soucek **17.00**  ·  Sebastian Nebyla **7.50**  ·  Jan Suchan **5.00**  ·  Nemanja Tekijaski **17.00**  ·  Jiri Slama **11.00**  ·  Filip Zorvan **9.50**  ·  Richard Sedlacek **9.50**  ·  Garang Kuol **5.00**  ·  Ebere Paul Onuachu **1.80**  ·  Mohamed Salah **1.80**  ·  Antonin Rusek **3.50**  ·  Nelson Okeke **8.50**  ·  Tim Jabol **5.00**  ·  Filip Novak **13.00**
+- **Anytime Goal Scorer:** Yigithan Cubukcu **5.00**  ·  Ernest Muci **2.88**  ·  Aral Simsir **3.25**  ·  Samet Akaydin **5.50**  ·  David Nykrin **17.00**  ·  Vakhtang Tchanturishvili **7.00**  ·  Metehan Mimaroglu **2.88**  ·  Sidny Cabral **9.50**  ·  Noah Saviolo **3.25**  ·  Taha Ince **6.50**  ·  Benjamin Bouchouari **5.50**  ·  Chibuike Nwaiwu **7.50**  ·  Cenk Ozkacar **7.00**  ·  Mustafa Eskihellac **5.00**  ·  Ozan Tufan **7.00**  ·  Stefan Savic **7.00**  ·  Batista Mendy **5.00**  ·  Cihan Canak **3.75**  ·  Arseniy Batagov **6.50**  ·  Mehmet Nayir **2.40**  ·  Ruslan Malinovsky **2.40**  ·  Melih Kabasakal **5.50**  ·  Evzen Maly **17.00**  ·  Oguzhan Ertem **3.25**  ·  Wagner Pina **5.50**  ·  Lamin Jawo **4.00**  ·  Saidou Alioum **7.50**  ·  Dusan Pavlovic **17.00**  ·  Michal Kukucka **2.88**  ·  Ali Habesoglu **2.10**  ·  Gluda Dju Franculino **1.91**  ·  Adam Kubat **9.50**  ·  Kuzey Akcay **6.50**  ·  Hakan Yilmaz **3.25**  ·  Ahmet Guren **2.10**  ·  Fabinho **6.50**  ·  Dominik Holly **7.50**  ·  Jan Chramosta **4.33**  ·  Matej Polidar **8.50**  ·  Martin Cedidla **9.50**  ·  Daniel Soucek **17.00**  ·  Sebastian Nebyla **7.50**  ·  Jan Suchan **5.00**  ·  Nemanja Tekijaski **17.00**  ·  Jiri Slama **11.00**  ·  Filip Zorvan **9.50**  ·  Richard Sedlacek **9.50**  ·  Garang Kuol **5.00**  ·  Ebere Paul Onuachu **1.80**  ·  Mohamed Salah **1.80**  ·  Antonin Rusek **3.50**  ·  Nelson Okeke **8.50**  ·  Tim Jabol **5.00**  ·  Filip Novak **13.00**
 
 ## Estadísticas de equipo
 | | Trabzonspor (total) | Trabzonspor en casa | FK Jablonec (total) | FK Jablonec fuera |

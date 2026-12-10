@@ -1,12 +1,12 @@
 # Angers – Strasbourg
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Stade Raymond Kopa
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 04:09_
+_Actualizadas: 10/12 10:58_
 
-- **1X2:** 1 **3.90**  ·  X **3.70**  ·  2 **1.85**
+- **1X2:** 1 **4.10**  ·  X **3.70**  ·  2 **1.85**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.28**  ·  X2 **1.25**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
@@ -32,6 +32,8 @@ _Actualizadas: 10/12 04:09_
     - 8,5: más **1.73** · menos **2.00**
     - 9: más **1.98** · menos **1.82**
 - **Córners 1X2:** 1 **2.10**  ·  X **7.50**  ·  2 **1.95**
+- **Tarjetas más/menos:**
+    - 3,5: más **1.73** · menos **2.00**
 - **1X2 descanso:** 1 **4.00**  ·  X **2.38**  ·  2 **2.40**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.18** · menos **4.50**
@@ -49,14 +51,18 @@ _Actualizadas: 10/12 04:09_
     - 4,5: más **2.10** · menos **1.67**
 - **Away Corners Over/Under:**
     - 4,5: más **1.91** · menos **1.80**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.85**  ·  Menos de 4 **1.95**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.20**  ·  Menos de 4 **2.30**
+- **Home Team Total Cards:**
+    - 1,5: más **1.57** · menos **2.25**
+- **Away Team Total Cards:**
+    - 1,5: más **1.57** · menos **2.25**
 - **Total ShotOnGoal:**
     - 9,5: más **1.91** · menos **1.80**
 - **ShotOnTarget 1x2:** 1 **3.10**  ·  X **8.00**  ·  2 **1.50**
 - **Total Shots:**
     - 26,5: más **1.80** · menos **1.91**
 - **Shots.1x2:** 1 **2.60**  ·  X **15.00**  ·  2 **1.50**
-- **Away Player Shots On Target Total:** Karim Coulibaly **34.00**  ·  Genesis Antwi **17.00**  ·  Prosper Peter **9.50**  ·  Joaquin Martinez Gauna **19.00**  ·  Sebastian Nanasi **12.00**  ·  Lucas Hogsberg **13.00**  ·  Anthony Bermont **26.00**  ·  Pape Diop **17.00**  ·  Marius Louer **23.00**  ·  Mateo Del Blanco **34.00**  ·  Sekou Mara **9.50**  ·  Ismael Doukoure **12.00**  ·  Louis Mouton **29.00**  ·  Jim Allevinah **13.00**  ·  Haris Belkebla **21.00**  ·  Carlens Arcus **21.00**  ·  Yassin Belkhdim **34.00**  ·  Ousmane Camara **19.00**  ·  Emmanuel Biumla **23.00**  ·  Jordan Lefort **23.00**  ·  Lilian Raolisoa **41.00**  ·  Harouna Djibirin **19.00**  ·  Samuel Amo-Ameyaw **17.00**  ·  Branco van den Boomen **34.00**  ·  Benjamin Brantlind **21.00**  ·  Fabio Balde **26.00**  ·  Conrad Harder **8.00**  ·  Tyrese Noubissie **21.00**  ·  Yoann Becker **10.00**  ·  Amine El Ouazzani **17.00**  ·  Yaya Dieme **4.33**  ·  Maximillian Oyedele **29.00**  ·  Mamadou Simbakoli **9.50**  ·  Jacobo Ortega **6.00**  ·  Amine Sbai **26.00**  ·  Omari Kellyman **17.00**  ·  Dario Essugo **17.00**  ·  Becket Godo **8.00**  ·  Giovanni Reyna **34.00**  ·  Gessime Yassine **19.00**  ·  Diogo Sousa **26.00**
+- **Away Player Shots On Target Total:** Karim Coulibaly **34.00**  ·  Genesis Antwi **17.00**  ·  Prosper Peter **9.50**  ·  Joaquin Martinez Gauna **19.00**  ·  Sebastian Nanasi **12.00**  ·  Lucas Hogsberg **13.00**  ·  Anthony Bermont **26.00**  ·  Pape Diop **19.00**  ·  Marius Louer **23.00**  ·  Mateo Del Blanco **34.00**  ·  Sekou Mara **9.50**  ·  Ismael Doukoure **12.00**  ·  Louis Mouton **29.00**  ·  Jim Allevinah **13.00**  ·  Haris Belkebla **19.00**  ·  Carlens Arcus **19.00**  ·  Yassin Belkhdim **34.00**  ·  Ousmane Camara **19.00**  ·  Emmanuel Biumla **23.00**  ·  Jordan Lefort **23.00**  ·  Lilian Raolisoa **41.00**  ·  Harouna Djibirin **19.00**  ·  Samuel Amo-Ameyaw **17.00**  ·  Branco van den Boomen **34.00**  ·  Benjamin Brantlind **21.00**  ·  Fabio Balde **29.00**  ·  Conrad Harder **8.00**  ·  Tyrese Noubissie **21.00**  ·  Yoann Becker **10.00**  ·  Amine El Ouazzani **17.00**  ·  Yaya Dieme **4.00**  ·  Maximillian Oyedele **29.00**  ·  Mamadou Simbakoli **9.00**  ·  Jacobo Ortega **6.00**  ·  Amine Sbai **23.00**  ·  Omari Kellyman **17.00**  ·  Dario Essugo **17.00**  ·  Becket Godo **8.00**  ·  Giovanni Reyna **34.00**  ·  Gessime Yassine **19.00**  ·  Diogo Sousa **26.00**
 - **Away Player Shots Total:**
     - 14,5: más **1.83** · menos **1.83**
 - **Home Player Shots:** Mamadou Simbakoli - 1 **1.10**  ·  Jim Allevinah - 1 **1.07**  ·  Prosper Peter - 1 **1.06**  ·  Amine El Ouazzani - 1 **1.08**  ·  Amine Sbai - 1 **1.11**  ·  Harouna Djibirin - 1 **1.08**  ·  Bane Diatta - 1 **2.10**  ·  Anthony Bermont - 1 **1.14**  ·  Branco van den Boomen - 1 **1.20**  ·  Louis Mouton - 1 **1.17**  ·  Yassin Belkhdim - 1 **1.73**  ·  Lilian Raolisoa - 1 **1.57**  ·  Emmanuel Biumla - 1 **3.25**  ·  Haris Belkebla - 1 **2.10**  ·  Carlens Arcus - 1 **2.10**  ·  Joseph Kalulu - 1 **3.25**  ·  Jordan Lefort - 1 **3.25**  ·  Mael Gernigon - 1 **3.25**  ·  Marius Louer - 1 **2.50**  ·  Ousmane Camara - 1 **3.25**  ·  Mamadou Simbakoli - 2 **1.44**  ·  Jim Allevinah - 2 **1.33**  ·  Prosper Peter - 2 **1.30**  ·  Amine El Ouazzani - 2 **1.40**  ·  Amine Sbai - 2 **1.50**  ·  Harouna Djibirin - 2 **1.40**  ·  Bane Diatta - 2 **6.50**  ·  Anthony Bermont - 2 **1.67**  ·  Branco van den Boomen - 2 **1.83**  ·  Louis Mouton - 2 **1.73**  ·  Yassin Belkhdim - 2 **4.00**  ·  Lilian Raolisoa - 2 **3.50**  ·  Emmanuel Biumla - 2 **13.00**  ·  Haris Belkebla - 2 **6.50**  ·  Carlens Arcus - 2 **6.50**  ·  Joseph Kalulu - 2 **13.00**  ·  Jordan Lefort - 2 **13.00**  ·  Mael Gernigon - 2 **13.00**  ·  Marius Louer - 2 **9.00**  ·  Ousmane Camara - 2 **13.00**  ·  Mamadou Simbakoli - 3 **2.25**  ·  Jim Allevinah - 3 **2.00**  ·  Prosper Peter - 3 **1.83**  ·  Amine El Ouazzani - 3 **2.10**  ·  Amine Sbai - 3 **2.50**  ·  Harouna Djibirin - 3 **2.10**  ·  Bane Diatta - 3 **21.00**  ·  Anthony Bermont - 3 **3.00**  ·  Branco van den Boomen - 3 **3.50**  ·  Louis Mouton - 3 **3.25**  ·  Yassin Belkhdim - 3 **11.00**  ·  Lilian Raolisoa - 3 **10.00**  ·  Emmanuel Biumla - 3 **11.00**  ·  Haris Belkebla - 3 **21.00**  ·  Carlens Arcus - 3 **21.00**  ·  Joseph Kalulu - 3 **13.00**  ·  Jordan Lefort - 3 **19.00**  ·  Mael Gernigon - 3 **17.00**  ·  Marius Louer - 3 **21.00**  ·  Ousmane Camara - 3 **19.00**  ·  Mamadou Simbakoli - 4 **4.00**  ·  Jim Allevinah - 4 **3.50**  ·  Prosper Peter - 4 **3.25**  ·  Amine El Ouazzani - 4 **3.75**  ·  Amine Sbai - 4 **4.50**  ·  Harouna Djibirin - 4 **3.75**  ·  Bane Diatta - 4 **10.00**  ·  Anthony Bermont - 4 **6.00**  ·  Branco van den Boomen - 4 **8.00**  ·  Louis Mouton - 4 **7.00**  ·  Yassin Belkhdim - 4 **15.00**  ·  Lilian Raolisoa - 4 **21.00**  ·  Mamadou Simbakoli - 5 **9.00**  ·  Jim Allevinah - 5 **6.50**  ·  Prosper Peter - 5 **6.00**  ·  Amine El Ouazzani - 5 **7.00**  ·  Amine Sbai - 5 **10.00**  ·  Harouna Djibirin - 5 **7.00**  ·  Mamadou Simbakoli - 6 **17.00**  ·  Jim Allevinah - 6 **13.00**  ·  Prosper Peter - 6 **11.00**  ·  Amine El Ouazzani - 6 **15.00**  ·  Amine Sbai - 6 **19.00**  ·  Mamadou Simbakoli - 7 **19.00**  ·  Branco van den Boomen - 5 **17.00**  ·  Louis Mouton - 5 **15.00**  ·  Harouna Djibirin - 6 **15.00**  ·  Anthony Bermont - 5 **13.00**  ·  Jules Bouffandeau - 4 **21.00**  ·  Bane Diatta - 5 **21.00**  ·  Prosper Peter - 7 **21.00**  ·  Jules Bouffandeau - 1 **2.50**  ·  Jules Bouffandeau - 2 **9.00**  ·  Jules Bouffandeau - 3 **21.00**  ·  Amine El Ouazzani - 7 **21.00**  ·  Jim Allevinah - 7 **21.00**  ·  Anthony Bermont - 6 **21.00**
@@ -119,6 +125,7 @@ _Actualizadas: 10/12 04:09_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
+**Angers:** B. Diatta (baja, Ankle Injury); M. Gernigon (duda, Muscle Injury)
 **Strasbourg:** G. Antwi (baja, Muscle Injury); F. Balde (baja, Leg Injury); I. Doukoure (baja, Ankle Injury); D. Essugo (baja, Knee Injury); Oso (baja, Injury); J. Panichelli (baja, Knee Injury - ACL)
 
 ## Enfrentamientos directos recientes

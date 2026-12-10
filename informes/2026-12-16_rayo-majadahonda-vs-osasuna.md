@@ -1,7 +1,7 @@
 # Rayo Majadahonda – Osasuna
 **Copa del Rey** · Round of 32 · 16/12/2026 21:00 (hora España) · Estadio Cerro del Espino
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

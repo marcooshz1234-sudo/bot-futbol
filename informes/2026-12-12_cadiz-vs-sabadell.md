@@ -1,12 +1,12 @@
 # Cadiz – Sabadell
 **Segunda División** · Regular Season - 18 · 12/12/2026 16:15 (hora España) · Nuevo Mirandilla
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 04:09_
+_Actualizadas: 10/12 10:58_
 
-- **1X2:** 1 **2.75**  ·  X **2.90**  ·  2 **2.60**
+- **1X2:** 1 **2.88**  ·  X **2.90**  ·  2 **2.70**
 - **Doble oportunidad:** 1X **1.50**  ·  12 **1.40**  ·  X2 **1.40**
 - **Ambos marcan:** Sí **2.00**  ·  No **1.73**
 - **Goles más/menos:**

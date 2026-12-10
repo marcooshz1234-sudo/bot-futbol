@@ -1,19 +1,19 @@
 # Brann – SC Braga
 **Conference League** · League Stage - 5 · 10/12/2026 18:45 (hora España) · Brann Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 04:11._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 04:07_
+_Actualizadas: 10/12 10:56_
 
-- **1X2:** 1 **4.20**  ·  X **3.75**  ·  2 **1.80**
+- **1X2:** 1 **4.20**  ·  X **3.90**  ·  2 **1.75**
 - **Doble oportunidad:** 1X **1.95**  ·  12 **1.25**  ·  X2 **1.22**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
-    - 1,5: más **1.20** · menos **4.33**
-    - 2,5: más **1.67** · menos **2.15**
-    - 3,5: más **2.62** · menos **1.44**
-    - 4,5: más **5.00** · menos **1.17**
+    - 1,5: más **1.18** · menos **4.50**
+    - 2,5: más **1.65** · menos **2.20**
+    - 3,5: más **2.50** · menos **1.50**
+    - 4,5: más **4.50** · menos **1.18**
     - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.30** · menos **3.40**
@@ -29,7 +29,7 @@ _Actualizadas: 10/12 04:07_
     - 2,5: más **3.40** · menos **1.30**
     - 3,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.85** · menos **1.95**
 - **Córners 1X2:** 1 **2.62**  ·  X **8.00**  ·  2 **1.62**
 - **1X2 descanso:** 1 **4.50**  ·  X **2.38**  ·  2 **2.30**
 - **Goals Over/Under - Second Half:**
