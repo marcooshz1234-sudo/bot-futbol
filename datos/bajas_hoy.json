@@ -25337,9 +25337,196 @@
     "motivo": "Calf Injury"
    }
   ],
-  "1565334": []
+  "1565334": [],
+  "1552847": [
+   {
+    "equipo": 108,
+    "jugador": "K. Danois",
+    "tipo": "Missing Fixture",
+    "motivo": "Hip Injury"
+   },
+   {
+    "equipo": 108,
+    "jugador": "A. Diousse",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 108,
+    "jugador": "R. Faivre",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 108,
+    "jugador": "S. Fofana",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 108,
+    "jugador": "D. Namaso",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 108,
+    "jugador": "B. Okoh",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 108,
+    "jugador": "L. Sy",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 108,
+    "jugador": "A. Tuanzebe",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 96,
+    "jugador": "G. Bakhouche Piernas",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 96,
+    "jugador": "R. Nicolaisen",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 96,
+    "jugador": "D. Odogu",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   }
+  ],
+  "1550236": [
+   {
+    "equipo": 494,
+    "jugador": "N. Bertola",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 494,
+    "jugador": "K. Davis",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 494,
+    "jugador": "I. Gueye",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 494,
+    "jugador": "J. Piotrowski",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 494,
+    "jugador": "A. Zanoli",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 512,
+    "jugador": "D. Birligea",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 512,
+    "jugador": "G. Kvernadze",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   }
+  ],
+  "1570058": [],
+  "1575253": [
+   {
+    "equipo": 175,
+    "jugador": "M. Muheim",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 175,
+    "jugador": "B. Nadir",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 175,
+    "jugador": "W. Omari",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 175,
+    "jugador": "I. Pherai",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 175,
+    "jugador": "Y. Poulsen",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 175,
+    "jugador": "N. Remberg",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 174,
+    "jugador": "J. Dina Ebimbe",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 174,
+    "jugador": "B. Lasme",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 174,
+    "jugador": "R. Schallenberg",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 174,
+    "jugador": "S. Tanaka",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 174,
+    "jugador": "L. Vozar",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 174,
+    "jugador": "M. Wober",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   }
+  ]
  },
- "ultima": "2026-12-10T14:19:53.058583+01:00",
+ "ultima": "2026-12-10T14:55:17.557953+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

@@ -28114,7 +28114,7 @@
       "1636281|Double Chance|Draw/Away"
     ],
     "cuotas": [
-      1.8,
+      1.57,
       1.4,
       1.4
     ],
@@ -28135,7 +28135,8 @@
     "cuota_bet365": 4.03,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-10T14:55"
   },
   {
     "id": "2026-12-10-pick-seguro-6",
