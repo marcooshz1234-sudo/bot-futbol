@@ -91,22 +91,11 @@
    "visitante": "SC Braga",
    "inicio": "2026-12-10T18:45",
    "texto": "SC Braga marca 2 o más",
-   "cuota": 1.73,
-   "justa": 1.73,
-   "ev": -0.001,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Brann",
-   "visitante": "SC Braga",
-   "inicio": "2026-12-10T18:45",
-   "texto": "Ambos marcan en Brann–SC Braga",
    "cuota": 1.67,
-   "justa": 1.68,
-   "ev": -0.005,
+   "justa": 1.65,
+   "ev": 0.014,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Rennes",
@@ -117,7 +106,7 @@
    "justa": 1.68,
    "ev": -0.005,
    "fuente": "las otras casas",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Bayer Leverkusen",
@@ -128,7 +117,29 @@
    "justa": 2.11,
    "ev": -0.005,
    "fuente": "las otras casas",
-   "edad_h": 2.2
+   "edad_h": 2.6
+  },
+  {
+   "local": "Brann",
+   "visitante": "SC Braga",
+   "inicio": "2026-12-10T18:45",
+   "texto": "Más de 1,5 goles en la 2ª parte del Brann–SC Braga",
+   "cuota": 1.83,
+   "justa": 1.85,
+   "ev": -0.012,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Riga",
+   "visitante": "Atalanta",
+   "inicio": "2026-12-10T18:45",
+   "texto": "Ambos marcan en Riga–Atalanta",
+   "cuota": 1.8,
+   "justa": 1.82,
+   "ev": -0.013,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
   },
   {
    "local": "FC Thun",
@@ -139,11 +150,22 @@
    "justa": 1.65,
    "ev": -0.016,
    "fuente": "las otras casas",
-   "edad_h": 2.2
+   "edad_h": 2.6
+  },
+  {
+   "local": "Brann",
+   "visitante": "SC Braga",
+   "inicio": "2026-12-10T18:45",
+   "texto": "Brann marca",
+   "cuota": 1.4,
+   "justa": 1.43,
+   "ev": -0.018,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-10T13:11",
+  "hora": "2026-12-10T13:33",
   "revisadas": 0,
   "mejor": null
  },
