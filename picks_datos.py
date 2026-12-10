@@ -53,9 +53,12 @@ def _hist():
     return T._hist()
 
 
-def filas(hist, eq):
+def filas(hist, eq, europa=False):
+    """Los últimos N partidos del equipo (con europa=True, solo los de Champions/Europa League/Conference)."""
     out = []
-    for p in [p for p in hist.get(eq, []) if p.get("goles") and p["goles"][0] is not None][:N]:
+    ps = [p for p in hist.get(eq, []) if p.get("goles") and p["goles"][0] is not None
+          and (not europa or p.get("liga") in EUROPA)]
+    for p in ps[:N]:
         casa = p["local"]["id"] == eq
         riv = p["visitante"]["id"] if casa else p["local"]["id"]
         gf, gc = p["goles"] if casa else p["goles"][::-1]
@@ -178,6 +181,7 @@ def de_partido(ex, hist, lo=1.35, hi=1.80):
             "por_datos": True}
     out = []
     jl = jv = None
+    ule = uve = None
     min_eq, min_jug = minimos(base["liga_id"])
     # 08/12: los datos de un equipo vienen de SU liga: el Midtjylland «marca menos de 2,5» (8/10) contra el Lincoln Red
     # Imps de Gibraltar no vale. Si un equipo es muy favorito (gana a @1,60 o menos), nada de «menos goles» de su lado
@@ -217,6 +221,8 @@ def de_partido(ex, hist, lo=1.35, hi=1.80):
                 que += "s" if k > 1 and not que.endswith("a puerta") else ""
                 txt = f"{mm.group(1)}: {k}+ {que}"
                 fz = round(encoge(a, len(vals), "jugador"), 3)
+                if base["liga_id"] in EUROPA:
+                    fz = ajuste_europa(fz, lado, m, o, mw, jugador=True)
                 out.append(dict(base, mercado=m, opcion=o, cuota=c, texto=txt, tipo="jugador", familia="jugador",
                                 detalle=f"{mm.group(1)} {a}/{len(vals)}", frecuencia=round(a / len(vals), 2),
                                 minimo=round(a / len(vals), 2), fuerza=fz, prob_aprendida=fz))
@@ -238,12 +244,54 @@ def de_partido(ex, hist, lo=1.35, hi=1.80):
                 continue
             # primero el equipo del pick (o el local si es de partido), luego el rival
             (e1, c1), (e2, c2) = ((Vn, b), (Ln, a)) if lado == "visitante" else ((Ln, a), (Vn, b))
+            fz = min(encoge(*a, "equipo"), encoge(*b, "equipo"))
+            if base["liga_id"] in EUROPA:
+                if ule is None:
+                    ule, uve = filas(hist, L["id"], europa=True), filas(hist, V["id"], europa=True)
+                for rows, f in ((ule, fl), (uve, fv)):
+                    ae = cuenta(rows, f)
+                    if ae[1] >= MIN_EUROPA:
+                        fz = min(fz, encoge(*ae, "equipo"))
+                fz = ajuste_europa(fz, lado, m, o, mw)
             out.append(dict(base, mercado=m, opcion=o, cuota=c, texto=txt, tipo="equipo",
                             detalle=f"{e1} {c1[0]}/{c1[1]} · {e2} {c2[0]}/{c2[1]}",
                             frecuencia=round((pa_ + pb) / 2, 2), minimo=round(min(pa_, pb), 2),
-                            fuerza=round(min(encoge(*a, "equipo"), encoge(*b, "equipo")), 3),
-                            prob_aprendida=round(min(encoge(*a, "equipo"), encoge(*b, "equipo")), 3)))
+                            fuerza=round(fz, 3), prob_aprendida=round(fz, 3)))
     return out
+
+
+# 10/12 (Marcos: «los números no son los mismos en la liga española que en la turca… si juega contra un equipo grande
+# y le domina, a esos córners no va a llegar ni de coña»). En partidos europeos:
+#  1) cuenta también cómo le va al equipo EN EUROPA (si hay 3+ partidos europeos, la fuerza no pasa de la europea);
+#  2) quién domina lo dice la cuota del ganador: al que la casa ve muy por debajo se le bajan sus picks de ataque
+#     (marca, córners, tiros, ganar/no perder); al favoritazo (@1,35 o menos), sus picks de jugador por rotaciones.
+MIN_EUROPA = 3
+BAJA_DEBIL = 0.10          # el débil (gana a @3,00 o más con el rival a @2,20 o menos)
+BAJA_MUY_DEBIL = 0.15      # el muy débil (gana a @5,00 o más)
+BAJA_ROTACION = 0.05
+
+
+def ataque(m, o):
+    """¿Es un pick de que el equipo ataque/puntúe (sube con dominar, baja si le dominan)?"""
+    if str(o).startswith("Under"):
+        return False
+    return any(k in m for k in ("Total - ", "Corners Over/Under", "Match Winner", "Double Chance",
+                                "To Win Either Half", "Shots", "On Target"))
+
+
+def ajuste_europa(fuerza, lado, m, o, mw, jugador=False):
+    """Resta a la fuerza según quién domina el partido (cuotas 1X2 de bet365)."""
+    if not lado or not mw:
+        return fuerza
+    yo = mw.get("Home" if lado == "local" else "Away", 0)
+    el = mw.get("Away" if lado == "local" else "Home", 0)
+    if not yo or not el:
+        return fuerza
+    if ataque(m, o) and yo >= 3.0 and el <= 2.2:
+        fuerza -= BAJA_MUY_DEBIL if yo >= 5.0 else BAJA_DEBIL
+    if jugador and yo <= 1.35:
+        fuerza -= BAJA_ROTACION
+    return round(fuerza, 3)
 
 
 def encoge(a, n, tipo):
