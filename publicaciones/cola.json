@@ -7636,5 +7636,47 @@
     "cuota_calculada": true,
     "cuotas_revisadas": "2026-12-10T18:55",
     "alineacion_ok": true
+  },
+  {
+    "id": "2026-12-10-casi-auto-2026-12-10-loca-th-noche-2130-ganaambos",
+    "fecha": "2026-12-10T20:57",
+    "texto": "😱 SE NOS ESCAPÓ POR UNA 😱\n\n💎 Combi x36,00 · 2 de 3 ✅\n❌ Solo falló: Gana el Marseille y ambos marcan\n\n🔥 La próxima entra. ¿Os subís? 👇",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "casi",
+    "casi_de": "2026-12-10-loca-th-noche-2130-ganaambos",
+    "requiere_ok": true,
+    "solo_en": [
+      "threads"
+    ]
+  },
+  {
+    "id": "2026-12-10-casi-auto-2026-12-10-loca-th-0040-ganaambos",
+    "fecha": "2026-12-10T20:57",
+    "texto": "😱 SE NOS ESCAPÓ POR UNA 😱\n\n💎 Combi x36,00 · 2 de 3 ✅\n❌ Solo falló: Gana el Marseille y ambos marcan\n\n🔥 La próxima entra. ¿Os subís? 👇",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "casi",
+    "casi_de": "2026-12-10-loca-th-0040-ganaambos",
+    "requiere_ok": true,
+    "solo_en": [
+      "threads"
+    ]
+  },
+  {
+    "id": "2026-12-10-casi-auto-2026-12-10-loca-th-1120-ganaambos",
+    "fecha": "2026-12-10T20:57",
+    "texto": "😱 SE NOS ESCAPÓ POR UNA 😱\n\n💎 Combi x40,53 · 2 de 3 ✅\n❌ Solo falló: Gana el Marseille y ambos marcan\n\n🔥 La próxima entra. ¿Os subís? 👇",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "casi",
+    "casi_de": "2026-12-10-loca-th-1120-ganaambos",
+    "requiere_ok": true,
+    "solo_en": [
+      "threads"
+    ]
   }
 ]
