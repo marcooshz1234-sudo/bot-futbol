@@ -4829,12 +4829,12 @@
     "dia": "2026-12-09",
     "total": 40,
     "cuentas": {
-      "verde": 8,
+      "verde": 7,
       "rojo": 25,
-      "pendiente": 7,
-      "sin_datos": 0,
+      "pendiente": 6,
+      "sin_datos": 2,
       "no_jugo": 0,
-      "sin_resolver": 7
+      "sin_resolver": 8
     },
     "combis": [
       {
@@ -5062,13 +5062,13 @@
       {
         "id": "2026-12-10-loca-th-noche-2130-ganaambos",
         "titulo": "💥🏆 GANA Y AMBOS MARCAN 💥🏆",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 36.0
       },
       {
         "id": "2026-12-10-loca-th-noche-2200-lista-ambos",
         "titulo": "⚽ AMBOS MARCAN MAÑANA ⚽",
-        "estado": "verde",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -5083,36 +5083,36 @@
       "rojo": 26,
       "total": 66
     },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 8 DE 33 EN VERDE 📊\n\n❌ 🎰 LA CENTENARIA x55,70 🎰 · 55,70\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n✅ 🤺 EL DUELO DE TIROS 🤺 · 2,18\n❌ 🎰 COMBI x31,73 🎰 · 31,73\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 9,50\n❌ 🎰 LA LOCURA DE x223 🎰\n❌ 🎯 COMBI DE TIROS · ARSENAL vs REAL MADRID 🎯 · 3,24\n❌ 🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽\n❌ 🎰 COMBI POR 51,58 🎰 · 51,58\n❌ 🥊 EL DUELO DE TIROS 🥊 · 2,11\n❌ 🤑💸 LA CENTENARIA x35,09 🤑💸 · 35,09\n⏳ 🧨 COMBI POR 51,58 🧨 · 51,58 · pendiente\n✅ Ambos marcan · 1,53\n❌ 🧨 COMBI x31,11 🧨 · 31,11\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,97\n✅ Real Betis o empate · 1,50\n❌ Más de 2,5 goles · 1,44\n❌ 🤑💸 COMBI x329 🤑💸\n❌ Vamos con la combi del miércoles familia 🔥\n❌ 🤑 COMBI x366 🤑\n✅ ⚔️ EL DUELO DE TIROS ⚔️ · 2,18\n✅ Pick de córners para la Champions 🚩 · 1,53\n❌ 🤑💸 LA DE x30,29 🤑💸 · 30,29\n❌ 🤑 COMBI POR 45,91 🤑 · 45,91\n❌ 💶 RETO: DE 1€ A 698€ 💶\n✅ 🎯 COMBI DE JUGADORES PARA LA CHAMPIONS 🎯 · 6,61\n⏳ 🤑 LA LOCURA DE x265 🤑 · pendiente\n❌ Más de 9,5 tiros a puerta · 1,80\n❌ 🎟️ ESTA LA LLEVO YO 🔥 · 1,80\n❌ 🏆 LOS QUE GANAN ESTA NOCHE 🏆 · 8,90\n⏳ Combi de 4 picks · pendiente\n❌ 💶 RETO: DE 1€ A 267€ 💶\n✅ Más de 2,5 goles en Lask Linz–Fenerbahçe · 1,44\n⏳ Combi de 5 picks · pendiente\n❌ Hoy hay partidazo: Arsenal 🆚 Real Madrid ⭐⭐\n❌ Hoy hay partidazo: Borussia Dortmund 🆚 Inter ⭐⭐\n⏳ 💰🚀 COMBI POR 30,12 💰🚀 · 30,12 · pendiente\n⏳ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 36,00 · pendiente\n✅ ⚽ AMBOS MARCAN MAÑANA ⚽\n⏳ 💥 COMBI RENNES – DINAMO ZAGREB 💥 · 7,42 · pendiente\n\n✅ 8 acertadas · ❌ 25 falladas · ⏳ 7 sin resolver"
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 7 DE 32 EN VERDE 📊\n\n❌ 🎰 LA CENTENARIA x55,70 🎰 · 55,70\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n✅ 🤺 EL DUELO DE TIROS 🤺 · 2,18\n❌ 🎰 COMBI x31,73 🎰 · 31,73\n❌ 🫣 LA DE LOS TAPADOS 🫣 · 9,50\n❌ 🎰 LA LOCURA DE x223 🎰\n❌ 🎯 COMBI DE TIROS · ARSENAL vs REAL MADRID 🎯 · 3,24\n❌ 🏆 MIÉRCOLES | CHAMPIONS LEAGUE - GANADORES ⚽\n❌ 🎰 COMBI POR 51,58 🎰 · 51,58\n❌ 🥊 EL DUELO DE TIROS 🥊 · 2,11\n❌ 🤑💸 LA CENTENARIA x35,09 🤑💸 · 35,09\n⏳ 🧨 COMBI POR 51,58 🧨 · 51,58 · pendiente\n✅ Ambos marcan · 1,53\n❌ 🧨 COMBI x31,11 🧨 · 31,11\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,97\n✅ Real Betis o empate · 1,50\n❌ Más de 2,5 goles · 1,44\n❌ 🤑💸 COMBI x329 🤑💸\n❌ Vamos con la combi del miércoles familia 🔥\n❌ 🤑 COMBI x366 🤑\n✅ ⚔️ EL DUELO DE TIROS ⚔️ · 2,18\n✅ Pick de córners para la Champions 🚩 · 1,53\n❌ 🤑💸 LA DE x30,29 🤑💸 · 30,29\n❌ 🤑 COMBI POR 45,91 🤑 · 45,91\n❌ 💶 RETO: DE 1€ A 698€ 💶\n✅ 🎯 COMBI DE JUGADORES PARA LA CHAMPIONS 🎯 · 6,61\n⏳ 🤑 LA LOCURA DE x265 🤑 · pendiente\n❌ Más de 9,5 tiros a puerta · 1,80\n❌ 🎟️ ESTA LA LLEVO YO 🔥 · 1,80\n❌ 🏆 LOS QUE GANAN ESTA NOCHE 🏆 · 8,90\n⏳ Combi de 4 picks · pendiente\n❌ 💶 RETO: DE 1€ A 267€ 💶\n✅ Más de 2,5 goles en Lask Linz–Fenerbahçe · 1,44\n⏳ Combi de 5 picks · pendiente\n❌ Hoy hay partidazo: Arsenal 🆚 Real Madrid ⭐⭐\n❌ Hoy hay partidazo: Borussia Dortmund 🆚 Inter ⭐⭐\n⏳ 💰🚀 COMBI POR 30,12 💰🚀 · 30,12 · pendiente\n❔ 💥🏆 GANA Y AMBOS MARCAN 💥🏆 · 36,00 · faltan datos\n❔ ⚽ AMBOS MARCAN MAÑANA ⚽ · faltan datos\n⏳ 💥 COMBI RENNES – DINAMO ZAGREB 💥 · 7,42 · pendiente\n\n✅ 7 acertadas · ❌ 25 falladas · ⏳ 8 sin resolver"
   },
   "2026-12-10": {
     "dia": "2026-12-10",
     "total": 33,
     "cuentas": {
-      "verde": 3,
+      "verde": 0,
       "rojo": 1,
-      "pendiente": 29,
-      "sin_datos": 0,
+      "pendiente": 10,
+      "sin_datos": 22,
       "no_jugo": 0,
-      "sin_resolver": 29
+      "sin_resolver": 32
     },
     "combis": [
       {
         "id": "2026-12-10-loca-th-0020-x100",
         "titulo": "🧨 LA CENTENARIA x22,79 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 22.79
       },
       {
         "id": "2026-12-10-loca-th-0040-ganaambos",
         "titulo": "⚽🏆 GANA Y AMBOS MARCAN ⚽🏆",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 36.0
       },
       {
         "id": "2026-12-10-loca-th-0100-lista-ambos",
         "titulo": "⚽ AMBOS MARCAN HOY ⚽",
-        "estado": "verde",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -5124,7 +5124,7 @@
       {
         "id": "2026-12-10-loca-th-0300-x50",
         "titulo": "🧨 COMBI x37,91 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 37.91
       },
       {
@@ -5136,13 +5136,13 @@
       {
         "id": "2026-12-10-loca-th-0600-x500",
         "titulo": "🧨 COMBI x176 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-10-loca-th-0700-lista-corners",
         "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -5154,31 +5154,31 @@
       {
         "id": "2026-12-10-ganadores-europa",
         "titulo": "🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-10-loca-th-0920-x100",
         "titulo": "🧨 COMBI POR 39,21 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 39.21
       },
       {
         "id": "2026-12-10-loca-th-1000-x100",
         "titulo": "💰🚀 COMBI POR 24,46 💰🚀",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 24.46
       },
       {
         "id": "2026-12-10-loca-th-1120-ganaambos",
         "titulo": "👑⚽ GANA Y AMBOS MARCAN 👑⚽",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 40.53
       },
       {
         "id": "2026-12-10-loca-th-1140-x50",
         "titulo": "🤑 LA DE x39,58 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 39.58
       },
       {
@@ -5190,37 +5190,37 @@
       {
         "id": "2026-12-10-loca-th-1220-tapados",
         "titulo": "🕵️ LA DE LOS TAPADOS 🕵️",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 21.99
       },
       {
         "id": "2026-12-10-pick-claude-lugano",
         "titulo": "El Lugano marca",
-        "estado": "verde",
+        "estado": "sin_datos",
         "cuota": 1.4
       },
       {
         "id": "2026-12-10-combi-tres",
         "titulo": "Vamos con la combi del jueves familia 🔥",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-10-loca-th-1400-x100",
         "titulo": "🧨 LA CENTENARIA x90,76 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 90.76
       },
       {
         "id": "2026-12-10-loca-th-1420-escudos",
         "titulo": "💥 COMBI AZ ALKMAAR – STURM GRAZ 💥",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 3.67
       },
       {
         "id": "2026-12-10-loca-th-1440-escudos",
         "titulo": "⚡ COMBI AZ ALKMAAR – STURM GRAZ ⚡",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 3.65
       },
       {
@@ -5232,7 +5232,7 @@
       {
         "id": "2026-12-10-loca-th-1540-x50",
         "titulo": "🎰 LA DE x51,44 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 51.44
       },
       {
@@ -5244,19 +5244,19 @@
       {
         "id": "2026-12-10-pick-claude-panathinaikos",
         "titulo": "Uno más para la noche europea 👀",
-        "estado": "verde",
+        "estado": "sin_datos",
         "cuota": 1.44
       },
       {
         "id": "2026-12-10-loca-th-1720-x500",
         "titulo": "🤑 LA LOCURA DE x192 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-10-lista-europa-3",
         "titulo": "🏆⚽ COPAS EUROPEAS · 10 PICKS PARA HOY 🍀 (3/3)",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -5268,7 +5268,7 @@
       {
         "id": "2026-12-10-combi-partido-1636313",
         "titulo": "Combi de 3 picks",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -5297,10 +5297,10 @@
       }
     ],
     "picks": {
-      "verde": 17,
+      "verde": 10,
       "rojo": 1,
       "total": 112
     },
-    "texto": "📊 BALANCE DEL JUEVES: 3 DE 4 EN VERDE 📊\n\n⏳ 🧨 LA CENTENARIA x22,79 🧨 · 22,79 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 36,00 · pendiente\n✅ ⚽ AMBOS MARCAN HOY ⚽\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 4,09 · pendiente\n⏳ 🧨 COMBI x37,91 🧨 · 37,91 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 15,43 · pendiente\n⏳ 🧨 COMBI x176 🧨 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 52,97 · pendiente\n⏳ 🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🧨 COMBI POR 39,21 🧨 · 39,21 · pendiente\n⏳ 💰🚀 COMBI POR 24,46 💰🚀 · 24,46 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 40,53 · pendiente\n⏳ 🤑 LA DE x39,58 🤑 · 39,58 · pendiente\n⏳ Ferencváros o empate · 1,40 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 21,99 · pendiente\n✅ El Lugano marca · 1,40\n⏳ Vamos con la combi del jueves familia 🔥 · pendiente\n⏳ 🧨 LA CENTENARIA x90,76 🧨 · 90,76 · pendiente\n⏳ 💥 COMBI AZ ALKMAAR – STURM GRAZ 💥 · 3,67 · pendiente\n⏳ ⚡ COMBI AZ ALKMAAR – STURM GRAZ ⚡ · 3,65 · pendiente\n❌ 🏆⚽ COPAS EUROPEAS · 12 PICKS PARA HOY 🍀 (2/3)\n⏳ 🎰 LA DE x51,44 🎰 · 51,44 · pendiente\n⏳ 🔥 COMBI RED BULL SALZBURG – SPARTA PRAHA 🔥 · 2,52 · pendiente\n✅ Uno más para la noche europea 👀 · 1,44\n⏳ 🤑 LA LOCURA DE x192 🤑 · pendiente\n⏳ 🏆⚽ COPAS EUROPEAS · 10 PICKS PARA HOY 🍀 (3/3) · pendiente\n⏳ 🚨 COMBI RED BULL SALZBURG – SPARTA PRAHA 🚨 · 2,52 · pendiente\n⏳ Combi de 3 picks · pendiente\n⏳ 🤑💸 LA CENTENARIA x106 🤑💸 · pendiente\n⏳ 🤑 LA DE x50,18 🤑 · 50,18 · pendiente\n⏳ 🧨 LA LOCURA DE x315 🧨 · pendiente\n⏳ Último de la noche europea 👀 · 1,53 · pendiente\n\n✅ 3 acertadas · ❌ 1 falladas · ⏳ 29 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 0 DE 1 EN VERDE 📊\n\n❔ 🧨 LA CENTENARIA x22,79 🧨 · 22,79 · faltan datos\n❔ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 36,00 · faltan datos\n❔ ⚽ AMBOS MARCAN HOY ⚽ · faltan datos\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 4,09 · pendiente\n❔ 🧨 COMBI x37,91 🧨 · 37,91 · faltan datos\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 15,43 · pendiente\n❔ 🧨 COMBI x176 🧨 · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n⏳ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 52,97 · pendiente\n❔ 🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽ · faltan datos\n❔ 🧨 COMBI POR 39,21 🧨 · 39,21 · faltan datos\n❔ 💰🚀 COMBI POR 24,46 💰🚀 · 24,46 · faltan datos\n❔ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 40,53 · faltan datos\n❔ 🤑 LA DE x39,58 🤑 · 39,58 · faltan datos\n⏳ Ferencváros o empate · 1,40 · pendiente\n❔ 🕵️ LA DE LOS TAPADOS 🕵️ · 21,99 · faltan datos\n❔ El Lugano marca · 1,40 · faltan datos\n❔ Vamos con la combi del jueves familia 🔥 · faltan datos\n❔ 🧨 LA CENTENARIA x90,76 🧨 · 90,76 · faltan datos\n❔ 💥 COMBI AZ ALKMAAR – STURM GRAZ 💥 · 3,67 · faltan datos\n❔ ⚡ COMBI AZ ALKMAAR – STURM GRAZ ⚡ · 3,65 · faltan datos\n❌ 🏆⚽ COPAS EUROPEAS · 12 PICKS PARA HOY 🍀 (2/3)\n❔ 🎰 LA DE x51,44 🎰 · 51,44 · faltan datos\n⏳ 🔥 COMBI RED BULL SALZBURG – SPARTA PRAHA 🔥 · 2,52 · pendiente\n❔ Uno más para la noche europea 👀 · 1,44 · faltan datos\n❔ 🤑 LA LOCURA DE x192 🤑 · faltan datos\n❔ 🏆⚽ COPAS EUROPEAS · 10 PICKS PARA HOY 🍀 (3/3) · faltan datos\n⏳ 🚨 COMBI RED BULL SALZBURG – SPARTA PRAHA 🚨 · 2,52 · pendiente\n❔ Combi de 3 picks · faltan datos\n⏳ 🤑💸 LA CENTENARIA x106 🤑💸 · pendiente\n⏳ 🤑 LA DE x50,18 🤑 · 50,18 · pendiente\n⏳ 🧨 LA LOCURA DE x315 🧨 · pendiente\n⏳ Último de la noche europea 👀 · 1,53 · pendiente\n\n✅ 0 acertadas · ❌ 1 falladas · ⏳ 32 sin resolver"
   }
 }
