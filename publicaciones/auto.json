@@ -28437,13 +28437,13 @@
       "1636331|Match Winner|Home"
     ],
     "cuotas": [
-      1.57,
-      1.8,
+      1.33,
+      1.91,
       1.73,
       1.83,
       1.73,
       1.91,
-      1.8,
+      1.83,
       2.0
     ],
     "solo_en": [
@@ -28455,7 +28455,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-10T17:30"
   },
   {
     "id": "2026-12-10-loca-th-1920-x50",
