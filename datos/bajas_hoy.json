@@ -25461,12 +25461,6 @@
    },
    {
     "equipo": 108,
-    "jugador": "D. Namaso",
-    "tipo": "Missing Fixture",
-    "motivo": "Ankle Injury"
-   },
-   {
-    "equipo": 108,
     "jugador": "B. Okoh",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
@@ -25482,6 +25476,18 @@
     "jugador": "A. Tuanzebe",
     "tipo": "Missing Fixture",
     "motivo": "Red Card"
+   },
+   {
+    "equipo": 108,
+    "jugador": "D. Namaso",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 108,
+    "jugador": "A. Piedfort",
+    "tipo": "Questionable",
+    "motivo": "Shin Injury"
    },
    {
     "equipo": 96,
@@ -25729,7 +25735,7 @@
   ],
   "1575563": []
  },
- "ultima": "2026-12-10T16:38:09.340692+01:00",
+ "ultima": "2026-12-10T17:12:50.326496+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
