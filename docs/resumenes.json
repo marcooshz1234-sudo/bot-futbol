@@ -5087,14 +5087,14 @@
   },
   "2026-12-10": {
     "dia": "2026-12-10",
-    "total": 4,
+    "total": 5,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 4,
+      "pendiente": 5,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 4
+      "sin_resolver": 5
     },
     "combis": [
       {
@@ -5120,13 +5120,19 @@
         "titulo": "🥊 EL DUELO DE TIROS 🥊",
         "estado": "pendiente",
         "cuota": 4.09
+      },
+      {
+        "id": "2026-12-10-loca-th-0300-x50",
+        "titulo": "🧨 COMBI x37,91 🧨",
+        "estado": "pendiente",
+        "cuota": 37.91
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 15
+      "total": 22
     },
-    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🧨 LA CENTENARIA x22,79 🧨 · 22,79 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 36,00 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 4,09 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🧨 LA CENTENARIA x22,79 🧨 · 22,79 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 36,00 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 4,09 · pendiente\n⏳ 🧨 COMBI x37,91 🧨 · 37,91 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
   }
 }
