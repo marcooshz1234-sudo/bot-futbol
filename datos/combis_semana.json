@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-10",
- "generado": "2026-12-10T18:55+01:00",
+ "generado": "2026-12-10T19:27+01:00",
  "rango": [
   "2026-12-10",
   "2026-12-13"
@@ -63,18 +63,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
     },
     {
-     "sel": "1636230|Home Corners Over/Under|Over 6.5",
-     "texto": "Benfica: más de 6,5 córners",
-     "cuota": 1.73,
-     "p": 0.754,
-     "dato": "Benfica saca 9,2 córners y el rival concede 8,0",
-     "nota": 0.8608134185727548,
-     "partido": "Benfica–OFI",
-     "hora": "2026-12-10T21:00",
-     "logo_l": "https://media.api-sports.io/football/teams/211.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1124.png"
-    },
-    {
      "sel": "1636281|Away Player Shots|Kristoffer Zachariassen - 2",
      "texto": "Kristoffer Zachariassen: 2+ remates",
      "cuota": 1.4,
@@ -99,10 +87,22 @@
      "hora": "2026-12-10T21:00",
      "logo_l": "https://media.api-sports.io/football/teams/168.png",
      "logo_v": "https://media.api-sports.io/football/teams/549.png"
+    },
+    {
+     "sel": "1636322|Home Team Total Cards|Over 1.5",
+     "texto": "Real Sociedad ve más de 1,5 tarjetas",
+     "cuota": 1.73,
+     "p": 0.723,
+     "dato": "Real Sociedad ve 2,0 amarillas por partido",
+     "nota": 0.8020408098228653,
+     "partido": "Real Sociedad–Torreense",
+     "hora": "2026-12-10T21:00",
+     "logo_l": "https://media.api-sports.io/football/teams/548.png",
+     "logo_v": "https://media.api-sports.io/football/teams/4799.png"
     }
    ],
    "cuota": 22.85,
-   "media": 0.9596957991639604,
+   "media": 0.9512997121996903,
    "dia": "2026-12-10"
   },
   {
@@ -2186,19 +2186,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1636451|Double Chance|Home/Draw",
-     "texto": "Mjallby AIF o empate",
-     "cuota": 1.4,
-     "p": 0.882,
-     "dato": "Mjallby AIF: VVDDV en sus últimos 5",
-     "nota": 0.9800296332841891,
-     "partido": "Mjallby AIF–Pafos",
-     "hora": "2026-12-10T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/2240.png",
-     "logo_v": "https://media.api-sports.io/football/teams/3403.png"
-    },
-    {
      "sel": "1636284|Away Player Shots|Ylldren Ibrahimaj - 1",
      "texto": "Ylldren Ibrahimaj: 1+ remate",
      "cuota": 1.67,
@@ -2297,19 +2284,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/3872.png"
     },
     {
-     "sel": "1636230|Home Corners Over/Under|Over 6.5",
-     "texto": "Benfica: más de 6,5 córners",
-     "cuota": 1.73,
-     "p": 0.754,
-     "dato": "Benfica saca 9,2 córners y el rival concede 8,0",
-     "nota": 0.8608134185727548,
-     "partido": "Benfica–OFI",
-     "hora": "2026-12-10T21:00",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/211.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1124.png"
-    },
-    {
      "sel": "1636472|Double Chance|Home/Draw",
      "texto": "FC Thun o empate",
      "cuota": 1.8,
@@ -2321,6 +2295,19 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/1012.png",
      "logo_v": "https://media.api-sports.io/football/teams/631.png"
+    },
+    {
+     "sel": "1636451|Corners 1x2|Home",
+     "texto": "Mjallby AIF saca más córners",
+     "cuota": 1.62,
+     "p": 0.73,
+     "dato": "6,0 córners de Mjallby AIF contra 3,6 del rival",
+     "nota": 0.7981600779824197,
+     "partido": "Mjallby AIF–Pafos",
+     "hora": "2026-12-10T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/2240.png",
+     "logo_v": "https://media.api-sports.io/football/teams/3403.png"
     },
     {
      "sel": "1636322|Home Team Total Cards|Over 1.5",
@@ -2375,10 +2362,24 @@
      "logo_l": "https://media.api-sports.io/football/teams/254.png",
      "logo_v": "https://media.api-sports.io/football/teams/3364.png",
      "solo_todo": true
+    },
+    {
+     "sel": "1636226|Home Team Total Cards|Over 1.5",
+     "texto": "Bayer Leverkusen ve 2 o más tarjetas",
+     "cuota": 1.8,
+     "p": 0.59,
+     "dato": "2,2 tarjetas de media para Bayer Leverkusen en este cruce",
+     "nota": 0.59,
+     "partido": "Bayer Leverkusen–Beşiktaş",
+     "hora": "2026-12-10T21:00",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/168.png",
+     "logo_v": "https://media.api-sports.io/football/teams/549.png",
+     "solo_todo": true
     }
    ],
-   "cuota": 759.3,
-   "prob": 0.026
+   "cuota": 914.17,
+   "prob": 0.017
   },
   {
    "patas": [
@@ -2675,17 +2676,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
     },
     {
-     "sel": "1636230|Home Corners Over/Under|Over 6.5",
-     "texto": "Benfica: más de 6,5 córners",
-     "cuota": 1.73,
-     "p": 0.754,
-     "dato": "Benfica saca 9,2 córners y el rival concede 8,0",
-     "nota": 0.8608134185727548,
-     "partido": "Benfica–OFI",
+     "sel": "1636226|Total - Away|Over 0.5",
+     "texto": "Beşiktaş marca",
+     "cuota": 1.4,
+     "p": 0.788,
+     "dato": "marca 1,6 por partido y el rival encaja 1,4",
+     "nota": 0.8203393638738345,
+     "partido": "Bayer Leverkusen–Beşiktaş",
      "hora": "2026-12-10T21:00",
      "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/211.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1124.png"
+     "logo_l": "https://media.api-sports.io/football/teams/168.png",
+     "logo_v": "https://media.api-sports.io/football/teams/549.png"
     },
     {
      "sel": "1636472|Double Chance|Home/Draw",
@@ -2699,32 +2700,6 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/1012.png",
      "logo_v": "https://media.api-sports.io/football/teams/631.png"
-    },
-    {
-     "sel": "1636281|Home Corners Over/Under|Over 4.5",
-     "texto": "Lech Poznan: más de 4,5 córners",
-     "cuota": 1.73,
-     "p": 0.741,
-     "dato": "Lech Poznan saca 6,2 córners y el rival concede 6,2",
-     "nota": 0.8356342069960049,
-     "partido": "Lech Poznan–Ferencvarosi TC",
-     "hora": "2026-12-10T21:00",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/347.png",
-     "logo_v": "https://media.api-sports.io/football/teams/651.png"
-    },
-    {
-     "sel": "1636451|Corners 1x2|Home",
-     "texto": "Mjallby AIF saca más córners",
-     "cuota": 1.62,
-     "p": 0.73,
-     "dato": "6,0 córners de Mjallby AIF contra 3,6 del rival",
-     "nota": 0.7981600779824197,
-     "partido": "Mjallby AIF–Pafos",
-     "hora": "2026-12-10T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/2240.png",
-     "logo_v": "https://media.api-sports.io/football/teams/3403.png"
     },
     {
      "sel": "1636394|Match Winner|Home",
@@ -2753,6 +2728,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/4799.png"
     },
     {
+     "sel": "1636451|Home Corners Over/Under|Over 4.5",
+     "texto": "Mjallby AIF: más de 4,5 córners",
+     "cuota": 1.73,
+     "p": 0.715,
+     "dato": "Mjallby AIF saca 3,6 córners y el rival concede 8,4",
+     "nota": 0.7873696269094828,
+     "partido": "Mjallby AIF–Pafos",
+     "hora": "2026-12-10T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/2240.png",
+     "logo_v": "https://media.api-sports.io/football/teams/3403.png"
+    },
+    {
      "sel": "1636377|Corners 1x2|Away",
      "texto": "Twente saca más córners",
      "cuota": 1.73,
@@ -2764,6 +2752,20 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/406.png",
      "logo_v": "https://media.api-sports.io/football/teams/415.png"
+    },
+    {
+     "sel": "1636281|Away Team Total Cards|Over 1.5",
+     "texto": "Ferencvarosi TC ve 2 o más tarjetas",
+     "cuota": 1.62,
+     "p": 0.625,
+     "dato": "2,3 tarjetas de media para Ferencvarosi TC en este cruce",
+     "nota": 0.625,
+     "partido": "Lech Poznan–Ferencvarosi TC",
+     "hora": "2026-12-10T21:00",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/347.png",
+     "logo_v": "https://media.api-sports.io/football/teams/651.png",
+     "solo_todo": true
     },
     {
      "sel": "1636470|Both Teams Score|Yes",
@@ -2808,8 +2810,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 830.27,
-   "prob": 0.014
+   "cuota": 671.89,
+   "prob": 0.012
   },
   {
    "clave": "todo-2026-12-10-3",
@@ -2817,6 +2819,19 @@
    "expl": "Una pata de cada partido del jueves 10 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
+    {
+     "sel": "1636451|Double Chance|Home/Draw",
+     "texto": "Mjallby AIF o empate",
+     "cuota": 1.4,
+     "p": 0.882,
+     "dato": "Mjallby AIF: VVDDV en sus últimos 5",
+     "nota": 0.9800296332841891,
+     "partido": "Mjallby AIF–Pafos",
+     "hora": "2026-12-10T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/2240.png",
+     "logo_v": "https://media.api-sports.io/football/teams/3403.png"
+    },
     {
      "sel": "1636284|Away Player Shots|Ylldren Ibrahimaj - 1",
      "texto": "Ylldren Ibrahimaj: 1+ remate",
@@ -2874,6 +2889,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/3872.png"
     },
     {
+     "sel": "1636226|Corners 1x2|Home",
+     "texto": "Bayer Leverkusen saca más córners",
+     "cuota": 1.4,
+     "p": 0.773,
+     "dato": "6,9 córners de Bayer Leverkusen contra 4,0 del rival",
+     "nota": 0.793401826731028,
+     "partido": "Bayer Leverkusen–Beşiktaş",
+     "hora": "2026-12-10T21:00",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/168.png",
+     "logo_v": "https://media.api-sports.io/football/teams/549.png"
+    },
+    {
      "sel": "1636394|Total - Away|Over 0.5",
      "texto": "Monaco marca",
      "cuota": 1.57,
@@ -2885,19 +2913,6 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/51.png",
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
-    },
-    {
-     "sel": "1636230|Home Corners Over/Under|Over 6.5",
-     "texto": "Benfica: más de 6,5 córners",
-     "cuota": 1.73,
-     "p": 0.754,
-     "dato": "Benfica saca 9,2 córners y el rival concede 8,0",
-     "nota": 0.8608134185727548,
-     "partido": "Benfica–OFI",
-     "hora": "2026-12-10T21:00",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/211.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1124.png"
     },
     {
      "sel": "1636472|Double Chance|Home/Draw",
@@ -2913,6 +2928,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/631.png"
     },
     {
+     "sel": "1636281|Home Corners Over/Under|Over 4.5",
+     "texto": "Lech Poznan: más de 4,5 córners",
+     "cuota": 1.73,
+     "p": 0.741,
+     "dato": "Lech Poznan saca 6,2 córners y el rival concede 6,2",
+     "nota": 0.8356342069960049,
+     "partido": "Lech Poznan–Ferencvarosi TC",
+     "hora": "2026-12-10T21:00",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/347.png",
+     "logo_v": "https://media.api-sports.io/football/teams/651.png"
+    },
+    {
      "sel": "1636322|Home Team Total Cards|Over 1.5",
      "texto": "Real Sociedad ve más de 1,5 tarjetas",
      "cuota": 1.73,
@@ -2926,19 +2954,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/4799.png"
     },
     {
-     "sel": "1636451|Home Corners Over/Under|Over 4.5",
-     "texto": "Mjallby AIF: más de 4,5 córners",
-     "cuota": 1.73,
-     "p": 0.715,
-     "dato": "Mjallby AIF saca 3,6 córners y el rival concede 8,4",
-     "nota": 0.7873696269094828,
-     "partido": "Mjallby AIF–Pafos",
-     "hora": "2026-12-10T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/2240.png",
-     "logo_v": "https://media.api-sports.io/football/teams/3403.png"
-    },
-    {
      "sel": "1636377|Both Teams Score|Yes",
      "texto": "Ambos marcan (Aarhus–Twente)",
      "cuota": 1.5,
@@ -2950,20 +2965,6 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/406.png",
      "logo_v": "https://media.api-sports.io/football/teams/415.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1636281|Away Team Total Cards|Over 1.5",
-     "texto": "Ferencvarosi TC ve 2 o más tarjetas",
-     "cuota": 1.62,
-     "p": 0.625,
-     "dato": "2,3 tarjetas de media para Ferencvarosi TC en este cruce",
-     "nota": 0.625,
-     "partido": "Lech Poznan–Ferencvarosi TC",
-     "hora": "2026-12-10T21:00",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/347.png",
-     "logo_v": "https://media.api-sports.io/football/teams/651.png",
      "solo_todo": true
     },
     {
@@ -2995,22 +2996,22 @@
      "solo_todo": true
     },
     {
-     "sel": "1636226|Home Team Total Cards|Over 1.5",
-     "texto": "Bayer Leverkusen ve 2 o más tarjetas",
-     "cuota": 1.8,
-     "p": 0.59,
-     "dato": "2,2 tarjetas de media para Bayer Leverkusen en este cruce",
-     "nota": 0.59,
-     "partido": "Bayer Leverkusen–Beşiktaş",
+     "sel": "1636331|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Red Bull Salzburg–Sparta Praha)",
+     "cuota": 1.5,
+     "p": 0.587,
+     "dato": "los dos marcan con facilidad",
+     "nota": 0.587,
+     "partido": "Red Bull Salzburg–Sparta Praha",
      "hora": "2026-12-10T21:00",
      "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/168.png",
-     "logo_v": "https://media.api-sports.io/football/teams/549.png",
+     "logo_l": "https://media.api-sports.io/football/teams/571.png",
+     "logo_v": "https://media.api-sports.io/football/teams/628.png",
      "solo_todo": true
     }
    ],
-   "cuota": 1037.31,
-   "prob": 0.009
+   "cuota": 604.54,
+   "prob": 0.014
   },
   {
    "clave": "todo-2026-12-12",
