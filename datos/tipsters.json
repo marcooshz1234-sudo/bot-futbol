@@ -9753,5 +9753,79 @@
    2,
    2
   ]
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/47992",
+  "dia": "2026-12-10",
+  "hora": "21:00",
+  "local": "Bournemouth",
+  "visitante": "Viktoria Plzen",
+  "texto": "Bournemouth más de 1 gol (doble con Sunderland +1.5 tiros a puerta)",
+  "mercado": "Home Team Total Goals",
+  "opcion": "Over 1",
+  "cuota": 1.3,
+  "stake": null,
+  "combinada": "perez-1012-doble",
+  "argumento": [
+   "Bournemouth juega en casa ante un rival claramente inferior en la Europa League",
+   "La línea de más de 1 gol local es baja para un equipo de Premier que suele generar mucho en su campo"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/47992",
+  "dia": "2026-12-10",
+  "hora": "21:00",
+  "local": "AC Milan",
+  "visitante": "Sunderland",
+  "texto": "Sunderland más de 1.5 tiros a puerta (doble con Bournemouth +1 gol)",
+  "mercado": "Away Team Shots On Target",
+  "opcion": "Over 1.5",
+  "cuota": 1.2,
+  "stake": null,
+  "combinada": "perez-1012-doble",
+  "argumento": [
+   "Sunderland tiene que buscar el partido en San Siro y algo llegará a puerta",
+   "Dos remates entre los tres palos es una cifra modesta para 90 minutos"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE",
+  "fuente": "-1001550157115/102087",
+  "dia": "2026-12-10",
+  "hora": "18:45",
+  "local": "Anderlecht",
+  "visitante": "Hoffenheim",
+  "texto": "Más de 2.5 goles en Anderlecht–Hoffenheim",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": 1.5,
+  "stake": null,
+  "argumento": [
+   "Anderlecht llega en buena racha y en casa sale a por el partido",
+   "Hoffenheim tiene resultados irregulares y concede, lo que abre el marcador por los dos lados"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TipsPro",
+  "fuente": "-1001262785423/10372",
+  "dia": "2026-12-10",
+  "hora": "21:00",
+  "local": "Real Sociedad",
+  "visitante": "Torreense",
+  "texto": "Crear apuesta: gana Real Sociedad + Torreense menos de 1.5 goles + Real Sociedad gana al descanso",
+  "mercado": "Crear apuesta",
+  "opcion": "R. Sociedad gana + Torreense -1.5 goles + R. Sociedad gana 1ª parte",
+  "cuota": 1.54,
+  "stake": null,
+  "argumento": [
+   "La Real es muy superior a un Torreense que viene de la segunda portuguesa",
+   "En Anoeta debería mandar desde el inicio y limitar las ocasiones del rival"
+  ],
+  "argumento_propio": true
  }
 ]

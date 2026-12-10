@@ -7304,5 +7304,50 @@
       "instagram": "18136580458764560",
       "threads": "18617136373067649"
     }
+  },
+  {
+    "id": "2026-12-10-pick-tip-1",
+    "fecha": "2026-12-10T13:43",
+    "texto": "Os dejo otro pick que pinta muy bien 👀\n🧠 Esta va con cabeza: analizada\n\n🍀 Más de 2,5 goles en Anderlecht–Hoffenheim @1,50\n\n⚽ Anderlecht – Hoffenheim · hoy 18:45\n\n👨‍💻 Anderlecht llega en buena racha y en casa sale a por el partido\n👨‍💻 Hoffenheim tiene resultados irregulares y concede, lo que abre el marcador por los dos lados",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-10-pick-tip-2",
+    "fecha": "2026-12-10T13:43",
+    "texto": "Os dejo otro pick que pinta muy bien 👀\n📊 Con datos detrás, nada de corazonadas\n\n🍀 Crear apuesta: gana Real Sociedad + Torreense menos de 1,5 goles + Real Sociedad gana al descanso @1,54\n\n⚽ Real Sociedad – Torreense · hoy 21:00\n\n👨‍💻 La Real es muy superior a un Torreense que viene de la segunda portuguesa\n👨‍💻 En Anoeta debería mandar desde el inicio y limitar las ocasiones del rival",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-10-combi-tip-1",
+    "fecha": "2026-12-10T13:43",
+    "texto": "Combinada que nos gusta mucho familia 🔥\n\n🍀 Bournemouth más de 1 gol (doble con Sunderland +1,5 tiros a puerta) @1,30\n🍀 Sunderland más de 1,5 tiros a puerta (doble con Bournemouth +1 gol) @1,20\n\n📈 Cuota @1,56",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   }
 ]
