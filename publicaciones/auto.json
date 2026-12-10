@@ -27839,7 +27839,7 @@
   {
     "id": "2026-12-10-combi-tres",
     "fecha": "2026-12-10T13:30",
-    "texto": "Vamos con la combi del jueves familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Adam Wharton (Crystal Palace) comete 1+ faltas\n🇦🇹 Jon Stankovic (Sturm Graz): 1+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Trai Hume (Sunderland): 1+ tiros\n\n📈 Cuota @3,19",
+    "texto": "Vamos con la combi del jueves familia 🔥\n📋 Números en la mano antes de meterla\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Adam Wharton (Crystal Palace) comete 1+ faltas\n🇦🇹 Jon Stankovic (Sturm Graz): 1+ tiros\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Trai Hume (Sunderland): 1+ tiros\n\n📈 Cuota @3,11",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -27851,9 +27851,10 @@
     "cuotas": [
       1.33,
       1.53,
-      1.57
+      1.53
     ],
-    "solo_redes": true
+    "solo_redes": true,
+    "cuotas_revisadas": "2026-12-10T13:05"
   },
   {
     "id": "2026-12-10-loca-th-1400-x100",
@@ -27872,8 +27873,8 @@
     "cuotas": [
       1.73,
       1.67,
-      1.44,
-      1.8,
+      1.33,
+      1.91,
       1.62,
       2.0,
       1.73,
@@ -27889,7 +27890,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-10T12:35"
+    "cuotas_revisadas": "2026-12-10T13:05"
   },
   {
     "id": "2026-12-10-loca-th-1420-escudos",
