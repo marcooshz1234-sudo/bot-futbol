@@ -1,27 +1,6 @@
 {
  "TipsAnalistas": [
   {
-   "id": "Tipsanalistas/37011",
-   "fecha": "2026-11-08T17:15",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-10T01:12"
-  },
-  {
-   "id": "Tipsanalistas/37012",
-   "fecha": "2026-11-08T17:15",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-10T01:12"
-  },
-  {
-   "id": "Tipsanalistas/37013",
-   "fecha": "2026-11-08T17:17",
-   "texto": "Para dentro señores! A cobrar 🤑🤑\n\n•Empate o Almería ✅\n\nAquí solo sabemos ganar! Y todo Gratis!\n\n👉 Por algo soy el referente del sector desde hace más de 10 años! Estáis en el mejor canal de telegram! Lo que ganáis aquí no lo perdáis por ahí 😎",
-   "foto": false,
-   "visto": "2026-11-10T01:12"
-  },
-  {
    "id": "Tipsanalistas/37014",
    "fecha": "2026-11-08T20:01",
    "texto": "",
@@ -1471,6 +1450,28 @@
    "texto": "Vamos con estas 2 perlas para hoy \n\n🍀Empate o Preston (11 bajas en el rival)\n🍀Empate o Madrid \n\nMe encantan ambas! Responsabilidad",
    "foto": false,
    "visto": "2026-12-09T20:02"
+  },
+  {
+   "id": "Tipsanalistas/37225",
+   "fecha": "2026-12-10T08:48",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-10T09:53"
+  },
+  {
+   "id": "Tipsanalistas/37226",
+   "fecha": "2026-12-10T08:48",
+   "texto": "",
+   "foto": true,
+   "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37226.jpg",
+   "visto": "2026-12-10T09:53"
+  },
+  {
+   "id": "Tipsanalistas/37227",
+   "fecha": "2026-12-10T08:49",
+   "texto": "Buenos días familia! A por el jueves \n\nAyer ganó el Madrid muy sobrado ✅ y se nos fue el preston en el 84’✖️",
+   "foto": false,
+   "visto": "2026-12-10T09:53"
   }
  ],
  "Tipster Pérez": [
