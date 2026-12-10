@@ -5087,14 +5087,14 @@
   },
   "2026-12-10": {
     "dia": "2026-12-10",
-    "total": 14,
+    "total": 16,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 14,
+      "pendiente": 16,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 14
+      "sin_resolver": 16
     },
     "combis": [
       {
@@ -5180,13 +5180,25 @@
         "titulo": "🤑 LA DE x39,58 🤑",
         "estado": "pendiente",
         "cuota": 39.58
+      },
+      {
+        "id": "2026-12-10-pick-claude-ferencvaros",
+        "titulo": "Ferencváros o empate",
+        "estado": "pendiente",
+        "cuota": 1.4
+      },
+      {
+        "id": "2026-12-10-loca-th-1220-tapados",
+        "titulo": "🕵️ LA DE LOS TAPADOS 🕵️",
+        "estado": "pendiente",
+        "cuota": 21.99
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 66
+      "total": 68
     },
-    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🧨 LA CENTENARIA x22,79 🧨 · 22,79 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 36,00 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 4,09 · pendiente\n⏳ 🧨 COMBI x37,91 🧨 · 37,91 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 15,43 · pendiente\n⏳ 🧨 COMBI x176 🧨 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 52,97 · pendiente\n⏳ 🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🧨 COMBI POR 39,21 🧨 · 39,21 · pendiente\n⏳ 💰🚀 COMBI POR 24,46 💰🚀 · 24,46 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 40,53 · pendiente\n⏳ 🤑 LA DE x39,58 🤑 · 39,58 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 14 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 0 DE 0 EN VERDE 📊\n\n⏳ 🧨 LA CENTENARIA x22,79 🧨 · 22,79 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 36,00 · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 4,09 · pendiente\n⏳ 🧨 COMBI x37,91 🧨 · 37,91 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 15,43 · pendiente\n⏳ 🧨 COMBI x176 🧨 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 52,97 · pendiente\n⏳ 🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽ · pendiente\n⏳ 🧨 COMBI POR 39,21 🧨 · 39,21 · pendiente\n⏳ 💰🚀 COMBI POR 24,46 💰🚀 · 24,46 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 40,53 · pendiente\n⏳ 🤑 LA DE x39,58 🤑 · 39,58 · pendiente\n⏳ Ferencváros o empate · 1,40 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 21,99 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 16 sin resolver"
   }
 }

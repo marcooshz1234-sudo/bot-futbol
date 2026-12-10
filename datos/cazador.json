@@ -95,7 +95,7 @@
    "justa": 1.73,
    "ev": -0.001,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Brann",
@@ -106,7 +106,7 @@
    "justa": 1.68,
    "ev": -0.005,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Rennes",
@@ -117,7 +117,7 @@
    "justa": 1.68,
    "ev": -0.005,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Bayer Leverkusen",
@@ -128,7 +128,7 @@
    "justa": 2.11,
    "ev": -0.005,
    "fuente": "las otras casas",
-   "edad_h": 1.1
+   "edad_h": 1.4
   },
   {
    "local": "FC Thun",
@@ -139,11 +139,11 @@
    "justa": 1.65,
    "ev": -0.016,
    "fuente": "las otras casas",
-   "edad_h": 1.1
+   "edad_h": 1.4
   }
  ],
  "ultima": {
-  "hora": "2026-12-10T12:01",
+  "hora": "2026-12-10T12:21",
   "revisadas": 0,
   "mejor": null
  },
