@@ -7378,5 +7378,117 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-10-combi-partido-1636216",
+    "fecha": "2026-12-10T18:16",
+    "texto": "Os dejo la combi del Ararat-Armenia – NEC Nijmegen 🟠🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Artur Serobyan: 2+ tiros\n🍀 Ararat-Armenia hace más de 2,5 córners\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Ararat-Armenia hace 8+ tiros\n🍀 NEC Nijmegen marca 2 o más\n\n📈 Cuota @7,33 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636216|Home Player Shots|Artur Serobyan - 2",
+      "1636216|Home Corners Over/Under|Over 2.5",
+      "1636216|Goals Over/Under - Second Half|Over 1.5",
+      "1636216|Shots. Home Total|Over 7.5",
+      "1636216|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.44,
+      1.57,
+      1.62,
+      1.37,
+      1.36
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Ararat-Armenia",
+      "visitante": "NEC Nijmegen",
+      "id_l": 3683,
+      "id_v": 413,
+      "logo_l": "https://media.api-sports.io/football/teams/3683.png",
+      "logo_v": "https://media.api-sports.io/football/teams/413.png",
+      "fecha": "2026-12-10T18:45",
+      "liga": "Europa League"
+    },
+    "solo_redes": true,
+    "cuota_total": 7.33,
+    "cuota_calculada": true,
+    "alineacion_ok": true
+  },
+  {
+    "id": "2026-12-10-combi-partido-1636313",
+    "fecha": "2026-12-10T18:16",
+    "texto": "Os dejo la combi del Omonia Nicosia – Celtic 🟠🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Panagiotis Andreou: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Omonia Nicosia o empate\n\n📈 Cuota @3,72 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636313|Home Player Shots|Panagiotis Andreou - 1",
+      "1636313|Goals Over/Under - Second Half|Over 1.5",
+      "1636313|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.25,
+      1.8,
+      1.67
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Omonia Nicosia",
+      "visitante": "Celtic",
+      "id_l": 3402,
+      "id_v": 247,
+      "logo_l": "https://media.api-sports.io/football/teams/3402.png",
+      "logo_v": "https://media.api-sports.io/football/teams/247.png",
+      "fecha": "2026-12-10T18:45",
+      "liga": "Europa League"
+    },
+    "solo_redes": true,
+    "cuota_total": 3.72,
+    "cuota_calculada": true,
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado",
+      "instagram_story": "18109247948545902"
+    }
+  },
+  {
+    "id": "2026-12-10-estrella-1636263",
+    "fecha": "2026-12-10T18:16",
+    "texto": "Hoy hay partidazo: Hapoel Beer Sheva 🆚 Juventus 🟠⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (18:45) 🔥\n\n🍀 Amankwah Forson: 1+ tiros\n🍀 Bremer: 1+ tiros\n🍀 Hapoel Beer Sheva marca\n🍀 Hapoel Beer Sheva hace más de 2,5 córners\n\n📈 Cuota @4,51 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1636263|Home Player Shots|Amankwah Forson - 1",
+      "1636263|Away Player Shots|Bremer - 1",
+      "1636263|Total - Home|Over 0.5",
+      "1636263|Home Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.28,
+      1.4,
+      1.73,
+      1.62
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Hapoel Beer Sheva",
+      "visitante": "Juventus",
+      "id_l": 563,
+      "id_v": 496,
+      "logo_l": "https://media.api-sports.io/football/teams/563.png",
+      "logo_v": "https://media.api-sports.io/football/teams/496.png",
+      "fecha": "2026-12-10T18:45",
+      "liga": "Europa League"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.56,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-10T16:43",
+    "alineacion_ok": true
   }
 ]
