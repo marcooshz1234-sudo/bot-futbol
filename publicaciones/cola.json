@@ -7528,5 +7528,21 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-10-verde-auto-2026-12-10-pick-claude-panathinaikos",
+    "fecha": "2026-12-10T19:41",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ El Panathinaikos marca\n\n📈 Cuota @1,44\n\nSeguimos sumando 📈",
+    "foto": "publicaciones/media/2026-12-10-verde-auto-2026-12-10-pick-claude-panathinaikos.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-10-pick-claude-panathinaikos",
+    "solo_en": [
+      "telegram"
+    ],
+    "enviado": "2026-12-10T19:41",
+    "mensaje_id": 821
   }
 ]

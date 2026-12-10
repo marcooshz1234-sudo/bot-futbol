@@ -87,52 +87,19 @@
  },
  "top": [
   {
-   "local": "FC Thun",
-   "visitante": "Gent",
-   "inicio": "2026-12-10T21:00",
-   "texto": "Ambos marcan en FC Thun–Gent",
-   "cuota": 1.57,
-   "justa": 1.57,
-   "ev": 0.001,
-   "fuente": "las otras casas",
-   "edad_h": 0.0
-  },
-  {
    "local": "Heart Of Midlothian",
    "visitante": "Borac Banja Luka",
    "inicio": "2026-12-10T21:00",
    "texto": "Gana el Heart Of Midlothian",
-   "cuota": 1.53,
+   "cuota": 1.55,
    "justa": 1.53,
-   "ev": 0.0,
+   "ev": 0.013,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "FC Thun",
-   "visitante": "Gent",
-   "inicio": "2026-12-10T21:00",
-   "texto": "FC Thun o empate",
-   "cuota": 1.8,
-   "justa": 1.82,
-   "ev": -0.011,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "FC Thun",
-   "visitante": "Gent",
-   "inicio": "2026-12-10T21:00",
-   "texto": "Más de 1,5 goles en la 2ª parte del FC Thun–Gent",
-   "cuota": 1.83,
-   "justa": 1.86,
-   "ev": -0.016,
-   "fuente": "las otras casas",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-10T19:21",
+  "hora": "2026-12-10T19:42",
   "revisadas": 0,
   "mejor": null
  },
