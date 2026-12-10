@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10 11:03",
+ "generado": "2026-12-10 15:28",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -2430,6 +2430,32 @@
      "prob_aprendida": 0.553
     },
     {
+     "partido_id": 1563327,
+     "fecha": "2026-12-13T15:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Lincoln",
+     "visitante": "Norwich",
+     "mercado": "Match Winner",
+     "opcion": "Away",
+     "tipo": "resultado",
+     "texto": "Gana el Norwich",
+     "cuota": 2.05,
+     "frecuencia": 0.6,
+     "ventaja": 0.112,
+     "detalle": "Lincoln 6/10 · Norwich 6/10",
+     "valor_mercado": 0.015,
+     "movimiento": 0.079,
+     "cuota_inicial": 1.9,
+     "posiciones": [
+      19,
+      14,
+      24
+     ],
+     "contexto": "mejor_lejos_medio",
+     "prob_aprendida": 0.507
+    },
+    {
      "partido_id": 1565330,
      "fecha": "2026-12-13T19:30",
      "competicion": "Liga I",
@@ -2649,6 +2675,32 @@
      "prob_aprendida": 0.553
     },
     {
+     "partido_id": 1563327,
+     "fecha": "2026-12-13T15:00",
+     "competicion": "Championship",
+     "liga_id": 40,
+     "local": "Lincoln",
+     "visitante": "Norwich",
+     "mercado": "Match Winner",
+     "opcion": "Away",
+     "tipo": "resultado",
+     "texto": "Gana el Norwich",
+     "cuota": 2.05,
+     "frecuencia": 0.6,
+     "ventaja": 0.112,
+     "detalle": "Lincoln 6/10 · Norwich 6/10",
+     "valor_mercado": 0.015,
+     "movimiento": 0.079,
+     "cuota_inicial": 1.9,
+     "posiciones": [
+      19,
+      14,
+      24
+     ],
+     "contexto": "mejor_lejos_medio",
+     "prob_aprendida": 0.507
+    },
+    {
      "partido_id": 1570485,
      "fecha": "2026-12-13T16:15",
      "competicion": "LaLiga",
@@ -2794,30 +2846,33 @@
        "prob_aprendida": 0.567
       },
       {
-       "partido_id": 1550235,
-       "fecha": "2026-12-13T18:00",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Parma",
-       "visitante": "Fiorentina",
-       "mercado": "Shots.1x2",
+       "partido_id": 1563327,
+       "fecha": "2026-12-13T15:00",
+       "competicion": "Championship",
+       "liga_id": 40,
+       "local": "Lincoln",
+       "visitante": "Norwich",
+       "mercado": "Match Winner",
        "opcion": "Away",
-       "tipo": "tiros",
-       "texto": "Fiorentina hace más tiros",
-       "cuota": 1.28,
-       "frecuencia": 0.85,
-       "ventaja": 0.069,
-       "detalle": "Parma 9/10 · Fiorentina 8/10",
+       "tipo": "resultado",
+       "texto": "Gana el Norwich",
+       "cuota": 2.05,
+       "frecuencia": 0.6,
+       "ventaja": 0.112,
+       "detalle": "Lincoln 6/10 · Norwich 6/10",
+       "valor_mercado": 0.015,
+       "movimiento": 0.079,
+       "cuota_inicial": 1.9,
        "posiciones": [
-        20,
-        16,
-        20
+        19,
+        14,
+        24
        ],
-       "contexto": "total_igualado_abajo",
-       "prob_aprendida": 0.53
+       "contexto": "mejor_lejos_medio",
+       "prob_aprendida": 0.507
       }
      ],
-     "cuota": 11.32
+     "cuota": 18.12
     },
     "doble": null
    },

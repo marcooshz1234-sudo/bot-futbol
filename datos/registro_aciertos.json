@@ -18928,5 +18928,27 @@
   "ventaja": 0.069,
   "prob_aprendida": 0.53,
   "acierto": null
+ },
+ "1563327|Match Winner|Away": {
+  "partido_id": 1563327,
+  "fecha": "2026-12-13T15:00",
+  "competicion": "Championship",
+  "local": "Lincoln",
+  "visitante": "Norwich",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "tipo": "resultado",
+  "texto": "Gana el Norwich",
+  "cuota": 2.05,
+  "frecuencia": 0.6,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.015,
+  "movimiento": 0.079,
+  "ventaja": 0.112,
+  "prob_aprendida": 0.507,
+  "acierto": null
  }
 }

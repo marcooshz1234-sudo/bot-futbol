@@ -4215,7 +4215,7 @@
      "sel": "1563327|Total - Home|Over 0.5",
      "texto": "Lincoln marca",
      "cuota": 1.36,
-     "prob": 0.65
+     "prob": 0.66
     },
     {
      "sel": "1563327|Home Team Total Cards|Over 1.5",
@@ -4226,7 +4226,7 @@
     {
      "sel": "1563327|Both Teams Score|Yes",
      "texto": "Ambos marcan en Lincoln–Norwich",
-     "cuota": 1.62,
+     "cuota": 1.67,
      "prob": 0.43
     },
     {
@@ -4234,12 +4234,6 @@
      "texto": "Norwich hace más córners",
      "cuota": 1.62,
      "prob": 0.43
-    },
-    {
-     "sel": "1563327|Total - Away|Over 1.5",
-     "texto": "Norwich marca 2 o más",
-     "cuota": 1.8,
-     "prob": 0.36
     }
    ]
   },
@@ -4357,6 +4351,22 @@
    ]
   },
   {
+   "partido_id": 1570063,
+   "fecha": "2026-12-13T16:15",
+   "local": "Granada CF",
+   "visitante": "Girona",
+   "liga": "Segunda",
+   "datos": [],
+   "picks": [
+    {
+     "sel": "1570063|Corners Over Under|Over 8.5",
+     "texto": "Más de 8,5 córners en Granada CF–Girona",
+     "cuota": 1.67,
+     "prob": 0.45
+    }
+   ]
+  },
+  {
    "partido_id": 1575565,
    "fecha": "2026-12-13T16:30",
    "local": "Casa Pia",
@@ -4379,7 +4389,7 @@
      "sel": "1575565|Total - Away|Over 0.5",
      "texto": "Nacional marca",
      "cuota": 1.44,
-     "prob": 0.49
+     "prob": 0.48
     },
     {
      "sel": "1575565|Corners Over Under|Over 9.5",
@@ -4726,7 +4736,7 @@
     {
      "sel": "1570066|Total - Away|Over 0.5",
      "texto": "Burgos marca",
-     "cuota": 1.8,
+     "cuota": 1.73,
      "prob": 0.47
     }
    ]
@@ -5056,10 +5066,16 @@
      "prob": 0.56
     },
     {
+     "sel": "1570068|Total Corners (1st Half)|Over 4",
+     "texto": "Más de 4 córners en la 1ª parte en Valladolid–Tenerife",
+     "cuota": 1.75,
+     "prob": 0.51
+    },
+    {
      "sel": "1570068|Total - Away|Over 0.5",
      "texto": "Tenerife marca",
      "cuota": 1.44,
-     "prob": 0.5
+     "prob": 0.49
     },
     {
      "sel": "1570068|Corners Over Under|Over 9",

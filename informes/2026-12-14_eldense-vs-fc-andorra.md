@@ -1,7 +1,7 @@
 # Eldense – FC Andorra
 **Segunda División** · Regular Season - 18 · 14/12/2026 20:30 (hora España) · Estadio Nuevo Pepico Amat
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
 
 ## Cuotas Bet365
 _Actualizadas: 10/12 04:09_

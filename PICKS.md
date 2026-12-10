@@ -1,6 +1,6 @@
 # Picks del Analista
 
-_Generado el 2026-12-10 11:03 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
+_Generado el 2026-12-10 15:28 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Jueves 10/12
 
@@ -64,12 +64,12 @@ _Generado el 2026-12-10 11:03 (hora España). Cuotas de Bet365. Criterio: cuota 
 
 ## Domingo 13/12
 
-**🤪 Combi loca · cuota 11,32**
+**🤪 Combi loca · cuota 18,12**
 - Gana el Rapid (1,70) · Rapid 8/10 · Uta Arad 6/10
 - Más de 8,5 córners en Lazio–AS Roma (1,67) · Lazio 8/10 · AS Roma 7/10
 - Más de 9,5 córners en Casa Pia–Nacional (1,73) · Casa Pia 6/8 · Nacional 7/9
 - Osasuna marca (1,80) · Real Madrid (en contra) 7/10 · Osasuna 9/10
-- Fiorentina hace más tiros (1,28) · Parma 9/10 · Fiorentina 8/10
+- Gana el Norwich (2,05) · Lincoln 6/10 · Norwich 6/10
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
@@ -80,6 +80,7 @@ _Generado el 2026-12-10 11:03 (hora España). Cuotas de Bet365. Criterio: cuota 
 | 12:00 | Academica hace más de 3,5 córners | corners | 1.73 | 85% | Sporting CP B (en contra) 6/7 · Academica 5/6 |
 | 12:00 | Amarante hace más de 3,5 córners | corners | 1.73 | 80% | Farense (en contra) 5/7 · Amarante 7/8 |
 | 21:00 | Tenerife hace más de 3,5 córners | corners | 1.62 | 81% | Valladolid (en contra) 6/8 · Tenerife 7/8 |
+| 15:00 | Gana el Norwich | resultado | 2.05 | 60% | Lincoln 6/10 · Norwich 6/10 |
 | 19:30 | Uta Arad hace más de 3,5 córners | corners | 1.73 | 75% | Rapid (en contra) 7/10 · Uta Arad 8/10 |
 | 16:15 | Athletic Club hace más de 4,5 córners | corners | 1.73 | 79% | Deportivo La Coruna (en contra) 7/9 · Athletic Club 8/10 |
 | 18:00 | Fiorentina hace más tiros | tiros | 1.28 | 85% | Parma 9/10 · Fiorentina 8/10 |

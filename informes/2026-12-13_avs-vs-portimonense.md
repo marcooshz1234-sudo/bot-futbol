@@ -1,10 +1,10 @@
 # AVS – Portimonense
 **Segunda Liga** · Regular Season - 14 · 13/12/2026 15:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 11:00_
+_Actualizadas: 10/12 15:24_
 
 - **1X2:** 1 **3.10**  ·  X **3.20**  ·  2 **2.10**
 - **Doble oportunidad:** 1X **1.62**  ·  12 **1.33**  ·  X2 **1.33**
@@ -29,7 +29,7 @@ _Actualizadas: 09/12 11:00_
     - 2,5: más **4.50** · menos **1.18**
     - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.88** · menos **1.92**
 - **Córners 1X2:** 1 **2.40**  ·  X **8.00**  ·  2 **1.73**
 - **1X2 descanso:** 1 **3.75**  ·  X **2.20**  ·  2 **2.75**
 - **Goals Over/Under - Second Half:**

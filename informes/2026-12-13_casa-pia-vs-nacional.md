@@ -1,20 +1,20 @@
 # Casa Pia – Nacional
 **Primeira Liga** · Regular Season - 14 · 13/12/2026 16:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
 
 ## Cuotas Bet365
-_Actualizadas: 09/12 11:00_
+_Actualizadas: 10/12 15:24_
 
-- **1X2:** 1 **2.15**  ·  X **3.30**  ·  2 **3.20**
+- **1X2:** 1 **2.20**  ·  X **3.30**  ·  2 **3.25**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.33**  ·  X2 **1.67**
 - **Ambos marcan:** Sí **1.91**  ·  No **1.91**
 - **Goles más/menos:**
     - 0,5: más **1.07** · menos **9.00**
-    - 1,5: más **1.33** · menos **3.25**
-    - 2,5: más **2.10** · menos **1.70**
-    - 3,5: más **3.75** · menos **1.25**
-    - 4,5: más **8.00** · menos **1.08**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.15** · menos **1.67**
+    - 3,5: más **4.00** · menos **1.22**
+    - 4,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.44** · menos **2.62**
     - 1,5: más **3.25** · menos **1.33**
@@ -40,7 +40,7 @@ _Actualizadas: 09/12 11:00_
 - **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
 - **To Win Either Half:** 1 **1.67**  ·  2 **2.10**
 - **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **5.00**
-- **Win Both Halves:** 1 **7.00**  ·  2 **13.00**
+- **Win Both Halves:** 1 **8.00**  ·  2 **13.00**
 - **Results/Both Teams Score:** Home/Yes **4.75**  ·  Draw/Yes **4.75**  ·  Away/Yes **7.00**  ·  Home/No **3.50**  ·  Draw/No **9.00**  ·  Away/No **5.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.10**
 - **Home Corners Over/Under:**

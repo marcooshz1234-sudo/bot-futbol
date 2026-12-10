@@ -1,7 +1,7 @@
 # Napoli – AC Milan
 **Serie A** · Regular Season - 15 · 13/12/2026 20:45 (hora España) · Stadio Diego Armando Maradona
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 11:00._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
 
 ## Cuotas Bet365
 _Actualizadas: 10/12 10:59_

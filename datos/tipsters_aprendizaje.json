@@ -19,7 +19,7 @@
    "prob_cuota": 13.981
   },
   "Tipster Pérez": {
-   "n": 28,
+   "n": 30,
    "verdes": 9,
    "rojos": 5,
    "nulos": 0,
@@ -89,7 +89,7 @@
    "unidades": 0.0
   },
   "TRADER FOOTBALL || FREE": {
-   "n": 12,
+   "n": 13,
    "verdes": 3,
    "rojos": 1,
    "nulos": 0,
@@ -134,7 +134,7 @@
    "prob_cuota": 5.909
   },
   "TipsPro": {
-   "n": 8,
+   "n": 9,
    "verdes": 5,
    "rojos": 2,
    "nulos": 0,
@@ -256,7 +256,7 @@
    "prob_cuota": 27.311
   },
   "Goals Over/Under Over 2.5": {
-   "n": 30,
+   "n": 31,
    "verdes": 16,
    "rojos": 9,
    "nulos": 0,
@@ -1439,11 +1439,32 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Home Team Total Goals Over 1": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Away Team Shots On Target Over 1.5": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta R. Sociedad gana + Torreense -1.5 goles + R. Sociedad gana 1ª parte": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "equipo": {
   "—": {
-   "n": 239,
+   "n": 243,
    "verdes": 58,
    "rojos": 27,
    "nulos": 0,
@@ -2091,7 +2112,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 221,
+   "n": 223,
    "verdes": 95,
    "rojos": 40,
    "nulos": 0,
@@ -2100,7 +2121,7 @@
    "prob_cuota": 63.038
   },
   "goles": {
-   "n": 88,
+   "n": 90,
    "verdes": 23,
    "rojos": 14,
    "nulos": 0,
@@ -2109,7 +2130,7 @@
    "prob_cuota": 25.862
   },
   "casa/fuera": {
-   "n": 81,
+   "n": 83,
    "verdes": 20,
    "rojos": 13,
    "nulos": 0,
@@ -2127,7 +2148,7 @@
    "prob_cuota": 11.774
   },
   "racha": {
-   "n": 30,
+   "n": 31,
    "verdes": 7,
    "rojos": 7,
    "nulos": 0,
@@ -2136,7 +2157,7 @@
    "prob_cuota": 7.173
   },
   "bajas": {
-   "n": 26,
+   "n": 27,
    "verdes": 4,
    "rojos": 7,
    "nulos": 0,
@@ -2165,7 +2186,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 127,
+   "n": 129,
    "verdes": 46,
    "rojos": 27,
    "nulos": 0,
@@ -2183,7 +2204,7 @@
    "prob_cuota": 6.142
   },
   "<1,50": {
-   "n": 62,
+   "n": 64,
    "verdes": 34,
    "rojos": 8,
    "nulos": 0,
@@ -2281,6 +2302,15 @@
    "resueltos_con_cuota": 5,
    "prob_cuota": 3.152
   },
+  "UEFA Europa League": {
+   "n": 12,
+   "verdes": 3,
+   "rojos": 3,
+   "nulos": 0,
+   "unidades": -0.04,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 3.047
+  },
   "UEFA Champions League Women": {
    "n": 10,
    "verdes": 3,
@@ -2289,15 +2319,6 @@
    "unidades": -4.8,
    "resueltos_con_cuota": 9,
    "prob_cuota": 6.251
-  },
-  "UEFA Europa League": {
-   "n": 8,
-   "verdes": 3,
-   "rojos": 3,
-   "nulos": 0,
-   "unidades": -0.04,
-   "resueltos_con_cuota": 5,
-   "prob_cuota": 3.047
   },
   "Segunda División": {
    "n": 7,
@@ -2363,7 +2384,7 @@
  },
  "lado": {
   "partido": {
-   "n": 219,
+   "n": 223,
    "verdes": 46,
    "rojos": 21,
    "nulos": 0,
@@ -2392,7 +2413,7 @@
  },
  "por_que": {
   "—": {
-   "n": 286,
+   "n": 290,
    "verdes": 86,
    "rojos": 53,
    "nulos": 0,
@@ -2466,7 +2487,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 350,
+   "n": 354,
    "verdes": 124,
    "rojos": 61,
    "nulos": 0,

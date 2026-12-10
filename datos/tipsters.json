@@ -9771,7 +9771,12 @@
    "Bournemouth juega en casa ante un rival claramente inferior en la Europa League",
    "La línea de más de 1 gol local es baja para un equipo de Premier que suele generar mucho en su campo"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1636237,
+  "analisis": {
+   "liga": "UEFA Europa League",
+   "prob_cuota": 0.769
+  }
  },
  {
   "tipster": "Tipster Pérez",
@@ -9790,7 +9795,12 @@
    "Sunderland tiene que buscar el partido en San Siro y algo llegará a puerta",
    "Dos remates entre los tres palos es una cifra modesta para 90 minutos"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1636209,
+  "analisis": {
+   "liga": "UEFA Europa League",
+   "prob_cuota": 0.833
+  }
  },
  {
   "tipster": "TRADER FOOTBALL || FREE",
@@ -9808,7 +9818,13 @@
    "Anderlecht llega en buena racha y en casa sale a por el partido",
    "Hoffenheim tiene resultados irregulares y concede, lo que abre el marcador por los dos lados"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1636214,
+  "analisis": {
+   "liga": "UEFA Europa League",
+   "cuota_bet365": 1.5,
+   "prob_cuota": 0.667
+  }
  },
  {
   "tipster": "TipsPro",
@@ -9826,6 +9842,11 @@
    "La Real es muy superior a un Torreense que viene de la segunda portuguesa",
    "En Anoeta debería mandar desde el inicio y limitar las ocasiones del rival"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1636322,
+  "analisis": {
+   "liga": "UEFA Europa League",
+   "prob_cuota": 0.649
+  }
  }
 ]
