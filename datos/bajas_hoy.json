@@ -23974,6 +23974,12 @@
    },
    {
     "equipo": 201,
+    "jugador": "A. Oufkir",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 201,
     "jugador": "S. Resink",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
@@ -23994,12 +24000,6 @@
     "equipo": 201,
     "jugador": "Weslley Patati",
     "tipo": "Missing Fixture",
-    "motivo": "Injury"
-   },
-   {
-    "equipo": 201,
-    "jugador": "A. Oufkir",
-    "tipo": "Questionable",
     "motivo": "Injury"
    },
    {
@@ -24182,9 +24182,21 @@
     "jugador": "A. Tahaui",
     "tipo": "Missing Fixture",
     "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 413,
+    "jugador": "A. Thomas",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
    }
   ],
   "1636313": [
+   {
+    "equipo": 3402,
+    "jugador": "B. Akintola",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
    {
     "equipo": 3402,
     "jugador": "L. Brouwers",
@@ -24199,7 +24211,19 @@
    },
    {
     "equipo": 3402,
+    "jugador": "C. Eiting",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 3402,
     "jugador": "F. Kitsos",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 3402,
+    "jugador": "M. Odubajo",
     "tipo": "Missing Fixture",
     "motivo": "Inactive"
    },
@@ -24207,6 +24231,18 @@
     "equipo": 3402,
     "jugador": "L. Satka",
     "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 3402,
+    "jugador": "M. Mayambela",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 3402,
+    "jugador": "F. Tanase",
+    "tipo": "Questionable",
     "motivo": "Inactive"
    },
    {
@@ -24247,9 +24283,21 @@
    },
    {
     "equipo": 247,
+    "jugador": "C. Carter-Vickers",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 247,
     "jugador": "K. Hogh",
     "tipo": "Questionable",
     "motivo": "Head Injury"
+   },
+   {
+    "equipo": 247,
+    "jugador": "D. Murray",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
    }
   ],
   "1636263": [
@@ -24276,6 +24324,12 @@
     "jugador": "Y. Stoyanov",
     "tipo": "Missing Fixture",
     "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 563,
+    "jugador": "I. Zlatanovic",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
    },
    {
     "equipo": 496,
@@ -24335,6 +24389,12 @@
    },
    {
     "equipo": 94,
+    "jugador": "H. Do Marcolino",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 94,
     "jugador": "Q. Merlin",
     "tipo": "Missing Fixture",
     "motivo": "Groin Injury"
@@ -24350,6 +24410,12 @@
     "jugador": "A. Sishuba",
     "tipo": "Missing Fixture",
     "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 620,
+    "jugador": "R. Mudrazija",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
    },
    {
     "equipo": 620,
@@ -24380,6 +24446,18 @@
     "jugador": "F. Topic",
     "tipo": "Missing Fixture",
     "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 620,
+    "jugador": "S. Dominguez",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 620,
+    "jugador": "J. Misic",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
    }
   ],
   "1636297": [
@@ -24483,12 +24561,6 @@
    },
    {
     "equipo": 553,
-    "jugador": "S. Hezze",
-    "tipo": "Missing Fixture",
-    "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 553,
     "jugador": "M. Mouandilmadji",
     "tipo": "Missing Fixture",
     "motivo": "Off the Roster"
@@ -24522,12 +24594,24 @@
     "jugador": "Y. Yazici",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 553,
+    "jugador": "S. Hezze",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
    }
   ],
   "1636407": [],
   "1636467": [],
   "1636425": [],
   "1636214": [
+   {
+    "equipo": 554,
+    "jugador": "T. Bentayeb",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
    {
     "equipo": 554,
     "jugador": "I. Camara",
@@ -24545,6 +24629,12 @@
     "jugador": "I. Koutsoupias",
     "tipo": "Missing Fixture",
     "motivo": "Off the Roster"
+   },
+   {
+    "equipo": 167,
+    "jugador": "Bernardo",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
    },
    {
     "equipo": 167,
@@ -24578,21 +24668,9 @@
    },
    {
     "equipo": 167,
-    "jugador": "R. Hranac",
+    "jugador": "A. Kramaric",
     "tipo": "Missing Fixture",
-    "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 167,
-    "jugador": "Bernardo",
-    "tipo": "Questionable",
-    "motivo": "Eye Injury"
-   },
-   {
-    "equipo": 167,
-    "jugador": "W. Burger",
-    "tipo": "Questionable",
-    "motivo": "Rib Injury"
+    "motivo": "Injury"
    }
   ],
   "1636409": [],
@@ -25131,12 +25209,6 @@
     "motivo": "Muscle Injury"
    },
    {
-    "equipo": 168,
-    "jugador": "M. Diaby",
-    "tipo": "Questionable",
-    "motivo": "Knock"
-   },
-   {
     "equipo": 549,
     "jugador": "E. Agbadou",
     "tipo": "Missing Fixture",
@@ -25278,7 +25350,7 @@
    }
   ]
  },
- "ultima": "2026-12-10T02:49:22.162183+01:00",
+ "ultima": "2026-12-10T03:21:19.880460+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

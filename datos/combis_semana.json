@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-10",
- "generado": "2026-12-10T02:49+01:00",
+ "generado": "2026-12-10T03:20+01:00",
  "rango": [
   "2026-12-10",
   "2026-12-13"
@@ -1676,38 +1676,6 @@
    "cuota": 2.27
   },
   {
-   "equipo": "Sunderland",
-   "liga": "Europa League",
-   "partido": "AC Milan–Sunderland",
-   "hora": "2026-12-10T21:00",
-   "logo": "https://media.api-sports.io/football/teams/746.png",
-   "patas": [
-    {
-     "sel": "1636209|Away Player Shots|Jules Ahoka - 1",
-     "texto": "Jules Ahoka: 1+ remate",
-     "cuota": 1.57,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 0,84 por 90' (1-0-1-1-1-1)",
-     "nota": 0.9140000000000001,
-     "equipo": "Sunderland",
-     "lado": "V",
-     "partido": "AC Milan–Sunderland",
-     "hora": "2026-12-10T21:00"
-    },
-    {
-     "sel": "1636209|Total - Away|Over 0.5",
-     "texto": "Sunderland marca",
-     "cuota": 1.5,
-     "p": 0.752,
-     "dato": "marca 1,1 por partido y el rival encaja 1,3",
-     "nota": 0.8153787374927104,
-     "partido": "AC Milan–Sunderland",
-     "hora": "2026-12-10T21:00"
-    }
-   ],
-   "cuota": 2.35
-  },
-  {
    "equipo": "Brighton",
    "liga": "Conference League",
    "partido": "Brighton–Monaco",
@@ -2201,19 +2169,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/413.png"
     },
     {
-     "sel": "1636214|Double Chance|Home/Draw",
-     "texto": "Anderlecht o empate",
-     "cuota": 1.5,
-     "p": 0.79,
-     "dato": "Anderlecht: VDVVV en sus últimos 5",
-     "nota": 0.8817724551261642,
-     "partido": "Anderlecht–1899 Hoffenheim",
-     "hora": "2026-12-10T18:45",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/554.png",
-     "logo_v": "https://media.api-sports.io/football/teams/167.png"
-    },
-    {
      "sel": "1636391|Total - Home|Over 0.5",
      "texto": "Brann marca",
      "cuota": 1.4,
@@ -2225,6 +2180,19 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/319.png",
      "logo_v": "https://media.api-sports.io/football/teams/217.png"
+    },
+    {
+     "sel": "1636477|Total - Away|Over 0.5",
+     "texto": "FK Jablonec marca",
+     "cuota": 1.53,
+     "p": 0.722,
+     "dato": "marca 1,4 por partido y el rival encaja 0,7",
+     "nota": 0.7690127188337302,
+     "partido": "Trabzonspor–FK Jablonec",
+     "hora": "2026-12-10T18:45",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/998.png",
+     "logo_v": "https://media.api-sports.io/football/teams/1122.png"
     },
     {
      "sel": "1636237|Player Fouls Committed|Adam Smith - 1",
@@ -2311,8 +2279,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/415.png"
     }
    ],
-   "cuota": 37.91,
-   "prob": 0.077,
+   "cuota": 38.67,
+   "prob": 0.07,
    "clave": "dia-2026-12-10-b",
    "titulo": "📅 La del jueves · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2562,19 +2530,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/247.png"
     },
     {
-     "sel": "1636214|Double Chance|Home/Draw",
-     "texto": "Anderlecht o empate",
-     "cuota": 1.5,
-     "p": 0.79,
-     "dato": "Anderlecht: VDVVV en sus últimos 5",
-     "nota": 0.8817724551261642,
-     "partido": "Anderlecht–1899 Hoffenheim",
-     "hora": "2026-12-10T18:45",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/554.png",
-     "logo_v": "https://media.api-sports.io/football/teams/167.png"
-    },
-    {
      "sel": "1636417|Away Corners Over/Under|Over 2.5",
      "texto": "Inter Club d'Escaldes: más de 2,5 córners",
      "cuota": 1.62,
@@ -2658,10 +2613,23 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/347.png",
      "logo_v": "https://media.api-sports.io/football/teams/651.png"
+    },
+    {
+     "sel": "1636451|To Win Either Half|Home",
+     "texto": "Mjallby AIF gana alguna de las dos partes",
+     "cuota": 1.8,
+     "p": 0.784,
+     "dato": "Mjallby AIF: VVDDV en sus últimos 5",
+     "nota": 0.9292683725187109,
+     "partido": "Mjallby AIF–Pafos",
+     "hora": "2026-12-10T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/2240.png",
+     "logo_v": "https://media.api-sports.io/football/teams/3403.png"
     }
    ],
-   "cuota": 471.15,
-   "prob": 0.054
+   "cuota": 565.38,
+   "prob": 0.053
   },
   {
    "clave": "todo-2026-12-10-3",
@@ -2763,6 +2731,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/606.png"
     },
     {
+     "sel": "1636391|Total - Home|Over 0.5",
+     "texto": "Brann marca",
+     "cuota": 1.4,
+     "p": 0.762,
+     "dato": "marca 1,8 por partido y el rival encaja 0,8",
+     "nota": 0.7748470039128226,
+     "partido": "Brann–SC Braga",
+     "hora": "2026-12-10T18:45",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/319.png",
+     "logo_v": "https://media.api-sports.io/football/teams/217.png"
+    },
+    {
      "sel": "1636284|Away Player Shots|Ylldren Ibrahimaj - 1",
      "texto": "Ylldren Ibrahimaj: 1+ remate",
      "cuota": 1.62,
@@ -2808,19 +2789,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/567.png"
     },
     {
-     "sel": "1636451|To Win Either Half|Home",
-     "texto": "Mjallby AIF gana alguna de las dos partes",
-     "cuota": 1.8,
-     "p": 0.784,
-     "dato": "Mjallby AIF: VVDDV en sus últimos 5",
-     "nota": 0.9292683725187109,
-     "partido": "Mjallby AIF–Pafos",
-     "hora": "2026-12-10T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/2240.png",
-     "logo_v": "https://media.api-sports.io/football/teams/3403.png"
-    },
-    {
      "sel": "1636403|Total - Home|Over 1.5",
      "texto": "Egnatia Rrogozhinë marca 2 o más",
      "cuota": 1.8,
@@ -2860,8 +2828,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
     }
    ],
-   "cuota": 508.79,
-   "prob": 0.059
+   "cuota": 395.73,
+   "prob": 0.057
   },
   {
    "clave": "todo-2026-12-12",
