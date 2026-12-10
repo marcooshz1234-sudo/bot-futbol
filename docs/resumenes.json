@@ -1,66 +1,4 @@
 {
-  "2026-11-11": {
-    "dia": "2026-11-11",
-    "total": 7,
-    "cuentas": {
-      "verde": 1,
-      "rojo": 2,
-      "pendiente": 4,
-      "sin_datos": 0,
-      "no_jugo": 0,
-      "sin_resolver": 4
-    },
-    "combis": [
-      {
-        "id": "2026-11-11-ganadores-win",
-        "titulo": "🏆 PARTIDOS DE HOY - GANADORES",
-        "estado": "pendiente",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-11-pick-seguro",
-        "titulo": "SL Benfica (fem.) marca 2 o más",
-        "estado": "pendiente",
-        "cuota": 1.5
-      },
-      {
-        "id": "2026-11-11-escalera",
-        "titulo": "🪜 Reto escalera · Día 2/7",
-        "estado": "pendiente",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-11-combi-tres",
-        "titulo": "Vamos con la combi del miércoles familia 🔥",
-        "estado": "pendiente",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-11-pick-seguro-3",
-        "titulo": "Vamos con el pick de la tarde familia 🔥",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-11-combi-tip-1",
-        "titulo": "Combinada que nos gusta mucho familia 🔥",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-11-pick-extra-1",
-        "titulo": "Y para cerrar el día, otro pick que nos gusta mucho 👇",
-        "estado": "verde",
-        "cuota": null
-      }
-    ],
-    "picks": {
-      "verde": 6,
-      "rojo": 3,
-      "total": 9
-    },
-    "texto": "📊 BALANCE DEL MIÉRCOLES: 1 DE 3 EN VERDE 📊\n\n⏳ 🏆 PARTIDOS DE HOY - GANADORES · pendiente\n⏳ Vamos con el pick de hoy familia 🔥 · pendiente\n⏳ 🪜 Reto escalera · Día 2/7 · pendiente\n⏳ Vamos con la combi del miércoles familia 🔥 · pendiente\n❌ Vamos con el pick de la tarde familia 🔥\n❌ Combinada que nos gusta mucho familia 🔥\n✅ Y para cerrar el día, otro pick que nos gusta mucho 👇\n\n✅ 1 acertadas · ❌ 2 falladas · ⏳ 4 sin resolver"
-  },
   "2026-11-12": {
     "dia": "2026-11-12",
     "total": 20,
@@ -5332,5 +5270,31 @@
       "total": 112
     },
     "texto": "📊 BALANCE DEL JUEVES: 5 DE 33 EN VERDE 📊\n\n❌ 🧨 LA CENTENARIA x22,79 🧨 · 22,79\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 36,00\n✅ ⚽ AMBOS MARCAN HOY ⚽\n✅ 🥊 EL DUELO DE TIROS 🥊 · 4,09\n❌ 🧨 COMBI x37,91 🧨 · 37,91\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 15,43\n❌ 🧨 COMBI x176 🧨\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 52,97\n❌ 🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽\n❌ 🧨 COMBI POR 39,21 🧨 · 39,21\n❌ 💰🚀 COMBI POR 24,46 💰🚀 · 24,46\n❌ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 40,53\n❌ 🤑 LA DE x39,58 🤑 · 39,58\n❌ Ferencváros o empate · 1,40\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 21,99\n✅ El Lugano marca · 1,40\n❌ Vamos con la combi del jueves familia 🔥\n❌ 🧨 LA CENTENARIA x90,76 🧨 · 90,76\n❌ 💥 COMBI AZ ALKMAAR – STURM GRAZ 💥 · 3,67\n❌ ⚡ COMBI AZ ALKMAAR – STURM GRAZ ⚡ · 3,65\n❌ 🏆⚽ COPAS EUROPEAS · 12 PICKS PARA HOY 🍀 (2/3)\n❌ 🎰 LA DE x51,44 🎰 · 51,44\n❌ 🔥 COMBI RED BULL SALZBURG – SPARTA PRAHA 🔥 · 2,52\n✅ Uno más para la noche europea 👀 · 1,44\n❌ 🤑 LA LOCURA DE x192 🤑\n❌ 🏆⚽ COPAS EUROPEAS · 10 PICKS PARA HOY 🍀 (3/3)\n❌ 🚨 COMBI RED BULL SALZBURG – SPARTA PRAHA 🚨 · 2,52\n❌ Combi de 3 picks\n❌ 🤑💸 LA CENTENARIA x106 🤑💸\n❌ 🤑 LA DE x50,18 🤑 · 50,18\n❌ 🧨 LA LOCURA DE x315 🧨\n✅ Último de la noche europea 👀 · 1,53\n⏳ 🤑💸 LA DE x62,62 🤑💸 · 62,62 · pendiente\n⏳ 🎰 COMBI x305 🎰 · pendiente\n⏳ 💶 RETO: DE 1€ A 505€ 💶 · pendiente\n⏳ 🎯 COMBI DE TIROS · UDINESE vs FROSINONE 🎯 · 3,18 · pendiente\n⏳ 🤑💸 LA CENTENARIA x57,32 🤑💸 · 57,32 · pendiente\n\n✅ 5 acertadas · ❌ 28 falladas · ⏳ 5 sin resolver"
+  },
+  "2026-12-11": {
+    "dia": "2026-12-11",
+    "total": 1,
+    "cuentas": {
+      "verde": 0,
+      "rojo": 0,
+      "pendiente": 1,
+      "sin_datos": 0,
+      "no_jugo": 0,
+      "sin_resolver": 1
+    },
+    "combis": [
+      {
+        "id": "2026-12-11-loca-th-0030-x100",
+        "titulo": "🤑 COMBI POR 107 🤑",
+        "estado": "pendiente",
+        "cuota": null
+      }
+    ],
+    "picks": {
+      "verde": 0,
+      "rojo": 0,
+      "total": 7
+    },
+    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 107 🤑 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
   }
 }
