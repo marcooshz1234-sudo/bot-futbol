@@ -1,10 +1,10 @@
 # 1899 Hoffenheim – Bayern München
 **Bundesliga** · Regular Season - 13 · 13/12/2026 17:30 (hora España) · SNP Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:59_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **4.75**  ·  X **4.33**  ·  2 **1.65**
 - **Doble oportunidad:** 1X **2.25**  ·  12 **1.20**  ·  X2 **1.18**
@@ -75,58 +75,59 @@ _Actualizadas: 10/12 10:59_
 ## Estadísticas de equipo
 | | 1899 Hoffenheim (total) | 1899 Hoffenheim en casa | Bayern München (total) | Bayern München fuera |
 |---|---|---|---|---|
-| Partidos analizados | 19 | 9 | 21 | 10 |
-| Forma (últimos 5) | EDVDV | DVVVV | DVVED | EDVVV |
-| Balance | 7V 3E 9D | 5V 0E 4D | 12V 7E 2D | 5V 4E 1D |
-| Goles a favor / partido | 1,63 | 2,11 | 3,00 | 1,90 |
-| Goles en contra / partido | 1,63 | 1,78 | 1,19 | 1,10 |
-| Goles a favor 1ª parte | 0,74 | 0,67 | 1,14 | 0,70 |
-| Goles a favor 2ª parte | 0,89 | 1,44 | 1,86 | 1,20 |
-| Goles en contra 1ª parte | 0,63 | 0,67 | 0,52 | 0,40 |
+| Partidos analizados | 20 | 9 | 21 | 10 |
+| Forma (últimos 5) | VEDVD | DVVVV | DVVED | EDVVV |
+| Balance | 8V 3E 9D | 5V 0E 4D | 12V 7E 2D | 5V 4E 1D |
+| Goles a favor / partido | 1,75 | 2,11 | 3,00 | 1,90 |
+| Goles en contra / partido | 1,60 | 1,78 | 1,19 | 1,10 |
+| Goles a favor 1ª parte | 0,85 | 0,67 | 1,14 | 0,70 |
+| Goles a favor 2ª parte | 0,90 | 1,44 | 1,86 | 1,20 |
+| Goles en contra 1ª parte | 0,60 | 0,67 | 0,52 | 0,40 |
 | Goles en contra 2ª parte | 1,00 | 1,11 | 0,67 | 0,70 |
 | Más de 1,5 goles | 95% | 100% | 86% | 80% |
-| Más de 2,5 goles | 68% | 100% | 76% | 70% |
-| Más de 3,5 goles | 42% | 56% | 62% | 40% |
-| Ambos marcan | 63% | 67% | 71% | 70% |
-| Portería a cero | 16% | 22% | 29% | 30% |
-| Se queda sin marcar | 21% | 11% | 10% | 20% |
-| xG a favor | 1,74 | 1,93 | 2,82 | 2,48 |
-| xG en contra | 1,60 | 1,80 | 1,07 | 1,06 |
-| Tiros / partido | 17,6 | 17,9 | 21,6 | 20,5 |
-| Tiros a puerta / partido | 5,3 | 5,9 | 8,4 | 6,8 |
-| Tiros recibidos | 14,1 | 14,7 | 9,7 | 9,5 |
-| Tiros a puerta recibidos | 4,5 | 4,6 | 3,4 | 2,9 |
+| Más de 2,5 goles | 70% | 100% | 76% | 70% |
+| Más de 3,5 goles | 45% | 56% | 62% | 40% |
+| Ambos marcan | 65% | 67% | 71% | 70% |
+| Portería a cero | 15% | 22% | 29% | 30% |
+| Se queda sin marcar | 20% | 11% | 10% | 20% |
+| xG a favor | 1,81 | 1,93 | 2,82 | 2,48 |
+| xG en contra | 1,59 | 1,80 | 1,07 | 1,06 |
+| Tiros / partido | 17,9 | 17,9 | 21,6 | 20,5 |
+| Tiros a puerta / partido | 5,8 | 5,9 | 8,4 | 6,8 |
+| Tiros recibidos | 14,0 | 14,7 | 9,7 | 9,5 |
+| Tiros a puerta recibidos | 4,4 | 4,6 | 3,4 | 2,9 |
 | Posesión media % | 55 | 51 | 64 | 68 |
-| Córners a favor | 7,3 | 7,7 | 7,5 | 7,8 |
+| Córners a favor | 7,2 | 7,7 | 7,5 | 7,8 |
 | Córners en contra | 5,1 | 5,0 | 3,0 | 3,8 |
 | Córners a favor 1ª parte | 2,8 | 3,7 | 3,4 | 3,7 |
-| Córners a favor 2ª parte | 4,4 | 4,0 | 4,0 | 4,1 |
-| Córners totales del partido | 12,4 | 12,7 | 10,5 | 11,6 |
+| Córners a favor 2ª parte | 4,3 | 4,0 | 4,0 | 4,1 |
+| Córners totales del partido | 12,3 | 12,7 | 10,5 | 11,6 |
 | Córners totales 1ª parte | 4,7 | 5,2 | 4,9 | 5,6 |
-| Córners totales 2ª parte | 7,6 | 7,4 | 5,7 | 6,0 |
-| Más de 8,5 córners | 89% | 89% | 57% | 60% |
-| Más de 9,5 córners | 84% | 89% | 52% | 60% |
-| Más de 10,5 córners | 68% | 67% | 52% | 60% |
+| Córners totales 2ª parte | 7,5 | 7,4 | 5,7 | 6,0 |
+| Más de 8,5 córners | 90% | 89% | 57% | 60% |
+| Más de 9,5 córners | 85% | 89% | 52% | 60% |
+| Más de 10,5 córners | 70% | 67% | 52% | 60% |
 | Faltas cometidas | 13,7 | 13,8 | 8,7 | 8,4 |
-| Faltas recibidas | 10,2 | 9,8 | 8,1 | 8,9 |
+| Faltas recibidas | 10,1 | 9,8 | 8,1 | 8,9 |
 | Amarillas propias | 1,9 | 2,0 | 1,0 | 1,1 |
 | Amarillas del rival | 1,9 | 1,7 | 1,6 | 1,6 |
-| Rojas / partido | 0,21 | 0,33 | 0,10 | 0,20 |
+| Rojas / partido | 0,20 | 0,33 | 0,10 | 0,20 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles 1899 Hoffenheim | Recibe 1899 Hoffenheim | Tarjetas 1899 Hoffenheim | Goles Bayern München | Recibe Bayern München | Tarjetas Bayern München |
 |---|---|---|---|---|---|---|
-| 1-15' | 6 | 2 | 2 | 8 | 5 | 1 |
-| 16-30' | 3 | 6 | 4 | 9 | 2 | 0 |
-| 31-45' | 5 | 4 | 7 | 7 | 4 | 3 |
-| 46-60' | 5 | 5 | 3 | 13 | 2 | 5 |
+| 1-15' | 6 | 2 | 3 | 8 | 5 | 1 |
+| 16-30' | 5 | 6 | 4 | 9 | 2 | 0 |
+| 31-45' | 6 | 4 | 7 | 7 | 4 | 3 |
+| 46-60' | 6 | 5 | 3 | 13 | 2 | 5 |
 | 61-75' | 5 | 5 | 11 | 13 | 5 | 8 |
-| 76-90' | 7 | 9 | 16 | 13 | 7 | 7 |
+| 76-90' | 7 | 10 | 16 | 13 | 7 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**1899 Hoffenheim:** Bernardo (baja, Muscle Injury); N. De Cat (baja, Knee Injury); V. Gendrey (baja, Ankle Injury); A. Hajdari (baja, Foot Injury); O. Kabak (baja, Red Card); A. Kramaric (baja, Injury)
+**Bayern München:** S. Gnabry (baja, Muscle Injury); H. Kane (baja, Ankle Injury); J. Kimmich (baja, Red Card); K. Laimer (baja, Ankle Injury); J. Musiala (baja, Muscle Injury); M. Neuer (baja, Foot Injury); I. Saibari (baja, Ankle Injury); M. Olise (duda, Foot Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-02-08 · Bundesliga: Bayern München 5-1 1899 Hoffenheim
@@ -139,34 +140,34 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de 1899 Hoffenheim
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Europa League | Anderlecht 1-4 1899 Hoffenheim | fuera | 6-5 | 25 (15) - 12 (2) | 1-0 |
 | 2026-12-05 | Bundesliga | SC Freiburg 1-1 1899 Hoffenheim | fuera | 5-3 | 12 (2) - 14 (7) | 1-3 |
 | 2026-11-29 | Bundesliga | 1899 Hoffenheim 0-4 FC Augsburg | casa | 8-7 | 13 (4) - 19 (8) | 0-2 |
 | 2026-11-26 | Europa League | 1899 Hoffenheim 3-1 Sturm Graz | casa | 10-4 | 24 (7) - 12 (6) | 0-3 |
 | 2026-11-21 | Bundesliga | Eintracht Frankfurt 1-0 1899 Hoffenheim | fuera | 5-9 | 16 (4) - 21 (6) | 2-2 |
 | 2026-11-08 | Bundesliga | 1899 Hoffenheim 2-1 FC Schalke 04 | casa | 6-4 | 15 (7) - 23 (6) | 0-2 |
-| 2026-11-05 | Europa League | Crystal Palace 1-1 1899 Hoffenheim | fuera | 5-5 | 15 (5) - 13 (5) | 3-5 |
 
 ## Jugadores de 1899 Hoffenheim
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| L. Avdullahu | M | 19 | 1720 | 1 | 0 | 8 | 0,4 | 3 | 0,2 | 26 | 11 | 0,6 | 4 | 0 |
-| O. Baumann | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
-| V. Coufal | D | 17 | 1464 | 0 | 3 | 2 | 0,1 | 0 | 0,0 | 11 | 18 | 1,1 | 3 | 0 |
-| O. Kabak | D | 16 | 1346 | 1 | 0 | 19 | 1,2 | 3 | 0,2 | 36 | 8 | 0,5 | 5 | 1 |
-| K. Machida | D | 16 | 1263 | 1 | 0 | 7 | 0,4 | 1 | 0,1 | 25 | 3 | 0,2 | 3 | 0 |
-| W. Burger | M | 16 | 1226 | 1 | 0 | 19 | 1,2 | 6 | 0,4 | 16 | 16 | 1,0 | 7 | 0 |
-| A. Daghim | M | 19 | 1164 | 4 | 2 | 21 | 1,1 | 7 | 0,4 | 18 | 16 | 0,8 | 1 | 0 |
-| A. Hložek | F | 18 | 1029 | 5 | 1 | 43 | 2,4 | 17 | 0,9 | 16 | 13 | 0,7 | 1 | 0 |
-| T. Lemperle | F | 17 | 1028 | 2 | 3 | 23 | 1,4 | 9 | 0,5 | 27 | 5 | 0,3 | 1 | 0 |
-| M. Rots | D | 16 | 1008 | 0 | 0 | 10 | 0,6 | 3 | 0,2 | 13 | 9 | 0,6 | 1 | 1 |
-| A. Prass | M | 12 | 953 | 3 | 1 | 21 | 1,8 | 8 | 0,7 | 8 | 10 | 0,8 | 1 | 1 |
-| F. Asllani | M | 16 | 919 | 2 | 3 | 35 | 2,2 | 11 | 0,7 | 16 | 20 | 1,2 | 2 | 0 |
+| L. Avdullahu | M | 20 | 1810 | 1 | 0 | 11 | 0,6 | 5 | 0,2 | 28 | 12 | 0,6 | 4 | 0 |
+| O. Baumann | G | 18 | 1620 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| V. Coufal | D | 18 | 1554 | 0 | 3 | 2 | 0,1 | 0 | 0,0 | 13 | 18 | 1,0 | 3 | 0 |
+| O. Kabak | D | 17 | 1436 | 1 | 0 | 20 | 1,2 | 3 | 0,2 | 36 | 8 | 0,5 | 5 | 1 |
+| K. Machida | D | 17 | 1336 | 1 | 0 | 7 | 0,4 | 1 | 0,1 | 26 | 3 | 0,2 | 4 | 0 |
+| W. Burger | M | 17 | 1243 | 1 | 0 | 19 | 1,1 | 6 | 0,4 | 16 | 16 | 0,9 | 7 | 0 |
+| A. Daghim | M | 20 | 1228 | 4 | 2 | 21 | 1,1 | 7 | 0,3 | 21 | 16 | 0,8 | 1 | 0 |
+| M. Rots | D | 17 | 1098 | 0 | 0 | 10 | 0,6 | 3 | 0,2 | 14 | 11 | 0,6 | 1 | 1 |
+| A. Hložek | F | 19 | 1093 | 6 | 2 | 46 | 2,4 | 20 | 1,1 | 16 | 13 | 0,7 | 1 | 0 |
+| T. Lemperle | F | 18 | 1054 | 2 | 3 | 24 | 1,3 | 10 | 0,6 | 29 | 5 | 0,3 | 1 | 0 |
+| A. Prass | M | 13 | 1043 | 3 | 3 | 25 | 1,9 | 11 | 0,8 | 8 | 11 | 0,8 | 1 | 1 |
+| F. Asllani | F | 17 | 998 | 5 | 4 | 41 | 2,4 | 16 | 0,9 | 16 | 21 | 1,2 | 2 | 0 |
 | A. Kramarić | M | 18 | 895 | 2 | 4 | 22 | 1,2 | 9 | 0,5 | 2 | 5 | 0,3 | 2 | 0 |
-| B. Conté | M | 16 | 735 | 3 | 3 | 22 | 1,4 | 6 | 0,4 | 8 | 18 | 1,1 | 0 | 0 |
+| B. Conté | M | 17 | 808 | 3 | 3 | 23 | 1,4 | 6 | 0,4 | 9 | 20 | 1,2 | 0 | 0 |
 | Bernardo | D | 9 | 567 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 9 | 4 | 0,4 | 2 | 1 |
-| P. Wimmer | M | 9 | 502 | 2 | 1 | 16 | 1,8 | 8 | 0,9 | 8 | 9 | 1,0 | 0 | 0 |
+| P. Wimmer | M | 10 | 528 | 2 | 1 | 17 | 1,7 | 9 | 0,9 | 8 | 9 | 0,9 | 0 | 0 |
 | Albian Hajdari | D | 6 | 447 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 10 | 3 | 0,5 | 1 | 0 |
-| R. Hranáč | D | 8 | 375 | 0 | 0 | 6 | 0,8 | 1 | 0,1 | 5 | 3 | 0,4 | 0 | 0 |
+| R. Hranáč | D | 9 | 392 | 0 | 0 | 6 | 0,7 | 1 | 0,1 | 5 | 3 | 0,3 | 0 | 0 |
 | Natnael Abraha | D | 4 | 216 | 0 | 0 | 4 | 1,0 | 2 | 0,5 | 1 | 1 | 0,2 | 0 | 0 |
 | L. Philipp | G | 2 | 210 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 

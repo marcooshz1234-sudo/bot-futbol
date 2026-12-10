@@ -1,10 +1,10 @@
 # Eibar – Sporting Gijon
 **Segunda División** · Regular Season - 18 · 13/12/2026 14:00 (hora España) · Estadio Municipal de Ipurua
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 15:24_
+_Actualizadas: 10/12 22:03_
 
 - **1X2:** 1 **1.91**  ·  X **3.30**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.28**  ·  X2 **2.05**

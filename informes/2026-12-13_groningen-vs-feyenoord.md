@@ -1,10 +1,10 @@
 # Groningen – Feyenoord
 **Eredivisie** · Regular Season - 16 · 13/12/2026 14:30 (hora España) · Euroborg
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:58_
+_Actualizadas: 10/12 22:03_
 
 - **1X2:** 1 **3.50**  ·  X **3.90**  ·  2 **1.95**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.25**  ·  X2 **1.33**
@@ -113,7 +113,8 @@ _Actualizadas: 10/12 10:58_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Groningen:** M. Csinger (baja, Inactive); T. Hernes (baja, Injury); R. Janse (baja, Knee Injury - ACL); M. Jeng (baja, Leg Injury); D. van der Werff (duda, Injury)
+**Feyenoord:** T. Beelen (baja, Broken Leg); J. Bos (baja, Knee Injury); A. Hadj Moussa (baja, Inactive); B. Nieuwkoop (baja, Knee Injury); J. St. Juste (baja, Leg Injury); T. Wessels (baja, Knee Injury); T. Kraaijeveld (duda, Injury); D. Slory (duda, Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-04-25 · Eredivisie: Feyenoord 3-1 Groningen

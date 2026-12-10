@@ -1,12 +1,12 @@
 # Ipswich – Newcastle
 **Premier League** · Regular Season - 15 · 12/12/2026 16:00 (hora España) · Portman Road Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:57_
+_Actualizadas: 10/12 22:02_
 
-- **1X2:** 1 **3.60**  ·  X **3.70**  ·  2 **2.00**
+- **1X2:** 1 **3.60**  ·  X **3.60**  ·  2 **2.00**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.28**  ·  X2 **1.28**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
@@ -25,7 +25,7 @@ _Actualizadas: 10/12 10:57_
     - 2,5: más **6.50** · menos **1.11**
 - **Goles del visitante:**
     - 0,5: más **1.14** · menos **5.50**
-    - 1,5: más **1.80** · menos **1.91**
+    - 1,5: más **1.73** · menos **2.00**
     - 2,5: más **3.50** · menos **1.28**
     - 3,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
@@ -44,7 +44,7 @@ _Actualizadas: 10/12 10:57_
 - **To Win Either Half:** 1 **2.10**  ·  2 **1.50**
 - **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **2.62**
 - **Win Both Halves:** 1 **13.00**  ·  2 **6.00**
-- **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **3.50**  ·  Home/No **7.00**  ·  Draw/No **15.00**  ·  Away/No **4.00**
+- **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **3.50**  ·  Home/No **8.00**  ·  Draw/No **15.00**  ·  Away/No **4.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **3.00**
 - **Home Corners Over/Under:**
     - 3,5: más **1.62** · menos **2.20**

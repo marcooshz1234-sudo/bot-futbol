@@ -1,7 +1,7 @@
 # FC Midtjylland – HNK Hajduk Split
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · MCH Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | FC Midtjylland (total) | FC Midtjylland en casa | HNK Hajduk Split (total) | HNK Hajduk Split fuera |
 |---|---|---|---|---|
-| Partidos analizados | 10 | 5 | 12 | 6 |
-| Forma (últimos 5) | VDDEV | DDVVD | DDVVV | DVVVD |
-| Balance | 5V 1E 4D | 2V 0E 3D | 7V 1E 4D | 3V 0E 3D |
-| Goles a favor / partido | 1,50 | 1,20 | 1,83 | 1,67 |
-| Goles en contra / partido | 1,40 | 2,20 | 1,17 | 1,50 |
-| Goles a favor 1ª parte | 0,70 | 0,60 | 0,67 | 0,83 |
-| Goles a favor 2ª parte | 0,80 | 0,60 | 1,17 | 0,83 |
-| Goles en contra 1ª parte | 0,50 | 0,40 | 0,33 | 0,33 |
-| Goles en contra 2ª parte | 0,90 | 1,80 | 0,83 | 1,17 |
-| Más de 1,5 goles | 80% | 80% | 83% | 67% |
-| Más de 2,5 goles | 30% | 40% | 50% | 50% |
-| Más de 3,5 goles | 30% | 40% | 33% | 33% |
-| Ambos marcan | 40% | 40% | 42% | 50% |
-| Portería a cero | 30% | 20% | 33% | 17% |
-| Se queda sin marcar | 30% | 40% | 25% | 33% |
-| xG a favor | 2,00 | 2,29 | 1,49 | 1,34 |
-| xG en contra | 1,72 | 2,71 | 1,09 | 0,76 |
-| Tiros / partido | 14,5 | 15,5 | 11,5 | 12,7 |
-| Tiros a puerta / partido | 6,5 | 6,2 | 4,4 | 4,2 |
-| Tiros recibidos | 12,9 | 15,5 | 12,0 | 12,3 |
-| Tiros a puerta recibidos | 4,6 | 5,8 | 3,4 | 3,5 |
+| Partidos analizados | 11 | 5 | 12 | 6 |
+| Forma (últimos 5) | VVDDE | DDVVD | DDVVV | DVVVD |
+| Balance | 6V 1E 4D | 2V 0E 3D | 7V 1E 4D | 3V 0E 3D |
+| Goles a favor / partido | 1,73 | 1,20 | 1,83 | 1,67 |
+| Goles en contra / partido | 1,27 | 2,20 | 1,17 | 1,50 |
+| Goles a favor 1ª parte | 0,73 | 0,60 | 0,67 | 0,83 |
+| Goles a favor 2ª parte | 1,00 | 0,60 | 1,17 | 0,83 |
+| Goles en contra 1ª parte | 0,45 | 0,40 | 0,33 | 0,33 |
+| Goles en contra 2ª parte | 0,82 | 1,80 | 0,83 | 1,17 |
+| Más de 1,5 goles | 82% | 80% | 83% | 67% |
+| Más de 2,5 goles | 36% | 40% | 50% | 50% |
+| Más de 3,5 goles | 36% | 40% | 33% | 33% |
+| Ambos marcan | 36% | 40% | 42% | 50% |
+| Portería a cero | 36% | 20% | 33% | 17% |
+| Se queda sin marcar | 27% | 40% | 25% | 33% |
+| xG a favor | 2,10 | 2,29 | 1,49 | 1,34 |
+| xG en contra | 1,43 | 2,71 | 1,09 | 0,76 |
+| Tiros / partido | 15,0 | 15,5 | 11,5 | 12,7 |
+| Tiros a puerta / partido | 6,8 | 6,2 | 4,4 | 4,2 |
+| Tiros recibidos | 12,1 | 15,5 | 12,0 | 12,3 |
+| Tiros a puerta recibidos | 4,2 | 5,8 | 3,4 | 3,5 |
 | Posesión media % | 52 | 48 | 52 | 49 |
-| Córners a favor | 4,4 | 3,6 | 4,3 | 3,3 |
-| Córners en contra | 3,4 | 4,4 | 2,8 | 1,5 |
-| Córners a favor 1ª parte | 2,2 | 1,8 | 1,8 | 1,3 |
-| Córners a favor 2ª parte | 2,2 | 1,8 | 0,8 | 0,8 |
-| Córners totales del partido | 7,8 | 8,0 | 7,1 | 4,8 |
-| Córners totales 1ª parte | 4,0 | 4,4 | 2,8 | 1,8 |
-| Córners totales 2ª parte | 3,8 | 3,6 | 1,5 | 1,3 |
-| Más de 8,5 córners | 70% | 80% | 42% | 17% |
-| Más de 9,5 córners | 30% | 20% | 25% | 0% |
-| Más de 10,5 córners | 20% | 20% | 25% | 0% |
-| Faltas cometidas | 15,5 | 15,2 | 18,8 | 20,0 |
-| Faltas recibidas | 12,2 | 12,0 | 14,2 | 17,8 |
-| Amarillas propias | 1,8 | 2,4 | 2,2 | 2,2 |
-| Amarillas del rival | 2,0 | 2,0 | 1,9 | 2,5 |
-| Rojas / partido | 0,30 | 0,40 | 0,08 | 0,00 |
+| Córners a favor | 4,7 | 3,6 | 4,3 | 3,3 |
+| Córners en contra | 3,2 | 4,4 | 2,8 | 1,5 |
+| Córners a favor 1ª parte | 2,5 | 1,8 | 1,8 | 1,3 |
+| Córners a favor 2ª parte | 2,3 | 1,8 | 0,8 | 0,8 |
+| Córners totales del partido | 7,9 | 8,0 | 7,1 | 4,8 |
+| Córners totales 1ª parte | 4,2 | 4,4 | 2,8 | 1,8 |
+| Córners totales 2ª parte | 3,7 | 3,6 | 1,5 | 1,3 |
+| Más de 8,5 córners | 73% | 80% | 42% | 17% |
+| Más de 9,5 córners | 27% | 20% | 25% | 0% |
+| Más de 10,5 córners | 18% | 20% | 25% | 0% |
+| Faltas cometidas | 16,0 | 15,2 | 18,8 | 20,0 |
+| Faltas recibidas | 11,9 | 12,0 | 14,2 | 17,8 |
+| Amarillas propias | 1,9 | 2,4 | 2,2 | 2,2 |
+| Amarillas del rival | 1,8 | 2,0 | 1,9 | 2,5 |
+| Rojas / partido | 0,27 | 0,40 | 0,08 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles FC Midtjylland | Recibe FC Midtjylland | Tarjetas FC Midtjylland | Goles HNK Hajduk Split | Recibe HNK Hajduk Split | Tarjetas HNK Hajduk Split |
 |---|---|---|---|---|---|---|
 | 1-15' | 0 | 2 | 1 | 2 | 0 | 1 |
-| 16-30' | 5 | 2 | 3 | 3 | 1 | 2 |
-| 31-45' | 2 | 1 | 6 | 3 | 3 | 3 |
-| 46-60' | 4 | 3 | 7 | 6 | 4 | 7 |
+| 16-30' | 6 | 2 | 4 | 3 | 1 | 2 |
+| 31-45' | 2 | 1 | 7 | 3 | 3 | 3 |
+| 46-60' | 5 | 3 | 8 | 6 | 4 | 7 |
 | 61-75' | 0 | 4 | 4 | 5 | 0 | 4 |
-| 76-90' | 4 | 3 | 0 | 3 | 8 | 10 |
+| 76-90' | 6 | 3 | 0 | 3 | 8 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -68,36 +68,36 @@ _Sin precedentes recientes._
 ## Últimos partidos de FC Midtjylland
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Conference League | Lincoln Red Imps FC 0-4 FC Midtjylland | fuera | 8-1 | 19 (9) - 6 (1) | 3-0 |
 | 2026-11-26 | Conference League | Pafos 0-2 FC Midtjylland | fuera | 5-5 | 15 (9) - 14 (3) | 2-3 |
 | 2026-11-05 | Conference League | FC Midtjylland 1-6 Ajax | casa | 1-8 | 10 (4) - 24 (11) | 3-0 |
 | 2026-10-22 | Conference League | FC Midtjylland 0-1 St. Truiden | casa | 6-7 | 19 (4) - 18 (7) | 1-2 |
 | 2026-10-15 | Conference League | Egnatia Rrogozhinë 1-1 FC Midtjylland | fuera | 6-2 | 13 (5) - 12 (5) | 0-1 |
 | 2026-08-27 | Conference League | HNK Rijeka 1-4 FC Midtjylland | fuera | 7-2 | 19 (8) - 9 (4) | 1-3 |
-| 2026-08-20 | Conference League | FC Midtjylland 2-0 HNK Rijeka | casa | 5-4 | 18 (10) - 9 (1) | 1-3 |
 
 ## Jugadores de FC Midtjylland
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M. Bech | D | 8 | 725 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 11 | 3 | 0,4 | 1 | 0 |
-| R. Kristensen | D | 8 | 725 | 0 | 2 | 2 | 0,2 | 0 | 0,0 | 8 | 3 | 0,4 | 0 | 0 |
-| S. Johannesen | M | 8 | 499 | 2 | 1 | 4 | 0,5 | 4 | 0,5 | 6 | 16 | 2,0 | 2 | 0 |
-| P. Bravo | M | 7 | 495 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 13 | 1 | 0,1 | 2 | 0 |
-| E. Ólafsson | G | 5 | 455 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,8 | 0 | 0 |
+| M. Bech | D | 9 | 815 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 12 | 4 | 0,4 | 1 | 0 |
+| R. Kristensen | D | 9 | 758 | 1 | 2 | 4 | 0,4 | 1 | 0,1 | 9 | 3 | 0,3 | 0 | 0 |
+| P. Bravo | M | 8 | 585 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 13 | 1 | 0,1 | 2 | 0 |
+| E. Ólafsson | G | 6 | 545 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,7 | 0 | 0 |
+| S. Johannesen | M | 9 | 544 | 2 | 2 | 4 | 0,4 | 4 | 0,4 | 9 | 16 | 1,8 | 2 | 0 |
 | Philip Billing | M | 6 | 431 | 0 | 0 | 4 | 0,7 | 1 | 0,2 | 8 | 4 | 0,7 | 0 | 0 |
 | Denil Castillo | F | 6 | 411 | 0 | 1 | 6 | 1,0 | 2 | 0,3 | 8 | 16 | 2,7 | 2 | 0 |
+| F. Etim | F | 8 | 365 | 2 | 0 | 7 | 0,9 | 6 | 0,8 | 12 | 5 | 0,6 | 0 | 0 |
 | Gue-sung Cho | F | 7 | 350 | 3 | 0 | 7 | 1,0 | 4 | 0,6 | 6 | 5 | 0,7 | 0 | 0 |
-| O. Diao | D | 4 | 300 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 1 | 0,2 | 0 | 0 |
+| O. Diao | D | 5 | 345 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 6 | 2 | 0,4 | 1 | 0 |
+| K. WÃ¤tjen | M | 7 | 338 | 0 | 0 | 3 | 0,4 | 2 | 0,3 | 5 | 2 | 0,3 | 2 | 1 |
 | J. Emefile | M | 4 | 297 | 0 | 0 | 3 | 0,8 | 1 | 0,2 | 7 | 4 | 1,0 | 0 | 0 |
-| Kjell Wätjen | M | 6 | 293 | 0 | 0 | 2 | 0,3 | 1 | 0,2 | 5 | 1 | 0,2 | 2 | 1 |
-| F. Etim | F | 7 | 287 | 1 | 0 | 6 | 0,9 | 5 | 0,7 | 11 | 2 | 0,3 | 0 | 0 |
+| V. Bak Jensen | M | 4 | 291 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 0 | 0,0 | 1 | 0 |
+| S. Iheanacho | F | 9 | 280 | 3 | 0 | 9 | 1,0 | 6 | 0,7 | 10 | 4 | 0,4 | 0 | 0 |
 | Nordin Bakker | G | 3 | 270 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,3 | 0 | 0 |
-| S. Iheanacho | F | 8 | 268 | 2 | 0 | 8 | 1,0 | 5 | 0,6 | 9 | 4 | 0,5 | 0 | 0 |
+| M. Rajović | F | 4 | 261 | 2 | 1 | 15 | 3,8 | 9 | 2,2 | 2 | 2 | 0,5 | 0 | 0 |
 | Darío Osorio | M | 4 | 245 | 1 | 1 | 6 | 1,5 | 2 | 0,5 | 3 | 8 | 2,0 | 1 | 0 |
 | Valdemar Byskov | M | 4 | 238 | 1 | 0 | 5 | 1,2 | 5 | 1,2 | 1 | 3 | 0,8 | 0 | 0 |
-| Franculino Djú | F | 4 | 225 | 2 | 2 | 4 | 1,0 | 4 | 1,0 | 3 | 1 | 0,2 | 0 | 0 |
-| V. Bak Jensen | D | 3 | 201 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 0 | 0,0 | 0 | 0 |
-| Magnus Jensen | D | 2 | 180 | 1 | 0 | 4 | 2,0 | 3 | 1,5 | 4 | 1 | 0,5 | 0 | 0 |
-| Hong Hyun-Seok | M | 4 | 172 | 0 | 0 | 2 | 0,5 | 1 | 0,2 | 0 | 2 | 0,5 | 0 | 0 |
+| M. Erlić | D | 4 | 230 | 0 | 0 | 4 | 1,0 | 2 | 0,5 | 4 | 1 | 0,2 | 1 | 0 |
+| M. Jensen | D | 3 | 225 | 1 | 0 | 4 | 1,3 | 3 | 1,0 | 4 | 1 | 0,3 | 0 | 0 |
 
 ## Últimos partidos de HNK Hajduk Split
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

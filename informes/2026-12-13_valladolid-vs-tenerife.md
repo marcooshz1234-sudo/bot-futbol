@@ -1,10 +1,10 @@
 # Valladolid – Tenerife
 **Segunda División** · Regular Season - 18 · 13/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 15:24_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **1.95**  ·  X **3.25**  ·  2 **4.10**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.33**  ·  X2 **1.80**

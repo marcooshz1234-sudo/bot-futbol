@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-10 15:26",
- "picks_usados": 782,
- "aciertos": 484,
+ "generado": "2026-12-10 22:06",
+ "picks_usados": 789,
+ "aciertos": 490,
  "prometido_medio": 0.706,
- "implicita_media": 0.694,
+ "implicita_media": 0.693,
  "w_frecuencia": 0.35,
  "tipos": {
   "jugador:None": {
@@ -11,56 +11,56 @@
    "n": 1,
    "partidos": 0.1,
    "aciertos": 1,
-   "prometido": 0.881,
+   "prometido": 0.88,
    "cuota_implicita": 0.752
   },
   "goles": {
-   "ajuste": -0.0226,
-   "n": 258,
-   "partidos": 72.7,
-   "aciertos": 166,
-   "prometido": 0.727,
-   "cuota_implicita": 0.708
+   "ajuste": -0.0147,
+   "n": 260,
+   "partidos": 74.7,
+   "aciertos": 168,
+   "prometido": 0.728,
+   "cuota_implicita": 0.707
   },
   "resultado": {
-   "ajuste": -0.0341,
-   "n": 153,
-   "partidos": 52.0,
-   "aciertos": 95,
-   "prometido": 0.705,
-   "cuota_implicita": 0.657
+   "ajuste": -0.0353,
+   "n": 155,
+   "partidos": 54.0,
+   "aciertos": 96,
+   "prometido": 0.703,
+   "cuota_implicita": 0.655
   },
   "tiros": {
    "ajuste": -0.0614,
    "n": 15,
    "partidos": 5.4,
    "aciertos": 8,
-   "prometido": 0.733,
+   "prometido": 0.732,
    "cuota_implicita": 0.622
   },
   "tarjetas": {
-   "ajuste": -0.1095,
-   "n": 43,
-   "partidos": 20.3,
-   "aciertos": 23,
-   "prometido": 0.742,
+   "ajuste": -0.0957,
+   "n": 44,
+   "partidos": 21.3,
+   "aciertos": 24,
+   "prometido": 0.736,
    "cuota_implicita": 0.635
   },
   "jugador:tiros": {
-   "ajuste": -0.0093,
+   "ajuste": -0.0101,
    "n": 72,
    "partidos": 26.9,
    "aciertos": 50,
-   "prometido": 0.71,
+   "prometido": 0.714,
    "cuota_implicita": 0.744
   },
   "corners": {
-   "ajuste": -0.0194,
-   "n": 47,
-   "partidos": 24.7,
-   "aciertos": 26,
-   "prometido": 0.697,
-   "cuota_implicita": 0.626
+   "ajuste": -0.0034,
+   "n": 49,
+   "partidos": 26.7,
+   "aciertos": 28,
+   "prometido": 0.699,
+   "cuota_implicita": 0.627
   },
   "fueras de juego": {
    "ajuste": -0.0741,
@@ -71,27 +71,27 @@
    "cuota_implicita": 0.645
   },
   "tiros a puerta": {
-   "ajuste": -0.0349,
+   "ajuste": -0.035,
    "n": 2,
    "partidos": 0.8,
    "aciertos": 0,
-   "prometido": 0.654,
+   "prometido": 0.659,
    "cuota_implicita": 0.674
   },
   "jugador:a_puerta": {
-   "ajuste": 0.0376,
+   "ajuste": 0.0375,
    "n": 41,
    "partidos": 10.7,
    "aciertos": 28,
-   "prometido": 0.616,
+   "prometido": 0.617,
    "cuota_implicita": 0.71
   },
   "jugador:faltas_c": {
-   "ajuste": -0.1052,
+   "ajuste": -0.1047,
    "n": 141,
    "partidos": 34.8,
    "aciertos": 84,
-   "prometido": 0.678,
+   "prometido": 0.676,
    "cuota_implicita": 0.728
   }
  },
@@ -101,11 +101,11 @@
    "n": 1,
    "partidos": 0.1,
    "aciertos": 1,
-   "prometido": 0.881,
+   "prometido": 0.88,
    "cuota_implicita": 0.752
   },
   "Goals Over/Under|Over 1.5": {
-   "ajuste": 0.0567,
+   "ajuste": 0.0531,
    "n": 42,
    "partidos": 12.1,
    "aciertos": 33,
@@ -113,23 +113,23 @@
    "cuota_implicita": 0.765
   },
   "Total - Away|Over 0.5": {
-   "ajuste": -0.0471,
+   "ajuste": -0.0509,
    "n": 51,
    "partidos": 12.8,
    "aciertos": 29,
-   "prometido": 0.745,
+   "prometido": 0.746,
    "cuota_implicita": 0.714
   },
   "Double Chance|Home/Away": {
-   "ajuste": 0.0101,
+   "ajuste": 0.0107,
    "n": 24,
    "partidos": 5.5,
    "aciertos": 17,
-   "prometido": 0.769,
+   "prometido": 0.767,
    "cuota_implicita": 0.771
   },
   "Goals Over/Under First Half|Over 0.5": {
-   "ajuste": -0.002,
+   "ajuste": -0.0056,
    "n": 45,
    "partidos": 12.4,
    "aciertos": 31,
@@ -137,12 +137,12 @@
    "cuota_implicita": 0.762
   },
   "Both Teams Score|Yes": {
-   "ajuste": -0.0379,
-   "n": 27,
-   "partidos": 7.8,
-   "aciertos": 13,
-   "prometido": 0.594,
-   "cuota_implicita": 0.632
+   "ajuste": -0.0215,
+   "n": 28,
+   "partidos": 8.8,
+   "aciertos": 14,
+   "prometido": 0.597,
+   "cuota_implicita": 0.63
   },
   "Shots.1x2|Away": {
    "ajuste": -0.0408,
@@ -153,23 +153,23 @@
    "cuota_implicita": 0.664
   },
   "Away Team Total Cards|Over 1.5": {
-   "ajuste": -0.0217,
+   "ajuste": -0.0235,
    "n": 7,
    "partidos": 2.6,
    "aciertos": 3,
-   "prometido": 0.784,
+   "prometido": 0.78,
    "cuota_implicita": 0.666
   },
   "Total - Home|Over 0.5": {
-   "ajuste": -0.0522,
-   "n": 23,
-   "partidos": 9.2,
-   "aciertos": 14,
-   "prometido": 0.819,
-   "cuota_implicita": 0.717
+   "ajuste": -0.0412,
+   "n": 24,
+   "partidos": 10.2,
+   "aciertos": 15,
+   "prometido": 0.821,
+   "cuota_implicita": 0.714
   },
   "Goals Over/Under - Second Half|Over 0.5": {
-   "ajuste": -0.0024,
+   "ajuste": -0.0033,
    "n": 10,
    "partidos": 1.7,
    "aciertos": 6,
@@ -177,23 +177,23 @@
    "cuota_implicita": 0.774
   },
   "Double Chance|Home/Draw": {
-   "ajuste": -0.0078,
+   "ajuste": -0.007,
    "n": 22,
    "partidos": 9.5,
    "aciertos": 16,
-   "prometido": 0.817,
+   "prometido": 0.815,
    "cuota_implicita": 0.717
   },
   "Match Winner|Home": {
-   "ajuste": 0.0449,
+   "ajuste": 0.0458,
    "n": 30,
    "partidos": 12.7,
    "aciertos": 19,
-   "prometido": 0.686,
+   "prometido": 0.682,
    "cuota_implicita": 0.565
   },
   "Total Goals/Both Teams To Score|o/yes 2.5": {
-   "ajuste": -0.0117,
+   "ajuste": -0.0124,
    "n": 8,
    "partidos": 1.3,
    "aciertos": 3,
@@ -201,35 +201,35 @@
    "cuota_implicita": 0.622
   },
   "Goals Over/Under|Over 2.5": {
-   "ajuste": 0.0241,
+   "ajuste": 0.0228,
    "n": 20,
    "partidos": 2.8,
    "aciertos": 15,
-   "prometido": 0.665,
+   "prometido": 0.666,
    "cuota_implicita": 0.682
   },
   "Total Shots|Over 26.5": {
-   "ajuste": -0.0084,
+   "ajuste": -0.0083,
    "n": 3,
    "partidos": 0.5,
    "aciertos": 1,
-   "prometido": 0.755,
+   "prometido": 0.754,
    "cuota_implicita": 0.563
   },
   "jugador:tiros:1": {
-   "ajuste": 0.0148,
+   "ajuste": 0.0146,
    "n": 40,
    "partidos": 13.3,
    "aciertos": 28,
-   "prometido": 0.713,
+   "prometido": 0.717,
    "cuota_implicita": 0.747
   },
   "Away Corners Over/Under|Over 3.5": {
-   "ajuste": 0.0392,
+   "ajuste": 0.0347,
    "n": 11,
    "partidos": 5.7,
    "aciertos": 8,
-   "prometido": 0.706,
+   "prometido": 0.707,
    "cuota_implicita": 0.623
   },
   "Offsides Total|Over 2.5": {
@@ -257,55 +257,55 @@
    "cuota_implicita": 0.556
   },
   "Double Chance|Draw/Away": {
-   "ajuste": -0.048,
+   "ajuste": -0.0477,
    "n": 29,
    "partidos": 9.4,
    "aciertos": 13,
-   "prometido": 0.684,
+   "prometido": 0.685,
    "cuota_implicita": 0.69
   },
   "To Win Either Half|Away": {
-   "ajuste": -0.0178,
+   "ajuste": -0.0176,
    "n": 13,
    "partidos": 2.9,
    "aciertos": 6,
-   "prometido": 0.608,
+   "prometido": 0.607,
    "cuota_implicita": 0.652
   },
   "Match Winner|Away": {
-   "ajuste": -0.021,
-   "n": 20,
-   "partidos": 7.7,
-   "aciertos": 11,
-   "prometido": 0.541,
-   "cuota_implicita": 0.518
+   "ajuste": 0.0023,
+   "n": 21,
+   "partidos": 8.7,
+   "aciertos": 12,
+   "prometido": 0.546,
+   "cuota_implicita": 0.515
   },
   "To Win Either Half|Home": {
-   "ajuste": 0.01,
-   "n": 15,
-   "partidos": 4.3,
+   "ajuste": -0.0207,
+   "n": 16,
+   "partidos": 5.3,
    "aciertos": 13,
-   "prometido": 0.814,
-   "cuota_implicita": 0.692
+   "prometido": 0.806,
+   "cuota_implicita": 0.686
   },
   "Total - Home|Over 1.5": {
-   "ajuste": -0.0018,
+   "ajuste": -0.0025,
    "n": 7,
    "partidos": 1.8,
    "aciertos": 5,
-   "prometido": 0.659,
+   "prometido": 0.655,
    "cuota_implicita": 0.675
   },
   "Goals Over/Under - Second Half|Over 1.5": {
-   "ajuste": 0.0584,
+   "ajuste": 0.0551,
    "n": 20,
    "partidos": 8.9,
    "aciertos": 14,
-   "prometido": 0.662,
+   "prometido": 0.664,
    "cuota_implicita": 0.586
   },
   "Cards Over/Under|Over 4.5": {
-   "ajuste": -0.0064,
+   "ajuste": -0.0068,
    "n": 2,
    "partidos": 0.5,
    "aciertos": 1,
@@ -313,59 +313,59 @@
    "cuota_implicita": 0.608
   },
   "Total - Away|Over 1.5": {
-   "ajuste": -0.0055,
+   "ajuste": -0.0064,
    "n": 4,
    "partidos": 1.4,
    "aciertos": 2,
-   "prometido": 0.619,
+   "prometido": 0.625,
    "cuota_implicita": 0.675
   },
   "Home Team Total Cards|Over 1.5": {
-   "ajuste": 0.0307,
-   "n": 26,
-   "partidos": 13.4,
-   "aciertos": 17,
-   "prometido": 0.698,
+   "ajuste": 0.0397,
+   "n": 27,
+   "partidos": 14.4,
+   "aciertos": 18,
+   "prometido": 0.692,
    "cuota_implicita": 0.614
   },
   "Away Corners Over/Under|Over 4.5": {
-   "ajuste": -0.019,
+   "ajuste": -0.0219,
    "n": 5,
    "partidos": 3.0,
    "aciertos": 2,
-   "prometido": 0.627,
+   "prometido": 0.634,
    "cuota_implicita": 0.589
   },
   "Corners Over Under|Over 9.5": {
-   "ajuste": -0.0129,
+   "ajuste": -0.0149,
    "n": 6,
    "partidos": 2.4,
    "aciertos": 3,
-   "prometido": 0.598,
+   "prometido": 0.596,
    "cuota_implicita": 0.587
   },
   "jugador:a_puerta:1": {
-   "ajuste": 0.0249,
+   "ajuste": 0.0248,
    "n": 40,
    "partidos": 10.5,
    "aciertos": 28,
-   "prometido": 0.616,
+   "prometido": 0.618,
    "cuota_implicita": 0.712
   },
   "jugador:faltas_c:1": {
-   "ajuste": -0.0306,
+   "ajuste": -0.0305,
    "n": 134,
    "partidos": 33.3,
    "aciertos": 81,
-   "prometido": 0.691,
+   "prometido": 0.689,
    "cuota_implicita": 0.732
   },
   "jugador:tiros:2": {
-   "ajuste": -0.0214,
+   "ajuste": -0.0216,
    "n": 28,
    "partidos": 13.0,
    "aciertos": 19,
-   "prometido": 0.708,
+   "prometido": 0.711,
    "cuota_implicita": 0.747
   },
   "jugador:tiros:3": {
@@ -373,27 +373,27 @@
    "n": 4,
    "partidos": 0.5,
    "aciertos": 3,
-   "prometido": 0.699,
+   "prometido": 0.703,
    "cuota_implicita": 0.701
   },
   "Away Corners Over/Under|Over 2.5": {
-   "ajuste": -0.0691,
+   "ajuste": -0.0735,
    "n": 11,
    "partidos": 5.3,
    "aciertos": 4,
-   "prometido": 0.774,
+   "prometido": 0.777,
    "cuota_implicita": 0.65
   },
   "jugador:faltas_c:2": {
-   "ajuste": -0.0061,
+   "ajuste": -0.006,
    "n": 7,
    "partidos": 1.5,
    "aciertos": 3,
-   "prometido": 0.443,
+   "prometido": 0.441,
    "cuota_implicita": 0.659
   },
   "Home Corners Over/Under|Over 4.5": {
-   "ajuste": -0.0076,
+   "ajuste": -0.0078,
    "n": 1,
    "partidos": 0.2,
    "aciertos": 0,
@@ -401,11 +401,11 @@
    "cuota_implicita": 0.625
   },
   "Total - Home|Over 2.5": {
-   "ajuste": 0.0095,
+   "ajuste": 0.0092,
    "n": 1,
    "partidos": 0.5,
    "aciertos": 1,
-   "prometido": 0.619,
+   "prometido": 0.62,
    "cuota_implicita": 0.8
   },
   "jugador:a_puerta:2": {
@@ -421,7 +421,7 @@
    "n": 1,
    "partidos": 0.2,
    "aciertos": 0,
-   "prometido": 0.709,
+   "prometido": 0.708,
    "cuota_implicita": 0.556
   },
   "Total Shots|Over 23.5": {
@@ -429,31 +429,31 @@
    "n": 1,
    "partidos": 0.1,
    "aciertos": 1,
-   "prometido": 0.709,
+   "prometido": 0.708,
    "cuota_implicita": 0.556
   },
   "Home Team Total Cards|Over 0.5": {
-   "ajuste": -0.099,
+   "ajuste": -0.1012,
    "n": 6,
    "partidos": 3.0,
    "aciertos": 1,
-   "prometido": 0.854,
+   "prometido": 0.853,
    "cuota_implicita": 0.714
   },
   "Corners Over Under|Over 8.5": {
-   "ajuste": -0.0468,
+   "ajuste": -0.048,
    "n": 2,
    "partidos": 1.3,
    "aciertos": 0,
-   "prometido": 0.681,
+   "prometido": 0.679,
    "cuota_implicita": 0.583
   },
   "Home Corners Over/Under|Over 3.5": {
-   "ajuste": 0.0124,
+   "ajuste": 0.0118,
    "n": 1,
    "partidos": 0.6,
    "aciertos": 1,
-   "prometido": 0.77,
+   "prometido": 0.768,
    "cuota_implicita": 0.667
   },
   "Offsides Away Total|Over 0.5": {
@@ -465,35 +465,35 @@
    "cuota_implicita": 0.681
   },
   "Cards Over/Under|Over 3.5": {
-   "ajuste": 0.0059,
+   "ajuste": 0.0057,
    "n": 1,
    "partidos": 0.2,
    "aciertos": 1,
-   "prometido": 0.8,
+   "prometido": 0.792,
    "cuota_implicita": 0.599
   },
   "Cards Over/Under|Over 2.5": {
-   "ajuste": -0.0219,
+   "ajuste": -0.0224,
    "n": 1,
    "partidos": 0.6,
    "aciertos": 0,
-   "prometido": 0.803,
+   "prometido": 0.798,
    "cuota_implicita": 0.61
   },
   "Corners 1x2|Away": {
-   "ajuste": 0.0128,
+   "ajuste": 0.0108,
    "n": 3,
    "partidos": 2.0,
    "aciertos": 2,
-   "prometido": 0.673,
+   "prometido": 0.676,
    "cuota_implicita": 0.688
   },
   "ShotOnTarget 1x2|Away": {
-   "ajuste": -0.0308,
+   "ajuste": -0.0309,
    "n": 1,
    "partidos": 0.7,
    "aciertos": 0,
-   "prometido": 0.638,
+   "prometido": 0.647,
    "cuota_implicita": 0.769
   },
   "Offsides Home Total|Over 0.5": {
@@ -505,7 +505,7 @@
    "cuota_implicita": 0.654
   },
   "Total Corners (1st Half)|Over 4.5": {
-   "ajuste": 0.0376,
+   "ajuste": 0.0362,
    "n": 3,
    "partidos": 1.4,
    "aciertos": 3,
@@ -513,7 +513,7 @@
    "cuota_implicita": 0.583
   },
   "Away Corners Over/Under|Over 1.5": {
-   "ajuste": 0.0153,
+   "ajuste": 0.0145,
    "n": 1,
    "partidos": 0.8,
    "aciertos": 1,
@@ -521,7 +521,7 @@
    "cuota_implicita": 0.725
   },
   "Total Corners (1st Half)|Over 4": {
-   "ajuste": -0.0064,
+   "ajuste": -0.0065,
    "n": 1,
    "partidos": 0.2,
    "aciertos": 0,
@@ -529,12 +529,20 @@
    "cuota_implicita": 0.562
   },
   "Corners 1x2|Home": {
-   "ajuste": 0.0337,
+   "ajuste": 0.0319,
    "n": 2,
    "partidos": 1.9,
    "aciertos": 2,
-   "prometido": 0.78,
+   "prometido": 0.781,
    "cuota_implicita": 0.692
+  },
+  "Home Corners Over/Under|Over 2.5": {
+   "ajuste": 0.0381,
+   "n": 2,
+   "partidos": 2.0,
+   "aciertos": 2,
+   "prometido": 0.714,
+   "cuota_implicita": 0.66
   },
   "Offsides Away Total|Over 1.5": {
    "ajuste": 0.0128,
@@ -547,31 +555,31 @@
  },
  "ligas": {
   "Serie A": {
-   "ajuste": -0.0249,
+   "ajuste": -0.0272,
    "n": 138,
    "partidos": 33.9,
    "aciertos": 89,
-   "prometido": 0.719,
+   "prometido": 0.718,
    "cuota_implicita": 0.708
   },
   "Ligue 1": {
-   "ajuste": -0.034,
+   "ajuste": -0.0369,
    "n": 70,
    "partidos": 20.6,
    "aciertos": 38,
-   "prometido": 0.705,
+   "prometido": 0.706,
    "cuota_implicita": 0.705
   },
   "Premier": {
-   "ajuste": -0.0047,
+   "ajuste": -0.0073,
    "n": 114,
    "partidos": 29.7,
    "aciertos": 69,
-   "prometido": 0.708,
+   "prometido": 0.707,
    "cuota_implicita": 0.71
   },
   "LaLiga": {
-   "ajuste": -0.018,
+   "ajuste": -0.0221,
    "n": 62,
    "partidos": 20.4,
    "aciertos": 37,
@@ -579,15 +587,15 @@
    "cuota_implicita": 0.698
   },
   "Bundesliga": {
-   "ajuste": 0.0042,
+   "ajuste": 0.0006,
    "n": 99,
    "partidos": 28.3,
    "aciertos": 59,
-   "prometido": 0.69,
+   "prometido": 0.691,
    "cuota_implicita": 0.681
   },
   "Primeira Liga": {
-   "ajuste": 0.0178,
+   "ajuste": 0.017,
    "n": 17,
    "partidos": 5.6,
    "aciertos": 12,
@@ -595,23 +603,23 @@
    "cuota_implicita": 0.675
   },
   "Championship": {
-   "ajuste": 0.0004,
+   "ajuste": -0.0041,
    "n": 68,
    "partidos": 27.9,
    "aciertos": 43,
-   "prometido": 0.707,
+   "prometido": 0.706,
    "cuota_implicita": 0.686
   },
   "Eredivisie": {
-   "ajuste": -0.0076,
+   "ajuste": -0.0102,
    "n": 38,
    "partidos": 12.5,
    "aciertos": 24,
-   "prometido": 0.698,
+   "prometido": 0.699,
    "cuota_implicita": 0.671
   },
   "Segunda": {
-   "ajuste": 0.0501,
+   "ajuste": 0.0481,
    "n": 41,
    "partidos": 17.6,
    "aciertos": 31,
@@ -619,7 +627,7 @@
    "cuota_implicita": 0.679
   },
   "Carabao Cup": {
-   "ajuste": -0.0059,
+   "ajuste": -0.0061,
    "n": 8,
    "partidos": 2.6,
    "aciertos": 6,
@@ -627,15 +635,15 @@
    "cuota_implicita": 0.733
   },
   "DFB-Pokal": {
-   "ajuste": 0.028,
+   "ajuste": 0.0262,
    "n": 5,
    "partidos": 3.3,
    "aciertos": 4,
-   "prometido": 0.675,
+   "prometido": 0.678,
    "cuota_implicita": 0.747
   },
   "KNVB Beker": {
-   "ajuste": -0.012,
+   "ajuste": -0.0125,
    "n": 4,
    "partidos": 1.0,
    "aciertos": 3,
@@ -643,7 +651,7 @@
    "cuota_implicita": 0.736
   },
   "Champions": {
-   "ajuste": -0.0305,
+   "ajuste": -0.0334,
    "n": 54,
    "partidos": 13.3,
    "aciertos": 30,
@@ -651,39 +659,39 @@
    "cuota_implicita": 0.686
   },
   "Conference": {
-   "ajuste": -0.0189,
-   "n": 10,
-   "partidos": 6.5,
-   "aciertos": 6,
-   "prometido": 0.733,
-   "cuota_implicita": 0.696
+   "ajuste": 0.0356,
+   "n": 13,
+   "partidos": 9.5,
+   "aciertos": 9,
+   "prometido": 0.718,
+   "cuota_implicita": 0.667
   },
   "Europa League": {
-   "ajuste": 0.0107,
-   "n": 25,
-   "partidos": 9.4,
-   "aciertos": 18,
+   "ajuste": 0.0213,
+   "n": 29,
+   "partidos": 13.4,
+   "aciertos": 21,
    "prometido": 0.72,
-   "cuota_implicita": 0.706
+   "cuota_implicita": 0.695
   },
   "1. Division": {
-   "ajuste": 0.0225,
+   "ajuste": 0.0226,
    "n": 2,
    "partidos": 1.4,
    "aciertos": 2,
-   "prometido": 0.847,
+   "prometido": 0.845,
    "cuota_implicita": 0.736
   },
   "Liga F": {
-   "ajuste": -0.0146,
+   "ajuste": -0.0148,
    "n": 2,
    "partidos": 1.3,
    "aciertos": 1,
-   "prometido": 0.706,
+   "prometido": 0.709,
    "cuota_implicita": 0.61
   },
   "Serie C": {
-   "ajuste": -0.098,
+   "ajuste": -0.1008,
    "n": 5,
    "partidos": 4.1,
    "aciertos": 1,
@@ -691,23 +699,23 @@
    "cuota_implicita": 0.643
   },
   "Nations League": {
-   "ajuste": 0.0084,
+   "ajuste": 0.0065,
    "n": 10,
    "partidos": 4.9,
    "aciertos": 7,
-   "prometido": 0.668,
+   "prometido": 0.669,
    "cuota_implicita": 0.598
   },
   "Liga I": {
-   "ajuste": -0.0701,
+   "ajuste": -0.0721,
    "n": 5,
    "partidos": 3.3,
    "aciertos": 1,
-   "prometido": 0.716,
+   "prometido": 0.717,
    "cuota_implicita": 0.649
   },
   "Segunda Liga": {
-   "ajuste": -0.0243,
+   "ajuste": -0.0264,
    "n": 4,
    "partidos": 3.6,
    "aciertos": 2,
@@ -715,17 +723,17 @@
    "cuota_implicita": 0.621
   },
   "Coppa Italia": {
-   "ajuste": 0.0244,
+   "ajuste": 0.0237,
    "n": 1,
    "partidos": 0.9,
    "aciertos": 1,
-   "prometido": 0.729,
+   "prometido": 0.732,
    "cuota_implicita": 0.617
   }
  },
  "cuotas": {
   "≤1,35": {
-   "ajuste": -0.0114,
+   "ajuste": -0.0124,
    "n": 283,
    "partidos": 81.4,
    "aciertos": 190,
@@ -733,25 +741,25 @@
    "cuota_implicita": 0.777
   },
   "1,36-1,60": {
-   "ajuste": -0.0507,
-   "n": 303,
-   "partidos": 94.9,
-   "aciertos": 179,
+   "ajuste": -0.0442,
+   "n": 306,
+   "partidos": 97.9,
+   "aciertos": 182,
    "prometido": 0.71,
    "cuota_implicita": 0.693
   },
   ">1,60": {
-   "ajuste": 0.041,
-   "n": 196,
-   "partidos": 75.8,
-   "aciertos": 115,
-   "prometido": 0.659,
+   "ajuste": 0.038,
+   "n": 200,
+   "partidos": 79.8,
+   "aciertos": 118,
+   "prometido": 0.66,
    "cuota_implicita": 0.574
   }
  },
  "senales": {
   "sin otras casas": {
-   "ajuste": -0.0094,
+   "ajuste": -0.01,
    "n": 383,
    "partidos": 102.9,
    "aciertos": 233,
@@ -759,28 +767,28 @@
    "cuota_implicita": 0.722
   },
   "igual que el resto": {
-   "ajuste": 0.0127,
-   "n": 224,
-   "partidos": 78.7,
-   "aciertos": 143,
+   "ajuste": 0.0051,
+   "n": 227,
+   "partidos": 81.7,
+   "aciertos": 145,
    "prometido": 0.716,
-   "cuota_implicita": 0.68
+   "cuota_implicita": 0.679
   },
   "bet365 paga más": {
-   "ajuste": -0.0468,
-   "n": 97,
-   "partidos": 39.3,
-   "aciertos": 56,
+   "ajuste": -0.0427,
+   "n": 99,
+   "partidos": 41.3,
+   "aciertos": 58,
    "prometido": 0.725,
    "cuota_implicita": 0.689
   },
   "bet365 paga menos": {
-   "ajuste": 0.0461,
-   "n": 78,
-   "partidos": 31.3,
-   "aciertos": 52,
-   "prometido": 0.691,
-   "cuota_implicita": 0.602
+   "ajuste": 0.0583,
+   "n": 80,
+   "partidos": 33.3,
+   "aciertos": 54,
+   "prometido": 0.689,
+   "cuota_implicita": 0.601
   }
  },
  "publicados": {
@@ -791,57 +799,57 @@
    "cuota_implicita": 0.697
   },
   "Away Player Shots": {
-   "ajuste": -0.0694,
-   "n": 183,
-   "aciertos": 103,
-   "cuota_implicita": 0.638
+   "ajuste": -0.0633,
+   "n": 188,
+   "aciertos": 107,
+   "cuota_implicita": 0.64
   },
   "Home Player Shots": {
-   "ajuste": -0.0905,
-   "n": 128,
-   "aciertos": 71,
-   "cuota_implicita": 0.654
+   "ajuste": -0.0956,
+   "n": 133,
+   "aciertos": 73,
+   "cuota_implicita": 0.652
   },
   "Goals Over/Under - Second Half|Over": {
-   "ajuste": -0.0553,
-   "n": 134,
-   "aciertos": 72,
+   "ajuste": -0.0479,
+   "n": 138,
+   "aciertos": 75,
    "cuota_implicita": 0.593
   },
   "Both Teams Score|Yes": {
-   "ajuste": -0.0045,
-   "n": 126,
-   "aciertos": 74,
+   "ajuste": 0.0132,
+   "n": 131,
+   "aciertos": 79,
    "cuota_implicita": 0.598
   },
   "Match Winner": {
-   "ajuste": -0.0289,
-   "n": 364,
-   "aciertos": 213,
-   "cuota_implicita": 0.609
+   "ajuste": -0.0285,
+   "n": 373,
+   "aciertos": 218,
+   "cuota_implicita": 0.608
   },
   "Home Team Total Cards|Over": {
-   "ajuste": -0.1096,
-   "n": 37,
-   "aciertos": 18,
-   "cuota_implicita": 0.617
+   "ajuste": -0.0972,
+   "n": 38,
+   "aciertos": 19,
+   "cuota_implicita": 0.618
   },
   "Total - Home|Over 0.5": {
-   "ajuste": 0.0079,
-   "n": 72,
-   "aciertos": 49,
-   "cuota_implicita": 0.682
+   "ajuste": -0.0069,
+   "n": 81,
+   "aciertos": 54,
+   "cuota_implicita": 0.679
   },
   "Total - Away|Over 0.5": {
-   "ajuste": -0.0113,
-   "n": 96,
-   "aciertos": 59,
-   "cuota_implicita": 0.644
+   "ajuste": -0.0081,
+   "n": 100,
+   "aciertos": 62,
+   "cuota_implicita": 0.646
   },
   "Away Corners Over/Under|Over": {
-   "ajuste": -0.046,
-   "n": 93,
-   "aciertos": 48,
+   "ajuste": -0.0399,
+   "n": 94,
+   "aciertos": 49,
    "cuota_implicita": 0.575
   },
   "To Score In Both Halves By Teams|Home": {
@@ -857,16 +865,16 @@
    "cuota_implicita": 0.582
   },
   "Corners 1x2|Away": {
-   "ajuste": 0.0439,
-   "n": 20,
-   "aciertos": 12,
-   "cuota_implicita": 0.519
+   "ajuste": 0.0536,
+   "n": 21,
+   "aciertos": 13,
+   "cuota_implicita": 0.528
   },
   "Double Chance|Home/Draw": {
-   "ajuste": 0.0506,
-   "n": 66,
-   "aciertos": 45,
-   "cuota_implicita": 0.627
+   "ajuste": 0.0447,
+   "n": 70,
+   "aciertos": 47,
+   "cuota_implicita": 0.621
   },
   "Total - Away|Over 1.5": {
    "ajuste": 0.0068,
@@ -875,16 +883,16 @@
    "cuota_implicita": 0.496
   },
   "To Win Either Half": {
-   "ajuste": 0.0062,
-   "n": 146,
-   "aciertos": 83,
-   "cuota_implicita": 0.558
+   "ajuste": 0.0004,
+   "n": 149,
+   "aciertos": 84,
+   "cuota_implicita": 0.559
   },
   "Double Chance|Draw/Away": {
-   "ajuste": -0.0656,
-   "n": 84,
+   "ajuste": -0.0713,
+   "n": 85,
    "aciertos": 38,
-   "cuota_implicita": 0.539
+   "cuota_implicita": 0.538
   },
   "Shots.1x2|Home": {
    "ajuste": 0.0118,
@@ -918,9 +926,9 @@
   },
   "Total - Home|Over 1.5": {
    "ajuste": -0.0485,
-   "n": 47,
-   "aciertos": 24,
-   "cuota_implicita": 0.566
+   "n": 49,
+   "aciertos": 25,
+   "cuota_implicita": 0.565
   },
   "Both Teams Cards|Yes": {
    "ajuste": -0.0227,
@@ -941,10 +949,10 @@
    "cuota_implicita": 0.556
   },
   "Corners Over Under|Over": {
-   "ajuste": -0.078,
-   "n": 70,
-   "aciertos": 32,
-   "cuota_implicita": 0.553
+   "ajuste": -0.07,
+   "n": 71,
+   "aciertos": 33,
+   "cuota_implicita": 0.554
   },
   "Goals Over/Under First Half|Over 0.5": {
    "ajuste": -0.0631,
@@ -971,10 +979,10 @@
    "cuota_implicita": 0.472
   },
   "Home Corners Over/Under|Over": {
-   "ajuste": 0.0218,
-   "n": 66,
-   "aciertos": 44,
-   "cuota_implicita": 0.647
+   "ajuste": 0.0145,
+   "n": 73,
+   "aciertos": 48,
+   "cuota_implicita": 0.644
   },
   "Total Shots|Over": {
    "ajuste": 0.0596,
@@ -1049,22 +1057,22 @@
    "cuota_implicita": 0.611
   },
   "Results/Both Teams Score|Home/Yes": {
-   "ajuste": -0.0976,
-   "n": 40,
+   "ajuste": -0.1014,
+   "n": 41,
    "aciertos": 8,
-   "cuota_implicita": 0.333
+   "cuota_implicita": 0.331
   },
   "Corners 1x2|Home": {
-   "ajuste": 0.0841,
-   "n": 21,
-   "aciertos": 15,
-   "cuota_implicita": 0.596
+   "ajuste": 0.0921,
+   "n": 22,
+   "aciertos": 16,
+   "cuota_implicita": 0.601
   },
   "Results/Both Teams Score|Away/Yes": {
-   "ajuste": -0.0638,
-   "n": 23,
-   "aciertos": 5,
-   "cuota_implicita": 0.304
+   "ajuste": -0.0124,
+   "n": 25,
+   "aciertos": 7,
+   "cuota_implicita": 0.307
   },
   "Win Both Halves|Away": {
    "ajuste": 0.012,
@@ -1079,10 +1087,10 @@
    "cuota_implicita": 0.45
   },
   "Anytime Goal Scorer": {
-   "ajuste": -0.0988,
-   "n": 61,
+   "ajuste": -0.1054,
+   "n": 62,
    "aciertos": 20,
-   "cuota_implicita": 0.451
+   "cuota_implicita": 0.452
   },
   "Total - Home|Over 2.5": {
    "ajuste": 0.0383,
@@ -1564,9 +1572,9 @@
    "aciertos": 2
   },
   "jugador|Luka Stojkovic|tiros": {
-   "ajuste": 0.0936,
-   "n": 2,
-   "aciertos": 2
+   "ajuste": 0.12,
+   "n": 4,
+   "aciertos": 4
   },
   "equipo|Bayer Leverkusen|To Win Either Half|gana": {
    "ajuste": 0.0384,
@@ -1589,9 +1597,9 @@
    "aciertos": 0
   },
   "equipo|Rennes|Total|Over 1.5": {
-   "ajuste": -0.0529,
-   "n": 1,
-   "aciertos": 0
+   "ajuste": -0.0066,
+   "n": 2,
+   "aciertos": 1
   },
   "equipo|Racing Santander|Double Chance|o empate": {
    "ajuste": 0.0413,
@@ -1935,6 +1943,26 @@
   },
   "equipo|Inter|Double Chance|o empate": {
    "ajuste": -0.0783,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|FC Lugano|Total|Over 0.5": {
+   "ajuste": 0.0317,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Panathinaikos|Total|Over 0.5": {
+   "ajuste": 0.034,
+   "n": 1,
+   "aciertos": 1
+  },
+  "jugador|Panagiotis Andreou|tiros": {
+   "ajuste": 0.0222,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Omonia Nicosia|Double Chance|o empate": {
+   "ajuste": -0.0665,
    "n": 1,
    "aciertos": 0
   },
@@ -2764,9 +2792,9 @@
    "aciertos": 2
   },
   "equipo|Hapoel Beer Sheva|Corners Over/Under|Over 2.5": {
-   "ajuste": 0.014,
-   "n": 1,
-   "aciertos": 1
+   "ajuste": 0.0525,
+   "n": 2,
+   "aciertos": 2
   },
   "equipo|Mjallby AIF|Total|Over 0.5": {
    "ajuste": 0.0136,
@@ -2789,9 +2817,9 @@
    "aciertos": 1
   },
   "equipo|Riga|Total|Over 0.5": {
-   "ajuste": 0.0136,
-   "n": 1,
-   "aciertos": 1
+   "ajuste": 0.0501,
+   "n": 2,
+   "aciertos": 2
   },
   "equipo|Brighton|Match Winner|gana": {
    "ajuste": -0.0955,
@@ -2799,8 +2827,8 @@
    "aciertos": 2
   },
   "equipo|Kairat Almaty|Total|Over 0.5": {
-   "ajuste": 0.0324,
-   "n": 1,
+   "ajuste": -0.0435,
+   "n": 2,
    "aciertos": 1
   },
   "equipo|Kairat Almaty|Corners Over/Under|Over 2.5": {
@@ -3139,9 +3167,9 @@
    "aciertos": 1
   },
   "equipo|AZ Alkmaar|Match Winner|gana": {
-   "ajuste": 0.0246,
-   "n": 1,
-   "aciertos": 1
+   "ajuste": 0.0528,
+   "n": 2,
+   "aciertos": 2
   },
   "equipo|PSV Eindhoven|Match Winner|gana": {
    "ajuste": 0.0515,
@@ -3269,9 +3297,9 @@
    "aciertos": 1
   },
   "equipo|Juventus|Match Winner|gana": {
-   "ajuste": 0.009,
-   "n": 5,
-   "aciertos": 3
+   "ajuste": 0.0247,
+   "n": 6,
+   "aciertos": 4
   },
   "jugador|Marc Pubill|faltas_c": {
    "ajuste": 0.0188,
@@ -5024,8 +5052,8 @@
    "aciertos": 1
   },
   "equipo|Marseille|Match Winner|gana": {
-   "ajuste": 0.1186,
-   "n": 4,
+   "ajuste": 0.073,
+   "n": 5,
    "aciertos": 4
   },
   "jugador|Bremer|faltas_c": {
@@ -5159,8 +5187,8 @@
    "aciertos": 0
   },
   "equipo|Marseille|Total|Over 1.5": {
-   "ajuste": 0.0264,
-   "n": 1,
+   "ajuste": -0.0275,
+   "n": 2,
    "aciertos": 1
   },
   "equipo|Atalanta|Double Chance|o empate": {
@@ -5539,19 +5567,19 @@
    "aciertos": 0
   },
   "equipo|Lincoln Red Imps FC|Total|Over 0.5": {
-   "ajuste": 0.0317,
-   "n": 1,
+   "ajuste": -0.0305,
+   "n": 2,
    "aciertos": 1
   },
   "equipo|Celje|Total|Over 0.5": {
-   "ajuste": -0.0548,
-   "n": 1,
-   "aciertos": 0
+   "ajuste": -0.0122,
+   "n": 2,
+   "aciertos": 1
   },
   "jugador|Luca Weinhandl|tiros": {
-   "ajuste": 0.0332,
-   "n": 1,
-   "aciertos": 1
+   "ajuste": 0.0502,
+   "n": 2,
+   "aciertos": 2
   },
   "jugador|Luka Sucic|tiros": {
    "ajuste": -0.0636,
@@ -5644,8 +5672,8 @@
    "aciertos": 1
   },
   "equipo|Crystal Palace|Match Winner|gana": {
-   "ajuste": -0.0033,
-   "n": 2,
+   "ajuste": -0.0592,
+   "n": 3,
    "aciertos": 1
   },
   "equipo|Gent|Match Winner|gana": {
@@ -5729,14 +5757,14 @@
    "aciertos": 0
   },
   "jugador|Artur Serobyan|tiros": {
-   "ajuste": 0.0305,
-   "n": 1,
+   "ajuste": -0.0434,
+   "n": 2,
    "aciertos": 1
   },
   "equipo|Hapoel Beer Sheva|Total|Over 0.5": {
-   "ajuste": 0.035,
-   "n": 1,
-   "aciertos": 1
+   "ajuste": 0.0724,
+   "n": 2,
+   "aciertos": 2
   },
   "equipo|Levski Sofia|Total|Over 0.5": {
    "ajuste": -0.0529,
@@ -5774,8 +5802,8 @@
    "aciertos": 1
   },
   "equipo|FC Iberia 1999|Total|Over 0.5": {
-   "ajuste": 0.0436,
-   "n": 1,
+   "ajuste": -0.0275,
+   "n": 2,
    "aciertos": 1
   },
   "equipo|Twente|To Win Either Half|gana": {
@@ -5814,13 +5842,13 @@
    "aciertos": 1
   },
   "jugador|Jaden Montnor|tiros": {
-   "ajuste": 0.0509,
-   "n": 1,
+   "ajuste": -0.0154,
+   "n": 2,
    "aciertos": 1
   },
   "jugador|Boulaye Dia|goles": {
-   "ajuste": -0.0436,
-   "n": 1,
+   "ajuste": -0.0901,
+   "n": 2,
    "aciertos": 0
   },
   "equipo|OFI|To Win Either Half|gana": {
@@ -6939,9 +6967,9 @@
    "aciertos": 0
   },
   "equipo|Rennes|Match Winner|gana": {
-   "ajuste": 0.0539,
-   "n": 1,
-   "aciertos": 1
+   "ajuste": 0.0916,
+   "n": 2,
+   "aciertos": 2
   },
   "equipo|Tottenham|Double Chance|o empate": {
    "ajuste": 0.0027,
@@ -7345,6 +7373,141 @@
   },
   "equipo|FC Porto|Total|Over 0.5": {
    "ajuste": 0.0365,
+   "n": 1,
+   "aciertos": 1
+  },
+  "jugador|Mahamadou Nagida|tiros": {
+   "ajuste": 0.0687,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Marseille|To Win Either Half|gana": {
+   "ajuste": -0.0686,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|Celje|Team Total Cards|Over 1.5": {
+   "ajuste": 0.037,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Dinamo Zagreb|Total|Over 0.5": {
+   "ajuste": 0.0519,
+   "n": 2,
+   "aciertos": 2
+  },
+  "equipo|Anderlecht|To Win Either Half|gana": {
+   "ajuste": -0.0642,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|Anderlecht|Double Chance|o empate": {
+   "ajuste": -0.0741,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|Sturm Graz|Total|Over 0.5": {
+   "ajuste": -0.0726,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|Jagiellonia|Double Chance|o empate": {
+   "ajuste": 0.0582,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Dinamo Zagreb|Double Chance|o empate": {
+   "ajuste": -0.0556,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|Olympiakos Piraeus|Corners Over/Under|Over 5.5": {
+   "ajuste": 0.0504,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Omonia Nicosia|To Win Either Half|gana": {
+   "ajuste": 0.0529,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Ararat-Armenia|Corners Over/Under|Over 2.5": {
+   "ajuste": 0.0403,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Jagiellonia|Corners Over/Under|Over 3.5": {
+   "ajuste": -0.0665,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|NEC Nijmegen|Match Winner|gana": {
+   "ajuste": 0.0345,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Olympiakos Piraeus|Match Winner|gana": {
+   "ajuste": -0.0717,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|Celtic|Match Winner|gana": {
+   "ajuste": 0.0594,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Celje|Double Chance|o empate": {
+   "ajuste": 0.0667,
+   "n": 1,
+   "aciertos": 1
+  },
+  "jugador|Jon Stankovic|tiros": {
+   "ajuste": -0.0726,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|KuPS|Total|Over 0.5": {
+   "ajuste": -0.0794,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|KuPS|Corners Over/Under|Over 2.5": {
+   "ajuste": -0.0811,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|Lincoln Red Imps FC|Corners Over/Under|Over 2.5": {
+   "ajuste": -0.0617,
+   "n": 1,
+   "aciertos": 0
+  },
+  "equipo|Anderlecht|Corners Over/Under|Over 4.5": {
+   "ajuste": 0.0469,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|AZ Alkmaar|Corners Over/Under|Over 5.5": {
+   "ajuste": 0.0469,
+   "n": 1,
+   "aciertos": 1
+  },
+  "jugador|Igor Zlatanovic|tiros": {
+   "ajuste": -0.0617,
+   "n": 1,
+   "aciertos": 0
+  },
+  "jugador|Dion Beljo|tiros": {
+   "ajuste": 0.02,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Brann|Total|Over 0.5": {
+   "ajuste": 0.0317,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Jagiellonia|Total|Over 0.5": {
+   "ajuste": 0.0317,
    "n": 1,
    "aciertos": 1
   },
@@ -7765,11 +7928,6 @@
   },
   "equipo|FK Jablonec|Total|Over 0.5": {
    "ajuste": 0.0169,
-   "n": 1,
-   "aciertos": 1
-  },
-  "equipo|Dinamo Zagreb|Total|Over 0.5": {
-   "ajuste": 0.0247,
    "n": 1,
    "aciertos": 1
   },
@@ -8365,6 +8523,11 @@
   },
   "equipo|Tenerife|Corners Over/Under|Over 3.5": {
    "ajuste": 0.044,
+   "n": 1,
+   "aciertos": 1
+  },
+  "equipo|Universitatea Craiova|Match Winner|gana": {
+   "ajuste": 0.0582,
    "n": 1,
    "aciertos": 1
   }

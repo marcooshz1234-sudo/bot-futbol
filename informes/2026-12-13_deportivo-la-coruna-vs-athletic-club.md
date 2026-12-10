@@ -1,10 +1,10 @@
 # Deportivo La Coruna – Athletic Club
 **LaLiga** · Regular Season - 16 · 13/12/2026 16:15 (hora España) · Estadio Municipal de Riazor
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:58_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **3.40**  ·  X **3.40**  ·  2 **2.15**
 - **Doble oportunidad:** 1X **1.62**  ·  12 **1.30**  ·  X2 **1.36**
@@ -121,7 +121,8 @@ _Actualizadas: 10/12 10:58_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Deportivo La Coruna:** N. Carrillo (baja, Thigh Injury); B. Ede (baja, Hamstring Injury)
+**Athletic Club:** U. Egiluz (baja, Knee Injury); G. Guruzeta (baja, Knee Injury - ACL); M. Sannadi (baja, Muscle Injury); D. Vivian (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes
 - 2018-04-14 · La Liga: Athletic Club 2-3 Deportivo La Coruna

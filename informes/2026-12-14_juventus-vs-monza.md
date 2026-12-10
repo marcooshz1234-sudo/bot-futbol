@@ -1,7 +1,7 @@
 # Juventus – Monza
 **Serie A** · Regular Season - 15 · 14/12/2026 20:45 (hora España) · Allianz Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
 _Actualizadas: 10/12 10:59_
@@ -70,40 +70,40 @@ _Actualizadas: 10/12 10:59_
 ## Estadísticas de equipo
 | | Juventus (total) | Juventus en casa | Monza (total) | Monza fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 11 | 16 | 8 |
-| Forma (últimos 5) | VVDVV | VVVVV | VDVDD | DDDDD |
-| Balance | 12V 4E 4D | 8V 2E 1D | 6V 1E 9D | 1V 1E 6D |
-| Goles a favor / partido | 2,00 | 2,55 | 1,62 | 1,12 |
+| Partidos analizados | 21 | 11 | 16 | 8 |
+| Forma (últimos 5) | VVVDV | VVVVV | VDVDD | DDDDD |
+| Balance | 13V 4E 4D | 8V 2E 1D | 6V 1E 9D | 1V 1E 6D |
+| Goles a favor / partido | 2,14 | 2,55 | 1,62 | 1,12 |
 | Goles en contra / partido | 1,05 | 0,73 | 1,81 | 2,50 |
-| Goles a favor 1ª parte | 0,80 | 0,91 | 0,75 | 0,62 |
-| Goles a favor 2ª parte | 1,20 | 1,64 | 0,88 | 0,50 |
-| Goles en contra 1ª parte | 0,55 | 0,45 | 0,94 | 1,38 |
-| Goles en contra 2ª parte | 0,50 | 0,27 | 0,88 | 1,12 |
+| Goles a favor 1ª parte | 0,90 | 0,91 | 0,75 | 0,62 |
+| Goles a favor 2ª parte | 1,24 | 1,64 | 0,88 | 0,50 |
+| Goles en contra 1ª parte | 0,52 | 0,45 | 0,94 | 1,38 |
+| Goles en contra 2ª parte | 0,52 | 0,27 | 0,88 | 1,12 |
 | Más de 1,5 goles | 95% | 100% | 88% | 88% |
-| Más de 2,5 goles | 60% | 64% | 75% | 75% |
-| Más de 3,5 goles | 35% | 45% | 50% | 62% |
-| Ambos marcan | 45% | 36% | 56% | 75% |
-| Portería a cero | 40% | 55% | 31% | 12% |
-| Se queda sin marcar | 15% | 9% | 12% | 12% |
-| xG a favor | 1,50 | 1,53 | 1,58 | 1,55 |
-| xG en contra | 0,96 | 0,74 | 1,53 | 1,63 |
-| Tiros / partido | 15,2 | 14,9 | 14,2 | 12,9 |
-| Tiros a puerta / partido | 5,3 | 5,5 | 5,4 | 5,4 |
-| Tiros recibidos | 11,5 | 9,8 | 13,8 | 13,2 |
-| Tiros a puerta recibidos | 3,1 | 2,5 | 5,2 | 4,8 |
+| Más de 2,5 goles | 62% | 64% | 75% | 75% |
+| Más de 3,5 goles | 38% | 45% | 50% | 62% |
+| Ambos marcan | 48% | 36% | 56% | 75% |
+| Portería a cero | 38% | 55% | 31% | 12% |
+| Se queda sin marcar | 14% | 9% | 12% | 12% |
+| xG a favor | 1,62 | 1,53 | 1,58 | 1,55 |
+| xG en contra | 0,94 | 0,74 | 1,53 | 1,63 |
+| Tiros / partido | 15,7 | 14,9 | 14,2 | 12,9 |
+| Tiros a puerta / partido | 5,7 | 5,5 | 5,4 | 5,4 |
+| Tiros recibidos | 11,4 | 9,8 | 13,8 | 13,2 |
+| Tiros a puerta recibidos | 3,0 | 2,5 | 5,2 | 4,8 |
 | Posesión media % | 54 | 54 | 44 | 44 |
-| Córners a favor | 6,8 | 6,4 | 4,1 | 4,5 |
-| Córners en contra | 3,8 | 3,2 | 4,4 | 4,9 |
+| Córners a favor | 6,7 | 6,4 | 4,1 | 4,5 |
+| Córners en contra | 3,9 | 3,2 | 4,4 | 4,9 |
 | Córners a favor 1ª parte | 3,6 | 3,5 | 1,9 | 1,6 |
-| Córners a favor 2ª parte | 3,2 | 2,9 | 2,2 | 2,9 |
+| Córners a favor 2ª parte | 3,1 | 2,9 | 2,2 | 2,9 |
 | Córners totales del partido | 10,6 | 9,5 | 8,6 | 9,4 |
-| Córners totales 1ª parte | 5,0 | 5,0 | 3,8 | 3,8 |
-| Córners totales 2ª parte | 5,5 | 4,5 | 4,8 | 5,6 |
-| Más de 8,5 córners | 70% | 64% | 50% | 50% |
-| Más de 9,5 córners | 55% | 45% | 31% | 38% |
-| Más de 10,5 córners | 45% | 36% | 19% | 25% |
-| Faltas cometidas | 12,2 | 11,2 | 11,6 | 11,9 |
-| Faltas recibidas | 10,3 | 10,2 | 10,9 | 11,6 |
+| Córners totales 1ª parte | 5,2 | 5,0 | 3,8 | 3,8 |
+| Córners totales 2ª parte | 5,4 | 4,5 | 4,8 | 5,6 |
+| Más de 8,5 córners | 71% | 64% | 50% | 50% |
+| Más de 9,5 córners | 57% | 45% | 31% | 38% |
+| Más de 10,5 córners | 43% | 36% | 19% | 25% |
+| Faltas cometidas | 12,0 | 11,2 | 11,6 | 11,9 |
+| Faltas recibidas | 10,4 | 10,2 | 10,9 | 11,6 |
 | Amarillas propias | 1,2 | 1,0 | 1,5 | 1,2 |
 | Amarillas del rival | 1,6 | 1,7 | 1,6 | 2,1 |
 | Rojas / partido | 0,05 | 0,00 | 0,06 | 0,12 |
@@ -111,12 +111,12 @@ _Actualizadas: 10/12 10:59_
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Juventus | Recibe Juventus | Tarjetas Juventus | Goles Monza | Recibe Monza | Tarjetas Monza |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 4 | 3 | 1 | 6 | 4 |
+| 1-15' | 5 | 4 | 3 | 1 | 6 | 4 |
 | 16-30' | 6 | 4 | 7 | 4 | 3 | 2 |
-| 31-45' | 7 | 3 | 1 | 8 | 6 | 2 |
-| 46-60' | 4 | 1 | 6 | 8 | 6 | 4 |
+| 31-45' | 8 | 3 | 1 | 8 | 6 | 2 |
+| 46-60' | 5 | 1 | 6 | 8 | 6 | 4 |
 | 61-75' | 9 | 4 | 4 | 3 | 5 | 5 |
-| 76-90' | 11 | 5 | 6 | 3 | 4 | 11 |
+| 76-90' | 12 | 6 | 6 | 3 | 4 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -134,34 +134,34 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Juventus
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Europa League | Hapoel Beer Sheva 1-5 Juventus | fuera | 4-6 | 24 (13) - 9 (1) | 0-1 |
 | 2026-12-06 | Serie A | Juventus 4-0 Udinese | casa | 10-0 | 16 (6) - 4 (0) | 0-2 |
 | 2026-12-03 | Coppa Italia | Juventus 2-1 Sassuolo | casa | 4-5 | 12 (5) - 16 (3) | 1-2 |
 | 2026-11-29 | Serie A | Como 3-0 Juventus | fuera | 3-11 | 6 (1) - 18 (8) | 0-2 |
 | 2026-11-26 | Europa League | Juventus 4-1 Omonia Nicosia | casa | 5-3 | 23 (9) - 13 (5) | 1-2 |
 | 2026-11-22 | Serie A | Juventus 4-0 Venezia | casa | 5-2 | 12 (8) - 13 (1) | 0-0 |
-| 2026-11-08 | Serie A | Fiorentina 2-2 Juventus | fuera | 12-5 | 18 (6) - 22 (6) | 3-1 |
 
 ## Jugadores de Juventus
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | G. Vicario | G | 18 | 1619 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
 | P. Kalulu | D | 18 | 1566 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 13 | 7 | 0,4 | 0 | 0 |
-| Bremer | D | 18 | 1411 | 3 | 1 | 16 | 0,9 | 4 | 0,2 | 17 | 4 | 0,2 | 1 | 0 |
-| R. Kolo Muani | F | 19 | 1327 | 6 | 4 | 25 | 1,3 | 11 | 0,6 | 26 | 24 | 1,3 | 1 | 1 |
-| J. Lucumí | D | 17 | 1277 | 0 | 1 | 5 | 0,3 | 1 | 0,1 | 7 | 2 | 0,1 | 5 | 0 |
-| Douglas Luiz | M | 18 | 1251 | 2 | 2 | 21 | 1,2 | 8 | 0,4 | 23 | 19 | 1,1 | 3 | 0 |
+| Bremer | D | 19 | 1474 | 3 | 1 | 16 | 0,8 | 4 | 0,2 | 17 | 6 | 0,3 | 1 | 0 |
+| R. Kolo Muani | M | 20 | 1417 | 8 | 5 | 32 | 1,6 | 15 | 0,8 | 26 | 25 | 1,2 | 1 | 1 |
+| J. Lucumí | D | 18 | 1367 | 0 | 1 | 5 | 0,3 | 1 | 0,1 | 8 | 2 | 0,1 | 5 | 0 |
+| Douglas Luiz | M | 19 | 1341 | 2 | 2 | 22 | 1,2 | 9 | 0,5 | 24 | 20 | 1,1 | 3 | 0 |
 | W. McKennie | M | 16 | 1237 | 1 | 1 | 9 | 0,6 | 2 | 0,1 | 8 | 5 | 0,3 | 0 | 0 |
+| Z. Çelik | M | 16 | 1132 | 2 | 2 | 3 | 0,2 | 2 | 0,1 | 12 | 7 | 0,4 | 1 | 0 |
 | T. Koopmeiners | M | 19 | 1098 | 3 | 1 | 15 | 0,8 | 7 | 0,4 | 17 | 14 | 0,7 | 0 | 0 |
-| Z. Çelik | M | 15 | 1056 | 2 | 1 | 3 | 0,2 | 2 | 0,1 | 12 | 5 | 0,3 | 1 | 0 |
 | N. Woltemade | F | 17 | 967 | 6 | 3 | 31 | 1,8 | 12 | 0,7 | 16 | 25 | 1,5 | 0 | 0 |
+| P. Sarr | M | 14 | 879 | 0 | 0 | 11 | 0,8 | 3 | 0,2 | 12 | 4 | 0,3 | 0 | 0 |
 | Kerim-Sam Alajbegović | M | 18 | 832 | 3 | 1 | 29 | 1,6 | 10 | 0,6 | 13 | 10 | 0,6 | 1 | 0 |
-| P. Sarr | M | 13 | 789 | 0 | 0 | 9 | 0,7 | 2 | 0,2 | 12 | 4 | 0,3 | 0 | 0 |
-| A. Cambiaso | M | 15 | 738 | 1 | 3 | 9 | 0,6 | 5 | 0,3 | 10 | 7 | 0,5 | 2 | 0 |
-| F. Gatti | D | 14 | 711 | 1 | 1 | 9 | 0,6 | 3 | 0,2 | 11 | 8 | 0,6 | 2 | 0 |
-| Francisco Conceição | M | 12 | 701 | 2 | 4 | 27 | 2,2 | 11 | 0,9 | 14 | 14 | 1,2 | 1 | 0 |
-| L. Kelly | D | 11 | 679 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 7 | 5 | 0,5 | 1 | 0 |
-| N. González | F | 10 | 492 | 2 | 0 | 14 | 1,4 | 5 | 0,5 | 9 | 14 | 1,4 | 0 | 0 |
-| J. Boga | F | 14 | 455 | 3 | 1 | 10 | 0,7 | 4 | 0,3 | 4 | 9 | 0,6 | 0 | 0 |
+| A. Cambiaso | M | 16 | 815 | 1 | 3 | 9 | 0,6 | 5 | 0,3 | 11 | 7 | 0,4 | 2 | 0 |
+| F. Gatti | D | 15 | 801 | 1 | 1 | 10 | 0,7 | 4 | 0,3 | 12 | 10 | 0,7 | 2 | 0 |
+| L. Kelly | D | 12 | 706 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 8 | 5 | 0,4 | 1 | 0 |
+| Francisco Conceição | F | 13 | 705 | 2 | 4 | 28 | 2,2 | 12 | 0,9 | 14 | 14 | 1,1 | 1 | 0 |
+| N. González | M | 11 | 555 | 3 | 0 | 16 | 1,5 | 6 | 0,5 | 11 | 15 | 1,4 | 0 | 0 |
+| J. Boga | F | 15 | 482 | 3 | 1 | 12 | 0,8 | 5 | 0,3 | 4 | 10 | 0,7 | 0 | 0 |
 | J. Cabal | D | 9 | 394 | 1 | 0 | 6 | 0,7 | 4 | 0,4 | 6 | 1 | 0,1 | 2 | 0 |
 | E. Zhegrova | F | 11 | 390 | 2 | 3 | 19 | 1,7 | 11 | 1,0 | 5 | 4 | 0,4 | 2 | 0 |
 

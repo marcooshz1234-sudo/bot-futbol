@@ -1,10 +1,10 @@
 # Sunderland – Nottingham Forest
 **Premier League** · Regular Season - 15 · 13/12/2026 15:00 (hora España) · Stadium of Light
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:58_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **3.25**  ·  X **3.10**  ·  2 **2.38**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.36**  ·  X2 **1.36**
@@ -124,8 +124,8 @@ _Actualizadas: 10/12 10:58_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Sunderland:** R. Mundle (baja, Jumpers Knee)
-**Nottingham Forest:** N. Savona (baja, Jumpers Knee)
+**Sunderland:** D. Ballard (baja, Muscle Injury); B. Brobbey (baja, Muscle Injury); H. Diarra (baja, Muscle Injury); E. Le Fee (baja, Muscle Injury); T. Meunier (baja, Red Card); R. Mundle (baja, Knee Injury); G. Xhaka (baja, Calf Injury); O. Alderete (duda, Illness)
+**Nottingham Forest:** N. Dominguez (baja, Muscle Injury); J. McAtee (baja, Muscle Injury); N. Savona (baja, Knee Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-04-24 · Premier League: Sunderland 0-5 Nottingham Forest

@@ -1,10 +1,10 @@
 # AZ Alkmaar – NEC Nijmegen
 **Eredivisie** · Regular Season - 16 · 13/12/2026 16:45 (hora España) · AFAS Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:58_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **1.62**  ·  X **4.50**  ·  2 **4.75**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.22**  ·  X2 **2.25**
@@ -62,58 +62,59 @@ _Actualizadas: 10/12 10:58_
 ## Estadísticas de equipo
 | | AZ Alkmaar (total) | AZ Alkmaar en casa | NEC Nijmegen (total) | NEC Nijmegen fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 9 | 24 | 11 |
-| Forma (últimos 5) | DEVVV | DVDDV | VDVDV | VVDVE |
-| Balance | 11V 3E 6D | 5V 1E 3D | 8V 7E 9D | 5V 2E 4D |
-| Goles a favor / partido | 2,10 | 1,89 | 1,58 | 1,64 |
-| Goles en contra / partido | 1,30 | 1,44 | 1,79 | 1,73 |
-| Goles a favor 1ª parte | 0,55 | 0,56 | 0,62 | 1,00 |
-| Goles a favor 2ª parte | 1,55 | 1,33 | 0,96 | 0,64 |
-| Goles en contra 1ª parte | 0,75 | 0,56 | 1,08 | 0,91 |
-| Goles en contra 2ª parte | 0,55 | 0,89 | 0,71 | 0,82 |
-| Más de 1,5 goles | 85% | 89% | 88% | 82% |
-| Más de 2,5 goles | 55% | 56% | 75% | 73% |
-| Más de 3,5 goles | 40% | 22% | 54% | 45% |
-| Ambos marcan | 60% | 67% | 71% | 45% |
-| Portería a cero | 20% | 22% | 8% | 18% |
-| Se queda sin marcar | 20% | 11% | 25% | 45% |
-| xG a favor | 2,06 | 2,49 | 1,76 | 1,66 |
-| xG en contra | 1,25 | 1,12 | 1,70 | 1,85 |
-| Tiros / partido | 16,9 | 16,9 | 15,5 | 12,8 |
-| Tiros a puerta / partido | 6,0 | 5,8 | 5,1 | 4,3 |
-| Tiros recibidos | 10,4 | 8,7 | 11,8 | 12,8 |
-| Tiros a puerta recibidos | 3,3 | 2,9 | 4,5 | 5,2 |
-| Posesión media % | 58 | 56 | 56 | 51 |
-| Córners a favor | 6,5 | 6,4 | 5,0 | 4,1 |
-| Córners en contra | 3,7 | 3,2 | 3,2 | 3,6 |
-| Córners a favor 1ª parte | 2,4 | 2,6 | 2,0 | 1,5 |
-| Córners a favor 2ª parte | 4,2 | 3,9 | 3,0 | 2,5 |
-| Córners totales del partido | 10,2 | 9,7 | 8,3 | 7,7 |
-| Córners totales 1ª parte | 4,1 | 3,9 | 3,6 | 3,4 |
-| Córners totales 2ª parte | 6,2 | 5,8 | 4,7 | 4,4 |
-| Más de 8,5 córners | 70% | 56% | 38% | 36% |
-| Más de 9,5 córners | 50% | 44% | 29% | 27% |
-| Más de 10,5 córners | 50% | 44% | 29% | 27% |
-| Faltas cometidas | 11,9 | 11,8 | 11,9 | 12,8 |
-| Faltas recibidas | 12,6 | 13,2 | 12,6 | 12,3 |
-| Amarillas propias | 1,8 | 1,8 | 1,7 | 2,0 |
-| Amarillas del rival | 1,9 | 1,9 | 1,8 | 1,5 |
-| Rojas / partido | 0,00 | 0,00 | 0,08 | 0,09 |
+| Partidos analizados | 21 | 10 | 25 | 12 |
+| Forma (últimos 5) | VDEVV | VDVDD | VVDVD | VVVDV |
+| Balance | 12V 3E 6D | 6V 1E 3D | 9V 7E 9D | 6V 2E 4D |
+| Goles a favor / partido | 2,05 | 1,80 | 1,64 | 1,75 |
+| Goles en contra / partido | 1,24 | 1,30 | 1,80 | 1,75 |
+| Goles a favor 1ª parte | 0,52 | 0,50 | 0,64 | 1,00 |
+| Goles a favor 2ª parte | 1,52 | 1,30 | 1,00 | 0,75 |
+| Goles en contra 1ª parte | 0,71 | 0,50 | 1,12 | 1,00 |
+| Goles en contra 2ª parte | 0,52 | 0,80 | 0,68 | 0,75 |
+| Más de 1,5 goles | 81% | 80% | 88% | 83% |
+| Más de 2,5 goles | 52% | 50% | 76% | 75% |
+| Más de 3,5 goles | 38% | 20% | 56% | 50% |
+| Ambos marcan | 57% | 60% | 72% | 50% |
+| Portería a cero | 24% | 30% | 8% | 17% |
+| Se queda sin marcar | 19% | 10% | 24% | 42% |
+| xG a favor | 2,04 | 2,42 | 1,74 | 1,62 |
+| xG en contra | 1,25 | 1,12 | 1,65 | 1,72 |
+| Tiros / partido | 17,0 | 17,2 | 15,6 | 13,2 |
+| Tiros a puerta / partido | 6,1 | 5,9 | 5,2 | 4,5 |
+| Tiros recibidos | 10,4 | 8,9 | 11,6 | 12,4 |
+| Tiros a puerta recibidos | 3,3 | 3,0 | 4,6 | 5,2 |
+| Posesión media % | 57 | 55 | 56 | 52 |
+| Córners a favor | 6,7 | 6,8 | 5,0 | 4,0 |
+| Córners en contra | 3,7 | 3,3 | 3,2 | 3,6 |
+| Córners a favor 1ª parte | 2,5 | 2,8 | 2,1 | 1,7 |
+| Córners a favor 2ª parte | 4,2 | 4,0 | 2,9 | 2,3 |
+| Córners totales del partido | 10,4 | 10,1 | 8,2 | 7,6 |
+| Córners totales 1ª parte | 4,2 | 4,2 | 3,6 | 3,4 |
+| Córners totales 2ª parte | 6,2 | 5,9 | 4,6 | 4,2 |
+| Más de 8,5 córners | 71% | 60% | 36% | 33% |
+| Más de 9,5 córners | 52% | 50% | 28% | 25% |
+| Más de 10,5 córners | 52% | 50% | 28% | 25% |
+| Faltas cometidas | 12,0 | 11,8 | 12,2 | 13,5 |
+| Faltas recibidas | 12,5 | 13,0 | 12,6 | 12,4 |
+| Amarillas propias | 1,9 | 2,0 | 1,7 | 2,0 |
+| Amarillas del rival | 1,9 | 2,0 | 1,8 | 1,6 |
+| Rojas / partido | 0,05 | 0,10 | 0,08 | 0,08 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles AZ Alkmaar | Recibe AZ Alkmaar | Tarjetas AZ Alkmaar | Goles NEC Nijmegen | Recibe NEC Nijmegen | Tarjetas NEC Nijmegen |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 7 | 3 | 4 | 6 | 4 |
-| 16-30' | 5 | 5 | 5 | 6 | 7 | 4 |
-| 31-45' | 3 | 3 | 5 | 5 | 13 | 9 |
-| 46-60' | 8 | 4 | 6 | 6 | 6 | 3 |
-| 61-75' | 8 | 2 | 5 | 7 | 8 | 6 |
-| 76-90' | 15 | 5 | 13 | 10 | 3 | 17 |
+| 1-15' | 3 | 7 | 3 | 4 | 7 | 4 |
+| 16-30' | 5 | 5 | 7 | 6 | 7 | 4 |
+| 31-45' | 3 | 3 | 6 | 6 | 14 | 9 |
+| 46-60' | 8 | 4 | 7 | 6 | 6 | 3 |
+| 61-75' | 8 | 2 | 5 | 8 | 8 | 6 |
+| 76-90' | 16 | 5 | 13 | 11 | 3 | 19 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**AZ Alkmaar:** J. Hornkamp (baja, Injury); A. Oufkir (baja, Injury); S. Resink (baja, Knee Injury - ACL); L. Schouten (baja, Injury); K. Smit (baja, Groin Injury); Weslley Patati (baja, Injury)
+**NEC Nijmegen:** B. Nuytinck (baja, Ankle Injury); P. Sandler (baja, Injury); P. Schuurs (baja, Hamstring Injury); A. Thomas (baja, Inactive)
 
 ## Enfrentamientos directos recientes
 - 2026-04-19 · KNVB Beker: AZ Alkmaar 5-1 NEC Nijmegen
@@ -126,67 +127,67 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de AZ Alkmaar
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Europa League | AZ Alkmaar 1-0 Sturm Graz | casa | 10-4 | 20 (7) - 11 (4) | 4-3 |
 | 2026-12-05 | Eredivisie | AZ Alkmaar 1-2 PSV Eindhoven | casa | 6-5 | 15 (7) - 7 (2) | 6-4 |
 | 2026-11-29 | Eredivisie | PEC Zwolle 1-1 AZ Alkmaar | fuera | 11-2 | 23 (5) - 10 (3) | 1-2 |
 | 2026-11-26 | Europa League | Sparta Praha 2-4 AZ Alkmaar | fuera | 0-2 | 18 (6) - 19 (5) | 3-1 |
 | 2026-11-22 | Eredivisie | Sparta Rotterdam 1-5 AZ Alkmaar | fuera | 4-5 | 14 (8) - 11 (2) | 1-3 |
 | 2026-11-08 | Eredivisie | AZ Alkmaar 4-3 Groningen | casa | 7-0 | 19 (5) - 9 (5) | 1-2 |
-| 2026-11-05 | Europa League | AZ Alkmaar 1-2 Juventus | casa | 4-2 | 18 (3) - 9 (3) | 1-3 |
 
 ## Jugadores de AZ Alkmaar
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| J. De Busser | G | 20 | 1800 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,2 | 1 | 0 |
-| P. Koopmeiners | M | 20 | 1795 | 3 | 2 | 25 | 1,2 | 9 | 0,5 | 36 | 12 | 0,6 | 4 | 0 |
-| R. Daal | F | 20 | 1582 | 7 | 5 | 37 | 1,9 | 18 | 0,9 | 10 | 32 | 1,6 | 3 | 0 |
-| M. Meerdink | F | 19 | 1471 | 10 | 3 | 48 | 2,5 | 23 | 1,2 | 31 | 28 | 1,5 | 0 | 0 |
-| D. Kwakman | M | 19 | 1430 | 2 | 2 | 23 | 1,2 | 7 | 0,4 | 10 | 31 | 1,6 | 0 | 0 |
-| W. Goes | D | 18 | 1407 | 0 | 1 | 8 | 0,4 | 0 | 0,0 | 15 | 18 | 1,0 | 3 | 0 |
-| E. Dijkstra | D | 17 | 1334 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 6 | 14 | 0,8 | 1 | 0 |
-| M. Chávez | D | 17 | 1252 | 3 | 5 | 13 | 0,8 | 8 | 0,5 | 18 | 16 | 0,9 | 1 | 0 |
+| J. De Busser | G | 21 | 1890 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 6 | 0,3 | 1 | 0 |
+| P. Koopmeiners | M | 21 | 1885 | 3 | 3 | 27 | 1,3 | 9 | 0,4 | 37 | 12 | 0,6 | 5 | 0 |
+| R. Daal | M | 21 | 1633 | 7 | 5 | 37 | 1,8 | 18 | 0,9 | 11 | 32 | 1,5 | 3 | 1 |
+| M. Meerdink | F | 20 | 1553 | 10 | 3 | 49 | 2,5 | 24 | 1,2 | 31 | 31 | 1,6 | 0 | 0 |
+| D. Kwakman | M | 20 | 1520 | 2 | 2 | 24 | 1,2 | 8 | 0,4 | 10 | 33 | 1,6 | 0 | 0 |
+| W. Goes | D | 19 | 1497 | 0 | 1 | 8 | 0,4 | 0 | 0,0 | 15 | 19 | 1,0 | 3 | 0 |
+| E. Dijkstra | D | 18 | 1359 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 6 | 15 | 0,8 | 1 | 0 |
+| M. Chávez | D | 18 | 1277 | 3 | 5 | 14 | 0,8 | 9 | 0,5 | 19 | 16 | 0,9 | 1 | 0 |
 | L. Schouten | D | 14 | 1181 | 1 | 0 | 8 | 0,6 | 1 | 0,1 | 17 | 6 | 0,4 | 2 | 0 |
-| C. Stengs | M | 19 | 865 | 2 | 3 | 17 | 0,9 | 7 | 0,4 | 14 | 7 | 0,4 | 2 | 0 |
-| W. Hoedt | D | 10 | 783 | 0 | 0 | 5 | 0,5 | 1 | 0,1 | 12 | 6 | 0,6 | 3 | 0 |
+| C. Stengs | M | 20 | 930 | 2 | 3 | 19 | 0,9 | 8 | 0,4 | 15 | 7 | 0,3 | 2 | 0 |
+| W. Hoedt | D | 11 | 873 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 12 | 6 | 0,5 | 3 | 0 |
 | A. Oufkir | F | 19 | 782 | 5 | 0 | 24 | 1,3 | 15 | 0,8 | 20 | 13 | 0,7 | 7 | 0 |
+| V. Byskov | M | 15 | 769 | 1 | 3 | 21 | 1,4 | 9 | 0,6 | 5 | 14 | 0,9 | 1 | 0 |
 | J. Clasie | M | 14 | 727 | 2 | 0 | 8 | 0,6 | 2 | 0,1 | 3 | 0 | 0,0 | 1 | 0 |
-| V. Byskov | M | 14 | 704 | 1 | 3 | 19 | 1,4 | 8 | 0,6 | 3 | 11 | 0,8 | 0 | 0 |
 | Weslley Patati | M | 13 | 663 | 3 | 1 | 24 | 1,8 | 9 | 0,7 | 15 | 15 | 1,2 | 3 | 0 |
-| M. de Wit | D | 12 | 555 | 0 | 0 | 4 | 0,3 | 0 | 0,0 | 6 | 4 | 0,3 | 1 | 0 |
+| M. de Wit | D | 13 | 637 | 0 | 0 | 4 | 0,3 | 0 | 0,0 | 8 | 4 | 0,3 | 1 | 0 |
 | K. Smit | M | 8 | 459 | 0 | 2 | 9 | 1,1 | 2 | 0,2 | 8 | 4 | 0,5 | 0 | 0 |
-| B. Kovacs | F | 11 | 320 | 0 | 1 | 16 | 1,5 | 2 | 0,2 | 4 | 11 | 1,0 | 0 | 0 |
-| D. Kasius | D | 10 | 280 | 0 | 0 | 6 | 0,6 | 1 | 0,1 | 3 | 2 | 0,2 | 2 | 0 |
+| D. Kasius | D | 11 | 361 | 0 | 0 | 7 | 0,6 | 2 | 0,2 | 7 | 2 | 0,2 | 2 | 0 |
+| B. Kovacs | F | 12 | 328 | 1 | 1 | 18 | 1,5 | 3 | 0,2 | 4 | 11 | 0,9 | 0 | 0 |
 | S. Maikuma | D | 9 | 200 | 1 | 1 | 2 | 0,2 | 2 | 0,2 | 5 | 4 | 0,4 | 1 | 0 |
 
 ## Últimos partidos de NEC Nijmegen
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Europa League | Ararat-Armenia 2-3 NEC Nijmegen | fuera | 3-3 | 17 (7) - 8 (6) | 2-2 |
 | 2026-12-05 | Eredivisie | Sparta Rotterdam 0-3 NEC Nijmegen | fuera | 5-3 | 15 (7) - 5 (3) | 1-2 |
 | 2026-11-29 | Eredivisie | NEC Nijmegen 0-1 Twente | casa | 4-4 | 14 (3) - 12 (4) | 3-2 |
 | 2026-11-26 | Europa League | NEC Nijmegen 3-1 Rennes | casa | 1-5 | 16 (4) - 21 (8) | 3-3 |
 | 2026-11-21 | Eredivisie | NEC Nijmegen 1-4 PSV Eindhoven | casa | 5-3 | 13 (8) - 16 (4) | 2-3 |
 | 2026-11-08 | Eredivisie | Utrecht 2-3 NEC Nijmegen | fuera | 8-3 | 16 (7) - 16 (5) | 3-2 |
-| 2026-11-05 | Europa League | NEC Nijmegen 3-1 Omonia Nicosia | casa | 5-2 | 19 (9) - 6 (3) | 1-0 |
 
 ## Jugadores de NEC Nijmegen
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| N. Lebreton | M | 24 | 1945 | 2 | 1 | 39 | 1,6 | 8 | 0,3 | 28 | 50 | 2,1 | 6 | 0 |
+| N. Lebreton | M | 25 | 2035 | 3 | 1 | 41 | 1,6 | 10 | 0,4 | 34 | 53 | 2,1 | 7 | 0 |
+| G. Crettaz | G | 22 | 1878 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 5 | 0,2 | 0 | 1 |
 | D. Nejašmić | M | 22 | 1862 | 1 | 2 | 11 | 0,5 | 6 | 0,3 | 12 | 19 | 0,9 | 0 | 0 |
-| G. Crettaz | G | 21 | 1788 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 4 | 0,2 | 0 | 1 |
-| T. Chery | M | 21 | 1785 | 7 | 3 | 54 | 2,6 | 25 | 1,2 | 7 | 11 | 0,5 | 0 | 0 |
-| B. Linssen | F | 22 | 1740 | 8 | 0 | 44 | 2,0 | 18 | 0,8 | 43 | 7 | 0,3 | 3 | 1 |
-| Clement Bischoff | M | 22 | 1603 | 7 | 2 | 31 | 1,4 | 11 | 0,5 | 12 | 39 | 1,8 | 5 | 0 |
-| D. Tadić | M | 19 | 1548 | 2 | 5 | 18 | 0,9 | 9 | 0,5 | 11 | 13 | 0,7 | 1 | 0 |
+| T. Chery | M | 22 | 1838 | 7 | 4 | 54 | 2,5 | 25 | 1,1 | 8 | 11 | 0,5 | 0 | 0 |
+| B. Linssen | F | 23 | 1830 | 9 | 0 | 47 | 2,0 | 20 | 0,9 | 45 | 7 | 0,3 | 3 | 1 |
+| Clement Bischoff | M | 23 | 1663 | 7 | 2 | 32 | 1,4 | 12 | 0,5 | 12 | 39 | 1,7 | 5 | 0 |
+| D. Tadić | M | 20 | 1608 | 2 | 5 | 19 | 0,9 | 9 | 0,5 | 12 | 14 | 0,7 | 1 | 0 |
 | T. Storm | D | 19 | 1472 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 21 | 11 | 0,6 | 3 | 0 |
-| Deveron Fonville | D | 17 | 1390 | 0 | 1 | 4 | 0,2 | 1 | 0,1 | 20 | 15 | 0,9 | 1 | 0 |
-| Jamiro Monteiro | M | 20 | 970 | 1 | 0 | 15 | 0,8 | 9 | 0,5 | 23 | 12 | 0,6 | 3 | 0 |
-| A. Kaplan | D | 12 | 899 | 0 | 0 | 12 | 1,0 | 3 | 0,2 | 11 | 25 | 2,1 | 3 | 0 |
-| Kevin Kers | F | 17 | 708 | 2 | 0 | 19 | 1,1 | 5 | 0,3 | 11 | 9 | 0,5 | 1 | 0 |
-| Gabriel Brás | D | 11 | 670 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 8 | 7 | 0,6 | 1 | 0 |
+| Deveron Fonville | D | 18 | 1457 | 0 | 1 | 4 | 0,2 | 1 | 0,1 | 20 | 15 | 0,8 | 1 | 0 |
+| Jamiro Monteiro | M | 21 | 1060 | 1 | 1 | 16 | 0,8 | 9 | 0,4 | 23 | 14 | 0,7 | 3 | 0 |
+| A. Kaplan | D | 13 | 966 | 0 | 0 | 12 | 0,9 | 3 | 0,2 | 13 | 25 | 1,9 | 3 | 0 |
+| Gabriel Brás | D | 12 | 760 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 9 | 7 | 0,6 | 1 | 0 |
+| Kevin Kers | F | 18 | 738 | 2 | 1 | 19 | 1,1 | 5 | 0,3 | 13 | 11 | 0,6 | 1 | 0 |
+| W. Willumsson | M | 17 | 547 | 1 | 1 | 8 | 0,5 | 2 | 0,1 | 7 | 8 | 0,5 | 3 | 0 |
 | Adam Tahaui | M | 12 | 520 | 2 | 0 | 12 | 1,0 | 3 | 0,2 | 4 | 11 | 0,9 | 0 | 0 |
+| K. Sierhuis | F | 16 | 501 | 3 | 1 | 24 | 1,5 | 9 | 0,6 | 4 | 10 | 0,6 | 1 | 0 |
 | P. Schuurs | D | 12 | 500 | 2 | 2 | 7 | 0,6 | 4 | 0,3 | 6 | 0 | 0,0 | 0 | 0 |
-| K. Sierhuis | F | 15 | 464 | 2 | 1 | 22 | 1,5 | 8 | 0,5 | 4 | 9 | 0,6 | 1 | 0 |
-| W. Willumsson | M | 16 | 457 | 1 | 1 | 8 | 0,5 | 2 | 0,1 | 5 | 7 | 0,4 | 3 | 0 |
+| D. Geiger | M | 13 | 468 | 0 | 1 | 4 | 0,3 | 2 | 0,2 | 11 | 8 | 0,6 | 0 | 0 |
 | Brayann Pereira | D | 7 | 454 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 8 | 8 | 1,1 | 3 | 0 |
-| D. Geiger | M | 12 | 445 | 0 | 1 | 4 | 0,3 | 2 | 0,2 | 10 | 6 | 0,5 | 0 | 0 |
 | M. Bakker | D | 7 | 438 | 0 | 1 | 3 | 0,4 | 2 | 0,3 | 5 | 0 | 0,0 | 1 | 0 |

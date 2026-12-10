@@ -1,10 +1,10 @@
 # Atletico Madrid – Valencia
 **LaLiga** · Regular Season - 16 · 13/12/2026 14:00 (hora España) · Metropolitano Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:58_
+_Actualizadas: 10/12 22:03_
 
 - **1X2:** 1 **1.33**  ·  X **5.25**  ·  2 **9.50**
 - **Doble oportunidad:** 1X **1.06**  ·  12 **1.17**  ·  X2 **3.40**
@@ -120,7 +120,8 @@ _Actualizadas: 10/12 10:58_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Atletico Madrid:** A. Lookman (baja, Knee Injury); C. Romero (baja, Personal Reasons); A. Sorloth (baja, Calf Injury); A. Baena (duda, Groin Injury)
+**Valencia:** S. Canos (baja, Knee Injury - ACL); A. Dieng (baja, Hamstring Injury); D. Lopez (baja, Knee Injury); J. Vazquez (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-05-02 · La Liga: Valencia 0-2 Atletico Madrid

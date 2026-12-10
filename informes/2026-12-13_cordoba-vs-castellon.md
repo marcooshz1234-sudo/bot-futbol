@@ -1,10 +1,10 @@
 # Cordoba – Castellón
 **Segunda División** · Regular Season - 18 · 13/12/2026 18:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 15:24_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **2.62**  ·  X **3.60**  ·  2 **2.40**
 - **Doble oportunidad:** 1X **1.62**  ·  12 **1.28**  ·  X2 **1.40**

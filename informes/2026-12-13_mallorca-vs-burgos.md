@@ -1,10 +1,10 @@
 # Mallorca – Burgos
 **Segunda División** · Regular Season - 18 · 13/12/2026 18:30 (hora España) · Estadi Mallorca Son Moix
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 15:24_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **1.62**  ·  X **3.70**  ·  2 **5.75**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.28**  ·  X2 **2.25**

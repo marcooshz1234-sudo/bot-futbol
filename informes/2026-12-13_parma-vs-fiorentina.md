@@ -1,10 +1,10 @@
 # Parma – Fiorentina
 **Serie A** · Regular Season - 15 · 13/12/2026 18:00 (hora España) · Stadio Ennio Tardini
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:59_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **5.75**  ·  X **4.10**  ·  2 **1.57**
 - **Doble oportunidad:** 1X **2.38**  ·  12 **1.22**  ·  X2 **1.14**
@@ -120,7 +120,8 @@ _Actualizadas: 10/12 10:59_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Fiorentina:** R. Sottil (baja, Back Injury)
+**Parma:** S. Britschgi (baja, Thigh Injury); G. Fabbian (baja, Red Card); L. Valenti (baja, Coach's Decision)
+**Fiorentina:** F. Parisi (baja, Knee Injury - ACL); M. Pongracic (baja, Muscle Injury); R. Sottil (baja, Back Injury); Viery (baja, Thigh Injury); V. Valdepenas (duda, Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-03-08 · Serie A: Fiorentina 0-0 Parma

@@ -1,10 +1,10 @@
 # Willem II – ADO Den Haag
 **Eredivisie** · Regular Season - 16 · 13/12/2026 14:30 (hora España) · Koning Willem II Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:58_
+_Actualizadas: 10/12 22:03_
 
 - **1X2:** 1 **2.75**  ·  X **3.50**  ·  2 **2.50**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.28**  ·  X2 **1.44**
@@ -111,7 +111,8 @@ _Actualizadas: 10/12 10:58_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Willem II:** M. Delanghe (baja, Injury); J. Hoogma (baja, Knee Injury); A. Lachkar (baja, Groin Injury); T. Didillon Hodl (duda, Inactive); F. Stam (duda, Injury); U. van Aalst (duda, Inactive)
+**ADO Den Haag:** D. Barany (baja, Inactive); P. Mulder (baja, Injury); L. Reischl (baja, Groin Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-02-24 · Eerste Divisie: Willem II 0-1 ADO Den Haag

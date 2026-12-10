@@ -1,14 +1,14 @@
 # VfB Stuttgart – Union Berlin
 **Bundesliga** · Regular Season - 13 · 12/12/2026 15:30 (hora España) · MHP Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:57_
+_Actualizadas: 10/12 22:02_
 
 - **1X2:** 1 **1.36**  ·  X **5.50**  ·  2 **7.50**
-- **Doble oportunidad:** 1X **1.11**  ·  12 **1.17**  ·  X2 **3.00**
-- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
+- **Doble oportunidad:** 1X **1.10**  ·  12 **1.14**  ·  X2 **3.00**
+- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
     - 1,5: más **1.11** · menos **6.50**
     - 2,5: más **1.40** · menos **3.00**
@@ -24,7 +24,7 @@ _Actualizadas: 10/12 10:57_
 - **Goles del local:**
     - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.30** · menos **3.40**
-    - 2,5: más **1.91** · menos **1.80**
+    - 2,5: más **2.00** · menos **1.73**
     - 3,5: más **3.50** · menos **1.28**
     - 4,5: más **7.00** · menos **1.10**
 - **Goles del visitante:**
@@ -43,11 +43,11 @@ _Actualizadas: 10/12 10:57_
     - 3,5: más **6.00** · menos **1.12**
 - **Both Teams Score - First Half:** Sí **3.50**  ·  No **1.28**
 - **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
-- **To Win Either Half:** 1 **1.20**  ·  2 **3.40**
+- **To Win Either Half:** 1 **1.20**  ·  2 **3.25**
 - **To Score In Both Halves By Teams:** 1 **1.80**  ·  2 **5.50**
 - **Win Both Halves:** 1 **3.00**  ·  2 **26.00**
-- **Results/Both Teams Score:** Home/Yes **2.40**  ·  Draw/Yes **6.00**  ·  Away/Yes **10.00**  ·  Home/No **2.75**  ·  Draw/No **26.00**  ·  Away/No **15.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **4.75**  ·  u/yes 2.5 **11.00**  ·  u/no 2.5 **3.75**
+- **Results/Both Teams Score:** Home/Yes **2.40**  ·  Draw/Yes **6.00**  ·  Away/Yes **10.00**  ·  Home/No **2.75**  ·  Draw/No **23.00**  ·  Away/No **15.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **11.00**  ·  u/no 2.5 **3.75**
 - **Home Corners Over/Under:**
     - 6,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
@@ -60,7 +60,7 @@ _Actualizadas: 10/12 10:57_
     - 29,5: más **1.83** · menos **1.83**
     - 30,5: más **1.91** · menos **1.80**
 - **Shots.1x2:** 1 **1.17**  ·  X **19.00**  ·  2 **5.00**
-- **Away Player Shots On Target Total:** Kastriot Imeri **51.00**  ·  Chris Fuhrich **29.00**  ·  Maximilian Mittelstadt **41.00**  ·  Leo Sauer **26.00**  ·  Andras Schafer **81.00**  ·  Bilal El Khannous **41.00**  ·  Emmanuel Latte Lath **11.00**  ·  Lorenz Assignon **34.00**  ·  Marin Ljubicic **21.00**  ·  Zeno Van Den Bosch **23.00**  ·  Dzenan Pejcinovic **4.75**  ·  Josip Juranovic **126.00**  ·  Woo-yeong Jeong **41.00**  ·  Dan-Axel Zagadou **17.00**  ·  Leonidas Stergiou **9.00**  ·  Nikolas Nartey **23.00**  ·  Marvin Friedrich **23.00**  ·  Grischa Promel **8.50**  ·  Derrick Kohn **126.00**  ·  Finn Jeltsch **15.00**  ·  Ohis Uduokhai **23.00**  ·  Livan Burcu **41.00**  ·  Yanik Spalt **34.00**  ·  Linus Guther **41.00**  ·  Jarzinho Malanga **19.00**  ·  Mekhi Gray **13.00**  ·  Angelo Stiller **41.00**  ·  Atakan Karazor **17.00**  ·  Deniz Undav **6.00**  ·  Ermedin Demirovic **6.50**  ·  Jamie Leweling **23.00**  ·  Josha Vagnoman **67.00**  ·  Ramon Hendriks **10.00**  ·  Julian Chabot **12.00**  ·  Ameen Al Dakhil **21.00**  ·  Michel Aebischer **51.00**  ·  Oliver Burke **29.00**  ·  Aljoscha Kemlein **101.00**  ·  Andrej Ilic **13.00**  ·  Christopher Trimmel **101.00**  ·  Janik Haberer **51.00**  ·  Leopold Querfeld **15.00**  ·  Rani Khedira **81.00**  ·  Robert Skov **67.00**  ·  Tim Skarke **41.00**  ·  Tom Rothe **51.00**  ·  Tiago Tomas **13.00**  ·  Luca Jaquez **10.00**
+- **Away Player Shots On Target Total:** Kastriot Imeri **51.00**  ·  Chris Fuhrich **29.00**  ·  Maximilian Mittelstadt **41.00**  ·  Leo Sauer **26.00**  ·  Andras Schafer **81.00**  ·  Bilal El Khannous **41.00**  ·  Emmanuel Latte Lath **11.00**  ·  Lorenz Assignon **34.00**  ·  Marin Ljubicic **21.00**  ·  Zeno Van Den Bosch **23.00**  ·  Dzenan Pejcinovic **4.75**  ·  Josip Juranovic **126.00**  ·  Woo-yeong Jeong **41.00**  ·  Dan-Axel Zagadou **17.00**  ·  Leonidas Stergiou **9.00**  ·  Nikolas Nartey **23.00**  ·  Marvin Friedrich **23.00**  ·  Grischa Promel **8.50**  ·  Derrick Kohn **126.00**  ·  Finn Jeltsch **15.00**  ·  Ohis Uduokhai **23.00**  ·  Livan Burcu **41.00**  ·  Yanik Spalt **34.00**  ·  Linus Guther **41.00**  ·  Jarzinho Malanga **19.00**  ·  Mekhi Gray **13.00**  ·  Angelo Stiller **41.00**  ·  Atakan Karazor **17.00**  ·  Deniz Undav **6.00**  ·  Ermedin Demirovic **6.50**  ·  Jamie Leweling **23.00**  ·  Josha Vagnoman **67.00**  ·  Ramon Hendriks **10.00**  ·  Julian Chabot **11.00**  ·  Ameen Al Dakhil **21.00**  ·  Michel Aebischer **41.00**  ·  Oliver Burke **29.00**  ·  Aljoscha Kemlein **81.00**  ·  Andrej Ilic **13.00**  ·  Christopher Trimmel **81.00**  ·  Janik Haberer **41.00**  ·  Leopold Querfeld **13.00**  ·  Rani Khedira **81.00**  ·  Robert Skov **67.00**  ·  Tim Skarke **41.00**  ·  Tom Rothe **41.00**  ·  Tiago Tomas **13.00**  ·  Luca Jaquez **10.00**
 - **Away Player Shots Total:**
     - 10,5: más **1.83** · menos **1.83**
     - 11,5: más **1.91** · menos **1.80**
@@ -125,7 +125,7 @@ _Actualizadas: 10/12 10:57_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**VfB Stuttgart:** J. Chabot (baja, Thigh Injury); M. Mittelstadt (baja, Muscle Injury); Y. Spalt (baja, Hip Injury)
+**VfB Stuttgart:** J. Chabot (baja, Thigh Injury); Y. Spalt (baja, Hip Injury); M. Mittelstadt (duda, Muscle Injury)
 **Union Berlin:** J. Juranovic (baja, Illness); R. Khedira (baja, Injury); A. Markgraf (baja, Knee Injury); S. Nsoki (baja, Muscle Injury); R. Skov (baja, Injury); F. Uduokhai (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes

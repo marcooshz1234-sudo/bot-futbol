@@ -1,10 +1,10 @@
 # Coventry – Aston Villa
 **Premier League** · Regular Season - 15 · 13/12/2026 17:30 (hora España) · Coventry Building Society Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:59_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **3.60**  ·  X **3.80**  ·  2 **1.95**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.25**  ·  X2 **1.28**
@@ -131,8 +131,8 @@ _Actualizadas: 10/12 10:59_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Coventry:** H. Wright (baja, Muscle Bruise)
-**Aston Villa:** A. Onana (baja, Jumpers Knee)
+**Coventry:** A. Amenda (baja, Calf Injury); T. Awoniyi (baja, Ankle Injury); J. Eccles (baja, Ankle Injury); L. Woolfenden (baja, Knee Injury); H. Wright (baja, Muscle Injury); C. Yirenkyi (duda, Ankle Injury)
+**Aston Villa:** A. Onana (baja, Knee Injury - ACL); M. Ruggeri (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-09-16 · League Cup: Coventry 1-3 Aston Villa

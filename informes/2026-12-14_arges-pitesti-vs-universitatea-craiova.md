@@ -1,7 +1,7 @@
 # Arges Pitesti – Universitatea Craiova
 **Liga I** · Regular Season - 19 · 14/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Arges Pitesti (total) | Arges Pitesti en casa | Universitatea Craiova (total) | Universitatea Craiova fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 9 | 30 | 15 |
-| Forma (últimos 5) | EVEVD | EVDDE | VVDVE | VDVEV |
-| Balance | 5V 5E 8D | 3V 3E 3D | 18V 7E 5D | 7V 4E 4D |
-| Goles a favor / partido | 0,61 | 0,67 | 2,03 | 1,67 |
-| Goles en contra / partido | 0,94 | 0,67 | 0,90 | 1,20 |
-| Goles a favor 1ª parte | 0,33 | 0,33 | 0,90 | 0,80 |
-| Goles a favor 2ª parte | 0,28 | 0,33 | 1,13 | 0,87 |
-| Goles en contra 1ª parte | 0,44 | 0,22 | 0,37 | 0,40 |
-| Goles en contra 2ª parte | 0,50 | 0,44 | 0,53 | 0,80 |
-| Más de 1,5 goles | 39% | 33% | 73% | 60% |
-| Más de 2,5 goles | 17% | 11% | 50% | 40% |
-| Más de 3,5 goles | 11% | 0% | 43% | 40% |
-| Ambos marcan | 28% | 33% | 47% | 47% |
-| Portería a cero | 33% | 33% | 40% | 33% |
-| Se queda sin marcar | 50% | 44% | 17% | 27% |
-| xG a favor | 1,37 | 1,20 | 2,07 | 1,75 |
-| xG en contra | 1,20 | 0,80 | 0,98 | 1,29 |
-| Tiros / partido | 13,8 | 12,7 | 16,3 | 15,7 |
-| Tiros a puerta / partido | 3,2 | 2,8 | 6,0 | 5,8 |
-| Tiros recibidos | 13,7 | 11,6 | 9,1 | 9,9 |
-| Tiros a puerta recibidos | 4,3 | 3,9 | 3,0 | 3,7 |
-| Posesión media % | 45 | 46 | 53 | 52 |
-| Córners a favor | 5,2 | 5,2 | 4,4 | 3,7 |
+| Partidos analizados | 18 | 9 | 31 | 16 |
+| Forma (últimos 5) | EVEVD | EVDDE | VVVDV | VVDVE |
+| Balance | 5V 5E 8D | 3V 3E 3D | 19V 7E 5D | 8V 4E 4D |
+| Goles a favor / partido | 0,61 | 0,67 | 2,06 | 1,75 |
+| Goles en contra / partido | 0,94 | 0,67 | 0,87 | 1,12 |
+| Goles a favor 1ª parte | 0,33 | 0,33 | 0,94 | 0,88 |
+| Goles a favor 2ª parte | 0,28 | 0,33 | 1,13 | 0,88 |
+| Goles en contra 1ª parte | 0,44 | 0,22 | 0,35 | 0,38 |
+| Goles en contra 2ª parte | 0,50 | 0,44 | 0,52 | 0,75 |
+| Más de 1,5 goles | 39% | 33% | 74% | 62% |
+| Más de 2,5 goles | 17% | 11% | 52% | 44% |
+| Más de 3,5 goles | 11% | 0% | 42% | 38% |
+| Ambos marcan | 28% | 33% | 45% | 44% |
+| Portería a cero | 33% | 33% | 42% | 38% |
+| Se queda sin marcar | 50% | 44% | 16% | 25% |
+| xG a favor | 1,37 | 1,20 | 2,04 | 1,74 |
+| xG en contra | 1,20 | 0,80 | 0,97 | 1,25 |
+| Tiros / partido | 13,8 | 12,7 | 16,1 | 15,3 |
+| Tiros a puerta / partido | 3,2 | 2,8 | 5,9 | 5,6 |
+| Tiros recibidos | 13,7 | 11,6 | 9,2 | 10,1 |
+| Tiros a puerta recibidos | 4,3 | 3,9 | 2,9 | 3,4 |
+| Posesión media % | 45 | 46 | 52 | 51 |
+| Córners a favor | 5,2 | 5,2 | 4,3 | 3,6 |
 | Córners en contra | 5,2 | 4,0 | 3,5 | 4,0 |
 | Córners a favor 1ª parte | 3,1 | 3,0 | 2,0 | 2,1 |
 | Córners a favor 2ª parte | 2,1 | 2,2 | 2,0 | 1,4 |
-| Córners totales del partido | 10,4 | 9,2 | 7,9 | 7,7 |
-| Córners totales 1ª parte | 5,0 | 4,3 | 3,0 | 3,3 |
+| Córners totales del partido | 10,4 | 9,2 | 7,9 | 7,6 |
+| Córners totales 1ª parte | 5,0 | 4,3 | 3,0 | 3,2 |
 | Córners totales 2ª parte | 5,4 | 4,9 | 4,2 | 3,9 |
-| Más de 8,5 córners | 72% | 67% | 41% | 40% |
-| Más de 9,5 córners | 61% | 44% | 28% | 20% |
-| Más de 10,5 córners | 56% | 33% | 17% | 7% |
-| Faltas cometidas | 13,3 | 13,8 | 11,0 | 9,7 |
-| Faltas recibidas | 10,8 | 11,6 | 10,2 | 11,5 |
+| Más de 8,5 córners | 72% | 67% | 40% | 38% |
+| Más de 9,5 córners | 61% | 44% | 27% | 19% |
+| Más de 10,5 córners | 56% | 33% | 17% | 6% |
+| Faltas cometidas | 13,3 | 13,8 | 11,2 | 10,2 |
+| Faltas recibidas | 10,8 | 11,6 | 10,1 | 11,3 |
 | Amarillas propias | 2,5 | 2,4 | 1,9 | 1,8 |
-| Amarillas del rival | 2,3 | 2,8 | 2,0 | 2,5 |
-| Rojas / partido | 0,06 | 0,11 | 0,17 | 0,27 |
+| Amarillas del rival | 2,3 | 2,8 | 2,0 | 2,3 |
+| Rojas / partido | 0,06 | 0,11 | 0,17 | 0,25 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Arges Pitesti | Recibe Arges Pitesti | Tarjetas Arges Pitesti | Goles Universitatea Craiova | Recibe Universitatea Craiova | Tarjetas Universitatea Craiova |
 |---|---|---|---|---|---|---|
-| 1-15' | 1 | 0 | 2 | 6 | 6 | 1 |
+| 1-15' | 1 | 0 | 2 | 8 | 6 | 1 |
 | 16-30' | 3 | 6 | 3 | 11 | 4 | 9 |
 | 31-45' | 2 | 2 | 13 | 10 | 1 | 16 |
 | 46-60' | 1 | 3 | 5 | 14 | 2 | 8 |
 | 61-75' | 2 | 1 | 6 | 5 | 6 | 7 |
-| 76-90' | 2 | 5 | 19 | 15 | 8 | 26 |
+| 76-90' | 2 | 5 | 19 | 16 | 8 | 27 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -107,33 +107,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Universitatea Craiova
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Conference League | Kairat Almaty 0-3 Universitatea Craiova | fuera | 3-4 | 10 (3) - 13 (0) | 1-0 |
 | 2026-12-06 | Liga I | Petrolul Ploiesti 0-1 Universitatea Craiova | fuera | 2-2 | 14 (4) - 4 (2) | 4-5 |
 | 2026-11-30 | Liga I | Universitatea Craiova 3-1 Dinamo Bucuresti | casa | 1-4 | 10 (6) - 14 (2) | 2-2 |
 | 2026-11-26 | Conference League | Brighton 4-0 Universitatea Craiova | fuera | 0-9 | 4 (2) - 27 (10) | 2-2 |
 | 2026-11-22 | Liga I | Uta Arad 2-6 Universitatea Craiova | fuera | 7-3 | 15 (9) - 5 (4) | 1-3 |
 | 2026-11-08 | Liga I | CFR 1907 Cluj 0-0 Universitatea Craiova | fuera | 4-2 | 20 (6) - 5 (1) | –-– |
-| 2026-11-05 | Conference League | Universitatea Craiova 2-0 Egnatia Rrogozhinë | casa | 5-6 | 19 (9) - 9 (4) | 4-2 |
 
 ## Jugadores de Universitatea Craiova
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Nicușor Bancu | M | 23 | 1846 | 1 | 6 | 14 | 0,6 | 4 | 0,2 | 30 | 12 | 0,5 | 5 | 0 |
-| Nikola Stevanović | D | 22 | 1837 | 2 | 0 | 11 | 0,5 | 4 | 0,2 | 13 | 6 | 0,3 | 3 | 0 |
+| N. Bancu | M | 24 | 1936 | 1 | 6 | 14 | 0,6 | 4 | 0,2 | 32 | 12 | 0,5 | 5 | 0 |
+| N. Stevanović | D | 23 | 1927 | 3 | 0 | 12 | 0,5 | 5 | 0,2 | 14 | 7 | 0,3 | 3 | 0 |
+| O. Romanchuk | D | 22 | 1789 | 3 | 1 | 12 | 0,5 | 5 | 0,2 | 20 | 5 | 0,2 | 8 | 0 |
+| T. Băluță | M | 22 | 1744 | 0 | 4 | 27 | 1,2 | 7 | 0,3 | 29 | 7 | 0,3 | 2 | 0 |
 | Vladimir Screciu | D | 22 | 1723 | 1 | 0 | 11 | 0,5 | 4 | 0,2 | 10 | 19 | 0,9 | 2 | 1 |
-| Oleksandr Romanchuk | D | 21 | 1699 | 3 | 1 | 12 | 0,6 | 5 | 0,2 | 17 | 4 | 0,2 | 7 | 0 |
-| Tudor Băluță | M | 21 | 1657 | 0 | 4 | 27 | 1,3 | 7 | 0,3 | 29 | 7 | 0,3 | 2 | 0 |
-| Carlos Mora | M | 21 | 1626 | 0 | 8 | 18 | 0,9 | 5 | 0,2 | 25 | 13 | 0,6 | 0 | 1 |
-| Alexandru Cicâldău | M | 21 | 1529 | 4 | 6 | 34 | 1,6 | 14 | 0,7 | 7 | 21 | 1,0 | 2 | 0 |
-| Laurenţiu Popescu | G | 17 | 1518 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,3 | 0 | 0 |
-| David Matei | F | 21 | 1293 | 3 | 4 | 30 | 1,4 | 18 | 0,9 | 16 | 18 | 0,9 | 3 | 0 |
-| Ștefan Baiaram | F | 18 | 1053 | 5 | 7 | 28 | 1,6 | 13 | 0,7 | 9 | 21 | 1,2 | 2 | 0 |
-| Samuel Teles | M | 18 | 927 | 1 | 0 | 14 | 0,8 | 6 | 0,3 | 14 | 15 | 0,8 | 3 | 0 |
-| Assad Al-Hamlawi | F | 17 | 913 | 9 | 0 | 41 | 2,4 | 23 | 1,4 | 14 | 10 | 0,6 | 1 | 0 |
-| Monday Etim | F | 12 | 632 | 3 | 2 | 13 | 1,1 | 7 | 0,6 | 10 | 15 | 1,2 | 3 | 0 |
-| Simon Elisor | F | 16 | 618 | 11 | 0 | 24 | 1,5 | 16 | 1,0 | 8 | 11 | 0,7 | 3 | 0 |
+| C. Mora | M | 22 | 1716 | 1 | 9 | 19 | 0,9 | 6 | 0,3 | 26 | 14 | 0,6 | 0 | 1 |
+| L. Popescu | G | 18 | 1608 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,3 | 0 | 0 |
+| A. Cicâldău | M | 22 | 1574 | 4 | 7 | 34 | 1,5 | 14 | 0,6 | 8 | 21 | 1,0 | 2 | 0 |
+| D. Matei | M | 22 | 1299 | 3 | 4 | 30 | 1,4 | 18 | 0,8 | 17 | 18 | 0,8 | 3 | 0 |
+| Ș. Baiaram | F | 19 | 1137 | 6 | 7 | 30 | 1,6 | 14 | 0,7 | 11 | 22 | 1,2 | 2 | 0 |
+| A. Al Hamlawi | F | 18 | 981 | 9 | 0 | 42 | 2,3 | 23 | 1,3 | 16 | 10 | 0,6 | 1 | 0 |
+| Samuel Teles | M | 19 | 949 | 1 | 0 | 14 | 0,7 | 6 | 0,3 | 14 | 16 | 0,8 | 3 | 0 |
+| M. Etim | F | 13 | 700 | 3 | 2 | 14 | 1,1 | 7 | 0,5 | 11 | 15 | 1,2 | 3 | 0 |
+| S. Elisor | F | 17 | 640 | 11 | 0 | 26 | 1,5 | 16 | 0,9 | 9 | 12 | 0,7 | 3 | 0 |
 | Steven Nsimba | F | 14 | 579 | 5 | 1 | 15 | 1,1 | 10 | 0,7 | 4 | 12 | 0,9 | 2 | 0 |
+| João Lameira | M | 13 | 570 | 0 | 0 | 6 | 0,5 | 2 | 0,2 | 13 | 10 | 0,8 | 1 | 0 |
 | Răzvan Sava | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 1 | 0 |
-| João Lameira | M | 12 | 525 | 0 | 0 | 6 | 0,5 | 2 | 0,2 | 12 | 10 | 0,8 | 1 | 0 |
 | A. Mekvabishvili | M | 7 | 479 | 0 | 1 | 7 | 1,0 | 2 | 0,3 | 6 | 5 | 0,7 | 1 | 0 |
+| A. Rus | D | 8 | 422 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 5 | 1 | 0,1 | 1 | 1 |
 | Luca Băsceanu | M | 14 | 391 | 0 | 1 | 12 | 0,9 | 7 | 0,5 | 1 | 12 | 0,9 | 1 | 0 |
-| Adrian Rus | D | 7 | 332 | 1 | 0 | 2 | 0,3 | 1 | 0,1 | 4 | 1 | 0,1 | 1 | 1 |

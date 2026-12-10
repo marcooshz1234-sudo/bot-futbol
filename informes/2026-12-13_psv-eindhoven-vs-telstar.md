@@ -1,10 +1,10 @@
 # PSV Eindhoven – Telstar
 **Eredivisie** · Regular Season - 16 · 13/12/2026 12:15 (hora España) · Philips Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:58_
+_Actualizadas: 10/12 22:03_
 
 - **1X2:** 1 **1.12**  ·  X **9.00**  ·  2 **19.00**
 - **Doble oportunidad:** 1X **1.02**  ·  12 **1.07**  ·  X2 **6.50**
@@ -115,7 +115,8 @@ _Actualizadas: 10/12 10:58_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**PSV Eindhoven:** Mauro Junior (baja, Groin Injury); S. Mijnans (baja, Calf Injury); A. Nagalo (baja, Injury); S. Ouaissa (baja, Muscle Injury); A. Plea (baja, Surgery); J. Schouten (duda, Knee Injury - ACL)
+**Telstar:** R. Oudsten (duda, Inactive); T. Owusu (duda, Inactive); J. Seedorf (duda, Inactive)
 
 ## Enfrentamientos directos recientes
 - 2026-03-22 · Eredivisie: Telstar 3-1 PSV Eindhoven

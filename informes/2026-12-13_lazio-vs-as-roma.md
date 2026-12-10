@@ -1,10 +1,10 @@
 # Lazio – AS Roma
 **Serie A** · Regular Season - 15 · 13/12/2026 12:30 (hora España) · Stadio Olimpico
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:58_
+_Actualizadas: 10/12 22:03_
 
 - **1X2:** 1 **3.75**  ·  X **3.50**  ·  2 **2.00**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.30**  ·  X2 **1.28**
@@ -124,7 +124,8 @@ _Actualizadas: 10/12 10:58_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Lazio:** F. Dele-Bashiru (baja, Red Card); A. Furlanetto (baja, Knee Injury); A. Marusic (baja, Muscle Injury); J. Sutalo (baja, Muscle Injury); N. Tavares (baja, Muscle Injury); K. Taylor (baja, Thigh Injury)
+**AS Roma:** L. Pellegrini (baja, Thigh Injury); D. Rensch (baja, Muscle Injury); D. S. Vasquez Llach (baja, Inactive); Wesley Franca (baja, Groin Injury); G. Mancini (duda, Ankle Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-05-17 · Serie A: AS Roma 2-0 Lazio

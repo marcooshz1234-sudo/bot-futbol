@@ -1,10 +1,10 @@
 # Ajax – Cambuur
 **Eredivisie** · Regular Season - 16 · 13/12/2026 20:00 (hora España) · Johan Cruijff Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:59_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **1.33**  ·  X **5.75**  ·  2 **8.00**
 - **Doble oportunidad:** 1X **1.10**  ·  12 **1.14**  ·  X2 **3.40**

@@ -1,13 +1,13 @@
 # QPR – Watford
 **Championship** · Regular Season - 21 · 12/12/2026 13:30 (hora España) · Loftus Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:57_
+_Actualizadas: 10/12 22:02_
 
 - **1X2:** 1 **1.53**  ·  X **4.00**  ·  2 **6.00**
-- **Doble oportunidad:** 1X **1.14**  ·  12 **1.22**  ·  X2 **2.38**
+- **Doble oportunidad:** 1X **1.12**  ·  12 **1.22**  ·  X2 **2.38**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.91**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
@@ -46,7 +46,7 @@ _Actualizadas: 10/12 10:57_
 - **To Win Either Half:** 1 **1.30**  ·  2 **3.00**
 - **To Score In Both Halves By Teams:** 1 **2.25**  ·  2 **6.50**
 - **Win Both Halves:** 1 **3.75**  ·  2 **23.00**
-- **Results/Both Teams Score:** Home/Yes **3.20**  ·  Draw/Yes **5.50**  ·  Away/Yes **10.00**  ·  Home/No **2.62**  ·  Draw/No **13.00**  ·  Away/No **11.00**
+- **Results/Both Teams Score:** Home/Yes **3.20**  ·  Draw/Yes **5.00**  ·  Away/Yes **11.00**  ·  Home/No **2.62**  ·  Draw/No **13.00**  ·  Away/No **11.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **2.62**
 - **Home Corners Over/Under:**
     - 6,5: más **2.00** · menos **1.73**
@@ -57,6 +57,8 @@ _Actualizadas: 10/12 10:57_
     - 2,5: más **2.25** · menos **1.57**
 - **Away Team Total Cards:**
     - 2,5: más **1.67** · menos **2.10**
+- **Total ShotOnGoal:**
+    - 9,5: más **2.10** · menos **1.67**
 - **ShotOnTarget 1x2:** 1 **1.22**  ·  X **9.00**  ·  2 **5.00**
 - **Total Shots:**
     - 27,5: más **2.00** · menos **1.73**

@@ -1,10 +1,10 @@
 # Real Madrid – Osasuna
 **LaLiga** · Regular Season - 16 · 13/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:59_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **1.12**  ·  X **10.00**  ·  2 **17.00**
 - **Doble oportunidad:** 1X **1.03**  ·  12 **1.07**  ·  X2 **6.00**

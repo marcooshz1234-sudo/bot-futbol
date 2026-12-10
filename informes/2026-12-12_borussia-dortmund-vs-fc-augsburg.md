@@ -1,13 +1,13 @@
 # Borussia Dortmund – FC Augsburg
 **Bundesliga** · Regular Season - 13 · 12/12/2026 15:30 (hora España) · Signal Iduna Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:57_
+_Actualizadas: 10/12 22:02_
 
 - **1X2:** 1 **1.50**  ·  X **4.50**  ·  2 **6.00**
-- **Doble oportunidad:** 1X **1.17**  ·  12 **1.18**  ·  X2 **2.62**
+- **Doble oportunidad:** 1X **1.12**  ·  12 **1.18**  ·  X2 **2.50**
 - **Ambos marcan:** Sí **1.50**  ·  No **2.50**
 - **Goles más/menos:**
     - 1,5: más **1.11** · menos **6.50**
@@ -30,14 +30,14 @@ _Actualizadas: 10/12 10:57_
 - **Goles del visitante:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.75** · menos **1.40**
-    - 2,5: más **7.00** · menos **1.10**
+    - 2,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
     - 10: más **1.82** · menos **1.98**
     - 10,5: más **2.00** · menos **1.73**
-- **Córners 1X2:** 1 **1.20**  ·  X **11.00**  ·  2 **5.00**
+- **Córners 1X2:** 1 **1.25**  ·  X **10.00**  ·  2 **4.50**
 - **1X2 descanso:** 1 **1.91**  ·  X **2.75**  ·  2 **5.00**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.11** · menos **6.50**
+    - 0,5: más **1.12** · menos **6.00**
     - 1,5: más **1.57** · menos **2.25**
     - 2,5: más **2.75** · menos **1.40**
     - 3,5: más **6.00** · menos **1.12**
@@ -47,12 +47,12 @@ _Actualizadas: 10/12 10:57_
 - **To Score In Both Halves By Teams:** 1 **1.91**  ·  2 **4.33**
 - **Win Both Halves:** 1 **3.50**  ·  2 **21.00**
 - **Results/Both Teams Score:** Home/Yes **2.50**  ·  Draw/Yes **5.00**  ·  Away/Yes **8.00**  ·  Home/No **3.40**  ·  Draw/No **23.00**  ·  Away/No **13.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.67**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **10.00**  ·  u/no 2.5 **3.75**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.67**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **3.75**
 - **Home Corners Over/Under:**
-    - 6,5: más **1.73** · menos **2.00**
+    - 6,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**
     - 2,5: más **1.62** · menos **2.20**
-    - 3,5: más **2.25** · menos **1.57**
+    - 3,5: más **2.00** · menos **1.73**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.50**  ·  Menos de 5 **2.00**  ·  Más de 4.5 **1.78**  ·  Menos de 4.5 **2.02**
 - **Total ShotOnGoal:**
     - 10,5: más **1.80** · menos **1.91**
@@ -124,8 +124,8 @@ _Actualizadas: 10/12 10:57_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Borussia Dortmund:** W. Anton (baja, Illness); E. Can (baja, Knee Injury); S. Inacio (baja, Knee Injury); K. Karetsas (baja, Ankle Injury); G. Konstantelias (baja, Knee Injury - ACL); J. Lerma (baja, Muscle Injury); L. Reggiani (baja, Foot Injury); D. Svensson (baja, Hip Injury)
-**FC Augsburg:** C. Matsima (baja, Groin Injury); S. Mounie (baja, Injury)
+**Borussia Dortmund:** W. Anton (baja, Illness); E. Can (baja, Knee Injury); S. Inacio (baja, Knee Injury); G. Kobel (baja, Knee Injury); G. Konstantelias (baja, Knee Injury - ACL); J. Lerma (baja, Muscle Injury); L. Reggiani (baja, Foot Injury); M. Sabitzer (baja, Calf Injury); D. Svensson (baja, Hip Injury); E. dos Santos (duda, Illness); K. Karetsas (duda, Ankle Injury)
+**FC Augsburg:** S. Mounie (baja, Injury); C. Matsima (duda, Groin Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-03-14 · Bundesliga: Borussia Dortmund 2-0 FC Augsburg

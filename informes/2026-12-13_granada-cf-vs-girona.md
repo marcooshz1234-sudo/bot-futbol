@@ -1,10 +1,10 @@
 # Granada CF – Girona
 **Segunda División** · Regular Season - 18 · 13/12/2026 16:15 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 15:24_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **2.80**  ·  X **3.20**  ·  2 **2.50**
 - **Doble oportunidad:** 1X **1.57**  ·  12 **1.33**  ·  X2 **1.40**

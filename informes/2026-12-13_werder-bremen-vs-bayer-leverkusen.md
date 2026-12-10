@@ -1,10 +1,10 @@
 # Werder Bremen – Bayer Leverkusen
 **Bundesliga** · Regular Season - 13 · 13/12/2026 19:30 (hora España) · Weserstadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:59_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **3.90**  ·  X **4.10**  ·  2 **1.80**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.22**  ·  X2 **1.28**

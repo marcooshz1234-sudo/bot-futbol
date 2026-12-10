@@ -1,10 +1,10 @@
 # Brighton – Everton
 **Premier League** · Regular Season - 15 · 13/12/2026 15:00 (hora España) · Amex Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:58_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **1.65**  ·  X **4.00**  ·  2 **5.25**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.30**
@@ -128,7 +128,8 @@ _Actualizadas: 10/12 10:58_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Brighton:** K. Mitoma (baja, Hamstring Injury); Z. Yohanna (baja, Wound); O. Azeez (baja, Abdominal Strain); E. Ferguson (baja, Sprained Ankle); S. Tzimas (baja, Jumpers Knee)
+**Brighton:** C. Andres (baja, Yellow Cards); L. Dunk (baja, Hip Injury); E. Ferguson (baja, Ankle Injury); K. Mitoma (baja, Hamstring Injury); M. O'Riley (baja, Ankle Injury); S. Tzimas (baja, Knee Injury - ACL); M. Yalcouye (baja, Knee Injury); Z. Yohanna (baja, Thigh Injury)
+**Everton:** C. Norgaard (baja, Achilles Tendon Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-01-31 · Premier League: Brighton 1-1 Everton

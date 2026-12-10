@@ -1,10 +1,10 @@
 # Arsenal – Bournemouth
 **Premier League** · Regular Season - 15 · 13/12/2026 15:00 (hora España) · Emirates Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:58_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **1.60**  ·  X **4.00**  ·  2 **5.75**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.22**  ·  X2 **2.38**
@@ -132,7 +132,8 @@ _Actualizadas: 10/12 10:58_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Bournemouth:** J. Araujo (baja, Thigh Problems)
+**Arsenal:** B. Saka (baja, Thigh Injury); M. Zubimendi (baja, Muscle Injury)
+**Bournemouth:** J. Araujo (baja, Thigh Injury); J. Sanchez (baja, Ankle Injury); A. Toth (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-04-11 · Premier League: Arsenal 1-2 Bournemouth

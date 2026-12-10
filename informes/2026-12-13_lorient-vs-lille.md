@@ -1,10 +1,10 @@
 # Lorient – Lille
 **Ligue 1** · Regular Season - 14 · 13/12/2026 15:00 (hora España) · Stade du Moustoir
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:58_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **3.00**  ·  X **3.10**  ·  2 **2.50**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.36**  ·  X2 **1.40**
@@ -123,7 +123,8 @@ _Actualizadas: 10/12 10:58_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Lille:** H. Igamane (baja, Jumpers Knee)
+**Lorient:** P. Katseris (baja, Muscle Injury); N. Adjei (duda, Foot Injury)
+**Lille:** H. Igamane (baja, Knee Injury - ACL); T. Nianzou (baja, Leg Injury); T. Santos (baja, Knee Injury - ACL)
 
 ## Enfrentamientos directos recientes
 - 2026-03-08 · Ligue 1: Lille 1-1 Lorient

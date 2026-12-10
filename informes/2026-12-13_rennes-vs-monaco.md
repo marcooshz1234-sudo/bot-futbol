@@ -1,10 +1,10 @@
 # Rennes – Monaco
 **Ligue 1** · Regular Season - 14 · 13/12/2026 17:15 (hora España) · Roazhon Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:59_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **2.45**  ·  X **3.50**  ·  2 **2.80**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.62**
@@ -75,58 +75,59 @@ _Actualizadas: 10/12 10:59_
 ## Estadísticas de equipo
 | | Rennes (total) | Rennes en casa | Monaco (total) | Monaco fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 9 | 19 | 10 |
-| Forma (últimos 5) | VDDED | VDEVV | VVVEE | VVEDD |
-| Balance | 7V 5E 6D | 6V 2E 1D | 12V 5E 2D | 6V 2E 2D |
-| Goles a favor / partido | 1,83 | 2,22 | 1,89 | 1,70 |
-| Goles en contra / partido | 1,89 | 1,22 | 1,05 | 1,30 |
-| Goles a favor 1ª parte | 1,00 | 1,11 | 0,89 | 0,80 |
-| Goles a favor 2ª parte | 0,83 | 1,11 | 1,00 | 0,90 |
-| Goles en contra 1ª parte | 1,00 | 0,56 | 0,47 | 0,60 |
-| Goles en contra 2ª parte | 0,89 | 0,67 | 0,58 | 0,70 |
-| Más de 1,5 goles | 83% | 78% | 89% | 80% |
-| Más de 2,5 goles | 78% | 78% | 58% | 60% |
-| Más de 3,5 goles | 56% | 44% | 32% | 40% |
-| Ambos marcan | 72% | 67% | 74% | 80% |
-| Portería a cero | 22% | 33% | 21% | 10% |
-| Se queda sin marcar | 17% | 11% | 5% | 10% |
-| xG a favor | 1,86 | 1,72 | 1,42 | 1,19 |
-| xG en contra | 1,97 | 1,35 | 1,12 | 1,37 |
-| Tiros / partido | 17,2 | 17,1 | 12,4 | 11,5 |
-| Tiros a puerta / partido | 6,1 | 6,2 | 4,8 | 4,4 |
-| Tiros recibidos | 12,9 | 11,2 | 12,5 | 16,4 |
-| Tiros a puerta recibidos | 4,6 | 3,8 | 4,1 | 5,4 |
-| Posesión media % | 54 | 53 | 53 | 50 |
-| Córners a favor | 5,9 | 5,8 | 4,4 | 3,9 |
-| Córners en contra | 4,7 | 4,6 | 4,7 | 5,3 |
-| Córners a favor 1ª parte | 2,6 | 2,8 | 1,9 | 1,5 |
+| Partidos analizados | 19 | 10 | 19 | 10 |
+| Forma (últimos 5) | VVDDE | VVDEV | VVVEE | VVEDD |
+| Balance | 8V 5E 6D | 7V 2E 1D | 12V 5E 2D | 6V 2E 2D |
+| Goles a favor / partido | 1,84 | 2,20 | 1,89 | 1,70 |
+| Goles en contra / partido | 1,84 | 1,20 | 1,05 | 1,30 |
+| Goles a favor 1ª parte | 0,95 | 1,00 | 0,89 | 0,80 |
+| Goles a favor 2ª parte | 0,89 | 1,20 | 1,00 | 0,90 |
+| Goles en contra 1ª parte | 1,00 | 0,60 | 0,47 | 0,60 |
+| Goles en contra 2ª parte | 0,84 | 0,60 | 0,58 | 0,70 |
+| Más de 1,5 goles | 84% | 80% | 89% | 80% |
+| Más de 2,5 goles | 79% | 80% | 58% | 60% |
+| Más de 3,5 goles | 53% | 40% | 32% | 40% |
+| Ambos marcan | 74% | 70% | 74% | 80% |
+| Portería a cero | 21% | 30% | 21% | 10% |
+| Se queda sin marcar | 16% | 10% | 5% | 10% |
+| xG a favor | 1,95 | 1,89 | 1,42 | 1,19 |
+| xG en contra | 1,95 | 1,38 | 1,12 | 1,37 |
+| Tiros / partido | 17,4 | 17,5 | 12,4 | 11,5 |
+| Tiros a puerta / partido | 6,2 | 6,4 | 4,8 | 4,4 |
+| Tiros recibidos | 13,1 | 11,6 | 12,5 | 16,4 |
+| Tiros a puerta recibidos | 4,6 | 4,0 | 4,1 | 5,4 |
+| Posesión media % | 54 | 54 | 53 | 50 |
+| Córners a favor | 5,8 | 5,7 | 4,4 | 3,9 |
+| Córners en contra | 4,7 | 4,5 | 4,7 | 5,3 |
+| Córners a favor 1ª parte | 2,6 | 2,7 | 1,9 | 1,5 |
 | Córners a favor 2ª parte | 3,3 | 3,0 | 2,5 | 2,4 |
-| Córners totales del partido | 10,6 | 10,3 | 9,1 | 9,2 |
-| Córners totales 1ª parte | 5,1 | 5,1 | 3,8 | 3,9 |
-| Córners totales 2ª parte | 5,5 | 5,2 | 5,3 | 5,3 |
-| Más de 8,5 córners | 67% | 56% | 53% | 60% |
-| Más de 9,5 córners | 56% | 44% | 47% | 50% |
-| Más de 10,5 córners | 50% | 33% | 37% | 50% |
-| Faltas cometidas | 12,2 | 11,9 | 12,1 | 12,2 |
-| Faltas recibidas | 12,2 | 12,0 | 11,7 | 12,2 |
-| Amarillas propias | 1,9 | 1,8 | 1,8 | 1,9 |
-| Amarillas del rival | 2,1 | 1,9 | 1,7 | 1,8 |
-| Rojas / partido | 0,06 | 0,00 | 0,00 | 0,00 |
+| Córners totales del partido | 10,5 | 10,2 | 9,1 | 9,2 |
+| Córners totales 1ª parte | 5,0 | 4,9 | 3,8 | 3,9 |
+| Córners totales 2ª parte | 5,5 | 5,3 | 5,3 | 5,3 |
+| Más de 8,5 córners | 68% | 60% | 53% | 60% |
+| Más de 9,5 córners | 53% | 40% | 47% | 50% |
+| Más de 10,5 córners | 47% | 30% | 37% | 50% |
+| Faltas cometidas | 12,3 | 12,2 | 12,1 | 12,2 |
+| Faltas recibidas | 12,3 | 12,2 | 11,7 | 12,2 |
+| Amarillas propias | 2,0 | 1,9 | 1,8 | 1,9 |
+| Amarillas del rival | 2,2 | 2,1 | 1,7 | 1,8 |
+| Rojas / partido | 0,05 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Rennes | Recibe Rennes | Tarjetas Rennes | Goles Monaco | Recibe Monaco | Tarjetas Monaco |
 |---|---|---|---|---|---|---|
-| 1-15' | 6 | 6 | 0 | 4 | 3 | 0 |
+| 1-15' | 6 | 7 | 0 | 4 | 3 | 0 |
 | 16-30' | 4 | 7 | 3 | 5 | 2 | 2 |
 | 31-45' | 8 | 5 | 7 | 8 | 4 | 6 |
-| 46-60' | 3 | 3 | 10 | 5 | 5 | 9 |
-| 61-75' | 3 | 5 | 3 | 5 | 3 | 9 |
-| 76-90' | 9 | 9 | 14 | 9 | 3 | 9 |
+| 46-60' | 4 | 3 | 10 | 5 | 5 | 9 |
+| 61-75' | 3 | 5 | 4 | 5 | 3 | 9 |
+| 76-90' | 10 | 9 | 16 | 9 | 3 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Rennes:** M. Camara (baja, Ankle Injury); H. Do Marcolino (baja, Ankle Injury); Q. Merlin (baja, Groin Injury); B. Samba (baja, Injury)
+**Monaco:** P. Brunner (baja, Muscle Injury); A. Golovin (baja, Calf Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-01-31 · Ligue 1: Monaco 4-0 Rennes
@@ -139,36 +140,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Rennes
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Europa League | Rennes 2-1 Dinamo Zagreb | casa | 5-4 | 21 (8) - 15 (6) | 3-4 |
 | 2026-12-06 | Ligue 1 | Rennes 4-3 Stade Brestois 29 | casa | 4-3 | 18 (8) - 11 (3) | 2-1 |
 | 2026-11-29 | Ligue 1 | Toulouse 3-2 Rennes | fuera | 10-2 | 22 (7) - 9 (4) | 3-1 |
 | 2026-11-26 | Europa League | NEC Nijmegen 3-1 Rennes | fuera | 5-1 | 21 (8) - 16 (4) | 3-3 |
 | 2026-11-22 | Ligue 1 | Lorient 1-1 Rennes | fuera | 5-7 | 13 (3) - 12 (3) | 2-2 |
 | 2026-11-08 | Ligue 1 | Rennes 1-2 Lille | casa | 7-2 | 15 (2) - 8 (3) | 0-3 |
-| 2026-11-04 | Europa League | Rennes 0-0 Olympiakos Piraeus | casa | 3-3 | 9 (4) - 12 (3) | 1-0 |
 
 ## Jugadores de Rennes
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| C. Cresswell | D | 17 | 1530 | 0 | 1 | 15 | 0,9 | 3 | 0,2 | 16 | 12 | 0,7 | 3 | 0 |
-| M. Nagida | D | 18 | 1312 | 1 | 2 | 24 | 1,3 | 10 | 0,6 | 18 | 26 | 1,4 | 2 | 0 |
+| C. Cresswell | D | 18 | 1620 | 0 | 1 | 16 | 0,9 | 4 | 0,2 | 17 | 12 | 0,7 | 4 | 0 |
+| M. Nagida | D | 19 | 1402 | 1 | 3 | 26 | 1,4 | 10 | 0,5 | 21 | 27 | 1,4 | 2 | 0 |
+| V. Rongier | M | 18 | 1320 | 1 | 1 | 19 | 1,1 | 8 | 0,4 | 21 | 11 | 0,6 | 2 | 0 |
 | B. Samba | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 1 | 0 |
-| V. Rongier | M | 17 | 1230 | 1 | 1 | 19 | 1,1 | 8 | 0,5 | 21 | 11 | 0,6 | 2 | 0 |
-| A. Thomasson | M | 16 | 1082 | 3 | 3 | 8 | 0,5 | 3 | 0,2 | 32 | 24 | 1,5 | 4 | 1 |
+| A. Thomasson | M | 17 | 1157 | 3 | 3 | 8 | 0,5 | 3 | 0,2 | 35 | 26 | 1,5 | 4 | 1 |
+| S. Szymański | M | 17 | 1130 | 5 | 3 | 22 | 1,3 | 6 | 0,4 | 7 | 12 | 0,7 | 1 | 0 |
+| E. Lepaul | F | 14 | 1080 | 12 | 1 | 58 | 4,1 | 30 | 2,1 | 7 | 8 | 0,6 | 1 | 0 |
 | A. Rouault | D | 12 | 1080 | 0 | 0 | 11 | 0,9 | 3 | 0,2 | 8 | 5 | 0,4 | 2 | 0 |
 | M. Camara | M | 14 | 1066 | 0 | 0 | 11 | 0,8 | 5 | 0,4 | 13 | 15 | 1,1 | 2 | 0 |
-| S. Szymański | M | 16 | 1044 | 4 | 3 | 18 | 1,1 | 4 | 0,2 | 7 | 11 | 0,7 | 1 | 0 |
 | Mousa Tamari | F | 17 | 1026 | 1 | 2 | 27 | 1,6 | 12 | 0,7 | 4 | 14 | 0,8 | 1 | 0 |
-| E. Lepaul | F | 13 | 990 | 11 | 1 | 53 | 4,1 | 27 | 2,1 | 7 | 6 | 0,5 | 1 | 0 |
+| B. Reynolds | D | 16 | 923 | 0 | 3 | 11 | 0,7 | 2 | 0,1 | 16 | 6 | 0,4 | 0 | 0 |
 | A. Ait Boudlal | D | 11 | 902 | 1 | 1 | 5 | 0,5 | 1 | 0,1 | 11 | 13 | 1,2 | 4 | 0 |
-| B. Reynolds | D | 15 | 833 | 0 | 3 | 10 | 0,7 | 2 | 0,1 | 14 | 5 | 0,3 | 0 | 0 |
-| B. Dia | F | 16 | 783 | 7 | 0 | 15 | 0,9 | 9 | 0,6 | 8 | 9 | 0,6 | 1 | 0 |
+| B. Dia | F | 17 | 842 | 7 | 0 | 16 | 0,9 | 10 | 0,6 | 8 | 9 | 0,5 | 1 | 0 |
 | P. Frankowski | D | 11 | 757 | 1 | 2 | 4 | 0,4 | 1 | 0,1 | 16 | 7 | 0,6 | 3 | 0 |
+| L. Blas | F | 14 | 471 | 0 | 1 | 18 | 1,3 | 6 | 0,4 | 6 | 7 | 0,5 | 1 | 0 |
 | I. Soumaré | F | 12 | 468 | 0 | 1 | 11 | 0,9 | 4 | 0,3 | 7 | 11 | 0,9 | 1 | 0 |
-| L. Blas | F | 13 | 467 | 0 | 1 | 17 | 1,3 | 6 | 0,5 | 6 | 7 | 0,5 | 0 | 0 |
-| Eliezer Mayenda | F | 15 | 354 | 1 | 0 | 9 | 0,6 | 2 | 0,1 | 3 | 5 | 0,3 | 0 | 0 |
-| Gonçalo Oliveira | D | 4 | 352 | 0 | 0 | 4 | 1,0 | 0 | 0,0 | 4 | 2 | 0,5 | 0 | 0 |
+| Gonçalo Oliveira | D | 5 | 442 | 0 | 0 | 4 | 0,8 | 0 | 0,0 | 6 | 2 | 0,4 | 0 | 0 |
+| Eliezer Mayenda | F | 16 | 385 | 1 | 0 | 9 | 0,6 | 2 | 0,1 | 3 | 6 | 0,4 | 0 | 0 |
 | Q. Merlin | D | 7 | 333 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 9 | 3 | 0,4 | 2 | 0 |
-| D. Cissé | M | 10 | 300 | 0 | 0 | 6 | 0,6 | 2 | 0,2 | 10 | 7 | 0,7 | 1 | 0 |
+| D. Cissé | M | 11 | 315 | 0 | 0 | 6 | 0,5 | 2 | 0,2 | 12 | 7 | 0,6 | 2 | 0 |
 
 ## Últimos partidos de Monaco
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

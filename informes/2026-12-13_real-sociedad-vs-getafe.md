@@ -1,10 +1,10 @@
 # Real Sociedad – Getafe
 **LaLiga** · Regular Season - 16 · 13/12/2026 18:30 (hora España) · Anoeta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:59_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **1.55**  ·  X **4.20**  ·  2 **6.00**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.22**  ·  X2 **2.38**
@@ -70,58 +70,58 @@ _Actualizadas: 10/12 10:59_
 ## Estadísticas de equipo
 | | Real Sociedad (total) | Real Sociedad en casa | Getafe (total) | Getafe fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 10 | 23 | 12 |
-| Forma (últimos 5) | DDDDD | DDVEV | DDEDD | DEDDV |
-| Balance | 8V 3E 10D | 4V 2E 4D | 5V 5E 13D | 1V 2E 9D |
-| Goles a favor / partido | 1,71 | 1,20 | 0,78 | 0,42 |
-| Goles en contra / partido | 1,90 | 1,80 | 1,65 | 1,75 |
-| Goles a favor 1ª parte | 0,81 | 0,60 | 0,22 | 0,17 |
-| Goles a favor 2ª parte | 0,90 | 0,60 | 0,57 | 0,25 |
-| Goles en contra 1ª parte | 0,52 | 0,60 | 0,74 | 0,75 |
-| Goles en contra 2ª parte | 1,38 | 1,20 | 0,91 | 1,00 |
-| Más de 1,5 goles | 86% | 80% | 65% | 58% |
-| Más de 2,5 goles | 76% | 70% | 43% | 42% |
-| Más de 3,5 goles | 48% | 30% | 22% | 17% |
-| Ambos marcan | 71% | 60% | 39% | 25% |
-| Portería a cero | 14% | 20% | 13% | 8% |
-| Se queda sin marcar | 19% | 30% | 52% | 75% |
-| xG a favor | 1,51 | 1,30 | 0,85 | 0,68 |
-| xG en contra | 1,90 | 1,28 | 1,61 | 1,58 |
-| Tiros / partido | 15,0 | 14,2 | 11,8 | 9,8 |
-| Tiros a puerta / partido | 5,0 | 4,9 | 3,2 | 2,5 |
-| Tiros recibidos | 14,5 | 11,7 | 13,7 | 15,4 |
+| Partidos analizados | 21 | 10 | 24 | 12 |
+| Forma (últimos 5) | DDDDD | DDVEV | VDDED | DEDDV |
+| Balance | 8V 3E 10D | 4V 2E 4D | 6V 5E 13D | 1V 2E 9D |
+| Goles a favor / partido | 1,71 | 1,20 | 0,92 | 0,42 |
+| Goles en contra / partido | 1,90 | 1,80 | 1,62 | 1,75 |
+| Goles a favor 1ª parte | 0,81 | 0,60 | 0,21 | 0,17 |
+| Goles a favor 2ª parte | 0,90 | 0,60 | 0,71 | 0,25 |
+| Goles en contra 1ª parte | 0,52 | 0,60 | 0,75 | 0,75 |
+| Goles en contra 2ª parte | 1,38 | 1,20 | 0,88 | 1,00 |
+| Más de 1,5 goles | 86% | 80% | 67% | 58% |
+| Más de 2,5 goles | 76% | 70% | 46% | 42% |
+| Más de 3,5 goles | 48% | 30% | 25% | 17% |
+| Ambos marcan | 71% | 60% | 42% | 25% |
+| Portería a cero | 14% | 20% | 12% | 8% |
+| Se queda sin marcar | 19% | 30% | 50% | 75% |
+| xG a favor | 1,51 | 1,30 | 1,07 | 0,68 |
+| xG en contra | 1,90 | 1,28 | 1,57 | 1,58 |
+| Tiros / partido | 15,0 | 14,2 | 13,0 | 9,8 |
+| Tiros a puerta / partido | 5,0 | 4,9 | 3,8 | 2,5 |
+| Tiros recibidos | 14,5 | 11,7 | 13,5 | 15,4 |
 | Tiros a puerta recibidos | 5,4 | 4,5 | 4,7 | 5,4 |
-| Posesión media % | 53 | 52 | 43 | 42 |
-| Córners a favor | 6,3 | 6,4 | 4,7 | 4,5 |
-| Córners en contra | 5,0 | 5,2 | 4,7 | 4,4 |
-| Córners a favor 1ª parte | 3,0 | 3,0 | 2,2 | 1,8 |
-| Córners a favor 2ª parte | 3,3 | 3,4 | 2,5 | 2,6 |
-| Córners totales del partido | 11,4 | 11,6 | 9,4 | 8,8 |
+| Posesión media % | 53 | 52 | 44 | 42 |
+| Córners a favor | 6,3 | 6,4 | 4,9 | 4,5 |
+| Córners en contra | 5,0 | 5,2 | 4,6 | 4,4 |
+| Córners a favor 1ª parte | 3,0 | 3,0 | 2,3 | 1,8 |
+| Córners a favor 2ª parte | 3,3 | 3,4 | 2,6 | 2,6 |
+| Córners totales del partido | 11,4 | 11,6 | 9,5 | 8,8 |
 | Córners totales 1ª parte | 5,4 | 5,5 | 4,1 | 3,5 |
 | Córners totales 2ª parte | 6,0 | 6,1 | 5,3 | 5,3 |
-| Más de 8,5 córners | 81% | 80% | 50% | 36% |
-| Más de 9,5 córners | 67% | 80% | 45% | 36% |
-| Más de 10,5 córners | 62% | 70% | 36% | 36% |
+| Más de 8,5 córners | 81% | 80% | 52% | 36% |
+| Más de 9,5 córners | 67% | 80% | 48% | 36% |
+| Más de 10,5 córners | 62% | 70% | 39% | 36% |
 | Faltas cometidas | 11,9 | 14,0 | 14,4 | 16,3 |
-| Faltas recibidas | 10,2 | 11,4 | 13,3 | 12,6 |
-| Amarillas propias | 2,1 | 2,0 | 3,0 | 3,2 |
+| Faltas recibidas | 10,2 | 11,4 | 13,2 | 12,6 |
+| Amarillas propias | 2,1 | 2,0 | 2,9 | 3,2 |
 | Amarillas del rival | 2,4 | 2,7 | 2,5 | 2,5 |
-| Rojas / partido | 0,19 | 0,10 | 0,41 | 0,36 |
+| Rojas / partido | 0,19 | 0,10 | 0,39 | 0,36 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Real Sociedad | Recibe Real Sociedad | Tarjetas Real Sociedad | Goles Getafe | Recibe Getafe | Tarjetas Getafe |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 5 | 1 | 2 | 6 | 4 |
-| 16-30' | 8 | 2 | 5 | 1 | 7 | 9 |
+| 16-30' | 8 | 2 | 5 | 1 | 8 | 9 |
 | 31-45' | 5 | 4 | 5 | 2 | 4 | 15 |
-| 46-60' | 6 | 6 | 9 | 1 | 5 | 17 |
-| 61-75' | 7 | 12 | 19 | 6 | 6 | 15 |
-| 76-90' | 6 | 11 | 12 | 6 | 10 | 19 |
+| 46-60' | 6 | 6 | 9 | 3 | 5 | 17 |
+| 61-75' | 7 | 12 | 19 | 8 | 6 | 15 |
+| 76-90' | 6 | 11 | 12 | 6 | 10 | 20 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Getafe:** A. Abqar (baja, Muscle Injury); S. Boselli (baja, Red Card); D. Carvajal (baja, Muscle Injury); D. Dakonam (baja, Muscle Injury); K. Femenia (baja, Groin Injury); Juanmi (baja, Knee Injury); C. Uche (baja, Knee Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-04-22 · La Liga: Real Sociedad 0-1 Getafe
@@ -168,33 +168,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Getafe
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Conference League | Getafe 4-1 Inter Club d'Escaldes | casa | 8-3 | 40 (17) - 9 (4) | 1-1 |
 | 2026-12-06 | LaLiga | Getafe 0-3 Valencia | casa | 6-1 | 19 (4) - 5 (3) | 2-1 |
 | 2026-12-03 | Copa del Rey | Real Ávila 1-0 Getafe | fuera | 11-3 | 12 (4) - 9 (5) | 2-4 |
 | 2026-11-30 | LaLiga | Espanyol 0-0 Getafe | fuera | 3-4 | 11 (3) - 12 (3) | 3-2 |
 | 2026-11-26 | Conference League | FC Iberia 1999 1-0 Getafe | fuera | 5-3 | 18 (5) - 12 (6) | 3-2 |
 | 2026-11-22 | LaLiga | Getafe 0-3 Atletico Madrid | casa | 2-7 | 11 (1) - 20 (10) | 2-2 |
-| 2026-11-08 | LaLiga | Villarreal 2-0 Getafe | fuera | 4-9 | 9 (1) - 22 (7) | 2-2 |
 
 ## Jugadores de Getafe
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| David Soria | G | 21 | 1882 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,1 | 0 | 0 |
-| M. Satriano | F | 22 | 1645 | 3 | 4 | 45 | 2,0 | 15 | 0,7 | 23 | 42 | 1,9 | 2 | 0 |
+| David Soria | G | 22 | 1972 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,1 | 0 | 0 |
+| M. Satriano | F | 23 | 1721 | 3 | 4 | 49 | 2,1 | 17 | 0,7 | 24 | 43 | 1,9 | 2 | 0 |
+| Ramón Terrats | M | 21 | 1550 | 3 | 1 | 41 | 2,0 | 11 | 0,5 | 20 | 49 | 2,3 | 6 | 0 |
 | D. Dakonam | D | 18 | 1516 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 17 | 11 | 0,6 | 4 | 2 |
-| Ramón Terrats | M | 20 | 1469 | 1 | 0 | 35 | 1,8 | 7 | 0,3 | 20 | 48 | 2,4 | 6 | 0 |
-| J. Mojica | M | 18 | 1403 | 1 | 1 | 9 | 0,5 | 2 | 0,1 | 12 | 21 | 1,2 | 7 | 0 |
-| Andrés García | M | 20 | 1377 | 1 | 1 | 15 | 0,8 | 4 | 0,2 | 16 | 9 | 0,5 | 2 | 0 |
-| N. Gudelj | D | 16 | 1311 | 1 | 0 | 15 | 0,9 | 4 | 0,2 | 29 | 8 | 0,5 | 5 | 0 |
-| E. Ünal | F | 19 | 1308 | 4 | 1 | 22 | 1,2 | 10 | 0,5 | 20 | 27 | 1,4 | 4 | 0 |
+| Andrés García | D | 21 | 1452 | 1 | 2 | 16 | 0,8 | 5 | 0,2 | 16 | 9 | 0,4 | 2 | 0 |
+| J. Mojica | D | 19 | 1417 | 1 | 1 | 9 | 0,5 | 2 | 0,1 | 12 | 21 | 1,1 | 7 | 0 |
+| E. Ünal | F | 20 | 1384 | 5 | 1 | 25 | 1,2 | 11 | 0,6 | 21 | 28 | 1,4 | 4 | 0 |
+| N. Gudelj | M | 17 | 1326 | 1 | 0 | 15 | 0,9 | 4 | 0,2 | 29 | 9 | 0,5 | 5 | 0 |
 | O. Mangala | M | 17 | 1230 | 1 | 0 | 7 | 0,4 | 2 | 0,1 | 30 | 13 | 0,8 | 3 | 1 |
-| Francho Serrano | M | 20 | 1118 | 0 | 1 | 7 | 0,3 | 2 | 0,1 | 11 | 8 | 0,4 | 2 | 0 |
-| Z. Romero | D | 13 | 1049 | 0 | 0 | 4 | 0,3 | 2 | 0,2 | 10 | 13 | 1,0 | 3 | 1 |
-| Mario Martín | M | 16 | 959 | 0 | 0 | 12 | 0,8 | 3 | 0,2 | 25 | 14 | 0,9 | 6 | 2 |
+| Francho Serrano | M | 21 | 1208 | 0 | 1 | 8 | 0,4 | 2 | 0,1 | 12 | 8 | 0,4 | 3 | 0 |
+| Z. Romero | D | 14 | 1139 | 1 | 0 | 6 | 0,4 | 3 | 0,2 | 11 | 15 | 1,1 | 3 | 1 |
+| Mario Martín | M | 17 | 1034 | 0 | 0 | 14 | 0,8 | 4 | 0,2 | 28 | 16 | 0,9 | 6 | 2 |
 | Kiko Femenía | D | 16 | 873 | 0 | 0 | 4 | 0,2 | 1 | 0,1 | 9 | 4 | 0,2 | 3 | 1 |
-| Iván Azón | F | 14 | 741 | 2 | 1 | 23 | 1,6 | 11 | 0,8 | 10 | 13 | 0,9 | 1 | 0 |
-| S. Boselli | D | 14 | 643 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 19 | 6 | 0,4 | 2 | 1 |
+| Iván Azón | M | 15 | 831 | 2 | 2 | 29 | 1,9 | 16 | 1,1 | 12 | 14 | 0,9 | 1 | 0 |
+| S. Boselli | D | 15 | 733 | 0 | 0 | 7 | 0,5 | 1 | 0,1 | 23 | 6 | 0,4 | 2 | 1 |
+| Davinchi | D | 15 | 538 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 14 | 5 | 0,3 | 4 | 0 |
 | Jean Ives Valou | D | 8 | 525 | 0 | 0 | 4 | 0,5 | 0 | 0,0 | 5 | 1 | 0,1 | 1 | 0 |
-| Davinchi | D | 14 | 448 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 13 | 4 | 0,3 | 4 | 0 |
-| Borja Mayoral | F | 12 | 405 | 1 | 0 | 6 | 0,5 | 4 | 0,3 | 4 | 7 | 0,6 | 3 | 0 |
-| Saba Sazonov | D | 10 | 403 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 14 | 8 | 0,8 | 2 | 0 |
+| Borja Mayoral | F | 13 | 419 | 1 | 0 | 8 | 0,6 | 6 | 0,5 | 4 | 7 | 0,5 | 3 | 0 |
+| S. Sazonov | D | 11 | 418 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 14 | 8 | 0,7 | 2 | 0 |
 | Abdel Abqar | D | 6 | 315 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 5 | 0,8 | 2 | 1 |

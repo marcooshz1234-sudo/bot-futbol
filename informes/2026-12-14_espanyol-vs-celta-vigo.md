@@ -1,7 +1,7 @@
 # Espanyol – Celta Vigo
 **LaLiga** · Regular Season - 16 · 14/12/2026 21:00 (hora España) · RCDE Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
 _Actualizadas: 10/12 10:59_
@@ -66,43 +66,43 @@ _Actualizadas: 10/12 10:59_
 ## Estadísticas de equipo
 | | Espanyol (total) | Espanyol en casa | Celta Vigo (total) | Celta Vigo fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 7 | 22 | 11 |
-| Forma (últimos 5) | EEVEV | EEDDE | DDDDD | DDDVD |
-| Balance | 4V 5E 7D | 1V 3E 3D | 4V 7E 11D | 2V 4E 5D |
-| Goles a favor / partido | 1,19 | 0,86 | 1,05 | 0,91 |
-| Goles en contra / partido | 1,25 | 1,00 | 1,23 | 1,18 |
-| Goles a favor 1ª parte | 0,56 | 0,43 | 0,55 | 0,36 |
-| Goles a favor 2ª parte | 0,62 | 0,43 | 0,50 | 0,55 |
-| Goles en contra 1ª parte | 0,56 | 0,43 | 0,32 | 0,27 |
-| Goles en contra 2ª parte | 0,69 | 0,57 | 0,91 | 0,91 |
-| Más de 1,5 goles | 69% | 57% | 68% | 55% |
-| Más de 2,5 goles | 50% | 43% | 55% | 45% |
-| Más de 3,5 goles | 19% | 14% | 14% | 18% |
-| Ambos marcan | 56% | 43% | 50% | 36% |
-| Portería a cero | 38% | 43% | 32% | 36% |
-| Se queda sin marcar | 19% | 43% | 41% | 55% |
-| xG a favor | 1,01 | 1,08 | 1,20 | 1,00 |
-| xG en contra | 1,33 | 1,05 | 1,36 | 1,36 |
-| Tiros / partido | 11,9 | 13,1 | 12,5 | 12,6 |
-| Tiros a puerta / partido | 3,6 | 3,6 | 3,8 | 3,2 |
+| Partidos analizados | 16 | 7 | 23 | 12 |
+| Forma (últimos 5) | EEVEV | EEDDE | EDDDD | EDDDV |
+| Balance | 4V 5E 7D | 1V 3E 3D | 4V 8E 11D | 2V 5E 5D |
+| Goles a favor / partido | 1,19 | 0,86 | 1,04 | 0,92 |
+| Goles en contra / partido | 1,25 | 1,00 | 1,22 | 1,17 |
+| Goles a favor 1ª parte | 0,56 | 0,43 | 0,52 | 0,33 |
+| Goles a favor 2ª parte | 0,62 | 0,43 | 0,52 | 0,58 |
+| Goles en contra 1ª parte | 0,56 | 0,43 | 0,30 | 0,25 |
+| Goles en contra 2ª parte | 0,69 | 0,57 | 0,91 | 0,92 |
+| Más de 1,5 goles | 69% | 57% | 70% | 58% |
+| Más de 2,5 goles | 50% | 43% | 52% | 42% |
+| Más de 3,5 goles | 19% | 14% | 13% | 17% |
+| Ambos marcan | 56% | 43% | 52% | 42% |
+| Portería a cero | 38% | 43% | 30% | 33% |
+| Se queda sin marcar | 19% | 43% | 39% | 50% |
+| xG a favor | 1,01 | 1,08 | 1,24 | 1,09 |
+| xG en contra | 1,33 | 1,05 | 1,40 | 1,44 |
+| Tiros / partido | 11,9 | 13,1 | 12,3 | 12,3 |
+| Tiros a puerta / partido | 3,6 | 3,6 | 3,8 | 3,4 |
 | Tiros recibidos | 14,0 | 10,7 | 13,1 | 12,9 |
-| Tiros a puerta recibidos | 5,2 | 3,9 | 4,3 | 4,4 |
+| Tiros a puerta recibidos | 5,2 | 3,9 | 4,4 | 4,5 |
 | Posesión media % | 50 | 54 | 51 | 50 |
-| Córners a favor | 3,9 | 2,9 | 4,4 | 4,8 |
-| Córners en contra | 6,1 | 5,1 | 3,9 | 4,0 |
+| Córners a favor | 3,9 | 2,9 | 4,3 | 4,6 |
+| Córners en contra | 6,1 | 5,1 | 3,9 | 3,9 |
 | Córners a favor 1ª parte | 1,6 | 0,6 | 1,6 | 2,0 |
-| Córners a favor 2ª parte | 2,2 | 2,3 | 2,8 | 2,8 |
-| Córners totales del partido | 10,0 | 8,0 | 8,3 | 8,8 |
-| Córners totales 1ª parte | 4,4 | 3,0 | 3,5 | 4,1 |
-| Córners totales 2ª parte | 5,2 | 5,0 | 4,8 | 4,7 |
-| Más de 8,5 córners | 56% | 29% | 38% | 40% |
-| Más de 9,5 córners | 56% | 29% | 33% | 40% |
-| Más de 10,5 córners | 38% | 29% | 29% | 30% |
-| Faltas cometidas | 15,8 | 15,1 | 12,4 | 13,3 |
-| Faltas recibidas | 12,4 | 10,7 | 12,6 | 11,6 |
-| Amarillas propias | 2,9 | 2,9 | 1,7 | 2,1 |
+| Córners a favor 2ª parte | 2,2 | 2,3 | 2,7 | 2,6 |
+| Córners totales del partido | 10,0 | 8,0 | 8,2 | 8,5 |
+| Córners totales 1ª parte | 4,4 | 3,0 | 3,4 | 3,9 |
+| Córners totales 2ª parte | 5,2 | 5,0 | 4,8 | 4,6 |
+| Más de 8,5 córners | 56% | 29% | 36% | 36% |
+| Más de 9,5 córners | 56% | 29% | 32% | 36% |
+| Más de 10,5 córners | 38% | 29% | 27% | 27% |
+| Faltas cometidas | 15,8 | 15,1 | 12,5 | 13,3 |
+| Faltas recibidas | 12,4 | 10,7 | 12,5 | 11,4 |
+| Amarillas propias | 2,9 | 2,9 | 1,6 | 1,9 |
 | Amarillas del rival | 2,9 | 2,6 | 2,1 | 2,0 |
-| Rojas / partido | 0,12 | 0,00 | 0,10 | 0,10 |
+| Rojas / partido | 0,12 | 0,00 | 0,09 | 0,09 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Espanyol | Recibe Espanyol | Tarjetas Espanyol | Goles Celta Vigo | Recibe Celta Vigo | Tarjetas Celta Vigo |
@@ -111,7 +111,7 @@ _Actualizadas: 10/12 10:59_
 | 16-30' | 2 | 4 | 6 | 4 | 3 | 2 |
 | 31-45' | 3 | 1 | 8 | 4 | 3 | 4 |
 | 46-60' | 2 | 0 | 3 | 2 | 8 | 8 |
-| 61-75' | 3 | 2 | 7 | 4 | 4 | 8 |
+| 61-75' | 3 | 2 | 7 | 5 | 5 | 8 |
 | 76-90' | 5 | 9 | 23 | 5 | 8 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -164,29 +164,29 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Celta Vigo
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Europa League | Marseille 1-1 Celta Vigo | fuera | 3-3 | 9 (5) - 13 (5) | 0-2 |
 | 2026-12-05 | LaLiga | Barcelona 4-1 Celta Vigo | fuera | 3-2 | 8 (5) - 21 (6) | 5-1 |
 | 2026-12-02 | Copa del Rey | Arosa 1-0 Celta Vigo | fuera | 9-1 | 21 (6) - 5 (4) | 1-3 |
 | 2026-11-29 | LaLiga | Celta Vigo 1-2 Villarreal | casa | 3-2 | 11 (3) - 5 (2) | 1-6 |
 | 2026-11-26 | Europa League | Celta Vigo 1-2 Bournemouth | casa | 6-5 | 20 (5) - 10 (6) | 3-2 |
 | 2026-11-21 | LaLiga | Real Madrid 2-1 Celta Vigo | fuera | 3-8 | 8 (4) - 24 (7) | 2-1 |
-| 2026-11-13 | Copa del Rey | Salamanca UDS 0-5 Celta Vigo | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Celta Vigo
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| I. Radu | G | 20 | 1800 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,2 | 1 | 0 |
-| Yoel Lago | D | 16 | 1395 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 25 | 21 | 1,3 | 5 | 0 |
-| Marcos Alonso | D | 17 | 1369 | 0 | 0 | 8 | 0,5 | 0 | 0,0 | 15 | 11 | 0,6 | 4 | 1 |
-| Sergio Carreira | M | 19 | 1336 | 0 | 1 | 9 | 0,5 | 2 | 0,1 | 11 | 16 | 0,8 | 2 | 0 |
-| I. Moriba | M | 19 | 1328 | 1 | 0 | 10 | 0,5 | 2 | 0,1 | 19 | 19 | 1,0 | 3 | 0 |
-| Javi Rueda | F | 19 | 1202 | 0 | 1 | 10 | 0,5 | 3 | 0,2 | 21 | 18 | 0,9 | 5 | 0 |
-| Javi Rodríguez | D | 16 | 1199 | 3 | 1 | 9 | 0,6 | 5 | 0,3 | 12 | 11 | 0,7 | 2 | 0 |
-| Hugo Álvarez | M | 19 | 1105 | 1 | 3 | 10 | 0,5 | 3 | 0,2 | 10 | 19 | 1,0 | 0 | 0 |
-| Ferrán Jutglà | F | 19 | 1083 | 3 | 0 | 25 | 1,3 | 7 | 0,4 | 16 | 19 | 1,0 | 0 | 0 |
-| W. Swedberg | F | 20 | 941 | 1 | 3 | 18 | 0,9 | 6 | 0,3 | 17 | 22 | 1,1 | 3 | 0 |
-| Pablo Durán | F | 16 | 933 | 4 | 0 | 29 | 1,8 | 18 | 1,1 | 20 | 11 | 0,7 | 1 | 0 |
+| I. Radu | G | 21 | 1890 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,2 | 1 | 0 |
+| Yoel Lago | D | 17 | 1485 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 29 | 21 | 1,2 | 5 | 0 |
+| Marcos Alonso | D | 18 | 1459 | 0 | 0 | 8 | 0,4 | 0 | 0,0 | 16 | 11 | 0,6 | 4 | 1 |
+| I. Moriba | M | 20 | 1418 | 1 | 0 | 10 | 0,5 | 2 | 0,1 | 21 | 20 | 1,0 | 3 | 0 |
+| Sergio Carreira | M | 20 | 1415 | 0 | 1 | 10 | 0,5 | 3 | 0,1 | 11 | 16 | 0,8 | 2 | 0 |
+| Javi Rodríguez | D | 17 | 1289 | 3 | 1 | 10 | 0,6 | 5 | 0,3 | 13 | 11 | 0,6 | 2 | 0 |
+| Javi Rueda | D | 20 | 1213 | 0 | 1 | 11 | 0,6 | 3 | 0,1 | 21 | 18 | 0,9 | 5 | 0 |
+| Hugo Álvarez | M | 20 | 1150 | 2 | 3 | 11 | 0,6 | 4 | 0,2 | 10 | 19 | 0,9 | 0 | 0 |
+| Ferran Jutglà | F | 20 | 1128 | 3 | 0 | 25 | 1,2 | 7 | 0,3 | 17 | 19 | 0,9 | 0 | 0 |
+| Pablo Durán | F | 17 | 1012 | 4 | 1 | 30 | 1,8 | 18 | 1,1 | 21 | 12 | 0,7 | 1 | 0 |
+| W. Swedberg | F | 21 | 986 | 1 | 3 | 18 | 0,9 | 6 | 0,3 | 17 | 23 | 1,1 | 3 | 0 |
 | Aleix Febas | M | 13 | 912 | 0 | 0 | 8 | 0,6 | 1 | 0,1 | 20 | 18 | 1,4 | 1 | 0 |
-| Javi Galán | D | 15 | 815 | 0 | 0 | 6 | 0,4 | 3 | 0,2 | 18 | 14 | 0,9 | 2 | 0 |
+| Javi Galán | M | 16 | 905 | 0 | 0 | 7 | 0,4 | 4 | 0,2 | 19 | 19 | 1,2 | 2 | 0 |
 | S. Cáceres | D | 8 | 678 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 4 | 4 | 0,5 | 1 | 0 |
 | Miguel Román | M | 8 | 669 | 1 | 2 | 8 | 1,0 | 2 | 0,2 | 6 | 4 | 0,5 | 0 | 0 |
 | Hugo Burcio | M | 14 | 630 | 0 | 0 | 8 | 0,6 | 1 | 0,1 | 11 | 10 | 0,7 | 0 | 0 |

@@ -1,10 +1,10 @@
 # FSV Mainz 05 – SC Freiburg
 **Bundesliga** · Regular Season - 13 · 13/12/2026 15:30 (hora España) · Mewa Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:58_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **2.45**  ·  X **3.50**  ·  2 **2.80**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.28**  ·  X2 **1.53**
@@ -70,39 +70,39 @@ _Actualizadas: 10/12 10:58_
 ## Estadísticas de equipo
 | | FSV Mainz 05 (total) | FSV Mainz 05 en casa | SC Freiburg (total) | SC Freiburg fuera |
 |---|---|---|---|---|
-| Partidos analizados | 14 | 6 | 21 | 10 |
-| Forma (últimos 5) | VVDDD | VDDDD | EVEVV | VVVVD |
-| Balance | 6V 1E 7D | 1V 1E 4D | 15V 3E 3D | 7V 1E 2D |
-| Goles a favor / partido | 2,36 | 1,50 | 2,24 | 1,80 |
-| Goles en contra / partido | 1,86 | 2,17 | 1,19 | 1,10 |
-| Goles a favor 1ª parte | 1,00 | 0,50 | 0,90 | 0,70 |
-| Goles a favor 2ª parte | 1,36 | 1,00 | 1,33 | 1,10 |
-| Goles en contra 1ª parte | 1,07 | 1,33 | 0,67 | 0,60 |
-| Goles en contra 2ª parte | 0,79 | 0,83 | 0,52 | 0,50 |
+| Partidos analizados | 14 | 6 | 22 | 10 |
+| Forma (últimos 5) | VVDDD | VDDDD | VEVEV | VVVVD |
+| Balance | 6V 1E 7D | 1V 1E 4D | 16V 3E 3D | 7V 1E 2D |
+| Goles a favor / partido | 2,36 | 1,50 | 2,23 | 1,80 |
+| Goles en contra / partido | 1,86 | 2,17 | 1,18 | 1,10 |
+| Goles a favor 1ª parte | 1,00 | 0,50 | 0,86 | 0,70 |
+| Goles a favor 2ª parte | 1,36 | 1,00 | 1,36 | 1,10 |
+| Goles en contra 1ª parte | 1,07 | 1,33 | 0,68 | 0,60 |
+| Goles en contra 2ª parte | 0,79 | 0,83 | 0,50 | 0,50 |
 | Más de 1,5 goles | 86% | 83% | 86% | 70% |
-| Más de 2,5 goles | 79% | 83% | 76% | 70% |
-| Más de 3,5 goles | 64% | 50% | 48% | 30% |
-| Ambos marcan | 64% | 83% | 71% | 60% |
-| Portería a cero | 29% | 17% | 24% | 30% |
+| Más de 2,5 goles | 79% | 83% | 77% | 70% |
+| Más de 3,5 goles | 64% | 50% | 45% | 30% |
+| Ambos marcan | 64% | 83% | 73% | 60% |
+| Portería a cero | 29% | 17% | 23% | 30% |
 | Se queda sin marcar | 14% | 17% | 5% | 10% |
-| xG a favor | 1,76 | 1,74 | 1,77 | 1,43 |
-| xG en contra | 1,67 | 1,80 | 1,24 | 1,35 |
-| Tiros / partido | 16,1 | 18,0 | 16,6 | 15,2 |
-| Tiros a puerta / partido | 5,8 | 4,8 | 5,6 | 4,9 |
-| Tiros recibidos | 14,2 | 15,0 | 9,6 | 10,4 |
+| xG a favor | 1,76 | 1,74 | 1,74 | 1,43 |
+| xG en contra | 1,67 | 1,80 | 1,23 | 1,35 |
+| Tiros / partido | 16,1 | 18,0 | 16,3 | 15,2 |
+| Tiros a puerta / partido | 5,8 | 4,8 | 5,5 | 4,9 |
+| Tiros recibidos | 14,2 | 15,0 | 9,7 | 10,4 |
 | Tiros a puerta recibidos | 5,0 | 5,5 | 3,0 | 3,3 |
 | Posesión media % | 50 | 48 | 52 | 50 |
-| Córners a favor | 5,7 | 6,3 | 5,2 | 5,3 |
-| Córners en contra | 4,9 | 4,8 | 3,4 | 4,1 |
-| Córners a favor 1ª parte | 2,9 | 3,0 | 2,7 | 2,8 |
+| Córners a favor | 5,7 | 6,3 | 5,0 | 5,3 |
+| Córners en contra | 4,9 | 4,8 | 3,5 | 4,1 |
+| Córners a favor 1ª parte | 2,9 | 3,0 | 2,6 | 2,8 |
 | Córners a favor 2ª parte | 2,8 | 3,3 | 2,5 | 2,5 |
-| Córners totales del partido | 10,6 | 11,2 | 8,7 | 9,4 |
+| Córners totales del partido | 10,6 | 11,2 | 8,5 | 9,4 |
 | Córners totales 1ª parte | 5,4 | 5,5 | 4,3 | 4,9 |
-| Córners totales 2ª parte | 5,1 | 5,7 | 4,3 | 4,5 |
-| Más de 8,5 córners | 79% | 83% | 48% | 60% |
-| Más de 9,5 córners | 64% | 67% | 33% | 50% |
-| Más de 10,5 córners | 50% | 50% | 19% | 20% |
-| Faltas cometidas | 12,4 | 9,2 | 10,3 | 10,3 |
+| Córners totales 2ª parte | 5,1 | 5,7 | 4,2 | 4,5 |
+| Más de 8,5 córners | 79% | 83% | 45% | 60% |
+| Más de 9,5 córners | 64% | 67% | 32% | 50% |
+| Más de 10,5 córners | 50% | 50% | 18% | 20% |
+| Faltas cometidas | 12,4 | 9,2 | 10,4 | 10,3 |
 | Faltas recibidas | 9,8 | 9,0 | 13,2 | 12,6 |
 | Amarillas propias | 2,0 | 1,3 | 1,9 | 2,0 |
 | Amarillas del rival | 1,4 | 1,3 | 2,0 | 1,8 |
@@ -113,15 +113,16 @@ _Actualizadas: 10/12 10:58_
 |---|---|---|---|---|---|---|
 | 1-15' | 1 | 8 | 2 | 8 | 3 | 1 |
 | 16-30' | 5 | 3 | 3 | 7 | 6 | 3 |
-| 31-45' | 8 | 4 | 8 | 4 | 5 | 8 |
-| 46-60' | 4 | 6 | 1 | 6 | 2 | 8 |
-| 61-75' | 2 | 3 | 5 | 10 | 1 | 7 |
+| 31-45' | 8 | 4 | 8 | 4 | 6 | 8 |
+| 46-60' | 4 | 6 | 1 | 8 | 2 | 9 |
+| 61-75' | 2 | 3 | 5 | 10 | 1 | 8 |
 | 76-90' | 13 | 2 | 11 | 12 | 8 | 14 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**FSV Mainz 05:** D. Kohr (baja, Foot Injury); K. Potulski (baja, Hamstring Injury); Silas (baja, Broken Shinbone)
+**SC Freiburg:** D. Scherhant (baja, Toe Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-04-12 · Bundesliga: FSV Mainz 05 0-1 SC Freiburg
@@ -168,33 +169,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de SC Freiburg
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Conference League | SC Freiburg 2-1 Panathinaikos | casa | 1-4 | 10 (3) - 13 (2) | 2-2 |
 | 2026-12-05 | Bundesliga | SC Freiburg 1-1 1899 Hoffenheim | casa | 3-5 | 14 (7) - 12 (2) | 3-1 |
 | 2026-12-02 | DFB-Pokal | 1. FC Kaiserslautern 1-2 SC Freiburg | fuera | 4-6 | 17 (6) - 8 (3) | 2-4 |
 | 2026-11-29 | Bundesliga | SC Freiburg 2-2 RB Leipzig | casa | 4-4 | 13 (3) - 16 (6) | 0-3 |
 | 2026-11-26 | Conference League | SC Freiburg 2-1 Twente | casa | 2-2 | 15 (4) - 10 (5) | 4-3 |
 | 2026-11-21 | Bundesliga | SV Elversberg 0-1 SC Freiburg | fuera | 3-5 | 9 (1) - 10 (2) | 3-0 |
-| 2026-11-08 | Bundesliga | SC Freiburg 2-0 Union Berlin | casa | 5-1 | 20 (9) - 4 (0) | 2-2 |
 
 ## Jugadores de SC Freiburg
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M. Eggestein | M | 21 | 1890 | 5 | 1 | 23 | 1,1 | 10 | 0,5 | 10 | 14 | 0,7 | 4 | 0 |
-| M. Ginter | D | 21 | 1878 | 2 | 3 | 29 | 1,4 | 9 | 0,4 | 7 | 28 | 1,3 | 2 | 0 |
-| M. Backhaus | G | 19 | 1710 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
-| Y. Engelhardt | M | 18 | 1470 | 2 | 1 | 15 | 0,8 | 4 | 0,2 | 27 | 19 | 1,1 | 4 | 0 |
-| J. Makengo | D | 18 | 1457 | 1 | 2 | 7 | 0,4 | 3 | 0,2 | 17 | 22 | 1,2 | 1 | 0 |
-| I. Matanović | F | 21 | 1444 | 11 | 3 | 56 | 2,7 | 30 | 1,4 | 23 | 39 | 1,9 | 3 | 0 |
-| Y. Suzuki | M | 20 | 1403 | 6 | 1 | 27 | 1,4 | 14 | 0,7 | 14 | 19 | 0,9 | 5 | 1 |
-| P. Lienhart | D | 20 | 1343 | 0 | 1 | 5 | 0,2 | 0 | 0,0 | 9 | 12 | 0,6 | 3 | 0 |
-| P. Treu | D | 18 | 1209 | 0 | 1 | 4 | 0,2 | 2 | 0,1 | 10 | 28 | 1,6 | 1 | 0 |
-| J. Beste | M | 18 | 1137 | 1 | 2 | 15 | 0,8 | 2 | 0,1 | 7 | 19 | 1,1 | 5 | 0 |
+| M. Eggestein | M | 22 | 1980 | 5 | 1 | 23 | 1,0 | 10 | 0,5 | 10 | 17 | 0,8 | 4 | 0 |
+| M. Ginter | D | 22 | 1968 | 3 | 3 | 31 | 1,4 | 11 | 0,5 | 7 | 28 | 1,3 | 2 | 0 |
+| M. Backhaus | G | 20 | 1800 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
+| I. Matanović | F | 22 | 1531 | 12 | 3 | 61 | 2,8 | 31 | 1,4 | 27 | 41 | 1,9 | 4 | 0 |
+| Y. Engelhardt | M | 19 | 1515 | 2 | 2 | 15 | 0,8 | 4 | 0,2 | 28 | 19 | 1,0 | 5 | 0 |
+| J. Makengo | D | 19 | 1502 | 1 | 2 | 7 | 0,4 | 3 | 0,2 | 18 | 23 | 1,2 | 1 | 0 |
+| Y. Suzuki | M | 21 | 1469 | 6 | 1 | 27 | 1,3 | 14 | 0,7 | 14 | 19 | 0,9 | 5 | 1 |
+| P. Lienhart | D | 21 | 1433 | 0 | 1 | 5 | 0,2 | 0 | 0,0 | 9 | 13 | 0,6 | 3 | 0 |
+| P. Treu | D | 19 | 1254 | 0 | 1 | 4 | 0,2 | 2 | 0,1 | 10 | 30 | 1,6 | 1 | 0 |
+| J. Beste | M | 19 | 1156 | 1 | 2 | 15 | 0,8 | 2 | 0,1 | 7 | 19 | 1,0 | 5 | 0 |
 | D. Scherhant | M | 17 | 1101 | 3 | 7 | 26 | 1,5 | 11 | 0,6 | 22 | 17 | 1,0 | 0 | 0 |
-| L. Kübler | D | 17 | 821 | 2 | 1 | 10 | 0,6 | 3 | 0,2 | 14 | 9 | 0,5 | 0 | 0 |
-| V. Grifo | M | 19 | 806 | 2 | 6 | 20 | 1,1 | 11 | 0,6 | 2 | 4 | 0,2 | 1 | 0 |
-| Cyriaque Kalou Irié | M | 18 | 696 | 3 | 2 | 26 | 1,4 | 8 | 0,4 | 17 | 6 | 0,3 | 2 | 0 |
-| L. Höler | F | 17 | 593 | 1 | 0 | 17 | 1,0 | 5 | 0,3 | 8 | 7 | 0,4 | 3 | 0 |
+| L. Kübler | D | 18 | 911 | 2 | 1 | 10 | 0,6 | 3 | 0,2 | 16 | 9 | 0,5 | 0 | 0 |
+| V. Grifo | M | 20 | 896 | 2 | 6 | 21 | 1,1 | 11 | 0,6 | 3 | 4 | 0,2 | 1 | 0 |
+| Cyriaque Kalou Irié | M | 19 | 767 | 3 | 2 | 26 | 1,4 | 8 | 0,4 | 17 | 8 | 0,4 | 2 | 0 |
+| L. Höler | F | 18 | 617 | 1 | 0 | 18 | 1,0 | 5 | 0,3 | 8 | 7 | 0,4 | 3 | 0 |
 | M. Rosenfelder | D | 11 | 573 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 8 | 0,7 | 0 | 0 |
-| K. Goto | F | 18 | 351 | 5 | 0 | 7 | 0,4 | 5 | 0,3 | 11 | 8 | 0,4 | 1 | 0 |
+| K. Goto | F | 19 | 354 | 5 | 0 | 7 | 0,4 | 5 | 0,3 | 12 | 8 | 0,4 | 1 | 0 |
 | P. Osterhage | M | 6 | 341 | 0 | 1 | 4 | 0,7 | 1 | 0,2 | 7 | 5 | 0,8 | 2 | 0 |
 | C. Günter | D | 5 | 315 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 1 | 0 |
 | F. Müller | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |

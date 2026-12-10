@@ -1,0 +1,184 @@
+# Frosinone – Lazio
+**Serie A** · Regular Season - 16 · 18/12/2026 18:30 (hora España) · Stadio Benito Stirpe
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+
+## Cuotas Bet365
+_Actualizadas: 10/12 22:05_
+
+- **1X2:** 1 **2.70**  ·  X **3.90**  ·  2 **2.30**
+- **Doble oportunidad:** 1X **1.57**  ·  12 **1.25**  ·  X2 **1.44**
+- **Ambos marcan:** Sí **1.33**  ·  No **3.25**
+- **Goles más/menos:**
+    - 1,5: más **1.10** · menos **7.00**
+    - 2,5: más **1.36** · menos **3.20**
+    - 3,5: más **1.91** · menos **1.91**
+    - 4,5: más **3.20** · menos **1.36**
+    - 5,5: más **5.00** · menos **1.17**
+    - 6,5: más **10.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
+- **Goles del local:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **Goles del visitante:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **7.00** · menos **1.10**
+- **1X2 descanso:** 1 **3.00**  ·  X **2.62**  ·  2 **2.75**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.53** · menos **2.38**
+    - 2,5: más **2.62** · menos **1.44**
+    - 3,5: más **5.50** · menos **1.14**
+    - 4,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **3.00**  ·  No **1.36**
+- **Both Teams To Score - Second Half:** Sí **2.20**  ·  No **1.62**
+- **To Win Either Half:** 1 **1.73**  ·  2 **1.62**
+- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **2.50**
+- **Win Both Halves:** 1 **8.00**  ·  2 **7.00**
+- **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **4.33**  ·  Away/Yes **3.40**  ·  Home/No **7.00**  ·  Draw/No **26.00**  ·  Away/No **6.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.53**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **4.33**
+- **Away Player Shots On Target Total:** Giorgio Cittadini **19.00**  ·  Oliver Provstgaard **12.00**  ·  Josip Sutalo **17.00**  ·  Reda Belahyane **51.00**  ·  Adrian Przyborek **29.00**  ·  Tomas Bobcek **8.50**  ·  Valerio Farcomeni **21.00**  ·  Enzo Tchato **17.00**  ·  Aleksa Terzic **41.00**  ·  Alessio Zerbin **34.00**  ·  Nuno Tavares **41.00**  ·  Nicolo Rovella **51.00**  ·  Gabriele Calvani **15.00**  ·  Fares Ghedjemis **26.00**  ·  Giorgi Kvernadze **26.00**  ·  Matteo Cichella **34.00**  ·  Francesco Gelli **41.00**  ·  Gabriele Bracaglia **13.00**  ·  Ilario Monterisi **13.00**  ·  Anthony Oyono **67.00**  ·  Kenneth Taylor **41.00**  ·  Giacomo Calo **34.00**  ·  Romano Floriani **41.00**  ·  Anouar El Azzouzi **29.00**  ·  Ben Kone **34.00**  ·  Daniel Birligea **11.00**  ·  Wisdom Amey **12.00**  ·  Ricardo Bordon **11.00**  ·  Omar Fayed **19.00**  ·  Albert Gudmundsson **21.00**  ·  Danilo Cataldi **41.00**  ·  Florian Grillitsch **51.00**  ·  Kevin Akpoguma **19.00**  ·  Filipe Bordon **13.00**  ·  Matteo Cancellieri **11.00**  ·  Adam Marusic **34.00**  ·  Fisayo Dele-Bashiru **29.00**  ·  Gustav Isaksen **21.00**  ·  Luca Pellegrini **81.00**  ·  Manuel Lazzari **67.00**  ·  Mattia Zaccagni **17.00**  ·  Tijjani Noslin **7.00**  ·  Alfonso Pedraza **67.00**  ·  Davide Frattesi **21.00**  ·  Andrea Pinamonti **7.00**  ·  Patrizio Masini **21.00**  ·  Romano Schmid **41.00**  ·  Danilho Doekhi **8.00**  ·  Luis Hasa **34.00**  ·  Diogo Leite **8.50**  ·  Seydou Fini **34.00**  ·  Federico Serra **11.00**
+- **Home Player Shots:** Giorgi Kvernadze - 1 **1.01**  ·  Fares Ghedjemis - 1 **1.02**  ·  Luis Hasa - 1 **1.05**  ·  Giacomo Calo - 1 **1.03**  ·  Romano Schmid - 1 **1.06**  ·  Seydou Fini - 1 **1.10**  ·  Ben Kone - 1 **1.10**  ·  Anouar El Azzouzi - 1 **1.17**  ·  Francesco Gelli - 1 **1.14**  ·  Matteo Cichella - 1 **1.18**  ·  Patrizio Masini - 1 **1.20**  ·  Gabriele Bracaglia - 1 **1.30**  ·  Florian Grillitsch - 1 **1.40**  ·  Anthony Oyono - 1 **1.53**  ·  Aleksa Terzic - 1 **1.62**  ·  Ilario Monterisi - 1 **1.80**  ·  Wisdom Amey - 1 **1.62**  ·  Gabriele Calvani - 1 **1.80**  ·  Giorgio Cittadini - 1 **1.80**  ·  Kevin Akpoguma - 1 **2.00**  ·  Giorgi Kvernadze - 2 **1.08**  ·  Fares Ghedjemis - 2 **1.14**  ·  Luis Hasa - 2 **1.25**  ·  Giacomo Calo - 2 **1.20**  ·  Romano Schmid - 2 **1.33**  ·  Seydou Fini - 2 **1.44**  ·  Ben Kone - 2 **1.44**  ·  Anouar El Azzouzi - 2 **1.73**  ·  Francesco Gelli - 2 **1.67**  ·  Matteo Cichella - 2 **1.83**  ·  Patrizio Masini - 2 **1.83**  ·  Gabriele Bracaglia - 2 **2.25**  ·  Florian Grillitsch - 2 **2.62**  ·  Anthony Oyono - 2 **3.40**  ·  Aleksa Terzic - 2 **3.75**  ·  Ilario Monterisi - 2 **4.33**  ·  Wisdom Amey - 2 **3.75**  ·  Gabriele Calvani - 2 **4.50**  ·  Giorgio Cittadini - 2 **4.33**  ·  Kevin Akpoguma - 2 **5.50**  ·  Giorgi Kvernadze - 3 **1.28**  ·  Fares Ghedjemis - 3 **1.44**  ·  Luis Hasa - 3 **1.73**  ·  Giacomo Calo - 3 **1.62**  ·  Romano Schmid - 3 **2.00**  ·  Seydou Fini - 3 **2.25**  ·  Ben Kone - 3 **2.25**  ·  Anouar El Azzouzi - 3 **3.00**  ·  Francesco Gelli - 3 **3.00**  ·  Matteo Cichella - 3 **3.40**  ·  Patrizio Masini - 3 **3.75**  ·  Gabriele Bracaglia - 3 **5.00**  ·  Florian Grillitsch - 3 **6.00**  ·  Anthony Oyono - 3 **9.00**  ·  Aleksa Terzic - 3 **11.00**  ·  Ilario Monterisi - 3 **13.00**  ·  Wisdom Amey - 3 **11.00**  ·  Giorgi Kvernadze - 4 **1.67**  ·  Fares Ghedjemis - 4 **2.00**  ·  Luis Hasa - 4 **2.75**  ·  Giacomo Calo - 4 **2.50**  ·  Romano Schmid - 4 **3.40**  ·  Seydou Fini - 4 **4.00**  ·  Ben Kone - 4 **4.00**  ·  Anouar El Azzouzi - 4 **6.00**  ·  Francesco Gelli - 4 **6.00**  ·  Matteo Cichella - 4 **7.00**  ·  Patrizio Masini - 4 **8.00**  ·  Gabriele Bracaglia - 4 **13.00**  ·  Giorgi Kvernadze - 5 **2.50**  ·  Fares Ghedjemis - 5 **3.40**  ·  Luis Hasa - 5 **5.00**  ·  Giacomo Calo - 5 **4.00**  ·  Romano Schmid - 5 **6.50**  ·  Seydou Fini - 5 **9.00**  ·  Giorgi Kvernadze - 6 **3.75**  ·  Fares Ghedjemis - 6 **5.50**  ·  Giorgi Kvernadze - 7 **6.50**  ·  Kevin Akpoguma - 3 **17.00**  ·  Giorgio Cittadini - 3 **13.00**  ·  Gabriele Calvani - 3 **13.00**  ·  Anthony Oyono - 4 **21.00**  ·  Florian Grillitsch - 4 **15.00**  ·  Wisdom Amey - 4 **21.00**  ·  Aleksa Terzic - 4 **21.00**  ·  Ben Kone - 5 **9.00**  ·  Anouar El Azzouzi - 5 **13.00**  ·  Patrizio Masini - 5 **19.00**  ·  Francesco Gelli - 5 **13.00**  ·  Ben Kone - 6 **17.00**  ·  Anouar El Azzouzi - 6 **21.00**  ·  Seydou Fini - 6 **17.00**  ·  Francesco Gelli - 6 **21.00**  ·  Daniel Birligea - 1 **1.01**  ·  Tomas Bobcek - 1 **1.02**  ·  Alessio Zerbin - 1 **1.10**  ·  Omar Fayed - 1 **1.73**  ·  Enzo Tchato - 1 **1.62**  ·  Daniel Birligea - 2 **1.08**  ·  Tomas Bobcek - 2 **1.12**  ·  Alessio Zerbin - 2 **1.44**  ·  Omar Fayed - 2 **4.33**  ·  Enzo Tchato - 2 **3.75**  ·  Daniel Birligea - 3 **1.28**  ·  Tomas Bobcek - 3 **1.40**  ·  Alessio Zerbin - 3 **2.25**  ·  Omar Fayed - 3 **13.00**  ·  Enzo Tchato - 3 **11.00**  ·  Daniel Birligea - 4 **1.67**  ·  Tomas Bobcek - 4 **2.00**  ·  Alessio Zerbin - 4 **4.00**  ·  Daniel Birligea - 5 **2.50**  ·  Tomas Bobcek - 5 **3.25**  ·  Daniel Birligea - 6 **3.75**  ·  Tomas Bobcek - 6 **5.50**  ·  Daniel Birligea - 7 **6.50**  ·  Tomas Bobcek - 7 **10.00**  ·  Alessio Zerbin - 5 **9.00**  ·  Luis Hasa - 6 **10.00**  ·  Fares Ghedjemis - 7 **11.00**  ·  Daniel Birligea - 8 **13.00**  ·  Giorgi Kvernadze - 8 **13.00**  ·  Alessio Zerbin - 6 **17.00**  ·  Giacomo Calo - 6 **8.00**  ·  Romano Schmid - 6 **13.00**  ·  Tomas Bobcek - 8 **19.00**  ·  Luis Hasa - 7 **19.00**  ·  Matteo Cichella - 5 **17.00**  ·  Fares Ghedjemis - 8 **19.00**  ·  Daniel Birligea - 9 **21.00**  ·  Giorgi Kvernadze - 9 **21.00**  ·  Enzo Tchato - 4 **21.00**  ·  Gabriele Bracaglia - 5 **21.00**  ·  Romano Schmid - 7 **21.00**  ·  Giacomo Calo - 7 **15.00**  ·  Giacomo Calo - 8 **21.00**
+- **Away Player Shots:** Matteo Cancellieri - 1 **1.01**  ·  Federico Serra - 1 **1.04**  ·  Kenneth Taylor - 1 **1.04**  ·  Mattia Zaccagni - 1 **1.05**  ·  Adrian Przyborek - 1 **1.10**  ·  Davide Frattesi - 1 **1.04**  ·  Fisayo Dele-Bashiru - 1 **1.10**  ·  Danilho Doekhi - 1 **1.10**  ·  Nuno Tavares - 1 **1.12**  ·  Nicolo Rovella - 1 **1.20**  ·  Valerio Farcomeni - 1 **1.14**  ·  Danilo Cataldi - 1 **1.20**  ·  Romano Floriani - 1 **1.33**  ·  Adam Marusic - 1 **1.40**  ·  Manuel Lazzari - 1 **1.44**  ·  Reda Belahyane - 1 **1.44**  ·  Alfonso Pedraza - 1 **1.53**  ·  Luca Pellegrini - 1 **1.50**  ·  Oliver Provstgaard - 1 **1.53**  ·  Filipe Bordon - 1 **1.62**  ·  Josip Sutalo - 1 **1.62**  ·  Ricardo Bordon - 1 **1.62**  ·  Tijjani Noslin - 2 **1.03**  ·  Matteo Cancellieri - 2 **1.11**  ·  Federico Serra - 2 **1.22**  ·  Kenneth Taylor - 2 **1.22**  ·  Mattia Zaccagni - 2 **1.25**  ·  Adrian Przyborek - 2 **1.44**  ·  Davide Frattesi - 2 **1.25**  ·  Fisayo Dele-Bashiru - 2 **1.44**  ·  Danilho Doekhi - 2 **1.44**  ·  Nuno Tavares - 2 **1.57**  ·  Nicolo Rovella - 2 **1.83**  ·  Valerio Farcomeni - 2 **1.67**  ·  Danilo Cataldi - 2 **1.83**  ·  Romano Floriani - 2 **2.50**  ·  Adam Marusic - 2 **2.75**  ·  Manuel Lazzari - 2 **3.00**  ·  Reda Belahyane - 2 **3.00**  ·  Alfonso Pedraza - 2 **3.40**  ·  Luca Pellegrini - 2 **3.00**  ·  Oliver Provstgaard - 2 **3.40**  ·  Filipe Bordon - 2 **3.75**  ·  Josip Sutalo - 2 **3.75**  ·  Ricardo Bordon - 2 **3.75**  ·  Tijjani Noslin - 3 **1.12**  ·  Matteo Cancellieri - 3 **1.36**  ·  Federico Serra - 3 **1.67**  ·  Kenneth Taylor - 3 **1.67**  ·  Mattia Zaccagni - 3 **1.73**  ·  Adrian Przyborek - 3 **2.25**  ·  Davide Frattesi - 3 **1.73**  ·  Fisayo Dele-Bashiru - 3 **2.25**  ·  Danilho Doekhi - 3 **2.25**  ·  Nuno Tavares - 3 **2.62**  ·  Nicolo Rovella - 3 **3.75**  ·  Valerio Farcomeni - 3 **3.00**  ·  Danilo Cataldi - 3 **3.75**  ·  Romano Floriani - 3 **5.50**  ·  Adam Marusic - 3 **6.50**  ·  Manuel Lazzari - 3 **7.00**  ·  Reda Belahyane - 3 **7.00**  ·  Alfonso Pedraza - 3 **9.00**  ·  Luca Pellegrini - 3 **8.00**  ·  Oliver Provstgaard - 3 **9.00**  ·  Filipe Bordon - 3 **11.00**  ·  Josip Sutalo - 3 **11.00**  ·  Ricardo Bordon - 3 **11.00**  ·  Tijjani Noslin - 4 **1.33**  ·  Matteo Cancellieri - 4 **1.83**  ·  Federico Serra - 4 **2.62**  ·  Kenneth Taylor - 4 **2.62**  ·  Mattia Zaccagni - 4 **2.75**  ·  Adrian Przyborek - 4 **4.00**  ·  Davide Frattesi - 4 **2.62**  ·  Fisayo Dele-Bashiru - 4 **4.00**  ·  Danilho Doekhi - 4 **4.33**  ·  Nuno Tavares - 4 **5.00**  ·  Nicolo Rovella - 4 **8.00**  ·  Valerio Farcomeni - 4 **6.00**  ·  Danilo Cataldi - 4 **8.00**  ·  Romano Floriani - 4 **13.00**  ·  Adam Marusic - 4 **17.00**  ·  Tijjani Noslin - 5 **1.67**  ·  Matteo Cancellieri - 5 **2.75**  ·  Federico Serra - 5 **4.33**  ·  Kenneth Taylor - 5 **4.33**  ·  Mattia Zaccagni - 5 **5.00**  ·  Adrian Przyborek - 5 **9.00**  ·  Davide Frattesi - 5 **4.50**  ·  Fisayo Dele-Bashiru - 5 **9.00**  ·  Danilho Doekhi - 5 **9.00**  ·  Tijjani Noslin - 6 **2.38**  ·  Matteo Cancellieri - 6 **4.50**  ·  Federico Serra - 6 **9.00**  ·  Kenneth Taylor - 6 **9.00**  ·  Mattia Zaccagni - 6 **10.00**  ·  Tijjani Noslin - 7 **3.50**  ·  Matteo Cancellieri - 7 **9.00**  ·  Tijjani Noslin - 8 **6.00**  ·  Tijjani Noslin - 9 **10.00**  ·  Albert Gudmundsson - 1 **1.03**  ·  Albert Gudmundsson - 2 **1.18**  ·  Albert Gudmundsson - 3 **1.57**  ·  Albert Gudmundsson - 4 **2.38**  ·  Albert Gudmundsson - 5 **4.00**  ·  Albert Gudmundsson - 6 **7.00**  ·  Albert Gudmundsson - 7 **15.00**  ·  Albert Gudmundsson - 8 **21.00**  ·  Andrea Pinamonti - 1 **1.01**  ·  Andrea Pinamonti - 2 **1.11**  ·  Andrea Pinamonti - 3 **1.36**  ·  Andrea Pinamonti - 4 **1.83**  ·  Andrea Pinamonti - 5 **2.75**  ·  Andrea Pinamonti - 6 **4.50**  ·  Andrea Pinamonti - 7 **9.00**  ·  Andrea Pinamonti - 8 **15.00**  ·  Davide Frattesi - 6 **9.00**  ·  Luca Pellegrini - 4 **19.00**  ·  Reda Belahyane - 4 **19.00**  ·  Oliver Provstgaard - 4 **21.00**  ·  Alfonso Pedraza - 4 **21.00**  ·  Nicolo Rovella - 5 **19.00**  ·  Manuel Lazzari - 4 **19.00**  ·  Gustav Isaksen - 1 **1.01**  ·  Gustav Isaksen - 2 **1.08**  ·  Gustav Isaksen - 3 **1.28**  ·  Gustav Isaksen - 4 **1.67**  ·  Gustav Isaksen - 5 **2.50**  ·  Gustav Isaksen - 6 **4.00**  ·  Gustav Isaksen - 7 **7.00**  ·  Gustav Isaksen - 8 **13.00**  ·  Nuno Tavares - 5 **11.00**  ·  Ricardo Bordon - 4 **21.00**  ·  Valerio Farcomeni - 5 **13.00**  ·  Adrian Przyborek - 6 **17.00**  ·  Fisayo Dele-Bashiru - 6 **17.00**  ·  Federico Serra - 7 **17.00**  ·  Kenneth Taylor - 7 **17.00**  ·  Davide Frattesi - 7 **17.00**  ·  Mattia Zaccagni - 7 **19.00**  ·  Matteo Cancellieri - 8 **15.00**  ·  Tijjani Noslin - 10 **17.00**  ·  Nuno Tavares - 6 **21.00**  ·  Gustav Isaksen - 9 **21.00**  ·  Danilo Cataldi - 5 **19.00**  ·  Danilho Doekhi - 6 **19.00**  ·  Josip Sutalo - 4 **21.00**  ·  Matteo Cancellieri - 9 **21.00**  ·  Diogo Leite - 1 **1.44**  ·  Diogo Leite - 2 **3.00**  ·  Diogo Leite - 3 **7.00**  ·  Diogo Leite - 4 **19.00**  ·  Andrea Pinamonti - 9 **21.00**  ·  Filipe Bordon - 4 **21.00**  ·  Tijjani Noslin - 11 **21.00**  ·  Valerio Farcomeni - 6 **21.00**
+- **Anytime Goal Scorer:** Giorgio Cittadini **10.00**  ·  Oliver Provstgaard **8.50**  ·  Josip Sutalo **8.50**  ·  Reda Belahyane **7.00**  ·  Adrian Przyborek **3.75**  ·  Tomas Bobcek **2.25**  ·  Valerio Farcomeni **4.50**  ·  Enzo Tchato **8.50**  ·  Aleksa Terzic **8.50**  ·  Alessio Zerbin **3.75**  ·  Nuno Tavares **5.50**  ·  Nicolo Rovella **6.00**  ·  Gabriele Calvani **12.00**  ·  Fares Ghedjemis **2.88**  ·  Giorgi Kvernadze **2.75**  ·  Matteo Cichella **6.00**  ·  Francesco Gelli **4.50**  ·  Gabriele Bracaglia **7.50**  ·  Ilario Monterisi **10.00**  ·  Anthony Oyono **7.50**  ·  Kenneth Taylor **3.75**  ·  Giacomo Calo **3.75**  ·  Romano Floriani **8.50**  ·  Anouar El Azzouzi **6.00**  ·  Ben Kone **4.50**  ·  Daniel Birligea **2.38**  ·  Wisdom Amey **8.50**  ·  Ricardo Bordon **8.50**  ·  Omar Fayed **10.00**  ·  Albert Gudmundsson **2.88**  ·  Danilo Cataldi **5.00**  ·  Florian Grillitsch **7.00**  ·  Kevin Akpoguma **12.00**  ·  Filipe Bordon **8.50**  ·  Matteo Cancellieri **2.75**  ·  Adam Marusic **7.50**  ·  Fisayo Dele-Bashiru **3.75**  ·  Gustav Isaksen **2.62**  ·  Luca Pellegrini **8.50**  ·  Manuel Lazzari **7.50**  ·  Mattia Zaccagni **2.88**  ·  Tijjani Noslin **2.50**  ·  Alfonso Pedraza **7.50**  ·  Davide Frattesi **3.20**  ·  Andrea Pinamonti **2.10**  ·  Patrizio Masini **5.00**  ·  Romano Schmid **4.50**  ·  Danilho Doekhi **5.00**  ·  Luis Hasa **3.75**  ·  Diogo Leite **7.00**  ·  Seydou Fini **3.75**  ·  Federico Serra **2.75**
+- **Player to Score or Assist:** Giorgio Cittadini **6.00**  ·  Oliver Provstgaard **5.00**  ·  Josip Sutalo **6.00**  ·  Reda Belahyane **4.50**  ·  Adrian Przyborek **2.88**  ·  Tomas Bobcek **1.73**  ·  Valerio Farcomeni **3.00**  ·  Enzo Tchato **3.40**  ·  Aleksa Terzic **3.20**  ·  Alessio Zerbin **2.25**  ·  Nuno Tavares **2.50**  ·  Nicolo Rovella **2.75**  ·  Gabriele Calvani **6.50**  ·  Fares Ghedjemis **1.91**  ·  Giorgi Kvernadze **1.83**  ·  Matteo Cichella **4.00**  ·  Francesco Gelli **2.60**  ·  Gabriele Bracaglia **5.00**  ·  Ilario Monterisi **6.00**  ·  Anthony Oyono **3.50**  ·  Kenneth Taylor **2.20**  ·  Giacomo Calo **2.05**  ·  Romano Floriani **4.33**  ·  Anouar El Azzouzi **4.75**  ·  Ben Kone **2.88**  ·  Daniel Birligea **1.80**  ·  Wisdom Amey **5.50**  ·  Ricardo Bordon **5.00**  ·  Omar Fayed **3.10**  ·  Albert Gudmundsson **2.05**  ·  Danilo Cataldi **3.40**  ·  Florian Grillitsch **4.00**  ·  Kevin Akpoguma **8.50**  ·  Filipe Bordon **6.00**  ·  Matteo Cancellieri **2.25**  ·  Adam Marusic **3.60**  ·  Fisayo Dele-Bashiru **2.88**  ·  Gustav Isaksen **1.91**  ·  Luca Pellegrini **3.25**  ·  Manuel Lazzari **3.60**  ·  Mattia Zaccagni **1.83**  ·  Tijjani Noslin **1.91**  ·  Alfonso Pedraza **3.10**  ·  Davide Frattesi **2.40**  ·  Andrea Pinamonti **1.67**  ·  Patrizio Masini **3.20**  ·  Romano Schmid **2.10**  ·  Danilho Doekhi **3.40**  ·  Luis Hasa **2.30**  ·  Diogo Leite **4.50**  ·  Seydou Fini **2.20**  ·  Federico Serra **2.05**
+
+## Estadísticas de equipo
+| | Frosinone (total) | Frosinone en casa | Lazio (total) | Lazio fuera |
+|---|---|---|---|---|
+| Partidos analizados | 16 | 9 | 15 | 7 |
+| Forma (últimos 5) | EVDDV | EVVVV | EVVEV | VEVVV |
+| Balance | 8V 4E 4D | 7V 1E 1D | 11V 3E 1D | 6V 1E 0D |
+| Goles a favor / partido | 2,31 | 3,00 | 2,13 | 2,43 |
+| Goles en contra / partido | 1,62 | 1,22 | 0,93 | 0,71 |
+| Goles a favor 1ª parte | 1,44 | 1,78 | 1,07 | 1,14 |
+| Goles a favor 2ª parte | 0,88 | 1,22 | 1,07 | 1,29 |
+| Goles en contra 1ª parte | 0,81 | 0,44 | 0,33 | 0,29 |
+| Goles en contra 2ª parte | 0,81 | 0,78 | 0,60 | 0,43 |
+| Más de 1,5 goles | 88% | 89% | 87% | 86% |
+| Más de 2,5 goles | 62% | 67% | 67% | 57% |
+| Más de 3,5 goles | 44% | 56% | 27% | 14% |
+| Ambos marcan | 56% | 56% | 60% | 57% |
+| Portería a cero | 25% | 33% | 33% | 43% |
+| Se queda sin marcar | 19% | 11% | 7% | 0% |
+| xG a favor | 1,83 | 2,04 | 1,55 | 1,57 |
+| xG en contra | 2,02 | 1,71 | 1,29 | 1,38 |
+| Tiros / partido | 19,6 | 19,6 | 14,6 | 14,4 |
+| Tiros a puerta / partido | 6,9 | 7,7 | 4,7 | 4,6 |
+| Tiros recibidos | 17,5 | 18,2 | 11,9 | 12,3 |
+| Tiros a puerta recibidos | 5,9 | 6,0 | 4,7 | 4,7 |
+| Posesión media % | 48 | 44 | 56 | 52 |
+| Córners a favor | 6,9 | 6,2 | 5,7 | 5,4 |
+| Córners en contra | 5,7 | 5,6 | 4,0 | 4,7 |
+| Córners a favor 1ª parte | 2,8 | 2,6 | 2,4 | 2,6 |
+| Córners a favor 2ª parte | 4,1 | 3,7 | 3,3 | 2,9 |
+| Córners totales del partido | 12,6 | 11,8 | 9,7 | 10,1 |
+| Córners totales 1ª parte | 6,1 | 5,7 | 4,6 | 5,1 |
+| Córners totales 2ª parte | 6,5 | 6,1 | 5,1 | 5,0 |
+| Más de 8,5 córners | 88% | 78% | 73% | 86% |
+| Más de 9,5 córners | 81% | 67% | 67% | 71% |
+| Más de 10,5 córners | 75% | 67% | 53% | 57% |
+| Faltas cometidas | 16,1 | 16,8 | 11,1 | 11,1 |
+| Faltas recibidas | 11,4 | 12,1 | 12,1 | 12,0 |
+| Amarillas propias | 1,9 | 1,3 | 1,5 | 1,3 |
+| Amarillas del rival | 2,3 | 2,4 | 2,4 | 2,9 |
+| Rojas / partido | 0,00 | 0,00 | 0,07 | 0,00 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Frosinone | Recibe Frosinone | Tarjetas Frosinone | Goles Lazio | Recibe Lazio | Tarjetas Lazio |
+|---|---|---|---|---|---|---|
+| 1-15' | 5 | 4 | 3 | 4 | 1 | 0 |
+| 16-30' | 11 | 3 | 3 | 5 | 3 | 5 |
+| 31-45' | 7 | 6 | 9 | 7 | 1 | 4 |
+| 46-60' | 5 | 5 | 4 | 7 | 3 | 3 |
+| 61-75' | 4 | 4 | 4 | 4 | 4 | 3 |
+| 76-90' | 5 | 4 | 7 | 5 | 2 | 8 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-08-09 · Friendlies Clubs: Frosinone 1-2 Lazio
+- 2024-08-03 · Friendlies Clubs: Frosinone 0-2 Lazio
+- 2024-03-16 · Serie A: Frosinone 2-3 Lazio
+- 2023-12-29 · Serie A: Lazio 3-1 Frosinone
+- 2019-02-04 · Serie A: Frosinone 0-1 Lazio
+- 2018-09-02 · Serie A: Lazio 1-0 Frosinone
+
+## Últimos partidos de Frosinone
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-05 | Serie A | Frosinone 4-4 Inter | casa | 5-7 | 19 (9) - 30 (11) | 2-1 |
+| 2026-11-28 | Serie A | Frosinone 3-0 Parma | casa | 10-5 | 22 (10) - 14 (4) | 1-3 |
+| 2026-11-22 | Serie A | AC Milan 5-1 Frosinone | fuera | 9-2 | 15 (3) - 12 (8) | 4-1 |
+| 2026-11-07 | Serie A | Cagliari 1-0 Frosinone | fuera | 13-3 | 29 (9) - 14 (4) | 3-3 |
+| 2026-11-01 | Serie A | Frosinone 2-0 Torino | casa | 7-7 | 20 (8) - 12 (3) | 1-3 |
+| 2026-10-29 | Serie A | Frosinone 5-1 Lecce | casa | 10-3 | 26 (9) - 15 (6) | 0-3 |
+
+## Jugadores de Frosinone
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| L. Palmisani | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,4 | 0 | 0 |
+| G. Calò | M | 15 | 1267 | 5 | 1 | 34 | 2,3 | 14 | 0,9 | 17 | 27 | 1,8 | 1 | 0 |
+| G. Calvani | D | 14 | 1165 | 0 | 0 | 7 | 0,5 | 0 | 0,0 | 12 | 7 | 0,5 | 2 | 0 |
+| A. Oyono | D | 14 | 1163 | 1 | 1 | 15 | 1,1 | 4 | 0,3 | 11 | 19 | 1,4 | 3 | 0 |
+| R. Schmid | M | 15 | 1135 | 2 | 4 | 15 | 1,0 | 7 | 0,5 | 16 | 9 | 0,6 | 3 | 0 |
+| G. Kvernadze | M | 14 | 1127 | 5 | 5 | 29 | 2,1 | 11 | 0,8 | 15 | 18 | 1,3 | 2 | 0 |
+| F. Ghedjemis | M | 13 | 1001 | 2 | 5 | 40 | 3,1 | 17 | 1,3 | 3 | 5 | 0,4 | 0 | 0 |
+| P. Masini | M | 14 | 960 | 1 | 2 | 11 | 0,8 | 2 | 0,1 | 27 | 10 | 0,7 | 3 | 0 |
+| G. Bracaglia | D | 13 | 946 | 1 | 1 | 8 | 0,6 | 5 | 0,4 | 14 | 8 | 0,6 | 5 | 0 |
+| I. Monterisi | D | 14 | 920 | 0 | 0 | 11 | 0,8 | 2 | 0,1 | 34 | 9 | 0,6 | 4 | 0 |
+| A. Raimondo | F | 12 | 872 | 9 | 1 | 31 | 2,6 | 12 | 1,0 | 17 | 12 | 1,0 | 3 | 0 |
+| G. Cittadini | D | 12 | 729 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 22 | 10 | 0,8 | 2 | 0 |
+| Matteo Cichella | M | 13 | 479 | 2 | 0 | 10 | 0,8 | 7 | 0,5 | 9 | 2 | 0,2 | 0 | 0 |
+| A. Zerbin | M | 14 | 439 | 1 | 3 | 9 | 0,6 | 6 | 0,4 | 10 | 7 | 0,5 | 0 | 0 |
+| S. Fini | F | 9 | 333 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 5 | 8 | 0,9 | 0 | 0 |
+| A. Terzić | D | 9 | 323 | 2 | 0 | 8 | 0,9 | 2 | 0,2 | 7 | 2 | 0,2 | 1 | 0 |
+| E. Tchato | M | 5 | 278 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 3 | 0 | 0,0 | 0 | 0 |
+| D. Bîrligea | F | 8 | 274 | 2 | 0 | 16 | 2,0 | 8 | 1,0 | 5 | 1 | 0,1 | 0 | 0 |
+| T. Bobček | F | 6 | 243 | 4 | 1 | 14 | 2,3 | 7 | 1,2 | 5 | 3 | 0,5 | 0 | 0 |
+| L. Hasa | M | 7 | 205 | 0 | 1 | 8 | 1,1 | 3 | 0,4 | 4 | 9 | 1,3 | 0 | 0 |
+
+## Últimos partidos de Lazio
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-06 | Serie A | Lazio 2-2 Atalanta | casa | 8-3 | 15 (5) - 14 (8) | 1-4 |
+| 2026-11-28 | Serie A | Torino 1-2 Lazio | fuera | 8-3 | 20 (4) - 12 (7) | 0-1 |
+| 2026-11-21 | Serie A | Lazio 3-0 Lecce | casa | 9-3 | 10 (6) - 10 (2) | 1-2 |
+| 2026-11-08 | Serie A | Napoli 1-1 Lazio | fuera | 6-6 | 15 (6) - 15 (6) | 1-3 |
+| 2026-11-01 | Serie A | Lazio 2-1 Cagliari | casa | 2-2 | 11 (4) - 9 (3) | 1-2 |
+| 2026-10-27 | Serie A | Sassuolo 2-6 Lazio | fuera | 1-2 | 16 (8) - 9 (1) | 1-1 |
+
+## Jugadores de Lazio
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| C. Mandas | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 1 | 0,1 | 0 | 0 |
+| R. Floriani Mussolini | D | 14 | 1141 | 2 | 0 | 8 | 0,6 | 3 | 0,2 | 15 | 6 | 0,4 | 1 | 0 |
+| D. Frattesi | M | 15 | 1138 | 5 | 0 | 24 | 1,6 | 10 | 0,7 | 14 | 17 | 1,1 | 0 | 0 |
+| R. Belahyane | M | 14 | 1128 | 0 | 0 | 4 | 0,3 | 3 | 0,2 | 5 | 3 | 0,2 | 1 | 0 |
+| O. Provstgaard | D | 13 | 1081 | 2 | 0 | 7 | 0,5 | 2 | 0,2 | 18 | 1 | 0,1 | 3 | 0 |
+| M. Zaccagni | F | 13 | 1080 | 3 | 7 | 28 | 2,2 | 13 | 1,0 | 11 | 26 | 2,0 | 3 | 0 |
+| K. Taylor | M | 13 | 1056 | 2 | 2 | 12 | 0,9 | 5 | 0,4 | 10 | 16 | 1,2 | 2 | 0 |
+| T. Noslin | F | 14 | 898 | 6 | 5 | 26 | 1,9 | 9 | 0,6 | 6 | 6 | 0,4 | 0 | 0 |
+| G. Isaksen | F | 14 | 885 | 5 | 2 | 26 | 1,9 | 9 | 0,6 | 10 | 33 | 2,4 | 1 | 0 |
+| Nuno Tavares | D | 11 | 757 | 1 | 3 | 9 | 0,8 | 3 | 0,3 | 7 | 10 | 0,9 | 0 | 0 |
+| D. Doekhi | D | 8 | 659 | 0 | 1 | 5 | 0,6 | 0 | 0,0 | 11 | 5 | 0,6 | 1 | 0 |
+| J. Šutalo | D | 8 | 597 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 3 | 2 | 0,2 | 0 | 0 |
+| Pedraza | D | 14 | 580 | 0 | 2 | 4 | 0,3 | 1 | 0,1 | 6 | 5 | 0,4 | 2 | 0 |
+| F. Dele-Bashiru | M | 11 | 461 | 1 | 2 | 8 | 0,7 | 2 | 0,2 | 3 | 6 | 0,5 | 1 | 1 |
+| M. Cancellieri | F | 11 | 445 | 1 | 1 | 13 | 1,2 | 4 | 0,4 | 10 | 11 | 1,0 | 2 | 0 |
+| A. Pinamonti | F | 12 | 391 | 2 | 1 | 6 | 0,5 | 2 | 0,2 | 8 | 6 | 0,5 | 1 | 0 |
+| Diogo Leite | D | 8 | 368 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 7 | 2 | 0,2 | 1 | 0 |
+| N. Rovella | M | 6 | 241 | 0 | 0 | 3 | 0,5 | 0 | 0,0 | 4 | 3 | 0,5 | 1 | 0 |
+| Boulaye Dia | F | 3 | 230 | 0 | 1 | 1 | 0,3 | 1 | 0,3 | 2 | 2 | 0,7 | 1 | 0 |
+| M. Lazzari | M | 9 | 129 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 4 | 4 | 0,4 | 0 | 0 |

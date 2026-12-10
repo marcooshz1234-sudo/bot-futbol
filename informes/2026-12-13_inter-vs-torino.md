@@ -1,10 +1,10 @@
 # Inter – Torino
 **Serie A** · Regular Season - 15 · 13/12/2026 15:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 15:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 10:58_
+_Actualizadas: 10/12 22:04_
 
 - **1X2:** 1 **1.22**  ·  X **6.50**  ·  2 **13.00**
 - **Doble oportunidad:** 1X **1.04**  ·  12 **1.11**  ·  X2 **4.00**
@@ -122,7 +122,8 @@ _Actualizadas: 10/12 10:58_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Torino:** P. Pellegri (baja, Jumpers Knee)
+**Inter:** C. Augusto (baja, Calf Injury); A. Bastoni (baja, Muscle Injury); H. Calhanoglu (baja, Muscle Injury); M. Thuram (duda, Muscle Injury); P. Zielinski (duda, Foot Injury)
+**Torino:** R. Belghali (baja, Shoulder Injury); A. Cacciamani (baja, Thigh Injury); F. Israel (baja, Shoulder Injury); R. Rodriguez (baja, Inactive)
 
 ## Enfrentamientos directos recientes
 - 2026-04-26 · Serie A: Torino 2-2 Inter
