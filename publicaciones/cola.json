@@ -7520,6 +7520,13 @@
       "telegram"
     ],
     "enviado": "2026-12-10T19:16",
-    "mensaje_id": 820
+    "mensaje_id": 820,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
