@@ -87,6 +87,17 @@
  },
  "top": [
   {
+   "local": "Rennes",
+   "visitante": "Dinamo Zagreb",
+   "inicio": "2026-12-10T18:45",
+   "texto": "Rennes marca 2 o más",
+   "cuota": 1.67,
+   "justa": 1.64,
+   "ev": 0.017,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
    "local": "Brann",
    "visitante": "SC Braga",
    "inicio": "2026-12-10T18:45",
@@ -95,7 +106,18 @@
    "justa": 1.65,
    "ev": 0.014,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
+  },
+  {
+   "local": "Rennes",
+   "visitante": "Dinamo Zagreb",
+   "inicio": "2026-12-10T18:45",
+   "texto": "Dinamo Zagreb marca",
+   "cuota": 1.4,
+   "justa": 1.38,
+   "ev": 0.013,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   },
   {
    "local": "Heart Of Midlothian",
@@ -106,18 +128,7 @@
    "justa": 1.53,
    "ev": 0.0,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Rennes",
-   "visitante": "Dinamo Zagreb",
-   "inicio": "2026-12-10T18:45",
-   "texto": "Ambos marcan en Rennes–Dinamo Zagreb",
-   "cuota": 1.67,
-   "justa": 1.68,
-   "ev": -0.005,
-   "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.3
   },
   {
    "local": "Bayer Leverkusen",
@@ -128,7 +139,7 @@
    "justa": 2.11,
    "ev": -0.005,
    "fuente": "las otras casas",
-   "edad_h": 3.0
+   "edad_h": 3.3
   },
   {
    "local": "Benfica",
@@ -139,7 +150,7 @@
    "justa": 2.22,
    "ev": -0.008,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Brann",
@@ -150,7 +161,7 @@
    "justa": 1.85,
    "ev": -0.012,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Riga",
@@ -161,22 +172,11 @@
    "justa": 1.82,
    "ev": -0.013,
    "fuente": "las otras casas",
-   "edad_h": 0.4
-  },
-  {
-   "local": "FC Thun",
-   "visitante": "Gent",
-   "inicio": "2026-12-10T21:00",
-   "texto": "Ambos marcan en FC Thun–Gent",
-   "cuota": 1.62,
-   "justa": 1.65,
-   "ev": -0.016,
-   "fuente": "las otras casas",
-   "edad_h": 3.0
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-10T13:56",
+  "hora": "2026-12-10T14:16",
   "revisadas": 0,
   "mejor": null
  },
