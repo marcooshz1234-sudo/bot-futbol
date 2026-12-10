@@ -28173,11 +28173,11 @@
     "cuotas": [
       1.91,
       1.8,
-      2.5,
-      2.0,
+      2.1,
+      1.95,
       2.1,
       1.91,
-      1.91,
+      2.0,
       1.83
     ],
     "solo_en": [
@@ -28189,7 +28189,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-10T15:51"
   },
   {
     "id": "2026-12-10-lista-europa-3",

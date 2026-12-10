@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-10",
- "generado": "2026-12-10T15:18+01:00",
+ "generado": "2026-12-10T15:48+01:00",
  "rango": [
   "2026-12-10",
   "2026-12-13"
@@ -36,16 +36,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/247.png"
     },
     {
-     "sel": "1636331|Corners 1x2|Home",
-     "texto": "Red Bull Salzburg saca más córners",
-     "cuota": 1.73,
-     "p": 0.881,
-     "dato": "7,8 córners de Red Bull Salzburg contra 3,5 del rival",
-     "nota": 1.0967624432932477,
-     "partido": "Red Bull Salzburg–Sparta Praha",
-     "hora": "2026-12-10T21:00",
-     "logo_l": "https://media.api-sports.io/football/teams/571.png",
-     "logo_v": "https://media.api-sports.io/football/teams/628.png"
+     "sel": "1636297|Away Player Shots|Alvaro Nunez - 1",
+     "texto": "Alvaro Nunez: 1+ remate",
+     "cuota": 1.8,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,04 por 90' (0-1-2-1-1-1)",
+     "nota": 0.96,
+     "equipo": "Celta Vigo",
+     "lado": "V",
+     "partido": "Marseille–Celta Vigo",
+     "hora": "2026-12-10T18:45",
+     "logo_l": "https://media.api-sports.io/football/teams/81.png",
+     "logo_v": "https://media.api-sports.io/football/teams/538.png"
     },
     {
      "sel": "1636237|Away Player Shots Total|Over 7.5",
@@ -101,8 +103,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/746.png"
     }
    ],
-   "cuota": 29.79,
-   "media": 1.044088902877631,
+   "cuota": 31.0,
+   "media": 1.0245514109785956,
    "dia": "2026-12-10"
   },
   {
@@ -2348,6 +2350,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
     },
     {
+     "sel": "1636271|Player Fouls Committed|Chris Richards - 1",
+     "texto": "Chris Richards: comete 1+ falta",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 0,83 por 90' (1-1-0-1-1-1)",
+     "nota": 0.9460000000000001,
+     "equipo": "Crystal Palace",
+     "lado": "V",
+     "partido": "Jagiellonia–Crystal Palace",
+     "hora": "2026-12-10T18:45",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/336.png",
+     "logo_v": "https://media.api-sports.io/football/teams/52.png"
+    },
+    {
      "sel": "1636403|To Win Either Half|Home",
      "texto": "Egnatia Rrogozhinë gana alguna de las dos partes",
      "cuota": 1.4,
@@ -2372,19 +2389,6 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/2240.png",
      "logo_v": "https://media.api-sports.io/football/teams/3403.png"
-    },
-    {
-     "sel": "1636331|Corners 1x2|Home",
-     "texto": "Red Bull Salzburg saca más córners",
-     "cuota": 1.73,
-     "p": 0.881,
-     "dato": "7,8 córners de Red Bull Salzburg contra 3,5 del rival",
-     "nota": 1.0967624432932477,
-     "partido": "Red Bull Salzburg–Sparta Praha",
-     "hora": "2026-12-10T21:00",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/571.png",
-     "logo_v": "https://media.api-sports.io/football/teams/628.png"
     },
     {
      "sel": "1636284|Away Player Shots|Ylldren Ibrahimaj - 1",
@@ -2430,7 +2434,7 @@
     }
    ],
    "cuota": 487.26,
-   "prob": 0.133
+   "prob": 0.121
   },
   {
    "patas": [
@@ -2896,6 +2900,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/853.png"
     },
     {
+     "sel": "1636271|Total - Home|Over 0.5",
+     "texto": "Jagiellonia marca",
+     "cuota": 1.4,
+     "p": 0.82,
+     "dato": "marca 2,2 por partido y el rival encaja 2,2",
+     "nota": 0.8747195128888055,
+     "partido": "Jagiellonia–Crystal Palace",
+     "hora": "2026-12-10T18:45",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/336.png",
+     "logo_v": "https://media.api-sports.io/football/teams/52.png"
+    },
+    {
      "sel": "1636216|Total - Home|Over 0.5",
      "texto": "Ararat-Armenia marca",
      "cuota": 1.44,
@@ -2922,21 +2939,6 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/563.png",
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
-    },
-    {
-     "sel": "1636271|Player Fouls Committed|Chris Richards - 1",
-     "texto": "Chris Richards: comete 1+ falta",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 0,83 por 90' (1-1-0-1-1-1)",
-     "nota": 0.9460000000000001,
-     "equipo": "Crystal Palace",
-     "lado": "V",
-     "partido": "Jagiellonia–Crystal Palace",
-     "hora": "2026-12-10T18:45",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/336.png",
-     "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
      "sel": "1636297|Away Player Shots|Alvaro Nunez - 1",
@@ -3065,8 +3067,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/549.png"
     }
    ],
-   "cuota": 688.06,
-   "prob": 0.058
+   "cuota": 556.81,
+   "prob": 0.06
   },
   {
    "clave": "todo-2026-12-10-3",
@@ -3116,19 +3118,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/853.png"
     },
     {
-     "sel": "1636271|Total - Home|Over 0.5",
-     "texto": "Jagiellonia marca",
-     "cuota": 1.4,
-     "p": 0.82,
-     "dato": "marca 2,2 por partido y el rival encaja 2,2",
-     "nota": 0.8747195128888055,
-     "partido": "Jagiellonia–Crystal Palace",
-     "hora": "2026-12-10T18:45",
-     "liga": "Europa League",
-     "logo_l": "https://media.api-sports.io/football/teams/336.png",
-     "logo_v": "https://media.api-sports.io/football/teams/52.png"
-    },
-    {
      "sel": "1636216|Total - Home|Over 0.5",
      "texto": "Ararat-Armenia marca",
      "cuota": 1.44,
@@ -3155,6 +3144,21 @@
      "liga": "Europa League",
      "logo_l": "https://media.api-sports.io/football/teams/563.png",
      "logo_v": "https://media.api-sports.io/football/teams/496.png"
+    },
+    {
+     "sel": "1636271|Player Fouls Committed|Chris Richards - 1",
+     "texto": "Chris Richards: comete 1+ falta",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 0,83 por 90' (1-1-0-1-1-1)",
+     "nota": 0.9460000000000001,
+     "equipo": "Crystal Palace",
+     "lado": "V",
+     "partido": "Jagiellonia–Crystal Palace",
+     "hora": "2026-12-10T18:45",
+     "liga": "Europa League",
+     "logo_l": "https://media.api-sports.io/football/teams/336.png",
+     "logo_v": "https://media.api-sports.io/football/teams/52.png"
     },
     {
      "sel": "1636417|Away Corners Over/Under|Over 2.5",
@@ -3267,8 +3271,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/549.png"
     }
    ],
-   "cuota": 452.94,
-   "prob": 0.064
+   "cuota": 559.7,
+   "prob": 0.063
   },
   {
    "clave": "todo-2026-12-12",
