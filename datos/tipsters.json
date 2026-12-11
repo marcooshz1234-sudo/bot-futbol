@@ -10034,5 +10034,100 @@
    "cuota_bet365": 1.73,
    "prob_cuota": 0.455
   }
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/102193",
+  "dia": "2026-12-11",
+  "hora": "20:45",
+  "local": "Udinese",
+  "visitante": "Frosinone",
+  "texto": "Más de 2.5 goles",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": 1.61,
+  "stake": 3,
+  "argumento": [
+   "Las dos defensas llegan en mala racha: Udinese con cuatro derrotas en cinco y Frosinone sin ganar",
+   "Partido entre equipos de la zona baja que necesitan puntos y tenderán a abrirse",
+   "Con defensas tan frágiles, tres goles es una línea alcanzable"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "PABLO ANALISTA",
+  "fuente": "-1001393609245/17056",
+  "dia": "2026-12-11",
+  "hora": "21:00",
+  "local": "Elche",
+  "visitante": "Sevilla",
+  "texto": "Elche más de 3.5 remates a puerta",
+  "mercado": "Home Shots On Target",
+  "opcion": "Over 3.5",
+  "cuota": 1.61,
+  "stake": 1,
+  "argumento": [
+   "El Elche en casa suele llevar la iniciativa y pisar área",
+   "El Sevilla concede bastantes llegadas fuera de casa",
+   "Cuatro tiros entre palos es una cifra habitual para un local ofensivo"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/48002",
+  "dia": "2026-12-11",
+  "hora": "21:00",
+  "local": "Elche",
+  "visitante": "Sevilla",
+  "texto": "Crear apuesta: más de 1.5 goles + más de 6 córners",
+  "mercado": "Crear apuesta",
+  "opcion": "Over 1.5 goles + Over 6 córners",
+  "cuota": 1.57,
+  "stake": 3,
+  "argumento": [
+   "Dos equipos que buscan portería y suelen generar llegadas por banda",
+   "Dos goles y siete córners son líneas bajas para un partido de LaLiga con ritmo",
+   "Combinar dos líneas conservadoras da una cuota razonable con poco riesgo"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "ENZO TIPSTER🇦🇷",
+  "fuente": "-1002819019921/7219",
+  "dia": "2026-12-11",
+  "hora": "20:30",
+  "local": "Hamburger SV",
+  "visitante": "Schalke 04",
+  "texto": "Hamburgo gana o empata",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.402,
+  "stake": 1,
+  "combinada": "enzo-7219",
+  "argumento": [
+   "El Hamburgo se hace fuerte en su estadio",
+   "Cubrir el empate da margen en un derbi del norte igualado"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "ENZO TIPSTER🇦🇷",
+  "fuente": "-1002819019921/7219",
+  "dia": "2026-12-11",
+  "hora": "20:30",
+  "local": "Almeria",
+  "visitante": "Albacete",
+  "texto": "Almería gana o empata",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.248,
+  "stake": 1,
+  "combinada": "enzo-7219",
+  "argumento": [
+   "El Almería es de los locales más sólidos de Segunda",
+   "El Albacete puntúa poco a domicilio"
+  ],
+  "argumento_propio": true
  }
 ]
