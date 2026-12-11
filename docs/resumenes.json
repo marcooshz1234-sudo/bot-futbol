@@ -5273,14 +5273,14 @@
   },
   "2026-12-11": {
     "dia": "2026-12-11",
-    "total": 9,
+    "total": 11,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 9,
+      "pendiente": 11,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 9
+      "sin_resolver": 11
     },
     "combis": [
       {
@@ -5336,13 +5336,25 @@
         "titulo": "🎰 LA DE x76,71 🎰",
         "estado": "pendiente",
         "cuota": 76.71
+      },
+      {
+        "id": "2026-12-11-pick-seguro",
+        "titulo": "Auxerre marca",
+        "estado": "pendiente",
+        "cuota": 1.4
+      },
+      {
+        "id": "2026-12-11-loca-th-1030-x50",
+        "titulo": "🎰 COMBI x55,69 🎰",
+        "estado": "pendiente",
+        "cuota": 55.69
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 24
+      "total": 25
     },
-    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 107 🤑 · pendiente\n⏳ 💰🚀 COMBI x55,24 💰🚀 · 55,24 · pendiente\n⏳ 🎰 COMBI x749 🎰 · pendiente\n⏳ 💰🚀 LA DE x34,45 💰🚀 · 34,45 · pendiente\n⏳ 🧨 COMBI x557 🧨 · pendiente\n⏳ 🤑💸 COMBI POR 84,94 🤑💸 · 84,94 · pendiente\n⏳ 🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n⏳ 🤑 LA CENTENARIA x102 🤑 · pendiente\n⏳ 🎰 LA DE x76,71 🎰 · 76,71 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 9 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 107 🤑 · pendiente\n⏳ 💰🚀 COMBI x55,24 💰🚀 · 55,24 · pendiente\n⏳ 🎰 COMBI x749 🎰 · pendiente\n⏳ 💰🚀 LA DE x34,45 💰🚀 · 34,45 · pendiente\n⏳ 🧨 COMBI x557 🧨 · pendiente\n⏳ 🤑💸 COMBI POR 84,94 🤑💸 · 84,94 · pendiente\n⏳ 🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n⏳ 🤑 LA CENTENARIA x102 🤑 · pendiente\n⏳ 🎰 LA DE x76,71 🎰 · 76,71 · pendiente\n⏳ Auxerre marca · 1,40 · pendiente\n⏳ 🎰 COMBI x55,69 🎰 · 55,69 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 11 sin resolver"
   }
 }
