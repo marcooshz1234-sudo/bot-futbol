@@ -5273,14 +5273,14 @@
   },
   "2026-12-11": {
     "dia": "2026-12-11",
-    "total": 15,
+    "total": 16,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 15,
+      "pendiente": 16,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 15
+      "sin_resolver": 16
     },
     "combis": [
       {
@@ -5372,6 +5372,12 @@
         "titulo": "💶 RETO: DE 1€ A 531€ 💶",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-11-escalera",
+        "titulo": "🪜 Reto escalera · Día 1/7",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
@@ -5379,6 +5385,6 @@
       "rojo": 0,
       "total": 27
     },
-    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 107 🤑 · pendiente\n⏳ 💰🚀 COMBI x55,24 💰🚀 · 55,24 · pendiente\n⏳ 🎰 COMBI x749 🎰 · pendiente\n⏳ 💰🚀 LA DE x34,45 💰🚀 · 34,45 · pendiente\n⏳ 🧨 COMBI x557 🧨 · pendiente\n⏳ 🤑💸 COMBI POR 84,94 🤑💸 · 84,94 · pendiente\n⏳ 🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n⏳ 🤑 LA CENTENARIA x102 🤑 · pendiente\n⏳ 🎰 LA DE x76,71 🎰 · 76,71 · pendiente\n⏳ Auxerre marca · 1,40 · pendiente\n⏳ 🎰 COMBI x55,69 🎰 · 55,69 · pendiente\n⏳ 🧨 COMBI x241 🧨 · pendiente\n⏳ 💶 RETO: DE 1€ A 627€ 💶 · pendiente\n⏳ 🧨 LA LOCURA DE x409 🧨 · pendiente\n⏳ 💶 RETO: DE 1€ A 531€ 💶 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 15 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 107 🤑 · pendiente\n⏳ 💰🚀 COMBI x55,24 💰🚀 · 55,24 · pendiente\n⏳ 🎰 COMBI x749 🎰 · pendiente\n⏳ 💰🚀 LA DE x34,45 💰🚀 · 34,45 · pendiente\n⏳ 🧨 COMBI x557 🧨 · pendiente\n⏳ 🤑💸 COMBI POR 84,94 🤑💸 · 84,94 · pendiente\n⏳ 🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n⏳ 🤑 LA CENTENARIA x102 🤑 · pendiente\n⏳ 🎰 LA DE x76,71 🎰 · 76,71 · pendiente\n⏳ Auxerre marca · 1,40 · pendiente\n⏳ 🎰 COMBI x55,69 🎰 · 55,69 · pendiente\n⏳ 🧨 COMBI x241 🧨 · pendiente\n⏳ 💶 RETO: DE 1€ A 627€ 💶 · pendiente\n⏳ 🧨 LA LOCURA DE x409 🧨 · pendiente\n⏳ 💶 RETO: DE 1€ A 531€ 💶 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 16 sin resolver"
   }
 }
