@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-11",
- "generado": "2026-12-11T21:29+01:00",
+ "generado": "2026-12-11T22:01+01:00",
  "rango": [
   "2026-12-11",
   "2026-12-14"
@@ -3002,6 +3002,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/517.png"
     },
     {
+     "sel": "1575254|Away Player Shots|Brajan Gruda - 2",
+     "texto": "Brajan Gruda: 2+ remates",
+     "cuota": 1.62,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 2,80 por 90' (3-2-2-4-2-2)",
+     "nota": 1.0688,
+     "equipo": "RB Leipzig",
+     "lado": "V",
+     "partido": "1. FC Köln–RB Leipzig",
+     "hora": "2026-12-12T15:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/192.png",
+     "logo_v": "https://media.api-sports.io/football/teams/173.png"
+    },
+    {
      "sel": "1575250|Away Corners Over/Under|Over 2.5",
      "texto": "FC Augsburg: más de 2,5 córners",
      "cuota": 1.62,
@@ -3028,12 +3043,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/1660.png"
     },
     {
-     "sel": "1557511|Away Player Shots|Mikkel Damsgaard - 1",
-     "texto": "Mikkel Damsgaard: 1+ remate",
-     "cuota": 1.4,
+     "sel": "1557511|Player Fouls Committed|Vitaly Janelt - 1",
+     "texto": "Vitaly Janelt: comete 1+ falta",
+     "cuota": 1.5,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,45 por 90' (2-0-1-2-1-2)",
-     "nota": 0.84,
+     "dato": "cumple 5/6 siendo titular · 1,33 por 90' (1-3-1-0-2-1)",
+     "nota": 0.9000000000000001,
      "equipo": "Brentford",
      "lado": "V",
      "partido": "Fulham–Brentford",
@@ -3054,19 +3069,6 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/533.png",
      "logo_v": "https://media.api-sports.io/football/teams/728.png"
-    },
-    {
-     "sel": "1550233|Home Corners Over/Under|Over 4.5",
-     "texto": "Lecce: más de 4,5 córners",
-     "cuota": 1.67,
-     "p": 0.787,
-     "dato": "Lecce saca 6,2 córners y el rival concede 7,0",
-     "nota": 0.9106888767618428,
-     "partido": "Lecce–Sassuolo",
-     "hora": "2026-12-12T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/867.png",
-     "logo_v": "https://media.api-sports.io/football/teams/488.png"
     },
     {
      "sel": "1557515|Player Fouls Committed|Marc Guehi - 1",
@@ -3140,12 +3142,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/110.png"
     },
     {
-     "sel": "1552851|Both Teams Score|Yes",
-     "texto": "Ambos marcan",
-     "cuota": 1.53,
-     "p": 0.736,
-     "dato": "marcan los dos en el 86% y el 78% de sus partidos",
-     "nota": 0.7936570851433492,
+     "sel": "1552851|Double Chance|Home/Draw",
+     "texto": "Nice o empate",
+     "cuota": 1.4,
+     "p": 0.724,
+     "dato": "Nice: VDVVV en sus últimos 5",
+     "nota": 0.7115161194968871,
      "partido": "Nice–Lens",
      "hora": "2026-12-12T20:45",
      "liga": "Ligue 1",
@@ -3166,8 +3168,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/1298.png"
     }
    ],
-   "cuota": 299.41,
-   "prob": 0.034
+   "cuota": 284.75,
+   "prob": 0.038
   },
   {
    "clave": "todo-2026-12-13",
