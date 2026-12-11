@@ -25764,9 +25764,54 @@
     "motivo": "Inactive"
    }
   ],
-  "1565328": []
+  "1565328": [],
+  "1570065": [],
+  "1570488": [
+   {
+    "equipo": 539,
+    "jugador": "O. Rey",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 539,
+    "jugador": "M. Sanchez",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 539,
+    "jugador": "J. Toljan",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 542,
+    "jugador": "L. Boye",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 542,
+    "jugador": "F. Garces",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 542,
+    "jugador": "H. Novoa",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 542,
+    "jugador": "M. Rodriguez",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   }
+  ]
  },
- "ultima": "2026-12-11T07:34:42.147988+01:00",
+ "ultima": "2026-12-11T08:05:46.750747+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
