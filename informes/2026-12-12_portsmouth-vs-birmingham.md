@@ -1,10 +1,10 @@
 # Portsmouth – Birmingham
 **Championship** · Regular Season - 21 · 12/12/2026 16:00 (hora España) · Fratton Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 22:03_
+_Actualizadas: 11/12 04:51_
 
 - **1X2:** 1 **2.90**  ·  X **3.25**  ·  2 **2.40**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.33**  ·  X2 **1.40**

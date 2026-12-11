@@ -1,10 +1,47 @@
 # Cittadella – Alcione
 **Serie C** · Girone A - 18 · 13/12/2026 14:30 (hora España) · Stadio Pier Cesare Tombolato
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 11/12 04:52_
+
+- **1X2:** 1 **1.53**  ·  X **3.70**  ·  2 **5.25**
+- **Doble oportunidad:** 1X **1.11**  ·  12 **1.22**  ·  X2 **2.25**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.91**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **9.00**
+    - 1,5: más **1.22** · menos **4.00**
+    - 2,5: más **1.75** · menos **2.05**
+    - 3,5: más **2.75** · menos **1.40**
+    - 4,5: más **5.00** · menos **1.14**
+    - 5,5: más **8.50** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.11**
+- **Goles del local:**
+    - 0,5: más **1.12** · menos **5.50**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **6.00** · menos **1.11**
+- **Goles del visitante:**
+    - 0,5: más **1.57** · menos **2.25**
+    - 1,5: más **3.75** · menos **1.25**
+    - 2,5: más **8.50** · menos **1.05**
+- **1X2 descanso:** 1 **2.05**  ·  X **2.30**  ·  2 **5.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
+- **To Win Either Half:** 1 **1.33**  ·  2 **2.75**
+- **To Score In Both Halves By Teams:** 1 **2.50**  ·  2 **6.50**
+- **Win Both Halves:** 1 **4.00**  ·  2 **21.00**
+- **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **5.00**  ·  Away/Yes **10.00**  ·  Home/No **2.62**  ·  Draw/No **12.00**  ·  Away/No **10.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.60**
 
 ## Estadísticas de equipo
 | | Cittadella (total) | Cittadella en casa | Alcione (total) | Alcione fuera |

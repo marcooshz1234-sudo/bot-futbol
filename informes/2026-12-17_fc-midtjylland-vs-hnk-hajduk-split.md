@@ -1,7 +1,7 @@
 # FC Midtjylland – HNK Hajduk Split
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · MCH Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,52 +9,52 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | FC Midtjylland (total) | FC Midtjylland en casa | HNK Hajduk Split (total) | HNK Hajduk Split fuera |
 |---|---|---|---|---|
-| Partidos analizados | 11 | 5 | 12 | 6 |
-| Forma (últimos 5) | VVDDE | DDVVD | DDVVV | DVVVD |
-| Balance | 6V 1E 4D | 2V 0E 3D | 7V 1E 4D | 3V 0E 3D |
-| Goles a favor / partido | 1,73 | 1,20 | 1,83 | 1,67 |
-| Goles en contra / partido | 1,27 | 2,20 | 1,17 | 1,50 |
-| Goles a favor 1ª parte | 0,73 | 0,60 | 0,67 | 0,83 |
-| Goles a favor 2ª parte | 1,00 | 0,60 | 1,17 | 0,83 |
-| Goles en contra 1ª parte | 0,45 | 0,40 | 0,33 | 0,33 |
-| Goles en contra 2ª parte | 0,82 | 1,80 | 0,83 | 1,17 |
-| Más de 1,5 goles | 82% | 80% | 83% | 67% |
-| Más de 2,5 goles | 36% | 40% | 50% | 50% |
-| Más de 3,5 goles | 36% | 40% | 33% | 33% |
-| Ambos marcan | 36% | 40% | 42% | 50% |
-| Portería a cero | 36% | 20% | 33% | 17% |
-| Se queda sin marcar | 27% | 40% | 25% | 33% |
-| xG a favor | 2,10 | 2,29 | 1,49 | 1,34 |
-| xG en contra | 1,43 | 2,71 | 1,09 | 0,76 |
-| Tiros / partido | 15,0 | 15,5 | 11,5 | 12,7 |
-| Tiros a puerta / partido | 6,8 | 6,2 | 4,4 | 4,2 |
-| Tiros recibidos | 12,1 | 15,5 | 12,0 | 12,3 |
-| Tiros a puerta recibidos | 4,2 | 5,8 | 3,4 | 3,5 |
-| Posesión media % | 52 | 48 | 52 | 49 |
-| Córners a favor | 4,7 | 3,6 | 4,3 | 3,3 |
+| Partidos analizados | 11 | 5 | 13 | 6 |
+| Forma (últimos 5) | VVDDE | DDVVD | DDDVV | DVVVD |
+| Balance | 6V 1E 4D | 2V 0E 3D | 7V 1E 5D | 3V 0E 3D |
+| Goles a favor / partido | 1,73 | 1,20 | 1,69 | 1,67 |
+| Goles en contra / partido | 1,27 | 2,20 | 1,38 | 1,50 |
+| Goles a favor 1ª parte | 0,73 | 0,60 | 0,62 | 0,83 |
+| Goles a favor 2ª parte | 1,00 | 0,60 | 1,08 | 0,83 |
+| Goles en contra 1ª parte | 0,45 | 0,40 | 0,46 | 0,33 |
+| Goles en contra 2ª parte | 0,82 | 1,80 | 0,92 | 1,17 |
+| Más de 1,5 goles | 82% | 80% | 85% | 67% |
+| Más de 2,5 goles | 36% | 40% | 54% | 50% |
+| Más de 3,5 goles | 36% | 40% | 38% | 33% |
+| Ambos marcan | 36% | 40% | 38% | 50% |
+| Portería a cero | 36% | 20% | 31% | 17% |
+| Se queda sin marcar | 27% | 40% | 31% | 33% |
+| xG a favor | 2,10 | 2,29 | 1,23 | 1,34 |
+| xG en contra | 1,43 | 2,71 | 1,22 | 0,76 |
+| Tiros / partido | 15,0 | 15,5 | 10,6 | 12,7 |
+| Tiros a puerta / partido | 6,8 | 6,2 | 4,0 | 4,2 |
+| Tiros recibidos | 12,1 | 15,5 | 11,9 | 12,3 |
+| Tiros a puerta recibidos | 4,2 | 5,8 | 3,7 | 3,5 |
+| Posesión media % | 52 | 48 | 50 | 49 |
+| Córners a favor | 4,7 | 3,6 | 4,1 | 3,3 |
 | Córners en contra | 3,2 | 4,4 | 2,8 | 1,5 |
-| Córners a favor 1ª parte | 2,5 | 1,8 | 1,8 | 1,3 |
+| Córners a favor 1ª parte | 2,5 | 1,8 | 1,7 | 1,3 |
 | Córners a favor 2ª parte | 2,3 | 1,8 | 0,8 | 0,8 |
-| Córners totales del partido | 7,9 | 8,0 | 7,1 | 4,8 |
+| Córners totales del partido | 7,9 | 8,0 | 6,8 | 4,8 |
 | Córners totales 1ª parte | 4,2 | 4,4 | 2,8 | 1,8 |
 | Córners totales 2ª parte | 3,7 | 3,6 | 1,5 | 1,3 |
-| Más de 8,5 córners | 73% | 80% | 42% | 17% |
-| Más de 9,5 córners | 27% | 20% | 25% | 0% |
-| Más de 10,5 córners | 18% | 20% | 25% | 0% |
-| Faltas cometidas | 16,0 | 15,2 | 18,8 | 20,0 |
-| Faltas recibidas | 11,9 | 12,0 | 14,2 | 17,8 |
-| Amarillas propias | 1,9 | 2,4 | 2,2 | 2,2 |
+| Más de 8,5 córners | 73% | 80% | 38% | 17% |
+| Más de 9,5 córners | 27% | 20% | 23% | 0% |
+| Más de 10,5 córners | 18% | 20% | 23% | 0% |
+| Faltas cometidas | 16,0 | 15,2 | 18,0 | 20,0 |
+| Faltas recibidas | 11,9 | 12,0 | 13,7 | 17,8 |
+| Amarillas propias | 1,9 | 2,4 | 2,4 | 2,2 |
 | Amarillas del rival | 1,8 | 2,0 | 1,9 | 2,5 |
-| Rojas / partido | 0,27 | 0,40 | 0,08 | 0,00 |
+| Rojas / partido | 0,27 | 0,40 | 0,15 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles FC Midtjylland | Recibe FC Midtjylland | Tarjetas FC Midtjylland | Goles HNK Hajduk Split | Recibe HNK Hajduk Split | Tarjetas HNK Hajduk Split |
 |---|---|---|---|---|---|---|
-| 1-15' | 0 | 2 | 1 | 2 | 0 | 1 |
+| 1-15' | 0 | 2 | 1 | 2 | 0 | 2 |
 | 16-30' | 6 | 2 | 4 | 3 | 1 | 2 |
-| 31-45' | 2 | 1 | 7 | 3 | 3 | 3 |
+| 31-45' | 2 | 1 | 7 | 3 | 5 | 6 |
 | 46-60' | 5 | 3 | 8 | 6 | 4 | 7 |
-| 61-75' | 0 | 4 | 4 | 5 | 0 | 4 |
+| 61-75' | 0 | 4 | 4 | 5 | 2 | 4 |
 | 76-90' | 6 | 3 | 0 | 3 | 8 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -102,33 +102,33 @@ _Sin precedentes recientes._
 ## Últimos partidos de HNK Hajduk Split
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Conference League | HNK Hajduk Split 0-4 FC Nordsjaelland | casa | 1-3 | 5 (0) - 11 (6) | 4-2 |
 | 2026-11-26 | Conference League | HNK Hajduk Split 0-2 St. Truiden | casa | 6-2 | 9 (4) - 9 (4) | 3-2 |
 | 2026-11-05 | Conference League | Lincoln Red Imps FC 1-0 HNK Hajduk Split | fuera | 8-0 | 15 (1) - 5 (0) | 4-3 |
 | 2026-10-22 | Conference League | FC Thun 0-1 HNK Hajduk Split | fuera | 3-2 | 11 (4) - 12 (4) | 2-2 |
 | 2026-10-15 | Conference League | HNK Hajduk Split 2-1 Ajax | casa | 4-5 | 14 (8) - 12 (4) | 2-1 |
 | 2026-08-27 | Conference League | Raków Częstochowa 2-3 HNK Hajduk Split | fuera | 4-5 | 12 (4) - 20 (5) | 2-2 |
-| 2026-08-20 | Conference League | HNK Hajduk Split 2-2 Raków Częstochowa | casa | 7-5 | – (2) - – (6) | 4-2 |
 
 ## Jugadores de HNK Hajduk Split
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Š. Hrgović | D | 6 | 561 | 0 | 0 | 6 | 1,0 | 1 | 0,2 | 7 | 2 | 0,3 | 0 | 0 |
+| M. Acapandié | D | 6 | 521 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 9 | 4 | 0,7 | 2 | 0 |
 | T. Silić | G | 5 | 480 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,4 | 0 | 0 |
-| Š. Hrgović | D | 5 | 471 | 0 | 0 | 5 | 1,0 | 1 | 0,2 | 7 | 2 | 0,4 | 0 | 0 |
-| M. Acapandié | D | 5 | 431 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 8 | 3 | 0,6 | 2 | 0 |
-| A. Sanyang | M | 5 | 407 | 1 | 0 | 3 | 0,6 | 2 | 0,4 | 7 | 13 | 2,6 | 1 | 0 |
-| D. Marešić | D | 5 | 388 | 0 | 1 | 2 | 0,4 | 1 | 0,2 | 4 | 3 | 0,6 | 2 | 0 |
-| Dali | M | 5 | 371 | 1 | 1 | 7 | 1,4 | 2 | 0,4 | 14 | 6 | 1,2 | 1 | 0 |
-| M. Šotiček | M | 5 | 371 | 1 | 2 | 5 | 1,0 | 2 | 0,4 | 8 | 11 | 2,2 | 1 | 0 |
-| M. Šego | F | 5 | 370 | 1 | 1 | 9 | 1,8 | 5 | 1,0 | 15 | 4 | 0,8 | 1 | 0 |
-| D. Hadžikadunić | D | 4 | 360 | 0 | 0 | 2 | 0,5 | 1 | 0,2 | 1 | 4 | 1,0 | 0 | 0 |
-| Alberto del Moral | M | 5 | 359 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 7 | 1,4 | 2 | 0 |
-| K. Fayad | M | 4 | 354 | 0 | 0 | 5 | 1,2 | 2 | 0,5 | 10 | 12 | 3,0 | 0 | 0 |
-| Ron Raçi | D | 1 | 120 | 1 | 0 | 1 | 1,0 | 1 | 1,0 | 0 | 0 | 0,0 | 0 | 0 |
+| D. Marešić | D | 6 | 478 | 0 | 1 | 2 | 0,3 | 1 | 0,2 | 5 | 3 | 0,5 | 3 | 0 |
+| A. Sanyang | M | 6 | 476 | 1 | 0 | 4 | 0,7 | 2 | 0,3 | 9 | 14 | 2,3 | 1 | 0 |
+| Alberto del Moral | M | 6 | 449 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 9 | 1,5 | 2 | 0 |
+| M. Šego | F | 6 | 439 | 1 | 1 | 9 | 1,5 | 5 | 0,8 | 15 | 4 | 0,7 | 2 | 0 |
+| K. Fayad | M | 5 | 429 | 0 | 0 | 5 | 1,0 | 2 | 0,4 | 11 | 13 | 2,6 | 0 | 0 |
+| Dali | M | 6 | 416 | 1 | 1 | 8 | 1,3 | 2 | 0,3 | 16 | 6 | 1,0 | 1 | 0 |
+| M. Šotiček | M | 6 | 416 | 1 | 2 | 5 | 0,8 | 2 | 0,3 | 10 | 12 | 2,0 | 1 | 0 |
+| D. Hadžikadunić | D | 5 | 405 | 0 | 0 | 2 | 0,4 | 1 | 0,2 | 3 | 4 | 0,8 | 0 | 1 |
+| R. Raci | D | 2 | 165 | 1 | 0 | 1 | 0,5 | 1 | 0,5 | 0 | 1 | 0,5 | 0 | 0 |
 | Niko Sigur | M | 1 | 120 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 1,0 | 1 | 0 |
 | Rokas Pukštas | M | 1 | 120 | 1 | 0 | 2 | 2,0 | 1 | 1,0 | 3 | 3 | 3,0 | 0 | 0 |
+| A. Guram | M | 4 | 114 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,2 | 1 | 0 |
 | Alec Van Hoorenbeeck | D | 4 | 103 | 0 | 0 | 2 | 0,5 | 0 | 0,0 | 1 | 1 | 0,2 | 0 | 0 |
-| L. Dendoncker | M | 3 | 78 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 0 | 0 |
-| Carlos Martín | F | 4 | 78 | 0 | 0 | 3 | 0,8 | 1 | 0,2 | 2 | 0 | 0,0 | 0 | 0 |
-| Dario Melnjak | D | 3 | 77 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,3 | 0 | 0 |
-| A. Sutalo | M | 4 | 75 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 2 | 0 | 0,0 | 1 | 0 |
-| A. Guram | M | 3 | 69 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 1 | 0 |
+| Carlos Martín | F | 5 | 99 | 0 | 0 | 4 | 0,8 | 1 | 0,2 | 3 | 0 | 0,0 | 0 | 0 |
+| D. Melnjak | D | 4 | 98 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,5 | 0 | 0 |
+| L. Dendoncker | M | 4 | 93 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 0 | 0 |
+| D. Stipica | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |

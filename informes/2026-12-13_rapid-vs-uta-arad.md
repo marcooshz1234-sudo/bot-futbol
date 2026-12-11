@@ -1,10 +1,10 @@
 # Rapid – Uta Arad
 **Liga I** · Regular Season - 19 · 13/12/2026 19:30 (hora España) · Superbet Arena - Giulesti
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 22:04_
+_Actualizadas: 11/12 04:52_
 
 - **1X2:** 1 **1.70**  ·  X **3.60**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.28**  ·  X2 **2.10**

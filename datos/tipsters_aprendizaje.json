@@ -56,12 +56,12 @@
   },
   "TipsAnalistas": {
    "n": 21,
-   "verdes": 12,
+   "verdes": 13,
    "rojos": 6,
    "nulos": 0,
-   "unidades": 1.08,
-   "resueltos_con_cuota": 13,
-   "prob_cuota": 7.493
+   "unidades": 1.93,
+   "resueltos_con_cuota": 14,
+   "prob_cuota": 8.034
   },
   "Lafiebredelpick": {
    "n": 20,
@@ -99,12 +99,12 @@
   },
   "STAKE REAL | JB APUESTAS": {
    "n": 12,
-   "verdes": 4,
+   "verdes": 5,
    "rojos": 0,
    "nulos": 0,
-   "unidades": 3.38,
-   "resueltos_con_cuota": 4,
-   "prob_cuota": 2.178
+   "unidades": 4.21,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 2.724
   },
   "CRIMINALPICKS🕵🏻‍♂️": {
    "n": 12,
@@ -153,12 +153,12 @@
   },
   "PABLO ANALISTA": {
    "n": 7,
-   "verdes": 3,
+   "verdes": 4,
    "rojos": 1,
    "nulos": 0,
-   "unidades": 0.4,
-   "resueltos_con_cuota": 4,
-   "prob_cuota": 2.723
+   "unidades": 1.06,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 3.325
   },
   "MAX ANALISTA": {
    "n": 7,
@@ -248,12 +248,12 @@
  "mercado": {
   "Match Winner Home": {
    "n": 58,
-   "verdes": 35,
+   "verdes": 38,
    "rojos": 16,
    "nulos": 0,
-   "unidades": 5.94,
-   "resueltos_con_cuota": 45,
-   "prob_cuota": 27.311
+   "unidades": 8.28,
+   "resueltos_con_cuota": 48,
+   "prob_cuota": 29.0
   },
   "Goals Over/Under Over 2.5": {
    "n": 31,
@@ -1645,12 +1645,12 @@
   },
   "AC Milan": {
    "n": 2,
-   "verdes": 1,
+   "verdes": 2,
    "rojos": 0,
    "nulos": 0,
-   "unidades": 1.0,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.5
+   "unidades": 1.85,
+   "resueltos_con_cuota": 2,
+   "prob_cuota": 1.041
   },
   "Espanyol": {
    "n": 2,
@@ -1672,10 +1672,12 @@
   },
   "Real Sociedad": {
    "n": 2,
-   "verdes": 0,
+   "verdes": 2,
    "rojos": 0,
    "nulos": 0,
-   "unidades": 0.0
+   "unidades": 1.49,
+   "resueltos_con_cuota": 2,
+   "prob_cuota": 1.148
   },
   "Celta Vigo": {
    "n": 1,
@@ -2129,12 +2131,12 @@
  "razon": {
   "sin razón": {
    "n": 226,
-   "verdes": 96,
+   "verdes": 98,
    "rojos": 40,
    "nulos": 0,
-   "unidades": 31.02,
-   "resueltos_con_cuota": 109,
-   "prob_cuota": 63.564
+   "unidades": 32.51,
+   "resueltos_con_cuota": 111,
+   "prob_cuota": 64.712
   },
   "goles": {
    "n": 90,
@@ -2156,21 +2158,21 @@
   },
   "motivación": {
    "n": 34,
-   "verdes": 13,
+   "verdes": 14,
    "rojos": 6,
    "nulos": 0,
-   "unidades": 2.24,
-   "resueltos_con_cuota": 18,
-   "prob_cuota": 11.774
+   "unidades": 3.09,
+   "resueltos_con_cuota": 19,
+   "prob_cuota": 12.315
   },
   "racha": {
    "n": 32,
-   "verdes": 8,
+   "verdes": 9,
    "rojos": 7,
    "nulos": 0,
-   "unidades": -1.06,
-   "resueltos_con_cuota": 13,
-   "prob_cuota": 7.84
+   "unidades": -0.21,
+   "resueltos_con_cuota": 14,
+   "prob_cuota": 8.381
   },
   "bajas": {
    "n": 27,
@@ -2183,12 +2185,12 @@
   },
   "clasificación": {
    "n": 18,
-   "verdes": 6,
+   "verdes": 7,
    "rojos": 7,
    "nulos": 0,
-   "unidades": -3.71,
-   "resueltos_con_cuota": 10,
-   "prob_cuota": 6.591
+   "unidades": -2.86,
+   "resueltos_con_cuota": 11,
+   "prob_cuota": 7.132
   },
   "categoría": {
    "n": 14,
@@ -2203,12 +2205,12 @@
  "cuota": {
   "1,50-1,80": {
    "n": 130,
-   "verdes": 47,
+   "verdes": 48,
    "rojos": 27,
    "nulos": 0,
-   "unidades": 0.9,
-   "resueltos_con_cuota": 74,
-   "prob_cuota": 46.739
+   "unidades": 1.56,
+   "resueltos_con_cuota": 75,
+   "prob_cuota": 47.341
   },
   ">2,20": {
    "n": 85,
@@ -2230,12 +2232,12 @@
   },
   "1,80-2,20": {
    "n": 55,
-   "verdes": 25,
+   "verdes": 27,
    "rojos": 13,
    "nulos": 0,
-   "unidades": 9.64,
-   "resueltos_con_cuota": 38,
-   "prob_cuota": 19.851
+   "unidades": 11.32,
+   "resueltos_con_cuota": 40,
+   "prob_cuota": 20.938
   },
   "?": {
    "n": 39,
@@ -2320,12 +2322,12 @@
   },
   "UEFA Europa League": {
    "n": 16,
-   "verdes": 5,
+   "verdes": 8,
    "rojos": 3,
    "nulos": 0,
-   "unidades": 1.36,
-   "resueltos_con_cuota": 7,
-   "prob_cuota": 4.24
+   "unidades": 3.7,
+   "resueltos_con_cuota": 10,
+   "prob_cuota": 5.929
   },
   "UEFA Champions League Women": {
    "n": 10,
@@ -2410,12 +2412,12 @@
   },
   "local": {
    "n": 93,
-   "verdes": 55,
+   "verdes": 58,
    "rojos": 27,
    "nulos": 0,
-   "unidades": 15.79,
-   "resueltos_con_cuota": 69,
-   "prob_cuota": 42.502
+   "unidades": 18.13,
+   "resueltos_con_cuota": 72,
+   "prob_cuota": 44.191
   },
   "visitante": {
    "n": 57,
@@ -2430,12 +2432,12 @@
  "por_que": {
   "—": {
    "n": 294,
-   "verdes": 88,
+   "verdes": 91,
    "rojos": 53,
    "nulos": 0,
-   "unidades": 18.83,
-   "resueltos_con_cuota": 123,
-   "prob_cuota": 72.452
+   "unidades": 21.17,
+   "resueltos_con_cuota": 126,
+   "prob_cuota": 74.141
   },
   "goles": {
    "n": 43,
@@ -2504,12 +2506,12 @@
  "valor_pinnacle": {
   "?": {
    "n": 358,
-   "verdes": 126,
+   "verdes": 129,
    "rojos": 61,
    "nulos": 0,
-   "unidades": 21.76,
-   "resueltos_con_cuota": 158,
-   "prob_cuota": 98.325
+   "unidades": 24.1,
+   "resueltos_con_cuota": 161,
+   "prob_cuota": 100.014
   },
   "sin valor": {
    "n": 9,

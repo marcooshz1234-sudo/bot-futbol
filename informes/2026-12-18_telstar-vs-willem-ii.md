@@ -1,7 +1,7 @@
 # Telstar – Willem II
 **Eredivisie** · Regular Season - 17 · 18/12/2026 20:00 (hora España) · BUKO Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
 _Actualizadas: 10/12 22:05_

@@ -1,20 +1,20 @@
 # Cardiff – Southampton
 **Championship** · Regular Season - 21 · 12/12/2026 16:00 (hora España) · Cardiff City Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 22:02_
+_Actualizadas: 11/12 04:51_
 
 - **1X2:** 1 **2.88**  ·  X **3.80**  ·  2 **2.20**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.25**  ·  X2 **1.40**
 - **Ambos marcan:** Sí **1.33**  ·  No **3.25**
 - **Goles más/menos:**
     - 1,5: más **1.11** · menos **6.50**
-    - 2,5: más **1.36** · menos **3.20**
+    - 2,5: más **1.40** · menos **3.00**
     - 3,5: más **1.91** · menos **1.91**
     - 4,5: más **3.20** · menos **1.36**
-    - 5,5: más **5.00** · menos **1.17**
+    - 5,5: más **5.50** · menos **1.14**
     - 6,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.20** · menos **4.33**

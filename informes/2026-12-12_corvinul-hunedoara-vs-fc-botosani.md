@@ -1,10 +1,10 @@
 # Corvinul Hunedoara – FC Botosani
 **Liga I** · Regular Season - 19 · 12/12/2026 16:00 (hora España) · Petre Libardi Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 22:03_
+_Actualizadas: 11/12 04:51_
 
 - **1X2:** 1 **1.67**  ·  X **3.80**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.25**  ·  X2 **2.15**

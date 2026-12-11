@@ -1,7 +1,7 @@
 # Liverpool – Bournemouth
 **Carabao Cup** · Quarter-finals · 15/12/2026 20:45 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
 _Actualizadas: 10/12 15:24_
@@ -54,53 +54,53 @@ _Actualizadas: 10/12 15:24_
 ## Estadísticas de equipo
 | | Liverpool (total) | Liverpool en casa | Bournemouth (total) | Bournemouth fuera |
 |---|---|---|---|---|
-| Partidos analizados | 22 | 12 | 21 | 9 |
-| Forma (últimos 5) | DDVEV | DVVDE | DEVVV | VVVVV |
-| Balance | 12V 5E 5D | 6V 3E 3D | 13V 4E 4D | 6V 1E 2D |
-| Goles a favor / partido | 1,95 | 1,75 | 1,90 | 2,00 |
-| Goles en contra / partido | 1,32 | 1,25 | 0,95 | 1,56 |
-| Goles a favor 1ª parte | 0,86 | 0,83 | 0,95 | 1,00 |
-| Goles a favor 2ª parte | 1,09 | 0,92 | 0,95 | 1,00 |
-| Goles en contra 1ª parte | 0,55 | 0,58 | 0,38 | 0,67 |
-| Goles en contra 2ª parte | 0,77 | 0,67 | 0,57 | 0,89 |
-| Más de 1,5 goles | 86% | 83% | 90% | 100% |
-| Más de 2,5 goles | 68% | 67% | 67% | 100% |
-| Más de 3,5 goles | 36% | 33% | 24% | 33% |
-| Ambos marcan | 59% | 58% | 48% | 89% |
-| Portería a cero | 27% | 25% | 43% | 11% |
+| Partidos analizados | 22 | 12 | 22 | 9 |
+| Forma (últimos 5) | DDVEV | DVVDE | DDEVV | VVVVV |
+| Balance | 12V 5E 5D | 6V 3E 3D | 13V 4E 5D | 6V 1E 2D |
+| Goles a favor / partido | 1,95 | 1,75 | 1,91 | 2,00 |
+| Goles en contra / partido | 1,32 | 1,25 | 1,05 | 1,56 |
+| Goles a favor 1ª parte | 0,86 | 0,83 | 1,00 | 1,00 |
+| Goles a favor 2ª parte | 1,09 | 0,92 | 0,91 | 1,00 |
+| Goles en contra 1ª parte | 0,55 | 0,58 | 0,41 | 0,67 |
+| Goles en contra 2ª parte | 0,77 | 0,67 | 0,64 | 0,89 |
+| Más de 1,5 goles | 86% | 83% | 91% | 100% |
+| Más de 2,5 goles | 68% | 67% | 68% | 100% |
+| Más de 3,5 goles | 36% | 33% | 27% | 33% |
+| Ambos marcan | 59% | 58% | 50% | 89% |
+| Portería a cero | 27% | 25% | 41% | 11% |
 | Se queda sin marcar | 18% | 25% | 14% | 0% |
-| xG a favor | 1,94 | 1,97 | 1,98 | 1,56 |
-| xG en contra | 1,39 | 1,27 | 1,23 | 1,51 |
-| Tiros / partido | 17,5 | 17,0 | 16,6 | 12,0 |
+| xG a favor | 1,94 | 1,97 | 1,99 | 1,56 |
+| xG en contra | 1,39 | 1,27 | 1,26 | 1,51 |
+| Tiros / partido | 17,5 | 17,0 | 16,7 | 12,0 |
 | Tiros a puerta / partido | 5,3 | 5,2 | 5,8 | 5,0 |
-| Tiros recibidos | 13,5 | 12,4 | 10,8 | 12,7 |
+| Tiros recibidos | 13,5 | 12,4 | 10,7 | 12,7 |
 | Tiros a puerta recibidos | 4,1 | 3,5 | 3,1 | 4,1 |
-| Posesión media % | 55 | 54 | 51 | 44 |
-| Córners a favor | 6,8 | 6,9 | 5,6 | 4,9 |
-| Córners en contra | 4,5 | 4,7 | 3,9 | 4,7 |
+| Posesión media % | 55 | 54 | 52 | 44 |
+| Córners a favor | 6,8 | 6,9 | 5,8 | 4,9 |
+| Córners en contra | 4,5 | 4,7 | 3,8 | 4,7 |
 | Córners a favor 1ª parte | 3,7 | 3,7 | 2,8 | 2,8 |
-| Córners a favor 2ª parte | 3,1 | 3,2 | 2,8 | 2,1 |
-| Córners totales del partido | 11,3 | 11,6 | 9,5 | 9,6 |
+| Córners a favor 2ª parte | 3,1 | 3,2 | 3,0 | 2,1 |
+| Córners totales del partido | 11,3 | 11,6 | 9,6 | 9,6 |
 | Córners totales 1ª parte | 5,9 | 5,4 | 4,1 | 4,1 |
-| Córners totales 2ª parte | 5,4 | 6,2 | 5,3 | 5,4 |
-| Más de 8,5 córners | 77% | 83% | 57% | 67% |
-| Más de 9,5 córners | 73% | 75% | 48% | 44% |
-| Más de 10,5 córners | 68% | 75% | 29% | 44% |
-| Faltas cometidas | 12,9 | 13,4 | 13,2 | 14,3 |
-| Faltas recibidas | 10,0 | 9,6 | 12,9 | 12,3 |
-| Amarillas propias | 2,0 | 1,9 | 2,4 | 2,6 |
+| Córners totales 2ª parte | 5,4 | 6,2 | 5,5 | 5,4 |
+| Más de 8,5 córners | 77% | 83% | 59% | 67% |
+| Más de 9,5 córners | 73% | 75% | 50% | 44% |
+| Más de 10,5 córners | 68% | 75% | 32% | 44% |
+| Faltas cometidas | 12,9 | 13,4 | 13,4 | 14,3 |
+| Faltas recibidas | 10,0 | 9,6 | 13,0 | 12,3 |
+| Amarillas propias | 2,0 | 1,9 | 2,3 | 2,6 |
 | Amarillas del rival | 2,0 | 1,9 | 2,3 | 2,2 |
-| Rojas / partido | 0,09 | 0,08 | 0,10 | 0,22 |
+| Rojas / partido | 0,09 | 0,08 | 0,09 | 0,22 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Liverpool | Recibe Liverpool | Tarjetas Liverpool | Goles Bournemouth | Recibe Bournemouth | Tarjetas Bournemouth |
 |---|---|---|---|---|---|---|
-| 1-15' | 7 | 2 | 4 | 7 | 2 | 2 |
-| 16-30' | 6 | 7 | 7 | 4 | 3 | 11 |
-| 31-45' | 7 | 3 | 5 | 9 | 3 | 11 |
-| 46-60' | 8 | 1 | 12 | 7 | 4 | 6 |
-| 61-75' | 8 | 7 | 8 | 4 | 4 | 10 |
-| 76-90' | 8 | 9 | 12 | 9 | 4 | 14 |
+| 1-15' | 7 | 2 | 4 | 8 | 2 | 2 |
+| 16-30' | 6 | 7 | 7 | 4 | 4 | 11 |
+| 31-45' | 7 | 3 | 5 | 10 | 3 | 11 |
+| 46-60' | 8 | 1 | 12 | 7 | 5 | 6 |
+| 61-75' | 8 | 7 | 8 | 4 | 5 | 10 |
+| 76-90' | 8 | 9 | 12 | 9 | 4 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -152,33 +152,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Bournemouth
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Europa League | Bournemouth 2-3 Plzen | casa | 10-2 | 20 (6) - 9 (4) | 1-2 |
 | 2026-12-05 | Premier League | Bournemouth 0-2 Hull City | casa | 13-2 | 24 (8) - 6 (4) | 1-2 |
 | 2026-12-02 | Premier League | Bournemouth 0-0 Brighton | casa | 1-7 | 13 (4) - 15 (3) | 1-2 |
 | 2026-11-29 | Premier League | Fulham 1-2 Bournemouth | fuera | 2-3 | 11 (6) - 8 (3) | 3-2 |
 | 2026-11-26 | Europa League | Celta Vigo 1-2 Bournemouth | fuera | 5-6 | 10 (6) - 20 (5) | 2-3 |
 | 2026-11-21 | Premier League | Bournemouth 2-0 Nottingham Forest | casa | 6-4 | 19 (7) - 18 (1) | 1-3 |
-| 2026-11-08 | Premier League | Ipswich 1-2 Bournemouth | fuera | 7-2 | 15 (4) - 10 (2) | 3-2 |
 
 ## Jugadores de Bournemouth
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| António Silva | D | 20 | 1792 | 0 | 0 | 14 | 0,7 | 4 | 0,2 | 19 | 7 | 0,3 | 5 | 0 |
-| J. Hill | D | 20 | 1738 | 0 | 1 | 17 | 0,8 | 4 | 0,2 | 18 | 15 | 0,8 | 1 | 0 |
-| A. Truffert | D | 18 | 1486 | 0 | 2 | 10 | 0,6 | 2 | 0,1 | 29 | 10 | 0,6 | 5 | 0 |
+| António Silva | D | 21 | 1882 | 0 | 0 | 15 | 0,7 | 4 | 0,2 | 20 | 7 | 0,3 | 5 | 0 |
+| J. Hill | D | 21 | 1765 | 0 | 1 | 20 | 1,0 | 4 | 0,2 | 19 | 15 | 0,7 | 1 | 0 |
+| A. Truffert | D | 19 | 1531 | 0 | 2 | 12 | 0,6 | 3 | 0,2 | 30 | 11 | 0,6 | 5 | 0 |
 | M. Tavernier | M | 21 | 1460 | 7 | 2 | 37 | 1,8 | 20 | 1,0 | 12 | 19 | 0,9 | 4 | 0 |
 | Đ. Petrović | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Evanilson | F | 18 | 1423 | 8 | 6 | 41 | 2,3 | 17 | 0,9 | 23 | 35 | 1,9 | 2 | 0 |
+| Evanilson | F | 19 | 1439 | 8 | 6 | 41 | 2,2 | 17 | 0,9 | 24 | 36 | 1,9 | 2 | 0 |
 | Rayan | M | 21 | 1404 | 6 | 0 | 47 | 2,2 | 20 | 1,0 | 14 | 17 | 0,8 | 0 | 0 |
+| A. Smith | D | 18 | 1391 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 20 | 23 | 1,3 | 4 | 0 |
 | T. Adams | M | 20 | 1353 | 1 | 1 | 5 | 0,2 | 2 | 0,1 | 23 | 12 | 0,6 | 5 | 0 |
-| A. Smith | D | 17 | 1346 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 18 | 22 | 1,3 | 4 | 0 |
-| J. Kluivert | M | 17 | 1037 | 5 | 2 | 34 | 2,0 | 15 | 0,9 | 31 | 15 | 0,9 | 3 | 1 |
-| R. Christie | M | 20 | 1005 | 3 | 1 | 25 | 1,2 | 6 | 0,3 | 14 | 19 | 0,9 | 4 | 0 |
-| L. Cook | M | 18 | 907 | 1 | 1 | 8 | 0,4 | 1 | 0,1 | 13 | 2 | 0,1 | 3 | 0 |
-| A. Scott | M | 11 | 783 | 1 | 2 | 11 | 1,0 | 3 | 0,3 | 12 | 38 | 3,5 | 4 | 0 |
-| Á. Rodríguez | F | 15 | 545 | 3 | 0 | 22 | 1,5 | 8 | 0,5 | 11 | 7 | 0,5 | 1 | 0 |
+| R. Christie | M | 21 | 1095 | 3 | 1 | 25 | 1,2 | 6 | 0,3 | 17 | 22 | 1,0 | 4 | 0 |
+| J. Kluivert | F | 18 | 1064 | 5 | 2 | 35 | 1,9 | 16 | 0,9 | 31 | 15 | 0,8 | 3 | 1 |
+| L. Cook | M | 19 | 981 | 1 | 1 | 8 | 0,4 | 1 | 0,1 | 15 | 4 | 0,2 | 3 | 0 |
+| A. Scott | M | 12 | 799 | 1 | 2 | 11 | 0,9 | 3 | 0,2 | 13 | 38 | 3,2 | 4 | 0 |
+| Á. Rodríguez | F | 16 | 619 | 3 | 0 | 24 | 1,5 | 9 | 0,6 | 11 | 8 | 0,5 | 1 | 0 |
+| M. Di Gregorio | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | B. Diakité | D | 13 | 533 | 0 | 1 | 4 | 0,3 | 2 | 0,2 | 9 | 1 | 0,1 | 3 | 1 |
+| J. Soler | D | 7 | 500 | 0 | 1 | 3 | 0,4 | 0 | 0,0 | 5 | 10 | 1,4 | 1 | 0 |
 | B. Doak | F | 15 | 498 | 0 | 2 | 14 | 0,9 | 3 | 0,2 | 8 | 8 | 0,5 | 1 | 0 |
-| M. Di Gregorio | G | 5 | 450 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| J. Soler | D | 6 | 410 | 0 | 1 | 3 | 0,5 | 0 | 0,0 | 5 | 8 | 1,3 | 1 | 0 |
-| D. Brooks | M | 13 | 402 | 0 | 1 | 6 | 0,5 | 3 | 0,2 | 5 | 9 | 0,7 | 1 | 0 |
-| A. Adli | F | 11 | 295 | 3 | 1 | 12 | 1,1 | 5 | 0,5 | 6 | 8 | 0,7 | 1 | 0 |
+| D. Brooks | M | 14 | 492 | 0 | 2 | 8 | 0,6 | 4 | 0,3 | 7 | 10 | 0,7 | 1 | 0 |
+| A. Adli | M | 12 | 385 | 4 | 1 | 16 | 1,3 | 6 | 0,5 | 9 | 9 | 0,8 | 2 | 0 |

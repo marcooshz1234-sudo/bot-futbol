@@ -1,7 +1,7 @@
 # Atalanta – Mjallby AIF
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · New Balance Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,51 +9,51 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Atalanta (total) | Atalanta en casa | Mjallby AIF (total) | Mjallby AIF fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 10 | 10 | 5 |
-| Forma (últimos 5) | VEVVE | EEDEV | DVEVD | DEDDE |
-| Balance | 9V 6E 6D | 4V 4E 2D | 3V 2E 5D | 0V 2E 3D |
-| Goles a favor / partido | 1,86 | 1,90 | 0,90 | 0,20 |
+| Partidos analizados | 21 | 10 | 11 | 5 |
+| Forma (últimos 5) | VEVVE | EEDEV | DDVEV | DEDDE |
+| Balance | 9V 6E 6D | 4V 4E 2D | 3V 2E 6D | 0V 2E 3D |
+| Goles a favor / partido | 1,86 | 1,90 | 0,82 | 0,20 |
 | Goles en contra / partido | 1,62 | 1,70 | 1,00 | 1,40 |
-| Goles a favor 1ª parte | 0,90 | 1,20 | 0,30 | 0,00 |
-| Goles a favor 2ª parte | 0,95 | 0,70 | 0,60 | 0,20 |
-| Goles en contra 1ª parte | 0,67 | 0,70 | 0,10 | 0,20 |
-| Goles en contra 2ª parte | 0,95 | 1,00 | 0,90 | 1,20 |
-| Más de 1,5 goles | 81% | 80% | 70% | 60% |
-| Más de 2,5 goles | 67% | 70% | 30% | 20% |
+| Goles a favor 1ª parte | 0,90 | 1,20 | 0,27 | 0,00 |
+| Goles a favor 2ª parte | 0,95 | 0,70 | 0,55 | 0,20 |
+| Goles en contra 1ª parte | 0,67 | 0,70 | 0,18 | 0,20 |
+| Goles en contra 2ª parte | 0,95 | 1,00 | 0,82 | 1,20 |
+| Más de 1,5 goles | 81% | 80% | 64% | 60% |
+| Más de 2,5 goles | 67% | 70% | 27% | 20% |
 | Más de 3,5 goles | 43% | 40% | 0% | 0% |
-| Ambos marcan | 67% | 70% | 20% | 20% |
-| Portería a cero | 19% | 20% | 40% | 20% |
-| Se queda sin marcar | 19% | 20% | 50% | 80% |
-| xG a favor | 1,96 | 2,23 | 1,67 | 1,77 |
-| xG en contra | 1,77 | 1,64 | 0,95 | 0,96 |
-| Tiros / partido | 14,8 | 16,6 | 13,1 | 15,7 |
-| Tiros a puerta / partido | 5,8 | 6,8 | 4,1 | 4,4 |
-| Tiros recibidos | 16,2 | 13,0 | 10,4 | 12,0 |
-| Tiros a puerta recibidos | 5,4 | 5,1 | 4,1 | 4,6 |
-| Posesión media % | 50 | 55 | 46 | 50 |
-| Córners a favor | 4,7 | 5,5 | 4,2 | 4,8 |
-| Córners en contra | 5,5 | 4,0 | 4,4 | 3,8 |
-| Córners a favor 1ª parte | 2,0 | 2,7 | 1,9 | 1,6 |
-| Córners a favor 2ª parte | 2,7 | 2,8 | 1,7 | 2,4 |
-| Córners totales del partido | 10,1 | 9,5 | 8,6 | 8,6 |
-| Córners totales 1ª parte | 5,0 | 5,0 | 3,4 | 2,8 |
-| Córners totales 2ª parte | 5,1 | 4,5 | 3,1 | 3,2 |
-| Más de 8,5 córners | 67% | 50% | 50% | 40% |
-| Más de 9,5 córners | 57% | 50% | 30% | 20% |
-| Más de 10,5 córners | 48% | 50% | 10% | 20% |
-| Faltas cometidas | 10,3 | 10,4 | 11,1 | 10,2 |
-| Faltas recibidas | 10,6 | 10,6 | 12,0 | 12,8 |
+| Ambos marcan | 67% | 70% | 18% | 20% |
+| Portería a cero | 19% | 20% | 36% | 20% |
+| Se queda sin marcar | 19% | 20% | 55% | 80% |
+| xG a favor | 1,96 | 2,23 | 1,60 | 1,77 |
+| xG en contra | 1,77 | 1,64 | 1,08 | 0,96 |
+| Tiros / partido | 14,8 | 16,6 | 13,6 | 15,7 |
+| Tiros a puerta / partido | 5,8 | 6,8 | 3,9 | 4,4 |
+| Tiros recibidos | 16,2 | 13,0 | 11,0 | 12,0 |
+| Tiros a puerta recibidos | 5,4 | 5,1 | 3,9 | 4,6 |
+| Posesión media % | 50 | 55 | 47 | 50 |
+| Córners a favor | 4,7 | 5,5 | 4,3 | 4,8 |
+| Córners en contra | 5,5 | 4,0 | 4,5 | 3,8 |
+| Córners a favor 1ª parte | 2,0 | 2,7 | 2,1 | 1,6 |
+| Córners a favor 2ª parte | 2,7 | 2,8 | 1,6 | 2,4 |
+| Córners totales del partido | 10,1 | 9,5 | 8,8 | 8,6 |
+| Córners totales 1ª parte | 5,0 | 5,0 | 3,7 | 2,8 |
+| Córners totales 2ª parte | 5,1 | 4,5 | 3,2 | 3,2 |
+| Más de 8,5 córners | 67% | 50% | 55% | 40% |
+| Más de 9,5 córners | 57% | 50% | 36% | 20% |
+| Más de 10,5 córners | 48% | 50% | 18% | 20% |
+| Faltas cometidas | 10,3 | 10,4 | 11,8 | 10,2 |
+| Faltas recibidas | 10,6 | 10,6 | 12,4 | 12,8 |
 | Amarillas propias | 1,3 | 0,9 | 2,0 | 2,6 |
-| Amarillas del rival | 1,7 | 1,3 | 1,8 | 2,6 |
+| Amarillas del rival | 1,7 | 1,3 | 2,1 | 2,6 |
 | Rojas / partido | 0,10 | 0,10 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Atalanta | Recibe Atalanta | Tarjetas Atalanta | Goles Mjallby AIF | Recibe Mjallby AIF | Tarjetas Mjallby AIF |
 |---|---|---|---|---|---|---|
 | 1-15' | 8 | 2 | 2 | 0 | 1 | 0 |
-| 16-30' | 4 | 7 | 2 | 2 | 0 | 3 |
+| 16-30' | 4 | 7 | 2 | 2 | 1 | 4 |
 | 31-45' | 7 | 5 | 4 | 1 | 0 | 7 |
-| 46-60' | 4 | 9 | 4 | 2 | 2 | 5 |
+| 46-60' | 4 | 9 | 4 | 2 | 2 | 6 |
 | 61-75' | 7 | 2 | 6 | 2 | 2 | 3 |
 | 76-90' | 9 | 9 | 12 | 2 | 5 | 3 |
 
@@ -102,33 +102,33 @@ _Sin precedentes recientes._
 ## Últimos partidos de Mjallby AIF
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Conference League | Mjallby AIF 0-1 Pafos | casa | 5-6 | 17 (2) - 15 (2) | 2-5 |
 | 2026-11-26 | Conference League | Kairat Almaty 1-0 Mjallby AIF | fuera | 5-3 | 14 (6) - 16 (6) | 1-2 |
 | 2026-11-05 | Conference League | Mjallby AIF 2-0 Borac Banja Luka | casa | 4-6 | 11 (5) - 15 (4) | 0-2 |
 | 2026-10-22 | Conference League | FC Iberia 1999 1-1 Mjallby AIF | fuera | 7-2 | 18 (3) - 7 (1) | 2-4 |
 | 2026-10-15 | Conference League | Mjallby AIF 2-0 Inter Club d'Escaldes | casa | 6-3 | 13 (7) - 9 (1) | 3-1 |
 | 2026-08-27 | Europa League | Red Bull Salzburg 3-0 Mjallby AIF | fuera | 0-7 | – (2) - – (7) | 3-0 |
-| 2026-08-20 | Europa League | Mjallby AIF 0-1 Red Bull Salzburg | casa | 2-6 | – (1) - – (8) | 1-0 |
 
 ## Jugadores de Mjallby AIF
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| J. Gustavsson | M | 5 | 443 | 0 | 0 | 2 | 0,4 | 2 | 0,4 | 3 | 4 | 0,8 | 1 | 0 |
-| Abdullah Iqbal | D | 5 | 441 | 0 | 1 | 1 | 0,2 | 0 | 0,0 | 4 | 1 | 0,2 | 0 | 0 |
-| V. Gustafson | M | 5 | 408 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 9 | 8 | 1,6 | 3 | 0 |
-| Villiam Granath | D | 5 | 407 | 0 | 0 | 5 | 1,0 | 0 | 0,0 | 6 | 1 | 0,2 | 2 | 0 |
-| A. Norén | D | 4 | 353 | 1 | 0 | 4 | 1,0 | 2 | 0,5 | 2 | 5 | 1,2 | 0 | 0 |
-| A. Lundin | G | 4 | 353 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Jacob Bergström | F | 4 | 353 | 2 | 0 | 6 | 1,5 | 4 | 1,0 | 3 | 3 | 0,8 | 0 | 0 |
-| J. Kjær | F | 4 | 331 | 0 | 0 | 7 | 1,8 | 4 | 1,0 | 4 | 10 | 2,5 | 0 | 0 |
+| J. Gustavsson | M | 6 | 533 | 0 | 0 | 2 | 0,3 | 2 | 0,3 | 4 | 7 | 1,2 | 1 | 0 |
+| Abdullah Iqbal | D | 6 | 531 | 0 | 1 | 1 | 0,2 | 0 | 0,0 | 6 | 1 | 0,2 | 0 | 0 |
+| V. Gustafson | M | 6 | 498 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 9 | 10 | 1,7 | 3 | 0 |
+| Villiam Granath | D | 6 | 497 | 0 | 0 | 7 | 1,2 | 0 | 0,0 | 8 | 2 | 0,3 | 2 | 0 |
+| A. Lundin | G | 5 | 443 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| A. Norén | D | 5 | 443 | 1 | 0 | 5 | 1,0 | 2 | 0,4 | 2 | 7 | 1,4 | 0 | 0 |
+| J. Kjær | F | 5 | 421 | 0 | 0 | 9 | 1,8 | 5 | 1,0 | 6 | 11 | 2,2 | 1 | 0 |
+| J. Bergström | F | 5 | 380 | 2 | 0 | 8 | 1,6 | 4 | 0,8 | 4 | 5 | 1,0 | 0 | 0 |
 | Tony Miettinen | D | 4 | 297 | 0 | 0 | 2 | 0,5 | 0 | 0,0 | 3 | 2 | 0,5 | 0 | 0 |
+| T. Pettersson | D | 4 | 272 | 0 | 0 | 7 | 1,8 | 2 | 0,5 | 3 | 6 | 1,5 | 1 | 0 |
 | Á. Samuelsen | F | 5 | 239 | 0 | 1 | 6 | 1,2 | 3 | 0,6 | 0 | 4 | 0,8 | 0 | 0 |
-| T. Pettersson | D | 3 | 182 | 0 | 0 | 4 | 1,3 | 2 | 0,7 | 1 | 4 | 1,3 | 1 | 0 |
-| M. Agnarsson | D | 3 | 157 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 2 | 0,7 | 0 | 0 |
+| M. Agnarsson | D | 4 | 230 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 3 | 0,8 | 1 | 0 |
+| A. Youssef | F | 3 | 214 | 0 | 0 | 4 | 1,3 | 1 | 0,3 | 3 | 1 | 0,3 | 0 | 0 |
+| M. Enggård | M | 4 | 176 | 1 | 0 | 3 | 0,8 | 2 | 0,5 | 4 | 5 | 1,2 | 1 | 0 |
 | Ian Hoffmann | D | 3 | 148 | 0 | 0 | 1 | 0,3 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| M. Nielsen | D | 3 | 125 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 2 | 0,7 | 0 | 0 |
-| A. Youssef | F | 2 | 124 | 0 | 0 | 4 | 2,0 | 1 | 0,5 | 1 | 0 | 0,0 | 0 | 0 |
+| M. Nielsen | D | 4 | 142 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 3 | 2 | 0,5 | 0 | 0 |
 | R. Leandersson | M | 2 | 121 | 0 | 0 | 1 | 0,5 | 1 | 0,5 | 1 | 3 | 1,5 | 0 | 0 |
 | Olle Lindberg | M | 3 | 115 | 0 | 0 | 1 | 0,3 | 0 | 0,0 | 3 | 1 | 0,3 | 0 | 0 |
-| Mads Enggård | M | 3 | 113 | 1 | 0 | 2 | 0,7 | 2 | 0,7 | 1 | 5 | 1,7 | 1 | 0 |
 | R. Wallinder | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | L. Svanberg | D | 1 | 56 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |

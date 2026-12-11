@@ -17660,7 +17660,7 @@
   "valor_mercado": -0.018,
   "movimiento": -0.065,
   "ventaja": 0.185,
-  "prob_aprendida": 0.505,
+  "prob_aprendida": 0.512,
   "acierto": null
  },
  "1557498|Away Corners Over/Under|Over 2.5": {
@@ -17705,7 +17705,7 @@
   "valor_mercado": -0.017,
   "movimiento": -0.044,
   "ventaja": 0.029,
-  "prob_aprendida": 0.633,
+  "prob_aprendida": 0.638,
   "acierto": null
  },
  "1550224|Shots.1x2|Away": {
@@ -17899,16 +17899,16 @@
   "opcion": "Home",
   "tipo": "resultado",
   "texto": "Blackburn gana alguna de las dos partes",
-  "cuota": 1.62,
+  "cuota": 1.67,
   "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.018,
-  "movimiento": null,
-  "ventaja": 0.133,
-  "prob_aprendida": 0.655,
+  "valor_mercado": 0.012,
+  "movimiento": 0.031,
+  "ventaja": 0.151,
+  "prob_aprendida": 0.657,
   "acierto": null
  },
  "1563331|To Win Either Half|Home": {
@@ -17971,10 +17971,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.043,
+  "valor_mercado": -0.013,
   "movimiento": -0.064,
   "ventaja": 0.145,
-  "prob_aprendida": 0.538,
+  "prob_aprendida": 0.508,
   "acierto": null
  },
  "1575249|Away Corners Over/Under|Over 4.5": {
@@ -18334,7 +18334,8 @@
   "movimiento": null,
   "ventaja": 0.272,
   "prob_aprendida": 0.63,
-  "acierto": null
+  "acierto": false,
+  "marcador": "2-2"
  },
  "1636263|Home Corners Over/Under|Over 2.5": {
   "partido_id": 1636263,
@@ -18401,7 +18402,7 @@
   "valor_mercado": 0.047,
   "movimiento": 0.0,
   "ventaja": 0.188,
-  "prob_aprendida": 0.577,
+  "prob_aprendida": 0.568,
   "acierto": null
  },
  "1575565|Corners Over Under|Over 9.5": {
@@ -18468,7 +18469,8 @@
   "movimiento": null,
   "ventaja": 0.147,
   "prob_aprendida": 0.494,
-  "acierto": null
+  "acierto": false,
+  "marcador": "2-3"
  },
  "1636281|Away Team Total Cards|Over 1.5": {
   "partido_id": 1636281,
@@ -18490,7 +18492,8 @@
   "movimiento": -0.064,
   "ventaja": 0.133,
   "prob_aprendida": 0.481,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-1"
  },
  "1570489|Both Teams Score|Yes": {
   "partido_id": 1570489,
@@ -18524,16 +18527,16 @@
   "opcion": "Over 1.5",
   "tipo": "tarjetas",
   "texto": "Ipswich ve más de 1,5 tarjetas",
-  "cuota": 1.73,
+  "cuota": 1.57,
   "frecuencia": 0.8,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.068,
-  "movimiento": null,
-  "ventaja": 0.222,
-  "prob_aprendida": 0.588,
+  "valor_mercado": -0.031,
+  "movimiento": -0.092,
+  "ventaja": 0.163,
+  "prob_aprendida": 0.631,
   "acierto": null
  },
  "1557514|Away Corners Over/Under|Over 3.5": {
@@ -18578,7 +18581,8 @@
   "movimiento": 0.042,
   "ventaja": 0.2,
   "prob_aprendida": 0.746,
-  "acierto": null
+  "acierto": true,
+  "marcador": "6-1"
  },
  "1636322|Home Team Total Cards|Over 1.5": {
   "partido_id": 1636322,
@@ -18600,7 +18604,8 @@
   "movimiento": 0.068,
   "ventaja": 0.222,
   "prob_aprendida": 0.585,
-  "acierto": null
+  "acierto": true,
+  "marcador": "3-2"
  },
  "1636322|Total - Away|Over 0.5": {
   "partido_id": 1636322,
@@ -18622,7 +18627,8 @@
   "movimiento": 0.078,
   "ventaja": 0.244,
   "prob_aprendida": 0.573,
-  "acierto": null
+  "acierto": true,
+  "marcador": "3-2"
  },
  "1636240|Home Team Total Cards|Over 1.5": {
   "partido_id": 1636240,
@@ -18657,16 +18663,16 @@
   "opcion": "Yes",
   "tipo": "goles",
   "texto": "Ambos marcan en Lusitânia Lourosa–Tondela",
-  "cuota": 1.73,
+  "cuota": 1.8,
   "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.028,
-  "movimiento": null,
-  "ventaja": 0.172,
-  "prob_aprendida": 0.636,
+  "valor_mercado": 0.011,
+  "movimiento": 0.04,
+  "ventaja": 0.194,
+  "prob_aprendida": 0.605,
   "acierto": null
  },
  "1563328|Home Team Total Cards|Over 1.5": {
@@ -18688,7 +18694,7 @@
   "valor_mercado": -0.032,
   "movimiento": null,
   "ventaja": 0.083,
-  "prob_aprendida": 0.637,
+  "prob_aprendida": 0.634,
   "acierto": null
  },
  "1563323|Home Team Total Cards|Over 1.5": {
@@ -18822,7 +18828,7 @@
   "valor_mercado": -0.035,
   "movimiento": -0.046,
   "ventaja": 0.051,
-  "prob_aprendida": 0.674,
+  "prob_aprendida": 0.668,
   "acierto": null
  },
  "1563329|ShotOnTarget 1x2|Away": {
@@ -18933,7 +18939,7 @@
   "valor_mercado": null,
   "movimiento": null,
   "ventaja": 0.069,
-  "prob_aprendida": 0.53,
+  "prob_aprendida": 0.532,
   "acierto": null
  },
  "1563327|Match Winner|Away": {
@@ -18946,16 +18952,82 @@
   "opcion": "Away",
   "tipo": "resultado",
   "texto": "Gana el Norwich",
-  "cuota": 2.05,
+  "cuota": 2.0,
   "frecuencia": 0.6,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.015,
-  "movimiento": 0.079,
-  "ventaja": 0.112,
-  "prob_aprendida": 0.506,
+  "valor_mercado": -0.01,
+  "movimiento": 0.053,
+  "ventaja": 0.1,
+  "prob_aprendida": 0.508,
+  "acierto": null
+ },
+ "1608402|Match Winner|Home": {
+  "partido_id": 1608402,
+  "fecha": "2026-12-13T14:30",
+  "competicion": "Serie C",
+  "local": "Arzignano Valchiampo",
+  "visitante": "Dolomiti Bellunesi",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "tipo": "resultado",
+  "texto": "Gana el Arzignano Valchiampo",
+  "cuota": 1.6,
+  "frecuencia": 0.65,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.0,
+  "movimiento": null,
+  "ventaja": 0.025,
+  "prob_aprendida": 0.641,
+  "acierto": null
+ },
+ "1575252|Home Team Total Cards|Over 1.5": {
+  "partido_id": 1575252,
+  "fecha": "2026-12-13T15:30",
+  "competicion": "Bundesliga",
+  "local": "FSV Mainz 05",
+  "visitante": "SC Freiburg",
+  "mercado": "Home Team Total Cards",
+  "opcion": "Over 1.5",
+  "tipo": "tarjetas",
+  "texto": "FSV Mainz 05 ve más de 1,5 tarjetas",
+  "cuota": 1.67,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.012,
+  "movimiento": null,
+  "ventaja": 0.151,
+  "prob_aprendida": 0.598,
+  "acierto": null
+ },
+ "1576561|Double Chance|Home/Draw": {
+  "partido_id": 1576561,
+  "fecha": "2026-12-14T19:45",
+  "competicion": "Segunda Liga",
+  "local": "Felgueiras 1932",
+  "visitante": "Torreense",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "tipo": "resultado",
+  "texto": "Felgueiras 1932 o empate",
+  "cuota": 1.5,
+  "frecuencia": 0.8,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.0,
+  "movimiento": 0.042,
+  "ventaja": 0.133,
+  "prob_aprendida": 0.667,
   "acierto": null
  }
 }

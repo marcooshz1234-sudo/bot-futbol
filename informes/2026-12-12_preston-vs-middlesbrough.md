@@ -1,12 +1,12 @@
 # Preston – Middlesbrough
 **Championship** · Regular Season - 21 · 12/12/2026 13:30 (hora España) · Deepdale Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 22:02_
+_Actualizadas: 11/12 04:50_
 
-- **1X2:** 1 **6.00**  ·  X **4.50**  ·  2 **1.48**
+- **1X2:** 1 **6.50**  ·  X **4.50**  ·  2 **1.45**
 - **Doble oportunidad:** 1X **2.62**  ·  12 **1.18**  ·  X2 **1.12**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
@@ -43,9 +43,9 @@ _Actualizadas: 10/12 22:02_
     - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **3.00**  ·  2 **1.28**
+- **To Win Either Half:** 1 **3.25**  ·  2 **1.25**
 - **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **2.10**
-- **Win Both Halves:** 1 **23.00**  ·  2 **3.50**
+- **Win Both Halves:** 1 **26.00**  ·  2 **3.50**
 - **Results/Both Teams Score:** Home/Yes **10.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **2.88**  ·  Home/No **13.00**  ·  Draw/No **17.00**  ·  Away/No **2.62**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **3.00**
 - **Home Corners Over/Under:**

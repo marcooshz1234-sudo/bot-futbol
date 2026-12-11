@@ -1,5 +1,40 @@
 # Lecciones del bot
 
+## 2026-12-10
+
+```
+🧠 LECCIONES DEL 10/12
+Picks del bot: 10 ✅ · 3 ❌
+
+❌ Lo que falló en lo publicado:
+• Anderlecht gana alguna de las dos partes → Marcador: 1–4
+• Anderlecht o empate → Marcador: 1–4
+• Artur Serobyan: 2+ tiros → 1 de 2 tiros
+• Benfica hace más de 6,5 córners → 3 de 7 córners
+• Beşiktaş o empate → Marcador: 4–0
+• Boulaye Dia marca → 0 de 1 gol
+• Christian Pulisic marca → 0 de 1 gol
+• Dinamo Zagreb o empate → Marcador: 2–1
+• Empate en Lech Poznan–Ferencvarosi TC → Marcador: 2–1
+• Empate en Rennes–Dinamo Zagreb → Marcador: 2–1
+• Evanilson marca → 0 de 1 gol
+• FC Iberia 1999 marca → 0 de 1 gol
+• Ferencvarosi TC gana alguna de las dos partes → Marcador: 2–1
+• Ferencvarosi TC hace más de 4,5 córners → 4 de 5 córners
+• Ferencvarosi TC marca 2 o más → 1 de 2 goles
+
+❌ Fallos de los picks del bot y por qué:
+• Marseille gana alguna de las dos partes — no llegó a la línea (1-1)
+• Brighton ve más de 1,5 tarjetas — no llegó a la línea (2-2)
+• Plzen hace más de 2,5 córners — no llegó a la línea (2-3)
+
+📐 Modelo: 494/795 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 69% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo mercado Away Corners Over/Under|Over 2.5: 4/12 (-10 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-09
 
 ```

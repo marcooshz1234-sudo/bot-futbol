@@ -1,10 +1,10 @@
 # 1. FC Köln – RB Leipzig
 **Bundesliga** · Regular Season - 13 · 12/12/2026 15:30 (hora España) · RheinEnergieStadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 22:02_
+_Actualizadas: 11/12 04:50_
 
 - **1X2:** 1 **3.75**  ·  X **4.10**  ·  2 **1.85**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.22**  ·  X2 **1.25**
@@ -24,7 +24,7 @@ _Actualizadas: 10/12 22:02_
 - **Goles del local:**
     - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.10** · menos **1.67**
-    - 2,5: más **4.50** · menos **1.18**
+    - 2,5: más **5.00** · menos **1.17**
     - 3,5: más **13.00** · menos **1.04**
 - **Goles del visitante:**
     - 0,5: más **1.10** · menos **7.00**

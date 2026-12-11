@@ -1,12 +1,13 @@
 # Athletic Carpi – Trento
 **Serie C** · Girone A - 18 · 13/12/2026 12:30 (hora España) · Stadio Sandro Cabassi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 22:03_
+_Actualizadas: 11/12 04:52_
 
 - **1X2:** 1 **3.10**  ·  X **3.20**  ·  2 **2.10**
+- **Doble oportunidad:** 1X **1.60**  ·  12 **1.28**  ·  X2 **1.28**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
     - 1,5: más **1.28** · menos **3.50**
@@ -19,7 +20,7 @@ _Actualizadas: 10/12 22:03_
     - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **6.50** · menos **1.10**
 - **Goles del local:**
-    - 0,5: más **1.40** · menos **2.75**
+    - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **6.50** · menos **1.10**
 - **Goles del visitante:**
@@ -27,10 +28,10 @@ _Actualizadas: 10/12 22:03_
     - 1,5: más **2.10** · menos **1.67**
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **8.50** · menos **1.05**
-- **1X2 descanso:** 1 **3.75**  ·  X **2.20**  ·  2 **2.62**
+- **1X2 descanso:** 1 **3.60**  ·  X **2.20**  ·  2 **2.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
-    - 1,5: más **2.10** · menos **1.67**
+    - 1,5: más **2.00** · menos **1.73**
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
@@ -38,8 +39,8 @@ _Actualizadas: 10/12 22:03_
 - **To Win Either Half:** 1 **2.00**  ·  2 **1.62**
 - **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **3.40**
 - **Win Both Halves:** 1 **13.00**  ·  2 **7.00**
-- **Results/Both Teams Score:** Home/Yes **7.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **4.50**  ·  Home/No **6.00**  ·  Draw/No **9.00**  ·  Away/No **3.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.40**
+- **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.33**  ·  Home/No **6.00**  ·  Draw/No **10.00**  ·  Away/No **3.75**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.40**
 
 ## Estadísticas de equipo
 | | Athletic Carpi (total) | Athletic Carpi en casa | Trento (total) | Trento fuera |

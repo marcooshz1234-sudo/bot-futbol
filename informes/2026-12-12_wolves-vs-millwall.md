@@ -1,10 +1,10 @@
 # Wolves – Millwall
 **Championship** · Regular Season - 21 · 12/12/2026 16:00 (hora España) · Molineux Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 22:02_
+_Actualizadas: 11/12 04:50_
 
 - **1X2:** 1 **1.45**  ·  X **4.33**  ·  2 **7.00**
 - **Doble oportunidad:** 1X **1.10**  ·  12 **1.20**  ·  X2 **2.62**

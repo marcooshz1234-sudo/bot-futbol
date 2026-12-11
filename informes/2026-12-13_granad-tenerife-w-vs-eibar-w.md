@@ -1,7 +1,7 @@
 # Granad. Tenerife W – Eibar W
-**Liga F** · Regular Season - 14 · 13/12/2026 17:30 (hora España)
+**Liga F** · Regular Season - 14 · 13/12/2026 17:30 (hora España) · Estadio Francisco Suarez
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

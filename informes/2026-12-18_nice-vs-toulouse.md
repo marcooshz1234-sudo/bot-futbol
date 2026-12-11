@@ -1,7 +1,7 @@
 # Nice – Toulouse
-**Coupe de France** · Round of 64 · 18/12/2026 20:45 (hora España) · Allianz Riviera
+**Coupe de France** · Round of 64 · 18/12/2026 18:00 (hora España) · Allianz Riviera
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

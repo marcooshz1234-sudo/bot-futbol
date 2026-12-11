@@ -1,16 +1,16 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 789 · aciertos: 490 (62%) · beneficio a 1 € por pick: -73.91 €
+Picks ya jugados: 795 · aciertos: 494 (62%) · beneficio a 1 € por pick: -73.51 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
-| goles | 168 | 260 | 65% | -19.94 € |
+| goles | 169 | 261 | 65% | -19.14 € |
 | jugador | 163 | 255 | 64% | -29.92 € |
 | resultado | 96 | 155 | 62% | -7.09 € |
-| corners | 28 | 49 | 57% | -3.01 € |
-| tarjetas | 24 | 44 | 55% | -5.89 € |
+| corners | 29 | 51 | 57% | -3.76 € |
+| tarjetas | 26 | 47 | 55% | -5.54 € |
 | tiros | 8 | 15 | 53% | -1.74 € |
 | fueras de juego | 3 | 9 | 33% | -4.32 € |
 | tiros a puerta | 0 | 2 | 0% | -2.00 € |
@@ -23,6 +23,7 @@ Picks ya jugados: 789 · aciertos: 490 (62%) · beneficio a 1 € por pick: -73.
 | Player Fouls Committed · Omar Marmoush - 1 | 3 | 3 | 100% |
 | Player Fouls Committed · James Hill - 1 | 3 | 3 | 100% |
 | Total Corners (1st Half) · Over 4.5 | 3 | 3 | 100% |
+| Corners 1x2 · Home | 3 | 3 | 100% |
 | To Win Either Half · Home | 13 | 16 | 81% |
 | Goals Over/Under · Over 1.5 | 33 | 42 | 79% |
 | Goals Over/Under · Over 2.5 | 15 | 20 | 75% |
@@ -32,38 +33,38 @@ Picks ya jugados: 789 · aciertos: 490 (62%) · beneficio a 1 € por pick: -73.
 | Double Chance · Home/Away | 17 | 24 | 71% |
 | Goals Over/Under - Second Half · Over 1.5 | 14 | 20 | 70% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
-| Home Team Total Cards · Over 1.5 | 18 | 27 | 67% |
 | Away Player Shots · Nicolo Barella - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Radu Dragusin - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Dominic Calvert-Lewin - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Adrien Truffert - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Calvin Bassey - 1 | 2 | 3 | 67% |
 | Corners 1x2 · Away | 2 | 3 | 67% |
+| Home Team Total Cards · Over 1.5 | 19 | 29 | 66% |
 | Match Winner · Home | 19 | 30 | 63% |
 | Total - Home · Over 0.5 | 15 | 24 | 62% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
+| Total - Away · Over 0.5 | 30 | 52 | 58% |
 | Match Winner · Away | 12 | 21 | 57% |
-| Total - Away · Over 0.5 | 29 | 51 | 57% |
 | Shots.1x2 · Away | 5 | 9 | 56% |
 | Both Teams Score · Yes | 14 | 28 | 50% |
+| Away Team Total Cards · Over 1.5 | 4 | 8 | 50% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
 | Corners Over Under · Over 9.5 | 3 | 6 | 50% |
 | Player Fouls Committed · Evanilson - 1 | 2 | 4 | 50% |
 | To Win Either Half · Away | 6 | 13 | 46% |
 | Double Chance · Draw/Away | 13 | 29 | 45% |
-| Away Team Total Cards · Over 1.5 | 3 | 7 | 43% |
 | Away Corners Over/Under · Over 4.5 | 2 | 5 | 40% |
 | Total Goals/Both Teams To Score · o/yes 2.5 | 3 | 8 | 38% |
-| Away Corners Over/Under · Over 2.5 | 4 | 11 | 36% |
 | Total Shots · Over 26.5 | 1 | 3 | 33% |
 | Offsides Total · Over 2.5 | 1 | 3 | 33% |
+| Away Corners Over/Under · Over 2.5 | 4 | 12 | 33% |
 | Player Fouls Committed · Koki Machida - 1 | 1 | 3 | 33% |
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 | Home Team Total Cards · Over 0.5 | 1 | 6 | 17% |
 
 ## Últimos días
 
-### 2026-12-10 · 6/7
+### 2026-12-10 · 10/13
 - ✅ Gana el Universitatea Craiova · 2.10 (0-3)
 - ✅ Ambos marcan en SC Freiburg–Panathinaikos · 1.73 (2-1)
 - ❌ Marseille gana alguna de las dos partes · 1.67 (1-1)
@@ -71,6 +72,12 @@ Picks ya jugados: 789 · aciertos: 490 (62%) · beneficio a 1 € por pick: -73.
 - ✅ Ararat-Armenia hace más de 2,5 córners · 1.57 (2-3)
 - ✅ Celje ve más de 1,5 tarjetas · 1.50 (1-1)
 - ✅ Riga marca · 1.53 (1-6)
+- ❌ Brighton ve más de 1,5 tarjetas · 1.73 (2-2)
+- ❌ Plzen hace más de 2,5 córners · 1.62 (2-3)
+- ✅ Ferencvarosi TC ve más de 1,5 tarjetas · 1.62 (2-1)
+- ✅ Benfica hace más córners · 1.25 (6-1)
+- ✅ Real Sociedad ve más de 1,5 tarjetas · 1.73 (3-2)
+- ✅ Torreense marca · 1.80 (3-2)
 
 ### 2026-12-09 · 3/4
 - ❌ Gana el Stoke City · 2.25 (2-0)

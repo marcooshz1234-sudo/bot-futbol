@@ -1,7 +1,7 @@
 # Kauno Žalgiris – SC Freiburg
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Kauno Žalgiris (total) | Kauno Žalgiris en casa | SC Freiburg (total) | SC Freiburg fuera |
 |---|---|---|---|---|
-| Partidos analizados | 12 | 6 | 22 | 10 |
-| Forma (últimos 5) | VDDDV | VDVDV | VEVEV | VVVVD |
-| Balance | 4V 2E 6D | 3V 1E 2D | 16V 3E 3D | 7V 1E 2D |
-| Goles a favor / partido | 0,83 | 1,17 | 2,23 | 1,80 |
-| Goles en contra / partido | 2,00 | 1,17 | 1,18 | 1,10 |
-| Goles a favor 1ª parte | 0,25 | 0,33 | 0,86 | 0,70 |
-| Goles a favor 2ª parte | 0,58 | 0,83 | 1,36 | 1,10 |
-| Goles en contra 1ª parte | 1,25 | 0,83 | 0,68 | 0,60 |
-| Goles en contra 2ª parte | 0,75 | 0,33 | 0,50 | 0,50 |
-| Más de 1,5 goles | 75% | 67% | 86% | 70% |
-| Más de 2,5 goles | 58% | 33% | 77% | 70% |
-| Más de 3,5 goles | 33% | 17% | 45% | 30% |
-| Ambos marcan | 33% | 50% | 73% | 60% |
-| Portería a cero | 33% | 50% | 23% | 30% |
-| Se queda sin marcar | 42% | 0% | 5% | 10% |
-| xG a favor | 1,13 | 2,10 | 1,74 | 1,43 |
-| xG en contra | 2,21 | 1,70 | 1,23 | 1,35 |
+| Partidos analizados | 13 | 6 | 22 | 10 |
+| Forma (últimos 5) | DVDDD | VDVDV | VEVEV | VVVVD |
+| Balance | 4V 2E 7D | 3V 1E 2D | 16V 3E 3D | 7V 1E 2D |
+| Goles a favor / partido | 0,85 | 1,17 | 2,23 | 1,80 |
+| Goles en contra / partido | 2,08 | 1,17 | 1,18 | 1,10 |
+| Goles a favor 1ª parte | 0,23 | 0,33 | 0,86 | 0,70 |
+| Goles a favor 2ª parte | 0,62 | 0,83 | 1,36 | 1,10 |
+| Goles en contra 1ª parte | 1,23 | 0,83 | 0,68 | 0,60 |
+| Goles en contra 2ª parte | 0,85 | 0,33 | 0,50 | 0,50 |
+| Más de 1,5 goles | 77% | 67% | 86% | 70% |
+| Más de 2,5 goles | 62% | 33% | 77% | 70% |
+| Más de 3,5 goles | 38% | 17% | 45% | 30% |
+| Ambos marcan | 38% | 50% | 73% | 60% |
+| Portería a cero | 31% | 50% | 23% | 30% |
+| Se queda sin marcar | 38% | 0% | 5% | 10% |
+| xG a favor | 1,10 | 2,10 | 1,74 | 1,43 |
+| xG en contra | 2,13 | 1,70 | 1,23 | 1,35 |
 | Tiros / partido | 7,7 | 8,0 | 16,3 | 15,2 |
 | Tiros a puerta / partido | 2,8 | 3,8 | 5,5 | 4,9 |
 | Tiros recibidos | 14,4 | 10,2 | 9,7 | 10,4 |
 | Tiros a puerta recibidos | 4,8 | 3,5 | 3,0 | 3,3 |
 | Posesión media % | 42 | 48 | 52 | 50 |
-| Córners a favor | 2,8 | 3,2 | 5,0 | 5,3 |
-| Córners en contra | 6,0 | 3,0 | 3,5 | 4,1 |
+| Córners a favor | 2,9 | 3,2 | 5,0 | 5,3 |
+| Córners en contra | 5,9 | 3,0 | 3,5 | 4,1 |
 | Córners a favor 1ª parte | 1,0 | 1,2 | 2,6 | 2,8 |
-| Córners a favor 2ª parte | 1,2 | 0,7 | 2,5 | 2,5 |
+| Córners a favor 2ª parte | 1,3 | 0,7 | 2,5 | 2,5 |
 | Córners totales del partido | 8,8 | 6,2 | 8,5 | 9,4 |
 | Córners totales 1ª parte | 3,9 | 2,8 | 4,3 | 4,9 |
 | Córners totales 2ª parte | 4,2 | 1,8 | 4,2 | 4,5 |
-| Más de 8,5 córners | 50% | 17% | 45% | 60% |
-| Más de 9,5 córners | 42% | 0% | 32% | 50% |
-| Más de 10,5 córners | 33% | 0% | 18% | 20% |
-| Faltas cometidas | 12,9 | 13,0 | 10,4 | 10,3 |
-| Faltas recibidas | 10,0 | 12,0 | 13,2 | 12,6 |
+| Más de 8,5 córners | 54% | 17% | 45% | 60% |
+| Más de 9,5 córners | 38% | 0% | 32% | 50% |
+| Más de 10,5 córners | 31% | 0% | 18% | 20% |
+| Faltas cometidas | 12,6 | 13,0 | 10,4 | 10,3 |
+| Faltas recibidas | 10,5 | 12,0 | 13,2 | 12,6 |
 | Amarillas propias | 1,9 | 2,2 | 1,9 | 2,0 |
-| Amarillas del rival | 1,2 | 1,5 | 2,0 | 1,8 |
-| Rojas / partido | 0,00 | 0,00 | 0,05 | 0,00 |
+| Amarillas del rival | 1,4 | 1,5 | 2,0 | 1,8 |
+| Rojas / partido | 0,08 | 0,00 | 0,05 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Kauno Žalgiris | Recibe Kauno Žalgiris | Tarjetas Kauno Žalgiris | Goles SC Freiburg | Recibe SC Freiburg | Tarjetas SC Freiburg |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 4 | 5 | 8 | 3 | 1 |
-| 16-30' | 1 | 5 | 1 | 7 | 6 | 3 |
-| 31-45' | 0 | 6 | 4 | 4 | 6 | 8 |
-| 46-60' | 2 | 4 | 4 | 8 | 2 | 9 |
-| 61-75' | 2 | 1 | 3 | 10 | 1 | 8 |
-| 76-90' | 3 | 4 | 7 | 12 | 8 | 14 |
+| 1-15' | 2 | 4 | 6 | 8 | 3 | 1 |
+| 16-30' | 1 | 6 | 1 | 7 | 6 | 3 |
+| 31-45' | 0 | 6 | 5 | 4 | 6 | 8 |
+| 46-60' | 2 | 5 | 4 | 8 | 2 | 9 |
+| 61-75' | 3 | 1 | 4 | 10 | 1 | 8 |
+| 76-90' | 3 | 5 | 7 | 12 | 8 | 14 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -68,36 +68,36 @@ _Sin precedentes recientes._
 ## Últimos partidos de Kauno Žalgiris
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Conference League | Egnatia Rrogozhinë 3-1 Kauno Žalgiris | fuera | 4-5 | 7 (3) - 15 (4) | 2-3 |
 | 2026-11-26 | Conference League | Kauno Žalgiris 2-0 Riga | casa | 4-3 | 14 (7) - 9 (3) | 1-1 |
 | 2026-11-05 | Conference League | FC Lugano 3-0 Kauno Žalgiris | fuera | 2-4 | 5 (1) - 14 (5) | 2-1 |
 | 2026-10-22 | Conference League | Kauno Žalgiris 1-4 Brann | casa | 1-4 | 11 (2) - 19 (7) | 4-1 |
 | 2026-10-15 | Conference League | Brighton 4-0 Kauno Žalgiris | fuera | 0-13 | 4 (1) - 35 (9) | 1-0 |
 | 2026-08-27 | Europa League | Kauno Žalgiris 1-0 Beşiktaş | casa | 2-5 | 8 (2) - 12 (4) | 1-1 |
-| 2026-08-20 | Europa League | Beşiktaş 3-0 Kauno Žalgiris | fuera | 2-15 | 3 (0) - 21 (6) | 4-1 |
 
 ## Jugadores de Kauno Žalgiris
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| J. Moutachy | D | 6 | 524 | 0 | 1 | 1 | 0,2 | 1 | 0,2 | 3 | 5 | 0,8 | 2 | 0 |
-| T. Švedkauskas | G | 5 | 445 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| A. Tolordava | D | 6 | 436 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 2 | 1 | 0,2 | 2 | 0 |
-| N. Edokpolor | D | 6 | 383 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 2 | 3 | 0,5 | 1 | 0 |
-| V. Slivka | M | 6 | 363 | 2 | 0 | 3 | 0,5 | 1 | 0,2 | 2 | 1 | 0,2 | 0 | 0 |
-| R. Lekiatas | D | 5 | 360 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 6 | 0 | 0,0 | 0 | 0 |
-| A. Hernández | D | 5 | 321 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 2 | 1 | 0,2 | 0 | 0 |
+| J. Moutachy | M | 7 | 614 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 3 | 7 | 1,0 | 2 | 0 |
+| T. Švedkauskas | G | 6 | 535 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| N. Edokpolor | D | 7 | 468 | 0 | 1 | 2 | 0,3 | 0 | 0,0 | 2 | 3 | 0,4 | 1 | 0 |
+| R. Lekiatas | D | 6 | 450 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 7 | 2 | 0,3 | 0 | 0 |
+| V. Slivka | M | 7 | 448 | 2 | 0 | 3 | 0,4 | 1 | 0,1 | 4 | 1 | 0,1 | 0 | 0 |
+| A. Tolordava | D | 7 | 441 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 2 | 0,3 | 2 | 0 |
+| A. Hernández | D | 6 | 411 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 4 | 1 | 0,2 | 1 | 0 |
+| A. Kalik | M | 5 | 359 | 1 | 0 | 5 | 1,0 | 2 | 0,4 | 7 | 8 | 1,6 | 2 | 0 |
+| Y. Karashima | M | 5 | 354 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 3 | 0,6 | 0 | 0 |
 | Amine Benchaib | M | 4 | 285 | 2 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 1 | 0 |
-| Y. Karashima | M | 4 | 276 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,5 | 0 | 0 |
-| A. Kalik | M | 4 | 269 | 1 | 0 | 4 | 1,0 | 2 | 0,5 | 7 | 8 | 2,0 | 1 | 0 |
 | Fabien Ourega | M | 4 | 264 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 4 | 1,0 | 2 | 0 |
+| G. Debeljuh | F | 5 | 250 | 2 | 0 | 4 | 0,8 | 3 | 0,6 | 5 | 16 | 3,2 | 0 | 0 |
+| M. Burba | M | 5 | 248 | 0 | 0 | 4 | 0,8 | 1 | 0,2 | 8 | 3 | 0,6 | 0 | 0 |
 | Franco Baldassarra | M | 3 | 237 | 0 | 0 | 1 | 0,3 | 0 | 0,0 | 1 | 2 | 0,7 | 0 | 0 |
+| Renan Oliveira | F | 5 | 232 | 1 | 0 | 3 | 0,6 | 2 | 0,4 | 0 | 1 | 0,2 | 0 | 0 |
 | L. Kreković | M | 4 | 220 | 0 | 1 | 2 | 0,5 | 1 | 0,2 | 2 | 5 | 1,2 | 0 | 0 |
-| Renan Oliveira | F | 4 | 220 | 1 | 0 | 2 | 0,5 | 1 | 0,2 | 0 | 1 | 0,2 | 0 | 0 |
-| M. Burba | M | 4 | 183 | 0 | 0 | 3 | 0,8 | 1 | 0,2 | 6 | 2 | 0,5 | 0 | 0 |
-| M. Konatar | D | 3 | 176 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| G. Debeljuh | F | 4 | 172 | 1 | 0 | 2 | 0,5 | 1 | 0,2 | 4 | 10 | 2,5 | 0 | 0 |
+| M. Konatar | D | 4 | 201 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | Léo Ribeiro | M | 3 | 156 | 0 | 0 | 1 | 0,3 | 0 | 0,0 | 1 | 0 | 0,0 | 1 | 0 |
 | Gratas Sirgėdas | M | 3 | 107 | 0 | 0 | 3 | 1,0 | 1 | 0,3 | 1 | 0 | 0,0 | 0 | 0 |
-| Deividas Mikelionis | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| I. Fiolić | M | 4 | 101 | 0 | 0 | 2 | 0,5 | 2 | 0,5 | 1 | 0 | 0,0 | 1 | 0 |
 
 ## Últimos partidos de SC Freiburg
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

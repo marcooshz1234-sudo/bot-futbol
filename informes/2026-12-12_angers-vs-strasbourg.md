@@ -1,10 +1,10 @@
 # Angers – Strasbourg
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Stade Raymond Kopa
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 22:03_
+_Actualizadas: 11/12 04:51_
 
 - **1X2:** 1 **4.10**  ·  X **3.70**  ·  2 **1.85**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.28**  ·  X2 **1.22**
@@ -52,7 +52,7 @@ _Actualizadas: 10/12 22:03_
     - 4,5: más **2.10** · menos **1.67**
 - **Away Corners Over/Under:**
     - 4,5: más **1.91** · menos **1.80**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.85**  ·  Menos de 4 **1.95**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.20**  ·  Menos de 4 **2.30**
 - **Home Team Total Cards:**
     - 1,5: más **1.57** · menos **2.25**
 - **Away Team Total Cards:**
@@ -126,7 +126,7 @@ _Actualizadas: 10/12 22:03_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Angers:** B. Diatta (baja, Ankle Injury); M. Gernigon (duda, Muscle Injury)
+**Angers:** B. Diatta (baja, Ankle Injury); M. Gernigon (baja, Muscle Injury)
 **Strasbourg:** G. Antwi (baja, Muscle Injury); F. Balde (baja, Leg Injury); I. Doukoure (baja, Ankle Injury); D. Essugo (baja, Knee Injury); Oso (baja, Injury); J. Panichelli (baja, Knee Injury - ACL)
 
 ## Enfrentamientos directos recientes

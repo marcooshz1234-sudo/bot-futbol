@@ -1,10 +1,10 @@
 # Le Havre – Le Mans
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Stade Océane
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 22:03_
+_Actualizadas: 11/12 04:51_
 
 - **1X2:** 1 **2.75**  ·  X **3.40**  ·  2 **2.55**
 - **Doble oportunidad:** 1X **1.50**  ·  12 **1.30**  ·  X2 **1.40**
@@ -31,8 +31,9 @@ _Actualizadas: 10/12 22:03_
     - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
     - 8,5: más **1.73** · menos **2.00**
-    - 9: más **2.02** · menos **1.78**
-- **Córners 1X2:** 1 **1.73**  ·  X **7.50**  ·  2 **2.40**
+    - 9: más **1.80** · menos **2.00**
+    - 9,5: más **2.00** · menos **1.73**
+- **Córners 1X2:** 1 **1.73**  ·  X **8.00**  ·  2 **2.40**
 - **Tarjetas más/menos:**
     - 4,5: más **1.83** · menos **1.83**
 - **1X2 descanso:** 1 **3.25**  ·  X **2.25**  ·  2 **3.00**
@@ -49,10 +50,11 @@ _Actualizadas: 10/12 22:03_
 - **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.00**  ·  Away/Yes **4.50**  ·  Home/No **5.50**  ·  Draw/No **12.00**  ·  Away/No **4.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.62**
 - **Home Corners Over/Under:**
-    - 4,5: más **1.80** · menos **1.91**
+    - 4,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.30**  ·  Menos de 4 **2.25**
+    - 4,5: más **2.20** · menos **1.62**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
 - **Home Team Total Cards:**
     - 2,5: más **2.20** · menos **1.62**
 - **Away Team Total Cards:**

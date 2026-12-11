@@ -1,12 +1,12 @@
 # Lumezzane – Treviso
 **Serie C** · Girone A - 18 · 12/12/2026 14:30 (hora España) · Tullio Saleri
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 22:02_
+_Actualizadas: 11/12 04:50_
 
-- **1X2:** 1 **3.20**  ·  X **3.10**  ·  2 **2.10**
+- **1X2:** 1 **3.10**  ·  X **3.10**  ·  2 **2.15**
 - **Doble oportunidad:** 1X **1.60**  ·  12 **1.28**  ·  X2 **1.28**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**

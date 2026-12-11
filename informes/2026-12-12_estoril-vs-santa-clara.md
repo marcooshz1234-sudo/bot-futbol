@@ -1,10 +1,10 @@
 # Estoril – Santa Clara
 **Primeira Liga** · Regular Season - 14 · 12/12/2026 16:30 (hora España) · Estádio António Coimbra da Mota
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 10/12 22:06._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 22:03_
+_Actualizadas: 11/12 04:51_
 
 - **1X2:** 1 **2.88**  ·  X **3.25**  ·  2 **2.45**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.33**  ·  X2 **1.40**
