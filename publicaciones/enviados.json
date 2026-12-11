@@ -1296,7 +1296,7 @@
     "caducada": "fuera de las 5 grandes"
   },
   "2026-12-11-pick-seguro": {
-    "caducada": "fuera de las 5 grandes"
+    "caducada": "cancelado"
   },
   "2026-12-11-pick-seguro-3": {
     "caducada": "fuera de las 5 grandes"
@@ -1326,6 +1326,9 @@
     "caducada": "cancelado"
   },
   "2026-12-10-pick-seguro-9": {
+    "caducada": "cancelado"
+  },
+  "2026-12-11-pick-seguro-2": {
     "caducada": "cancelado"
   }
 }
