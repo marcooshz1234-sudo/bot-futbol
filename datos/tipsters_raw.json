@@ -12034,22 +12034,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16844",
-   "fecha": "2026-12-05T06:15",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-05T06:18",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16844.jpg"
-  },
-  {
-   "id": "-1001393609245/16849",
-   "fecha": "2026-12-05T06:28",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-05T06:30",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16849.jpg"
-  },
-  {
    "id": "-1001393609245/16848",
    "fecha": "2026-12-05T06:28",
    "texto": "",
@@ -13522,6 +13506,20 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-11T01:30"
+  },
+  {
+   "id": "-1001393609245/17052",
+   "fecha": "2026-12-11T05:28",
+   "texto": "💔💔💔💔💔💔💔💔💔💔",
+   "foto": false,
+   "visto": "2026-12-11T05:30"
+  },
+  {
+   "id": "-1001393609245/17053",
+   "fecha": "2026-12-11T05:29",
+   "texto": "Llegamos en 25 al último y se pierde..",
+   "foto": false,
+   "visto": "2026-12-11T05:30"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
