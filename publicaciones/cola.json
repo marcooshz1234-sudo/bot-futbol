@@ -6512,6 +6512,30 @@
     }
   },
   {
+    "id": "2026-12-09-combi-larga-b",
+    "fecha": "2026-12-09T12:33",
+    "texto": "💣 SEGUNDA COMBI LARGA DEL DÍA · 7 PARTIDOS 💣\n\n➡️ 🇪🇸 Eibar — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Derby — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool — Win\n➡️ 🇫🇷 Lens — Over 2.5\n➡️ 🇩🇪 VfB Stuttgart — X1\n➡️ 🇹🇷 Fenerbahçe — X2\n➡️ 🇪🇸 Castellón — Over 1.5\n\n📈 Cuota @14,87\n💶 10€ → 149€\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "texto_threads": "💣 SEGUNDA COMBI LARGA DEL DÍA · 7 PARTIDOS 💣\n\n➡️ 🇪🇸 Eibar — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Derby — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool — Win\n➡️ 🇫🇷 Lens — Over 2.5\n➡️ 🇩🇪 VfB Stuttgart — X1\n➡️ 🇹🇷 Fenerbahçe — X2\n➡️ 🇪🇸 Castellón — Over 1.5\n\n📈 Cuota @14,87\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "solo_en": [
+      "threads",
+      "instagram"
+    ],
+    "sel": [],
+    "cuotas": [],
+    "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
+    "nota": "patas: 1573661|Both Teams Score|Yes · 1563319|Both Teams Score|Yes · 1635687|Match Winner|Home · 1635680|Goals Over/Under|Over 2.5 · 1635740|Double Chance|Home/Draw · 1635676|Double Chance|Draw/Away · 1570006|Goals Over/Under|Over 1.5",
+    "redes": {
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18149380525608465",
+      "instagram": "18121366436463458"
+    }
+  },
+  {
     "id": "2026-12-09-pick-claude-porto-marca",
     "fecha": "2026-12-09T13:30",
     "texto": "Vamos con otro de Champions 🔥\n\n🇪🇺 Liverpool – Oporto · 21:00\n\n🍀 Ambos marcan @1,62\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
@@ -6541,6 +6565,21 @@
     }
   },
   {
+    "id": "2026-12-09-combi-tip-1",
+    "fecha": "2026-12-09T13:42",
+    "texto": "Os dejo una combinada que pinta bien 👀\n📈 De las que hemos estudiado bien\n\n🍀 Real Madrid marca @1,28\n🍀 Dortmund marca @1,20\n\n📈 Cuota @1,54",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
     "id": "2026-12-09-pick-claude-inter-corners",
     "fecha": "2026-12-09T15:00",
     "texto": "Pick de córners para la Champions 🚩\n\n🇪🇺 Borussia Dortmund – Inter · 21:00\n\n🍀 El Inter saca 4 o más córners @1,53\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
@@ -6568,45 +6607,6 @@
       "instagram_story": null,
       "facebook": null
     }
-  },
-  {
-    "id": "2026-12-09-combi-larga-b",
-    "fecha": "2026-12-09T12:33",
-    "texto": "💣 SEGUNDA COMBI LARGA DEL DÍA · 7 PARTIDOS 💣\n\n➡️ 🇪🇸 Eibar — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Derby — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool — Win\n➡️ 🇫🇷 Lens — Over 2.5\n➡️ 🇩🇪 VfB Stuttgart — X1\n➡️ 🇹🇷 Fenerbahçe — X2\n➡️ 🇪🇸 Castellón — Over 1.5\n\n📈 Cuota @14,87\n💶 10€ → 149€\n\n🍀 ¿La pintamos de verde? 👀💚",
-    "texto_threads": "💣 SEGUNDA COMBI LARGA DEL DÍA · 7 PARTIDOS 💣\n\n➡️ 🇪🇸 Eibar — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Derby — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool — Win\n➡️ 🇫🇷 Lens — Over 2.5\n➡️ 🇩🇪 VfB Stuttgart — X1\n➡️ 🇹🇷 Fenerbahçe — X2\n➡️ 🇪🇸 Castellón — Over 1.5\n\n📈 Cuota @14,87\n\n🍀 ¿La pintamos de verde? 👀💚",
-    "foto": null,
-    "origen": "bot",
-    "directo": true,
-    "solo_en": [
-      "threads",
-      "instagram"
-    ],
-    "sel": [],
-    "cuotas": [],
-    "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
-    "nota": "patas: 1573661|Both Teams Score|Yes · 1563319|Both Teams Score|Yes · 1635687|Match Winner|Home · 1635680|Goals Over/Under|Over 2.5 · 1635740|Double Chance|Home/Draw · 1635676|Double Chance|Draw/Away · 1570006|Goals Over/Under|Over 1.5",
-    "redes": {
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null,
-      "threads": "18149380525608465",
-      "instagram": "18121366436463458"
-    }
-  },
-  {
-    "id": "2026-12-09-combi-tip-1",
-    "fecha": "2026-12-09T13:42",
-    "texto": "Os dejo una combinada que pinta bien 👀\n📈 De las que hemos estudiado bien\n\n🍀 Real Madrid marca @1,28\n🍀 Dortmund marca @1,20\n\n📈 Cuota @1,54",
-    "foto": null,
-    "origen": "tipster",
-    "directo": true,
-    "forzar": true,
-    "tipster_bueno": false,
-    "sel": [],
-    "cuotas": [],
-    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-    "requiere_ok": true,
-    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   },
   {
     "foto": null,
@@ -6643,41 +6643,6 @@
       "instagram_story": null,
       "facebook": null,
       "threads": "18108783836529280"
-    }
-  },
-  {
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "solo_en": [
-      "threads"
-    ],
-    "sin_foto": true,
-    "sin_porque": true,
-    "enlace_telegram": false,
-    "nota": "09/12 13:56 Marcos: «dale» (combis de Threads con StatsHub)",
-    "id": "2026-12-09-combi-claude-th-ganadores",
-    "fecha": "2026-12-09T18:00",
-    "texto": "🏆 LOS QUE GANAN ESTA NOCHE 🏆\n\n🇸🇰 SLOVAN – SHAKHTAR · 18:45\n✅ Gana el Shakhtar\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – OPORTO · 21:00\n✅ Gana el Liverpool\n\n🇩🇪 DORTMUND – INTER · 21:00\n✅ Inter: 14+ tiros\n\n🇩🇪 STUTTGART – LILLE · 21:00\n✅ Gana el Stuttgart\n\n💰 CUOTA 8,90 · 10€ → 89€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
-    "sel": [
-      "1635732|Match Winner|Away",
-      "1635687|Match Winner|Home",
-      "1635650|Away Player Shots Total|Over 13.5",
-      "1635740|Match Winner|Home"
-    ],
-    "cuotas": [
-      1.67,
-      1.48,
-      1.8,
-      2.0
-    ],
-    "cuota_bet365": 8.9,
-    "redes": {
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null,
-      "threads": "18110417735457886"
     }
   },
   {
@@ -6736,6 +6701,41 @@
       "facebook": null,
       "threads": "18038930996671237",
       "threads_enlace": "18421271422088202"
+    }
+  },
+  {
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true,
+    "enlace_telegram": false,
+    "nota": "09/12 13:56 Marcos: «dale» (combis de Threads con StatsHub)",
+    "id": "2026-12-09-combi-claude-th-ganadores",
+    "fecha": "2026-12-09T18:00",
+    "texto": "🏆 LOS QUE GANAN ESTA NOCHE 🏆\n\n🇸🇰 SLOVAN – SHAKHTAR · 18:45\n✅ Gana el Shakhtar\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – OPORTO · 21:00\n✅ Gana el Liverpool\n\n🇩🇪 DORTMUND – INTER · 21:00\n✅ Inter: 14+ tiros\n\n🇩🇪 STUTTGART – LILLE · 21:00\n✅ Gana el Stuttgart\n\n💰 CUOTA 8,90 · 10€ → 89€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1635732|Match Winner|Away",
+      "1635687|Match Winner|Home",
+      "1635650|Away Player Shots Total|Over 13.5",
+      "1635740|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.67,
+      1.48,
+      1.8,
+      2.0
+    ],
+    "cuota_bet365": 8.9,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18110417735457886"
     }
   },
   {
@@ -7085,26 +7085,6 @@
     }
   },
   {
-    "id": "2026-12-09-verde-auto-2026-12-09-pick-tip-4",
-    "fecha": "2026-12-09T23:20",
-    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Más de 2,5 goles en Lask Linz–Fenerbahçe\n\n📈 Cuota @1,44",
-    "foto": "publicaciones/media/2026-12-09-verde-auto-2026-12-09-pick-tip-4.tarjeta.jpg",
-    "origen": "bot",
-    "directo": true,
-    "facebook": "foto",
-    "resultado": "verde",
-    "verde_de": "2026-12-09-pick-tip-4",
-    "enviado": "2026-12-09T23:20",
-    "mensaje_id": 814,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
     "id": "2026-12-09-verde-auto-2026-12-09-loca-th-noche-2200-duelo",
     "fecha": "2026-12-09T23:10",
     "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Noni Madueke: 2+ tiros\n🔵 Vinicius Jr.: 2+ tiros (no se jugó: no cuenta)\n\n📈 Cuota @1,40\n\nSeguimos sumando 📈",
@@ -7200,6 +7180,26 @@
     }
   },
   {
+    "id": "2026-12-09-verde-auto-2026-12-09-pick-tip-4",
+    "fecha": "2026-12-09T23:20",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Más de 2,5 goles en Lask Linz–Fenerbahçe\n\n📈 Cuota @1,44",
+    "foto": "publicaciones/media/2026-12-09-verde-auto-2026-12-09-pick-tip-4.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-09-pick-tip-4",
+    "enviado": "2026-12-09T23:20",
+    "mensaje_id": 814,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
     "id": "2026-12-10-combi-larga-a",
     "fecha": "2026-12-10T11:31",
     "texto": "🔥 COMBI LARGA DEL DÍA · 12 PARTIDOS 🔥\n\n➡️ 🇷🇴 Universitatea Craiova — X2\n➡️ 🇫🇷 Rennes — BTTS\n➡️ 🇵🇱 Jagiellonia — BTTS\n➡️ 🇮🇹 Juventus — Win\n➡️ 🇦🇲 Ararat-Armenia — Over 2.5\n➡️ 🇩🇪 SC Freiburg — Over 1.5\n➡️ 🇩🇰 Copenhagen — X1\n➡️ 🇩🇰 Midtjylland — Win\n➡️ 🇫🇮 KuPS — BTTS\n➡️ 🇮🇹 Atalanta — Win\n➡️ 🇫🇷 Lyon — Over 1.5\n➡️ 🇭🇺 Ferencvarosi TC — X2\n\n📈 Cuota @54,84\n💶 10€ → 548€\n\n🍀 ¿La pintamos de verde? 👀💚",
@@ -7253,6 +7253,30 @@
     }
   },
   {
+    "id": "2026-12-10-combi-larga-b",
+    "fecha": "2026-12-10T12:31",
+    "texto": "💣 SEGUNDA COMBI LARGA DEL DÍA · 12 PARTIDOS 💣\n\n➡️ 🇫🇷 Marseille — X1\n➡️ 🇳🇱 AZ Alkmaar — Win\n➡️ 🇧🇪 Anderlecht — Over 2.5\n➡️ 🇨🇾 Omonia Nicosia — BTTS\n➡️ 🇸🇮 Celje — Ambos tarjeta\n➡️ 🇵🇹 SC Braga — X2\n➡️ 🇪🇸 Getafe — Over 1.5\n➡️ 🇹🇷 Trabzonspor — Win\n➡️ 🇬🇪 Iberia 1999 — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bournemouth — Over 2.5\n➡️ 🇩🇪 Bayer Leverkusen — Win\n➡️ 🇮🇹 AC Milan — X1\n\n📈 Cuota @53,08 aprox.\n💶 10€ → 531€\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "texto_threads": "💣 SEGUNDA COMBI LARGA DEL DÍA · 12 PARTIDOS 💣\n\n➡️ 🇫🇷 Marseille — X1\n➡️ 🇳🇱 AZ Alkmaar — Win\n➡️ 🇧🇪 Anderlecht — Over 2.5\n➡️ 🇨🇾 Omonia Nicosia — BTTS\n➡️ 🇸🇮 Celje — Ambos tarjeta\n➡️ 🇵🇹 SC Braga — X2\n➡️ 🇪🇸 Getafe — Over 1.5\n➡️ 🇹🇷 Trabzonspor — Win\n➡️ 🇬🇪 Iberia 1999 — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bournemouth — Over 2.5\n➡️ 🇩🇪 Bayer Leverkusen — Win\n➡️ 🇮🇹 AC Milan — X1\n\n📈 Cuota @53,08 aprox.\n\n🍀 ¿La pintamos de verde? 👀💚",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "solo_en": [
+      "threads",
+      "instagram"
+    ],
+    "sel": [],
+    "cuotas": [],
+    "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
+    "nota": "patas: 1636297|Double Chance|Home/Draw · 1636221|Match Winner|Home · 1636214|Goals Over/Under|Over 2.5 · 1636313|Both Teams Score|Yes · 1636240|Ambos tarjeta|Sí · 1636391|Double Chance|Draw/Away · 1636417|Goals Over/Under|Over 1.5 · 1636477|Match Winner|Home · 1636425|Both Teams Score|Yes · 1636237|Goals Over/Under|Over 2.5 · 1636226|Match Winner|Home · 1636209|Double Chance|Home/Draw",
+    "redes": {
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "instagram": "18136580458764560",
+      "threads": "18617136373067649"
+    }
+  },
+  {
     "id": "2026-12-10-pick-claude-lugano",
     "fecha": "2026-12-10T13:30",
     "texto": "Otro pick europeo que nos gusta mucho 👀\n\n🇪🇺 Copenhague – Lugano · 18:45\n\n🍀 El Lugano marca @1,40\n🧠 Stake 4/10\n\n📊 El Lugano ha marcado en 9 de sus últimos 10 partidos europeos y en 8 de sus últimos 10 en total.\n\n🔞 Juega con cabeza",
@@ -7279,30 +7303,6 @@
       "instagram_reel": null,
       "instagram_story": null,
       "facebook": null
-    }
-  },
-  {
-    "id": "2026-12-10-combi-larga-b",
-    "fecha": "2026-12-10T12:31",
-    "texto": "💣 SEGUNDA COMBI LARGA DEL DÍA · 12 PARTIDOS 💣\n\n➡️ 🇫🇷 Marseille — X1\n➡️ 🇳🇱 AZ Alkmaar — Win\n➡️ 🇧🇪 Anderlecht — Over 2.5\n➡️ 🇨🇾 Omonia Nicosia — BTTS\n➡️ 🇸🇮 Celje — Ambos tarjeta\n➡️ 🇵🇹 SC Braga — X2\n➡️ 🇪🇸 Getafe — Over 1.5\n➡️ 🇹🇷 Trabzonspor — Win\n➡️ 🇬🇪 Iberia 1999 — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bournemouth — Over 2.5\n➡️ 🇩🇪 Bayer Leverkusen — Win\n➡️ 🇮🇹 AC Milan — X1\n\n📈 Cuota @53,08 aprox.\n💶 10€ → 531€\n\n🍀 ¿La pintamos de verde? 👀💚",
-    "texto_threads": "💣 SEGUNDA COMBI LARGA DEL DÍA · 12 PARTIDOS 💣\n\n➡️ 🇫🇷 Marseille — X1\n➡️ 🇳🇱 AZ Alkmaar — Win\n➡️ 🇧🇪 Anderlecht — Over 2.5\n➡️ 🇨🇾 Omonia Nicosia — BTTS\n➡️ 🇸🇮 Celje — Ambos tarjeta\n➡️ 🇵🇹 SC Braga — X2\n➡️ 🇪🇸 Getafe — Over 1.5\n➡️ 🇹🇷 Trabzonspor — Win\n➡️ 🇬🇪 Iberia 1999 — BTTS\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Bournemouth — Over 2.5\n➡️ 🇩🇪 Bayer Leverkusen — Win\n➡️ 🇮🇹 AC Milan — X1\n\n📈 Cuota @53,08 aprox.\n\n🍀 ¿La pintamos de verde? 👀💚",
-    "foto": null,
-    "origen": "bot",
-    "directo": true,
-    "solo_en": [
-      "threads",
-      "instagram"
-    ],
-    "sel": [],
-    "cuotas": [],
-    "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
-    "nota": "patas: 1636297|Double Chance|Home/Draw · 1636221|Match Winner|Home · 1636214|Goals Over/Under|Over 2.5 · 1636313|Both Teams Score|Yes · 1636240|Ambos tarjeta|Sí · 1636391|Double Chance|Draw/Away · 1636417|Goals Over/Under|Over 1.5 · 1636477|Match Winner|Home · 1636425|Both Teams Score|Yes · 1636237|Goals Over/Under|Over 2.5 · 1636226|Match Winner|Home · 1636209|Double Chance|Home/Draw",
-    "redes": {
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null,
-      "instagram": "18136580458764560",
-      "threads": "18617136373067649"
     }
   },
   {
@@ -7762,22 +7762,6 @@
     ]
   },
   {
-    "id": "2026-12-12-pick-seguro-3",
-    "fecha": "2026-12-12T12:30",
-    "texto": "Este lo tenemos claro 🔥\n\n🇫🇷 Paris Saint Germain – Paris FC · 17:15\n\n🍀 Pierre Lees-Melou: 1+ tiro @1,44\n🧠 Stake 4/10\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1552852|Away Player Shots|Pierre Lees-Melou - 1"
-    ],
-    "cuotas": [
-      1.44
-    ],
-    "rehecho_bajas": true,
-    "forzar": false
-  },
-  {
     "id": "2026-12-11-escalera",
     "fecha": "2026-12-11T12:40",
     "texto": "🪜 Reto escalera · Día 1/7\n\nEl lunes se nos escapó el día 3. Borrón y cuenta nueva: otra vez desde 20€ 💪\n\n🇫🇷 Auxerre – Toulouse · 20:45\n\n🍀 El Auxerre saca 4 o más córners\n\n👨‍💻 En casa lo ha hecho en 7 de sus últimos 10.\n👨‍💻 El Toulouse fuera concede 4 o más en 9 de sus últimos 10.\n\n📈 Cuota @1,67\n💶 20,00€ → 33,40€\n\n🔔 Activad las notificaciones 👀",
@@ -7839,96 +7823,6 @@
     }
   },
   {
-    "id": "2026-12-11-pick-claude-hamburgo-mas25",
-    "fecha": "2026-12-11T16:30",
-    "texto": "Otro pick para la noche 👀\n\n🇩🇪 Hamburgo – Schalke · 20:30\n\n🍀 Más de 2,5 goles @1,80\n🧠 Stake 2/10\n\n📊 En 8 de los últimos 10 partidos del Schalke fuera hubo más de 2,5 goles.\n📊 El Schalke encaja 2,5 goles por partido fuera de casa.\n\n🔞 Juega con cabeza",
-    "sel": [
-      "1575253|Goals Over/Under|Over 2.5"
-    ],
-    "cuotas": [
-      1.8
-    ],
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación",
-    "prob_estimada": 0.6,
-    "foto_tg": "publicaciones/media/2026-12-11-pick-claude-hamburgo-mas25.tg.jpg",
-    "enviado": "2026-12-11T16:30",
-    "mensaje_id": 828,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
-    "id": "2026-12-11-pick-claude-masini",
-    "fecha": "2026-12-11T19:30",
-    "texto": "Con la alineación confirmada ✅\n\n🇮🇹 Udinese – Frosinone · 20:45\n\n🍀 Patrizio Masini (Frosinone): 2 o más faltas @1,67\n🧠 Stake 3/10\n\n📊 Ha hecho 2 o más faltas en 10 de sus 11 partidos con el Frosinone esta temporada.\n\n🔞 Juega con cabeza",
-    "sel": [
-      "1550236|Player Fouls Committed|Patrizio Masini - 2"
-    ],
-    "cuotas": [
-      1.67
-    ],
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación",
-    "prob_estimada": 0.8,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    },
-    "foto_tg": "publicaciones/media/2026-12-11-pick-claude-masini.tg.jpg",
-    "enviado": "2026-12-11T20:20",
-    "mensaje_id": 829
-  },
-  {
-    "id": "2026-12-11-pick-claude-monterisi",
-    "fecha": "2026-12-11T19:35",
-    "texto": "Otro del mismo partido, también confirmado ✅\n\n🇮🇹 Udinese – Frosinone · 20:45\n\n🍀 Ilario Monterisi (Frosinone): 2 o más faltas @1,40\n🧠 Stake 3/10\n\n📊 Lo ha cumplido en 8 de sus últimos 10 de la Serie A, y fuera en los 3 (4, 5 y 3 faltas).\n\n🔞 Juega con cabeza",
-    "sel": [
-      "1550236|Player Fouls Committed|Ilario Monterisi - 2"
-    ],
-    "cuotas": [
-      1.4
-    ],
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación",
-    "prob_estimada": 0.75,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    },
-    "foto_tg": "publicaciones/media/2026-12-11-pick-claude-monterisi.tg.jpg",
-    "enviado": "2026-12-11T20:20",
-    "mensaje_id": 830
-  },
-  {
     "id": "2026-12-11-pick-tip-1",
     "fecha": "2026-12-11T13:42",
     "texto": "Pick que no podía faltar hoy ⚽\n\n🍀 Más de 2,5 goles en el partido @1,61\n\n⚽ Wisla Plock – Rakow Czestochowa · hoy 18:00\n\n👨‍💻 El Wisla Plock llega en buena dinámica en casa, con cuatro partidos sin perder de sus últimos cinco, y suele salir a proponer\n👨‍💻 El Raków es de los equipos con más pegada de la Ekstraklasa y viene de ganar sus dos últimos partidos\n👨‍💻 Dos equipos que buscan la portería rival invitan a un partido abierto con varios goles\n\n🧠 Stake 3/10",
@@ -7972,20 +7866,34 @@
     "caducada": "fuera de las 5 grandes"
   },
   {
-    "id": "2026-12-12-pick-seguro-2",
-    "fecha": "2026-12-12T18:00",
-    "texto": "Os dejo el pick, familia 👇\n\n🇮🇹 Cagliari – Venezia · 15:00\n\n🍀 Kike Perez: 2+ faltas @1,44\n🧠 Stake 4/10\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
+    "id": "2026-12-11-pick-claude-hamburgo-mas25",
+    "fecha": "2026-12-11T16:30",
+    "texto": "Otro pick para la noche 👀\n\n🇩🇪 Hamburgo – Schalke · 20:30\n\n🍀 Más de 2,5 goles @1,80\n🧠 Stake 2/10\n\n📊 En 8 de los últimos 10 partidos del Schalke fuera hubo más de 2,5 goles.\n📊 El Schalke encaja 2,5 goles por partido fuera de casa.\n\n🔞 Juega con cabeza",
     "sel": [
-      "1550228|Player Fouls Committed|Kike Perez - 2"
+      "1575253|Goals Over/Under|Over 2.5"
     ],
     "cuotas": [
-      1.44
+      1.8
     ],
-    "rehecho_bajas": true,
-    "forzar": false
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación",
+    "prob_estimada": 0.6,
+    "foto_tg": "publicaciones/media/2026-12-11-pick-claude-hamburgo-mas25.tg.jpg",
+    "enviado": "2026-12-11T16:30",
+    "mensaje_id": 828,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-11-pick-tip-2",
@@ -8048,6 +7956,66 @@
     "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   },
   {
+    "id": "2026-12-11-pick-claude-masini",
+    "fecha": "2026-12-11T19:30",
+    "texto": "Con la alineación confirmada ✅\n\n🇮🇹 Udinese – Frosinone · 20:45\n\n🍀 Patrizio Masini (Frosinone): 2 o más faltas @1,67\n🧠 Stake 3/10\n\n📊 Ha hecho 2 o más faltas en 10 de sus 11 partidos con el Frosinone esta temporada.\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1550236|Player Fouls Committed|Patrizio Masini - 2"
+    ],
+    "cuotas": [
+      1.67
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación",
+    "prob_estimada": 0.8,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    },
+    "foto_tg": "publicaciones/media/2026-12-11-pick-claude-masini.tg.jpg",
+    "enviado": "2026-12-11T20:20",
+    "mensaje_id": 829
+  },
+  {
+    "id": "2026-12-11-pick-claude-monterisi",
+    "fecha": "2026-12-11T19:35",
+    "texto": "Otro del mismo partido, también confirmado ✅\n\n🇮🇹 Udinese – Frosinone · 20:45\n\n🍀 Ilario Monterisi (Frosinone): 2 o más faltas @1,40\n🧠 Stake 3/10\n\n📊 Lo ha cumplido en 8 de sus últimos 10 de la Serie A, y fuera en los 3 (4, 5 y 3 faltas).\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1550236|Player Fouls Committed|Ilario Monterisi - 2"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación",
+    "prob_estimada": 0.75,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    },
+    "foto_tg": "publicaciones/media/2026-12-11-pick-claude-monterisi.tg.jpg",
+    "enviado": "2026-12-11T20:20",
+    "mensaje_id": 830
+  },
+  {
     "id": "2026-12-11-verde-auto-2026-12-11-pick-claude-monterisi",
     "fecha": "2026-12-11T21:29",
     "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Ilario Monterisi (Frosinone): 2 o más faltas\n\n📈 Cuota @1,40\n\n¿Quién la llevaba? 👇💚",
@@ -8069,6 +8037,22 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-12-pick-seguro-3",
+    "fecha": "2026-12-12T12:30",
+    "texto": "Este lo tenemos claro 🔥\n\n🇫🇷 Paris Saint Germain – Paris FC · 17:15\n\n🍀 Pierre Lees-Melou: 1+ tiro @1,44\n🧠 Stake 4/10\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552852|Away Player Shots|Pierre Lees-Melou - 1"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "rehecho_bajas": true,
+    "forzar": false
   },
   {
     "id": "2026-12-12-pick-claude-ambos-dortmund",
@@ -8133,6 +8117,26 @@
     "prob_estimada": 0.78
   },
   {
+    "id": "2026-12-12-pick-claude-frankfurt",
+    "fecha": "2026-12-12T15:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇩🇪 Borussia Mönchengladbach – Eintracht Frankfurt · 18:30\n\n🍀 Eintracht Frankfurt o empate @1,40\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1575249|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
+    "prob_estimada": 0.78
+  },
+  {
     "id": "2026-12-12-pick-claude-leesmelou",
     "fecha": "2026-12-12T16:00",
     "texto": "Con la alineación confirmada ✅\n\n🇫🇷 Paris Saint Germain – Paris FC · 17:15\n\n🍀 Pierre Lees-Melou (Paris FC): 1 o más tiros @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
@@ -8153,14 +8157,52 @@
     "prob_estimada": 0.84
   },
   {
-    "id": "2026-12-12-pick-claude-frankfurt",
-    "fecha": "2026-12-12T15:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n\n🇩🇪 Borussia Mönchengladbach – Eintracht Frankfurt · 18:30\n\n🍀 Eintracht Frankfurt o empate @1,40\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "id": "2026-12-12-pick-seguro-2",
+    "fecha": "2026-12-12T18:00",
+    "texto": "Os dejo el pick, familia 👇\n\n🇮🇹 Cagliari – Venezia · 15:00\n\n🍀 Kike Perez: 2+ faltas @1,44\n🧠 Stake 4/10\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
     "sel": [
-      "1575249|Double Chance|Draw/Away"
+      "1550228|Player Fouls Committed|Kike Perez - 2"
     ],
     "cuotas": [
-      1.4
+      1.44
+    ],
+    "rehecho_bajas": true,
+    "forzar": false
+  },
+  {
+    "id": "2026-12-13-pick-claude-bournemouth",
+    "fecha": "2026-12-13T12:15",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal – Bournemouth · 15:00\n\n🍀 Bournemouth marca @1,57\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1557507|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.57
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
+    "prob_estimada": 0.78
+  },
+  {
+    "id": "2026-12-13-pick-claude-doble-gol1t",
+    "fecha": "2026-12-13T12:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n\nDoble del día, dos que vemos muy claros 🍀\n\n🇩🇪 Mainz – Friburgo · 15:30 → Gol en la 1.ª parte @1,33\n🇫🇷 Rennes – Mónaco · 17:15 → Gol en la 1.ª parte @1,28\n\n🍀 Cuota total @1,70\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1575252|Goals Over/Under First Half|Over 0.5",
+      "1552853|Goals Over/Under First Half|Over 0.5"
+    ],
+    "cuotas": [
+      1.33,
+      1.28
     ],
     "foto": null,
     "origen": "claude",
@@ -8191,48 +8233,6 @@
     "sin_instagram": true,
     "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
     "prob_estimada": 0.85
-  },
-  {
-    "id": "2026-12-13-pick-claude-doble-gol1t",
-    "fecha": "2026-12-13T12:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n\nDoble del día, dos que vemos muy claros 🍀\n\n🇩🇪 Mainz – Friburgo · 15:30 → Gol en la 1.ª parte @1,33\n🇫🇷 Rennes – Mónaco · 17:15 → Gol en la 1.ª parte @1,28\n\n🍀 Cuota total @1,70\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
-    "sel": [
-      "1575252|Goals Over/Under First Half|Over 0.5",
-      "1552853|Goals Over/Under First Half|Over 0.5"
-    ],
-    "cuotas": [
-      1.33,
-      1.28
-    ],
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
-    "prob_estimada": 0.78
-  },
-  {
-    "id": "2026-12-13-pick-claude-bournemouth",
-    "fecha": "2026-12-13T12:15",
-    "texto": "Pick de hoy, con datos detrás 📊\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal – Bournemouth · 15:00\n\n🍀 Bournemouth marca @1,57\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
-    "sel": [
-      "1557507|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.57
-    ],
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
-    "prob_estimada": 0.78
   },
   {
     "id": "2026-12-13-pick-claude-quansah",
