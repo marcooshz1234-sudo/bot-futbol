@@ -7913,7 +7913,14 @@
     ],
     "sin_instagram": true,
     "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación",
-    "prob_estimada": 0.75
+    "prob_estimada": 0.75,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-11-pick-tip-1",
