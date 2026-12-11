@@ -5351,14 +5351,14 @@
   },
   "2026-12-12": {
     "dia": "2026-12-12",
-    "total": 1,
+    "total": 2,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 1,
+      "pendiente": 2,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 1
+      "sin_resolver": 2
     },
     "combis": [
       {
@@ -5366,13 +5366,19 @@
         "titulo": "🎰 COMBI POR 31,12 🎰",
         "estado": "pendiente",
         "cuota": 31.12
+      },
+      {
+        "id": "2026-12-12-loca-th-0040-ganaambos",
+        "titulo": "👑⚽ GANA Y AMBOS MARCAN 👑⚽",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 7
+      "total": 11
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 31,12 🎰 · 31,12 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 31,12 🎰 · 31,12 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
   }
 }
