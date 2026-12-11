@@ -5312,22 +5312,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/101998",
-   "fecha": "2026-12-09T09:26",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-09T09:27",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__101998.jpg"
-  },
-  {
-   "id": "-1001550157115/102000",
-   "fecha": "2026-12-09T10:01",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-09T10:02",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102000.jpg"
-  },
-  {
    "id": "-1001550157115/101999",
    "fecha": "2026-12-09T10:01",
    "texto": "",
@@ -6811,6 +6795,21 @@
    "foto": true,
    "visto": "2026-12-11T19:43",
    "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102201.jpg"
+  },
+  {
+   "id": "-1001550157115/102203",
+   "fecha": "2026-12-11T21:25",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-11T21:25",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102203.jpg"
+  },
+  {
+   "id": "-1001550157115/102202",
+   "fecha": "2026-12-11T21:25",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-11T21:25"
   }
  ],
  "MisterBasquet 🏀": [
@@ -17997,36 +17996,6 @@
  ],
  "ENZO TIPSTER🇦🇷": [
   {
-   "id": "-1002819019921/7013",
-   "fecha": "2026-12-02T07:41",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-02T07:42",
-   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7013.jpg"
-  },
-  {
-   "id": "-1002819019921/7015",
-   "fecha": "2026-12-02T07:43",
-   "texto": "👆LO HICE DE NUEVO. ✅\n\nDía tras día estamos acertandolo todo y lo demuestro con ustedes por el canal. \n\n💰Hoy volvimos a ganar mucho dinero. 3/3 en el grupo melbet y stake 10 en el VIP acertado.\n\n\nGracias por el apoyo y vamos por más victorias juntos.",
-   "foto": false,
-   "visto": "2026-12-02T07:54"
-  },
-  {
-   "id": "-1002819019921/7021",
-   "fecha": "2026-12-02T07:48",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-02T07:54",
-   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7021.jpg"
-  },
-  {
-   "id": "-1002819019921/7020",
-   "fecha": "2026-12-02T07:48",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-02T07:54"
-  },
-  {
    "id": "-1002819019921/7022",
    "fecha": "2026-12-02T07:51",
    "texto": "💭 Yo no hablo. Hablan mis resultados. Victorias contundentes y mucho trabajo detrás.\n\n🧠 No todo es color de rosa: días buenos + días malos = resultados.",
@@ -19482,6 +19451,36 @@
    "texto": "👆últimas plazas y cierro",
    "foto": false,
    "visto": "2026-12-11T20:29"
+  },
+  {
+   "id": "-1002819019921/7227",
+   "fecha": "2026-12-11T21:17",
+   "texto": "SE GANÓ EN SOLO 10 MINUTOS DE JUEGO😂",
+   "foto": true,
+   "visto": "2026-12-11T21:25",
+   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7227.jpg"
+  },
+  {
+   "id": "-1002819019921/7226",
+   "fecha": "2026-12-11T21:17",
+   "texto": "✅✅✅✅✅✅✅✅",
+   "foto": false,
+   "visto": "2026-12-11T21:25"
+  },
+  {
+   "id": "-1002819019921/7228",
+   "fecha": "2026-12-11T21:18",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-11T21:25",
+   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7228.jpg"
+  },
+  {
+   "id": "-1002819019921/7229",
+   "fecha": "2026-12-11T21:24",
+   "texto": "✅✅✅✅✅✅✅✅",
+   "foto": false,
+   "visto": "2026-12-11T21:25"
   }
  ],
  "Rayan Stakes Daily": [
