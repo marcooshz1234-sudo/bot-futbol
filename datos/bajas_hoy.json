@@ -26500,9 +26500,85 @@
     "tipo": "Questionable",
     "motivo": "Injury"
    }
-  ]
+  ],
+  "1552258": [
+   {
+    "equipo": 207,
+    "jugador": "A. Engwanda",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 207,
+    "jugador": "V. Jensen",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 207,
+    "jugador": "M. Jonathans",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 207,
+    "jugador": "N. Ohio",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 205,
+    "jugador": "R. Bayram",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 205,
+    "jugador": "M. Branderhorst",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 205,
+    "jugador": "E. Michut",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 205,
+    "jugador": "O. Romeny",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 205,
+    "jugador": "D. Sinkgraven",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 205,
+    "jugador": "L. Zeefuik",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 205,
+    "jugador": "P. Brittijn",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 205,
+    "jugador": "Y. Oukili",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   }
+  ],
+  "1573671": [],
+  "1575566": []
  },
- "ultima": "2026-12-11T10:19:30.652002+01:00",
+ "ultima": "2026-12-11T10:53:27.354753+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
