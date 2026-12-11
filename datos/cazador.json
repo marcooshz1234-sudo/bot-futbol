@@ -95,7 +95,18 @@
    "justa": 1.81,
    "ev": 0.019,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
+  },
+  {
+   "local": "Ospitaletto",
+   "visitante": "Giana Erminio",
+   "inicio": "2026-12-12T17:30",
+   "texto": "Más de 1,5 goles en la 2ª parte del Ospitaletto–Giana Erminio",
+   "cuota": 2.2,
+   "justa": 2.19,
+   "ev": 0.005,
+   "fuente": "las otras casas",
+   "edad_h": 7.0
   },
   {
    "local": "Corvinul Hunedoara",
@@ -106,7 +117,18 @@
    "justa": 2.16,
    "ev": -0.004,
    "fuente": "las otras casas",
-   "edad_h": 6.5
+   "edad_h": 7.0
+  },
+  {
+   "local": "Ospitaletto",
+   "visitante": "Giana Erminio",
+   "inicio": "2026-12-12T17:30",
+   "texto": "Giana Erminio marca",
+   "cuota": 1.73,
+   "justa": 1.74,
+   "ev": -0.008,
+   "fuente": "las otras casas",
+   "edad_h": 7.0
   },
   {
    "local": "Lumezzane",
@@ -117,7 +139,18 @@
    "justa": 1.85,
    "ev": -0.011,
    "fuente": "las otras casas",
-   "edad_h": 6.5
+   "edad_h": 7.0
+  },
+  {
+   "local": "Renate",
+   "visitante": "PRO Vercelli",
+   "inicio": "2026-12-12T17:30",
+   "texto": "Ambos marcan en Renate–PRO Vercelli",
+   "cuota": 1.8,
+   "justa": 1.82,
+   "ev": -0.013,
+   "fuente": "las otras casas",
+   "edad_h": 7.0
   },
   {
    "local": "Almeria",
@@ -128,11 +161,22 @@
    "justa": 1.46,
    "ev": -0.016,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
+  },
+  {
+   "local": "Renate",
+   "visitante": "PRO Vercelli",
+   "inicio": "2026-12-12T17:30",
+   "texto": "Renate marca 2 o más",
+   "cuota": 1.8,
+   "justa": 1.83,
+   "ev": -0.019,
+   "fuente": "las otras casas",
+   "edad_h": 7.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-11T11:21",
+  "hora": "2026-12-11T11:51",
   "revisadas": 0,
   "mejor": null
  },
