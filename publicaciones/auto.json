@@ -28750,8 +28750,8 @@
       "1570486|Match Winner|Away"
     ],
     "cuotas": [
-      2.3,
-      2.15,
+      2.25,
+      2.25,
       1.85,
       1.91
     ],
@@ -28793,7 +28793,8 @@
         }
       ],
       "lema": "¿QUIÉN SE APUNTA?"
-    }
+    },
+    "cuotas_revisadas": "2026-12-11T07:34"
   },
   {
     "id": "2026-12-11-pick-seguro",

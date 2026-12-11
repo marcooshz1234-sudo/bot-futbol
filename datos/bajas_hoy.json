@@ -25716,9 +25716,57 @@
    }
   ],
   "1575563": [],
-  "1576560": []
+  "1576560": [],
+  "1563332": [],
+  "1563329": [
+   {
+    "equipo": 59,
+    "jugador": "A. McCann",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 59,
+    "jugador": "Pol Valentín",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 59,
+    "jugador": "O. Offiah",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 70,
+    "jugador": "L. Ayling",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   }
+  ],
+  "1563330": [
+   {
+    "equipo": 38,
+    "jugador": "K. Diatta",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 38,
+    "jugador": "N. Chikovani",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 72,
+    "jugador": "K. Poku",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   }
+  ],
+  "1565328": []
  },
- "ultima": "2026-12-11T07:01:15.008674+01:00",
+ "ultima": "2026-12-11T07:34:42.147988+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
