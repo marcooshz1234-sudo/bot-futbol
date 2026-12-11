@@ -28797,71 +28797,6 @@
     "cuotas_revisadas": "2026-12-11T07:34"
   },
   {
-    "id": "2026-12-11-loca-th-0930-x100",
-    "fecha": "2026-12-11T09:30",
-    "texto": "🤑 LA CENTENARIA x102 🤑\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Hamburger SV gana una parte\n✅ Hamburger SV marca en las dos partes\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +4,5 córners\n✅ Frosinone marca 2+\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ Auxerre +3,5 córners\n✅ Ambos marcan\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Fernando Nino marca\n\n💰 CUOTA 102 aprox. · 10€ → 1.022€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1575253|To Win Either Half|Home",
-      "1575253|To Score In Both Halves By Teams|Home",
-      "1550236|Home Corners Over/Under|Over 4.5",
-      "1550236|Total - Away|Over 1.5",
-      "1552847|Home Corners Over/Under|Over 3.5",
-      "1552847|Both Teams Score|Yes",
-      "1570486|Anytime Goal Scorer|Fernando Nino"
-    ],
-    "cuotas": [
-      1.67,
-      3.25,
-      1.73,
-      1.73,
-      1.67,
-      1.67,
-      3.25
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 102.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-11-loca-th-1000-x50",
-    "fecha": "2026-12-11T10:00",
-    "texto": "🎰 LA DE x76,71 🎰\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Gana el Hamburger SV\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +4,5 córners\n✅ Frosinone marca 2+\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ Auxerre +3,5 córners\n✅ Auxerre o empate\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Elche marca 2+\n\n💰 CUOTA 76,71 aprox. · 10€ → 767€\n👇 ¿Cuál quitaríais? 👇",
-    "sel": [
-      "1575253|Match Winner|Home",
-      "1550236|Home Corners Over/Under|Over 4.5",
-      "1550236|Total - Away|Over 1.5",
-      "1552847|Home Corners Over/Under|Over 3.5",
-      "1552847|Double Chance|Home/Draw",
-      "1570486|Total - Home|Over 1.5"
-    ],
-    "cuotas": [
-      2.25,
-      1.73,
-      1.73,
-      1.67,
-      1.91,
-      3.25
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 76.71,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-11T08:30"
-  },
-  {
     "id": "2026-12-11-pick-seguro",
     "fecha": "2026-12-11T10:30",
     "texto": "Vamos con otro pick 🍀\n\n🇫🇷 Auxerre – Toulouse · 20:45\n\n🍀 Auxerre marca @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Auxerre ha marcado en 8 de sus últimos 10.\n👨‍💻 El Toulouse ha encajado en 8 de sus últimos 10.\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza",
@@ -28874,213 +28809,6 @@
     "cuotas": [
       1.4
     ]
-  },
-  {
-    "id": "2026-12-11-loca-th-1030-x50",
-    "fecha": "2026-12-11T10:30",
-    "texto": "🎰 COMBI x55,69 🎰\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Hamburger SV gana una parte\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +4,5 córners\n✅ Frosinone marca 2+\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ Auxerre +3,5 córners\n✅ Auxerre o empate\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Elche marca 2+\n\n💰 CUOTA 55,69 aprox. · 10€ → 557€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1575253|To Win Either Half|Home",
-      "1550236|Home Corners Over/Under|Over 4.5",
-      "1550236|Total - Away|Over 1.5",
-      "1552847|Home Corners Over/Under|Over 3.5",
-      "1552847|Double Chance|Home/Draw",
-      "1570486|Total - Home|Over 1.5"
-    ],
-    "cuotas": [
-      1.67,
-      1.73,
-      1.73,
-      1.67,
-      1.91,
-      3.25
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 55.69,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-11-loca-th-1100-x500",
-    "fecha": "2026-12-11T11:00",
-    "texto": "🧨 COMBI x241 🧨\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Gana el Frosinone\n✅ Frosinone marca en las dos partes\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ +9,5 córners\n✅ Auxerre o empate\n✅ Cameron Archer marca\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Sevilla +4,5 córners\n✅ Elche marca 2+\n\n💰 CUOTA 241 aprox. · 10€ → 2.409€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1550236|Match Winner|Away",
-      "1550236|To Score In Both Halves By Teams|Away",
-      "1552847|Corners Over Under|Over 9.5",
-      "1552847|Double Chance|Home/Draw",
-      "1552847|Anytime Goal Scorer|Cameron Archer",
-      "1570486|Away Corners Over/Under|Over 4.5",
-      "1570486|Total - Home|Over 1.5"
-    ],
-    "cuotas": [
-      2.25,
-      2.62,
-      2.1,
-      1.91,
-      3.0,
-      2.2,
-      3.25
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 241.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-11T09:35"
-  },
-  {
-    "id": "2026-12-11-loca-th-1130-reto",
-    "fecha": "2026-12-11T11:30",
-    "texto": "💶 RETO: DE 1€ A 627€ 💶\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +5,5 córners\n✅ Frosinone marca en las dos partes\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ +9,5 córners\n✅ Auxerre gana una parte\n✅ Cameron Archer marca\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Gana el Sevilla y ambos marcan\n✅ Fernando Nino marca\n\n💰 CUOTA 627 aprox. · 1€ → 627€\n👇 ¿Cuál quitaríais? 👇",
-    "sel": [
-      "1550236|Home Corners Over/Under|Over 5.5",
-      "1550236|To Score In Both Halves By Teams|Away",
-      "1552847|Corners Over Under|Over 9.5",
-      "1552847|To Win Either Half|Home",
-      "1552847|Anytime Goal Scorer|Cameron Archer",
-      "1570486|Results/Both Teams Score|Away/Yes",
-      "1570486|Anytime Goal Scorer|Fernando Nino"
-    ],
-    "cuotas": [
-      2.1,
-      2.62,
-      2.1,
-      2.25,
-      3.0,
-      4.0,
-      3.25
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 627.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
-  },
-  {
-    "id": "2026-12-11-loca-th-1200-x500",
-    "fecha": "2026-12-11T12:00",
-    "texto": "🧨 LA LOCURA DE x409 🧨\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Hamburger SV marca en las dos partes\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Frosinone más córners\n✅ Frosinone marca en las dos partes\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ +9 córners\n✅ Gana el Auxerre\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Elche marca 2+\n\n💰 CUOTA 409 aprox. · 10€ → 4.094€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1575253|To Score In Both Halves By Teams|Home",
-      "1550236|Corners 1x2|Away",
-      "1550236|To Score In Both Halves By Teams|Away",
-      "1552847|Corners Over Under|Over 9",
-      "1552847|Match Winner|Home",
-      "1570486|Total - Home|Over 1.5"
-    ],
-    "cuotas": [
-      3.25,
-      2.0,
-      2.62,
-      1.9,
-      4.2,
-      3.25
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 409.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-11-pick-seguro-3",
-    "fecha": "2026-12-11T12:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇮🇹 Udinese – Frosinone · 20:45\n\n🍀 Frosinone gana una parte @1,57\n🧠 Stake 3/10\n\n👨‍💻 El Udinese solo ha ganado 1 de sus últimos 5.\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1550236|To Win Either Half|Away"
-    ],
-    "cuotas": [
-      1.57
-    ]
-  },
-  {
-    "id": "2026-12-11-loca-th-1230-reto",
-    "fecha": "2026-12-11T12:30",
-    "texto": "💶 RETO: DE 1€ A 531€ 💶\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Gana el Hamburger SV\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Frosinone más córners\n✅ Gana el Frosinone\n✅ Frosinone marca en las dos partes\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ +9,5 córners\n✅ Auxerre gana una parte\n✅ Cameron Archer marca\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Fernando Nino marca\n\n💰 CUOTA 531 aprox. · 1€ → 531€\n👇 ¿Cuál quitaríais? 👇",
-    "sel": [
-      "1575253|Match Winner|Home",
-      "1550236|Corners 1x2|Away",
-      "1550236|Match Winner|Away",
-      "1550236|To Score In Both Halves By Teams|Away",
-      "1552847|Corners Over Under|Over 9.5",
-      "1552847|To Win Either Half|Home",
-      "1552847|Anytime Goal Scorer|Cameron Archer",
-      "1570486|Anytime Goal Scorer|Fernando Nino"
-    ],
-    "cuotas": [
-      2.3,
-      2.0,
-      2.15,
-      2.62,
-      2.1,
-      2.25,
-      3.0,
-      3.25
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 531.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-11-loca-th-1300-x50",
-    "fecha": "2026-12-11T13:00",
-    "texto": "🧨 COMBI x29,88 🧨\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Hamburger SV marca en las dos partes\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +4,5 córners\n✅ Frosinone marca 2+\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ +9 córners\n✅ Ambos marcan\n\n💰 CUOTA 29,88 aprox. · 10€ → 299€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1575253|To Score In Both Halves By Teams|Home",
-      "1550236|Home Corners Over/Under|Over 4.5",
-      "1550236|Total - Away|Over 1.5",
-      "1552847|Corners Over Under|Over 9",
-      "1552847|Both Teams Score|Yes"
-    ],
-    "cuotas": [
-      3.25,
-      1.73,
-      1.73,
-      1.9,
-      1.67
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 29.88,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
   },
   {
     "id": "2026-12-11-combi-tres",
@@ -29098,179 +28826,6 @@
       1.44
     ],
     "solo_redes": true
-  },
-  {
-    "id": "2026-12-11-loca-th-1400-x500",
-    "fecha": "2026-12-11T14:00",
-    "texto": "🎰 LA LOCURA DE x639 🎰\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Hamburger SV marca en las dos partes\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +5,5 córners\n✅ Frosinone marca en las dos partes\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ Auxerre o empate\n✅ +9,5 córners\n✅ Cameron Archer marca\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Gana el Sevilla y ambos marcan\n\n💰 CUOTA 639 aprox. · 10€ → 6.395€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1575253|To Score In Both Halves By Teams|Home",
-      "1550236|Home Corners Over/Under|Over 5.5",
-      "1550236|To Score In Both Halves By Teams|Away",
-      "1552847|Double Chance|Home/Draw",
-      "1552847|Corners Over Under|Over 9.5",
-      "1552847|Anytime Goal Scorer|Cameron Archer",
-      "1570486|Results/Both Teams Score|Away/Yes"
-    ],
-    "cuotas": [
-      3.25,
-      2.1,
-      2.62,
-      1.91,
-      2.1,
-      3.0,
-      4.0
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 639.0,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
-  },
-  {
-    "id": "2026-12-11-loca-th-1430-escudos",
-    "fecha": "2026-12-11T14:30",
-    "texto": "💥 COMBI AUXERRE – TOULOUSE 💥\n\n⭐ Auxerre vs Toulouse · 20:45\n\n✅ 🥅 Auxerre marca\n✅ 🏹 Casper Tengstedt: 3+ tiros\n✅ 👑 Toulouse gana una parte\n✅ ⏱️ +1,5 goles en la 2ª parte del Auxerre–Toulouse\n\n🎯 CUOTA 5,46 aprox. 💎 10€ → 54,60€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1552847|Total - Home|Over 0.5",
-      "1552847|Away Player Shots|Casper Tengstedt - 3",
-      "1552847|To Win Either Half|Away",
-      "1552847|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.4,
-      1.44,
-      1.44,
-      1.91
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Auxerre",
-      "visitante": "Toulouse",
-      "id_l": 108,
-      "id_v": 96,
-      "logo_l": "https://media.api-sports.io/football/teams/108.png",
-      "logo_v": "https://media.api-sports.io/football/teams/96.png",
-      "fecha": "2026-12-11T20:45",
-      "liga": "Ligue 1"
-    },
-    "cuota_total": 5.46,
-    "cuota_calculada": true,
-    "cuota_bet365": 5.46,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-11-loca-th-1500-escudos",
-    "fecha": "2026-12-11T15:00",
-    "texto": "💥 COMBI UDINESE – FROSINONE 💥\n\n⭐ Udinese vs Frosinone · 20:45\n\n✅ 🦵 Ilario Monterisi comete 2+ faltas\n✅ 💨 Fares Ghedjemis: 3+ tiros\n✅ 🦁 Frosinone gana una parte\n✅ ⚽ Frosinone marca 2+\n\n🎯 CUOTA 4,84 aprox. 💎 10€ → 48,40€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1550236|Player Fouls Committed|Ilario Monterisi - 2",
-      "1550236|Away Player Shots|Fares Ghedjemis - 3",
-      "1550236|To Win Either Half|Away",
-      "1550236|Total - Away|Over 1.5"
-    ],
-    "cuotas": [
-      1.4,
-      1.44,
-      1.57,
-      1.73
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Udinese",
-      "visitante": "Frosinone",
-      "id_l": 494,
-      "id_v": 512,
-      "logo_l": "https://media.api-sports.io/football/teams/494.png",
-      "logo_v": "https://media.api-sports.io/football/teams/512.png",
-      "fecha": "2026-12-11T20:45",
-      "liga": "Serie A"
-    },
-    "cuota_total": 4.84,
-    "cuota_calculada": true,
-    "cuota_bet365": 4.84,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-11-loca-th-1530-escudos",
-    "fecha": "2026-12-11T15:30",
-    "texto": "⚡ COMBI AUXERRE – TOULOUSE ⚡\n\n⭐ Auxerre vs Toulouse · 20:45\n\n🚀 Auxerre marca\n💨 Casper Tengstedt: 3+ tiros\n⚡ Toulouse gana una parte\n💣 +1,5 goles en la 2ª parte del Auxerre–Toulouse\n\n🎯 CUOTA 5,46 aprox. 💎 10€ → 54,60€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1552847|Total - Home|Over 0.5",
-      "1552847|Away Player Shots|Casper Tengstedt - 3",
-      "1552847|To Win Either Half|Away",
-      "1552847|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.4,
-      1.44,
-      1.44,
-      1.91
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Auxerre",
-      "visitante": "Toulouse",
-      "id_l": 108,
-      "id_v": 96,
-      "logo_l": "https://media.api-sports.io/football/teams/108.png",
-      "logo_v": "https://media.api-sports.io/football/teams/96.png",
-      "fecha": "2026-12-11T20:45",
-      "liga": "Ligue 1"
-    },
-    "cuota_total": 5.46,
-    "cuota_calculada": true,
-    "cuota_bet365": 5.46,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-11-loca-th-1600-escudos",
-    "fecha": "2026-12-11T16:00",
-    "texto": "💥 COMBI AUXERRE – TOULOUSE 💥\n\n⭐ Auxerre vs Toulouse · 20:45\n\n☄️ Auxerre marca\n🏹 Casper Tengstedt: 3+ tiros\n🥇 Toulouse gana una parte\n🔥 +1,5 goles en la 2ª parte del Auxerre–Toulouse\n\n🎯 CUOTA 5,46 aprox. 💎 10€ → 54,60€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1552847|Total - Home|Over 0.5",
-      "1552847|Away Player Shots|Casper Tengstedt - 3",
-      "1552847|To Win Either Half|Away",
-      "1552847|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.4,
-      1.44,
-      1.44,
-      1.91
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Auxerre",
-      "visitante": "Toulouse",
-      "id_l": 108,
-      "id_v": 96,
-      "logo_l": "https://media.api-sports.io/football/teams/108.png",
-      "logo_v": "https://media.api-sports.io/football/teams/96.png",
-      "fecha": "2026-12-11T20:45",
-      "liga": "Ligue 1"
-    },
-    "cuota_total": 5.46,
-    "cuota_calculada": true,
-    "cuota_bet365": 5.46,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
   },
   {
     "id": "2026-12-11-loca-th-1630-escudos",
@@ -29343,41 +28898,6 @@
     "enlace_telegram": true
   },
   {
-    "id": "2026-12-11-loca-th-1730-escudos",
-    "fecha": "2026-12-11T17:30",
-    "texto": "🚨 COMBI UDINESE – FROSINONE 🚨\n\n⭐ Udinese vs Frosinone · 20:45\n\n✅ 🦵 Ilario Monterisi comete 2+ faltas\n✅ 💨 Fares Ghedjemis: 3+ tiros\n✅ 🦁 Frosinone gana una parte\n✅ ☄️ Frosinone marca 2+\n\n🎯 CUOTA 4,84 aprox. 💎 10€ → 48,40€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1550236|Player Fouls Committed|Ilario Monterisi - 2",
-      "1550236|Away Player Shots|Fares Ghedjemis - 3",
-      "1550236|To Win Either Half|Away",
-      "1550236|Total - Away|Over 1.5"
-    ],
-    "cuotas": [
-      1.4,
-      1.44,
-      1.57,
-      1.73
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Udinese",
-      "visitante": "Frosinone",
-      "id_l": 494,
-      "id_v": 512,
-      "logo_l": "https://media.api-sports.io/football/teams/494.png",
-      "logo_v": "https://media.api-sports.io/football/teams/512.png",
-      "fecha": "2026-12-11T20:45",
-      "liga": "Serie A"
-    },
-    "cuota_total": 4.84,
-    "cuota_calculada": true,
-    "cuota_bet365": 4.84,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
     "id": "2026-12-11-pick-seguro-2",
     "fecha": "2026-12-11T18:00",
     "texto": "Pick de hoy, con datos detrás 📊\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n⚽ Elche – Sevilla · 21:00\n\n🍀 Lucas Stassin: 1+ falta @1,40\n🧠 Stake 4/10\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
@@ -29390,200 +28910,6 @@
     "cuotas": [
       1.4
     ]
-  },
-  {
-    "id": "2026-12-11-loca-th-1800-escudos",
-    "fecha": "2026-12-11T18:00",
-    "texto": "💥 COMBI ELCHE – SEVILLA 💥\n\n⭐ Elche vs Sevilla · 21:00\n\n🎳 Gabriel Suazo: 1+ tiros\n🦵 Lucas Stassin comete 1+ faltas\n💪 Gana el Sevilla\n⏱️ +1,5 goles en la 2ª parte del Elche–Sevilla\n\n🎯 CUOTA 10,52 aprox. 💎 10€ → 105€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1570486|Away Player Shots|Gabriel Suazo - 1",
-      "1570486|Player Fouls Committed|Lucas Stassin - 1",
-      "1570486|Match Winner|Away",
-      "1570486|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.73,
-      1.4,
-      1.91,
-      2.1
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Elche",
-      "visitante": "Sevilla",
-      "id_l": 797,
-      "id_v": 536,
-      "logo_l": "https://media.api-sports.io/football/teams/797.png",
-      "logo_v": "https://media.api-sports.io/football/teams/536.png",
-      "fecha": "2026-12-11T21:00",
-      "liga": "La Liga"
-    },
-    "cuota_total": 10.52,
-    "cuota_calculada": true,
-    "cuota_bet365": 10.52,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
-  },
-  {
-    "id": "2026-12-11-loca-th-1830-x100",
-    "fecha": "2026-12-11T18:30",
-    "texto": "🧨 LA CENTENARIA x67,27 🧨\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Hamburger SV marca en las dos partes\n✅ Gana el Hamburger SV y ambos marcan\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +4,5 córners\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ Auxerre +3,5 córners\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Fernando Nino marca\n\n💰 CUOTA 67,27 aprox. · 10€ → 673€\n💚 ¡A POR EL VERDE! 💚",
-    "sel": [
-      "1575253|To Score In Both Halves By Teams|Home",
-      "1575253|Results/Both Teams Score|Home/Yes",
-      "1550236|Home Corners Over/Under|Over 4.5",
-      "1552847|Home Corners Over/Under|Over 3.5",
-      "1570486|Anytime Goal Scorer|Fernando Nino"
-    ],
-    "cuotas": [
-      3.25,
-      4.33,
-      1.73,
-      1.67,
-      3.25
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 67.27,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-11-loca-th-1900-escudos",
-    "fecha": "2026-12-11T19:00",
-    "texto": "💥 COMBI ELCHE – SEVILLA 💥\n\n⭐ Elche vs Sevilla · 21:00\n\n✅ 🏹 Gabriel Suazo: 1+ tiros\n✅ 🦵 Lucas Stassin comete 1+ faltas\n✅ 💪 Gana el Sevilla\n✅ 📈 +1,5 goles en la 2ª parte del Elche–Sevilla\n\n🎯 CUOTA 10,52 aprox. 💎 10€ → 105€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1570486|Away Player Shots|Gabriel Suazo - 1",
-      "1570486|Player Fouls Committed|Lucas Stassin - 1",
-      "1570486|Match Winner|Away",
-      "1570486|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.73,
-      1.4,
-      1.91,
-      2.1
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Elche",
-      "visitante": "Sevilla",
-      "id_l": 797,
-      "id_v": 536,
-      "logo_l": "https://media.api-sports.io/football/teams/797.png",
-      "logo_v": "https://media.api-sports.io/football/teams/536.png",
-      "fecha": "2026-12-11T21:00",
-      "liga": "La Liga"
-    },
-    "cuota_total": 10.52,
-    "cuota_calculada": true,
-    "cuota_bet365": 10.52,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-11-loca-th-1930-x100",
-    "fecha": "2026-12-11T19:30",
-    "texto": "💰🚀 COMBI POR 77,30 💰🚀\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +4,5 córners\n✅ Frosinone marca en las dos partes\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ Auxerre +3,5 córners\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Fernando Nino marca\n✅ Elche marca 2+\n\n💰 CUOTA 77,30 aprox. · 10€ → 773€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1550236|Home Corners Over/Under|Over 4.5",
-      "1550236|To Score In Both Halves By Teams|Away",
-      "1552847|Home Corners Over/Under|Over 3.5",
-      "1570486|Anytime Goal Scorer|Fernando Nino",
-      "1570486|Total - Home|Over 1.5"
-    ],
-    "cuotas": [
-      1.73,
-      2.62,
-      1.67,
-      3.25,
-      3.25
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 77.3,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": true
-  },
-  {
-    "id": "2026-12-11-loca-th-2000-escudos",
-    "fecha": "2026-12-11T20:00",
-    "texto": "🔥 COMBI ELCHE – SEVILLA 🔥\n\n⭐ Elche vs Sevilla · 21:00\n\n🔫 Gabriel Suazo: 1+ tiros\n🦵 Lucas Stassin comete 1+ faltas\n👑 Gana el Sevilla\n💣 +1,5 goles en la 2ª parte del Elche–Sevilla\n\n🎯 CUOTA 10,52 aprox. 💎 10€ → 105€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
-    "sel": [
-      "1570486|Away Player Shots|Gabriel Suazo - 1",
-      "1570486|Player Fouls Committed|Lucas Stassin - 1",
-      "1570486|Match Winner|Away",
-      "1570486|Goals Over/Under - Second Half|Over 1.5"
-    ],
-    "cuotas": [
-      1.73,
-      1.4,
-      1.91,
-      2.1
-    ],
-    "solo_redes": true,
-    "origen": "threads_locas",
-    "tarjeta": {
-      "local": "Elche",
-      "visitante": "Sevilla",
-      "id_l": 797,
-      "id_v": 536,
-      "logo_l": "https://media.api-sports.io/football/teams/797.png",
-      "logo_v": "https://media.api-sports.io/football/teams/536.png",
-      "fecha": "2026-12-11T21:00",
-      "liga": "La Liga"
-    },
-    "cuota_total": 10.52,
-    "cuota_calculada": true,
-    "cuota_bet365": 10.52,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
-  },
-  {
-    "id": "2026-12-11-loca-th-2030-x50",
-    "fecha": "2026-12-11T20:30",
-    "texto": "🤑 COMBI x39,44 🤑\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Frosinone gana una parte\n✅ Frosinone marca 2+\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ Auxerre +3,5 córners\n✅ Ambos marcan\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Sevilla +4,5 córners\n✅ Fernando Nino marca\n\n💰 CUOTA 39,44 aprox. · 10€ → 394€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
-    "sel": [
-      "1550236|To Win Either Half|Away",
-      "1550236|Total - Away|Over 1.5",
-      "1552847|Home Corners Over/Under|Over 3.5",
-      "1552847|Both Teams Score|Yes",
-      "1570486|Away Corners Over/Under|Over 4.5",
-      "1570486|Anytime Goal Scorer|Fernando Nino"
-    ],
-    "cuotas": [
-      1.57,
-      1.73,
-      1.67,
-      1.67,
-      2.2,
-      3.25
-    ],
-    "solo_en": [
-      "threads"
-    ],
-    "origen": "threads_locas",
-    "cuota_bet365": 39.44,
-    "sin_foto": true,
-    "sin_porque": true,
-    "fijo": true,
-    "directo": true,
-    "enlace_telegram": false
   },
   {
     "id": "2026-12-12-picks-manana",
@@ -29850,29 +29176,29 @@
   {
     "id": "2026-12-12-pick-seguro-3",
     "fecha": "2026-12-12T12:30",
-    "texto": "Este lo tenemos claro 🔥\n\n⚽ Malaga – Barcelona · 18:30\n\n🍀 Carlos Dotor: 1+ tiro @1,44\n🧠 Stake 4/10\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza",
+    "texto": "Este lo tenemos claro 🔥\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Liverpool – Leeds · 16:00\n\n🍀 Virgil van Dijk: 1+ tiro @1,73\n🧠 Stake 4/10\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1570489|Home Player Shots|Carlos Dotor - 1"
+      "1557514|Home Player Shots|Virgil van Dijk - 1"
     ],
     "cuotas": [
-      1.44
+      1.73
     ]
   },
   {
     "id": "2026-12-12-pick-seguro-4",
     "fecha": "2026-12-12T13:30",
-    "texto": "Vamos con otro pick 🍀\n\n🇮🇹 Lecce – Sassuolo · 18:00\n\n🍀 Sassuolo saca menos de 4,5 córners @1,62\n🧠 Stake 3/10\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇩🇪 Borussia Mönchengladbach – Eintracht Frankfurt · 18:30\n\n🍀 Eintracht Frankfurt o empate @1,40\n🧠 Stake 4/10\n\n👨‍💻 El Eintracht Frankfurt no ha perdido en 8 de sus últimos 10.\n👨‍💻 El Borussia Mönchengladbach no ha ganado ninguno de sus últimos 5.\n👨‍💻 El Eintracht Frankfurt ha ganado 3 de sus últimos 5 partidos.\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550233|Away Corners Over/Under|Under 4.5"
+      "1575249|Double Chance|Draw/Away"
     ],
     "cuotas": [
-      1.62
+      1.4
     ]
   },
   {
@@ -29965,29 +29291,29 @@
   {
     "id": "2026-12-12-pick-seguro-5",
     "fecha": "2026-12-12T15:00",
-    "texto": "Vamos con otro pick 🍀\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Fulham – Brentford · 16:00\n\n🍀 Fulham o empate @1,62\n🧠 Stake 3/10\n\n👨‍💻 El Fulham no ha perdido en 7 de sus últimos 10.\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Os dejo el pick, familia 👇\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City – Chelsea · 18:30\n\n🍀 Chelsea marca @1,36\n🧠 Stake 4/10\n\n👨‍💻 El Chelsea ha marcado en 8 de sus últimos 10.\n👨‍💻 El Manchester City ha encajado en 9 de sus últimos 10.\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1557511|Double Chance|Home/Draw"
+      "1557515|Total - Away|Over 0.5"
     ],
     "cuotas": [
-      1.62
+      1.36
     ]
   },
   {
     "id": "2026-12-12-pick-seguro-6",
     "fecha": "2026-12-12T16:30",
-    "texto": "Pick de hoy, con datos detrás 📊\n\n🇮🇹 Como – Bologna · 20:45\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Como–Bologna @1,50\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Como llevan 2,8 goles de media (últimos 8).\n👨‍💻 Los partidos del Bologna llevan 2,6 goles de media (últimos 8).\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇫🇷 Nice – Lens · 20:45\n\n🍀 Más de 2,5 goles en Nice–Lens @1,62\n🧠 Stake 3/10\n\n👨‍💻 Más de 2,5 goles en 7 de los últimos 10 partidos del Nice.\n👨‍💻 Y en 7 de los últimos 10 del Lens.\n👨‍💻 Los partidos del Nice llevan 3,6 goles de media (últimos 8).\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550229|Goals Over/Under First Half|Under 1.5"
+      "1552851|Goals Over/Under|Over 2.5"
     ],
     "cuotas": [
-      1.5
+      1.62
     ]
   },
   {
@@ -30057,20 +29383,6 @@
     "solo_redes": true,
     "cuota_total": 6.57,
     "cuota_calculada": true
-  },
-  {
-    "id": "2026-12-12-pick-seguro-7",
-    "fecha": "2026-12-12T17:15",
-    "texto": "Os dejo el pick, familia 👇\n\n⚽ Real Betis – Racing Santander · 21:00\n\n🍀 Racing Santander marca @1,36\n🧠 Stake 3/10\n\n👨‍💻 El Racing Santander ha marcado en 8 de sus últimos 10.\n👨‍💻 El Real Betis ha encajado en 7 de sus últimos 10.\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1570484|Total - Away|Over 0.5"
-    ],
-    "cuotas": [
-      1.36
-    ]
   },
   {
     "id": "2026-12-12-combi-partido-1570489",
@@ -30186,20 +29498,6 @@
     ]
   },
   {
-    "id": "2026-12-12-pick-seguro-8",
-    "fecha": "2026-12-12T19:00",
-    "texto": "Este lo tenemos claro 🔥\n\n🇫🇷 Le Havre – Le Mans · 20:45\n\n🍀 Menos de 1,5 goles en la 1.ª parte de Le Havre–Le Mans @1,44\n🧠 Stake 3/10\n\n👨‍💻 Los partidos del Le Havre llevan 3,6 goles de media (últimos 8).\n👨‍💻 Los partidos del Le Mans llevan 2,6 goles de media (últimos 8).\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
-    "foto": null,
-    "origen": "analista",
-    "directo": true,
-    "sel": [
-      "1552849|Goals Over/Under First Half|Under 1.5"
-    ],
-    "cuotas": [
-      1.44
-    ]
-  },
-  {
     "id": "2026-12-13-ganadores-laliga",
     "fecha": "2026-12-13T09:00",
     "texto": "🏆 DOMINGO | LALIGA - GANADORES ⚽\n\n1. 🇪🇸 Atlético - Win\n2. 🇪🇸 Athletic Club - Win\n3. 🇪🇸 Real Sociedad - Win\n4. 🇪🇸 Real Madrid - Win\n\n🍀 ¿TODO VERDE HOY? 👀💚",
@@ -30263,15 +29561,15 @@
   {
     "id": "2026-12-13-pick-seguro",
     "fecha": "2026-12-13T10:30",
-    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n🇩🇪 Werder Bremen – Bayer Leverkusen · 19:30\n\n🍀 Jarell Quansah: 1+ tiro @1,67\n🧠 Stake 4/10\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n📈 De las que hemos estudiado bien\n\n🇩🇪 1899 Hoffenheim – Bayern München · 17:30\n\n🍀 Dayot Upamecano: 1+ tiro @1,62\n🧠 Stake 4/10\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1575255|Away Player Shots|Jarell Quansah - 1"
+      "1575248|Away Player Shots|Dayot Upamecano - 1"
     ],
     "cuotas": [
-      1.67
+      1.62
     ]
   },
   {
@@ -30538,40 +29836,40 @@
   {
     "id": "2026-12-13-pick-seguro-5",
     "fecha": "2026-12-13T15:00",
-    "texto": "Pick de hoy, con datos detrás 📊\n📈 De las que hemos estudiado bien\n\n🇫🇷 Rennes – Monaco · 17:15\n\n🍀 Ambos marcan en Rennes–Monaco @1,50\n🧠 Stake 4/10\n\n👨‍💻 Los partidos del Rennes llevan 3,9 goles de media (últimos 8).\n👨‍💻 Los partidos del Monaco llevan 3,2 goles de media (últimos 8).\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n⚽ Deportivo La Coruna – Athletic Club · 16:15\n\n🍀 Athletic Club saca 5 o más córners @1,73\n🧠 Stake 4/10\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1552853|Both Teams Score|Yes"
+      "1570485|Away Corners Over/Under|Over 4.5"
     ],
     "cuotas": [
-      1.5
+      1.73
     ]
   },
   {
     "id": "2026-12-13-pick-seguro-6",
     "fecha": "2026-12-13T16:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n📈 De las que hemos estudiado bien\n\n🇮🇹 Napoli – AC Milan · 20:45\n\n🍀 AC Milan o empate @1,62\n🧠 Stake 3/10\n\n👨‍💻 El AC Milan no ha perdido en 8 de sus últimos 10.\n👨‍💻 El AC Milan ha ganado 5 de sus últimos 5 partidos.\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Vamos con otro pick 🍀\n📈 De las que hemos estudiado bien\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace – Manchester United · 20:00\n\n🍀 Más de 2,5 goles en Crystal Palace–Manchester United @1,57\n🧠 Stake 3/10\n\n👨‍💻 Más de 2,5 goles en 7 de los últimos 10 partidos del Crystal Palace.\n👨‍💻 Y en 8 de los últimos 10 del Manchester United.\n👨‍💻 Los partidos del Crystal Palace llevan 4,0 goles de media (últimos 8).\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1550234|Double Chance|Draw/Away"
+      "1557510|Goals Over/Under|Over 2.5"
     ],
     "cuotas": [
-      1.62
+      1.57
     ]
   },
   {
     "id": "2026-12-13-pick-seguro-2",
     "fecha": "2026-12-13T18:00",
-    "texto": "Vamos con otro pick 🍀\n\n🇩🇪 Werder Bremen – Bayer Leverkusen · 19:30\n\n🍀 Jarell Quansah: 1+ tiro @1,67\n🧠 Stake 4/10\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza",
+    "texto": "Vamos con otro pick 🍀\n\n🇫🇷 Lyon – Marseille · 20:45\n\n🍀 Zachary Athekame: 1+ tiro @1,67\n🧠 Stake 4/10\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
     "sel": [
-      "1575255|Away Player Shots|Jarell Quansah - 1"
+      "1552854|Home Player Shots|Zachary Athekame - 1"
     ],
     "cuotas": [
       1.67
@@ -30854,5 +30152,667 @@
     "cuotas": [
       1.36
     ]
+  },
+  {
+    "id": "2026-12-11-loca-th-0930-x100",
+    "fecha": "2026-12-11T09:30",
+    "texto": "🤑 LA CENTENARIA x102 🤑\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Hamburger SV gana una parte\n✅ Hamburger SV marca en las dos partes\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +4,5 córners\n✅ Frosinone marca 2+\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ Auxerre +3,5 córners\n✅ Ambos marcan\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Fernando Nino marca\n\n💰 CUOTA 102 aprox. · 10€ → 1.022€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1575253|To Win Either Half|Home",
+      "1575253|To Score In Both Halves By Teams|Home",
+      "1550236|Home Corners Over/Under|Over 4.5",
+      "1550236|Total - Away|Over 1.5",
+      "1552847|Home Corners Over/Under|Over 3.5",
+      "1552847|Both Teams Score|Yes",
+      "1570486|Anytime Goal Scorer|Fernando Nino"
+    ],
+    "cuotas": [
+      1.67,
+      3.25,
+      1.73,
+      1.73,
+      1.67,
+      1.67,
+      3.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 102.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-11-loca-th-1000-x50",
+    "fecha": "2026-12-11T10:00",
+    "texto": "🎰 LA DE x76,71 🎰\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Gana el Hamburger SV\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +4,5 córners\n✅ Frosinone marca 2+\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ Auxerre +3,5 córners\n✅ Auxerre o empate\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Elche marca 2+\n\n💰 CUOTA 76,71 aprox. · 10€ → 767€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1575253|Match Winner|Home",
+      "1550236|Home Corners Over/Under|Over 4.5",
+      "1550236|Total - Away|Over 1.5",
+      "1552847|Home Corners Over/Under|Over 3.5",
+      "1552847|Double Chance|Home/Draw",
+      "1570486|Total - Home|Over 1.5"
+    ],
+    "cuotas": [
+      2.25,
+      1.73,
+      1.73,
+      1.67,
+      1.91,
+      3.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 76.71,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-11T08:30"
+  },
+  {
+    "id": "2026-12-11-loca-th-1100-x500",
+    "fecha": "2026-12-11T11:00",
+    "texto": "🧨 COMBI x241 🧨\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Gana el Frosinone\n✅ Frosinone marca en las dos partes\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ +9,5 córners\n✅ Auxerre o empate\n✅ Cameron Archer marca\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Sevilla +4,5 córners\n✅ Elche marca 2+\n\n💰 CUOTA 241 aprox. · 10€ → 2.409€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1550236|Match Winner|Away",
+      "1550236|To Score In Both Halves By Teams|Away",
+      "1552847|Corners Over Under|Over 9.5",
+      "1552847|Double Chance|Home/Draw",
+      "1552847|Anytime Goal Scorer|Cameron Archer",
+      "1570486|Away Corners Over/Under|Over 4.5",
+      "1570486|Total - Home|Over 1.5"
+    ],
+    "cuotas": [
+      2.25,
+      2.75,
+      2.1,
+      1.91,
+      3.0,
+      2.2,
+      3.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 241.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-11T10:18"
+  },
+  {
+    "id": "2026-12-11-loca-th-1130-reto",
+    "fecha": "2026-12-11T11:30",
+    "texto": "💶 RETO: DE 1€ A 627€ 💶\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +5,5 córners\n✅ Frosinone marca en las dos partes\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ +9,5 córners\n✅ Auxerre gana una parte\n✅ Cameron Archer marca\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Gana el Sevilla y ambos marcan\n✅ Fernando Nino marca\n\n💰 CUOTA 627 aprox. · 1€ → 627€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1550236|Home Corners Over/Under|Over 5.5",
+      "1550236|To Score In Both Halves By Teams|Away",
+      "1552847|Corners Over Under|Over 9.5",
+      "1552847|To Win Either Half|Home",
+      "1552847|Anytime Goal Scorer|Cameron Archer",
+      "1570486|Results/Both Teams Score|Away/Yes",
+      "1570486|Anytime Goal Scorer|Fernando Nino"
+    ],
+    "cuotas": [
+      2.1,
+      2.75,
+      2.1,
+      2.25,
+      3.0,
+      4.0,
+      3.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 627.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-11T10:18"
+  },
+  {
+    "id": "2026-12-11-loca-th-1200-x500",
+    "fecha": "2026-12-11T12:00",
+    "texto": "🧨 LA LOCURA DE x409 🧨\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Hamburger SV marca en las dos partes\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Frosinone más córners\n✅ Frosinone marca en las dos partes\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ +9 córners\n✅ Gana el Auxerre\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Elche marca 2+\n\n💰 CUOTA 409 aprox. · 10€ → 4.094€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1575253|To Score In Both Halves By Teams|Home",
+      "1550236|Corners 1x2|Away",
+      "1550236|To Score In Both Halves By Teams|Away",
+      "1552847|Corners Over Under|Over 9",
+      "1552847|Match Winner|Home",
+      "1570486|Total - Home|Over 1.5"
+    ],
+    "cuotas": [
+      3.25,
+      2.0,
+      2.62,
+      1.9,
+      4.2,
+      3.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 409.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-11-loca-th-1600-escudos",
+    "fecha": "2026-12-11T16:00",
+    "texto": "💥 COMBI AUXERRE – TOULOUSE 💥\n\n⭐ Auxerre vs Toulouse · 20:45\n\n☄️ Auxerre marca\n🏹 Casper Tengstedt: 3+ tiros\n🥇 Toulouse gana una parte\n🔥 +1,5 goles en la 2ª parte del Auxerre–Toulouse\n\n🎯 CUOTA 5,46 aprox. 💎 10€ → 54,60€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1552847|Total - Home|Over 0.5",
+      "1552847|Away Player Shots|Casper Tengstedt - 3",
+      "1552847|To Win Either Half|Away",
+      "1552847|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.44,
+      1.44,
+      1.91
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Auxerre",
+      "visitante": "Toulouse",
+      "id_l": 108,
+      "id_v": 96,
+      "logo_l": "https://media.api-sports.io/football/teams/108.png",
+      "logo_v": "https://media.api-sports.io/football/teams/96.png",
+      "fecha": "2026-12-11T20:45",
+      "liga": "Ligue 1"
+    },
+    "cuota_total": 5.46,
+    "cuota_calculada": true,
+    "cuota_bet365": 5.46,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-11-loca-th-1730-escudos",
+    "fecha": "2026-12-11T17:30",
+    "texto": "🚨 COMBI UDINESE – FROSINONE 🚨\n\n⭐ Udinese vs Frosinone · 20:45\n\n✅ 🦵 Ilario Monterisi comete 2+ faltas\n✅ 💨 Fares Ghedjemis: 3+ tiros\n✅ 🦁 Frosinone gana una parte\n✅ ☄️ Frosinone marca 2+\n\n🎯 CUOTA 4,84 aprox. 💎 10€ → 48,40€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550236|Player Fouls Committed|Ilario Monterisi - 2",
+      "1550236|Away Player Shots|Fares Ghedjemis - 3",
+      "1550236|To Win Either Half|Away",
+      "1550236|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.44,
+      1.57,
+      1.73
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Udinese",
+      "visitante": "Frosinone",
+      "id_l": 494,
+      "id_v": 512,
+      "logo_l": "https://media.api-sports.io/football/teams/494.png",
+      "logo_v": "https://media.api-sports.io/football/teams/512.png",
+      "fecha": "2026-12-11T20:45",
+      "liga": "Serie A"
+    },
+    "cuota_total": 4.84,
+    "cuota_calculada": true,
+    "cuota_bet365": 4.84,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-11-loca-th-1800-escudos",
+    "fecha": "2026-12-11T18:00",
+    "texto": "💥 COMBI ELCHE – SEVILLA 💥\n\n⭐ Elche vs Sevilla · 21:00\n\n🎳 Gabriel Suazo: 1+ tiros\n🦵 Lucas Stassin comete 1+ faltas\n💪 Gana el Sevilla\n⏱️ +1,5 goles en la 2ª parte del Elche–Sevilla\n\n🎯 CUOTA 10,52 aprox. 💎 10€ → 105€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570486|Away Player Shots|Gabriel Suazo - 1",
+      "1570486|Player Fouls Committed|Lucas Stassin - 1",
+      "1570486|Match Winner|Away",
+      "1570486|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.73,
+      1.4,
+      1.91,
+      2.1
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Elche",
+      "visitante": "Sevilla",
+      "id_l": 797,
+      "id_v": 536,
+      "logo_l": "https://media.api-sports.io/football/teams/797.png",
+      "logo_v": "https://media.api-sports.io/football/teams/536.png",
+      "fecha": "2026-12-11T21:00",
+      "liga": "La Liga"
+    },
+    "cuota_total": 10.52,
+    "cuota_calculada": true,
+    "cuota_bet365": 10.52,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-11-loca-th-1830-x100",
+    "fecha": "2026-12-11T18:30",
+    "texto": "🧨 LA CENTENARIA x67,27 🧨\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Hamburger SV marca en las dos partes\n✅ Gana el Hamburger SV y ambos marcan\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +4,5 córners\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ Auxerre +3,5 córners\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Fernando Nino marca\n\n💰 CUOTA 67,27 aprox. · 10€ → 673€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1575253|To Score In Both Halves By Teams|Home",
+      "1575253|Results/Both Teams Score|Home/Yes",
+      "1550236|Home Corners Over/Under|Over 4.5",
+      "1552847|Home Corners Over/Under|Over 3.5",
+      "1570486|Anytime Goal Scorer|Fernando Nino"
+    ],
+    "cuotas": [
+      3.25,
+      4.33,
+      1.73,
+      1.67,
+      3.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 67.27,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-11-loca-th-1030-x50",
+    "fecha": "2026-12-11T10:30",
+    "texto": "🎰 COMBI x55,69 🎰\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Hamburger SV gana una parte\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +4,5 córners\n✅ Frosinone marca 2+\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ Auxerre +3,5 córners\n✅ Auxerre o empate\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Elche marca 2+\n\n💰 CUOTA 55,69 aprox. · 10€ → 557€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575253|To Win Either Half|Home",
+      "1550236|Home Corners Over/Under|Over 4.5",
+      "1550236|Total - Away|Over 1.5",
+      "1552847|Home Corners Over/Under|Over 3.5",
+      "1552847|Double Chance|Home/Draw",
+      "1570486|Total - Home|Over 1.5"
+    ],
+    "cuotas": [
+      1.67,
+      1.73,
+      1.83,
+      1.67,
+      1.91,
+      3.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 55.69,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-11T10:18"
+  },
+  {
+    "id": "2026-12-11-loca-th-1230-reto",
+    "fecha": "2026-12-11T12:30",
+    "texto": "💶 RETO: DE 1€ A 531€ 💶\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Gana el Hamburger SV\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Frosinone más córners\n✅ Gana el Frosinone\n✅ Frosinone marca en las dos partes\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ +9,5 córners\n✅ Auxerre gana una parte\n✅ Cameron Archer marca\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Fernando Nino marca\n\n💰 CUOTA 531 aprox. · 1€ → 531€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1575253|Match Winner|Home",
+      "1550236|Corners 1x2|Away",
+      "1550236|Match Winner|Away",
+      "1550236|To Score In Both Halves By Teams|Away",
+      "1552847|Corners Over Under|Over 9.5",
+      "1552847|To Win Either Half|Home",
+      "1552847|Anytime Goal Scorer|Cameron Archer",
+      "1570486|Anytime Goal Scorer|Fernando Nino"
+    ],
+    "cuotas": [
+      2.3,
+      2.0,
+      2.15,
+      2.62,
+      2.1,
+      2.25,
+      3.0,
+      3.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 531.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-11-loca-th-1300-x50",
+    "fecha": "2026-12-11T13:00",
+    "texto": "🧨 COMBI x29,88 🧨\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Hamburger SV marca en las dos partes\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +4,5 córners\n✅ Frosinone marca 2+\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ +9 córners\n✅ Ambos marcan\n\n💰 CUOTA 29,88 aprox. · 10€ → 299€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1575253|To Score In Both Halves By Teams|Home",
+      "1550236|Home Corners Over/Under|Over 4.5",
+      "1550236|Total - Away|Over 1.5",
+      "1552847|Corners Over Under|Over 9",
+      "1552847|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      3.25,
+      1.73,
+      1.73,
+      1.9,
+      1.67
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 29.88,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-11-loca-th-1400-x500",
+    "fecha": "2026-12-11T14:00",
+    "texto": "🎰 LA LOCURA DE x639 🎰\n\n🇩🇪 HAMBURGER SV – FC SCHALKE 04 · 20:30\n✅ Hamburger SV marca en las dos partes\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +5,5 córners\n✅ Frosinone marca en las dos partes\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ Auxerre o empate\n✅ +9,5 córners\n✅ Cameron Archer marca\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Gana el Sevilla y ambos marcan\n\n💰 CUOTA 639 aprox. · 10€ → 6.395€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1575253|To Score In Both Halves By Teams|Home",
+      "1550236|Home Corners Over/Under|Over 5.5",
+      "1550236|To Score In Both Halves By Teams|Away",
+      "1552847|Double Chance|Home/Draw",
+      "1552847|Corners Over Under|Over 9.5",
+      "1552847|Anytime Goal Scorer|Cameron Archer",
+      "1570486|Results/Both Teams Score|Away/Yes"
+    ],
+    "cuotas": [
+      3.25,
+      2.1,
+      2.62,
+      1.91,
+      2.1,
+      3.0,
+      4.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 639.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-11-loca-th-1500-escudos",
+    "fecha": "2026-12-11T15:00",
+    "texto": "💥 COMBI UDINESE – FROSINONE 💥\n\n⭐ Udinese vs Frosinone · 20:45\n\n✅ 🦵 Ilario Monterisi comete 2+ faltas\n✅ 💨 Fares Ghedjemis: 3+ tiros\n✅ 🦁 Frosinone gana una parte\n✅ ⚽ Frosinone marca 2+\n\n🎯 CUOTA 4,84 aprox. 💎 10€ → 48,40€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550236|Player Fouls Committed|Ilario Monterisi - 2",
+      "1550236|Away Player Shots|Fares Ghedjemis - 3",
+      "1550236|To Win Either Half|Away",
+      "1550236|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.44,
+      1.57,
+      1.73
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Udinese",
+      "visitante": "Frosinone",
+      "id_l": 494,
+      "id_v": 512,
+      "logo_l": "https://media.api-sports.io/football/teams/494.png",
+      "logo_v": "https://media.api-sports.io/football/teams/512.png",
+      "fecha": "2026-12-11T20:45",
+      "liga": "Serie A"
+    },
+    "cuota_total": 4.84,
+    "cuota_calculada": true,
+    "cuota_bet365": 4.84,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-11-loca-th-1530-escudos",
+    "fecha": "2026-12-11T15:30",
+    "texto": "⚡ COMBI AUXERRE – TOULOUSE ⚡\n\n⭐ Auxerre vs Toulouse · 20:45\n\n🚀 Auxerre marca\n💨 Casper Tengstedt: 3+ tiros\n⚡ Toulouse gana una parte\n💣 +1,5 goles en la 2ª parte del Auxerre–Toulouse\n\n🎯 CUOTA 5,46 aprox. 💎 10€ → 54,60€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1552847|Total - Home|Over 0.5",
+      "1552847|Away Player Shots|Casper Tengstedt - 3",
+      "1552847|To Win Either Half|Away",
+      "1552847|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.44,
+      1.44,
+      1.91
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Auxerre",
+      "visitante": "Toulouse",
+      "id_l": 108,
+      "id_v": 96,
+      "logo_l": "https://media.api-sports.io/football/teams/108.png",
+      "logo_v": "https://media.api-sports.io/football/teams/96.png",
+      "fecha": "2026-12-11T20:45",
+      "liga": "Ligue 1"
+    },
+    "cuota_total": 5.46,
+    "cuota_calculada": true,
+    "cuota_bet365": 5.46,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-11-loca-th-1900-escudos",
+    "fecha": "2026-12-11T19:00",
+    "texto": "💥 COMBI ELCHE – SEVILLA 💥\n\n⭐ Elche vs Sevilla · 21:00\n\n✅ 🏹 Gabriel Suazo: 1+ tiros\n✅ 🦵 Lucas Stassin comete 1+ faltas\n✅ 💪 Gana el Sevilla\n✅ 📈 +1,5 goles en la 2ª parte del Elche–Sevilla\n\n🎯 CUOTA 10,52 aprox. 💎 10€ → 105€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570486|Away Player Shots|Gabriel Suazo - 1",
+      "1570486|Player Fouls Committed|Lucas Stassin - 1",
+      "1570486|Match Winner|Away",
+      "1570486|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.73,
+      1.4,
+      1.91,
+      2.1
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Elche",
+      "visitante": "Sevilla",
+      "id_l": 797,
+      "id_v": 536,
+      "logo_l": "https://media.api-sports.io/football/teams/797.png",
+      "logo_v": "https://media.api-sports.io/football/teams/536.png",
+      "fecha": "2026-12-11T21:00",
+      "liga": "La Liga"
+    },
+    "cuota_total": 10.52,
+    "cuota_calculada": true,
+    "cuota_bet365": 10.52,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-11-loca-th-1930-x100",
+    "fecha": "2026-12-11T19:30",
+    "texto": "💰🚀 COMBI POR 77,30 💰🚀\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Udinese +4,5 córners\n✅ Frosinone marca en las dos partes\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ Auxerre +3,5 córners\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Fernando Nino marca\n✅ Elche marca 2+\n\n💰 CUOTA 77,30 aprox. · 10€ → 773€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550236|Home Corners Over/Under|Over 4.5",
+      "1550236|To Score In Both Halves By Teams|Away",
+      "1552847|Home Corners Over/Under|Over 3.5",
+      "1570486|Anytime Goal Scorer|Fernando Nino",
+      "1570486|Total - Home|Over 1.5"
+    ],
+    "cuotas": [
+      1.73,
+      2.62,
+      1.67,
+      3.25,
+      3.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 77.3,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-11-loca-th-1430-escudos",
+    "fecha": "2026-12-11T14:30",
+    "texto": "💥 COMBI AUXERRE – TOULOUSE 💥\n\n⭐ Auxerre vs Toulouse · 20:45\n\n✅ 🥅 Auxerre marca\n✅ 🏹 Casper Tengstedt: 3+ tiros\n✅ 👑 Toulouse gana una parte\n✅ ⏱️ +1,5 goles en la 2ª parte del Auxerre–Toulouse\n\n🎯 CUOTA 5,46 aprox. 💎 10€ → 54,60€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1552847|Total - Home|Over 0.5",
+      "1552847|Away Player Shots|Casper Tengstedt - 3",
+      "1552847|To Win Either Half|Away",
+      "1552847|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.44,
+      1.44,
+      1.91
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Auxerre",
+      "visitante": "Toulouse",
+      "id_l": 108,
+      "id_v": 96,
+      "logo_l": "https://media.api-sports.io/football/teams/108.png",
+      "logo_v": "https://media.api-sports.io/football/teams/96.png",
+      "fecha": "2026-12-11T20:45",
+      "liga": "Ligue 1"
+    },
+    "cuota_total": 5.46,
+    "cuota_calculada": true,
+    "cuota_bet365": 5.46,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-11-loca-th-2000-escudos",
+    "fecha": "2026-12-11T20:00",
+    "texto": "🔥 COMBI ELCHE – SEVILLA 🔥\n\n⭐ Elche vs Sevilla · 21:00\n\n🔫 Gabriel Suazo: 1+ tiros\n🦵 Lucas Stassin comete 1+ faltas\n👑 Gana el Sevilla\n💣 +1,5 goles en la 2ª parte del Elche–Sevilla\n\n🎯 CUOTA 10,52 aprox. 💎 10€ → 105€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570486|Away Player Shots|Gabriel Suazo - 1",
+      "1570486|Player Fouls Committed|Lucas Stassin - 1",
+      "1570486|Match Winner|Away",
+      "1570486|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.73,
+      1.4,
+      1.91,
+      2.1
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Elche",
+      "visitante": "Sevilla",
+      "id_l": 797,
+      "id_v": 536,
+      "logo_l": "https://media.api-sports.io/football/teams/797.png",
+      "logo_v": "https://media.api-sports.io/football/teams/536.png",
+      "fecha": "2026-12-11T21:00",
+      "liga": "La Liga"
+    },
+    "cuota_total": 10.52,
+    "cuota_calculada": true,
+    "cuota_bet365": 10.52,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-11-loca-th-2030-x50",
+    "fecha": "2026-12-11T20:30",
+    "texto": "🤑 COMBI x39,44 🤑\n\n🇮🇹 UDINESE – FROSINONE · 20:45\n✅ Frosinone gana una parte\n✅ Frosinone marca 2+\n\n🇫🇷 AUXERRE – TOULOUSE · 20:45\n✅ Auxerre +3,5 córners\n✅ Ambos marcan\n\n🇪🇸 ELCHE – SEVILLA · 21:00\n✅ Sevilla +4,5 córners\n✅ Fernando Nino marca\n\n💰 CUOTA 39,44 aprox. · 10€ → 394€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1550236|To Win Either Half|Away",
+      "1550236|Total - Away|Over 1.5",
+      "1552847|Home Corners Over/Under|Over 3.5",
+      "1552847|Both Teams Score|Yes",
+      "1570486|Away Corners Over/Under|Over 4.5",
+      "1570486|Anytime Goal Scorer|Fernando Nino"
+    ],
+    "cuotas": [
+      1.57,
+      1.73,
+      1.67,
+      1.67,
+      2.2,
+      3.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 39.44,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
