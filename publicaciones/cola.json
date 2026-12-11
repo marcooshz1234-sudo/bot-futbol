@@ -8046,5 +8046,19 @@
     "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-11-verde-auto-2026-12-11-pick-claude-monterisi",
+    "fecha": "2026-12-11T21:29",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Ilario Monterisi (Frosinone): 2 o más faltas\n\n📈 Cuota @1,40\n\n¿Quién la llevaba? 👇💚",
+    "foto": "publicaciones/media/2026-12-11-verde-auto-2026-12-11-pick-claude-monterisi.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-11-pick-claude-monterisi",
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
