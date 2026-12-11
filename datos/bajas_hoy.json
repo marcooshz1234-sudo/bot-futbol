@@ -26867,6 +26867,18 @@
     "jugador": "M. Nawrocki",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 116,
+    "jugador": "J. Chavez",
+    "tipo": "Questionable",
+    "motivo": "Personal Reasons"
+   },
+   {
+    "equipo": 116,
+    "jugador": "J. Todibo",
+    "tipo": "Questionable",
+    "motivo": "Injury"
    }
   ],
   "1550229": [
@@ -27160,7 +27172,7 @@
   ],
   "1575568": []
  },
- "ultima": "2026-12-11T22:09:32.104681+01:00",
+ "ultima": "2026-12-11T22:45:55.869552+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
