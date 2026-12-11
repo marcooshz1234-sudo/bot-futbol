@@ -8255,5 +8255,19 @@
     "sin_instagram": true,
     "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
     "prob_estimada": 0.86
+  },
+  {
+    "id": "2026-12-11-verde-auto-2026-12-11-escalera",
+    "fecha": "2026-12-11T22:53",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Auxerre hace más de 3,5 córners\n\n📈 Cuota @1,67\n💶 20,00€ → 33,40€",
+    "foto": "publicaciones/media/2026-12-11-verde-auto-2026-12-11-escalera.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-11-escalera",
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
