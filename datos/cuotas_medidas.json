@@ -10579,5 +10579,59 @@
     0.99
    ]
   ]
+ },
+ {
+  "id": "2026-12-12-loca-th-noche-2230-duelo",
+  "fecha": "2026-12-11T22:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575254|Home Player Shots|Said El Mala - 3",
+   "1575254|Away Player Shots|Brajan Gruda - 2"
+  ],
+  "cuotas": [
+   1.44,
+   1.62
+  ],
+  "real": 2.38,
+  "multiplicando": 2.333,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-12-loca-th-noche-2330-escudos",
+  "fecha": "2026-12-11T23:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1570492|Away Player Shots|Jorge De Frutos - 2",
+   "1570492|Home Player Shots|Pape Gueye - 2",
+   "1570492|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.67,
+   1.53,
+   1.73
+  ],
+  "real": 4.76,
+  "multiplicando": 4.42,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
  }
 ]

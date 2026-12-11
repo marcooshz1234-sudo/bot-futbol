@@ -95,7 +95,18 @@
    "justa": 1.81,
    "ev": -0.008,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
+  },
+  {
+   "local": "Almeria",
+   "visitante": "Albacete",
+   "inicio": "2026-12-11T20:30",
+   "texto": "Albacete marca",
+   "cuota": 1.44,
+   "justa": 1.45,
+   "ev": -0.009,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   },
   {
    "local": "Corvinul Hunedoara",
@@ -106,7 +117,7 @@
    "justa": 2.19,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 3.0
+   "edad_h": 3.3
   },
   {
    "local": "Ospitaletto",
@@ -117,11 +128,11 @@
    "justa": 2.14,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 3.0
+   "edad_h": 3.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-11T19:44",
+  "hora": "2026-12-11T20:05",
   "revisadas": 0,
   "mejor": null
  },
