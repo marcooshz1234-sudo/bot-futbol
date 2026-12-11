@@ -5029,8 +5029,8 @@
     "cuentas": {
       "verde": 6,
       "rojo": 28,
-      "pendiente": 4,
-      "sin_datos": 0,
+      "pendiente": 0,
+      "sin_datos": 4,
       "no_jugo": 0,
       "sin_resolver": 4
     },
@@ -5236,19 +5236,19 @@
       {
         "id": "2026-12-11-loca-th-noche-2100-x50",
         "titulo": "🤑💸 LA DE x62,62 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 62.62
       },
       {
         "id": "2026-12-11-loca-th-noche-2130-x500",
         "titulo": "🎰 COMBI x305 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-11-loca-th-noche-2200-reto",
         "titulo": "💶 RETO: DE 1€ A 505€ 💶",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -5260,7 +5260,7 @@
       {
         "id": "2026-12-11-loca-th-noche-2300-x100",
         "titulo": "🤑💸 LA CENTENARIA x57,32 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 57.32
       }
     ],
@@ -5269,30 +5269,30 @@
       "rojo": 51,
       "total": 112
     },
-    "texto": "📊 BALANCE DEL JUEVES: 6 DE 34 EN VERDE 📊\n\n❌ 🧨 LA CENTENARIA x22,79 🧨 · 22,79\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 36,00\n✅ ⚽ AMBOS MARCAN HOY ⚽\n✅ 🥊 EL DUELO DE TIROS 🥊 · 4,09\n❌ 🧨 COMBI x37,91 🧨 · 37,91\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 15,43\n❌ 🧨 COMBI x176 🧨\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 52,97\n❌ 🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽\n❌ 🧨 COMBI POR 39,21 🧨 · 39,21\n❌ 💰🚀 COMBI POR 24,46 💰🚀 · 24,46\n❌ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 40,53\n❌ 🤑 LA DE x39,58 🤑 · 39,58\n❌ Ferencváros o empate · 1,40\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 21,99\n✅ El Lugano marca · 1,40\n❌ Vamos con la combi del jueves familia 🔥\n❌ 🧨 LA CENTENARIA x90,76 🧨 · 90,76\n❌ 💥 COMBI AZ ALKMAAR – STURM GRAZ 💥 · 3,67\n❌ ⚡ COMBI AZ ALKMAAR – STURM GRAZ ⚡ · 3,65\n❌ 🏆⚽ COPAS EUROPEAS · 12 PICKS PARA HOY 🍀 (2/3)\n❌ 🎰 LA DE x51,44 🎰 · 51,44\n❌ 🔥 COMBI RED BULL SALZBURG – SPARTA PRAHA 🔥 · 2,52\n✅ Uno más para la noche europea 👀 · 1,44\n❌ 🤑 LA LOCURA DE x192 🤑\n❌ 🏆⚽ COPAS EUROPEAS · 10 PICKS PARA HOY 🍀 (3/3)\n❌ 🚨 COMBI RED BULL SALZBURG – SPARTA PRAHA 🚨 · 2,52\n❌ Combi de 3 picks\n❌ 🤑💸 LA CENTENARIA x106 🤑💸\n❌ 🤑 LA DE x50,18 🤑 · 50,18\n❌ 🧨 LA LOCURA DE x315 🧨\n✅ Último de la noche europea 👀 · 1,53\n⏳ 🤑💸 LA DE x62,62 🤑💸 · 62,62 · pendiente\n⏳ 🎰 COMBI x305 🎰 · pendiente\n⏳ 💶 RETO: DE 1€ A 505€ 💶 · pendiente\n✅ 🎯 COMBI DE TIROS · UDINESE vs FROSINONE 🎯 · 3,18\n⏳ 🤑💸 LA CENTENARIA x57,32 🤑💸 · 57,32 · pendiente\n\n✅ 6 acertadas · ❌ 28 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL JUEVES: 6 DE 34 EN VERDE 📊\n\n❌ 🧨 LA CENTENARIA x22,79 🧨 · 22,79\n❌ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · 36,00\n✅ ⚽ AMBOS MARCAN HOY ⚽\n✅ 🥊 EL DUELO DE TIROS 🥊 · 4,09\n❌ 🧨 COMBI x37,91 🧨 · 37,91\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 15,43\n❌ 🧨 COMBI x176 🧨\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 52,97\n❌ 🏆 JUEVES | EUROPA LEAGUE - GANADORES ⚽\n❌ 🧨 COMBI POR 39,21 🧨 · 39,21\n❌ 💰🚀 COMBI POR 24,46 💰🚀 · 24,46\n❌ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · 40,53\n❌ 🤑 LA DE x39,58 🤑 · 39,58\n❌ Ferencváros o empate · 1,40\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 21,99\n✅ El Lugano marca · 1,40\n❌ Vamos con la combi del jueves familia 🔥\n❌ 🧨 LA CENTENARIA x90,76 🧨 · 90,76\n❌ 💥 COMBI AZ ALKMAAR – STURM GRAZ 💥 · 3,67\n❌ ⚡ COMBI AZ ALKMAAR – STURM GRAZ ⚡ · 3,65\n❌ 🏆⚽ COPAS EUROPEAS · 12 PICKS PARA HOY 🍀 (2/3)\n❌ 🎰 LA DE x51,44 🎰 · 51,44\n❌ 🔥 COMBI RED BULL SALZBURG – SPARTA PRAHA 🔥 · 2,52\n✅ Uno más para la noche europea 👀 · 1,44\n❌ 🤑 LA LOCURA DE x192 🤑\n❌ 🏆⚽ COPAS EUROPEAS · 10 PICKS PARA HOY 🍀 (3/3)\n❌ 🚨 COMBI RED BULL SALZBURG – SPARTA PRAHA 🚨 · 2,52\n❌ Combi de 3 picks\n❌ 🤑💸 LA CENTENARIA x106 🤑💸\n❌ 🤑 LA DE x50,18 🤑 · 50,18\n❌ 🧨 LA LOCURA DE x315 🧨\n✅ Último de la noche europea 👀 · 1,53\n❔ 🤑💸 LA DE x62,62 🤑💸 · 62,62 · faltan datos\n❔ 🎰 COMBI x305 🎰 · faltan datos\n❔ 💶 RETO: DE 1€ A 505€ 💶 · faltan datos\n✅ 🎯 COMBI DE TIROS · UDINESE vs FROSINONE 🎯 · 3,18\n❔ 🤑💸 LA CENTENARIA x57,32 🤑💸 · 57,32 · faltan datos\n\n✅ 6 acertadas · ❌ 28 falladas · ⏳ 4 sin resolver"
   },
   "2026-12-11": {
     "dia": "2026-12-11",
     "total": 31,
     "cuentas": {
-      "verde": 3,
+      "verde": 2,
       "rojo": 0,
-      "pendiente": 28,
-      "sin_datos": 0,
+      "pendiente": 13,
+      "sin_datos": 16,
       "no_jugo": 0,
-      "sin_resolver": 28
+      "sin_resolver": 29
     },
     "combis": [
       {
         "id": "2026-12-11-loca-th-0030-x100",
         "titulo": "🤑 COMBI POR 107 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-11-loca-th-0100-x50",
         "titulo": "💰🚀 COMBI x55,24 💰🚀",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 55.24
       },
       {
@@ -5304,37 +5304,37 @@
       {
         "id": "2026-12-11-loca-th-0300-x50",
         "titulo": "💰🚀 LA DE x34,45 💰🚀",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 34.45
       },
       {
         "id": "2026-12-11-loca-th-0400-x500",
         "titulo": "🧨 COMBI x557 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-11-loca-th-0600-x100",
         "titulo": "🤑💸 COMBI POR 84,94 🤑💸",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 84.94
       },
       {
         "id": "2026-12-11-ganadores-resto",
         "titulo": "🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-11-loca-th-0930-x100",
         "titulo": "🤑 LA CENTENARIA x102 🤑",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-11-loca-th-1000-x50",
         "titulo": "🎰 LA DE x76,71 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 76.71
       },
       {
@@ -5346,7 +5346,7 @@
       {
         "id": "2026-12-11-loca-th-1030-x50",
         "titulo": "🎰 COMBI x55,69 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 55.69
       },
       {
@@ -5364,13 +5364,13 @@
       {
         "id": "2026-12-11-loca-th-1200-x500",
         "titulo": "🧨 LA LOCURA DE x409 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-11-loca-th-1230-reto",
         "titulo": "💶 RETO: DE 1€ A 531€ 💶",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -5382,7 +5382,7 @@
       {
         "id": "2026-12-11-loca-th-1300-x50",
         "titulo": "🧨 COMBI x29,88 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 29.88
       },
       {
@@ -5394,19 +5394,19 @@
       {
         "id": "2026-12-11-combi-tres",
         "titulo": "Vamos con la combi del viernes familia 🔥",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-11-loca-th-1400-x500",
         "titulo": "🎰 LA LOCURA DE x639 🎰",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
         "id": "2026-12-11-pick-claude-hamburgo-mas25",
         "titulo": "Más de 2,5 goles",
-        "estado": "verde",
+        "estado": "sin_datos",
         "cuota": 1.8
       },
       {
@@ -5418,7 +5418,7 @@
       {
         "id": "2026-12-11-loca-th-1830-x100",
         "titulo": "🧨 LA CENTENARIA x67,27 🧨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 67.27
       },
       {
@@ -5471,10 +5471,10 @@
       }
     ],
     "picks": {
-      "verde": 10,
+      "verde": 9,
       "rojo": 0,
       "total": 36
     },
-    "texto": "📊 BALANCE DEL VIERNES: 3 DE 3 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 107 🤑 · pendiente\n⏳ 💰🚀 COMBI x55,24 💰🚀 · 55,24 · pendiente\n⏳ 🎰 COMBI x749 🎰 · pendiente\n⏳ 💰🚀 LA DE x34,45 💰🚀 · 34,45 · pendiente\n⏳ 🧨 COMBI x557 🧨 · pendiente\n⏳ 🤑💸 COMBI POR 84,94 🤑💸 · 84,94 · pendiente\n⏳ 🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n⏳ 🤑 LA CENTENARIA x102 🤑 · pendiente\n⏳ 🎰 LA DE x76,71 🎰 · 76,71 · pendiente\n⏳ Auxerre marca · 1,40 · pendiente\n⏳ 🎰 COMBI x55,69 🎰 · 55,69 · pendiente\n⏳ 🧨 COMBI x241 🧨 · pendiente\n⏳ 💶 RETO: DE 1€ A 627€ 💶 · pendiente\n⏳ 🧨 LA LOCURA DE x409 🧨 · pendiente\n⏳ 💶 RETO: DE 1€ A 531€ 💶 · pendiente\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n⏳ 🧨 COMBI x29,88 🧨 · 29,88 · pendiente\n⏳ Gana el Almería · 1,67 · pendiente\n⏳ Vamos con la combi del viernes familia 🔥 · pendiente\n⏳ 🎰 LA LOCURA DE x639 🎰 · pendiente\n✅ Más de 2,5 goles · 1,80\n⏳ 💥 COMBI ELCHE – SEVILLA 💥 · 10,52 · pendiente\n⏳ 🧨 LA CENTENARIA x67,27 🧨 · 67,27 · pendiente\n✅ Con la alineación confirmada ✅ · 1,67\n⏳ 💰🚀 COMBI POR 77,30 💰🚀 · 77,30 · pendiente\n✅ Otro del mismo partido, también confirmado ✅ · 1,40\n⏳ 🔥 COMBI ELCHE – SEVILLA 🔥 · 10,52 · pendiente\n⏳ 🤑 COMBI x39,44 🤑 · 39,44 · pendiente\n⏳ 🤑💸 COMBI POR 51,86 🤑💸 · 51,86 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n\n✅ 3 acertadas · ❌ 0 falladas · ⏳ 28 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 2 DE 2 EN VERDE 📊\n\n❔ 🤑 COMBI POR 107 🤑 · faltan datos\n❔ 💰🚀 COMBI x55,24 💰🚀 · 55,24 · faltan datos\n⏳ 🎰 COMBI x749 🎰 · pendiente\n❔ 💰🚀 LA DE x34,45 💰🚀 · 34,45 · faltan datos\n❔ 🧨 COMBI x557 🧨 · faltan datos\n❔ 🤑💸 COMBI POR 84,94 🤑💸 · 84,94 · faltan datos\n❔ 🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽ · faltan datos\n❔ 🤑 LA CENTENARIA x102 🤑 · faltan datos\n❔ 🎰 LA DE x76,71 🎰 · 76,71 · faltan datos\n⏳ Auxerre marca · 1,40 · pendiente\n❔ 🎰 COMBI x55,69 🎰 · 55,69 · faltan datos\n⏳ 🧨 COMBI x241 🧨 · pendiente\n⏳ 💶 RETO: DE 1€ A 627€ 💶 · pendiente\n❔ 🧨 LA LOCURA DE x409 🧨 · faltan datos\n❔ 💶 RETO: DE 1€ A 531€ 💶 · faltan datos\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n❔ 🧨 COMBI x29,88 🧨 · 29,88 · faltan datos\n⏳ Gana el Almería · 1,67 · pendiente\n❔ Vamos con la combi del viernes familia 🔥 · faltan datos\n❔ 🎰 LA LOCURA DE x639 🎰 · faltan datos\n❔ Más de 2,5 goles · 1,80 · faltan datos\n⏳ 💥 COMBI ELCHE – SEVILLA 💥 · 10,52 · pendiente\n❔ 🧨 LA CENTENARIA x67,27 🧨 · 67,27 · faltan datos\n✅ Con la alineación confirmada ✅ · 1,67\n⏳ 💰🚀 COMBI POR 77,30 💰🚀 · 77,30 · pendiente\n✅ Otro del mismo partido, también confirmado ✅ · 1,40\n⏳ 🔥 COMBI ELCHE – SEVILLA 🔥 · 10,52 · pendiente\n⏳ 🤑 COMBI x39,44 🤑 · 39,44 · pendiente\n⏳ 🤑💸 COMBI POR 51,86 🤑💸 · 51,86 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n\n✅ 2 acertadas · ❌ 0 falladas · ⏳ 29 sin resolver"
   }
 }
