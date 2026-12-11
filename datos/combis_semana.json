@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-11",
- "generado": "2026-12-11T16:47+01:00",
+ "generado": "2026-12-11T17:17+01:00",
  "rango": [
   "2026-12-11",
   "2026-12-14"
@@ -617,6 +617,18 @@
    "logo": "https://media.api-sports.io/football/teams/540.png",
    "patas": [
     {
+     "sel": "1570487|Goalkeeper Saves|Angel Fortuno - 3",
+     "texto": "Angel Fortuno: 3+ paradas",
+     "cuota": 1.8,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 4,17 por 90' (7-5-1-6-3-3)",
+     "nota": 0.96,
+     "equipo": "Espanyol",
+     "lado": "L",
+     "partido": "Espanyol–Celta Vigo",
+     "hora": "2026-12-14T21:00"
+    },
+    {
      "sel": "1570487|Home Player Shots|Roberto Fernandez - 3",
      "texto": "Roberto Fernandez: 3+ remates",
      "cuota": 1.57,
@@ -641,7 +653,7 @@
      "hora": "2026-12-14T21:00"
     }
    ],
-   "cuota": 2.2
+   "cuota": 3.96
   },
   {
    "equipo": "Celta Vigo",
@@ -1195,10 +1207,10 @@
     {
      "sel": "1557512|Total - Home|Over 0.5",
      "texto": "Hull City marca",
-     "cuota": 1.5,
+     "cuota": 1.53,
      "p": 0.792,
      "dato": "marca 1,4 por partido y el rival encaja 1,1",
-     "nota": 0.8854307393220231,
+     "nota": 0.8913058599447833,
      "partido": "Hull City–Tottenham",
      "hora": "2026-12-14T21:00"
     },
@@ -1215,7 +1227,7 @@
      "hora": "2026-12-14T21:00"
     }
    ],
-   "cuota": 3.02
+   "cuota": 3.08
   },
   {
    "equipo": "Tottenham",
@@ -1273,17 +1285,17 @@
     {
      "sel": "1550236|Player Fouls Committed|James Abankwah - 1",
      "texto": "James Abankwah: comete 1+ falta",
-     "cuota": 1.44,
+     "cuota": 1.4,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 1,94 por 90' (2-1-4-2-1-0)",
-     "nota": 0.864,
+     "nota": 0.84,
      "equipo": "Udinese",
      "lado": "L",
      "partido": "Udinese–Frosinone",
      "hora": "2026-12-11T20:45"
     }
    ],
-   "cuota": 2.16
+   "cuota": 2.1
   },
   {
    "equipo": "Cagliari",
@@ -1305,17 +1317,17 @@
     {
      "sel": "1550228|Player Fouls Committed|Paul Mendy - 2",
      "texto": "Paul Mendy: comete 2+ faltas",
-     "cuota": 1.57,
+     "cuota": 1.4,
      "p": 0.764,
      "dato": "cumple 4/5 siendo titular · 2,41 por 90' (1-2-2-3-2)",
-     "nota": 0.8502500000000002,
+     "nota": 0.7792857142857144,
      "equipo": "Cagliari",
      "lado": "L",
      "partido": "Cagliari–Venezia",
      "hora": "2026-12-12T15:00"
     }
    ],
-   "cuota": 2.2
+   "cuota": 1.96
   },
   {
    "equipo": "Venezia",
@@ -1446,15 +1458,15 @@
     {
      "sel": "1550230|Total - Away|Over 0.5",
      "texto": "Torino marca",
-     "cuota": 1.67,
+     "cuota": 1.73,
      "p": 0.696,
      "dato": "marca 1,3 por partido y el rival encaja 1,0",
-     "nota": 0.7429545554272904,
+     "nota": 0.7518311966604341,
      "partido": "Inter–Torino",
      "hora": "2026-12-13T15:00"
     }
    ],
-   "cuota": 4.04
+   "cuota": 4.19
   },
   {
    "equipo": "AC Milan",
@@ -1499,10 +1511,10 @@
     {
      "sel": "1550231|Match Winner|Home",
      "texto": "Gana Juventus",
-     "cuota": 1.4,
+     "cuota": 1.42,
      "p": 0.86,
      "dato": "Juventus: VVVVV en sus últimos 5",
-     "nota": 0.942561734638155,
+     "nota": 0.9551650389595558,
      "partido": "Juventus–Monza",
      "hora": "2026-12-14T20:45"
     },
@@ -1517,7 +1529,7 @@
      "hora": "2026-12-14T20:45"
     }
    ],
-   "cuota": 2.1
+   "cuota": 2.13
   },
   {
    "equipo": "Monza",
@@ -1526,6 +1538,18 @@
    "hora": "2026-12-14T20:45",
    "logo": "https://media.api-sports.io/football/teams/1579.png",
    "patas": [
+    {
+     "sel": "1550231|Away Player Shots|Samuele Birindelli - 1",
+     "texto": "Samuele Birindelli: 1+ remate",
+     "cuota": 1.67,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (1-1-1-1-2-2)",
+     "nota": 1.0808,
+     "equipo": "Monza",
+     "lado": "V",
+     "partido": "Juventus–Monza",
+     "hora": "2026-12-14T20:45"
+    },
     {
      "sel": "1550231|Away Player Shots|Gustavo Varela - 2",
      "texto": "Gustavo Varela: 2+ remates",
@@ -1559,7 +1583,7 @@
      "hora": "2026-12-14T20:45"
     }
    ],
-   "cuota": 3.92
+   "cuota": 6.55
   },
   {
    "equipo": "FC Augsburg",
@@ -1943,18 +1967,6 @@
      "hora": "2026-12-12T20:45"
     },
     {
-     "sel": "1552848|Home Player Shots|Pathe Mboup - 2",
-     "texto": "Pathe Mboup: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,95 por 90' (2-3-4-4-3-0)",
-     "nota": 0.84,
-     "equipo": "Stade Brestois 29",
-     "lado": "L",
-     "partido": "Stade Brestois 29–Estac Troyes",
-     "hora": "2026-12-12T20:45"
-    },
-    {
      "sel": "1552848|ShotOnTarget 1x2|Home",
      "texto": "Stade Brestois 29 remata más a puerta",
      "cuota": 1.44,
@@ -1975,7 +1987,7 @@
      "hora": "2026-12-12T20:45"
     }
    ],
-   "cuota": 3.95
+   "cuota": 2.82
   },
   {
    "equipo": "Estac Troyes",
@@ -2088,24 +2100,24 @@
    "logo": "https://media.api-sports.io/football/teams/81.png",
    "patas": [
     {
-     "sel": "1552854|Away Player Shots|Igor Paixao - 2",
-     "texto": "Igor Paixao: 2+ remates",
-     "cuota": 1.57,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,19 por 90' (1-4-3-3-2-5)",
-     "nota": 0.9140000000000001,
-     "equipo": "Marseille",
-     "lado": "V",
-     "partido": "Lyon–Marseille",
-     "hora": "2026-12-13T20:45"
-    },
-    {
      "sel": "1552854|Away Player Shots|Angel Gomes - 1",
      "texto": "Angel Gomes: 1+ remate",
      "cuota": 1.44,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 1,57 por 90' (2-1-2-1-2-0)",
      "nota": 0.864,
+     "equipo": "Marseille",
+     "lado": "V",
+     "partido": "Lyon–Marseille",
+     "hora": "2026-12-13T20:45"
+    },
+    {
+     "sel": "1552854|Away Player Shots|Igor Paixao - 2",
+     "texto": "Igor Paixao: 2+ remates",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,19 por 90' (1-4-3-3-2-5)",
+     "nota": 0.84,
      "equipo": "Marseille",
      "lado": "V",
      "partido": "Lyon–Marseille",
@@ -2123,7 +2135,7 @@
      "hora": "2026-12-13T20:45"
     }
    ],
-   "cuota": 4.07
+   "cuota": 3.63
   }
  ],
  "destacadas": [
@@ -2164,12 +2176,13 @@
      "logo_v": "https://media.api-sports.io/football/teams/517.png"
     },
     {
-     "sel": "1575250|Away Corners Over/Under|Over 2.5",
-     "texto": "FC Augsburg: más de 2,5 córners",
-     "cuota": 1.62,
-     "p": 0.837,
-     "dato": "FC Augsburg saca 5,2 córners y el rival concede 4,0",
-     "nota": 0.9916239487498095,
+     "sel": "1575250|Away Player Shots Total|Over 11.5",
+     "texto": "FC Augsburg: más de 11,5 remates",
+     "cuota": 1.73,
+     "p": 0.9,
+     "dato": "ha superado la línea en 8 de sus últimos 8 (25-19-15-13-22-19-15-17)",
+     "nota": 1.1325,
+     "lado": "V",
      "partido": "Borussia Dortmund–FC Augsburg",
      "hora": "2026-12-12T15:30",
      "liga": "Bundesliga",
@@ -2282,21 +2295,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/49.png"
     },
     {
-     "sel": "1552848|Home Player Shots|Raphael Le Guen - 1",
-     "texto": "Raphael Le Guen: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,80 por 90' (3-2-2-1-1)",
-     "nota": 0.976,
-     "equipo": "Stade Brestois 29",
-     "lado": "L",
-     "partido": "Stade Brestois 29–Estac Troyes",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/106.png",
-     "logo_v": "https://media.api-sports.io/football/teams/110.png"
-    },
-    {
      "sel": "1550229|Player Fouls Committed|Jacobo Ramon - 1",
      "texto": "Jacobo Ramon: comete 1+ falta",
      "cuota": 1.44,
@@ -2338,10 +2336,23 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/111.png",
      "logo_v": "https://media.api-sports.io/football/teams/1298.png"
+    },
+    {
+     "sel": "1552848|Away Corners Over/Under|Over 3.5",
+     "texto": "Estac Troyes: más de 3,5 córners",
+     "cuota": 1.67,
+     "p": 0.735,
+     "dato": "Estac Troyes saca 5,2 córners y el rival concede 4,8",
+     "nota": 0.8146774454293412,
+     "partido": "Stade Brestois 29–Estac Troyes",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/106.png",
+     "logo_v": "https://media.api-sports.io/football/teams/110.png"
     }
    ],
-   "cuota": 440.75,
-   "prob": 0.057
+   "cuota": 561.46,
+   "prob": 0.051
   },
   {
    "patas": [
@@ -2515,6 +2526,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/517.png"
     },
     {
+     "sel": "1575254|Player Fouls Committed|Christopher Nkunku - 1",
+     "texto": "Christopher Nkunku: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 1,65 por 90' (1-2-0-1-3)",
+     "nota": 0.7792857142857144,
+     "equipo": "RB Leipzig",
+     "lado": "V",
+     "partido": "1. FC Köln–RB Leipzig",
+     "hora": "2026-12-12T15:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/192.png",
+     "logo_v": "https://media.api-sports.io/football/teams/173.png"
+    },
+    {
      "sel": "1557513|Both Teams Score|Yes",
      "texto": "Ambos marcan (Ipswich–Newcastle)",
      "cuota": 1.57,
@@ -2529,12 +2555,12 @@
      "solo_todo": true
     },
     {
-     "sel": "1570489|Player Fouls Committed|Izan Merino - 1",
-     "texto": "Izan Merino: comete 1+ falta",
-     "cuota": 1.53,
+     "sel": "1570489|Player Fouls Committed|David Larrubia - 1",
+     "texto": "David Larrubia: comete 1+ falta",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (1-2-1-1-1-0)",
-     "nota": 0.9060000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,88 por 90' (0-3-1-3-2-1)",
+     "nota": 0.864,
      "equipo": "Malaga",
      "lado": "L",
      "partido": "Malaga–Barcelona",
@@ -2589,10 +2615,10 @@
     {
      "sel": "1552851|Away Player Shots|Andrija Bulatovic - 1",
      "texto": "Andrija Bulatovic: 1+ remate",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 1,53 por 90' (2-1-2-0-1-3)",
-     "nota": 0.9000000000000001,
+     "nota": 0.864,
      "equipo": "Lens",
      "lado": "V",
      "partido": "Nice–Lens",
@@ -2629,8 +2655,8 @@
      "solo_todo": true
     }
    ],
-   "cuota": 31.37,
-   "prob": 0.068,
+   "cuota": 39.68,
+   "prob": 0.052,
    "clave": "dia-2026-12-12-b",
    "titulo": "📅 La del sábado · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2653,8 +2679,8 @@
     {
      "sel": "1570489|Results/Both Teams Score|Away/Yes",
      "texto": "Gana Barcelona y ambos marcan",
-     "cuota": 2.25,
-     "p": 0.444,
+     "cuota": 2.2,
+     "p": 0.448,
      "dato": "Barcelona: VVVDV en sus últimos 5 · se esperan 1,3-3,1 goles",
      "partido": "Malaga–Barcelona",
      "hora": "2026-12-12T18:30",
@@ -2665,8 +2691,8 @@
     {
      "sel": "1570484|Results/Both Teams Score|Home/Yes",
      "texto": "Gana Real Betis y ambos marcan",
-     "cuota": 2.25,
-     "p": 0.365,
+     "cuota": 2.2,
+     "p": 0.37,
      "dato": "Real Betis: EDVVD en sus últimos 5 · se esperan 2,1-1,2 goles",
      "partido": "Real Betis–Racing Santander",
      "hora": "2026-12-12T21:00",
@@ -2675,8 +2701,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 12.15,
-   "prob": 0.061,
+   "cuota": 11.62,
+   "prob": 0.063,
    "clave": "tema-2026-12-12-gana_btts",
    "titulo": "⚽🏆 Gana y ambos marcan · sábado",
    "expl": "El favorito gana y marcan los dos · @10-15",
@@ -2784,20 +2810,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/517.png"
     },
     {
-     "sel": "1575250|Away Player Shots Total|Over 11.5",
-     "texto": "FC Augsburg: más de 11,5 remates",
-     "cuota": 1.73,
-     "p": 0.9,
-     "dato": "ha superado la línea en 8 de sus últimos 8 (25-19-15-13-22-19-15-17)",
-     "nota": 1.1325,
-     "lado": "V",
-     "partido": "Borussia Dortmund–FC Augsburg",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/165.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png"
-    },
-    {
      "sel": "1575256|Double Chance|Home/Draw",
      "texto": "SC Paderborn 07 o empate",
      "cuota": 1.4,
@@ -2839,6 +2851,19 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/36.png",
      "logo_v": "https://media.api-sports.io/football/teams/55.png"
+    },
+    {
+     "sel": "1557513|Corners 1x2|Away",
+     "texto": "Newcastle saca más córners",
+     "cuota": 1.62,
+     "p": 0.711,
+     "dato": "5,8 córners de Newcastle contra 3,5 del rival",
+     "nota": 0.7636413873751988,
+     "partido": "Ipswich–Newcastle",
+     "hora": "2026-12-12T16:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/57.png",
+     "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
      "sel": "1570492|Away Player Shots|Jorge De Frutos - 2",
@@ -2911,6 +2936,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/169.png"
     },
     {
+     "sel": "1552848|Home Player Shots|Raphael Le Guen - 1",
+     "texto": "Raphael Le Guen: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,80 por 90' (3-2-2-1-1)",
+     "nota": 0.976,
+     "equipo": "Stade Brestois 29",
+     "lado": "L",
+     "partido": "Stade Brestois 29–Estac Troyes",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/106.png",
+     "logo_v": "https://media.api-sports.io/football/teams/110.png"
+    },
+    {
      "sel": "1550229|Player Fouls Committed|Jacobo Ramon - 1",
      "texto": "Jacobo Ramon: comete 1+ falta",
      "cuota": 1.44,
@@ -2928,10 +2968,10 @@
     {
      "sel": "1552851|Away Player Shots|Andrija Bulatovic - 1",
      "texto": "Andrija Bulatovic: 1+ remate",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 1,53 por 90' (2-1-2-0-1-3)",
-     "nota": 0.9000000000000001,
+     "nota": 0.864,
      "equipo": "Lens",
      "lado": "V",
      "partido": "Nice–Lens",
@@ -2939,19 +2979,6 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/84.png",
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
-    },
-    {
-     "sel": "1552848|Away Corners Over/Under|Over 3.5",
-     "texto": "Estac Troyes: más de 3,5 córners",
-     "cuota": 1.67,
-     "p": 0.735,
-     "dato": "Estac Troyes saca 5,2 córners y el rival concede 4,8",
-     "nota": 0.8146774454293412,
-     "partido": "Stade Brestois 29–Estac Troyes",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/106.png",
-     "logo_v": "https://media.api-sports.io/football/teams/110.png"
     },
     {
      "sel": "1552849|Shots.1x2|Home",
@@ -2967,8 +2994,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/1298.png"
     }
    ],
-   "cuota": 690.31,
-   "prob": 0.036
+   "cuota": 520.23,
+   "prob": 0.034
   },
   {
    "clave": "todo-2026-12-12-3",
@@ -3020,21 +3047,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
-     "sel": "1575250|Player Fouls Committed|Waldemar Anton - 1",
-     "texto": "Waldemar Anton: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,69 por 90' (3-1-2-2-2-0)",
-     "nota": 0.9060000000000001,
-     "equipo": "Borussia Dortmund",
-     "lado": "L",
-     "partido": "Borussia Dortmund–FC Augsburg",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/165.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png"
-    },
-    {
      "sel": "1575256|To Win Either Half|Home",
      "texto": "SC Paderborn 07 gana alguna de las dos partes",
      "cuota": 1.62,
@@ -3074,6 +3086,19 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/533.png",
      "logo_v": "https://media.api-sports.io/football/teams/728.png"
+    },
+    {
+     "sel": "1552852|Away Corners Over/Under|Over 2.5",
+     "texto": "Paris FC: más de 2,5 córners",
+     "cuota": 1.73,
+     "p": 0.688,
+     "dato": "Paris FC saca 4,3 córners y el rival concede 2,8",
+     "nota": 0.7376827711203576,
+     "partido": "Paris Saint Germain–Paris FC",
+     "hora": "2026-12-12T17:15",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/85.png",
+     "logo_v": "https://media.api-sports.io/football/teams/114.png"
     },
     {
      "sel": "1550233|Total ShotOnGoal|Over 8.5",
@@ -3173,8 +3198,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
     }
    ],
-   "cuota": 364.77,
-   "prob": 0.031
+   "cuota": 412.45,
+   "prob": 0.027
   },
   {
    "clave": "todo-2026-12-13",
@@ -3213,18 +3238,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
-     "sel": "1550230|Away Player Shots Total|Over 7.5",
-     "texto": "Torino: más de 7,5 remates",
-     "cuota": 1.73,
-     "p": 0.9,
-     "dato": "ha superado la línea en 8 de sus últimos 8 (9-17-11-12-10-12-12-15)",
-     "nota": 1.1325,
-     "lado": "V",
-     "partido": "Inter–Torino",
+     "sel": "1557507|Total - Away|Over 0.5",
+     "texto": "Bournemouth marca",
+     "cuota": 1.57,
+     "p": 0.888,
+     "dato": "marca 2,0 por partido y el rival encaja 1,0",
+     "nota": 1.0718563320675263,
+     "partido": "Arsenal–Bournemouth",
      "hora": "2026-12-13T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/505.png",
-     "logo_v": "https://media.api-sports.io/football/teams/503.png"
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/42.png",
+     "logo_v": "https://media.api-sports.io/football/teams/35.png"
     },
     {
      "sel": "1557516|Away Player Shots|Dan Ndoye - 2",
@@ -3253,6 +3277,19 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/97.png",
      "logo_v": "https://media.api-sports.io/football/teams/79.png"
+    },
+    {
+     "sel": "1550230|Home Team Total Cards|Over 0.5",
+     "texto": "Inter ve más de 0,5 tarjetas",
+     "cuota": 1.44,
+     "p": 0.765,
+     "dato": "Inter ve 1,5 amarillas por partido",
+     "nota": 0.804539104478668,
+     "partido": "Inter–Torino",
+     "hora": "2026-12-13T15:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/505.png",
+     "logo_v": "https://media.api-sports.io/football/teams/503.png"
     },
     {
      "sel": "1570485|Goalkeeper Saves|Leo Roman - 3",
@@ -3356,21 +3393,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/489.png"
     },
     {
-     "sel": "1552854|Away Player Shots|Angel Gomes - 1",
-     "texto": "Angel Gomes: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (2-1-2-1-2-0)",
-     "nota": 0.864,
-     "equipo": "Marseille",
-     "lado": "V",
-     "partido": "Lyon–Marseille",
-     "hora": "2026-12-13T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/80.png",
-     "logo_v": "https://media.api-sports.io/football/teams/81.png"
-    },
-    {
      "sel": "1570490|Player Fouls Committed|Asier Osambela - 2",
      "texto": "Asier Osambela: comete 2+ faltas",
      "cuota": 1.53,
@@ -3386,8 +3408,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 323.05,
-   "prob": 0.075
+   "cuota": 293.18,
+   "prob": 0.071
   },
   {
    "patas": [
@@ -3766,8 +3788,8 @@
     {
      "sel": "1557510|Both Teams Score|Yes",
      "texto": "Ambos marcan (Crystal Palace–Manchester United)",
-     "cuota": 1.5,
-     "p": 0.634,
+     "cuota": 1.44,
+     "p": 0.647,
      "dato": "marcan los dos en el 70% y el 60% de sus partidos",
      "partido": "Crystal Palace–Manchester United",
      "hora": "2026-12-13T20:00",
@@ -3776,8 +3798,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
     }
    ],
-   "cuota": 14.66,
-   "prob": 0.047,
+   "cuota": 14.08,
+   "prob": 0.048,
    "clave": "tema-2026-12-13-btts",
    "titulo": "⚽⚽ Ambos marcan · domingo",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -3805,17 +3827,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
-     "sel": "1557507|Total - Away|Over 0.5",
-     "texto": "Bournemouth marca",
-     "cuota": 1.57,
-     "p": 0.888,
-     "dato": "marca 2,0 por partido y el rival encaja 1,0",
-     "nota": 1.0718563320675263,
-     "partido": "Arsenal–Bournemouth",
+     "sel": "1550230|Away Player Shots Total|Over 7.5",
+     "texto": "Torino: más de 7,5 remates",
+     "cuota": 1.73,
+     "p": 0.9,
+     "dato": "ha superado la línea en 8 de sus últimos 8 (9-17-11-12-10-12-12-15)",
+     "nota": 1.1325,
+     "lado": "V",
+     "partido": "Inter–Torino",
      "hora": "2026-12-13T15:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/42.png",
-     "logo_v": "https://media.api-sports.io/football/teams/35.png"
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/505.png",
+     "logo_v": "https://media.api-sports.io/football/teams/503.png"
     },
     {
      "sel": "1552850|Home Player Shots|Noah Cadiou - 1",
@@ -3844,19 +3867,6 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/51.png",
      "logo_v": "https://media.api-sports.io/football/teams/45.png"
-    },
-    {
-     "sel": "1550230|Home Team Total Cards|Over 0.5",
-     "texto": "Inter ve más de 0,5 tarjetas",
-     "cuota": 1.44,
-     "p": 0.765,
-     "dato": "Inter ve 1,5 amarillas por partido",
-     "nota": 0.804539104478668,
-     "partido": "Inter–Torino",
-     "hora": "2026-12-13T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/505.png",
-     "logo_v": "https://media.api-sports.io/football/teams/503.png"
     },
     {
      "sel": "1557516|Home Player Shots|Thomas Meunier - 1",
@@ -3902,6 +3912,21 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/544.png",
      "logo_v": "https://media.api-sports.io/football/teams/531.png"
+    },
+    {
+     "sel": "1575248|Player Fouls Committed|Tom Bischof - 1",
+     "texto": "Tom Bischof: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 1,43 por 90' (1-2-1-1)",
+     "nota": 1.0015999999999998,
+     "equipo": "Bayern München",
+     "lado": "V",
+     "partido": "1899 Hoffenheim–Bayern München",
+     "hora": "2026-12-13T17:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/167.png",
+     "logo_v": "https://media.api-sports.io/football/teams/157.png"
     },
     {
      "sel": "1550235|Player Fouls Committed|Radu Dragusin - 1",
@@ -3962,19 +3987,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
     },
     {
-     "sel": "1552854|Away Player Shots|Igor Paixao - 2",
-     "texto": "Igor Paixao: 2+ remates",
-     "cuota": 1.57,
+     "sel": "1550234|Player Fouls Committed|Strahinja Pavlovic - 1",
+     "texto": "Strahinja Pavlovic: comete 1+ falta",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,19 por 90' (1-4-3-3-2-5)",
-     "nota": 0.9140000000000001,
-     "equipo": "Marseille",
+     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-4-1-2-1-0)",
+     "nota": 0.864,
+     "equipo": "AC Milan",
      "lado": "V",
-     "partido": "Lyon–Marseille",
+     "partido": "Napoli–AC Milan",
      "hora": "2026-12-13T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/80.png",
-     "logo_v": "https://media.api-sports.io/football/teams/81.png"
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/492.png",
+     "logo_v": "https://media.api-sports.io/football/teams/489.png"
     },
     {
      "sel": "1570490|Away Player Shots|Raul Moro - 1",
@@ -3992,8 +4017,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 374.98,
-   "prob": 0.052
+   "cuota": 378.98,
+   "prob": 0.061
   },
   {
    "clave": "todo-2026-12-13-3",
@@ -4165,20 +4190,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
     },
     {
-     "sel": "1550234|Away Player Shots Total|Over 11.5",
-     "texto": "AC Milan: más de 11,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (7-15-6-12-12-14-19-14)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Napoli–AC Milan",
-     "hora": "2026-12-13T20:45",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/489.png"
-    },
-    {
      "sel": "1552854|Away Player Shots Total|Over 11.5",
      "texto": "Marseille: más de 11,5 remates",
      "cuota": 1.8,
@@ -4191,6 +4202,20 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/80.png",
      "logo_v": "https://media.api-sports.io/football/teams/81.png"
+    },
+    {
+     "sel": "1550234|Away Player Shots Total|Over 11.5",
+     "texto": "AC Milan: más de 11,5 remates",
+     "cuota": 1.8,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (7-15-6-12-12-14-19-14)",
+     "nota": 0.7699999999999999,
+     "lado": "V",
+     "partido": "Napoli–AC Milan",
+     "hora": "2026-12-13T20:45",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/492.png",
+     "logo_v": "https://media.api-sports.io/football/teams/489.png"
     },
     {
      "sel": "1570490|Player Fouls Committed|Dean Huijsen - 1",
