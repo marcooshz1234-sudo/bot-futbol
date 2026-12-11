@@ -25810,9 +25810,60 @@
     "motivo": "Knee Injury - ACL"
    }
   ],
-  "1608406": []
+  "1608406": [],
+  "1576563": [],
+  "1550228": [
+   {
+    "equipo": 490,
+    "jugador": "A. Deiola",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 490,
+    "jugador": "M. Felici",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 490,
+    "jugador": "R. Kofler",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 490,
+    "jugador": "J. Liteta",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 490,
+    "jugador": "P. Mendy",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 490,
+    "jugador": "Y. Mina",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 517,
+    "jugador": "B. Franjic",
+    "tipo": "Missing Fixture",
+    "motivo": "Shoulder Injury"
+   },
+   {
+    "equipo": 517,
+    "jugador": "M. Sverko",
+    "tipo": "Missing Fixture",
+    "motivo": "Hip Injury"
+   }
+  ]
  },
- "ultima": "2026-12-11T08:36:24.479699+01:00",
+ "ultima": "2026-12-11T09:06:56.979486+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

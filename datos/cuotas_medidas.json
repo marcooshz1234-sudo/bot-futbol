@@ -10503,5 +10503,81 @@
     0.99
    ]
   ]
+ },
+ {
+  "id": "2026-12-11-loca-th-1430-escudos",
+  "fecha": "2026-12-11T14:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1552847|Total - Home|Over 0.5",
+   "1552847|Away Player Shots|Casper Tengstedt - 3",
+   "1552847|To Win Either Half|Away",
+   "1552847|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.4,
+   1.44,
+   1.44,
+   1.91
+  ],
+  "real": 5.46,
+  "multiplicando": 5.545,
+  "aj": 0.8529880270309872,
+  "parejas": [
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-11-loca-th-2000-escudos",
+  "fecha": "2026-12-11T20:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1570486|Away Player Shots|Gabriel Suazo - 1",
+   "1570486|Player Fouls Committed|Lucas Stassin - 1",
+   "1570486|Match Winner|Away",
+   "1570486|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.73,
+   1.4,
+   1.91,
+   2.1
+  ],
+  "real": 10.52,
+  "multiplicando": 9.715,
+  "aj": 0.8979532756205529,
+  "parejas": [
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
  }
 ]
