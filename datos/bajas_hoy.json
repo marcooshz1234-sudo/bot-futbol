@@ -25532,12 +25532,6 @@
     "jugador": "D. Birligea",
     "tipo": "Missing Fixture",
     "motivo": "Thigh Injury"
-   },
-   {
-    "equipo": 512,
-    "jugador": "G. Kvernadze",
-    "tipo": "Missing Fixture",
-    "motivo": "Calf Injury"
    }
   ],
   "1570058": [],
@@ -25880,12 +25874,6 @@
     "jugador": "C. Campbell",
     "tipo": "Missing Fixture",
     "motivo": "Ankle Injury"
-   },
-   {
-    "equipo": 1660,
-    "jugador": "J. Gyamerah",
-    "tipo": "Questionable",
-    "motivo": "Illness"
    }
   ],
   "1573669": [],
@@ -25898,15 +25886,15 @@
    },
    {
     "equipo": 172,
-    "jugador": "Y. Spalt",
+    "jugador": "R. Hendriks",
     "tipo": "Missing Fixture",
-    "motivo": "Hip Injury"
+    "motivo": "Foot Injury"
    },
    {
     "equipo": 172,
-    "jugador": "M. Mittelstadt",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
+    "jugador": "Y. Spalt",
+    "tipo": "Missing Fixture",
+    "motivo": "Hip Injury"
    },
    {
     "equipo": 182,
@@ -26020,9 +26008,9 @@
    },
    {
     "equipo": 170,
-    "jugador": "C. Matsima",
+    "jugador": "C. Brackelmann",
     "tipo": "Questionable",
-    "motivo": "Groin Injury"
+    "motivo": "Foot Injury"
    }
   ],
   "1575254": [
@@ -26043,12 +26031,6 @@
     "jugador": "T. Hubers",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 192,
-    "jugador": "I. Rondic",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
    },
    {
     "equipo": 192,
@@ -26079,6 +26061,12 @@
     "jugador": "M. Guiu",
     "tipo": "Missing Fixture",
     "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 173,
+    "jugador": "C. Lukeba",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
    },
    {
     "equipo": 173,
@@ -26157,15 +26145,15 @@
   "1557513": [
    {
     "equipo": 57,
-    "jugador": "E. Palacios",
+    "jugador": "D. Furlong",
     "tipo": "Missing Fixture",
-    "motivo": "Hamstring Injury"
+    "motivo": "Knee Injury"
    },
    {
     "equipo": 57,
-    "jugador": "D. Furlong",
-    "tipo": "Questionable",
-    "motivo": "Knee Injury"
+    "jugador": "E. Palacios",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
    },
    {
     "equipo": 34,
@@ -26249,6 +26237,12 @@
    },
    {
     "equipo": 63,
+    "jugador": "B. Aaronson",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 63,
     "jugador": "D. James",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
@@ -26262,8 +26256,8 @@
    {
     "equipo": 63,
     "jugador": "N. Okafor",
-    "tipo": "Questionable",
-    "motivo": "Calf Injury"
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
    }
   ],
   "1563334": [
@@ -26283,6 +26277,12 @@
   "1570492": [
    {
     "equipo": 533,
+    "jugador": "T. Buchanan",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 533,
     "jugador": "A. Diatta",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
@@ -26298,12 +26298,6 @@
     "jugador": "R. Veiga",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 533,
-    "jugador": "T. Buchanan",
-    "tipo": "Questionable",
-    "motivo": "Hamstring Injury"
    },
    {
     "equipo": 728,
@@ -26322,12 +26316,6 @@
     "jugador": "Luiz Felipe",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 728,
-    "jugador": "M. Sadick",
-    "tipo": "Questionable",
-    "motivo": "Injury"
    }
   ],
   "1563331": [
@@ -26412,12 +26400,6 @@
   "1557511": [
    {
     "equipo": 36,
-    "jugador": "J. Andersen",
-    "tipo": "Missing Fixture",
-    "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 36,
     "jugador": "C. Bassey",
     "tipo": "Missing Fixture",
     "motivo": "Yellow Cards"
@@ -26436,9 +26418,21 @@
    },
    {
     "equipo": 36,
+    "jugador": "H. Larsson",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 36,
     "jugador": "B. Lecomte",
     "tipo": "Missing Fixture",
     "motivo": "Achilles Tendon Injury"
+   },
+   {
+    "equipo": 36,
+    "jugador": "R. Sessegnon",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
    },
    {
     "equipo": 36,
@@ -26447,28 +26441,10 @@
     "motivo": "Injury"
    },
    {
-    "equipo": 36,
-    "jugador": "H. Larsson",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 36,
-    "jugador": "R. Sessegnon",
-    "tipo": "Questionable",
-    "motivo": "Hamstring Injury"
-   },
-   {
     "equipo": 55,
     "jugador": "N. Collins",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 55,
-    "jugador": "K. Furo",
-    "tipo": "Missing Fixture",
-    "motivo": "Surgery"
    },
    {
     "equipo": 55,
@@ -26490,15 +26466,15 @@
    },
    {
     "equipo": 55,
-    "jugador": "C. Wilson",
+    "jugador": "J. Schuster",
     "tipo": "Missing Fixture",
-    "motivo": "Foot Injury"
+    "motivo": "Knock"
    },
    {
     "equipo": 55,
-    "jugador": "J. Schuster",
-    "tipo": "Questionable",
-    "motivo": "Injury"
+    "jugador": "C. Wilson",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
    }
   ],
   "1552258": [
@@ -26734,12 +26710,6 @@
     "jugador": "Joao Pedro",
     "tipo": "Missing Fixture",
     "motivo": "Thigh Injury"
-   },
-   {
-    "equipo": 49,
-    "jugador": "M. Lacroix",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
    }
   ],
   "1570067": [],
@@ -26761,6 +26731,12 @@
     "jugador": "J. Lobete",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 535,
+    "jugador": "D. Murillo",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
    },
    {
     "equipo": 535,
@@ -26938,15 +26914,15 @@
    },
    {
     "equipo": 500,
-    "jugador": "O. El Azzouzi",
-    "tipo": "Missing Fixture",
-    "motivo": "Thigh Injury"
-   },
-   {
-    "equipo": 500,
     "jugador": "J. Enem",
     "tipo": "Missing Fixture",
     "motivo": "Achilles Tendon Injury"
+   },
+   {
+    "equipo": 500,
+    "jugador": "U. Happonen",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
    },
    {
     "equipo": 500,
@@ -26957,7 +26933,7 @@
    {
     "equipo": 500,
     "jugador": "M. Vitik",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    }
   ],
@@ -27026,12 +27002,6 @@
    },
    {
     "equipo": 543,
-    "jugador": "H. Bellerin",
-    "tipo": "Missing Fixture",
-    "motivo": "Groin Injury"
-   },
-   {
-    "equipo": 543,
     "jugador": "D. Ceballos",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
@@ -27047,12 +27017,6 @@
     "jugador": "G. Lo Celso",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 543,
-    "jugador": "I. Losada",
-    "tipo": "Missing Fixture",
-    "motivo": "Coach's Decision"
    },
    {
     "equipo": 543,
@@ -27101,6 +27065,12 @@
    },
    {
     "equipo": 110,
+    "jugador": "I. Boura",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 110,
     "jugador": "N. Donkor",
     "tipo": "Missing Fixture",
     "motivo": "Injury"
@@ -27125,14 +27095,14 @@
    },
    {
     "equipo": 110,
-    "jugador": "Y. Titi",
+    "jugador": "A. Phliponeau",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
+    "motivo": "Hip Injury"
    },
    {
     "equipo": 110,
-    "jugador": "I. Boura",
-    "tipo": "Questionable",
+    "jugador": "Y. Titi",
+    "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
    },
    {
@@ -27220,7 +27190,7 @@
   ],
   "1575568": []
  },
- "ultima": "2026-12-11T18:59:24.745267+01:00",
+ "ultima": "2026-12-11T19:30:01.188995+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
