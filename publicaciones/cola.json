@@ -8299,5 +8299,19 @@
     "solo_en": [
       "threads"
     ]
+  },
+  {
+    "id": "2026-12-11-balance-auto",
+    "fecha": "2026-12-11T23:15",
+    "texto": "📊 RESUMEN DEL VIERNES 🍀\n\n✅ 4 de 5 picks en verde\n\n😤 Se nos escaparon:\n🔸 Gana el Almeria @1,67 · Almeria 3–3 Albacete\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-11-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram",
+      "threads"
+    ]
   }
 ]
