@@ -25478,18 +25478,6 @@
     "motivo": "Red Card"
    },
    {
-    "equipo": 108,
-    "jugador": "D. Namaso",
-    "tipo": "Questionable",
-    "motivo": "Ankle Injury"
-   },
-   {
-    "equipo": 108,
-    "jugador": "A. Piedfort",
-    "tipo": "Questionable",
-    "motivo": "Shin Injury"
-   },
-   {
     "equipo": 96,
     "jugador": "G. Bakhouche Piernas",
     "tipo": "Missing Fixture",
@@ -25729,7 +25717,7 @@
   ],
   "1575563": []
  },
- "ultima": "2026-12-11T04:51:47.508578+01:00",
+ "ultima": "2026-12-11T05:23:14.045824+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
