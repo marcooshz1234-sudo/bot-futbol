@@ -7912,5 +7912,33 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-11-info-top-1552260-de35b",
+    "fecha": "2026-12-11T15:58",
+    "texto": "⚠️ INFORMACIÓN TOP\n\n⚽ PEC Zwolle – Excelsior · mañana 21:00\n\n🚨 Excelsior: brote de virus en la plantilla\n\n👨‍💻 El Excelsior recupera a casi toda la plantilla tras el norovirus\n👨‍💻 Mario Domínguez deja atrás una semana insólita lejos del Valencia CF: el norovirus paralizó al Excelsior\n\n🍀 Gana PEC Zwolle @2,38\n\n📉 Estas cuotas bajan rápido: entrad pronto 🔥",
+    "foto": null,
+    "origen": "info_top",
+    "directo": true,
+    "requiere_ok": true,
+    "aviso": "🕵️ Posible INFORMACIÓN TOP (2 medios):\n• Tu Futbolero: El Excelsior recupera a casi toda la plantilla tras el norovirus\n  https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWXNTNWVPd0ZKeF84TTB4bThGaU14Y0RyZkdJOFBxZ2JQVnN4MFBQMV90MTNqcENRN2otODF0aDU0YUpWN1p6a3dDTVNKSjFFd3dHY0h0TDN5dkhEUVlobXk5bkhLeURTcTh5OTFYWEdQNHR0UVUwdGFOQnk2ZWFLRlZDalhvUzZzTXNpZUJMcEhBRG0zSVB6UjhjXzkwZnRIbnAyWEVxbnk?oc=5\n• Superdeporte: Mario Domínguez deja atrás una semana insólita lejos del Valencia CF: el norovirus paralizó al Excelsior\n  https://news.google.com/rss/articles/CBMiygFBVV95cUxQLXFsaWFkUjJoclAwQ1FVTVMxLXlZZHdFRGExeDYxRTJMYWtQOGxzQUJvS0RxZEVBLVQ4M0RCVzhyMkQzSWNQZjFCOUVUYmIyUzF6OWFDeDFJb1JBWGJmZXVOZ3Q0SUNuOGk4RVIxbG5FM1F4WWJyeHhZUElGT3FlamwtRWh4LThfOExqa3E0blpKT19abi1HR0FNMDhNVXp0M0dIWkNwX0gxYklsSm5LRVE4aUItYUcxTFBxSWFWbjYzVll6M3hBaFZB0gHKAUFVX3lxTFAtcWxpYWRSMmhyUDBDUVVNUzEteVlkd0VEYTF4NjFFMkxha1A4bHNBQm9LRHFkRUEtVDgzREJXOHIyRDNJY1BmMUI5RVRiYjJTMXo5YUN4MUlvUkFYYmZldU5ndDRJQ244aThFUjFsbkUzUXhZYnJ4eFlQSUZPcWVqbC1FaHgtOF84TGprcTRuWkpPX1puLUdHQU0wOE1VenQzR0haQ3BfSDFiSWxKbktFUThpQi1hRzFMUHFJYVZuNjNWWXozeEFoVkE?oc=5\n\nRevisa que la noticia es buena y reescribe las líneas si hace falta (las 👨‍💻 son los titulares). Solo sale si le das a Publicar.",
+    "sel": [
+      "1552260|Match Winner|Home"
+    ],
+    "cuotas": [
+      2.38
+    ],
+    "partido_id": 1552260,
+    "tarjeta": {
+      "local": "PEC Zwolle",
+      "visitante": "Excelsior",
+      "id_l": 193,
+      "id_v": 196,
+      "logo_l": "https://media.api-sports.io/football/teams/193.png",
+      "logo_v": "https://media.api-sports.io/football/teams/196.png",
+      "fecha": "2026-12-12T21:00",
+      "liga": "Eredivisie"
+    },
+    "caducada": "fuera de las 5 grandes"
   }
 ]
