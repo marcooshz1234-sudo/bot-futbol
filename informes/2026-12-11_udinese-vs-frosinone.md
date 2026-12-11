@@ -1,7 +1,7 @@
 # Udinese – Frosinone
 **Serie A** · Regular Season - 15 · 11/12/2026 20:45 (hora España) · Bluenergy Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
 
 ## Cuotas Bet365
 _Actualizadas: 11/12 04:50_

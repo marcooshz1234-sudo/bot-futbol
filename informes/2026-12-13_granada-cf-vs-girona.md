@@ -1,7 +1,7 @@
 # Granada CF – Girona
 **Segunda División** · Regular Season - 18 · 13/12/2026 16:15 (hora España) · Nuevo Los Cármenes
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
 
 ## Cuotas Bet365
 _Actualizadas: 11/12 04:52_

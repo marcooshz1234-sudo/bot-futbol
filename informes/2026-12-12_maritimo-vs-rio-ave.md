@@ -1,7 +1,7 @@
 # Maritimo – Rio Ave
 **Primeira Liga** · Regular Season - 14 · 12/12/2026 19:00 (hora España) · Estádio do Marítimo
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
 
 ## Cuotas Bet365
 _Actualizadas: 11/12 04:51_

@@ -1,7 +1,7 @@
 # Borussia Dortmund – FC Augsburg
 **Bundesliga** · Regular Season - 13 · 12/12/2026 15:30 (hora España) · Signal Iduna Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
 
 ## Cuotas Bet365
 _Actualizadas: 11/12 04:50_

@@ -1,7 +1,7 @@
 # Albinoleffe – Lecco
 **Serie C** · Girone A - 18 · 12/12/2026 17:30 (hora España) · AlbinoLeffe
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
 
 ## Cuotas Bet365
 _Actualizadas: 11/12 04:51_

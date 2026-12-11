@@ -1,7 +1,7 @@
 # Leganes – AD Ceuta FC
 **Segunda División** · Regular Season - 18 · 12/12/2026 14:00 (hora España) · Municipal de Butarque
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 04:54._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
 
 ## Cuotas Bet365
 _Actualizadas: 11/12 04:50_
