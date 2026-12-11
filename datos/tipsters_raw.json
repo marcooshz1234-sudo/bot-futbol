@@ -5312,13 +5312,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/102002",
-   "fecha": "2026-12-09T10:41",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-09T10:47"
-  },
-  {
    "id": "-1001550157115/102005",
    "fecha": "2026-12-09T11:08",
    "texto": "",
@@ -6811,6 +6804,14 @@
    "foto": true,
    "visto": "2026-12-11T21:47",
    "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102207.jpg"
+  },
+  {
+   "id": "-1001550157115/102208",
+   "fecha": "2026-12-11T22:22",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-11T22:22",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102208.jpg"
   }
  ],
  "MisterBasquet 🏀": [
@@ -22692,14 +22693,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/197087",
-   "fecha": "2026-12-08T18:49",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-08T18:51",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197087.jpg"
-  },
-  {
    "id": "-1001233274610/197088",
    "fecha": "2026-12-08T18:52",
    "texto": "¡OTRO STAKAZO ACERTADO! 💰✅\n\nSeguimos en esta dinámica donde absolutamente todo lo que tocamos lo convertimos en oro 🥇\n\n❗️VAMOS VAMOS VAMOS❗️",
@@ -24170,6 +24163,14 @@
    "texto": "¡STAKAZO PARA DENTROOO! 🏆✅\n\nAsi se empieza el Mundial 🙌",
    "foto": false,
    "visto": "2026-12-11T22:12"
+  },
+  {
+   "id": "-1001233274610/197294",
+   "fecha": "2026-12-11T22:14",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-11T22:22",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197294.jpg"
   }
  ],
  "Pick Maestro": [
