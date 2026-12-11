@@ -11,6 +11,17 @@
 
 ---
 
+## ⭐ SISTEMA DE PICKS DE TELEGRAM (11/12, Marcos: «ORDEN_CLAUDE_SISTEMA_PICKS») — manda sobre cualquier norma de volumen de abajo
+Texto completo: `docs_internos/ORDEN_SISTEMA_PICKS_11dic.md`. Resumen:
+- 🎯 **Lo que manda es el % de acierto, no el volumen.** Mejor 1 pick que acierte que 4-5 que fallen. Nunca se rellena; si no hay valor, se dice y sale solo la escalera.
+- 🤖 **Listón:** probabilidad estimada ≥ 78 % y ventaja ≥ 5 puntos sobre 1/cuota de bet365; cuota 1,35-1,80. Faltas y remates de jugador y «más de 2,5 goles»: ≥ 82 % y ventaja ≥ 8. Fuera: ambos marcan, «menos de», descanso, tarjetas del partido, paradas. (sistema_picks.py, al publicar los picks del bot desde el 12/12; test_sistema_picks_11dic)
+- 🤖 **Correlación:** máximo 2 picks por partido y nunca dos de la misma familia (dos faltas, dos de goles, dos de resultado).
+- 👤 **Método de Claude para cada pick:** forma del mismo campo (8+ partidos) de las dos caras, bajas, once, qué se juega, nivel del rival, cuota exacta de bet365, árbitro si toca; probabilidad = 55-60 % lo propio + 40-45 % lo que concede el rival, con penalizaciones (muestra < 10: −5 a −10; baja clave: −8 a −12; duda: −4 a −6; rival superior: −5 a −10; contexto ±5); lista de riesgos. Formato: tabla (partido · hora · pick · cuota · % cuota · estimación · ventaja · datos · riesgo), descartes y cuántos pasan el listón.
+- 👤 **Si Marcos pide un mínimo de 3** y no llegan: se completa con los siguientes mejores marcados como «menor confianza».
+- 🪜 **Escalera:** una cosa de 1,60-2,10, la más sólida en ese rango; no se fuerza.
+- 📊 **Calibración:** cada pick de Telegram se apunta con su % (datos/calibracion_tg.json); cada 40-50 picks, `python3 calibracion_tg.py` por tramos y se corrige el listón.
+- ~~Mínimo diario / 7-11 picks / plan B de relleno~~ (anulado el 11/12; ajuste «minimo_diario» apagado).
+
 ## 0. Para qué es cada red (16/11, Marcos) — manda sobre lo de abajo si choca
 - **Threads e Instagram = COMBILOCAS de verdad, para captar gente que se vaya al Telegram.** Mucho volumen: todos los picks que gusten del día, combis con escudos, listas, GANADORES, y muchas combis locas (cuota 100, cuota 500…).
   - Formato: partidos sin foto → solo texto con emojis; un partido con 4-5 cosas → los 2 escudos; un pick solo → su foto.

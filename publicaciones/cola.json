@@ -7803,7 +7803,8 @@
       "instagram_reel": null,
       "instagram_story": null,
       "facebook": null
-    }
+    },
+    "prob_estimada": 0.75
   },
   {
     "id": "2026-12-11-pick-claude-almeria",
@@ -7824,7 +7825,8 @@
     "sin_instagram": true,
     "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación",
     "fuera_ok": true,
-    "pedida": true
+    "pedida": true,
+    "prob_estimada": 0.65
   },
   {
     "id": "2026-12-11-pick-claude-hamburgo-mas25",
@@ -7843,7 +7845,8 @@
       "telegram"
     ],
     "sin_instagram": true,
-    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación"
+    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación",
+    "prob_estimada": 0.6
   },
   {
     "id": "2026-12-11-pick-claude-masini",
@@ -7862,7 +7865,8 @@
       "telegram"
     ],
     "sin_instagram": true,
-    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación"
+    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación",
+    "prob_estimada": 0.8
   },
   {
     "id": "2026-12-11-pick-claude-monterisi",
@@ -7881,6 +7885,7 @@
       "telegram"
     ],
     "sin_instagram": true,
-    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación"
+    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación",
+    "prob_estimada": 0.75
   }
 ]

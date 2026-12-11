@@ -328,7 +328,8 @@ def estado_guardado(reg):
     hueco 2026-12-11-pick-seguro; luego el bot metió ahí otro pick (Auxerre, Ligue 1) y heredó el bloqueo. Como esa
     comprobación es barata y se repite en cada vuelta, si el post no salió se vuelve a mirar con lo que lleva ahora."""
     reg = dict(reg)
-    if reg.get("caducada") == "fuera de las 5 grandes" and not (reg.get("enviado") or reg.get("mensaje_id")):
+    if (reg.get("caducada") == "fuera de las 5 grandes" or str(reg.get("caducada", "")).startswith("no pasa el listón")) \
+            and not (reg.get("enviado") or reg.get("mensaje_id")):
         reg.pop("caducada")
     return reg
 
@@ -406,6 +407,22 @@ def main(objetivo=None):
             p["caducada"] = "cancelado"
             cambios += 1
             continue
+        try:   # 11/12 (Marcos, ORDEN_CLAUDE_SISTEMA_PICKS): los picks del bot solo salen si pasan el listón
+            import sistema_picks as SP
+            if SP.es_pick_auto(p) and p["fecha"][:10] >= "2026-12-12":
+                ev = SP.evaluar_post(p)
+                hoy_ = p["fecha"][:10]
+                pub = [s for x in cola + auto if x.get("mensaje_id") and str(x.get("fecha", ""))[:10] == hoy_
+                       for s in x.get("sel") or []]
+                mot = None if ev.get("ok") else ev.get("motivo")
+                mot = mot or SP.correlacion(p, pub)
+                if mot:
+                    p["caducada"] = f"no pasa el listón: {mot}"
+                    cambios += 1
+                    print(f"{p['id']}: no sale ({p['caducada']})")
+                    continue
+        except Exception as e:
+            print("sistema_picks:", e)
         cuando = datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID)
         rel = (control.get("aprobados") or {}).get(p["id"])
         if rel and not p.get("requiere_ok"):   # 22/11: relanzar un post que caducó por retraso (el cron se saltó 3 h)
@@ -547,6 +564,12 @@ def main(objetivo=None):
         p["enviado"] = ahora.strftime("%Y-%m-%dT%H:%M")
         p["mensaje_id"] = r["result"]["message_id"]
         p.pop("error", None)
+        try:   # 11/12: calibración (cada pick de Telegram con su % estimado)
+            import sistema_picks as SP
+            if any(k in p["id"] for k in SP.AUTO_TG + ("-pick-claude", "-escalera")):
+                SP.apuntar(p, ahora)
+        except Exception as e:
+            print("calibración:", e)
         animacion_verde(token, canal, p, texto)
         cambios += 1
         print(f"Publicada: {p['id']}")

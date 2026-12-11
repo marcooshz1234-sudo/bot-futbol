@@ -1,0 +1,169 @@
+"""
+11/12 (Marcos: «ORDEN_CLAUDE_SISTEMA_PICKS», docs_internos/ORDEN_SISTEMA_PICKS_11dic.md): nuevo sistema de selección de los
+picks de Telegram. Lo que manda es el % de acierto, no el volumen:
+
+  - probabilidad estimada ≥ 78 % y ventaja sobre la cuota de bet365 (1/cuota) ≥ 5 puntos;
+  - cuota del suelto entre 1,35 y 1,80;
+  - mercados con mal histórico en el canal (faltas y remates de jugador) y el «más de 2,5 goles»: ≥ 82 % y ventaja ≥ 8;
+  - fuera por defecto: ambos marcan, «menos de», goles/resultado al descanso, tarjetas del partido, paradas;
+  - como mucho 2 picks del mismo partido y nunca dos de la misma familia (dos faltas, dos de goles, dos de resultado);
+  - cada pick que sale en Telegram se apunta con su % estimado para medir la calibración (calibracion_tg.py).
+
+La probabilidad del bot es la `fuerza` de picks_datos (el lado más flojo de los dos equipos, encogido hacia el 65 %
+con pocos partidos), que es más estricta que la media ponderada de la orden.
+"""
+import json
+from datetime import datetime
+from pathlib import Path
+
+from bot import DATOS, EXTRA, MADRID, leer
+
+LISTON = 0.78
+VENTAJA = 0.05
+LISTON_DURO = 0.82
+VENTAJA_DURA = 0.08
+CUOTA = (1.35, 1.80)
+MAX_POR_PARTIDO = 2
+CALIBRACION = DATOS / "calibracion_tg.json"
+
+
+def clase(mercado, opcion):
+    """'prohibido' | 'duro' (listón 82 % y ventaja 8) | 'normal'."""
+    m, o = str(mercado), str(opcion)
+    if (m == "Both Teams Score" or "Both Teams" in m or o.startswith("Under") or "First Half" in m
+            or "1st Half" in m or "Half Time" in m or "HT" == m or "Card" in m or "Saves" in m or o in ("No",)):
+        return "prohibido"
+    if "Player" in m:          # faltas 4/10 y remates 4/12 en el histórico del canal
+        return "duro"
+    if m == "Goals Over/Under" and o.startswith("Over"):
+        try:
+            if float(o.split()[1]) >= 2.5:
+                return "duro"
+        except (IndexError, ValueError):
+            pass
+    return "normal"
+
+
+def familia(mercado, opcion=""):
+    """Para la correlación: dos picks del mismo partido no pueden ser de la misma familia."""
+    m = str(mercado)
+    if "Player" in m:
+        return "jugador:faltas" if "Foul" in m else "jugador:tiros"
+    if m in ("Goals Over/Under", "Total - Home", "Total - Away", "Both Teams Score"):
+        return "goles"
+    if m in ("Match Winner", "Double Chance", "To Win Either Half", "Asian Handicap", "Win Both Halves"):
+        return "resultado"
+    if "Corner" in m:
+        return "corners"
+    if "Shot" in m:
+        return "tiros"
+    return m
+
+
+def prob_de_sel(sel):
+    """La fuerza de picks_datos para una selección «fid|mercado|opción» (None si no pasa ni el listón base)."""
+    try:
+        import picks_datos as PD
+        fid, m, o = str(sel).split("|", 2)
+        ex = leer(EXTRA / f"{fid}.json", {}) or {}
+        for p in PD.de_partido(ex, PD._hist(), 1.0, 50.0):
+            if p["mercado"] == m and str(p["opcion"]) == o:
+                return float(p["fuerza"])
+    except Exception as e:
+        print("sistema_picks (prob):", str(e)[:120])
+    return None
+
+
+def evaluar(sel, cuota, prob=None):
+    """{'ok', 'motivo', 'prob', 'ventaja', 'clase'} de una selección con su cuota de bet365."""
+    try:
+        _, m, o = str(sel).split("|", 2)
+    except ValueError:
+        return {"ok": False, "motivo": "selección mal escrita", "prob": None, "ventaja": None, "clase": None}
+    cl = clase(m, o)
+    res = {"ok": False, "motivo": "", "prob": prob, "ventaja": None, "clase": cl}
+    if cl == "prohibido":
+        res["motivo"] = f"mercado fuera por la orden del 11/12 ({m} {o})"
+        return res
+    try:
+        c = float(cuota)
+    except (TypeError, ValueError):
+        res["motivo"] = "sin cuota"
+        return res
+    if not (CUOTA[0] <= c <= CUOTA[1]):
+        res["motivo"] = f"cuota {c} fuera de {CUOTA[0]}-{CUOTA[1]}"
+        return res
+    if prob is None:
+        prob = prob_de_sel(sel)
+        res["prob"] = prob
+    if prob is None:
+        res["motivo"] = "sin datos para estimar la probabilidad"
+        return res
+    ventaja = round(prob - 1 / c, 3)
+    res["ventaja"] = ventaja
+    lis, ven = (LISTON_DURO, VENTAJA_DURA) if cl == "duro" else (LISTON, VENTAJA)
+    if prob < lis:
+        res["motivo"] = f"probabilidad {prob:.0%} < {lis:.0%}"
+    elif ventaja < ven:
+        res["motivo"] = f"ventaja {ventaja:+.0%} < {ven:.0%}"
+    else:
+        res["ok"] = True
+    return res
+
+
+def evaluar_post(p):
+    """Un post de Telegram: pasa si todas sus selecciones pasan. Usa p['prob_estimada'] si la trae (puesta a mano)."""
+    sels = [s for s in p.get("sel") or [] if s]
+    cuotas = list(p.get("cuotas") or [])
+    if not sels:
+        return {"ok": True, "motivo": "sin selecciones"}
+    prob = p.get("prob_estimada")
+    for i, s in enumerate(sels):
+        r = evaluar(s, cuotas[i] if i < len(cuotas) else None, prob if len(sels) == 1 else None)
+        if not r["ok"]:
+            return r
+    return r
+
+
+def correlacion(p, publicados):
+    """Motivo si choca con lo ya publicado hoy en Telegram (máx. 2 por partido y nunca dos de la misma familia)."""
+    for s in p.get("sel") or []:
+        try:
+            fid, m, o = str(s).split("|", 2)
+        except ValueError:
+            continue
+        mismos = [x for x in publicados if str(x).split("|", 1)[0] == fid]
+        if len(mismos) >= MAX_POR_PARTIDO:
+            return f"ya hay {MAX_POR_PARTIDO} picks de ese partido"
+        f = familia(m, o)
+        if any(familia(*str(x).split("|", 2)[1:]) == f for x in mismos):
+            return f"ya hay un pick de {f} de ese partido"
+    return None
+
+
+AUTO_TG = ("-pick-seguro", "-pick-tip", "-pick-extra")
+
+
+def es_pick_auto(p):
+    """Los picks sueltos que genera el bot (o copia de tipsters) para Telegram: pasan por la orden al publicar."""
+    return bool(p.get("_auto")) and any(k in p.get("id", "") for k in AUTO_TG)
+
+
+def apuntar(p, ahora=None):
+    """Guarda cada pick publicado en Telegram con su % estimado (para calibrar cada 40-50 picks)."""
+    ahora = ahora or datetime.now(MADRID)
+    reg = leer(CALIBRACION, []) or []
+    if any(x.get("id") == p.get("id") for x in reg):
+        return
+    sels = [s for s in p.get("sel") or [] if s]
+    if len(sels) != 1:
+        return
+    cuota = (p.get("cuotas") or [None])[0]
+    prob = p.get("prob_estimada")
+    if prob is None:
+        prob = prob_de_sel(sels[0])
+    _, m, o = sels[0].split("|", 2)
+    reg.append({"id": p["id"], "dia": ahora.strftime("%Y-%m-%d"), "sel": sels[0], "cuota": cuota,
+                "prob": prob, "prob_cuota": round(1 / float(cuota), 3) if cuota else None,
+                "familia": familia(m, o), "clase": clase(m, o), "origen": p.get("origen")})
+    CALIBRACION.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
