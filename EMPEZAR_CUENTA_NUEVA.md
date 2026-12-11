@@ -33,6 +33,9 @@ El bot corre solo en GitHub Actions: no depende de la cuenta de Claude. Los toke
   ⚠️ El recordatorio automático estaba en la cuenta vieja: en la nueva hay que pedirlo a mano.
 - Mirar resultados del 11/12 y que `datos/calibracion_tg.json` los apunte (cruce con `datos/registro_aciertos.json`).
 - Duda abierta: ¿las copias del tipster Pérez (pick-tip) se saltan la orden? Ahora pasan por el filtro y casi todas caen.
+- Picks de la cola del sábado y domingo hechos con el sistema viejo: el 12/12 comprobar que el nuevo los rehace o los descarta.
+- Quitar o revisar la línea «📊 Historial: 28 de 51 · −15 %» que sale en casi todos los picks (no está en la orden).
+- Marmoush en el Hull–Tottenham: comprobar que juega en ese equipo (puede ser un fallo de nombres).
 - Escritorio del Mac: carpeta «Para borrar» (vaciar solo si Marcos lo pide).
 
 ## 5. Normas clave (detalle en REGLAS.md, que manda)
