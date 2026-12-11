@@ -355,6 +355,8 @@ def main(objetivo=None):
         COLA.write_text(json.dumps(cola, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         for p in auto:
             estado = {k: p[k] for k in ("enviado", "mensaje_id", "caducada", "error", "foto_tg") if k in p}
+            if p.get("doble_con") and p.get("mensaje_id"):   # 11/12: la doble publicada guarda sus dos patas (verdes)
+                estado.update({k: p[k] for k in ("sel", "cuotas", "texto", "doble_con", "pedida") if k in p})
             if estado:
                 enviados[p["id"]] = estado
         ENVIADOS.write_text(json.dumps(enviados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -430,6 +432,14 @@ def main(objetivo=None):
                     continue
                 if dec == "menor":
                     p["menor_confianza"] = True
+                if dec == "doble":   # 11/12: dos buenos de menos de 1,40 juntos (Marcos)
+                    otro = next((x for x in cola + auto if x["id"] == mot), None)
+                    if otro and "doble_con" not in p:
+                        p["texto"] = SP.texto_doble(p, otro)
+                        p["sel"] = list(p.get("sel") or []) + list(otro.get("sel") or [])
+                        p["cuotas"] = list(p.get("cuotas") or []) + list(otro.get("cuotas") or [])
+                        p["pedida"] = True
+                        p["doble_con"] = otro["id"]
         except Exception as e:
             print("sistema_picks:", e)
         cuando = datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID)

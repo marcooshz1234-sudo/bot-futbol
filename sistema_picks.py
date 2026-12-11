@@ -18,7 +18,7 @@ from pathlib import Path
 
 from bot import DATOS, EXTRA, MADRID, leer
 
-LISTON = 0.78
+LISTON = 0.75   # 11/12 13:24 (Marcos: «más de un 75 % yo creo que está bien»); la orden decía 78
 VENTAJA = 0.05
 LISTON_DURO = 0.82
 VENTAJA_DURA = 0.08
@@ -220,10 +220,19 @@ def plan_dia(dia, posts, ya_sels=(), n_manuales=0):
             continue
         plan[p["id"]] = ("sale", None)
         usadas += list(p.get("sel") or [])
-    falta = minimo_dia(dia) - n_manuales - sum(1 for v in plan.values() if v[0] == "sale")
+    # 11/12 13:24: los buenos de menos de 1,40 van de dos en dos (doble); el que no tiene pareja no sale
+    ok_posts = [p for p, _ in evs if plan.get(p["id"], ("",))[0] == "sale"]
+    pares, solos = parejas(ok_posts)
+    for a, b in pares:
+        plan[a["id"]] = ("doble", b["id"])
+        plan[b["id"]] = ("no", f"va en la doble con {a['id']}")
+    for a in solos:
+        plan[a["id"]] = ("no", "cuota de menos de 1,40 sin pareja buena para la doble")
+    falta = minimo_dia(dia) - n_manuales - sum(1 for v in plan.values() if v[0] in ("sale", "doble"))
     resto = sorted([(p, e) for p, e in evs if not e.get("ok")], key=lambda x: -(x[1].get("prob") or 0))
     for p, e in resto:
-        rellenable = e.get("clase") != "prohibido" and e.get("prob") is not None and "cuota" not in (e.get("motivo") or "")
+        rellenable = (e.get("clase") != "prohibido" and e.get("prob") is not None and "cuota" not in (e.get("motivo") or "")
+                      and _cuota(p) >= CUOTA_DOBLE)
         mot = correlacion(p, usadas)
         if falta > 0 and rellenable and not mot:
             plan[p["id"]] = ("menor", None)
@@ -236,3 +245,50 @@ def plan_dia(dia, posts, ya_sels=(), n_manuales=0):
 
 def con_etiqueta(texto):
     return texto if ETIQUETA in texto else f"{ETIQUETA}\n\n{texto}"
+
+
+# 11/12 13:24 (Marcos: «si los picks son de cuota menos de 1,40, siempre junta 2. Pero también solo si los ves
+# buenos»). Un pick bueno de menos de 1,40 nunca sale solo: se junta con otro bueno de menos de 1,40 de otro partido
+# en una doble (que cuenta como un pick para el mínimo del día). Si no tiene pareja, no sale.
+CUOTA_DOBLE = 1.40
+
+
+def _cuota(p):
+    try:
+        return float((p.get("cuotas") or [0])[0])
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def _partido(p):
+    return str((p.get("sel") or ["?"])[0]).split("|", 1)[0]
+
+
+def parejas(posts_ok):
+    """[(a, b)] de picks buenos de menos de 1,40 de partidos distintos, por orden de hora, y los que se quedan solos."""
+    bajos = sorted([p for p in posts_ok if 0 < _cuota(p) < CUOTA_DOBLE], key=lambda p: p.get("fecha", ""))
+    pares, solos, usados = [], [], set()
+    for i, a in enumerate(bajos):
+        if a["id"] in usados:
+            continue
+        b = next((x for x in bajos[i + 1:] if x["id"] not in usados and _partido(x) != _partido(a)), None)
+        if b:
+            pares.append((a, b))
+            usados |= {a["id"], b["id"]}
+        else:
+            solos.append(a)
+    return pares, solos
+
+
+def texto_doble(a, b):
+    """Una doble con los dos picks («partido · hora» + «🍀 pick @cuota» de cada uno) y la cuota total."""
+    def partes(p):
+        lineas = [l for l in (p.get("texto") or "").splitlines() if l.strip()]
+        partido = next((l for l in lineas if " – " in l and "·" in l), "")
+        pick = next((l for l in lineas if l.strip().startswith("🍀")), "")
+        return partido, pick
+    total = round(_cuota(a) * _cuota(b), 2)
+    pa, ka = partes(a)
+    pb, kb = partes(b)
+    c = f"{total:.2f}".replace(".", ",")
+    return f"Doble del día, dos que vemos muy claros 🍀\n\n{pa}\n{ka}\n\n{pb}\n{kb}\n\n📈 Cuota @{c}\n🧠 Stake 3/10\n\n🔞 Juega con cabeza"

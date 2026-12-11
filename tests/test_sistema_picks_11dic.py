@@ -13,7 +13,7 @@ import sistema_picks as SP  # noqa: E402
 class SistemaPicks(unittest.TestCase):
     def test_liston_normal(self):
         self.assertTrue(SP.evaluar("1|Total - Home|Over 0.5", 1.40, 0.80)["ok"])          # 80 % vs 71 %
-        self.assertFalse(SP.evaluar("1|Total - Home|Over 0.5", 1.40, 0.75)["ok"])         # < 78 %
+        self.assertFalse(SP.evaluar("1|Total - Home|Over 0.5", 1.40, 0.74)["ok"])         # < 75 % (11/12: antes 78)
         self.assertFalse(SP.evaluar("1|Total - Home|Over 0.5", 1.25, 0.84)["ok"])         # cuota < 1,35
         self.assertFalse(SP.evaluar("1|Match Winner|Home", 1.36, 0.78)["ok"])             # ventaja 4 < 5
 
@@ -98,3 +98,35 @@ class Muestra(unittest.TestCase):
     def test_mismo_jugador(self):
         pub = ["7|Away Player Shots|Dayot Upamecano - 1"]
         self.assertIn("Upamecano", SP.correlacion({"sel": ["7|Player Fouls Committed|Dayot Upamecano - 1"]}, pub))
+
+
+class Dobles(unittest.TestCase):
+    """11/12 13:24 (Marcos): los buenos de menos de 1,40 se juntan de dos en dos; solo, no sale."""
+
+    def p(self, i, fid, cuota, prob, hora):
+        return {"id": f"2026-12-14-pick-seguro-{i}", "_auto": True, "sel": [f"{fid}|Total - Home|Over 0.5"],
+                "cuotas": [cuota], "prob_estimada": prob, "fecha": f"2026-12-14T{hora}",
+                "texto": f"Vamos 🍀\n\n🇪🇸 Equipo{i} – Rival · 21:00\n\n🍀 Equipo{i} marca @{cuota}\n🧠 Stake 4/10"}
+
+    def test_junta_dos_buenos(self):
+        posts = [self.p(1, 10, 1.36, 0.85, "12:00"), self.p(2, 20, 1.38, 0.84, "13:00"), self.p(3, 30, 1.60, 0.80, "14:00")]
+        plan = SP.plan_dia("2026-12-14", posts)
+        self.assertEqual(plan["2026-12-14-pick-seguro-1"], ("doble", "2026-12-14-pick-seguro-2"))
+        self.assertEqual(plan["2026-12-14-pick-seguro-2"][0], "no")
+        self.assertEqual(plan["2026-12-14-pick-seguro-3"][0], "sale")
+        t = SP.texto_doble(posts[0], posts[1])
+        self.assertIn("Equipo1 marca", t)
+        self.assertIn("Equipo2 marca", t)
+        self.assertIn("@1,88", t)
+        self.assertNotIn("Stake 4/10", t)
+
+    def test_solo_no_sale_y_malo_no_se_junta(self):
+        posts = [self.p(1, 10, 1.36, 0.85, "12:00"), self.p(2, 20, 1.38, 0.60, "13:00")]   # el 2 no es bueno
+        plan = SP.plan_dia("2026-12-14", posts)
+        self.assertEqual(plan["2026-12-14-pick-seguro-1"][0], "no")
+        self.assertNotEqual(plan["2026-12-14-pick-seguro-2"][0], "menor")   # tampoco de relleno (menos de 1,40)
+
+    def test_mismo_partido_no(self):
+        posts = [self.p(1, 10, 1.36, 0.85, "12:00"), self.p(2, 10, 1.38, 0.84, "13:00")]
+        plan = SP.plan_dia("2026-12-14", posts)
+        self.assertNotEqual(plan["2026-12-14-pick-seguro-1"][0], "doble")
