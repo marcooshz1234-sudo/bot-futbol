@@ -30020,7 +30020,7 @@
     "cuotas": [
       3.25,
       2.0,
-      2.38,
+      2.25,
       3.0,
       2.2
     ],
@@ -30033,7 +30033,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-11T04:33"
   },
   {
     "id": "2026-12-11-loca-th-1630-escudos",
