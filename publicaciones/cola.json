@@ -7897,5 +7897,20 @@
     "sin_instagram": true,
     "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación",
     "prob_estimada": 0.75
+  },
+  {
+    "id": "2026-12-11-pick-tip-1",
+    "fecha": "2026-12-11T13:42",
+    "texto": "Pick que no podía faltar hoy ⚽\n\n🍀 Más de 2,5 goles en el partido @1,61\n\n⚽ Wisla Plock – Rakow Czestochowa · hoy 18:00\n\n👨‍💻 El Wisla Plock llega en buena dinámica en casa, con cuatro partidos sin perder de sus últimos cinco, y suele salir a proponer\n👨‍💻 El Raków es de los equipos con más pegada de la Ekstraklasa y viene de ganar sus dos últimos partidos\n👨‍💻 Dos equipos que buscan la portería rival invitan a un partido abierto con varios goles\n\n🧠 Stake 3/10",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   }
 ]

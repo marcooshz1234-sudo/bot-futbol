@@ -9973,5 +9973,24 @@
    3,
    2
   ]
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/102170",
+  "dia": "2026-12-11",
+  "hora": "18:00",
+  "local": "Wisla Plock",
+  "visitante": "Rakow Czestochowa",
+  "texto": "Más de 2.5 goles en el partido",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": 1.61,
+  "stake": 3,
+  "argumento": [
+   "El Wisla Plock llega en buena dinámica en casa, con cuatro partidos sin perder de sus últimos cinco, y suele salir a proponer",
+   "El Raków es de los equipos con más pegada de la Ekstraklasa y viene de ganar sus dos últimos partidos",
+   "Dos equipos que buscan la portería rival invitan a un partido abierto con varios goles"
+  ],
+  "argumento_propio": true
  }
 ]
