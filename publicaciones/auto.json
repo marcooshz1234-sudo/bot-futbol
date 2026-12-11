@@ -30499,10 +30499,10 @@
       "1570486|Anytime Goal Scorer|Fernando Nino"
     ],
     "cuotas": [
-      2.3,
+      2.25,
       2.0,
-      2.15,
-      2.62,
+      2.25,
+      2.75,
       2.1,
       2.25,
       3.0,
@@ -30517,7 +30517,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-11T11:03"
   },
   {
     "id": "2026-12-11-loca-th-1300-x50",
