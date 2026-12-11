@@ -43,10 +43,45 @@ class SistemaPicks(unittest.TestCase):
 
     def test_publicar_usa_la_orden_y_sin_relleno(self):
         src = open(Path(__file__).resolve().parent.parent / "publicar_telegram.py", encoding="utf-8").read()
-        self.assertIn("SP.evaluar_post(p)", src)
+        self.assertIn("SP.plan_dia(", src)
         self.assertIn("SP.apuntar(p, ahora)", src)
         self.assertFalse(ajustes.AJUSTES_ROLES["minimo_diario"]["v"])
 
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MinimoDiario(unittest.TestCase):
+    """11/12 13:20 (Marcos): mínimo 3 picks entre semana y 5 el finde; se completa con «menor confianza»."""
+
+    def post(self, i, sel, cuota, prob):
+        return {"id": f"2026-12-14-pick-seguro-{i}", "_auto": True, "sel": [sel], "cuotas": [cuota], "prob_estimada": prob}
+
+    def test_minimos(self):
+        self.assertEqual(SP.minimo_dia("2026-12-14"), 3)   # lunes
+        self.assertEqual(SP.minimo_dia("2026-12-12"), 5)   # sábado
+        self.assertEqual(SP.minimo_dia("2026-12-13"), 5)   # domingo
+
+    def test_completa_hasta_el_minimo(self):
+        posts = [self.post(1, "1|Total - Home|Over 0.5", 1.40, 0.82),      # pasa
+                 self.post(2, "2|Match Winner|Home", 1.60, 0.70),           # no pasa → menor confianza
+                 self.post(3, "3|Total - Away|Over 0.5", 1.45, 0.72),       # no pasa → menor confianza
+                 self.post(4, "4|Double Chance|Home/Draw", 1.40, 0.68),     # sobra (ya hay 3)
+                 self.post(5, "5|Both Teams Score|Yes", 1.50, 0.90)]        # prohibido, nunca
+        plan = SP.plan_dia("2026-12-14", posts)
+        self.assertEqual(plan["2026-12-14-pick-seguro-1"][0], "sale")
+        self.assertEqual(plan["2026-12-14-pick-seguro-3"][0], "menor")
+        self.assertEqual(plan["2026-12-14-pick-seguro-2"][0], "menor")
+        self.assertEqual(plan["2026-12-14-pick-seguro-4"][0], "no")
+        self.assertEqual(plan["2026-12-14-pick-seguro-5"][0], "no")
+
+    def test_los_manuales_cuentan(self):
+        posts = [self.post(2, "2|Match Winner|Home", 1.60, 0.70)]
+        self.assertEqual(SP.plan_dia("2026-12-14", posts, n_manuales=3)["2026-12-14-pick-seguro-2"][0], "no")
+
+    def test_etiqueta(self):
+        self.assertTrue(SP.con_etiqueta("Pick").startswith("🟡 Pick de menor confianza"))
+        src = open(Path(__file__).resolve().parent.parent / "publicar_telegram.py", encoding="utf-8").read()
+        self.assertIn("SP.plan_dia(", src)
+        self.assertIn("SP.con_etiqueta(texto)", src)

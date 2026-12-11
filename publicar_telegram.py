@@ -385,6 +385,7 @@ def main(objetivo=None):
             print(f"ERROR al editar {p['id']}: {e}")
         cambios += 1
     ids_cola = {p['id'] for p in cola}
+    planes = {}   # 11/12: plan del día de la orden de picks (sistema_picks.plan_dia)
     for p in sorted(cola + [p for p in auto if p['id'] not in ids_cola], key=lambda x: x["fecha"]):
         if objetivo and (p['id'], 'telegram') != objetivo:
             continue
@@ -407,20 +408,28 @@ def main(objetivo=None):
             p["caducada"] = "cancelado"
             cambios += 1
             continue
-        try:   # 11/12 (Marcos, ORDEN_CLAUDE_SISTEMA_PICKS): los picks del bot solo salen si pasan el listón
+        try:   # 11/12 (Marcos, ORDEN_CLAUDE_SISTEMA_PICKS): los picks del bot pasan el listón; si no llegan al
+            # mínimo del día (3 entre semana, 5 el finde), se completa con los mejores como «menor confianza»
             import sistema_picks as SP
             if SP.es_pick_auto(p) and p["fecha"][:10] >= "2026-12-12":
-                ev = SP.evaluar_post(p)
-                hoy_ = p["fecha"][:10]
-                pub = [s for x in cola + auto if x.get("mensaje_id") and str(x.get("fecha", ""))[:10] == hoy_
-                       for s in x.get("sel") or []]
-                mot = None if ev.get("ok") else ev.get("motivo")
-                mot = mot or SP.correlacion(p, pub)
-                if mot:
+                dia_ = p["fecha"][:10]
+                if dia_ not in planes:
+                    del_dia = [x for x in cola + auto if str(x.get("fecha", ""))[:10] == dia_]
+                    ya = [s for x in del_dia if x.get("mensaje_id") for s in x.get("sel") or []]
+                    manuales = sum(1 for x in del_dia if "-pick-claude" in x.get("id", "") and not x.get("caducada")
+                                   and x["id"] not in control.get("cancelados", []))
+                    hechos = sum(1 for x in del_dia if SP.es_pick_auto(x) and x.get("mensaje_id"))
+                    pend = [x for x in del_dia if SP.es_pick_auto(x) and not x.get("mensaje_id")
+                            and x["id"] not in control.get("cancelados", [])]
+                    planes[dia_] = SP.plan_dia(dia_, pend, ya, manuales + hechos)
+                dec, mot = planes[dia_].get(p["id"], ("no", "sin plan"))
+                if dec == "no":
                     p["caducada"] = f"no pasa el listón: {mot}"
                     cambios += 1
                     print(f"{p['id']}: no sale ({p['caducada']})")
                     continue
+                if dec == "menor":
+                    p["menor_confianza"] = True
         except Exception as e:
             print("sistema_picks:", e)
         cuando = datetime.fromisoformat(p["fecha"]).replace(tzinfo=MADRID)
@@ -508,6 +517,9 @@ def main(objetivo=None):
             print(f"{p['id']}: es de otro día, espera a las {HORA_MANANA}")
             continue
         texto = preparar_texto(con_porque(p, control.get("textos", {}).get(p["id"], p["texto"])))
+        if p.get("menor_confianza"):   # 11/12: relleno hasta el mínimo del día, marcado
+            import sistema_picks as SP
+            texto = SP.con_etiqueta(texto)
         if es_pick(p):   # 23/11: «empezamos el día» / «otro pick» según haya salido ya alguno hoy
             hoy_ = ahora.strftime("%Y-%m-%d")
             primero = not any(es_pick(q) and q.get("mensaje_id") and str(q.get("enviado", ""))[:10] == hoy_

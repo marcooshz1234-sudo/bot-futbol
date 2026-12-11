@@ -167,3 +167,49 @@ def apuntar(p, ahora=None):
                 "prob": prob, "prob_cuota": round(1 / float(cuota), 3) if cuota else None,
                 "familia": familia(m, o), "clase": clase(m, o), "origen": p.get("origen")})
     CALIBRACION.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+# 11/12 13:20 (Marcos: «cambia lo de la orden para que mínimo sean 2-3 cada día y más los fines de semana»).
+# Mínimo de picks sueltos en Telegram (los del bot + los puestos a mano; la escalera no cuenta): entre semana 3, sábado
+# y domingo 5. Primero salen los que pasan el listón; si no llegan, se completa con los siguientes mejores (nunca
+# prohibidos, con cuota 1,35-1,80 y sin chocar por partido), marcados como «menor confianza».
+MINIMO = {"semana": 3, "finde": 5}
+ETIQUETA = "🟡 Pick de menor confianza"
+
+
+def minimo_dia(dia):
+    return MINIMO["finde"] if datetime.fromisoformat(dia).weekday() >= 5 else MINIMO["semana"]
+
+
+def plan_dia(dia, posts, ya_sels=(), n_manuales=0):
+    """posts: los picks del bot de ese día (sin publicar). → {id: ("sale"|"menor", None) o ("no", motivo)}.
+    ya_sels: selecciones ya publicadas hoy en Telegram; n_manuales: picks sueltos de ese día puestos a mano."""
+    evs = []
+    for p in posts:
+        ev = evaluar_post(p)
+        evs.append((p, ev))
+    plan, usadas = {}, list(ya_sels)
+    buenos = sorted([(p, e) for p, e in evs if e.get("ok")], key=lambda x: -(x[1].get("prob") or 0))
+    for p, e in buenos:
+        mot = correlacion(p, usadas)
+        if mot:
+            plan[p["id"]] = ("no", mot)
+            continue
+        plan[p["id"]] = ("sale", None)
+        usadas += list(p.get("sel") or [])
+    falta = minimo_dia(dia) - n_manuales - sum(1 for v in plan.values() if v[0] == "sale")
+    resto = sorted([(p, e) for p, e in evs if not e.get("ok")], key=lambda x: -(x[1].get("prob") or 0))
+    for p, e in resto:
+        rellenable = e.get("clase") != "prohibido" and e.get("prob") is not None and "cuota" not in (e.get("motivo") or "")
+        mot = correlacion(p, usadas)
+        if falta > 0 and rellenable and not mot:
+            plan[p["id"]] = ("menor", None)
+            usadas += list(p.get("sel") or [])
+            falta -= 1
+        else:
+            plan[p["id"]] = ("no", mot or e.get("motivo"))
+    return plan
+
+
+def con_etiqueta(texto):
+    return texto if ETIQUETA in texto else f"{ETIQUETA}\n\n{texto}"
