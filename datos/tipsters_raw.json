@@ -1479,13 +1479,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47806",
-   "fecha": "2026-12-04T18:11",
-   "texto": "💤… ¡ÚLTIMAS 3 PLAZAS!: https://tipsterperez.tipsterpage.com/0QSNIMoo",
-   "foto": false,
-   "visto": "2026-12-04T18:12"
-  },
-  {
    "id": "-1001468963672/47807",
    "fecha": "2026-12-04T18:33",
    "texto": "🔒 PLAZAS CERRADAS \n🍀 Resultados al finalizar.",
@@ -2965,6 +2958,13 @@
    "foto": true,
    "visto": "2026-12-11T19:30",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48012.jpg"
+  },
+  {
+   "id": "-1001468963672/48014",
+   "fecha": "2026-12-11T19:59",
+   "texto": "💤… ¡Últimas 5 Plazas",
+   "foto": false,
+   "visto": "2026-12-11T20:08"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -19710,14 +19710,6 @@
  ],
  "MERIDIANPICKS 🌐": [
   {
-   "id": "-1003548284566/29",
-   "fecha": "2026-11-16T22:27",
-   "texto": "✅✅✅",
-   "foto": true,
-   "visto": "2026-11-17T00:21",
-   "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__29.jpg"
-  },
-  {
    "id": "-1003548284566/30",
    "fecha": "2026-11-16T22:39",
    "texto": "✅✅✅",
@@ -21193,6 +21185,14 @@
    "foto": true,
    "visto": "2026-12-11T19:56",
    "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__231.jpg"
+  },
+  {
+   "id": "-1003548284566/232",
+   "fecha": "2026-12-11T19:58",
+   "texto": "ELCHE VS SEVILLA (LIGA EASPORTS)\n\n➡️ Más 1.5 goles ⚽️\n\n➡️ Félix Correia +1.5 remates 🥅\n\n📊 CUOTA 2.05\n\n🔞 JUEGO RESPONSABLE",
+   "foto": true,
+   "visto": "2026-12-11T20:08",
+   "foto_ruta": "datos/tipsters_fotos/MERIDIANPICKS__232.jpg"
   }
  ],
  "OC TIPSTER": [
@@ -26263,6 +26263,22 @@
    "foto": true,
    "visto": "2026-12-10T20:47",
    "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5553.jpg"
+  },
+  {
+   "id": "-1002192352571/5556",
+   "fecha": "2026-12-11T19:58",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-11T20:08",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5556.jpg"
+  },
+  {
+   "id": "-1002192352571/5555",
+   "fecha": "2026-12-11T19:58",
+   "texto": "Elche - Sevilla\n\nMi aumento del 30%\n\nCUOTA 5.8 y 41",
+   "foto": true,
+   "visto": "2026-12-11T20:08",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5555.jpg"
   }
  ],
  "Messi apuestas": [
@@ -27855,13 +27871,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11331",
-   "fecha": "2026-12-02T20:57",
-   "texto": "COMBINADA CUOTA 13\nhttps://www.threads.com/share/BAX1lQfbbE\n\nCOMBINADA CUOTA 21\nhttps://www.threads.com/share/BBk171E-go\n\nPROBAMOS MONEDAS⬆️",
-   "foto": false,
-   "visto": "2026-12-02T21:05"
-  },
-  {
    "id": "-1002685171001/11332",
    "fecha": "2026-12-02T23:23",
    "texto": "✅✅✅",
@@ -29333,6 +29342,13 @@
    "texto": "DESDE QUE CONFIRMEN ALINEACIONES EN EL ELCHE-SEVILLA LES DEJO LA COMBINADA CON 30%AUMENTO🔥💪🏽",
    "foto": false,
    "visto": "2026-12-11T18:47"
+  },
+  {
+   "id": "-1002685171001/11541",
+   "fecha": "2026-12-11T20:05",
+   "texto": "30%AUMENTO\nhttps://www.threads.com/share/BAXdgaMBpq",
+   "foto": false,
+   "visto": "2026-12-11T20:08"
   }
  ]
 }

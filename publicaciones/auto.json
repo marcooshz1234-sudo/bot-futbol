@@ -30757,9 +30757,9 @@
       "1552849|To Win Either Half|Away"
     ],
     "cuotas": [
-      1.67,
+      1.7,
       1.62,
-      1.91,
+      1.67,
       1.83,
       1.83,
       1.62,
@@ -30774,7 +30774,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-11T20:07"
   },
   {
     "id": "2026-12-12-loca-th-noche-2130-ganaambos",
@@ -30788,9 +30789,9 @@
     ],
     "cuotas": [
       2.2,
-      3.25,
+      3.2,
       4.75,
-      4.0
+      3.75
     ],
     "origen": "threads_locas",
     "cuota_bet365": 136.0,
@@ -30839,7 +30840,8 @@
         }
       ],
       "lema": null
-    }
+    },
+    "cuotas_revisadas": "2026-12-11T20:07"
   },
   {
     "id": "2026-12-12-loca-th-noche-2200-lista-ambos",
