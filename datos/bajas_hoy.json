@@ -26973,6 +26973,12 @@
     "jugador": "D. Sidibe",
     "tipo": "Missing Fixture",
     "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 1298,
+    "jugador": "R. Torrente",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
    }
   ],
   "1570484": [
@@ -27172,7 +27178,7 @@
   ],
   "1575568": []
  },
- "ultima": "2026-12-12T00:24:06.483852+01:00",
+ "ultima": "2026-12-12T00:54:34.580825+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
