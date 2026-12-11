@@ -5273,14 +5273,14 @@
   },
   "2026-12-11": {
     "dia": "2026-12-11",
-    "total": 7,
+    "total": 8,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 7,
+      "pendiente": 8,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 7
+      "sin_resolver": 8
     },
     "combis": [
       {
@@ -5324,6 +5324,12 @@
         "titulo": "🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-11-loca-th-0930-x100",
+        "titulo": "🤑 LA CENTENARIA x102 🤑",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
@@ -5331,6 +5337,6 @@
       "rojo": 0,
       "total": 24
     },
-    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 107 🤑 · pendiente\n⏳ 💰🚀 COMBI x55,24 💰🚀 · 55,24 · pendiente\n⏳ 🎰 COMBI x749 🎰 · pendiente\n⏳ 💰🚀 LA DE x34,45 💰🚀 · 34,45 · pendiente\n⏳ 🧨 COMBI x557 🧨 · pendiente\n⏳ 🤑💸 COMBI POR 84,94 🤑💸 · 84,94 · pendiente\n⏳ 🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 7 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 COMBI POR 107 🤑 · pendiente\n⏳ 💰🚀 COMBI x55,24 💰🚀 · 55,24 · pendiente\n⏳ 🎰 COMBI x749 🎰 · pendiente\n⏳ 💰🚀 LA DE x34,45 💰🚀 · 34,45 · pendiente\n⏳ 🧨 COMBI x557 🧨 · pendiente\n⏳ 🤑💸 COMBI POR 84,94 🤑💸 · 84,94 · pendiente\n⏳ 🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n⏳ 🤑 LA CENTENARIA x102 🤑 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 8 sin resolver"
   }
 }
