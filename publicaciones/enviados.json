@@ -1239,7 +1239,7 @@
     "caducada": "cancelado"
   },
   "2026-12-13-pick-seguro-6": {
-    "caducada": "no pasa el listón: probabilidad 69% < 82%"
+    "caducada": "cancelado"
   },
   "2026-12-13-pick-seguro-2": {
     "caducada": "cancelado"
@@ -1353,7 +1353,7 @@
     "caducada": "no pasa el listón: sin datos para estimar la probabilidad"
   },
   "2026-12-14-pick-seguro-2": {
-    "caducada": "no pasa el listón: probabilidad 77% < 78%"
+    "caducada": "no pasa el listón: mercado fuera por la orden del 11/12 (Goals Over/Under First Half Under 1.5)"
   },
   "2026-12-15-pick-seguro": {
     "caducada": "no pasa el listón: probabilidad 78% < 78%"
@@ -1365,6 +1365,9 @@
     "caducada": "no pasa el listón: mercado fuera por la orden del 11/12 (Total - Home Under 2.5)"
   },
   "2026-12-19-pick-seguro-4": {
+    "caducada": "no pasa el listón: ventaja +4% < 5%"
+  },
+  "2026-12-19-pick-seguro-5": {
     "caducada": "no pasa el listón: ventaja +4% < 5%"
   }
 }
