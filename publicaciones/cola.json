@@ -8271,5 +8271,19 @@
     ],
     "enviado": "2026-12-11T22:54",
     "mensaje_id": 833
+  },
+  {
+    "id": "2026-12-11-casi-auto-2026-12-11-loca-th-1300-x50",
+    "fecha": "2026-12-11T23:03",
+    "texto": "😱 SE NOS ESCAPÓ POR UNA 😱\n\n💎 Combi x32,65 · 4 de 5 ✅\n❌ Solo falló: Hamburger SV marca en las dos partes\n\n🔥 La próxima entra. ¿Os subís? 👇",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "casi",
+    "casi_de": "2026-12-11-loca-th-1300-x50",
+    "requiere_ok": true,
+    "solo_en": [
+      "threads"
+    ]
   }
 ]

@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-11",
- "generado": "2026-12-11T22:32+01:00",
+ "generado": "2026-12-11T23:03+01:00",
  "rango": [
   "2026-12-11",
   "2026-12-14"
@@ -23,20 +23,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/170.png"
     },
     {
-     "sel": "1575254|Away Player Shots|Brajan Gruda - 2",
-     "texto": "Brajan Gruda: 2+ remates",
-     "cuota": 1.62,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,80 por 90' (3-2-2-4-2-2)",
-     "nota": 1.0688,
-     "equipo": "RB Leipzig",
-     "lado": "V",
-     "partido": "1. FC Köln–RB Leipzig",
-     "hora": "2026-12-12T15:30",
-     "logo_l": "https://media.api-sports.io/football/teams/192.png",
-     "logo_v": "https://media.api-sports.io/football/teams/173.png"
-    },
-    {
      "sel": "1575251|Player Fouls Committed|Finn Jeltsch - 1",
      "texto": "Finn Jeltsch: comete 1+ falta",
      "cuota": 1.67,
@@ -49,6 +35,20 @@
      "hora": "2026-12-12T15:30",
      "logo_l": "https://media.api-sports.io/football/teams/172.png",
      "logo_v": "https://media.api-sports.io/football/teams/182.png"
+    },
+    {
+     "sel": "1575254|Player Fouls Committed|Willi Orban - 1",
+     "texto": "Willi Orban: comete 1+ falta",
+     "cuota": 1.62,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (1-2-2-1-0-2)",
+     "nota": 0.9240000000000002,
+     "equipo": "RB Leipzig",
+     "lado": "V",
+     "partido": "1. FC Köln–RB Leipzig",
+     "hora": "2026-12-12T15:30",
+     "logo_l": "https://media.api-sports.io/football/teams/192.png",
+     "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
      "sel": "1575256|Double Chance|Home/Draw",
@@ -77,7 +77,7 @@
     }
    ],
    "cuota": 11.79,
-   "media": 0.9510216332400707,
+   "media": 0.9220616332400707,
    "dia": "2026-12-12"
   },
   {
@@ -1624,18 +1624,6 @@
    "logo": "https://media.api-sports.io/football/teams/173.png",
    "patas": [
     {
-     "sel": "1575254|Away Player Shots|Brajan Gruda - 2",
-     "texto": "Brajan Gruda: 2+ remates",
-     "cuota": 1.62,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,80 por 90' (3-2-2-4-2-2)",
-     "nota": 1.0688,
-     "equipo": "RB Leipzig",
-     "lado": "V",
-     "partido": "1. FC Köln–RB Leipzig",
-     "hora": "2026-12-12T15:30"
-    },
-    {
      "sel": "1575254|Player Fouls Committed|Willi Orban - 1",
      "texto": "Willi Orban: comete 1+ falta",
      "cuota": 1.62,
@@ -1660,7 +1648,7 @@
      "hora": "2026-12-12T15:30"
     }
    ],
-   "cuota": 3.67
+   "cuota": 2.27
   },
   {
    "equipo": "Eintracht Frankfurt",
@@ -3002,21 +2990,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/517.png"
     },
     {
-     "sel": "1575254|Away Player Shots|Brajan Gruda - 2",
-     "texto": "Brajan Gruda: 2+ remates",
-     "cuota": 1.62,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,80 por 90' (3-2-2-4-2-2)",
-     "nota": 1.0688,
-     "equipo": "RB Leipzig",
-     "lado": "V",
-     "partido": "1. FC Köln–RB Leipzig",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/192.png",
-     "logo_v": "https://media.api-sports.io/football/teams/173.png"
-    },
-    {
      "sel": "1575250|Away Corners Over/Under|Over 2.5",
      "texto": "FC Augsburg: más de 2,5 córners",
      "cuota": 1.62,
@@ -3069,6 +3042,34 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/533.png",
      "logo_v": "https://media.api-sports.io/football/teams/728.png"
+    },
+    {
+     "sel": "1552852|Home Player Shots|Ferran Torres - 3",
+     "texto": "Ferran Torres: 3+ remates",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,67 por 90' (3-4-3-4-3-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "Paris Saint Germain",
+     "lado": "L",
+     "partido": "Paris Saint Germain–Paris FC",
+     "hora": "2026-12-12T17:15",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/85.png",
+     "logo_v": "https://media.api-sports.io/football/teams/114.png"
+    },
+    {
+     "sel": "1550233|Home Corners Over/Under|Over 4.5",
+     "texto": "Lecce: más de 4,5 córners",
+     "cuota": 1.67,
+     "p": 0.787,
+     "dato": "Lecce saca 6,2 córners y el rival concede 7,0",
+     "nota": 0.9106888767618428,
+     "partido": "Lecce–Sassuolo",
+     "hora": "2026-12-12T18:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/867.png",
+     "logo_v": "https://media.api-sports.io/football/teams/488.png"
     },
     {
      "sel": "1557515|Player Fouls Committed|Marc Guehi - 1",
@@ -3153,22 +3154,9 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/84.png",
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
-    },
-    {
-     "sel": "1552849|Shots.1x2|Home",
-     "texto": "Le Havre remata más que el rival",
-     "cuota": 1.73,
-     "p": 0.699,
-     "dato": "15,4 remates de Le Havre contra 12,2 del rival",
-     "nota": 0.7581579455851756,
-     "partido": "Le Havre–Le Mans",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/111.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1298.png"
     }
    ],
-   "cuota": 284.75,
+   "cuota": 259.6,
    "prob": 0.038
   },
   {
