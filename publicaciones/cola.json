@@ -8069,5 +8069,47 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-11-verde-auto-2026-12-11-pick-claude-hamburgo-mas25",
+    "fecha": "2026-12-11T21:44",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Más de 2,5 goles\n\n📈 Cuota @1,80",
+    "foto": "publicaciones/media/2026-12-11-verde-auto-2026-12-11-pick-claude-hamburgo-mas25.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-11-pick-claude-hamburgo-mas25",
+    "solo_en": [
+      "telegram"
+    ]
+  },
+  {
+    "id": "2026-12-11-verde-auto-2026-12-11-pick-claude-masini",
+    "fecha": "2026-12-11T21:54",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Patrizio Masini (Frosinone): 2 o más faltas\n\n📈 Cuota @1,67\n\nSeguimos sumando 📈",
+    "foto": "publicaciones/media/2026-12-11-verde-auto-2026-12-11-pick-claude-masini.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-11-pick-claude-masini",
+    "solo_en": [
+      "telegram"
+    ]
+  },
+  {
+    "id": "2026-12-11-verde-auto-2026-12-11-loca-th-noche-2230-tiros",
+    "fecha": "2026-12-11T21:44",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Patrizio Masini comete 2+ faltas\n✅ Ilario Monterisi comete 2+ faltas\n✅ Fares Ghedjemis: 3+ tiros\n\n📈 Cuota @3,18 aprox.",
+    "foto": "publicaciones/media/2026-12-11-verde-auto-2026-12-11-loca-th-noche-2230-tiros.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-11-loca-th-noche-2230-tiros",
+    "solo_en": [
+      "threads"
+    ]
   }
 ]
