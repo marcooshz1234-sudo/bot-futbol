@@ -30534,7 +30534,7 @@
     "cuotas": [
       3.25,
       1.73,
-      1.73,
+      1.83,
       1.9,
       1.67
     ],
@@ -30547,7 +30547,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-11T11:33"
   },
   {
     "id": "2026-12-11-loca-th-1400-x500",
