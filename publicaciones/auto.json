@@ -30232,7 +30232,7 @@
       "1570486|Total - Home|Over 1.5"
     ],
     "cuotas": [
-      2.15,
+      2.25,
       2.62,
       2.1,
       1.91,
@@ -30249,7 +30249,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-11T09:35"
   },
   {
     "id": "2026-12-11-loca-th-1130-reto",
