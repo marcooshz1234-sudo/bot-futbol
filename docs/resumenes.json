@@ -5273,14 +5273,14 @@
   },
   "2026-12-11": {
     "dia": "2026-12-11",
-    "total": 31,
+    "total": 32,
     "cuentas": {
       "verde": 2,
       "rojo": 0,
       "pendiente": 13,
-      "sin_datos": 16,
+      "sin_datos": 17,
       "no_jugo": 0,
-      "sin_resolver": 29
+      "sin_resolver": 30
     },
     "combis": [
       {
@@ -5388,7 +5388,7 @@
       {
         "id": "2026-12-11-pick-claude-almeria",
         "titulo": "Gana el Almería",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.67
       },
       {
@@ -5468,13 +5468,19 @@
         "titulo": "⚽ AMBOS MARCAN MAÑANA ⚽",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-12-loca-th-noche-2230-duelo",
+        "titulo": "🥊 EL DUELO DE TIROS 🥊",
+        "estado": "pendiente",
+        "cuota": 2.38
       }
     ],
     "picks": {
-      "verde": 9,
+      "verde": 11,
       "rojo": 0,
       "total": 36
     },
-    "texto": "📊 BALANCE DEL VIERNES: 2 DE 2 EN VERDE 📊\n\n❔ 🤑 COMBI POR 107 🤑 · faltan datos\n❔ 💰🚀 COMBI x55,24 💰🚀 · 55,24 · faltan datos\n⏳ 🎰 COMBI x749 🎰 · pendiente\n❔ 💰🚀 LA DE x34,45 💰🚀 · 34,45 · faltan datos\n❔ 🧨 COMBI x557 🧨 · faltan datos\n❔ 🤑💸 COMBI POR 84,94 🤑💸 · 84,94 · faltan datos\n❔ 🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽ · faltan datos\n❔ 🤑 LA CENTENARIA x102 🤑 · faltan datos\n❔ 🎰 LA DE x76,71 🎰 · 76,71 · faltan datos\n⏳ Auxerre marca · 1,40 · pendiente\n❔ 🎰 COMBI x55,69 🎰 · 55,69 · faltan datos\n⏳ 🧨 COMBI x241 🧨 · pendiente\n⏳ 💶 RETO: DE 1€ A 627€ 💶 · pendiente\n❔ 🧨 LA LOCURA DE x409 🧨 · faltan datos\n❔ 💶 RETO: DE 1€ A 531€ 💶 · faltan datos\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n❔ 🧨 COMBI x29,88 🧨 · 29,88 · faltan datos\n⏳ Gana el Almería · 1,67 · pendiente\n❔ Vamos con la combi del viernes familia 🔥 · faltan datos\n❔ 🎰 LA LOCURA DE x639 🎰 · faltan datos\n❔ Más de 2,5 goles · 1,80 · faltan datos\n⏳ 💥 COMBI ELCHE – SEVILLA 💥 · 10,52 · pendiente\n❔ 🧨 LA CENTENARIA x67,27 🧨 · 67,27 · faltan datos\n✅ Con la alineación confirmada ✅ · 1,67\n⏳ 💰🚀 COMBI POR 77,30 💰🚀 · 77,30 · pendiente\n✅ Otro del mismo partido, también confirmado ✅ · 1,40\n⏳ 🔥 COMBI ELCHE – SEVILLA 🔥 · 10,52 · pendiente\n⏳ 🤑 COMBI x39,44 🤑 · 39,44 · pendiente\n⏳ 🤑💸 COMBI POR 51,86 🤑💸 · 51,86 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n\n✅ 2 acertadas · ❌ 0 falladas · ⏳ 29 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 2 DE 2 EN VERDE 📊\n\n❔ 🤑 COMBI POR 107 🤑 · faltan datos\n❔ 💰🚀 COMBI x55,24 💰🚀 · 55,24 · faltan datos\n⏳ 🎰 COMBI x749 🎰 · pendiente\n❔ 💰🚀 LA DE x34,45 💰🚀 · 34,45 · faltan datos\n❔ 🧨 COMBI x557 🧨 · faltan datos\n❔ 🤑💸 COMBI POR 84,94 🤑💸 · 84,94 · faltan datos\n❔ 🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽ · faltan datos\n❔ 🤑 LA CENTENARIA x102 🤑 · faltan datos\n❔ 🎰 LA DE x76,71 🎰 · 76,71 · faltan datos\n⏳ Auxerre marca · 1,40 · pendiente\n❔ 🎰 COMBI x55,69 🎰 · 55,69 · faltan datos\n⏳ 🧨 COMBI x241 🧨 · pendiente\n⏳ 💶 RETO: DE 1€ A 627€ 💶 · pendiente\n❔ 🧨 LA LOCURA DE x409 🧨 · faltan datos\n❔ 💶 RETO: DE 1€ A 531€ 💶 · faltan datos\n⏳ 🪜 Reto escalera · Día 1/7 · pendiente\n❔ 🧨 COMBI x29,88 🧨 · 29,88 · faltan datos\n❔ Gana el Almería · 1,67 · faltan datos\n❔ Vamos con la combi del viernes familia 🔥 · faltan datos\n❔ 🎰 LA LOCURA DE x639 🎰 · faltan datos\n❔ Más de 2,5 goles · 1,80 · faltan datos\n⏳ 💥 COMBI ELCHE – SEVILLA 💥 · 10,52 · pendiente\n❔ 🧨 LA CENTENARIA x67,27 🧨 · 67,27 · faltan datos\n✅ Con la alineación confirmada ✅ · 1,67\n⏳ 💰🚀 COMBI POR 77,30 💰🚀 · 77,30 · pendiente\n✅ Otro del mismo partido, también confirmado ✅ · 1,40\n⏳ 🔥 COMBI ELCHE – SEVILLA 🔥 · 10,52 · pendiente\n⏳ 🤑 COMBI x39,44 🤑 · 39,44 · pendiente\n⏳ 🤑💸 COMBI POR 51,86 🤑💸 · 51,86 · pendiente\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,38 · pendiente\n\n✅ 2 acertadas · ❌ 0 falladas · ⏳ 30 sin resolver"
   }
 }
