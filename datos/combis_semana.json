@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-11",
- "generado": "2026-12-11T23:03+01:00",
+ "generado": "2026-12-11T23:33+01:00",
  "rango": [
   "2026-12-11",
   "2026-12-14"
@@ -180,18 +180,6 @@
      "hora": "2026-12-12T16:15"
     },
     {
-     "sel": "1570492|Away Player Shots|Jorge De Frutos - 2",
-     "texto": "Jorge De Frutos: 2+ remates",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,48 por 90' (3-2-4-2-1-2)",
-     "nota": 0.934,
-     "equipo": "Rayo Vallecano",
-     "lado": "V",
-     "partido": "Villarreal–Rayo Vallecano",
-     "hora": "2026-12-12T16:15"
-    },
-    {
      "sel": "1570492|Total - Away|Over 0.5",
      "texto": "Rayo Vallecano marca",
      "cuota": 1.4,
@@ -202,7 +190,7 @@
      "hora": "2026-12-12T16:15"
     }
    ],
-   "cuota": 4.21
+   "cuota": 2.52
   },
   {
    "equipo": "Malaga",
@@ -2766,12 +2754,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/542.png"
     },
     {
-     "sel": "1550228|Double Chance|Home/Draw",
-     "texto": "Cagliari o empate",
-     "cuota": 1.4,
-     "p": 0.814,
-     "dato": "Cagliari: DVDEV en sus últimos 5",
-     "nota": 0.8633537165063443,
+     "sel": "1550228|Away Player Shots|Antoine Hainaut - 1",
+     "texto": "Antoine Hainaut: 1+ remate",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-1-1-2-0)",
+     "nota": 0.9000000000000001,
+     "equipo": "Venezia",
+     "lado": "V",
      "partido": "Cagliari–Venezia",
      "hora": "2026-12-12T15:00",
      "liga": "Serie A",
@@ -2835,14 +2825,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
-     "sel": "1570492|Away Player Shots|Jorge De Frutos - 2",
-     "texto": "Jorge De Frutos: 2+ remates",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,48 por 90' (3-2-4-2-1-2)",
-     "nota": 0.934,
-     "equipo": "Rayo Vallecano",
-     "lado": "V",
+     "sel": "1570492|Total - Away|Over 0.5",
+     "texto": "Rayo Vallecano marca",
+     "cuota": 1.4,
+     "p": 0.847,
+     "dato": "marca 1,6 por partido y el rival encaja 1,7",
+     "nota": 0.9199598619921269,
      "partido": "Villarreal–Rayo Vallecano",
      "hora": "2026-12-12T16:15",
      "liga": "LaLiga",
@@ -2950,8 +2938,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
     }
    ],
-   "cuota": 421.0,
-   "prob": 0.043
+   "cuota": 378.14,
+   "prob": 0.044
   },
   {
    "clave": "todo-2026-12-12-3",
@@ -2975,14 +2963,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/542.png"
     },
     {
-     "sel": "1550228|Away Player Shots|Antoine Hainaut - 1",
-     "texto": "Antoine Hainaut: 1+ remate",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-1-1-2-0)",
-     "nota": 0.9000000000000001,
-     "equipo": "Venezia",
-     "lado": "V",
+     "sel": "1550228|Double Chance|Home/Draw",
+     "texto": "Cagliari o empate",
+     "cuota": 1.4,
+     "p": 0.814,
+     "dato": "Cagliari: DVDEV en sus últimos 5",
+     "nota": 0.8633537165063443,
      "partido": "Cagliari–Venezia",
      "hora": "2026-12-12T15:00",
      "liga": "Serie A",
@@ -3001,6 +2987,21 @@
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/165.png",
      "logo_v": "https://media.api-sports.io/football/teams/170.png"
+    },
+    {
+     "sel": "1575254|Away Player Shots|Willi Orban - 1",
+     "texto": "Willi Orban: 1+ remate",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,18 por 90' (1-2-0-2-1-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "RB Leipzig",
+     "lado": "V",
+     "partido": "1. FC Köln–RB Leipzig",
+     "hora": "2026-12-12T15:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/192.png",
+     "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
      "sel": "1575256|To Win Either Half|Home",
@@ -3029,19 +3030,6 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/36.png",
      "logo_v": "https://media.api-sports.io/football/teams/55.png"
-    },
-    {
-     "sel": "1570492|Total - Away|Over 0.5",
-     "texto": "Rayo Vallecano marca",
-     "cuota": 1.4,
-     "p": 0.847,
-     "dato": "marca 1,6 por partido y el rival encaja 1,7",
-     "nota": 0.9199598619921269,
-     "partido": "Villarreal–Rayo Vallecano",
-     "hora": "2026-12-12T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/728.png"
     },
     {
      "sel": "1552852|Home Player Shots|Ferran Torres - 3",
@@ -3156,8 +3144,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
     }
    ],
-   "cuota": 259.6,
-   "prob": 0.038
+   "cuota": 264.8,
+   "prob": 0.037
   },
   {
    "clave": "todo-2026-12-13",
