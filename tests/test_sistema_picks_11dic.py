@@ -85,3 +85,16 @@ class MinimoDiario(unittest.TestCase):
         src = open(Path(__file__).resolve().parent.parent / "publicar_telegram.py", encoding="utf-8").read()
         self.assertIn("SP.plan_dia(", src)
         self.assertIn("SP.con_etiqueta(texto)", src)
+
+
+class Muestra(unittest.TestCase):
+    """11/12: con menos de 10 partidos −5 puntos y con menos de 8 −10 (un 7/7 ya no pasa solo); un jugador, una cosa."""
+
+    def test_penaliza_muestra(self):
+        self.assertAlmostEqual(SP.prob_bot({"fuerza": 0.85, "detalle": "Dayot Upamecano 7/7"}), 0.75)
+        self.assertAlmostEqual(SP.prob_bot({"fuerza": 0.86, "detalle": "Jarell Quansah 8/8"}), 0.81)
+        self.assertAlmostEqual(SP.prob_bot({"fuerza": 0.80, "detalle": "A 9/10 · B 8/10"}), 0.80)
+
+    def test_mismo_jugador(self):
+        pub = ["7|Away Player Shots|Dayot Upamecano - 1"]
+        self.assertIn("Upamecano", SP.correlacion({"sel": ["7|Player Fouls Committed|Dayot Upamecano - 1"]}, pub))

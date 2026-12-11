@@ -68,10 +68,29 @@ def prob_de_sel(sel):
         ex = leer(EXTRA / f"{fid}.json", {}) or {}
         for p in PD.de_partido(ex, PD._hist(), 1.0, 50.0):
             if p["mercado"] == m and str(p["opcion"]) == o:
-                return float(p["fuerza"])
+                return prob_bot(p)
     except Exception as e:
         print("sistema_picks (prob):", str(e)[:120])
     return None
+
+
+def muestra(detalle):
+    """El menor número de partidos de las fracciones «7/8» del detalle del bot (None si no hay)."""
+    import re
+    ns = [int(b) for _, b in re.findall(r"(\d+)/(\d+)", str(detalle or ""))]
+    return min(ns) if ns else None
+
+
+def prob_bot(p):
+    """La fuerza de picks_datos con la penalización de muestra de la orden (§5): con menos de 10 partidos −5 puntos,
+    con menos de 8 −10. Así un 7/7 de un jugador (85 %) baja a 75 % y no pasa solo por tener pocos partidos."""
+    f = float(p.get("fuerza") or p.get("prob_aprendida") or 0)
+    n = muestra(p.get("detalle"))
+    if n is not None and n < 8:
+        f -= 0.10
+    elif n is not None and n < 10:
+        f -= 0.05
+    return round(f, 3)
 
 
 def evaluar(sel, cuota, prob=None):
@@ -138,6 +157,10 @@ def correlacion(p, publicados):
         f = familia(m, o)
         if any(familia(*str(x).split("|", 2)[1:]) == f for x in mismos):
             return f"ya hay un pick de {f} de ese partido"
+        if "Player" in m:   # el mismo jugador, una sola cosa (Upamecano tiro + falta)
+            jug = o.rsplit(" - ", 1)[0]
+            if any("Player" in str(x) and str(x).split("|", 2)[2].rsplit(" - ", 1)[0] == jug for x in mismos):
+                return f"ya hay un pick de {jug}"
     return None
 
 
