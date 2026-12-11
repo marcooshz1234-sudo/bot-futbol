@@ -7950,5 +7950,21 @@
       "liga": "Eredivisie"
     },
     "caducada": "fuera de las 5 grandes"
+  },
+  {
+    "id": "2026-12-12-pick-seguro-2",
+    "fecha": "2026-12-12T18:00",
+    "texto": "Os dejo el pick, familia 👇\n\n🇮🇹 Cagliari – Venezia · 15:00\n\n🍀 Kike Perez: 2+ faltas @1,44\n🧠 Stake 4/10\n\n📊 Historial: 28 de 51 en verde · -15 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550228|Player Fouls Committed|Kike Perez - 2"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "rehecho_bajas": true,
+    "forzar": false
   }
 ]
