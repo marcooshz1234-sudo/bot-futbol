@@ -15,7 +15,7 @@
   "corners+tiros/partido": -0.1263,
   "goleador+goles/partido": 0.1042,
   "goleador+jugador/partido": -0.1902,
-  "goleador+resultado/partido": -0.0787,
+  "goleador+resultado/partido": -0.0788,
   "goles+goles/partido": -0.2127,
   "goles+jugador/contrario": 0.0215,
   "goles+jugador/mismo": 0.1161,
@@ -43,7 +43,7 @@
   "tarjetas+tiros/partido": -0.0072
  },
  "beta": 0.764,
- "n": 233,
- "error_antes": 10.2,
+ "n": 236,
+ "error_antes": 10.4,
  "error_ahora": 2.0
 }
