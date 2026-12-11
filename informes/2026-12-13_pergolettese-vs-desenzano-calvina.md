@@ -1,45 +1,44 @@
 # Pergolettese – Desenzano Calvina
 **Serie C** · Girone A - 18 · 13/12/2026 14:30 (hora España) · Giuseppe Voltini
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 04:52_
+_Actualizadas: 11/12 16:47_
 
 - **1X2:** 1 **2.15**  ·  X **3.10**  ·  2 **3.00**
 - **Doble oportunidad:** 1X **1.30**  ·  12 **1.28**  ·  X2 **1.57**
-- **Ambos marcan:** Sí **1.83**  ·  No **1.83**
+- **Ambos marcan:** Sí **2.00**  ·  No **1.73**
 - **Goles más/menos:**
-    - 0,5: más **1.05** · menos **8.50**
-    - 1,5: más **1.33** · menos **3.25**
-    - 2,5: más **2.08** · menos **1.73**
-    - 3,5: más **3.75** · menos **1.25**
-    - 4,5: más **7.00** · menos **1.08**
+    - 0,5: más **1.06** · menos **8.00**
+    - 1,5: más **1.40** · menos **2.75**
+    - 2,5: más **2.25** · menos **1.62**
+    - 3,5: más **4.00** · menos **1.22**
+    - 4,5: más **7.50** · menos **1.07**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.44** · menos **2.62**
-    - 1,5: más **3.00** · menos **1.36**
-    - 2,5: más **7.50** · menos **1.07**
+    - 0,5: más **1.50** · menos **2.50**
+    - 1,5: más **3.40** · menos **1.30**
+    - 2,5: más **8.00** · menos **1.06**
 - **Goles del local:**
-    - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.20** · menos **1.62**
-    - 2,5: más **4.50** · menos **1.17**
-    - 3,5: más **9.00** · menos **1.04**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **5.50** · menos **1.12**
 - **Goles del visitante:**
-    - 0,5: más **1.44** · menos **2.62**
+    - 0,5: más **1.50** · menos **2.50**
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **7.50** · menos **1.07**
-- **1X2 descanso:** 1 **2.75**  ·  X **2.10**  ·  2 **3.75**
+- **1X2 descanso:** 1 **2.88**  ·  X **2.00**  ·  2 **3.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.30** · menos **3.40**
     - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.00** · menos **1.12**
-- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
-- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
+- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
 - **To Win Either Half:** 1 **1.73**  ·  2 **2.10**
 - **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **5.50**
 - **Win Both Halves:** 1 **8.00**  ·  2 **13.00**
-- **Results/Both Teams Score:** Home/Yes **4.75**  ·  Draw/Yes **4.50**  ·  Away/Yes **7.00**  ·  Home/No **3.50**  ·  Draw/No **8.50**  ·  Away/No **5.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.20**
+- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **7.00**  ·  Home/No **3.50**  ·  Draw/No **8.00**  ·  Away/No **5.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.62**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.00**
 
 ## Estadísticas de equipo
 | | Pergolettese (total) | Pergolettese en casa | Desenzano Calvina (total) | Desenzano Calvina fuera |

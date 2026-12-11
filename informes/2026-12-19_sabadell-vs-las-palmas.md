@@ -1,0 +1,135 @@
+# Sabadell – Las Palmas
+**Segunda División** · Regular Season - 19 · 19/12/2026 14:00 (hora España) · Estadi de la Nova Creu Alta
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+
+## Cuotas Bet365
+_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+
+## Estadísticas de equipo
+| | Sabadell (total) | Sabadell en casa | Las Palmas (total) | Las Palmas fuera |
+|---|---|---|---|---|
+| Partidos analizados | 19 | 9 | 19 | 11 |
+| Forma (últimos 5) | EDEEV | EDEEE | DDVVD | DDVDV |
+| Balance | 5V 9E 5D | 3V 5E 1D | 9V 2E 8D | 5V 0E 6D |
+| Goles a favor / partido | 0,84 | 1,00 | 1,58 | 1,64 |
+| Goles en contra / partido | 0,89 | 0,89 | 1,58 | 1,91 |
+| Goles a favor 1ª parte | 0,47 | 0,44 | 0,47 | 0,45 |
+| Goles a favor 2ª parte | 0,37 | 0,56 | 1,11 | 1,18 |
+| Goles en contra 1ª parte | 0,58 | 0,33 | 0,58 | 0,55 |
+| Goles en contra 2ª parte | 0,32 | 0,56 | 1,00 | 1,36 |
+| Más de 1,5 goles | 58% | 56% | 79% | 82% |
+| Más de 2,5 goles | 32% | 33% | 63% | 64% |
+| Más de 3,5 goles | 11% | 22% | 42% | 55% |
+| Ambos marcan | 37% | 44% | 58% | 64% |
+| Portería a cero | 42% | 44% | 32% | 27% |
+| Se queda sin marcar | 53% | 44% | 16% | 9% |
+| xG a favor | 1,18 | 1,26 | 1,16 | 1,42 |
+| xG en contra | 0,97 | 0,98 | 1,34 | 1,47 |
+| Tiros / partido | 14,3 | 16,1 | 10,5 | 10,7 |
+| Tiros a puerta / partido | 3,5 | 4,9 | 4,2 | 4,8 |
+| Tiros recibidos | 9,8 | 9,5 | 13,6 | 15,9 |
+| Tiros a puerta recibidos | 3,0 | 2,1 | 4,5 | 5,2 |
+| Posesión media % | 46 | 51 | 50 | 46 |
+| Córners a favor | 5,5 | 5,7 | 4,0 | 3,6 |
+| Córners en contra | 3,3 | 2,4 | 4,7 | 4,5 |
+| Córners a favor 1ª parte | 3,1 | 3,3 | 1,9 | 1,9 |
+| Córners a favor 2ª parte | 2,4 | 2,3 | 2,1 | 1,7 |
+| Córners totales del partido | 8,8 | 8,1 | 8,7 | 8,1 |
+| Córners totales 1ª parte | 4,6 | 4,3 | 3,7 | 3,6 |
+| Córners totales 2ª parte | 4,2 | 3,8 | 5,0 | 4,5 |
+| Más de 8,5 córners | 56% | 44% | 56% | 50% |
+| Más de 9,5 córners | 44% | 33% | 28% | 30% |
+| Más de 10,5 córners | 33% | 33% | 22% | 20% |
+| Faltas cometidas | 16,8 | 16,6 | 11,3 | 11,8 |
+| Faltas recibidas | 10,2 | 10,8 | 16,8 | 15,3 |
+| Amarillas propias | 2,9 | 3,0 | 3,1 | 3,2 |
+| Amarillas del rival | 2,5 | 3,1 | 2,5 | 2,2 |
+| Rojas / partido | 0,17 | 0,11 | 0,22 | 0,40 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Sabadell | Recibe Sabadell | Tarjetas Sabadell | Goles Las Palmas | Recibe Las Palmas | Tarjetas Las Palmas |
+|---|---|---|---|---|---|---|
+| 1-15' | 3 | 4 | 7 | 2 | 4 | 2 |
+| 16-30' | 4 | 3 | 5 | 5 | 6 | 8 |
+| 31-45' | 2 | 4 | 12 | 2 | 1 | 8 |
+| 46-60' | 2 | 1 | 12 | 6 | 7 | 3 |
+| 61-75' | 0 | 3 | 6 | 5 | 6 | 14 |
+| 76-90' | 5 | 2 | 13 | 10 | 6 | 26 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2021-02-07 · Segunda División: Las Palmas 0-1 Sabadell
+- 2020-11-22 · Segunda División: Sabadell 3-1 Las Palmas
+
+## Últimos partidos de Sabadell
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-05 | Segunda División | Sabadell 0-0 Eibar | casa | 10-3 | 14 (2) - 7 (2) | 0-1 |
+| 2026-12-02 | Copa del Rey | Sabadell 0-3 Sporting Gijon | casa | –-– | – (–) - – (–) | 5-4 |
+| 2026-11-27 | Segunda División | Leganes 0-0 Sabadell | fuera | 9-5 | 12 (3) - 9 (2) | 2-4 |
+| 2026-11-21 | Segunda División | Sabadell 1-1 Granada CF | casa | 10-2 | 13 (6) - 9 (3) | 4-5 |
+| 2026-11-18 | Copa del Rey | Utebo 0-3 Sabadell | fuera | –-– | – (–) - – (–) | –-– |
+| 2026-11-15 | Segunda División | Eldense 2-0 Sabadell | fuera | 2-1 | 5 (0) - 14 (6) | 2-2 |
+
+## Jugadores de Sabadell
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Diego Fuoli | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 0 | 0 |
+| J. Priego | M | 17 | 1391 | 0 | 1 | 26 | 1,5 | 10 | 0,6 | 12 | 6 | 0,4 | 2 | 0 |
+| Ton Ripoll | M | 17 | 1305 | 0 | 4 | 12 | 0,7 | 3 | 0,2 | 18 | 12 | 0,7 | 1 | 0 |
+| Óscar Sanz | D | 16 | 1294 | 2 | 0 | 14 | 0,9 | 4 | 0,2 | 31 | 9 | 0,6 | 8 | 0 |
+| Edgar González | D | 14 | 1178 | 1 | 0 | 9 | 0,6 | 3 | 0,2 | 19 | 12 | 0,9 | 6 | 0 |
+| Pere Pons | M | 17 | 1141 | 0 | 1 | 9 | 0,5 | 2 | 0,1 | 22 | 11 | 0,6 | 3 | 0 |
+| Urri | M | 13 | 1108 | 1 | 1 | 7 | 0,5 | 2 | 0,2 | 30 | 14 | 1,1 | 4 | 1 |
+| Ángel Baena | F | 14 | 1072 | 3 | 1 | 19 | 1,4 | 6 | 0,4 | 14 | 22 | 1,6 | 1 | 0 |
+| Q. Liameed | M | 14 | 1049 | 0 | 3 | 7 | 0,5 | 3 | 0,2 | 16 | 17 | 1,2 | 2 | 0 |
+| Miki Codina | D | 12 | 818 | 0 | 0 | 8 | 0,7 | 3 | 0,2 | 10 | 6 | 0,5 | 2 | 0 |
+| José Luis Català | D | 15 | 683 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 13 | 5 | 0,3 | 2 | 1 |
+| Y. Rahmani | F | 13 | 554 | 0 | 1 | 19 | 1,5 | 3 | 0,2 | 13 | 12 | 0,9 | 1 | 0 |
+| Gastón Valles | F | 10 | 488 | 1 | 0 | 12 | 1,2 | 4 | 0,4 | 16 | 3 | 0,3 | 2 | 0 |
+| Arthur Bonaldo |  | 7 | 457 | 0 | 0 | 7 | 1,0 | 0 | 0,0 | 11 | 2 | 0,3 | 2 | 0 |
+| Eneko Aguilar | M | 15 | 402 | 1 | 0 | 7 | 0,5 | 2 | 0,1 | 9 | 1 | 0,1 | 1 | 0 |
+| Javi López | M | 10 | 368 | 0 | 0 | 13 | 1,3 | 4 | 0,4 | 3 | 2 | 0,2 | 1 | 0 |
+| Arthur Bonaldo | D | 4 | 316 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 6 | 2 | 0,5 | 1 | 0 |
+| Nicholas Gioacchini | F | 5 | 309 | 3 | 0 | 11 | 2,2 | 6 | 1,2 | 11 | 8 | 1,6 | 2 | 0 |
+| Alain Ribeiro | M | 10 | 273 | 1 | 0 | 9 | 0,9 | 2 | 0,2 | 7 | 2 | 0,2 | 0 | 0 |
+| Genar Fornés | D | 3 | 270 | 0 | 0 | 2 | 0,7 | 0 | 0,0 | 3 | 1 | 0,3 | 0 | 0 |
+
+## Últimos partidos de Las Palmas
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-07 | Segunda División | Cordoba 4-1 Las Palmas | fuera | 3-3 | 12 (5) - 19 (7) | 3-0 |
+| 2026-12-01 | Copa del Rey | Albacete 2-1 Las Palmas | fuera | –-– | – (–) - – (–) | 7-3 |
+| 2026-11-28 | Segunda División | Las Palmas 4-1 FC Andorra | casa | 3-5 | 13 (7) - 10 (3) | 2-1 |
+| 2026-11-22 | Segunda División | Sporting Gijon 0-2 Las Palmas | fuera | 5-3 | 13 (6) - 12 (4) | 4-5 |
+| 2026-11-15 | Segunda División | Granada CF 1-0 Las Palmas | fuera | 7-2 | 12 (6) - 17 (3) | 3-3 |
+| 2026-11-09 | Segunda División | Las Palmas 2-0 Eldense | casa | 5-2 | 12 (5) - 7 (1) | 2-7 |
+
+## Jugadores de Las Palmas
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| José Caro | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,3 | 0 | 0 |
+| Valentín Pezzolesi | D | 16 | 1435 | 3 | 2 | 10 | 0,6 | 5 | 0,3 | 25 | 35 | 2,2 | 5 | 0 |
+| T. Miyashiro | M | 16 | 1300 | 5 | 2 | 14 | 0,9 | 8 | 0,5 | 11 | 30 | 1,9 | 1 | 0 |
+| E. Loiodice | M | 17 | 1263 | 1 | 1 | 10 | 0,6 | 3 | 0,2 | 13 | 32 | 1,9 | 2 | 0 |
+| Kirian Rodríguez | M | 17 | 1254 | 0 | 1 | 10 | 0,6 | 3 | 0,2 | 6 | 21 | 1,2 | 2 | 0 |
+| Juan Herzog | D | 14 | 1215 | 0 | 0 | 9 | 0,6 | 1 | 0,1 | 16 | 3 | 0,2 | 3 | 0 |
+| Álex Suárez | D | 14 | 1211 | 1 | 0 | 5 | 0,4 | 2 | 0,1 | 13 | 10 | 0,7 | 6 | 0 |
+| Iván Jaime | M | 15 | 1174 | 2 | 5 | 24 | 1,6 | 8 | 0,5 | 12 | 38 | 2,5 | 3 | 0 |
+| Manu Fuster | F | 17 | 1107 | 3 | 1 | 20 | 1,2 | 11 | 0,6 | 12 | 29 | 1,7 | 3 | 0 |
+| Jesé | F | 15 | 1055 | 4 | 2 | 25 | 1,7 | 13 | 0,9 | 11 | 10 | 0,7 | 4 | 1 |
+| G. Bonfanti | D | 13 | 876 | 0 | 0 | 4 | 0,3 | 2 | 0,2 | 17 | 9 | 0,7 | 4 | 0 |
+| Jefté Betancor | F | 16 | 635 | 3 | 1 | 9 | 0,6 | 7 | 0,4 | 6 | 8 | 0,5 | 1 | 0 |
+| Iñaki González Zambrano | M | 11 | 543 | 0 | 2 | 1 | 0,1 | 0 | 0,0 | 11 | 15 | 1,4 | 4 | 1 |
+| A. Rodriguez | D | 9 | 472 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 7 | 3 | 0,3 | 3 | 0 |
+| Elías Romero | M | 14 | 350 | 1 | 2 | 6 | 0,4 | 3 | 0,2 | 6 | 4 | 0,3 | 3 | 0 |
+| Adrián Rodríguez del Rosario |  | 7 | 298 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 2 | 0,3 | 0 | 0 |
+| Enrique Clemente | D | 3 | 210 | 1 | 0 | 1 | 0,3 | 1 | 0,3 | 1 | 2 | 0,7 | 0 | 0 |
+| A. Rodriguez | D | 3 | 163 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 0 | 0,0 | 0 | 0 |
+| Rafael Cruz | F | 6 | 152 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 2 | 3 | 0,5 | 1 | 0 |
+| Sandro Ramírez | F | 7 | 148 | 1 | 1 | 3 | 0,4 | 2 | 0,3 | 1 | 6 | 0,9 | 0 | 0 |

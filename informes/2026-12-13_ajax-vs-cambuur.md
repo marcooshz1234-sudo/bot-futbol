@@ -1,12 +1,12 @@
 # Ajax – Cambuur
 **Eredivisie** · Regular Season - 16 · 13/12/2026 20:00 (hora España) · Johan Cruijff Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 04:52_
+_Actualizadas: 11/12 16:48_
 
-- **1X2:** 1 **1.36**  ·  X **5.50**  ·  2 **7.00**
+- **1X2:** 1 **1.38**  ·  X **5.50**  ·  2 **7.00**
 - **Doble oportunidad:** 1X **1.10**  ·  12 **1.14**  ·  X2 **3.00**
 - **Ambos marcan:** Sí **1.44**  ·  No **2.62**
 - **Goles más/menos:**
@@ -34,7 +34,7 @@ _Actualizadas: 11/12 04:52_
     - 2,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
     - 10: más **1.78** · menos **2.02**
-    - 10,5: más **2.00** · menos **1.73**
+    - 10,5: más **2.02** · menos **1.78**
 - **Córners 1X2:** 1 **1.17**  ·  X **12.00**  ·  2 **6.00**
 - **1X2 descanso:** 1 **1.73**  ·  X **3.00**  ·  2 **6.00**
 - **Goals Over/Under - Second Half:**
@@ -48,7 +48,7 @@ _Actualizadas: 11/12 04:52_
 - **To Win Either Half:** 1 **1.18**  ·  2 **3.25**
 - **To Score In Both Halves By Teams:** 1 **1.67**  ·  2 **4.50**
 - **Win Both Halves:** 1 **2.75**  ·  2 **26.00**
-- **Results/Both Teams Score:** Home/Yes **2.20**  ·  Draw/Yes **5.50**  ·  Away/Yes **10.00**  ·  Home/No **3.25**  ·  Draw/No **34.00**  ·  Away/No **19.00**
+- **Results/Both Teams Score:** Home/Yes **2.20**  ·  Draw/Yes **5.50**  ·  Away/Yes **9.00**  ·  Home/No **3.25**  ·  Draw/No **34.00**  ·  Away/No **19.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.62**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **12.00**  ·  u/no 2.5 **4.75**
 - **Home Corners Over/Under:**
     - 7,5: más **2.10** · menos **1.67**
@@ -115,7 +115,7 @@ _Actualizadas: 11/12 04:52_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Ajax:** S. Berghuis (baja, Inactive); D. Blind (baja, Inactive); Caio Henrique (baja, Thigh Injury); K. Dolberg (baja, Knee Injury - ACL); Marcos Leonardo (baja, Inactive); J. Mokio (baja, Broken Leg); M. ter Stegen (baja, Injury); O. Wijndal (baja, Inactive)
+**Ajax:** S. Berghuis (baja, Inactive); D. Blind (baja, Inactive); Caio Henrique (baja, Thigh Injury); K. Dolberg (baja, Knee Injury - ACL); Marcos Leonardo (baja, Inactive); J. Mokio (baja, Broken Leg); M. ter Stegen (baja, Injury); M. Verkuijl (baja, Muscle Injury); O. Wijndal (baja, Inactive)
 **Cambuur:** J. Amofa (baja, Knee Injury - ACL); S. Vink (baja, Injury)
 
 ## Enfrentamientos directos recientes

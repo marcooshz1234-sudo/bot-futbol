@@ -1,10 +1,10 @@
 # Parma – Fiorentina
 **Serie A** · Regular Season - 15 · 13/12/2026 18:00 (hora España) · Ennio Tardini
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 04:52_
+_Actualizadas: 11/12 16:48_
 
 - **1X2:** 1 **5.75**  ·  X **4.10**  ·  2 **1.57**
 - **Doble oportunidad:** 1X **2.30**  ·  12 **1.22**  ·  X2 **1.14**
@@ -53,9 +53,10 @@ _Actualizadas: 11/12 04:52_
     - 5,5: más **2.00** · menos **1.73**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
 - **Home Team Total Cards:**
+    - 1,5: más **1.50** · menos **2.50**
     - 2,5: más **2.50** · menos **1.50**
 - **Away Team Total Cards:**
-    - 2,5: más **2.38** · menos **1.53**
+    - 2,5: más **2.50** · menos **1.50**
 - **Total ShotOnGoal:**
     - 9,5: más **1.91** · menos **1.80**
 - **ShotOnTarget 1x2:** 1 **3.75**  ·  X **8.50**  ·  2 **1.36**

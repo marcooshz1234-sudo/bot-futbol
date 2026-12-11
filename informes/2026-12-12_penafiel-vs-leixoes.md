@@ -1,10 +1,10 @@
 # Penafiel – Leixoes
 **Segunda Liga** · Regular Season - 14 · 12/12/2026 15:00 (hora España) · Estadio Municipal 25 de Abril
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 04:50_
+_Actualizadas: 11/12 16:46_
 
 - **1X2:** 1 **2.50**  ·  X **3.10**  ·  2 **2.55**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.44**
@@ -46,9 +46,10 @@ _Actualizadas: 11/12 04:50_
 - **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.00**  ·  Home/No **4.50**  ·  Draw/No **10.00**  ·  Away/No **4.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.40**
 - **Home Corners Over/Under:**
+    - 3,5: más **1.62** · menos **2.20**
     - 4,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
-    - 4,5: más **1.91** · menos **1.80**
+    - 4,5: más **1.80** · menos **1.91**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.82**  ·  Menos de 4 **1.98**
 
 ## Estadísticas de equipo

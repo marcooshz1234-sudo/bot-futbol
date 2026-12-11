@@ -1,12 +1,12 @@
 # Farense – Amarante
 **Segunda Liga** · Regular Season - 14 · 13/12/2026 12:00 (hora España) · Estádio de São Luís
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 04:51_
+_Actualizadas: 11/12 16:47_
 
-- **1X2:** 1 **1.73**  ·  X **3.30**  ·  2 **4.33**
+- **1X2:** 1 **1.70**  ·  X **3.25**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.30**  ·  X2 **1.91**
 - **Ambos marcan:** Sí **1.91**  ·  No **1.80**
 - **Goles más/menos:**
@@ -29,7 +29,7 @@ _Actualizadas: 11/12 04:51_
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.90** · menos **1.90**
 - **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.00**
 - **1X2 descanso:** 1 **2.40**  ·  X **2.20**  ·  2 **5.00**
 - **Goals Over/Under - Second Half:**

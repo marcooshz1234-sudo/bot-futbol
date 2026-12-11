@@ -1,10 +1,10 @@
 # Csikszereda – Farul Constanta
 **Liga I** · Regular Season - 19 · 12/12/2026 13:30 (hora España) · Stadionul Municipal
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 04:50_
+_Actualizadas: 11/12 16:46_
 
 - **1X2:** 1 **3.60**  ·  X **3.50**  ·  2 **1.90**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.28**  ·  X2 **1.28**
@@ -32,7 +32,7 @@ _Actualizadas: 11/12 04:50_
 - **Córners más/menos:**
     - 9: más **1.80** · menos **2.00**
     - 9,5: más **2.00** · menos **1.73**
-- **Córners 1X2:** 1 **3.10**  ·  X **8.50**  ·  2 **1.50**
+- **Córners 1X2:** 1 **3.00**  ·  X **8.00**  ·  2 **1.53**
 - **1X2 descanso:** 1 **4.00**  ·  X **2.25**  ·  2 **2.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -47,7 +47,7 @@ _Actualizadas: 11/12 04:50_
 - **Results/Both Teams Score:** Home/Yes **7.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **4.00**  ·  Home/No **6.50**  ·  Draw/No **12.00**  ·  Away/No **3.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.50**
 - **Home Corners Over/Under:**
-    - 3,5: más **1.83** · menos **1.83**
+    - 3,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
     - 5,5: más **2.00** · menos **1.73**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**

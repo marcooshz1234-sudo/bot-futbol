@@ -1,10 +1,10 @@
 # AZ Alkmaar – NEC Nijmegen
 **Eredivisie** · Regular Season - 16 · 13/12/2026 16:45 (hora España) · AFAS Stadion（Alkmaar）
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 04:52_
+_Actualizadas: 11/12 16:48_
 
 - **1X2:** 1 **1.62**  ·  X **4.50**  ·  2 **4.75**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.18**  ·  X2 **2.25**
@@ -114,7 +114,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **AZ Alkmaar:** J. Hornkamp (baja, Injury); A. Oufkir (baja, Injury); S. Resink (baja, Knee Injury - ACL); L. Schouten (baja, Injury); K. Smit (baja, Groin Injury); Weslley Patati (baja, Injury)
-**NEC Nijmegen:** B. Nuytinck (baja, Ankle Injury); P. Sandler (baja, Injury); P. Schuurs (baja, Hamstring Injury); A. Thomas (baja, Inactive)
+**NEC Nijmegen:** B. Nuytinck (baja, Ankle Injury); P. Sandler (baja, Injury); P. Schuurs (baja, Hamstring Injury); A. Thomas (baja, Inactive); T. Chery (duda, Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-04-19 · KNVB Beker: AZ Alkmaar 5-1 NEC Nijmegen

@@ -1,10 +1,10 @@
 # Wolves – Millwall
 **Championship** · Regular Season - 21 · 12/12/2026 16:00 (hora España) · Molineux Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 04:50_
+_Actualizadas: 11/12 16:46_
 
 - **1X2:** 1 **1.45**  ·  X **4.33**  ·  2 **7.00**
 - **Doble oportunidad:** 1X **1.10**  ·  12 **1.20**  ·  X2 **2.62**
@@ -31,7 +31,7 @@ _Actualizadas: 11/12 04:50_
     - 1,5: más **4.00** · menos **1.22**
     - 2,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 10,5: más **1.98** · menos **1.82**
+    - 10,5: más **1.85** · menos **1.95**
 - **Córners 1X2:** 1 **1.33**  ·  X **10.00**  ·  2 **4.00**
 - **Tarjetas más/menos:**
     - 4,5: más **2.20** · menos **1.62**
@@ -49,14 +49,14 @@ _Actualizadas: 11/12 04:50_
 - **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **5.50**  ·  Away/Yes **12.00**  ·  Home/No **2.50**  ·  Draw/No **13.00**  ·  Away/No **13.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **2.75**
 - **Home Corners Over/Under:**
-    - 6,5: más **1.91** · menos **1.80**
+    - 6,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**
-    - 3,5: más **1.83** · menos **1.83**
+    - 3,5: más **1.73** · menos **2.00**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.02**  ·  Menos de 5 **1.78**
 - **Home Team Total Cards:**
-    - 1,5: más **1.50** · menos **2.50**
+    - 1,5: más **1.57** · menos **2.25**
 - **Away Team Total Cards:**
-    - 2,5: más **2.50** · menos **1.50**
+    - 2,5: más **2.25** · menos **1.57**
 - **Total ShotOnGoal:**
     - 9,5: más **2.10** · menos **1.67**
 - **ShotOnTarget 1x2:** 1 **1.22**  ·  X **9.00**  ·  2 **5.00**

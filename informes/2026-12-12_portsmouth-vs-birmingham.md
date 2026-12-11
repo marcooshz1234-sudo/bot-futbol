@@ -1,17 +1,17 @@
 # Portsmouth – Birmingham
 **Championship** · Regular Season - 21 · 12/12/2026 16:00 (hora España) · Fratton Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 04:51_
+_Actualizadas: 11/12 16:46_
 
 - **1X2:** 1 **2.90**  ·  X **3.25**  ·  2 **2.40**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.33**  ·  X2 **1.40**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.91**
 - **Goles más/menos:**
     - 0,5: más **1.07** · menos **9.00**
-    - 1,5: más **1.33** · menos **3.40**
+    - 1,5: más **1.36** · menos **3.20**
     - 2,5: más **2.10** · menos **1.73**
     - 3,5: más **3.75** · menos **1.28**
     - 4,5: más **7.00** · menos **1.10**
@@ -46,9 +46,9 @@ _Actualizadas: 11/12 04:51_
 - **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.00**  ·  Home/No **5.00**  ·  Draw/No **9.00**  ·  Away/No **4.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.00**  ·  u/no 2.5 **2.25**
 - **Home Corners Over/Under:**
-    - 4,5: más **1.83** · menos **1.83**
+    - 4,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
-    - 4,5: más **1.73** · menos **2.00**
+    - 4,5: más **1.80** · menos **1.91**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
 - **Home Team Total Cards:**
     - 1,5: más **1.50** · menos **2.50**

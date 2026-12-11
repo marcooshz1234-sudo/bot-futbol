@@ -1,0 +1,182 @@
+# FC Augsburg – SC Paderborn 07
+**Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · WWK Arena
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+
+## Cuotas Bet365
+_Actualizadas: 11/12 16:50_
+
+- **1X2:** 1 **1.80**  ·  X **4.20**  ·  2 **3.75**
+- **Doble oportunidad:** 1X **1.25**  ·  12 **1.22**  ·  X2 **1.95**
+- **Ambos marcan:** Sí **1.40**  ·  No **2.75**
+- **Goles más/menos:**
+    - 1,5: más **1.12** · menos **6.00**
+    - 2,5: más **1.44** · menos **2.75**
+    - 3,5: más **2.00** · menos **1.80**
+    - 4,5: más **3.40** · menos **1.33**
+    - 5,5: más **6.00** · menos **1.12**
+    - 6,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.50** · menos **2.50**
+    - 2,5: más **2.62** · menos **1.44**
+    - 3,5: más **5.50** · menos **1.14**
+    - 4,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
+- **1X2 descanso:** 1 **2.30**  ·  X **2.62**  ·  2 **3.75**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Both Teams Score - First Half:** Sí **3.25**  ·  No **1.33**
+- **Both Teams To Score - Second Half:** Sí **2.38**  ·  No **1.53**
+- **To Win Either Half:** 1 **1.40**  ·  2 **2.10**
+- **To Score In Both Halves By Teams:** 1 **2.20**  ·  2 **3.50**
+- **Win Both Halves:** 1 **5.00**  ·  2 **13.00**
+- **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **23.00**  ·  Away/No **10.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.62**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **3.75**
+- **Away Player Shots On Target Total:** Young-Woo Seol **81.00**  ·  Ruben Muller **34.00**  ·  Tom Baack **21.00**  ·  Sima Suso **67.00**  ·  Uchenna Ogundu **6.50**  ·  Anton Kade **9.50**  ·  Deniz Zeitler **17.00**  ·  Jonah Sticker **51.00**  ·  Han-Noah Massengo **67.00**  ·  Stefano Marino **11.00**  ·  Steffen Tigges **9.00**  ·  Chrislain Matsima **12.00**  ·  Jeffrey Gouweleeuw **34.00**  ·  Marius Wolf **51.00**  ·  Robin Fellhauer **21.00**  ·  Jano Ter Horst **41.00**  ·  Alexis Claude Maurice **34.00**  ·  Mert Komur **29.00**  ·  Laurin Ulrich **51.00**  ·  Rayan Philippe **26.00**  ·  Sven Michel **21.00**  ·  Sebastian Klaas **34.00**  ·  Felix Gotze **15.00**  ·  Raphael Obermair **67.00**  ·  Mattes Hansen **41.00**  ·  Santiago Castaneda **67.00**  ·  Calvin Brackelmann **17.00**  ·  Tjark Scheller **17.00**  ·  Laurin Curda **15.00**  ·  Marcel Hoffmeier **101.00**  ·  Noahkai Banks **10.00**  ·  Niklas Mohr **17.00**  ·  Tim Schnitzer **15.00**  ·  Clemens Lippmann **34.00**  ·  Nyamekye Awortwie Grant **19.00**  ·  Loris Husic **12.00**  ·  Rodrigo Ribeiro **12.00**  ·  Fabian Rieder **29.00**  ·  Yannik Keitel **34.00**  ·  Arijon Ibrahimovic **17.00**  ·  Marvin Pieringer **10.00**  ·  Juma Bah **13.00**  ·  Gabriel Vidovic **15.00**  ·  Michael Gregoritsch **6.50**  ·  Oliver Batista Meier **34.00**  ·  Luka Djuric **19.00**  ·  Hennes Behrens **67.00**
+- **Home Player Shots:** Arijon Ibrahimovic - 1 **1.04**  ·  Arijon Ibrahimovic - 2 **1.22**  ·  Arijon Ibrahimovic - 3 **1.67**  ·  Arijon Ibrahimovic - 4 **2.62**  ·  Arijon Ibrahimovic - 5 **4.50**  ·  Arijon Ibrahimovic - 6 **9.00**  ·  Arijon Ibrahimovic - 7 **17.00**  ·  Anton Kade - 1 **1.04**  ·  Rodrigo Ribeiro - 1 **1.03**  ·  Alexis Claude Maurice - 1 **1.05**  ·  Fabian Rieder - 1 **1.07**  ·  Mert Komur - 1 **1.06**  ·  Uchenna Ogundu - 1 **1.04**  ·  Jeffrey Gouweleeuw - 1 **1.30**  ·  Marius Wolf - 1 **1.28**  ·  Robin Fellhauer - 1 **1.04**  ·  Han-Noah Massengo - 1 **1.50**  ·  Calvin Brackelmann - 1 **1.50**  ·  Chrislain Matsima - 1 **1.57**  ·  Hennes Behrens - 1 **1.57**  ·  Noahkai Banks - 1 **1.57**  ·  Sima Suso - 1 **1.57**  ·  Tim Schnitzer - 1 **1.57**  ·  Yannik Keitel - 1 **1.57**  ·  Michael Gregoritsch - 2 **1.04**  ·  Anton Kade - 2 **1.20**  ·  Rodrigo Ribeiro - 2 **1.20**  ·  Alexis Claude Maurice - 2 **1.28**  ·  Fabian Rieder - 2 **1.40**  ·  Mert Komur - 2 **1.33**  ·  Uchenna Ogundu - 2 **1.22**  ·  Jeffrey Gouweleeuw - 2 **2.25**  ·  Marius Wolf - 2 **2.20**  ·  Robin Fellhauer - 2 **1.22**  ·  Han-Noah Massengo - 2 **3.25**  ·  Calvin Brackelmann - 2 **3.25**  ·  Chrislain Matsima - 2 **3.50**  ·  Hennes Behrens - 2 **3.50**  ·  Noahkai Banks - 2 **3.50**  ·  Sima Suso - 2 **3.50**  ·  Tim Schnitzer - 2 **3.50**  ·  Yannik Keitel - 2 **3.50**  ·  Michael Gregoritsch - 3 **1.14**  ·  Anton Kade - 3 **1.62**  ·  Rodrigo Ribeiro - 3 **1.62**  ·  Alexis Claude Maurice - 3 **1.83**  ·  Fabian Rieder - 3 **2.10**  ·  Mert Komur - 3 **1.91**  ·  Uchenna Ogundu - 3 **1.67**  ·  Jeffrey Gouweleeuw - 3 **5.00**  ·  Marius Wolf - 3 **4.50**  ·  Robin Fellhauer - 3 **1.67**  ·  Han-Noah Massengo - 3 **8.00**  ·  Calvin Brackelmann - 3 **8.00**  ·  Chrislain Matsima - 3 **10.00**  ·  Hennes Behrens - 3 **10.00**  ·  Noahkai Banks - 3 **10.00**  ·  Sima Suso - 3 **10.00**  ·  Tim Schnitzer - 3 **10.00**  ·  Yannik Keitel - 3 **10.00**  ·  Michael Gregoritsch - 4 **1.36**  ·  Anton Kade - 4 **2.50**  ·  Rodrigo Ribeiro - 4 **2.50**  ·  Alexis Claude Maurice - 4 **3.00**  ·  Fabian Rieder - 4 **3.75**  ·  Mert Komur - 4 **3.40**  ·  Uchenna Ogundu - 4 **2.62**  ·  Jeffrey Gouweleeuw - 4 **13.00**  ·  Marius Wolf - 4 **11.00**  ·  Robin Fellhauer - 4 **2.62**  ·  Michael Gregoritsch - 5 **1.80**  ·  Anton Kade - 5 **4.33**  ·  Rodrigo Ribeiro - 5 **4.00**  ·  Alexis Claude Maurice - 5 **5.50**  ·  Fabian Rieder - 5 **7.00**  ·  Mert Komur - 5 **6.00**  ·  Michael Gregoritsch - 6 **2.62**  ·  Anton Kade - 6 **8.00**  ·  Rodrigo Ribeiro - 6 **8.00**  ·  Alexis Claude Maurice - 6 **11.00**  ·  Fabian Rieder - 6 **15.00**  ·  Michael Gregoritsch - 7 **4.00**  ·  Anton Kade - 7 **15.00**  ·  Rodrigo Ribeiro - 7 **15.00**  ·  Michael Gregoritsch - 8 **6.50**  ·  Michael Gregoritsch - 9 **11.00**  ·  Yannik Keitel - 4 **21.00**  ·  Hennes Behrens - 4 **21.00**  ·  Tim Schnitzer - 4 **21.00**  ·  Noahkai Banks - 4 **21.00**  ·  Sima Suso - 4 **21.00**  ·  Calvin Brackelmann - 4 **21.00**  ·  Young-Woo Seol - 1 **1.50**  ·  Juma Bah - 1 **1.57**  ·  Young-Woo Seol - 2 **3.25**  ·  Juma Bah - 2 **3.50**  ·  Uchenna Ogundu - 5 **4.50**  ·  Robin Fellhauer - 5 **4.50**  ·  Mert Komur - 6 **13.00**  ·  Uchenna Ogundu - 6 **9.00**  ·  Rodrigo Ribeiro - 8 **21.00**  ·  Mert Komur - 7 **21.00**  ·  Young-Woo Seol - 3 **8.00**  ·  Juma Bah - 3 **10.00**  ·  Young-Woo Seol - 4 **21.00**  ·  Han-Noah Massengo - 4 **21.00**  ·  Robin Fellhauer - 6 **9.00**  ·  Uchenna Ogundu - 7 **17.00**  ·  Alexis Claude Maurice - 7 **21.00**  ·  Juma Bah - 4 **21.00**  ·  Chrislain Matsima - 4 **21.00**  ·  Robin Fellhauer - 7 **17.00**  ·  Fabian Rieder - 7 **21.00**  ·  Michael Gregoritsch - 10 **19.00**  ·  Marius Wolf - 5 **21.00**  ·  Anton Kade - 8 **21.00**  ·  Loris Husic - 1 **1.18**  ·  Loris Husic - 2 **1.80**  ·  Loris Husic - 3 **3.40**  ·  Loris Husic - 4 **7.00**  ·  Loris Husic - 5 **15.00**  ·  Jeffrey Gouweleeuw - 5 **21.00**
+- **Away Player Shots:** Rayan Philippe - 1 **1.02**  ·  Rayan Philippe - 2 **1.17**  ·  Rayan Philippe - 3 **1.50**  ·  Rayan Philippe - 4 **2.20**  ·  Rayan Philippe - 5 **3.50**  ·  Marvin Pieringer - 1 **1.05**  ·  Stefano Marino - 1 **1.05**  ·  Steffen Tigges - 1 **1.06**  ·  Sven Michel - 1 **1.07**  ·  Deniz Zeitler - 1 **1.11**  ·  Gabriel Vidovic - 1 **1.01**  ·  Sebastian Klaas - 1 **1.11**  ·  Laurin Curda - 1 **1.18**  ·  Laurin Ulrich - 1 **1.40**  ·  Luka Djuric - 1 **1.33**  ·  Oliver Batista Meier - 1 **1.11**  ·  Ruben Muller - 1 **1.33**  ·  Clemens Lippmann - 1 **1.44**  ·  Jonah Sticker - 1 **1.67**  ·  Raphael Obermair - 1 **1.44**  ·  Santiago Castaneda - 1 **1.62**  ·  Jano Ter Horst - 1 **1.67**  ·  Tom Baack - 1 **1.67**  ·  Felix Gotze - 1 **1.80**  ·  Mattes Hansen - 1 **1.80**  ·  Tjark Scheller - 1 **1.80**  ·  Marcel Hoffmeier - 1 **2.00**  ·  Nyamekye Awortwie Grant - 1 **2.00**  ·  Marvin Pieringer - 2 **1.28**  ·  Stefano Marino - 2 **1.28**  ·  Steffen Tigges - 2 **1.33**  ·  Sven Michel - 2 **1.40**  ·  Deniz Zeitler - 2 **1.53**  ·  Gabriel Vidovic - 2 **1.10**  ·  Sebastian Klaas - 2 **1.53**  ·  Laurin Curda - 2 **1.80**  ·  Laurin Ulrich - 2 **2.62**  ·  Luka Djuric - 2 **2.38**  ·  Oliver Batista Meier - 2 **1.53**  ·  Ruben Muller - 2 **2.38**  ·  Clemens Lippmann - 2 **3.00**  ·  Jonah Sticker - 2 **4.00**  ·  Raphael Obermair - 2 **3.00**  ·  Santiago Castaneda - 2 **3.75**  ·  Jano Ter Horst - 2 **4.00**  ·  Tom Baack - 2 **4.00**  ·  Felix Gotze - 2 **4.33**  ·  Mattes Hansen - 2 **4.33**  ·  Tjark Scheller - 2 **4.33**  ·  Marcel Hoffmeier - 2 **5.50**  ·  Nyamekye Awortwie Grant - 2 **5.50**  ·  Marvin Pieringer - 3 **1.80**  ·  Stefano Marino - 3 **1.80**  ·  Steffen Tigges - 3 **1.91**  ·  Sven Michel - 3 **2.10**  ·  Deniz Zeitler - 3 **2.50**  ·  Gabriel Vidovic - 3 **1.33**  ·  Sebastian Klaas - 3 **2.50**  ·  Laurin Curda - 3 **3.40**  ·  Laurin Ulrich - 3 **6.00**  ·  Luka Djuric - 3 **5.50**  ·  Oliver Batista Meier - 3 **2.50**  ·  Ruben Muller - 3 **5.50**  ·  Clemens Lippmann - 3 **7.00**  ·  Jonah Sticker - 3 **11.00**  ·  Raphael Obermair - 3 **7.00**  ·  Santiago Castaneda - 3 **10.00**  ·  Jano Ter Horst - 3 **11.00**  ·  Tom Baack - 3 **11.00**  ·  Felix Gotze - 3 **13.00**  ·  Mattes Hansen - 3 **13.00**  ·  Tjark Scheller - 3 **13.00**  ·  Marcel Hoffmeier - 3 **17.00**  ·  Nyamekye Awortwie Grant - 3 **17.00**  ·  Marvin Pieringer - 4 **3.00**  ·  Stefano Marino - 4 **3.00**  ·  Steffen Tigges - 4 **3.40**  ·  Sven Michel - 4 **3.75**  ·  Deniz Zeitler - 4 **4.50**  ·  Gabriel Vidovic - 4 **1.80**  ·  Sebastian Klaas - 4 **4.50**  ·  Laurin Curda - 4 **7.00**  ·  Laurin Ulrich - 4 **15.00**  ·  Luka Djuric - 4 **13.00**  ·  Oliver Batista Meier - 4 **4.50**  ·  Ruben Muller - 4 **13.00**  ·  Marvin Pieringer - 5 **5.50**  ·  Stefano Marino - 5 **5.50**  ·  Steffen Tigges - 5 **6.00**  ·  Sven Michel - 5 **7.00**  ·  Deniz Zeitler - 5 **10.00**  ·  Gabriel Vidovic - 5 **2.62**  ·  Sebastian Klaas - 5 **10.00**  ·  Marvin Pieringer - 6 **11.00**  ·  Stefano Marino - 6 **11.00**  ·  Steffen Tigges - 6 **13.00**  ·  Rayan Philippe - 6 **6.00**  ·  Raphael Obermair - 4 **19.00**  ·  Clemens Lippmann - 4 **19.00**  ·  Oliver Batista Meier - 5 **10.00**  ·  Laurin Curda - 5 **15.00**  ·  Sven Michel - 6 **15.00**  ·  Deniz Zeitler - 6 **21.00**  ·  Oliver Batista Meier - 6 **21.00**  ·  Sven Michel - 7 **21.00**  ·  Rayan Philippe - 7 **11.00**  ·  Stefano Marino - 7 **19.00**  ·  Steffen Tigges - 7 **21.00**  ·  Santiago Castaneda - 4 **21.00**  ·  Niklas Mohr - 1 **1.44**  ·  Niklas Mohr - 2 **3.00**  ·  Niklas Mohr - 3 **7.00**  ·  Gabriel Vidovic - 6 **4.33**  ·  Niklas Mohr - 4 **19.00**  ·  Sebastian Klaas - 6 **21.00**  ·  Gabriel Vidovic - 7 **8.00**  ·  Marvin Pieringer - 7 **19.00**  ·  Gabriel Vidovic - 8 **15.00**  ·  Rayan Philippe - 8 **21.00**  ·  Gabriel Vidovic - 9 **21.00**
+- **Anytime Goal Scorer:** Young-Woo Seol **9.00**  ·  Ruben Muller **6.00**  ·  Tom Baack **9.00**  ·  Sima Suso **8.00**  ·  Uchenna Ogundu **2.75**  ·  Anton Kade **3.00**  ·  Deniz Zeitler **4.00**  ·  Jonah Sticker **9.00**  ·  Han-Noah Massengo **8.00**  ·  Stefano Marino **3.00**  ·  Steffen Tigges **3.25**  ·  Chrislain Matsima **8.00**  ·  Jeffrey Gouweleeuw **8.00**  ·  Marius Wolf **6.50**  ·  Robin Fellhauer **3.50**  ·  Jano Ter Horst **9.00**  ·  Alexis Claude Maurice **3.75**  ·  Mert Komur **3.25**  ·  Laurin Ulrich **6.50**  ·  Rayan Philippe **3.00**  ·  Sven Michel **3.50**  ·  Sebastian Klaas **4.00**  ·  Felix Gotze **10.00**  ·  Raphael Obermair **7.00**  ·  Mattes Hansen **10.00**  ·  Santiago Castaneda **10.00**  ·  Calvin Brackelmann **9.00**  ·  Tjark Scheller **10.00**  ·  Laurin Curda **4.75**  ·  Marcel Hoffmeier **12.00**  ·  Noahkai Banks **8.00**  ·  Niklas Mohr **7.00**  ·  Tim Schnitzer **8.00**  ·  Clemens Lippmann **7.00**  ·  Nyamekye Awortwie Grant **12.00**  ·  Loris Husic **4.75**  ·  Rodrigo Ribeiro **2.60**  ·  Fabian Rieder **3.50**  ·  Yannik Keitel **8.00**  ·  Arijon Ibrahimovic **2.75**  ·  Marvin Pieringer **3.00**  ·  Juma Bah **8.00**  ·  Gabriel Vidovic **3.10**  ·  Michael Gregoritsch **2.10**  ·  Oliver Batista Meier **4.00**  ·  Luka Djuric **6.00**  ·  Hennes Behrens **8.00**
+- **Player to Score or Assist:** Young-Woo Seol **3.10**  ·  Ruben Muller **3.40**  ·  Tom Baack **4.75**  ·  Sima Suso **4.75**  ·  Uchenna Ogundu **2.00**  ·  Anton Kade **2.05**  ·  Deniz Zeitler **3.00**  ·  Jonah Sticker **4.75**  ·  Han-Noah Massengo **4.00**  ·  Stefano Marino **2.40**  ·  Steffen Tigges **2.62**  ·  Chrislain Matsima **6.00**  ·  Jeffrey Gouweleeuw **4.00**  ·  Marius Wolf **2.62**  ·  Robin Fellhauer **2.30**  ·  Jano Ter Horst **4.50**  ·  Alexis Claude Maurice **2.40**  ·  Mert Komur **2.25**  ·  Laurin Ulrich **3.75**  ·  Rayan Philippe **2.30**  ·  Sven Michel **2.75**  ·  Sebastian Klaas **2.88**  ·  Felix Gotze **6.00**  ·  Raphael Obermair **3.75**  ·  Mattes Hansen **5.50**  ·  Santiago Castaneda **5.50**  ·  Calvin Brackelmann **4.50**  ·  Tjark Scheller **6.50**  ·  Laurin Curda **2.88**  ·  Marcel Hoffmeier **6.50**  ·  Noahkai Banks **5.50**  ·  Niklas Mohr **4.00**  ·  Tim Schnitzer **4.50**  ·  Clemens Lippmann **4.00**  ·  Nyamekye Awortwie Grant **6.50**  ·  Loris Husic **2.50**  ·  Rodrigo Ribeiro **1.95**  ·  Fabian Rieder **2.10**  ·  Yannik Keitel **4.75**  ·  Arijon Ibrahimovic **1.73**  ·  Marvin Pieringer **2.30**  ·  Juma Bah **4.75**  ·  Gabriel Vidovic **2.30**  ·  Michael Gregoritsch **1.80**  ·  Oliver Batista Meier **2.88**  ·  Luka Djuric **3.40**  ·  Hennes Behrens **3.60**
+
+## Estadísticas de equipo
+| | FC Augsburg (total) | FC Augsburg en casa | SC Paderborn 07 (total) | SC Paderborn 07 fuera |
+|---|---|---|---|---|
+| Partidos analizados | 15 | 7 | 14 | 7 |
+| Forma (últimos 5) | VVVVD | VVDEE | DVDEE | DDEED |
+| Balance | 8V 3E 4D | 3V 3E 1D | 4V 4E 6D | 1V 3E 3D |
+| Goles a favor / partido | 2,47 | 2,00 | 1,43 | 0,86 |
+| Goles en contra / partido | 1,60 | 1,14 | 1,43 | 1,71 |
+| Goles a favor 1ª parte | 0,93 | 0,71 | 0,71 | 0,57 |
+| Goles a favor 2ª parte | 1,53 | 1,29 | 0,71 | 0,29 |
+| Goles en contra 1ª parte | 0,67 | 0,14 | 0,50 | 0,57 |
+| Goles en contra 2ª parte | 0,93 | 1,00 | 0,93 | 1,14 |
+| Más de 1,5 goles | 100% | 100% | 57% | 57% |
+| Más de 2,5 goles | 80% | 71% | 50% | 57% |
+| Más de 3,5 goles | 60% | 43% | 43% | 43% |
+| Ambos marcan | 73% | 71% | 36% | 29% |
+| Portería a cero | 27% | 29% | 21% | 29% |
+| Se queda sin marcar | 0% | 0% | 57% | 71% |
+| xG a favor | 2,05 | 2,20 | 1,51 | 1,07 |
+| xG en contra | 2,00 | 2,09 | 2,02 | 2,38 |
+| Tiros / partido | 17,5 | 17,6 | 15,2 | 13,4 |
+| Tiros a puerta / partido | 7,0 | 7,0 | 4,6 | 3,6 |
+| Tiros recibidos | 15,4 | 14,4 | 16,5 | 17,6 |
+| Tiros a puerta recibidos | 5,3 | 4,3 | 5,6 | 7,4 |
+| Posesión media % | 47 | 48 | 49 | 47 |
+| Córners a favor | 5,3 | 5,3 | 4,5 | 4,4 |
+| Córners en contra | 4,5 | 4,4 | 5,9 | 7,1 |
+| Córners a favor 1ª parte | 2,8 | 2,7 | 2,8 | 2,3 |
+| Córners a favor 2ª parte | 2,5 | 2,6 | 1,7 | 2,1 |
+| Córners totales del partido | 9,8 | 9,7 | 10,4 | 11,6 |
+| Córners totales 1ª parte | 4,9 | 5,1 | 4,9 | 4,9 |
+| Córners totales 2ª parte | 4,9 | 4,6 | 5,4 | 6,7 |
+| Más de 8,5 córners | 53% | 57% | 79% | 86% |
+| Más de 9,5 córners | 47% | 43% | 64% | 86% |
+| Más de 10,5 córners | 47% | 43% | 50% | 71% |
+| Faltas cometidas | 9,7 | 7,9 | 9,9 | 9,3 |
+| Faltas recibidas | 9,9 | 9,3 | 11,1 | 10,3 |
+| Amarillas propias | 1,7 | 1,1 | 1,2 | 1,4 |
+| Amarillas del rival | 1,8 | 1,7 | 1,5 | 1,4 |
+| Rojas / partido | 0,07 | 0,14 | 0,07 | 0,00 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles FC Augsburg | Recibe FC Augsburg | Tarjetas FC Augsburg | Goles SC Paderborn 07 | Recibe SC Paderborn 07 | Tarjetas SC Paderborn 07 |
+|---|---|---|---|---|---|---|
+| 1-15' | 4 | 4 | 1 | 0 | 3 | 1 |
+| 16-30' | 6 | 3 | 5 | 5 | 3 | 1 |
+| 31-45' | 4 | 3 | 7 | 5 | 1 | 6 |
+| 46-60' | 8 | 4 | 3 | 2 | 6 | 2 |
+| 61-75' | 6 | 4 | 4 | 5 | 2 | 2 |
+| 76-90' | 10 | 6 | 8 | 3 | 5 | 6 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2020-05-27 · Bundesliga: FC Augsburg 0-0 SC Paderborn 07
+- 2019-11-09 · Bundesliga: SC Paderborn 07 0-1 FC Augsburg
+- 2015-04-11 · Bundesliga: SC Paderborn 07 2-1 FC Augsburg
+- 2014-11-08 · Bundesliga: FC Augsburg 3-0 SC Paderborn 07
+
+## Últimos partidos de FC Augsburg
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-05 | Bundesliga | FC Augsburg 2-0 1. FC Köln | casa | 7-2 | 17 (7) - 7 (3) | 2-2 |
+| 2026-12-02 | DFB-Pokal | VfL Bochum 1-2 FC Augsburg | fuera | 4-2 | 15 (5) - 7 (1) | 3-3 |
+| 2026-11-29 | Bundesliga | 1899 Hoffenheim 0-4 FC Augsburg | fuera | 7-8 | 19 (8) - 13 (4) | 2-0 |
+| 2026-11-22 | Bundesliga | FC Augsburg 3-1 FSV Mainz 05 | casa | 6-0 | 22 (9) - 7 (4) | 1-3 |
+| 2026-11-07 | Bundesliga | RB Leipzig 5-2 FC Augsburg | fuera | 2-2 | 13 (8) - 17 (7) | 2-1 |
+| 2026-10-31 | Bundesliga | FC Augsburg 1-2 SC Freiburg | casa | 1-2 | 15 (5) - 10 (2) | 0-3 |
+
+## Jugadores de FC Augsburg
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| F. Dahmen | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,3 | 1 | 0 |
+| F. Rieder | M | 15 | 1327 | 4 | 6 | 23 | 1,5 | 9 | 0,6 | 20 | 17 | 1,1 | 2 | 0 |
+| Hennes Behrens | M | 15 | 1316 | 0 | 6 | 4 | 0,3 | 0 | 0,0 | 11 | 25 | 1,7 | 3 | 0 |
+| R. Fellhauer | M | 15 | 1206 | 3 | 1 | 15 | 1,0 | 8 | 0,5 | 21 | 11 | 0,7 | 2 | 0 |
+| C. Matsima | D | 11 | 990 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 3 | 3 | 0,3 | 1 | 0 |
+| H. Massengo | M | 11 | 895 | 1 | 1 | 3 | 0,3 | 1 | 0,1 | 9 | 9 | 0,8 | 2 | 0 |
+| A. Kade | M | 12 | 868 | 4 | 1 | 41 | 3,4 | 19 | 1,6 | 6 | 8 | 0,7 | 0 | 0 |
+| M. Gregoritsch | F | 14 | 821 | 8 | 1 | 33 | 2,4 | 20 | 1,4 | 5 | 6 | 0,4 | 0 | 0 |
+| M. Wolf | M | 12 | 780 | 1 | 0 | 11 | 0,9 | 6 | 0,5 | 5 | 6 | 0,5 | 0 | 0 |
+| C. Brackelmann | D | 10 | 745 | 1 | 0 | 6 | 0,6 | 3 | 0,3 | 12 | 5 | 0,5 | 2 | 0 |
+| Y. Keitel | D | 11 | 698 | 1 | 0 | 4 | 0,4 | 2 | 0,2 | 5 | 0 | 0,0 | 0 | 0 |
+| A. Ibrahimović | M | 11 | 605 | 1 | 1 | 23 | 2,1 | 11 | 1,0 | 4 | 7 | 0,6 | 1 | 0 |
+| Abdulay Bah | D | 8 | 595 | 2 | 0 | 8 | 1,0 | 3 | 0,4 | 10 | 2 | 0,2 | 1 | 1 |
+| Rodrigo Ribeiro | F | 14 | 499 | 4 | 1 | 19 | 1,4 | 7 | 0,5 | 7 | 2 | 0,1 | 2 | 0 |
+| Noahkai Banks | D | 5 | 450 | 0 | 0 | 2 | 0,4 | 0 | 0,0 | 8 | 3 | 0,6 | 2 | 0 |
+| A. Claude-Maurice | M | 9 | 404 | 1 | 2 | 12 | 1,3 | 4 | 0,4 | 5 | 15 | 1,7 | 0 | 0 |
+| J. Gouweleeuw | D | 9 | 339 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 3 | 0,3 | 1 | 0 |
+| Seol Young-Woo | D | 11 | 328 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 6 | 2 | 0,2 | 0 | 0 |
+| M. Kömür | M | 13 | 243 | 1 | 0 | 9 | 0,7 | 5 | 0,4 | 2 | 6 | 0,5 | 0 | 0 |
+| T. Schnitzer | M | 6 | 212 | 0 | 0 | 4 | 0,7 | 1 | 0,2 | 2 | 3 | 0,5 | 0 | 0 |
+
+## Últimos partidos de SC Paderborn 07
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-04 | Bundesliga | Bayern München 1-0 SC Paderborn 07 | fuera | 4-7 | 18 (6) - 23 (8) | 1-2 |
+| 2026-11-28 | Bundesliga | SC Paderborn 07 8-1 FC Schalke 04 | casa | 2-3 | 24 (11) - 8 (3) | 0-2 |
+| 2026-11-21 | Bundesliga | Bayer Leverkusen 4-0 SC Paderborn 07 | fuera | 3-8 | 8 (1) - 20 (10) | 0-2 |
+| 2026-11-07 | Bundesliga | SC Paderborn 07 2-2 Eintracht Frankfurt | casa | 2-6 | 11 (3) - 16 (3) | 1-1 |
+| 2026-10-31 | Bundesliga | Borussia Mönchengladbach 0-0 SC Paderborn 07 | fuera | 7-4 | 13 (4) - 12 (4) | 3-2 |
+| 2026-10-28 | DFB-Pokal | SC Paderborn 07 0-1 VfB Stuttgart | casa | 4-6 | 17 (5) - 19 (5) | 1-2 |
+
+## Jugadores de SC Paderborn 07
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| S. Castañeda | M | 14 | 1260 | 2 | 0 | 20 | 1,4 | 7 | 0,5 | 10 | 26 | 1,9 | 1 | 0 |
+| L. Curda | M | 14 | 1184 | 0 | 2 | 19 | 1,4 | 2 | 0,1 | 18 | 18 | 1,3 | 1 | 1 |
+| T. Scheller | D | 14 | 1180 | 0 | 1 | 5 | 0,4 | 1 | 0,1 | 10 | 9 | 0,6 | 2 | 0 |
+| M. Hansen | D | 14 | 1126 | 0 | 1 | 4 | 0,3 | 1 | 0,1 | 9 | 8 | 0,6 | 2 | 0 |
+| N. Noll | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
+| J. ter Horst | D | 13 | 1052 | 2 | 0 | 6 | 0,5 | 2 | 0,2 | 13 | 6 | 0,5 | 2 | 0 |
+| R. Obermair | M | 13 | 991 | 1 | 0 | 12 | 0,9 | 6 | 0,5 | 5 | 2 | 0,2 | 2 | 0 |
+| S. Marino | F | 14 | 889 | 6 | 0 | 21 | 1,5 | 11 | 0,8 | 13 | 10 | 0,7 | 1 | 0 |
+| G. Vidović | F | 12 | 826 | 2 | 1 | 9 | 0,8 | 5 | 0,4 | 10 | 18 | 1,5 | 0 | 0 |
+| L. Ulrich | M | 11 | 708 | 0 | 1 | 8 | 0,7 | 0 | 0,0 | 6 | 19 | 1,7 | 2 | 0 |
+| T. Baack | M | 10 | 576 | 0 | 1 | 3 | 0,3 | 1 | 0,1 | 7 | 4 | 0,4 | 1 | 0 |
+| M. Pieringer | F | 11 | 576 | 1 | 0 | 10 | 0,9 | 2 | 0,2 | 21 | 8 | 0,7 | 1 | 0 |
+| S. Tigges | F | 13 | 485 | 3 | 2 | 21 | 1,6 | 7 | 0,5 | 4 | 6 | 0,5 | 0 | 0 |
+| Ruben Müller | M | 6 | 323 | 0 | 2 | 9 | 1,5 | 0 | 0,0 | 2 | 0 | 0,0 | 0 | 0 |
+| F. Götze | D | 8 | 313 | 1 | 1 | 2 | 0,2 | 1 | 0,1 | 1 | 5 | 0,6 | 0 | 0 |
+| C. Lippmann | M | 6 | 262 | 0 | 0 | 5 | 0,8 | 0 | 0,0 | 3 | 1 | 0,2 | 0 | 0 |
+| D. Zeitler | M | 6 | 251 | 1 | 0 | 13 | 2,2 | 7 | 1,2 | 2 | 0 | 0,0 | 1 | 0 |
+| Jonah Benedict Sticker | D | 9 | 180 | 0 | 1 | 2 | 0,2 | 1 | 0,1 | 2 | 5 | 0,6 | 0 | 0 |
+| M. Schubert | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 1,0 | 1 | 0 |
+| R. Philippe | F | 9 | 167 | 1 | 0 | 11 | 1,2 | 6 | 0,7 | 1 | 0 | 0,0 | 0 | 0 |

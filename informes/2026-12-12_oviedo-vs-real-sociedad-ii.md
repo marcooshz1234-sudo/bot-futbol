@@ -1,10 +1,10 @@
 # Oviedo – Real Sociedad II
 **Segunda División** · Regular Season - 18 · 12/12/2026 18:30 (hora España) · Nuevo Carlos Tartiere
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 04:51_
+_Actualizadas: 11/12 16:47_
 
 - **1X2:** 1 **1.90**  ·  X **3.40**  ·  2 **4.10**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.30**  ·  X2 **1.91**

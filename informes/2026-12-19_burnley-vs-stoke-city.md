@@ -1,0 +1,139 @@
+# Burnley – Stoke City
+**Championship** · Regular Season - 22 · 19/12/2026 16:00 (hora España) · Turf Moor
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+
+## Cuotas Bet365
+_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+
+## Estadísticas de equipo
+| | Burnley (total) | Burnley en casa | Stoke City (total) | Stoke City fuera |
+|---|---|---|---|---|
+| Partidos analizados | 22 | 11 | 22 | 10 |
+| Forma (últimos 5) | EEVDE | EDEED | DVDVV | DDVVV |
+| Balance | 2V 12E 8D | 0V 8E 3D | 13V 3E 6D | 5V 1E 4D |
+| Goles a favor / partido | 1,27 | 1,09 | 1,41 | 1,20 |
+| Goles en contra / partido | 1,73 | 1,45 | 1,05 | 1,50 |
+| Goles a favor 1ª parte | 0,68 | 0,45 | 0,77 | 0,60 |
+| Goles a favor 2ª parte | 0,59 | 0,64 | 0,64 | 0,60 |
+| Goles en contra 1ª parte | 0,64 | 0,55 | 0,36 | 0,60 |
+| Goles en contra 2ª parte | 1,09 | 0,91 | 0,68 | 0,90 |
+| Más de 1,5 goles | 86% | 91% | 73% | 80% |
+| Más de 2,5 goles | 50% | 45% | 50% | 60% |
+| Más de 3,5 goles | 41% | 27% | 18% | 20% |
+| Ambos marcan | 77% | 82% | 55% | 70% |
+| Portería a cero | 18% | 9% | 36% | 10% |
+| Se queda sin marcar | 14% | 18% | 14% | 20% |
+| xG a favor | 1,36 | 1,14 | 1,05 | 0,84 |
+| xG en contra | 1,87 | 1,62 | 1,38 | 1,75 |
+| Tiros / partido | 14,0 | 13,8 | 11,9 | 11,0 |
+| Tiros a puerta / partido | 4,5 | 3,8 | 3,9 | 3,7 |
+| Tiros recibidos | 15,1 | 12,5 | 14,2 | 17,1 |
+| Tiros a puerta recibidos | 4,9 | 3,9 | 4,4 | 5,1 |
+| Posesión media % | 51 | 53 | 47 | 45 |
+| Córners a favor | 5,2 | 5,1 | 4,3 | 4,0 |
+| Córners en contra | 5,0 | 4,8 | 5,3 | 6,4 |
+| Córners a favor 1ª parte | 2,7 | 2,7 | 2,4 | 2,2 |
+| Córners a favor 2ª parte | 2,5 | 2,4 | 1,9 | 1,8 |
+| Córners totales del partido | 10,2 | 9,9 | 9,6 | 10,4 |
+| Córners totales 1ª parte | 5,0 | 5,1 | 4,7 | 5,0 |
+| Córners totales 2ª parte | 5,1 | 4,8 | 4,9 | 5,4 |
+| Más de 8,5 córners | 64% | 64% | 59% | 70% |
+| Más de 9,5 córners | 45% | 55% | 50% | 70% |
+| Más de 10,5 córners | 36% | 36% | 41% | 60% |
+| Faltas cometidas | 10,0 | 10,4 | 13,0 | 13,7 |
+| Faltas recibidas | 9,5 | 10,7 | 11,2 | 11,1 |
+| Amarillas propias | 2,1 | 2,5 | 2,0 | 2,6 |
+| Amarillas del rival | 2,1 | 2,3 | 2,0 | 1,7 |
+| Rojas / partido | 0,05 | 0,00 | 0,14 | 0,20 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Burnley | Recibe Burnley | Tarjetas Burnley | Goles Stoke City | Recibe Stoke City | Tarjetas Stoke City |
+|---|---|---|---|---|---|---|
+| 1-15' | 3 | 5 | 1 | 5 | 2 | 1 |
+| 16-30' | 8 | 3 | 4 | 6 | 4 | 7 |
+| 31-45' | 4 | 6 | 5 | 6 | 2 | 14 |
+| 46-60' | 8 | 6 | 5 | 7 | 3 | 4 |
+| 61-75' | 1 | 12 | 12 | 2 | 4 | 11 |
+| 76-90' | 4 | 6 | 20 | 5 | 8 | 12 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2025-08-02 · Friendlies Clubs: Stoke City 1-0 Burnley
+- 2025-01-01 · Championship: Burnley 0-0 Stoke City
+- 2024-11-30 · Championship: Stoke City 0-2 Burnley
+- 2022-12-30 · Championship: Stoke City 0-1 Burnley
+- 2022-10-05 · Championship: Burnley 1-1 Stoke City
+- 2018-04-22 · Premier League: Stoke City 1-1 Burnley
+
+## Últimos partidos de Burnley
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-09 | Championship | Southampton 1-1 Burnley | fuera | 3-8 | 15 (6) - 22 (4) | 2-3 |
+| 2026-12-06 | Championship | Burnley 1-1 Preston | casa | 5-5 | 22 (6) - 13 (3) | 2-5 |
+| 2026-11-28 | Championship | Millwall 0-1 Burnley | fuera | 6-10 | 10 (6) - 18 (4) | 3-2 |
+| 2026-11-25 | Championship | Burnley 0-2 Birmingham | casa | 9-7 | 13 (4) - 19 (8) | 5-2 |
+| 2026-11-22 | Championship | Burnley 2-2 Blackburn | casa | 4-2 | 12 (4) - 12 (3) | 4-3 |
+| 2026-11-07 | Championship | Cardiff 5-4 Burnley | fuera | 6-5 | 15 (8) - 25 (11) | 3-4 |
+
+## Jugadores de Burnley
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| J. Laurent | M | 20 | 1637 | 1 | 2 | 19 | 0,9 | 7 | 0,3 | 34 | 14 | 0,7 | 7 | 1 |
+| K. Walker | D | 20 | 1595 | 0 | 1 | 5 | 0,2 | 1 | 0,1 | 11 | 8 | 0,4 | 4 | 0 |
+| L. Ramazani | F | 17 | 1359 | 5 | 1 | 47 | 2,8 | 19 | 1,1 | 24 | 16 | 0,9 | 4 | 0 |
+| Lucas Pires | D | 17 | 1226 | 0 | 6 | 11 | 0,6 | 3 | 0,2 | 9 | 5 | 0,3 | 3 | 0 |
+| Max Alleyne | D | 14 | 1178 | 0 | 1 | 2 | 0,1 | 1 | 0,1 | 7 | 7 | 0,5 | 2 | 0 |
+| M. Weiß | G | 13 | 1177 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| R. Hatate | M | 16 | 1045 | 2 | 3 | 10 | 0,6 | 2 | 0,1 | 13 | 14 | 0,9 | 3 | 0 |
+| Igor | D | 12 | 1045 | 0 | 3 | 4 | 0,3 | 1 | 0,1 | 8 | 3 | 0,2 | 2 | 0 |
+| Z. Amdouni | F | 17 | 887 | 4 | 1 | 27 | 1,6 | 11 | 0,6 | 14 | 12 | 0,7 | 0 | 0 |
+| A. Ahmedhodžić | D | 10 | 854 | 0 | 0 | 5 | 0,5 | 0 | 0,0 | 5 | 6 | 0,6 | 1 | 0 |
+| H. Ekdal | D | 13 | 834 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 7 | 11 | 0,8 | 1 | 0 |
+| G. Coudert | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 1 | 0 |
+| O. Sonne | D | 14 | 787 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 10 | 5 | 0,4 | 3 | 0 |
+| A. Ramsey | M | 15 | 730 | 1 | 0 | 18 | 1,2 | 7 | 0,5 | 8 | 9 | 0,6 | 1 | 0 |
+| J. Bruun Larsen | M | 11 | 711 | 2 | 2 | 9 | 0,8 | 6 | 0,5 | 1 | 6 | 0,5 | 0 | 0 |
+| M. Edwards | F | 16 | 689 | 2 | 1 | 17 | 1,1 | 6 | 0,4 | 6 | 11 | 0,7 | 2 | 0 |
+| C. Roberts | D | 10 | 685 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 7 | 9 | 0,9 | 0 | 0 |
+| U. Raghouber | M | 14 | 670 | 1 | 0 | 6 | 0,4 | 2 | 0,1 | 8 | 9 | 0,6 | 3 | 0 |
+| A. Hountondji | F | 14 | 667 | 2 | 0 | 17 | 1,2 | 9 | 0,6 | 3 | 2 | 0,1 | 0 | 0 |
+| J. Cullen | M | 8 | 515 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 9 | 12 | 1,5 | 3 | 0 |
+
+## Últimos partidos de Stoke City
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-09 | Championship | Lincoln 2-0 Stoke City | fuera | 9-2 | 11 (3) - 15 (8) | 3-1 |
+| 2026-12-05 | Championship | Stoke City 1-0 QPR | casa | 4-6 | 17 (5) - 15 (4) | 1-2 |
+| 2026-11-28 | Championship | West Ham 1-0 Stoke City | fuera | 2-10 | 8 (5) - 19 (7) | 2-1 |
+| 2026-11-25 | Championship | Stoke City 2-1 Millwall | casa | 2-5 | 20 (6) - 14 (4) | 1-4 |
+| 2026-11-21 | Championship | Stoke City 1-0 Birmingham | casa | 7-4 | 15 (5) - 11 (4) | 2-2 |
+| 2026-11-07 | Championship | Portsmouth 1-2 Stoke City | fuera | 0-7 | 4 (3) - 8 (3) | 3-3 |
+
+## Jugadores de Stoke City
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| B. Wilmot | D | 22 | 1942 | 3 | 0 | 12 | 0,5 | 4 | 0,2 | 22 | 16 | 0,7 | 2 | 0 |
+| V. Johansson | G | 21 | 1897 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 7 | 0,3 | 1 | 0 |
+| L. Graham | D | 20 | 1807 | 1 | 0 | 6 | 0,3 | 1 | 0,1 | 25 | 21 | 1,1 | 4 | 0 |
+| B. Johnson | M | 20 | 1744 | 1 | 0 | 14 | 0,7 | 10 | 0,5 | 16 | 16 | 0,8 | 0 | 0 |
+| E. Galbraith | M | 20 | 1692 | 3 | 4 | 23 | 1,1 | 11 | 0,6 | 22 | 17 | 0,8 | 6 | 0 |
+| El Hadji Djibril Soumaré | M | 18 | 1267 | 0 | 1 | 7 | 0,4 | 1 | 0,1 | 24 | 22 | 1,2 | 3 | 0 |
+| J. McGlynn | M | 16 | 1246 | 5 | 3 | 24 | 1,5 | 13 | 0,8 | 10 | 9 | 0,6 | 2 | 0 |
+| J. Devenny | M | 16 | 1103 | 2 | 0 | 22 | 1,4 | 6 | 0,4 | 13 | 13 | 0,8 | 2 | 0 |
+| E. Bocat | D | 13 | 958 | 2 | 2 | 9 | 0,7 | 3 | 0,2 | 3 | 10 | 0,8 | 1 | 0 |
+| G. Hirst | F | 20 | 952 | 5 | 1 | 22 | 1,1 | 10 | 0,5 | 22 | 6 | 0,3 | 3 | 0 |
+| L. Bombino | M | 15 | 781 | 0 | 1 | 9 | 0,6 | 2 | 0,1 | 14 | 20 | 1,3 | 1 | 1 |
+| M. Manhoef | M | 13 | 720 | 0 | 1 | 11 | 0,8 | 4 | 0,3 | 10 | 6 | 0,5 | 0 | 0 |
+| Bae Jun-Ho | M | 12 | 646 | 0 | 1 | 6 | 0,5 | 0 | 0,0 | 7 | 14 | 1,2 | 2 | 0 |
+| Mohammed Olabosun Lawal | D | 11 | 629 | 0 | 0 | 6 | 0,5 | 0 | 0,0 | 11 | 5 | 0,5 | 4 | 0 |
+| R. Boženík | F | 17 | 613 | 3 | 1 | 19 | 1,1 | 6 | 0,4 | 29 | 11 | 0,6 | 2 | 0 |
+| S. Gallagher | F | 13 | 526 | 2 | 1 | 9 | 0,7 | 5 | 0,4 | 18 | 5 | 0,4 | 2 | 0 |
+| M. Talovierov | D | 12 | 524 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 8 | 1 | 0,1 | 2 | 1 |
+| B. Lawal | D | 6 | 521 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 4 | 3 | 0,5 | 2 | 0 |
+| L. Cissé | F | 9 | 505 | 1 | 1 | 10 | 1,1 | 2 | 0,2 | 3 | 14 | 1,6 | 0 | 0 |
+| Sorba Thomas | M | 5 | 457 | 0 | 1 | 5 | 1,0 | 2 | 0,4 | 3 | 9 | 1,8 | 1 | 0 |

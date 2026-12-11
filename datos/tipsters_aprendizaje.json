@@ -10,7 +10,7 @@
    "prob_cuota": 0.311
   },
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 33,
+   "n": 34,
    "verdes": 18,
    "rojos": 4,
    "nulos": 0,
@@ -256,7 +256,7 @@
    "prob_cuota": 29.0
   },
   "Goals Over/Under Over 2.5": {
-   "n": 31,
+   "n": 32,
    "verdes": 17,
    "rojos": 9,
    "nulos": 0,
@@ -1464,7 +1464,7 @@
  },
  "equipo": {
   "—": {
-   "n": 243,
+   "n": 244,
    "verdes": 59,
    "rojos": 27,
    "nulos": 0,
@@ -2139,7 +2139,7 @@
    "prob_cuota": 64.712
   },
   "goles": {
-   "n": 90,
+   "n": 91,
    "verdes": 24,
    "rojos": 14,
    "nulos": 0,
@@ -2148,7 +2148,7 @@
    "prob_cuota": 26.529
   },
   "casa/fuera": {
-   "n": 83,
+   "n": 84,
    "verdes": 21,
    "rojos": 13,
    "nulos": 0,
@@ -2166,7 +2166,7 @@
    "prob_cuota": 12.315
   },
   "racha": {
-   "n": 32,
+   "n": 33,
    "verdes": 9,
    "rojos": 7,
    "nulos": 0,
@@ -2204,7 +2204,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 130,
+   "n": 131,
    "verdes": 48,
    "rojos": 27,
    "nulos": 0,
@@ -2249,7 +2249,7 @@
  },
  "liga": {
   "?": {
-   "n": 73,
+   "n": 74,
    "verdes": 25,
    "rojos": 7,
    "nulos": 0,
@@ -2402,7 +2402,7 @@
  },
  "lado": {
   "partido": {
-   "n": 223,
+   "n": 224,
    "verdes": 47,
    "rojos": 21,
    "nulos": 0,
@@ -2431,7 +2431,7 @@
  },
  "por_que": {
   "—": {
-   "n": 294,
+   "n": 295,
    "verdes": 91,
    "rojos": 53,
    "nulos": 0,
@@ -2505,7 +2505,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 358,
+   "n": 359,
    "verdes": 129,
    "rojos": 61,
    "nulos": 0,

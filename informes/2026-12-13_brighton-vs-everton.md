@@ -1,13 +1,13 @@
 # Brighton – Everton
 **Premier League** · Regular Season - 15 · 13/12/2026 15:00 (hora España) · American Express Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 04:52_
+_Actualizadas: 11/12 16:48_
 
 - **1X2:** 1 **1.70**  ·  X **3.80**  ·  2 **5.00**
-- **Doble oportunidad:** 1X **1.18**  ·  12 **1.25**  ·  X2 **2.10**
+- **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.10**
 - **Ambos marcan:** Sí **1.70**  ·  No **2.05**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**

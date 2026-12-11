@@ -1,0 +1,184 @@
+# Bayer Leverkusen – Eintracht Frankfurt
+**Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · BayArena
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+
+## Cuotas Bet365
+_Actualizadas: 11/12 16:50_
+
+- **1X2:** 1 **1.48**  ·  X **4.75**  ·  2 **5.25**
+- **Doble oportunidad:** 1X **1.17**  ·  12 **1.18**  ·  X2 **2.62**
+- **Ambos marcan:** Sí **1.40**  ·  No **2.75**
+- **Goles más/menos:**
+    - 1,5: más **1.08** · menos **8.00**
+    - 2,5: más **1.28** · menos **3.75**
+    - 3,5: más **1.73** · menos **2.10**
+    - 4,5: más **2.62** · menos **1.50**
+    - 5,5: más **4.33** · menos **1.22**
+    - 6,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **9.00** · menos **1.07**
+- **Goles del local:**
+    - 0,5: más **1.05** · menos **11.00**
+    - 1,5: más **1.30** · menos **3.40**
+    - 2,5: más **1.91** · menos **1.80**
+    - 3,5: más **3.40** · menos **1.30**
+    - 4,5: más **7.00** · menos **1.10**
+- **Goles del visitante:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.38** · menos **1.53**
+    - 2,5: más **6.00** · menos **1.12**
+- **1X2 descanso:** 1 **1.91**  ·  X **2.88**  ·  2 **5.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.44** · menos **2.62**
+    - 2,5: más **2.50** · menos **1.50**
+    - 3,5: más **5.00** · menos **1.17**
+    - 4,5: más **11.00** · menos **1.05**
+- **Both Teams Score - First Half:** Sí **3.00**  ·  No **1.36**
+- **Both Teams To Score - Second Half:** Sí **2.25**  ·  No **1.57**
+- **To Win Either Half:** 1 **1.25**  ·  2 **2.62**
+- **To Score In Both Halves By Teams:** 1 **1.80**  ·  2 **3.75**
+- **Win Both Halves:** 1 **3.40**  ·  2 **19.00**
+- **Results/Both Teams Score:** Home/Yes **2.30**  ·  Draw/Yes **5.00**  ·  Away/Yes **7.00**  ·  Home/No **3.75**  ·  Draw/No **34.00**  ·  Away/No **15.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.53**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **11.00**  ·  u/no 2.5 **4.75**
+- **Away Player Shots On Target Total:** Raphael Onyedika **101.00**  ·  Malik Tillman **19.00**  ·  Galdino Otavio Manoel **15.00**  ·  Eliesse Ben Seghir **23.00**  ·  Loic Bade **12.00**  ·  Ibrahim Maza **13.00**  ·  Guela Doue **19.00**  ·  Aleix Garcia **81.00**  ·  Montrell Culbreath **29.00**  ·  Lilian Brassier **19.00**  ·  Facundo Medina **15.00**  ·  Elias Baum **51.00**  ·  Fares Chaibi **51.00**  ·  Oscar Hojlund **51.00**  ·  Mario Gotze **51.00**  ·  Miguel Gutierrez **51.00**  ·  Keita Kosugi **126.00**  ·  Moussa Diaby **19.00**  ·  Ezequiel Fernandez **51.00**  ·  Ayoube Amaimouni-Echghouyab **41.00**  ·  Malik Pimpong **34.00**  ·  Jeremiaha Maluze **101.00**  ·  Jarell Quansah **9.50**  ·  Gabriel Minutillo **23.00**  ·  Niko Ilicevic **51.00**  ·  Dustin Buck **29.00**  ·  Ansgar Knauff **34.00**  ·  Can Uzun **34.00**  ·  Nnamdi Collins **29.00**  ·  Robin Koch **15.00**  ·  Timothy Chandler **34.00**  ·  Noel Aseko-Nkili **51.00**  ·  Vazquez Lucas **21.00**  ·  Jonathan Burkardt **7.00**  ·  Edmond Tapsoba **11.00**  ·  Jonas Hofmann **26.00**  ·  Martin Terrier **15.00**  ·  Nathan Tella **15.00**  ·  Patrik Schick **3.75**  ·  Robert Andrich **34.00**  ·  Victor Boniface **9.50**  ·  Tim Oermann **19.00**  ·  Ritsu Doan **41.00**  ·  Christian Kofane **9.50**  ·  Afonso Moreira **12.00**  ·  Younes Ebnoutalib **8.00**  ·  Love Arrhov **41.00**
+- **Home Player Shots:** Moussa Diaby - 1 **1.01**  ·  Moussa Diaby - 2 **1.11**  ·  Moussa Diaby - 3 **1.36**  ·  Moussa Diaby - 4 **1.83**  ·  Moussa Diaby - 5 **2.75**  ·  Moussa Diaby - 6 **4.50**  ·  Moussa Diaby - 7 **9.00**  ·  Moussa Diaby - 8 **15.00**  ·  Christian Kofane - 1 **1.01**  ·  Victor Boniface - 1 **1.01**  ·  Ibrahim Maza - 1 **1.01**  ·  Eliesse Ben Seghir - 1 **1.02**  ·  Martin Terrier - 1 **1.02**  ·  Afonso Moreira - 1 **1.03**  ·  Montrell Culbreath - 1 **1.06**  ·  Nathan Tella - 1 **1.03**  ·  Jonas Hofmann - 1 **1.05**  ·  Malik Tillman - 1 **1.05**  ·  Aleix Garcia - 1 **1.08**  ·  Ezequiel Fernandez - 1 **1.25**  ·  Facundo Medina - 1 **1.36**  ·  Robert Andrich - 1 **1.25**  ·  Vazquez Lucas - 1 **1.14**  ·  Miguel Gutierrez - 1 **1.28**  ·  Edmond Tapsoba - 1 **1.20**  ·  Ben Hawighorst - 1 **1.57**  ·  Jarell Quansah - 1 **1.40**  ·  Loic Bade - 1 **1.40**  ·  Tim Oermann - 1 **1.73**  ·  Patrik Schick - 2 **1.05**  ·  Christian Kofane - 2 **1.10**  ·  Victor Boniface - 2 **1.10**  ·  Ibrahim Maza - 2 **1.10**  ·  Eliesse Ben Seghir - 2 **1.14**  ·  Martin Terrier - 2 **1.17**  ·  Afonso Moreira - 2 **1.20**  ·  Montrell Culbreath - 2 **1.33**  ·  Nathan Tella - 2 **1.20**  ·  Jonas Hofmann - 2 **1.25**  ·  Malik Tillman - 2 **1.25**  ·  Aleix Garcia - 2 **1.40**  ·  Ezequiel Fernandez - 2 **2.10**  ·  Facundo Medina - 2 **2.62**  ·  Robert Andrich - 2 **2.10**  ·  Vazquez Lucas - 2 **1.62**  ·  Miguel Gutierrez - 2 **2.20**  ·  Edmond Tapsoba - 2 **1.83**  ·  Ben Hawighorst - 2 **3.50**  ·  Jarell Quansah - 2 **2.62**  ·  Loic Bade - 2 **2.62**  ·  Tim Oermann - 2 **4.33**  ·  Patrik Schick - 3 **1.18**  ·  Christian Kofane - 3 **1.33**  ·  Victor Boniface - 3 **1.33**  ·  Ibrahim Maza - 3 **1.30**  ·  Eliesse Ben Seghir - 3 **1.44**  ·  Martin Terrier - 3 **1.50**  ·  Afonso Moreira - 3 **1.57**  ·  Montrell Culbreath - 3 **1.91**  ·  Nathan Tella - 3 **1.57**  ·  Jonas Hofmann - 3 **1.73**  ·  Malik Tillman - 3 **1.73**  ·  Aleix Garcia - 3 **2.20**  ·  Ezequiel Fernandez - 3 **4.33**  ·  Facundo Medina - 3 **6.00**  ·  Robert Andrich - 3 **4.33**  ·  Vazquez Lucas - 3 **2.75**  ·  Miguel Gutierrez - 3 **4.50**  ·  Edmond Tapsoba - 3 **3.50**  ·  Ben Hawighorst - 3 **10.00**  ·  Jarell Quansah - 3 **6.00**  ·  Loic Bade - 3 **6.00**  ·  Tim Oermann - 3 **13.00**  ·  Patrik Schick - 4 **1.44**  ·  Christian Kofane - 4 **1.80**  ·  Victor Boniface - 4 **1.80**  ·  Ibrahim Maza - 4 **1.73**  ·  Eliesse Ben Seghir - 4 **2.10**  ·  Martin Terrier - 4 **2.10**  ·  Afonso Moreira - 4 **2.38**  ·  Montrell Culbreath - 4 **3.40**  ·  Nathan Tella - 4 **2.38**  ·  Jonas Hofmann - 4 **2.75**  ·  Malik Tillman - 4 **2.75**  ·  Aleix Garcia - 4 **3.75**  ·  Ezequiel Fernandez - 4 **10.00**  ·  Facundo Medina - 4 **15.00**  ·  Robert Andrich - 4 **10.00**  ·  Vazquez Lucas - 4 **5.50**  ·  Miguel Gutierrez - 4 **11.00**  ·  Edmond Tapsoba - 4 **8.00**  ·  Ben Hawighorst - 4 **21.00**  ·  Jarell Quansah - 4 **15.00**  ·  Loic Bade - 4 **15.00**  ·  Patrik Schick - 5 **2.00**  ·  Christian Kofane - 5 **2.62**  ·  Victor Boniface - 5 **2.62**  ·  Ibrahim Maza - 5 **2.62**  ·  Eliesse Ben Seghir - 5 **3.40**  ·  Martin Terrier - 5 **3.50**  ·  Afonso Moreira - 5 **4.00**  ·  Montrell Culbreath - 5 **6.00**  ·  Nathan Tella - 5 **4.00**  ·  Jonas Hofmann - 5 **5.00**  ·  Malik Tillman - 5 **5.00**  ·  Aleix Garcia - 5 **8.00**  ·  Ezequiel Fernandez - 5 **21.00**  ·  Patrik Schick - 6 **3.00**  ·  Christian Kofane - 6 **4.33**  ·  Victor Boniface - 6 **4.33**  ·  Ibrahim Maza - 6 **4.00**  ·  Eliesse Ben Seghir - 6 **6.00**  ·  Martin Terrier - 6 **6.00**  ·  Afonso Moreira - 6 **8.00**  ·  Montrell Culbreath - 6 **13.00**  ·  Nathan Tella - 6 **8.00**  ·  Jonas Hofmann - 6 **10.00**  ·  Malik Tillman - 6 **10.00**  ·  Aleix Garcia - 6 **17.00**  ·  Patrik Schick - 7 **4.50**  ·  Christian Kofane - 7 **8.00**  ·  Victor Boniface - 7 **8.00**  ·  Ibrahim Maza - 7 **7.00**  ·  Eliesse Ben Seghir - 7 **11.00**  ·  Martin Terrier - 7 **11.00**  ·  Afonso Moreira - 7 **15.00**  ·  Montrell Culbreath - 7 **21.00**  ·  Nathan Tella - 7 **15.00**  ·  Jonas Hofmann - 7 **19.00**  ·  Malik Tillman - 7 **19.00**  ·  Patrik Schick - 8 **8.00**  ·  Christian Kofane - 8 **15.00**  ·  Victor Boniface - 8 **15.00**  ·  Ibrahim Maza - 8 **13.00**  ·  Eliesse Ben Seghir - 8 **19.00**  ·  Martin Terrier - 8 **21.00**  ·  Patrik Schick - 9 **15.00**  ·  Guela Doue - 1 **1.57**  ·  Guela Doue - 2 **3.50**  ·  Guela Doue - 3 **10.00**  ·  Guela Doue - 4 **21.00**  ·  Christian Kofane - 9 **21.00**  ·  Victor Boniface - 9 **21.00**  ·  Robert Andrich - 5 **21.00**  ·  Patrik Schick - 10 **21.00**  ·  Edmond Tapsoba - 5 **17.00**  ·  Vazquez Lucas - 5 **13.00**  ·  Miguel Gutierrez - 5 **21.00**  ·  Afonso Moreira - 8 **21.00**  ·  Nathan Tella - 8 **21.00**  ·  Ibrahim Maza - 9 **21.00**  ·  Moussa Diaby - 9 **21.00**  ·  Vazquez Lucas - 6 **21.00**  ·  Gabriel Minutillo - 1 **1.03**  ·  Gabriel Minutillo - 2 **1.20**  ·  Gabriel Minutillo - 3 **1.57**  ·  Gabriel Minutillo - 4 **2.38**  ·  Gabriel Minutillo - 5 **4.00**  ·  Gabriel Minutillo - 6 **8.00**  ·  Gabriel Minutillo - 7 **15.00**  ·  Gabriel Minutillo - 8 **21.00**  ·  Dustin Buck - 2 **1.33**  ·  Kenan Doganay - 2 **1.62**  ·  Dustin Buck - 1 **1.06**  ·  Kenan Doganay - 1 **1.14**  ·  Dustin Buck - 3 **1.91**  ·  Kenan Doganay - 3 **2.75**  ·  Dustin Buck - 4 **3.40**  ·  Kenan Doganay - 4 **5.50**  ·  Dustin Buck - 5 **6.00**  ·  Kenan Doganay - 5 **11.00**  ·  Dustin Buck - 6 **13.00**  ·  Kenan Doganay - 6 **21.00**  ·  Dustin Buck - 7 **21.00**
+- **Away Player Shots:** Jonathan Burkardt - 1 **1.03**  ·  Ayoube Amaimouni-Echghouyab - 1 **1.14**  ·  Can Uzun - 1 **1.10**  ·  Ritsu Doan - 1 **1.14**  ·  Younes Ebnoutalib - 1 **1.01**  ·  Ansgar Knauff - 1 **1.12**  ·  Fares Chaibi - 1 **1.10**  ·  Mario Gotze - 1 **1.25**  ·  Raphael Onyedika - 1 **1.22**  ·  Oscar Hojlund - 1 **1.57**  ·  Galdino Otavio Manoel - 1 **1.73**  ·  Nnamdi Collins - 1 **1.91**  ·  Noel Aseko-Nkili - 1 **1.73**  ·  Robin Koch - 1 **1.67**  ·  Timothy Chandler - 1 **1.73**  ·  Elias Baum - 1 **1.83**  ·  Keita Kosugi - 1 **2.25**  ·  Jonathan Burkardt - 2 **1.18**  ·  Ayoube Amaimouni-Echghouyab - 2 **1.62**  ·  Can Uzun - 2 **1.44**  ·  Ritsu Doan - 2 **1.62**  ·  Younes Ebnoutalib - 2 **1.10**  ·  Ansgar Knauff - 2 **1.57**  ·  Fares Chaibi - 2 **1.50**  ·  Mario Gotze - 2 **2.10**  ·  Raphael Onyedika - 2 **1.91**  ·  Oscar Hojlund - 2 **3.50**  ·  Galdino Otavio Manoel - 2 **4.33**  ·  Nnamdi Collins - 2 **5.50**  ·  Noel Aseko-Nkili - 2 **4.33**  ·  Robin Koch - 2 **3.75**  ·  Timothy Chandler - 2 **4.33**  ·  Elias Baum - 2 **5.00**  ·  Keita Kosugi - 2 **8.00**  ·  Jonathan Burkardt - 3 **1.57**  ·  Ayoube Amaimouni-Echghouyab - 3 **2.75**  ·  Can Uzun - 3 **2.25**  ·  Ritsu Doan - 3 **2.75**  ·  Younes Ebnoutalib - 3 **1.30**  ·  Ansgar Knauff - 3 **2.62**  ·  Fares Chaibi - 3 **2.38**  ·  Mario Gotze - 3 **4.33**  ·  Raphael Onyedika - 3 **3.75**  ·  Oscar Hojlund - 3 **10.00**  ·  Galdino Otavio Manoel - 3 **13.00**  ·  Nnamdi Collins - 3 **17.00**  ·  Noel Aseko-Nkili - 3 **13.00**  ·  Robin Koch - 3 **11.00**  ·  Timothy Chandler - 3 **13.00**  ·  Elias Baum - 3 **15.00**  ·  Keita Kosugi - 3 **21.00**  ·  Jonathan Burkardt - 4 **2.38**  ·  Ayoube Amaimouni-Echghouyab - 4 **5.50**  ·  Can Uzun - 4 **4.00**  ·  Ritsu Doan - 4 **5.50**  ·  Younes Ebnoutalib - 4 **1.73**  ·  Ansgar Knauff - 4 **5.00**  ·  Fares Chaibi - 4 **4.33**  ·  Mario Gotze - 4 **10.00**  ·  Raphael Onyedika - 4 **8.00**  ·  Oscar Hojlund - 4 **21.00**  ·  Robin Koch - 4 **21.00**  ·  Jonathan Burkardt - 5 **4.00**  ·  Ayoube Amaimouni-Echghouyab - 5 **13.00**  ·  Can Uzun - 5 **9.00**  ·  Ritsu Doan - 5 **13.00**  ·  Younes Ebnoutalib - 5 **2.62**  ·  Ansgar Knauff - 5 **11.00**  ·  Fares Chaibi - 5 **10.00**  ·  Mario Gotze - 5 **21.00**  ·  Raphael Onyedika - 5 **19.00**  ·  Jonathan Burkardt - 6 **7.00**  ·  Ayoube Amaimouni-Echghouyab - 6 **21.00**  ·  Can Uzun - 6 **17.00**  ·  Ritsu Doan - 6 **21.00**  ·  Younes Ebnoutalib - 6 **4.00**  ·  Ansgar Knauff - 6 **21.00**  ·  Fares Chaibi - 6 **19.00**  ·  Jonathan Burkardt - 7 **15.00**  ·  Younes Ebnoutalib - 7 **7.00**  ·  Jonathan Burkardt - 8 **21.00**  ·  Lilian Brassier - 1 **1.83**  ·  Lilian Brassier - 2 **5.00**  ·  Lilian Brassier - 3 **15.00**  ·  Jeremiaha Maluze - 1 **1.83**  ·  Jeremiaha Maluze - 2 **5.00**  ·  Jeremiaha Maluze - 3 **15.00**  ·  Younes Ebnoutalib - 8 **13.00**  ·  Younes Ebnoutalib - 9 **21.00**  ·  Malik Pimpong - 1 **1.14**  ·  Love Arrhov - 1 **1.33**  ·  Malik Pimpong - 2 **1.62**  ·  Love Arrhov - 2 **2.38**  ·  Malik Pimpong - 3 **2.75**  ·  Love Arrhov - 3 **5.50**  ·  Malik Pimpong - 4 **5.50**  ·  Love Arrhov - 4 **13.00**  ·  Malik Pimpong - 5 **13.00**  ·  Malik Pimpong - 6 **21.00**  ·  Niko Ilicevic - 1 **1.25**  ·  Niko Ilicevic - 2 **2.10**  ·  Niko Ilicevic - 3 **4.33**  ·  Niko Ilicevic - 4 **10.00**  ·  Niko Ilicevic - 5 **21.00**
+- **Anytime Goal Scorer:** Raphael Onyedika **6.50**  ·  Malik Tillman **2.88**  ·  Galdino Otavio Manoel **9.50**  ·  Eliesse Ben Seghir **2.50**  ·  Loic Bade **6.50**  ·  Ibrahim Maza **2.88**  ·  Guela Doue **8.00**  ·  Aleix Garcia **4.33**  ·  Montrell Culbreath **3.25**  ·  Lilian Brassier **11.00**  ·  Facundo Medina **8.00**  ·  Elias Baum **11.00**  ·  Fares Chaibi **5.50**  ·  Oscar Hojlund **8.00**  ·  Mario Gotze **5.50**  ·  Miguel Gutierrez **6.50**  ·  Keita Kosugi **13.00**  ·  Moussa Diaby **2.10**  ·  Ezequiel Fernandez **5.50**  ·  Ayoube Amaimouni-Echghouyab **4.33**  ·  Malik Pimpong **4.33**  ·  Jeremiaha Maluze **11.00**  ·  Jarell Quansah **6.50**  ·  Gabriel Minutillo **2.50**  ·  Kenan Doganay **4.33**  ·  Niko Ilicevic **5.50**  ·  Dustin Buck **3.25**  ·  Ansgar Knauff **5.50**  ·  Can Uzun **3.75**  ·  Nnamdi Collins **13.00**  ·  Robin Koch **11.00**  ·  Timothy Chandler **9.50**  ·  Noel Aseko-Nkili **9.50**  ·  Vazquez Lucas **4.33**  ·  Jonathan Burkardt **2.88**  ·  Edmond Tapsoba **5.50**  ·  Jonas Hofmann **2.88**  ·  Martin Terrier **2.38**  ·  Nathan Tella **2.50**  ·  Patrik Schick **1.67**  ·  Robert Andrich **5.50**  ·  Victor Boniface **2.00**  ·  Tim Oermann **9.50**  ·  Ritsu Doan **4.33**  ·  Ben Hawighorst **8.00**  ·  Christian Kofane **2.00**  ·  Afonso Moreira **2.50**  ·  Younes Ebnoutalib **2.88**  ·  Love Arrhov **6.00**
+- **Player to Score or Assist:** Raphael Onyedika **4.00**  ·  Malik Tillman **1.91**  ·  Galdino Otavio Manoel **6.00**  ·  Eliesse Ben Seghir **1.83**  ·  Loic Bade **4.75**  ·  Ibrahim Maza **1.80**  ·  Guela Doue **2.75**  ·  Aleix Garcia **1.95**  ·  Montrell Culbreath **2.20**  ·  Lilian Brassier **7.00**  ·  Facundo Medina **3.25**  ·  Elias Baum **5.00**  ·  Fares Chaibi **2.75**  ·  Oscar Hojlund **4.75**  ·  Mario Gotze **3.50**  ·  Miguel Gutierrez **2.75**  ·  Keita Kosugi **8.00**  ·  Moussa Diaby **1.50**  ·  Ezequiel Fernandez **3.10**  ·  Ayoube Amaimouni-Echghouyab **2.88**  ·  Malik Pimpong **2.75**  ·  Jeremiaha Maluze **6.50**  ·  Jarell Quansah **4.00**  ·  Gabriel Minutillo **1.73**  ·  Kenan Doganay **2.50**  ·  Niko Ilicevic **3.00**  ·  Dustin Buck **1.91**  ·  Ansgar Knauff **3.50**  ·  Can Uzun **2.75**  ·  Nnamdi Collins **6.50**  ·  Robin Koch **7.00**  ·  Timothy Chandler **5.00**  ·  Noel Aseko-Nkili **5.50**  ·  Vazquez Lucas **2.30**  ·  Jonathan Burkardt **2.40**  ·  Edmond Tapsoba **2.60**  ·  Jonas Hofmann **1.91**  ·  Martin Terrier **1.80**  ·  Nathan Tella **1.73**  ·  Patrik Schick **1.40**  ·  Robert Andrich **4.00**  ·  Victor Boniface **1.53**  ·  Tim Oermann **6.50**  ·  Ritsu Doan **2.62**  ·  Ben Hawighorst **4.33**  ·  Christian Kofane **1.62**  ·  Afonso Moreira **1.67**  ·  Younes Ebnoutalib **2.30**  ·  Love Arrhov **3.50**
+
+## Estadísticas de equipo
+| | Bayer Leverkusen (total) | Bayer Leverkusen en casa | Eintracht Frankfurt (total) | Eintracht Frankfurt fuera |
+|---|---|---|---|---|
+| Partidos analizados | 21 | 11 | 15 | 8 |
+| Forma (últimos 5) | VVDVV | VVDVD | VVEVE | EEVDD |
+| Balance | 15V 1E 5D | 8V 0E 3D | 8V 4E 3D | 3V 3E 2D |
+| Goles a favor / partido | 2,67 | 2,91 | 2,60 | 3,00 |
+| Goles en contra / partido | 1,29 | 1,27 | 1,73 | 2,00 |
+| Goles a favor 1ª parte | 1,05 | 0,91 | 1,53 | 2,00 |
+| Goles a favor 2ª parte | 1,62 | 2,00 | 1,07 | 1,00 |
+| Goles en contra 1ª parte | 0,62 | 0,73 | 0,67 | 0,88 |
+| Goles en contra 2ª parte | 0,67 | 0,55 | 1,07 | 1,12 |
+| Más de 1,5 goles | 95% | 91% | 80% | 88% |
+| Más de 2,5 goles | 76% | 73% | 80% | 88% |
+| Más de 3,5 goles | 57% | 64% | 73% | 88% |
+| Ambos marcan | 48% | 45% | 67% | 62% |
+| Portería a cero | 43% | 45% | 20% | 12% |
+| Se queda sin marcar | 10% | 9% | 13% | 25% |
+| xG a favor | 2,48 | 2,56 | 1,90 | 1,52 |
+| xG en contra | 1,29 | 1,13 | 2,00 | 2,46 |
+| Tiros / partido | 19,8 | 19,7 | 15,9 | 13,9 |
+| Tiros a puerta / partido | 7,0 | 7,3 | 5,9 | 5,0 |
+| Tiros recibidos | 11,3 | 10,3 | 16,1 | 17,1 |
+| Tiros a puerta recibidos | 3,8 | 3,5 | 5,6 | 6,3 |
+| Posesión media % | 60 | 59 | 50 | 49 |
+| Córners a favor | 7,8 | 9,6 | 5,9 | 4,4 |
+| Córners en contra | 3,7 | 3,6 | 5,1 | 5,4 |
+| Córners a favor 1ª parte | 3,5 | 4,3 | 3,1 | 2,9 |
+| Córners a favor 2ª parte | 4,3 | 5,3 | 2,7 | 1,6 |
+| Córners totales del partido | 11,5 | 13,3 | 10,9 | 9,9 |
+| Córners totales 1ª parte | 5,6 | 6,1 | 5,6 | 5,0 |
+| Córners totales 2ª parte | 5,8 | 6,9 | 5,4 | 4,9 |
+| Más de 8,5 córners | 57% | 73% | 71% | 57% |
+| Más de 9,5 córners | 52% | 73% | 57% | 29% |
+| Más de 10,5 córners | 52% | 73% | 50% | 29% |
+| Faltas cometidas | 11,2 | 11,1 | 11,5 | 11,6 |
+| Faltas recibidas | 10,5 | 9,7 | 11,4 | 11,6 |
+| Amarillas propias | 2,0 | 1,9 | 2,1 | 2,4 |
+| Amarillas del rival | 2,0 | 1,5 | 1,6 | 1,1 |
+| Rojas / partido | 0,05 | 0,09 | 0,07 | 0,14 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Bayer Leverkusen | Recibe Bayer Leverkusen | Tarjetas Bayer Leverkusen | Goles Eintracht Frankfurt | Recibe Eintracht Frankfurt | Tarjetas Eintracht Frankfurt |
+|---|---|---|---|---|---|---|
+| 1-15' | 7 | 7 | 3 | 9 | 4 | 5 |
+| 16-30' | 7 | 2 | 4 | 5 | 1 | 2 |
+| 31-45' | 8 | 4 | 5 | 9 | 5 | 5 |
+| 46-60' | 10 | 4 | 9 | 3 | 6 | 3 |
+| 61-75' | 7 | 2 | 7 | 7 | 2 | 7 |
+| 76-90' | 17 | 8 | 17 | 6 | 8 | 12 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-01-31 · Bundesliga: Eintracht Frankfurt 1-3 Bayer Leverkusen
+- 2025-09-12 · Bundesliga: Bayer Leverkusen 3-1 Eintracht Frankfurt
+- 2025-03-01 · Bundesliga: Eintracht Frankfurt 1-4 Bayer Leverkusen
+- 2024-10-19 · Bundesliga: Bayer Leverkusen 2-1 Eintracht Frankfurt
+- 2024-05-05 · Bundesliga: Eintracht Frankfurt 1-5 Bayer Leverkusen
+- 2023-12-17 · Bundesliga: Bayer Leverkusen 3-0 Eintracht Frankfurt
+
+## Últimos partidos de Bayer Leverkusen
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-10 | Europa League | Bayer Leverkusen 4-0 Beşiktaş | casa | 12-5 | 22 (6) - 15 (6) | 2-1 |
+| 2026-12-05 | Bundesliga | Bayer Leverkusen 3-1 Borussia Mönchengladbach | casa | 14-2 | 27 (10) - 11 (5) | 1-1 |
+| 2026-12-02 | DFB-Pokal | Bayer Leverkusen 4-5 RB Leipzig | casa | 11-10 | 21 (4) - 18 (7) | 5-1 |
+| 2026-11-29 | Bundesliga | Borussia Dortmund 1-2 Bayer Leverkusen | fuera | 5-2 | 25 (7) - 13 (4) | 1-2 |
+| 2026-11-26 | Europa League | Dinamo Zagreb 0-2 Bayer Leverkusen | fuera | 6-6 | 9 (2) - 14 (3) | 1-3 |
+| 2026-11-21 | Bundesliga | Bayer Leverkusen 4-0 SC Paderborn 07 | casa | 8-3 | 20 (10) - 8 (1) | 2-0 |
+
+## Jugadores de Bayer Leverkusen
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Aleix García | M | 21 | 1879 | 1 | 8 | 20 | 1,0 | 6 | 0,3 | 6 | 9 | 0,4 | 5 | 0 |
+| E. Tapsoba | D | 21 | 1760 | 2 | 1 | 15 | 0,7 | 5 | 0,2 | 11 | 7 | 0,3 | 2 | 0 |
+| Miguel Gutiérrez | D | 19 | 1610 | 1 | 4 | 14 | 0,7 | 5 | 0,3 | 21 | 14 | 0,7 | 4 | 0 |
+| M. Flekken | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| I. Maza | M | 19 | 1530 | 5 | 4 | 48 | 2,5 | 14 | 0,7 | 24 | 27 | 1,4 | 3 | 0 |
+| P. Schick | F | 21 | 1515 | 18 | 3 | 65 | 3,1 | 32 | 1,5 | 14 | 17 | 0,8 | 1 | 0 |
+| F. Medina | D | 19 | 1490 | 2 | 0 | 10 | 0,5 | 6 | 0,3 | 21 | 10 | 0,5 | 5 | 1 |
+| J. Quansah | D | 20 | 1419 | 5 | 1 | 26 | 1,3 | 8 | 0,4 | 17 | 13 | 0,7 | 3 | 0 |
+| Afonso Moreira | M | 20 | 1352 | 3 | 4 | 42 | 2,1 | 21 | 1,1 | 15 | 29 | 1,4 | 2 | 0 |
+| E. Fernández | M | 20 | 1325 | 3 | 1 | 13 | 0,7 | 5 | 0,2 | 19 | 26 | 1,3 | 5 | 0 |
+| M. Tillman | M | 20 | 964 | 2 | 3 | 15 | 0,8 | 7 | 0,3 | 14 | 20 | 1,0 | 1 | 0 |
+| M. Diaby | M | 14 | 811 | 1 | 2 | 14 | 1,0 | 4 | 0,3 | 9 | 2 | 0,1 | 2 | 0 |
+| L. Badé | D | 12 | 797 | 0 | 0 | 6 | 0,5 | 0 | 0,0 | 17 | 1 | 0,1 | 3 | 0 |
+| N. Tella | M | 13 | 594 | 1 | 3 | 28 | 2,2 | 9 | 0,7 | 10 | 8 | 0,6 | 1 | 0 |
+| Lucas Vázquez | M | 11 | 587 | 2 | 0 | 6 | 0,5 | 3 | 0,3 | 9 | 12 | 1,1 | 1 | 0 |
+| R. Andrich | M | 12 | 520 | 1 | 0 | 8 | 0,7 | 4 | 0,3 | 13 | 4 | 0,3 | 1 | 0 |
+| J. Hofmann | M | 14 | 397 | 3 | 1 | 11 | 0,8 | 7 | 0,5 | 2 | 2 | 0,1 | 1 | 0 |
+| J. Blaswich | G | 4 | 390 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,5 | 0 | 0 |
+| Christian Kofane | F | 12 | 345 | 5 | 0 | 20 | 1,7 | 7 | 0,6 | 9 | 5 | 0,4 | 0 | 0 |
+| G. Doué | D | 6 | 148 | 0 | 1 | 1 | 0,2 | 0 | 0,0 | 3 | 1 | 0,2 | 1 | 0 |
+
+## Últimos partidos de Eintracht Frankfurt
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-05 | Bundesliga | Eintracht Frankfurt 2-1 Werder Bremen | casa | 13-1 | 27 (4) - 12 (4) | 1-3 |
+| 2026-12-02 | DFB-Pokal | Eintracht Frankfurt 5-2 Borussia Dortmund | casa | 4-9 | 16 (9) - 17 (6) | 2-0 |
+| 2026-11-28 | Bundesliga | VfB Stuttgart 2-2 Eintracht Frankfurt | fuera | 8-6 | 20 (7) - 19 (5) | 1-4 |
+| 2026-11-21 | Bundesliga | Eintracht Frankfurt 1-0 1899 Hoffenheim | casa | 9-5 | 21 (6) - 16 (4) | 2-2 |
+| 2026-11-07 | Bundesliga | SC Paderborn 07 2-2 Eintracht Frankfurt | fuera | 6-2 | 16 (3) - 11 (3) | 1-1 |
+| 2026-11-01 | Bundesliga | Eintracht Frankfurt 3-1 Hamburger SV | casa | 6-6 | 15 (10) - 12 (3) | 2-4 |
+
+## Jugadores de Eintracht Frankfurt
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| N. Atubolu | G | 14 | 1260 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
+| R. Onyedika | M | 14 | 1255 | 1 | 0 | 9 | 0,6 | 4 | 0,3 | 21 | 7 | 0,5 | 5 | 0 |
+| R. Koch | D | 14 | 1158 | 1 | 2 | 11 | 0,8 | 6 | 0,4 | 13 | 5 | 0,4 | 2 | 0 |
+| J. Burkardt | F | 14 | 1099 | 8 | 4 | 31 | 2,2 | 15 | 1,1 | 13 | 17 | 1,2 | 1 | 0 |
+| L. Brassier | D | 12 | 1080 | 0 | 0 | 10 | 0,8 | 2 | 0,2 | 8 | 8 | 0,7 | 1 | 0 |
+| Elias Baum | D | 13 | 975 | 0 | 1 | 9 | 0,7 | 2 | 0,2 | 13 | 14 | 1,1 | 2 | 1 |
+| Y. Ebnoutalib | F | 14 | 937 | 11 | 2 | 35 | 2,5 | 18 | 1,3 | 7 | 12 | 0,9 | 1 | 0 |
+| F. Chaïbi | M | 12 | 931 | 2 | 2 | 31 | 2,6 | 15 | 1,2 | 4 | 5 | 0,4 | 1 | 0 |
+| R. Dōan | M | 11 | 899 | 0 | 1 | 14 | 1,3 | 3 | 0,3 | 9 | 23 | 2,1 | 0 | 0 |
+| C. Uzun | M | 11 | 780 | 2 | 3 | 21 | 1,9 | 8 | 0,7 | 5 | 17 | 1,5 | 1 | 0 |
+| K. Kosugi | D | 9 | 670 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 9 | 15 | 1,7 | 1 | 0 |
+| N. Aséko Nkili | M | 12 | 599 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 10 | 7 | 0,6 | 0 | 0 |
+| A. Knauff | D | 10 | 594 | 1 | 2 | 10 | 1,0 | 5 | 0,5 | 11 | 6 | 0,6 | 1 | 0 |
+| M. Götze | M | 11 | 405 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 11 | 4 | 0,4 | 3 | 0 |
+| N. Collins | D | 7 | 382 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 9 | 0 | 0,0 | 3 | 0 |
+| J. Maluze | D | 4 | 327 | 0 | 1 | 2 | 0,5 | 0 | 0,0 | 5 | 1 | 0,2 | 2 | 0 |
+| A. Amaimouni | F | 8 | 205 | 0 | 0 | 7 | 0,9 | 2 | 0,2 | 4 | 7 | 0,9 | 1 | 0 |
+| O. HÃ¸jlund | M | 5 | 146 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 2 | 0,4 | 1 | 0 |
+| N. Ilicevic | M | 4 | 40 | 0 | 0 | 2 | 0,5 | 1 | 0,2 | 2 | 1 | 0,2 | 0 | 0 |
+| L. Arrhov | M | 5 | 40 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,2 | 0 | 0 |

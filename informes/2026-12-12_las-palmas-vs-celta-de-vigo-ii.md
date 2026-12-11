@@ -1,10 +1,10 @@
 # Las Palmas – Celta de Vigo II
 **Segunda División** · Regular Season - 18 · 12/12/2026 21:00 (hora España) · Gran Canaria
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 04:51_
+_Actualizadas: 11/12 16:47_
 
 - **1X2:** 1 **1.62**  ·  X **3.80**  ·  2 **5.50**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.25**  ·  X2 **2.25**

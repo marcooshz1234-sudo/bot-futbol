@@ -1,10 +1,10 @@
 # Ipswich – Newcastle
 **Premier League** · Regular Season - 15 · 12/12/2026 16:00 (hora España) · Portman Road Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 04:50_
+_Actualizadas: 11/12 16:46_
 
 - **1X2:** 1 **3.75**  ·  X **3.60**  ·  2 **1.95**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.28**  ·  X2 **1.25**

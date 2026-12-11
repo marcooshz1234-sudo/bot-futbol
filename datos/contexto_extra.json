@@ -20,7 +20,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 10.8,
+   "viento_kmh": 10.5,
    "temperatura": 8.0
   },
   "arbitro": {
@@ -50,8 +50,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 1.3,
-   "temperatura": 1.2
+   "viento_kmh": 0.7,
+   "temperatura": 1.0
   }
  },
  "1575256": {
@@ -74,9 +74,9 @@
    "de": 18
   },
   "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 14.7,
-   "temperatura": 5.1
+   "lluvia_mm": 0.5,
+   "viento_kmh": 17.0,
+   "temperatura": 5.3
   },
   "arbitro": {
    "nombre": "Florian Badstubner",
@@ -105,8 +105,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 9.2,
-   "temperatura": 0.1
+   "viento_kmh": 9.0,
+   "temperatura": 0.2
   }
  },
  "1552852": {
@@ -130,8 +130,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.6,
-   "temperatura": 6.0
+   "viento_kmh": 6.8,
+   "temperatura": 6.1
   }
  },
  "1608406": {
@@ -151,8 +151,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.6,
-   "temperatura": 8.0
+   "viento_kmh": 5.2,
+   "temperatura": 8.2
   }
  },
  "1563323": {
@@ -175,9 +175,9 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 1.0,
+   "lluvia_mm": 0.3,
    "viento_kmh": 15.8,
-   "temperatura": 7.1
+   "temperatura": 8.7
   },
   "arbitro": {
    "nombre": "Oliver Langford",
@@ -206,8 +206,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.7,
-   "temperatura": 3.8
+   "viento_kmh": 4.0,
+   "temperatura": 3.5
   },
   "arbitro": {
    "nombre": "Marco Guida",
@@ -236,8 +236,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.6,
-   "temperatura": 14.5
+   "viento_kmh": 2.2,
+   "temperatura": 14.9
   }
  },
  "1608410": {
@@ -257,8 +257,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.1,
-   "temperatura": 5.1
+   "viento_kmh": 4.2,
+   "temperatura": 6.2
   },
   "cuotas": {
    "Home": [
@@ -288,8 +288,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 14.4,
-   "temperatura": 3.4
+   "viento_kmh": 11.9,
+   "temperatura": 3.2
   }
  },
  "1552258": {
@@ -313,8 +313,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 12.2,
-   "temperatura": 6.8
+   "viento_kmh": 14.4,
+   "temperatura": 6.3
   },
   "arbitro": {
    "nombre": "Ingmar Oostrom",
@@ -349,8 +349,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 13.0,
-   "temperatura": 3.7
+   "viento_kmh": 15.1,
+   "temperatura": 4.3
   },
   "arbitro": {
    "nombre": "Martin Petersen",
@@ -360,7 +360,11 @@
   "cuotas": {
    "Home": [
     2.6,
-    2.9
+    3.0
+   ],
+   "Away": [
+    2.35,
+    2.15
    ]
   }
  },
@@ -384,9 +388,9 @@
    "de": 18
   },
   "tiempo": {
-   "lluvia_mm": 0.3,
-   "viento_kmh": 15.3,
-   "temperatura": 10.5
+   "lluvia_mm": 0.0,
+   "viento_kmh": 16.0,
+   "temperatura": 10.4
   }
  },
  "1563333": {
@@ -410,8 +414,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.4,
-   "temperatura": 7.3
+   "viento_kmh": 6.8,
+   "temperatura": 7.9
   },
   "arbitro": {
    "nombre": "Thomas Parsons",
@@ -440,8 +444,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.5,
-   "temperatura": 13.8
+   "viento_kmh": 4.4,
+   "temperatura": 14.0
   },
   "arbitro": {
    "nombre": "Anzhony Rodrigues",
@@ -470,8 +474,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.4,
-   "temperatura": 7.3
+   "viento_kmh": 6.8,
+   "temperatura": 7.9
   },
   "arbitro": {
    "nombre": "David Webb",
@@ -499,9 +503,9 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.7,
-   "viento_kmh": 8.6,
-   "temperatura": 6.6
+   "lluvia_mm": 2.2,
+   "viento_kmh": 9.4,
+   "temperatura": 6.2
   },
   "arbitro": {
    "nombre": "Matthew Corlett",
@@ -550,8 +554,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.2,
-   "temperatura": 6.6
+   "viento_kmh": 4.6,
+   "temperatura": 6.7
   },
   "arbitro": {
    "nombre": "Willy Delajod",
@@ -605,9 +609,9 @@
    "de": 20
   },
   "tiempo": {
-   "lluvia_mm": 0.9,
-   "viento_kmh": 10.1,
-   "temperatura": 8.5
+   "lluvia_mm": 1.4,
+   "viento_kmh": 11.2,
+   "temperatura": 9.2
   },
   "arbitro": {
    "nombre": "Samuel Barrott",
@@ -636,8 +640,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.5,
-   "temperatura": 15.3
+   "viento_kmh": 3.3,
+   "temperatura": 15.6
   }
  },
  "1550233": {
@@ -661,8 +665,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 12.3,
-   "temperatura": 9.3
+   "viento_kmh": 9.9,
+   "temperatura": 8.3
   },
   "arbitro": {
    "nombre": "Maurizio Mariani",
@@ -711,8 +715,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.0,
-   "temperatura": 0.1
+   "viento_kmh": 6.5,
+   "temperatura": 0.5
   },
   "arbitro": {
    "nombre": "Gavin Ward",
@@ -748,7 +752,7 @@
   "tiempo": {
    "lluvia_mm": 0.0,
    "viento_kmh": 4.0,
-   "temperatura": 16.8
+   "temperatura": 16.7
   },
   "arbitro": {
    "nombre": "Jose Bessa",
@@ -777,8 +781,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 2.6,
-   "temperatura": 11.9
+   "viento_kmh": 3.6,
+   "temperatura": 12.1
   }
  },
  "1550236": {
@@ -802,8 +806,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 12.6,
-   "temperatura": 6.5
+   "viento_kmh": 12.7,
+   "temperatura": 7.1
   }
  },
  "1557513": {
@@ -827,8 +831,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 9.4,
-   "temperatura": 5.7
+   "viento_kmh": 6.8,
+   "temperatura": 6.1
   },
   "arbitro": {
    "nombre": "Peter Bankes",
@@ -847,7 +851,7 @@
    "nombre": "Liverpool",
    "dias_desde": 2,
    "ultimo_europa": "Champions",
-   "dias_hasta": 3,
+   "dias_hasta": 4,
    "siguiente_europa": null,
    "puesto": 3,
    "de": 20
@@ -862,9 +866,9 @@
    "de": 20
   },
   "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 10.1,
-   "temperatura": 8.8
+   "lluvia_mm": 0.1,
+   "viento_kmh": 12.2,
+   "temperatura": 10.2
   },
   "arbitro": {
    "nombre": "Stuart Attwell",
@@ -893,8 +897,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.8,
-   "temperatura": 4.7
+   "viento_kmh": 5.0,
+   "temperatura": 5.9
   },
   "arbitro": {
    "nombre": "Anthony Backhouse",
@@ -921,11 +925,7 @@
    "puesto": 17,
    "de": 24
   },
-  "tiempo": {
-   "lluvia_mm": 0.2,
-   "viento_kmh": 16.6,
-   "temperatura": 7.8
-  },
+  "tiempo": null,
   "arbitro": {
    "nombre": "Will Finnie",
    "partidos": 7,
@@ -983,8 +983,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 10.0,
-   "temperatura": 9.6
+   "viento_kmh": 8.7,
+   "temperatura": 11.0
   }
  },
  "1563331": {
@@ -1007,9 +1007,9 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.7,
-   "viento_kmh": 8.6,
-   "temperatura": 7.3
+   "lluvia_mm": 1.4,
+   "viento_kmh": 12.2,
+   "temperatura": 8.1
   },
   "arbitro": {
    "nombre": "Elliot Bell",
@@ -1038,8 +1038,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 4.9,
-   "temperatura": 20.4
+   "viento_kmh": 3.1,
+   "temperatura": 20.5
   }
  },
  "1552848": {
@@ -1062,9 +1062,9 @@
    "de": 18
   },
   "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 11.2,
-   "temperatura": 12.4
+   "lluvia_mm": 0.2,
+   "viento_kmh": 12.2,
+   "temperatura": 12.6
   }
  },
  "1565334": {
@@ -1087,9 +1087,9 @@
    "de": 16
   },
   "tiempo": {
-   "lluvia_mm": 0.3,
-   "viento_kmh": 2.9,
-   "temperatura": 2.1
+   "lluvia_mm": 0.0,
+   "viento_kmh": 0.0,
+   "temperatura": 1.2
   }
  },
  "1608408": {
@@ -1107,7 +1107,11 @@
    "dias_hasta": 7,
    "siguiente_europa": null
   },
-  "tiempo": null,
+  "tiempo": {
+   "lluvia_mm": 0.0,
+   "viento_kmh": 2.5,
+   "temperatura": 3.3
+  },
   "cuotas": {
    "Home": [
     1.45,
@@ -1132,8 +1136,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 1.8,
-   "temperatura": 2.6
+   "viento_kmh": 1.0,
+   "temperatura": 4.2
   }
  },
  "1563325": {
@@ -1156,9 +1160,9 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.1,
-   "viento_kmh": 4.0,
-   "temperatura": 10.4
+   "lluvia_mm": 0.5,
+   "viento_kmh": 11.2,
+   "temperatura": 11.7
   },
   "arbitro": {
    "nombre": "Craig Pawson",
@@ -1190,6 +1194,12 @@
    "siguiente_europa": null,
    "puesto": 17,
    "de": 20
+  },
+  "cuotas": {
+   "Home": [
+    2.5,
+    2.7
+   ]
   }
  },
  "1575568": {
@@ -1213,8 +1223,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 3.9,
-   "temperatura": 9.5
+   "viento_kmh": 4.0,
+   "temperatura": 9.2
   },
   "cuotas": {
    "Away": [
@@ -1244,7 +1254,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 8.0,
+   "viento_kmh": 9.8,
    "temperatura": 5.8
   },
   "arbitro": {
@@ -1274,8 +1284,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 21.2,
-   "temperatura": 6.1
+   "viento_kmh": 16.9,
+   "temperatura": 6.4
   },
   "arbitro": {
    "nombre": "Bastian Dankert",
@@ -1304,8 +1314,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.5,
-   "temperatura": 10.0
+   "viento_kmh": 4.3,
+   "temperatura": 10.8
   },
   "arbitro": {
    "nombre": "Josh Smith",
@@ -1340,7 +1350,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 6.1,
+   "viento_kmh": 5.9,
    "temperatura": 10.1
   },
   "arbitro": {
@@ -1376,8 +1386,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 15.1,
-   "temperatura": 6.4
+   "viento_kmh": 14.0,
+   "temperatura": 6.2
   },
   "arbitro": {
    "nombre": "Robert Hartmann",
@@ -1406,13 +1416,19 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 8.7,
-   "temperatura": 6.3
+   "viento_kmh": 9.4,
+   "temperatura": 6.4
   },
   "arbitro": {
    "nombre": "Carlos Macedo",
    "partidos": 10,
    "tarjetas": 4.7
+  },
+  "cuotas": {
+   "Home": [
+    2.5,
+    2.75
+   ]
   }
  },
  "1570067": {
@@ -1436,7 +1452,7 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.2,
+   "viento_kmh": 4.3,
    "temperatura": 11.8
   }
  },
@@ -1480,9 +1496,9 @@
    "de": 24
   },
   "tiempo": {
-   "lluvia_mm": 0.0,
-   "viento_kmh": 9.4,
-   "temperatura": 5.3
+   "lluvia_mm": 0.1,
+   "viento_kmh": 10.1,
+   "temperatura": 6.6
   },
   "arbitro": {
    "nombre": "John Busby",
@@ -1492,11 +1508,7 @@
   "cuotas": {
    "Home": [
     2.55,
-    3.0
-   ],
-   "Away": [
-    2.62,
-    2.4
+    2.8
    ]
   }
  },
@@ -1521,8 +1533,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 11.0,
-   "temperatura": 10.3
+   "viento_kmh": 9.8,
+   "temperatura": 10.2
   },
   "arbitro": {
    "nombre": "Jeremie Pignard",
@@ -1551,8 +1563,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 10.1,
-   "temperatura": 6.1
+   "viento_kmh": 10.8,
+   "temperatura": 4.2
   },
   "arbitro": {
    "nombre": "Serdar Gozubuyuk",
@@ -1581,8 +1593,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 13.0,
-   "temperatura": 4.0
+   "viento_kmh": 11.2,
+   "temperatura": 4.3
   },
   "arbitro": {
    "nombre": "Martijn Vos",
@@ -1617,8 +1629,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 7.9,
-   "temperatura": 17.1
+   "viento_kmh": 7.7,
+   "temperatura": 16.9
   },
   "cuotas": {
    "Away": [
@@ -1648,8 +1660,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 8.2,
-   "temperatura": 18.0
+   "viento_kmh": 7.3,
+   "temperatura": 17.7
   }
  },
  "1573664": {
@@ -1693,8 +1705,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 0.8,
-   "temperatura": 13.9
+   "viento_kmh": 1.8,
+   "temperatura": 13.2
   }
  },
  "1575253": {
@@ -1718,8 +1730,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 12.4,
-   "temperatura": 2.0
+   "viento_kmh": 13.2,
+   "temperatura": 2.3
   }
  },
  "1557511": {
@@ -1743,8 +1755,8 @@
   },
   "tiempo": {
    "lluvia_mm": 0.0,
-   "viento_kmh": 5.4,
-   "temperatura": 7.3
+   "viento_kmh": 6.8,
+   "temperatura": 7.9
   },
   "arbitro": {
    "nombre": "Chris Kavanagh",

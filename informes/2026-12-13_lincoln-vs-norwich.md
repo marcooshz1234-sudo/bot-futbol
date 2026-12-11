@@ -1,12 +1,12 @@
 # Lincoln – Norwich
 **Championship** · Regular Season - 21 · 13/12/2026 15:00 (hora España) · Sincil Bank
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 10:13._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 04:52_
+_Actualizadas: 11/12 16:48_
 
-- **1X2:** 1 **3.40**  ·  X **3.60**  ·  2 **2.00**
+- **1X2:** 1 **3.40**  ·  X **3.70**  ·  2 **2.00**
 - **Doble oportunidad:** 1X **1.73**  ·  12 **1.28**  ·  X2 **1.33**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
@@ -14,7 +14,7 @@ _Actualizadas: 11/12 04:52_
     - 1,5: más **1.25** · menos **4.00**
     - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **3.00** · menos **1.40**
-    - 4,5: más **5.50** · menos **1.14**
+    - 4,5: más **5.00** · menos **1.17**
     - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
@@ -125,7 +125,7 @@ _Actualizadas: 11/12 04:52_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Lincoln:** C. McGrandles (baja, Inactive)
 
 ## Enfrentamientos directos recientes
 - 2021-07-20 · Friendlies Clubs: Norwich 1-0 Lincoln
