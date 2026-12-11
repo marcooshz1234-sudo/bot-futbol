@@ -95,7 +95,7 @@
    "justa": 1.81,
    "ev": -0.008,
    "fuente": "Pinnacle",
-   "edad_h": 0.3
+   "edad_h": 0.0
   },
   {
    "local": "Ospitaletto",
@@ -106,7 +106,7 @@
    "justa": 2.14,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 1.4
+   "edad_h": 1.9
   },
   {
    "local": "Corvinul Hunedoara",
@@ -117,11 +117,11 @@
    "justa": 2.19,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 1.4
+   "edad_h": 1.9
   }
  ],
  "ultima": {
-  "hora": "2026-12-11T18:11",
+  "hora": "2026-12-11T18:40",
   "revisadas": 0,
   "mejor": null
  },
