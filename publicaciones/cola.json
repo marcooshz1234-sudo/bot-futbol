@@ -8052,7 +8052,8 @@
       1.44
     ],
     "rehecho_bajas": true,
-    "forzar": false
+    "forzar": false,
+    "caducada": "cancelado"
   },
   {
     "id": "2026-12-12-pick-claude-ambos-dortmund",
@@ -8170,7 +8171,8 @@
       1.44
     ],
     "rehecho_bajas": true,
-    "forzar": false
+    "forzar": false,
+    "caducada": "cancelado"
   },
   {
     "id": "2026-12-13-pick-claude-bournemouth",
