@@ -26576,9 +26576,53 @@
    }
   ],
   "1573671": [],
-  "1575566": []
+  "1575566": [],
+  "1552852": [
+   {
+    "equipo": 85,
+    "jugador": "D. Doue",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 85,
+    "jugador": "K. Kvaratskhelia",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 85,
+    "jugador": "A. Longoni",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 85,
+    "jugador": "S. Mayulu",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 85,
+    "jugador": "F. Ruiz",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 114,
+    "jugador": "S. Chergui",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 114,
+    "jugador": "N. Sangui",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   }
+  ]
  },
- "ultima": "2026-12-11T10:53:27.354753+01:00",
+ "ultima": "2026-12-11T11:28:09.483545+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
