@@ -87,6 +87,17 @@
  },
  "top": [
   {
+   "local": "Almeria",
+   "visitante": "Albacete",
+   "inicio": "2026-12-11T20:30",
+   "texto": "Gana el Almeria",
+   "cuota": 1.85,
+   "justa": 1.81,
+   "ev": 0.019,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
    "local": "Corvinul Hunedoara",
    "visitante": "FC Botosani",
    "inicio": "2026-12-12T16:00",
@@ -95,7 +106,7 @@
    "justa": 2.16,
    "ev": -0.004,
    "fuente": "las otras casas",
-   "edad_h": 5.7
+   "edad_h": 6.2
   },
   {
    "local": "Lumezzane",
@@ -106,11 +117,22 @@
    "justa": 1.85,
    "ev": -0.011,
    "fuente": "las otras casas",
-   "edad_h": 5.7
+   "edad_h": 6.2
+  },
+  {
+   "local": "Almeria",
+   "visitante": "Albacete",
+   "inicio": "2026-12-11T20:30",
+   "texto": "Albacete marca",
+   "cuota": 1.44,
+   "justa": 1.46,
+   "ev": -0.016,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-11T10:30",
+  "hora": "2026-12-11T11:00",
   "revisadas": 0,
   "mejor": null
  },
