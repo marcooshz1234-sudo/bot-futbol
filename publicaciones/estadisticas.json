@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 11:20",
+ "actualizado": "2026-12-11 11:31",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 566,
-   "hoy": -1,
+   "seguidores": 565,
+   "hoy": -2,
    "serie": [
     570,
     573,
@@ -50,17 +50,17 @@
     572,
     569,
     567,
-    566
+    565
    ]
   }
  },
- "total": 5105,
- "total_hoy": 0,
+ "total": 5104,
+ "total_hoy": -1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "11:30",
+  "hora": "12:00",
   "dia": "2026-12-11",
-  "titulo": "Reto de 1 a 627"
+  "titulo": "La locura de x409"
  },
  "ayer": {
   "aciertos": 10,
@@ -368,7 +368,7 @@
    "instagram": 60,
    "threads": 4478,
    "facebook": 1,
-   "telegram": 566
+   "telegram": 565
   }
  },
  "tipos_instagram": {
