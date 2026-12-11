@@ -26842,9 +26842,44 @@
     "tipo": "Missing Fixture",
     "motivo": "Injury"
    }
-  ]
+  ],
+  "1575569": [],
+  "1565331": [],
+  "1552255": [
+   {
+    "equipo": 210,
+    "jugador": "M. Willemsen",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 410,
+    "jugador": "R. Margaret",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 410,
+    "jugador": "P. Saathof",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 410,
+    "jugador": "D. James",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 410,
+    "jugador": "M. Meulensteen",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   }
+  ],
+  "1576562": []
  },
- "ultima": "2026-12-11T12:31:53.294960+01:00",
+ "ultima": "2026-12-11T13:03:43.443435+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
