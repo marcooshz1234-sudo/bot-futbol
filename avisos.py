@@ -44,6 +44,10 @@ def main():
         avisos.append((k, f"✅💚 ¡VERDE{cuota}! {p['titulo']}\n\n" + "\n".join(f"✅ {x['texto']}" for x in p.get("picks", []))
                        + "\n\nEl post de verde sale ahora en el canal y en redes."))
     esc = leer(DATOS / "escalera.json", {}) or {}
+    falta = sin_escalera_hoy(esc, ahora)
+    if falta and f"sin-escalera-{falta}" not in hecho:   # 11/12 (Marcos): todos los días tiene que haber escalera
+        avisos.append((f"sin-escalera-{falta}", "🪜⚠️ HOY NO HAY ESCALERA: el bot no ha encontrado ningún pick que valga."
+                       "\n\nPídele a Claude que la ponga a mano (todos los días tiene que haber escalera)."))
     for h in (esc.get("historial") or [])[-3:]:
         k = f"escalera-{h['dia']}"
         if h.get("resultado") == "verde" and k not in hecho and h["dia"] >= desde:
@@ -213,3 +217,18 @@ def aviso_caducidad(ahora, hecho, avisos, api_get=None):
 
 if __name__ == "__main__":
     main()
+
+
+def sin_escalera_hoy(esc, ahora, hora="10:30"):
+    """11/12 (Marcos: «tiene que haber todos los días una escalera, que es un buen gancho»). Devuelve el día de hoy
+    si a partir de las 10:30 no hay escalera para hoy (ni preparada, ni jugada, ni puesta a mano en la cola)."""
+    hoy = ahora.strftime("%Y-%m-%d")
+    if ahora.strftime("%H:%M") < hora:
+        return None
+    if (esc.get("actual") or {}).get("dia") == hoy or any(h.get("dia") == hoy for h in esc.get("historial") or []):
+        return None
+    cola = leer(RAIZ / "publicaciones" / "cola.json", []) or []
+    if any(x.get("id") == f"{hoy}-escalera" for x in cola):
+        return None
+    return hoy
+

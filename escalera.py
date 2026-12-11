@@ -313,6 +313,12 @@ def main():
                                     "anterior": estado["historial"][-1] if estado["historial"] else None}
                 print(f"Escalón {estado['escalon']} para {dia}: x{cuota}")
                 break
+            if dia == hoy:
+                # 11/12 (Marcos: «tiene que haber todos los días una escalera… no puede volver a pasar»): si hoy no
+                # hay pick que valga, NO se salta a mañana (el 11/12 preparó la del 12 y hoy no hubo). Se queda
+                # esperando a que la pongan a mano y avisos.py avisa al privado.
+                print(f"Escalera: hoy ({dia}) no hay pick que valga; no se salta a mañana (avisa al privado)")
+                break
     elif estado.get("actual") and picks:
         # si el escalón aún no ha empezado, se actualizan cuotas/picks con los datos nuevos
         act = estado["actual"]

@@ -323,6 +323,16 @@ def con_porque(p, texto):
     return texto.rstrip() + "\n\n🧠 Por qué:\n" + "\n".join(f"👨‍💻 {f}" for f in frases)
 
 
+def estado_guardado(reg):
+    """11/12: «fuera de las 5 grandes» no se queda pegado al id. El 09/12 se bloqueó bien un Almería–Albacete en el
+    hueco 2026-12-11-pick-seguro; luego el bot metió ahí otro pick (Auxerre, Ligue 1) y heredó el bloqueo. Como esa
+    comprobación es barata y se repite en cada vuelta, si el post no salió se vuelve a mirar con lo que lleva ahora."""
+    reg = dict(reg)
+    if reg.get("caducada") == "fuera de las 5 grandes" and not (reg.get("enviado") or reg.get("mensaje_id")):
+        reg.pop("caducada")
+    return reg
+
+
 def main(objetivo=None):
     token = os.environ.get("TELEGRAM_TOKEN")
     canal = os.environ.get("TELEGRAM_CANAL")
@@ -334,7 +344,7 @@ def main(objetivo=None):
     auto = [p for ruta in AUTOS if ruta.exists() for p in json.loads(ruta.read_text(encoding="utf-8"))]
     enviados = json.loads(ENVIADOS.read_text(encoding="utf-8")) if ENVIADOS.exists() else {}
     for p in auto:  # el estado de los automáticos vive en enviados.json
-        p.update(enviados.get(p["id"], {}))
+        p.update(estado_guardado(enviados.get(p["id"], {})))
         p["_auto"] = True
     control = json.loads(CONTROL.read_text(encoding="utf-8")) if CONTROL.exists() else {}
     if control.get("pausa"):

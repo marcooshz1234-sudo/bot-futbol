@@ -7776,5 +7776,102 @@
     ],
     "rehecho_bajas": true,
     "forzar": false
+  },
+  {
+    "id": "2026-12-11-escalera",
+    "fecha": "2026-12-11T12:40",
+    "texto": "🪜 Reto escalera · Día 1/7\n\nEl lunes se nos escapó el día 3. Borrón y cuenta nueva: otra vez desde 20€ 💪\n\n🇫🇷 Auxerre – Toulouse · 20:45\n\n🍀 El Auxerre saca 4 o más córners\n\n👨‍💻 En casa lo ha hecho en 7 de sus últimos 10.\n👨‍💻 El Toulouse fuera concede 4 o más en 9 de sus últimos 10.\n\n📈 Cuota @1,67\n💶 20,00€ → 33,40€\n\n🔔 Activad las notificaciones 👀",
+    "sel": [
+      "1552847|Home Corners Over/Under|Over 3.5"
+    ],
+    "cuotas": [
+      1.67
+    ],
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación"
+  },
+  {
+    "id": "2026-12-11-pick-claude-almeria",
+    "fecha": "2026-12-11T13:30",
+    "texto": "Empezamos el día con uno de Segunda 🍀\n\n🇪🇸 Almería – Albacete · 20:30\n\n🍀 Gana el Almería @1,67\n🧠 Stake 3/10\n\n📊 En liga en casa no ha perdido esta temporada: 7 victorias y 1 empate.\n📊 El Albacete ha perdido 6 de sus últimos 10 fuera y no marcó en 5.\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1570058|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.67
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación",
+    "fuera_ok": true,
+    "pedida": true
+  },
+  {
+    "id": "2026-12-11-pick-claude-hamburgo-mas25",
+    "fecha": "2026-12-11T16:30",
+    "texto": "Otro pick para la noche 👀\n\n🇩🇪 Hamburgo – Schalke · 20:30\n\n🍀 Más de 2,5 goles @1,80\n🧠 Stake 2/10\n\n📊 En 8 de los últimos 10 partidos del Schalke fuera hubo más de 2,5 goles.\n📊 El Schalke encaja 2,5 goles por partido fuera de casa.\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1575253|Goals Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.8
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación"
+  },
+  {
+    "id": "2026-12-11-pick-claude-masini",
+    "fecha": "2026-12-11T19:30",
+    "texto": "Con la alineación confirmada ✅\n\n🇮🇹 Udinese – Frosinone · 20:45\n\n🍀 Patrizio Masini (Frosinone): 2 o más faltas @1,67\n🧠 Stake 3/10\n\n📊 Ha hecho 2 o más faltas en 10 de sus 11 partidos con el Frosinone esta temporada.\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1550236|Player Fouls Committed|Patrizio Masini - 2"
+    ],
+    "cuotas": [
+      1.67
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación"
+  },
+  {
+    "id": "2026-12-11-pick-claude-monterisi",
+    "fecha": "2026-12-11T19:35",
+    "texto": "Otro del mismo partido, también confirmado ✅\n\n🇮🇹 Udinese – Frosinone · 20:45\n\n🍀 Ilario Monterisi (Frosinone): 2 o más faltas @1,40\n🧠 Stake 3/10\n\n📊 Lo ha cumplido en 8 de sus últimos 10 de la Serie A, y fuera en los 3 (4, 5 y 3 faltas).\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1550236|Player Fouls Committed|Ilario Monterisi - 2"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 12:21 Marcos: «sí a todo menos los 2 tiros de Archer»; los de jugador, solo con la alineación"
   }
 ]

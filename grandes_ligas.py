@@ -18,6 +18,9 @@ EUROPA = (2, 3, 848)
 # Conference → solo esas; 3) si no, cualquier liga
 TOPE = (2, 3, 848)   # 10/12 (Marcos): «competiciones europeas» = Champions, Europa League y Conference
 SEGUNDO = GRANDES5 + (848,)
+SEGUNDA_ESP = 141          # 11/12 (Marcos): «los días que no haya competición europea o muchos partidos de primera
+DIA_FLOJO = 8              # (viernes, algún lunes), los partidos de Segunda española hay que cogerlos siempre»:
+                           # día de grandes con menos de 8 partidos de las 5 grandes → también Segunda
 MIN_PARTIDOS = 1           # 09/12: basta uno (antes 8). 27/11: con 8 o más partidos de las 5 grandes, el día es «de grandes». Antes con 2: los
                            # viernes y lunes (3-5 partidos) se quedaban en 3 picks («hoy muy poco contenido», 23 y 27/11)
 _CACHE = {}
@@ -28,7 +31,7 @@ def _calendario(datos=None):
     clave = str(datos)
     if clave not in _CACHE:
         ids, dias, tope = {}, {}, {}
-        for liga in GRANDES5 + EUROPA:
+        for liga in GRANDES5 + EUROPA + (SEGUNDA_ESP,):
             try:
                 fx = json.loads((datos / f"calendario_{liga}.json").read_text(encoding="utf-8"))
             except Exception:
@@ -59,6 +62,8 @@ def permitidas(dia, datos=None):
     if cal[2].get(dia, 0):
         return set(TOPE)
     if cal[1].get(dia, 0) >= MIN_PARTIDOS:
+        if cal[1].get(dia, 0) < DIA_FLOJO:
+            return set(SEGUNDO) | {SEGUNDA_ESP}
         return set(SEGUNDO)
     return None
 
@@ -74,7 +79,7 @@ def liga_de(fid, datos=None):
         try:
             ex = json.loads((Path(datos or RAIZ / "datos") / "proximos" / f"{int(fid)}.json").read_text(encoding="utf-8"))
             lid = ex["partido"]["league"]["id"]
-            liga = lid if lid in GRANDES5 + EUROPA else None
+            liga = lid if lid in GRANDES5 + EUROPA + (SEGUNDA_ESP,) else None
         except Exception:
             pass
     return liga
