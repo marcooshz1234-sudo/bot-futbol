@@ -9992,5 +9992,47 @@
    "Dos equipos que buscan la portería rival invitan a un partido abierto con varios goles"
   ],
   "argumento_propio": true
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11539",
+  "dia": "2026-12-11",
+  "local": "Almeria",
+  "visitante": "Albacete",
+  "partido_id": 1570058,
+  "texto": "Gana el Almeria",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 2.2,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Segunda División",
+   "cuota_bet365": 1.8,
+   "prob_cuota": 0.455,
+   "prob_pinnacle": 0.551,
+   "valor_pinnacle": 0.212
+  }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11539",
+  "dia": "2026-12-11",
+  "local": "Almeria",
+  "visitante": "Albacete",
+  "partido_id": 1570058,
+  "texto": "Almeria marca 2 o más",
+  "mercado": "Total - Home",
+  "opcion": "Over 1.5",
+  "cuota": 2.2,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Segunda División",
+   "cuota_bet365": 1.73,
+   "prob_cuota": 0.455
+  }
  }
 ]

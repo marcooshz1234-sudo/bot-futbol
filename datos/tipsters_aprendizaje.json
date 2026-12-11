@@ -97,6 +97,15 @@
    "resueltos_con_cuota": 5,
    "prob_cuota": 3.203
   },
+  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
+   "n": 13,
+   "verdes": 7,
+   "rojos": 4,
+   "nulos": 0,
+   "unidades": 2.16,
+   "resueltos_con_cuota": 11,
+   "prob_cuota": 5.909
+  },
   "STAKE REAL | JB APUESTAS": {
    "n": 12,
    "verdes": 5,
@@ -123,15 +132,6 @@
    "unidades": 0.65,
    "resueltos_con_cuota": 6,
    "prob_cuota": 4.446
-  },
-  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
-   "n": 11,
-   "verdes": 7,
-   "rojos": 4,
-   "nulos": 0,
-   "unidades": 2.16,
-   "resueltos_con_cuota": 11,
-   "prob_cuota": 5.909
   },
   "TipsPro": {
    "n": 9,
@@ -247,7 +247,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 58,
+   "n": 59,
    "verdes": 38,
    "rojos": 16,
    "nulos": 0,
@@ -300,6 +300,15 @@
    "resueltos_con_cuota": 7,
    "prob_cuota": 3.879
   },
+  "Total - Home Over 1.5": {
+   "n": 10,
+   "verdes": 4,
+   "rojos": 3,
+   "nulos": 0,
+   "unidades": 1.32,
+   "resueltos_con_cuota": 3,
+   "prob_cuota": 2.097
+  },
   "Both Teams Score Yes": {
    "n": 9,
    "verdes": 6,
@@ -308,15 +317,6 @@
    "unidades": 2.66,
    "resueltos_con_cuota": 6,
    "prob_cuota": 3.633
-  },
-  "Total - Home Over 1.5": {
-   "n": 9,
-   "verdes": 4,
-   "rojos": 3,
-   "nulos": 0,
-   "unidades": 1.32,
-   "resueltos_con_cuota": 3,
-   "prob_cuota": 2.097
   },
   "Goals Over/Under Over 3.0": {
    "n": 5,
@@ -1464,13 +1464,22 @@
  },
  "equipo": {
   "—": {
-   "n": 244,
+   "n": 245,
    "verdes": 59,
    "rojos": 27,
    "nulos": 0,
    "unidades": 11.62,
    "resueltos_con_cuota": 73,
    "prob_cuota": 46.8
+  },
+  "Almeria": {
+   "n": 8,
+   "verdes": 5,
+   "rojos": 2,
+   "nulos": 0,
+   "unidades": 0.53,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 3.116
   },
   "Bayern München": {
    "n": 8,
@@ -1489,15 +1498,6 @@
    "unidades": 3.79,
    "resueltos_con_cuota": 6,
    "prob_cuota": 3.808
-  },
-  "Almeria": {
-   "n": 7,
-   "verdes": 5,
-   "rojos": 2,
-   "nulos": 0,
-   "unidades": 0.53,
-   "resueltos_con_cuota": 5,
-   "prob_cuota": 3.116
   },
   "Spain": {
    "n": 7,
@@ -2130,7 +2130,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 226,
+   "n": 228,
    "verdes": 98,
    "rojos": 40,
    "nulos": 0,
@@ -2213,7 +2213,7 @@
    "prob_cuota": 47.341
   },
   ">2,20": {
-   "n": 85,
+   "n": 87,
    "verdes": 9,
    "rojos": 9,
    "nulos": 0,
@@ -2339,7 +2339,7 @@
    "prob_cuota": 6.251
   },
   "Segunda División": {
-   "n": 7,
+   "n": 9,
    "verdes": 5,
    "rojos": 2,
    "nulos": 0,
@@ -2411,7 +2411,7 @@
    "prob_cuota": 36.624
   },
   "local": {
-   "n": 93,
+   "n": 95,
    "verdes": 58,
    "rojos": 27,
    "nulos": 0,
@@ -2431,7 +2431,7 @@
  },
  "por_que": {
   "—": {
-   "n": 295,
+   "n": 297,
    "verdes": 91,
    "rojos": 53,
    "nulos": 0,
@@ -2505,7 +2505,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 359,
+   "n": 360,
    "verdes": 129,
    "rojos": 61,
    "nulos": 0,
@@ -2523,7 +2523,7 @@
    "prob_cuota": 5.591
   },
   "con valor": {
-   "n": 6,
+   "n": 7,
    "verdes": 5,
    "rojos": 1,
    "nulos": 0,
