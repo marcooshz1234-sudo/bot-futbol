@@ -230,7 +230,8 @@
   "prensa-1557514-0c3b802d": "2026-12-11T00:06",
   "prensa-1552851-73b6ccf9": "2026-12-11T00:06",
   "prensa-1550229-1373dec7": "2026-12-11T00:06",
-  "prensa-1550229-984a3f98": "2026-12-11T00:06"
+  "prensa-1550229-984a3f98": "2026-12-11T00:06",
+  "prensa-1570488-bdfde028": "2026-12-11T01:07"
  },
  "abiertos": [
   {
@@ -238,12 +239,20 @@
    "t": "⏰ No ha salido en threads ni instagram (23:30): 🔥 COMBI AUXERRE – TOULOUSE 🔥"
   },
   {
+   "clave": "repe-2026-12-11-1552847|Anytime Goal Scorer|Casper Tengstedt",
+   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2200-reto, loca-th-0400-x500)"
+  },
+  {
+   "clave": "repe-2026-12-11-1552847|Both Teams Score|Yes",
+   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2300-x100, loca-th-0030-x100)"
+  },
+  {
    "clave": "repe-2026-12-11-1550236|Player Fouls Committed|Patrizio Masini - 2",
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2230-tiros, loca-th-noche-2300-x100)"
   },
   {
-   "clave": "repe-2026-12-11-1552847|Anytime Goal Scorer|Casper Tengstedt",
-   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2200-reto, loca-th-0400-x500)"
+   "clave": "repe-2026-12-11-1575253|To Win Either Half|Home",
+   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2300-x100, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-11-1570486|Total - Away|Over 1.5",
@@ -254,40 +263,32 @@
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2300-x100, loca-th-1700-escudos)"
   },
   {
-   "clave": "repe-2026-12-11-1575253|To Win Either Half|Home",
-   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2300-x100, loca-th-0030-x100)"
-  },
-  {
-   "clave": "repe-2026-12-11-1552847|Both Teams Score|Yes",
-   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2300-x100, loca-th-0030-x100)"
+   "clave": "repe-2026-12-11-1552847|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2200-reto, loca-th-noche-2330-escudos)"
   },
   {
    "clave": "repe-2026-12-11-1575253|Match Winner|Home",
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2200-reto, loca-th-0100-x50)"
   },
   {
-   "clave": "repe-2026-12-11-1570486|Match Winner|Away",
-   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2300-x100, loca-th-1700-escudos)"
-  },
-  {
-   "clave": "repe-2026-12-11-1550236|Match Winner|Away",
-   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2200-reto, loca-th-1630-escudos)"
-  },
-  {
-   "clave": "repe-2026-12-11-1552847|Corners Over Under|Over 9",
+   "clave": "repe-2026-12-11-1552847|Double Chance|Home/Draw",
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-0200-x500, loca-th-0400-x500)"
-  },
-  {
-   "clave": "repe-2026-12-11-1552847|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2200-reto, loca-th-noche-2330-escudos)"
   },
   {
    "clave": "repe-2026-12-11-1570486|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2200-reto, loca-th-1700-escudos)"
   },
   {
-   "clave": "repe-2026-12-11-1552847|Double Chance|Home/Draw",
+   "clave": "repe-2026-12-11-1552847|Corners Over Under|Over 9",
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-0200-x500, loca-th-0400-x500)"
+  },
+  {
+   "clave": "repe-2026-12-11-1550236|Match Winner|Away",
+   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2200-reto, loca-th-1630-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-11-1570486|Match Winner|Away",
+   "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-x500, loca-th-noche-2300-x100, loca-th-1700-escudos)"
   },
   {
    "clave": "repe-2026-12-11-1552847|To Win Either Half|Home",
@@ -323,11 +324,11 @@
   },
   {
    "clave": "prensa-1575253-ce4c1a01",
-   "t": "📰 Hamburger SV–FC Schalke 04: «Hamburger SV-Schalke 04: seis bajas en cada equipo para el viernes» (Tu Futbolero) · tenemos 6 post(s) de este partido: ganadores-resto, combi-tres, loca-th-0100-x50, loca-th-0300-x50, loca-th-0400-x500, loca-th-0600-x100"
+   "t": "📰 Hamburger SV–FC Schalke 04: «Hamburger SV-Schalke 04: seis bajas en cada equipo para el viernes» (Tu Futbolero) · tenemos 5 post(s) de este partido: ganadores-resto, combi-tres, loca-th-0300-x50, loca-th-0400-x500, loca-th-0600-x100"
   },
   {
-   "clave": "prensa-1552847-d229f2c2",
-   "t": "📰 Auxerre–Toulouse: «Auxerre-Toulouse el viernes: el Auxerre llega con siete bajas» (Tu Futbolero) · tenemos 6 post(s) de este partido: ganadores-resto, loca-th-0100-x50, loca-th-0200-x500, loca-th-0300-x50, loca-th-0400-x500, loca-th-0600-x100"
+   "clave": "prensa-1570488-bdfde028",
+   "t": "📰 Levante–Alaves: «Comunicado oficial del Levante UD sobre la lesión de Manu Sánchez» (Superdeporte) · tenemos 1 post(s) de este partido: combi-500"
   },
   {
    "clave": "regla-formato-2026-12-12-picks-manana",
@@ -338,8 +339,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-11T00:56",
+ "revisado": "2026-12-11T01:07",
  "historial": [
+  {
+   "hora": "2026-12-11T01:07",
+   "t": "📰 Levante–Alaves: «Comunicado oficial del Levante UD sobre la lesión de Manu Sánchez» (Superdeporte) · tenemos 1 post(s) de este partido: combi-500",
+   "k": "prensa-1570488-bdfde028"
+  },
   {
    "hora": "2026-12-11T00:06",
    "t": "🔁 11/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x50, loca-th-noche-2200-reto, loca-th-0400-x500)",
@@ -634,11 +640,6 @@
    "hora": "2026-12-10T08:05",
    "t": "🔁 10/12: el mismo pronóstico en 3 posts (loca-th-1140-x50, loca-th-1900-x100, loca-th-1920-x50)",
    "k": "repe-2026-12-10-1636281|To Win Either Half|Away"
-  },
-  {
-   "hora": "2026-12-10T08:05",
-   "t": "📰 Lyon–Union St. Gilloise: «Lyon vs Union Saint-Gilloise: hora, canal de TV, forma, cara a cara y lesiones | Europa League | All Football» (懂球帝) · tenemos 9 post(s) de este partido: loca-th-1400-x100, loca-th-1520-lista-corners, loca-th-1720-x500, loca-th-1840-lista-corners, loca-th-1900-x100, pick-seguro-9, loca-th-2000-x500, loca-th-0920-x100, loca-th-1920-x50",
-   "k": "prensa-1636292-dc10bee2"
   }
  ]
 }
