@@ -26620,9 +26620,92 @@
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
    }
-  ]
+  ],
+  "1608410": [],
+  "1550233": [
+   {
+    "equipo": 867,
+    "jugador": "M. Berisha",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 867,
+    "jugador": "O. Gandelman",
+    "tipo": "Missing Fixture",
+    "motivo": "Back Injury"
+   },
+   {
+    "equipo": 867,
+    "jugador": "K. Gaspar",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 867,
+    "jugador": "I. Ilic",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 867,
+    "jugador": "M. Kaba",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 867,
+    "jugador": "T. Oliveira",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 867,
+    "jugador": "S. Pierotti",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 488,
+    "jugador": "V. Adzic",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 488,
+    "jugador": "D. Boloca",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 488,
+    "jugador": "K. Bowie",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 488,
+    "jugador": "I. Kone",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Leg"
+   },
+   {
+    "equipo": 488,
+    "jugador": "F. Leysen",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 488,
+    "jugador": "S. Turati",
+    "tipo": "Missing Fixture",
+    "motivo": "Head Injury"
+   }
+  ],
+  "1608408": [],
+  "1608401": []
  },
- "ultima": "2026-12-11T11:28:09.483545+01:00",
+ "ultima": "2026-12-11T12:01:10.984983+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
