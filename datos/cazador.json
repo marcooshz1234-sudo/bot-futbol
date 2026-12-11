@@ -85,9 +85,21 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [],
+ "top": [
+  {
+   "local": "Lumezzane",
+   "visitante": "Treviso",
+   "inicio": "2026-12-12T14:30",
+   "texto": "Ambos marcan en Lumezzane–Treviso",
+   "cuota": 1.83,
+   "justa": 1.85,
+   "ev": -0.011,
+   "fuente": "las otras casas",
+   "edad_h": 3.8
+  }
+ ],
  "ultima": {
-  "hora": "2026-12-11T08:08",
+  "hora": "2026-12-11T08:36",
   "revisadas": 0,
   "mejor": null
  },
