@@ -8071,45 +8071,187 @@
     }
   },
   {
-    "id": "2026-12-11-verde-auto-2026-12-11-pick-claude-hamburgo-mas25",
-    "fecha": "2026-12-11T21:44",
-    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Más de 2,5 goles\n\n📈 Cuota @1,80",
-    "foto": "publicaciones/media/2026-12-11-verde-auto-2026-12-11-pick-claude-hamburgo-mas25.tarjeta.jpg",
-    "origen": "bot",
+    "id": "2026-12-12-pick-claude-ambos-dortmund",
+    "fecha": "2026-12-12T12:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇩🇪 Borussia Dortmund – FC Augsburg · 15:30\n\n🍀 Ambos marcan @1,50\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1575250|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "foto": null,
+    "origen": "claude",
     "directo": true,
-    "facebook": "foto",
-    "resultado": "verde",
-    "verde_de": "2026-12-11-pick-claude-hamburgo-mas25",
     "solo_en": [
       "telegram"
-    ]
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
+    "prob_estimada": 0.78
   },
   {
-    "id": "2026-12-11-verde-auto-2026-12-11-pick-claude-masini",
-    "fecha": "2026-12-11T21:54",
-    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Patrizio Masini (Frosinone): 2 o más faltas\n\n📈 Cuota @1,67\n\nSeguimos sumando 📈",
-    "foto": "publicaciones/media/2026-12-11-verde-auto-2026-12-11-pick-claude-masini.tarjeta.jpg",
-    "origen": "bot",
+    "id": "2026-12-12-pick-claude-doble-marcan",
+    "fecha": "2026-12-12T12:45",
+    "texto": "Pick de hoy, con datos detrás 📊\n\nDoble del día, dos que vemos muy claros 🍀\n\n🇪🇸 Levante – Alavés · 14:00 → Alavés marca @1,28\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Manchester City – Chelsea · 18:30 → Chelsea marca @1,36\n\n🍀 Cuota total @1,74\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1570488|Total - Away|Over 0.5",
+      "1557515|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.28,
+      1.36
+    ],
+    "foto": null,
+    "origen": "claude",
     "directo": true,
-    "facebook": "foto",
-    "resultado": "verde",
-    "verde_de": "2026-12-11-pick-claude-masini",
     "solo_en": [
       "telegram"
-    ]
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
+    "prob_estimada": 0.75
   },
   {
-    "id": "2026-12-11-verde-auto-2026-12-11-loca-th-noche-2230-tiros",
-    "fecha": "2026-12-11T21:44",
-    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Patrizio Masini comete 2+ faltas\n✅ Ilario Monterisi comete 2+ faltas\n✅ Fares Ghedjemis: 3+ tiros\n\n📈 Cuota @3,18 aprox.",
-    "foto": "publicaciones/media/2026-12-11-verde-auto-2026-12-11-loca-th-noche-2230-tiros.tarjeta.jpg",
-    "origen": "bot",
+    "id": "2026-12-12-pick-claude-parisfc-corners",
+    "fecha": "2026-12-12T14:15",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇫🇷 Paris Saint Germain – Paris FC · 17:15\n\n🍀 Paris FC saca 3 o más córners @1,73\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1552852|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.73
+    ],
+    "foto": null,
+    "origen": "claude",
     "directo": true,
-    "facebook": "foto",
-    "resultado": "verde",
-    "verde_de": "2026-12-11-loca-th-noche-2230-tiros",
     "solo_en": [
-      "threads"
-    ]
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
+    "prob_estimada": 0.78
+  },
+  {
+    "id": "2026-12-12-pick-claude-leesmelou",
+    "fecha": "2026-12-12T16:00",
+    "texto": "Con la alineación confirmada ✅\n\n🇫🇷 Paris Saint Germain – Paris FC · 17:15\n\n🍀 Pierre Lees-Melou (Paris FC): 1 o más tiros @1,44\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1552852|Away Player Shots|Pierre Lees-Melou - 1"
+    ],
+    "cuotas": [
+      1.44
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
+    "prob_estimada": 0.84
+  },
+  {
+    "id": "2026-12-12-pick-claude-frankfurt",
+    "fecha": "2026-12-12T15:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇩🇪 Borussia Mönchengladbach – Eintracht Frankfurt · 18:30\n\n🍀 Eintracht Frankfurt o empate @1,40\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1575249|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
+    "prob_estimada": 0.78
+  },
+  {
+    "id": "2026-12-13-pick-claude-tarrega",
+    "fecha": "2026-12-13T12:45",
+    "texto": "Con la alineación confirmada ✅\n\n🇪🇸 Atlético de Madrid – Valencia · 14:00\n\n🍀 César Tárrega (Valencia): 1 o más faltas @1,40\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1570483|Player Fouls Committed|Cesar Tarrega - 1"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
+    "prob_estimada": 0.85
+  },
+  {
+    "id": "2026-12-13-pick-claude-doble-gol1t",
+    "fecha": "2026-12-13T12:30",
+    "texto": "Pick de hoy, con datos detrás 📊\n\nDoble del día, dos que vemos muy claros 🍀\n\n🇩🇪 Mainz – Friburgo · 15:30 → Gol en la 1.ª parte @1,33\n🇫🇷 Rennes – Mónaco · 17:15 → Gol en la 1.ª parte @1,28\n\n🍀 Cuota total @1,70\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1575252|Goals Over/Under First Half|Over 0.5",
+      "1552853|Goals Over/Under First Half|Over 0.5"
+    ],
+    "cuotas": [
+      1.33,
+      1.28
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
+    "prob_estimada": 0.78
+  },
+  {
+    "id": "2026-12-13-pick-claude-bournemouth",
+    "fecha": "2026-12-13T12:15",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal – Bournemouth · 15:00\n\n🍀 Bournemouth marca @1,57\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1557507|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.57
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
+    "prob_estimada": 0.78
+  },
+  {
+    "id": "2026-12-13-pick-claude-quansah",
+    "fecha": "2026-12-13T18:15",
+    "texto": "Con la alineación confirmada ✅\n\n🇩🇪 Werder Bremen – Bayer Leverkusen · 19:30\n\n🍀 Jarell Quansah (Leverkusen): 1 o más tiros @1,67\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1575255|Away Player Shots|Jarell Quansah - 1"
+    ],
+    "cuotas": [
+      1.67
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
+    "prob_estimada": 0.86
   }
 ]

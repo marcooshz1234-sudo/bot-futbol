@@ -18,14 +18,14 @@ class SistemaPicks(unittest.TestCase):
         self.assertFalse(SP.evaluar("1|Match Winner|Home", 1.36, 0.78)["ok"])             # ventaja 4 < 5
 
     def test_duros(self):
-        self.assertFalse(SP.evaluar("1|Player Fouls Committed|Patrizio Masini - 2", 1.67, 0.80)["ok"])   # < 82 %
+        self.assertFalse(SP.evaluar("1|Player Fouls Committed|Patrizio Masini - 2", 1.67, 0.76)["ok"])   # < 78 %
         self.assertTrue(SP.evaluar("1|Player Fouls Committed|Patrizio Masini - 2", 1.67, 0.83)["ok"])
         self.assertFalse(SP.evaluar("1|Goals Over/Under|Over 2.5", 1.80, 0.60)["ok"])
         self.assertTrue(SP.evaluar("1|Goals Over/Under|Over 1.5", 1.36, 0.85)["ok"])     # +1,5 es normal
 
     def test_prohibidos(self):
-        for s in ("1|Both Teams Score|Yes", "1|Total - Home|Under 1.5", "1|Cards Over/Under|Over 3.5",
-                  "1|Goals Over/Under First Half|Over 0.5"):
+        for s in ("1|Both Teams Score|No", "1|Total - Home|Under 1.5", "1|Cards Over/Under|Over 3.5",
+                  "1|Goals Over/Under First Half|Under 1.5"):
             self.assertEqual(SP.evaluar(s, 1.50, 0.95)["clase"], "prohibido", s)
             self.assertFalse(SP.evaluar(s, 1.50, 0.95)["ok"], s)
 
@@ -59,9 +59,9 @@ class MinimoDiario(unittest.TestCase):
         return {"id": f"2026-12-14-pick-seguro-{i}", "_auto": True, "sel": [sel], "cuotas": [cuota], "prob_estimada": prob}
 
     def test_minimos(self):
-        self.assertEqual(SP.minimo_dia("2026-12-14"), 3)   # lunes
-        self.assertEqual(SP.minimo_dia("2026-12-12"), 5)   # sábado
-        self.assertEqual(SP.minimo_dia("2026-12-13"), 5)   # domingo
+        self.assertEqual(SP.minimo_dia("2026-12-14"), 4)   # lunes
+        self.assertEqual(SP.minimo_dia("2026-12-12"), 4)   # sábado
+        self.assertEqual(SP.minimo_dia("2026-12-13"), 4)   # domingo
 
     def test_completa_hasta_el_minimo(self):
         posts = [self.post(1, "1|Total - Home|Over 0.5", 1.40, 0.82),      # pasa
@@ -71,14 +71,14 @@ class MinimoDiario(unittest.TestCase):
                  self.post(5, "5|Both Teams Score|Yes", 1.50, 0.90)]        # prohibido, nunca
         plan = SP.plan_dia("2026-12-14", posts)
         self.assertEqual(plan["2026-12-14-pick-seguro-1"][0], "sale")
-        self.assertEqual(plan["2026-12-14-pick-seguro-3"][0], "menor")
+        self.assertEqual(plan["2026-12-14-pick-seguro-3"][0], "no")      # 21:42: ya hay 2 de goles
         self.assertEqual(plan["2026-12-14-pick-seguro-2"][0], "menor")
-        self.assertEqual(plan["2026-12-14-pick-seguro-4"][0], "no")
-        self.assertEqual(plan["2026-12-14-pick-seguro-5"][0], "no")
+        self.assertEqual(plan["2026-12-14-pick-seguro-4"][0], "menor")
+        self.assertEqual(plan["2026-12-14-pick-seguro-5"][0], "sale")    # 21:42: ambos marcan sí vuelve
 
     def test_los_manuales_cuentan(self):
         posts = [self.post(2, "2|Match Winner|Home", 1.60, 0.70)]
-        self.assertEqual(SP.plan_dia("2026-12-14", posts, n_manuales=3)["2026-12-14-pick-seguro-2"][0], "no")
+        self.assertEqual(SP.plan_dia("2026-12-14", posts, n_manuales=4)["2026-12-14-pick-seguro-2"][0], "no")
 
     def test_etiqueta(self):
         self.assertTrue(SP.con_etiqueta("Pick").startswith("🟡 Pick de menor confianza"))
@@ -91,8 +91,8 @@ class Muestra(unittest.TestCase):
     """11/12: con menos de 10 partidos −5 puntos y con menos de 8 −10 (un 7/7 ya no pasa solo); un jugador, una cosa."""
 
     def test_penaliza_muestra(self):
-        self.assertAlmostEqual(SP.prob_bot({"fuerza": 0.85, "detalle": "Dayot Upamecano 7/7"}), 0.75)
-        self.assertAlmostEqual(SP.prob_bot({"fuerza": 0.86, "detalle": "Jarell Quansah 8/8"}), 0.81)
+        self.assertAlmostEqual(SP.prob_bot({"fuerza": 0.85, "detalle": "Dayot Upamecano 7/7"}), 0.85)
+        self.assertAlmostEqual(SP.prob_bot({"fuerza": 0.86, "detalle": "Jarell Quansah 8/8"}), 0.86)
         self.assertAlmostEqual(SP.prob_bot({"fuerza": 0.80, "detalle": "A 9/10 · B 8/10"}), 0.80)
 
     def test_mismo_jugador(self):

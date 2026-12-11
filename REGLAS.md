@@ -12,6 +12,21 @@
 ---
 
 ## ⭐ SISTEMA DE PICKS DE TELEGRAM (11/12, Marcos: «ORDEN_CLAUDE_SISTEMA_PICKS») — manda sobre cualquier norma de volumen de abajo
+
+### 🔄 REAJUSTE 11/12 21:42 (Marcos: «sí») — manda sobre lo de debajo
+| Regla | Ahora |
+|---|---|
+| Picks al día | **4-5** (mínimo 4, máximo 5; los manuales cuentan) |
+| Variedad | **como mucho 2 del mismo tipo** al día: resultado · goles · córners · faltas · tiros |
+| Listón equipo | 75 % y ventaja ≥ 5 puntos sobre 1/cuota |
+| Listón jugador (y +2,5 goles) | **78 %** (antes 82) y ventaja ≥ 8; castigo de muestra solo con < 6 partidos (−5) |
+| Cuota | 1,40-1,80 suelto; **1,25-1,40 solo en doble** de 2 buenos de partidos distintos |
+| Vuelven | **Ambos marcan SÍ** y **gol en la 1.ª parte (+0,5)** |
+| Siguen fuera | «menos de» (Under), ambos marcan NO, resto de mercados de 1.ª parte/descanso, tarjetas, paradas |
+| Jugador | solo con el once confirmado (~70 min antes); si no es titular, entra el siguiente de otro tipo |
+| Por partido | máx 2 picks y nunca dos de la misma familia; el mismo jugador, una sola cosa |
+| Texto | sin la línea «📊 Historial…» en los picks nuevos |
+
 Texto completo: `docs_internos/ORDEN_SISTEMA_PICKS_11dic.md`. Resumen:
 - 🎯 **Lo que manda es el % de acierto, no el volumen.** Mejor 1 pick que acierte que 4-5 que fallen. Nunca se rellena; si no hay valor, se dice y sale solo la escalera.
 - 🤖 **Listón:** probabilidad estimada ≥ 75 % (11/12 13:24, Marcos: «más de un 75 % yo creo que está bien»; la orden decía 78) y ventaja ≥ 5 puntos sobre 1/cuota de bet365; cuota 1,35-1,80. Faltas y remates de jugador y «más de 2,5 goles»: ≥ 82 % y ventaja ≥ 8. Fuera: ambos marcan, «menos de», descanso, tarjetas del partido, paradas. (sistema_picks.py, al publicar los picks del bot desde el 12/12; test_sistema_picks_11dic)

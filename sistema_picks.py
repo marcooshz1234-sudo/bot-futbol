@@ -20,9 +20,11 @@ from bot import DATOS, EXTRA, MADRID, leer
 
 LISTON = 0.75   # 11/12 13:24 (Marcos: «más de un 75 % yo creo que está bien»); la orden decía 78
 VENTAJA = 0.05
-LISTON_DURO = 0.82
+LISTON_DURO = 0.78   # 11/12 21:42 (Marcos): antes 82
 VENTAJA_DURA = 0.08
-CUOTA = (1.35, 1.80)
+CUOTA = (1.25, 1.80)   # 11/12 21:42: de 1,25 a 1,40 solo en doble
+MAX_DIA = 5             # 11/12 21:42 (Marcos: «con 4 o 5 me vale»)
+MAX_POR_TIPO = 2        # variedad: como mucho 2 del mismo tipo al día
 MAX_POR_PARTIDO = 2
 CALIBRACION = DATOS / "calibracion_tg.json"
 
@@ -30,6 +32,10 @@ CALIBRACION = DATOS / "calibracion_tg.json"
 def clase(mercado, opcion):
     """'prohibido' | 'duro' (listón 82 % y ventaja 8) | 'normal'."""
     m, o = str(mercado), str(opcion)
+    if m == "Both Teams Score" and o == "Yes":
+        return "normal"        # 11/12 21:42: ambos marcan sí, vuelve
+    if "First Half" in m and o == "Over 0.5":
+        return "normal"        # 11/12 21:42: gol en la 1.ª parte, vuelve
     if (m == "Both Teams Score" or "Both Teams" in m or o.startswith("Under") or "First Half" in m
             or "1st Half" in m or "Half Time" in m or "HT" == m or "Card" in m or "Saves" in m or o in ("No",)):
         return "prohibido"
@@ -49,7 +55,7 @@ def familia(mercado, opcion=""):
     m = str(mercado)
     if "Player" in m:
         return "jugador:faltas" if "Foul" in m else "jugador:tiros"
-    if m in ("Goals Over/Under", "Total - Home", "Total - Away", "Both Teams Score"):
+    if m in ("Goals Over/Under", "Total - Home", "Total - Away", "Both Teams Score") or m.startswith("Goals"):
         return "goles"
     if m in ("Match Winner", "Double Chance", "To Win Either Half", "Asian Handicap", "Win Both Halves"):
         return "resultado"
@@ -86,9 +92,7 @@ def prob_bot(p):
     con menos de 8 −10. Así un 7/7 de un jugador (85 %) baja a 75 % y no pasa solo por tener pocos partidos."""
     f = float(p.get("fuerza") or p.get("prob_aprendida") or 0)
     n = muestra(p.get("detalle"))
-    if n is not None and n < 8:
-        f -= 0.10
-    elif n is not None and n < 10:
+    if n is not None and n < 6:   # 11/12 21:42: solo castiga con menos de 6 partidos
         f -= 0.05
     return round(f, 3)
 
@@ -196,7 +200,7 @@ def apuntar(p, ahora=None):
 # Mínimo de picks sueltos en Telegram (los del bot + los puestos a mano; la escalera no cuenta): entre semana 3, sábado
 # y domingo 5. Primero salen los que pasan el listón; si no llegan, se completa con los siguientes mejores (nunca
 # prohibidos, con cuota 1,35-1,80 y sin chocar por partido), marcados como «menor confianza».
-MINIMO = {"semana": 3, "finde": 5}
+MINIMO = {"semana": 4, "finde": 4}   # 11/12 21:42: 4-5 al día
 ETIQUETA = "🟡 Pick de menor confianza"
 
 
@@ -212,13 +216,22 @@ def plan_dia(dia, posts, ya_sels=(), n_manuales=0):
         ev = evaluar_post(p)
         evs.append((p, ev))
     plan, usadas = {}, list(ya_sels)
+    tipos = {}
+    def tipo(post):
+        s = str((post.get("sel") or ["||"])[0]).split("|")
+        return familia(s[1] if len(s) > 1 else "", s[2] if len(s) > 2 else "")
+    def lleno(post):   # 11/12 21:42: máximo 5 al día y como mucho 2 del mismo tipo
+        hay = n_manuales + sum(1 for v in plan.values() if v[0] in ("sale", "menor")) - sum(1 for v in plan.values() if v[0] == "doble") / 2
+        return hay >= MAX_DIA or tipos.get(tipo(post), 0) >= MAX_POR_TIPO
     buenos = sorted([(p, e) for p, e in evs if e.get("ok")], key=lambda x: -(x[1].get("prob") or 0))
     for p, e in buenos:
-        mot = correlacion(p, usadas)
+        mot = correlacion(p, usadas) or ("ya hay 5 en el día o 2 de ese tipo" if lleno(p) else None)
         if mot:
             plan[p["id"]] = ("no", mot)
             continue
         plan[p["id"]] = ("sale", None)
+        if _cuota(p) >= CUOTA_DOBLE:   # los de la doble no gastan tipo
+            tipos[tipo(p)] = tipos.get(tipo(p), 0) + 1
         usadas += list(p.get("sel") or [])
     # 11/12 13:24: los buenos de menos de 1,40 van de dos en dos (doble); el que no tiene pareja no sale
     ok_posts = [p for p, _ in evs if plan.get(p["id"], ("",))[0] == "sale"]
@@ -233,9 +246,10 @@ def plan_dia(dia, posts, ya_sels=(), n_manuales=0):
     for p, e in resto:
         rellenable = (e.get("clase") != "prohibido" and e.get("prob") is not None and "cuota" not in (e.get("motivo") or "")
                       and _cuota(p) >= CUOTA_DOBLE)
-        mot = correlacion(p, usadas)
+        mot = correlacion(p, usadas) or ("ya hay 5 en el día o 2 de ese tipo" if lleno(p) else None)
         if falta > 0 and rellenable and not mot:
             plan[p["id"]] = ("menor", None)
+            tipos[tipo(p)] = tipos.get(tipo(p), 0) + 1
             usadas += list(p.get("sel") or [])
             falta -= 1
         else:
