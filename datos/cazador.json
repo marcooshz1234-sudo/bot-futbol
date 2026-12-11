@@ -98,17 +98,6 @@
    "edad_h": 0.0
   },
   {
-   "local": "Corvinul Hunedoara",
-   "visitante": "FC Botosani",
-   "inicio": "2026-12-12T16:00",
-   "texto": "FC Botosani o empate",
-   "cuota": 2.15,
-   "justa": 2.19,
-   "ev": -0.018,
-   "fuente": "las otras casas",
-   "edad_h": 0.7
-  },
-  {
    "local": "Ospitaletto",
    "visitante": "Giana Erminio",
    "inicio": "2026-12-12T17:30",
@@ -117,11 +106,22 @@
    "justa": 2.14,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 0.7
+   "edad_h": 1.1
+  },
+  {
+   "local": "Corvinul Hunedoara",
+   "visitante": "FC Botosani",
+   "inicio": "2026-12-12T16:00",
+   "texto": "FC Botosani o empate",
+   "cuota": 2.15,
+   "justa": 2.19,
+   "ev": -0.018,
+   "fuente": "las otras casas",
+   "edad_h": 1.1
   }
  ],
  "ultima": {
-  "hora": "2026-12-11T17:30",
+  "hora": "2026-12-11T17:51",
   "revisadas": 0,
   "mejor": null
  },
