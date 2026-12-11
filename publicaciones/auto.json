@@ -30973,5 +30973,1085 @@
     "cuotas": [
       1.44
     ]
+  },
+  {
+    "id": "2026-12-12-loca-th-0020-x100",
+    "fecha": "2026-12-12T00:20",
+    "texto": "🎰 COMBI POR 31,12 🎰\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRENTFORD · 16:00\n✅ Ambos marcan\n✅ Brentford gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 IPSWICH – NEWCASTLE · 16:00\n✅ Ambos marcan\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – LEEDS · 16:00\n✅ Jayden Bogle comete 2+ faltas\n\n🇪🇸 VILLARREAL – RAYO · 16:15\n✅ Jorge De Frutos: 2+ tiros\n\n🇪🇸 MÁLAGA – BARCELONA · 18:30\n✅ Málaga marca\n\n🇩🇪 BORUSSIA – EINTRACHT · 18:30\n✅ Eintracht marca 2+\n\n💰 CUOTA 31,12 aprox. · 10€ → 311€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1557511|Both Teams Score|Yes",
+      "1557511|To Win Either Half|Away",
+      "1557513|Both Teams Score|Yes",
+      "1557514|Player Fouls Committed|Jayden Bogle - 2",
+      "1570492|Away Player Shots|Jorge De Frutos - 2",
+      "1570489|Total - Home|Over 0.5",
+      "1575249|Total - Away|Over 1.5"
+    ],
+    "cuotas": [
+      1.62,
+      1.67,
+      1.62,
+      1.62,
+      1.67,
+      1.73,
+      1.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 31.12,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-0040-ganaambos",
+    "fecha": "2026-12-12T00:40",
+    "texto": "👑⚽ GANA Y AMBOS MARCAN 👑⚽\n\n🇪🇸 LEVANTE – ALAVES · 14:00\n✅ Gana Alaves y ambos marcan\n\n🇪🇸 MÁLAGA – BARCELONA · 18:30\n✅ Gana Barcelona y ambos marcan\n\n🇩🇪 BORUSSIA – EINTRACHT · 18:30\n✅ Gana Eintracht y ambos marcan\n\n🇫🇷 NICE – LENS · 20:45\n✅ Gana Nice y ambos marcan\n\n💰 CUOTA 125 · 10€ → 1.254€\n\n🔥 Goles y victoria: así nos gusta 🔥",
+    "sel": [
+      "1570488|Results/Both Teams Score|Away/Yes",
+      "1570489|Results/Both Teams Score|Away/Yes",
+      "1575249|Results/Both Teams Score|Away/Yes",
+      "1552851|Results/Both Teams Score|Home/Yes"
+    ],
+    "cuotas": [
+      4.75,
+      2.2,
+      3.2,
+      3.75
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 125.0,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "ganadores_img": {
+      "titulo": "GANA Y AMBOS MARCAN",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/542.png",
+          "nombre": "Alaves",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/529.png",
+          "nombre": "Barcelona",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        },
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/169.png",
+          "nombre": "Eintracht Frankfurt",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/84.png",
+          "nombre": "Nice",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
+  },
+  {
+    "id": "2026-12-12-loca-th-0100-lista-ambos",
+    "fecha": "2026-12-12T01:00",
+    "texto": "⚽ AMBOS MARCAN HOY ⚽\n\n🇪🇸 LEVANTE – ALAVES · 14:00\n✅ Ambos marcan @1,70\n\n🇩🇪 DORTMUND – FC AUGSBURG · 15:30\n✅ Ambos marcan @1,50\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 IPSWICH – NEWCASTLE · 16:00\n✅ Ambos marcan @1,62\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRENTFORD · 16:00\n✅ Ambos marcan @1,62\n\n🇪🇸 MÁLAGA – BARCELONA · 18:30\n✅ Ambos marcan @1,80\n\n🇫🇷 NICE – LENS · 20:45\n✅ Ambos marcan @1,50\n\n🇫🇷 LE HAVRE – LE MANS · 20:45\n✅ Ambos marcan @1,67\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1570488|Both Teams Score|Yes",
+      "1575250|Both Teams Score|Yes",
+      "1557511|Both Teams Score|Yes",
+      "1557513|Both Teams Score|Yes",
+      "1570489|Both Teams Score|Yes",
+      "1552849|Both Teams Score|Yes",
+      "1552851|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.7,
+      1.5,
+      1.62,
+      1.62,
+      1.8,
+      1.67,
+      1.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-0200-duelo",
+    "fecha": "2026-12-12T02:00",
+    "texto": "🥊 EL DUELO DE TIROS 🥊\n\n⭐ 1. FC Köln vs RB Leipzig · 15:30\n\n🎳 Said El Mala: 3+ tiros (1. FC Köln)\n🎳 Brajan Gruda: 2+ tiros (RB Leipzig)\n\n🎯 CUOTA 2,11 aprox. 💎 · 10€ → 21,10€\n\n👇 ¿Quién dispara más? 👇",
+    "sel": [
+      "1575254|Home Player Shots|Said El Mala - 3",
+      "1575254|Away Player Shots|Brajan Gruda - 2"
+    ],
+    "cuotas": [
+      1.44,
+      1.44
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 2.11,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-12-loca-th-0300-x50",
+    "fecha": "2026-12-12T03:00",
+    "texto": "🤑 LA DE x38,39 🤑\n\n🇩🇪 DORTMUND – FC AUGSBURG · 15:30\n✅ +1,5 goles en la 2ª parte\n✅ Ambos marcan\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRENTFORD · 16:00\n✅ Brentford gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – LEEDS · 16:00\n✅ Leeds o empate\n\n🇩🇪 BORUSSIA – EINTRACHT · 18:30\n✅ Wael Mohya: 2+ tiros\n\n🇮🇹 COMO – BOLOGNA · 20:45\n✅ Bologna marca\n\n🇫🇷 ANGERS – STRASBOURG · 20:45\n✅ Samir El Mourabet: 1+ tiros\n\n🇫🇷 STADE – ESTAC TROYES · 20:45\n✅ Gana el Stade\n\n💰 CUOTA 38,39 aprox. · 10€ → 384€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575250|Goals Over/Under - Second Half|Over 1.5",
+      "1575250|Both Teams Score|Yes",
+      "1557511|To Win Either Half|Away",
+      "1557514|Double Chance|Draw/Away",
+      "1575249|Home Player Shots|Wael Mohya - 2",
+      "1550229|Total - Away|Over 0.5",
+      "1552846|Away Player Shots|Samir El Mourabet - 1",
+      "1552848|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.57,
+      1.5,
+      1.67,
+      1.8,
+      1.53,
+      1.57,
+      1.53,
+      1.75
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 38.39,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-0400-hora",
+    "fecha": "2026-12-12T04:00",
+    "texto": "⏰ TODO A LAS 20:45 ⏰\n\n🇫🇷 NICE – LENS · 20:45\n✅ Matthieu Udol: 2+ tiros\n\n🇮🇹 COMO – BOLOGNA · 20:45\n✅ Jens Odgaard: 2+ tiros\n\n🇫🇷 LE HAVRE – LE MANS · 20:45\n✅ Daouda Traore: 1+ tiros\n\n🇫🇷 STADE – ESTAC TROYES · 20:45\n✅ Stade gana una parte\n\n🇫🇷 ANGERS – STRASBOURG · 20:45\n✅ Samir El Mourabet: 1+ tiros\n\n💰 CUOTA 10,33 · 10€ → 103€\n\n⏳ Todo se decide a la vez 🔥",
+    "sel": [
+      "1550229|Away Player Shots|Jens Odgaard - 2",
+      "1552846|Away Player Shots|Samir El Mourabet - 1",
+      "1552848|To Win Either Half|Home",
+      "1552849|Away Player Shots|Daouda Traore - 1",
+      "1552851|Away Player Shots|Matthieu Udol - 2"
+    ],
+    "cuotas": [
+      1.83,
+      1.53,
+      1.4,
+      1.44,
+      1.83
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 10.33,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-0500-tapados",
+    "fecha": "2026-12-12T05:00",
+    "texto": "🕵️ LA DE LOS TAPADOS 🕵️\n\nHoy vamos con los que nadie ve 👀\n\n🇩🇪 1. FC KÖLN – RB LEIPZIG · 15:30\n✅ 1. FC Köln o empate @1,91\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRENTFORD · 16:00\n✅ Fulham o empate @1,62\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – LEEDS · 16:00\n✅ Leeds o empate @1,80\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. CITY – CHELSEA · 18:30\n✅ Chelsea o empate @2,25\n\n💰 CUOTA 12,53 · 10€ → 125€\n\n🤫 Si sale esta, nos retiramos 🤫",
+    "sel": [
+      "1575254|Double Chance|Home/Draw",
+      "1557511|Double Chance|Home/Draw",
+      "1557514|Double Chance|Draw/Away",
+      "1557515|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.91,
+      1.62,
+      1.8,
+      2.25
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 12.53,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "ganadores_img": {
+      "titulo": "LA DE LOS TAPADOS",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/192.png",
+          "nombre": "1. FC Köln",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/36.png",
+          "nombre": "Fulham",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/63.png",
+          "nombre": "Leeds",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/49.png",
+          "nombre": "Chelsea",
+          "pick": "O EMPATE",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
+  },
+  {
+    "id": "2026-12-12-loca-th-0600-x500",
+    "fecha": "2026-12-12T06:00",
+    "texto": "💰🚀 COMBI x148 💰🚀\n\n🇩🇪 DORTMUND – FC AUGSBURG · 15:30\n✅ Anton Kade: 3+ tiros\n\n🇩🇪 1. FC KÖLN – RB LEIPZIG · 15:30\n✅ 1. FC Köln gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRENTFORD · 16:00\n✅ Fulham gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – LEEDS · 16:00\n✅ Leeds o empate\n\n🇮🇹 LECCE – SASSUOLO · 18:00\n✅ +1,5 goles en la 2ª parte\n\n🇮🇹 COMO – BOLOGNA · 20:45\n✅ Jens Odgaard: 2+ tiros\n\n🇫🇷 NICE – LENS · 20:45\n✅ Nice marca 2+\n✅ Gana el Nice\n\n💰 CUOTA 148 aprox. · 10€ → 1.481€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1575250|Away Player Shots|Anton Kade - 3",
+      "1575254|To Win Either Half|Home",
+      "1557511|To Win Either Half|Home",
+      "1557514|Double Chance|Draw/Away",
+      "1550233|Goals Over/Under - Second Half|Over 1.5",
+      "1550229|Away Player Shots|Jens Odgaard - 2",
+      "1552851|Total - Home|Over 1.5",
+      "1552851|Match Winner|Home"
+    ],
+    "cuotas": [
+      2.1,
+      2.1,
+      1.91,
+      1.8,
+      1.91,
+      1.83,
+      1.83,
+      2.3
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 148.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-12-loca-th-0700-lista-corners",
+    "fecha": "2026-12-12T07:00",
+    "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n🇩🇪 SC PADERBORN 07 – SV ELVERSBERG · 15:30\n✅ SV Elversberg +4,5 córners @1,73\n\n🇩🇪 DORTMUND – FC AUGSBURG · 15:30\n✅ FC Augsburg +2,5 córners @1,62\n\n🇩🇪 1. FC KÖLN – RB LEIPZIG · 15:30\n✅ RB Leipzig más córners @1,62\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 IPSWICH – NEWCASTLE · 16:00\n✅ Newcastle más córners @1,62\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – LEEDS · 16:00\n✅ Leeds +3,5 córners @1,80\n\n🇪🇸 VILLARREAL – RAYO · 16:15\n✅ Rayo +3,5 córners @1,73\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1575250|Away Corners Over/Under|Over 2.5",
+      "1575254|Corners 1x2|Away",
+      "1575256|Away Corners Over/Under|Over 4.5",
+      "1557513|Corners 1x2|Away",
+      "1557514|Away Corners Over/Under|Over 3.5",
+      "1570492|Away Corners Over/Under|Over 3.5"
+    ],
+    "cuotas": [
+      1.62,
+      1.62,
+      1.73,
+      1.62,
+      1.8,
+      1.73
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-0800-empates",
+    "fecha": "2026-12-12T08:00",
+    "texto": "🤝 LA COMBI DE LOS EMPATES 🤝\n\n🇪🇸 LEVANTE – ALAVES · 14:00\n✅ Empate @3,40\n\n🇩🇪 1. FC KÖLN – RB LEIPZIG · 15:30\n✅ Empate @4,10\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRENTFORD · 16:00\n✅ Empate @3,50\n\n💰 CUOTA 48,79 · 10€ → 488€\n\n😮‍💨 Para valientes 😮‍💨",
+    "sel": [
+      "1570488|Match Winner|Draw",
+      "1575254|Match Winner|Draw",
+      "1557511|Match Winner|Draw"
+    ],
+    "cuotas": [
+      3.4,
+      4.1,
+      3.5
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 48.79,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-0940-reto",
+    "fecha": "2026-12-12T09:40",
+    "texto": "💶 RETO: DE 1€ A 513€ 💶\n\n🇪🇸 LEVANTE – ALAVES · 14:00\n✅ +1,5 goles en la 2ª parte\n\n🇩🇪 DORTMUND – FC AUGSBURG · 15:30\n✅ Anton Kade: 3+ tiros\n✅ FC Augsburg o empate\n\n🇩🇪 BORUSSIA – EINTRACHT · 18:30\n✅ Fares Chaibi: 3+ tiros\n✅ Gana el Eintracht\n\n🇮🇹 COMO – BOLOGNA · 20:45\n✅ Bologna o empate\n\n🇫🇷 STADE – ESTAC TROYES · 20:45\n✅ Ludovic Ajorque marca\n\n🇫🇷 LE HAVRE – LE MANS · 20:45\n✅ +1,5 goles en la 2ª parte\n\n💰 CUOTA 513 aprox. · 1€ → 513€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1570488|Goals Over/Under - Second Half|Over 1.5",
+      "1575250|Away Player Shots|Anton Kade - 3",
+      "1575250|Double Chance|Draw/Away",
+      "1575249|Away Player Shots|Fares Chaibi - 3",
+      "1575249|Match Winner|Away",
+      "1550229|Double Chance|Draw/Away",
+      "1552848|Anytime Goal Scorer|Ludovic Ajorque",
+      "1552849|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      2.0,
+      2.1,
+      2.38,
+      2.2,
+      2.15,
+      2.3,
+      2.1,
+      2.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 513.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-1000-tiros",
+    "fecha": "2026-12-12T10:00",
+    "texto": "🎯 COMBI DE TIROS · FULHAM vs BRENTFORD 🎯\n\n⭐ Fulham – Brentford · 16:00\n🦵 Jaidon Anthony comete 1+ faltas\n🦵 Michael Kayode comete 1+ faltas\n💨 Mikkel Damsgaard: 1+ tiros\n💨 Dango Ouattara: 2+ tiros\n💨 Keane Lewis-Potter: 2+ tiros\n\n🎯 CUOTA 5,44 aprox. 💎 · 10€ → 54,40€\n\n🔥 Sin alineaciones aún: van los fijos 🔥",
+    "sel": [
+      "1557511|Player Fouls Committed|Jaidon Anthony - 1",
+      "1557511|Player Fouls Committed|Michael Kayode - 1",
+      "1557511|Away Player Shots|Mikkel Damsgaard - 1",
+      "1557511|Away Player Shots|Dango Ouattara - 2",
+      "1557511|Away Player Shots|Keane Lewis-Potter - 2"
+    ],
+    "cuotas": [
+      1.44,
+      1.4,
+      1.4,
+      1.44,
+      1.67
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 5.44,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-12-loca-th-1120-escudos",
+    "fecha": "2026-12-12T11:20",
+    "texto": "💥 COMBI 1. FC KÖLN – RB LEIPZIG 💥\n\n⭐ 1. FC Köln vs RB Leipzig · 15:30\n\n✅ 🏹 Said El Mala: 3+ tiros\n✅ 🏹 Mikey Moore: 2+ tiros\n✅ ⏱️ +1,5 goles en la 2ª parte del 1. FC Köln–RB Leipzig\n✅ 🔒 1. FC Köln o empate\n\n🎯 CUOTA 7,61 aprox. 💎 10€ → 76,10€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575254|Home Player Shots|Said El Mala - 3",
+      "1575254|Home Player Shots|Mikey Moore - 2",
+      "1575254|Goals Over/Under - Second Half|Over 1.5",
+      "1575254|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.44,
+      1.44,
+      1.57,
+      1.91
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "1. FC Köln",
+      "visitante": "RB Leipzig",
+      "id_l": 192,
+      "id_v": 173,
+      "logo_l": "https://media.api-sports.io/football/teams/192.png",
+      "logo_v": "https://media.api-sports.io/football/teams/173.png",
+      "fecha": "2026-12-12T15:30",
+      "liga": "Bundesliga"
+    },
+    "cuota_total": 7.61,
+    "cuota_calculada": true,
+    "cuota_bet365": 7.61,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-1140-escudos",
+    "fecha": "2026-12-12T11:40",
+    "texto": "🚨 COMBI FULHAM – BRENTFORD 🚨\n\n⭐ Fulham vs Brentford · 16:00\n\n🦵 Jaidon Anthony comete 1+ faltas\n🦵 Michael Kayode comete 1+ faltas\n🛡️ Fulham o empate\n\n🎯 CUOTA 3,68 aprox. 💎 10€ → 36,80€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1557511|Player Fouls Committed|Jaidon Anthony - 1",
+      "1557511|Player Fouls Committed|Michael Kayode - 1",
+      "1557511|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.44,
+      1.4,
+      1.62
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Fulham",
+      "visitante": "Brentford",
+      "id_l": 36,
+      "id_v": 55,
+      "logo_l": "https://media.api-sports.io/football/teams/36.png",
+      "logo_v": "https://media.api-sports.io/football/teams/55.png",
+      "fecha": "2026-12-12T16:00",
+      "liga": "Premier League"
+    },
+    "cuota_total": 3.68,
+    "cuota_calculada": true,
+    "cuota_bet365": 3.68,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-1220-lista-ambos",
+    "fecha": "2026-12-12T12:20",
+    "texto": "⚽ AMBOS MARCAN HOY ⚽\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 IPSWICH – NEWCASTLE · 16:00\n✅ Ambos marcan @1,62\n\n🇪🇸 MÁLAGA – BARCELONA · 18:30\n✅ Ambos marcan @1,80\n\n🇫🇷 LE HAVRE – LE MANS · 20:45\n✅ Ambos marcan @1,67\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1557513|Both Teams Score|Yes",
+      "1570489|Both Teams Score|Yes",
+      "1552849|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.62,
+      1.8,
+      1.67
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-1240-duelo",
+    "fecha": "2026-12-12T12:40",
+    "texto": "🥊 EL DUELO DE TIROS 🥊\n\n⭐ 1. FC Köln vs RB Leipzig · 15:30\n\n💨 Mikey Moore: 2+ tiros (1. FC Köln)\n💨 Brajan Gruda: 2+ tiros (RB Leipzig)\n\n🎯 CUOTA 2,11 aprox. 💎 · 10€ → 21,10€\n\n👇 ¿Quién dispara más? 👇",
+    "sel": [
+      "1575254|Home Player Shots|Mikey Moore - 2",
+      "1575254|Away Player Shots|Brajan Gruda - 2"
+    ],
+    "cuotas": [
+      1.44,
+      1.44
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 2.11,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-12-loca-th-1300-x100",
+    "fecha": "2026-12-12T13:00",
+    "texto": "🧨 COMBI POR 36,44 🧨\n\n🇩🇪 DORTMUND – FC AUGSBURG · 15:30\n✅ +1,5 goles en la 2ª parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 FULHAM – BRENTFORD · 16:00\n✅ Brentford gana una parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – LEEDS · 16:00\n✅ Jayden Bogle comete 2+ faltas\n\n🇪🇸 VILLARREAL – RAYO · 16:15\n✅ Jorge De Frutos: 2+ tiros\n✅ +1,5 goles en la 2ª parte\n\n🇪🇸 MÁLAGA – BARCELONA · 18:30\n✅ Málaga marca\n\n🇫🇷 NICE – LENS · 20:45\n✅ Nice gana una parte\n\n💰 CUOTA 36,44 aprox. · 10€ → 364€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1575250|Goals Over/Under - Second Half|Over 1.5",
+      "1557511|To Win Either Half|Away",
+      "1557514|Player Fouls Committed|Jayden Bogle - 2",
+      "1570492|Away Player Shots|Jorge De Frutos - 2",
+      "1570492|Goals Over/Under - Second Half|Over 1.5",
+      "1570489|Total - Home|Over 0.5",
+      "1552851|To Win Either Half|Home"
+    ],
+    "cuotas": [
+      1.57,
+      1.67,
+      1.62,
+      1.67,
+      1.73,
+      1.73,
+      1.67
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 36.44,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-1420-x50",
+    "fecha": "2026-12-12T14:20",
+    "texto": "🎰 LA DE x53,09 🎰\n\n🇩🇪 1. FC KÖLN – RB LEIPZIG · 15:30\n✅ +1,5 goles en la 2ª parte\n\n🇮🇹 LECCE – SASSUOLO · 18:00\n✅ Jay Idzes comete 1+ faltas\n\n🇩🇪 BORUSSIA – EINTRACHT · 18:30\n✅ Wael Mohya: 2+ tiros\n✅ Eintracht marca 2+\n\n🇮🇹 COMO – BOLOGNA · 20:45\n✅ Bologna marca\n\n🇫🇷 STADE – ESTAC TROYES · 20:45\n✅ Gana el Stade\n\n🇫🇷 LE HAVRE – LE MANS · 20:45\n✅ Le Mans gana una parte\n\n🇫🇷 NICE – LENS · 20:45\n✅ +1,5 goles en la 2ª parte\n\n💰 CUOTA 53,09 aprox. · 10€ → 531€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575254|Goals Over/Under - Second Half|Over 1.5",
+      "1550233|Player Fouls Committed|Jay Idzes - 1",
+      "1575249|Home Player Shots|Wael Mohya - 2",
+      "1575249|Total - Away|Over 1.5",
+      "1550229|Total - Away|Over 0.5",
+      "1552848|Match Winner|Home",
+      "1552849|To Win Either Half|Away",
+      "1552851|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.57,
+      1.5,
+      1.53,
+      1.62,
+      1.57,
+      1.75,
+      1.8,
+      1.8
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 53.09,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-1440-tapados",
+    "fecha": "2026-12-12T14:40",
+    "texto": "🕵️ LA DE LOS TAPADOS 🕵️\n\nHoy vamos con los que nadie ve 👀\n\n🇩🇪 1. FC KÖLN – RB LEIPZIG · 15:30\n✅ 1. FC Köln o empate @1,91\n\n🇩🇪 DORTMUND – FC AUGSBURG · 15:30\n✅ FC Augsburg o empate @2,38\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. CITY – CHELSEA · 18:30\n✅ Chelsea o empate @2,25\n\n🇮🇹 COMO – BOLOGNA · 20:45\n✅ Bologna o empate @2,30\n\n💰 CUOTA 23,52 · 10€ → 235€\n\n🤫 Si sale esta, nos retiramos 🤫",
+    "sel": [
+      "1575250|Double Chance|Draw/Away",
+      "1575254|Double Chance|Home/Draw",
+      "1557515|Double Chance|Draw/Away",
+      "1550229|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      2.38,
+      1.91,
+      2.25,
+      2.3
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 23.52,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "ganadores_img": {
+      "titulo": "LA DE LOS TAPADOS",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/170.png",
+          "nombre": "FC Augsburg",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/192.png",
+          "nombre": "1. FC Köln",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/49.png",
+          "nombre": "Chelsea",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/500.png",
+          "nombre": "Bologna",
+          "pick": "O EMPATE",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
+  },
+  {
+    "id": "2026-12-12-loca-th-1520-lista-corners",
+    "fecha": "2026-12-12T15:20",
+    "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 IPSWICH – NEWCASTLE · 16:00\n✅ Newcastle más córners @1,62\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – LEEDS · 16:00\n✅ Leeds +3,5 córners @1,80\n\n🇪🇸 VILLARREAL – RAYO · 16:15\n✅ Rayo +3,5 córners @1,73\n\n🇫🇷 PSG – PARIS FC · 17:15\n✅ Paris FC +2,5 córners @1,73\n\n🇮🇹 LECCE – SASSUOLO · 18:00\n✅ Lecce más córners @1,62\n\n🇩🇪 BORUSSIA – EINTRACHT · 18:30\n✅ Eintracht +4,5 córners @1,67\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. CITY – CHELSEA · 18:30\n✅ Chelsea +3,5 córners @1,73\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1557513|Corners 1x2|Away",
+      "1557514|Away Corners Over/Under|Over 3.5",
+      "1570492|Away Corners Over/Under|Over 3.5",
+      "1552852|Away Corners Over/Under|Over 2.5",
+      "1550233|Corners 1x2|Home",
+      "1557515|Away Corners Over/Under|Over 3.5",
+      "1575249|Away Corners Over/Under|Over 4.5"
+    ],
+    "cuotas": [
+      1.62,
+      1.8,
+      1.73,
+      1.73,
+      1.62,
+      1.73,
+      1.67
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-12-loca-th-1540-ganaambos",
+    "fecha": "2026-12-12T15:40",
+    "texto": "👑⚽ GANA Y AMBOS MARCAN 👑⚽\n\n🇪🇸 MÁLAGA – BARCELONA · 18:30\n✅ Gana Barcelona y ambos marcan\n\n🇩🇪 BORUSSIA – EINTRACHT · 18:30\n✅ Gana Eintracht y ambos marcan\n\n🇫🇷 NICE – LENS · 20:45\n✅ Gana Nice y ambos marcan\n\n🇫🇷 LE HAVRE – LE MANS · 20:45\n✅ Gana Le Mans y ambos marcan\n\n💰 CUOTA 125 · 10€ → 1.254€\n\n🔥 Goles y victoria: así nos gusta 🔥",
+    "sel": [
+      "1570489|Results/Both Teams Score|Away/Yes",
+      "1575249|Results/Both Teams Score|Away/Yes",
+      "1552849|Results/Both Teams Score|Away/Yes",
+      "1552851|Results/Both Teams Score|Home/Yes"
+    ],
+    "cuotas": [
+      2.2,
+      3.2,
+      4.75,
+      3.75
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 125.0,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "ganadores_img": {
+      "titulo": "GANA Y AMBOS MARCAN",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/529.png",
+          "nombre": "Barcelona",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        },
+        {
+          "pais": "Germany",
+          "bandera": "🇩🇪",
+          "escudo_url": "https://media.api-sports.io/football/teams/169.png",
+          "nombre": "Eintracht Frankfurt",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/1298.png",
+          "nombre": "Le Mans",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        },
+        {
+          "pais": "France",
+          "bandera": "🇫🇷",
+          "escudo_url": "https://media.api-sports.io/football/teams/84.png",
+          "nombre": "Nice",
+          "pick": "WIN + BTTS",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
+  },
+  {
+    "id": "2026-12-12-loca-th-1600-escudos",
+    "fecha": "2026-12-12T16:00",
+    "texto": "🔥 COMBI STADE BRESTOIS 29 – ESTAC TROYES 🔥\n\n⭐ Stade Brestois 29 vs Estac Troyes · 20:45\n\n⚡ Stade Brestois 29 gana una parte\n💨 Ludovic Ajorque: 3+ tiros\n🚀 Ludovic Ajorque marca\n\n🎯 CUOTA 3,59 aprox. 💎 10€ → 35,90€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1552848|To Win Either Half|Home",
+      "1552848|Home Player Shots|Ludovic Ajorque - 3",
+      "1552848|Anytime Goal Scorer|Ludovic Ajorque"
+    ],
+    "cuotas": [
+      1.4,
+      1.73,
+      2.1
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Stade Brestois 29",
+      "visitante": "Estac Troyes",
+      "id_l": 106,
+      "id_v": 110,
+      "logo_l": "https://media.api-sports.io/football/teams/106.png",
+      "logo_v": "https://media.api-sports.io/football/teams/110.png",
+      "fecha": "2026-12-12T20:45",
+      "liga": "Ligue 1"
+    },
+    "cuota_total": 3.59,
+    "cuota_calculada": true,
+    "cuota_bet365": 3.59,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-1620-escudos",
+    "fecha": "2026-12-12T16:20",
+    "texto": "⚡ COMBI LE HAVRE – LE MANS ⚡\n\n⭐ Le Havre vs Le Mans · 20:45\n\n✅ 🔫 Daouda Traore: 1+ tiros\n✅ 🤝 Le Mans o empate\n✅ 🔫 Josh Maja: 2+ tiros\n✅ 🌋 +1,5 goles en la 2ª parte del Le Havre–Le Mans\n\n🎯 CUOTA 6,98 aprox. 💎 10€ → 69,80€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1552849|Away Player Shots|Daouda Traore - 1",
+      "1552849|Double Chance|Draw/Away",
+      "1552849|Home Player Shots|Josh Maja - 2",
+      "1552849|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.44,
+      1.4,
+      1.4,
+      2.0
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Le Havre",
+      "visitante": "Le Mans",
+      "id_l": 111,
+      "id_v": 1298,
+      "logo_l": "https://media.api-sports.io/football/teams/111.png",
+      "logo_v": "https://media.api-sports.io/football/teams/1298.png",
+      "fecha": "2026-12-12T20:45",
+      "liga": "Ligue 1"
+    },
+    "cuota_total": 6.98,
+    "cuota_calculada": true,
+    "cuota_bet365": 6.98,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-1700-escudos",
+    "fecha": "2026-12-12T17:00",
+    "texto": "⚡ COMBI NICE – LENS ⚡\n\n⭐ Nice vs Lens · 20:45\n\n↔️ Ambos marcan\n💨 Matthieu Udol: 2+ tiros\n💨 Mohamed Amoura: 2+ tiros\n🏆 Nice gana una parte\n\n🎯 CUOTA 8,40 aprox. 💎 10€ → 84,00€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1552851|Both Teams Score|Yes",
+      "1552851|Away Player Shots|Matthieu Udol - 2",
+      "1552851|Home Player Shots|Mohamed Amoura - 2",
+      "1552851|To Win Either Half|Home"
+    ],
+    "cuotas": [
+      1.5,
+      1.83,
+      1.62,
+      1.67
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Nice",
+      "visitante": "Lens",
+      "id_l": 84,
+      "id_v": 116,
+      "logo_l": "https://media.api-sports.io/football/teams/84.png",
+      "logo_v": "https://media.api-sports.io/football/teams/116.png",
+      "fecha": "2026-12-12T20:45",
+      "liga": "Ligue 1"
+    },
+    "cuota_total": 8.4,
+    "cuota_calculada": true,
+    "cuota_bet365": 8.4,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-12-loca-th-1820-x500",
+    "fecha": "2026-12-12T18:20",
+    "texto": "🎰 LA LOCURA DE x342 🎰\n\n🇮🇹 COMO – BOLOGNA · 20:45\n✅ Jens Odgaard: 2+ tiros\n\n🇫🇷 STADE – ESTAC TROYES · 20:45\n✅ Ludovic Ajorque marca\n✅ Stade marca en las dos partes\n\n🇫🇷 LE HAVRE – LE MANS · 20:45\n✅ Le Mans gana una parte\n✅ Le Mans marca 2+\n\n🇫🇷 NICE – LENS · 20:45\n✅ Matthieu Udol: 2+ tiros\n✅ Nice marca 2+\n✅ +1,5 goles en la 2ª parte\n\n🇪🇸 REAL BETIS – RACING SANTANDER · 21:00\n✅ Racing Santander o empate\n\n💰 CUOTA 342 aprox. · 10€ → 3.418€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1550229|Away Player Shots|Jens Odgaard - 2",
+      "1552848|Anytime Goal Scorer|Ludovic Ajorque",
+      "1552848|To Score In Both Halves By Teams|Home",
+      "1552849|To Win Either Half|Away",
+      "1552849|Total - Away|Over 1.5",
+      "1552851|Away Player Shots|Matthieu Udol - 2",
+      "1552851|Total - Home|Over 1.5",
+      "1552851|Goals Over/Under - Second Half|Over 1.5",
+      "1570484|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.83,
+      2.1,
+      2.62,
+      1.8,
+      2.25,
+      1.83,
+      1.83,
+      1.8,
+      2.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 342.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-1840-lista-corners",
+    "fecha": "2026-12-12T18:40",
+    "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n🇫🇷 NICE – LENS · 20:45\n✅ Nice +4,5 córners @1,73\n\n🇫🇷 LE HAVRE – LE MANS · 20:45\n✅ Le Havre más córners @1,73\n\n🇫🇷 STADE – ESTAC TROYES · 20:45\n✅ Estac Troyes +3,5 córners @1,67\n\n🇪🇸 REAL BETIS – RACING SANTANDER · 21:00\n✅ +10,5 córners @1,80\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1552848|Away Corners Over/Under|Over 3.5",
+      "1552849|Corners 1x2|Home",
+      "1552851|Home Corners Over/Under|Over 4.5",
+      "1570484|Corners Over Under|Over 10.5"
+    ],
+    "cuotas": [
+      1.67,
+      1.73,
+      1.73,
+      1.8
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-1900-x100",
+    "fecha": "2026-12-12T19:00",
+    "texto": "🤑 COMBI POR 166 🤑\n\n🇮🇹 COMO – BOLOGNA · 20:45\n✅ Bologna marca\n\n🇫🇷 ANGERS – STRASBOURG · 20:45\n✅ Angers marca 2+\n\n🇫🇷 STADE – ESTAC TROYES · 20:45\n✅ Ludovic Ajorque: 3+ tiros\n✅ Stade marca en las dos partes\n\n🇫🇷 NICE – LENS · 20:45\n✅ Mohamed Amoura: 2+ tiros\n✅ +1,5 goles en la 2ª parte\n\n🇪🇸 REAL BETIS – RACING SANTANDER · 21:00\n✅ Racing Santander gana una parte\n\n💰 CUOTA 166 aprox. · 10€ → 1.658€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1550229|Total - Away|Over 0.5",
+      "1552846|Total - Home|Over 1.5",
+      "1552848|Home Player Shots|Ludovic Ajorque - 3",
+      "1552848|To Score In Both Halves By Teams|Home",
+      "1552851|Home Player Shots|Mohamed Amoura - 2",
+      "1552851|Goals Over/Under - Second Half|Over 1.5",
+      "1570484|To Win Either Half|Away"
+    ],
+    "cuotas": [
+      1.57,
+      2.75,
+      1.73,
+      2.62,
+      1.62,
+      1.8,
+      2.75
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 166.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-1940-x50",
+    "fecha": "2026-12-12T19:40",
+    "texto": "🧨 LA DE x54,34 🧨\n\n🇮🇹 COMO – BOLOGNA · 20:45\n✅ Nicolas Paz marca\n\n🇫🇷 ANGERS – STRASBOURG · 20:45\n✅ Samir El Mourabet: 1+ tiros\n\n🇫🇷 STADE – ESTAC TROYES · 20:45\n✅ Estac Troyes +3,5 córners\n\n🇫🇷 LE HAVRE – LE MANS · 20:45\n✅ +1,5 goles en la 2ª parte\n\n🇫🇷 NICE – LENS · 20:45\n✅ Nice marca 2+\n✅ Elye Wahi marca\n\n💰 CUOTA 54,34 aprox. · 10€ → 543€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1550229|Anytime Goal Scorer|Nicolas Paz",
+      "1552846|Away Player Shots|Samir El Mourabet - 1",
+      "1552848|Away Corners Over/Under|Over 3.5",
+      "1552849|Goals Over/Under - Second Half|Over 1.5",
+      "1552851|Total - Home|Over 1.5",
+      "1552851|Anytime Goal Scorer|Elye Wahi"
+    ],
+    "cuotas": [
+      2.5,
+      1.53,
+      1.67,
+      2.0,
+      1.83,
+      2.38
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 54.34,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true
+  },
+  {
+    "id": "2026-12-12-loca-th-2000-hora",
+    "fecha": "2026-12-12T20:00",
+    "texto": "⏳ TODO A LAS 20:45 ⏳\n\n🇫🇷 NICE – LENS · 20:45\n✅ Mohamed Amoura: 2+ tiros\n\n🇮🇹 COMO – BOLOGNA · 20:45\n✅ Bologna +3,5 córners\n\n🇫🇷 LE HAVRE – LE MANS · 20:45\n✅ Daouda Traore: 1+ tiros\n\n🇫🇷 STADE – ESTAC TROYES · 20:45\n✅ Stade gana una parte\n\n🇫🇷 ANGERS – STRASBOURG · 20:45\n✅ Amine Sbai: 2+ tiros\n\n💰 CUOTA 9,36 · 10€ → 93,60€\n\n⏳ Todo se decide a la vez 🔥",
+    "sel": [
+      "1550229|Away Corners Over/Under|Over 3.5",
+      "1552846|Home Player Shots|Amine Sbai - 2",
+      "1552848|To Win Either Half|Home",
+      "1552849|Away Player Shots|Daouda Traore - 1",
+      "1552851|Home Player Shots|Mohamed Amoura - 2"
+    ],
+    "cuotas": [
+      1.91,
+      1.5,
+      1.4,
+      1.44,
+      1.62
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 9.36,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-2020-x500",
+    "fecha": "2026-12-12T20:20",
+    "texto": "🤑 LA LOCURA DE x356 🤑\n\n🇮🇹 COMO – BOLOGNA · 20:45\n✅ Bologna +3,5 córners\n✅ Bologna gana una parte\n✅ Nicolas Paz marca\n\n🇫🇷 LE HAVRE – LE MANS · 20:45\n✅ Le Mans marca 2+\n✅ Gana el Le Mans\n\n🇫🇷 NICE – LENS · 20:45\n✅ Gana el Nice\n✅ Elye Wahi marca\n\n🇪🇸 REAL BETIS – RACING SANTANDER · 21:00\n✅ +10,5 córners\n\n💰 CUOTA 356 aprox. · 10€ → 3.557€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1550229|Away Corners Over/Under|Over 3.5",
+      "1550229|To Win Either Half|Away",
+      "1550229|Anytime Goal Scorer|Nicolas Paz",
+      "1552849|Total - Away|Over 1.5",
+      "1552849|Match Winner|Away",
+      "1552851|Match Winner|Home",
+      "1552851|Anytime Goal Scorer|Elye Wahi",
+      "1570484|Corners Over Under|Over 10.5"
+    ],
+    "cuotas": [
+      1.91,
+      3.0,
+      2.5,
+      2.25,
+      2.5,
+      2.3,
+      2.38,
+      1.8
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 356.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
