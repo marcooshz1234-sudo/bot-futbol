@@ -95,7 +95,7 @@
    "justa": 1.81,
    "ev": 0.019,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Ospitaletto",
@@ -106,7 +106,7 @@
    "justa": 2.19,
    "ev": 0.005,
    "fuente": "las otras casas",
-   "edad_h": 7.4
+   "edad_h": 7.7
   },
   {
    "local": "Corvinul Hunedoara",
@@ -117,7 +117,7 @@
    "justa": 2.16,
    "ev": -0.004,
    "fuente": "las otras casas",
-   "edad_h": 7.4
+   "edad_h": 7.7
   },
   {
    "local": "Ospitaletto",
@@ -128,7 +128,7 @@
    "justa": 1.74,
    "ev": -0.008,
    "fuente": "las otras casas",
-   "edad_h": 7.4
+   "edad_h": 7.7
   },
   {
    "local": "Lumezzane",
@@ -139,7 +139,7 @@
    "justa": 1.85,
    "ev": -0.011,
    "fuente": "las otras casas",
-   "edad_h": 7.4
+   "edad_h": 7.7
   },
   {
    "local": "Renate",
@@ -150,7 +150,18 @@
    "justa": 1.82,
    "ev": -0.013,
    "fuente": "las otras casas",
-   "edad_h": 7.4
+   "edad_h": 7.7
+  },
+  {
+   "local": "Malaga",
+   "visitante": "Barcelona",
+   "inicio": "2026-12-12T18:30",
+   "texto": "Ambos marcan en Malaga–Barcelona",
+   "cuota": 1.91,
+   "justa": 1.94,
+   "ev": -0.014,
+   "fuente": "las otras casas",
+   "edad_h": 7.7
   },
   {
    "local": "Almeria",
@@ -161,22 +172,11 @@
    "justa": 1.46,
    "ev": -0.016,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
-  },
-  {
-   "local": "Renate",
-   "visitante": "PRO Vercelli",
-   "inicio": "2026-12-12T17:30",
-   "texto": "Renate marca 2 o más",
-   "cuota": 1.8,
-   "justa": 1.83,
-   "ev": -0.019,
-   "fuente": "las otras casas",
-   "edad_h": 7.4
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-11T12:12",
+  "hora": "2026-12-11T12:32",
   "revisadas": 0,
   "mejor": null
  },
