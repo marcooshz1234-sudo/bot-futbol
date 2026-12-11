@@ -1,0 +1,8 @@
+{
+  "id": "ocid1.instance.oc1.eu-madrid-1.anwwcljr5tv6reacrfiuagvmq627ts3otofbzy5xvbvijngyp3qpf3pii42q",
+  "ip": "51.170.37.154",
+  "forma": "VM.Standard.A1.Flex",
+  "ocpu": 1,
+  "memoria_gb": 6,
+  "creado": "2026-12-10 12:15:16.814000+00:00"
+}
