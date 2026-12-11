@@ -1,48 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-29-loca-th-0900-x500|1557477|Match Winner|Home|Declan Rice",
-  "clave|2026-11-29-loca-th-0900-x500|1557477|Match Winner|Home|Viktor Gyökeres",
-  "clave|2026-11-29-loca-th-0900-x500|1570464|To Win Either Half|Home|Pablo Durán",
-  "clave|2026-11-29-loca-th-1000-tiros|1575232|Away Player Shots|Anton Kade - 3|A. Ibrahimović",
-  "clave|2026-11-29-loca-th-1000-tiros|1575232|Away Player Shots|Anton Kade - 4|A. Ibrahimović",
-  "clave|2026-11-29-loca-th-1000-tiros|1575232|Home Player Shots|Alexander Prass - 2|A. Hložek",
-  "clave|2026-11-29-loca-th-1300-escudos|1557477|Anytime Goal Scorer|Erling Haaland|P. Foden",
-  "clave|2026-11-29-loca-th-1300-escudos|1557477|Anytime Goal Scorer|Erling Haaland|Rayan Cherki",
-  "clave|2026-11-29-loca-th-1300-escudos|1557477|Away Player Shots|Erling Haaland - 3|P. Foden",
-  "clave|2026-11-29-loca-th-1300-escudos|1557477|Away Player Shots|Erling Haaland - 3|Rayan Cherki",
-  "clave|2026-11-29-loca-th-1300-escudos|1557477|Home Player Shots|Declan Rice - 1|Declan Rice",
-  "clave|2026-11-29-loca-th-1300-escudos|1557477|Home Player Shots|Declan Rice - 1|Viktor Gyökeres",
-  "clave|2026-11-29-loca-th-1300-escudos|1557477|Home Player Shots|Noni Madueke - 2|Declan Rice",
-  "clave|2026-11-29-loca-th-1300-escudos|1557477|Home Player Shots|Noni Madueke - 2|Viktor Gyökeres",
-  "clave|2026-11-29-loca-th-1300-escudos|1557477|To Win Either Half|Home|Declan Rice",
-  "clave|2026-11-29-loca-th-1300-escudos|1557477|To Win Either Half|Home|Viktor Gyökeres",
-  "clave|2026-11-29-loca-th-1520-duelo|1557477|Away Player Shots|Erling Haaland - 3|P. Foden",
-  "clave|2026-11-29-loca-th-1520-duelo|1557477|Away Player Shots|Erling Haaland - 3|Rayan Cherki",
-  "clave|2026-11-29-loca-th-1520-duelo|1557477|Home Player Shots|Noni Madueke - 2|Declan Rice",
-  "clave|2026-11-29-loca-th-1520-duelo|1557477|Home Player Shots|Noni Madueke - 2|Viktor Gyökeres",
-  "clave|2026-11-29-loca-th-1740-x500|1575230|Anytime Goal Scorer|Patrik Schick|M. Tillman",
-  "clave|2026-11-29-loca-th-1820-x100|1550209|Match Winner|Away|Douglas Luiz",
-  "clave|2026-11-29-loca-th-1820-x100|1575230|Away Player Shots|Ibrahim Maza - 2|M. Tillman",
-  "clave|2026-11-29-loca-th-1840-tiros|1575230|Away Player Shots|Ibrahim Maza - 2|M. Tillman",
-  "clave|2026-11-29-loca-th-1840-tiros|1575230|Away Player Shots|Patrik Schick - 3|M. Tillman",
-  "clave|2026-11-29-loca-th-1840-tiros|1575230|Away Player Shots|Patrik Schick - 4|M. Tillman",
-  "clave|2026-11-29-loca-th-1920-x100|1550209|Match Winner|Away|Douglas Luiz",
-  "clave|2026-11-29-loca-th-1940-x500|1550209|Match Winner|Away|Douglas Luiz",
-  "clave|2026-11-29-loca-th-noche-2330-escudos|1575233|Home Player Shots|Igor Matanovic - 3|V. Grifo",
-  "clave|2026-11-29-pick-extra-arsenal|1557477|ShotOnTarget 1x2|Home|Declan Rice",
-  "clave|2026-11-29-pick-extra-arsenal|1557477|ShotOnTarget 1x2|Home|Viktor Gyökeres",
-  "clave|2026-11-29-pick-extra-osasuna|1570472|Total - Away|Over 0.5|Rubén García",
-  "clave|2026-11-29-pick-seguro|1570465|Total - Home|Over 0.5|Mario Soriano",
-  "clave|2026-11-30-combi-tres|1550212|Total - Home|Over 0.5|K. N’Dri",
-  "clave|2026-11-30-escalera|1550212|Total - Home|Over 0.5|K. N’Dri",
-  "clave|2026-11-30-ganadores-resto|1550208|Match Winner|Away|L. Modrić",
-  "clave|2026-11-30-ganadores-resto|1570467|Match Winner|Home|Edu Expósito",
-  "clave|2026-11-30-loca-th-0030-x100|1550208|Match Winner|Away|L. Modrić",
-  "clave|2026-11-30-loca-th-0030-x100|1550208|Total - Away|Over 1.5|L. Modrić",
-  "clave|2026-11-30-loca-th-0030-x100|1570467|Anytime Goal Scorer|Roberto Fernandez|Edu Expósito",
-  "clave|2026-11-30-loca-th-0030-x100|1570467|To Win Either Half|Home|Edu Expósito",
-  "clave|2026-11-30-loca-th-0030-x100|1575547|Total - Away|Over 0.5|Marcos Peña",
-  "clave|2026-11-30-loca-th-0200-x50|1550208|Match Winner|Away|L. Modrić",
   "clave|2026-11-30-loca-th-0200-x50|1550208|Total - Away|Over 1.5|L. Modrić",
   "clave|2026-11-30-loca-th-0200-x50|1570467|Away Player Shots|Martin Satriano - 2|Iván Azón",
   "clave|2026-11-30-loca-th-0300-x500|1550212|Match Winner|Home|K. N’Dri",
@@ -475,16 +432,59 @@
   "clave|2026-12-10-loca-th-noche-2330-escudos|1636323|Total - Away|Over 0.5|J. Mišić",
   "clave|2026-12-10-pick-claude-lugano|1636407|Total - Away|Over 0.5|Kevin Behrens",
   "clave|2026-12-10-picks-manana|1636297|To Win Either Half|Home|P. Højbjerg",
+  "clave|2026-12-11-ganadores-resto|1550236|Match Winner|Away|G. Kvernadze",
   "clave|2026-12-11-ganadores-resto|1575253|Match Winner|Home|M. Muheim",
+  "clave|2026-12-11-loca-th-0030-x100|1550236|Total - Away|Over 1.5|G. Kvernadze",
   "clave|2026-12-11-loca-th-0030-x100|1575253|To Win Either Half|Home|M. Muheim",
+  "clave|2026-12-11-loca-th-0100-x50|1550236|Total - Away|Over 1.5|G. Kvernadze",
   "clave|2026-12-11-loca-th-0100-x50|1575253|Match Winner|Home|M. Muheim",
+  "clave|2026-12-11-loca-th-0200-x500|1552847|Anytime Goal Scorer|Cameron Archer|D. Namaso",
+  "clave|2026-12-11-loca-th-0200-x500|1552847|Anytime Goal Scorer|Cameron Archer|R. Faivre",
+  "clave|2026-12-11-loca-th-0600-x100|1552847|Anytime Goal Scorer|Cameron Archer|D. Namaso",
+  "clave|2026-12-11-loca-th-0600-x100|1552847|Anytime Goal Scorer|Cameron Archer|R. Faivre",
+  "clave|2026-12-11-loca-th-0600-x100|1552847|To Win Either Half|Home|D. Namaso",
+  "clave|2026-12-11-loca-th-0600-x100|1552847|To Win Either Half|Home|R. Faivre",
+  "clave|2026-12-11-loca-th-0930-x100|1550236|Total - Away|Over 1.5|G. Kvernadze",
   "clave|2026-12-11-loca-th-0930-x100|1575253|To Win Either Half|Home|M. Muheim",
+  "clave|2026-12-11-loca-th-1000-x50|1550236|Total - Away|Over 1.5|G. Kvernadze",
   "clave|2026-12-11-loca-th-1000-x50|1575253|Match Winner|Home|M. Muheim",
+  "clave|2026-12-11-loca-th-1030-x50|1550236|Total - Away|Over 1.5|G. Kvernadze",
   "clave|2026-12-11-loca-th-1030-x50|1575253|To Win Either Half|Home|M. Muheim",
+  "clave|2026-12-11-loca-th-1100-x500|1550236|Match Winner|Away|G. Kvernadze",
+  "clave|2026-12-11-loca-th-1100-x500|1552847|Anytime Goal Scorer|Cameron Archer|D. Namaso",
+  "clave|2026-12-11-loca-th-1100-x500|1552847|Anytime Goal Scorer|Cameron Archer|R. Faivre",
+  "clave|2026-12-11-loca-th-1130-reto|1552847|Anytime Goal Scorer|Cameron Archer|D. Namaso",
+  "clave|2026-12-11-loca-th-1130-reto|1552847|Anytime Goal Scorer|Cameron Archer|R. Faivre",
+  "clave|2026-12-11-loca-th-1130-reto|1552847|To Win Either Half|Home|D. Namaso",
+  "clave|2026-12-11-loca-th-1130-reto|1552847|To Win Either Half|Home|R. Faivre",
+  "clave|2026-12-11-loca-th-1200-x500|1552847|Match Winner|Home|D. Namaso",
+  "clave|2026-12-11-loca-th-1200-x500|1552847|Match Winner|Home|R. Faivre",
+  "clave|2026-12-11-loca-th-1230-reto|1550236|Match Winner|Away|G. Kvernadze",
+  "clave|2026-12-11-loca-th-1230-reto|1552847|Anytime Goal Scorer|Cameron Archer|D. Namaso",
+  "clave|2026-12-11-loca-th-1230-reto|1552847|Anytime Goal Scorer|Cameron Archer|R. Faivre",
+  "clave|2026-12-11-loca-th-1230-reto|1552847|To Win Either Half|Home|D. Namaso",
+  "clave|2026-12-11-loca-th-1230-reto|1552847|To Win Either Half|Home|R. Faivre",
   "clave|2026-12-11-loca-th-1230-reto|1575253|Match Winner|Home|M. Muheim",
+  "clave|2026-12-11-loca-th-1300-x50|1550236|Total - Away|Over 1.5|G. Kvernadze",
+  "clave|2026-12-11-loca-th-1400-x500|1552847|Anytime Goal Scorer|Cameron Archer|D. Namaso",
+  "clave|2026-12-11-loca-th-1400-x500|1552847|Anytime Goal Scorer|Cameron Archer|R. Faivre",
+  "clave|2026-12-11-loca-th-1730-escudos|1550236|Away Player Shots|Fares Ghedjemis - 3|G. Kvernadze",
+  "clave|2026-12-11-loca-th-1730-escudos|1550236|To Win Either Half|Away|G. Kvernadze",
+  "clave|2026-12-11-loca-th-1730-escudos|1550236|Total - Away|Over 1.5|G. Kvernadze",
+  "clave|2026-12-11-loca-th-2030-x50|1550236|To Win Either Half|Away|G. Kvernadze",
+  "clave|2026-12-11-loca-th-2030-x50|1550236|Total - Away|Over 1.5|G. Kvernadze",
+  "clave|2026-12-11-loca-th-noche-2100-x50|1550236|To Win Either Half|Away|G. Kvernadze",
   "clave|2026-12-11-loca-th-noche-2100-x50|1575253|To Win Either Half|Home|M. Muheim",
+  "clave|2026-12-11-loca-th-noche-2130-x500|1550236|Match Winner|Away|G. Kvernadze",
   "clave|2026-12-11-loca-th-noche-2130-x500|1575253|Match Winner|Home|M. Muheim",
+  "clave|2026-12-11-loca-th-noche-2200-reto|1550236|Match Winner|Away|G. Kvernadze",
+  "clave|2026-12-11-loca-th-noche-2200-reto|1552847|To Win Either Half|Home|D. Namaso",
+  "clave|2026-12-11-loca-th-noche-2200-reto|1552847|To Win Either Half|Home|R. Faivre",
   "clave|2026-12-11-loca-th-noche-2200-reto|1575253|Match Winner|Home|M. Muheim",
+  "clave|2026-12-11-loca-th-noche-2230-tiros|1550236|Away Player Shots|Fares Ghedjemis - 3|G. Kvernadze",
+  "clave|2026-12-11-loca-th-noche-2300-x100|1550236|To Win Either Half|Away|G. Kvernadze",
+  "clave|2026-12-11-loca-th-noche-2300-x100|1552847|To Win Either Half|Home|D. Namaso",
+  "clave|2026-12-11-loca-th-noche-2300-x100|1552847|To Win Either Half|Home|R. Faivre",
   "clave|2026-12-11-loca-th-noche-2300-x100|1575253|To Win Either Half|Home|M. Muheim",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
@@ -6298,19 +6298,298 @@
    }
   },
   "1552847": {
-   "hora": "2026-12-11T20:08:03.770116+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-11T20:16:12.615487+01:00",
+   "xi": [
+    "P. Nardi",
+    "M. Senaya",
+    "S. Diomandé",
+    "T. Siwe",
+    "R. Mandengue",
+    "N. Ahamada",
+    "P. Ekwah",
+    "A. Piedfort",
+    "R. Labeau Lascary",
+    "Mamoudou Cissokho",
+    "C. Archer",
+    "G. Restes",
+    "I. Diallo",
+    "S. Koumbassa",
+    "M. McKenzie",
+    "C. Tapé",
+    "N. Sigur",
+    "C. Cásseres",
+    "T. Jørgensen",
+    "A. Dønnum",
+    "S. Oppong",
+    "C. Tengstedt"
+   ],
+   "banquillo": [
+    "Wei Xiangxin",
+    "Aristide Zossou",
+    "C. Akpa",
+    "M. Diop",
+    "L. Dioubate",
+    "Youssef Khoudda",
+    "C. Makosso",
+    "D. Namaso",
+    "F. Oppegård",
+    "Y. Azizi",
+    "A. Francis",
+    "S. Hidalgo",
+    "R. Messali",
+    "M. Niflore",
+    "J. Russell-Rowe",
+    "Julián Vignolo",
+    "M. Amougou",
+    "A. Vossah"
+   ],
+   "equipos": {
+    "108": [
+     {
+      "n": "P. Nardi",
+      "pos": "G"
+     },
+     {
+      "n": "M. Senaya",
+      "pos": "D"
+     },
+     {
+      "n": "S. Diomandé",
+      "pos": "D"
+     },
+     {
+      "n": "T. Siwe",
+      "pos": "D"
+     },
+     {
+      "n": "R. Mandengue",
+      "pos": "D"
+     },
+     {
+      "n": "N. Ahamada",
+      "pos": "M"
+     },
+     {
+      "n": "P. Ekwah",
+      "pos": "M"
+     },
+     {
+      "n": "A. Piedfort",
+      "pos": "M"
+     },
+     {
+      "n": "R. Labeau Lascary",
+      "pos": "M"
+     },
+     {
+      "n": "Mamoudou Cissokho",
+      "pos": "M"
+     },
+     {
+      "n": "C. Archer",
+      "pos": "F"
+     }
+    ],
+    "96": [
+     {
+      "n": "G. Restes",
+      "pos": "G"
+     },
+     {
+      "n": "I. Diallo",
+      "pos": "D"
+     },
+     {
+      "n": "S. Koumbassa",
+      "pos": "D"
+     },
+     {
+      "n": "M. McKenzie",
+      "pos": "D"
+     },
+     {
+      "n": "C. Tapé",
+      "pos": "D"
+     },
+     {
+      "n": "N. Sigur",
+      "pos": "M"
+     },
+     {
+      "n": "C. Cásseres",
+      "pos": "M"
+     },
+     {
+      "n": "T. Jørgensen",
+      "pos": "M"
+     },
+     {
+      "n": "A. Dønnum",
+      "pos": "M"
+     },
+     {
+      "n": "S. Oppong",
+      "pos": "M"
+     },
+     {
+      "n": "C. Tengstedt",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1550236": {
-   "hora": "2026-12-11T20:08:03.770116+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-11T20:16:12.615487+01:00",
+   "xi": [
+    "M. Okoye",
+    "J. Abankwah",
+    "D. Alaba",
+    "O. Solet",
+    "M. Vojvoda",
+    "S. Lovrić",
+    "J. Karlström",
+    "J. Ekkelenkamp",
+    "H. Kamara",
+    "N. Zaniolo",
+    "V. Bayo",
+    "L. Palmisani",
+    "A. Oyono",
+    "G. Cittadini",
+    "I. Monterisi",
+    "G. Bracaglia",
+    "G. Calò",
+    "P. Masini",
+    "F. Ghedjemis",
+    "R. Schmid",
+    "A. Zerbin",
+    "T. Bobček"
+   ],
+   "banquillo": [
+    "G. Chakvetadze",
+    "Oier Zarraga",
+    "J. Arizala",
+    "E. Ebosse",
+    "Unai Gómez",
+    "L. JovanoviÄ",
+    "C. Kabasele",
+    "L. Miller",
+    "B. Mrozek",
+    "D. Padelli",
+    "M. Palma",
+    "G. Vinciati",
+    "G. Calvani",
+    "S. Desplanches",
+    "A. El Azzouzi",
+    "Omar Fayed",
+    "S. Fini",
+    "F. Grillitsch",
+    "L. Hasa",
+    "G. Kvernadze",
+    "M. Pisseri",
+    "A. Raimondo",
+    "E. Tchato",
+    "A. Terzić",
+    "W. Amey",
+    "K. Akpoguma",
+    "Matteo Cichella"
+   ],
+   "equipos": {
+    "494": [
+     {
+      "n": "M. Okoye",
+      "pos": "G"
+     },
+     {
+      "n": "J. Abankwah",
+      "pos": "D"
+     },
+     {
+      "n": "D. Alaba",
+      "pos": "D"
+     },
+     {
+      "n": "O. Solet",
+      "pos": "D"
+     },
+     {
+      "n": "M. Vojvoda",
+      "pos": "M"
+     },
+     {
+      "n": "S. Lovrić",
+      "pos": "M"
+     },
+     {
+      "n": "J. Karlström",
+      "pos": "M"
+     },
+     {
+      "n": "J. Ekkelenkamp",
+      "pos": "M"
+     },
+     {
+      "n": "H. Kamara",
+      "pos": "M"
+     },
+     {
+      "n": "N. Zaniolo",
+      "pos": "F"
+     },
+     {
+      "n": "V. Bayo",
+      "pos": "F"
+     }
+    ],
+    "512": [
+     {
+      "n": "L. Palmisani",
+      "pos": "G"
+     },
+     {
+      "n": "A. Oyono",
+      "pos": "D"
+     },
+     {
+      "n": "G. Cittadini",
+      "pos": "D"
+     },
+     {
+      "n": "I. Monterisi",
+      "pos": "D"
+     },
+     {
+      "n": "G. Bracaglia",
+      "pos": "D"
+     },
+     {
+      "n": "G. Calò",
+      "pos": "M"
+     },
+     {
+      "n": "P. Masini",
+      "pos": "M"
+     },
+     {
+      "n": "F. Ghedjemis",
+      "pos": "M"
+     },
+     {
+      "n": "R. Schmid",
+      "pos": "M"
+     },
+     {
+      "n": "A. Zerbin",
+      "pos": "M"
+     },
+     {
+      "n": "T. Bobček",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570486": {
-   "hora": "2026-12-11T20:08:03.770116+01:00",
+   "hora": "2026-12-11T20:16:12.615487+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
