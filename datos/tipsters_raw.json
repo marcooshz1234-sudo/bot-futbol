@@ -1479,21 +1479,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47807",
-   "fecha": "2026-12-04T18:33",
-   "texto": "🔒 PLAZAS CERRADAS \n🍀 Resultados al finalizar.",
-   "foto": true,
-   "visto": "2026-12-04T18:33",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47807.jpg"
-  },
-  {
-   "id": "-1001468963672/47809",
-   "fecha": "2026-12-04T22:05",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-04T22:08"
-  },
-  {
    "id": "-1001468963672/47808",
    "fecha": "2026-12-04T22:05",
    "texto": "",
@@ -2965,6 +2950,21 @@
    "texto": "💤… ¡Últimas 5 Plazas",
    "foto": false,
    "visto": "2026-12-11T20:08"
+  },
+  {
+   "id": "-1001468963672/48015",
+   "fecha": "2026-12-11T20:31",
+   "texto": "🔓 PLAZAS CERRADAS\n🍀 Resultados al Finalizar.",
+   "foto": true,
+   "visto": "2026-12-11T20:39",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48015.jpg"
+  },
+  {
+   "id": "-1001468963672/48016",
+   "fecha": "2026-12-11T20:33",
+   "texto": "⏰… ¡En 30 minutos comienza nuestra apuesta!",
+   "foto": false,
+   "visto": "2026-12-11T20:39"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -16502,13 +16502,6 @@
  ],
  "STAKE REAL | JB APUESTAS": [
   {
-   "id": "-1001938149766/13316",
-   "fecha": "2026-12-05T13:57",
-   "texto": "QUIÉN ESTÉ CONMIGO VA A GANAR DINERO 💰\n\nHoy quiero hacerles un destrozo a las casas. Ya os dije que un objetivo que tengo, es hacer un mes de Diciembre espectacular y que podáis comprar regalos. 🎁",
-   "foto": false,
-   "visto": "2026-12-05T13:59"
-  },
-  {
    "id": "-1001938149766/13318",
    "fecha": "2026-12-05T15:06",
    "texto": "",
@@ -17993,6 +17986,13 @@
    "texto": "ULTIMAS 3 PLAZAS Y BORRO ❗️\n\nEl mejor stakazo de hoy + cuota @9.50👇🏻\n\n🛍️ https://jbapuestas.tipsterpage.com/JegnZ8Hn",
    "foto": false,
    "visto": "2026-12-11T20:18"
+  },
+  {
+   "id": "-1001938149766/13520",
+   "fecha": "2026-12-11T20:36",
+   "texto": "👆ÚLTIMA PLAZA Y CIERRO 👆",
+   "foto": false,
+   "visto": "2026-12-11T20:39"
   }
  ],
  "ENZO TIPSTER🇦🇷": [
