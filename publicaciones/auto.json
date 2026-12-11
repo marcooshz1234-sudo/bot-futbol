@@ -30856,12 +30856,12 @@
       "1552851|Both Teams Score|Yes"
     ],
     "cuotas": [
-      1.67,
+      1.7,
       1.5,
       1.62,
       1.8,
       1.67,
-      1.53
+      1.5
     ],
     "origen": "threads_locas",
     "cuota_bet365": null,
@@ -30872,7 +30872,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-11T20:32"
   },
   {
     "id": "2026-12-12-loca-th-noche-2230-duelo",
