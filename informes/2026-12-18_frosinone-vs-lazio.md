@@ -1,10 +1,10 @@
 # Frosinone – Lazio
 **Serie A** · Regular Season - 16 · 18/12/2026 18:30 (hora España) · Stadio Benito Stirpe
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Actualizadas: 10/12 22:05_
+_Actualizadas: 11/12 23:39_
 
 - **1X2:** 1 **2.70**  ·  X **3.90**  ·  2 **2.30**
 - **Doble oportunidad:** 1X **1.57**  ·  12 **1.25**  ·  X2 **1.44**
@@ -54,53 +54,53 @@ _Actualizadas: 10/12 22:05_
 ## Estadísticas de equipo
 | | Frosinone (total) | Frosinone en casa | Lazio (total) | Lazio fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 9 | 15 | 7 |
-| Forma (últimos 5) | EVDDV | EVVVV | EVVEV | VEVVV |
-| Balance | 8V 4E 4D | 7V 1E 1D | 11V 3E 1D | 6V 1E 0D |
-| Goles a favor / partido | 2,31 | 3,00 | 2,13 | 2,43 |
-| Goles en contra / partido | 1,62 | 1,22 | 0,93 | 0,71 |
-| Goles a favor 1ª parte | 1,44 | 1,78 | 1,07 | 1,14 |
+| Partidos analizados | 17 | 9 | 15 | 7 |
+| Forma (últimos 5) | VEVDD | EVVVV | EVVEV | VEVVV |
+| Balance | 9V 4E 4D | 7V 1E 1D | 11V 3E 1D | 6V 1E 0D |
+| Goles a favor / partido | 2,35 | 3,00 | 2,13 | 2,43 |
+| Goles en contra / partido | 1,65 | 1,22 | 0,93 | 0,71 |
+| Goles a favor 1ª parte | 1,47 | 1,78 | 1,07 | 1,14 |
 | Goles a favor 2ª parte | 0,88 | 1,22 | 1,07 | 1,29 |
-| Goles en contra 1ª parte | 0,81 | 0,44 | 0,33 | 0,29 |
-| Goles en contra 2ª parte | 0,81 | 0,78 | 0,60 | 0,43 |
+| Goles en contra 1ª parte | 0,82 | 0,44 | 0,33 | 0,29 |
+| Goles en contra 2ª parte | 0,82 | 0,78 | 0,60 | 0,43 |
 | Más de 1,5 goles | 88% | 89% | 87% | 86% |
-| Más de 2,5 goles | 62% | 67% | 67% | 57% |
-| Más de 3,5 goles | 44% | 56% | 27% | 14% |
-| Ambos marcan | 56% | 56% | 60% | 57% |
-| Portería a cero | 25% | 33% | 33% | 43% |
-| Se queda sin marcar | 19% | 11% | 7% | 0% |
-| xG a favor | 1,83 | 2,04 | 1,55 | 1,57 |
-| xG en contra | 2,02 | 1,71 | 1,29 | 1,38 |
+| Más de 2,5 goles | 65% | 67% | 67% | 57% |
+| Más de 3,5 goles | 47% | 56% | 27% | 14% |
+| Ambos marcan | 59% | 56% | 60% | 57% |
+| Portería a cero | 24% | 33% | 33% | 43% |
+| Se queda sin marcar | 18% | 11% | 7% | 0% |
+| xG a favor | 1,84 | 2,04 | 1,55 | 1,57 |
+| xG en contra | 1,96 | 1,71 | 1,29 | 1,38 |
 | Tiros / partido | 19,6 | 19,6 | 14,6 | 14,4 |
-| Tiros a puerta / partido | 6,9 | 7,7 | 4,7 | 4,6 |
-| Tiros recibidos | 17,5 | 18,2 | 11,9 | 12,3 |
+| Tiros a puerta / partido | 7,2 | 7,7 | 4,7 | 4,6 |
+| Tiros recibidos | 17,6 | 18,2 | 11,9 | 12,3 |
 | Tiros a puerta recibidos | 5,9 | 6,0 | 4,7 | 4,7 |
 | Posesión media % | 48 | 44 | 56 | 52 |
-| Córners a favor | 6,9 | 6,2 | 5,7 | 5,4 |
+| Córners a favor | 6,8 | 6,2 | 5,7 | 5,4 |
 | Córners en contra | 5,7 | 5,6 | 4,0 | 4,7 |
-| Córners a favor 1ª parte | 2,8 | 2,6 | 2,4 | 2,6 |
-| Córners a favor 2ª parte | 4,1 | 3,7 | 3,3 | 2,9 |
-| Córners totales del partido | 12,6 | 11,8 | 9,7 | 10,1 |
+| Córners a favor 1ª parte | 2,6 | 2,6 | 2,4 | 2,6 |
+| Córners a favor 2ª parte | 4,2 | 3,7 | 3,3 | 2,9 |
+| Córners totales del partido | 12,5 | 11,8 | 9,7 | 10,1 |
 | Córners totales 1ª parte | 6,1 | 5,7 | 4,6 | 5,1 |
 | Córners totales 2ª parte | 6,5 | 6,1 | 5,1 | 5,0 |
 | Más de 8,5 córners | 88% | 78% | 73% | 86% |
-| Más de 9,5 córners | 81% | 67% | 67% | 71% |
-| Más de 10,5 córners | 75% | 67% | 53% | 57% |
-| Faltas cometidas | 16,1 | 16,8 | 11,1 | 11,1 |
+| Más de 9,5 córners | 82% | 67% | 67% | 71% |
+| Más de 10,5 córners | 76% | 67% | 53% | 57% |
+| Faltas cometidas | 16,2 | 16,8 | 11,1 | 11,1 |
 | Faltas recibidas | 11,4 | 12,1 | 12,1 | 12,0 |
-| Amarillas propias | 1,9 | 1,3 | 1,5 | 1,3 |
+| Amarillas propias | 2,1 | 1,3 | 1,5 | 1,3 |
 | Amarillas del rival | 2,3 | 2,4 | 2,4 | 2,9 |
 | Rojas / partido | 0,00 | 0,00 | 0,07 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Frosinone | Recibe Frosinone | Tarjetas Frosinone | Goles Lazio | Recibe Lazio | Tarjetas Lazio |
 |---|---|---|---|---|---|---|
-| 1-15' | 5 | 4 | 3 | 4 | 1 | 0 |
+| 1-15' | 7 | 4 | 3 | 4 | 1 | 0 |
 | 16-30' | 11 | 3 | 3 | 5 | 3 | 5 |
-| 31-45' | 7 | 6 | 9 | 7 | 1 | 4 |
-| 46-60' | 5 | 5 | 4 | 7 | 3 | 3 |
-| 61-75' | 4 | 4 | 4 | 4 | 4 | 3 |
-| 76-90' | 5 | 4 | 7 | 5 | 2 | 8 |
+| 31-45' | 7 | 7 | 10 | 7 | 1 | 4 |
+| 46-60' | 5 | 5 | 6 | 7 | 3 | 3 |
+| 61-75' | 4 | 5 | 5 | 4 | 4 | 3 |
+| 76-90' | 6 | 4 | 8 | 5 | 2 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -118,35 +118,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Frosinone
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-11 | Serie A | Udinese 2-3 Frosinone | fuera | 6-6 | 19 (11) - 19 (5) | 5-2 |
 | 2026-12-05 | Serie A | Frosinone 4-4 Inter | casa | 5-7 | 19 (9) - 30 (11) | 2-1 |
 | 2026-11-28 | Serie A | Frosinone 3-0 Parma | casa | 10-5 | 22 (10) - 14 (4) | 1-3 |
 | 2026-11-22 | Serie A | AC Milan 5-1 Frosinone | fuera | 9-2 | 15 (3) - 12 (8) | 4-1 |
 | 2026-11-07 | Serie A | Cagliari 1-0 Frosinone | fuera | 13-3 | 29 (9) - 14 (4) | 3-3 |
 | 2026-11-01 | Serie A | Frosinone 2-0 Torino | casa | 7-7 | 20 (8) - 12 (3) | 1-3 |
-| 2026-10-29 | Serie A | Frosinone 5-1 Lecce | casa | 10-3 | 26 (9) - 15 (6) | 0-3 |
 
 ## Jugadores de Frosinone
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| L. Palmisani | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,4 | 0 | 0 |
-| G. Calò | M | 15 | 1267 | 5 | 1 | 34 | 2,3 | 14 | 0,9 | 17 | 27 | 1,8 | 1 | 0 |
-| G. Calvani | D | 14 | 1165 | 0 | 0 | 7 | 0,5 | 0 | 0,0 | 12 | 7 | 0,5 | 2 | 0 |
-| A. Oyono | D | 14 | 1163 | 1 | 1 | 15 | 1,1 | 4 | 0,3 | 11 | 19 | 1,4 | 3 | 0 |
-| R. Schmid | M | 15 | 1135 | 2 | 4 | 15 | 1,0 | 7 | 0,5 | 16 | 9 | 0,6 | 3 | 0 |
+| L. Palmisani | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,4 | 0 | 0 |
+| G. Calò | M | 16 | 1357 | 5 | 2 | 35 | 2,2 | 15 | 0,9 | 17 | 31 | 1,9 | 1 | 0 |
+| A. Oyono | D | 15 | 1253 | 1 | 1 | 15 | 1,0 | 4 | 0,3 | 11 | 20 | 1,3 | 3 | 0 |
+| R. Schmid | M | 16 | 1230 | 3 | 4 | 17 | 1,1 | 8 | 0,5 | 16 | 10 | 0,6 | 3 | 0 |
+| G. Calvani | D | 15 | 1166 | 0 | 0 | 7 | 0,5 | 0 | 0,0 | 12 | 7 | 0,5 | 2 | 0 |
 | G. Kvernadze | M | 14 | 1127 | 5 | 5 | 29 | 2,1 | 11 | 0,8 | 15 | 18 | 1,3 | 2 | 0 |
-| F. Ghedjemis | M | 13 | 1001 | 2 | 5 | 40 | 3,1 | 17 | 1,3 | 3 | 5 | 0,4 | 0 | 0 |
-| P. Masini | M | 14 | 960 | 1 | 2 | 11 | 0,8 | 2 | 0,1 | 27 | 10 | 0,7 | 3 | 0 |
-| G. Bracaglia | D | 13 | 946 | 1 | 1 | 8 | 0,6 | 5 | 0,4 | 14 | 8 | 0,6 | 5 | 0 |
-| I. Monterisi | D | 14 | 920 | 0 | 0 | 11 | 0,8 | 2 | 0,1 | 34 | 9 | 0,6 | 4 | 0 |
-| A. Raimondo | F | 12 | 872 | 9 | 1 | 31 | 2,6 | 12 | 1,0 | 17 | 12 | 1,0 | 3 | 0 |
-| G. Cittadini | D | 12 | 729 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 22 | 10 | 0,8 | 2 | 0 |
+| F. Ghedjemis | M | 14 | 1096 | 3 | 6 | 46 | 3,3 | 21 | 1,5 | 4 | 6 | 0,4 | 0 | 0 |
+| P. Masini | M | 15 | 1050 | 1 | 2 | 13 | 0,9 | 2 | 0,1 | 32 | 11 | 0,7 | 4 | 0 |
+| G. Bracaglia | D | 14 | 1036 | 1 | 1 | 9 | 0,6 | 6 | 0,4 | 17 | 8 | 0,6 | 6 | 0 |
+| I. Monterisi | D | 15 | 1010 | 1 | 0 | 13 | 0,9 | 4 | 0,3 | 39 | 9 | 0,6 | 5 | 0 |
+| A. Raimondo | F | 13 | 891 | 9 | 1 | 31 | 2,4 | 12 | 0,9 | 18 | 12 | 0,9 | 3 | 0 |
+| G. Cittadini | D | 13 | 788 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 23 | 11 | 0,8 | 3 | 0 |
+| A. Zerbin | M | 15 | 510 | 1 | 4 | 11 | 0,7 | 7 | 0,5 | 11 | 7 | 0,5 | 0 | 0 |
 | Matteo Cichella | M | 13 | 479 | 2 | 0 | 10 | 0,8 | 7 | 0,5 | 9 | 2 | 0,2 | 0 | 0 |
-| A. Zerbin | M | 14 | 439 | 1 | 3 | 9 | 0,6 | 6 | 0,4 | 10 | 7 | 0,5 | 0 | 0 |
-| S. Fini | F | 9 | 333 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 5 | 8 | 0,9 | 0 | 0 |
+| S. Fini | F | 10 | 352 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 5 | 8 | 0,8 | 0 | 0 |
 | A. Terzić | D | 9 | 323 | 2 | 0 | 8 | 0,9 | 2 | 0,2 | 7 | 2 | 0,2 | 1 | 0 |
+| T. Bobček | F | 7 | 314 | 4 | 1 | 14 | 2,0 | 7 | 1,0 | 6 | 3 | 0,4 | 0 | 0 |
 | E. Tchato | M | 5 | 278 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 3 | 0 | 0,0 | 0 | 0 |
 | D. Bîrligea | F | 8 | 274 | 2 | 0 | 16 | 2,0 | 8 | 1,0 | 5 | 1 | 0,1 | 0 | 0 |
-| T. Bobček | F | 6 | 243 | 4 | 1 | 14 | 2,3 | 7 | 1,2 | 5 | 3 | 0,5 | 0 | 0 |
 | L. Hasa | M | 7 | 205 | 0 | 1 | 8 | 1,1 | 3 | 0,4 | 4 | 9 | 1,3 | 0 | 0 |
 
 ## Últimos partidos de Lazio

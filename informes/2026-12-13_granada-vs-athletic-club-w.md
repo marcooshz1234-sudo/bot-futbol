@@ -1,12 +1,13 @@
 # Granada – Athletic Club W
 **Liga F** · Regular Season - 14 · 13/12/2026 12:00 (hora España) · Estadio Miguel Prieto
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:47_
+_Actualizadas: 11/12 23:37_
 
 - **1X2:** 1 **3.90**  ·  X **3.50**  ·  2 **1.73**
+- **Doble oportunidad:** 1X **1.91**  ·  12 **1.22**  ·  X2 **1.18**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
     - 1,5: más **1.28** · menos **3.50**
@@ -14,6 +15,19 @@ _Actualizadas: 11/12 16:47_
     - 3,5: más **3.25** · menos **1.33**
     - 4,5: más **6.00** · menos **1.11**
     - 5,5: más **9.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.10**
+- **Goles del local:**
+    - 0,5: más **1.50** · menos **2.50**
+    - 1,5: más **3.50** · menos **1.28**
+    - 2,5: más **8.00** · menos **1.06**
+- **Goles del visitante:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **7.50** · menos **1.07**
 - **1X2 descanso:** 1 **4.50**  ·  X **2.25**  ·  2 **2.30**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -22,6 +36,9 @@ _Actualizadas: 11/12 16:47_
     - 3,5: más **13.00** · menos **1.04**
 - **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
 - **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **2.50**  ·  2 **1.44**
+- **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **2.75**
+- **Win Both Halves:** 1 **17.00**  ·  2 **5.50**
 - **Results/Both Teams Score:** Home/Yes **8.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **4.00**  ·  Home/No **7.00**  ·  Draw/No **11.00**  ·  Away/No **3.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.38**
 

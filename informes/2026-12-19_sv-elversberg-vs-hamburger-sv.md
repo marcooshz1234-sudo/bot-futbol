@@ -1,7 +1,7 @@
 # SV Elversberg – Hamburger SV
 **Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · Waldstadion Kaiserlinde
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
 _Actualizadas: 11/12 16:50_
@@ -50,53 +50,53 @@ _Actualizadas: 11/12 16:50_
 ## Estadísticas de equipo
 | | SV Elversberg (total) | SV Elversberg en casa | Hamburger SV (total) | Hamburger SV fuera |
 |---|---|---|---|---|
-| Partidos analizados | 14 | 7 | 14 | 8 |
-| Forma (últimos 5) | VDDDV | VDVDV | VEDVD | VDDDV |
-| Balance | 6V 1E 7D | 4V 0E 3D | 6V 1E 7D | 3V 0E 5D |
-| Goles a favor / partido | 1,79 | 2,43 | 1,14 | 1,12 |
-| Goles en contra / partido | 2,07 | 1,86 | 2,00 | 2,25 |
-| Goles a favor 1ª parte | 0,93 | 1,57 | 0,43 | 0,50 |
-| Goles a favor 2ª parte | 0,86 | 0,86 | 0,71 | 0,62 |
-| Goles en contra 1ª parte | 0,57 | 0,43 | 0,71 | 0,88 |
-| Goles en contra 2ª parte | 1,50 | 1,43 | 1,29 | 1,38 |
-| Más de 1,5 goles | 79% | 86% | 79% | 88% |
-| Más de 2,5 goles | 71% | 71% | 71% | 75% |
-| Más de 3,5 goles | 57% | 57% | 50% | 50% |
-| Ambos marcan | 57% | 71% | 43% | 38% |
-| Portería a cero | 7% | 0% | 21% | 12% |
-| Se queda sin marcar | 43% | 29% | 43% | 50% |
-| xG a favor | 1,65 | 1,95 | 1,44 | 1,36 |
+| Partidos analizados | 14 | 7 | 15 | 8 |
+| Forma (últimos 5) | VDDDV | VDVDV | DVEDV | VDDDV |
+| Balance | 6V 1E 7D | 4V 0E 3D | 6V 1E 8D | 3V 0E 5D |
+| Goles a favor / partido | 1,79 | 2,43 | 1,13 | 1,12 |
+| Goles en contra / partido | 2,07 | 1,86 | 2,07 | 2,25 |
+| Goles a favor 1ª parte | 0,93 | 1,57 | 0,40 | 0,50 |
+| Goles a favor 2ª parte | 0,86 | 0,86 | 0,73 | 0,62 |
+| Goles en contra 1ª parte | 0,57 | 0,43 | 0,87 | 0,88 |
+| Goles en contra 2ª parte | 1,50 | 1,43 | 1,20 | 1,38 |
+| Más de 1,5 goles | 79% | 86% | 80% | 88% |
+| Más de 2,5 goles | 71% | 71% | 73% | 75% |
+| Más de 3,5 goles | 57% | 57% | 53% | 50% |
+| Ambos marcan | 57% | 71% | 47% | 38% |
+| Portería a cero | 7% | 0% | 20% | 12% |
+| Se queda sin marcar | 43% | 29% | 40% | 50% |
+| xG a favor | 1,65 | 1,95 | 1,42 | 1,36 |
 | xG en contra | 1,98 | 2,03 | 1,73 | 1,63 |
-| Tiros / partido | 14,3 | 15,4 | 12,1 | 11,8 |
-| Tiros a puerta / partido | 5,1 | 5,6 | 4,1 | 3,6 |
-| Tiros recibidos | 17,6 | 17,9 | 17,2 | 17,5 |
-| Tiros a puerta recibidos | 4,4 | 3,9 | 5,4 | 5,9 |
-| Posesión media % | 50 | 46 | 43 | 43 |
-| Córners a favor | 5,8 | 6,4 | 4,2 | 4,1 |
-| Córners en contra | 6,4 | 6,7 | 4,6 | 4,4 |
+| Tiros / partido | 14,3 | 15,4 | 12,3 | 11,8 |
+| Tiros a puerta / partido | 5,1 | 5,6 | 4,3 | 3,6 |
+| Tiros recibidos | 17,6 | 17,9 | 16,6 | 17,5 |
+| Tiros a puerta recibidos | 4,4 | 3,9 | 5,3 | 5,9 |
+| Posesión media % | 50 | 46 | 44 | 43 |
+| Córners a favor | 5,8 | 6,4 | 4,4 | 4,1 |
+| Córners en contra | 6,4 | 6,7 | 4,3 | 4,4 |
 | Córners a favor 1ª parte | 3,3 | 4,1 | 1,8 | 1,6 |
-| Córners a favor 2ª parte | 2,5 | 2,3 | 2,4 | 2,5 |
-| Córners totales del partido | 12,1 | 13,1 | 8,8 | 8,5 |
-| Córners totales 1ª parte | 6,4 | 7,9 | 4,4 | 4,0 |
-| Córners totales 2ª parte | 5,7 | 5,3 | 4,4 | 4,5 |
-| Más de 8,5 córners | 71% | 71% | 50% | 62% |
-| Más de 9,5 córners | 71% | 71% | 29% | 38% |
-| Más de 10,5 córners | 57% | 71% | 21% | 25% |
-| Faltas cometidas | 11,6 | 12,3 | 12,5 | 13,4 |
-| Faltas recibidas | 12,1 | 12,4 | 11,9 | 10,8 |
-| Amarillas propias | 1,5 | 1,9 | 1,6 | 1,8 |
+| Córners a favor 2ª parte | 2,5 | 2,3 | 2,6 | 2,5 |
+| Córners totales del partido | 12,1 | 13,1 | 8,7 | 8,5 |
+| Córners totales 1ª parte | 6,4 | 7,9 | 4,3 | 4,0 |
+| Córners totales 2ª parte | 5,7 | 5,3 | 4,5 | 4,5 |
+| Más de 8,5 córners | 71% | 71% | 47% | 62% |
+| Más de 9,5 córners | 71% | 71% | 27% | 38% |
+| Más de 10,5 córners | 57% | 71% | 20% | 25% |
+| Faltas cometidas | 11,6 | 12,3 | 12,3 | 13,4 |
+| Faltas recibidas | 12,1 | 12,4 | 12,5 | 10,8 |
+| Amarillas propias | 1,5 | 1,9 | 1,7 | 1,8 |
 | Amarillas del rival | 1,9 | 2,1 | 1,9 | 1,9 |
 | Rojas / partido | 0,00 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles SV Elversberg | Recibe SV Elversberg | Tarjetas SV Elversberg | Goles Hamburger SV | Recibe Hamburger SV | Tarjetas Hamburger SV |
 |---|---|---|---|---|---|---|
-| 1-15' | 6 | 3 | 1 | 3 | 2 | 2 |
+| 1-15' | 6 | 3 | 1 | 3 | 4 | 2 |
 | 16-30' | 4 | 2 | 2 | 1 | 4 | 2 |
-| 31-45' | 3 | 3 | 2 | 2 | 4 | 3 |
+| 31-45' | 3 | 3 | 2 | 2 | 5 | 5 |
 | 46-60' | 1 | 5 | 2 | 4 | 5 | 4 |
-| 61-75' | 3 | 7 | 8 | 1 | 7 | 4 |
-| 76-90' | 8 | 10 | 7 | 5 | 6 | 9 |
+| 61-75' | 3 | 7 | 8 | 1 | 7 | 5 |
+| 76-90' | 8 | 10 | 7 | 6 | 6 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -146,33 +146,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Hamburger SV
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-11 | Bundesliga | Hamburger SV 1-3 FC Schalke 04 | casa | 7-1 | 15 (7) - 8 (3) | 3-2 |
 | 2026-12-05 | Bundesliga | Union Berlin 1-2 Hamburger SV | fuera | 4-3 | 14 (6) - 22 (4) | 1-2 |
 | 2026-11-28 | Bundesliga | Hamburger SV 0-0 Bayern München | casa | 4-4 | 9 (3) - 11 (0) | 3-0 |
 | 2026-11-22 | Bundesliga | Werder Bremen 4-0 Hamburger SV | fuera | 8-1 | 17 (2) - 18 (7) | 3-3 |
 | 2026-11-06 | Bundesliga | Hamburger SV 3-1 Borussia Mönchengladbach | casa | 5-3 | 18 (9) - 19 (6) | 1-1 |
 | 2026-11-01 | Bundesliga | Eintracht Frankfurt 3-1 Hamburger SV | fuera | 6-6 | 12 (3) - 15 (10) | 4-2 |
-| 2026-10-27 | DFB-Pokal | Hamburger SV 1-3 Eintracht Frankfurt | casa | 5-3 | 15 (6) - 12 (5) | 0-4 |
 
 ## Jugadores de Hamburger SV
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Daniel Heuer Fernandes | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| D. Møller Wolfe | M | 12 | 1061 | 0 | 0 | 7 | 0,6 | 5 | 0,4 | 11 | 12 | 1,0 | 1 | 0 |
-| M. Adeline | M | 13 | 948 | 0 | 0 | 7 | 0,5 | 1 | 0,1 | 22 | 3 | 0,2 | 1 | 0 |
-| S. Bornauw | D | 11 | 944 | 0 | 0 | 5 | 0,5 | 2 | 0,2 | 7 | 2 | 0,2 | 0 | 0 |
-| A. Grønbæk | M | 13 | 939 | 3 | 5 | 20 | 1,5 | 9 | 0,7 | 9 | 18 | 1,4 | 3 | 0 |
+| Daniel Heuer Fernandes | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| D. Møller Wolfe | M | 13 | 1151 | 0 | 0 | 7 | 0,5 | 5 | 0,4 | 12 | 12 | 0,9 | 1 | 0 |
+| A. Grønbæk | M | 14 | 1029 | 3 | 5 | 20 | 1,4 | 9 | 0,6 | 9 | 19 | 1,4 | 3 | 0 |
+| S. Bornauw | D | 12 | 1028 | 1 | 0 | 7 | 0,6 | 4 | 0,3 | 8 | 3 | 0,2 | 0 | 0 |
+| M. Adeline | M | 14 | 1013 | 0 | 0 | 7 | 0,5 | 1 | 0,1 | 24 | 4 | 0,3 | 2 | 0 |
 | W. Omari | D | 11 | 917 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 8 | 0,7 | 4 | 0 |
-| Z. El Ouahdi | M | 11 | 809 | 0 | 1 | 10 | 0,9 | 3 | 0,3 | 6 | 11 | 1,0 | 2 | 0 |
-| N. Capaldo | M | 9 | 716 | 2 | 0 | 8 | 0,9 | 3 | 0,3 | 16 | 17 | 1,9 | 3 | 0 |
-| P. Daka | F | 11 | 653 | 0 | 1 | 17 | 1,5 | 5 | 0,5 | 8 | 12 | 1,1 | 0 | 0 |
-| A. Sambi Lokonga | M | 9 | 645 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 11 | 10 | 1,1 | 2 | 0 |
+| Z. El Ouahdi | M | 12 | 899 | 0 | 1 | 14 | 1,2 | 6 | 0,5 | 7 | 14 | 1,2 | 3 | 0 |
+| N. Capaldo | D | 10 | 806 | 2 | 0 | 8 | 0,8 | 3 | 0,3 | 17 | 20 | 2,0 | 4 | 0 |
+| P. Daka | F | 12 | 678 | 0 | 1 | 19 | 1,6 | 6 | 0,5 | 8 | 12 | 1,0 | 0 | 0 |
+| A. Sambi Lokonga | M | 10 | 651 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 11 | 11 | 1,1 | 2 | 0 |
+| Fábio Vieira | F | 10 | 557 | 1 | 1 | 19 | 1,9 | 9 | 0,9 | 4 | 17 | 1,7 | 0 | 0 |
 | S. Nandja | D | 7 | 541 | 1 | 0 | 5 | 0,7 | 1 | 0,1 | 6 | 1 | 0,1 | 3 | 0 |
+| T. Moffi | F | 14 | 493 | 3 | 0 | 10 | 0,7 | 5 | 0,4 | 6 | 0 | 0,0 | 0 | 0 |
 | Nicolai Remberg | M | 6 | 491 | 0 | 1 | 4 | 0,7 | 1 | 0,2 | 6 | 5 | 0,8 | 0 | 0 |
 | M. Muheim | M | 7 | 483 | 3 | 1 | 8 | 1,1 | 4 | 0,6 | 7 | 6 | 0,9 | 0 | 0 |
-| T. Moffi | F | 13 | 468 | 3 | 0 | 9 | 0,7 | 5 | 0,4 | 6 | 0 | 0,0 | 0 | 0 |
-| Fábio Vieira | M | 9 | 467 | 1 | 0 | 17 | 1,9 | 9 | 1,0 | 4 | 12 | 1,3 | 0 | 0 |
 | L. Lemke | M | 8 | 467 | 1 | 1 | 1 | 0,1 | 1 | 0,1 | 8 | 3 | 0,4 | 0 | 0 |
 | J. Torunarigha | D | 5 | 397 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 7 | 1 | 0,2 | 0 | 0 |
-| Otto Emerson Stange | F | 11 | 289 | 0 | 0 | 7 | 0,6 | 3 | 0,3 | 15 | 15 | 1,4 | 2 | 0 |
+| Alexander Røssing-Lelesiit | M | 9 | 360 | 0 | 0 | 10 | 1,1 | 3 | 0,3 | 9 | 12 | 1,3 | 1 | 0 |
+| Otto Emerson Stange | F | 12 | 354 | 0 | 0 | 7 | 0,6 | 3 | 0,2 | 16 | 16 | 1,3 | 2 | 0 |
 | Y. Poulsen | F | 8 | 288 | 2 | 0 | 8 | 1,0 | 3 | 0,4 | 5 | 6 | 0,8 | 0 | 0 |
-| Alexander Røssing-Lelesiit | F | 8 | 276 | 0 | 0 | 8 | 1,0 | 2 | 0,2 | 8 | 10 | 1,2 | 1 | 0 |

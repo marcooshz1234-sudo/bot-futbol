@@ -1,10 +1,18 @@
 # Valencia W – Barcelona W
 **Liga F** · Regular Season - 14 · 12/12/2026 16:30 (hora España) · Campo Municipal de Beniferri
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 11/12 23:36_
+
+- **1X2:** 1 **41.00**  ·  X **19.00**  ·  2 **1.02**
+- **Goles más/menos:**
+    - 2,5: más **1.17** · menos **4.50**
+- **Córners más/menos:**
+    - 9,5: más **1.80** · menos **1.91**
+- **1X2 descanso:** 1 **34.00**  ·  X **5.50**  ·  2 **1.14**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.50**  ·  Menos de 5 **2.00**  ·  Más de 4.5 **1.78**  ·  Menos de 4.5 **2.02**
 
 ## Estadísticas de equipo
 | | Valencia W (total) | Valencia W en casa | Barcelona W (total) | Barcelona W fuera |

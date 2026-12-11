@@ -1,10 +1,10 @@
 # Ospitaletto – Giana Erminio
 **Serie C** · Girone A - 18 · 12/12/2026 17:30 (hora España) · Stadio Comunale Gino Corioni
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:47_
+_Actualizadas: 11/12 23:36_
 
 - **1X2:** 1 **1.57**  ·  X **3.60**  ·  2 **5.00**
 - **Doble oportunidad:** 1X **1.11**  ·  12 **1.22**  ·  X2 **2.15**
@@ -29,6 +29,8 @@ _Actualizadas: 11/12 16:47_
     - 0,5: más **1.62** · menos **2.20**
     - 1,5: más **4.00** · menos **1.22**
     - 2,5: más **9.00** · menos **1.04**
+- **Córners más/menos:**
+    - 8,5: más **2.00** · menos **1.80**
 - **1X2 descanso:** 1 **2.10**  ·  X **2.25**  ·  2 **5.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -42,6 +44,8 @@ _Actualizadas: 11/12 16:47_
 - **Win Both Halves:** 1 **4.33**  ·  2 **21.00**
 - **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **5.50**  ·  Away/Yes **10.00**  ·  Home/No **2.62**  ·  Draw/No **10.00**  ·  Away/No **9.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.30**
+- **Total Corners (1st Half):**
+    - 4: más **2.05** · menos **1.75**
 
 ## Estadísticas de equipo
 | | Ospitaletto (total) | Ospitaletto en casa | Giana Erminio (total) | Giana Erminio fuera |

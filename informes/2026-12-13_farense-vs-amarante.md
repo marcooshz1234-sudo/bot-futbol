@@ -1,48 +1,47 @@
 # Farense – Amarante
 **Segunda Liga** · Regular Season - 14 · 13/12/2026 12:00 (hora España) · Estádio de São Luís
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:47_
+_Actualizadas: 11/12 23:37_
 
 - **1X2:** 1 **1.70**  ·  X **3.25**  ·  2 **4.50**
-- **Doble oportunidad:** 1X **1.18**  ·  12 **1.30**  ·  X2 **1.91**
-- **Ambos marcan:** Sí **1.91**  ·  No **1.80**
+- **Doble oportunidad:** 1X **1.17**  ·  12 **1.30**  ·  X2 **2.00**
+- **Ambos marcan:** Sí **2.00**  ·  No **1.73**
 - **Goles más/menos:**
-    - 0,5: más **1.07** · menos **9.00**
-    - 1,5: más **1.33** · menos **3.25**
-    - 2,5: más **2.05** · menos **1.75**
+    - 0,5: más **1.07** · menos **8.50**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.15** · menos **1.67**
     - 3,5: más **3.75** · menos **1.25**
-    - 4,5: más **8.00** · menos **1.08**
+    - 4,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.40** · menos **2.75**
-    - 1,5: más **3.00** · menos **1.36**
-    - 2,5: más **8.00** · menos **1.08**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
 - **Goles del local:**
     - 0,5: más **1.20** · menos **4.33**
-    - 1,5: más **1.91** · menos **1.80**
+    - 1,5: más **2.00** · menos **1.73**
     - 2,5: más **4.00** · menos **1.22**
-    - 3,5: más **10.00** · menos **1.06**
+    - 3,5: más **11.00** · menos **1.05**
 - **Goles del visitante:**
-    - 0,5: más **1.57** · menos **2.25**
-    - 1,5: más **3.75** · menos **1.25**
-    - 2,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.67** · menos **2.10**
+    - 1,5: más **4.33** · menos **1.20**
 - **Córners más/menos:**
     - 9,5: más **1.90** · menos **1.90**
 - **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.00**
-- **1X2 descanso:** 1 **2.40**  ·  X **2.20**  ·  2 **5.00**
+- **1X2 descanso:** 1 **2.40**  ·  X **2.10**  ·  2 **5.50**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.20** · menos **1.62**
-    - 2,5: más **5.00** · menos **1.17**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.38** · menos **1.53**
+    - 2,5: más **5.50** · menos **1.14**
 - **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
-- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
-- **To Win Either Half:** 1 **1.44**  ·  2 **2.62**
-- **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **6.50**
-- **Win Both Halves:** 1 **5.50**  ·  2 **19.00**
-- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **9.50**  ·  Home/No **2.75**  ·  Draw/No **9.00**  ·  Away/No **7.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.50**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.20**
+- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
+- **To Win Either Half:** 1 **1.44**  ·  2 **2.75**
+- **To Score In Both Halves By Teams:** 1 **3.25**  ·  2 **7.00**
+- **Win Both Halves:** 1 **5.50**  ·  2 **21.00**
+- **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **5.00**  ·  Away/Yes **10.00**  ·  Home/No **2.62**  ·  Draw/No **8.50**  ·  Away/No **8.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.62**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.05**
 - **Home Corners Over/Under:**
     - 5,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**

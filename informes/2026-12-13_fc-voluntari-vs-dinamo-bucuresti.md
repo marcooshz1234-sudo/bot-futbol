@@ -1,10 +1,10 @@
 # FC Voluntari – Dinamo Bucuresti
 **Liga I** · Regular Season - 19 · 13/12/2026 16:45 (hora España) · Stadionul Anghel Iordanescu
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:48_
+_Actualizadas: 11/12 23:37_
 
 - **1X2:** 1 **5.00**  ·  X **3.70**  ·  2 **1.62**
 - **Doble oportunidad:** 1X **2.25**  ·  12 **1.28**  ·  X2 **1.17**

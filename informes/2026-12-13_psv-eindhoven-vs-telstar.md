@@ -1,12 +1,12 @@
 # PSV Eindhoven – Telstar
 **Eredivisie** · Regular Season - 16 · 13/12/2026 12:15 (hora España) · Philips Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:47_
+_Actualizadas: 11/12 23:37_
 
-- **1X2:** 1 **1.12**  ·  X **9.00**  ·  2 **19.00**
+- **1X2:** 1 **1.11**  ·  X **9.50**  ·  2 **21.00**
 - **Doble oportunidad:** 1X **1.02**  ·  12 **1.07**  ·  X2 **6.00**
 - **Ambos marcan:** Sí **1.70**  ·  No **2.05**
 - **Goles más/menos:**

@@ -1,10 +1,10 @@
 # FCSB – Sepsi OSK Sfantu Gheorghe
 **Liga I** · Regular Season - 19 · 12/12/2026 19:00 (hora España) · Arena Nationala
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:47_
+_Actualizadas: 11/12 23:36_
 
 - **1X2:** 1 **1.30**  ·  X **4.75**  ·  2 **9.00**
 - **Doble oportunidad:** 1X **1.07**  ·  12 **1.18**  ·  X2 **3.40**

@@ -1,7 +1,7 @@
 # FSV Mainz 05 – 1. FC Köln
 **Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · Mewa Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
 _Actualizadas: 11/12 16:50_

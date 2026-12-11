@@ -1,7 +1,7 @@
 # FC Cartagena – Sevilla
 **Copa del Rey** · Round of 32 · 15/12/2026 21:00 (hora España) · Estadio Municipal Cartagonova
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,50 +9,50 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | FC Cartagena (total) | FC Cartagena en casa | Sevilla (total) | Sevilla fuera |
 |---|---|---|---|---|
-| Partidos analizados | 1 | 1 | 17 | 9 |
-| Forma (últimos 5) | V | V | VVVEE | VVDVD |
-| Balance | 1V 0E 0D | 1V 0E 0D | 9V 4E 4D | 5V 2E 2D |
-| Goles a favor / partido | 4,00 | 4,00 | 2,29 | 2,78 |
-| Goles en contra / partido | 3,00 | 3,00 | 1,41 | 1,67 |
-| Goles a favor 1ª parte | 1,00 | 1,00 | 0,82 | 1,11 |
-| Goles a favor 2ª parte | 3,00 | 3,00 | 1,47 | 1,67 |
-| Goles en contra 1ª parte | 3,00 | 3,00 | 0,53 | 0,33 |
-| Goles en contra 2ª parte | 0,00 | 0,00 | 0,88 | 1,33 |
-| Más de 1,5 goles | 100% | 100% | 82% | 89% |
-| Más de 2,5 goles | 100% | 100% | 65% | 78% |
-| Más de 3,5 goles | 100% | 100% | 53% | 67% |
-| Ambos marcan | 100% | 100% | 71% | 78% |
-| Portería a cero | 0% | 0% | 29% | 22% |
-| Se queda sin marcar | 0% | 0% | 6% | 0% |
-| xG a favor | – | – | 1,24 | 0,95 |
-| xG en contra | – | – | 1,23 | 1,38 |
-| Tiros / partido | 18,0 | 18,0 | 13,9 | 12,2 |
-| Tiros a puerta / partido | 5,0 | 5,0 | 5,6 | 6,0 |
-| Tiros recibidos | 29,0 | 29,0 | 11,6 | 13,2 |
-| Tiros a puerta recibidos | 14,0 | 14,0 | 4,4 | 5,9 |
+| Partidos analizados | 1 | 1 | 18 | 10 |
+| Forma (últimos 5) | V | V | EVVVE | EVVDV |
+| Balance | 1V 0E 0D | 1V 0E 0D | 9V 5E 4D | 5V 3E 2D |
+| Goles a favor / partido | 4,00 | 4,00 | 2,17 | 2,50 |
+| Goles en contra / partido | 3,00 | 3,00 | 1,33 | 1,50 |
+| Goles a favor 1ª parte | 1,00 | 1,00 | 0,78 | 1,00 |
+| Goles a favor 2ª parte | 3,00 | 3,00 | 1,39 | 1,50 |
+| Goles en contra 1ª parte | 3,00 | 3,00 | 0,50 | 0,30 |
+| Goles en contra 2ª parte | 0,00 | 0,00 | 0,83 | 1,20 |
+| Más de 1,5 goles | 100% | 100% | 78% | 80% |
+| Más de 2,5 goles | 100% | 100% | 61% | 70% |
+| Más de 3,5 goles | 100% | 100% | 50% | 60% |
+| Ambos marcan | 100% | 100% | 67% | 70% |
+| Portería a cero | 0% | 0% | 33% | 30% |
+| Se queda sin marcar | 0% | 0% | 11% | 10% |
+| xG a favor | – | – | 1,20 | 0,90 |
+| xG en contra | – | – | 1,22 | 1,34 |
+| Tiros / partido | 18,0 | 18,0 | 13,6 | 11,9 |
+| Tiros a puerta / partido | 5,0 | 5,0 | 5,4 | 5,7 |
+| Tiros recibidos | 29,0 | 29,0 | 11,7 | 13,3 |
+| Tiros a puerta recibidos | 14,0 | 14,0 | 4,2 | 5,4 |
 | Posesión media % | 35 | 35 | 45 | 42 |
-| Córners a favor | 5,0 | 5,0 | 3,9 | 3,2 |
-| Córners en contra | 8,0 | 8,0 | 3,2 | 3,4 |
+| Córners a favor | 5,0 | 5,0 | 3,7 | 3,0 |
+| Córners en contra | 8,0 | 8,0 | 3,4 | 3,7 |
 | Córners a favor 1ª parte | 0,0 | 0,0 | 1,4 | 1,6 |
-| Córners a favor 2ª parte | 2,0 | 2,0 | 2,4 | 1,6 |
-| Córners totales del partido | 13,0 | 13,0 | 7,1 | 6,6 |
+| Córners a favor 2ª parte | 2,0 | 2,0 | 2,3 | 1,4 |
+| Córners totales del partido | 13,0 | 13,0 | 7,1 | 6,7 |
 | Córners totales 1ª parte | 5,0 | 5,0 | 2,9 | 3,1 |
-| Córners totales 2ª parte | 4,0 | 4,0 | 4,2 | 3,5 |
-| Más de 8,5 córners | 100% | 100% | 44% | 25% |
-| Más de 9,5 córners | 100% | 100% | 19% | 12% |
-| Más de 10,5 córners | 100% | 100% | 12% | 12% |
-| Faltas cometidas | 20,0 | 20,0 | 15,2 | 15,5 |
-| Faltas recibidas | 14,0 | 14,0 | 12,8 | 12,0 |
-| Amarillas propias | 4,0 | 4,0 | 3,1 | 4,0 |
+| Córners totales 2ª parte | 4,0 | 4,0 | 4,2 | 3,6 |
+| Más de 8,5 córners | 100% | 100% | 41% | 22% |
+| Más de 9,5 córners | 100% | 100% | 18% | 11% |
+| Más de 10,5 córners | 100% | 100% | 12% | 11% |
+| Faltas cometidas | 20,0 | 20,0 | 15,1 | 15,2 |
+| Faltas recibidas | 14,0 | 14,0 | 13,0 | 12,4 |
+| Amarillas propias | 4,0 | 4,0 | 2,9 | 3,7 |
 | Amarillas del rival | 5,0 | 5,0 | 2,2 | 1,9 |
-| Rojas / partido | 1,00 | 1,00 | 0,25 | 0,38 |
+| Rojas / partido | 1,00 | 1,00 | 0,24 | 0,33 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles FC Cartagena | Recibe FC Cartagena | Tarjetas FC Cartagena | Goles Sevilla | Recibe Sevilla | Tarjetas Sevilla |
 |---|---|---|---|---|---|---|
 | 1-15' | 0 | 1 | 0 | 6 | 3 | 2 |
 | 16-30' | 0 | 0 | 0 | 6 | 3 | 7 |
-| 31-45' | 1 | 2 | 1 | 2 | 3 | 6 |
+| 31-45' | 1 | 2 | 1 | 2 | 3 | 7 |
 | 46-60' | 0 | 0 | 0 | 8 | 4 | 5 |
 | 61-75' | 0 | 0 | 1 | 4 | 5 | 9 |
 | 76-90' | 3 | 0 | 3 | 13 | 6 | 26 |
@@ -92,33 +92,33 @@ _Sin precedentes recientes._
 ## Últimos partidos de Sevilla
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-11 | LaLiga | Elche 0-0 Sevilla | fuera | 1-6 | 9 (3) - 14 (2) | 1-2 |
 | 2026-12-07 | LaLiga | Sevilla 6-1 Malaga | casa | 5-4 | 17 (9) - 9 (1) | 2-3 |
 | 2026-12-03 | Copa del Rey | Atlético Paso 1-8 Sevilla | fuera | 6-3 | 24 (14) - 6 (3) | 4-3 |
 | 2026-11-29 | LaLiga | Real Sociedad 2-4 Sevilla | fuera | 3-2 | 9 (7) - 20 (9) | 4-1 |
 | 2026-11-21 | LaLiga | Sevilla 1-1 Real Betis | casa | 7-2 | 25 (6) - 6 (3) | 5-4 |
 | 2026-11-06 | LaLiga | Sevilla 0-0 Alaves | casa | 5-4 | 13 (3) - 9 (2) | 1-3 |
-| 2026-11-01 | LaLiga | Getafe 3-1 Sevilla | fuera | 2-2 | 12 (4) - 11 (5) | 4-2 |
 
 ## Jugadores de Sevilla
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| O. Vlachodimos | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 1 | 0 |
-| G. Suazo | D | 15 | 1347 | 1 | 0 | 7 | 0,5 | 4 | 0,3 | 24 | 20 | 1,3 | 3 | 0 |
-| Juan Iglesias | D | 15 | 1326 | 1 | 2 | 12 | 0,8 | 6 | 0,4 | 20 | 21 | 1,4 | 3 | 0 |
-| L. Agoumé | M | 15 | 1310 | 0 | 1 | 4 | 0,3 | 1 | 0,1 | 28 | 8 | 0,5 | 4 | 0 |
-| Kike Salas | D | 13 | 1168 | 2 | 1 | 14 | 1,1 | 6 | 0,5 | 18 | 12 | 0,9 | 3 | 1 |
-| Andrés Castrín | D | 14 | 1126 | 0 | 0 | 7 | 0,5 | 2 | 0,1 | 8 | 3 | 0,2 | 4 | 0 |
-| Y. Fofana | M | 12 | 977 | 3 | 3 | 19 | 1,6 | 8 | 0,7 | 7 | 9 | 0,8 | 1 | 0 |
-| Félix Correia | M | 11 | 815 | 3 | 3 | 17 | 1,5 | 7 | 0,6 | 9 | 12 | 1,1 | 1 | 0 |
+| O. Vlachodimos | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 1 | 0 |
+| G. Suazo | D | 16 | 1437 | 1 | 0 | 8 | 0,5 | 4 | 0,2 | 26 | 21 | 1,3 | 4 | 0 |
+| Juan Iglesias | D | 16 | 1416 | 1 | 2 | 12 | 0,8 | 6 | 0,4 | 23 | 23 | 1,4 | 3 | 0 |
+| L. Agoumé | M | 16 | 1400 | 0 | 1 | 4 | 0,2 | 1 | 0,1 | 29 | 9 | 0,6 | 4 | 0 |
+| Kike Salas | D | 14 | 1258 | 2 | 1 | 14 | 1,0 | 6 | 0,4 | 18 | 15 | 1,1 | 3 | 1 |
+| Andrés Castrín | D | 15 | 1216 | 0 | 0 | 7 | 0,5 | 2 | 0,1 | 8 | 3 | 0,2 | 4 | 0 |
+| Y. Fofana | M | 13 | 1067 | 3 | 3 | 19 | 1,5 | 8 | 0,6 | 7 | 9 | 0,7 | 1 | 0 |
+| Félix Correia | M | 12 | 897 | 3 | 3 | 17 | 1,4 | 7 | 0,6 | 9 | 13 | 1,1 | 1 | 0 |
+| L. Stassin | F | 11 | 728 | 1 | 2 | 19 | 1,7 | 6 | 0,5 | 11 | 12 | 1,1 | 0 | 0 |
 | R. Ure | F | 15 | 709 | 4 | 3 | 17 | 1,1 | 7 | 0,5 | 18 | 20 | 1,3 | 2 | 0 |
-| L. Stassin | F | 10 | 667 | 1 | 2 | 18 | 1,8 | 5 | 0,5 | 10 | 9 | 0,9 | 0 | 0 |
-| C. Ejuke | F | 14 | 585 | 2 | 5 | 11 | 0,8 | 5 | 0,4 | 4 | 9 | 0,6 | 1 | 0 |
+| C. Ejuke | F | 15 | 602 | 2 | 5 | 11 | 0,7 | 5 | 0,3 | 5 | 9 | 0,6 | 1 | 0 |
+| Isaac | F | 15 | 582 | 6 | 3 | 18 | 1,2 | 8 | 0,5 | 17 | 11 | 0,7 | 7 | 1 |
+| G. Kochorashvili | M | 12 | 564 | 0 | 1 | 6 | 0,5 | 1 | 0,1 | 8 | 9 | 0,8 | 2 | 0 |
 | Miguel Sierra | M | 8 | 564 | 2 | 0 | 9 | 1,1 | 5 | 0,6 | 8 | 14 | 1,8 | 2 | 0 |
-| Isaac | F | 14 | 553 | 6 | 3 | 16 | 1,1 | 8 | 0,6 | 16 | 9 | 0,6 | 7 | 1 |
-| Jon Guridi | M | 10 | 497 | 1 | 0 | 5 | 0,5 | 4 | 0,4 | 9 | 3 | 0,3 | 3 | 0 |
-| G. Kochorashvili | M | 11 | 492 | 0 | 1 | 4 | 0,4 | 0 | 0,0 | 7 | 7 | 0,6 | 2 | 0 |
+| Jon Guridi | M | 11 | 515 | 1 | 0 | 6 | 0,5 | 5 | 0,5 | 9 | 3 | 0,3 | 3 | 0 |
+| R. Vargas | M | 9 | 468 | 3 | 0 | 12 | 1,3 | 6 | 0,7 | 8 | 6 | 0,7 | 1 | 0 |
 | A. Sangante | D | 8 | 453 | 0 | 1 | 2 | 0,2 | 1 | 0,1 | 13 | 2 | 0,2 | 2 | 1 |
-| R. Vargas | M | 8 | 395 | 3 | 0 | 11 | 1,4 | 6 | 0,8 | 5 | 5 | 0,6 | 1 | 0 |
-| Peque Fernández | F | 8 | 340 | 3 | 1 | 7 | 0,9 | 6 | 0,8 | 12 | 14 | 1,8 | 2 | 0 |
+| Peque Fernández | F | 9 | 348 | 3 | 1 | 7 | 0,8 | 6 | 0,7 | 12 | 14 | 1,6 | 2 | 0 |
 | Manu Bueno | M | 6 | 233 | 2 | 0 | 6 | 1,0 | 3 | 0,5 | 7 | 4 | 0,7 | 0 | 1 |
 | Julio Díaz | D | 7 | 202 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 2 | 4 | 0,6 | 1 | 0 |

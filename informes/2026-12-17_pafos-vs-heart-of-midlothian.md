@@ -1,7 +1,7 @@
 # Pafos – Heart Of Midlothian
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Alphamega Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

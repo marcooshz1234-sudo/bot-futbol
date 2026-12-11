@@ -1,10 +1,10 @@
 # Juventus – Monza
 **Serie A** · Regular Season - 15 · 14/12/2026 20:45 (hora España) · Allianz Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:48_
+_Actualizadas: 11/12 23:38_
 
 - **1X2:** 1 **1.42**  ·  X **4.50**  ·  2 **8.00**
 - **Doble oportunidad:** 1X **1.08**  ·  12 **1.18**  ·  X2 **2.75**

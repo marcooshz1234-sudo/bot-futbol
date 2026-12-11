@@ -1,20 +1,21 @@
 # Renate – PRO Vercelli
 **Serie C** · Girone A - 18 · 12/12/2026 17:30 (hora España) · Mino Favini
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:47_
+_Actualizadas: 11/12 23:36_
 
 - **1X2:** 1 **1.65**  ·  X **3.50**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.22**  ·  X2 **2.10**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 1,5: más **1.22** · menos **4.00**
-    - 2,5: más **1.75** · menos **2.05**
-    - 3,5: más **2.75** · menos **1.40**
-    - 4,5: más **5.00** · menos **1.14**
-    - 5,5: más **8.50** · menos **1.05**
+    - 0,5: más **1.05** · menos **8.50**
+    - 1,5: más **1.25** · menos **3.75**
+    - 2,5: más **1.85** · menos **1.95**
+    - 3,5: más **3.25** · menos **1.33**
+    - 4,5: más **5.50** · menos **1.12**
+    - 5,5: más **9.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.50** · menos **1.50**
@@ -28,6 +29,9 @@ _Actualizadas: 11/12 16:47_
     - 0,5: más **1.50** · menos **2.50**
     - 1,5: más **3.40** · menos **1.30**
     - 2,5: más **8.00** · menos **1.06**
+- **Córners más/menos:**
+    - 8,5: más **1.67** · menos **2.10**
+    - 9: más **1.95** · menos **1.85**
 - **1X2 descanso:** 1 **2.20**  ·  X **2.30**  ·  2 **4.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
@@ -41,6 +45,7 @@ _Actualizadas: 11/12 16:47_
 - **Win Both Halves:** 1 **4.50**  ·  2 **19.00**
 - **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **8.50**  ·  Home/No **3.00**  ·  Draw/No **12.00**  ·  Away/No **9.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.62**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.80**  ·  Menos de 4 **2.00**
 
 ## Estadísticas de equipo
 | | Renate (total) | Renate en casa | PRO Vercelli (total) | PRO Vercelli fuera |

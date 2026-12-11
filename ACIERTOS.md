@@ -1,6 +1,6 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 795 · aciertos: 494 (62%) · beneficio a 1 € por pick: -73.51 €
+Picks ya jugados: 797 · aciertos: 495 (62%) · beneficio a 1 € por pick: -73.31 €
 
 ## Por tipo
 
@@ -8,7 +8,7 @@ Picks ya jugados: 795 · aciertos: 494 (62%) · beneficio a 1 € por pick: -73.
 |---|---|---|---|---|
 | goles | 169 | 261 | 65% | -19.14 € |
 | jugador | 163 | 255 | 64% | -29.92 € |
-| resultado | 96 | 155 | 62% | -7.09 € |
+| resultado | 97 | 157 | 62% | -6.89 € |
 | corners | 29 | 51 | 57% | -3.76 € |
 | tarjetas | 26 | 47 | 55% | -5.54 € |
 | tiros | 8 | 15 | 53% | -1.74 € |
@@ -40,11 +40,11 @@ Picks ya jugados: 795 · aciertos: 494 (62%) · beneficio a 1 € por pick: -73.
 | Player Fouls Committed · Calvin Bassey - 1 | 2 | 3 | 67% |
 | Corners 1x2 · Away | 2 | 3 | 67% |
 | Home Team Total Cards · Over 1.5 | 19 | 29 | 66% |
-| Match Winner · Home | 19 | 30 | 63% |
 | Total - Home · Over 0.5 | 15 | 24 | 62% |
+| Match Winner · Home | 19 | 31 | 61% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
+| Match Winner · Away | 13 | 22 | 59% |
 | Total - Away · Over 0.5 | 30 | 52 | 58% |
-| Match Winner · Away | 12 | 21 | 57% |
 | Shots.1x2 · Away | 5 | 9 | 56% |
 | Both Teams Score · Yes | 14 | 28 | 50% |
 | Away Team Total Cards · Over 1.5 | 4 | 8 | 50% |
@@ -63,6 +63,10 @@ Picks ya jugados: 795 · aciertos: 494 (62%) · beneficio a 1 € por pick: -73.
 | Home Team Total Cards · Over 0.5 | 1 | 6 | 17% |
 
 ## Últimos días
+
+### 2026-12-11 · 1/2
+- ❌ Gana el Hamburger SV · 2.25 (1-3)
+- ✅ Gana el Frosinone · 2.20 (2-3)
 
 ### 2026-12-10 · 10/13
 - ✅ Gana el Universitatea Craiova · 2.10 (0-3)
@@ -155,11 +159,4 @@ Picks ya jugados: 795 · aciertos: 494 (62%) · beneficio a 1 € por pick: -73.
 - ✅ PEC Zwolle hace más de 4,5 córners · 1.73 (0-0)
 - ✅ Más de 9,5 córners en Fortuna Sittard–PEC Zwolle · 1.67 (0-0)
 - ✅ Celta Vigo marca · 1.73 (4-1)
-
-### 2026-12-04 · 3/5
-- ❌ FCSB hace más de 4,5 córners · 1.73 (0-2)
-- ✅ Ismail Diallo comete 1+ faltas · 1.28 (0-2)
-- ❌ Mark McKenzie comete 1+ faltas · 1.44 (0-2)
-- ✅ Sheffield Utd o empate · 1.62 (1-1)
-- ✅ Liam Kitching comete 1+ faltas · 1.33 (1-1)
 

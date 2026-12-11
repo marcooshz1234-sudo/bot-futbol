@@ -1,0 +1,183 @@
+# Utrecht – Heerenveen
+**Eredivisie** · Regular Season - 17 · 19/12/2026 21:00 (hora España) · Stadion Galgenwaard
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+
+## Cuotas Bet365
+_Actualizadas: 11/12 23:40_
+
+- **1X2:** 1 **2.90**  ·  X **3.80**  ·  2 **2.15**
+- **Doble oportunidad:** 1X **1.67**  ·  12 **1.25**  ·  X2 **1.40**
+- **Ambos marcan:** Sí **1.36**  ·  No **3.00**
+- **Goles más/menos:**
+    - 1,5: más **1.11** · menos **6.50**
+    - 2,5: más **1.40** · menos **2.88**
+    - 3,5: más **2.00** · menos **1.73**
+    - 4,5: más **3.40** · menos **1.30**
+    - 5,5: más **6.00** · menos **1.12**
+    - 6,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
+- **Goles del visitante:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **7.00** · menos **1.10**
+- **1X2 descanso:** 1 **3.25**  ·  X **2.60**  ·  2 **2.62**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.62** · menos **2.20**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Both Teams Score - First Half:** Sí **3.25**  ·  No **1.33**
+- **Both Teams To Score - Second Half:** Sí **2.25**  ·  No **1.57**
+- **To Win Either Half:** 1 **1.83**  ·  2 **1.57**
+- **To Score In Both Halves By Teams:** 1 **3.00**  ·  2 **2.50**
+- **Win Both Halves:** 1 **10.00**  ·  2 **6.50**
+- **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.33**  ·  Away/Yes **3.25**  ·  Home/No **7.00**  ·  Draw/No **23.00**  ·  Away/No **5.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.57**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **3.75**
+- **Away Player Shots On Target Total:** Lanroy Machine **7.50**  ·  Angel Alarcon **5.50**  ·  Hristiyan Petrov **23.00**  ·  Mees Hilgers **21.00**  ·  Nolhan Courtens **7.50**  ·  Neville Nwankwo **17.00**  ·  Arthur Zagre **51.00**  ·  Mats Egbring **34.00**  ·  Darling Bladi **34.00**  ·  Kevin Paredes **34.00**  ·  Dylan Vente **17.00**  ·  Nordin Amrabat **41.00**  ·  Jacob Trenskow **21.00**  ·  Levi Smans **26.00**  ·  Oliver Braude **51.00**  ·  Sam Kersten **17.00**  ·  Dirk Proper **29.00**  ·  Yoann Cathline **23.00**  ·  Adrian Blake **34.00**  ·  Siebe Horemans **15.00**  ·  Matisse Didden **17.00**  ·  Davy van den Berg **41.00**  ·  Marcus Linday **23.00**  ·  Ringo Meerveld **19.00**  ·  Oualid Agougil **10.00**  ·  Joris van Overeem **11.00**  ·  Emmanuel Owen **21.00**  ·  Niklas Vesterlund **34.00**  ·  Jamie Schuldes **17.00**  ·  Artem Stepanov **3.40**  ·  Dani de Wit **13.00**  ·  Jakov Medic **13.00**  ·  Luca Oyen **34.00**  ·  Guus Offerhaus **17.00**  ·  Maxence Rivera **12.00**  ·  Maas Willemsen **13.00**  ·  Sem van Duijn **3.75**
+- **Home Player Shots:** Jakov Medic - 1 **1.80**  ·  Jakov Medic - 2 **4.33**  ·  Jakov Medic - 3 **13.00**  ·  Marius Broholm - 1 **1.08**  ·  Marius Broholm - 2 **1.40**  ·  Marius Broholm - 3 **2.10**  ·  Marius Broholm - 4 **3.75**  ·  Marius Broholm - 5 **8.00**  ·  Yoann Cathline - 1 **1.01**  ·  Artem Stepanov - 1 **1.02**  ·  Angel Alarcon - 1 **1.10**  ·  Emmanuel Owen - 1 **1.08**  ·  Davy van den Berg - 1 **1.06**  ·  Adrian Blake - 1 **1.07**  ·  Kevin Paredes - 1 **1.11**  ·  Dani de Wit - 1 **1.08**  ·  Ferdinand Pohl - 1 **1.40**  ·  Joris van Overeem - 1 **1.40**  ·  Arthur Zagre - 1 **1.28**  ·  Siebe Horemans - 1 **1.44**  ·  Niklas Vesterlund - 1 **1.67**  ·  Guus Offerhaus - 1 **1.80**  ·  Matisse Didden - 1 **1.62**  ·  Neville Nwankwo - 1 **2.00**  ·  Per Kloosterboer - 1 **1.73**  ·  Yoann Cathline - 2 **1.12**  ·  Artem Stepanov - 2 **1.17**  ·  Angel Alarcon - 2 **1.44**  ·  Emmanuel Owen - 2 **1.40**  ·  Davy van den Berg - 2 **1.30**  ·  Adrian Blake - 2 **1.36**  ·  Kevin Paredes - 2 **1.53**  ·  Dani de Wit - 2 **1.40**  ·  Ferdinand Pohl - 2 **2.62**  ·  Joris van Overeem - 2 **2.62**  ·  Arthur Zagre - 2 **2.20**  ·  Siebe Horemans - 2 **2.75**  ·  Niklas Vesterlund - 2 **4.00**  ·  Guus Offerhaus - 2 **4.33**  ·  Matisse Didden - 2 **3.75**  ·  Neville Nwankwo - 2 **5.50**  ·  Per Kloosterboer - 2 **4.33**  ·  Yoann Cathline - 3 **1.40**  ·  Artem Stepanov - 3 **1.50**  ·  Angel Alarcon - 3 **2.25**  ·  Emmanuel Owen - 3 **2.20**  ·  Davy van den Berg - 3 **1.83**  ·  Adrian Blake - 3 **2.00**  ·  Kevin Paredes - 3 **2.50**  ·  Dani de Wit - 3 **2.20**  ·  Ferdinand Pohl - 3 **6.00**  ·  Joris van Overeem - 3 **6.00**  ·  Arthur Zagre - 3 **4.50**  ·  Siebe Horemans - 3 **7.00**  ·  Niklas Vesterlund - 3 **11.00**  ·  Guus Offerhaus - 3 **13.00**  ·  Matisse Didden - 3 **10.00**  ·  Neville Nwankwo - 3 **17.00**  ·  Per Kloosterboer - 3 **13.00**  ·  Yoann Cathline - 4 **1.91**  ·  Artem Stepanov - 4 **2.20**  ·  Angel Alarcon - 4 **4.00**  ·  Emmanuel Owen - 4 **3.75**  ·  Davy van den Berg - 4 **3.25**  ·  Adrian Blake - 4 **3.50**  ·  Kevin Paredes - 4 **4.50**  ·  Dani de Wit - 4 **3.75**  ·  Ferdinand Pohl - 4 **15.00**  ·  Joris van Overeem - 4 **15.00**  ·  Arthur Zagre - 4 **11.00**  ·  Siebe Horemans - 4 **17.00**  ·  Yoann Cathline - 5 **3.00**  ·  Artem Stepanov - 5 **3.50**  ·  Angel Alarcon - 5 **9.00**  ·  Emmanuel Owen - 5 **8.00**  ·  Davy van den Berg - 5 **5.50**  ·  Adrian Blake - 5 **6.50**  ·  Kevin Paredes - 5 **10.00**  ·  Yoann Cathline - 6 **5.00**  ·  Artem Stepanov - 6 **6.50**  ·  Angel Alarcon - 6 **17.00**  ·  Emmanuel Owen - 6 **15.00**  ·  Davy van den Berg - 6 **11.00**  ·  Adrian Blake - 6 **13.00**  ·  Yoann Cathline - 7 **9.00**  ·  Artem Stepanov - 7 **13.00**  ·  Dani de Wit - 5 **8.00**  ·  Arthur Zagre - 5 **21.00**  ·  Kevin Paredes - 6 **21.00**  ·  Dani de Wit - 6 **15.00**  ·  Davy van den Berg - 7 **21.00**  ·  Adrian Blake - 7 **21.00**  ·  Yoann Cathline - 8 **17.00**  ·  Artem Stepanov - 8 **21.00**  ·  Sem van Duijn - 1 **1.04**  ·  Sem van Duijn - 2 **1.22**  ·  Sem van Duijn - 3 **1.67**  ·  Sem van Duijn - 4 **2.62**  ·  Sem van Duijn - 5 **4.50**  ·  Sem van Duijn - 6 **9.00**  ·  Sem van Duijn - 7 **17.00**  ·  Viggo Plantinga - 1 **1.73**  ·  Viggo Plantinga - 2 **4.33**  ·  Viggo Plantinga - 3 **13.00**  ·  Nordin Amrabat - 1 **1.18**  ·  Nikolas Panagiotou - 1 **1.44**  ·  Nordin Amrabat - 2 **1.80**  ·  Nikolas Panagiotou - 2 **2.75**  ·  Nordin Amrabat - 3 **3.40**  ·  Nikolas Panagiotou - 3 **7.00**  ·  Nordin Amrabat - 4 **7.00**  ·  Nordin Amrabat - 5 **15.00**  ·  Matisse Didden - 4 **21.00**  ·  Nikolas Panagiotou - 4 **17.00**  ·  Marius Broholm - 6 **15.00**  ·  Oualid Agougil - 1 **1.25**  ·  Oualid Agougil - 2 **2.10**  ·  Oualid Agougil - 3 **4.33**  ·  Oualid Agougil - 4 **10.00**  ·  Oualid Agougil - 5 **21.00**
+- **Away Player Shots:** Maas Willemsen - 3 **10.00**  ·  Maas Willemsen - 4 **21.00**  ·  Jacob Trenskow - 1 **1.02**  ·  Dylan Vente - 1 **1.04**  ·  Kirayno Schaken - 1 **1.11**  ·  Lanroy Machine - 1 **1.04**  ·  Luca Oyen - 1 **1.05**  ·  Maxence Rivera - 1 **1.05**  ·  Levi Smans - 1 **1.06**  ·  Jermaine Rijssel - 1 **1.10**  ·  Nolhan Courtens - 1 **1.10**  ·  Ringo Meerveld - 1 **1.10**  ·  Dirk Proper - 1 **1.11**  ·  Marcus Linday - 1 **1.44**  ·  Oliver Braude - 1 **1.33**  ·  Darling Bladi - 1 **1.44**  ·  Jimte Scholten - 1 **1.44**  ·  Mats Egbring - 1 **1.44**  ·  Vasilios Zagaritis - 1 **1.44**  ·  Maas Willemsen - 1 **1.57**  ·  Hristiyan Petrov - 1 **1.80**  ·  Sam Kersten - 1 **2.00**  ·  Jacob Trenskow - 2 **1.12**  ·  Dylan Vente - 2 **1.22**  ·  Kirayno Schaken - 2 **1.50**  ·  Lanroy Machine - 2 **1.22**  ·  Luca Oyen - 2 **1.25**  ·  Maxence Rivera - 2 **1.28**  ·  Levi Smans - 2 **1.33**  ·  Jermaine Rijssel - 2 **1.44**  ·  Nolhan Courtens - 2 **1.44**  ·  Ringo Meerveld - 2 **1.44**  ·  Dirk Proper - 2 **1.53**  ·  Marcus Linday - 2 **3.00**  ·  Oliver Braude - 2 **2.38**  ·  Darling Bladi - 2 **3.00**  ·  Jimte Scholten - 2 **3.00**  ·  Mats Egbring - 2 **3.00**  ·  Vasilios Zagaritis - 2 **3.00**  ·  Maas Willemsen - 2 **3.50**  ·  Hristiyan Petrov - 2 **4.33**  ·  Sam Kersten - 2 **5.50**  ·  Jacob Trenskow - 3 **1.40**  ·  Dylan Vente - 3 **1.67**  ·  Kirayno Schaken - 3 **2.50**  ·  Lanroy Machine - 3 **1.67**  ·  Luca Oyen - 3 **1.73**  ·  Maxence Rivera - 3 **1.83**  ·  Levi Smans - 3 **1.91**  ·  Jermaine Rijssel - 3 **2.25**  ·  Nolhan Courtens - 3 **2.25**  ·  Ringo Meerveld - 3 **2.25**  ·  Dirk Proper - 3 **2.50**  ·  Marcus Linday - 3 **7.00**  ·  Oliver Braude - 3 **5.50**  ·  Darling Bladi - 3 **7.00**  ·  Jimte Scholten - 3 **7.00**  ·  Mats Egbring - 3 **7.00**  ·  Vasilios Zagaritis - 3 **7.00**  ·  Hristiyan Petrov - 3 **13.00**  ·  Sam Kersten - 3 **17.00**  ·  Jacob Trenskow - 4 **1.91**  ·  Dylan Vente - 4 **2.62**  ·  Kirayno Schaken - 4 **4.50**  ·  Lanroy Machine - 4 **2.62**  ·  Luca Oyen - 4 **2.75**  ·  Maxence Rivera - 4 **3.00**  ·  Levi Smans - 4 **3.40**  ·  Jermaine Rijssel - 4 **4.00**  ·  Nolhan Courtens - 4 **4.00**  ·  Ringo Meerveld - 4 **4.00**  ·  Dirk Proper - 4 **4.50**  ·  Marcus Linday - 4 **19.00**  ·  Oliver Braude - 4 **13.00**  ·  Darling Bladi - 4 **19.00**  ·  Jimte Scholten - 4 **19.00**  ·  Mats Egbring - 4 **19.00**  ·  Vasilios Zagaritis - 4 **19.00**  ·  Jacob Trenskow - 5 **3.25**  ·  Dylan Vente - 5 **4.50**  ·  Kirayno Schaken - 5 **10.00**  ·  Lanroy Machine - 5 **4.50**  ·  Luca Oyen - 5 **5.00**  ·  Maxence Rivera - 5 **5.50**  ·  Levi Smans - 5 **6.00**  ·  Jermaine Rijssel - 5 **9.00**  ·  Nolhan Courtens - 5 **9.00**  ·  Ringo Meerveld - 5 **9.00**  ·  Dirk Proper - 5 **10.00**  ·  Jacob Trenskow - 6 **5.50**  ·  Dylan Vente - 6 **9.00**  ·  Kirayno Schaken - 6 **19.00**  ·  Lanroy Machine - 6 **9.00**  ·  Luca Oyen - 6 **10.00**  ·  Maxence Rivera - 6 **11.00**  ·  Levi Smans - 6 **13.00**  ·  Jermaine Rijssel - 6 **17.00**  ·  Nolhan Courtens - 6 **17.00**  ·  Ringo Meerveld - 6 **17.00**  ·  Dirk Proper - 6 **21.00**  ·  Jacob Trenskow - 7 **10.00**  ·  Dylan Vente - 7 **17.00**  ·  Lanroy Machine - 7 **17.00**  ·  Luca Oyen - 7 **19.00**  ·  Maxence Rivera - 7 **21.00**  ·  Levi Smans - 7 **21.00**  ·  Jacob Trenskow - 8 **17.00**  ·  Marko Farji - 1 **1.11**  ·  Marko Farji - 2 **1.53**  ·  Marko Farji - 3 **2.50**  ·  Marko Farji - 4 **4.50**  ·  Marko Farji - 5 **10.00**  ·  Mees Hilgers - 1 **1.67**  ·  Mees Hilgers - 2 **4.00**  ·  Mees Hilgers - 3 **11.00**  ·  Marko Farji - 6 **21.00**  ·  Roberts Uldrikis - 1 **1.04**  ·  Anass Bouziane - 1 **1.33**  ·  Roberts Uldrikis - 2 **1.22**  ·  Anass Bouziane - 2 **2.38**  ·  Roberts Uldrikis - 3 **1.67**  ·  Anass Bouziane - 3 **5.00**  ·  Roberts Uldrikis - 4 **2.62**  ·  Anass Bouziane - 4 **13.00**  ·  Roberts Uldrikis - 5 **4.33**  ·  Roberts Uldrikis - 6 **9.00**  ·  Roberts Uldrikis - 7 **17.00**  ·  Anass Bouziane - 5 **21.00**
+- **Anytime Goal Scorer:** Lanroy Machine **2.75**  ·  Roberts Uldrikis **2.75**  ·  Angel Alarcon **3.75**  ·  Hristiyan Petrov **10.00**  ·  Mees Hilgers **9.00**  ·  Nolhan Courtens **3.75**  ·  Anass Bouziane **6.00**  ·  Neville Nwankwo **12.00**  ·  Arthur Zagre **6.50**  ·  Ferdinand Pohl **6.50**  ·  Jermaine Rijssel **3.75**  ·  Mats Egbring **7.00**  ·  Darling Bladi **7.00**  ·  Kevin Paredes **4.00**  ·  Dylan Vente **2.75**  ·  Nordin Amrabat **4.75**  ·  Jacob Trenskow **2.75**  ·  Levi Smans **3.25**  ·  Oliver Braude **6.00**  ·  Sam Kersten **12.00**  ·  Dirk Proper **4.75**  ·  Marko Farji **4.00**  ·  Yoann Cathline **3.00**  ·  Adrian Blake **3.75**  ·  Siebe Horemans **8.00**  ·  Matisse Didden **10.00**  ·  Davy van den Berg **4.75**  ·  Marcus Linday **7.00**  ·  Vasilios Zagaritis **7.00**  ·  Nikolas Panagiotou **8.00**  ·  Ringo Meerveld **3.75**  ·  Marius Broholm **3.60**  ·  Kirayno Schaken **4.00**  ·  Oualid Agougil **5.50**  ·  Viggo Plantinga **10.00**  ·  Joris van Overeem **6.50**  ·  Emmanuel Owen **3.60**  ·  Per Kloosterboer **10.00**  ·  Niklas Vesterlund **9.00**  ·  Jamie Schuldes **10.00**  ·  Jimte Scholten **7.00**  ·  Artem Stepanov **2.40**  ·  Dani de Wit **3.60**  ·  Jakov Medic **10.00**  ·  Luca Oyen **3.60**  ·  Guus Offerhaus **10.00**  ·  Maxence Rivera **3.75**  ·  Maas Willemsen **10.00**  ·  Sem van Duijn **2.75**
+- **Player to Score or Assist:** Lanroy Machine **1.95**  ·  Roberts Uldrikis **1.83**  ·  Angel Alarcon **2.50**  ·  Hristiyan Petrov **5.50**  ·  Mees Hilgers **6.50**  ·  Nolhan Courtens **2.50**  ·  Anass Bouziane **3.20**  ·  Neville Nwankwo **6.50**  ·  Arthur Zagre **3.10**  ·  Ferdinand Pohl **4.50**  ·  Jermaine Rijssel **2.50**  ·  Mats Egbring **3.60**  ·  Darling Bladi **3.10**  ·  Kevin Paredes **2.88**  ·  Dylan Vente **1.95**  ·  Nordin Amrabat **2.40**  ·  Jacob Trenskow **1.80**  ·  Levi Smans **2.25**  ·  Oliver Braude **2.60**  ·  Sam Kersten **6.00**  ·  Dirk Proper **3.20**  ·  Marko Farji **2.75**  ·  Yoann Cathline **2.05**  ·  Adrian Blake **2.20**  ·  Siebe Horemans **3.60**  ·  Matisse Didden **5.00**  ·  Davy van den Berg **3.20**  ·  Marcus Linday **3.25**  ·  Vasilios Zagaritis **3.25**  ·  Nikolas Panagiotou **3.60**  ·  Ringo Meerveld **2.40**  ·  Marius Broholm **2.25**  ·  Kirayno Schaken **2.20**  ·  Oualid Agougil **3.40**  ·  Viggo Plantinga **3.75**  ·  Joris van Overeem **2.88**  ·  Emmanuel Owen **2.10**  ·  Per Kloosterboer **6.00**  ·  Niklas Vesterlund **4.33**  ·  Jamie Schuldes **6.50**  ·  Jimte Scholten **3.10**  ·  Artem Stepanov **1.95**  ·  Dani de Wit **2.60**  ·  Jakov Medic **8.00**  ·  Luca Oyen **2.40**  ·  Guus Offerhaus **3.00**  ·  Maxence Rivera **2.10**  ·  Maas Willemsen **5.50**  ·  Sem van Duijn **2.10**
+
+## Estadísticas de equipo
+| | Utrecht (total) | Utrecht en casa | Heerenveen (total) | Heerenveen fuera |
+|---|---|---|---|---|
+| Partidos analizados | 17 | 7 | 17 | 8 |
+| Forma (últimos 5) | DVVDD | DDEVE | VVVVV | VVVVD |
+| Balance | 6V 3E 8D | 1V 2E 4D | 11V 3E 3D | 5V 2E 1D |
+| Goles a favor / partido | 1,94 | 1,86 | 2,12 | 2,25 |
+| Goles en contra / partido | 2,71 | 3,00 | 1,12 | 1,25 |
+| Goles a favor 1ª parte | 0,53 | 0,14 | 0,65 | 0,62 |
+| Goles a favor 2ª parte | 1,41 | 1,71 | 1,47 | 1,62 |
+| Goles en contra 1ª parte | 1,18 | 1,00 | 0,35 | 0,38 |
+| Goles en contra 2ª parte | 1,53 | 2,00 | 0,76 | 0,88 |
+| Más de 1,5 goles | 94% | 100% | 82% | 100% |
+| Más de 2,5 goles | 88% | 86% | 65% | 75% |
+| Más de 3,5 goles | 71% | 86% | 47% | 62% |
+| Ambos marcan | 82% | 100% | 47% | 62% |
+| Portería a cero | 6% | 0% | 41% | 25% |
+| Se queda sin marcar | 12% | 0% | 18% | 12% |
+| xG a favor | 1,43 | 1,53 | 1,63 | 1,80 |
+| xG en contra | 1,94 | 1,83 | 1,51 | 1,80 |
+| Tiros / partido | 13,3 | 15,4 | 16,4 | 15,4 |
+| Tiros a puerta / partido | 4,9 | 5,0 | 6,5 | 6,1 |
+| Tiros recibidos | 17,8 | 16,7 | 14,6 | 15,8 |
+| Tiros a puerta recibidos | 7,2 | 7,4 | 3,6 | 3,9 |
+| Posesión media % | 48 | 51 | 55 | 57 |
+| Córners a favor | 4,6 | 4,3 | 5,4 | 4,6 |
+| Córners en contra | 5,6 | 6,1 | 4,8 | 5,5 |
+| Córners a favor 1ª parte | 2,1 | 2,1 | 2,7 | 2,4 |
+| Córners a favor 2ª parte | 2,5 | 2,1 | 2,7 | 2,2 |
+| Córners totales del partido | 10,2 | 10,4 | 10,2 | 10,1 |
+| Córners totales 1ª parte | 4,9 | 6,1 | 4,6 | 4,9 |
+| Córners totales 2ª parte | 5,4 | 4,3 | 5,6 | 5,2 |
+| Más de 8,5 córners | 76% | 86% | 65% | 75% |
+| Más de 9,5 córners | 53% | 71% | 53% | 50% |
+| Más de 10,5 córners | 47% | 57% | 41% | 25% |
+| Faltas cometidas | 15,9 | 17,6 | 8,4 | 8,0 |
+| Faltas recibidas | 10,5 | 10,9 | 11,6 | 13,6 |
+| Amarillas propias | 1,9 | 2,7 | 1,0 | 0,8 |
+| Amarillas del rival | 1,3 | 1,7 | 1,4 | 1,5 |
+| Rojas / partido | 0,00 | 0,00 | 0,00 | 0,00 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Utrecht | Recibe Utrecht | Tarjetas Utrecht | Goles Heerenveen | Recibe Heerenveen | Tarjetas Heerenveen |
+|---|---|---|---|---|---|---|
+| 1-15' | 3 | 6 | 1 | 1 | 2 | 1 |
+| 16-30' | 2 | 4 | 2 | 5 | 2 | 1 |
+| 31-45' | 4 | 10 | 4 | 5 | 2 | 4 |
+| 46-60' | 10 | 11 | 6 | 6 | 5 | 3 |
+| 61-75' | 5 | 6 | 9 | 8 | 6 | 5 |
+| 76-90' | 9 | 9 | 11 | 11 | 2 | 4 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-05-21 · Eredivisie: Utrecht 3-2 Heerenveen
+- 2026-02-01 · Eredivisie: Heerenveen 1-1 Utrecht
+- 2025-09-28 · Eredivisie: Utrecht 2-2 Heerenveen
+- 2025-03-30 · Eredivisie: Utrecht 2-0 Heerenveen
+- 2024-08-17 · Eredivisie: Heerenveen 1-1 Utrecht
+- 2024-04-07 · Eredivisie: Heerenveen 2-3 Utrecht
+
+## Últimos partidos de Utrecht
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-06 | Eredivisie | Ajax 4-0 Utrecht | fuera | 3-11 | 6 (3) - 26 (12) | 0-1 |
+| 2026-12-03 | KNVB Beker | Emmen 2-5 Utrecht | fuera | 8-1 | 17 (9) - 17 (7) | 0-3 |
+| 2026-11-29 | Eredivisie | ADO Den Haag 3-4 Utrecht | fuera | 4-4 | 8 (5) - 22 (10) | 6-2 |
+| 2026-11-21 | Eredivisie | Utrecht 2-3 Cambuur | casa | 3-3 | 17 (10) - 16 (8) | 2-3 |
+| 2026-11-08 | Eredivisie | Utrecht 2-3 NEC Nijmegen | casa | 3-8 | 16 (5) - 16 (7) | 2-3 |
+| 2026-11-01 | Eredivisie | Telstar 4-2 Utrecht | fuera | 9-3 | 15 (5) - 16 (7) | 2-0 |
+
+## Jugadores de Utrecht
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Dani De Wit | M | 16 | 1405 | 5 | 3 | 23 | 1,4 | 15 | 0,9 | 38 | 14 | 0,9 | 5 | 0 |
+| M. Didden | D | 15 | 1284 | 2 | 0 | 9 | 0,6 | 4 | 0,3 | 23 | 5 | 0,3 | 1 | 0 |
+| Y. Cathline | M | 17 | 1235 | 6 | 4 | 33 | 1,9 | 12 | 0,7 | 14 | 31 | 1,8 | 2 | 0 |
+| N. Vesterlund | D | 15 | 1151 | 0 | 2 | 3 | 0,2 | 2 | 0,1 | 12 | 11 | 0,7 | 0 | 0 |
+| N. Panagiotou | D | 13 | 1138 | 1 | 0 | 4 | 0,3 | 2 | 0,2 | 15 | 4 | 0,3 | 3 | 0 |
+| V. Barkas | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,1 | 1 | 0 |
+| S. Horemans | D | 15 | 1044 | 0 | 0 | 7 | 0,5 | 1 | 0,1 | 10 | 1 | 0,1 | 2 | 0 |
+| J. van Overeem | M | 13 | 1014 | 0 | 3 | 2 | 0,2 | 0 | 0,0 | 20 | 11 | 0,8 | 2 | 0 |
+| A. Zagré | D | 13 | 1004 | 0 | 2 | 5 | 0,4 | 2 | 0,2 | 16 | 5 | 0,4 | 3 | 0 |
+| Artem Stepanov | F | 14 | 840 | 9 | 0 | 16 | 1,1 | 12 | 0,9 | 24 | 9 | 0,6 | 3 | 0 |
+| Ángel Alarcón | F | 13 | 839 | 4 | 1 | 25 | 1,9 | 11 | 0,8 | 9 | 6 | 0,5 | 0 | 0 |
+| D. van den Berg | M | 14 | 716 | 0 | 2 | 8 | 0,6 | 2 | 0,1 | 14 | 8 | 0,6 | 2 | 0 |
+| P. Kloosterboer | D | 9 | 518 | 0 | 1 | 4 | 0,4 | 0 | 0,0 | 3 | 3 | 0,3 | 1 | 0 |
+| Oualid Agougil | M | 9 | 491 | 0 | 2 | 8 | 0,9 | 1 | 0,1 | 8 | 10 | 1,1 | 1 | 0 |
+| M. Broholm | F | 11 | 465 | 0 | 2 | 12 | 1,1 | 2 | 0,2 | 11 | 13 | 1,2 | 1 | 0 |
+| A. Blake | F | 15 | 442 | 2 | 2 | 25 | 1,7 | 11 | 0,7 | 9 | 16 | 1,1 | 0 | 0 |
+| S. van Duijn | M | 13 | 361 | 3 | 0 | 5 | 0,4 | 4 | 0,3 | 10 | 2 | 0,2 | 0 | 0 |
+| S. Padt | G | 4 | 360 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
+| G. Offerhaus | D | 8 | 342 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 11 | 2 | 0,2 | 3 | 0 |
+| N. Amrabat | M | 8 | 311 | 1 | 2 | 6 | 0,8 | 2 | 0,2 | 8 | 8 | 1,0 | 2 | 0 |
+
+## Últimos partidos de Heerenveen
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-06 | Eredivisie | Heerenveen 2-1 Cambuur | casa | 8-9 | 19 (8) - 16 (4) | 1-3 |
+| 2026-12-02 | KNVB Beker | Heerenveen 3-0 De Treffers | casa | 13-0 | 35 (15) - 6 (1) | –-– |
+| 2026-11-29 | Eredivisie | Fortuna Sittard 1-2 Heerenveen | fuera | 7-5 | 22 (6) - 15 (3) | 0-1 |
+| 2026-11-21 | Eredivisie | Groningen 1-3 Heerenveen | fuera | 4-4 | 11 (5) - 19 (8) | 2-1 |
+| 2026-11-08 | Eredivisie | Heerenveen 5-3 Feyenoord | casa | 4-1 | 18 (9) - 9 (3) | 1-0 |
+| 2026-10-31 | Eredivisie | Heerenveen 1-0 NEC Nijmegen | casa | 5-7 | 8 (2) - 21 (2) | 3-3 |
+
+## Jugadores de Heerenveen
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| B. Klaverboer | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 0 | 0 |
+| V. Zagaritis | D | 17 | 1502 | 0 | 1 | 9 | 0,5 | 5 | 0,3 | 15 | 11 | 0,6 | 4 | 0 |
+| J. Trenskow | M | 17 | 1441 | 8 | 7 | 38 | 2,2 | 20 | 1,2 | 4 | 11 | 0,6 | 1 | 0 |
+| S. Kersten | D | 17 | 1428 | 0 | 1 | 2 | 0,1 | 0 | 0,0 | 11 | 10 | 0,6 | 1 | 0 |
+| D. Vente | F | 17 | 1421 | 6 | 2 | 43 | 2,5 | 19 | 1,1 | 9 | 13 | 0,8 | 1 | 0 |
+| O. Braude | D | 15 | 1308 | 2 | 1 | 14 | 0,9 | 4 | 0,3 | 17 | 24 | 1,6 | 1 | 0 |
+| M. Linday | M | 14 | 1206 | 0 | 1 | 4 | 0,3 | 2 | 0,1 | 17 | 14 | 1,0 | 3 | 0 |
+| M. Willemsen | D | 13 | 1166 | 1 | 0 | 5 | 0,4 | 2 | 0,2 | 10 | 5 | 0,4 | 0 | 0 |
+| N. Courtens | M | 14 | 1040 | 2 | 0 | 12 | 0,9 | 6 | 0,4 | 13 | 13 | 0,9 | 1 | 0 |
+| R. Meerveld | M | 17 | 953 | 5 | 2 | 15 | 0,9 | 8 | 0,5 | 4 | 19 | 1,1 | 0 | 0 |
+| M. Rivera | M | 16 | 892 | 3 | 3 | 36 | 2,2 | 18 | 1,1 | 7 | 10 | 0,6 | 0 | 0 |
+| L. Smans | M | 12 | 772 | 1 | 5 | 14 | 1,2 | 4 | 0,3 | 9 | 19 | 1,6 | 1 | 0 |
+| D. Proper | M | 11 | 621 | 1 | 1 | 5 | 0,5 | 2 | 0,2 | 11 | 5 | 0,5 | 1 | 0 |
+| L. Oyen | F | 16 | 348 | 4 | 2 | 13 | 0,8 | 9 | 0,6 | 2 | 10 | 0,6 | 1 | 0 |
+| H. Petrov | D | 10 | 284 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 2 | 6 | 0,6 | 0 | 0 |
+| M. Hilgers | D | 6 | 214 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 4 | 1 | 0,2 | 1 | 0 |
+| Marko Farji | M | 9 | 211 | 2 | 1 | 11 | 1,2 | 7 | 0,8 | 5 | 3 | 0,3 | 1 | 0 |
+| Mats Egbring | D | 4 | 182 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 0 | 4 | 1,0 | 0 | 0 |
+| R. Uldriķis | F | 8 | 140 | 0 | 0 | 10 | 1,2 | 3 | 0,4 | 3 | 2 | 0,2 | 0 | 0 |
+| L. Machine | F | 6 | 111 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,3 | 0 | 0 |

@@ -1,10 +1,10 @@
 # Real Sociedad – Getafe
 **LaLiga** · Regular Season - 16 · 13/12/2026 18:30 (hora España) · Anoeta Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:48_
+_Actualizadas: 11/12 23:37_
 
 - **1X2:** 1 **1.55**  ·  X **4.20**  ·  2 **6.00**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.22**  ·  X2 **2.38**
@@ -37,15 +37,15 @@ _Actualizadas: 11/12 16:48_
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **2.00** · menos **1.73**
-    - 2,5: más **4.00** · menos **1.22**
+    - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
 - **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
 - **To Win Either Half:** 1 **1.30**  ·  2 **3.25**
 - **To Score In Both Halves By Teams:** 1 **2.38**  ·  2 **7.00**
 - **Win Both Halves:** 1 **4.00**  ·  2 **23.00**
-- **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **5.00**  ·  Away/Yes **11.00**  ·  Home/No **2.62**  ·  Draw/No **12.00**  ·  Away/No **11.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.50**
+- **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **5.50**  ·  Away/Yes **11.00**  ·  Home/No **2.62**  ·  Draw/No **12.00**  ·  Away/No **11.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **2.50**
 - **Home Corners Over/Under:**
     - 5,5: más **1.67** · menos **2.10**
 - **Away Corners Over/Under:**
@@ -121,7 +121,7 @@ _Actualizadas: 11/12 16:48_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Real Sociedad:** A. Barrenetxea (baja, Hamstring Injury); Y. Herrera (baja, Foot Injury); A. Odriozola (baja, Knee Injury - ACL); I. Zubeldia (baja, Yellow Cards)
+**Real Sociedad:** A. Barrenetxea (baja, Hamstring Injury); A. Odriozola (baja, Knee Injury - ACL); I. Zubeldia (baja, Yellow Cards)
 **Getafe:** A. Abqar (baja, Muscle Injury); S. Boselli (baja, Red Card); D. Carvajal (baja, Muscle Injury); D. Dakonam (baja, Muscle Injury); K. Femenia (baja, Groin Injury); Juanmi (baja, Knee Injury); C. Uche (baja, Knee Injury)
 
 ## Enfrentamientos directos recientes

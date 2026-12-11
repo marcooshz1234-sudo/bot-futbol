@@ -1,7 +1,7 @@
 # CFR 1907 Cluj – Corvinul Hunedoara
 **Liga I** · Regular Season - 20 · 18/12/2026 19:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,42 +9,42 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | CFR 1907 Cluj (total) | CFR 1907 Cluj en casa | Corvinul Hunedoara (total) | Corvinul Hunedoara fuera |
 |---|---|---|---|---|
-| Partidos analizados | 22 | 11 | 18 | 9 |
-| Forma (últimos 5) | DEVEE | DVEED | VVVVV | VVVDV |
-| Balance | 7V 6E 9D | 5V 3E 3D | 9V 4E 5D | 4V 2E 3D |
-| Goles a favor / partido | 1,27 | 1,64 | 1,39 | 1,11 |
-| Goles en contra / partido | 1,45 | 1,27 | 0,94 | 0,89 |
-| Goles a favor 1ª parte | 0,68 | 1,00 | 0,50 | 0,44 |
-| Goles a favor 2ª parte | 0,59 | 0,64 | 0,89 | 0,67 |
-| Goles en contra 1ª parte | 0,64 | 0,45 | 0,22 | 0,11 |
-| Goles en contra 2ª parte | 0,82 | 0,82 | 0,72 | 0,78 |
-| Más de 1,5 goles | 68% | 64% | 78% | 67% |
-| Más de 2,5 goles | 59% | 64% | 39% | 22% |
-| Más de 3,5 goles | 41% | 55% | 17% | 22% |
-| Ambos marcan | 50% | 36% | 28% | 11% |
-| Portería a cero | 32% | 45% | 44% | 56% |
-| Se queda sin marcar | 32% | 36% | 39% | 56% |
+| Partidos analizados | 23 | 11 | 18 | 9 |
+| Forma (últimos 5) | DDEVE | DVEED | VVVVV | VVVDV |
+| Balance | 7V 6E 10D | 5V 3E 3D | 9V 4E 5D | 4V 2E 3D |
+| Goles a favor / partido | 1,22 | 1,64 | 1,39 | 1,11 |
+| Goles en contra / partido | 1,48 | 1,27 | 0,94 | 0,89 |
+| Goles a favor 1ª parte | 0,65 | 1,00 | 0,50 | 0,44 |
+| Goles a favor 2ª parte | 0,57 | 0,64 | 0,89 | 0,67 |
+| Goles en contra 1ª parte | 0,65 | 0,45 | 0,22 | 0,11 |
+| Goles en contra 2ª parte | 0,83 | 0,82 | 0,72 | 0,78 |
+| Más de 1,5 goles | 70% | 64% | 78% | 67% |
+| Más de 2,5 goles | 57% | 64% | 39% | 22% |
+| Más de 3,5 goles | 39% | 55% | 17% | 22% |
+| Ambos marcan | 48% | 36% | 28% | 11% |
+| Portería a cero | 30% | 45% | 44% | 56% |
+| Se queda sin marcar | 35% | 36% | 39% | 56% |
 | xG a favor | 1,52 | 1,88 | 1,68 | 1,42 |
 | xG en contra | 1,79 | 1,41 | 1,60 | 1,88 |
-| Tiros / partido | 12,9 | 13,1 | 15,1 | 13,9 |
-| Tiros a puerta / partido | 4,0 | 4,3 | 4,7 | 4,1 |
-| Tiros recibidos | 16,5 | 15,1 | 15,4 | 16,9 |
-| Tiros a puerta recibidos | 5,5 | 5,0 | 5,1 | 5,3 |
+| Tiros / partido | 13,3 | 13,1 | 15,1 | 13,9 |
+| Tiros a puerta / partido | 4,3 | 4,3 | 4,7 | 4,1 |
+| Tiros recibidos | 16,1 | 15,1 | 15,4 | 16,9 |
+| Tiros a puerta recibidos | 5,4 | 5,0 | 5,1 | 5,3 |
 | Posesión media % | 46 | 44 | 49 | 48 |
 | Córners a favor | 4,0 | 4,7 | 5,3 | 4,8 |
-| Córners en contra | 4,9 | 3,3 | 4,0 | 4,3 |
-| Córners a favor 1ª parte | 1,7 | 2,3 | 2,8 | 2,7 |
-| Córners a favor 2ª parte | 2,0 | 2,0 | 2,5 | 2,1 |
-| Córners totales del partido | 8,8 | 8,0 | 9,3 | 9,1 |
+| Córners en contra | 4,8 | 3,3 | 4,0 | 4,3 |
+| Córners a favor 1ª parte | 1,8 | 2,3 | 2,8 | 2,7 |
+| Córners a favor 2ª parte | 2,1 | 2,0 | 2,5 | 2,1 |
+| Córners totales del partido | 8,9 | 8,0 | 9,3 | 9,1 |
 | Córners totales 1ª parte | 3,8 | 3,5 | 4,9 | 4,8 |
 | Córners totales 2ª parte | 4,4 | 4,1 | 4,4 | 4,3 |
-| Más de 8,5 córners | 50% | 40% | 56% | 56% |
-| Más de 9,5 córners | 35% | 30% | 39% | 33% |
-| Más de 10,5 córners | 25% | 20% | 33% | 22% |
-| Faltas cometidas | 11,4 | 11,8 | 14,2 | 15,8 |
-| Faltas recibidas | 10,8 | 11,6 | 9,8 | 10,4 |
+| Más de 8,5 córners | 52% | 40% | 56% | 56% |
+| Más de 9,5 córners | 33% | 30% | 39% | 33% |
+| Más de 10,5 córners | 24% | 20% | 33% | 22% |
+| Faltas cometidas | 11,6 | 11,8 | 14,2 | 15,8 |
+| Faltas recibidas | 10,9 | 11,6 | 9,8 | 10,4 |
 | Amarillas propias | 1,8 | 2,0 | 1,9 | 2,8 |
-| Amarillas del rival | 1,6 | 2,1 | 2,3 | 2,8 |
+| Amarillas del rival | 1,7 | 2,1 | 2,3 | 2,8 |
 | Rojas / partido | 0,05 | 0,10 | 0,17 | 0,33 |
 
 ## Goles y tarjetas por tramos de minutos
@@ -52,9 +52,9 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 4 | 3 | 2 | 2 | 3 |
 | 16-30' | 6 | 4 | 4 | 4 | 1 | 4 |
-| 31-45' | 5 | 6 | 8 | 3 | 1 | 3 |
+| 31-45' | 5 | 7 | 9 | 3 | 1 | 3 |
 | 46-60' | 6 | 6 | 6 | 2 | 4 | 9 |
-| 61-75' | 1 | 6 | 8 | 9 | 4 | 10 |
+| 61-75' | 1 | 7 | 9 | 9 | 4 | 10 |
 | 76-90' | 6 | 6 | 12 | 5 | 5 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -70,36 +70,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de CFR 1907 Cluj
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-11 | Liga I | Universitatea Cluj 2-0 CFR 1907 Cluj | fuera | 6-3 | 21 (10) - 9 (3) | 2-2 |
 | 2026-12-05 | Liga I | CFR 1907 Cluj 0-1 Rapid | casa | 2-4 | 16 (3) - 12 (5) | 3-2 |
 | 2026-11-28 | Liga I | FC Voluntari 0-0 CFR 1907 Cluj | fuera | 2-6 | 7 (1) - 17 (4) | 1-1 |
 | 2026-11-21 | Liga I | CFR 1907 Cluj 3-2 Oţelul | casa | 7-2 | 16 (6) - 14 (6) | 5-6 |
 | 2026-11-08 | Liga I | CFR 1907 Cluj 0-0 Universitatea Craiova | casa | 2-4 | 5 (1) - 20 (6) | –-– |
 | 2026-10-31 | Liga I | Petrolul Ploiesti 1-1 CFR 1907 Cluj | fuera | 3-8 | 12 (6) - 26 (6) | 3-4 |
-| 2026-10-25 | Liga I | CFR 1907 Cluj 2-2 Dinamo Bucuresti | casa | 4-9 | 10 (4) - 24 (7) | 4-4 |
 
 ## Jugadores de CFR 1907 Cluj
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Christopher Braun | M | 17 | 1519 | 0 | 4 | 4 | 0,2 | 1 | 0,1 | 25 | 15 | 0,9 | 1 | 0 |
-| Stefan Dražić | F | 17 | 1466 | 8 | 1 | 22 | 1,3 | 12 | 0,7 | 15 | 19 | 1,1 | 2 | 0 |
+| Christopher Braun | M | 18 | 1609 | 0 | 4 | 4 | 0,2 | 1 | 0,1 | 30 | 16 | 0,9 | 1 | 0 |
+| Stefan Dražić | F | 18 | 1556 | 8 | 1 | 24 | 1,3 | 13 | 0,7 | 15 | 20 | 1,1 | 2 | 0 |
+| Ovidiu Perianu | M | 16 | 1393 | 1 | 0 | 11 | 0,7 | 4 | 0,2 | 26 | 17 | 1,1 | 1 | 0 |
 | Andrei Cordea | F | 17 | 1387 | 8 | 2 | 28 | 1,6 | 14 | 0,8 | 12 | 19 | 1,1 | 4 | 0 |
 | Octavian Vâlceanu | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| Ovidiu Perianu | M | 15 | 1303 | 1 | 0 | 9 | 0,6 | 3 | 0,2 | 24 | 16 | 1,1 | 1 | 0 |
-| Mário Camora | M | 16 | 1182 | 1 | 1 | 5 | 0,3 | 3 | 0,2 | 7 | 11 | 0,7 | 2 | 0 |
-| Lorenzo Biliboc | F | 15 | 917 | 2 | 0 | 14 | 0,9 | 9 | 0,6 | 10 | 16 | 1,1 | 0 | 0 |
-| Renato Pantalon | D | 12 | 891 | 0 | 0 | 5 | 0,4 | 0 | 0,0 | 8 | 5 | 0,4 | 3 | 1 |
-| Simão Rocha | D | 11 | 813 | 0 | 1 | 4 | 0,4 | 1 | 0,1 | 8 | 12 | 1,1 | 1 | 0 |
-| Cristian Ignat | D | 8 | 721 | 1 | 0 | 7 | 0,9 | 3 | 0,4 | 2 | 4 | 0,5 | 1 | 0 |
-| Andres Șfaiț | M | 16 | 664 | 0 | 2 | 8 | 0,5 | 3 | 0,2 | 6 | 3 | 0,2 | 4 | 0 |
+| Mário Camora | M | 17 | 1272 | 1 | 1 | 6 | 0,4 | 4 | 0,2 | 8 | 11 | 0,6 | 2 | 0 |
+| Renato Pantalon | D | 13 | 981 | 0 | 0 | 5 | 0,4 | 0 | 0,0 | 9 | 5 | 0,4 | 4 | 1 |
+| Lorenzo Biliboc | F | 16 | 975 | 2 | 0 | 14 | 0,9 | 9 | 0,6 | 11 | 16 | 1,0 | 0 | 0 |
+| Simão Rocha | D | 12 | 903 | 0 | 1 | 6 | 0,5 | 3 | 0,2 | 10 | 12 | 1,0 | 1 | 0 |
+| Cristian Ignat | D | 9 | 811 | 1 | 0 | 8 | 0,9 | 3 | 0,3 | 3 | 4 | 0,4 | 1 | 0 |
+| Andres Șfaiț | F | 17 | 696 | 0 | 2 | 8 | 0,5 | 3 | 0,2 | 6 | 4 | 0,2 | 4 | 0 |
+| Ervin Omić | M | 11 | 677 | 0 | 1 | 12 | 1,1 | 8 | 0,7 | 13 | 9 | 0,8 | 2 | 0 |
 | Iva Gelashvili | D | 8 | 657 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 1 | 0,1 | 1 | 0 |
-| Ervin Omić | M | 10 | 606 | 0 | 1 | 10 | 1,0 | 6 | 0,6 | 13 | 9 | 0,9 | 2 | 0 |
 | Viktor Kun | M | 8 | 595 | 0 | 0 | 3 | 0,4 | 2 | 0,2 | 15 | 4 | 0,5 | 1 | 0 |
 | Aly Abeid | D | 6 | 540 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 2 | 1 | 0,2 | 1 | 0 |
 | Adi Nalić | M | 11 | 518 | 0 | 1 | 6 | 0,5 | 3 | 0,3 | 9 | 7 | 0,6 | 1 | 0 |
 | Anton Krešić | D | 5 | 418 | 1 | 0 | 3 | 0,6 | 1 | 0,2 | 9 | 1 | 0,2 | 1 | 0 |
 | Meriton Korenica | M | 5 | 373 | 0 | 1 | 9 | 1,8 | 3 | 0,6 | 8 | 5 | 1,0 | 0 | 0 |
-| Árpád Tordai | G | 3 | 271 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Amin Ziblim | M | 7 | 266 | 0 | 0 | 4 | 0,6 | 2 | 0,3 | 8 | 4 | 0,6 | 2 | 0 |
+| Árpád Tordai | G | 4 | 361 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Alin Fică | M | 5 | 327 | 0 | 0 | 9 | 1,8 | 4 | 0,8 | 3 | 12 | 2,4 | 0 | 0 |
 
 ## Últimos partidos de Corvinul Hunedoara
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

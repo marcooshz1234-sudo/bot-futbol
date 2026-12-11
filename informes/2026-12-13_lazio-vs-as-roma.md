@@ -1,10 +1,10 @@
 # Lazio – AS Roma
 **Serie A** · Regular Season - 15 · 13/12/2026 12:30 (hora España) · Stadio Olimpico
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:47_
+_Actualizadas: 11/12 23:37_
 
 - **1X2:** 1 **3.60**  ·  X **3.60**  ·  2 **2.00**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.28**  ·  X2 **1.28**
@@ -21,7 +21,7 @@ _Actualizadas: 11/12 16:47_
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
     - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.50** · menos **1.50**
+    - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **6.00** · menos **1.12**
 - **Goles del visitante:**
     - 0,5: más **1.14** · menos **5.50**
@@ -43,10 +43,10 @@ _Actualizadas: 11/12 16:47_
     - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
 - **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
-- **To Win Either Half:** 1 **2.10**  ·  2 **1.50**
+- **To Win Either Half:** 1 **2.10**  ·  2 **1.53**
 - **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **2.62**
 - **Win Both Halves:** 1 **13.00**  ·  2 **6.00**
-- **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.00**  ·  Away/Yes **3.50**  ·  Home/No **8.00**  ·  Draw/No **15.00**  ·  Away/No **4.00**
+- **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.00**  ·  Away/Yes **3.40**  ·  Home/No **8.00**  ·  Draw/No **15.00**  ·  Away/No **4.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **3.10**
 - **Home Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
@@ -130,8 +130,8 @@ _Actualizadas: 11/12 16:47_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Lazio:** F. Dele-Bashiru (baja, Red Card); A. Furlanetto (baja, Knee Injury); A. Marusic (baja, Muscle Injury); J. Sutalo (baja, Muscle Injury); N. Tavares (baja, Muscle Injury); K. Taylor (baja, Thigh Injury)
-**AS Roma:** L. Pellegrini (baja, Thigh Injury); D. Rensch (baja, Muscle Injury); D. S. Vasquez Llach (baja, Inactive); Wesley Franca (baja, Groin Injury); G. Mancini (duda, Ankle Injury)
+**Lazio:** F. Dele-Bashiru (baja, Red Card); A. Furlanetto (baja, Knee Injury); A. Marusic (baja, Muscle Injury); J. Sutalo (baja, Muscle Injury); N. Tavares (baja, Muscle Injury)
+**AS Roma:** G. Mancini (baja, Ankle Injury); L. Pellegrini (baja, Thigh Injury); D. Rensch (baja, Muscle Injury); D. S. Vasquez Llach (baja, Inactive); Wesley Franca (baja, Groin Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-05-17 · Serie A: AS Roma 2-0 Lazio

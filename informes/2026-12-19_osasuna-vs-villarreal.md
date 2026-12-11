@@ -1,0 +1,181 @@
+# Osasuna – Villarreal
+**LaLiga** · Regular Season - 17 · 19/12/2026 18:30 (hora España) · Estadio El Sadar
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+
+## Cuotas Bet365
+_Actualizadas: 11/12 23:40_
+
+- **1X2:** 1 **2.88**  ·  X **3.50**  ·  2 **2.35**
+- **Doble oportunidad:** 1X **1.57**  ·  12 **1.28**  ·  X2 **1.40**
+- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.22** · menos **4.33**
+    - 2,5: más **1.73** · menos **2.10**
+    - 3,5: más **2.75** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **10.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del visitante:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **1X2 descanso:** 1 **3.25**  ·  X **2.30**  ·  2 **2.88**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **1.83**  ·  2 **1.67**
+- **To Score In Both Halves By Teams:** 1 **3.50**  ·  2 **3.25**
+- **Win Both Halves:** 1 **10.00**  ·  2 **8.00**
+- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.00**  ·  Home/No **6.00**  ·  Draw/No **13.00**  ·  Away/No **4.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.88**
+- **Away Player Shots On Target Total:** Romain Del Castillo **21.00**  ·  Jonathan Dubasin **17.00**  ·  Nicolas Pepe **26.00**  ·  Georges Mikautadze **21.00**  ·  Santiago Mourino **11.00**  ·  Mauro Echegoyen **34.00**  ·  Moreno Gerard **23.00**  ·  Ayoze Perez **12.00**  ·  Raul Moro **34.00**  ·  Rockson Yeboah **15.00**  ·  Iker Munoz **51.00**  ·  Lucas Torro **21.00**  ·  Raul Garcia **10.00**  ·  Tajon Buchanan **29.00**  ·  Santiago Comesana **34.00**  ·  Tani Oluwaseyi **13.00**  ·  Alex Freeman **11.00**  ·  Nathan-Dylan Saliba **29.00**  ·  Carlos Macia **19.00**  ·  Alberto Moleiro **21.00**  ·  Cheikh Thiam **41.00**  ·  Unai Santos **17.00**  ·  Ilias Akhomach **29.00**  ·  Pape Gueye **23.00**  ·  Sergi Cardona **34.00**  ·  Valentin Rosier **81.00**  ·  Abel Bretones **51.00**  ·  Aimar Oroz **34.00**  ·  Alejandro Catena **11.00**  ·  Ante Budimir **4.75**  ·  Enzo Boyomo **19.00**  ·  Jon Moncayola **51.00**  ·  Jorge Herrando **19.00**  ·  Renato Veiga **29.00**  ·  Pau Navarro **15.00**  ·  Logan Costa **21.00**  ·  Juan Foyth **17.00**  ·  Diego Rico **51.00**  ·  Kike Barja **34.00**  ·  Bordonado Moi Gomez **126.00**  ·  Santos Ruben Garcia **19.00**  ·  Alassane Diatta **26.00**  ·  Carlos Romero **51.00**  ·  Asier Osambela **26.00**  ·  Inigo Arguibide **41.00**
+- **Home Player Shots:** Romain Del Castillo - 1 **1.07**  ·  Romain Del Castillo - 2 **1.36**  ·  Romain Del Castillo - 3 **2.00**  ·  Romain Del Castillo - 4 **3.50**  ·  Romain Del Castillo - 5 **7.00**  ·  Romain Del Castillo - 6 **15.00**  ·  Ante Budimir - 1 **1.01**  ·  Raul Garcia - 1 **1.02**  ·  Jonathan Dubasin - 1 **1.05**  ·  Aimar Oroz - 1 **1.06**  ·  Raul Moro - 1 **1.06**  ·  Santos Ruben Garcia - 1 **1.11**  ·  Abel Bretones - 1 **1.33**  ·  Asier Osambela - 1 **1.25**  ·  Jon Moncayola - 1 **1.28**  ·  Kike Barja - 1 **1.25**  ·  Iker Munoz - 1 **1.36**  ·  Lucas Torro - 1 **1.33**  ·  Bordonado Moi Gomez - 1 **1.40**  ·  Alejandro Catena - 1 **1.50**  ·  Inigo Arguibide - 1 **1.67**  ·  Jorge Herrando - 1 **2.00**  ·  Valentin Rosier - 1 **1.80**  ·  Enzo Boyomo - 1 **2.38**  ·  Ante Budimir - 2 **1.10**  ·  Raul Garcia - 2 **1.17**  ·  Jonathan Dubasin - 2 **1.25**  ·  Aimar Oroz - 2 **1.33**  ·  Raul Moro - 2 **1.33**  ·  Santos Ruben Garcia - 2 **1.53**  ·  Abel Bretones - 2 **2.38**  ·  Asier Osambela - 2 **2.10**  ·  Jon Moncayola - 2 **2.20**  ·  Kike Barja - 2 **2.10**  ·  Iker Munoz - 2 **2.62**  ·  Lucas Torro - 2 **2.38**  ·  Bordonado Moi Gomez - 2 **2.62**  ·  Alejandro Catena - 2 **3.25**  ·  Inigo Arguibide - 2 **4.00**  ·  Jorge Herrando - 2 **6.00**  ·  Valentin Rosier - 2 **4.33**  ·  Enzo Boyomo - 2 **8.00**  ·  Ante Budimir - 3 **1.33**  ·  Raul Garcia - 3 **1.50**  ·  Jonathan Dubasin - 3 **1.73**  ·  Aimar Oroz - 3 **1.91**  ·  Raul Moro - 3 **1.91**  ·  Santos Ruben Garcia - 3 **2.50**  ·  Abel Bretones - 3 **5.50**  ·  Asier Osambela - 3 **4.33**  ·  Jon Moncayola - 3 **4.50**  ·  Kike Barja - 3 **4.33**  ·  Iker Munoz - 3 **6.00**  ·  Lucas Torro - 3 **5.50**  ·  Bordonado Moi Gomez - 3 **6.00**  ·  Alejandro Catena - 3 **8.00**  ·  Inigo Arguibide - 3 **11.00**  ·  Jorge Herrando - 3 **19.00**  ·  Valentin Rosier - 3 **13.00**  ·  Enzo Boyomo - 3 **21.00**  ·  Ante Budimir - 4 **1.80**  ·  Raul Garcia - 4 **2.20**  ·  Jonathan Dubasin - 4 **2.75**  ·  Aimar Oroz - 4 **3.40**  ·  Raul Moro - 4 **3.40**  ·  Santos Ruben Garcia - 4 **4.50**  ·  Abel Bretones - 4 **13.00**  ·  Asier Osambela - 4 **10.00**  ·  Jon Moncayola - 4 **11.00**  ·  Kike Barja - 4 **10.00**  ·  Iker Munoz - 4 **15.00**  ·  Lucas Torro - 4 **13.00**  ·  Bordonado Moi Gomez - 4 **15.00**  ·  Ante Budimir - 5 **2.62**  ·  Raul Garcia - 5 **3.50**  ·  Jonathan Dubasin - 5 **5.00**  ·  Aimar Oroz - 5 **6.50**  ·  Raul Moro - 5 **6.50**  ·  Santos Ruben Garcia - 5 **10.00**  ·  Ante Budimir - 6 **4.33**  ·  Raul Garcia - 6 **6.50**  ·  Jonathan Dubasin - 6 **10.00**  ·  Aimar Oroz - 6 **13.00**  ·  Raul Moro - 6 **13.00**  ·  Ante Budimir - 7 **8.00**  ·  Raul Garcia - 7 **13.00**  ·  Ante Budimir - 8 **15.00**  ·  Alejandro Catena - 4 **21.00**  ·  Asier Osambela - 5 **21.00**  ·  Kike Barja - 5 **21.00**  ·  Jon Moncayola - 5 **21.00**  ·  Mauro Echegoyen - 1 **1.30**  ·  Diego Rico - 1 **1.67**  ·  Unai Santos - 1 **2.00**  ·  Mauro Echegoyen - 2 **2.38**  ·  Diego Rico - 2 **4.00**  ·  Unai Santos - 2 **5.50**  ·  Mauro Echegoyen - 3 **5.00**  ·  Diego Rico - 3 **11.00**  ·  Unai Santos - 3 **17.00**  ·  Mauro Echegoyen - 4 **13.00**  ·  Santos Ruben Garcia - 6 **21.00**  ·  Jonathan Dubasin - 7 **19.00**  ·  Aimar Oroz - 7 **21.00**  ·  Raul Moro - 7 **21.00**  ·  Raul Garcia - 8 **21.00**  ·  Ante Budimir - 9 **21.00**  ·  Rockson Yeboah - 1 **2.00**  ·  Rockson Yeboah - 2 **5.50**  ·  Rockson Yeboah - 3 **19.00**  ·  Mauro Echegoyen - 5 **21.00**  ·  Romain Del Castillo - 7 **21.00**
+- **Away Player Shots:** Nathan-Dylan Saliba - 1 **1.40**  ·  Nathan-Dylan Saliba - 2 **2.62**  ·  Nathan-Dylan Saliba - 3 **6.00**  ·  Nathan-Dylan Saliba - 4 **15.00**  ·  Alberto Moleiro - 1 **1.02**  ·  Ayoze Perez - 1 **1.03**  ·  Moreno Gerard - 1 **1.03**  ·  Nicolas Pepe - 1 **1.03**  ·  Tani Oluwaseyi - 1 **1.04**  ·  Ilias Akhomach - 1 **1.05**  ·  Cheikh Thiam - 1 **1.36**  ·  Pape Gueye - 1 **1.14**  ·  Tajon Buchanan - 1 **1.08**  ·  Alex Freeman - 1 **1.40**  ·  Carlos Romero - 1 **1.25**  ·  Santiago Comesana - 1 **1.53**  ·  Carlos Macia - 1 **1.50**  ·  Sergi Cardona - 1 **1.44**  ·  Renato Veiga - 1 **1.57**  ·  Santiago Mourino - 1 **1.57**  ·  Pau Navarro - 1 **1.80**  ·  Logan Costa - 1 **2.00**  ·  Juan Foyth - 1 **2.38**  ·  Georges Mikautadze - 2 **1.06**  ·  Alberto Moleiro - 2 **1.17**  ·  Ayoze Perez - 2 **1.20**  ·  Moreno Gerard - 2 **1.20**  ·  Nicolas Pepe - 2 **1.18**  ·  Tani Oluwaseyi - 2 **1.25**  ·  Ilias Akhomach - 2 **1.28**  ·  Cheikh Thiam - 2 **2.62**  ·  Pape Gueye - 2 **1.67**  ·  Tajon Buchanan - 2 **1.40**  ·  Alex Freeman - 2 **2.62**  ·  Carlos Romero - 2 **2.10**  ·  Santiago Comesana - 2 **3.40**  ·  Carlos Macia - 2 **3.25**  ·  Sergi Cardona - 2 **2.75**  ·  Renato Veiga - 2 **3.50**  ·  Santiago Mourino - 2 **3.50**  ·  Pau Navarro - 2 **4.33**  ·  Logan Costa - 2 **5.50**  ·  Juan Foyth - 2 **8.00**  ·  Georges Mikautadze - 3 **1.22**  ·  Alberto Moleiro - 3 **1.53**  ·  Ayoze Perez - 3 **1.62**  ·  Moreno Gerard - 3 **1.62**  ·  Nicolas Pepe - 3 **1.57**  ·  Tani Oluwaseyi - 3 **1.73**  ·  Ilias Akhomach - 3 **1.80**  ·  Cheikh Thiam - 3 **6.00**  ·  Pape Gueye - 3 **2.75**  ·  Tajon Buchanan - 3 **2.20**  ·  Alex Freeman - 3 **6.00**  ·  Carlos Romero - 3 **4.33**  ·  Santiago Comesana - 3 **9.00**  ·  Carlos Macia - 3 **8.00**  ·  Sergi Cardona - 3 **7.00**  ·  Renato Veiga - 3 **10.00**  ·  Santiago Mourino - 3 **10.00**  ·  Pau Navarro - 3 **13.00**  ·  Logan Costa - 3 **19.00**  ·  Juan Foyth - 3 **21.00**  ·  Georges Mikautadze - 4 **1.53**  ·  Alberto Moleiro - 4 **2.20**  ·  Ayoze Perez - 4 **2.50**  ·  Moreno Gerard - 4 **2.50**  ·  Nicolas Pepe - 4 **2.38**  ·  Tani Oluwaseyi - 4 **2.75**  ·  Ilias Akhomach - 4 **3.00**  ·  Cheikh Thiam - 4 **15.00**  ·  Pape Gueye - 4 **6.00**  ·  Tajon Buchanan - 4 **4.00**  ·  Alex Freeman - 4 **15.00**  ·  Carlos Romero - 4 **11.00**  ·  Santiago Comesana - 4 **21.00**  ·  Carlos Macia - 4 **21.00**  ·  Sergi Cardona - 4 **17.00**  ·  Renato Veiga - 4 **21.00**  ·  Santiago Mourino - 4 **21.00**  ·  Georges Mikautadze - 5 **2.10**  ·  Alberto Moleiro - 5 **3.75**  ·  Ayoze Perez - 5 **4.00**  ·  Moreno Gerard - 5 **4.00**  ·  Nicolas Pepe - 5 **4.00**  ·  Tani Oluwaseyi - 5 **5.00**  ·  Ilias Akhomach - 5 **5.50**  ·  Pape Gueye - 5 **13.00**  ·  Tajon Buchanan - 5 **8.00**  ·  Georges Mikautadze - 6 **3.40**  ·  Alberto Moleiro - 6 **6.50**  ·  Ayoze Perez - 6 **8.00**  ·  Moreno Gerard - 6 **8.00**  ·  Nicolas Pepe - 6 **7.00**  ·  Tani Oluwaseyi - 6 **10.00**  ·  Ilias Akhomach - 6 **11.00**  ·  Pape Gueye - 6 **21.00**  ·  Tajon Buchanan - 6 **17.00**  ·  Georges Mikautadze - 7 **5.50**  ·  Alberto Moleiro - 7 **13.00**  ·  Ayoze Perez - 7 **15.00**  ·  Moreno Gerard - 7 **15.00**  ·  Nicolas Pepe - 7 **15.00**  ·  Tani Oluwaseyi - 7 **19.00**  ·  Ilias Akhomach - 7 **21.00**  ·  Georges Mikautadze - 8 **10.00**  ·  Alberto Moleiro - 8 **21.00**  ·  Ayoze Perez - 8 **21.00**  ·  Moreno Gerard - 8 **21.00**  ·  Nicolas Pepe - 8 **21.00**  ·  Georges Mikautadze - 9 **17.00**  ·  Carlos Romero - 5 **21.00**  ·  Alassane Diatta - 2 **2.10**  ·  Nizar El Jmili - 3 **2.75**  ·  Alassane Diatta - 1 **1.25**  ·  Nizar El Jmili - 1 **1.14**  ·  Nizar El Jmili - 2 **1.62**  ·  Alassane Diatta - 3 **4.33**  ·  Nizar El Jmili - 4 **5.50**  ·  Alassane Diatta - 4 **10.00**  ·  Nizar El Jmili - 5 **13.00**  ·  Alassane Diatta - 5 **21.00**  ·  Nizar El Jmili - 6 **21.00**  ·  Jose Gaitan Diaz - 1 **1.08**  ·  Jose Gaitan Diaz - 2 **1.44**  ·  Jose Gaitan Diaz - 3 **2.25**  ·  Jose Gaitan Diaz - 4 **4.00**  ·  Jose Gaitan Diaz - 5 **8.00**  ·  Jose Gaitan Diaz - 6 **17.00**
+- **Anytime Goal Scorer:** Romain Del Castillo **3.40**  ·  Jonathan Dubasin **3.25**  ·  Nicolas Pepe **2.88**  ·  Georges Mikautadze **2.40**  ·  Santiago Mourino **8.00**  ·  Mauro Echegoyen **6.00**  ·  Moreno Gerard **2.60**  ·  Ayoze Perez **2.60**  ·  Raul Moro **4.00**  ·  Rockson Yeboah **12.00**  ·  Iker Munoz **7.50**  ·  Lucas Torro **6.50**  ·  Raul Garcia **2.40**  ·  Tajon Buchanan **4.00**  ·  Santiago Comesana **7.50**  ·  Tani Oluwaseyi **2.88**  ·  Alex Freeman **6.50**  ·  Nathan-Dylan Saliba **6.50**  ·  Carlos Macia **7.50**  ·  Jose Gaitan Diaz **3.75**  ·  Alberto Moleiro **3.40**  ·  Cheikh Thiam **6.50**  ·  Nizar El Jmili **4.33**  ·  Unai Santos **12.00**  ·  Ilias Akhomach **3.40**  ·  Pape Gueye **5.50**  ·  Sergi Cardona **8.00**  ·  Valentin Rosier **10.00**  ·  Abel Bretones **6.00**  ·  Aimar Oroz **4.00**  ·  Alejandro Catena **9.00**  ·  Ante Budimir **2.00**  ·  Enzo Boyomo **15.00**  ·  Jon Moncayola **6.50**  ·  Jorge Herrando **15.00**  ·  Renato Veiga **9.00**  ·  Pau Navarro **10.00**  ·  Logan Costa **12.00**  ·  Juan Foyth **15.00**  ·  Diego Rico **10.00**  ·  Kike Barja **5.50**  ·  Bordonado Moi Gomez **6.50**  ·  Santos Ruben Garcia **4.00**  ·  Alassane Diatta **5.50**  ·  Carlos Romero **6.00**  ·  Asier Osambela **5.50**  ·  Inigo Arguibide **9.00**
+- **Player to Score or Assist:** Romain Del Castillo **2.10**  ·  Jonathan Dubasin **1.95**  ·  Nicolas Pepe **2.05**  ·  Georges Mikautadze **1.83**  ·  Santiago Mourino **4.75**  ·  Mauro Echegoyen **3.50**  ·  Moreno Gerard **2.00**  ·  Ayoze Perez **2.00**  ·  Raul Moro **2.62**  ·  Rockson Yeboah **7.00**  ·  Iker Munoz **5.50**  ·  Lucas Torro **5.50**  ·  Raul Garcia **1.91**  ·  Tajon Buchanan **2.60**  ·  Santiago Comesana **3.75**  ·  Tani Oluwaseyi **2.00**  ·  Alex Freeman **3.60**  ·  Nathan-Dylan Saliba **3.75**  ·  Carlos Macia **4.00**  ·  Jose Gaitan Diaz **2.30**  ·  Alberto Moleiro **2.20**  ·  Cheikh Thiam **3.10**  ·  Nizar El Jmili **2.50**  ·  Unai Santos **7.00**  ·  Ilias Akhomach **2.30**  ·  Pape Gueye **3.40**  ·  Sergi Cardona **4.33**  ·  Valentin Rosier **5.50**  ·  Abel Bretones **4.00**  ·  Aimar Oroz **2.40**  ·  Alejandro Catena **4.50**  ·  Ante Budimir **1.73**  ·  Enzo Boyomo **9.50**  ·  Jon Moncayola **3.50**  ·  Jorge Herrando **10.00**  ·  Renato Veiga **6.00**  ·  Pau Navarro **6.00**  ·  Logan Costa **9.00**  ·  Juan Foyth **6.50**  ·  Diego Rico **4.00**  ·  Kike Barja **3.00**  ·  Bordonado Moi Gomez **3.75**  ·  Santos Ruben Garcia **2.20**  ·  Alassane Diatta **3.40**  ·  Carlos Romero **3.50**  ·  Asier Osambela **3.50**  ·  Inigo Arguibide **4.00**
+
+## Estadísticas de equipo
+| | Osasuna (total) | Osasuna en casa | Villarreal (total) | Villarreal fuera |
+|---|---|---|---|---|
+| Partidos analizados | 17 | 8 | 23 | 13 |
+| Forma (últimos 5) | VVEVE | VVEVE | VVVVV | VVVDV |
+| Balance | 7V 4E 6D | 4V 3E 1D | 11V 3E 9D | 6V 2E 5D |
+| Goles a favor / partido | 1,47 | 1,00 | 1,91 | 2,00 |
+| Goles en contra / partido | 1,41 | 0,50 | 1,61 | 1,54 |
+| Goles a favor 1ª parte | 0,59 | 0,62 | 0,87 | 1,00 |
+| Goles a favor 2ª parte | 0,88 | 0,38 | 1,04 | 1,00 |
+| Goles en contra 1ª parte | 0,53 | 0,25 | 0,78 | 0,62 |
+| Goles en contra 2ª parte | 0,88 | 0,25 | 0,83 | 0,92 |
+| Más de 1,5 goles | 82% | 62% | 78% | 77% |
+| Más de 2,5 goles | 41% | 0% | 74% | 77% |
+| Más de 3,5 goles | 24% | 0% | 57% | 54% |
+| Ambos marcan | 41% | 25% | 65% | 69% |
+| Portería a cero | 41% | 62% | 17% | 15% |
+| Se queda sin marcar | 24% | 25% | 22% | 15% |
+| xG a favor | 1,40 | 1,43 | 1,83 | 1,50 |
+| xG en contra | 1,43 | 1,11 | 1,42 | 1,58 |
+| Tiros / partido | 11,9 | 12,8 | 15,0 | 12,4 |
+| Tiros a puerta / partido | 4,1 | 4,2 | 5,4 | 4,8 |
+| Tiros recibidos | 13,1 | 11,5 | 13,2 | 14,2 |
+| Tiros a puerta recibidos | 3,8 | 2,0 | 4,1 | 3,9 |
+| Posesión media % | 45 | 44 | 55 | 54 |
+| Córners a favor | 3,7 | 4,4 | 6,0 | 5,1 |
+| Córners en contra | 5,1 | 4,4 | 5,4 | 6,7 |
+| Córners a favor 1ª parte | 1,6 | 2,1 | 3,4 | 2,9 |
+| Córners a favor 2ª parte | 2,1 | 2,2 | 2,5 | 2,2 |
+| Córners totales del partido | 8,8 | 8,8 | 11,4 | 11,8 |
+| Córners totales 1ª parte | 3,9 | 4,4 | 6,1 | 6,0 |
+| Córners totales 2ª parte | 4,9 | 4,4 | 5,2 | 5,8 |
+| Más de 8,5 córners | 50% | 50% | 77% | 83% |
+| Más de 9,5 córners | 50% | 50% | 73% | 75% |
+| Más de 10,5 córners | 38% | 38% | 59% | 67% |
+| Faltas cometidas | 14,8 | 15,9 | 11,8 | 12,7 |
+| Faltas recibidas | 11,2 | 13,1 | 12,1 | 13,5 |
+| Amarillas propias | 2,5 | 2,5 | 2,7 | 3,2 |
+| Amarillas del rival | 1,6 | 1,9 | 2,2 | 2,6 |
+| Rojas / partido | 0,06 | 0,12 | 0,14 | 0,17 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Osasuna | Recibe Osasuna | Tarjetas Osasuna | Goles Villarreal | Recibe Villarreal | Tarjetas Villarreal |
+|---|---|---|---|---|---|---|
+| 1-15' | 3 | 3 | 1 | 7 | 5 | 5 |
+| 16-30' | 3 | 4 | 7 | 7 | 4 | 2 |
+| 31-45' | 4 | 2 | 8 | 6 | 9 | 11 |
+| 46-60' | 9 | 4 | 5 | 6 | 4 | 10 |
+| 61-75' | 3 | 5 | 6 | 7 | 6 | 10 |
+| 76-90' | 3 | 6 | 16 | 11 | 9 | 26 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-01-31 · La Liga: Osasuna 2-2 Villarreal
+- 2025-09-20 · La Liga: Villarreal 2-1 Osasuna
+- 2025-05-03 · La Liga: Villarreal 4-2 Osasuna
+- 2024-11-24 · La Liga: Osasuna 2-2 Villarreal
+- 2024-05-25 · La Liga: Osasuna 1-1 Villarreal
+- 2023-11-26 · La Liga: Villarreal 3-1 Osasuna
+
+## Últimos partidos de Osasuna
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-06 | LaLiga | Osasuna 2-0 Elche | casa | 1-11 | 11 (4) - 15 (4) | 1-1 |
+| 2026-12-03 | Copa del Rey | Amorebieta 0-3 Osasuna | fuera | 5-1 | 21 (6) - 6 (1) | 2-1 |
+| 2026-11-29 | LaLiga | Valencia 1-1 Osasuna | fuera | 5-6 | 13 (5) - 13 (3) | 2-3 |
+| 2026-11-22 | LaLiga | Osasuna 1-0 Malaga | casa | 4-1 | 11 (2) - 5 (0) | 2-0 |
+| 2026-11-07 | LaLiga | Osasuna 1-1 Athletic Club | casa | 6-4 | 17 (5) - 16 (4) | 3-1 |
+| 2026-11-02 | LaLiga | Deportivo La Coruna 2-1 Osasuna | fuera | 2-8 | 11 (2) - 18 (7) | 4-0 |
+
+## Jugadores de Osasuna
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Catena | D | 14 | 1260 | 1 | 1 | 5 | 0,4 | 3 | 0,2 | 19 | 6 | 0,4 | 3 | 1 |
+| A. Budimir | F | 15 | 1175 | 10 | 0 | 37 | 2,5 | 19 | 1,3 | 21 | 21 | 1,4 | 2 | 0 |
+| Moncayola | M | 15 | 1148 | 0 | 0 | 3 | 0,2 | 2 | 0,1 | 17 | 5 | 0,3 | 4 | 0 |
+| Abel Bretones | D | 12 | 979 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 16 | 7 | 0,6 | 3 | 0 |
+| Rubén García | M | 16 | 902 | 1 | 1 | 16 | 1,0 | 6 | 0,4 | 16 | 7 | 0,4 | 1 | 0 |
+| F. Boyomo | D | 10 | 831 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 8 | 1 | 0,1 | 0 | 0 |
+| Iker Muñoz | M | 14 | 813 | 0 | 0 | 7 | 0,5 | 3 | 0,2 | 18 | 17 | 1,2 | 3 | 0 |
+| Sergio Herrera | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,2 | 2 | 0 |
+| Moi Gómez | M | 11 | 802 | 0 | 2 | 5 | 0,5 | 1 | 0,1 | 13 | 20 | 1,8 | 2 | 0 |
+| Iñigo Arguibide | D | 12 | 756 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 11 | 8 | 0,7 | 0 | 0 |
+| Lucas Torró | M | 13 | 679 | 1 | 0 | 11 | 0,8 | 1 | 0,1 | 12 | 8 | 0,6 | 2 | 0 |
+| V. Rosier | D | 8 | 631 | 0 | 1 | 3 | 0,4 | 0 | 0,0 | 12 | 4 | 0,5 | 3 | 0 |
+| Raúl García | F | 16 | 601 | 2 | 1 | 20 | 1,2 | 8 | 0,5 | 5 | 11 | 0,7 | 2 | 0 |
+| Jonathan Dubasin | F | 14 | 582 | 0 | 0 | 9 | 0,6 | 5 | 0,4 | 8 | 4 | 0,3 | 1 | 0 |
+| Raul Moro | M | 12 | 544 | 0 | 2 | 8 | 0,7 | 4 | 0,3 | 1 | 1 | 0,1 | 0 | 0 |
+| Aitor Fernández | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Asier Osambela | M | 14 | 517 | 1 | 1 | 4 | 0,3 | 1 | 0,1 | 19 | 2 | 0,1 | 2 | 0 |
+| Kike Barja | F | 12 | 399 | 1 | 1 | 9 | 0,8 | 3 | 0,2 | 6 | 6 | 0,5 | 4 | 0 |
+| Aimar Oroz | M | 6 | 373 | 1 | 0 | 7 | 1,2 | 2 | 0,3 | 8 | 13 | 2,2 | 1 | 0 |
+| Diego Rico | D | 5 | 371 | 0 | 0 | 3 | 0,6 | 0 | 0,0 | 6 | 11 | 2,2 | 0 | 0 |
+
+## Últimos partidos de Villarreal
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-08 | Champions League | Villarreal 4-2 Sabah FA | casa | 7-3 | 25 (10) - 14 (6) | 4-0 |
+| 2026-12-05 | LaLiga | Villarreal 3-1 Real Sociedad | casa | 8-6 | 19 (7) - 12 (2) | 1-1 |
+| 2026-12-02 | Copa del Rey | Sestao River 1-2 Villarreal | fuera | 8-3 | 12 (5) - 6 (2) | 6-4 |
+| 2026-11-29 | LaLiga | Celta Vigo 1-2 Villarreal | fuera | 2-3 | 5 (2) - 11 (3) | 6-1 |
+| 2026-11-25 | Champions League | Slavia Praha 0-1 Villarreal | fuera | 0-13 | 7 (5) - 13 (1) | 4-2 |
+| 2026-11-22 | LaLiga | Barcelona 3-2 Villarreal | fuera | 0-10 | 4 (2) - 30 (9) | 4-2 |
+
+## Jugadores de Villarreal
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| P. Gueye | M | 20 | 1613 | 4 | 1 | 33 | 1,6 | 11 | 0,6 | 21 | 44 | 2,2 | 3 | 1 |
+| Renato Veiga | D | 18 | 1581 | 0 | 1 | 6 | 0,3 | 0 | 0,0 | 15 | 2 | 0,1 | 5 | 0 |
+| Santi Comesaña | M | 21 | 1300 | 0 | 1 | 3 | 0,1 | 3 | 0,1 | 33 | 13 | 0,6 | 5 | 0 |
+| P. Gulácsi | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| S. Mouriño | D | 19 | 1256 | 2 | 0 | 8 | 0,4 | 6 | 0,3 | 25 | 12 | 0,6 | 7 | 0 |
+| T. Buchanan | M | 19 | 1237 | 3 | 0 | 35 | 1,8 | 14 | 0,7 | 18 | 32 | 1,7 | 5 | 0 |
+| Alberto Moleiro | F | 21 | 1211 | 2 | 6 | 25 | 1,2 | 8 | 0,4 | 11 | 5 | 0,2 | 3 | 0 |
+| A. Freeman | D | 21 | 1196 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 7 | 15 | 0,7 | 2 | 0 |
+| G. Mikautadze | F | 21 | 1191 | 9 | 3 | 38 | 1,8 | 24 | 1,1 | 7 | 21 | 1,0 | 2 | 0 |
+| Ayoze Pérez | F | 21 | 994 | 6 | 6 | 23 | 1,1 | 14 | 0,7 | 15 | 21 | 1,0 | 3 | 0 |
+| Carlos Romero | D | 16 | 984 | 2 | 0 | 10 | 0,6 | 3 | 0,2 | 9 | 10 | 0,6 | 4 | 1 |
+| Sergi Cardona | D | 17 | 971 | 1 | 1 | 7 | 0,4 | 3 | 0,2 | 22 | 18 | 1,1 | 6 | 0 |
+| Pau Navarro | D | 13 | 956 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 15 | 4 | 0,3 | 3 | 1 |
+| T. Oluwaseyi | F | 17 | 808 | 3 | 0 | 22 | 1,3 | 9 | 0,5 | 12 | 7 | 0,4 | 1 | 0 |
+| C. Macia | M | 15 | 758 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 11 | 7 | 0,5 | 2 | 0 |
+| N. Pépé | M | 13 | 758 | 2 | 2 | 20 | 1,5 | 10 | 0,8 | 2 | 9 | 0,7 | 1 | 0 |
+| Luíz Júnior | G | 8 | 720 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Logan Costa | D | 8 | 713 | 0 | 0 | 6 | 0,8 | 2 | 0,2 | 6 | 3 | 0,4 | 2 | 0 |
+| Gerard Moreno | F | 17 | 691 | 2 | 3 | 15 | 0,9 | 6 | 0,4 | 7 | 6 | 0,4 | 0 | 0 |
+| N. Saliba | M | 10 | 554 | 0 | 1 | 6 | 0,6 | 1 | 0,1 | 11 | 10 | 1,0 | 1 | 0 |

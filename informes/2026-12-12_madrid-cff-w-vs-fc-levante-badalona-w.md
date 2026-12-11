@@ -1,10 +1,50 @@
 # Madrid CFF W – FC Levante Badalona W
 **Liga F** · Regular Season - 14 · 12/12/2026 15:30 (hora España) · Municipal Nuevo Matapinonera
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 11/12 23:36_
+
+- **1X2:** 1 **2.50**  ·  X **3.50**  ·  2 **2.30**
+- **Doble oportunidad:** 1X **1.50**  ·  12 **1.22**  ·  X2 **1.44**
+- **Ambos marcan:** Sí **1.53**  ·  No **2.38**
+- **Goles más/menos:**
+    - 1,5: más **1.17** · menos **4.50**
+    - 2,5: más **1.57** · menos **2.35**
+    - 3,5: más **2.38** · menos **1.53**
+    - 4,5: más **4.00** · menos **1.22**
+    - 5,5: más **7.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **4.50** · menos **1.17**
+    - 3,5: más **9.00** · menos **1.04**
+- **Goles del local:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **4.50** · menos **1.17**
+    - 3,5: más **9.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.00** · menos **1.14**
+    - 3,5: más **9.00** · menos **1.04**
+- **Córners más/menos:**
+    - 7,5: más **1.73** · menos **2.00**
+- **1X2 descanso:** 1 **3.00**  ·  X **2.38**  ·  2 **2.75**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
+- **Both Teams Score - First Half:** Sí **3.50**  ·  No **1.28**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **1.80**  ·  2 **1.67**
+- **To Score In Both Halves By Teams:** 1 **3.40**  ·  2 **3.00**
+- **Win Both Halves:** 1 **9.00**  ·  2 **8.00**
+- **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.00**  ·  Home/No **6.00**  ·  Draw/No **19.00**  ·  Away/No **5.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.00**
 
 ## Estadísticas de equipo
 | | Madrid CFF W (total) | Madrid CFF W en casa | FC Levante Badalona W (total) | FC Levante Badalona W fuera |

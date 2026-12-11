@@ -1,10 +1,10 @@
 # AVS – Portimonense
 **Segunda Liga** · Regular Season - 14 · 13/12/2026 15:00 (hora España) · Estádio do CD das Aves
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:48_
+_Actualizadas: 11/12 23:37_
 
 - **1X2:** 1 **3.10**  ·  X **3.20**  ·  2 **2.10**
 - **Doble oportunidad:** 1X **1.62**  ·  12 **1.33**  ·  X2 **1.33**

@@ -1,10 +1,48 @@
 # Deportivo Alavés W – Real Madrid W
 **Liga F** · Regular Season - 14 · 12/12/2026 20:30 (hora España) · Estadio de Mendizorroza
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 11/12 23:36_
+
+- **1X2:** 1 **10.00**  ·  X **6.25**  ·  2 **1.18**
+- **Doble oportunidad:** 1X **3.80**  ·  12 **1.08**  ·  X2 **1.03**
+- **Ambos marcan:** Sí **2.20**  ·  No **1.62**
+- **Goles más/menos:**
+    - 1,5: más **1.10** · menos **6.50**
+    - 2,5: más **1.36** · menos **3.00**
+    - 3,5: más **1.83** · menos **1.83**
+    - 4,5: más **3.00** · menos **1.36**
+    - 5,5: más **5.00** · menos **1.14**
+    - 6,5: más **8.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.17** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **7.50** · menos **1.07**
+- **Goles del local:**
+    - 0,5: más **2.10** · menos **1.67**
+    - 1,5: más **6.50** · menos **1.10**
+- **Goles del visitante:**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.62** · menos **2.20**
+    - 3,5: más **2.50** · menos **1.50**
+    - 4,5: más **4.33** · menos **1.20**
+    - 5,5: más **7.50** · menos **1.07**
+- **1X2 descanso:** 1 **12.00**  ·  X **3.20**  ·  2 **1.40**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.62** · menos **2.20**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **6.00** · menos **1.12**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
+- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
+- **To Win Either Half:** 1 **6.00**  ·  2 **1.08**
+- **To Score In Both Halves By Teams:** 1 **13.00**  ·  2 **1.57**
+- **Win Both Halves:** 1 **67.00**  ·  2 **2.00**
+- **Results/Both Teams Score:** Home/Yes **23.00**  ·  Draw/Yes **10.00**  ·  Away/Yes **2.75**  ·  Home/No **23.00**  ·  Draw/No **23.00**  ·  Away/No **1.80**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **2.75**  ·  u/yes 2.5 **17.00**  ·  u/no 2.5 **3.50**
 
 ## Estadísticas de equipo
 | | Deportivo Alavés W (total) | Deportivo Alavés W en casa | Real Madrid W (total) | Real Madrid W fuera |

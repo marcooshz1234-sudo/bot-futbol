@@ -1,20 +1,20 @@
 # Werder Bremen – Bayer Leverkusen
 **Bundesliga** · Regular Season - 13 · 13/12/2026 19:30 (hora España) · Weser-Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 16:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:48_
+_Actualizadas: 11/12 23:37_
 
 - **1X2:** 1 **3.80**  ·  X **4.20**  ·  2 **1.80**
 - **Doble oportunidad:** 1X **1.95**  ·  12 **1.22**  ·  X2 **1.25**
 - **Ambos marcan:** Sí **1.36**  ·  No **3.00**
 - **Goles más/menos:**
-    - 1,5: más **1.10** · menos **7.00**
-    - 2,5: más **1.36** · menos **3.20**
+    - 1,5: más **1.11** · menos **6.50**
+    - 2,5: más **1.40** · menos **3.00**
     - 3,5: más **1.91** · menos **1.91**
     - 4,5: más **3.20** · menos **1.36**
-    - 5,5: más **5.00** · menos **1.17**
+    - 5,5: más **5.50** · menos **1.14**
     - 6,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.20** · menos **4.33**
@@ -37,7 +37,7 @@ _Actualizadas: 11/12 16:48_
     - 10: más **1.90** · menos **1.90**
 - **Córners 1X2:** 1 **2.75**  ·  X **8.50**  ·  2 **1.57**
 - **Tarjetas más/menos:**
-    - 4,5: más **2.10** · menos **1.67**
+    - 4,5: más **2.20** · menos **1.62**
 - **1X2 descanso:** 1 **3.75**  ·  X **2.62**  ·  2 **2.25**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.11** · menos **6.50**
@@ -59,7 +59,7 @@ _Actualizadas: 11/12 16:48_
     - 5,5: más **1.83** · menos **1.83**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.62**  ·  Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.85**  ·  Menos de 4.5 **1.95**
 - **Home Team Total Cards:**
-    - 2,5: más **2.20** · menos **1.62**
+    - 2,5: más **2.25** · menos **1.57**
 - **Away Team Total Cards:**
     - 1,5: más **1.57** · menos **2.25**
 - **Total ShotOnGoal:**
@@ -133,8 +133,8 @@ _Actualizadas: 11/12 16:48_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Werder Bremen:** F. Agu (baja, Calf Injury); S. Musah (baja, Muscle Injury); M. N'Diaye (baja, Groin Injury); J. Stage (baja, Muscle Injury); K. Topp (baja, Knee Injury - ACL); M. Weiser (baja, Muscle Injury); Arthur (duda, Muscle Injury); N. Stark (duda, Illness)
-**Bayer Leverkusen:** R. Andrich (baja, Calf Injury); K. Eichhorn (baja, Illness); F. Medina (baja, Red Card); M. Terrier (baja, Muscle Injury)
+**Werder Bremen:** F. Agu (baja, Calf Injury); S. Alvero (baja, Calf Injury); O. Deman (baja, Foot Injury); S. Musah (baja, Muscle Injury); M. N'Diaye (baja, Groin Injury); J. Stage (baja, Muscle Injury); K. Topp (baja, Knee Injury - ACL); M. Weiser (baja, Muscle Injury)
+**Bayer Leverkusen:** R. Andrich (baja, Calf Injury); K. Eichhorn (baja, Illness); F. Medina (baja, Red Card); M. Terrier (baja, Muscle Injury); P. Schick (duda, Hamstring Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-01-24 · Bundesliga: Bayer Leverkusen 1-0 Werder Bremen

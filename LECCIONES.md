@@ -1,5 +1,36 @@
 # Lecciones del bot
 
+## 2026-12-11
+
+```
+🧠 LECCIONES DEL 11/12
+Picks del bot: 1 ✅ · 1 ❌
+
+❌ Lo que falló en lo publicado:
+• Auxerre gana alguna de las dos partes → Marcador: 1–1
+• Cameron Archer marca → 0 de 1 gol
+• Casper Tengstedt marca → 0 de 1 gol
+• Elche marca 2 o más → 0 de 2 goles
+• Elche marca → 0 de 1 gol
+• Fernando Nino marca → 0 de 1 gol
+• Frosinone hace más córners → Córners: 6 – 6
+• Gana el Almeria → Marcador: 3–3
+• Gana el Auxerre → Marcador: 1–1
+• Gana el Hamburger SV y ambos marcan → Marcador: 1–3
+• Gana el Hamburger SV → Marcador: 1–3
+• Gana el Sevilla y ambos marcan → Marcador: 0–0
+• Gana el Sevilla → Marcador: 0–0
+• Gana el Toulouse → Marcador: 1–1
+• Hamburger SV marca en las dos partes → Marcador: 1–3
+
+❌ Fallos de los picks del bot y por qué:
+• Gana el Hamburger SV — resultado 1-3
+
+📐 Modelo: 495/797 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 69% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-10
 
 ```

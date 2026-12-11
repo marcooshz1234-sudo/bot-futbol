@@ -17661,7 +17661,8 @@
   "movimiento": -0.043,
   "ventaja": 0.195,
   "prob_aprendida": 0.541,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-3"
  },
  "1557498|Away Corners Over/Under|Over 2.5": {
   "partido_id": 1557498,
@@ -17702,10 +17703,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.017,
+  "valor_mercado": -0.011,
   "movimiento": -0.044,
   "ventaja": 0.029,
-  "prob_aprendida": 0.638,
+  "prob_aprendida": 0.634,
   "acierto": null
  },
  "1550224|Shots.1x2|Away": {
@@ -17815,10 +17816,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.018,
-  "movimiento": null,
+  "valor_mercado": 0.006,
+  "movimiento": 0.0,
   "ventaja": 0.162,
-  "prob_aprendida": 0.588,
+  "prob_aprendida": 0.591,
   "acierto": null
  },
  "1563320|Match Winner|Away": {
@@ -17908,7 +17909,7 @@
   "valor_mercado": 0.012,
   "movimiento": 0.031,
   "ventaja": 0.151,
-  "prob_aprendida": 0.657,
+  "prob_aprendida": 0.652,
   "acierto": null
  },
  "1563331|To Win Either Half|Home": {
@@ -17953,7 +17954,8 @@
   "movimiento": 0.023,
   "ventaja": 0.156,
   "prob_aprendida": 0.644,
-  "acierto": null
+  "acierto": false,
+  "marcador": "1-3"
  },
  "1575249|Match Winner|Away": {
   "partido_id": 1575249,
@@ -18402,7 +18404,7 @@
   "valor_mercado": 0.047,
   "movimiento": 0.0,
   "ventaja": 0.188,
-  "prob_aprendida": 0.568,
+  "prob_aprendida": 0.567,
   "acierto": null
  },
  "1575565|Corners Over Under|Over 9.5": {
@@ -18511,10 +18513,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.0,
+  "valor_mercado": 0.011,
   "movimiento": 0.111,
   "ventaja": 0.244,
-  "prob_aprendida": 0.593,
+  "prob_aprendida": 0.592,
   "acierto": null
  },
  "1557513|Home Team Total Cards|Over 1.5": {
@@ -18527,16 +18529,16 @@
   "opcion": "Over 1.5",
   "tipo": "tarjetas",
   "texto": "Ipswich ve más de 1,5 tarjetas",
-  "cuota": 1.57,
+  "cuota": 1.53,
   "frecuencia": 0.8,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.031,
-  "movimiento": -0.092,
-  "ventaja": 0.163,
-  "prob_aprendida": 0.631,
+  "valor_mercado": -0.056,
+  "movimiento": -0.116,
+  "ventaja": 0.146,
+  "prob_aprendida": 0.628,
   "acierto": null
  },
  "1557514|Away Corners Over/Under|Over 3.5": {
@@ -18672,7 +18674,7 @@
   "valor_mercado": 0.011,
   "movimiento": 0.04,
   "ventaja": 0.194,
-  "prob_aprendida": 0.605,
+  "prob_aprendida": 0.604,
   "acierto": null
  },
  "1563328|Home Team Total Cards|Over 1.5": {
@@ -18685,16 +18687,16 @@
   "opcion": "Over 1.5",
   "tipo": "tarjetas",
   "texto": "Portsmouth ve más de 1,5 tarjetas",
-  "cuota": 1.5,
+  "cuota": 1.57,
   "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.032,
-  "movimiento": null,
-  "ventaja": 0.083,
-  "prob_aprendida": 0.634,
+  "valor_mercado": 0.013,
+  "movimiento": 0.047,
+  "ventaja": 0.113,
+  "prob_aprendida": 0.606,
   "acierto": null
  },
  "1563323|Home Team Total Cards|Over 1.5": {
@@ -18828,7 +18830,7 @@
   "valor_mercado": -0.018,
   "movimiento": -0.046,
   "ventaja": 0.051,
-  "prob_aprendida": 0.642,
+  "prob_aprendida": 0.639,
   "acierto": null
  },
  "1563329|ShotOnTarget 1x2|Away": {
@@ -18895,7 +18897,7 @@
   "valor_mercado": -0.006,
   "movimiento": 0.029,
   "ventaja": 0.129,
-  "prob_aprendida": 0.649,
+  "prob_aprendida": 0.646,
   "acierto": null
  },
  "1565330|Away Corners Over/Under|Over 3.5": {
@@ -18939,7 +18941,7 @@
   "valor_mercado": null,
   "movimiento": null,
   "ventaja": 0.069,
-  "prob_aprendida": 0.532,
+  "prob_aprendida": 0.535,
   "acierto": null
  },
  "1563327|Match Winner|Away": {
@@ -18952,16 +18954,16 @@
   "opcion": "Away",
   "tipo": "resultado",
   "texto": "Gana el Norwich",
-  "cuota": 2.0,
+  "cuota": 2.05,
   "frecuencia": 0.6,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.0,
-  "movimiento": 0.053,
-  "ventaja": 0.1,
-  "prob_aprendida": 0.508,
+  "valor_mercado": 0.015,
+  "movimiento": 0.079,
+  "ventaja": 0.112,
+  "prob_aprendida": 0.51,
   "acierto": null
  },
  "1608402|Match Winner|Home": {
@@ -18980,10 +18982,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.0,
+  "valor_mercado": -0.012,
   "movimiento": null,
   "ventaja": 0.025,
-  "prob_aprendida": 0.641,
+  "prob_aprendida": 0.638,
   "acierto": null
  },
  "1575252|Home Team Total Cards|Over 1.5": {
@@ -19005,7 +19007,7 @@
   "valor_mercado": 0.012,
   "movimiento": null,
   "ventaja": 0.151,
-  "prob_aprendida": 0.598,
+  "prob_aprendida": 0.596,
   "acierto": null
  },
  "1576561|Double Chance|Home/Draw": {
@@ -19049,7 +19051,51 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.294,
-  "prob_aprendida": 0.56,
+  "prob_aprendida": 0.561,
+  "acierto": null
+ },
+ "1563325|Corners Over Under|Over 10.5": {
+  "partido_id": 1563325,
+  "fecha": "2026-12-12T16:00",
+  "competicion": "Championship",
+  "local": "Cardiff",
+  "visitante": "Southampton",
+  "mercado": "Corners Over Under",
+  "opcion": "Over 10.5",
+  "tipo": "corners",
+  "texto": "Más de 10,5 córners en Cardiff–Southampton",
+  "cuota": 1.8,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.011,
+  "movimiento": -0.043,
+  "ventaja": 0.194,
+  "prob_aprendida": 0.6,
+  "acierto": null
+ },
+ "1570484|Home Team Total Cards|Over 1.5": {
+  "partido_id": 1570484,
+  "fecha": "2026-12-12T21:00",
+  "competicion": "LaLiga",
+  "local": "Real Betis",
+  "visitante": "Racing Santander",
+  "mercado": "Home Team Total Cards",
+  "opcion": "Over 1.5",
+  "tipo": "tarjetas",
+  "texto": "Real Betis ve más de 1,5 tarjetas",
+  "cuota": 1.53,
+  "frecuencia": 0.778,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": -0.013,
+  "movimiento": null,
+  "ventaja": 0.124,
+  "prob_aprendida": 0.586,
   "acierto": null
  }
 }
