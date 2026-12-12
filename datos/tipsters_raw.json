@@ -1483,14 +1483,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47841",
-   "fecha": "2026-12-05T22:51",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-05T22:55",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47841.jpg"
-  },
-  {
    "id": "-1001468963672/47843",
    "fecha": "2026-12-05T22:52",
    "texto": "🤞 ¡Sexto Verde consecutivo!",
@@ -2969,6 +2961,13 @@
    "foto": true,
    "visto": "2026-12-12T19:15",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48046.jpg"
+  },
+  {
+   "id": "-1001468963672/48048",
+   "fecha": "2026-12-12T19:17",
+   "texto": "✊🏼 ¡GRAN DÍA! \n\n✅ ELITE PEREZ || 10ª EDICIÓN \n\n✅️¿Por el FREE? 11/14 aciertos \n✅️¿ÉLITE PÉREZ? 9/10 aciertos en grupos de STAKE 10.",
+   "foto": false,
+   "visto": "2026-12-12T19:25"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -10540,14 +10539,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/45144",
-   "fecha": "2026-11-28T13:40",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-28T13:54",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_45144.jpg"
-  },
-  {
    "id": "-1001299202120/45145",
    "fecha": "2026-11-28T13:41",
    "texto": "Vamos con otra 🍀 +2.5 Gol Betis - Rayo\n👉 tendremos más y LIVE ! Atentos todos ⚽️",
@@ -12028,6 +12019,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-12T19:15"
+  },
+  {
+   "id": "-1001299202120/45362",
+   "fecha": "2026-12-12T19:25",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-12T19:25"
   }
  ],
  "PABLO ANALISTA": [
