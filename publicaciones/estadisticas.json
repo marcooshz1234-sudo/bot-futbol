@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 12:25",
+ "actualizado": "2026-12-12 12:37",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 569,
-   "hoy": 3,
+   "seguidores": 568,
+   "hoy": 2,
    "serie": [
     573,
     571,
@@ -50,17 +50,17 @@
     569,
     567,
     566,
-    569
+    568
    ]
   }
  },
- "total": 5110,
- "total_hoy": 5,
+ "total": 5109,
+ "total_hoy": 4,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:30",
+  "hora": "12:40",
   "dia": "2026-12-12",
-  "titulo": "Pick de hoy, con datos detrás"
+  "titulo": "El duelo de tiros"
  },
  "ayer": {
   "aciertos": 1,
@@ -374,7 +374,7 @@
    "instagram": 60,
    "threads": 4480,
    "facebook": 1,
-   "telegram": 569
+   "telegram": 568
   }
  },
  "tipos_instagram": {

@@ -1479,20 +1479,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47834",
-   "fecha": "2026-12-05T14:06",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-05T14:10"
-  },
-  {
-   "id": "-1001468963672/47836",
-   "fecha": "2026-12-05T14:07",
-   "texto": "🧠 STAKE 3 (Invertimos 3%)\n🎁 BONO DE 100€ GRATIS AQUI 🚀\n🔞Apuesta responsable\n🍀 ¡Vamos a por el 6° consecutivo!",
-   "foto": false,
-   "visto": "2026-12-05T14:10"
-  },
-  {
    "id": "-1001468963672/47838",
    "fecha": "2026-12-05T16:31",
    "texto": "Hace unos días decidí hacer algo diferente: venir solo de viaje a Paraguay durante 10 días, y de momento puedo decir que está siendo una de las mejores experiencias de mi vida.\n\nA veces nos da miedo hacer planes solos, viajar sin compañía o salir de nuestra zona de confort, pero os aseguro que merece muchísimo la pena.\n\nSi alguna vez tenéis la oportunidad de viajar solos, hacedlo. No dejéis que el miedo os frene. Conoceréis lugares increíbles, personas nuevas, viviréis experiencias únicas y, sobre todo, os conoceréis mucho más a vosotros mismos.",
@@ -2964,6 +2950,21 @@
    "foto": true,
    "visto": "2026-12-12T01:05",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48041.jpg"
+  },
+  {
+   "id": "-1001468963672/48042",
+   "fecha": "2026-12-12T12:29",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-12T12:36",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48042.jpg"
+  },
+  {
+   "id": "-1001468963672/48043",
+   "fecha": "2026-12-12T12:30",
+   "texto": "🔔… ¡Estaré siguiendo todos los partidos! \nCaerán apuestas en directo.",
+   "foto": false,
+   "visto": "2026-12-12T12:36"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -5311,13 +5312,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/102029",
-   "fecha": "2026-12-09T14:45",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-09T14:53"
-  },
-  {
    "id": "-1001550157115/102030",
    "fecha": "2026-12-09T14:58",
    "texto": "",
@@ -6800,6 +6794,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-12T12:02"
+  },
+  {
+   "id": "-1001550157115/102234",
+   "fecha": "2026-12-12T12:24",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-12T12:36"
   }
  ],
  "MisterBasquet 🏀": [
