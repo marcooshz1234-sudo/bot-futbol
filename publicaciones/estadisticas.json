@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 18:31",
+ "actualizado": "2026-12-12 18:41",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 569,
-   "hoy": 3,
+   "seguidores": 570,
+   "hoy": 4,
    "serie": [
     573,
     571,
@@ -50,17 +50,17 @@
     569,
     567,
     566,
-    569
+    570
    ]
   }
  },
- "total": 5113,
- "total_hoy": 8,
+ "total": 5114,
+ "total_hoy": 9,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "18:37",
+  "hora": "19:00",
   "dia": "2026-12-12",
-  "titulo": "Para dentro señores"
+  "titulo": "Combi por 166"
  },
  "ayer": {
   "aciertos": 1,
@@ -374,7 +374,7 @@
    "instagram": 60,
    "threads": 4483,
    "facebook": 1,
-   "telegram": 569
+   "telegram": 570
   }
  },
  "tipos_instagram": {
