@@ -25821,12 +25821,6 @@
    },
    {
     "equipo": 490,
-    "jugador": "R. Kofler",
-    "tipo": "Missing Fixture",
-    "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 490,
     "jugador": "J. Liteta",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
@@ -26858,27 +26852,33 @@
    },
    {
     "equipo": 116,
+    "jugador": "J. Chavez",
+    "tipo": "Missing Fixture",
+    "motivo": "Personal Reasons"
+   },
+   {
+    "equipo": 116,
     "jugador": "O. Edouard",
     "tipo": "Missing Fixture",
     "motivo": "Groin Injury"
    },
    {
     "equipo": 116,
+    "jugador": "T. Hazard",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 116,
+    "jugador": "J. Kadile",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 116,
     "jugador": "M. Nawrocki",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
-   },
-   {
-    "equipo": 116,
-    "jugador": "J. Chavez",
-    "tipo": "Questionable",
-    "motivo": "Personal Reasons"
-   },
-   {
-    "equipo": 116,
-    "jugador": "J. Todibo",
-    "tipo": "Questionable",
-    "motivo": "Injury"
    }
   ],
   "1550229": [
@@ -27176,9 +27176,69 @@
     "motivo": "Injury"
    }
   ],
-  "1575568": []
+  "1575568": [],
+  "1573670": [],
+  "1576564": [],
+  "1576565": [],
+  "1552256": [
+   {
+    "equipo": 197,
+    "jugador": "Mauro Junior",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 197,
+    "jugador": "S. Mijnans",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 197,
+    "jugador": "A. Nagalo",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 197,
+    "jugador": "S. Ouaissa",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 197,
+    "jugador": "A. Plea",
+    "tipo": "Missing Fixture",
+    "motivo": "Surgery"
+   },
+   {
+    "equipo": 197,
+    "jugador": "J. Schouten",
+    "tipo": "Questionable",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 427,
+    "jugador": "R. Oudsten",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 427,
+    "jugador": "T. Owusu",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 427,
+    "jugador": "J. Seedorf",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   }
+  ],
+  "1573668": []
  },
- "ultima": "2026-12-12T05:54:26.696108+01:00",
+ "ultima": "2026-12-12T06:27:59.551248+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
