@@ -1,10 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-30-loca-th-noche-2230-x500|1570467|Anytime Goal Scorer|Roberto Fernandez|Edu Expósito",
-  "clave|2026-11-30-loca-th-noche-2230-x500|1575547|Total - Away|Over 0.5|Marcos Peña",
-  "clave|2026-11-30-loca-th-noche-2300-reto|1550212|Match Winner|Home|K. N’Dri",
-  "clave|2026-11-30-loca-th-noche-2300-reto|1570467|Away Player Shots|Martin Satriano - 3|Iván Azón",
-  "clave|2026-11-30-loca-th-noche-2330-escudos|1570467|Away Player Shots|Martin Satriano - 2|Iván Azón",
   "clave|2026-11-30-loca-th-noche-2330-escudos|1570467|To Win Either Half|Home|Edu Expósito",
   "clave|2026-11-30-pick-extra-espanyol-remates|1570467|Shots.1x2|Home|Edu Expósito",
   "clave|2026-12-01-combi-loca|1651664|Match Winner|Away|Jorge de Frutos",
@@ -472,8 +467,10 @@
   "clave|2026-12-12-combi-partido-1575250|1575250|Away Player Shots|Fabian Rieder - 1|M. Gregoritsch",
   "clave|2026-12-12-combi-partido-1575256|1575256|Home Player Shots|Santiago Castaneda - 1|R. Obermair",
   "clave|2026-12-12-combi-partido-1575256|1575256|Total - Home|Over 1.5|R. Obermair",
+  "clave|2026-12-12-ganadores-laliga|1570492|Match Winner|Home|Ayoze Pérez",
   "clave|2026-12-12-ganadores-premier|1557513|Match Winner|Away|A. Elanga",
   "clave|2026-12-12-ganadores-premier|1557514|Match Winner|Home|R. Ngumoha",
+  "clave|2026-12-12-loca-th-0020-x100|1570492|Away Player Shots|Jorge De Frutos - 2|Jorge de Frutos",
   "clave|2026-12-12-loca-th-0200-duelo|1575254|Home Player Shots|Said El Mala - 3|M. Bülter",
   "clave|2026-12-12-loca-th-0600-x500|1557511|To Win Either Half|Home|Oscar Bobb",
   "clave|2026-12-12-loca-th-0600-x500|1575250|Away Player Shots|Anton Kade - 3|M. Gregoritsch",
@@ -484,8 +481,11 @@
   "clave|2026-12-12-loca-th-1120-escudos|1575254|Home Player Shots|Mikey Moore - 2|M. Bülter",
   "clave|2026-12-12-loca-th-1120-escudos|1575254|Home Player Shots|Said El Mala - 3|M. Bülter",
   "clave|2026-12-12-loca-th-1240-duelo|1575254|Home Player Shots|Mikey Moore - 2|M. Bülter",
+  "clave|2026-12-12-loca-th-1300-x100|1570492|Away Player Shots|Jorge De Frutos - 2|Jorge de Frutos",
   "clave|2026-12-12-loca-th-noche-2100-x100|1557513|Away Player Shots|Dan Burn - 1|A. Elanga",
   "clave|2026-12-12-loca-th-noche-2230-duelo|1575254|Home Player Shots|Said El Mala - 3|M. Bülter",
+  "clave|2026-12-12-loca-th-noche-2330-escudos|1570492|Away Player Shots|Jorge De Frutos - 2|Jorge de Frutos",
+  "clave|2026-12-12-loca-th-noche-2330-escudos|1570492|Home Player Shots|Pape Gueye - 2|Ayoze Pérez",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -7133,13 +7133,153 @@
    }
   },
   "1570492": {
-   "hora": "2026-12-12T15:39:51.446451+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-12T15:50:33.865133+01:00",
+   "xi": [
+    "Luíz Júnior",
+    "A. Freeman",
+    "S. Mouriño",
+    "Logan Costa",
+    "Sergi Cardona",
+    "N. Pépé",
+    "C. Macia",
+    "Santi Comesaña",
+    "Carlos Romero",
+    "Alberto Moleiro",
+    "G. Mikautadze",
+    "E. Audero",
+    "A. Rațiu",
+    "F. Lejeune",
+    "P. Ciss",
+    "J. Vertrouwd",
+    "Pedro Díaz",
+    "Óscar Valentín",
+    "G. Tsitaishvili",
+    "Isi Palazón",
+    "Álvaro García",
+    "Sergio Camello"
+   ],
+   "banquillo": [
+    "N. El Jmili",
+    "J. Foyth",
+    "Joselillo Gaitán",
+    "P. Gueye",
+    "P. Gulácsi",
+    "Rubén Gómez",
+    "Gerard Moreno",
+    "Pau Navarro",
+    "Ayoze Pérez",
+    "C. Tidiane Thiam",
+    "Ilias Akhomach",
+    "I. Balliu",
+    "Alemão",
+    "Rayane Belid",
+    "G. Bouare",
+    "Dani Cárdenas",
+    "Jorge de Frutos",
+    "Pelayo Fernández",
+    "M. Kumbulla",
+    "R. Nteka",
+    "Adrià Pedrosa",
+    "Fran Pérez",
+    "Mujaid Sadick"
+   ],
+   "equipos": {
+    "533": [
+     {
+      "n": "Luíz Júnior",
+      "pos": "G"
+     },
+     {
+      "n": "A. Freeman",
+      "pos": "D"
+     },
+     {
+      "n": "S. Mouriño",
+      "pos": "D"
+     },
+     {
+      "n": "Logan Costa",
+      "pos": "D"
+     },
+     {
+      "n": "Sergi Cardona",
+      "pos": "D"
+     },
+     {
+      "n": "N. Pépé",
+      "pos": "M"
+     },
+     {
+      "n": "C. Macia",
+      "pos": "M"
+     },
+     {
+      "n": "Santi Comesaña",
+      "pos": "M"
+     },
+     {
+      "n": "Carlos Romero",
+      "pos": "M"
+     },
+     {
+      "n": "Alberto Moleiro",
+      "pos": "F"
+     },
+     {
+      "n": "G. Mikautadze",
+      "pos": "F"
+     }
+    ],
+    "728": [
+     {
+      "n": "E. Audero",
+      "pos": "G"
+     },
+     {
+      "n": "A. Rațiu",
+      "pos": "D"
+     },
+     {
+      "n": "F. Lejeune",
+      "pos": "D"
+     },
+     {
+      "n": "P. Ciss",
+      "pos": "D"
+     },
+     {
+      "n": "J. Vertrouwd",
+      "pos": "D"
+     },
+     {
+      "n": "Pedro Díaz",
+      "pos": "M"
+     },
+     {
+      "n": "Óscar Valentín",
+      "pos": "M"
+     },
+     {
+      "n": "G. Tsitaishvili",
+      "pos": "M"
+     },
+     {
+      "n": "Isi Palazón",
+      "pos": "M"
+     },
+     {
+      "n": "Álvaro García",
+      "pos": "M"
+     },
+     {
+      "n": "Sergio Camello",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1575566": {
-   "hora": "2026-12-12T15:39:51.446451+01:00",
+   "hora": "2026-12-12T15:50:33.865133+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}

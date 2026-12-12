@@ -81,21 +81,21 @@
    "resueltos_con_cuota": 9,
    "prob_cuota": 6.645
   },
-  "ICARDI | PICKS": {
-   "n": 15,
-   "verdes": 0,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": 0.0
-  },
   "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
-   "n": 14,
+   "n": 16,
    "verdes": 8,
    "rojos": 5,
    "nulos": 0,
    "unidades": 2.36,
    "resueltos_con_cuota": 13,
    "prob_cuota": 6.819
+  },
+  "ICARDI | PICKS": {
+   "n": 15,
+   "verdes": 0,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": 0.0
   },
   "TRADER FOOTBALL || FREE": {
    "n": 13,
@@ -247,7 +247,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 60,
+   "n": 61,
    "verdes": 38,
    "rojos": 17,
    "nulos": 0,
@@ -292,7 +292,7 @@
    "prob_cuota": 6.29
   },
   "Total - Home Over 1.5": {
-   "n": 11,
+   "n": 12,
    "verdes": 5,
    "rojos": 3,
    "nulos": 0,
@@ -1499,7 +1499,7 @@
  },
  "equipo": {
   "—": {
-   "n": 252,
+   "n": 253,
    "verdes": 61,
    "rojos": 27,
    "nulos": 0,
@@ -1553,7 +1553,7 @@
    "prob_cuota": 2.518
   },
   "Villarreal": {
-   "n": 4,
+   "n": 5,
    "verdes": 3,
    "rojos": 0,
    "nulos": 0,
@@ -2188,7 +2188,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 233,
+   "n": 235,
    "verdes": 99,
    "rojos": 42,
    "nulos": 0,
@@ -2289,7 +2289,7 @@
    "prob_cuota": 35.216
   },
   "1,80-2,20": {
-   "n": 56,
+   "n": 58,
    "verdes": 27,
    "rojos": 13,
    "nulos": 0,
@@ -2325,7 +2325,7 @@
    "prob_cuota": 28.296
   },
   "La Liga": {
-   "n": 47,
+   "n": 49,
    "verdes": 14,
    "rojos": 5,
    "nulos": 0,
@@ -2476,7 +2476,7 @@
    "prob_cuota": 37.245
   },
   "local": {
-   "n": 100,
+   "n": 102,
    "verdes": 60,
    "rojos": 29,
    "nulos": 0,
@@ -2496,7 +2496,7 @@
  },
  "por_que": {
   "—": {
-   "n": 310,
+   "n": 312,
    "verdes": 94,
    "rojos": 55,
    "nulos": 0,
@@ -2570,7 +2570,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 372,
+   "n": 374,
    "verdes": 131,
    "rojos": 62,
    "nulos": 0,

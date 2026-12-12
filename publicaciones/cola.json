@@ -8565,5 +8565,22 @@
     "cuota_total": 6.67,
     "cuota_calculada": true,
     "alineacion_ok": true
+  },
+  {
+    "id": "2026-12-12-pick-tip-5",
+    "fecha": "2026-12-12T15:53",
+    "texto": "Este nos encanta para hoy 🔥\n\n🍀 Villarreal marca 2 o más @1,50\n\n⚽ Villarreal – Rayo Vallecano · hoy 16:15",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [
+      "1570492|Total - Home|Over 1.5"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)"
   }
 ]

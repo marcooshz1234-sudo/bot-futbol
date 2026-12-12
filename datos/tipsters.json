@@ -10362,5 +10362,45 @@
    "cuota_bet365": 1.25,
    "prob_cuota": 0.526
   }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11550",
+  "dia": "2026-12-12",
+  "local": "Villarreal",
+  "visitante": "Rayo Vallecano",
+  "partido_id": 1570492,
+  "texto": "Gana el Villarreal",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.86,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.67,
+   "prob_cuota": 0.538
+  }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11550",
+  "dia": "2026-12-12",
+  "local": "Villarreal",
+  "visitante": "Rayo Vallecano",
+  "partido_id": 1570492,
+  "texto": "Villarreal marca 2 o más",
+  "mercado": "Total - Home",
+  "opcion": "Over 1.5",
+  "cuota": 1.86,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.5,
+   "prob_cuota": 0.538
+  }
  }
 ]
