@@ -95,7 +95,7 @@
    "justa": 1.69,
    "ev": -0.013,
    "fuente": "las otras casas",
-   "edad_h": 0.7
+   "edad_h": 1.2
   },
   {
    "local": "Corvinul Hunedoara",
@@ -106,7 +106,7 @@
    "justa": 2.19,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 0.7
+   "edad_h": 1.2
   },
   {
    "local": "Ospitaletto",
@@ -117,7 +117,7 @@
    "justa": 2.14,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 0.7
+   "edad_h": 1.2
   },
   {
    "local": "Renate",
@@ -128,7 +128,7 @@
    "justa": 2.14,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 0.7
+   "edad_h": 1.2
   },
   {
    "local": "Ospitaletto",
@@ -139,11 +139,11 @@
    "justa": 1.95,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 0.7
+   "edad_h": 1.2
   }
  ],
  "ultima": {
-  "hora": "2026-12-12T07:11",
+  "hora": "2026-12-12T07:40",
   "revisadas": 0,
   "mejor": null
  },
