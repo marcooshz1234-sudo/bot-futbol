@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 17:21",
+ "actualizado": "2026-12-12 17:31",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4483,
-   "hoy": 5,
+   "seguidores": 4482,
+   "hoy": 4,
    "serie": [
     4464,
     4455,
@@ -24,7 +24,7 @@
     4469,
     4477,
     4478,
-    4483
+    4482
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5112,
- "total_hoy": 7,
+ "total": 5111,
+ "total_hoy": 6,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "17:30",
+  "hora": "17:55",
   "dia": "2026-12-12",
-  "titulo": "Os dejo la combi del malaga – barcelon"
+  "titulo": "Hoy hay partidazo manchester city chel"
  },
  "ayer": {
   "aciertos": 1,
@@ -372,7 +372,7 @@
   },
   "2026-12-12": {
    "instagram": 60,
-   "threads": 4483,
+   "threads": 4482,
    "facebook": 1,
    "telegram": 568
   }
