@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 04:54",
+ "actualizado": "2026-12-12 05:04",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 570,
-   "hoy": 4,
+   "seguidores": 569,
+   "hoy": 3,
    "serie": [
     573,
     571,
@@ -50,17 +50,17 @@
     569,
     567,
     566,
-    570
+    569
    ]
   }
  },
- "total": 5110,
- "total_hoy": 5,
+ "total": 5109,
+ "total_hoy": 4,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "05:00",
+  "hora": "06:00",
   "dia": "2026-12-12",
-  "titulo": "La de los tapados"
+  "titulo": "Combi x148"
  },
  "ayer": {
   "aciertos": 1,
@@ -374,7 +374,7 @@
    "instagram": 60,
    "threads": 4479,
    "facebook": 1,
-   "telegram": 570
+   "telegram": 569
   }
  },
  "tipos_instagram": {
