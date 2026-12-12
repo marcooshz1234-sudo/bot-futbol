@@ -8842,5 +8842,16 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-12-balance-auto",
+    "fecha": "2026-12-12T21:54",
+    "texto": "📊 RESUMEN DEL SÁBADO 🍀\n\n🔥 PLENO: 5 de 5 en verde\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-12-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "forzar": true,
+    "nota": "12/12 21:53 Marcos: «que lo suba a todos lados… ya» (pleno 5/5; Frankfurt 2-2 añadido a mano, el bot aún no lo tenía)"
   }
 ]
