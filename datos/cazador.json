@@ -95,7 +95,7 @@
    "justa": 1.78,
    "ev": 0.028,
    "fuente": "las otras casas",
-   "edad_h": 5.0
+   "edad_h": 5.5
   },
   {
    "local": "Granad. Tenerife W",
@@ -106,7 +106,7 @@
    "justa": 2.09,
    "ev": 0.004,
    "fuente": "las otras casas",
-   "edad_h": 5.0
+   "edad_h": 5.5
   },
   {
    "local": "Arzignano Valchiampo",
@@ -117,7 +117,7 @@
    "justa": 2.02,
    "ev": -0.008,
    "fuente": "las otras casas",
-   "edad_h": 5.0
+   "edad_h": 5.5
   },
   {
    "local": "Stade Brestois 29",
@@ -128,7 +128,7 @@
    "justa": 1.52,
    "ev": -0.01,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Casa Pia",
@@ -139,11 +139,11 @@
    "justa": 1.7,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 5.0
+   "edad_h": 5.5
   }
  ],
  "ultima": {
-  "hora": "2026-12-12T18:26",
+  "hora": "2026-12-12T18:53",
   "revisadas": 0,
   "mejor": null
  },

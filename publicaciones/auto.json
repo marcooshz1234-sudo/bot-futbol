@@ -31207,12 +31207,12 @@
       "1570484|Corners Over Under|Over 10.5"
     ],
     "cuotas": [
-      1.91,
+      2.0,
       3.0,
+      2.05,
       2.5,
-      2.25,
-      2.5,
-      2.3,
+      2.62,
+      2.35,
       2.38,
       1.8
     ],
@@ -31225,7 +31225,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-12T18:51"
   },
   {
     "id": "2026-12-13-ganadores-laliga",
