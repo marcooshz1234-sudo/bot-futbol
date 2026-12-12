@@ -95,7 +95,7 @@
    "justa": 2.02,
    "ev": -0.008,
    "fuente": "las otras casas",
-   "edad_h": 2.4
+   "edad_h": 2.8
   },
   {
    "local": "Farense",
@@ -106,7 +106,7 @@
    "justa": 1.69,
    "ev": -0.013,
    "fuente": "las otras casas",
-   "edad_h": 2.4
+   "edad_h": 2.8
   },
   {
    "local": "Pergolettese",
@@ -117,7 +117,7 @@
    "justa": 2.03,
    "ev": -0.014,
    "fuente": "las otras casas",
-   "edad_h": 2.4
+   "edad_h": 2.8
   },
   {
    "local": "Ospitaletto",
@@ -128,7 +128,18 @@
    "justa": 2.14,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 2.4
+   "edad_h": 2.8
+  },
+  {
+   "local": "Corvinul Hunedoara",
+   "visitante": "FC Botosani",
+   "inicio": "2026-12-12T16:00",
+   "texto": "FC Botosani o empate",
+   "cuota": 2.15,
+   "justa": 2.19,
+   "ev": -0.018,
+   "fuente": "las otras casas",
+   "edad_h": 2.8
   },
   {
    "local": "Renate",
@@ -139,7 +150,7 @@
    "justa": 2.14,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 2.4
+   "edad_h": 2.8
   },
   {
    "local": "Ospitaletto",
@@ -150,11 +161,11 @@
    "justa": 1.95,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 2.4
+   "edad_h": 2.8
   }
  ],
  "ultima": {
-  "hora": "2026-12-12T08:53",
+  "hora": "2026-12-12T09:14",
   "revisadas": 0,
   "mejor": null
  },
