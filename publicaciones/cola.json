@@ -8873,5 +8873,20 @@
     "sin_instagram": true,
     "forzar": true,
     "nota": "12/12 21:59 Marcos: «así» (mensaje para el canal tras el pleno)"
+  },
+  {
+    "id": "2026-12-12-promo-telegram-pleno",
+    "fecha": "2026-12-12T22:02",
+    "texto": "🚨 5 DE 5 HOY 🚨\n\nEscalera ✅ Córners ✅ Goles ✅\nNi un solo fallo en el canal de TELEGRAM 💚\n\nMañana hay derbi en Roma, Arsenal, Atlético… y los picks salen SOLO allí, algunos con la alineación recién salida ⏱️\n\n👉 El enlace, en el primer comentario\n🔔 Entra, activa las notificaciones y no llegues tarde",
+    "foto": "publicaciones/media/2026-12-12-balance-auto.jpg",
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "threads",
+      "instagram"
+    ],
+    "enlace_telegram": true,
+    "forzar": true,
+    "nota": "12/12 22:01 Marcos: «sube la opción A poniendo TELEGRAM en mayúscula y con la foto del pleno»"
   }
 ]
