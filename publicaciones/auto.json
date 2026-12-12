@@ -32051,5 +32051,110 @@
     "cuotas": [
       1.44
     ]
+  },
+  {
+    "id": "2026-12-12-loca-th-0920-escudos",
+    "fecha": "2026-12-12T09:20",
+    "texto": "🔥 COMBI 1. FC KÖLN – RB LEIPZIG 🔥\n\n⭐ 1. FC Köln vs RB Leipzig · 15:30\n\n✅ 🔫 Said El Mala: 3+ tiros\n✅ 🔫 Mikey Moore: 2+ tiros\n✅ 📈 +1,5 goles en la 2ª parte del 1. FC Köln–RB Leipzig\n✅ 🤝 1. FC Köln o empate\n\n🎯 CUOTA 7,61 aprox. 💎 10€ → 76,10€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575254|Home Player Shots|Said El Mala - 3",
+      "1575254|Home Player Shots|Mikey Moore - 2",
+      "1575254|Goals Over/Under - Second Half|Over 1.5",
+      "1575254|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.44,
+      1.44,
+      1.57,
+      1.91
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "1. FC Köln",
+      "visitante": "RB Leipzig",
+      "id_l": 192,
+      "id_v": 173,
+      "logo_l": "https://media.api-sports.io/football/teams/192.png",
+      "logo_v": "https://media.api-sports.io/football/teams/173.png",
+      "fecha": "2026-12-12T15:30",
+      "liga": "Bundesliga"
+    },
+    "cuota_total": 7.61,
+    "cuota_calculada": true,
+    "cuota_bet365": 7.61,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-1400-escudos",
+    "fecha": "2026-12-12T14:00",
+    "texto": "🔥 COMBI BORUSSIA MÖNCHENGLADBACH – EINTRACHT FRANKFURT 🔥\n\n⭐ Borussia Mönchengladbach vs Eintracht Frankfurt · 18:30\n\n🎳 Wael Mohya: 2+ tiros\n🎳 Ansgar Knauff: 2+ tiros\n🎯 Eintracht Frankfurt marca 2+\n🎯 Jonathan Burkardt marca\n\n🎯 CUOTA 4,59 aprox. 💎 10€ → 45,90€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1575249|Home Player Shots|Wael Mohya - 2",
+      "1575249|Away Player Shots|Ansgar Knauff - 2",
+      "1575249|Total - Away|Over 1.5",
+      "1575249|Anytime Goal Scorer|Jonathan Burkardt"
+    ],
+    "cuotas": [
+      1.53,
+      1.4,
+      1.62,
+      2.0
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Borussia Mönchengladbach",
+      "visitante": "Eintracht Frankfurt",
+      "id_l": 163,
+      "id_v": 169,
+      "logo_l": "https://media.api-sports.io/football/teams/163.png",
+      "logo_v": "https://media.api-sports.io/football/teams/169.png",
+      "fecha": "2026-12-12T18:30",
+      "liga": "Bundesliga"
+    },
+    "cuota_total": 4.59,
+    "cuota_calculada": true,
+    "cuota_bet365": 4.59,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-12-loca-th-1920-escudos",
+    "fecha": "2026-12-12T19:20",
+    "texto": "💥 COMBI NICE – LENS 💥\n\n⭐ Nice vs Lens · 20:45\n\n✅ ⚽ Ambos marcan\n✅ 🔫 Matthieu Udol: 2+ tiros\n✅ 🔫 Mohamed Amoura: 2+ tiros\n✅ 👑 Nice gana una parte\n\n🎯 CUOTA 8,40 aprox. 💎 10€ → 84,00€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1552851|Both Teams Score|Yes",
+      "1552851|Away Player Shots|Matthieu Udol - 2",
+      "1552851|Home Player Shots|Mohamed Amoura - 2",
+      "1552851|To Win Either Half|Home"
+    ],
+    "cuotas": [
+      1.5,
+      1.83,
+      1.62,
+      1.67
+    ],
+    "solo_redes": true,
+    "origen": "threads_locas",
+    "tarjeta": {
+      "local": "Nice",
+      "visitante": "Lens",
+      "id_l": 84,
+      "id_v": 116,
+      "logo_l": "https://media.api-sports.io/football/teams/84.png",
+      "logo_v": "https://media.api-sports.io/football/teams/116.png",
+      "fecha": "2026-12-12T20:45",
+      "liga": "Ligue 1"
+    },
+    "cuota_total": 8.4,
+    "cuota_calculada": true,
+    "cuota_bet365": 8.4,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]

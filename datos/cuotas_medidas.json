@@ -10931,5 +10931,135 @@
     0.97
    ]
   ]
+ },
+ {
+  "id": "2026-12-12-loca-th-0920-escudos",
+  "fecha": "2026-12-12T09:20",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575254|Home Player Shots|Said El Mala - 3",
+   "1575254|Home Player Shots|Mikey Moore - 2",
+   "1575254|Goals Over/Under - Second Half|Over 1.5",
+   "1575254|Double Chance|Home/Draw"
+  ],
+  "cuotas": [
+   1.44,
+   1.44,
+   1.57,
+   1.91
+  ],
+  "real": 7.61,
+  "multiplicando": 6.218,
+  "aj": 1.086009279323045,
+  "parejas": [
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-12-loca-th-1400-escudos",
+  "fecha": "2026-12-12T14:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575249|Home Player Shots|Wael Mohya - 2",
+   "1575249|Away Player Shots|Ansgar Knauff - 2",
+   "1575249|Total - Away|Over 1.5",
+   "1575249|Anytime Goal Scorer|Jonathan Burkardt"
+  ],
+  "cuotas": [
+   1.53,
+   1.4,
+   1.62,
+   2.0
+  ],
+  "real": 4.59,
+  "multiplicando": 6.94,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ],
+   [
+    "goleador+jugador/partido",
+    0.97
+   ],
+   [
+    "goleador+goles/partido",
+    0.88
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-12-loca-th-1920-escudos",
+  "fecha": "2026-12-12T19:20",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1552851|Both Teams Score|Yes",
+   "1552851|Away Player Shots|Matthieu Udol - 2",
+   "1552851|Home Player Shots|Mohamed Amoura - 2",
+   "1552851|To Win Either Half|Home"
+  ],
+  "cuotas": [
+   1.5,
+   1.83,
+   1.62,
+   1.67
+  ],
+  "real": 8.4,
+  "multiplicando": 7.426,
+  "aj": 0.9171981533735832,
+  "parejas": [
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "jugador+resultado/contrario",
+    1.0
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
  }
 ]
