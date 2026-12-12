@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-12",
- "generado": "2026-12-12T16:21+01:00",
+ "generado": "2026-12-12T16:53+01:00",
  "rango": [
   "2026-12-12",
   "2026-12-15"
@@ -1372,86 +1372,6 @@
    "cuota": 2.02
   },
   {
-   "equipo": "Paris Saint Germain",
-   "liga": "Ligue 1",
-   "partido": "Paris Saint Germain–Paris FC",
-   "hora": "2026-12-12T17:15",
-   "logo": "https://media.api-sports.io/football/teams/85.png",
-   "patas": [
-    {
-     "sel": "1552852|Home Player Shots|Ferran Torres - 3",
-     "texto": "Ferran Torres: 3+ remates",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,67 por 90' (3-4-3-4-3-1)",
-     "nota": 0.864,
-     "equipo": "Paris Saint Germain",
-     "lado": "L",
-     "partido": "Paris Saint Germain–Paris FC",
-     "hora": "2026-12-12T17:15"
-    },
-    {
-     "sel": "1552852|Home Player Shots|Achraf Hakimi - 2",
-     "texto": "Achraf Hakimi: 2+ remates",
-     "cuota": 1.62,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,22 por 90' (1-2-2-2-3)",
-     "nota": 0.8593571428571429,
-     "equipo": "Paris Saint Germain",
-     "lado": "L",
-     "partido": "Paris Saint Germain–Paris FC",
-     "hora": "2026-12-12T17:15"
-    }
-   ],
-   "cuota": 2.33
-  },
-  {
-   "equipo": "Paris FC",
-   "liga": "Ligue 1",
-   "partido": "Paris Saint Germain–Paris FC",
-   "hora": "2026-12-12T17:15",
-   "logo": "https://media.api-sports.io/football/teams/114.png",
-   "patas": [
-    {
-     "sel": "1552852|Player Fouls Committed|Pablo Pagis - 1",
-     "texto": "Pablo Pagis: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,42 por 90' (1-2-1-1-1-1)",
-     "nota": 1.0015999999999998,
-     "equipo": "Paris FC",
-     "lado": "V",
-     "partido": "Paris Saint Germain–Paris FC",
-     "hora": "2026-12-12T17:15"
-    },
-    {
-     "sel": "1552852|Player Fouls Committed|Ilan Kebbal - 1",
-     "texto": "Ilan Kebbal: comete 1+ falta",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,37 por 90' (2-1-2-1-0-1)",
-     "nota": 0.934,
-     "equipo": "Paris FC",
-     "lado": "V",
-     "partido": "Paris Saint Germain–Paris FC",
-     "hora": "2026-12-12T17:15"
-    },
-    {
-     "sel": "1552852|Away Player Shots|Lassine Sinayoko - 2",
-     "texto": "Lassine Sinayoko: 2+ remates",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,71 por 90' (3-4-2-2-1-4)",
-     "nota": 0.9060000000000001,
-     "equipo": "Paris FC",
-     "lado": "V",
-     "partido": "Paris Saint Germain–Paris FC",
-     "hora": "2026-12-12T17:15"
-    }
-   ],
-   "cuota": 3.68
-  },
-  {
    "equipo": "Nice",
    "liga": "Ligue 1",
    "partido": "Nice–Lens",
@@ -1672,21 +1592,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1552852|Player Fouls Committed|Pablo Pagis - 1",
-     "texto": "Pablo Pagis: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,42 por 90' (1-2-1-1-1-1)",
-     "nota": 1.0015999999999998,
-     "equipo": "Paris FC",
-     "lado": "V",
-     "partido": "Paris Saint Germain–Paris FC",
-     "hora": "2026-12-12T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/85.png",
-     "logo_v": "https://media.api-sports.io/football/teams/114.png"
-    },
-    {
      "sel": "1550233|Home Corners Over/Under|Over 4.5",
      "texto": "Lecce: más de 4,5 córners",
      "cuota": 1.67,
@@ -1713,14 +1618,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
-     "sel": "1557515|Goalkeeper Saves|Gianluigi Donnarumma - 2",
-     "texto": "Gianluigi Donnarumma: 2+ paradas",
-     "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 4,06 por 90' (6-2-7-4-1)",
-     "nota": 0.8025714285714286,
-     "equipo": "Manchester City",
-     "lado": "L",
+     "sel": "1557515|Player Fouls Committed|Cole Palmer - 1",
+     "texto": "Cole Palmer: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,34 por 90' (1-2-0-1-2-2)",
+     "nota": 0.9060000000000001,
+     "equipo": "Chelsea",
+     "lado": "V",
      "partido": "Manchester City–Chelsea",
      "hora": "2026-12-12T18:30",
      "liga": "Premier League",
@@ -1827,41 +1732,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 124.91,
-   "prob": 0.056
+   "cuota": 92.16,
+   "prob": 0.067
   },
   {
    "patas": [
-    {
-     "sel": "1552852|Player Fouls Committed|Pablo Pagis - 1",
-     "texto": "Pablo Pagis: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,42 por 90' (1-2-1-1-1-1)",
-     "nota": 1.0015999999999998,
-     "equipo": "Paris FC",
-     "lado": "V",
-     "partido": "Paris Saint Germain–Paris FC",
-     "hora": "2026-12-12T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/85.png",
-     "logo_v": "https://media.api-sports.io/football/teams/114.png"
-    },
-    {
-     "sel": "1552852|Home Player Shots|Ferran Torres - 3",
-     "texto": "Ferran Torres: 3+ remates",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,67 por 90' (3-4-3-4-3-1)",
-     "nota": 0.864,
-     "equipo": "Paris Saint Germain",
-     "lado": "L",
-     "partido": "Paris Saint Germain–Paris FC",
-     "hora": "2026-12-12T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/85.png",
-     "logo_v": "https://media.api-sports.io/football/teams/114.png"
-    },
     {
      "sel": "1550233|Shots.1x2|Home",
      "texto": "Lecce remata más que el rival",
@@ -1876,12 +1751,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/488.png"
     },
     {
-     "sel": "1570489|Player Fouls Committed|David Larrubia - 1",
-     "texto": "David Larrubia: comete 1+ falta",
-     "cuota": 1.44,
+     "sel": "1570489|Player Fouls Committed|Izan Merino - 1",
+     "texto": "Izan Merino: comete 1+ falta",
+     "cuota": 1.53,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,88 por 90' (0-3-1-3-2-1)",
-     "nota": 0.864,
+     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (1-2-1-1-1-0)",
+     "nota": 0.9060000000000001,
      "equipo": "Malaga",
      "lado": "L",
      "partido": "Malaga–Barcelona",
@@ -1904,6 +1779,20 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/50.png",
      "logo_v": "https://media.api-sports.io/football/teams/49.png"
+    },
+    {
+     "sel": "1575249|Away Team Total Cards|Over 1.5",
+     "texto": "Eintracht Frankfurt ve 2 o más tarjetas",
+     "cuota": 1.5,
+     "p": 0.63,
+     "dato": "2,1 tarjetas de media para Eintracht Frankfurt en este cruce",
+     "nota": 0.63,
+     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
+     "hora": "2026-12-12T18:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/163.png",
+     "logo_v": "https://media.api-sports.io/football/teams/169.png",
+     "solo_todo": true
     },
     {
      "sel": "1552848|Home Player Shots|Raphael Le Guen - 1",
@@ -1979,150 +1868,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 39.77,
-   "prob": 0.112,
+   "cuota": 30.57,
+   "prob": 0.1,
    "clave": "dia-2026-12-12-a",
    "titulo": "📅 La del sábado · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1552852|Away Player Shots|Lassine Sinayoko - 2",
-     "texto": "Lassine Sinayoko: 2+ remates",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,71 por 90' (3-4-2-2-1-4)",
-     "nota": 0.9060000000000001,
-     "equipo": "Paris FC",
-     "lado": "V",
-     "partido": "Paris Saint Germain–Paris FC",
-     "hora": "2026-12-12T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/85.png",
-     "logo_v": "https://media.api-sports.io/football/teams/114.png"
-    },
-    {
-     "sel": "1575249|Away Team Total Cards|Over 1.5",
-     "texto": "Eintracht Frankfurt ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.63,
-     "dato": "2,1 tarjetas de media para Eintracht Frankfurt en este cruce",
-     "nota": 0.63,
-     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
-     "hora": "2026-12-12T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/163.png",
-     "logo_v": "https://media.api-sports.io/football/teams/169.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1570489|Player Fouls Committed|Izan Merino - 1",
-     "texto": "Izan Merino: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (1-2-1-1-1-0)",
-     "nota": 0.9060000000000001,
-     "equipo": "Malaga",
-     "lado": "L",
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/535.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
-    {
-     "sel": "1557515|Player Fouls Committed|Marc Guehi - 1",
-     "texto": "Marc Guehi: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (2-2-0-1-2-1)",
-     "nota": 0.9000000000000001,
-     "equipo": "Manchester City",
-     "lado": "L",
-     "partido": "Manchester City–Chelsea",
-     "hora": "2026-12-12T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/49.png"
-    },
-    {
-     "sel": "1570489|Away Player Shots|Marc Bernal - 1",
-     "texto": "Marc Bernal: 1+ remate",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Barcelona",
-     "lado": "V",
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/535.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
-    {
-     "sel": "1557515|Player Fouls Committed|Ruben Dias - 1",
-     "texto": "Ruben Dias: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,83 por 90' (3-0-1-4-2-1)",
-     "nota": 0.84,
-     "equipo": "Manchester City",
-     "lado": "L",
-     "partido": "Manchester City–Chelsea",
-     "hora": "2026-12-12T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/49.png"
-    },
-    {
-     "sel": "1552848|ShotOnTarget 1x2|Home",
-     "texto": "Stade Brestois 29 remata más a puerta",
-     "cuota": 1.44,
-     "p": 0.781,
-     "dato": "5,7 remates a puerta de Stade Brestois 29 contra 2,9 del rival",
-     "nota": 0.8308318393181292,
-     "partido": "Stade Brestois 29–Estac Troyes",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/106.png",
-     "logo_v": "https://media.api-sports.io/football/teams/110.png"
-    },
-    {
-     "sel": "1552851|Double Chance|Home/Draw",
-     "texto": "Nice o empate",
-     "cuota": 1.4,
-     "p": 0.724,
-     "dato": "Nice: VDVVV en sus últimos 5",
-     "nota": 0.7115161194968871,
-     "partido": "Nice–Lens",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/84.png",
-     "logo_v": "https://media.api-sports.io/football/teams/116.png"
-    },
-    {
-     "sel": "1570484|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Real Betis–Racing Santander)",
-     "cuota": 1.4,
-     "p": 0.61,
-     "dato": "marcan los dos en el 40% y el 56% de sus partidos",
-     "nota": 0.61,
-     "partido": "Real Betis–Racing Santander",
-     "hora": "2026-12-12T21:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/543.png",
-     "logo_v": "https://media.api-sports.io/football/teams/4665.png",
-     "solo_todo": true
-    }
-   ],
-   "cuota": 31.84,
-   "prob": 0.071,
-   "clave": "dia-2026-12-12-b",
-   "titulo": "📅 La del sábado · B",
-   "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
    "liga": "Varias"
   },
   {
@@ -2260,21 +2010,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1552852|Player Fouls Committed|Ilan Kebbal - 1",
-     "texto": "Ilan Kebbal: comete 1+ falta",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,37 por 90' (2-1-2-1-0-1)",
-     "nota": 0.934,
-     "equipo": "Paris FC",
-     "lado": "V",
-     "partido": "Paris Saint Germain–Paris FC",
-     "hora": "2026-12-12T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/85.png",
-     "logo_v": "https://media.api-sports.io/football/teams/114.png"
-    },
-    {
      "sel": "1550233|Home Team Total Cards|Over 1.5",
      "texto": "Lecce ve 2 o más tarjetas",
      "cuota": 1.62,
@@ -2287,6 +2022,21 @@
      "logo_l": "https://media.api-sports.io/football/teams/867.png",
      "logo_v": "https://media.api-sports.io/football/teams/488.png",
      "solo_todo": true
+    },
+    {
+     "sel": "1557515|Player Fouls Committed|Marc Guehi - 1",
+     "texto": "Marc Guehi: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (2-2-0-1-2-1)",
+     "nota": 0.9000000000000001,
+     "equipo": "Manchester City",
+     "lado": "L",
+     "partido": "Manchester City–Chelsea",
+     "hora": "2026-12-12T18:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/50.png",
+     "logo_v": "https://media.api-sports.io/football/teams/49.png"
     },
     {
      "sel": "1570489|Home Player Shots|Carlos Dotor - 1",
@@ -2304,26 +2054,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
-     "sel": "1557515|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Manchester City–Chelsea)",
-     "cuota": 1.5,
-     "p": 0.631,
-     "dato": "marcan los dos en el 67% y el 57% de sus partidos",
-     "nota": 0.631,
-     "partido": "Manchester City–Chelsea",
-     "hora": "2026-12-12T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/49.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1575249|Away Team Total Cards|Over 1.5",
-     "texto": "Eintracht Frankfurt ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.63,
-     "dato": "2,1 tarjetas de media para Eintracht Frankfurt en este cruce",
-     "nota": 0.63,
+     "sel": "1575249|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Borussia Mönchengladbach–Eintracht Frankfurt)",
+     "cuota": 1.36,
+     "p": 0.681,
+     "dato": "marcan los dos en el 57% y el 62% de sus partidos",
+     "nota": 0.681,
      "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
      "hora": "2026-12-12T18:30",
      "liga": "Bundesliga",
@@ -2417,8 +2153,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 102.7,
-   "prob": 0.025
+   "cuota": 55.76,
+   "prob": 0.043
   },
   {
    "clave": "todo-2026-12-12-3",
@@ -2427,27 +2163,14 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1552852|Home Player Shots|Ferran Torres - 3",
-     "texto": "Ferran Torres: 3+ remates",
-     "cuota": 1.44,
+     "sel": "1550233|Away Player Shots|Darryl Bakola - 1",
+     "texto": "Darryl Bakola: 1+ remate",
+     "cuota": 1.62,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,67 por 90' (3-4-3-4-3-1)",
-     "nota": 0.864,
-     "equipo": "Paris Saint Germain",
-     "lado": "L",
-     "partido": "Paris Saint Germain–Paris FC",
-     "hora": "2026-12-12T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/85.png",
-     "logo_v": "https://media.api-sports.io/football/teams/114.png"
-    },
-    {
-     "sel": "1550233|Total ShotOnGoal|Over 8.5",
-     "texto": "Más de 8,5 remates a puerta en el partido",
-     "cuota": 1.67,
-     "p": 0.764,
-     "dato": "10,9 remates a puerta de media entre los dos",
-     "nota": 0.867104895426267,
+     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (2-1-0-1-1-1)",
+     "nota": 0.9240000000000002,
+     "equipo": "Sassuolo",
+     "lado": "V",
      "partido": "Lecce–Sassuolo",
      "hora": "2026-12-12T18:00",
      "liga": "Serie A",
@@ -2455,14 +2178,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/488.png"
     },
     {
-     "sel": "1557515|Player Fouls Committed|Cole Palmer - 1",
-     "texto": "Cole Palmer: comete 1+ falta",
-     "cuota": 1.53,
+     "sel": "1557515|Player Fouls Committed|Ruben Dias - 1",
+     "texto": "Ruben Dias: comete 1+ falta",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,34 por 90' (1-2-0-1-2-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Chelsea",
-     "lado": "V",
+     "dato": "cumple 5/6 siendo titular · 1,83 por 90' (3-0-1-4-2-1)",
+     "nota": 0.84,
+     "equipo": "Manchester City",
+     "lado": "L",
      "partido": "Manchester City–Chelsea",
      "hora": "2026-12-12T18:30",
      "liga": "Premier League",
@@ -2485,12 +2208,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
-     "sel": "1575249|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Borussia Mönchengladbach–Eintracht Frankfurt)",
-     "cuota": 1.36,
-     "p": 0.681,
-     "dato": "marcan los dos en el 57% y el 62% de sus partidos",
-     "nota": 0.681,
+     "sel": "1575249|Away Team Total Cards|Over 1.5",
+     "texto": "Eintracht Frankfurt ve 2 o más tarjetas",
+     "cuota": 1.5,
+     "p": 0.63,
+     "dato": "2,1 tarjetas de media para Eintracht Frankfurt en este cruce",
+     "nota": 0.63,
      "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
      "hora": "2026-12-12T18:30",
      "liga": "Bundesliga",
@@ -2581,8 +2304,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 124.97,
-   "prob": 0.033
+   "cuota": 84.96,
+   "prob": 0.04
   },
   {
    "clave": "todo-2026-12-13",
