@@ -87,48 +87,70 @@
  },
  "top": [
   {
-   "local": "Villarreal",
-   "visitante": "Rayo Vallecano",
-   "inicio": "2026-12-12T16:15",
-   "texto": "Rayo Vallecano marca",
-   "cuota": 1.4,
-   "justa": 1.4,
-   "ev": 0.0,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "local": "Oviedo",
+   "visitante": "Real Sociedad II",
+   "inicio": "2026-12-12T18:30",
+   "texto": "Real Sociedad II o empate",
+   "cuota": 1.91,
+   "justa": 1.83,
+   "ev": 0.041,
+   "fuente": "las otras casas",
+   "edad_h": 0.4
   },
   {
-   "local": "Portsmouth",
-   "visitante": "Birmingham",
-   "inicio": "2026-12-12T16:00",
-   "texto": "Portsmouth o empate",
-   "cuota": 1.57,
-   "justa": 1.58,
-   "ev": -0.005,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "local": "Granad. Tenerife W",
+   "visitante": "Eibar W",
+   "inicio": "2026-12-13T17:30",
+   "texto": "Eibar W marca",
+   "cuota": 1.83,
+   "justa": 1.78,
+   "ev": 0.028,
+   "fuente": "las otras casas",
+   "edad_h": 0.4
   },
   {
-   "local": "Estoril",
-   "visitante": "Santa Clara",
-   "inicio": "2026-12-12T16:30",
-   "texto": "Estoril o empate",
-   "cuota": 1.53,
-   "justa": 1.54,
-   "ev": -0.006,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "local": "Ospitaletto",
+   "visitante": "Giana Erminio",
+   "inicio": "2026-12-12T17:30",
+   "texto": "Ambos marcan en Ospitaletto–Giana Erminio",
+   "cuota": 1.91,
+   "justa": 1.9,
+   "ev": 0.007,
+   "fuente": "las otras casas",
+   "edad_h": 0.4
   },
   {
-   "local": "Portsmouth",
-   "visitante": "Birmingham",
-   "inicio": "2026-12-12T16:00",
-   "texto": "Portsmouth marca",
-   "cuota": 1.4,
-   "justa": 1.41,
-   "ev": -0.006,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "local": "Ospitaletto",
+   "visitante": "Giana Erminio",
+   "inicio": "2026-12-12T17:30",
+   "texto": "Más de 1,5 goles en la 2ª parte del Ospitaletto–Giana Erminio",
+   "cuota": 2.1,
+   "justa": 2.09,
+   "ev": 0.005,
+   "fuente": "las otras casas",
+   "edad_h": 0.4
+  },
+  {
+   "local": "Granad. Tenerife W",
+   "visitante": "Eibar W",
+   "inicio": "2026-12-13T17:30",
+   "texto": "Eibar W o empate",
+   "cuota": 2.1,
+   "justa": 2.09,
+   "ev": 0.004,
+   "fuente": "las otras casas",
+   "edad_h": 0.4
+  },
+  {
+   "local": "Paris Saint Germain",
+   "visitante": "Paris FC",
+   "inicio": "2026-12-12T17:15",
+   "texto": "Paris FC marca",
+   "cuota": 1.5,
+   "justa": 1.5,
+   "ev": 0.002,
+   "fuente": "las otras casas",
+   "edad_h": 0.4
   },
   {
    "local": "Arzignano Valchiampo",
@@ -139,44 +161,22 @@
    "justa": 2.02,
    "ev": -0.008,
    "fuente": "las otras casas",
-   "edad_h": 6.8
+   "edad_h": 0.4
   },
   {
-   "local": "Sheffield Utd",
-   "visitante": "Burnley",
-   "inicio": "2026-12-12T16:00",
-   "texto": "Sheffield Utd marca 2 o más",
-   "cuota": 1.8,
-   "justa": 1.82,
+   "local": "Oviedo",
+   "visitante": "Real Sociedad II",
+   "inicio": "2026-12-12T18:30",
+   "texto": "Real Sociedad II marca",
+   "cuota": 1.44,
+   "justa": 1.45,
    "ev": -0.01,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Farense",
-   "visitante": "Amarante",
-   "inicio": "2026-12-13T12:00",
-   "texto": "Amarante marca",
-   "cuota": 1.67,
-   "justa": 1.69,
-   "ev": -0.013,
    "fuente": "las otras casas",
-   "edad_h": 6.8
-  },
-  {
-   "local": "Pergolettese",
-   "visitante": "Desenzano Calvina",
-   "inicio": "2026-12-13T14:30",
-   "texto": "Ambos marcan en Pergolettese–Desenzano Calvina",
-   "cuota": 2.0,
-   "justa": 2.03,
-   "ev": -0.014,
-   "fuente": "las otras casas",
-   "edad_h": 6.8
+   "edad_h": 0.4
   }
  ],
  "ultima": {
-  "hora": "2026-12-12T13:19",
+  "hora": "2026-12-12T13:46",
   "revisadas": 0,
   "mejor": null
  },

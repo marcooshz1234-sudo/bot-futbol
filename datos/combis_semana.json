@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-12",
- "generado": "2026-12-12T13:15+01:00",
+ "generado": "2026-12-12T13:45+01:00",
  "rango": [
   "2026-12-12",
   "2026-12-15"
@@ -23,20 +23,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/170.png"
     },
     {
-     "sel": "1575251|Player Fouls Committed|Finn Jeltsch - 1",
-     "texto": "Finn Jeltsch: comete 1+ falta",
-     "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,62 por 90' (1-1-0-2-3-2)",
-     "nota": 0.934,
-     "equipo": "VfB Stuttgart",
-     "lado": "L",
-     "partido": "VfB Stuttgart–Union Berlin",
-     "hora": "2026-12-12T15:30",
-     "logo_l": "https://media.api-sports.io/football/teams/172.png",
-     "logo_v": "https://media.api-sports.io/football/teams/182.png"
-    },
-    {
      "sel": "1575254|Player Fouls Committed|Willi Orban - 1",
      "texto": "Willi Orban: comete 1+ falta",
      "cuota": 1.62,
@@ -49,6 +35,20 @@
      "hora": "2026-12-12T15:30",
      "logo_l": "https://media.api-sports.io/football/teams/192.png",
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
+    },
+    {
+     "sel": "1575251|Player Fouls Committed|Finn Jeltsch - 1",
+     "texto": "Finn Jeltsch: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,62 por 90' (1-1-0-2-3-2)",
+     "nota": 0.9060000000000001,
+     "equipo": "VfB Stuttgart",
+     "lado": "L",
+     "partido": "VfB Stuttgart–Union Berlin",
+     "hora": "2026-12-12T15:30",
+     "logo_l": "https://media.api-sports.io/football/teams/172.png",
+     "logo_v": "https://media.api-sports.io/football/teams/182.png"
     },
     {
      "sel": "1575256|Double Chance|Home/Draw",
@@ -76,22 +76,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/169.png"
     }
    ],
-   "cuota": 11.79,
-   "media": 0.9220616332400707,
+   "cuota": 10.81,
+   "media": 0.9164616332400708,
    "dia": "2026-12-12"
   },
   {
    "liga": "Premier League",
    "patas": [
     {
-     "sel": "1557507|Player Fouls Committed|Ezri Konsa - 1",
-     "texto": "Ezri Konsa: comete 1+ falta",
+     "sel": "1557507|Away Player Shots Total|Over 9.5",
+     "texto": "Bournemouth: más de 9,5 remates",
      "cuota": 1.73,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (2-1-1-1-2-1)",
-     "nota": 1.0952,
-     "equipo": "Arsenal",
-     "lado": "L",
+     "p": 0.9,
+     "dato": "ha superado la línea en 8 de sus últimos 8 (20-15-19-10-11-13-24-20)",
+     "nota": 1.1325,
+     "lado": "V",
      "partido": "Arsenal–Bournemouth",
      "hora": "2026-12-13T15:00",
      "logo_l": "https://media.api-sports.io/football/teams/42.png",
@@ -155,7 +154,7 @@
     }
    ],
    "cuota": 9.47,
-   "media": 1.01512,
+   "media": 1.02258,
    "dia": "2026-12-13"
   }
  ],
@@ -417,40 +416,6 @@
    "cuota": 3.11
   },
   {
-   "equipo": "Valencia",
-   "liga": "LaLiga",
-   "partido": "Atletico Madrid–Valencia",
-   "hora": "2026-12-13T14:00",
-   "logo": "https://media.api-sports.io/football/teams/532.png",
-   "patas": [
-    {
-     "sel": "1570483|Player Fouls Committed|Cesar Tarrega - 1",
-     "texto": "Cesar Tarrega: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,00 por 90' (2-1-1-2-3-3)",
-     "nota": 0.976,
-     "equipo": "Valencia",
-     "lado": "V",
-     "partido": "Atletico Madrid–Valencia",
-     "hora": "2026-12-13T14:00"
-    },
-    {
-     "sel": "1570483|Player Fouls Committed|Filip Ugrinic - 1",
-     "texto": "Filip Ugrinic: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,21 por 90' (1-1-0-1-1-3)",
-     "nota": 0.9000000000000001,
-     "equipo": "Valencia",
-     "lado": "V",
-     "partido": "Atletico Madrid–Valencia",
-     "hora": "2026-12-13T14:00"
-    }
-   ],
-   "cuota": 2.1
-  },
-  {
    "equipo": "Deportivo La Coruna",
    "liga": "LaLiga",
    "partido": "Deportivo La Coruna–Athletic Club",
@@ -642,40 +607,6 @@
    "cuota": 13.49
   },
   {
-   "equipo": "Osasuna",
-   "liga": "LaLiga",
-   "partido": "Real Madrid–Osasuna",
-   "hora": "2026-12-13T21:00",
-   "logo": "https://media.api-sports.io/football/teams/727.png",
-   "patas": [
-    {
-     "sel": "1570490|Away Player Shots|Raul Moro - 1",
-     "texto": "Raul Moro: 1+ remate",
-     "cuota": 1.5,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,76 por 90' (2-1-2-1)",
-     "nota": 1.04,
-     "equipo": "Osasuna",
-     "lado": "V",
-     "partido": "Real Madrid–Osasuna",
-     "hora": "2026-12-13T21:00"
-    },
-    {
-     "sel": "1570490|Player Fouls Committed|Asier Osambela - 2",
-     "texto": "Asier Osambela: comete 2+ faltas",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,82 por 90' (3-2-2-3)",
-     "nota": 0.976,
-     "equipo": "Osasuna",
-     "lado": "V",
-     "partido": "Real Madrid–Osasuna",
-     "hora": "2026-12-13T21:00"
-    }
-   ],
-   "cuota": 2.1
-  },
-  {
    "equipo": "Espanyol",
    "liga": "LaLiga",
    "partido": "Espanyol–Celta Vigo",
@@ -789,10 +720,10 @@
     {
      "sel": "1557511|Player Fouls Committed|Vitaly Janelt - 1",
      "texto": "Vitaly Janelt: comete 1+ falta",
-     "cuota": 1.5,
+     "cuota": 1.4,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 1,33 por 90' (1-3-1-0-2-1)",
-     "nota": 0.9000000000000001,
+     "nota": 0.84,
      "equipo": "Brentford",
      "lado": "V",
      "partido": "Fulham–Brentford",
@@ -810,7 +741,7 @@
      "hora": "2026-12-12T16:00"
     }
    ],
-   "cuota": 6.1
+   "cuota": 5.7
   },
   {
    "equipo": "Manchester City",
@@ -903,6 +834,37 @@
     }
    ],
    "cuota": 4.29
+  },
+  {
+   "equipo": "Bournemouth",
+   "liga": "Premier League",
+   "partido": "Arsenal–Bournemouth",
+   "hora": "2026-12-13T15:00",
+   "logo": "https://media.api-sports.io/football/teams/35.png",
+   "patas": [
+    {
+     "sel": "1557507|Away Player Shots Total|Over 9.5",
+     "texto": "Bournemouth: más de 9,5 remates",
+     "cuota": 1.73,
+     "p": 0.9,
+     "dato": "ha superado la línea en 8 de sus últimos 8 (20-15-19-10-11-13-24-20)",
+     "nota": 1.1325,
+     "lado": "V",
+     "partido": "Arsenal–Bournemouth",
+     "hora": "2026-12-13T15:00"
+    },
+    {
+     "sel": "1557507|Total - Away|Over 0.5",
+     "texto": "Bournemouth marca",
+     "cuota": 1.53,
+     "p": 0.888,
+     "dato": "marca 2,0 por partido y el rival encaja 1,0",
+     "nota": 1.0620876336690106,
+     "partido": "Arsenal–Bournemouth",
+     "hora": "2026-12-13T15:00"
+    }
+   ],
+   "cuota": 2.65
   },
   {
    "equipo": "Brighton",
@@ -1252,10 +1214,10 @@
     {
      "sel": "1557512|Total - Home|Over 0.5",
      "texto": "Hull City marca",
-     "cuota": 1.53,
+     "cuota": 1.5,
      "p": 0.792,
      "dato": "marca 1,4 por partido y el rival encaja 1,1",
-     "nota": 0.8913058599447833,
+     "nota": 0.8854307393220231,
      "partido": "Hull City–Tottenham",
      "hora": "2026-12-14T21:00"
     },
@@ -1272,7 +1234,7 @@
      "hora": "2026-12-14T21:00"
     }
    ],
-   "cuota": 3.08
+   "cuota": 3.02
   },
   {
    "equipo": "Tottenham",
@@ -1542,6 +1504,16 @@
      "hora": "2026-12-14T20:45"
     },
     {
+     "sel": "1550231|Home Team Total Cards|Over 0.5",
+     "texto": "Juventus ve más de 0,5 tarjetas",
+     "cuota": 1.5,
+     "p": 0.788,
+     "dato": "Juventus ve 1,0 amarillas por partido",
+     "nota": 0.8785660458031996,
+     "partido": "Juventus–Monza",
+     "hora": "2026-12-14T20:45"
+    },
+    {
      "sel": "1550231|Total - Home|Over 1.5",
      "texto": "Juventus marca 2 o más",
      "cuota": 1.5,
@@ -1552,7 +1524,7 @@
      "hora": "2026-12-14T20:45"
     }
    ],
-   "cuota": 2.13
+   "cuota": 3.19
   },
   {
    "equipo": "Monza",
@@ -1618,10 +1590,10 @@
     {
      "sel": "1575251|Player Fouls Committed|Finn Jeltsch - 1",
      "texto": "Finn Jeltsch: comete 1+ falta",
-     "cuota": 1.67,
+     "cuota": 1.53,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 1,62 por 90' (1-1-0-2-3-2)",
-     "nota": 0.934,
+     "nota": 0.9060000000000001,
      "equipo": "VfB Stuttgart",
      "lado": "L",
      "partido": "VfB Stuttgart–Union Berlin",
@@ -1640,7 +1612,7 @@
      "hora": "2026-12-12T15:30"
     }
    ],
-   "cuota": 2.5
+   "cuota": 2.29
   },
   {
    "equipo": "RB Leipzig",
@@ -1698,10 +1670,10 @@
     {
      "sel": "1575252|Double Chance|Draw/Away",
      "texto": "SC Freiburg o empate",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "p": 0.751,
      "dato": "SC Freiburg: VVVVD en sus últimos 5",
-     "nota": 0.8263090452299396,
+     "nota": 0.8192915769360468,
      "partido": "FSV Mainz 05–SC Freiburg",
      "hora": "2026-12-13T15:30"
     },
@@ -1718,7 +1690,7 @@
      "hora": "2026-12-13T15:30"
     }
    ],
-   "cuota": 3.26
+   "cuota": 3.17
   },
   {
    "equipo": "Bayern München",
@@ -2063,21 +2035,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570488|Player Fouls Committed|Ville Koski - 1",
-     "texto": "Ville Koski: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,00 por 90' (4-2-2-1-2-1)",
-     "nota": 0.976,
-     "equipo": "Alaves",
-     "lado": "V",
-     "partido": "Levante–Alaves",
-     "hora": "2026-12-12T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/539.png",
-     "logo_v": "https://media.api-sports.io/football/teams/542.png"
-    },
-    {
      "sel": "1575250|Away Player Shots Total|Over 11.5",
      "texto": "FC Augsburg: más de 11,5 remates",
      "cuota": 1.73,
@@ -2135,6 +2092,21 @@
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/185.png",
      "logo_v": "https://media.api-sports.io/football/teams/1660.png"
+    },
+    {
+     "sel": "1557511|Player Fouls Committed|Jannik Schuster - 1",
+     "texto": "Jannik Schuster: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,66 por 90' (2-1-2-1-2)",
+     "nota": 1.0015999999999998,
+     "equipo": "Brentford",
+     "lado": "V",
+     "partido": "Fulham–Brentford",
+     "hora": "2026-12-12T16:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/36.png",
+     "logo_v": "https://media.api-sports.io/football/teams/55.png"
     },
     {
      "sel": "1557513|Home Player Shots|Leif Davis - 1",
@@ -2242,17 +2214,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
     },
     {
-     "sel": "1552849|Double Chance|Draw/Away",
-     "texto": "Le Mans o empate",
-     "cuota": 1.4,
-     "p": 0.747,
-     "dato": "Le Mans: EVDED en sus últimos 5",
-     "nota": 0.7496899069369435,
-     "partido": "Le Havre–Le Mans",
+     "sel": "1552848|ShotOnTarget 1x2|Home",
+     "texto": "Stade Brestois 29 remata más a puerta",
+     "cuota": 1.44,
+     "p": 0.781,
+     "dato": "5,7 remates a puerta de Stade Brestois 29 contra 2,9 del rival",
+     "nota": 0.8308318393181292,
+     "partido": "Stade Brestois 29–Estac Troyes",
      "hora": "2026-12-12T20:45",
      "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/111.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1298.png"
+     "logo_l": "https://media.api-sports.io/football/teams/106.png",
+     "logo_v": "https://media.api-sports.io/football/teams/110.png"
     },
     {
      "sel": "1570484|Home Player Shots|Marc Bartra - 1",
@@ -2270,33 +2242,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 298.74,
-   "prob": 0.051
+   "cuota": 316.06,
+   "prob": 0.053
   },
   {
    "patas": [
     {
-     "sel": "1570488|Player Fouls Committed|Ville Koski - 1",
-     "texto": "Ville Koski: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,00 por 90' (4-2-2-1-2-1)",
-     "nota": 0.976,
-     "equipo": "Alaves",
-     "lado": "V",
-     "partido": "Levante–Alaves",
-     "hora": "2026-12-12T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/539.png",
-     "logo_v": "https://media.api-sports.io/football/teams/542.png"
-    },
-    {
-     "sel": "1550228|Player Fouls Committed|Kike Perez - 2",
-     "texto": "Kike Perez: comete 2+ faltas",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,20 por 90' (2-2-2-2-2-2)",
-     "nota": 1.0015999999999998,
+     "sel": "1550228|Away Player Shots|Antoine Hainaut - 1",
+     "texto": "Antoine Hainaut: 1+ remate",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-1-1-2-0)",
+     "nota": 0.9000000000000001,
      "equipo": "Venezia",
      "lado": "V",
      "partido": "Cagliari–Venezia",
@@ -2349,14 +2306,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/182.png"
     },
     {
-     "sel": "1575254|Player Fouls Committed|Christopher Nkunku - 1",
-     "texto": "Christopher Nkunku: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 1,65 por 90' (1-2-0-1-3)",
-     "nota": 0.7792857142857144,
-     "equipo": "RB Leipzig",
-     "lado": "V",
+     "sel": "1575254|Player Fouls Committed|Luka Lochoshvili - 1",
+     "texto": "Luka Lochoshvili: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 2,24 por 90' (0-3-3-1-2-4)",
+     "nota": 0.864,
+     "equipo": "1. FC Köln",
+     "lado": "L",
      "partido": "1. FC Köln–RB Leipzig",
      "hora": "2026-12-12T15:30",
      "liga": "Bundesliga",
@@ -2424,8 +2381,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/110.png"
     }
    ],
-   "cuota": 39.49,
-   "prob": 0.183,
+   "cuota": 30.22,
+   "prob": 0.198,
    "clave": "dia-2026-12-12-a",
    "titulo": "📅 La del sábado · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -2434,17 +2391,19 @@
   {
    "patas": [
     {
-     "sel": "1570492|Total - Away|Over 0.5",
-     "texto": "Rayo Vallecano marca",
-     "cuota": 1.4,
-     "p": 0.847,
-     "dato": "marca 1,6 por partido y el rival encaja 1,7",
-     "nota": 0.9199598619921269,
-     "partido": "Villarreal–Rayo Vallecano",
-     "hora": "2026-12-12T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/728.png"
+     "sel": "1550228|Player Fouls Committed|Kike Perez - 2",
+     "texto": "Kike Perez: comete 2+ faltas",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 2,20 por 90' (2-2-2-2-2-2)",
+     "nota": 1.0015999999999998,
+     "equipo": "Venezia",
+     "lado": "V",
+     "partido": "Cagliari–Venezia",
+     "hora": "2026-12-12T15:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/490.png",
+     "logo_v": "https://media.api-sports.io/football/teams/517.png"
     },
     {
      "sel": "1550233|Shots.1x2|Home",
@@ -2562,8 +2521,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 30.57,
-   "prob": 0.097,
+   "cuota": 31.44,
+   "prob": 0.1,
    "clave": "dia-2026-12-12-b",
    "titulo": "📅 La del sábado · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2586,8 +2545,8 @@
     {
      "sel": "1570489|Results/Both Teams Score|Away/Yes",
      "texto": "Gana Barcelona y ambos marcan",
-     "cuota": 2.2,
-     "p": 0.448,
+     "cuota": 2.1,
+     "p": 0.459,
      "dato": "Barcelona: VVVDV en sus últimos 5 · se esperan 1,3-3,1 goles",
      "partido": "Malaga–Barcelona",
      "hora": "2026-12-12T18:30",
@@ -2598,8 +2557,8 @@
     {
      "sel": "1570484|Results/Both Teams Score|Home/Yes",
      "texto": "Gana Real Betis y ambos marcan",
-     "cuota": 2.25,
-     "p": 0.365,
+     "cuota": 2.3,
+     "p": 0.361,
      "dato": "Real Betis: EDVVD en sus últimos 5 · se esperan 2,1-1,2 goles",
      "partido": "Real Betis–Racing Santander",
      "hora": "2026-12-12T21:00",
@@ -2608,7 +2567,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 12.38,
+   "cuota": 12.07,
    "prob": 0.061,
    "clave": "tema-2026-12-12-gana_btts",
    "titulo": "⚽🏆 Gana y ambos marcan · sábado",
@@ -2618,22 +2577,10 @@
   {
    "patas": [
     {
-     "sel": "1570488|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Levante–Alaves)",
-     "cuota": 1.7,
-     "p": 0.646,
-     "dato": "marcan los dos en el 86% y el 67% de sus partidos",
-     "partido": "Levante–Alaves",
-     "hora": "2026-12-12T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/539.png",
-     "logo_v": "https://media.api-sports.io/football/teams/542.png"
-    },
-    {
      "sel": "1575250|Both Teams Score|Yes",
      "texto": "Ambos marcan (Borussia Dortmund–FC Augsburg)",
-     "cuota": 1.5,
-     "p": 0.683,
+     "cuota": 1.44,
+     "p": 0.696,
      "dato": "marcan los dos en el 70% y el 75% de sus partidos",
      "partido": "Borussia Dortmund–FC Augsburg",
      "hora": "2026-12-12T15:30",
@@ -2656,8 +2603,8 @@
     {
      "sel": "1570492|Both Teams Score|Yes",
      "texto": "Ambos marcan (Villarreal–Rayo Vallecano)",
-     "cuota": 1.57,
-     "p": 0.646,
+     "cuota": 1.5,
+     "p": 0.66,
      "dato": "marcan los dos en el 60% y el 78% de sus partidos",
      "partido": "Villarreal–Rayo Vallecano",
      "hora": "2026-12-12T16:15",
@@ -2678,10 +2625,34 @@
      "logo_v": "https://media.api-sports.io/football/teams/169.png"
     },
     {
+     "sel": "1570489|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Malaga–Barcelona)",
+     "cuota": 1.57,
+     "p": 0.68,
+     "dato": "marcan los dos en el 86% y el 80% de sus partidos",
+     "partido": "Malaga–Barcelona",
+     "hora": "2026-12-12T18:30",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/535.png",
+     "logo_v": "https://media.api-sports.io/football/teams/529.png"
+    },
+    {
+     "sel": "1557515|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Manchester City–Chelsea)",
+     "cuota": 1.5,
+     "p": 0.631,
+     "dato": "marcan los dos en el 67% y el 57% de sus partidos",
+     "partido": "Manchester City–Chelsea",
+     "hora": "2026-12-12T18:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/50.png",
+     "logo_v": "https://media.api-sports.io/football/teams/49.png"
+    },
+    {
      "sel": "1552851|Both Teams Score|Yes",
      "texto": "Ambos marcan (Nice–Lens)",
-     "cuota": 1.5,
-     "p": 0.692,
+     "cuota": 1.53,
+     "p": 0.685,
      "dato": "marcan los dos en el 86% y el 78% de sus partidos",
      "partido": "Nice–Lens",
      "hora": "2026-12-12T20:45",
@@ -2690,8 +2661,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
     }
    ],
-   "cuota": 11.43,
-   "prob": 0.091,
+   "cuota": 14.82,
+   "prob": 0.063,
    "clave": "tema-2026-12-12-btts",
    "titulo": "⚽⚽ Ambos marcan · sábado",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -2774,36 +2745,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570488|Player Fouls Committed|Ville Koski - 1",
-     "texto": "Ville Koski: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,00 por 90' (4-2-2-1-2-1)",
-     "nota": 0.976,
-     "equipo": "Alaves",
-     "lado": "V",
-     "partido": "Levante–Alaves",
-     "hora": "2026-12-12T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/539.png",
-     "logo_v": "https://media.api-sports.io/football/teams/542.png"
-    },
-    {
-     "sel": "1550228|Player Fouls Committed|Kike Perez - 2",
-     "texto": "Kike Perez: comete 2+ faltas",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,20 por 90' (2-2-2-2-2-2)",
-     "nota": 1.0015999999999998,
-     "equipo": "Venezia",
-     "lado": "V",
-     "partido": "Cagliari–Venezia",
-     "hora": "2026-12-12T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/490.png",
-     "logo_v": "https://media.api-sports.io/football/teams/517.png"
-    },
-    {
      "sel": "1575256|Double Chance|Home/Draw",
      "texto": "SC Paderborn 07 o empate",
      "cuota": 1.4,
@@ -2819,10 +2760,10 @@
     {
      "sel": "1575251|Player Fouls Committed|Finn Jeltsch - 1",
      "texto": "Finn Jeltsch: comete 1+ falta",
-     "cuota": 1.67,
+     "cuota": 1.53,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 1,62 por 90' (1-1-0-2-3-2)",
-     "nota": 0.934,
+     "nota": 0.9060000000000001,
      "equipo": "VfB Stuttgart",
      "lado": "L",
      "partido": "VfB Stuttgart–Union Berlin",
@@ -2845,6 +2786,21 @@
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/192.png",
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
+    },
+    {
+     "sel": "1557511|Player Fouls Committed|Keane Lewis-Potter - 1",
+     "texto": "Keane Lewis-Potter: comete 1+ falta",
+     "cuota": 1.57,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,75 por 90' (1-4-2-1-1-0)",
+     "nota": 0.9140000000000001,
+     "equipo": "Brentford",
+     "lado": "V",
+     "partido": "Fulham–Brentford",
+     "hora": "2026-12-12T16:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/36.png",
+     "logo_v": "https://media.api-sports.io/football/teams/55.png"
     },
     {
      "sel": "1557513|Away Player Shots|Lewis Hall - 1",
@@ -2916,6 +2872,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/49.png"
     },
     {
+     "sel": "1575249|Away Player Shots Total|Over 14.5",
+     "texto": "Eintracht Frankfurt: más de 14,5 remates",
+     "cuota": 1.8,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (8-12-15-16-21-20-16-27)",
+     "nota": 0.7699999999999999,
+     "lado": "V",
+     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
+     "hora": "2026-12-12T18:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/163.png",
+     "logo_v": "https://media.api-sports.io/football/teams/169.png"
+    },
+    {
      "sel": "1550229|Player Fouls Committed|Jacobo Ramon - 1",
      "texto": "Jacobo Ramon: comete 1+ falta",
      "cuota": 1.44,
@@ -2946,12 +2916,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
     },
     {
-     "sel": "1552848|ShotOnTarget 1x2|Home",
-     "texto": "Stade Brestois 29 remata más a puerta",
-     "cuota": 1.44,
-     "p": 0.781,
-     "dato": "5,7 remates a puerta de Stade Brestois 29 contra 2,9 del rival",
-     "nota": 0.8308318393181292,
+     "sel": "1552848|Away Corners Over/Under|Over 3.5",
+     "texto": "Estac Troyes: más de 3,5 córners",
+     "cuota": 1.67,
+     "p": 0.735,
+     "dato": "Estac Troyes saca 5,2 córners y el rival concede 4,8",
+     "nota": 0.8146774454293412,
      "partido": "Stade Brestois 29–Estac Troyes",
      "hora": "2026-12-12T20:45",
      "liga": "Ligue 1",
@@ -2972,8 +2942,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 357.45,
-   "prob": 0.05
+   "cuota": 532.39,
+   "prob": 0.034
   },
   {
    "clave": "todo-2026-12-12-3",
@@ -2982,27 +2952,14 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570488|Player Fouls Committed|Ville Koski - 1",
-     "texto": "Ville Koski: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,00 por 90' (4-2-2-1-2-1)",
-     "nota": 0.976,
-     "equipo": "Alaves",
-     "lado": "V",
-     "partido": "Levante–Alaves",
-     "hora": "2026-12-12T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/539.png",
-     "logo_v": "https://media.api-sports.io/football/teams/542.png"
-    },
-    {
-     "sel": "1550228|Double Chance|Home/Draw",
-     "texto": "Cagliari o empate",
+     "sel": "1550228|Player Fouls Committed|Kike Perez - 2",
+     "texto": "Kike Perez: comete 2+ faltas",
      "cuota": 1.44,
-     "p": 0.814,
-     "dato": "Cagliari: DVDEV en sus últimos 5",
-     "nota": 0.8876284661123014,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 2,20 por 90' (2-2-2-2-2-2)",
+     "nota": 1.0015999999999998,
+     "equipo": "Venezia",
+     "lado": "V",
      "partido": "Cagliari–Venezia",
      "hora": "2026-12-12T15:00",
      "liga": "Serie A",
@@ -3038,12 +2995,13 @@
      "logo_v": "https://media.api-sports.io/football/teams/1660.png"
     },
     {
-     "sel": "1557511|Away Player Shots Total|Over 11.5",
-     "texto": "Brentford: más de 11,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (14-16-7-5-21-12-13-14)",
-     "nota": 0.7699999999999999,
+     "sel": "1557511|Player Fouls Committed|Vitaly Janelt - 1",
+     "texto": "Vitaly Janelt: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,33 por 90' (1-3-1-0-2-1)",
+     "nota": 0.84,
+     "equipo": "Brentford",
      "lado": "V",
      "partido": "Fulham–Brentford",
      "hora": "2026-12-12T16:00",
@@ -3125,20 +3083,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
-     "sel": "1575249|Away Player Shots Total|Over 14.5",
-     "texto": "Eintracht Frankfurt: más de 14,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (8-12-15-16-21-20-16-27)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
-     "hora": "2026-12-12T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/163.png",
-     "logo_v": "https://media.api-sports.io/football/teams/169.png"
-    },
-    {
      "sel": "1552848|Home Player Shots|Raphael Le Guen - 1",
      "texto": "Raphael Le Guen: 1+ remate",
      "cuota": 1.4,
@@ -3180,9 +3124,36 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/84.png",
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
+    },
+    {
+     "sel": "1552849|Shots.1x2|Home",
+     "texto": "Le Havre remata más que el rival",
+     "cuota": 1.73,
+     "p": 0.699,
+     "dato": "15,4 remates de Le Havre contra 12,2 del rival",
+     "nota": 0.7581579455851756,
+     "partido": "Le Havre–Le Mans",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/111.png",
+     "logo_v": "https://media.api-sports.io/football/teams/1298.png"
+    },
+    {
+     "sel": "1570484|Away Player Shots Total|Over 10.5",
+     "texto": "Racing Santander: más de 10,5 remates",
+     "cuota": 1.73,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (20-9-23-10-21-12-15-21)",
+     "nota": 0.7594999999999998,
+     "lado": "V",
+     "partido": "Real Betis–Racing Santander",
+     "hora": "2026-12-12T21:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/543.png",
+     "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 396.38,
+   "cuota": 366.15,
    "prob": 0.033
   },
   {
@@ -3222,12 +3193,13 @@
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
-     "sel": "1557507|Total - Away|Over 0.5",
-     "texto": "Bournemouth marca",
-     "cuota": 1.53,
-     "p": 0.888,
-     "dato": "marca 2,0 por partido y el rival encaja 1,0",
-     "nota": 1.0620876336690106,
+     "sel": "1557507|Away Player Shots Total|Over 9.5",
+     "texto": "Bournemouth: más de 9,5 remates",
+     "cuota": 1.73,
+     "p": 0.9,
+     "dato": "ha superado la línea en 8 de sus últimos 8 (20-15-19-10-11-13-24-20)",
+     "nota": 1.1325,
+     "lado": "V",
      "partido": "Arsenal–Bournemouth",
      "hora": "2026-12-13T15:00",
      "liga": "Premier League",
@@ -3377,12 +3349,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/489.png"
     },
     {
-     "sel": "1570490|Player Fouls Committed|Asier Osambela - 2",
-     "texto": "Asier Osambela: comete 2+ faltas",
-     "cuota": 1.4,
+     "sel": "1570490|Away Player Shots|Raul Moro - 1",
+     "texto": "Raul Moro: 1+ remate",
+     "cuota": 1.5,
      "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,82 por 90' (3-2-2-3)",
-     "nota": 0.976,
+     "dato": "cumple 4/4 siendo titular · 1,76 por 90' (2-1-2-1)",
+     "nota": 1.04,
      "equipo": "Osasuna",
      "lado": "V",
      "partido": "Real Madrid–Osasuna",
@@ -3392,8 +3364,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 254.17,
-   "prob": 0.079
+   "cuota": 307.92,
+   "prob": 0.081
   },
   {
    "patas": [
@@ -3410,21 +3382,6 @@
      "logo_l": "https://media.api-sports.io/football/teams/487.png",
      "logo_v": "https://media.api-sports.io/football/teams/497.png",
      "solo_todo": true
-    },
-    {
-     "sel": "1570483|Player Fouls Committed|Cesar Tarrega - 1",
-     "texto": "Cesar Tarrega: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,00 por 90' (2-1-1-2-3-3)",
-     "nota": 0.976,
-     "equipo": "Valencia",
-     "lado": "V",
-     "partido": "Atletico Madrid–Valencia",
-     "hora": "2026-12-13T14:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/530.png",
-     "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
      "sel": "1557507|Total - Away|Over 0.5",
@@ -3528,6 +3485,21 @@
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/162.png",
      "logo_v": "https://media.api-sports.io/football/teams/168.png"
+    },
+    {
+     "sel": "1557510|Player Fouls Committed|Matheus Cunha - 1",
+     "texto": "Matheus Cunha: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,88 por 90' (2-1-4-1-1-1)",
+     "nota": 0.976,
+     "equipo": "Manchester United",
+     "lado": "V",
+     "partido": "Crystal Palace–Manchester United",
+     "hora": "2026-12-13T20:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/52.png",
+     "logo_v": "https://media.api-sports.io/football/teams/33.png"
     }
    ],
    "cuota": 31.23,
@@ -3539,6 +3511,21 @@
   },
   {
    "patas": [
+    {
+     "sel": "1570483|Player Fouls Committed|Marc Pubill - 1",
+     "texto": "Marc Pubill: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (1-1-2-1-0-2)",
+     "nota": 0.864,
+     "equipo": "Atletico Madrid",
+     "lado": "L",
+     "partido": "Atletico Madrid–Valencia",
+     "hora": "2026-12-13T14:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/530.png",
+     "logo_v": "https://media.api-sports.io/football/teams/532.png"
+    },
     {
      "sel": "1550230|Player Fouls Committed|Carlos Augusto - 1",
      "texto": "Carlos Augusto: comete 1+ falta",
@@ -3628,21 +3615,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
-     "sel": "1557510|Player Fouls Committed|Matheus Cunha - 1",
-     "texto": "Matheus Cunha: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,88 por 90' (2-1-4-1-1-1)",
-     "nota": 0.976,
-     "equipo": "Manchester United",
-     "lado": "V",
-     "partido": "Crystal Palace–Manchester United",
-     "hora": "2026-12-13T20:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/52.png",
-     "logo_v": "https://media.api-sports.io/football/teams/33.png"
-    },
-    {
      "sel": "1550234|Player Fouls Committed|Kevin De Bruyne - 1",
      "texto": "Kevin De Bruyne: comete 1+ falta",
      "cuota": 1.4,
@@ -3658,12 +3630,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/489.png"
     },
     {
-     "sel": "1552854|Away Player Shots|Angel Gomes - 1",
-     "texto": "Angel Gomes: 1+ remate",
-     "cuota": 1.44,
+     "sel": "1552854|Away Player Shots|Igor Paixao - 2",
+     "texto": "Igor Paixao: 2+ remates",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (2-1-2-1-2-0)",
-     "nota": 0.864,
+     "dato": "cumple 5/6 siendo titular · 3,19 por 90' (1-4-3-3-2-5)",
+     "nota": 0.84,
      "equipo": "Marseille",
      "lado": "V",
      "partido": "Lyon–Marseille",
@@ -3673,12 +3645,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/81.png"
     },
     {
-     "sel": "1570490|Player Fouls Committed|Asier Osambela - 2",
-     "texto": "Asier Osambela: comete 2+ faltas",
-     "cuota": 1.4,
+     "sel": "1570490|Away Player Shots|Raul Moro - 1",
+     "texto": "Raul Moro: 1+ remate",
+     "cuota": 1.5,
      "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,82 por 90' (3-2-2-3)",
-     "nota": 0.976,
+     "dato": "cumple 4/4 siendo titular · 1,76 por 90' (2-1-2-1)",
+     "nota": 1.04,
      "equipo": "Osasuna",
      "lado": "V",
      "partido": "Real Madrid–Osasuna",
@@ -3688,8 +3660,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 36.59,
-   "prob": 0.135,
+   "cuota": 39.21,
+   "prob": 0.123,
    "clave": "dia-2026-12-13-b",
    "titulo": "📅 La del domingo · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -3760,8 +3732,8 @@
     {
      "sel": "1575255|Both Teams Score|Yes",
      "texto": "Ambos marcan (Werder Bremen–Bayer Leverkusen)",
-     "cuota": 1.36,
-     "p": 0.676,
+     "cuota": 1.4,
+     "p": 0.666,
      "dato": "marcan los dos en el 67% y el 50% de sus partidos",
      "partido": "Werder Bremen–Bayer Leverkusen",
      "hora": "2026-12-13T19:30",
@@ -3782,8 +3754,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
     }
    ],
-   "cuota": 14.08,
-   "prob": 0.048,
+   "cuota": 14.49,
+   "prob": 0.047,
    "clave": "tema-2026-12-13-btts",
    "titulo": "⚽⚽ Ambos marcan · domingo",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -3796,14 +3768,14 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570483|Player Fouls Committed|Cesar Tarrega - 1",
-     "texto": "Cesar Tarrega: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,00 por 90' (2-1-1-2-3-3)",
-     "nota": 0.976,
-     "equipo": "Valencia",
-     "lado": "V",
+     "sel": "1570483|Player Fouls Committed|Marc Pubill - 1",
+     "texto": "Marc Pubill: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (1-1-2-1-0-2)",
+     "nota": 0.864,
+     "equipo": "Atletico Madrid",
+     "lado": "L",
      "partido": "Atletico Madrid–Valencia",
      "hora": "2026-12-13T14:00",
      "liga": "LaLiga",
@@ -3943,12 +3915,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
-     "sel": "1575255|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.53,
-     "p": 0.73,
-     "dato": "2,6 goles de media en las segundas partes de los dos",
-     "nota": 0.781929421421874,
+     "sel": "1575255|Player Fouls Committed|Malik Tillman - 1",
+     "texto": "Malik Tillman: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 1,27 por 90' (1-1-1-1)",
+     "nota": 1.0015999999999998,
+     "equipo": "Bayer Leverkusen",
+     "lado": "V",
      "partido": "Werder Bremen–Bayer Leverkusen",
      "hora": "2026-12-13T19:30",
      "liga": "Bundesliga",
@@ -3986,14 +3960,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/489.png"
     },
     {
-     "sel": "1570490|Away Player Shots|Raul Moro - 1",
-     "texto": "Raul Moro: 1+ remate",
-     "cuota": 1.5,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,76 por 90' (2-1-2-1)",
-     "nota": 1.04,
-     "equipo": "Osasuna",
-     "lado": "V",
+     "sel": "1570490|Player Fouls Committed|Dean Huijsen - 1",
+     "texto": "Dean Huijsen: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
+     "nota": 0.84,
+     "equipo": "Real Madrid",
+     "lado": "L",
      "partido": "Real Madrid–Osasuna",
      "hora": "2026-12-13T21:00",
      "liga": "LaLiga",
@@ -4001,7 +3975,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 345.03,
+   "cuota": 311.74,
    "prob": 0.064
   },
   {
@@ -4011,12 +3985,12 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570483|Player Fouls Committed|Marc Pubill - 1",
-     "texto": "Marc Pubill: comete 1+ falta",
-     "cuota": 1.44,
+     "sel": "1570483|Player Fouls Committed|Robin Le Normand - 1",
+     "texto": "Robin Le Normand: comete 1+ falta",
+     "cuota": 1.5,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (1-1-2-1-0-2)",
-     "nota": 0.864,
+     "dato": "cumple 5/6 siendo titular · 1,41 por 90' (1-3-2-0-1-1)",
+     "nota": 0.9000000000000001,
      "equipo": "Atletico Madrid",
      "lado": "L",
      "partido": "Atletico Madrid–Valencia",
@@ -4026,14 +4000,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
-     "sel": "1557507|Player Fouls Committed|Ezri Konsa - 1",
-     "texto": "Ezri Konsa: comete 1+ falta",
-     "cuota": 1.73,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,35 por 90' (2-1-1-1-2-1)",
-     "nota": 1.0952,
-     "equipo": "Arsenal",
-     "lado": "L",
+     "sel": "1557507|Total - Away|Over 0.5",
+     "texto": "Bournemouth marca",
+     "cuota": 1.53,
+     "p": 0.888,
+     "dato": "marca 2,0 por partido y el rival encaja 1,0",
+     "nota": 1.0620876336690106,
      "partido": "Arsenal–Bournemouth",
      "hora": "2026-12-13T15:00",
      "liga": "Premier League",
@@ -4101,10 +4073,10 @@
     {
      "sel": "1575252|Away Player Shots|Lukas Kubler - 1",
      "texto": "Lukas Kubler: 1+ remate",
-     "cuota": 1.44,
+     "cuota": 1.4,
      "p": 0.764,
      "dato": "cumple 4/5 siendo titular · 1,50 por 90' (1-0-2-3-1)",
-     "nota": 0.8025714285714286,
+     "nota": 0.7792857142857144,
      "equipo": "SC Freiburg",
      "lado": "V",
      "partido": "FSV Mainz 05–SC Freiburg",
@@ -4127,19 +4099,6 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/544.png",
      "logo_v": "https://media.api-sports.io/football/teams/531.png"
-    },
-    {
-     "sel": "1575248|Shots.1x2|Away",
-     "texto": "Bayern München remata más que el rival",
-     "cuota": 1.4,
-     "p": 0.724,
-     "dato": "17,6 remates de Bayern München contra 13,7 del rival",
-     "nota": 0.7109840346355104,
-     "partido": "1899 Hoffenheim–Bayern München",
-     "hora": "2026-12-13T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/157.png"
     },
     {
      "sel": "1550235|Player Fouls Committed|Radu Dragusin - 1",
@@ -4172,6 +4131,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
+     "sel": "1575255|Player Fouls Committed|Marco Friedl - 1",
+     "texto": "Marco Friedl: comete 1+ falta",
+     "cuota": 1.57,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,83 por 90' (2-1-2-3-2-1)",
+     "nota": 1.0568000000000002,
+     "equipo": "Werder Bremen",
+     "lado": "L",
+     "partido": "Werder Bremen–Bayer Leverkusen",
+     "hora": "2026-12-13T19:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/162.png",
+     "logo_v": "https://media.api-sports.io/football/teams/168.png"
+    },
+    {
      "sel": "1557510|Player Fouls Committed|Lisandro Martinez - 1",
      "texto": "Lisandro Martinez: comete 1+ falta",
      "cuota": 1.44,
@@ -4202,14 +4176,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/489.png"
     },
     {
-     "sel": "1570490|Player Fouls Committed|Dean Huijsen - 1",
-     "texto": "Dean Huijsen: comete 1+ falta",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
-     "nota": 0.9460000000000001,
-     "equipo": "Real Madrid",
-     "lado": "L",
+     "sel": "1570490|Goals Over/Under - Second Half|Over 1.5",
+     "texto": "Más de 1,5 goles en la 2ª parte",
+     "cuota": 1.5,
+     "p": 0.73,
+     "dato": "2,6 goles de media en las segundas partes de los dos",
+     "nota": 0.7769838456024246,
      "partido": "Real Madrid–Osasuna",
      "hora": "2026-12-13T21:00",
      "liga": "LaLiga",
@@ -4217,8 +4189,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 369.39,
-   "prob": 0.038
+   "cuota": 321.69,
+   "prob": 0.043
   }
  ],
  "otras_ligas": false,
