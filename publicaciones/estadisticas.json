@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 13:56",
+ "actualizado": "2026-12-12 14:06",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4483,
-   "hoy": 5,
+   "seguidores": 4481,
+   "hoy": 3,
    "serie": [
     4464,
     4455,
@@ -24,7 +24,7 @@
     4469,
     4477,
     4478,
-    4483
+    4481
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5112,
- "total_hoy": 7,
+ "total": 5110,
+ "total_hoy": 5,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "14:00",
+  "hora": "14:15",
   "dia": "2026-12-12",
-  "titulo": "Combi borussia mönchengladbach – eintr"
+  "titulo": "Pick de hoy, con datos detrás"
  },
  "ayer": {
   "aciertos": 1,
@@ -372,14 +372,14 @@
   },
   "2026-12-12": {
    "instagram": 60,
-   "threads": 4483,
+   "threads": 4481,
    "facebook": 1,
    "telegram": 568
   }
  },
  "tipos_instagram": {
   "Otros (reel)": {
-   "posts": 38,
+   "posts": 39,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -394,7 +394,7 @@
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
-   "posts": 4,
+   "posts": 3,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },

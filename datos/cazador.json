@@ -95,7 +95,7 @@
    "justa": 1.83,
    "ev": 0.041,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.7
   },
   {
    "local": "Granad. Tenerife W",
@@ -106,7 +106,7 @@
    "justa": 1.78,
    "ev": 0.028,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.7
   },
   {
    "local": "Ospitaletto",
@@ -117,7 +117,7 @@
    "justa": 1.9,
    "ev": 0.007,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.7
   },
   {
    "local": "Ospitaletto",
@@ -128,7 +128,7 @@
    "justa": 2.09,
    "ev": 0.005,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.7
   },
   {
    "local": "Granad. Tenerife W",
@@ -139,7 +139,7 @@
    "justa": 2.09,
    "ev": 0.004,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.7
   },
   {
    "local": "Paris Saint Germain",
@@ -150,7 +150,7 @@
    "justa": 1.5,
    "ev": 0.002,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.7
   },
   {
    "local": "Arzignano Valchiampo",
@@ -161,22 +161,22 @@
    "justa": 2.02,
    "ev": -0.008,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.7
   },
   {
-   "local": "Oviedo",
-   "visitante": "Real Sociedad II",
-   "inicio": "2026-12-12T18:30",
-   "texto": "Real Sociedad II marca",
-   "cuota": 1.44,
-   "justa": 1.45,
+   "local": "Ipswich",
+   "visitante": "Newcastle",
+   "inicio": "2026-12-12T16:00",
+   "texto": "Más de 1,5 goles en la 2ª parte del Ipswich–Newcastle",
+   "cuota": 1.91,
+   "justa": 1.93,
    "ev": -0.01,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-12T13:46",
+  "hora": "2026-12-12T14:07",
   "revisadas": 0,
   "mejor": null
  },
