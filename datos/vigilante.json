@@ -255,7 +255,10 @@
   "prensa-1550230-e581dee5": "2026-12-12T06:49",
   "prensa-1575248-MOlise": "2026-12-12T06:49",
   "prensa-1552854-6502a5a0": "2026-12-12T06:49",
-  "prensa-1550234-ARabiot": "2026-12-12T06:49"
+  "prensa-1550234-ARabiot": "2026-12-12T06:49",
+  "prensa-1575251-ÁlexBaena": "2026-12-12T07:00",
+  "prensa-1550233-ÁlexBaena": "2026-12-12T07:00",
+  "bucle-avisos-2026121207": "2026-12-12T07:00"
  },
  "abiertos": [
   {
@@ -271,10 +274,6 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (pick-claude-parisfc-corners, loca-th-1520-lista-corners, combi-partido-1552852)"
   },
   {
-   "clave": "repe-2026-12-12-1570488|Both Teams Score|Yes",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos)"
-  },
-  {
    "clave": "repe-2026-12-12-1552849|To Win Either Half|Away",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1420-x50, loca-th-1820-x500)"
   },
@@ -283,15 +282,19 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0500-tapados, loca-th-1140-escudos)"
   },
   {
+   "clave": "repe-2026-12-12-1570488|Both Teams Score|Yes",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos)"
+  },
+  {
    "clave": "repe-2026-12-12-1557514|Player Fouls Committed|Jayden Bogle - 2",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1300-x100)"
   },
   {
-   "clave": "repe-2026-12-12-1575249|Results/Both Teams Score|Away/Yes",
+   "clave": "repe-2026-12-12-1552851|Results/Both Teams Score|Home/Yes",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-ganaambos, loca-th-0040-ganaambos, loca-th-1540-ganaambos)"
   },
   {
-   "clave": "repe-2026-12-12-1552851|Results/Both Teams Score|Home/Yes",
+   "clave": "repe-2026-12-12-1575249|Results/Both Teams Score|Away/Yes",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-ganaambos, loca-th-0040-ganaambos, loca-th-1540-ganaambos)"
   },
   {
@@ -315,12 +318,12 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos, loca-th-1700-escudos)"
   },
   {
-   "clave": "repe-2026-12-12-1575254|Home Player Shots|Said El Mala - 3",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0200-duelo, loca-th-1120-escudos)"
-  },
-  {
    "clave": "repe-2026-12-12-1575254|Away Player Shots|Brajan Gruda - 2",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0200-duelo, loca-th-1240-duelo)"
+  },
+  {
+   "clave": "repe-2026-12-12-1575254|Home Player Shots|Said El Mala - 3",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-duelo, loca-th-0200-duelo, loca-th-1120-escudos)"
   },
   {
    "clave": "repe-2026-12-12-1570492|Away Player Shots|Jorge De Frutos - 2",
@@ -335,36 +338,36 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-0100-lista-ambos, loca-th-1220-lista-ambos)"
   },
   {
-   "clave": "repe-2026-12-12-1575250|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-1300-x100, combi-partido-1575250)"
-  },
-  {
-   "clave": "repe-2026-12-12-1557514|Double Chance|Draw/Away",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-0500-tapados, loca-th-0600-x500)"
-  },
-  {
-   "clave": "repe-2026-12-12-1550229|Total - Away|Over 0.5",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-1420-x50, loca-th-1900-x100)"
+   "clave": "repe-2026-12-12-1552848|Match Winner|Home",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, combi-500, loca-th-1420-x50)"
   },
   {
    "clave": "repe-2026-12-12-1552846|Away Player Shots|Samir El Mourabet - 1",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-0400-hora, loca-th-1940-x50)"
   },
   {
-   "clave": "repe-2026-12-12-1552848|Match Winner|Home",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, combi-500, loca-th-1420-x50)"
+   "clave": "repe-2026-12-12-1557514|Double Chance|Draw/Away",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-0500-tapados, loca-th-0600-x500)"
   },
   {
-   "clave": "repe-2026-12-12-1550229|Away Player Shots|Jens Odgaard - 2",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0400-hora, loca-th-0600-x500, loca-th-1820-x500)"
+   "clave": "repe-2026-12-12-1575250|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-1300-x100, combi-partido-1575250)"
+  },
+  {
+   "clave": "repe-2026-12-12-1550229|Total - Away|Over 0.5",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-1420-x50, loca-th-1900-x100)"
+  },
+  {
+   "clave": "repe-2026-12-12-1552851|Away Player Shots|Matthieu Udol - 2",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0400-hora, loca-th-1700-escudos, loca-th-1820-x500)"
   },
   {
    "clave": "repe-2026-12-12-1552848|To Win Either Half|Home",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0400-hora, loca-th-1600-escudos, loca-th-2000-hora)"
   },
   {
-   "clave": "repe-2026-12-12-1552851|Away Player Shots|Matthieu Udol - 2",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0400-hora, loca-th-1700-escudos, loca-th-1820-x500)"
+   "clave": "repe-2026-12-12-1550229|Away Player Shots|Jens Odgaard - 2",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0400-hora, loca-th-0600-x500, loca-th-1820-x500)"
   },
   {
    "clave": "repe-2026-12-12-1552849|Away Player Shots|Daouda Traore - 1",
@@ -383,12 +386,12 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1820-x500, loca-th-1940-x50)"
   },
   {
-   "clave": "repe-2026-12-12-1552849|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0940-reto, loca-th-1620-escudos, loca-th-1940-x50)"
-  },
-  {
    "clave": "repe-2026-12-12-1552848|Anytime Goal Scorer|Ludovic Ajorque",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0940-reto, loca-th-1600-escudos, loca-th-1820-x500)"
+  },
+  {
+   "clave": "repe-2026-12-12-1552849|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0940-reto, loca-th-1620-escudos, loca-th-1940-x50)"
   },
   {
    "clave": "repe-2026-12-12-1552851|To Win Either Half|Home",
@@ -403,84 +406,32 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-1700-escudos, loca-th-1900-x100, loca-th-2000-hora)"
   },
   {
-   "clave": "prensa-1575250-7a2c8a59",
-   "t": "📰 Borussia Dortmund–FC Augsburg: «Dortmund vs Augsburg: hora, canal de TV, forma, cara a cara y lesiones | Bundesliga | All Football» (懂球帝) · tenemos 8 post(s) de este partido: pick-claude-ambos-dortmund, loca-th-0700-lista-corners, loca-th-0940-reto, escalera, ganadores-resto, loca-th-1300-x100, loca-th-1440-tapados, combi-partido-1575250"
-  },
-  {
-   "clave": "prensa-1575250-ÁlexBaena",
-   "t": "📰 Borussia Dortmund–FC Augsburg: «Álex Baena dice adiós al 2026: parte médico, lesión y tiempo de baja con el Atlético de Madrid» (El Desmarque) · tenemos 8 post(s) de este partido: pick-claude-ambos-dortmund, loca-th-0700-lista-corners, loca-th-0940-reto, escalera, ganadores-resto, loca-th-1300-x100, loca-th-1440-tapados, combi-partido-1575250"
-  },
-  {
-   "clave": "prensa-1557515-JoãoPedro",
-   "t": "📰 Manchester City–Chelsea: «Joao Pedro y Maxence Lacroix, bajas del Chelsea para visitar al Manchester City» (懂球帝) · tenemos 6 post(s) de este partido: pick-claude-doble-marcan, ganadores-premier, combi-500, loca-th-1440-tapados, loca-th-1520-lista-corners, estrella-1557515"
-  },
-  {
    "clave": "prensa-1552852-58f4e24c",
    "t": "📰 Paris Saint Germain–Paris FC: «Alineaciones de Servette Women contra Paris FC: once probable, bajas y lesionados» (懂球帝) · tenemos 6 post(s) de este partido: pick-claude-parisfc-corners, pick-claude-leesmelou, ganadores-resto, loca-th-1520-lista-corners, combi-partido-1552852, estrella-1552852"
   },
   {
-   "clave": "prensa-1557507-ad5c4a37",
-   "t": "📰 Arsenal–Bournemouth: «Arsenal retoma pláticas por Breno Sales y Arteta descarta crisis antes de recibir a Bournemouth» (懂球帝) · tenemos 2 post(s) de este partido: pick-claude-bournemouth, ganadores-premier"
-  },
-  {
-   "clave": "estrella-2026-12-13-ganadores-laliga-ÁlexBaena",
-   "t": "⭐ Atletico Madrid–Valencia: «Álex Baena sufre una lesión en el abductor y será baja contra el Valencia CF» (Nostresport). «🏆 DOMINGO | LALIGA - GANADORES ⚽» (09:00) va a favor de ese equipo: te propongo quitarlo"
-  },
-  {
-   "clave": "prensa-1575255-PSchick",
-   "t": "📰 Werder Bremen–Bayer Leverkusen: «Patrik Schick, sin lesión grave según su técnico del Leverkusen» (Tu Futbolero) · tenemos 2 post(s) de este partido: pick-claude-quansah, ganadores-resto"
-  },
-  {
    "clave": "prensa-1575254-e065852a",
-   "t": "📰 1. FC Köln–RB Leipzig: «1. FC Köln-RB Leipzig, sábado: el 1. FC Köln llega con siete bajas» (Tu Futbolero) · tenemos 6 post(s) de este partido: loca-th-0700-lista-corners, loca-th-0800-empates, loca-th-1120-escudos, loca-th-1240-duelo, loca-th-1420-x50, loca-th-1440-tapados"
+   "t": "📰 1. FC Köln–RB Leipzig: «1. FC Köln-RB Leipzig, sábado: el 1. FC Köln llega con siete bajas» (Tu Futbolero) · tenemos 5 post(s) de este partido: loca-th-0800-empates, loca-th-1120-escudos, loca-th-1240-duelo, loca-th-1420-x50, loca-th-1440-tapados"
+  },
+  {
+   "clave": "prensa-1570484-466d085c",
+   "t": "📰 Real Betis–Racing Santander: «Parte de bajas: así están los cinco lesionados del Real Betis | Zona Mixta» (Howl.Link) · tenemos 5 post(s) de este partido: ganadores-laliga, loca-th-1820-x500, loca-th-1840-lista-corners, loca-th-1900-x100, loca-th-2020-x500"
   },
   {
    "clave": "prensa-1557514-d46f3425",
-   "t": "📰 Liverpool–Leeds: «Iraola revela molestias de Van Dijk en la rodilla y analiza las bajas del Liverpool» (OneFootball) · tenemos 4 post(s) de este partido: loca-th-0700-lista-corners, ganadores-premier, loca-th-1300-x100, loca-th-1520-lista-corners"
+   "t": "📰 Liverpool–Leeds: «Iraola revela molestias de Van Dijk en la rodilla y analiza las bajas del Liverpool» (OneFootball) · tenemos 3 post(s) de este partido: ganadores-premier, loca-th-1300-x100, loca-th-1520-lista-corners"
   },
   {
-   "clave": "prensa-1570492-ca028f0b",
-   "t": "📰 Villarreal–Rayo Vallecano: «Gerard Moreno, a los 34 años, sigue vigente en el Villarreal pese a las lesiones» (懂球帝) · tenemos 4 post(s) de este partido: loca-th-0700-lista-corners, ganadores-laliga, loca-th-1300-x100, loca-th-1520-lista-corners"
+   "clave": "prensa-1570067-6d0419fe",
+   "t": "📰 Oviedo–Real Sociedad II: «Jorge Valdano viaja a Oviedo para ayudar a Raúl a buscar su primera victoria en el banquillo astur» (ElGOLdigital) · tenemos 1 post(s) de este partido: combi-500"
   },
   {
-   "clave": "prensa-1563323-58050bba",
-   "t": "📰 Blackburn–Derby: «John Eustace: Matt Clarke, de vuelta tras su lesión, marca una gran diferencia en Derby County» (懂球帝) · tenemos 1 post(s) de este partido: combi-500"
+   "clave": "prensa-1575251-ÁlexBaena",
+   "t": "📰 VfB Stuttgart–Union Berlin: «Álex Baena dice adiós al 2026: parte médico, lesión y tiempo de baja con el Atlético de Madrid» (El Desmarque) · tenemos 1 post(s) de este partido: ganadores-resto"
   },
   {
-   "clave": "prensa-1552260-9a112936",
-   "t": "📰 PEC Zwolle–Excelsior: «PEC Zwolle-Excelsior, sábado: el Zwolle, sin Krastev por lesión» (Tu Futbolero) · tenemos 1 post(s) de este partido: combi-500"
-  },
-  {
-   "clave": "prensa-1575251-d40c7d94",
-   "t": "📰 VfB Stuttgart–Union Berlin: «Ramon Hendriks, baja varias semanas en el VfB Stuttgart por lesión de pie» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-resto"
-  },
-  {
-   "clave": "prensa-1570490-5a3ec0e9",
-   "t": "📰 Real Madrid–Osasuna: «Noveles del Real Madrid: 13 canteranos y una lesión clave» (madridistahoy.com) · tenemos 1 post(s) de este partido: ganadores-laliga"
-  },
-  {
-   "clave": "prensa-1557510-734bf2c9",
-   "t": "📰 Crystal Palace–Manchester United: «El Manchester United acusa a la Premier League por la lesión de Leny Yoro y sale a la luz una regla clave del » (Lente Desportiva) · tenemos 1 post(s) de este partido: ganadores-premier"
-  },
-  {
-   "clave": "prensa-1557510-bab59ce0",
-   "t": "📰 Crystal Palace–Manchester United: «Germán Valera descarta fichar por el Crystal Palace a la espera de un movimiento por parte del Atlético de Mad» (La Razón) · tenemos 1 post(s) de este partido: ganadores-premier"
-  },
-  {
-   "clave": "prensa-1550230-e581dee5",
-   "t": "📰 Inter–Torino: «Tuttosport: Inter busca refuerzos en el mediocampo por las lesiones de Çalhanoğlu y Zieliński» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-resto"
-  },
-  {
-   "clave": "prensa-1575248-MOlise",
-   "t": "📰 1899 Hoffenheim–Bayern München: «Michael Olise set to miss Hoffenheim clash as Bayern prioritize foot injury recovery» (Yahoo Sports) · tenemos 1 post(s) de este partido: ganadores-resto"
-  },
-  {
-   "clave": "prensa-1552854-6502a5a0",
-   "t": "📰 Lyon–Marseille: «Loïs Openda, de baja con el Lyon para el Olympico ante el Marsella» (Tu Futbolero) · tenemos 1 post(s) de este partido: ganadores-resto"
-  },
-  {
-   "clave": "prensa-1550234-ARabiot",
-   "t": "📰 Napoli–AC Milan: «Milan de Amorim busca su séptima victoria seguida ante el Napoli; Gila y el reemplazo de Rabiot, en duda» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-resto"
+   "clave": "prensa-1550233-ÁlexBaena",
+   "t": "📰 Lecce–Sassuolo: «Álex Baena dice adiós al 2026: parte médico, lesión y tiempo de baja con el Atlético de Madrid» (El Desmarque) · tenemos 2 post(s) de este partido: loca-th-1420-x50, loca-th-1520-lista-corners"
   },
   {
    "clave": "regla-estrella-2026-12-12-pick-claude-doble-marcan",
@@ -499,7 +450,7 @@
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Home Corners Over/Under|Over 2.5 · «Os dejo la combi del Malaga – Barcelona 🇪🇸🔥» (17:30)"
   },
   {
-   "clave": "bucle-avisos-2026121206",
+   "clave": "bucle-avisos-2026121207",
    "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora"
   },
   {
@@ -507,8 +458,23 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-12T06:49",
+ "revisado": "2026-12-12T07:00",
  "historial": [
+  {
+   "hora": "2026-12-12T07:00",
+   "t": "📰 VfB Stuttgart–Union Berlin: «Álex Baena dice adiós al 2026: parte médico, lesión y tiempo de baja con el Atlético de Madrid» (El Desmarque) · tenemos 1 post(s) de este partido: ganadores-resto",
+   "k": "prensa-1575251-ÁlexBaena"
+  },
+  {
+   "hora": "2026-12-12T07:00",
+   "t": "📰 Lecce–Sassuolo: «Álex Baena dice adiós al 2026: parte médico, lesión y tiempo de baja con el Atlético de Madrid» (El Desmarque) · tenemos 2 post(s) de este partido: loca-th-1420-x50, loca-th-1520-lista-corners",
+   "k": "prensa-1550233-ÁlexBaena"
+  },
+  {
+   "hora": "2026-12-12T07:00",
+   "t": "🔧 El paso «avisos» del bot ha fallado 8 veces en la última hora",
+   "k": "bucle-avisos-2026121207"
+  },
   {
    "hora": "2026-12-12T06:49",
    "t": "📰 Borussia Dortmund–FC Augsburg: «Dortmund vs Augsburg: hora, canal de TV, forma, cara a cara y lesiones | Bundesliga | All Football» (懂球帝) · tenemos 8 post(s) de este partido: pick-claude-ambos-dortmund, loca-th-0700-lista-corners, loca-th-0940-reto, escalera, ganadores-resto, loca-th-1300-x100, loca-th-1440-tapados, combi-partido-1575250",
@@ -793,21 +759,6 @@
    "hora": "2026-12-12T00:09",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-1420-x50, loca-th-1820-x500, loca-th-1900-x100)",
    "k": "repe-2026-12-12-1552851|Goals Over/Under - Second Half|Over 1.5"
-  },
-  {
-   "hora": "2026-12-12T00:09",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-1700-escudos, loca-th-1900-x100, loca-th-2000-hora)",
-   "k": "repe-2026-12-12-1552851|Home Player Shots|Mohamed Amoura - 2"
-  },
-  {
-   "hora": "2026-12-12T00:09",
-   "t": "⭐ Levante–Alaves: «Quique no descarta a Boyé y Novoa para el duelo ante el Levante» (Diario de Noticias de Álava). «Pick de hoy, con datos detrás 📊» (12:45) va a favor de ese equipo: te propongo quitarlo",
-   "k": "estrella-2026-12-12-pick-claude-doble-marcan-LBoyé"
-  },
-  {
-   "hora": "2026-12-12T00:09",
-   "t": "📰 Malaga–Barcelona: «El técnico del Barcelona Hansi Flick descarta fichajes en enero» (VS Sports) · tenemos 8 post(s) de este partido: ganadores-laliga, combi-partido-1570489, loca-th-0020-x100, loca-th-0040-ganaambos, loca-th-0100-lista-ambos, loca-th-1220-lista-ambos, loca-th-1300-x100, loca-th-1540-ganaambos",
-   "k": "prensa-1570489-7a695f27"
   }
  ]
 }
