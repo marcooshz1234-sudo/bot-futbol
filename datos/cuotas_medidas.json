@@ -11157,5 +11157,301 @@
     0.97
    ]
   ]
+ },
+ {
+  "id": "2026-12-13-loca-th-0100-duelo",
+  "fecha": "2026-12-13T01:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1552853|Home Player Shots|Esteban Lepaul - 4",
+   "1552853|Away Player Shots|Matthis Abline - 3"
+  ],
+  "cuotas": [
+   1.62,
+   1.62
+  ],
+  "real": 2.67,
+  "multiplicando": 2.624,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-13-loca-th-0920-escudos",
+  "fecha": "2026-12-13T09:20",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557508|Player Fouls Committed|James Garner - 1",
+   "1557508|Away Player Shots|Thierno Barry - 2",
+   "1557508|Double Chance|Draw/Away"
+  ],
+  "cuotas": [
+   1.4,
+   1.44,
+   2.1
+  ],
+  "real": 4.72,
+  "multiplicando": 4.234,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+resultado/partido",
+    1.0
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-13-loca-th-0940-escudos",
+  "fecha": "2026-12-13T09:40",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1557516|Home Player Shots|Jules Ahoka - 1",
+   "1557516|Away Player Shots|Morgan Gibbs-White - 2",
+   "1557516|Goals Over/Under|Over 1.5",
+   "1557516|Total - Home|Over 0.5"
+  ],
+  "cuotas": [
+   1.4,
+   1.44,
+   1.44,
+   1.53
+  ],
+  "real": 4.11,
+  "multiplicando": 4.442,
+  "aj": 0.7856227475608262,
+  "parejas": [
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/mismo",
+    0.9
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-13-loca-th-1000-escudos",
+  "fecha": "2026-12-13T10:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1552850|Total - Home|Over 0.5",
+   "1552850|Away Player Shots|Ayase Ueda - 3",
+   "1552850|To Win Either Half|Home"
+  ],
+  "cuotas": [
+   1.4,
+   1.73,
+   2.0
+  ],
+  "real": 3.77,
+  "multiplicando": 4.844,
+  "aj": 0.6499371406566067,
+  "parejas": [
+   [
+    "goles+jugador/contrario",
+    1.0
+   ],
+   [
+    "jugador+resultado/contrario",
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-13-loca-th-1220-escudos",
+  "fecha": "2026-12-13T12:20",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1570485|Player Fouls Committed|Inaki Williams - 1",
+   "1570485|Player Fouls Committed|Alex Berenguer - 1",
+   "1570485|Total - Home|Over 0.5",
+   "1570485|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.4,
+   1.4,
+   1.4,
+   2.1
+  ],
+  "real": 5.33,
+  "multiplicando": 5.762,
+  "aj": 0.802094832121988,
+  "parejas": [
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-13-loca-th-1240-escudos",
+  "fecha": "2026-12-13T12:40",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575252|Away Player Shots|Igor Matanovic - 3",
+   "1575252|Double Chance|Draw/Away",
+   "1575252|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.57,
+   1.53,
+   1.83
+  ],
+  "real": 4.98,
+  "multiplicando": 4.396,
+  "aj": 1.0535137760336877,
+  "parejas": [
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-13-loca-th-1300-escudos",
+  "fecha": "2026-12-13T13:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1552853|Home Player Shots|Esteban Lepaul - 4",
+   "1552853|Both Teams Score|Yes",
+   "1552853|Away Player Shots|Matthis Abline - 3",
+   "1552853|To Win Either Half|Away"
+  ],
+  "cuotas": [
+   1.62,
+   1.5,
+   1.62,
+   1.83
+  ],
+  "real": 7.83,
+  "multiplicando": 7.204,
+  "aj": 0.8709496177364121,
+  "parejas": [
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+jugador/contrario",
+    1.0
+   ],
+   [
+    "jugador+resultado/contrario",
+    1.0
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ],
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-13-loca-th-1400-escudos",
+  "fecha": "2026-12-13T14:00",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1550235|Home Player Shots|Enrico Del Prato - 1",
+   "1550235|Total - Home|Over 0.5",
+   "1550235|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.83,
+   1.57,
+   1.91
+  ],
+  "real": 4.83,
+  "multiplicando": 5.488,
+  "aj": 0.8042367830585687,
+  "parejas": [
+   [
+    "goles+jugador/mismo",
+    0.9
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
+ },
+ {
+  "id": "2026-12-13-loca-th-1420-tiros",
+  "fecha": "2026-12-13T14:20",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1575248|Player Fouls Committed|Leon Avdullahu - 1",
+   "1575248|Home Player Shots|Fisnik Asllani - 3",
+   "1575248|Home Player Shots|Alexander Prass - 2"
+  ],
+  "cuotas": [
+   1.4,
+   1.8,
+   2.25
+  ],
+  "real": 5.3,
+  "multiplicando": 5.67,
+  "aj": null,
+  "parejas": [
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+jugador/partido",
+    1.0
+   ],
+   [
+    "jugador+jugador/mismo",
+    0.97
+   ]
+  ]
  }
 ]

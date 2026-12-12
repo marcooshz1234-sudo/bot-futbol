@@ -24,7 +24,7 @@
   "goles+tarjetas/contrario": 0.007,
   "goles+tarjetas/mismo": -0.0115,
   "goles+tarjetas/partido": 0.0222,
-  "goles+tiros/partido": 0.0362,
+  "goles+tiros/partido": 0.0363,
   "jugador+jugador/contrario": 0.0189,
   "jugador+jugador/partido": -0.0183,
   "jugador+resultado/contrario": 0.0577,
@@ -43,7 +43,7 @@
   "tarjetas+tiros/partido": -0.0072
  },
  "beta": 0.764,
- "n": 253,
- "error_antes": 10.7,
+ "n": 262,
+ "error_antes": 10.9,
  "error_ahora": 1.8
 }
