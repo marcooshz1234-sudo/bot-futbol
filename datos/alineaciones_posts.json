@@ -7279,10 +7279,150 @@
    }
   },
   "1575566": {
-   "hora": "2026-12-12T15:50:33.865133+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-12T16:01:00.917148+01:00",
+   "xi": [
+    "M. Turk",
+    "S. Andreou",
+    "Ferro",
+    "S. Amissah",
+    "Ricard Sánchez",
+    "João Carvalho",
+    "Tiago Brito",
+    "J. Holsgrove",
+    "A. Camblan",
+    "Y. Begraoui",
+    "R. Guitane",
+    "Lucas França",
+    "Tiago Duarte",
+    "Pedro Pacheco",
+    "Emanuel Fernandes",
+    "Guilherme Romão",
+    "Daniel Borges",
+    "Pedro Ferreira",
+    "Vinícius Lopes",
+    "José Luís Rocha Tavares",
+    "Brenner Lucas Gonçalves Santos",
+    "Gonçalo Paciência"
+   ],
+   "banquillo": [
+    "Fernando Medrano",
+    "Luís Maria Viegas Abreu Campos Gomes",
+    "Pedro Carvalho",
+    "Xavi Sintes",
+    "Isma Sierra",
+    "Joel Robles",
+    "M. Robin",
+    "Peixinho",
+    "Tiago Parreira Parente",
+    "Jan Montes",
+    "N. Omerović",
+    "Kelian Baruti",
+    "Ythallo",
+    "Seydou Fofana",
+    "Welinton Torrão",
+    "Vitinho",
+    "JoÃ£o Vasconcelos",
+    "Sorriso",
+    "Henrique Silva",
+    "Tiago Ribeiro",
+    "Neneca",
+    "Léo Jacó",
+    "joao antonio infante goncalves"
+   ],
+   "equipos": {
+    "230": [
+     {
+      "n": "M. Turk",
+      "pos": "G"
+     },
+     {
+      "n": "S. Andreou",
+      "pos": "D"
+     },
+     {
+      "n": "Ferro",
+      "pos": "D"
+     },
+     {
+      "n": "S. Amissah",
+      "pos": "D"
+     },
+     {
+      "n": "Ricard Sánchez",
+      "pos": "D"
+     },
+     {
+      "n": "João Carvalho",
+      "pos": "M"
+     },
+     {
+      "n": "Tiago Brito",
+      "pos": "M"
+     },
+     {
+      "n": "J. Holsgrove",
+      "pos": "M"
+     },
+     {
+      "n": "A. Camblan",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Begraoui",
+      "pos": "F"
+     },
+     {
+      "n": "R. Guitane",
+      "pos": "F"
+     }
+    ],
+    "227": [
+     {
+      "n": "Lucas França",
+      "pos": "G"
+     },
+     {
+      "n": "Tiago Duarte",
+      "pos": "F"
+     },
+     {
+      "n": "Pedro Pacheco",
+      "pos": "D"
+     },
+     {
+      "n": "Emanuel Fernandes",
+      "pos": "D"
+     },
+     {
+      "n": "Guilherme Romão",
+      "pos": "D"
+     },
+     {
+      "n": "Daniel Borges",
+      "pos": "D"
+     },
+     {
+      "n": "Pedro Ferreira",
+      "pos": "M"
+     },
+     {
+      "n": "Vinícius Lopes",
+      "pos": "F"
+     },
+     {
+      "n": "José Luís Rocha Tavares",
+      "pos": "M"
+     },
+     {
+      "n": "Brenner Lucas Gonçalves Santos",
+      "pos": "F"
+     },
+     {
+      "n": "Gonçalo Paciência",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1552852": {
    "hora": "2026-12-12T15:56:00.576448+01:00",
