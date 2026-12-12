@@ -8872,7 +8872,8 @@
     ],
     "sin_instagram": true,
     "forzar": true,
-    "nota": "12/12 21:59 Marcos: «así» (mensaje para el canal tras el pleno)"
+    "nota": "12/12 21:59 Marcos: «así» (mensaje para el canal tras el pleno)",
+    "caducada": "post de Claude sin «sel»: el bot no lo podría seguir ni sacar su verde"
   },
   {
     "id": "2026-12-12-promo-telegram-pleno",
@@ -8887,6 +8888,15 @@
     ],
     "enlace_telegram": true,
     "forzar": true,
-    "nota": "12/12 22:01 Marcos: «sube la opción A poniendo TELEGRAM en mayúscula y con la foto del pleno»"
+    "nota": "12/12 22:01 Marcos: «sube la opción A poniendo TELEGRAM en mayúscula y con la foto del pleno»",
+    "redes": {
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "17967585675250367"
+    },
+    "errores_redes": {
+      "instagram": "falta la imagen/vídeo en publicaciones/media"
+    }
   }
 ]
