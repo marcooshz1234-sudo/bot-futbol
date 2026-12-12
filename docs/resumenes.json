@@ -5351,14 +5351,14 @@
   },
   "2026-12-12": {
     "dia": "2026-12-12",
-    "total": 11,
+    "total": 12,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 11,
+      "pendiente": 12,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 11
+      "sin_resolver": 12
     },
     "combis": [
       {
@@ -5426,13 +5426,19 @@
         "titulo": "🏆 SÁBADO | LALIGA - GANADORES ⚽",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-12-loca-th-0920-escudos",
+        "titulo": "🔥 COMBI 1. FC KÖLN – RB LEIPZIG 🔥",
+        "estado": "pendiente",
+        "cuota": 7.61
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 49
+      "total": 51
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 31,12 🎰 · 31,12 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ 🤑 LA DE x38,39 🤑 · 38,39 · pendiente\n⏳ ⏰ TODO A LAS 20:45 ⏰ · 10,33 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 12,53 · pendiente\n⏳ 💰🚀 COMBI x148 💰🚀 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 48,79 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 11 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 31,12 🎰 · 31,12 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ 🤑 LA DE x38,39 🤑 · 38,39 · pendiente\n⏳ ⏰ TODO A LAS 20:45 ⏰ · 10,33 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 12,53 · pendiente\n⏳ 💰🚀 COMBI x148 💰🚀 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🤝 LA COMBI DE LOS EMPATES 🤝 · 48,79 · pendiente\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n⏳ 🔥 COMBI 1. FC KÖLN – RB LEIPZIG 🔥 · 7,61 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 12 sin resolver"
   }
 }
