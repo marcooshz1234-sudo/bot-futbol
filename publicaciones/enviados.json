@@ -1372,5 +1372,9 @@
   },
   "2026-12-16-pick-seguro-2": {
     "caducada": "no pasa el listón: ventaja +4% < 5%"
+  },
+  "2026-12-12-escalera": {
+    "enviado": "2026-12-12T11:00",
+    "mensaje_id": 836
   }
 }
