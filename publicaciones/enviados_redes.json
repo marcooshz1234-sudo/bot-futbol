@@ -8007,5 +8007,22 @@
    "threads": "18136425262743651",
    "instagram": "18127567097291259"
   }
+ },
+ "2026-12-12-combi-500": {
+  "redes": {
+   "instagram_reel": null,
+   "instagram": "18031232384870869",
+   "instagram_story": "18254984008314130"
+  },
+  "errores_redes": {
+   "threads": "666 caracteres (máx. 500)"
+  }
+ },
+ "2026-12-12-ganadores-resto": {
+  "redes": {
+   "instagram_reel": null,
+   "threads": "18128566729902810",
+   "instagram": "18113036915192210"
+  }
  }
 }
