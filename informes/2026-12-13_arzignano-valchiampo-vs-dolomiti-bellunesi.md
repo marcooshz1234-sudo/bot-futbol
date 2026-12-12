@@ -1,7 +1,7 @@
 # Arzignano Valchiampo – Dolomiti Bellunesi
 **Serie C** · Girone A - 18 · 13/12/2026 14:30 (hora España) · Tommaso Dal Molin
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
 
 ## Cuotas Bet365
 _Actualizadas: 12/12 06:28_

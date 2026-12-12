@@ -1,7 +1,7 @@
 # Frosinone – Lazio
 **Serie A** · Regular Season - 16 · 18/12/2026 18:30 (hora España) · Stadio Benito Stirpe
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
 
 ## Cuotas Bet365
 _Actualizadas: 11/12 23:39_

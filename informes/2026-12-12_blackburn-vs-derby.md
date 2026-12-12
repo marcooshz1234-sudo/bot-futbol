@@ -1,7 +1,7 @@
 # Blackburn – Derby
 **Championship** · Regular Season - 21 · 12/12/2026 16:00 (hora España) · Ewood Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
 
 ## Cuotas Bet365
 _Actualizadas: 12/12 06:27_
