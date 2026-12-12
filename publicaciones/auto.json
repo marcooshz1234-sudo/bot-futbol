@@ -30297,7 +30297,7 @@
     "cuotas": [
       1.62,
       1.8,
-      1.67
+      1.7
     ],
     "solo_en": [
       "threads"
@@ -30308,7 +30308,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-12T10:50"
   },
   {
     "id": "2026-12-12-pick-seguro-3",
