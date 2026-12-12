@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-12",
- "generado": "2026-12-12T22:34+01:00",
+ "generado": "2026-12-12T23:10+01:00",
  "rango": [
   "2026-12-12",
   "2026-12-15"
@@ -569,40 +569,6 @@
    "cuota": 3.08
   },
   {
-   "equipo": "Sunderland",
-   "liga": "Premier League",
-   "partido": "Sunderland–Nottingham Forest",
-   "hora": "2026-12-13T15:00",
-   "logo": "https://media.api-sports.io/football/teams/746.png",
-   "patas": [
-    {
-     "sel": "1557516|Player Fouls Committed|Kevin Danso - 1",
-     "texto": "Kevin Danso: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (1-0-2-1-2-1)",
-     "nota": 0.864,
-     "equipo": "Sunderland",
-     "lado": "L",
-     "partido": "Sunderland–Nottingham Forest",
-     "hora": "2026-12-13T15:00"
-    },
-    {
-     "sel": "1557516|Home Player Shots|Jules Ahoka - 1",
-     "texto": "Jules Ahoka: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,05 por 90' (0-1-1-1-1-2)",
-     "nota": 0.84,
-     "equipo": "Sunderland",
-     "lado": "L",
-     "partido": "Sunderland–Nottingham Forest",
-     "hora": "2026-12-13T15:00"
-    }
-   ],
-   "cuota": 2.02
-  },
-  {
    "equipo": "Nottingham Forest",
    "liga": "Premier League",
    "partido": "Sunderland–Nottingham Forest",
@@ -1158,19 +1124,9 @@
      "lado": "L",
      "partido": "Lorient–Lille",
      "hora": "2026-12-13T15:00"
-    },
-    {
-     "sel": "1552850|Total - Home|Over 0.5",
-     "texto": "Lorient marca",
-     "cuota": 1.4,
-     "p": 0.731,
-     "dato": "marca 1,0 por partido y el rival encaja 1,0",
-     "nota": 0.7228024750042741,
-     "partido": "Lorient–Lille",
-     "hora": "2026-12-13T15:00"
     }
    ],
-   "cuota": 3.27
+   "cuota": 2.34
   },
   {
    "equipo": "Marseille",
@@ -1862,21 +1818,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
-     "sel": "1557516|Home Player Shots|Jules Ahoka - 1",
-     "texto": "Jules Ahoka: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,05 por 90' (0-1-1-1-1-2)",
-     "nota": 0.84,
-     "equipo": "Sunderland",
-     "lado": "L",
-     "partido": "Sunderland–Nottingham Forest",
-     "hora": "2026-12-13T15:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/746.png",
-     "logo_v": "https://media.api-sports.io/football/teams/65.png"
-    },
-    {
      "sel": "1552850|Home Player Shots|Noah Cadiou - 1",
      "texto": "Noah Cadiou: 1+ remate",
      "cuota": 1.4,
@@ -2008,6 +1949,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
+     "sel": "1557510|Player Fouls Committed|Bruno Fernandes - 1",
+     "texto": "Bruno Fernandes: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 0,83 por 90' (1-1-0-1-1-1)",
+     "nota": 0.9000000000000001,
+     "equipo": "Manchester United",
+     "lado": "V",
+     "partido": "Crystal Palace–Manchester United",
+     "hora": "2026-12-13T20:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/52.png",
+     "logo_v": "https://media.api-sports.io/football/teams/33.png"
+    },
+    {
      "sel": "1550234|Player Fouls Committed|Kevin De Bruyne - 1",
      "texto": "Kevin De Bruyne: comete 1+ falta",
      "cuota": 1.4,
@@ -2038,7 +1994,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 171.53,
+   "cuota": 183.78,
    "prob": 0.056
   },
   {
@@ -2076,21 +2032,6 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/530.png",
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
-    },
-    {
-     "sel": "1557516|Away Player Shots|Dan Ndoye - 2",
-     "texto": "Dan Ndoye: 2+ remates",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,72 por 90' (0-3-3-5-3-4)",
-     "nota": 0.9240000000000002,
-     "equipo": "Nottingham Forest",
-     "lado": "V",
-     "partido": "Sunderland–Nottingham Forest",
-     "hora": "2026-12-13T15:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/746.png",
-     "logo_v": "https://media.api-sports.io/football/teams/65.png"
     },
     {
      "sel": "1550230|Home Team Total Cards|Over 0.5",
@@ -2179,6 +2120,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/91.png"
     },
     {
+     "sel": "1575248|Shots.1x2|Away",
+     "texto": "Bayern München remata más que el rival",
+     "cuota": 1.4,
+     "p": 0.724,
+     "dato": "17,6 remates de Bayern München contra 13,7 del rival",
+     "nota": 0.7109840346355104,
+     "partido": "1899 Hoffenheim–Bayern München",
+     "hora": "2026-12-13T17:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/167.png",
+     "logo_v": "https://media.api-sports.io/football/teams/157.png"
+    },
+    {
      "sel": "1550235|Player Fouls Committed|Radu Dragusin - 1",
      "texto": "Radu Dragusin: comete 1+ falta",
      "cuota": 1.44,
@@ -2209,12 +2163,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
-     "sel": "1557510|Double Chance|Home/Draw",
-     "texto": "Crystal Palace o empate",
-     "cuota": 1.67,
-     "p": 0.76,
-     "dato": "Crystal Palace: DVDED en sus últimos 5",
-     "nota": 0.8607627285435336,
+     "sel": "1557510|Player Fouls Committed|Lisandro Martinez - 1",
+     "texto": "Lisandro Martinez: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,81 por 90' (2-2-3-1-2-0)",
+     "nota": 0.864,
+     "equipo": "Manchester United",
+     "lado": "V",
      "partido": "Crystal Palace–Manchester United",
      "hora": "2026-12-13T20:00",
      "liga": "Premier League",
@@ -2252,8 +2208,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 316.02,
-   "prob": 0.056
+   "cuota": 235.49,
+   "prob": 0.053
   }
  ],
  "otras_ligas": false,
