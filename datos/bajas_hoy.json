@@ -26028,6 +26028,12 @@
    },
    {
     "equipo": 192,
+    "jugador": "I. Rondic",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 192,
     "jugador": "J. Schmied",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
@@ -26504,13 +26510,7 @@
    },
    {
     "equipo": 205,
-    "jugador": "M. Branderhorst",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive"
-   },
-   {
-    "equipo": 205,
-    "jugador": "E. Michut",
+    "jugador": "P. Brittijn",
     "tipo": "Missing Fixture",
     "motivo": "Inactive"
    },
@@ -26522,19 +26522,13 @@
    },
    {
     "equipo": 205,
-    "jugador": "D. Sinkgraven",
-    "tipo": "Missing Fixture",
+    "jugador": "M. Branderhorst",
+    "tipo": "Questionable",
     "motivo": "Inactive"
    },
    {
     "equipo": 205,
-    "jugador": "L. Zeefuik",
-    "tipo": "Missing Fixture",
-    "motivo": "Injury"
-   },
-   {
-    "equipo": 205,
-    "jugador": "P. Brittijn",
+    "jugador": "E. Michut",
     "tipo": "Questionable",
     "motivo": "Inactive"
    },
@@ -26543,6 +26537,18 @@
     "jugador": "Y. Oukili",
     "tipo": "Questionable",
     "motivo": "Inactive"
+   },
+   {
+    "equipo": 205,
+    "jugador": "D. Sinkgraven",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 205,
+    "jugador": "L. Zeefuik",
+    "tipo": "Questionable",
+    "motivo": "Injury"
    }
   ],
   "1573671": [],
@@ -27302,7 +27308,7 @@
   "1608403": [],
   "1608405": []
  },
- "ultima": "2026-12-12T07:01:25.473968+01:00",
+ "ultima": "2026-12-12T07:34:29.978079+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
