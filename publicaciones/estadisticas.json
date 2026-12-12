@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 16:49",
+ "actualizado": "2026-12-12 17:00",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 569,
-   "hoy": 3,
+   "seguidores": 568,
+   "hoy": 2,
    "serie": [
     573,
     571,
@@ -50,17 +50,17 @@
     569,
     567,
     566,
-    569
+    568
    ]
   }
  },
- "total": 5112,
- "total_hoy": 7,
+ "total": 5111,
+ "total_hoy": 6,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "17:00",
+  "hora": "17:30",
   "dia": "2026-12-12",
-  "titulo": "Combi nice – lens"
+  "titulo": "Os dejo la combi del malaga – barcelon"
  },
  "ayer": {
   "aciertos": 1,
@@ -374,7 +374,7 @@
    "instagram": 60,
    "threads": 4482,
    "facebook": 1,
-   "telegram": 569
+   "telegram": 568
   }
  },
  "tipos_instagram": {
