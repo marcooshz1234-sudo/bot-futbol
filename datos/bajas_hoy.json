@@ -27905,9 +27905,48 @@
    }
   ],
   "1575570": [],
-  "1565332": []
+  "1565332": [],
+  "1552853": [
+   {
+    "equipo": 94,
+    "jugador": "M. Camara",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 94,
+    "jugador": "H. Do Marcolino",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 94,
+    "jugador": "Q. Merlin",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 94,
+    "jugador": "B. Samba",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 91,
+    "jugador": "P. Brunner",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 91,
+    "jugador": "A. Golovin",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   }
+  ],
+  "1552257": []
  },
- "ultima": "2026-12-12T10:45:35.570005+01:00",
+ "ultima": "2026-12-12T11:16:58.040418+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
