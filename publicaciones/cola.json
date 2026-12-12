@@ -8159,7 +8159,14 @@
     "prob_estimada": 0.78,
     "foto_tg": "publicaciones/media/2026-12-12-pick-claude-frankfurt.tg.jpg",
     "enviado": "2026-12-12T15:30",
-    "mensaje_id": 839
+    "mensaje_id": 839,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-12-pick-claude-leesmelou",
