@@ -5351,14 +5351,14 @@
   },
   "2026-12-12": {
     "dia": "2026-12-12",
-    "total": 8,
+    "total": 9,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 8,
+      "pendiente": 9,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 8
+      "sin_resolver": 9
     },
     "combis": [
       {
@@ -5408,13 +5408,19 @@
         "titulo": "💰🚀 COMBI x148 💰🚀",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-12-loca-th-0700-lista-corners",
+        "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 37
+      "total": 43
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 31,12 🎰 · 31,12 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ 🤑 LA DE x38,39 🤑 · 38,39 · pendiente\n⏳ ⏰ TODO A LAS 20:45 ⏰ · 10,33 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 12,53 · pendiente\n⏳ 💰🚀 COMBI x148 💰🚀 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 8 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 31,12 🎰 · 31,12 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ 🤑 LA DE x38,39 🤑 · 38,39 · pendiente\n⏳ ⏰ TODO A LAS 20:45 ⏰ · 10,33 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 12,53 · pendiente\n⏳ 💰🚀 COMBI x148 💰🚀 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 9 sin resolver"
   }
 }

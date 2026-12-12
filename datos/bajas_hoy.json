@@ -27236,9 +27236,73 @@
     "motivo": "Inactive"
    }
   ],
-  "1573668": []
+  "1573668": [],
+  "1550232": [
+   {
+    "equipo": 487,
+    "jugador": "F. Dele-Bashiru",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 487,
+    "jugador": "A. Furlanetto",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 487,
+    "jugador": "A. Marusic",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 487,
+    "jugador": "J. Sutalo",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 487,
+    "jugador": "N. Tavares",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 497,
+    "jugador": "G. Mancini",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 497,
+    "jugador": "L. Pellegrini",
+    "tipo": "Missing Fixture",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 497,
+    "jugador": "D. Rensch",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 497,
+    "jugador": "D. S. Vasquez Llach",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 497,
+    "jugador": "Wesley Franca",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   }
+  ],
+  "1608403": [],
+  "1608405": []
  },
- "ultima": "2026-12-12T06:27:59.551248+01:00",
+ "ultima": "2026-12-12T07:01:25.473968+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
