@@ -5577,10 +5577,150 @@
    }
   },
   "1570488": {
-   "hora": "2026-12-12T13:23:17.190991+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-12T13:38:19.429107+01:00",
+   "xi": [
+    "M. Ryan",
+    "Nacho Pérez",
+    "Dela",
+    "A. Mandi",
+    "M. Santos",
+    "E. Bardeli",
+    "Reque",
+    "Jon Ander Olasagasti",
+    "Brugui",
+    "Iván Romero",
+    "P. Ratkov",
+    "Sivera",
+    "N. Tenaglia",
+    "V. Koski",
+    "N. Valentini",
+    "Yusi",
+    "Angel Pérez",
+    "Guevara",
+    "Antonio Blanco",
+    "Denis Suárez",
+    "M. Díaz",
+    "Toni Martínez"
+   ],
+   "banquillo": [
+    "Jorge Cabello",
+    "Pablo Cuñat",
+    "Paco Cortés",
+    "Etta Eyong",
+    "T. Fernández",
+    "Víctor García",
+    "Yanis Musuayi",
+    "Ifeanyi Ndukwe",
+    "Primo",
+    "Hugo Sotelo",
+    "A. Tape",
+    "Miguel Rodríguez",
+    "A. Giménez",
+    "A. Rebbach",
+    "C. Benavídez",
+    "X. Olaiz",
+    "Hugo Novoa",
+    "Aitor Mañas",
+    "Jonny",
+    "Pablo Ibáñez",
+    "Selu Diallo",
+    "Carles Aleñá",
+    "L. Boyé"
+   ],
+   "equipos": {
+    "539": [
+     {
+      "n": "M. Ryan",
+      "pos": "G"
+     },
+     {
+      "n": "Nacho Pérez",
+      "pos": "D"
+     },
+     {
+      "n": "Dela",
+      "pos": "D"
+     },
+     {
+      "n": "A. Mandi",
+      "pos": "D"
+     },
+     {
+      "n": "M. Santos",
+      "pos": "D"
+     },
+     {
+      "n": "E. Bardeli",
+      "pos": "M"
+     },
+     {
+      "n": "Reque",
+      "pos": "M"
+     },
+     {
+      "n": "Jon Ander Olasagasti",
+      "pos": "M"
+     },
+     {
+      "n": "Brugui",
+      "pos": "M"
+     },
+     {
+      "n": "Iván Romero",
+      "pos": "F"
+     },
+     {
+      "n": "P. Ratkov",
+      "pos": "F"
+     }
+    ],
+    "542": [
+     {
+      "n": "Sivera",
+      "pos": "G"
+     },
+     {
+      "n": "N. Tenaglia",
+      "pos": "D"
+     },
+     {
+      "n": "V. Koski",
+      "pos": "D"
+     },
+     {
+      "n": "N. Valentini",
+      "pos": "D"
+     },
+     {
+      "n": "Yusi",
+      "pos": "D"
+     },
+     {
+      "n": "Angel Pérez",
+      "pos": "M"
+     },
+     {
+      "n": "Guevara",
+      "pos": "M"
+     },
+     {
+      "n": "Antonio Blanco",
+      "pos": "M"
+     },
+     {
+      "n": "Denis Suárez",
+      "pos": "M"
+     },
+     {
+      "n": "M. Díaz",
+      "pos": "F"
+     },
+     {
+      "n": "Toni Martínez",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
