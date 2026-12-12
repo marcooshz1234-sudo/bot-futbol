@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-12",
- "generado": "2026-12-12T09:28+01:00",
+ "generado": "2026-12-12T10:00+01:00",
  "rango": [
   "2026-12-12",
   "2026-12-15"
@@ -799,18 +799,6 @@
      "hora": "2026-12-12T16:00"
     },
     {
-     "sel": "1557511|Away Player Shots|Mikkel Damsgaard - 1",
-     "texto": "Mikkel Damsgaard: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,45 por 90' (2-0-1-2-1-2)",
-     "nota": 0.864,
-     "equipo": "Brentford",
-     "lado": "V",
-     "partido": "Fulham–Brentford",
-     "hora": "2026-12-12T16:00"
-    },
-    {
      "sel": "1557511|Away Player Shots Total|Over 11.5",
      "texto": "Brentford: más de 11,5 remates",
      "cuota": 1.8,
@@ -822,7 +810,7 @@
      "hora": "2026-12-12T16:00"
     }
    ],
-   "cuota": 8.79
+   "cuota": 6.1
   },
   {
    "equipo": "Manchester City",
@@ -2150,6 +2138,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/1660.png"
     },
     {
+     "sel": "1557511|Player Fouls Committed|Jannik Schuster - 1",
+     "texto": "Jannik Schuster: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,66 por 90' (2-1-2-1-2)",
+     "nota": 1.0015999999999998,
+     "equipo": "Brentford",
+     "lado": "V",
+     "partido": "Fulham–Brentford",
+     "hora": "2026-12-12T16:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/36.png",
+     "logo_v": "https://media.api-sports.io/football/teams/55.png"
+    },
+    {
      "sel": "1557513|Home Player Shots|Leif Davis - 1",
      "texto": "Leif Davis: 1+ remate",
      "cuota": 1.62,
@@ -2195,34 +2198,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/488.png"
     },
     {
-     "sel": "1570489|Goalkeeper Saves|Joan Garcia - 2",
-     "texto": "Joan Garcia: 2+ paradas",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,17 por 90' (0-2-4-4-4-5)",
-     "nota": 0.9060000000000001,
-     "equipo": "Barcelona",
-     "lado": "V",
+     "sel": "1570489|Home Corners Over/Under|Over 2.5",
+     "texto": "Malaga: más de 2,5 córners",
+     "cuota": 1.67,
+     "p": 0.815,
+     "dato": "Malaga saca 6,3 córners y el rival concede 2,5",
+     "nota": 0.9612639056702706,
      "partido": "Malaga–Barcelona",
      "hora": "2026-12-12T18:30",
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/535.png",
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
-    {
-     "sel": "1557515|Goalkeeper Saves|Gianluigi Donnarumma - 2",
-     "texto": "Gianluigi Donnarumma: 2+ paradas",
-     "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 4,06 por 90' (6-2-7-4-1)",
-     "nota": 0.8025714285714286,
-     "equipo": "Manchester City",
-     "lado": "L",
-     "partido": "Manchester City–Chelsea",
-     "hora": "2026-12-12T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/49.png"
     },
     {
      "sel": "1550229|Player Fouls Committed|Jacobo Ramon - 1",
@@ -2283,8 +2269,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 255.77,
-   "prob": 0.052
+   "cuota": 279.17,
+   "prob": 0.061
   },
   {
    "patas": [
@@ -2802,19 +2788,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/542.png"
     },
     {
-     "sel": "1550228|Double Chance|Home/Draw",
-     "texto": "Cagliari o empate",
-     "cuota": 1.44,
-     "p": 0.814,
-     "dato": "Cagliari: DVDEV en sus últimos 5",
-     "nota": 0.8876284661123014,
-     "partido": "Cagliari–Venezia",
-     "hora": "2026-12-12T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/490.png",
-     "logo_v": "https://media.api-sports.io/football/teams/517.png"
-    },
-    {
      "sel": "1575256|Double Chance|Home/Draw",
      "texto": "SC Paderborn 07 o empate",
      "cuota": 1.4,
@@ -2858,6 +2831,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/173.png"
     },
     {
+     "sel": "1557511|Player Fouls Committed|Keane Lewis-Potter - 1",
+     "texto": "Keane Lewis-Potter: comete 1+ falta",
+     "cuota": 1.57,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,75 por 90' (1-4-2-1-1-0)",
+     "nota": 0.9140000000000001,
+     "equipo": "Brentford",
+     "lado": "V",
+     "partido": "Fulham–Brentford",
+     "hora": "2026-12-12T16:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/36.png",
+     "logo_v": "https://media.api-sports.io/football/teams/55.png"
+    },
+    {
      "sel": "1557513|Away Player Shots|Lewis Hall - 1",
      "texto": "Lewis Hall: 1+ remate",
      "cuota": 1.67,
@@ -2899,12 +2887,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/488.png"
     },
     {
-     "sel": "1570489|Home Corners Over/Under|Over 2.5",
-     "texto": "Malaga: más de 2,5 córners",
-     "cuota": 1.67,
-     "p": 0.815,
-     "dato": "Malaga saca 6,3 córners y el rival concede 2,5",
-     "nota": 0.9612639056702706,
+     "sel": "1570489|Goalkeeper Saves|Joan Garcia - 2",
+     "texto": "Joan Garcia: 2+ paradas",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,17 por 90' (0-2-4-4-4-5)",
+     "nota": 0.9060000000000001,
+     "equipo": "Barcelona",
+     "lado": "V",
      "partido": "Malaga–Barcelona",
      "hora": "2026-12-12T18:30",
      "liga": "LaLiga",
@@ -2912,14 +2902,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
-     "sel": "1557515|Player Fouls Committed|Cole Palmer - 1",
-     "texto": "Cole Palmer: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,34 por 90' (1-2-0-1-2-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Chelsea",
-     "lado": "V",
+     "sel": "1557515|Goalkeeper Saves|Gianluigi Donnarumma - 2",
+     "texto": "Gianluigi Donnarumma: 2+ paradas",
+     "cuota": 1.44,
+     "p": 0.764,
+     "dato": "cumple 4/5 siendo titular · 4,06 por 90' (6-2-7-4-1)",
+     "nota": 0.8025714285714286,
+     "equipo": "Manchester City",
+     "lado": "L",
      "partido": "Manchester City–Chelsea",
      "hora": "2026-12-12T18:30",
      "liga": "Premier League",
@@ -2983,8 +2973,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 414.55,
-   "prob": 0.044
+   "cuota": 389.72,
+   "prob": 0.04
   },
   {
    "clave": "todo-2026-12-12-3",
@@ -3051,12 +3041,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/1660.png"
     },
     {
-     "sel": "1557511|Away Player Shots|Mikkel Damsgaard - 1",
-     "texto": "Mikkel Damsgaard: 1+ remate",
-     "cuota": 1.44,
+     "sel": "1557511|Player Fouls Committed|Vitaly Janelt - 1",
+     "texto": "Vitaly Janelt: comete 1+ falta",
+     "cuota": 1.5,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,45 por 90' (2-0-1-2-1-2)",
-     "nota": 0.864,
+     "dato": "cumple 5/6 siendo titular · 1,33 por 90' (1-3-1-0-2-1)",
+     "nota": 0.9000000000000001,
      "equipo": "Brentford",
      "lado": "V",
      "partido": "Fulham–Brentford",
@@ -3094,14 +3084,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/488.png"
     },
     {
-     "sel": "1557515|Player Fouls Committed|Marc Guehi - 1",
-     "texto": "Marc Guehi: comete 1+ falta",
-     "cuota": 1.5,
+     "sel": "1557515|Player Fouls Committed|Cole Palmer - 1",
+     "texto": "Cole Palmer: comete 1+ falta",
+     "cuota": 1.53,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (2-2-0-1-2-1)",
-     "nota": 0.9000000000000001,
-     "equipo": "Manchester City",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 1,34 por 90' (1-2-0-1-2-2)",
+     "nota": 0.9060000000000001,
+     "equipo": "Chelsea",
+     "lado": "V",
      "partido": "Manchester City–Chelsea",
      "hora": "2026-12-12T18:30",
      "liga": "Premier League",
@@ -3195,7 +3185,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 396.84,
+   "cuota": 421.64,
    "prob": 0.033
   },
   {
