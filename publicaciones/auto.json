@@ -30446,7 +30446,7 @@
       1.62,
       1.57,
       1.75,
-      1.8,
+      1.83,
       1.8
     ],
     "solo_en": [
@@ -30458,7 +30458,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-12T14:08"
   },
   {
     "id": "2026-12-12-loca-th-1440-tapados",
@@ -30599,7 +30600,7 @@
   {
     "id": "2026-12-12-pick-seguro-5",
     "fecha": "2026-12-12T15:00",
-    "texto": "Este lo tenemos claro 🔥\n\n⚽ Malaga – Barcelona · 18:30\n\n🍀 Menos de 2,5 goles en la 1.ª parte de Malaga–Barcelona @1,36\n🧠 Stake 4/10\n\n👨‍💻 Los partidos del Malaga llevan 3,5 goles de media (últimos 8).\n👨‍💻 Los partidos del Barcelona llevan 4,1 goles de media (últimos 8).\n\n📊 Historial: 27 de 50 en verde · -16 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
+    "texto": "Este lo tenemos claro 🔥\n\n⚽ Malaga – Barcelona · 18:30\n\n🍀 Menos de 2,5 goles en la 1.ª parte de Malaga–Barcelona @1,33\n🧠 Stake 4/10\n\n👨‍💻 Los partidos del Malaga llevan 3,5 goles de media (últimos 8).\n👨‍💻 Los partidos del Barcelona llevan 4,1 goles de media (últimos 8).\n\n📊 Historial: 27 de 50 en verde · -16 %\n\n🔞 Juega con cabeza\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -30607,8 +30608,9 @@
       "1570489|Goals Over/Under First Half|Under 2.5"
     ],
     "cuotas": [
-      1.36
-    ]
+      1.33
+    ],
+    "cuotas_revisadas": "2026-12-12T14:08"
   },
   {
     "id": "2026-12-12-loca-th-1520-lista-corners",
