@@ -27944,9 +27944,122 @@
     "motivo": "Calf Injury"
    }
   ],
-  "1552257": []
+  "1552257": [],
+  "1557509": [
+   {
+    "equipo": 1346,
+    "jugador": "T. Awoniyi",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 1346,
+    "jugador": "J. Eccles",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 1346,
+    "jugador": "H. Wright",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 66,
+    "jugador": "A. Onana",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   }
+  ],
+  "1575248": [
+   {
+    "equipo": 167,
+    "jugador": "Bernardo",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 167,
+    "jugador": "N. De Cat",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 167,
+    "jugador": "V. Gendrey",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 167,
+    "jugador": "A. Hajdari",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 167,
+    "jugador": "O. Kabak",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 167,
+    "jugador": "A. Kramaric",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "S. Gnabry",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "H. Kane",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "J. Kimmich",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 157,
+    "jugador": "K. Laimer",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "J. Musiala",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "M. Neuer",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "M. Olise",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 157,
+    "jugador": "I. Saibari",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury"
+   }
+  ],
+  "1573665": []
  },
- "ultima": "2026-12-12T11:16:58.040418+01:00",
+ "ultima": "2026-12-12T11:51:25.560010+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
