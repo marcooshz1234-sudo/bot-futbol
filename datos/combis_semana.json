@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-12",
- "generado": "2026-12-12T18:24+01:00",
+ "generado": "2026-12-12T18:55+01:00",
  "rango": [
   "2026-12-12",
   "2026-12-15"
@@ -1270,67 +1270,6 @@
    "cuota": 2.02
   },
   {
-   "equipo": "Estac Troyes",
-   "liga": "Ligue 1",
-   "partido": "Stade Brestois 29–Estac Troyes",
-   "hora": "2026-12-12T20:45",
-   "logo": "https://media.api-sports.io/football/teams/110.png",
-   "patas": [
-    {
-     "sel": "1552848|Away Corners Over/Under|Over 3.5",
-     "texto": "Estac Troyes: más de 3,5 córners",
-     "cuota": 1.67,
-     "p": 0.735,
-     "dato": "Estac Troyes saca 5,2 córners y el rival concede 4,8",
-     "nota": 0.8146774454293412,
-     "partido": "Stade Brestois 29–Estac Troyes",
-     "hora": "2026-12-12T20:45"
-    },
-    {
-     "sel": "1552848|Away Player Shots Total|Over 10.5",
-     "texto": "Estac Troyes: más de 10,5 remates",
-     "cuota": 1.73,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (15-12-8-14-8-19-12-16)",
-     "nota": 0.7594999999999998,
-     "lado": "V",
-     "partido": "Stade Brestois 29–Estac Troyes",
-     "hora": "2026-12-12T20:45"
-    }
-   ],
-   "cuota": 2.89
-  },
-  {
-   "equipo": "Le Havre",
-   "liga": "Ligue 1",
-   "partido": "Le Havre–Le Mans",
-   "hora": "2026-12-12T20:45",
-   "logo": "https://media.api-sports.io/football/teams/111.png",
-   "patas": [
-    {
-     "sel": "1552849|Shots.1x2|Home",
-     "texto": "Le Havre remata más que el rival",
-     "cuota": 1.73,
-     "p": 0.699,
-     "dato": "15,4 remates de Le Havre contra 12,2 del rival",
-     "nota": 0.7581579455851756,
-     "partido": "Le Havre–Le Mans",
-     "hora": "2026-12-12T20:45"
-    },
-    {
-     "sel": "1552849|Corners 1x2|Home",
-     "texto": "Le Havre saca más córners",
-     "cuota": 1.73,
-     "p": 0.684,
-     "dato": "5,2 córners de Le Havre contra 3,3 del rival",
-     "nota": 0.7296436978629608,
-     "partido": "Le Havre–Le Mans",
-     "hora": "2026-12-12T20:45"
-    }
-   ],
-   "cuota": 2.99
-  },
-  {
    "equipo": "Lorient",
    "liga": "Ligue 1",
    "partido": "Lorient–Lille",
@@ -1631,19 +1570,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/500.png"
     },
     {
-     "sel": "1552848|Away Corners Over/Under|Over 3.5",
-     "texto": "Estac Troyes: más de 3,5 córners",
-     "cuota": 1.67,
-     "p": 0.735,
-     "dato": "Estac Troyes saca 5,2 córners y el rival concede 4,8",
-     "nota": 0.8146774454293412,
-     "partido": "Stade Brestois 29–Estac Troyes",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/106.png",
-     "logo_v": "https://media.api-sports.io/football/teams/110.png"
-    },
-    {
      "sel": "1552851|Double Chance|Home/Draw",
      "texto": "Nice o empate",
      "cuota": 1.4,
@@ -1657,12 +1583,26 @@
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
     },
     {
-     "sel": "1552849|Corners 1x2|Home",
-     "texto": "Le Havre saca más córners",
+     "sel": "1552848|Away Player Shots Total|Over 10.5",
+     "texto": "Estac Troyes: más de 10,5 remates",
      "cuota": 1.73,
-     "p": 0.684,
-     "dato": "5,2 córners de Le Havre contra 3,3 del rival",
-     "nota": 0.7296436978629608,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (15-12-8-14-8-19-12-16)",
+     "nota": 0.7594999999999998,
+     "lado": "V",
+     "partido": "Stade Brestois 29–Estac Troyes",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/106.png",
+     "logo_v": "https://media.api-sports.io/football/teams/110.png"
+    },
+    {
+     "sel": "1552849|Shots.1x2|Home",
+     "texto": "Le Havre remata más que el rival",
+     "cuota": 1.73,
+     "p": 0.699,
+     "dato": "15,4 remates de Le Havre contra 12,2 del rival",
+     "nota": 0.7581579455851756,
      "partido": "Le Havre–Le Mans",
      "hora": "2026-12-12T20:45",
      "liga": "Ligue 1",
@@ -1698,8 +1638,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 16.32,
-   "prob": 0.124
+   "cuota": 16.91,
+   "prob": 0.121
   },
   {
    "clave": "todo-2026-12-13",
