@@ -238,7 +238,8 @@
   "bucle-avisos-2026121200": "2026-12-12T00:09",
   "bucle-avisos-2026121201": "2026-12-12T01:02",
   "bucle-avisos-2026121202": "2026-12-12T02:02",
-  "bucle-avisos-2026121203": "2026-12-12T03:01"
+  "bucle-avisos-2026121203": "2026-12-12T03:01",
+  "bucle-avisos-2026121204": "2026-12-12T04:03"
  },
  "abiertos": [
   {
@@ -254,24 +255,20 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (pick-claude-parisfc-corners, combi-partido-1552852, loca-th-1520-lista-corners)"
   },
   {
-   "clave": "repe-2026-12-12-1570488|Both Teams Score|Yes",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos)"
-  },
-  {
    "clave": "repe-2026-12-12-1552849|To Win Either Half|Away",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1420-x50, loca-th-1820-x500)"
   },
   {
-   "clave": "repe-2026-12-12-1557511|Double Chance|Home/Draw",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0500-tapados, loca-th-1140-escudos)"
+   "clave": "repe-2026-12-12-1570488|Both Teams Score|Yes",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos)"
   },
   {
    "clave": "repe-2026-12-12-1557514|Player Fouls Committed|Jayden Bogle - 2",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1300-x100)"
   },
   {
-   "clave": "repe-2026-12-12-1575249|Results/Both Teams Score|Away/Yes",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-ganaambos, loca-th-0040-ganaambos, loca-th-1540-ganaambos)"
+   "clave": "repe-2026-12-12-1557511|Double Chance|Home/Draw",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0500-tapados, loca-th-1140-escudos)"
   },
   {
    "clave": "repe-2026-12-12-1570489|Results/Both Teams Score|Away/Yes",
@@ -282,19 +279,23 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-ganaambos, loca-th-0040-ganaambos, loca-th-1540-ganaambos)"
   },
   {
-   "clave": "repe-2026-12-12-1557511|Both Teams Score|Yes",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0100-lista-ambos)"
-  },
-  {
-   "clave": "repe-2026-12-12-1552849|Both Teams Score|Yes",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos, loca-th-1220-lista-ambos)"
+   "clave": "repe-2026-12-12-1575249|Results/Both Teams Score|Away/Yes",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-ganaambos, loca-th-0040-ganaambos, loca-th-1540-ganaambos)"
   },
   {
    "clave": "repe-2026-12-12-1552851|Both Teams Score|Yes",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos, loca-th-1700-escudos)"
   },
   {
+   "clave": "repe-2026-12-12-1557511|Both Teams Score|Yes",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0100-lista-ambos)"
+  },
+  {
    "clave": "repe-2026-12-12-1570489|Both Teams Score|Yes",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos, loca-th-1220-lista-ambos)"
+  },
+  {
+   "clave": "repe-2026-12-12-1552849|Both Teams Score|Yes",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos, loca-th-1220-lista-ambos)"
   },
   {
@@ -310,12 +311,12 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2330-escudos, loca-th-0020-x100, loca-th-1300-x100)"
   },
   {
-   "clave": "repe-2026-12-12-1557515|Double Chance|Draw/Away",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (combi-500, loca-th-0500-tapados, loca-th-1440-tapados)"
-  },
-  {
    "clave": "repe-2026-12-12-1552851|To Win Either Half|Home",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (combi-500, loca-th-1300-x100, loca-th-1700-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-12-1557515|Double Chance|Draw/Away",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (combi-500, loca-th-0500-tapados, loca-th-1440-tapados)"
   },
   {
    "clave": "repe-2026-12-12-1552848|Match Winner|Home",
@@ -330,32 +331,32 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (combi-partido-1575249, loca-th-0020-x100, loca-th-1420-x50)"
   },
   {
-   "clave": "repe-2026-12-12-1557513|Both Teams Score|Yes",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-0100-lista-ambos, loca-th-1220-lista-ambos)"
-  },
-  {
    "clave": "repe-2026-12-12-1557511|To Win Either Half|Away",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-0300-x50, loca-th-1300-x100)"
   },
   {
-   "clave": "repe-2026-12-12-1557514|Double Chance|Draw/Away",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-0500-tapados, loca-th-0600-x500)"
+   "clave": "repe-2026-12-12-1557513|Both Teams Score|Yes",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-0100-lista-ambos, loca-th-1220-lista-ambos)"
   },
   {
    "clave": "repe-2026-12-12-1552846|Away Player Shots|Samir El Mourabet - 1",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-0400-hora, loca-th-1940-x50)"
   },
   {
+   "clave": "repe-2026-12-12-1557514|Double Chance|Draw/Away",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-0500-tapados, loca-th-0600-x500)"
+  },
+  {
    "clave": "repe-2026-12-12-1550229|Total - Away|Over 0.5",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-1420-x50, loca-th-1900-x100)"
   },
   {
-   "clave": "repe-2026-12-12-1552848|To Win Either Half|Home",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0400-hora, loca-th-1600-escudos, loca-th-2000-hora)"
-  },
-  {
    "clave": "repe-2026-12-12-1552849|Away Player Shots|Daouda Traore - 1",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0400-hora, loca-th-1620-escudos, loca-th-2000-hora)"
+  },
+  {
+   "clave": "repe-2026-12-12-1552848|To Win Either Half|Home",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0400-hora, loca-th-1600-escudos, loca-th-2000-hora)"
   },
   {
    "clave": "repe-2026-12-12-1552851|Away Player Shots|Matthieu Udol - 2",
@@ -374,12 +375,12 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0600-x500, loca-th-1820-x500, loca-th-1940-x50)"
   },
   {
-   "clave": "repe-2026-12-12-1552848|Anytime Goal Scorer|Ludovic Ajorque",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0940-reto, loca-th-1600-escudos, loca-th-1820-x500)"
-  },
-  {
    "clave": "repe-2026-12-12-1552849|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0940-reto, loca-th-1620-escudos, loca-th-1940-x50)"
+  },
+  {
+   "clave": "repe-2026-12-12-1552848|Anytime Goal Scorer|Ludovic Ajorque",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0940-reto, loca-th-1600-escudos, loca-th-1820-x500)"
   },
   {
    "clave": "repe-2026-12-12-1552851|Goals Over/Under - Second Half|Over 1.5",
@@ -422,7 +423,7 @@
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Home Corners Over/Under|Over 2.5 · «Os dejo la combi del Malaga – Barcelona 🇪🇸🔥» (17:30)"
   },
   {
-   "clave": "bucle-avisos-2026121203",
+   "clave": "bucle-avisos-2026121204",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -430,8 +431,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-12T03:53",
+ "revisado": "2026-12-12T04:03",
  "historial": [
+  {
+   "hora": "2026-12-12T04:03",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026121204"
+  },
   {
    "hora": "2026-12-12T03:01",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -726,11 +732,6 @@
    "hora": "2026-12-11T17:51",
    "t": "📰 Liverpool–Leeds: «Iraola revela molestias de Van Dijk en la rodilla y analiza las bajas del Liverpool» (OneFootball) · tenemos 1 post(s) de este partido: ganadores-premier",
    "k": "prensa-1557514-d46f3425"
-  },
-  {
-   "hora": "2026-12-11T17:10",
-   "t": "🔧 El paso «avisos» del bot ha fallado 10 veces en la última hora",
-   "k": "bucle-avisos-2026121117"
   }
  ]
 }
