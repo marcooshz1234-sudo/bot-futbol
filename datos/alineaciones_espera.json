@@ -72,7 +72,7 @@
   "1575256": "2026-12-12T15:04:59.028797+01:00",
   "1575250": "2026-12-12T15:04:59.028797+01:00",
   "1552852": "2026-12-12T16:48:00.583260+01:00",
-  "1557515": "2026-12-12T18:00:06.482625+01:00"
+  "1557515": "2026-12-12T18:02:33.938533+01:00"
  },
  "xi": {
   "1528984": {
@@ -3602,6 +3602,73 @@
     "V. Marchetti",
     "Y. Idder",
     "Y. Koré"
+   ]
+  },
+  "1557515": {
+   "xi": [
+    "G. Donnarumma",
+    "A. Khusanov",
+    "Rúben Dias",
+    "M. Guéhi",
+    "J. Gvardiol",
+    "E. Anderson",
+    "A. Bouaddi",
+    "A. Semenyo",
+    "E. Fernández",
+    "J. Doku",
+    "E. Haaland",
+    "E. Martínez",
+    "M. Palestra",
+    "Joshua Kofi Acheampong",
+    "L. Colwill",
+    "Pep Chavarría",
+    "M. Caicedo",
+    "R. Lavia",
+    "C. Palmer",
+    "M. Rogers",
+    "Pedro Neto",
+    "E. Emegha"
+   ],
+   "no_titulares": [
+    "A. Anselmino",
+    "Allan",
+    "D. Welbeck",
+    "Estêvão",
+    "F. Samba",
+    "Floyd Samba",
+    "G. Rulli",
+    "Geovany Tcherno Quenda",
+    "Gerónimo Rulli",
+    "I. Ndiaye",
+    "Iliman Ndiaye",
+    "J. Bynoe-Gittens",
+    "J. Hato",
+    "J. Henderson",
+    "M. Bettinelli",
+    "M. Gusto",
+    "M. Kovačić",
+    "M. Lacroix",
+    "M. Nicoll-Jazuli",
+    "M. Penders",
+    "Mateo Kovačić",
+    "Matheus Nunes",
+    "N. O&apos;Reilly",
+    "Nico O'Reilly",
+    "O. Subuloye",
+    "P. Foden",
+    "Phil Foden",
+    "R. Aït-Nouri",
+    "R. Cherki",
+    "R. Lewis",
+    "Rayan Aït-Nouri",
+    "Rayan Cherki",
+    "Rico Lewis",
+    "Ryan McAidoo",
+    "T. Sharman-Lowe",
+    "V. Barco",
+    "Vitor Nunes",
+    "Vitor Reis",
+    "W. Fofana"
    ]
   }
  }
