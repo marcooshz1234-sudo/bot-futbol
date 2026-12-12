@@ -5351,14 +5351,14 @@
   },
   "2026-12-12": {
     "dia": "2026-12-12",
-    "total": 6,
+    "total": 7,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 6,
+      "pendiente": 7,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 6
+      "sin_resolver": 7
     },
     "combis": [
       {
@@ -5396,13 +5396,19 @@
         "titulo": "⏰ TODO A LAS 20:45 ⏰",
         "estado": "pendiente",
         "cuota": 10.33
+      },
+      {
+        "id": "2026-12-12-loca-th-0500-tapados",
+        "titulo": "🕵️ LA DE LOS TAPADOS 🕵️",
+        "estado": "pendiente",
+        "cuota": 12.53
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 28
+      "total": 31
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 31,12 🎰 · 31,12 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ 🤑 LA DE x38,39 🤑 · 38,39 · pendiente\n⏳ ⏰ TODO A LAS 20:45 ⏰ · 10,33 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 31,12 🎰 · 31,12 · pendiente\n⏳ 👑⚽ GANA Y AMBOS MARCAN 👑⚽ · pendiente\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🥊 EL DUELO DE TIROS 🥊 · 2,11 · pendiente\n⏳ 🤑 LA DE x38,39 🤑 · 38,39 · pendiente\n⏳ ⏰ TODO A LAS 20:45 ⏰ · 10,33 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 12,53 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 7 sin resolver"
   }
 }
