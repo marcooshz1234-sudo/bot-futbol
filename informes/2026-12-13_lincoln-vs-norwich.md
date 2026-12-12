@@ -1,13 +1,13 @@
 # Lincoln – Norwich
 **Championship** · Regular Season - 21 · 13/12/2026 15:00 (hora España) · Sincil Bank
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 06:28_
+_Actualizadas: 12/12 13:23_
 
-- **1X2:** 1 **3.30**  ·  X **3.70**  ·  2 **2.05**
-- **Doble oportunidad:** 1X **1.80**  ·  12 **1.28**  ·  X2 **1.30**
+- **1X2:** 1 **3.30**  ·  X **3.60**  ·  2 **2.05**
+- **Doble oportunidad:** 1X **1.73**  ·  12 **1.28**  ·  X2 **1.33**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
@@ -46,7 +46,7 @@ _Actualizadas: 12/12 06:28_
 - **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **3.00**
 - **Win Both Halves:** 1 **13.00**  ·  2 **6.50**
 - **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **3.75**  ·  Home/No **6.50**  ·  Draw/No **13.00**  ·  Away/No **3.75**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.62**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.62**
 - **Home Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
 - **Away Corners Over/Under:**

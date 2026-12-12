@@ -1,7 +1,7 @@
 # AS Roma – Juventus
 **Serie A** · Regular Season - 16 · 19/12/2026 20:45 (hora España) · Stadio Olimpico
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
 _Actualizadas: 11/12 23:40_

@@ -1,10 +1,10 @@
 # Chaves – FC Porto B
 **Segunda Liga** · Regular Season - 14 · 14/12/2026 21:45 (hora España) · Estádio Engenheiro Branco Teixeira
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 06:29_
+_Actualizadas: 12/12 13:24_
 
 - **1X2:** 1 **1.80**  ·  X **3.30**  ·  2 **3.90**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.30**  ·  X2 **1.83**

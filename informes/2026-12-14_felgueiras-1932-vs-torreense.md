@@ -1,10 +1,10 @@
 # Felgueiras 1932 – Torreense
 **Segunda Liga** · Regular Season - 14 · 14/12/2026 19:45 (hora España) · Estadio Dr. Machado de Matos
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 06:29_
+_Actualizadas: 12/12 13:24_
 
 - **1X2:** 1 **2.62**  ·  X **3.20**  ·  2 **2.40**
 - **Doble oportunidad:** 1X **1.50**  ·  12 **1.33**  ·  X2 **1.40**
@@ -48,7 +48,7 @@ _Actualizadas: 12/12 06:29_
     - 4,5: más **1.91** · menos **1.80**
 - **Away Corners Over/Under:**
     - 4,5: más **1.83** · menos **1.83**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.72**  ·  Menos de 4 **2.08**
 
 ## Estadísticas de equipo
 | | Felgueiras 1932 (total) | Felgueiras 1932 en casa | Torreense (total) | Torreense fuera |

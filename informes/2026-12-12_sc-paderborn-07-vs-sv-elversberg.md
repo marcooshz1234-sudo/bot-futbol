@@ -1,12 +1,12 @@
 # SC Paderborn 07 – SV Elversberg
 **Bundesliga** · Regular Season - 13 · 12/12/2026 15:30 (hora España) · Home Deluxe Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 06:27_
+_Actualizadas: 12/12 13:22_
 
-- **1X2:** 1 **2.35**  ·  X **3.70**  ·  2 **2.80**
+- **1X2:** 1 **2.40**  ·  X **3.75**  ·  2 **2.70**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.57**
 - **Ambos marcan:** Sí **1.44**  ·  No **2.62**
 - **Goles más/menos:**
@@ -57,9 +57,9 @@ _Actualizadas: 12/12 06:27_
     - 4,5: más **1.73** · menos **2.00**
 - **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.95**  ·  Más de 4.5 **1.80**  ·  Menos de 4.5 **2.00**
 - **Home Team Total Cards:**
-    - 1,5: más **1.62** · menos **2.20**
+    - 1,5: más **1.67** · menos **2.10**
 - **Away Team Total Cards:**
-    - 1,5: más **1.53** · menos **2.38**
+    - 1,5: más **1.57** · menos **2.25**
     - 2,5: más **2.50** · menos **1.50**
 - **Total ShotOnGoal:**
     - 9,5: más **1.73** · menos **2.00**

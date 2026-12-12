@@ -1,10 +1,10 @@
 # Benfica – SC Braga
 **Primeira Liga** · Regular Season - 14 · 14/12/2026 21:15 (hora España) · Estádio da Luz
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 06:29_
+_Actualizadas: 12/12 13:24_
 
 - **1X2:** 1 **1.45**  ·  X **4.33**  ·  2 **7.00**
 - **Doble oportunidad:** 1X **1.10**  ·  12 **1.20**  ·  X2 **2.62**

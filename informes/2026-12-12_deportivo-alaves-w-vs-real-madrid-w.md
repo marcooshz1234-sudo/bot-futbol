@@ -1,10 +1,10 @@
 # Deportivo Alavés W – Real Madrid W
 **Liga F** · Regular Season - 14 · 12/12/2026 20:30 (hora España) · Estadio de Mendizorroza
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 06:28_
+_Actualizadas: 12/12 13:23_
 
 - **1X2:** 1 **10.00**  ·  X **6.25**  ·  2 **1.18**
 - **Doble oportunidad:** 1X **3.80**  ·  12 **1.08**  ·  X2 **1.03**
@@ -14,7 +14,7 @@ _Actualizadas: 12/12 06:28_
     - 2,5: más **1.36** · menos **3.00**
     - 3,5: más **1.83** · menos **1.83**
     - 4,5: más **3.00** · menos **1.36**
-    - 5,5: más **4.50** · menos **1.17**
+    - 5,5: más **5.00** · menos **1.14**
     - 6,5: más **8.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.17** · menos **4.50**
@@ -48,7 +48,7 @@ _Actualizadas: 12/12 06:28_
 - **Win Both Halves:** 1 **51.00**  ·  2 **2.25**
 - **Results/Both Teams Score:** Home/Yes **17.00**  ·  Draw/Yes **8.00**  ·  Away/Yes **2.50**  ·  Home/No **21.00**  ·  Draw/No **23.00**  ·  Away/No **2.10**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **3.25**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **3.75**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.98**  ·  Menos de 4.5 **1.82**
 
 ## Estadísticas de equipo
 | | Deportivo Alavés W (total) | Deportivo Alavés W en casa | Real Madrid W (total) | Real Madrid W fuera |

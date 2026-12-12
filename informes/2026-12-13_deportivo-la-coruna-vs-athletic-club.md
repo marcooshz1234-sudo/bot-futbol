@@ -1,10 +1,10 @@
 # Deportivo La Coruna – Athletic Club
 **LaLiga** · Regular Season - 16 · 13/12/2026 16:15 (hora España) · Estadio de Riazor
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 06:28_
+_Actualizadas: 12/12 13:23_
 
 - **1X2:** 1 **3.40**  ·  X **3.40**  ·  2 **2.15**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.30**  ·  X2 **1.30**
@@ -30,7 +30,7 @@ _Actualizadas: 12/12 06:28_
     - 2,5: más **4.50** · menos **1.18**
     - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **1.73** · menos **2.00**
+    - 9,5: más **1.78** · menos **2.02**
     - 10: más **2.02** · menos **1.78**
 - **Córners 1X2:** 1 **2.10**  ·  X **8.00**  ·  2 **1.91**
 - **1X2 descanso:** 1 **3.75**  ·  X **2.20**  ·  2 **2.75**

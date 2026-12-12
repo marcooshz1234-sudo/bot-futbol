@@ -1,12 +1,12 @@
 # Utrecht – Fortuna Sittard
 **Eredivisie** · Regular Season - 16 · 12/12/2026 16:30 (hora España) · Stadion Galgenwaard
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 06:27_
+_Actualizadas: 12/12 13:22_
 
-- **1X2:** 1 **1.70**  ·  X **3.90**  ·  2 **4.75**
+- **1X2:** 1 **1.67**  ·  X **3.90**  ·  2 **5.00**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.25**  ·  X2 **2.10**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
@@ -111,7 +111,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Utrecht:** A. Engwanda (baja, Hamstring Injury); V. Jensen (baja, Knee Injury); M. Jonathans (baja, Knee Injury - ACL); N. Ohio (baja, Knee Injury)
-**Fortuna Sittard:** R. Bayram (baja, Knee Injury); M. Branderhorst (baja, Inactive); E. Michut (baja, Inactive); O. Romeny (baja, Inactive); D. Sinkgraven (baja, Inactive); L. Zeefuik (baja, Injury); P. Brittijn (duda, Inactive); Y. Oukili (duda, Inactive)
+**Fortuna Sittard:** R. Bayram (baja, Knee Injury); P. Brittijn (baja, Inactive); O. Romeny (baja, Inactive); M. Branderhorst (duda, Inactive); E. Michut (duda, Inactive); Y. Oukili (duda, Inactive); D. Sinkgraven (duda, Inactive); L. Zeefuik (duda, Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-05-17 · Eredivisie: Utrecht 2-0 Fortuna Sittard

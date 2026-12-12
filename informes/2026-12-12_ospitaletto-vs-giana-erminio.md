@@ -1,12 +1,12 @@
 # Ospitaletto – Giana Erminio
 **Serie C** · Girone A - 18 · 12/12/2026 17:30 (hora España) · Stadio Comunale Gino Corioni
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 06:27_
+_Actualizadas: 12/12 13:22_
 
-- **1X2:** 1 **1.57**  ·  X **3.60**  ·  2 **5.00**
+- **1X2:** 1 **1.55**  ·  X **3.70**  ·  2 **5.00**
 - **Doble oportunidad:** 1X **1.11**  ·  12 **1.22**  ·  X2 **2.15**
 - **Ambos marcan:** Sí **1.91**  ·  No **1.80**
 - **Goles más/menos:**
@@ -30,7 +30,7 @@ _Actualizadas: 12/12 06:27_
     - 1,5: más **4.00** · menos **1.22**
     - 2,5: más **9.00** · menos **1.04**
 - **Córners más/menos:**
-    - 8,5: más **2.00** · menos **1.80**
+    - 8,5: más **1.91** · menos **1.80**
 - **1X2 descanso:** 1 **2.10**  ·  X **2.25**  ·  2 **5.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**

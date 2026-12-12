@@ -1,21 +1,20 @@
 # Csikszereda – Farul Constanta
 **Liga I** · Regular Season - 19 · 12/12/2026 13:30 (hora España) · Stadionul Municipal
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 06:27_
+_Actualizadas: 12/12 13:22_
 
 - **1X2:** 1 **3.70**  ·  X **3.50**  ·  2 **1.85**
-- **Doble oportunidad:** 1X **1.80**  ·  12 **1.25**  ·  X2 **1.25**
-- **Ambos marcan:** Sí **1.73**  ·  No **2.00**
+- **Doble oportunidad:** 1X **1.80**  ·  12 **1.28**  ·  X2 **1.22**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.91**
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **11.00**
-    - 1,5: más **1.25** · menos **3.75**
-    - 2,5: más **1.85** · menos **1.95**
-    - 3,5: más **3.25** · menos **1.33**
-    - 4,5: más **6.00** · menos **1.12**
-    - 5,5: más **13.00** · menos **1.04**
+    - 1,5: más **1.30** · menos **3.40**
+    - 2,5: más **1.95** · menos **1.85**
+    - 3,5: más **3.40** · menos **1.30**
+    - 4,5: más **7.00** · menos **1.10**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.62** · menos **1.44**
@@ -32,7 +31,7 @@ _Actualizadas: 12/12 06:27_
 - **Córners más/menos:**
     - 9: más **1.80** · menos **2.00**
     - 9,5: más **1.83** · menos **1.83**
-- **Córners 1X2:** 1 **2.50**  ·  X **8.00**  ·  2 **1.67**
+- **Córners 1X2:** 1 **2.60**  ·  X **8.00**  ·  2 **1.67**
 - **1X2 descanso:** 1 **4.33**  ·  X **2.25**  ·  2 **2.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -41,11 +40,11 @@ _Actualizadas: 12/12 06:27_
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
 - **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
-- **To Win Either Half:** 1 **2.25**  ·  2 **1.50**
-- **To Score In Both Halves By Teams:** 1 **5.00**  ·  2 **3.00**
-- **Win Both Halves:** 1 **15.00**  ·  2 **5.50**
-- **Results/Both Teams Score:** Home/Yes **7.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **3.75**  ·  Home/No **7.00**  ·  Draw/No **12.00**  ·  Away/No **3.40**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.50**
+- **To Win Either Half:** 1 **2.38**  ·  2 **1.50**
+- **To Score In Both Halves By Teams:** 1 **5.50**  ·  2 **3.00**
+- **Win Both Halves:** 1 **15.00**  ·  2 **6.00**
+- **Results/Both Teams Score:** Home/Yes **7.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **4.00**  ·  Home/No **7.00**  ·  Draw/No **10.00**  ·  Away/No **3.25**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.38**
 - **Home Corners Over/Under:**
     - 3,5: más **1.80** · menos **1.91**
     - 4,5: más **2.20** · menos **1.62**

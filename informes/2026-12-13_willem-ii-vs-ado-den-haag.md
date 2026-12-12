@@ -1,12 +1,12 @@
 # Willem II – ADO Den Haag
 **Eredivisie** · Regular Season - 16 · 13/12/2026 14:30 (hora España) · Koning Willem II Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 06:28_
+_Actualizadas: 12/12 13:23_
 
-- **1X2:** 1 **2.70**  ·  X **3.50**  ·  2 **2.55**
+- **1X2:** 1 **2.62**  ·  X **3.50**  ·  2 **2.60**
 - **Doble oportunidad:** 1X **1.50**  ·  12 **1.28**  ·  X2 **1.44**
 - **Ambos marcan:** Sí **1.53**  ·  No **2.38**
 - **Goles más/menos:**

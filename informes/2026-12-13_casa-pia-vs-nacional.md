@@ -1,10 +1,10 @@
 # Casa Pia – Nacional
 **Primeira Liga** · Regular Season - 14 · 13/12/2026 16:30 (hora España) · Estadio Municipal de Rio Maior
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 06:28_
+_Actualizadas: 12/12 13:23_
 
 - **1X2:** 1 **2.20**  ·  X **3.30**  ·  2 **3.25**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.33**  ·  X2 **1.67**
@@ -12,7 +12,7 @@ _Actualizadas: 12/12 06:28_
 - **Goles más/menos:**
     - 0,5: más **1.07** · menos **9.00**
     - 1,5: más **1.36** · menos **3.00**
-    - 2,5: más **2.20** · menos **1.65**
+    - 2,5: más **2.15** · menos **1.67**
     - 3,5: más **4.00** · menos **1.22**
     - 4,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**

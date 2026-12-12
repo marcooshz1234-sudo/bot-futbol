@@ -1,7 +1,7 @@
 # Cardiff – Southampton
 **Championship** · Regular Season - 21 · 12/12/2026 16:00 (hora España) · Cardiff City Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
 _Actualizadas: 12/12 06:27_
@@ -132,7 +132,7 @@ _Actualizadas: 12/12 06:27_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-**Cardiff:** C. Chambers (baja, Jumpers Knee)
+**Cardiff:** C. Chambers (baja, Knee Injury)
 **Southampton:** F. Downes (baja, Inactive)
 
 ## Enfrentamientos directos recientes

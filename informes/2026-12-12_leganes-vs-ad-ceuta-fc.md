@@ -1,21 +1,21 @@
 # Leganes – AD Ceuta FC
 **Segunda División** · Regular Season - 18 · 12/12/2026 14:00 (hora España) · Municipal de Butarque
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:51._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 06:27_
+_Actualizadas: 12/12 13:22_
 
 - **1X2:** 1 **1.83**  ·  X **3.50**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.28**  ·  X2 **1.91**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **13.00**
-    - 1,5: más **1.22** · menos **4.00**
+    - 0,5: más **1.05** · menos **11.00**
+    - 1,5: más **1.25** · menos **3.75**
     - 2,5: más **1.80** · menos **2.00**
-    - 3,5: más **2.75** · menos **1.40**
-    - 4,5: más **5.50** · menos **1.14**
-    - 5,5: más **11.00** · menos **1.05**
+    - 3,5: más **3.00** · menos **1.36**
+    - 4,5: más **6.00** · menos **1.12**
+    - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.62** · menos **1.44**
@@ -31,7 +31,7 @@ _Actualizadas: 12/12 06:27_
     - 2,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
     - 9,5: más **1.73** · menos **2.00**
-    - 10: más **1.85** · menos **1.95**
+    - 10: más **1.95** · menos **1.85**
     - 10,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **1.53**  ·  X **8.50**  ·  2 **2.88**
 - **1X2 descanso:** 1 **2.38**  ·  X **2.30**  ·  2 **4.50**
