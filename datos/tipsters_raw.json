@@ -12035,14 +12035,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16906",
-   "fecha": "2026-12-06T23:18",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-06T23:19",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16906.jpg"
-  },
-  {
    "id": "-1001393609245/16907",
    "fecha": "2026-12-06T23:41",
    "texto": "",
@@ -13521,6 +13513,13 @@
    "foto": true,
    "visto": "2026-12-12T23:54",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17112.jpg"
+  },
+  {
+   "id": "-1001393609245/17116",
+   "fecha": "2026-12-13T00:38",
+   "texto": "1️⃣",
+   "foto": false,
+   "visto": "2026-12-13T00:40"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -28027,21 +28026,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11351",
-   "fecha": "2026-12-03T13:12",
-   "texto": "✅✅✅",
-   "foto": true,
-   "visto": "2026-12-03T13:12",
-   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11351.jpg"
-  },
-  {
-   "id": "-1002685171001/11353",
-   "fecha": "2026-12-03T15:23",
-   "texto": "FAMILIA, TODOS LOS FIELES QUE SEAN DE ESPAÑA QUE ME HABLEN🙏🏽💪🏽",
-   "foto": false,
-   "visto": "2026-12-03T15:30"
-  },
-  {
    "id": "-1002685171001/11354",
    "fecha": "2026-12-03T15:32",
    "texto": "@CRMNLPKS",
@@ -29501,6 +29485,21 @@
    "texto": "👀",
    "foto": false,
    "visto": "2026-12-13T00:27"
+  },
+  {
+   "id": "-1002685171001/11561",
+   "fecha": "2026-12-13T00:29",
+   "texto": "➡️AJ DYBANTSA 25+PTS+AST+REB\n\n➡️ANTHONY DAVIS 12+AST+REB\n\n📊CUOTA 2.05\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-13T00:40",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11561.jpg"
+  },
+  {
+   "id": "-1002685171001/11562",
+   "fecha": "2026-12-13T00:30",
+   "texto": "REVISEN THREADS👀",
+   "foto": false,
+   "visto": "2026-12-13T00:40"
   }
  ]
 }
