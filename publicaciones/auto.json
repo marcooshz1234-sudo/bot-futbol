@@ -30241,8 +30241,8 @@
     "cuotas": [
       1.53,
       1.44,
-      1.44,
-      1.57
+      1.5,
+      1.62
     ],
     "ganadores_img": {
       "titulo": "PARTIDOS DE HOY",
@@ -30282,7 +30282,8 @@
         }
       ],
       "lema": "¿CUÁNTOS ACERTAMOS HOY?"
-    }
+    },
+    "cuotas_revisadas": "2026-12-12T10:34"
   },
   {
     "id": "2026-12-12-loca-th-1220-lista-ambos",
