@@ -8685,6 +8685,57 @@
       "telegram"
     ],
     "enviado": "2026-12-12T17:04",
-    "mensaje_id": 842
+    "mensaje_id": 842,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
+    "id": "2026-12-12-verde-auto-2026-12-12-loca-th-noche-2230-duelo",
+    "fecha": "2026-12-12T17:38",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Said El Mala: 3+ tiros\n✅ Brajan Gruda: 2+ tiros\n\n📈 Cuota @2,38 aprox.\n\n¿Quién la llevaba? 👇💚",
+    "foto": "publicaciones/media/2026-12-12-verde-auto-2026-12-12-loca-th-noche-2230-duelo.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-12-loca-th-noche-2230-duelo",
+    "solo_en": [
+      "threads"
+    ],
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18122899531770767",
+      "threads_enlace": "18100182515703898"
+    }
+  },
+  {
+    "id": "2026-12-12-verde-auto-2026-12-12-loca-th-1240-duelo",
+    "fecha": "2026-12-12T17:38",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Mikey Moore: 2+ tiros\n✅ Brajan Gruda: 2+ tiros\n\n📈 Cuota @2,11 aprox.",
+    "foto": "publicaciones/media/2026-12-12-verde-auto-2026-12-12-loca-th-1240-duelo.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-12-loca-th-1240-duelo",
+    "solo_en": [
+      "threads"
+    ],
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18582551647075539",
+      "threads_enlace": "18110700908639980"
+    }
   }
 ]

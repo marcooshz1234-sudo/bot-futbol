@@ -7423,31 +7423,175 @@
    }
   },
   "1550233": {
-   "hora": "2026-12-12T17:29:25.029449+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-12T17:38:16.931652+01:00",
+   "xi": [
+    "W. Falcone",
+    "Danilo Veiga",
+    "J. Siebert",
+    "Tiago Gabriel",
+    "A. Gallo",
+    "L. Coulibaly",
+    "O. Ngom",
+    "Y. Maleh",
+    "K. N’Dri",
+    "W. Geubbels",
+    "Joël Monteiro",
+    "A. Murić",
+    "I. Van der Brempt",
+    "J. Idzes",
+    "D. Ćaleta-Car",
+    "Rafael Obrador",
+    "I. Sulemana",
+    "N. Matić",
+    "K. Thorstvedt",
+    "D. Berardi",
+    "S. Esposito",
+    "A. Laurienté"
+   ],
+   "banquillo": [
+    "M. Bleve",
+    "A. Borbei",
+    "A. Ahmed Fatah",
+    "A. Dembélé",
+    "Paco Esteban",
+    "S. Fofana",
+    "Olaf Gorter",
+    "G. Jean",
+    "M. Kaba",
+    "C. Ndaba",
+    "E. Scott",
+    "N. Štulić",
+    "S. Cinquegrano",
+    "J. Doig",
+    "B. Domínguez",
+    "A. Ghion",
+    "G. Kulla",
+    "L. Lipani",
+    "L. Nyarko",
+    "C. Odenthal",
+    "E. Pieragnolo",
+    "G. Satalino",
+    "L. Skjellerup",
+    "C. Volpato",
+    "S. Walukiewicz",
+    "Fali Candé",
+    "D. Bakola"
+   ],
+   "equipos": {
+    "867": [
+     {
+      "n": "W. Falcone",
+      "pos": "G"
+     },
+     {
+      "n": "Danilo Veiga",
+      "pos": "D"
+     },
+     {
+      "n": "J. Siebert",
+      "pos": "D"
+     },
+     {
+      "n": "Tiago Gabriel",
+      "pos": "D"
+     },
+     {
+      "n": "A. Gallo",
+      "pos": "D"
+     },
+     {
+      "n": "L. Coulibaly",
+      "pos": "M"
+     },
+     {
+      "n": "O. Ngom",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Maleh",
+      "pos": "M"
+     },
+     {
+      "n": "K. N’Dri",
+      "pos": "F"
+     },
+     {
+      "n": "W. Geubbels",
+      "pos": "F"
+     },
+     {
+      "n": "Joël Monteiro",
+      "pos": "F"
+     }
+    ],
+    "488": [
+     {
+      "n": "A. Murić",
+      "pos": "G"
+     },
+     {
+      "n": "I. Van der Brempt",
+      "pos": "D"
+     },
+     {
+      "n": "J. Idzes",
+      "pos": "D"
+     },
+     {
+      "n": "D. Ćaleta-Car",
+      "pos": "D"
+     },
+     {
+      "n": "Rafael Obrador",
+      "pos": "D"
+     },
+     {
+      "n": "I. Sulemana",
+      "pos": "M"
+     },
+     {
+      "n": "N. Matić",
+      "pos": "M"
+     },
+     {
+      "n": "K. Thorstvedt",
+      "pos": "M"
+     },
+     {
+      "n": "D. Berardi",
+      "pos": "F"
+     },
+     {
+      "n": "S. Esposito",
+      "pos": "F"
+     },
+     {
+      "n": "A. Laurienté",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1575249": {
-   "hora": "2026-12-12T17:29:25.029449+01:00",
+   "hora": "2026-12-12T17:38:16.931652+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1557515": {
-   "hora": "2026-12-12T17:29:25.029449+01:00",
+   "hora": "2026-12-12T17:38:16.931652+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1570489": {
-   "hora": "2026-12-12T17:29:25.029449+01:00",
+   "hora": "2026-12-12T17:38:16.931652+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1570067": {
-   "hora": "2026-12-12T17:29:25.029449+01:00",
+   "hora": "2026-12-12T17:38:16.931652+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
