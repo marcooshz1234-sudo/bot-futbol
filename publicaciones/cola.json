@@ -8747,6 +8747,15 @@
     "directo": true,
     "facebook": "foto",
     "resultado": "verde",
-    "verde_de": "2026-12-12-escalera"
+    "verde_de": "2026-12-12-escalera",
+    "enviado": "2026-12-12T17:43",
+    "mensaje_id": 843,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "17961983778337873"
+    }
   }
 ]
