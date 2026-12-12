@@ -32173,7 +32173,7 @@
       "1557510|Both Teams Score|Yes"
     ],
     "cuotas": [
-      1.5,
+      1.53,
       1.8,
       1.57,
       1.75,
@@ -32189,7 +32189,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-12T20:09"
   },
   {
     "id": "2026-12-13-loca-th-noche-2200-duelo",
