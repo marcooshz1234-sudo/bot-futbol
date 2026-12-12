@@ -1,10 +1,10 @@
 # Pergolettese – Desenzano Calvina
 **Serie C** · Girone A - 18 · 13/12/2026 14:30 (hora España) · Giuseppe Voltini
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:37_
+_Actualizadas: 12/12 06:28_
 
 - **1X2:** 1 **2.15**  ·  X **3.10**  ·  2 **3.00**
 - **Doble oportunidad:** 1X **1.30**  ·  12 **1.28**  ·  X2 **1.57**

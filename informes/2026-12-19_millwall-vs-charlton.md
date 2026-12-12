@@ -1,7 +1,7 @@
 # Millwall – Charlton
 **Championship** · Regular Season - 22 · 19/12/2026 13:30 (hora España) · The Den
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

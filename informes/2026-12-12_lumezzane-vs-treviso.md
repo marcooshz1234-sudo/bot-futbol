@@ -1,15 +1,16 @@
 # Lumezzane – Treviso
 **Serie C** · Girone A - 18 · 12/12/2026 14:30 (hora España) · Tullio Saleri
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:36_
+_Actualizadas: 12/12 06:27_
 
 - **1X2:** 1 **3.10**  ·  X **3.10**  ·  2 **2.15**
 - **Doble oportunidad:** 1X **1.57**  ·  12 **1.28**  ·  X2 **1.28**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
+    - 0,5: más **1.06** · menos **8.00**
     - 1,5: más **1.28** · menos **3.50**
     - 2,5: más **2.00** · menos **1.80**
     - 3,5: más **3.40** · menos **1.30**
@@ -28,6 +29,7 @@ _Actualizadas: 11/12 23:36_
     - 2,5: más **4.50** · menos **1.17**
     - 3,5: más **9.00** · menos **1.04**
 - **Córners más/menos:**
+    - 9: más **1.90** · menos **1.90**
     - 9,5: más **2.10** · menos **1.67**
 - **1X2 descanso:** 1 **3.60**  ·  X **2.10**  ·  2 **2.75**
 - **Goals Over/Under - Second Half:**
@@ -42,6 +44,7 @@ _Actualizadas: 11/12 23:36_
 - **Win Both Halves:** 1 **11.00**  ·  2 **8.00**
 - **Results/Both Teams Score:** Home/Yes **6.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.50**  ·  Home/No **5.50**  ·  Draw/No **9.50**  ·  Away/No **3.75**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.38**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.20**  ·  Menos de 4 **2.38**
 
 ## Estadísticas de equipo
 | | Lumezzane (total) | Lumezzane en casa | Treviso (total) | Treviso fuera |

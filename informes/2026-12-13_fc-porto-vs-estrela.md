@@ -1,10 +1,10 @@
 # FC Porto – Estrela
 **Primeira Liga** · Regular Season - 14 · 13/12/2026 21:30 (hora España) · Estádio do Dragão
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:38_
+_Actualizadas: 12/12 06:29_
 
 - **1X2:** 1 **1.17**  ·  X **6.50**  ·  2 **17.00**
 - **Doble oportunidad:** 1X **1.02**  ·  12 **1.11**  ·  X2 **5.00**

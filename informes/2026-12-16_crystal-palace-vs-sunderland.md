@@ -1,7 +1,7 @@
 # Crystal Palace – Sunderland
 **Carabao Cup** · Quarter-finals · 16/12/2026 20:30 (hora España) · Selhurst Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
 _Actualizadas: 11/12 16:49_

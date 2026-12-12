@@ -1,10 +1,10 @@
 # Sporting CP B – Academica
 **Segunda Liga** · Regular Season - 14 · 13/12/2026 12:00 (hora España) · CGD Stadium Aurelio Pereira
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:37_
+_Actualizadas: 12/12 06:28_
 
 - **1X2:** 1 **1.95**  ·  X **3.20**  ·  2 **3.60**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.33**  ·  X2 **1.73**
@@ -31,8 +31,8 @@ _Actualizadas: 11/12 23:37_
     - 2,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
     - 9: más **1.80** · menos **2.00**
-    - 9,5: más **2.00** · menos **1.73**
-- **Córners 1X2:** 1 **1.62**  ·  X **8.00**  ·  2 **2.75**
+    - 9,5: más **1.88** · menos **1.92**
+- **Córners 1X2:** 1 **1.62**  ·  X **8.00**  ·  2 **2.62**
 - **1X2 descanso:** 1 **2.62**  ·  X **2.20**  ·  2 **4.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -50,7 +50,8 @@ _Actualizadas: 11/12 23:37_
     - 5,5: más **2.10** · menos **1.67**
 - **Away Corners Over/Under:**
     - 3,5: más **1.73** · menos **2.00**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
+    - 4,5: más **2.20** · menos **1.62**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
 
 ## Estadísticas de equipo
 | | Sporting CP B (total) | Sporting CP B en casa | Academica (total) | Academica fuera |

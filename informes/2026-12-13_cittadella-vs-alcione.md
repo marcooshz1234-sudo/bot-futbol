@@ -1,10 +1,10 @@
 # Cittadella – Alcione
 **Serie C** · Girone A - 18 · 13/12/2026 14:30 (hora España) · Stadio Pier Cesare Tombolato
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:37_
+_Actualizadas: 12/12 06:28_
 
 - **1X2:** 1 **1.53**  ·  X **3.70**  ·  2 **5.25**
 - **Doble oportunidad:** 1X **1.11**  ·  12 **1.22**  ·  X2 **2.25**

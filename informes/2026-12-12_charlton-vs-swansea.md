@@ -1,10 +1,10 @@
 # Charlton – Swansea
 **Championship** · Regular Season - 21 · 12/12/2026 16:00 (hora España) · The Valley
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:36_
+_Actualizadas: 12/12 06:27_
 
 - **1X2:** 1 **3.20**  ·  X **3.40**  ·  2 **2.20**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.30**  ·  X2 **1.36**

@@ -1,10 +1,10 @@
 # Feirense – União de Leiria
 **Segunda Liga** · Regular Season - 14 · 12/12/2026 12:00 (hora España) · Estádio Marcolino de Castro
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:35_
+_Actualizadas: 12/12 06:27_
 
 - **1X2:** 1 **3.20**  ·  X **3.20**  ·  2 **2.05**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.33**  ·  X2 **1.33**

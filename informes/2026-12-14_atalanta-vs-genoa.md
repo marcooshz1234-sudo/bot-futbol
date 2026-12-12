@@ -1,13 +1,13 @@
 # Atalanta – Genoa
 **Serie A** · Regular Season - 15 · 14/12/2026 18:30 (hora España) · New Balance Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:38_
+_Actualizadas: 12/12 06:29_
 
 - **1X2:** 1 **1.85**  ·  X **3.80**  ·  2 **4.00**
-- **Doble oportunidad:** 1X **1.18**  ·  12 **1.25**  ·  X2 **2.00**
+- **Doble oportunidad:** 1X **1.22**  ·  12 **1.25**  ·  X2 **1.91**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
@@ -63,7 +63,7 @@ _Actualizadas: 11/12 23:38_
     - 28,5: más **1.83** · menos **1.83**
     - 29,5: más **1.91** · menos **1.80**
 - **Shots.1x2:** 1 **1.30**  ·  X **17.00**  ·  2 **3.40**
-- **Away Player Shots On Target Total:** Javison Idele **21.00**  ·  Giacomo Raspadori **13.00**  ·  Leo Ostigard **15.00**  ·  Mikael Egill Ellertsson **41.00**  ·  Mario Mitaj **41.00**  ·  Sebastian Otoa **17.00**  ·  Franck Kessie **34.00**  ·  Hamed Traore **51.00**  ·  Milutin Osmajic **15.00**  ·  Robinho Junior **51.00**  ·  Alexsandro Amorim **51.00**  ·  Cody Drameh **41.00**  ·  Elias Havel **19.00**  ·  Johan Vasquez **21.00**  ·  Giorgio Scalvini **13.00**  ·  Jacopo Mirra **15.00**  ·  Matteo Plaia **15.00**  ·  Samuel Wiafe **26.00**  ·  Mamedi Doucoure **29.00**  ·  Gael Lafont **51.00**  ·  Lukas Klisys **26.00**  ·  David Puczka **51.00**  ·  Franz-Ethan Meichtry **51.00**  ·  Marcelo Vaz **51.00**  ·  Digne Pounga **34.00**  ·  Vitinha Oliveira **12.00**  ·  Jonathan Rowe **19.00**  ·  Nicola Zalewski **29.00**  ·  Stephan El Shaarawy **41.00**  ·  Tommaso Baldanzi **41.00**  ·  Djibril Sow **21.00**  ·  Eljif Elmas **29.00**  ·  Gianluca Gaetano **41.00**  ·  Alessandro Marcandalli **21.00**  ·  Charles De Ketelaere **8.50**  ·  Davide Zappacosta **67.00**  ·  Lazar Samardzic **34.00**  ·  Mario Pasalic **21.00**  ·  Morten Frendrup **67.00**  ·  Raoul Bellanova **23.00**  ·  Sead Kolasinac **41.00**  ·  Stefano Sabelli **101.00**  ·  Junior Messias **19.00**  ·  Lorenzo Bernasconi **23.00**  ·  Ederson Silva **41.00**  ·  Kamaldeen Sulemana **26.00**  ·  Kingsley Ehizibue **81.00**  ·  Nikola Krstovic **6.50**  ·  Thomas Kristensen **15.00**  ·  Lorenzo Venturino **41.00**  ·  Gianluca Scamacca **8.50**  ·  Relja Obric **12.00**
+- **Away Player Shots On Target Total:** Javison Idele **21.00**  ·  Giacomo Raspadori **13.00**  ·  Leo Ostigard **13.00**  ·  Mikael Egill Ellertsson **41.00**  ·  Mario Mitaj **34.00**  ·  Sebastian Otoa **17.00**  ·  Franck Kessie **41.00**  ·  Hamed Traore **51.00**  ·  Milutin Osmajic **13.00**  ·  Robinho Junior **51.00**  ·  Alexsandro Amorim **51.00**  ·  Cody Drameh **41.00**  ·  Elias Havel **17.00**  ·  Johan Vasquez **17.00**  ·  Giorgio Scalvini **13.00**  ·  Jacopo Mirra **15.00**  ·  Matteo Plaia **15.00**  ·  Samuel Wiafe **26.00**  ·  Mamedi Doucoure **26.00**  ·  Gael Lafont **41.00**  ·  Lukas Klisys **23.00**  ·  David Puczka **51.00**  ·  Franz-Ethan Meichtry **51.00**  ·  Marcelo Vaz **51.00**  ·  Digne Pounga **41.00**  ·  Vitinha Oliveira **12.00**  ·  Jonathan Rowe **19.00**  ·  Nicola Zalewski **29.00**  ·  Stephan El Shaarawy **41.00**  ·  Tommaso Baldanzi **41.00**  ·  Djibril Sow **21.00**  ·  Eljif Elmas **29.00**  ·  Gianluca Gaetano **41.00**  ·  Alessandro Marcandalli **21.00**  ·  Charles De Ketelaere **9.00**  ·  Davide Zappacosta **67.00**  ·  Lazar Samardzic **34.00**  ·  Mario Pasalic **21.00**  ·  Morten Frendrup **51.00**  ·  Odilon Kossounou **23.00**  ·  Raoul Bellanova **23.00**  ·  Sead Kolasinac **41.00**  ·  Stefano Sabelli **101.00**  ·  Junior Messias **19.00**  ·  Lorenzo Bernasconi **23.00**  ·  Ederson Silva **41.00**  ·  Kamaldeen Sulemana **26.00**  ·  Kingsley Ehizibue **81.00**  ·  Nikola Krstovic **6.50**  ·  Thomas Kristensen **15.00**  ·  Lorenzo Venturino **41.00**  ·  Gianluca Scamacca **8.50**  ·  Relja Obric **12.00**
 - **Away Player Shots Total:**
     - 11,5: más **1.80** · menos **1.91**
     - 12,5: más **2.00** · menos **1.73**

@@ -1,10 +1,10 @@
 # Novara – Union Brescia
 **Serie C** · Girone A - 18 · 13/12/2026 14:30 (hora España) · Stadio Silvio Piola
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:37_
+_Actualizadas: 12/12 06:28_
 
 - **1X2:** 1 **4.33**  ·  X **3.50**  ·  2 **1.67**
 - **Doble oportunidad:** 1X **2.00**  ·  12 **1.22**  ·  X2 **1.14**

@@ -1,10 +1,10 @@
 # Renate – PRO Vercelli
 **Serie C** · Girone A - 18 · 12/12/2026 17:30 (hora España) · Mino Favini
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:36_
+_Actualizadas: 12/12 06:27_
 
 - **1X2:** 1 **1.65**  ·  X **3.50**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.22**  ·  X2 **2.10**

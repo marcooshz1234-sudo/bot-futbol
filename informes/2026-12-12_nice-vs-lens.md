@@ -1,10 +1,10 @@
 # Nice – Lens
 **Ligue 1** · Regular Season - 14 · 12/12/2026 20:45 (hora España) · Allianz Riviera
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:36_
+_Actualizadas: 12/12 06:28_
 
 - **1X2:** 1 **2.30**  ·  X **3.70**  ·  2 **2.88**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.57**
@@ -30,6 +30,7 @@ _Actualizadas: 11/12 23:36_
     - 2,5: más **5.00** · menos **1.17**
     - 3,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
+    - 9,5: más **1.80** · menos **2.00**
     - 10: más **1.85** · menos **1.95**
     - 10,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **2.05**  ·  X **8.00**  ·  2 **1.95**
@@ -51,8 +52,8 @@ _Actualizadas: 11/12 23:36_
 - **Home Corners Over/Under:**
     - 4,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
-    - 4,5: más **1.67** · menos **2.10**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.82**  ·  Menos de 4.5 **1.98**
+    - 4,5: más **1.80** · menos **1.91**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.95**  ·  Menos de 4.5 **1.85**
 - **Home Team Total Cards:**
     - 1,5: más **1.80** · menos **1.91**
 - **Away Team Total Cards:**
@@ -130,7 +131,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Nice:** L. Abergel (baja, Knee Injury - ACL); M. Bombito (baja, Leg Injury); S. Diop (baja, Ankle Injury); A. Mendy (baja, Knee Injury - ACL)
-**Lens:** O. Edouard (baja, Groin Injury); M. Nawrocki (baja, Knee Injury - ACL); J. Chavez (duda, Personal Reasons); J. Todibo (duda, Injury)
+**Lens:** J. Chavez (baja, Personal Reasons); O. Edouard (baja, Groin Injury); T. Hazard (baja, Inactive); J. Kadile (baja, Inactive); M. Nawrocki (baja, Knee Injury - ACL)
 
 ## Enfrentamientos directos recientes
 - 2026-05-22 · Coupe de France: Lens 3-1 Nice

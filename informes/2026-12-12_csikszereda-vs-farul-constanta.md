@@ -1,19 +1,19 @@
 # Csikszereda – Farul Constanta
 **Liga I** · Regular Season - 19 · 12/12/2026 13:30 (hora España) · Stadionul Municipal
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:36_
+_Actualizadas: 12/12 06:27_
 
 - **1X2:** 1 **3.70**  ·  X **3.50**  ·  2 **1.85**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.25**  ·  X2 **1.25**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **12.00**
+    - 0,5: más **1.05** · menos **11.00**
     - 1,5: más **1.25** · menos **3.75**
     - 2,5: más **1.85** · menos **1.95**
-    - 3,5: más **3.00** · menos **1.36**
+    - 3,5: más **3.25** · menos **1.33**
     - 4,5: más **6.00** · menos **1.12**
     - 5,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
@@ -31,8 +31,8 @@ _Actualizadas: 11/12 23:36_
     - 3,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
     - 9: más **1.80** · menos **2.00**
-    - 9,5: más **2.00** · menos **1.73**
-- **Córners 1X2:** 1 **3.00**  ·  X **8.00**  ·  2 **1.53**
+    - 9,5: más **1.83** · menos **1.83**
+- **Córners 1X2:** 1 **2.50**  ·  X **8.00**  ·  2 **1.67**
 - **1X2 descanso:** 1 **4.33**  ·  X **2.25**  ·  2 **2.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -48,9 +48,10 @@ _Actualizadas: 11/12 23:36_
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.50**
 - **Home Corners Over/Under:**
     - 3,5: más **1.80** · menos **1.91**
+    - 4,5: más **2.20** · menos **1.62**
 - **Away Corners Over/Under:**
-    - 5,5: más **2.00** · menos **1.73**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.72**  ·  Menos de 4 **2.08**
+    - 5,5: más **2.10** · menos **1.67**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
 
 ## Estadísticas de equipo
 | | Csikszereda (total) | Csikszereda en casa | Farul Constanta (total) | Farul Constanta fuera |

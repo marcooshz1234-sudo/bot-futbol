@@ -1,10 +1,10 @@
 # Espanyol – Celta Vigo
 **LaLiga** · Regular Season - 16 · 14/12/2026 21:00 (hora España) · RCDE Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:38_
+_Actualizadas: 12/12 06:29_
 
 - **1X2:** 1 **2.55**  ·  X **3.20**  ·  2 **2.88**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.36**  ·  X2 **1.50**
@@ -118,7 +118,8 @@ _Actualizadas: 11/12 23:38_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Espanyol:** A. Calatrava (baja, Knee Injury - ACL); O. El Hilali (baja, Red Card); K. Garcia (baja, Hamstring Injury); U. Gonzalez (baja, Injury); G. Moscardo (baja, Knee Injury - ACL); R. Fernandez (duda, Knee Injury); R. Hinojo (duda, Groin Injury)
+**Celta Vigo:** I. Aspas (baja, Muscle Injury); A. Nunez (baja, Surgery); S. Caceres (duda, Hamstring Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-02-14 · La Liga: Espanyol 2-2 Celta Vigo

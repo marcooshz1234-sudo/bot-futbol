@@ -1,1 +1,167 @@
-{}
+{
+ "1654361": {
+  "local": {
+   "nombre": "Europa Fc",
+   "nivel": 3,
+   "liga": "Primera División RFEF - Group 2",
+   "ultimos": [
+    "V",
+    "E",
+    "D",
+    "V",
+    "D",
+    "V"
+   ]
+  },
+  "visitante": {
+   "nombre": "Malaga",
+   "nivel": 1,
+   "liga": "La Liga",
+   "ultimos": [
+    "D",
+    "V",
+    "D",
+    "D",
+    "D",
+    "D"
+   ]
+  },
+  "sede": "Nou Sardenya Municipal Stadium",
+  "estadio_local": "Camp Municipal de Futbol Nou Sardenya",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 0
+ },
+ "1654362": {
+  "local": {
+   "nombre": "Zamora",
+   "nivel": 3,
+   "liga": "Primera División RFEF - Group 1",
+   "ultimos": [
+    "V",
+    "V",
+    "V",
+    "D",
+    "E",
+    "D"
+   ]
+  },
+  "visitante": {
+   "nombre": "Real Betis",
+   "nivel": 1,
+   "liga": "La Liga",
+   "ultimos": [
+    "E",
+    "V",
+    "V",
+    "D",
+    "V",
+    "E"
+   ]
+  },
+  "sede": "Estadio Ruta de la Plata",
+  "estadio_local": "Estadio Ruta de la Plata",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 0
+ },
+ "1654365": {
+  "local": {
+   "nombre": "Zaragoza",
+   "nivel": 3,
+   "liga": "Primera División RFEF - Group 2",
+   "ultimos": [
+    "V",
+    "V",
+    "E",
+    "V",
+    "V",
+    "V"
+   ]
+  },
+  "visitante": {
+   "nombre": "Barcelona",
+   "nivel": 1,
+   "liga": "La Liga",
+   "ultimos": [
+    "V",
+    "V",
+    "V",
+    "V",
+    "V",
+    "V"
+   ]
+  },
+  "sede": "Ibercaja Estadio",
+  "estadio_local": "Estadio de la Romareda",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 0
+ },
+ "1654364": {
+  "local": {
+   "nombre": "FC Cartagena",
+   "nivel": 3,
+   "liga": "Primera División RFEF - Group 2",
+   "ultimos": [
+    "V",
+    "V",
+    "V",
+    "V",
+    "V",
+    "V"
+   ]
+  },
+  "visitante": {
+   "nombre": "Sevilla",
+   "nivel": 1,
+   "liga": "La Liga",
+   "ultimos": [
+    "E",
+    "V",
+    "V",
+    "V",
+    "E",
+    "E"
+   ]
+  },
+  "sede": "Estadio Municipal Cartagonova",
+  "estadio_local": "Estadio Municipal Cartagonova",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 0
+ },
+ "1654363": {
+  "local": {
+   "nombre": "Antequera",
+   "nivel": 3,
+   "liga": "Primera División RFEF - Group 2",
+   "ultimos": [
+    "D",
+    "V",
+    "V",
+    "V",
+    "D",
+    "V"
+   ]
+  },
+  "visitante": {
+   "nombre": "Villarreal",
+   "nivel": 1,
+   "liga": "La Liga",
+   "ultimos": [
+    "V",
+    "V",
+    "V",
+    "V",
+    "V",
+    "D"
+   ]
+  },
+  "sede": null,
+  "estadio_local": "Estadio El Maulí",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 0
+ }
+}

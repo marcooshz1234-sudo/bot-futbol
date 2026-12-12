@@ -1,13 +1,13 @@
 # Rapid – Uta Arad
 **Liga I** · Regular Season - 19 · 13/12/2026 19:30 (hora España) · Superbet Arena - Giulesti
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:38_
+_Actualizadas: 12/12 06:29_
 
 - **1X2:** 1 **1.75**  ·  X **3.50**  ·  2 **4.33**
-- **Doble oportunidad:** 1X **1.18**  ·  12 **1.28**  ·  X2 **2.10**
+- **Doble oportunidad:** 1X **1.20**  ·  12 **1.28**  ·  X2 **2.00**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
     - 0,5: más **1.05** · menos **11.00**
@@ -26,12 +26,13 @@ _Actualizadas: 11/12 23:38_
     - 3,5: más **9.00** · menos **1.07**
 - **Goles del visitante:**
     - 0,5: más **1.53** · menos **2.38**
-    - 1,5: más **3.75** · menos **1.25**
+    - 1,5: más **3.50** · menos **1.28**
     - 2,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
-    - 10: más **1.88** · menos **1.92**
+    - 9,5: más **1.73** · menos **2.00**
+    - 10: más **1.98** · menos **1.82**
     - 10,5: más **2.10** · menos **1.67**
-- **Córners 1X2:** 1 **1.40**  ·  X **9.00**  ·  2 **3.40**
+- **Córners 1X2:** 1 **1.44**  ·  X **9.00**  ·  2 **3.25**
 - **1X2 descanso:** 1 **2.38**  ·  X **2.25**  ·  2 **4.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -46,10 +47,10 @@ _Actualizadas: 11/12 23:38_
 - **Results/Both Teams Score:** Home/Yes **3.75**  ·  Draw/Yes **4.75**  ·  Away/Yes **8.50**  ·  Home/No **3.00**  ·  Draw/No **10.00**  ·  Away/No **8.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.38**
 - **Home Corners Over/Under:**
-    - 5,5: más **1.67** · menos **2.10**
+    - 5,5: más **1.73** · menos **2.00**
 - **Away Corners Over/Under:**
     - 3,5: más **1.73** · menos **2.00**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.95**  ·  Más de 4.5 **1.82**  ·  Menos de 4.5 **1.98**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.75**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.88**  ·  Menos de 4.5 **1.92**
 
 ## Estadísticas de equipo
 | | Rapid (total) | Rapid en casa | Uta Arad (total) | Uta Arad fuera |

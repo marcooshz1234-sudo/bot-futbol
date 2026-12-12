@@ -1,16 +1,16 @@
 # Albinoleffe – Lecco
 **Serie C** · Girone A - 18 · 12/12/2026 17:30 (hora España) · AlbinoLeffe
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 11/12 23:40._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 06:31._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:36_
+_Actualizadas: 12/12 06:27_
 
 - **1X2:** 1 **2.45**  ·  X **3.10**  ·  2 **2.60**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.44**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.91**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **9.00**
+    - 0,5: más **1.06** · menos **8.00**
     - 1,5: más **1.30** · menos **3.40**
     - 2,5: más **2.05** · menos **1.75**
     - 3,5: más **3.50** · menos **1.28**
