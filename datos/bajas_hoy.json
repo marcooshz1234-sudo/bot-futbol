@@ -28107,9 +28107,74 @@
     "tipo": "Questionable",
     "motivo": "Illness"
    }
-  ]
+  ],
+  "1570491": [
+   {
+    "equipo": 548,
+    "jugador": "A. Barrenetxea",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 548,
+    "jugador": "A. Odriozola",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 548,
+    "jugador": "I. Zubeldia",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 546,
+    "jugador": "A. Abqar",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 546,
+    "jugador": "S. Boselli",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card"
+   },
+   {
+    "equipo": 546,
+    "jugador": "D. Carvajal",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 546,
+    "jugador": "D. Dakonam",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 546,
+    "jugador": "K. Femenia",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 546,
+    "jugador": "Juanmi",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 546,
+    "jugador": "C. Uche",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   }
+  ],
+  "1573666": [],
+  "1570060": [],
+  "1570066": []
  },
- "ultima": "2026-12-12T12:24:37.479950+01:00",
+ "ultima": "2026-12-12T12:56:58.077354+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
