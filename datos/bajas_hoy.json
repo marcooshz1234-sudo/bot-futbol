@@ -26117,6 +26117,12 @@
   "1563333": [
    {
     "equipo": 48,
+    "jugador": "E. Álvarez",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 48,
     "jugador": "K. Lamadrid",
     "tipo": "Missing Fixture",
     "motivo": "Jumpers Knee"
@@ -27762,9 +27768,35 @@
     "tipo": "Questionable",
     "motivo": "Illness"
    }
+  ],
+  "1575252": [
+   {
+    "equipo": 164,
+    "jugador": "D. Kohr",
+    "tipo": "Missing Fixture",
+    "motivo": "Foot Injury"
+   },
+   {
+    "equipo": 164,
+    "jugador": "K. Potulski",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury"
+   },
+   {
+    "equipo": 164,
+    "jugador": "Silas",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Shinbone"
+   },
+   {
+    "equipo": 160,
+    "jugador": "D. Scherhant",
+    "tipo": "Missing Fixture",
+    "motivo": "Toe Injury"
+   }
   ]
  },
- "ultima": "2026-12-12T09:06:26.584894+01:00",
+ "ultima": "2026-12-12T09:39:06.541791+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
