@@ -95,7 +95,7 @@
    "justa": 2.04,
    "ev": 0.076,
    "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 2.3
   },
   {
    "local": "Deportivo Alavés W",
@@ -106,7 +106,7 @@
    "justa": 1.98,
    "ev": 0.058,
    "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 2.3
   },
   {
    "local": "PEC Zwolle",
@@ -117,7 +117,7 @@
    "justa": 2.09,
    "ev": 0.005,
    "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 2.3
   },
   {
    "local": "Madrid CFF W",
@@ -128,7 +128,7 @@
    "justa": 2.21,
    "ev": -0.006,
    "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 2.3
   },
   {
    "local": "Preston",
@@ -139,7 +139,7 @@
    "justa": 1.82,
    "ev": -0.013,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Corvinul Hunedoara",
@@ -150,7 +150,7 @@
    "justa": 2.19,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 2.3
   },
   {
    "local": "Ospitaletto",
@@ -161,7 +161,7 @@
    "justa": 2.14,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 2.3
   },
   {
    "local": "Renate",
@@ -172,11 +172,11 @@
    "justa": 2.14,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 2.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-12T01:30",
+  "hora": "2026-12-12T01:52",
   "revisadas": 0,
   "mejor": null
  },
