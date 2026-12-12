@@ -30363,11 +30363,11 @@
     ],
     "cuotas": [
       1.57,
-      1.67,
+      1.62,
       1.62,
       1.67,
       1.73,
-      1.73,
+      1.67,
       1.67
     ],
     "solo_en": [
@@ -30379,7 +30379,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-12T11:33"
   },
   {
     "id": "2026-12-12-pick-seguro-4",
