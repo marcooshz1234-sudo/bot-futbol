@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-12",
- "generado": "2026-12-12T03:47+01:00",
+ "generado": "2026-12-12T04:17+01:00",
  "rango": [
   "2026-12-12",
   "2026-12-15"
@@ -1944,19 +1944,9 @@
      "nota": 0.8308318393181292,
      "partido": "Stade Brestois 29–Estac Troyes",
      "hora": "2026-12-12T20:45"
-    },
-    {
-     "sel": "1552848|To Win Either Half|Home",
-     "texto": "Stade Brestois 29 gana alguna de las dos partes",
-     "cuota": 1.4,
-     "p": 0.733,
-     "dato": "Stade Brestois 29: VVDVD en sus últimos 5",
-     "nota": 0.7257892568495635,
-     "partido": "Stade Brestois 29–Estac Troyes",
-     "hora": "2026-12-12T20:45"
     }
    ],
-   "cuota": 2.82
+   "cuota": 2.02
   },
   {
    "equipo": "Estac Troyes",
@@ -2130,6 +2120,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/542.png"
     },
     {
+     "sel": "1550228|Player Fouls Committed|Kike Perez - 2",
+     "texto": "Kike Perez: comete 2+ faltas",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 2,20 por 90' (2-2-2-2-2-2)",
+     "nota": 1.0015999999999998,
+     "equipo": "Venezia",
+     "lado": "V",
+     "partido": "Cagliari–Venezia",
+     "hora": "2026-12-12T15:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/490.png",
+     "logo_v": "https://media.api-sports.io/football/teams/517.png"
+    },
+    {
      "sel": "1575250|Away Player Shots Total|Over 11.5",
      "texto": "FC Augsburg: más de 11,5 remates",
      "cuota": 1.73,
@@ -2264,21 +2269,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/49.png"
     },
     {
-     "sel": "1552848|Home Player Shots|Raphael Le Guen - 1",
-     "texto": "Raphael Le Guen: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,80 por 90' (3-2-2-1-1)",
-     "nota": 0.976,
-     "equipo": "Stade Brestois 29",
-     "lado": "L",
-     "partido": "Stade Brestois 29–Estac Troyes",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/106.png",
-     "logo_v": "https://media.api-sports.io/football/teams/110.png"
-    },
-    {
      "sel": "1550229|Player Fouls Committed|Jacobo Ramon - 1",
      "texto": "Jacobo Ramon: comete 1+ falta",
      "cuota": 1.44,
@@ -2309,21 +2299,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
     },
     {
-     "sel": "1570484|Home Team Total Cards|Over 1.5",
-     "texto": "Real Betis ve más de 1,5 tarjetas",
-     "cuota": 1.53,
-     "p": 0.723,
-     "dato": "Real Betis ve 2,7 amarillas por partido",
-     "nota": 0.7697598012532747,
-     "partido": "Real Betis–Racing Santander",
-     "hora": "2026-12-12T21:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/543.png",
-     "logo_v": "https://media.api-sports.io/football/teams/4665.png"
+     "sel": "1552848|ShotOnTarget 1x2|Home",
+     "texto": "Stade Brestois 29 remata más a puerta",
+     "cuota": 1.44,
+     "p": 0.781,
+     "dato": "5,7 remates a puerta de Stade Brestois 29 contra 2,9 del rival",
+     "nota": 0.8308318393181292,
+     "partido": "Stade Brestois 29–Estac Troyes",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/106.png",
+     "logo_v": "https://media.api-sports.io/football/teams/110.png"
     }
    ],
-   "cuota": 308.35,
-   "prob": 0.06
+   "cuota": 298.5,
+   "prob": 0.064
   },
   {
    "patas": [
@@ -2882,6 +2872,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/182.png"
     },
     {
+     "sel": "1575254|Player Fouls Committed|Willi Orban - 1",
+     "texto": "Willi Orban: comete 1+ falta",
+     "cuota": 1.62,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (1-2-2-1-0-2)",
+     "nota": 0.9240000000000002,
+     "equipo": "RB Leipzig",
+     "lado": "V",
+     "partido": "1. FC Köln–RB Leipzig",
+     "hora": "2026-12-12T15:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/192.png",
+     "logo_v": "https://media.api-sports.io/football/teams/173.png"
+    },
+    {
      "sel": "1557511|Player Fouls Committed|Keane Lewis-Potter - 1",
      "texto": "Keane Lewis-Potter: comete 1+ falta",
      "cuota": 1.57,
@@ -2897,19 +2902,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/55.png"
     },
     {
-     "sel": "1557513|Corners 1x2|Away",
-     "texto": "Newcastle saca más córners",
-     "cuota": 1.62,
-     "p": 0.711,
-     "dato": "5,8 córners de Newcastle contra 3,5 del rival",
-     "nota": 0.7636413873751988,
-     "partido": "Ipswich–Newcastle",
-     "hora": "2026-12-12T16:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/57.png",
-     "logo_v": "https://media.api-sports.io/football/teams/34.png"
-    },
-    {
      "sel": "1570492|Away Player Shots|Pedro Diaz - 2",
      "texto": "Pedro Diaz: 2+ remates",
      "cuota": 1.8,
@@ -2923,6 +2915,21 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/533.png",
      "logo_v": "https://media.api-sports.io/football/teams/728.png"
+    },
+    {
+     "sel": "1552852|Player Fouls Committed|Pablo Pagis - 1",
+     "texto": "Pablo Pagis: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,42 por 90' (1-2-1-1-1-1)",
+     "nota": 1.0015999999999998,
+     "equipo": "Paris FC",
+     "lado": "V",
+     "partido": "Paris Saint Germain–Paris FC",
+     "hora": "2026-12-12T17:15",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/85.png",
+     "logo_v": "https://media.api-sports.io/football/teams/114.png"
     },
     {
      "sel": "1550233|Corners 1x2|Home",
@@ -2996,36 +3003,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
     },
     {
-     "sel": "1552848|ShotOnTarget 1x2|Home",
-     "texto": "Stade Brestois 29 remata más a puerta",
-     "cuota": 1.44,
-     "p": 0.781,
-     "dato": "5,7 remates a puerta de Stade Brestois 29 contra 2,9 del rival",
-     "nota": 0.8308318393181292,
+     "sel": "1552848|Away Corners Over/Under|Over 3.5",
+     "texto": "Estac Troyes: más de 3,5 córners",
+     "cuota": 1.67,
+     "p": 0.735,
+     "dato": "Estac Troyes saca 5,2 córners y el rival concede 4,8",
+     "nota": 0.8146774454293412,
      "partido": "Stade Brestois 29–Estac Troyes",
      "hora": "2026-12-12T20:45",
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/106.png",
      "logo_v": "https://media.api-sports.io/football/teams/110.png"
-    },
-    {
-     "sel": "1570484|Home Player Shots|Marc Bartra - 1",
-     "texto": "Marc Bartra: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (3-4-1-0-1-1)",
-     "nota": 0.84,
-     "equipo": "Real Betis",
-     "lado": "L",
-     "partido": "Real Betis–Racing Santander",
-     "hora": "2026-12-12T21:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/543.png",
-     "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 420.06,
-   "prob": 0.045
+   "cuota": 501.07,
+   "prob": 0.052
   },
   {
    "clave": "todo-2026-12-12-3",
@@ -3049,19 +3041,34 @@
      "logo_v": "https://media.api-sports.io/football/teams/542.png"
     },
     {
-     "sel": "1550228|Away Player Shots|Antoine Hainaut - 1",
-     "texto": "Antoine Hainaut: 1+ remate",
-     "cuota": 1.5,
+     "sel": "1575254|Away Player Shots|Willi Orban - 1",
+     "texto": "Willi Orban: 1+ remate",
+     "cuota": 1.53,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-1-1-2-0)",
-     "nota": 0.9000000000000001,
-     "equipo": "Venezia",
+     "dato": "cumple 5/6 siendo titular · 1,18 por 90' (1-2-0-2-1-1)",
+     "nota": 0.9060000000000001,
+     "equipo": "RB Leipzig",
      "lado": "V",
-     "partido": "Cagliari–Venezia",
-     "hora": "2026-12-12T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/490.png",
-     "logo_v": "https://media.api-sports.io/football/teams/517.png"
+     "partido": "1. FC Köln–RB Leipzig",
+     "hora": "2026-12-12T15:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/192.png",
+     "logo_v": "https://media.api-sports.io/football/teams/173.png"
+    },
+    {
+     "sel": "1575250|Player Fouls Committed|Waldemar Anton - 1",
+     "texto": "Waldemar Anton: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,69 por 90' (3-1-2-2-2-0)",
+     "nota": 0.9060000000000001,
+     "equipo": "Borussia Dortmund",
+     "lado": "L",
+     "partido": "Borussia Dortmund–FC Augsburg",
+     "hora": "2026-12-12T15:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/165.png",
+     "logo_v": "https://media.api-sports.io/football/teams/170.png"
     },
     {
      "sel": "1575256|To Win Either Half|Home",
@@ -3163,18 +3170,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
-     "sel": "1575249|Away Player Shots Total|Over 14.5",
-     "texto": "Eintracht Frankfurt: más de 14,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (8-12-15-16-21-20-16-27)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
-     "hora": "2026-12-12T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/163.png",
-     "logo_v": "https://media.api-sports.io/football/teams/169.png"
+     "sel": "1552848|Home Player Shots|Raphael Le Guen - 1",
+     "texto": "Raphael Le Guen: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,80 por 90' (3-2-2-1-1)",
+     "nota": 0.976,
+     "equipo": "Stade Brestois 29",
+     "lado": "L",
+     "partido": "Stade Brestois 29–Estac Troyes",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/106.png",
+     "logo_v": "https://media.api-sports.io/football/teams/110.png"
     },
     {
      "sel": "1550229|Player Fouls Committed|Jacobo Ramon - 1",
@@ -3192,19 +3200,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/500.png"
     },
     {
-     "sel": "1552848|Away Corners Over/Under|Over 3.5",
-     "texto": "Estac Troyes: más de 3,5 córners",
-     "cuota": 1.67,
-     "p": 0.735,
-     "dato": "Estac Troyes saca 5,2 córners y el rival concede 4,8",
-     "nota": 0.8146774454293412,
-     "partido": "Stade Brestois 29–Estac Troyes",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/106.png",
-     "logo_v": "https://media.api-sports.io/football/teams/110.png"
-    },
-    {
      "sel": "1552851|Double Chance|Home/Draw",
      "texto": "Nice o empate",
      "cuota": 1.4,
@@ -3218,21 +3213,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
     },
     {
-     "sel": "1552849|Shots.1x2|Home",
-     "texto": "Le Havre remata más que el rival",
-     "cuota": 1.73,
-     "p": 0.699,
-     "dato": "15,4 remates de Le Havre contra 12,2 del rival",
-     "nota": 0.7581579455851756,
-     "partido": "Le Havre–Le Mans",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/111.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1298.png"
+     "sel": "1570484|Home Team Total Cards|Over 1.5",
+     "texto": "Real Betis ve más de 1,5 tarjetas",
+     "cuota": 1.53,
+     "p": 0.723,
+     "dato": "Real Betis ve 2,7 amarillas por partido",
+     "nota": 0.7697598012532747,
+     "partido": "Real Betis–Racing Santander",
+     "hora": "2026-12-12T21:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/543.png",
+     "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 451.2,
-   "prob": 0.029
+   "cuota": 290.03,
+   "prob": 0.041
   },
   {
    "clave": "todo-2026-12-13",
