@@ -5136,11 +5136,11 @@
     "total": 33,
     "cuentas": {
       "verde": 5,
-      "rojo": 23,
-      "pendiente": 3,
+      "rojo": 24,
+      "pendiente": 2,
       "sin_datos": 2,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 4
     },
     "combis": [
       {
@@ -5314,7 +5314,7 @@
       {
         "id": "2026-12-12-loca-th-noche-2100-x100",
         "titulo": "🤑💸 COMBI POR 51,86 🤑💸",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 51.86
       },
       {
@@ -5338,7 +5338,7 @@
       {
         "id": "2026-12-12-loca-th-noche-2330-escudos",
         "titulo": "🚨 COMBI VILLARREAL – RAYO VALLECANO 🚨",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 4.76
       }
     ],
@@ -5347,24 +5347,24 @@
       "rojo": 18,
       "total": 36
     },
-    "texto": "📊 BALANCE DEL VIERNES: 5 DE 28 EN VERDE 📊\n\n❌ 🤑 COMBI POR 107 🤑\n❌ 💰🚀 COMBI x55,24 💰🚀 · 55,24\n❌ 🎰 COMBI x749 🎰\n❌ 💰🚀 LA DE x34,45 💰🚀 · 34,45\n❌ 🧨 COMBI x557 🧨\n❌ 🤑💸 COMBI POR 84,94 🤑💸 · 84,94\n❌ 🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽\n❌ 🤑 LA CENTENARIA x102 🤑\n❌ 🎰 LA DE x76,71 🎰 · 76,71\n⏳ Auxerre marca · 1,40 · pendiente\n❌ 🎰 COMBI x55,69 🎰 · 55,69\n❌ 🧨 COMBI x241 🧨\n❌ 💶 RETO: DE 1€ A 627€ 💶\n❌ 🧨 LA LOCURA DE x409 🧨\n❌ 💶 RETO: DE 1€ A 531€ 💶\n✅ 🪜 Reto escalera · Día 1/7\n❌ 🧨 COMBI x29,88 🧨 · 29,88\n❌ Gana el Almería · 1,67\n❌ Vamos con la combi del viernes familia 🔥\n❌ 🎰 LA LOCURA DE x639 🎰\n✅ Más de 2,5 goles · 1,80\n❌ 💥 COMBI ELCHE – SEVILLA 💥 · 10,52\n❌ 🧨 LA CENTENARIA x67,27 🧨 · 67,27\n✅ Con la alineación confirmada ✅ · 1,67\n❌ 💰🚀 COMBI POR 77,30 💰🚀 · 77,30\n✅ Otro del mismo partido, también confirmado ✅ · 1,40\n❌ 🔥 COMBI ELCHE – SEVILLA 🔥 · 10,52\n❌ 🤑 COMBI x39,44 🤑 · 39,44\n❔ 🤑💸 COMBI POR 51,86 🤑💸 · 51,86 · faltan datos\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · pendiente\n❔ ⚽ AMBOS MARCAN MAÑANA ⚽ · faltan datos\n✅ 🥊 EL DUELO DE TIROS 🥊 · 2,38\n⏳ 🚨 COMBI VILLARREAL – RAYO VALLECANO 🚨 · 4,76 · pendiente\n\n✅ 5 acertadas · ❌ 23 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL VIERNES: 5 DE 29 EN VERDE 📊\n\n❌ 🤑 COMBI POR 107 🤑\n❌ 💰🚀 COMBI x55,24 💰🚀 · 55,24\n❌ 🎰 COMBI x749 🎰\n❌ 💰🚀 LA DE x34,45 💰🚀 · 34,45\n❌ 🧨 COMBI x557 🧨\n❌ 🤑💸 COMBI POR 84,94 🤑💸 · 84,94\n❌ 🏆 VIERNES | PARTIDOS DE HOY - GANADORES ⚽\n❌ 🤑 LA CENTENARIA x102 🤑\n❌ 🎰 LA DE x76,71 🎰 · 76,71\n⏳ Auxerre marca · 1,40 · pendiente\n❌ 🎰 COMBI x55,69 🎰 · 55,69\n❌ 🧨 COMBI x241 🧨\n❌ 💶 RETO: DE 1€ A 627€ 💶\n❌ 🧨 LA LOCURA DE x409 🧨\n❌ 💶 RETO: DE 1€ A 531€ 💶\n✅ 🪜 Reto escalera · Día 1/7\n❌ 🧨 COMBI x29,88 🧨 · 29,88\n❌ Gana el Almería · 1,67\n❌ Vamos con la combi del viernes familia 🔥\n❌ 🎰 LA LOCURA DE x639 🎰\n✅ Más de 2,5 goles · 1,80\n❌ 💥 COMBI ELCHE – SEVILLA 💥 · 10,52\n❌ 🧨 LA CENTENARIA x67,27 🧨 · 67,27\n✅ Con la alineación confirmada ✅ · 1,67\n❌ 💰🚀 COMBI POR 77,30 💰🚀 · 77,30\n✅ Otro del mismo partido, también confirmado ✅ · 1,40\n❌ 🔥 COMBI ELCHE – SEVILLA 🔥 · 10,52\n❌ 🤑 COMBI x39,44 🤑 · 39,44\n❌ 🤑💸 COMBI POR 51,86 🤑💸 · 51,86\n⏳ ⚽🏆 GANA Y AMBOS MARCAN ⚽🏆 · pendiente\n❔ ⚽ AMBOS MARCAN MAÑANA ⚽ · faltan datos\n✅ 🥊 EL DUELO DE TIROS 🥊 · 2,38\n❔ 🚨 COMBI VILLARREAL – RAYO VALLECANO 🚨 · 4,76 · faltan datos\n\n✅ 5 acertadas · ❌ 24 falladas · ⏳ 4 sin resolver"
   },
   "2026-12-12": {
     "dia": "2026-12-12",
     "total": 33,
     "cuentas": {
       "verde": 3,
-      "rojo": 8,
-      "pendiente": 12,
-      "sin_datos": 10,
+      "rojo": 11,
+      "pendiente": 10,
+      "sin_datos": 9,
       "no_jugo": 0,
-      "sin_resolver": 22
+      "sin_resolver": 19
     },
     "combis": [
       {
         "id": "2026-12-12-loca-th-0020-x100",
         "titulo": "🎰 COMBI POR 31,12 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 31.12
       },
       {
@@ -5376,7 +5376,7 @@
       {
         "id": "2026-12-12-loca-th-0100-lista-ambos",
         "titulo": "⚽ AMBOS MARCAN HOY ⚽",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -5412,7 +5412,7 @@
       {
         "id": "2026-12-12-loca-th-0700-lista-corners",
         "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -5424,7 +5424,7 @@
       {
         "id": "2026-12-12-ganadores-laliga",
         "titulo": "🏆 SÁBADO | LALIGA - GANADORES ⚽",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": null
       },
       {
@@ -5532,7 +5532,7 @@
       {
         "id": "2026-12-12-pick-tip-5",
         "titulo": "Villarreal marca 2 o más",
-        "estado": "pendiente",
+        "estado": "sin_datos",
         "cuota": 1.5
       },
       {
@@ -5561,10 +5561,10 @@
       }
     ],
     "picks": {
-      "verde": 22,
-      "rojo": 7,
+      "verde": 25,
+      "rojo": 9,
       "total": 107
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 3 DE 11 EN VERDE 📊\n\n❔ 🎰 COMBI POR 31,12 🎰 · 31,12 · faltan datos\n❌ 👑⚽ GANA Y AMBOS MARCAN 👑⚽\n❔ ⚽ AMBOS MARCAN HOY ⚽ · faltan datos\n✅ 🥊 EL DUELO DE TIROS 🥊 · 2,11\n❔ 🤑 LA DE x38,39 🤑 · 38,39 · faltan datos\n⏳ ⏰ TODO A LAS 20:45 ⏰ · 10,33 · pendiente\n❔ 🕵️ LA DE LOS TAPADOS 🕵️ · 12,53 · faltan datos\n❌ 💰🚀 COMBI x148 💰🚀\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n❌ 🤝 LA COMBI DE LOS EMPATES 🤝 · 48,79\n⏳ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · pendiente\n❌ 🔥 COMBI 1. FC KÖLN – RB LEIPZIG 🔥 · 7,61\n❌ 💶 RETO: DE 1€ A 513€ 💶\n❔ 🎯 COMBI DE TIROS · FULHAM vs BRENTFORD 🎯 · 5,44 · faltan datos\n❔ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽ · faltan datos\n✅ 🪜 Reto escalera · Día 2/7\n❌ 💥 COMBI 1. FC KÖLN – RB LEIPZIG 💥 · 7,61\n❔ 🚨 COMBI FULHAM – BRENTFORD 🚨 · 3,68 · faltan datos\n❔ Vamos con la combi del día familia 🔥 · faltan datos\n⏳ 🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n✅ Ambos marcan · 1,50\n❔ 🧨 COMBI POR 36,44 🧨 · 36,44 · faltan datos\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n⏳ 🔥 COMBI BORUSSIA MÖNCHENGLADBACH – EINTRACHT FRANKFURT 🔥 · 4,59 · pendiente\n⏳ Paris FC saca 3 o más córners · 1,73 · pendiente\n❌ 🎰 LA DE x53,09 🎰 · 53,09\n❌ Combi de 4 picks\n⏳ Eintracht Frankfurt o empate · 1,40 · pendiente\n⏳ Villarreal marca 2 o más · 1,50 · pendiente\n⏳ 🔥 COMBI STADE BRESTOIS 29 – ESTAC TROYES 🔥 · 3,59 · pendiente\n⏳ Hoy hay partidazo: Paris Saint Germain 🆚 Paris FC 🇫🇷⭐ · pendiente\n⏳ ⚡ COMBI NICE – LENS ⚡ · 8,40 · pendiente\n⏳ Hoy hay partidazo: Manchester City 🆚 Chelsea 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · pendiente\n\n✅ 3 acertadas · ❌ 8 falladas · ⏳ 22 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 3 DE 14 EN VERDE 📊\n\n❌ 🎰 COMBI POR 31,12 🎰 · 31,12\n❌ 👑⚽ GANA Y AMBOS MARCAN 👑⚽\n❌ ⚽ AMBOS MARCAN HOY ⚽\n✅ 🥊 EL DUELO DE TIROS 🥊 · 2,11\n❔ 🤑 LA DE x38,39 🤑 · 38,39 · faltan datos\n⏳ ⏰ TODO A LAS 20:45 ⏰ · 10,33 · pendiente\n❔ 🕵️ LA DE LOS TAPADOS 🕵️ · 12,53 · faltan datos\n❌ 💰🚀 COMBI x148 💰🚀\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🤝 LA COMBI DE LOS EMPATES 🤝 · 48,79\n❔ 🏆 SÁBADO | LALIGA - GANADORES ⚽ · faltan datos\n❌ 🔥 COMBI 1. FC KÖLN – RB LEIPZIG 🔥 · 7,61\n❌ 💶 RETO: DE 1€ A 513€ 💶\n❔ 🎯 COMBI DE TIROS · FULHAM vs BRENTFORD 🎯 · 5,44 · faltan datos\n❔ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽ · faltan datos\n✅ 🪜 Reto escalera · Día 2/7\n❌ 💥 COMBI 1. FC KÖLN – RB LEIPZIG 💥 · 7,61\n❔ 🚨 COMBI FULHAM – BRENTFORD 🚨 · 3,68 · faltan datos\n❔ Vamos con la combi del día familia 🔥 · faltan datos\n⏳ 🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽ · pendiente\n✅ Ambos marcan · 1,50\n❔ 🧨 COMBI POR 36,44 🧨 · 36,44 · faltan datos\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n⏳ 🔥 COMBI BORUSSIA MÖNCHENGLADBACH – EINTRACHT FRANKFURT 🔥 · 4,59 · pendiente\n⏳ Paris FC saca 3 o más córners · 1,73 · pendiente\n❌ 🎰 LA DE x53,09 🎰 · 53,09\n❌ Combi de 4 picks\n⏳ Eintracht Frankfurt o empate · 1,40 · pendiente\n❔ Villarreal marca 2 o más · 1,50 · faltan datos\n⏳ 🔥 COMBI STADE BRESTOIS 29 – ESTAC TROYES 🔥 · 3,59 · pendiente\n⏳ Hoy hay partidazo: Paris Saint Germain 🆚 Paris FC 🇫🇷⭐ · pendiente\n⏳ ⚡ COMBI NICE – LENS ⚡ · 8,40 · pendiente\n⏳ Hoy hay partidazo: Manchester City 🆚 Chelsea 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · pendiente\n\n✅ 3 acertadas · ❌ 11 falladas · ⏳ 19 sin resolver"
   }
 }
