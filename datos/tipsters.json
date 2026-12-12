@@ -10214,5 +10214,25 @@
    "cuota_bet365": 1.62,
    "prob_cuota": 0.617
   }
+ },
+ {
+  "tipster": "ICARDI | PICKS",
+  "fuente": "-1002192352571/5563",
+  "dia": "2026-12-12",
+  "local": "Levante",
+  "visitante": "Alaves",
+  "partido_id": 1570488,
+  "texto": "Más de 0,5 goles en Levante–Alaves",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 0.5",
+  "cuota": 2.75,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.05,
+   "prob_cuota": 0.364
+  }
  }
 ]

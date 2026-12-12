@@ -82,7 +82,7 @@
    "prob_cuota": 6.645
   },
   "ICARDI | PICKS": {
-   "n": 14,
+   "n": 15,
    "verdes": 0,
    "rojos": 1,
    "nulos": 0,
@@ -1474,11 +1474,18 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Goals Over/Under Over 0.5": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "equipo": {
   "—": {
-   "n": 249,
+   "n": 250,
    "verdes": 61,
    "rojos": 27,
    "nulos": 0,
@@ -2153,7 +2160,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 230,
+   "n": 231,
    "verdes": 99,
    "rojos": 42,
    "nulos": 0,
@@ -2236,7 +2243,7 @@
    "prob_cuota": 47.962
   },
   ">2,20": {
-   "n": 87,
+   "n": 88,
    "verdes": 10,
    "rojos": 10,
    "nulos": 0,
@@ -2299,7 +2306,7 @@
    "prob_cuota": 15.066
   },
   "La Liga": {
-   "n": 44,
+   "n": 45,
    "verdes": 14,
    "rojos": 5,
    "nulos": 0,
@@ -2425,7 +2432,7 @@
  },
  "lado": {
   "partido": {
-   "n": 227,
+   "n": 228,
    "verdes": 48,
    "rojos": 21,
    "nulos": 0,
@@ -2454,7 +2461,7 @@
  },
  "por_que": {
   "—": {
-   "n": 303,
+   "n": 304,
    "verdes": 94,
    "rojos": 55,
    "nulos": 0,
@@ -2528,7 +2535,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 365,
+   "n": 366,
    "verdes": 131,
    "rojos": 62,
    "nulos": 0,
