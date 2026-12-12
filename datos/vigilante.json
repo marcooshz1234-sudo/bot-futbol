@@ -296,20 +296,20 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (combi-partido-1575250, loca-th-0300-x50, loca-th-1300-x100)"
   },
   {
-   "clave": "repe-2026-12-12-1557511|Double Chance|Home/Draw",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0500-tapados, loca-th-1140-escudos)"
-  },
-  {
-   "clave": "repe-2026-12-12-1552849|To Win Either Half|Away",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1420-x50, loca-th-1820-x500)"
-  },
-  {
    "clave": "repe-2026-12-12-1570488|Both Teams Score|Yes",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos)"
   },
   {
    "clave": "repe-2026-12-12-1557514|Player Fouls Committed|Jayden Bogle - 2",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0020-x100, loca-th-1300-x100)"
+  },
+  {
+   "clave": "repe-2026-12-12-1557511|Double Chance|Home/Draw",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-0500-tapados, loca-th-1140-escudos)"
+  },
+  {
+   "clave": "repe-2026-12-12-1552849|To Win Either Half|Away",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-1420-x50, loca-th-1820-x500)"
   },
   {
    "clave": "repe-2026-12-12-1570489|Results/Both Teams Score|Away/Yes",
@@ -328,16 +328,16 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0020-x100, loca-th-0100-lista-ambos)"
   },
   {
-   "clave": "repe-2026-12-12-1570489|Both Teams Score|Yes",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos, loca-th-1220-lista-ambos)"
+   "clave": "repe-2026-12-12-1552851|Both Teams Score|Yes",
+   "t": "🔁 12/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos, loca-th-1700-escudos, loca-th-1920-escudos)"
   },
   {
    "clave": "repe-2026-12-12-1552849|Both Teams Score|Yes",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos, loca-th-1220-lista-ambos)"
   },
   {
-   "clave": "repe-2026-12-12-1552851|Both Teams Score|Yes",
-   "t": "🔁 12/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos, loca-th-1700-escudos, loca-th-1920-escudos)"
+   "clave": "repe-2026-12-12-1570489|Both Teams Score|Yes",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-lista-ambos, loca-th-0100-lista-ambos, loca-th-1220-lista-ambos)"
   },
   {
    "clave": "repe-2026-12-12-1575254|Away Player Shots|Brajan Gruda - 2",
@@ -356,16 +356,12 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-0100-lista-ambos, loca-th-1220-lista-ambos)"
   },
   {
-   "clave": "repe-2026-12-12-1557511|To Win Either Half|Away",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-0300-x50, loca-th-1300-x100)"
-  },
-  {
    "clave": "repe-2026-12-12-1575249|Total - Away|Over 1.5",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-1400-escudos, loca-th-1420-x50)"
   },
   {
-   "clave": "repe-2026-12-12-1550229|Total - Away|Over 0.5",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-1420-x50, loca-th-1900-x100)"
+   "clave": "repe-2026-12-12-1557511|To Win Either Half|Away",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0020-x100, loca-th-0300-x50, loca-th-1300-x100)"
   },
   {
    "clave": "repe-2026-12-12-1552848|Match Winner|Home",
@@ -376,12 +372,16 @@
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-1400-escudos, loca-th-1420-x50)"
   },
   {
+   "clave": "repe-2026-12-12-1557514|Double Chance|Draw/Away",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-0500-tapados, loca-th-0600-x500)"
+  },
+  {
    "clave": "repe-2026-12-12-1552846|Away Player Shots|Samir El Mourabet - 1",
    "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-0400-hora, loca-th-1940-x50)"
   },
   {
-   "clave": "repe-2026-12-12-1557514|Double Chance|Draw/Away",
-   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-0500-tapados, loca-th-0600-x500)"
+   "clave": "repe-2026-12-12-1550229|Total - Away|Over 0.5",
+   "t": "🔁 12/12: el mismo pronóstico en 3 posts (loca-th-0300-x50, loca-th-1420-x50, loca-th-1900-x100)"
   },
   {
    "clave": "repe-2026-12-12-1550229|Away Player Shots|Jens Odgaard - 2",
@@ -432,8 +432,8 @@
    "t": "🔁 12/12: el mismo pronóstico en 4 posts (loca-th-1700-escudos, loca-th-1900-x100, loca-th-1920-escudos, loca-th-2000-hora)"
   },
   {
-   "clave": "prensa-1550230-e5f9f289",
-   "t": "📰 Inter–Torino: «Inter sanciona a Yann Bisseck tras un accidente en Milán: el defensa queda fuera de la convocatoria» (KarloBag.eu) · tenemos 2 post(s) de este partido: escalera, ganadores-resto"
+   "clave": "prensa-1557510-734bf2c9",
+   "t": "📰 Crystal Palace–Manchester United: «El Manchester United acusa a la Premier League por la lesión de Leny Yoro y sale a la luz una regla clave del » (Lente Desportiva) · tenemos 2 post(s) de este partido: ganadores-premier, estrella-1557510"
   },
   {
    "clave": "prensa-1575248-MOlise",
@@ -448,16 +448,16 @@
    "t": "📰 Napoli–AC Milan: «Milan de Amorim busca su séptima victoria seguida ante el Napoli; Gila y el reemplazo de Rabiot, en duda» (懂球帝) · tenemos 1 post(s) de este partido: ganadores-resto"
   },
   {
+   "clave": "bucle-cuotas_frescas-2026121223",
+   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
+  },
+  {
    "clave": "bucle-directo-2026121223",
    "t": "🔧 El paso «directo» del bot ha fallado 9 veces en la última hora"
   },
   {
    "clave": "bucle-avisos-2026121223",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
-  },
-  {
-   "clave": "bucle-cuotas_frescas-2026121223",
-   "t": "🔧 El paso «cuotas_frescas» del bot ha fallado 5 veces en la última hora"
   },
   {
    "clave": "api-2026-12-12",
@@ -468,7 +468,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-12T23:22",
+ "revisado": "2026-12-12T23:32",
  "historial": [
   {
    "hora": "2026-12-12T23:22",
