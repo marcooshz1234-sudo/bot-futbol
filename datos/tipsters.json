@@ -10233,7 +10233,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.05,
    "prob_cuota": 0.364
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   3,
+   3
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -10257,7 +10262,12 @@
   "analisis": {
    "liga": "Bundesliga",
    "prob_cuota": 0.667
-  }
+  },
+  "estado": null,
+  "marcador": [
+   4,
+   2
+  ]
  },
  {
   "tipster": "TipsPro🤙",
@@ -10298,7 +10308,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.67,
    "prob_cuota": 0.61
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   0
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -10361,7 +10376,12 @@
    "liga": "Premier League",
    "cuota_bet365": 1.25,
    "prob_cuota": 0.526
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   0,
+   0
+  ]
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -10381,7 +10401,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.67,
    "prob_cuota": 0.538
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   0
+  ]
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -10401,6 +10426,36 @@
    "liga": "La Liga",
    "cuota_bet365": 1.5,
    "prob_cuota": 0.538
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   0
+  ]
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/48046",
+  "dia": "2026-12-12",
+  "local": "Villarreal",
+  "visitante": "Rayo Vallecano",
+  "partido_id": 1570492,
+  "texto": "Más de 8,5 goles en Villarreal–Rayo Vallecano",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 8.5",
+  "cuota": 1.66,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 51.0,
+   "prob_cuota": 0.602
+  },
+  "estado": "rojo",
+  "marcador": [
+   2,
+   0
+  ]
  }
 ]
