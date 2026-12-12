@@ -1,10 +1,5 @@
 {
  "avisados": [
-  "clave|2026-11-30-pick-extra-espanyol-remates|1570467|Shots.1x2|Home|Edu Expósito",
-  "clave|2026-12-01-combi-loca|1651664|Match Winner|Away|Jorge de Frutos",
-  "clave|2026-12-01-combi-loca|1651664|Match Winner|Away|Unai López",
-  "clave|2026-12-01-combi-multi|1651672|Total - Away|Over 1.5|Nico Williams",
-  "clave|2026-12-01-ganadores-copa|1651663|Match Winner|Away|Isco",
   "clave|2026-12-01-ganadores-copa|1651664|Match Winner|Away|Jorge de Frutos",
   "clave|2026-12-01-ganadores-copa|1651664|Match Winner|Away|Unai López",
   "clave|2026-12-01-ganadores-copa|1651669|Match Winner|Away|V. Vanat",
@@ -463,12 +458,17 @@
   "clave|2026-12-11-loca-th-noche-2300-x100|1552847|To Win Either Half|Home|D. Namaso",
   "clave|2026-12-11-loca-th-noche-2300-x100|1552847|To Win Either Half|Home|R. Faivre",
   "clave|2026-12-11-loca-th-noche-2300-x100|1575253|To Win Either Half|Home|M. Muheim",
+  "clave|2026-12-12-combi-partido-1552852|1552852|Total - Away|Over 0.5|P. Pagis",
   "clave|2026-12-12-combi-partido-1575250|1575250|Away Player Shots|Fabian Rieder - 1|M. Gregoritsch",
   "clave|2026-12-12-combi-partido-1575256|1575256|Home Player Shots|Santiago Castaneda - 1|R. Obermair",
   "clave|2026-12-12-combi-partido-1575256|1575256|Total - Home|Over 1.5|R. Obermair",
+  "clave|2026-12-12-estrella-1552852|1552852|Away Player Shots|Luca Koleosho - 1|P. Pagis",
+  "clave|2026-12-12-estrella-1552852|1552852|Away Player Shots|Pablo Pagis - 1|P. Pagis",
   "clave|2026-12-12-ganadores-laliga|1570492|Match Winner|Home|Ayoze Pérez",
   "clave|2026-12-12-ganadores-premier|1557513|Match Winner|Away|A. Elanga",
   "clave|2026-12-12-ganadores-premier|1557514|Match Winner|Home|R. Ngumoha",
+  "clave|2026-12-12-ganadores-resto|1552852|Match Winner|Home|Fabián Ruiz",
+  "clave|2026-12-12-ganadores-resto|1552852|Match Winner|Home|Senny Mayulu",
   "clave|2026-12-12-loca-th-0020-x100|1570492|Away Player Shots|Jorge De Frutos - 2|Jorge de Frutos",
   "clave|2026-12-12-loca-th-0200-duelo|1575254|Home Player Shots|Said El Mala - 3|M. Bülter",
   "clave|2026-12-12-loca-th-0600-x500|1557511|To Win Either Half|Home|Oscar Bobb",
@@ -7282,13 +7282,148 @@
    }
   },
   "1552852": {
-   "hora": "2026-12-12T16:42:05.765100+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-12T16:52:13.091686+01:00",
+   "xi": [
+    "M. Safonov",
+    "A. Hakimi",
+    "Marquinhos",
+    "W. Pacho",
+    "L. Hernández",
+    "W. Zaïre-Emery",
+    "Vitinha",
+    "Pedro Fernández",
+    "Quentin Ndjantou Mbitcha",
+    "Ferran Torres",
+    "M. Godts",
+    "K. Trapp",
+    "A. Camara",
+    "D. Coppola",
+    "Otávio",
+    "H. Traoré",
+    "M. Lopez",
+    "P. Lees-Melou",
+    "I. Kebbal",
+    "R. Matondo",
+    "L. Koleosho",
+    "L. Sinayoko"
+   ],
+   "banquillo": [
+    "L. Chevalier",
+    "L. Digne",
+    "I. Zabarnyi",
+    "Nuno Mendes",
+    "M. Akliouche",
+    "Fabián Ruiz",
+    "João Neves",
+    "O. Dembélé",
+    "D. Boly",
+    "N. Sangui",
+    "V. Marchetti",
+    "E. Zabi",
+    "J. Krasso",
+    "J. Ikoné",
+    "O. Sissoko",
+    "M. Simon",
+    "M. Mbow",
+    "O. Nkambadio"
+   ],
+   "equipos": {
+    "85": [
+     {
+      "n": "M. Safonov",
+      "pos": "G"
+     },
+     {
+      "n": "A. Hakimi",
+      "pos": "D"
+     },
+     {
+      "n": "Marquinhos",
+      "pos": "D"
+     },
+     {
+      "n": "W. Pacho",
+      "pos": "D"
+     },
+     {
+      "n": "L. Hernández",
+      "pos": "D"
+     },
+     {
+      "n": "W. Zaïre-Emery",
+      "pos": "M"
+     },
+     {
+      "n": "Vitinha",
+      "pos": "M"
+     },
+     {
+      "n": "Pedro Fernández",
+      "pos": "M"
+     },
+     {
+      "n": "Quentin Ndjantou Mbitcha",
+      "pos": "F"
+     },
+     {
+      "n": "Ferran Torres",
+      "pos": "F"
+     },
+     {
+      "n": "M. Godts",
+      "pos": "F"
+     }
+    ],
+    "114": [
+     {
+      "n": "K. Trapp",
+      "pos": "G"
+     },
+     {
+      "n": "A. Camara",
+      "pos": "D"
+     },
+     {
+      "n": "D. Coppola",
+      "pos": "D"
+     },
+     {
+      "n": "Otávio",
+      "pos": "D"
+     },
+     {
+      "n": "H. Traoré",
+      "pos": "D"
+     },
+     {
+      "n": "M. Lopez",
+      "pos": "M"
+     },
+     {
+      "n": "P. Lees-Melou",
+      "pos": "M"
+     },
+     {
+      "n": "I. Kebbal",
+      "pos": "M"
+     },
+     {
+      "n": "R. Matondo",
+      "pos": "M"
+     },
+     {
+      "n": "L. Koleosho",
+      "pos": "M"
+     },
+     {
+      "n": "L. Sinayoko",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1550233": {
-   "hora": "2026-12-12T16:42:05.765100+01:00",
+   "hora": "2026-12-12T16:52:13.091686+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
