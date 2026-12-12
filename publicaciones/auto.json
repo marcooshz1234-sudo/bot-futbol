@@ -30757,7 +30757,7 @@
     ],
     "cuotas": [
       1.44,
-      1.4,
+      1.44,
       1.4,
       2.0
     ],
@@ -30778,7 +30778,8 @@
     "cuota_bet365": 6.98,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-12T14:53"
   },
   {
     "id": "2026-12-12-pick-seguro-6",
