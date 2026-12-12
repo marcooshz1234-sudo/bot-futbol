@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 10:57",
+ "actualizado": "2026-12-12 11:07",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -58,9 +58,9 @@
  "total_hoy": 4,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "11:00",
+  "hora": "11:20",
   "dia": "2026-12-12",
-  "titulo": "Reto escalera · día 2/7"
+  "titulo": "Combi 1. fc köln – rb leipzig"
  },
  "ayer": {
   "aciertos": 1,
@@ -378,8 +378,13 @@
   }
  },
  "tipos_instagram": {
+  "Escalera (reel)": {
+   "posts": 4,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
-   "posts": 39,
+   "posts": 38,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -405,11 +410,6 @@
   },
   "Picks (reel)": {
    "posts": 2,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Escalera (reel)": {
-   "posts": 3,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   }
