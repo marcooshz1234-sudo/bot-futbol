@@ -95,7 +95,7 @@
    "justa": 2.04,
    "ev": 0.076,
    "fuente": "las otras casas",
-   "edad_h": 4.2
+   "edad_h": 4.6
   },
   {
    "local": "Deportivo Alavés W",
@@ -106,7 +106,7 @@
    "justa": 1.98,
    "ev": 0.058,
    "fuente": "las otras casas",
-   "edad_h": 4.2
+   "edad_h": 4.6
   },
   {
    "local": "PEC Zwolle",
@@ -117,18 +117,7 @@
    "justa": 2.09,
    "ev": 0.005,
    "fuente": "las otras casas",
-   "edad_h": 4.2
-  },
-  {
-   "local": "Lumezzane",
-   "visitante": "Treviso",
-   "inicio": "2026-12-12T14:30",
-   "texto": "Treviso marca 2 o más",
-   "cuota": 2.2,
-   "justa": 2.22,
-   "ev": -0.01,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 4.6
   },
   {
    "local": "Corvinul Hunedoara",
@@ -139,7 +128,7 @@
    "justa": 2.19,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 4.2
+   "edad_h": 4.6
   },
   {
    "local": "Ospitaletto",
@@ -150,7 +139,7 @@
    "justa": 2.14,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 4.2
+   "edad_h": 4.6
   },
   {
    "local": "Renate",
@@ -161,7 +150,7 @@
    "justa": 2.14,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 4.2
+   "edad_h": 4.6
   },
   {
    "local": "Ospitaletto",
@@ -172,11 +161,11 @@
    "justa": 1.95,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 4.2
+   "edad_h": 4.6
   }
  ],
  "ultima": {
-  "hora": "2026-12-12T03:46",
+  "hora": "2026-12-12T04:14",
   "revisadas": 0,
   "mejor": null
  },
