@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 23:59",
+ "actualizado": "2026-12-13 00:10",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -8,7 +8,7 @@
     59,
     59,
     59,
-    59,
+    60,
     60,
     60,
     60
@@ -16,14 +16,14 @@
   },
   "threads": {
    "seguidores": 4481,
-   "hoy": 3,
+   "hoy": 0,
    "serie": [
-    4464,
     4455,
     4460,
     4469,
     4477,
     4478,
+    4481,
     4481
    ]
   },
@@ -42,29 +42,29 @@
   },
   "telegram": {
    "seguidores": 570,
-   "hoy": 4,
+   "hoy": 0,
    "serie": [
-    573,
     571,
     572,
     569,
     567,
     566,
+    570,
     570
    ]
   }
  },
  "total": 5112,
- "total_hoy": 7,
- "likes_hoy": 1,
+ "total_hoy": 0,
+ "likes_hoy": 0,
  "proximo": {
-  "hora": "09:00",
+  "hora": "00:40",
   "dia": "2026-12-13",
-  "titulo": "Domingo | laliga - ganadores"
+  "titulo": "Ambos marcan hoy"
  },
  "ayer": {
-  "aciertos": 1,
-  "total": 2
+  "aciertos": 13,
+  "total": 17
  },
  "escalera": {
   "dia": 3,
@@ -371,6 +371,12 @@
    "telegram": 566
   },
   "2026-12-12": {
+   "instagram": 60,
+   "threads": 4481,
+   "facebook": 1,
+   "telegram": 570
+  },
+  "2026-12-13": {
    "instagram": 60,
    "threads": 4481,
    "facebook": 1,
