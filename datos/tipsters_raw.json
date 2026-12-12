@@ -5315,20 +5315,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/102065",
-   "fecha": "2026-12-09T23:36",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-09T23:39"
-  },
-  {
-   "id": "-1001550157115/102067",
-   "fecha": "2026-12-10T00:05",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-10T00:13"
-  },
-  {
    "id": "-1001550157115/102068",
    "fecha": "2026-12-10T00:06",
    "texto": "¿VAS A QUEDARTE FUERA DE LA APUESTA PREMIUM DE HOY? ⏰🔈\n\nTodo está preparado. Partido seleccionado, mercado estudiado y argumento completo terminado. Ahora solamente queda esperar a que comience el espectáculo.\n\n➡️ RESERVA TU PLAZA: https://mypago.net/shop/grupoviptrader",
@@ -6806,6 +6792,21 @@
    "foto": true,
    "visto": "2026-12-12T20:31",
    "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102268.jpg"
+  },
+  {
+   "id": "-1001550157115/102270",
+   "fecha": "2026-12-12T21:02",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-12T21:04",
+   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102270.jpg"
+  },
+  {
+   "id": "-1001550157115/102269",
+   "fecha": "2026-12-12T21:02",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-12T21:04"
   }
  ],
  "MisterBasquet 🏀": [
