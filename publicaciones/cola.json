@@ -8246,7 +8246,8 @@
     ],
     "sin_instagram": true,
     "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
-    "prob_estimada": 0.78
+    "prob_estimada": 0.78,
+    "pedida": true
   },
   {
     "id": "2026-12-13-pick-claude-tarrega",
