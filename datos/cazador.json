@@ -95,7 +95,7 @@
    "justa": 1.78,
    "ev": 0.028,
    "fuente": "las otras casas",
-   "edad_h": 4.6
+   "edad_h": 5.0
   },
   {
    "local": "Granad. Tenerife W",
@@ -106,18 +106,7 @@
    "justa": 2.09,
    "ev": 0.004,
    "fuente": "las otras casas",
-   "edad_h": 4.6
-  },
-  {
-   "local": "Oviedo",
-   "visitante": "Real Sociedad II",
-   "inicio": "2026-12-12T18:30",
-   "texto": "Real Sociedad II marca",
-   "cuota": 1.44,
-   "justa": 1.45,
-   "ev": -0.008,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 5.0
   },
   {
    "local": "Arzignano Valchiampo",
@@ -128,7 +117,7 @@
    "justa": 2.02,
    "ev": -0.008,
    "fuente": "las otras casas",
-   "edad_h": 4.6
+   "edad_h": 5.0
   },
   {
    "local": "Stade Brestois 29",
@@ -139,18 +128,7 @@
    "justa": 1.52,
    "ev": -0.01,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Malaga",
-   "visitante": "Barcelona",
-   "inicio": "2026-12-12T18:30",
-   "texto": "Barcelona marca 3 o más",
-   "cuota": 1.5,
-   "justa": 1.51,
-   "ev": -0.01,
-   "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.4
   },
   {
    "local": "Casa Pia",
@@ -161,11 +139,11 @@
    "justa": 1.7,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 4.6
+   "edad_h": 5.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-12T18:01",
+  "hora": "2026-12-12T18:26",
   "revisadas": 0,
   "mejor": null
  },

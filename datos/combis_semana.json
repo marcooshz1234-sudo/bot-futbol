@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-12",
- "generado": "2026-12-12T17:53+01:00",
+ "generado": "2026-12-12T18:24+01:00",
  "rango": [
   "2026-12-12",
   "2026-12-15"
@@ -85,96 +85,6 @@
   }
  ],
  "equipos": [
-  {
-   "equipo": "Malaga",
-   "liga": "LaLiga",
-   "partido": "Malaga–Barcelona",
-   "hora": "2026-12-12T18:30",
-   "logo": "https://media.api-sports.io/football/teams/535.png",
-   "patas": [
-    {
-     "sel": "1570489|Home Corners Over/Under|Over 2.5",
-     "texto": "Malaga: más de 2,5 córners",
-     "cuota": 1.67,
-     "p": 0.815,
-     "dato": "Malaga saca 6,3 córners y el rival concede 2,5",
-     "nota": 0.9612639056702706,
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30"
-    },
-    {
-     "sel": "1570489|Player Fouls Committed|Izan Merino - 1",
-     "texto": "Izan Merino: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (1-2-1-1-1-0)",
-     "nota": 0.9060000000000001,
-     "equipo": "Malaga",
-     "lado": "L",
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30"
-    },
-    {
-     "sel": "1570489|Player Fouls Committed|David Larrubia - 1",
-     "texto": "David Larrubia: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,88 por 90' (0-3-1-3-2-1)",
-     "nota": 0.864,
-     "equipo": "Malaga",
-     "lado": "L",
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30"
-    },
-    {
-     "sel": "1570489|Home Player Shots|Carlos Dotor - 1",
-     "texto": "Carlos Dotor: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,46 por 90' (1-0-2-1-3-1)",
-     "nota": 0.864,
-     "equipo": "Malaga",
-     "lado": "L",
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30"
-    }
-   ],
-   "cuota": 5.3
-  },
-  {
-   "equipo": "Barcelona",
-   "liga": "LaLiga",
-   "partido": "Malaga–Barcelona",
-   "hora": "2026-12-12T18:30",
-   "logo": "https://media.api-sports.io/football/teams/529.png",
-   "patas": [
-    {
-     "sel": "1570489|Away Player Shots|Marc Bernal - 1",
-     "texto": "Marc Bernal: 1+ remate",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Barcelona",
-     "lado": "V",
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30"
-    },
-    {
-     "sel": "1570489|Goalkeeper Saves|Joan Garcia - 2",
-     "texto": "Joan Garcia: 2+ paradas",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,17 por 90' (0-2-4-4-4-5)",
-     "nota": 0.9060000000000001,
-     "equipo": "Barcelona",
-     "lado": "V",
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30"
-    }
-   ],
-   "cuota": 2.34
-  },
   {
    "equipo": "Real Betis",
    "liga": "LaLiga",
@@ -523,52 +433,6 @@
     }
    ],
    "cuota": 2.4
-  },
-  {
-   "equipo": "Manchester City",
-   "liga": "Premier League",
-   "partido": "Manchester City–Chelsea",
-   "hora": "2026-12-12T18:30",
-   "logo": "https://media.api-sports.io/football/teams/50.png",
-   "patas": [
-    {
-     "sel": "1557515|Player Fouls Committed|Marc Guehi - 1",
-     "texto": "Marc Guehi: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (2-2-0-1-2-1)",
-     "nota": 0.9000000000000001,
-     "equipo": "Manchester City",
-     "lado": "L",
-     "partido": "Manchester City–Chelsea",
-     "hora": "2026-12-12T18:30"
-    },
-    {
-     "sel": "1557515|Player Fouls Committed|Ruben Dias - 1",
-     "texto": "Ruben Dias: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,83 por 90' (3-0-1-4-2-1)",
-     "nota": 0.84,
-     "equipo": "Manchester City",
-     "lado": "L",
-     "partido": "Manchester City–Chelsea",
-     "hora": "2026-12-12T18:30"
-    },
-    {
-     "sel": "1557515|Goalkeeper Saves|Gianluigi Donnarumma - 2",
-     "texto": "Gianluigi Donnarumma: 2+ paradas",
-     "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 4,06 por 90' (6-2-7-4-1)",
-     "nota": 0.8025714285714286,
-     "equipo": "Manchester City",
-     "lado": "L",
-     "partido": "Manchester City–Chelsea",
-     "hora": "2026-12-12T18:30"
-    }
-   ],
-   "cuota": 3.02
   },
   {
    "equipo": "Arsenal",
@@ -1562,48 +1426,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570489|Home Corners Over/Under|Over 2.5",
-     "texto": "Malaga: más de 2,5 córners",
-     "cuota": 1.67,
-     "p": 0.815,
-     "dato": "Malaga saca 6,3 córners y el rival concede 2,5",
-     "nota": 0.9612639056702706,
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/535.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
-    {
-     "sel": "1557515|Player Fouls Committed|Cole Palmer - 1",
-     "texto": "Cole Palmer: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,34 por 90' (1-2-0-1-2-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Chelsea",
-     "lado": "V",
-     "partido": "Manchester City–Chelsea",
-     "hora": "2026-12-12T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/49.png"
-    },
-    {
-     "sel": "1575249|Away Player Shots Total|Over 14.5",
-     "texto": "Eintracht Frankfurt: más de 14,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (8-12-15-16-21-20-16-27)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
-     "hora": "2026-12-12T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/163.png",
-     "logo_v": "https://media.api-sports.io/football/teams/169.png"
-    },
-    {
      "sel": "1552848|Home Player Shots|Raphael Le Guen - 1",
      "texto": "Raphael Le Guen: 1+ remate",
      "cuota": 1.4,
@@ -1689,291 +1511,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 55.19,
-   "prob": 0.085
-  },
-  {
-   "patas": [
-    {
-     "sel": "1570489|Player Fouls Committed|David Larrubia - 1",
-     "texto": "David Larrubia: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,88 por 90' (0-3-1-3-2-1)",
-     "nota": 0.864,
-     "equipo": "Malaga",
-     "lado": "L",
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/535.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
-    {
-     "sel": "1557515|Player Fouls Committed|Cole Palmer - 1",
-     "texto": "Cole Palmer: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,34 por 90' (1-2-0-1-2-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Chelsea",
-     "lado": "V",
-     "partido": "Manchester City–Chelsea",
-     "hora": "2026-12-12T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/49.png"
-    },
-    {
-     "sel": "1575249|Away Team Total Cards|Over 1.5",
-     "texto": "Eintracht Frankfurt ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.63,
-     "dato": "2,1 tarjetas de media para Eintracht Frankfurt en este cruce",
-     "nota": 0.63,
-     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
-     "hora": "2026-12-12T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/163.png",
-     "logo_v": "https://media.api-sports.io/football/teams/169.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1570489|Home Player Shots|Carlos Dotor - 1",
-     "texto": "Carlos Dotor: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,46 por 90' (1-0-2-1-3-1)",
-     "nota": 0.864,
-     "equipo": "Malaga",
-     "lado": "L",
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/535.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
-    {
-     "sel": "1552848|Home Player Shots|Raphael Le Guen - 1",
-     "texto": "Raphael Le Guen: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,80 por 90' (3-2-2-1-1)",
-     "nota": 0.976,
-     "equipo": "Stade Brestois 29",
-     "lado": "L",
-     "partido": "Stade Brestois 29–Estac Troyes",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/106.png",
-     "logo_v": "https://media.api-sports.io/football/teams/110.png"
-    },
-    {
-     "sel": "1550229|Player Fouls Committed|Jacobo Ramon - 1",
-     "texto": "Jacobo Ramon: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,05 por 90' (1-1-2-0-1-1)",
-     "nota": 0.864,
-     "equipo": "Como",
-     "lado": "L",
-     "partido": "Como–Bologna",
-     "hora": "2026-12-12T20:45",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/895.png",
-     "logo_v": "https://media.api-sports.io/football/teams/500.png"
-    },
-    {
-     "sel": "1552851|Away Player Shots|Andrija Bulatovic - 1",
-     "texto": "Andrija Bulatovic: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,53 por 90' (2-1-2-0-1-3)",
-     "nota": 0.864,
-     "equipo": "Lens",
-     "lado": "V",
-     "partido": "Nice–Lens",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/84.png",
-     "logo_v": "https://media.api-sports.io/football/teams/116.png"
-    },
-    {
-     "sel": "1552849|Double Chance|Draw/Away",
-     "texto": "Le Mans o empate",
-     "cuota": 1.4,
-     "p": 0.747,
-     "dato": "Le Mans: EVDED en sus últimos 5",
-     "nota": 0.7496899069369435,
-     "partido": "Le Havre–Le Mans",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/111.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1298.png"
-    },
-    {
-     "sel": "1552848|ShotOnTarget 1x2|Home",
-     "texto": "Stade Brestois 29 remata más a puerta",
-     "cuota": 1.44,
-     "p": 0.781,
-     "dato": "5,7 remates a puerta de Stade Brestois 29 contra 2,9 del rival",
-     "nota": 0.8308318393181292,
-     "partido": "Stade Brestois 29–Estac Troyes",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/106.png",
-     "logo_v": "https://media.api-sports.io/football/teams/110.png"
-    },
-    {
-     "sel": "1570484|Home Player Shots|Marc Bartra - 1",
-     "texto": "Marc Bartra: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (3-4-1-0-1-1)",
-     "nota": 0.84,
-     "equipo": "Real Betis",
-     "lado": "L",
-     "partido": "Real Betis–Racing Santander",
-     "hora": "2026-12-12T21:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/543.png",
-     "logo_v": "https://media.api-sports.io/football/teams/4665.png"
-    }
-   ],
-   "cuota": 38.99,
-   "prob": 0.085,
-   "clave": "dia-2026-12-12-a",
-   "titulo": "📅 La del sábado · A",
-   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1570489|Results/Both Teams Score|Away/Yes",
-     "texto": "Gana Barcelona y ambos marcan",
-     "cuota": 2.1,
-     "p": 0.459,
-     "dato": "Barcelona: VVVDV en sus últimos 5 · se esperan 1,3-3,1 goles",
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/535.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
-    {
-     "sel": "1557515|Results/Both Teams Score|Home/Yes",
-     "texto": "Gana Manchester City y ambos marcan",
-     "cuota": 2.75,
-     "p": 0.331,
-     "dato": "Manchester City: VEEDE en sus últimos 5 · se esperan 2,1-1,4 goles",
-     "partido": "Manchester City–Chelsea",
-     "hora": "2026-12-12T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/49.png"
-    },
-    {
-     "sel": "1570484|Results/Both Teams Score|Home/Yes",
-     "texto": "Gana Real Betis y ambos marcan",
-     "cuota": 2.3,
-     "p": 0.361,
-     "dato": "Real Betis: EDVVD en sus últimos 5 · se esperan 2,1-1,2 goles",
-     "partido": "Real Betis–Racing Santander",
-     "hora": "2026-12-12T21:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/543.png",
-     "logo_v": "https://media.api-sports.io/football/teams/4665.png"
-    }
-   ],
-   "cuota": 13.28,
-   "prob": 0.055,
-   "clave": "tema-2026-12-12-gana_btts",
-   "titulo": "⚽🏆 Gana y ambos marcan · sábado",
-   "expl": "El favorito gana y marcan los dos · @10-15",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1575249|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Borussia Mönchengladbach–Eintracht Frankfurt)",
-     "cuota": 1.36,
-     "p": 0.681,
-     "dato": "marcan los dos en el 57% y el 62% de sus partidos",
-     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
-     "hora": "2026-12-12T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/163.png",
-     "logo_v": "https://media.api-sports.io/football/teams/169.png"
-    },
-    {
-     "sel": "1570489|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Malaga–Barcelona)",
-     "cuota": 1.57,
-     "p": 0.68,
-     "dato": "marcan los dos en el 86% y el 80% de sus partidos",
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/535.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
-    {
-     "sel": "1557515|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Manchester City–Chelsea)",
-     "cuota": 1.5,
-     "p": 0.631,
-     "dato": "marcan los dos en el 67% y el 57% de sus partidos",
-     "partido": "Manchester City–Chelsea",
-     "hora": "2026-12-12T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/49.png"
-    },
-    {
-     "sel": "1552851|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Nice–Lens)",
-     "cuota": 1.53,
-     "p": 0.685,
-     "dato": "marcan los dos en el 86% y el 78% de sus partidos",
-     "partido": "Nice–Lens",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/84.png",
-     "logo_v": "https://media.api-sports.io/football/teams/116.png"
-    },
-    {
-     "sel": "1552846|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Angers–Strasbourg)",
-     "cuota": 1.62,
-     "p": 0.61,
-     "dato": "marcan los dos en el 43% y el 71% de sus partidos",
-     "partido": "Angers–Strasbourg",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/77.png",
-     "logo_v": "https://media.api-sports.io/football/teams/95.png"
-    },
-    {
-     "sel": "1570484|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Real Betis–Racing Santander)",
-     "cuota": 1.4,
-     "p": 0.61,
-     "dato": "marcan los dos en el 40% y el 56% de sus partidos",
-     "partido": "Real Betis–Racing Santander",
-     "hora": "2026-12-12T21:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/543.png",
-     "logo_v": "https://media.api-sports.io/football/teams/4665.png"
-    }
-   ],
-   "cuota": 11.11,
-   "prob": 0.074,
-   "clave": "tema-2026-12-12-btts",
-   "titulo": "⚽⚽ Ambos marcan · sábado",
-   "expl": "Partidos en los que marcan los dos · @10-15",
-   "liga": "Varias"
+   "cuota": 12.0,
+   "prob": 0.186
   },
   {
    "clave": "todo-2026-12-12-2",
@@ -1981,50 +1520,6 @@
    "expl": "Una pata de cada partido del sábado 12 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1557515|Player Fouls Committed|Marc Guehi - 1",
-     "texto": "Marc Guehi: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (2-2-0-1-2-1)",
-     "nota": 0.9000000000000001,
-     "equipo": "Manchester City",
-     "lado": "L",
-     "partido": "Manchester City–Chelsea",
-     "hora": "2026-12-12T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/49.png"
-    },
-    {
-     "sel": "1570489|Home Player Shots|Carlos Dotor - 1",
-     "texto": "Carlos Dotor: 1+ remate",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,46 por 90' (1-0-2-1-3-1)",
-     "nota": 0.864,
-     "equipo": "Malaga",
-     "lado": "L",
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/535.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
-    {
-     "sel": "1575249|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Borussia Mönchengladbach–Eintracht Frankfurt)",
-     "cuota": 1.36,
-     "p": 0.681,
-     "dato": "marcan los dos en el 57% y el 62% de sus partidos",
-     "nota": 0.681,
-     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
-     "hora": "2026-12-12T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/163.png",
-     "logo_v": "https://media.api-sports.io/football/teams/169.png",
-     "solo_todo": true
-    },
     {
      "sel": "1550229|Player Fouls Committed|Jacobo Ramon - 1",
      "texto": "Jacobo Ramon: comete 1+ falta",
@@ -2111,8 +1606,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 34.42,
-   "prob": 0.074
+   "cuota": 11.72,
+   "prob": 0.171
   },
   {
    "clave": "todo-2026-12-12-3",
@@ -2120,50 +1615,6 @@
    "expl": "Una pata de cada partido del sábado 12 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1557515|Player Fouls Committed|Ruben Dias - 1",
-     "texto": "Ruben Dias: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,83 por 90' (3-0-1-4-2-1)",
-     "nota": 0.84,
-     "equipo": "Manchester City",
-     "lado": "L",
-     "partido": "Manchester City–Chelsea",
-     "hora": "2026-12-12T18:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/50.png",
-     "logo_v": "https://media.api-sports.io/football/teams/49.png"
-    },
-    {
-     "sel": "1570489|Away Player Shots|Marc Bernal - 1",
-     "texto": "Marc Bernal: 1+ remate",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-0-2-1-1-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "Barcelona",
-     "lado": "V",
-     "partido": "Malaga–Barcelona",
-     "hora": "2026-12-12T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/535.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
-    },
-    {
-     "sel": "1575249|Away Team Total Cards|Over 1.5",
-     "texto": "Eintracht Frankfurt ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.63,
-     "dato": "2,1 tarjetas de media para Eintracht Frankfurt en este cruce",
-     "nota": 0.63,
-     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
-     "hora": "2026-12-12T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/163.png",
-     "logo_v": "https://media.api-sports.io/football/teams/169.png",
-     "solo_todo": true
-    },
     {
      "sel": "1550229|Player Fouls Committed|Jacobo Ramon - 1",
      "texto": "Jacobo Ramon: comete 1+ falta",
@@ -2247,8 +1698,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 52.45,
-   "prob": 0.05
+   "cuota": 16.32,
+   "prob": 0.124
   },
   {
    "clave": "todo-2026-12-13",
