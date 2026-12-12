@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 14:14",
+ "actualizado": "2026-12-12 14:29",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -56,11 +56,11 @@
  },
  "total": 5110,
  "total_hoy": 5,
- "likes_hoy": 0,
+ "likes_hoy": 1,
  "proximo": {
-  "hora": "14:15",
+  "hora": "14:40",
   "dia": "2026-12-12",
-  "titulo": "Pick de hoy, con datos detrás"
+  "titulo": "La de los tapados"
  },
  "ayer": {
   "aciertos": 1,
@@ -380,7 +380,7 @@
  "tipos_instagram": {
   "Otros (reel)": {
    "posts": 39,
-   "likes_media": 0.0,
+   "likes_media": 0.1,
    "comentarios_media": 0.0
   },
   "Picks (reel)": {
