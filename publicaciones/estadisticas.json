@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 15:56",
+ "actualizado": "2026-12-12 16:06",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 568,
-   "hoy": 2,
+   "seguidores": 569,
+   "hoy": 3,
    "serie": [
     573,
     571,
@@ -50,17 +50,17 @@
     569,
     567,
     566,
-    568
+    569
    ]
   }
  },
- "total": 5111,
- "total_hoy": 6,
+ "total": 5112,
+ "total_hoy": 7,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "16:00",
+  "hora": "16:20",
   "dia": "2026-12-12",
-  "titulo": "Con la alineación confirmada"
+  "titulo": "Combi le havre – le mans"
  },
  "ayer": {
   "aciertos": 1,
@@ -374,22 +374,22 @@
    "instagram": 60,
    "threads": 4482,
    "facebook": 1,
-   "telegram": 568
+   "telegram": 569
   }
  },
  "tipos_instagram": {
+  "Cuota 3 (reel)": {
+   "posts": 5,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
-   "posts": 39,
+   "posts": 38,
    "likes_media": 0.1,
    "comentarios_media": 0.0
   },
   "Picks (reel)": {
    "posts": 3,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Cuota 3 (reel)": {
-   "posts": 4,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
