@@ -31074,11 +31074,11 @@
       "1570484|To Win Either Half|Away"
     ],
     "cuotas": [
-      1.57,
-      2.75,
+      1.53,
+      2.62,
       1.73,
       2.62,
-      1.62,
+      1.44,
       1.8,
       2.75
     ],
@@ -31091,7 +31091,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-12T17:34"
   },
   {
     "id": "2026-12-12-loca-th-1920-escudos",
