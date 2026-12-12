@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 19:13",
+ "actualizado": "2026-12-12 19:22",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 570,
-   "hoy": 4,
+   "seguidores": 569,
+   "hoy": 3,
    "serie": [
     573,
     571,
@@ -50,17 +50,17 @@
     569,
     567,
     566,
-    570
+    569
    ]
   }
  },
- "total": 5114,
- "total_hoy": 9,
+ "total": 5113,
+ "total_hoy": 8,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "19:20",
+  "hora": "19:40",
   "dia": "2026-12-12",
-  "titulo": "Combi nice – lens"
+  "titulo": "La de x54,34"
  },
  "ayer": {
   "aciertos": 1,
@@ -374,7 +374,7 @@
    "instagram": 60,
    "threads": 4483,
    "facebook": 1,
-   "telegram": 570
+   "telegram": 569
   }
  },
  "tipos_instagram": {
