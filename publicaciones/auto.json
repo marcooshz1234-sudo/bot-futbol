@@ -31143,7 +31143,7 @@
       "1552851|Anytime Goal Scorer|Elye Wahi"
     ],
     "cuotas": [
-      2.2,
+      2.05,
       1.53,
       1.67,
       2.0,
@@ -31160,7 +31160,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": true,
-    "cuotas_revisadas": "2026-12-12T18:10"
+    "cuotas_revisadas": "2026-12-12T18:30"
   },
   {
     "id": "2026-12-12-loca-th-2000-hora",
@@ -31174,11 +31174,11 @@
       "1552851|Home Player Shots|Mohamed Amoura - 2"
     ],
     "cuotas": [
-      1.91,
+      2.0,
       1.5,
       1.4,
       1.44,
-      1.62
+      1.44
     ],
     "solo_en": [
       "threads"
@@ -31189,7 +31189,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-12T18:30"
   },
   {
     "id": "2026-12-12-loca-th-2020-x500",
