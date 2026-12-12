@@ -87,39 +87,6 @@
  },
  "top": [
   {
-   "local": "Deportivo Alavés W",
-   "visitante": "Real Madrid W",
-   "inicio": "2026-12-12T20:30",
-   "texto": "Ambos marcan en Deportivo Alavés W–Real Madrid W",
-   "cuota": 2.2,
-   "justa": 2.04,
-   "ev": 0.076,
-   "fuente": "las otras casas",
-   "edad_h": 6.9
-  },
-  {
-   "local": "Deportivo Alavés W",
-   "visitante": "Real Madrid W",
-   "inicio": "2026-12-12T20:30",
-   "texto": "Deportivo Alavés W marca",
-   "cuota": 2.1,
-   "justa": 1.98,
-   "ev": 0.058,
-   "fuente": "las otras casas",
-   "edad_h": 6.9
-  },
-  {
-   "local": "PEC Zwolle",
-   "visitante": "Excelsior",
-   "inicio": "2026-12-12T21:00",
-   "texto": "PEC Zwolle marca 2 o más",
-   "cuota": 2.1,
-   "justa": 2.09,
-   "ev": 0.005,
-   "fuente": "las otras casas",
-   "edad_h": 6.9
-  },
-  {
    "local": "Farense",
    "visitante": "Amarante",
    "inicio": "2026-12-13T12:00",
@@ -128,7 +95,7 @@
    "justa": 1.69,
    "ev": -0.013,
    "fuente": "las otras casas",
-   "edad_h": 6.9
+   "edad_h": 0.4
   },
   {
    "local": "Corvinul Hunedoara",
@@ -139,7 +106,7 @@
    "justa": 2.19,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 6.9
+   "edad_h": 0.4
   },
   {
    "local": "Ospitaletto",
@@ -150,7 +117,7 @@
    "justa": 2.14,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 6.9
+   "edad_h": 0.4
   },
   {
    "local": "Renate",
@@ -161,7 +128,7 @@
    "justa": 2.14,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 6.9
+   "edad_h": 0.4
   },
   {
    "local": "Ospitaletto",
@@ -172,11 +139,11 @@
    "justa": 1.95,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 6.9
+   "edad_h": 0.4
   }
  ],
  "ultima": {
-  "hora": "2026-12-12T06:29",
+  "hora": "2026-12-12T06:49",
   "revisadas": 0,
   "mejor": null
  },
