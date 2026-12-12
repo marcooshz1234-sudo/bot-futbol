@@ -10539,14 +10539,6 @@
  ],
  "INSIDER": [
   {
-   "id": "-1001299202120/45147",
-   "fecha": "2026-11-28T16:19",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-28T16:20",
-   "foto_ruta": "datos/tipsters_fotos/INSIDER_45147.jpg"
-  },
-  {
    "id": "-1001299202120/45146",
    "fecha": "2026-11-28T16:19",
    "texto": "",
@@ -12026,6 +12018,13 @@
    "texto": "⏺Estoy aquí 📍 Sports Bar , Alicante\nEl que venga tiene todo pagado !",
    "foto": false,
    "visto": "2026-12-12T19:56"
+  },
+  {
+   "id": "-1001299202120/45364",
+   "fecha": "2026-12-12T19:56",
+   "texto": "⏺Estoy aquí 📍 Red Corner , Alicante\nEl que venga tiene todo pagado !",
+   "foto": false,
+   "visto": "2026-12-12T20:07"
   }
  ],
  "PABLO ANALISTA": [

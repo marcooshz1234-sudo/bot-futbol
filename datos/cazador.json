@@ -95,7 +95,7 @@
    "justa": 1.78,
    "ev": 0.028,
    "fuente": "las otras casas",
-   "edad_h": 6.3
+   "edad_h": 6.7
   },
   {
    "local": "Granad. Tenerife W",
@@ -106,7 +106,7 @@
    "justa": 2.09,
    "ev": 0.004,
    "fuente": "las otras casas",
-   "edad_h": 6.3
+   "edad_h": 6.7
   },
   {
    "local": "Arzignano Valchiampo",
@@ -117,7 +117,7 @@
    "justa": 2.02,
    "ev": -0.008,
    "fuente": "las otras casas",
-   "edad_h": 6.3
+   "edad_h": 6.7
   },
   {
    "local": "Casa Pia",
@@ -128,11 +128,11 @@
    "justa": 1.7,
    "ev": -0.018,
    "fuente": "las otras casas",
-   "edad_h": 6.3
+   "edad_h": 6.7
   }
  ],
  "ultima": {
-  "hora": "2026-12-12T19:43",
+  "hora": "2026-12-12T20:08",
   "revisadas": 0,
   "mejor": null
  },
