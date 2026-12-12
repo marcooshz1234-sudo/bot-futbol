@@ -1,13 +1,6 @@
 {
  "TipsAnalistas": [
   {
-   "id": "Tipsanalistas/37034",
-   "fecha": "2026-11-10T21:29",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-11-10T22:35"
-  },
-  {
    "id": "Tipsanalistas/37035",
    "fecha": "2026-11-10T21:29",
    "texto": "",
@@ -1481,6 +1474,13 @@
    "foto": true,
    "foto_ruta": "datos/tipsters_fotos/TipsAnalistas_37246.jpg",
    "visto": "2026-12-12T22:07"
+  },
+  {
+   "id": "Tipsanalistas/37247",
+   "fecha": "2026-12-12T21:07",
+   "texto": "Anulado aún podéis entrar",
+   "foto": false,
+   "visto": "2026-12-12T22:20"
   }
  ],
  "Tipster Pérez": [
@@ -16502,27 +16502,6 @@
  ],
  "STAKE REAL | JB APUESTAS": [
   {
-   "id": "-1001938149766/13345",
-   "fecha": "2026-12-05T23:46",
-   "texto": "Ya tenemos las 15/30 plazas ocupadas en tan solo 20 minutos, en cuanto se llene cerraremos STAKAZO 30 del Madrid. Solo queda ya el 50% de las plazas, absolutamente histórico la que estamos liando 💎\n\n💳 https://jbapuestas.tipsterpage.com/5UlaOP8y",
-   "foto": false,
-   "visto": "2026-12-05T23:50"
-  },
-  {
-   "id": "-1001938149766/13346",
-   "fecha": "2026-12-06T00:14",
-   "texto": "EL STAKAZO  ES MUY CLARO 📣\n\nEl 🇪🇸 tiene que sumar los 3 puntos si o si esta tarde, y eso va a abrir muchas otras opciones de valor en el partido. 📈\n\nMe parece muy claro lo que va a pasar. Y por 15€, una apuesta de tanta fiabilidad no la veréis en ningún otro canal. 🪙\n\n🛍️ https://jbapuestas.tipsterpage.com/5UlaOP8y",
-   "foto": false,
-   "visto": "2026-12-06T00:25"
-  },
-  {
-   "id": "-1001938149766/13347",
-   "fecha": "2026-12-06T01:06",
-   "texto": "VAIS A TENER TODA LA NOCHE PARA ACCEDER 🔒\n\nNo os preocupéis porque estaré al tanto de que no bajen la cuota durante toda la noche, si las plazas siguen abiertas, es porque mantenemos la ventaja. 👀\n\nÚLTIMAS 10 PLAZAS PARA ACCEDER  📱\n\n⤵️\n\n📱 https://jbapuestas.tipsterpage.com/5UlaOP8y",
-   "foto": false,
-   "visto": "2026-12-06T01:08"
-  },
-  {
    "id": "-1001938149766/13348",
    "fecha": "2026-12-06T01:11",
    "texto": "20/30 ⏳",
@@ -17994,6 +17973,29 @@
    "foto": true,
    "visto": "2026-12-12T17:53",
    "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13548.jpg"
+  },
+  {
+   "id": "-1001938149766/13550",
+   "fecha": "2026-12-12T22:10",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-12T22:20",
+   "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13550.jpg"
+  },
+  {
+   "id": "-1001938149766/13549",
+   "fecha": "2026-12-12T22:10",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-12T22:20",
+   "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13549.jpg"
+  },
+  {
+   "id": "-1001938149766/13551",
+   "fecha": "2026-12-12T22:11",
+   "texto": "😋 APUESTA  😋\n\n😀 ROSARIO CENTRAL  v  RIVER PLATE\n\n🗓 SÁBADO //  23:00⏰\n\n➡️ CASA DE APUESTAS : BET365 🎰\n\n📊 CUOTA:  1.61\n\nFÚTBOL ⚽️||  STK 2",
+   "foto": false,
+   "visto": "2026-12-12T22:20"
   }
  ],
  "ENZO TIPSTER🇦🇷": [
