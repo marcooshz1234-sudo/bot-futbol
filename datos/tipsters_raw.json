@@ -1479,14 +1479,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47835",
-   "fecha": "2026-12-05T14:06",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-05T14:10",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47835.jpg"
-  },
-  {
    "id": "-1001468963672/47834",
    "fecha": "2026-12-05T14:06",
    "texto": "",
@@ -2964,6 +2956,14 @@
    "texto": "✅ Acabamos de acertar las 2 apuestas de pago de hoy. Sí, las dos.\n\n📹 Mañana dejo video mensaje explicando todo: Quiero hablar varios temas importantes con vosotros estoy en España 🇪🇸 en casa por Navidad. \n\n🧠 Siempre transparentes, siempre se acepta el fallo como parte del camino. Lo importante es retirar a final de mes.",
    "foto": false,
    "visto": "2026-12-12T00:55"
+  },
+  {
+   "id": "-1001468963672/48041",
+   "fecha": "2026-12-12T01:04",
+   "texto": "🔓 PLAZAS CERRADAS\n🍀 Resultados al Finalizar.",
+   "foto": true,
+   "visto": "2026-12-12T01:05",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48041.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -27902,20 +27902,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11335",
-   "fecha": "2026-12-02T23:25",
-   "texto": "VAMOS CON LA NBA🔥⬇️",
-   "foto": false,
-   "visto": "2026-12-02T23:32"
-  },
-  {
-   "id": "-1002685171001/11334",
-   "fecha": "2026-12-02T23:25",
-   "texto": "DÍA FLOJITO CON EL FUTBOL SEÑORES, VENÍAMOS FUERTE TANTO EN COMBINADAS COMO EN PRONÓSTICOS PERO NOS HA TOCADO FALLAR…",
-   "foto": false,
-   "visto": "2026-12-02T23:32"
-  },
-  {
    "id": "-1002685171001/11336",
    "fecha": "2026-12-03T00:25",
    "texto": "COMBINADA CUOTA 7.80\n\nhttps://www.threads.com/share/BBdSRHJSow",
@@ -29378,6 +29364,21 @@
    "texto": "MARCAMOS EL FALLO TANTO EN EL PRONÓSTICO COMO EN LA COMBINADA\nSE NOS ESCAPA LA VICTORIA DEL ALMERÍA EN LOS ÚLTIMOS MINUTOS",
    "foto": false,
    "visto": "2026-12-11T23:30"
+  },
+  {
+   "id": "-1002685171001/11545",
+   "fecha": "2026-12-12T01:00",
+   "texto": "COMBINADA CUOTA 10.50\nhttps://www.threads.com/share/BAX9S4w5t-",
+   "foto": false,
+   "visto": "2026-12-12T01:05"
+  },
+  {
+   "id": "-1002685171001/11544",
+   "fecha": "2026-12-12T01:00",
+   "texto": "➡️WEMBANYAMA 40+PTS+REB\n\n➡️STEPHON CASTLE 20+PTS+AST\n\n📊CUOTA 2.15\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-12T01:05",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11544.jpg"
   }
  ]
 }
