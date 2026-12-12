@@ -8186,7 +8186,8 @@
     ],
     "sin_instagram": true,
     "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
-    "prob_estimada": 0.84
+    "prob_estimada": 0.84,
+    "caducada": "Away Player Shots|Pierre Lees-Melou - 1 ya salió hoy en Telegram"
   },
   {
     "id": "2026-12-12-pick-seguro-2",
@@ -8591,6 +8592,83 @@
       "instagram_reel": null,
       "instagram_story": null,
       "facebook": null
+    }
+  },
+  {
+    "id": "2026-12-12-combi-partido-1552852",
+    "fecha": "2026-12-12T16:48",
+    "texto": "Os dejo la combi del Paris Saint Germain – Paris FC 🇫🇷🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Pablo Pagis comete 1+ faltas\n🍀 Paris FC hace más de 2,5 córners\n🍀 Paris FC marca\n\n📈 Cuota @3,15 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552852|Player Fouls Committed|Pablo Pagis - 1",
+      "1552852|Away Corners Over/Under|Over 2.5",
+      "1552852|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.44,
+      1.73,
+      1.4
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Paris Saint Germain",
+      "visitante": "Paris FC",
+      "id_l": 85,
+      "id_v": 114,
+      "logo_l": "https://media.api-sports.io/football/teams/85.png",
+      "logo_v": "https://media.api-sports.io/football/teams/114.png",
+      "fecha": "2026-12-12T17:15",
+      "liga": "Ligue 1"
+    },
+    "solo_redes": true,
+    "cuota_total": 3.91,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-12T16:00",
+    "alineacion_ok": true,
+    "caducada": "no titular: Pablo Pagis"
+  },
+  {
+    "id": "2026-12-12-estrella-1552852",
+    "fecha": "2026-12-12T16:48",
+    "texto": "Hoy hay partidazo: Paris Saint Germain 🆚 Paris FC 🇫🇷⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (17:15) 🔥\n\n🍀 Pierre Lees-Melou comete 1+ faltas\n🍀 Hamari Traore comete 1+ faltas\n🍀 Luca Koleosho: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @4,24 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1552852|Player Fouls Committed|Pierre Lees-Melou - 1",
+      "1552852|Player Fouls Committed|Hamari Traore - 1",
+      "1552852|Away Player Shots|Luca Koleosho - 1",
+      "1552852|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.33,
+      1.44,
+      1.25,
+      1.67
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Paris Saint Germain",
+      "visitante": "Paris FC",
+      "id_l": 85,
+      "id_v": 114,
+      "logo_l": "https://media.api-sports.io/football/teams/85.png",
+      "logo_v": "https://media.api-sports.io/football/teams/114.png",
+      "fecha": "2026-12-12T17:15",
+      "liga": "Ligue 1"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.24,
+    "cuota_calculada": true,
+    "rehecho_bajas": true,
+    "forzar": false,
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado"
     }
   }
 ]

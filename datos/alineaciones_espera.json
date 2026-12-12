@@ -71,7 +71,7 @@
   "1636237": "2026-12-10T20:30:37.576313+01:00",
   "1575256": "2026-12-12T15:04:59.028797+01:00",
   "1575250": "2026-12-12T15:04:59.028797+01:00",
-  "1552852": "2026-12-12T16:44:08.641657+01:00"
+  "1552852": "2026-12-12T16:48:00.583260+01:00"
  },
  "xi": {
   "1528984": {
@@ -3534,6 +3534,73 @@
     "T. Yamamoto",
     "U. Ogundu",
     "Y. Keitel"
+   ]
+  },
+  "1552852": {
+   "xi": [
+    "M. Safonov",
+    "A. Hakimi",
+    "Marquinhos",
+    "W. Pacho",
+    "L. Hernández",
+    "W. Zaïre-Emery",
+    "Vitinha",
+    "Pedro Fernández",
+    "Quentin Ndjantou Mbitcha",
+    "Ferran Torres",
+    "M. Godts",
+    "K. Trapp",
+    "A. Camara",
+    "D. Coppola",
+    "Otávio",
+    "H. Traoré",
+    "M. Lopez",
+    "P. Lees-Melou",
+    "I. Kebbal",
+    "R. Matondo",
+    "L. Koleosho",
+    "L. Sinayoko"
+   ],
+   "no_titulares": [
+    "A. Longoni",
+    "Arthur Bar",
+    "Beraldo",
+    "D. Boly",
+    "D. Doué",
+    "E. Mbemba",
+    "E. Zabi",
+    "Emmanuel Mbemba",
+    "Fabián Ruiz",
+    "I. Zabarnyi",
+    "Ibrahim Meïté",
+    "J. Ikoné",
+    "J. Krasso",
+    "Jean-Philippe Krasso",
+    "João Neves",
+    "L. Chevalier",
+    "L. Digne",
+    "M. Akliouche",
+    "M. Mbow",
+    "M. Simon",
+    "Moses Simon",
+    "Moustapha Mbow",
+    "Nuno Mendes",
+    "O. Dembélé",
+    "O. Nkambadio",
+    "O. Sissoko",
+    "Obed Nkambadio",
+    "Omar Sissoko",
+    "P. Pagis",
+    "Pablo Pagis",
+    "Patrick Zabi",
+    "S. Chergui",
+    "Samir Chergui",
+    "Senny Mayulu",
+    "T. De Smet",
+    "Thibault De Smet",
+    "V. Marchetti",
+    "Y. Idder",
+    "Y. Koré"
    ]
   }
  }
