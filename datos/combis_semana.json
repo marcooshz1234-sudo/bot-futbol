@@ -1,85 +1,11 @@
 {
  "dia": "2026-12-12",
- "generado": "2026-12-12T14:49+01:00",
+ "generado": "2026-12-12T15:19+01:00",
  "rango": [
   "2026-12-12",
   "2026-12-15"
  ],
  "combis": [
-  {
-   "liga": "Bundesliga",
-   "patas": [
-    {
-     "sel": "1575250|Away Player Shots Total|Over 11.5",
-     "texto": "FC Augsburg: más de 11,5 remates",
-     "cuota": 1.73,
-     "p": 0.9,
-     "dato": "ha superado la línea en 8 de sus últimos 8 (25-19-15-13-22-19-15-17)",
-     "nota": 1.1325,
-     "lado": "V",
-     "partido": "Borussia Dortmund–FC Augsburg",
-     "hora": "2026-12-12T15:30",
-     "logo_l": "https://media.api-sports.io/football/teams/165.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png"
-    },
-    {
-     "sel": "1575254|Player Fouls Committed|Willi Orban - 1",
-     "texto": "Willi Orban: comete 1+ falta",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (1-2-2-1-0-2)",
-     "nota": 0.9240000000000002,
-     "equipo": "RB Leipzig",
-     "lado": "V",
-     "partido": "1. FC Köln–RB Leipzig",
-     "hora": "2026-12-12T15:30",
-     "logo_l": "https://media.api-sports.io/football/teams/192.png",
-     "logo_v": "https://media.api-sports.io/football/teams/173.png"
-    },
-    {
-     "sel": "1575251|Player Fouls Committed|Finn Jeltsch - 1",
-     "texto": "Finn Jeltsch: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,62 por 90' (1-1-0-2-3-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "VfB Stuttgart",
-     "lado": "L",
-     "partido": "VfB Stuttgart–Union Berlin",
-     "hora": "2026-12-12T15:30",
-     "logo_l": "https://media.api-sports.io/football/teams/172.png",
-     "logo_v": "https://media.api-sports.io/football/teams/182.png"
-    },
-    {
-     "sel": "1575256|Double Chance|Home/Draw",
-     "texto": "SC Paderborn 07 o empate",
-     "cuota": 1.4,
-     "p": 0.806,
-     "dato": "SC Paderborn 07: VEDVD en sus últimos 5",
-     "nota": 0.8498081662003538,
-     "partido": "SC Paderborn 07–SV Elversberg",
-     "hora": "2026-12-12T15:30",
-     "logo_l": "https://media.api-sports.io/football/teams/185.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1660.png"
-    },
-    {
-     "sel": "1575249|Away Player Shots Total|Over 14.5",
-     "texto": "Eintracht Frankfurt: más de 14,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (8-12-15-16-21-20-16-27)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
-     "hora": "2026-12-12T18:30",
-     "logo_l": "https://media.api-sports.io/football/teams/163.png",
-     "logo_v": "https://media.api-sports.io/football/teams/169.png"
-    }
-   ],
-   "cuota": 10.81,
-   "media": 0.9164616332400708,
-   "dia": "2026-12-12"
-  },
   {
    "liga": "Premier League",
    "patas": [
@@ -1515,74 +1441,6 @@
    "cuota": 6.55
   },
   {
-   "equipo": "VfB Stuttgart",
-   "liga": "Bundesliga",
-   "partido": "VfB Stuttgart–Union Berlin",
-   "hora": "2026-12-12T15:30",
-   "logo": "https://media.api-sports.io/football/teams/172.png",
-   "patas": [
-    {
-     "sel": "1575251|Player Fouls Committed|Finn Jeltsch - 1",
-     "texto": "Finn Jeltsch: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,62 por 90' (1-1-0-2-3-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "VfB Stuttgart",
-     "lado": "L",
-     "partido": "VfB Stuttgart–Union Berlin",
-     "hora": "2026-12-12T15:30"
-    },
-    {
-     "sel": "1575251|Player Fouls Committed|Maximilian Mittelstadt - 1",
-     "texto": "Maximilian Mittelstadt: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,20 por 90' (1-1-1-0-2-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "VfB Stuttgart",
-     "lado": "L",
-     "partido": "VfB Stuttgart–Union Berlin",
-     "hora": "2026-12-12T15:30"
-    }
-   ],
-   "cuota": 2.29
-  },
-  {
-   "equipo": "RB Leipzig",
-   "liga": "Bundesliga",
-   "partido": "1. FC Köln–RB Leipzig",
-   "hora": "2026-12-12T15:30",
-   "logo": "https://media.api-sports.io/football/teams/173.png",
-   "patas": [
-    {
-     "sel": "1575254|Player Fouls Committed|Willi Orban - 1",
-     "texto": "Willi Orban: comete 1+ falta",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (1-2-2-1-0-2)",
-     "nota": 0.9240000000000002,
-     "equipo": "RB Leipzig",
-     "lado": "V",
-     "partido": "1. FC Köln–RB Leipzig",
-     "hora": "2026-12-12T15:30"
-    },
-    {
-     "sel": "1575254|Player Fouls Committed|Christopher Nkunku - 1",
-     "texto": "Christopher Nkunku: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 1,65 por 90' (1-2-0-1-3)",
-     "nota": 0.7792857142857144,
-     "equipo": "RB Leipzig",
-     "lado": "V",
-     "partido": "1. FC Köln–RB Leipzig",
-     "hora": "2026-12-12T15:30"
-    }
-   ],
-   "cuota": 2.27
-  },
-  {
    "equipo": "SC Freiburg",
    "liga": "Bundesliga",
    "partido": "FSV Mainz 05–SC Freiburg",
@@ -1959,65 +1817,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1575250|Away Player Shots Total|Over 11.5",
-     "texto": "FC Augsburg: más de 11,5 remates",
-     "cuota": 1.73,
-     "p": 0.9,
-     "dato": "ha superado la línea en 8 de sus últimos 8 (25-19-15-13-22-19-15-17)",
-     "nota": 1.1325,
-     "lado": "V",
-     "partido": "Borussia Dortmund–FC Augsburg",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/165.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png"
-    },
-    {
-     "sel": "1575251|Player Fouls Committed|Maximilian Mittelstadt - 1",
-     "texto": "Maximilian Mittelstadt: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,20 por 90' (1-1-1-0-2-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "VfB Stuttgart",
-     "lado": "L",
-     "partido": "VfB Stuttgart–Union Berlin",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/172.png",
-     "logo_v": "https://media.api-sports.io/football/teams/182.png"
-    },
-    {
-     "sel": "1575254|Player Fouls Committed|Luka Lochoshvili - 1",
-     "texto": "Luka Lochoshvili: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,24 por 90' (0-3-3-1-2-4)",
-     "nota": 0.864,
-     "equipo": "1. FC Köln",
-     "lado": "L",
-     "partido": "1. FC Köln–RB Leipzig",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/192.png",
-     "logo_v": "https://media.api-sports.io/football/teams/173.png"
-    },
-    {
-     "sel": "1575256|Away Player Shots|Francis-Ikechukwu Onyeka - 2",
-     "texto": "Francis-Ikechukwu Onyeka: 2+ remates",
-     "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 3,32 por 90' (1-4-2-2-4)",
-     "nota": 0.8025714285714286,
-     "equipo": "SV Elversberg",
-     "lado": "V",
-     "partido": "SC Paderborn 07–SV Elversberg",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/185.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1660.png"
-    },
-    {
      "sel": "1557511|Player Fouls Committed|Jannik Schuster - 1",
      "texto": "Jannik Schuster: comete 1+ falta",
      "cuota": 1.44,
@@ -2033,14 +1832,27 @@
      "logo_v": "https://media.api-sports.io/football/teams/55.png"
     },
     {
-     "sel": "1570492|Player Fouls Committed|Tajon Buchanan - 1",
-     "texto": "Tajon Buchanan: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 2,05 por 90' (1-1-2-3)",
-     "nota": 1.04,
-     "equipo": "Villarreal",
+     "sel": "1557513|Home Player Shots|Leif Davis - 1",
+     "texto": "Leif Davis: 1+ remate",
+     "cuota": 1.62,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (2-1-2-1-1-0)",
+     "nota": 0.9240000000000002,
+     "equipo": "Ipswich",
      "lado": "L",
+     "partido": "Ipswich–Newcastle",
+     "hora": "2026-12-12T16:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/57.png",
+     "logo_v": "https://media.api-sports.io/football/teams/34.png"
+    },
+    {
+     "sel": "1570492|Home Team Total Cards|Over 1.5",
+     "texto": "Villarreal ve más de 1,5 tarjetas",
+     "cuota": 1.5,
+     "p": 0.713,
+     "dato": "Villarreal ve 2,2 amarillas por partido",
+     "nota": 0.7472293834286199,
      "partido": "Villarreal–Rayo Vallecano",
      "hora": "2026-12-12T16:15",
      "liga": "LaLiga",
@@ -2063,14 +1875,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/114.png"
     },
     {
-     "sel": "1550233|Away Player Shots|Darryl Bakola - 1",
-     "texto": "Darryl Bakola: 1+ remate",
+     "sel": "1550233|Corners 1x2|Home",
+     "texto": "Lecce saca más córners",
      "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (2-1-0-1-1-1)",
-     "nota": 0.9240000000000002,
-     "equipo": "Sassuolo",
-     "lado": "V",
+     "p": 0.79,
+     "dato": "6,6 córners de Lecce contra 3,5 del rival",
+     "nota": 0.9055440824631561,
      "partido": "Lecce–Sassuolo",
      "hora": "2026-12-12T18:00",
      "liga": "Serie A",
@@ -2104,6 +1914,20 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/50.png",
      "logo_v": "https://media.api-sports.io/football/teams/49.png"
+    },
+    {
+     "sel": "1575249|Away Team Total Cards|Over 1.5",
+     "texto": "Eintracht Frankfurt ve 2 o más tarjetas",
+     "cuota": 1.5,
+     "p": 0.63,
+     "dato": "2,1 tarjetas de media para Eintracht Frankfurt en este cruce",
+     "nota": 0.63,
+     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
+     "hora": "2026-12-12T18:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/163.png",
+     "logo_v": "https://media.api-sports.io/football/teams/169.png",
+     "solo_todo": true
     },
     {
      "sel": "1550229|Player Fouls Committed|Jacobo Ramon - 1",
@@ -2149,6 +1973,33 @@
      "logo_v": "https://media.api-sports.io/football/teams/110.png"
     },
     {
+     "sel": "1552849|Shots.1x2|Home",
+     "texto": "Le Havre remata más que el rival",
+     "cuota": 1.73,
+     "p": 0.699,
+     "dato": "15,4 remates de Le Havre contra 12,2 del rival",
+     "nota": 0.7581579455851756,
+     "partido": "Le Havre–Le Mans",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/111.png",
+     "logo_v": "https://media.api-sports.io/football/teams/1298.png"
+    },
+    {
+     "sel": "1552846|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Angers–Strasbourg)",
+     "cuota": 1.62,
+     "p": 0.61,
+     "dato": "marcan los dos en el 43% y el 71% de sus partidos",
+     "nota": 0.61,
+     "partido": "Angers–Strasbourg",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/77.png",
+     "logo_v": "https://media.api-sports.io/football/teams/95.png",
+     "solo_todo": true
+    },
+    {
      "sel": "1570484|Home Player Shots|Marc Bartra - 1",
      "texto": "Marc Bartra: 1+ remate",
      "cuota": 1.4,
@@ -2164,76 +2015,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 306.65,
-   "prob": 0.054
+   "cuota": 388.1,
+   "prob": 0.021
   },
   {
    "patas": [
     {
-     "sel": "1575256|Double Chance|Home/Draw",
-     "texto": "SC Paderborn 07 o empate",
-     "cuota": 1.4,
-     "p": 0.806,
-     "dato": "SC Paderborn 07: VEDVD en sus últimos 5",
-     "nota": 0.8498081662003538,
-     "partido": "SC Paderborn 07–SV Elversberg",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/185.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1660.png"
-    },
-    {
-     "sel": "1575250|Player Fouls Committed|Waldemar Anton - 1",
-     "texto": "Waldemar Anton: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,69 por 90' (3-1-2-2-2-0)",
-     "nota": 0.9060000000000001,
-     "equipo": "Borussia Dortmund",
-     "lado": "L",
-     "partido": "Borussia Dortmund–FC Augsburg",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/165.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png"
-    },
-    {
-     "sel": "1575251|Player Fouls Committed|Maximilian Mittelstadt - 1",
-     "texto": "Maximilian Mittelstadt: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,20 por 90' (1-1-1-0-2-2)",
-     "nota": 0.9000000000000001,
-     "equipo": "VfB Stuttgart",
-     "lado": "L",
-     "partido": "VfB Stuttgart–Union Berlin",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/172.png",
-     "logo_v": "https://media.api-sports.io/football/teams/182.png"
-    },
-    {
-     "sel": "1575254|Player Fouls Committed|Luka Lochoshvili - 1",
-     "texto": "Luka Lochoshvili: comete 1+ falta",
+     "sel": "1557511|Player Fouls Committed|Jannik Schuster - 1",
+     "texto": "Jannik Schuster: comete 1+ falta",
      "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,24 por 90' (0-3-3-1-2-4)",
-     "nota": 0.864,
-     "equipo": "1. FC Köln",
-     "lado": "L",
-     "partido": "1. FC Köln–RB Leipzig",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/192.png",
-     "logo_v": "https://media.api-sports.io/football/teams/173.png"
-    },
-    {
-     "sel": "1557511|Player Fouls Committed|Keane Lewis-Potter - 1",
-     "texto": "Keane Lewis-Potter: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,75 por 90' (1-4-2-1-1-0)",
-     "nota": 0.9140000000000001,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,66 por 90' (2-1-2-1-2)",
+     "nota": 1.0015999999999998,
      "equipo": "Brentford",
      "lado": "V",
      "partido": "Fulham–Brentford",
@@ -2288,72 +2081,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
-     "sel": "1552848|Home Player Shots|Raphael Le Guen - 1",
-     "texto": "Raphael Le Guen: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,80 por 90' (3-2-2-1-1)",
-     "nota": 0.976,
-     "equipo": "Stade Brestois 29",
-     "lado": "L",
-     "partido": "Stade Brestois 29–Estac Troyes",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/106.png",
-     "logo_v": "https://media.api-sports.io/football/teams/110.png"
-    }
-   ],
-   "cuota": 31.63,
-   "prob": 0.18,
-   "clave": "dia-2026-12-12-a",
-   "titulo": "📅 La del sábado · A",
-   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1557511|Player Fouls Committed|Jannik Schuster - 1",
-     "texto": "Jannik Schuster: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 5/5 siendo titular · 1,66 por 90' (2-1-2-1-2)",
-     "nota": 1.0015999999999998,
-     "equipo": "Brentford",
-     "lado": "V",
-     "partido": "Fulham–Brentford",
-     "hora": "2026-12-12T16:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/36.png",
-     "logo_v": "https://media.api-sports.io/football/teams/55.png"
-    },
-    {
-     "sel": "1570492|Home Team Total Cards|Over 1.5",
-     "texto": "Villarreal ve más de 1,5 tarjetas",
-     "cuota": 1.5,
-     "p": 0.713,
-     "dato": "Villarreal ve 2,2 amarillas por partido",
-     "nota": 0.7472293834286199,
-     "partido": "Villarreal–Rayo Vallecano",
-     "hora": "2026-12-12T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/533.png",
-     "logo_v": "https://media.api-sports.io/football/teams/728.png"
-    },
-    {
-     "sel": "1550233|Shots.1x2|Home",
-     "texto": "Lecce remata más que el rival",
-     "cuota": 1.53,
-     "p": 0.74,
-     "dato": "16,9 remates de Lecce contra 12,9 del rival",
-     "nota": 0.7996325397817908,
-     "partido": "Lecce–Sassuolo",
-     "hora": "2026-12-12T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/867.png",
-     "logo_v": "https://media.api-sports.io/football/teams/488.png"
-    },
-    {
      "sel": "1557515|Player Fouls Committed|Cole Palmer - 1",
      "texto": "Cole Palmer: comete 1+ falta",
      "cuota": 1.53,
@@ -2369,18 +2096,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/49.png"
     },
     {
-     "sel": "1575249|Away Team Total Cards|Over 1.5",
-     "texto": "Eintracht Frankfurt ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.63,
-     "dato": "2,1 tarjetas de media para Eintracht Frankfurt en este cruce",
-     "nota": 0.63,
-     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
-     "hora": "2026-12-12T18:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/163.png",
-     "logo_v": "https://media.api-sports.io/football/teams/169.png",
-     "solo_todo": true
+     "sel": "1552848|Home Player Shots|Raphael Le Guen - 1",
+     "texto": "Raphael Le Guen: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,80 por 90' (3-2-2-1-1)",
+     "nota": 0.976,
+     "equipo": "Stade Brestois 29",
+     "lado": "L",
+     "partido": "Stade Brestois 29–Estac Troyes",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/106.png",
+     "logo_v": "https://media.api-sports.io/football/teams/110.png"
     },
     {
      "sel": "1550229|Player Fouls Committed|Jacobo Ramon - 1",
@@ -2441,8 +2169,144 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 30.83,
-   "prob": 0.09,
+   "cuota": 38.99,
+   "prob": 0.147,
+   "clave": "dia-2026-12-12-a",
+   "titulo": "📅 La del sábado · A",
+   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
+   "liga": "Varias"
+  },
+  {
+   "patas": [
+    {
+     "sel": "1557511|Player Fouls Committed|Keane Lewis-Potter - 1",
+     "texto": "Keane Lewis-Potter: comete 1+ falta",
+     "cuota": 1.57,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,75 por 90' (1-4-2-1-1-0)",
+     "nota": 0.9140000000000001,
+     "equipo": "Brentford",
+     "lado": "V",
+     "partido": "Fulham–Brentford",
+     "hora": "2026-12-12T16:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/36.png",
+     "logo_v": "https://media.api-sports.io/football/teams/55.png"
+    },
+    {
+     "sel": "1570492|Total - Away|Over 0.5",
+     "texto": "Rayo Vallecano marca",
+     "cuota": 1.4,
+     "p": 0.847,
+     "dato": "marca 1,6 por partido y el rival encaja 1,7",
+     "nota": 0.9199598619921269,
+     "partido": "Villarreal–Rayo Vallecano",
+     "hora": "2026-12-12T16:15",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/533.png",
+     "logo_v": "https://media.api-sports.io/football/teams/728.png"
+    },
+    {
+     "sel": "1552852|Home Player Shots|Ferran Torres - 3",
+     "texto": "Ferran Torres: 3+ remates",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,67 por 90' (3-4-3-4-3-1)",
+     "nota": 0.864,
+     "equipo": "Paris Saint Germain",
+     "lado": "L",
+     "partido": "Paris Saint Germain–Paris FC",
+     "hora": "2026-12-12T17:15",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/85.png",
+     "logo_v": "https://media.api-sports.io/football/teams/114.png"
+    },
+    {
+     "sel": "1550233|Shots.1x2|Home",
+     "texto": "Lecce remata más que el rival",
+     "cuota": 1.53,
+     "p": 0.74,
+     "dato": "16,9 remates de Lecce contra 12,9 del rival",
+     "nota": 0.7996325397817908,
+     "partido": "Lecce–Sassuolo",
+     "hora": "2026-12-12T18:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/867.png",
+     "logo_v": "https://media.api-sports.io/football/teams/488.png"
+    },
+    {
+     "sel": "1575249|Away Team Total Cards|Over 1.5",
+     "texto": "Eintracht Frankfurt ve 2 o más tarjetas",
+     "cuota": 1.5,
+     "p": 0.63,
+     "dato": "2,1 tarjetas de media para Eintracht Frankfurt en este cruce",
+     "nota": 0.63,
+     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
+     "hora": "2026-12-12T18:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/163.png",
+     "logo_v": "https://media.api-sports.io/football/teams/169.png",
+     "solo_todo": true
+    },
+    {
+     "sel": "1570489|Player Fouls Committed|Izan Merino - 1",
+     "texto": "Izan Merino: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (1-2-1-1-1-0)",
+     "nota": 0.9060000000000001,
+     "equipo": "Malaga",
+     "lado": "L",
+     "partido": "Malaga–Barcelona",
+     "hora": "2026-12-12T18:30",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/535.png",
+     "logo_v": "https://media.api-sports.io/football/teams/529.png"
+    },
+    {
+     "sel": "1557515|Player Fouls Committed|Marc Guehi - 1",
+     "texto": "Marc Guehi: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (2-2-0-1-2-1)",
+     "nota": 0.9000000000000001,
+     "equipo": "Manchester City",
+     "lado": "L",
+     "partido": "Manchester City–Chelsea",
+     "hora": "2026-12-12T18:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/50.png",
+     "logo_v": "https://media.api-sports.io/football/teams/49.png"
+    },
+    {
+     "sel": "1552848|ShotOnTarget 1x2|Home",
+     "texto": "Stade Brestois 29 remata más a puerta",
+     "cuota": 1.44,
+     "p": 0.781,
+     "dato": "5,7 remates a puerta de Stade Brestois 29 contra 2,9 del rival",
+     "nota": 0.8308318393181292,
+     "partido": "Stade Brestois 29–Estac Troyes",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/106.png",
+     "logo_v": "https://media.api-sports.io/football/teams/110.png"
+    },
+    {
+     "sel": "1552851|Double Chance|Home/Draw",
+     "texto": "Nice o empate",
+     "cuota": 1.4,
+     "p": 0.724,
+     "dato": "Nice: VDVVV en sus últimos 5",
+     "nota": 0.7115161194968871,
+     "partido": "Nice–Lens",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/84.png",
+     "logo_v": "https://media.api-sports.io/football/teams/116.png"
+    }
+   ],
+   "cuota": 33.61,
+   "prob": 0.091,
    "clave": "dia-2026-12-12-b",
    "titulo": "📅 La del sábado · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -2450,18 +2314,6 @@
   },
   {
    "patas": [
-    {
-     "sel": "1575251|Results/Both Teams Score|Home/Yes",
-     "texto": "Gana VfB Stuttgart y ambos marcan",
-     "cuota": 2.5,
-     "p": 0.37,
-     "dato": "VfB Stuttgart: DVEVD en sus últimos 5 · se esperan 2,5-1,0 goles",
-     "partido": "VfB Stuttgart–Union Berlin",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/172.png",
-     "logo_v": "https://media.api-sports.io/football/teams/182.png"
-    },
     {
      "sel": "1570489|Results/Both Teams Score|Away/Yes",
      "texto": "Gana Barcelona y ambos marcan",
@@ -2473,6 +2325,18 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/535.png",
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
+    },
+    {
+     "sel": "1557515|Results/Both Teams Score|Home/Yes",
+     "texto": "Gana Manchester City y ambos marcan",
+     "cuota": 2.75,
+     "p": 0.331,
+     "dato": "Manchester City: VEEDE en sus últimos 5 · se esperan 2,1-1,4 goles",
+     "partido": "Manchester City–Chelsea",
+     "hora": "2026-12-12T18:30",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/50.png",
+     "logo_v": "https://media.api-sports.io/football/teams/49.png"
     },
     {
      "sel": "1570484|Results/Both Teams Score|Home/Yes",
@@ -2487,8 +2351,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 12.07,
-   "prob": 0.061,
+   "cuota": 13.28,
+   "prob": 0.055,
    "clave": "tema-2026-12-12-gana_btts",
    "titulo": "⚽🏆 Gana y ambos marcan · sábado",
    "expl": "El favorito gana y marcan los dos · @10-15",
@@ -2496,30 +2360,6 @@
   },
   {
    "patas": [
-    {
-     "sel": "1575250|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Borussia Dortmund–FC Augsburg)",
-     "cuota": 1.44,
-     "p": 0.696,
-     "dato": "marcan los dos en el 70% y el 75% de sus partidos",
-     "partido": "Borussia Dortmund–FC Augsburg",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/165.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png"
-    },
-    {
-     "sel": "1575254|Both Teams Score|Yes",
-     "texto": "Ambos marcan (1. FC Köln–RB Leipzig)",
-     "cuota": 1.4,
-     "p": 0.68,
-     "dato": "marcan los dos en el 57% y el 75% de sus partidos",
-     "partido": "1. FC Köln–RB Leipzig",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/192.png",
-     "logo_v": "https://media.api-sports.io/football/teams/173.png"
-    },
     {
      "sel": "1570492|Both Teams Score|Yes",
      "texto": "Ambos marcan (Villarreal–Rayo Vallecano)",
@@ -2531,6 +2371,18 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/533.png",
      "logo_v": "https://media.api-sports.io/football/teams/728.png"
+    },
+    {
+     "sel": "1550233|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Lecce–Sassuolo)",
+     "cuota": 1.62,
+     "p": 0.633,
+     "dato": "marcan los dos en el 67% y el 75% de sus partidos",
+     "partido": "Lecce–Sassuolo",
+     "hora": "2026-12-12T18:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/867.png",
+     "logo_v": "https://media.api-sports.io/football/teams/488.png"
     },
     {
      "sel": "1575249|Both Teams Score|Yes",
@@ -2581,8 +2433,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
     }
    ],
-   "cuota": 14.82,
-   "prob": 0.063,
+   "cuota": 11.91,
+   "prob": 0.084,
    "clave": "tema-2026-12-12-btts",
    "titulo": "⚽⚽ Ambos marcan · sábado",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -2591,28 +2443,16 @@
   {
    "patas": [
     {
-     "sel": "1575254|Away Team Total Cards|Over 1.5",
-     "texto": "RB Leipzig ve 2 o más tarjetas",
+     "sel": "1557513|Cards Over/Under|Over 3.5",
+     "texto": "Más de 3,5 tarjetas (Ipswich–Newcastle)",
      "cuota": 1.67,
-     "p": 0.598,
-     "dato": "2,1 tarjetas de media para RB Leipzig en este cruce",
-     "partido": "1. FC Köln–RB Leipzig",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/192.png",
-     "logo_v": "https://media.api-sports.io/football/teams/173.png"
-    },
-    {
-     "sel": "1575250|Away Team Total Cards|Over 1.5",
-     "texto": "FC Augsburg ve 2 o más tarjetas",
-     "cuota": 1.62,
-     "p": 0.587,
-     "dato": "2,0 tarjetas de media para FC Augsburg en este cruce",
-     "partido": "Borussia Dortmund–FC Augsburg",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/165.png",
-     "logo_v": "https://media.api-sports.io/football/teams/170.png"
+     "p": 0.584,
+     "dato": "4,2 tarjetas de media entre los dos",
+     "partido": "Ipswich–Newcastle",
+     "hora": "2026-12-12T16:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/57.png",
+     "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
      "sel": "1570492|Home Team Total Cards|Over 1.5",
@@ -2625,6 +2465,18 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/533.png",
      "logo_v": "https://media.api-sports.io/football/teams/728.png"
+    },
+    {
+     "sel": "1550233|Home Team Total Cards|Over 1.5",
+     "texto": "Lecce ve 2 o más tarjetas",
+     "cuota": 1.62,
+     "p": 0.58,
+     "dato": "1,9 tarjetas de media para Lecce en este cruce",
+     "partido": "Lecce–Sassuolo",
+     "hora": "2026-12-12T18:00",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/867.png",
+     "logo_v": "https://media.api-sports.io/football/teams/488.png"
     },
     {
      "sel": "1575249|Away Team Total Cards|Over 1.5",
@@ -2652,7 +2504,7 @@
     }
    ],
    "cuota": 9.86,
-   "prob": 0.097,
+   "prob": 0.093,
    "clave": "tema-2026-12-12-tarjetas",
    "titulo": "🟨 Tarjetas · sábado",
    "expl": "Equipos y partidos con tarjetas · @10-15",
@@ -2664,49 +2516,6 @@
    "expl": "Una pata de cada partido del sábado 12 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1575256|Double Chance|Home/Draw",
-     "texto": "SC Paderborn 07 o empate",
-     "cuota": 1.4,
-     "p": 0.806,
-     "dato": "SC Paderborn 07: VEDVD en sus últimos 5",
-     "nota": 0.8498081662003538,
-     "partido": "SC Paderborn 07–SV Elversberg",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/185.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1660.png"
-    },
-    {
-     "sel": "1575251|Player Fouls Committed|Finn Jeltsch - 1",
-     "texto": "Finn Jeltsch: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,62 por 90' (1-1-0-2-3-2)",
-     "nota": 0.9060000000000001,
-     "equipo": "VfB Stuttgart",
-     "lado": "L",
-     "partido": "VfB Stuttgart–Union Berlin",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/172.png",
-     "logo_v": "https://media.api-sports.io/football/teams/182.png"
-    },
-    {
-     "sel": "1575254|Player Fouls Committed|Willi Orban - 1",
-     "texto": "Willi Orban: comete 1+ falta",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,35 por 90' (1-2-2-1-0-2)",
-     "nota": 0.9240000000000002,
-     "equipo": "RB Leipzig",
-     "lado": "V",
-     "partido": "1. FC Köln–RB Leipzig",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/192.png",
-     "logo_v": "https://media.api-sports.io/football/teams/173.png"
-    },
     {
      "sel": "1557511|Player Fouls Committed|Keane Lewis-Potter - 1",
      "texto": "Keane Lewis-Potter: comete 1+ falta",
@@ -2723,14 +2532,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/55.png"
     },
     {
-     "sel": "1557513|Home Player Shots|Leif Davis - 1",
-     "texto": "Leif Davis: 1+ remate",
-     "cuota": 1.62,
+     "sel": "1557513|Away Player Shots|Lewis Hall - 1",
+     "texto": "Lewis Hall: 1+ remate",
+     "cuota": 1.67,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (2-1-2-1-1-0)",
-     "nota": 0.9240000000000002,
-     "equipo": "Ipswich",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 1,19 por 90' (1-1-2-2-0-1)",
+     "nota": 0.934,
+     "equipo": "Newcastle",
+     "lado": "V",
      "partido": "Ipswich–Newcastle",
      "hora": "2026-12-12T16:00",
      "liga": "Premier League",
@@ -2738,12 +2547,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/34.png"
     },
     {
-     "sel": "1570492|Home Team Total Cards|Over 1.5",
-     "texto": "Villarreal ve más de 1,5 tarjetas",
+     "sel": "1570492|Player Fouls Committed|Tajon Buchanan - 1",
+     "texto": "Tajon Buchanan: comete 1+ falta",
      "cuota": 1.5,
-     "p": 0.713,
-     "dato": "Villarreal ve 2,2 amarillas por partido",
-     "nota": 0.7472293834286199,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 2,05 por 90' (1-1-2-3)",
+     "nota": 1.04,
+     "equipo": "Villarreal",
+     "lado": "L",
      "partido": "Villarreal–Rayo Vallecano",
      "hora": "2026-12-12T16:15",
      "liga": "LaLiga",
@@ -2766,12 +2577,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/114.png"
     },
     {
-     "sel": "1550233|Corners 1x2|Home",
-     "texto": "Lecce saca más córners",
-     "cuota": 1.62,
-     "p": 0.79,
-     "dato": "6,6 córners de Lecce contra 3,5 del rival",
-     "nota": 0.9055440824631561,
+     "sel": "1550233|Total ShotOnGoal|Over 8.5",
+     "texto": "Más de 8,5 remates a puerta en el partido",
+     "cuota": 1.67,
+     "p": 0.764,
+     "dato": "10,9 remates a puerta de media entre los dos",
+     "nota": 0.867104895426267,
      "partido": "Lecce–Sassuolo",
      "hora": "2026-12-12T18:00",
      "liga": "Serie A",
@@ -2807,6 +2618,20 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/535.png",
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
+    },
+    {
+     "sel": "1575249|Away Player Shots Total|Over 14.5",
+     "texto": "Eintracht Frankfurt: más de 14,5 remates",
+     "cuota": 1.8,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (8-12-15-16-21-20-16-27)",
+     "nota": 0.7699999999999999,
+     "lado": "V",
+     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
+     "hora": "2026-12-12T18:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/163.png",
+     "logo_v": "https://media.api-sports.io/football/teams/169.png"
     },
     {
      "sel": "1550229|Player Fouls Committed|Jacobo Ramon - 1",
@@ -2852,6 +2677,33 @@
      "logo_v": "https://media.api-sports.io/football/teams/110.png"
     },
     {
+     "sel": "1552849|Corners 1x2|Home",
+     "texto": "Le Havre saca más córners",
+     "cuota": 1.73,
+     "p": 0.684,
+     "dato": "5,2 córners de Le Havre contra 3,3 del rival",
+     "nota": 0.7296436978629608,
+     "partido": "Le Havre–Le Mans",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/111.png",
+     "logo_v": "https://media.api-sports.io/football/teams/1298.png"
+    },
+    {
+     "sel": "1552846|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Angers–Strasbourg)",
+     "cuota": 1.62,
+     "p": 0.61,
+     "dato": "marcan los dos en el 43% y el 71% de sus partidos",
+     "nota": 0.61,
+     "partido": "Angers–Strasbourg",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/77.png",
+     "logo_v": "https://media.api-sports.io/football/teams/95.png",
+     "solo_todo": true
+    },
+    {
      "sel": "1570484|Home Team Total Cards|Over 1.5",
      "texto": "Real Betis ve más de 1,5 tarjetas",
      "cuota": 1.62,
@@ -2865,8 +2717,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 430.91,
-   "prob": 0.032
+   "cuota": 665.71,
+   "prob": 0.022
   },
   {
    "clave": "todo-2026-12-12-3",
@@ -2874,34 +2726,6 @@
    "expl": "Una pata de cada partido del sábado 12 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1575254|Away Player Shots|Willi Orban - 1",
-     "texto": "Willi Orban: 1+ remate",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,18 por 90' (1-2-0-2-1-1)",
-     "nota": 0.9060000000000001,
-     "equipo": "RB Leipzig",
-     "lado": "V",
-     "partido": "1. FC Köln–RB Leipzig",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/192.png",
-     "logo_v": "https://media.api-sports.io/football/teams/173.png"
-    },
-    {
-     "sel": "1575256|To Win Either Half|Home",
-     "texto": "SC Paderborn 07 gana alguna de las dos partes",
-     "cuota": 1.67,
-     "p": 0.723,
-     "dato": "SC Paderborn 07: VEDVD en sus últimos 5",
-     "nota": 0.7927640034805615,
-     "partido": "SC Paderborn 07–SV Elversberg",
-     "hora": "2026-12-12T15:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/185.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1660.png"
-    },
     {
      "sel": "1557511|Player Fouls Committed|Vitaly Janelt - 1",
      "texto": "Vitaly Janelt: comete 1+ falta",
@@ -2918,19 +2742,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/55.png"
     },
     {
-     "sel": "1557513|Away Player Shots|Lewis Hall - 1",
-     "texto": "Lewis Hall: 1+ remate",
+     "sel": "1557513|Cards Over/Under|Over 3.5",
+     "texto": "Más de 3,5 tarjetas (Ipswich–Newcastle)",
      "cuota": 1.67,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,19 por 90' (1-1-2-2-0-1)",
-     "nota": 0.934,
-     "equipo": "Newcastle",
-     "lado": "V",
+     "p": 0.584,
+     "dato": "4,2 tarjetas de media entre los dos",
+     "nota": 0.584,
      "partido": "Ipswich–Newcastle",
      "hora": "2026-12-12T16:00",
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/57.png",
-     "logo_v": "https://media.api-sports.io/football/teams/34.png"
+     "logo_v": "https://media.api-sports.io/football/teams/34.png",
+     "solo_todo": true
     },
     {
      "sel": "1570492|Total - Away|Over 0.5",
@@ -3004,6 +2827,35 @@
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
+     "sel": "1575249|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Borussia Mönchengladbach–Eintracht Frankfurt)",
+     "cuota": 1.36,
+     "p": 0.681,
+     "dato": "marcan los dos en el 57% y el 62% de sus partidos",
+     "nota": 0.681,
+     "partido": "Borussia Mönchengladbach–Eintracht Frankfurt",
+     "hora": "2026-12-12T18:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/163.png",
+     "logo_v": "https://media.api-sports.io/football/teams/169.png",
+     "solo_todo": true
+    },
+    {
+     "sel": "1552848|Home Player Shots|Raphael Le Guen - 1",
+     "texto": "Raphael Le Guen: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 5/5 siendo titular · 1,80 por 90' (3-2-2-1-1)",
+     "nota": 0.976,
+     "equipo": "Stade Brestois 29",
+     "lado": "L",
+     "partido": "Stade Brestois 29–Estac Troyes",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/106.png",
+     "logo_v": "https://media.api-sports.io/football/teams/110.png"
+    },
+    {
      "sel": "1550229|Player Fouls Committed|Jacobo Ramon - 1",
      "texto": "Jacobo Ramon: comete 1+ falta",
      "cuota": 1.44,
@@ -3019,6 +2871,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/500.png"
     },
     {
+     "sel": "1552849|Double Chance|Draw/Away",
+     "texto": "Le Mans o empate",
+     "cuota": 1.4,
+     "p": 0.747,
+     "dato": "Le Mans: EVDED en sus últimos 5",
+     "nota": 0.7496899069369435,
+     "partido": "Le Havre–Le Mans",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/111.png",
+     "logo_v": "https://media.api-sports.io/football/teams/1298.png"
+    },
+    {
      "sel": "1552851|Double Chance|Home/Draw",
      "texto": "Nice o empate",
      "cuota": 1.4,
@@ -3032,31 +2897,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/116.png"
     },
     {
-     "sel": "1552848|Away Player Shots Total|Over 10.5",
-     "texto": "Estac Troyes: más de 10,5 remates",
-     "cuota": 1.73,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (15-12-8-14-8-19-12-16)",
-     "nota": 0.7594999999999998,
-     "lado": "V",
-     "partido": "Stade Brestois 29–Estac Troyes",
+     "sel": "1552846|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Angers–Strasbourg)",
+     "cuota": 1.62,
+     "p": 0.61,
+     "dato": "marcan los dos en el 43% y el 71% de sus partidos",
+     "nota": 0.61,
+     "partido": "Angers–Strasbourg",
      "hora": "2026-12-12T20:45",
      "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/106.png",
-     "logo_v": "https://media.api-sports.io/football/teams/110.png"
-    },
-    {
-     "sel": "1552849|Shots.1x2|Home",
-     "texto": "Le Havre remata más que el rival",
-     "cuota": 1.73,
-     "p": 0.699,
-     "dato": "15,4 remates de Le Havre contra 12,2 del rival",
-     "nota": 0.7581579455851756,
-     "partido": "Le Havre–Le Mans",
-     "hora": "2026-12-12T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/111.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1298.png"
+     "logo_l": "https://media.api-sports.io/football/teams/77.png",
+     "logo_v": "https://media.api-sports.io/football/teams/95.png",
+     "solo_todo": true
     },
     {
      "sel": "1570484|Away Player Shots Total|Over 10.5",
@@ -3073,8 +2925,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 510.15,
-   "prob": 0.024
+   "cuota": 288.07,
+   "prob": 0.017
   },
   {
    "clave": "todo-2026-12-13",
