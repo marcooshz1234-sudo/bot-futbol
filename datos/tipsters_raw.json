@@ -22694,13 +22694,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/197131",
-   "fecha": "2026-12-09T14:48",
-   "texto": "Esto es lo que va a pasar hoy ☝️\n\nOs recuerdo que llevamos 8/8 ✅ en los últimos Packs 2x1 🏆",
-   "foto": false,
-   "visto": "2026-12-09T14:53"
-  },
-  {
    "id": "-1001233274610/197130",
    "fecha": "2026-12-09T14:48",
    "texto": "",
@@ -24176,6 +24169,13 @@
    "foto": true,
    "visto": "2026-12-12T23:41",
    "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197338.jpg"
+  },
+  {
+   "id": "-1001233274610/197339",
+   "fecha": "2026-12-13T00:21",
+   "texto": "¡EL STAKAZO 10 NOCTURNO NBA! 🏆\n\n🏀🇺🇸 Baloncesto - Estados Unidos, NBA:\n\n💶 Coby White anota 3 o mas Triples\n\n📃 Coby viene de meter 5 - 7 - 4 - 4 y 4 en sus últimos partidos. Que se pague a 1.86 que hace solamente 3 me parece un regalo...",
+   "foto": false,
+   "visto": "2026-12-13T00:27"
   }
  ],
  "Pick Maestro": [
@@ -28027,14 +28027,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11352",
-   "fecha": "2026-12-03T13:12",
-   "texto": "SE QUEDÓ EN CUOTA 4.15✅✅✅",
-   "foto": true,
-   "visto": "2026-12-03T13:12",
-   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11352.jpg"
-  },
-  {
    "id": "-1002685171001/11351",
    "fecha": "2026-12-03T13:12",
    "texto": "✅✅✅",
@@ -29502,6 +29494,13 @@
    "texto": "ACTIVOS PARA LA NBA?🤔🔥",
    "foto": false,
    "visto": "2026-12-12T23:03"
+  },
+  {
+   "id": "-1002685171001/11560",
+   "fecha": "2026-12-13T00:21",
+   "texto": "👀",
+   "foto": false,
+   "visto": "2026-12-13T00:27"
   }
  ]
 }
