@@ -8458,5 +8458,22 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-13-pick-tip-1",
+    "fecha": "2026-12-12T14:44",
+    "texto": "Vamos con otro pick, familia 👇\n📋 Números en la mano antes de meterla\n\n🍀 Gana el Sevilla (fem.) @1,42\n\n⚽ Espanyol (fem.) – Sevilla (fem.) · mañana 16:00",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [
+      "1573667|Match Winner|Away"
+    ],
+    "cuotas": [
+      1.42
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)"
   }
 ]
