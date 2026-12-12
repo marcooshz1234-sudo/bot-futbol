@@ -8670,5 +8670,19 @@
       "threads": "ya-publicado",
       "instagram": "ya-publicado"
     }
+  },
+  {
+    "id": "2026-12-12-verde-auto-2026-12-12-pick-claude-ambos-dortmund",
+    "fecha": "2026-12-12T17:03",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Ambos marcan\n\n📈 Cuota @1,50\n\nSeguimos sumando 📈",
+    "foto": "publicaciones/media/2026-12-12-verde-auto-2026-12-12-pick-claude-ambos-dortmund.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-12-pick-claude-ambos-dortmund",
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
