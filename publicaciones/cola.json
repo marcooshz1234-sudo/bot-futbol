@@ -8814,7 +8814,14 @@
       "telegram"
     ],
     "enviado": "2026-12-12T18:31",
-    "mensaje_id": 844
+    "mensaje_id": 844,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-12-verde-auto-2026-12-12-pick-tip-5",
@@ -8827,6 +8834,13 @@
     "resultado": "verde",
     "verde_de": "2026-12-12-pick-tip-5",
     "enviado": "2026-12-12T18:37",
-    "mensaje_id": 845
+    "mensaje_id": 845,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
