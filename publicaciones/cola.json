@@ -8894,10 +8894,11 @@
       "instagram_story": null,
       "facebook": null,
       "threads": "17967585675250367",
-      "threads_enlace": "18146758144621821"
+      "threads_enlace": "18146758144621821",
+      "instagram": null
     },
     "errores_redes": {
-      "instagram": "falta la imagen/vídeo en publicaciones/media"
+      "instagram": "caducado: no salió a tiempo"
     }
   }
 ]
