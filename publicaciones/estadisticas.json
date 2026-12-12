@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 21:46",
+ "actualizado": "2026-12-12 21:57",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -378,13 +378,18 @@
   }
  },
  "tipos_instagram": {
+  "Otros": {
+   "posts": 2,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Combi de partido (reel)": {
    "posts": 6,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Otros (reel)": {
-   "posts": 36,
+   "posts": 35,
    "likes_media": 0.1,
    "comentarios_media": 0.0
   },
@@ -405,11 +410,6 @@
   },
   "Combi loca (reel)": {
    "posts": 6,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Otros": {
-   "posts": 1,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   }
