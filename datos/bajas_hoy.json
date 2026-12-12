@@ -26976,6 +26976,18 @@
    },
    {
     "equipo": 1298,
+    "jugador": "B. Brahimi",
+    "tipo": "Missing Fixture",
+    "motivo": "Coach's Decision"
+   },
+   {
+    "equipo": 1298,
+    "jugador": "E. Quarshie",
+    "tipo": "Missing Fixture",
+    "motivo": "Coach's Decision"
+   },
+   {
+    "equipo": 1298,
     "jugador": "D. Sidibe",
     "tipo": "Missing Fixture",
     "motivo": "Foot Injury"
@@ -27363,9 +27375,149 @@
     "tipo": "Questionable",
     "motivo": "Injury"
    }
-  ]
+  ],
+  "1608409": [],
+  "1608407": [],
+  "1552254": [
+   {
+    "equipo": 202,
+    "jugador": "M. Csinger",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 202,
+    "jugador": "T. Hernes",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 202,
+    "jugador": "R. Janse",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 202,
+    "jugador": "M. Jeng",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 202,
+    "jugador": "D. van der Werff",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 209,
+    "jugador": "T. Beelen",
+    "tipo": "Missing Fixture",
+    "motivo": "Broken Leg"
+   },
+   {
+    "equipo": 209,
+    "jugador": "J. Bos",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 209,
+    "jugador": "A. Hadj Moussa",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 209,
+    "jugador": "B. Nieuwkoop",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 209,
+    "jugador": "J. St. Juste",
+    "tipo": "Missing Fixture",
+    "motivo": "Leg Injury"
+   },
+   {
+    "equipo": 209,
+    "jugador": "T. Wessels",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 209,
+    "jugador": "T. Kraaijeveld",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 209,
+    "jugador": "D. Slory",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   }
+  ],
+  "1552259": [
+   {
+    "equipo": 195,
+    "jugador": "M. Delanghe",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 195,
+    "jugador": "J. Hoogma",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 195,
+    "jugador": "A. Lachkar",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   },
+   {
+    "equipo": 195,
+    "jugador": "T. Didillon Hodl",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 195,
+    "jugador": "F. Stam",
+    "tipo": "Questionable",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 195,
+    "jugador": "U. van Aalst",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 198,
+    "jugador": "D. Barany",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 198,
+    "jugador": "P. Mulder",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 198,
+    "jugador": "L. Reischl",
+    "tipo": "Missing Fixture",
+    "motivo": "Groin Injury"
+   }
+  ],
+  "1608404": [],
+  "1608402": []
  },
- "ultima": "2026-12-12T08:06:16.446969+01:00",
+ "ultima": "2026-12-12T08:36:17.937589+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
