@@ -10234,5 +10234,77 @@
    "cuota_bet365": 1.05,
    "prob_cuota": 0.364
   }
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/102230",
+  "dia": "2026-12-12",
+  "hora": "15:30",
+  "local": "Borussia Dortmund",
+  "visitante": "Augsburgo",
+  "texto": "Crear apuesta: gol en la 1ª parte + más de 2.5 goles",
+  "mercado": "Crear apuesta",
+  "opcion": "Over 0.5 1ª mitad + Over 2.5 goles",
+  "cuota": 1.5,
+  "stake": 3,
+  "argumento": [
+   "El Dortmund en casa suele generar mucho y obliga al rival a abrirse",
+   "El Augsburgo concede bastante fuera, lo que favorece un partido con goles",
+   "Ritmo alto de la Bundesliga: un gol antes del descanso es habitual en este tipo de duelos"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TipsPro🤙",
+  "fuente": "-1001262785423/10380",
+  "dia": "2026-12-12",
+  "hora": "16:00",
+  "local": "RFC Seraing",
+  "visitante": "Beerschot",
+  "texto": "Gana el Beerschot",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 1.58,
+  "argumento": [
+   "Beerschot lidera con 11 victorias en 12 jornadas y es el ataque más fuerte de la categoría",
+   "Muy fiable a domicilio: casi todo lo que juega fuera lo gana",
+   "El Seraing está abajo en la tabla y le cuesta mucho marcar"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45353",
+  "dia": "2026-12-12",
+  "hora": "16:15",
+  "local": "Villarreal",
+  "visitante": "Rayo Vallecano",
+  "texto": "Gana el Villarreal",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.64,
+  "argumento": [
+   "El Villarreal se hace fuerte en La Cerámica y llega con mejor plantilla",
+   "Al Rayo le cuesta sacar puntos lejos de Vallecas"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45354",
+  "dia": "2026-12-12",
+  "hora": "18:30",
+  "local": "Málaga",
+  "visitante": "FC Barcelona",
+  "texto": "Crear apuesta: Barça marca más de 1.5 y gana al descanso",
+  "mercado": "Crear apuesta",
+  "opcion": "Barcelona Over 1.5 goles + gana 1ª mitad",
+  "cuota": 1.5,
+  "argumento": [
+   "Gran diferencia de nivel entre los dos equipos",
+   "El Barça suele salir fuerte y resolver pronto ante rivales de menor categoría",
+   "Su pegada hace probable que marque al menos dos"
+  ],
+  "argumento_propio": true
  }
 ]
