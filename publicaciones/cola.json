@@ -8799,5 +8799,30 @@
       "threads": "ya-publicado",
       "instagram": "ya-publicado"
     }
+  },
+  {
+    "id": "2026-12-12-verde-auto-2026-12-12-pick-claude-parisfc-corners",
+    "fecha": "2026-12-12T18:27",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Paris FC saca 3 o más córners\n\n📈 Cuota @1,73",
+    "foto": "publicaciones/media/2026-12-12-verde-auto-2026-12-12-pick-claude-parisfc-corners.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-12-pick-claude-parisfc-corners",
+    "solo_en": [
+      "telegram"
+    ]
+  },
+  {
+    "id": "2026-12-12-verde-auto-2026-12-12-pick-tip-5",
+    "fecha": "2026-12-12T18:37",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Villarreal marca 2 o más\n\n📈 Cuota @1,50",
+    "foto": "publicaciones/media/2026-12-12-verde-auto-2026-12-12-pick-tip-5.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-12-pick-tip-5"
   }
 ]
