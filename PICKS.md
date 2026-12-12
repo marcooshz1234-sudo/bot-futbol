@@ -1,13 +1,6 @@
 # Picks del Analista
 
-_Generado el 2026-12-12 20:22 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
-
-## Sábado 12/12
-
-| Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
-|---|---|---|---|---|---|
-| 20:30 | Deportivo Alavés W marca | goles | 1.80 | 75% | Deportivo Alavés W 7/10 · Real Madrid W (en contra) 8/10 |
-| 20:45 | Gana el Stade Brestois 29 | resultado | 1.75 | 60% | Stade Brestois 29 5/10 · Estac Troyes 7/10 |
+_Generado el 2026-12-12 23:07 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Domingo 13/12
 

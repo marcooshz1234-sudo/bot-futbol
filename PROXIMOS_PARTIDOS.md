@@ -1,19 +1,7 @@
 # Próximos partidos
 
-_Actualizado el 12/12/2026 20:17 (hora España). Partidos guardados en la base de datos: 3287._
+_Actualizado el 12/12/2026 23:02 (hora España). Partidos guardados en la base de datos: 3287._
 
-
-## Sábado 12/12
-- 20:30 · Liga F · [Deportivo Alavés W – Real Madrid W](informes/2026-12-12_deportivo-alaves-w-vs-real-madrid-w.md) · 1X2: 11.00 / 6.50 / 1.17
-- 20:45 · Serie A · [Como – Bologna](informes/2026-12-12_como-vs-bologna.md) · 1X2: 1.57 / 4.00 / 6.00
-- 20:45 · Ligue 1 · [Angers – Strasbourg](informes/2026-12-12_angers-vs-strasbourg.md) · 1X2: 3.90 / 3.50 / 1.95
-- 20:45 · Ligue 1 · [Nice – Lens](informes/2026-12-12_nice-vs-lens.md) · 1X2: 2.30 / 3.70 / 2.88
-- 20:45 · Ligue 1 · [Stade Brestois 29 – Estac Troyes](informes/2026-12-12_stade-brestois-29-vs-estac-troyes.md) · 1X2: 1.75 / 3.80 / 4.33
-- 20:45 · Ligue 1 · [Le Havre – Le Mans](informes/2026-12-12_le-havre-vs-le-mans.md) · 1X2: 2.70 / 3.30 / 2.62
-- 21:00 · LaLiga · [Real Betis – Racing Santander](informes/2026-12-12_real-betis-vs-racing-santander.md) · 1X2: 1.45 / 5.00 / 5.75
-- 21:00 · Segunda División · [Las Palmas – Celta de Vigo II](informes/2026-12-12_las-palmas-vs-celta-de-vigo-ii.md) · 1X2: 1.62 / 3.80 / 5.25
-- 21:00 · Eredivisie · [PEC Zwolle – Excelsior](informes/2026-12-12_pec-zwolle-vs-excelsior.md) · 1X2: 2.45 / 3.25 / 3.00
-- 21:30 · Primeira Liga · [GIL Vicente – Sporting CP](informes/2026-12-12_gil-vicente-vs-sporting-cp.md) · 1X2: 4.33 / 3.60 / 1.80
 
 ## Domingo 13/12
 - 12:00 · Liga F · [Real Sociedad W – Atletico Madrid W](informes/2026-12-13_real-sociedad-w-vs-atletico-madrid-w.md) · 1X2: 2.90 / 3.30 / 2.10
@@ -94,9 +82,15 @@ _Actualizado el 12/12/2026 20:17 (hora España). Partidos guardados en la base d
 - 19:00 · Copa del Rey · [Castellón – Albacete](informes/2026-12-16_castellon-vs-albacete.md)
 - 19:00 · Copa del Rey · [Reddis – Real Sociedad](informes/2026-12-16_reddis-vs-real-sociedad.md)
 - 19:00 · Taça de Portugal · [Maritimo – Lusitânia Lourosa](informes/2026-12-16_maritimo-vs-lusitania-lourosa.md)
-- 20:00 · Liga F · [Granad. Tenerife W – Deportivo Alavés W](informes/2026-12-16_granad-tenerife-w-vs-deportivo-alaves-w.md)
 - 20:00 · KNVB Beker · [Hoek – AZ Alkmaar](informes/2026-12-16_hoek-vs-az-alkmaar.md)
+- 20:00 · Liga F · [Granad. Tenerife W – Deportivo Alavés W](informes/2026-12-16_granad-tenerife-w-vs-deportivo-alaves-w.md)
 - 20:30 · Carabao Cup · [Crystal Palace – Sunderland](informes/2026-12-16_crystal-palace-vs-sunderland.md) · 1X2: 2.00 / 3.50 / 3.60
+- 21:00 · Copa del Rey · [Mirandes – Deportivo La Coruna](informes/2026-12-16_mirandes-vs-deportivo-la-coruna.md)
+- 21:00 · Copa del Rey · [Rayo Majadahonda – Osasuna](informes/2026-12-16_rayo-majadahonda-vs-osasuna.md)
+- 21:00 · Copa del Rey · [Sant Andreu – Valencia](informes/2026-12-16_sant-andreu-vs-valencia.md)
+- 21:00 · Copa del Rey · [Arosa – Atletico Madrid](informes/2026-12-16_arosa-vs-atletico-madrid.md)
+- 21:00 · Carabao Cup · [Liverpool – Bournemouth](informes/2026-12-16_liverpool-vs-bournemouth.md) · 1X2: 1.70 / 3.80 / 4.50
+- 21:00 · KNVB Beker · [PSV Eindhoven – Vitesse](informes/2026-12-16_psv-eindhoven-vs-vitesse.md)
 - 21:00 · Champions Femenina · [Paris Saint Germain W – Juventus W](informes/2026-12-16_paris-saint-germain-w-vs-juventus-w.md)
 - 21:00 · Champions Femenina · [Lyon W – Häcken W](informes/2026-12-16_lyon-w-vs-hacken-w.md)
 - 21:00 · Champions Femenina · [OH Leuven W – Chelsea W](informes/2026-12-16_oh-leuven-w-vs-chelsea-w.md)
@@ -106,12 +100,6 @@ _Actualizado el 12/12/2026 20:17 (hora España). Partidos guardados en la base d
 - 21:00 · Champions Femenina · [Inter Milano W – Arsenal W](informes/2026-12-16_inter-milano-w-vs-arsenal-w.md)
 - 21:00 · Champions Femenina · [Køge W – SL Benfica W](informes/2026-12-16_kge-w-vs-sl-benfica-w.md)
 - 21:00 · Champions Femenina · [Servette Chênois W – Paris FC W](informes/2026-12-16_servette-chenois-w-vs-paris-fc-w.md)
-- 21:00 · Copa del Rey · [Mirandes – Deportivo La Coruna](informes/2026-12-16_mirandes-vs-deportivo-la-coruna.md)
-- 21:00 · Copa del Rey · [Rayo Majadahonda – Osasuna](informes/2026-12-16_rayo-majadahonda-vs-osasuna.md)
-- 21:00 · Copa del Rey · [Sant Andreu – Valencia](informes/2026-12-16_sant-andreu-vs-valencia.md)
-- 21:00 · Copa del Rey · [Arosa – Atletico Madrid](informes/2026-12-16_arosa-vs-atletico-madrid.md)
-- 21:00 · Carabao Cup · [Liverpool – Bournemouth](informes/2026-12-16_liverpool-vs-bournemouth.md) · 1X2: 1.70 / 3.80 / 4.50
-- 21:00 · KNVB Beker · [PSV Eindhoven – Vitesse](informes/2026-12-16_psv-eindhoven-vs-vitesse.md)
 - 21:45 · Taça de Portugal · [Sporting CP – Atlético CP](informes/2026-12-16_sporting-cp-vs-atletico-cp.md)
 
 ## Jueves 17/12
@@ -186,12 +174,12 @@ _Actualizado el 12/12/2026 20:17 (hora España). Partidos guardados en la base d
 - 16:15 · Segunda División · [AD Ceuta FC – Eibar](informes/2026-12-19_ad-ceuta-fc-vs-eibar.md)
 - 16:30 · Eredivisie · [Excelsior – AZ Alkmaar](informes/2026-12-19_excelsior-vs-az-alkmaar.md) · 1X2: 4.75 / 4.20 / 1.60
 - 18:00 · Serie A · [AC Milan – Como](informes/2026-12-19_ac-milan-vs-como.md) · 1X2: 2.60 / 3.50 / 2.55
-- 18:00 · Liga I · [FC Botosani – FCSB](informes/2026-12-19_fc-botosani-vs-fcsb.md)
 - 18:00 · Coupe de France · [Lannion – Le Mans](informes/2026-12-19_lannion-vs-le-mans.md)
 - 18:00 · Coupe de France · [Racing Colombes 92 – Le Havre](informes/2026-12-19_racing-colombes-92-vs-le-havre.md)
 - 18:00 · Coupe de France · [Châteaubriant – Stade Brestois 29](informes/2026-12-19_chateaubriant-vs-stade-brestois-29.md)
 - 18:00 · Coupe de France · [Union Cosnoise – Auxerre](informes/2026-12-19_union-cosnoise-vs-auxerre.md)
 - 18:00 · Coupe de France · [Saint Paul en Jarez – Estac Troyes](informes/2026-12-19_saint-paul-en-jarez-vs-estac-troyes.md)
+- 18:00 · Liga I · [FC Botosani – FCSB](informes/2026-12-19_fc-botosani-vs-fcsb.md)
 - 18:30 · LaLiga · [Osasuna – Villarreal](informes/2026-12-19_osasuna-vs-villarreal.md) · 1X2: 2.88 / 3.50 / 2.35
 - 18:30 · Premier League · [Liverpool – Tottenham](informes/2026-12-19_liverpool-vs-tottenham.md) · 1X2: 1.75 / 3.75 / 4.10
 - 18:30 · Bundesliga · [RB Leipzig – Borussia Dortmund](informes/2026-12-19_rb-leipzig-vs-borussia-dortmund.md) · 1X2: 2.10 / 4.10 / 2.90
@@ -252,9 +240,9 @@ _Actualizado el 12/12/2026 20:17 (hora España). Partidos guardados en la base d
 - 17:00 · Segunda Liga · [Torreense – Feirense](informes/2026-12-20_torreense-vs-feirense.md)
 - 17:30 · Premier League · [Arsenal – Manchester United](informes/2026-12-20_arsenal-vs-manchester-united.md) · 1X2: 1.48 / 4.10 / 6.50
 - 17:30 · Bundesliga · [Union Berlin – 1899 Hoffenheim](informes/2026-12-20_union-berlin-vs-1899-hoffenheim.md) · 1X2: 3.50 / 3.80 / 1.90
+- 17:30 · Coupe de France · [Riviera – Monaco](informes/2026-12-20_riviera-vs-monaco.md)
 - 17:30 · Serie C · [Lecco – Renate](informes/2026-12-20_lecco-vs-renate.md)
 - 17:30 · Serie C · [Treviso – Athletic Carpi](informes/2026-12-20_treviso-vs-athletic-carpi.md)
-- 17:30 · Coupe de France · [Riviera – Monaco](informes/2026-12-20_riviera-vs-monaco.md)
 - 18:00 · Serie A · [Genoa – Udinese](informes/2026-12-20_genoa-vs-udinese.md) · 1X2: 2.15 / 3.20 / 3.40
 - 18:30 · LaLiga · [Alaves – Elche](informes/2026-12-20_alaves-vs-elche.md) · 1X2: 1.75 / 3.60 / 4.50
 - 18:30 · LaLiga · [Getafe – Levante](informes/2026-12-20_getafe-vs-levante.md) · 1X2: 2.30 / 3.20 / 3.10
@@ -263,3 +251,7 @@ _Actualizado el 12/12/2026 20:17 (hora España). Partidos guardados en la base d
 - 19:00 · Liga I · [Dinamo Bucuresti – Rapid](informes/2026-12-20_dinamo-bucuresti-vs-rapid.md)
 - 19:30 · Bundesliga · [FC Schalke 04 – Borussia Mönchengladbach](informes/2026-12-20_fc-schalke-04-vs-borussia-monchengladbach.md) · 1X2: 2.15 / 3.60 / 3.00
 - 20:00 · Eredivisie · [PSV Eindhoven – PEC Zwolle](informes/2026-12-20_psv-eindhoven-vs-pec-zwolle.md) · 1X2: 1.10 / 9.50 / 15.00
+- 20:45 · Serie A · [Atalanta – Napoli](informes/2026-12-20_atalanta-vs-napoli.md)
+- 21:00 · LaLiga · [Deportivo La Coruna – Real Madrid](informes/2026-12-20_deportivo-la-coruna-vs-real-madrid.md)
+- 21:00 · Segunda División · [Castellón – Granada CF](informes/2026-12-20_castellon-vs-granada-cf.md)
+- 21:00 · Coupe de France · [Lens – Reipertswiller](informes/2026-12-20_lens-vs-reipertswiller.md)

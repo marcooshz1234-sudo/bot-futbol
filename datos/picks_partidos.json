@@ -1403,7 +1403,7 @@
    "liga": "LaLiga",
    "datos": [
     "Peñas malaguistas protestarán en el partido contra el FC Barcelona para pedir cambios en el club (El Periódico)",
-    "Francis Bravo, el nuevo entrenador interino del Málaga que ya ganó al Barcelona como jugador (OkDiario)",
+    "Javi Gracia, presentado como nuevo entrenador del Málaga CF (Málaga CF)",
     "Los partidos del Malaga llevan 3,5 goles de media (últimos 8).",
     "Los partidos del Barcelona llevan 4,1 goles de media (últimos 8)."
    ],
@@ -1630,11 +1630,10 @@
    "visitante": "Lens",
    "liga": "Ligue 1",
    "datos": [
-    "El árbitro (Eric Wattellier) saca 3,6 tarjetas por partido",
     "Los partidos del Nice llevan 3,6 goles de media (últimos 8).",
     "Los partidos del Lens llevan 4,0 goles de media (últimos 8).",
     "El Nice no ha perdido en 6 de sus últimos 10.",
-    "Lens jugó hace 2 días (Champions): puede llegar cansado"
+    "El Nice ha ganado 3 de sus últimos 5 partidos."
    ],
    "picks": [
     {
@@ -1676,8 +1675,8 @@
    "visitante": "Bologna",
    "liga": "Serie A",
    "datos": [
+    "El técnico interino del Elche bate un récord con 33 años (Flashscore.pe)",
     "Flamengo anuncia al uruguayo Joaquín Papa como su nuevo entrenador (diez.bo)",
-    "Noticia Banco Guayaquil | Flamengo confirmó a Joaquín Papa como su nuevo entrenador (Studiofutbol)",
     "El Bologna ha marcado en 9 de sus últimos 10.",
     "El Como ha encajado en 5 de sus últimos 10.",
     "Los partidos del Como llevan 2,8 goles de media (últimos 8)."
@@ -1826,7 +1825,6 @@
    "visitante": "Racing Santander",
    "liga": "LaLiga",
    "datos": [
-    "El árbitro (Miguel Angel Ortiz Arias) saca 4,5 tarjetas por partido",
     "Los partidos del Real Betis llevan 3,2 goles de media (últimos 8).",
     "Los partidos del Racing Santander llevan 3,4 goles de media (últimos 8)."
    ],
@@ -3117,9 +3115,7 @@
    "local": "Real Sociedad",
    "visitante": "Getafe",
    "liga": "LaLiga",
-   "datos": [
-    "La contundente respuesta de la exjefa de prensa del Getafe a Roberto Gómez: \"La afición está en su derecho de protestar\" (MARCA)"
-   ],
+   "datos": [],
    "picks": [
     {
      "sel": "1570491|Corners Over Under|Over 9.5",
