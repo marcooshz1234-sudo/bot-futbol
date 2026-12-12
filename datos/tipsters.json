@@ -10342,5 +10342,25 @@
    "cuota_bet365": 2.45,
    "prob_cuota": 0.704
   }
+ },
+ {
+  "tipster": "MERIDIANPICKS 🌐",
+  "fuente": "-1003548284566/240",
+  "dia": "2026-12-12",
+  "local": "Liverpool",
+  "visitante": "Leeds",
+  "partido_id": 1557514,
+  "texto": "Liverpool o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 1.9,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Premier League",
+   "cuota_bet365": 1.25,
+   "prob_cuota": 0.526
+  }
  }
 ]

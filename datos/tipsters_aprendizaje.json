@@ -37,7 +37,7 @@
    "prob_cuota": 12.249
   },
   "MERIDIANPICKS 🌐": {
-   "n": 24,
+   "n": 25,
    "verdes": 12,
    "rojos": 12,
    "nulos": 0,
@@ -274,7 +274,7 @@
    "prob_cuota": 10.509
   },
   "Double Chance Home/Draw": {
-   "n": 20,
+   "n": 21,
    "verdes": 16,
    "rojos": 4,
    "nulos": 0,
@@ -1678,6 +1678,15 @@
    "resueltos_con_cuota": 2,
    "prob_cuota": 1.088
   },
+  "Liverpool": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": -1.0,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.513
+  },
   "AC Milan": {
    "n": 2,
    "verdes": 2,
@@ -1991,15 +2000,6 @@
    "nulos": 0,
    "unidades": 0.0
   },
-  "Liverpool": {
-   "n": 1,
-   "verdes": 0,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": -1.0,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.513
-  },
   "Napoli": {
    "n": 1,
    "verdes": 0,
@@ -2188,7 +2188,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 232,
+   "n": 233,
    "verdes": 99,
    "rojos": 42,
    "nulos": 0,
@@ -2289,7 +2289,7 @@
    "prob_cuota": 35.216
   },
   "1,80-2,20": {
-   "n": 55,
+   "n": 56,
    "verdes": 27,
    "rojos": 13,
    "nulos": 0,
@@ -2351,6 +2351,15 @@
    "resueltos_con_cuota": 22,
    "prob_cuota": 14.02
   },
+  "Premier League": {
+   "n": 28,
+   "verdes": 4,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": 0.37,
+   "resueltos_con_cuota": 5,
+   "prob_cuota": 3.518
+  },
   "Serie A": {
    "n": 27,
    "verdes": 3,
@@ -2359,15 +2368,6 @@
    "unidades": -0.73,
    "resueltos_con_cuota": 6,
    "prob_cuota": 2.826
-  },
-  "Premier League": {
-   "n": 27,
-   "verdes": 4,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": 0.37,
-   "resueltos_con_cuota": 5,
-   "prob_cuota": 3.518
   },
   "Bundesliga": {
    "n": 21,
@@ -2476,7 +2476,7 @@
    "prob_cuota": 37.245
   },
   "local": {
-   "n": 99,
+   "n": 100,
    "verdes": 60,
    "rojos": 29,
    "nulos": 0,
@@ -2496,7 +2496,7 @@
  },
  "por_que": {
   "—": {
-   "n": 309,
+   "n": 310,
    "verdes": 94,
    "rojos": 55,
    "nulos": 0,
@@ -2570,7 +2570,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 371,
+   "n": 372,
    "verdes": 131,
    "rojos": 62,
    "nulos": 0,

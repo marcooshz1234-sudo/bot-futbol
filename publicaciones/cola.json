@@ -8476,5 +8476,84 @@
     ],
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "caducada": "fuera de las 5 grandes"
+  },
+  {
+    "id": "2026-12-12-combi-partido-1575256",
+    "fecha": "2026-12-12T15:04",
+    "texto": "Os dejo la combi del SC Paderborn 07 – SV Elversberg 🇩🇪🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 SC Paderborn 07 marca 2 o más\n🍀 Santiago Castaneda: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 SC Paderborn 07 o empate\n\n📈 Cuota @4,00 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575256|Total - Home|Over 1.5",
+      "1575256|Home Player Shots|Santiago Castaneda - 1",
+      "1575256|Goals Over/Under - Second Half|Over 1.5",
+      "1575256|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.73,
+      1.36,
+      1.67,
+      1.4
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "SC Paderborn 07",
+      "visitante": "SV Elversberg",
+      "id_l": 185,
+      "id_v": 1660,
+      "logo_l": "https://media.api-sports.io/football/teams/185.png",
+      "logo_v": "https://media.api-sports.io/football/teams/1660.png",
+      "fecha": "2026-12-12T15:30",
+      "liga": "Bundesliga"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.08,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-12T14:47",
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado",
+      "instagram_story": "17974884989962059"
+    }
+  },
+  {
+    "id": "2026-12-12-combi-partido-1575250",
+    "fecha": "2026-12-12T15:04",
+    "texto": "Os dejo la combi del Borussia Dortmund – FC Augsburg 🇩🇪🔥\n🎢 Cuota grande, stake pequeño 🤏\n\n🍀 Felix Nmecha: 2+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Borussia Dortmund marca 2 o más\n🍀 Fabian Rieder: 1+ tiros\n🍀 FC Augsburg hace más de 2,5 córners\n\n📈 Cuota @6,67 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1575250|Home Player Shots|Felix Nmecha - 2",
+      "1575250|Goals Over/Under - Second Half|Over 1.5",
+      "1575250|Total - Home|Over 1.5",
+      "1575250|Away Player Shots|Fabian Rieder - 1",
+      "1575250|Away Corners Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.36,
+      1.57,
+      1.4,
+      1.4,
+      1.62
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Borussia Dortmund",
+      "visitante": "FC Augsburg",
+      "id_l": 165,
+      "id_v": 170,
+      "logo_l": "https://media.api-sports.io/football/teams/165.png",
+      "logo_v": "https://media.api-sports.io/football/teams/170.png",
+      "fecha": "2026-12-12T15:30",
+      "liga": "Bundesliga"
+    },
+    "solo_redes": true,
+    "cuota_total": 6.67,
+    "cuota_calculada": true,
+    "alineacion_ok": true
   }
 ]
