@@ -1,0 +1,183 @@
+# SC Freiburg – VfB Stuttgart
+**Bundesliga** · Regular Season - 14 · 20/12/2026 15:30 (hora España) · Europa-Park Stadion
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
+
+## Cuotas Bet365
+_Actualizadas: 12/12 20:16_
+
+- **1X2:** 1 **2.05**  ·  X **4.00**  ·  2 **3.00**
+- **Doble oportunidad:** 1X **1.36**  ·  12 **1.22**  ·  X2 **1.73**
+- **Ambos marcan:** Sí **1.44**  ·  No **2.62**
+- **Goles más/menos:**
+    - 1,5: más **1.14** · menos **5.50**
+    - 2,5: más **1.50** · menos **2.62**
+    - 3,5: más **2.20** · menos **1.67**
+    - 4,5: más **3.75** · menos **1.28**
+    - 5,5: más **6.50** · menos **1.11**
+    - 6,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Goles del local:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **7.00** · menos **1.10**
+- **Goles del visitante:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **1X2 descanso:** 1 **2.60**  ·  X **2.50**  ·  2 **3.40**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **7.00** · menos **1.10**
+- **Both Teams Score - First Half:** Sí **3.40**  ·  No **1.30**
+- **Both Teams To Score - Second Half:** Sí **2.50**  ·  No **1.50**
+- **To Win Either Half:** 1 **1.53**  ·  2 **1.91**
+- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **3.40**
+- **Win Both Halves:** 1 **6.00**  ·  2 **11.00**
+- **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **4.50**  ·  Away/Yes **4.75**  ·  Home/No **4.50**  ·  Draw/No **21.00**  ·  Away/No **7.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.67**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **3.40**
+- **Away Player Shots On Target Total:** Chris Fuhrich **41.00**  ·  Maximilian Mittelstadt **51.00**  ·  Leo Sauer **41.00**  ·  Yuito Suzuki **26.00**  ·  Bilal El Khannous **67.00**  ·  Lorenz Assignon **51.00**  ·  Rihito Yamamoto **51.00**  ·  Lucas Holer **9.50**  ·  Dzenan Pejcinovic **7.00**  ·  Derry Scherhant **15.00**  ·  Dan-Axel Zagadou **26.00**  ·  Leonidas Stergiou **15.00**  ·  Nikolas Nartey **34.00**  ·  Lukas Kubler **34.00**  ·  Christian Gunter **81.00**  ·  Grischa Promel **12.00**  ·  Yannick Engelhardt **51.00**  ·  Berkay Yilmaz **81.00**  ·  Finn Jeltsch **23.00**  ·  Jan-Niklas Beste **29.00**  ·  Yanik Spalt **51.00**  ·  Rouven Tarnutzer **34.00**  ·  Jarzinho Malanga **26.00**  ·  Mateo Zelic **12.00**  ·  Angelo Stiller **67.00**  ·  Atakan Karazor **26.00**  ·  Deniz Undav **8.00**  ·  Ermedin Demirovic **9.00**  ·  Jamie Leweling **34.00**  ·  Josha Vagnoman **101.00**  ·  Ramon Hendriks **17.00**  ·  Julian Chabot **17.00**  ·  Ameen Al Dakhil **34.00**  ·  Igor Matanovic **8.50**  ·  Philipp Treu **81.00**  ·  Anthony Jung **29.00**  ·  Bruno Ogbus **21.00**  ·  Jordy Makengo **126.00**  ·  Matthias Ginter **11.00**  ·  Max Rosenfelder **15.00**  ·  Maximilian Eggestein **41.00**  ·  Patrick Osterhage **51.00**  ·  Philipp Lienhart **15.00**  ·  Vincenzo Grifo **23.00**  ·  Tiago Tomas **19.00**  ·  Cyriaque Irie **12.00**  ·  Keisuke Goto **15.00**  ·  Luca Jaquez **15.00**
+- **Home Player Shots:** Vincenzo Grifo - 1 **1.01**  ·  Igor Matanovic - 1 **1.02**  ·  Keisuke Goto - 1 **1.05**  ·  Yuito Suzuki - 1 **1.03**  ·  Jan-Niklas Beste - 1 **1.03**  ·  Lucas Holer - 1 **1.05**  ·  Derry Scherhant - 1 **1.04**  ·  Cyriaque Irie - 1 **1.10**  ·  Maximilian Eggestein - 1 **1.14**  ·  Rouven Tarnutzer - 1 **1.08**  ·  Patrick Osterhage - 1 **1.18**  ·  Rihito Yamamoto - 1 **1.22**  ·  Lukas Kubler - 1 **1.33**  ·  Philipp Treu - 1 **1.50**  ·  Christian Gunter - 1 **1.53**  ·  Yannick Engelhardt - 1 **1.53**  ·  Berkay Yilmaz - 1 **1.67**  ·  Bruno Ogbus - 1 **1.67**  ·  Matthias Ginter - 1 **1.44**  ·  Max Rosenfelder - 1 **1.83**  ·  Philipp Lienhart - 1 **1.67**  ·  Anthony Jung - 1 **2.25**  ·  Jordy Makengo - 1 **2.25**  ·  Vincenzo Grifo - 2 **1.11**  ·  Igor Matanovic - 2 **1.12**  ·  Keisuke Goto - 2 **1.30**  ·  Yuito Suzuki - 2 **1.18**  ·  Jan-Niklas Beste - 2 **1.20**  ·  Lucas Holer - 2 **1.25**  ·  Derry Scherhant - 2 **1.22**  ·  Cyriaque Irie - 2 **1.44**  ·  Maximilian Eggestein - 2 **1.62**  ·  Rouven Tarnutzer - 2 **1.44**  ·  Patrick Osterhage - 2 **1.83**  ·  Rihito Yamamoto - 2 **1.91**  ·  Lukas Kubler - 2 **2.38**  ·  Philipp Treu - 2 **3.25**  ·  Christian Gunter - 2 **3.40**  ·  Yannick Engelhardt - 2 **3.40**  ·  Berkay Yilmaz - 2 **4.00**  ·  Bruno Ogbus - 2 **4.00**  ·  Matthias Ginter - 2 **3.00**  ·  Max Rosenfelder - 2 **5.00**  ·  Philipp Lienhart - 2 **4.00**  ·  Anthony Jung - 2 **8.00**  ·  Jordy Makengo - 2 **8.00**  ·  Vincenzo Grifo - 3 **1.33**  ·  Igor Matanovic - 3 **1.40**  ·  Keisuke Goto - 3 **1.83**  ·  Yuito Suzuki - 3 **1.57**  ·  Jan-Niklas Beste - 3 **1.57**  ·  Lucas Holer - 3 **1.73**  ·  Derry Scherhant - 3 **1.67**  ·  Cyriaque Irie - 3 **2.25**  ·  Maximilian Eggestein - 3 **2.75**  ·  Rouven Tarnutzer - 3 **2.25**  ·  Patrick Osterhage - 3 **3.40**  ·  Rihito Yamamoto - 3 **3.75**  ·  Lukas Kubler - 3 **5.50**  ·  Philipp Treu - 3 **8.00**  ·  Christian Gunter - 3 **9.00**  ·  Yannick Engelhardt - 3 **9.00**  ·  Berkay Yilmaz - 3 **11.00**  ·  Bruno Ogbus - 3 **11.00**  ·  Matthias Ginter - 3 **7.00**  ·  Max Rosenfelder - 3 **15.00**  ·  Philipp Lienhart - 3 **11.00**  ·  Anthony Jung - 3 **21.00**  ·  Jordy Makengo - 3 **21.00**  ·  Vincenzo Grifo - 4 **1.83**  ·  Igor Matanovic - 4 **2.00**  ·  Keisuke Goto - 4 **3.00**  ·  Yuito Suzuki - 4 **2.38**  ·  Jan-Niklas Beste - 4 **2.38**  ·  Lucas Holer - 4 **2.75**  ·  Derry Scherhant - 4 **2.62**  ·  Cyriaque Irie - 4 **4.00**  ·  Maximilian Eggestein - 4 **5.50**  ·  Rouven Tarnutzer - 4 **4.00**  ·  Patrick Osterhage - 4 **7.00**  ·  Rihito Yamamoto - 4 **9.00**  ·  Lukas Kubler - 4 **13.00**  ·  Philipp Treu - 4 **19.00**  ·  Christian Gunter - 4 **21.00**  ·  Yannick Engelhardt - 4 **21.00**  ·  Vincenzo Grifo - 5 **2.75**  ·  Igor Matanovic - 5 **3.25**  ·  Keisuke Goto - 5 **5.50**  ·  Yuito Suzuki - 5 **4.00**  ·  Jan-Niklas Beste - 5 **4.00**  ·  Lucas Holer - 5 **5.00**  ·  Derry Scherhant - 5 **4.33**  ·  Cyriaque Irie - 5 **9.00**  ·  Maximilian Eggestein - 5 **13.00**  ·  Rouven Tarnutzer - 5 **8.00**  ·  Patrick Osterhage - 5 **17.00**  ·  Rihito Yamamoto - 5 **19.00**  ·  Vincenzo Grifo - 6 **4.50**  ·  Igor Matanovic - 6 **5.50**  ·  Keisuke Goto - 6 **11.00**  ·  Yuito Suzuki - 6 **7.00**  ·  Jan-Niklas Beste - 6 **7.00**  ·  Lucas Holer - 6 **10.00**  ·  Derry Scherhant - 6 **9.00**  ·  Cyriaque Irie - 6 **17.00**  ·  Maximilian Eggestein - 6 **21.00**  ·  Rouven Tarnutzer - 6 **17.00**  ·  Vincenzo Grifo - 7 **8.00**  ·  Igor Matanovic - 7 **10.00**  ·  Keisuke Goto - 7 **21.00**  ·  Yuito Suzuki - 7 **15.00**  ·  Jan-Niklas Beste - 7 **15.00**  ·  Lucas Holer - 7 **19.00**  ·  Vincenzo Grifo - 8 **15.00**  ·  Igor Matanovic - 8 **19.00**  ·  Yuito Suzuki - 8 **21.00**  ·  Vincenzo Grifo - 9 **21.00**  ·  Derry Scherhant - 7 **17.00**  ·  Matthias Ginter - 4 **19.00**  ·  Jan-Niklas Beste - 8 **21.00**  ·  Mateo Zelic - 2 **1.44**  ·  Mateo Zelic - 1 **1.10**  ·  Mateo Zelic - 3 **2.25**  ·  Mateo Zelic - 4 **4.00**  ·  Mateo Zelic - 5 **9.00**  ·  Mateo Zelic - 6 **17.00**
+- **Away Player Shots:** Deniz Undav - 1 **1.03**  ·  Tiago Tomas - 1 **1.03**  ·  Dzenan Pejcinovic - 1 **1.04**  ·  Leo Sauer - 1 **1.04**  ·  Ermedin Demirovic - 1 **1.05**  ·  Bilal El Khannous - 1 **1.11**  ·  Jamie Leweling - 1 **1.11**  ·  Jarzinho Malanga - 1 **1.14**  ·  Chris Fuhrich - 1 **1.12**  ·  Nikolas Nartey - 1 **1.18**  ·  Maximilian Mittelstadt - 1 **1.28**  ·  Grischa Promel - 1 **1.25**  ·  Angelo Stiller - 1 **1.57**  ·  Lorenz Assignon - 1 **1.62**  ·  Julian Chabot - 1 **1.67**  ·  Atakan Karazor - 1 **1.83**  ·  Dan-Axel Zagadou - 1 **1.83**  ·  Leonidas Stergiou - 1 **1.83**  ·  Luca Jaquez - 1 **1.83**  ·  Ameen Al Dakhil - 1 **2.25**  ·  Finn Jeltsch - 1 **2.25**  ·  Maximilian Herwerth - 1 **2.25**  ·  Ramon Hendriks - 1 **2.25**  ·  Deniz Undav - 2 **1.20**  ·  Tiago Tomas - 2 **1.20**  ·  Dzenan Pejcinovic - 2 **1.20**  ·  Leo Sauer - 2 **1.22**  ·  Ermedin Demirovic - 2 **1.25**  ·  Bilal El Khannous - 2 **1.53**  ·  Jamie Leweling - 2 **1.53**  ·  Jarzinho Malanga - 2 **1.62**  ·  Chris Fuhrich - 2 **1.62**  ·  Nikolas Nartey - 2 **1.80**  ·  Maximilian Mittelstadt - 2 **2.20**  ·  Grischa Promel - 2 **2.10**  ·  Angelo Stiller - 2 **3.50**  ·  Lorenz Assignon - 2 **3.75**  ·  Julian Chabot - 2 **3.75**  ·  Atakan Karazor - 2 **5.00**  ·  Dan-Axel Zagadou - 2 **5.00**  ·  Leonidas Stergiou - 2 **5.00**  ·  Luca Jaquez - 2 **5.00**  ·  Ameen Al Dakhil - 2 **8.00**  ·  Finn Jeltsch - 2 **8.00**  ·  Maximilian Herwerth - 2 **8.00**  ·  Ramon Hendriks - 2 **8.00**  ·  Deniz Undav - 3 **1.57**  ·  Tiago Tomas - 3 **1.57**  ·  Dzenan Pejcinovic - 3 **1.62**  ·  Leo Sauer - 3 **1.67**  ·  Ermedin Demirovic - 3 **1.73**  ·  Bilal El Khannous - 3 **2.50**  ·  Jamie Leweling - 3 **2.50**  ·  Jarzinho Malanga - 3 **2.75**  ·  Chris Fuhrich - 3 **2.75**  ·  Nikolas Nartey - 3 **3.40**  ·  Maximilian Mittelstadt - 3 **4.50**  ·  Grischa Promel - 3 **4.33**  ·  Angelo Stiller - 3 **10.00**  ·  Lorenz Assignon - 3 **11.00**  ·  Julian Chabot - 3 **11.00**  ·  Atakan Karazor - 3 **15.00**  ·  Dan-Axel Zagadou - 3 **15.00**  ·  Leonidas Stergiou - 3 **15.00**  ·  Luca Jaquez - 3 **15.00**  ·  Ameen Al Dakhil - 3 **21.00**  ·  Finn Jeltsch - 3 **21.00**  ·  Maximilian Herwerth - 3 **21.00**  ·  Ramon Hendriks - 3 **21.00**  ·  Deniz Undav - 4 **2.38**  ·  Tiago Tomas - 4 **2.38**  ·  Dzenan Pejcinovic - 4 **2.50**  ·  Leo Sauer - 4 **2.62**  ·  Ermedin Demirovic - 4 **2.75**  ·  Bilal El Khannous - 4 **4.50**  ·  Jamie Leweling - 4 **4.50**  ·  Jarzinho Malanga - 4 **5.50**  ·  Chris Fuhrich - 4 **5.50**  ·  Nikolas Nartey - 4 **7.00**  ·  Maximilian Mittelstadt - 4 **11.00**  ·  Grischa Promel - 4 **10.00**  ·  Deniz Undav - 5 **4.00**  ·  Tiago Tomas - 5 **4.00**  ·  Dzenan Pejcinovic - 5 **4.33**  ·  Leo Sauer - 5 **4.50**  ·  Ermedin Demirovic - 5 **5.00**  ·  Bilal El Khannous - 5 **10.00**  ·  Jamie Leweling - 5 **10.00**  ·  Jarzinho Malanga - 5 **13.00**  ·  Chris Fuhrich - 5 **11.00**  ·  Deniz Undav - 6 **8.00**  ·  Tiago Tomas - 6 **7.00**  ·  Dzenan Pejcinovic - 6 **8.00**  ·  Leo Sauer - 6 **9.00**  ·  Ermedin Demirovic - 6 **10.00**  ·  Bilal El Khannous - 6 **21.00**  ·  Deniz Undav - 7 **15.00**  ·  Tiago Tomas - 7 **15.00**  ·  Dzenan Pejcinovic - 7 **15.00**  ·  Leo Sauer - 7 **17.00**  ·  Ermedin Demirovic - 7 **19.00**  ·  Julian Chabot - 4 **21.00**  ·  Lorenz Assignon - 4 **21.00**  ·  Angelo Stiller - 4 **21.00**  ·  Grischa Promel - 5 **21.00**  ·  Nikolas Nartey - 5 **15.00**  ·  Maximilian Mittelstadt - 5 **21.00**  ·  Chris Fuhrich - 6 **21.00**  ·  Jamie Leweling - 6 **21.00**  ·  Deniz Undav - 8 **21.00**  ·  Tiago Tomas - 8 **21.00**  ·  Dzenan Pejcinovic - 8 **21.00**  ·  Yanik Spalt - 1 **1.62**  ·  Yanik Spalt - 2 **3.75**  ·  Yanik Spalt - 3 **11.00**  ·  Yanik Spalt - 4 **21.00**  ·  Jarzinho Malanga - 6 **21.00**  ·  Josha Vagnoman - 1 **1.44**  ·  Josha Vagnoman - 2 **3.00**  ·  Josha Vagnoman - 3 **7.00**  ·  Josha Vagnoman - 4 **19.00**
+- **Anytime Goal Scorer:** Chris Fuhrich **5.00**  ·  Maximilian Mittelstadt **7.00**  ·  Leo Sauer **4.33**  ·  Yuito Suzuki **2.88**  ·  Bilal El Khannous **4.00**  ·  Lorenz Assignon **8.50**  ·  Rihito Yamamoto **6.00**  ·  Lucas Holer **2.88**  ·  Dzenan Pejcinovic **3.00**  ·  Derry Scherhant **3.10**  ·  Dan-Axel Zagadou **11.00**  ·  Leonidas Stergiou **11.00**  ·  Nikolas Nartey **5.50**  ·  Lukas Kubler **6.00**  ·  Christian Gunter **9.00**  ·  Grischa Promel **5.50**  ·  Yannick Engelhardt **7.50**  ·  Berkay Yilmaz **9.00**  ·  Finn Jeltsch **13.00**  ·  Maximilian Herwerth **13.00**  ·  Jan-Niklas Beste **3.25**  ·  Yanik Spalt **8.50**  ·  Rouven Tarnutzer **3.75**  ·  Jarzinho Malanga **4.33**  ·  Mateo Zelic **3.75**  ·  Angelo Stiller **11.00**  ·  Atakan Karazor **11.00**  ·  Deniz Undav **2.50**  ·  Ermedin Demirovic **2.88**  ·  Jamie Leweling **4.00**  ·  Josha Vagnoman **11.00**  ·  Ramon Hendriks **13.00**  ·  Julian Chabot **11.00**  ·  Ameen Al Dakhil **13.00**  ·  Igor Matanovic **2.25**  ·  Philipp Treu **9.00**  ·  Anthony Jung **13.00**  ·  Bruno Ogbus **9.00**  ·  Jordy Makengo **13.00**  ·  Matthias Ginter **7.00**  ·  Max Rosenfelder **11.00**  ·  Maximilian Eggestein **4.33**  ·  Patrick Osterhage **6.00**  ·  Philipp Lienhart **9.00**  ·  Vincenzo Grifo **2.50**  ·  Tiago Tomas **3.25**  ·  Cyriaque Irie **3.75**  ·  Keisuke Goto **3.10**  ·  Luca Jaquez **11.00**
+- **Player to Score or Assist:** Chris Fuhrich **2.62**  ·  Maximilian Mittelstadt **3.20**  ·  Leo Sauer **2.75**  ·  Yuito Suzuki **2.00**  ·  Bilal El Khannous **2.40**  ·  Lorenz Assignon **3.75**  ·  Rihito Yamamoto **3.40**  ·  Lucas Holer **2.05**  ·  Dzenan Pejcinovic **2.30**  ·  Derry Scherhant **2.10**  ·  Dan-Axel Zagadou **6.50**  ·  Leonidas Stergiou **6.50**  ·  Nikolas Nartey **3.50**  ·  Lukas Kubler **3.75**  ·  Christian Gunter **3.75**  ·  Grischa Promel **3.25**  ·  Yannick Engelhardt **4.00**  ·  Berkay Yilmaz **4.00**  ·  Finn Jeltsch **8.00**  ·  Maximilian Herwerth **8.00**  ·  Jan-Niklas Beste **2.05**  ·  Yanik Spalt **3.25**  ·  Rouven Tarnutzer **2.50**  ·  Jarzinho Malanga **3.00**  ·  Mateo Zelic **2.30**  ·  Angelo Stiller **3.50**  ·  Atakan Karazor **5.50**  ·  Deniz Undav **1.95**  ·  Ermedin Demirovic **2.10**  ·  Jamie Leweling **2.40**  ·  Josha Vagnoman **4.50**  ·  Ramon Hendriks **6.00**  ·  Julian Chabot **7.00**  ·  Ameen Al Dakhil **6.00**  ·  Igor Matanovic **1.80**  ·  Philipp Treu **4.00**  ·  Anthony Jung **7.50**  ·  Bruno Ogbus **7.00**  ·  Jordy Makengo **7.50**  ·  Matthias Ginter **3.60**  ·  Max Rosenfelder **7.00**  ·  Maximilian Eggestein **3.10**  ·  Patrick Osterhage **4.00**  ·  Philipp Lienhart **5.50**  ·  Vincenzo Grifo **1.73**  ·  Tiago Tomas **2.50**  ·  Cyriaque Irie **2.50**  ·  Keisuke Goto **2.40**  ·  Luca Jaquez **7.00**
+
+## Estadísticas de equipo
+| | SC Freiburg (total) | SC Freiburg en casa | VfB Stuttgart (total) | VfB Stuttgart fuera |
+|---|---|---|---|---|
+| Partidos analizados | 22 | 12 | 22 | 12 |
+| Forma (últimos 5) | VEVEV | VEEVV | VDDVE | DDEDV |
+| Balance | 16V 3E 3D | 9V 2E 1D | 10V 3E 9D | 5V 1E 6D |
+| Goles a favor / partido | 2,23 | 2,58 | 1,59 | 1,50 |
+| Goles en contra / partido | 1,18 | 1,25 | 1,41 | 1,58 |
+| Goles a favor 1ª parte | 0,86 | 1,00 | 0,73 | 0,50 |
+| Goles a favor 2ª parte | 1,36 | 1,58 | 0,86 | 1,00 |
+| Goles en contra 1ª parte | 0,68 | 0,75 | 0,59 | 0,67 |
+| Goles en contra 2ª parte | 0,50 | 0,50 | 0,82 | 0,92 |
+| Más de 1,5 goles | 86% | 100% | 73% | 75% |
+| Más de 2,5 goles | 77% | 83% | 55% | 50% |
+| Más de 3,5 goles | 45% | 58% | 36% | 33% |
+| Ambos marcan | 73% | 83% | 50% | 33% |
+| Portería a cero | 23% | 17% | 27% | 42% |
+| Se queda sin marcar | 5% | 0% | 27% | 33% |
+| xG a favor | 1,74 | 1,96 | 2,03 | 2,26 |
+| xG en contra | 1,23 | 1,14 | 1,82 | 2,15 |
+| Tiros / partido | 16,3 | 17,2 | 17,4 | 16,8 |
+| Tiros a puerta / partido | 5,5 | 6,0 | 5,4 | 5,4 |
+| Tiros recibidos | 9,7 | 9,2 | 16,6 | 18,5 |
+| Tiros a puerta recibidos | 3,0 | 2,8 | 5,1 | 6,0 |
+| Posesión media % | 52 | 55 | 57 | 56 |
+| Córners a favor | 5,0 | 4,8 | 6,5 | 5,9 |
+| Córners en contra | 3,5 | 2,9 | 5,6 | 6,2 |
+| Córners a favor 1ª parte | 2,6 | 2,4 | 2,5 | 2,6 |
+| Córners a favor 2ª parte | 2,5 | 2,4 | 3,9 | 3,3 |
+| Córners totales del partido | 8,5 | 7,8 | 12,0 | 12,1 |
+| Córners totales 1ª parte | 4,3 | 3,8 | 5,4 | 5,6 |
+| Córners totales 2ª parte | 4,2 | 4,0 | 6,6 | 6,5 |
+| Más de 8,5 córners | 45% | 33% | 86% | 100% |
+| Más de 9,5 córners | 32% | 17% | 77% | 83% |
+| Más de 10,5 córners | 18% | 17% | 68% | 67% |
+| Faltas cometidas | 10,4 | 10,4 | 11,0 | 11,5 |
+| Faltas recibidas | 13,2 | 13,7 | 10,5 | 10,4 |
+| Amarillas propias | 1,9 | 1,8 | 1,6 | 1,8 |
+| Amarillas del rival | 2,0 | 2,1 | 2,2 | 1,8 |
+| Rojas / partido | 0,05 | 0,08 | 0,00 | 0,00 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles SC Freiburg | Recibe SC Freiburg | Tarjetas SC Freiburg | Goles VfB Stuttgart | Recibe VfB Stuttgart | Tarjetas VfB Stuttgart |
+|---|---|---|---|---|---|---|
+| 1-15' | 8 | 3 | 1 | 3 | 5 | 3 |
+| 16-30' | 7 | 6 | 3 | 7 | 4 | 3 |
+| 31-45' | 4 | 6 | 8 | 6 | 4 | 12 |
+| 46-60' | 8 | 2 | 9 | 6 | 5 | 4 |
+| 61-75' | 10 | 1 | 8 | 6 | 7 | 6 |
+| 76-90' | 12 | 8 | 14 | 7 | 6 | 7 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-04-23 · DFB Pokal: VfB Stuttgart 2-1 SC Freiburg
+- 2026-02-01 · Bundesliga: VfB Stuttgart 1-0 SC Freiburg
+- 2025-09-13 · Bundesliga: SC Freiburg 3-1 VfB Stuttgart
+- 2025-01-18 · Bundesliga: VfB Stuttgart 4-0 SC Freiburg
+- 2024-08-24 · Bundesliga: SC Freiburg 3-1 VfB Stuttgart
+- 2024-02-03 · Bundesliga: SC Freiburg 1-3 VfB Stuttgart
+
+## Últimos partidos de SC Freiburg
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-10 | Conference League | SC Freiburg 2-1 Panathinaikos | casa | 1-4 | 10 (3) - 13 (2) | 2-2 |
+| 2026-12-05 | Bundesliga | SC Freiburg 1-1 1899 Hoffenheim | casa | 3-5 | 14 (7) - 12 (2) | 3-1 |
+| 2026-12-02 | DFB-Pokal | 1. FC Kaiserslautern 1-2 SC Freiburg | fuera | 4-6 | 17 (6) - 8 (3) | 2-4 |
+| 2026-11-29 | Bundesliga | SC Freiburg 2-2 RB Leipzig | casa | 4-4 | 13 (3) - 16 (6) | 0-3 |
+| 2026-11-26 | Conference League | SC Freiburg 2-1 Twente | casa | 2-2 | 15 (4) - 10 (5) | 4-3 |
+| 2026-11-21 | Bundesliga | SV Elversberg 0-1 SC Freiburg | fuera | 3-5 | 9 (1) - 10 (2) | 3-0 |
+
+## Jugadores de SC Freiburg
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| M. Eggestein | M | 22 | 1980 | 5 | 1 | 23 | 1,0 | 10 | 0,5 | 10 | 17 | 0,8 | 4 | 0 |
+| M. Ginter | D | 22 | 1968 | 3 | 3 | 31 | 1,4 | 11 | 0,5 | 7 | 28 | 1,3 | 2 | 0 |
+| M. Backhaus | G | 20 | 1800 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
+| I. Matanović | F | 22 | 1531 | 12 | 3 | 61 | 2,8 | 31 | 1,4 | 27 | 41 | 1,9 | 4 | 0 |
+| Y. Engelhardt | M | 19 | 1515 | 2 | 2 | 15 | 0,8 | 4 | 0,2 | 28 | 19 | 1,0 | 5 | 0 |
+| J. Makengo | D | 19 | 1502 | 1 | 2 | 7 | 0,4 | 3 | 0,2 | 18 | 23 | 1,2 | 1 | 0 |
+| Y. Suzuki | M | 21 | 1469 | 6 | 1 | 27 | 1,3 | 14 | 0,7 | 14 | 19 | 0,9 | 5 | 1 |
+| P. Lienhart | D | 21 | 1433 | 0 | 1 | 5 | 0,2 | 0 | 0,0 | 9 | 13 | 0,6 | 3 | 0 |
+| P. Treu | D | 19 | 1254 | 0 | 1 | 4 | 0,2 | 2 | 0,1 | 10 | 30 | 1,6 | 1 | 0 |
+| J. Beste | M | 19 | 1156 | 1 | 2 | 15 | 0,8 | 2 | 0,1 | 7 | 19 | 1,0 | 5 | 0 |
+| D. Scherhant | M | 17 | 1101 | 3 | 7 | 26 | 1,5 | 11 | 0,6 | 22 | 17 | 1,0 | 0 | 0 |
+| L. Kübler | D | 18 | 911 | 2 | 1 | 10 | 0,6 | 3 | 0,2 | 16 | 9 | 0,5 | 0 | 0 |
+| V. Grifo | M | 20 | 896 | 2 | 6 | 21 | 1,1 | 11 | 0,6 | 3 | 4 | 0,2 | 1 | 0 |
+| Cyriaque Kalou Irié | M | 19 | 767 | 3 | 2 | 26 | 1,4 | 8 | 0,4 | 17 | 8 | 0,4 | 2 | 0 |
+| L. Höler | F | 18 | 617 | 1 | 0 | 18 | 1,0 | 5 | 0,3 | 8 | 7 | 0,4 | 3 | 0 |
+| M. Rosenfelder | D | 11 | 573 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 8 | 0,7 | 0 | 0 |
+| K. Goto | F | 19 | 354 | 5 | 0 | 7 | 0,4 | 5 | 0,3 | 12 | 8 | 0,4 | 1 | 0 |
+| P. Osterhage | M | 6 | 341 | 0 | 1 | 4 | 0,7 | 1 | 0,2 | 7 | 5 | 0,8 | 2 | 0 |
+| C. Günter | D | 5 | 315 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 1 | 0 |
+| F. Müller | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+
+## Últimos partidos de VfB Stuttgart
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-12 | Bundesliga | VfB Stuttgart 2-1 Union Berlin | casa | 9-3 | 27 (9) - 7 (1) | 1-3 |
+| 2026-12-09 | Champions League | VfB Stuttgart 0-1 Lille | casa | 9-3 | 12 (0) - 13 (5) | 2-3 |
+| 2026-12-06 | Bundesliga | SV Elversberg 5-2 VfB Stuttgart | fuera | 7-6 | 21 (4) - 24 (10) | 2-3 |
+| 2026-12-01 | DFB-Pokal | VfB Stuttgart 2-1 Dynamo Dresden | casa | 9-7 | 26 (8) - 15 (4) | 0-3 |
+| 2026-11-28 | Bundesliga | VfB Stuttgart 2-2 Eintracht Frankfurt | casa | 6-8 | 19 (5) - 20 (7) | 4-1 |
+| 2026-11-25 | Champions League | Inter 2-0 VfB Stuttgart | fuera | 6-11 | 13 (2) - 20 (5) | 1-2 |
+
+## Jugadores de VfB Stuttgart
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| M. Mittelstädt | D | 18 | 1483 | 2 | 1 | 14 | 0,8 | 6 | 0,3 | 19 | 19 | 1,1 | 4 | 0 |
+| J. Chabot | D | 18 | 1469 | 1 | 0 | 16 | 0,9 | 6 | 0,3 | 25 | 21 | 1,2 | 4 | 0 |
+| C. Führich | M | 21 | 1463 | 3 | 2 | 31 | 1,5 | 12 | 0,6 | 4 | 10 | 0,5 | 0 | 0 |
+| D. Undav | M | 21 | 1451 | 3 | 6 | 35 | 1,7 | 14 | 0,7 | 24 | 6 | 0,3 | 1 | 0 |
+| R. Hendriks | D | 19 | 1447 | 0 | 0 | 7 | 0,4 | 0 | 0,0 | 8 | 20 | 1,1 | 3 | 0 |
+| B. El Khannouss | M | 22 | 1407 | 4 | 2 | 36 | 1,6 | 16 | 0,7 | 7 | 20 | 0,9 | 1 | 0 |
+| G. Prömel | M | 19 | 1353 | 2 | 1 | 21 | 1,1 | 7 | 0,4 | 21 | 12 | 0,6 | 2 | 0 |
+| A. Stiller | M | 18 | 1349 | 0 | 4 | 10 | 0,6 | 3 | 0,2 | 15 | 21 | 1,2 | 2 | 0 |
+| E. Demirović | F | 22 | 1238 | 9 | 1 | 48 | 2,2 | 22 | 1,0 | 23 | 15 | 0,7 | 2 | 0 |
+| Finn Jeltsch | D | 17 | 1221 | 0 | 1 | 12 | 0,7 | 2 | 0,1 | 20 | 13 | 0,8 | 2 | 0 |
+| J. Leweling | F | 20 | 1049 | 2 | 1 | 24 | 1,2 | 5 | 0,2 | 5 | 17 | 0,8 | 1 | 0 |
+| F. Bredlow | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,3 | 1 | 0 |
+| D. Seimen | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| J. Vagnoman | D | 14 | 986 | 2 | 3 | 15 | 1,1 | 6 | 0,4 | 11 | 6 | 0,4 | 2 | 0 |
+| D. Pejčinović | F | 20 | 842 | 4 | 2 | 30 | 1,5 | 8 | 0,4 | 8 | 6 | 0,3 | 0 | 0 |
+| A. Karazor | M | 12 | 706 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 12 | 6 | 0,5 | 4 | 0 |
+| L. Jaquez | D | 9 | 521 | 1 | 0 | 6 | 0,7 | 2 | 0,2 | 4 | 1 | 0,1 | 2 | 0 |
+| N. Nartey | D | 12 | 432 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 11 | 13 | 1,1 | 2 | 0 |
+| Y. Spalt | M | 6 | 372 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 8 | 6 | 1,0 | 1 | 0 |
+| Tiago Tomás | M | 10 | 315 | 1 | 1 | 11 | 1,1 | 5 | 0,5 | 6 | 6 | 0,6 | 0 | 0 |

@@ -1,12 +1,12 @@
 # Eldense – FC Andorra
 **Segunda División** · Regular Season - 18 · 14/12/2026 20:30 (hora España) · Nuevo Pepico Amat
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 13:24_
+_Actualizadas: 12/12 20:13_
 
-- **1X2:** 1 **2.35**  ·  X **3.20**  ·  2 **3.10**
+- **1X2:** 1 **2.50**  ·  X **3.20**  ·  2 **2.88**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.36**  ·  X2 **1.57**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**

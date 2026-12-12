@@ -1,7 +1,7 @@
 # FC Andorra – Tenerife
 **Copa del Rey** · Round of 32 · 17/12/2026 19:00 (hora España) · Estadi de la FAF
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

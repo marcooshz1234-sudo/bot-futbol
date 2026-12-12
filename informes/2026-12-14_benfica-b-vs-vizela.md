@@ -1,10 +1,10 @@
 # Benfica B – Vizela
 **Segunda Liga** · Regular Season - 14 · 14/12/2026 19:00 (hora España) · Caixa Futebol Campus
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 13:24_
+_Actualizadas: 12/12 20:13_
 
 - **1X2:** 1 **2.00**  ·  X **3.25**  ·  2 **3.25**
 - **Doble oportunidad:** 1X **1.30**  ·  12 **1.30**  ·  X2 **1.67**

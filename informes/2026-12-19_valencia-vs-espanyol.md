@@ -1,10 +1,10 @@
 # Valencia – Espanyol
 **LaLiga** · Regular Season - 17 · 19/12/2026 16:15 (hora España) · Estadio de Mestalla
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:50_
+_Actualizadas: 12/12 20:15_
 
 - **1X2:** 1 **2.20**  ·  X **3.40**  ·  2 **3.20**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.30**  ·  X2 **1.67**

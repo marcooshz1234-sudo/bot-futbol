@@ -1,10 +1,10 @@
 # Manchester City – Hull City
 **Premier League** · Regular Season - 16 · 19/12/2026 16:00 (hora España) · Etihad Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:50_
+_Actualizadas: 12/12 20:15_
 
 - **1X2:** 1 **1.17**  ·  X **6.50**  ·  2 **13.00**
 - **Doble oportunidad:** 1X **1.04**  ·  12 **1.11**  ·  X2 **5.00**
@@ -14,7 +14,7 @@ _Actualizadas: 11/12 16:50_
     - 2,5: más **1.36** · menos **3.20**
     - 3,5: más **1.91** · menos **1.91**
     - 4,5: más **3.20** · menos **1.36**
-    - 5,5: más **5.00** · menos **1.17**
+    - 5,5: más **5.50** · menos **1.14**
     - 6,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.18** · menos **4.50**

@@ -1,16 +1,16 @@
 # 1899 Hoffenheim – Bayern München
 **Bundesliga** · Regular Season - 13 · 13/12/2026 17:30 (hora España) · Prezero Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 13:23_
+_Actualizadas: 12/12 20:13_
 
 - **1X2:** 1 **4.00**  ·  X **4.20**  ·  2 **1.75**
 - **Doble oportunidad:** 1X **2.00**  ·  12 **1.22**  ·  X2 **1.22**
 - **Ambos marcan:** Sí **1.33**  ·  No **3.25**
 - **Goles más/menos:**
-    - 1,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.10** · menos **7.00**
     - 2,5: más **1.33** · menos **3.40**
     - 3,5: más **1.80** · menos **2.00**
     - 4,5: más **2.75** · menos **1.44**

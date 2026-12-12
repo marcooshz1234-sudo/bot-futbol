@@ -1,10 +1,10 @@
 # Hull City – Tottenham
 **Premier League** · Regular Season - 15 · 14/12/2026 21:00 (hora España) · MKM Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 13:24_
+_Actualizadas: 12/12 20:14_
 
 - **1X2:** 1 **4.50**  ·  X **3.60**  ·  2 **1.80**
 - **Doble oportunidad:** 1X **1.95**  ·  12 **1.28**  ·  X2 **1.18**
@@ -30,7 +30,7 @@ _Actualizadas: 12/12 13:24_
     - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
-    - 9,5: más **1.80** · menos **1.91**
+    - 9,5: más **1.82** · menos **1.98**
 - **Córners 1X2:** 1 **3.10**  ·  X **8.50**  ·  2 **1.50**
 - **Tarjetas más/menos:**
     - 4,5: más **2.20** · menos **1.62**

@@ -1,0 +1,99 @@
+# PRO Vercelli – Albinoleffe
+**Serie C** · Girone A - 19 · 20/12/2026 14:30 (hora España) · Stadio Silvio Piola
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
+
+## Cuotas Bet365
+_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+
+## Estadísticas de equipo
+| | PRO Vercelli (total) | PRO Vercelli en casa | Albinoleffe (total) | Albinoleffe fuera |
+|---|---|---|---|---|
+| Partidos analizados | 18 | 9 | 18 | 9 |
+| Forma (últimos 5) | DEEEE | EEVVD | DDEVD | DVDED |
+| Balance | 4V 8E 6D | 4V 4E 1D | 5V 6E 7D | 4V 2E 3D |
+| Goles a favor / partido | 1,06 | 1,67 | 1,72 | 2,11 |
+| Goles en contra / partido | 1,67 | 1,56 | 1,67 | 1,44 |
+| Goles a favor 1ª parte | 0,44 | 0,89 | 0,94 | 1,22 |
+| Goles a favor 2ª parte | 0,61 | 0,78 | 0,78 | 0,89 |
+| Goles en contra 1ª parte | 0,67 | 0,56 | 0,83 | 0,78 |
+| Goles en contra 2ª parte | 1,00 | 1,00 | 0,83 | 0,67 |
+| Más de 1,5 goles | 78% | 89% | 83% | 78% |
+| Más de 2,5 goles | 44% | 56% | 72% | 78% |
+| Más de 3,5 goles | 33% | 44% | 33% | 33% |
+| Ambos marcan | 56% | 67% | 78% | 78% |
+| Portería a cero | 22% | 22% | 11% | 22% |
+| Se queda sin marcar | 33% | 11% | 22% | 22% |
+| xG a favor | – | – | – | – |
+| xG en contra | – | – | – | – |
+| Tiros / partido | – | – | – | – |
+| Tiros a puerta / partido | – | – | – | – |
+| Tiros recibidos | – | – | – | – |
+| Tiros a puerta recibidos | – | – | – | – |
+| Posesión media % | – | – | – | – |
+| Córners a favor | – | – | – | – |
+| Córners en contra | – | – | – | – |
+| Córners a favor 1ª parte | – | – | – | – |
+| Córners a favor 2ª parte | – | – | – | – |
+| Córners totales del partido | – | – | – | – |
+| Córners totales 1ª parte | – | – | – | – |
+| Córners totales 2ª parte | – | – | – | – |
+| Más de 8,5 córners | – | – | – | – |
+| Más de 9,5 córners | – | – | – | – |
+| Más de 10,5 córners | – | – | – | – |
+| Faltas cometidas | – | – | – | – |
+| Faltas recibidas | – | – | – | – |
+| Amarillas propias | – | – | – | – |
+| Amarillas del rival | – | – | – | – |
+| Rojas / partido | – | – | – | – |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles PRO Vercelli | Recibe PRO Vercelli | Tarjetas PRO Vercelli | Goles Albinoleffe | Recibe Albinoleffe | Tarjetas Albinoleffe |
+|---|---|---|---|---|---|---|
+| 1-15' | 2 | 4 | 2 | 5 | 5 | 1 |
+| 16-30' | 2 | 2 | 2 | 6 | 3 | 2 |
+| 31-45' | 4 | 6 | 4 | 6 | 7 | 0 |
+| 46-60' | 2 | 4 | 12 | 7 | 5 | 6 |
+| 61-75' | 7 | 6 | 4 | 4 | 2 | 5 |
+| 76-90' | 2 | 8 | 13 | 3 | 8 | 13 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+_Sin bajas comunicadas por ahora._
+
+## Enfrentamientos directos recientes
+- 2026-01-10 · Serie C - Girone A: Albinoleffe 2-1 PRO Vercelli
+- 2025-08-29 · Serie C - Girone A: PRO Vercelli 2-1 Albinoleffe
+- 2025-08-16 · Coppa Italia Serie C: Albinoleffe 0-3 PRO Vercelli
+- 2025-04-07 · Serie C - Girone A: Albinoleffe 3-1 PRO Vercelli
+- 2024-11-23 · Serie C - Girone A: PRO Vercelli 0-2 Albinoleffe
+- 2024-08-03 · Friendlies Clubs: PRO Vercelli 0-0 Albinoleffe
+
+## Últimos partidos de PRO Vercelli
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-12 | Serie C | Renate 5-1 PRO Vercelli | fuera | –-– | – (–) - – (–) | –-– |
+| 2026-12-04 | Serie C | PRO Vercelli 2-2 Lumezzane | casa | –-– | – (–) - – (–) | –-– |
+| 2026-11-29 | Serie C | Cittadella 0-0 PRO Vercelli | fuera | –-– | – (–) - – (–) | –-– |
+| 2026-11-22 | Serie C | PRO Vercelli 1-1 Novara | casa | –-– | – (–) - – (–) | –-– |
+| 2026-11-15 | Serie C | Pergolettese 0-0 PRO Vercelli | fuera | –-– | – (–) - – (–) | –-– |
+| 2026-11-07 | Serie C | PRO Vercelli 4-2 Dolomiti Bellunesi | casa | –-– | – (–) - – (–) | –-– |
+
+## Jugadores de PRO Vercelli
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
+## Últimos partidos de Albinoleffe
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-12 | Serie C | Albinoleffe 0-3 Lecco | casa | –-– | – (–) - – (–) | –-– |
+| 2026-12-06 | Serie C | Folgore Caratese 2-1 Albinoleffe | fuera | –-– | – (–) - – (–) | –-– |
+| 2026-11-29 | Serie C | Albinoleffe 3-3 Treviso | casa | –-– | – (–) - – (–) | –-– |
+| 2026-11-22 | Serie C | Desenzano Calvina 1-6 Albinoleffe | fuera | –-– | – (–) - – (–) | –-– |
+| 2026-11-14 | Serie C | Albinoleffe 1-2 Union Brescia | casa | –-– | – (–) - – (–) | –-– |
+| 2026-11-07 | Serie C | Trento 2-1 Albinoleffe | fuera | –-– | – (–) - – (–) | –-– |
+
+## Jugadores de Albinoleffe
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

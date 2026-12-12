@@ -1,10 +1,10 @@
 # Sevilla – Racing Santander
 **LaLiga** · Regular Season - 17 · 19/12/2026 14:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:50_
+_Actualizadas: 12/12 20:14_
 
 - **1X2:** 1 **1.53**  ·  X **4.10**  ·  2 **5.75**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.22**  ·  X2 **2.38**

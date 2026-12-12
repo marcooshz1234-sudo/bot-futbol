@@ -1,10 +1,10 @@
 # Athletic Carpi – Trento
 **Serie C** · Girone A - 18 · 13/12/2026 12:30 (hora España) · Stadio Sandro Cabassi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 13:23_
+_Actualizadas: 12/12 20:13_
 
 - **1X2:** 1 **3.10**  ·  X **3.20**  ·  2 **2.10**
 - **Doble oportunidad:** 1X **1.60**  ·  12 **1.28**  ·  X2 **1.28**
@@ -29,6 +29,8 @@ _Actualizadas: 12/12 13:23_
     - 1,5: más **2.10** · menos **1.67**
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **8.50** · menos **1.05**
+- **Córners más/menos:**
+    - 8,5: más **1.85** · menos **1.95**
 - **1X2 descanso:** 1 **3.60**  ·  X **2.20**  ·  2 **2.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -42,6 +44,7 @@ _Actualizadas: 12/12 13:23_
 - **Win Both Halves:** 1 **13.00**  ·  2 **7.00**
 - **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.33**  ·  Home/No **6.00**  ·  Draw/No **10.00**  ·  Away/No **3.75**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.40**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.98**  ·  Menos de 4 **1.82**
 
 ## Estadísticas de equipo
 | | Athletic Carpi (total) | Athletic Carpi en casa | Trento (total) | Trento fuera |

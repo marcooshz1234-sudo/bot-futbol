@@ -1,7 +1,7 @@
 # Farul Constanta – Arges Pitesti
 **Liga I** · Regular Season - 20 · 18/12/2026 16:00 (hora España) · Central Stadium Hagi Academy
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,52 +9,52 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Farul Constanta (total) | Farul Constanta en casa | Arges Pitesti (total) | Arges Pitesti fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 9 | 18 | 9 |
-| Forma (últimos 5) | DDDEV | DDEVV | EVEVD | EVDED |
-| Balance | 6V 6E 6D | 5V 2E 2D | 5V 5E 8D | 2V 2E 5D |
-| Goles a favor / partido | 1,50 | 2,11 | 0,61 | 0,56 |
-| Goles en contra / partido | 1,61 | 1,56 | 0,94 | 1,22 |
-| Goles a favor 1ª parte | 0,94 | 1,33 | 0,33 | 0,33 |
-| Goles a favor 2ª parte | 0,56 | 0,78 | 0,28 | 0,22 |
-| Goles en contra 1ª parte | 0,61 | 0,67 | 0,44 | 0,67 |
+| Partidos analizados | 19 | 9 | 18 | 9 |
+| Forma (últimos 5) | DDDDE | DDEVV | EVEVD | EVDED |
+| Balance | 6V 6E 7D | 5V 2E 2D | 5V 5E 8D | 2V 2E 5D |
+| Goles a favor / partido | 1,47 | 2,11 | 0,61 | 0,56 |
+| Goles en contra / partido | 1,63 | 1,56 | 0,94 | 1,22 |
+| Goles a favor 1ª parte | 0,95 | 1,33 | 0,33 | 0,33 |
+| Goles a favor 2ª parte | 0,53 | 0,78 | 0,28 | 0,22 |
+| Goles en contra 1ª parte | 0,63 | 0,67 | 0,44 | 0,67 |
 | Goles en contra 2ª parte | 1,00 | 0,89 | 0,50 | 0,56 |
 | Más de 1,5 goles | 89% | 89% | 39% | 44% |
-| Más de 2,5 goles | 56% | 56% | 17% | 22% |
-| Más de 3,5 goles | 39% | 56% | 11% | 22% |
-| Ambos marcan | 67% | 67% | 28% | 22% |
-| Portería a cero | 17% | 22% | 33% | 33% |
-| Se queda sin marcar | 28% | 22% | 50% | 56% |
+| Más de 2,5 goles | 58% | 56% | 17% | 22% |
+| Más de 3,5 goles | 37% | 56% | 11% | 22% |
+| Ambos marcan | 68% | 67% | 28% | 22% |
+| Portería a cero | 16% | 22% | 33% | 33% |
+| Se queda sin marcar | 26% | 22% | 50% | 56% |
 | xG a favor | 1,52 | 1,89 | 1,37 | 1,66 |
 | xG en contra | 1,67 | 1,46 | 1,20 | 1,83 |
-| Tiros / partido | 13,7 | 14,8 | 13,8 | 14,9 |
-| Tiros a puerta / partido | 5,3 | 6,0 | 3,2 | 3,7 |
-| Tiros recibidos | 14,9 | 13,6 | 13,7 | 15,9 |
-| Tiros a puerta recibidos | 4,8 | 4,3 | 4,3 | 4,7 |
+| Tiros / partido | 13,6 | 14,8 | 13,8 | 14,9 |
+| Tiros a puerta / partido | 5,2 | 6,0 | 3,2 | 3,7 |
+| Tiros recibidos | 15,3 | 13,6 | 13,7 | 15,9 |
+| Tiros a puerta recibidos | 5,1 | 4,3 | 4,3 | 4,7 |
 | Posesión media % | 49 | 50 | 45 | 43 |
-| Córners a favor | 4,0 | 3,9 | 5,2 | 5,1 |
-| Córners en contra | 4,8 | 4,3 | 5,2 | 6,4 |
+| Córners a favor | 3,9 | 3,9 | 5,2 | 5,1 |
+| Córners en contra | 4,9 | 4,3 | 5,2 | 6,4 |
 | Córners a favor 1ª parte | 1,4 | 1,7 | 3,1 | 3,1 |
-| Córners a favor 2ª parte | 2,6 | 2,2 | 2,1 | 2,0 |
+| Córners a favor 2ª parte | 2,5 | 2,2 | 2,1 | 2,0 |
 | Córners totales del partido | 8,8 | 8,2 | 10,4 | 11,6 |
 | Córners totales 1ª parte | 3,4 | 3,3 | 5,0 | 5,7 |
 | Córners totales 2ª parte | 5,4 | 4,9 | 5,4 | 5,9 |
-| Más de 8,5 córners | 56% | 56% | 72% | 78% |
-| Más de 9,5 córners | 44% | 44% | 61% | 78% |
-| Más de 10,5 córners | 33% | 22% | 56% | 78% |
-| Faltas cometidas | 9,0 | 8,6 | 13,3 | 12,8 |
+| Más de 8,5 córners | 53% | 56% | 72% | 78% |
+| Más de 9,5 córners | 42% | 44% | 61% | 78% |
+| Más de 10,5 córners | 32% | 22% | 56% | 78% |
+| Faltas cometidas | 8,9 | 8,6 | 13,3 | 12,8 |
 | Faltas recibidas | 10,6 | 12,7 | 10,8 | 10,0 |
-| Amarillas propias | 1,6 | 1,6 | 2,5 | 2,6 |
-| Amarillas del rival | 2,0 | 2,4 | 2,3 | 1,9 |
-| Rojas / partido | 0,06 | 0,00 | 0,06 | 0,00 |
+| Amarillas propias | 1,5 | 1,6 | 2,5 | 2,6 |
+| Amarillas del rival | 1,9 | 2,4 | 2,3 | 1,9 |
+| Rojas / partido | 0,05 | 0,00 | 0,06 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Farul Constanta | Recibe Farul Constanta | Tarjetas Farul Constanta | Goles Arges Pitesti | Recibe Arges Pitesti | Tarjetas Arges Pitesti |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 1 | 3 | 1 | 0 | 2 |
+| 1-15' | 4 | 1 | 3 | 1 | 0 | 2 |
 | 16-30' | 10 | 2 | 4 | 3 | 6 | 3 |
-| 31-45' | 4 | 8 | 5 | 2 | 2 | 13 |
+| 31-45' | 4 | 9 | 6 | 2 | 2 | 13 |
 | 46-60' | 5 | 5 | 6 | 1 | 3 | 5 |
-| 61-75' | 2 | 5 | 5 | 2 | 1 | 6 |
+| 61-75' | 2 | 6 | 5 | 2 | 1 | 6 |
 | 76-90' | 3 | 8 | 6 | 2 | 5 | 19 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -73,33 +73,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Farul Constanta
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Liga I | Csikszereda 2-1 Farul Constanta | fuera | 2-6 | 13 (3) - 23 (10) | 1-1 |
 | 2026-12-04 | Liga I | Farul Constanta 0-2 FCSB | casa | 1-4 | 8 (2) - 13 (6) | 2-1 |
 | 2026-11-28 | Liga I | Corvinul Hunedoara 2-1 Farul Constanta | fuera | 5-8 | 18 (10) - 14 (7) | 2-1 |
 | 2026-11-20 | Liga I | Farul Constanta 2-3 Universitatea Cluj | casa | 5-3 | 18 (4) - 12 (6) | 3-1 |
 | 2026-11-07 | Liga I | Farul Constanta 1-1 Rapid | casa | 7-3 | 19 (4) - 17 (4) | 1-3 |
 | 2026-11-02 | Liga I | FC Voluntari 1-2 Farul Constanta | fuera | 2-11 | 4 (2) - 28 (8) | 0-1 |
-| 2026-10-25 | Liga I | Farul Constanta 4-3 Oţelul | casa | 2-7 | 10 (4) - 21 (8) | 2-1 |
 
 ## Jugadores de Farul Constanta
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Rafael Munteanu | G | 18 | 1617 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 1 | 0 |
-| Tony Njiké | M | 18 | 1534 | 0 | 1 | 9 | 0,5 | 2 | 0,1 | 19 | 8 | 0,4 | 3 | 0 |
-| Matteo Ahlinvi | M | 18 | 1513 | 7 | 1 | 27 | 1,5 | 14 | 0,8 | 14 | 19 | 1,1 | 1 | 0 |
-| Victor Dican | D | 17 | 1482 | 0 | 0 | 10 | 0,6 | 2 | 0,1 | 12 | 6 | 0,4 | 6 | 0 |
-| Eduard Radaslavescu | F | 18 | 1365 | 6 | 3 | 31 | 1,7 | 16 | 0,9 | 9 | 13 | 0,7 | 2 | 0 |
+| Rafael Munteanu | G | 19 | 1707 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 1 | 0 |
+| Tony Njiké | M | 19 | 1624 | 0 | 1 | 10 | 0,5 | 2 | 0,1 | 20 | 8 | 0,4 | 3 | 0 |
+| Matteo Ahlinvi | M | 19 | 1579 | 7 | 1 | 27 | 1,4 | 14 | 0,7 | 16 | 19 | 1,0 | 1 | 0 |
+| Victor Dican | D | 18 | 1572 | 0 | 0 | 10 | 0,6 | 2 | 0,1 | 12 | 7 | 0,4 | 6 | 0 |
+| Eduard Radaslavescu | M | 19 | 1432 | 6 | 4 | 31 | 1,6 | 16 | 0,8 | 9 | 16 | 0,8 | 2 | 0 |
 | Sofyane Bouzamoucha | D | 16 | 1334 | 0 | 0 | 5 | 0,3 | 2 | 0,1 | 14 | 18 | 1,1 | 0 | 0 |
 | Valentin Țicu | D | 14 | 878 | 0 | 1 | 4 | 0,3 | 2 | 0,1 | 10 | 10 | 0,7 | 2 | 0 |
+| Cristian Ganea | D | 11 | 816 | 1 | 3 | 12 | 1,1 | 1 | 0,1 | 5 | 10 | 0,9 | 1 | 0 |
 | Gustavo Marins | D | 11 | 792 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 6 | 2 | 0,2 | 1 | 0 |
-| Cristian Ganea | M | 10 | 738 | 1 | 3 | 11 | 1,1 | 1 | 0,1 | 5 | 10 | 1,0 | 1 | 0 |
-| Dan Sîrbu | M | 10 | 688 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 9 | 5 | 0,5 | 0 | 0 |
-| Ionuț Vînă | F | 9 | 685 | 0 | 2 | 9 | 1,0 | 4 | 0,4 | 6 | 4 | 0,4 | 1 | 0 |
+| Dan Sîrbu | D | 11 | 778 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 9 | 6 | 0,5 | 0 | 0 |
+| Ionuț Vînă | M | 10 | 730 | 0 | 2 | 10 | 1,0 | 4 | 0,4 | 7 | 4 | 0,4 | 1 | 0 |
+| Nabil Aberdin | M | 8 | 694 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 4 | 4 | 0,5 | 3 | 0 |
 | Denis Alibec | F | 10 | 679 | 3 | 2 | 27 | 2,7 | 13 | 1,3 | 6 | 12 | 1,2 | 1 | 1 |
 | Eddy Sylvestre | F | 13 | 625 | 0 | 1 | 7 | 0,5 | 4 | 0,3 | 9 | 14 | 1,1 | 1 | 0 |
-| Nabil Aberdin | D | 7 | 604 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 3 | 2 | 0,3 | 3 | 0 |
+| Narek Grigoryan | F | 10 | 555 | 2 | 0 | 14 | 1,4 | 8 | 0,8 | 3 | 9 | 0,9 | 1 | 0 |
+| Răzvan Tănasă | M | 14 | 514 | 1 | 1 | 7 | 0,5 | 3 | 0,2 | 8 | 17 | 1,2 | 1 | 0 |
 | Iustin Doicaru | F | 6 | 510 | 3 | 1 | 17 | 2,8 | 11 | 1,8 | 8 | 8 | 1,3 | 0 | 0 |
-| Răzvan Tănasă | F | 13 | 469 | 1 | 1 | 7 | 0,5 | 3 | 0,2 | 8 | 17 | 1,3 | 1 | 0 |
-| Narek Grigoryan | F | 9 | 465 | 1 | 0 | 11 | 1,2 | 6 | 0,7 | 1 | 6 | 0,7 | 1 | 0 |
 | Ionuț Larie | D | 8 | 425 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 4 | 3 | 0,4 | 0 | 0 |
 | Cristian Sima | F | 8 | 360 | 1 | 0 | 5 | 0,6 | 4 | 0,5 | 8 | 1 | 0,1 | 1 | 0 |
 | Răzvan Marincean | F | 8 | 228 | 2 | 0 | 5 | 0,6 | 4 | 0,5 | 1 | 2 | 0,2 | 0 | 0 |

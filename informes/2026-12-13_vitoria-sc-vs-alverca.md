@@ -1,10 +1,10 @@
 # Vitória SC – Alverca
 **Primeira Liga** · Regular Season - 14 · 13/12/2026 19:00 (hora España) · Estádio D. Afonso Henriques
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 13:24_
+_Actualizadas: 12/12 20:13_
 
 - **1X2:** 1 **1.95**  ·  X **3.40**  ·  2 **3.90**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.30**  ·  X2 **1.80**
@@ -29,7 +29,7 @@ _Actualizadas: 12/12 13:24_
     - 1,5: más **3.25** · menos **1.33**
     - 2,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
-    - 9,5: más **2.00** · menos **1.73**
+    - 9,5: más **2.02** · menos **1.78**
 - **Córners 1X2:** 1 **1.62**  ·  X **8.00**  ·  2 **2.62**
 - **1X2 descanso:** 1 **2.60**  ·  X **2.20**  ·  2 **4.33**
 - **Goals Over/Under - Second Half:**

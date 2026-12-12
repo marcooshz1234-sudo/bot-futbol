@@ -1,0 +1,181 @@
+# Brighton – Ipswich
+**Premier League** · Regular Season - 16 · 20/12/2026 15:00 (hora España) · Amex Stadium
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
+
+## Cuotas Bet365
+_Actualizadas: 12/12 20:16_
+
+- **1X2:** 1 **1.38**  ·  X **4.75**  ·  2 **7.00**
+- **Doble oportunidad:** 1X **1.10**  ·  12 **1.18**  ·  X2 **3.00**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
+- **Goles más/menos:**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.57** · menos **2.38**
+    - 3,5: más **2.38** · menos **1.57**
+    - 4,5: más **4.33** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+- **Goles del local:**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.40** · menos **2.75**
+    - 2,5: más **2.25** · menos **1.57**
+    - 3,5: más **4.33** · menos **1.20**
+    - 4,5: más **10.00** · menos **1.06**
+- **Goles del visitante:**
+    - 0,5: más **1.62** · menos **2.20**
+    - 1,5: más **4.00** · menos **1.22**
+    - 2,5: más **13.00** · menos **1.04**
+- **1X2 descanso:** 1 **1.80**  ·  X **2.62**  ·  2 **6.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **1.22**  ·  2 **3.50**
+- **To Score In Both Halves By Teams:** 1 **2.00**  ·  2 **7.00**
+- **Win Both Halves:** 1 **3.25**  ·  2 **29.00**
+- **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **6.00**  ·  Away/Yes **12.00**  ·  Home/No **2.50**  ·  Draw/No **17.00**  ·  Away/No **13.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **3.00**
+- **Away Player Shots On Target Total:** Maxim De Cuyper **29.00**  ·  Jaouen Hadjam **17.00**  ·  Ibrahim Osman **23.00**  ·  Daizen Maeda **15.00**  ·  Olivier Boscagli **41.00**  ·  Diego Gomez **29.00**  ·  Sindre Walle **21.00**  ·  Cedric Kipre **23.00**  ·  Ferdi Kadioglu **51.00**  ·  Marcelino Nunez **67.00**  ·  Zadok Yohanna **13.00**  ·  Michael Svoboda **12.00**  ·  Darnell Furlong **67.00**  ·  Pascal Struijk **12.00**  ·  Zian Flemming **13.00**  ·  Nehemiah Oriola **29.00**  ·  Promise David **13.00**  ·  Abdoul Ouattara **51.00**  ·  Luka Vuskovic **8.50**  ·  Malick Yalcouye **15.00**  ·  Joao Pedro Costinha **41.00**  ·  Chuba Akpom **19.00**  ·  Luis Florentino **29.00**  ·  Shane Nti **26.00**  ·  Younes Ibrahim **15.00**  ·  Matt O'Riley **11.00**  ·  Sasa Lukic **51.00**  ·  Georginio Rutter **9.00**  ·  Jack Hinshelwood **9.50**  ·  Lewis Dunk **11.00**  ·  Mats Wieffer **19.00**  ·  Yankuba Minteh **26.00**  ·  Yasin Ayari **34.00**  ·  Dara O'Shea **29.00**  ·  Jack Clarke **41.00**  ·  Jacob Greaves **34.00**  ·  Leif Davis **41.00**  ·  Charalampos Kostoulas **6.50**  ·  Julio Enciso **23.00**  ·  Jaden Philogene-Bidace **81.00**  ·  Chema Andres **7.50**  ·  Kasey McAteer **51.00**  ·  Issa Diop **29.00**  ·  Issahaku Fatawu **67.00**  ·  Exequiel Palacios **81.00**  ·  Pascal Gross **26.00**  ·  Emersonn Silva **15.00**
+- **Home Player Shots:** Chema Andres - 1 **1.14**  ·  Chema Andres - 2 **1.62**  ·  Chema Andres - 3 **2.75**  ·  Chema Andres - 4 **5.50**  ·  Chema Andres - 5 **13.00**  ·  Promise David - 1 **1.02**  ·  Charalampos Kostoulas - 1 **1.01**  ·  Ibrahim Osman - 1 **1.04**  ·  Zadok Yohanna - 1 **1.04**  ·  Georginio Rutter - 1 **1.02**  ·  Malick Yalcouye - 1 **1.02**  ·  Matt O'Riley - 1 **1.08**  ·  Maxim De Cuyper - 1 **1.02**  ·  Nehemiah Oriola - 1 **1.05**  ·  Yasin Ayari - 1 **1.05**  ·  Diego Gomez - 1 **1.03**  ·  Pascal Gross - 1 **1.02**  ·  Ferdi Kadioglu - 1 **1.25**  ·  Pascal Struijk - 1 **1.36**  ·  Luka Vuskovic - 1 **1.40**  ·  Mats Wieffer - 1 **1.40**  ·  Lewis Dunk - 1 **1.44**  ·  Joao Pedro Costinha - 1 **1.53**  ·  Michael Svoboda - 1 **1.53**  ·  Olivier Boscagli - 1 **1.62**  ·  Promise David - 2 **1.14**  ·  Charalampos Kostoulas - 2 **1.10**  ·  Ibrahim Osman - 2 **1.20**  ·  Zadok Yohanna - 2 **1.22**  ·  Georginio Rutter - 2 **1.14**  ·  Malick Yalcouye - 2 **1.14**  ·  Matt O'Riley - 2 **1.40**  ·  Maxim De Cuyper - 2 **1.12**  ·  Nehemiah Oriola - 2 **1.30**  ·  Yasin Ayari - 2 **1.28**  ·  Diego Gomez - 2 **1.20**  ·  Pascal Gross - 2 **1.17**  ·  Ferdi Kadioglu - 2 **2.10**  ·  Pascal Struijk - 2 **2.50**  ·  Luka Vuskovic - 2 **2.62**  ·  Mats Wieffer - 2 **2.62**  ·  Lewis Dunk - 2 **3.00**  ·  Joao Pedro Costinha - 2 **3.40**  ·  Michael Svoboda - 2 **3.40**  ·  Olivier Boscagli - 2 **3.75**  ·  Promise David - 3 **1.44**  ·  Charalampos Kostoulas - 3 **1.33**  ·  Ibrahim Osman - 3 **1.62**  ·  Zadok Yohanna - 3 **1.67**  ·  Georginio Rutter - 3 **1.44**  ·  Malick Yalcouye - 3 **1.44**  ·  Matt O'Riley - 3 **2.20**  ·  Maxim De Cuyper - 3 **1.40**  ·  Nehemiah Oriola - 3 **1.83**  ·  Yasin Ayari - 3 **1.83**  ·  Diego Gomez - 3 **1.57**  ·  Pascal Gross - 3 **1.53**  ·  Ferdi Kadioglu - 3 **4.33**  ·  Pascal Struijk - 3 **5.50**  ·  Luka Vuskovic - 3 **6.00**  ·  Mats Wieffer - 3 **6.00**  ·  Lewis Dunk - 3 **7.00**  ·  Joao Pedro Costinha - 3 **9.00**  ·  Michael Svoboda - 3 **9.00**  ·  Olivier Boscagli - 3 **11.00**  ·  Promise David - 4 **2.00**  ·  Charalampos Kostoulas - 4 **1.80**  ·  Ibrahim Osman - 4 **2.50**  ·  Zadok Yohanna - 4 **2.62**  ·  Georginio Rutter - 4 **2.00**  ·  Malick Yalcouye - 4 **2.10**  ·  Matt O'Riley - 4 **3.75**  ·  Maxim De Cuyper - 4 **2.00**  ·  Nehemiah Oriola - 4 **3.00**  ·  Yasin Ayari - 4 **3.00**  ·  Diego Gomez - 4 **2.38**  ·  Pascal Gross - 4 **2.20**  ·  Ferdi Kadioglu - 4 **11.00**  ·  Promise David - 5 **3.40**  ·  Charalampos Kostoulas - 5 **2.62**  ·  Ibrahim Osman - 5 **4.33**  ·  Zadok Yohanna - 5 **4.50**  ·  Georginio Rutter - 5 **3.40**  ·  Malick Yalcouye - 5 **3.40**  ·  Matt O'Riley - 5 **8.00**  ·  Maxim De Cuyper - 5 **3.25**  ·  Nehemiah Oriola - 5 **5.50**  ·  Yasin Ayari - 5 **5.50**  ·  Promise David - 6 **5.50**  ·  Charalampos Kostoulas - 6 **4.33**  ·  Ibrahim Osman - 6 **8.00**  ·  Zadok Yohanna - 6 **9.00**  ·  Promise David - 7 **11.00**  ·  Joao Pedro Costinha - 4 **21.00**  ·  Mats Wieffer - 4 **15.00**  ·  Luka Vuskovic - 4 **15.00**  ·  Pascal Struijk - 4 **15.00**  ·  Diego Gomez - 5 **4.00**  ·  Michael Svoboda - 4 **21.00**  ·  Olivier Boscagli - 4 **21.00**  ·  Ferdi Kadioglu - 5 **21.00**  ·  Nehemiah Oriola - 6 **11.00**  ·  Promise David - 8 **19.00**  ·  Shane Nti - 1 **1.04**  ·  Yankuba Minteh - 1 **1.04**  ·  Jaouen Hadjam - 1 **1.20**  ·  Shane Nti - 2 **1.22**  ·  Yankuba Minteh - 2 **1.22**  ·  Jaouen Hadjam - 2 **1.83**  ·  Shane Nti - 3 **1.67**  ·  Yankuba Minteh - 3 **1.67**  ·  Jaouen Hadjam - 3 **3.75**  ·  Shane Nti - 4 **2.62**  ·  Yankuba Minteh - 4 **2.62**  ·  Jaouen Hadjam - 4 **8.00**  ·  Lewis Dunk - 4 **19.00**  ·  Shane Nti - 5 **4.50**  ·  Yankuba Minteh - 5 **4.50**  ·  Maxim De Cuyper - 6 **5.50**  ·  Diego Gomez - 6 **8.00**  ·  Georginio Rutter - 6 **5.50**  ·  Shane Nti - 6 **9.00**  ·  Yankuba Minteh - 6 **9.00**  ·  Malick Yalcouye - 6 **6.00**  ·  Matt O'Riley - 6 **15.00**  ·  Yasin Ayari - 6 **11.00**  ·  Charalampos Kostoulas - 7 **8.00**  ·  Ibrahim Osman - 7 **15.00**  ·  Maxim De Cuyper - 7 **10.00**  ·  Diego Gomez - 7 **15.00**  ·  Georginio Rutter - 7 **11.00**  ·  Zadok Yohanna - 7 **17.00**  ·  Jaouen Hadjam - 5 **19.00**  ·  Chema Andres - 6 **21.00**  ·  Shane Nti - 7 **17.00**  ·  Younes Ibrahim - 2 **1.28**  ·  Younes Ibrahim - 1 **1.05**  ·  Younes Ibrahim - 3 **1.83**  ·  Younes Ibrahim - 4 **3.00**  ·  Younes Ibrahim - 5 **5.50**  ·  Pascal Gross - 5 **3.75**  ·  Pascal Gross - 6 **6.50**  ·  Malick Yalcouye - 7 **11.00**  ·  Pascal Gross - 7 **13.00**  ·  Charalampos Kostoulas - 8 **15.00**  ·  Diego Gomez - 8 **21.00**  ·  Jack Hinshelwood - 1 **1.05**  ·  Jack Hinshelwood - 2 **1.25**  ·  Jack Hinshelwood - 3 **1.73**  ·  Jack Hinshelwood - 4 **2.75**  ·  Jack Hinshelwood - 5 **5.00**  ·  Jack Hinshelwood - 6 **10.00**  ·  Jack Hinshelwood - 7 **19.00**  ·  Yasin Ayari - 7 **21.00**  ·  Malick Yalcouye - 8 **21.00**  ·  Ibrahim Osman - 8 **21.00**  ·  Maxim De Cuyper - 8 **19.00**  ·  Pascal Gross - 8 **21.00**  ·  Georginio Rutter - 8 **19.00**  ·  Charalampos Kostoulas - 9 **21.00**  ·  Younes Ibrahim - 6 **11.00**  ·  Younes Ibrahim - 7 **21.00**  ·  Yankuba Minteh - 7 **17.00**  ·  Nehemiah Oriola - 7 **21.00**
+- **Away Player Shots:** Zian Flemming - 1 **1.08**  ·  Zian Flemming - 2 **1.40**  ·  Zian Flemming - 3 **2.20**  ·  Zian Flemming - 4 **3.75**  ·  Zian Flemming - 5 **8.00**  ·  Zian Flemming - 6 **17.00**  ·  Abdoul Ouattara - 1 **1.73**  ·  Abdoul Ouattara - 2 **4.33**  ·  Abdoul Ouattara - 3 **13.00**  ·  Julio Enciso - 1 **1.12**  ·  Chuba Akpom - 1 **1.20**  ·  Emersonn Silva - 1 **1.14**  ·  Sindre Walle - 1 **1.20**  ·  Issahaku Fatawu - 1 **1.30**  ·  Jack Clarke - 1 **1.20**  ·  Daizen Maeda - 1 **1.20**  ·  Kasey McAteer - 1 **1.40**  ·  Marcelino Nunez - 1 **1.36**  ·  Luis Florentino - 1 **2.00**  ·  Darnell Furlong - 1 **2.62**  ·  Dara O'Shea - 1 **2.20**  ·  Sasa Lukic - 1 **2.20**  ·  Cedric Kipre - 1 **2.38**  ·  Leif Davis - 1 **2.25**  ·  Issa Diop - 1 **3.00**  ·  Jacob Greaves - 1 **3.00**  ·  Julio Enciso - 2 **1.62**  ·  Chuba Akpom - 2 **1.83**  ·  Emersonn Silva - 2 **1.67**  ·  Sindre Walle - 2 **1.83**  ·  Issahaku Fatawu - 2 **2.25**  ·  Jack Clarke - 2 **1.83**  ·  Daizen Maeda - 2 **1.83**  ·  Kasey McAteer - 2 **2.62**  ·  Marcelino Nunez - 2 **2.62**  ·  Luis Florentino - 2 **5.50**  ·  Darnell Furlong - 2 **10.00**  ·  Dara O'Shea - 2 **7.00**  ·  Sasa Lukic - 2 **6.50**  ·  Cedric Kipre - 2 **8.00**  ·  Leif Davis - 2 **8.00**  ·  Issa Diop - 2 **11.00**  ·  Jacob Greaves - 2 **11.00**  ·  Julio Enciso - 3 **2.75**  ·  Chuba Akpom - 3 **3.75**  ·  Emersonn Silva - 3 **3.00**  ·  Sindre Walle - 3 **3.75**  ·  Issahaku Fatawu - 3 **5.00**  ·  Jack Clarke - 3 **3.75**  ·  Daizen Maeda - 3 **3.75**  ·  Kasey McAteer - 3 **6.00**  ·  Marcelino Nunez - 3 **6.00**  ·  Luis Florentino - 3 **17.00**  ·  Dara O'Shea - 3 **21.00**  ·  Sasa Lukic - 3 **21.00**  ·  Cedric Kipre - 3 **21.00**  ·  Leif Davis - 3 **21.00**  ·  Julio Enciso - 4 **5.50**  ·  Chuba Akpom - 4 **8.00**  ·  Emersonn Silva - 4 **6.00**  ·  Sindre Walle - 4 **8.00**  ·  Issahaku Fatawu - 4 **13.00**  ·  Jack Clarke - 4 **8.00**  ·  Daizen Maeda - 4 **8.00**  ·  Kasey McAteer - 4 **15.00**  ·  Marcelino Nunez - 4 **15.00**  ·  Julio Enciso - 5 **11.00**  ·  Chuba Akpom - 5 **19.00**  ·  Emersonn Silva - 5 **13.00**  ·  Sindre Walle - 5 **19.00**  ·  Issahaku Fatawu - 5 **21.00**  ·  Jack Clarke - 5 **19.00**  ·  Daizen Maeda - 5 **19.00**  ·  Julio Enciso - 6 **21.00**  ·  Emersonn Silva - 6 **21.00**  ·  Jaden Philogene-Bidace - 1 **1.12**  ·  Exequiel Palacios - 1 **1.62**  ·  Jaden Philogene-Bidace - 2 **1.62**  ·  Exequiel Palacios - 2 **3.75**  ·  Jaden Philogene-Bidace - 3 **2.75**  ·  Exequiel Palacios - 3 **11.00**  ·  Jaden Philogene-Bidace - 4 **5.50**  ·  Exequiel Palacios - 4 **21.00**  ·  Jaden Philogene-Bidace - 5 **11.00**  ·  Jaden Philogene-Bidace - 6 **21.00**
+- **Anytime Goal Scorer:** Maxim De Cuyper **3.25**  ·  Jaouen Hadjam **5.00**  ·  Ibrahim Osman **2.62**  ·  Daizen Maeda **5.00**  ·  Olivier Boscagli **8.50**  ·  Diego Gomez **3.10**  ·  Sindre Walle **6.00**  ·  Cedric Kipre **17.00**  ·  Ferdi Kadioglu **6.00**  ·  Marcelino Nunez **7.50**  ·  Zadok Yohanna **2.75**  ·  Michael Svoboda **7.50**  ·  Darnell Furlong **21.00**  ·  Pascal Struijk **7.50**  ·  Zian Flemming **4.33**  ·  Nehemiah Oriola **3.10**  ·  Promise David **2.30**  ·  Abdoul Ouattara **9.50**  ·  Luka Vuskovic **6.50**  ·  Malick Yalcouye **3.10**  ·  Joao Pedro Costinha **7.50**  ·  Chuba Akpom **5.00**  ·  Luis Florentino **13.00**  ·  Shane Nti **2.75**  ·  Younes Ibrahim **3.10**  ·  Matt O'Riley **3.60**  ·  Sasa Lukic **13.00**  ·  Georginio Rutter **2.30**  ·  Jack Hinshelwood **3.25**  ·  Lewis Dunk **7.50**  ·  Mats Wieffer **6.50**  ·  Yankuba Minteh **2.75**  ·  Yasin Ayari **3.60**  ·  Dara O'Shea **17.00**  ·  Jack Clarke **5.00**  ·  Jacob Greaves **21.00**  ·  Leif Davis **13.00**  ·  Charalampos Kostoulas **2.00**  ·  Julio Enciso **5.00**  ·  Jaden Philogene-Bidace **5.00**  ·  Chema Andres **4.33**  ·  Kasey McAteer **6.50**  ·  Issa Diop **21.00**  ·  Issahaku Fatawu **7.00**  ·  Exequiel Palacios **9.50**  ·  Pascal Gross **2.75**  ·  Emersonn Silva **4.50**
+- **Player to Score or Assist:** Maxim De Cuyper **1.80**  ·  Jaouen Hadjam **2.62**  ·  Ibrahim Osman **1.91**  ·  Daizen Maeda **3.60**  ·  Olivier Boscagli **3.50**  ·  Diego Gomez **2.25**  ·  Sindre Walle **3.75**  ·  Cedric Kipre **9.50**  ·  Ferdi Kadioglu **3.40**  ·  Marcelino Nunez **5.00**  ·  Zadok Yohanna **1.95**  ·  Michael Svoboda **4.50**  ·  Darnell Furlong **8.00**  ·  Pascal Struijk **5.00**  ·  Zian Flemming **3.10**  ·  Nehemiah Oriola **2.00**  ·  Promise David **1.80**  ·  Abdoul Ouattara **7.00**  ·  Luka Vuskovic **4.75**  ·  Malick Yalcouye **2.10**  ·  Joao Pedro Costinha **2.75**  ·  Chuba Akpom **4.00**  ·  Luis Florentino **9.00**  ·  Shane Nti **1.67**  ·  Younes Ibrahim **2.00**  ·  Matt O'Riley **2.00**  ·  Sasa Lukic **7.00**  ·  Georginio Rutter **1.73**  ·  Jack Hinshelwood **2.30**  ·  Lewis Dunk **5.50**  ·  Mats Wieffer **2.88**  ·  Yankuba Minteh **1.67**  ·  Yasin Ayari **2.25**  ·  Dara O'Shea **12.00**  ·  Jack Clarke **3.40**  ·  Jacob Greaves **15.00**  ·  Leif Davis **6.00**  ·  Charalampos Kostoulas **1.62**  ·  Julio Enciso **3.20**  ·  Jaden Philogene-Bidace **3.60**  ·  Chema Andres **2.60**  ·  Kasey McAteer **4.33**  ·  Issa Diop **17.00**  ·  Issahaku Fatawu **4.33**  ·  Exequiel Palacios **6.00**  ·  Pascal Gross **1.80**  ·  Emersonn Silva **3.50**
+
+## Estadísticas de equipo
+| | Brighton (total) | Brighton en casa | Ipswich (total) | Ipswich fuera |
+|---|---|---|---|---|
+| Partidos analizados | 23 | 10 | 17 | 8 |
+| Forma (últimos 5) | EEEDV | EDVVV | DDDED | DDDED |
+| Balance | 12V 7E 4D | 7V 2E 1D | 4V 3E 10D | 1V 1E 6D |
+| Goles a favor / partido | 2,00 | 2,90 | 1,35 | 1,25 |
+| Goles en contra / partido | 0,70 | 0,40 | 2,12 | 2,38 |
+| Goles a favor 1ª parte | 1,04 | 1,90 | 0,47 | 0,62 |
+| Goles a favor 2ª parte | 0,96 | 1,00 | 0,88 | 0,62 |
+| Goles en contra 1ª parte | 0,43 | 0,20 | 1,18 | 1,00 |
+| Goles en contra 2ª parte | 0,26 | 0,20 | 0,94 | 1,38 |
+| Más de 1,5 goles | 70% | 90% | 94% | 88% |
+| Más de 2,5 goles | 48% | 70% | 71% | 62% |
+| Más de 3,5 goles | 43% | 60% | 41% | 50% |
+| Ambos marcan | 22% | 20% | 71% | 62% |
+| Portería a cero | 65% | 70% | 0% | 0% |
+| Se queda sin marcar | 30% | 10% | 29% | 38% |
+| xG a favor | 1,99 | 2,44 | 1,16 | 1,25 |
+| xG en contra | 1,13 | 0,90 | 1,93 | 2,23 |
+| Tiros / partido | 19,0 | 22,2 | 11,1 | 10,9 |
+| Tiros a puerta / partido | 5,6 | 7,3 | 3,8 | 3,4 |
+| Tiros recibidos | 9,7 | 6,2 | 16,2 | 17,8 |
+| Tiros a puerta recibidos | 2,9 | 1,5 | 5,7 | 5,8 |
+| Posesión media % | 63 | 67 | 45 | 46 |
+| Córners a favor | 5,9 | 6,9 | 3,5 | 4,0 |
+| Córners en contra | 3,7 | 2,9 | 4,8 | 5,1 |
+| Córners a favor 1ª parte | 2,6 | 2,9 | 1,5 | 1,4 |
+| Córners a favor 2ª parte | 3,3 | 4,0 | 2,1 | 2,6 |
+| Córners totales del partido | 9,6 | 9,8 | 8,4 | 9,1 |
+| Córners totales 1ª parte | 4,1 | 3,8 | 4,1 | 4,4 |
+| Córners totales 2ª parte | 5,5 | 6,0 | 4,2 | 4,8 |
+| Más de 8,5 córners | 57% | 60% | 47% | 62% |
+| Más de 9,5 córners | 48% | 50% | 24% | 38% |
+| Más de 10,5 córners | 30% | 40% | 24% | 38% |
+| Faltas cometidas | 13,5 | 12,8 | 11,8 | 13,8 |
+| Faltas recibidas | 8,7 | 9,4 | 11,5 | 9,9 |
+| Amarillas propias | 2,2 | 2,1 | 2,2 | 2,5 |
+| Amarillas del rival | 1,3 | 1,9 | 2,2 | 1,8 |
+| Rojas / partido | 0,09 | 0,00 | 0,06 | 0,12 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Brighton | Recibe Brighton | Tarjetas Brighton | Goles Ipswich | Recibe Ipswich | Tarjetas Ipswich |
+|---|---|---|---|---|---|---|
+| 1-15' | 8 | 6 | 3 | 0 | 12 | 1 |
+| 16-30' | 4 | 2 | 4 | 6 | 4 | 2 |
+| 31-45' | 12 | 2 | 10 | 2 | 4 | 10 |
+| 46-60' | 7 | 0 | 12 | 1 | 7 | 8 |
+| 61-75' | 9 | 4 | 8 | 6 | 6 | 7 |
+| 76-90' | 6 | 2 | 17 | 8 | 3 | 11 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+**Brighton:** K. Mitoma (baja, Hamstring Injury); O. Azeez (baja, Abdominal Strain); E. Ferguson (baja, Sprained Ankle); S. Tzimas (baja, Jumpers Knee)
+
+## Enfrentamientos directos recientes
+- 2025-01-16 · Premier League: Ipswich 0-2 Brighton
+- 2024-09-14 · Premier League: Brighton 0-0 Ipswich
+- 2017-02-14 · Championship: Brighton 1-1 Ipswich
+- 2016-09-27 · Championship: Ipswich 0-0 Brighton
+- 2015-12-29 · Championship: Brighton 0-1 Ipswich
+- 2015-08-29 · Championship: Ipswich 2-3 Brighton
+
+## Últimos partidos de Brighton
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-10 | Conference League | Brighton 2-2 Monaco | casa | 5-2 | 18 (7) - 6 (2) | 1-1 |
+| 2026-12-05 | Premier League | Nottingham Forest 0-0 Brighton | fuera | 4-5 | 16 (1) - 14 (2) | 2-1 |
+| 2026-12-02 | Premier League | Bournemouth 0-0 Brighton | fuera | 7-1 | 15 (3) - 13 (4) | 2-1 |
+| 2026-11-29 | Premier League | Brighton 0-1 Newcastle | casa | 3-5 | 26 (8) - 6 (2) | 3-4 |
+| 2026-11-26 | Conference League | Brighton 4-0 Universitatea Craiova | casa | 9-0 | 27 (10) - 4 (2) | 2-2 |
+| 2026-11-22 | Premier League | Hull City 2-0 Brighton | fuera | 4-3 | 15 (8) - 11 (5) | 2-2 |
+
+## Jugadores de Brighton
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| P. Groß | M | 23 | 1931 | 5 | 5 | 36 | 1,6 | 13 | 0,6 | 27 | 6 | 0,3 | 4 | 0 |
+| B. Verbruggen | G | 20 | 1796 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| L. Vušković | D | 22 | 1671 | 1 | 1 | 26 | 1,2 | 4 | 0,2 | 29 | 24 | 1,1 | 3 | 0 |
+| Y. Ayari | M | 22 | 1565 | 4 | 0 | 44 | 2,0 | 16 | 0,7 | 14 | 18 | 0,8 | 3 | 0 |
+| O. Boscagli | D | 20 | 1512 | 1 | 1 | 9 | 0,5 | 3 | 0,1 | 17 | 14 | 0,7 | 6 | 0 |
+| D. Gómez | M | 20 | 1451 | 2 | 2 | 43 | 2,1 | 14 | 0,7 | 26 | 4 | 0,2 | 0 | 0 |
+| M. De Cuyper | D | 22 | 1381 | 5 | 4 | 26 | 1,2 | 7 | 0,3 | 22 | 15 | 0,7 | 5 | 0 |
+| Costinha | D | 19 | 1166 | 0 | 1 | 11 | 0,6 | 3 | 0,2 | 17 | 12 | 0,6 | 5 | 1 |
+| C. Kostoulas | F | 19 | 1150 | 6 | 3 | 44 | 2,3 | 16 | 0,8 | 20 | 16 | 0,8 | 2 | 0 |
+| José María Andrés Baixauli | M | 15 | 1055 | 1 | 1 | 8 | 0,5 | 1 | 0,1 | 30 | 6 | 0,4 | 6 | 0 |
+| F. Kadıoğlu | D | 15 | 1038 | 0 | 1 | 10 | 0,7 | 2 | 0,1 | 4 | 13 | 0,9 | 2 | 0 |
+| L. Dunk | D | 14 | 979 | 1 | 0 | 3 | 0,2 | 2 | 0,1 | 9 | 6 | 0,4 | 3 | 0 |
+| G. Rutter | F | 18 | 932 | 3 | 5 | 35 | 1,9 | 17 | 0,9 | 16 | 7 | 0,4 | 1 | 0 |
+| M. Yalcouyé | M | 17 | 826 | 4 | 0 | 13 | 0,8 | 7 | 0,4 | 13 | 15 | 0,9 | 0 | 0 |
+| J. Hinshelwood | M | 15 | 755 | 4 | 1 | 25 | 1,7 | 10 | 0,7 | 11 | 7 | 0,5 | 0 | 0 |
+| M. Svoboda | D | 9 | 633 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 11 | 2 | 0,2 | 2 | 0 |
+| P. Struijk | D | 11 | 606 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 7 | 5 | 0,5 | 2 | 1 |
+| I. Osman | M | 12 | 484 | 3 | 3 | 17 | 1,4 | 6 | 0,5 | 11 | 5 | 0,4 | 0 | 0 |
+| J. Hadjam | D | 10 | 435 | 1 | 2 | 4 | 0,4 | 2 | 0,2 | 9 | 3 | 0,3 | 3 | 0 |
+| M. Wieffer | M | 8 | 406 | 1 | 0 | 8 | 1,0 | 1 | 0,1 | 6 | 5 | 0,6 | 2 | 0 |
+
+## Últimos partidos de Ipswich
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-12 | Premier League | Ipswich 0-3 Newcastle | casa | 5-4 | 13 (2) - 12 (3) | 4-2 |
+| 2026-12-05 | Premier League | Leeds 2-1 Ipswich | fuera | 2-3 | 6 (1) - 10 (3) | 3-2 |
+| 2026-12-01 | Premier League | Coventry 2-0 Ipswich | fuera | 7-4 | 13 (2) - 21 (8) | 2-0 |
+| 2026-11-28 | Premier League | Ipswich 2-2 Aston Villa | casa | 4-7 | 14 (5) - 21 (8) | 2-5 |
+| 2026-11-21 | Premier League | Tottenham 2-0 Ipswich | fuera | 6-8 | 11 (3) - 18 (9) | 1-4 |
+| 2026-11-08 | Premier League | Ipswich 1-2 Bournemouth | casa | 2-7 | 10 (2) - 15 (4) | 2-3 |
+
+## Jugadores de Ipswich
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| D. O&apos;Shea | D | 16 | 1440 | 1 | 0 | 7 | 0,4 | 3 | 0,2 | 11 | 10 | 0,6 | 0 | 0 |
+| L. Davis | M | 17 | 1392 | 3 | 2 | 13 | 0,8 | 4 | 0,2 | 11 | 17 | 1,0 | 2 | 0 |
+| I. Diop | D | 15 | 1305 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 16 | 3 | 0,2 | 4 | 0 |
+| J. Enciso | M | 15 | 1242 | 2 | 3 | 42 | 2,8 | 13 | 0,9 | 9 | 26 | 1,7 | 4 | 0 |
+| C. Walton | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,3 | 2 | 0 |
+| A. Ouattara | M | 17 | 1127 | 1 | 2 | 5 | 0,3 | 3 | 0,2 | 12 | 4 | 0,2 | 3 | 0 |
+| Emersonn | F | 15 | 942 | 3 | 1 | 21 | 1,4 | 5 | 0,3 | 14 | 16 | 1,1 | 1 | 0 |
+| A. Fatawu | M | 14 | 912 | 0 | 1 | 16 | 1,1 | 1 | 0,1 | 20 | 15 | 1,1 | 5 | 1 |
+| S. Lukić | M | 12 | 888 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 21 | 8 | 0,7 | 4 | 0 |
+| E. Palacios | M | 12 | 873 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 11 | 13 | 1,1 | 1 | 0 |
+| J. Greaves | D | 9 | 724 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 6 | 10 | 1,1 | 1 | 0 |
+| Florentino | M | 13 | 724 | 2 | 0 | 5 | 0,4 | 4 | 0,3 | 8 | 3 | 0,2 | 0 | 0 |
+| D. Maeda | F | 13 | 607 | 1 | 0 | 7 | 0,5 | 3 | 0,2 | 11 | 6 | 0,5 | 0 | 0 |
+| J. Clarke | F | 16 | 589 | 2 | 4 | 9 | 0,6 | 4 | 0,2 | 9 | 11 | 0,7 | 3 | 0 |
+| J. Philogene | M | 9 | 435 | 0 | 0 | 5 | 0,6 | 4 | 0,4 | 6 | 7 | 0,8 | 0 | 0 |
+| Z. Flemming | F | 14 | 400 | 2 | 0 | 16 | 1,1 | 8 | 0,6 | 12 | 15 | 1,1 | 2 | 0 |
+| Kjell Scherpen | G | 4 | 360 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
+| M. Núñez | M | 5 | 323 | 2 | 0 | 3 | 0,6 | 2 | 0,4 | 4 | 0 | 0,0 | 1 | 0 |
+| D. Furlong | D | 4 | 287 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
+| C. Akpom | F | 11 | 243 | 2 | 1 | 5 | 0,5 | 4 | 0,4 | 2 | 9 | 0,8 | 0 | 0 |

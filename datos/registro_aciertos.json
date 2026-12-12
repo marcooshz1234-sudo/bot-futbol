@@ -17697,16 +17697,16 @@
   "opcion": "Home",
   "tipo": "resultado",
   "texto": "Gana el Stade Brestois 29",
-  "cuota": 1.73,
+  "cuota": 1.75,
   "frecuencia": 0.6,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.017,
-  "movimiento": -0.055,
-  "ventaja": 0.022,
-  "prob_aprendida": 0.633,
+  "valor_mercado": -0.033,
+  "movimiento": -0.044,
+  "ventaja": 0.029,
+  "prob_aprendida": 0.658,
   "acierto": null
  },
  "1550224|Shots.1x2|Away": {
@@ -17820,7 +17820,8 @@
   "movimiento": 0.0,
   "ventaja": 0.162,
   "prob_aprendida": 0.591,
-  "acierto": null
+  "acierto": true,
+  "marcador": "3-3"
  },
  "1563320|Match Winner|Away": {
   "partido_id": 1563320,
@@ -17888,7 +17889,8 @@
   "movimiento": null,
   "ventaja": 0.135,
   "prob_aprendida": 0.611,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-1"
  },
  "1563323|To Win Either Half|Home": {
   "partido_id": 1563323,
@@ -17910,7 +17912,8 @@
   "movimiento": 0.031,
   "ventaja": 0.151,
   "prob_aprendida": 0.652,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-1"
  },
  "1563331|To Win Either Half|Home": {
   "partido_id": 1563331,
@@ -17932,7 +17935,8 @@
   "movimiento": null,
   "ventaja": 0.133,
   "prob_aprendida": 0.648,
-  "acierto": null
+  "acierto": true,
+  "marcador": "3-0"
  },
  "1575253|Match Winner|Home": {
   "partido_id": 1575253,
@@ -18110,7 +18114,8 @@
   "movimiento": null,
   "ventaja": 0.069,
   "prob_aprendida": 0.694,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-0"
  },
  "1563332|Away Corners Over/Under|Over 4.5": {
   "partido_id": 1563332,
@@ -18132,7 +18137,8 @@
   "movimiento": null,
   "ventaja": 0.201,
   "prob_aprendida": 0.49,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-0"
  },
  "1635749|Home Team Total Cards|Over 1.5": {
   "partido_id": 1635749,
@@ -18200,7 +18206,8 @@
   "movimiento": null,
   "ventaja": 0.272,
   "prob_aprendida": 0.487,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-0"
  },
  "1552848|Away Corners Over/Under|Over 3.5": {
   "partido_id": 1552848,
@@ -18405,7 +18412,8 @@
   "movimiento": 0.0,
   "ventaja": 0.188,
   "prob_aprendida": 0.59,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-2"
  },
  "1575565|Corners Over Under|Over 9.5": {
   "partido_id": 1575565,
@@ -18426,7 +18434,7 @@
   "valor_mercado": -0.011,
   "movimiento": null,
   "ventaja": 0.187,
-  "prob_aprendida": 0.571,
+  "prob_aprendida": 0.598,
   "acierto": null
  },
  "1570068|Away Corners Over/Under|Over 3.5": {
@@ -18539,7 +18547,8 @@
   "movimiento": -0.116,
   "ventaja": 0.146,
   "prob_aprendida": 0.602,
-  "acierto": null
+  "acierto": true,
+  "marcador": "0-3"
  },
  "1557514|Away Corners Over/Under|Over 3.5": {
   "partido_id": 1557514,
@@ -18561,7 +18570,8 @@
   "movimiento": null,
   "ventaja": 0.194,
   "prob_aprendida": 0.495,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-0"
  },
  "1636230|Corners 1x2|Home": {
   "partido_id": 1636230,
@@ -18697,7 +18707,8 @@
   "movimiento": 0.047,
   "ventaja": 0.113,
   "prob_aprendida": 0.606,
-  "acierto": null
+  "acierto": true,
+  "marcador": "0-1"
  },
  "1563323|Home Team Total Cards|Over 1.5": {
   "partido_id": 1563323,
@@ -18719,7 +18730,8 @@
   "movimiento": null,
   "ventaja": 0.083,
   "prob_aprendida": 0.526,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-1"
  },
  "1576564|Away Corners Over/Under|Over 3.5": {
   "partido_id": 1576564,
@@ -18831,7 +18843,8 @@
   "movimiento": -0.029,
   "ventaja": 0.062,
   "prob_aprendida": 0.639,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-1"
  },
  "1563329|ShotOnTarget 1x2|Away": {
   "partido_id": 1563329,
@@ -18853,7 +18866,8 @@
   "movimiento": null,
   "ventaja": 0.031,
   "prob_aprendida": 0.495,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-3"
  },
  "1636433|Match Winner|Away": {
   "partido_id": 1636433,
@@ -18941,7 +18955,7 @@
   "valor_mercado": null,
   "movimiento": null,
   "ventaja": 0.069,
-  "prob_aprendida": 0.535,
+  "prob_aprendida": 0.541,
   "acierto": null
  },
  "1563327|Match Winner|Away": {
@@ -18960,7 +18974,7 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.015,
+  "valor_mercado": 0.0,
   "movimiento": 0.079,
   "ventaja": 0.112,
   "prob_aprendida": 0.51,
@@ -18985,7 +18999,7 @@
   "valor_mercado": -0.012,
   "movimiento": null,
   "ventaja": 0.025,
-  "prob_aprendida": 0.638,
+  "prob_aprendida": 0.639,
   "acierto": null
  },
  "1575252|Home Team Total Cards|Over 1.5": {
@@ -19007,7 +19021,7 @@
   "valor_mercado": 0.012,
   "movimiento": null,
   "ventaja": 0.151,
-  "prob_aprendida": 0.596,
+  "prob_aprendida": 0.611,
   "acierto": null
  },
  "1576561|Double Chance|Home/Draw": {
@@ -19048,10 +19062,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.0,
+  "valor_mercado": -0.016,
   "movimiento": null,
   "ventaja": 0.294,
-  "prob_aprendida": 0.561,
+  "prob_aprendida": 0.564,
   "acierto": null
  },
  "1563325|Corners Over Under|Over 10.5": {
@@ -19074,7 +19088,8 @@
   "movimiento": -0.043,
   "ventaja": 0.194,
   "prob_aprendida": 0.6,
-  "acierto": null
+  "acierto": true,
+  "marcador": "4-1"
  },
  "1570484|Home Team Total Cards|Over 1.5": {
   "partido_id": 1570484,
@@ -19114,10 +19129,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.037,
+  "valor_mercado": -0.043,
   "movimiento": -0.143,
   "ventaja": 0.194,
-  "prob_aprendida": 0.706,
+  "prob_aprendida": 0.707,
   "acierto": null
  },
  "1557511|Home Team Total Cards|Over 1.5": {
@@ -19140,7 +19155,8 @@
   "movimiento": null,
   "ventaja": 0.083,
   "prob_aprendida": 0.63,
-  "acierto": null
+  "acierto": true,
+  "marcador": "0-2"
  },
  "1570492|Home Team Total Cards|Over 1.5": {
   "partido_id": 1570492,
@@ -19162,7 +19178,8 @@
   "movimiento": null,
   "ventaja": 0.123,
   "prob_aprendida": 0.612,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-0"
  },
  "1557512|Shots.1x2|Away": {
   "partido_id": 1557512,
@@ -19183,7 +19200,7 @@
   "valor_mercado": null,
   "movimiento": 0.053,
   "ventaja": 0.036,
-  "prob_aprendida": 0.469,
+  "prob_aprendida": 0.473,
   "acierto": null
  },
  "1550231|Home Team Total Cards|Over 0.5": {
@@ -19227,7 +19244,73 @@
   "valor_mercado": 0.012,
   "movimiento": null,
   "ventaja": 0.162,
-  "prob_aprendida": 0.603,
+  "prob_aprendida": 0.608,
+  "acierto": null
+ },
+ "1550242|Match Winner|Home": {
+  "partido_id": 1550242,
+  "fecha": "2026-12-20T18:00",
+  "competicion": "Serie A",
+  "local": "Genoa",
+  "visitante": "Udinese",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "tipo": "resultado",
+  "texto": "Gana el Genoa",
+  "cuota": 2.15,
+  "frecuencia": 0.6,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": -0.027,
+  "movimiento": null,
+  "ventaja": 0.135,
+  "prob_aprendida": 0.644,
+  "acierto": null
+ },
+ "1552261|To Win Either Half|Home": {
+  "partido_id": 1552261,
+  "fecha": "2026-12-20T14:30",
+  "competicion": "Eredivisie",
+  "local": "Cambuur",
+  "visitante": "Groningen",
+  "mercado": "To Win Either Half",
+  "opcion": "Home",
+  "tipo": "resultado",
+  "texto": "Cambuur gana alguna de las dos partes",
+  "cuota": 1.8,
+  "frecuencia": 0.8,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.029,
+  "movimiento": null,
+  "ventaja": 0.244,
+  "prob_aprendida": 0.639,
+  "acierto": null
+ },
+ "1552261|Double Chance|Home/Draw": {
+  "partido_id": 1552261,
+  "fecha": "2026-12-20T14:30",
+  "competicion": "Eredivisie",
+  "local": "Cambuur",
+  "visitante": "Groningen",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "tipo": "resultado",
+  "texto": "Cambuur o empate",
+  "cuota": 1.57,
+  "frecuencia": 0.8,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": -0.031,
+  "movimiento": null,
+  "ventaja": 0.163,
+  "prob_aprendida": 0.691,
   "acierto": null
  }
 }

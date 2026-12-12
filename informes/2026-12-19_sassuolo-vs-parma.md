@@ -1,10 +1,10 @@
 # Sassuolo – Parma
 **Serie A** · Regular Season - 16 · 19/12/2026 15:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:50_
+_Actualizadas: 12/12 20:14_
 
 - **1X2:** 1 **1.75**  ·  X **3.60**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.28**  ·  X2 **2.00**
@@ -51,28 +51,28 @@ _Actualizadas: 11/12 16:50_
 ## Estadísticas de equipo
 | | Sassuolo (total) | Sassuolo en casa | Parma (total) | Parma fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 9 | 16 | 7 |
-| Forma (últimos 5) | DDEDD | EDDDE | DDDDV | DDVDD |
-| Balance | 3V 4E 10D | 3V 3E 3D | 3V 2E 11D | 1V 0E 6D |
-| Goles a favor / partido | 1,29 | 1,56 | 0,75 | 0,71 |
-| Goles en contra / partido | 2,12 | 1,89 | 1,75 | 1,86 |
-| Goles a favor 1ª parte | 0,71 | 0,78 | 0,25 | 0,14 |
-| Goles a favor 2ª parte | 0,59 | 0,78 | 0,50 | 0,57 |
-| Goles en contra 1ª parte | 1,00 | 1,00 | 0,62 | 0,57 |
-| Goles en contra 2ª parte | 1,12 | 0,89 | 1,12 | 1,29 |
-| Más de 1,5 goles | 94% | 89% | 81% | 86% |
-| Más de 2,5 goles | 71% | 56% | 56% | 71% |
-| Más de 3,5 goles | 29% | 33% | 6% | 0% |
-| Ambos marcan | 71% | 67% | 38% | 29% |
-| Portería a cero | 12% | 22% | 19% | 14% |
-| Se queda sin marcar | 24% | 22% | 50% | 57% |
+| Partidos analizados | 18 | 9 | 16 | 7 |
+| Forma (últimos 5) | VDDED | EDDDE | DDDDV | DDVDD |
+| Balance | 4V 4E 10D | 3V 3E 3D | 3V 2E 11D | 1V 0E 6D |
+| Goles a favor / partido | 1,28 | 1,56 | 0,75 | 0,71 |
+| Goles en contra / partido | 2,00 | 1,89 | 1,75 | 1,86 |
+| Goles a favor 1ª parte | 0,72 | 0,78 | 0,25 | 0,14 |
+| Goles a favor 2ª parte | 0,56 | 0,78 | 0,50 | 0,57 |
+| Goles en contra 1ª parte | 0,94 | 1,00 | 0,62 | 0,57 |
+| Goles en contra 2ª parte | 1,06 | 0,89 | 1,12 | 1,29 |
+| Más de 1,5 goles | 89% | 89% | 81% | 86% |
+| Más de 2,5 goles | 67% | 56% | 56% | 71% |
+| Más de 3,5 goles | 28% | 33% | 6% | 0% |
+| Ambos marcan | 67% | 67% | 38% | 29% |
+| Portería a cero | 17% | 22% | 19% | 14% |
+| Se queda sin marcar | 22% | 22% | 50% | 57% |
 | xG a favor | 1,24 | 1,20 | 0,92 | 0,64 |
-| xG en contra | 2,03 | 1,93 | 2,00 | 2,15 |
-| Tiros / partido | 13,3 | 12,9 | 10,4 | 8,4 |
-| Tiros a puerta / partido | 4,4 | 4,3 | 3,4 | 2,9 |
-| Tiros recibidos | 16,6 | 14,1 | 18,3 | 21,6 |
-| Tiros a puerta recibidos | 6,6 | 6,3 | 5,9 | 6,3 |
-| Posesión media % | 47 | 49 | 40 | 37 |
+| xG en contra | 1,95 | 1,93 | 2,00 | 2,15 |
+| Tiros / partido | 13,2 | 12,9 | 10,4 | 8,4 |
+| Tiros a puerta / partido | 4,2 | 4,3 | 3,4 | 2,9 |
+| Tiros recibidos | 16,5 | 14,1 | 18,3 | 21,6 |
+| Tiros a puerta recibidos | 6,4 | 6,3 | 5,9 | 6,3 |
+| Posesión media % | 48 | 49 | 40 | 37 |
 | Córners a favor | 3,9 | 3,7 | 3,6 | 2,9 |
 | Córners en contra | 5,9 | 5,0 | 7,3 | 8,7 |
 | Córners a favor 1ª parte | 1,6 | 1,0 | 2,0 | 2,1 |
@@ -80,23 +80,23 @@ _Actualizadas: 11/12 16:50_
 | Córners totales del partido | 9,8 | 8,7 | 10,9 | 11,6 |
 | Córners totales 1ª parte | 4,2 | 3,6 | 6,1 | 6,7 |
 | Córners totales 2ª parte | 5,6 | 5,1 | 4,8 | 4,9 |
-| Más de 8,5 córners | 65% | 44% | 69% | 86% |
-| Más de 9,5 córners | 47% | 33% | 56% | 86% |
-| Más de 10,5 córners | 41% | 33% | 56% | 86% |
-| Faltas cometidas | 10,0 | 10,0 | 10,5 | 9,3 |
-| Faltas recibidas | 12,1 | 12,0 | 12,6 | 12,1 |
-| Amarillas propias | 1,4 | 1,7 | 1,5 | 1,3 |
-| Amarillas del rival | 1,8 | 1,8 | 1,3 | 0,7 |
-| Rojas / partido | 0,12 | 0,11 | 0,12 | 0,14 |
+| Más de 8,5 córners | 67% | 44% | 69% | 86% |
+| Más de 9,5 córners | 44% | 33% | 56% | 86% |
+| Más de 10,5 córners | 39% | 33% | 56% | 86% |
+| Faltas cometidas | 10,1 | 10,0 | 10,5 | 9,3 |
+| Faltas recibidas | 12,3 | 12,0 | 12,6 | 12,1 |
+| Amarillas propias | 1,5 | 1,7 | 1,5 | 1,3 |
+| Amarillas del rival | 1,9 | 1,8 | 1,3 | 0,7 |
+| Rojas / partido | 0,11 | 0,11 | 0,12 | 0,14 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Sassuolo | Recibe Sassuolo | Tarjetas Sassuolo | Goles Parma | Recibe Parma | Tarjetas Parma |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 5 | 0 | 0 | 3 | 3 |
 | 16-30' | 3 | 6 | 1 | 1 | 3 | 3 |
-| 31-45' | 5 | 6 | 4 | 3 | 4 | 4 |
+| 31-45' | 6 | 6 | 5 | 3 | 4 | 4 |
 | 46-60' | 2 | 9 | 6 | 4 | 4 | 4 |
-| 61-75' | 4 | 5 | 7 | 0 | 7 | 4 |
+| 61-75' | 4 | 5 | 9 | 0 | 7 | 4 |
 | 76-90' | 4 | 5 | 8 | 4 | 7 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -115,36 +115,36 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Sassuolo
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Serie A | Lecce 0-1 Sassuolo | fuera | 4-5 | 11 (2) - 15 (3) | 3-3 |
 | 2026-12-07 | Serie A | Venezia 2-1 Sassuolo | fuera | 3-8 | 10 (3) - 30 (8) | 2-5 |
 | 2026-12-03 | Coppa Italia | Juventus 2-1 Sassuolo | fuera | 5-4 | 16 (3) - 12 (5) | 2-1 |
 | 2026-11-29 | Serie A | Sassuolo 0-0 Napoli | casa | 1-10 | 11 (1) - 21 (8) | 2-1 |
 | 2026-11-22 | Serie A | Sassuolo 0-2 Genoa | casa | 5-3 | 25 (7) - 11 (5) | 1-0 |
 | 2026-11-07 | Serie A | AS Roma 3-0 Sassuolo | fuera | 1-12 | 6 (1) - 28 (9) | 0-0 |
-| 2026-11-02 | Serie A | Sassuolo 2-4 Fiorentina | casa | 5-3 | 7 (2) - 15 (6) | 2-3 |
 
 ## Jugadores de Sassuolo
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| A. Laurienté | F | 16 | 1264 | 2 | 1 | 41 | 2,6 | 12 | 0,8 | 12 | 26 | 1,6 | 2 | 0 |
-| A. Murić | G | 13 | 1132 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
-| J. Doig | D | 15 | 1096 | 1 | 1 | 7 | 0,5 | 1 | 0,1 | 6 | 6 | 0,4 | 0 | 0 |
-| N. Matić | M | 14 | 1066 | 0 | 2 | 5 | 0,4 | 1 | 0,1 | 7 | 10 | 0,7 | 2 | 0 |
-| D. Berardi | F | 13 | 925 | 2 | 0 | 22 | 1,7 | 12 | 0,9 | 11 | 19 | 1,5 | 2 | 0 |
+| A. Laurienté | F | 17 | 1336 | 2 | 1 | 42 | 2,5 | 12 | 0,7 | 13 | 28 | 1,6 | 2 | 0 |
+| A. Murić | G | 14 | 1222 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,3 | 0 | 0 |
+| N. Matić | M | 15 | 1154 | 0 | 2 | 5 | 0,3 | 1 | 0,1 | 7 | 10 | 0,7 | 2 | 0 |
+| J. Doig | D | 16 | 1114 | 1 | 1 | 7 | 0,4 | 1 | 0,1 | 6 | 6 | 0,4 | 0 | 0 |
+| D. Berardi | F | 14 | 1003 | 2 | 0 | 23 | 1,6 | 12 | 0,9 | 11 | 21 | 1,5 | 2 | 0 |
+| S. Cinquegrano | M | 14 | 894 | 0 | 2 | 9 | 0,6 | 3 | 0,2 | 13 | 11 | 0,8 | 1 | 0 |
 | K. Bowie | F | 17 | 882 | 2 | 0 | 24 | 1,4 | 9 | 0,5 | 19 | 20 | 1,2 | 1 | 1 |
-| S. Cinquegrano | M | 13 | 882 | 0 | 2 | 9 | 0,7 | 3 | 0,2 | 13 | 11 | 0,8 | 1 | 0 |
 | D. Bakola | M | 14 | 853 | 0 | 3 | 10 | 0,7 | 5 | 0,4 | 5 | 20 | 1,4 | 0 | 0 |
-| K. Thorstvedt | M | 13 | 761 | 1 | 0 | 13 | 1,0 | 6 | 0,5 | 11 | 17 | 1,3 | 1 | 1 |
-| D. Ćaleta-Car | D | 9 | 720 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 7 | 1 | 0,1 | 1 | 0 |
-| J. Idzes | D | 8 | 711 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 9 | 4 | 0,5 | 2 | 0 |
-| S. Esposito | F | 13 | 689 | 2 | 1 | 10 | 0,8 | 3 | 0,2 | 15 | 15 | 1,2 | 1 | 0 |
+| K. Thorstvedt | M | 14 | 851 | 2 | 0 | 14 | 1,0 | 7 | 0,5 | 15 | 20 | 1,4 | 1 | 1 |
+| D. Ćaleta-Car | D | 10 | 810 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 9 | 1 | 0,1 | 1 | 0 |
+| J. Idzes | D | 9 | 801 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 9 | 4 | 0,4 | 2 | 0 |
+| S. Esposito | F | 14 | 779 | 2 | 1 | 12 | 0,9 | 4 | 0,3 | 15 | 16 | 1,1 | 1 | 0 |
+| I. Van der Brempt | D | 9 | 643 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 12 | 8 | 0,9 | 2 | 0 |
 | C. Odenthal | D | 7 | 604 | 2 | 0 | 7 | 1,0 | 3 | 0,4 | 6 | 3 | 0,4 | 1 | 0 |
-| I. Van der Brempt | D | 8 | 553 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 11 | 5 | 0,6 | 1 | 0 |
 | Vasilije Adžić | M | 10 | 519 | 4 | 1 | 8 | 0,8 | 6 | 0,6 | 7 | 1 | 0,1 | 0 | 0 |
+| I. Sulemana | M | 9 | 493 | 0 | 1 | 5 | 0,6 | 0 | 0,0 | 3 | 3 | 0,3 | 1 | 0 |
 | Fedde Leysen | D | 7 | 492 | 0 | 1 | 2 | 0,3 | 0 | 0,0 | 5 | 1 | 0,1 | 1 | 0 |
-| L. Lipani | M | 12 | 477 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 5 | 2 | 0,2 | 2 | 0 |
+| L. Lipani | M | 13 | 479 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 5 | 3 | 0,2 | 2 | 0 |
+| Rafael Obrador | D | 11 | 471 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 4 | 3 | 0,3 | 1 | 0 |
 | S. Walukiewicz | D | 6 | 436 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 1 | 2 | 0,3 | 0 | 0 |
-| I. Sulemana | M | 8 | 403 | 0 | 0 | 4 | 0,5 | 0 | 0,0 | 3 | 1 | 0,1 | 1 | 0 |
-| Rafael Obrador | D | 10 | 399 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 2 | 3 | 0,3 | 0 | 0 |
 
 ## Últimos partidos de Parma
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

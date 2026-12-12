@@ -1,7 +1,7 @@
 # Norwich – Wolves
 **Championship** · Regular Season - 22 · 19/12/2026 16:00 (hora España) · Carrow Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Norwich (total) | Norwich en casa | Wolves (total) | Wolves fuera |
 |---|---|---|---|---|
-| Partidos analizados | 23 | 11 | 23 | 12 |
-| Forma (últimos 5) | EEEEV | EEVVD | VVEVV | VEEVV |
-| Balance | 10V 4E 9D | 5V 2E 4D | 14V 5E 4D | 6V 3E 3D |
-| Goles a favor / partido | 1,96 | 1,91 | 1,78 | 1,33 |
-| Goles en contra / partido | 1,61 | 1,45 | 0,91 | 1,00 |
-| Goles a favor 1ª parte | 0,91 | 0,91 | 0,87 | 0,67 |
-| Goles a favor 2ª parte | 1,04 | 1,00 | 0,91 | 0,67 |
-| Goles en contra 1ª parte | 0,65 | 0,55 | 0,43 | 0,58 |
-| Goles en contra 2ª parte | 0,96 | 0,91 | 0,48 | 0,42 |
-| Más de 1,5 goles | 87% | 82% | 70% | 58% |
-| Más de 2,5 goles | 74% | 64% | 57% | 42% |
-| Más de 3,5 goles | 48% | 36% | 30% | 25% |
-| Ambos marcan | 70% | 82% | 52% | 50% |
-| Portería a cero | 9% | 0% | 39% | 33% |
-| Se queda sin marcar | 22% | 18% | 13% | 25% |
-| xG a favor | 1,62 | 1,47 | 1,76 | 1,49 |
-| xG en contra | 1,40 | 1,31 | 0,93 | 1,10 |
-| Tiros / partido | 15,0 | 15,6 | 17,2 | 15,1 |
-| Tiros a puerta / partido | 4,8 | 4,9 | 4,7 | 4,1 |
+| Partidos analizados | 23 | 11 | 24 | 12 |
+| Forma (últimos 5) | EEEEV | EEVVD | EVVEV | VEEVV |
+| Balance | 10V 4E 9D | 5V 2E 4D | 14V 6E 4D | 6V 3E 3D |
+| Goles a favor / partido | 1,96 | 1,91 | 1,75 | 1,33 |
+| Goles en contra / partido | 1,61 | 1,45 | 0,92 | 1,00 |
+| Goles a favor 1ª parte | 0,91 | 0,91 | 0,83 | 0,67 |
+| Goles a favor 2ª parte | 1,04 | 1,00 | 0,92 | 0,67 |
+| Goles en contra 1ª parte | 0,65 | 0,55 | 0,42 | 0,58 |
+| Goles en contra 2ª parte | 0,96 | 0,91 | 0,50 | 0,42 |
+| Más de 1,5 goles | 87% | 82% | 71% | 58% |
+| Más de 2,5 goles | 74% | 64% | 54% | 42% |
+| Más de 3,5 goles | 48% | 36% | 29% | 25% |
+| Ambos marcan | 70% | 82% | 54% | 50% |
+| Portería a cero | 9% | 0% | 38% | 33% |
+| Se queda sin marcar | 22% | 18% | 12% | 25% |
+| xG a favor | 1,62 | 1,47 | 1,74 | 1,49 |
+| xG en contra | 1,40 | 1,31 | 0,91 | 1,10 |
+| Tiros / partido | 15,0 | 15,6 | 17,3 | 15,1 |
+| Tiros a puerta / partido | 4,8 | 4,9 | 4,6 | 4,1 |
 | Tiros recibidos | 10,8 | 10,3 | 9,8 | 11,2 |
 | Tiros a puerta recibidos | 3,9 | 3,5 | 3,4 | 3,8 |
 | Posesión media % | 53 | 55 | 55 | 53 |
 | Córners a favor | 4,9 | 5,3 | 6,7 | 5,8 |
 | Córners en contra | 3,8 | 3,1 | 4,0 | 4,0 |
-| Córners a favor 1ª parte | 1,9 | 1,6 | 3,0 | 2,2 |
+| Córners a favor 1ª parte | 1,9 | 1,6 | 2,9 | 2,2 |
 | Córners a favor 2ª parte | 3,0 | 3,6 | 3,8 | 3,7 |
 | Córners totales del partido | 8,7 | 8,4 | 10,7 | 9,8 |
-| Córners totales 1ª parte | 3,4 | 3,0 | 4,7 | 4,2 |
-| Córners totales 2ª parte | 5,3 | 5,4 | 6,0 | 5,7 |
-| Más de 8,5 córners | 48% | 45% | 74% | 75% |
-| Más de 9,5 córners | 43% | 45% | 57% | 42% |
-| Más de 10,5 córners | 30% | 27% | 48% | 33% |
-| Faltas cometidas | 11,1 | 12,6 | 12,3 | 11,4 |
-| Faltas recibidas | 11,3 | 10,5 | 10,8 | 11,1 |
-| Amarillas propias | 2,0 | 2,1 | 1,7 | 1,4 |
+| Córners totales 1ª parte | 3,4 | 3,0 | 4,5 | 4,2 |
+| Córners totales 2ª parte | 5,3 | 5,4 | 6,1 | 5,7 |
+| Más de 8,5 córners | 48% | 45% | 75% | 75% |
+| Más de 9,5 córners | 43% | 45% | 58% | 42% |
+| Más de 10,5 córners | 30% | 27% | 46% | 33% |
+| Faltas cometidas | 11,1 | 12,6 | 12,2 | 11,4 |
+| Faltas recibidas | 11,3 | 10,5 | 10,9 | 11,1 |
+| Amarillas propias | 2,0 | 2,1 | 1,8 | 1,4 |
 | Amarillas del rival | 1,7 | 1,5 | 2,0 | 1,9 |
 | Rojas / partido | 0,04 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Norwich | Recibe Norwich | Tarjetas Norwich | Goles Wolves | Recibe Wolves | Tarjetas Wolves |
 |---|---|---|---|---|---|---|
-| 1-15' | 9 | 6 | 3 | 7 | 1 | 2 |
+| 1-15' | 9 | 6 | 3 | 7 | 1 | 3 |
 | 16-30' | 7 | 5 | 8 | 6 | 5 | 6 |
 | 31-45' | 5 | 4 | 7 | 7 | 4 | 6 |
-| 46-60' | 7 | 10 | 9 | 8 | 3 | 6 |
+| 46-60' | 7 | 10 | 9 | 9 | 4 | 8 |
 | 61-75' | 12 | 7 | 10 | 5 | 2 | 9 |
-| 76-90' | 5 | 5 | 11 | 8 | 6 | 12 |
+| 76-90' | 5 | 5 | 11 | 8 | 6 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -107,31 +107,31 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Wolves
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Championship | Wolves 1-1 Millwall | casa | 6-4 | 19 (3) - 8 (2) | 3-2 |
 | 2026-12-08 | Championship | QPR 0-1 Wolves | fuera | 5-7 | 12 (4) - 12 (4) | 1-0 |
 | 2026-12-05 | Championship | Wolves 4-1 Southampton | casa | 6-6 | 19 (10) - 10 (1) | 1-2 |
 | 2026-11-28 | Championship | Lincoln 0-0 Wolves | fuera | 9-3 | 19 (2) - 9 (2) | 2-2 |
 | 2026-11-24 | Championship | Wolves 3-0 Derby | casa | 11-1 | 39 (9) - 6 (1) | 2-0 |
 | 2026-11-21 | Championship | Wolves 2-1 Charlton | casa | 7-6 | 19 (4) - 3 (2) | 2-2 |
-| 2026-11-07 | Championship | Wrexham 1-1 Wolves | fuera | 7-2 | 22 (5) - 6 (3) | 2-2 |
 
 ## Jugadores de Wolves
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| José Sá | G | 20 | 1800 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 14 | 0,7 | 1 | 0 |
-| André | M | 21 | 1781 | 1 | 3 | 14 | 0,7 | 2 | 0,1 | 23 | 15 | 0,7 | 3 | 0 |
-| A. Armstrong | F | 21 | 1599 | 9 | 1 | 40 | 1,9 | 22 | 1,0 | 20 | 2 | 0,1 | 1 | 0 |
-| Hugo Bueno | D | 20 | 1544 | 0 | 1 | 15 | 0,8 | 2 | 0,1 | 9 | 11 | 0,6 | 2 | 0 |
-| Fer López | M | 21 | 1516 | 8 | 3 | 45 | 2,1 | 18 | 0,9 | 26 | 28 | 1,3 | 2 | 0 |
-| M. Mane | M | 22 | 1402 | 2 | 3 | 37 | 1,7 | 11 | 0,5 | 20 | 35 | 1,6 | 4 | 0 |
-| N. Djiga | D | 17 | 1346 | 0 | 1 | 8 | 0,5 | 1 | 0,1 | 6 | 5 | 0,3 | 1 | 0 |
-| M. Munetsi | M | 22 | 1285 | 2 | 0 | 26 | 1,2 | 9 | 0,4 | 26 | 9 | 0,4 | 3 | 0 |
-| L. Krejčí | D | 16 | 1229 | 3 | 2 | 17 | 1,1 | 7 | 0,4 | 11 | 6 | 0,4 | 1 | 0 |
-| K. Trippier | D | 15 | 1163 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 14 | 8 | 0,5 | 3 | 0 |
+| José Sá | G | 21 | 1890 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 15 | 0,7 | 1 | 0 |
+| André | M | 22 | 1870 | 1 | 3 | 15 | 0,7 | 2 | 0,1 | 24 | 16 | 0,7 | 4 | 0 |
+| A. Armstrong | F | 22 | 1689 | 9 | 1 | 42 | 1,9 | 22 | 1,0 | 22 | 2 | 0,1 | 1 | 0 |
+| Hugo Bueno | D | 21 | 1633 | 0 | 1 | 15 | 0,7 | 2 | 0,1 | 9 | 11 | 0,5 | 2 | 0 |
+| Fer López | M | 22 | 1593 | 9 | 3 | 46 | 2,1 | 19 | 0,9 | 27 | 30 | 1,4 | 3 | 0 |
+| M. Mane | M | 23 | 1492 | 2 | 3 | 38 | 1,7 | 11 | 0,5 | 22 | 37 | 1,6 | 4 | 0 |
+| N. Djiga | D | 18 | 1436 | 0 | 1 | 10 | 0,6 | 1 | 0,1 | 7 | 5 | 0,3 | 1 | 0 |
+| L. Krejčí | D | 17 | 1319 | 3 | 2 | 17 | 1,0 | 7 | 0,4 | 12 | 10 | 0,6 | 2 | 0 |
+| M. Munetsi | M | 23 | 1298 | 2 | 0 | 26 | 1,1 | 9 | 0,4 | 26 | 9 | 0,4 | 3 | 0 |
+| K. Trippier | D | 16 | 1253 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 14 | 9 | 0,6 | 3 | 0 |
 | Toti Gomes | D | 15 | 993 | 0 | 0 | 5 | 0,3 | 0 | 0,0 | 6 | 12 | 0,8 | 2 | 0 |
-| Rodrigo Gomes | F | 17 | 916 | 2 | 3 | 17 | 1,0 | 6 | 0,4 | 14 | 16 | 0,9 | 1 | 0 |
+| Rodrigo Gomes | M | 18 | 980 | 2 | 3 | 19 | 1,1 | 6 | 0,3 | 15 | 16 | 0,9 | 1 | 0 |
+| T. Doyle | M | 23 | 900 | 0 | 4 | 22 | 1,0 | 8 | 0,3 | 16 | 5 | 0,2 | 3 | 0 |
 | J. Tchatchoua | D | 13 | 828 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 6 | 5 | 0,4 | 2 | 0 |
-| T. Doyle | M | 22 | 823 | 0 | 4 | 21 | 1,0 | 7 | 0,3 | 16 | 3 | 0,1 | 3 | 0 |
-| R. Saïd | M | 13 | 737 | 1 | 1 | 37 | 2,8 | 6 | 0,5 | 12 | 7 | 0,5 | 1 | 0 |
+| R. Saïd | F | 14 | 763 | 1 | 1 | 38 | 2,7 | 7 | 0,5 | 12 | 7 | 0,5 | 1 | 0 |
 | Y. Mosquera | D | 9 | 673 | 0 | 1 | 6 | 0,7 | 1 | 0,1 | 14 | 10 | 1,1 | 0 | 0 |
 | J. James | M | 17 | 631 | 2 | 0 | 14 | 0,8 | 2 | 0,1 | 13 | 5 | 0,3 | 2 | 0 |
 | J. Bellegarde | M | 11 | 488 | 1 | 0 | 8 | 0,7 | 1 | 0,1 | 12 | 24 | 2,2 | 4 | 0 |

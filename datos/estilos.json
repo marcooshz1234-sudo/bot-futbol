@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12 13:26",
+ "generado": "2026-12-12 20:18",
  "estilos": {
   "datos-rachas": {
    "nota": 0.98,
@@ -40,7 +40,7 @@
   "escalera": {
    "nota": 1.275,
    "posts_threads": 39,
-   "resultados": 1,
+   "resultados": 0,
    "verdes": 0
   },
   "combi-liga": {
@@ -130,7 +130,7 @@
   "combi-500": {
    "nota": 1.375,
    "posts_threads": 1,
-   "resultados": 0,
+   "resultados": 1,
    "verdes": 0
   },
   "combi-partido-1575204": {
@@ -880,7 +880,7 @@
   "ganadores-resto": {
    "nota": 1.418,
    "posts_threads": 4,
-   "resultados": 3,
+   "resultados": 2,
    "verdes": 0
   },
   "loca-th-0920-escudos": {
@@ -898,7 +898,7 @@
   "loca-th-1000-escudos": {
    "nota": 1.181,
    "posts_threads": 4,
-   "resultados": 2,
+   "resultados": 1,
    "verdes": 0
   },
   "loca-th-1100-escudos": {
@@ -1720,7 +1720,7 @@
   "loca-th-1520-lista-corners": {
    "nota": 0.933,
    "posts_threads": 1,
-   "resultados": 0,
+   "resultados": 1,
    "verdes": 0
   },
   "loca-th-1540-x50": {
@@ -1841,6 +1841,12 @@
    "nota": 0.915,
    "posts_threads": 1,
    "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-0700-lista-corners": {
+   "nota": 1.0,
+   "posts_threads": 0,
+   "resultados": 1,
    "verdes": 0
   }
  }

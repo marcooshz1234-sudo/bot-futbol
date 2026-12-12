@@ -1,12 +1,12 @@
 # Deportivo Alavés W – Real Madrid W
 **Liga F** · Regular Season - 14 · 12/12/2026 20:30 (hora España) · Estadio de Mendizorroza
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 13:23_
+_Actualizadas: 12/12 20:12_
 
-- **1X2:** 1 **10.00**  ·  X **6.25**  ·  2 **1.18**
+- **1X2:** 1 **11.00**  ·  X **6.50**  ·  2 **1.17**
 - **Doble oportunidad:** 1X **3.80**  ·  12 **1.08**  ·  X2 **1.03**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
@@ -34,7 +34,7 @@ _Actualizadas: 12/12 13:23_
 - **Córners más/menos:**
     - 8,5: más **1.73** · menos **2.00**
     - 9: más **1.98** · menos **1.82**
-    - 9,5: más **2.00** · menos **1.80**
+    - 9,5: más **1.91** · menos **1.80**
 - **1X2 descanso:** 1 **8.50**  ·  X **3.10**  ·  2 **1.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.12** · menos **6.00**

@@ -1,10 +1,10 @@
 # Liverpool – Bournemouth
 **Carabao Cup** · Quarter-finals · 16/12/2026 21:00 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:49_
+_Actualizadas: 12/12 20:14_
 
 - **1X2:** 1 **1.70**  ·  X **3.80**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.25**  ·  X2 **2.10**
@@ -30,7 +30,7 @@ _Actualizadas: 11/12 16:49_
     - 1,5: más **3.40** · menos **1.30**
     - 2,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
-    - 10,5: más **1.90** · menos **1.90**
+    - 10,5: más **1.83** · menos **1.83**
 - **1X2 descanso:** 1 **2.20**  ·  X **2.38**  ·  2 **5.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.18** · menos **4.50**
@@ -44,7 +44,7 @@ _Actualizadas: 11/12 16:49_
 - **Win Both Halves:** 1 **4.33**  ·  2 **19.00**
 - **Results/Both Teams Score:** Home/Yes **3.25**  ·  Draw/Yes **4.75**  ·  Away/Yes **8.00**  ·  Home/No **3.00**  ·  Draw/No **13.00**  ·  Away/No **9.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.75**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.38**  ·  Menos de 5 **2.10**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.02**  ·  Menos de 5 **1.78**
 - **Away Player Shots On Target Total:** Bradley Barcola **26.00**  ·  Alvaro Rodriguez **11.00**  ·  Lewis Koumas **9.00**  ·  Konstantinos Tsimikas **81.00**  ·  Luke Chambers **41.00**  ·  Ben Doak **34.00**  ·  Antonio Silva **21.00**  ·  Eli Junior Kroupi **15.00**  ·  Julio Soler **151.00**  ·  Bafode Diakite **21.00**  ·  Daniel Jebbison **13.00**  ·  Adrien Truffert **151.00**  ·  Ronald Araujo **12.00**  ·  Juanlu Sanchez **101.00**  ·  Tyler Adams **101.00**  ·  Veljko Milosavljevic **34.00**  ·  Alexis Mac Allister **23.00**  ·  Cody Gakpo **15.00**  ·  Dominik Szoboszlai **41.00**  ·  Federico Chiesa **15.00**  ·  Joe Gomez **21.00**  ·  Ryan Gravenberch **51.00**  ·  Virgil van Dijk **11.00**  ·  Wataru Endo **29.00**  ·  Adam Smith **201.00**  ·  Alex Scott **81.00**  ·  Justin Kluivert **101.00**  ·  Lewis Cook **126.00**  ·  Marcus Tavernier **29.00**  ·  Milos Kerkez **81.00**  ·  Ryan Christie **81.00**  ·  Alexander Isak **8.50**  ·  Rayan Vitor **29.00**  ·  David Brooks **34.00**  ·  James Hill **17.00**  ·  Evanilson **13.00**  ·  Amine Adli **29.00**  ·  Florian Wirtz **23.00**  ·  Jeremie Frimpong **101.00**  ·  Trey Nyoni **23.00**  ·  James McConnell **29.00**  ·  Victor Munoz **41.00**  ·  Jayden Danns **10.00**  ·  Rio Ngumoha **19.00**  ·  Jeremy Jacquet **17.00**
 - **Home Player Shots:** Victor Munoz - 1 **1.07**  ·  Lewis Koumas - 1 **1.01**  ·  Alexander Isak - 1 **1.01**  ·  Cody Gakpo - 1 **1.03**  ·  Federico Chiesa - 1 **1.05**  ·  Rio Ngumoha - 1 **1.10**  ·  Dominik Szoboszlai - 1 **1.10**  ·  Florian Wirtz - 1 **1.06**  ·  Alexis Mac Allister - 1 **1.25**  ·  James McConnell - 1 **1.30**  ·  Trey Nyoni - 1 **1.33**  ·  Jeremie Frimpong - 1 **1.57**  ·  Virgil van Dijk - 1 **1.33**  ·  Ryan Gravenberch - 1 **1.44**  ·  Luke Chambers - 1 **1.44**  ·  Konstantinos Tsimikas - 1 **1.53**  ·  Jeremy Jacquet - 1 **1.67**  ·  Wataru Endo - 1 **1.53**  ·  Milos Kerkez - 1 **1.67**  ·  Ronald Araujo - 1 **1.67**  ·  Victor Munoz - 2 **1.36**  ·  Lewis Koumas - 2 **1.08**  ·  Alexander Isak - 2 **1.10**  ·  Cody Gakpo - 2 **1.18**  ·  Federico Chiesa - 2 **1.30**  ·  Rio Ngumoha - 2 **1.44**  ·  Dominik Szoboszlai - 2 **1.44**  ·  Florian Wirtz - 2 **1.33**  ·  Alexis Mac Allister - 2 **2.10**  ·  James McConnell - 2 **2.38**  ·  Trey Nyoni - 2 **2.38**  ·  Jeremie Frimpong - 2 **3.50**  ·  Virgil van Dijk - 2 **2.38**  ·  Ryan Gravenberch - 2 **3.00**  ·  Luke Chambers - 2 **3.00**  ·  Konstantinos Tsimikas - 2 **3.40**  ·  Jeremy Jacquet - 2 **4.00**  ·  Wataru Endo - 2 **3.40**  ·  Milos Kerkez - 2 **4.00**  ·  Ronald Araujo - 2 **4.00**  ·  Victor Munoz - 3 **2.10**  ·  Lewis Koumas - 3 **1.28**  ·  Alexander Isak - 3 **1.30**  ·  Cody Gakpo - 3 **1.57**  ·  Federico Chiesa - 3 **1.83**  ·  Rio Ngumoha - 3 **2.25**  ·  Dominik Szoboszlai - 3 **2.25**  ·  Florian Wirtz - 3 **1.91**  ·  Alexis Mac Allister - 3 **4.33**  ·  James McConnell - 3 **5.00**  ·  Trey Nyoni - 3 **5.50**  ·  Jeremie Frimpong - 3 **10.00**  ·  Virgil van Dijk - 3 **5.50**  ·  Ryan Gravenberch - 3 **7.00**  ·  Luke Chambers - 3 **7.00**  ·  Konstantinos Tsimikas - 3 **9.00**  ·  Jeremy Jacquet - 3 **11.00**  ·  Wataru Endo - 3 **9.00**  ·  Milos Kerkez - 3 **11.00**  ·  Ronald Araujo - 3 **11.00**  ·  Victor Munoz - 4 **3.75**  ·  Lewis Koumas - 4 **1.67**  ·  Alexander Isak - 4 **1.73**  ·  Cody Gakpo - 4 **2.38**  ·  Federico Chiesa - 4 **3.00**  ·  Rio Ngumoha - 4 **4.00**  ·  Dominik Szoboszlai - 4 **4.33**  ·  Florian Wirtz - 4 **3.40**  ·  Alexis Mac Allister - 4 **11.00**  ·  James McConnell - 4 **13.00**  ·  Trey Nyoni - 4 **13.00**  ·  Jeremie Frimpong - 4 **21.00**  ·  Virgil van Dijk - 4 **13.00**  ·  Ryan Gravenberch - 4 **19.00**  ·  Luke Chambers - 4 **19.00**  ·  Konstantinos Tsimikas - 4 **21.00**  ·  Wataru Endo - 4 **21.00**  ·  Victor Munoz - 5 **7.00**  ·  Lewis Koumas - 5 **2.50**  ·  Alexander Isak - 5 **2.62**  ·  Cody Gakpo - 5 **4.00**  ·  Federico Chiesa - 5 **5.50**  ·  Rio Ngumoha - 5 **9.00**  ·  Dominik Szoboszlai - 5 **9.00**  ·  Florian Wirtz - 5 **6.00**  ·  Alexis Mac Allister - 5 **21.00**  ·  James McConnell - 5 **21.00**  ·  Victor Munoz - 6 **15.00**  ·  Lewis Koumas - 6 **4.00**  ·  Alexander Isak - 6 **4.33**  ·  Cody Gakpo - 6 **7.00**  ·  Federico Chiesa - 6 **11.00**  ·  Rio Ngumoha - 6 **17.00**  ·  Dominik Szoboszlai - 6 **19.00**  ·  Florian Wirtz - 6 **13.00**  ·  Victor Munoz - 7 **21.00**  ·  Lewis Koumas - 7 **7.00**  ·  Alexander Isak - 7 **7.00**  ·  Cody Gakpo - 7 **15.00**  ·  Federico Chiesa - 7 **21.00**  ·  Lewis Koumas - 8 **13.00**  ·  Alexander Isak - 8 **13.00**  ·  Cody Gakpo - 8 **21.00**  ·  Bradley Barcola - 1 **1.04**  ·  Bradley Barcola - 2 **1.25**  ·  Bradley Barcola - 3 **1.73**  ·  Bradley Barcola - 4 **2.75**  ·  Bradley Barcola - 5 **5.00**  ·  Bradley Barcola - 6 **10.00**  ·  Bradley Barcola - 7 **19.00**  ·  Florian Wirtz - 7 **21.00**  ·  Alexander Isak - 9 **21.00**  ·  Jayden Danns - 1 **1.04**  ·  Jayden Danns - 2 **1.25**  ·  Jayden Danns - 3 **1.73**  ·  Jayden Danns - 4 **2.75**  ·  Jayden Danns - 5 **5.00**  ·  Jayden Danns - 6 **10.00**  ·  Jayden Danns - 7 **19.00**  ·  Joe Gomez - 1 **2.00**  ·  Joe Gomez - 2 **5.50**  ·  Joe Gomez - 3 **19.00**  ·  Lewis Koumas - 9 **21.00**
 - **Away Player Shots:** Evanilson - 1 **1.06**  ·  Rayan Vitor - 1 **1.11**  ·  Alvaro Rodriguez - 1 **1.10**  ·  David Brooks - 1 **1.17**  ·  Daniel Jebbison - 1 **1.11**  ·  Amine Adli - 1 **1.17**  ·  Justin Kluivert - 1 **1.22**  ·  Marcus Tavernier - 1 **1.11**  ·  Ben Doak - 1 **1.33**  ·  Juanlu Sanchez - 1 **2.00**  ·  Alex Scott - 1 **1.44**  ·  Ryan Christie - 1 **1.36**  ·  Bafode Diakite - 1 **2.10**  ·  James Hill - 1 **2.10**  ·  Antonio Silva - 1 **2.38**  ·  Lewis Cook - 1 **2.38**  ·  Veljko Milosavljevic - 1 **2.20**  ·  Adrien Truffert - 1 **2.25**  ·  Tyler Adams - 1 **2.50**  ·  Adam Smith - 1 **3.25**  ·  Julio Soler - 1 **3.25**  ·  Evanilson - 2 **1.33**  ·  Rayan Vitor - 2 **1.53**  ·  Alvaro Rodriguez - 2 **1.44**  ·  David Brooks - 2 **1.73**  ·  Daniel Jebbison - 2 **1.53**  ·  Amine Adli - 2 **1.73**  ·  Justin Kluivert - 2 **1.91**  ·  Marcus Tavernier - 2 **1.53**  ·  Ben Doak - 2 **2.38**  ·  Juanlu Sanchez - 2 **5.50**  ·  Alex Scott - 2 **3.00**  ·  Ryan Christie - 2 **2.62**  ·  Bafode Diakite - 2 **6.00**  ·  James Hill - 2 **6.00**  ·  Antonio Silva - 2 **8.00**  ·  Lewis Cook - 2 **8.00**  ·  Veljko Milosavljevic - 2 **7.00**  ·  Adrien Truffert - 2 **8.00**  ·  Tyler Adams - 2 **9.00**  ·  Adam Smith - 2 **13.00**  ·  Julio Soler - 2 **13.00**  ·  Evanilson - 3 **1.91**  ·  Rayan Vitor - 3 **2.50**  ·  Alvaro Rodriguez - 3 **2.25**  ·  David Brooks - 3 **3.25**  ·  Daniel Jebbison - 3 **2.50**  ·  Amine Adli - 3 **3.25**  ·  Justin Kluivert - 3 **3.75**  ·  Marcus Tavernier - 3 **2.50**  ·  Ben Doak - 3 **5.50**  ·  Juanlu Sanchez - 3 **19.00**  ·  Alex Scott - 3 **7.00**  ·  Ryan Christie - 3 **6.00**  ·  Bafode Diakite - 3 **19.00**  ·  James Hill - 3 **19.00**  ·  Antonio Silva - 3 **21.00**  ·  Lewis Cook - 3 **21.00**  ·  Veljko Milosavljevic - 3 **21.00**  ·  Adrien Truffert - 3 **21.00**  ·  Tyler Adams - 3 **21.00**  ·  Evanilson - 4 **3.25**  ·  Rayan Vitor - 4 **4.50**  ·  Alvaro Rodriguez - 4 **4.33**  ·  David Brooks - 4 **6.50**  ·  Daniel Jebbison - 4 **4.50**  ·  Amine Adli - 4 **6.50**  ·  Justin Kluivert - 4 **8.00**  ·  Marcus Tavernier - 4 **4.50**  ·  Ben Doak - 4 **13.00**  ·  Alex Scott - 4 **19.00**  ·  Ryan Christie - 4 **15.00**  ·  Evanilson - 5 **6.00**  ·  Rayan Vitor - 5 **10.00**  ·  Alvaro Rodriguez - 5 **9.00**  ·  David Brooks - 5 **15.00**  ·  Daniel Jebbison - 5 **10.00**  ·  Amine Adli - 5 **15.00**  ·  Justin Kluivert - 5 **19.00**  ·  Marcus Tavernier - 5 **10.00**  ·  Evanilson - 6 **13.00**  ·  Rayan Vitor - 6 **21.00**  ·  Alvaro Rodriguez - 6 **19.00**  ·  Daniel Jebbison - 6 **21.00**  ·  Marcus Tavernier - 6 **21.00**  ·  Evanilson - 7 **21.00**  ·  Eli Junior Kroupi - 2 **1.14**  ·  Eli Junior Kroupi - 3 **1.44**  ·  Eli Junior Kroupi - 4 **2.00**  ·  Eli Junior Kroupi - 5 **3.40**  ·  Eli Junior Kroupi - 6 **5.50**  ·  Eli Junior Kroupi - 7 **11.00**  ·  Eli Junior Kroupi - 8 **19.00**  ·  Eli Junior Kroupi - 1 **1.02**
@@ -54,42 +54,42 @@ _Actualizadas: 11/12 16:49_
 ## Estadísticas de equipo
 | | Liverpool (total) | Liverpool en casa | Bournemouth (total) | Bournemouth fuera |
 |---|---|---|---|---|
-| Partidos analizados | 22 | 12 | 22 | 9 |
-| Forma (últimos 5) | DDVEV | DVVDE | DDEVV | VVVVV |
-| Balance | 12V 5E 5D | 6V 3E 3D | 13V 4E 5D | 6V 1E 2D |
-| Goles a favor / partido | 1,95 | 1,75 | 1,91 | 2,00 |
-| Goles en contra / partido | 1,32 | 1,25 | 1,05 | 1,56 |
-| Goles a favor 1ª parte | 0,86 | 0,83 | 1,00 | 1,00 |
-| Goles a favor 2ª parte | 1,09 | 0,92 | 0,91 | 1,00 |
-| Goles en contra 1ª parte | 0,55 | 0,58 | 0,41 | 0,67 |
-| Goles en contra 2ª parte | 0,77 | 0,67 | 0,64 | 0,89 |
-| Más de 1,5 goles | 86% | 83% | 91% | 100% |
-| Más de 2,5 goles | 68% | 67% | 68% | 100% |
-| Más de 3,5 goles | 36% | 33% | 27% | 33% |
-| Ambos marcan | 59% | 58% | 50% | 89% |
-| Portería a cero | 27% | 25% | 41% | 11% |
-| Se queda sin marcar | 18% | 25% | 14% | 0% |
-| xG a favor | 1,94 | 1,97 | 1,99 | 1,56 |
-| xG en contra | 1,39 | 1,27 | 1,26 | 1,51 |
-| Tiros / partido | 17,5 | 17,0 | 16,7 | 12,0 |
-| Tiros a puerta / partido | 5,3 | 5,2 | 5,8 | 5,0 |
-| Tiros recibidos | 13,5 | 12,4 | 10,7 | 12,7 |
-| Tiros a puerta recibidos | 4,1 | 3,5 | 3,1 | 4,1 |
+| Partidos analizados | 23 | 13 | 22 | 9 |
+| Forma (últimos 5) | EDDVE | EDVVD | DDEVV | VVVVV |
+| Balance | 12V 6E 5D | 6V 4E 3D | 13V 4E 5D | 6V 1E 2D |
+| Goles a favor / partido | 1,87 | 1,62 | 1,91 | 2,00 |
+| Goles en contra / partido | 1,26 | 1,15 | 1,05 | 1,56 |
+| Goles a favor 1ª parte | 0,83 | 0,77 | 1,00 | 1,00 |
+| Goles a favor 2ª parte | 1,04 | 0,85 | 0,91 | 1,00 |
+| Goles en contra 1ª parte | 0,52 | 0,54 | 0,41 | 0,67 |
+| Goles en contra 2ª parte | 0,74 | 0,62 | 0,64 | 0,89 |
+| Más de 1,5 goles | 83% | 77% | 91% | 100% |
+| Más de 2,5 goles | 65% | 62% | 68% | 100% |
+| Más de 3,5 goles | 35% | 31% | 27% | 33% |
+| Ambos marcan | 57% | 54% | 50% | 89% |
+| Portería a cero | 30% | 31% | 41% | 11% |
+| Se queda sin marcar | 22% | 31% | 14% | 0% |
+| xG a favor | 1,96 | 2,01 | 1,99 | 1,56 |
+| xG en contra | 1,38 | 1,26 | 1,26 | 1,51 |
+| Tiros / partido | 17,5 | 17,1 | 16,7 | 12,0 |
+| Tiros a puerta / partido | 5,4 | 5,4 | 5,8 | 5,0 |
+| Tiros recibidos | 13,4 | 12,4 | 10,7 | 12,7 |
+| Tiros a puerta recibidos | 4,0 | 3,3 | 3,1 | 4,1 |
 | Posesión media % | 55 | 54 | 52 | 44 |
-| Córners a favor | 6,8 | 6,9 | 5,8 | 4,9 |
-| Córners en contra | 4,5 | 4,7 | 3,8 | 4,7 |
+| Córners a favor | 6,9 | 7,1 | 5,8 | 4,9 |
+| Córners en contra | 4,4 | 4,5 | 3,8 | 4,7 |
 | Córners a favor 1ª parte | 3,7 | 3,7 | 2,8 | 2,8 |
-| Córners a favor 2ª parte | 3,1 | 3,2 | 3,0 | 2,1 |
+| Córners a favor 2ª parte | 3,2 | 3,4 | 3,0 | 2,1 |
 | Córners totales del partido | 11,3 | 11,6 | 9,6 | 9,6 |
 | Córners totales 1ª parte | 5,9 | 5,4 | 4,1 | 4,1 |
-| Córners totales 2ª parte | 5,4 | 6,2 | 5,5 | 5,4 |
-| Más de 8,5 córners | 77% | 83% | 59% | 67% |
-| Más de 9,5 córners | 73% | 75% | 50% | 44% |
-| Más de 10,5 córners | 68% | 75% | 32% | 44% |
-| Faltas cometidas | 12,9 | 13,4 | 13,4 | 14,3 |
-| Faltas recibidas | 10,0 | 9,6 | 13,0 | 12,3 |
+| Córners totales 2ª parte | 5,5 | 6,2 | 5,5 | 5,4 |
+| Más de 8,5 córners | 78% | 85% | 59% | 67% |
+| Más de 9,5 córners | 74% | 77% | 50% | 44% |
+| Más de 10,5 córners | 70% | 77% | 32% | 44% |
+| Faltas cometidas | 13,0 | 13,7 | 13,4 | 14,3 |
+| Faltas recibidas | 9,9 | 9,5 | 13,0 | 12,3 |
 | Amarillas propias | 2,0 | 1,9 | 2,3 | 2,6 |
-| Amarillas del rival | 2,0 | 1,9 | 2,3 | 2,2 |
+| Amarillas del rival | 2,0 | 1,8 | 2,3 | 2,2 |
 | Rojas / partido | 0,09 | 0,08 | 0,09 | 0,22 |
 
 ## Goles y tarjetas por tramos de minutos
@@ -100,7 +100,7 @@ _Actualizadas: 11/12 16:49_
 | 31-45' | 7 | 3 | 5 | 10 | 3 | 11 |
 | 46-60' | 8 | 1 | 12 | 7 | 5 | 6 |
 | 61-75' | 8 | 7 | 8 | 4 | 5 | 10 |
-| 76-90' | 8 | 9 | 12 | 9 | 4 | 15 |
+| 76-90' | 8 | 9 | 14 | 9 | 4 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -118,35 +118,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Liverpool
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Premier League | Liverpool 0-0 Leeds | casa | 9-3 | 18 (7) - 12 (1) | 2-1 |
 | 2026-12-09 | Champions League | Liverpool 1-2 FC Porto | casa | 8-3 | 21 (7) - 14 (3) | 3-4 |
 | 2026-12-05 | Premier League | Chelsea 3-0 Liverpool | fuera | 3-7 | 9 (2) - 23 (10) | 3-4 |
 | 2026-12-02 | Premier League | Liverpool 2-1 Sunderland | casa | 10-2 | 27 (7) - 10 (2) | 1-1 |
 | 2026-11-29 | Premier League | Everton 1-1 Liverpool | fuera | 9-5 | 21 (3) - 14 (4) | 1-2 |
 | 2026-11-25 | Champions League | Club Brugge KV 0-3 Liverpool | fuera | 4-8 | 13 (4) - 17 (5) | 0-0 |
-| 2026-11-22 | Premier League | Liverpool 4-0 Manchester United | casa | 15-5 | 28 (11) - 10 (3) | 1-0 |
 
 ## Jugadores de Liverpool
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Alisson Becker | G | 20 | 1800 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 2 | 0 |
-| J. Jacquet | D | 22 | 1784 | 0 | 0 | 11 | 0,5 | 2 | 0,1 | 22 | 16 | 0,7 | 3 | 0 |
+| Alisson Becker | G | 21 | 1890 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 2 | 0 |
+| J. Jacquet | D | 23 | 1874 | 0 | 0 | 12 | 0,5 | 2 | 0,1 | 23 | 17 | 0,7 | 3 | 0 |
+| F. Wirtz | M | 22 | 1697 | 6 | 6 | 43 | 2,0 | 21 | 1,0 | 31 | 21 | 1,0 | 1 | 0 |
 | V. van Dijk | D | 20 | 1647 | 0 | 0 | 16 | 0,8 | 5 | 0,2 | 13 | 8 | 0,4 | 3 | 0 |
-| F. Wirtz | M | 21 | 1607 | 6 | 6 | 40 | 1,9 | 19 | 0,9 | 29 | 19 | 0,9 | 1 | 0 |
-| R. Araújo | D | 21 | 1491 | 2 | 1 | 19 | 0,9 | 5 | 0,2 | 12 | 3 | 0,1 | 5 | 0 |
+| R. Araújo | D | 22 | 1581 | 2 | 1 | 21 | 1,0 | 6 | 0,3 | 13 | 3 | 0,1 | 5 | 0 |
+| M. Kerkez | D | 20 | 1499 | 0 | 0 | 5 | 0,2 | 1 | 0,1 | 31 | 29 | 1,4 | 4 | 0 |
 | A. Mac Allister | M | 22 | 1465 | 5 | 1 | 34 | 1,5 | 12 | 0,5 | 24 | 21 | 1,0 | 7 | 0 |
-| M. Kerkez | D | 19 | 1409 | 0 | 0 | 4 | 0,2 | 1 | 0,1 | 29 | 27 | 1,4 | 4 | 0 |
-| A. Isak | F | 20 | 1338 | 10 | 1 | 47 | 2,4 | 17 | 0,8 | 5 | 11 | 0,6 | 1 | 0 |
+| A. Isak | F | 21 | 1418 | 10 | 1 | 49 | 2,3 | 18 | 0,9 | 5 | 11 | 0,5 | 1 | 0 |
+| D. Szoboszlai | M | 18 | 1326 | 5 | 2 | 36 | 2,0 | 16 | 0,9 | 22 | 9 | 0,5 | 1 | 0 |
 | B. Barcola | M | 20 | 1264 | 4 | 5 | 38 | 1,9 | 12 | 0,6 | 17 | 7 | 0,3 | 4 | 1 |
-| D. Szoboszlai | M | 17 | 1236 | 5 | 2 | 35 | 2,1 | 15 | 0,9 | 20 | 9 | 0,5 | 1 | 0 |
-| R. Ngumoha | M | 20 | 962 | 1 | 4 | 17 | 0,8 | 3 | 0,1 | 9 | 23 | 1,1 | 1 | 0 |
-| T. Nyoni | M | 19 | 926 | 1 | 0 | 13 | 0,7 | 1 | 0,1 | 13 | 3 | 0,2 | 2 | 0 |
-| C. Gakpo | F | 13 | 915 | 3 | 6 | 17 | 1,3 | 7 | 0,5 | 15 | 17 | 1,3 | 0 | 0 |
-| Víctor Muñoz | F | 18 | 840 | 3 | 1 | 21 | 1,2 | 7 | 0,4 | 17 | 15 | 0,8 | 3 | 0 |
+| T. Nyoni | M | 20 | 1016 | 1 | 0 | 13 | 0,7 | 1 | 0,1 | 15 | 3 | 0,1 | 2 | 0 |
+| C. Gakpo | M | 14 | 1005 | 3 | 6 | 18 | 1,3 | 7 | 0,5 | 17 | 19 | 1,4 | 0 | 0 |
+| R. Ngumoha | F | 21 | 989 | 1 | 4 | 17 | 0,8 | 3 | 0,1 | 9 | 23 | 1,1 | 1 | 0 |
+| Víctor Muñoz | M | 19 | 903 | 3 | 1 | 22 | 1,2 | 8 | 0,4 | 19 | 15 | 0,8 | 3 | 0 |
 | R. Gravenberch | M | 12 | 663 | 0 | 1 | 6 | 0,5 | 3 | 0,2 | 13 | 11 | 0,9 | 2 | 1 |
+| J. Frimpong | D | 13 | 585 | 1 | 2 | 3 | 0,2 | 1 | 0,1 | 11 | 4 | 0,3 | 3 | 0 |
 | K. Tsimikas | D | 11 | 577 | 0 | 3 | 3 | 0,3 | 1 | 0,1 | 11 | 7 | 0,6 | 0 | 0 |
-| J. Frimpong | D | 12 | 575 | 1 | 2 | 3 | 0,2 | 1 | 0,1 | 10 | 4 | 0,3 | 2 | 0 |
-| L. Koumas | F | 20 | 558 | 1 | 1 | 12 | 0,6 | 6 | 0,3 | 14 | 4 | 0,2 | 1 | 0 |
-| J. Gomez | D | 11 | 361 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 3 | 4 | 0,4 | 0 | 0 |
+| L. Koumas | F | 21 | 568 | 1 | 1 | 13 | 0,6 | 7 | 0,3 | 14 | 4 | 0,2 | 1 | 0 |
+| J. Gomez | D | 12 | 441 | 0 | 0 | 4 | 0,3 | 0 | 0,0 | 5 | 5 | 0,4 | 1 | 0 |
 | G. Mamardashvili | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,5 | 0 | 0 |
 
 ## Últimos partidos de Bournemouth

@@ -1,7 +1,7 @@
 # Lecce – Inter
 **Serie A** · Regular Season - 16 · 18/12/2026 20:45 (hora España) · Stadio Via del Mare
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
 _Actualizadas: 11/12 23:39_
@@ -53,50 +53,50 @@ _Actualizadas: 11/12 23:39_
 ## Estadísticas de equipo
 | | Lecce (total) | Lecce en casa | Inter (total) | Inter fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 6 | 21 | 10 |
-| Forma (últimos 5) | VDDED | DDDDV | DEVVV | DEEVD |
-| Balance | 4V 1E 10D | 1V 0E 5D | 14V 3E 4D | 4V 3E 3D |
-| Goles a favor / partido | 0,93 | 1,00 | 2,48 | 2,20 |
-| Goles en contra / partido | 1,93 | 2,33 | 1,38 | 1,80 |
-| Goles a favor 1ª parte | 0,53 | 0,83 | 1,05 | 0,90 |
-| Goles a favor 2ª parte | 0,40 | 0,17 | 1,43 | 1,30 |
-| Goles en contra 1ª parte | 1,20 | 1,83 | 0,81 | 1,30 |
-| Goles en contra 2ª parte | 0,73 | 0,50 | 0,57 | 0,50 |
-| Más de 1,5 goles | 87% | 100% | 86% | 90% |
-| Más de 2,5 goles | 60% | 83% | 71% | 80% |
-| Más de 3,5 goles | 20% | 33% | 48% | 50% |
-| Ambos marcan | 40% | 67% | 57% | 70% |
-| Portería a cero | 20% | 0% | 43% | 30% |
-| Se queda sin marcar | 40% | 33% | 0% | 0% |
-| xG a favor | 1,30 | 1,22 | 2,49 | 2,43 |
-| xG en contra | 1,95 | 2,06 | 1,45 | 1,65 |
-| Tiros / partido | 12,4 | 14,5 | 19,8 | 18,8 |
-| Tiros a puerta / partido | 4,6 | 5,0 | 6,6 | 6,4 |
-| Tiros recibidos | 14,5 | 12,0 | 11,5 | 12,8 |
-| Tiros a puerta recibidos | 5,5 | 5,5 | 4,3 | 5,0 |
-| Posesión media % | 41 | 45 | 59 | 59 |
-| Córners a favor | 4,9 | 6,2 | 6,2 | 6,5 |
-| Córners en contra | 4,7 | 3,0 | 3,9 | 4,3 |
-| Córners a favor 1ª parte | 2,3 | 2,8 | 3,0 | 2,9 |
-| Córners a favor 2ª parte | 2,6 | 3,3 | 3,2 | 3,6 |
-| Córners totales del partido | 9,6 | 9,2 | 10,0 | 10,8 |
-| Córners totales 1ª parte | 4,0 | 3,7 | 4,7 | 4,5 |
-| Córners totales 2ª parte | 5,6 | 5,5 | 5,4 | 6,3 |
-| Más de 8,5 córners | 67% | 67% | 67% | 80% |
-| Más de 9,5 córners | 53% | 50% | 48% | 60% |
-| Más de 10,5 córners | 40% | 33% | 43% | 50% |
-| Faltas cometidas | 13,1 | 13,7 | 9,5 | 9,9 |
-| Faltas recibidas | 10,0 | 10,0 | 10,0 | 9,9 |
-| Amarillas propias | 1,9 | 2,0 | 1,7 | 2,0 |
-| Amarillas del rival | 0,7 | 0,8 | 1,7 | 1,8 |
-| Rojas / partido | 0,07 | 0,17 | 0,05 | 0,00 |
+| Partidos analizados | 16 | 7 | 21 | 10 |
+| Forma (últimos 5) | DVDDE | DDDDD | DEVVV | DEEVD |
+| Balance | 4V 1E 11D | 1V 0E 6D | 14V 3E 4D | 4V 3E 3D |
+| Goles a favor / partido | 0,88 | 0,86 | 2,48 | 2,20 |
+| Goles en contra / partido | 1,88 | 2,14 | 1,38 | 1,80 |
+| Goles a favor 1ª parte | 0,50 | 0,71 | 1,05 | 0,90 |
+| Goles a favor 2ª parte | 0,38 | 0,14 | 1,43 | 1,30 |
+| Goles en contra 1ª parte | 1,19 | 1,71 | 0,81 | 1,30 |
+| Goles en contra 2ª parte | 0,69 | 0,43 | 0,57 | 0,50 |
+| Más de 1,5 goles | 81% | 86% | 86% | 90% |
+| Más de 2,5 goles | 56% | 71% | 71% | 80% |
+| Más de 3,5 goles | 19% | 29% | 48% | 50% |
+| Ambos marcan | 38% | 57% | 57% | 70% |
+| Portería a cero | 19% | 0% | 43% | 30% |
+| Se queda sin marcar | 44% | 43% | 0% | 0% |
+| xG a favor | 1,27 | 1,16 | 2,49 | 2,43 |
+| xG en contra | 1,90 | 1,95 | 1,45 | 1,65 |
+| Tiros / partido | 12,6 | 14,6 | 19,8 | 18,8 |
+| Tiros a puerta / partido | 4,5 | 4,7 | 6,6 | 6,4 |
+| Tiros recibidos | 14,2 | 11,9 | 11,5 | 12,8 |
+| Tiros a puerta recibidos | 5,2 | 5,0 | 4,3 | 5,0 |
+| Posesión media % | 41 | 44 | 59 | 59 |
+| Córners a favor | 4,9 | 6,0 | 6,2 | 6,5 |
+| Córners en contra | 4,6 | 3,1 | 3,9 | 4,3 |
+| Córners a favor 1ª parte | 2,4 | 2,9 | 3,0 | 2,9 |
+| Córners a favor 2ª parte | 2,6 | 3,1 | 3,2 | 3,6 |
+| Córners totales del partido | 9,6 | 9,1 | 10,0 | 10,8 |
+| Córners totales 1ª parte | 4,1 | 3,9 | 4,7 | 4,5 |
+| Córners totales 2ª parte | 5,5 | 5,3 | 5,4 | 6,3 |
+| Más de 8,5 córners | 69% | 71% | 67% | 80% |
+| Más de 9,5 córners | 50% | 43% | 48% | 60% |
+| Más de 10,5 córners | 38% | 29% | 43% | 50% |
+| Faltas cometidas | 13,3 | 14,1 | 9,5 | 9,9 |
+| Faltas recibidas | 10,1 | 10,3 | 10,0 | 9,9 |
+| Amarillas propias | 1,9 | 2,1 | 1,7 | 2,0 |
+| Amarillas del rival | 0,8 | 1,1 | 1,7 | 1,8 |
+| Rojas / partido | 0,06 | 0,14 | 0,05 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Lecce | Recibe Lecce | Tarjetas Lecce | Goles Inter | Recibe Inter | Tarjetas Inter |
 |---|---|---|---|---|---|---|
-| 1-15' | 5 | 6 | 3 | 6 | 7 | 4 |
-| 16-30' | 1 | 9 | 0 | 6 | 6 | 4 |
-| 31-45' | 2 | 3 | 7 | 10 | 4 | 8 |
+| 1-15' | 5 | 6 | 4 | 6 | 7 | 4 |
+| 16-30' | 1 | 9 | 2 | 6 | 6 | 4 |
+| 31-45' | 2 | 4 | 7 | 10 | 4 | 8 |
 | 46-60' | 1 | 2 | 5 | 9 | 2 | 5 |
 | 61-75' | 2 | 6 | 4 | 5 | 5 | 7 |
 | 76-90' | 3 | 3 | 11 | 16 | 5 | 8 |
@@ -117,33 +117,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Lecce
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Serie A | Lecce 0-1 Sassuolo | casa | 5-4 | 15 (3) - 11 (2) | 3-3 |
 | 2026-12-05 | Serie A | Napoli 0-1 Lecce | fuera | 3-12 | 5 (3) - 24 (4) | 1-0 |
 | 2026-11-30 | Serie A | Lecce 1-2 Atalanta | casa | 10-2 | 20 (8) - 8 (4) | 3-1 |
 | 2026-11-21 | Serie A | Lazio 3-0 Lecce | fuera | 3-9 | 10 (2) - 10 (6) | 2-1 |
 | 2026-11-07 | Serie A | Torino 1-1 Lecce | fuera | 5-4 | 6 (2) - 10 (3) | 2-0 |
 | 2026-11-01 | Serie A | Lecce 1-2 Genoa | casa | 6-3 | 18 (7) - 13 (3) | 2-1 |
-| 2026-10-29 | Serie A | Frosinone 5-1 Lecce | fuera | 3-10 | 15 (6) - 26 (9) | 3-0 |
 
 ## Jugadores de Lecce
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| W. Falcone | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
-| Danilo Veiga | D | 14 | 1260 | 0 | 2 | 2 | 0,1 | 0 | 0,0 | 16 | 19 | 1,4 | 5 | 0 |
-| A. Gallo | D | 14 | 1170 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 1 | 0 | 0,0 | 0 | 0 |
-| O. Ngom | M | 15 | 1012 | 0 | 0 | 9 | 0,6 | 4 | 0,3 | 19 | 6 | 0,4 | 2 | 0 |
-| J. Siebert | D | 14 | 980 | 1 | 1 | 7 | 0,5 | 1 | 0,1 | 17 | 5 | 0,4 | 4 | 0 |
-| Y. Maleh | M | 15 | 960 | 1 | 0 | 11 | 0,7 | 2 | 0,1 | 14 | 13 | 0,9 | 2 | 0 |
-| L. Coulibaly | M | 12 | 953 | 2 | 2 | 10 | 0,8 | 6 | 0,5 | 8 | 23 | 1,9 | 1 | 0 |
-| Tiago Gabriel | D | 12 | 931 | 2 | 1 | 10 | 0,8 | 2 | 0,2 | 11 | 12 | 1,0 | 1 | 0 |
+| W. Falcone | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
+| Danilo Veiga | D | 15 | 1350 | 0 | 2 | 3 | 0,2 | 0 | 0,0 | 19 | 21 | 1,4 | 6 | 0 |
+| A. Gallo | D | 15 | 1260 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 1 | 0 | 0,0 | 0 | 0 |
+| O. Ngom | M | 16 | 1081 | 0 | 0 | 9 | 0,6 | 4 | 0,2 | 20 | 7 | 0,4 | 2 | 0 |
+| J. Siebert | D | 15 | 1070 | 1 | 1 | 7 | 0,5 | 1 | 0,1 | 17 | 6 | 0,4 | 4 | 0 |
+| Y. Maleh | M | 16 | 1050 | 1 | 0 | 13 | 0,8 | 2 | 0,1 | 16 | 13 | 0,8 | 2 | 0 |
+| L. Coulibaly | M | 13 | 1027 | 2 | 2 | 10 | 0,8 | 6 | 0,5 | 10 | 25 | 1,9 | 1 | 0 |
+| Tiago Gabriel | D | 13 | 1021 | 2 | 1 | 13 | 1,0 | 3 | 0,2 | 13 | 12 | 0,9 | 1 | 0 |
+| K. N’Dri | F | 16 | 926 | 2 | 0 | 21 | 1,3 | 12 | 0,8 | 16 | 20 | 1,2 | 2 | 0 |
 | Kialonda Gaspar | D | 10 | 876 | 1 | 0 | 7 | 0,7 | 5 | 0,5 | 11 | 8 | 0,8 | 5 | 1 |
-| K. N’Dri | F | 15 | 836 | 2 | 0 | 21 | 1,4 | 12 | 0,8 | 15 | 16 | 1,1 | 1 | 0 |
-| W. Geubbels | F | 10 | 620 | 1 | 0 | 21 | 2,1 | 8 | 0,8 | 10 | 3 | 0,3 | 0 | 0 |
-| A. Ahmed Fatah | M | 12 | 577 | 1 | 0 | 12 | 1,0 | 5 | 0,4 | 10 | 9 | 0,8 | 1 | 0 |
+| W. Geubbels | F | 11 | 694 | 1 | 0 | 21 | 1,9 | 8 | 0,7 | 11 | 4 | 0,4 | 0 | 0 |
+| A. Ahmed Fatah | F | 13 | 622 | 1 | 0 | 13 | 1,0 | 6 | 0,5 | 11 | 9 | 0,7 | 1 | 0 |
+| Joël Monteiro | F | 12 | 565 | 1 | 0 | 11 | 0,9 | 5 | 0,4 | 14 | 2 | 0,2 | 2 | 0 |
+| N. Štulić | F | 14 | 535 | 0 | 0 | 13 | 0,9 | 5 | 0,4 | 12 | 4 | 0,3 | 0 | 0 |
 | Santiago Pierotti | F | 8 | 527 | 0 | 0 | 3 | 0,4 | 2 | 0,2 | 11 | 1 | 0,1 | 0 | 0 |
-| Joël Monteiro | F | 11 | 520 | 1 | 0 | 10 | 0,9 | 4 | 0,4 | 13 | 1 | 0,1 | 1 | 0 |
-| N. Štulić | F | 13 | 519 | 0 | 0 | 12 | 0,9 | 5 | 0,4 | 10 | 4 | 0,3 | 0 | 0 |
 | M. Kaba | M | 9 | 304 | 0 | 0 | 5 | 0,6 | 1 | 0,1 | 4 | 4 | 0,4 | 1 | 0 |
-| Paco Esteban | F | 9 | 277 | 0 | 0 | 8 | 0,9 | 3 | 0,3 | 8 | 7 | 0,8 | 1 | 0 |
+| Paco Esteban | F | 10 | 293 | 0 | 0 | 9 | 0,9 | 3 | 0,3 | 9 | 7 | 0,7 | 1 | 0 |
 | Ivan Ilić | M | 5 | 256 | 0 | 2 | 2 | 0,4 | 0 | 0,0 | 3 | 1 | 0,2 | 2 | 0 |
 | C. Ndaba | D | 5 | 255 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
 | Olaf Gorter | M | 5 | 211 | 1 | 1 | 2 | 0,4 | 2 | 0,4 | 4 | 2 | 0,4 | 0 | 0 |

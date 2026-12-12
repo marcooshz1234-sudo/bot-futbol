@@ -1,7 +1,7 @@
 # Fortuna Sittard – Sparta Rotterdam
 **Eredivisie** · Regular Season - 17 · 19/12/2026 18:45 (hora España) · Fortuna Sittard Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
 _Actualizadas: 11/12 23:40_
@@ -52,52 +52,52 @@ _Actualizadas: 11/12 23:40_
 ## Estadísticas de equipo
 | | Fortuna Sittard (total) | Fortuna Sittard en casa | Sparta Rotterdam (total) | Sparta Rotterdam fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 9 | 16 | 7 |
-| Forma (últimos 5) | EVDVE | EVDEV | DEDDV | EDVED |
-| Balance | 7V 7E 3D | 3V 3E 3D | 3V 5E 8D | 2V 2E 3D |
-| Goles a favor / partido | 1,47 | 1,11 | 1,62 | 2,00 |
-| Goles en contra / partido | 1,41 | 1,44 | 2,56 | 2,43 |
-| Goles a favor 1ª parte | 0,65 | 0,56 | 0,69 | 0,71 |
-| Goles a favor 2ª parte | 0,82 | 0,56 | 0,94 | 1,29 |
-| Goles en contra 1ª parte | 0,47 | 0,56 | 1,19 | 1,00 |
-| Goles en contra 2ª parte | 0,94 | 0,89 | 1,38 | 1,43 |
-| Más de 1,5 goles | 71% | 67% | 94% | 100% |
-| Más de 2,5 goles | 53% | 44% | 94% | 100% |
-| Más de 3,5 goles | 47% | 33% | 75% | 86% |
-| Ambos marcan | 65% | 56% | 81% | 100% |
-| Portería a cero | 29% | 33% | 0% | 0% |
-| Se queda sin marcar | 12% | 22% | 19% | 0% |
-| xG a favor | 1,08 | 1,21 | 1,67 | 1,96 |
-| xG en contra | 1,92 | 2,06 | 1,84 | 1,90 |
-| Tiros / partido | 10,6 | 10,8 | 13,5 | 13,1 |
-| Tiros a puerta / partido | 3,9 | 3,9 | 4,8 | 5,7 |
-| Tiros recibidos | 17,6 | 16,8 | 16,6 | 16,7 |
+| Partidos analizados | 18 | 9 | 16 | 7 |
+| Forma (últimos 5) | DEVDV | EVDEV | DEDDV | EDVED |
+| Balance | 7V 7E 4D | 3V 3E 3D | 3V 5E 8D | 2V 2E 3D |
+| Goles a favor / partido | 1,39 | 1,11 | 1,62 | 2,00 |
+| Goles en contra / partido | 1,39 | 1,44 | 2,56 | 2,43 |
+| Goles a favor 1ª parte | 0,61 | 0,56 | 0,69 | 0,71 |
+| Goles a favor 2ª parte | 0,78 | 0,56 | 0,94 | 1,29 |
+| Goles en contra 1ª parte | 0,50 | 0,56 | 1,19 | 1,00 |
+| Goles en contra 2ª parte | 0,89 | 0,89 | 1,38 | 1,43 |
+| Más de 1,5 goles | 67% | 67% | 94% | 100% |
+| Más de 2,5 goles | 50% | 44% | 94% | 100% |
+| Más de 3,5 goles | 44% | 33% | 75% | 86% |
+| Ambos marcan | 61% | 56% | 81% | 100% |
+| Portería a cero | 28% | 33% | 0% | 0% |
+| Se queda sin marcar | 17% | 22% | 19% | 0% |
+| xG a favor | 1,02 | 1,21 | 1,67 | 1,96 |
+| xG en contra | 1,84 | 2,06 | 1,84 | 1,90 |
+| Tiros / partido | 10,2 | 10,8 | 13,5 | 13,1 |
+| Tiros a puerta / partido | 3,7 | 3,9 | 4,8 | 5,7 |
+| Tiros recibidos | 17,2 | 16,8 | 16,6 | 16,7 |
 | Tiros a puerta recibidos | 5,9 | 6,4 | 5,9 | 6,0 |
 | Posesión media % | 37 | 38 | 45 | 42 |
-| Córners a favor | 3,3 | 4,4 | 5,4 | 5,4 |
+| Córners a favor | 3,1 | 4,4 | 5,4 | 5,4 |
 | Córners en contra | 7,7 | 7,9 | 5,9 | 6,0 |
 | Córners a favor 1ª parte | 1,1 | 1,3 | 2,3 | 2,6 |
-| Córners a favor 2ª parte | 2,1 | 3,1 | 2,9 | 2,9 |
-| Córners totales del partido | 11,0 | 12,3 | 11,3 | 11,4 |
+| Córners a favor 2ª parte | 1,9 | 3,1 | 2,9 | 2,9 |
+| Córners totales del partido | 10,8 | 12,3 | 11,3 | 11,4 |
 | Córners totales 1ª parte | 4,6 | 5,1 | 5,6 | 5,6 |
-| Córners totales 2ª parte | 6,1 | 7,2 | 5,4 | 5,9 |
-| Más de 8,5 córners | 76% | 89% | 75% | 86% |
-| Más de 9,5 córners | 65% | 89% | 56% | 71% |
-| Más de 10,5 córners | 65% | 89% | 50% | 57% |
-| Faltas cometidas | 11,6 | 10,3 | 11,6 | 10,0 |
+| Córners totales 2ª parte | 5,9 | 7,2 | 5,4 | 5,9 |
+| Más de 8,5 córners | 72% | 89% | 75% | 86% |
+| Más de 9,5 córners | 61% | 89% | 56% | 71% |
+| Más de 10,5 córners | 61% | 89% | 50% | 57% |
+| Faltas cometidas | 12,1 | 10,3 | 11,6 | 10,0 |
 | Faltas recibidas | 11,5 | 12,4 | 10,5 | 9,9 |
 | Amarillas propias | 1,9 | 1,6 | 1,6 | 1,3 |
 | Amarillas del rival | 1,8 | 2,2 | 1,2 | 0,9 |
-| Rojas / partido | 0,12 | 0,22 | 0,06 | 0,00 |
+| Rojas / partido | 0,11 | 0,22 | 0,06 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Fortuna Sittard | Recibe Fortuna Sittard | Tarjetas Fortuna Sittard | Goles Sparta Rotterdam | Recibe Sparta Rotterdam | Tarjetas Sparta Rotterdam |
 |---|---|---|---|---|---|---|
-| 1-15' | 5 | 1 | 3 | 5 | 2 | 1 |
+| 1-15' | 5 | 2 | 4 | 5 | 2 | 1 |
 | 16-30' | 3 | 3 | 3 | 3 | 12 | 3 |
-| 31-45' | 3 | 4 | 4 | 3 | 5 | 3 |
-| 46-60' | 4 | 4 | 5 | 6 | 8 | 4 |
-| 61-75' | 5 | 3 | 5 | 4 | 7 | 8 |
+| 31-45' | 3 | 4 | 5 | 3 | 5 | 3 |
+| 46-60' | 4 | 4 | 6 | 6 | 8 | 4 |
+| 61-75' | 5 | 3 | 6 | 4 | 7 | 8 |
 | 76-90' | 5 | 9 | 14 | 5 | 7 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -116,36 +116,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Fortuna Sittard
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Eredivisie | Utrecht 1-0 Fortuna Sittard | fuera | 0-8 | 2 (0) - 10 (6) | 3-2 |
 | 2026-12-05 | Eredivisie | Fortuna Sittard 0-0 PEC Zwolle | casa | 6-8 | 15 (3) - 13 (5) | 4-2 |
 | 2026-12-02 | KNVB Beker | Fortuna Sittard 1-0 Twente | casa | 3-8 | 7 (2) - 12 (3) | 4-5 |
 | 2026-11-29 | Eredivisie | Fortuna Sittard 1-2 Heerenveen | casa | 5-7 | 15 (3) - 22 (6) | 1-0 |
 | 2026-11-22 | Eredivisie | GO Ahead Eagles 0-1 Fortuna Sittard | fuera | 1-13 | 12 (2) - 21 (10) | 2-2 |
 | 2026-11-07 | Eredivisie | Fortuna Sittard 2-2 Telstar | casa | 4-4 | 10 (4) - 14 (8) | 2-3 |
-| 2026-10-31 | Eredivisie | Feyenoord 1-1 Fortuna Sittard | fuera | 1-6 | 11 (3) - 15 (6) | 1-0 |
 
 ## Jugadores de Fortuna Sittard
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Justin Quincy Hubner | D | 17 | 1566 | 1 | 0 | 10 | 0,6 | 4 | 0,2 | 12 | 11 | 0,6 | 5 | 0 |
+| Ivo Pinto | D | 17 | 1330 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 11 | 6 | 0,4 | 1 | 0 |
 | P. Brittijn | M | 15 | 1316 | 2 | 0 | 7 | 0,5 | 3 | 0,2 | 7 | 10 | 0,7 | 1 | 0 |
-| Ivo Pinto | M | 16 | 1243 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 11 | 5 | 0,3 | 1 | 0 |
-| Shiloh Kiesar ’t Zand | M | 16 | 1201 | 2 | 2 | 20 | 1,2 | 10 | 0,6 | 18 | 20 | 1,2 | 4 | 0 |
+| Shiloh Kiesar ’t Zand | M | 17 | 1291 | 2 | 2 | 21 | 1,2 | 10 | 0,6 | 20 | 20 | 1,2 | 5 | 0 |
+| A. Descotte | F | 17 | 1233 | 7 | 0 | 27 | 1,6 | 15 | 0,9 | 21 | 16 | 0,9 | 1 | 0 |
+| M. Ihattaren | M | 16 | 1213 | 4 | 4 | 19 | 1,2 | 9 | 0,6 | 7 | 10 | 0,6 | 1 | 0 |
 | M. Branderhorst | G | 13 | 1200 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,3 | 0 | 0 |
-| A. Descotte | F | 16 | 1143 | 7 | 0 | 27 | 1,7 | 15 | 0,9 | 20 | 15 | 0,9 | 1 | 0 |
-| M. Ihattaren | F | 15 | 1123 | 4 | 4 | 19 | 1,3 | 9 | 0,6 | 7 | 10 | 0,7 | 1 | 0 |
-| S. van Ottele | D | 17 | 1085 | 0 | 1 | 5 | 0,3 | 2 | 0,1 | 8 | 11 | 0,6 | 1 | 0 |
-| Rodrigo Guth | D | 14 | 1077 | 1 | 1 | 8 | 0,6 | 1 | 0,1 | 11 | 2 | 0,1 | 2 | 0 |
-| J. Dahlhaus | M | 15 | 1071 | 0 | 1 | 2 | 0,1 | 0 | 0,0 | 19 | 9 | 0,6 | 1 | 0 |
-| É. Michut | M | 10 | 786 | 1 | 2 | 9 | 0,9 | 4 | 0,4 | 8 | 30 | 3,0 | 1 | 0 |
+| Rodrigo Guth | D | 15 | 1167 | 1 | 1 | 8 | 0,5 | 1 | 0,1 | 11 | 2 | 0,1 | 2 | 0 |
+| S. van Ottele | D | 18 | 1158 | 0 | 1 | 6 | 0,3 | 2 | 0,1 | 11 | 11 | 0,6 | 2 | 0 |
+| J. Dahlhaus | D | 16 | 1144 | 0 | 1 | 2 | 0,1 | 0 | 0,0 | 21 | 9 | 0,6 | 1 | 0 |
+| É. Michut | M | 11 | 789 | 1 | 2 | 9 | 0,8 | 4 | 0,4 | 8 | 30 | 2,7 | 1 | 0 |
 | L. Zeefuik | F | 11 | 767 | 4 | 1 | 14 | 1,3 | 6 | 0,5 | 21 | 15 | 1,4 | 3 | 0 |
-| K. Peterson | F | 11 | 602 | 1 | 1 | 10 | 0,9 | 4 | 0,4 | 5 | 13 | 1,2 | 1 | 0 |
-| S. Wylin | D | 12 | 512 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 8 | 4 | 0,3 | 0 | 0 |
-| N. de Groot | D | 13 | 377 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 5 | 0,4 | 3 | 1 |
+| K. Peterson | F | 12 | 647 | 1 | 1 | 10 | 0,8 | 4 | 0,3 | 5 | 15 | 1,2 | 1 | 0 |
+| S. Wylin | D | 13 | 529 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 11 | 4 | 0,3 | 0 | 0 |
+| L. Koopmans | G | 5 | 456 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
+| Iván Márquez | D | 9 | 446 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 6 | 2 | 0,2 | 2 | 0 |
+| N. de Groot | D | 14 | 422 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 8 | 8 | 0,6 | 4 | 1 |
 | S. Simons | M | 10 | 367 | 0 | 1 | 4 | 0,4 | 1 | 0,1 | 8 | 7 | 0,7 | 2 | 0 |
-| L. Koopmans | G | 4 | 366 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
 | O. Romeny | F | 6 | 360 | 1 | 0 | 8 | 1,3 | 6 | 1,0 | 5 | 6 | 1,0 | 0 | 1 |
-| Iván Márquez | D | 8 | 356 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 4 | 2 | 0,2 | 2 | 0 |
-| Y. Oukili | M | 6 | 246 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 4 | 3 | 0,5 | 0 | 0 |
+| Moussa Gbemou | M | 8 | 287 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 12 | 11 | 1,4 | 2 | 0 |
 
 ## Últimos partidos de Sparta Rotterdam
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

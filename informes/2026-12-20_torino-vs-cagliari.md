@@ -1,0 +1,181 @@
+# Torino – Cagliari
+**Serie A** · Regular Season - 16 · 20/12/2026 15:00 (hora España) · Stadio Olimpico di Torino
+
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
+
+## Cuotas Bet365
+_Actualizadas: 12/12 20:16_
+
+- **1X2:** 1 **2.10**  ·  X **3.30**  ·  2 **3.40**
+- **Doble oportunidad:** 1X **1.30**  ·  12 **1.33**  ·  X2 **1.70**
+- **Ambos marcan:** Sí **1.75**  ·  No **2.00**
+- **Goles más/menos:**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.36** · menos **3.20**
+    - 2,5: más **2.10** · menos **1.73**
+    - 3,5: más **3.75** · menos **1.28**
+    - 4,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del local:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **8.00** · menos **1.08**
+- **1X2 descanso:** 1 **2.75**  ·  X **2.20**  ·  2 **4.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **1.62**  ·  2 **2.10**
+- **To Score In Both Halves By Teams:** 1 **3.40**  ·  2 **4.50**
+- **Win Both Halves:** 1 **7.00**  ·  2 **13.00**
+- **Results/Both Teams Score:** Home/Yes **4.33**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.50**  ·  Home/No **3.75**  ·  Draw/No **10.00**  ·  Away/No **6.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.38**
+- **Away Player Shots On Target Total:** Alessio Cacciamani **41.00**  ·  Ricardo Rodriguez **101.00**  ·  Che Adams **13.00**  ·  Yanis Massolin **34.00**  ·  Joseph Liteta **41.00**  ·  Nicola Grandu **67.00**  ·  Zakaria Aboukhlal **21.00**  ·  M'Bala Nzola **21.00**  ·  Juan Rodriguez **29.00**  ·  Eray Comert **21.00**  ·  Rafik Belghali **51.00**  ·  Giovanni Simeone **9.00**  ·  Duvan Zapata **9.00**  ·  Alieu Fadera **51.00**  ·  Niccolo Fortini **81.00**  ·  Giuseppe Aurelio **19.00**  ·  Kian Fitz-Jim **67.00**  ·  Raphael Kofler **15.00**  ·  Riccardo Ciervo **51.00**  ·  Ivan Sulev **19.00**  ·  Yael Trepy **13.00**  ·  Sandro Kulenovic **8.00**  ·  Daniel Braganca **41.00**  ·  Paul Mendy **12.00**  ·  Jose Ze Pedro **23.00**  ·  Demi Akarakiri **29.00**  ·  Kevin Omoruyi **11.00**  ·  Manuel Carrascosa **21.00**  ·  Alessandro Sugamele **19.00**  ·  Marton Prettenhoffer **17.00**  ·  Harry Winks **51.00**  ·  Yukinari Sugawara **81.00**  ·  Cristiano Biraghi **81.00**  ·  Pietro Comuzzo **15.00**  ·  Rolando Mandragora **34.00**  ·  Daniel Maldini **29.00**  ·  Roberto Gagliardini **34.00**  ·  Cesare Casadei **23.00**  ·  Ardian Ismajli **21.00**  ·  Jacopo Fazzini **51.00**  ·  Pietro Pellegri **17.00**  ·  Adam Obert **19.00**  ·  Alessandro Deiola **41.00**  ·  Michel Adopo **34.00**  ·  Yerry Mina **8.50**  ·  Gvidas Gineitis **41.00**  ·  Nikola Vlasic **34.00**  ·  Saul Coco **13.00**  ·  Emirhan Ilkhan **34.00**  ·  Nathan Patterson **34.00**  ·  Alessandro Romano **41.00**
+- **Home Player Shots:** Daniel Braganca - 1 **1.18**  ·  Daniel Braganca - 2 **1.80**  ·  Daniel Braganca - 3 **3.40**  ·  Daniel Braganca - 4 **7.00**  ·  Daniel Braganca - 5 **15.00**  ·  Nathan Patterson - 1 **1.73**  ·  Nathan Patterson - 2 **4.33**  ·  Nathan Patterson - 3 **13.00**  ·  Rolando Mandragora - 1 **1.02**  ·  Niccolo Fortini - 1 **1.67**  ·  Rolando Mandragora - 2 **1.17**  ·  Niccolo Fortini - 2 **4.00**  ·  Rolando Mandragora - 3 **1.50**  ·  Niccolo Fortini - 3 **11.00**  ·  Rolando Mandragora - 4 **2.10**  ·  Rolando Mandragora - 5 **3.50**  ·  Rolando Mandragora - 6 **6.00**  ·  Rolando Mandragora - 7 **11.00**  ·  Rolando Mandragora - 8 **21.00**  ·  Duvan Zapata - 1 **1.04**  ·  Giovanni Simeone - 1 **1.02**  ·  Gaetano Oristanio - 1 **1.02**  ·  Zakaria Aboukhlal - 1 **1.05**  ·  Che Adams - 1 **1.04**  ·  Nikola Vlasic - 1 **1.04**  ·  Sandro Kulenovic - 1 **1.05**  ·  Pietro Pellegri - 1 **1.06**  ·  Cesare Casadei - 1 **1.08**  ·  Alessio Cacciamani - 1 **1.18**  ·  Gvidas Gineitis - 1 **1.28**  ·  Kian Fitz-Jim - 1 **1.36**  ·  Emirhan Ilkhan - 1 **1.33**  ·  Saul Coco - 1 **1.67**  ·  Cristiano Biraghi - 1 **1.57**  ·  Pietro Comuzzo - 1 **1.73**  ·  Ardian Ismajli - 1 **2.25**  ·  Eray Comert - 1 **1.83**  ·  Duvan Zapata - 2 **1.22**  ·  Giovanni Simeone - 2 **1.14**  ·  Gaetano Oristanio - 2 **1.17**  ·  Zakaria Aboukhlal - 2 **1.28**  ·  Che Adams - 2 **1.22**  ·  Nikola Vlasic - 2 **1.22**  ·  Sandro Kulenovic - 2 **1.25**  ·  Pietro Pellegri - 2 **1.30**  ·  Cesare Casadei - 2 **1.44**  ·  Alessio Cacciamani - 2 **1.80**  ·  Gvidas Gineitis - 2 **2.20**  ·  Kian Fitz-Jim - 2 **2.50**  ·  Emirhan Ilkhan - 2 **2.38**  ·  Saul Coco - 2 **4.00**  ·  Cristiano Biraghi - 2 **3.50**  ·  Pietro Comuzzo - 2 **4.33**  ·  Ardian Ismajli - 2 **8.00**  ·  Eray Comert - 2 **5.00**  ·  Duvan Zapata - 3 **1.67**  ·  Giovanni Simeone - 3 **1.50**  ·  Gaetano Oristanio - 3 **1.50**  ·  Zakaria Aboukhlal - 3 **1.80**  ·  Che Adams - 3 **1.67**  ·  Nikola Vlasic - 3 **1.67**  ·  Sandro Kulenovic - 3 **1.80**  ·  Pietro Pellegri - 3 **1.91**  ·  Cesare Casadei - 3 **2.25**  ·  Alessio Cacciamani - 3 **3.40**  ·  Gvidas Gineitis - 3 **4.50**  ·  Kian Fitz-Jim - 3 **5.50**  ·  Emirhan Ilkhan - 3 **5.50**  ·  Saul Coco - 3 **11.00**  ·  Cristiano Biraghi - 3 **10.00**  ·  Pietro Comuzzo - 3 **13.00**  ·  Ardian Ismajli - 3 **21.00**  ·  Eray Comert - 3 **15.00**  ·  Duvan Zapata - 4 **2.62**  ·  Giovanni Simeone - 4 **2.10**  ·  Gaetano Oristanio - 4 **2.20**  ·  Zakaria Aboukhlal - 4 **3.00**  ·  Che Adams - 4 **2.62**  ·  Nikola Vlasic - 4 **2.62**  ·  Sandro Kulenovic - 4 **2.75**  ·  Pietro Pellegri - 4 **3.25**  ·  Cesare Casadei - 4 **4.00**  ·  Alessio Cacciamani - 4 **7.00**  ·  Gvidas Gineitis - 4 **11.00**  ·  Kian Fitz-Jim - 4 **15.00**  ·  Emirhan Ilkhan - 4 **13.00**  ·  Duvan Zapata - 5 **4.50**  ·  Giovanni Simeone - 5 **3.50**  ·  Gaetano Oristanio - 5 **3.75**  ·  Zakaria Aboukhlal - 5 **5.50**  ·  Che Adams - 5 **4.50**  ·  Nikola Vlasic - 5 **4.33**  ·  Sandro Kulenovic - 5 **5.00**  ·  Pietro Pellegri - 5 **6.00**  ·  Cesare Casadei - 5 **8.00**  ·  Duvan Zapata - 6 **9.00**  ·  Giovanni Simeone - 6 **6.00**  ·  Gaetano Oristanio - 6 **6.50**  ·  Zakaria Aboukhlal - 6 **11.00**  ·  Che Adams - 6 **9.00**  ·  Nikola Vlasic - 6 **9.00**  ·  Sandro Kulenovic - 6 **10.00**  ·  Pietro Pellegri - 6 **13.00**  ·  Duvan Zapata - 7 **17.00**  ·  Giovanni Simeone - 7 **11.00**  ·  Gaetano Oristanio - 7 **13.00**  ·  Zakaria Aboukhlal - 7 **21.00**  ·  Nikola Vlasic - 7 **17.00**  ·  Sandro Kulenovic - 7 **19.00**  ·  Giovanni Simeone - 8 **21.00**  ·  Rafik Belghali - 1 **1.11**  ·  Rafik Belghali - 2 **1.53**  ·  Rafik Belghali - 3 **2.50**  ·  Rafik Belghali - 4 **4.50**  ·  Rafik Belghali - 5 **10.00**  ·  Cristiano Biraghi - 4 **21.00**  ·  Alessio Cacciamani - 5 **15.00**  ·  Gvidas Gineitis - 5 **21.00**  ·  Cesare Casadei - 6 **17.00**  ·  Che Adams - 7 **17.00**  ·  Pietro Pellegri - 7 **21.00**  ·  Gaetano Oristanio - 8 **21.00**  ·  Rafik Belghali - 6 **21.00**  ·  Manuel Carrascosa - 1 **1.83**  ·  Manuel Carrascosa - 2 **5.00**  ·  Manuel Carrascosa - 3 **15.00**  ·  Ricardo Rodriguez - 1 **1.67**  ·  Ricardo Rodriguez - 2 **3.75**  ·  Ricardo Rodriguez - 3 **11.00**  ·  Ricardo Rodriguez - 4 **21.00**
+- **Away Player Shots:** Juan Rodriguez - 1 **2.10**  ·  Juan Rodriguez - 2 **6.00**  ·  Juan Rodriguez - 3 **19.00**  ·  Yukinari Sugawara - 1 **1.67**  ·  Yukinari Sugawara - 2 **4.00**  ·  Yukinari Sugawara - 3 **11.00**  ·  Yanis Massolin - 1 **1.17**  ·  Paul Mendy - 1 **1.06**  ·  Daniel Maldini - 1 **1.03**  ·  Jacopo Fazzini - 1 **1.33**  ·  Alessandro Deiola - 1 **1.53**  ·  Alieu Fadera - 1 **1.50**  ·  Yerry Mina - 1 **1.33**  ·  Alessandro Romano - 1 **1.36**  ·  Giuseppe Aurelio - 1 **1.33**  ·  Kevin Omoruyi - 1 **1.07**  ·  Nicola Grandu - 1 **1.50**  ·  Michel Adopo - 1 **1.40**  ·  Harry Winks - 1 **1.73**  ·  Adam Obert - 1 **1.91**  ·  Demi Akarakiri - 1 **1.67**  ·  Ivan Sulev - 1 **1.40**  ·  Jose Ze Pedro - 1 **2.00**  ·  Joseph Liteta - 1 **1.67**  ·  Raphael Kofler - 1 **1.83**  ·  Yanis Massolin - 2 **1.73**  ·  Paul Mendy - 2 **1.30**  ·  Daniel Maldini - 2 **1.18**  ·  Jacopo Fazzini - 2 **2.38**  ·  Alessandro Deiola - 2 **3.40**  ·  Alieu Fadera - 2 **3.40**  ·  Yerry Mina - 2 **2.38**  ·  Alessandro Romano - 2 **2.62**  ·  Giuseppe Aurelio - 2 **2.38**  ·  Kevin Omoruyi - 2 **1.40**  ·  Nicola Grandu - 2 **3.40**  ·  Michel Adopo - 2 **2.62**  ·  Harry Winks - 2 **4.33**  ·  Adam Obert - 2 **5.50**  ·  Demi Akarakiri - 2 **4.00**  ·  Ivan Sulev - 2 **2.62**  ·  Jose Ze Pedro - 2 **5.50**  ·  Joseph Liteta - 2 **4.00**  ·  Raphael Kofler - 2 **5.00**  ·  Yanis Massolin - 3 **3.00**  ·  Paul Mendy - 3 **1.91**  ·  Daniel Maldini - 3 **1.57**  ·  Jacopo Fazzini - 3 **5.50**  ·  Alessandro Deiola - 3 **9.00**  ·  Alieu Fadera - 3 **9.00**  ·  Yerry Mina - 3 **5.50**  ·  Alessandro Romano - 3 **6.00**  ·  Giuseppe Aurelio - 3 **5.50**  ·  Kevin Omoruyi - 3 **2.10**  ·  Nicola Grandu - 3 **9.00**  ·  Michel Adopo - 3 **6.50**  ·  Harry Winks - 3 **13.00**  ·  Adam Obert - 3 **17.00**  ·  Demi Akarakiri - 3 **11.00**  ·  Ivan Sulev - 3 **6.50**  ·  Jose Ze Pedro - 3 **17.00**  ·  Joseph Liteta - 3 **11.00**  ·  Yanis Massolin - 4 **6.50**  ·  Paul Mendy - 4 **3.25**  ·  Daniel Maldini - 4 **2.38**  ·  Jacopo Fazzini - 4 **13.00**  ·  Alessandro Deiola - 4 **21.00**  ·  Alieu Fadera - 4 **21.00**  ·  Yerry Mina - 4 **13.00**  ·  Alessandro Romano - 4 **15.00**  ·  Yanis Massolin - 5 **15.00**  ·  Paul Mendy - 5 **6.00**  ·  Daniel Maldini - 5 **3.75**  ·  Paul Mendy - 6 **13.00**  ·  Riccardo Ciervo - 1 **1.33**  ·  Riccardo Ciervo - 2 **2.38**  ·  Riccardo Ciervo - 3 **5.50**  ·  Riccardo Ciervo - 4 **13.00**  ·  Giuseppe Aurelio - 4 **13.00**  ·  Kevin Omoruyi - 4 **3.75**  ·  Nicola Grandu - 4 **21.00**  ·  Raphael Kofler - 3 **15.00**  ·  Ivan Sulev - 4 **15.00**  ·  Michel Adopo - 4 **17.00**  ·  Kevin Omoruyi - 5 **7.00**  ·  Daniel Maldini - 6 **7.00**  ·  Kevin Omoruyi - 6 **15.00**  ·  Paul Mendy - 7 **21.00**  ·  Daniel Maldini - 7 **13.00**  ·  M'Bala Nzola - 1 **1.05**  ·  M'Bala Nzola - 2 **1.28**  ·  M'Bala Nzola - 3 **1.80**  ·  M'Bala Nzola - 4 **3.00**  ·  M'Bala Nzola - 5 **5.50**  ·  M'Bala Nzola - 6 **11.00**  ·  M'Bala Nzola - 7 **21.00**  ·  Alessandro Sugamele - 1 **1.11**  ·  Roberto Gagliardini - 1 **1.73**  ·  Alessandro Sugamele - 2 **1.53**  ·  Roberto Gagliardini - 2 **4.33**  ·  Alessandro Sugamele - 3 **2.50**  ·  Roberto Gagliardini - 3 **13.00**  ·  Alessandro Sugamele - 4 **4.50**  ·  Alessandro Sugamele - 5 **10.00**  ·  Alessandro Sugamele - 6 **21.00**  ·  Daniel Maldini - 8 **21.00**  ·  Yael Trepy - 1 **1.07**  ·  Marton Prettenhoffer - 1 **2.25**  ·  Yael Trepy - 2 **1.40**  ·  Marton Prettenhoffer - 2 **8.00**  ·  Yael Trepy - 3 **2.10**  ·  Marton Prettenhoffer - 3 **21.00**  ·  Yael Trepy - 4 **3.75**  ·  Yael Trepy - 5 **7.00**  ·  Yael Trepy - 6 **15.00**
+- **Anytime Goal Scorer:** Alessio Cacciamani **4.75**  ·  Ricardo Rodriguez **11.00**  ·  Che Adams **2.75**  ·  Yanis Massolin **6.00**  ·  Joseph Liteta **9.00**  ·  Nicola Grandu **7.50**  ·  Zakaria Aboukhlal **3.40**  ·  M'Bala Nzola **3.40**  ·  Juan Rodriguez **15.00**  ·  Eray Comert **11.00**  ·  Rafik Belghali **6.00**  ·  Giovanni Simeone **2.62**  ·  Gaetano Oristanio **3.40**  ·  Duvan Zapata **2.75**  ·  Alieu Fadera **7.50**  ·  Niccolo Fortini **9.00**  ·  Giuseppe Aurelio **6.00**  ·  Kian Fitz-Jim **7.50**  ·  Raphael Kofler **11.00**  ·  Riccardo Ciervo **6.00**  ·  Ivan Sulev **6.50**  ·  Yael Trepy **3.50**  ·  Sandro Kulenovic **3.00**  ·  Daniel Braganca **4.75**  ·  Paul Mendy **3.20**  ·  Jose Ze Pedro **13.00**  ·  Demi Akarakiri **9.00**  ·  Kevin Omoruyi **3.50**  ·  Manuel Carrascosa **11.00**  ·  Alessandro Sugamele **4.00**  ·  Marton Prettenhoffer **13.00**  ·  Harry Winks **10.00**  ·  Yukinari Sugawara **9.00**  ·  Cristiano Biraghi **9.00**  ·  Pietro Comuzzo **11.00**  ·  Rolando Mandragora **4.00**  ·  Daniel Maldini **3.20**  ·  Roberto Gagliardini **10.00**  ·  Cesare Casadei **4.75**  ·  Ardian Ismajli **13.00**  ·  Jacopo Fazzini **6.00**  ·  Pietro Pellegri **3.20**  ·  Adam Obert **13.00**  ·  Alessandro Deiola **11.00**  ·  Michel Adopo **10.00**  ·  Yerry Mina **7.50**  ·  Gvidas Gineitis **7.50**  ·  Nikola Vlasic **3.75**  ·  Saul Coco **9.00**  ·  Emirhan Ilkhan **6.00**  ·  Nathan Patterson **11.00**  ·  Alessandro Romano **7.50**
+- **Player to Score or Assist:** Alessio Cacciamani **3.10**  ·  Ricardo Rodriguez **6.50**  ·  Che Adams **2.20**  ·  Yanis Massolin **3.75**  ·  Joseph Liteta **4.75**  ·  Nicola Grandu **3.75**  ·  Zakaria Aboukhlal **2.50**  ·  M'Bala Nzola **2.62**  ·  Juan Rodriguez **11.00**  ·  Eray Comert **8.00**  ·  Rafik Belghali **3.40**  ·  Giovanni Simeone **2.20**  ·  Gaetano Oristanio **2.38**  ·  Duvan Zapata **1.95**  ·  Alieu Fadera **4.00**  ·  Niccolo Fortini **4.00**  ·  Giuseppe Aurelio **3.75**  ·  Kian Fitz-Jim **4.33**  ·  Raphael Kofler **8.00**  ·  Riccardo Ciervo **3.25**  ·  Ivan Sulev **5.00**  ·  Yael Trepy **2.75**  ·  Sandro Kulenovic **2.10**  ·  Daniel Braganca **3.00**  ·  Paul Mendy **2.60**  ·  Jose Ze Pedro **7.50**  ·  Demi Akarakiri **4.50**  ·  Kevin Omoruyi **2.75**  ·  Manuel Carrascosa **6.50**  ·  Alessandro Sugamele **2.88**  ·  Marton Prettenhoffer **8.00**  ·  Harry Winks **5.50**  ·  Yukinari Sugawara **4.75**  ·  Cristiano Biraghi **3.75**  ·  Pietro Comuzzo **8.50**  ·  Rolando Mandragora **2.62**  ·  Daniel Maldini **2.50**  ·  Roberto Gagliardini **5.50**  ·  Cesare Casadei **3.40**  ·  Ardian Ismajli **9.50**  ·  Jacopo Fazzini **3.50**  ·  Pietro Pellegri **2.20**  ·  Adam Obert **6.00**  ·  Alessandro Deiola **6.50**  ·  Michel Adopo **5.50**  ·  Yerry Mina **6.50**  ·  Gvidas Gineitis **4.00**  ·  Nikola Vlasic **2.38**  ·  Saul Coco **6.50**  ·  Emirhan Ilkhan **3.60**  ·  Nathan Patterson **5.50**  ·  Alessandro Romano **4.00**
+
+## Estadísticas de equipo
+| | Torino (total) | Torino en casa | Cagliari (total) | Cagliari fuera |
+|---|---|---|---|---|
+| Partidos analizados | 16 | 9 | 17 | 8 |
+| Forma (últimos 5) | EDDED | DEDVV | EDDDV | DDDDD |
+| Balance | 5V 3E 8D | 3V 1E 5D | 6V 2E 9D | 3V 0E 5D |
+| Goles a favor / partido | 1,19 | 1,11 | 0,76 | 1,00 |
+| Goles en contra / partido | 1,44 | 1,56 | 1,35 | 2,00 |
+| Goles a favor 1ª parte | 0,50 | 0,44 | 0,47 | 0,50 |
+| Goles a favor 2ª parte | 0,69 | 0,67 | 0,29 | 0,50 |
+| Goles en contra 1ª parte | 0,50 | 0,56 | 0,65 | 1,00 |
+| Goles en contra 2ª parte | 0,94 | 1,00 | 0,71 | 1,00 |
+| Más de 1,5 goles | 81% | 78% | 53% | 75% |
+| Más de 2,5 goles | 56% | 56% | 35% | 62% |
+| Más de 3,5 goles | 19% | 22% | 18% | 38% |
+| Ambos marcan | 62% | 67% | 35% | 50% |
+| Portería a cero | 12% | 11% | 35% | 25% |
+| Se queda sin marcar | 25% | 22% | 35% | 25% |
+| xG a favor | 1,18 | 1,33 | 1,06 | 1,26 |
+| xG en contra | 1,46 | 1,40 | 1,77 | 1,85 |
+| Tiros / partido | 11,5 | 11,7 | 11,1 | 9,9 |
+| Tiros a puerta / partido | 3,5 | 3,7 | 3,6 | 4,0 |
+| Tiros recibidos | 15,6 | 14,0 | 17,5 | 17,9 |
+| Tiros a puerta recibidos | 4,9 | 3,9 | 5,5 | 5,8 |
+| Posesión media % | 51 | 49 | 43 | 41 |
+| Córners a favor | 4,0 | 3,8 | 3,8 | 3,5 |
+| Córners en contra | 5,2 | 5,4 | 6,0 | 5,5 |
+| Córners a favor 1ª parte | 2,1 | 1,7 | 1,4 | 1,1 |
+| Córners a favor 2ª parte | 1,9 | 2,1 | 2,4 | 2,4 |
+| Córners totales del partido | 9,2 | 9,2 | 9,8 | 9,0 |
+| Córners totales 1ª parte | 4,5 | 4,8 | 3,8 | 3,2 |
+| Córners totales 2ª parte | 4,7 | 4,4 | 6,1 | 5,8 |
+| Más de 8,5 córners | 44% | 56% | 59% | 50% |
+| Más de 9,5 córners | 31% | 33% | 47% | 38% |
+| Más de 10,5 córners | 31% | 33% | 41% | 38% |
+| Faltas cometidas | 10,9 | 10,6 | 12,2 | 12,4 |
+| Faltas recibidas | 11,8 | 11,0 | 9,8 | 8,6 |
+| Amarillas propias | 1,1 | 0,4 | 1,5 | 1,1 |
+| Amarillas del rival | 1,2 | 1,0 | 1,2 | 0,6 |
+| Rojas / partido | 0,00 | 0,00 | 0,12 | 0,25 |
+
+## Goles y tarjetas por tramos de minutos
+| Tramo | Goles Torino | Recibe Torino | Tarjetas Torino | Goles Cagliari | Recibe Cagliari | Tarjetas Cagliari |
+|---|---|---|---|---|---|---|
+| 1-15' | 3 | 1 | 0 | 2 | 3 | 2 |
+| 16-30' | 2 | 0 | 4 | 5 | 3 | 0 |
+| 31-45' | 3 | 8 | 5 | 1 | 5 | 2 |
+| 46-60' | 1 | 3 | 1 | 2 | 3 | 6 |
+| 61-75' | 6 | 5 | 5 | 1 | 1 | 5 |
+| 76-90' | 5 | 7 | 2 | 2 | 8 | 15 |
+
+_Totales de la temporada (el tramo 76-90 incluye el descuento)._
+
+## Bajas y dudas
+**Torino:** P. Pellegri (baja, Jumpers Knee)
+**Cagliari:** Riyad Idrissi (baja, Jumpers Knee)
+
+## Enfrentamientos directos recientes
+- 2026-05-17 · Serie A: Cagliari 2-1 Torino
+- 2025-12-27 · Serie A: Torino 1-2 Cagliari
+- 2025-01-24 · Serie A: Torino 2-0 Cagliari
+- 2024-10-20 · Serie A: Cagliari 3-2 Torino
+- 2024-01-26 · Serie A: Cagliari 1-2 Torino
+- 2023-08-21 · Serie A: Torino 0-0 Cagliari
+
+## Últimos partidos de Torino
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-06 | Serie A | Genoa 2-2 Torino | fuera | 2-5 | 15 (4) - 12 (3) | 3-1 |
+| 2026-11-28 | Serie A | Torino 1-2 Lazio | casa | 3-8 | 12 (7) - 20 (4) | 1-0 |
+| 2026-11-21 | Serie A | Napoli 1-0 Torino | fuera | 5-8 | 12 (2) - 22 (10) | 1-2 |
+| 2026-11-07 | Serie A | Torino 1-1 Lecce | casa | 4-5 | 10 (3) - 6 (2) | 0-2 |
+| 2026-11-01 | Serie A | Frosinone 2-0 Torino | fuera | 7-7 | 12 (3) - 20 (8) | 3-1 |
+| 2026-10-27 | Serie A | Torino 1-3 Como | casa | 5-6 | 11 (5) - 18 (5) | 1-0 |
+
+## Jugadores de Torino
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Saúl Coco | D | 16 | 1390 | 0 | 0 | 9 | 0,6 | 2 | 0,1 | 10 | 16 | 1,0 | 2 | 0 |
+| P. Comuzzo | D | 15 | 1303 | 1 | 2 | 11 | 0,7 | 3 | 0,2 | 15 | 2 | 0,1 | 2 | 0 |
+| G. Simeone | F | 16 | 1196 | 4 | 1 | 32 | 2,0 | 12 | 0,8 | 11 | 28 | 1,8 | 0 | 0 |
+| N. Vlašić | M | 16 | 1182 | 1 | 0 | 14 | 0,9 | 5 | 0,3 | 11 | 9 | 0,6 | 0 | 0 |
+| Lucas Perri | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| A. Cacciamani | D | 14 | 1064 | 0 | 1 | 6 | 0,4 | 1 | 0,1 | 11 | 23 | 1,6 | 0 | 0 |
+| A. Ismajli | D | 14 | 966 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 7 | 6 | 0,4 | 2 | 0 |
+| C. Adams | F | 13 | 887 | 5 | 0 | 21 | 1,6 | 9 | 0,7 | 7 | 8 | 0,6 | 0 | 0 |
+| G. Gineitis | D | 15 | 843 | 0 | 3 | 6 | 0,4 | 2 | 0,1 | 19 | 17 | 1,1 | 3 | 0 |
+| R. Mandragora | M | 9 | 727 | 1 | 1 | 11 | 1,2 | 6 | 0,7 | 14 | 12 | 1,3 | 1 | 0 |
+| R. Belghali | D | 11 | 670 | 1 | 3 | 5 | 0,5 | 3 | 0,3 | 12 | 1 | 0,1 | 2 | 0 |
+| K. Fitz-Jim | M | 9 | 660 | 1 | 1 | 3 | 0,3 | 1 | 0,1 | 2 | 6 | 0,7 | 0 | 0 |
+| Daniel Bragança | M | 11 | 612 | 1 | 0 | 6 | 0,5 | 1 | 0,1 | 7 | 11 | 1,0 | 1 | 0 |
+| E. Cömert | D | 6 | 422 | 0 | 1 | 1 | 0,2 | 0 | 0,0 | 4 | 3 | 0,5 | 0 | 0 |
+| N. Fortini | M | 8 | 418 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 7 | 0,9 | 0 | 0 |
+| C. Casadei | M | 7 | 387 | 1 | 0 | 7 | 1,0 | 2 | 0,3 | 7 | 4 | 0,6 | 0 | 0 |
+| N. Patterson | M | 7 | 358 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 6 | 3 | 0,4 | 1 | 0 |
+| S. Kulenović | F | 11 | 271 | 2 | 0 | 5 | 0,5 | 3 | 0,3 | 8 | 1 | 0,1 | 1 | 0 |
+| Diego Mascardi | G | 3 | 270 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| G. Oristanio | M | 7 | 208 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 8 | 4 | 0,6 | 1 | 0 |
+
+## Últimos partidos de Cagliari
+| Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
+|---|---|---|---|---|---|---|
+| 2026-12-12 | Serie A | Cagliari 0-0 Venezia | casa | 6-6 | 16 (4) - 11 (1) | 1-2 |
+| 2026-12-07 | Serie A | Fiorentina 3-1 Cagliari | fuera | 3-8 | 5 (3) - 27 (11) | 2-1 |
+| 2026-11-30 | Serie A | Cagliari 0-1 AC Milan | casa | 2-7 | 13 (3) - 14 (4) | 2-1 |
+| 2026-11-21 | Serie A | Como 2-0 Cagliari | fuera | 3-3 | 6 (1) - 10 (6) | 0-0 |
+| 2026-11-07 | Serie A | Cagliari 1-0 Frosinone | casa | 3-13 | 14 (4) - 29 (9) | 3-3 |
+| 2026-11-01 | Serie A | Lazio 2-1 Cagliari | fuera | 2-2 | 9 (3) - 11 (4) | 2-1 |
+
+## Jugadores de Cagliari
+| Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| E. Caprile | G | 16 | 1450 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| M. Adopo | M | 17 | 1435 | 2 | 2 | 15 | 0,9 | 8 | 0,5 | 17 | 6 | 0,4 | 1 | 0 |
+| A. Romano | M | 17 | 1410 | 1 | 0 | 19 | 1,1 | 9 | 0,5 | 24 | 13 | 0,8 | 1 | 0 |
+| A. Obert | D | 16 | 1396 | 0 | 1 | 7 | 0,4 | 2 | 0,1 | 11 | 9 | 0,6 | 0 | 1 |
+| J. Rodríguez | D | 17 | 1345 | 0 | 0 | 7 | 0,4 | 2 | 0,1 | 16 | 7 | 0,4 | 2 | 0 |
+| Zé Pedro | D | 16 | 1320 | 0 | 0 | 5 | 0,3 | 0 | 0,0 | 13 | 4 | 0,2 | 3 | 0 |
+| A. Deiola | D | 16 | 1123 | 1 | 0 | 12 | 0,8 | 1 | 0,1 | 12 | 5 | 0,3 | 4 | 0 |
+| P. Mendy | F | 16 | 1104 | 2 | 2 | 25 | 1,6 | 9 | 0,6 | 31 | 19 | 1,2 | 0 | 1 |
+| D. Maldini | F | 17 | 1096 | 5 | 1 | 18 | 1,1 | 7 | 0,4 | 14 | 21 | 1,2 | 3 | 0 |
+| H. Winks | M | 13 | 1059 | 0 | 0 | 6 | 0,5 | 4 | 0,3 | 13 | 8 | 0,6 | 1 | 0 |
+| J. Fazzini | M | 13 | 659 | 0 | 1 | 8 | 0,6 | 1 | 0,1 | 9 | 9 | 0,7 | 3 | 0 |
+| R. Kofler | D | 9 | 479 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 1 | 3 | 0,3 | 0 | 0 |
+| A. Fadera | F | 14 | 459 | 0 | 2 | 9 | 0,6 | 2 | 0,1 | 11 | 15 | 1,1 | 1 | 0 |
+| Y. Mina | D | 4 | 360 | 0 | 0 | 3 | 0,8 | 1 | 0,2 | 3 | 3 | 0,8 | 0 | 0 |
+| M&apos;Bala Nzola | F | 7 | 324 | 2 | 0 | 9 | 1,3 | 4 | 0,6 | 7 | 6 | 0,9 | 0 | 0 |
+| Y. Sugawara | M | 7 | 321 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 2 | 0,3 | 0 | 0 |
+| N. Grandu | M | 5 | 308 | 0 | 0 | 2 | 0,4 | 2 | 0,4 | 2 | 4 | 0,8 | 2 | 0 |
+| Y. Massolin | M | 5 | 167 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 3 | 0,6 | 0 | 0 |
+| Y. Trepy | F | 6 | 166 | 0 | 0 | 7 | 1,2 | 3 | 0,5 | 3 | 2 | 0,3 | 0 | 0 |
+| Kevin Carlos | F | 9 | 149 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 3 | 3 | 0,3 | 1 | 0 |

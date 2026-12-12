@@ -1,10 +1,10 @@
 # FC Augsburg – SC Paderborn 07
 **Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · WWK Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 16:50_
+_Actualizadas: 12/12 20:15_
 
 - **1X2:** 1 **1.80**  ·  X **4.20**  ·  2 **3.75**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.22**  ·  X2 **1.95**
@@ -54,53 +54,53 @@ _Actualizadas: 11/12 16:50_
 ## Estadísticas de equipo
 | | FC Augsburg (total) | FC Augsburg en casa | SC Paderborn 07 (total) | SC Paderborn 07 fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 7 | 14 | 7 |
-| Forma (últimos 5) | VVVVD | VVDEE | DVDEE | DDEED |
-| Balance | 8V 3E 4D | 3V 3E 1D | 4V 4E 6D | 1V 3E 3D |
-| Goles a favor / partido | 2,47 | 2,00 | 1,43 | 0,86 |
-| Goles en contra / partido | 1,60 | 1,14 | 1,43 | 1,71 |
-| Goles a favor 1ª parte | 0,93 | 0,71 | 0,71 | 0,57 |
-| Goles a favor 2ª parte | 1,53 | 1,29 | 0,71 | 0,29 |
-| Goles en contra 1ª parte | 0,67 | 0,14 | 0,50 | 0,57 |
-| Goles en contra 2ª parte | 0,93 | 1,00 | 0,93 | 1,14 |
-| Más de 1,5 goles | 100% | 100% | 57% | 57% |
-| Más de 2,5 goles | 80% | 71% | 50% | 57% |
-| Más de 3,5 goles | 60% | 43% | 43% | 43% |
-| Ambos marcan | 73% | 71% | 36% | 29% |
-| Portería a cero | 27% | 29% | 21% | 29% |
-| Se queda sin marcar | 0% | 0% | 57% | 71% |
-| xG a favor | 2,05 | 2,20 | 1,51 | 1,07 |
-| xG en contra | 2,00 | 2,09 | 2,02 | 2,38 |
+| Partidos analizados | 16 | 7 | 15 | 7 |
+| Forma (últimos 5) | DVVVV | VVDEE | DDVDE | DDEED |
+| Balance | 8V 3E 5D | 3V 3E 1D | 4V 4E 7D | 1V 3E 3D |
+| Goles a favor / partido | 2,44 | 2,00 | 1,40 | 0,86 |
+| Goles en contra / partido | 1,75 | 1,14 | 1,60 | 1,71 |
+| Goles a favor 1ª parte | 0,88 | 0,71 | 0,67 | 0,57 |
+| Goles a favor 2ª parte | 1,56 | 1,29 | 0,73 | 0,29 |
+| Goles en contra 1ª parte | 0,88 | 0,14 | 0,60 | 0,57 |
+| Goles en contra 2ª parte | 0,88 | 1,00 | 1,00 | 1,14 |
+| Más de 1,5 goles | 100% | 100% | 60% | 57% |
+| Más de 2,5 goles | 81% | 71% | 53% | 57% |
+| Más de 3,5 goles | 62% | 43% | 47% | 43% |
+| Ambos marcan | 75% | 71% | 40% | 29% |
+| Portería a cero | 25% | 29% | 20% | 29% |
+| Se queda sin marcar | 0% | 0% | 53% | 71% |
+| xG a favor | 2,01 | 2,20 | 1,47 | 1,07 |
+| xG en contra | 1,94 | 2,09 | 2,04 | 2,38 |
 | Tiros / partido | 17,5 | 17,6 | 15,2 | 13,4 |
-| Tiros a puerta / partido | 7,0 | 7,0 | 4,6 | 3,6 |
-| Tiros recibidos | 15,4 | 14,4 | 16,5 | 17,6 |
-| Tiros a puerta recibidos | 5,3 | 4,3 | 5,6 | 7,4 |
+| Tiros a puerta / partido | 6,9 | 7,0 | 4,5 | 3,6 |
+| Tiros recibidos | 15,1 | 14,4 | 16,7 | 17,6 |
+| Tiros a puerta recibidos | 5,4 | 4,3 | 5,9 | 7,4 |
 | Posesión media % | 47 | 48 | 49 | 47 |
-| Córners a favor | 5,3 | 5,3 | 4,5 | 4,4 |
-| Córners en contra | 4,5 | 4,4 | 5,9 | 7,1 |
-| Córners a favor 1ª parte | 2,8 | 2,7 | 2,8 | 2,3 |
-| Córners a favor 2ª parte | 2,5 | 2,6 | 1,7 | 2,1 |
-| Córners totales del partido | 9,8 | 9,7 | 10,4 | 11,6 |
-| Córners totales 1ª parte | 4,9 | 5,1 | 4,9 | 4,9 |
-| Córners totales 2ª parte | 4,9 | 4,6 | 5,4 | 6,7 |
-| Más de 8,5 córners | 53% | 57% | 79% | 86% |
-| Más de 9,5 córners | 47% | 43% | 64% | 86% |
-| Más de 10,5 córners | 47% | 43% | 50% | 71% |
-| Faltas cometidas | 9,7 | 7,9 | 9,9 | 9,3 |
-| Faltas recibidas | 9,9 | 9,3 | 11,1 | 10,3 |
-| Amarillas propias | 1,7 | 1,1 | 1,2 | 1,4 |
+| Córners a favor | 5,4 | 5,3 | 4,3 | 4,4 |
+| Córners en contra | 4,9 | 4,4 | 6,0 | 7,1 |
+| Córners a favor 1ª parte | 2,7 | 2,7 | 2,6 | 2,3 |
+| Córners a favor 2ª parte | 2,8 | 2,6 | 1,7 | 2,1 |
+| Córners totales del partido | 10,3 | 9,7 | 10,3 | 11,6 |
+| Córners totales 1ª parte | 5,2 | 5,1 | 5,0 | 4,9 |
+| Córners totales 2ª parte | 5,1 | 4,6 | 5,3 | 6,7 |
+| Más de 8,5 córners | 56% | 57% | 80% | 86% |
+| Más de 9,5 córners | 50% | 43% | 67% | 86% |
+| Más de 10,5 córners | 50% | 43% | 47% | 71% |
+| Faltas cometidas | 9,6 | 7,9 | 10,2 | 9,3 |
+| Faltas recibidas | 10,0 | 9,3 | 10,8 | 10,3 |
+| Amarillas propias | 1,7 | 1,1 | 1,3 | 1,4 |
 | Amarillas del rival | 1,8 | 1,7 | 1,5 | 1,4 |
-| Rojas / partido | 0,07 | 0,14 | 0,07 | 0,00 |
+| Rojas / partido | 0,06 | 0,14 | 0,07 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles FC Augsburg | Recibe FC Augsburg | Tarjetas FC Augsburg | Goles SC Paderborn 07 | Recibe SC Paderborn 07 | Tarjetas SC Paderborn 07 |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 4 | 1 | 0 | 3 | 1 |
-| 16-30' | 6 | 3 | 5 | 5 | 3 | 1 |
-| 31-45' | 4 | 3 | 7 | 5 | 1 | 6 |
-| 46-60' | 8 | 4 | 3 | 2 | 6 | 2 |
-| 61-75' | 6 | 4 | 4 | 5 | 2 | 2 |
-| 76-90' | 10 | 6 | 8 | 3 | 5 | 6 |
+| 16-30' | 6 | 5 | 5 | 5 | 3 | 1 |
+| 31-45' | 4 | 5 | 7 | 5 | 3 | 6 |
+| 46-60' | 9 | 4 | 4 | 2 | 8 | 3 |
+| 61-75' | 7 | 4 | 5 | 5 | 2 | 2 |
+| 76-90' | 10 | 6 | 8 | 4 | 5 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -116,67 +116,67 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de FC Augsburg
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Bundesliga | Borussia Dortmund 4-2 FC Augsburg | fuera | 8-10 | 18 (6) - 11 (7) | 2-2 |
 | 2026-12-05 | Bundesliga | FC Augsburg 2-0 1. FC Köln | casa | 7-2 | 17 (7) - 7 (3) | 2-2 |
 | 2026-12-02 | DFB-Pokal | VfL Bochum 1-2 FC Augsburg | fuera | 4-2 | 15 (5) - 7 (1) | 3-3 |
 | 2026-11-29 | Bundesliga | 1899 Hoffenheim 0-4 FC Augsburg | fuera | 7-8 | 19 (8) - 13 (4) | 2-0 |
 | 2026-11-22 | Bundesliga | FC Augsburg 3-1 FSV Mainz 05 | casa | 6-0 | 22 (9) - 7 (4) | 1-3 |
 | 2026-11-07 | Bundesliga | RB Leipzig 5-2 FC Augsburg | fuera | 2-2 | 13 (8) - 17 (7) | 2-1 |
-| 2026-10-31 | Bundesliga | FC Augsburg 1-2 SC Freiburg | casa | 1-2 | 15 (5) - 10 (2) | 0-3 |
 
 ## Jugadores de FC Augsburg
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| F. Dahmen | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,3 | 1 | 0 |
-| F. Rieder | M | 15 | 1327 | 4 | 6 | 23 | 1,5 | 9 | 0,6 | 20 | 17 | 1,1 | 2 | 0 |
-| Hennes Behrens | M | 15 | 1316 | 0 | 6 | 4 | 0,3 | 0 | 0,0 | 11 | 25 | 1,7 | 3 | 0 |
-| R. Fellhauer | M | 15 | 1206 | 3 | 1 | 15 | 1,0 | 8 | 0,5 | 21 | 11 | 0,7 | 2 | 0 |
-| C. Matsima | D | 11 | 990 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 3 | 3 | 0,3 | 1 | 0 |
-| H. Massengo | M | 11 | 895 | 1 | 1 | 3 | 0,3 | 1 | 0,1 | 9 | 9 | 0,8 | 2 | 0 |
-| A. Kade | M | 12 | 868 | 4 | 1 | 41 | 3,4 | 19 | 1,6 | 6 | 8 | 0,7 | 0 | 0 |
-| M. Gregoritsch | F | 14 | 821 | 8 | 1 | 33 | 2,4 | 20 | 1,4 | 5 | 6 | 0,4 | 0 | 0 |
-| M. Wolf | M | 12 | 780 | 1 | 0 | 11 | 0,9 | 6 | 0,5 | 5 | 6 | 0,5 | 0 | 0 |
-| C. Brackelmann | D | 10 | 745 | 1 | 0 | 6 | 0,6 | 3 | 0,3 | 12 | 5 | 0,5 | 2 | 0 |
+| F. Dahmen | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,3 | 1 | 0 |
+| F. Rieder | M | 16 | 1417 | 5 | 6 | 24 | 1,5 | 10 | 0,6 | 21 | 18 | 1,1 | 3 | 0 |
+| Hennes Behrens | M | 16 | 1361 | 0 | 6 | 4 | 0,2 | 0 | 0,0 | 12 | 26 | 1,6 | 3 | 0 |
+| R. Fellhauer | M | 16 | 1296 | 3 | 2 | 15 | 0,9 | 8 | 0,5 | 22 | 12 | 0,8 | 2 | 0 |
+| C. Matsima | D | 12 | 1050 | 0 | 0 | 7 | 0,6 | 1 | 0,1 | 3 | 3 | 0,2 | 1 | 0 |
+| A. Kade | M | 13 | 958 | 5 | 1 | 43 | 3,3 | 21 | 1,6 | 6 | 9 | 0,7 | 0 | 0 |
+| H. Massengo | M | 12 | 915 | 1 | 1 | 4 | 0,3 | 2 | 0,2 | 9 | 9 | 0,8 | 2 | 0 |
+| M. Gregoritsch | F | 15 | 866 | 8 | 1 | 35 | 2,3 | 21 | 1,4 | 6 | 6 | 0,4 | 0 | 0 |
+| M. Wolf | M | 13 | 850 | 1 | 0 | 11 | 0,8 | 6 | 0,5 | 8 | 6 | 0,5 | 1 | 0 |
+| C. Brackelmann | D | 11 | 835 | 1 | 0 | 7 | 0,6 | 3 | 0,3 | 13 | 5 | 0,5 | 2 | 0 |
 | Y. Keitel | D | 11 | 698 | 1 | 0 | 4 | 0,4 | 2 | 0,2 | 5 | 0 | 0,0 | 0 | 0 |
+| Abdulay Bah | D | 9 | 685 | 2 | 0 | 8 | 0,9 | 3 | 0,3 | 10 | 2 | 0,2 | 1 | 1 |
 | A. Ibrahimović | M | 11 | 605 | 1 | 1 | 23 | 2,1 | 11 | 1,0 | 4 | 7 | 0,6 | 1 | 0 |
-| Abdulay Bah | D | 8 | 595 | 2 | 0 | 8 | 1,0 | 3 | 0,4 | 10 | 2 | 0,2 | 1 | 1 |
-| Rodrigo Ribeiro | F | 14 | 499 | 4 | 1 | 19 | 1,4 | 7 | 0,5 | 7 | 2 | 0,1 | 2 | 0 |
+| Rodrigo Ribeiro | F | 15 | 544 | 4 | 1 | 20 | 1,3 | 7 | 0,5 | 8 | 2 | 0,1 | 2 | 0 |
 | Noahkai Banks | D | 5 | 450 | 0 | 0 | 2 | 0,4 | 0 | 0,0 | 8 | 3 | 0,6 | 2 | 0 |
-| A. Claude-Maurice | M | 9 | 404 | 1 | 2 | 12 | 1,3 | 4 | 0,4 | 5 | 15 | 1,7 | 0 | 0 |
+| A. Claude-Maurice | M | 10 | 419 | 1 | 2 | 12 | 1,2 | 4 | 0,4 | 5 | 15 | 1,5 | 0 | 0 |
+| Seol Young-Woo | D | 12 | 373 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 6 | 3 | 0,2 | 0 | 0 |
 | J. Gouweleeuw | D | 9 | 339 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 3 | 0,3 | 1 | 0 |
-| Seol Young-Woo | D | 11 | 328 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 6 | 2 | 0,2 | 0 | 0 |
-| M. Kömür | M | 13 | 243 | 1 | 0 | 9 | 0,7 | 5 | 0,4 | 2 | 6 | 0,5 | 0 | 0 |
-| T. Schnitzer | M | 6 | 212 | 0 | 0 | 4 | 0,7 | 1 | 0,2 | 2 | 3 | 0,5 | 0 | 0 |
+| M. Kömür | M | 14 | 318 | 1 | 0 | 11 | 0,8 | 6 | 0,4 | 2 | 11 | 0,8 | 0 | 0 |
+| T. Schnitzer | M | 7 | 242 | 0 | 0 | 4 | 0,6 | 1 | 0,1 | 2 | 3 | 0,4 | 0 | 0 |
 
 ## Últimos partidos de SC Paderborn 07
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Bundesliga | SC Paderborn 07 1-4 SV Elversberg | casa | 2-8 | 15 (4) - 19 (9) | 2-2 |
 | 2026-12-04 | Bundesliga | Bayern München 1-0 SC Paderborn 07 | fuera | 4-7 | 18 (6) - 23 (8) | 1-2 |
 | 2026-11-28 | Bundesliga | SC Paderborn 07 8-1 FC Schalke 04 | casa | 2-3 | 24 (11) - 8 (3) | 0-2 |
 | 2026-11-21 | Bundesliga | Bayer Leverkusen 4-0 SC Paderborn 07 | fuera | 3-8 | 8 (1) - 20 (10) | 0-2 |
 | 2026-11-07 | Bundesliga | SC Paderborn 07 2-2 Eintracht Frankfurt | casa | 2-6 | 11 (3) - 16 (3) | 1-1 |
 | 2026-10-31 | Bundesliga | Borussia Mönchengladbach 0-0 SC Paderborn 07 | fuera | 7-4 | 13 (4) - 12 (4) | 3-2 |
-| 2026-10-28 | DFB-Pokal | SC Paderborn 07 0-1 VfB Stuttgart | casa | 4-6 | 17 (5) - 19 (5) | 1-2 |
 
 ## Jugadores de SC Paderborn 07
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| S. Castañeda | M | 14 | 1260 | 2 | 0 | 20 | 1,4 | 7 | 0,5 | 10 | 26 | 1,9 | 1 | 0 |
+| S. Castañeda | M | 15 | 1350 | 2 | 0 | 21 | 1,4 | 8 | 0,5 | 11 | 27 | 1,8 | 1 | 0 |
+| T. Scheller | D | 15 | 1270 | 0 | 1 | 5 | 0,3 | 1 | 0,1 | 11 | 9 | 0,6 | 2 | 0 |
+| M. Hansen | D | 15 | 1193 | 0 | 1 | 4 | 0,3 | 1 | 0,1 | 13 | 9 | 0,6 | 2 | 0 |
 | L. Curda | M | 14 | 1184 | 0 | 2 | 19 | 1,4 | 2 | 0,1 | 18 | 18 | 1,3 | 1 | 1 |
-| T. Scheller | D | 14 | 1180 | 0 | 1 | 5 | 0,4 | 1 | 0,1 | 10 | 9 | 0,6 | 2 | 0 |
-| M. Hansen | D | 14 | 1126 | 0 | 1 | 4 | 0,3 | 1 | 0,1 | 9 | 8 | 0,6 | 2 | 0 |
-| N. Noll | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
-| J. ter Horst | D | 13 | 1052 | 2 | 0 | 6 | 0,5 | 2 | 0,2 | 13 | 6 | 0,5 | 2 | 0 |
-| R. Obermair | M | 13 | 991 | 1 | 0 | 12 | 0,9 | 6 | 0,5 | 5 | 2 | 0,2 | 2 | 0 |
-| S. Marino | F | 14 | 889 | 6 | 0 | 21 | 1,5 | 11 | 0,8 | 13 | 10 | 0,7 | 1 | 0 |
-| G. Vidović | F | 12 | 826 | 2 | 1 | 9 | 0,8 | 5 | 0,4 | 10 | 18 | 1,5 | 0 | 0 |
-| L. Ulrich | M | 11 | 708 | 0 | 1 | 8 | 0,7 | 0 | 0,0 | 6 | 19 | 1,7 | 2 | 0 |
-| T. Baack | M | 10 | 576 | 0 | 1 | 3 | 0,3 | 1 | 0,1 | 7 | 4 | 0,4 | 1 | 0 |
-| M. Pieringer | F | 11 | 576 | 1 | 0 | 10 | 0,9 | 2 | 0,2 | 21 | 8 | 0,7 | 1 | 0 |
-| S. Tigges | F | 13 | 485 | 3 | 2 | 21 | 1,6 | 7 | 0,5 | 4 | 6 | 0,5 | 0 | 0 |
-| Ruben Müller | M | 6 | 323 | 0 | 2 | 9 | 1,5 | 0 | 0,0 | 2 | 0 | 0,0 | 0 | 0 |
-| F. Götze | D | 8 | 313 | 1 | 1 | 2 | 0,2 | 1 | 0,1 | 1 | 5 | 0,6 | 0 | 0 |
-| C. Lippmann | M | 6 | 262 | 0 | 0 | 5 | 0,8 | 0 | 0,0 | 3 | 1 | 0,2 | 0 | 0 |
-| D. Zeitler | M | 6 | 251 | 1 | 0 | 13 | 2,2 | 7 | 1,2 | 2 | 0 | 0,0 | 1 | 0 |
+| N. Noll | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
+| J. ter Horst | M | 14 | 1142 | 2 | 1 | 6 | 0,4 | 2 | 0,1 | 14 | 7 | 0,5 | 3 | 0 |
+| R. Obermair | M | 14 | 1036 | 1 | 0 | 12 | 0,9 | 6 | 0,4 | 5 | 2 | 0,1 | 2 | 0 |
+| S. Marino | F | 15 | 934 | 6 | 0 | 21 | 1,4 | 11 | 0,7 | 14 | 10 | 0,7 | 1 | 0 |
+| G. Vidović | F | 13 | 871 | 2 | 1 | 9 | 0,7 | 5 | 0,4 | 10 | 18 | 1,4 | 0 | 0 |
+| L. Ulrich | M | 12 | 753 | 0 | 1 | 9 | 0,8 | 0 | 0,0 | 6 | 19 | 1,6 | 2 | 0 |
+| T. Baack | M | 11 | 621 | 0 | 1 | 3 | 0,3 | 1 | 0,1 | 7 | 4 | 0,4 | 1 | 0 |
+| M. Pieringer | F | 12 | 599 | 1 | 0 | 13 | 1,1 | 3 | 0,2 | 22 | 8 | 0,7 | 1 | 0 |
+| S. Tigges | F | 14 | 575 | 3 | 2 | 22 | 1,6 | 7 | 0,5 | 6 | 7 | 0,5 | 1 | 0 |
+| F. Götze | D | 9 | 403 | 1 | 1 | 2 | 0,2 | 1 | 0,1 | 2 | 5 | 0,6 | 0 | 0 |
+| Ruben Müller | M | 7 | 368 | 0 | 2 | 9 | 1,3 | 0 | 0,0 | 2 | 0 | 0,0 | 0 | 0 |
+| C. Lippmann | M | 7 | 307 | 0 | 0 | 5 | 0,7 | 0 | 0,0 | 5 | 1 | 0,1 | 0 | 0 |
+| D. Zeitler | F | 7 | 296 | 2 | 0 | 16 | 2,3 | 9 | 1,3 | 2 | 1 | 0,1 | 1 | 0 |
 | Jonah Benedict Sticker | D | 9 | 180 | 0 | 1 | 2 | 0,2 | 1 | 0,1 | 2 | 5 | 0,6 | 0 | 0 |
 | M. Schubert | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 1,0 | 1 | 0 |
 | R. Philippe | F | 9 | 167 | 1 | 0 | 11 | 1,2 | 6 | 0,7 | 1 | 0 | 0,0 | 0 | 0 |

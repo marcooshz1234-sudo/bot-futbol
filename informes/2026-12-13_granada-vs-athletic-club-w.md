@@ -1,20 +1,20 @@
 # Granada – Athletic Club W
 **Liga F** · Regular Season - 14 · 13/12/2026 12:00 (hora España) · Estadio Miguel Prieto
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 13:23_
+_Actualizadas: 12/12 20:12_
 
 - **1X2:** 1 **3.90**  ·  X **3.50**  ·  2 **1.73**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.22**  ·  X2 **1.18**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
+    - 0,5: más **1.05** · menos **8.50**
     - 1,5: más **1.28** · menos **3.50**
-    - 2,5: más **1.90** · menos **1.90**
-    - 3,5: más **3.25** · menos **1.33**
+    - 2,5: más **1.95** · menos **1.85**
+    - 3,5: más **3.40** · menos **1.30**
     - 4,5: más **6.00** · menos **1.11**
-    - 5,5: más **9.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.62** · menos **1.44**

@@ -1,10 +1,10 @@
 # Juventus U23 – Folgore Caratese
 **Serie C** · Girone A - 18 · 13/12/2026 12:30 (hora España) · Stadio Giuseppe Moccagatta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 13:23_
+_Actualizadas: 12/12 20:13_
 
 - **1X2:** 1 **1.80**  ·  X **3.25**  ·  2 **4.10**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **1.83**
@@ -28,6 +28,9 @@ _Actualizadas: 12/12 13:23_
     - 0,5: más **1.50** · menos **2.50**
     - 1,5: más **3.50** · menos **1.28**
     - 2,5: más **8.00** · menos **1.06**
+- **Córners más/menos:**
+    - 9: más **1.78** · menos **2.02**
+    - 9,5: más **2.00** · menos **1.73**
 - **1X2 descanso:** 1 **2.38**  ·  X **2.20**  ·  2 **4.33**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -41,6 +44,7 @@ _Actualizadas: 12/12 13:23_
 - **Win Both Halves:** 1 **5.50**  ·  2 **17.00**
 - **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **8.50**  ·  Home/No **3.25**  ·  Draw/No **10.00**  ·  Away/No **8.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.38**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.50**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
 
 ## Estadísticas de equipo
 | | Juventus U23 (total) | Juventus U23 en casa | Folgore Caratese (total) | Folgore Caratese fuera |

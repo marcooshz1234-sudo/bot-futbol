@@ -1,13 +1,13 @@
 # Lyon – Marseille
 **Ligue 1** · Regular Season - 14 · 13/12/2026 20:45 (hora España) · Groupama Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 13:24_
+_Actualizadas: 12/12 20:13_
 
-- **1X2:** 1 **2.15**  ·  X **3.75**  ·  2 **3.10**
-- **Doble oportunidad:** 1X **1.36**  ·  12 **1.25**  ·  X2 **1.67**
+- **1X2:** 1 **2.15**  ·  X **3.50**  ·  2 **3.30**
+- **Doble oportunidad:** 1X **1.33**  ·  12 **1.28**  ·  X2 **1.67**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**

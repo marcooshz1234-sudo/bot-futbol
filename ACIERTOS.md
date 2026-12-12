@@ -1,19 +1,19 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 797 · aciertos: 495 (62%) · beneficio a 1 € por pick: -73.31 €
+Picks ya jugados: 814 · aciertos: 508 (62%) · beneficio a 1 € por pick: -69.63 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
-| goles | 169 | 261 | 65% | -19.14 € |
+| goles | 170 | 262 | 65% | -18.44 € |
 | jugador | 163 | 255 | 64% | -29.92 € |
-| resultado | 97 | 157 | 62% | -6.89 € |
-| corners | 29 | 51 | 57% | -3.76 € |
-| tarjetas | 26 | 47 | 55% | -5.54 € |
+| resultado | 99 | 161 | 61% | -7.57 € |
+| corners | 34 | 57 | 60% | -1.50 € |
+| tarjetas | 30 | 52 | 58% | -4.44 € |
 | tiros | 8 | 15 | 53% | -1.74 € |
 | fueras de juego | 3 | 9 | 33% | -4.32 € |
-| tiros a puerta | 0 | 2 | 0% | -2.00 € |
+| tiros a puerta | 1 | 3 | 33% | -1.70 € |
 
 ## Por mercado (mín. 3 picks)
 
@@ -23,46 +23,66 @@ Picks ya jugados: 797 · aciertos: 495 (62%) · beneficio a 1 € por pick: -73.
 | Player Fouls Committed · Omar Marmoush - 1 | 3 | 3 | 100% |
 | Player Fouls Committed · James Hill - 1 | 3 | 3 | 100% |
 | Total Corners (1st Half) · Over 4.5 | 3 | 3 | 100% |
-| Corners 1x2 · Home | 3 | 3 | 100% |
-| To Win Either Half · Home | 13 | 16 | 81% |
+| Corners 1x2 · Home | 4 | 4 | 100% |
 | Goals Over/Under · Over 1.5 | 33 | 42 | 79% |
+| To Win Either Half · Home | 14 | 18 | 78% |
 | Goals Over/Under · Over 2.5 | 15 | 20 | 75% |
 | Double Chance · Home/Draw | 16 | 22 | 73% |
-| Away Corners Over/Under · Over 3.5 | 8 | 11 | 73% |
 | Total - Home · Over 1.5 | 5 | 7 | 71% |
 | Double Chance · Home/Away | 17 | 24 | 71% |
 | Goals Over/Under - Second Half · Over 1.5 | 14 | 20 | 70% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
+| Home Team Total Cards · Over 1.5 | 23 | 34 | 68% |
+| Away Corners Over/Under · Over 3.5 | 8 | 12 | 67% |
 | Away Player Shots · Nicolo Barella - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Radu Dragusin - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Dominic Calvert-Lewin - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Adrien Truffert - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Calvin Bassey - 1 | 2 | 3 | 67% |
 | Corners 1x2 · Away | 2 | 3 | 67% |
-| Home Team Total Cards · Over 1.5 | 19 | 29 | 66% |
 | Total - Home · Over 0.5 | 15 | 24 | 62% |
-| Match Winner · Home | 19 | 31 | 61% |
+| Match Winner · Home | 20 | 33 | 61% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
 | Match Winner · Away | 13 | 22 | 59% |
 | Total - Away · Over 0.5 | 30 | 52 | 58% |
 | Shots.1x2 · Away | 5 | 9 | 56% |
-| Both Teams Score · Yes | 14 | 28 | 50% |
+| Both Teams Score · Yes | 15 | 29 | 52% |
 | Away Team Total Cards · Over 1.5 | 4 | 8 | 50% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
+| Away Corners Over/Under · Over 4.5 | 3 | 6 | 50% |
 | Corners Over Under · Over 9.5 | 3 | 6 | 50% |
 | Player Fouls Committed · Evanilson - 1 | 2 | 4 | 50% |
 | To Win Either Half · Away | 6 | 13 | 46% |
 | Double Chance · Draw/Away | 13 | 29 | 45% |
-| Away Corners Over/Under · Over 4.5 | 2 | 5 | 40% |
+| Away Corners Over/Under · Over 2.5 | 5 | 13 | 38% |
 | Total Goals/Both Teams To Score · o/yes 2.5 | 3 | 8 | 38% |
 | Total Shots · Over 26.5 | 1 | 3 | 33% |
 | Offsides Total · Over 2.5 | 1 | 3 | 33% |
-| Away Corners Over/Under · Over 2.5 | 4 | 12 | 33% |
 | Player Fouls Committed · Koki Machida - 1 | 1 | 3 | 33% |
+| Corners Over Under · Over 8.5 | 1 | 3 | 33% |
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
 | Home Team Total Cards · Over 0.5 | 1 | 6 | 17% |
 
 ## Últimos días
+
+### 2026-12-12 · 13/17
+- ✅ West Brom hace más de 4,5 córners · 1.67 (1-0)
+- ✅ Middlesbrough hace más tiros a puerta · 1.30 (1-3)
+- ✅ Ambos marcan en Levante–Alaves · 1.70 (3-3)
+- ❌ Gana el Blackburn · 2.15 (0-1)
+- ❌ Blackburn gana alguna de las dos partes · 1.67 (0-1)
+- ✅ Sheffield Utd gana alguna de las dos partes · 1.62 (3-0)
+- ✅ West Ham hace más córners · 1.28 (2-0)
+- ✅ Ipswich ve más de 1,5 tarjetas · 1.53 (0-3)
+- ❌ Leeds hace más de 3,5 córners · 1.80 (0-0)
+- ✅ Portsmouth ve más de 1,5 tarjetas · 1.57 (0-1)
+- ❌ Blackburn ve más de 1,5 tarjetas · 1.50 (0-1)
+- ✅ Gana el Corvinul Hunedoara · 1.70 (2-1)
+- ✅ Más de 10,5 córners en Cardiff–Southampton · 1.80 (4-1)
+- ✅ Fulham ve más de 1,5 tarjetas · 1.50 (0-2)
+- ✅ Más de 8,5 córners en Cadiz–Sabadell · 1.78 (2-2)
+- ✅ Villarreal ve más de 1,5 tarjetas · 1.50 (2-0)
+- ✅ Paris FC hace más de 2,5 córners · 1.73 (2-0)
 
 ### 2026-12-11 · 1/2
 - ❌ Gana el Hamburger SV · 2.25 (1-3)
@@ -119,44 +139,4 @@ Picks ya jugados: 797 · aciertos: 495 (62%) · beneficio a 1 € por pick: -73.
 - ❌ Christian Kabasele comete 1+ faltas · 1.36 (4-0)
 - ❌ Juventus ve más de 0,5 tarjetas · 1.44 (4-0)
 - ❌ AC Milan ve más de 0,5 tarjetas · 1.53 (1-0)
-
-### 2026-12-05 · 20/38
-- ❌ Más de 9,5 córners en FC Porto B–Academica · 1.73 (2-3)
-- ❌ Gana el Liverpool · 2.00 (3-0)
-- ✅ Josh Sheehan comete 1+ faltas · 1.28 (3-1)
-- ✅ Kristi Montgomery comete 1+ faltas · 1.44 (3-1)
-- ✅ Gady Beyuku comete 1+ faltas · 1.44 (3-1)
-- ✅ Como hace más tiros · 1.33 (2-0)
-- ❌ Gana el RB Leipzig · 1.55 (1-3)
-- ✅ Anton Kade: 2+ tiros · 1.28 (2-0)
-- ❌ Borussia Mönchengladbach hace más de 2,5 córners · 1.73 (3-1)
-- ✅ FSV Mainz 05 hace más de 3,5 córners · 1.67 (1-3)
-- ❌ Brajan Gruda comete 1+ faltas · 1.33 (1-3)
-- ✅ Fabian Rieder comete 1+ faltas · 1.33 (2-0)
-- ❌ Ezequiel Fernandez comete 1+ faltas · 1.25 (3-1)
-- ❌ David Wolfe comete 1+ faltas · 1.57 (1-2)
-- ✅ SC Freiburg ve más de 1,5 tarjetas · 1.73 (1-1)
-- ✅ West Brom hace más de 4,5 córners · 1.73 (0-2)
-- ❌ Gana el Birmingham · 1.95 (2-1)
-- ✅ Dominic Calvert-Lewin comete 1+ faltas · 1.33 (2-1)
-- ❌ Nobel Mendy comete 1+ faltas · 1.28 (0-2)
-- ❌ Wolves ve más de 1,5 tarjetas · 1.50 (4-1)
-- ✅ Tyler Adams comete 1+ faltas · 1.28 (0-2)
-- ❌ Tatsuhiro Sakamoto comete 1+ faltas · 1.28 (3-1)
-- ❌ Evanilson comete 1+ faltas · 1.44 (0-2)
-- ✅ Adrien Truffert comete 1+ faltas · 1.40 (0-2)
-- ❌ Hull City hace más de 2,5 córners · 1.57 (0-2)
-- ✅ Willem II marca · 1.62 (1-0)
-- ❌ Ambos marcan en Willem II–Feyenoord · 1.80 (1-0)
-- ✅ Más de 4,5 córners en la 1ª parte en Frosinone–Inter · 1.75 (4-4)
-- ✅ Fares Chaibi: 2+ tiros · 1.40 (2-1)
-- ✅ Gana el Villarreal · 2.05 (3-1)
-- ✅ Robin Koch comete 1+ faltas · 1.80 (2-1)
-- ❌ Niclas Fullkrug comete 1+ faltas · 1.25 (2-1)
-- ❌ Elias Baum comete 1+ faltas · 1.36 (2-1)
-- ❌ Eintracht Frankfurt ve más de 1,5 tarjetas · 1.53 (2-1)
-- ❌ Oumar Ngom comete 1+ faltas · 1.25 (0-1)
-- ✅ PEC Zwolle hace más de 4,5 córners · 1.73 (0-0)
-- ✅ Más de 9,5 córners en Fortuna Sittard–PEC Zwolle · 1.67 (0-0)
-- ✅ Celta Vigo marca · 1.73 (4-1)
 

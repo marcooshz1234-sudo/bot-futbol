@@ -1,13 +1,13 @@
 # Real Sociedad W – Atletico Madrid W
 **Liga F** · Regular Season - 14 · 13/12/2026 12:00 (hora España) · Instalaciones de Zubieta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 13:23_
+_Actualizadas: 12/12 20:12_
 
 - **1X2:** 1 **2.90**  ·  X **3.30**  ·  2 **2.10**
-- **Doble oportunidad:** 1X **1.62**  ·  12 **1.25**  ·  X2 **1.30**
+- **Doble oportunidad:** 1X **1.60**  ·  12 **1.25**  ·  X2 **1.30**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 1,5: más **1.25** · menos **3.75**
@@ -21,12 +21,12 @@ _Actualizadas: 12/12 13:23_
     - 2,5: más **5.50** · menos **1.12**
 - **Goles del local:**
     - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **6.00** · menos **1.11**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **5.50** · menos **1.12**
 - **Goles del visitante:**
     - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.00** · menos **1.73**
-    - 2,5: más **4.00** · menos **1.22**
+    - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **8.50** · menos **1.05**
 - **1X2 descanso:** 1 **3.40**  ·  X **2.25**  ·  2 **2.62**
 - **Goals Over/Under - Second Half:**
@@ -39,7 +39,7 @@ _Actualizadas: 12/12 13:23_
 - **To Win Either Half:** 1 **2.00**  ·  2 **1.62**
 - **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **3.25**
 - **Win Both Halves:** 1 **11.00**  ·  2 **7.00**
-- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **4.00**  ·  Home/No **6.00**  ·  Draw/No **12.00**  ·  Away/No **3.75**
+- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **4.33**  ·  Home/No **6.00**  ·  Draw/No **12.00**  ·  Away/No **4.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.60**
 
 ## Estadísticas de equipo

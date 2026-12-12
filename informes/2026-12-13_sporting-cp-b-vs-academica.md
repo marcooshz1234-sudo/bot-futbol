@@ -1,10 +1,10 @@
 # Sporting CP B – Academica
 **Segunda Liga** · Regular Season - 14 · 13/12/2026 12:00 (hora España) · CGD Stadium Aurelio Pereira
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 13:25._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 20:17._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 13:23_
+_Actualizadas: 12/12 20:12_
 
 - **1X2:** 1 **1.95**  ·  X **3.20**  ·  2 **3.60**
 - **Doble oportunidad:** 1X **1.25**  ·  12 **1.33**  ·  X2 **1.73**
