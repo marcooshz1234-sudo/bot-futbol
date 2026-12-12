@@ -31105,9 +31105,9 @@
       "1552851|To Win Either Half|Home"
     ],
     "cuotas": [
-      1.5,
+      1.53,
       1.83,
-      1.62,
+      1.44,
       1.67
     ],
     "solo_redes": true,
@@ -31127,7 +31127,8 @@
     "cuota_bet365": 8.4,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-12T17:54"
   },
   {
     "id": "2026-12-12-loca-th-1940-x50",

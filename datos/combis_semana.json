@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-12",
- "generado": "2026-12-12T17:23+01:00",
+ "generado": "2026-12-12T17:53+01:00",
  "rango": [
   "2026-12-12",
   "2026-12-15"
@@ -1052,36 +1052,6 @@
    "cuota": 2.14
   },
   {
-   "equipo": "Lecce",
-   "liga": "Serie A",
-   "partido": "Lecce–Sassuolo",
-   "hora": "2026-12-12T18:00",
-   "logo": "https://media.api-sports.io/football/teams/867.png",
-   "patas": [
-    {
-     "sel": "1550233|Home Corners Over/Under|Over 4.5",
-     "texto": "Lecce: más de 4,5 córners",
-     "cuota": 1.67,
-     "p": 0.787,
-     "dato": "Lecce saca 6,2 córners y el rival concede 7,0",
-     "nota": 0.9106888767618428,
-     "partido": "Lecce–Sassuolo",
-     "hora": "2026-12-12T18:00"
-    },
-    {
-     "sel": "1550233|Shots.1x2|Home",
-     "texto": "Lecce remata más que el rival",
-     "cuota": 1.53,
-     "p": 0.74,
-     "dato": "16,9 remates de Lecce contra 12,9 del rival",
-     "nota": 0.7996325397817908,
-     "partido": "Lecce–Sassuolo",
-     "hora": "2026-12-12T18:00"
-    }
-   ],
-   "cuota": 2.56
-  },
-  {
    "equipo": "Inter",
    "liga": "Serie A",
    "partido": "Inter–Torino",
@@ -1592,19 +1562,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550233|Home Corners Over/Under|Over 4.5",
-     "texto": "Lecce: más de 4,5 córners",
-     "cuota": 1.67,
-     "p": 0.787,
-     "dato": "Lecce saca 6,2 córners y el rival concede 7,0",
-     "nota": 0.9106888767618428,
-     "partido": "Lecce–Sassuolo",
-     "hora": "2026-12-12T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/867.png",
-     "logo_v": "https://media.api-sports.io/football/teams/488.png"
-    },
-    {
      "sel": "1570489|Home Corners Over/Under|Over 2.5",
      "texto": "Malaga: más de 2,5 córners",
      "cuota": 1.67,
@@ -1732,31 +1689,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 92.16,
-   "prob": 0.067
+   "cuota": 55.19,
+   "prob": 0.085
   },
   {
    "patas": [
     {
-     "sel": "1550233|Shots.1x2|Home",
-     "texto": "Lecce remata más que el rival",
-     "cuota": 1.53,
-     "p": 0.74,
-     "dato": "16,9 remates de Lecce contra 12,9 del rival",
-     "nota": 0.7996325397817908,
-     "partido": "Lecce–Sassuolo",
-     "hora": "2026-12-12T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/867.png",
-     "logo_v": "https://media.api-sports.io/football/teams/488.png"
-    },
-    {
-     "sel": "1570489|Player Fouls Committed|Izan Merino - 1",
-     "texto": "Izan Merino: comete 1+ falta",
-     "cuota": 1.53,
+     "sel": "1570489|Player Fouls Committed|David Larrubia - 1",
+     "texto": "David Larrubia: comete 1+ falta",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,24 por 90' (1-2-1-1-1-0)",
-     "nota": 0.9060000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,88 por 90' (0-3-1-3-2-1)",
+     "nota": 0.864,
      "equipo": "Malaga",
      "lado": "L",
      "partido": "Malaga–Barcelona",
@@ -1793,6 +1737,21 @@
      "logo_l": "https://media.api-sports.io/football/teams/163.png",
      "logo_v": "https://media.api-sports.io/football/teams/169.png",
      "solo_todo": true
+    },
+    {
+     "sel": "1570489|Home Player Shots|Carlos Dotor - 1",
+     "texto": "Carlos Dotor: 1+ remate",
+     "cuota": 1.44,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,46 por 90' (1-0-2-1-3-1)",
+     "nota": 0.864,
+     "equipo": "Malaga",
+     "lado": "L",
+     "partido": "Malaga–Barcelona",
+     "hora": "2026-12-12T18:30",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/535.png",
+     "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
      "sel": "1552848|Home Player Shots|Raphael Le Guen - 1",
@@ -1853,6 +1812,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/1298.png"
     },
     {
+     "sel": "1552848|ShotOnTarget 1x2|Home",
+     "texto": "Stade Brestois 29 remata más a puerta",
+     "cuota": 1.44,
+     "p": 0.781,
+     "dato": "5,7 remates a puerta de Stade Brestois 29 contra 2,9 del rival",
+     "nota": 0.8308318393181292,
+     "partido": "Stade Brestois 29–Estac Troyes",
+     "hora": "2026-12-12T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/106.png",
+     "logo_v": "https://media.api-sports.io/football/teams/110.png"
+    },
+    {
      "sel": "1570484|Home Player Shots|Marc Bartra - 1",
      "texto": "Marc Bartra: 1+ remate",
      "cuota": 1.4,
@@ -1868,8 +1840,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 30.57,
-   "prob": 0.1,
+   "cuota": 38.99,
+   "prob": 0.085,
    "clave": "dia-2026-12-12-a",
    "titulo": "📅 La del sábado · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -1923,18 +1895,6 @@
   },
   {
    "patas": [
-    {
-     "sel": "1550233|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Lecce–Sassuolo)",
-     "cuota": 1.62,
-     "p": 0.633,
-     "dato": "marcan los dos en el 67% y el 75% de sus partidos",
-     "partido": "Lecce–Sassuolo",
-     "hora": "2026-12-12T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/867.png",
-     "logo_v": "https://media.api-sports.io/football/teams/488.png"
-    },
     {
      "sel": "1575249|Both Teams Score|Yes",
      "texto": "Ambos marcan (Borussia Mönchengladbach–Eintracht Frankfurt)",
@@ -1994,10 +1954,22 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/77.png",
      "logo_v": "https://media.api-sports.io/football/teams/95.png"
+    },
+    {
+     "sel": "1570484|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Real Betis–Racing Santander)",
+     "cuota": 1.4,
+     "p": 0.61,
+     "dato": "marcan los dos en el 40% y el 56% de sus partidos",
+     "partido": "Real Betis–Racing Santander",
+     "hora": "2026-12-12T21:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/543.png",
+     "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 12.86,
-   "prob": 0.077,
+   "cuota": 11.11,
+   "prob": 0.074,
    "clave": "tema-2026-12-12-btts",
    "titulo": "⚽⚽ Ambos marcan · sábado",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -2009,20 +1981,6 @@
    "expl": "Una pata de cada partido del sábado 12 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1550233|Home Team Total Cards|Over 1.5",
-     "texto": "Lecce ve 2 o más tarjetas",
-     "cuota": 1.62,
-     "p": 0.58,
-     "dato": "1,9 tarjetas de media para Lecce en este cruce",
-     "nota": 0.58,
-     "partido": "Lecce–Sassuolo",
-     "hora": "2026-12-12T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/867.png",
-     "logo_v": "https://media.api-sports.io/football/teams/488.png",
-     "solo_todo": true
-    },
     {
      "sel": "1557515|Player Fouls Committed|Marc Guehi - 1",
      "texto": "Marc Guehi: comete 1+ falta",
@@ -2153,8 +2111,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 55.76,
-   "prob": 0.043
+   "cuota": 34.42,
+   "prob": 0.074
   },
   {
    "clave": "todo-2026-12-12-3",
@@ -2162,21 +2120,6 @@
    "expl": "Una pata de cada partido del sábado 12 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1550233|Away Player Shots|Darryl Bakola - 1",
-     "texto": "Darryl Bakola: 1+ remate",
-     "cuota": 1.62,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,02 por 90' (2-1-0-1-1-1)",
-     "nota": 0.9240000000000002,
-     "equipo": "Sassuolo",
-     "lado": "V",
-     "partido": "Lecce–Sassuolo",
-     "hora": "2026-12-12T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/867.png",
-     "logo_v": "https://media.api-sports.io/football/teams/488.png"
-    },
     {
      "sel": "1557515|Player Fouls Committed|Ruben Dias - 1",
      "texto": "Ruben Dias: comete 1+ falta",
@@ -2304,8 +2247,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/4665.png"
     }
    ],
-   "cuota": 84.96,
-   "prob": 0.04
+   "cuota": 52.45,
+   "prob": 0.05
   },
   {
    "clave": "todo-2026-12-13",
