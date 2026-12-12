@@ -31145,7 +31145,7 @@
     "cuotas": [
       1.57,
       1.5,
-      1.67,
+      1.62,
       1.8,
       1.53,
       1.57,
@@ -31161,7 +31161,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-12T02:43"
   },
   {
     "id": "2026-12-12-loca-th-0400-hora",
