@@ -1,11 +1,5 @@
 {
  "avisados": [
-  "clave|2026-12-02-loca-th-0600-x500|1570555|Home Player Shots|Lamine Yamal - 5|Fermín",
-  "clave|2026-12-02-loca-th-0800-reto|1557489|To Win Either Half|Home|Thiago",
-  "clave|2026-12-02-loca-th-0800-reto|1570555|Anytime Goal Scorer|Lamine Yamal|Fermín",
-  "clave|2026-12-02-loca-th-0900-tiros|1570555|Home Player Shots|Lamine Yamal - 4|Fermín",
-  "clave|2026-12-02-loca-th-0900-tiros|1570555|Home Player Shots|Lamine Yamal - 5|Fermín",
-  "clave|2026-12-02-loca-th-1000-duelo|1557495|Home Player Shots|Joe Willock - 2|Nico González",
   "clave|2026-12-02-loca-th-1100-x100|1557495|Home Player Shots|Dan Burn - 1|Nico González",
   "clave|2026-12-02-loca-th-1130-hora|1557492|Away Player Shots|James McAtee - 2|D. Ndoye",
   "clave|2026-12-02-loca-th-1200-x50|1557489|Away Player Shots|Noni Madueke - 2|Declan Rice",
@@ -451,6 +445,7 @@
   "clave|2026-12-12-loca-th-noche-2330-escudos|1570492|Away Player Shots|Jorge De Frutos - 2|Jorge de Frutos",
   "clave|2026-12-12-loca-th-noche-2330-escudos|1570492|Home Player Shots|Pape Gueye - 2|Ayoze Pérez",
   "clave|2026-12-12-pick-tip-5|1570492|Total - Home|Over 1.5|Ayoze Pérez",
+  "clave|2026-12-13-combi-tres|1550235|Total - Home|Over 0.5|V. Sierro",
   "clave|2026-12-13-combi-tres|1575252|Shots.1x2|Home|Lee Jae-Sung",
   "clave|2026-12-13-ganadores-laliga|1570483|Match Winner|Home|J. Álvarez",
   "clave|2026-12-13-ganadores-laliga|1570483|Match Winner|Home|Álex Baena",
@@ -461,6 +456,7 @@
   "clave|2026-12-13-ganadores-premier|1557509|Match Winner|Away|Alysson Edward",
   "clave|2026-12-13-ganadores-premier|1557509|Match Winner|Away|João Gomes",
   "clave|2026-12-13-ganadores-resto|1550230|Match Winner|Home|M. Thuram",
+  "clave|2026-12-13-ganadores-resto|1550235|Match Winner|Away|A. Njie",
   "clave|2026-12-13-ganadores-resto|1575248|Match Winner|Away|J. Kimmich",
   "clave|2026-12-13-ganadores-resto|1575248|Match Winner|Away|M. Olise",
   "clave|2026-12-13-loca-th-0100-duelo|1552853|Away Player Shots|Matthis Abline - 3|Vanderson",
@@ -477,8 +473,12 @@
   "clave|2026-12-13-loca-th-1240-escudos|1575252|Away Player Shots|Igor Matanovic - 3|V. Grifo",
   "clave|2026-12-13-loca-th-1300-escudos|1552853|Away Player Shots|Matthis Abline - 3|Vanderson",
   "clave|2026-12-13-loca-th-1300-escudos|1552853|To Win Either Half|Away|Vanderson",
+  "clave|2026-12-13-loca-th-1400-escudos|1550235|Home Player Shots|Enrico Del Prato - 1|V. Sierro",
+  "clave|2026-12-13-loca-th-1400-escudos|1550235|Total - Home|Over 0.5|V. Sierro",
   "clave|2026-12-13-loca-th-1500-x100|1575248|Home Player Shots|Fisnik Asllani - 3|T. Lemperle",
   "clave|2026-12-13-loca-th-1640-x1000|1552853|Anytime Goal Scorer|Folarin Balogun|Vanderson",
+  "clave|2026-12-13-loca-th-1720-x100|1550235|Home Player Shots|Enrico Del Prato - 1|V. Sierro",
+  "clave|2026-12-13-loca-th-noche-2100-x100|1550235|Total - Home|Over 0.5|V. Sierro",
   "clave|2026-12-13-loca-th-noche-2200-duelo|1552853|Away Player Shots|Matthis Abline - 3|Vanderson",
   "clave|2026-12-13-loca-th-noche-2230-x50|1557507|Total - Away|Over 0.5|A. Adli",
   "clave|2026-12-13-loca-th-noche-2230-x50|1557516|Total - Home|Over 0.5|E. Le Fée",
@@ -6377,13 +6377,151 @@
    }
   },
   "1550235": {
-   "hora": "2026-12-13T17:21:01.824828+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-13T17:31:56.526895+01:00",
+   "xi": [
+    "G. Daffara",
+    "E. Del Prato",
+    "M. Troilo",
+    "A. N&apos;Diaye",
+    "E. Valeri",
+    "Adrián Bernabé",
+    "H. Nicolussi",
+    "M. Keita",
+    "M. Frigan",
+    "N. Elphege",
+    "P. Almqvist",
+    "David de Gea",
+    "Álex Jiménez",
+    "R. Drăgușin",
+    "L. Ranieri",
+    "João Mário",
+    "C. Ndour",
+    "C. Inao OulaÃ¯",
+    "M. Brescianini",
+    "Franco Mastantuono",
+    "A. Atta",
+    "Mateo Pellegrino"
+   ],
+   "banquillo": [
+    "E. Touré",
+    "V. Sierro",
+    "D. Romero",
+    "C. Ordoñez",
+    "S. Lontani",
+    "Abdou Konate",
+    "S. Ghidotti",
+    "D. Drobnic",
+    "Ousmane Diallo",
+    "B. Cremaschi",
+    "E. Corvi",
+    "F. Carboni",
+    "S. Britschgi",
+    "Viery",
+    "A. Njie",
+    "L. Lezzerini",
+    "W. Gnonto",
+    "N. Fagioli",
+    "Dodô",
+    "O. Christensen",
+    "Beto"
+   ],
+   "equipos": {
+    "523": [
+     {
+      "n": "G. Daffara",
+      "pos": "G"
+     },
+     {
+      "n": "E. Del Prato",
+      "pos": "D"
+     },
+     {
+      "n": "M. Troilo",
+      "pos": "D"
+     },
+     {
+      "n": "A. N&apos;Diaye",
+      "pos": "D"
+     },
+     {
+      "n": "E. Valeri",
+      "pos": "D"
+     },
+     {
+      "n": "Adrián Bernabé",
+      "pos": "M"
+     },
+     {
+      "n": "H. Nicolussi",
+      "pos": "M"
+     },
+     {
+      "n": "M. Keita",
+      "pos": "M"
+     },
+     {
+      "n": "M. Frigan",
+      "pos": "F"
+     },
+     {
+      "n": "N. Elphege",
+      "pos": "F"
+     },
+     {
+      "n": "P. Almqvist",
+      "pos": "F"
+     }
+    ],
+    "502": [
+     {
+      "n": "David de Gea",
+      "pos": "G"
+     },
+     {
+      "n": "Álex Jiménez",
+      "pos": "D"
+     },
+     {
+      "n": "R. Drăgușin",
+      "pos": "D"
+     },
+     {
+      "n": "L. Ranieri",
+      "pos": "D"
+     },
+     {
+      "n": "João Mário",
+      "pos": "D"
+     },
+     {
+      "n": "C. Ndour",
+      "pos": "M"
+     },
+     {
+      "n": "C. Inao OulaÃ¯",
+      "pos": "M"
+     },
+     {
+      "n": "M. Brescianini",
+      "pos": "M"
+     },
+     {
+      "n": "Franco Mastantuono",
+      "pos": "M"
+     },
+     {
+      "n": "A. Atta",
+      "pos": "M"
+     },
+     {
+      "n": "Mateo Pellegrino",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570491": {
-   "hora": "2026-12-13T17:21:01.824828+01:00",
+   "hora": "2026-12-13T17:31:56.526895+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}

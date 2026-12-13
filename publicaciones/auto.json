@@ -32521,7 +32521,7 @@
       2.6,
       1.67,
       1.67,
-      2.5
+      2.62
     ],
     "solo_en": [
       "threads"
@@ -32532,7 +32532,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-13T17:31"
   },
   {
     "id": "2026-12-13-estrella-1557510",

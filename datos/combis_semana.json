@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-13",
- "generado": "2026-12-13T17:02+01:00",
+ "generado": "2026-12-13T17:32+01:00",
  "rango": [
   "2026-12-13",
   "2026-12-16"
@@ -493,21 +493,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550235|Player Fouls Committed|Radu Dragusin - 1",
-     "texto": "Radu Dragusin: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,50 por 90' (2-1-1-2-1-2)",
-     "nota": 1.0015999999999998,
-     "equipo": "Fiorentina",
-     "lado": "V",
-     "partido": "Parma–Fiorentina",
-     "hora": "2026-12-13T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/523.png",
-     "logo_v": "https://media.api-sports.io/football/teams/502.png"
-    },
-    {
      "sel": "1570491|Away Player Shots|Martin Satriano - 2",
      "texto": "Martin Satriano: 2+ remates",
      "cuota": 1.53,
@@ -523,12 +508,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
-     "sel": "1575255|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.4,
-     "p": 0.776,
-     "dato": "más de 2,5 goles en el 83% y el 80% de sus partidos",
-     "nota": 0.7987405029250737,
+     "sel": "1575255|Player Fouls Committed|Malik Tillman - 1",
+     "texto": "Malik Tillman: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 1,27 por 90' (1-1-1-1)",
+     "nota": 1.0015999999999998,
+     "equipo": "Bayer Leverkusen",
+     "lado": "V",
      "partido": "Werder Bremen–Bayer Leverkusen",
      "hora": "2026-12-13T19:30",
      "liga": "Bundesliga",
@@ -594,35 +581,35 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 19.59,
-   "prob": 0.242
+   "cuota": 13.99,
+   "prob": 0.312
   },
   {
    "patas": [
     {
-     "sel": "1550235|Player Fouls Committed|Radu Dragusin - 1",
-     "texto": "Radu Dragusin: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,50 por 90' (2-1-1-2-1-2)",
-     "nota": 1.0015999999999998,
-     "equipo": "Fiorentina",
-     "lado": "V",
-     "partido": "Parma–Fiorentina",
-     "hora": "2026-12-13T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/523.png",
-     "logo_v": "https://media.api-sports.io/football/teams/502.png"
+     "sel": "1570491|Player Fouls Committed|Jon Aramburu - 2",
+     "texto": "Jon Aramburu: comete 2+ faltas",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,83 por 90' (5-8-3-4-2-1)",
+     "nota": 0.84,
+     "equipo": "Real Sociedad",
+     "lado": "L",
+     "partido": "Real Sociedad–Getafe",
+     "hora": "2026-12-13T18:30",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/548.png",
+     "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
-     "sel": "1570491|Away Player Shots|Martin Satriano - 2",
-     "texto": "Martin Satriano: 2+ remates",
-     "cuota": 1.53,
+     "sel": "1570491|Goalkeeper Saves|Alejandro Remiro - 2",
+     "texto": "Alejandro Remiro: 2+ paradas",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,46 por 90' (2-2-3-1-3-3)",
-     "nota": 0.9060000000000001,
-     "equipo": "Getafe",
-     "lado": "V",
+     "dato": "cumple 5/6 siendo titular · 3,00 por 90' (1-3-3-3-4-4)",
+     "nota": 0.84,
+     "equipo": "Real Sociedad",
+     "lado": "L",
      "partido": "Real Sociedad–Getafe",
      "hora": "2026-12-13T18:30",
      "liga": "LaLiga",
@@ -733,10 +720,25 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/541.png",
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
+    },
+    {
+     "sel": "1570490|Player Fouls Committed|Dean Huijsen - 1",
+     "texto": "Dean Huijsen: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
+     "nota": 0.84,
+     "equipo": "Real Madrid",
+     "lado": "L",
+     "partido": "Real Madrid–Osasuna",
+     "hora": "2026-12-13T21:00",
+     "liga": "LaLiga",
+     "logo_l": "https://media.api-sports.io/football/teams/541.png",
+     "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 31.37,
-   "prob": 0.216,
+   "cuota": 39.07,
+   "prob": 0.157,
    "clave": "dia-2026-12-13-a",
    "titulo": "📅 La del domingo · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -748,21 +750,6 @@
    "expl": "Una pata de cada partido del domingo 13 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1550235|Player Fouls Committed|Radu Dragusin - 1",
-     "texto": "Radu Dragusin: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,50 por 90' (2-1-1-2-1-2)",
-     "nota": 1.0015999999999998,
-     "equipo": "Fiorentina",
-     "lado": "V",
-     "partido": "Parma–Fiorentina",
-     "hora": "2026-12-13T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/523.png",
-     "logo_v": "https://media.api-sports.io/football/teams/502.png"
-    },
     {
      "sel": "1570491|Away Player Shots|Ivan Azon - 2",
      "texto": "Ivan Azon: 2+ remates",
@@ -779,18 +766,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
-     "sel": "1575255|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Werder Bremen–Bayer Leverkusen)",
-     "cuota": 1.36,
-     "p": 0.676,
-     "dato": "marcan los dos en el 67% y el 50% de sus partidos",
-     "nota": 0.676,
+     "sel": "1575255|Player Fouls Committed|Marco Friedl - 1",
+     "texto": "Marco Friedl: comete 1+ falta",
+     "cuota": 1.57,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,83 por 90' (2-1-2-3-2-1)",
+     "nota": 1.0568000000000002,
+     "equipo": "Werder Bremen",
+     "lado": "L",
      "partido": "Werder Bremen–Bayer Leverkusen",
      "hora": "2026-12-13T19:30",
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/162.png",
-     "logo_v": "https://media.api-sports.io/football/teams/168.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/168.png"
     },
     {
      "sel": "1557510|Player Fouls Committed|Bruno Fernandes - 1",
@@ -851,8 +839,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 19.21,
-   "prob": 0.16
+   "cuota": 15.4,
+   "prob": 0.236
   },
   {
    "clave": "todo-2026-12-13-3",
@@ -861,29 +849,14 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1550235|Player Fouls Committed|Radu Dragusin - 1",
-     "texto": "Radu Dragusin: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,50 por 90' (2-1-1-2-1-2)",
-     "nota": 1.0015999999999998,
-     "equipo": "Fiorentina",
-     "lado": "V",
-     "partido": "Parma–Fiorentina",
-     "hora": "2026-12-13T18:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/523.png",
-     "logo_v": "https://media.api-sports.io/football/teams/502.png"
-    },
-    {
-     "sel": "1570491|Goalkeeper Saves|David Soria - 3",
-     "texto": "David Soria: 3+ paradas",
-     "cuota": 1.8,
+     "sel": "1570491|Player Fouls Committed|Jon Aramburu - 2",
+     "texto": "Jon Aramburu: comete 2+ faltas",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,83 por 90' (5-7-5-3-0-3)",
-     "nota": 0.96,
-     "equipo": "Getafe",
-     "lado": "V",
+     "dato": "cumple 5/6 siendo titular · 3,83 por 90' (5-8-3-4-2-1)",
+     "nota": 0.84,
+     "equipo": "Real Sociedad",
+     "lado": "L",
      "partido": "Real Sociedad–Getafe",
      "hora": "2026-12-13T18:30",
      "liga": "LaLiga",
@@ -891,14 +864,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
-     "sel": "1575255|Player Fouls Committed|Malik Tillman - 1",
-     "texto": "Malik Tillman: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,27 por 90' (1-1-1-1)",
-     "nota": 1.0015999999999998,
-     "equipo": "Bayer Leverkusen",
-     "lado": "V",
+     "sel": "1575255|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.4,
+     "p": 0.776,
+     "dato": "más de 2,5 goles en el 83% y el 80% de sus partidos",
+     "nota": 0.7987405029250737,
      "partido": "Werder Bremen–Bayer Leverkusen",
      "hora": "2026-12-13T19:30",
      "liga": "Bundesliga",
@@ -965,7 +936,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 24.72,
+   "cuota": 12.98,
    "prob": 0.269
   }
  ],
