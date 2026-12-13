@@ -32057,8 +32057,8 @@
       "1557510|Both Teams Score|Yes"
     ],
     "cuotas": [
-      1.57,
-      1.75,
+      1.67,
+      1.7,
       1.44
     ],
     "solo_en": [
@@ -32070,7 +32070,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-13T13:14"
   },
   {
     "id": "2026-12-13-pick-seguro-5",
