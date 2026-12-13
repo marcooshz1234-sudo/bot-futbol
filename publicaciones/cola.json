@@ -8929,6 +8929,13 @@
       "telegram"
     ],
     "enviado": "2026-12-13T01:21",
-    "mensaje_id": 847
+    "mensaje_id": 847,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]

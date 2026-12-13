@@ -5537,14 +5537,14 @@
   },
   "2026-12-13": {
     "dia": "2026-12-13",
-    "total": 2,
+    "total": 3,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 2,
+      "pendiente": 3,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 2
+      "sin_resolver": 3
     },
     "combis": [
       {
@@ -5558,13 +5558,19 @@
         "titulo": "🤺 EL DUELO DE TIROS 🤺",
         "estado": "pendiente",
         "cuota": 2.67
+      },
+      {
+        "id": "2026-12-13-loca-th-0200-x50",
+        "titulo": "🤑💸 COMBI x30,37 🤑💸",
+        "estado": "pendiente",
+        "cuota": 30.37
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 8
+      "total": 15
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,67 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,67 · pendiente\n⏳ 🤑💸 COMBI x30,37 🤑💸 · 30,37 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 3 sin resolver"
   }
 }
