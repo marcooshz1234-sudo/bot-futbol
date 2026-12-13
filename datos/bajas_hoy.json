@@ -28430,6 +28430,12 @@
    },
    {
     "equipo": 489,
+    "jugador": "P. Estupinan",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 489,
     "jugador": "M. Gabbia",
     "tipo": "Missing Fixture",
     "motivo": "Thigh Injury"
@@ -28455,14 +28461,8 @@
    {
     "equipo": 489,
     "jugador": "P. Terracciano",
-    "tipo": "Missing Fixture",
-    "motivo": "Shoulder Injury"
-   },
-   {
-    "equipo": 489,
-    "jugador": "M. Gila",
     "tipo": "Questionable",
-    "motivo": "Knee Injury"
+    "motivo": "Shoulder Injury"
    }
   ],
   "1552854": [
@@ -28531,6 +28531,12 @@
     "jugador": "Emerson",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 81,
+    "jugador": "P. Hojbjerg",
+    "tipo": "Missing Fixture",
+    "motivo": "Back Injury"
    }
   ],
   "1570068": [],
@@ -28570,17 +28576,11 @@
     "jugador": "M. Gomez",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 727,
-    "jugador": "R. Yeboah",
-    "tipo": "Missing Fixture",
-    "motivo": "Knee Injury"
    }
   ],
   "1575567": []
  },
- "ultima": "2026-12-13T02:49:35.019500+01:00",
+ "ultima": "2026-12-13T03:25:57.068277+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
