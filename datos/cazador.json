@@ -85,21 +85,9 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [
-  {
-   "local": "Rapid",
-   "visitante": "Uta Arad",
-   "inicio": "2026-12-13T19:30",
-   "texto": "Rapid marca 2 o más",
-   "cuota": 1.8,
-   "justa": 1.78,
-   "ev": 0.014,
-   "fuente": "Pinnacle",
-   "edad_h": 0.3
-  }
- ],
+ "top": [],
  "ultima": {
-  "hora": "2026-12-13T18:20",
+  "hora": "2026-12-13T18:47",
   "revisadas": 0,
   "mejor": null
  },
