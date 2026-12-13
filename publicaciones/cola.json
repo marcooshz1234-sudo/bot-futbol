@@ -9285,14 +9285,11 @@
     "foto": "publicaciones/media/2026-12-13-pick-claude-madrid-ambas.jpg",
     "origen": "claude",
     "directo": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
     "pedida": true,
     "forzar": true,
     "fuera_ok": true,
     "prob_estimada": 0.55,
-    "nota": "13/12 18:35 Marcos: «mete la de marca en ambas partes» (captura bet365 @1,50, sin el dinero)"
+    "nota": "13/12 18:35 Marcos: «mete la de marca en ambas partes» (captura bet365 @1,50, sin el dinero) · 18:36 «súbela a todos lados»",
+    "facebook": "texto"
   }
 ]
