@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 11:48",
+ "actualizado": "2026-12-13 11:58",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -58,9 +58,9 @@
  "total_hoy": 1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "11:55",
+  "hora": "12:15",
   "dia": "2026-12-13",
-  "titulo": "Hoy hay partidazo lazio as roma"
+  "titulo": "Pick de hoy, con datos detrás"
  },
  "ayer": {
   "aciertos": 16,
@@ -384,8 +384,13 @@
   }
  },
  "tipos_instagram": {
+  "Combi de partido (reel)": {
+   "posts": 7,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
-   "posts": 38,
+   "posts": 37,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -401,11 +406,6 @@
   },
   "Otros": {
    "posts": 2,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Combi de partido (reel)": {
-   "posts": 6,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
