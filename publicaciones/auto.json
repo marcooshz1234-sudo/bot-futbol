@@ -32584,7 +32584,7 @@
       2.5,
       3.25,
       1.4,
-      3.0
+      3.1
     ],
     "solo_en": [
       "threads"
@@ -32596,7 +32596,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": true,
-    "cuotas_revisadas": "2026-12-13T18:16"
+    "cuotas_revisadas": "2026-12-13T19:33"
   },
   {
     "id": "2026-12-13-loca-th-2000-x500",
@@ -32646,7 +32646,7 @@
       3.1,
       1.73,
       1.4,
-      3.0
+      3.1
     ],
     "solo_en": [
       "threads"
@@ -32658,7 +32658,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-13T18:52"
+    "cuotas_revisadas": "2026-12-13T19:33"
   },
   {
     "id": "2026-12-14-pick-seguro",
