@@ -5,5 +5,12 @@
   "campo": "a_puerta",
   "valor": 1,
   "nota": "08/11 Marcos: bet365 le quitó un tiro a puerta"
+ },
+ {
+  "partido": 1575255,
+  "jugador": "Jarell Quansah",
+  "campo": "tiros",
+  "valor": 1,
+  "nota": "13/12 Marcos (captura): tiro bloqueado al 7', bet365 lo cuenta; la fuente daba 0"
  }
 ]
