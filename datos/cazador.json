@@ -87,17 +87,6 @@
  },
  "top": [
   {
-   "local": "Arzignano Valchiampo",
-   "visitante": "Dolomiti Bellunesi",
-   "inicio": "2026-12-13T14:30",
-   "texto": "Ambos marcan en Arzignano Valchiampo–Dolomiti Bellunesi",
-   "cuota": 2.0,
-   "justa": 2.01,
-   "ev": -0.005,
-   "fuente": "las otras casas",
-   "edad_h": 0.0
-  },
-  {
    "local": "Granada",
    "visitante": "Athletic Club W",
    "inicio": "2026-12-13T12:00",
@@ -106,22 +95,11 @@
    "justa": 2.03,
    "ev": -0.013,
    "fuente": "las otras casas",
-   "edad_h": 0.3
-  },
-  {
-   "local": "Arzignano Valchiampo",
-   "visitante": "Dolomiti Bellunesi",
-   "inicio": "2026-12-13T14:30",
-   "texto": "Dolomiti Bellunesi marca",
-   "cuota": 1.67,
-   "justa": 1.7,
-   "ev": -0.017,
-   "fuente": "Pinnacle",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-13T05:22",
+  "hora": "2026-12-13T05:50",
   "revisadas": 0,
   "mejor": null
  },
