@@ -31516,7 +31516,7 @@
       "1570490|Match Winner|Home"
     ],
     "cuotas": [
-      1.33,
+      1.38,
       2.15,
       1.55,
       1.11
@@ -31559,7 +31559,8 @@
         }
       ],
       "lema": "¿TODO VERDE HOY?"
-    }
+    },
+    "cuotas_revisadas": "2026-12-13T07:31"
   },
   {
     "id": "2026-12-13-loca-th-0920-escudos",
