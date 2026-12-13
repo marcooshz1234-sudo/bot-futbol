@@ -9346,5 +9346,63 @@
       "threads": "ya-publicado",
       "instagram": "ya-publicado"
     }
+  },
+  {
+    "id": "2026-12-13-casi-auto-2026-12-13-loca-th-1900-x50",
+    "fecha": "2026-12-13T22:11",
+    "texto": "😱 SE NOS ESCAPÓ POR UNA 😱\n\n💎 Combi x43,60 · 5 de 6 ✅\n❌ Solo falló: Bruno Fernandes marca\n\n🔥 La próxima entra. ¿Os subís? 👇",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "casi",
+    "casi_de": "2026-12-13-loca-th-1900-x50",
+    "requiere_ok": true,
+    "solo_en": [
+      "threads"
+    ]
+  },
+  {
+    "id": "2026-12-13-verde-auto-026-12-13-loca-th-noche-2130-lista-ambos",
+    "fecha": "2026-12-13T22:11",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Ambos marcan en Lazio–AS Roma\n✅ Ambos marcan en Arsenal–Bournemouth\n✅ Ambos marcan en FSV Mainz 05–SC Freiburg\n✅ Ambos marcan en Deportivo La Coruna–Athletic Club\n✅ Ambos marcan en Rennes–Monaco\n✅ Ambos marcan en Crystal Palace–Manchester United\n\n📈 Cuota @16,34",
+    "foto": "publicaciones/media/2026-12-13-verde-auto-026-12-13-loca-th-noche-2130-lista-ambos.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-13-loca-th-noche-2130-lista-ambos",
+    "solo_en": [
+      "threads"
+    ],
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18122420765074315",
+      "threads_enlace": "18125023240749010"
+    }
+  },
+  {
+    "id": "2026-12-13-verde-auto-2026-12-13-loca-th-1440-lista-ambos",
+    "fecha": "2026-12-13T22:11",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Ambos marcan en FSV Mainz 05–SC Freiburg\n✅ Ambos marcan en Deportivo La Coruna–Athletic Club\n✅ Ambos marcan en Crystal Palace–Manchester United\n\n📈 Cuota @4,16",
+    "foto": "publicaciones/media/2026-12-13-verde-auto-2026-12-13-loca-th-1440-lista-ambos.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-13-loca-th-1440-lista-ambos",
+    "solo_en": [
+      "threads"
+    ],
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18162039040509408",
+      "threads_enlace": "18159525934528337"
+    }
   }
 ]
