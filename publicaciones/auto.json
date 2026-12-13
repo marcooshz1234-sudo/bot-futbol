@@ -32582,9 +32582,9 @@
     "cuotas": [
       1.67,
       2.5,
-      3.3,
-      1.57,
-      3.25
+      3.25,
+      1.4,
+      3.0
     ],
     "solo_en": [
       "threads"
@@ -32595,7 +32595,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-13T18:16"
   },
   {
     "id": "2026-12-13-loca-th-2000-x500",
