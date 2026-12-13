@@ -9271,5 +9271,28 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-13-pick-claude-madrid-ambas",
+    "fecha": "2026-12-13T18:35",
+    "texto": "Pick para el partido de las 21:00 ⚪\n\n🇪🇸 Real Madrid – Osasuna · 21:00\n➡️ Real Madrid marca en las dos partes @1,50\n\n🧠 Stake 3/10\n🔞 Juega con cabeza",
+    "sel": [
+      "1570490|To Score In Both Halves By Teams|Home"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "foto": "publicaciones/media/2026-12-13-pick-claude-madrid-ambas.jpg",
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "pedida": true,
+    "forzar": true,
+    "fuera_ok": true,
+    "prob_estimada": 0.55,
+    "nota": "13/12 18:35 Marcos: «mete la de marca en ambas partes» (captura bet365 @1,50, sin el dinero)"
   }
 ]
