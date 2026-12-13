@@ -33774,7 +33774,7 @@
       "1557512|Double Chance|Home/Draw"
     ],
     "cuotas": [
-      1.95,
+      1.91,
       2.75,
       1.95
     ],
@@ -33817,7 +33817,8 @@
         }
       ],
       "lema": null
-    }
+    },
+    "cuotas_revisadas": "2026-12-13T21:04"
   },
   {
     "id": "2026-12-14-loca-th-noche-2300-x500",
