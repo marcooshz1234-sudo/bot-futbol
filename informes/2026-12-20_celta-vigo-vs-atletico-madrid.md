@@ -1,10 +1,10 @@
 # Celta Vigo – Atletico Madrid
 **LaLiga** · Regular Season - 17 · 20/12/2026 16:15 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:16_
+_Actualizadas: 13/12 21:01_
 
 - **1X2:** 1 **3.80**  ·  X **3.60**  ·  2 **1.90**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.28**  ·  X2 **1.25**
@@ -51,41 +51,41 @@ _Actualizadas: 12/12 20:16_
 ## Estadísticas de equipo
 | | Celta Vigo (total) | Celta Vigo en casa | Atletico Madrid (total) | Atletico Madrid fuera |
 |---|---|---|---|---|
-| Partidos analizados | 23 | 11 | 22 | 12 |
-| Forma (últimos 5) | EDDDD | DDEDE | EDDVV | EDVVV |
-| Balance | 4V 8E 11D | 2V 3E 6D | 13V 3E 6D | 7V 2E 3D |
+| Partidos analizados | 23 | 11 | 23 | 12 |
+| Forma (últimos 5) | EDDDD | DDEDE | EEDDV | EDVVV |
+| Balance | 4V 8E 11D | 2V 3E 6D | 13V 4E 6D | 7V 2E 3D |
 | Goles a favor / partido | 1,04 | 1,18 | 1,91 | 1,75 |
-| Goles en contra / partido | 1,22 | 1,27 | 1,18 | 1,08 |
-| Goles a favor 1ª parte | 0,52 | 0,73 | 0,86 | 1,00 |
-| Goles a favor 2ª parte | 0,52 | 0,45 | 1,05 | 0,75 |
-| Goles en contra 1ª parte | 0,30 | 0,36 | 0,32 | 0,42 |
-| Goles en contra 2ª parte | 0,91 | 0,91 | 0,86 | 0,67 |
+| Goles en contra / partido | 1,22 | 1,27 | 1,22 | 1,08 |
+| Goles a favor 1ª parte | 0,52 | 0,73 | 0,91 | 1,00 |
+| Goles a favor 2ª parte | 0,52 | 0,45 | 1,00 | 0,75 |
+| Goles en contra 1ª parte | 0,30 | 0,36 | 0,39 | 0,42 |
+| Goles en contra 2ª parte | 0,91 | 0,91 | 0,83 | 0,67 |
 | Más de 1,5 goles | 70% | 82% | 91% | 92% |
-| Más de 2,5 goles | 52% | 64% | 59% | 67% |
-| Más de 3,5 goles | 13% | 9% | 23% | 17% |
-| Ambos marcan | 52% | 64% | 50% | 58% |
-| Portería a cero | 30% | 27% | 41% | 33% |
+| Más de 2,5 goles | 52% | 64% | 61% | 67% |
+| Más de 3,5 goles | 13% | 9% | 26% | 17% |
+| Ambos marcan | 52% | 64% | 52% | 58% |
+| Portería a cero | 30% | 27% | 39% | 33% |
 | Se queda sin marcar | 39% | 27% | 9% | 8% |
-| xG a favor | 1,24 | 1,37 | 1,71 | 1,57 |
+| xG a favor | 1,24 | 1,37 | 1,67 | 1,57 |
 | xG en contra | 1,40 | 1,36 | 1,24 | 1,15 |
-| Tiros / partido | 12,3 | 12,4 | 15,1 | 14,2 |
-| Tiros a puerta / partido | 3,8 | 4,3 | 5,7 | 5,3 |
-| Tiros recibidos | 13,1 | 13,3 | 12,0 | 12,7 |
-| Tiros a puerta recibidos | 4,4 | 4,3 | 3,9 | 3,8 |
-| Posesión media % | 51 | 52 | 54 | 55 |
-| Córners a favor | 4,3 | 4,0 | 5,2 | 5,5 |
+| Tiros / partido | 12,3 | 12,4 | 15,0 | 14,2 |
+| Tiros a puerta / partido | 3,8 | 4,3 | 5,6 | 5,3 |
+| Tiros recibidos | 13,1 | 13,3 | 11,7 | 12,7 |
+| Tiros a puerta recibidos | 4,4 | 4,3 | 3,8 | 3,8 |
+| Posesión media % | 51 | 52 | 55 | 55 |
+| Córners a favor | 4,3 | 4,0 | 5,1 | 5,5 |
 | Córners en contra | 3,9 | 3,8 | 3,6 | 4,7 |
-| Córners a favor 1ª parte | 1,6 | 1,3 | 2,5 | 2,5 |
-| Córners a favor 2ª parte | 2,7 | 2,7 | 2,8 | 3,0 |
-| Córners totales del partido | 8,2 | 7,8 | 8,9 | 10,2 |
-| Córners totales 1ª parte | 3,4 | 2,9 | 4,2 | 4,7 |
-| Córners totales 2ª parte | 4,8 | 4,9 | 4,7 | 5,5 |
-| Más de 8,5 córners | 36% | 36% | 41% | 67% |
-| Más de 9,5 córners | 32% | 27% | 36% | 58% |
-| Más de 10,5 córners | 27% | 27% | 32% | 50% |
-| Faltas cometidas | 12,5 | 11,6 | 11,3 | 10,4 |
+| Córners a favor 1ª parte | 1,6 | 1,3 | 2,4 | 2,5 |
+| Córners a favor 2ª parte | 2,7 | 2,7 | 2,7 | 3,0 |
+| Córners totales del partido | 8,2 | 7,8 | 8,7 | 10,2 |
+| Córners totales 1ª parte | 3,4 | 2,9 | 4,1 | 4,7 |
+| Córners totales 2ª parte | 4,8 | 4,9 | 4,6 | 5,5 |
+| Más de 8,5 córners | 36% | 36% | 39% | 67% |
+| Más de 9,5 córners | 32% | 27% | 35% | 58% |
+| Más de 10,5 córners | 27% | 27% | 30% | 50% |
+| Faltas cometidas | 12,5 | 11,6 | 11,4 | 10,4 |
 | Faltas recibidas | 12,5 | 13,5 | 11,0 | 12,3 |
-| Amarillas propias | 1,6 | 1,4 | 1,7 | 1,8 |
+| Amarillas propias | 1,6 | 1,4 | 1,8 | 1,8 |
 | Amarillas del rival | 2,1 | 2,3 | 1,7 | 1,7 |
 | Rojas / partido | 0,09 | 0,09 | 0,09 | 0,08 |
 
@@ -93,11 +93,11 @@ _Actualizadas: 12/12 20:16_
 | Tramo | Goles Celta Vigo | Recibe Celta Vigo | Tarjetas Celta Vigo | Goles Atletico Madrid | Recibe Atletico Madrid | Tarjetas Atletico Madrid |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 1 | 1 | 7 | 0 | 1 |
-| 16-30' | 4 | 3 | 2 | 7 | 2 | 2 |
-| 31-45' | 4 | 3 | 4 | 5 | 5 | 11 |
+| 16-30' | 4 | 3 | 2 | 8 | 3 | 2 |
+| 31-45' | 4 | 3 | 4 | 6 | 6 | 13 |
 | 46-60' | 2 | 8 | 8 | 6 | 9 | 4 |
 | 61-75' | 5 | 5 | 8 | 5 | 4 | 6 |
-| 76-90' | 5 | 8 | 15 | 12 | 6 | 18 |
+| 76-90' | 5 | 8 | 15 | 12 | 6 | 19 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -149,33 +149,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Atletico Madrid
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | LaLiga | Atletico Madrid 2-2 Valencia | casa | 3-2 | 12 (2) - 4 (3) | 3-1 |
 | 2026-12-09 | Champions League | PSV Eindhoven 1-1 Atletico Madrid | fuera | 4-3 | 15 (5) - 9 (2) | 2-3 |
 | 2026-12-06 | LaLiga | Atletico Madrid 5-6 Real Betis | casa | 8-3 | 15 (7) - 13 (9) | 0-2 |
 | 2026-12-02 | LaLiga | Barcelona 2-1 Atletico Madrid | fuera | 7-5 | 10 (5) - 13 (7) | 1-3 |
 | 2026-11-28 | LaLiga | Elche 2-3 Atletico Madrid | fuera | 1-5 | 14 (4) - 10 (5) | 3-3 |
 | 2026-11-25 | Champions League | Atletico Madrid 2-0 Viking | casa | 6-1 | 20 (9) - 9 (1) | 0-1 |
-| 2026-11-22 | LaLiga | Getafe 0-3 Atletico Madrid | fuera | 7-2 | 20 (10) - 11 (1) | 2-2 |
 
 ## Jugadores de Atletico Madrid
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| J. Oblak | G | 22 | 1980 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
-| D. Hancko | D | 21 | 1747 | 0 | 2 | 17 | 0,8 | 4 | 0,2 | 5 | 6 | 0,3 | 1 | 0 |
-| Álex Grimaldo | D | 21 | 1695 | 8 | 3 | 25 | 1,2 | 15 | 0,7 | 16 | 8 | 0,4 | 1 | 0 |
-| G. Simeone | M | 22 | 1679 | 5 | 3 | 20 | 0,9 | 8 | 0,4 | 25 | 32 | 1,5 | 3 | 0 |
-| Marcos Llorente | D | 19 | 1490 | 1 | 1 | 8 | 0,4 | 8 | 0,4 | 16 | 7 | 0,4 | 3 | 0 |
+| J. Oblak | G | 23 | 2070 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| D. Hancko | D | 22 | 1837 | 0 | 2 | 18 | 0,8 | 4 | 0,2 | 5 | 8 | 0,4 | 1 | 0 |
+| Álex Grimaldo | D | 22 | 1785 | 9 | 3 | 27 | 1,2 | 16 | 0,7 | 16 | 10 | 0,5 | 1 | 0 |
+| G. Simeone | M | 23 | 1734 | 5 | 3 | 20 | 0,9 | 8 | 0,3 | 27 | 32 | 1,4 | 4 | 0 |
+| Marcos Llorente | D | 20 | 1544 | 1 | 1 | 8 | 0,4 | 8 | 0,4 | 16 | 7 | 0,3 | 3 | 0 |
 | Álex Baena | F | 22 | 1401 | 7 | 5 | 36 | 1,6 | 17 | 0,8 | 28 | 21 | 1,0 | 4 | 0 |
-| Marc Pubill | D | 17 | 1333 | 2 | 0 | 8 | 0,5 | 2 | 0,1 | 18 | 11 | 0,6 | 6 | 0 |
-| Pablo Barrios | M | 19 | 1299 | 1 | 1 | 17 | 0,9 | 6 | 0,3 | 12 | 17 | 0,9 | 1 | 0 |
-| Lee Kang-In | M | 21 | 1248 | 3 | 2 | 28 | 1,3 | 11 | 0,5 | 24 | 24 | 1,1 | 2 | 0 |
+| Pablo Barrios | M | 20 | 1374 | 1 | 1 | 18 | 0,9 | 6 | 0,3 | 14 | 17 | 0,8 | 2 | 0 |
+| Marc Pubill | D | 18 | 1368 | 2 | 0 | 9 | 0,5 | 2 | 0,1 | 18 | 12 | 0,7 | 6 | 0 |
+| Lee Kang-In | F | 22 | 1338 | 3 | 2 | 30 | 1,4 | 11 | 0,5 | 25 | 27 | 1,2 | 2 | 0 |
 | J. Álvarez | F | 18 | 1170 | 4 | 7 | 44 | 2,4 | 19 | 1,1 | 8 | 8 | 0,4 | 0 | 0 |
-| Koke | M | 17 | 997 | 0 | 0 | 5 | 0,3 | 2 | 0,1 | 7 | 17 | 1,0 | 0 | 0 |
-| Robin Le Normand | D | 16 | 842 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 12 | 9 | 0,6 | 3 | 1 |
-| M. Hjulmand | M | 17 | 807 | 0 | 0 | 9 | 0,5 | 0 | 0,0 | 10 | 16 | 0,9 | 3 | 1 |
-| J. Cardoso | M | 15 | 787 | 1 | 1 | 9 | 0,6 | 4 | 0,3 | 12 | 9 | 0,6 | 3 | 0 |
+| Koke | M | 18 | 1062 | 0 | 0 | 5 | 0,3 | 2 | 0,1 | 7 | 17 | 0,9 | 0 | 0 |
+| J. Cardoso | M | 16 | 877 | 1 | 1 | 11 | 0,7 | 4 | 0,2 | 16 | 10 | 0,6 | 3 | 0 |
+| Robin Le Normand | D | 17 | 877 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 12 | 11 | 0,6 | 3 | 1 |
+| M. Hjulmand | M | 18 | 822 | 0 | 0 | 9 | 0,5 | 0 | 0,0 | 10 | 16 | 0,9 | 3 | 1 |
 | A. Lookman | F | 15 | 735 | 2 | 1 | 10 | 0,7 | 4 | 0,3 | 11 | 9 | 0,6 | 2 | 0 |
-| J. David | F | 16 | 643 | 5 | 3 | 20 | 1,2 | 13 | 0,8 | 5 | 11 | 0,7 | 0 | 0 |
-| C. Romero | D | 8 | 602 | 1 | 0 | 5 | 0,6 | 3 | 0,4 | 5 | 7 | 0,9 | 2 | 0 |
-| Rodrigo Mendoza | M | 11 | 275 | 0 | 0 | 6 | 0,5 | 4 | 0,4 | 3 | 5 | 0,5 | 1 | 0 |
+| J. David | F | 17 | 733 | 5 | 3 | 20 | 1,2 | 13 | 0,8 | 8 | 12 | 0,7 | 1 | 0 |
+| C. Romero | D | 9 | 657 | 1 | 0 | 6 | 0,7 | 3 | 0,3 | 6 | 7 | 0,8 | 2 | 0 |
+| Rodrigo Mendoza | M | 12 | 300 | 0 | 0 | 6 | 0,5 | 4 | 0,3 | 3 | 5 | 0,4 | 1 | 0 |
 | M. Llorente | D | 3 | 270 | 0 | 0 | 1 | 0,3 | 1 | 0,3 | 5 | 1 | 0,3 | 0 | 0 |
 | A. Sørloth | F | 8 | 241 | 1 | 0 | 7 | 0,9 | 2 | 0,2 | 11 | 4 | 0,5 | 1 | 0 |

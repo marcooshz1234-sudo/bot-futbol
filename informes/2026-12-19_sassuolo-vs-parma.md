@@ -1,10 +1,10 @@
 # Sassuolo – Parma
 **Serie A** · Regular Season - 16 · 19/12/2026 15:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:14_
+_Actualizadas: 13/12 21:00_
 
 - **1X2:** 1 **1.75**  ·  X **3.60**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.28**  ·  X2 **2.00**
@@ -15,7 +15,7 @@ _Actualizadas: 12/12 20:14_
     - 2,5: más **1.73** · menos **2.10**
     - 3,5: más **2.75** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
-    - 5,5: más **10.00** · menos **1.06**
+    - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.30** · menos **3.40**
     - 1,5: más **2.50** · menos **1.50**
@@ -51,42 +51,42 @@ _Actualizadas: 12/12 20:14_
 ## Estadísticas de equipo
 | | Sassuolo (total) | Sassuolo en casa | Parma (total) | Parma fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 9 | 16 | 7 |
-| Forma (últimos 5) | VDDED | EDDDE | DDDDV | DDVDD |
-| Balance | 4V 4E 10D | 3V 3E 3D | 3V 2E 11D | 1V 0E 6D |
-| Goles a favor / partido | 1,28 | 1,56 | 0,75 | 0,71 |
-| Goles en contra / partido | 2,00 | 1,89 | 1,75 | 1,86 |
-| Goles a favor 1ª parte | 0,72 | 0,78 | 0,25 | 0,14 |
-| Goles a favor 2ª parte | 0,56 | 0,78 | 0,50 | 0,57 |
-| Goles en contra 1ª parte | 0,94 | 1,00 | 0,62 | 0,57 |
-| Goles en contra 2ª parte | 1,06 | 0,89 | 1,12 | 1,29 |
-| Más de 1,5 goles | 89% | 89% | 81% | 86% |
-| Más de 2,5 goles | 67% | 56% | 56% | 71% |
+| Partidos analizados | 18 | 9 | 17 | 7 |
+| Forma (últimos 5) | VDDED | EDDDE | VDDDD | DDVDD |
+| Balance | 4V 4E 10D | 3V 3E 3D | 4V 2E 11D | 1V 0E 6D |
+| Goles a favor / partido | 1,28 | 1,56 | 0,76 | 0,71 |
+| Goles en contra / partido | 2,00 | 1,89 | 1,65 | 1,86 |
+| Goles a favor 1ª parte | 0,72 | 0,78 | 0,29 | 0,14 |
+| Goles a favor 2ª parte | 0,56 | 0,78 | 0,47 | 0,57 |
+| Goles en contra 1ª parte | 0,94 | 1,00 | 0,59 | 0,57 |
+| Goles en contra 2ª parte | 1,06 | 0,89 | 1,06 | 1,29 |
+| Más de 1,5 goles | 89% | 89% | 76% | 86% |
+| Más de 2,5 goles | 67% | 56% | 53% | 71% |
 | Más de 3,5 goles | 28% | 33% | 6% | 0% |
-| Ambos marcan | 67% | 67% | 38% | 29% |
-| Portería a cero | 17% | 22% | 19% | 14% |
-| Se queda sin marcar | 22% | 22% | 50% | 57% |
-| xG a favor | 1,24 | 1,20 | 0,92 | 0,64 |
-| xG en contra | 1,95 | 1,93 | 2,00 | 2,15 |
-| Tiros / partido | 13,2 | 12,9 | 10,4 | 8,4 |
+| Ambos marcan | 67% | 67% | 35% | 29% |
+| Portería a cero | 17% | 22% | 24% | 14% |
+| Se queda sin marcar | 22% | 22% | 47% | 57% |
+| xG a favor | 1,24 | 1,20 | 0,91 | 0,64 |
+| xG en contra | 1,95 | 1,93 | 2,02 | 2,15 |
+| Tiros / partido | 13,2 | 12,9 | 10,5 | 8,4 |
 | Tiros a puerta / partido | 4,2 | 4,3 | 3,4 | 2,9 |
-| Tiros recibidos | 16,5 | 14,1 | 18,3 | 21,6 |
-| Tiros a puerta recibidos | 6,4 | 6,3 | 5,9 | 6,3 |
+| Tiros recibidos | 16,5 | 14,1 | 18,5 | 21,6 |
+| Tiros a puerta recibidos | 6,4 | 6,3 | 5,7 | 6,3 |
 | Posesión media % | 48 | 49 | 40 | 37 |
 | Córners a favor | 3,9 | 3,7 | 3,6 | 2,9 |
-| Córners en contra | 5,9 | 5,0 | 7,3 | 8,7 |
-| Córners a favor 1ª parte | 1,6 | 1,0 | 2,0 | 2,1 |
-| Córners a favor 2ª parte | 2,3 | 2,7 | 1,6 | 0,7 |
-| Córners totales del partido | 9,8 | 8,7 | 10,9 | 11,6 |
-| Córners totales 1ª parte | 4,2 | 3,6 | 6,1 | 6,7 |
-| Córners totales 2ª parte | 5,6 | 5,1 | 4,8 | 4,9 |
-| Más de 8,5 córners | 67% | 44% | 69% | 86% |
-| Más de 9,5 córners | 44% | 33% | 56% | 86% |
-| Más de 10,5 córners | 39% | 33% | 56% | 86% |
-| Faltas cometidas | 10,1 | 10,0 | 10,5 | 9,3 |
-| Faltas recibidas | 12,3 | 12,0 | 12,6 | 12,1 |
-| Amarillas propias | 1,5 | 1,7 | 1,5 | 1,3 |
-| Amarillas del rival | 1,9 | 1,8 | 1,3 | 0,7 |
+| Córners en contra | 5,9 | 5,0 | 7,1 | 8,7 |
+| Córners a favor 1ª parte | 1,6 | 1,0 | 2,1 | 2,1 |
+| Córners a favor 2ª parte | 2,3 | 2,7 | 1,5 | 0,7 |
+| Córners totales del partido | 9,8 | 8,7 | 10,6 | 11,6 |
+| Córners totales 1ª parte | 4,2 | 3,6 | 5,9 | 6,7 |
+| Córners totales 2ª parte | 5,6 | 5,1 | 4,7 | 4,9 |
+| Más de 8,5 córners | 67% | 44% | 65% | 86% |
+| Más de 9,5 córners | 44% | 33% | 53% | 86% |
+| Más de 10,5 córners | 39% | 33% | 53% | 86% |
+| Faltas cometidas | 10,1 | 10,0 | 11,0 | 9,3 |
+| Faltas recibidas | 12,3 | 12,0 | 12,9 | 12,1 |
+| Amarillas propias | 1,5 | 1,7 | 1,7 | 1,3 |
+| Amarillas del rival | 1,9 | 1,8 | 1,4 | 0,7 |
 | Rojas / partido | 0,11 | 0,11 | 0,12 | 0,14 |
 
 ## Goles y tarjetas por tramos de minutos
@@ -94,10 +94,10 @@ _Actualizadas: 12/12 20:14_
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 5 | 0 | 0 | 3 | 3 |
 | 16-30' | 3 | 6 | 1 | 1 | 3 | 3 |
-| 31-45' | 6 | 6 | 5 | 3 | 4 | 4 |
+| 31-45' | 6 | 6 | 5 | 4 | 4 | 5 |
 | 46-60' | 2 | 9 | 6 | 4 | 4 | 4 |
-| 61-75' | 4 | 5 | 9 | 0 | 7 | 4 |
-| 76-90' | 4 | 5 | 8 | 4 | 7 | 9 |
+| 61-75' | 4 | 5 | 9 | 0 | 7 | 5 |
+| 76-90' | 4 | 5 | 8 | 4 | 7 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -149,33 +149,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Parma
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Serie A | Parma 1-0 Fiorentina | casa | 4-3 | 13 (2) - 21 (3) | 5-2 |
 | 2026-12-06 | Serie A | AC Milan 1-0 Parma | fuera | 0-11 | 4 (0) - 19 (4) | 2-0 |
 | 2026-11-28 | Serie A | Frosinone 3-0 Parma | fuera | 5-10 | 14 (4) - 22 (10) | 3-1 |
 | 2026-11-21 | Serie A | Parma 1-5 AS Roma | casa | 3-8 | 17 (6) - 19 (9) | 1-0 |
 | 2026-11-07 | Serie A | Parma 1-2 Bologna | casa | 1-15 | 11 (2) - 33 (10) | 3-2 |
 | 2026-11-02 | Serie A | Atalanta 0-3 Parma | fuera | 5-8 | 6 (3) - 20 (6) | 0-0 |
-| 2026-10-28 | Serie A | Parma 0-0 Udinese | casa | 3-6 | 8 (2) - 20 (5) | 1-2 |
 
 ## Jugadores de Parma
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| E. Del Prato | M | 15 | 1350 | 0 | 0 | 14 | 0,9 | 1 | 0,1 | 5 | 7 | 0,5 | 4 | 0 |
-| M. Troilo | D | 15 | 1345 | 0 | 1 | 8 | 0,5 | 2 | 0,1 | 11 | 13 | 0,9 | 4 | 0 |
-| M. Keita | M | 16 | 1314 | 0 | 0 | 10 | 0,6 | 2 | 0,1 | 14 | 32 | 2,0 | 1 | 0 |
-| E. Valeri | M | 15 | 1212 | 0 | 0 | 5 | 0,3 | 3 | 0,2 | 6 | 13 | 0,9 | 1 | 0 |
+| E. Del Prato | D | 16 | 1440 | 0 | 0 | 15 | 0,9 | 2 | 0,1 | 5 | 7 | 0,4 | 4 | 0 |
+| M. Troilo | D | 16 | 1435 | 0 | 1 | 8 | 0,5 | 2 | 0,1 | 14 | 14 | 0,9 | 4 | 0 |
+| M. Keita | M | 17 | 1383 | 0 | 0 | 10 | 0,6 | 2 | 0,1 | 18 | 35 | 2,1 | 1 | 0 |
+| E. Valeri | M | 16 | 1302 | 0 | 1 | 5 | 0,3 | 3 | 0,2 | 9 | 15 | 0,9 | 2 | 0 |
 | E. Touré | F | 16 | 1122 | 0 | 2 | 18 | 1,1 | 7 | 0,4 | 14 | 12 | 0,8 | 0 | 0 |
-| S. Britschgi | D | 13 | 832 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 8 | 5 | 0,4 | 1 | 0 |
+| S. Britschgi | D | 14 | 839 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 8 | 5 | 0,4 | 1 | 0 |
 | E. Corvi | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| G. Daffara | G | 8 | 720 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
 | S. Lontani | F | 14 | 706 | 5 | 0 | 20 | 1,4 | 7 | 0,5 | 8 | 13 | 0,9 | 1 | 0 |
-| V. Sierro | M | 10 | 655 | 1 | 1 | 4 | 0,4 | 2 | 0,2 | 12 | 5 | 0,5 | 1 | 0 |
-| G. Daffara | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,3 | 0 | 0 |
+| V. Sierro | M | 11 | 662 | 1 | 1 | 4 | 0,4 | 2 | 0,2 | 12 | 5 | 0,5 | 1 | 0 |
+| N. Elphege | F | 12 | 640 | 2 | 1 | 13 | 1,1 | 4 | 0,3 | 11 | 6 | 0,5 | 1 | 0 |
 | G. Fabbian | M | 13 | 617 | 1 | 2 | 7 | 0,5 | 3 | 0,2 | 14 | 13 | 1,0 | 1 | 1 |
-| C. Ordoñez | M | 12 | 580 | 0 | 0 | 8 | 0,7 | 0 | 0,0 | 5 | 8 | 0,7 | 0 | 0 |
-| N. Elphege | F | 11 | 550 | 1 | 1 | 12 | 1,1 | 3 | 0,3 | 8 | 4 | 0,4 | 1 | 0 |
+| C. Ordoñez | M | 13 | 601 | 0 | 0 | 8 | 0,6 | 0 | 0,0 | 5 | 8 | 0,6 | 0 | 0 |
+| Adrián Bernabé | M | 10 | 578 | 0 | 0 | 7 | 0,7 | 5 | 0,5 | 7 | 20 | 2,0 | 1 | 0 |
 | D. Drobnic | D | 7 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 0 | 0,0 | 1 | 0 |
+| D. Romero | F | 11 | 522 | 2 | 0 | 20 | 1,8 | 10 | 0,9 | 10 | 10 | 0,9 | 2 | 0 |
 | Diego Carlos | D | 7 | 508 | 0 | 0 | 4 | 0,6 | 2 | 0,3 | 7 | 1 | 0,1 | 1 | 0 |
-| Adrián Bernabé | M | 9 | 495 | 0 | 0 | 7 | 0,8 | 5 | 0,6 | 6 | 18 | 2,0 | 0 | 0 |
-| D. Romero | F | 10 | 490 | 2 | 0 | 18 | 1,8 | 10 | 1,0 | 8 | 10 | 1,0 | 1 | 0 |
+| A. N&apos;Diaye | D | 6 | 414 | 0 | 0 | 2 | 0,3 | 1 | 0,2 | 6 | 9 | 1,5 | 2 | 1 |
 | F. Carboni | M | 6 | 378 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 4 | 0 | 0,0 | 1 | 0 |
-| A. N&apos;Diaye | D | 5 | 324 | 0 | 0 | 2 | 0,4 | 1 | 0,2 | 5 | 6 | 1,2 | 1 | 1 |
-| M. Frigan | F | 11 | 282 | 0 | 0 | 5 | 0,5 | 3 | 0,3 | 4 | 7 | 0,6 | 0 | 0 |
+| M. Frigan | F | 12 | 340 | 0 | 0 | 8 | 0,7 | 3 | 0,2 | 4 | 8 | 0,7 | 0 | 0 |

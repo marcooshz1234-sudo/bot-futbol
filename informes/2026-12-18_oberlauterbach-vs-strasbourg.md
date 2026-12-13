@@ -1,7 +1,7 @@
 # Oberlauterbach – Strasbourg
 **Coupe de France** · Round of 64 · 18/12/2026 20:45 (hora España) · Stade de la Meinau
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 12:31_

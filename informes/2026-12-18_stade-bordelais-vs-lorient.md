@@ -1,7 +1,7 @@
 # Stade Bordelais – Lorient
 **Coupe de France** · Round of 64 · 18/12/2026 20:45 (hora España) · Stade Sainte-Germaine
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 12:30_
@@ -37,40 +37,40 @@ _Actualizadas: 13/12 12:30_
 ## Estadísticas de equipo
 | | Stade Bordelais (total) | Stade Bordelais en casa | Lorient (total) | Lorient fuera |
 |---|---|---|---|---|
-| Partidos analizados | 0 | 0 | 13 | 7 |
-| Forma (últimos 5) |  |  | VDEVD | VDVED |
-| Balance | 0V 0E 0D | 0V 0E 0D | 5V 4E 4D | 3V 2E 2D |
-| Goles a favor / partido | – | – | 0,92 | 0,86 |
-| Goles en contra / partido | – | – | 0,85 | 0,57 |
-| Goles a favor 1ª parte | – | – | 0,31 | 0,14 |
-| Goles a favor 2ª parte | – | – | 0,62 | 0,71 |
-| Goles en contra 1ª parte | – | – | 0,38 | 0,29 |
-| Goles en contra 2ª parte | – | – | 0,46 | 0,29 |
-| Más de 1,5 goles | – | – | 62% | 57% |
-| Más de 2,5 goles | – | – | 23% | 14% |
-| Más de 3,5 goles | – | – | 8% | 0% |
-| Ambos marcan | – | – | 31% | 14% |
-| Portería a cero | – | – | 54% | 71% |
-| Se queda sin marcar | – | – | 31% | 43% |
-| xG a favor | – | – | 1,32 | 1,35 |
-| xG en contra | – | – | 1,27 | 1,23 |
-| Tiros / partido | – | – | 9,9 | 8,6 |
-| Tiros a puerta / partido | – | – | 2,8 | 2,4 |
-| Tiros recibidos | – | – | 15,2 | 16,7 |
-| Tiros a puerta recibidos | – | – | 4,7 | 5,9 |
-| Posesión media % | – | – | 45 | 43 |
-| Córners a favor | – | – | 3,6 | 2,9 |
-| Córners en contra | – | – | 5,9 | 7,0 |
-| Córners a favor 1ª parte | – | – | 2,0 | 1,7 |
-| Córners a favor 2ª parte | – | – | 1,6 | 1,1 |
+| Partidos analizados | 0 | 0 | 14 | 7 |
+| Forma (últimos 5) |  |  | VVDEV | VDVED |
+| Balance | 0V 0E 0D | 0V 0E 0D | 6V 4E 4D | 3V 2E 2D |
+| Goles a favor / partido | – | – | 1,00 | 0,86 |
+| Goles en contra / partido | – | – | 0,79 | 0,57 |
+| Goles a favor 1ª parte | – | – | 0,29 | 0,14 |
+| Goles a favor 2ª parte | – | – | 0,71 | 0,71 |
+| Goles en contra 1ª parte | – | – | 0,36 | 0,29 |
+| Goles en contra 2ª parte | – | – | 0,43 | 0,29 |
+| Más de 1,5 goles | – | – | 64% | 57% |
+| Más de 2,5 goles | – | – | 21% | 14% |
+| Más de 3,5 goles | – | – | 7% | 0% |
+| Ambos marcan | – | – | 29% | 14% |
+| Portería a cero | – | – | 57% | 71% |
+| Se queda sin marcar | – | – | 29% | 43% |
+| xG a favor | – | – | 1,44 | 1,35 |
+| xG en contra | – | – | 1,22 | 1,23 |
+| Tiros / partido | – | – | 11,6 | 8,6 |
+| Tiros a puerta / partido | – | – | 3,4 | 2,4 |
+| Tiros recibidos | – | – | 14,6 | 16,7 |
+| Tiros a puerta recibidos | – | – | 4,5 | 5,9 |
+| Posesión media % | – | – | 46 | 43 |
+| Córners a favor | – | – | 3,9 | 2,9 |
+| Córners en contra | – | – | 5,6 | 7,0 |
+| Córners a favor 1ª parte | – | – | 2,2 | 1,7 |
+| Córners a favor 2ª parte | – | – | 1,7 | 1,1 |
 | Córners totales del partido | – | – | 9,5 | 9,9 |
-| Córners totales 1ª parte | – | – | 4,9 | 5,4 |
-| Córners totales 2ª parte | – | – | 4,6 | 4,4 |
-| Más de 8,5 córners | – | – | 54% | 57% |
-| Más de 9,5 córners | – | – | 54% | 57% |
-| Más de 10,5 córners | – | – | 46% | 57% |
-| Faltas cometidas | – | – | 10,1 | 10,4 |
-| Faltas recibidas | – | – | 14,6 | 13,7 |
+| Córners totales 1ª parte | – | – | 5,0 | 5,4 |
+| Córners totales 2ª parte | – | – | 4,5 | 4,4 |
+| Más de 8,5 córners | – | – | 57% | 57% |
+| Más de 9,5 córners | – | – | 50% | 57% |
+| Más de 10,5 córners | – | – | 43% | 57% |
+| Faltas cometidas | – | – | 10,3 | 10,4 |
+| Faltas recibidas | – | – | 14,0 | 13,7 |
 | Amarillas propias | – | – | 1,2 | 1,3 |
 | Amarillas del rival | – | – | 1,8 | 1,6 |
 | Rojas / partido | – | – | 0,00 | 0,00 |
@@ -83,7 +83,7 @@ _Actualizadas: 13/12 12:30_
 | 31-45' | 0 | 0 | 0 | 3 | 2 | 0 |
 | 46-60' | 0 | 0 | 0 | 4 | 2 | 1 |
 | 61-75' | 0 | 0 | 0 | 2 | 3 | 6 |
-| 76-90' | 0 | 0 | 0 | 2 | 1 | 5 |
+| 76-90' | 0 | 0 | 0 | 4 | 1 | 6 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -104,33 +104,33 @@ _Sin precedentes recientes._
 ## Últimos partidos de Lorient
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Ligue 1 | Lorient 2-0 Lille | casa | 8-1 | 34 (10) - 7 (2) | 1-2 |
 | 2026-12-05 | Ligue 1 | Strasbourg 0-2 Lorient | fuera | 3-10 | 10 (5) - 20 (5) | 1-0 |
 | 2026-11-28 | Ligue 1 | Paris Saint Germain 2-0 Lorient | fuera | 4-10 | 6 (1) - 26 (12) | 0-1 |
 | 2026-11-22 | Ligue 1 | Lorient 1-1 Rennes | casa | 7-5 | 12 (3) - 13 (3) | 2-2 |
 | 2026-11-08 | Ligue 1 | Le Havre 0-2 Lorient | fuera | 0-5 | 7 (3) - 21 (5) | 3-1 |
 | 2026-11-02 | Ligue 1 | Lorient 0-2 Stade Brestois 29 | casa | 8-2 | 15 (0) - 12 (4) | 1-1 |
-| 2026-10-25 | Ligue 1 | Angers 0-0 Lorient | fuera | 7-6 | 10 (1) - 8 (5) | 1-1 |
 
 ## Jugadores de Lorient
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Y. Mvogo | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| M. Talbi | D | 13 | 1170 | 1 | 0 | 9 | 0,7 | 4 | 0,3 | 3 | 6 | 0,5 | 1 | 0 |
-| N. Cadiou | M | 13 | 1147 | 1 | 0 | 16 | 1,2 | 2 | 0,2 | 14 | 12 | 0,9 | 3 | 0 |
-| D. Sylla | M | 13 | 1143 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 9 | 21 | 1,6 | 0 | 0 |
-| J. Makengo | M | 13 | 1110 | 2 | 0 | 17 | 1,3 | 6 | 0,5 | 12 | 38 | 2,9 | 3 | 0 |
+| Y. Mvogo | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| M. Talbi | D | 14 | 1260 | 1 | 0 | 10 | 0,7 | 4 | 0,3 | 3 | 6 | 0,4 | 1 | 0 |
+| D. Sylla | M | 14 | 1233 | 0 | 1 | 5 | 0,4 | 1 | 0,1 | 10 | 22 | 1,6 | 0 | 0 |
+| N. Cadiou | M | 14 | 1221 | 1 | 0 | 21 | 1,5 | 4 | 0,3 | 15 | 12 | 0,9 | 3 | 0 |
+| J. Makengo | M | 14 | 1184 | 2 | 0 | 20 | 1,4 | 7 | 0,5 | 12 | 39 | 2,8 | 3 | 0 |
+| K. Kouassi | D | 13 | 1069 | 0 | 2 | 4 | 0,3 | 2 | 0,2 | 11 | 14 | 1,1 | 2 | 0 |
+| A. Avom | M | 14 | 1046 | 0 | 1 | 7 | 0,5 | 1 | 0,1 | 10 | 17 | 1,2 | 1 | 0 |
 | N. Adjei | D | 12 | 1046 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 10 | 13 | 1,1 | 2 | 0 |
-| K. Kouassi | M | 12 | 1042 | 0 | 2 | 4 | 0,3 | 2 | 0,2 | 10 | 14 | 1,2 | 2 | 0 |
-| A. Avom | M | 13 | 956 | 0 | 1 | 6 | 0,5 | 0 | 0,0 | 10 | 16 | 1,2 | 1 | 0 |
-| G. Bernardeau | M | 13 | 648 | 1 | 0 | 6 | 0,5 | 2 | 0,2 | 5 | 11 | 0,8 | 0 | 0 |
-| M. Kone | F | 12 | 552 | 3 | 1 | 17 | 1,4 | 9 | 0,8 | 12 | 9 | 0,8 | 0 | 0 |
-| S. Touré | D | 6 | 519 | 1 | 0 | 7 | 1,2 | 2 | 0,3 | 13 | 6 | 1,0 | 1 | 0 |
-| T. Le Bris | M | 9 | 412 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 5 | 3 | 0,3 | 0 | 0 |
+| G. Bernardeau | M | 14 | 664 | 2 | 0 | 7 | 0,5 | 3 | 0,2 | 6 | 11 | 0,8 | 1 | 0 |
+| M. Kone | F | 13 | 635 | 3 | 1 | 21 | 1,6 | 11 | 0,8 | 12 | 9 | 0,7 | 0 | 0 |
+| S. Touré | D | 7 | 609 | 1 | 0 | 8 | 1,1 | 2 | 0,3 | 14 | 6 | 0,9 | 1 | 0 |
+| T. Le Bris | M | 10 | 475 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 6 | 4 | 0,4 | 0 | 0 |
+| S. Faye | M | 11 | 449 | 0 | 0 | 9 | 0,8 | 3 | 0,3 | 12 | 11 | 1,0 | 2 | 0 |
 | I. Baldé | F | 8 | 405 | 1 | 0 | 9 | 1,1 | 1 | 0,1 | 6 | 3 | 0,4 | 0 | 0 |
-| S. Faye | M | 10 | 386 | 0 | 0 | 7 | 0,7 | 2 | 0,2 | 9 | 10 | 1,0 | 2 | 0 |
 | N. Obaretin | D | 5 | 223 | 0 | 0 | 1 | 0,2 | 1 | 0,2 | 2 | 2 | 0,4 | 0 | 0 |
-| A. Tosin | F | 6 | 213 | 0 | 0 | 3 | 0,5 | 0 | 0,0 | 2 | 2 | 0,3 | 0 | 0 |
+| A. Tosin | F | 7 | 220 | 0 | 1 | 3 | 0,4 | 0 | 0,0 | 4 | 2 | 0,3 | 0 | 0 |
+| S. Kuzmić | D | 6 | 207 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 0 | 0,0 | 0 | 0 |
+| I. Jensen | F | 8 | 198 | 1 | 0 | 4 | 0,5 | 1 | 0,1 | 1 | 4 | 0,5 | 0 | 0 |
+| N. Mbamba | M | 7 | 192 | 2 | 0 | 4 | 0,6 | 3 | 0,4 | 4 | 7 | 1,0 | 0 | 0 |
 | Panos Katseris | M | 5 | 177 | 0 | 3 | 1 | 0,2 | 1 | 0,2 | 1 | 2 | 0,4 | 1 | 0 |
-| N. Mbamba | M | 6 | 176 | 1 | 0 | 3 | 0,5 | 2 | 0,3 | 3 | 6 | 1,0 | 0 | 0 |
-| I. Jensen | F | 7 | 171 | 1 | 0 | 2 | 0,3 | 1 | 0,1 | 1 | 4 | 0,6 | 0 | 0 |
-| S. Kuzmić | D | 5 | 117 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 3 | 0 | 0,0 | 0 | 0 |

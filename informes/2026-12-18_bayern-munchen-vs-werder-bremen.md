@@ -1,7 +1,7 @@
 # Bayern München – Werder Bremen
 **Bundesliga** · Regular Season - 14 · 18/12/2026 20:30 (hora España) · Allianz Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 05:40_
@@ -55,53 +55,53 @@ _Actualizadas: 13/12 05:40_
 ## Estadísticas de equipo
 | | Bayern München (total) | Bayern München en casa | Werder Bremen (total) | Werder Bremen fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 11 | 14 | 8 |
-| Forma (últimos 5) | DVVED | DVVEE | DEVDV | DDDVE |
-| Balance | 12V 7E 2D | 7V 3E 1D | 6V 4E 4D | 2V 2E 4D |
-| Goles a favor / partido | 3,00 | 4,00 | 2,14 | 1,62 |
-| Goles en contra / partido | 1,19 | 1,27 | 1,64 | 1,88 |
+| Partidos analizados | 22 | 11 | 14 | 8 |
+| Forma (últimos 5) | DDVVE | DVVEE | DEVDV | DDDVE |
+| Balance | 12V 7E 3D | 7V 3E 1D | 6V 4E 4D | 2V 2E 4D |
+| Goles a favor / partido | 2,91 | 4,00 | 2,14 | 1,62 |
+| Goles en contra / partido | 1,27 | 1,27 | 1,64 | 1,88 |
 | Goles a favor 1ª parte | 1,14 | 1,55 | 0,43 | 0,50 |
-| Goles a favor 2ª parte | 1,86 | 2,45 | 1,71 | 1,12 |
-| Goles en contra 1ª parte | 0,52 | 0,64 | 0,86 | 1,00 |
-| Goles en contra 2ª parte | 0,67 | 0,64 | 0,79 | 0,88 |
+| Goles a favor 2ª parte | 1,77 | 2,45 | 1,71 | 1,12 |
+| Goles en contra 1ª parte | 0,55 | 0,64 | 0,86 | 1,00 |
+| Goles en contra 2ª parte | 0,73 | 0,64 | 0,79 | 0,88 |
 | Más de 1,5 goles | 86% | 91% | 93% | 88% |
-| Más de 2,5 goles | 76% | 82% | 79% | 75% |
-| Más de 3,5 goles | 62% | 82% | 64% | 50% |
-| Ambos marcan | 71% | 73% | 71% | 75% |
-| Portería a cero | 29% | 27% | 21% | 12% |
-| Se queda sin marcar | 10% | 0% | 7% | 12% |
-| xG a favor | 2,82 | 3,10 | 1,58 | 1,34 |
-| xG en contra | 1,07 | 1,08 | 1,69 | 1,83 |
-| Tiros / partido | 21,6 | 22,6 | 16,3 | 15,2 |
-| Tiros a puerta / partido | 8,4 | 9,9 | 6,5 | 5,4 |
-| Tiros recibidos | 9,7 | 9,8 | 15,5 | 15,9 |
-| Tiros a puerta recibidos | 3,4 | 3,9 | 4,6 | 5,1 |
+| Más de 2,5 goles | 77% | 82% | 79% | 75% |
+| Más de 3,5 goles | 64% | 82% | 64% | 50% |
+| Ambos marcan | 73% | 73% | 71% | 75% |
+| Portería a cero | 27% | 27% | 21% | 12% |
+| Se queda sin marcar | 9% | 0% | 7% | 12% |
+| xG a favor | 2,74 | 3,10 | 1,58 | 1,34 |
+| xG en contra | 1,22 | 1,08 | 1,69 | 1,83 |
+| Tiros / partido | 21,0 | 22,6 | 16,3 | 15,2 |
+| Tiros a puerta / partido | 8,1 | 9,9 | 6,5 | 5,4 |
+| Tiros recibidos | 10,1 | 9,8 | 15,5 | 15,9 |
+| Tiros a puerta recibidos | 3,7 | 3,9 | 4,6 | 5,1 |
 | Posesión media % | 64 | 61 | 49 | 47 |
-| Córners a favor | 7,5 | 7,2 | 4,5 | 4,8 |
-| Córners en contra | 3,0 | 2,4 | 5,6 | 6,4 |
+| Córners a favor | 7,3 | 7,2 | 4,5 | 4,8 |
+| Córners en contra | 3,1 | 2,4 | 5,6 | 6,4 |
 | Córners a favor 1ª parte | 3,4 | 3,2 | 1,3 | 1,4 |
-| Córners a favor 2ª parte | 4,0 | 4,0 | 3,2 | 3,4 |
-| Córners totales del partido | 10,5 | 9,5 | 10,1 | 11,1 |
-| Córners totales 1ª parte | 4,9 | 4,2 | 3,9 | 4,2 |
-| Córners totales 2ª parte | 5,7 | 5,4 | 6,2 | 6,9 |
-| Más de 8,5 córners | 57% | 55% | 71% | 75% |
-| Más de 9,5 córners | 52% | 45% | 57% | 75% |
-| Más de 10,5 córners | 52% | 45% | 57% | 75% |
-| Faltas cometidas | 8,7 | 8,9 | 10,4 | 9,8 |
+| Córners a favor 2ª parte | 3,9 | 4,0 | 3,2 | 3,4 |
+| Córners totales del partido | 10,4 | 9,5 | 10,1 | 11,1 |
+| Córners totales 1ª parte | 4,8 | 4,2 | 3,9 | 4,2 |
+| Córners totales 2ª parte | 5,5 | 5,4 | 6,2 | 6,9 |
+| Más de 8,5 córners | 55% | 55% | 71% | 75% |
+| Más de 9,5 córners | 50% | 45% | 57% | 75% |
+| Más de 10,5 córners | 50% | 45% | 57% | 75% |
+| Faltas cometidas | 8,6 | 8,9 | 10,4 | 9,8 |
 | Faltas recibidas | 8,1 | 7,4 | 10,5 | 10,1 |
 | Amarillas propias | 1,0 | 1,0 | 1,8 | 1,6 |
 | Amarillas del rival | 1,6 | 1,5 | 1,4 | 1,2 |
-| Rojas / partido | 0,10 | 0,00 | 0,00 | 0,00 |
+| Rojas / partido | 0,09 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Bayern München | Recibe Bayern München | Tarjetas Bayern München | Goles Werder Bremen | Recibe Werder Bremen | Tarjetas Werder Bremen |
 |---|---|---|---|---|---|---|
 | 1-15' | 8 | 5 | 1 | 3 | 3 | 2 |
-| 16-30' | 9 | 2 | 0 | 2 | 7 | 4 |
+| 16-30' | 10 | 3 | 0 | 2 | 7 | 4 |
 | 31-45' | 7 | 4 | 3 | 1 | 2 | 5 |
 | 46-60' | 13 | 2 | 5 | 4 | 4 | 7 |
-| 61-75' | 13 | 5 | 8 | 9 | 2 | 2 |
-| 76-90' | 13 | 7 | 7 | 11 | 5 | 5 |
+| 61-75' | 13 | 6 | 8 | 9 | 2 | 2 |
+| 76-90' | 13 | 8 | 7 | 11 | 5 | 5 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -119,36 +119,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Bayern München
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Bundesliga | 1899 Hoffenheim 3-1 Bayern München | fuera | 3-4 | 8 (2) - 19 (9) | 0-3 |
 | 2026-12-08 | Champions League | Bayern München 3-5 Slavia Praha | casa | 13-1 | 23 (9) - 7 (5) | 0-0 |
 | 2026-12-04 | Bundesliga | Bayern München 1-0 SC Paderborn 07 | casa | 7-4 | 23 (8) - 18 (6) | 2-1 |
 | 2026-12-01 | DFB-Pokal | Bayern München 6-1 Hertha BSC | casa | 5-3 | 33 (20) - 12 (5) | 1-1 |
 | 2026-11-28 | Bundesliga | Hamburger SV 0-0 Bayern München | fuera | 4-4 | 11 (0) - 9 (3) | 0-3 |
 | 2026-11-25 | Champions League | Lille 2-1 Bayern München | fuera | 4-3 | 12 (7) - 15 (3) | 1-0 |
-| 2026-11-20 | Bundesliga | Bayern München 1-1 1. FC Köln | casa | 5-0 | 17 (1) - 7 (4) | 1-2 |
 
 ## Jugadores de Bayern München
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| D. Upamecano | D | 18 | 1505 | 5 | 0 | 20 | 1,1 | 12 | 0,7 | 23 | 4 | 0,2 | 3 | 0 |
+| A. Pavlović | M | 19 | 1476 | 5 | 3 | 16 | 0,8 | 11 | 0,6 | 20 | 11 | 0,6 | 2 | 0 |
 | M. Olise | M | 18 | 1469 | 14 | 6 | 66 | 3,7 | 39 | 2,2 | 9 | 38 | 2,1 | 3 | 1 |
-| D. Upamecano | D | 17 | 1415 | 5 | 0 | 20 | 1,2 | 12 | 0,7 | 22 | 4 | 0,2 | 3 | 0 |
+| J. Stanišić | D | 21 | 1444 | 0 | 1 | 11 | 0,5 | 3 | 0,1 | 6 | 8 | 0,4 | 3 | 0 |
 | J. Kimmich | M | 17 | 1405 | 2 | 6 | 21 | 1,2 | 8 | 0,5 | 2 | 15 | 0,9 | 1 | 1 |
-| A. Pavlović | M | 18 | 1386 | 5 | 3 | 16 | 0,9 | 11 | 0,6 | 19 | 10 | 0,6 | 2 | 0 |
-| J. Stanišić | D | 20 | 1374 | 0 | 1 | 11 | 0,6 | 3 | 0,1 | 6 | 8 | 0,4 | 3 | 0 |
-| J. Tah | D | 17 | 1273 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 11 | 2 | 0,1 | 1 | 0 |
+| J. Tah | D | 18 | 1363 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 11 | 2 | 0,1 | 1 | 0 |
+| N. Brown | M | 21 | 1236 | 4 | 3 | 22 | 1,0 | 13 | 0,6 | 8 | 11 | 0,5 | 1 | 0 |
+| T. Bischof | M | 21 | 1209 | 1 | 5 | 29 | 1,4 | 12 | 0,6 | 18 | 14 | 0,7 | 0 | 0 |
 | H. Kane | F | 15 | 1182 | 10 | 11 | 53 | 3,5 | 20 | 1,3 | 5 | 13 | 0,9 | 0 | 0 |
-| N. Brown | D | 20 | 1146 | 3 | 3 | 21 | 1,1 | 12 | 0,6 | 8 | 9 | 0,5 | 1 | 0 |
-| T. Bischof | M | 20 | 1119 | 1 | 5 | 29 | 1,4 | 12 | 0,6 | 16 | 13 | 0,7 | 0 | 0 |
 | K. Laimer | M | 15 | 1105 | 2 | 1 | 16 | 1,1 | 7 | 0,5 | 26 | 12 | 0,8 | 5 | 0 |
+| L. Karl | M | 21 | 1085 | 4 | 4 | 35 | 1,7 | 9 | 0,4 | 4 | 2 | 0,1 | 0 | 0 |
+| L. Díaz | M | 16 | 1042 | 5 | 1 | 35 | 2,2 | 18 | 1,1 | 17 | 13 | 0,8 | 0 | 0 |
 | J. Urbig | G | 12 | 1006 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
 | Kim Min-Jae | D | 14 | 1001 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 11 | 0 | 0,0 | 1 | 0 |
-| L. Karl | F | 20 | 1001 | 4 | 3 | 34 | 1,7 | 9 | 0,5 | 4 | 1 | 0,1 | 0 | 0 |
-| L. Díaz | M | 15 | 952 | 5 | 1 | 32 | 2,1 | 17 | 1,1 | 14 | 10 | 0,7 | 0 | 0 |
-| A. Davies | D | 15 | 875 | 3 | 3 | 8 | 0,5 | 4 | 0,3 | 3 | 13 | 0,9 | 0 | 0 |
+| A. Davies | D | 16 | 920 | 3 | 3 | 9 | 0,6 | 4 | 0,2 | 3 | 13 | 0,8 | 0 | 0 |
 | M. Neuer | G | 8 | 674 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
 | I. Saibari | M | 13 | 630 | 3 | 3 | 28 | 2,2 | 11 | 0,8 | 10 | 3 | 0,2 | 1 | 0 |
-| H. Ito | D | 9 | 338 | 1 | 0 | 4 | 0,4 | 2 | 0,2 | 2 | 1 | 0,1 | 0 | 0 |
-| S. Gnabry | M | 7 | 272 | 1 | 0 | 7 | 1,0 | 3 | 0,4 | 1 | 0 | 0,0 | 0 | 0 |
-| S. Boey | D | 8 | 260 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 4 | 3 | 0,4 | 0 | 0 |
+| H. Ito | D | 10 | 409 | 1 | 0 | 4 | 0,4 | 2 | 0,2 | 2 | 2 | 0,2 | 0 | 0 |
+| S. Ulreich | G | 4 | 300 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| S. Gnabry | F | 8 | 291 | 1 | 0 | 7 | 0,9 | 3 | 0,4 | 1 | 0 | 0,0 | 0 | 0 |
 
 ## Últimos partidos de Werder Bremen
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

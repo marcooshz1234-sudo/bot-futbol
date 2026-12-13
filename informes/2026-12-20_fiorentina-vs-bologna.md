@@ -1,7 +1,7 @@
 # Fiorentina – Bologna
 **Serie A** · Regular Season - 16 · 20/12/2026 12:30 (hora España) · Stadio Artemio Franchi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 14:22_
@@ -51,50 +51,50 @@ _Actualizadas: 13/12 14:22_
 ## Estadísticas de equipo
 | | Fiorentina (total) | Fiorentina en casa | Bologna (total) | Bologna fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 9 | 15 | 8 |
-| Forma (últimos 5) | VDDEV | VEEDE | DVEEV | DEVVV |
-| Balance | 5V 3E 8D | 3V 3E 3D | 6V 4E 5D | 4V 1E 3D |
-| Goles a favor / partido | 1,69 | 1,89 | 1,27 | 1,38 |
-| Goles en contra / partido | 1,94 | 1,67 | 1,13 | 1,00 |
-| Goles a favor 1ª parte | 0,62 | 0,78 | 0,53 | 0,38 |
-| Goles a favor 2ª parte | 1,06 | 1,11 | 0,73 | 1,00 |
+| Partidos analizados | 17 | 9 | 15 | 8 |
+| Forma (últimos 5) | DVDDE | VEEDE | DVEEV | DEVVV |
+| Balance | 5V 3E 9D | 3V 3E 3D | 6V 4E 5D | 4V 1E 3D |
+| Goles a favor / partido | 1,59 | 1,89 | 1,27 | 1,38 |
+| Goles en contra / partido | 1,88 | 1,67 | 1,13 | 1,00 |
+| Goles a favor 1ª parte | 0,59 | 0,78 | 0,53 | 0,38 |
+| Goles a favor 2ª parte | 1,00 | 1,11 | 0,73 | 1,00 |
 | Goles en contra 1ª parte | 0,94 | 0,89 | 0,33 | 0,25 |
-| Goles en contra 2ª parte | 1,00 | 0,78 | 0,80 | 0,75 |
-| Más de 1,5 goles | 94% | 100% | 67% | 62% |
-| Más de 2,5 goles | 88% | 89% | 47% | 50% |
-| Más de 3,5 goles | 50% | 56% | 20% | 12% |
-| Ambos marcan | 69% | 78% | 60% | 50% |
+| Goles en contra 2ª parte | 0,94 | 0,78 | 0,80 | 0,75 |
+| Más de 1,5 goles | 88% | 100% | 67% | 62% |
+| Más de 2,5 goles | 82% | 89% | 47% | 50% |
+| Más de 3,5 goles | 47% | 56% | 20% | 12% |
+| Ambos marcan | 65% | 78% | 60% | 50% |
 | Portería a cero | 6% | 11% | 20% | 25% |
-| Se queda sin marcar | 25% | 11% | 27% | 38% |
-| xG a favor | 1,69 | 2,02 | 1,57 | 1,64 |
-| xG en contra | 1,43 | 1,23 | 1,49 | 1,17 |
-| Tiros / partido | 16,5 | 19,7 | 13,7 | 13,4 |
-| Tiros a puerta / partido | 5,8 | 6,2 | 4,7 | 4,9 |
+| Se queda sin marcar | 29% | 11% | 27% | 38% |
+| xG a favor | 1,73 | 2,02 | 1,57 | 1,64 |
+| xG en contra | 1,38 | 1,23 | 1,49 | 1,17 |
+| Tiros / partido | 16,8 | 19,7 | 13,7 | 13,4 |
+| Tiros a puerta / partido | 5,6 | 6,2 | 4,7 | 4,9 |
 | Tiros recibidos | 12,9 | 11,3 | 12,3 | 11,4 |
-| Tiros a puerta recibidos | 4,9 | 4,6 | 3,8 | 3,2 |
+| Tiros a puerta recibidos | 4,7 | 4,6 | 3,8 | 3,2 |
 | Posesión media % | 48 | 49 | 48 | 47 |
-| Córners a favor | 5,0 | 6,0 | 5,0 | 4,8 |
+| Córners a favor | 4,9 | 6,0 | 5,0 | 4,8 |
 | Córners en contra | 4,1 | 4,7 | 5,1 | 4,4 |
-| Córners a favor 1ª parte | 2,1 | 2,3 | 2,1 | 1,9 |
+| Córners a favor 1ª parte | 2,0 | 2,3 | 2,1 | 1,9 |
 | Córners a favor 2ª parte | 2,9 | 3,7 | 2,9 | 2,9 |
-| Córners totales del partido | 9,1 | 10,7 | 10,1 | 9,1 |
+| Córners totales del partido | 9,0 | 10,7 | 10,1 | 9,1 |
 | Córners totales 1ª parte | 3,9 | 4,8 | 4,1 | 3,4 |
-| Córners totales 2ª parte | 5,2 | 5,9 | 6,0 | 5,8 |
-| Más de 8,5 córners | 50% | 78% | 60% | 62% |
-| Más de 9,5 córners | 38% | 56% | 53% | 50% |
-| Más de 10,5 córners | 25% | 44% | 40% | 25% |
-| Faltas cometidas | 12,1 | 12,6 | 13,2 | 12,5 |
-| Faltas recibidas | 12,2 | 12,6 | 14,1 | 14,1 |
+| Córners totales 2ª parte | 5,1 | 5,9 | 6,0 | 5,8 |
+| Más de 8,5 córners | 47% | 78% | 60% | 62% |
+| Más de 9,5 córners | 35% | 56% | 53% | 50% |
+| Más de 10,5 córners | 24% | 44% | 40% | 25% |
+| Faltas cometidas | 12,4 | 12,6 | 13,2 | 12,5 |
+| Faltas recibidas | 12,6 | 12,6 | 14,1 | 14,1 |
 | Amarillas propias | 1,9 | 1,8 | 2,1 | 1,8 |
-| Amarillas del rival | 1,8 | 1,8 | 2,3 | 1,8 |
+| Amarillas del rival | 1,9 | 1,8 | 2,3 | 1,8 |
 | Rojas / partido | 0,00 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Fiorentina | Recibe Fiorentina | Tarjetas Fiorentina | Goles Bologna | Recibe Bologna | Tarjetas Bologna |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 4 | 3 | 3 | 2 | 0 |
+| 1-15' | 2 | 4 | 4 | 3 | 2 | 0 |
 | 16-30' | 2 | 5 | 4 | 1 | 2 | 5 |
-| 31-45' | 6 | 6 | 3 | 4 | 1 | 7 |
+| 31-45' | 6 | 7 | 4 | 4 | 1 | 7 |
 | 46-60' | 7 | 6 | 6 | 5 | 2 | 5 |
 | 61-75' | 5 | 5 | 8 | 3 | 5 | 5 |
 | 76-90' | 5 | 5 | 7 | 3 | 5 | 9 |
@@ -115,36 +115,36 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Fiorentina
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Serie A | Parma 1-0 Fiorentina | fuera | 3-4 | 21 (3) - 13 (2) | 2-5 |
 | 2026-12-07 | Serie A | Fiorentina 3-1 Cagliari | casa | 8-3 | 27 (11) - 5 (3) | 1-2 |
 | 2026-11-29 | Serie A | Udinese 1-0 Fiorentina | fuera | 4-3 | 7 (3) - 14 (4) | 2-1 |
 | 2026-11-23 | Serie A | Monza 3-0 Fiorentina | fuera | 7-3 | 17 (8) - 13 (5) | 1-0 |
 | 2026-11-08 | Serie A | Fiorentina 2-2 Juventus | casa | 5-12 | 22 (6) - 18 (6) | 1-3 |
 | 2026-11-02 | Serie A | Sassuolo 2-4 Fiorentina | fuera | 3-5 | 15 (6) - 7 (2) | 3-2 |
-| 2026-10-29 | Serie A | Fiorentina 2-2 Atalanta | casa | 8-2 | 26 (4) - 10 (5) | 3-2 |
 
 ## Jugadores de Fiorentina
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| David de Gea | G | 16 | 1394 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 1 | 0 |
-| R. Drăgușin | D | 16 | 1392 | 0 | 2 | 7 | 0,4 | 1 | 0,1 | 18 | 11 | 0,7 | 3 | 0 |
-| C. Ndour | M | 16 | 1377 | 1 | 2 | 21 | 1,3 | 7 | 0,4 | 21 | 4 | 0,2 | 2 | 0 |
-| Franco Mastantuono | F | 16 | 1182 | 4 | 0 | 45 | 2,8 | 15 | 0,9 | 13 | 30 | 1,9 | 3 | 0 |
-| Mateo Pellegrino | F | 15 | 1143 | 7 | 0 | 32 | 2,1 | 16 | 1,1 | 15 | 20 | 1,3 | 2 | 0 |
-| Álex Jiménez | D | 14 | 1074 | 2 | 4 | 11 | 0,8 | 4 | 0,3 | 4 | 13 | 0,9 | 1 | 0 |
+| David de Gea | G | 17 | 1484 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 1 | 0 |
+| R. Drăgușin | D | 17 | 1482 | 0 | 2 | 7 | 0,4 | 1 | 0,1 | 18 | 12 | 0,7 | 3 | 0 |
+| C. Ndour | M | 17 | 1442 | 1 | 2 | 21 | 1,2 | 7 | 0,4 | 25 | 5 | 0,3 | 2 | 0 |
+| Franco Mastantuono | M | 17 | 1266 | 4 | 0 | 48 | 2,8 | 16 | 0,9 | 16 | 32 | 1,9 | 3 | 0 |
+| Mateo Pellegrino | F | 16 | 1233 | 7 | 0 | 36 | 2,2 | 17 | 1,1 | 16 | 22 | 1,4 | 2 | 0 |
+| Álex Jiménez | D | 15 | 1164 | 2 | 4 | 12 | 0,8 | 5 | 0,3 | 5 | 13 | 0,9 | 2 | 0 |
 | N. Fagioli | M | 13 | 911 | 0 | 2 | 8 | 0,6 | 4 | 0,3 | 7 | 11 | 0,8 | 1 | 0 |
-| A. Njie | F | 13 | 854 | 3 | 3 | 19 | 1,5 | 9 | 0,7 | 16 | 16 | 1,2 | 2 | 0 |
-| João Mário | D | 12 | 789 | 1 | 1 | 11 | 0,9 | 4 | 0,3 | 9 | 16 | 1,3 | 0 | 0 |
+| A. Njie | F | 14 | 899 | 3 | 3 | 21 | 1,5 | 9 | 0,6 | 17 | 16 | 1,1 | 2 | 0 |
+| João Mário | D | 13 | 854 | 1 | 1 | 12 | 0,9 | 4 | 0,3 | 10 | 17 | 1,3 | 1 | 0 |
+| M. Brescianini | M | 14 | 805 | 0 | 2 | 6 | 0,4 | 3 | 0,2 | 9 | 8 | 0,6 | 0 | 0 |
 | Viery | D | 12 | 744 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 11 | 3 | 0,2 | 3 | 0 |
-| M. Brescianini | M | 13 | 715 | 0 | 2 | 6 | 0,5 | 3 | 0,2 | 7 | 6 | 0,5 | 0 | 0 |
+| L. Ranieri | D | 9 | 732 | 1 | 0 | 4 | 0,4 | 1 | 0,1 | 11 | 7 | 0,8 | 3 | 0 |
 | Valde | D | 13 | 703 | 1 | 0 | 4 | 0,3 | 2 | 0,2 | 10 | 9 | 0,7 | 2 | 0 |
-| L. Ranieri | D | 8 | 642 | 1 | 0 | 4 | 0,5 | 1 | 0,1 | 9 | 5 | 0,6 | 3 | 0 |
-| C. Inao OulaÃ¯ | M | 11 | 607 | 1 | 0 | 7 | 0,6 | 2 | 0,2 | 13 | 17 | 1,5 | 3 | 0 |
-| A. Atta | M | 8 | 424 | 0 | 0 | 10 | 1,2 | 4 | 0,5 | 2 | 3 | 0,4 | 0 | 0 |
-| W. Gnonto | M | 11 | 416 | 1 | 0 | 9 | 0,8 | 4 | 0,4 | 11 | 4 | 0,4 | 2 | 0 |
+| C. Inao OulaÃ¯ | M | 12 | 697 | 1 | 0 | 8 | 0,7 | 2 | 0,2 | 13 | 21 | 1,8 | 3 | 0 |
+| A. Atta | M | 9 | 469 | 0 | 0 | 10 | 1,1 | 4 | 0,4 | 2 | 4 | 0,4 | 0 | 0 |
+| W. Gnonto | F | 12 | 441 | 1 | 0 | 9 | 0,8 | 4 | 0,3 | 12 | 6 | 0,5 | 2 | 0 |
 | Pote | F | 12 | 392 | 1 | 2 | 15 | 1,2 | 6 | 0,5 | 6 | 2 | 0,2 | 1 | 0 |
 | M. Pongračić | D | 7 | 311 | 1 | 0 | 3 | 0,4 | 1 | 0,1 | 9 | 2 | 0,3 | 0 | 0 |
-| Beto | F | 13 | 253 | 0 | 2 | 12 | 0,9 | 1 | 0,1 | 6 | 1 | 0,1 | 0 | 0 |
-| Dodô | D | 5 | 181 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 2 | 2 | 0,4 | 1 | 0 |
+| Beto | F | 14 | 259 | 0 | 2 | 13 | 0,9 | 1 | 0,1 | 7 | 1 | 0,1 | 0 | 0 |
+| Dodô | D | 6 | 206 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 2 | 2 | 0,3 | 1 | 0 |
 
 ## Últimos partidos de Bologna
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

@@ -1,7 +1,7 @@
 # NEC Nijmegen – ADO Den Haag
 **Eredivisie** · Regular Season - 17 · 20/12/2026 12:15 (hora España) · Goffertstadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 14:22_
@@ -53,53 +53,53 @@ _Actualizadas: 13/12 14:22_
 ## Estadísticas de equipo
 | | NEC Nijmegen (total) | NEC Nijmegen en casa | ADO Den Haag (total) | ADO Den Haag fuera |
 |---|---|---|---|---|
-| Partidos analizados | 25 | 13 | 15 | 8 |
-| Forma (últimos 5) | VVDVD | DVDVE | DDVDE | DDEED |
-| Balance | 9V 7E 9D | 3V 5E 5D | 2V 4E 9D | 0V 3E 5D |
-| Goles a favor / partido | 1,64 | 1,54 | 1,33 | 0,75 |
-| Goles en contra / partido | 1,80 | 1,85 | 2,20 | 2,00 |
-| Goles a favor 1ª parte | 0,64 | 0,31 | 0,33 | 0,38 |
-| Goles a favor 2ª parte | 1,00 | 1,23 | 1,00 | 0,38 |
-| Goles en contra 1ª parte | 1,12 | 1,23 | 1,20 | 1,00 |
-| Goles en contra 2ª parte | 0,68 | 0,62 | 1,00 | 1,00 |
-| Más de 1,5 goles | 88% | 92% | 93% | 88% |
-| Más de 2,5 goles | 76% | 77% | 67% | 50% |
-| Más de 3,5 goles | 56% | 62% | 53% | 38% |
-| Ambos marcan | 72% | 92% | 73% | 50% |
-| Portería a cero | 8% | 0% | 0% | 0% |
-| Se queda sin marcar | 24% | 8% | 27% | 50% |
-| xG a favor | 1,74 | 1,84 | 1,14 | 0,67 |
-| xG en contra | 1,65 | 1,59 | 1,96 | 2,06 |
-| Tiros / partido | 15,6 | 17,8 | 12,4 | 9,1 |
-| Tiros a puerta / partido | 5,2 | 5,8 | 4,0 | 2,4 |
-| Tiros recibidos | 11,6 | 10,9 | 17,4 | 22,1 |
-| Tiros a puerta recibidos | 4,6 | 4,0 | 6,7 | 7,4 |
-| Posesión media % | 56 | 60 | 48 | 41 |
-| Córners a favor | 5,0 | 5,8 | 3,8 | 2,9 |
-| Córners en contra | 3,2 | 2,9 | 5,9 | 8,7 |
-| Córners a favor 1ª parte | 2,1 | 2,5 | 2,2 | 1,4 |
-| Córners a favor 2ª parte | 2,9 | 3,4 | 1,6 | 1,4 |
-| Córners totales del partido | 8,2 | 8,8 | 9,7 | 11,6 |
-| Córners totales 1ª parte | 3,6 | 3,8 | 5,1 | 5,4 |
-| Córners totales 2ª parte | 4,6 | 4,9 | 4,6 | 6,1 |
-| Más de 8,5 córners | 36% | 38% | 57% | 71% |
-| Más de 9,5 córners | 28% | 31% | 50% | 71% |
-| Más de 10,5 córners | 28% | 31% | 36% | 57% |
-| Faltas cometidas | 12,2 | 11,1 | 13,1 | 10,4 |
-| Faltas recibidas | 12,6 | 12,8 | 10,5 | 9,0 |
-| Amarillas propias | 1,7 | 1,4 | 1,6 | 1,9 |
-| Amarillas del rival | 1,8 | 2,1 | 1,5 | 1,1 |
-| Rojas / partido | 0,08 | 0,08 | 0,14 | 0,29 |
+| Partidos analizados | 26 | 13 | 16 | 9 |
+| Forma (últimos 5) | VVVDV | DVDVE | EDDVD | EDDEE |
+| Balance | 10V 7E 9D | 3V 5E 5D | 2V 5E 9D | 0V 4E 5D |
+| Goles a favor / partido | 1,62 | 1,54 | 1,25 | 0,67 |
+| Goles en contra / partido | 1,73 | 1,85 | 2,06 | 1,78 |
+| Goles a favor 1ª parte | 0,65 | 0,31 | 0,31 | 0,33 |
+| Goles a favor 2ª parte | 0,96 | 1,23 | 0,94 | 0,33 |
+| Goles en contra 1ª parte | 1,08 | 1,23 | 1,12 | 0,89 |
+| Goles en contra 2ª parte | 0,65 | 0,62 | 0,94 | 0,89 |
+| Más de 1,5 goles | 85% | 92% | 88% | 78% |
+| Más de 2,5 goles | 73% | 77% | 62% | 44% |
+| Más de 3,5 goles | 54% | 62% | 50% | 33% |
+| Ambos marcan | 69% | 92% | 69% | 44% |
+| Portería a cero | 12% | 0% | 6% | 11% |
+| Se queda sin marcar | 23% | 8% | 31% | 56% |
+| xG a favor | 1,73 | 1,84 | 1,16 | 0,78 |
+| xG en contra | 1,64 | 1,59 | 1,85 | 1,85 |
+| Tiros / partido | 15,5 | 17,8 | 12,6 | 9,9 |
+| Tiros a puerta / partido | 5,2 | 5,8 | 3,9 | 2,4 |
+| Tiros recibidos | 11,5 | 10,9 | 16,6 | 20,1 |
+| Tiros a puerta recibidos | 4,6 | 4,0 | 6,3 | 6,5 |
+| Posesión media % | 56 | 60 | 48 | 42 |
+| Córners a favor | 5,1 | 5,8 | 3,9 | 3,1 |
+| Córners en contra | 3,3 | 2,9 | 5,5 | 7,6 |
+| Córners a favor 1ª parte | 2,2 | 2,5 | 2,3 | 1,6 |
+| Córners a favor 2ª parte | 2,9 | 3,4 | 1,6 | 1,5 |
+| Córners totales del partido | 8,4 | 8,8 | 9,4 | 10,8 |
+| Córners totales 1ª parte | 3,7 | 3,8 | 5,0 | 5,1 |
+| Córners totales 2ª parte | 4,7 | 4,9 | 4,4 | 5,6 |
+| Más de 8,5 córners | 38% | 38% | 53% | 62% |
+| Más de 9,5 córners | 31% | 31% | 47% | 62% |
+| Más de 10,5 córners | 31% | 31% | 33% | 50% |
+| Faltas cometidas | 12,2 | 11,1 | 13,1 | 10,9 |
+| Faltas recibidas | 12,6 | 12,8 | 10,4 | 9,0 |
+| Amarillas propias | 1,8 | 1,4 | 1,7 | 1,9 |
+| Amarillas del rival | 1,8 | 2,1 | 1,5 | 1,2 |
+| Rojas / partido | 0,08 | 0,08 | 0,13 | 0,25 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles NEC Nijmegen | Recibe NEC Nijmegen | Tarjetas NEC Nijmegen | Goles ADO Den Haag | Recibe ADO Den Haag | Tarjetas ADO Den Haag |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 7 | 4 | 2 | 5 | 1 |
-| 16-30' | 6 | 7 | 4 | 3 | 4 | 1 |
-| 31-45' | 6 | 14 | 9 | 0 | 9 | 5 |
+| 16-30' | 6 | 7 | 5 | 3 | 4 | 1 |
+| 31-45' | 7 | 14 | 9 | 0 | 9 | 5 |
 | 46-60' | 6 | 6 | 3 | 8 | 4 | 6 |
-| 61-75' | 8 | 8 | 6 | 3 | 9 | 5 |
-| 76-90' | 11 | 3 | 19 | 4 | 2 | 9 |
+| 61-75' | 8 | 8 | 8 | 3 | 9 | 6 |
+| 76-90' | 11 | 3 | 20 | 4 | 2 | 10 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -117,67 +117,67 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de NEC Nijmegen
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Eredivisie | AZ Alkmaar 0-1 NEC Nijmegen | fuera | 9-4 | 15 (4) - 8 (4) | 4-2 |
 | 2026-12-10 | Europa League | Ararat-Armenia 2-3 NEC Nijmegen | fuera | 3-3 | 17 (7) - 8 (6) | 2-2 |
 | 2026-12-05 | Eredivisie | Sparta Rotterdam 0-3 NEC Nijmegen | fuera | 5-3 | 15 (7) - 5 (3) | 1-2 |
 | 2026-11-29 | Eredivisie | NEC Nijmegen 0-1 Twente | casa | 4-4 | 14 (3) - 12 (4) | 3-2 |
 | 2026-11-26 | Europa League | NEC Nijmegen 3-1 Rennes | casa | 1-5 | 16 (4) - 21 (8) | 3-3 |
 | 2026-11-21 | Eredivisie | NEC Nijmegen 1-4 PSV Eindhoven | casa | 5-3 | 13 (8) - 16 (4) | 2-3 |
-| 2026-11-08 | Eredivisie | Utrecht 2-3 NEC Nijmegen | fuera | 8-3 | 16 (7) - 16 (5) | 3-2 |
 
 ## Jugadores de NEC Nijmegen
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| N. Lebreton | M | 25 | 2035 | 3 | 1 | 41 | 1,6 | 10 | 0,4 | 34 | 53 | 2,1 | 7 | 0 |
-| G. Crettaz | G | 22 | 1878 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 5 | 0,2 | 0 | 1 |
-| D. Nejašmić | M | 22 | 1862 | 1 | 2 | 11 | 0,5 | 6 | 0,3 | 12 | 19 | 0,9 | 0 | 0 |
+| N. Lebreton | M | 26 | 2125 | 3 | 1 | 42 | 1,6 | 10 | 0,4 | 38 | 56 | 2,2 | 8 | 0 |
+| G. Crettaz | G | 23 | 1968 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,3 | 0 | 1 |
+| D. Nejašmić | D | 23 | 1952 | 1 | 2 | 11 | 0,5 | 6 | 0,3 | 12 | 21 | 0,9 | 0 | 0 |
+| B. Linssen | F | 24 | 1903 | 10 | 0 | 48 | 2,0 | 21 | 0,9 | 45 | 7 | 0,3 | 3 | 1 |
 | T. Chery | M | 22 | 1838 | 7 | 4 | 54 | 2,5 | 25 | 1,1 | 8 | 11 | 0,5 | 0 | 0 |
-| B. Linssen | F | 23 | 1830 | 9 | 0 | 47 | 2,0 | 20 | 0,9 | 45 | 7 | 0,3 | 3 | 1 |
-| Clement Bischoff | M | 23 | 1663 | 7 | 2 | 32 | 1,4 | 12 | 0,5 | 12 | 39 | 1,7 | 5 | 0 |
-| D. Tadić | M | 20 | 1608 | 2 | 5 | 19 | 0,9 | 9 | 0,5 | 12 | 14 | 0,7 | 1 | 0 |
+| Clement Bischoff | M | 24 | 1753 | 7 | 2 | 35 | 1,5 | 14 | 0,6 | 13 | 39 | 1,6 | 6 | 0 |
+| D. Tadić | F | 21 | 1698 | 2 | 5 | 19 | 0,9 | 9 | 0,4 | 12 | 14 | 0,7 | 1 | 0 |
+| Deveron Fonville | D | 19 | 1474 | 0 | 1 | 4 | 0,2 | 1 | 0,1 | 20 | 16 | 0,8 | 1 | 0 |
 | T. Storm | D | 19 | 1472 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 21 | 11 | 0,6 | 3 | 0 |
-| Deveron Fonville | D | 18 | 1457 | 0 | 1 | 4 | 0,2 | 1 | 0,1 | 20 | 15 | 0,8 | 1 | 0 |
-| Jamiro Monteiro | M | 21 | 1060 | 1 | 1 | 16 | 0,8 | 9 | 0,4 | 23 | 14 | 0,7 | 3 | 0 |
-| A. Kaplan | D | 13 | 966 | 0 | 0 | 12 | 0,9 | 3 | 0,2 | 13 | 25 | 1,9 | 3 | 0 |
+| Jamiro Monteiro | M | 22 | 1150 | 1 | 1 | 17 | 0,8 | 9 | 0,4 | 25 | 15 | 0,7 | 3 | 0 |
+| A. Kaplan | D | 14 | 1056 | 0 | 1 | 13 | 0,9 | 3 | 0,2 | 15 | 26 | 1,9 | 3 | 0 |
 | Gabriel Brás | D | 12 | 760 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 9 | 7 | 0,6 | 1 | 0 |
-| Kevin Kers | F | 18 | 738 | 2 | 1 | 19 | 1,1 | 5 | 0,3 | 13 | 11 | 0,6 | 1 | 0 |
-| W. Willumsson | M | 17 | 547 | 1 | 1 | 8 | 0,5 | 2 | 0,1 | 7 | 8 | 0,5 | 3 | 0 |
-| Adam Tahaui | M | 12 | 520 | 2 | 0 | 12 | 1,0 | 3 | 0,2 | 4 | 11 | 0,9 | 0 | 0 |
+| Kevin Kers | F | 19 | 743 | 2 | 1 | 19 | 1,0 | 5 | 0,3 | 13 | 11 | 0,6 | 1 | 0 |
+| Adam Tahaui | M | 13 | 605 | 2 | 0 | 14 | 1,1 | 4 | 0,3 | 5 | 14 | 1,1 | 0 | 0 |
+| D. Geiger | M | 14 | 553 | 0 | 1 | 4 | 0,3 | 2 | 0,1 | 12 | 8 | 0,6 | 1 | 0 |
+| W. Willumsson | M | 18 | 552 | 1 | 1 | 8 | 0,4 | 2 | 0,1 | 7 | 8 | 0,4 | 3 | 0 |
+| M. Bakker | D | 8 | 528 | 0 | 1 | 4 | 0,5 | 2 | 0,2 | 6 | 0 | 0,0 | 2 | 0 |
 | K. Sierhuis | F | 16 | 501 | 3 | 1 | 24 | 1,5 | 9 | 0,6 | 4 | 10 | 0,6 | 1 | 0 |
 | P. Schuurs | D | 12 | 500 | 2 | 2 | 7 | 0,6 | 4 | 0,3 | 6 | 0 | 0,0 | 0 | 0 |
-| D. Geiger | M | 13 | 468 | 0 | 1 | 4 | 0,3 | 2 | 0,2 | 11 | 8 | 0,6 | 0 | 0 |
 | Brayann Pereira | D | 7 | 454 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 8 | 8 | 1,1 | 3 | 0 |
-| M. Bakker | D | 7 | 438 | 0 | 1 | 3 | 0,4 | 2 | 0,3 | 5 | 0 | 0,0 | 1 | 0 |
 
 ## Últimos partidos de ADO Den Haag
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Eredivisie | Willem II 0-0 ADO Den Haag | fuera | 5-0 | 15 (2) - 6 (0) | 2-2 |
 | 2026-11-29 | Eredivisie | ADO Den Haag 3-4 Utrecht | casa | 4-4 | 22 (10) - 8 (5) | 2-6 |
 | 2026-11-22 | Eredivisie | Ajax 3-0 ADO Den Haag | fuera | 3-8 | 4 (1) - 21 (10) | 0-1 |
 | 2026-11-07 | Eredivisie | ADO Den Haag 3-1 Sparta Rotterdam | casa | 5-9 | 13 (7) - 16 (6) | 1-0 |
 | 2026-11-01 | Eredivisie | PEC Zwolle 1-0 ADO Den Haag | fuera | 2-8 | 12 (3) - 24 (5) | 3-3 |
 | 2026-10-27 | KNVB Beker | Excelsior '31 1-1 ADO Den Haag | fuera | –-– | – (–) - – (–) | –-– |
-| 2026-10-24 | Eredivisie | ADO Den Haag 2-3 Heerenveen | casa | 8-2 | 22 (7) - 16 (5) | 1-0 |
 
 ## Jugadores de ADO Den Haag
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| K. Nikiéma | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
-| J. Kilo | M | 14 | 1260 | 2 | 3 | 8 | 0,6 | 7 | 0,5 | 19 | 12 | 0,9 | 2 | 0 |
-| E. Rottier | M | 14 | 1154 | 3 | 4 | 19 | 1,4 | 7 | 0,5 | 12 | 18 | 1,3 | 2 | 0 |
-| P. Mulder | D | 14 | 1126 | 0 | 0 | 9 | 0,6 | 1 | 0,1 | 23 | 7 | 0,5 | 3 | 0 |
-| M. Hokke | D | 13 | 1003 | 0 | 1 | 7 | 0,5 | 2 | 0,2 | 7 | 5 | 0,4 | 1 | 1 |
-| Y. Eduardo | F | 13 | 962 | 5 | 2 | 16 | 1,2 | 7 | 0,5 | 19 | 15 | 1,2 | 3 | 0 |
-| M. Waem | D | 12 | 836 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 12 | 3 | 0,2 | 3 | 1 |
-| O. Raterink | D | 11 | 709 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 5 | 0,5 | 1 | 0 |
-| D. van Mieghem | M | 14 | 687 | 1 | 0 | 18 | 1,3 | 9 | 0,6 | 6 | 12 | 0,9 | 0 | 0 |
+| K. Nikiéma | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
+| J. Kilo | M | 15 | 1350 | 2 | 3 | 9 | 0,6 | 7 | 0,5 | 21 | 13 | 0,9 | 2 | 0 |
+| E. Rottier | M | 15 | 1244 | 3 | 4 | 20 | 1,3 | 7 | 0,5 | 12 | 22 | 1,5 | 2 | 0 |
+| P. Mulder | D | 15 | 1216 | 0 | 0 | 10 | 0,7 | 2 | 0,1 | 25 | 8 | 0,5 | 4 | 0 |
+| M. Hokke | D | 14 | 1093 | 0 | 1 | 7 | 0,5 | 2 | 0,1 | 7 | 5 | 0,4 | 1 | 1 |
+| Y. Eduardo | F | 14 | 1052 | 5 | 2 | 19 | 1,4 | 7 | 0,5 | 21 | 15 | 1,1 | 4 | 0 |
+| M. Waem | D | 13 | 907 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 13 | 3 | 0,2 | 3 | 1 |
+| O. Raterink | D | 12 | 799 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 8 | 6 | 0,5 | 1 | 0 |
+| D. van Mieghem | M | 15 | 750 | 1 | 0 | 18 | 1,2 | 9 | 0,6 | 6 | 13 | 0,9 | 0 | 0 |
 | J. Jensen-Abbew | D | 10 | 601 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 7 | 2 | 0,2 | 0 | 0 |
-| S. Sylla | D | 13 | 581 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 11 | 14 | 1,1 | 3 | 0 |
+| S. Sylla | D | 14 | 600 | 1 | 0 | 2 | 0,1 | 1 | 0,1 | 11 | 14 | 1,0 | 3 | 0 |
 | J. Hawkins | M | 11 | 566 | 0 | 1 | 10 | 0,9 | 3 | 0,3 | 8 | 10 | 0,9 | 1 | 0 |
 | N. Thomas | M | 10 | 553 | 4 | 1 | 11 | 1,1 | 6 | 0,6 | 8 | 12 | 1,2 | 1 | 0 |
-| J. Bal | F | 13 | 412 | 1 | 0 | 12 | 0,9 | 4 | 0,3 | 12 | 3 | 0,2 | 0 | 0 |
+| J. Bal | F | 14 | 439 | 1 | 0 | 12 | 0,9 | 4 | 0,3 | 12 | 3 | 0,2 | 0 | 0 |
+| J. Žambůrek | M | 8 | 389 | 0 | 0 | 5 | 0,6 | 1 | 0,1 | 9 | 6 | 0,8 | 0 | 0 |
 | M. Šín | M | 7 | 366 | 0 | 0 | 7 | 1,0 | 2 | 0,3 | 9 | 3 | 0,4 | 0 | 0 |
-| J. Žambůrek | M | 7 | 326 | 0 | 0 | 5 | 0,7 | 1 | 0,1 | 8 | 6 | 0,9 | 0 | 0 |
+| M. Jiménez | M | 6 | 292 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 10 | 2 | 0,3 | 1 | 0 |
 | L. Wilhelm | D | 6 | 276 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 0 | 0,0 | 0 | 0 |
 | Illaijh de Ruijter | D | 6 | 269 | 0 | 0 | 3 | 0,5 | 0 | 0,0 | 2 | 3 | 0,5 | 0 | 0 |
-| M. Jiménez | M | 5 | 265 | 0 | 0 | 2 | 0,4 | 0 | 0,0 | 7 | 2 | 0,4 | 1 | 0 |
-| Finn de Bruin | M | 4 | 176 | 0 | 1 | 5 | 1,2 | 0 | 0,0 | 0 | 0 | 0,0 | 1 | 0 |
+| C. Peupion | M | 5 | 223 | 0 | 2 | 10 | 2,0 | 4 | 0,8 | 3 | 3 | 0,6 | 0 | 0 |

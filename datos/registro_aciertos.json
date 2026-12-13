@@ -18051,7 +18051,8 @@
   "movimiento": null,
   "ventaja": 0.151,
   "prob_aprendida": 0.549,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-1"
  },
  "1570485|Away Corners Over/Under|Over 4.5": {
   "partido_id": 1570485,
@@ -18073,7 +18074,8 @@
   "movimiento": null,
   "ventaja": 0.211,
   "prob_aprendida": 0.478,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-1"
  },
  "1563313|Home Team Total Cards|Over 1.5": {
   "partido_id": 1563313,
@@ -18440,7 +18442,8 @@
   "movimiento": null,
   "ventaja": 0.187,
   "prob_aprendida": 0.605,
-  "acierto": null
+  "acierto": true,
+  "marcador": "0-1"
  },
  "1570068|Away Corners Over/Under|Over 3.5": {
   "partido_id": 1570068,
@@ -18965,7 +18968,8 @@
   "movimiento": null,
   "ventaja": 0.069,
   "prob_aprendida": 0.55,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-0"
  },
  "1563327|Match Winner|Away": {
   "partido_id": 1563327,
@@ -18987,7 +18991,8 @@
   "movimiento": 0.105,
   "ventaja": 0.124,
   "prob_aprendida": 0.505,
-  "acierto": null
+  "acierto": false,
+  "marcador": "2-2"
  },
  "1608402|Match Winner|Home": {
   "partido_id": 1608402,
@@ -19009,7 +19014,8 @@
   "movimiento": null,
   "ventaja": 0.025,
   "prob_aprendida": 0.629,
-  "acierto": null
+  "acierto": false,
+  "marcador": "1-2"
  },
  "1575252|Home Team Total Cards|Over 1.5": {
   "partido_id": 1575252,
@@ -19031,7 +19037,8 @@
   "movimiento": null,
   "ventaja": 0.151,
   "prob_aprendida": 0.611,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-4"
  },
  "1576561|Double Chance|Home/Draw": {
   "partido_id": 1576561,
@@ -19202,16 +19209,16 @@
   "opcion": "Away",
   "tipo": "tiros",
   "texto": "Tottenham hace más tiros",
-  "cuota": 1.4,
+  "cuota": 1.44,
   "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
   "valor_mercado": null,
-  "movimiento": 0.053,
-  "ventaja": 0.036,
-  "prob_aprendida": 0.484,
+  "movimiento": 0.083,
+  "ventaja": 0.056,
+  "prob_aprendida": 0.487,
   "acierto": null
  },
  "1550231|Home Team Total Cards|Over 0.5": {
@@ -19277,7 +19284,7 @@
   "valor_mercado": -0.027,
   "movimiento": null,
   "ventaja": 0.135,
-  "prob_aprendida": 0.619,
+  "prob_aprendida": 0.616,
   "acierto": null
  },
  "1552261|To Win Either Half|Home": {
@@ -19299,7 +19306,7 @@
   "valor_mercado": 0.029,
   "movimiento": null,
   "ventaja": 0.244,
-  "prob_aprendida": 0.635,
+  "prob_aprendida": 0.628,
   "acierto": null
  },
  "1552261|Double Chance|Home/Draw": {
@@ -19318,10 +19325,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.031,
+  "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.163,
-  "prob_aprendida": 0.677,
+  "prob_aprendida": 0.646,
   "acierto": null
  },
  "1570066|Total - Away|Over 0.5": {
@@ -19344,7 +19351,8 @@
   "movimiento": 0.0,
   "ventaja": 0.194,
   "prob_aprendida": 0.571,
-  "acierto": null
+  "acierto": false,
+  "marcador": "1-0"
  },
  "1550239|Double Chance|Home/Draw": {
   "partido_id": 1550239,
@@ -19365,7 +19373,7 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.201,
-  "prob_aprendida": 0.64,
+  "prob_aprendida": 0.634,
   "acierto": null
  }
 }

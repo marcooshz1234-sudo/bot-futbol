@@ -1,10 +1,10 @@
 # Bournemouth – Coventry
 **Premier League** · Regular Season - 16 · 19/12/2026 16:00 (hora España) · Vitality Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:15_
+_Actualizadas: 13/12 21:00_
 
 - **1X2:** 1 **1.45**  ·  X **4.33**  ·  2 **6.25**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.20**  ·  X2 **2.62**
@@ -51,53 +51,53 @@ _Actualizadas: 12/12 20:15_
 ## Estadísticas de equipo
 | | Bournemouth (total) | Bournemouth en casa | Coventry (total) | Coventry fuera |
 |---|---|---|---|---|
-| Partidos analizados | 22 | 13 | 16 | 8 |
-| Forma (últimos 5) | DDEVV | DDEVV | DVDVD | DDDDV |
-| Balance | 13V 4E 5D | 7V 3E 3D | 6V 0E 10D | 2V 0E 6D |
-| Goles a favor / partido | 1,91 | 1,85 | 1,31 | 1,00 |
-| Goles en contra / partido | 1,05 | 0,69 | 2,00 | 2,25 |
-| Goles a favor 1ª parte | 1,00 | 1,00 | 0,56 | 0,25 |
-| Goles a favor 2ª parte | 0,91 | 0,85 | 0,75 | 0,75 |
-| Goles en contra 1ª parte | 0,41 | 0,23 | 0,94 | 1,25 |
-| Goles en contra 2ª parte | 0,64 | 0,46 | 1,06 | 1,00 |
-| Más de 1,5 goles | 91% | 85% | 75% | 75% |
-| Más de 2,5 goles | 68% | 46% | 69% | 75% |
-| Más de 3,5 goles | 27% | 23% | 56% | 50% |
-| Ambos marcan | 50% | 23% | 50% | 50% |
-| Portería a cero | 41% | 62% | 12% | 12% |
-| Se queda sin marcar | 14% | 23% | 38% | 38% |
-| xG a favor | 1,99 | 2,28 | 1,15 | 0,89 |
-| xG en contra | 1,26 | 1,09 | 1,73 | 1,93 |
-| Tiros / partido | 16,7 | 20,0 | 11,8 | 10,4 |
-| Tiros a puerta / partido | 5,8 | 6,3 | 4,2 | 3,2 |
-| Tiros recibidos | 10,7 | 9,4 | 16,8 | 18,5 |
-| Tiros a puerta recibidos | 3,1 | 2,5 | 5,1 | 5,8 |
-| Posesión media % | 52 | 57 | 43 | 42 |
+| Partidos analizados | 23 | 13 | 17 | 8 |
+| Forma (últimos 5) | DDDEV | DDEVV | DDVDV | DDDDV |
+| Balance | 13V 4E 6D | 7V 3E 3D | 6V 0E 11D | 2V 0E 6D |
+| Goles a favor / partido | 1,87 | 1,85 | 1,24 | 1,00 |
+| Goles en contra / partido | 1,17 | 0,69 | 2,24 | 2,25 |
+| Goles a favor 1ª parte | 1,00 | 1,00 | 0,53 | 0,25 |
+| Goles a favor 2ª parte | 0,87 | 0,85 | 0,71 | 0,75 |
+| Goles en contra 1ª parte | 0,43 | 0,23 | 1,00 | 1,25 |
+| Goles en contra 2ª parte | 0,74 | 0,46 | 1,24 | 1,00 |
+| Más de 1,5 goles | 91% | 85% | 76% | 75% |
+| Más de 2,5 goles | 70% | 46% | 71% | 75% |
+| Más de 3,5 goles | 30% | 23% | 59% | 50% |
+| Ambos marcan | 52% | 23% | 47% | 50% |
+| Portería a cero | 39% | 62% | 12% | 12% |
+| Se queda sin marcar | 13% | 23% | 41% | 38% |
+| xG a favor | 1,98 | 2,28 | 1,14 | 0,89 |
+| xG en contra | 1,39 | 1,09 | 1,84 | 1,93 |
+| Tiros / partido | 16,8 | 20,0 | 11,9 | 10,4 |
+| Tiros a puerta / partido | 5,7 | 6,3 | 3,9 | 3,2 |
+| Tiros recibidos | 10,8 | 9,4 | 16,8 | 18,5 |
+| Tiros a puerta recibidos | 3,3 | 2,5 | 5,3 | 5,8 |
+| Posesión media % | 51 | 57 | 43 | 42 |
 | Córners a favor | 5,8 | 6,4 | 3,6 | 3,2 |
-| Córners en contra | 3,8 | 3,2 | 5,2 | 5,0 |
-| Córners a favor 1ª parte | 2,8 | 2,8 | 1,6 | 1,4 |
-| Córners a favor 2ª parte | 3,0 | 3,5 | 2,0 | 1,9 |
-| Córners totales del partido | 9,6 | 9,6 | 8,8 | 8,2 |
-| Córners totales 1ª parte | 4,1 | 4,2 | 4,0 | 4,1 |
-| Córners totales 2ª parte | 5,5 | 5,5 | 4,8 | 4,1 |
-| Más de 8,5 córners | 59% | 54% | 50% | 50% |
-| Más de 9,5 córners | 50% | 54% | 38% | 25% |
-| Más de 10,5 córners | 32% | 23% | 19% | 12% |
-| Faltas cometidas | 13,4 | 12,8 | 11,2 | 11,8 |
-| Faltas recibidas | 13,0 | 13,5 | 12,1 | 12,6 |
-| Amarillas propias | 2,3 | 2,2 | 1,2 | 1,5 |
-| Amarillas del rival | 2,3 | 2,3 | 1,4 | 1,1 |
+| Córners en contra | 3,9 | 3,2 | 5,2 | 5,0 |
+| Córners a favor 1ª parte | 2,9 | 2,8 | 1,6 | 1,4 |
+| Córners a favor 2ª parte | 2,9 | 3,5 | 1,9 | 1,9 |
+| Córners totales del partido | 9,7 | 9,6 | 8,8 | 8,2 |
+| Córners totales 1ª parte | 4,2 | 4,2 | 4,2 | 4,1 |
+| Córners totales 2ª parte | 5,4 | 5,5 | 4,6 | 4,1 |
+| Más de 8,5 córners | 61% | 54% | 53% | 50% |
+| Más de 9,5 córners | 52% | 54% | 41% | 25% |
+| Más de 10,5 córners | 35% | 23% | 18% | 12% |
+| Faltas cometidas | 13,3 | 12,8 | 11,2 | 11,8 |
+| Faltas recibidas | 12,7 | 13,5 | 11,9 | 12,6 |
+| Amarillas propias | 2,3 | 2,2 | 1,3 | 1,5 |
+| Amarillas del rival | 2,2 | 2,3 | 1,5 | 1,1 |
 | Rojas / partido | 0,09 | 0,00 | 0,06 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Bournemouth | Recibe Bournemouth | Tarjetas Bournemouth | Goles Coventry | Recibe Coventry | Tarjetas Coventry |
 |---|---|---|---|---|---|---|
-| 1-15' | 8 | 2 | 2 | 4 | 6 | 2 |
-| 16-30' | 4 | 4 | 11 | 3 | 4 | 4 |
-| 31-45' | 10 | 3 | 11 | 2 | 5 | 2 |
-| 46-60' | 7 | 5 | 6 | 6 | 6 | 4 |
-| 61-75' | 4 | 5 | 10 | 1 | 5 | 4 |
-| 76-90' | 9 | 4 | 15 | 5 | 6 | 6 |
+| 1-15' | 8 | 3 | 2 | 4 | 7 | 2 |
+| 16-30' | 4 | 4 | 11 | 3 | 5 | 4 |
+| 31-45' | 11 | 3 | 11 | 2 | 5 | 3 |
+| 46-60' | 7 | 7 | 6 | 6 | 7 | 4 |
+| 61-75' | 4 | 6 | 10 | 1 | 5 | 5 |
+| 76-90' | 9 | 4 | 16 | 5 | 9 | 6 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -115,67 +115,67 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Bournemouth
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Premier League | Arsenal 4-1 Bournemouth | fuera | 6-5 | 18 (3) - 13 (8) | 1-0 |
 | 2026-12-10 | Europa League | Bournemouth 2-3 Plzen | casa | 10-2 | 20 (6) - 9 (4) | 1-2 |
 | 2026-12-05 | Premier League | Bournemouth 0-2 Hull City | casa | 13-2 | 24 (8) - 6 (4) | 1-2 |
 | 2026-12-02 | Premier League | Bournemouth 0-0 Brighton | casa | 1-7 | 13 (4) - 15 (3) | 1-2 |
 | 2026-11-29 | Premier League | Fulham 1-2 Bournemouth | fuera | 2-3 | 11 (6) - 8 (3) | 3-2 |
 | 2026-11-26 | Europa League | Celta Vigo 1-2 Bournemouth | fuera | 5-6 | 10 (6) - 20 (5) | 2-3 |
-| 2026-11-21 | Premier League | Bournemouth 2-0 Nottingham Forest | casa | 6-4 | 19 (7) - 18 (1) | 1-3 |
 
 ## Jugadores de Bournemouth
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| António Silva | D | 21 | 1882 | 0 | 0 | 15 | 0,7 | 4 | 0,2 | 20 | 7 | 0,3 | 5 | 0 |
-| J. Hill | D | 21 | 1765 | 0 | 1 | 20 | 1,0 | 4 | 0,2 | 19 | 15 | 0,7 | 1 | 0 |
-| A. Truffert | D | 19 | 1531 | 0 | 2 | 12 | 0,6 | 3 | 0,2 | 30 | 11 | 0,6 | 5 | 0 |
-| M. Tavernier | M | 21 | 1460 | 7 | 2 | 37 | 1,8 | 20 | 1,0 | 12 | 19 | 0,9 | 4 | 0 |
-| Đ. Petrović | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| Evanilson | F | 19 | 1439 | 8 | 6 | 41 | 2,2 | 17 | 0,9 | 24 | 36 | 1,9 | 2 | 0 |
-| Rayan | M | 21 | 1404 | 6 | 0 | 47 | 2,2 | 20 | 1,0 | 14 | 17 | 0,8 | 0 | 0 |
-| A. Smith | D | 18 | 1391 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 20 | 23 | 1,3 | 4 | 0 |
-| T. Adams | M | 20 | 1353 | 1 | 1 | 5 | 0,2 | 2 | 0,1 | 23 | 12 | 0,6 | 5 | 0 |
-| R. Christie | M | 21 | 1095 | 3 | 1 | 25 | 1,2 | 6 | 0,3 | 17 | 22 | 1,0 | 4 | 0 |
-| J. Kluivert | F | 18 | 1064 | 5 | 2 | 35 | 1,9 | 16 | 0,9 | 31 | 15 | 0,8 | 3 | 1 |
+| António Silva | D | 22 | 1972 | 0 | 0 | 16 | 0,7 | 4 | 0,2 | 21 | 7 | 0,3 | 5 | 0 |
+| J. Hill | D | 22 | 1855 | 1 | 1 | 22 | 1,0 | 5 | 0,2 | 20 | 15 | 0,7 | 1 | 0 |
+| A. Truffert | D | 20 | 1621 | 0 | 2 | 13 | 0,7 | 3 | 0,1 | 30 | 12 | 0,6 | 5 | 0 |
+| M. Tavernier | M | 22 | 1532 | 7 | 2 | 37 | 1,7 | 20 | 0,9 | 12 | 19 | 0,9 | 4 | 0 |
+| Đ. Petrović | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| Evanilson | F | 20 | 1511 | 8 | 6 | 41 | 2,0 | 17 | 0,8 | 24 | 37 | 1,9 | 2 | 0 |
+| Rayan | M | 22 | 1486 | 6 | 0 | 51 | 2,3 | 21 | 1,0 | 14 | 17 | 0,8 | 0 | 0 |
+| A. Smith | D | 19 | 1455 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 21 | 24 | 1,3 | 4 | 0 |
+| T. Adams | M | 21 | 1443 | 1 | 1 | 5 | 0,2 | 2 | 0,1 | 26 | 12 | 0,6 | 5 | 0 |
+| J. Kluivert | M | 19 | 1128 | 5 | 3 | 35 | 1,8 | 16 | 0,8 | 33 | 17 | 0,9 | 3 | 1 |
+| R. Christie | M | 22 | 1121 | 3 | 1 | 27 | 1,2 | 7 | 0,3 | 19 | 22 | 1,0 | 5 | 0 |
 | L. Cook | M | 19 | 981 | 1 | 1 | 8 | 0,4 | 1 | 0,1 | 15 | 4 | 0,2 | 3 | 0 |
-| A. Scott | M | 12 | 799 | 1 | 2 | 11 | 0,9 | 3 | 0,2 | 13 | 38 | 3,2 | 4 | 0 |
+| A. Scott | M | 13 | 889 | 1 | 2 | 13 | 1,0 | 3 | 0,2 | 15 | 39 | 3,0 | 4 | 0 |
 | Á. Rodríguez | F | 16 | 619 | 3 | 0 | 24 | 1,5 | 9 | 0,6 | 11 | 8 | 0,5 | 1 | 0 |
 | M. Di Gregorio | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | B. Diakité | D | 13 | 533 | 0 | 1 | 4 | 0,3 | 2 | 0,2 | 9 | 1 | 0,1 | 3 | 1 |
+| D. Brooks | M | 15 | 510 | 0 | 2 | 9 | 0,6 | 4 | 0,3 | 7 | 10 | 0,7 | 1 | 0 |
+| B. Doak | F | 16 | 506 | 0 | 2 | 14 | 0,9 | 3 | 0,2 | 8 | 8 | 0,5 | 1 | 0 |
 | J. Soler | D | 7 | 500 | 0 | 1 | 3 | 0,4 | 0 | 0,0 | 5 | 10 | 1,4 | 1 | 0 |
-| B. Doak | F | 15 | 498 | 0 | 2 | 14 | 0,9 | 3 | 0,2 | 8 | 8 | 0,5 | 1 | 0 |
-| D. Brooks | M | 14 | 492 | 0 | 2 | 8 | 0,6 | 4 | 0,3 | 7 | 10 | 0,7 | 1 | 0 |
-| A. Adli | M | 12 | 385 | 4 | 1 | 16 | 1,3 | 6 | 0,5 | 9 | 9 | 0,8 | 2 | 0 |
+| A. Adli | F | 13 | 403 | 4 | 1 | 17 | 1,3 | 6 | 0,5 | 9 | 9 | 0,7 | 2 | 0 |
 
 ## Últimos partidos de Coventry
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Premier League | Coventry 0-6 Aston Villa | casa | 4-6 | 14 (0) - 17 (8) | 2-2 |
 | 2026-12-05 | Premier League | Manchester United 3-1 Coventry | fuera | 5-4 | 10 (6) - 24 (10) | 2-1 |
 | 2026-12-01 | Premier League | Coventry 2-0 Ipswich | casa | 4-7 | 21 (8) - 13 (2) | 0-2 |
 | 2026-11-28 | Premier League | Leeds 3-0 Coventry | fuera | 3-9 | 8 (3) - 22 (6) | 1-1 |
 | 2026-11-21 | Premier League | Coventry 3-2 Crystal Palace | casa | 4-6 | 11 (7) - 14 (5) | 1-2 |
 | 2026-11-06 | Premier League | Everton 3-1 Coventry | fuera | 2-2 | 15 (4) - 16 (7) | 1-1 |
-| 2026-10-31 | Premier League | Coventry 3-1 Sunderland | casa | 4-4 | 12 (4) - 17 (2) | 2-0 |
 
 ## Jugadores de Coventry
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| C. Rushworth | G | 14 | 1260 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
-| B. Thomas | D | 14 | 1173 | 0 | 0 | 13 | 0,9 | 1 | 0,1 | 13 | 14 | 1,0 | 0 | 0 |
-| E. Pinnock | D | 14 | 1170 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 3 | 3 | 0,2 | 2 | 0 |
-| M. van Ewijk | D | 13 | 1142 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 6 | 9 | 0,7 | 2 | 0 |
-| J. Rudoni | M | 15 | 1131 | 5 | 3 | 24 | 1,6 | 11 | 0,7 | 15 | 22 | 1,5 | 1 | 0 |
-| J. Dasilva | D | 12 | 1030 | 1 | 1 | 4 | 0,3 | 2 | 0,2 | 6 | 1 | 0,1 | 2 | 0 |
+| C. Rushworth | G | 15 | 1350 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| B. Thomas | D | 15 | 1263 | 0 | 0 | 13 | 0,9 | 1 | 0,1 | 13 | 15 | 1,0 | 0 | 0 |
+| E. Pinnock | D | 15 | 1260 | 0 | 0 | 7 | 0,5 | 1 | 0,1 | 5 | 3 | 0,2 | 2 | 0 |
+| M. van Ewijk | M | 14 | 1232 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 7 | 10 | 0,7 | 3 | 0 |
+| J. Rudoni | M | 16 | 1221 | 5 | 3 | 25 | 1,6 | 11 | 0,7 | 16 | 24 | 1,5 | 1 | 0 |
+| J. Dasilva | M | 13 | 1095 | 1 | 1 | 4 | 0,3 | 2 | 0,2 | 6 | 1 | 0,1 | 2 | 0 |
 | M. Grimes | M | 14 | 963 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 10 | 6 | 0,4 | 1 | 0 |
-| T. Sakamoto | M | 12 | 881 | 2 | 0 | 10 | 0,8 | 3 | 0,2 | 17 | 16 | 1,3 | 1 | 0 |
-| Caleb Marfo Yirenkyi | M | 12 | 794 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 27 | 13 | 1,1 | 4 | 0 |
-| S. Mfuni | D | 10 | 745 | 1 | 0 | 8 | 0,8 | 4 | 0,4 | 10 | 7 | 0,7 | 1 | 0 |
-| B. Thomas-Asante | F | 15 | 733 | 2 | 2 | 23 | 1,5 | 11 | 0,7 | 7 | 23 | 1,5 | 0 | 0 |
-| V. Torp | M | 12 | 672 | 2 | 2 | 16 | 1,3 | 7 | 0,6 | 7 | 10 | 0,8 | 1 | 0 |
+| T. Sakamoto | M | 13 | 954 | 2 | 0 | 12 | 0,9 | 3 | 0,2 | 20 | 16 | 1,2 | 1 | 0 |
+| S. Mfuni | D | 11 | 835 | 1 | 0 | 8 | 0,7 | 4 | 0,4 | 10 | 9 | 0,8 | 1 | 0 |
+| Caleb Marfo Yirenkyi | M | 13 | 811 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 27 | 13 | 1,0 | 4 | 0 |
+| B. Thomas-Asante | F | 16 | 806 | 2 | 2 | 25 | 1,6 | 11 | 0,7 | 7 | 25 | 1,6 | 0 | 0 |
+| V. Torp | M | 13 | 745 | 2 | 2 | 18 | 1,4 | 7 | 0,5 | 8 | 10 | 0,8 | 1 | 0 |
 | T. Awoniyi | F | 10 | 561 | 3 | 1 | 14 | 1,4 | 6 | 0,6 | 6 | 4 | 0,4 | 0 | 1 |
 | F. Onyeka | M | 11 | 493 | 0 | 0 | 2 | 0,2 | 2 | 0,2 | 10 | 13 | 1,2 | 1 | 0 |
-| S. Cherif | F | 12 | 454 | 1 | 0 | 10 | 0,8 | 3 | 0,2 | 2 | 8 | 0,7 | 0 | 0 |
-| Y. Gboho | M | 7 | 454 | 1 | 0 | 14 | 2,0 | 6 | 0,9 | 7 | 11 | 1,6 | 0 | 0 |
+| Y. Gboho | F | 8 | 471 | 1 | 0 | 14 | 1,8 | 6 | 0,8 | 8 | 11 | 1,4 | 0 | 0 |
+| S. Cherif | F | 13 | 471 | 1 | 0 | 10 | 0,8 | 3 | 0,2 | 2 | 8 | 0,6 | 0 | 0 |
+| G. Hamer | M | 13 | 437 | 0 | 0 | 6 | 0,5 | 0 | 0,0 | 9 | 5 | 0,4 | 2 | 0 |
+| E. Mason-Clark | M | 11 | 424 | 1 | 0 | 5 | 0,5 | 4 | 0,4 | 10 | 7 | 0,6 | 0 | 0 |
 | A. Amenda | D | 6 | 417 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 7 | 0 | 0,0 | 1 | 0 |
-| E. Mason-Clark | M | 10 | 399 | 1 | 0 | 4 | 0,4 | 4 | 0,4 | 9 | 7 | 0,7 | 0 | 0 |
-| G. Hamer | M | 12 | 347 | 0 | 0 | 6 | 0,5 | 0 | 0,0 | 8 | 4 | 0,3 | 1 | 0 |
 | L. Tchaouna | F | 6 | 250 | 0 | 0 | 6 | 1,0 | 3 | 0,5 | 1 | 3 | 0,5 | 0 | 0 |

@@ -1,10 +1,32 @@
 # Bologna – Palermo
 **Coppa Italia** · Round of 16 · 15/12/2026 21:00 (hora España) · Stadio Renato Dall'Ara
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 13/12 20:59_
+
+- **1X2:** 1 **1.55**  ·  X **4.50**  ·  2 **5.00**
+- **Ambos marcan:** Sí **1.95**  ·  No **1.80**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **12.00**
+    - 1,5: más **1.25** · menos **3.75**
+    - 2,5: más **1.80** · menos **2.00**
+    - 3,5: más **3.00** · menos **1.36**
+    - 4,5: más **6.00** · menos **1.12**
+    - 5,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **7.00** · menos **1.10**
+- **1X2 descanso:** 1 **2.05**  ·  X **2.38**  ·  2 **6.00**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **1.33**  ·  2 **3.00**
+- **To Score In Both Halves By Teams:** 1 **2.50**  ·  2 **7.00**
+- **Win Both Halves:** 1 **4.00**  ·  2 **23.00**
+- **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **6.00**  ·  Away/Yes **10.00**  ·  Home/No **2.50**  ·  Draw/No **12.00**  ·  Away/No **9.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **2.38**
 
 ## Estadísticas de equipo
 | | Bologna (total) | Bologna en casa | Palermo (total) | Palermo fuera |

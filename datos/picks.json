@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13 14:26",
+ "generado": "2026-12-13 21:04",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -7,536 +7,6 @@
   "ultimos_partidos": 10
  },
  "dias": {
-  "2026-12-13": {
-   "picks": [
-    {
-     "partido_id": 1565330,
-     "fecha": "2026-12-13T19:30",
-     "competicion": "Liga I",
-     "liga_id": 283,
-     "local": "Rapid",
-     "visitante": "Uta Arad",
-     "mercado": "Match Winner",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Gana el Rapid",
-     "cuota": 1.7,
-     "frecuencia": 0.7,
-     "ventaja": 0.112,
-     "detalle": "Rapid 8/10 · Uta Arad 6/10",
-     "valor_mercado": -0.023,
-     "movimiento": 0.0,
-     "cuota_inicial": 1.7,
-     "prob_aprendida": 0.655
-    },
-    {
-     "partido_id": 1608402,
-     "fecha": "2026-12-13T14:30",
-     "competicion": "Serie C",
-     "liga_id": 138,
-     "local": "Arzignano Valchiampo",
-     "visitante": "Dolomiti Bellunesi",
-     "mercado": "Match Winner",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Gana el Arzignano Valchiampo",
-     "cuota": 1.6,
-     "frecuencia": 0.65,
-     "ventaja": 0.025,
-     "detalle": "Arzignano Valchiampo 5/10 · Dolomiti Bellunesi 8/10",
-     "valor_mercado": -0.012,
-     "prob_aprendida": 0.629
-    },
-    {
-     "partido_id": 1575565,
-     "fecha": "2026-12-13T16:30",
-     "competicion": "Primeira Liga",
-     "liga_id": 94,
-     "local": "Casa Pia",
-     "visitante": "Nacional",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 9.5",
-     "tipo": "corners",
-     "texto": "Más de 9,5 córners en Casa Pia–Nacional",
-     "cuota": 1.73,
-     "frecuencia": 0.765,
-     "ventaja": 0.187,
-     "detalle": "Casa Pia 6/8 · Nacional 7/9",
-     "valor_mercado": -0.011,
-     "arbitro": "Gustavo Fernandes Correia",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      16,
-      13,
-      18
-     ],
-     "contexto": "total_igualado_abajo",
-     "prob_aprendida": 0.605
-    },
-    {
-     "partido_id": 1570066,
-     "fecha": "2026-12-13T18:30",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Mallorca",
-     "visitante": "Burgos",
-     "mercado": "Total - Away",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Burgos marca",
-     "cuota": 1.8,
-     "frecuencia": 0.75,
-     "ventaja": 0.194,
-     "detalle": "Mallorca (en contra) 7/10 · Burgos 8/10",
-     "valor_mercado": 0.0,
-     "movimiento": 0.0,
-     "cuota_inicial": 1.8,
-     "arbitro": "Manuel Angel Perez Hernandez",
-     "arbitro_tarjetas": 5.4,
-     "prob_xg": 0.787,
-     "xg_esperado": 2.93,
-     "posiciones": [
-      7,
-      5,
-      22
-     ],
-     "contexto": "mejor_igualado_arriba",
-     "prob_aprendida": 0.571
-    },
-    {
-     "partido_id": 1563327,
-     "fecha": "2026-12-13T15:00",
-     "competicion": "Championship",
-     "liga_id": 40,
-     "local": "Lincoln",
-     "visitante": "Norwich",
-     "mercado": "Match Winner",
-     "opcion": "Away",
-     "tipo": "resultado",
-     "texto": "Gana el Norwich",
-     "cuota": 2.1,
-     "frecuencia": 0.6,
-     "ventaja": 0.124,
-     "detalle": "Lincoln 6/10 · Norwich 6/10",
-     "valor_mercado": 0.0,
-     "movimiento": 0.105,
-     "cuota_inicial": 1.9,
-     "arbitro": "Lewis Smith",
-     "arbitro_tarjetas": 3.3,
-     "posiciones": [
-      19,
-      15,
-      24
-     ],
-     "contexto": "mejor_igualado_abajo",
-     "prob_aprendida": 0.505
-    },
-    {
-     "partido_id": 1550235,
-     "fecha": "2026-12-13T18:00",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Parma",
-     "visitante": "Fiorentina",
-     "mercado": "Shots.1x2",
-     "opcion": "Away",
-     "tipo": "tiros",
-     "texto": "Fiorentina hace más tiros",
-     "cuota": 1.28,
-     "frecuencia": 0.85,
-     "ventaja": 0.069,
-     "detalle": "Parma 9/10 · Fiorentina 8/10",
-     "arbitro": "Davide Massa",
-     "arbitro_tarjetas": 2.9,
-     "posiciones": [
-      20,
-      16,
-      20
-     ],
-     "contexto": "total_igualado_abajo",
-     "prob_aprendida": 0.55
-    }
-   ],
-   "mejores_por_partido": [
-    {
-     "partido_id": 1565330,
-     "fecha": "2026-12-13T19:30",
-     "competicion": "Liga I",
-     "liga_id": 283,
-     "local": "Rapid",
-     "visitante": "Uta Arad",
-     "mercado": "Match Winner",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Gana el Rapid",
-     "cuota": 1.7,
-     "frecuencia": 0.7,
-     "ventaja": 0.112,
-     "detalle": "Rapid 8/10 · Uta Arad 6/10",
-     "valor_mercado": -0.023,
-     "movimiento": 0.0,
-     "cuota_inicial": 1.7,
-     "prob_aprendida": 0.655
-    },
-    {
-     "partido_id": 1608402,
-     "fecha": "2026-12-13T14:30",
-     "competicion": "Serie C",
-     "liga_id": 138,
-     "local": "Arzignano Valchiampo",
-     "visitante": "Dolomiti Bellunesi",
-     "mercado": "Match Winner",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Gana el Arzignano Valchiampo",
-     "cuota": 1.6,
-     "frecuencia": 0.65,
-     "ventaja": 0.025,
-     "detalle": "Arzignano Valchiampo 5/10 · Dolomiti Bellunesi 8/10",
-     "valor_mercado": -0.012,
-     "prob_aprendida": 0.629
-    },
-    {
-     "partido_id": 1575565,
-     "fecha": "2026-12-13T16:30",
-     "competicion": "Primeira Liga",
-     "liga_id": 94,
-     "local": "Casa Pia",
-     "visitante": "Nacional",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 9.5",
-     "tipo": "corners",
-     "texto": "Más de 9,5 córners en Casa Pia–Nacional",
-     "cuota": 1.73,
-     "frecuencia": 0.765,
-     "ventaja": 0.187,
-     "detalle": "Casa Pia 6/8 · Nacional 7/9",
-     "valor_mercado": -0.011,
-     "arbitro": "Gustavo Fernandes Correia",
-     "arbitro_tarjetas": null,
-     "posiciones": [
-      16,
-      13,
-      18
-     ],
-     "contexto": "total_igualado_abajo",
-     "prob_aprendida": 0.605
-    },
-    {
-     "partido_id": 1570066,
-     "fecha": "2026-12-13T18:30",
-     "competicion": "Segunda",
-     "liga_id": 141,
-     "local": "Mallorca",
-     "visitante": "Burgos",
-     "mercado": "Total - Away",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Burgos marca",
-     "cuota": 1.8,
-     "frecuencia": 0.75,
-     "ventaja": 0.194,
-     "detalle": "Mallorca (en contra) 7/10 · Burgos 8/10",
-     "valor_mercado": 0.0,
-     "movimiento": 0.0,
-     "cuota_inicial": 1.8,
-     "arbitro": "Manuel Angel Perez Hernandez",
-     "arbitro_tarjetas": 5.4,
-     "prob_xg": 0.787,
-     "xg_esperado": 2.93,
-     "posiciones": [
-      7,
-      5,
-      22
-     ],
-     "contexto": "mejor_igualado_arriba",
-     "prob_aprendida": 0.571
-    },
-    {
-     "partido_id": 1563327,
-     "fecha": "2026-12-13T15:00",
-     "competicion": "Championship",
-     "liga_id": 40,
-     "local": "Lincoln",
-     "visitante": "Norwich",
-     "mercado": "Match Winner",
-     "opcion": "Away",
-     "tipo": "resultado",
-     "texto": "Gana el Norwich",
-     "cuota": 2.1,
-     "frecuencia": 0.6,
-     "ventaja": 0.124,
-     "detalle": "Lincoln 6/10 · Norwich 6/10",
-     "valor_mercado": 0.0,
-     "movimiento": 0.105,
-     "cuota_inicial": 1.9,
-     "arbitro": "Lewis Smith",
-     "arbitro_tarjetas": 3.3,
-     "posiciones": [
-      19,
-      15,
-      24
-     ],
-     "contexto": "mejor_igualado_abajo",
-     "prob_aprendida": 0.505
-    },
-    {
-     "partido_id": 1550235,
-     "fecha": "2026-12-13T18:00",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Parma",
-     "visitante": "Fiorentina",
-     "mercado": "Shots.1x2",
-     "opcion": "Away",
-     "tipo": "tiros",
-     "texto": "Fiorentina hace más tiros",
-     "cuota": 1.28,
-     "frecuencia": 0.85,
-     "ventaja": 0.069,
-     "detalle": "Parma 9/10 · Fiorentina 8/10",
-     "arbitro": "Davide Massa",
-     "arbitro_tarjetas": 2.9,
-     "posiciones": [
-      20,
-      16,
-      20
-     ],
-     "contexto": "total_igualado_abajo",
-     "prob_aprendida": 0.55
-    }
-   ],
-   "combis": {
-    "segura": null,
-    "cuota_3": {
-     "picks": [
-      {
-       "partido_id": 1565330,
-       "fecha": "2026-12-13T19:30",
-       "competicion": "Liga I",
-       "liga_id": 283,
-       "local": "Rapid",
-       "visitante": "Uta Arad",
-       "mercado": "Match Winner",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Gana el Rapid",
-       "cuota": 1.7,
-       "frecuencia": 0.7,
-       "ventaja": 0.112,
-       "detalle": "Rapid 8/10 · Uta Arad 6/10",
-       "valor_mercado": -0.023,
-       "movimiento": 0.0,
-       "cuota_inicial": 1.7,
-       "prob_aprendida": 0.655
-      },
-      {
-       "partido_id": 1608402,
-       "fecha": "2026-12-13T14:30",
-       "competicion": "Serie C",
-       "liga_id": 138,
-       "local": "Arzignano Valchiampo",
-       "visitante": "Dolomiti Bellunesi",
-       "mercado": "Match Winner",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Gana el Arzignano Valchiampo",
-       "cuota": 1.6,
-       "frecuencia": 0.65,
-       "ventaja": 0.025,
-       "detalle": "Arzignano Valchiampo 5/10 · Dolomiti Bellunesi 8/10",
-       "valor_mercado": -0.012,
-       "prob_aprendida": 0.629
-      },
-      {
-       "partido_id": 1550235,
-       "fecha": "2026-12-13T18:00",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Parma",
-       "visitante": "Fiorentina",
-       "mercado": "Shots.1x2",
-       "opcion": "Away",
-       "tipo": "tiros",
-       "texto": "Fiorentina hace más tiros",
-       "cuota": 1.28,
-       "frecuencia": 0.85,
-       "ventaja": 0.069,
-       "detalle": "Parma 9/10 · Fiorentina 8/10",
-       "arbitro": "Davide Massa",
-       "arbitro_tarjetas": 2.9,
-       "posiciones": [
-        20,
-        16,
-        20
-       ],
-       "contexto": "total_igualado_abajo",
-       "prob_aprendida": 0.55
-      }
-     ],
-     "cuota": 3.48
-    },
-    "loca": null,
-    "doble": null
-   },
-   "estilos": {
-    "liga": {
-     "picks": [
-      {
-       "partido_id": 1557509,
-       "fecha": "2026-12-13T17:30",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Coventry",
-       "visitante": "Aston Villa",
-       "mercado": "To Win Either Half",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Coventry gana alguna de las dos partes",
-       "cuota": 2.25,
-       "frecuencia": 0.7,
-       "ventaja": 0.256,
-       "detalle": "Coventry 6/10 · Aston Villa 8/10",
-       "valor_mercado": 0.023,
-       "movimiento": 0.023,
-       "cuota_inicial": 2.2,
-       "arbitro": "Jarred Gillett",
-       "arbitro_tarjetas": 5.2,
-       "posiciones": [
-        14,
-        12,
-        20
-       ],
-       "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.618
-      },
-      {
-       "partido_id": 1557508,
-       "fecha": "2026-12-13T15:00",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Brighton",
-       "visitante": "Everton",
-       "mercado": "Home Team Total Cards",
-       "opcion": "Over 1.5",
-       "tipo": "tarjetas",
-       "texto": "Brighton ve más de 1,5 tarjetas",
-       "cuota": 1.73,
-       "frecuencia": 0.75,
-       "ventaja": 0.172,
-       "detalle": "Brighton 9/10 · Everton (en contra) 6/10",
-       "valor_mercado": 0.036,
-       "arbitro": "Darren England",
-       "arbitro_tarjetas": 3.9,
-       "posiciones": [
-        5,
-        13,
-        20
-       ],
-       "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.583
-      },
-      {
-       "partido_id": 1557507,
-       "fecha": "2026-12-13T15:00",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Arsenal",
-       "visitante": "Bournemouth",
-       "mercado": "Away Corners Over/Under",
-       "opcion": "Over 3.5",
-       "tipo": "corners",
-       "texto": "Bournemouth hace más de 3,5 córners",
-       "cuota": 1.83,
-       "frecuencia": 0.7,
-       "ventaja": 0.154,
-       "detalle": "Arsenal (en contra) 6/10 · Bournemouth 8/10",
-       "valor_mercado": -0.021,
-       "arbitro": "Andrew Madley",
-       "arbitro_tarjetas": 4.0,
-       "posiciones": [
-        1,
-        8,
-        20
-       ],
-       "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.573
-      }
-     ],
-     "cuota": 7.12,
-     "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 COMBI PREMIER",
-     "liga": "Premier"
-    },
-    "atreve": {
-     "picks": [
-      {
-       "partido_id": 1570068,
-       "fecha": "2026-12-13T21:00",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Valladolid",
-       "visitante": "Tenerife",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 9",
-       "tipo": "corners",
-       "texto": "Más de 9 córners en Valladolid–Tenerife",
-       "cuota": 1.8,
-       "frecuencia": 0.75,
-       "ventaja": 0.194,
-       "detalle": "Valladolid 7/8 · Tenerife 5/8",
-       "valor_mercado": 0.098,
-       "arbitro": "Rafael Sanchez Lopez",
-       "arbitro_tarjetas": 5.0,
-       "posiciones": [
-        13,
-        12,
-        22
-       ],
-       "contexto": "total_igualado_medio",
-       "prob_aprendida": 0.609
-      },
-      {
-       "partido_id": 1608402,
-       "fecha": "2026-12-13T14:30",
-       "competicion": "Serie C",
-       "liga_id": 138,
-       "local": "Arzignano Valchiampo",
-       "visitante": "Dolomiti Bellunesi",
-       "mercado": "Total - Home",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Arzignano Valchiampo marca 2 o más",
-       "cuota": 1.83,
-       "frecuencia": 0.65,
-       "ventaja": 0.104,
-       "detalle": "Arzignano Valchiampo 6/10 · Dolomiti Bellunesi (en contra) 7/10",
-       "valor_mercado": 0.046,
-       "prob_aprendida": 0.624
-      },
-      {
-       "partido_id": 1608409,
-       "fecha": "2026-12-13T14:30",
-       "competicion": "Serie C",
-       "liga_id": 138,
-       "local": "Pergolettese",
-       "visitante": "Desenzano Calvina",
-       "mercado": "To Win Either Half",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Pergolettese gana alguna de las dos partes",
-       "cuota": 1.73,
-       "frecuencia": 0.65,
-       "ventaja": 0.072,
-       "detalle": "Pergolettese 6/10 · Desenzano Calvina 7/10",
-       "valor_mercado": 0.068,
-       "prob_aprendida": 0.615
-      }
-     ],
-     "cuota": 5.7
-    }
-   },
-   "combis_partido": []
-  },
   "2026-12-14": {
    "picks": [
     {
@@ -550,21 +20,21 @@
      "opcion": "Away",
      "tipo": "tiros",
      "texto": "Tottenham hace más tiros",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "frecuencia": 0.75,
-     "ventaja": 0.036,
+     "ventaja": 0.056,
      "detalle": "Hull City 7/10 · Tottenham 8/10",
-     "movimiento": 0.053,
+     "movimiento": 0.083,
      "cuota_inicial": 1.33,
      "arbitro": "Tony Harrington",
      "arbitro_tarjetas": 4.3,
      "posiciones": [
-      10,
       11,
+      12,
       20
      ],
      "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.484
+     "prob_aprendida": 0.487
     }
    ],
    "mejores_por_partido": [
@@ -579,21 +49,21 @@
      "opcion": "Away",
      "tipo": "tiros",
      "texto": "Tottenham hace más tiros",
-     "cuota": 1.4,
+     "cuota": 1.44,
      "frecuencia": 0.75,
-     "ventaja": 0.036,
+     "ventaja": 0.056,
      "detalle": "Hull City 7/10 · Tottenham 8/10",
-     "movimiento": 0.053,
+     "movimiento": 0.083,
      "cuota_inicial": 1.33,
      "arbitro": "Tony Harrington",
      "arbitro_tarjetas": 4.3,
      "posiciones": [
-      10,
       11,
+      12,
       20
      ],
      "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.484
+     "prob_aprendida": 0.487
     }
    ],
    "combis": {
@@ -620,12 +90,12 @@
        "frecuencia": 0.65,
        "ventaja": 0.094,
        "detalle": "Felgueiras 1932 6/10 · Torreense 7/10",
-       "valor_mercado": 0.034,
+       "valor_mercado": 0.04,
        "movimiento": 0.0,
        "cuota_inicial": 1.8,
        "arbitro": "Joao Pinheiro",
        "arbitro_tarjetas": 4.5,
-       "prob_aprendida": 0.577
+       "prob_aprendida": 0.576
       },
       {
        "partido_id": 1550231,
@@ -642,7 +112,7 @@
        "frecuencia": 0.65,
        "ventaja": 0.126,
        "detalle": "Juventus 7/10 · Monza 6/10",
-       "valor_mercado": -0.005,
+       "valor_mercado": -0.015,
        "movimiento": 0.044,
        "cuota_inicial": 1.83,
        "arbitro": "Matteo Marchetti",
@@ -653,7 +123,7 @@
         20
        ],
        "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.572
+       "prob_aprendida": 0.571
       }
      ],
      "cuota": 3.44,
@@ -680,7 +150,7 @@
        "valor_mercado": 0.306,
        "arbitro": "Flavio Jesus",
        "arbitro_tarjetas": 2.7,
-       "prob_aprendida": 0.606
+       "prob_aprendida": 0.619
       },
       {
        "partido_id": 1570062,
@@ -704,134 +174,10 @@
         22
        ],
        "contexto": "peor_igualado_abajo",
-       "prob_aprendida": 0.53
+       "prob_aprendida": 0.538
       }
      ],
      "cuota": 4.3
-    }
-   },
-   "combis_partido": []
-  },
-  "2026-12-19": {
-   "picks": [
-    {
-     "partido_id": 1557524,
-     "fecha": "2026-12-19T16:00",
-     "competicion": "Premier",
-     "liga_id": 39,
-     "local": "Manchester City",
-     "visitante": "Hull City",
-     "mercado": "Total - Away",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Hull City marca",
-     "cuota": 1.8,
-     "frecuencia": 0.85,
-     "ventaja": 0.294,
-     "detalle": "Manchester City (en contra) 9/10 · Hull City 8/10",
-     "valor_mercado": -0.016,
-     "prob_xg": 0.7,
-     "xg_esperado": 2.72,
-     "posiciones": [
-      2,
-      10,
-      20
-     ],
-     "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.564
-    }
-   ],
-   "mejores_por_partido": [
-    {
-     "partido_id": 1557524,
-     "fecha": "2026-12-19T16:00",
-     "competicion": "Premier",
-     "liga_id": 39,
-     "local": "Manchester City",
-     "visitante": "Hull City",
-     "mercado": "Total - Away",
-     "opcion": "Over 0.5",
-     "tipo": "goles",
-     "texto": "Hull City marca",
-     "cuota": 1.8,
-     "frecuencia": 0.85,
-     "ventaja": 0.294,
-     "detalle": "Manchester City (en contra) 9/10 · Hull City 8/10",
-     "valor_mercado": -0.016,
-     "prob_xg": 0.7,
-     "xg_esperado": 2.72,
-     "posiciones": [
-      2,
-      10,
-      20
-     ],
-     "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.564
-    }
-   ],
-   "combis": {
-    "segura": null,
-    "cuota_3": null,
-    "loca": null,
-    "doble": null
-   },
-   "estilos": {
-    "tema": {
-     "picks": [
-      {
-       "partido_id": 1557524,
-       "fecha": "2026-12-19T16:00",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Manchester City",
-       "visitante": "Hull City",
-       "mercado": "Total - Away",
-       "opcion": "Over 0.5",
-       "tipo": "goles",
-       "texto": "Hull City marca",
-       "cuota": 1.8,
-       "frecuencia": 0.85,
-       "ventaja": 0.294,
-       "detalle": "Manchester City (en contra) 9/10 · Hull City 8/10",
-       "valor_mercado": -0.016,
-       "prob_xg": 0.7,
-       "xg_esperado": 2.72,
-       "posiciones": [
-        2,
-        10,
-        20
-       ],
-       "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.564
-      },
-      {
-       "partido_id": 1557523,
-       "fecha": "2026-12-19T18:30",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Liverpool",
-       "visitante": "Tottenham",
-       "mercado": "Double Chance",
-       "opcion": "Draw/Away",
-       "tipo": "resultado",
-       "texto": "Tottenham o empate",
-       "cuota": 2.0,
-       "frecuencia": 0.7,
-       "ventaja": 0.2,
-       "detalle": "Liverpool 6/10 · Tottenham 8/10",
-       "valor_mercado": -0.01,
-       "posiciones": [
-        3,
-        11,
-        20
-       ],
-       "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.523
-      }
-     ],
-     "cuota": 3.6,
-     "titulo": "✈️ SÁBADO DE LOS DE FUERA",
-     "tema": "fuera"
     }
    },
    "combis_partido": []
@@ -855,12 +201,12 @@
      "detalle": "Cambuur 8/10 · Groningen 8/10",
      "valor_mercado": 0.029,
      "posiciones": [
-      10,
       12,
+      8,
       18
      ],
-     "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.635
+     "contexto": "peor_lejos_medio",
+     "prob_aprendida": 0.628
     },
     {
      "partido_id": 1550242,
@@ -880,35 +226,11 @@
      "valor_mercado": -0.027,
      "posiciones": [
       11,
-      19,
+      20,
       20
      ],
      "contexto": "mejor_lejos_abajo",
-     "prob_aprendida": 0.619
-    },
-    {
-     "partido_id": 1552261,
-     "fecha": "2026-12-20T14:30",
-     "competicion": "Eredivisie",
-     "liga_id": 88,
-     "local": "Cambuur",
-     "visitante": "Groningen",
-     "mercado": "Double Chance",
-     "opcion": "Home/Draw",
-     "tipo": "resultado",
-     "texto": "Cambuur o empate",
-     "cuota": 1.57,
-     "frecuencia": 0.8,
-     "ventaja": 0.163,
-     "detalle": "Cambuur 8/10 · Groningen 8/10",
-     "valor_mercado": -0.031,
-     "posiciones": [
-      10,
-      12,
-      18
-     ],
-     "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.677
+     "prob_aprendida": 0.616
     },
     {
      "partido_id": 1550239,
@@ -932,33 +254,31 @@
       20
      ],
      "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.64
+     "prob_aprendida": 0.634
     },
     {
-     "partido_id": 1550240,
-     "fecha": "2026-12-20T12:30",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Fiorentina",
-     "visitante": "Bologna",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
-     "tipo": "goles",
-     "texto": "Ambos marcan en Fiorentina–Bologna",
-     "cuota": 1.7,
-     "frecuencia": 0.75,
-     "ventaja": 0.162,
-     "detalle": "Fiorentina 8/10 · Bologna 7/10",
-     "valor_mercado": 0.012,
-     "prob_xg": 0.662,
-     "xg_esperado": 3.36,
+     "partido_id": 1552261,
+     "fecha": "2026-12-20T14:30",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Cambuur",
+     "visitante": "Groningen",
+     "mercado": "Double Chance",
+     "opcion": "Home/Draw",
+     "tipo": "resultado",
+     "texto": "Cambuur o empate",
+     "cuota": 1.57,
+     "frecuencia": 0.8,
+     "ventaja": 0.163,
+     "detalle": "Cambuur 8/10 · Groningen 8/10",
+     "valor_mercado": 0.0,
      "posiciones": [
-      16,
+      12,
       8,
-      20
+      18
      ],
-     "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.592
+     "contexto": "peor_lejos_medio",
+     "prob_aprendida": 0.646
     }
    ],
    "mejores_por_partido": [
@@ -979,12 +299,12 @@
      "detalle": "Cambuur 8/10 · Groningen 8/10",
      "valor_mercado": 0.029,
      "posiciones": [
-      10,
       12,
+      8,
       18
      ],
-     "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.635
+     "contexto": "peor_lejos_medio",
+     "prob_aprendida": 0.628
     },
     {
      "partido_id": 1550242,
@@ -1004,11 +324,11 @@
      "valor_mercado": -0.027,
      "posiciones": [
       11,
-      19,
+      20,
       20
      ],
      "contexto": "mejor_lejos_abajo",
-     "prob_aprendida": 0.619
+     "prob_aprendida": 0.616
     },
     {
      "partido_id": 1550239,
@@ -1032,33 +352,7 @@
       20
      ],
      "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.64
-    },
-    {
-     "partido_id": 1550240,
-     "fecha": "2026-12-20T12:30",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Fiorentina",
-     "visitante": "Bologna",
-     "mercado": "Both Teams Score",
-     "opcion": "Yes",
-     "tipo": "goles",
-     "texto": "Ambos marcan en Fiorentina–Bologna",
-     "cuota": 1.7,
-     "frecuencia": 0.75,
-     "ventaja": 0.162,
-     "detalle": "Fiorentina 8/10 · Bologna 7/10",
-     "valor_mercado": 0.012,
-     "prob_xg": 0.662,
-     "xg_esperado": 3.36,
-     "posiciones": [
-      16,
-      8,
-      20
-     ],
-     "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.592
+     "prob_aprendida": 0.634
     }
    ],
    "combis": {
@@ -1088,11 +382,11 @@
        "valor_mercado": -0.027,
        "posiciones": [
         11,
-        19,
+        20,
         20
        ],
        "contexto": "mejor_lejos_abajo",
-       "prob_aprendida": 0.619
+       "prob_aprendida": 0.616
       },
       {
        "partido_id": 1550239,
@@ -1116,7 +410,7 @@
         20
        ],
        "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.64
+       "prob_aprendida": 0.634
       },
       {
        "partido_id": 1550240,
@@ -1130,19 +424,19 @@
        "tipo": "goles",
        "texto": "Ambos marcan en Fiorentina–Bologna",
        "cuota": 1.7,
-       "frecuencia": 0.75,
-       "ventaja": 0.162,
-       "detalle": "Fiorentina 8/10 · Bologna 7/10",
+       "frecuencia": 0.7,
+       "ventaja": 0.112,
+       "detalle": "Fiorentina 7/10 · Bologna 7/10",
        "valor_mercado": 0.012,
-       "prob_xg": 0.662,
-       "xg_esperado": 3.36,
+       "prob_xg": 0.654,
+       "xg_esperado": 3.31,
        "posiciones": [
         16,
         8,
         20
        ],
        "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.592
+       "prob_aprendida": 0.59
       }
      ],
      "cuota": 6.1,
@@ -1168,38 +462,12 @@
        "detalle": "Cambuur 8/10 · Groningen 8/10",
        "valor_mercado": 0.029,
        "posiciones": [
-        10,
         12,
+        8,
         18
        ],
-       "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.635
-      },
-      {
-       "partido_id": 1557517,
-       "fecha": "2026-12-20T17:30",
-       "competicion": "Premier",
-       "liga_id": 39,
-       "local": "Arsenal",
-       "visitante": "Manchester United",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en Arsenal–Manchester United",
-       "cuota": 1.7,
-       "frecuencia": 0.7,
-       "ventaja": 0.112,
-       "detalle": "Arsenal 8/10 · Manchester United 6/10",
-       "valor_mercado": 0.018,
-       "prob_xg": 0.717,
-       "xg_esperado": 3.78,
-       "posiciones": [
-        1,
-        19,
-        20
-       ],
-       "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.617
+       "contexto": "peor_lejos_medio",
+       "prob_aprendida": 0.628
       },
       {
        "partido_id": 1552266,
@@ -1216,7 +484,7 @@
        "frecuencia": 0.7,
        "ventaja": 0.129,
        "detalle": "PSV Eindhoven 8/10 · PEC Zwolle 6/10",
-       "valor_mercado": 0.023,
+       "valor_mercado": 0.017,
        "prob_xg": 0.65,
        "xg_esperado": 3.35,
        "posiciones": [
@@ -1225,10 +493,36 @@
         18
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.587
+       "prob_aprendida": 0.601
+      },
+      {
+       "partido_id": 1557517,
+       "fecha": "2026-12-20T17:30",
+       "competicion": "Premier",
+       "liga_id": 39,
+       "local": "Arsenal",
+       "visitante": "Manchester United",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Arsenal–Manchester United",
+       "cuota": 1.7,
+       "frecuencia": 0.7,
+       "ventaja": 0.112,
+       "detalle": "Arsenal 8/10 · Manchester United 6/10",
+       "valor_mercado": 0.0,
+       "prob_xg": 0.726,
+       "xg_esperado": 3.9,
+       "posiciones": [
+        1,
+        19,
+        20
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.613
       }
      ],
-     "cuota": 5.36
+     "cuota": 5.35
     }
    },
    "combis_partido": []

@@ -1,7 +1,7 @@
 # Southampton – Blackburn
 **Championship** · Regular Season - 22 · 19/12/2026 16:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 05:40_

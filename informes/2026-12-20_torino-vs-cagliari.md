@@ -1,10 +1,10 @@
 # Torino – Cagliari
 **Serie A** · Regular Season - 16 · 20/12/2026 15:00 (hora España) · Stadio Olimpico di Torino
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:16_
+_Actualizadas: 13/12 21:01_
 
 - **1X2:** 1 **2.10**  ·  X **3.30**  ·  2 **3.40**
 - **Doble oportunidad:** 1X **1.30**  ·  12 **1.33**  ·  X2 **1.70**
@@ -50,53 +50,53 @@ _Actualizadas: 12/12 20:16_
 ## Estadísticas de equipo
 | | Torino (total) | Torino en casa | Cagliari (total) | Cagliari fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 9 | 17 | 8 |
-| Forma (últimos 5) | EDDED | DEDVV | EDDDV | DDDDD |
-| Balance | 5V 3E 8D | 3V 1E 5D | 6V 2E 9D | 3V 0E 5D |
-| Goles a favor / partido | 1,19 | 1,11 | 0,76 | 1,00 |
-| Goles en contra / partido | 1,44 | 1,56 | 1,35 | 2,00 |
-| Goles a favor 1ª parte | 0,50 | 0,44 | 0,47 | 0,50 |
-| Goles a favor 2ª parte | 0,69 | 0,67 | 0,29 | 0,50 |
-| Goles en contra 1ª parte | 0,50 | 0,56 | 0,65 | 1,00 |
-| Goles en contra 2ª parte | 0,94 | 1,00 | 0,71 | 1,00 |
-| Más de 1,5 goles | 81% | 78% | 53% | 75% |
-| Más de 2,5 goles | 56% | 56% | 35% | 62% |
-| Más de 3,5 goles | 19% | 22% | 18% | 38% |
-| Ambos marcan | 62% | 67% | 35% | 50% |
+| Partidos analizados | 17 | 9 | 17 | 8 |
+| Forma (últimos 5) | EEDDE | DEDVV | EDDDV | DDDDD |
+| Balance | 5V 4E 8D | 3V 1E 5D | 6V 2E 9D | 3V 0E 5D |
+| Goles a favor / partido | 1,29 | 1,11 | 0,76 | 1,00 |
+| Goles en contra / partido | 1,53 | 1,56 | 1,35 | 2,00 |
+| Goles a favor 1ª parte | 0,59 | 0,44 | 0,47 | 0,50 |
+| Goles a favor 2ª parte | 0,71 | 0,67 | 0,29 | 0,50 |
+| Goles en contra 1ª parte | 0,53 | 0,56 | 0,65 | 1,00 |
+| Goles en contra 2ª parte | 1,00 | 1,00 | 0,71 | 1,00 |
+| Más de 1,5 goles | 82% | 78% | 53% | 75% |
+| Más de 2,5 goles | 59% | 56% | 35% | 62% |
+| Más de 3,5 goles | 24% | 22% | 18% | 38% |
+| Ambos marcan | 65% | 67% | 35% | 50% |
 | Portería a cero | 12% | 11% | 35% | 25% |
-| Se queda sin marcar | 25% | 22% | 35% | 25% |
+| Se queda sin marcar | 24% | 22% | 35% | 25% |
 | xG a favor | 1,18 | 1,33 | 1,06 | 1,26 |
-| xG en contra | 1,46 | 1,40 | 1,77 | 1,85 |
+| xG en contra | 1,55 | 1,40 | 1,77 | 1,85 |
 | Tiros / partido | 11,5 | 11,7 | 11,1 | 9,9 |
-| Tiros a puerta / partido | 3,5 | 3,7 | 3,6 | 4,0 |
-| Tiros recibidos | 15,6 | 14,0 | 17,5 | 17,9 |
-| Tiros a puerta recibidos | 4,9 | 3,9 | 5,5 | 5,8 |
-| Posesión media % | 51 | 49 | 43 | 41 |
-| Córners a favor | 4,0 | 3,8 | 3,8 | 3,5 |
-| Córners en contra | 5,2 | 5,4 | 6,0 | 5,5 |
-| Córners a favor 1ª parte | 2,1 | 1,7 | 1,4 | 1,1 |
+| Tiros a puerta / partido | 3,6 | 3,7 | 3,6 | 4,0 |
+| Tiros recibidos | 16,1 | 14,0 | 17,5 | 17,9 |
+| Tiros a puerta recibidos | 5,0 | 3,9 | 5,5 | 5,8 |
+| Posesión media % | 50 | 49 | 43 | 41 |
+| Córners a favor | 4,1 | 3,8 | 3,8 | 3,5 |
+| Córners en contra | 5,4 | 5,4 | 6,0 | 5,5 |
+| Córners a favor 1ª parte | 2,2 | 1,7 | 1,4 | 1,1 |
 | Córners a favor 2ª parte | 1,9 | 2,1 | 2,4 | 2,4 |
-| Córners totales del partido | 9,2 | 9,2 | 9,8 | 9,0 |
-| Córners totales 1ª parte | 4,5 | 4,8 | 3,8 | 3,2 |
-| Córners totales 2ª parte | 4,7 | 4,4 | 6,1 | 5,8 |
-| Más de 8,5 córners | 44% | 56% | 59% | 50% |
-| Más de 9,5 córners | 31% | 33% | 47% | 38% |
-| Más de 10,5 córners | 31% | 33% | 41% | 38% |
+| Córners totales del partido | 9,5 | 9,2 | 9,8 | 9,0 |
+| Córners totales 1ª parte | 4,6 | 4,8 | 3,8 | 3,2 |
+| Córners totales 2ª parte | 4,9 | 4,4 | 6,1 | 5,8 |
+| Más de 8,5 córners | 47% | 56% | 59% | 50% |
+| Más de 9,5 córners | 35% | 33% | 47% | 38% |
+| Más de 10,5 córners | 35% | 33% | 41% | 38% |
 | Faltas cometidas | 10,9 | 10,6 | 12,2 | 12,4 |
-| Faltas recibidas | 11,8 | 11,0 | 9,8 | 8,6 |
-| Amarillas propias | 1,1 | 0,4 | 1,5 | 1,1 |
+| Faltas recibidas | 11,7 | 11,0 | 9,8 | 8,6 |
+| Amarillas propias | 1,0 | 0,4 | 1,5 | 1,1 |
 | Amarillas del rival | 1,2 | 1,0 | 1,2 | 0,6 |
-| Rojas / partido | 0,00 | 0,00 | 0,12 | 0,25 |
+| Rojas / partido | 0,06 | 0,00 | 0,12 | 0,25 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Torino | Recibe Torino | Tarjetas Torino | Goles Cagliari | Recibe Cagliari | Tarjetas Cagliari |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 1 | 0 | 2 | 3 | 2 |
-| 16-30' | 2 | 0 | 4 | 5 | 3 | 0 |
+| 1-15' | 4 | 2 | 0 | 2 | 3 | 2 |
+| 16-30' | 3 | 0 | 4 | 5 | 3 | 0 |
 | 31-45' | 3 | 8 | 5 | 1 | 5 | 2 |
-| 46-60' | 1 | 3 | 1 | 2 | 3 | 6 |
-| 61-75' | 6 | 5 | 5 | 1 | 1 | 5 |
-| 76-90' | 5 | 7 | 2 | 2 | 8 | 15 |
+| 46-60' | 2 | 4 | 1 | 2 | 3 | 6 |
+| 61-75' | 6 | 5 | 7 | 1 | 1 | 5 |
+| 76-90' | 5 | 8 | 3 | 2 | 8 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -115,36 +115,36 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Torino
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Serie A | Inter 3-3 Torino | fuera | 6-9 | 12 (5) - 24 (7) | 0-1 |
 | 2026-12-06 | Serie A | Genoa 2-2 Torino | fuera | 2-5 | 15 (4) - 12 (3) | 3-1 |
 | 2026-11-28 | Serie A | Torino 1-2 Lazio | casa | 3-8 | 12 (7) - 20 (4) | 1-0 |
 | 2026-11-21 | Serie A | Napoli 1-0 Torino | fuera | 5-8 | 12 (2) - 22 (10) | 1-2 |
 | 2026-11-07 | Serie A | Torino 1-1 Lecce | casa | 4-5 | 10 (3) - 6 (2) | 0-2 |
 | 2026-11-01 | Serie A | Frosinone 2-0 Torino | fuera | 7-7 | 12 (3) - 20 (8) | 3-1 |
-| 2026-10-27 | Serie A | Torino 1-3 Como | casa | 5-6 | 11 (5) - 18 (5) | 1-0 |
 
 ## Jugadores de Torino
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Saúl Coco | D | 16 | 1390 | 0 | 0 | 9 | 0,6 | 2 | 0,1 | 10 | 16 | 1,0 | 2 | 0 |
-| P. Comuzzo | D | 15 | 1303 | 1 | 2 | 11 | 0,7 | 3 | 0,2 | 15 | 2 | 0,1 | 2 | 0 |
-| G. Simeone | F | 16 | 1196 | 4 | 1 | 32 | 2,0 | 12 | 0,8 | 11 | 28 | 1,8 | 0 | 0 |
+| Saúl Coco | D | 17 | 1480 | 0 | 0 | 10 | 0,6 | 3 | 0,2 | 13 | 17 | 1,0 | 2 | 0 |
+| P. Comuzzo | D | 16 | 1387 | 1 | 2 | 11 | 0,7 | 3 | 0,2 | 17 | 2 | 0,1 | 2 | 1 |
+| Lucas Perri | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| G. Simeone | F | 17 | 1228 | 5 | 1 | 34 | 2,0 | 13 | 0,8 | 11 | 29 | 1,7 | 0 | 0 |
 | N. Vlašić | M | 16 | 1182 | 1 | 0 | 14 | 0,9 | 5 | 0,3 | 11 | 9 | 0,6 | 0 | 0 |
-| Lucas Perri | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | A. Cacciamani | D | 14 | 1064 | 0 | 1 | 6 | 0,4 | 1 | 0,1 | 11 | 23 | 1,6 | 0 | 0 |
-| A. Ismajli | D | 14 | 966 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 7 | 6 | 0,4 | 2 | 0 |
-| C. Adams | F | 13 | 887 | 5 | 0 | 21 | 1,6 | 9 | 0,7 | 7 | 8 | 0,6 | 0 | 0 |
-| G. Gineitis | D | 15 | 843 | 0 | 3 | 6 | 0,4 | 2 | 0,1 | 19 | 17 | 1,1 | 3 | 0 |
-| R. Mandragora | M | 9 | 727 | 1 | 1 | 11 | 1,2 | 6 | 0,7 | 14 | 12 | 1,3 | 1 | 0 |
+| A. Ismajli | D | 15 | 1056 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 7 | 6 | 0,4 | 2 | 0 |
+| C. Adams | F | 14 | 945 | 6 | 0 | 23 | 1,6 | 10 | 0,7 | 7 | 8 | 0,6 | 0 | 0 |
+| G. Gineitis | M | 16 | 933 | 0 | 5 | 6 | 0,4 | 2 | 0,1 | 20 | 17 | 1,1 | 3 | 0 |
+| R. Mandragora | M | 10 | 817 | 2 | 2 | 13 | 1,3 | 8 | 0,8 | 16 | 13 | 1,3 | 1 | 0 |
+| Daniel Bragança | M | 12 | 687 | 1 | 0 | 7 | 0,6 | 1 | 0,1 | 8 | 11 | 0,9 | 1 | 0 |
+| K. Fitz-Jim | M | 10 | 672 | 1 | 1 | 4 | 0,4 | 1 | 0,1 | 2 | 6 | 0,6 | 0 | 0 |
 | R. Belghali | D | 11 | 670 | 1 | 3 | 5 | 0,5 | 3 | 0,3 | 12 | 1 | 0,1 | 2 | 0 |
-| K. Fitz-Jim | M | 9 | 660 | 1 | 1 | 3 | 0,3 | 1 | 0,1 | 2 | 6 | 0,7 | 0 | 0 |
-| Daniel Bragança | M | 11 | 612 | 1 | 0 | 6 | 0,5 | 1 | 0,1 | 7 | 11 | 1,0 | 1 | 0 |
-| E. Cömert | D | 6 | 422 | 0 | 1 | 1 | 0,2 | 0 | 0,0 | 4 | 3 | 0,5 | 0 | 0 |
-| N. Fortini | M | 8 | 418 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 7 | 0,9 | 0 | 0 |
-| C. Casadei | M | 7 | 387 | 1 | 0 | 7 | 1,0 | 2 | 0,3 | 7 | 4 | 0,6 | 0 | 0 |
-| N. Patterson | M | 7 | 358 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 6 | 3 | 0,4 | 1 | 0 |
+| C. Casadei | M | 8 | 477 | 1 | 0 | 7 | 0,9 | 2 | 0,2 | 7 | 6 | 0,8 | 0 | 0 |
+| N. Patterson | M | 8 | 448 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 6 | 5 | 0,6 | 1 | 0 |
+| E. Cömert | D | 7 | 425 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 4 | 3 | 0,4 | 0 | 0 |
+| N. Fortini | D | 9 | 421 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 7 | 0,8 | 0 | 0 |
 | S. Kulenović | F | 11 | 271 | 2 | 0 | 5 | 0,5 | 3 | 0,3 | 8 | 1 | 0,1 | 1 | 0 |
 | Diego Mascardi | G | 3 | 270 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| G. Oristanio | M | 7 | 208 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 8 | 4 | 0,6 | 1 | 0 |
+| D. Zapata | F | 9 | 218 | 0 | 0 | 7 | 0,8 | 1 | 0,1 | 8 | 6 | 0,7 | 0 | 0 |
 
 ## Últimos partidos de Cagliari
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

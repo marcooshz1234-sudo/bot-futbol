@@ -1,7 +1,7 @@
 # Folgore Caratese – Ospitaletto
 **Serie C** · Girone A - 19 · 20/12/2026 14:30 (hora España) · Sportitalia Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Folgore Caratese (total) | Folgore Caratese en casa | Ospitaletto (total) | Ospitaletto fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 9 | 18 | 8 |
-| Forma (últimos 5) | VDVEE | VVEDD | VVEDV | VDVDV |
-| Balance | 3V 6E 8D | 2V 2E 5D | 9V 5E 4D | 4V 2E 2D |
-| Goles a favor / partido | 1,00 | 1,00 | 1,33 | 1,38 |
-| Goles en contra / partido | 1,53 | 1,78 | 0,83 | 1,12 |
-| Goles a favor 1ª parte | 0,59 | 0,56 | 0,56 | 0,50 |
-| Goles a favor 2ª parte | 0,41 | 0,44 | 0,78 | 0,88 |
-| Goles en contra 1ª parte | 0,59 | 0,67 | 0,33 | 0,62 |
-| Goles en contra 2ª parte | 0,94 | 1,11 | 0,50 | 0,50 |
-| Más de 1,5 goles | 71% | 89% | 61% | 75% |
-| Más de 2,5 goles | 59% | 67% | 39% | 50% |
-| Más de 3,5 goles | 29% | 22% | 22% | 25% |
-| Ambos marcan | 59% | 67% | 44% | 62% |
-| Portería a cero | 12% | 11% | 50% | 38% |
-| Se queda sin marcar | 41% | 33% | 17% | 0% |
+| Partidos analizados | 18 | 9 | 18 | 8 |
+| Forma (últimos 5) | DVDVE | VVEDD | VVEDV | VDVDV |
+| Balance | 3V 6E 9D | 2V 2E 5D | 9V 5E 4D | 4V 2E 2D |
+| Goles a favor / partido | 0,94 | 1,00 | 1,33 | 1,38 |
+| Goles en contra / partido | 1,61 | 1,78 | 0,83 | 1,12 |
+| Goles a favor 1ª parte | 0,56 | 0,56 | 0,56 | 0,50 |
+| Goles a favor 2ª parte | 0,39 | 0,44 | 0,78 | 0,88 |
+| Goles en contra 1ª parte | 0,61 | 0,67 | 0,33 | 0,62 |
+| Goles en contra 2ª parte | 1,00 | 1,11 | 0,50 | 0,50 |
+| Más de 1,5 goles | 72% | 89% | 61% | 75% |
+| Más de 2,5 goles | 61% | 67% | 39% | 50% |
+| Más de 3,5 goles | 28% | 22% | 22% | 25% |
+| Ambos marcan | 56% | 67% | 44% | 62% |
+| Portería a cero | 11% | 11% | 50% | 38% |
+| Se queda sin marcar | 44% | 33% | 17% | 0% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -50,11 +50,11 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Folgore Caratese | Recibe Folgore Caratese | Tarjetas Folgore Caratese | Goles Ospitaletto | Recibe Ospitaletto | Tarjetas Ospitaletto |
 |---|---|---|---|---|---|---|
-| 1-15' | 5 | 1 | 1 | 4 | 2 | 5 |
+| 1-15' | 5 | 1 | 2 | 4 | 2 | 5 |
 | 16-30' | 2 | 4 | 6 | 2 | 2 | 5 |
-| 31-45' | 3 | 5 | 13 | 4 | 2 | 2 |
-| 46-60' | 2 | 3 | 9 | 3 | 2 | 2 |
-| 61-75' | 1 | 4 | 8 | 6 | 2 | 7 |
+| 31-45' | 3 | 6 | 13 | 4 | 2 | 2 |
+| 46-60' | 2 | 4 | 9 | 3 | 2 | 2 |
+| 61-75' | 1 | 5 | 9 | 6 | 2 | 7 |
 | 76-90' | 4 | 9 | 15 | 5 | 5 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -69,12 +69,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Folgore Caratese
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Serie C | Juventus U23 3-0 Folgore Caratese | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-12-06 | Serie C | Folgore Caratese 2-1 Albinoleffe | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-29 | Serie C | Renate 1-0 Folgore Caratese | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-21 | Serie C | Folgore Caratese 2-1 Arzignano Valchiampo | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Serie C | Cittadella 2-2 Folgore Caratese | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-08 | Serie C | Folgore Caratese 0-0 Athletic Carpi | casa | –-– | – (–) - – (–) | –-– |
-| 2026-11-01 | Serie C | Folgore Caratese 0-4 Union Brescia | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Folgore Caratese
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

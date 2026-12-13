@@ -1,10 +1,10 @@
 # Arsenal – Manchester United
 **Premier League** · Regular Season - 16 · 20/12/2026 17:30 (hora España) · Emirates Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:16_
+_Actualizadas: 13/12 21:01_
 
 - **1X2:** 1 **1.48**  ·  X **4.10**  ·  2 **6.50**
 - **Doble oportunidad:** 1X **1.11**  ·  12 **1.22**  ·  X2 **2.62**
@@ -51,52 +51,52 @@ _Actualizadas: 12/12 20:16_
 ## Estadísticas de equipo
 | | Arsenal (total) | Arsenal en casa | Manchester United (total) | Manchester United fuera |
 |---|---|---|---|---|
-| Partidos analizados | 22 | 9 | 21 | 10 |
-| Forma (últimos 5) | DEEEE | DEEVV | EVDDE | DEDDD |
-| Balance | 13V 7E 2D | 6V 2E 1D | 4V 7E 10D | 0V 4E 6D |
-| Goles a favor / partido | 1,68 | 2,00 | 1,48 | 0,80 |
+| Partidos analizados | 23 | 10 | 21 | 10 |
+| Forma (últimos 5) | VDEEE | VDEEV | EVDDE | DEDDD |
+| Balance | 14V 7E 2D | 7V 2E 1D | 4V 7E 10D | 0V 4E 6D |
+| Goles a favor / partido | 1,78 | 2,20 | 1,48 | 0,80 |
 | Goles en contra / partido | 1,00 | 1,00 | 2,10 | 2,20 |
-| Goles a favor 1ª parte | 0,73 | 0,89 | 0,62 | 0,10 |
-| Goles a favor 2ª parte | 0,95 | 1,11 | 0,86 | 0,70 |
-| Goles en contra 1ª parte | 0,50 | 0,67 | 0,86 | 0,80 |
-| Goles en contra 2ª parte | 0,50 | 0,33 | 1,24 | 1,40 |
-| Más de 1,5 goles | 77% | 89% | 95% | 100% |
-| Más de 2,5 goles | 50% | 67% | 62% | 50% |
-| Más de 3,5 goles | 23% | 22% | 52% | 40% |
-| Ambos marcan | 55% | 56% | 62% | 60% |
-| Portería a cero | 41% | 44% | 5% | 0% |
-| Se queda sin marcar | 5% | 0% | 33% | 40% |
-| xG a favor | 1,81 | 1,80 | 1,75 | 1,15 |
-| xG en contra | 1,08 | 0,73 | 1,94 | 2,05 |
-| Tiros / partido | 15,5 | 18,1 | 16,7 | 14,1 |
-| Tiros a puerta / partido | 5,1 | 6,1 | 5,4 | 3,8 |
-| Tiros recibidos | 10,8 | 9,4 | 13,2 | 14,2 |
+| Goles a favor 1ª parte | 0,74 | 0,90 | 0,62 | 0,10 |
+| Goles a favor 2ª parte | 1,04 | 1,30 | 0,86 | 0,70 |
+| Goles en contra 1ª parte | 0,52 | 0,70 | 0,86 | 0,80 |
+| Goles en contra 2ª parte | 0,48 | 0,30 | 1,24 | 1,40 |
+| Más de 1,5 goles | 78% | 90% | 95% | 100% |
+| Más de 2,5 goles | 52% | 70% | 62% | 50% |
+| Más de 3,5 goles | 26% | 30% | 52% | 40% |
+| Ambos marcan | 57% | 60% | 62% | 60% |
+| Portería a cero | 39% | 40% | 5% | 0% |
+| Se queda sin marcar | 4% | 0% | 33% | 40% |
+| xG a favor | 1,91 | 2,02 | 1,75 | 1,15 |
+| xG en contra | 1,11 | 0,83 | 1,94 | 2,05 |
+| Tiros / partido | 15,4 | 17,6 | 16,7 | 14,1 |
+| Tiros a puerta / partido | 5,3 | 6,3 | 5,4 | 3,8 |
+| Tiros recibidos | 11,1 | 10,3 | 13,2 | 14,2 |
 | Tiros a puerta recibidos | 3,2 | 3,4 | 5,2 | 6,4 |
-| Posesión media % | 59 | 59 | 52 | 50 |
-| Córners a favor | 5,1 | 6,9 | 5,1 | 5,1 |
-| Córners en contra | 3,5 | 3,1 | 4,0 | 4,3 |
-| Córners a favor 1ª parte | 2,2 | 3,1 | 2,0 | 1,9 |
-| Córners a favor 2ª parte | 2,9 | 3,8 | 3,1 | 3,2 |
-| Córners totales del partido | 8,7 | 10,0 | 9,1 | 9,4 |
-| Córners totales 1ª parte | 4,0 | 5,1 | 3,8 | 3,5 |
+| Posesión media % | 59 | 58 | 52 | 50 |
+| Córners a favor | 5,1 | 6,7 | 5,1 | 5,1 |
+| Córners en contra | 3,7 | 3,4 | 4,0 | 4,3 |
+| Córners a favor 1ª parte | 2,2 | 3,0 | 2,0 | 1,9 |
+| Córners a favor 2ª parte | 2,9 | 3,7 | 3,1 | 3,2 |
+| Córners totales del partido | 8,8 | 10,1 | 9,1 | 9,4 |
+| Córners totales 1ª parte | 4,1 | 5,2 | 3,8 | 3,5 |
 | Córners totales 2ª parte | 4,7 | 4,9 | 5,3 | 5,9 |
-| Más de 8,5 córners | 45% | 67% | 48% | 30% |
-| Más de 9,5 córners | 36% | 56% | 29% | 30% |
-| Más de 10,5 córners | 32% | 44% | 24% | 30% |
-| Faltas cometidas | 10,1 | 11,3 | 11,5 | 10,5 |
-| Faltas recibidas | 13,9 | 12,9 | 12,7 | 11,9 |
-| Amarillas propias | 1,5 | 1,6 | 2,0 | 2,0 |
-| Amarillas del rival | 2,5 | 2,7 | 2,0 | 1,9 |
-| Rojas / partido | 0,05 | 0,00 | 0,24 | 0,40 |
+| Más de 8,5 córners | 48% | 70% | 48% | 30% |
+| Más de 9,5 córners | 39% | 60% | 29% | 30% |
+| Más de 10,5 córners | 35% | 50% | 24% | 30% |
+| Faltas cometidas | 10,0 | 10,8 | 11,5 | 10,5 |
+| Faltas recibidas | 13,8 | 12,8 | 12,7 | 11,9 |
+| Amarillas propias | 1,5 | 1,4 | 2,0 | 2,0 |
+| Amarillas del rival | 2,5 | 2,5 | 2,0 | 1,9 |
+| Rojas / partido | 0,04 | 0,00 | 0,24 | 0,40 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Arsenal | Recibe Arsenal | Tarjetas Arsenal | Goles Manchester United | Recibe Manchester United | Tarjetas Manchester United |
 |---|---|---|---|---|---|---|
-| 1-15' | 6 | 3 | 5 | 4 | 7 | 1 |
+| 1-15' | 7 | 3 | 5 | 4 | 7 | 1 |
 | 16-30' | 6 | 2 | 3 | 3 | 5 | 4 |
-| 31-45' | 4 | 6 | 5 | 6 | 6 | 7 |
-| 46-60' | 8 | 5 | 7 | 5 | 8 | 8 |
-| 61-75' | 9 | 3 | 4 | 4 | 7 | 8 |
+| 31-45' | 4 | 7 | 5 | 6 | 6 | 7 |
+| 46-60' | 10 | 5 | 7 | 5 | 8 | 8 |
+| 61-75' | 10 | 3 | 4 | 4 | 7 | 8 |
 | 76-90' | 5 | 3 | 13 | 9 | 11 | 20 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -115,34 +115,34 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Arsenal
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Premier League | Arsenal 4-1 Bournemouth | casa | 5-6 | 13 (8) - 18 (3) | 0-1 |
 | 2026-12-09 | Champions League | Arsenal 2-4 Real Madrid | casa | 9-4 | 17 (3) - 11 (6) | 3-2 |
 | 2026-12-06 | Premier League | Tottenham 1-1 Arsenal | fuera | 3-3 | 10 (4) - 13 (4) | 1-2 |
 | 2026-12-02 | Premier League | Brentford 1-1 Arsenal | fuera | 3-3 | 17 (6) - 13 (4) | 2-1 |
 | 2026-11-29 | Premier League | Arsenal 2-2 Manchester City | casa | 6-3 | 13 (5) - 15 (5) | 4-4 |
 | 2026-11-24 | Champions League | Arsenal 1-1 Borussia Dortmund | casa | 6-5 | 27 (4) - 12 (4) | –-– |
-| 2026-11-21 | Premier League | Newcastle 2-2 Arsenal | fuera | 3-6 | 13 (4) - 12 (3) | 3-3 |
 
 ## Jugadores de Arsenal
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Gabriel Magalhães | D | 21 | 1839 | 2 | 0 | 16 | 0,8 | 6 | 0,3 | 24 | 17 | 0,8 | 2 | 0 |
-| David Raya | G | 19 | 1690 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 11 | 0,6 | 1 | 0 |
-| D. Rice | M | 19 | 1570 | 1 | 7 | 20 | 1,1 | 4 | 0,2 | 14 | 4 | 0,2 | 3 | 0 |
-| M. Ødegaard | M | 22 | 1549 | 5 | 2 | 22 | 1,0 | 10 | 0,5 | 10 | 17 | 0,8 | 3 | 0 |
+| Gabriel Magalhães | D | 22 | 1929 | 2 | 0 | 16 | 0,7 | 6 | 0,3 | 24 | 18 | 0,8 | 2 | 0 |
+| David Raya | G | 20 | 1780 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 11 | 0,6 | 1 | 0 |
+| D. Rice | M | 20 | 1660 | 1 | 7 | 20 | 1,0 | 4 | 0,2 | 15 | 5 | 0,2 | 3 | 0 |
+| M. Ødegaard | M | 23 | 1639 | 7 | 2 | 25 | 1,1 | 13 | 0,6 | 10 | 18 | 0,8 | 3 | 0 |
 | E. Konsa | D | 20 | 1515 | 1 | 0 | 4 | 0,2 | 1 | 0,1 | 14 | 29 | 1,4 | 3 | 0 |
-| N. Madueke | M | 18 | 1243 | 4 | 2 | 34 | 1,9 | 11 | 0,6 | 15 | 20 | 1,1 | 3 | 0 |
-| K. Havertz | F | 18 | 1181 | 4 | 2 | 26 | 1,4 | 10 | 0,6 | 16 | 18 | 1,0 | 3 | 0 |
-| R. Calafiori | D | 15 | 1081 | 1 | 2 | 10 | 0,7 | 2 | 0,1 | 9 | 3 | 0,2 | 1 | 0 |
-| Bruno Guimarães | M | 19 | 1012 | 2 | 0 | 23 | 1,2 | 6 | 0,3 | 16 | 27 | 1,4 | 3 | 0 |
+| N. Madueke | M | 19 | 1315 | 4 | 2 | 35 | 1,8 | 11 | 0,6 | 15 | 21 | 1,1 | 3 | 0 |
+| K. Havertz | F | 19 | 1263 | 5 | 2 | 27 | 1,4 | 11 | 0,6 | 17 | 21 | 1,1 | 3 | 0 |
+| R. Calafiori | D | 16 | 1152 | 1 | 2 | 10 | 0,6 | 2 | 0,1 | 10 | 4 | 0,2 | 1 | 0 |
+| Bruno Guimarães | M | 20 | 1101 | 3 | 0 | 24 | 1,2 | 7 | 0,3 | 17 | 30 | 1,5 | 3 | 0 |
 | J. Timber | D | 16 | 969 | 2 | 0 | 11 | 0,7 | 4 | 0,2 | 11 | 10 | 0,6 | 2 | 0 |
-| E. Eze | M | 18 | 925 | 4 | 1 | 25 | 1,4 | 9 | 0,5 | 7 | 27 | 1,5 | 0 | 0 |
-| V. Gyökeres | F | 19 | 920 | 4 | 3 | 22 | 1,2 | 10 | 0,5 | 12 | 6 | 0,3 | 1 | 0 |
-| M. Lewis-Skelly | M | 17 | 897 | 0 | 1 | 7 | 0,4 | 0 | 0,0 | 21 | 30 | 1,8 | 3 | 0 |
-| B. White | D | 13 | 877 | 0 | 3 | 3 | 0,2 | 2 | 0,2 | 3 | 8 | 0,6 | 0 | 0 |
-| C. Tzolis | M | 15 | 828 | 0 | 2 | 20 | 1,3 | 9 | 0,6 | 6 | 20 | 1,3 | 2 | 0 |
+| B. White | D | 14 | 967 | 0 | 3 | 3 | 0,2 | 2 | 0,1 | 4 | 8 | 0,6 | 0 | 0 |
+| E. Eze | M | 19 | 933 | 4 | 1 | 26 | 1,4 | 10 | 0,5 | 7 | 27 | 1,4 | 0 | 0 |
+| V. Gyökeres | F | 20 | 928 | 4 | 3 | 23 | 1,1 | 11 | 0,6 | 12 | 6 | 0,3 | 1 | 0 |
+| C. Tzolis | M | 16 | 910 | 0 | 3 | 22 | 1,4 | 10 | 0,6 | 7 | 21 | 1,3 | 2 | 0 |
+| M. Lewis-Skelly | D | 18 | 898 | 0 | 1 | 7 | 0,4 | 0 | 0,0 | 21 | 30 | 1,7 | 3 | 0 |
 | Mikel Merino | M | 20 | 717 | 1 | 2 | 20 | 1,0 | 11 | 0,6 | 19 | 15 | 0,8 | 3 | 0 |
 | B. Saka | F | 10 | 706 | 4 | 1 | 17 | 1,7 | 12 | 1,2 | 5 | 21 | 2,1 | 0 | 0 |
-| P. Hincapié | D | 13 | 651 | 0 | 0 | 8 | 0,6 | 2 | 0,2 | 6 | 5 | 0,4 | 0 | 0 |
+| P. Hincapié | D | 14 | 670 | 0 | 0 | 8 | 0,6 | 2 | 0,1 | 6 | 5 | 0,4 | 0 | 0 |
 | Martín Zubimendi | M | 11 | 375 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 5 | 2 | 0,2 | 0 | 0 |
 | Cristhian Mosquera | D | 4 | 287 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 2 | 0 | 0,0 | 0 | 0 |
 

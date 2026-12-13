@@ -1,7 +1,7 @@
 # Giana Erminio – Arzignano Valchiampo
 **Serie C** · Girone A - 19 · 20/12/2026 14:30 (hora España) · Stadio Citta di Gorgonzola
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Giana Erminio (total) | Giana Erminio en casa | Arzignano Valchiampo (total) | Arzignano Valchiampo fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 9 | 17 | 9 |
-| Forma (últimos 5) | DDDDE | DDEDV | EVDVD | EDDED |
-| Balance | 2V 7E 9D | 1V 3E 5D | 8V 4E 5D | 2V 3E 4D |
-| Goles a favor / partido | 0,89 | 1,00 | 1,53 | 1,33 |
-| Goles en contra / partido | 1,39 | 1,67 | 1,24 | 1,44 |
-| Goles a favor 1ª parte | 0,39 | 0,56 | 0,76 | 0,67 |
-| Goles a favor 2ª parte | 0,50 | 0,44 | 0,76 | 0,67 |
-| Goles en contra 1ª parte | 0,72 | 0,78 | 0,47 | 0,78 |
-| Goles en contra 2ª parte | 0,67 | 0,89 | 0,76 | 0,67 |
-| Más de 1,5 goles | 67% | 78% | 76% | 78% |
-| Más de 2,5 goles | 50% | 67% | 65% | 67% |
-| Más de 3,5 goles | 22% | 33% | 29% | 33% |
-| Ambos marcan | 67% | 78% | 65% | 67% |
-| Portería a cero | 11% | 11% | 29% | 22% |
-| Se queda sin marcar | 33% | 22% | 12% | 22% |
+| Partidos analizados | 18 | 9 | 18 | 9 |
+| Forma (últimos 5) | DDDDE | DDEDV | DEVDV | EDDED |
+| Balance | 2V 7E 9D | 1V 3E 5D | 8V 4E 6D | 2V 3E 4D |
+| Goles a favor / partido | 0,89 | 1,00 | 1,50 | 1,33 |
+| Goles en contra / partido | 1,39 | 1,67 | 1,28 | 1,44 |
+| Goles a favor 1ª parte | 0,39 | 0,56 | 0,78 | 0,67 |
+| Goles a favor 2ª parte | 0,50 | 0,44 | 0,72 | 0,67 |
+| Goles en contra 1ª parte | 0,72 | 0,78 | 0,44 | 0,78 |
+| Goles en contra 2ª parte | 0,67 | 0,89 | 0,83 | 0,67 |
+| Más de 1,5 goles | 67% | 78% | 78% | 78% |
+| Más de 2,5 goles | 50% | 67% | 67% | 67% |
+| Más de 3,5 goles | 22% | 33% | 28% | 33% |
+| Ambos marcan | 67% | 78% | 67% | 67% |
+| Portería a cero | 11% | 11% | 28% | 22% |
+| Se queda sin marcar | 33% | 22% | 11% | 22% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -52,10 +52,10 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 |---|---|---|---|---|---|---|
 | 1-15' | 1 | 3 | 2 | 4 | 3 | 1 |
 | 16-30' | 2 | 5 | 2 | 4 | 2 | 3 |
-| 31-45' | 4 | 5 | 3 | 5 | 3 | 6 |
-| 46-60' | 4 | 3 | 6 | 4 | 5 | 5 |
+| 31-45' | 4 | 5 | 3 | 6 | 3 | 6 |
+| 46-60' | 4 | 3 | 6 | 4 | 6 | 5 |
 | 61-75' | 1 | 5 | 9 | 4 | 2 | 5 |
-| 76-90' | 4 | 4 | 19 | 5 | 6 | 8 |
+| 76-90' | 4 | 4 | 19 | 5 | 7 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -87,12 +87,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Arzignano Valchiampo
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Serie C | Arzignano Valchiampo 1-2 Dolomiti Bellunesi | casa | –-– | – (–) - – (–) | –-– |
 | 2026-12-06 | Serie C | Treviso 2-2 Arzignano Valchiampo | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-29 | Serie C | Arzignano Valchiampo 1-0 Trento | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-21 | Serie C | Folgore Caratese 2-1 Arzignano Valchiampo | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-14 | Serie C | Arzignano Valchiampo 3-2 Alcione | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-06 | Serie C | Union Brescia 3-2 Arzignano Valchiampo | fuera | –-– | – (–) - – (–) | –-– |
-| 2026-11-01 | Serie C | Lumezzane 1-1 Arzignano Valchiampo | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Arzignano Valchiampo
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

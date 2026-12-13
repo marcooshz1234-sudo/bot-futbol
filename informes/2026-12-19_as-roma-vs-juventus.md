@@ -1,7 +1,7 @@
 # AS Roma – Juventus
 **Serie A** · Regular Season - 16 · 19/12/2026 20:45 (hora España) · Stadio Olimpico
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 05:40_
@@ -51,53 +51,53 @@ _Actualizadas: 13/12 05:40_
 ## Estadísticas de equipo
 | | AS Roma (total) | AS Roma en casa | Juventus (total) | Juventus fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 10 | 21 | 10 |
-| Forma (últimos 5) | EDVEV | EVVVV | VVVDV | VDEVD |
-| Balance | 11V 6E 3D | 7V 2E 1D | 13V 4E 4D | 5V 2E 3D |
-| Goles a favor / partido | 2,60 | 2,80 | 2,14 | 1,70 |
-| Goles en contra / partido | 1,10 | 0,90 | 1,05 | 1,40 |
-| Goles a favor 1ª parte | 1,30 | 1,30 | 0,90 | 0,90 |
-| Goles a favor 2ª parte | 1,30 | 1,50 | 1,24 | 0,80 |
-| Goles en contra 1ª parte | 0,25 | 0,20 | 0,52 | 0,60 |
-| Goles en contra 2ª parte | 0,85 | 0,70 | 0,52 | 0,80 |
-| Más de 1,5 goles | 85% | 90% | 95% | 90% |
-| Más de 2,5 goles | 70% | 80% | 62% | 60% |
-| Más de 3,5 goles | 60% | 60% | 38% | 30% |
-| Ambos marcan | 50% | 40% | 48% | 60% |
-| Portería a cero | 45% | 60% | 38% | 20% |
-| Se queda sin marcar | 15% | 10% | 14% | 20% |
-| xG a favor | 2,31 | 2,44 | 1,62 | 1,70 |
-| xG en contra | 1,40 | 1,14 | 0,94 | 1,13 |
-| Tiros / partido | 17,6 | 20,9 | 15,7 | 16,5 |
-| Tiros a puerta / partido | 6,2 | 7,2 | 5,7 | 5,8 |
-| Tiros recibidos | 12,2 | 11,0 | 11,4 | 13,1 |
-| Tiros a puerta recibidos | 4,5 | 3,6 | 3,0 | 3,6 |
+| Partidos analizados | 21 | 10 | 21 | 10 |
+| Forma (últimos 5) | DEDVE | EVVVV | VVVDV | VDEVD |
+| Balance | 11V 6E 4D | 7V 2E 1D | 13V 4E 4D | 5V 2E 3D |
+| Goles a favor / partido | 2,52 | 2,80 | 2,14 | 1,70 |
+| Goles en contra / partido | 1,14 | 0,90 | 1,05 | 1,40 |
+| Goles a favor 1ª parte | 1,29 | 1,30 | 0,90 | 0,90 |
+| Goles a favor 2ª parte | 1,24 | 1,50 | 1,24 | 0,80 |
+| Goles en contra 1ª parte | 0,29 | 0,20 | 0,52 | 0,60 |
+| Goles en contra 2ª parte | 0,86 | 0,70 | 0,52 | 0,80 |
+| Más de 1,5 goles | 86% | 90% | 95% | 90% |
+| Más de 2,5 goles | 71% | 80% | 62% | 60% |
+| Más de 3,5 goles | 57% | 60% | 38% | 30% |
+| Ambos marcan | 52% | 40% | 48% | 60% |
+| Portería a cero | 43% | 60% | 38% | 20% |
+| Se queda sin marcar | 14% | 10% | 14% | 20% |
+| xG a favor | 2,29 | 2,44 | 1,62 | 1,70 |
+| xG en contra | 1,43 | 1,14 | 0,94 | 1,13 |
+| Tiros / partido | 17,7 | 20,9 | 15,7 | 16,5 |
+| Tiros a puerta / partido | 6,0 | 7,2 | 5,7 | 5,8 |
+| Tiros recibidos | 12,0 | 11,0 | 11,4 | 13,1 |
+| Tiros a puerta recibidos | 4,4 | 3,6 | 3,0 | 3,6 |
 | Posesión media % | 57 | 61 | 54 | 53 |
-| Córners a favor | 5,9 | 6,6 | 6,7 | 7,1 |
-| Córners en contra | 3,4 | 3,6 | 3,9 | 4,6 |
+| Córners a favor | 6,2 | 6,6 | 6,7 | 7,1 |
+| Córners en contra | 3,3 | 3,6 | 3,9 | 4,6 |
 | Córners a favor 1ª parte | 3,0 | 3,6 | 3,6 | 3,7 |
-| Córners a favor 2ª parte | 2,9 | 3,0 | 3,1 | 3,4 |
-| Córners totales del partido | 9,2 | 10,2 | 10,6 | 11,7 |
+| Córners a favor 2ª parte | 3,2 | 3,0 | 3,1 | 3,4 |
+| Córners totales del partido | 9,5 | 10,2 | 10,6 | 11,7 |
 | Córners totales 1ª parte | 4,3 | 4,7 | 5,2 | 5,4 |
-| Córners totales 2ª parte | 5,0 | 5,5 | 5,4 | 6,3 |
-| Más de 8,5 córners | 55% | 60% | 71% | 80% |
-| Más de 9,5 córners | 45% | 50% | 57% | 70% |
-| Más de 10,5 córners | 40% | 40% | 43% | 50% |
-| Faltas cometidas | 12,7 | 11,8 | 12,0 | 13,0 |
-| Faltas recibidas | 9,3 | 9,7 | 10,4 | 10,6 |
-| Amarillas propias | 1,9 | 1,6 | 1,2 | 1,4 |
-| Amarillas del rival | 1,7 | 2,0 | 1,6 | 1,4 |
+| Córners totales 2ª parte | 5,2 | 5,5 | 5,4 | 6,3 |
+| Más de 8,5 córners | 57% | 60% | 71% | 80% |
+| Más de 9,5 córners | 48% | 50% | 57% | 70% |
+| Más de 10,5 córners | 43% | 40% | 43% | 50% |
+| Faltas cometidas | 13,0 | 11,8 | 12,0 | 13,0 |
+| Faltas recibidas | 9,6 | 9,7 | 10,4 | 10,6 |
+| Amarillas propias | 2,1 | 1,6 | 1,2 | 1,4 |
+| Amarillas del rival | 1,8 | 2,0 | 1,6 | 1,4 |
 | Rojas / partido | 0,05 | 0,00 | 0,05 | 0,10 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles AS Roma | Recibe AS Roma | Tarjetas AS Roma | Goles Juventus | Recibe Juventus | Tarjetas Juventus |
 |---|---|---|---|---|---|---|
-| 1-15' | 7 | 1 | 1 | 5 | 4 | 3 |
+| 1-15' | 7 | 2 | 2 | 5 | 4 | 3 |
 | 16-30' | 10 | 2 | 3 | 6 | 4 | 7 |
-| 31-45' | 9 | 2 | 6 | 8 | 3 | 1 |
-| 46-60' | 8 | 7 | 12 | 5 | 1 | 6 |
-| 61-75' | 7 | 1 | 9 | 9 | 4 | 4 |
-| 76-90' | 12 | 9 | 10 | 12 | 6 | 6 |
+| 31-45' | 10 | 2 | 8 | 8 | 3 | 1 |
+| 46-60' | 8 | 7 | 13 | 5 | 1 | 6 |
+| 61-75' | 7 | 2 | 10 | 9 | 4 | 4 |
+| 76-90' | 12 | 9 | 12 | 12 | 6 | 6 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -115,35 +115,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de AS Roma
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Serie A | Lazio 2-1 AS Roma | fuera | 13-2 | 18 (2) - 6 (2) | 6-4 |
 | 2026-12-08 | Champions League | AS Roma 0-0 Sporting CP | casa | 6-4 | 13 (3) - 13 (4) | 4-5 |
 | 2026-12-04 | Serie A | Bologna 1-0 AS Roma | fuera | 10-3 | 21 (4) - 13 (7) | 5-1 |
 | 2026-11-29 | Serie A | AS Roma 4-0 Monza | casa | 3-4 | 19 (8) - 15 (3) | 2-1 |
 | 2026-11-25 | Champions League | Paris Saint Germain 2-2 AS Roma | fuera | 4-3 | 13 (4) - 15 (4) | 2-0 |
 | 2026-11-21 | Serie A | Parma 1-5 AS Roma | fuera | 8-3 | 19 (9) - 17 (6) | 0-1 |
-| 2026-11-07 | Serie A | AS Roma 3-0 Sassuolo | casa | 12-1 | 28 (9) - 6 (1) | 0-0 |
 
 ## Jugadores de AS Roma
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Hermoso | D | 18 | 1390 | 4 | 0 | 17 | 0,9 | 7 | 0,4 | 18 | 13 | 0,7 | 3 | 0 |
-| M. Soulé | M | 20 | 1333 | 6 | 6 | 41 | 2,0 | 18 | 0,9 | 1 | 14 | 0,7 | 4 | 0 |
-| B. Cristante | M | 16 | 1318 | 2 | 1 | 20 | 1,2 | 4 | 0,2 | 25 | 8 | 0,5 | 3 | 0 |
+| Hermoso | D | 19 | 1472 | 4 | 0 | 18 | 0,9 | 7 | 0,4 | 20 | 14 | 0,7 | 4 | 0 |
+| M. Soulé | M | 21 | 1423 | 6 | 6 | 41 | 2,0 | 18 | 0,9 | 1 | 16 | 0,8 | 4 | 0 |
+| B. Cristante | M | 17 | 1408 | 2 | 2 | 21 | 1,2 | 4 | 0,2 | 27 | 9 | 0,5 | 3 | 0 |
+| D. Malen | F | 20 | 1349 | 19 | 5 | 67 | 3,4 | 36 | 1,8 | 13 | 19 | 0,9 | 4 | 1 |
+| E. Ndicka | D | 18 | 1330 | 1 | 0 | 10 | 0,6 | 1 | 0,1 | 25 | 18 | 1,0 | 2 | 0 |
 | Wesley | M | 18 | 1273 | 0 | 5 | 6 | 0,3 | 1 | 0,1 | 18 | 17 | 0,9 | 2 | 0 |
-| D. Malen | F | 19 | 1259 | 18 | 5 | 62 | 3,3 | 34 | 1,8 | 12 | 14 | 0,7 | 4 | 1 |
-| E. Ndicka | D | 17 | 1240 | 1 | 0 | 8 | 0,5 | 1 | 0,1 | 25 | 17 | 1,0 | 1 | 0 |
 | G. Mancini | D | 17 | 1118 | 0 | 2 | 9 | 0,5 | 5 | 0,3 | 29 | 6 | 0,4 | 3 | 0 |
-| N. Molina | M | 16 | 1066 | 1 | 2 | 15 | 0,9 | 4 | 0,2 | 6 | 2 | 0,1 | 0 | 0 |
-| M. Svilar | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
-| L. Balerdi | D | 15 | 963 | 2 | 0 | 13 | 0,9 | 6 | 0,4 | 25 | 6 | 0,4 | 4 | 0 |
-| M. de Roon | M | 15 | 957 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 16 | 5 | 0,3 | 3 | 0 |
-| P. Dybala | F | 13 | 887 | 0 | 4 | 30 | 2,3 | 10 | 0,8 | 4 | 20 | 1,5 | 0 | 0 |
-| E. Lulli | M | 13 | 873 | 2 | 2 | 6 | 0,5 | 2 | 0,2 | 9 | 12 | 0,9 | 2 | 0 |
-| Rodrigo Mora | M | 17 | 857 | 5 | 3 | 26 | 1,5 | 13 | 0,8 | 0 | 3 | 0,2 | 0 | 0 |
-| M. Koné | M | 13 | 845 | 2 | 1 | 14 | 1,1 | 3 | 0,2 | 16 | 12 | 0,9 | 2 | 0 |
-| N. Pisilli | M | 19 | 839 | 4 | 0 | 14 | 0,7 | 8 | 0,4 | 9 | 2 | 0,1 | 3 | 0 |
+| N. Molina | M | 17 | 1111 | 1 | 2 | 15 | 0,9 | 4 | 0,2 | 6 | 2 | 0,1 | 0 | 0 |
+| M. Svilar | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,2 | 1 | 0 |
+| L. Balerdi | D | 16 | 1053 | 2 | 0 | 14 | 0,9 | 6 | 0,4 | 29 | 7 | 0,4 | 5 | 0 |
+| P. Dybala | M | 14 | 973 | 0 | 4 | 32 | 2,3 | 10 | 0,7 | 6 | 21 | 1,5 | 1 | 0 |
+| M. de Roon | M | 16 | 969 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 16 | 5 | 0,3 | 3 | 0 |
+| E. Lulli | M | 14 | 951 | 2 | 2 | 6 | 0,4 | 2 | 0,1 | 12 | 12 | 0,9 | 2 | 0 |
+| M. Koné | M | 14 | 923 | 2 | 1 | 14 | 1,0 | 3 | 0,2 | 17 | 13 | 0,9 | 2 | 0 |
+| Rodrigo Mora | M | 18 | 865 | 5 | 3 | 26 | 1,4 | 13 | 0,7 | 0 | 3 | 0,2 | 0 | 0 |
+| N. Pisilli | M | 20 | 851 | 4 | 0 | 14 | 0,7 | 8 | 0,4 | 10 | 2 | 0,1 | 3 | 0 |
 | P. Gollini | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| S. Castro | F | 14 | 523 | 2 | 2 | 22 | 1,6 | 4 | 0,3 | 19 | 10 | 0,7 | 0 | 0 |
-| D. Ghilardi | D | 13 | 408 | 1 | 3 | 5 | 0,4 | 2 | 0,2 | 9 | 5 | 0,4 | 1 | 0 |
+| S. Castro | F | 15 | 527 | 2 | 2 | 23 | 1,5 | 4 | 0,3 | 20 | 10 | 0,7 | 1 | 0 |
+| D. Ghilardi | D | 14 | 453 | 1 | 3 | 5 | 0,4 | 2 | 0,1 | 10 | 5 | 0,4 | 1 | 0 |
 | D. Rensch | M | 10 | 343 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 2 | 3 | 0,3 | 2 | 0 |
 
 ## Últimos partidos de Juventus

@@ -1,10 +1,10 @@
 # Alaves – Elche
 **LaLiga** · Regular Season - 17 · 20/12/2026 18:30 (hora España) · Estadio Mendizorrotza
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:16_
+_Actualizadas: 13/12 21:01_
 
 - **1X2:** 1 **1.75**  ·  X **3.60**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.28**  ·  X2 **2.00**

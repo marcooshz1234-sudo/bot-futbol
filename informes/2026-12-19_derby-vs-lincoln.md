@@ -1,7 +1,7 @@
 # Derby – Lincoln
 **Championship** · Regular Season - 22 · 19/12/2026 16:00 (hora España) · Pride Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 05:40_
@@ -50,53 +50,53 @@ _Actualizadas: 13/12 05:40_
 ## Estadísticas de equipo
 | | Derby (total) | Derby en casa | Lincoln (total) | Lincoln fuera |
 |---|---|---|---|---|
-| Partidos analizados | 22 | 11 | 23 | 13 |
-| Forma (últimos 5) | VVEED | VEVDD | VDEDD | DDDDE |
-| Balance | 4V 6E 12D | 2V 3E 6D | 7V 4E 12D | 5V 1E 7D |
-| Goles a favor / partido | 0,91 | 1,00 | 1,09 | 1,15 |
-| Goles en contra / partido | 1,73 | 1,55 | 1,74 | 1,77 |
-| Goles a favor 1ª parte | 0,41 | 0,45 | 0,52 | 0,54 |
-| Goles a favor 2ª parte | 0,50 | 0,55 | 0,57 | 0,62 |
-| Goles en contra 1ª parte | 0,95 | 1,09 | 0,70 | 0,77 |
+| Partidos analizados | 22 | 11 | 24 | 13 |
+| Forma (últimos 5) | VVEED | VEVDD | EVDED | DDDDE |
+| Balance | 4V 6E 12D | 2V 3E 6D | 7V 5E 12D | 5V 1E 7D |
+| Goles a favor / partido | 0,91 | 1,00 | 1,12 | 1,15 |
+| Goles en contra / partido | 1,73 | 1,55 | 1,75 | 1,77 |
+| Goles a favor 1ª parte | 0,41 | 0,45 | 0,58 | 0,54 |
+| Goles a favor 2ª parte | 0,50 | 0,55 | 0,54 | 0,62 |
+| Goles en contra 1ª parte | 0,95 | 1,09 | 0,71 | 0,77 |
 | Goles en contra 2ª parte | 0,77 | 0,45 | 1,04 | 1,00 |
-| Más de 1,5 goles | 82% | 73% | 70% | 69% |
-| Más de 2,5 goles | 55% | 64% | 61% | 69% |
-| Más de 3,5 goles | 23% | 27% | 39% | 38% |
-| Ambos marcan | 50% | 45% | 48% | 46% |
-| Portería a cero | 18% | 18% | 26% | 23% |
-| Se queda sin marcar | 36% | 45% | 35% | 31% |
-| xG a favor | 1,05 | 1,26 | 1,22 | 0,95 |
-| xG en contra | 1,94 | 1,62 | 1,51 | 1,69 |
-| Tiros / partido | 11,5 | 12,2 | 12,1 | 10,1 |
+| Más de 1,5 goles | 82% | 73% | 71% | 69% |
+| Más de 2,5 goles | 55% | 64% | 62% | 69% |
+| Más de 3,5 goles | 23% | 27% | 42% | 38% |
+| Ambos marcan | 50% | 45% | 50% | 46% |
+| Portería a cero | 18% | 18% | 25% | 23% |
+| Se queda sin marcar | 36% | 45% | 33% | 31% |
+| xG a favor | 1,05 | 1,26 | 1,20 | 0,95 |
+| xG en contra | 1,94 | 1,62 | 1,49 | 1,69 |
+| Tiros / partido | 11,5 | 12,2 | 12,0 | 10,1 |
 | Tiros a puerta / partido | 3,7 | 3,7 | 3,4 | 2,9 |
-| Tiros recibidos | 16,9 | 15,5 | 16,6 | 18,2 |
+| Tiros recibidos | 16,9 | 15,5 | 16,5 | 18,2 |
 | Tiros a puerta recibidos | 5,5 | 5,5 | 5,1 | 5,4 |
 | Posesión media % | 46 | 50 | 39 | 38 |
-| Córners a favor | 4,9 | 5,8 | 3,7 | 3,5 |
-| Córners en contra | 5,7 | 5,5 | 7,0 | 7,8 |
-| Córners a favor 1ª parte | 1,9 | 2,3 | 1,9 | 1,8 |
+| Córners a favor | 4,9 | 5,8 | 3,6 | 3,5 |
+| Córners en contra | 5,7 | 5,5 | 6,8 | 7,8 |
+| Córners a favor 1ª parte | 1,9 | 2,3 | 1,8 | 1,8 |
 | Córners a favor 2ª parte | 3,0 | 3,5 | 1,8 | 1,6 |
-| Córners totales del partido | 10,6 | 11,3 | 10,6 | 11,2 |
-| Córners totales 1ª parte | 4,3 | 4,9 | 5,1 | 5,8 |
-| Córners totales 2ª parte | 6,3 | 6,4 | 5,5 | 5,5 |
-| Más de 8,5 córners | 91% | 100% | 74% | 77% |
-| Más de 9,5 córners | 64% | 73% | 70% | 69% |
-| Más de 10,5 córners | 50% | 55% | 57% | 54% |
-| Faltas cometidas | 11,9 | 10,5 | 11,9 | 12,0 |
-| Faltas recibidas | 9,3 | 9,1 | 11,5 | 11,4 |
-| Amarillas propias | 1,7 | 1,6 | 2,2 | 2,5 |
+| Córners totales del partido | 10,6 | 11,3 | 10,4 | 11,2 |
+| Córners totales 1ª parte | 4,3 | 4,9 | 5,0 | 5,8 |
+| Córners totales 2ª parte | 6,3 | 6,4 | 5,3 | 5,5 |
+| Más de 8,5 córners | 91% | 100% | 71% | 77% |
+| Más de 9,5 córners | 64% | 73% | 67% | 69% |
+| Más de 10,5 córners | 50% | 55% | 54% | 54% |
+| Faltas cometidas | 11,9 | 10,5 | 12,0 | 12,0 |
+| Faltas recibidas | 9,3 | 9,1 | 11,4 | 11,4 |
+| Amarillas propias | 1,7 | 1,6 | 2,1 | 2,5 |
 | Amarillas del rival | 1,6 | 1,7 | 2,0 | 2,3 |
-| Rojas / partido | 0,05 | 0,00 | 0,13 | 0,08 |
+| Rojas / partido | 0,05 | 0,00 | 0,12 | 0,08 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Derby | Recibe Derby | Tarjetas Derby | Goles Lincoln | Recibe Lincoln | Tarjetas Lincoln |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 6 | 2 | 3 | 6 | 4 |
+| 1-15' | 2 | 6 | 2 | 4 | 7 | 4 |
 | 16-30' | 4 | 8 | 5 | 3 | 2 | 10 |
-| 31-45' | 3 | 7 | 4 | 6 | 8 | 13 |
+| 31-45' | 3 | 7 | 4 | 7 | 8 | 13 |
 | 46-60' | 4 | 2 | 10 | 6 | 8 | 5 |
-| 61-75' | 2 | 5 | 5 | 4 | 6 | 9 |
-| 76-90' | 5 | 10 | 16 | 3 | 10 | 14 |
+| 61-75' | 2 | 5 | 5 | 4 | 7 | 9 |
+| 76-90' | 5 | 10 | 16 | 3 | 10 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -148,33 +148,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Lincoln
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Championship | Lincoln 2-2 Norwich | casa | 3-2 | 11 (3) - 13 (5) | 1-1 |
 | 2026-12-09 | Championship | Lincoln 2-0 Stoke City | casa | 2-9 | 15 (8) - 11 (3) | 1-3 |
 | 2026-12-05 | Championship | Cardiff 3-2 Lincoln | fuera | 9-2 | 17 (4) - 13 (5) | 3-4 |
 | 2026-11-28 | Championship | Lincoln 0-0 Wolves | casa | 3-9 | 9 (2) - 19 (2) | 2-2 |
 | 2026-11-24 | Championship | Charlton 4-0 Lincoln | fuera | 3-10 | 3 (0) - 33 (13) | 2-1 |
 | 2026-11-21 | Championship | Lincoln 0-1 Wrexham | casa | 7-5 | 20 (4) - 11 (3) | 1-0 |
-| 2026-11-07 | Championship | QPR 2-1 Lincoln | fuera | 2-6 | 12 (3) - 20 (4) | 2-2 |
 
 ## Jugadores de Lincoln
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| G. Wickens | G | 22 | 1985 | 0 | 0 | 1 | 0,0 | 0 | 0,0 | 0 | 3 | 0,1 | 1 | 0 |
 | D. Elerewe | D | 22 | 1895 | 0 | 1 | 14 | 0,6 | 3 | 0,1 | 18 | 17 | 0,8 | 2 | 1 |
-| G. Wickens | G | 21 | 1895 | 0 | 0 | 1 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
-| A. Reach | D | 20 | 1643 | 1 | 0 | 15 | 0,8 | 3 | 0,1 | 8 | 9 | 0,5 | 1 | 0 |
-| B. House | M | 19 | 1482 | 3 | 2 | 27 | 1,4 | 11 | 0,6 | 38 | 33 | 1,7 | 7 | 0 |
-| S. Bradley | D | 16 | 1305 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 7 | 17 | 1,1 | 1 | 0 |
-| A. Coubiș | M | 18 | 1274 | 1 | 2 | 7 | 0,4 | 3 | 0,2 | 13 | 8 | 0,4 | 2 | 0 |
-| R. Hackett | M | 21 | 1267 | 5 | 1 | 30 | 1,4 | 12 | 0,6 | 6 | 4 | 0,2 | 1 | 0 |
-| F. Draper | F | 20 | 1207 | 3 | 2 | 27 | 1,4 | 10 | 0,5 | 47 | 24 | 1,2 | 5 | 0 |
+| A. Reach | M | 21 | 1733 | 1 | 1 | 16 | 0,8 | 3 | 0,1 | 8 | 9 | 0,4 | 1 | 0 |
+| B. House | M | 20 | 1572 | 3 | 2 | 29 | 1,4 | 11 | 0,6 | 41 | 35 | 1,8 | 7 | 0 |
+| S. Bradley | D | 17 | 1395 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 8 | 18 | 1,1 | 1 | 0 |
+| A. Coubiș | D | 19 | 1364 | 1 | 2 | 7 | 0,4 | 3 | 0,2 | 13 | 9 | 0,5 | 2 | 0 |
+| R. Hackett | M | 22 | 1347 | 6 | 1 | 33 | 1,5 | 14 | 0,6 | 7 | 4 | 0,2 | 2 | 0 |
+| F. Draper | F | 21 | 1268 | 4 | 2 | 30 | 1,4 | 11 | 0,5 | 47 | 24 | 1,1 | 5 | 0 |
 | D. Jefferies | M | 20 | 1143 | 3 | 0 | 20 | 1,0 | 7 | 0,3 | 11 | 6 | 0,3 | 3 | 0 |
+| I. Varfolomeev | M | 18 | 1057 | 0 | 2 | 8 | 0,4 | 3 | 0,2 | 15 | 11 | 0,6 | 3 | 0 |
+| R. Street | F | 23 | 1047 | 2 | 0 | 20 | 0,9 | 6 | 0,3 | 16 | 18 | 0,8 | 1 | 0 |
 | C. McGrandles | M | 13 | 1039 | 0 | 0 | 5 | 0,4 | 2 | 0,2 | 13 | 22 | 1,7 | 5 | 1 |
-| R. Street | F | 22 | 1018 | 2 | 0 | 20 | 0,9 | 6 | 0,3 | 14 | 17 | 0,8 | 1 | 0 |
-| I. Varfolomeev | M | 17 | 989 | 0 | 2 | 7 | 0,4 | 3 | 0,2 | 15 | 11 | 0,6 | 3 | 0 |
+| T. Bayliss | M | 21 | 971 | 2 | 1 | 10 | 0,5 | 2 | 0,1 | 12 | 12 | 0,6 | 2 | 0 |
 | R. Towler | D | 15 | 908 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 9 | 6 | 0,4 | 3 | 0 |
-| T. Bayliss | M | 20 | 903 | 2 | 1 | 10 | 0,5 | 2 | 0,1 | 10 | 12 | 0,6 | 2 | 0 |
-| Y. Konak | M | 14 | 883 | 0 | 0 | 5 | 0,4 | 1 | 0,1 | 14 | 27 | 1,9 | 4 | 0 |
-| D. Oyegoke | D | 11 | 692 | 0 | 0 | 5 | 0,5 | 2 | 0,2 | 10 | 7 | 0,6 | 2 | 0 |
+| Y. Konak | M | 15 | 905 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 14 | 27 | 1,8 | 4 | 0 |
+| D. Oyegoke | M | 12 | 782 | 0 | 0 | 5 | 0,4 | 2 | 0,2 | 11 | 8 | 0,7 | 2 | 0 |
 | C. Elder | D | 11 | 600 | 1 | 2 | 3 | 0,3 | 1 | 0,1 | 6 | 4 | 0,4 | 2 | 0 |
-| M. Ladefoged | F | 13 | 549 | 3 | 1 | 15 | 1,2 | 5 | 0,4 | 10 | 6 | 0,5 | 1 | 0 |
-| C. Ogbene | F | 15 | 539 | 0 | 0 | 13 | 0,9 | 5 | 0,3 | 3 | 9 | 0,6 | 1 | 0 |
-| T. Hamer | D | 10 | 419 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 6 | 3 | 0,3 | 1 | 1 |
+| C. Ogbene | F | 16 | 561 | 0 | 0 | 13 | 0,8 | 5 | 0,3 | 3 | 10 | 0,6 | 1 | 0 |
+| M. Ladefoged | F | 14 | 559 | 3 | 1 | 15 | 1,1 | 5 | 0,4 | 11 | 6 | 0,4 | 1 | 0 |
+| T. Hamer | D | 11 | 509 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 8 | 3 | 0,3 | 1 | 1 |

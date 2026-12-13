@@ -1,7 +1,7 @@
 # Union Brescia – Lumezzane
 **Serie C** · Girone A - 19 · 20/12/2026 14:30 (hora España) · Stadio Mario Rigamonti
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Union Brescia (total) | Union Brescia en casa | Lumezzane (total) | Lumezzane fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 9 | 18 | 9 |
-| Forma (últimos 5) | VEVVV | VVVVV | EEEDD | EDVDD |
-| Balance | 11V 5E 2D | 7V 2E 0D | 4V 7E 7D | 2V 2E 5D |
-| Goles a favor / partido | 1,78 | 2,00 | 1,06 | 0,89 |
-| Goles en contra / partido | 0,83 | 0,89 | 1,33 | 1,44 |
-| Goles a favor 1ª parte | 0,78 | 0,89 | 0,78 | 0,67 |
-| Goles a favor 2ª parte | 1,00 | 1,11 | 0,28 | 0,22 |
-| Goles en contra 1ª parte | 0,39 | 0,44 | 0,61 | 0,56 |
-| Goles en contra 2ª parte | 0,44 | 0,44 | 0,72 | 0,89 |
-| Más de 1,5 goles | 78% | 89% | 67% | 67% |
-| Más de 2,5 goles | 56% | 56% | 56% | 56% |
-| Más de 3,5 goles | 33% | 33% | 28% | 22% |
-| Ambos marcan | 50% | 67% | 61% | 56% |
-| Portería a cero | 44% | 33% | 28% | 22% |
-| Se queda sin marcar | 17% | 0% | 28% | 33% |
+| Partidos analizados | 19 | 9 | 18 | 9 |
+| Forma (últimos 5) | EVEVV | VVVVV | EEEDD | EDVDD |
+| Balance | 11V 6E 2D | 7V 2E 0D | 4V 7E 7D | 2V 2E 5D |
+| Goles a favor / partido | 1,74 | 2,00 | 1,06 | 0,89 |
+| Goles en contra / partido | 0,84 | 0,89 | 1,33 | 1,44 |
+| Goles a favor 1ª parte | 0,79 | 0,89 | 0,78 | 0,67 |
+| Goles a favor 2ª parte | 0,95 | 1,11 | 0,28 | 0,22 |
+| Goles en contra 1ª parte | 0,42 | 0,44 | 0,61 | 0,56 |
+| Goles en contra 2ª parte | 0,42 | 0,44 | 0,72 | 0,89 |
+| Más de 1,5 goles | 79% | 89% | 67% | 67% |
+| Más de 2,5 goles | 53% | 56% | 56% | 56% |
+| Más de 3,5 goles | 32% | 33% | 28% | 22% |
+| Ambos marcan | 53% | 67% | 61% | 56% |
+| Portería a cero | 42% | 33% | 28% | 22% |
+| Se queda sin marcar | 16% | 0% | 28% | 33% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | 10,0 | – | – | – |
@@ -51,11 +51,11 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 | Tramo | Goles Union Brescia | Recibe Union Brescia | Tarjetas Union Brescia | Goles Lumezzane | Recibe Lumezzane | Tarjetas Lumezzane |
 |---|---|---|---|---|---|---|
 | 1-15' | 5 | 1 | 2 | 3 | 6 | 2 |
-| 16-30' | 4 | 3 | 6 | 3 | 3 | 6 |
-| 31-45' | 5 | 3 | 6 | 8 | 2 | 3 |
-| 46-60' | 4 | 2 | 4 | 1 | 3 | 8 |
+| 16-30' | 5 | 3 | 6 | 3 | 3 | 6 |
+| 31-45' | 5 | 4 | 6 | 8 | 2 | 3 |
+| 46-60' | 4 | 2 | 5 | 1 | 3 | 8 |
 | 61-75' | 6 | 1 | 9 | 1 | 4 | 10 |
-| 76-90' | 8 | 5 | 10 | 3 | 6 | 16 |
+| 76-90' | 8 | 5 | 11 | 3 | 6 | 16 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -69,12 +69,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Union Brescia
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Serie C | Novara 1-1 Union Brescia | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-12-06 | Serie C | Union Brescia 2-0 Juventus U23 | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-28 | Serie C | Ospitaletto 0-0 Union Brescia | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-22 | Serie C | Union Brescia 2-1 Renate | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-14 | Serie C | Albinoleffe 1-2 Union Brescia | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-06 | Serie C | Union Brescia 3-2 Arzignano Valchiampo | casa | –-– | – (–) - – (–) | –-– |
-| 2026-11-01 | Serie C | Folgore Caratese 0-4 Union Brescia | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Union Brescia
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

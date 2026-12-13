@@ -1,7 +1,7 @@
 # Trento – Novara
 **Serie C** · Girone A - 19 · 19/12/2026 14:30 (hora España) · Stadio Briamasco
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Trento (total) | Trento en casa | Novara (total) | Novara fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 9 | 17 | 9 |
-| Forma (últimos 5) | DDVVV | DVVVV | VEEED | VEDDE |
-| Balance | 9V 6E 2D | 7V 1E 1D | 4V 7E 6D | 3V 3E 3D |
-| Goles a favor / partido | 1,29 | 1,44 | 0,88 | 0,89 |
-| Goles en contra / partido | 0,76 | 0,78 | 1,24 | 1,11 |
-| Goles a favor 1ª parte | 0,65 | 0,56 | 0,24 | 0,11 |
-| Goles a favor 2ª parte | 0,65 | 0,89 | 0,65 | 0,78 |
-| Goles en contra 1ª parte | 0,47 | 0,56 | 0,65 | 0,56 |
-| Goles en contra 2ª parte | 0,29 | 0,22 | 0,59 | 0,56 |
-| Más de 1,5 goles | 53% | 56% | 71% | 67% |
-| Más de 2,5 goles | 53% | 56% | 29% | 33% |
-| Más de 3,5 goles | 24% | 22% | 18% | 11% |
-| Ambos marcan | 35% | 33% | 47% | 44% |
-| Portería a cero | 53% | 56% | 18% | 22% |
-| Se queda sin marcar | 35% | 22% | 41% | 44% |
+| Partidos analizados | 18 | 9 | 18 | 9 |
+| Forma (últimos 5) | VDDVV | DVVVV | EVEEE | VEDDE |
+| Balance | 10V 6E 2D | 7V 1E 1D | 4V 8E 6D | 3V 3E 3D |
+| Goles a favor / partido | 1,39 | 1,44 | 0,89 | 0,89 |
+| Goles en contra / partido | 0,78 | 0,78 | 1,22 | 1,11 |
+| Goles a favor 1ª parte | 0,61 | 0,56 | 0,28 | 0,11 |
+| Goles a favor 2ª parte | 0,78 | 0,89 | 0,61 | 0,78 |
+| Goles en contra 1ª parte | 0,50 | 0,56 | 0,67 | 0,56 |
+| Goles en contra 2ª parte | 0,28 | 0,22 | 0,56 | 0,56 |
+| Más de 1,5 goles | 56% | 56% | 72% | 67% |
+| Más de 2,5 goles | 56% | 56% | 28% | 33% |
+| Más de 3,5 goles | 28% | 22% | 17% | 11% |
+| Ambos marcan | 39% | 33% | 50% | 44% |
+| Portería a cero | 50% | 56% | 17% | 22% |
+| Se queda sin marcar | 33% | 22% | 39% | 44% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -51,11 +51,11 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 | Tramo | Goles Trento | Recibe Trento | Tarjetas Trento | Goles Novara | Recibe Novara | Tarjetas Novara |
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 2 | 1 | 2 | 3 | 1 |
-| 16-30' | 5 | 2 | 1 | 1 | 4 | 8 |
-| 31-45' | 4 | 4 | 4 | 1 | 4 | 8 |
-| 46-60' | 3 | 0 | 7 | 3 | 3 | 7 |
-| 61-75' | 4 | 2 | 7 | 2 | 0 | 17 |
-| 76-90' | 4 | 3 | 11 | 6 | 7 | 13 |
+| 16-30' | 5 | 2 | 2 | 1 | 5 | 8 |
+| 31-45' | 4 | 5 | 4 | 2 | 4 | 8 |
+| 46-60' | 3 | 0 | 7 | 3 | 3 | 8 |
+| 61-75' | 5 | 2 | 8 | 2 | 0 | 17 |
+| 76-90' | 6 | 3 | 11 | 6 | 7 | 14 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -73,12 +73,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Trento
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Serie C | Athletic Carpi 1-3 Trento | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-12-06 | Serie C | Trento 0-4 Renate | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-29 | Serie C | Arzignano Valchiampo 1-0 Trento | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-20 | Serie C | Trento 1-0 Cittadella | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-14 | Serie C | Lumezzane 1-2 Trento | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-07 | Serie C | Trento 2-1 Albinoleffe | casa | –-– | – (–) - – (–) | –-– |
-| 2026-10-31 | Serie C | Ospitaletto 0-0 Trento | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Trento
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
@@ -87,12 +87,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Novara
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Serie C | Novara 1-1 Union Brescia | casa | –-– | – (–) - – (–) | –-– |
 | 2026-12-06 | Serie C | Giana Erminio 0-1 Novara | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-28 | Serie C | Novara 1-1 Alcione | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-22 | Serie C | PRO Vercelli 1-1 Novara | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Serie C | Novara 1-1 Lecco | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-08 | Serie C | Treviso 2-0 Novara | fuera | –-– | – (–) - – (–) | –-– |
-| 2026-11-02 | Serie C | Novara 1-0 Desenzano Calvina | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Novara
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

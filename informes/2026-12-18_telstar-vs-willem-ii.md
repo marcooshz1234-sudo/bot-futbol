@@ -1,7 +1,7 @@
 # Telstar – Willem II
 **Eredivisie** · Regular Season - 17 · 18/12/2026 20:00 (hora España) · BUKO Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 05:40_
@@ -51,51 +51,51 @@ _Actualizadas: 13/12 05:40_
 ## Estadísticas de equipo
 | | Telstar (total) | Telstar en casa | Willem II (total) | Willem II fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 9 | 17 | 9 |
-| Forma (últimos 5) | DEDDE | EDVDD | VEEDE | EDDVD |
-| Balance | 2V 5E 10D | 1V 3E 5D | 2V 5E 10D | 1V 2E 6D |
-| Goles a favor / partido | 1,24 | 1,56 | 1,12 | 1,33 |
-| Goles en contra / partido | 2,12 | 2,56 | 2,76 | 3,22 |
-| Goles a favor 1ª parte | 0,71 | 0,89 | 0,53 | 0,67 |
-| Goles a favor 2ª parte | 0,53 | 0,67 | 0,59 | 0,67 |
-| Goles en contra 1ª parte | 1,06 | 1,22 | 0,88 | 0,89 |
-| Goles en contra 2ª parte | 1,06 | 1,33 | 1,88 | 2,33 |
-| Más de 1,5 goles | 76% | 100% | 88% | 100% |
-| Más de 2,5 goles | 65% | 78% | 65% | 78% |
-| Más de 3,5 goles | 59% | 78% | 53% | 67% |
-| Ambos marcan | 65% | 78% | 76% | 89% |
-| Portería a cero | 6% | 0% | 6% | 0% |
-| Se queda sin marcar | 35% | 22% | 18% | 11% |
-| xG a favor | 1,28 | 1,82 | 1,08 | 1,02 |
-| xG en contra | 2,03 | 1,89 | 2,25 | 2,74 |
-| Tiros / partido | 11,9 | 15,4 | 11,2 | 8,9 |
-| Tiros a puerta / partido | 3,5 | 4,1 | 3,1 | 2,6 |
-| Tiros recibidos | 16,1 | 13,1 | 20,9 | 24,3 |
-| Tiros a puerta recibidos | 6,4 | 6,1 | 7,0 | 8,1 |
-| Posesión media % | 47 | 52 | 40 | 37 |
-| Córners a favor | 4,7 | 6,1 | 3,4 | 1,8 |
-| Córners en contra | 6,3 | 5,0 | 6,4 | 7,3 |
-| Córners a favor 1ª parte | 2,0 | 2,6 | 1,4 | 1,0 |
-| Córners a favor 2ª parte | 2,7 | 3,6 | 1,9 | 0,8 |
-| Córners totales del partido | 11,0 | 11,1 | 9,8 | 9,1 |
+| Partidos analizados | 17 | 9 | 18 | 9 |
+| Forma (últimos 5) | DEDDE | EDVDD | EVEED | EDDVD |
+| Balance | 2V 5E 10D | 1V 3E 5D | 2V 6E 10D | 1V 2E 6D |
+| Goles a favor / partido | 1,24 | 1,56 | 1,06 | 1,33 |
+| Goles en contra / partido | 2,12 | 2,56 | 2,61 | 3,22 |
+| Goles a favor 1ª parte | 0,71 | 0,89 | 0,50 | 0,67 |
+| Goles a favor 2ª parte | 0,53 | 0,67 | 0,56 | 0,67 |
+| Goles en contra 1ª parte | 1,06 | 1,22 | 0,83 | 0,89 |
+| Goles en contra 2ª parte | 1,06 | 1,33 | 1,78 | 2,33 |
+| Más de 1,5 goles | 76% | 100% | 83% | 100% |
+| Más de 2,5 goles | 65% | 78% | 61% | 78% |
+| Más de 3,5 goles | 59% | 78% | 50% | 67% |
+| Ambos marcan | 65% | 78% | 72% | 89% |
+| Portería a cero | 6% | 0% | 11% | 0% |
+| Se queda sin marcar | 35% | 22% | 22% | 11% |
+| xG a favor | 1,28 | 1,82 | 1,04 | 1,02 |
+| xG en contra | 2,03 | 1,89 | 2,21 | 2,74 |
+| Tiros / partido | 11,9 | 15,4 | 10,9 | 8,9 |
+| Tiros a puerta / partido | 3,5 | 4,1 | 2,9 | 2,6 |
+| Tiros recibidos | 16,1 | 13,1 | 20,6 | 24,3 |
+| Tiros a puerta recibidos | 6,4 | 6,1 | 6,7 | 8,1 |
+| Posesión media % | 47 | 52 | 41 | 37 |
+| Córners a favor | 4,7 | 6,1 | 3,2 | 1,8 |
+| Córners en contra | 6,3 | 5,0 | 6,3 | 7,3 |
+| Córners a favor 1ª parte | 2,0 | 2,6 | 1,3 | 1,0 |
+| Córners a favor 2ª parte | 2,7 | 3,6 | 1,8 | 0,8 |
+| Córners totales del partido | 11,0 | 11,1 | 9,6 | 9,1 |
 | Córners totales 1ª parte | 4,9 | 5,2 | 4,2 | 4,0 |
-| Córners totales 2ª parte | 6,1 | 5,9 | 5,5 | 5,1 |
-| Más de 8,5 córners | 65% | 67% | 59% | 44% |
-| Más de 9,5 córners | 53% | 56% | 47% | 44% |
-| Más de 10,5 córners | 53% | 56% | 35% | 33% |
-| Faltas cometidas | 10,2 | 9,9 | 11,2 | 10,7 |
-| Faltas recibidas | 13,9 | 14,7 | 9,9 | 8,7 |
+| Córners totales 2ª parte | 6,1 | 5,9 | 5,3 | 5,1 |
+| Más de 8,5 córners | 65% | 67% | 56% | 44% |
+| Más de 9,5 córners | 53% | 56% | 44% | 44% |
+| Más de 10,5 córners | 53% | 56% | 33% | 33% |
+| Faltas cometidas | 10,2 | 9,9 | 11,1 | 10,7 |
+| Faltas recibidas | 13,9 | 14,7 | 10,1 | 8,7 |
 | Amarillas propias | 1,3 | 1,0 | 1,6 | 1,4 |
 | Amarillas del rival | 1,5 | 1,7 | 0,9 | 1,2 |
-| Rojas / partido | 0,06 | 0,11 | 0,12 | 0,22 |
+| Rojas / partido | 0,06 | 0,11 | 0,11 | 0,22 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Telstar | Recibe Telstar | Tarjetas Telstar | Goles Willem II | Recibe Willem II | Tarjetas Willem II |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 4 | 0 | 3 | 5 | 0 |
 | 16-30' | 4 | 7 | 6 | 2 | 3 | 3 |
-| 31-45' | 5 | 7 | 3 | 4 | 7 | 6 |
-| 46-60' | 2 | 8 | 4 | 3 | 8 | 3 |
+| 31-45' | 5 | 7 | 3 | 4 | 7 | 7 |
+| 46-60' | 2 | 8 | 4 | 3 | 8 | 4 |
 | 61-75' | 2 | 3 | 4 | 2 | 13 | 10 |
 | 76-90' | 5 | 7 | 6 | 5 | 11 | 7 |
 
@@ -149,33 +149,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Willem II
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Eredivisie | Willem II 0-0 ADO Den Haag | casa | 0-5 | 6 (0) - 15 (2) | 2-2 |
 | 2026-12-05 | Eredivisie | Willem II 1-0 Feyenoord | casa | 2-7 | 18 (6) - 18 (5) | 1-1 |
 | 2026-12-01 | KNVB Beker | Willem II 1-1 Excelsior | casa | 3-7 | 16 (5) - 22 (5) | 4-1 |
 | 2026-11-27 | Eredivisie | Groningen 1-1 Willem II | fuera | 1-6 | 8 (4) - 31 (9) | 3-0 |
 | 2026-11-22 | Eredivisie | Twente 2-1 Willem II | fuera | 0-6 | 2 (1) - 29 (9) | 0-1 |
 | 2026-11-06 | Eredivisie | Willem II 1-1 PEC Zwolle | casa | 2-7 | 13 (5) - 14 (2) | 1-0 |
-| 2026-10-31 | Eredivisie | PSV Eindhoven 7-0 Willem II | fuera | 1-11 | 4 (1) - 20 (9) | 2-0 |
 
 ## Jugadores de Willem II
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| D. Haen | F | 17 | 1493 | 6 | 3 | 38 | 2,2 | 12 | 0,7 | 19 | 11 | 0,6 | 1 | 0 |
-| N. Tjoe-A-On | D | 16 | 1353 | 1 | 2 | 12 | 0,8 | 3 | 0,2 | 16 | 7 | 0,4 | 2 | 1 |
-| H. ter Avest | D | 16 | 1312 | 1 | 3 | 11 | 0,7 | 3 | 0,2 | 13 | 11 | 0,7 | 1 | 0 |
-| C. Twigt | M | 14 | 1258 | 1 | 1 | 6 | 0,4 | 1 | 0,1 | 12 | 17 | 1,2 | 0 | 0 |
+| D. Haen | F | 18 | 1583 | 6 | 3 | 40 | 2,2 | 12 | 0,7 | 20 | 12 | 0,7 | 2 | 0 |
+| N. Tjoe-A-On | D | 17 | 1443 | 1 | 2 | 12 | 0,7 | 3 | 0,2 | 17 | 8 | 0,5 | 2 | 1 |
+| H. ter Avest | D | 17 | 1402 | 1 | 3 | 11 | 0,6 | 3 | 0,2 | 14 | 11 | 0,6 | 1 | 0 |
+| C. Twigt | M | 15 | 1341 | 1 | 1 | 6 | 0,4 | 1 | 0,1 | 12 | 21 | 1,4 | 1 | 0 |
 | F. Stam | D | 15 | 1256 | 0 | 1 | 2 | 0,1 | 0 | 0,0 | 10 | 11 | 0,7 | 2 | 0 |
+| M. Dekker | D | 14 | 1191 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 9 | 5 | 0,4 | 2 | 0 |
 | Uriel van Aalst | M | 13 | 1113 | 2 | 2 | 16 | 1,2 | 5 | 0,4 | 7 | 8 | 0,6 | 1 | 0 |
-| M. Dekker | D | 13 | 1101 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 8 | 5 | 0,4 | 2 | 0 |
 | Maxime Delanghe | G | 12 | 1035 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| J. Slory | F | 15 | 938 | 1 | 0 | 17 | 1,1 | 9 | 0,6 | 10 | 18 | 1,2 | 2 | 1 |
-| T. Vilhena | M | 14 | 862 | 2 | 1 | 14 | 1,0 | 3 | 0,2 | 15 | 21 | 1,5 | 1 | 0 |
-| K. Boogaard | M | 11 | 796 | 0 | 0 | 4 | 0,4 | 0 | 0,0 | 12 | 5 | 0,5 | 2 | 0 |
-| M. Lemmens | D | 16 | 795 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 13 | 1 | 0,1 | 1 | 0 |
-| V. van Crooij | M | 11 | 759 | 0 | 2 | 6 | 0,5 | 2 | 0,2 | 11 | 14 | 1,3 | 3 | 0 |
-| E. Gürbüz | M | 13 | 654 | 2 | 1 | 13 | 1,0 | 3 | 0,2 | 11 | 8 | 0,6 | 2 | 0 |
+| J. Slory | F | 16 | 968 | 1 | 0 | 17 | 1,1 | 9 | 0,6 | 10 | 20 | 1,2 | 2 | 1 |
+| T. Vilhena | M | 15 | 952 | 2 | 1 | 15 | 1,0 | 3 | 0,2 | 18 | 24 | 1,6 | 1 | 0 |
+| K. Boogaard | M | 12 | 886 | 0 | 0 | 5 | 0,4 | 0 | 0,0 | 14 | 7 | 0,6 | 2 | 0 |
+| M. Lemmens | D | 17 | 885 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 13 | 2 | 0,1 | 1 | 0 |
+| V. van Crooij | M | 12 | 819 | 0 | 2 | 6 | 0,5 | 2 | 0,2 | 11 | 14 | 1,2 | 3 | 0 |
+| E. Gürbüz | M | 14 | 714 | 2 | 1 | 13 | 0,9 | 3 | 0,2 | 11 | 8 | 0,6 | 2 | 0 |
+| K. de Leeuw | G | 5 | 435 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 1 | 0 |
 | Per van Loon | M | 10 | 414 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 5 | 2 | 0,2 | 1 | 0 |
 | Anass Zarrouk | M | 9 | 362 | 1 | 0 | 2 | 0,2 | 2 | 0,2 | 7 | 4 | 0,4 | 1 | 0 |
-| K. de Leeuw | G | 4 | 345 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 1 | 0 |
 | Alessandro Ciranni | D | 8 | 267 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 3 | 2 | 0,2 | 1 | 0 |
 | Justin Hoogma | D | 3 | 225 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 1 | 0,3 | 0 | 0 |
 | T. Verheydt | F | 11 | 175 | 1 | 0 | 5 | 0,5 | 2 | 0,2 | 6 | 3 | 0,3 | 1 | 0 |

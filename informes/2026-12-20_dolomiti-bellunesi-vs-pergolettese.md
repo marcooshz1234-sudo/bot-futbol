@@ -1,7 +1,7 @@
 # Dolomiti Bellunesi – Pergolettese
 **Serie C** · Girone A - 19 · 20/12/2026 12:30 (hora España) · Zugni Tauro
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Dolomiti Bellunesi (total) | Dolomiti Bellunesi en casa | Pergolettese (total) | Pergolettese fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 8 | 17 | 9 |
-| Forma (últimos 5) | EDEDD | EEDDD | EVDED | EDDVE |
-| Balance | 2V 6E 9D | 0V 4E 4D | 5V 7E 5D | 2V 4E 3D |
-| Goles a favor / partido | 0,76 | 0,62 | 0,94 | 0,89 |
-| Goles en contra / partido | 1,59 | 1,75 | 1,00 | 1,11 |
-| Goles a favor 1ª parte | 0,29 | 0,50 | 0,29 | 0,22 |
-| Goles a favor 2ª parte | 0,47 | 0,12 | 0,65 | 0,67 |
-| Goles en contra 1ª parte | 0,59 | 0,50 | 0,65 | 0,78 |
-| Goles en contra 2ª parte | 1,00 | 1,25 | 0,35 | 0,33 |
-| Más de 1,5 goles | 71% | 75% | 47% | 44% |
-| Más de 2,5 goles | 53% | 62% | 41% | 33% |
-| Más de 3,5 goles | 18% | 25% | 24% | 33% |
-| Ambos marcan | 53% | 50% | 41% | 33% |
-| Portería a cero | 18% | 25% | 41% | 44% |
-| Se queda sin marcar | 47% | 50% | 53% | 56% |
+| Partidos analizados | 18 | 8 | 18 | 9 |
+| Forma (últimos 5) | VEDED | EEDDD | DEVDE | EDDVE |
+| Balance | 3V 6E 9D | 0V 4E 4D | 5V 7E 6D | 2V 4E 3D |
+| Goles a favor / partido | 0,83 | 0,62 | 1,00 | 0,89 |
+| Goles en contra / partido | 1,56 | 1,75 | 1,11 | 1,11 |
+| Goles a favor 1ª parte | 0,28 | 0,50 | 0,28 | 0,22 |
+| Goles a favor 2ª parte | 0,56 | 0,12 | 0,72 | 0,67 |
+| Goles en contra 1ª parte | 0,61 | 0,50 | 0,72 | 0,78 |
+| Goles en contra 2ª parte | 0,94 | 1,25 | 0,39 | 0,33 |
+| Más de 1,5 goles | 72% | 75% | 50% | 44% |
+| Más de 2,5 goles | 56% | 62% | 44% | 33% |
+| Más de 3,5 goles | 17% | 25% | 28% | 33% |
+| Ambos marcan | 56% | 50% | 44% | 33% |
+| Portería a cero | 17% | 25% | 39% | 44% |
+| Se queda sin marcar | 44% | 50% | 50% | 56% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | – | – | – | – |
@@ -50,12 +50,12 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Dolomiti Bellunesi | Recibe Dolomiti Bellunesi | Tarjetas Dolomiti Bellunesi | Goles Pergolettese | Recibe Pergolettese | Tarjetas Pergolettese |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 1 | 0 | 1 | 2 | 0 |
-| 16-30' | 2 | 4 | 3 | 3 | 2 | 2 |
-| 31-45' | 0 | 5 | 8 | 1 | 7 | 5 |
-| 46-60' | 2 | 6 | 1 | 2 | 2 | 7 |
-| 61-75' | 2 | 3 | 4 | 3 | 1 | 5 |
-| 76-90' | 4 | 8 | 5 | 6 | 3 | 11 |
+| 1-15' | 3 | 1 | 0 | 1 | 3 | 0 |
+| 16-30' | 2 | 4 | 3 | 3 | 3 | 2 |
+| 31-45' | 0 | 6 | 8 | 1 | 7 | 6 |
+| 46-60' | 3 | 6 | 2 | 2 | 3 | 9 |
+| 61-75' | 2 | 3 | 6 | 3 | 1 | 5 |
+| 76-90' | 5 | 8 | 5 | 8 | 3 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -69,12 +69,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Dolomiti Bellunesi
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Serie C | Arzignano Valchiampo 1-2 Dolomiti Bellunesi | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-12-05 | Serie C | Dolomiti Bellunesi 2-2 Cittadella | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-29 | Serie C | Juventus U23 1-0 Dolomiti Bellunesi | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-22 | Serie C | Dolomiti Bellunesi 1-1 Athletic Carpi | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-13 | Serie C | Ospitaletto 1-0 Dolomiti Bellunesi | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-07 | Serie C | PRO Vercelli 4-2 Dolomiti Bellunesi | fuera | –-– | – (–) - – (–) | –-– |
-| 2026-11-01 | Serie C | Dolomiti Bellunesi 0-4 Lecco | casa | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Dolomiti Bellunesi
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
@@ -83,12 +83,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Pergolettese
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Serie C | Pergolettese 2-3 Desenzano Calvina | casa | –-– | – (–) - – (–) | –-– |
 | 2026-12-06 | Serie C | Alcione 0-0 Pergolettese | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-28 | Serie C | Pergolettese 2-1 Giana Erminio | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-21 | Serie C | Treviso 1-0 Pergolettese | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Serie C | Pergolettese 0-0 PRO Vercelli | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-07 | Serie C | Pergolettese 2-3 Renate | casa | –-– | – (–) - – (–) | –-– |
-| 2026-10-30 | Serie C | Albinoleffe 3-2 Pergolettese | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Pergolettese
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

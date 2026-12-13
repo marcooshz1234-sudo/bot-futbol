@@ -1,7 +1,7 @@
 # Lecce – Inter
 **Serie A** · Regular Season - 16 · 18/12/2026 20:45 (hora España) · Stadio Via del Mare
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 05:40_
@@ -53,53 +53,53 @@ _Actualizadas: 13/12 05:40_
 ## Estadísticas de equipo
 | | Lecce (total) | Lecce en casa | Inter (total) | Inter fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 7 | 21 | 10 |
-| Forma (últimos 5) | DVDDE | DDDDD | DEVVV | DEEVD |
-| Balance | 4V 1E 11D | 1V 0E 6D | 14V 3E 4D | 4V 3E 3D |
-| Goles a favor / partido | 0,88 | 0,86 | 2,48 | 2,20 |
-| Goles en contra / partido | 1,88 | 2,14 | 1,38 | 1,80 |
+| Partidos analizados | 16 | 7 | 22 | 10 |
+| Forma (últimos 5) | DVDDE | DDDDD | EDEVV | DEEVD |
+| Balance | 4V 1E 11D | 1V 0E 6D | 14V 4E 4D | 4V 3E 3D |
+| Goles a favor / partido | 0,88 | 0,86 | 2,50 | 2,20 |
+| Goles en contra / partido | 1,88 | 2,14 | 1,45 | 1,80 |
 | Goles a favor 1ª parte | 0,50 | 0,71 | 1,05 | 0,90 |
-| Goles a favor 2ª parte | 0,38 | 0,14 | 1,43 | 1,30 |
-| Goles en contra 1ª parte | 1,19 | 1,71 | 0,81 | 1,30 |
-| Goles en contra 2ª parte | 0,69 | 0,43 | 0,57 | 0,50 |
+| Goles a favor 2ª parte | 0,38 | 0,14 | 1,45 | 1,30 |
+| Goles en contra 1ª parte | 1,19 | 1,71 | 0,86 | 1,30 |
+| Goles en contra 2ª parte | 0,69 | 0,43 | 0,59 | 0,50 |
 | Más de 1,5 goles | 81% | 86% | 86% | 90% |
-| Más de 2,5 goles | 56% | 71% | 71% | 80% |
-| Más de 3,5 goles | 19% | 29% | 48% | 50% |
-| Ambos marcan | 38% | 57% | 57% | 70% |
-| Portería a cero | 19% | 0% | 43% | 30% |
+| Más de 2,5 goles | 56% | 71% | 73% | 80% |
+| Más de 3,5 goles | 19% | 29% | 50% | 50% |
+| Ambos marcan | 38% | 57% | 59% | 70% |
+| Portería a cero | 19% | 0% | 41% | 30% |
 | Se queda sin marcar | 44% | 43% | 0% | 0% |
-| xG a favor | 1,27 | 1,16 | 2,49 | 2,43 |
-| xG en contra | 1,90 | 1,95 | 1,45 | 1,65 |
-| Tiros / partido | 12,6 | 14,6 | 19,8 | 18,8 |
+| xG a favor | 1,27 | 1,16 | 2,50 | 2,43 |
+| xG en contra | 1,90 | 1,95 | 1,43 | 1,65 |
+| Tiros / partido | 12,6 | 14,6 | 20,0 | 18,8 |
 | Tiros a puerta / partido | 4,5 | 4,7 | 6,6 | 6,4 |
 | Tiros recibidos | 14,2 | 11,9 | 11,5 | 12,8 |
 | Tiros a puerta recibidos | 5,2 | 5,0 | 4,3 | 5,0 |
 | Posesión media % | 41 | 44 | 59 | 59 |
-| Córners a favor | 4,9 | 6,0 | 6,2 | 6,5 |
-| Córners en contra | 4,6 | 3,1 | 3,9 | 4,3 |
+| Córners a favor | 4,9 | 6,0 | 6,3 | 6,5 |
+| Córners en contra | 4,6 | 3,1 | 4,0 | 4,3 |
 | Córners a favor 1ª parte | 2,4 | 2,9 | 3,0 | 2,9 |
-| Córners a favor 2ª parte | 2,6 | 3,1 | 3,2 | 3,6 |
-| Córners totales del partido | 9,6 | 9,1 | 10,0 | 10,8 |
-| Córners totales 1ª parte | 4,1 | 3,9 | 4,7 | 4,5 |
-| Córners totales 2ª parte | 5,5 | 5,3 | 5,4 | 6,3 |
-| Más de 8,5 córners | 69% | 71% | 67% | 80% |
-| Más de 9,5 córners | 50% | 43% | 48% | 60% |
-| Más de 10,5 córners | 38% | 29% | 43% | 50% |
+| Córners a favor 2ª parte | 2,6 | 3,1 | 3,4 | 3,6 |
+| Córners totales del partido | 9,6 | 9,1 | 10,3 | 10,8 |
+| Córners totales 1ª parte | 4,1 | 3,9 | 4,8 | 4,5 |
+| Córners totales 2ª parte | 5,5 | 5,3 | 5,5 | 6,3 |
+| Más de 8,5 córners | 69% | 71% | 68% | 80% |
+| Más de 9,5 córners | 50% | 43% | 50% | 60% |
+| Más de 10,5 córners | 38% | 29% | 45% | 50% |
 | Faltas cometidas | 13,3 | 14,1 | 9,5 | 9,9 |
 | Faltas recibidas | 10,1 | 10,3 | 10,0 | 9,9 |
 | Amarillas propias | 1,9 | 2,1 | 1,7 | 2,0 |
-| Amarillas del rival | 0,8 | 1,1 | 1,7 | 1,8 |
+| Amarillas del rival | 0,8 | 1,1 | 1,6 | 1,8 |
 | Rojas / partido | 0,06 | 0,14 | 0,05 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Lecce | Recibe Lecce | Tarjetas Lecce | Goles Inter | Recibe Inter | Tarjetas Inter |
 |---|---|---|---|---|---|---|
-| 1-15' | 5 | 6 | 4 | 6 | 7 | 4 |
-| 16-30' | 1 | 9 | 2 | 6 | 6 | 4 |
+| 1-15' | 5 | 6 | 4 | 7 | 8 | 4 |
+| 16-30' | 1 | 9 | 2 | 6 | 7 | 4 |
 | 31-45' | 2 | 4 | 7 | 10 | 4 | 8 |
-| 46-60' | 1 | 2 | 5 | 9 | 2 | 5 |
+| 46-60' | 1 | 2 | 5 | 10 | 3 | 5 |
 | 61-75' | 2 | 6 | 4 | 5 | 5 | 7 |
-| 76-90' | 3 | 3 | 11 | 16 | 5 | 8 |
+| 76-90' | 3 | 3 | 11 | 17 | 5 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -151,33 +151,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Inter
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Serie A | Inter 3-3 Torino | casa | 9-6 | 24 (7) - 12 (5) | 1-0 |
 | 2026-12-09 | Champions League | Borussia Dortmund 2-1 Inter | fuera | 6-4 | 11 (4) - 9 (5) | 3-1 |
 | 2026-12-05 | Serie A | Frosinone 4-4 Inter | fuera | 7-5 | 30 (11) - 19 (9) | 1-2 |
 | 2026-12-01 | Coppa Italia | Inter 1-0 Genoa | casa | 5-4 | 14 (2) - 10 (3) | 1-1 |
 | 2026-11-28 | Serie A | Inter 4-0 Genoa | casa | 4-7 | 15 (4) - 11 (3) | 2-1 |
 | 2026-11-25 | Champions League | Inter 2-0 VfB Stuttgart | casa | 11-6 | 20 (5) - 13 (2) | 2-1 |
-| 2026-11-22 | Serie A | Atalanta 4-4 Inter | fuera | 6-5 | 16 (6) - 15 (10) | 1-2 |
 
 ## Jugadores de Inter
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| N. Barella | M | 19 | 1521 | 1 | 3 | 28 | 1,5 | 7 | 0,4 | 23 | 14 | 0,7 | 4 | 0 |
-| M. Akanji | D | 18 | 1469 | 0 | 1 | 15 | 0,8 | 2 | 0,1 | 10 | 7 | 0,4 | 6 | 0 |
-| Josep Martínez | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 5 | 0,3 | 1 | 0 |
+| N. Barella | M | 20 | 1611 | 2 | 4 | 31 | 1,6 | 8 | 0,4 | 24 | 15 | 0,8 | 4 | 0 |
+| M. Akanji | D | 19 | 1559 | 0 | 1 | 17 | 0,9 | 3 | 0,2 | 11 | 7 | 0,4 | 6 | 0 |
+| Josep Martínez | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 5 | 0,3 | 1 | 0 |
 | M. Thuram | F | 20 | 1399 | 9 | 3 | 55 | 2,8 | 22 | 1,1 | 27 | 29 | 1,4 | 3 | 0 |
 | Y. Bisseck | D | 17 | 1337 | 2 | 0 | 10 | 0,6 | 5 | 0,3 | 7 | 9 | 0,5 | 1 | 0 |
-| F. Dimarco | M | 19 | 1225 | 1 | 5 | 34 | 1,8 | 11 | 0,6 | 3 | 6 | 0,3 | 0 | 0 |
+| F. Dimarco | M | 20 | 1315 | 1 | 5 | 36 | 1,8 | 12 | 0,6 | 3 | 7 | 0,3 | 0 | 0 |
 | Carlos Augusto | D | 16 | 1217 | 4 | 2 | 22 | 1,4 | 6 | 0,4 | 11 | 4 | 0,2 | 4 | 0 |
 | A. Bastoni | D | 15 | 1199 | 1 | 0 | 9 | 0,6 | 3 | 0,2 | 16 | 5 | 0,3 | 4 | 1 |
-| A. Diouf | M | 18 | 1147 | 0 | 5 | 14 | 0,8 | 8 | 0,4 | 12 | 10 | 0,6 | 0 | 0 |
-| P. Sučić | M | 20 | 1085 | 4 | 0 | 14 | 0,7 | 8 | 0,4 | 12 | 15 | 0,8 | 2 | 0 |
-| F. Esposito | F | 19 | 1037 | 9 | 1 | 29 | 1,5 | 17 | 0,9 | 11 | 21 | 1,1 | 2 | 0 |
+| A. Diouf | M | 19 | 1192 | 0 | 5 | 14 | 0,7 | 8 | 0,4 | 12 | 10 | 0,5 | 0 | 0 |
+| P. Sučić | M | 21 | 1154 | 4 | 0 | 15 | 0,7 | 8 | 0,4 | 12 | 15 | 0,7 | 2 | 0 |
+| F. Esposito | F | 20 | 1127 | 9 | 1 | 32 | 1,6 | 18 | 0,9 | 13 | 22 | 1,1 | 2 | 0 |
 | P. Zieliński | M | 18 | 1032 | 3 | 2 | 14 | 0,8 | 5 | 0,3 | 6 | 8 | 0,4 | 0 | 0 |
-| Lautaro Martínez | F | 13 | 868 | 8 | 4 | 43 | 3,3 | 14 | 1,1 | 11 | 19 | 1,5 | 3 | 0 |
+| Lautaro Martínez | F | 14 | 958 | 10 | 5 | 49 | 3,5 | 17 | 1,2 | 11 | 22 | 1,6 | 3 | 0 |
+| D. Spence | D | 13 | 793 | 0 | 2 | 8 | 0,6 | 4 | 0,3 | 3 | 11 | 0,8 | 1 | 0 |
 | H. Çalhanoğlu | M | 14 | 761 | 3 | 0 | 14 | 1,0 | 5 | 0,4 | 11 | 2 | 0,1 | 4 | 0 |
-| D. Spence | D | 12 | 748 | 0 | 2 | 8 | 0,7 | 4 | 0,3 | 2 | 10 | 0,8 | 0 | 0 |
-| H. Mkhitaryan | M | 13 | 573 | 0 | 3 | 13 | 1,0 | 2 | 0,2 | 7 | 6 | 0,5 | 1 | 0 |
-| B. Pavard | D | 9 | 530 | 1 | 0 | 4 | 0,4 | 1 | 0,1 | 8 | 3 | 0,3 | 0 | 0 |
+| B. Pavard | D | 10 | 608 | 1 | 0 | 4 | 0,4 | 1 | 0,1 | 10 | 7 | 0,7 | 0 | 0 |
+| H. Mkhitaryan | M | 14 | 594 | 0 | 3 | 13 | 0,9 | 2 | 0,1 | 9 | 6 | 0,4 | 1 | 0 |
+| C. Jones | M | 11 | 454 | 0 | 1 | 6 | 0,5 | 4 | 0,4 | 4 | 7 | 0,6 | 1 | 0 |
 | I. Provedel | G | 5 | 450 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| C. Jones | M | 10 | 433 | 0 | 1 | 6 | 0,6 | 4 | 0,4 | 4 | 7 | 0,7 | 1 | 0 |
-| A. Bonny | F | 15 | 409 | 3 | 0 | 17 | 1,1 | 11 | 0,7 | 5 | 6 | 0,4 | 0 | 0 |
+| J. Stones | D | 8 | 445 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 3 | 1 | 0,1 | 0 | 0 |

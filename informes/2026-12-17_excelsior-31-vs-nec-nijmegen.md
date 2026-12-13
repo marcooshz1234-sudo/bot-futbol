@@ -1,7 +1,7 @@
 # Excelsior '31 – NEC Nijmegen
 **KNVB Beker** · Round of 32 · 17/12/2026 18:45 (hora España) · Sportpark De Koerbelt
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,41 +9,41 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Excelsior '31 (total) | Excelsior '31 en casa | NEC Nijmegen (total) | NEC Nijmegen fuera |
 |---|---|---|---|---|
-| Partidos analizados | 1 | 1 | 25 | 12 |
-| Forma (últimos 5) | E | E | VVDVD | VVVDV |
-| Balance | 0V 1E 0D | 0V 1E 0D | 9V 7E 9D | 6V 2E 4D |
-| Goles a favor / partido | 1,00 | 1,00 | 1,64 | 1,75 |
-| Goles en contra / partido | 1,00 | 1,00 | 1,80 | 1,75 |
-| Goles a favor 1ª parte | 1,00 | 1,00 | 0,64 | 1,00 |
-| Goles a favor 2ª parte | 0,00 | 0,00 | 1,00 | 0,75 |
-| Goles en contra 1ª parte | 0,00 | 0,00 | 1,12 | 1,00 |
-| Goles en contra 2ª parte | 1,00 | 1,00 | 0,68 | 0,75 |
-| Más de 1,5 goles | 100% | 100% | 88% | 83% |
-| Más de 2,5 goles | 0% | 0% | 76% | 75% |
-| Más de 3,5 goles | 0% | 0% | 56% | 50% |
-| Ambos marcan | 100% | 100% | 72% | 50% |
-| Portería a cero | 0% | 0% | 8% | 17% |
-| Se queda sin marcar | 0% | 0% | 24% | 42% |
-| xG a favor | – | – | 1,74 | 1,62 |
-| xG en contra | – | – | 1,65 | 1,72 |
-| Tiros / partido | – | – | 15,6 | 13,2 |
+| Partidos analizados | 1 | 1 | 26 | 13 |
+| Forma (últimos 5) | E | E | VVVDV | VVVVD |
+| Balance | 0V 1E 0D | 0V 1E 0D | 10V 7E 9D | 7V 2E 4D |
+| Goles a favor / partido | 1,00 | 1,00 | 1,62 | 1,69 |
+| Goles en contra / partido | 1,00 | 1,00 | 1,73 | 1,62 |
+| Goles a favor 1ª parte | 1,00 | 1,00 | 0,65 | 1,00 |
+| Goles a favor 2ª parte | 0,00 | 0,00 | 0,96 | 0,69 |
+| Goles en contra 1ª parte | 0,00 | 0,00 | 1,08 | 0,92 |
+| Goles en contra 2ª parte | 1,00 | 1,00 | 0,65 | 0,69 |
+| Más de 1,5 goles | 100% | 100% | 85% | 77% |
+| Más de 2,5 goles | 0% | 0% | 73% | 69% |
+| Más de 3,5 goles | 0% | 0% | 54% | 46% |
+| Ambos marcan | 100% | 100% | 69% | 46% |
+| Portería a cero | 0% | 0% | 12% | 23% |
+| Se queda sin marcar | 0% | 0% | 23% | 38% |
+| xG a favor | – | – | 1,73 | 1,61 |
+| xG en contra | – | – | 1,64 | 1,69 |
+| Tiros / partido | – | – | 15,5 | 13,3 |
 | Tiros a puerta / partido | – | – | 5,2 | 4,5 |
-| Tiros recibidos | – | – | 11,6 | 12,4 |
+| Tiros recibidos | – | – | 11,5 | 12,1 |
 | Tiros a puerta recibidos | – | – | 4,6 | 5,2 |
 | Posesión media % | – | – | 56 | 52 |
-| Córners a favor | – | – | 5,0 | 4,0 |
-| Córners en contra | – | – | 3,2 | 3,6 |
-| Córners a favor 1ª parte | – | – | 2,1 | 1,7 |
-| Córners a favor 2ª parte | – | – | 2,9 | 2,3 |
-| Córners totales del partido | – | – | 8,2 | 7,6 |
-| Córners totales 1ª parte | – | – | 3,6 | 3,4 |
-| Córners totales 2ª parte | – | – | 4,6 | 4,2 |
-| Más de 8,5 córners | – | – | 36% | 33% |
-| Más de 9,5 córners | – | – | 28% | 25% |
-| Más de 10,5 córners | – | – | 28% | 25% |
-| Faltas cometidas | – | – | 12,2 | 13,5 |
+| Córners a favor | – | – | 5,1 | 4,4 |
+| Córners en contra | – | – | 3,3 | 3,6 |
+| Córners a favor 1ª parte | – | – | 2,2 | 1,9 |
+| Córners a favor 2ª parte | – | – | 2,9 | 2,5 |
+| Córners totales del partido | – | – | 8,4 | 8,0 |
+| Córners totales 1ª parte | – | – | 3,7 | 3,6 |
+| Córners totales 2ª parte | – | – | 4,7 | 4,4 |
+| Más de 8,5 córners | – | – | 38% | 38% |
+| Más de 9,5 córners | – | – | 31% | 31% |
+| Más de 10,5 córners | – | – | 31% | 31% |
+| Faltas cometidas | – | – | 12,2 | 13,4 |
 | Faltas recibidas | – | – | 12,6 | 12,4 |
-| Amarillas propias | – | – | 1,7 | 2,0 |
+| Amarillas propias | – | – | 1,8 | 2,2 |
 | Amarillas del rival | – | – | 1,8 | 1,6 |
 | Rojas / partido | – | – | 0,08 | 0,08 |
 
@@ -51,11 +51,11 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 | Tramo | Goles Excelsior '31 | Recibe Excelsior '31 | Tarjetas Excelsior '31 | Goles NEC Nijmegen | Recibe NEC Nijmegen | Tarjetas NEC Nijmegen |
 |---|---|---|---|---|---|---|
 | 1-15' | 0 | 0 | 0 | 4 | 7 | 4 |
-| 16-30' | 0 | 0 | 0 | 6 | 7 | 4 |
-| 31-45' | 1 | 0 | 0 | 6 | 14 | 9 |
+| 16-30' | 0 | 0 | 0 | 6 | 7 | 5 |
+| 31-45' | 1 | 0 | 0 | 7 | 14 | 9 |
 | 46-60' | 0 | 1 | 1 | 6 | 6 | 3 |
-| 61-75' | 0 | 0 | 0 | 8 | 8 | 6 |
-| 76-90' | 0 | 0 | 1 | 11 | 3 | 19 |
+| 61-75' | 0 | 0 | 0 | 8 | 8 | 8 |
+| 76-90' | 0 | 0 | 1 | 11 | 3 | 20 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -77,33 +77,33 @@ _Sin precedentes recientes._
 ## Últimos partidos de NEC Nijmegen
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Eredivisie | AZ Alkmaar 0-1 NEC Nijmegen | fuera | 9-4 | 15 (4) - 8 (4) | 4-2 |
 | 2026-12-10 | Europa League | Ararat-Armenia 2-3 NEC Nijmegen | fuera | 3-3 | 17 (7) - 8 (6) | 2-2 |
 | 2026-12-05 | Eredivisie | Sparta Rotterdam 0-3 NEC Nijmegen | fuera | 5-3 | 15 (7) - 5 (3) | 1-2 |
 | 2026-11-29 | Eredivisie | NEC Nijmegen 0-1 Twente | casa | 4-4 | 14 (3) - 12 (4) | 3-2 |
 | 2026-11-26 | Europa League | NEC Nijmegen 3-1 Rennes | casa | 1-5 | 16 (4) - 21 (8) | 3-3 |
 | 2026-11-21 | Eredivisie | NEC Nijmegen 1-4 PSV Eindhoven | casa | 5-3 | 13 (8) - 16 (4) | 2-3 |
-| 2026-11-08 | Eredivisie | Utrecht 2-3 NEC Nijmegen | fuera | 8-3 | 16 (7) - 16 (5) | 3-2 |
 
 ## Jugadores de NEC Nijmegen
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| N. Lebreton | M | 25 | 2035 | 3 | 1 | 41 | 1,6 | 10 | 0,4 | 34 | 53 | 2,1 | 7 | 0 |
-| G. Crettaz | G | 22 | 1878 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 5 | 0,2 | 0 | 1 |
-| D. Nejašmić | M | 22 | 1862 | 1 | 2 | 11 | 0,5 | 6 | 0,3 | 12 | 19 | 0,9 | 0 | 0 |
+| N. Lebreton | M | 26 | 2125 | 3 | 1 | 42 | 1,6 | 10 | 0,4 | 38 | 56 | 2,2 | 8 | 0 |
+| G. Crettaz | G | 23 | 1968 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,3 | 0 | 1 |
+| D. Nejašmić | D | 23 | 1952 | 1 | 2 | 11 | 0,5 | 6 | 0,3 | 12 | 21 | 0,9 | 0 | 0 |
+| B. Linssen | F | 24 | 1903 | 10 | 0 | 48 | 2,0 | 21 | 0,9 | 45 | 7 | 0,3 | 3 | 1 |
 | T. Chery | M | 22 | 1838 | 7 | 4 | 54 | 2,5 | 25 | 1,1 | 8 | 11 | 0,5 | 0 | 0 |
-| B. Linssen | F | 23 | 1830 | 9 | 0 | 47 | 2,0 | 20 | 0,9 | 45 | 7 | 0,3 | 3 | 1 |
-| Clement Bischoff | M | 23 | 1663 | 7 | 2 | 32 | 1,4 | 12 | 0,5 | 12 | 39 | 1,7 | 5 | 0 |
-| D. Tadić | M | 20 | 1608 | 2 | 5 | 19 | 0,9 | 9 | 0,5 | 12 | 14 | 0,7 | 1 | 0 |
+| Clement Bischoff | M | 24 | 1753 | 7 | 2 | 35 | 1,5 | 14 | 0,6 | 13 | 39 | 1,6 | 6 | 0 |
+| D. Tadić | F | 21 | 1698 | 2 | 5 | 19 | 0,9 | 9 | 0,4 | 12 | 14 | 0,7 | 1 | 0 |
+| Deveron Fonville | D | 19 | 1474 | 0 | 1 | 4 | 0,2 | 1 | 0,1 | 20 | 16 | 0,8 | 1 | 0 |
 | T. Storm | D | 19 | 1472 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 21 | 11 | 0,6 | 3 | 0 |
-| Deveron Fonville | D | 18 | 1457 | 0 | 1 | 4 | 0,2 | 1 | 0,1 | 20 | 15 | 0,8 | 1 | 0 |
-| Jamiro Monteiro | M | 21 | 1060 | 1 | 1 | 16 | 0,8 | 9 | 0,4 | 23 | 14 | 0,7 | 3 | 0 |
-| A. Kaplan | D | 13 | 966 | 0 | 0 | 12 | 0,9 | 3 | 0,2 | 13 | 25 | 1,9 | 3 | 0 |
+| Jamiro Monteiro | M | 22 | 1150 | 1 | 1 | 17 | 0,8 | 9 | 0,4 | 25 | 15 | 0,7 | 3 | 0 |
+| A. Kaplan | D | 14 | 1056 | 0 | 1 | 13 | 0,9 | 3 | 0,2 | 15 | 26 | 1,9 | 3 | 0 |
 | Gabriel Brás | D | 12 | 760 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 9 | 7 | 0,6 | 1 | 0 |
-| Kevin Kers | F | 18 | 738 | 2 | 1 | 19 | 1,1 | 5 | 0,3 | 13 | 11 | 0,6 | 1 | 0 |
-| W. Willumsson | M | 17 | 547 | 1 | 1 | 8 | 0,5 | 2 | 0,1 | 7 | 8 | 0,5 | 3 | 0 |
-| Adam Tahaui | M | 12 | 520 | 2 | 0 | 12 | 1,0 | 3 | 0,2 | 4 | 11 | 0,9 | 0 | 0 |
+| Kevin Kers | F | 19 | 743 | 2 | 1 | 19 | 1,0 | 5 | 0,3 | 13 | 11 | 0,6 | 1 | 0 |
+| Adam Tahaui | M | 13 | 605 | 2 | 0 | 14 | 1,1 | 4 | 0,3 | 5 | 14 | 1,1 | 0 | 0 |
+| D. Geiger | M | 14 | 553 | 0 | 1 | 4 | 0,3 | 2 | 0,1 | 12 | 8 | 0,6 | 1 | 0 |
+| W. Willumsson | M | 18 | 552 | 1 | 1 | 8 | 0,4 | 2 | 0,1 | 7 | 8 | 0,4 | 3 | 0 |
+| M. Bakker | D | 8 | 528 | 0 | 1 | 4 | 0,5 | 2 | 0,2 | 6 | 0 | 0,0 | 2 | 0 |
 | K. Sierhuis | F | 16 | 501 | 3 | 1 | 24 | 1,5 | 9 | 0,6 | 4 | 10 | 0,6 | 1 | 0 |
 | P. Schuurs | D | 12 | 500 | 2 | 2 | 7 | 0,6 | 4 | 0,3 | 6 | 0 | 0,0 | 0 | 0 |
-| D. Geiger | M | 13 | 468 | 0 | 1 | 4 | 0,3 | 2 | 0,2 | 11 | 8 | 0,6 | 0 | 0 |
 | Brayann Pereira | D | 7 | 454 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 8 | 8 | 1,1 | 3 | 0 |
-| M. Bakker | D | 7 | 438 | 0 | 1 | 3 | 0,4 | 2 | 0,3 | 5 | 0 | 0,0 | 1 | 0 |
