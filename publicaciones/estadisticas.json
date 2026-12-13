@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 10:29",
+ "actualizado": "2026-12-13 10:40",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -58,9 +58,9 @@
  "total_hoy": -1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "10:30",
+  "hora": "11:00",
   "dia": "2026-12-13",
-  "titulo": "Domingo | premier league - ganadores"
+  "titulo": "Reto escalera · día 3/7"
  },
  "ayer": {
   "aciertos": 16,
@@ -384,14 +384,14 @@
   }
  },
  "tipos_instagram": {
-  "Cuota 3 (reel)": {
-   "posts": 4,
+  "Otros (reel)": {
+   "posts": 37,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Otros (reel)": {
-   "posts": 37,
-   "likes_media": 0.1,
+  "Cuota 3 (reel)": {
+   "posts": 4,
+   "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Otros": {
