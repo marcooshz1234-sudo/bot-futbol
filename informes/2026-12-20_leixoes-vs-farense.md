@@ -1,7 +1,7 @@
 # Leixoes – Farense
 **Segunda Liga** · Regular Season - 15 · 20/12/2026 17:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 12:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Leixoes (total) | Leixoes en casa | Farense (total) | Farense fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 7 | 16 | 7 |
-| Forma (últimos 5) | EDEVE | DVDDV | VVVDD | VDEVE |
-| Balance | 5V 4E 7D | 3V 0E 4D | 9V 3E 4D | 3V 2E 2D |
-| Goles a favor / partido | 1,44 | 1,43 | 1,50 | 1,00 |
-| Goles en contra / partido | 1,44 | 1,43 | 1,00 | 0,86 |
-| Goles a favor 1ª parte | 0,69 | 0,57 | 0,56 | 0,29 |
-| Goles a favor 2ª parte | 0,75 | 0,86 | 0,94 | 0,71 |
-| Goles en contra 1ª parte | 0,69 | 0,43 | 0,56 | 0,57 |
-| Goles en contra 2ª parte | 0,75 | 1,00 | 0,44 | 0,29 |
-| Más de 1,5 goles | 69% | 71% | 69% | 57% |
-| Más de 2,5 goles | 50% | 57% | 50% | 29% |
-| Más de 3,5 goles | 38% | 29% | 25% | 14% |
-| Ambos marcan | 44% | 57% | 50% | 43% |
-| Portería a cero | 31% | 29% | 44% | 43% |
-| Se queda sin marcar | 31% | 14% | 12% | 29% |
+| Partidos analizados | 16 | 7 | 17 | 7 |
+| Forma (últimos 5) | EDEVE | DVDDV | DVVVD | VDEVE |
+| Balance | 5V 4E 7D | 3V 0E 4D | 9V 3E 5D | 3V 2E 2D |
+| Goles a favor / partido | 1,44 | 1,43 | 1,41 | 1,00 |
+| Goles en contra / partido | 1,44 | 1,43 | 1,06 | 0,86 |
+| Goles a favor 1ª parte | 0,69 | 0,57 | 0,53 | 0,29 |
+| Goles a favor 2ª parte | 0,75 | 0,86 | 0,88 | 0,71 |
+| Goles en contra 1ª parte | 0,69 | 0,43 | 0,59 | 0,57 |
+| Goles en contra 2ª parte | 0,75 | 1,00 | 0,47 | 0,29 |
+| Más de 1,5 goles | 69% | 71% | 71% | 57% |
+| Más de 2,5 goles | 50% | 57% | 47% | 29% |
+| Más de 3,5 goles | 38% | 29% | 24% | 14% |
+| Ambos marcan | 44% | 57% | 47% | 43% |
+| Portería a cero | 31% | 29% | 41% | 43% |
+| Se queda sin marcar | 31% | 14% | 18% | 29% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
-| Tiros / partido | 16,4 | 16,2 | 11,4 | 7,7 |
-| Tiros a puerta / partido | 5,8 | 5,2 | 4,1 | 2,0 |
-| Tiros recibidos | 7,8 | 8,2 | 10,9 | 7,3 |
-| Tiros a puerta recibidos | 4,0 | 4,6 | 4,0 | 3,7 |
-| Posesión media % | 56 | 56 | 48 | 49 |
-| Córners a favor | 5,0 | 5,0 | 3,4 | 2,7 |
-| Córners en contra | 2,8 | 2,8 | 2,5 | 1,2 |
-| Córners a favor 1ª parte | 2,5 | 2,5 | 1,9 | 1,3 |
-| Córners a favor 2ª parte | 2,5 | 2,5 | 1,5 | 1,3 |
-| Córners totales del partido | 7,8 | 7,8 | 5,9 | 3,8 |
-| Córners totales 1ª parte | 4,1 | 4,5 | 2,9 | 1,7 |
-| Córners totales 2ª parte | 3,8 | 3,3 | 3,0 | 2,2 |
-| Más de 8,5 córners | 69% | 67% | 33% | 0% |
-| Más de 9,5 córners | 46% | 33% | 33% | 0% |
-| Más de 10,5 córners | 38% | 33% | 25% | 0% |
+| Tiros / partido | 16,4 | 16,2 | 12,0 | 7,7 |
+| Tiros a puerta / partido | 5,8 | 5,2 | 4,5 | 2,0 |
+| Tiros recibidos | 7,8 | 8,2 | 10,8 | 7,3 |
+| Tiros a puerta recibidos | 4,0 | 4,6 | 4,2 | 3,7 |
+| Posesión media % | 56 | 56 | 49 | 49 |
+| Córners a favor | 5,0 | 5,0 | 3,5 | 2,7 |
+| Córners en contra | 2,8 | 2,8 | 2,7 | 1,2 |
+| Córners a favor 1ª parte | 2,5 | 2,5 | 1,8 | 1,3 |
+| Córners a favor 2ª parte | 2,5 | 2,5 | 1,7 | 1,3 |
+| Córners totales del partido | 7,8 | 7,8 | 6,2 | 3,8 |
+| Córners totales 1ª parte | 4,1 | 4,5 | 3,1 | 1,7 |
+| Córners totales 2ª parte | 3,8 | 3,3 | 3,2 | 2,2 |
+| Más de 8,5 córners | 69% | 67% | 38% | 0% |
+| Más de 9,5 córners | 46% | 33% | 38% | 0% |
+| Más de 10,5 córners | 38% | 33% | 23% | 0% |
 | Faltas cometidas | – | – | 15,0 | – |
 | Faltas recibidas | – | – | 13,0 | – |
-| Amarillas propias | 3,0 | 3,2 | 2,2 | 2,3 |
-| Amarillas del rival | 3,1 | 2,7 | 2,8 | 3,5 |
-| Rojas / partido | 0,23 | 0,33 | 0,17 | 0,17 |
+| Amarillas propias | 3,0 | 3,2 | 2,1 | 2,3 |
+| Amarillas del rival | 3,1 | 2,7 | 2,7 | 3,5 |
+| Rojas / partido | 0,23 | 0,33 | 0,15 | 0,17 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Leixoes | Recibe Leixoes | Tarjetas Leixoes | Goles Farense | Recibe Farense | Tarjetas Farense |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 7 | 5 | 3 | 3 | 4 |
-| 16-30' | 1 | 1 | 5 | 3 | 1 | 4 |
-| 31-45' | 7 | 3 | 7 | 3 | 5 | 5 |
+| 16-30' | 1 | 1 | 5 | 3 | 2 | 4 |
+| 31-45' | 7 | 3 | 7 | 3 | 5 | 6 |
 | 46-60' | 4 | 5 | 5 | 8 | 2 | 3 |
 | 61-75' | 1 | 3 | 7 | 4 | 1 | 5 |
-| 76-90' | 7 | 4 | 23 | 3 | 4 | 13 |
+| 76-90' | 7 | 4 | 23 | 3 | 5 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -87,12 +87,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Farense
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Segunda Liga | Farense 0-2 Amarante | casa | 5-5 | 16 (7) - 10 (6) | 1-2 |
 | 2026-12-06 | Segunda Liga | Vizela 0-1 Farense | fuera | 6-2 | 7 (3) - 7 (3) | 1-3 |
 | 2026-11-28 | Segunda Liga | Farense 1-0 União de Leiria | casa | 4-7 | 10 (3) - 13 (7) | 2-3 |
 | 2026-11-22 | Taça de Portugal | Farense 1-0 Fátima | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Segunda Liga | Tondela 2-0 Farense | fuera | 7-1 | 8 (0) - 7 (5) | 3-5 |
 | 2026-11-08 | Segunda Liga | Farense 2-3 Benfica B | casa | 6-5 | 17 (6) - 16 (6) | 0-3 |
-| 2026-11-01 | Segunda Liga | Lusitânia Lourosa 1-1 Farense | fuera | 3-4 | 8 (3) - 8 (3) | 3-2 |
 
 ## Jugadores de Farense
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

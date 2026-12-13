@@ -1,6 +1,6 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 823 · aciertos: 511 (62%) · beneficio a 1 € por pick: -73.49 €
+Picks ya jugados: 825 · aciertos: 513 (62%) · beneficio a 1 € por pick: -72.03 €
 
 ## Por tipo
 
@@ -8,7 +8,7 @@ Picks ya jugados: 823 · aciertos: 511 (62%) · beneficio a 1 € por pick: -73.
 |---|---|---|---|---|
 | goles | 171 | 266 | 64% | -20.64 € |
 | jugador | 163 | 255 | 64% | -29.92 € |
-| corners | 36 | 59 | 61% | -0.16 € |
+| corners | 38 | 61 | 62% | +1.30 € |
 | resultado | 99 | 163 | 61% | -9.57 € |
 | tarjetas | 30 | 53 | 57% | -5.44 € |
 | tiros | 8 | 15 | 53% | -1.74 € |
@@ -27,11 +27,11 @@ Picks ya jugados: 823 · aciertos: 511 (62%) · beneficio a 1 € por pick: -73.
 | Goals Over/Under · Over 1.5 | 33 | 42 | 79% |
 | To Win Either Half · Home | 14 | 18 | 78% |
 | Goals Over/Under · Over 2.5 | 15 | 20 | 75% |
+| Away Corners Over/Under · Over 3.5 | 11 | 15 | 73% |
 | Double Chance · Home/Draw | 16 | 22 | 73% |
 | Total - Home · Over 1.5 | 5 | 7 | 71% |
 | Double Chance · Home/Away | 17 | 24 | 71% |
 | Goals Over/Under - Second Half · Over 1.5 | 14 | 20 | 70% |
-| Away Corners Over/Under · Over 3.5 | 9 | 13 | 69% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
 | Away Player Shots · Nicolo Barella - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Radu Dragusin - 1 | 2 | 3 | 67% |
@@ -64,6 +64,10 @@ Picks ya jugados: 823 · aciertos: 511 (62%) · beneficio a 1 € por pick: -73.
 | Home Team Total Cards · Over 0.5 | 1 | 6 | 17% |
 
 ## Últimos días
+
+### 2026-12-13 · 2/2
+- ✅ Amarante hace más de 3,5 córners · 1.73 (0-2)
+- ✅ Academica hace más de 3,5 córners · 1.73 (2-3)
 
 ### 2026-12-12 · 16/26
 - ✅ West Brom hace más de 4,5 córners · 1.67 (1-0)
@@ -130,22 +134,4 @@ Picks ya jugados: 823 · aciertos: 511 (62%) · beneficio a 1 € por pick: -73.
 ### 2026-12-07 · 1/2
 - ✅ União de Leiria hace más córners · 1.57 (2-4)
 - ❌ Kike Salas comete 1+ faltas · 1.30 (6-1)
-
-### 2026-12-06 · 5/16
-- ✅ Andrew Moran comete 1+ faltas · 1.57 (1-1)
-- ❌ Ambos marcan en Celta de Vigo II–Mallorca · 1.73 (0-1)
-- ❌ Giana Erminio o empate · 1.55 (0-1)
-- ✅ Lazio gana alguna de las dos partes · 1.50 (2-2)
-- ❌ Gana el Lazio · 2.00 (2-2)
-- ✅ Lazio marca 2 o más · 1.62 (2-2)
-- ❌ Más de 1,5 goles en la 2ª parte del Lazio–Atalanta · 1.67 (2-2)
-- ❌ Más de 4 córners en la 1ª parte en Lazio–Atalanta · 1.78 (2-2)
-- ❌ David Affengruber comete 1+ faltas · 1.33 (2-2)
-- ✅ Nicola Zalewski comete 1+ faltas · 1.44 (2-2)
-- ✅ Calvin Bassey comete 1+ faltas · 1.40 (2-2)
-- ❌ James Garner comete 1+ faltas · 1.40 (2-2)
-- ❌ Ambos marcan en Alcione–Pergolettese · 1.80 (0-0)
-- ❌ Christian Kabasele comete 1+ faltas · 1.36 (4-0)
-- ❌ Juventus ve más de 0,5 tarjetas · 1.44 (4-0)
-- ❌ AC Milan ve más de 0,5 tarjetas · 1.53 (1-0)
 

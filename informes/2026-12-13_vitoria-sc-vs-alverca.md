@@ -1,7 +1,7 @@
 # Vitória SC – Alverca
 **Primeira Liga** · Regular Season - 14 · 13/12/2026 19:00 (hora España) · Estádio D. Afonso Henriques
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 12:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 12:28_

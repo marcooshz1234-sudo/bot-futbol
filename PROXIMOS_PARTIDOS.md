@@ -1,14 +1,9 @@
 # Próximos partidos
 
-_Actualizado el 13/12/2026 12:32 (hora España). Partidos guardados en la base de datos: 3305._
+_Actualizado el 13/12/2026 14:23 (hora España). Partidos guardados en la base de datos: 3310._
 
 
 ## Domingo 13/12
-- 12:30 · Serie A · [Lazio – AS Roma](informes/2026-12-13_lazio-vs-as-roma.md) · 1X2: 3.10 / 3.50 / 2.20
-- 12:30 · Serie C · [Juventus U23 – Folgore Caratese](informes/2026-12-13_juventus-u23-vs-folgore-caratese.md) · 1X2: 1.80 / 3.25 / 4.10
-- 12:30 · Serie C · [Athletic Carpi – Trento](informes/2026-12-13_athletic-carpi-vs-trento.md) · 1X2: 3.10 / 3.20 / 2.10
-- 14:00 · LaLiga · [Atletico Madrid – Valencia](informes/2026-12-13_atletico-madrid-vs-valencia.md) · 1X2: 1.42 / 4.75 / 6.50
-- 14:00 · Segunda División · [Eibar – Sporting Gijon](informes/2026-12-13_eibar-vs-sporting-gijon.md) · 1X2: 2.00 / 3.25 / 3.90
 - 14:30 · Eredivisie · [Willem II – ADO Den Haag](informes/2026-12-13_willem-ii-vs-ado-den-haag.md) · 1X2: 3.20 / 3.50 / 2.20
 - 14:30 · Eredivisie · [Groningen – Feyenoord](informes/2026-12-13_groningen-vs-feyenoord.md) · 1X2: 3.40 / 3.90 / 2.00
 - 14:30 · Serie C · [Cittadella – Alcione](informes/2026-12-13_cittadella-vs-alcione.md) · 1X2: 1.53 / 3.70 / 5.25

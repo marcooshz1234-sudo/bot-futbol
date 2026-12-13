@@ -1,7 +1,7 @@
 # Deportivo La Coruna – Real Madrid
 **LaLiga** · Regular Season - 17 · 20/12/2026 21:00 (hora España) · Estadio Municipal de Riazor
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 12:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 05:41_

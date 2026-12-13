@@ -1,7 +1,7 @@
 # Telstar – Willem II
 **Eredivisie** · Regular Season - 17 · 18/12/2026 20:00 (hora España) · BUKO Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 12:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 05:40_
@@ -51,41 +51,41 @@ _Actualizadas: 13/12 05:40_
 ## Estadísticas de equipo
 | | Telstar (total) | Telstar en casa | Willem II (total) | Willem II fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 9 | 17 | 9 |
-| Forma (últimos 5) | EDDEV | EDVDD | VEEDE | EDDVD |
-| Balance | 2V 5E 9D | 1V 3E 5D | 2V 5E 10D | 1V 2E 6D |
-| Goles a favor / partido | 1,25 | 1,56 | 1,12 | 1,33 |
-| Goles en contra / partido | 2,00 | 2,56 | 2,76 | 3,22 |
-| Goles a favor 1ª parte | 0,75 | 0,89 | 0,53 | 0,67 |
-| Goles a favor 2ª parte | 0,50 | 0,67 | 0,59 | 0,67 |
-| Goles en contra 1ª parte | 1,00 | 1,22 | 0,88 | 0,89 |
-| Goles en contra 2ª parte | 1,00 | 1,33 | 1,88 | 2,33 |
-| Más de 1,5 goles | 75% | 100% | 88% | 100% |
-| Más de 2,5 goles | 62% | 78% | 65% | 78% |
-| Más de 3,5 goles | 56% | 78% | 53% | 67% |
-| Ambos marcan | 62% | 78% | 76% | 89% |
+| Partidos analizados | 17 | 9 | 17 | 9 |
+| Forma (últimos 5) | DEDDE | EDVDD | VEEDE | EDDVD |
+| Balance | 2V 5E 10D | 1V 3E 5D | 2V 5E 10D | 1V 2E 6D |
+| Goles a favor / partido | 1,24 | 1,56 | 1,12 | 1,33 |
+| Goles en contra / partido | 2,12 | 2,56 | 2,76 | 3,22 |
+| Goles a favor 1ª parte | 0,71 | 0,89 | 0,53 | 0,67 |
+| Goles a favor 2ª parte | 0,53 | 0,67 | 0,59 | 0,67 |
+| Goles en contra 1ª parte | 1,06 | 1,22 | 0,88 | 0,89 |
+| Goles en contra 2ª parte | 1,06 | 1,33 | 1,88 | 2,33 |
+| Más de 1,5 goles | 76% | 100% | 88% | 100% |
+| Más de 2,5 goles | 65% | 78% | 65% | 78% |
+| Más de 3,5 goles | 59% | 78% | 53% | 67% |
+| Ambos marcan | 65% | 78% | 76% | 89% |
 | Portería a cero | 6% | 0% | 6% | 0% |
-| Se queda sin marcar | 38% | 22% | 18% | 11% |
-| xG a favor | 1,32 | 1,82 | 1,08 | 1,02 |
-| xG en contra | 1,95 | 1,89 | 2,25 | 2,74 |
-| Tiros / partido | 12,4 | 15,4 | 11,2 | 8,9 |
-| Tiros a puerta / partido | 3,6 | 4,1 | 3,1 | 2,6 |
-| Tiros recibidos | 15,8 | 13,1 | 20,9 | 24,3 |
-| Tiros a puerta recibidos | 6,0 | 6,1 | 7,0 | 8,1 |
-| Posesión media % | 48 | 52 | 40 | 37 |
-| Córners a favor | 4,9 | 6,1 | 3,4 | 1,8 |
-| Córners en contra | 6,2 | 5,0 | 6,4 | 7,3 |
-| Córners a favor 1ª parte | 2,1 | 2,6 | 1,4 | 1,0 |
-| Córners a favor 2ª parte | 2,8 | 3,6 | 1,9 | 0,8 |
-| Córners totales del partido | 11,1 | 11,1 | 9,8 | 9,1 |
-| Córners totales 1ª parte | 5,0 | 5,2 | 4,2 | 4,0 |
+| Se queda sin marcar | 35% | 22% | 18% | 11% |
+| xG a favor | 1,28 | 1,82 | 1,08 | 1,02 |
+| xG en contra | 2,03 | 1,89 | 2,25 | 2,74 |
+| Tiros / partido | 11,9 | 15,4 | 11,2 | 8,9 |
+| Tiros a puerta / partido | 3,5 | 4,1 | 3,1 | 2,6 |
+| Tiros recibidos | 16,1 | 13,1 | 20,9 | 24,3 |
+| Tiros a puerta recibidos | 6,4 | 6,1 | 7,0 | 8,1 |
+| Posesión media % | 47 | 52 | 40 | 37 |
+| Córners a favor | 4,7 | 6,1 | 3,4 | 1,8 |
+| Córners en contra | 6,3 | 5,0 | 6,4 | 7,3 |
+| Córners a favor 1ª parte | 2,0 | 2,6 | 1,4 | 1,0 |
+| Córners a favor 2ª parte | 2,7 | 3,6 | 1,9 | 0,8 |
+| Córners totales del partido | 11,0 | 11,1 | 9,8 | 9,1 |
+| Córners totales 1ª parte | 4,9 | 5,2 | 4,2 | 4,0 |
 | Córners totales 2ª parte | 6,1 | 5,9 | 5,5 | 5,1 |
-| Más de 8,5 córners | 62% | 67% | 59% | 44% |
-| Más de 9,5 córners | 56% | 56% | 47% | 44% |
-| Más de 10,5 córners | 56% | 56% | 35% | 33% |
-| Faltas cometidas | 10,1 | 9,9 | 11,2 | 10,7 |
-| Faltas recibidas | 13,8 | 14,7 | 9,9 | 8,7 |
-| Amarillas propias | 1,2 | 1,0 | 1,6 | 1,4 |
+| Más de 8,5 córners | 65% | 67% | 59% | 44% |
+| Más de 9,5 córners | 53% | 56% | 47% | 44% |
+| Más de 10,5 córners | 53% | 56% | 35% | 33% |
+| Faltas cometidas | 10,2 | 9,9 | 11,2 | 10,7 |
+| Faltas recibidas | 13,9 | 14,7 | 9,9 | 8,7 |
+| Amarillas propias | 1,3 | 1,0 | 1,6 | 1,4 |
 | Amarillas del rival | 1,5 | 1,7 | 0,9 | 1,2 |
 | Rojas / partido | 0,06 | 0,11 | 0,12 | 0,22 |
 
@@ -93,11 +93,11 @@ _Actualizadas: 13/12 05:40_
 | Tramo | Goles Telstar | Recibe Telstar | Tarjetas Telstar | Goles Willem II | Recibe Willem II | Tarjetas Willem II |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 4 | 0 | 3 | 5 | 0 |
-| 16-30' | 4 | 5 | 5 | 2 | 3 | 3 |
+| 16-30' | 4 | 7 | 6 | 2 | 3 | 3 |
 | 31-45' | 5 | 7 | 3 | 4 | 7 | 6 |
 | 46-60' | 2 | 8 | 4 | 3 | 8 | 3 |
-| 61-75' | 2 | 3 | 3 | 2 | 13 | 10 |
-| 76-90' | 4 | 5 | 6 | 5 | 11 | 7 |
+| 61-75' | 2 | 3 | 4 | 2 | 13 | 10 |
+| 76-90' | 5 | 7 | 6 | 5 | 11 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -115,36 +115,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Telstar
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Eredivisie | PSV Eindhoven 4-1 Telstar | fuera | 2-7 | 5 (2) - 22 (12) | 2-2 |
 | 2026-12-04 | Eredivisie | Telstar 1-1 Groningen | casa | 3-5 | 7 (3) - 21 (8) | 2-2 |
 | 2026-11-28 | Eredivisie | Excelsior 1-0 Telstar | fuera | 4-12 | 7 (2) - 19 (4) | 1-0 |
 | 2026-11-21 | Eredivisie | Telstar 1-3 PEC Zwolle | casa | 11-7 | 20 (6) - 12 (4) | 0-1 |
 | 2026-11-07 | Eredivisie | Fortuna Sittard 2-2 Telstar | fuera | 4-4 | 14 (8) - 10 (4) | 3-2 |
 | 2026-11-01 | Eredivisie | Telstar 4-2 Utrecht | casa | 3-9 | 16 (7) - 15 (5) | 0-2 |
-| 2026-10-27 | KNVB Beker | Telstar 0-2 Almere City FC | casa | 7-5 | 15 (1) - 10 (4) | –-– |
 
 ## Jugadores de Telstar
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| R. Koeman | G | 16 | 1440 | 2 | 0 | 2 | 0,1 | 2 | 0,1 | 0 | 3 | 0,2 | 2 | 0 |
-| A. Soualhia | D | 16 | 1440 | 3 | 2 | 16 | 1,0 | 3 | 0,2 | 23 | 35 | 2,2 | 3 | 0 |
-| N. Rossen | M | 16 | 1367 | 0 | 0 | 6 | 0,4 | 3 | 0,2 | 8 | 16 | 1,0 | 0 | 0 |
-| M. Peersman | D | 16 | 1365 | 0 | 0 | 10 | 0,6 | 4 | 0,2 | 18 | 30 | 1,9 | 2 | 0 |
-| P. Brouwer | M | 15 | 1308 | 3 | 3 | 15 | 1,0 | 5 | 0,3 | 11 | 21 | 1,4 | 0 | 0 |
+| A. Soualhia | D | 17 | 1530 | 3 | 2 | 17 | 1,0 | 4 | 0,2 | 23 | 37 | 2,2 | 3 | 0 |
+| R. Koeman | G | 17 | 1530 | 2 | 0 | 2 | 0,1 | 2 | 0,1 | 0 | 4 | 0,2 | 2 | 0 |
+| N. Rossen | M | 17 | 1457 | 0 | 0 | 6 | 0,4 | 3 | 0,2 | 8 | 16 | 0,9 | 0 | 0 |
+| M. Peersman | D | 17 | 1455 | 0 | 0 | 11 | 0,6 | 4 | 0,2 | 19 | 31 | 1,8 | 2 | 0 |
+| P. Brouwer | M | 16 | 1398 | 3 | 3 | 16 | 1,0 | 5 | 0,3 | 11 | 21 | 1,3 | 0 | 0 |
 | S. Valk | D | 14 | 1260 | 1 | 1 | 8 | 0,6 | 2 | 0,1 | 9 | 10 | 0,7 | 1 | 0 |
 | T. Owusu | M | 14 | 1203 | 5 | 1 | 22 | 1,6 | 7 | 0,5 | 8 | 14 | 1,0 | 1 | 0 |
-| Gerald Alders | M | 11 | 802 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 10 | 10 | 0,9 | 2 | 0 |
-| N. Þórisson | F | 12 | 750 | 1 | 1 | 25 | 2,1 | 10 | 0,8 | 8 | 6 | 0,5 | 1 | 1 |
-| J. Hardeveld | M | 13 | 682 | 0 | 0 | 6 | 0,5 | 2 | 0,2 | 8 | 6 | 0,5 | 0 | 0 |
-| A. Martha | M | 10 | 637 | 1 | 1 | 14 | 1,4 | 6 | 0,6 | 13 | 8 | 0,8 | 1 | 0 |
-| Rui Mendes | F | 12 | 605 | 2 | 0 | 14 | 1,2 | 6 | 0,5 | 2 | 1 | 0,1 | 1 | 0 |
+| Gerald Alders | D | 12 | 892 | 0 | 0 | 3 | 0,2 | 2 | 0,2 | 13 | 12 | 1,0 | 2 | 0 |
+| N. Þórisson | F | 13 | 814 | 1 | 1 | 25 | 1,9 | 10 | 0,8 | 8 | 7 | 0,5 | 1 | 1 |
+| J. Hardeveld | D | 14 | 763 | 0 | 0 | 6 | 0,4 | 2 | 0,1 | 8 | 7 | 0,5 | 0 | 0 |
+| A. Martha | M | 11 | 727 | 1 | 1 | 14 | 1,3 | 6 | 0,5 | 18 | 8 | 0,7 | 2 | 0 |
+| Rui Mendes | F | 13 | 631 | 3 | 0 | 15 | 1,2 | 7 | 0,5 | 2 | 1 | 0,1 | 1 | 0 |
+| Isaiah Ahmed | D | 9 | 582 | 0 | 0 | 6 | 0,7 | 1 | 0,1 | 12 | 12 | 1,3 | 3 | 0 |
 | Jelani Seedorf | F | 12 | 519 | 0 | 0 | 11 | 0,9 | 1 | 0,1 | 6 | 4 | 0,3 | 1 | 0 |
-| Isaiah Ahmed | M | 8 | 492 | 0 | 0 | 6 | 0,8 | 1 | 0,1 | 12 | 9 | 1,1 | 3 | 0 |
+| N. Shenkman | M | 11 | 491 | 1 | 2 | 6 | 0,5 | 1 | 0,1 | 3 | 5 | 0,5 | 1 | 0 |
 | G. Caschili | D | 9 | 436 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 9 | 6 | 0,7 | 0 | 0 |
-| N. Shenkman | M | 10 | 410 | 1 | 2 | 6 | 0,6 | 1 | 0,1 | 1 | 2 | 0,2 | 0 | 0 |
 | E. Demircan | M | 11 | 398 | 0 | 0 | 6 | 0,5 | 1 | 0,1 | 4 | 10 | 0,9 | 1 | 0 |
 | R. Oudsten | D | 7 | 190 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 3 | 0,4 | 0 | 0 |
+| H. Kuster | M | 9 | 161 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 3 | 7 | 0,8 | 1 | 0 |
 | Soufiane Hetli | M | 2 | 153 | 0 | 0 | 4 | 2,0 | 1 | 0,5 | 2 | 5 | 2,5 | 0 | 0 |
-| H. Kuster | M | 8 | 152 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 3 | 7 | 0,9 | 1 | 0 |
 
 ## Últimos partidos de Willem II
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

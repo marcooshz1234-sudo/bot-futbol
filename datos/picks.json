@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13 12:35",
+ "generado": "2026-12-13 14:26",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -27,7 +27,7 @@
      "valor_mercado": -0.023,
      "movimiento": 0.0,
      "cuota_inicial": 1.7,
-     "prob_aprendida": 0.656
+     "prob_aprendida": 0.655
     },
     {
      "partido_id": 1608402,
@@ -45,7 +45,7 @@
      "ventaja": 0.025,
      "detalle": "Arzignano Valchiampo 5/10 · Dolomiti Bellunesi 8/10",
      "valor_mercado": -0.012,
-     "prob_aprendida": 0.628
+     "prob_aprendida": 0.629
     },
     {
      "partido_id": 1575565,
@@ -71,7 +71,7 @@
       18
      ],
      "contexto": "total_igualado_abajo",
-     "prob_aprendida": 0.598
+     "prob_aprendida": 0.605
     },
     {
      "partido_id": 1570066,
@@ -101,7 +101,7 @@
       22
      ],
      "contexto": "mejor_igualado_arriba",
-     "prob_aprendida": 0.566
+     "prob_aprendida": 0.571
     },
     {
      "partido_id": 1563327,
@@ -129,7 +129,7 @@
       24
      ],
      "contexto": "mejor_igualado_abajo",
-     "prob_aprendida": 0.501
+     "prob_aprendida": 0.505
     },
     {
      "partido_id": 1550235,
@@ -154,7 +154,7 @@
       20
      ],
      "contexto": "total_igualado_abajo",
-     "prob_aprendida": 0.549
+     "prob_aprendida": 0.55
     }
    ],
    "mejores_por_partido": [
@@ -176,7 +176,7 @@
      "valor_mercado": -0.023,
      "movimiento": 0.0,
      "cuota_inicial": 1.7,
-     "prob_aprendida": 0.656
+     "prob_aprendida": 0.655
     },
     {
      "partido_id": 1608402,
@@ -194,7 +194,7 @@
      "ventaja": 0.025,
      "detalle": "Arzignano Valchiampo 5/10 · Dolomiti Bellunesi 8/10",
      "valor_mercado": -0.012,
-     "prob_aprendida": 0.628
+     "prob_aprendida": 0.629
     },
     {
      "partido_id": 1575565,
@@ -220,7 +220,7 @@
       18
      ],
      "contexto": "total_igualado_abajo",
-     "prob_aprendida": 0.598
+     "prob_aprendida": 0.605
     },
     {
      "partido_id": 1570066,
@@ -250,7 +250,7 @@
       22
      ],
      "contexto": "mejor_igualado_arriba",
-     "prob_aprendida": 0.566
+     "prob_aprendida": 0.571
     },
     {
      "partido_id": 1563327,
@@ -278,7 +278,7 @@
       24
      ],
      "contexto": "mejor_igualado_abajo",
-     "prob_aprendida": 0.501
+     "prob_aprendida": 0.505
     },
     {
      "partido_id": 1550235,
@@ -303,7 +303,7 @@
       20
      ],
      "contexto": "total_igualado_abajo",
-     "prob_aprendida": 0.549
+     "prob_aprendida": 0.55
     }
    ],
    "combis": {
@@ -328,7 +328,7 @@
        "valor_mercado": -0.023,
        "movimiento": 0.0,
        "cuota_inicial": 1.7,
-       "prob_aprendida": 0.656
+       "prob_aprendida": 0.655
       },
       {
        "partido_id": 1608402,
@@ -346,7 +346,7 @@
        "ventaja": 0.025,
        "detalle": "Arzignano Valchiampo 5/10 · Dolomiti Bellunesi 8/10",
        "valor_mercado": -0.012,
-       "prob_aprendida": 0.628
+       "prob_aprendida": 0.629
       },
       {
        "partido_id": 1550235,
@@ -371,7 +371,7 @@
         20
        ],
        "contexto": "total_igualado_abajo",
-       "prob_aprendida": 0.549
+       "prob_aprendida": 0.55
       }
      ],
      "cuota": 3.48
@@ -408,7 +408,7 @@
         20
        ],
        "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.616
+       "prob_aprendida": 0.618
       },
       {
        "partido_id": 1557508,
@@ -434,7 +434,7 @@
         20
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.581
+       "prob_aprendida": 0.583
       },
       {
        "partido_id": 1557507,
@@ -460,7 +460,7 @@
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.564
+       "prob_aprendida": 0.573
       }
      ],
      "cuota": 7.12,
@@ -493,7 +493,7 @@
         22
        ],
        "contexto": "total_igualado_medio",
-       "prob_aprendida": 0.602
+       "prob_aprendida": 0.609
       },
       {
        "partido_id": 1608402,
@@ -511,7 +511,7 @@
        "ventaja": 0.104,
        "detalle": "Arzignano Valchiampo 6/10 · Dolomiti Bellunesi (en contra) 7/10",
        "valor_mercado": 0.046,
-       "prob_aprendida": 0.623
+       "prob_aprendida": 0.624
       },
       {
        "partido_id": 1608409,
@@ -564,7 +564,7 @@
       20
      ],
      "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.481
+     "prob_aprendida": 0.484
     }
    ],
    "mejores_por_partido": [
@@ -593,7 +593,7 @@
       20
      ],
      "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.481
+     "prob_aprendida": 0.484
     }
    ],
    "combis": {
@@ -680,7 +680,7 @@
        "valor_mercado": 0.306,
        "arbitro": "Flavio Jesus",
        "arbitro_tarjetas": 2.7,
-       "prob_aprendida": 0.598
+       "prob_aprendida": 0.606
       },
       {
        "partido_id": 1570062,
@@ -704,7 +704,7 @@
         22
        ],
        "contexto": "peor_igualado_abajo",
-       "prob_aprendida": 0.519
+       "prob_aprendida": 0.53
       }
      ],
      "cuota": 4.3
@@ -738,7 +738,7 @@
       20
      ],
      "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.559
+     "prob_aprendida": 0.564
     }
    ],
    "mejores_por_partido": [
@@ -766,7 +766,7 @@
       20
      ],
      "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.559
+     "prob_aprendida": 0.564
     }
    ],
    "combis": {
@@ -802,7 +802,7 @@
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.559
+       "prob_aprendida": 0.564
       },
       {
        "partido_id": 1557523,
@@ -826,7 +826,7 @@
         20
        ],
        "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.519
+       "prob_aprendida": 0.523
       }
      ],
      "cuota": 3.6,
@@ -860,7 +860,7 @@
       18
      ],
      "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.634
+     "prob_aprendida": 0.635
     },
     {
      "partido_id": 1550242,
@@ -884,7 +884,7 @@
       20
      ],
      "contexto": "mejor_lejos_abajo",
-     "prob_aprendida": 0.62
+     "prob_aprendida": 0.619
     },
     {
      "partido_id": 1552261,
@@ -908,7 +908,7 @@
       18
      ],
      "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.678
+     "prob_aprendida": 0.677
     },
     {
      "partido_id": 1550239,
@@ -984,7 +984,7 @@
       18
      ],
      "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.634
+     "prob_aprendida": 0.635
     },
     {
      "partido_id": 1550242,
@@ -1008,7 +1008,7 @@
       20
      ],
      "contexto": "mejor_lejos_abajo",
-     "prob_aprendida": 0.62
+     "prob_aprendida": 0.619
     },
     {
      "partido_id": 1550239,
@@ -1092,7 +1092,7 @@
         20
        ],
        "contexto": "mejor_lejos_abajo",
-       "prob_aprendida": 0.62
+       "prob_aprendida": 0.619
       },
       {
        "partido_id": 1550239,
@@ -1173,7 +1173,7 @@
         18
        ],
        "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.634
+       "prob_aprendida": 0.635
       },
       {
        "partido_id": 1557517,
@@ -1199,7 +1199,7 @@
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.616
+       "prob_aprendida": 0.617
       },
       {
        "partido_id": 1552266,
@@ -1213,11 +1213,11 @@
        "tipo": "goles",
        "texto": "Ambos marcan en PSV Eindhoven–PEC Zwolle",
        "cuota": 1.75,
-       "frecuencia": 0.65,
-       "ventaja": 0.079,
-       "detalle": "PSV Eindhoven 7/10 · PEC Zwolle 6/10",
+       "frecuencia": 0.7,
+       "ventaja": 0.129,
+       "detalle": "PSV Eindhoven 8/10 · PEC Zwolle 6/10",
        "valor_mercado": 0.023,
-       "prob_xg": 0.653,
+       "prob_xg": 0.65,
        "xg_esperado": 3.35,
        "posiciones": [
         1,
@@ -1225,7 +1225,7 @@
         18
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.586
+       "prob_aprendida": 0.587
       }
      ],
      "cuota": 5.36

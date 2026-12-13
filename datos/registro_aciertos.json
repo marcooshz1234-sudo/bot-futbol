@@ -18439,7 +18439,7 @@
   "valor_mercado": -0.011,
   "movimiento": null,
   "ventaja": 0.187,
-  "prob_aprendida": 0.598,
+  "prob_aprendida": 0.605,
   "acierto": null
  },
  "1570068|Away Corners Over/Under|Over 3.5": {
@@ -18760,7 +18760,8 @@
   "movimiento": null,
   "ventaja": 0.222,
   "prob_aprendida": 0.521,
-  "acierto": null
+  "acierto": true,
+  "marcador": "0-2"
  },
  "1576565|Away Corners Over/Under|Over 3.5": {
   "partido_id": 1576565,
@@ -18782,7 +18783,8 @@
   "movimiento": null,
   "ventaja": 0.268,
   "prob_aprendida": 0.508,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-3"
  },
  "1635610|Offsides Away Total|Over 1.5": {
   "partido_id": 1635610,
@@ -18918,7 +18920,7 @@
   "valor_mercado": -0.023,
   "movimiento": 0.0,
   "ventaja": 0.112,
-  "prob_aprendida": 0.656,
+  "prob_aprendida": 0.655,
   "acierto": null
  },
  "1565330|Away Corners Over/Under|Over 3.5": {
@@ -18962,7 +18964,7 @@
   "valor_mercado": null,
   "movimiento": null,
   "ventaja": 0.069,
-  "prob_aprendida": 0.549,
+  "prob_aprendida": 0.55,
   "acierto": null
  },
  "1563327|Match Winner|Away": {
@@ -18984,7 +18986,7 @@
   "valor_mercado": 0.0,
   "movimiento": 0.105,
   "ventaja": 0.124,
-  "prob_aprendida": 0.501,
+  "prob_aprendida": 0.505,
   "acierto": null
  },
  "1608402|Match Winner|Home": {
@@ -19006,7 +19008,7 @@
   "valor_mercado": -0.012,
   "movimiento": null,
   "ventaja": 0.025,
-  "prob_aprendida": 0.628,
+  "prob_aprendida": 0.629,
   "acierto": null
  },
  "1575252|Home Team Total Cards|Over 1.5": {
@@ -19072,7 +19074,7 @@
   "valor_mercado": -0.016,
   "movimiento": null,
   "ventaja": 0.294,
-  "prob_aprendida": 0.559,
+  "prob_aprendida": 0.564,
   "acierto": null
  },
  "1563325|Corners Over Under|Over 10.5": {
@@ -19209,7 +19211,7 @@
   "valor_mercado": null,
   "movimiento": 0.053,
   "ventaja": 0.036,
-  "prob_aprendida": 0.481,
+  "prob_aprendida": 0.484,
   "acierto": null
  },
  "1550231|Home Team Total Cards|Over 0.5": {
@@ -19275,7 +19277,7 @@
   "valor_mercado": -0.027,
   "movimiento": null,
   "ventaja": 0.135,
-  "prob_aprendida": 0.62,
+  "prob_aprendida": 0.619,
   "acierto": null
  },
  "1552261|To Win Either Half|Home": {
@@ -19297,7 +19299,7 @@
   "valor_mercado": 0.029,
   "movimiento": null,
   "ventaja": 0.244,
-  "prob_aprendida": 0.634,
+  "prob_aprendida": 0.635,
   "acierto": null
  },
  "1552261|Double Chance|Home/Draw": {
@@ -19319,7 +19321,7 @@
   "valor_mercado": -0.031,
   "movimiento": null,
   "ventaja": 0.163,
-  "prob_aprendida": 0.678,
+  "prob_aprendida": 0.677,
   "acierto": null
  },
  "1570066|Total - Away|Over 0.5": {
@@ -19341,7 +19343,7 @@
   "valor_mercado": 0.0,
   "movimiento": 0.0,
   "ventaja": 0.194,
-  "prob_aprendida": 0.566,
+  "prob_aprendida": 0.571,
   "acierto": null
  },
  "1550239|Double Chance|Home/Draw": {

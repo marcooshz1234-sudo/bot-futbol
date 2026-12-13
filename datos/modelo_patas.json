@@ -1,64 +1,64 @@
 {
- "generado": "2026-12-13 12:33",
+ "generado": "2026-12-13 14:24",
  "activo": true,
  "con_contexto": false,
- "patas": 823,
+ "patas": 825,
  "evaluacion": {
   "nuevo": {
-   "n": 823,
-   "logloss": 0.6658,
-   "brier": 0.2363,
+   "n": 825,
+   "logloss": 0.6649,
+   "brier": 0.236,
    "prometido": 0.622,
-   "real": 0.621
+   "real": 0.622
   },
   "solo_cuota": {
-   "n": 823,
-   "logloss": 0.6763,
-   "brier": 0.2403,
+   "n": 825,
+   "logloss": 0.676,
+   "brier": 0.2402,
    "prometido": 0.688,
-   "real": 0.621
+   "real": 0.622
   },
   "antes_mismas_patas": {
-   "n": 712,
-   "logloss": 0.68,
+   "n": 714,
+   "logloss": 0.6799,
    "brier": 0.2425,
-   "prometido": 0.619,
-   "real": 0.624
+   "prometido": 0.618,
+   "real": 0.625
   },
   "nuevo_mismas_patas": {
-   "n": 712,
-   "logloss": 0.6665,
-   "brier": 0.2366,
+   "n": 714,
+   "logloss": 0.6661,
+   "brier": 0.2365,
    "prometido": 0.624,
-   "real": 0.624
+   "real": 0.625
   }
  },
- "sin_contexto_logloss": 0.6658,
- "con_contexto_logloss": 0.669,
- "constante": 0.2018,
+ "sin_contexto_logloss": 0.6649,
+ "con_contexto_logloss": 0.667,
+ "constante": 0.2126,
  "pesos": {
-  "baja_1_35": 0.2676,
-  "cuota": 0.1748,
-  "fam=corners": 0.0816,
-  "fam=fueras de juego": -0.1192,
-  "fam=goles": 0.0767,
+  "baja_1_35": 0.2687,
+  "cuota": 0.17,
+  "fam=corners": 0.103,
+  "fam=fueras de juego": -0.1199,
+  "fam=goles": 0.0716,
   "fam=jugador:?": 0.0171,
-  "fam=jugador:a_puerta": 0.1084,
-  "fam=jugador:faltas_c": -0.1172,
-  "fam=jugador:tiros": 0.0976,
-  "fam=resultado": -0.0074,
-  "fam=tarjetas": -0.1142,
-  "fam=tiros": 0.0186,
-  "fam=tiros a puerta": -0.042,
-  "lado=jugador": 0.106,
-  "lado=local": 0.1557,
-  "lado=partido": -0.0092,
-  "lado=visitante": -0.2525,
-  "liga_grande": -0.0644,
-  "senal=b365_mas": -0.0182,
-  "senal=b365_menos": 0.1555,
-  "senal=igual": 0.063,
-  "senal=sin_otras": -0.2003,
-  "ventaja_racha": 0.1549
+  "fam=jugador:a_puerta": 0.108,
+  "fam=jugador:faltas_c": -0.1187,
+  "fam=jugador:tiros": 0.0967,
+  "fam=resultado": -0.0147,
+  "fam=tarjetas": -0.1175,
+  "fam=tiros": 0.0169,
+  "fam=tiros a puerta": -0.0424,
+  "lado=jugador": 0.103,
+  "lado=local": 0.1535,
+  "lado=partido": -0.0124,
+  "lado=visitante": -0.2441,
+  "liga_grande": -0.0699,
+  "senal=b365_mas": -0.0173,
+  "senal=b365_menos": 0.1531,
+  "senal=igual": 0.0663,
+  "senal=sin_otras": -0.2021,
+  "ventaja_racha": 0.1576
  }
 }

@@ -1,7 +1,7 @@
 # SV Elversberg – Hamburger SV
 **Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · Waldstadion Kaiserlinde
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 12:32._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 14:23._
 
 ## Cuotas Bet365
 _Actualizadas: 12/12 20:15_

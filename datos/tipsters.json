@@ -10504,7 +10504,12 @@
    "Osasuna fuera de casa genera poco peligro y le cuesta marcar",
    "Un partido dominado por el local encaja con goleada sin respuesta"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570490,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.412
+  }
  },
  {
   "tipster": "INSIDER",
@@ -10521,7 +10526,13 @@
    "El Madrid en casa genera muchas ocasiones y suele golear a equipos de media tabla",
    "Osasuna a domicilio concede bastante cuando tiene que defender en bloque bajo"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570490,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.5,
+   "prob_cuota": 0.667
+  }
  },
  {
   "tipster": "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️",
@@ -10539,6 +10550,11 @@
    "El Torino ha superado los 6 remates en todos sus últimos 20 partidos",
    "Su media ronda los 11 tiros por encuentro, muy por encima de la línea"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1550230,
+  "analisis": {
+   "liga": "Serie A",
+   "prob_cuota": 0.769
+  }
  }
 ]

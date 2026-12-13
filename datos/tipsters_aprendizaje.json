@@ -28,7 +28,7 @@
    "prob_cuota": 10.608
   },
   "INSIDER": {
-   "n": 29,
+   "n": 30,
    "verdes": 21,
    "rojos": 4,
    "nulos": 0,
@@ -55,7 +55,7 @@
    "prob_cuota": 3.138
   },
   "TipsAnalistas": {
-   "n": 21,
+   "n": 22,
    "verdes": 13,
    "rojos": 6,
    "nulos": 0,
@@ -108,6 +108,15 @@
    "resueltos_con_cuota": 5,
    "prob_cuota": 3.203
   },
+  "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️": {
+   "n": 13,
+   "verdes": 5,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": 0.65,
+   "resueltos_con_cuota": 6,
+   "prob_cuota": 4.446
+  },
   "STAKE REAL | JB APUESTAS": {
    "n": 12,
    "verdes": 5,
@@ -116,15 +125,6 @@
    "unidades": 4.21,
    "resueltos_con_cuota": 5,
    "prob_cuota": 2.724
-  },
-  "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️": {
-   "n": 12,
-   "verdes": 5,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": 0.65,
-   "resueltos_con_cuota": 6,
-   "prob_cuota": 4.446
   },
   "CRIMINALPICKS🕵🏻‍♂️": {
    "n": 12,
@@ -466,6 +466,15 @@
    "nulos": 0,
    "unidades": 0.0
   },
+  "Total - Home Over 2.5": {
+   "n": 2,
+   "verdes": 0,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": -1.0,
+   "resueltos_con_cuota": 1,
+   "prob_cuota": 0.621
+  },
   "Match Winner Draw": {
    "n": 2,
    "verdes": 0,
@@ -718,15 +727,6 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
-  },
-  "Total - Home Over 2.5": {
-   "n": 1,
-   "verdes": 0,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": -1.0,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.621
   },
   "Crear apuesta Tarjetas +3 & Elche portería a 0: No": {
    "n": 1,
@@ -1508,11 +1508,25 @@
    "unidades": -1.0,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.602
+  },
+  "Crear apuesta Real Madrid Over 2.5 goles + BTTS No": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Team Shots Torino Over 6.5": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "equipo": {
   "—": {
-   "n": 254,
+   "n": 257,
    "verdes": 64,
    "rojos": 28,
    "nulos": 0,
@@ -2201,7 +2215,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 237,
+   "n": 238,
    "verdes": 104,
    "rojos": 43,
    "nulos": 0,
@@ -2210,7 +2224,7 @@
    "prob_cuota": 68.903
   },
   "goles": {
-   "n": 95,
+   "n": 97,
    "verdes": 25,
    "rojos": 14,
    "nulos": 0,
@@ -2219,7 +2233,7 @@
    "prob_cuota": 27.15
   },
   "casa/fuera": {
-   "n": 88,
+   "n": 90,
    "verdes": 23,
    "rojos": 13,
    "nulos": 0,
@@ -2255,7 +2269,7 @@
    "prob_cuota": 7.57
   },
   "clasificación": {
-   "n": 21,
+   "n": 23,
    "verdes": 8,
    "rojos": 7,
    "nulos": 0,
@@ -2275,7 +2289,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 139,
+   "n": 140,
    "verdes": 50,
    "rojos": 28,
    "nulos": 0,
@@ -2284,7 +2298,7 @@
    "prob_cuota": 49.174
   },
   ">2,20": {
-   "n": 88,
+   "n": 89,
    "verdes": 11,
    "rojos": 10,
    "nulos": 0,
@@ -2293,7 +2307,7 @@
    "prob_cuota": 7.416
   },
   "<1,50": {
-   "n": 68,
+   "n": 69,
    "verdes": 35,
    "rojos": 9,
    "nulos": 0,
@@ -2338,7 +2352,7 @@
    "prob_cuota": 28.296
   },
   "La Liga": {
-   "n": 50,
+   "n": 52,
    "verdes": 18,
    "rojos": 6,
    "nulos": 0,
@@ -2364,6 +2378,15 @@
    "resueltos_con_cuota": 22,
    "prob_cuota": 14.02
   },
+  "Serie A": {
+   "n": 28,
+   "verdes": 4,
+   "rojos": 4,
+   "nulos": 0,
+   "unidades": -0.73,
+   "resueltos_con_cuota": 6,
+   "prob_cuota": 2.826
+  },
   "Premier League": {
    "n": 28,
    "verdes": 5,
@@ -2372,15 +2395,6 @@
    "unidades": 1.27,
    "resueltos_con_cuota": 6,
    "prob_cuota": 4.044
-  },
-  "Serie A": {
-   "n": 27,
-   "verdes": 4,
-   "rojos": 4,
-   "nulos": 0,
-   "unidades": -0.73,
-   "resueltos_con_cuota": 6,
-   "prob_cuota": 2.826
   },
   "Bundesliga": {
    "n": 22,
@@ -2480,7 +2494,7 @@
  },
  "lado": {
   "partido": {
-   "n": 231,
+   "n": 233,
    "verdes": 49,
    "rojos": 22,
    "nulos": 0,
@@ -2489,7 +2503,7 @@
    "prob_cuota": 38.211
   },
   "local": {
-   "n": 102,
+   "n": 103,
    "verdes": 65,
    "rojos": 29,
    "nulos": 0,
@@ -2509,7 +2523,7 @@
  },
  "por_que": {
   "—": {
-   "n": 314,
+   "n": 317,
    "verdes": 100,
    "rojos": 56,
    "nulos": 0,
@@ -2583,7 +2597,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 376,
+   "n": 379,
    "verdes": 137,
    "rojos": 63,
    "nulos": 0,
