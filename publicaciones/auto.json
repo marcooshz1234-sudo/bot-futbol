@@ -32642,11 +32642,11 @@
       "1570490|Anytime Goal Scorer|Ante Budimir"
     ],
     "cuotas": [
+      3.2,
       3.1,
-      3.4,
       1.73,
-      1.57,
-      3.25
+      1.4,
+      3.0
     ],
     "solo_en": [
       "threads"
@@ -32657,7 +32657,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-13T18:52"
   },
   {
     "id": "2026-12-14-pick-seguro",
