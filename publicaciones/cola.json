@@ -8227,7 +8227,14 @@
     "prob_estimada": 0.78,
     "foto_tg": "publicaciones/media/2026-12-13-pick-claude-bournemouth.tg.jpg",
     "enviado": "2026-12-13T12:15",
-    "mensaje_id": 850
+    "mensaje_id": 850,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-13-pick-claude-doble-gol1t",
@@ -9021,6 +9028,13 @@
     "sel": [],
     "cuotas": [],
     "excepcion_cuota": "combi larga diaria (Marcos 15/11)",
-    "nota": "patas: 1552259|Both Teams Score|Yes · 1608404|Match Winner|Home · 1608402|Match Winner|Home · 1557507|Goals Over/Under|Over 1.5 · 1550230|Goals Over/Under|Over 2.5 · 1563327|Both Teams Score|Yes · 1575252|Both Teams Score|Yes · 1570485|Double Chance|Draw/Away · 1575570|Double Chance|Draw/Away · 1552253|Goals Over/Under|Over 2.5 · 1552853|Double Chance|Home/Draw · 1575248|Double Chance|Draw/Away"
+    "nota": "patas: 1552259|Both Teams Score|Yes · 1608404|Match Winner|Home · 1608402|Match Winner|Home · 1557507|Goals Over/Under|Over 1.5 · 1550230|Goals Over/Under|Over 2.5 · 1563327|Both Teams Score|Yes · 1575252|Both Teams Score|Yes · 1570485|Double Chance|Draw/Away · 1575570|Double Chance|Draw/Away · 1552253|Goals Over/Under|Over 2.5 · 1552853|Double Chance|Home/Draw · 1575248|Double Chance|Draw/Away",
+    "redes": {
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18000166083022196",
+      "instagram": "17979217752185877"
+    }
   }
 ]
