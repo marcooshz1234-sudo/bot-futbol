@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-13",
- "generado": "2026-12-13T21:09+01:00",
+ "generado": "2026-12-13T21:40+01:00",
  "rango": [
   "2026-12-13",
   "2026-12-16"
@@ -201,9 +201,19 @@
      "lado": "V",
      "partido": "Juventus–Monza",
      "hora": "2026-12-14T20:45"
+    },
+    {
+     "sel": "1550231|Total - Away|Over 0.5",
+     "texto": "Monza marca",
+     "cuota": 1.73,
+     "p": 0.742,
+     "dato": "marca 1,1 por partido y el rival encaja 0,7",
+     "nota": 0.8373344517125689,
+     "partido": "Juventus–Monza",
+     "hora": "2026-12-14T20:45"
     }
    ],
-   "cuota": 2.34
+   "cuota": 4.04
   }
  ],
  "destacadas": [],
