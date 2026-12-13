@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 13:30",
+ "actualizado": "2026-12-13 13:41",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 570,
-   "hoy": 0,
+   "seguidores": 571,
+   "hoy": 1,
    "serie": [
     571,
     572,
@@ -50,17 +50,17 @@
     567,
     566,
     570,
-    570
+    571
    ]
   }
  },
- "total": 5114,
- "total_hoy": 2,
+ "total": 5115,
+ "total_hoy": 3,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "14:00",
+  "hora": "13:45",
   "dia": "2026-12-13",
-  "titulo": "Combi parma – fiorentina"
+  "titulo": "Pick de hoy, con datos detrás"
  },
  "ayer": {
   "aciertos": 16,
@@ -380,7 +380,7 @@
    "instagram": 60,
    "threads": 4483,
    "facebook": 1,
-   "telegram": 570
+   "telegram": 571
   }
  },
  "tipos_instagram": {
