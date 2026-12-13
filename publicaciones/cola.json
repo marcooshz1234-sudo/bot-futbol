@@ -9064,5 +9064,35 @@
     "sin_instagram": true,
     "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
     "prob_estimada": 0.86
+  },
+  {
+    "id": "2026-12-13-pick-tip-2",
+    "fecha": "2026-12-13T13:42",
+    "texto": "Este nos encanta para hoy 🔥\n🧠 Esta va con cabeza: analizada\n\n🍀 Crear apuesta: Real Madrid más de 2,5 goles + ambos marcan No @2,43\n\n⚽ Real Madrid – Osasuna · hoy 21:00\n\n👨‍💻 En el Bernabéu el Madrid suele imponer su pegada ante rivales de la zona media\n👨‍💻 Osasuna fuera de casa genera poco peligro y le cuesta marcar\n👨‍💻 Un partido dominado por el local encaja con goleada sin respuesta",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-13-pick-tip-3",
+    "fecha": "2026-12-13T13:42",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n📊 Con datos detrás, nada de corazonadas\n\n🍀 Real Madrid marca más de 2,5 goles @1,50\n\n⚽ Real Madrid – Osasuna · hoy 21:00\n\n👨‍💻 El Madrid en casa genera muchas ocasiones y suele golear a equipos de media tabla\n👨‍💻 Osasuna a domicilio concede bastante cuando tiene que defender en bloque bajo",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   }
 ]

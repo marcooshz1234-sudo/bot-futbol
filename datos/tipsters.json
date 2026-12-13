@@ -10487,5 +10487,58 @@
    "cuota_bet365": 1.3,
    "prob_cuota": 0.741
   }
+ },
+ {
+  "tipster": "TipsAnalistas",
+  "fuente": "Tipsanalistas/37253",
+  "dia": "2026-12-13",
+  "hora": "21:00",
+  "local": "Real Madrid",
+  "visitante": "Osasuna",
+  "texto": "Crear apuesta: Real Madrid más de 2.5 goles + ambos marcan No",
+  "mercado": "Crear apuesta",
+  "opcion": "Real Madrid Over 2.5 goles + BTTS No",
+  "cuota": 2.43,
+  "argumento": [
+   "En el Bernabéu el Madrid suele imponer su pegada ante rivales de la zona media",
+   "Osasuna fuera de casa genera poco peligro y le cuesta marcar",
+   "Un partido dominado por el local encaja con goleada sin respuesta"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45365",
+  "dia": "2026-12-13",
+  "hora": "21:00",
+  "local": "Real Madrid",
+  "visitante": "Osasuna",
+  "texto": "Real Madrid marca más de 2.5 goles",
+  "mercado": "Total - Home",
+  "opcion": "Over 2.5",
+  "cuota": 1.5,
+  "argumento": [
+   "El Madrid en casa genera muchas ocasiones y suele golear a equipos de media tabla",
+   "Osasuna a domicilio concede bastante cuando tiene que defender en bloque bajo"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️",
+  "fuente": "-1002181392017/15831",
+  "dia": "2026-12-13",
+  "hora": "15:00",
+  "local": "Inter",
+  "visitante": "Torino",
+  "texto": "Torino más de 6.5 remates totales",
+  "mercado": "Team Shots",
+  "opcion": "Torino Over 6.5",
+  "cuota": 1.3,
+  "combinada": "max-15831",
+  "argumento": [
+   "El Torino ha superado los 6 remates en todos sus últimos 20 partidos",
+   "Su media ronda los 11 tiros por encuentro, muy por encima de la línea"
+  ],
+  "argumento_propio": true
  }
 ]
