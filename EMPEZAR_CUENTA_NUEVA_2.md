@@ -41,3 +41,8 @@ Los `pick-seguro` automáticos del 12 y 13 están cancelados. Las combis/estrell
 - Domingo 9:30: revisar los partidazos (Lazio–Roma, Hoffenheim–Bayern, Atlético–Valencia, Lyon–Marsella) y proponer si falta alguno (máx 5).
 - Gordon (sale en Málaga–Barça) y Marmoush (Hull–Tottenham): posibles fallos de nombres de jugador → revisar el cruce.
 - Quitar la línea «📊 Historial» también de los picks automáticos (plantillas).
+
+## 6. Revisar las fuentes de datos (13/12, Marcos: «hay que revisar dónde busca el bot y tú los datos»)
+- Resultados de jugador (tiros/faltas): el bot usa API-Football y dio Quansah 0 tiros cuando tuvo 1 bloqueado (bet365 lo paga). Antes de dar un rojo de jugador, cruzar con una 2.ª fuente (StatsHub getMatchDetails/getPlayerStats o SofaScore); si no coinciden, no publicar rojo y avisar. Arreglo a mano de hoy: datos/correcciones.json.
+- Selección: picks_datos usa los últimos 10 de API-Football mezclando casa/fuera; comparar con StatsHub (venue home/away) y con los nombres de jugador (Gordon en el Barça, Marmoush en el Hull: cruce de nombres mal).
+- Balance del finde: equipos 10/10, jugadores 1/4 → propuesta pendiente: jugador ≥85 % y máx 1 al día.
