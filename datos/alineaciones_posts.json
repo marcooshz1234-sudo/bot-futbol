@@ -1,11 +1,5 @@
 {
  "avisados": [
-  "clave|2026-12-02-loca-th-1630-escudos|1557492|Away Player Shots|Liam Delap - 3|D. Ndoye",
-  "clave|2026-12-02-loca-th-1930-tiros|1570555|Home Player Shots|Lamine Yamal - 4|Fermín",
-  "clave|2026-12-02-loca-th-1930-tiros|1570555|Home Player Shots|Lamine Yamal - 5|Fermín",
-  "clave|2026-12-02-loca-th-noche-2100-x100|1557493|Total - Away|Over 0.5|E. Le Fée",
-  "clave|2026-12-02-loca-th-noche-2230-x50|1570555|Anytime Goal Scorer|Raphinha|Fermín",
-  "clave|2026-12-02-pick-seguro-4|1557493|Away Player Shots|Jules Ahoka - 1|E. Le Fée",
   "clave|2026-12-02-pick-seguro-4|1570561|Home Player Shots|Goncalo Guedes - 2|O. Óskarsson",
   "clave|2026-12-02-pick-seguro-6|1651675|To Win Either Half|Away|Darder",
   "clave|2026-12-02-pick-seguro-6|1651675|To Win Either Half|Away|Pablo Torre",
@@ -439,6 +433,7 @@
   "clave|2026-12-12-pick-tip-5|1570492|Total - Home|Over 1.5|Ayoze Pérez",
   "clave|2026-12-13-combi-tres|1550235|Total - Home|Over 0.5|V. Sierro",
   "clave|2026-12-13-combi-tres|1575252|Shots.1x2|Home|Lee Jae-Sung",
+  "clave|2026-12-13-estrella-1557510|1557510|Away Player Shots|Bruno Fernandes - 3|Matheus Cunha",
   "clave|2026-12-13-ganadores-laliga|1570483|Match Winner|Home|J. Álvarez",
   "clave|2026-12-13-ganadores-laliga|1570483|Match Winner|Home|Álex Baena",
   "clave|2026-12-13-ganadores-laliga|1570485|Match Winner|Away|Robert Navarro",
@@ -448,6 +443,7 @@
   "clave|2026-12-13-ganadores-premier|1557508|Match Winner|Home|Y. Ayari",
   "clave|2026-12-13-ganadores-premier|1557509|Match Winner|Away|Alysson Edward",
   "clave|2026-12-13-ganadores-premier|1557509|Match Winner|Away|João Gomes",
+  "clave|2026-12-13-ganadores-premier|1557510|Match Winner|Away|Matheus Cunha",
   "clave|2026-12-13-ganadores-resto|1550230|Match Winner|Home|M. Thuram",
   "clave|2026-12-13-ganadores-resto|1550235|Match Winner|Away|A. Njie",
   "clave|2026-12-13-ganadores-resto|1575248|Match Winner|Away|J. Kimmich",
@@ -470,12 +466,16 @@
   "clave|2026-12-13-loca-th-1300-escudos|1552853|To Win Either Half|Away|Vanderson",
   "clave|2026-12-13-loca-th-1400-escudos|1550235|Home Player Shots|Enrico Del Prato - 1|V. Sierro",
   "clave|2026-12-13-loca-th-1400-escudos|1550235|Total - Home|Over 0.5|V. Sierro",
+  "clave|2026-12-13-loca-th-1500-x100|1557510|Away Player Shots|Bruno Fernandes - 3|Matheus Cunha",
   "clave|2026-12-13-loca-th-1500-x100|1575248|Home Player Shots|Fisnik Asllani - 3|T. Lemperle",
+  "clave|2026-12-13-loca-th-1520-x50|1557510|Away Player Shots|Bruno Fernandes - 3|Matheus Cunha",
   "clave|2026-12-13-loca-th-1520-x50|1575255|Total - Away|Over 1.5|P. Schick",
   "clave|2026-12-13-loca-th-1640-x1000|1552853|Anytime Goal Scorer|Folarin Balogun|Vanderson",
   "clave|2026-12-13-loca-th-1720-x100|1550235|Home Player Shots|Enrico Del Prato - 1|V. Sierro",
   "clave|2026-12-13-loca-th-1800-x50|1575255|Total - Away|Over 1.5|P. Schick",
+  "clave|2026-12-13-loca-th-1820-x500|1557510|Anytime Goal Scorer|Bruno Fernandes|Matheus Cunha",
   "clave|2026-12-13-loca-th-1820-x500|1575255|Match Winner|Away|P. Schick",
+  "clave|2026-12-13-loca-th-1900-x50|1557510|Anytime Goal Scorer|Bruno Fernandes|Matheus Cunha",
   "clave|2026-12-13-loca-th-1900-x50|1575255|Total - Away|Over 1.5|P. Schick",
   "clave|2026-12-13-loca-th-noche-2100-x100|1550235|Total - Home|Over 0.5|V. Sierro",
   "clave|2026-12-13-loca-th-noche-2200-duelo|1552853|Away Player Shots|Matthis Abline - 3|Vanderson",
@@ -6805,10 +6805,145 @@
    }
   },
   "1557510": {
-   "hora": "2026-12-13T19:27:42.361647+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-13T19:39:45.090748+01:00",
+   "xi": [
+    "D. Henderson",
+    "C. Richards",
+    "A. Disasi",
+    "J. Canvot",
+    "Óscar Mingueza",
+    "D. Kamada",
+    "A. Wharton",
+    "B. Chilwell",
+    "D. Osorio",
+    "Yeremy Pino",
+    "J. Mateta",
+    "S. Lammens",
+    "Diogo Dalot",
+    "H. Maguire",
+    "A. Heaven",
+    "L. Shaw",
+    "Y. Tielemans",
+    "Andrey Santos",
+    "B. Mbeumo",
+    "Bruno Fernandes",
+    "M. Mount",
+    "J. Zirkzee"
+   ],
+   "banquillo": [
+    "J. Strand Larsen",
+    "E. Nketiah",
+    "D. McNeil",
+    "W. Hughes",
+    "J. Lerma",
+    "Q. Timber",
+    "A. Khalaili",
+    "T. Tomiyasu",
+    "R. Matthews",
+    "K. Darlow",
+    "N. Mazraoui",
+    "H. Amass",
+    "P. Dorgu",
+    "K. Mainoo",
+    "A. Diallo",
+    "S. Lacey",
+    "M. Rashford",
+    "Daniel Armer"
+   ],
+   "equipos": {
+    "52": [
+     {
+      "n": "D. Henderson",
+      "pos": "G"
+     },
+     {
+      "n": "C. Richards",
+      "pos": "D"
+     },
+     {
+      "n": "A. Disasi",
+      "pos": "D"
+     },
+     {
+      "n": "J. Canvot",
+      "pos": "D"
+     },
+     {
+      "n": "Óscar Mingueza",
+      "pos": "M"
+     },
+     {
+      "n": "D. Kamada",
+      "pos": "M"
+     },
+     {
+      "n": "A. Wharton",
+      "pos": "M"
+     },
+     {
+      "n": "B. Chilwell",
+      "pos": "M"
+     },
+     {
+      "n": "D. Osorio",
+      "pos": "M"
+     },
+     {
+      "n": "Yeremy Pino",
+      "pos": "M"
+     },
+     {
+      "n": "J. Mateta",
+      "pos": "F"
+     }
+    ],
+    "33": [
+     {
+      "n": "S. Lammens",
+      "pos": "G"
+     },
+     {
+      "n": "Diogo Dalot",
+      "pos": "D"
+     },
+     {
+      "n": "H. Maguire",
+      "pos": "D"
+     },
+     {
+      "n": "A. Heaven",
+      "pos": "D"
+     },
+     {
+      "n": "L. Shaw",
+      "pos": "D"
+     },
+     {
+      "n": "Y. Tielemans",
+      "pos": "M"
+     },
+     {
+      "n": "Andrey Santos",
+      "pos": "M"
+     },
+     {
+      "n": "B. Mbeumo",
+      "pos": "M"
+     },
+     {
+      "n": "Bruno Fernandes",
+      "pos": "M"
+     },
+     {
+      "n": "M. Mount",
+      "pos": "M"
+     },
+     {
+      "n": "J. Zirkzee",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1552854": {
    "hora": "2026-12-13T19:33:55.174614+01:00",
@@ -6823,7 +6958,7 @@
    "equipos": {}
   },
   "1570490": {
-   "hora": "2026-12-13T19:27:42.361647+01:00",
+   "hora": "2026-12-13T19:39:45.090748+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
