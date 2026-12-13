@@ -9553,5 +9553,19 @@
     ],
     "enviado": "2026-12-13T23:12",
     "mensaje_id": 861
+  },
+  {
+    "id": "2026-12-13-balance-auto",
+    "fecha": "2026-12-13T23:15",
+    "texto": "📊 RESUMEN DEL DOMINGO 🍀\n\n✅ 5 de 6 picks en verde\n\n😤 Se nos escaparon:\n🔸 Cesar Tarrega comete 1+ faltas @1,40 · Atletico Madrid 2–2 Valencia (0 de 1 falta)\n\n🔔 Mañana más. Activad las notificaciones 👀",
+    "foto": "publicaciones/media/2026-12-13-balance-auto.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "texto",
+    "sin_instagram": true,
+    "solo_en": [
+      "telegram",
+      "threads"
+    ]
   }
 ]
