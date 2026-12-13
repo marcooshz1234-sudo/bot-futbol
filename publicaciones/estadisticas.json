@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 11:28",
+ "actualizado": "2026-12-13 11:38",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -58,9 +58,9 @@
  "total_hoy": 1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "11:30",
+  "hora": "11:55",
   "dia": "2026-12-13",
-  "titulo": "Domingo | partidos de hoy - ganadores"
+  "titulo": "Hoy hay partidazo lazio as roma"
  },
  "ayer": {
   "aciertos": 16,
@@ -384,13 +384,13 @@
   }
  },
  "tipos_instagram": {
-  "Escalera (reel)": {
-   "posts": 2,
+  "Otros (reel)": {
+   "posts": 38,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Otros (reel)": {
-   "posts": 37,
+  "Escalera (reel)": {
+   "posts": 2,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -410,7 +410,7 @@
    "comentarios_media": 0.0
   },
   "Picks (reel)": {
-   "posts": 3,
+   "posts": 2,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
