@@ -9104,5 +9104,24 @@
     "sin_instagram": true,
     "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
     "prob_estimada": 0.86
+  },
+  {
+    "id": "2026-12-13-combi-tip-1",
+    "fecha": "2026-12-13T14:38",
+    "texto": "Combinada para hoy, con cabeza ⚽\n\n🍀 Más de 2,5 goles en Espanyol (fem.)–Sevilla (fem.) @1,33\n🍀 Bayern München o empate @1,30\n\n📈 Cuota @1,73",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [
+      "1573667|Goals Over/Under|Over 2.5",
+      "1575248|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      1.33,
+      1.3
+    ],
+    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)"
   }
 ]

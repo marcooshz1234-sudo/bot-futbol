@@ -10556,5 +10556,25 @@
    "liga": "Serie A",
    "prob_cuota": 0.769
   }
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/102300",
+  "dia": "2026-12-13",
+  "local": "Espanyol W",
+  "visitante": "Sevilla W",
+  "partido_id": 1573667,
+  "texto": "Más de 2,5 goles en Espanyol (fem.)–Sevilla (fem.)",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": 1.33,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Primera División Femenina",
+   "cuota_bet365": 1.95,
+   "prob_cuota": 0.752
+  }
  }
 ]
