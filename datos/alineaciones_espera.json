@@ -74,7 +74,7 @@
   "1552852": "2026-12-12T16:48:00.583260+01:00",
   "1557515": "2026-12-12T18:02:33.938533+01:00",
   "1550232": "2026-12-13T12:01:00.052052+01:00",
-  "1557510": "2026-12-13T19:27:44.082834+01:00"
+  "1557510": "2026-12-13T19:32:34.000045+01:00"
  },
  "xi": {
   "1528984": {
@@ -3748,6 +3748,72 @@
     "Valerio Farcomeni",
     "Valerio Maccaroni",
     "Wesley"
+   ]
+  },
+  "1557510": {
+   "xi": [
+    "D. Henderson",
+    "C. Richards",
+    "A. Disasi",
+    "J. Canvot",
+    "Óscar Mingueza",
+    "D. Kamada",
+    "A. Wharton",
+    "B. Chilwell",
+    "D. Osorio",
+    "Yeremy Pino",
+    "J. Mateta",
+    "S. Lammens",
+    "Diogo Dalot",
+    "H. Maguire",
+    "A. Heaven",
+    "L. Shaw",
+    "Y. Tielemans",
+    "Andrey Santos",
+    "B. Mbeumo",
+    "Bruno Fernandes",
+    "M. Mount",
+    "J. Zirkzee"
+   ],
+   "no_titulares": [
+    "A. Diallo",
+    "A. Khalaili",
+    "C. Baleba",
+    "C. Doucouré",
+    "C. Smith",
+    "D. Benamar",
+    "D. McNeil",
+    "Daniel Armer",
+    "E. Guessand",
+    "E. Nketiah",
+    "G. King",
+    "H. Ahanor",
+    "H. Amass",
+    "J. Fletcher",
+    "J. Lerma",
+    "J. Strand Larsen",
+    "J. Thwaites",
+    "K. Darlow",
+    "K. Mainoo",
+    "L. Yoro",
+    "Lisandro Martínez",
+    "Lucca Benetton",
+    "M. de Ligt",
+    "Matheus Cunha",
+    "N. Mazraoui",
+    "Nathanael James Kalembo",
+    "P. Dorgu",
+    "Q. Timber",
+    "R. Munro",
+    "S. Lacey",
+    "S. Williams",
+    "T. Fletcher",
+    "T. Heaton",
+    "T. Mitchell",
+    "T. Tomiyasu",
+    "W. Benítez",
+    "W. Hughes",
+    "Z. Gozo"
    ]
   }
  }

@@ -9307,5 +9307,44 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-13-estrella-1557510",
+    "fecha": "2026-12-13T19:32",
+    "texto": "Hoy hay partidazo: Crystal Palace 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (20:00) 🔥\n\n🍀 Bruno Fernandes: 3+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Crystal Palace o empate\n\n📈 Cuota @5,78 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1557510|Away Player Shots|Bruno Fernandes - 3",
+      "1557510|Goals Over/Under - Second Half|Over 1.5",
+      "1557510|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.73,
+      1.73,
+      1.7
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Crystal Palace",
+      "visitante": "Manchester United",
+      "id_l": 52,
+      "id_v": 33,
+      "logo_l": "https://media.api-sports.io/football/teams/52.png",
+      "logo_v": "https://media.api-sports.io/football/teams/33.png",
+      "fecha": "2026-12-13T20:00",
+      "liga": "Premier"
+    },
+    "solo_redes": true,
+    "cuota_total": 6.24,
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-13T17:56",
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado"
+    }
   }
 ]
