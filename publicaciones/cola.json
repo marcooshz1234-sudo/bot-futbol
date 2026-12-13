@@ -9537,5 +9537,19 @@
       "threads": "17968896711253348",
       "threads_enlace": "18155254954566416"
     }
+  },
+  {
+    "id": "2026-12-13-verde-auto-2026-12-13-pick-claude-madrid-ambas",
+    "fecha": "2026-12-13T23:11",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Real Madrid marca en las dos partes\n\n📈 Cuota @1,50",
+    "foto": "publicaciones/media/2026-12-13-verde-auto-2026-12-13-pick-claude-madrid-ambas.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-13-pick-claude-madrid-ambas",
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
