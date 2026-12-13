@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-13",
- "generado": "2026-12-13T09:14+01:00",
+ "generado": "2026-12-13T09:46+01:00",
  "rango": [
   "2026-12-13",
   "2026-12-16"
@@ -37,12 +37,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/65.png"
     },
     {
-     "sel": "1557508|Away Player Shots|Thierno Barry - 2",
-     "texto": "Thierno Barry: 2+ remates",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,97 por 90' (3-2-2-3-4-3)",
-     "nota": 1.0015999999999998,
+     "sel": "1557508|Player Fouls Committed|Harrison Armstrong - 1",
+     "texto": "Harrison Armstrong: comete 1+ falta",
+     "cuota": 1.53,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,21 por 90' (2-1-1-2-0-1)",
+     "nota": 0.9060000000000001,
      "equipo": "Everton",
      "lado": "V",
      "partido": "Brighton–Everton",
@@ -79,8 +79,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
     }
    ],
-   "cuota": 9.47,
-   "media": 1.02258,
+   "cuota": 10.06,
+   "media": 1.00346,
    "dia": "2026-12-13"
   }
  ],
@@ -519,18 +519,6 @@
    "logo": "https://media.api-sports.io/football/teams/45.png",
    "patas": [
     {
-     "sel": "1557508|Away Player Shots|Thierno Barry - 2",
-     "texto": "Thierno Barry: 2+ remates",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,97 por 90' (3-2-2-3-4-3)",
-     "nota": 1.0015999999999998,
-     "equipo": "Everton",
-     "lado": "V",
-     "partido": "Brighton–Everton",
-     "hora": "2026-12-13T15:00"
-    },
-    {
      "sel": "1557508|Player Fouls Committed|Harrison Armstrong - 1",
      "texto": "Harrison Armstrong: comete 1+ falta",
      "cuota": 1.53,
@@ -555,7 +543,7 @@
      "hora": "2026-12-13T15:00"
     }
    ],
-   "cuota": 3.08
+   "cuota": 2.14
   },
   {
    "equipo": "Nottingham Forest",
@@ -1374,21 +1362,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/497.png"
     },
     {
-     "sel": "1557508|Player Fouls Committed|Harrison Armstrong - 1",
-     "texto": "Harrison Armstrong: comete 1+ falta",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,21 por 90' (2-1-1-2-0-1)",
-     "nota": 0.9060000000000001,
-     "equipo": "Everton",
-     "lado": "V",
-     "partido": "Brighton–Everton",
-     "hora": "2026-12-13T15:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/51.png",
-     "logo_v": "https://media.api-sports.io/football/teams/45.png"
-    },
-    {
      "sel": "1557516|Player Fouls Committed|Nikola Milenkovic - 1",
      "texto": "Nikola Milenkovic: comete 1+ falta",
      "cuota": 1.57,
@@ -1417,6 +1390,19 @@
      "liga": "Bundesliga",
      "logo_l": "https://media.api-sports.io/football/teams/164.png",
      "logo_v": "https://media.api-sports.io/football/teams/160.png"
+    },
+    {
+     "sel": "1552853|Shots.1x2|Home",
+     "texto": "Rennes remata más que el rival",
+     "cuota": 1.5,
+     "p": 0.834,
+     "dato": "17,0 remates de Rennes contra 11,3 del rival",
+     "nota": 0.9597341124759031,
+     "partido": "Rennes–Monaco",
+     "hora": "2026-12-13T17:15",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/94.png",
+     "logo_v": "https://media.api-sports.io/football/teams/91.png"
     },
     {
      "sel": "1575248|Player Fouls Committed|Tom Bischof - 1",
@@ -1494,8 +1480,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 31.78,
-   "prob": 0.288,
+   "cuota": 31.16,
+   "prob": 0.3,
    "clave": "dia-2026-12-13-a",
    "titulo": "📅 La del domingo · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -1517,6 +1503,19 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/530.png",
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
+    },
+    {
+     "sel": "1557508|To Win Either Half|Home",
+     "texto": "Brighton gana alguna de las dos partes",
+     "cuota": 1.4,
+     "p": 0.812,
+     "dato": "Brighton: EDVVV en sus últimos 5",
+     "nota": 0.8598814511677944,
+     "partido": "Brighton–Everton",
+     "hora": "2026-12-13T15:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/51.png",
+     "logo_v": "https://media.api-sports.io/football/teams/45.png"
     },
     {
      "sel": "1550230|Player Fouls Committed|Carlos Augusto - 1",
@@ -1549,19 +1548,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/79.png"
     },
     {
-     "sel": "1557508|Away Player Shots|Thierno Barry - 2",
-     "texto": "Thierno Barry: 2+ remates",
+     "sel": "1557516|Player Fouls Committed|Ola Aina - 1",
+     "texto": "Ola Aina: comete 1+ falta",
      "cuota": 1.44,
      "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 2,97 por 90' (3-2-2-3-4-3)",
+     "dato": "cumple 5/5 siendo titular · 1,37 por 90' (1-1-2-1-1)",
      "nota": 1.0015999999999998,
-     "equipo": "Everton",
+     "equipo": "Nottingham Forest",
      "lado": "V",
-     "partido": "Brighton–Everton",
+     "partido": "Sunderland–Nottingham Forest",
      "hora": "2026-12-13T15:00",
      "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/51.png",
-     "logo_v": "https://media.api-sports.io/football/teams/45.png"
+     "logo_l": "https://media.api-sports.io/football/teams/746.png",
+     "logo_v": "https://media.api-sports.io/football/teams/65.png"
     },
     {
      "sel": "1570485|Player Fouls Committed|Peio Canales - 1",
@@ -1577,19 +1576,6 @@
      "liga": "LaLiga",
      "logo_l": "https://media.api-sports.io/football/teams/544.png",
      "logo_v": "https://media.api-sports.io/football/teams/531.png"
-    },
-    {
-     "sel": "1552853|Shots.1x2|Home",
-     "texto": "Rennes remata más que el rival",
-     "cuota": 1.5,
-     "p": 0.834,
-     "dato": "17,0 remates de Rennes contra 11,3 del rival",
-     "nota": 0.9597341124759031,
-     "partido": "Rennes–Monaco",
-     "hora": "2026-12-13T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/94.png",
-     "logo_v": "https://media.api-sports.io/football/teams/91.png"
     },
     {
      "sel": "1557509|Away Player Shots|Joao Gomes - 1",
@@ -1652,8 +1638,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/81.png"
     }
    ],
-   "cuota": 37.64,
-   "prob": 0.123,
+   "cuota": 35.13,
+   "prob": 0.12,
    "clave": "dia-2026-12-13-b",
    "titulo": "📅 La del domingo · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
