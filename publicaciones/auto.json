@@ -32417,7 +32417,7 @@
       1.91,
       1.67,
       1.5,
-      1.91
+      1.83
     ],
     "solo_en": [
       "threads"
@@ -32428,7 +32428,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-13T16:34"
   },
   {
     "id": "2026-12-13-loca-th-1820-x500",
