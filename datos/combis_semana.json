@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-13",
- "generado": "2026-12-13T03:56+01:00",
+ "generado": "2026-12-13T04:28+01:00",
  "rango": [
   "2026-12-13",
   "2026-12-16"
@@ -661,38 +661,6 @@
    "cuota": 4.33
   },
   {
-   "equipo": "Crystal Palace",
-   "liga": "Premier League",
-   "partido": "Crystal Palace–Manchester United",
-   "hora": "2026-12-13T20:00",
-   "logo": "https://media.api-sports.io/football/teams/52.png",
-   "patas": [
-    {
-     "sel": "1557510|Player Fouls Committed|Chris Richards - 1",
-     "texto": "Chris Richards: comete 1+ falta",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 0,83 por 90' (1-1-0-1-1-1)",
-     "nota": 0.9460000000000001,
-     "equipo": "Crystal Palace",
-     "lado": "L",
-     "partido": "Crystal Palace–Manchester United",
-     "hora": "2026-12-13T20:00"
-    },
-    {
-     "sel": "1557510|Double Chance|Home/Draw",
-     "texto": "Crystal Palace o empate",
-     "cuota": 1.67,
-     "p": 0.76,
-     "dato": "Crystal Palace: DVDED en sus últimos 5",
-     "nota": 0.8607627285435336,
-     "partido": "Crystal Palace–Manchester United",
-     "hora": "2026-12-13T20:00"
-    }
-   ],
-   "cuota": 2.89
-  },
-  {
    "equipo": "Manchester United",
    "liga": "Premier League",
    "partido": "Crystal Palace–Manchester United",
@@ -1336,12 +1304,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/168.png"
     },
     {
-     "sel": "1557510|Player Fouls Committed|Matheus Cunha - 1",
-     "texto": "Matheus Cunha: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,88 por 90' (2-1-4-1-1-1)",
-     "nota": 0.976,
+     "sel": "1557510|Away Player Shots|Bruno Fernandes - 3",
+     "texto": "Bruno Fernandes: 3+ remates",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,51 por 90' (4-3-5-3-5-1)",
+     "nota": 0.9460000000000001,
      "equipo": "Manchester United",
      "lado": "V",
      "partido": "Crystal Palace–Manchester United",
@@ -1381,8 +1349,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 497.83,
-   "prob": 0.085
+   "cuota": 615.17,
+   "prob": 0.077
   },
   {
    "patas": [
@@ -1949,12 +1917,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
-     "sel": "1557510|Player Fouls Committed|Bruno Fernandes - 1",
-     "texto": "Bruno Fernandes: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 0,83 por 90' (1-1-0-1-1-1)",
-     "nota": 0.9000000000000001,
+     "sel": "1557510|Player Fouls Committed|Matheus Cunha - 1",
+     "texto": "Matheus Cunha: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,88 por 90' (2-1-4-1-1-1)",
+     "nota": 0.976,
      "equipo": "Manchester United",
      "lado": "V",
      "partido": "Crystal Palace–Manchester United",
@@ -1994,8 +1962,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 183.78,
-   "prob": 0.056
+   "cuota": 171.53,
+   "prob": 0.062
   },
   {
    "clave": "todo-2026-12-13-3",
@@ -2163,12 +2131,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
-     "sel": "1557510|Player Fouls Committed|Lisandro Martinez - 1",
-     "texto": "Lisandro Martinez: comete 1+ falta",
-     "cuota": 1.44,
+     "sel": "1557510|Player Fouls Committed|Bruno Fernandes - 1",
+     "texto": "Bruno Fernandes: comete 1+ falta",
+     "cuota": 1.5,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,81 por 90' (2-2-3-1-2-0)",
-     "nota": 0.864,
+     "dato": "cumple 5/6 siendo titular · 0,83 por 90' (1-1-0-1-1-1)",
+     "nota": 0.9000000000000001,
      "equipo": "Manchester United",
      "lado": "V",
      "partido": "Crystal Palace–Manchester United",
@@ -2208,7 +2176,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 235.49,
+   "cuota": 245.3,
    "prob": 0.053
   }
  ],
