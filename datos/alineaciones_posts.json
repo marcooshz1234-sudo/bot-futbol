@@ -1,12 +1,5 @@
 {
  "avisados": [
-  "clave|2026-12-02-loca-th-1130-hora|1557492|Away Player Shots|James McAtee - 2|D. Ndoye",
-  "clave|2026-12-02-loca-th-1200-x50|1557489|Away Player Shots|Noni Madueke - 2|Declan Rice",
-  "clave|2026-12-02-loca-th-1200-x50|1557489|Total - Home|Over 1.5|Thiago",
-  "clave|2026-12-02-loca-th-1200-x50|1570555|Anytime Goal Scorer|Lamine Yamal|Fermín",
-  "clave|2026-12-02-loca-th-1400-x500|1557489|To Win Either Half|Home|Thiago",
-  "clave|2026-12-02-loca-th-1400-x500|1570561|To Win Either Half|Home|O. Óskarsson",
-  "clave|2026-12-02-loca-th-1400-x500|1570561|Total - Home|Over 1.5|O. Óskarsson",
   "clave|2026-12-02-loca-th-1630-escudos|1557492|Away Player Shots|Liam Delap - 3|D. Ndoye",
   "clave|2026-12-02-loca-th-1930-tiros|1570555|Home Player Shots|Lamine Yamal - 4|Fermín",
   "clave|2026-12-02-loca-th-1930-tiros|1570555|Home Player Shots|Lamine Yamal - 5|Fermín",
@@ -459,12 +452,14 @@
   "clave|2026-12-13-ganadores-resto|1550235|Match Winner|Away|A. Njie",
   "clave|2026-12-13-ganadores-resto|1575248|Match Winner|Away|J. Kimmich",
   "clave|2026-12-13-ganadores-resto|1575248|Match Winner|Away|M. Olise",
+  "clave|2026-12-13-ganadores-resto|1575255|Match Winner|Away|P. Schick",
   "clave|2026-12-13-loca-th-0100-duelo|1552853|Away Player Shots|Matthis Abline - 3|Vanderson",
   "clave|2026-12-13-loca-th-0200-x50|1557507|Total - Away|Over 0.5|A. Adli",
   "clave|2026-12-13-loca-th-0200-x50|1575252|Away Player Shots|Igor Matanovic - 3|V. Grifo",
   "clave|2026-12-13-loca-th-0300-hora|1550230|Away Player Shots|Giovanni Simeone - 2|G. Simeone",
   "clave|2026-12-13-loca-th-0300-hora|1557516|Home Player Shots|Jules Ahoka - 1|E. Le Fée",
   "clave|2026-12-13-loca-th-0500-x500|1575252|To Win Either Half|Away|V. Grifo",
+  "clave|2026-12-13-loca-th-0500-x500|1575255|Match Winner|Away|P. Schick",
   "clave|2026-12-13-loca-th-0800-reto|1552853|Total - Away|Over 1.5|Vanderson",
   "clave|2026-12-13-loca-th-0800-reto|1570485|Match Winner|Away|Robert Navarro",
   "clave|2026-12-13-loca-th-0800-reto|1570485|Total - Away|Over 1.5|Robert Navarro",
@@ -476,8 +471,12 @@
   "clave|2026-12-13-loca-th-1400-escudos|1550235|Home Player Shots|Enrico Del Prato - 1|V. Sierro",
   "clave|2026-12-13-loca-th-1400-escudos|1550235|Total - Home|Over 0.5|V. Sierro",
   "clave|2026-12-13-loca-th-1500-x100|1575248|Home Player Shots|Fisnik Asllani - 3|T. Lemperle",
+  "clave|2026-12-13-loca-th-1520-x50|1575255|Total - Away|Over 1.5|P. Schick",
   "clave|2026-12-13-loca-th-1640-x1000|1552853|Anytime Goal Scorer|Folarin Balogun|Vanderson",
   "clave|2026-12-13-loca-th-1720-x100|1550235|Home Player Shots|Enrico Del Prato - 1|V. Sierro",
+  "clave|2026-12-13-loca-th-1800-x50|1575255|Total - Away|Over 1.5|P. Schick",
+  "clave|2026-12-13-loca-th-1820-x500|1575255|Match Winner|Away|P. Schick",
+  "clave|2026-12-13-loca-th-1900-x50|1575255|Total - Away|Over 1.5|P. Schick",
   "clave|2026-12-13-loca-th-noche-2100-x100|1550235|Total - Home|Over 0.5|V. Sierro",
   "clave|2026-12-13-loca-th-noche-2200-duelo|1552853|Away Player Shots|Matthis Abline - 3|Vanderson",
   "clave|2026-12-13-loca-th-noche-2230-x50|1557507|Total - Away|Over 0.5|A. Adli",
@@ -486,6 +485,7 @@
   "clave|2026-12-13-loca-th-noche-2300-hora|1550230|Away Player Shots|Giovanni Simeone - 2|G. Simeone",
   "clave|2026-12-13-loca-th-noche-2300-hora|1557516|Home Player Shots|Jules Ahoka - 1|E. Le Fée",
   "clave|2026-12-13-pick-claude-bournemouth|1557507|Total - Away|Over 0.5|A. Adli",
+  "clave|2026-12-13-pick-claude-quansah|1575255|Away Player Shots|Jarell Quansah - 1|P. Schick",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -6664,13 +6664,148 @@
    }
   },
   "1575255": {
-   "hora": "2026-12-13T18:57:47.072207+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-13T19:08:11.728791+01:00",
+   "xi": [
+    "K. Hein",
+    "Arthur",
+    "A. Pieper",
+    "M. Friedl",
+    "Mick Schmetgens",
+    "L. Reis",
+    "Y. Regeer",
+    "E. Dinkçi",
+    "Chuky San José",
+    "M. Grüll",
+    "N. Füllkrug",
+    "M. Flekken",
+    "J. Quansah",
+    "L. Badé",
+    "E. Tapsoba",
+    "Miguel Gutiérrez",
+    "E. Fernández",
+    "Aleix García",
+    "M. Diaby",
+    "I. Maza",
+    "Afonso Moreira",
+    "Christian Kofane"
+   ],
+   "banquillo": [
+    "O. Wójcik",
+    "N. Stark",
+    "Dariusz Stalmach",
+    "D. Soylu",
+    "A. Schlager",
+    "J. Njinmah",
+    "S. Lynen",
+    "C. Itten",
+    "P. Erevbenagie",
+    "Lucas Vázquez",
+    "M. Tillman",
+    "N. Tella",
+    "P. Schick",
+    "T. Oermann",
+    "J. Hofmann",
+    "G. Doué",
+    "M. Culbreath",
+    "J. Blaswich"
+   ],
+   "equipos": {
+    "162": [
+     {
+      "n": "K. Hein",
+      "pos": "G"
+     },
+     {
+      "n": "Arthur",
+      "pos": "D"
+     },
+     {
+      "n": "A. Pieper",
+      "pos": "D"
+     },
+     {
+      "n": "M. Friedl",
+      "pos": "D"
+     },
+     {
+      "n": "Mick Schmetgens",
+      "pos": "D"
+     },
+     {
+      "n": "L. Reis",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Regeer",
+      "pos": "M"
+     },
+     {
+      "n": "E. Dinkçi",
+      "pos": "M"
+     },
+     {
+      "n": "Chuky San José",
+      "pos": "M"
+     },
+     {
+      "n": "M. Grüll",
+      "pos": "M"
+     },
+     {
+      "n": "N. Füllkrug",
+      "pos": "F"
+     }
+    ],
+    "168": [
+     {
+      "n": "M. Flekken",
+      "pos": "G"
+     },
+     {
+      "n": "J. Quansah",
+      "pos": "D"
+     },
+     {
+      "n": "L. Badé",
+      "pos": "D"
+     },
+     {
+      "n": "E. Tapsoba",
+      "pos": "D"
+     },
+     {
+      "n": "Miguel Gutiérrez",
+      "pos": "D"
+     },
+     {
+      "n": "E. Fernández",
+      "pos": "M"
+     },
+     {
+      "n": "Aleix García",
+      "pos": "M"
+     },
+     {
+      "n": "M. Diaby",
+      "pos": "M"
+     },
+     {
+      "n": "I. Maza",
+      "pos": "M"
+     },
+     {
+      "n": "Afonso Moreira",
+      "pos": "M"
+     },
+     {
+      "n": "Christian Kofane",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1557510": {
-   "hora": "2026-12-13T18:57:47.072207+01:00",
+   "hora": "2026-12-13T19:08:11.728791+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
