@@ -1486,20 +1486,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47848",
-   "fecha": "2026-12-06T10:05",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-06T10:06"
-  },
-  {
-   "id": "-1001468963672/47847",
-   "fecha": "2026-12-06T10:05",
-   "texto": "¡Buen día #TEAMPEREZ! \n\n• Tenemos muchos partidos por delante y estamos en una muy buena racha. Ayer se nos escapó el Élite Pérez 5.ª edición, pero ellos tendrán dos ediciones; tenemos que seguir centrados en lo nuestro.\n\n🔔 ¡Activen Notificaciones del Canal!",
-   "foto": false,
-   "visto": "2026-12-06T10:06"
-  },
-  {
    "id": "-1001468963672/47849",
    "fecha": "2026-12-06T10:07",
    "texto": "👨🏼‍💻 PROGRAMACIÓN DEL DOMINGO\n\n🔘 APUESTA GRATIS || 13:00h\n🔘 ÉLITE PÉREZ || 6ª EDICIÓN || 14:00h\n🔘 POSIBLES LIVES || A todas horas  \n\n⏰ En 🇨🇱🇦🇷🇧🇷 son 4 horas menos \n⏰ En 🇨🇴🇵🇪🇪🇨🇲🇽 son 6 horas menos",
@@ -2973,6 +2959,21 @@
    "foto": true,
    "visto": "2026-12-13T03:47",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48055.jpg"
+  },
+  {
+   "id": "-1001468963672/48056",
+   "fecha": "2026-12-13T03:51",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-13T04:00",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48056.jpg"
+  },
+  {
+   "id": "-1001468963672/48057",
+   "fecha": "2026-12-13T03:55",
+   "texto": "Todo registrado de FORMA REAL,\nEn este canal damos la CARA y mostramos un trabajo detrás de cada apuesta. \n\n✅ Beneficio ÉLITE PÉREZ: +4.390,35€ 💰\n✅ Beneficio FREE: +1.138,40€ 💰\n\n• La única forma de ganar dinero es siendo profesional y teniendo las ideas claras. Copiar el 100% de las apuestas y ganaréis mucho dinero.",
+   "foto": false,
+   "visto": "2026-12-13T04:00"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -28026,28 +28027,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11357",
-   "fecha": "2026-12-03T19:39",
-   "texto": "➡️TOTTENHAM GANARÁ CUALQUIER MITAD\n\n➡️TOTTENHAM DE 2-5 GOLES EN EL PARTIDO\n\n📊CUOTA 1.95\n\n*🔞 JUEGO RESPONSABLE*",
-   "foto": true,
-   "visto": "2026-12-03T19:45",
-   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11357.jpg"
-  },
-  {
-   "id": "-1002685171001/11358",
-   "fecha": "2026-12-03T20:06",
-   "texto": "50%AUMENTO⬇️\nhttps://www.threads.com/share/BADZAHJvPu",
-   "foto": false,
-   "visto": "2026-12-03T20:09"
-  },
-  {
-   "id": "-1002685171001/11359",
-   "fecha": "2026-12-03T20:07",
-   "texto": "ASEGURADA MADRID-BARCA DE EUROLIGA⬇️\nhttps://www.threads.com/share/BAUGsukIIT",
-   "foto": false,
-   "visto": "2026-12-03T20:09"
-  },
-  {
    "id": "-1002685171001/11360",
    "fecha": "2026-12-03T20:10",
    "texto": "PROBAMOS UNA LOCURA PARA EL TOTTHENHAM-FULHAM?🤔\n+50🔥",
@@ -29501,6 +29480,29 @@
    "foto": true,
    "visto": "2026-12-13T02:59",
    "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11564.jpg"
+  },
+  {
+   "id": "-1002685171001/11565",
+   "fecha": "2026-12-13T03:52",
+   "texto": "➡️AARON WIGGINS 2+TRIPLES\n\n➡️AVDIJA 35+PTOS+AST+REB\n\n📊CUOTA 1.80\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-13T04:00",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11565.jpg"
+  },
+  {
+   "id": "-1002685171001/11566",
+   "fecha": "2026-12-13T03:56",
+   "texto": "NOS FALLA DYBANTSA POR 2 PTOS,AST,REB🥲",
+   "foto": false,
+   "visto": "2026-12-13T04:00"
+  },
+  {
+   "id": "-1002685171001/11567",
+   "fecha": "2026-12-13T03:57",
+   "texto": "✅✅✅\nhttps://www.threads.com/share/BAVMeSX7W1",
+   "foto": true,
+   "visto": "2026-12-13T04:00",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11567.jpg"
   }
  ]
 }
