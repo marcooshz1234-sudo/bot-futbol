@@ -9042,5 +9042,24 @@
       "threads": "18000166083022196",
       "instagram": "17979217752185877"
     }
+  },
+  {
+    "id": "2026-12-13-pick-claude-atleti",
+    "fecha": "2026-12-13T13:40",
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "sel": [
+      "1570483|Total - Home|Over 1.5"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "pedida": true,
+    "texto": "Otro pick para hoy 👇\n\n🇪🇸 Atlético de Madrid – Valencia · 14:00\n\n🍀 Atlético de Madrid marca 2 o más @1,50\n\n👨‍💻 En el Metropolitano el Valencia lo pasa fatal: seis temporadas seguidas perdiendo allí\n👨‍💻 En sus últimas 5 visitas ha encajado 2 goles o más\n👨‍💻 El Atleti, en casa, pasa de los 2 goles por partido de media\n\n🧠 Stake 3/10",
+    "nota": "Claude · 13:37 Marcos: «sí» (idea de TipsPro/TRADER, argumentos reescritos)"
   }
 ]
