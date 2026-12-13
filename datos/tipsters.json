@@ -10576,5 +10576,25 @@
    "cuota_bet365": 1.95,
    "prob_cuota": 0.752
   }
+ },
+ {
+  "tipster": "ENZO TIPSTER🇦🇷",
+  "fuente": "-1002819019921/7274",
+  "dia": "2026-12-13",
+  "local": "Parma",
+  "visitante": "Fiorentina",
+  "partido_id": 1550235,
+  "texto": "Gana el Parma",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 2.21,
+  "stake": 1,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Serie A",
+   "cuota_bet365": 5.0,
+   "prob_cuota": 0.452
+  }
  }
 ]

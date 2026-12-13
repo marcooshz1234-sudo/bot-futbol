@@ -1,10 +1,5 @@
 {
  "avisados": [
-  "clave|2026-12-01-loca-th-noche-2300-x100|1651656|To Win Either Half|Home|Víctor Valverde",
-  "clave|2026-12-01-pick-seguro-3|1639884|Away Player Shots Total|Over 6.5|Junior Messias",
-  "clave|2026-12-01-pick-seguro-5|1651672|Total - Away|Over 1.5|Nico Williams",
-  "clave|2026-12-02-escalera|1557489|Total - Home|Over 0.5|Thiago",
-  "clave|2026-12-02-estrella-1557495|1557495|Home Player Shots|Dan Burn - 1|Nico González",
   "clave|2026-12-02-estrella-1570555|1570555|Home Player Shots|Lamine Yamal - 4|Fermín",
   "clave|2026-12-02-ganadores-premier|1557488|Match Winner|Home|M. Tavernier",
   "clave|2026-12-02-ganadores-premier|1557489|Match Winner|Away|Declan Rice",
@@ -470,6 +465,7 @@
   "clave|2026-12-12-loca-th-noche-2330-escudos|1570492|Away Player Shots|Jorge De Frutos - 2|Jorge de Frutos",
   "clave|2026-12-12-loca-th-noche-2330-escudos|1570492|Home Player Shots|Pape Gueye - 2|Ayoze Pérez",
   "clave|2026-12-12-pick-tip-5|1570492|Total - Home|Over 1.5|Ayoze Pérez",
+  "clave|2026-12-13-combi-tres|1575252|Shots.1x2|Home|Lee Jae-Sung",
   "clave|2026-12-13-ganadores-laliga|1570483|Match Winner|Home|J. Álvarez",
   "clave|2026-12-13-ganadores-laliga|1570483|Match Winner|Home|Álex Baena",
   "clave|2026-12-13-ganadores-premier|1557507|Match Winner|Home|E. Eze",
@@ -477,12 +473,16 @@
   "clave|2026-12-13-ganadores-premier|1557508|Match Winner|Home|Y. Ayari",
   "clave|2026-12-13-ganadores-resto|1550230|Match Winner|Home|M. Thuram",
   "clave|2026-12-13-loca-th-0200-x50|1557507|Total - Away|Over 0.5|A. Adli",
+  "clave|2026-12-13-loca-th-0200-x50|1575252|Away Player Shots|Igor Matanovic - 3|V. Grifo",
   "clave|2026-12-13-loca-th-0300-hora|1550230|Away Player Shots|Giovanni Simeone - 2|G. Simeone",
   "clave|2026-12-13-loca-th-0300-hora|1557516|Home Player Shots|Jules Ahoka - 1|E. Le Fée",
+  "clave|2026-12-13-loca-th-0500-x500|1575252|To Win Either Half|Away|V. Grifo",
   "clave|2026-12-13-loca-th-0940-escudos|1557516|Home Player Shots|Jules Ahoka - 1|E. Le Fée",
   "clave|2026-12-13-loca-th-0940-escudos|1557516|Total - Home|Over 0.5|E. Le Fée",
+  "clave|2026-12-13-loca-th-1240-escudos|1575252|Away Player Shots|Igor Matanovic - 3|V. Grifo",
   "clave|2026-12-13-loca-th-noche-2230-x50|1557507|Total - Away|Over 0.5|A. Adli",
   "clave|2026-12-13-loca-th-noche-2230-x50|1557516|Total - Home|Over 0.5|E. Le Fée",
+  "clave|2026-12-13-loca-th-noche-2230-x50|1575252|Away Player Shots|Igor Matanovic - 3|V. Grifo",
   "clave|2026-12-13-loca-th-noche-2300-hora|1550230|Away Player Shots|Giovanni Simeone - 2|G. Simeone",
   "clave|2026-12-13-loca-th-noche-2300-hora|1557516|Home Player Shots|Jules Ahoka - 1|E. Le Fée",
   "clave|2026-12-13-pick-claude-bournemouth|1557507|Total - Away|Over 0.5|A. Adli",
@@ -5666,10 +5666,145 @@
    }
   },
   "1575252": {
-   "hora": "2026-12-13T14:49:38.589838+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-13T15:03:03.002404+01:00",
+   "xi": [
+    "R. Zentner",
+    "D. da Costa",
+    "F. Gruber",
+    "S. Posch",
+    "S. Widmer",
+    "E. Martel",
+    "K. Sano",
+    "N. Amiri",
+    "A. Caci",
+    "R. Königsdörffer",
+    "P. Tietz",
+    "M. Backhaus",
+    "L. Kübler",
+    "M. Ginter",
+    "P. Lienhart",
+    "P. Treu",
+    "M. Eggestein",
+    "Y. Engelhardt",
+    "J. Beste",
+    "Y. Suzuki",
+    "L. Höler",
+    "I. Matanović"
+   ],
+   "banquillo": [
+    "S. Bell",
+    "B. Hollerbach",
+    "P. Mwene",
+    "P. Nebel",
+    "L. Maloney",
+    "A. Schwolow",
+    "Lee Jae-Sung",
+    "D. Kohr",
+    "S. Becker",
+    "V. Grifo",
+    "C. Günter",
+    "J. Makengo",
+    "F. Müller",
+    "M. Rosenfelder",
+    "R. Yamamoto",
+    "Berkay Yilmaz",
+    "K. Goto",
+    "Cyriaque Kalou Irié"
+   ],
+   "equipos": {
+    "164": [
+     {
+      "n": "R. Zentner",
+      "pos": "G"
+     },
+     {
+      "n": "D. da Costa",
+      "pos": "D"
+     },
+     {
+      "n": "F. Gruber",
+      "pos": "D"
+     },
+     {
+      "n": "S. Posch",
+      "pos": "D"
+     },
+     {
+      "n": "S. Widmer",
+      "pos": "M"
+     },
+     {
+      "n": "E. Martel",
+      "pos": "M"
+     },
+     {
+      "n": "K. Sano",
+      "pos": "M"
+     },
+     {
+      "n": "N. Amiri",
+      "pos": "M"
+     },
+     {
+      "n": "A. Caci",
+      "pos": "M"
+     },
+     {
+      "n": "R. Königsdörffer",
+      "pos": "F"
+     },
+     {
+      "n": "P. Tietz",
+      "pos": "F"
+     }
+    ],
+    "160": [
+     {
+      "n": "M. Backhaus",
+      "pos": "G"
+     },
+     {
+      "n": "L. Kübler",
+      "pos": "D"
+     },
+     {
+      "n": "M. Ginter",
+      "pos": "D"
+     },
+     {
+      "n": "P. Lienhart",
+      "pos": "D"
+     },
+     {
+      "n": "P. Treu",
+      "pos": "D"
+     },
+     {
+      "n": "M. Eggestein",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Engelhardt",
+      "pos": "M"
+     },
+     {
+      "n": "J. Beste",
+      "pos": "M"
+     },
+     {
+      "n": "Y. Suzuki",
+      "pos": "M"
+     },
+     {
+      "n": "L. Höler",
+      "pos": "M"
+     },
+     {
+      "n": "I. Matanović",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1570485": {
    "hora": "2026-12-13T14:56:07.401129+01:00",
