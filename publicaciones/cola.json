@@ -9103,7 +9103,14 @@
     ],
     "sin_instagram": true,
     "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
-    "prob_estimada": 0.86
+    "prob_estimada": 0.86,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-13-combi-tip-1",
@@ -9256,6 +9263,13 @@
       "telegram"
     ],
     "enviado": "2026-12-13T18:03",
-    "mensaje_id": 855
+    "mensaje_id": 855,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]

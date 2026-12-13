@@ -95,22 +95,11 @@
    "justa": 1.78,
    "ev": 0.014,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "Real Sociedad",
-   "visitante": "Getafe",
-   "inicio": "2026-12-13T18:30",
-   "texto": "Ambos marcan en Real Sociedad–Getafe",
-   "cuota": 1.95,
-   "justa": 1.99,
-   "ev": -0.02,
-   "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-13T17:59",
+  "hora": "2026-12-13T18:20",
   "revisadas": 0,
   "mejor": null
  },
