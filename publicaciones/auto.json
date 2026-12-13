@@ -32032,7 +32032,7 @@
     ],
     "cuotas": [
       1.4,
-      1.8,
+      1.73,
       2.25
     ],
     "solo_en": [
@@ -32044,7 +32044,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-13T12:51"
   },
   {
     "id": "2026-12-13-loca-th-1440-lista-ambos",

@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-13",
- "generado": "2026-12-13T12:21+01:00",
+ "generado": "2026-12-13T12:52+01:00",
  "rango": [
   "2026-12-13",
   "2026-12-16"
@@ -296,24 +296,24 @@
    "logo": "https://media.api-sports.io/football/teams/546.png",
    "patas": [
     {
-     "sel": "1570491|Away Player Shots|Ivan Azon - 2",
-     "texto": "Ivan Azon: 2+ remates",
-     "cuota": 1.73,
+     "sel": "1570491|Goalkeeper Saves|David Soria - 3",
+     "texto": "David Soria: 3+ paradas",
+     "cuota": 1.8,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,79 por 90' (4-1-2-4-2-6)",
-     "nota": 0.9460000000000001,
+     "dato": "cumple 5/6 siendo titular · 3,83 por 90' (5-7-5-3-0-3)",
+     "nota": 0.96,
      "equipo": "Getafe",
      "lado": "V",
      "partido": "Real Sociedad–Getafe",
      "hora": "2026-12-13T18:30"
     },
     {
-     "sel": "1570491|Goalkeeper Saves|David Soria - 3",
-     "texto": "David Soria: 3+ paradas",
-     "cuota": 1.67,
+     "sel": "1570491|Away Player Shots|Ivan Azon - 2",
+     "texto": "Ivan Azon: 2+ remates",
+     "cuota": 1.73,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,83 por 90' (5-7-5-3-0-3)",
-     "nota": 0.934,
+     "dato": "cumple 5/6 siendo titular · 3,79 por 90' (4-1-2-4-2-6)",
+     "nota": 0.9460000000000001,
      "equipo": "Getafe",
      "lado": "V",
      "partido": "Real Sociedad–Getafe",
@@ -342,7 +342,7 @@
      "hora": "2026-12-13T18:30"
     }
    ],
-   "cuota": 7.96
+   "cuota": 8.58
   },
   {
    "equipo": "Osasuna",
@@ -365,17 +365,17 @@
     {
      "sel": "1570490|Away Player Shots|Raul Moro - 1",
      "texto": "Raul Moro: 1+ remate",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "p": 0.88,
      "dato": "cumple 4/4 siendo titular · 1,76 por 90' (2-1-2-1)",
-     "nota": 1.0568000000000002,
+     "nota": 1.0472,
      "equipo": "Osasuna",
      "lado": "V",
      "partido": "Real Madrid–Osasuna",
      "hora": "2026-12-13T21:00"
     }
    ],
-   "cuota": 2.83
+   "cuota": 2.75
   },
   {
    "equipo": "Espanyol",
@@ -769,6 +769,16 @@
    "logo": "https://media.api-sports.io/football/teams/505.png",
    "patas": [
     {
+     "sel": "1550230|Home Team Total Cards|Over 0.5",
+     "texto": "Inter ve más de 0,5 tarjetas",
+     "cuota": 1.67,
+     "p": 0.765,
+     "dato": "Inter ve 1,5 amarillas por partido",
+     "nota": 0.8705635213478813,
+     "partido": "Inter–Torino",
+     "hora": "2026-12-13T15:00"
+    },
+    {
      "sel": "1550230|Player Fouls Committed|Carlos Augusto - 1",
      "texto": "Carlos Augusto: comete 1+ falta",
      "cuota": 1.4,
@@ -779,19 +789,9 @@
      "lado": "L",
      "partido": "Inter–Torino",
      "hora": "2026-12-13T15:00"
-    },
-    {
-     "sel": "1550230|Home Team Total Cards|Over 0.5",
-     "texto": "Inter ve más de 0,5 tarjetas",
-     "cuota": 1.44,
-     "p": 0.765,
-     "dato": "Inter ve 1,5 amarillas por partido",
-     "nota": 0.804539104478668,
-     "partido": "Inter–Torino",
-     "hora": "2026-12-13T15:00"
     }
    ],
-   "cuota": 2.02
+   "cuota": 2.34
   },
   {
    "equipo": "Torino",
@@ -826,15 +826,15 @@
     {
      "sel": "1550230|Total - Away|Over 0.5",
      "texto": "Torino marca",
-     "cuota": 1.67,
+     "cuota": 1.62,
      "p": 0.696,
      "dato": "marca 1,3 por partido y el rival encaja 1,0",
-     "nota": 0.7429545554272904,
+     "nota": 0.7355573543996706,
      "partido": "Inter–Torino",
      "hora": "2026-12-13T15:00"
     }
    ],
-   "cuota": 4.04
+   "cuota": 3.92
   },
   {
    "equipo": "AC Milan",
@@ -1181,14 +1181,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/79.png"
     },
     {
-     "sel": "1575252|Player Fouls Committed|Derry Scherhant - 1",
-     "texto": "Derry Scherhant: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,91 por 90' (1-2-2-2-2-1)",
-     "nota": 1.0015999999999998,
-     "equipo": "SC Freiburg",
-     "lado": "V",
+     "sel": "1575252|Goals Over/Under First Half|Over 0.5",
+     "texto": "Gol en la 1ª parte",
+     "cuota": 1.4,
+     "p": 0.791,
+     "dato": "1,6 goles de media en las primeras partes de los dos",
+     "nota": 0.8245503776054189,
      "partido": "FSV Mainz 05–SC Freiburg",
      "hora": "2026-12-13T15:30",
      "liga": "Bundesliga",
@@ -1254,10 +1252,10 @@
     {
      "sel": "1570491|Goalkeeper Saves|David Soria - 3",
      "texto": "David Soria: 3+ paradas",
-     "cuota": 1.67,
+     "cuota": 1.8,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 3,83 por 90' (5-7-5-3-0-3)",
-     "nota": 0.934,
+     "nota": 0.96,
      "equipo": "Getafe",
      "lado": "V",
      "partido": "Real Sociedad–Getafe",
@@ -1267,12 +1265,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
-     "sel": "1575255|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.4,
-     "p": 0.776,
-     "dato": "más de 2,5 goles en el 83% y el 80% de sus partidos",
-     "nota": 0.7987405029250737,
+     "sel": "1575255|Player Fouls Committed|Malik Tillman - 1",
+     "texto": "Malik Tillman: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 4/4 siendo titular · 1,27 por 90' (1-1-1-1)",
+     "nota": 1.0015999999999998,
+     "equipo": "Bayer Leverkusen",
+     "lado": "V",
      "partido": "Werder Bremen–Bayer Leverkusen",
      "hora": "2026-12-13T19:30",
      "liga": "Bundesliga",
@@ -1339,8 +1339,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 692.3,
-   "prob": 0.09
+   "cuota": 746.19,
+   "prob": 0.091
   },
   {
    "patas": [
@@ -1463,10 +1463,10 @@
     {
      "sel": "1570490|Away Player Shots|Raul Moro - 1",
      "texto": "Raul Moro: 1+ remate",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "p": 0.88,
      "dato": "cumple 4/4 siendo titular · 1,76 por 90' (2-1-2-1)",
-     "nota": 1.0568000000000002,
+     "nota": 1.0472,
      "equipo": "Osasuna",
      "lado": "V",
      "partido": "Real Madrid–Osasuna",
@@ -1476,7 +1476,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 31.16,
+   "cuota": 30.37,
    "prob": 0.277,
    "clave": "dia-2026-12-13-a",
    "titulo": "📅 La del domingo · A",
@@ -1660,8 +1660,8 @@
     {
      "sel": "1575252|Both Teams Score|Yes",
      "texto": "Ambos marcan (FSV Mainz 05–SC Freiburg)",
-     "cuota": 1.57,
-     "p": 0.635,
+     "cuota": 1.67,
+     "p": 0.617,
      "dato": "marcan los dos en el 83% y el 60% de sus partidos",
      "partido": "FSV Mainz 05–SC Freiburg",
      "hora": "2026-12-13T15:30",
@@ -1684,8 +1684,8 @@
     {
      "sel": "1575248|Both Teams Score|Yes",
      "texto": "Ambos marcan (1899 Hoffenheim–Bayern München)",
-     "cuota": 1.36,
-     "p": 0.685,
+     "cuota": 1.33,
+     "p": 0.693,
      "dato": "marcan los dos en el 67% y el 70% de sus partidos",
      "partido": "1899 Hoffenheim–Bayern München",
      "hora": "2026-12-13T17:30",
@@ -1696,8 +1696,8 @@
     {
      "sel": "1575255|Both Teams Score|Yes",
      "texto": "Ambos marcan (Werder Bremen–Bayer Leverkusen)",
-     "cuota": 1.4,
-     "p": 0.666,
+     "cuota": 1.36,
+     "p": 0.676,
      "dato": "marcan los dos en el 67% y el 50% de sus partidos",
      "partido": "Werder Bremen–Bayer Leverkusen",
      "hora": "2026-12-13T19:30",
@@ -1718,7 +1718,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
     }
    ],
-   "cuota": 11.62,
+   "cuota": 11.74,
    "prob": 0.075,
    "clave": "tema-2026-12-13-btts",
    "titulo": "⚽⚽ Ambos marcan · domingo",
@@ -1762,19 +1762,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/79.png"
     },
     {
-     "sel": "1550230|Player Fouls Committed|Carlos Augusto - 1",
-     "texto": "Carlos Augusto: comete 1+ falta",
-     "cuota": 1.4,
+     "sel": "1557516|Away Player Shots|Dan Ndoye - 2",
+     "texto": "Dan Ndoye: 2+ remates",
+     "cuota": 1.62,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-2-1-1-0)",
-     "nota": 0.84,
-     "equipo": "Inter",
-     "lado": "L",
-     "partido": "Inter–Torino",
+     "dato": "cumple 5/6 siendo titular · 3,72 por 90' (0-3-3-5-3-4)",
+     "nota": 0.9240000000000002,
+     "equipo": "Nottingham Forest",
+     "lado": "V",
+     "partido": "Sunderland–Nottingham Forest",
      "hora": "2026-12-13T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/505.png",
-     "logo_v": "https://media.api-sports.io/football/teams/503.png"
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/746.png",
+     "logo_v": "https://media.api-sports.io/football/teams/65.png"
     },
     {
      "sel": "1557508|Corners 1x2|Home",
@@ -1790,14 +1790,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/45.png"
     },
     {
-     "sel": "1575252|Home Player Shots|Phillip Tietz - 3",
-     "texto": "Phillip Tietz: 3+ remates",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,17 por 90' (3-3-4-3-4-2)",
-     "nota": 0.9460000000000001,
-     "equipo": "FSV Mainz 05",
-     "lado": "L",
+     "sel": "1575252|Player Fouls Committed|Derry Scherhant - 1",
+     "texto": "Derry Scherhant: comete 1+ falta",
+     "cuota": 1.44,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,91 por 90' (1-2-2-2-2-1)",
+     "nota": 1.0015999999999998,
+     "equipo": "SC Freiburg",
+     "lado": "V",
      "partido": "FSV Mainz 05–SC Freiburg",
      "hora": "2026-12-13T15:30",
      "liga": "Bundesliga",
@@ -1878,14 +1878,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
-     "sel": "1575255|Player Fouls Committed|Malik Tillman - 1",
-     "texto": "Malik Tillman: comete 1+ falta",
-     "cuota": 1.44,
+     "sel": "1575255|Player Fouls Committed|Marco Friedl - 1",
+     "texto": "Marco Friedl: comete 1+ falta",
+     "cuota": 1.57,
      "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,27 por 90' (1-1-1-1)",
-     "nota": 1.0015999999999998,
-     "equipo": "Bayer Leverkusen",
-     "lado": "V",
+     "dato": "cumple 6/6 siendo titular · 1,83 por 90' (2-1-2-3-2-1)",
+     "nota": 1.0568000000000002,
+     "equipo": "Werder Bremen",
+     "lado": "L",
      "partido": "Werder Bremen–Bayer Leverkusen",
      "hora": "2026-12-13T19:30",
      "liga": "Bundesliga",
@@ -1937,8 +1937,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 226.84,
-   "prob": 0.073
+   "cuota": 238.21,
+   "prob": 0.08
   },
   {
    "clave": "todo-2026-12-13-3",
@@ -1962,19 +1962,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/532.png"
     },
     {
-     "sel": "1557516|Away Player Shots|Dan Ndoye - 2",
-     "texto": "Dan Ndoye: 2+ remates",
-     "cuota": 1.62,
+     "sel": "1550230|Player Fouls Committed|Carlos Augusto - 1",
+     "texto": "Carlos Augusto: comete 1+ falta",
+     "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,72 por 90' (0-3-3-5-3-4)",
-     "nota": 0.9240000000000002,
-     "equipo": "Nottingham Forest",
-     "lado": "V",
-     "partido": "Sunderland–Nottingham Forest",
+     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-2-1-1-0)",
+     "nota": 0.84,
+     "equipo": "Inter",
+     "lado": "L",
+     "partido": "Inter–Torino",
      "hora": "2026-12-13T15:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/746.png",
-     "logo_v": "https://media.api-sports.io/football/teams/65.png"
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/505.png",
+     "logo_v": "https://media.api-sports.io/football/teams/503.png"
     },
     {
      "sel": "1552850|Home Corners Over/Under|Over 3.5",
@@ -1988,19 +1988,6 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/97.png",
      "logo_v": "https://media.api-sports.io/football/teams/79.png"
-    },
-    {
-     "sel": "1550230|Home Team Total Cards|Over 0.5",
-     "texto": "Inter ve más de 0,5 tarjetas",
-     "cuota": 1.44,
-     "p": 0.765,
-     "dato": "Inter ve 1,5 amarillas por partido",
-     "nota": 0.804539104478668,
-     "partido": "Inter–Torino",
-     "hora": "2026-12-13T15:00",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/505.png",
-     "logo_v": "https://media.api-sports.io/football/teams/503.png"
     },
     {
      "sel": "1557508|Goalkeeper Saves|Bart Verbruggen - 2",
@@ -2018,14 +2005,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/45.png"
     },
     {
-     "sel": "1575252|Player Fouls Committed|Lukas Kubler - 1",
-     "texto": "Lukas Kubler: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 1,07 por 90' (0-1-1-1-2)",
-     "nota": 0.8025714285714286,
-     "equipo": "SC Freiburg",
-     "lado": "V",
+     "sel": "1575252|Home Player Shots|Phillip Tietz - 3",
+     "texto": "Phillip Tietz: 3+ remates",
+     "cuota": 1.73,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,17 por 90' (3-3-4-3-4-2)",
+     "nota": 0.9460000000000001,
+     "equipo": "FSV Mainz 05",
+     "lado": "L",
      "partido": "FSV Mainz 05–SC Freiburg",
      "hora": "2026-12-13T15:30",
      "liga": "Bundesliga",
@@ -2088,17 +2075,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/502.png"
     },
     {
-     "sel": "1570491|Away Corners Over/Under|Over 3.5",
-     "texto": "Getafe: más de 3,5 córners",
-     "cuota": 1.8,
-     "p": 0.69,
-     "dato": "Getafe saca 4,5 córners y el rival concede 4,9",
-     "nota": 0.7516012091033646,
-     "partido": "Real Sociedad–Getafe",
-     "hora": "2026-12-13T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/548.png",
-     "logo_v": "https://media.api-sports.io/football/teams/546.png"
+     "sel": "1575255|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.4,
+     "p": 0.776,
+     "dato": "más de 2,5 goles en el 83% y el 80% de sus partidos",
+     "nota": 0.7987405029250737,
+     "partido": "Werder Bremen–Bayer Leverkusen",
+     "hora": "2026-12-13T19:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/162.png",
+     "logo_v": "https://media.api-sports.io/football/teams/168.png"
     },
     {
      "sel": "1557510|Player Fouls Committed|Bruno Fernandes - 1",
@@ -2114,6 +2101,21 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/52.png",
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
+    },
+    {
+     "sel": "1552854|Away Player Shots|Igor Paixao - 2",
+     "texto": "Igor Paixao: 2+ remates",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,19 por 90' (1-4-3-3-2-5)",
+     "nota": 0.84,
+     "equipo": "Marseille",
+     "lado": "V",
+     "partido": "Lyon–Marseille",
+     "hora": "2026-12-13T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/80.png",
+     "logo_v": "https://media.api-sports.io/football/teams/81.png"
     },
     {
      "sel": "1550234|Player Fouls Committed|Strahinja Pavlovic - 1",
@@ -2133,10 +2135,10 @@
     {
      "sel": "1570490|Away Player Shots|Raul Moro - 1",
      "texto": "Raul Moro: 1+ remate",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "p": 0.88,
      "dato": "cumple 4/4 siendo titular · 1,76 por 90' (2-1-2-1)",
-     "nota": 1.0568000000000002,
+     "nota": 1.0472,
      "equipo": "Osasuna",
      "lado": "V",
      "partido": "Real Madrid–Osasuna",
@@ -2146,8 +2148,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 452.94,
-   "prob": 0.032
+   "cuota": 346.54,
+   "prob": 0.039
   }
  ],
  "otras_ligas": false,
