@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 16:37",
+ "actualizado": "2026-12-13 16:45",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4485,
-   "hoy": 4,
+   "seguidores": 4486,
+   "hoy": 5,
    "serie": [
     4455,
     4460,
@@ -24,7 +24,7 @@
     4477,
     4478,
     4481,
-    4485
+    4486
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5117,
- "total_hoy": 5,
+ "total": 5118,
+ "total_hoy": 6,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "16:40",
+  "hora": "17:00",
   "dia": "2026-12-13",
-  "titulo": "La millonaria x291"
+  "titulo": "Córners del día"
  },
  "ayer": {
   "aciertos": 16,
@@ -378,7 +378,7 @@
   },
   "2026-12-13": {
    "instagram": 60,
-   "threads": 4485,
+   "threads": 4486,
    "facebook": 1,
    "telegram": 571
   }
