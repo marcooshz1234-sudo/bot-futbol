@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-13",
- "generado": "2026-12-13T16:30+01:00",
+ "generado": "2026-12-13T17:02+01:00",
  "rango": [
   "2026-12-13",
   "2026-12-16"
@@ -175,52 +175,6 @@
     }
    ],
    "cuota": 3.96
-  },
-  {
-   "equipo": "Aston Villa",
-   "liga": "Premier League",
-   "partido": "Coventry–Aston Villa",
-   "hora": "2026-12-13T17:30",
-   "logo": "https://media.api-sports.io/football/teams/66.png",
-   "patas": [
-    {
-     "sel": "1557509|Away Player Shots|Pau Torres - 1",
-     "texto": "Pau Torres: 1+ remate",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-2-1-1-0)",
-     "nota": 0.9460000000000001,
-     "equipo": "Aston Villa",
-     "lado": "V",
-     "partido": "Coventry–Aston Villa",
-     "hora": "2026-12-13T17:30"
-    },
-    {
-     "sel": "1557509|Away Player Shots|Joao Gomes - 1",
-     "texto": "Joao Gomes: 1+ remate",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-1-0-1-3-1)",
-     "nota": 0.9000000000000001,
-     "equipo": "Aston Villa",
-     "lado": "V",
-     "partido": "Coventry–Aston Villa",
-     "hora": "2026-12-13T17:30"
-    },
-    {
-     "sel": "1557509|Away Player Shots|Alysson Edward - 2",
-     "texto": "Alysson Edward: 2+ remates",
-     "cuota": 1.67,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,68 por 90' (3-1-3-2-2)",
-     "nota": 0.8684642857142858,
-     "equipo": "Aston Villa",
-     "lado": "V",
-     "partido": "Coventry–Aston Villa",
-     "hora": "2026-12-13T17:30"
-    }
-   ],
-   "cuota": 4.33
   },
   {
    "equipo": "Manchester United",
@@ -486,38 +440,6 @@
    "cuota": 6.55
   },
   {
-   "equipo": "Bayern München",
-   "liga": "Bundesliga",
-   "partido": "1899 Hoffenheim–Bayern München",
-   "hora": "2026-12-13T17:30",
-   "logo": "https://media.api-sports.io/football/teams/157.png",
-   "patas": [
-    {
-     "sel": "1575248|Player Fouls Committed|Tom Bischof - 1",
-     "texto": "Tom Bischof: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,43 por 90' (1-2-1-1)",
-     "nota": 1.0015999999999998,
-     "equipo": "Bayern München",
-     "lado": "V",
-     "partido": "1899 Hoffenheim–Bayern München",
-     "hora": "2026-12-13T17:30"
-    },
-    {
-     "sel": "1575248|Shots.1x2|Away",
-     "texto": "Bayern München remata más que el rival",
-     "cuota": 1.4,
-     "p": 0.724,
-     "dato": "17,6 remates de Bayern München contra 13,7 del rival",
-     "nota": 0.7109840346355104,
-     "partido": "1899 Hoffenheim–Bayern München",
-     "hora": "2026-12-13T17:30"
-    }
-   ],
-   "cuota": 2.02
-  },
-  {
    "equipo": "Marseille",
    "liga": "Ligue 1",
    "partido": "Lyon–Marseille",
@@ -571,47 +493,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1552853|Shots.1x2|Home",
-     "texto": "Rennes remata más que el rival",
-     "cuota": 1.5,
-     "p": 0.834,
-     "dato": "17,0 remates de Rennes contra 11,3 del rival",
-     "nota": 0.9597341124759031,
-     "partido": "Rennes–Monaco",
-     "hora": "2026-12-13T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/94.png",
-     "logo_v": "https://media.api-sports.io/football/teams/91.png"
-    },
-    {
-     "sel": "1575248|Home Corners Over/Under|Over 3.5",
-     "texto": "1899 Hoffenheim: más de 3,5 córners",
-     "cuota": 1.62,
-     "p": 0.825,
-     "dato": "1899 Hoffenheim saca 7,7 córners y el rival concede 3,8",
-     "nota": 0.9693491999161654,
-     "partido": "1899 Hoffenheim–Bayern München",
-     "hora": "2026-12-13T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/157.png"
-    },
-    {
-     "sel": "1557509|Away Player Shots|Pau Torres - 1",
-     "texto": "Pau Torres: 1+ remate",
-     "cuota": 1.73,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,00 por 90' (1-1-2-1-1-0)",
-     "nota": 0.9460000000000001,
-     "equipo": "Aston Villa",
-     "lado": "V",
-     "partido": "Coventry–Aston Villa",
-     "hora": "2026-12-13T17:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/1346.png",
-     "logo_v": "https://media.api-sports.io/football/teams/66.png"
-    },
-    {
      "sel": "1550235|Player Fouls Committed|Radu Dragusin - 1",
      "texto": "Radu Dragusin: comete 1+ falta",
      "cuota": 1.44,
@@ -627,12 +508,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/502.png"
     },
     {
-     "sel": "1570491|Goalkeeper Saves|David Soria - 3",
-     "texto": "David Soria: 3+ paradas",
-     "cuota": 1.8,
+     "sel": "1570491|Away Player Shots|Martin Satriano - 2",
+     "texto": "Martin Satriano: 2+ remates",
+     "cuota": 1.53,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,83 por 90' (5-7-5-3-0-3)",
-     "nota": 0.96,
+     "dato": "cumple 5/6 siendo titular · 2,46 por 90' (2-2-3-1-3-3)",
+     "nota": 0.9060000000000001,
      "equipo": "Getafe",
      "lado": "V",
      "partido": "Real Sociedad–Getafe",
@@ -685,18 +566,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/81.png"
     },
     {
-     "sel": "1550234|Away Team Total Cards|Over 1.5",
-     "texto": "AC Milan ve 2 o más tarjetas",
-     "cuota": 1.5,
-     "p": 0.582,
-     "dato": "1,8 tarjetas de media para AC Milan en este cruce",
-     "nota": 0.582,
+     "sel": "1550234|Away Player Shots Total|Over 11.5",
+     "texto": "AC Milan: más de 11,5 remates",
+     "cuota": 1.8,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (7-15-6-12-12-14-19-14)",
+     "nota": 0.7699999999999999,
+     "lado": "V",
      "partido": "Napoli–AC Milan",
      "hora": "2026-12-13T20:45",
      "liga": "Serie A",
      "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/489.png",
-     "solo_todo": true
+     "logo_v": "https://media.api-sports.io/football/teams/489.png"
     },
     {
      "sel": "1570490|Away Player Shots Total|Over 8.5",
@@ -713,54 +594,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 80.73,
-   "prob": 0.111
+   "cuota": 19.59,
+   "prob": 0.242
   },
   {
    "patas": [
-    {
-     "sel": "1552853|Shots.1x2|Home",
-     "texto": "Rennes remata más que el rival",
-     "cuota": 1.5,
-     "p": 0.834,
-     "dato": "17,0 remates de Rennes contra 11,3 del rival",
-     "nota": 0.9597341124759031,
-     "partido": "Rennes–Monaco",
-     "hora": "2026-12-13T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/94.png",
-     "logo_v": "https://media.api-sports.io/football/teams/91.png"
-    },
-    {
-     "sel": "1575248|Player Fouls Committed|Tom Bischof - 1",
-     "texto": "Tom Bischof: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,43 por 90' (1-2-1-1)",
-     "nota": 1.0015999999999998,
-     "equipo": "Bayern München",
-     "lado": "V",
-     "partido": "1899 Hoffenheim–Bayern München",
-     "hora": "2026-12-13T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/157.png"
-    },
-    {
-     "sel": "1557509|Away Player Shots|Joao Gomes - 1",
-     "texto": "Joao Gomes: 1+ remate",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-1-0-1-3-1)",
-     "nota": 0.9000000000000001,
-     "equipo": "Aston Villa",
-     "lado": "V",
-     "partido": "Coventry–Aston Villa",
-     "hora": "2026-12-13T17:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/1346.png",
-     "logo_v": "https://media.api-sports.io/football/teams/66.png"
-    },
     {
      "sel": "1550235|Player Fouls Committed|Radu Dragusin - 1",
      "texto": "Radu Dragusin: comete 1+ falta",
@@ -777,14 +615,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/502.png"
     },
     {
-     "sel": "1570491|Player Fouls Committed|Jon Aramburu - 2",
-     "texto": "Jon Aramburu: comete 2+ faltas",
-     "cuota": 1.4,
+     "sel": "1570491|Away Player Shots|Martin Satriano - 2",
+     "texto": "Martin Satriano: 2+ remates",
+     "cuota": 1.53,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,83 por 90' (5-8-3-4-2-1)",
-     "nota": 0.84,
-     "equipo": "Real Sociedad",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 2,46 por 90' (2-2-3-1-3-3)",
+     "nota": 0.9060000000000001,
+     "equipo": "Getafe",
+     "lado": "V",
      "partido": "Real Sociedad–Getafe",
      "hora": "2026-12-13T18:30",
      "liga": "LaLiga",
@@ -807,12 +645,42 @@
      "logo_v": "https://media.api-sports.io/football/teams/168.png"
     },
     {
+     "sel": "1575255|Player Fouls Committed|Marco Friedl - 1",
+     "texto": "Marco Friedl: comete 1+ falta",
+     "cuota": 1.57,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,83 por 90' (2-1-2-3-2-1)",
+     "nota": 1.0568000000000002,
+     "equipo": "Werder Bremen",
+     "lado": "L",
+     "partido": "Werder Bremen–Bayer Leverkusen",
+     "hora": "2026-12-13T19:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/162.png",
+     "logo_v": "https://media.api-sports.io/football/teams/168.png"
+    },
+    {
      "sel": "1557510|Player Fouls Committed|Matheus Cunha - 1",
      "texto": "Matheus Cunha: comete 1+ falta",
      "cuota": 1.4,
      "p": 0.88,
      "dato": "cumple 6/6 siendo titular · 1,88 por 90' (2-1-4-1-1-1)",
      "nota": 0.976,
+     "equipo": "Manchester United",
+     "lado": "V",
+     "partido": "Crystal Palace–Manchester United",
+     "hora": "2026-12-13T20:00",
+     "liga": "Premier League",
+     "logo_l": "https://media.api-sports.io/football/teams/52.png",
+     "logo_v": "https://media.api-sports.io/football/teams/33.png"
+    },
+    {
+     "sel": "1557510|Player Fouls Committed|Bruno Fernandes - 1",
+     "texto": "Bruno Fernandes: comete 1+ falta",
+     "cuota": 1.5,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 0,83 por 90' (1-1-0-1-1-1)",
+     "nota": 0.9000000000000001,
      "equipo": "Manchester United",
      "lado": "V",
      "partido": "Crystal Palace–Manchester United",
@@ -867,233 +735,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 39.49,
-   "prob": 0.18,
+   "cuota": 31.37,
+   "prob": 0.216,
    "clave": "dia-2026-12-13-a",
    "titulo": "📅 La del domingo · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1575248|Shots.1x2|Away",
-     "texto": "Bayern München remata más que el rival",
-     "cuota": 1.4,
-     "p": 0.724,
-     "dato": "17,6 remates de Bayern München contra 13,7 del rival",
-     "nota": 0.7109840346355104,
-     "partido": "1899 Hoffenheim–Bayern München",
-     "hora": "2026-12-13T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/157.png"
-    },
-    {
-     "sel": "1557509|Away Team Total Cards|Over 1.5",
-     "texto": "Aston Villa ve 2 o más tarjetas",
-     "cuota": 1.57,
-     "p": 0.622,
-     "dato": "2,2 tarjetas de media para Aston Villa en este cruce",
-     "nota": 0.622,
-     "partido": "Coventry–Aston Villa",
-     "hora": "2026-12-13T17:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/1346.png",
-     "logo_v": "https://media.api-sports.io/football/teams/66.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1570491|Away Player Shots|Martin Satriano - 2",
-     "texto": "Martin Satriano: 2+ remates",
-     "cuota": 1.53,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,46 por 90' (2-2-3-1-3-3)",
-     "nota": 0.9060000000000001,
-     "equipo": "Getafe",
-     "lado": "V",
-     "partido": "Real Sociedad–Getafe",
-     "hora": "2026-12-13T18:30",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/548.png",
-     "logo_v": "https://media.api-sports.io/football/teams/546.png"
-    },
-    {
-     "sel": "1575255|Player Fouls Committed|Marco Friedl - 1",
-     "texto": "Marco Friedl: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 1,83 por 90' (2-1-2-3-2-1)",
-     "nota": 1.0568000000000002,
-     "equipo": "Werder Bremen",
-     "lado": "L",
-     "partido": "Werder Bremen–Bayer Leverkusen",
-     "hora": "2026-12-13T19:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/162.png",
-     "logo_v": "https://media.api-sports.io/football/teams/168.png"
-    },
-    {
-     "sel": "1575255|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.4,
-     "p": 0.776,
-     "dato": "más de 2,5 goles en el 83% y el 80% de sus partidos",
-     "nota": 0.7987405029250737,
-     "partido": "Werder Bremen–Bayer Leverkusen",
-     "hora": "2026-12-13T19:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/162.png",
-     "logo_v": "https://media.api-sports.io/football/teams/168.png"
-    },
-    {
-     "sel": "1557510|Player Fouls Committed|Bruno Fernandes - 1",
-     "texto": "Bruno Fernandes: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 0,83 por 90' (1-1-0-1-1-1)",
-     "nota": 0.9000000000000001,
-     "equipo": "Manchester United",
-     "lado": "V",
-     "partido": "Crystal Palace–Manchester United",
-     "hora": "2026-12-13T20:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/52.png",
-     "logo_v": "https://media.api-sports.io/football/teams/33.png"
-    },
-    {
-     "sel": "1550234|Player Fouls Committed|Strahinja Pavlovic - 1",
-     "texto": "Strahinja Pavlovic: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-4-1-2-1-0)",
-     "nota": 0.864,
-     "equipo": "AC Milan",
-     "lado": "V",
-     "partido": "Napoli–AC Milan",
-     "hora": "2026-12-13T20:45",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/489.png"
-    },
-    {
-     "sel": "1552854|Away Player Shots|Igor Paixao - 2",
-     "texto": "Igor Paixao: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,19 por 90' (1-4-3-3-2-5)",
-     "nota": 0.84,
-     "equipo": "Marseille",
-     "lado": "V",
-     "partido": "Lyon–Marseille",
-     "hora": "2026-12-13T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/80.png",
-     "logo_v": "https://media.api-sports.io/football/teams/81.png"
-    },
-    {
-     "sel": "1570490|Player Fouls Committed|Dean Huijsen - 1",
-     "texto": "Dean Huijsen: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,67 por 90' (2-2-3-1-2-0)",
-     "nota": 0.84,
-     "equipo": "Real Madrid",
-     "lado": "L",
-     "partido": "Real Madrid–Osasuna",
-     "hora": "2026-12-13T21:00",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/541.png",
-     "logo_v": "https://media.api-sports.io/football/teams/727.png"
-    }
-   ],
-   "cuota": 31.29,
-   "prob": 0.101,
-   "clave": "dia-2026-12-13-b",
-   "titulo": "📅 La del domingo · B",
-   "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1552853|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Rennes–Monaco)",
-     "cuota": 1.5,
-     "p": 0.663,
-     "dato": "marcan los dos en el 70% y el 82% de sus partidos",
-     "partido": "Rennes–Monaco",
-     "hora": "2026-12-13T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/94.png",
-     "logo_v": "https://media.api-sports.io/football/teams/91.png"
-    },
-    {
-     "sel": "1575248|Both Teams Score|Yes",
-     "texto": "Ambos marcan (1899 Hoffenheim–Bayern München)",
-     "cuota": 1.33,
-     "p": 0.693,
-     "dato": "marcan los dos en el 67% y el 70% de sus partidos",
-     "partido": "1899 Hoffenheim–Bayern München",
-     "hora": "2026-12-13T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/157.png"
-    },
-    {
-     "sel": "1557509|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Coventry–Aston Villa)",
-     "cuota": 1.57,
-     "p": 0.585,
-     "dato": "marcan los dos en el 50% y el 45% de sus partidos",
-     "partido": "Coventry–Aston Villa",
-     "hora": "2026-12-13T17:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/1346.png",
-     "logo_v": "https://media.api-sports.io/football/teams/66.png"
-    },
-    {
-     "sel": "1575255|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Werder Bremen–Bayer Leverkusen)",
-     "cuota": 1.36,
-     "p": 0.676,
-     "dato": "marcan los dos en el 67% y el 50% de sus partidos",
-     "partido": "Werder Bremen–Bayer Leverkusen",
-     "hora": "2026-12-13T19:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/162.png",
-     "logo_v": "https://media.api-sports.io/football/teams/168.png"
-    },
-    {
-     "sel": "1557510|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Crystal Palace–Manchester United)",
-     "cuota": 1.44,
-     "p": 0.647,
-     "dato": "marcan los dos en el 70% y el 60% de sus partidos",
-     "partido": "Crystal Palace–Manchester United",
-     "hora": "2026-12-13T20:00",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/52.png",
-     "logo_v": "https://media.api-sports.io/football/teams/33.png"
-    },
-    {
-     "sel": "1550234|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Napoli–AC Milan)",
-     "cuota": 1.67,
-     "p": 0.565,
-     "dato": "marcan los dos en el 50% y el 60% de sus partidos",
-     "partido": "Napoli–AC Milan",
-     "hora": "2026-12-13T20:45",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/489.png"
-    }
-   ],
-   "cuota": 10.24,
-   "prob": 0.066,
-   "clave": "tema-2026-12-13-btts",
-   "titulo": "⚽⚽ Ambos marcan · domingo",
-   "expl": "Partidos en los que marcan los dos · @10-15",
    "liga": "Varias"
   },
   {
@@ -1102,48 +748,6 @@
    "expl": "Una pata de cada partido del domingo 13 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1552853|Shots.1x2|Home",
-     "texto": "Rennes remata más que el rival",
-     "cuota": 1.5,
-     "p": 0.834,
-     "dato": "17,0 remates de Rennes contra 11,3 del rival",
-     "nota": 0.9597341124759031,
-     "partido": "Rennes–Monaco",
-     "hora": "2026-12-13T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/94.png",
-     "logo_v": "https://media.api-sports.io/football/teams/91.png"
-    },
-    {
-     "sel": "1557509|Away Player Shots|Joao Gomes - 1",
-     "texto": "Joao Gomes: 1+ remate",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,47 por 90' (1-1-0-1-3-1)",
-     "nota": 0.9000000000000001,
-     "equipo": "Aston Villa",
-     "lado": "V",
-     "partido": "Coventry–Aston Villa",
-     "hora": "2026-12-13T17:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/1346.png",
-     "logo_v": "https://media.api-sports.io/football/teams/66.png"
-    },
-    {
-     "sel": "1575248|Both Teams Score|Yes",
-     "texto": "Ambos marcan (1899 Hoffenheim–Bayern München)",
-     "cuota": 1.33,
-     "p": 0.693,
-     "dato": "marcan los dos en el 67% y el 70% de sus partidos",
-     "nota": 0.693,
-     "partido": "1899 Hoffenheim–Bayern München",
-     "hora": "2026-12-13T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/157.png",
-     "solo_todo": true
-    },
     {
      "sel": "1550235|Player Fouls Committed|Radu Dragusin - 1",
      "texto": "Radu Dragusin: comete 1+ falta",
@@ -1160,14 +764,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/502.png"
     },
     {
-     "sel": "1570491|Goalkeeper Saves|Alejandro Remiro - 2",
-     "texto": "Alejandro Remiro: 2+ paradas",
-     "cuota": 1.4,
+     "sel": "1570491|Away Player Shots|Ivan Azon - 2",
+     "texto": "Ivan Azon: 2+ remates",
+     "cuota": 1.73,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,00 por 90' (1-3-3-3-4-4)",
-     "nota": 0.84,
-     "equipo": "Real Sociedad",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 3,79 por 90' (4-1-2-4-2-6)",
+     "nota": 0.9460000000000001,
+     "equipo": "Getafe",
+     "lado": "V",
      "partido": "Real Sociedad–Getafe",
      "hora": "2026-12-13T18:30",
      "liga": "LaLiga",
@@ -1204,21 +808,6 @@
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
     },
     {
-     "sel": "1550234|Away Player Shots|Diego Moreira - 2",
-     "texto": "Diego Moreira: 2+ remates",
-     "cuota": 1.67,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 3,50 por 90' (3-5-3-4-3-2)",
-     "nota": 1.0808,
-     "equipo": "AC Milan",
-     "lado": "V",
-     "partido": "Napoli–AC Milan",
-     "hora": "2026-12-13T20:45",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/489.png"
-    },
-    {
      "sel": "1552854|Away Player Shots|Igor Paixao - 2",
      "texto": "Igor Paixao: 2+ remates",
      "cuota": 1.4,
@@ -1232,6 +821,20 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/80.png",
      "logo_v": "https://media.api-sports.io/football/teams/81.png"
+    },
+    {
+     "sel": "1550234|Away Team Total Cards|Over 1.5",
+     "texto": "AC Milan ve 2 o más tarjetas",
+     "cuota": 1.5,
+     "p": 0.582,
+     "dato": "1,8 tarjetas de media para AC Milan en este cruce",
+     "nota": 0.582,
+     "partido": "Napoli–AC Milan",
+     "hora": "2026-12-13T20:45",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/492.png",
+     "logo_v": "https://media.api-sports.io/football/teams/489.png",
+     "solo_todo": true
     },
     {
      "sel": "1570490|Away Player Shots Total|Over 7.5",
@@ -1248,8 +851,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 51.79,
-   "prob": 0.112
+   "cuota": 19.21,
+   "prob": 0.16
   },
   {
    "clave": "todo-2026-12-13-3",
@@ -1257,49 +860,6 @@
    "expl": "Una pata de cada partido del domingo 13 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1552853|Shots.1x2|Home",
-     "texto": "Rennes remata más que el rival",
-     "cuota": 1.5,
-     "p": 0.834,
-     "dato": "17,0 remates de Rennes contra 11,3 del rival",
-     "nota": 0.9597341124759031,
-     "partido": "Rennes–Monaco",
-     "hora": "2026-12-13T17:15",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/94.png",
-     "logo_v": "https://media.api-sports.io/football/teams/91.png"
-    },
-    {
-     "sel": "1575248|Player Fouls Committed|Tom Bischof - 1",
-     "texto": "Tom Bischof: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,43 por 90' (1-2-1-1)",
-     "nota": 1.0015999999999998,
-     "equipo": "Bayern München",
-     "lado": "V",
-     "partido": "1899 Hoffenheim–Bayern München",
-     "hora": "2026-12-13T17:30",
-     "liga": "Bundesliga",
-     "logo_l": "https://media.api-sports.io/football/teams/167.png",
-     "logo_v": "https://media.api-sports.io/football/teams/157.png"
-    },
-    {
-     "sel": "1557509|Away Player Shots|Alysson Edward - 2",
-     "texto": "Alysson Edward: 2+ remates",
-     "cuota": 1.67,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,68 por 90' (3-1-3-2-2)",
-     "nota": 0.8684642857142858,
-     "equipo": "Aston Villa",
-     "lado": "V",
-     "partido": "Coventry–Aston Villa",
-     "hora": "2026-12-13T17:30",
-     "liga": "Premier League",
-     "logo_l": "https://media.api-sports.io/football/teams/1346.png",
-     "logo_v": "https://media.api-sports.io/football/teams/66.png"
-    },
     {
      "sel": "1550235|Player Fouls Committed|Radu Dragusin - 1",
      "texto": "Radu Dragusin: comete 1+ falta",
@@ -1316,12 +876,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/502.png"
     },
     {
-     "sel": "1570491|Away Corners Over/Under|Over 3.5",
-     "texto": "Getafe: más de 3,5 córners",
+     "sel": "1570491|Goalkeeper Saves|David Soria - 3",
+     "texto": "David Soria: 3+ paradas",
      "cuota": 1.8,
-     "p": 0.69,
-     "dato": "Getafe saca 4,5 córners y el rival concede 4,9",
-     "nota": 0.7516012091033646,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 3,83 por 90' (5-7-5-3-0-3)",
+     "nota": 0.96,
+     "equipo": "Getafe",
+     "lado": "V",
      "partido": "Real Sociedad–Getafe",
      "hora": "2026-12-13T18:30",
      "liga": "LaLiga",
@@ -1359,6 +921,21 @@
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
     },
     {
+     "sel": "1550234|Away Player Shots|Diego Moreira - 2",
+     "texto": "Diego Moreira: 2+ remates",
+     "cuota": 1.67,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 3,50 por 90' (3-5-3-4-3-2)",
+     "nota": 1.0808,
+     "equipo": "AC Milan",
+     "lado": "V",
+     "partido": "Napoli–AC Milan",
+     "hora": "2026-12-13T20:45",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/492.png",
+     "logo_v": "https://media.api-sports.io/football/teams/489.png"
+    },
+    {
      "sel": "1552854|Away Player Shots Total|Over 11.5",
      "texto": "Marseille: más de 11,5 remates",
      "cuota": 1.8,
@@ -1371,20 +948,6 @@
      "liga": "Ligue 1",
      "logo_l": "https://media.api-sports.io/football/teams/80.png",
      "logo_v": "https://media.api-sports.io/football/teams/81.png"
-    },
-    {
-     "sel": "1550234|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Napoli–AC Milan)",
-     "cuota": 1.67,
-     "p": 0.565,
-     "dato": "marcan los dos en el 50% y el 60% de sus partidos",
-     "nota": 0.565,
-     "partido": "Napoli–AC Milan",
-     "hora": "2026-12-13T20:45",
-     "liga": "Serie A",
-     "logo_l": "https://media.api-sports.io/football/teams/492.png",
-     "logo_v": "https://media.api-sports.io/football/teams/489.png",
-     "solo_todo": true
     },
     {
      "sel": "1570490|Away Player Shots|Raul Moro - 1",
@@ -1402,8 +965,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 89.17,
-   "prob": 0.083
+   "cuota": 24.72,
+   "prob": 0.269
   }
  ],
  "otras_ligas": false,

@@ -28105,12 +28105,6 @@
    },
    {
     "equipo": 546,
-    "jugador": "A. Abqar",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 546,
     "jugador": "S. Boselli",
     "tipo": "Missing Fixture",
     "motivo": "Red Card"
@@ -28141,9 +28135,9 @@
    },
    {
     "equipo": 546,
-    "jugador": "R. Terrats",
+    "jugador": "O. Mangala",
     "tipo": "Missing Fixture",
-    "motivo": "Yellow Cards"
+    "motivo": "Muscle Injury"
    },
    {
     "equipo": 546,
@@ -28811,7 +28805,7 @@
   "1575564": [],
   "1576559": []
  },
- "ultima": "2026-12-13T16:34:32.076816+01:00",
+ "ultima": "2026-12-13T17:04:52.150518+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
