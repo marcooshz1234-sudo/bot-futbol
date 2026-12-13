@@ -5537,14 +5537,14 @@
   },
   "2026-12-13": {
     "dia": "2026-12-13",
-    "total": 5,
+    "total": 6,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 5,
+      "pendiente": 6,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -5576,13 +5576,19 @@
         "titulo": "🐶 LA DE LOS TAPADOS 🐶",
         "estado": "pendiente",
         "cuota": 8.06
+      },
+      {
+        "id": "2026-12-13-loca-th-0500-x500",
+        "titulo": "🤑💸 COMBI x93,64 🤑💸",
+        "estado": "pendiente",
+        "cuota": 93.64
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 23
+      "total": 30
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,67 · pendiente\n⏳ 🤑💸 COMBI x30,37 🤑💸 · 30,37 · pendiente\n⏳ ⏰ TODO A LAS 15:00 ⏰ · 6,80 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 8,06 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 0 DE 0 EN VERDE 📊\n\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,67 · pendiente\n⏳ 🤑💸 COMBI x30,37 🤑💸 · 30,37 · pendiente\n⏳ ⏰ TODO A LAS 15:00 ⏰ · 6,80 · pendiente\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 8,06 · pendiente\n⏳ 🤑💸 COMBI x93,64 🤑💸 · 93,64 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 6 sin resolver"
   }
 }

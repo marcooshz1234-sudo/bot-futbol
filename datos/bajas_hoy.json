@@ -27359,12 +27359,6 @@
    },
    {
     "equipo": 530,
-    "jugador": "C. Romero",
-    "tipo": "Missing Fixture",
-    "motivo": "Personal Reasons"
-   },
-   {
-    "equipo": 530,
     "jugador": "A. Sorloth",
     "tipo": "Missing Fixture",
     "motivo": "Calf Injury"
@@ -27384,12 +27378,6 @@
    {
     "equipo": 532,
     "jugador": "D. Lopez",
-    "tipo": "Missing Fixture",
-    "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 532,
-    "jugador": "K. van Oevelen",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    },
@@ -27830,21 +27818,15 @@
    },
    {
     "equipo": 531,
+    "jugador": "B. Gerenabarrena",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Cards"
+   },
+   {
+    "equipo": 531,
     "jugador": "G. Guruzeta",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
-   },
-   {
-    "equipo": 531,
-    "jugador": "M. Sannadi",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 531,
-    "jugador": "D. Vivian",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
    }
   ],
   "1575565": [],
@@ -27952,6 +27934,12 @@
    {
     "equipo": 91,
     "jugador": "A. Golovin",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury"
+   },
+   {
+    "equipo": 91,
+    "jugador": "Vanderson",
     "tipo": "Missing Fixture",
     "motivo": "Calf Injury"
    }
@@ -28586,7 +28574,7 @@
   ],
   "1575567": []
  },
- "ultima": "2026-12-13T04:28:56.539390+01:00",
+ "ultima": "2026-12-13T05:03:01.705696+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
