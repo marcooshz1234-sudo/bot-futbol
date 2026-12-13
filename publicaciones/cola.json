@@ -9086,33 +9086,6 @@
     "caducada": true
   },
   {
-    "id": "2026-12-13-pick-claude-quansah",
-    "fecha": "2026-12-13T18:15",
-    "texto": "Con la alineación confirmada ✅\n\n🇩🇪 Werder Bremen – Bayer Leverkusen · 19:30\n\n🍀 Jarell Quansah (Leverkusen): 1 o más tiros @1,67\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
-    "sel": [
-      "1575255|Away Player Shots|Jarell Quansah - 1"
-    ],
-    "cuotas": [
-      1.67
-    ],
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
-    "prob_estimada": 0.86,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
-  },
-  {
     "id": "2026-12-13-combi-tip-1",
     "fecha": "2026-12-13T14:38",
     "texto": "Combinada para hoy, con cabeza ⚽\n\n🍀 Más de 2,5 goles en Espanyol (fem.)–Sevilla (fem.) @1,33\n🍀 Bayern München o empate @1,30\n\n📈 Cuota @1,73",
@@ -9273,6 +9246,33 @@
     }
   },
   {
+    "id": "2026-12-13-pick-claude-quansah",
+    "fecha": "2026-12-13T18:15",
+    "texto": "Con la alineación confirmada ✅\n\n🇩🇪 Werder Bremen – Bayer Leverkusen · 19:30\n\n🍀 Jarell Quansah (Leverkusen): 1 o más tiros @1,67\n🧠 Stake 4/10\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1575255|Away Player Shots|Jarell Quansah - 1"
+    ],
+    "cuotas": [
+      1.67
+    ],
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "nota": "11/12 21:42 Marcos: «sí» al reajuste (variedad, máx 2 por tipo, 4-5 al día)",
+    "prob_estimada": 0.86,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
     "id": "2026-12-13-pick-claude-madrid-ambas",
     "fecha": "2026-12-13T18:35",
     "texto": "Pick para el partido de las 21:00 ⚪\n\n🇪🇸 Real Madrid – Osasuna · 21:00\n➡️ Real Madrid marca en las dos partes @1,50\n\n🧠 Stake 3/10\n🔞 Juega con cabeza",
@@ -9290,6 +9290,12 @@
     "fuera_ok": true,
     "prob_estimada": 0.55,
     "nota": "13/12 18:35 Marcos: «mete la de marca en ambas partes» (captura bet365 @1,50, sin el dinero) · 18:36 «súbela a todos lados»",
-    "facebook": "texto"
+    "facebook": "texto",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "enviado": "2026-12-13T18:36",
+    "mensaje_id": 856
   }
 ]
