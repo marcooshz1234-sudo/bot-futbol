@@ -27288,19 +27288,7 @@
    },
    {
     "equipo": 487,
-    "jugador": "A. Marusic",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 487,
     "jugador": "J. Sutalo",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury"
-   },
-   {
-    "equipo": 487,
-    "jugador": "N. Tavares",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
    },
@@ -28213,6 +28201,12 @@
    },
    {
     "equipo": 162,
+    "jugador": "N. Stark",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness"
+   },
+   {
+    "equipo": 162,
     "jugador": "K. Topp",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
@@ -28574,7 +28568,7 @@
   ],
   "1575567": []
  },
- "ultima": "2026-12-13T06:40:03.743659+01:00",
+ "ultima": "2026-12-13T07:11:09.818212+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
