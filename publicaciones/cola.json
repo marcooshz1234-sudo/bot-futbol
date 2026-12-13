@@ -9188,5 +9188,29 @@
       "threads": "18148049893610741",
       "threads_enlace": "18104415074089185"
     }
+  },
+  {
+    "id": "2026-12-13-pick-claude-doble-marcan",
+    "fecha": "2026-12-13T17:36",
+    "texto": "Doble del día, dos que vemos muy claros 🍀\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Crystal Palace – Manchester United · 20:00\n➡️ Crystal Palace marca @1,22\n\n🇮🇹 Napoli – AC Milan · 20:45\n➡️ AC Milan marca @1,30\n\n🍀 Cuota total @1,59\n🧠 Stake 3/10\n\n🔞 Juega con cabeza",
+    "sel": [
+      "1557510|Total - Home|Over 0.5",
+      "1550234|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.22,
+      1.3
+    ],
+    "foto": "publicaciones/media/2026-12-13-pick-claude-doble-marcan.jpg",
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "pedida": true,
+    "forzar": true,
+    "prob_estimada": 0.8,
+    "nota": "13/12 17:35 Marcos: «súbelo» (captura de bet365 sin el dinero)"
   }
 ]
