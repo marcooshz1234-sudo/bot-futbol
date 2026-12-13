@@ -1487,21 +1487,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47863",
-   "fecha": "2026-12-06T14:24",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-06T14:28",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47863.jpg"
-  },
-  {
-   "id": "-1001468963672/47864",
-   "fecha": "2026-12-06T14:25",
-   "texto": "⚠️ ¡Podéis seguir entrando!: \nEmpieza en breves. \n🛍️: https://tipsterperez.tipsterpage.com/3hNRZVVs",
-   "foto": false,
-   "visto": "2026-12-06T14:28"
-  },
-  {
    "id": "-1001468963672/47865",
    "fecha": "2026-12-06T15:21",
    "texto": "",
@@ -2976,6 +2961,21 @@
    "foto": true,
    "visto": "2026-12-13T14:36",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48073.jpg"
+  },
+  {
+   "id": "-1001468963672/48075",
+   "fecha": "2026-12-13T14:37",
+   "texto": "✅ Más 1.5 goles \nPendiente Atlético",
+   "foto": false,
+   "visto": "2026-12-13T14:47"
+  },
+  {
+   "id": "-1001468963672/48074",
+   "fecha": "2026-12-13T14:37",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-13T14:47",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48074.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -5323,13 +5323,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/102099",
-   "fecha": "2026-12-10T14:26",
-   "texto": "🧷🔥 ¡SE VIENE GRUPO PREMIUM EUROPA CON COMBINADA CUOTA 5 Y CUOTON @20! \n\nTenemos la mejor apuesta de la jornada sin duda alguna. Estamos preparando el argumento para que veáis el porqué entramos tan fuerte aquí. Por supuesto hablamos de la mejor jornada de toda la semana y el mercado nos ofrece una altisima rentabilidad. Desde ya os quiero a todos muy atentos al canal, ya visteis ayer que volvimos a ganar en nuestros grupos privados. \n\n🚩  CUOTON MAXBET!\n🚩 INCLUYE DOBLE COMBINADA!\n🚩 PLAZAS LIMITADAS\n\nTodos muy atentos a este canal, las plazas serán limitadas.",
-   "foto": false,
-   "visto": "2026-12-10T14:30"
-  },
-  {
    "id": "-1001550157115/102101",
    "fecha": "2026-12-10T14:35",
    "texto": "",
@@ -6810,6 +6803,13 @@
    "foto": true,
    "visto": "2026-12-13T14:36",
    "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102299.jpg"
+  },
+  {
+   "id": "-1001550157115/102301",
+   "fecha": "2026-12-13T14:36",
+   "texto": "💣🔥 INCLUYE COMBINADA PREMIUM! Dentro de GOLDEN BET CLUB encontrarás nuestra combinada premium trabajada con máxima precisión, seleccionando únicamente mercados con valor real y cuotas muy potentes. Cada selección tiene detrás análisis, contexto y una estrategia clara para buscar el máximo rendimiento posible.\n\nLas mejores jornadas se aprovechan con las mejores combinadas. 🚀",
+   "foto": false,
+   "visto": "2026-12-13T14:47"
   }
  ],
  "MisterBasquet 🏀": [
@@ -28090,13 +28090,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11369",
-   "fecha": "2026-12-03T23:08",
-   "texto": "TIENEN 2 HORAS PARA DEJAR UN🔥⬆️",
-   "foto": false,
-   "visto": "2026-12-03T23:16"
-  },
-  {
    "id": "-1002685171001/11370",
    "fecha": "2026-12-03T23:59",
    "texto": "NO LLEGAMOS👀🤷🏻‍♂️",
@@ -29569,6 +29562,14 @@
    "texto": "👀",
    "foto": false,
    "visto": "2026-12-13T14:24"
+  },
+  {
+   "id": "-1002685171001/11577",
+   "fecha": "2026-12-13T14:46",
+   "texto": "➡️ARSENAL GANARÁ CUALQUIER MITAD\n\n➡️BRIGHTON GANARÁ CUALQUIER MITAD\n\n📊CUOTA 1.86\n\n*🔞 JUEGO RESPONSABLE*",
+   "foto": true,
+   "visto": "2026-12-13T14:47",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11577.jpg"
   }
  ]
 }
