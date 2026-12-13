@@ -12037,13 +12037,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16930",
-   "fecha": "2026-12-07T20:26",
-   "texto": "TEMPORADA ACTUAL = 13/14 ✅",
-   "foto": false,
-   "visto": "2026-12-07T21:20"
-  },
-  {
    "id": "-1001393609245/16932",
    "fecha": "2026-12-07T20:30",
    "texto": "SEVILLA VS MÁLAGA 🇪🇸🇪🇸",
@@ -13523,6 +13516,13 @@
    "foto": true,
    "visto": "2026-12-13T16:12",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17133.jpg"
+  },
+  {
+   "id": "-1001393609245/17135",
+   "fecha": "2026-12-13T16:13",
+   "texto": "ÚLTIMAS EDICIONES 139/148 ✅",
+   "foto": false,
+   "visto": "2026-12-13T16:22"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
