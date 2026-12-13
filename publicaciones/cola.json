@@ -8900,5 +8900,35 @@
     "errores_redes": {
       "instagram": "caducado: no salió a tiempo"
     }
+  },
+  {
+    "id": "2026-12-13-casi-auto-2026-12-12-loca-th-0300-x50",
+    "fecha": "2026-12-13T01:21",
+    "texto": "😱 SE NOS ESCAPÓ POR UNA 😱\n\n💎 Combi x44,17 · 7 de 8 ✅\n❌ Solo falló: Gana el Stade Brestois 29\n\n🔥 La próxima entra. ¿Os subís? 👇",
+    "foto": null,
+    "origen": "bot",
+    "directo": true,
+    "resultado": "casi",
+    "casi_de": "2026-12-12-loca-th-0300-x50",
+    "requiere_ok": true,
+    "solo_en": [
+      "threads"
+    ]
+  },
+  {
+    "id": "2026-12-13-verde-auto-2026-12-12-pick-claude-frankfurt",
+    "fecha": "2026-12-13T01:21",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Eintracht Frankfurt o empate\n\n📈 Cuota @1,40",
+    "foto": "publicaciones/media/2026-12-13-verde-auto-2026-12-12-pick-claude-frankfurt.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-12-pick-claude-frankfurt",
+    "solo_en": [
+      "telegram"
+    ],
+    "enviado": "2026-12-13T01:21",
+    "mensaje_id": 847
   }
 ]
