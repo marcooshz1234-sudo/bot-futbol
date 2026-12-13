@@ -1,7 +1,7 @@
 # Bayer Leverkusen – Eintracht Frankfurt
 **Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · BayArena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
 _Actualizadas: 12/12 20:15_
@@ -54,53 +54,53 @@ _Actualizadas: 12/12 20:15_
 ## Estadísticas de equipo
 | | Bayer Leverkusen (total) | Bayer Leverkusen en casa | Eintracht Frankfurt (total) | Eintracht Frankfurt fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 11 | 15 | 8 |
-| Forma (últimos 5) | VVDVV | VVDVD | VVEVE | EEVDD |
-| Balance | 15V 1E 5D | 8V 0E 3D | 8V 4E 3D | 3V 3E 2D |
-| Goles a favor / partido | 2,67 | 2,91 | 2,60 | 3,00 |
-| Goles en contra / partido | 1,29 | 1,27 | 1,73 | 2,00 |
-| Goles a favor 1ª parte | 1,05 | 0,91 | 1,53 | 2,00 |
-| Goles a favor 2ª parte | 1,62 | 2,00 | 1,07 | 1,00 |
-| Goles en contra 1ª parte | 0,62 | 0,73 | 0,67 | 0,88 |
-| Goles en contra 2ª parte | 0,67 | 0,55 | 1,07 | 1,12 |
-| Más de 1,5 goles | 95% | 91% | 80% | 88% |
-| Más de 2,5 goles | 76% | 73% | 80% | 88% |
-| Más de 3,5 goles | 57% | 64% | 73% | 88% |
-| Ambos marcan | 48% | 45% | 67% | 62% |
-| Portería a cero | 43% | 45% | 20% | 12% |
-| Se queda sin marcar | 10% | 9% | 13% | 25% |
-| xG a favor | 2,48 | 2,56 | 1,90 | 1,52 |
-| xG en contra | 1,29 | 1,13 | 2,00 | 2,46 |
-| Tiros / partido | 19,8 | 19,7 | 15,9 | 13,9 |
-| Tiros a puerta / partido | 7,0 | 7,3 | 5,9 | 5,0 |
-| Tiros recibidos | 11,3 | 10,3 | 16,1 | 17,1 |
-| Tiros a puerta recibidos | 3,8 | 3,5 | 5,6 | 6,3 |
-| Posesión media % | 60 | 59 | 50 | 49 |
-| Córners a favor | 7,8 | 9,6 | 5,9 | 4,4 |
-| Córners en contra | 3,7 | 3,6 | 5,1 | 5,4 |
-| Córners a favor 1ª parte | 3,5 | 4,3 | 3,1 | 2,9 |
-| Córners a favor 2ª parte | 4,3 | 5,3 | 2,7 | 1,6 |
-| Córners totales del partido | 11,5 | 13,3 | 10,9 | 9,9 |
-| Córners totales 1ª parte | 5,6 | 6,1 | 5,6 | 5,0 |
-| Córners totales 2ª parte | 5,8 | 6,9 | 5,4 | 4,9 |
-| Más de 8,5 córners | 57% | 73% | 71% | 57% |
-| Más de 9,5 córners | 52% | 73% | 57% | 29% |
-| Más de 10,5 córners | 52% | 73% | 50% | 29% |
-| Faltas cometidas | 11,2 | 11,1 | 11,5 | 11,6 |
-| Faltas recibidas | 10,5 | 9,7 | 11,4 | 11,6 |
-| Amarillas propias | 2,0 | 1,9 | 2,1 | 2,4 |
-| Amarillas del rival | 2,0 | 1,5 | 1,6 | 1,1 |
-| Rojas / partido | 0,05 | 0,09 | 0,07 | 0,14 |
+| Partidos analizados | 21 | 11 | 16 | 9 |
+| Forma (últimos 5) | VVDVV | VVDVD | EVVEV | EEEVD |
+| Balance | 15V 1E 5D | 8V 0E 3D | 8V 5E 3D | 3V 4E 2D |
+| Goles a favor / partido | 2,67 | 2,91 | 2,56 | 2,89 |
+| Goles en contra / partido | 1,29 | 1,27 | 1,75 | 2,00 |
+| Goles a favor 1ª parte | 1,05 | 0,91 | 1,50 | 1,89 |
+| Goles a favor 2ª parte | 1,62 | 2,00 | 1,06 | 1,00 |
+| Goles en contra 1ª parte | 0,62 | 0,73 | 0,69 | 0,89 |
+| Goles en contra 2ª parte | 0,67 | 0,55 | 1,06 | 1,11 |
+| Más de 1,5 goles | 95% | 91% | 81% | 89% |
+| Más de 2,5 goles | 76% | 73% | 81% | 89% |
+| Más de 3,5 goles | 57% | 64% | 75% | 89% |
+| Ambos marcan | 48% | 45% | 69% | 67% |
+| Portería a cero | 43% | 45% | 19% | 11% |
+| Se queda sin marcar | 10% | 9% | 12% | 22% |
+| xG a favor | 2,48 | 2,56 | 1,93 | 1,61 |
+| xG en contra | 1,29 | 1,13 | 1,94 | 2,29 |
+| Tiros / partido | 19,8 | 19,7 | 16,4 | 15,0 |
+| Tiros a puerta / partido | 7,0 | 7,3 | 5,9 | 5,2 |
+| Tiros recibidos | 11,3 | 10,3 | 16,2 | 17,2 |
+| Tiros a puerta recibidos | 3,8 | 3,5 | 5,5 | 6,0 |
+| Posesión media % | 60 | 59 | 51 | 52 |
+| Córners a favor | 7,8 | 9,6 | 6,3 | 5,4 |
+| Córners en contra | 3,7 | 3,6 | 4,9 | 5,0 |
+| Córners a favor 1ª parte | 3,5 | 4,3 | 3,3 | 3,2 |
+| Córners a favor 2ª parte | 4,3 | 5,3 | 2,9 | 2,1 |
+| Córners totales del partido | 11,5 | 13,3 | 11,1 | 10,4 |
+| Córners totales 1ª parte | 5,6 | 6,1 | 5,7 | 5,4 |
+| Córners totales 2ª parte | 5,8 | 6,9 | 5,4 | 5,0 |
+| Más de 8,5 córners | 57% | 73% | 73% | 62% |
+| Más de 9,5 córners | 52% | 73% | 60% | 38% |
+| Más de 10,5 córners | 52% | 73% | 53% | 38% |
+| Faltas cometidas | 11,2 | 11,1 | 11,2 | 11,0 |
+| Faltas recibidas | 10,5 | 9,7 | 11,3 | 11,4 |
+| Amarillas propias | 2,0 | 1,9 | 2,3 | 2,8 |
+| Amarillas del rival | 2,0 | 1,5 | 1,8 | 1,6 |
+| Rojas / partido | 0,05 | 0,09 | 0,07 | 0,12 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Bayer Leverkusen | Recibe Bayer Leverkusen | Tarjetas Bayer Leverkusen | Goles Eintracht Frankfurt | Recibe Eintracht Frankfurt | Tarjetas Eintracht Frankfurt |
 |---|---|---|---|---|---|---|
-| 1-15' | 7 | 7 | 3 | 9 | 4 | 5 |
+| 1-15' | 7 | 7 | 3 | 9 | 5 | 5 |
 | 16-30' | 7 | 2 | 4 | 5 | 1 | 2 |
-| 31-45' | 8 | 4 | 5 | 9 | 5 | 5 |
+| 31-45' | 8 | 4 | 5 | 10 | 5 | 7 |
 | 46-60' | 10 | 4 | 9 | 3 | 6 | 3 |
-| 61-75' | 7 | 2 | 7 | 7 | 2 | 7 |
-| 76-90' | 17 | 8 | 17 | 6 | 8 | 12 |
+| 61-75' | 7 | 2 | 7 | 7 | 3 | 7 |
+| 76-90' | 17 | 8 | 17 | 7 | 8 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -152,33 +152,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Eintracht Frankfurt
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Bundesliga | Borussia Mönchengladbach 2-2 Eintracht Frankfurt | fuera | 12-2 | 23 (7) - 18 (4) | 5-5 |
 | 2026-12-05 | Bundesliga | Eintracht Frankfurt 2-1 Werder Bremen | casa | 13-1 | 27 (4) - 12 (4) | 1-3 |
 | 2026-12-02 | DFB-Pokal | Eintracht Frankfurt 5-2 Borussia Dortmund | casa | 4-9 | 16 (9) - 17 (6) | 2-0 |
 | 2026-11-28 | Bundesliga | VfB Stuttgart 2-2 Eintracht Frankfurt | fuera | 8-6 | 20 (7) - 19 (5) | 1-4 |
 | 2026-11-21 | Bundesliga | Eintracht Frankfurt 1-0 1899 Hoffenheim | casa | 9-5 | 21 (6) - 16 (4) | 2-2 |
 | 2026-11-07 | Bundesliga | SC Paderborn 07 2-2 Eintracht Frankfurt | fuera | 6-2 | 16 (3) - 11 (3) | 1-1 |
-| 2026-11-01 | Bundesliga | Eintracht Frankfurt 3-1 Hamburger SV | casa | 6-6 | 15 (10) - 12 (3) | 2-4 |
 
 ## Jugadores de Eintracht Frankfurt
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| N. Atubolu | G | 14 | 1260 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
-| R. Onyedika | M | 14 | 1255 | 1 | 0 | 9 | 0,6 | 4 | 0,3 | 21 | 7 | 0,5 | 5 | 0 |
+| N. Atubolu | G | 15 | 1350 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
+| R. Onyedika | M | 15 | 1329 | 1 | 0 | 10 | 0,7 | 4 | 0,3 | 23 | 7 | 0,5 | 5 | 0 |
+| J. Burkardt | F | 15 | 1189 | 8 | 4 | 34 | 2,3 | 16 | 1,1 | 13 | 17 | 1,1 | 1 | 0 |
+| L. Brassier | D | 13 | 1170 | 0 | 0 | 13 | 1,0 | 3 | 0,2 | 8 | 8 | 0,6 | 2 | 0 |
 | R. Koch | D | 14 | 1158 | 1 | 2 | 11 | 0,8 | 6 | 0,4 | 13 | 5 | 0,4 | 2 | 0 |
-| J. Burkardt | F | 14 | 1099 | 8 | 4 | 31 | 2,2 | 15 | 1,1 | 13 | 17 | 1,2 | 1 | 0 |
-| L. Brassier | D | 12 | 1080 | 0 | 0 | 10 | 0,8 | 2 | 0,2 | 8 | 8 | 0,7 | 1 | 0 |
-| Elias Baum | D | 13 | 975 | 0 | 1 | 9 | 0,7 | 2 | 0,2 | 13 | 14 | 1,1 | 2 | 1 |
-| Y. Ebnoutalib | F | 14 | 937 | 11 | 2 | 35 | 2,5 | 18 | 1,3 | 7 | 12 | 0,9 | 1 | 0 |
-| F. Chaïbi | M | 12 | 931 | 2 | 2 | 31 | 2,6 | 15 | 1,2 | 4 | 5 | 0,4 | 1 | 0 |
-| R. Dōan | M | 11 | 899 | 0 | 1 | 14 | 1,3 | 3 | 0,3 | 9 | 23 | 2,1 | 0 | 0 |
-| C. Uzun | M | 11 | 780 | 2 | 3 | 21 | 1,9 | 8 | 0,7 | 5 | 17 | 1,5 | 1 | 0 |
+| Elias Baum | D | 14 | 1065 | 0 | 1 | 9 | 0,6 | 2 | 0,1 | 13 | 16 | 1,1 | 2 | 1 |
+| Y. Ebnoutalib | F | 15 | 1027 | 12 | 2 | 37 | 2,5 | 19 | 1,3 | 7 | 12 | 0,8 | 2 | 0 |
+| F. Chaïbi | M | 13 | 1005 | 2 | 2 | 32 | 2,5 | 16 | 1,2 | 4 | 7 | 0,5 | 2 | 0 |
+| R. Dōan | M | 12 | 915 | 0 | 1 | 14 | 1,2 | 3 | 0,2 | 9 | 24 | 2,0 | 0 | 0 |
+| C. Uzun | M | 12 | 870 | 2 | 4 | 23 | 1,9 | 10 | 0,8 | 6 | 19 | 1,6 | 1 | 0 |
+| N. Aséko Nkili | M | 13 | 689 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 14 | 7 | 0,5 | 1 | 0 |
+| A. Knauff | D | 11 | 684 | 1 | 2 | 12 | 1,1 | 5 | 0,5 | 11 | 9 | 0,8 | 2 | 0 |
 | K. Kosugi | D | 9 | 670 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 9 | 15 | 1,7 | 1 | 0 |
-| N. Aséko Nkili | M | 12 | 599 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 10 | 7 | 0,6 | 0 | 0 |
-| A. Knauff | D | 10 | 594 | 1 | 2 | 10 | 1,0 | 5 | 0,5 | 11 | 6 | 0,6 | 1 | 0 |
+| J. Maluze | D | 5 | 417 | 1 | 1 | 3 | 0,6 | 1 | 0,2 | 5 | 1 | 0,2 | 2 | 0 |
 | M. Götze | M | 11 | 405 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 11 | 4 | 0,4 | 3 | 0 |
 | N. Collins | D | 7 | 382 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 9 | 0 | 0,0 | 3 | 0 |
-| J. Maluze | D | 4 | 327 | 0 | 1 | 2 | 0,5 | 0 | 0,0 | 5 | 1 | 0,2 | 2 | 0 |
 | A. Amaimouni | F | 8 | 205 | 0 | 0 | 7 | 0,9 | 2 | 0,2 | 4 | 7 | 0,9 | 1 | 0 |
 | O. HÃ¸jlund | M | 5 | 146 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 2 | 2 | 0,4 | 1 | 0 |
-| N. Ilicevic | M | 4 | 40 | 0 | 0 | 2 | 0,5 | 1 | 0,2 | 2 | 1 | 0,2 | 0 | 0 |
+| N. Ilicevic | M | 5 | 56 | 0 | 0 | 2 | 0,4 | 1 | 0,2 | 2 | 1 | 0,2 | 0 | 0 |
 | L. Arrhov | M | 5 | 40 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 1 | 0,2 | 0 | 0 |

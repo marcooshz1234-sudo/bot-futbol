@@ -17707,7 +17707,8 @@
   "movimiento": -0.044,
   "ventaja": 0.029,
   "prob_aprendida": 0.658,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-1"
  },
  "1550224|Shots.1x2|Away": {
   "partido_id": 1550224,
@@ -17798,7 +17799,8 @@
   "movimiento": 0.032,
   "ventaja": 0.283,
   "prob_aprendida": 0.667,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-6"
  },
  "1570488|Both Teams Score|Yes": {
   "partido_id": 1570488,
@@ -17981,7 +17983,8 @@
   "movimiento": -0.085,
   "ventaja": 0.135,
   "prob_aprendida": 0.536,
-  "acierto": null
+  "acierto": false,
+  "marcador": "2-2"
  },
  "1575249|Away Corners Over/Under|Over 4.5": {
   "partido_id": 1575249,
@@ -18003,7 +18006,8 @@
   "movimiento": -0.035,
   "ventaja": 0.201,
   "prob_aprendida": 0.485,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-2"
  },
  "1570490|Total - Away|Over 0.5": {
   "partido_id": 1570490,
@@ -18229,7 +18233,8 @@
   "movimiento": null,
   "ventaja": 0.251,
   "prob_aprendida": 0.486,
-  "acierto": null
+  "acierto": true,
+  "marcador": "0-1"
  },
  "1635749|Total Corners (1st Half)|Over 4.5": {
   "partido_id": 1635749,
@@ -18525,7 +18530,8 @@
   "movimiento": 0.111,
   "ventaja": 0.244,
   "prob_aprendida": 0.592,
-  "acierto": null
+  "acierto": false,
+  "marcador": "0-6"
  },
  "1557513|Home Team Total Cards|Over 1.5": {
   "partido_id": 1557513,
@@ -18685,7 +18691,8 @@
   "movimiento": 0.04,
   "ventaja": 0.194,
   "prob_aprendida": 0.604,
-  "acierto": null
+  "acierto": false,
+  "marcador": "4-0"
  },
  "1563328|Home Team Total Cards|Over 1.5": {
   "partido_id": 1563328,
@@ -18908,10 +18915,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": -0.006,
+  "valor_mercado": 0.0,
   "movimiento": 0.029,
   "ventaja": 0.129,
-  "prob_aprendida": 0.646,
+  "prob_aprendida": 0.634,
   "acierto": null
  },
  "1565330|Away Corners Over/Under|Over 3.5": {
@@ -18955,7 +18962,7 @@
   "valor_mercado": null,
   "movimiento": null,
   "ventaja": 0.069,
-  "prob_aprendida": 0.541,
+  "prob_aprendida": 0.549,
   "acierto": null
  },
  "1563327|Match Winner|Away": {
@@ -18968,16 +18975,16 @@
   "opcion": "Away",
   "tipo": "resultado",
   "texto": "Gana el Norwich",
-  "cuota": 2.05,
+  "cuota": 2.1,
   "frecuencia": 0.6,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
   "valor_mercado": 0.0,
-  "movimiento": 0.079,
-  "ventaja": 0.112,
-  "prob_aprendida": 0.51,
+  "movimiento": 0.105,
+  "ventaja": 0.124,
+  "prob_aprendida": 0.501,
   "acierto": null
  },
  "1608402|Match Winner|Home": {
@@ -18999,7 +19006,7 @@
   "valor_mercado": -0.012,
   "movimiento": null,
   "ventaja": 0.025,
-  "prob_aprendida": 0.639,
+  "prob_aprendida": 0.628,
   "acierto": null
  },
  "1575252|Home Team Total Cards|Over 1.5": {
@@ -19065,7 +19072,7 @@
   "valor_mercado": -0.016,
   "movimiento": null,
   "ventaja": 0.294,
-  "prob_aprendida": 0.564,
+  "prob_aprendida": 0.559,
   "acierto": null
  },
  "1563325|Corners Over Under|Over 10.5": {
@@ -19111,7 +19118,8 @@
   "movimiento": 0.059,
   "ventaja": 0.16,
   "prob_aprendida": 0.587,
-  "acierto": null
+  "acierto": false,
+  "marcador": "1-1"
  },
  "1573664|Total - Home|Over 0.5": {
   "partido_id": 1573664,
@@ -19133,7 +19141,8 @@
   "movimiento": -0.143,
   "ventaja": 0.194,
   "prob_aprendida": 0.707,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-3"
  },
  "1557511|Home Team Total Cards|Over 1.5": {
   "partido_id": 1557511,
@@ -19200,7 +19209,7 @@
   "valor_mercado": null,
   "movimiento": 0.053,
   "ventaja": 0.036,
-  "prob_aprendida": 0.473,
+  "prob_aprendida": 0.481,
   "acierto": null
  },
  "1550231|Home Team Total Cards|Over 0.5": {
@@ -19244,7 +19253,7 @@
   "valor_mercado": 0.012,
   "movimiento": null,
   "ventaja": 0.162,
-  "prob_aprendida": 0.608,
+  "prob_aprendida": 0.592,
   "acierto": null
  },
  "1550242|Match Winner|Home": {
@@ -19266,7 +19275,7 @@
   "valor_mercado": -0.027,
   "movimiento": null,
   "ventaja": 0.135,
-  "prob_aprendida": 0.644,
+  "prob_aprendida": 0.62,
   "acierto": null
  },
  "1552261|To Win Either Half|Home": {
@@ -19288,7 +19297,7 @@
   "valor_mercado": 0.029,
   "movimiento": null,
   "ventaja": 0.244,
-  "prob_aprendida": 0.639,
+  "prob_aprendida": 0.634,
   "acierto": null
  },
  "1552261|Double Chance|Home/Draw": {
@@ -19310,7 +19319,51 @@
   "valor_mercado": -0.031,
   "movimiento": null,
   "ventaja": 0.163,
-  "prob_aprendida": 0.691,
+  "prob_aprendida": 0.678,
+  "acierto": null
+ },
+ "1570066|Total - Away|Over 0.5": {
+  "partido_id": 1570066,
+  "fecha": "2026-12-13T18:30",
+  "competicion": "Segunda",
+  "local": "Mallorca",
+  "visitante": "Burgos",
+  "mercado": "Total - Away",
+  "opcion": "Over 0.5",
+  "tipo": "goles",
+  "texto": "Burgos marca",
+  "cuota": 1.8,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": -0.011,
+  "movimiento": 0.0,
+  "ventaja": 0.194,
+  "prob_aprendida": 0.566,
+  "acierto": null
+ },
+ "1550239|Double Chance|Home/Draw": {
+  "partido_id": 1550239,
+  "fecha": "2026-12-20T20:45",
+  "competicion": "Serie A",
+  "local": "Atalanta",
+  "visitante": "Napoli",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "tipo": "resultado",
+  "texto": "Atalanta o empate",
+  "cuota": 1.67,
+  "frecuencia": 0.8,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.0,
+  "movimiento": null,
+  "ventaja": 0.201,
+  "prob_aprendida": 0.64,
   "acierto": null
  }
 }

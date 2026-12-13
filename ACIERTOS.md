@@ -1,16 +1,16 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 814 · aciertos: 508 (62%) · beneficio a 1 € por pick: -69.63 €
+Picks ya jugados: 823 · aciertos: 511 (62%) · beneficio a 1 € por pick: -73.49 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
-| goles | 170 | 262 | 65% | -18.44 € |
+| goles | 171 | 266 | 64% | -20.64 € |
 | jugador | 163 | 255 | 64% | -29.92 € |
-| resultado | 99 | 161 | 61% | -7.57 € |
-| corners | 34 | 57 | 60% | -1.50 € |
-| tarjetas | 30 | 52 | 58% | -4.44 € |
+| corners | 36 | 59 | 61% | -0.16 € |
+| resultado | 99 | 163 | 61% | -9.57 € |
+| tarjetas | 30 | 53 | 57% | -5.44 € |
 | tiros | 8 | 15 | 53% | -1.74 € |
 | fueras de juego | 3 | 9 | 33% | -4.32 € |
 | tiros a puerta | 1 | 3 | 33% | -1.70 € |
@@ -31,27 +31,27 @@ Picks ya jugados: 814 · aciertos: 508 (62%) · beneficio a 1 € por pick: -69.
 | Total - Home · Over 1.5 | 5 | 7 | 71% |
 | Double Chance · Home/Away | 17 | 24 | 71% |
 | Goals Over/Under - Second Half · Over 1.5 | 14 | 20 | 70% |
+| Away Corners Over/Under · Over 3.5 | 9 | 13 | 69% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
-| Home Team Total Cards · Over 1.5 | 23 | 34 | 68% |
-| Away Corners Over/Under · Over 3.5 | 8 | 12 | 67% |
 | Away Player Shots · Nicolo Barella - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Radu Dragusin - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Dominic Calvert-Lewin - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Adrien Truffert - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Calvin Bassey - 1 | 2 | 3 | 67% |
 | Corners 1x2 · Away | 2 | 3 | 67% |
-| Total - Home · Over 0.5 | 15 | 24 | 62% |
-| Match Winner · Home | 20 | 33 | 61% |
+| Home Team Total Cards · Over 1.5 | 23 | 35 | 66% |
+| Total - Home · Over 0.5 | 16 | 26 | 62% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
-| Match Winner · Away | 13 | 22 | 59% |
+| Match Winner · Home | 20 | 34 | 59% |
 | Total - Away · Over 0.5 | 30 | 52 | 58% |
+| Away Corners Over/Under · Over 4.5 | 4 | 7 | 57% |
+| Match Winner · Away | 13 | 23 | 57% |
 | Shots.1x2 · Away | 5 | 9 | 56% |
-| Both Teams Score · Yes | 15 | 29 | 52% |
 | Away Team Total Cards · Over 1.5 | 4 | 8 | 50% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
-| Away Corners Over/Under · Over 4.5 | 3 | 6 | 50% |
 | Corners Over Under · Over 9.5 | 3 | 6 | 50% |
 | Player Fouls Committed · Evanilson - 1 | 2 | 4 | 50% |
+| Both Teams Score · Yes | 15 | 31 | 48% |
 | To Win Either Half · Away | 6 | 13 | 46% |
 | Double Chance · Draw/Away | 13 | 29 | 45% |
 | Away Corners Over/Under · Over 2.5 | 5 | 13 | 38% |
@@ -65,7 +65,7 @@ Picks ya jugados: 814 · aciertos: 508 (62%) · beneficio a 1 € por pick: -69.
 
 ## Últimos días
 
-### 2026-12-12 · 13/17
+### 2026-12-12 · 16/26
 - ✅ West Brom hace más de 4,5 córners · 1.67 (1-0)
 - ✅ Middlesbrough hace más tiros a puerta · 1.30 (1-3)
 - ✅ Ambos marcan en Levante–Alaves · 1.70 (3-3)
@@ -83,6 +83,15 @@ Picks ya jugados: 814 · aciertos: 508 (62%) · beneficio a 1 € por pick: -69.
 - ✅ Más de 8,5 córners en Cadiz–Sabadell · 1.78 (2-2)
 - ✅ Villarreal ve más de 1,5 tarjetas · 1.50 (2-0)
 - ✅ Paris FC hace más de 2,5 córners · 1.73 (2-0)
+- ❌ Malaga marca · 1.62 (0-6)
+- ❌ Gana el Eintracht Frankfurt · 2.15 (2-2)
+- ✅ Eintracht Frankfurt hace más de 4,5 córners · 1.67 (2-2)
+- ❌ Ambos marcan en Malaga–Barcelona · 1.80 (0-6)
+- ❌ Ambos marcan en Lusitânia Lourosa–Tondela · 1.80 (4-0)
+- ✅ Deportivo Alavés W marca · 1.80 (2-3)
+- ❌ Gana el Stade Brestois 29 · 1.75 (0-1)
+- ✅ Estac Troyes hace más de 3,5 córners · 1.67 (0-1)
+- ❌ Real Betis ve más de 1,5 tarjetas · 1.62 (1-1)
 
 ### 2026-12-11 · 1/2
 - ❌ Gana el Hamburger SV · 2.25 (1-3)

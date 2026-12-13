@@ -1,10 +1,10 @@
 # AZ Alkmaar – NEC Nijmegen
 **Eredivisie** · Regular Season - 16 · 13/12/2026 16:45 (hora España) · AFAS Stadion（Alkmaar）
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:13_
+_Actualizadas: 13/12 05:38_
 
 - **1X2:** 1 **1.67**  ·  X **4.50**  ·  2 **4.50**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.18**  ·  X2 **2.15**

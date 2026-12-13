@@ -1,7 +1,7 @@
 # Fiorentina – Bologna
 **Serie A** · Regular Season - 16 · 20/12/2026 12:30 (hora España) · Stadio Artemio Franchi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
 _Actualizadas: 12/12 13:25_
@@ -51,42 +51,42 @@ _Actualizadas: 12/12 13:25_
 ## Estadísticas de equipo
 | | Fiorentina (total) | Fiorentina en casa | Bologna (total) | Bologna fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 9 | 14 | 7 |
-| Forma (últimos 5) | VDDEV | VEEDE | VEEVV | EVVVV |
-| Balance | 5V 3E 8D | 3V 3E 3D | 6V 4E 4D | 4V 1E 2D |
-| Goles a favor / partido | 1,69 | 1,89 | 1,29 | 1,43 |
-| Goles en contra / partido | 1,94 | 1,67 | 1,07 | 0,86 |
-| Goles a favor 1ª parte | 0,62 | 0,78 | 0,50 | 0,29 |
-| Goles a favor 2ª parte | 1,06 | 1,11 | 0,79 | 1,14 |
-| Goles en contra 1ª parte | 0,94 | 0,89 | 0,36 | 0,29 |
-| Goles en contra 2ª parte | 1,00 | 0,78 | 0,71 | 0,57 |
-| Más de 1,5 goles | 94% | 100% | 64% | 57% |
-| Más de 2,5 goles | 88% | 89% | 43% | 43% |
-| Más de 3,5 goles | 50% | 56% | 21% | 14% |
-| Ambos marcan | 69% | 78% | 57% | 43% |
-| Portería a cero | 6% | 11% | 21% | 29% |
-| Se queda sin marcar | 25% | 11% | 29% | 43% |
-| xG a favor | 1,69 | 2,02 | 1,56 | 1,63 |
-| xG en contra | 1,43 | 1,23 | 1,49 | 1,12 |
-| Tiros / partido | 16,5 | 19,7 | 13,8 | 13,6 |
-| Tiros a puerta / partido | 5,8 | 6,2 | 4,8 | 5,1 |
-| Tiros recibidos | 12,9 | 11,3 | 12,1 | 10,9 |
-| Tiros a puerta recibidos | 4,9 | 4,6 | 3,7 | 3,0 |
-| Posesión media % | 48 | 49 | 49 | 49 |
-| Córners a favor | 5,0 | 6,0 | 5,1 | 5,0 |
-| Córners en contra | 4,1 | 4,7 | 4,9 | 4,0 |
-| Córners a favor 1ª parte | 2,1 | 2,3 | 2,2 | 2,0 |
-| Córners a favor 2ª parte | 2,9 | 3,7 | 2,9 | 3,0 |
-| Córners totales del partido | 9,1 | 10,7 | 10,1 | 9,0 |
-| Córners totales 1ª parte | 3,9 | 4,8 | 4,2 | 3,6 |
-| Córners totales 2ª parte | 5,2 | 5,9 | 5,9 | 5,4 |
-| Más de 8,5 córners | 50% | 78% | 57% | 57% |
-| Más de 9,5 córners | 38% | 56% | 50% | 43% |
-| Más de 10,5 córners | 25% | 44% | 43% | 29% |
-| Faltas cometidas | 12,1 | 12,6 | 13,0 | 12,0 |
+| Partidos analizados | 16 | 9 | 15 | 8 |
+| Forma (últimos 5) | VDDEV | VEEDE | DVEEV | DEVVV |
+| Balance | 5V 3E 8D | 3V 3E 3D | 6V 4E 5D | 4V 1E 3D |
+| Goles a favor / partido | 1,69 | 1,89 | 1,27 | 1,38 |
+| Goles en contra / partido | 1,94 | 1,67 | 1,13 | 1,00 |
+| Goles a favor 1ª parte | 0,62 | 0,78 | 0,53 | 0,38 |
+| Goles a favor 2ª parte | 1,06 | 1,11 | 0,73 | 1,00 |
+| Goles en contra 1ª parte | 0,94 | 0,89 | 0,33 | 0,25 |
+| Goles en contra 2ª parte | 1,00 | 0,78 | 0,80 | 0,75 |
+| Más de 1,5 goles | 94% | 100% | 67% | 62% |
+| Más de 2,5 goles | 88% | 89% | 47% | 50% |
+| Más de 3,5 goles | 50% | 56% | 20% | 12% |
+| Ambos marcan | 69% | 78% | 60% | 50% |
+| Portería a cero | 6% | 11% | 20% | 25% |
+| Se queda sin marcar | 25% | 11% | 27% | 38% |
+| xG a favor | 1,69 | 2,02 | 1,57 | 1,64 |
+| xG en contra | 1,43 | 1,23 | 1,49 | 1,17 |
+| Tiros / partido | 16,5 | 19,7 | 13,7 | 13,4 |
+| Tiros a puerta / partido | 5,8 | 6,2 | 4,7 | 4,9 |
+| Tiros recibidos | 12,9 | 11,3 | 12,3 | 11,4 |
+| Tiros a puerta recibidos | 4,9 | 4,6 | 3,8 | 3,2 |
+| Posesión media % | 48 | 49 | 48 | 47 |
+| Córners a favor | 5,0 | 6,0 | 5,0 | 4,8 |
+| Córners en contra | 4,1 | 4,7 | 5,1 | 4,4 |
+| Córners a favor 1ª parte | 2,1 | 2,3 | 2,1 | 1,9 |
+| Córners a favor 2ª parte | 2,9 | 3,7 | 2,9 | 2,9 |
+| Córners totales del partido | 9,1 | 10,7 | 10,1 | 9,1 |
+| Córners totales 1ª parte | 3,9 | 4,8 | 4,1 | 3,4 |
+| Córners totales 2ª parte | 5,2 | 5,9 | 6,0 | 5,8 |
+| Más de 8,5 córners | 50% | 78% | 60% | 62% |
+| Más de 9,5 córners | 38% | 56% | 53% | 50% |
+| Más de 10,5 córners | 25% | 44% | 40% | 25% |
+| Faltas cometidas | 12,1 | 12,6 | 13,2 | 12,5 |
 | Faltas recibidas | 12,2 | 12,6 | 14,1 | 14,1 |
-| Amarillas propias | 1,9 | 1,8 | 2,0 | 1,6 |
-| Amarillas del rival | 1,8 | 1,8 | 2,4 | 1,9 |
+| Amarillas propias | 1,9 | 1,8 | 2,1 | 1,8 |
+| Amarillas del rival | 1,8 | 1,8 | 2,3 | 1,8 |
 | Rojas / partido | 0,00 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
@@ -94,10 +94,10 @@ _Actualizadas: 12/12 13:25_
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 4 | 3 | 3 | 2 | 0 |
 | 16-30' | 2 | 5 | 4 | 1 | 2 | 5 |
-| 31-45' | 6 | 6 | 3 | 3 | 1 | 6 |
+| 31-45' | 6 | 6 | 3 | 4 | 1 | 7 |
 | 46-60' | 7 | 6 | 6 | 5 | 2 | 5 |
-| 61-75' | 5 | 5 | 8 | 3 | 4 | 4 |
-| 76-90' | 5 | 5 | 7 | 3 | 4 | 8 |
+| 61-75' | 5 | 5 | 8 | 3 | 5 | 5 |
+| 76-90' | 5 | 5 | 7 | 3 | 5 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -149,32 +149,32 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Bologna
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Serie A | Como 2-1 Bologna | fuera | 3-7 | 12 (3) - 15 (5) | 3-1 |
 | 2026-12-04 | Serie A | Bologna 1-0 AS Roma | casa | 3-10 | 13 (7) - 21 (4) | 1-5 |
 | 2026-11-27 | Serie A | Venezia 0-0 Bologna | fuera | 6-3 | 13 (6) - 14 (5) | 3-3 |
 | 2026-11-22 | Serie A | Bologna 1-1 Udinese | casa | 8-4 | 18 (4) - 11 (3) | 1-2 |
 | 2026-11-07 | Serie A | Parma 1-2 Bologna | fuera | 15-1 | 33 (10) - 11 (2) | 2-3 |
 | 2026-10-31 | Serie A | Bologna 2-1 Monza | casa | 5-2 | 10 (5) - 6 (4) | 4-3 |
-| 2026-10-28 | Serie A | AC Milan 2-4 Bologna | fuera | 3-2 | 9 (5) - 8 (3) | 2-0 |
 
 ## Jugadores de Bologna
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| L. Ferguson | M | 14 | 1260 | 0 | 0 | 8 | 0,6 | 4 | 0,3 | 27 | 15 | 1,1 | 0 | 0 |
-| Ł. Skorupski | G | 12 | 1080 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| N. Cambiaghi | F | 14 | 1008 | 0 | 3 | 12 | 0,9 | 4 | 0,3 | 14 | 49 | 3,5 | 1 | 0 |
-| T. Pobega | M | 13 | 1002 | 3 | 0 | 18 | 1,4 | 8 | 0,6 | 16 | 9 | 0,7 | 4 | 0 |
-| F. Bernardeschi | F | 14 | 944 | 3 | 0 | 33 | 2,4 | 12 | 0,9 | 12 | 15 | 1,1 | 3 | 0 |
-| N. Zortea | M | 12 | 903 | 1 | 1 | 8 | 0,7 | 4 | 0,3 | 11 | 6 | 0,5 | 2 | 0 |
-| A. Theate | D | 11 | 898 | 1 | 0 | 12 | 1,1 | 4 | 0,4 | 14 | 5 | 0,5 | 1 | 0 |
-| N. Casale | D | 9 | 768 | 1 | 0 | 8 | 0,9 | 4 | 0,4 | 8 | 6 | 0,7 | 1 | 0 |
-| Juan Miranda | D | 11 | 768 | 0 | 5 | 5 | 0,5 | 2 | 0,2 | 4 | 7 | 0,6 | 1 | 0 |
-| J. Odgaard | F | 12 | 767 | 0 | 2 | 21 | 1,8 | 8 | 0,7 | 18 | 20 | 1,7 | 3 | 0 |
-| M. Darmian | D | 9 | 641 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 3 | 3 | 0,3 | 0 | 0 |
+| L. Ferguson | M | 15 | 1343 | 1 | 0 | 9 | 0,6 | 5 | 0,3 | 28 | 17 | 1,1 | 0 | 0 |
+| Ł. Skorupski | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| N. Cambiaghi | F | 15 | 1098 | 0 | 3 | 14 | 0,9 | 4 | 0,3 | 15 | 53 | 3,5 | 1 | 0 |
+| T. Pobega | M | 14 | 1072 | 3 | 0 | 18 | 1,3 | 8 | 0,6 | 17 | 9 | 0,6 | 5 | 0 |
+| N. Zortea | M | 13 | 993 | 1 | 1 | 9 | 0,7 | 4 | 0,3 | 14 | 7 | 0,5 | 2 | 0 |
+| A. Theate | D | 12 | 988 | 1 | 0 | 12 | 1,0 | 4 | 0,3 | 15 | 5 | 0,4 | 2 | 0 |
+| F. Bernardeschi | F | 15 | 974 | 3 | 0 | 33 | 2,2 | 12 | 0,8 | 13 | 15 | 1,0 | 3 | 0 |
+| J. Odgaard | F | 13 | 857 | 0 | 2 | 23 | 1,8 | 8 | 0,6 | 21 | 21 | 1,6 | 3 | 0 |
+| Juan Miranda | M | 12 | 838 | 0 | 6 | 7 | 0,6 | 3 | 0,2 | 5 | 10 | 0,8 | 1 | 0 |
+| N. Casale | D | 10 | 828 | 1 | 0 | 8 | 0,8 | 4 | 0,4 | 9 | 7 | 0,7 | 2 | 0 |
+| M. Darmian | D | 10 | 731 | 0 | 0 | 3 | 0,3 | 0 | 0,0 | 5 | 4 | 0,4 | 0 | 0 |
 | T. Heggem | D | 8 | 570 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 3 | 0,4 | 3 | 0 |
 | R. Piccoli | F | 11 | 536 | 1 | 0 | 12 | 1,1 | 3 | 0,3 | 15 | 14 | 1,3 | 1 | 0 |
-| R. Alhassane | M | 8 | 383 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 4 | 2 | 0,2 | 0 | 0 |
-| R. Orsolini | F | 8 | 365 | 2 | 0 | 5 | 0,6 | 2 | 0,2 | 3 | 9 | 1,1 | 0 | 0 |
-| E. Helland | D | 8 | 349 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 4 | 1 | 0,1 | 0 | 0 |
+| R. Orsolini | F | 9 | 425 | 2 | 0 | 7 | 0,8 | 3 | 0,3 | 3 | 10 | 1,1 | 0 | 0 |
+| R. Alhassane | D | 9 | 403 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 4 | 2 | 0,2 | 0 | 0 |
+| E. Helland | D | 9 | 379 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 5 | 1 | 0,1 | 0 | 0 |
 | Emil Holm | D | 5 | 285 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 0 | 6 | 1,2 | 1 | 0 |
 | S. Mbangula | F | 8 | 267 | 3 | 0 | 9 | 1,1 | 4 | 0,5 | 1 | 9 | 1,1 | 0 | 0 |
 | M. Vitík | D | 6 | 183 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 4 | 0 | 0,0 | 2 | 0 |

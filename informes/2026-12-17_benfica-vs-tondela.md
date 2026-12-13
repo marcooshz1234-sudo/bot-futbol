@@ -1,7 +1,7 @@
 # Benfica – Tondela
 **Taça de Portugal** · Round of 16 · 17/12/2026 21:45 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Benfica (total) | Benfica en casa | Tondela (total) | Tondela fuera |
 |---|---|---|---|---|
-| Partidos analizados | 26 | 12 | 16 | 8 |
-| Forma (últimos 5) | VVVDV | VVVVV | EEVVE | EVEDV |
-| Balance | 21V 2E 3D | 11V 1E 0D | 9V 3E 4D | 3V 2E 3D |
-| Goles a favor / partido | 3,04 | 3,42 | 1,81 | 1,88 |
-| Goles en contra / partido | 0,96 | 0,75 | 0,94 | 1,12 |
-| Goles a favor 1ª parte | 1,19 | 1,58 | 0,94 | 1,00 |
-| Goles a favor 2ª parte | 1,85 | 1,83 | 0,88 | 0,88 |
-| Goles en contra 1ª parte | 0,35 | 0,17 | 0,44 | 0,38 |
-| Goles en contra 2ª parte | 0,62 | 0,58 | 0,50 | 0,75 |
-| Más de 1,5 goles | 96% | 92% | 88% | 88% |
-| Más de 2,5 goles | 85% | 83% | 38% | 38% |
-| Más de 3,5 goles | 69% | 75% | 19% | 25% |
-| Ambos marcan | 62% | 67% | 50% | 62% |
-| Portería a cero | 35% | 33% | 31% | 12% |
-| Se queda sin marcar | 4% | 0% | 19% | 25% |
+| Partidos analizados | 26 | 12 | 17 | 9 |
+| Forma (últimos 5) | VVVDV | VVVVV | DEEVV | DEVED |
+| Balance | 21V 2E 3D | 11V 1E 0D | 9V 3E 5D | 3V 2E 4D |
+| Goles a favor / partido | 3,04 | 3,42 | 1,71 | 1,67 |
+| Goles en contra / partido | 0,96 | 0,75 | 1,12 | 1,44 |
+| Goles a favor 1ª parte | 1,19 | 1,58 | 0,88 | 0,89 |
+| Goles a favor 2ª parte | 1,85 | 1,83 | 0,82 | 0,78 |
+| Goles en contra 1ª parte | 0,35 | 0,17 | 0,53 | 0,56 |
+| Goles en contra 2ª parte | 0,62 | 0,58 | 0,59 | 0,89 |
+| Más de 1,5 goles | 96% | 92% | 88% | 89% |
+| Más de 2,5 goles | 85% | 83% | 41% | 44% |
+| Más de 3,5 goles | 69% | 75% | 24% | 33% |
+| Ambos marcan | 62% | 67% | 47% | 56% |
+| Portería a cero | 35% | 33% | 29% | 11% |
+| Se queda sin marcar | 4% | 0% | 24% | 33% |
 | xG a favor | 2,32 | 3,05 | – | – |
 | xG en contra | 0,84 | 0,74 | – | – |
-| Tiros / partido | 20,0 | 23,8 | 14,3 | 10,5 |
-| Tiros a puerta / partido | 7,3 | 9,0 | 4,3 | 3,0 |
-| Tiros recibidos | 8,9 | 7,2 | 8,2 | 7,5 |
-| Tiros a puerta recibidos | 3,4 | 2,8 | 2,8 | 3,0 |
-| Posesión media % | 62 | 64 | 53 | 46 |
-| Córners a favor | 7,0 | 8,7 | 2,5 | 1,1 |
-| Córners en contra | 2,8 | 2,6 | 1,8 | 1,6 |
-| Córners a favor 1ª parte | 3,9 | 5,2 | 1,3 | 0,6 |
-| Córners a favor 2ª parte | 3,1 | 3,5 | 1,2 | 0,6 |
-| Córners totales del partido | 9,8 | 11,2 | 4,3 | 2,7 |
-| Córners totales 1ª parte | 4,9 | 6,0 | 2,3 | 1,4 |
-| Córners totales 2ª parte | 4,9 | 5,2 | 2,0 | 1,3 |
-| Más de 8,5 córners | 65% | 83% | 23% | 14% |
-| Más de 9,5 córners | 54% | 67% | 23% | 14% |
-| Más de 10,5 córners | 50% | 67% | 15% | 14% |
+| Tiros / partido | 20,0 | 23,8 | 14,3 | 11,7 |
+| Tiros a puerta / partido | 7,3 | 9,0 | 4,3 | 3,3 |
+| Tiros recibidos | 8,9 | 7,2 | 8,4 | 8,3 |
+| Tiros a puerta recibidos | 3,4 | 2,8 | 3,3 | 4,0 |
+| Posesión media % | 62 | 64 | 55 | 52 |
+| Córners a favor | 7,0 | 8,7 | 2,8 | 1,9 |
+| Córners en contra | 2,8 | 2,6 | 1,9 | 1,6 |
+| Córners a favor 1ª parte | 3,9 | 5,2 | 1,4 | 0,9 |
+| Córners a favor 2ª parte | 3,1 | 3,5 | 1,4 | 1,0 |
+| Córners totales del partido | 9,8 | 11,2 | 4,6 | 3,5 |
+| Córners totales 1ª parte | 4,9 | 6,0 | 2,4 | 1,8 |
+| Córners totales 2ª parte | 4,9 | 5,2 | 2,2 | 1,8 |
+| Más de 8,5 córners | 65% | 83% | 29% | 25% |
+| Más de 9,5 córners | 54% | 67% | 21% | 12% |
+| Más de 10,5 córners | 50% | 67% | 14% | 12% |
 | Faltas cometidas | 11,3 | 11,2 | 15,0 | – |
 | Faltas recibidas | 13,8 | 13,2 | 12,0 | – |
-| Amarillas propias | 1,8 | 1,4 | 2,6 | 2,4 |
-| Amarillas del rival | 2,4 | 2,1 | 2,2 | 2,1 |
-| Rojas / partido | 0,08 | 0,00 | 0,23 | 0,14 |
+| Amarillas propias | 1,8 | 1,4 | 2,6 | 2,5 |
+| Amarillas del rival | 2,4 | 2,1 | 2,3 | 2,4 |
+| Rojas / partido | 0,08 | 0,00 | 0,29 | 0,25 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Benfica | Recibe Benfica | Tarjetas Benfica | Goles Tondela | Recibe Tondela | Tarjetas Tondela |
 |---|---|---|---|---|---|---|
-| 1-15' | 14 | 1 | 4 | 5 | 2 | 4 |
-| 16-30' | 9 | 1 | 5 | 7 | 4 | 6 |
-| 31-45' | 8 | 7 | 10 | 3 | 1 | 13 |
-| 46-60' | 18 | 7 | 9 | 3 | 4 | 6 |
-| 61-75' | 14 | 5 | 10 | 3 | 1 | 9 |
-| 76-90' | 16 | 4 | 16 | 8 | 3 | 15 |
+| 1-15' | 14 | 1 | 4 | 5 | 3 | 5 |
+| 16-30' | 9 | 1 | 5 | 7 | 4 | 7 |
+| 31-45' | 8 | 7 | 10 | 3 | 2 | 13 |
+| 46-60' | 18 | 7 | 9 | 3 | 5 | 6 |
+| 61-75' | 14 | 5 | 10 | 3 | 1 | 10 |
+| 76-90' | 16 | 4 | 16 | 8 | 4 | 16 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -107,12 +107,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Tondela
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Segunda Liga | Lusitânia Lourosa 4-0 Tondela | fuera | 7-2 | 14 (4) - 10 (6) | 3-4 |
 | 2026-12-05 | Segunda Liga | Tondela 1-1 Penafiel | casa | 5-3 | 19 (5) - 9 (5) | 3-2 |
 | 2026-11-28 | Segunda Liga | Chaves 1-1 Tondela | fuera | 5-3 | 12 (3) - 7 (4) | 4-4 |
 | 2026-11-21 | Taça de Portugal | AVS 1-5 Tondela | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Segunda Liga | Tondela 2-0 Farense | casa | 1-7 | 7 (5) - 8 (0) | 5-3 |
 | 2026-11-08 | Segunda Liga | Sporting CP B 1-1 Tondela | fuera | 3-8 | 9 (3) - 8 (2) | 1-1 |
-| 2026-11-01 | Segunda Liga | Tondela 3-2 Felgueiras 1932 | casa | 10-1 | 14 (6) - 10 (5) | 1-1 |
 
 ## Jugadores de Tondela
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

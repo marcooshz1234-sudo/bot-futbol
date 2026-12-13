@@ -1,16 +1,15 @@
 # Granada – Athletic Club W
 **Liga F** · Regular Season - 14 · 13/12/2026 12:00 (hora España) · Estadio Miguel Prieto
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:12_
+_Actualizadas: 13/12 05:38_
 
-- **1X2:** 1 **3.90**  ·  X **3.50**  ·  2 **1.73**
-- **Doble oportunidad:** 1X **1.91**  ·  12 **1.22**  ·  X2 **1.18**
+- **1X2:** 1 **3.70**  ·  X **3.40**  ·  2 **1.80**
+- **Doble oportunidad:** 1X **2.00**  ·  12 **1.22**  ·  X2 **1.17**
 - **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
-    - 0,5: más **1.05** · menos **8.50**
     - 1,5: más **1.28** · menos **3.50**
     - 2,5: más **1.95** · menos **1.85**
     - 3,5: más **3.40** · menos **1.30**
@@ -28,7 +27,10 @@ _Actualizadas: 12/12 20:12_
     - 1,5: más **1.83** · menos **1.83**
     - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **7.50** · menos **1.07**
-- **1X2 descanso:** 1 **4.50**  ·  X **2.25**  ·  2 **2.30**
+- **Córners más/menos:**
+    - 8: más **1.82** · menos **1.98**
+    - 8,5: más **2.00** · menos **1.73**
+- **1X2 descanso:** 1 **4.75**  ·  X **2.20**  ·  2 **2.25**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.10** · menos **1.67**
@@ -36,11 +38,12 @@ _Actualizadas: 12/12 20:12_
     - 3,5: más **13.00** · menos **1.04**
 - **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
 - **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
-- **To Win Either Half:** 1 **2.50**  ·  2 **1.44**
-- **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **2.75**
-- **Win Both Halves:** 1 **17.00**  ·  2 **5.50**
-- **Results/Both Teams Score:** Home/Yes **8.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **4.00**  ·  Home/No **7.00**  ·  Draw/No **11.00**  ·  Away/No **3.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.38**
+- **To Win Either Half:** 1 **2.62**  ·  2 **1.44**
+- **To Score In Both Halves By Teams:** 1 **6.50**  ·  2 **2.75**
+- **Win Both Halves:** 1 **19.00**  ·  2 **5.00**
+- **Results/Both Teams Score:** Home/Yes **9.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **3.75**  ·  Home/No **8.00**  ·  Draw/No **10.00**  ·  Away/No **2.75**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.30**
+- **Total Corners (1st Half):** Más de 3.5 **1.75**  ·  Menos de 3.5 **2.05**  ·  Exactamente 4 **5.00**  ·  Más de 4 **2.60**  ·  Menos de 4 **2.00**
 
 ## Estadísticas de equipo
 | | Granada (total) | Granada en casa | Athletic Club W (total) | Athletic Club W fuera |

@@ -1,10 +1,10 @@
 # Fortuna Sittard – Sparta Rotterdam
 **Eredivisie** · Regular Season - 17 · 19/12/2026 18:45 (hora España) · Fortuna Sittard Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:40_
+_Actualizadas: 13/12 05:40_
 
 - **1X2:** 1 **2.20**  ·  X **3.70**  ·  2 **2.90**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.67**

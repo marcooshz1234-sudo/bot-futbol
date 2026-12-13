@@ -10213,7 +10213,12 @@
    "liga": "Serie A",
    "cuota_bet365": 1.62,
    "prob_cuota": 0.617
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   2,
+   1
+  ]
  },
  {
   "tipster": "ICARDI | PICKS",
@@ -10336,7 +10341,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.667
-  }
+  },
+  "estado": null,
+  "marcador": [
+   0,
+   6
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",

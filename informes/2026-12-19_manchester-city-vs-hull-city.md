@@ -1,7 +1,7 @@
 # Manchester City – Hull City
 **Premier League** · Regular Season - 16 · 19/12/2026 16:00 (hora España) · Etihad Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
 _Actualizadas: 12/12 20:15_
@@ -52,53 +52,53 @@ _Actualizadas: 12/12 20:15_
 ## Estadísticas de equipo
 | | Manchester City (total) | Manchester City en casa | Hull City (total) | Hull City fuera |
 |---|---|---|---|---|
-| Partidos analizados | 22 | 12 | 16 | 9 |
-| Forma (últimos 5) | DEVEE | VEEDE | VEVVD | VVDDD |
-| Balance | 12V 5E 5D | 7V 3E 2D | 5V 7E 4D | 3V 2E 4D |
-| Goles a favor / partido | 2,23 | 2,50 | 1,25 | 1,11 |
-| Goles en contra / partido | 1,36 | 1,42 | 1,00 | 1,11 |
-| Goles a favor 1ª parte | 0,77 | 1,08 | 0,56 | 0,56 |
-| Goles a favor 2ª parte | 1,45 | 1,42 | 0,69 | 0,56 |
-| Goles en contra 1ª parte | 0,68 | 0,83 | 0,44 | 0,56 |
-| Goles en contra 2ª parte | 0,68 | 0,58 | 0,56 | 0,56 |
-| Más de 1,5 goles | 86% | 83% | 69% | 56% |
-| Más de 2,5 goles | 68% | 67% | 31% | 33% |
-| Más de 3,5 goles | 50% | 58% | 25% | 22% |
-| Ambos marcan | 68% | 67% | 50% | 44% |
-| Portería a cero | 27% | 25% | 31% | 22% |
-| Se queda sin marcar | 5% | 8% | 25% | 33% |
-| xG a favor | 1,91 | 2,10 | 1,19 | 1,04 |
-| xG en contra | 1,25 | 1,39 | 1,39 | 1,17 |
+| Partidos analizados | 23 | 13 | 16 | 9 |
+| Forma (últimos 5) | EDEVE | EVEED | VEVVD | VVDDD |
+| Balance | 12V 6E 5D | 7V 4E 2D | 5V 7E 4D | 3V 2E 4D |
+| Goles a favor / partido | 2,26 | 2,54 | 1,25 | 1,11 |
+| Goles en contra / partido | 1,43 | 1,54 | 1,00 | 1,11 |
+| Goles a favor 1ª parte | 0,74 | 1,00 | 0,56 | 0,56 |
+| Goles a favor 2ª parte | 1,52 | 1,54 | 0,69 | 0,56 |
+| Goles en contra 1ª parte | 0,70 | 0,85 | 0,44 | 0,56 |
+| Goles en contra 2ª parte | 0,74 | 0,69 | 0,56 | 0,56 |
+| Más de 1,5 goles | 87% | 85% | 69% | 56% |
+| Más de 2,5 goles | 70% | 69% | 31% | 33% |
+| Más de 3,5 goles | 52% | 62% | 25% | 22% |
+| Ambos marcan | 70% | 69% | 50% | 44% |
+| Portería a cero | 26% | 23% | 31% | 22% |
+| Se queda sin marcar | 4% | 8% | 25% | 33% |
+| xG a favor | 1,97 | 2,19 | 1,19 | 1,04 |
+| xG en contra | 1,26 | 1,40 | 1,39 | 1,17 |
 | Tiros / partido | 15,1 | 16,2 | 10,8 | 10,7 |
-| Tiros a puerta / partido | 5,6 | 5,3 | 3,6 | 3,2 |
-| Tiros recibidos | 10,8 | 9,8 | 14,7 | 14,4 |
-| Tiros a puerta recibidos | 4,0 | 4,1 | 5,2 | 5,6 |
+| Tiros a puerta / partido | 5,6 | 5,4 | 3,6 | 3,2 |
+| Tiros recibidos | 10,6 | 9,6 | 14,7 | 14,4 |
+| Tiros a puerta recibidos | 3,9 | 4,0 | 5,2 | 5,6 |
 | Posesión media % | 61 | 62 | 35 | 36 |
-| Córners a favor | 5,7 | 6,1 | 4,7 | 4,7 |
-| Córners en contra | 4,1 | 3,8 | 5,9 | 7,0 |
-| Córners a favor 1ª parte | 2,9 | 3,2 | 2,8 | 2,4 |
-| Córners a favor 2ª parte | 2,8 | 2,9 | 1,9 | 2,2 |
-| Córners totales del partido | 9,8 | 9,9 | 10,6 | 11,7 |
-| Córners totales 1ª parte | 4,6 | 4,4 | 5,9 | 5,9 |
-| Córners totales 2ª parte | 5,2 | 5,5 | 4,6 | 5,8 |
-| Más de 8,5 córners | 77% | 83% | 69% | 78% |
-| Más de 9,5 córners | 64% | 75% | 62% | 78% |
-| Más de 10,5 córners | 41% | 42% | 50% | 67% |
-| Faltas cometidas | 10,5 | 8,3 | 10,9 | 10,9 |
-| Faltas recibidas | 14,0 | 12,5 | 9,2 | 8,8 |
-| Amarillas propias | 1,4 | 0,7 | 2,8 | 3,3 |
-| Amarillas del rival | 1,9 | 1,5 | 1,1 | 1,0 |
-| Rojas / partido | 0,05 | 0,00 | 0,00 | 0,00 |
+| Córners a favor | 6,0 | 6,6 | 4,7 | 4,7 |
+| Córners en contra | 4,2 | 3,9 | 5,9 | 7,0 |
+| Córners a favor 1ª parte | 3,0 | 3,3 | 2,8 | 2,4 |
+| Córners a favor 2ª parte | 3,0 | 3,3 | 1,9 | 2,2 |
+| Córners totales del partido | 10,2 | 10,5 | 10,6 | 11,7 |
+| Córners totales 1ª parte | 4,8 | 4,7 | 5,9 | 5,9 |
+| Córners totales 2ª parte | 5,4 | 5,8 | 4,6 | 5,8 |
+| Más de 8,5 córners | 78% | 85% | 69% | 78% |
+| Más de 9,5 córners | 65% | 77% | 62% | 78% |
+| Más de 10,5 córners | 43% | 46% | 50% | 67% |
+| Faltas cometidas | 10,6 | 8,8 | 10,9 | 10,9 |
+| Faltas recibidas | 13,8 | 12,2 | 9,2 | 8,8 |
+| Amarillas propias | 1,4 | 0,8 | 2,8 | 3,3 |
+| Amarillas del rival | 2,0 | 1,7 | 1,1 | 1,0 |
+| Rojas / partido | 0,04 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Manchester City | Recibe Manchester City | Tarjetas Manchester City | Goles Hull City | Recibe Hull City | Tarjetas Hull City |
 |---|---|---|---|---|---|---|
 | 1-15' | 2 | 6 | 0 | 0 | 3 | 3 |
-| 16-30' | 6 | 5 | 4 | 4 | 1 | 5 |
+| 16-30' | 6 | 6 | 4 | 4 | 1 | 5 |
 | 31-45' | 9 | 4 | 6 | 5 | 3 | 8 |
-| 46-60' | 14 | 7 | 4 | 3 | 1 | 12 |
-| 61-75' | 8 | 3 | 2 | 4 | 6 | 9 |
-| 76-90' | 10 | 5 | 16 | 4 | 2 | 8 |
+| 46-60' | 15 | 7 | 4 | 3 | 1 | 12 |
+| 61-75' | 9 | 4 | 3 | 4 | 6 | 9 |
+| 76-90' | 11 | 6 | 17 | 4 | 2 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -116,31 +116,31 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Manchester City
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Premier League | Manchester City 3-3 Chelsea | casa | 13-5 | 15 (6) - 7 (3) | 2-4 |
 | 2026-12-08 | Champions League | Barcelona 2-1 Manchester City | fuera | 4-5 | 8 (6) - 16 (6) | 2-0 |
 | 2026-12-05 | Premier League | Brentford 1-1 Manchester City | fuera | 4-7 | 17 (7) - 14 (4) | 1-1 |
 | 2026-12-02 | Premier League | Manchester City 2-0 Leeds | casa | 5-5 | 11 (3) - 9 (1) | 0-0 |
 | 2026-11-29 | Premier League | Arsenal 2-2 Manchester City | fuera | 3-6 | 15 (5) - 13 (5) | 4-4 |
 | 2026-11-24 | Champions League | Manchester City 2-2 Napoli | casa | 8-2 | 14 (5) - 8 (3) | 1-0 |
-| 2026-11-21 | Premier League | Manchester City 1-1 Fulham | casa | 8-6 | 15 (3) - 5 (4) | 1-3 |
 
 ## Jugadores de Manchester City
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| G. Donnarumma | G | 20 | 1793 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 3 | 0 |
-| E. Haaland | F | 19 | 1693 | 18 | 0 | 63 | 3,3 | 36 | 1,9 | 16 | 9 | 0,5 | 1 | 0 |
-| M. Guéhi | D | 19 | 1613 | 1 | 1 | 4 | 0,2 | 1 | 0,1 | 17 | 19 | 1,0 | 3 | 0 |
-| E. Anderson | M | 20 | 1557 | 2 | 2 | 23 | 1,1 | 7 | 0,3 | 26 | 49 | 2,5 | 4 | 0 |
-| A. Khusanov | D | 17 | 1329 | 0 | 0 | 4 | 0,2 | 3 | 0,2 | 14 | 9 | 0,5 | 2 | 0 |
-| Rúben Dias | D | 16 | 1309 | 0 | 0 | 8 | 0,5 | 3 | 0,2 | 21 | 3 | 0,2 | 0 | 0 |
-| J. Gvardiol | D | 19 | 1301 | 1 | 4 | 13 | 0,7 | 5 | 0,3 | 16 | 18 | 0,9 | 4 | 0 |
-| E. Fernández | M | 19 | 1286 | 4 | 1 | 26 | 1,4 | 9 | 0,5 | 25 | 37 | 1,9 | 3 | 0 |
+| G. Donnarumma | G | 21 | 1883 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,0 | 3 | 0 |
+| E. Haaland | F | 20 | 1783 | 19 | 0 | 67 | 3,4 | 39 | 1,9 | 17 | 10 | 0,5 | 1 | 0 |
+| M. Guéhi | D | 20 | 1703 | 1 | 1 | 4 | 0,2 | 1 | 0,1 | 17 | 20 | 1,0 | 3 | 0 |
+| E. Anderson | M | 21 | 1647 | 2 | 3 | 23 | 1,1 | 7 | 0,3 | 26 | 51 | 2,4 | 4 | 0 |
+| A. Khusanov | D | 18 | 1419 | 0 | 0 | 4 | 0,2 | 3 | 0,2 | 14 | 9 | 0,5 | 2 | 0 |
+| Rúben Dias | D | 17 | 1399 | 0 | 0 | 8 | 0,5 | 3 | 0,2 | 23 | 3 | 0,2 | 1 | 0 |
+| J. Gvardiol | D | 20 | 1391 | 1 | 4 | 13 | 0,7 | 5 | 0,2 | 21 | 19 | 0,9 | 5 | 0 |
+| E. Fernández | M | 20 | 1376 | 4 | 1 | 26 | 1,3 | 9 | 0,5 | 27 | 38 | 1,9 | 3 | 0 |
+| I. Ndiaye | F | 18 | 1174 | 1 | 5 | 25 | 1,4 | 11 | 0,6 | 8 | 29 | 1,6 | 1 | 0 |
 | Matheus Nunes | D | 15 | 1147 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 8 | 6 | 0,4 | 0 | 0 |
-| I. Ndiaye | M | 17 | 1129 | 0 | 5 | 23 | 1,4 | 9 | 0,5 | 8 | 28 | 1,6 | 1 | 0 |
-| R. Cherki | M | 19 | 1127 | 7 | 3 | 34 | 1,8 | 16 | 0,8 | 8 | 15 | 0,8 | 2 | 0 |
+| R. Cherki | M | 20 | 1135 | 7 | 3 | 34 | 1,7 | 16 | 0,8 | 8 | 15 | 0,8 | 2 | 0 |
+| A. Bouaddi | M | 17 | 994 | 1 | 3 | 7 | 0,4 | 2 | 0,1 | 10 | 15 | 0,9 | 2 | 0 |
 | N. O&apos;Reilly | D | 18 | 946 | 0 | 1 | 12 | 0,7 | 1 | 0,1 | 16 | 8 | 0,4 | 1 | 0 |
-| A. Bouaddi | M | 16 | 912 | 1 | 3 | 5 | 0,3 | 1 | 0,1 | 10 | 14 | 0,9 | 2 | 0 |
-| J. Doku | M | 15 | 853 | 1 | 3 | 14 | 0,9 | 6 | 0,4 | 4 | 28 | 1,9 | 1 | 0 |
-| A. Semenyo | F | 12 | 823 | 2 | 3 | 20 | 1,7 | 9 | 0,8 | 17 | 10 | 0,8 | 1 | 0 |
+| J. Doku | M | 16 | 943 | 1 | 4 | 14 | 0,9 | 6 | 0,4 | 6 | 29 | 1,8 | 1 | 0 |
+| A. Semenyo | M | 13 | 868 | 2 | 3 | 20 | 1,5 | 9 | 0,7 | 19 | 10 | 0,8 | 1 | 0 |
 | P. Foden | M | 15 | 811 | 4 | 4 | 18 | 1,2 | 6 | 0,4 | 6 | 18 | 1,2 | 1 | 1 |
 | R. Lewis | D | 6 | 382 | 0 | 2 | 3 | 0,5 | 1 | 0,2 | 4 | 11 | 1,8 | 0 | 0 |
 | M. Kovačić | M | 10 | 377 | 1 | 1 | 3 | 0,3 | 2 | 0,2 | 0 | 4 | 0,4 | 0 | 0 |

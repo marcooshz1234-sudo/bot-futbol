@@ -1,7 +1,7 @@
 # Oberlauterbach – Strasbourg
 **Coupe de France** · Round of 64 · 18/12/2026 20:45 (hora España) · Stade de la Meinau
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
 _Actualizadas: 12/12 06:30_
@@ -38,53 +38,53 @@ _Actualizadas: 12/12 06:30_
 ## Estadísticas de equipo
 | | Oberlauterbach (total) | Oberlauterbach en casa | Strasbourg (total) | Strasbourg fuera |
 |---|---|---|---|---|
-| Partidos analizados | 0 | 0 | 13 | 7 |
-| Forma (últimos 5) |  |  | DVDDV | VDDDD |
-| Balance | 0V 0E 0D | 0V 0E 0D | 4V 1E 8D | 2V 0E 5D |
-| Goles a favor / partido | – | – | 1,62 | 1,71 |
-| Goles en contra / partido | – | – | 2,00 | 2,43 |
-| Goles a favor 1ª parte | – | – | 0,46 | 0,57 |
-| Goles a favor 2ª parte | – | – | 1,15 | 1,14 |
-| Goles en contra 1ª parte | – | – | 0,62 | 0,86 |
-| Goles en contra 2ª parte | – | – | 1,38 | 1,57 |
-| Más de 1,5 goles | – | – | 92% | 100% |
-| Más de 2,5 goles | – | – | 77% | 100% |
-| Más de 3,5 goles | – | – | 46% | 57% |
-| Ambos marcan | – | – | 69% | 71% |
+| Partidos analizados | 0 | 0 | 14 | 8 |
+| Forma (últimos 5) |  |  | DDVDD | DVDDD |
+| Balance | 0V 0E 0D | 0V 0E 0D | 4V 1E 9D | 2V 0E 6D |
+| Goles a favor / partido | – | – | 1,50 | 1,50 |
+| Goles en contra / partido | – | – | 1,93 | 2,25 |
+| Goles a favor 1ª parte | – | – | 0,43 | 0,50 |
+| Goles a favor 2ª parte | – | – | 1,07 | 1,00 |
+| Goles en contra 1ª parte | – | – | 0,64 | 0,88 |
+| Goles en contra 2ª parte | – | – | 1,29 | 1,38 |
+| Más de 1,5 goles | – | – | 86% | 88% |
+| Más de 2,5 goles | – | – | 71% | 88% |
+| Más de 3,5 goles | – | – | 43% | 50% |
+| Ambos marcan | – | – | 64% | 62% |
 | Portería a cero | – | – | 0% | 0% |
-| Se queda sin marcar | – | – | 31% | 29% |
-| xG a favor | – | – | 1,53 | 1,33 |
-| xG en contra | – | – | 1,67 | 1,54 |
-| Tiros / partido | – | – | 14,4 | 12,4 |
-| Tiros a puerta / partido | – | – | 5,6 | 5,7 |
-| Tiros recibidos | – | – | 14,1 | 14,9 |
-| Tiros a puerta recibidos | – | – | 5,0 | 5,6 |
-| Posesión media % | – | – | 53 | 52 |
-| Córners a favor | – | – | 3,5 | 2,1 |
-| Córners en contra | – | – | 4,3 | 4,7 |
-| Córners a favor 1ª parte | – | – | 1,9 | 1,4 |
-| Córners a favor 2ª parte | – | – | 1,6 | 0,7 |
-| Córners totales del partido | – | – | 7,8 | 6,9 |
+| Se queda sin marcar | – | – | 36% | 38% |
+| xG a favor | – | – | 1,47 | 1,25 |
+| xG en contra | – | – | 1,59 | 1,41 |
+| Tiros / partido | – | – | 14,4 | 12,8 |
+| Tiros a puerta / partido | – | – | 5,6 | 5,6 |
+| Tiros recibidos | – | – | 13,2 | 13,2 |
+| Tiros a puerta recibidos | – | – | 4,8 | 5,1 |
+| Posesión media % | – | – | 54 | 54 |
+| Córners a favor | – | – | 3,9 | 3,0 |
+| Córners en contra | – | – | 4,4 | 4,8 |
+| Córners a favor 1ª parte | – | – | 1,9 | 1,5 |
+| Córners a favor 2ª parte | – | – | 2,0 | 1,5 |
+| Córners totales del partido | – | – | 8,3 | 7,8 |
 | Córners totales 1ª parte | – | – | 4,0 | 4,0 |
-| Córners totales 2ª parte | – | – | 3,8 | 2,9 |
-| Más de 8,5 córners | – | – | 46% | 14% |
-| Más de 9,5 córners | – | – | 15% | 14% |
-| Más de 10,5 córners | – | – | 15% | 14% |
-| Faltas cometidas | – | – | 12,0 | 12,9 |
-| Faltas recibidas | – | – | 11,0 | 10,0 |
-| Amarillas propias | – | – | 1,7 | 2,0 |
-| Amarillas del rival | – | – | 1,5 | 1,4 |
-| Rojas / partido | – | – | 0,08 | 0,14 |
+| Córners totales 2ª parte | – | – | 4,3 | 3,8 |
+| Más de 8,5 córners | – | – | 50% | 25% |
+| Más de 9,5 córners | – | – | 21% | 25% |
+| Más de 10,5 córners | – | – | 21% | 25% |
+| Faltas cometidas | – | – | 11,8 | 12,4 |
+| Faltas recibidas | – | – | 11,6 | 11,1 |
+| Amarillas propias | – | – | 1,8 | 2,1 |
+| Amarillas del rival | – | – | 1,6 | 1,8 |
+| Rojas / partido | – | – | 0,07 | 0,12 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Oberlauterbach | Recibe Oberlauterbach | Tarjetas Oberlauterbach | Goles Strasbourg | Recibe Strasbourg | Tarjetas Strasbourg |
 |---|---|---|---|---|---|---|
 | 1-15' | 0 | 0 | 0 | 1 | 1 | 2 |
 | 16-30' | 0 | 0 | 0 | 1 | 2 | 2 |
-| 31-45' | 0 | 0 | 0 | 4 | 5 | 6 |
+| 31-45' | 0 | 0 | 0 | 4 | 6 | 7 |
 | 46-60' | 0 | 0 | 0 | 5 | 5 | 4 |
 | 61-75' | 0 | 0 | 0 | 2 | 4 | 4 |
-| 76-90' | 0 | 0 | 0 | 8 | 9 | 7 |
+| 76-90' | 0 | 0 | 0 | 8 | 9 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -105,33 +105,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Strasbourg
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Ligue 1 | Angers 1-0 Strasbourg | fuera | 9-5 | 15 (5) - 2 (2) | 3-4 |
 | 2026-12-05 | Ligue 1 | Strasbourg 0-2 Lorient | casa | 10-3 | 20 (5) - 10 (5) | 0-1 |
 | 2026-11-28 | Ligue 1 | Le Havre 1-3 Strasbourg | fuera | 3-5 | 26 (14) - 10 (2) | 2-0 |
 | 2026-11-21 | Ligue 1 | Strasbourg 0-1 Stade Brestois 29 | casa | 8-1 | 15 (5) - 16 (2) | 3-1 |
 | 2026-11-06 | Ligue 1 | Toulouse 3-1 Strasbourg | fuera | 1-7 | 9 (4) - 10 (5) | 3-3 |
 | 2026-11-01 | Ligue 1 | Strasbourg 5-1 Auxerre | casa | 5-0 | 19 (6) - 6 (2) | 0-4 |
-| 2026-10-25 | Ligue 1 | Rennes 3-0 Strasbourg | fuera | 4-2 | 12 (4) - 15 (5) | 3-1 |
 
 ## Jugadores de Strasbourg
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| F. Jörgensen | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
-| Gessime Yassine | M | 13 | 1043 | 4 | 4 | 21 | 1,6 | 12 | 0,9 | 18 | 38 | 2,9 | 4 | 0 |
-| P. Diop | D | 13 | 804 | 0 | 0 | 12 | 0,9 | 6 | 0,5 | 10 | 6 | 0,5 | 3 | 0 |
+| F. Jörgensen | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| Gessime Yassine | M | 14 | 1130 | 4 | 4 | 22 | 1,6 | 13 | 0,9 | 21 | 47 | 3,4 | 4 | 0 |
+| P. Diop | M | 14 | 870 | 0 | 0 | 12 | 0,9 | 6 | 0,4 | 11 | 7 | 0,5 | 3 | 0 |
+| Abdoul Karim Coulibaly | D | 12 | 846 | 0 | 0 | 4 | 0,3 | 2 | 0,2 | 4 | 2 | 0,2 | 1 | 0 |
 | G. Antwi | D | 9 | 799 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 9 | 2 | 0,2 | 0 | 0 |
-| Abdoul Karim Coulibaly | D | 11 | 756 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 4 | 1 | 0,1 | 1 | 0 |
-| Oso | D | 8 | 720 | 0 | 2 | 7 | 0,9 | 2 | 0,2 | 6 | 11 | 1,4 | 1 | 0 |
-| G. Reyna | M | 12 | 705 | 3 | 0 | 11 | 0,9 | 6 | 0,5 | 7 | 11 | 0,9 | 1 | 0 |
-| L. Høgsberg | D | 9 | 648 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 8 | 0,9 | 0 | 0 |
-| J. Mitchell | D | 8 | 640 | 0 | 0 | 4 | 0,5 | 1 | 0,1 | 6 | 1 | 0,1 | 1 | 0 |
-| S. Nanasi | M | 10 | 634 | 1 | 3 | 16 | 1,6 | 8 | 0,8 | 3 | 3 | 0,3 | 1 | 0 |
-| S. El Mourabet | M | 11 | 627 | 1 | 0 | 9 | 0,8 | 3 | 0,3 | 7 | 7 | 0,6 | 0 | 1 |
-| Diogo Sousa | M | 12 | 623 | 1 | 1 | 10 | 0,8 | 4 | 0,3 | 13 | 4 | 0,3 | 2 | 0 |
-| C. Harder | F | 11 | 593 | 3 | 1 | 16 | 1,5 | 9 | 0,8 | 15 | 8 | 0,7 | 1 | 0 |
+| G. Reyna | M | 13 | 771 | 3 | 0 | 12 | 0,9 | 6 | 0,5 | 8 | 13 | 1,0 | 1 | 0 |
+| Oso | D | 9 | 765 | 0 | 2 | 8 | 0,9 | 3 | 0,3 | 6 | 13 | 1,4 | 2 | 0 |
+| L. Høgsberg | D | 10 | 738 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 8 | 9 | 0,9 | 0 | 0 |
+| J. Mitchell | D | 9 | 730 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 7 | 1 | 0,1 | 2 | 0 |
+| S. El Mourabet | M | 12 | 717 | 1 | 0 | 12 | 1,0 | 5 | 0,4 | 7 | 7 | 0,6 | 0 | 1 |
+| C. Harder | F | 12 | 683 | 3 | 1 | 17 | 1,4 | 9 | 0,8 | 15 | 8 | 0,7 | 1 | 0 |
+| S. Nanasi | M | 11 | 658 | 1 | 3 | 16 | 1,5 | 8 | 0,7 | 3 | 3 | 0,3 | 1 | 0 |
+| Diogo Sousa | M | 13 | 647 | 1 | 1 | 10 | 0,8 | 4 | 0,3 | 14 | 4 | 0,3 | 2 | 0 |
 | I. Doukouré | D | 7 | 530 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 5 | 4 | 0,6 | 1 | 0 |
 | Dário Essugo | M | 9 | 518 | 2 | 1 | 8 | 0,9 | 2 | 0,2 | 7 | 11 | 1,2 | 2 | 0 |
-| J. Ortega | F | 13 | 506 | 1 | 1 | 8 | 0,6 | 5 | 0,4 | 18 | 2 | 0,2 | 1 | 0 |
-| M. Godo | M | 6 | 394 | 1 | 0 | 14 | 2,3 | 5 | 0,8 | 5 | 10 | 1,7 | 0 | 0 |
-| S. Amo-Ameyaw | F | 11 | 328 | 2 | 1 | 13 | 1,2 | 7 | 0,6 | 4 | 4 | 0,4 | 1 | 0 |
-| M. Del Blanco | D | 4 | 199 | 0 | 0 | 6 | 1,5 | 0 | 0,0 | 4 | 2 | 0,5 | 0 | 0 |
+| J. Ortega | F | 14 | 512 | 1 | 1 | 9 | 0,6 | 5 | 0,4 | 18 | 2 | 0,1 | 1 | 0 |
+| M. Godo | M | 7 | 478 | 1 | 0 | 15 | 2,1 | 5 | 0,7 | 5 | 11 | 1,6 | 0 | 0 |
+| S. Amo-Ameyaw | F | 12 | 331 | 2 | 1 | 13 | 1,1 | 7 | 0,6 | 4 | 5 | 0,4 | 1 | 0 |
+| M. Del Blanco | D | 5 | 244 | 0 | 0 | 7 | 1,4 | 0 | 0,0 | 5 | 3 | 0,6 | 1 | 0 |
 | Andrew Omobamidele | D | 2 | 180 | 0 | 0 | 1 | 0,5 | 0 | 0,0 | 1 | 0 | 0,0 | 0 | 0 |

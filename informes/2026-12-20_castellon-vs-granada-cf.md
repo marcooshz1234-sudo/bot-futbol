@@ -1,7 +1,7 @@
 # Castellón – Granada CF
 **Segunda División** · Regular Season - 19 · 20/12/2026 21:00 (hora España) · Estadio Municipal de Castalia
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -63,7 +63,10 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 _Sin bajas comunicadas por ahora._
 
 ## Enfrentamientos directos recientes
-_Sin precedentes recientes._
+- 2026-04-06 · Segunda División: Castellón 3-2 Granada CF
+- 2026-01-11 · Segunda División: Granada CF 0-0 Castellón
+- 2025-05-25 · Segunda División: Granada CF 2-1 Castellón
+- 2024-10-22 · Segunda División: Castellón 2-3 Granada CF
 
 ## Últimos partidos de Castellón
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

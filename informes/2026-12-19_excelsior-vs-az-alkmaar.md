@@ -1,7 +1,7 @@
 # Excelsior – AZ Alkmaar
 **Eredivisie** · Regular Season - 17 · 19/12/2026 16:30 (hora España) · Stadion Woudestein
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
 _Actualizadas: 12/12 20:15_
@@ -53,52 +53,52 @@ _Actualizadas: 12/12 20:15_
 ## Estadísticas de equipo
 | | Excelsior (total) | Excelsior en casa | AZ Alkmaar (total) | AZ Alkmaar fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 7 | 21 | 11 |
-| Forma (últimos 5) | EVVDD | VDDDD | VDEVV | EVVDV |
-| Balance | 6V 3E 7D | 2V 0E 5D | 12V 3E 6D | 6V 2E 3D |
-| Goles a favor / partido | 1,50 | 0,86 | 2,05 | 2,27 |
-| Goles en contra / partido | 2,00 | 2,86 | 1,24 | 1,18 |
-| Goles a favor 1ª parte | 0,75 | 0,29 | 0,52 | 0,55 |
-| Goles a favor 2ª parte | 0,75 | 0,57 | 1,52 | 1,73 |
-| Goles en contra 1ª parte | 0,88 | 1,29 | 0,71 | 0,91 |
-| Goles en contra 2ª parte | 1,12 | 1,57 | 0,52 | 0,27 |
-| Más de 1,5 goles | 81% | 71% | 81% | 82% |
-| Más de 2,5 goles | 75% | 71% | 52% | 55% |
-| Más de 3,5 goles | 44% | 29% | 38% | 55% |
-| Ambos marcan | 50% | 57% | 57% | 55% |
-| Portería a cero | 25% | 14% | 24% | 18% |
-| Se queda sin marcar | 25% | 29% | 19% | 27% |
-| xG a favor | 1,28 | 1,06 | 2,04 | 1,70 |
-| xG en contra | 1,81 | 2,14 | 1,25 | 1,36 |
-| Tiros / partido | 11,2 | 11,3 | 17,0 | 16,9 |
-| Tiros a puerta / partido | 3,8 | 2,7 | 6,1 | 6,3 |
-| Tiros recibidos | 14,8 | 13,9 | 10,4 | 11,8 |
-| Tiros a puerta recibidos | 5,3 | 6,3 | 3,3 | 3,6 |
+| Partidos analizados | 17 | 7 | 21 | 11 |
+| Forma (últimos 5) | VEVVD | VDDDD | VDEVV | EVVDV |
+| Balance | 7V 3E 7D | 2V 0E 5D | 12V 3E 6D | 6V 2E 3D |
+| Goles a favor / partido | 1,53 | 0,86 | 2,05 | 2,27 |
+| Goles en contra / partido | 1,88 | 2,86 | 1,24 | 1,18 |
+| Goles a favor 1ª parte | 0,82 | 0,29 | 0,52 | 0,55 |
+| Goles a favor 2ª parte | 0,71 | 0,57 | 1,52 | 1,73 |
+| Goles en contra 1ª parte | 0,82 | 1,29 | 0,71 | 0,91 |
+| Goles en contra 2ª parte | 1,06 | 1,57 | 0,52 | 0,27 |
+| Más de 1,5 goles | 82% | 71% | 81% | 82% |
+| Más de 2,5 goles | 71% | 71% | 52% | 55% |
+| Más de 3,5 goles | 41% | 29% | 38% | 55% |
+| Ambos marcan | 47% | 57% | 57% | 55% |
+| Portería a cero | 29% | 14% | 24% | 18% |
+| Se queda sin marcar | 24% | 29% | 19% | 27% |
+| xG a favor | 1,39 | 1,06 | 2,04 | 1,70 |
+| xG en contra | 1,78 | 2,14 | 1,25 | 1,36 |
+| Tiros / partido | 11,7 | 11,3 | 17,0 | 16,9 |
+| Tiros a puerta / partido | 4,2 | 2,7 | 6,1 | 6,3 |
+| Tiros recibidos | 15,1 | 13,9 | 10,4 | 11,8 |
+| Tiros a puerta recibidos | 5,2 | 6,3 | 3,3 | 3,6 |
 | Posesión media % | 43 | 45 | 57 | 59 |
-| Córners a favor | 4,3 | 4,9 | 6,7 | 6,6 |
-| Córners en contra | 5,1 | 4,4 | 3,7 | 4,1 |
-| Córners a favor 1ª parte | 2,0 | 2,3 | 2,5 | 2,3 |
-| Córners a favor 2ª parte | 2,3 | 2,6 | 4,2 | 4,4 |
+| Córners a favor | 4,4 | 4,9 | 6,7 | 6,6 |
+| Córners en contra | 4,9 | 4,4 | 3,7 | 4,1 |
+| Córners a favor 1ª parte | 2,2 | 2,3 | 2,5 | 2,3 |
+| Córners a favor 2ª parte | 2,2 | 2,6 | 4,2 | 4,4 |
 | Córners totales del partido | 9,4 | 9,3 | 10,4 | 10,7 |
-| Córners totales 1ª parte | 4,2 | 5,0 | 4,2 | 4,3 |
-| Córners totales 2ª parte | 5,1 | 4,3 | 6,2 | 6,5 |
-| Más de 8,5 córners | 56% | 43% | 71% | 82% |
-| Más de 9,5 córners | 44% | 29% | 52% | 55% |
-| Más de 10,5 córners | 31% | 14% | 52% | 55% |
+| Córners totales 1ª parte | 4,3 | 5,0 | 4,2 | 4,3 |
+| Córners totales 2ª parte | 5,0 | 4,3 | 6,2 | 6,5 |
+| Más de 8,5 córners | 53% | 43% | 71% | 82% |
+| Más de 9,5 córners | 41% | 29% | 52% | 55% |
+| Más de 10,5 córners | 29% | 14% | 52% | 55% |
 | Faltas cometidas | 11,6 | 8,9 | 12,0 | 12,1 |
-| Faltas recibidas | 8,0 | 7,0 | 12,5 | 12,0 |
-| Amarillas propias | 1,1 | 1,0 | 1,9 | 1,7 |
-| Amarillas del rival | 1,1 | 0,9 | 1,9 | 1,8 |
+| Faltas recibidas | 7,7 | 7,0 | 12,5 | 12,0 |
+| Amarillas propias | 1,2 | 1,0 | 1,9 | 1,7 |
+| Amarillas del rival | 1,0 | 0,9 | 1,9 | 1,8 |
 | Rojas / partido | 0,06 | 0,14 | 0,05 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Excelsior | Recibe Excelsior | Tarjetas Excelsior | Goles AZ Alkmaar | Recibe AZ Alkmaar | Tarjetas AZ Alkmaar |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 7 | 1 | 3 | 7 | 3 |
-| 16-30' | 2 | 0 | 1 | 5 | 5 | 7 |
+| 1-15' | 4 | 7 | 1 | 3 | 7 | 3 |
+| 16-30' | 3 | 0 | 2 | 5 | 5 | 7 |
 | 31-45' | 7 | 7 | 4 | 3 | 3 | 6 |
 | 46-60' | 3 | 4 | 1 | 8 | 4 | 7 |
-| 61-75' | 4 | 7 | 4 | 8 | 2 | 5 |
+| 61-75' | 4 | 7 | 5 | 8 | 2 | 5 |
 | 76-90' | 5 | 7 | 8 | 16 | 5 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -117,35 +117,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Excelsior
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Eredivisie | PEC Zwolle 0-2 Excelsior | fuera | 6-2 | 19 (12) - 20 (4) | 2-0 |
 | 2026-12-01 | KNVB Beker | Willem II 1-1 Excelsior | fuera | 7-3 | 22 (5) - 16 (5) | 1-4 |
 | 2026-11-28 | Eredivisie | Excelsior 1-0 Telstar | casa | 12-4 | 19 (4) - 7 (2) | 0-1 |
 | 2026-11-21 | Eredivisie | Feyenoord 2-3 Excelsior | fuera | 4-8 | 9 (5) - 16 (3) | 2-0 |
 | 2026-11-07 | Eredivisie | Excelsior 0-1 GO Ahead Eagles | casa | 7-0 | 14 (2) - 6 (2) | 1-1 |
 | 2026-11-01 | Eredivisie | Excelsior 0-9 Twente | casa | 0-8 | 0 (0) - 28 (15) | 1-1 |
-| 2026-10-28 | KNVB Beker | MVV 0-3 Excelsior | fuera | 1-6 | 9 (6) - 16 (6) | 0-1 |
 
 ## Jugadores de Excelsior
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Jan Plug | D | 16 | 1470 | 0 | 0 | 5 | 0,3 | 2 | 0,1 | 7 | 4 | 0,2 | 2 | 0 |
-| Irakli Yegoian | M | 16 | 1397 | 6 | 5 | 29 | 1,8 | 14 | 0,9 | 15 | 19 | 1,2 | 2 | 0 |
+| J. Plug | D | 17 | 1560 | 0 | 0 | 5 | 0,3 | 2 | 0,1 | 7 | 4 | 0,2 | 2 | 0 |
+| I. Yegoian | M | 17 | 1487 | 6 | 7 | 30 | 1,8 | 14 | 0,8 | 17 | 21 | 1,2 | 3 | 0 |
+| S. van Gassel | G | 16 | 1440 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,1 | 0 | 0 |
+| L. Hartjes | M | 16 | 1419 | 2 | 0 | 7 | 0,4 | 5 | 0,3 | 17 | 9 | 0,6 | 2 | 0 |
 | Casper Widell | D | 16 | 1396 | 2 | 0 | 9 | 0,6 | 2 | 0,1 | 17 | 10 | 0,6 | 1 | 0 |
-| S. van Gassel | G | 15 | 1350 | 0 | 2 | 0 | 0,0 | 0 | 0,0 | 1 | 2 | 0,1 | 0 | 0 |
-| Lennard Hartjes | M | 15 | 1329 | 2 | 0 | 6 | 0,4 | 4 | 0,3 | 16 | 9 | 0,6 | 2 | 0 |
-| R. Meissen | D | 15 | 1289 | 1 | 0 | 4 | 0,3 | 2 | 0,1 | 13 | 5 | 0,3 | 1 | 0 |
-| Aymen Sliti | F | 16 | 924 | 5 | 2 | 21 | 1,3 | 10 | 0,6 | 1 | 11 | 0,7 | 0 | 0 |
-| Ágúst Orri Thorsteinsson | F | 13 | 839 | 0 | 3 | 4 | 0,3 | 2 | 0,2 | 15 | 9 | 0,7 | 2 | 0 |
+| R. Meissen | D | 16 | 1379 | 1 | 0 | 5 | 0,3 | 2 | 0,1 | 15 | 5 | 0,3 | 1 | 0 |
+| A. Sliti | F | 17 | 998 | 6 | 2 | 25 | 1,5 | 14 | 0,8 | 1 | 11 | 0,6 | 0 | 0 |
+| Á. Þorsteinsson | F | 14 | 928 | 0 | 3 | 7 | 0,5 | 4 | 0,3 | 15 | 9 | 0,6 | 2 | 0 |
+| Eric Emanuel da Silva Moreira | F | 13 | 786 | 0 | 0 | 8 | 0,6 | 3 | 0,2 | 12 | 11 | 0,8 | 1 | 0 |
 | S. Janssen | D | 13 | 764 | 0 | 3 | 1 | 0,1 | 0 | 0,0 | 11 | 4 | 0,3 | 1 | 0 |
-| Eric da Silva Moreira | D | 12 | 763 | 0 | 0 | 7 | 0,6 | 2 | 0,2 | 12 | 11 | 0,9 | 1 | 0 |
 | D. Garden | F | 13 | 732 | 3 | 0 | 12 | 0,9 | 5 | 0,4 | 13 | 5 | 0,4 | 0 | 0 |
-| Kasey Bos | F | 11 | 611 | 0 | 0 | 5 | 0,5 | 0 | 0,0 | 8 | 6 | 0,5 | 1 | 0 |
+| K. Bos | D | 12 | 701 | 0 | 0 | 5 | 0,4 | 0 | 0,0 | 11 | 6 | 0,5 | 1 | 0 |
 | Noah Naujoks | M | 9 | 598 | 2 | 0 | 5 | 0,6 | 2 | 0,2 | 13 | 5 | 0,6 | 0 | 0 |
-| Daniel van Vianen | M | 9 | 528 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 2 | 8 | 0,9 | 0 | 0 |
-| Mario Domínguez | F | 11 | 464 | 1 | 0 | 13 | 1,2 | 5 | 0,5 | 6 | 2 | 0,2 | 1 | 0 |
-| Ilano Silva Timas | F | 10 | 383 | 0 | 2 | 4 | 0,4 | 0 | 0,0 | 6 | 8 | 0,8 | 0 | 0 |
-| Nesto Groen | F | 9 | 260 | 1 | 0 | 8 | 0,9 | 4 | 0,4 | 9 | 0 | 0,0 | 1 | 1 |
+| D. van Vianen | M | 10 | 595 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 2 | 8 | 0,8 | 0 | 0 |
+| Mario Domínguez | F | 12 | 538 | 2 | 0 | 18 | 1,5 | 8 | 0,7 | 7 | 3 | 0,2 | 1 | 0 |
+| I. Silva Timas | F | 11 | 399 | 0 | 2 | 4 | 0,4 | 0 | 0,0 | 7 | 8 | 0,7 | 0 | 0 |
+| N. Groen | F | 10 | 276 | 1 | 0 | 9 | 0,9 | 5 | 0,5 | 9 | 0 | 0,0 | 1 | 1 |
 | Alireza Jahanbakhsh | F | 11 | 216 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 7 | 2 | 0,2 | 1 | 0 |
-| Osman Turay | D | 4 | 198 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 1 | 0 | 0,0 | 0 | 0 |
+| O. Turay | D | 5 | 199 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 1 | 0 | 0,0 | 0 | 0 |
 | Valentin Sulzbacher | M | 8 | 197 | 1 | 0 | 3 | 0,4 | 1 | 0,1 | 10 | 4 | 0,5 | 2 | 0 |
 
 ## Últimos partidos de AZ Alkmaar

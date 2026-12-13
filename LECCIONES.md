@@ -1,5 +1,53 @@
 # Lecciones del bot
 
+## 2026-12-12
+
+```
+🧠 LECCIONES DEL 12/12
+Picks del bot: 16 ✅ · 10 ❌
+
+❌ Lo que falló en lo publicado:
+• Abduqodir Khusanov comete 1+ faltas → 0 de 1 falta
+• Ambos marcan en Fulham–Brentford → 1 de 2 equipos que marcan
+• Ambos marcan en Ipswich–Newcastle → 1 de 2 equipos que marcan
+• Ambos marcan en Le Havre–Le Mans → 1 de 2 equipos que marcan
+• Ambos marcan en Malaga–Barcelona → 1 de 2 equipos que marcan
+• Amine Sbai: 2+ tiros → 0 de 2 tiros
+• Angers marca 2 o más → 1 de 2 goles
+• Anton Kade: 3+ tiros → 2 de 3 tiros
+• Blackburn gana alguna de las dos partes → Marcador: 0–1
+• Bologna hace más de 3,5 córners → 3 de 4 córners
+• Bologna o empate → Marcador: 2–1
+• Dango Ouattara: 2+ tiros → 1 de 2 tiros (con K. Schade, que entró por él)
+• Elye Wahi marca → 0 de 1 gol
+• Empate en 1. FC Köln–RB Leipzig → Marcador: 4–1
+• Empate en Fulham–Brentford → Marcador: 0–2
+
+❌ Fallos de los picks del bot y por qué:
+• Gana el Stade Brestois 29 — resultado 0-1
+• Malaga marca — Malaga no marcó lo esperado (0-6)
+• Gana el Blackburn — resultado 0-1
+• Blackburn gana alguna de las dos partes — no llegó a la línea (0-1)
+• Gana el Eintracht Frankfurt — resultado 2-2
+• Ambos marcan en Malaga–Barcelona — solo marcó un equipo o ninguno (0-6)
+• Leeds hace más de 3,5 córners — no llegó a la línea (0-0)
+• Ambos marcan en Lusitânia Lourosa–Tondela — solo marcó un equipo o ninguno (4-0)
+• Blackburn ve más de 1,5 tarjetas — no llegó a la línea (0-1)
+• Real Betis ve más de 1,5 tarjetas — no llegó a la línea (1-1)
+
+⚠️ Partidos donde cayeron varios picks a la vez (van ligados, no conviene meter dos del mismo partido en distintas combis): Malaga–Barcelona, Blackburn–Derby
+
+📐 Modelo: 511/823 aciertos reales (62%) frente al 70% que prometían las estadísticas y el 69% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo tipo tarjetas: 30/53 (-7 pts)
+⬇️ castigo liga Segunda Liga: 2/5 (-5 pts)
+⬆️ premio mercado Home Team Total Cards|Over 1.5: 23/35 (+4 pts)
+⬇️ castigo mercado Both Teams Score|Yes: 15/31 (-3 pts)
+⬇️ castigo liga LaLiga: 39/67 (-3 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-11
 
 ```

@@ -1,10 +1,10 @@
 # Espanyol W – Sevilla W
 **Liga F** · Regular Season - 14 · 13/12/2026 16:00 (hora España) · Ciutat Esportiva Dani Jarque
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:13_
+_Actualizadas: 13/12 05:38_
 
 - **1X2:** 1 **2.55**  ·  X **3.20**  ·  2 **2.45**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.28**  ·  X2 **1.44**
@@ -27,6 +27,9 @@ _Actualizadas: 12/12 20:13_
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **5.50** · menos **1.12**
+- **Córners más/menos:**
+    - 7,5: más **1.73** · menos **2.00**
+    - 8: más **1.98** · menos **1.82**
 - **1X2 descanso:** 1 **3.20**  ·  X **2.10**  ·  2 **3.10**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.28** · menos **3.50**
@@ -40,6 +43,7 @@ _Actualizadas: 12/12 20:13_
 - **Win Both Halves:** 1 **10.00**  ·  2 **9.00**
 - **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **9.50**  ·  Away/No **4.33**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.25**
+- **Total Corners (1st Half):** Más de 3.5 **1.85**  ·  Menos de 3.5 **1.95**  ·  Exactamente 4 **5.00**  ·  Más de 4 **2.75**  ·  Menos de 4 **1.91**
 
 ## Estadísticas de equipo
 | | Espanyol W (total) | Espanyol W en casa | Sevilla W (total) | Sevilla W fuera |

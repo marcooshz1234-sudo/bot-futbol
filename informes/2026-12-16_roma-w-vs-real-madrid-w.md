@@ -1,7 +1,7 @@
 # Roma W – Real Madrid W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Stadio Tre Fontane
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,21 +9,21 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Roma W (total) | Roma W en casa | Real Madrid W (total) | Real Madrid W fuera |
 |---|---|---|---|---|
-| Partidos analizados | 5 | 2 | 20 | 9 |
-| Forma (últimos 5) | VVDDE | VD | VVVEV | VEVED |
-| Balance | 2V 1E 2D | 1V 0E 1D | 13V 6E 1D | 5V 3E 1D |
-| Goles a favor / partido | 1,00 | 1,00 | 2,65 | 2,33 |
-| Goles en contra / partido | 2,20 | 3,50 | 1,40 | 1,78 |
-| Goles a favor 1ª parte | 0,60 | 1,00 | 1,05 | 1,11 |
-| Goles a favor 2ª parte | 0,40 | 0,00 | 1,60 | 1,22 |
-| Goles en contra 1ª parte | 0,60 | 1,00 | 0,70 | 1,00 |
-| Goles en contra 2ª parte | 1,60 | 2,50 | 0,70 | 0,78 |
+| Partidos analizados | 5 | 2 | 21 | 10 |
+| Forma (últimos 5) | VVDDE | VD | VVVVE | VVEVE |
+| Balance | 2V 1E 2D | 1V 0E 1D | 14V 6E 1D | 6V 3E 1D |
+| Goles a favor / partido | 1,00 | 1,00 | 2,67 | 2,40 |
+| Goles en contra / partido | 2,20 | 3,50 | 1,43 | 1,80 |
+| Goles a favor 1ª parte | 0,60 | 1,00 | 1,05 | 1,10 |
+| Goles a favor 2ª parte | 0,40 | 0,00 | 1,62 | 1,30 |
+| Goles en contra 1ª parte | 0,60 | 1,00 | 0,76 | 1,10 |
+| Goles en contra 2ª parte | 1,60 | 2,50 | 0,67 | 0,70 |
 | Más de 1,5 goles | 80% | 100% | 95% | 100% |
-| Más de 2,5 goles | 60% | 100% | 70% | 56% |
-| Más de 3,5 goles | 40% | 50% | 60% | 56% |
-| Ambos marcan | 40% | 50% | 70% | 67% |
-| Portería a cero | 20% | 0% | 25% | 22% |
-| Se queda sin marcar | 60% | 50% | 10% | 11% |
+| Más de 2,5 goles | 60% | 100% | 71% | 60% |
+| Más de 3,5 goles | 40% | 50% | 62% | 60% |
+| Ambos marcan | 40% | 50% | 71% | 70% |
+| Portería a cero | 20% | 0% | 24% | 20% |
+| Se queda sin marcar | 60% | 50% | 10% | 10% |
 | xG a favor | 1,03 | 2,02 | 3,63 | 1,33 |
 | xG en contra | 1,27 | 1,64 | 1,47 | 2,65 |
 | Tiros / partido | 9,0 | 7,5 | 17,8 | 12,0 |
@@ -50,12 +50,12 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Roma W | Recibe Roma W | Tarjetas Roma W | Goles Real Madrid W | Recibe Real Madrid W | Tarjetas Real Madrid W |
 |---|---|---|---|---|---|---|
-| 1-15' | 0 | 0 | 1 | 7 | 2 | 1 |
-| 16-30' | 2 | 1 | 1 | 4 | 3 | 7 |
+| 1-15' | 0 | 0 | 1 | 8 | 2 | 1 |
+| 16-30' | 2 | 1 | 1 | 4 | 5 | 7 |
 | 31-45' | 1 | 2 | 1 | 10 | 9 | 6 |
-| 46-60' | 1 | 3 | 1 | 5 | 6 | 4 |
-| 61-75' | 0 | 3 | 1 | 12 | 3 | 4 |
-| 76-90' | 1 | 2 | 1 | 15 | 5 | 12 |
+| 46-60' | 1 | 3 | 1 | 5 | 6 | 5 |
+| 61-75' | 0 | 3 | 1 | 13 | 3 | 5 |
+| 76-90' | 1 | 2 | 1 | 16 | 5 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -81,12 +81,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Real Madrid W
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Liga F | Deportivo Alavés W 2-3 Real Madrid W | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-12-08 | Liga F | Real Madrid W 8-0 Madrid CFF W | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-22 | Liga F | Granada 1-5 Real Madrid W | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-18 | Champions Femenina | Real Madrid W 3-1 Inter Milano W | casa | 12-5 | 30 (12) - 14 (2) | 2-2 |
 | 2026-11-14 | Liga F | Real Madrid W 3-3 FC Levante Badalona W | casa | –-– | – (–) - – (–) | –-– |
 | 2026-11-10 | Champions Femenina | Real Madrid W 3-0 Paris FC W | casa | 5-1 | 23 (9) - 8 (2) | 2-0 |
-| 2026-11-07 | Liga F | Athletic Club W 1-1 Real Madrid W | fuera | –-– | – (–) - – (–) | –-– |
 
 ## Jugadores de Real Madrid W
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

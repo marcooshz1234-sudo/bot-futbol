@@ -1,10 +1,10 @@
 # Edf Logrono W – Deportivo de La Coruña W
 **Liga F** · Regular Season - 14 · 13/12/2026 18:30 (hora España) · Estadio Las Gaunas
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:13_
+_Actualizadas: 13/12 05:39_
 
 - **1X2:** 1 **2.10**  ·  X **3.30**  ·  2 **3.00**
 - **Doble oportunidad:** 1X **1.30**  ·  12 **1.25**  ·  X2 **1.60**
@@ -29,6 +29,8 @@ _Actualizadas: 12/12 20:13_
     - 0,5: más **1.36** · menos **3.00**
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **6.50** · menos **1.10**
+- **Córners más/menos:**
+    - 8,5: más **1.82** · menos **1.98**
 - **1X2 descanso:** 1 **2.75**  ·  X **2.20**  ·  2 **3.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
@@ -42,6 +44,7 @@ _Actualizadas: 12/12 20:13_
 - **Win Both Halves:** 1 **7.00**  ·  2 **11.00**
 - **Results/Both Teams Score:** Home/Yes **4.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **6.00**  ·  Home/No **3.75**  ·  Draw/No **11.00**  ·  Away/No **5.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.40**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.38**  ·  Menos de 4 **2.20**
 
 ## Estadísticas de equipo
 | | Edf Logrono W (total) | Edf Logrono W en casa | Deportivo de La Coruña W (total) | Deportivo de La Coruña W fuera |

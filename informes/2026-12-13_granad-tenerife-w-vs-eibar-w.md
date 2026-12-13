@@ -1,10 +1,10 @@
 # Granad. Tenerife W – Eibar W
 **Liga F** · Regular Season - 14 · 13/12/2026 17:30 (hora España) · Estadio Francisco Suarez
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:13_
+_Actualizadas: 13/12 05:39_
 
 - **1X2:** 1 **1.75**  ·  X **3.25**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **1.91**
@@ -27,6 +27,9 @@ _Actualizadas: 12/12 20:13_
 - **Goles del visitante:**
     - 0,5: más **1.73** · menos **2.00**
     - 1,5: más **4.33** · menos **1.20**
+- **Córners más/menos:**
+    - 7,5: más **1.67** · menos **2.10**
+    - 8: más **1.95** · menos **1.85**
 - **1X2 descanso:** 1 **2.38**  ·  X **2.05**  ·  2 **5.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.33** · menos **3.25**
@@ -39,6 +42,7 @@ _Actualizadas: 12/12 20:13_
 - **Win Both Halves:** 1 **5.50**  ·  2 **21.00**
 - **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **11.00**  ·  Home/No **2.62**  ·  Draw/No **7.50**  ·  Away/No **6.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **3.00**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **1.91**
+- **Total Corners (1st Half):** Más de 3.5 **1.80**  ·  Menos de 3.5 **2.00**  ·  Exactamente 4 **5.00**  ·  Más de 4 **2.75**  ·  Menos de 4 **1.95**
 
 ## Estadísticas de equipo
 | | Granad. Tenerife W (total) | Granad. Tenerife W en casa | Eibar W (total) | Eibar W fuera |

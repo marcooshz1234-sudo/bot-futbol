@@ -1,10 +1,10 @@
 # Pergolettese – Desenzano Calvina
 **Serie C** · Girone A - 18 · 13/12/2026 14:30 (hora España) · Giuseppe Voltini
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:13_
+_Actualizadas: 13/12 05:38_
 
 - **1X2:** 1 **2.10**  ·  X **3.10**  ·  2 **3.10**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.28**  ·  X2 **1.60**
@@ -27,6 +27,9 @@ _Actualizadas: 12/12 20:13_
     - 0,5: más **1.50** · menos **2.50**
     - 1,5: más **3.40** · menos **1.30**
     - 2,5: más **8.00** · menos **1.06**
+- **Córners más/menos:**
+    - 8,5: más **1.73** · menos **2.00**
+    - 9: más **1.98** · menos **1.82**
 - **1X2 descanso:** 1 **2.88**  ·  X **2.00**  ·  2 **3.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.30** · menos **3.40**
@@ -39,6 +42,7 @@ _Actualizadas: 12/12 20:13_
 - **Win Both Halves:** 1 **8.00**  ·  2 **13.00**
 - **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **7.50**  ·  Home/No **3.40**  ·  Draw/No **7.50**  ·  Away/No **5.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.75**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.00**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.25**  ·  Menos de 4 **2.30**
 
 ## Estadísticas de equipo
 | | Pergolettese (total) | Pergolettese en casa | Desenzano Calvina (total) | Desenzano Calvina fuera |

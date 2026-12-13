@@ -1,10 +1,10 @@
 # Lecce – Inter
 **Serie A** · Regular Season - 16 · 18/12/2026 20:45 (hora España) · Stadio Via del Mare
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:39_
+_Actualizadas: 13/12 05:40_
 
 - **1X2:** 1 **8.00**  ·  X **5.50**  ·  2 **1.30**
 - **Doble oportunidad:** 1X **3.40**  ·  12 **1.14**  ·  X2 **1.08**
@@ -13,7 +13,7 @@ _Actualizadas: 11/12 23:39_
     - 1,5: más **1.11** · menos **6.50**
     - 2,5: más **1.40** · menos **3.00**
     - 3,5: más **2.00** · menos **1.80**
-    - 4,5: más **3.40** · menos **1.33**
+    - 4,5: más **3.20** · menos **1.36**
     - 5,5: más **5.50** · menos **1.14**
     - 6,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**

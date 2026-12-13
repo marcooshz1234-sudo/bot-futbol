@@ -1,10 +1,10 @@
 # Novara – Union Brescia
 **Serie C** · Girone A - 18 · 13/12/2026 14:30 (hora España) · Stadio Silvio Piola
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:13_
+_Actualizadas: 13/12 05:38_
 
 - **1X2:** 1 **4.33**  ·  X **3.50**  ·  2 **1.67**
 - **Doble oportunidad:** 1X **2.00**  ·  12 **1.22**  ·  X2 **1.14**
@@ -30,6 +30,7 @@ _Actualizadas: 12/12 20:13_
     - 3,5: más **8.00** · menos **1.06**
 - **Córners más/menos:**
     - 8,5: más **1.73** · menos **2.00**
+    - 9: más **1.98** · menos **1.82**
 - **1X2 descanso:** 1 **5.00**  ·  X **2.10**  ·  2 **2.25**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.28** · menos **3.50**
@@ -42,6 +43,7 @@ _Actualizadas: 12/12 20:13_
 - **Win Both Halves:** 1 **21.00**  ·  2 **5.00**
 - **Results/Both Teams Score:** Home/Yes **10.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **4.33**  ·  Home/No **8.00**  ·  Draw/No **9.00**  ·  Away/No **2.62**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.62**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.10**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.82**  ·  Menos de 4 **1.98**
 
 ## Estadísticas de equipo
 | | Novara (total) | Novara en casa | Union Brescia (total) | Union Brescia fuera |

@@ -1,7 +1,7 @@
 # GO Ahead Eagles – Ajax
 **Eredivisie** · Regular Season - 17 · 20/12/2026 16:45 (hora España) · De Adelaarshorst
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
 _Actualizadas: 12/12 20:16_
@@ -54,42 +54,42 @@ _Actualizadas: 12/12 20:16_
 ## Estadísticas de equipo
 | | GO Ahead Eagles (total) | GO Ahead Eagles en casa | Ajax (total) | Ajax fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 8 | 27 | 13 |
-| Forma (últimos 5) | VVDDV | VVDVE | DVVEV | DEEVV |
-| Balance | 7V 5E 5D | 5V 2E 1D | 18V 6E 3D | 8V 3E 2D |
-| Goles a favor / partido | 2,06 | 2,50 | 2,96 | 2,92 |
-| Goles en contra / partido | 2,00 | 1,38 | 1,22 | 1,31 |
-| Goles a favor 1ª parte | 0,71 | 0,75 | 1,37 | 1,00 |
-| Goles a favor 2ª parte | 1,35 | 1,75 | 1,59 | 1,92 |
-| Goles en contra 1ª parte | 0,76 | 0,38 | 0,59 | 0,54 |
-| Goles en contra 2ª parte | 1,24 | 1,00 | 0,63 | 0,77 |
-| Más de 1,5 goles | 88% | 88% | 96% | 100% |
-| Más de 2,5 goles | 76% | 75% | 78% | 77% |
-| Más de 3,5 goles | 71% | 62% | 67% | 62% |
-| Ambos marcan | 65% | 75% | 70% | 77% |
-| Portería a cero | 18% | 12% | 26% | 15% |
-| Se queda sin marcar | 18% | 12% | 4% | 8% |
-| xG a favor | 1,54 | 1,44 | 2,04 | 1,97 |
-| xG en contra | 1,63 | 1,28 | 1,33 | 1,57 |
-| Tiros / partido | 15,1 | 17,0 | 20,7 | 17,2 |
-| Tiros a puerta / partido | 5,9 | 6,6 | 7,9 | 7,0 |
+| Partidos analizados | 18 | 8 | 27 | 13 |
+| Forma (últimos 5) | DVVDD | VVDVE | DVVEV | DEEVV |
+| Balance | 7V 5E 6D | 5V 2E 1D | 18V 6E 3D | 8V 3E 2D |
+| Goles a favor / partido | 1,94 | 2,50 | 2,96 | 2,92 |
+| Goles en contra / partido | 2,06 | 1,38 | 1,22 | 1,31 |
+| Goles a favor 1ª parte | 0,67 | 0,75 | 1,37 | 1,00 |
+| Goles a favor 2ª parte | 1,28 | 1,75 | 1,59 | 1,92 |
+| Goles en contra 1ª parte | 0,72 | 0,38 | 0,59 | 0,54 |
+| Goles en contra 2ª parte | 1,33 | 1,00 | 0,63 | 0,77 |
+| Más de 1,5 goles | 89% | 88% | 96% | 100% |
+| Más de 2,5 goles | 78% | 75% | 78% | 77% |
+| Más de 3,5 goles | 67% | 62% | 67% | 62% |
+| Ambos marcan | 61% | 75% | 70% | 77% |
+| Portería a cero | 17% | 12% | 26% | 15% |
+| Se queda sin marcar | 22% | 12% | 4% | 8% |
+| xG a favor | 1,47 | 1,44 | 2,04 | 1,97 |
+| xG en contra | 1,67 | 1,28 | 1,33 | 1,57 |
+| Tiros / partido | 14,8 | 17,0 | 20,7 | 17,2 |
+| Tiros a puerta / partido | 5,8 | 6,6 | 7,9 | 7,0 |
 | Tiros recibidos | 15,9 | 12,5 | 10,9 | 12,5 |
 | Tiros a puerta recibidos | 4,8 | 3,2 | 4,0 | 4,6 |
-| Posesión media % | 54 | 58 | 62 | 59 |
-| Córners a favor | 6,0 | 7,2 | 6,9 | 6,1 |
-| Córners en contra | 4,7 | 3,0 | 3,6 | 4,2 |
+| Posesión media % | 53 | 58 | 62 | 59 |
+| Córners a favor | 5,9 | 7,2 | 6,9 | 6,1 |
+| Córners en contra | 4,6 | 3,0 | 3,6 | 4,2 |
 | Córners a favor 1ª parte | 2,1 | 3,1 | 3,7 | 3,9 |
-| Córners a favor 2ª parte | 3,9 | 4,1 | 3,2 | 2,2 |
-| Córners totales del partido | 10,7 | 10,2 | 10,5 | 10,3 |
+| Córners a favor 2ª parte | 3,8 | 4,1 | 3,2 | 2,2 |
+| Córners totales del partido | 10,5 | 10,2 | 10,5 | 10,3 |
 | Córners totales 1ª parte | 3,8 | 4,2 | 5,1 | 5,7 |
-| Córners totales 2ª parte | 6,9 | 6,0 | 5,4 | 4,6 |
-| Más de 8,5 córners | 75% | 62% | 81% | 85% |
-| Más de 9,5 córners | 62% | 50% | 59% | 62% |
-| Más de 10,5 córners | 62% | 50% | 52% | 54% |
-| Faltas cometidas | 7,9 | 8,9 | 9,8 | 11,4 |
-| Faltas recibidas | 9,9 | 11,5 | 11,0 | 11,4 |
-| Amarillas propias | 0,9 | 1,2 | 1,6 | 2,1 |
-| Amarillas del rival | 1,0 | 1,4 | 1,8 | 1,8 |
+| Córners totales 2ª parte | 6,8 | 6,0 | 5,4 | 4,6 |
+| Más de 8,5 córners | 71% | 62% | 81% | 85% |
+| Más de 9,5 córners | 59% | 50% | 59% | 62% |
+| Más de 10,5 córners | 59% | 50% | 52% | 54% |
+| Faltas cometidas | 8,0 | 8,9 | 9,8 | 11,4 |
+| Faltas recibidas | 9,8 | 11,5 | 11,0 | 11,4 |
+| Amarillas propias | 1,0 | 1,2 | 1,6 | 2,1 |
+| Amarillas del rival | 1,1 | 1,4 | 1,8 | 1,8 |
 | Rojas / partido | 0,00 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
@@ -98,9 +98,9 @@ _Actualizadas: 12/12 20:16_
 | 1-15' | 2 | 5 | 0 | 12 | 2 | 2 |
 | 16-30' | 4 | 2 | 1 | 7 | 6 | 5 |
 | 31-45' | 6 | 6 | 3 | 18 | 8 | 7 |
-| 46-60' | 5 | 5 | 3 | 15 | 5 | 3 |
+| 46-60' | 5 | 6 | 3 | 15 | 5 | 3 |
 | 61-75' | 12 | 6 | 2 | 15 | 3 | 10 |
-| 76-90' | 6 | 10 | 6 | 13 | 10 | 16 |
+| 76-90' | 6 | 12 | 8 | 13 | 10 | 16 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -118,36 +118,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de GO Ahead Eagles
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Eredivisie | Heerenveen 3-0 GO Ahead Eagles | fuera | 4-4 | 9 (3) - 17 (6) | 2-2 |
 | 2026-12-06 | Eredivisie | GO Ahead Eagles 3-2 Twente | casa | 7-4 | 13 (5) - 18 (5) | 3-2 |
 | 2026-12-01 | KNVB Beker | GO Ahead Eagles 3-0 FC OSS | casa | 5-6 | 14 (4) - 7 (2) | –-– |
 | 2026-11-28 | Eredivisie | PSV Eindhoven 4-0 GO Ahead Eagles | fuera | 8-6 | 21 (10) - 22 (7) | 0-0 |
 | 2026-11-22 | Eredivisie | GO Ahead Eagles 0-1 Fortuna Sittard | casa | 13-1 | 21 (10) - 12 (2) | 2-2 |
 | 2026-11-07 | Eredivisie | Excelsior 0-1 GO Ahead Eagles | fuera | 0-7 | 6 (2) - 14 (2) | 1-1 |
-| 2026-10-31 | Eredivisie | Cambuur 4-0 GO Ahead Eagles | fuera | 2-7 | 10 (1) - 15 (7) | 1-2 |
 
 ## Jugadores de GO Ahead Eagles
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| J. Kramer | D | 16 | 1422 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 19 | 14 | 0,9 | 2 | 0 |
-| M. Suray | M | 16 | 1353 | 5 | 5 | 31 | 1,9 | 13 | 0,8 | 16 | 13 | 0,8 | 0 | 0 |
-| S. Tengstedt | M | 16 | 1310 | 10 | 3 | 43 | 2,7 | 22 | 1,4 | 9 | 22 | 1,4 | 1 | 0 |
-| V. Edvardsen | M | 16 | 1294 | 4 | 2 | 23 | 1,4 | 14 | 0,9 | 11 | 0 | 0,0 | 0 | 0 |
+| J. Kramer | D | 17 | 1512 | 0 | 0 | 4 | 0,2 | 2 | 0,1 | 19 | 14 | 0,8 | 2 | 0 |
+| M. Suray | M | 17 | 1426 | 5 | 5 | 32 | 1,9 | 13 | 0,8 | 16 | 14 | 0,8 | 0 | 0 |
+| S. Tengstedt | M | 17 | 1400 | 10 | 3 | 44 | 2,6 | 23 | 1,4 | 9 | 24 | 1,4 | 1 | 0 |
+| V. Edvardsen | M | 17 | 1384 | 4 | 2 | 23 | 1,4 | 14 | 0,8 | 11 | 0 | 0,0 | 0 | 0 |
+| A. Sampsted | D | 16 | 1232 | 0 | 1 | 5 | 0,3 | 0 | 0,0 | 5 | 12 | 0,8 | 0 | 0 |
 | M. Meulensteen | M | 15 | 1210 | 1 | 3 | 16 | 1,1 | 8 | 0,5 | 11 | 22 | 1,5 | 0 | 0 |
-| A. Sampsted | D | 15 | 1169 | 0 | 1 | 5 | 0,3 | 0 | 0,0 | 5 | 11 | 0,7 | 0 | 0 |
-| J. Dirksen | D | 13 | 1089 | 1 | 0 | 7 | 0,5 | 2 | 0,2 | 5 | 8 | 0,6 | 3 | 0 |
-| E. Linthorst | M | 13 | 971 | 1 | 1 | 6 | 0,5 | 3 | 0,2 | 5 | 4 | 0,3 | 0 | 0 |
+| J. Dirksen | D | 14 | 1179 | 1 | 0 | 7 | 0,5 | 2 | 0,1 | 5 | 8 | 0,6 | 3 | 0 |
+| E. Linthorst | M | 14 | 998 | 1 | 1 | 7 | 0,5 | 3 | 0,2 | 5 | 4 | 0,3 | 0 | 0 |
 | K. Haug | G | 10 | 900 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | D. James | D | 11 | 809 | 0 | 2 | 3 | 0,3 | 1 | 0,1 | 5 | 8 | 0,7 | 1 | 0 |
 | Stefán Ingi Sigurðarson | F | 15 | 781 | 4 | 1 | 29 | 1,9 | 9 | 0,6 | 4 | 12 | 0,8 | 0 | 0 |
-| T. Baeten | D | 16 | 647 | 0 | 1 | 14 | 0,9 | 6 | 0,4 | 11 | 15 | 0,9 | 3 | 0 |
-| Y. Rahmouni | M | 13 | 591 | 0 | 0 | 9 | 0,7 | 1 | 0,1 | 7 | 3 | 0,2 | 2 | 0 |
-| J. Cillessen | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,3 | 0 | 0 |
-| E. Flataker | F | 12 | 508 | 1 | 0 | 15 | 1,2 | 8 | 0,7 | 6 | 5 | 0,4 | 0 | 0 |
-| Oskar Siira Sivertsen | F | 13 | 325 | 0 | 1 | 2 | 0,2 | 1 | 0,1 | 4 | 3 | 0,2 | 0 | 0 |
+| T. Baeten | D | 17 | 730 | 0 | 1 | 16 | 0,9 | 6 | 0,4 | 15 | 16 | 0,9 | 4 | 0 |
+| Y. Rahmouni | M | 14 | 681 | 0 | 0 | 10 | 0,7 | 2 | 0,1 | 8 | 4 | 0,3 | 2 | 0 |
+| J. Cillessen | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,3 | 0 | 0 |
+| E. Flataker | F | 13 | 571 | 1 | 0 | 15 | 1,2 | 8 | 0,6 | 7 | 5 | 0,4 | 0 | 0 |
+| O. Sivertsen | F | 14 | 342 | 0 | 1 | 2 | 0,1 | 1 | 0,1 | 4 | 3 | 0,2 | 0 | 0 |
 | G. van Zwam | D | 7 | 319 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 1 | 2 | 0,3 | 0 | 0 |
-| Tomas Galvez | D | 8 | 220 | 0 | 1 | 2 | 0,2 | 2 | 0,2 | 1 | 1 | 0,1 | 1 | 0 |
-| R. Weijenberg | M | 5 | 160 | 2 | 0 | 2 | 0,4 | 2 | 0,4 | 4 | 5 | 1,0 | 0 | 0 |
-| E. Waayers | D | 2 | 65 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 0 | 0 |
+| Tomas Galvez | D | 9 | 247 | 0 | 1 | 2 | 0,2 | 2 | 0,2 | 3 | 2 | 0,2 | 2 | 0 |
+| R. Weijenberg | M | 6 | 243 | 2 | 0 | 2 | 0,3 | 2 | 0,3 | 5 | 5 | 0,8 | 0 | 0 |
+| E. Waayers | D | 3 | 72 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 0 | 0,0 | 0 | 0 |
 
 ## Últimos partidos de Ajax
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

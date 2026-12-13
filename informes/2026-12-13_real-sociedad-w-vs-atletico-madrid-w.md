@@ -1,15 +1,16 @@
 # Real Sociedad W – Atletico Madrid W
 **Liga F** · Regular Season - 14 · 13/12/2026 12:00 (hora España) · Instalaciones de Zubieta
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:12_
+_Actualizadas: 13/12 05:38_
 
-- **1X2:** 1 **2.90**  ·  X **3.30**  ·  2 **2.10**
+- **1X2:** 1 **3.10**  ·  X **3.50**  ·  2 **1.95**
 - **Doble oportunidad:** 1X **1.60**  ·  12 **1.25**  ·  X2 **1.30**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
+    - 0,5: más **1.04** · menos **9.00**
     - 1,5: más **1.25** · menos **3.75**
     - 2,5: más **1.80** · menos **2.00**
     - 3,5: más **2.75** · menos **1.40**
@@ -28,19 +29,22 @@ _Actualizadas: 12/12 20:12_
     - 1,5: más **2.00** · menos **1.73**
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **8.50** · menos **1.05**
-- **1X2 descanso:** 1 **3.40**  ·  X **2.25**  ·  2 **2.62**
+- **Córners más/menos:**
+    - 8,5: más **1.98** · menos **1.82**
+- **1X2 descanso:** 1 **3.60**  ·  X **2.25**  ·  2 **2.60**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.00** · menos **1.73**
     - 2,5: más **4.33** · menos **1.20**
     - 3,5: más **11.00** · menos **1.05**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
-- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **2.00**  ·  2 **1.62**
-- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **3.25**
-- **Win Both Halves:** 1 **11.00**  ·  2 **7.00**
-- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **4.33**  ·  Home/No **6.00**  ·  Draw/No **12.00**  ·  Away/No **4.00**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **2.10**  ·  2 **1.57**
+- **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **3.25**
+- **Win Both Halves:** 1 **13.00**  ·  2 **6.50**
+- **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **4.00**  ·  Home/No **6.00**  ·  Draw/No **12.00**  ·  Away/No **3.75**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.60**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.50**  ·  Menos de 4 **2.10**
 
 ## Estadísticas de equipo
 | | Real Sociedad W (total) | Real Sociedad W en casa | Atletico Madrid W (total) | Atletico Madrid W fuera |

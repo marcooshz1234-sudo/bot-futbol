@@ -1,10 +1,10 @@
 # Rennes – Monaco
 **Ligue 1** · Regular Season - 14 · 13/12/2026 17:15 (hora España) · Roazhon Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:13_
+_Actualizadas: 13/12 05:38_
 
 - **1X2:** 1 **2.35**  ·  X **3.50**  ·  2 **2.90**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.57**
@@ -128,7 +128,7 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
 **Rennes:** M. Camara (baja, Ankle Injury); H. Do Marcolino (baja, Ankle Injury); Q. Merlin (baja, Groin Injury); B. Samba (baja, Injury)
-**Monaco:** P. Brunner (baja, Muscle Injury); A. Golovin (baja, Calf Injury)
+**Monaco:** P. Brunner (baja, Muscle Injury); A. Golovin (baja, Calf Injury); Vanderson (baja, Calf Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-01-31 · Ligue 1: Monaco 4-0 Rennes

@@ -1,7 +1,7 @@
 # FC Schalke 04 – Borussia Mönchengladbach
 **Bundesliga** · Regular Season - 14 · 20/12/2026 19:30 (hora España) · Veltins Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
 _Actualizadas: 12/12 20:17_
@@ -50,53 +50,53 @@ _Actualizadas: 12/12 20:17_
 ## Estadísticas de equipo
 | | FC Schalke 04 (total) | FC Schalke 04 en casa | Borussia Mönchengladbach (total) | Borussia Mönchengladbach fuera |
 |---|---|---|---|---|
-| Partidos analizados | 15 | 6 | 15 | 8 |
-| Forma (últimos 5) | VDDED | DEDDE | DDEDD | DEDVD |
-| Balance | 3V 4E 8D | 0V 3E 3D | 3V 2E 10D | 2V 1E 5D |
-| Goles a favor / partido | 0,93 | 0,00 | 1,60 | 1,75 |
-| Goles en contra / partido | 1,67 | 0,67 | 2,27 | 2,62 |
-| Goles a favor 1ª parte | 0,33 | 0,00 | 0,73 | 0,88 |
-| Goles a favor 2ª parte | 0,60 | 0,00 | 0,87 | 0,88 |
-| Goles en contra 1ª parte | 0,73 | 0,50 | 0,73 | 0,88 |
-| Goles en contra 2ª parte | 0,93 | 0,17 | 1,53 | 1,75 |
-| Más de 1,5 goles | 60% | 17% | 87% | 100% |
-| Más de 2,5 goles | 47% | 0% | 80% | 100% |
-| Más de 3,5 goles | 27% | 0% | 53% | 75% |
-| Ambos marcan | 40% | 0% | 60% | 62% |
-| Portería a cero | 27% | 50% | 20% | 12% |
-| Se queda sin marcar | 60% | 100% | 27% | 25% |
-| xG a favor | 1,28 | 0,98 | 1,50 | 1,56 |
-| xG en contra | 2,16 | 2,15 | 2,04 | 2,48 |
-| Tiros / partido | 12,3 | 11,3 | 15,5 | 16,5 |
+| Partidos analizados | 15 | 6 | 16 | 8 |
+| Forma (últimos 5) | VDDED | DEDDE | EDDED | DEDVD |
+| Balance | 3V 4E 8D | 0V 3E 3D | 3V 3E 10D | 2V 1E 5D |
+| Goles a favor / partido | 0,93 | 0,00 | 1,62 | 1,75 |
+| Goles en contra / partido | 1,67 | 0,67 | 2,25 | 2,62 |
+| Goles a favor 1ª parte | 0,33 | 0,00 | 0,75 | 0,88 |
+| Goles a favor 2ª parte | 0,60 | 0,00 | 0,88 | 0,88 |
+| Goles en contra 1ª parte | 0,73 | 0,50 | 0,75 | 0,88 |
+| Goles en contra 2ª parte | 0,93 | 0,17 | 1,50 | 1,75 |
+| Más de 1,5 goles | 60% | 17% | 88% | 100% |
+| Más de 2,5 goles | 47% | 0% | 81% | 100% |
+| Más de 3,5 goles | 27% | 0% | 56% | 75% |
+| Ambos marcan | 40% | 0% | 62% | 62% |
+| Portería a cero | 27% | 50% | 19% | 12% |
+| Se queda sin marcar | 60% | 100% | 25% | 25% |
+| xG a favor | 1,28 | 0,98 | 1,48 | 1,56 |
+| xG en contra | 2,16 | 2,15 | 2,05 | 2,48 |
+| Tiros / partido | 12,3 | 11,3 | 15,6 | 16,5 |
 | Tiros a puerta / partido | 4,1 | 2,7 | 4,9 | 5,9 |
-| Tiros recibidos | 15,1 | 14,0 | 16,1 | 18,4 |
+| Tiros recibidos | 15,1 | 14,0 | 16,6 | 18,4 |
 | Tiros a puerta recibidos | 6,0 | 4,7 | 6,9 | 7,5 |
-| Posesión media % | 43 | 38 | 46 | 45 |
-| Córners a favor | 3,5 | 2,8 | 5,1 | 4,5 |
-| Córners en contra | 5,3 | 5,3 | 5,9 | 6,5 |
+| Posesión media % | 43 | 38 | 45 | 45 |
+| Córners a favor | 3,5 | 2,8 | 4,9 | 4,5 |
+| Córners en contra | 5,3 | 5,3 | 6,3 | 6,5 |
 | Córners a favor 1ª parte | 1,9 | 1,5 | 2,6 | 2,6 |
-| Córners a favor 2ª parte | 1,5 | 1,3 | 2,5 | 1,9 |
-| Córners totales del partido | 8,9 | 8,2 | 11,0 | 11,0 |
-| Córners totales 1ª parte | 4,3 | 3,7 | 5,3 | 5,6 |
-| Córners totales 2ª parte | 4,5 | 4,5 | 5,7 | 5,4 |
-| Más de 8,5 córners | 60% | 50% | 80% | 75% |
-| Más de 9,5 córners | 40% | 33% | 60% | 62% |
-| Más de 10,5 córners | 27% | 17% | 53% | 62% |
-| Faltas cometidas | 10,6 | 9,8 | 13,2 | 13,5 |
-| Faltas recibidas | 10,9 | 13,2 | 8,9 | 8,1 |
-| Amarillas propias | 1,7 | 1,3 | 2,3 | 2,1 |
-| Amarillas del rival | 1,7 | 1,3 | 1,5 | 1,1 |
-| Rojas / partido | 0,07 | 0,00 | 0,20 | 0,25 |
+| Córners a favor 2ª parte | 1,5 | 1,3 | 2,3 | 1,9 |
+| Córners totales del partido | 8,9 | 8,2 | 11,2 | 11,0 |
+| Córners totales 1ª parte | 4,3 | 3,7 | 5,4 | 5,6 |
+| Córners totales 2ª parte | 4,5 | 4,5 | 5,8 | 5,4 |
+| Más de 8,5 córners | 60% | 50% | 81% | 75% |
+| Más de 9,5 córners | 40% | 33% | 62% | 62% |
+| Más de 10,5 córners | 27% | 17% | 56% | 62% |
+| Faltas cometidas | 10,6 | 9,8 | 13,0 | 13,5 |
+| Faltas recibidas | 10,9 | 13,2 | 8,8 | 8,1 |
+| Amarillas propias | 1,7 | 1,3 | 2,4 | 2,1 |
+| Amarillas del rival | 1,7 | 1,3 | 1,7 | 1,1 |
+| Rojas / partido | 0,07 | 0,00 | 0,19 | 0,25 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles FC Schalke 04 | Recibe FC Schalke 04 | Tarjetas FC Schalke 04 | Goles Borussia Mönchengladbach | Recibe Borussia Mönchengladbach | Tarjetas Borussia Mönchengladbach |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 2 | 2 | 4 | 3 | 2 |
+| 1-15' | 2 | 2 | 2 | 5 | 3 | 3 |
 | 16-30' | 2 | 5 | 0 | 3 | 6 | 2 |
-| 31-45' | 1 | 4 | 4 | 4 | 2 | 11 |
-| 46-60' | 2 | 3 | 2 | 8 | 4 | 8 |
-| 61-75' | 1 | 1 | 5 | 3 | 4 | 2 |
-| 76-90' | 6 | 10 | 14 | 2 | 15 | 13 |
+| 31-45' | 1 | 4 | 4 | 4 | 3 | 12 |
+| 46-60' | 2 | 3 | 2 | 8 | 4 | 9 |
+| 61-75' | 1 | 1 | 5 | 4 | 4 | 2 |
+| 76-90' | 6 | 10 | 14 | 2 | 16 | 16 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -148,33 +148,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Borussia Mönchengladbach
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Bundesliga | Borussia Mönchengladbach 2-2 Eintracht Frankfurt | casa | 2-12 | 18 (4) - 23 (7) | 5-5 |
 | 2026-12-05 | Bundesliga | Bayer Leverkusen 3-1 Borussia Mönchengladbach | fuera | 2-14 | 11 (5) - 27 (10) | 1-1 |
 | 2026-12-01 | DFB-Pokal | Borussia Mönchengladbach 1-2 SV Darmstadt 98 | casa | 6-3 | 20 (2) - 7 (5) | 1-1 |
 | 2026-11-27 | Bundesliga | Werder Bremen 3-3 Borussia Mönchengladbach | fuera | 4-7 | 20 (6) - 20 (8) | 3-2 |
 | 2026-11-21 | Bundesliga | Borussia Mönchengladbach 0-1 Borussia Dortmund | casa | 7-7 | 9 (2) - 15 (5) | 2-1 |
 | 2026-11-06 | Bundesliga | Hamburger SV 3-1 Borussia Mönchengladbach | fuera | 3-5 | 19 (6) - 18 (9) | 1-1 |
-| 2026-10-31 | Bundesliga | Borussia Mönchengladbach 0-0 SC Paderborn 07 | casa | 4-7 | 12 (4) - 13 (4) | 2-3 |
 
 ## Jugadores de Borussia Mönchengladbach
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| P. Sander | D | 14 | 1209 | 0 | 1 | 15 | 1,1 | 3 | 0,2 | 21 | 6 | 0,4 | 3 | 1 |
-| J. Scally | M | 14 | 1131 | 3 | 4 | 16 | 1,1 | 5 | 0,4 | 15 | 19 | 1,4 | 2 | 0 |
-| K. Diks | D | 12 | 1024 | 1 | 0 | 7 | 0,6 | 2 | 0,2 | 14 | 10 | 0,8 | 5 | 0 |
-| W. Mohya | M | 15 | 989 | 4 | 2 | 22 | 1,5 | 9 | 0,6 | 9 | 11 | 0,7 | 1 | 0 |
-| F. Chiarodia | D | 10 | 790 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 7 | 1 | 0,1 | 1 | 0 |
-| S. Machino | F | 13 | 789 | 2 | 1 | 16 | 1,2 | 5 | 0,4 | 9 | 6 | 0,5 | 4 | 0 |
+| P. Sander | D | 15 | 1299 | 0 | 1 | 16 | 1,1 | 3 | 0,2 | 21 | 6 | 0,4 | 3 | 1 |
+| J. Scally | M | 15 | 1221 | 3 | 4 | 16 | 1,1 | 5 | 0,3 | 16 | 20 | 1,3 | 2 | 0 |
+| K. Diks | D | 13 | 1114 | 1 | 0 | 7 | 0,5 | 2 | 0,2 | 14 | 10 | 0,8 | 5 | 0 |
+| W. Mohya | M | 16 | 1079 | 5 | 2 | 25 | 1,6 | 11 | 0,7 | 10 | 12 | 0,8 | 1 | 0 |
+| F. Chiarodia | D | 11 | 880 | 0 | 0 | 4 | 0,4 | 2 | 0,2 | 7 | 1 | 0,1 | 2 | 0 |
+| S. Machino | F | 14 | 852 | 2 | 1 | 17 | 1,2 | 5 | 0,4 | 9 | 6 | 0,4 | 4 | 0 |
+| Z. Uno | M | 11 | 829 | 0 | 2 | 8 | 0,7 | 3 | 0,3 | 19 | 4 | 0,4 | 3 | 0 |
+| F. Neuhaus | M | 10 | 794 | 2 | 1 | 16 | 1,6 | 7 | 0,7 | 6 | 11 | 1,1 | 3 | 0 |
 | L. Ullrich | M | 10 | 784 | 2 | 2 | 8 | 0,8 | 3 | 0,3 | 12 | 9 | 0,9 | 2 | 0 |
-| Z. Uno | M | 10 | 739 | 0 | 2 | 7 | 0,7 | 3 | 0,3 | 17 | 3 | 0,3 | 3 | 0 |
+| D. Batz | G | 8 | 720 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
 | M. Nicolas | G | 8 | 720 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| F. Neuhaus | M | 9 | 704 | 1 | 1 | 14 | 1,6 | 5 | 0,6 | 5 | 10 | 1,1 | 2 | 0 |
-| H. Bolin | M | 11 | 684 | 4 | 1 | 18 | 1,6 | 13 | 1,2 | 10 | 13 | 1,2 | 1 | 0 |
-| D. Batz | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| H. Bolin | M | 12 | 711 | 4 | 1 | 18 | 1,5 | 13 | 1,1 | 11 | 15 | 1,2 | 2 | 0 |
 | R. Hack | M | 12 | 619 | 2 | 2 | 12 | 1,0 | 5 | 0,4 | 9 | 6 | 0,5 | 1 | 0 |
 | K. Itakura | D | 10 | 558 | 1 | 0 | 7 | 0,7 | 4 | 0,4 | 9 | 4 | 0,4 | 0 | 1 |
-| F. Honorat | M | 10 | 481 | 2 | 3 | 10 | 1,0 | 5 | 0,5 | 6 | 1 | 0,1 | 0 | 0 |
+| F. Honorat | M | 11 | 544 | 2 | 3 | 13 | 1,2 | 5 | 0,5 | 6 | 1 | 0,1 | 0 | 0 |
 | D. Hashioka | D | 7 | 470 | 1 | 0 | 4 | 0,6 | 1 | 0,1 | 2 | 4 | 0,6 | 1 | 0 |
 | K. Stöger | M | 6 | 411 | 0 | 1 | 4 | 0,7 | 0 | 0,0 | 8 | 5 | 0,8 | 1 | 0 |
 | I. Lidberg | F | 11 | 404 | 1 | 0 | 11 | 1,0 | 5 | 0,5 | 7 | 6 | 0,5 | 0 | 0 |
+| J. Castrop | M | 7 | 396 | 0 | 0 | 9 | 1,3 | 1 | 0,1 | 11 | 2 | 0,3 | 3 | 0 |
 | D. Herold | M | 9 | 332 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 4 | 2 | 0,2 | 0 | 0 |
-| J. Castrop | M | 6 | 306 | 0 | 0 | 8 | 1,3 | 1 | 0,2 | 8 | 2 | 0,3 | 2 | 0 |

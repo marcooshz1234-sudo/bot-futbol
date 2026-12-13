@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12 23:07",
+ "generado": "2026-12-13 05:45",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -24,10 +24,10 @@
      "frecuencia": 0.7,
      "ventaja": 0.129,
      "detalle": "Rapid 8/10 · Uta Arad 6/10",
-     "valor_mercado": -0.006,
+     "valor_mercado": 0.0,
      "movimiento": 0.029,
      "cuota_inicial": 1.7,
-     "prob_aprendida": 0.646
+     "prob_aprendida": 0.634
     },
     {
      "partido_id": 1608402,
@@ -45,33 +45,7 @@
      "ventaja": 0.025,
      "detalle": "Arzignano Valchiampo 5/10 · Dolomiti Bellunesi 8/10",
      "valor_mercado": -0.012,
-     "prob_aprendida": 0.639
-    },
-    {
-     "partido_id": 1575252,
-     "fecha": "2026-12-13T15:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "FSV Mainz 05",
-     "visitante": "SC Freiburg",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 1.5",
-     "tipo": "tarjetas",
-     "texto": "FSV Mainz 05 ve más de 1,5 tarjetas",
-     "cuota": 1.67,
-     "frecuencia": 0.75,
-     "ventaja": 0.151,
-     "detalle": "FSV Mainz 05 8/10 · SC Freiburg (en contra) 7/10",
-     "valor_mercado": 0.012,
-     "arbitro": "Sascha Stegemann",
-     "arbitro_tarjetas": 4.0,
-     "posiciones": [
-      12,
-      4,
-      18
-     ],
-     "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.611
+     "prob_aprendida": 0.628
     },
     {
      "partido_id": 1575565,
@@ -92,12 +66,42 @@
      "arbitro": "Gustavo Fernandes Correia",
      "arbitro_tarjetas": null,
      "posiciones": [
-      15,
+      16,
       13,
       18
      ],
      "contexto": "total_igualado_abajo",
      "prob_aprendida": 0.598
+    },
+    {
+     "partido_id": 1570066,
+     "fecha": "2026-12-13T18:30",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "Mallorca",
+     "visitante": "Burgos",
+     "mercado": "Total - Away",
+     "opcion": "Over 0.5",
+     "tipo": "goles",
+     "texto": "Burgos marca",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Mallorca (en contra) 7/10 · Burgos 8/10",
+     "valor_mercado": -0.011,
+     "movimiento": 0.0,
+     "cuota_inicial": 1.8,
+     "arbitro": "Manuel Angel Perez Hernandez",
+     "arbitro_tarjetas": 5.4,
+     "prob_xg": 0.787,
+     "xg_esperado": 2.93,
+     "posiciones": [
+      7,
+      5,
+      22
+     ],
+     "contexto": "mejor_igualado_arriba",
+     "prob_aprendida": 0.566
     },
     {
      "partido_id": 1563327,
@@ -110,12 +114,12 @@
      "opcion": "Away",
      "tipo": "resultado",
      "texto": "Gana el Norwich",
-     "cuota": 2.05,
+     "cuota": 2.1,
      "frecuencia": 0.6,
-     "ventaja": 0.112,
+     "ventaja": 0.124,
      "detalle": "Lincoln 6/10 · Norwich 6/10",
      "valor_mercado": 0.0,
-     "movimiento": 0.079,
+     "movimiento": 0.105,
      "cuota_inicial": 1.9,
      "arbitro": "Lewis Smith",
      "arbitro_tarjetas": 3.3,
@@ -125,7 +129,7 @@
       24
      ],
      "contexto": "mejor_igualado_abajo",
-     "prob_aprendida": 0.51
+     "prob_aprendida": 0.501
     },
     {
      "partido_id": 1550235,
@@ -150,7 +154,7 @@
       20
      ],
      "contexto": "total_igualado_abajo",
-     "prob_aprendida": 0.541
+     "prob_aprendida": 0.549
     }
    ],
    "mejores_por_partido": [
@@ -169,10 +173,10 @@
      "frecuencia": 0.7,
      "ventaja": 0.129,
      "detalle": "Rapid 8/10 · Uta Arad 6/10",
-     "valor_mercado": -0.006,
+     "valor_mercado": 0.0,
      "movimiento": 0.029,
      "cuota_inicial": 1.7,
-     "prob_aprendida": 0.646
+     "prob_aprendida": 0.634
     },
     {
      "partido_id": 1608402,
@@ -190,33 +194,7 @@
      "ventaja": 0.025,
      "detalle": "Arzignano Valchiampo 5/10 · Dolomiti Bellunesi 8/10",
      "valor_mercado": -0.012,
-     "prob_aprendida": 0.639
-    },
-    {
-     "partido_id": 1575252,
-     "fecha": "2026-12-13T15:30",
-     "competicion": "Bundesliga",
-     "liga_id": 78,
-     "local": "FSV Mainz 05",
-     "visitante": "SC Freiburg",
-     "mercado": "Home Team Total Cards",
-     "opcion": "Over 1.5",
-     "tipo": "tarjetas",
-     "texto": "FSV Mainz 05 ve más de 1,5 tarjetas",
-     "cuota": 1.67,
-     "frecuencia": 0.75,
-     "ventaja": 0.151,
-     "detalle": "FSV Mainz 05 8/10 · SC Freiburg (en contra) 7/10",
-     "valor_mercado": 0.012,
-     "arbitro": "Sascha Stegemann",
-     "arbitro_tarjetas": 4.0,
-     "posiciones": [
-      12,
-      4,
-      18
-     ],
-     "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.611
+     "prob_aprendida": 0.628
     },
     {
      "partido_id": 1575565,
@@ -237,12 +215,42 @@
      "arbitro": "Gustavo Fernandes Correia",
      "arbitro_tarjetas": null,
      "posiciones": [
-      15,
+      16,
       13,
       18
      ],
      "contexto": "total_igualado_abajo",
      "prob_aprendida": 0.598
+    },
+    {
+     "partido_id": 1570066,
+     "fecha": "2026-12-13T18:30",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "Mallorca",
+     "visitante": "Burgos",
+     "mercado": "Total - Away",
+     "opcion": "Over 0.5",
+     "tipo": "goles",
+     "texto": "Burgos marca",
+     "cuota": 1.8,
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Mallorca (en contra) 7/10 · Burgos 8/10",
+     "valor_mercado": -0.011,
+     "movimiento": 0.0,
+     "cuota_inicial": 1.8,
+     "arbitro": "Manuel Angel Perez Hernandez",
+     "arbitro_tarjetas": 5.4,
+     "prob_xg": 0.787,
+     "xg_esperado": 2.93,
+     "posiciones": [
+      7,
+      5,
+      22
+     ],
+     "contexto": "mejor_igualado_arriba",
+     "prob_aprendida": 0.566
     },
     {
      "partido_id": 1563327,
@@ -255,12 +263,12 @@
      "opcion": "Away",
      "tipo": "resultado",
      "texto": "Gana el Norwich",
-     "cuota": 2.05,
+     "cuota": 2.1,
      "frecuencia": 0.6,
-     "ventaja": 0.112,
+     "ventaja": 0.124,
      "detalle": "Lincoln 6/10 · Norwich 6/10",
      "valor_mercado": 0.0,
-     "movimiento": 0.079,
+     "movimiento": 0.105,
      "cuota_inicial": 1.9,
      "arbitro": "Lewis Smith",
      "arbitro_tarjetas": 3.3,
@@ -270,7 +278,7 @@
       24
      ],
      "contexto": "mejor_igualado_abajo",
-     "prob_aprendida": 0.51
+     "prob_aprendida": 0.501
     },
     {
      "partido_id": 1550235,
@@ -295,7 +303,7 @@
       20
      ],
      "contexto": "total_igualado_abajo",
-     "prob_aprendida": 0.541
+     "prob_aprendida": 0.549
     }
    ],
    "combis": {
@@ -317,10 +325,10 @@
        "frecuencia": 0.7,
        "ventaja": 0.129,
        "detalle": "Rapid 8/10 · Uta Arad 6/10",
-       "valor_mercado": -0.006,
+       "valor_mercado": 0.0,
        "movimiento": 0.029,
        "cuota_inicial": 1.7,
-       "prob_aprendida": 0.646
+       "prob_aprendida": 0.634
       },
       {
        "partido_id": 1608402,
@@ -338,7 +346,7 @@
        "ventaja": 0.025,
        "detalle": "Arzignano Valchiampo 5/10 · Dolomiti Bellunesi 8/10",
        "valor_mercado": -0.012,
-       "prob_aprendida": 0.639
+       "prob_aprendida": 0.628
       },
       {
        "partido_id": 1550235,
@@ -363,7 +371,7 @@
         20
        ],
        "contexto": "total_igualado_abajo",
-       "prob_aprendida": 0.541
+       "prob_aprendida": 0.549
       }
      ],
      "cuota": 3.58
@@ -400,7 +408,7 @@
         20
        ],
        "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.652
+       "prob_aprendida": 0.636
       },
       {
        "partido_id": 1557508,
@@ -417,7 +425,7 @@
        "frecuencia": 0.75,
        "ventaja": 0.172,
        "detalle": "Brighton 9/10 · Everton (en contra) 6/10",
-       "valor_mercado": 0.081,
+       "valor_mercado": 0.018,
        "arbitro": "Darren England",
        "arbitro_tarjetas": 3.9,
        "posiciones": [
@@ -426,7 +434,7 @@
         20
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.585
+       "prob_aprendida": 0.601
       },
       {
        "partido_id": 1557507,
@@ -452,7 +460,7 @@
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.563
+       "prob_aprendida": 0.564
       }
      ],
      "cuota": 6.96,
@@ -461,42 +469,6 @@
     },
     "atreve": {
      "picks": [
-      {
-       "partido_id": 1573667,
-       "fecha": "2026-12-13T16:00",
-       "competicion": "Liga F",
-       "liga_id": 142,
-       "local": "Espanyol W",
-       "visitante": "Sevilla W",
-       "mercado": "To Win Either Half",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Espanyol W gana alguna de las dos partes",
-       "cuota": 1.83,
-       "frecuencia": 0.7,
-       "ventaja": 0.154,
-       "detalle": "Espanyol W 7/10 · Sevilla W 7/10",
-       "valor_mercado": -0.042,
-       "prob_aprendida": 0.676
-      },
-      {
-       "partido_id": 1608402,
-       "fecha": "2026-12-13T14:30",
-       "competicion": "Serie C",
-       "liga_id": 138,
-       "local": "Arzignano Valchiampo",
-       "visitante": "Dolomiti Bellunesi",
-       "mercado": "Total - Home",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Arzignano Valchiampo marca 2 o más",
-       "cuota": 1.83,
-       "frecuencia": 0.65,
-       "ventaja": 0.104,
-       "detalle": "Arzignano Valchiampo 6/10 · Dolomiti Bellunesi (en contra) 7/10",
-       "valor_mercado": 0.046,
-       "prob_aprendida": 0.628
-      },
       {
        "partido_id": 1576565,
        "fecha": "2026-12-13T12:00",
@@ -517,10 +489,54 @@
        "cuota_inicial": 2.0,
        "arbitro": "Fabio Verissimo",
        "arbitro_tarjetas": null,
-       "prob_aprendida": 0.571
+       "prob_aprendida": 0.578
+      },
+      {
+       "partido_id": 1570068,
+       "fecha": "2026-12-13T21:00",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Valladolid",
+       "visitante": "Tenerife",
+       "mercado": "Corners Over Under",
+       "opcion": "Over 9",
+       "tipo": "corners",
+       "texto": "Más de 9 córners en Valladolid–Tenerife",
+       "cuota": 1.8,
+       "frecuencia": 0.75,
+       "ventaja": 0.194,
+       "detalle": "Valladolid 7/8 · Tenerife 5/8",
+       "valor_mercado": 0.098,
+       "arbitro": "Rafael Sanchez Lopez",
+       "arbitro_tarjetas": 5.0,
+       "posiciones": [
+        13,
+        12,
+        22
+       ],
+       "contexto": "total_igualado_medio",
+       "prob_aprendida": 0.602
+      },
+      {
+       "partido_id": 1608402,
+       "fecha": "2026-12-13T14:30",
+       "competicion": "Serie C",
+       "liga_id": 138,
+       "local": "Arzignano Valchiampo",
+       "visitante": "Dolomiti Bellunesi",
+       "mercado": "Total - Home",
+       "opcion": "Over 1.5",
+       "tipo": "goles",
+       "texto": "Arzignano Valchiampo marca 2 o más",
+       "cuota": 1.83,
+       "frecuencia": 0.65,
+       "ventaja": 0.104,
+       "detalle": "Arzignano Valchiampo 6/10 · Dolomiti Bellunesi (en contra) 7/10",
+       "valor_mercado": 0.046,
+       "prob_aprendida": 0.623
       }
      ],
-     "cuota": 6.3
+     "cuota": 6.19
     }
    },
    "combis_partido": []
@@ -552,7 +568,7 @@
       20
      ],
      "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.473
+     "prob_aprendida": 0.481
     }
    ],
    "mejores_por_partido": [
@@ -581,7 +597,7 @@
       20
      ],
      "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.473
+     "prob_aprendida": 0.481
     }
    ],
    "combis": {
@@ -613,7 +629,7 @@
        "cuota_inicial": 1.8,
        "arbitro": "Joao Pinheiro",
        "arbitro_tarjetas": 4.5,
-       "prob_aprendida": 0.579
+       "prob_aprendida": 0.577
       },
       {
        "partido_id": 1550231,
@@ -630,7 +646,7 @@
        "frecuencia": 0.65,
        "ventaja": 0.126,
        "detalle": "Juventus 7/10 · Monza 6/10",
-       "valor_mercado": 0.0,
+       "valor_mercado": -0.005,
        "movimiento": 0.044,
        "cuota_inicial": 1.83,
        "arbitro": "Matteo Marchetti",
@@ -641,7 +657,7 @@
         20
        ],
        "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.588
+       "prob_aprendida": 0.572
       }
      ],
      "cuota": 3.44,
@@ -668,7 +684,7 @@
        "valor_mercado": 0.265,
        "arbitro": "Flavio Jesus",
        "arbitro_tarjetas": 2.7,
-       "prob_aprendida": 0.592
+       "prob_aprendida": 0.598
       },
       {
        "partido_id": 1570062,
@@ -692,7 +708,7 @@
         22
        ],
        "contexto": "peor_igualado_abajo",
-       "prob_aprendida": 0.507
+       "prob_aprendida": 0.519
       }
      ],
      "cuota": 4.3
@@ -718,15 +734,15 @@
      "ventaja": 0.294,
      "detalle": "Manchester City (en contra) 9/10 · Hull City 8/10",
      "valor_mercado": -0.016,
-     "prob_xg": 0.689,
-     "xg_esperado": 2.63,
+     "prob_xg": 0.7,
+     "xg_esperado": 2.72,
      "posiciones": [
       2,
       10,
       20
      ],
      "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.564
+     "prob_aprendida": 0.559
     }
    ],
    "mejores_por_partido": [
@@ -746,15 +762,15 @@
      "ventaja": 0.294,
      "detalle": "Manchester City (en contra) 9/10 · Hull City 8/10",
      "valor_mercado": -0.016,
-     "prob_xg": 0.689,
-     "xg_esperado": 2.63,
+     "prob_xg": 0.7,
+     "xg_esperado": 2.72,
      "posiciones": [
       2,
       10,
       20
      ],
      "contexto": "peor_lejos_arriba",
-     "prob_aprendida": 0.564
+     "prob_aprendida": 0.559
     }
    ],
    "combis": {
@@ -782,15 +798,15 @@
        "ventaja": 0.294,
        "detalle": "Manchester City (en contra) 9/10 · Hull City 8/10",
        "valor_mercado": -0.016,
-       "prob_xg": 0.689,
-       "xg_esperado": 2.63,
+       "prob_xg": 0.7,
+       "xg_esperado": 2.72,
        "posiciones": [
         2,
         10,
         20
        ],
        "contexto": "peor_lejos_arriba",
-       "prob_aprendida": 0.564
+       "prob_aprendida": 0.559
       },
       {
        "partido_id": 1557523,
@@ -814,7 +830,7 @@
         20
        ],
        "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.527
+       "prob_aprendida": 0.519
       }
      ],
      "cuota": 3.6,
@@ -826,6 +842,30 @@
   },
   "2026-12-20": {
    "picks": [
+    {
+     "partido_id": 1552261,
+     "fecha": "2026-12-20T14:30",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Cambuur",
+     "visitante": "Groningen",
+     "mercado": "To Win Either Half",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Cambuur gana alguna de las dos partes",
+     "cuota": 1.8,
+     "frecuencia": 0.8,
+     "ventaja": 0.244,
+     "detalle": "Cambuur 8/10 · Groningen 8/10",
+     "valor_mercado": 0.029,
+     "posiciones": [
+      10,
+      12,
+      18
+     ],
+     "contexto": "mejor_igualado_medio",
+     "prob_aprendida": 0.634
+    },
     {
      "partido_id": 1550242,
      "fecha": "2026-12-20T18:00",
@@ -848,31 +888,7 @@
       20
      ],
      "contexto": "mejor_lejos_abajo",
-     "prob_aprendida": 0.644
-    },
-    {
-     "partido_id": 1552261,
-     "fecha": "2026-12-20T14:30",
-     "competicion": "Eredivisie",
-     "liga_id": 88,
-     "local": "Cambuur",
-     "visitante": "Groningen",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Cambuur gana alguna de las dos partes",
-     "cuota": 1.8,
-     "frecuencia": 0.8,
-     "ventaja": 0.244,
-     "detalle": "Cambuur 8/10 · Groningen 8/10",
-     "valor_mercado": 0.029,
-     "posiciones": [
-      9,
-      11,
-      18
-     ],
-     "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.639
+     "prob_aprendida": 0.62
     },
     {
      "partido_id": 1552261,
@@ -891,12 +907,36 @@
      "detalle": "Cambuur 8/10 · Groningen 8/10",
      "valor_mercado": -0.031,
      "posiciones": [
-      9,
-      11,
+      10,
+      12,
       18
      ],
      "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.691
+     "prob_aprendida": 0.678
+    },
+    {
+     "partido_id": 1550239,
+     "fecha": "2026-12-20T20:45",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Atalanta",
+     "visitante": "Napoli",
+     "mercado": "Double Chance",
+     "opcion": "Home/Draw",
+     "tipo": "resultado",
+     "texto": "Atalanta o empate",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "Atalanta 9/10 · Napoli 7/10",
+     "valor_mercado": 0.0,
+     "posiciones": [
+      10,
+      9,
+      20
+     ],
+     "contexto": "peor_igualado_medio",
+     "prob_aprendida": 0.64
     },
     {
      "partido_id": 1550240,
@@ -914,18 +954,42 @@
      "ventaja": 0.162,
      "detalle": "Fiorentina 8/10 · Bologna 7/10",
      "valor_mercado": 0.012,
-     "prob_xg": 0.67,
-     "xg_esperado": 3.42,
+     "prob_xg": 0.662,
+     "xg_esperado": 3.36,
      "posiciones": [
       16,
       8,
       20
      ],
      "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.608
+     "prob_aprendida": 0.592
     }
    ],
    "mejores_por_partido": [
+    {
+     "partido_id": 1552261,
+     "fecha": "2026-12-20T14:30",
+     "competicion": "Eredivisie",
+     "liga_id": 88,
+     "local": "Cambuur",
+     "visitante": "Groningen",
+     "mercado": "To Win Either Half",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Cambuur gana alguna de las dos partes",
+     "cuota": 1.8,
+     "frecuencia": 0.8,
+     "ventaja": 0.244,
+     "detalle": "Cambuur 8/10 · Groningen 8/10",
+     "valor_mercado": 0.029,
+     "posiciones": [
+      10,
+      12,
+      18
+     ],
+     "contexto": "mejor_igualado_medio",
+     "prob_aprendida": 0.634
+    },
     {
      "partido_id": 1550242,
      "fecha": "2026-12-20T18:00",
@@ -948,31 +1012,31 @@
       20
      ],
      "contexto": "mejor_lejos_abajo",
-     "prob_aprendida": 0.644
+     "prob_aprendida": 0.62
     },
     {
-     "partido_id": 1552261,
-     "fecha": "2026-12-20T14:30",
-     "competicion": "Eredivisie",
-     "liga_id": 88,
-     "local": "Cambuur",
-     "visitante": "Groningen",
-     "mercado": "To Win Either Half",
-     "opcion": "Home",
+     "partido_id": 1550239,
+     "fecha": "2026-12-20T20:45",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Atalanta",
+     "visitante": "Napoli",
+     "mercado": "Double Chance",
+     "opcion": "Home/Draw",
      "tipo": "resultado",
-     "texto": "Cambuur gana alguna de las dos partes",
-     "cuota": 1.8,
+     "texto": "Atalanta o empate",
+     "cuota": 1.67,
      "frecuencia": 0.8,
-     "ventaja": 0.244,
-     "detalle": "Cambuur 8/10 · Groningen 8/10",
-     "valor_mercado": 0.029,
+     "ventaja": 0.201,
+     "detalle": "Atalanta 9/10 · Napoli 7/10",
+     "valor_mercado": 0.0,
      "posiciones": [
+      10,
       9,
-      11,
-      18
+      20
      ],
-     "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.639
+     "contexto": "peor_igualado_medio",
+     "prob_aprendida": 0.64
     },
     {
      "partido_id": 1550240,
@@ -990,15 +1054,15 @@
      "ventaja": 0.162,
      "detalle": "Fiorentina 8/10 · Bologna 7/10",
      "valor_mercado": 0.012,
-     "prob_xg": 0.67,
-     "xg_esperado": 3.42,
+     "prob_xg": 0.662,
+     "xg_esperado": 3.36,
      "posiciones": [
       16,
       8,
       20
      ],
      "contexto": "total_lejos_medio",
-     "prob_aprendida": 0.608
+     "prob_aprendida": 0.592
     }
    ],
    "combis": {
@@ -1008,7 +1072,7 @@
     "doble": null
    },
    "estilos": {
-    "atreve": {
+    "liga": {
      "picks": [
       {
        "partido_id": 1550242,
@@ -1032,8 +1096,65 @@
         20
        ],
        "contexto": "mejor_lejos_abajo",
-       "prob_aprendida": 0.644
+       "prob_aprendida": 0.62
       },
+      {
+       "partido_id": 1550239,
+       "fecha": "2026-12-20T20:45",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Atalanta",
+       "visitante": "Napoli",
+       "mercado": "Double Chance",
+       "opcion": "Home/Draw",
+       "tipo": "resultado",
+       "texto": "Atalanta o empate",
+       "cuota": 1.67,
+       "frecuencia": 0.8,
+       "ventaja": 0.201,
+       "detalle": "Atalanta 9/10 · Napoli 7/10",
+       "valor_mercado": 0.0,
+       "posiciones": [
+        10,
+        9,
+        20
+       ],
+       "contexto": "peor_igualado_medio",
+       "prob_aprendida": 0.64
+      },
+      {
+       "partido_id": 1550240,
+       "fecha": "2026-12-20T12:30",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Fiorentina",
+       "visitante": "Bologna",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Fiorentina–Bologna",
+       "cuota": 1.7,
+       "frecuencia": 0.75,
+       "ventaja": 0.162,
+       "detalle": "Fiorentina 8/10 · Bologna 7/10",
+       "valor_mercado": 0.012,
+       "prob_xg": 0.662,
+       "xg_esperado": 3.36,
+       "posiciones": [
+        16,
+        8,
+        20
+       ],
+       "contexto": "total_lejos_medio",
+       "prob_aprendida": 0.592
+      }
+     ],
+     "cuota": 6.1,
+     "titulo": "🇮🇹 COMBI SERIE A",
+     "liga": "Serie A"
+    },
+    "atreve": {
+     "picks": [
       {
        "partido_id": 1552261,
        "fecha": "2026-12-20T14:30",
@@ -1041,24 +1162,22 @@
        "liga_id": 88,
        "local": "Cambuur",
        "visitante": "Groningen",
-       "mercado": "Total - Home",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Cambuur marca 2 o más",
-       "cuota": 1.83,
-       "frecuencia": 0.7,
-       "ventaja": 0.154,
-       "detalle": "Cambuur 8/10 · Groningen (en contra) 6/10",
-       "valor_mercado": -0.027,
-       "prob_xg": 0.521,
-       "xg_esperado": 3.53,
+       "mercado": "To Win Either Half",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Cambuur gana alguna de las dos partes",
+       "cuota": 1.8,
+       "frecuencia": 0.8,
+       "ventaja": 0.244,
+       "detalle": "Cambuur 8/10 · Groningen 8/10",
+       "valor_mercado": 0.029,
        "posiciones": [
-        9,
-        11,
+        10,
+        12,
         18
        ],
        "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.67
+       "prob_aprendida": 0.634
       },
       {
        "partido_id": 1557517,
@@ -1084,10 +1203,36 @@
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.626
+       "prob_aprendida": 0.616
+      },
+      {
+       "partido_id": 1552266,
+       "fecha": "2026-12-20T20:00",
+       "competicion": "Eredivisie",
+       "liga_id": 88,
+       "local": "PSV Eindhoven",
+       "visitante": "PEC Zwolle",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en PSV Eindhoven–PEC Zwolle",
+       "cuota": 1.75,
+       "frecuencia": 0.65,
+       "ventaja": 0.079,
+       "detalle": "PSV Eindhoven 7/10 · PEC Zwolle 6/10",
+       "valor_mercado": 0.023,
+       "prob_xg": 0.653,
+       "xg_esperado": 3.35,
+       "posiciones": [
+        1,
+        14,
+        18
+       ],
+       "contexto": "total_abismo_medio",
+       "prob_aprendida": 0.586
       }
      ],
-     "cuota": 6.69
+     "cuota": 5.36
     }
    },
    "combis_partido": []

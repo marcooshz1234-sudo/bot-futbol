@@ -83,7 +83,7 @@
   },
   "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
    "n": 16,
-   "verdes": 10,
+   "verdes": 11,
    "rojos": 5,
    "nulos": 0,
    "unidades": 4.08,
@@ -295,7 +295,7 @@
   },
   "Total - Home Over 1.5": {
    "n": 12,
-   "verdes": 6,
+   "verdes": 7,
    "rojos": 3,
    "nulos": 0,
    "unidades": 3.38,
@@ -1513,7 +1513,7 @@
  "equipo": {
   "—": {
    "n": 254,
-   "verdes": 63,
+   "verdes": 64,
    "rojos": 28,
    "nulos": 0,
    "unidades": 15.04,
@@ -2202,7 +2202,7 @@
  "razon": {
   "sin razón": {
    "n": 236,
-   "verdes": 103,
+   "verdes": 104,
    "rojos": 43,
    "nulos": 0,
    "unidades": 35.08,
@@ -2312,7 +2312,7 @@
   },
   "?": {
    "n": 40,
-   "verdes": 22,
+   "verdes": 23,
    "rojos": 8,
    "nulos": 0,
    "unidades": 0.0
@@ -2375,7 +2375,7 @@
   },
   "Serie A": {
    "n": 27,
-   "verdes": 3,
+   "verdes": 4,
    "rojos": 4,
    "nulos": 0,
    "unidades": -0.73,
@@ -2490,7 +2490,7 @@
   },
   "local": {
    "n": 102,
-   "verdes": 64,
+   "verdes": 65,
    "rojos": 29,
    "nulos": 0,
    "unidades": 20.84,
@@ -2510,7 +2510,7 @@
  "por_que": {
   "—": {
    "n": 313,
-   "verdes": 99,
+   "verdes": 100,
    "rojos": 56,
    "nulos": 0,
    "unidades": 25.24,
@@ -2584,7 +2584,7 @@
  "valor_pinnacle": {
   "?": {
    "n": 375,
-   "verdes": 136,
+   "verdes": 137,
    "rojos": 63,
    "nulos": 0,
    "unidades": 28.92,

@@ -1,10 +1,10 @@
 # Utrecht – Heerenveen
 **Eredivisie** · Regular Season - 17 · 19/12/2026 21:00 (hora España) · Stadion Galgenwaard
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:40_
+_Actualizadas: 13/12 05:40_
 
 - **1X2:** 1 **2.90**  ·  X **3.80**  ·  2 **2.15**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.25**  ·  X2 **1.40**
@@ -53,41 +53,41 @@ _Actualizadas: 11/12 23:40_
 ## Estadísticas de equipo
 | | Utrecht (total) | Utrecht en casa | Heerenveen (total) | Heerenveen fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 17 | 8 |
+| Partidos analizados | 18 | 8 | 18 | 8 |
 | Forma (últimos 5) | VDVVD | VDDEV | VVVVV | VVVVD |
-| Balance | 7V 3E 8D | 2V 2E 4D | 11V 3E 3D | 5V 2E 1D |
-| Goles a favor / partido | 1,89 | 1,75 | 2,12 | 2,25 |
-| Goles en contra / partido | 2,56 | 2,62 | 1,12 | 1,25 |
-| Goles a favor 1ª parte | 0,56 | 0,25 | 0,65 | 0,62 |
-| Goles a favor 2ª parte | 1,33 | 1,50 | 1,47 | 1,62 |
-| Goles en contra 1ª parte | 1,11 | 0,88 | 0,35 | 0,38 |
-| Goles en contra 2ª parte | 1,44 | 1,75 | 0,76 | 0,88 |
-| Más de 1,5 goles | 89% | 88% | 82% | 100% |
-| Más de 2,5 goles | 83% | 75% | 65% | 75% |
-| Más de 3,5 goles | 67% | 75% | 47% | 62% |
-| Ambos marcan | 78% | 88% | 47% | 62% |
-| Portería a cero | 11% | 12% | 41% | 25% |
-| Se queda sin marcar | 11% | 0% | 18% | 12% |
-| xG a favor | 1,39 | 1,43 | 1,63 | 1,80 |
-| xG en contra | 1,82 | 1,61 | 1,51 | 1,80 |
+| Balance | 7V 3E 8D | 2V 2E 4D | 12V 3E 3D | 5V 2E 1D |
+| Goles a favor / partido | 1,89 | 1,75 | 2,17 | 2,25 |
+| Goles en contra / partido | 2,56 | 2,62 | 1,06 | 1,25 |
+| Goles a favor 1ª parte | 0,56 | 0,25 | 0,61 | 0,62 |
+| Goles a favor 2ª parte | 1,33 | 1,50 | 1,56 | 1,62 |
+| Goles en contra 1ª parte | 1,11 | 0,88 | 0,33 | 0,38 |
+| Goles en contra 2ª parte | 1,44 | 1,75 | 0,72 | 0,88 |
+| Más de 1,5 goles | 89% | 88% | 83% | 100% |
+| Más de 2,5 goles | 83% | 75% | 67% | 75% |
+| Más de 3,5 goles | 67% | 75% | 44% | 62% |
+| Ambos marcan | 78% | 88% | 44% | 62% |
+| Portería a cero | 11% | 12% | 44% | 25% |
+| Se queda sin marcar | 11% | 0% | 17% | 12% |
+| xG a favor | 1,39 | 1,43 | 1,67 | 1,80 |
+| xG en contra | 1,82 | 1,61 | 1,44 | 1,80 |
 | Tiros / partido | 13,1 | 14,8 | 16,4 | 15,4 |
-| Tiros a puerta / partido | 5,0 | 5,1 | 6,5 | 6,1 |
-| Tiros recibidos | 16,9 | 14,9 | 14,6 | 15,8 |
+| Tiros a puerta / partido | 5,0 | 5,1 | 6,4 | 6,1 |
+| Tiros recibidos | 16,9 | 14,9 | 14,3 | 15,8 |
 | Tiros a puerta recibidos | 6,8 | 6,5 | 3,6 | 3,9 |
 | Posesión media % | 48 | 52 | 55 | 57 |
-| Córners a favor | 4,8 | 4,8 | 5,4 | 4,6 |
+| Córners a favor | 4,8 | 4,8 | 5,3 | 4,6 |
 | Córners en contra | 5,3 | 5,4 | 4,8 | 5,5 |
 | Córners a favor 1ª parte | 2,3 | 2,5 | 2,7 | 2,4 |
-| Córners a favor 2ª parte | 2,6 | 2,2 | 2,7 | 2,2 |
-| Córners totales del partido | 10,1 | 10,1 | 10,2 | 10,1 |
+| Córners a favor 2ª parte | 2,6 | 2,2 | 2,6 | 2,2 |
+| Córners totales del partido | 10,1 | 10,1 | 10,1 | 10,1 |
 | Córners totales 1ª parte | 4,9 | 6,0 | 4,6 | 4,9 |
-| Córners totales 2ª parte | 5,2 | 4,1 | 5,6 | 5,2 |
-| Más de 8,5 córners | 72% | 75% | 65% | 75% |
-| Más de 9,5 córners | 50% | 62% | 53% | 50% |
-| Más de 10,5 córners | 44% | 50% | 41% | 25% |
+| Córners totales 2ª parte | 5,2 | 4,1 | 5,5 | 5,2 |
+| Más de 8,5 córners | 72% | 75% | 61% | 75% |
+| Más de 9,5 córners | 50% | 62% | 50% | 50% |
+| Más de 10,5 córners | 44% | 50% | 39% | 25% |
 | Faltas cometidas | 15,6 | 16,8 | 8,4 | 8,0 |
-| Faltas recibidas | 10,9 | 11,9 | 11,6 | 13,6 |
-| Amarillas propias | 1,9 | 2,6 | 1,0 | 0,8 |
+| Faltas recibidas | 10,9 | 11,9 | 11,5 | 13,6 |
+| Amarillas propias | 1,9 | 2,6 | 1,1 | 0,8 |
 | Amarillas del rival | 1,4 | 1,9 | 1,4 | 1,5 |
 | Rojas / partido | 0,00 | 0,00 | 0,00 | 0,00 |
 
@@ -97,9 +97,9 @@ _Actualizadas: 11/12 23:40_
 | 1-15' | 4 | 6 | 1 | 1 | 2 | 1 |
 | 16-30' | 2 | 4 | 2 | 5 | 2 | 1 |
 | 31-45' | 4 | 10 | 4 | 5 | 2 | 4 |
-| 46-60' | 10 | 11 | 6 | 6 | 5 | 3 |
+| 46-60' | 10 | 11 | 6 | 7 | 5 | 4 |
 | 61-75' | 5 | 6 | 9 | 8 | 6 | 5 |
-| 76-90' | 9 | 9 | 13 | 11 | 2 | 4 |
+| 76-90' | 9 | 9 | 13 | 13 | 2 | 5 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -151,33 +151,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Heerenveen
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | Eredivisie | Heerenveen 3-0 GO Ahead Eagles | casa | 4-4 | 17 (6) - 9 (3) | 2-2 |
 | 2026-12-06 | Eredivisie | Heerenveen 2-1 Cambuur | casa | 8-9 | 19 (8) - 16 (4) | 1-3 |
 | 2026-12-02 | KNVB Beker | Heerenveen 3-0 De Treffers | casa | 13-0 | 35 (15) - 6 (1) | –-– |
 | 2026-11-29 | Eredivisie | Fortuna Sittard 1-2 Heerenveen | fuera | 7-5 | 22 (6) - 15 (3) | 0-1 |
 | 2026-11-21 | Eredivisie | Groningen 1-3 Heerenveen | fuera | 4-4 | 11 (5) - 19 (8) | 2-1 |
 | 2026-11-08 | Eredivisie | Heerenveen 5-3 Feyenoord | casa | 4-1 | 18 (9) - 9 (3) | 1-0 |
-| 2026-10-31 | Eredivisie | Heerenveen 1-0 NEC Nijmegen | casa | 5-7 | 8 (2) - 21 (2) | 3-3 |
 
 ## Jugadores de Heerenveen
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| B. Klaverboer | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 0 | 0 |
-| V. Zagaritis | D | 17 | 1502 | 0 | 1 | 9 | 0,5 | 5 | 0,3 | 15 | 11 | 0,6 | 4 | 0 |
-| J. Trenskow | M | 17 | 1441 | 8 | 7 | 38 | 2,2 | 20 | 1,2 | 4 | 11 | 0,6 | 1 | 0 |
-| S. Kersten | D | 17 | 1428 | 0 | 1 | 2 | 0,1 | 0 | 0,0 | 11 | 10 | 0,6 | 1 | 0 |
-| D. Vente | F | 17 | 1421 | 6 | 2 | 43 | 2,5 | 19 | 1,1 | 9 | 13 | 0,8 | 1 | 0 |
-| O. Braude | D | 15 | 1308 | 2 | 1 | 14 | 0,9 | 4 | 0,3 | 17 | 24 | 1,6 | 1 | 0 |
-| M. Linday | M | 14 | 1206 | 0 | 1 | 4 | 0,3 | 2 | 0,1 | 17 | 14 | 1,0 | 3 | 0 |
+| B. Klaverboer | G | 18 | 1620 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 4 | 0,2 | 0 | 0 |
+| V. Zagaritis | D | 18 | 1592 | 0 | 1 | 9 | 0,5 | 5 | 0,3 | 16 | 11 | 0,6 | 4 | 0 |
+| J. Trenskow | M | 18 | 1530 | 9 | 7 | 40 | 2,2 | 21 | 1,2 | 5 | 13 | 0,7 | 1 | 0 |
+| S. Kersten | D | 18 | 1518 | 0 | 1 | 2 | 0,1 | 0 | 0,0 | 11 | 11 | 0,6 | 1 | 0 |
+| D. Vente | F | 18 | 1495 | 7 | 2 | 46 | 2,6 | 22 | 1,2 | 9 | 13 | 0,7 | 1 | 0 |
+| O. Braude | D | 16 | 1398 | 2 | 1 | 14 | 0,9 | 4 | 0,2 | 18 | 28 | 1,8 | 1 | 0 |
+| M. Linday | M | 15 | 1222 | 0 | 1 | 4 | 0,3 | 2 | 0,1 | 17 | 15 | 1,0 | 3 | 0 |
 | M. Willemsen | D | 13 | 1166 | 1 | 0 | 5 | 0,4 | 2 | 0,2 | 10 | 5 | 0,4 | 0 | 0 |
-| N. Courtens | M | 14 | 1040 | 2 | 0 | 12 | 0,9 | 6 | 0,4 | 13 | 13 | 0,9 | 1 | 0 |
-| R. Meerveld | M | 17 | 953 | 5 | 2 | 15 | 0,9 | 8 | 0,5 | 4 | 19 | 1,1 | 0 | 0 |
-| M. Rivera | M | 16 | 892 | 3 | 3 | 36 | 2,2 | 18 | 1,1 | 7 | 10 | 0,6 | 0 | 0 |
-| L. Smans | M | 12 | 772 | 1 | 5 | 14 | 1,2 | 4 | 0,3 | 9 | 19 | 1,6 | 1 | 0 |
-| D. Proper | M | 11 | 621 | 1 | 1 | 5 | 0,5 | 2 | 0,2 | 11 | 5 | 0,5 | 1 | 0 |
-| L. Oyen | F | 16 | 348 | 4 | 2 | 13 | 0,8 | 9 | 0,6 | 2 | 10 | 0,6 | 1 | 0 |
+| N. Courtens | M | 15 | 1114 | 2 | 0 | 13 | 0,9 | 6 | 0,4 | 14 | 13 | 0,9 | 2 | 0 |
+| R. Meerveld | M | 18 | 984 | 5 | 2 | 17 | 0,9 | 8 | 0,4 | 4 | 20 | 1,1 | 0 | 0 |
+| M. Rivera | M | 17 | 951 | 4 | 3 | 38 | 2,2 | 19 | 1,1 | 7 | 10 | 0,6 | 0 | 0 |
+| L. Smans | M | 13 | 861 | 1 | 6 | 16 | 1,2 | 5 | 0,4 | 11 | 19 | 1,5 | 1 | 0 |
+| D. Proper | M | 12 | 711 | 1 | 1 | 5 | 0,4 | 2 | 0,2 | 13 | 5 | 0,4 | 2 | 0 |
+| L. Oyen | F | 17 | 364 | 4 | 3 | 13 | 0,8 | 9 | 0,5 | 2 | 10 | 0,6 | 1 | 0 |
+| M. Hilgers | D | 7 | 304 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 4 | 1 | 0,1 | 1 | 0 |
 | H. Petrov | D | 10 | 284 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 2 | 6 | 0,6 | 0 | 0 |
-| M. Hilgers | D | 6 | 214 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 4 | 1 | 0,2 | 1 | 0 |
-| Marko Farji | M | 9 | 211 | 2 | 1 | 11 | 1,2 | 7 | 0,8 | 5 | 3 | 0,3 | 1 | 0 |
+| M. Farji | F | 10 | 212 | 2 | 1 | 11 | 1,1 | 7 | 0,7 | 5 | 3 | 0,3 | 1 | 0 |
 | Mats Egbring | D | 4 | 182 | 0 | 0 | 1 | 0,2 | 0 | 0,0 | 0 | 4 | 1,0 | 0 | 0 |
 | R. Uldriķis | F | 8 | 140 | 0 | 0 | 10 | 1,2 | 3 | 0,4 | 3 | 2 | 0,2 | 0 | 0 |
-| L. Machine | F | 6 | 111 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,3 | 0 | 0 |
+| L. Machine | F | 7 | 112 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,3 | 0 | 0 |

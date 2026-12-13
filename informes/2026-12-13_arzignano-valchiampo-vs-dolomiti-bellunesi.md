@@ -1,10 +1,10 @@
 # Arzignano Valchiampo – Dolomiti Bellunesi
 **Serie C** · Girone A - 18 · 13/12/2026 14:30 (hora España) · Tommaso Dal Molin
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:13_
+_Actualizadas: 13/12 05:38_
 
 - **1X2:** 1 **1.60**  ·  X **3.60**  ·  2 **4.75**
 - **Doble oportunidad:** 1X **1.12**  ·  12 **1.22**  ·  X2 **2.15**
@@ -28,6 +28,7 @@ _Actualizadas: 12/12 20:13_
     - 0,5: más **1.67** · menos **2.10**
     - 1,5: más **4.33** · menos **1.20**
 - **Córners más/menos:**
+    - 9: más **1.85** · menos **1.95**
     - 9,5: más **2.10** · menos **1.67**
 - **1X2 descanso:** 1 **2.20**  ·  X **2.20**  ·  2 **5.50**
 - **Goals Over/Under - Second Half:**
@@ -42,6 +43,7 @@ _Actualizadas: 12/12 20:13_
 - **Win Both Halves:** 1 **4.50**  ·  2 **23.00**
 - **Results/Both Teams Score:** Home/Yes **4.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **10.00**  ·  Home/No **2.50**  ·  Draw/No **9.50**  ·  Away/No **9.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.62**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.20**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
 
 ## Estadísticas de equipo
 | | Arzignano Valchiampo (total) | Arzignano Valchiampo en casa | Dolomiti Bellunesi (total) | Dolomiti Bellunesi fuera |

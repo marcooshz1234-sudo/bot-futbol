@@ -1,33 +1,33 @@
 # Barcelona – Real Sociedad
 **LaLiga** · Regular Season - 17 · 19/12/2026 21:00 (hora España) · Camp Nou
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 11/12 23:40_
+_Actualizadas: 13/12 05:40_
 
-- **1X2:** 1 **1.14**  ·  X **7.50**  ·  2 **15.00**
-- **Doble oportunidad:** 1X **1.03**  ·  12 **1.10**  ·  X2 **5.50**
+- **1X2:** 1 **1.12**  ·  X **8.00**  ·  2 **15.00**
+- **Doble oportunidad:** 1X **1.03**  ·  12 **1.08**  ·  X2 **6.00**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
-    - 1,5: más **1.05** · menos **11.00**
-    - 2,5: más **1.20** · menos **4.50**
-    - 3,5: más **1.50** · menos **2.62**
-    - 4,5: más **2.10** · menos **1.73**
-    - 5,5: más **3.40** · menos **1.33**
-    - 6,5: más **5.50** · menos **1.14**
-    - 7,5: más **10.00** · menos **1.06**
+    - 1,5: más **1.04** · menos **13.00**
+    - 2,5: más **1.17** · menos **5.00**
+    - 3,5: más **1.44** · menos **2.75**
+    - 4,5: más **2.00** · menos **1.80**
+    - 5,5: más **3.20** · menos **1.36**
+    - 6,5: más **5.00** · menos **1.17**
+    - 7,5: más **9.00** · menos **1.07**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.11** · menos **6.50**
-    - 1,5: más **1.62** · menos **2.20**
+    - 1,5: más **1.57** · menos **2.25**
     - 2,5: más **2.75** · menos **1.40**
     - 3,5: más **6.00** · menos **1.12**
 - **Goles del local:**
-    - 1,5: más **1.12** · menos **6.00**
-    - 2,5: más **1.40** · menos **2.75**
-    - 3,5: más **2.00** · menos **1.73**
+    - 1,5: más **1.11** · menos **6.50**
+    - 2,5: más **1.36** · menos **3.00**
+    - 3,5: más **1.91** · menos **1.80**
     - 4,5: más **3.25** · menos **1.33**
-    - 5,5: más **6.00** · menos **1.12**
+    - 5,5: más **5.50** · menos **1.14**
     - 6,5: más **11.00** · menos **1.05**
 - **Goles del visitante:**
     - 0,5: más **1.57** · menos **2.25**
@@ -37,72 +37,72 @@ _Actualizadas: 11/12 23:40_
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.33** · menos **3.25**
-    - 2,5: más **2.10** · menos **1.67**
+    - 2,5: más **2.00** · menos **1.73**
     - 3,5: más **3.75** · menos **1.25**
     - 4,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **3.50**  ·  No **1.28**
 - **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
-- **To Win Either Half:** 1 **1.07**  ·  2 **5.50**
-- **To Score In Both Halves By Teams:** 1 **1.40**  ·  2 **6.50**
-- **Win Both Halves:** 1 **1.91**  ·  2 **51.00**
-- **Results/Both Teams Score:** Home/Yes **2.05**  ·  Draw/Yes **8.00**  ·  Away/Yes **19.00**  ·  Home/No **2.38**  ·  Draw/No **34.00**  ·  Away/No **29.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.73**  ·  o/no 2.5 **3.10**  ·  u/yes 2.5 **17.00**  ·  u/no 2.5 **6.00**
-- **Away Player Shots On Target Total:** Rodri **15.00**  ·  Jon Gorrotxategi **67.00**  ·  Jules Kounde **13.00**  ·  Orri Steinn Oskarsson **15.00**  ·  Pedri **34.00**  ·  Pau Cubarsi **10.00**  ·  Joao Cancelo **51.00**  ·  Raphinha **19.00**  ·  Job Ochieng **26.00**  ·  Alex Lebarbier **81.00**  ·  Gorka Carrera **67.00**  ·  Mamadou Sarr **34.00**  ·  Xavi Espart **41.00**  ·  Gabriel Jesus **10.00**  ·  Sergio Gomez **101.00**  ·  Andreas Christensen **8.50**  ·  Marc Bernal **12.00**  ·  Arsen Zakharyan **51.00**  ·  Pablo Marin **34.00**  ·  Benat Turrientes **67.00**  ·  Aihen Munoz **151.00**  ·  Jon Martin **23.00**  ·  Eric Garcia **9.50**  ·  Hector Fort **81.00**  ·  Dani Olmo **21.00**  ·  Gavi **41.00**  ·  Fermin Lopez **10.00**  ·  Hamza Abdelkarim **9.00**  ·  Brian Farinas **23.00**  ·  Orian Goren **23.00**  ·  Alex Campos **8.50**  ·  Ander Barrenetxea **51.00**  ·  Igor Zubeldia **41.00**  ·  Jon Aramburu **151.00**  ·  Jon Pacheco **26.00**  ·  Mikel Oyarzabal **34.00**  ·  Takefusa Kubo **126.00**  ·  Yangel Herrera **21.00**  ·  Anthony Gordon **12.00**  ·  Luka Sucic **34.00**  ·  Frenkie De Jong **41.00**  ·  Alex Balde **41.00**  ·  Goncalo Guedes **41.00**  ·  Barragan Carlos Soler **51.00**  ·  Karim Adeyemi **15.00**  ·  Martin Gerard **26.00**  ·  Alex Marchal **51.00**  ·  Luken Beitia **151.00**
-- **Home Player Shots:** Anthony Gordon - 1 **1.01**  ·  Dani Olmo - 1 **1.02**  ·  Fermin Lopez - 1 **1.02**  ·  Brian Farinas - 1 **1.25**  ·  Marc Bernal - 1 **1.14**  ·  Pedri - 1 **1.25**  ·  Frenkie de Jong - 1 **1.18**  ·  Xavi Espart - 1 **1.18**  ·  Gavi - 1 **1.25**  ·  Andreas Christensen - 1 **1.25**  ·  Jules Kounde - 1 **1.33**  ·  Eric Garcia - 1 **1.25**  ·  Alex Balde - 1 **1.40**  ·  Martin Gerard - 1 **1.44**  ·  Pau Cubarsi - 1 **1.44**  ·  Raphinha - 2 **1.01**  ·  Karim Adeyemi - 2 **1.04**  ·  Anthony Gordon - 2 **1.10**  ·  Dani Olmo - 2 **1.14**  ·  Fermin Lopez - 2 **1.12**  ·  Brian Farinas - 2 **2.10**  ·  Marc Bernal - 2 **1.67**  ·  Pedri - 2 **2.10**  ·  Frenkie de Jong - 2 **1.80**  ·  Xavi Espart - 2 **1.80**  ·  Gavi - 2 **2.10**  ·  Andreas Christensen - 2 **2.10**  ·  Jules Kounde - 2 **2.38**  ·  Eric Garcia - 2 **2.10**  ·  Alex Balde - 2 **2.62**  ·  Martin Gerard - 2 **3.00**  ·  Pau Cubarsi - 2 **3.00**  ·  Raphinha - 3 **1.06**  ·  Karim Adeyemi - 3 **1.17**  ·  Anthony Gordon - 3 **1.30**  ·  Dani Olmo - 3 **1.44**  ·  Fermin Lopez - 3 **1.40**  ·  Brian Farinas - 3 **4.33**  ·  Marc Bernal - 3 **2.75**  ·  Pedri - 3 **4.33**  ·  Frenkie de Jong - 3 **3.40**  ·  Xavi Espart - 3 **3.40**  ·  Gavi - 3 **4.33**  ·  Andreas Christensen - 3 **4.33**  ·  Jules Kounde - 3 **5.50**  ·  Eric Garcia - 3 **4.33**  ·  Alex Balde - 3 **6.00**  ·  Martin Gerard - 3 **7.00**  ·  Pau Cubarsi - 3 **7.00**  ·  Raphinha - 4 **1.17**  ·  Karim Adeyemi - 4 **1.40**  ·  Anthony Gordon - 4 **1.73**  ·  Dani Olmo - 4 **2.00**  ·  Fermin Lopez - 4 **1.91**  ·  Brian Farinas - 4 **10.00**  ·  Marc Bernal - 4 **5.50**  ·  Pedri - 4 **10.00**  ·  Frenkie de Jong - 4 **7.00**  ·  Xavi Espart - 4 **7.00**  ·  Gavi - 4 **10.00**  ·  Andreas Christensen - 4 **10.00**  ·  Jules Kounde - 4 **13.00**  ·  Eric Garcia - 4 **10.00**  ·  Alex Balde - 4 **15.00**  ·  Martin Gerard - 4 **19.00**  ·  Pau Cubarsi - 4 **19.00**  ·  Raphinha - 5 **1.40**  ·  Karim Adeyemi - 5 **1.83**  ·  Anthony Gordon - 5 **2.62**  ·  Dani Olmo - 5 **3.40**  ·  Fermin Lopez - 5 **3.00**  ·  Brian Farinas - 5 **21.00**  ·  Marc Bernal - 5 **13.00**  ·  Pedri - 5 **21.00**  ·  Frenkie de Jong - 5 **15.00**  ·  Xavi Espart - 5 **15.00**  ·  Gavi - 5 **21.00**  ·  Andreas Christensen - 5 **21.00**  ·  Raphinha - 6 **1.80**  ·  Karim Adeyemi - 6 **2.62**  ·  Anthony Gordon - 6 **4.00**  ·  Dani Olmo - 6 **5.50**  ·  Fermin Lopez - 6 **5.00**  ·  Marc Bernal - 6 **21.00**  ·  Raphinha - 7 **2.50**  ·  Karim Adeyemi - 7 **4.33**  ·  Anthony Gordon - 7 **7.00**  ·  Dani Olmo - 7 **11.00**  ·  Fermin Lopez - 7 **10.00**  ·  Raphinha - 8 **3.50**  ·  Karim Adeyemi - 8 **7.00**  ·  Anthony Gordon - 8 **13.00**  ·  Dani Olmo - 8 **19.00**  ·  Fermin Lopez - 8 **17.00**  ·  Raphinha - 9 **5.50**  ·  Karim Adeyemi - 9 **13.00**  ·  Anthony Gordon - 9 **21.00**  ·  Raphinha - 10 **9.00**  ·  Gabriel Jesus - 2 **1.06**  ·  Gabriel Jesus - 3 **1.22**  ·  Gabriel Jesus - 4 **1.53**  ·  Gabriel Jesus - 5 **2.10**  ·  Gabriel Jesus - 6 **3.25**  ·  Gabriel Jesus - 7 **5.50**  ·  Gabriel Jesus - 8 **10.00**  ·  Karim Adeyemi - 10 **21.00**  ·  Eric Garcia - 5 **21.00**  ·  Rodri - 1 **1.18**  ·  Joao Cancelo - 1 **1.25**  ·  Rodri - 2 **1.80**  ·  Joao Cancelo - 2 **2.10**  ·  Rodri - 3 **3.40**  ·  Joao Cancelo - 3 **4.33**  ·  Rodri - 4 **7.00**  ·  Joao Cancelo - 4 **10.00**  ·  Rodri - 5 **15.00**  ·  Gabriel Jesus - 9 **17.00**  ·  Joao Cancelo - 5 **21.00**  ·  Hamza Abdelkarim - 1 **1.01**  ·  Hamza Abdelkarim - 2 **1.10**  ·  Hamza Abdelkarim - 3 **1.30**  ·  Hamza Abdelkarim - 4 **1.73**  ·  Hamza Abdelkarim - 5 **2.62**  ·  Hamza Abdelkarim - 6 **4.00**  ·  Hamza Abdelkarim - 7 **7.00**  ·  Hamza Abdelkarim - 8 **13.00**  ·  Hamza Abdelkarim - 9 **21.00**  ·  Gabriel Jesus - 10 **21.00**  ·  Raphinha - 11 **15.00**  ·  Raphinha - 12 **21.00**  ·  Alex Campos - 1 **1.25**  ·  Alex Campos - 2 **2.10**  ·  Alex Campos - 3 **4.33**  ·  Alex Campos - 4 **10.00**  ·  Ebrima Tunkara - 2 **1.08**  ·  Ebrima Tunkara - 3 **1.30**  ·  Ebrima Tunkara - 4 **1.73**  ·  Orian Goren - 4 **3.50**  ·  Guillem Victor - 4 **7.00**  ·  Ebrima Tunkara - 5 **2.50**  ·  Orian Goren - 5 **7.00**  ·  Ebrima Tunkara - 6 **4.00**  ·  Ebrima Tunkara - 7 **7.00**  ·  Ebrima Tunkara - 8 **13.00**  ·  Ebrima Tunkara - 1 **1.01**  ·  Orian Goren - 1 **1.07**  ·  Guillem Victor - 1 **1.18**  ·  Orian Goren - 2 **1.36**  ·  Guillem Victor - 2 **1.80**  ·  Orian Goren - 3 **2.00**  ·  Guillem Victor - 3 **3.25**  ·  Guillem Victor - 5 **15.00**  ·  Alex Campos - 5 **21.00**  ·  Orian Goren - 6 **13.00**  ·  Ebrima Tunkara - 9 **21.00**  ·  Orian Goren - 7 **21.00**
-- **Away Player Shots:** Mikel Oyarzabal - 1 **1.11**  ·  Orri Steinn Oskarsson - 1 **1.11**  ·  Takefusa Kubo - 1 **1.40**  ·  Goncalo Guedes - 1 **1.14**  ·  Alex Marchal - 1 **1.40**  ·  Ander Barrenetxea - 1 **1.40**  ·  Arsen Zakharyan - 1 **1.40**  ·  Job Ochieng - 1 **1.33**  ·  Luka Sucic - 1 **1.33**  ·  Yangel Herrera - 1 **1.67**  ·  Sergio Gomez - 1 **1.83**  ·  Barragan Carlos Soler - 1 **1.40**  ·  Pablo Marin - 1 **1.40**  ·  Gorka Carrera - 1 **1.44**  ·  Jon Gorrotxategi - 1 **2.50**  ·  Benat Turrientes - 1 **1.30**  ·  Aihen Munoz - 1 **2.20**  ·  Alex Lebarbier - 1 **1.73**  ·  Jon Aramburu - 1 **2.38**  ·  Jon Pacheco - 1 **2.50**  ·  Luken Beitia - 1 **2.50**  ·  Jon Martin - 1 **2.75**  ·  Igor Zubeldia - 1 **3.25**  ·  Mikel Oyarzabal - 2 **1.53**  ·  Orri Steinn Oskarsson - 2 **1.53**  ·  Takefusa Kubo - 2 **2.62**  ·  Goncalo Guedes - 2 **1.62**  ·  Alex Marchal - 2 **2.62**  ·  Ander Barrenetxea - 2 **2.62**  ·  Arsen Zakharyan - 2 **2.62**  ·  Job Ochieng - 2 **2.38**  ·  Luka Sucic - 2 **2.38**  ·  Yangel Herrera - 2 **4.00**  ·  Sergio Gomez - 2 **5.00**  ·  Barragan Carlos Soler - 2 **2.62**  ·  Pablo Marin - 2 **2.62**  ·  Gorka Carrera - 2 **3.00**  ·  Jon Gorrotxategi - 2 **9.00**  ·  Benat Turrientes - 2 **2.25**  ·  Aihen Munoz - 2 **7.00**  ·  Alex Lebarbier - 2 **4.33**  ·  Jon Aramburu - 2 **8.00**  ·  Jon Pacheco - 2 **9.00**  ·  Luken Beitia - 2 **9.00**  ·  Jon Martin - 2 **10.00**  ·  Igor Zubeldia - 2 **13.00**  ·  Mikel Oyarzabal - 3 **2.50**  ·  Orri Steinn Oskarsson - 3 **2.50**  ·  Takefusa Kubo - 3 **6.00**  ·  Goncalo Guedes - 3 **2.75**  ·  Alex Marchal - 3 **6.00**  ·  Ander Barrenetxea - 3 **6.00**  ·  Arsen Zakharyan - 3 **6.00**  ·  Job Ochieng - 3 **5.50**  ·  Luka Sucic - 3 **5.50**  ·  Yangel Herrera - 3 **11.00**  ·  Sergio Gomez - 3 **15.00**  ·  Barragan Carlos Soler - 3 **6.00**  ·  Pablo Marin - 3 **6.00**  ·  Gorka Carrera - 3 **7.00**  ·  Jon Gorrotxategi - 3 **21.00**  ·  Benat Turrientes - 3 **5.00**  ·  Aihen Munoz - 3 **21.00**  ·  Alex Lebarbier - 3 **13.00**  ·  Jon Aramburu - 3 **21.00**  ·  Jon Pacheco - 3 **21.00**  ·  Luken Beitia - 3 **21.00**  ·  Mikel Oyarzabal - 4 **4.50**  ·  Orri Steinn Oskarsson - 4 **4.50**  ·  Takefusa Kubo - 4 **15.00**  ·  Goncalo Guedes - 4 **5.50**  ·  Alex Marchal - 4 **15.00**  ·  Ander Barrenetxea - 4 **15.00**  ·  Arsen Zakharyan - 4 **15.00**  ·  Job Ochieng - 4 **13.00**  ·  Luka Sucic - 4 **13.00**  ·  Yangel Herrera - 4 **21.00**  ·  Barragan Carlos Soler - 4 **15.00**  ·  Pablo Marin - 4 **15.00**  ·  Gorka Carrera - 4 **19.00**  ·  Benat Turrientes - 4 **13.00**  ·  Mikel Oyarzabal - 5 **10.00**  ·  Orri Steinn Oskarsson - 5 **10.00**  ·  Goncalo Guedes - 5 **11.00**  ·  Benat Turrientes - 5 **21.00**  ·  Mikel Oyarzabal - 6 **21.00**  ·  Orri Steinn Oskarsson - 6 **21.00**  ·  Goncalo Guedes - 6 **21.00**  ·  Hector Fort - 4 **17.00**  ·  Mamadou Sarr - 1 **2.75**  ·  Mamadou Sarr - 2 **10.00**  ·  Hector Fort - 1 **1.44**  ·  Hector Fort - 2 **2.75**  ·  Hector Fort - 3 **7.00**
-- **Anytime Goal Scorer:** Rodri **4.75**  ·  Jon Gorrotxategi **17.00**  ·  Jules Kounde **6.00**  ·  Orri Steinn Oskarsson **4.00**  ·  Pedri **5.50**  ·  Pau Cubarsi **7.00**  ·  Joao Cancelo **5.50**  ·  Raphinha **1.44**  ·  Job Ochieng **6.00**  ·  Alex Lebarbier **10.00**  ·  Gorka Carrera **7.00**  ·  Mamadou Sarr **19.00**  ·  Xavi Espart **4.75**  ·  Gabriel Jesus **1.73**  ·  Sergio Gomez **12.00**  ·  Andreas Christensen **5.50**  ·  Marc Bernal **4.75**  ·  Arsen Zakharyan **6.50**  ·  Pablo Marin **6.50**  ·  Benat Turrientes **7.00**  ·  Aihen Munoz **17.00**  ·  Jon Martin **19.00**  ·  Eric Garcia **5.50**  ·  Hector Fort **10.00**  ·  Dani Olmo **2.30**  ·  Gavi **5.50**  ·  Fermin Lopez **2.20**  ·  Hamza Abdelkarim **1.95**  ·  Ebrima Tunkara **1.95**  ·  Brian Farinas **5.50**  ·  Orian Goren **3.40**  ·  Alex Campos **5.50**  ·  Guillem Victor **4.75**  ·  Ander Barrenetxea **6.50**  ·  Igor Zubeldia **23.00**  ·  Jon Aramburu **17.00**  ·  Jon Pacheco **17.00**  ·  Mikel Oyarzabal **4.00**  ·  Takefusa Kubo **6.50**  ·  Yangel Herrera **10.00**  ·  Anthony Gordon **1.95**  ·  Luka Sucic **6.00**  ·  Frenkie De Jong **4.75**  ·  Alex Balde **6.50**  ·  Goncalo Guedes **4.75**  ·  Barragan Carlos Soler **6.50**  ·  Karim Adeyemi **1.95**  ·  Martin Gerard **7.00**  ·  Alex Marchal **6.50**  ·  Luken Beitia **17.00**
-- **Player to Score or Assist:** Rodri **2.50**  ·  Jon Gorrotxategi **8.00**  ·  Jules Kounde **2.75**  ·  Orri Steinn Oskarsson **3.00**  ·  Pedri **2.50**  ·  Pau Cubarsi **4.50**  ·  Joao Cancelo **2.75**  ·  Raphinha **1.22**  ·  Job Ochieng **4.00**  ·  Alex Lebarbier **6.00**  ·  Gorka Carrera **4.33**  ·  Mamadou Sarr **13.00**  ·  Xavi Espart **2.75**  ·  Gabriel Jesus **1.36**  ·  Sergio Gomez **5.00**  ·  Andreas Christensen **4.00**  ·  Marc Bernal **2.20**  ·  Arsen Zakharyan **4.00**  ·  Pablo Marin **4.50**  ·  Benat Turrientes **4.75**  ·  Aihen Munoz **8.00**  ·  Jon Martin **11.00**  ·  Eric Garcia **3.40**  ·  Hector Fort **6.00**  ·  Dani Olmo **1.50**  ·  Gavi **2.50**  ·  Fermin Lopez **1.44**  ·  Hamza Abdelkarim **1.53**  ·  Ebrima Tunkara **1.40**  ·  Brian Farinas **2.60**  ·  Orian Goren **1.83**  ·  Alex Campos **4.00**  ·  Guillem Victor **2.20**  ·  Ander Barrenetxea **3.75**  ·  Igor Zubeldia **10.00**  ·  Jon Aramburu **12.00**  ·  Jon Pacheco **8.00**  ·  Mikel Oyarzabal **2.88**  ·  Takefusa Kubo **3.75**  ·  Yangel Herrera **6.00**  ·  Anthony Gordon **1.33**  ·  Luka Sucic **4.00**  ·  Frenkie De Jong **2.60**  ·  Alex Balde **3.00**  ·  Goncalo Guedes **3.10**  ·  Barragan Carlos Soler **4.00**  ·  Karim Adeyemi **1.40**  ·  Martin Gerard **3.00**  ·  Alex Marchal **3.75**  ·  Luken Beitia **8.00**
+- **To Win Either Half:** 1 **1.06**  ·  2 **5.50**
+- **To Score In Both Halves By Teams:** 1 **1.36**  ·  2 **6.50**
+- **Win Both Halves:** 1 **1.83**  ·  2 **51.00**
+- **Results/Both Teams Score:** Home/Yes **2.00**  ·  Draw/Yes **8.50**  ·  Away/Yes **19.00**  ·  Home/No **2.38**  ·  Draw/No **34.00**  ·  Away/No **34.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.67**  ·  o/no 2.5 **3.10**  ·  u/yes 2.5 **19.00**  ·  u/no 2.5 **6.00**
+- **Away Player Shots On Target Total:** Rodri **15.00**  ·  Jon Gorrotxategi **67.00**  ·  Jules Kounde **13.00**  ·  Orri Steinn Oskarsson **15.00**  ·  Pedri **34.00**  ·  Pau Cubarsi **10.00**  ·  Joao Cancelo **41.00**  ·  Raphinha **19.00**  ·  Job Ochieng **26.00**  ·  Alex Lebarbier **81.00**  ·  Gorka Carrera **67.00**  ·  Mamadou Sarr **34.00**  ·  Xavi Espart **41.00**  ·  Gabriel Jesus **10.00**  ·  Sergio Gomez **101.00**  ·  Andreas Christensen **8.50**  ·  Marc Bernal **12.00**  ·  Arsen Zakharyan **51.00**  ·  Pablo Marin **34.00**  ·  Benat Turrientes **67.00**  ·  Aihen Munoz **151.00**  ·  Jon Martin **23.00**  ·  Eric Garcia **9.50**  ·  Hector Fort **81.00**  ·  Dani Olmo **21.00**  ·  Gavi **41.00**  ·  Fermin Lopez **10.00**  ·  Hamza Abdelkarim **9.00**  ·  Brian Farinas **23.00**  ·  Orian Goren **23.00**  ·  Alex Campos **8.50**  ·  Ander Barrenetxea **51.00**  ·  Igor Zubeldia **41.00**  ·  Jon Aramburu **151.00**  ·  Jon Pacheco **26.00**  ·  Mikel Oyarzabal **34.00**  ·  Takefusa Kubo **101.00**  ·  Yangel Herrera **21.00**  ·  Anthony Gordon **12.00**  ·  Luka Sucic **34.00**  ·  Frenkie De Jong **41.00**  ·  Alex Balde **41.00**  ·  Goncalo Guedes **41.00**  ·  Barragan Carlos Soler **51.00**  ·  Karim Adeyemi **15.00**  ·  Martin Gerard **26.00**  ·  Alex Marchal **51.00**  ·  Luken Beitia **151.00**
+- **Home Player Shots:** Anthony Gordon - 1 **1.01**  ·  Dani Olmo - 1 **1.02**  ·  Fermin Lopez - 1 **1.02**  ·  Brian Farinas - 1 **1.20**  ·  Marc Bernal - 1 **1.14**  ·  Pedri - 1 **1.20**  ·  Frenkie de Jong - 1 **1.18**  ·  Xavi Espart - 1 **1.18**  ·  Gavi - 1 **1.20**  ·  Andreas Christensen - 1 **1.20**  ·  Jules Kounde - 1 **1.25**  ·  Eric Garcia - 1 **1.20**  ·  Alex Balde - 1 **1.40**  ·  Martin Gerard - 1 **1.44**  ·  Pau Cubarsi - 1 **1.44**  ·  Raphinha - 2 **1.01**  ·  Karim Adeyemi - 2 **1.04**  ·  Anthony Gordon - 2 **1.10**  ·  Dani Olmo - 2 **1.12**  ·  Fermin Lopez - 2 **1.12**  ·  Brian Farinas - 2 **1.83**  ·  Marc Bernal - 2 **1.67**  ·  Pedri - 2 **1.83**  ·  Frenkie de Jong - 2 **1.80**  ·  Xavi Espart - 2 **1.80**  ·  Gavi - 2 **1.83**  ·  Andreas Christensen - 2 **1.83**  ·  Jules Kounde - 2 **2.10**  ·  Eric Garcia - 2 **1.83**  ·  Alex Balde - 2 **2.62**  ·  Martin Gerard - 2 **3.00**  ·  Pau Cubarsi - 2 **3.00**  ·  Raphinha - 3 **1.06**  ·  Karim Adeyemi - 3 **1.17**  ·  Anthony Gordon - 3 **1.30**  ·  Dani Olmo - 3 **1.40**  ·  Fermin Lopez - 3 **1.40**  ·  Brian Farinas - 3 **3.50**  ·  Marc Bernal - 3 **2.75**  ·  Pedri - 3 **3.75**  ·  Frenkie de Jong - 3 **3.40**  ·  Xavi Espart - 3 **3.40**  ·  Gavi - 3 **3.75**  ·  Andreas Christensen - 3 **3.75**  ·  Jules Kounde - 3 **4.33**  ·  Eric Garcia - 3 **3.75**  ·  Alex Balde - 3 **6.00**  ·  Martin Gerard - 3 **7.00**  ·  Pau Cubarsi - 3 **7.00**  ·  Raphinha - 4 **1.17**  ·  Karim Adeyemi - 4 **1.40**  ·  Anthony Gordon - 4 **1.73**  ·  Dani Olmo - 4 **2.00**  ·  Fermin Lopez - 4 **1.91**  ·  Brian Farinas - 4 **8.00**  ·  Marc Bernal - 4 **5.50**  ·  Pedri - 4 **8.00**  ·  Frenkie de Jong - 4 **7.00**  ·  Xavi Espart - 4 **7.00**  ·  Gavi - 4 **8.00**  ·  Andreas Christensen - 4 **8.00**  ·  Jules Kounde - 4 **10.00**  ·  Eric Garcia - 4 **8.00**  ·  Alex Balde - 4 **15.00**  ·  Martin Gerard - 4 **19.00**  ·  Pau Cubarsi - 4 **19.00**  ·  Raphinha - 5 **1.40**  ·  Karim Adeyemi - 5 **1.83**  ·  Anthony Gordon - 5 **2.62**  ·  Dani Olmo - 5 **3.25**  ·  Fermin Lopez - 5 **3.00**  ·  Brian Farinas - 5 **17.00**  ·  Marc Bernal - 5 **13.00**  ·  Pedri - 5 **19.00**  ·  Frenkie de Jong - 5 **15.00**  ·  Xavi Espart - 5 **15.00**  ·  Gavi - 5 **19.00**  ·  Andreas Christensen - 5 **19.00**  ·  Jules Kounde - 5 **21.00**  ·  Raphinha - 6 **1.80**  ·  Karim Adeyemi - 6 **2.62**  ·  Anthony Gordon - 6 **4.00**  ·  Dani Olmo - 6 **5.50**  ·  Fermin Lopez - 6 **5.00**  ·  Marc Bernal - 6 **21.00**  ·  Raphinha - 7 **2.50**  ·  Karim Adeyemi - 7 **4.33**  ·  Anthony Gordon - 7 **7.00**  ·  Dani Olmo - 7 **10.00**  ·  Fermin Lopez - 7 **10.00**  ·  Raphinha - 8 **3.50**  ·  Karim Adeyemi - 8 **7.00**  ·  Anthony Gordon - 8 **13.00**  ·  Dani Olmo - 8 **19.00**  ·  Fermin Lopez - 8 **17.00**  ·  Raphinha - 9 **5.50**  ·  Karim Adeyemi - 9 **13.00**  ·  Anthony Gordon - 9 **21.00**  ·  Raphinha - 10 **9.00**  ·  Gabriel Jesus - 2 **1.06**  ·  Gabriel Jesus - 3 **1.22**  ·  Gabriel Jesus - 4 **1.53**  ·  Gabriel Jesus - 5 **2.10**  ·  Gabriel Jesus - 6 **3.25**  ·  Gabriel Jesus - 7 **5.50**  ·  Gabriel Jesus - 8 **10.00**  ·  Karim Adeyemi - 10 **21.00**  ·  Eric Garcia - 5 **19.00**  ·  Rodri - 1 **1.18**  ·  Joao Cancelo - 1 **1.20**  ·  Rodri - 2 **1.80**  ·  Joao Cancelo - 2 **1.83**  ·  Rodri - 3 **3.40**  ·  Joao Cancelo - 3 **3.50**  ·  Rodri - 4 **7.00**  ·  Joao Cancelo - 4 **8.00**  ·  Rodri - 5 **15.00**  ·  Gabriel Jesus - 9 **17.00**  ·  Joao Cancelo - 5 **17.00**  ·  Hamza Abdelkarim - 1 **1.01**  ·  Hamza Abdelkarim - 2 **1.10**  ·  Hamza Abdelkarim - 3 **1.30**  ·  Hamza Abdelkarim - 4 **1.73**  ·  Hamza Abdelkarim - 5 **2.62**  ·  Hamza Abdelkarim - 6 **4.00**  ·  Hamza Abdelkarim - 7 **7.00**  ·  Hamza Abdelkarim - 8 **13.00**  ·  Hamza Abdelkarim - 9 **21.00**  ·  Gabriel Jesus - 10 **21.00**  ·  Raphinha - 11 **15.00**  ·  Raphinha - 12 **21.00**  ·  Alex Campos - 1 **1.20**  ·  Alex Campos - 2 **1.83**  ·  Alex Campos - 3 **3.50**  ·  Alex Campos - 4 **8.00**  ·  Ebrima Tunkara - 2 **1.08**  ·  Ebrima Tunkara - 3 **1.30**  ·  Ebrima Tunkara - 4 **1.73**  ·  Orian Goren - 4 **3.50**  ·  Guillem Victor - 4 **7.00**  ·  Ebrima Tunkara - 5 **2.50**  ·  Orian Goren - 5 **7.00**  ·  Ebrima Tunkara - 6 **4.00**  ·  Ebrima Tunkara - 7 **7.00**  ·  Ebrima Tunkara - 8 **13.00**  ·  Ebrima Tunkara - 1 **1.01**  ·  Orian Goren - 1 **1.07**  ·  Guillem Victor - 1 **1.18**  ·  Orian Goren - 2 **1.36**  ·  Guillem Victor - 2 **1.80**  ·  Orian Goren - 3 **2.00**  ·  Guillem Victor - 3 **3.25**  ·  Guillem Victor - 5 **15.00**  ·  Alex Campos - 5 **17.00**  ·  Orian Goren - 6 **13.00**  ·  Ebrima Tunkara - 9 **21.00**  ·  Orian Goren - 7 **21.00**
+- **Away Player Shots:** Mikel Oyarzabal - 1 **1.10**  ·  Orri Steinn Oskarsson - 1 **1.10**  ·  Takefusa Kubo - 1 **1.40**  ·  Goncalo Guedes - 1 **1.14**  ·  Alex Marchal - 1 **1.40**  ·  Ander Barrenetxea - 1 **1.25**  ·  Arsen Zakharyan - 1 **1.40**  ·  Job Ochieng - 1 **1.25**  ·  Luka Sucic - 1 **1.25**  ·  Yangel Herrera - 1 **1.67**  ·  Sergio Gomez - 1 **1.83**  ·  Barragan Carlos Soler - 1 **1.40**  ·  Pablo Marin - 1 **1.40**  ·  Gorka Carrera - 1 **1.44**  ·  Jon Gorrotxategi - 1 **2.38**  ·  Benat Turrientes - 1 **1.30**  ·  Aihen Munoz - 1 **2.10**  ·  Alex Lebarbier - 1 **1.73**  ·  Jon Aramburu - 1 **2.20**  ·  Jon Pacheco - 1 **2.38**  ·  Luken Beitia - 1 **2.38**  ·  Jon Martin - 1 **2.75**  ·  Igor Zubeldia - 1 **3.25**  ·  Mikel Oyarzabal - 2 **1.44**  ·  Orri Steinn Oskarsson - 2 **1.44**  ·  Takefusa Kubo - 2 **2.62**  ·  Goncalo Guedes - 2 **1.62**  ·  Alex Marchal - 2 **2.62**  ·  Ander Barrenetxea - 2 **2.10**  ·  Arsen Zakharyan - 2 **2.62**  ·  Job Ochieng - 2 **2.10**  ·  Luka Sucic - 2 **2.10**  ·  Yangel Herrera - 2 **4.00**  ·  Sergio Gomez - 2 **5.00**  ·  Barragan Carlos Soler - 2 **2.62**  ·  Pablo Marin - 2 **2.62**  ·  Gorka Carrera - 2 **3.00**  ·  Jon Gorrotxategi - 2 **8.00**  ·  Benat Turrientes - 2 **2.25**  ·  Aihen Munoz - 2 **6.00**  ·  Alex Lebarbier - 2 **4.33**  ·  Jon Aramburu - 2 **7.00**  ·  Jon Pacheco - 2 **8.00**  ·  Luken Beitia - 2 **8.00**  ·  Jon Martin - 2 **10.00**  ·  Igor Zubeldia - 2 **13.00**  ·  Mikel Oyarzabal - 3 **2.25**  ·  Orri Steinn Oskarsson - 3 **2.25**  ·  Takefusa Kubo - 3 **6.00**  ·  Goncalo Guedes - 3 **2.75**  ·  Alex Marchal - 3 **6.00**  ·  Ander Barrenetxea - 3 **4.33**  ·  Arsen Zakharyan - 3 **6.00**  ·  Job Ochieng - 3 **4.33**  ·  Luka Sucic - 3 **4.33**  ·  Yangel Herrera - 3 **11.00**  ·  Sergio Gomez - 3 **15.00**  ·  Barragan Carlos Soler - 3 **6.00**  ·  Pablo Marin - 3 **6.00**  ·  Gorka Carrera - 3 **7.00**  ·  Jon Gorrotxategi - 3 **21.00**  ·  Benat Turrientes - 3 **5.00**  ·  Aihen Munoz - 3 **19.00**  ·  Alex Lebarbier - 3 **13.00**  ·  Jon Aramburu - 3 **21.00**  ·  Jon Pacheco - 3 **21.00**  ·  Luken Beitia - 3 **21.00**  ·  Mikel Oyarzabal - 4 **4.00**  ·  Orri Steinn Oskarsson - 4 **4.00**  ·  Takefusa Kubo - 4 **15.00**  ·  Goncalo Guedes - 4 **5.50**  ·  Alex Marchal - 4 **15.00**  ·  Ander Barrenetxea - 4 **10.00**  ·  Arsen Zakharyan - 4 **15.00**  ·  Job Ochieng - 4 **10.00**  ·  Luka Sucic - 4 **10.00**  ·  Yangel Herrera - 4 **21.00**  ·  Barragan Carlos Soler - 4 **15.00**  ·  Pablo Marin - 4 **15.00**  ·  Gorka Carrera - 4 **19.00**  ·  Benat Turrientes - 4 **13.00**  ·  Mikel Oyarzabal - 5 **9.00**  ·  Orri Steinn Oskarsson - 5 **9.00**  ·  Goncalo Guedes - 5 **11.00**  ·  Ander Barrenetxea - 5 **21.00**  ·  Job Ochieng - 5 **21.00**  ·  Luka Sucic - 5 **21.00**  ·  Benat Turrientes - 5 **21.00**  ·  Mikel Oyarzabal - 6 **17.00**  ·  Orri Steinn Oskarsson - 6 **17.00**  ·  Goncalo Guedes - 6 **21.00**  ·  Hector Fort - 4 **17.00**  ·  Mamadou Sarr - 1 **2.75**  ·  Mamadou Sarr - 2 **10.00**  ·  Hector Fort - 1 **1.44**  ·  Hector Fort - 2 **2.75**  ·  Hector Fort - 3 **7.00**
+- **Anytime Goal Scorer:** Rodri **4.75**  ·  Jon Gorrotxategi **15.00**  ·  Jules Kounde **5.50**  ·  Orri Steinn Oskarsson **3.75**  ·  Pedri **5.00**  ·  Pau Cubarsi **7.00**  ·  Joao Cancelo **5.00**  ·  Raphinha **1.44**  ·  Job Ochieng **5.50**  ·  Alex Lebarbier **10.00**  ·  Gorka Carrera **7.00**  ·  Mamadou Sarr **19.00**  ·  Xavi Espart **4.75**  ·  Gabriel Jesus **1.73**  ·  Sergio Gomez **12.00**  ·  Andreas Christensen **5.00**  ·  Marc Bernal **4.75**  ·  Arsen Zakharyan **6.50**  ·  Pablo Marin **6.50**  ·  Benat Turrientes **7.00**  ·  Aihen Munoz **15.00**  ·  Jon Martin **19.00**  ·  Eric Garcia **5.00**  ·  Hector Fort **10.00**  ·  Dani Olmo **2.25**  ·  Gavi **5.00**  ·  Fermin Lopez **2.20**  ·  Hamza Abdelkarim **1.95**  ·  Ebrima Tunkara **1.95**  ·  Brian Farinas **5.00**  ·  Orian Goren **3.40**  ·  Alex Campos **5.00**  ·  Guillem Victor **4.75**  ·  Ander Barrenetxea **5.50**  ·  Igor Zubeldia **23.00**  ·  Jon Aramburu **15.00**  ·  Jon Pacheco **15.00**  ·  Mikel Oyarzabal **3.75**  ·  Takefusa Kubo **6.50**  ·  Yangel Herrera **10.00**  ·  Anthony Gordon **1.95**  ·  Luka Sucic **5.50**  ·  Frenkie De Jong **4.75**  ·  Alex Balde **6.50**  ·  Goncalo Guedes **4.75**  ·  Barragan Carlos Soler **6.50**  ·  Karim Adeyemi **1.95**  ·  Martin Gerard **7.00**  ·  Alex Marchal **6.50**  ·  Luken Beitia **15.00**
+- **Player to Score or Assist:** Rodri **2.40**  ·  Jon Gorrotxategi **7.50**  ·  Jules Kounde **2.75**  ·  Orri Steinn Oskarsson **2.88**  ·  Pedri **2.40**  ·  Pau Cubarsi **4.50**  ·  Joao Cancelo **2.62**  ·  Raphinha **1.20**  ·  Job Ochieng **3.75**  ·  Alex Lebarbier **6.00**  ·  Gorka Carrera **4.33**  ·  Mamadou Sarr **13.00**  ·  Xavi Espart **2.75**  ·  Gabriel Jesus **1.36**  ·  Sergio Gomez **5.00**  ·  Andreas Christensen **4.00**  ·  Marc Bernal **2.10**  ·  Arsen Zakharyan **4.00**  ·  Pablo Marin **4.50**  ·  Benat Turrientes **4.75**  ·  Aihen Munoz **7.50**  ·  Jon Martin **11.00**  ·  Eric Garcia **3.25**  ·  Hector Fort **6.00**  ·  Dani Olmo **1.50**  ·  Gavi **2.40**  ·  Fermin Lopez **1.44**  ·  Hamza Abdelkarim **1.53**  ·  Ebrima Tunkara **1.40**  ·  Brian Farinas **2.50**  ·  Orian Goren **1.83**  ·  Alex Campos **4.00**  ·  Guillem Victor **2.10**  ·  Ander Barrenetxea **3.50**  ·  Igor Zubeldia **9.50**  ·  Jon Aramburu **11.00**  ·  Jon Pacheco **7.50**  ·  Mikel Oyarzabal **2.88**  ·  Takefusa Kubo **3.60**  ·  Yangel Herrera **6.00**  ·  Anthony Gordon **1.30**  ·  Luka Sucic **4.00**  ·  Frenkie De Jong **2.60**  ·  Alex Balde **3.00**  ·  Goncalo Guedes **3.10**  ·  Barragan Carlos Soler **4.00**  ·  Karim Adeyemi **1.40**  ·  Martin Gerard **3.00**  ·  Alex Marchal **3.75**  ·  Luken Beitia **7.50**
 
 ## Estadísticas de equipo
 | | Barcelona (total) | Barcelona en casa | Real Sociedad (total) | Real Sociedad fuera |
 |---|---|---|---|---|
-| Partidos analizados | 22 | 12 | 22 | 11 |
+| Partidos analizados | 23 | 12 | 22 | 11 |
 | Forma (últimos 5) | VVVVV | VVVVV | VDDDD | DDDDV |
-| Balance | 20V 0E 2D | 11V 0E 1D | 9V 3E 10D | 4V 1E 6D |
-| Goles a favor / partido | 3,73 | 3,58 | 1,77 | 2,18 |
-| Goles en contra / partido | 1,18 | 1,08 | 1,91 | 2,00 |
-| Goles a favor 1ª parte | 1,50 | 1,58 | 0,77 | 1,00 |
-| Goles a favor 2ª parte | 2,23 | 2,00 | 1,00 | 1,18 |
-| Goles en contra 1ª parte | 0,50 | 0,42 | 0,55 | 0,45 |
-| Goles en contra 2ª parte | 0,68 | 0,67 | 1,36 | 1,55 |
+| Balance | 21V 0E 2D | 11V 0E 1D | 9V 3E 10D | 4V 1E 6D |
+| Goles a favor / partido | 3,83 | 3,58 | 1,77 | 2,18 |
+| Goles en contra / partido | 1,13 | 1,08 | 1,91 | 2,00 |
+| Goles a favor 1ª parte | 1,57 | 1,58 | 0,77 | 1,00 |
+| Goles a favor 2ª parte | 2,26 | 2,00 | 1,00 | 1,18 |
+| Goles en contra 1ª parte | 0,48 | 0,42 | 0,55 | 0,45 |
+| Goles en contra 2ª parte | 0,65 | 0,67 | 1,36 | 1,55 |
 | Más de 1,5 goles | 100% | 100% | 86% | 91% |
-| Más de 2,5 goles | 95% | 92% | 77% | 82% |
-| Más de 3,5 goles | 68% | 50% | 50% | 64% |
-| Ambos marcan | 77% | 75% | 73% | 82% |
-| Portería a cero | 23% | 25% | 14% | 9% |
+| Más de 2,5 goles | 96% | 92% | 77% | 82% |
+| Más de 3,5 goles | 70% | 50% | 50% | 64% |
+| Ambos marcan | 74% | 75% | 73% | 82% |
+| Portería a cero | 26% | 25% | 14% | 9% |
 | Se queda sin marcar | 0% | 0% | 18% | 9% |
-| xG a favor | 3,04 | 2,94 | 1,57 | 1,68 |
+| xG a favor | 3,09 | 2,94 | 1,57 | 1,68 |
 | xG en contra | 1,09 | 0,85 | 1,85 | 2,40 |
 | Tiros / partido | 20,4 | 21,0 | 15,5 | 15,6 |
-| Tiros a puerta / partido | 8,2 | 7,8 | 5,1 | 5,2 |
+| Tiros a puerta / partido | 8,3 | 7,8 | 5,1 | 5,2 |
 | Tiros recibidos | 7,8 | 7,1 | 14,2 | 17,0 |
-| Tiros a puerta recibidos | 3,9 | 3,2 | 5,3 | 6,2 |
+| Tiros a puerta recibidos | 3,8 | 3,2 | 5,3 | 6,2 |
 | Posesión media % | 68 | 68 | 53 | 53 |
-| Córners a favor | 6,0 | 7,3 | 6,5 | 6,3 |
+| Córners a favor | 5,9 | 7,3 | 6,5 | 6,3 |
 | Córners en contra | 3,1 | 3,7 | 4,9 | 4,9 |
 | Córners a favor 1ª parte | 3,3 | 4,3 | 3,1 | 3,0 |
-| Córners a favor 2ª parte | 2,6 | 3,0 | 3,5 | 3,3 |
-| Córners totales del partido | 9,1 | 11,0 | 11,5 | 11,2 |
-| Córners totales 1ª parte | 5,0 | 6,3 | 5,4 | 5,4 |
+| Córners a favor 2ª parte | 2,7 | 3,0 | 3,5 | 3,3 |
+| Córners totales del partido | 9,0 | 11,0 | 11,5 | 11,2 |
+| Córners totales 1ª parte | 4,9 | 6,3 | 5,4 | 5,4 |
 | Córners totales 2ª parte | 4,1 | 4,7 | 6,0 | 5,8 |
-| Más de 8,5 córners | 50% | 75% | 82% | 82% |
-| Más de 9,5 córners | 45% | 67% | 68% | 55% |
-| Más de 10,5 córners | 36% | 58% | 64% | 55% |
-| Faltas cometidas | 10,9 | 11,5 | 11,9 | 10,0 |
-| Faltas recibidas | 11,7 | 12,2 | 10,3 | 9,2 |
+| Más de 8,5 córners | 48% | 75% | 82% | 82% |
+| Más de 9,5 córners | 43% | 67% | 68% | 55% |
+| Más de 10,5 córners | 35% | 58% | 64% | 55% |
+| Faltas cometidas | 10,7 | 11,5 | 11,9 | 10,0 |
+| Faltas recibidas | 11,9 | 12,2 | 10,3 | 9,2 |
 | Amarillas propias | 1,3 | 1,6 | 2,1 | 2,2 |
-| Amarillas del rival | 2,0 | 2,6 | 2,4 | 2,1 |
-| Rojas / partido | 0,05 | 0,08 | 0,18 | 0,27 |
+| Amarillas del rival | 2,1 | 2,6 | 2,4 | 2,1 |
+| Rojas / partido | 0,04 | 0,08 | 0,18 | 0,27 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Barcelona | Recibe Barcelona | Tarjetas Barcelona | Goles Real Sociedad | Recibe Real Sociedad | Tarjetas Real Sociedad |
 |---|---|---|---|---|---|---|
-| 1-15' | 10 | 5 | 1 | 4 | 5 | 1 |
+| 1-15' | 11 | 5 | 1 | 4 | 5 | 1 |
 | 16-30' | 11 | 4 | 3 | 8 | 2 | 5 |
-| 31-45' | 12 | 2 | 6 | 5 | 5 | 6 |
+| 31-45' | 14 | 2 | 6 | 5 | 5 | 6 |
 | 46-60' | 17 | 2 | 7 | 6 | 6 | 9 |
 | 61-75' | 15 | 4 | 5 | 9 | 13 | 20 |
-| 76-90' | 17 | 9 | 10 | 7 | 11 | 12 |
+| 76-90' | 20 | 9 | 10 | 7 | 11 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -120,35 +120,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Barcelona
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | LaLiga | Malaga 0-6 Barcelona | fuera | 5-2 | 21 (12) - 7 (2) | 0-4 |
 | 2026-12-08 | Champions League | Barcelona 2-1 Manchester City | casa | 5-4 | 16 (6) - 8 (6) | 0-2 |
 | 2026-12-05 | LaLiga | Barcelona 4-1 Celta Vigo | casa | 2-3 | 21 (6) - 8 (5) | 1-5 |
 | 2026-12-02 | LaLiga | Barcelona 2-1 Atletico Madrid | casa | 5-7 | 13 (7) - 10 (5) | 3-1 |
 | 2026-11-29 | LaLiga | Deportivo La Coruna 1-5 Barcelona | fuera | 8-4 | 23 (12) - 7 (5) | 2-1 |
 | 2026-11-25 | Champions League | Sabah FA 1-4 Barcelona | fuera | 6-4 | 25 (14) - 8 (3) | 0-1 |
-| 2026-11-22 | LaLiga | Barcelona 3-2 Villarreal | casa | 10-0 | 30 (9) - 4 (2) | 2-4 |
 
 ## Jugadores de Barcelona
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Joan García | G | 21 | 1845 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,2 | 0 | 0 |
+| Joan García | G | 22 | 1935 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,2 | 0 | 0 |
 | Lamine Yamal | M | 19 | 1597 | 15 | 15 | 86 | 4,5 | 32 | 1,7 | 23 | 37 | 1,9 | 4 | 0 |
-| Pau Cubarsí Paredes | D | 17 | 1502 | 0 | 2 | 4 | 0,2 | 1 | 0,1 | 9 | 7 | 0,4 | 2 | 0 |
-| Gerard Martín | D | 20 | 1497 | 1 | 0 | 4 | 0,2 | 2 | 0,1 | 18 | 14 | 0,7 | 2 | 0 |
+| Pau Cubarsí Paredes | D | 18 | 1592 | 0 | 2 | 4 | 0,2 | 1 | 0,1 | 9 | 7 | 0,4 | 2 | 0 |
+| Gerard Martín | D | 21 | 1587 | 1 | 1 | 4 | 0,2 | 2 | 0,1 | 18 | 15 | 0,7 | 2 | 0 |
+| Raphinha | F | 21 | 1496 | 27 | 4 | 59 | 2,8 | 35 | 1,7 | 11 | 14 | 0,7 | 2 | 0 |
 | Pedri | M | 21 | 1461 | 1 | 5 | 14 | 0,7 | 2 | 0,1 | 3 | 18 | 0,9 | 1 | 0 |
-| Raphinha | F | 20 | 1422 | 26 | 3 | 57 | 2,9 | 34 | 1,7 | 10 | 13 | 0,7 | 2 | 0 |
-| A. Gordon | M | 21 | 1359 | 6 | 5 | 46 | 2,2 | 27 | 1,3 | 18 | 15 | 0,7 | 1 | 0 |
-| Fermín | M | 19 | 1349 | 10 | 8 | 41 | 2,2 | 23 | 1,2 | 36 | 17 | 0,9 | 4 | 1 |
-| Rodri | M | 18 | 1220 | 1 | 1 | 8 | 0,4 | 3 | 0,2 | 14 | 12 | 0,7 | 1 | 0 |
-| Eric García | D | 15 | 1102 | 1 | 0 | 10 | 0,7 | 3 | 0,2 | 9 | 4 | 0,3 | 0 | 0 |
-| João Cancelo | D | 18 | 1049 | 2 | 4 | 16 | 0,9 | 6 | 0,3 | 17 | 7 | 0,4 | 4 | 0 |
-| K. Adeyemi | M | 21 | 912 | 5 | 3 | 39 | 1,9 | 15 | 0,7 | 9 | 27 | 1,3 | 2 | 0 |
-| J. Koundé | D | 14 | 845 | 1 | 1 | 6 | 0,4 | 3 | 0,2 | 7 | 8 | 0,6 | 0 | 0 |
-| Dani Olmo | M | 18 | 827 | 2 | 6 | 25 | 1,4 | 11 | 0,6 | 6 | 24 | 1,3 | 2 | 0 |
+| A. Gordon | F | 22 | 1417 | 6 | 5 | 48 | 2,2 | 28 | 1,3 | 19 | 16 | 0,7 | 1 | 0 |
+| Fermín | M | 20 | 1407 | 12 | 8 | 46 | 2,3 | 26 | 1,3 | 37 | 18 | 0,9 | 4 | 1 |
+| Rodri | M | 19 | 1265 | 1 | 1 | 8 | 0,4 | 3 | 0,2 | 14 | 12 | 0,6 | 1 | 0 |
+| Eric García | D | 16 | 1160 | 1 | 0 | 10 | 0,6 | 3 | 0,2 | 9 | 4 | 0,2 | 0 | 0 |
+| João Cancelo | D | 19 | 1081 | 2 | 5 | 16 | 0,8 | 6 | 0,3 | 17 | 8 | 0,4 | 4 | 0 |
+| K. Adeyemi | F | 22 | 1002 | 6 | 4 | 41 | 1,9 | 17 | 0,8 | 9 | 30 | 1,4 | 2 | 0 |
+| J. Koundé | D | 15 | 935 | 1 | 1 | 7 | 0,5 | 4 | 0,3 | 7 | 9 | 0,6 | 0 | 0 |
+| Dani Olmo | M | 19 | 917 | 2 | 6 | 27 | 1,4 | 13 | 0,7 | 7 | 27 | 1,4 | 2 | 0 |
+| Marc Bernal | M | 17 | 739 | 0 | 2 | 8 | 0,5 | 1 | 0,1 | 17 | 8 | 0,5 | 2 | 0 |
 | X. Espart | D | 9 | 724 | 2 | 2 | 7 | 0,8 | 3 | 0,3 | 15 | 6 | 0,7 | 1 | 0 |
-| Marc Bernal | M | 16 | 694 | 0 | 2 | 8 | 0,5 | 1 | 0,1 | 15 | 8 | 0,5 | 2 | 0 |
 | A. Christensen | D | 10 | 557 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 8 | 2 | 0,2 | 0 | 0 |
-| Gabriel Jesus | F | 14 | 452 | 5 | 1 | 18 | 1,3 | 9 | 0,6 | 2 | 8 | 0,6 | 0 | 0 |
-| Gavi | M | 15 | 417 | 1 | 0 | 4 | 0,3 | 4 | 0,3 | 11 | 5 | 0,3 | 0 | 0 |
+| Gabriel Jesus | F | 15 | 484 | 7 | 1 | 22 | 1,5 | 11 | 0,7 | 2 | 9 | 0,6 | 0 | 0 |
+| Gavi | M | 16 | 433 | 1 | 0 | 4 | 0,2 | 4 | 0,2 | 11 | 6 | 0,4 | 0 | 0 |
 | F. de Jong | M | 7 | 382 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 4 | 3 | 0,4 | 0 | 0 |
 
 ## Últimos partidos de Real Sociedad

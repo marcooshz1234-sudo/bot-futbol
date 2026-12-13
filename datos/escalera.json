@@ -59226,7 +59226,7 @@
   "dia": "2026-12-13",
   "escalon": 3,
   "stake": 66.8,
-  "cuota": 1.83,
+  "cuota": 1.73,
   "picks": [
    {
     "partido_id": 1550230,
@@ -59238,7 +59238,7 @@
     "por_datos": true,
     "mercado": "Away Corners Over/Under",
     "opcion": "Over 2.5",
-    "cuota": 1.83,
+    "cuota": 1.73,
     "texto": "Torino saca 3 o más córners",
     "tipo": "equipo",
     "detalle": "Torino 8/10 · Inter 9/10",

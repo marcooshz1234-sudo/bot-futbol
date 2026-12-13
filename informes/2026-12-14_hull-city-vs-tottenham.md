@@ -1,10 +1,10 @@
 # Hull City – Tottenham
 **Premier League** · Regular Season - 15 · 14/12/2026 21:00 (hora España) · MKM Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:14_
+_Actualizadas: 13/12 05:39_
 
 - **1X2:** 1 **4.50**  ·  X **3.60**  ·  2 **1.80**
 - **Doble oportunidad:** 1X **1.95**  ·  12 **1.28**  ·  X2 **1.18**
@@ -63,11 +63,12 @@ _Actualizadas: 12/12 20:14_
     - 24,5: más **1.91** · menos **1.80**
 - **Shots.1x2:** 1 **2.88**  ·  X **15.00**  ·  2 **1.40**
 - **Offsides Total:**
-    - 3,5: más **1.80** · menos **1.91**
+    - 3,5: más **1.62** · menos **2.20**
 - **Offsides Home Total:**
     - 1,5: más **1.83** · menos **1.83**
 - **Offsides Away Total:**
     - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.10** · menos **1.67**
 - **Away Player Shots On Target Total:** Hidemasa Morita **101.00**  ·  Lucas Gourna-Douath **34.00**  ·  Sorba Thomas **41.00**  ·  Paddy McNair **26.00**  ·  Andrew Robertson **29.00**  ·  Semi Ajayi **23.00**  ·  John Egan **23.00**  ·  Mohamed-Ali Cho **15.00**  ·  Mohamed Belloumi **29.00**  ·  Regan Slater **81.00**  ·  Ryan Giles **126.00**  ·  Lewie Coyle **126.00**  ·  Charlie Hughes **26.00**  ·  Ilyas Ansah **19.00**  ·  Christos Mouzakitis **101.00**  ·  Elliot Stroud **34.00**  ·  Jens Hjerto-Dahl **21.00**  ·  Matt Crooks **23.00**  ·  Oliver McBurnie **17.00**  ·  Tosin Adarabioyo **17.00**  ·  Conor Gallagher **41.00**  ·  Marcos Senesi **23.00**  ·  Jan Paul van Hecke **15.00**  ·  Sandro Tonali **67.00**  ·  Lucas Herrington **34.00**  ·  Archie Gray **34.00**  ·  Ben Davies **34.00**  ·  Dejan Kulusevski **29.00**  ·  Destiny Udogie **34.00**  ·  Dominic Solanke **10.00**  ·  James Maddison **81.00**  ·  Lucas Bergvall **51.00**  ·  Micky Van de Ven **11.00**  ·  Mohammed Kudus **34.00**  ·  Pedro Porro **67.00**  ·  Rodrigo Bentancur **34.00**  ·  Callum Olusesi **29.00**  ·  Nobel Mendy **15.00**  ·  Mathys Tel **23.00**  ·  Omar Marmoush **17.00**  ·  Matt Targett **51.00**  ·  Brooke Norton-Cuffy **101.00**  ·  Mateus Fernandes **51.00**  ·  Luca Williams-Barnet **21.00**  ·  Robinio Vaz **15.00**
 - **Away Player Shots Total:**
     - 13,5: más **1.83** · menos **1.83**

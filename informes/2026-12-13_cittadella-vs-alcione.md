@@ -1,10 +1,10 @@
 # Cittadella – Alcione
 **Serie C** · Girone A - 18 · 13/12/2026 14:30 (hora España) · Stadio Pier Cesare Tombolato
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 12/12 23:02._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 20:13_
+_Actualizadas: 13/12 05:38_
 
 - **1X2:** 1 **1.53**  ·  X **3.70**  ·  2 **5.25**
 - **Doble oportunidad:** 1X **1.11**  ·  12 **1.22**  ·  X2 **2.25**
@@ -29,6 +29,8 @@ _Actualizadas: 12/12 20:13_
     - 0,5: más **1.57** · menos **2.25**
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **8.50** · menos **1.05**
+- **Córners más/menos:**
+    - 8,5: más **1.90** · menos **1.90**
 - **1X2 descanso:** 1 **2.05**  ·  X **2.30**  ·  2 **5.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.20** · menos **4.33**
@@ -42,6 +44,7 @@ _Actualizadas: 12/12 20:13_
 - **Win Both Halves:** 1 **4.00**  ·  2 **21.00**
 - **Results/Both Teams Score:** Home/Yes **3.40**  ·  Draw/Yes **5.00**  ·  Away/Yes **10.00**  ·  Home/No **2.62**  ·  Draw/No **12.00**  ·  Away/No **10.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.60**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.98**  ·  Menos de 4 **1.82**
 
 ## Estadísticas de equipo
 | | Cittadella (total) | Cittadella en casa | Alcione (total) | Alcione fuera |
