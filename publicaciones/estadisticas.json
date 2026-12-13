@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 12:08",
+ "actualizado": "2026-12-13 12:22",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 569,
-   "hoy": -1,
+   "seguidores": 570,
+   "hoy": 0,
    "serie": [
     571,
     572,
@@ -50,15 +50,15 @@
     567,
     566,
     570,
-    569
+    570
    ]
   }
  },
- "total": 5113,
- "total_hoy": 1,
+ "total": 5114,
+ "total_hoy": 2,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:15",
+  "hora": "12:30",
   "dia": "2026-12-13",
   "titulo": "Pick de hoy, con datos detrás"
  },
@@ -380,7 +380,7 @@
    "instagram": 60,
    "threads": 4483,
    "facebook": 1,
-   "telegram": 569
+   "telegram": 570
   }
  },
  "tipos_instagram": {
