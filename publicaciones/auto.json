@@ -32098,7 +32098,7 @@
     "cuotas": [
       1.57,
       1.91,
-      1.91,
+      2.0,
       1.91,
       1.5,
       1.73,
@@ -32115,7 +32115,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": true,
-    "cuotas_revisadas": "2026-12-13T13:54"
+    "cuotas_revisadas": "2026-12-13T14:55"
   },
   {
     "id": "2026-12-13-loca-th-1540-tapados",
@@ -32227,12 +32227,12 @@
       "1570490|Total - Away|Over 0.5"
     ],
     "cuotas": [
-      2.2,
+      2.25,
       2.2,
       1.91,
       1.91,
-      2.0,
-      1.91
+      1.91,
+      1.83
     ],
     "solo_en": [
       "threads"
@@ -32243,7 +32243,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-13T14:55"
   },
   {
     "id": "2026-12-13-pick-seguro-6",
