@@ -406,6 +406,12 @@ def main(objetivo=None):
                 continue
         except Exception as e:
             print("grandes_ligas:", e)
+        # 13/12 (Marcos: «sube el resumen semanal después del diario… que no se vaya a subir algo acertado después»):
+        # un post con «despues_de» espera a que esos posts hayan salido en Telegram
+        if p.get("despues_de"):
+            todos_ = {x["id"]: x for x in auto + cola}
+            if not all((todos_.get(i) or {}).get("mensaje_id") for i in p["despues_de"]):
+                continue
         if p["id"] in control.get("cancelados", []):
             p["caducada"] = "cancelado"
             cambios += 1

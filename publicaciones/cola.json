@@ -9421,7 +9421,7 @@
   },
   {
     "id": "2026-12-13-resumen-semanal",
-    "fecha": "2026-12-13T23:30",
+    "fecha": "2026-12-13T23:15",
     "texto": "📊 RESUMEN DE LA SEMANA 🍀\n\nLunes 7 → 5 de 5 🔥\nMartes 8 → 0 de 4\nMiércoles 9 → 5 de 7\nJueves 10 → 3 de 4\nViernes 11 → 4 de 5\nSábado 12 → 5 de 5 🔥\nDomingo 13 → 4 de 6\n\n✅ 26 de 36 picks en verde · 72 %\n🔥 2 plenos esta semana\n🪜 La escalera sigue viva\n\nMañana empezamos otra semana, a por más 💪\n🔔 Activad las notificaciones\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "claude",
@@ -9431,6 +9431,9 @@
     ],
     "sin_instagram": true,
     "forzar": true,
-    "nota": "13/12 22:17 Marcos: «sube el resumen semanal después del diario» (lun 7 – dom 13, de los resúmenes publicados)"
+    "nota": "13/12 22:17 Marcos: «sube el resumen semanal después del diario» (lun 7 – dom 13, de los resúmenes publicados)",
+    "despues_de": [
+      "2026-12-13-balance-auto"
+    ]
   }
 ]
