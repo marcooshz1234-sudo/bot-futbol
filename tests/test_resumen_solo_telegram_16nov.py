@@ -36,6 +36,6 @@ class FallosConDato16Nov(unittest.TestCase):   # 16/11 (Marcos): los fallados, c
         v = post("2026-11-16-pick-m1", "verde", [("Gana Eslovenia", "verde")])
         picks, _ = R.picks_dia([v, p], "2026-11-16")
         texto, _ = R.textos_picks(picks, "2026-11-16", [v, p], [])
-        self.assertIn("Se nos escaparon", texto)
+        self.assertIn("Se nos escapó:", texto)   # 13/12: con uno solo, en singular
         self.assertIn("Grecia marca 2 o más · Grecia 1–0 Serbia", texto)
         self.assertNotIn("❌", texto)

@@ -3,7 +3,7 @@ import json
 import re
 from datetime import datetime, timedelta
 
-from bot import MADRID, RAIZ, leer
+from bot import DATOS, MADRID, RAIZ, leer
 
 DIAS = ['LUNES', 'MARTES', 'MIÉRCOLES', 'JUEVES', 'VIERNES', 'SÁBADO', 'DOMINGO']
 COLA = RAIZ / 'publicaciones' / 'cola.json'
@@ -140,7 +140,7 @@ def _cuota_post(pid, cola):
     p = next((x for x in cola if x.get('id') == pid), None)
     if not p:
         return None
-    m = re.search(r'Cuota @\s*(\d+[.,]\d+)', p.get('texto') or '') \
+    m = re.search(r'Cuota (?:total )?@\s*(\d+[.,]\d+)', p.get('texto') or '', re.I) \
         or re.search(r'\bx(\d+[.,]\d+)', p.get('texto') or '') or re.search(r'@\s*(\d+[.,]\d+)', p.get('texto') or '')
     return float(m.group(1).replace(',', '.')) if m else None
 
@@ -236,9 +236,14 @@ def textos_picks(picks, dia, posts=(), cola=(), solo=None):
             dato = f"{dato} ({stat.replace(' de ', ' de ', 1)})" if dato else stat
         c = f" @{cuota:.2f}".replace('.', ',') if cuota and len(ps) == 1 else ''
         t = x.get('texto', '') if len(ps) == 1 else f"Combi de {len(ps)} (se cayó por: {x.get('texto', '')})"
-        fallos.append(f"🔸 {t}{c}" + (f" · {dato}" if dato else ''))
+        frase = frase_fallo(x)   # 13/12 (Marcos): un dato del partido que cuente algo, no «(0 de 1 falta)»
+        if frase:
+            fallos.append(f"🔸 {bonito(t)}{c}\n{frase}")
+        else:
+            fallos.append(f"🔸 {t}{c}" + (f" · {dato}" if dato else ''))
     if fallos:
-        lineas += ['', '😤 Se nos escaparon:'] + fallos[:5]
+        # 13/12 (Marcos): con uno solo, en singular
+        lineas += ['', '😤 Se nos escapó:' if len(fallos) == 1 else '😤 Se nos escaparon:'] + fallos[:5]
     lineas += ['', '🔔 Mañana más: activad las notificaciones 👀']
     texto = '\n'.join(lineas)
     # 16/11: ya solo va a Telegram (sin el límite de 500 de Threads)
@@ -268,7 +273,11 @@ APUESTA = 10   # «10 € a cada pick → +44,20 €»
 
 def _corto(texto, partido=None):
     """Texto de una fila: sin « en Partido» (la fila ya lo lleva debajo) y «Más de 1,5 tarjetas» → «2+ tarjetas»."""
-    t = re.sub(r"\s+en\s+[^+]+?$", "", texto) if partido or " en " in texto else texto
+    # 13/12: solo se quita « en Partido» si lo que sigue es un partido («Madrid marca en las dos partes» se quedaba en «Madrid marca»)
+    t = texto
+    i = texto.rfind(" en ")
+    if i > 0 and re.search(r"[–-]", texto[i:]) and "+" not in texto[i:]:
+        t = texto[:i]
     t = re.sub(r"[Mm]ás de (\d+),5 (córners|tarjetas|tiros|faltas|remates)",
                lambda m: f"{int(m.group(1)) + 1}+ {m.group(2)}", t)
     return t
@@ -285,6 +294,8 @@ def filas_resumen(rp):
             partes = [_corto(x.get('texto', ''), x.get('partido')) for x in ps]
             texto = " + ".join([partes[0]] + [p[:1].lower() + p[1:] for p in partes[1:]])
             base = dict(ps[0])
+        elif len(ps) == 2:   # 13/12: la doble, con sus dos picks (salía «Combi de 2 partidos»)
+            texto, base = " + ".join(_corto(x.get('texto', ''), x.get('partido')) for x in ps), {}
         else:
             texto, base = f"Combi de {len(ps)} partidos", {}
         c = f" · @{cuota:.2f}".replace('.', ',') if cuota else ''
@@ -308,6 +319,83 @@ def ganancia(rp, apuesta=APUESTA):
 def euros(v):
     s = f"{abs(v):,.2f}".replace(',', 'X').replace('.', ',').replace('X', '.')
     return ("+" if v >= 0 else "−") + s + " €"
+
+
+ACENTOS = {"Atletico": "Atlético", "Cesar ": "César ", "Tarrega": "Tárrega", "Jose ": "José ", "Alaves": "Alavés",
+           "Cadiz": "Cádiz", "Malaga": "Málaga", "Leganes": "Leganés", "Almeria": "Almería", "Gonzalez": "González",
+           "Rodriguez": "Rodríguez", "Martinez": "Martínez", "Fernandez": "Fernández", "Lopez": "López", "Perez": "Pérez"}
+
+
+def bonito(s):
+    """13/12: nombres con su tilde en el resumen («Atletico» → «Atlético», «Cesar Tarrega» → «César Tárrega»)."""
+    for a, b in ACENTOS.items():
+        s = s.replace(a, b)
+    try:
+        import nombres
+        s = nombres.espanol(s)
+    except Exception:
+        pass
+    return s
+
+
+def _partido(pid):
+    for carpeta in ("en_directo", "partidos"):
+        d = leer(DATOS / carpeta / f"{pid}.json", None)
+        if d:
+            return d
+    return None
+
+
+def frase_fallo(x):
+    """13/12 (Marcos: «queda muy feo… que diga algo más del partido, que tiene tantos datos»): una frase con lo que pasó,
+    en vez de «(0 de 1 falta)». Jugador: minutos, faltas hechas/recibidas, tiros, tarjeta, nota. Equipo: marcador y el
+    dato de su mercado (córners, tiros). None si no hay datos (se queda lo de siempre)."""
+    try:
+        d = _partido(x.get('partido_id'))
+        if not d:
+            return None
+        import picks as P
+        d = P.corregir_partido(d)   # las correcciones a mano (tiros bloqueados…)
+        loc, vis = d['local']['nombre'], d['visitante']['nombre']
+        g = d.get('goles_90') or d.get('goles') or [None, None]
+        marcador = bonito(f"{loc} {g[0]}-{g[1]} {vis}") if None not in g else bonito(f"{loc} – {vis}")
+        texto = x.get('texto') or ''
+        m = re.match(r"(.+?)(?: comete|:| hace| saca)", texto)
+        nombre = m.group(1).strip() if m else ''
+        import picks as P
+        j = next((j for l in (d.get('jugadores') or {}).values() for j in l
+                  if nombre and P.mismo_jugador(nombre, j.get('nombre'))), None)
+        if j:
+            corto = bonito(nombre.split()[-1])
+            mins = j.get('min') or 0
+            partes = []
+            if re.search(r'falta', texto):
+                fc, fr = j.get('faltas_c') or 0, j.get('faltas_r') or 0
+                partes.append(f"jugó {mins} minutos y no hizo ni una falta: partido limpísimo" if fc == 0
+                              else f"hizo {fc} falta{'s' if fc != 1 else ''} en {mins} minutos")
+                if fr:
+                    partes.append(f"le hicieron {fr} a él")
+            elif re.search(r'tiro', texto):
+                tr = j.get('tiros') or 0
+                partes.append(f"jugó {mins} minutos y no llegó a tirar" if tr == 0
+                              else f"tiró {tr} {'vez' if tr == 1 else 'veces'} en {mins} minutos")
+            else:
+                partes.append(f"jugó {mins} minutos")
+            if j.get('amarillas'):
+                partes.append("vio la amarilla")
+            frase = f"{corto} " + ", ".join(partes)
+            if j.get('nota'):
+                frase += f" (nota {str(j['nota']).replace('.', ',')})"
+            return f"{frase}. {marcador}."
+        st = d.get('stats') or {}
+        if re.search(r'córner', texto, re.I):
+            cl, cv = ((st.get(str(d['local']['id'])) or {}).get('corners'), (st.get(str(d['visitante']['id'])) or {}).get('corners'))
+            if cl is not None and cv is not None:
+                return f"Córners: {cl} del {bonito(loc)} y {cv} del {bonito(vis)}. {marcador}."
+        return f"Acabó {marcador}."
+    except Exception as e:
+        print("frase_fallo:", e)
+        return None
 
 
 def texto_corto(rp, dia, texto_largo=None):
