@@ -49,7 +49,8 @@ class PickVariado(unittest.TestCase):
         self.assertIsNone(self._pick([[TARJETAS]]))
 
     def test_lo_demas_prohibido_sigue_fuera(self):
-        self.assertIsNone(self._pick([[GOL_1T]]))
+        # 13/12: «gol en la 1.ª parte (+0,5)» vuelve (reajuste del 11/12 21:42); lo demás de la 1.ª parte sigue fuera
+        self.assertFalse(__import__("picks").solo_para_pick("Goals Over/Under First Half", "Over 1.5"))
 
     def test_corners_puede_ser_pick(self):
         self.assertEqual(self._pick([[CORNERS]]), "Alemania más de 4,5 córners")
@@ -80,7 +81,7 @@ class PickVariado(unittest.TestCase):
         primera = {"id": "2099-06-01-pick-seguro", "sel": ["7|Goals Over/Under First Half|Over 0.5"]}
         self.assertIsNone(bot.mercado_prohibido(pick))
         self.assertIsNotNone(bot.mercado_prohibido(combi))
-        self.assertIsNotNone(bot.mercado_prohibido(primera))
+        self.assertIsNone(bot.mercado_prohibido(primera))   # 13/12: el gol en la 1.ª parte vuelve a valer en el pick
         # 16/11: la copia de Pérez «más de 9,5 remates a puerta» se quedaba frenada por la regla de los picks
         copia = {"id": "2099-06-01-pick-tip-4", "origen": "tipster", "sel": ["4|Total ShotOnGoal|Over 9.5"]}
         self.assertIsNone(bot.mercado_prohibido(copia))

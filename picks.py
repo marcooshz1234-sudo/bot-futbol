@@ -92,6 +92,10 @@ def solo_para_pick(mercado, opcion):
     mercados prohibidos en nuestras combis que SÍ valen para el pick suelto de Telegram si son muy probables
     (más de 2,5 goles o más y tarjetas totales del partido)."""
     o = str(opcion).strip()
+    # 13/12 (reajuste del 11/12 21:42, Marcos: «sí»: vuelve «gol en la 1.ª parte (+0,5)»): la doble del Mainz y el
+    # Rennes no salía porque comprobar_post aún lo tenía prohibido
+    if mercado == "Goals Over/Under First Half" and o == "Over 0.5":
+        return True
     if mercado in ("Cards Over/Under", "Total Cards") and o.startswith("Over"):
         return True
     if mercado in ("Goals Over/Under", "Total Goals/Both Teams To Score") and o.startswith(("Over", "o/yes")):
