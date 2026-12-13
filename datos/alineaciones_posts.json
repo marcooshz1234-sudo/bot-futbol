@@ -4662,10 +4662,150 @@
    "equipos": {}
   },
   "1550232": {
-   "hora": "2026-12-13T11:53:02.862458+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-13T12:03:48.973355+01:00",
+   "xi": [
+    "C. Mandas",
+    "R. Floriani Mussolini",
+    "Diogo Leite",
+    "O. Provstgaard",
+    "Nuno Tavares",
+    "D. Frattesi",
+    "R. Belahyane",
+    "K. Taylor",
+    "G. Isaksen",
+    "T. Noslin",
+    "M. Zaccagni",
+    "M. Svilar",
+    "L. Balerdi",
+    "E. Ndicka",
+    "Hermoso",
+    "E. Lulli",
+    "B. Cristante",
+    "M. Koné",
+    "N. Molina",
+    "P. Dybala",
+    "M. Soulé",
+    "D. Malen"
+   ],
+   "banquillo": [
+    "F. Serra",
+    "N. Rovella",
+    "D. Renzetti",
+    "A. Pinamonti",
+    "L. Pellegrini",
+    "Pedraza",
+    "E. Motta",
+    "A. Marušić",
+    "M. Lazzari",
+    "A. Guðmundsson",
+    "V. Farcomeni",
+    "D. Doekhi",
+    "D. Cataldi",
+    "M. Cancellieri",
+    "Ricardo Bordon",
+    "N. Pisilli",
+    "S. Castro",
+    "G. De Marzi",
+    "M. de Roon",
+    "D. Ghilardi",
+    "P. Gollini",
+    "K. Koulierakis",
+    "Rodrigo Mora"
+   ],
+   "equipos": {
+    "487": [
+     {
+      "n": "C. Mandas",
+      "pos": "G"
+     },
+     {
+      "n": "R. Floriani Mussolini",
+      "pos": "D"
+     },
+     {
+      "n": "Diogo Leite",
+      "pos": "D"
+     },
+     {
+      "n": "O. Provstgaard",
+      "pos": "D"
+     },
+     {
+      "n": "Nuno Tavares",
+      "pos": "D"
+     },
+     {
+      "n": "D. Frattesi",
+      "pos": "M"
+     },
+     {
+      "n": "R. Belahyane",
+      "pos": "M"
+     },
+     {
+      "n": "K. Taylor",
+      "pos": "M"
+     },
+     {
+      "n": "G. Isaksen",
+      "pos": "F"
+     },
+     {
+      "n": "T. Noslin",
+      "pos": "F"
+     },
+     {
+      "n": "M. Zaccagni",
+      "pos": "F"
+     }
+    ],
+    "497": [
+     {
+      "n": "M. Svilar",
+      "pos": "G"
+     },
+     {
+      "n": "L. Balerdi",
+      "pos": "D"
+     },
+     {
+      "n": "E. Ndicka",
+      "pos": "D"
+     },
+     {
+      "n": "Hermoso",
+      "pos": "D"
+     },
+     {
+      "n": "E. Lulli",
+      "pos": "M"
+     },
+     {
+      "n": "B. Cristante",
+      "pos": "M"
+     },
+     {
+      "n": "M. Koné",
+      "pos": "M"
+     },
+     {
+      "n": "N. Molina",
+      "pos": "M"
+     },
+     {
+      "n": "P. Dybala",
+      "pos": "M"
+     },
+     {
+      "n": "M. Soulé",
+      "pos": "M"
+     },
+     {
+      "n": "D. Malen",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
