@@ -32446,7 +32446,7 @@
       "1570490|Corners Over Under|Over 10.5"
     ],
     "cuotas": [
-      1.9,
+      1.85,
       1.9,
       2.2,
       2.2,
@@ -32465,7 +32465,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-13T16:54"
+    "cuotas_revisadas": "2026-12-13T17:56"
   },
   {
     "id": "2026-12-13-loca-th-1840-reto",
@@ -32483,7 +32483,7 @@
     ],
     "cuotas": [
       3.0,
-      2.0,
+      2.1,
       2.2,
       2.2,
       2.5,
@@ -32501,7 +32501,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-13T17:10"
+    "cuotas_revisadas": "2026-12-13T17:56"
   },
   {
     "id": "2026-12-13-loca-th-1900-x50",
@@ -32516,7 +32516,7 @@
       "1552854|Total - Away|Over 1.5"
     ],
     "cuotas": [
-      1.57,
+      1.53,
       1.5,
       2.6,
       1.67,
@@ -32533,12 +32533,12 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-13T17:31"
+    "cuotas_revisadas": "2026-12-13T17:56"
   },
   {
     "id": "2026-12-13-estrella-1557510",
     "fecha": "2026-12-13T19:25",
-    "texto": "Hoy hay partidazo: Crystal Palace 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (20:00) 🔥\n\n🍀 Bruno Fernandes: 3+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Crystal Palace o empate\n\n📈 Cuota @6,24 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "texto": "Hoy hay partidazo: Crystal Palace 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (20:00) 🔥\n\n🍀 Bruno Fernandes: 3+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n🍀 Crystal Palace o empate\n\n📈 Cuota @5,78 aprox.\n\n🔔 Activad las notificaciones 👀",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -32550,7 +32550,7 @@
     "cuotas": [
       1.73,
       1.73,
-      1.67
+      1.7
     ],
     "espera_alineacion": true,
     "tarjeta": {
@@ -32565,7 +32565,8 @@
     },
     "solo_redes": true,
     "cuota_total": 6.24,
-    "cuota_calculada": true
+    "cuota_calculada": true,
+    "cuotas_revisadas": "2026-12-13T17:56"
   },
   {
     "id": "2026-12-13-loca-th-1940-x100",
