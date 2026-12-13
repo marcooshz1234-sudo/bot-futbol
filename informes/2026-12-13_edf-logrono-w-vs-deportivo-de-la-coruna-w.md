@@ -1,10 +1,10 @@
 # Edf Logrono W – Deportivo de La Coruña W
 **Liga F** · Regular Season - 14 · 13/12/2026 18:30 (hora España) · Estadio Las Gaunas
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 12:32._
 
 ## Cuotas Bet365
-_Actualizadas: 13/12 05:39_
+_Actualizadas: 13/12 12:28_
 
 - **1X2:** 1 **2.10**  ·  X **3.30**  ·  2 **3.00**
 - **Doble oportunidad:** 1X **1.30**  ·  12 **1.25**  ·  X2 **1.60**
@@ -30,7 +30,7 @@ _Actualizadas: 13/12 05:39_
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **6.50** · menos **1.10**
 - **Córners más/menos:**
-    - 8,5: más **1.82** · menos **1.98**
+    - 8,5: más **1.80** · menos **1.91**
 - **1X2 descanso:** 1 **2.75**  ·  X **2.20**  ·  2 **3.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**

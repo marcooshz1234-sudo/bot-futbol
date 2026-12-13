@@ -1,12 +1,12 @@
 # Moreirense – Famalicao
 **Primeira Liga** · Regular Season - 14 · 13/12/2026 16:30 (hora España) · Parque Joaquim Almeida Freitas
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 12:32._
 
 ## Cuotas Bet365
-_Actualizadas: 13/12 05:38_
+_Actualizadas: 13/12 12:28_
 
-- **1X2:** 1 **3.30**  ·  X **2.90**  ·  2 **2.38**
+- **1X2:** 1 **2.90**  ·  X **2.90**  ·  2 **2.62**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.40**  ·  X2 **1.33**
 - **Ambos marcan:** Sí **1.95**  ·  No **1.80**
 - **Goles más/menos:**

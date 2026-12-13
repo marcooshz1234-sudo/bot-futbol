@@ -1,7 +1,7 @@
 # SC Freiburg – VfB Stuttgart
 **Bundesliga** · Regular Season - 14 · 20/12/2026 15:30 (hora España) · Europa-Park Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 12:32._
 
 ## Cuotas Bet365
 _Actualizadas: 12/12 20:16_

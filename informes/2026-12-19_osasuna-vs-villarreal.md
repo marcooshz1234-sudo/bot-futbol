@@ -1,7 +1,7 @@
 # Osasuna – Villarreal
 **LaLiga** · Regular Season - 17 · 19/12/2026 18:30 (hora España) · Estadio El Sadar
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 12:32._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 05:40_

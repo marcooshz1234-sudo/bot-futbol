@@ -1,17 +1,17 @@
 # Picks del Analista
 
-_Generado el 2026-12-13 05:45 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
+_Generado el 2026-12-13 12:35 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
 
 ## Domingo 13/12
 
-**💥 Combi cuota 3-4 · cuota 3,58**
-- Gana el Rapid (1,75) · Rapid 8/10 · Uta Arad 6/10
+**💥 Combi cuota 3-4 · cuota 3,48**
+- Gana el Rapid (1,70) · Rapid 8/10 · Uta Arad 6/10
 - Gana el Arzignano Valchiampo (1,60) · Arzignano Valchiampo 5/10 · Dolomiti Bellunesi 8/10
 - Fiorentina hace más tiros (1,28) · Parma 9/10 · Fiorentina 8/10
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
-| 19:30 | Gana el Rapid | resultado | 1.75 | 70% | Rapid 8/10 · Uta Arad 6/10 |
+| 19:30 | Gana el Rapid | resultado | 1.70 | 70% | Rapid 8/10 · Uta Arad 6/10 |
 | 14:30 | Gana el Arzignano Valchiampo | resultado | 1.60 | 65% | Arzignano Valchiampo 5/10 · Dolomiti Bellunesi 8/10 |
 | 16:30 | Más de 9,5 córners en Casa Pia–Nacional | corners | 1.73 | 76% | Casa Pia 6/8 · Nacional 7/9 |
 | 18:30 | Burgos marca | goles | 1.80 | 75% | Mallorca (en contra) 7/10 · Burgos 8/10 |

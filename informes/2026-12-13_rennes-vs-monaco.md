@@ -1,20 +1,19 @@
 # Rennes – Monaco
 **Ligue 1** · Regular Season - 14 · 13/12/2026 17:15 (hora España) · Roazhon Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 12:32._
 
 ## Cuotas Bet365
-_Actualizadas: 13/12 05:38_
+_Actualizadas: 13/12 12:28_
 
-- **1X2:** 1 **2.35**  ·  X **3.50**  ·  2 **2.90**
+- **1X2:** 1 **2.30**  ·  X **3.60**  ·  2 **3.00**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.28**  ·  X2 **1.57**
 - **Ambos marcan:** Sí **1.50**  ·  No **2.50**
 - **Goles más/menos:**
-    - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.62** · menos **2.30**
-    - 3,5: más **2.50** · menos **1.53**
-    - 4,5: más **4.50** · menos **1.20**
+    - 2,5: más **1.57** · menos **2.38**
+    - 3,5: más **2.38** · menos **1.57**
+    - 4,5: más **4.33** · menos **1.22**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**

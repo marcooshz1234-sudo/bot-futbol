@@ -1,12 +1,12 @@
 # Napoli – AC Milan
 **Serie A** · Regular Season - 15 · 13/12/2026 20:45 (hora España) · Maradona Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 12:32._
 
 ## Cuotas Bet365
-_Actualizadas: 13/12 05:39_
+_Actualizadas: 13/12 12:29_
 
-- **1X2:** 1 **2.30**  ·  X **3.40**  ·  2 **3.10**
+- **1X2:** 1 **2.25**  ·  X **3.50**  ·  2 **3.20**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.30**  ·  X2 **1.57**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**

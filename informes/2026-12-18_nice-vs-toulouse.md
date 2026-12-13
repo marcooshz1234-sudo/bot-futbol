@@ -1,12 +1,12 @@
 # Nice – Toulouse
 **Coupe de France** · Round of 64 · 18/12/2026 18:00 (hora España) · Allianz Riviera
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 12:32._
 
 ## Cuotas Bet365
-_Actualizadas: 12/12 06:30_
+_Actualizadas: 13/12 12:30_
 
-- **1X2:** 1 **2.20**  ·  X **3.50**  ·  2 **2.70**
+- **1X2:** 1 **2.00**  ·  X **3.70**  ·  2 **2.90**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.25**  ·  X2 **1.57**
 - **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**

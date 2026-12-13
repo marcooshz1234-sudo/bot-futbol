@@ -1,7 +1,7 @@
 # Lecce – Inter
 **Serie A** · Regular Season - 16 · 18/12/2026 20:45 (hora España) · Stadio Via del Mare
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 12:32._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 05:40_

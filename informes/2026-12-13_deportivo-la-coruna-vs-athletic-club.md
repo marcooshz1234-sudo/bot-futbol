@@ -1,16 +1,16 @@
 # Deportivo La Coruna – Athletic Club
 **LaLiga** · Regular Season - 16 · 13/12/2026 16:15 (hora España) · Estadio de Riazor
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 05:41._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 12:32._
 
 ## Cuotas Bet365
-_Actualizadas: 13/12 05:38_
+_Actualizadas: 13/12 12:28_
 
 - **1X2:** 1 **3.40**  ·  X **3.40**  ·  2 **2.15**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.30**  ·  X2 **1.30**
 - **Ambos marcan:** Sí **1.70**  ·  No **2.05**
 - **Goles más/menos:**
-    - 0,5: más **1.05** · menos **11.00**
+    - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.28** · menos **3.75**
     - 2,5: más **1.91** · menos **1.91**
     - 3,5: más **3.20** · menos **1.36**
@@ -35,7 +35,7 @@ _Actualizadas: 13/12 05:38_
 - **Córners 1X2:** 1 **2.10**  ·  X **8.00**  ·  2 **1.91**
 - **Tarjetas más/menos:**
     - 3,5: más **1.62** · menos **2.20**
-    - 4,5: más **2.00** · menos **1.73**
+    - 4,5: más **2.10** · menos **1.67**
 - **1X2 descanso:** 1 **3.75**  ·  X **2.20**  ·  2 **2.75**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.22** · menos **4.00**
@@ -55,9 +55,9 @@ _Actualizadas: 13/12 05:38_
     - 4,5: más **1.73** · menos **2.00**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.95**  ·  Menos de 4.5 **1.85**
 - **Home Team Total Cards:**
-    - 2,5: más **2.50** · menos **1.50**
+    - 2,5: más **2.20** · menos **1.62**
 - **Away Team Total Cards:**
-    - 2,5: más **2.25** · menos **1.57**
+    - 2,5: más **2.10** · menos **1.67**
 - **Total ShotOnGoal:**
     - 8,5: más **1.80** · menos **1.91**
 - **ShotOnTarget 1x2:** 1 **2.50**  ·  X **7.00**  ·  2 **1.73**

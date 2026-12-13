@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13 05:45",
+ "generado": "2026-12-13 12:35",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -20,14 +20,14 @@
      "opcion": "Home",
      "tipo": "resultado",
      "texto": "Gana el Rapid",
-     "cuota": 1.75,
+     "cuota": 1.7,
      "frecuencia": 0.7,
-     "ventaja": 0.129,
+     "ventaja": 0.112,
      "detalle": "Rapid 8/10 · Uta Arad 6/10",
-     "valor_mercado": 0.0,
-     "movimiento": 0.029,
+     "valor_mercado": -0.023,
+     "movimiento": 0.0,
      "cuota_inicial": 1.7,
-     "prob_aprendida": 0.634
+     "prob_aprendida": 0.656
     },
     {
      "partido_id": 1608402,
@@ -88,7 +88,7 @@
      "frecuencia": 0.75,
      "ventaja": 0.194,
      "detalle": "Mallorca (en contra) 7/10 · Burgos 8/10",
-     "valor_mercado": -0.011,
+     "valor_mercado": 0.0,
      "movimiento": 0.0,
      "cuota_inicial": 1.8,
      "arbitro": "Manuel Angel Perez Hernandez",
@@ -169,14 +169,14 @@
      "opcion": "Home",
      "tipo": "resultado",
      "texto": "Gana el Rapid",
-     "cuota": 1.75,
+     "cuota": 1.7,
      "frecuencia": 0.7,
-     "ventaja": 0.129,
+     "ventaja": 0.112,
      "detalle": "Rapid 8/10 · Uta Arad 6/10",
-     "valor_mercado": 0.0,
-     "movimiento": 0.029,
+     "valor_mercado": -0.023,
+     "movimiento": 0.0,
      "cuota_inicial": 1.7,
-     "prob_aprendida": 0.634
+     "prob_aprendida": 0.656
     },
     {
      "partido_id": 1608402,
@@ -237,7 +237,7 @@
      "frecuencia": 0.75,
      "ventaja": 0.194,
      "detalle": "Mallorca (en contra) 7/10 · Burgos 8/10",
-     "valor_mercado": -0.011,
+     "valor_mercado": 0.0,
      "movimiento": 0.0,
      "cuota_inicial": 1.8,
      "arbitro": "Manuel Angel Perez Hernandez",
@@ -321,14 +321,14 @@
        "opcion": "Home",
        "tipo": "resultado",
        "texto": "Gana el Rapid",
-       "cuota": 1.75,
+       "cuota": 1.7,
        "frecuencia": 0.7,
-       "ventaja": 0.129,
+       "ventaja": 0.112,
        "detalle": "Rapid 8/10 · Uta Arad 6/10",
-       "valor_mercado": 0.0,
-       "movimiento": 0.029,
+       "valor_mercado": -0.023,
+       "movimiento": 0.0,
        "cuota_inicial": 1.7,
-       "prob_aprendida": 0.634
+       "prob_aprendida": 0.656
       },
       {
        "partido_id": 1608402,
@@ -374,7 +374,7 @@
        "prob_aprendida": 0.549
       }
      ],
-     "cuota": 3.58
+     "cuota": 3.48
     },
     "loca": null,
     "doble": null
@@ -393,12 +393,12 @@
        "opcion": "Home",
        "tipo": "resultado",
        "texto": "Coventry gana alguna de las dos partes",
-       "cuota": 2.2,
+       "cuota": 2.25,
        "frecuencia": 0.7,
-       "ventaja": 0.245,
+       "ventaja": 0.256,
        "detalle": "Coventry 6/10 · Aston Villa 8/10",
-       "valor_mercado": 0.0,
-       "movimiento": 0.0,
+       "valor_mercado": 0.023,
+       "movimiento": 0.023,
        "cuota_inicial": 2.2,
        "arbitro": "Jarred Gillett",
        "arbitro_tarjetas": 5.2,
@@ -408,7 +408,7 @@
         20
        ],
        "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.636
+       "prob_aprendida": 0.616
       },
       {
        "partido_id": 1557508,
@@ -425,7 +425,7 @@
        "frecuencia": 0.75,
        "ventaja": 0.172,
        "detalle": "Brighton 9/10 · Everton (en contra) 6/10",
-       "valor_mercado": 0.018,
+       "valor_mercado": 0.036,
        "arbitro": "Darren England",
        "arbitro_tarjetas": 3.9,
        "posiciones": [
@@ -434,7 +434,7 @@
         20
        ],
        "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.601
+       "prob_aprendida": 0.581
       },
       {
        "partido_id": 1557507,
@@ -463,34 +463,12 @@
        "prob_aprendida": 0.564
       }
      ],
-     "cuota": 6.96,
+     "cuota": 7.12,
      "titulo": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 COMBI PREMIER",
      "liga": "Premier"
     },
     "atreve": {
      "picks": [
-      {
-       "partido_id": 1576565,
-       "fecha": "2026-12-13T12:00",
-       "competicion": "Segunda Liga",
-       "liga_id": 95,
-       "local": "Sporting CP B",
-       "visitante": "Academica",
-       "mercado": "Corners Over Under",
-       "opcion": "Over 9.5",
-       "tipo": "corners",
-       "texto": "Más de 9,5 córners en Sporting CP B–Academica",
-       "cuota": 1.88,
-       "frecuencia": 0.692,
-       "ventaja": 0.16,
-       "detalle": "Sporting CP B 5/7 · Academica 4/6",
-       "valor_mercado": 0.093,
-       "movimiento": -0.06,
-       "cuota_inicial": 2.0,
-       "arbitro": "Fabio Verissimo",
-       "arbitro_tarjetas": null,
-       "prob_aprendida": 0.578
-      },
       {
        "partido_id": 1570068,
        "fecha": "2026-12-13T21:00",
@@ -534,9 +512,27 @@
        "detalle": "Arzignano Valchiampo 6/10 · Dolomiti Bellunesi (en contra) 7/10",
        "valor_mercado": 0.046,
        "prob_aprendida": 0.623
+      },
+      {
+       "partido_id": 1608409,
+       "fecha": "2026-12-13T14:30",
+       "competicion": "Serie C",
+       "liga_id": 138,
+       "local": "Pergolettese",
+       "visitante": "Desenzano Calvina",
+       "mercado": "To Win Either Half",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Pergolettese gana alguna de las dos partes",
+       "cuota": 1.73,
+       "frecuencia": 0.65,
+       "ventaja": 0.072,
+       "detalle": "Pergolettese 6/10 · Desenzano Calvina 7/10",
+       "valor_mercado": 0.068,
+       "prob_aprendida": 0.615
       }
      ],
-     "cuota": 6.19
+     "cuota": 5.7
     }
    },
    "combis_partido": []
@@ -681,7 +677,7 @@
        "frecuencia": 0.769,
        "ventaja": 0.281,
        "detalle": "Chaves 5/7 · FC Porto B 5/6",
-       "valor_mercado": 0.265,
+       "valor_mercado": 0.306,
        "arbitro": "Flavio Jesus",
        "arbitro_tarjetas": 2.7,
        "prob_aprendida": 0.598
