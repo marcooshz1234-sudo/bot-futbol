@@ -889,6 +889,27 @@ def jugador_a_90(partido, j, sustituto, campo, n, valor):
     return False if valor < n else None
 
 
+def tiro_dudoso(partido, j, campo, n, valor):
+    """13/12 (Marcos: «cómo puedes fallar tanto»; Quansah tuvo un tiro bloqueado al 7' y la fuente le daba 0):
+    API-Football no siempre apunta al jugador los tiros bloqueados, y bet365 sí los paga. Un pick de tiros que se
+    queda a UNO de la línea no se da por rojo si su equipo tiene tiros sin dueño (tiros del equipo > suma de los de
+    sus jugadores): queda pendiente y avisa al privado para mirarlo. Si ya hay corrección a mano, manda la corrección."""
+    if campo != "tiros" or valor is None or valor >= n or n - valor > 1:
+        return False
+    global _CORRECCIONES
+    if _CORRECCIONES is None:
+        _CORRECCIONES = leer(DATOS / "correcciones.json", []) or []
+    if any(str(c.get("partido")) == str(partido.get("id")) and c.get("campo") == campo
+           and mismo_jugador(c.get("jugador"), j.get("nombre")) for c in _CORRECCIONES):
+        return False
+    for eq, lista in (partido.get("jugadores") or {}).items():
+        if any(x is j or (x.get("id") and x.get("id") == j.get("id")) for x in lista):
+            total = ((partido.get("stats") or {}).get(str(eq)) or {}).get("tiros")
+            suma = sum(x.get("tiros") or 0 for x in lista)
+            return total is not None and total > suma
+    return False
+
+
 _CORRECCIONES = None
 
 
@@ -952,6 +973,8 @@ def evaluar_pick(pick, partido):
                 valor += dato(sustituto)
         if partido.get("estado") in PRORROGA and valor is not None:
             return jugador_a_90(partido, j, sustituto_de(partido, j), campo, n, valor)
+        if tiro_dudoso(partido, j, campo, n, valor):
+            return None   # revisar a mano (avisos.tiros_dudosos)
         return None if valor is None else valor >= n
     f = evaluador(mercado, pick.get("opcion"), True)
     partido = a_90(partido)   # 90 minutos: la prórroga no cuenta

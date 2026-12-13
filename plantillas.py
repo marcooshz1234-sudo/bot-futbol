@@ -360,10 +360,7 @@ def texto_seguro(p, dia=""):
             lineas.append(f"🧠 Stake {stake(p)}/10")   # solo cuando dice algo (3-4: mucha confianza)
         if motivos:
             lineas += [""] + [f"👨‍💻 {m}" for m in motivos]   # 09/11 (Marcos): sin la palabra «Argumento»
-        if v + r:
-            roi = 100 * gan / (10 * (v + r))
-            # 13/11 (Marcos: «los fallados tienen que salir, pero sin la ❌, que no se vea tan mal»)
-            lineas += ["", f"📊 Historial: {v} de {v + r} en verde · {'+' if roi >= 0 else ''}{roi:.0f} %".replace(".", ",")]
+        # 13/12: fuera la línea del historial («28 de 51 · −15 %»): salía en casi todos los picks y restaba
         lineas += ["", "🔞 Juega con cabeza", CIERRE_TELEGRAM]
         return "\n".join(lineas)
     lineas = ["🍀 PICK DEL DÍA 🍀", "",

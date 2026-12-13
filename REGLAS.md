@@ -25,7 +25,9 @@
 | Siguen fuera | «menos de» (Under), ambos marcan NO, resto de mercados de 1.ª parte/descanso, tarjetas, paradas |
 | Jugador | solo con el once confirmado (~70 min antes); si no es titular, entra el siguiente de otro tipo |
 | Por partido | máx 2 picks y nunca dos de la misma familia; el mismo jugador, una sola cosa |
-| Texto | sin la línea «📊 Historial…» en los picks nuevos |
+| **Jugador (13/12)** | **85 %** y **como mucho 1 al día** (Marcos: «arréglalo todo»; el finde: equipos 10/10, jugadores 1/4) |
+| **Tiro dudoso (13/12)** | un pick de tiros que la fuente deja a 1 de la línea con tiros bloqueados sin dueño NO es rojo: queda pendiente y avisa al privado para mirarlo (Quansah: tiro bloqueado que API-Football no apuntó) |
+| Texto | sin la línea del historial («28 de 51…») en ningún pick (13/12: también en los del bot) |
 
 Texto completo: `docs_internos/ORDEN_SISTEMA_PICKS_11dic.md`. Resumen:
 - 🎯 **Lo que manda es el % de acierto, no el volumen.** Mejor 1 pick que acierte que 4-5 que fallen. Nunca se rellena; si no hay valor, se dice y sale solo la escalera.

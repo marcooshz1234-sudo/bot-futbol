@@ -19,7 +19,8 @@ class SistemaPicks(unittest.TestCase):
 
     def test_duros(self):
         self.assertFalse(SP.evaluar("1|Player Fouls Committed|Patrizio Masini - 2", 1.67, 0.76)["ok"])   # < 78 %
-        self.assertTrue(SP.evaluar("1|Player Fouls Committed|Patrizio Masini - 2", 1.67, 0.83)["ok"])
+        self.assertTrue(SP.evaluar("1|Player Fouls Committed|Patrizio Masini - 2", 1.67, 0.86)["ok"])   # 13/12: jugador ≥ 85 %
+        self.assertFalse(SP.evaluar("1|Player Fouls Committed|Patrizio Masini - 2", 1.67, 0.83)["ok"])
         self.assertFalse(SP.evaluar("1|Goals Over/Under|Over 2.5", 1.80, 0.60)["ok"])
         self.assertTrue(SP.evaluar("1|Goals Over/Under|Over 1.5", 1.36, 0.85)["ok"])     # +1,5 es normal
 

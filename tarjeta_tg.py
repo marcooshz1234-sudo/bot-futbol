@@ -213,8 +213,12 @@ def patas(texto):
     """Las líneas de pata (con @cuota) del texto, sin el emoji del principio ni la cuota."""
     out = []
     for l in texto.splitlines():
+        if re.match(r"^\W*cuota\b", l, re.I):   # 13/12: «🍀 Cuota total @1,70» no es una pata (la doble no tenía foto y caducó)
+            continue
         if CUOTA.search(l) and PATA.match(l):
             limpio = re.sub(r"^[^\wÀ-ÿ¡¿]+", "", CUOTA.sub("", l)).strip(" ·-")
+            if "→" in limpio:   # 13/12: «Mainz – Friburgo · 15:30 → Gol en la 1.ª parte»: el partido ya va en los escudos
+                limpio = limpio.split("→", 1)[1].strip()
             if limpio:
                 out.append(limpio)
     return out

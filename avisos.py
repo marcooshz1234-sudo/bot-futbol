@@ -43,6 +43,10 @@ def main():
         cuota = f" x{p['cuota']:.2f}".replace(".", ",") if p.get("cuota") else ""
         avisos.append((k, f"✅💚 ¡VERDE{cuota}! {p['titulo']}\n\n" + "\n".join(f"✅ {x['texto']}" for x in p.get("picks", []))
                        + "\n\nEl post de verde sale ahora en el canal y en redes."))
+    # 13/12 (Marcos): pick de tiros de jugador que la fuente deja a uno de la línea con tiros sin dueño (bloqueados)
+    for k, txt in tiros_dudosos(app.get("publicados_hoy", [])):
+        if k not in hecho:
+            avisos.append((k, txt))
     esc = leer(DATOS / "escalera.json", {}) or {}
     falta = sin_escalera_hoy(esc, ahora)
     if falta and f"sin-escalera-{falta}" not in hecho:   # 11/12 (Marcos): todos los días tiene que haber escalera
@@ -217,6 +221,23 @@ def aviso_caducidad(ahora, hecho, avisos, api_get=None):
 
 if __name__ == "__main__":
     main()
+
+
+def tiros_dudosos(publicados):
+    """13/12: picks de tiros de jugador con el partido acabado que siguen sin resolver (picks.tiro_dudoso): la fuente
+    no le da el tiro, pero su equipo tiene tiros bloqueados sin dueño. Se avisa para mirarlo en bet365/SofaScore."""
+    out = []
+    for p in publicados:
+        for x in p.get("picks") or []:
+            if x.get("estado") in ("verde", "rojo", "anulada") or x.get("estado_partido") not in ("FT", "AET", "PEN"):
+                continue
+            if "tiro" not in (x.get("texto") or "").lower():
+                continue
+            out.append((f"tiro-dudoso-{p['id']}-{x.get('texto')}",
+                        f"🔎 REVISA ESTE TIRO: {x.get('texto')} ({x.get('partido')})\n\nEl partido ha acabado y la fuente no le "
+                        "da el tiro, pero su equipo tiene tiros bloqueados sin dueño. bet365 los paga. Míralo en bet365 o "
+                        "SofaScore y díselo a Claude: si tuvo el tiro → verde; si no → rojo. Hasta entonces no cuenta."))
+    return out
 
 
 def sin_escalera_hoy(esc, ahora, hora="10:30"):
