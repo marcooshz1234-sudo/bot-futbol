@@ -9509,10 +9509,11 @@
       "instagram_reel": null,
       "instagram_story": null,
       "threads": "17969978652234352",
-      "threads_enlace": "18661316035058133"
+      "threads_enlace": "18661316035058133",
+      "instagram": null
     },
     "errores_redes": {
-      "instagram": "falta la imagen/vídeo en publicaciones/media"
+      "instagram": "caducado: no salió a tiempo"
     }
   },
   {
