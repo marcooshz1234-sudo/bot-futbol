@@ -95,7 +95,7 @@
    "justa": 2.18,
    "ev": 0.007,
    "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 0.0
   },
   {
    "local": "FC Voluntari",
@@ -106,7 +106,7 @@
    "justa": 1.62,
    "ev": -0.001,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Moreirense",
@@ -117,18 +117,7 @@
    "justa": 1.54,
    "ev": -0.007,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
-  },
-  {
-   "local": "1899 Hoffenheim",
-   "visitante": "Bayern München",
-   "inicio": "2026-12-13T17:30",
-   "texto": "Bayern München marca 2 o más",
-   "cuota": 1.5,
-   "justa": 1.52,
-   "ev": -0.014,
-   "fuente": "las otras casas",
-   "edad_h": 1.9
+   "edad_h": 0.3
   },
   {
    "local": "Moreirense",
@@ -139,11 +128,22 @@
    "justa": 1.47,
    "ev": -0.017,
    "fuente": "Pinnacle",
+   "edad_h": 0.3
+  },
+  {
+   "local": "Real Sociedad",
+   "visitante": "Getafe",
+   "inicio": "2026-12-13T18:30",
+   "texto": "Ambos marcan en Real Sociedad–Getafe",
+   "cuota": 1.95,
+   "justa": 1.98,
+   "ev": -0.017,
+   "fuente": "las otras casas",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-13T14:22",
+  "hora": "2026-12-13T14:43",
   "revisadas": 0,
   "mejor": null
  },
