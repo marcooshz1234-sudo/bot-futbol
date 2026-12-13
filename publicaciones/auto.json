@@ -32483,12 +32483,12 @@
     ],
     "cuotas": [
       3.0,
-      2.1,
+      2.0,
       2.2,
       2.2,
       2.5,
       2.2,
-      2.5,
+      2.62,
       3.0
     ],
     "solo_en": [
@@ -32500,7 +32500,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-13T17:10"
   },
   {
     "id": "2026-12-13-loca-th-1900-x50",
