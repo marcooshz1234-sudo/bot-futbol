@@ -33686,7 +33686,7 @@
     ],
     "cuotas": [
       1.73,
-      1.95,
+      1.91,
       1.62,
       1.73,
       1.8,
@@ -33702,7 +33702,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-13T20:13"
   },
   {
     "id": "2026-12-14-loca-th-noche-2130-lista-corners",
