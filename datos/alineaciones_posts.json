@@ -1,8 +1,5 @@
 {
  "avisados": [
-  "clave|2026-12-02-estrella-1570555|1570555|Home Player Shots|Lamine Yamal - 4|Fermín",
-  "clave|2026-12-02-ganadores-premier|1557488|Match Winner|Home|M. Tavernier",
-  "clave|2026-12-02-ganadores-premier|1557489|Match Winner|Away|Declan Rice",
   "clave|2026-12-02-ganadores-premier|1557492|Match Winner|Away|D. Ndoye",
   "clave|2026-12-02-ganadores-premier|1557495|Match Winner|Home|Nico González",
   "clave|2026-12-02-loca-th-0030-x100|1557493|Total - Away|Over 0.5|E. Le Fée",
@@ -468,6 +465,7 @@
   "clave|2026-12-13-combi-tres|1575252|Shots.1x2|Home|Lee Jae-Sung",
   "clave|2026-12-13-ganadores-laliga|1570483|Match Winner|Home|J. Álvarez",
   "clave|2026-12-13-ganadores-laliga|1570483|Match Winner|Home|Álex Baena",
+  "clave|2026-12-13-ganadores-laliga|1570485|Match Winner|Away|Robert Navarro",
   "clave|2026-12-13-ganadores-premier|1557507|Match Winner|Home|E. Eze",
   "clave|2026-12-13-ganadores-premier|1557507|Match Winner|Home|V. Gyökeres",
   "clave|2026-12-13-ganadores-premier|1557508|Match Winner|Home|Y. Ayari",
@@ -477,6 +475,8 @@
   "clave|2026-12-13-loca-th-0300-hora|1550230|Away Player Shots|Giovanni Simeone - 2|G. Simeone",
   "clave|2026-12-13-loca-th-0300-hora|1557516|Home Player Shots|Jules Ahoka - 1|E. Le Fée",
   "clave|2026-12-13-loca-th-0500-x500|1575252|To Win Either Half|Away|V. Grifo",
+  "clave|2026-12-13-loca-th-0800-reto|1570485|Match Winner|Away|Robert Navarro",
+  "clave|2026-12-13-loca-th-0800-reto|1570485|Total - Away|Over 1.5|Robert Navarro",
   "clave|2026-12-13-loca-th-0940-escudos|1557516|Home Player Shots|Jules Ahoka - 1|E. Le Fée",
   "clave|2026-12-13-loca-th-0940-escudos|1557516|Total - Home|Over 0.5|E. Le Fée",
   "clave|2026-12-13-loca-th-1240-escudos|1575252|Away Player Shots|Igor Matanovic - 3|V. Grifo",
@@ -5807,10 +5807,151 @@
    }
   },
   "1570485": {
-   "hora": "2026-12-13T15:39:47.593978+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-13T15:51:05.136941+01:00",
+   "xi": [
+    "Leo Román",
+    "Adrià Alti",
+    "J. Giménez",
+    "Miguel Loureiro",
+    "G. Quagliata",
+    "David Mella",
+    "L. Amatucci",
+    "Marc Casadó",
+    "Mario Soriano",
+    "B. Nsongo",
+    "P. Aubameyang",
+    "Unai Simón",
+    "Jesús Areso",
+    "Aitor Paredes",
+    "Aymeric Laporte",
+    "Yuri",
+    "Ruíz de Galarreta",
+    "Beñat Prados",
+    "Álex Berenguer",
+    "Oihan Sancet",
+    "Nico Williams",
+    "I. Williams"
+   ],
+   "banquillo": [
+    "Jonathan Asp Jensen",
+    "Diego Villares",
+    "Angeliño",
+    "Arnau Comas",
+    "Z. Eddahchouri",
+    "Álvaro Fernández",
+    "Peke",
+    "Luismi Cruz",
+    "Ximo Navarro",
+    "L. Noubi",
+    "Riki Rodríguez",
+    "Adama Traoré",
+    "Álvaro Djaló",
+    "Mikel Jauregizar",
+    "J. Louis-Jean",
+    "Robert Navarro",
+    "Álex Padilla",
+    "Alejandro Rego",
+    "Hugo Rincón",
+    "Maroan Sannadi",
+    "Nico Serrano",
+    "Dani Vivian",
+    "Yeray",
+    "Peio Canales"
+   ],
+   "equipos": {
+    "544": [
+     {
+      "n": "Leo Román",
+      "pos": "G"
+     },
+     {
+      "n": "Adrià Alti",
+      "pos": "D"
+     },
+     {
+      "n": "J. Giménez",
+      "pos": "D"
+     },
+     {
+      "n": "Miguel Loureiro",
+      "pos": "D"
+     },
+     {
+      "n": "G. Quagliata",
+      "pos": "D"
+     },
+     {
+      "n": "David Mella",
+      "pos": "M"
+     },
+     {
+      "n": "L. Amatucci",
+      "pos": "M"
+     },
+     {
+      "n": "Marc Casadó",
+      "pos": "M"
+     },
+     {
+      "n": "Mario Soriano",
+      "pos": "M"
+     },
+     {
+      "n": "B. Nsongo",
+      "pos": "F"
+     },
+     {
+      "n": "P. Aubameyang",
+      "pos": "F"
+     }
+    ],
+    "531": [
+     {
+      "n": "Unai Simón",
+      "pos": "G"
+     },
+     {
+      "n": "Jesús Areso",
+      "pos": "D"
+     },
+     {
+      "n": "Aitor Paredes",
+      "pos": "D"
+     },
+     {
+      "n": "Aymeric Laporte",
+      "pos": "D"
+     },
+     {
+      "n": "Yuri",
+      "pos": "D"
+     },
+     {
+      "n": "Ruíz de Galarreta",
+      "pos": "M"
+     },
+     {
+      "n": "Beñat Prados",
+      "pos": "M"
+     },
+     {
+      "n": "Álex Berenguer",
+      "pos": "M"
+     },
+     {
+      "n": "Oihan Sancet",
+      "pos": "M"
+     },
+     {
+      "n": "Nico Williams",
+      "pos": "M"
+     },
+     {
+      "n": "I. Williams",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1552853": {
    "hora": "2026-12-13T15:45:03.943689+01:00",

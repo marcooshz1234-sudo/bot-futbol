@@ -32277,7 +32277,7 @@
       3.0,
       2.5,
       2.25,
-      2.5,
+      2.25,
       2.0,
       2.2,
       2.0
@@ -32292,7 +32292,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": true,
-    "cuotas_revisadas": "2026-12-13T15:17"
+    "cuotas_revisadas": "2026-12-13T15:50"
   },
   {
     "id": "2026-12-13-loca-th-1700-lista-corners",
@@ -32336,12 +32336,12 @@
       "1550234|To Win Either Half|Away"
     ],
     "cuotas": [
-      1.83,
+      1.67,
       2.0,
       1.73,
       1.73,
       1.91,
-      1.91
+      2.0
     ],
     "solo_en": [
       "threads"
@@ -32352,7 +32352,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-13T15:50"
   },
   {
     "id": "2026-12-13-loca-th-1740-lista-corners",
