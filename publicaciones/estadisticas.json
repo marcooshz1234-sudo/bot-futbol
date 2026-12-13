@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 09:14",
+ "actualizado": "2026-12-13 09:25",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -58,9 +58,9 @@
  "total_hoy": -1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "09:20",
+  "hora": "09:40",
   "dia": "2026-12-13",
-  "titulo": "Combi brighton – everton"
+  "titulo": "Combi sunderland – nottingham forest"
  },
  "ayer": {
   "aciertos": 16,
@@ -385,7 +385,7 @@
  },
  "tipos_instagram": {
   "Otros (reel)": {
-   "posts": 36,
+   "posts": 37,
    "likes_media": 0.1,
    "comentarios_media": 0.0
   },
@@ -410,7 +410,7 @@
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
-   "posts": 3,
+   "posts": 2,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
