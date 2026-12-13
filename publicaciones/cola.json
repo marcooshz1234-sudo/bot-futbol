@@ -9615,8 +9615,7 @@
       "threads": "18425210788082347",
       "threads_enlace": "18149388802727954",
       "instagram": "18031159022875820"
-    },
-    "errores_redes": {}
+    }
   },
   {
     "id": "2026-12-13-acierto-madrid-ig",
@@ -9630,6 +9629,13 @@
       "instagram"
     ],
     "facebook": "texto",
-    "nota": "13/12 23:30: no salió en Instagram (la foto tenía otro nombre); se repite solo en Instagram"
+    "nota": "13/12 23:30: no salió en Instagram (la foto tenía otro nombre); se repite solo en Instagram",
+    "redes": {
+      "threads": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "instagram": "18383269978246073"
+    }
   }
 ]
