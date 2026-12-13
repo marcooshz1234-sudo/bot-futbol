@@ -1,103 +1,12 @@
 {
  "dia": "2026-12-13",
- "generado": "2026-12-13T15:27+01:00",
+ "generado": "2026-12-13T15:58+01:00",
  "rango": [
   "2026-12-13",
   "2026-12-16"
  ],
  "combis": [],
  "equipos": [
-  {
-   "equipo": "Deportivo La Coruna",
-   "liga": "LaLiga",
-   "partido": "Deportivo La Coruna–Athletic Club",
-   "hora": "2026-12-13T16:15",
-   "logo": "https://media.api-sports.io/football/teams/544.png",
-   "patas": [
-    {
-     "sel": "1570485|Player Fouls Committed|Luismi Cruz - 1",
-     "texto": "Luismi Cruz: comete 1+ falta",
-     "cuota": 1.57,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,52 por 90' (1-2-1-0-2-1)",
-     "nota": 0.9140000000000001,
-     "equipo": "Deportivo La Coruna",
-     "lado": "L",
-     "partido": "Deportivo La Coruna–Athletic Club",
-     "hora": "2026-12-13T16:15"
-    },
-    {
-     "sel": "1570485|Goalkeeper Saves|Leo Roman - 3",
-     "texto": "Leo Roman: 3+ paradas",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 4,33 por 90' (3-2-4-5-7-5)",
-     "nota": 0.864,
-     "equipo": "Deportivo La Coruna",
-     "lado": "L",
-     "partido": "Deportivo La Coruna–Athletic Club",
-     "hora": "2026-12-13T16:15"
-    }
-   ],
-   "cuota": 2.26
-  },
-  {
-   "equipo": "Athletic Club",
-   "liga": "LaLiga",
-   "partido": "Deportivo La Coruna–Athletic Club",
-   "hora": "2026-12-13T16:15",
-   "logo": "https://media.api-sports.io/football/teams/531.png",
-   "patas": [
-    {
-     "sel": "1570485|Player Fouls Committed|Peio Canales - 1",
-     "texto": "Peio Canales: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,48 por 90' (1-1-0-2-1-3)",
-     "nota": 0.9000000000000001,
-     "equipo": "Athletic Club",
-     "lado": "V",
-     "partido": "Deportivo La Coruna–Athletic Club",
-     "hora": "2026-12-13T16:15"
-    },
-    {
-     "sel": "1570485|Player Fouls Committed|Inigo Ruiz de Galarreta - 2",
-     "texto": "Inigo Ruiz de Galarreta: comete 2+ faltas",
-     "cuota": 1.73,
-     "p": 0.764,
-     "dato": "cumple 4/5 siendo titular · 2,89 por 90' (4-2-0-2-3)",
-     "nota": 0.8793928571428572,
-     "equipo": "Athletic Club",
-     "lado": "V",
-     "partido": "Deportivo La Coruna–Athletic Club",
-     "hora": "2026-12-13T16:15"
-    },
-    {
-     "sel": "1570485|Player Fouls Committed|Alex Berenguer - 1",
-     "texto": "Alex Berenguer: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,26 por 90' (3-1-1-0-6-2)",
-     "nota": 0.84,
-     "equipo": "Athletic Club",
-     "lado": "V",
-     "partido": "Deportivo La Coruna–Athletic Club",
-     "hora": "2026-12-13T16:15"
-    },
-    {
-     "sel": "1570485|Away Player Shots Total|Over 13.5",
-     "texto": "Athletic Club: más de 13,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (25-13-16-17-15-21-18-9)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Deportivo La Coruna–Athletic Club",
-     "hora": "2026-12-13T16:15"
-    }
-   ],
-   "cuota": 6.54
-  },
   {
    "equipo": "Real Sociedad",
    "liga": "LaLiga",
@@ -662,21 +571,6 @@
    "liga": "Varias",
    "patas": [
     {
-     "sel": "1570485|Goalkeeper Saves|Leo Roman - 3",
-     "texto": "Leo Roman: 3+ paradas",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 4,33 por 90' (3-2-4-5-7-5)",
-     "nota": 0.864,
-     "equipo": "Deportivo La Coruna",
-     "lado": "L",
-     "partido": "Deportivo La Coruna–Athletic Club",
-     "hora": "2026-12-13T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/544.png",
-     "logo_v": "https://media.api-sports.io/football/teams/531.png"
-    },
-    {
      "sel": "1552853|Shots.1x2|Home",
      "texto": "Rennes remata más que el rival",
      "cuota": 1.5,
@@ -819,26 +713,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 116.25,
-   "prob": 0.089
+   "cuota": 80.73,
+   "prob": 0.111
   },
   {
    "patas": [
-    {
-     "sel": "1570485|Player Fouls Committed|Peio Canales - 1",
-     "texto": "Peio Canales: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,48 por 90' (1-1-0-2-1-3)",
-     "nota": 0.9000000000000001,
-     "equipo": "Athletic Club",
-     "lado": "V",
-     "partido": "Deportivo La Coruna–Athletic Club",
-     "hora": "2026-12-13T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/544.png",
-     "logo_v": "https://media.api-sports.io/football/teams/531.png"
-    },
     {
      "sel": "1552853|Shots.1x2|Home",
      "texto": "Rennes remata más que el rival",
@@ -943,6 +822,36 @@
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
     },
     {
+     "sel": "1550234|Player Fouls Committed|Kevin De Bruyne - 1",
+     "texto": "Kevin De Bruyne: comete 1+ falta",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
+     "nota": 0.84,
+     "equipo": "Napoli",
+     "lado": "L",
+     "partido": "Napoli–AC Milan",
+     "hora": "2026-12-13T20:45",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/492.png",
+     "logo_v": "https://media.api-sports.io/football/teams/489.png"
+    },
+    {
+     "sel": "1552854|Away Player Shots|Angel Gomes - 1",
+     "texto": "Angel Gomes: 1+ remate",
+     "cuota": 1.4,
+     "p": 0.8,
+     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (2-1-2-1-2-0)",
+     "nota": 0.84,
+     "equipo": "Marseille",
+     "lado": "V",
+     "partido": "Lyon–Marseille",
+     "hora": "2026-12-13T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/80.png",
+     "logo_v": "https://media.api-sports.io/football/teams/81.png"
+    },
+    {
      "sel": "1570490|Away Player Shots|Raul Moro - 1",
      "texto": "Raul Moro: 1+ remate",
      "cuota": 1.53,
@@ -958,8 +867,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 30.22,
-   "prob": 0.225,
+   "cuota": 39.49,
+   "prob": 0.18,
    "clave": "dia-2026-12-13-a",
    "titulo": "📅 La del domingo · A",
    "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
@@ -967,21 +876,6 @@
   },
   {
    "patas": [
-    {
-     "sel": "1570485|Player Fouls Committed|Alex Berenguer - 1",
-     "texto": "Alex Berenguer: comete 1+ falta",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,26 por 90' (3-1-1-0-6-2)",
-     "nota": 0.84,
-     "equipo": "Athletic Club",
-     "lado": "V",
-     "partido": "Deportivo La Coruna–Athletic Club",
-     "hora": "2026-12-13T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/544.png",
-     "logo_v": "https://media.api-sports.io/football/teams/531.png"
-    },
     {
      "sel": "1575248|Shots.1x2|Away",
      "texto": "Bayern München remata más que el rival",
@@ -1040,6 +934,19 @@
      "logo_v": "https://media.api-sports.io/football/teams/168.png"
     },
     {
+     "sel": "1575255|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.4,
+     "p": 0.776,
+     "dato": "más de 2,5 goles en el 83% y el 80% de sus partidos",
+     "nota": 0.7987405029250737,
+     "partido": "Werder Bremen–Bayer Leverkusen",
+     "hora": "2026-12-13T19:30",
+     "liga": "Bundesliga",
+     "logo_l": "https://media.api-sports.io/football/teams/162.png",
+     "logo_v": "https://media.api-sports.io/football/teams/168.png"
+    },
+    {
      "sel": "1557510|Player Fouls Committed|Bruno Fernandes - 1",
      "texto": "Bruno Fernandes: comete 1+ falta",
      "cuota": 1.5,
@@ -1055,14 +962,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
     },
     {
-     "sel": "1550234|Player Fouls Committed|Kevin De Bruyne - 1",
-     "texto": "Kevin De Bruyne: comete 1+ falta",
-     "cuota": 1.4,
+     "sel": "1550234|Player Fouls Committed|Strahinja Pavlovic - 1",
+     "texto": "Strahinja Pavlovic: comete 1+ falta",
+     "cuota": 1.44,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (1-0-2-2-3-1)",
-     "nota": 0.84,
-     "equipo": "Napoli",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-4-1-2-1-0)",
+     "nota": 0.864,
+     "equipo": "AC Milan",
+     "lado": "V",
      "partido": "Napoli–AC Milan",
      "hora": "2026-12-13T20:45",
      "liga": "Serie A",
@@ -1070,11 +977,11 @@
      "logo_v": "https://media.api-sports.io/football/teams/489.png"
     },
     {
-     "sel": "1552854|Away Player Shots|Angel Gomes - 1",
-     "texto": "Angel Gomes: 1+ remate",
+     "sel": "1552854|Away Player Shots|Igor Paixao - 2",
+     "texto": "Igor Paixao: 2+ remates",
      "cuota": 1.4,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (2-1-2-1-2-0)",
+     "dato": "cumple 5/6 siendo titular · 3,19 por 90' (1-4-3-3-2-5)",
      "nota": 0.84,
      "equipo": "Marseille",
      "lado": "V",
@@ -1100,8 +1007,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 30.42,
-   "prob": 0.104,
+   "cuota": 31.29,
+   "prob": 0.101,
    "clave": "dia-2026-12-13-b",
    "titulo": "📅 La del domingo · B",
    "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
@@ -1109,18 +1016,6 @@
   },
   {
    "patas": [
-    {
-     "sel": "1570485|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Deportivo La Coruna–Athletic Club)",
-     "cuota": 1.7,
-     "p": 0.589,
-     "dato": "marcan los dos en el 86% y el 44% de sus partidos",
-     "partido": "Deportivo La Coruna–Athletic Club",
-     "hora": "2026-12-13T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/544.png",
-     "logo_v": "https://media.api-sports.io/football/teams/531.png"
-    },
     {
      "sel": "1552853|Both Teams Score|Yes",
      "texto": "Ambos marcan (Rennes–Monaco)",
@@ -1180,10 +1075,22 @@
      "liga": "Premier League",
      "logo_l": "https://media.api-sports.io/football/teams/52.png",
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
+    },
+    {
+     "sel": "1550234|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Napoli–AC Milan)",
+     "cuota": 1.67,
+     "p": 0.565,
+     "dato": "marcan los dos en el 50% y el 60% de sus partidos",
+     "partido": "Napoli–AC Milan",
+     "hora": "2026-12-13T20:45",
+     "liga": "Serie A",
+     "logo_l": "https://media.api-sports.io/football/teams/492.png",
+     "logo_v": "https://media.api-sports.io/football/teams/489.png"
     }
    ],
-   "cuota": 10.43,
-   "prob": 0.069,
+   "cuota": 10.24,
+   "prob": 0.066,
    "clave": "tema-2026-12-13-btts",
    "titulo": "⚽⚽ Ambos marcan · domingo",
    "expl": "Partidos en los que marcan los dos · @10-15",
@@ -1195,21 +1102,6 @@
    "expl": "Una pata de cada partido del domingo 13 (opción 2 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1570485|Player Fouls Committed|Peio Canales - 1",
-     "texto": "Peio Canales: comete 1+ falta",
-     "cuota": 1.5,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,48 por 90' (1-1-0-2-1-3)",
-     "nota": 0.9000000000000001,
-     "equipo": "Athletic Club",
-     "lado": "V",
-     "partido": "Deportivo La Coruna–Athletic Club",
-     "hora": "2026-12-13T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/544.png",
-     "logo_v": "https://media.api-sports.io/football/teams/531.png"
-    },
     {
      "sel": "1552853|Shots.1x2|Home",
      "texto": "Rennes remata más que el rival",
@@ -1356,8 +1248,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 77.69,
-   "prob": 0.089
+   "cuota": 51.79,
+   "prob": 0.112
   },
   {
    "clave": "todo-2026-12-13-3",
@@ -1365,20 +1257,6 @@
    "expl": "Una pata de cada partido del domingo 13 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
-    {
-     "sel": "1570485|Away Player Shots Total|Over 13.5",
-     "texto": "Athletic Club: más de 13,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (25-13-16-17-15-21-18-9)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Deportivo La Coruna–Athletic Club",
-     "hora": "2026-12-13T16:15",
-     "liga": "LaLiga",
-     "logo_l": "https://media.api-sports.io/football/teams/544.png",
-     "logo_v": "https://media.api-sports.io/football/teams/531.png"
-    },
     {
      "sel": "1552853|Shots.1x2|Home",
      "texto": "Rennes remata más que el rival",
@@ -1481,6 +1359,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/33.png"
     },
     {
+     "sel": "1552854|Away Player Shots Total|Over 11.5",
+     "texto": "Marseille: más de 11,5 remates",
+     "cuota": 1.8,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (13-8-16-11-12-13-19-13)",
+     "nota": 0.7699999999999999,
+     "lado": "V",
+     "partido": "Lyon–Marseille",
+     "hora": "2026-12-13T20:45",
+     "liga": "Ligue 1",
+     "logo_l": "https://media.api-sports.io/football/teams/80.png",
+     "logo_v": "https://media.api-sports.io/football/teams/81.png"
+    },
+    {
      "sel": "1550234|Both Teams Score|Yes",
      "texto": "Ambos marcan (Napoli–AC Milan)",
      "cuota": 1.67,
@@ -1492,20 +1384,6 @@
      "liga": "Serie A",
      "logo_l": "https://media.api-sports.io/football/teams/492.png",
      "logo_v": "https://media.api-sports.io/football/teams/489.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1552854|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Lyon–Marseille)",
-     "cuota": 1.62,
-     "p": 0.555,
-     "dato": "marcan los dos en el 64% y el 33% de sus partidos",
-     "nota": 0.555,
-     "partido": "Lyon–Marseille",
-     "hora": "2026-12-13T20:45",
-     "liga": "Ligue 1",
-     "logo_l": "https://media.api-sports.io/football/teams/80.png",
-     "logo_v": "https://media.api-sports.io/football/teams/81.png",
      "solo_todo": true
     },
     {
@@ -1524,8 +1402,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     }
    ],
-   "cuota": 144.45,
-   "prob": 0.046
+   "cuota": 89.17,
+   "prob": 0.083
   }
  ],
  "otras_ligas": false,
