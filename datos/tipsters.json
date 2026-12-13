@@ -10631,5 +10631,23 @@
    "cuota_bet365": 1.55,
    "prob_cuota": 0.476
   }
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "telegram foto",
+  "dia": "2026-12-13",
+  "hora": "21:00",
+  "local": "Real Madrid",
+  "visitante": "Osasuna",
+  "texto": "Real Madrid anotará en ambas mitades",
+  "mercado": "Equipo marca en ambas mitades",
+  "opcion": "Real Madrid",
+  "cuota": 1.5,
+  "stake": null,
+  "argumento": [
+   "El Madrid llega con cuatro victorias en sus cinco últimos partidos y genera ocasiones durante los 90 minutos en el Bernabéu.",
+   "Osasuna viene de cuatro derrotas seguidas y concede mucho, así que es difícil que aguante dos partes sin encajar."
+  ],
+  "argumento_propio": true
  }
 ]
