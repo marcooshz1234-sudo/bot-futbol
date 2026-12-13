@@ -87,6 +87,17 @@
  },
  "top": [
   {
+   "local": "Rapid",
+   "visitante": "Uta Arad",
+   "inicio": "2026-12-13T19:30",
+   "texto": "Rapid marca 2 o más",
+   "cuota": 1.8,
+   "justa": 1.78,
+   "ev": 0.014,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
    "local": "Granad. Tenerife W",
    "visitante": "Eibar W",
    "inicio": "2026-12-13T17:30",
@@ -110,7 +121,7 @@
   }
  ],
  "ultima": {
-  "hora": "2026-12-13T15:49",
+  "hora": "2026-12-13T16:16",
   "revisadas": 0,
   "mejor": null
  },
