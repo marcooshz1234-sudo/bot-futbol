@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 04:50",
+ "actualizado": "2026-12-13 05:01",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 569,
-   "hoy": -1,
+   "seguidores": 570,
+   "hoy": 0,
    "serie": [
     571,
     572,
@@ -50,17 +50,17 @@
     567,
     566,
     570,
-    569
+    570
    ]
   }
  },
- "total": 5111,
- "total_hoy": -1,
+ "total": 5112,
+ "total_hoy": 0,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "05:00",
+  "hora": "06:00",
   "dia": "2026-12-13",
-  "titulo": "Combi x93,64"
+  "titulo": "Córners del día"
  },
  "ayer": {
   "aciertos": 13,
@@ -380,7 +380,7 @@
    "instagram": 60,
    "threads": 4481,
    "facebook": 1,
-   "telegram": 569
+   "telegram": 570
   }
  },
  "tipos_instagram": {
