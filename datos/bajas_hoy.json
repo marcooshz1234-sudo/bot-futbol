@@ -28189,12 +28189,6 @@
    },
    {
     "equipo": 162,
-    "jugador": "N. Stark",
-    "tipo": "Missing Fixture",
-    "motivo": "Illness"
-   },
-   {
-    "equipo": 162,
     "jugador": "K. Topp",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
@@ -28240,33 +28234,9 @@
   "1552252": [
    {
     "equipo": 194,
-    "jugador": "S. Berghuis",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive"
-   },
-   {
-    "equipo": 194,
-    "jugador": "D. Blind",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive"
-   },
-   {
-    "equipo": 194,
-    "jugador": "Caio Henrique",
-    "tipo": "Missing Fixture",
-    "motivo": "Thigh Injury"
-   },
-   {
-    "equipo": 194,
     "jugador": "K. Dolberg",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
-   },
-   {
-    "equipo": 194,
-    "jugador": "Marcos Leonardo",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive"
    },
    {
     "equipo": 194,
@@ -28287,6 +28257,30 @@
     "motivo": "Inactive"
    },
    {
+    "equipo": 194,
+    "jugador": "S. Berghuis",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 194,
+    "jugador": "D. Blind",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 194,
+    "jugador": "Caio Henrique",
+    "tipo": "Questionable",
+    "motivo": "Thigh Injury"
+   },
+   {
+    "equipo": 194,
+    "jugador": "Marcos Leonardo",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
     "equipo": 420,
     "jugador": "J. Amofa",
     "tipo": "Missing Fixture",
@@ -28297,6 +28291,18 @@
     "jugador": "S. Vink",
     "tipo": "Missing Fixture",
     "motivo": "Injury"
+   },
+   {
+    "equipo": 420,
+    "jugador": "I. Hamache",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
+   },
+   {
+    "equipo": 420,
+    "jugador": "N. Souren",
+    "tipo": "Questionable",
+    "motivo": "Inactive"
    }
   ],
   "1557510": [
@@ -28507,12 +28513,6 @@
     "jugador": "Emerson",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 81,
-    "jugador": "P. Hojbjerg",
-    "tipo": "Missing Fixture",
-    "motivo": "Back Injury"
    }
   ],
   "1570068": [],
@@ -28805,7 +28805,7 @@
   "1575564": [],
   "1576559": []
  },
- "ultima": "2026-12-13T18:41:10.977243+01:00",
+ "ultima": "2026-12-13T19:14:05.360271+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
