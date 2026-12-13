@@ -95,18 +95,7 @@
    "justa": 2.18,
    "ev": 0.007,
    "fuente": "las otras casas",
-   "edad_h": 6.8
-  },
-  {
-   "local": "1899 Hoffenheim",
-   "visitante": "Bayern München",
-   "inicio": "2026-12-13T17:30",
-   "texto": "1899 Hoffenheim marca 2 o más",
-   "cuota": 2.1,
-   "justa": 2.1,
-   "ev": 0.0,
-   "fuente": "las otras casas",
-   "edad_h": 6.8
+   "edad_h": 0.4
   },
   {
    "local": "Arzignano Valchiampo",
@@ -117,7 +106,18 @@
    "justa": 2.01,
    "ev": -0.005,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
+  },
+  {
+   "local": "1899 Hoffenheim",
+   "visitante": "Bayern München",
+   "inicio": "2026-12-13T17:30",
+   "texto": "Bayern München marca 2 o más",
+   "cuota": 1.5,
+   "justa": 1.52,
+   "ev": -0.014,
+   "fuente": "las otras casas",
+   "edad_h": 0.4
   },
   {
    "local": "Arzignano Valchiampo",
@@ -128,7 +128,7 @@
    "justa": 1.7,
    "ev": -0.017,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Willem II",
@@ -139,11 +139,11 @@
    "justa": 2.04,
    "ev": -0.018,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-13T12:29",
+  "hora": "2026-12-13T12:50",
   "revisadas": 0,
   "mejor": null
  },
