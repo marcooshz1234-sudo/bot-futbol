@@ -9465,5 +9465,22 @@
     "despues_de": [
       "2026-12-13-balance-auto"
     ]
+  },
+  {
+    "id": "2026-12-13-acierto-madrid-redes",
+    "fecha": "2026-12-13T22:26",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Real Madrid marca en las dos partes\n\n📈 Cuota @1,50\n\nA cobrar señores 🤑 Los picks salen antes en nuestro TELEGRAM 👇",
+    "foto": "publicaciones/media/2026-12-13-verde-madrid-ambas.jpg",
+    "origen": "claude",
+    "directo": true,
+    "forzar": true,
+    "solo_en": [
+      "threads",
+      "instagram",
+      "facebook"
+    ],
+    "facebook": "texto",
+    "enlace_telegram": true,
+    "nota": "13/12 22:25 Marcos: «sube la captura del bet al resto de redes» (el verde de Telegram no pasa el filtro de redes por id/verde_de)"
   }
 ]
