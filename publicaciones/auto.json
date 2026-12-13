@@ -32276,8 +32276,8 @@
     "cuotas": [
       3.0,
       2.5,
-      2.2,
-      2.38,
+      2.25,
+      2.5,
       2.1,
       2.2,
       2.0
@@ -32291,7 +32291,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-13T15:12"
   },
   {
     "id": "2026-12-13-loca-th-1700-lista-corners",
