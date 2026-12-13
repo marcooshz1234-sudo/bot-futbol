@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 23:24",
+ "actualizado": "2026-12-13 23:36",
  "redes": {
   "instagram": {
    "seguidores": 61,
@@ -58,9 +58,9 @@
  "total_hoy": 7,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "23:30",
-  "dia": "2026-12-13",
-  "titulo": "Combi espanyol – celta vigo"
+  "hora": "11:00",
+  "dia": "2026-12-14",
+  "titulo": "Reto escalera · día 4/7"
  },
  "ayer": {
   "aciertos": 16,
@@ -384,13 +384,23 @@
   }
  },
  "tipos_instagram": {
-  "Combi de partido (reel)": {
-   "posts": 7,
+  "Otros (reel)": {
+   "posts": 38,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Otros (reel)": {
-   "posts": 38,
+  "Picks": {
+   "posts": 1,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
+  "Escalera": {
+   "posts": 1,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
+  "Combi de partido (reel)": {
+   "posts": 6,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -405,7 +415,7 @@
    "comentarios_media": 0.0
   },
   "Otros": {
-   "posts": 2,
+   "posts": 1,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
