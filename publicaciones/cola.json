@@ -9232,6 +9232,13 @@
     "facebook": "foto",
     "resultado": "verde",
     "verde_de": "2026-12-13-loca-th-1240-escudos",
-    "solo_redes": true
+    "solo_redes": true,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18443237563182165"
+    }
   }
 ]
