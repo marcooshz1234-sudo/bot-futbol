@@ -10366,7 +10366,12 @@
    "liga": "Primera División Femenina",
    "cuota_bet365": 2.45,
    "prob_cuota": 0.704
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   2,
+   0
+  ]
  },
  {
   "tipster": "MERIDIANPICKS 🌐",
@@ -10555,7 +10560,12 @@
   "analisis": {
    "liga": "Serie A",
    "prob_cuota": 0.769
-  }
+  },
+  "estado": null,
+  "marcador": [
+   3,
+   3
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -10575,7 +10585,12 @@
    "liga": "Primera División Femenina",
    "cuota_bet365": 1.95,
    "prob_cuota": 0.752
-  }
+  },
+  "estado": "rojo",
+  "marcador": [
+   2,
+   0
+  ]
  },
  {
   "tipster": "ENZO TIPSTER🇦🇷",
@@ -10595,6 +10610,26 @@
    "liga": "Serie A",
    "cuota_bet365": 5.0,
    "prob_cuota": 0.452
+  }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11580",
+  "dia": "2026-12-13",
+  "local": "Mallorca",
+  "visitante": "Burgos",
+  "partido_id": 1570066,
+  "texto": "Gana el Mallorca",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 2.1,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Segunda División",
+   "cuota_bet365": 1.55,
+   "prob_cuota": 0.476
   }
  }
 ]
