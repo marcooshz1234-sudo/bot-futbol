@@ -64,6 +64,11 @@ def main():
         return tuple(sorted(f"{x.get('partido_id')}|{norm(x.get('texto'))}" for x in p.get("picks", [])))
     celebrados = {clave(p) for p in d.get("publicados_hoy", []) if p["id"] in hechos and p.get("picks")}
     for p in d.get("publicados_hoy", []):
+        # 13/12 (Marcos: «a cobrar señores… y no la habíamos subido»): la doble de gol en la 1.ª parte caducó sin salir
+        # y su verde salió igual. Sin publicar (ni Telegram ni redes), no hay verde.
+        o_ = originales.get(p["id"])
+        if o_ is not None and o_.get("caducada") and not _ya_salio(o_):
+            continue
         if p.get("picks") and p["id"] not in hechos and clave(p) in celebrados and p.get("estado") == "verde":
             print("Verde repetido (misma selección ya celebrada):", p["id"])
             hechos.add(p["id"])
