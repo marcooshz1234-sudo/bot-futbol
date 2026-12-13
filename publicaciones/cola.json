@@ -9160,6 +9160,13 @@
       "telegram"
     ],
     "enviado": "2026-12-13T15:54",
-    "mensaje_id": 853
+    "mensaje_id": 853,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
