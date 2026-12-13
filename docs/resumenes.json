@@ -5251,8 +5251,8 @@
     "cuentas": {
       "verde": 7,
       "rojo": 33,
-      "pendiente": 4,
-      "sin_datos": 1,
+      "pendiente": 5,
+      "sin_datos": 0,
       "no_jugo": 0,
       "sin_resolver": 5
     },
@@ -5500,7 +5500,7 @@
       {
         "id": "2026-12-13-loca-th-noche-2130-lista-ambos",
         "titulo": "⚽ AMBOS MARCAN MAÑANA ⚽",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": null
       },
       {
@@ -5533,24 +5533,24 @@
       "rojo": 60,
       "total": 120
     },
-    "texto": "📊 BALANCE DEL SÁBADO: 7 DE 40 EN VERDE 📊\n\n❌ 🎰 COMBI POR 31,12 🎰 · 31,12\n❌ 👑⚽ GANA Y AMBOS MARCAN 👑⚽\n❌ ⚽ AMBOS MARCAN HOY ⚽\n✅ 🥊 EL DUELO DE TIROS 🥊 · 2,11\n❌ 🤑 LA DE x38,39 🤑 · 38,39\n❌ ⏰ TODO A LAS 20:45 ⏰ · 10,33\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 12,53\n❌ 💰🚀 COMBI x148 💰🚀\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🤝 LA COMBI DE LOS EMPATES 🤝 · 48,79\n❌ 🏆 SÁBADO | LALIGA - GANADORES ⚽\n❌ 🔥 COMBI 1. FC KÖLN – RB LEIPZIG 🔥 · 7,61\n❌ 💶 RETO: DE 1€ A 513€ 💶\n❌ 🎯 COMBI DE TIROS · FULHAM vs BRENTFORD 🎯 · 5,44\n❌ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽\n✅ 🪜 Reto escalera · Día 2/7\n❌ 💥 COMBI 1. FC KÖLN – RB LEIPZIG 💥 · 7,61\n❌ 🚨 COMBI FULHAM – BRENTFORD 🚨 · 3,68\n❌ Vamos con la combi del día familia 🔥\n✅ 🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽\n✅ Ambos marcan · 1,50\n❌ 🧨 COMBI POR 36,44 🧨 · 36,44\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n❌ 🔥 COMBI BORUSSIA MÖNCHENGLADBACH – EINTRACHT FRANKFURT 🔥 · 4,59\n✅ Paris FC saca 3 o más córners · 1,73\n❌ 🎰 LA DE x53,09 🎰 · 53,09\n❌ Combi de 4 picks\n✅ Eintracht Frankfurt o empate · 1,40\n✅ Villarreal marca 2 o más · 1,50\n❌ 🔥 COMBI STADE BRESTOIS 29 – ESTAC TROYES 🔥 · 3,59\n❌ Hoy hay partidazo: Paris Saint Germain 🆚 Paris FC 🇫🇷⭐\n❌ ⚡ COMBI NICE – LENS ⚡ · 8,40\n❌ Hoy hay partidazo: Manchester City 🆚 Chelsea 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n❌ 🎰 LA LOCURA DE x342 🎰\n❌ 🤑 COMBI POR 166 🤑\n❌ 💥 COMBI NICE – LENS 💥 · 8,40\n❌ 🧨 LA DE x54,34 🧨 · 54,34\n❌ ⏳ TODO A LAS 20:45 ⏳ · 9,36\n⏳ 🤑 LA LOCURA DE x356 🤑 · pendiente\n⏳ 🤑 LA CENTENARIA x37,11 🤑 · 37,11 · pendiente\n❔ ⚽ AMBOS MARCAN MAÑANA ⚽ · faltan datos\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,67 · pendiente\n❌ 💰🚀 COMBI x22,06 💰🚀 · 22,06\n❌ 🕘 TODO A LAS 15:00 🕘 · 6,80\n❌ ⚡ COMBI LAZIO – AS ROMA ⚡ · 24,33\n\n✅ 7 acertadas · ❌ 33 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL SÁBADO: 7 DE 40 EN VERDE 📊\n\n❌ 🎰 COMBI POR 31,12 🎰 · 31,12\n❌ 👑⚽ GANA Y AMBOS MARCAN 👑⚽\n❌ ⚽ AMBOS MARCAN HOY ⚽\n✅ 🥊 EL DUELO DE TIROS 🥊 · 2,11\n❌ 🤑 LA DE x38,39 🤑 · 38,39\n❌ ⏰ TODO A LAS 20:45 ⏰ · 10,33\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 12,53\n❌ 💰🚀 COMBI x148 💰🚀\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🤝 LA COMBI DE LOS EMPATES 🤝 · 48,79\n❌ 🏆 SÁBADO | LALIGA - GANADORES ⚽\n❌ 🔥 COMBI 1. FC KÖLN – RB LEIPZIG 🔥 · 7,61\n❌ 💶 RETO: DE 1€ A 513€ 💶\n❌ 🎯 COMBI DE TIROS · FULHAM vs BRENTFORD 🎯 · 5,44\n❌ 🏆 SÁBADO | PREMIER LEAGUE - GANADORES ⚽\n✅ 🪜 Reto escalera · Día 2/7\n❌ 💥 COMBI 1. FC KÖLN – RB LEIPZIG 💥 · 7,61\n❌ 🚨 COMBI FULHAM – BRENTFORD 🚨 · 3,68\n❌ Vamos con la combi del día familia 🔥\n✅ 🏆 SÁBADO | PARTIDOS DE HOY - GANADORES ⚽\n✅ Ambos marcan · 1,50\n❌ 🧨 COMBI POR 36,44 🧨 · 36,44\n⏳ Vamos con la combi del sábado familia 🔥 · pendiente\n❌ 🔥 COMBI BORUSSIA MÖNCHENGLADBACH – EINTRACHT FRANKFURT 🔥 · 4,59\n✅ Paris FC saca 3 o más córners · 1,73\n❌ 🎰 LA DE x53,09 🎰 · 53,09\n❌ Combi de 4 picks\n✅ Eintracht Frankfurt o empate · 1,40\n✅ Villarreal marca 2 o más · 1,50\n❌ 🔥 COMBI STADE BRESTOIS 29 – ESTAC TROYES 🔥 · 3,59\n❌ Hoy hay partidazo: Paris Saint Germain 🆚 Paris FC 🇫🇷⭐\n❌ ⚡ COMBI NICE – LENS ⚡ · 8,40\n❌ Hoy hay partidazo: Manchester City 🆚 Chelsea 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐\n❌ 🎰 LA LOCURA DE x342 🎰\n❌ 🤑 COMBI POR 166 🤑\n❌ 💥 COMBI NICE – LENS 💥 · 8,40\n❌ 🧨 LA DE x54,34 🧨 · 54,34\n❌ ⏳ TODO A LAS 20:45 ⏳ · 9,36\n⏳ 🤑 LA LOCURA DE x356 🤑 · pendiente\n⏳ 🤑 LA CENTENARIA x37,11 🤑 · 37,11 · pendiente\n⏳ ⚽ AMBOS MARCAN MAÑANA ⚽ · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,67 · pendiente\n❌ 💰🚀 COMBI x22,06 💰🚀 · 22,06\n❌ 🕘 TODO A LAS 15:00 🕘 · 6,80\n❌ ⚡ COMBI LAZIO – AS ROMA ⚡ · 24,33\n\n✅ 7 acertadas · ❌ 33 falladas · ⏳ 5 sin resolver"
   },
   "2026-12-13": {
     "dia": "2026-12-13",
-    "total": 30,
+    "total": 31,
     "cuentas": {
-      "verde": 3,
-      "rojo": 11,
-      "pendiente": 10,
-      "sin_datos": 6,
+      "verde": 4,
+      "rojo": 12,
+      "pendiente": 15,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 16
+      "sin_resolver": 15
     },
     "combis": [
       {
         "id": "2026-12-13-loca-th-0040-lista-ambos",
         "titulo": "⚽ AMBOS MARCAN HOY ⚽",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": null
       },
       {
@@ -5562,7 +5562,7 @@
       {
         "id": "2026-12-13-loca-th-0200-x50",
         "titulo": "🤑💸 COMBI x30,37 🤑💸",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": 30.37
       },
       {
@@ -5580,7 +5580,7 @@
       {
         "id": "2026-12-13-loca-th-0500-x500",
         "titulo": "🤑💸 COMBI x93,64 🤑💸",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": 93.64
       },
       {
@@ -5658,7 +5658,7 @@
       {
         "id": "2026-12-13-loca-th-1240-escudos",
         "titulo": "🔥 COMBI FSV MAINZ 05 – SC FREIBURG 🔥",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": 4.98
       },
       {
@@ -5676,13 +5676,13 @@
       {
         "id": "2026-12-13-combi-tres",
         "titulo": "Vamos con la combi del domingo familia 🔥",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-13-pick-claude-doble-gol1t",
         "titulo": "Cuota total",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": 1.7
       },
       {
@@ -5726,13 +5726,19 @@
         "titulo": "🤑💸 LA CENTENARIA x40,06 🤑💸",
         "estado": "pendiente",
         "cuota": 40.06
+      },
+      {
+        "id": "2026-12-13-pick-claude-doble-marcan",
+        "titulo": "Doble del día, dos que vemos muy claros 🍀",
+        "estado": "pendiente",
+        "cuota": 1.59
       }
     ],
     "picks": {
-      "verde": 20,
-      "rojo": 16,
-      "total": 103
+      "verde": 26,
+      "rojo": 17,
+      "total": 106
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 3 DE 14 EN VERDE 📊\n\n❔ ⚽ AMBOS MARCAN HOY ⚽ · faltan datos\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,67 · pendiente\n❔ 🤑💸 COMBI x30,37 🤑💸 · 30,37 · faltan datos\n❌ ⏰ TODO A LAS 15:00 ⏰ · 6,80\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 8,06 · pendiente\n❔ 🤑💸 COMBI x93,64 🤑💸 · 93,64 · faltan datos\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 51,87\n❌ 💶 RETO: DE 1€ A 618€ 💶\n❌ 🏆 DOMINGO | LALIGA - GANADORES ⚽\n❌ ⚡ COMBI BRIGHTON – EVERTON ⚡ · 4,72\n✅ 💥 COMBI SUNDERLAND – NOTTINGHAM FOREST 💥 · 4,11\n❌ 💥 COMBI LORIENT – LILLE 💥 · 3,77\n❌ 🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n✅ 🪜 Reto escalera · Día 3/7\n❌ 🏆 DOMINGO | PARTIDOS DE HOY - GANADORES ⚽\n❌ Hoy hay partidazo: Lazio 🆚 AS Roma 🇮🇹⭐\n✅ Bournemouth marca · 1,57\n❔ 🔥 COMBI FSV MAINZ 05 – SC FREIBURG 🔥 · 4,98 · faltan datos\n❌ Con la alineación confirmada ✅ · 1,40\n⏳ ⚡ COMBI RENNES – MONACO ⚡ · 7,83 · pendiente\n❔ Vamos con la combi del domingo familia 🔥 · faltan datos\n❔ Cuota total · 1,70 · faltan datos\n⏳ 🔥 COMBI PARMA – FIORENTINA 🔥 · 4,83 · pendiente\n⏳ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs BAYERN MÜNCHEN 🎯 · 5,30 · pendiente\n⏳ 🎰 COMBI POR 47,73 🎰 · 47,73 · pendiente\n⏳ 🤑 COMBI x72,89 🤑 · 72,89 · pendiente\n⏳ 🧨 LA LOCURA DE x67,45 🧨 · 67,45 · pendiente\n⏳ 🎰 LA MILLONARIA x291 🎰 · pendiente\n⏳ 🤑💸 LA CENTENARIA x40,06 🤑💸 · 40,06 · pendiente\n\n✅ 3 acertadas · ❌ 11 falladas · ⏳ 16 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 4 DE 16 EN VERDE 📊\n\n⏳ ⚽ AMBOS MARCAN HOY ⚽ · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,67 · pendiente\n⏳ 🤑💸 COMBI x30,37 🤑💸 · 30,37 · pendiente\n❌ ⏰ TODO A LAS 15:00 ⏰ · 6,80\n⏳ 🐶 LA DE LOS TAPADOS 🐶 · 8,06 · pendiente\n⏳ 🤑💸 COMBI x93,64 🤑💸 · 93,64 · pendiente\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 51,87\n❌ 💶 RETO: DE 1€ A 618€ 💶\n❌ 🏆 DOMINGO | LALIGA - GANADORES ⚽\n❌ ⚡ COMBI BRIGHTON – EVERTON ⚡ · 4,72\n✅ 💥 COMBI SUNDERLAND – NOTTINGHAM FOREST 💥 · 4,11\n❌ 💥 COMBI LORIENT – LILLE 💥 · 3,77\n❌ 🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n✅ 🪜 Reto escalera · Día 3/7\n❌ 🏆 DOMINGO | PARTIDOS DE HOY - GANADORES ⚽\n❌ Hoy hay partidazo: Lazio 🆚 AS Roma 🇮🇹⭐\n✅ Bournemouth marca · 1,57\n✅ 🔥 COMBI FSV MAINZ 05 – SC FREIBURG 🔥 · 4,98\n❌ Con la alineación confirmada ✅ · 1,40\n⏳ ⚡ COMBI RENNES – MONACO ⚡ · 7,83 · pendiente\n❌ Vamos con la combi del domingo familia 🔥\n⏳ Cuota total · 1,70 · pendiente\n⏳ 🔥 COMBI PARMA – FIORENTINA 🔥 · 4,83 · pendiente\n⏳ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs BAYERN MÜNCHEN 🎯 · 5,30 · pendiente\n⏳ 🎰 COMBI POR 47,73 🎰 · 47,73 · pendiente\n⏳ 🤑 COMBI x72,89 🤑 · 72,89 · pendiente\n⏳ 🧨 LA LOCURA DE x67,45 🧨 · 67,45 · pendiente\n⏳ 🎰 LA MILLONARIA x291 🎰 · pendiente\n⏳ 🤑💸 LA CENTENARIA x40,06 🤑💸 · 40,06 · pendiente\n⏳ Doble del día, dos que vemos muy claros 🍀 · 1,59 · pendiente\n\n✅ 4 acertadas · ❌ 12 falladas · ⏳ 15 sin resolver"
   }
 }
