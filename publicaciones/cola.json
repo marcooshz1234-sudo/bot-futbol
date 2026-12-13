@@ -9487,7 +9487,14 @@
     "nota": "13/12 22:17 Marcos: «sube el resumen semanal después del diario» (lun 7 – dom 13, de los resúmenes publicados)",
     "despues_de": [
       "2026-12-13-balance-auto"
-    ]
+    ],
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-13-acierto-madrid-redes",
@@ -9552,7 +9559,14 @@
       "telegram"
     ],
     "enviado": "2026-12-13T23:12",
-    "mensaje_id": 861
+    "mensaje_id": 861,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-13-balance-auto",
@@ -9566,6 +9580,15 @@
     "solo_en": [
       "telegram",
       "threads"
-    ]
+    ],
+    "enviado": "2026-12-13T23:16",
+    "mensaje_id": 862,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "17928342930450817"
+    }
   }
 ]
