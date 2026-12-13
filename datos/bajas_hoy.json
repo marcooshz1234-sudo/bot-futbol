@@ -28560,9 +28560,48 @@
     "motivo": "Muscle Injury"
    }
   ],
-  "1575567": []
+  "1575567": [],
+  "1550227": [
+   {
+    "equipo": 499,
+    "jugador": "M. Carnesecchi",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
+   },
+   {
+    "equipo": 499,
+    "jugador": "I. Hien",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 499,
+    "jugador": "G. Raspadori",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury"
+   },
+   {
+    "equipo": 495,
+    "jugador": "L. Colombo",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury - ACL"
+   },
+   {
+    "equipo": 495,
+    "jugador": "J. Nuredini",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
+   },
+   {
+    "equipo": 495,
+    "jugador": "L. Ostigard",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness"
+   }
+  ],
+  "1565333": []
  },
- "ultima": "2026-12-13T12:03:50.122491+01:00",
+ "ultima": "2026-12-13T12:39:16.774266+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",

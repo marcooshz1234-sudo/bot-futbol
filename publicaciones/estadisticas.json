@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 12:29",
+ "actualizado": "2026-12-13 12:40",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -58,9 +58,9 @@
  "total_hoy": 2,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:30",
+  "hora": "12:45",
   "dia": "2026-12-13",
-  "titulo": "Pick de hoy, con datos detrás"
+  "titulo": "Con la alineación confirmada"
  },
  "ayer": {
   "aciertos": 16,
@@ -384,13 +384,13 @@
   }
  },
  "tipos_instagram": {
-  "Combi de partido (reel)": {
-   "posts": 7,
+  "Otros (reel)": {
+   "posts": 37,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Otros (reel)": {
-   "posts": 37,
+  "Combi de partido (reel)": {
+   "posts": 7,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
