@@ -31915,8 +31915,8 @@
     "cuotas": [
       1.4,
       1.4,
-      1.4,
-      2.1
+      1.36,
+      2.0
     ],
     "solo_redes": true,
     "origen": "threads_locas",
@@ -31935,7 +31935,8 @@
     "cuota_bet365": 5.33,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-13T10:50"
   },
   {
     "id": "2026-12-13-pick-seguro-3",
