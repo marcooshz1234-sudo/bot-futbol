@@ -33670,5 +33670,221 @@
     "solo_redes": true,
     "cuota_total": 5.4,
     "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-14-loca-th-noche-2100-x100",
+    "fecha": "2026-12-13T21:00",
+    "texto": "🎰 LA CENTENARIA x60,64 🎰\n\n🇮🇹 ATALANTA – GENOA · 18:30\n✅ Johan Vasquez: 1+ tiros\n✅ Genoa o empate\n\n🇮🇹 JUVENTUS – MONZA · 20:45\n✅ Monza +2,5 córners\n✅ Monza marca\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – TOTTENHAM · 21:00\n✅ Ambos marcan\n✅ Hull City gana una parte\n\n🇪🇸 ESPANYOL – CELTA VIGO · 21:00\n✅ Ambos marcan\n\n💰 CUOTA 60,64 aprox. · 10€ → 606€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1550227|Away Player Shots|Johan Vasquez - 1",
+      "1550227|Double Chance|Draw/Away",
+      "1550231|Away Corners Over/Under|Over 2.5",
+      "1550231|Total - Away|Over 0.5",
+      "1557512|Both Teams Score|Yes",
+      "1557512|To Win Either Half|Home",
+      "1570487|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.73,
+      1.95,
+      1.62,
+      1.73,
+      1.8,
+      2.62,
+      1.8
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 60.64,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-14-loca-th-noche-2130-lista-corners",
+    "fecha": "2026-12-13T21:30",
+    "texto": "🚩 CÓRNERS DE MAÑANA 🚩\n\n🇮🇹 JUVENTUS – MONZA · 20:45\n✅ Monza +2,5 córners @1,62\n\n🇪🇸 ESPANYOL – CELTA VIGO · 21:00\n✅ +8,5 córners @1,80\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – TOTTENHAM · 21:00\n✅ Hull City +3,5 córners @1,73\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1550231|Away Corners Over/Under|Over 2.5",
+      "1557512|Home Corners Over/Under|Over 3.5",
+      "1570487|Corners Over Under|Over 8.5"
+    ],
+    "cuotas": [
+      1.62,
+      1.73,
+      1.8
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-14-loca-th-noche-2200-x50",
+    "fecha": "2026-12-13T22:00",
+    "texto": "🤑 LA DE x43,05 🤑\n\n🇮🇹 ATALANTA – GENOA · 18:30\n✅ Johan Vasquez: 1+ tiros\n✅ Genoa o empate\n\n🇮🇹 JUVENTUS – MONZA · 20:45\n✅ Monza marca\n✅ +1,5 goles en la 2ª parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – TOTTENHAM · 21:00\n✅ Hull City marca\n\n🇪🇸 ESPANYOL – CELTA VIGO · 21:00\n✅ Roberto Fernandez: 3+ tiros\n✅ Ambos marcan\n\n💰 CUOTA 43,05 aprox. · 10€ → 430€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1550227|Away Player Shots|Johan Vasquez - 1",
+      "1550227|Double Chance|Draw/Away",
+      "1550231|Total - Away|Over 0.5",
+      "1550231|Goals Over/Under - Second Half|Over 1.5",
+      "1557512|Total - Home|Over 0.5",
+      "1570487|Home Player Shots|Roberto Fernandez - 3",
+      "1570487|Both Teams Score|Yes"
+    ],
+    "cuotas": [
+      1.73,
+      1.95,
+      1.73,
+      1.91,
+      1.5,
+      1.57,
+      1.8
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 43.05,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-14-loca-th-noche-2230-tapados",
+    "fecha": "2026-12-13T22:30",
+    "texto": "🕵️ LA DE LOS TAPADOS 🕵️\n\nMañana vamos con los que nadie ve 👀\n\n🇮🇹 ATALANTA – GENOA · 18:30\n✅ Genoa o empate @1,95\n\n🇮🇹 JUVENTUS – MONZA · 20:45\n✅ Monza o empate @2,75\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – TOTTENHAM · 21:00\n✅ Hull City o empate @1,95\n\n💰 CUOTA 10,46 · 10€ → 105€\n\n🤫 Si sale esta, nos retiramos 🤫",
+    "sel": [
+      "1550227|Double Chance|Draw/Away",
+      "1550231|Double Chance|Draw/Away",
+      "1557512|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.95,
+      2.75,
+      1.95
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 10.46,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_porque": true,
+    "ganadores_img": {
+      "titulo": "LA DE LOS TAPADOS",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/495.png",
+          "nombre": "Genoa",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/1579.png",
+          "nombre": "Monza",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/64.png",
+          "nombre": "Hull City",
+          "pick": "O EMPATE",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
+  },
+  {
+    "id": "2026-12-14-loca-th-noche-2300-x500",
+    "fecha": "2026-12-13T23:00",
+    "texto": "🤑 LA LOCURA DE x230 🤑\n\n🇮🇹 ATALANTA – GENOA · 18:30\n✅ Genoa gana una parte\n✅ Genoa marca 2+\n\n🇮🇹 JUVENTUS – MONZA · 20:45\n✅ Ambos marcan\n✅ +1,5 goles en la 2ª parte\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – TOTTENHAM · 21:00\n✅ +9,5 córners\n✅ Hull City o empate\n\n🇪🇸 ESPANYOL – CELTA VIGO · 21:00\n✅ Celta Vigo +4,5 córners\n✅ Ambos marcan\n✅ +1,5 goles en la 2ª parte\n\n💰 CUOTA 230 aprox. · 10€ → 2.296€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1550227|To Win Either Half|Away",
+      "1550227|Total - Away|Over 1.5",
+      "1550231|Both Teams Score|Yes",
+      "1550231|Goals Over/Under - Second Half|Over 1.5",
+      "1557512|Corners Over Under|Over 9.5",
+      "1557512|Double Chance|Home/Draw",
+      "1570487|Away Corners Over/Under|Over 4.5",
+      "1570487|Both Teams Score|Yes",
+      "1570487|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      2.38,
+      2.75,
+      1.95,
+      1.91,
+      1.8,
+      1.95,
+      2.2,
+      1.8,
+      2.25
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 230.0,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-14-loca-th-noche-2330-escudos",
+    "fecha": "2026-12-13T23:30",
+    "texto": "🔥 COMBI ESPANYOL – CELTA VIGO 🔥\n\n⭐ Espanyol vs Celta Vigo · 21:00\n\n🔒 Espanyol o empate\n🏹 Roberto Fernandez: 3+ tiros\n🔥 +1,5 goles en la 2ª parte del Espanyol–Celta Vigo\n\n🎯 CUOTA 5,55 aprox. 💎 10€ → 55,50€\n🍀 ¿LA PINTAMOS DE VERDE? 👀💚",
+    "sel": [
+      "1570487|Double Chance|Home/Draw",
+      "1570487|Home Player Shots|Roberto Fernandez - 3",
+      "1570487|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.57,
+      2.25
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 5.55,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_redes": true,
+    "tarjeta": {
+      "local": "Espanyol",
+      "visitante": "Celta Vigo",
+      "id_l": 540,
+      "id_v": 538,
+      "logo_l": "https://media.api-sports.io/football/teams/540.png",
+      "logo_v": "https://media.api-sports.io/football/teams/538.png",
+      "fecha": "2026-12-14T21:00",
+      "liga": "La Liga"
+    },
+    "cuota_total": 5.55,
+    "cuota_calculada": true
   }
 ]

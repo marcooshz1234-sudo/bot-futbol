@@ -11453,5 +11453,33 @@
     0.97
    ]
   ]
+ },
+ {
+  "id": "2026-12-14-loca-th-noche-2330-escudos",
+  "fecha": "2026-12-13T23:30",
+  "fuente": "cuota comprobada",
+  "sel": [
+   "1570487|Double Chance|Home/Draw",
+   "1570487|Home Player Shots|Roberto Fernandez - 3",
+   "1570487|Goals Over/Under - Second Half|Over 1.5"
+  ],
+  "cuotas": [
+   1.4,
+   1.57,
+   2.25
+  ],
+  "real": 5.55,
+  "multiplicando": 4.946,
+  "aj": 1.0402750220385533,
+  "parejas": [
+   [
+    "jugador+resultado/mismo",
+    0.97
+   ],
+   [
+    "goles+jugador/partido",
+    0.99
+   ]
+  ]
  }
 ]
