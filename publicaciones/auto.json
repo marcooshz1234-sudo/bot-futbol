@@ -31700,8 +31700,8 @@
       1.6,
       1.75,
       2.15,
-      1.9,
-      2.1
+      1.95,
+      2.15
     ],
     "ganadores_img": {
       "titulo": "PREMIER LEAGUE",
@@ -31749,7 +31749,8 @@
         }
       ],
       "lema": "¿QUIÉN SE APUNTA?"
-    }
+    },
+    "cuotas_revisadas": "2026-12-13T09:00"
   },
   {
     "id": "2026-12-13-escalera",
