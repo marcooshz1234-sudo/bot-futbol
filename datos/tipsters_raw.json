@@ -18001,14 +18001,6 @@
  ],
  "ENZO TIPSTER🇦🇷": [
   {
-   "id": "-1002819019921/7072",
-   "fecha": "2026-12-04T16:44",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-04T16:51",
-   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7072.jpg"
-  },
-  {
    "id": "-1002819019921/7071",
    "fecha": "2026-12-04T16:44",
    "texto": "",
@@ -19483,6 +19475,13 @@
    "foto": true,
    "visto": "2026-12-13T18:40",
    "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7279.jpg"
+  },
+  {
+   "id": "-1002819019921/7280",
+   "fecha": "2026-12-13T19:15",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-13T19:27"
   }
  ],
  "Rayan Stakes Daily": [
@@ -26506,6 +26505,22 @@
    "foto": true,
    "visto": "2026-12-13T13:48",
    "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5583.jpg"
+  },
+  {
+   "id": "-1002192352571/5587",
+   "fecha": "2026-12-13T19:16",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-13T19:27",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5587.jpg"
+  },
+  {
+   "id": "-1002192352571/5586",
+   "fecha": "2026-12-13T19:16",
+   "texto": "Real Madrid - Osasuna\n\nCUOTA 3.80 y 26\n\nOs dejo mi aumento del 30% para esta noche",
+   "foto": true,
+   "visto": "2026-12-13T19:27",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5586.jpg"
   }
  ],
  "Messi apuestas": [
