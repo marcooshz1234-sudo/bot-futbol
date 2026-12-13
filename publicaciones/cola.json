@@ -8961,5 +8961,45 @@
       "threads": "18348505456278505",
       "instagram": "18117248981267661"
     }
+  },
+  {
+    "id": "2026-12-13-estrella-1550232",
+    "fecha": "2026-12-13T12:01",
+    "texto": "Hoy hay partidazo: Lazio 🆚 AS Roma 🇮🇹⭐\n🎢 Cuota grande, stake pequeño 🤏\n\nVamos con la combi del partido estrella (12:30) 🔥\n\n🍀 Matias Soule: 2+ tiros\n🍀 Leonardo Balerdi comete 2+ faltas\n🍀 Nahuel Molina: 1+ tiros\n🍀 Más de 1,5 goles en la 2ª parte\n\n📈 Cuota @6,06 aprox.\n\n🔔 Activad las notificaciones 👀",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550232|Away Player Shots|Matias Soule - 2",
+      "1550232|Player Fouls Committed|Leonardo Balerdi - 2",
+      "1550232|Away Player Shots|Nahuel Molina - 1",
+      "1550232|Goals Over/Under - Second Half|Over 1.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.44,
+      1.62,
+      1.8
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Lazio",
+      "visitante": "AS Roma",
+      "id_l": 487,
+      "id_v": 497,
+      "logo_l": "https://media.api-sports.io/football/teams/487.png",
+      "logo_v": "https://media.api-sports.io/football/teams/497.png",
+      "fecha": "2026-12-13T12:30",
+      "liga": "Serie A"
+    },
+    "solo_redes": true,
+    "cuota_total": 6.06,
+    "cuota_calculada": true,
+    "alineacion_ok": true,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "ya-publicado",
+      "instagram": "ya-publicado"
+    }
   }
 ]
