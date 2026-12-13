@@ -9473,32 +9473,6 @@
     }
   },
   {
-    "id": "2026-12-13-resumen-semanal",
-    "fecha": "2026-12-13T23:15",
-    "texto": "📊 RESUMEN DE LA SEMANA 🍀\n\nLunes 7 → 5 de 5 🔥\nMartes 8 → 0 de 4\nMiércoles 9 → 5 de 7\nJueves 10 → 3 de 4\nViernes 11 → 4 de 5\nSábado 12 → 5 de 5 🔥\nDomingo 13 → 5 de 6\n\n✅ 27 de 36 picks en verde · 75 %\n🔥 2 plenos esta semana\n🪜 La escalera sigue viva\n\nMañana empezamos otra semana, a por más 💪\n🔔 Activad las notificaciones\n\n🔞 Juega con cabeza",
-    "foto": null,
-    "origen": "claude",
-    "directo": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "forzar": true,
-    "nota": "13/12 22:17 Marcos: «sube el resumen semanal después del diario» (lun 7 – dom 13, de los resúmenes publicados)",
-    "despues_de": [
-      "2026-12-13-balance-auto"
-    ],
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    },
-    "enviado": "2026-12-13T23:17",
-    "mensaje_id": 863
-  },
-  {
     "id": "2026-12-13-acierto-madrid-redes",
     "fecha": "2026-12-13T22:26",
     "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Real Madrid marca en las dos partes\n\n📈 Cuota @1,50\n\nA cobrar señores 🤑 Los picks salen antes en nuestro TELEGRAM 👇",
@@ -9571,6 +9545,32 @@
     }
   },
   {
+    "id": "2026-12-13-resumen-semanal",
+    "fecha": "2026-12-13T23:15",
+    "texto": "📊 RESUMEN DE LA SEMANA 🍀\n\nLunes 7 → 5 de 5 🔥\nMartes 8 → 0 de 4\nMiércoles 9 → 5 de 7\nJueves 10 → 3 de 4\nViernes 11 → 4 de 5\nSábado 12 → 5 de 5 🔥\nDomingo 13 → 5 de 6\n\n✅ 27 de 36 picks en verde · 75 %\n🔥 2 plenos esta semana\n🪜 La escalera sigue viva\n\nMañana empezamos otra semana, a por más 💪\n🔔 Activad las notificaciones\n\n🔞 Juega con cabeza",
+    "foto": null,
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "forzar": true,
+    "nota": "13/12 22:17 Marcos: «sube el resumen semanal después del diario» (lun 7 – dom 13, de los resúmenes publicados)",
+    "despues_de": [
+      "2026-12-13-balance-auto"
+    ],
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    },
+    "enviado": "2026-12-13T23:17",
+    "mensaje_id": 863
+  },
+  {
     "id": "2026-12-13-balance-auto",
     "fecha": "2026-12-13T23:15",
     "texto": "📊 RESUMEN DEL DOMINGO 🍀\n\n✅ 5 de 6 picks en verde\n\n😤 Se nos escaparon:\n🔸 Cesar Tarrega comete 1+ faltas @1,40 · Atletico Madrid 2–2 Valencia (0 de 1 falta)\n\n🔔 Mañana más. Activad las notificaciones 👀",
@@ -9613,7 +9613,8 @@
       "instagram_story": null,
       "facebook": null,
       "threads": "18425210788082347",
-      "threads_enlace": "18149388802727954"
+      "threads_enlace": "18149388802727954",
+      "instagram": "18031159022875820"
     },
     "errores_redes": {}
   },
