@@ -32763,7 +32763,7 @@
       "1557510|Match Winner|Draw"
     ],
     "cuotas": [
-      3.9,
+      3.8,
       3.5,
       3.8
     ],
@@ -32776,7 +32776,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-13T05:35"
   },
   {
     "id": "2026-12-13-loca-th-0800-reto",
