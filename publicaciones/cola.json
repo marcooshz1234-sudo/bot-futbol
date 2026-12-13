@@ -9595,7 +9595,7 @@
   },
   {
     "id": "2026-12-13-semana-telegram-redes",
-    "fecha": "2026-12-13T23:20",
+    "fecha": "2026-12-13T23:24",
     "texto": "📊 NUESTRA SEMANA EN TELEGRAM 🍀\n\n✅ 27 de 36 picks en verde\n🔥 2 PLENOS: el lunes 5 de 5 y el sábado 5 de 5\n🪜 La escalera, viva\n\nTodo esto salió SOLO en nuestro canal de TELEGRAM, gratis y con los datos de cada pick 📊\n\n👉 El enlace, en el primer comentario\n🔔 Entra y activa las notificaciones, que mañana seguimos",
     "foto": "publicaciones/media/2026-12-13-semanal-redes.jpg",
     "origen": "claude",
@@ -9615,8 +9615,6 @@
       "threads": "18425210788082347",
       "threads_enlace": "18149388802727954"
     },
-    "errores_redes": {
-      "instagram": "falta la imagen/vídeo en publicaciones/media"
-    }
+    "errores_redes": {}
   }
 ]
