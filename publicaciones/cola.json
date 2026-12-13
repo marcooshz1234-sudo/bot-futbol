@@ -9417,7 +9417,14 @@
     "verde_de": "2026-12-13-pick-claude-madrid-ambas",
     "nota": "13/12 22:13 Marcos: «que el bot suba la acertada con esta foto» (captura de bet365 GANADOR, sin el dinero)",
     "enviado": "2026-12-13T22:15",
-    "mensaje_id": 858
+    "mensaje_id": 858,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-13-verde-auto-2026-12-13-pick-claude-doble-marcan",
@@ -9433,7 +9440,14 @@
       "telegram"
     ],
     "enviado": "2026-12-13T22:22",
-    "mensaje_id": 859
+    "mensaje_id": 859,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-13-verde-auto-2026-12-13-pick-claude-quansah",
@@ -9447,7 +9461,16 @@
     "verde_de": "2026-12-13-pick-claude-quansah",
     "solo_en": [
       "telegram"
-    ]
+    ],
+    "enviado": "2026-12-13T22:26",
+    "mensaje_id": 860,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-13-resumen-semanal",
@@ -9481,6 +9504,14 @@
     ],
     "facebook": "texto",
     "enlace_telegram": true,
-    "nota": "13/12 22:25 Marcos: «sube la captura del bet al resto de redes» (el verde de Telegram no pasa el filtro de redes por id/verde_de)"
+    "nota": "13/12 22:25 Marcos: «sube la captura del bet al resto de redes» (el verde de Telegram no pasa el filtro de redes por id/verde_de)",
+    "redes": {
+      "instagram_reel": null,
+      "instagram_story": null,
+      "threads": "17969978652234352"
+    },
+    "errores_redes": {
+      "instagram": "falta la imagen/vídeo en publicaciones/media"
+    }
   }
 ]
