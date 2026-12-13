@@ -10467,5 +10467,25 @@
    2,
    0
   ]
+ },
+ {
+  "tipster": "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️",
+  "fuente": "-1002181392017/15827",
+  "dia": "2026-12-13",
+  "local": "1899 Hoffenheim",
+  "visitante": "Bayern München",
+  "partido_id": 1575248,
+  "texto": "Bayern München o empate",
+  "mercado": "Double Chance",
+  "opcion": "Draw/Away",
+  "cuota": 1.35,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Bundesliga",
+   "cuota_bet365": 1.3,
+   "prob_cuota": 0.741
+  }
  }
 ]

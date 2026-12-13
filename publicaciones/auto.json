@@ -32101,13 +32101,13 @@
       "1570490|Total - Away|Over 0.5"
     ],
     "cuotas": [
-      1.8,
+      1.73,
       1.73,
       1.73,
       1.67,
       1.57,
       1.67,
-      1.91
+      1.83
     ],
     "solo_en": [
       "threads"
@@ -32118,7 +32118,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-13T13:36"
   },
   {
     "id": "2026-12-13-loca-th-1520-x50",

@@ -117,6 +117,15 @@
    "resueltos_con_cuota": 5,
    "prob_cuota": 2.724
   },
+  "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️": {
+   "n": 12,
+   "verdes": 5,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": 0.65,
+   "resueltos_con_cuota": 6,
+   "prob_cuota": 4.446
+  },
   "CRIMINALPICKS🕵🏻‍♂️": {
    "n": 12,
    "verdes": 6,
@@ -125,15 +134,6 @@
    "unidades": 2.7,
    "resueltos_con_cuota": 10,
    "prob_cuota": 4.813
-  },
-  "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️": {
-   "n": 11,
-   "verdes": 5,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": 0.65,
-   "resueltos_con_cuota": 6,
-   "prob_cuota": 4.446
   },
   "TipsPro": {
    "n": 9,
@@ -303,7 +303,7 @@
    "prob_cuota": 3.09
   },
   "Double Chance Draw/Away": {
-   "n": 10,
+   "n": 11,
    "verdes": 7,
    "rojos": 3,
    "nulos": 0,
@@ -1530,7 +1530,7 @@
    "prob_cuota": 4.372
   },
   "Bayern München": {
-   "n": 8,
+   "n": 9,
    "verdes": 2,
    "rojos": 6,
    "nulos": 0,
@@ -2201,7 +2201,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 236,
+   "n": 237,
    "verdes": 104,
    "rojos": 43,
    "nulos": 0,
@@ -2293,7 +2293,7 @@
    "prob_cuota": 7.416
   },
   "<1,50": {
-   "n": 67,
+   "n": 68,
    "verdes": 35,
    "rojos": 9,
    "nulos": 0,
@@ -2383,7 +2383,7 @@
    "prob_cuota": 2.826
   },
   "Bundesliga": {
-   "n": 21,
+   "n": 22,
    "verdes": 4,
    "rojos": 5,
    "nulos": 0,
@@ -2498,7 +2498,7 @@
    "prob_cuota": 48.827
   },
   "visitante": {
-   "n": 59,
+   "n": 60,
    "verdes": 35,
    "rojos": 17,
    "nulos": 0,
@@ -2509,7 +2509,7 @@
  },
  "por_que": {
   "—": {
-   "n": 313,
+   "n": 314,
    "verdes": 100,
    "rojos": 56,
    "nulos": 0,
@@ -2583,7 +2583,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 375,
+   "n": 376,
    "verdes": 137,
    "rojos": 63,
    "nulos": 0,
