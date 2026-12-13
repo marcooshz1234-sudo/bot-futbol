@@ -1,29 +1,29 @@
 {
- "actualizado": "2026-12-13 23:57",
+ "actualizado": "2026-12-14 00:08",
  "redes": {
   "instagram": {
    "seguidores": 61,
-   "hoy": 1,
+   "hoy": 0,
    "serie": [
     59,
     59,
-    59,
     60,
     60,
     60,
+    61,
     61
    ]
   },
   "threads": {
    "seguidores": 4487,
-   "hoy": 6,
+   "hoy": 0,
    "serie": [
-    4455,
     4460,
     4469,
     4477,
     4478,
     4481,
+    4487,
     4487
    ]
   },
@@ -44,18 +44,18 @@
    "seguidores": 570,
    "hoy": 0,
    "serie": [
-    571,
     572,
     569,
     567,
     566,
+    570,
     570,
     570
    ]
   }
  },
  "total": 5119,
- "total_hoy": 7,
+ "total_hoy": 0,
  "likes_hoy": 0,
  "proximo": {
   "hora": "11:00",
@@ -63,8 +63,8 @@
   "titulo": "Reto escalera · día 4/7"
  },
  "ayer": {
-  "aciertos": 16,
-  "total": 26
+  "aciertos": 7,
+  "total": 10
  },
  "escalera": {
   "dia": 4,
@@ -377,6 +377,12 @@
    "telegram": 570
   },
   "2026-12-13": {
+   "instagram": 61,
+   "threads": 4487,
+   "facebook": 1,
+   "telegram": 570
+  },
+  "2026-12-14": {
    "instagram": 61,
    "threads": 4487,
    "facebook": 1,
