@@ -6655,10 +6655,151 @@
    }
   },
   "1570490": {
-   "hora": "2026-12-13T20:23:36.866446+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-13T20:35:24.075660+01:00",
+   "xi": [
+    "T. Courtois",
+    "F. Valverde",
+    "A. Rüdiger",
+    "D. Huijsen",
+    "Álvaro Fernández",
+    "E. Camavinga",
+    "Bernardo Silva",
+    "A. Güler",
+    "J. Bellingham",
+    "Vinícius Júnior",
+    "Kylian Mbappé",
+    "Sergio Herrera",
+    "F. Boyomo",
+    "Catena",
+    "Jorge Herrando",
+    "V. Rosier",
+    "Moncayola",
+    "Lucas Torró",
+    "Diego Rico",
+    "Aimar Oroz",
+    "Raul Moro",
+    "A. Budimir"
+   ],
+   "banquillo": [
+    "T. Alexander-Arnold",
+    "Brahim Díaz",
+    "Y. Diomande",
+    "D. Dumfries",
+    "Marc Cucurella",
+    "Éder Militão",
+    "Endrick",
+    "Carlos Espí",
+    "I. Konaté",
+    "A. Lunin",
+    "F. Mendy",
+    "Thiago Pitarch",
+    "R. Del Castillo",
+    "Jonathan Dubasin",
+    "Mauro Echegoyen",
+    "Raúl García",
+    "Rubén García",
+    "Iker Muñoz",
+    "Asier Osambela",
+    "Rafa Fernández",
+    "U. Santos",
+    "R. Yeboah",
+    "Íñigo Arguibide",
+    "Kike Barja"
+   ],
+   "equipos": {
+    "541": [
+     {
+      "n": "T. Courtois",
+      "pos": "G"
+     },
+     {
+      "n": "F. Valverde",
+      "pos": "D"
+     },
+     {
+      "n": "A. Rüdiger",
+      "pos": "D"
+     },
+     {
+      "n": "D. Huijsen",
+      "pos": "D"
+     },
+     {
+      "n": "Álvaro Fernández",
+      "pos": "D"
+     },
+     {
+      "n": "E. Camavinga",
+      "pos": "M"
+     },
+     {
+      "n": "Bernardo Silva",
+      "pos": "M"
+     },
+     {
+      "n": "A. Güler",
+      "pos": "M"
+     },
+     {
+      "n": "J. Bellingham",
+      "pos": "M"
+     },
+     {
+      "n": "Vinícius Júnior",
+      "pos": "M"
+     },
+     {
+      "n": "Kylian Mbappé",
+      "pos": "F"
+     }
+    ],
+    "727": [
+     {
+      "n": "Sergio Herrera",
+      "pos": "G"
+     },
+     {
+      "n": "F. Boyomo",
+      "pos": "D"
+     },
+     {
+      "n": "Catena",
+      "pos": "D"
+     },
+     {
+      "n": "Jorge Herrando",
+      "pos": "D"
+     },
+     {
+      "n": "V. Rosier",
+      "pos": "M"
+     },
+     {
+      "n": "Moncayola",
+      "pos": "M"
+     },
+     {
+      "n": "Lucas Torró",
+      "pos": "M"
+     },
+     {
+      "n": "Diego Rico",
+      "pos": "M"
+     },
+     {
+      "n": "Aimar Oroz",
+      "pos": "M"
+     },
+     {
+      "n": "Raul Moro",
+      "pos": "M"
+     },
+     {
+      "n": "A. Budimir",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }

@@ -1,45 +1,12 @@
 {
  "dia": "2026-12-13",
- "generado": "2026-12-13T20:04+01:00",
+ "generado": "2026-12-13T20:34+01:00",
  "rango": [
   "2026-12-13",
   "2026-12-16"
  ],
  "combis": [],
  "equipos": [
-  {
-   "equipo": "Osasuna",
-   "liga": "LaLiga",
-   "partido": "Real Madrid–Osasuna",
-   "hora": "2026-12-13T21:00",
-   "logo": "https://media.api-sports.io/football/teams/727.png",
-   "patas": [
-    {
-     "sel": "1570490|Away Player Shots Total|Over 8.5",
-     "texto": "Osasuna: más de 8,5 remates",
-     "cuota": 1.8,
-     "p": 0.9,
-     "dato": "ha superado la línea en 8 de sus últimos 8 (20-10-11-17-11-13-21-11)",
-     "nota": 1.15,
-     "lado": "V",
-     "partido": "Real Madrid–Osasuna",
-     "hora": "2026-12-13T21:00"
-    },
-    {
-     "sel": "1570490|Away Player Shots|Raul Moro - 1",
-     "texto": "Raul Moro: 1+ remate",
-     "cuota": 1.53,
-     "p": 0.88,
-     "dato": "cumple 4/4 siendo titular · 1,76 por 90' (2-1-2-1)",
-     "nota": 1.0472,
-     "equipo": "Osasuna",
-     "lado": "V",
-     "partido": "Real Madrid–Osasuna",
-     "hora": "2026-12-13T21:00"
-    }
-   ],
-   "cuota": 2.75
-  },
   {
    "equipo": "Espanyol",
    "liga": "LaLiga",
@@ -165,51 +132,6 @@
    "cuota": 2.14
   },
   {
-   "equipo": "AC Milan",
-   "liga": "Serie A",
-   "partido": "Napoli–AC Milan",
-   "hora": "2026-12-13T20:45",
-   "logo": "https://media.api-sports.io/football/teams/489.png",
-   "patas": [
-    {
-     "sel": "1550234|Away Player Shots|Diego Moreira - 2",
-     "texto": "Diego Moreira: 2+ remates",
-     "cuota": 1.67,
-     "p": 0.88,
-     "dato": "cumple 6/6 siendo titular · 3,50 por 90' (3-5-3-4-3-2)",
-     "nota": 1.0808,
-     "equipo": "AC Milan",
-     "lado": "V",
-     "partido": "Napoli–AC Milan",
-     "hora": "2026-12-13T20:45"
-    },
-    {
-     "sel": "1550234|Player Fouls Committed|Strahinja Pavlovic - 1",
-     "texto": "Strahinja Pavlovic: comete 1+ falta",
-     "cuota": 1.44,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,55 por 90' (1-4-1-2-1-0)",
-     "nota": 0.864,
-     "equipo": "AC Milan",
-     "lado": "V",
-     "partido": "Napoli–AC Milan",
-     "hora": "2026-12-13T20:45"
-    },
-    {
-     "sel": "1550234|Away Player Shots Total|Over 11.5",
-     "texto": "AC Milan: más de 11,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (7-15-6-12-12-14-19-14)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Napoli–AC Milan",
-     "hora": "2026-12-13T20:45"
-    }
-   ],
-   "cuota": 4.33
-  },
-  {
    "equipo": "Juventus",
    "liga": "Serie A",
    "partido": "Juventus–Monza",
@@ -302,51 +224,6 @@
     }
    ],
    "cuota": 6.55
-  },
-  {
-   "equipo": "Marseille",
-   "liga": "Ligue 1",
-   "partido": "Lyon–Marseille",
-   "hora": "2026-12-13T20:45",
-   "logo": "https://media.api-sports.io/football/teams/81.png",
-   "patas": [
-    {
-     "sel": "1552854|Away Player Shots|Angel Gomes - 1",
-     "texto": "Angel Gomes: 1+ remate",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,57 por 90' (2-1-2-1-2-0)",
-     "nota": 0.84,
-     "equipo": "Marseille",
-     "lado": "V",
-     "partido": "Lyon–Marseille",
-     "hora": "2026-12-13T20:45"
-    },
-    {
-     "sel": "1552854|Away Player Shots|Igor Paixao - 2",
-     "texto": "Igor Paixao: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 3,19 por 90' (1-4-3-3-2-5)",
-     "nota": 0.84,
-     "equipo": "Marseille",
-     "lado": "V",
-     "partido": "Lyon–Marseille",
-     "hora": "2026-12-13T20:45"
-    },
-    {
-     "sel": "1552854|Away Player Shots Total|Over 11.5",
-     "texto": "Marseille: más de 11,5 remates",
-     "cuota": 1.8,
-     "p": 0.7,
-     "dato": "ha superado la línea en 6 de sus últimos 8 (13-8-16-11-12-13-19-13)",
-     "nota": 0.7699999999999999,
-     "lado": "V",
-     "partido": "Lyon–Marseille",
-     "hora": "2026-12-13T20:45"
-    }
-   ],
-   "cuota": 3.53
   }
  ],
  "destacadas": [],
