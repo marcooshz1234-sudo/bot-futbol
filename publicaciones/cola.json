@@ -9616,5 +9616,19 @@
       "threads_enlace": "18149388802727954"
     },
     "errores_redes": {}
+  },
+  {
+    "id": "2026-12-13-acierto-madrid-ig",
+    "fecha": "2026-12-13T23:24",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Real Madrid marca en las dos partes\n\n📈 Cuota @1,50\n\nA cobrar señores 🤑 Los picks salen antes en nuestro TELEGRAM (enlace en la bio) 👆",
+    "foto": "publicaciones/media/2026-12-13-verde-madrid-ambas.jpg",
+    "origen": "claude",
+    "directo": true,
+    "forzar": true,
+    "solo_en": [
+      "instagram"
+    ],
+    "facebook": "texto",
+    "nota": "13/12 23:30: no salió en Instagram (la foto tenía otro nombre); se repite solo en Instagram"
   }
 ]

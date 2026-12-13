@@ -105,6 +105,11 @@ def url_archivo(ruta):
 
 def url_media(p, ext):
     f = RAIZ / "publicaciones" / "media" / f"{p['id']}.{ext}"
+    if not f.exists() and ext == "jpg" and str(p.get("foto") or "").startswith("publicaciones/media/") \
+            and str(p["foto"]).endswith(".jpg") and (RAIZ / p["foto"]).exists():
+        # 13/12: los posts a mano llevan «foto» con otro nombre (el semanal no salió en Instagram: «falta la imagen»)
+        f = RAIZ / p["foto"]
+        return f"{RAW}{f.name}?v={int(f.stat().st_mtime)}"
     if not f.exists():
         return None
     if p.get("_texto_cambiado"):
