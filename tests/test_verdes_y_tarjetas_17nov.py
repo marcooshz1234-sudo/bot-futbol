@@ -23,14 +23,14 @@ class Escalonar17Nov(unittest.TestCase):
         cola = [verde("a", "2026-11-17T22:40"), verde("b", "2026-11-17T22:40"), verde("c", "2026-11-17T22:41")]
         with mock.patch.object(V, "leer", return_value={}):
             V.escalonar(cola, self.ahora)
-        self.assertEqual([p["fecha"] for p in cola], ["2026-11-17T22:40", "2026-11-17T22:50", "2026-11-17T23:00"])
+        self.assertEqual([p["fecha"] for p in cola], ["2026-11-17T22:40", "2026-11-17T22:44", "2026-11-17T22:48"])   # 13/12: cada 4 min
 
     def test_cuenta_el_que_ya_salio(self):
         cola = [verde("a", "2026-11-17T22:35", enviado="2026-11-17T22:36", mensaje_id=1),
                 verde("b", "2026-11-17T22:40")]
         with mock.patch.object(V, "leer", return_value={}):
             V.escalonar(cola, self.ahora)
-        self.assertEqual(cola[1]["fecha"], "2026-11-17T22:46")
+        self.assertEqual(cola[1]["fecha"], "2026-11-17T22:40")   # 13/12: cada 4 min
 
     def test_solo_threads_no_cuenta(self):
         cola = [verde("a", "2026-11-17T22:40"), verde("b", "2026-11-17T22:40", solo_en=["threads"])]

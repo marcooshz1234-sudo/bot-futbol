@@ -188,7 +188,7 @@ Texto completo: `docs_internos/ORDEN_SISTEMA_PICKS_11dic.md`. Resumen:
 - ⚙️ **Verdes seguros salen solos** (12/11: «los acertados que los suba de una, ni pregunte, pero tiene que estar seguro»):
   todas las patas en verde y confirmadas, sin anuladas, con su cuota (≥ 1,35) y que no sea un boleto. Si hay cualquier
   duda, se le mandan a Marcos con el motivo y salen con su «✅ Publicar».
-- ⚙️ **Verdes de Telegram: uno a uno, cada 10 min entre ellos** (17/11: «que suba ya las que se van acertando una a una
+- ⚙️ **Verdes de Telegram: uno a uno, cada 4 min entre ellos** (13/12, Marcos: «cada 4 minutos a partir de ahora»; antes 10) (17/11: «que suba ya las que se van acertando una a una
   cada 10 min»; antes, 12/11, iban juntos en un post). Ya no esperan 15 min a juntarse (verdes_auto.escalonar).
 - ⚙️ **Threads: solo verdes de combis de x5 o más** (17/11), también las locas (centenaria, duelo, tapados…), no listas
   ni ganadores. Si llevan varias patas del mismo partido, pasan por su «✅ Publicar».

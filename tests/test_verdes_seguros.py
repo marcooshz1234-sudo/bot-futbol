@@ -66,7 +66,7 @@ class VerdesSeguros(unittest.TestCase):
         fechas = sorted(p["fecha"] for p in (out["2026-11-12-escalera"], out["2026-11-12-pick-seguro"]))
         from datetime import datetime
         dif = datetime.fromisoformat(fechas[1]) - datetime.fromisoformat(fechas[0])
-        self.assertEqual(dif.total_seconds(), 600)
+        self.assertEqual(dif.total_seconds(), 240)   # 13/12: cada 4 min
 
     def test_familia_partida_lleva_verde_en_threads(self):   # 15/11: Inglaterra remates sin verde en Threads
         cola = [{"id": "2026-11-15-pick-tip-1446", "texto": "🍀 Inglaterra: más de 3,5 remates a puerta @1,80",

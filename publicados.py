@@ -387,6 +387,11 @@ def progreso(spec, d):
     """Cuenta observada y objetivo de mercados reconocidos; nunca inventa ceros."""
     if not spec or not d or d.get('estado') not in FIN | EN_JUEGO:
         return None
+    try:   # 13/12: el progreso también con las correcciones a mano (Quansah salía «0 de 1 tiro» ya en verde)
+        from picks import corregir_partido
+        d = corregir_partido(d)
+    except Exception:
+        pass
     t = spec['t']
     stats = d.get('stats') or {}
     equipos = [d['local']['id'], d['visitante']['id']]
