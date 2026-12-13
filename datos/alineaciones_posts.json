@@ -1,6 +1,5 @@
 {
  "avisados": [
-  "clave|2026-12-02-loca-th-1100-x100|1557495|Home Player Shots|Dan Burn - 1|Nico González",
   "clave|2026-12-02-loca-th-1130-hora|1557492|Away Player Shots|James McAtee - 2|D. Ndoye",
   "clave|2026-12-02-loca-th-1200-x50|1557489|Away Player Shots|Noni Madueke - 2|Declan Rice",
   "clave|2026-12-02-loca-th-1200-x50|1557489|Total - Home|Over 1.5|Thiago",
@@ -450,6 +449,7 @@
   "clave|2026-12-13-ganadores-laliga|1570483|Match Winner|Home|J. Álvarez",
   "clave|2026-12-13-ganadores-laliga|1570483|Match Winner|Home|Álex Baena",
   "clave|2026-12-13-ganadores-laliga|1570485|Match Winner|Away|Robert Navarro",
+  "clave|2026-12-13-ganadores-laliga|1570491|Match Winner|Home|L. Sučić",
   "clave|2026-12-13-ganadores-premier|1557507|Match Winner|Home|E. Eze",
   "clave|2026-12-13-ganadores-premier|1557507|Match Winner|Home|V. Gyökeres",
   "clave|2026-12-13-ganadores-premier|1557508|Match Winner|Home|Y. Ayari",
@@ -6521,10 +6521,147 @@
    }
   },
   "1570491": {
-   "hora": "2026-12-13T17:50:56.849554+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-13T18:02:13.640700+01:00",
+   "xi": [
+    "Álex Remiro",
+    "J. Aramburu",
+    "Jon Martín",
+    "M. Sarr",
+    "Aihen Muñoz",
+    "Jon Gorrotxategi",
+    "Carlos Soler",
+    "T. Kubo",
+    "Mikel Oyarzabal",
+    "J. Ochieng",
+    "O. Óskarsson",
+    "David Soria",
+    "Andrés García",
+    "N. Gudelj",
+    "Z. Romero",
+    "J. Mojica",
+    "Ramón Terrats",
+    "Francho Serrano",
+    "Mario Martín",
+    "Iván Azón",
+    "E. Ünal",
+    "M. Satriano"
+   ],
+   "banquillo": [
+    "Héctor Fort",
+    "Gonçalo Guedes",
+    "Dani Díaz",
+    "Sergio Gómez",
+    "Y. Herrera",
+    "Unai Marrero",
+    "Pablo Marín",
+    "Jon Pacheco",
+    "L. Sučić",
+    "Beñat Turrientes",
+    "A. Zakharyan",
+    "Luken Beitia",
+    "J. Valou",
+    "S. Sazonov",
+    "Alberto Risco",
+    "Borja Mayoral",
+    "J. Letáček",
+    "Diego Ferrer",
+    "Davinchi",
+    "A. Abqar"
+   ],
+   "equipos": {
+    "548": [
+     {
+      "n": "Álex Remiro",
+      "pos": "G"
+     },
+     {
+      "n": "J. Aramburu",
+      "pos": "D"
+     },
+     {
+      "n": "Jon Martín",
+      "pos": "D"
+     },
+     {
+      "n": "M. Sarr",
+      "pos": "D"
+     },
+     {
+      "n": "Aihen Muñoz",
+      "pos": "D"
+     },
+     {
+      "n": "Jon Gorrotxategi",
+      "pos": "M"
+     },
+     {
+      "n": "Carlos Soler",
+      "pos": "M"
+     },
+     {
+      "n": "T. Kubo",
+      "pos": "M"
+     },
+     {
+      "n": "Mikel Oyarzabal",
+      "pos": "M"
+     },
+     {
+      "n": "J. Ochieng",
+      "pos": "M"
+     },
+     {
+      "n": "O. Óskarsson",
+      "pos": "F"
+     }
+    ],
+    "546": [
+     {
+      "n": "David Soria",
+      "pos": "G"
+     },
+     {
+      "n": "Andrés García",
+      "pos": "D"
+     },
+     {
+      "n": "N. Gudelj",
+      "pos": "D"
+     },
+     {
+      "n": "Z. Romero",
+      "pos": "D"
+     },
+     {
+      "n": "J. Mojica",
+      "pos": "D"
+     },
+     {
+      "n": "Ramón Terrats",
+      "pos": "M"
+     },
+     {
+      "n": "Francho Serrano",
+      "pos": "M"
+     },
+     {
+      "n": "Mario Martín",
+      "pos": "M"
+     },
+     {
+      "n": "Iván Azón",
+      "pos": "M"
+     },
+     {
+      "n": "E. Ünal",
+      "pos": "F"
+     },
+     {
+      "n": "M. Satriano",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1575255": {
    "hora": "2026-12-13T17:57:40.652031+01:00",
