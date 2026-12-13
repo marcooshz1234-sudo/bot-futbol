@@ -32168,8 +32168,8 @@
       "1557510|Double Chance|Home/Draw"
     ],
     "cuotas": [
-      1.8,
-      2.0,
+      1.91,
+      1.83,
       2.38,
       1.67
     ],
@@ -32220,7 +32220,8 @@
         }
       ],
       "lema": null
-    }
+    },
+    "cuotas_revisadas": "2026-12-13T14:10"
   },
   {
     "id": "2026-12-13-loca-th-1600-lista-corners",
