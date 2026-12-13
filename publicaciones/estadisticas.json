@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 13:51",
+ "actualizado": "2026-12-13 14:01",
  "redes": {
   "instagram": {
    "seguidores": 60,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4483,
-   "hoy": 2,
+   "seguidores": 4484,
+   "hoy": 3,
    "serie": [
     4455,
     4460,
@@ -24,7 +24,7 @@
     4477,
     4478,
     4481,
-    4483
+    4484
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5115,
- "total_hoy": 3,
+ "total": 5116,
+ "total_hoy": 4,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "14:00",
+  "hora": "14:20",
   "dia": "2026-12-13",
-  "titulo": "Combi parma – fiorentina"
+  "titulo": "Combi de tiros · 1899 hoffenheim vs ba"
  },
  "ayer": {
   "aciertos": 16,
@@ -378,7 +378,7 @@
   },
   "2026-12-13": {
    "instagram": 60,
-   "threads": 4483,
+   "threads": 4484,
    "facebook": 1,
    "telegram": 571
   }
