@@ -9296,6 +9296,13 @@
     ],
     "sin_instagram": true,
     "enviado": "2026-12-13T18:36",
-    "mensaje_id": 856
+    "mensaje_id": 856,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]

@@ -12039,21 +12039,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16938",
-   "fecha": "2026-12-07T22:26",
-   "texto": "✅⚠️✅⚠️✅⚠️✅⚠️✅⚠️✅",
-   "foto": false,
-   "visto": "2026-12-07T22:29"
-  },
-  {
-   "id": "-1001393609245/16937",
-   "fecha": "2026-12-07T22:26",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-07T22:29",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16937.jpg"
-  },
-  {
    "id": "-1001393609245/16941",
    "fecha": "2026-12-07T22:52",
    "texto": "",
@@ -13527,6 +13512,21 @@
    "foto": true,
    "visto": "2026-12-13T18:05",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17140.jpg"
+  },
+  {
+   "id": "-1001393609245/17143",
+   "fecha": "2026-12-13T18:35",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-13T18:40",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17143.jpg"
+  },
+  {
+   "id": "-1001393609245/17142",
+   "fecha": "2026-12-13T18:35",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-13T18:40"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -18003,14 +18003,6 @@
  ],
  "ENZO TIPSTER🇦🇷": [
   {
-   "id": "-1002819019921/7073",
-   "fecha": "2026-12-04T16:44",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-04T16:51",
-   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7073.jpg"
-  },
-  {
    "id": "-1002819019921/7072",
    "fecha": "2026-12-04T16:44",
    "texto": "",
@@ -19485,6 +19477,14 @@
    "texto": "STAKE 10 REAL MADRID🇪🇸\n\nAyer ganamos el stake 10 del Barça y hoy vamos a por un nuevo acierto con el REAL MADRID.\n\nNo duermas más, asegura tu lugar porque este domingo esta para ganar mucho dinero💲\n\nAcceso👇\n\nhttps://enzotipster.tipsterpage.com/r4gdwme0",
    "foto": false,
    "visto": "2026-12-13T17:55"
+  },
+  {
+   "id": "-1002819019921/7279",
+   "fecha": "2026-12-13T18:39",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-13T18:40",
+   "foto_ruta": "datos/tipsters_fotos/ENZO_TIPSTER__7279.jpg"
   }
  ],
  "Rayan Stakes Daily": [
