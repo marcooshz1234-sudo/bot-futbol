@@ -35730,8 +35730,8 @@
     "cuotas": [
       1.73,
       1.44,
-      1.5,
-      1.4
+      1.44,
+      1.36
     ],
     "origen": "threads_locas",
     "cuota_bet365": 5.23,
@@ -35742,6 +35742,7 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-14T22:02"
   }
 ]
