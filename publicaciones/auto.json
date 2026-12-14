@@ -35513,9 +35513,9 @@
     "cuotas": [
       1.62,
       1.67,
-      3.4,
-      2.0,
-      3.4
+      2.62,
+      2.1,
+      3.5
     ],
     "solo_en": [
       "threads"
@@ -35526,7 +35526,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-15T00:02"
   },
   {
     "id": "2026-12-15-loca-th-0100-lista-gana",
@@ -35540,7 +35541,7 @@
     "cuotas": [
       1.42,
       1.44,
-      1.45
+      1.55
     ],
     "solo_en": [
       "threads"
@@ -35581,7 +35582,8 @@
         }
       ],
       "lema": null
-    }
+    },
+    "cuotas_revisadas": "2026-12-15T00:02"
   },
   {
     "id": "2026-12-15-loca-th-0200-hora",
