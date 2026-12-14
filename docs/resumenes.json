@@ -5741,14 +5741,14 @@
   },
   "2026-12-14": {
     "dia": "2026-12-14",
-    "total": 22,
+    "total": 23,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 22,
+      "pendiente": 23,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 22
+      "sin_resolver": 23
     },
     "combis": [
       {
@@ -5882,6 +5882,12 @@
         "titulo": "🧨 LA LOCURA DE x397 🧨",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-14-loca-th-1500-x50",
+        "titulo": "🤑 COMBI x66,20 🤑",
+        "estado": "pendiente",
+        "cuota": 66.2
       }
     ],
     "picks": {
@@ -5889,6 +5895,6 @@
       "rojo": 0,
       "total": 31
     },
-    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 107 🎰 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 LA DE x54,53 🧨 · 54,53 · pendiente\n⏳ 🤑 COMBI x428 🤑 · pendiente\n⏳ 💶 RETO: DE 1€ A 398€ 💶 · pendiente\n⏳ 💰🚀 LA CENTENARIA x43,94 💰🚀 · 43,94 · pendiente\n⏳ 🎰 LA DE x37,37 🎰 · 37,37 · pendiente\n⏳ 🤑💸 LA LOCURA DE x667 🤑💸 · pendiente\n⏳ 🧨 LA MILLONARIA x1.227 🧨 · 1,23 · pendiente\n⏳ 💰🚀 LA CENTENARIA x59,39 💰🚀 · 59,39 · pendiente\n⏳ 🧨 LA DE x27,99 🧨 · 27,99 · pendiente\n⏳ 💶 RETO: DE 1€ A 316€ 💶 · pendiente\n⏳ 🤑💸 COMBI POR 82,90 🤑💸 · 82,90 · pendiente\n⏳ 🤑💸 LA DE x26,88 🤑💸 · 26,88 · pendiente\n⏳ 🤑💸 LA LOCURA DE x1.154 🤑💸 · 1,15 · pendiente\n⏳ 🪜 Reto escalera · Día 4/7 · pendiente\n⏳ Gol en la 1.ª parte de Eldense–FC Andorra · 1,40 · pendiente\n⏳ 🤑💸 COMBI x1.321 🤑💸 · 1,32 · pendiente\n⏳ 💰🚀 COMBI POR 56,89 💰🚀 · 56,89 · pendiente\n⏳ Hull City hace más de 3,5 córners · 1,73 · pendiente\n⏳ Vamos con la combi del lunes familia 🔥 · pendiente\n⏳ 🧨 LA LOCURA DE x397 🧨 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 22 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 107 🎰 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 LA DE x54,53 🧨 · 54,53 · pendiente\n⏳ 🤑 COMBI x428 🤑 · pendiente\n⏳ 💶 RETO: DE 1€ A 398€ 💶 · pendiente\n⏳ 💰🚀 LA CENTENARIA x43,94 💰🚀 · 43,94 · pendiente\n⏳ 🎰 LA DE x37,37 🎰 · 37,37 · pendiente\n⏳ 🤑💸 LA LOCURA DE x667 🤑💸 · pendiente\n⏳ 🧨 LA MILLONARIA x1.227 🧨 · 1,23 · pendiente\n⏳ 💰🚀 LA CENTENARIA x59,39 💰🚀 · 59,39 · pendiente\n⏳ 🧨 LA DE x27,99 🧨 · 27,99 · pendiente\n⏳ 💶 RETO: DE 1€ A 316€ 💶 · pendiente\n⏳ 🤑💸 COMBI POR 82,90 🤑💸 · 82,90 · pendiente\n⏳ 🤑💸 LA DE x26,88 🤑💸 · 26,88 · pendiente\n⏳ 🤑💸 LA LOCURA DE x1.154 🤑💸 · 1,15 · pendiente\n⏳ 🪜 Reto escalera · Día 4/7 · pendiente\n⏳ Gol en la 1.ª parte de Eldense–FC Andorra · 1,40 · pendiente\n⏳ 🤑💸 COMBI x1.321 🤑💸 · 1,32 · pendiente\n⏳ 💰🚀 COMBI POR 56,89 💰🚀 · 56,89 · pendiente\n⏳ Hull City hace más de 3,5 córners · 1,73 · pendiente\n⏳ Vamos con la combi del lunes familia 🔥 · pendiente\n⏳ 🧨 LA LOCURA DE x397 🧨 · pendiente\n⏳ 🤑 COMBI x66,20 🤑 · 66,20 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 23 sin resolver"
   }
 }
