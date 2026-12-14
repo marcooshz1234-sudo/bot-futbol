@@ -4516,10 +4516,153 @@
    }
   },
   "1550227": {
-   "hora": "2026-12-14T17:54:49.985501+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-14T18:05:39.623380+01:00",
+   "xi": [
+    "M. Sportiello",
+    "R. Bellanova",
+    "T. Kristensen",
+    "G. Scalvini",
+    "D. Zappacosta",
+    "F. Kessié",
+    "Mario Pasalic",
+    "N. Zalewski",
+    "C. De Ketelaere",
+    "E. Elmas",
+    "N. Krstović",
+    "J. Bijlow",
+    "K. Ehizibue",
+    "A. Marcandalli",
+    "J. Vásquez",
+    "M. Ellertsson",
+    "M. Frendrup",
+    "D. Sow",
+    "H. Traorè",
+    "M. Mitaj",
+    "Junior Messias",
+    "M. Osmajić"
+   ],
+   "banquillo": [
+    "L. Bernasconi",
+    "Éderson",
+    "S. Kolašinac",
+    "O. Kossounou",
+    "R. ObriÄ",
+    "P. Pardel",
+    "J. Rowe",
+    "L. Samardžić",
+    "G. Scamacca",
+    "K. Sulemana",
+    "Thomas Pompei",
+    "Vítinha",
+    "S. Wiafe",
+    "S. El Shaarawy",
+    "L. Venturino",
+    "F. Stolz",
+    "D. Sommariva",
+    "S. Sabelli",
+    "D. Puczka",
+    "S. Otoa",
+    "E. Meichtry",
+    "E. Havel",
+    "C. Drameh",
+    "T. Baldanzi",
+    "Alexsandro Amorim",
+    "Lukas Klišys"
+   ],
+   "equipos": {
+    "499": [
+     {
+      "n": "M. Sportiello",
+      "pos": "G"
+     },
+     {
+      "n": "R. Bellanova",
+      "pos": "D"
+     },
+     {
+      "n": "T. Kristensen",
+      "pos": "D"
+     },
+     {
+      "n": "G. Scalvini",
+      "pos": "D"
+     },
+     {
+      "n": "D. Zappacosta",
+      "pos": "D"
+     },
+     {
+      "n": "F. Kessié",
+      "pos": "M"
+     },
+     {
+      "n": "Mario Pasalic",
+      "pos": "M"
+     },
+     {
+      "n": "N. Zalewski",
+      "pos": "M"
+     },
+     {
+      "n": "C. De Ketelaere",
+      "pos": "M"
+     },
+     {
+      "n": "E. Elmas",
+      "pos": "M"
+     },
+     {
+      "n": "N. Krstović",
+      "pos": "F"
+     }
+    ],
+    "495": [
+     {
+      "n": "J. Bijlow",
+      "pos": "G"
+     },
+     {
+      "n": "K. Ehizibue",
+      "pos": "D"
+     },
+     {
+      "n": "A. Marcandalli",
+      "pos": "D"
+     },
+     {
+      "n": "J. Vásquez",
+      "pos": "D"
+     },
+     {
+      "n": "M. Ellertsson",
+      "pos": "M"
+     },
+     {
+      "n": "M. Frendrup",
+      "pos": "M"
+     },
+     {
+      "n": "D. Sow",
+      "pos": "M"
+     },
+     {
+      "n": "H. Traorè",
+      "pos": "M"
+     },
+     {
+      "n": "M. Mitaj",
+      "pos": "M"
+     },
+     {
+      "n": "Junior Messias",
+      "pos": "M"
+     },
+     {
+      "n": "M. Osmajić",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
