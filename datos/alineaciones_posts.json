@@ -4091,10 +4091,151 @@
    }
   },
   "1570062": {
-   "hora": "2026-12-14T19:59:18.235498+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-14T20:07:55.461249+01:00",
+   "xi": [
+    "Ramón Vila",
+    "A. Ibarrondo",
+    "F. Smand",
+    "Iker Recio",
+    "D. Ruiz",
+    "Jordi Martín",
+    "Marcos Bustillo",
+    "J. Smith",
+    "Pau Cabanes",
+    "Manu Nieto",
+    "Roberto López",
+    "Pau López",
+    "T. Carrique",
+    "Juan Serrano",
+    "Marc Bombardó",
+    "Gael Alonso",
+    "Moró Sidibe",
+    "D. Diaz",
+    "Marc Domènech",
+    "Hugo Solozábal",
+    "L. de León",
+    "Hugo López"
+   ],
+   "banquillo": [
+    "Fidel",
+    "Borja Calvo",
+    "Carlos Guirao",
+    "Juan Larios",
+    "Javi Martínez",
+    "Aingeru Olabarrieta",
+    "J. Olaizola",
+    "Juanpa",
+    "Jorge Rastrojo",
+    "Waldo Rubio",
+    "Alex Serradell",
+    "J. Yanda",
+    "Diego Alende",
+    "Álex Calvo",
+    "Jordi Cano",
+    "Stefan Golubovic",
+    "Andoni López",
+    "Sergio Molina",
+    "Nacho Quintana",
+    "N. Ratti",
+    "Julian Dean Rijkhoff",
+    "R. Schneider",
+    "L. Spatz",
+    "E. Akman"
+   ],
+   "equipos": {
+    "9692": [
+     {
+      "n": "Ramón Vila",
+      "pos": "G"
+     },
+     {
+      "n": "A. Ibarrondo",
+      "pos": "D"
+     },
+     {
+      "n": "F. Smand",
+      "pos": "D"
+     },
+     {
+      "n": "Iker Recio",
+      "pos": "D"
+     },
+     {
+      "n": "D. Ruiz",
+      "pos": "D"
+     },
+     {
+      "n": "Jordi Martín",
+      "pos": "M"
+     },
+     {
+      "n": "Marcos Bustillo",
+      "pos": "M"
+     },
+     {
+      "n": "J. Smith",
+      "pos": "M"
+     },
+     {
+      "n": "Pau Cabanes",
+      "pos": "M"
+     },
+     {
+      "n": "Manu Nieto",
+      "pos": "F"
+     },
+     {
+      "n": "Roberto López",
+      "pos": "F"
+     }
+    ],
+    "8157": [
+     {
+      "n": "Pau López",
+      "pos": "G"
+     },
+     {
+      "n": "T. Carrique",
+      "pos": "D"
+     },
+     {
+      "n": "Juan Serrano",
+      "pos": "D"
+     },
+     {
+      "n": "Marc Bombardó",
+      "pos": "D"
+     },
+     {
+      "n": "Gael Alonso",
+      "pos": "D"
+     },
+     {
+      "n": "Moró Sidibe",
+      "pos": "D"
+     },
+     {
+      "n": "D. Diaz",
+      "pos": "M"
+     },
+     {
+      "n": "Marc Domènech",
+      "pos": "M"
+     },
+     {
+      "n": "Hugo Solozábal",
+      "pos": "M"
+     },
+     {
+      "n": "L. de León",
+      "pos": "F"
+     },
+     {
+      "n": "Hugo López",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1550231": {
    "hora": "2026-12-14T20:03:16.509623+01:00",
@@ -4103,13 +4244,13 @@
    "equipos": {}
   },
   "1570487": {
-   "hora": "2026-12-14T19:59:18.235498+01:00",
+   "hora": "2026-12-14T20:07:55.461249+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
   },
   "1557512": {
-   "hora": "2026-12-14T19:59:18.235498+01:00",
+   "hora": "2026-12-14T20:07:55.461249+01:00",
    "xi": [],
    "banquillo": [],
    "equipos": {}
