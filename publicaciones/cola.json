@@ -9651,7 +9651,15 @@
     "cuotas": [
       1.73
     ],
-    "nota": "14/12 12:20: no salió a las 11:00 por la regla vieja de «más de 2,5 prohibido en combis» (arreglado en bot.mercado_prohibido); sale ahora"
+    "nota": "14/12 12:20: no salió a las 11:00 por la regla vieja de «más de 2,5 prohibido en combis» (arreglado en bot.mercado_prohibido); sale ahora",
+    "enviado": "2026-12-14T12:21",
+    "mensaje_id": 865,
+    "redes": {
+      "instagram_reel": null,
+      "threads": "18381329185210359",
+      "instagram": "18108550379561450",
+      "threads_enlace": "18125988661979471"
+    }
   },
   {
     "origen": "claude",

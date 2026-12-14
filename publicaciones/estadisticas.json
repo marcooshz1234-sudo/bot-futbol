@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 12:13",
+ "actualizado": "2026-12-14 12:22",
  "redes": {
   "instagram": {
    "seguidores": 61,
@@ -390,8 +390,13 @@
   }
  },
  "tipos_instagram": {
+  "Escalera (reel)": {
+   "posts": 3,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Otros (reel)": {
-   "posts": 38,
+   "posts": 37,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -407,11 +412,6 @@
   },
   "Combi de partido (reel)": {
    "posts": 6,
-   "likes_media": 0.0,
-   "comentarios_media": 0.0
-  },
-  "Escalera (reel)": {
-   "posts": 2,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
