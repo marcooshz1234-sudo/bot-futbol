@@ -1,10 +1,26 @@
 # Rayo Majadahonda – Osasuna
 **Copa del Rey** · Round of 32 · 16/12/2026 21:00 (hora España) · Estadio Cerro del Espino
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 21:46_
+
+- **1X2:** 1 **5.00**  ·  X **4.33**  ·  2 **1.57**
+- **Ambos marcan:** Sí **1.70**  ·  No **2.05**
+- **Goles más/menos:**
+    - 1,5: más **1.18** · menos **4.50**
+    - 2,5: más **1.62** · menos **2.25**
+    - 3,5: más **2.50** · menos **1.50**
+    - 4,5: más **4.50** · menos **1.18**
+    - 5,5: más **10.00** · menos **1.06**
+- **1X2 descanso:** 1 **5.50**  ·  X **2.50**  ·  2 **2.05**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **2.75**  ·  2 **1.33**
+- **To Score In Both Halves By Teams:** 1 **5.50**  ·  2 **2.25**
+- **Win Both Halves:** 1 **21.00**  ·  2 **4.00**
+- **Results/Both Teams Score:** Home/Yes **8.50**  ·  Draw/Yes **5.50**  ·  Away/Yes **3.10**  ·  Home/No **10.00**  ·  Draw/No **15.00**  ·  Away/No **2.75**
 
 ## Estadísticas de equipo
 | | Rayo Majadahonda (total) | Rayo Majadahonda en casa | Osasuna (total) | Osasuna fuera |

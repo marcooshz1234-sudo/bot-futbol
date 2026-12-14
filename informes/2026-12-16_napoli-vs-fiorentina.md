@@ -1,10 +1,10 @@
 # Napoli – Fiorentina
 **Coppa Italia** · Round of 16 · 16/12/2026 21:00 (hora España) · Maradona Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 14:55_
+_Actualizadas: 14/12 21:46_
 
 - **1X2:** 1 **1.75**  ·  X **4.00**  ·  2 **4.20**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.22**  ·  X2 **2.00**

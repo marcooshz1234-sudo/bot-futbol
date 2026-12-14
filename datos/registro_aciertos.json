@@ -19064,7 +19064,8 @@
   "movimiento": 0.042,
   "ventaja": 0.133,
   "prob_aprendida": 0.667,
-  "acierto": null
+  "acierto": true,
+  "marcador": "1-1"
  },
  "1557524|Total - Away|Over 0.5": {
   "partido_id": 1557524,
@@ -19310,7 +19311,7 @@
   "valor_mercado": 0.029,
   "movimiento": null,
   "ventaja": 0.194,
-  "prob_aprendida": 0.618,
+  "prob_aprendida": 0.62,
   "acierto": null
  },
  "1552261|Double Chance|Home/Draw": {
@@ -19329,10 +19330,10 @@
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.0,
+  "valor_mercado": 0.006,
   "movimiento": null,
   "ventaja": 0.113,
-  "prob_aprendida": 0.639,
+  "prob_aprendida": 0.643,
   "acierto": null
  },
  "1570066|Total - Away|Over 0.5": {
@@ -19377,7 +19378,7 @@
   "valor_mercado": 0.006,
   "movimiento": null,
   "ventaja": 0.201,
-  "prob_aprendida": 0.635,
+  "prob_aprendida": 0.642,
   "acierto": null
  },
  "1557517|Both Teams Score|Yes": {
@@ -19390,16 +19391,16 @@
   "opcion": "Yes",
   "tipo": "goles",
   "texto": "Ambos marcan en Arsenal–Manchester United",
-  "cuota": 1.7,
+  "cuota": 1.75,
   "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.0,
-  "movimiento": null,
-  "ventaja": 0.162,
-  "prob_aprendida": 0.614,
+  "valor_mercado": 0.029,
+  "movimiento": 0.029,
+  "ventaja": 0.179,
+  "prob_aprendida": 0.597,
   "acierto": null
  },
  "1638336|Total - Home|Over 0.5": {
@@ -19412,16 +19413,16 @@
   "opcion": "Over 0.5",
   "tipo": "goles",
   "texto": "Servette Chênois W marca",
-  "cuota": 1.73,
+  "cuota": 1.62,
   "frecuencia": 0.857,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
-  "valor_mercado": 0.036,
-  "movimiento": null,
-  "ventaja": 0.279,
-  "prob_aprendida": 0.654,
+  "valor_mercado": 0.012,
+  "movimiento": -0.064,
+  "ventaja": 0.24,
+  "prob_aprendida": 0.672,
   "acierto": null
  },
  "1550241|Corners Over Under|Over 10": {
@@ -19465,7 +19466,7 @@
   "valor_mercado": 0.018,
   "movimiento": null,
   "ventaja": 0.222,
-  "prob_aprendida": 0.664,
+  "prob_aprendida": 0.666,
   "acierto": null
  },
  "1570499|Corners Over Under|Over 9.5": {
@@ -19487,7 +19488,7 @@
   "valor_mercado": -0.027,
   "movimiento": null,
   "ventaja": 0.287,
-  "prob_aprendida": 0.624,
+  "prob_aprendida": 0.623,
   "acierto": null
  },
  "1550239|Corners Over Under|Over 9.5": {
@@ -19501,15 +19502,15 @@
   "tipo": "corners",
   "texto": "Más de 9,5 córners en Atalanta–Napoli",
   "cuota": 1.78,
-  "frecuencia": 0.8,
+  "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
   "valor_mercado": 0.017,
   "movimiento": null,
-  "ventaja": 0.238,
-  "prob_aprendida": 0.613,
+  "ventaja": 0.188,
+  "prob_aprendida": 0.612,
   "acierto": null
  },
  "1636427|Total - Home|Over 0.5": {
@@ -19531,7 +19532,29 @@
   "valor_mercado": 0.013,
   "movimiento": null,
   "ventaja": 0.113,
-  "prob_aprendida": 0.649,
+  "prob_aprendida": 0.651,
+  "acierto": null
+ },
+ "1575259|Total Corners (1st Half)|Over 4.5": {
+  "partido_id": 1575259,
+  "fecha": "2026-12-19T15:30",
+  "competicion": "Bundesliga",
+  "local": "Bayer Leverkusen",
+  "visitante": "Eintracht Frankfurt",
+  "mercado": "Total Corners (1st Half)",
+  "opcion": "Over 4.5",
+  "tipo": "corners",
+  "texto": "Más de 4,5 córners en la 1ª parte en Bayer Leverkusen–Eintracht Frankfurt",
+  "cuota": 1.75,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.048,
+  "movimiento": null,
+  "ventaja": 0.179,
+  "prob_aprendida": 0.582,
   "acierto": null
  }
 }

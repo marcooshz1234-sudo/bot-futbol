@@ -1,10 +1,10 @@
 # OH Leuven W – Chelsea W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Den Dreef
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 14:55_
+_Actualizadas: 14/12 21:46_
 
 - **1X2:** 1 **41.00**  ·  X **17.00**  ·  2 **1.03**
 - **Ambos marcan:** Sí **3.40**  ·  No **1.30**

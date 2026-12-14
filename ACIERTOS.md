@@ -1,6 +1,6 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 837 · aciertos: 519 (62%) · beneficio a 1 € por pick: -74.22 €
+Picks ya jugados: 838 · aciertos: 520 (62%) · beneficio a 1 € por pick: -73.72 €
 
 ## Por tipo
 
@@ -9,7 +9,7 @@ Picks ya jugados: 837 · aciertos: 519 (62%) · beneficio a 1 € por pick: -74.
 | jugador | 163 | 255 | 64% | -29.92 € |
 | goles | 171 | 268 | 64% | -22.64 € |
 | corners | 42 | 66 | 64% | +3.16 € |
-| resultado | 99 | 166 | 60% | -12.57 € |
+| resultado | 100 | 167 | 60% | -12.07 € |
 | tarjetas | 31 | 54 | 57% | -4.77 € |
 | tiros | 9 | 16 | 56% | -1.46 € |
 | fueras de juego | 3 | 9 | 33% | -4.32 € |
@@ -27,7 +27,7 @@ Picks ya jugados: 837 · aciertos: 519 (62%) · beneficio a 1 € por pick: -74.
 | Goals Over/Under · Over 1.5 | 33 | 42 | 79% |
 | To Win Either Half · Home | 14 | 18 | 78% |
 | Goals Over/Under · Over 2.5 | 15 | 20 | 75% |
-| Double Chance · Home/Draw | 16 | 22 | 73% |
+| Double Chance · Home/Draw | 17 | 23 | 74% |
 | Total - Home · Over 1.5 | 5 | 7 | 71% |
 | Double Chance · Home/Away | 17 | 24 | 71% |
 | Away Corners Over/Under · Over 3.5 | 12 | 17 | 71% |
@@ -64,6 +64,9 @@ Picks ya jugados: 837 · aciertos: 519 (62%) · beneficio a 1 € por pick: -74.
 | Home Team Total Cards · Over 0.5 | 1 | 6 | 17% |
 
 ## Últimos días
+
+### 2026-12-14 · 1/1
+- ✅ Felgueiras 1932 o empate · 1.50 (1-1)
 
 ### 2026-12-13 · 8/14
 - ✅ Amarante hace más de 3,5 córners · 1.73 (0-2)
@@ -142,8 +145,4 @@ Picks ya jugados: 837 · aciertos: 519 (62%) · beneficio a 1 € por pick: -74.
 - ✅ Sabah FA hace más de 2,5 córners · 1.67 (4-2)
 - ✅ Millwall ve más de 1,5 tarjetas · 1.73 (2-2)
 - ❌ QPR ve más de 1,5 tarjetas · 1.50 (0-1)
-
-### 2026-12-07 · 1/2
-- ✅ União de Leiria hace más córners · 1.57 (2-4)
-- ❌ Kike Salas comete 1+ faltas · 1.30 (6-1)
 

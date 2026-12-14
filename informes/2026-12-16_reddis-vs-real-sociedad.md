@@ -1,10 +1,33 @@
 # Reddis – Real Sociedad
 **Copa del Rey** · Round of 32 · 16/12/2026 19:00 (hora España) · Estadi Municipal de Reus
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 21:45_
+
+- **1X2:** 1 **7.00**  ·  X **7.00**  ·  2 **1.28**
+- **Doble oportunidad:** 1X **3.50**  ·  12 **1.10**  ·  X2 **1.10**
+- **Ambos marcan:** Sí **2.10**  ·  No **1.67**
+- **Goles más/menos:**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.53** · menos **2.40**
+    - 3,5: más **2.38** · menos **1.53**
+    - 4,5: más **4.00** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
+- **1X2 descanso:** 1 **10.00**  ·  X **2.75**  ·  2 **1.62**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
+- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
+- **To Win Either Half:** 1 **4.50**  ·  2 **1.14**
+- **To Score In Both Halves By Teams:** 1 **11.00**  ·  2 **1.83**
+- **Win Both Halves:** 1 **51.00**  ·  2 **2.50**
+- **Results/Both Teams Score:** Home/Yes **15.00**  ·  Draw/Yes **9.00**  ·  Away/Yes **3.00**  ·  Home/No **15.00**  ·  Draw/No **19.00**  ·  Away/No **1.91**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **3.60**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **2.75**
 
 ## Estadísticas de equipo
 | | Reddis (total) | Reddis en casa | Real Sociedad (total) | Real Sociedad fuera |

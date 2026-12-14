@@ -1,10 +1,44 @@
 # Arosa – Atletico Madrid
 **Copa del Rey** · Round of 32 · 16/12/2026 21:00 (hora España) · Estadio Municipal da Lomba
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 21:46_
+
+- **1X2:** 1 **11.00**  ·  X **7.50**  ·  2 **1.18**
+- **Doble oportunidad:** 1X **4.50**  ·  12 **1.10**  ·  X2 **1.05**
+- **Ambos marcan:** Sí **2.05**  ·  No **1.70**
+- **Goles más/menos:**
+    - 1,5: más **1.11** · menos **6.50**
+    - 2,5: más **1.44** · menos **2.70**
+    - 3,5: más **1.91** · menos **1.80**
+    - 4,5: más **3.25** · menos **1.33**
+    - 5,5: más **5.50** · menos **1.14**
+    - 6,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.91** · menos **1.80**
+    - 1,5: más **6.00** · menos **1.12**
+- **Goles del visitante:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.25** · menos **3.75**
+    - 2,5: más **1.80** · menos **1.91**
+    - 3,5: más **3.00** · menos **1.36**
+    - 4,5: más **6.00** · menos **1.12**
+    - 5,5: más **13.00** · menos **1.04**
+- **1X2 descanso:** 1 **11.00**  ·  X **3.00**  ·  2 **1.53**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **7.00** · menos **1.10**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **5.50**  ·  2 **1.11**
+- **To Score In Both Halves By Teams:** 1 **11.00**  ·  2 **1.67**
+- **Win Both Halves:** 1 **51.00**  ·  2 **2.20**
+- **Results/Both Teams Score:** Home/Yes **19.00**  ·  Draw/Yes **9.50**  ·  Away/Yes **2.75**  ·  Home/No **19.00**  ·  Draw/No **21.00**  ·  Away/No **1.83**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **3.20**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **3.20**
 
 ## Estadísticas de equipo
 | | Arosa (total) | Arosa en casa | Atletico Madrid (total) | Atletico Madrid fuera |

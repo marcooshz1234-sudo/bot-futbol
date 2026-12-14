@@ -1,59 +1,63 @@
 # Servette Chênois W – Paris FC W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Stade de la Fontenette
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 14:55_
+_Actualizadas: 14/12 21:46_
 
-- **1X2:** 1 **10.00**  ·  X **6.00**  ·  2 **1.20**
-- **Doble oportunidad:** 1X **3.75**  ·  12 **1.08**  ·  X2 **1.03**
-- **Ambos marcan:** Sí **1.80**  ·  No **1.91**
+- **1X2:** 1 **9.00**  ·  X **6.00**  ·  2 **1.27**
+- **Doble oportunidad:** 1X **3.75**  ·  12 **1.11**  ·  X2 **1.04**
+- **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
-    - 1,5: más **1.10** · menos **6.50**
+    - 1,5: más **1.11** · menos **6.00**
     - 2,5: más **1.36** · menos **3.00**
-    - 3,5: más **1.83** · menos **1.83**
-    - 4,5: más **3.00** · menos **1.36**
-    - 5,5: más **4.50** · menos **1.17**
-    - 6,5: más **8.00** · menos **1.06**
+    - 3,5: más **1.91** · menos **1.80**
+    - 4,5: más **3.25** · menos **1.33**
+    - 5,5: más **5.00** · menos **1.14**
+    - 6,5: más **8.50** · menos **1.05**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.17** · menos **4.50**
+    - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **1.83** · menos **1.83**
     - 2,5: más **3.75** · menos **1.25**
-    - 3,5: más **7.50** · menos **1.07**
+    - 3,5: más **8.00** · menos **1.06**
 - **Goles del local:**
-    - 0,5: más **1.73** · menos **2.00**
-    - 1,5: más **4.33** · menos **1.20**
+    - 0,5: más **1.62** · menos **2.20**
+    - 1,5: más **4.00** · menos **1.22**
+    - 2,5: más **9.00** · menos **1.04**
 - **Goles del visitante:**
-    - 0,5: más **1.04** · menos **9.00**
-    - 1,5: más **1.22** · menos **4.00**
-    - 2,5: más **1.73** · menos **2.00**
-    - 3,5: más **2.75** · menos **1.40**
-    - 4,5: más **5.00** · menos **1.14**
-    - 5,5: más **8.50** · menos **1.05**
+    - 0,5: más **1.05** · menos **8.50**
+    - 1,5: más **1.28** · menos **3.50**
+    - 2,5: más **1.83** · menos **1.83**
+    - 3,5: más **3.25** · menos **1.33**
+    - 4,5: más **5.50** · menos **1.12**
+    - 5,5: más **9.00** · menos **1.04**
 - **Córners más/menos:**
-    - 9,5: más **1.78** · menos **2.02**
+    - 9,5: más **1.73** · menos **2.00**
+    - 10: más **2.02** · menos **1.78**
 - **Córners 1X2:** 1 **5.00**  ·  X **11.00**  ·  2 **1.22**
-- **1X2 descanso:** 1 **8.00**  ·  X **3.00**  ·  2 **1.53**
+- **1X2 descanso:** 1 **7.00**  ·  X **2.88**  ·  2 **1.62**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.12** · menos **6.00**
     - 1,5: más **1.62** · menos **2.20**
-    - 2,5: más **2.75** · menos **1.40**
-    - 3,5: más **6.00** · menos **1.12**
-- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
-- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
-- **To Win Either Half:** 1 **4.33**  ·  2 **1.12**
-- **To Score In Both Halves By Teams:** 1 **8.00**  ·  2 **1.67**
-- **Win Both Halves:** 1 **41.00**  ·  2 **2.38**
-- **Results/Both Teams Score:** Home/Yes **17.00**  ·  Draw/Yes **7.50**  ·  Away/Yes **2.50**  ·  Home/No **21.00**  ·  Draw/No **23.00**  ·  Away/No **2.20**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **3.50**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **3.75**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **6.50** · menos **1.11**
+- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **3.75**  ·  2 **1.14**
+- **To Score In Both Halves By Teams:** 1 **7.00**  ·  2 **1.73**
+- **Win Both Halves:** 1 **34.00**  ·  2 **2.62**
+- **Results/Both Teams Score:** Home/Yes **13.00**  ·  Draw/Yes **7.00**  ·  Away/Yes **2.50**  ·  Home/No **19.00**  ·  Draw/No **23.00**  ·  Away/No **2.38**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **4.00**  ·  u/yes 2.5 **12.00**  ·  u/no 2.5 **3.60**
 - **Home Corners Over/Under:**
     - 2,5: más **1.62** · menos **2.20**
 - **Away Corners Over/Under:**
     - 6,5: más **1.83** · menos **1.83**
-- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.95**  ·  Más de 4.5 **1.82**  ·  Menos de 4.5 **1.98**
-- **Anytime Goal Scorer:** Maeline Mendy **1.67**  ·  Mariam Toloba **1.95**  ·  Klaudia Jedlinska **2.10**  ·  Kaja Korosec **3.75**  ·  Clara Mateo **1.57**  ·  Melween N'Dongala **5.50**  ·  Evelyne Viens **1.67**  ·  Laia Balleste **23.00**  ·  Manoly Baquerizo **2.75**  ·  Thea Greboval **5.00**  ·  Sheika Scott **2.75**  ·  Anaele Le Moguedec **2.75**  ·  Aurelie Reynders **1.83**  ·  Celina Hocine **5.00**  ·  Fiona Liaigre **6.00**  ·  Kenza Dufour **3.50**  ·  Oceane Picard **2.25**  ·  Sharlie Yerro **3.50**  ·  Hawa Sangare **1.67**  ·  Benedicte Simon **19.00**  ·  Hillary Diaz **4.50**  ·  Odelia Tae **3.50**  ·  Magdalena Sobal **3.75**  ·  Garance Nein **5.00**  ·  Mickaella Cardia **5.00**  ·  Gloria Marinelli **5.50**  ·  Natasha Andonova **6.00**  ·  Paula Serrano **7.50**  ·  Asun Martinez **8.50**  ·  Paola Hernandez **8.50**  ·  Stefanie de Alem **8.50**  ·  Camila Mingard **10.00**  ·  Elodie Nakkach **12.00**  ·  Laura Strik **10.00**  ·  Daina Bourma **19.00**  ·  Amanda Chaney **23.00**  ·  Emma Petzoldt **23.00**  ·  Noemie Carage **23.00**  ·  Amina Muratovic **26.00**  ·  Chiara Wallin **26.00**  ·  Lea Sergeant-Huet **26.00**  ·  Hajar Said **6.00**  ·  Saki Ishizaka **4.50**  ·  Ghoutia Karchouni **10.00**  ·  Kadidia Traore **1.83**  ·  Meriame Terchoun **5.50**  ·  Joana Marchao **12.00**  ·  Karla Torres **1.73**
-- **Player to Score or Assist:** Maeline Mendy **1.36**  ·  Mariam Toloba **1.50**  ·  Klaudia Jedlinska **1.62**  ·  Kaja Korosec **1.95**  ·  Clara Mateo **1.36**  ·  Melween N'Dongala **3.10**  ·  Evelyne Viens **1.30**  ·  Laia Balleste **15.00**  ·  Manoly Baquerizo **1.95**  ·  Thea Greboval **3.00**  ·  Sheika Scott **1.91**  ·  Anaele Le Moguedec **1.83**  ·  Aurelie Reynders **1.44**  ·  Celina Hocine **3.00**  ·  Fiona Liaigre **3.60**  ·  Kenza Dufour **2.38**  ·  Oceane Picard **1.62**  ·  Sharlie Yerro **2.10**  ·  Hawa Sangare **1.40**  ·  Benedicte Simon **8.00**  ·  Hillary Diaz **2.75**  ·  Odelia Tae **2.10**  ·  Magdalena Sobal **2.88**  ·  Garance Nein **3.50**  ·  Mickaella Cardia **3.50**  ·  Gloria Marinelli **3.50**  ·  Natasha Andonova **3.75**  ·  Paula Serrano **5.00**  ·  Asun Martinez **4.33**  ·  Paola Hernandez **5.50**  ·  Stefanie de Alem **5.00**  ·  Camila Mingard **5.50**  ·  Elodie Nakkach **9.50**  ·  Laura Strik **5.50**  ·  Daina Bourma **7.50**  ·  Amanda Chaney **15.00**  ·  Emma Petzoldt **10.00**  ·  Noemie Carage **15.00**  ·  Amina Muratovic **19.00**  ·  Chiara Wallin **8.00**  ·  Lea Sergeant-Huet **9.50**  ·  Hajar Said **3.00**  ·  Saki Ishizaka **2.50**  ·  Ghoutia Karchouni **4.75**  ·  Kadidia Traore **1.50**  ·  Meriame Terchoun **3.40**  ·  Joana Marchao **5.50**  ·  Karla Torres **1.40**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.82**  ·  Menos de 4.5 **1.98**
+- **Home Player Shots:** Magdalena Sobal - 1 **1.04**  ·  Garance Nein - 1 **1.18**  ·  Mickaella Cardia - 1 **1.18**  ·  Gloria Marinelli - 1 **1.20**  ·  Meriame Terchoun - 1 **1.20**  ·  Natasha Andonova - 1 **1.33**  ·  Paula Serrano - 1 **1.44**  ·  Asun Martinez - 1 **1.57**  ·  Paola Hernandez - 1 **1.57**  ·  Stefanie de Alem - 1 **1.57**  ·  Camila Mingard - 1 **1.80**  ·  Elodie Nakkach - 1 **1.80**  ·  Laura Strik - 1 **1.80**  ·  Amanda Chaney - 1 **2.75**  ·  Amina Muratovic - 1 **3.25**  ·  Benedicte Simon - 1 **2.38**  ·  Chiara Wallin - 1 **3.25**  ·  Daina Bourma - 1 **2.38**  ·  Emma Petzoldt - 1 **2.75**  ·  Joana Marchao - 1 **1.80**  ·  Laia Balleste - 1 **2.75**  ·  Lea Sergeant-Huet - 1 **3.25**  ·  Noemie Carage - 1 **2.75**  ·  Magdalena Sobal - 2 **1.25**  ·  Garance Nein - 2 **1.80**  ·  Mickaella Cardia - 2 **1.80**  ·  Gloria Marinelli - 2 **1.83**  ·  Meriame Terchoun - 2 **1.83**  ·  Natasha Andonova - 2 **2.38**  ·  Paula Serrano - 2 **3.00**  ·  Asun Martinez - 2 **3.50**  ·  Paola Hernandez - 2 **3.50**  ·  Stefanie de Alem - 2 **3.50**  ·  Camila Mingard - 2 **4.33**  ·  Elodie Nakkach - 2 **4.33**  ·  Laura Strik - 2 **4.33**  ·  Magdalena Sobal - 3 **1.73**  ·  Garance Nein - 3 **3.25**  ·  Mickaella Cardia - 3 **3.25**  ·  Gloria Marinelli - 3 **3.50**  ·  Meriame Terchoun - 3 **3.50**  ·  Natasha Andonova - 3 **5.00**  ·  Asun Martinez - 3 **9.00**  ·  Magdalena Sobal - 4 **2.62**  ·  Magdalena Sobal - 5 **4.50**  ·  Paula Serrano - 3 **7.00**  ·  Joana Marchao - 2 **4.33**  ·  Meriame Terchoun - 4 **8.00**  ·  Ghoutia Karchouni - 1 **1.67**  ·  Ghoutia Karchouni - 2 **3.75**  ·  Benedicte Simon - 2 **8.00**  ·  Daina Bourma - 2 **8.00**  ·  Amanda Chaney - 2 **10.00**  ·  Emma Petzoldt - 2 **10.00**  ·  Laia Balleste - 2 **10.00**  ·  Noemie Carage - 2 **10.00**  ·  Amina Muratovic - 2 **13.00**  ·  Chiara Wallin - 2 **13.00**  ·  Lea Sergeant-Huet - 2 **13.00**  ·  Paola Hernandez - 3 **9.00**  ·  Stefanie de Alem - 3 **9.00**  ·  Ghoutia Karchouni - 3 **10.00**  ·  Camila Mingard - 3 **13.00**  ·  Elodie Nakkach - 3 **13.00**  ·  Laura Strik - 3 **13.00**  ·  Benedicte Simon - 3 **21.00**  ·  Daina Bourma - 3 **21.00**  ·  Garance Nein - 4 **6.50**  ·  Mickaella Cardia - 4 **6.50**  ·  Gloria Marinelli - 4 **8.00**  ·  Natasha Andonova - 4 **13.00**  ·  Paula Serrano - 4 **17.00**  ·  Asun Martinez - 4 **21.00**  ·  Paola Hernandez - 4 **21.00**  ·  Stefanie de Alem - 4 **21.00**  ·  Garance Nein - 5 **15.00**  ·  Mickaella Cardia - 5 **15.00**  ·  Meriame Terchoun - 5 **17.00**  ·  Magdalena Sobal - 6 **9.00**  ·  Magdalena Sobal - 7 **17.00**  ·  Natasha Andonova - 5 **21.00**  ·  Joana Marchao - 3 **13.00**  ·  Ghoutia Karchouni - 4 **21.00**  ·  Gloria Marinelli - 5 **17.00**
+- **Away Player Shots:** Klaudia Jedlinska - 1 **1.01**  ·  Sheika Scott - 1 **1.05**  ·  Anaele Le Moguedec - 1 **1.05**  ·  Kenza Dufour - 1 **1.08**  ·  Manoly Baquerizo - 1 **1.05**  ·  Oceane Picard - 1 **1.02**  ·  Kaja Korosec - 1 **1.11**  ·  Odelia Tae - 1 **1.08**  ·  Sharlie Yerro - 1 **1.08**  ·  Hillary Diaz - 1 **1.18**  ·  Celina Hocine - 1 **1.22**  ·  Fiona Liaigre - 1 **1.40**  ·  Melween N'Dongala - 1 **1.33**  ·  Thea Greboval - 1 **1.22**  ·  Maeline Mendy - 2 **1.05**  ·  Hawa Sangare - 2 **1.05**  ·  Clara Mateo - 2 **1.03**  ·  Klaudia Jedlinska - 2 **1.11**  ·  Mariam Toloba - 2 **1.06**  ·  Sheika Scott - 2 **1.25**  ·  Anaele Le Moguedec - 2 **1.25**  ·  Kenza Dufour - 2 **1.40**  ·  Manoly Baquerizo - 2 **1.25**  ·  Oceane Picard - 2 **1.14**  ·  Kaja Korosec - 2 **1.53**  ·  Odelia Tae - 2 **1.40**  ·  Sharlie Yerro - 2 **1.40**  ·  Hillary Diaz - 2 **1.80**  ·  Maeline Mendy - 3 **1.18**  ·  Hawa Sangare - 3 **1.18**  ·  Clara Mateo - 3 **1.14**  ·  Klaudia Jedlinska - 3 **1.36**  ·  Mariam Toloba - 3 **1.20**  ·  Sheika Scott - 3 **1.73**  ·  Maeline Mendy - 4 **1.44**  ·  Hawa Sangare - 4 **1.44**  ·  Clara Mateo - 4 **1.33**  ·  Mariam Toloba - 4 **1.50**  ·  Anaele Le Moguedec - 3 **1.73**  ·  Kenza Dufour - 3 **2.10**  ·  Manoly Baquerizo - 3 **1.73**  ·  Oceane Picard - 3 **1.44**  ·  Fiona Liaigre - 2 **2.62**  ·  Melween N'Dongala - 2 **2.38**  ·  Odelia Tae - 3 **2.10**  ·  Sharlie Yerro - 3 **2.10**  ·  Klaudia Jedlinska - 4 **1.83**  ·  Clara Mateo - 5 **1.73**  ·  Celina Hocine - 2 **1.83**  ·  Thea Greboval - 2 **1.83**  ·  Hawa Sangare - 5 **2.00**  ·  Hillary Diaz - 3 **3.25**  ·  Karla Torres - 1 **1.01**  ·  Aurelie Reynders - 1 **1.01**  ·  Kadidia Traore - 1 **1.01**  ·  Saki Ishizaka - 1 **1.18**  ·  Evelyne Viens - 2 **1.05**  ·  Karla Torres - 2 **1.07**  ·  Aurelie Reynders - 2 **1.10**  ·  Kadidia Traore - 2 **1.10**  ·  Saki Ishizaka - 2 **1.80**  ·  Evelyne Viens - 3 **1.18**  ·  Karla Torres - 3 **1.25**  ·  Aurelie Reynders - 3 **1.33**  ·  Kadidia Traore - 3 **1.33**  ·  Kaja Korosec - 3 **2.50**  ·  Saki Ishizaka - 3 **3.25**  ·  Celina Hocine - 3 **3.50**  ·  Fiona Liaigre - 3 **6.00**  ·  Melween N'Dongala - 3 **5.00**  ·  Thea Greboval - 3 **3.50**  ·  Evelyne Viens - 4 **1.44**  ·  Karla Torres - 4 **1.62**  ·  Aurelie Reynders - 4 **1.80**  ·  Kadidia Traore - 4 **1.80**  ·  Sheika Scott - 4 **2.75**  ·  Anaele Le Moguedec - 4 **2.75**  ·  Kenza Dufour - 4 **3.75**  ·  Manoly Baquerizo - 4 **2.75**  ·  Oceane Picard - 4 **2.00**  ·  Odelia Tae - 4 **3.75**  ·  Sharlie Yerro - 4 **3.75**  ·  Kaja Korosec - 4 **4.50**  ·  Maeline Mendy - 5 **2.00**  ·  Evelyne Viens - 5 **2.00**  ·  Karla Torres - 5 **2.20**  ·  Mariam Toloba - 5 **2.10**  ·  Aurelie Reynders - 5 **2.62**  ·  Kadidia Traore - 5 **2.62**  ·  Klaudia Jedlinska - 5 **2.75**  ·  Sheika Scott - 5 **5.00**  ·  Clara Mateo - 6 **2.50**  ·  Maeline Mendy - 6 **3.00**  ·  Evelyne Viens - 6 **3.00**  ·  Hawa Sangare - 6 **3.00**  ·  Karla Torres - 6 **3.50**  ·  Mariam Toloba - 6 **3.25**  ·  Aurelie Reynders - 6 **4.00**  ·  Kadidia Traore - 6 **4.00**  ·  Klaudia Jedlinska - 6 **4.50**  ·  Clara Mateo - 7 **3.75**  ·  Maeline Mendy - 7 **4.50**  ·  Evelyne Viens - 7 **4.50**  ·  Hawa Sangare - 7 **4.50**  ·  Evelyne Viens - 8 **8.00**  ·  Hillary Diaz - 4 **6.50**  ·  Saki Ishizaka - 4 **6.50**  ·  Fiona Liaigre - 4 **15.00**  ·  Melween N'Dongala - 4 **13.00**  ·  Anaele Le Moguedec - 5 **5.00**  ·  Kenza Dufour - 5 **7.00**  ·  Manoly Baquerizo - 5 **5.00**  ·  Oceane Picard - 5 **3.25**  ·  Odelia Tae - 5 **7.00**  ·  Sharlie Yerro - 5 **7.00**  ·  Kaja Korosec - 5 **10.00**  ·  Hillary Diaz - 5 **15.00**  ·  Sheika Scott - 6 **9.00**  ·  Anaele Le Moguedec - 6 **9.00**  ·  Kenza Dufour - 6 **15.00**  ·  Manoly Baquerizo - 6 **9.00**  ·  Oceane Picard - 6 **5.50**  ·  Karla Torres - 7 **5.50**  ·  Mariam Toloba - 7 **5.00**  ·  Aurelie Reynders - 7 **7.00**  ·  Kadidia Traore - 7 **7.00**  ·  Klaudia Jedlinska - 7 **8.00**  ·  Sheika Scott - 7 **17.00**  ·  Clara Mateo - 8 **6.00**  ·  Hawa Sangare - 8 **8.00**  ·  Maeline Mendy - 8 **8.00**  ·  Karla Torres - 8 **10.00**  ·  Mariam Toloba - 8 **9.00**  ·  Aurelie Reynders - 8 **13.00**  ·  Kadidia Traore - 8 **13.00**  ·  Clara Mateo - 9 **10.00**  ·  Evelyne Viens - 9 **13.00**  ·  Hawa Sangare - 9 **13.00**  ·  Maeline Mendy - 9 **13.00**  ·  Hajar Said - 1 **1.40**  ·  Hajar Said - 2 **2.62**  ·  Hajar Said - 3 **6.00**  ·  Hajar Said - 4 **15.00**  ·  Odelia Tae - 6 **15.00**  ·  Sharlie Yerro - 6 **15.00**  ·  Karla Torres - 9 **17.00**  ·  Maeline Mendy - 10 **21.00**  ·  Clara Mateo - 10 **17.00**  ·  Saki Ishizaka - 5 **15.00**  ·  Anaele Le Moguedec - 7 **17.00**  ·  Kenza Dufour - 7 **21.00**  ·  Manoly Baquerizo - 7 **17.00**  ·  Klaudia Jedlinska - 8 **15.00**  ·  Mariam Toloba - 9 **15.00**  ·  Celina Hocine - 4 **8.00**  ·  Thea Greboval - 4 **8.00**  ·  Kaja Korosec - 6 **19.00**  ·  Aurelie Reynders - 9 **21.00**  ·  Kadidia Traore - 9 **21.00**  ·  Evelyne Viens - 10 **21.00**  ·  Hawa Sangare - 10 **21.00**  ·  Celina Hocine - 5 **17.00**  ·  Thea Greboval - 5 **17.00**  ·  Melween N'Dongala - 5 **21.00**  ·  Oceane Picard - 7 **10.00**  ·  Odelia Tae - 7 **21.00**  ·  Sharlie Yerro - 7 **21.00**  ·  Oceane Picard - 8 **17.00**  ·  Klaudia Jedlinska - 9 **21.00**  ·  Mariam Toloba - 10 **21.00**  ·  Clara Mateo - 11 **21.00**
+- **Anytime Goal Scorer:** Maeline Mendy **1.67**  ·  Mariam Toloba **2.00**  ·  Klaudia Jedlinska **2.10**  ·  Kaja Korosec **4.00**  ·  Clara Mateo **1.67**  ·  Melween N'Dongala **6.00**  ·  Evelyne Viens **1.67**  ·  Laia Balleste **19.00**  ·  Manoly Baquerizo **2.88**  ·  Thea Greboval **5.00**  ·  Sheika Scott **2.88**  ·  Anaele Le Moguedec **2.88**  ·  Aurelie Reynders **2.00**  ·  Celina Hocine **5.00**  ·  Fiona Liaigre **6.50**  ·  Kenza Dufour **3.50**  ·  Oceane Picard **2.25**  ·  Sharlie Yerro **3.50**  ·  Hawa Sangare **1.67**  ·  Benedicte Simon **15.00**  ·  Hillary Diaz **4.75**  ·  Odelia Tae **3.50**  ·  Magdalena Sobal **3.50**  ·  Garance Nein **4.75**  ·  Mickaella Cardia **4.75**  ·  Gloria Marinelli **5.00**  ·  Natasha Andonova **6.00**  ·  Paula Serrano **7.00**  ·  Asun Martinez **8.00**  ·  Paola Hernandez **8.00**  ·  Stefanie de Alem **8.00**  ·  Camila Mingard **10.00**  ·  Elodie Nakkach **10.00**  ·  Laura Strik **10.00**  ·  Daina Bourma **15.00**  ·  Amanda Chaney **19.00**  ·  Emma Petzoldt **19.00**  ·  Noemie Carage **19.00**  ·  Amina Muratovic **23.00**  ·  Chiara Wallin **23.00**  ·  Lea Sergeant-Huet **23.00**  ·  Hajar Said **6.50**  ·  Saki Ishizaka **4.75**  ·  Ghoutia Karchouni **8.50**  ·  Kadidia Traore **2.00**  ·  Meriame Terchoun **5.00**  ·  Joana Marchao **10.00**  ·  Karla Torres **1.80**
+- **Player to Score or Assist:** Maeline Mendy **1.40**  ·  Mariam Toloba **1.53**  ·  Klaudia Jedlinska **1.62**  ·  Kaja Korosec **2.05**  ·  Clara Mateo **1.40**  ·  Melween N'Dongala **3.25**  ·  Evelyne Viens **1.33**  ·  Laia Balleste **12.00**  ·  Manoly Baquerizo **2.00**  ·  Thea Greboval **3.10**  ·  Sheika Scott **1.95**  ·  Anaele Le Moguedec **1.91**  ·  Aurelie Reynders **1.53**  ·  Celina Hocine **3.10**  ·  Fiona Liaigre **3.75**  ·  Kenza Dufour **2.40**  ·  Oceane Picard **1.67**  ·  Sharlie Yerro **2.20**  ·  Hawa Sangare **1.40**  ·  Benedicte Simon **7.00**  ·  Hillary Diaz **2.88**  ·  Odelia Tae **2.20**  ·  Magdalena Sobal **2.62**  ·  Garance Nein **3.20**  ·  Mickaella Cardia **3.20**  ·  Gloria Marinelli **3.20**  ·  Natasha Andonova **3.50**  ·  Paula Serrano **4.50**  ·  Asun Martinez **3.75**  ·  Paola Hernandez **5.00**  ·  Stefanie de Alem **4.75**  ·  Camila Mingard **5.50**  ·  Elodie Nakkach **8.00**  ·  Laura Strik **5.00**  ·  Daina Bourma **6.50**  ·  Amanda Chaney **12.00**  ·  Emma Petzoldt **9.00**  ·  Noemie Carage **12.00**  ·  Amina Muratovic **15.00**  ·  Chiara Wallin **7.00**  ·  Lea Sergeant-Huet **8.50**  ·  Hajar Said **3.10**  ·  Saki Ishizaka **2.50**  ·  Ghoutia Karchouni **4.33**  ·  Kadidia Traore **1.62**  ·  Meriame Terchoun **3.20**  ·  Joana Marchao **4.75**  ·  Karla Torres **1.44**
 
 ## Estadísticas de equipo
 | | Servette Chênois W (total) | Servette Chênois W en casa | Paris FC W (total) | Paris FC W fuera |

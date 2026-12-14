@@ -1,10 +1,10 @@
 # Ajax – Getafe
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Johan Cruijff Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 14:56_
+_Actualizadas: 14/12 21:46_
 
 - **1X2:** 1 **1.55**  ·  X **4.20**  ·  2 **5.00**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.22**  ·  X2 **2.38**

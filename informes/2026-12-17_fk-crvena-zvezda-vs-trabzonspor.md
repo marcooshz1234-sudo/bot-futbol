@@ -1,10 +1,10 @@
 # FK Crvena Zvezda – Trabzonspor
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Stadion Rajko Mit
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 14:56_
+_Actualizadas: 14/12 21:46_
 
 - **1X2:** 1 **2.20**  ·  X **3.30**  ·  2 **3.00**
 - **Doble oportunidad:** 1X **1.36**  ·  12 **1.33**  ·  X2 **1.67**

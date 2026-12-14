@@ -1,10 +1,10 @@
 # Genoa – Udinese
 **Serie A** · Regular Season - 16 · 20/12/2026 18:00 (hora España) · Stadio Luigi Ferraris
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Actualizadas: 13/12 21:01_
+_Actualizadas: 14/12 21:48_
 
 - **1X2:** 1 **2.15**  ·  X **3.20**  ·  2 **3.40**
 - **Doble oportunidad:** 1X **1.30**  ·  12 **1.36**  ·  X2 **1.67**
@@ -29,6 +29,8 @@ _Actualizadas: 13/12 21:01_
     - 2,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
     - 8,5: más **1.73** · menos **2.00**
+    - 9: más **2.00** · menos **1.80**
+- **Córners 1X2:** 1 **1.80**  ·  X **7.50**  ·  2 **2.38**
 - **1X2 descanso:** 1 **2.88**  ·  X **2.05**  ·  2 **4.00**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.28** · menos **3.50**
@@ -45,6 +47,7 @@ _Actualizadas: 13/12 21:01_
     - 4,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**
     - 3,5: más **1.67** · menos **2.10**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.88**  ·  Menos de 4 **1.92**
 - **Away Player Shots On Target Total:** Jesper Karlstrom **81.00**  ·  Leo Ostigard **13.00**  ·  Mikael Egill Ellertsson **41.00**  ·  Mario Mitaj **34.00**  ·  Sebastian Otoa **15.00**  ·  Hamed Traore **51.00**  ·  Giorgi Chakvetadze **51.00**  ·  Milutin Osmajic **15.00**  ·  Juan David Arizala **51.00**  ·  Jakub Piotrowski **11.00**  ·  Robinho Junior **41.00**  ·  Alexsandro Amorim **51.00**  ·  Giulio Vinciati **23.00**  ·  Vakoun Bayo **21.00**  ·  Cody Drameh **41.00**  ·  Elias Havel **17.00**  ·  Mergim Vojvoda **51.00**  ·  Nicolo Bertola **15.00**  ·  Unai Gomez **41.00**  ·  Lennon Miller **81.00**  ·  Nicolo Zaniolo **11.00**  ·  Johan Vasquez **17.00**  ·  Samuel Wiafe **21.00**  ·  Mamedi Doucoure **26.00**  ·  Gael Lafont **41.00**  ·  Lazar Jovanovic **15.00**  ·  Lukas Klisys **26.00**  ·  David Puczka **51.00**  ·  Franz-Ethan Meichtry **41.00**  ·  Marcelo Vaz **51.00**  ·  Vitinha Oliveira **11.00**  ·  David Alaba **151.00**  ·  Stephan El Shaarawy **41.00**  ·  Tommaso Baldanzi **34.00**  ·  Djibril Sow **17.00**  ·  Alessandro Marcandalli **19.00**  ·  Alessandro Zanoli **81.00**  ·  Morten Frendrup **51.00**  ·  Stefano Sabelli **101.00**  ·  Junior Messias **17.00**  ·  Christian Kabasele **17.00**  ·  Enzo Ebosse **23.00**  ·  Hassane Kamara **101.00**  ·  James Abankwah **29.00**  ·  Jurgen Ekkelenkamp **29.00**  ·  Keinan Davis **13.00**  ·  Kingsley Ehizibue **67.00**  ·  Matteo Palma **23.00**  ·  Oier Zarraga **51.00**  ·  Sandi Lovric **51.00**  ·  Oumar Solet **17.00**  ·  Lorenzo Venturino **34.00**
 - **Home Player Shots:** Cody Drameh - 1 **1.67**  ·  Cody Drameh - 2 **3.75**  ·  Cody Drameh - 3 **11.00**  ·  Robinho Junior - 1 **1.20**  ·  Robinho Junior - 2 **1.83**  ·  Robinho Junior - 3 **3.75**  ·  Robinho Junior - 4 **8.00**  ·  Milutin Osmajic - 1 **1.05**  ·  Elias Havel - 1 **1.07**  ·  Tommaso Baldanzi - 1 **1.05**  ·  Junior Messias - 1 **1.04**  ·  Mikael Egill Ellertsson - 1 **1.14**  ·  Hamed Traore - 1 **1.12**  ·  Alexsandro Amorim - 1 **1.36**  ·  Franz-Ethan Meichtry - 1 **1.20**  ·  Leo Ostigard - 1 **1.33**  ·  Lorenzo Venturino - 1 **1.25**  ·  Samuel Wiafe - 1 **1.25**  ·  Djibril Sow - 1 **1.40**  ·  David Puczka - 1 **1.62**  ·  Morten Frendrup - 1 **1.57**  ·  Johan Vasquez - 1 **1.62**  ·  Sebastian Otoa - 1 **1.83**  ·  Stefano Sabelli - 1 **1.83**  ·  Alessandro Marcandalli - 1 **2.25**  ·  Mamedi Doucoure - 1 **2.00**  ·  Mario Mitaj - 1 **2.00**  ·  Marcelo Vaz - 1 **1.83**  ·  Milutin Osmajic - 2 **1.28**  ·  Elias Havel - 2 **1.36**  ·  Tommaso Baldanzi - 2 **1.25**  ·  Junior Messias - 2 **1.22**  ·  Mikael Egill Ellertsson - 2 **1.67**  ·  Hamed Traore - 2 **1.57**  ·  Alexsandro Amorim - 2 **2.50**  ·  Franz-Ethan Meichtry - 2 **1.83**  ·  Leo Ostigard - 2 **2.38**  ·  Lorenzo Venturino - 2 **2.10**  ·  Samuel Wiafe - 2 **2.10**  ·  Djibril Sow - 2 **2.62**  ·  David Puczka - 2 **3.75**  ·  Morten Frendrup - 2 **3.50**  ·  Johan Vasquez - 2 **3.75**  ·  Sebastian Otoa - 2 **5.00**  ·  Stefano Sabelli - 2 **5.00**  ·  Alessandro Marcandalli - 2 **8.00**  ·  Mamedi Doucoure - 2 **5.50**  ·  Mario Mitaj - 2 **6.00**  ·  Marcelo Vaz - 2 **5.00**  ·  Milutin Osmajic - 3 **1.83**  ·  Elias Havel - 3 **2.00**  ·  Tommaso Baldanzi - 3 **1.80**  ·  Junior Messias - 3 **1.67**  ·  Mikael Egill Ellertsson - 3 **2.75**  ·  Hamed Traore - 3 **2.62**  ·  Alexsandro Amorim - 3 **6.00**  ·  Franz-Ethan Meichtry - 3 **3.75**  ·  Leo Ostigard - 3 **5.50**  ·  Lorenzo Venturino - 3 **4.33**  ·  Samuel Wiafe - 3 **4.33**  ·  Djibril Sow - 3 **6.50**  ·  David Puczka - 3 **11.00**  ·  Morten Frendrup - 3 **10.00**  ·  Johan Vasquez - 3 **10.00**  ·  Sebastian Otoa - 3 **15.00**  ·  Stefano Sabelli - 3 **15.00**  ·  Mamedi Doucoure - 3 **17.00**  ·  Milutin Osmajic - 4 **3.00**  ·  Elias Havel - 4 **3.50**  ·  Tommaso Baldanzi - 4 **2.75**  ·  Junior Messias - 4 **2.62**  ·  Mikael Egill Ellertsson - 4 **6.00**  ·  Hamed Traore - 4 **5.00**  ·  Alexsandro Amorim - 4 **15.00**  ·  Franz-Ethan Meichtry - 4 **8.00**  ·  Leo Ostigard - 4 **13.00**  ·  Lorenzo Venturino - 4 **10.00**  ·  Samuel Wiafe - 4 **10.00**  ·  Milutin Osmajic - 5 **5.50**  ·  Elias Havel - 5 **7.00**  ·  Tommaso Baldanzi - 5 **5.50**  ·  Junior Messias - 5 **4.50**  ·  Mikael Egill Ellertsson - 5 **13.00**  ·  Milutin Osmajic - 6 **11.00**  ·  Elias Havel - 6 **15.00**  ·  Tommaso Baldanzi - 6 **10.00**  ·  Hamed Traore - 5 **11.00**  ·  Junior Messias - 6 **9.00**  ·  Cody Drameh - 4 **21.00**  ·  Marcelo Vaz - 3 **15.00**  ·  Alessandro Marcandalli - 3 **21.00**  ·  Djibril Sow - 4 **17.00**  ·  Morten Frendrup - 4 **21.00**  ·  Johan Vasquez - 4 **21.00**  ·  Lorenzo Venturino - 5 **21.00**  ·  Mario Mitaj - 3 **19.00**  ·  Robinho Junior - 5 **19.00**  ·  David Puczka - 4 **21.00**  ·  Samuel Wiafe - 5 **21.00**  ·  Franz-Ethan Meichtry - 5 **19.00**  ·  Stephan El Shaarawy - 1 **1.14**  ·  Kingsley Ehizibue - 1 **1.73**  ·  Stephan El Shaarawy - 2 **1.62**  ·  Kingsley Ehizibue - 2 **4.33**  ·  Stephan El Shaarawy - 3 **2.75**  ·  Kingsley Ehizibue - 3 **13.00**  ·  Stephan El Shaarawy - 4 **5.50**  ·  Stephan El Shaarawy - 5 **13.00**  ·  Mikael Egill Ellertsson - 6 **21.00**  ·  Hamed Traore - 6 **21.00**  ·  Stephan El Shaarawy - 6 **21.00**  ·  Milutin Osmajic - 7 **21.00**  ·  Junior Messias - 7 **17.00**  ·  Tommaso Baldanzi - 7 **19.00**  ·  Elias Havel - 7 **21.00**  ·  Gael Lafont - 1 **1.44**  ·  Lukas Klisys - 1 **2.00**  ·  Gael Lafont - 2 **3.00**  ·  Lukas Klisys - 2 **5.50**  ·  Gael Lafont - 3 **7.00**  ·  Lukas Klisys - 3 **17.00**  ·  Gael Lafont - 4 **19.00**  ·  Vitinha Oliveira - 1 **1.05**  ·  Vitinha Oliveira - 2 **1.28**  ·  Vitinha Oliveira - 3 **1.80**  ·  Vitinha Oliveira - 4 **3.00**  ·  Vitinha Oliveira - 5 **5.50**  ·  Vitinha Oliveira - 6 **11.00**  ·  Vitinha Oliveira - 7 **21.00**
 - **Away Player Shots:** Lazar Jovanovic - 1 **1.40**  ·  Lazar Jovanovic - 2 **2.62**  ·  Lazar Jovanovic - 3 **6.50**  ·  Lazar Jovanovic - 4 **17.00**  ·  Keinan Davis - 1 **1.04**  ·  Nicolo Zaniolo - 1 **1.02**  ·  Vakoun Bayo - 1 **1.05**  ·  Giulio Vinciati - 1 **1.11**  ·  Jakub Piotrowski - 1 **1.10**  ·  Giorgi Chakvetadze - 1 **1.22**  ·  Sandi Lovric - 1 **1.28**  ·  Jurgen Ekkelenkamp - 1 **1.14**  ·  Lennon Miller - 1 **1.62**  ·  Unai Gomez - 1 **1.17**  ·  Alessandro Zanoli - 1 **1.62**  ·  Mergim Vojvoda - 1 **1.44**  ·  Nicolo Bertola - 1 **1.53**  ·  Oier Zarraga - 1 **1.50**  ·  Oumar Solet - 1 **1.67**  ·  Hassane Kamara - 1 **1.73**  ·  Jesper Karlstrom - 1 **1.62**  ·  Juan David Arizala - 1 **1.73**  ·  Enzo Ebosse - 1 **2.20**  ·  Matteo Palma - 1 **2.25**  ·  James Abankwah - 1 **3.00**  ·  Keinan Davis - 2 **1.22**  ·  Nicolo Zaniolo - 2 **1.17**  ·  Vakoun Bayo - 2 **1.25**  ·  Giulio Vinciati - 2 **1.53**  ·  Jakub Piotrowski - 2 **1.44**  ·  Giorgi Chakvetadze - 2 **1.91**  ·  Sandi Lovric - 2 **2.20**  ·  Jurgen Ekkelenkamp - 2 **1.62**  ·  Lennon Miller - 2 **3.75**  ·  Unai Gomez - 2 **1.80**  ·  Alessandro Zanoli - 2 **3.75**  ·  Mergim Vojvoda - 2 **3.00**  ·  Nicolo Bertola - 2 **3.40**  ·  Oier Zarraga - 2 **3.25**  ·  Oumar Solet - 2 **3.75**  ·  Hassane Kamara - 2 **4.33**  ·  Jesper Karlstrom - 2 **3.75**  ·  Juan David Arizala - 2 **4.33**  ·  Enzo Ebosse - 2 **7.00**  ·  Matteo Palma - 2 **8.00**  ·  James Abankwah - 2 **11.00**  ·  Keinan Davis - 3 **1.67**  ·  Nicolo Zaniolo - 3 **1.50**  ·  Vakoun Bayo - 3 **1.80**  ·  Giulio Vinciati - 3 **2.50**  ·  Jakub Piotrowski - 3 **2.38**  ·  Giorgi Chakvetadze - 3 **3.75**  ·  Sandi Lovric - 3 **4.50**  ·  Jurgen Ekkelenkamp - 3 **2.75**  ·  Lennon Miller - 3 **11.00**  ·  Unai Gomez - 3 **3.40**  ·  Alessandro Zanoli - 3 **10.00**  ·  Mergim Vojvoda - 3 **7.00**  ·  Nicolo Bertola - 3 **9.00**  ·  Oier Zarraga - 3 **8.00**  ·  Oumar Solet - 3 **11.00**  ·  Hassane Kamara - 3 **13.00**  ·  Jesper Karlstrom - 3 **10.00**  ·  Juan David Arizala - 3 **13.00**  ·  Enzo Ebosse - 3 **21.00**  ·  Matteo Palma - 3 **21.00**  ·  Keinan Davis - 4 **2.50**  ·  Nicolo Zaniolo - 4 **2.10**  ·  Vakoun Bayo - 4 **2.75**  ·  Giulio Vinciati - 4 **4.50**  ·  Jakub Piotrowski - 4 **4.33**  ·  Giorgi Chakvetadze - 4 **9.00**  ·  Sandi Lovric - 4 **11.00**  ·  Jurgen Ekkelenkamp - 4 **5.50**  ·  Lennon Miller - 4 **21.00**  ·  Unai Gomez - 4 **7.00**  ·  Alessandro Zanoli - 4 **21.00**  ·  Mergim Vojvoda - 4 **19.00**  ·  Nicolo Bertola - 4 **21.00**  ·  Oier Zarraga - 4 **21.00**  ·  Oumar Solet - 4 **21.00**  ·  Jesper Karlstrom - 4 **21.00**  ·  Keinan Davis - 5 **4.33**  ·  Nicolo Zaniolo - 5 **3.50**  ·  Vakoun Bayo - 5 **5.00**  ·  Giulio Vinciati - 5 **10.00**  ·  Jakub Piotrowski - 5 **9.00**  ·  Giorgi Chakvetadze - 5 **19.00**  ·  Sandi Lovric - 5 **21.00**  ·  Jurgen Ekkelenkamp - 5 **13.00**  ·  Unai Gomez - 5 **15.00**  ·  Keinan Davis - 6 **8.00**  ·  Nicolo Zaniolo - 6 **6.00**  ·  Vakoun Bayo - 6 **10.00**  ·  Giulio Vinciati - 6 **21.00**  ·  Jakub Piotrowski - 6 **19.00**  ·  Keinan Davis - 7 **17.00**  ·  Nicolo Zaniolo - 7 **11.00**  ·  Vakoun Bayo - 7 **19.00**  ·  Nicolo Zaniolo - 8 **21.00**  ·  Christian Kabasele - 1 **1.67**  ·  Christian Kabasele - 2 **3.75**  ·  Christian Kabasele - 3 **11.00**  ·  Christian Kabasele - 4 **21.00**  ·  Jurgen Ekkelenkamp - 6 **21.00**  ·  David Alaba - 1 **2.50**  ·  David Alaba - 2 **9.00**
@@ -54,40 +57,40 @@ _Actualizadas: 13/12 21:01_
 ## Estadísticas de equipo
 | | Genoa (total) | Genoa en casa | Udinese (total) | Udinese fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 10 | 17 | 7 |
-| Forma (últimos 5) | EDDVD | EDVVV | DDVED | DEDED |
-| Balance | 7V 2E 8D | 5V 2E 3D | 4V 3E 10D | 1V 2E 4D |
-| Goles a favor / partido | 1,18 | 1,50 | 1,12 | 1,29 |
-| Goles en contra / partido | 1,41 | 1,30 | 2,00 | 2,29 |
-| Goles a favor 1ª parte | 0,76 | 0,90 | 0,65 | 0,86 |
-| Goles a favor 2ª parte | 0,41 | 0,60 | 0,47 | 0,43 |
-| Goles en contra 1ª parte | 0,88 | 0,80 | 0,94 | 0,86 |
-| Goles en contra 2ª parte | 0,53 | 0,50 | 1,06 | 1,43 |
-| Más de 1,5 goles | 76% | 80% | 76% | 86% |
-| Más de 2,5 goles | 47% | 50% | 59% | 71% |
-| Más de 3,5 goles | 24% | 30% | 29% | 43% |
-| Ambos marcan | 47% | 60% | 59% | 71% |
-| Portería a cero | 24% | 30% | 18% | 14% |
-| Se queda sin marcar | 29% | 10% | 29% | 29% |
+| Partidos analizados | 18 | 10 | 17 | 7 |
+| Forma (últimos 5) | DEDDV | EDVVV | DDVED | DEDED |
+| Balance | 7V 2E 9D | 5V 2E 3D | 4V 3E 10D | 1V 2E 4D |
+| Goles a favor / partido | 1,11 | 1,50 | 1,12 | 1,29 |
+| Goles en contra / partido | 1,50 | 1,30 | 2,00 | 2,29 |
+| Goles a favor 1ª parte | 0,72 | 0,90 | 0,65 | 0,86 |
+| Goles a favor 2ª parte | 0,39 | 0,60 | 0,47 | 0,43 |
+| Goles en contra 1ª parte | 0,89 | 0,80 | 0,94 | 0,86 |
+| Goles en contra 2ª parte | 0,61 | 0,50 | 1,06 | 1,43 |
+| Más de 1,5 goles | 78% | 80% | 76% | 86% |
+| Más de 2,5 goles | 50% | 50% | 59% | 71% |
+| Más de 3,5 goles | 22% | 30% | 29% | 43% |
+| Ambos marcan | 44% | 60% | 59% | 71% |
+| Portería a cero | 22% | 30% | 18% | 14% |
+| Se queda sin marcar | 33% | 10% | 29% | 29% |
 | xG a favor | 1,05 | 1,04 | 1,16 | 1,06 |
-| xG en contra | 1,44 | 1,31 | 1,99 | 1,90 |
-| Tiros / partido | 13,2 | 15,0 | 13,8 | 11,6 |
-| Tiros a puerta / partido | 3,8 | 4,3 | 4,2 | 3,4 |
-| Tiros recibidos | 14,7 | 14,3 | 14,7 | 15,9 |
-| Tiros a puerta recibidos | 4,1 | 4,1 | 5,6 | 5,3 |
+| xG en contra | 1,53 | 1,31 | 1,99 | 1,90 |
+| Tiros / partido | 13,1 | 15,0 | 13,8 | 11,6 |
+| Tiros a puerta / partido | 3,7 | 4,3 | 4,2 | 3,4 |
+| Tiros recibidos | 15,0 | 14,3 | 14,7 | 15,9 |
+| Tiros a puerta recibidos | 4,3 | 4,1 | 5,6 | 5,3 |
 | Posesión media % | 43 | 43 | 49 | 51 |
-| Córners a favor | 4,8 | 5,5 | 4,3 | 3,4 |
-| Córners en contra | 4,6 | 4,8 | 5,3 | 5,9 |
-| Córners a favor 1ª parte | 2,4 | 2,7 | 1,9 | 1,7 |
-| Córners a favor 2ª parte | 2,5 | 2,8 | 2,4 | 1,7 |
-| Córners totales del partido | 9,5 | 10,3 | 9,6 | 9,3 |
-| Córners totales 1ª parte | 4,4 | 4,6 | 4,1 | 4,1 |
+| Córners a favor | 4,7 | 5,5 | 4,3 | 3,4 |
+| Córners en contra | 4,7 | 4,8 | 5,3 | 5,9 |
+| Córners a favor 1ª parte | 2,3 | 2,7 | 1,9 | 1,7 |
+| Córners a favor 2ª parte | 2,4 | 2,8 | 2,4 | 1,7 |
+| Córners totales del partido | 9,4 | 10,3 | 9,6 | 9,3 |
+| Córners totales 1ª parte | 4,3 | 4,6 | 4,1 | 4,1 |
 | Córners totales 2ª parte | 5,1 | 5,7 | 5,5 | 5,1 |
-| Más de 8,5 córners | 59% | 70% | 71% | 71% |
-| Más de 9,5 córners | 41% | 60% | 59% | 57% |
-| Más de 10,5 córners | 29% | 40% | 35% | 29% |
+| Más de 8,5 córners | 56% | 70% | 71% | 71% |
+| Más de 9,5 córners | 39% | 60% | 59% | 57% |
+| Más de 10,5 córners | 28% | 40% | 35% | 29% |
 | Faltas cometidas | 9,9 | 10,5 | 11,1 | 9,6 |
-| Faltas recibidas | 11,1 | 9,7 | 10,6 | 10,0 |
+| Faltas recibidas | 11,0 | 9,7 | 10,6 | 10,0 |
 | Amarillas propias | 1,6 | 1,7 | 1,7 | 1,3 |
 | Amarillas del rival | 1,6 | 1,6 | 0,9 | 0,7 |
 | Rojas / partido | 0,06 | 0,10 | 0,00 | 0,00 |
@@ -96,11 +99,11 @@ _Actualizadas: 13/12 21:01_
 | Tramo | Goles Genoa | Recibe Genoa | Tarjetas Genoa | Goles Udinese | Recibe Udinese | Tarjetas Udinese |
 |---|---|---|---|---|---|---|
 | 1-15' | 4 | 3 | 4 | 2 | 6 | 5 |
-| 16-30' | 5 | 6 | 0 | 2 | 2 | 5 |
-| 31-45' | 4 | 6 | 2 | 7 | 8 | 8 |
-| 46-60' | 1 | 2 | 5 | 4 | 5 | 3 |
+| 16-30' | 5 | 7 | 0 | 2 | 2 | 5 |
+| 31-45' | 4 | 6 | 3 | 7 | 8 | 8 |
+| 46-60' | 1 | 3 | 5 | 4 | 5 | 3 |
 | 61-75' | 3 | 2 | 7 | 2 | 6 | 2 |
-| 76-90' | 3 | 5 | 11 | 2 | 7 | 8 |
+| 76-90' | 3 | 6 | 11 | 2 | 7 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -118,34 +121,34 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Genoa
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | Serie A | Atalanta 3-0 Genoa | fuera | 3-5 | 12 (3) - 20 (8) | 1-1 |
 | 2026-12-06 | Serie A | Genoa 2-2 Torino | casa | 5-2 | 12 (3) - 15 (4) | 1-3 |
 | 2026-12-01 | Coppa Italia | Inter 1-0 Genoa | fuera | 4-5 | 10 (3) - 14 (2) | 1-1 |
 | 2026-11-28 | Serie A | Inter 4-0 Genoa | fuera | 7-4 | 11 (3) - 15 (4) | 1-2 |
 | 2026-11-22 | Serie A | Sassuolo 0-2 Genoa | fuera | 3-5 | 11 (5) - 25 (7) | 0-1 |
 | 2026-11-08 | Serie A | Genoa 1-2 AC Milan | casa | 3-0 | 17 (5) - 6 (2) | 2-4 |
-| 2026-11-01 | Serie A | Lecce 1-2 Genoa | fuera | 3-6 | 13 (3) - 18 (7) | 1-2 |
 
 ## Jugadores de Genoa
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| A. Marcandalli | D | 17 | 1357 | 1 | 0 | 6 | 0,4 | 1 | 0,1 | 13 | 7 | 0,4 | 3 | 0 |
-| J. Bijlow | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| J. Vásquez | D | 16 | 1341 | 2 | 0 | 14 | 0,9 | 3 | 0,2 | 11 | 11 | 0,7 | 4 | 1 |
-| M. Ellertsson | M | 16 | 1321 | 2 | 1 | 11 | 0,7 | 3 | 0,2 | 16 | 21 | 1,3 | 2 | 0 |
-| M. Frendrup | M | 15 | 1162 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 10 | 8 | 0,5 | 0 | 0 |
-| M. Osmajić | F | 14 | 1154 | 6 | 1 | 24 | 1,7 | 11 | 0,8 | 12 | 19 | 1,4 | 0 | 0 |
+| A. Marcandalli | D | 18 | 1447 | 1 | 0 | 6 | 0,3 | 1 | 0,1 | 16 | 7 | 0,4 | 3 | 0 |
+| J. Bijlow | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
+| J. Vásquez | D | 17 | 1431 | 2 | 0 | 16 | 0,9 | 3 | 0,2 | 11 | 11 | 0,6 | 4 | 1 |
+| M. Ellertsson | M | 17 | 1381 | 2 | 1 | 12 | 0,7 | 3 | 0,2 | 16 | 21 | 1,2 | 2 | 0 |
+| M. Frendrup | M | 16 | 1246 | 0 | 1 | 3 | 0,2 | 1 | 0,1 | 11 | 10 | 0,6 | 0 | 0 |
+| M. Osmajić | F | 15 | 1244 | 6 | 1 | 27 | 1,8 | 11 | 0,7 | 12 | 22 | 1,5 | 0 | 0 |
 | L. Østigård | D | 13 | 1101 | 0 | 0 | 9 | 0,7 | 5 | 0,4 | 11 | 10 | 0,8 | 5 | 0 |
-| Junior Messias | M | 16 | 828 | 3 | 1 | 16 | 1,0 | 7 | 0,4 | 9 | 26 | 1,6 | 0 | 0 |
-| Vítinha | F | 16 | 818 | 0 | 0 | 22 | 1,4 | 8 | 0,5 | 10 | 12 | 0,8 | 2 | 0 |
-| K. Ehizibue | D | 11 | 774 | 1 | 0 | 5 | 0,5 | 1 | 0,1 | 8 | 9 | 0,8 | 2 | 0 |
-| T. Baldanzi | M | 10 | 630 | 2 | 2 | 16 | 1,6 | 4 | 0,4 | 8 | 4 | 0,4 | 0 | 0 |
-| H. Traorè | M | 10 | 607 | 1 | 2 | 7 | 0,7 | 2 | 0,2 | 6 | 5 | 0,5 | 2 | 0 |
+| Junior Messias | M | 17 | 912 | 3 | 1 | 17 | 1,0 | 7 | 0,4 | 11 | 28 | 1,6 | 0 | 0 |
+| K. Ehizibue | D | 12 | 846 | 1 | 0 | 6 | 0,5 | 1 | 0,1 | 10 | 9 | 0,8 | 2 | 0 |
+| Vítinha | F | 17 | 824 | 0 | 0 | 22 | 1,3 | 8 | 0,5 | 10 | 12 | 0,7 | 2 | 0 |
+| H. Traorè | F | 11 | 697 | 1 | 2 | 10 | 0,9 | 4 | 0,4 | 6 | 5 | 0,5 | 2 | 0 |
+| T. Baldanzi | M | 11 | 648 | 2 | 2 | 16 | 1,5 | 4 | 0,4 | 9 | 4 | 0,4 | 0 | 0 |
+| D. Sow | M | 11 | 587 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 6 | 7 | 0,6 | 1 | 0 |
 | S. Wiafe | M | 11 | 573 | 0 | 1 | 12 | 1,1 | 3 | 0,3 | 11 | 3 | 0,3 | 1 | 0 |
-| D. Sow | M | 10 | 515 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 5 | 6 | 0,6 | 1 | 0 |
+| M. Mitaj | D | 7 | 482 | 0 | 1 | 6 | 0,9 | 2 | 0,3 | 2 | 0 | 0,0 | 1 | 0 |
 | L. Colombo | F | 12 | 477 | 1 | 2 | 9 | 0,8 | 5 | 0,4 | 10 | 11 | 0,9 | 0 | 0 |
+| S. El Shaarawy | F | 10 | 461 | 0 | 2 | 14 | 1,4 | 3 | 0,3 | 3 | 5 | 0,5 | 0 | 0 |
 | S. Otoa | D | 7 | 435 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 6 | 5 | 0,7 | 2 | 0 |
-| S. El Shaarawy | M | 9 | 431 | 0 | 2 | 13 | 1,4 | 2 | 0,2 | 3 | 5 | 0,6 | 0 | 0 |
-| M. Mitaj | M | 6 | 392 | 0 | 1 | 6 | 1,0 | 2 | 0,3 | 1 | 0 | 0,0 | 0 | 0 |
 | Alexsandro Amorim | M | 9 | 368 | 0 | 0 | 4 | 0,4 | 3 | 0,3 | 2 | 4 | 0,4 | 1 | 0 |
 | D. Puczka | D | 7 | 271 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 2 | 1 | 0,1 | 0 | 0 |
 

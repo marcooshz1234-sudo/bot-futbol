@@ -1,10 +1,10 @@
 # SC Braga – Egnatia Rrogozhinë
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 14:56_
+_Actualizadas: 14/12 21:46_
 
 - **1X2:** 1 **1.18**  ·  X **6.25**  ·  2 **13.00**
 - **Doble oportunidad:** 1X **1.04**  ·  12 **1.12**  ·  X2 **4.50**

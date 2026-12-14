@@ -1,7 +1,7 @@
 # União de Leiria – Felgueiras 1932
 **Segunda Liga** · Regular Season - 15 · 20/12/2026 17:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,53 +9,53 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | União de Leiria (total) | União de Leiria en casa | Felgueiras 1932 (total) | Felgueiras 1932 fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 9 | 16 | 9 |
-| Forma (últimos 5) | EDEDV | DEVVV | EEVEE | EVEDD |
-| Balance | 8V 4E 5D | 5V 1E 3D | 4V 8E 4D | 2V 4E 3D |
-| Goles a favor / partido | 1,59 | 1,67 | 1,38 | 1,00 |
-| Goles en contra / partido | 1,29 | 1,44 | 1,31 | 1,00 |
-| Goles a favor 1ª parte | 0,29 | 0,33 | 0,62 | 0,44 |
-| Goles a favor 2ª parte | 1,29 | 1,33 | 0,75 | 0,56 |
-| Goles en contra 1ª parte | 0,71 | 0,67 | 0,56 | 0,44 |
-| Goles en contra 2ª parte | 0,59 | 0,78 | 0,75 | 0,56 |
-| Más de 1,5 goles | 76% | 89% | 69% | 56% |
-| Más de 2,5 goles | 47% | 56% | 44% | 22% |
-| Más de 3,5 goles | 29% | 22% | 31% | 22% |
-| Ambos marcan | 59% | 67% | 62% | 44% |
-| Portería a cero | 24% | 22% | 25% | 33% |
-| Se queda sin marcar | 24% | 11% | 25% | 44% |
+| Partidos analizados | 17 | 9 | 17 | 9 |
+| Forma (últimos 5) | EDEDV | DEVVV | EEEVE | EVEDD |
+| Balance | 8V 4E 5D | 5V 1E 3D | 4V 9E 4D | 2V 4E 3D |
+| Goles a favor / partido | 1,59 | 1,67 | 1,35 | 1,00 |
+| Goles en contra / partido | 1,29 | 1,44 | 1,29 | 1,00 |
+| Goles a favor 1ª parte | 0,29 | 0,33 | 0,65 | 0,44 |
+| Goles a favor 2ª parte | 1,29 | 1,33 | 0,71 | 0,56 |
+| Goles en contra 1ª parte | 0,71 | 0,67 | 0,59 | 0,44 |
+| Goles en contra 2ª parte | 0,59 | 0,78 | 0,71 | 0,56 |
+| Más de 1,5 goles | 76% | 89% | 71% | 56% |
+| Más de 2,5 goles | 47% | 56% | 41% | 22% |
+| Más de 3,5 goles | 29% | 22% | 29% | 22% |
+| Ambos marcan | 59% | 67% | 65% | 44% |
+| Portería a cero | 24% | 22% | 24% | 33% |
+| Se queda sin marcar | 24% | 11% | 24% | 44% |
 | xG a favor | – | – | – | – |
 | xG en contra | – | – | – | – |
 | Tiros / partido | 15,4 | 14,5 | 12,2 | 11,7 |
 | Tiros a puerta / partido | 6,6 | 6,0 | 4,8 | 4,7 |
-| Tiros recibidos | 9,5 | 10,8 | 14,0 | 15,7 |
-| Tiros a puerta recibidos | 3,9 | 4,8 | 5,2 | 5,0 |
+| Tiros recibidos | 9,5 | 10,8 | 12,7 | 15,7 |
+| Tiros a puerta recibidos | 3,9 | 4,8 | 4,7 | 5,0 |
 | Posesión media % | 57 | 58 | 44 | 43 |
-| Córners a favor | 4,4 | 4,8 | 1,8 | 1,3 |
-| Córners en contra | 2,6 | 2,7 | 2,4 | 2,6 |
+| Córners a favor | 4,4 | 4,8 | 1,6 | 1,3 |
+| Córners en contra | 2,6 | 2,7 | 2,3 | 2,6 |
 | Córners a favor 1ª parte | 1,6 | 1,8 | 0,9 | 0,6 |
 | Córners a favor 2ª parte | 2,8 | 3,0 | 0,8 | 0,7 |
-| Córners totales del partido | 7,0 | 7,5 | 4,2 | 3,9 |
-| Córners totales 1ª parte | 2,8 | 3,3 | 2,5 | 2,1 |
-| Córners totales 2ª parte | 4,2 | 4,2 | 1,7 | 1,7 |
-| Más de 8,5 córners | 50% | 50% | 31% | 29% |
-| Más de 9,5 córners | 50% | 50% | 23% | 14% |
-| Más de 10,5 córners | 42% | 50% | 23% | 14% |
+| Córners totales del partido | 7,0 | 7,5 | 3,9 | 3,9 |
+| Córners totales 1ª parte | 2,8 | 3,3 | 2,3 | 2,1 |
+| Córners totales 2ª parte | 4,2 | 4,2 | 1,6 | 1,7 |
+| Más de 8,5 córners | 50% | 50% | 29% | 29% |
+| Más de 9,5 córners | 50% | 50% | 21% | 14% |
+| Más de 10,5 córners | 42% | 50% | 21% | 14% |
 | Faltas cometidas | 12,0 | 12,0 | – | – |
 | Faltas recibidas | 17,0 | 17,0 | – | – |
-| Amarillas propias | 2,0 | 2,0 | 2,2 | 1,7 |
+| Amarillas propias | 2,0 | 2,0 | 2,1 | 1,7 |
 | Amarillas del rival | 1,8 | 1,7 | 2,5 | 2,1 |
-| Rojas / partido | 0,08 | 0,00 | 0,08 | 0,14 |
+| Rojas / partido | 0,08 | 0,00 | 0,07 | 0,14 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles União de Leiria | Recibe União de Leiria | Tarjetas União de Leiria | Goles Felgueiras 1932 | Recibe Felgueiras 1932 | Tarjetas Felgueiras 1932 |
 |---|---|---|---|---|---|---|
-| 1-15' | 1 | 1 | 2 | 3 | 0 | 6 |
-| 16-30' | 1 | 6 | 3 | 5 | 3 | 2 |
+| 1-15' | 1 | 1 | 2 | 3 | 1 | 6 |
+| 16-30' | 1 | 6 | 3 | 6 | 3 | 2 |
 | 31-45' | 3 | 5 | 3 | 2 | 6 | 9 |
 | 46-60' | 8 | 1 | 6 | 5 | 4 | 5 |
 | 61-75' | 4 | 0 | 7 | 3 | 4 | 8 |
-| 76-90' | 10 | 9 | 14 | 4 | 4 | 12 |
+| 76-90' | 10 | 9 | 14 | 4 | 4 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -103,12 +103,12 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Felgueiras 1932
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | Segunda Liga | Felgueiras 1932 1-1 Torreense | casa | 0-1 | 12 (5) - 6 (2) | 1-2 |
 | 2026-12-06 | Segunda Liga | Portimonense 0-0 Felgueiras 1932 | fuera | 6-1 | 13 (4) - 15 (3) | 3-2 |
 | 2026-11-29 | Segunda Liga | Felgueiras 1932 3-3 FC Porto B | casa | 10-3 | 16 (6) - 10 (6) | 2-5 |
 | 2026-11-21 | Taça de Portugal | Estoril 2-3 Felgueiras 1932 | fuera | –-– | – (–) - – (–) | –-– |
 | 2026-11-15 | Segunda Liga | Amarante 1-1 Felgueiras 1932 | fuera | 2-7 | 12 (5) - 18 (6) | 3-5 |
 | 2026-11-07 | Segunda Liga | Felgueiras 1932 3-3 Leixoes | casa | 4-10 | 10 (4) - 13 (5) | 4-3 |
-| 2026-11-01 | Segunda Liga | Tondela 3-2 Felgueiras 1932 | fuera | 1-10 | 10 (5) - 14 (6) | 1-1 |
 
 ## Jugadores de Felgueiras 1932
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |

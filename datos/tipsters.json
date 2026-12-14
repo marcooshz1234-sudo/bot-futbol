@@ -10741,7 +10741,12 @@
    "liga": "Serie A",
    "cuota_bet365": 1.83,
    "prob_cuota": 0.562
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   3,
+   0
+  ]
  },
  {
   "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
@@ -10761,7 +10766,12 @@
    "liga": "Serie A",
    "cuota_bet365": 1.83,
    "prob_cuota": 0.556
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   3,
+   0
+  ]
  },
  {
   "tipster": "Tipster Pérez",

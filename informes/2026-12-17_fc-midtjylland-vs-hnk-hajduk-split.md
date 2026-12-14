@@ -1,10 +1,10 @@
 # FC Midtjylland – HNK Hajduk Split
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · MCH Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 14:56_
+_Actualizadas: 14/12 21:46_
 
 - **1X2:** 1 **1.60**  ·  X **3.75**  ·  2 **5.25**
 - **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.30**

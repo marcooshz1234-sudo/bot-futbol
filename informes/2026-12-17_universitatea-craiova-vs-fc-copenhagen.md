@@ -1,10 +1,10 @@
 # Universitatea Craiova – FC Copenhagen
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Stadionul Ion Oblemenco
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 14:56_
+_Actualizadas: 14/12 21:46_
 
 - **1X2:** 1 **2.45**  ·  X **3.40**  ·  2 **2.70**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.30**  ·  X2 **1.53**

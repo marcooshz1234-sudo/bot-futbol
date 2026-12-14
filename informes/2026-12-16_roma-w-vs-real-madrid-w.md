@@ -1,14 +1,14 @@
 # Roma W – Real Madrid W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Stadio Tre Fontane
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 14:55_
+_Actualizadas: 14/12 21:46_
 
-- **1X2:** 1 **7.50**  ·  X **4.33**  ·  2 **1.33**
-- **Doble oportunidad:** 1X **2.88**  ·  12 **1.14**  ·  X2 **1.06**
-- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **1X2:** 1 **8.00**  ·  X **4.75**  ·  2 **1.36**
+- **Doble oportunidad:** 1X **3.00**  ·  12 **1.17**  ·  X2 **1.06**
+- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 1,5: más **1.10** · menos **6.50**
     - 2,5: más **1.36** · menos **3.00**
@@ -17,7 +17,7 @@ _Actualizadas: 14/12 14:55_
     - 5,5: más **5.00** · menos **1.14**
     - 6,5: más **8.50** · menos **1.05**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.17** · menos **4.50**
+    - 0,5: más **1.20** · menos **4.33**
     - 1,5: más **1.83** · menos **1.83**
     - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **7.50** · menos **1.07**
@@ -27,34 +27,33 @@ _Actualizadas: 14/12 14:55_
     - 2,5: más **8.00** · menos **1.06**
 - **Goles del visitante:**
     - 0,5: más **1.05** · menos **8.50**
-    - 1,5: más **1.28** · menos **3.50**
-    - 2,5: más **1.83** · menos **1.83**
+    - 1,5: más **1.30** · menos **3.40**
+    - 2,5: más **1.91** · menos **1.80**
     - 3,5: más **3.40** · menos **1.30**
     - 4,5: más **6.00** · menos **1.11**
-    - 5,5: más **9.00** · menos **1.04**
 - **Córners más/menos:**
     - 9,5: más **2.00** · menos **1.80**
 - **Córners 1X2:** 1 **3.40**  ·  X **9.00**  ·  2 **1.40**
-- **1X2 descanso:** 1 **6.00**  ·  X **2.88**  ·  2 **1.67**
+- **1X2 descanso:** 1 **6.00**  ·  X **2.88**  ·  2 **1.73**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.12** · menos **6.00**
-    - 1,5: más **1.57** · menos **2.25**
+    - 1,5: más **1.62** · menos **2.20**
     - 2,5: más **2.75** · menos **1.40**
     - 3,5: más **6.00** · menos **1.12**
 - **Both Teams Score - First Half:** Sí **3.50**  ·  No **1.28**
-- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
 - **To Win Either Half:** 1 **3.50**  ·  2 **1.18**
-- **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **1.73**
+- **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **1.80**
 - **Win Both Halves:** 1 **29.00**  ·  2 **2.75**
-- **Results/Both Teams Score:** Home/Yes **12.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **2.50**  ·  Home/No **19.00**  ·  Draw/No **21.00**  ·  Away/No **2.62**
+- **Results/Both Teams Score:** Home/Yes **12.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **2.50**  ·  Home/No **19.00**  ·  Draw/No **21.00**  ·  Away/No **2.62**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **4.50**  ·  u/yes 2.5 **10.00**  ·  u/no 2.5 **4.00**
 - **Home Corners Over/Under:**
     - 3,5: más **1.91** · menos **1.80**
 - **Away Corners Over/Under:**
     - 5,5: más **1.83** · menos **1.83**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
-- **Anytime Goal Scorer:** Lineth Beerensteyn **1.83**  ·  Noemi Bejarano **5.00**  ·  Irune Dorado **2.88**  ·  Frederikke Thogersen **10.00**  ·  Martina Piemonte **3.75**  ·  Manuela Giugliano **5.00**  ·  Elisabetta Oliviero **15.00**  ·  Sara Holmgaard **5.00**  ·  Giada Greggi **7.50**  ·  Alayah Pilgrim **4.50**  ·  Signe Bruun **1.73**  ·  Athenea del Castillo **1.80**  ·  Eva Navarro **4.50**  ·  Linda Caicedo **2.50**  ·  Filippa Angeldal **4.50**  ·  Sandie Toletti **3.75**  ·  Maelle Lakrar **5.00**  ·  Maria Mendez **7.50**  ·  Lotte Keukelaar **2.10**  ·  Alice Corelli **4.50**  ·  Annalena Rieke **15.00**  ·  Marta Pandini **6.00**  ·  Rinsola Babajide **4.00**  ·  Shukurat Oladipo **15.00**  ·  Janou Levels **5.00**  ·  Felicia Schroder **1.83**  ·  Kayleigh van Dooren **4.00**  ·  Silvia Cristobal **5.00**  ·  Sara Dabritz **2.88**  ·  Elisa Senss **3.75**  ·  Yasmine Zouhir **1.80**  ·  Bianca Vergani **15.00**  ·  Ella Ottey **19.00**  ·  Magda Piekarska **15.00**  ·  Maya Antoine **19.00**  ·  Maya Doms **7.00**  ·  Sofia Jahnukainen **4.00**  ·  Viola Cacace **12.00**  ·  Giada Pellegrino Cimò **5.50**  ·  Candela Rodriguez **2.10**  ·  Noelia Llamas **2.50**  ·  Paula Rubio **2.88**  ·  Oihane San Martin **3.75**  ·  Claudia de la Cuerda **7.00**  ·  Bella Andersson **7.00**  ·  Arianna Caruso **3.20**  ·  Valentina Bergamaschi **10.00**  ·  Winonah Heatley **15.00**  ·  Paula Comendador **2.50**  ·  Andreia Jacinto **4.50**
-- **Player to Score or Assist:** Lineth Beerensteyn **1.53**  ·  Noemi Bejarano **3.75**  ·  Irune Dorado **2.10**  ·  Frederikke Thogersen **5.50**  ·  Martina Piemonte **2.88**  ·  Manuela Giugliano **2.75**  ·  Elisabetta Oliviero **7.50**  ·  Sara Holmgaard **3.25**  ·  Giada Greggi **4.00**  ·  Alayah Pilgrim **2.75**  ·  Signe Bruun **1.50**  ·  Athenea del Castillo **1.62**  ·  Eva Navarro **2.40**  ·  Linda Caicedo **1.67**  ·  Filippa Angeldal **2.60**  ·  Sandie Toletti **2.62**  ·  Maelle Lakrar **4.33**  ·  Maria Mendez **5.00**  ·  Lotte Keukelaar **1.67**  ·  Alice Corelli **2.75**  ·  Annalena Rieke **4.50**  ·  Marta Pandini **4.33**  ·  Rinsola Babajide **2.62**  ·  Shukurat Oladipo **9.50**  ·  Janou Levels **3.10**  ·  Felicia Schroder **1.50**  ·  Kayleigh van Dooren **2.88**  ·  Silvia Cristobal **3.20**  ·  Sara Dabritz **2.05**  ·  Elisa Senss **2.30**  ·  Yasmine Zouhir **1.62**  ·  Bianca Vergani **8.50**  ·  Ella Ottey **7.00**  ·  Magda Piekarska **9.50**  ·  Maya Antoine **11.00**  ·  Maya Doms **4.33**  ·  Sofia Jahnukainen **2.60**  ·  Viola Cacace **9.00**  ·  Giada Pellegrino Cimò **2.88**  ·  Candela Rodriguez **1.80**  ·  Noelia Llamas **1.91**  ·  Paula Rubio **2.20**  ·  Oihane San Martin **2.62**  ·  Claudia de la Cuerda **4.33**  ·  Bella Andersson **4.33**  ·  Arianna Caruso **2.50**  ·  Valentina Bergamaschi **5.00**  ·  Winonah Heatley **10.00**  ·  Paula Comendador **1.95**  ·  Andreia Jacinto **2.20**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.02**  ·  Menos de 4.5 **1.78**
+- **Anytime Goal Scorer:** Lineth Beerensteyn **1.83**  ·  Noemi Bejarano **5.50**  ·  Irune Dorado **2.88**  ·  Frederikke Thogersen **10.00**  ·  Martina Piemonte **3.75**  ·  Manuela Giugliano **5.00**  ·  Elisabetta Oliviero **15.00**  ·  Sara Holmgaard **5.50**  ·  Giada Greggi **7.50**  ·  Alayah Pilgrim **4.50**  ·  Signe Bruun **1.73**  ·  Athenea del Castillo **1.80**  ·  Eva Navarro **4.50**  ·  Linda Caicedo **2.50**  ·  Filippa Angeldal **4.50**  ·  Sandie Toletti **3.75**  ·  Maelle Lakrar **5.50**  ·  Maria Mendez **7.50**  ·  Lotte Keukelaar **2.10**  ·  Alice Corelli **4.50**  ·  Annalena Rieke **15.00**  ·  Marta Pandini **6.00**  ·  Rinsola Babajide **4.00**  ·  Shukurat Oladipo **15.00**  ·  Janou Levels **5.50**  ·  Felicia Schroder **1.83**  ·  Kayleigh van Dooren **4.00**  ·  Silvia Cristobal **5.50**  ·  Sara Dabritz **2.88**  ·  Elisa Senss **3.75**  ·  Yasmine Zouhir **1.80**  ·  Bianca Vergani **15.00**  ·  Ella Ottey **19.00**  ·  Magda Piekarska **15.00**  ·  Maya Antoine **19.00**  ·  Maya Doms **7.00**  ·  Sofia Jahnukainen **4.00**  ·  Viola Cacace **12.00**  ·  Giada Pellegrino Cimò **5.50**  ·  Candela Rodriguez **2.10**  ·  Noelia Llamas **2.50**  ·  Paula Rubio **2.88**  ·  Oihane San Martin **3.75**  ·  Claudia de la Cuerda **7.00**  ·  Bella Andersson **7.00**  ·  Arianna Caruso **3.20**  ·  Valentina Bergamaschi **10.00**  ·  Winonah Heatley **15.00**  ·  Paula Comendador **2.50**  ·  Andreia Jacinto **4.50**
+- **Player to Score or Assist:** Lineth Beerensteyn **1.53**  ·  Noemi Bejarano **3.40**  ·  Irune Dorado **1.91**  ·  Frederikke Thogersen **6.00**  ·  Martina Piemonte **2.88**  ·  Manuela Giugliano **2.75**  ·  Elisabetta Oliviero **8.00**  ·  Sara Holmgaard **3.00**  ·  Giada Greggi **4.33**  ·  Alayah Pilgrim **3.00**  ·  Signe Bruun **1.40**  ·  Athenea del Castillo **1.50**  ·  Eva Navarro **2.20**  ·  Linda Caicedo **1.67**  ·  Filippa Angeldal **2.30**  ·  Sandie Toletti **2.38**  ·  Maelle Lakrar **3.75**  ·  Maria Mendez **4.00**  ·  Lotte Keukelaar **1.50**  ·  Alice Corelli **2.88**  ·  Annalena Rieke **4.75**  ·  Marta Pandini **4.33**  ·  Rinsola Babajide **2.88**  ·  Shukurat Oladipo **11.00**  ·  Janou Levels **2.75**  ·  Felicia Schroder **1.50**  ·  Kayleigh van Dooren **2.88**  ·  Silvia Cristobal **2.88**  ·  Sara Dabritz **1.83**  ·  Elisa Senss **2.30**  ·  Yasmine Zouhir **1.50**  ·  Bianca Vergani **9.50**  ·  Ella Ottey **8.00**  ·  Magda Piekarska **11.00**  ·  Maya Antoine **12.00**  ·  Maya Doms **4.33**  ·  Sofia Jahnukainen **2.75**  ·  Viola Cacace **9.00**  ·  Giada Pellegrino Cimò **3.20**  ·  Candela Rodriguez **1.62**  ·  Noelia Llamas **1.73**  ·  Paula Rubio **1.95**  ·  Oihane San Martin **2.38**  ·  Claudia de la Cuerda **4.00**  ·  Bella Andersson **4.00**  ·  Arianna Caruso **2.20**  ·  Valentina Bergamaschi **5.50**  ·  Winonah Heatley **11.00**  ·  Paula Comendador **1.73**  ·  Andreia Jacinto **1.95**
 
 ## Estadísticas de equipo
 | | Roma W (total) | Roma W en casa | Real Madrid W (total) | Real Madrid W fuera |

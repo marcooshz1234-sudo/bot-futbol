@@ -1,10 +1,27 @@
 # Castellón – Albacete
 **Copa del Rey** · Round of 32 · 16/12/2026 19:00 (hora España) · Estadio Municipal de Castalia
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 21:45_
+
+- **1X2:** 1 **1.53**  ·  X **4.33**  ·  2 **5.50**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
+- **Goles más/menos:**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.67** · menos **2.15**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **10.00** · menos **1.06**
+- **1X2 descanso:** 1 **2.00**  ·  X **2.50**  ·  2 **5.50**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **1.30**  ·  2 **3.00**
+- **To Score In Both Halves By Teams:** 1 **2.25**  ·  2 **6.00**
+- **Win Both Halves:** 1 **3.75**  ·  2 **23.00**
+- **Results/Both Teams Score:** Home/Yes **3.20**  ·  Draw/Yes **5.50**  ·  Away/Yes **9.50**  ·  Home/No **2.62**  ·  Draw/No **15.00**  ·  Away/No **10.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **2.75**
 
 ## Estadísticas de equipo
 | | Castellón (total) | Castellón en casa | Albacete (total) | Albacete fuera |

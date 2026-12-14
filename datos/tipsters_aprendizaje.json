@@ -83,12 +83,12 @@
   },
   "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
    "n": 18,
-   "verdes": 12,
+   "verdes": 13,
    "rojos": 5,
    "nulos": 0,
-   "unidades": 5.18,
-   "resueltos_con_cuota": 16,
-   "prob_cuota": 8.371
+   "unidades": 5.98,
+   "resueltos_con_cuota": 17,
+   "prob_cuota": 8.927
   },
   "ICARDI | PICKS": {
    "n": 15,
@@ -137,12 +137,12 @@
   },
   "ENZO TIPSTER🇦🇷": {
    "n": 11,
-   "verdes": 3,
+   "verdes": 4,
    "rojos": 3,
    "nulos": 0,
-   "unidades": -0.48,
-   "resueltos_con_cuota": 6,
-   "prob_cuota": 3.475
+   "unidades": 0.3,
+   "resueltos_con_cuota": 7,
+   "prob_cuota": 4.037
   },
   "TipsPro": {
    "n": 9,
@@ -257,12 +257,12 @@
  "mercado": {
   "Match Winner Home": {
    "n": 65,
-   "verdes": 42,
+   "verdes": 44,
    "rojos": 17,
    "nulos": 0,
-   "unidades": 11.09,
-   "resueltos_con_cuota": 53,
-   "prob_cuota": 31.531
+   "unidades": 12.67,
+   "resueltos_con_cuota": 55,
+   "prob_cuota": 32.649
   },
   "Goals Over/Under Over 2.5": {
    "n": 35,
@@ -1782,10 +1782,12 @@
   },
   "Atalanta": {
    "n": 2,
-   "verdes": 0,
+   "verdes": 2,
    "rojos": 0,
    "nulos": 0,
-   "unidades": 0.0
+   "unidades": 1.58,
+   "resueltos_con_cuota": 2,
+   "prob_cuota": 1.118
   },
   "Celta Vigo": {
    "n": 1,
@@ -2255,12 +2257,12 @@
  "razon": {
   "sin razón": {
    "n": 245,
-   "verdes": 106,
+   "verdes": 108,
    "rojos": 46,
    "nulos": 0,
-   "unidades": 34.39,
-   "resueltos_con_cuota": 124,
-   "prob_cuota": 72.028
+   "unidades": 35.97,
+   "resueltos_con_cuota": 126,
+   "prob_cuota": 73.146
   },
   "goles": {
    "n": 101,
@@ -2329,12 +2331,12 @@
  "cuota": {
   "1,50-1,80": {
    "n": 145,
-   "verdes": 51,
+   "verdes": 52,
    "rojos": 28,
    "nulos": 0,
-   "unidades": 2.31,
-   "resueltos_con_cuota": 79,
-   "prob_cuota": 49.841
+   "unidades": 3.09,
+   "resueltos_con_cuota": 80,
+   "prob_cuota": 50.403
   },
   ">2,20": {
    "n": 91,
@@ -2356,12 +2358,12 @@
   },
   "1,80-2,20": {
    "n": 60,
-   "verdes": 31,
+   "verdes": 32,
    "rojos": 13,
    "nulos": 0,
-   "unidades": 15.04,
-   "resueltos_con_cuota": 44,
-   "prob_cuota": 23.016
+   "unidades": 15.84,
+   "resueltos_con_cuota": 45,
+   "prob_cuota": 23.572
   },
   "?": {
    "n": 40,
@@ -2419,12 +2421,12 @@
   },
   "Serie A": {
    "n": 31,
-   "verdes": 5,
+   "verdes": 7,
    "rojos": 4,
    "nulos": 0,
-   "unidades": 0.48,
-   "resueltos_con_cuota": 7,
-   "prob_cuota": 3.278
+   "unidades": 2.06,
+   "resueltos_con_cuota": 9,
+   "prob_cuota": 4.396
   },
   "Premier League": {
    "n": 28,
@@ -2552,12 +2554,12 @@
   },
   "local": {
    "n": 108,
-   "verdes": 68,
+   "verdes": 70,
    "rojos": 29,
    "nulos": 0,
-   "unidades": 23.65,
-   "resueltos_con_cuota": 83,
-   "prob_cuota": 50.422
+   "unidades": 25.23,
+   "resueltos_con_cuota": 85,
+   "prob_cuota": 51.54
   },
   "visitante": {
    "n": 60,
@@ -2572,12 +2574,12 @@
  "por_que": {
   "—": {
    "n": 328,
-   "verdes": 103,
+   "verdes": 105,
    "rojos": 59,
    "nulos": 0,
-   "unidades": 25.05,
-   "resueltos_con_cuota": 143,
-   "prob_cuota": 84.156
+   "unidades": 26.63,
+   "resueltos_con_cuota": 145,
+   "prob_cuota": 85.274
   },
   "goles": {
    "n": 43,
@@ -2646,12 +2648,12 @@
  "valor_pinnacle": {
   "?": {
    "n": 389,
-   "verdes": 140,
+   "verdes": 142,
    "rojos": 66,
    "nulos": 0,
-   "unidades": 28.73,
-   "resueltos_con_cuota": 176,
-   "prob_cuota": 108.773
+   "unidades": 30.31,
+   "resueltos_con_cuota": 178,
+   "prob_cuota": 109.891
   },
   "sin valor": {
    "n": 11,

@@ -1,10 +1,10 @@
 # Lyon W – Häcken W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Parc Olympique Lyonnais
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 14:55_
+_Actualizadas: 14/12 21:46_
 
 - **1X2:** 1 **1.03**  ·  X **17.00**  ·  2 **41.00**
 - **Ambos marcan:** Sí **2.50**  ·  No **1.50**

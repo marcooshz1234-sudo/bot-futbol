@@ -1,7 +1,7 @@
 # Universitatea Craiova – Oţelul
 **Liga I** · Regular Season - 20 · 21/12/2026 19:00 (hora España) · Stadionul Ion Oblemenco
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
@@ -9,51 +9,51 @@ _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días a
 ## Estadísticas de equipo
 | | Universitatea Craiova (total) | Universitatea Craiova en casa | Oţelul (total) | Oţelul fuera |
 |---|---|---|---|---|
-| Partidos analizados | 31 | 15 | 18 | 9 |
-| Forma (últimos 5) | VVVDV | VVVVE | DVDEE | DDEDD |
-| Balance | 19V 7E 5D | 11V 3E 1D | 3V 7E 8D | 0V 3E 6D |
+| Partidos analizados | 31 | 15 | 19 | 9 |
+| Forma (últimos 5) | VVVDV | VVVVE | VDVDE | DDEDD |
+| Balance | 19V 7E 5D | 11V 3E 1D | 4V 7E 8D | 0V 3E 6D |
 | Goles a favor / partido | 2,06 | 2,40 | 1,11 | 1,11 |
-| Goles en contra / partido | 0,87 | 0,60 | 1,61 | 2,22 |
-| Goles a favor 1ª parte | 0,94 | 1,00 | 0,39 | 0,44 |
-| Goles a favor 2ª parte | 1,13 | 1,40 | 0,72 | 0,67 |
-| Goles en contra 1ª parte | 0,35 | 0,33 | 0,72 | 1,22 |
-| Goles en contra 2ª parte | 0,52 | 0,27 | 0,89 | 1,00 |
-| Más de 1,5 goles | 74% | 87% | 72% | 78% |
-| Más de 2,5 goles | 52% | 60% | 44% | 67% |
-| Más de 3,5 goles | 42% | 47% | 28% | 44% |
-| Ambos marcan | 45% | 47% | 61% | 56% |
-| Portería a cero | 42% | 47% | 11% | 0% |
-| Se queda sin marcar | 16% | 7% | 28% | 44% |
+| Goles en contra / partido | 0,87 | 0,60 | 1,53 | 2,22 |
+| Goles a favor 1ª parte | 0,94 | 1,00 | 0,37 | 0,44 |
+| Goles a favor 2ª parte | 1,13 | 1,40 | 0,74 | 0,67 |
+| Goles en contra 1ª parte | 0,35 | 0,33 | 0,68 | 1,22 |
+| Goles en contra 2ª parte | 0,52 | 0,27 | 0,84 | 1,00 |
+| Más de 1,5 goles | 74% | 87% | 68% | 78% |
+| Más de 2,5 goles | 52% | 60% | 42% | 67% |
+| Más de 3,5 goles | 42% | 47% | 26% | 44% |
+| Ambos marcan | 45% | 47% | 58% | 56% |
+| Portería a cero | 42% | 47% | 16% | 0% |
+| Se queda sin marcar | 16% | 7% | 26% | 44% |
 | xG a favor | 2,04 | 2,32 | 1,51 | 0,77 |
 | xG en contra | 0,97 | 0,73 | 1,68 | 1,86 |
-| Tiros / partido | 16,1 | 16,9 | 13,8 | 11,2 |
+| Tiros / partido | 16,1 | 16,9 | 13,4 | 11,2 |
 | Tiros a puerta / partido | 5,9 | 6,3 | 4,3 | 3,3 |
-| Tiros recibidos | 9,2 | 8,2 | 13,6 | 14,2 |
-| Tiros a puerta recibidos | 2,9 | 2,2 | 4,3 | 4,8 |
+| Tiros recibidos | 9,2 | 8,2 | 13,2 | 14,2 |
+| Tiros a puerta recibidos | 2,9 | 2,2 | 4,2 | 4,8 |
 | Posesión media % | 52 | 53 | 53 | 51 |
-| Córners a favor | 4,3 | 5,1 | 4,8 | 4,4 |
-| Córners en contra | 3,5 | 3,0 | 4,4 | 4,6 |
-| Córners a favor 1ª parte | 2,0 | 1,9 | 1,9 | 1,3 |
-| Córners a favor 2ª parte | 2,0 | 2,6 | 2,8 | 3,1 |
-| Córners totales del partido | 7,9 | 8,1 | 9,2 | 9,0 |
-| Córners totales 1ª parte | 3,0 | 2,8 | 4,7 | 3,7 |
-| Córners totales 2ª parte | 4,2 | 4,5 | 4,4 | 5,3 |
-| Más de 8,5 córners | 40% | 43% | 72% | 78% |
-| Más de 9,5 córners | 27% | 36% | 33% | 22% |
-| Más de 10,5 córners | 17% | 29% | 28% | 22% |
-| Faltas cometidas | 11,2 | 12,4 | 12,1 | 14,3 |
+| Córners a favor | 4,3 | 5,1 | 4,5 | 4,4 |
+| Córners en contra | 3,5 | 3,0 | 4,3 | 4,6 |
+| Córners a favor 1ª parte | 2,0 | 1,9 | 1,8 | 1,3 |
+| Córners a favor 2ª parte | 2,0 | 2,6 | 2,7 | 3,1 |
+| Córners totales del partido | 7,9 | 8,1 | 8,8 | 9,0 |
+| Córners totales 1ª parte | 3,0 | 2,8 | 4,6 | 3,7 |
+| Córners totales 2ª parte | 4,2 | 4,5 | 4,2 | 5,3 |
+| Más de 8,5 córners | 40% | 43% | 68% | 78% |
+| Más de 9,5 córners | 27% | 36% | 32% | 22% |
+| Más de 10,5 córners | 17% | 29% | 26% | 22% |
+| Faltas cometidas | 11,2 | 12,4 | 12,2 | 14,3 |
 | Faltas recibidas | 10,1 | 8,8 | 13,3 | 12,2 |
-| Amarillas propias | 1,9 | 2,1 | 2,2 | 2,7 |
+| Amarillas propias | 1,9 | 2,1 | 2,3 | 2,7 |
 | Amarillas del rival | 2,0 | 1,6 | 2,5 | 2,0 |
-| Rojas / partido | 0,17 | 0,07 | 0,28 | 0,44 |
+| Rojas / partido | 0,17 | 0,07 | 0,32 | 0,44 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Universitatea Craiova | Recibe Universitatea Craiova | Tarjetas Universitatea Craiova | Goles Oţelul | Recibe Oţelul | Tarjetas Oţelul |
 |---|---|---|---|---|---|---|
 | 1-15' | 8 | 6 | 1 | 2 | 3 | 3 |
 | 16-30' | 11 | 4 | 9 | 3 | 3 | 6 |
-| 31-45' | 10 | 1 | 16 | 2 | 7 | 7 |
-| 46-60' | 14 | 2 | 8 | 3 | 5 | 6 |
+| 31-45' | 10 | 1 | 16 | 2 | 7 | 9 |
+| 46-60' | 14 | 2 | 8 | 4 | 5 | 10 |
 | 61-75' | 5 | 6 | 7 | 5 | 6 | 8 |
 | 76-90' | 16 | 8 | 27 | 5 | 5 | 16 |
 
@@ -107,33 +107,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Oţelul
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | Liga I | Oţelul 1-0 Petrolul Ploiesti | casa | 0-3 | 7 (4) - 6 (1) | 4-3 |
 | 2026-12-07 | Liga I | Dinamo Bucuresti 3-0 Oţelul | fuera | 6-3 | 14 (3) - 14 (7) | 3-0 |
 | 2026-11-29 | Liga I | Oţelul 1-0 Uta Arad | casa | 4-5 | 10 (4) - 8 (1) | 1-2 |
 | 2026-11-21 | Liga I | CFR 1907 Cluj 3-2 Oţelul | fuera | 2-7 | 14 (6) - 16 (6) | 6-5 |
 | 2026-11-09 | Liga I | FC Botosani 1-1 Oţelul | fuera | 1-2 | 8 (3) - 3 (0) | 3-1 |
 | 2026-11-01 | Liga I | Oţelul 1-1 Sepsi OSK Sfantu Gheorghe | casa | 8-3 | 21 (4) - 7 (3) | 2-1 |
-| 2026-10-25 | Liga I | Farul Constanta 4-3 Oţelul | fuera | 7-2 | 21 (8) - 10 (4) | 1-2 |
 
 ## Jugadores de Oţelul
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Cosmin Dur-Bozoancă | G | 18 | 1621 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 1 | 0 |
-| Paul Iacob | D | 18 | 1601 | 1 | 0 | 14 | 0,8 | 5 | 0,3 | 13 | 15 | 0,8 | 3 | 0 |
-| Pedro Nuno | F | 18 | 1507 | 4 | 7 | 40 | 2,2 | 20 | 1,1 | 16 | 36 | 2,0 | 3 | 0 |
+| Cosmin Dur-Bozoancă | G | 19 | 1689 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 1 | 0 |
+| Paul Iacob | D | 19 | 1669 | 1 | 0 | 14 | 0,7 | 5 | 0,3 | 14 | 17 | 0,9 | 4 | 0 |
+| Pedro Nuno | M | 19 | 1575 | 5 | 7 | 43 | 2,3 | 23 | 1,2 | 17 | 37 | 1,9 | 3 | 0 |
 | Patrick Fernandes | F | 17 | 1370 | 4 | 0 | 35 | 2,1 | 15 | 0,9 | 29 | 17 | 1,0 | 4 | 1 |
+| Andrézinho | M | 17 | 1344 | 1 | 4 | 14 | 0,8 | 11 | 0,6 | 8 | 39 | 2,3 | 2 | 0 |
+| Andrei Ciobanu | M | 18 | 1331 | 0 | 1 | 16 | 0,9 | 4 | 0,2 | 7 | 24 | 1,3 | 3 | 1 |
 | Habib Sylla | D | 15 | 1309 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 23 | 9 | 0,6 | 4 | 1 |
-| Andrézinho | F | 16 | 1276 | 1 | 4 | 13 | 0,8 | 10 | 0,6 | 8 | 35 | 2,2 | 2 | 0 |
-| Andrei Ciobanu | M | 17 | 1263 | 0 | 1 | 16 | 0,9 | 4 | 0,2 | 7 | 24 | 1,4 | 3 | 1 |
-| Giannis Christopoulos | D | 14 | 986 | 0 | 0 | 6 | 0,4 | 0 | 0,0 | 4 | 6 | 0,4 | 1 | 0 |
-| Miguel Silva | F | 12 | 926 | 1 | 2 | 7 | 0,6 | 2 | 0,2 | 16 | 8 | 0,7 | 4 | 1 |
+| Giannis Christopoulos | D | 15 | 1054 | 0 | 0 | 6 | 0,4 | 0 | 0,0 | 5 | 6 | 0,4 | 1 | 0 |
+| Miguel Silva | D | 13 | 994 | 1 | 2 | 7 | 0,5 | 2 | 0,2 | 19 | 10 | 0,8 | 5 | 1 |
 | Denis Bordun | M | 18 | 851 | 3 | 0 | 11 | 0,6 | 6 | 0,3 | 12 | 4 | 0,2 | 1 | 0 |
-| Dominick Zator | D | 9 | 669 | 1 | 0 | 8 | 0,9 | 2 | 0,2 | 7 | 7 | 0,8 | 0 | 0 |
+| Dominick Zator | D | 10 | 737 | 1 | 0 | 8 | 0,8 | 2 | 0,2 | 8 | 8 | 0,8 | 0 | 0 |
+| Teodor Lungu | M | 15 | 668 | 1 | 0 | 8 | 0,5 | 2 | 0,1 | 22 | 9 | 0,6 | 6 | 1 |
+| Matei Frunză | M | 13 | 648 | 0 | 1 | 5 | 0,4 | 1 | 0,1 | 10 | 6 | 0,5 | 2 | 0 |
 | João Lameira | M | 7 | 630 | 2 | 0 | 6 | 0,9 | 3 | 0,4 | 10 | 10 | 1,4 | 2 | 0 |
-| Teodor Lungu | M | 14 | 615 | 1 | 0 | 8 | 0,6 | 2 | 0,1 | 19 | 9 | 0,6 | 4 | 0 |
-| Matei Frunză | M | 12 | 580 | 0 | 1 | 5 | 0,4 | 1 | 0,1 | 7 | 6 | 0,5 | 2 | 0 |
 | Rafael Brito | M | 8 | 555 | 1 | 0 | 3 | 0,4 | 2 | 0,2 | 10 | 7 | 0,9 | 1 | 0 |
+| João Paulino | F | 14 | 526 | 1 | 0 | 11 | 0,8 | 3 | 0,2 | 3 | 15 | 1,1 | 1 | 0 |
 | Milen Zhelev | D | 7 | 467 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 11 | 1 | 0,1 | 1 | 0 |
-| João Paulino | F | 13 | 458 | 1 | 0 | 9 | 0,7 | 3 | 0,2 | 3 | 13 | 1,0 | 1 | 0 |
 | Kazu | M | 8 | 444 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 7 | 0,9 | 0 | 0 |
 | Alexandru Bălănică | F | 7 | 213 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 7 | 0 | 0,0 | 2 | 0 |
 | Zé Turbo | F | 7 | 176 | 0 | 0 | 4 | 0,6 | 0 | 0,0 | 3 | 6 | 0,9 | 0 | 0 |

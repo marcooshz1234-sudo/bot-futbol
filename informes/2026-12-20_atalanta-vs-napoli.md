@@ -1,7 +1,7 @@
 # Atalanta – Napoli
 **Serie A** · Regular Season - 16 · 20/12/2026 20:45 (hora España) · New Balance Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
 _Actualizadas: 14/12 08:50_
@@ -61,53 +61,53 @@ _Actualizadas: 14/12 08:50_
 ## Estadísticas de equipo
 | | Atalanta (total) | Atalanta en casa | Napoli (total) | Napoli fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 10 | 21 | 10 |
-| Forma (últimos 5) | VEVVE | EEDEV | EVDEE | EEDDV |
-| Balance | 9V 6E 6D | 4V 4E 2D | 7V 6E 8D | 2V 3E 5D |
-| Goles a favor / partido | 1,86 | 1,90 | 1,43 | 1,30 |
-| Goles en contra / partido | 1,62 | 1,70 | 1,43 | 1,70 |
-| Goles a favor 1ª parte | 0,90 | 1,20 | 0,52 | 0,40 |
-| Goles a favor 2ª parte | 0,95 | 0,70 | 0,90 | 0,90 |
-| Goles en contra 1ª parte | 0,67 | 0,70 | 0,48 | 0,40 |
-| Goles en contra 2ª parte | 0,95 | 1,00 | 0,95 | 1,30 |
-| Más de 1,5 goles | 81% | 80% | 71% | 80% |
-| Más de 2,5 goles | 67% | 70% | 48% | 50% |
-| Más de 3,5 goles | 43% | 40% | 33% | 50% |
-| Ambos marcan | 67% | 70% | 57% | 60% |
-| Portería a cero | 19% | 20% | 24% | 20% |
-| Se queda sin marcar | 19% | 20% | 24% | 30% |
-| xG a favor | 1,96 | 2,23 | 1,67 | 1,44 |
-| xG en contra | 1,77 | 1,64 | 1,45 | 1,44 |
-| Tiros / partido | 14,8 | 16,6 | 15,3 | 14,6 |
-| Tiros a puerta / partido | 5,8 | 6,8 | 5,8 | 5,4 |
-| Tiros recibidos | 16,2 | 13,0 | 15,6 | 15,6 |
-| Tiros a puerta recibidos | 5,4 | 5,1 | 4,6 | 4,5 |
-| Posesión media % | 50 | 55 | 51 | 53 |
+| Partidos analizados | 22 | 11 | 21 | 10 |
+| Forma (últimos 5) | VVEVV | VEEDE | EVDEE | EEDDV |
+| Balance | 10V 6E 6D | 5V 4E 2D | 7V 6E 8D | 2V 3E 5D |
+| Goles a favor / partido | 1,91 | 2,00 | 1,43 | 1,30 |
+| Goles en contra / partido | 1,55 | 1,55 | 1,43 | 1,70 |
+| Goles a favor 1ª parte | 0,91 | 1,18 | 0,52 | 0,40 |
+| Goles a favor 2ª parte | 1,00 | 0,82 | 0,90 | 0,90 |
+| Goles en contra 1ª parte | 0,64 | 0,64 | 0,48 | 0,40 |
+| Goles en contra 2ª parte | 0,91 | 0,91 | 0,95 | 1,30 |
+| Más de 1,5 goles | 82% | 82% | 71% | 80% |
+| Más de 2,5 goles | 68% | 73% | 48% | 50% |
+| Más de 3,5 goles | 41% | 36% | 33% | 50% |
+| Ambos marcan | 64% | 64% | 57% | 60% |
+| Portería a cero | 23% | 27% | 24% | 20% |
+| Se queda sin marcar | 18% | 18% | 24% | 30% |
+| xG a favor | 2,01 | 2,30 | 1,67 | 1,44 |
+| xG en contra | 1,74 | 1,58 | 1,45 | 1,44 |
+| Tiros / partido | 15,0 | 16,9 | 15,3 | 14,6 |
+| Tiros a puerta / partido | 5,9 | 6,9 | 5,8 | 5,4 |
+| Tiros recibidos | 16,0 | 12,9 | 15,6 | 15,6 |
+| Tiros a puerta recibidos | 5,3 | 4,9 | 4,6 | 4,5 |
+| Posesión media % | 50 | 54 | 51 | 53 |
 | Córners a favor | 4,7 | 5,5 | 5,2 | 5,4 |
-| Córners en contra | 5,5 | 4,0 | 5,2 | 5,2 |
-| Córners a favor 1ª parte | 2,0 | 2,7 | 2,2 | 2,7 |
-| Córners a favor 2ª parte | 2,7 | 2,8 | 3,0 | 2,7 |
-| Córners totales del partido | 10,1 | 9,5 | 10,4 | 10,6 |
-| Córners totales 1ª parte | 5,0 | 5,0 | 5,0 | 5,4 |
+| Córners en contra | 5,4 | 3,9 | 5,2 | 5,2 |
+| Córners a favor 1ª parte | 2,0 | 2,5 | 2,2 | 2,7 |
+| Córners a favor 2ª parte | 2,7 | 2,9 | 3,0 | 2,7 |
+| Córners totales del partido | 10,0 | 9,4 | 10,4 | 10,6 |
+| Córners totales 1ª parte | 5,0 | 4,8 | 5,0 | 5,4 |
 | Córners totales 2ª parte | 5,1 | 4,5 | 5,5 | 5,2 |
-| Más de 8,5 córners | 67% | 50% | 76% | 80% |
-| Más de 9,5 córners | 57% | 50% | 67% | 70% |
-| Más de 10,5 córners | 48% | 50% | 38% | 40% |
+| Más de 8,5 córners | 64% | 45% | 76% | 80% |
+| Más de 9,5 córners | 55% | 45% | 67% | 70% |
+| Más de 10,5 córners | 45% | 45% | 38% | 40% |
 | Faltas cometidas | 10,3 | 10,4 | 9,5 | 9,0 |
 | Faltas recibidas | 10,6 | 10,6 | 8,8 | 9,0 |
 | Amarillas propias | 1,3 | 0,9 | 1,4 | 1,2 |
 | Amarillas del rival | 1,7 | 1,3 | 1,6 | 2,0 |
-| Rojas / partido | 0,10 | 0,10 | 0,10 | 0,20 |
+| Rojas / partido | 0,09 | 0,09 | 0,10 | 0,20 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Atalanta | Recibe Atalanta | Tarjetas Atalanta | Goles Napoli | Recibe Napoli | Tarjetas Napoli |
 |---|---|---|---|---|---|---|
 | 1-15' | 8 | 2 | 2 | 4 | 2 | 2 |
-| 16-30' | 4 | 7 | 2 | 4 | 5 | 1 |
-| 31-45' | 7 | 5 | 4 | 3 | 3 | 7 |
-| 46-60' | 4 | 9 | 4 | 7 | 4 | 5 |
+| 16-30' | 5 | 7 | 2 | 4 | 5 | 1 |
+| 31-45' | 7 | 5 | 5 | 3 | 3 | 7 |
+| 46-60' | 5 | 9 | 4 | 7 | 4 | 5 |
 | 61-75' | 7 | 2 | 6 | 5 | 7 | 7 |
-| 76-90' | 9 | 9 | 12 | 7 | 9 | 12 |
+| 76-90' | 10 | 9 | 12 | 7 | 9 | 12 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -125,36 +125,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Atalanta
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | Serie A | Atalanta 3-0 Genoa | casa | 5-3 | 20 (8) - 12 (3) | 1-1 |
 | 2026-12-10 | Conference League | Riga 1-6 Atalanta | fuera | 5-3 | 18 (10) - 18 (6) | 1-1 |
 | 2026-12-06 | Serie A | Lazio 2-2 Atalanta | fuera | 3-8 | 14 (8) - 15 (5) | 4-1 |
 | 2026-11-30 | Serie A | Lecce 1-2 Atalanta | fuera | 2-10 | 8 (4) - 20 (8) | 1-3 |
 | 2026-11-26 | Conference League | Borac Banja Luka 2-3 Atalanta | fuera | 6-4 | 22 (7) - 13 (2) | 2-2 |
 | 2026-11-22 | Serie A | Atalanta 4-4 Inter | casa | 5-6 | 15 (10) - 16 (6) | 2-1 |
-| 2026-11-08 | Serie A | Monza 0-1 Atalanta | fuera | 2-7 | 13 (7) - 22 (7) | 2-4 |
 
 ## Jugadores de Atalanta
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Éderson | M | 21 | 1493 | 4 | 0 | 19 | 0,9 | 13 | 0,6 | 25 | 24 | 1,1 | 3 | 0 |
+| Éderson | M | 22 | 1517 | 4 | 0 | 19 | 0,9 | 13 | 0,6 | 25 | 25 | 1,1 | 3 | 0 |
+| G. Scalvini | D | 18 | 1515 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 21 | 5 | 0,3 | 2 | 0 |
 | M. Carnesecchi | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| G. Scalvini | D | 17 | 1425 | 0 | 0 | 2 | 0,1 | 0 | 0,0 | 17 | 5 | 0,3 | 1 | 0 |
-| C. De Ketelaere | M | 20 | 1362 | 4 | 6 | 30 | 1,5 | 12 | 0,6 | 11 | 17 | 0,8 | 1 | 0 |
-| D. Zappacosta | D | 17 | 1261 | 1 | 2 | 10 | 0,6 | 5 | 0,3 | 13 | 2 | 0,1 | 2 | 0 |
-| N. Krstović | F | 20 | 1164 | 11 | 2 | 50 | 2,5 | 24 | 1,2 | 21 | 22 | 1,1 | 1 | 0 |
-| N. Zalewski | M | 19 | 1139 | 1 | 7 | 17 | 0,9 | 9 | 0,5 | 18 | 34 | 1,8 | 1 | 0 |
-| R. Bellanova | D | 15 | 1054 | 0 | 3 | 1 | 0,1 | 0 | 0,0 | 6 | 7 | 0,5 | 1 | 0 |
-| E. Elmas | M | 17 | 1028 | 4 | 2 | 16 | 0,9 | 8 | 0,5 | 9 | 3 | 0,2 | 1 | 1 |
+| C. De Ketelaere | M | 21 | 1428 | 4 | 6 | 30 | 1,4 | 12 | 0,6 | 11 | 17 | 0,8 | 1 | 0 |
+| D. Zappacosta | D | 18 | 1336 | 1 | 2 | 11 | 0,6 | 5 | 0,3 | 15 | 3 | 0,2 | 2 | 0 |
+| N. Krstović | F | 21 | 1251 | 12 | 2 | 55 | 2,6 | 27 | 1,3 | 24 | 24 | 1,1 | 1 | 0 |
+| N. Zalewski | M | 20 | 1229 | 1 | 7 | 20 | 1,0 | 12 | 0,6 | 18 | 37 | 1,9 | 1 | 0 |
+| R. Bellanova | D | 16 | 1144 | 0 | 3 | 1 | 0,1 | 0 | 0,0 | 6 | 8 | 0,5 | 1 | 0 |
+| E. Elmas | M | 18 | 1103 | 5 | 2 | 17 | 0,9 | 9 | 0,5 | 9 | 3 | 0,2 | 1 | 1 |
+| Mario Pasalic | M | 19 | 1063 | 0 | 0 | 15 | 0,8 | 5 | 0,3 | 6 | 4 | 0,2 | 1 | 0 |
 | L. Bernasconi | D | 16 | 1022 | 0 | 0 | 3 | 0,2 | 2 | 0,1 | 3 | 1 | 0,1 | 0 | 0 |
-| Mario Pasalic | M | 18 | 973 | 0 | 0 | 13 | 0,7 | 5 | 0,3 | 5 | 4 | 0,2 | 1 | 0 |
 | G. Gaetano | M | 15 | 907 | 1 | 2 | 8 | 0,5 | 3 | 0,2 | 11 | 15 | 1,0 | 1 | 1 |
-| S. Kolašinac | D | 13 | 822 | 1 | 0 | 2 | 0,2 | 1 | 0,1 | 6 | 4 | 0,3 | 1 | 0 |
-| J. Rowe | M | 15 | 816 | 2 | 1 | 24 | 1,6 | 12 | 0,8 | 13 | 30 | 2,0 | 2 | 0 |
-| T. Kristensen | D | 10 | 778 | 0 | 0 | 7 | 0,7 | 2 | 0,2 | 8 | 1 | 0,1 | 2 | 0 |
-| G. Scamacca | F | 15 | 725 | 3 | 1 | 18 | 1,2 | 10 | 0,7 | 10 | 15 | 1,0 | 1 | 0 |
-| L. Samardžić | M | 15 | 659 | 2 | 0 | 17 | 1,1 | 4 | 0,3 | 10 | 4 | 0,3 | 1 | 0 |
-| F. Kessié | M | 9 | 559 | 3 | 0 | 12 | 1,3 | 6 | 0,7 | 10 | 5 | 0,6 | 2 | 0 |
+| T. Kristensen | D | 11 | 868 | 0 | 0 | 7 | 0,6 | 2 | 0,2 | 8 | 1 | 0,1 | 2 | 0 |
+| S. Kolašinac | D | 14 | 837 | 1 | 0 | 2 | 0,1 | 1 | 0,1 | 6 | 4 | 0,3 | 1 | 0 |
+| J. Rowe | F | 16 | 831 | 2 | 2 | 24 | 1,5 | 12 | 0,8 | 13 | 30 | 1,9 | 2 | 0 |
+| G. Scamacca | F | 16 | 728 | 4 | 1 | 19 | 1,2 | 11 | 0,7 | 10 | 15 | 0,9 | 1 | 0 |
+| L. Samardžić | M | 16 | 674 | 2 | 0 | 18 | 1,1 | 4 | 0,2 | 10 | 4 | 0,2 | 1 | 0 |
+| F. Kessié | M | 10 | 634 | 3 | 0 | 13 | 1,3 | 6 | 0,6 | 10 | 6 | 0,6 | 2 | 0 |
 | O. Kossounou | D | 7 | 554 | 0 | 0 | 2 | 0,3 | 0 | 0,0 | 1 | 2 | 0,3 | 0 | 0 |
-| R. ObriÄ | D | 7 | 530 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 7 | 4 | 0,6 | 3 | 0 |
+| M. Sportiello | G | 6 | 540 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,2 | 0 | 0 |
 
 ## Últimos partidos de Napoli
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

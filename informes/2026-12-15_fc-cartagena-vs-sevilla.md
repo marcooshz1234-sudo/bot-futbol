@@ -1,47 +1,48 @@
 # FC Cartagena – Sevilla
 **Copa del Rey** · Round of 32 · 15/12/2026 21:00 (hora España) · Estadio Municipal Cartagonova
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 14:55_
+_Actualizadas: 14/12 21:45_
 
-- **1X2:** 1 **7.50**  ·  X **4.33**  ·  2 **1.44**
+- **1X2:** 1 **7.00**  ·  X **4.33**  ·  2 **1.45**
 - **Doble oportunidad:** 1X **2.62**  ·  12 **1.20**  ·  X2 **1.10**
-- **Ambos marcan:** Sí **1.75**  ·  No **2.00**
+- **Ambos marcan:** Sí **1.70**  ·  No **2.05**
 - **Goles más/menos:**
-    - 1,5: más **1.18** · menos **4.50**
-    - 2,5: más **1.62** · menos **2.25**
-    - 3,5: más **2.50** · menos **1.50**
-    - 4,5: más **4.50** · menos **1.18**
-    - 5,5: más **9.00** · menos **1.07**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.53** · menos **2.40**
+    - 3,5: más **2.25** · menos **1.57**
+    - 4,5: más **4.00** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.38** · menos **1.53**
-    - 2,5: más **5.50** · menos **1.14**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
 - **Goles del local:**
     - 0,5: más **1.57** · menos **2.25**
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **13.00** · menos **1.04**
 - **Goles del visitante:**
-    - 0,5: más **1.10** · menos **7.00**
-    - 1,5: más **1.50** · menos **2.50**
-    - 2,5: más **2.62** · menos **1.44**
-    - 3,5: más **5.50** · menos **1.14**
-    - 4,5: más **13.00** · menos **1.04**
-- **1X2 descanso:** 1 **6.00**  ·  X **2.50**  ·  2 **1.95**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.44** · menos **2.62**
+    - 2,5: más **2.25** · menos **1.57**
+    - 3,5: más **4.33** · menos **1.20**
+    - 4,5: más **10.00** · menos **1.06**
+- **1X2 descanso:** 1 **6.00**  ·  X **2.60**  ·  2 **1.91**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.18** · menos **4.50**
-    - 1,5: más **1.83** · menos **1.83**
-    - 2,5: más **3.75** · menos **1.25**
-    - 3,5: más **9.00** · menos **1.07**
-- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **3.25**  ·  2 **1.25**
-- **To Score In Both Halves By Teams:** 1 **6.50**  ·  2 **2.20**
-- **Win Both Halves:** 1 **26.00**  ·  2 **3.50**
-- **Results/Both Teams Score:** Home/Yes **11.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **3.00**  ·  Home/No **13.00**  ·  Draw/No **15.00**  ·  Away/No **2.62**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **2.88**
+- **To Win Either Half:** 1 **3.40**  ·  2 **1.25**
+- **To Score In Both Halves By Teams:** 1 **6.50**  ·  2 **2.00**
+- **Win Both Halves:** 1 **26.00**  ·  2 **3.40**
+- **Results/Both Teams Score:** Home/Yes **11.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **2.88**  ·  Home/No **15.00**  ·  Draw/No **15.00**  ·  Away/No **2.62**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **3.10**
 
 ## Estadísticas de equipo
 | | FC Cartagena (total) | FC Cartagena en casa | Sevilla (total) | Sevilla fuera |

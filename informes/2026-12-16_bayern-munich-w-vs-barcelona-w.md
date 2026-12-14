@@ -1,10 +1,10 @@
 # Bayern Munich W – Barcelona W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Uhlsport Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 14:55_
+_Actualizadas: 14/12 21:46_
 
 - **1X2:** 1 **5.75**  ·  X **4.50**  ·  2 **1.50**
 - **Doble oportunidad:** 1X **2.50**  ·  12 **1.17**  ·  X2 **1.12**
