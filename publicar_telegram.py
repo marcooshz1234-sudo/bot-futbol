@@ -507,6 +507,11 @@ def main(objetivo=None):
         from bot import cuota_baja
         from bot import mercado_prohibido
         from comprobar_post import bloquea   # 12/11: TODAS las reglas en un sitio (comprobar_post.py)
+        from comprobar_post import resumen_incompleto
+        ri = resumen_incompleto(p, control.get("textos", {}).get(p["id"]))
+        if ri:   # 14/12: el resumen espera (no caduca) hasta que todo esté resuelto y la cuenta cuadre
+            print(f"Resumen en espera {p['id']}: {ri}")
+            continue
         motivo = combi_no_pedida(p) or partido_caido(p) or cuota_baja(p, control.get("textos", {}).get(p["id"])) \
             or mercado_prohibido(p) or bloquea(p, control.get("textos", {}).get(p["id"]), red="telegram")
         if motivo:   # 07/11: combi con un partido aplazado o ya jugado: no se publica (12/11: ni con cuota < 1,35)

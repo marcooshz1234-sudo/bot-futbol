@@ -22,3 +22,11 @@ class CortoPrimeraParte(unittest.TestCase):
     def test_no_se_queda_en_gol(self):   # 14/12: la foto del lunes ponía «GOL» y «GOL + MÁS DE 1,5 GOLES»
         self.assertEqual(R._corto("Gol en la 1ª parte del Atalanta–Genoa", "x"), "Gol en la 1ª parte")
         self.assertEqual(R._corto("Más de 1,5 goles en Hull City–Tottenham", "x"), "Más de 1,5 goles")
+
+
+class ResumenIncompleto(unittest.TestCase):
+    def test_espera(self):   # 14/12: salió «3 de 3» con la doble en «comprobando»
+        import comprobar_post as C
+        src = open("publicar_telegram.py", encoding="utf-8").read()
+        self.assertIn("resumen_incompleto(p", src)
+        self.assertIsNone(C.resumen_incompleto({"id": "2026-12-14-pick-x", "texto": "1 de 1"}))

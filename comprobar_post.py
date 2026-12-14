@@ -92,10 +92,37 @@ def es_resultado(p):
     return bool(p.get("verde_de") or p.get("resultado") or any(k in pid for k in ("verde", "rojo", "balance")))
 
 
+def resumen_incompleto(p, texto=None):
+    """14/12 (Marcos: «avísame si ves que va a haber un error»; el resumen salió «3 de 3» con la doble aún en
+    «comprobando»): un resumen del día no sale si algún pick de ese día que salió en Telegram no está resuelto, ni si su
+    «x de y» no cuadra con los picks resueltos. Devuelve el motivo o None."""
+    if "-balance-" not in p.get("id", "") and "-resumen-dia" not in p.get("id", ""):
+        return None
+    import re as _re
+    dia = p["id"][:10]
+    try:
+        import resumen_dia as R
+        cola = leer(RAIZ / "publicaciones" / "cola.json", []) or []
+        datos = leer(RAIZ / "docs" / "datos.json", {}) or {}
+        solo = R.en_telegram(cola)
+        pend = [x["id"] for x in datos.get("publicados_hoy", []) if x["id"] in solo and x["id"][:10] == dia
+                and not any(k in x["id"] for k in R.LISTAS) and not x.get("lista") and x.get("estado") not in ("verde", "rojo", "anulada")]
+        if pend:
+            return f"aún sin resolver en Telegram: {', '.join(i[11:] for i in pend[:3])}"
+        rp = R.unicos(R.posts_dia(datos.get("publicados_hoy", []), dia, cola, solo))
+        m = _re.search(r"(\d+) de (\d+)", texto if texto is not None else p.get("texto") or "")
+        if m and rp and int(m.group(2)) != len(rp):
+            return f"dice «{m.group(0)}» pero hay {len(rp)} picks resueltos en Telegram"
+    except Exception as e:
+        print("resumen_incompleto:", e)
+    return None
+
+
 def comprobar(p, texto=None, otros=None, red=None):
     """Lista de (regla, motivo) que incumple el post. Vacía = se puede publicar."""
     if es_resultado(p):
-        return []
+        r_ = resumen_incompleto(p, texto)
+        return [("resumen", r_)] if r_ else []
     texto = texto if texto is not None else p.get("texto") or ""
     fallos = []
     # 15/11 (Marcos: «todo en español siempre» y nunca «el» delante de un país). Se mira el texto tal y como se
