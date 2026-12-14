@@ -10025,6 +10025,13 @@
     "repuesto_de": "2026-12-14-balance-auto",
     "nota": "14/12 23:00: el primero salió 3 de 3 (faltaba la doble); Marcos lo borró. Este es el bueno, 4/4",
     "enviado": "2026-12-14T23:00",
-    "mensaje_id": 875
+    "mensaje_id": 875,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
