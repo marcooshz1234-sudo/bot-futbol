@@ -1,9 +1,6 @@
 {
  "informe": "2026-12-13",
  "vistos": {
-  "prensa-1575253-ÁlexBaena": "2026-12-11T01:58",
-  "prensa-1550236-ÁlexBaena": "2026-12-11T01:58",
-  "prensa-1552847-ÁlexBaena": "2026-12-11T01:58",
   "regla-escudos-2026-12-12-combi-partido-1575250": "2026-12-11T02:59",
   "regla-escudos-2026-12-12-combi-partido-1552852": "2026-12-11T04:42",
   "repe-2026-12-12-1552848|Match Winner|Home": "2026-12-11T05:13",
@@ -289,7 +286,9 @@
   "prensa-1550231-61bccf68": "2026-12-14T00:08",
   "bucle-avisos-2026121400": "2026-12-14T00:08",
   "api-2026-12-14": "2026-12-14T00:27",
-  "bucle-avisos-2026121401": "2026-12-14T01:09"
+  "bucle-avisos-2026121401": "2026-12-14T01:09",
+  "prensa-1570487-0190e837": "2026-12-14T02:01",
+  "bucle-avisos-2026121402": "2026-12-14T02:01"
  },
  "abiertos": [
   {
@@ -309,44 +308,36 @@
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-lista-corners, combi-tres, loca-th-0100-lista-corners)"
   },
   {
-   "clave": "repe-2026-12-14-1570487|Both Teams Score|Yes",
-   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2300-x500, loca-th-0030-x100)"
+   "clave": "repe-2026-12-14-1570487|Home Player Shots|Roberto Fernandez - 3",
+   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2330-escudos, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-14-1557512|Total - Home|Over 0.5",
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, estrella-1557512, loca-th-0200-x50)"
   },
   {
-   "clave": "repe-2026-12-14-1570487|Home Player Shots|Roberto Fernandez - 3",
-   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2330-escudos, loca-th-0030-x100)"
-  },
-  {
-   "clave": "repe-2026-12-14-1550227|Away Player Shots|Johan Vasquez - 1",
-   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, estrella-1550227, loca-th-0030-x100)"
-  },
-  {
-   "clave": "repe-2026-12-14-1550231|Total - Away|Over 0.5",
-   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-0030-x100, loca-th-0200-x50)"
+   "clave": "repe-2026-12-14-1570487|Both Teams Score|Yes",
+   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2300-x500, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-14-1550231|Goals Over/Under - Second Half|Over 1.5",
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2300-x500, loca-th-0030-x100)"
   },
   {
+   "clave": "repe-2026-12-14-1550231|Total - Away|Over 0.5",
+   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-0030-x100, loca-th-0200-x50)"
+  },
+  {
    "clave": "repe-2026-12-14-1550227|Double Chance|Draw/Away",
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2230-tapados, loca-th-0030-x100)"
   },
   {
+   "clave": "repe-2026-12-14-1550227|Away Player Shots|Johan Vasquez - 1",
+   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, estrella-1550227, loca-th-0030-x100)"
+  },
+  {
    "clave": "repe-2026-12-14-1557512|Double Chance|Home/Draw",
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2230-tapados, loca-th-noche-2300-x500, loca-th-0600-x50)"
-  },
-  {
-   "clave": "repe-2026-12-14-1557512|Corners Over Under|Over 9.5",
-   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-x500, loca-th-0200-x50, loca-th-0300-x500)"
-  },
-  {
-   "clave": "repe-2026-12-14-1570487|Away Corners Over/Under|Over 4.5",
-   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-x500, loca-th-0200-x50, loca-th-0400-reto)"
   },
   {
    "clave": "repe-2026-12-14-1550227|To Win Either Half|Away",
@@ -357,12 +348,20 @@
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-x500, loca-th-0300-x500, loca-th-0400-reto)"
   },
   {
-   "clave": "repe-2026-12-14-1570487|Goals Over/Under - Second Half|Over 1.5",
-   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-x500, loca-th-noche-2330-escudos, loca-th-0200-x50)"
+   "clave": "repe-2026-12-14-1570487|Away Corners Over/Under|Over 4.5",
+   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-x500, loca-th-0200-x50, loca-th-0400-reto)"
   },
   {
    "clave": "repe-2026-12-14-1550231|Both Teams Score|Yes",
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-x500, loca-th-0300-x500, loca-th-0500-x100)"
+  },
+  {
+   "clave": "repe-2026-12-14-1570487|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-x500, loca-th-noche-2330-escudos, loca-th-0200-x50)"
+  },
+  {
+   "clave": "repe-2026-12-14-1557512|Corners Over Under|Over 9.5",
+   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-x500, loca-th-0200-x50, loca-th-0300-x500)"
   },
   {
    "clave": "repe-2026-12-14-1557512|Both Teams Score|Yes",
@@ -373,16 +372,12 @@
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-0030-x100, loca-th-0300-x500, loca-th-0400-reto)"
   },
   {
-   "clave": "repe-2026-12-14-1570487|Corners 1x2|Away",
-   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0500-x100, loca-th-0600-x50)"
-  },
-  {
    "clave": "repe-2026-12-14-1570487|To Score In Both Halves By Teams|Home",
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0600-x50, loca-th-0800-x1000)"
   },
   {
-   "clave": "repe-2026-12-14-1550227|Corners 1x2|Away",
-   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-0400-reto, loca-th-0500-x100, loca-th-0700-x500)"
+   "clave": "repe-2026-12-14-1570487|Corners 1x2|Away",
+   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-0300-x500, loca-th-0500-x100, loca-th-0600-x50)"
   },
   {
    "clave": "repe-2026-12-14-1550231|To Score In Both Halves By Teams|Home",
@@ -393,15 +388,23 @@
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-0400-reto, loca-th-0700-x500, loca-th-0800-x1000)"
   },
   {
+   "clave": "repe-2026-12-14-1550227|Corners 1x2|Away",
+   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-0400-reto, loca-th-0500-x100, loca-th-0700-x500)"
+  },
+  {
    "clave": "prensa-1557512-d821420b",
-   "t": "📰 Hull City–Tottenham: «Tottenham, sin nueve jugadores ante Hull City; Mathys Tel vuelve de su lesión» (懂球帝) · tenemos 9 post(s) de este partido: combi-tres, estrella-1557512, loca-th-0200-x50, loca-th-0300-x500, loca-th-0400-reto, loca-th-0500-x100, loca-th-0600-x50, loca-th-0700-x500, loca-th-0800-x1000"
+   "t": "📰 Hull City–Tottenham: «Tottenham, sin nueve jugadores ante Hull City; Mathys Tel vuelve de su lesión» (懂球帝) · tenemos 8 post(s) de este partido: combi-tres, estrella-1557512, loca-th-0300-x500, loca-th-0400-reto, loca-th-0500-x100, loca-th-0600-x50, loca-th-0700-x500, loca-th-0800-x1000"
+  },
+  {
+   "clave": "prensa-1570487-0190e837",
+   "t": "📰 Espanyol–Celta Vigo: «Celta vs Espanyol: Giráldez topa con su 'coco' en horas bajas» (MARCA) · tenemos 6 post(s) de este partido: combi-tres, loca-th-0300-x500, loca-th-0400-reto, loca-th-0500-x100, loca-th-0600-x50, loca-th-0800-x1000"
   },
   {
    "clave": "prensa-1550227-0f9fca4d",
-   "t": "📰 Atalanta–Genoa: «Atalanta-Genoa, Serie A el lunes: el Atalanta llega con tres bajas» (Tu Futbolero) · tenemos 7 post(s) de este partido: estrella-1550227, loca-th-0200-x50, loca-th-0300-x500, loca-th-0400-reto, loca-th-0500-x100, loca-th-0700-x500, loca-th-0800-x1000"
+   "t": "📰 Atalanta–Genoa: «Atalanta-Genoa, Serie A el lunes: el Atalanta llega con tres bajas» (Tu Futbolero) · tenemos 6 post(s) de este partido: estrella-1550227, loca-th-0300-x500, loca-th-0400-reto, loca-th-0500-x100, loca-th-0700-x500, loca-th-0800-x1000"
   },
   {
-   "clave": "bucle-avisos-2026121401",
+   "clave": "bucle-avisos-2026121402",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -409,8 +412,18 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-14T01:50",
+ "revisado": "2026-12-14T02:01",
  "historial": [
+  {
+   "hora": "2026-12-14T02:01",
+   "t": "📰 Espanyol–Celta Vigo: «Celta vs Espanyol: Giráldez topa con su 'coco' en horas bajas» (MARCA) · tenemos 6 post(s) de este partido: combi-tres, loca-th-0300-x500, loca-th-0400-reto, loca-th-0500-x100, loca-th-0600-x50, loca-th-0800-x1000",
+   "k": "prensa-1570487-0190e837"
+  },
+  {
+   "hora": "2026-12-14T02:01",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026121402"
+  },
   {
    "hora": "2026-12-14T01:09",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
@@ -700,16 +713,6 @@
    "hora": "2026-12-13T06:01",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026121306"
-  },
-  {
-   "hora": "2026-12-13T05:01",
-   "t": "📰 Real Madrid–Osasuna: «Real Madrid vs Osasuna: hora, canal de TV, forma, cara a cara y lesiones | LaLiga | All Football» (懂球帝) · tenemos 11 post(s) de este partido: ganadores-laliga, loca-th-0800-reto, loca-th-1500-x100, loca-th-1520-x50, loca-th-1620-x500, loca-th-1640-x1000, loca-th-1800-x50, loca-th-1820-x500, loca-th-1940-x100, loca-th-2000-x500, loca-th-2020-x100",
-   "k": "prensa-1570490-a12f6247"
-  },
-  {
-   "hora": "2026-12-13T05:01",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121305"
   }
  ]
 }
