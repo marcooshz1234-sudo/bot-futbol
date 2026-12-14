@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 15:57",
+ "actualizado": "2026-12-14 16:07",
  "redes": {
   "instagram": {
    "seguidores": 61,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4496,
-   "hoy": 9,
+   "seguidores": 4497,
+   "hoy": 10,
    "serie": [
     4460,
     4469,
@@ -24,7 +24,7 @@
     4478,
     4481,
     4487,
-    4496
+    4497
    ]
   },
   "facebook": {
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 572,
-   "hoy": 2,
+   "seguidores": 571,
+   "hoy": 1,
    "serie": [
     572,
     569,
@@ -50,7 +50,7 @@
     566,
     570,
     570,
-    572
+    571
    ]
   }
  },
@@ -58,9 +58,9 @@
  "total_hoy": 11,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "16:00",
+  "hora": "16:30",
   "dia": "2026-12-14",
-  "titulo": "Reto de 1 a 801"
+  "titulo": "Doble del día, dos que vemos muy claro"
  },
  "ayer": {
   "aciertos": 8,
@@ -384,9 +384,9 @@
   },
   "2026-12-14": {
    "instagram": 61,
-   "threads": 4496,
+   "threads": 4497,
    "facebook": 1,
-   "telegram": 572
+   "telegram": 571
   }
  },
  "tipos_instagram": {
