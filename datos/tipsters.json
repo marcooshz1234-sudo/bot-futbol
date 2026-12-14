@@ -10722,5 +10722,25 @@
    "liga": "Copa del Rey",
    "prob_cuota": 0.752
   }
+ },
+ {
+  "tipster": "ENZO TIPSTER🇦🇷",
+  "fuente": "-1002819019921/7305",
+  "dia": "2026-12-14",
+  "local": "Atalanta",
+  "visitante": "Genoa",
+  "partido_id": 1550227,
+  "texto": "Gana el Atalanta",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.78,
+  "stake": 1,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Serie A",
+   "cuota_bet365": 1.83,
+   "prob_cuota": 0.562
+  }
  }
 ]

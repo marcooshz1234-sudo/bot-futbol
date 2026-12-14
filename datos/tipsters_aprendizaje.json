@@ -136,7 +136,7 @@
    "prob_cuota": 4.813
   },
   "ENZO TIPSTER🇦🇷": {
-   "n": 10,
+   "n": 11,
    "verdes": 3,
    "rojos": 3,
    "nulos": 0,
@@ -249,7 +249,7 @@
  },
  "mercado": {
   "Match Winner Home": {
-   "n": 63,
+   "n": 64,
    "verdes": 42,
    "rojos": 17,
    "nulos": 0,
@@ -2229,11 +2229,18 @@
    "unidades": 1.21,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.452
+  },
+  "Atalanta": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "razon": {
   "sin razón": {
-   "n": 242,
+   "n": 243,
    "verdes": 106,
    "rojos": 46,
    "nulos": 0,
@@ -2307,7 +2314,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 142,
+   "n": 143,
    "verdes": 51,
    "rojos": 28,
    "nulos": 0,
@@ -2397,7 +2404,7 @@
    "prob_cuota": 14.02
   },
   "Serie A": {
-   "n": 29,
+   "n": 30,
    "verdes": 5,
    "rojos": 4,
    "nulos": 0,
@@ -2523,7 +2530,7 @@
    "prob_cuota": 38.963
   },
   "local": {
-   "n": 105,
+   "n": 106,
    "verdes": 68,
    "rojos": 29,
    "nulos": 0,
@@ -2543,7 +2550,7 @@
  },
  "por_que": {
   "—": {
-   "n": 323,
+   "n": 324,
    "verdes": 103,
    "rojos": 59,
    "nulos": 0,
@@ -2617,7 +2624,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 385,
+   "n": 386,
    "verdes": 140,
    "rojos": 66,
    "nulos": 0,
