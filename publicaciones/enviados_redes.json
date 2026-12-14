@@ -8722,5 +8722,16 @@
   "errores_redes": {
    "threads": "caducado: no salió a tiempo"
   }
+ },
+ "2026-12-14-loca-th-0700-x500": {
+  "redes": {
+   "instagram": null,
+   "instagram_reel": null,
+   "instagram_story": null,
+   "facebook": null
+  },
+  "errores_redes": {
+   "threads": "500: An unknown error has occurred."
+  }
  }
 }
