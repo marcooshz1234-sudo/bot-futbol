@@ -33027,8 +33027,8 @@
       "1570487|To Score In Both Halves By Teams|Home"
     ],
     "cuotas": [
-      4.1,
-      2.75,
+      4.2,
+      3.0,
       5.5,
       4.5,
       4.0
@@ -33042,7 +33042,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-14T06:34"
   },
   {
     "id": "2026-12-14-pick-seguro",
