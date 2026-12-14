@@ -33631,7 +33631,7 @@
       3.2,
       5.0,
       5.5,
-      4.5,
+      4.33,
       4.0
     ],
     "solo_en": [
@@ -33643,7 +33643,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-14T17:04"
   },
   {
     "id": "2026-12-14-loca-th-1900-lista-corners",
