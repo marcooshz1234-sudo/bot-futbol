@@ -8716,10 +8716,11 @@
    "instagram": null,
    "instagram_reel": null,
    "instagram_story": null,
-   "facebook": null
+   "facebook": null,
+   "threads": null
   },
   "errores_redes": {
-   "threads": "500: An unknown error has occurred."
+   "threads": "caducado: no salió a tiempo"
   }
  }
 }
