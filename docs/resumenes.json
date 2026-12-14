@@ -5741,14 +5741,14 @@
   },
   "2026-12-14": {
     "dia": "2026-12-14",
-    "total": 4,
+    "total": 5,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 4,
+      "pendiente": 5,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 4
+      "sin_resolver": 5
     },
     "combis": [
       {
@@ -5774,13 +5774,19 @@
         "titulo": "🤑 COMBI x428 🤑",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-14-loca-th-0400-reto",
+        "titulo": "💶 RETO: DE 1€ A 398€ 💶",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 16
+      "total": 21
     },
-    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 107 🎰 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 LA DE x54,53 🧨 · 54,53 · pendiente\n⏳ 🤑 COMBI x428 🤑 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 107 🎰 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 LA DE x54,53 🧨 · 54,53 · pendiente\n⏳ 🤑 COMBI x428 🤑 · pendiente\n⏳ 💶 RETO: DE 1€ A 398€ 💶 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 5 sin resolver"
   }
 }
