@@ -12037,13 +12037,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16954",
-   "fecha": "2026-12-08T04:52",
-   "texto": "10/10 EDICIONES DICIEMBRE ✅\n\n23/24 EDICIONES NOVIEMBRE ✅ \n\n132/141 EN LAS ÚLTIMAS ✅",
-   "foto": false,
-   "visto": "2026-12-08T04:53"
-  },
-  {
    "id": "-1001393609245/16955",
    "fecha": "2026-12-08T05:02",
    "texto": "",
@@ -13522,6 +13515,14 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-14T02:41"
+  },
+  {
+   "id": "-1001393609245/17158",
+   "fecha": "2026-12-14T16:03",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-14T16:09",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17158.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
@@ -25058,13 +25059,6 @@
  ],
  "ICARDI | PICKS": [
   {
-   "id": "-1002192352571/5373",
-   "fecha": "2026-11-16T22:37",
-   "texto": "Lo del parón de selecciones…. menos mal que mañana es el último día🥲🙏🏾",
-   "foto": false,
-   "visto": "2026-11-23T15:41"
-  },
-  {
    "id": "-1002192352571/5374",
    "fecha": "2026-11-17T15:11",
    "texto": "https://x.com/icardipicks/status/2122694100163895629?a=gr_2CE2815Z3NHyN724&s=46",
@@ -26555,6 +26549,21 @@
    "texto": "Para el VIP de hoy tengo una combi bastante golosa\n\nDejo toda la información en 10 minutos❗",
    "foto": false,
    "visto": "2026-12-14T15:56"
+  },
+  {
+   "id": "-1002192352571/5595",
+   "fecha": "2026-12-14T15:59",
+   "texto": "Abro plazas en 15m🚨",
+   "foto": false,
+   "visto": "2026-12-14T16:09"
+  },
+  {
+   "id": "-1002192352571/5594",
+   "fecha": "2026-12-14T15:59",
+   "texto": "Apuesta VIP del LUNES\n\n👉🏽 APUESTA PRINCIPAL CUOTA 2.10\n\n👉🏽 COMBI CUOTA 5.40\n\n👉🏽 FUNBET CUOTA 41\n\n*todas argumentadas\n\n❗PLAZAS LIMITADAS❗",
+   "foto": true,
+   "visto": "2026-12-14T16:09",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5594.jpg"
   }
  ],
  "Messi apuestas": [
