@@ -10794,7 +10794,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.602
-  }
+  },
+  "estado": null,
+  "marcador": [
+   1,
+   1
+  ]
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -10821,7 +10826,12 @@
    "prob_cuota": 0.621,
    "prob_pinnacle": 0.566,
    "valor_pinnacle": -0.089
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   3,
+   2
+  ]
  },
  {
   "tipster": "LOLITA BETS",
@@ -10841,6 +10851,36 @@
    "liga": "La Liga",
    "cuota_bet365": 1.4,
    "prob_cuota": 0.312
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   1,
+   1
+  ]
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/48143",
+  "dia": "2026-12-14",
+  "local": "Espanyol",
+  "visitante": "Celta Vigo",
+  "partido_id": 1570487,
+  "texto": "Más de 5,5 goles en Espanyol–Celta Vigo",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 5.5",
+  "cuota": 3.5,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 17.0,
+   "prob_cuota": 0.286
+  },
+  "estado": "rojo",
+  "marcador": [
+   1,
+   1
+  ]
  }
 ]
