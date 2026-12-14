@@ -95,7 +95,7 @@
    "justa": 1.9,
    "ev": 0.054,
    "fuente": "las otras casas",
-   "edad_h": 4.4
+   "edad_h": 4.8
   },
   {
    "local": "Zaragoza",
@@ -106,7 +106,7 @@
    "justa": 1.8,
    "ev": 0.0,
    "fuente": "las otras casas",
-   "edad_h": 4.4
+   "edad_h": 4.8
   },
   {
    "local": "Espanyol",
@@ -117,7 +117,7 @@
    "justa": 1.93,
    "ev": -0.009,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Benfica",
@@ -128,7 +128,7 @@
    "justa": 1.42,
    "ev": -0.013,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Zamora",
@@ -139,7 +139,7 @@
    "justa": 1.76,
    "ev": -0.017,
    "fuente": "las otras casas",
-   "edad_h": 4.4
+   "edad_h": 4.8
   },
   {
    "local": "FC Cartagena",
@@ -150,7 +150,7 @@
    "justa": 1.53,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 4.4
+   "edad_h": 4.8
   },
   {
    "local": "Antequera",
@@ -161,7 +161,7 @@
    "justa": 1.53,
    "ev": -0.019,
    "fuente": "las otras casas",
-   "edad_h": 4.4
+   "edad_h": 4.8
   },
   {
    "local": "Bologna",
@@ -172,11 +172,11 @@
    "justa": 1.99,
    "ev": -0.02,
    "fuente": "las otras casas",
-   "edad_h": 4.4
+   "edad_h": 4.8
   }
  ],
  "ultima": {
-  "hora": "2026-12-14T19:22",
+  "hora": "2026-12-14T19:43",
   "revisadas": 0,
   "mejor": null
  },
