@@ -9888,6 +9888,13 @@
       "telegram"
     ],
     "enviado": "2026-12-14T21:03",
-    "mensaje_id": 870
+    "mensaje_id": 870,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
