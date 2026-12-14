@@ -95,7 +95,7 @@
    "justa": 1.41,
    "ev": 0.024,
    "fuente": "las otras casas",
-   "edad_h": 1.6
+   "edad_h": 1.9
   },
   {
    "local": "Zaragoza",
@@ -106,7 +106,7 @@
    "justa": 1.92,
    "ev": 0.014,
    "fuente": "las otras casas",
-   "edad_h": 1.6
+   "edad_h": 1.9
   },
   {
    "local": "Bologna",
@@ -117,11 +117,11 @@
    "justa": 1.99,
    "ev": -0.02,
    "fuente": "las otras casas",
-   "edad_h": 1.6
+   "edad_h": 1.9
   }
  ],
  "ultima": {
-  "hora": "2026-12-14T23:20",
+  "hora": "2026-12-14T23:40",
   "revisadas": 0,
   "mejor": null
  },
