@@ -9838,5 +9838,40 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-14-estrella-1550231",
+    "fecha": "2026-12-14T20:18",
+    "texto": "Hoy hay partidazo: Juventus 🆚 Monza 🇮🇹⭐\n🎉 Esta es por diversión: stake mínimo 🤏\n\nVamos con la combi del partido estrella (20:45) 🔥\n\n🍀 Gustavo Varela: 2+ tiros\n🍀 Dany Mota comete 1+ faltas\n🍀 Monza hace más de 2,5 córners\n🍀 Monza marca\n\n📈 Cuota @4,43 aprox.",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550231|Away Player Shots|Gustavo Varela - 2",
+      "1550231|Player Fouls Committed|Dany Mota - 1",
+      "1550231|Away Corners Over/Under|Over 2.5",
+      "1550231|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.4,
+      1.25,
+      1.62,
+      1.8
+    ],
+    "espera_alineacion": true,
+    "tarjeta": {
+      "local": "Juventus",
+      "visitante": "Monza",
+      "id_l": 496,
+      "id_v": 1579,
+      "logo_l": "https://media.api-sports.io/football/teams/496.png",
+      "logo_v": "https://media.api-sports.io/football/teams/1579.png",
+      "fecha": "2026-12-14T20:45",
+      "liga": "Serie A"
+    },
+    "solo_redes": true,
+    "cuota_total": 4.43,
+    "cuota_calculada": true,
+    "alineacion_ok": true
   }
 ]

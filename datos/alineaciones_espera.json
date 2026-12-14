@@ -76,7 +76,7 @@
   "1550232": "2026-12-13T12:01:00.052052+01:00",
   "1557510": "2026-12-13T19:32:34.000045+01:00",
   "1550227": "2026-12-14T18:00:34.221702+01:00",
-  "1550231": "2026-12-14T20:14:58.328954+01:00"
+  "1550231": "2026-12-14T20:18:23.287648+01:00"
  },
  "xi": {
   "1528984": {
@@ -3892,6 +3892,73 @@
     "T. Baldanzi",
     "Vítinha",
     "Éderson"
+   ]
+  },
+  "1550231": {
+   "xi": [
+    "G. Vicario",
+    "P. Kalulu",
+    "Bremer",
+    "J. Lucumí",
+    "Z. Çelik",
+    "W. McKennie",
+    "T. Koopmeiners",
+    "A. Cambiaso",
+    "Francisco Conceição",
+    "Kerim-Sam Alajbegović",
+    "N. Woltemade",
+    "D. Thiam",
+    "E. Kouadio",
+    "J. Ziółkowski",
+    "A. Carboni",
+    "I. Touré",
+    "L. Colombo",
+    "M. Pessina",
+    "Ricardo Mangas",
+    "Dany Mota",
+    "Jay Robinson",
+    "Gustavo Varela"
+   ],
+   "no_titulares": [
+    "A. Bakoune",
+    "A. Colpani",
+    "A. Durmiši",
+    "A. Merola",
+    "A. Milik",
+    "A. Owusu",
+    "A. Strajnar",
+    "C. Ngonge",
+    "C. Pinsoglio",
+    "D. Elimoghale",
+    "D. Rugani",
+    "Douglas Luiz",
+    "E. Akinsanmiro",
+    "E. Zeballos",
+    "E. Zhegrova",
+    "F. Gatti",
+    "F. Pagnucco",
+    "J. Boga",
+    "J. Cabal",
+    "J. Ekhator",
+    "L. Kelly",
+    "L. Lucchesi",
+    "M. Folorunsho",
+    "M. Mout",
+    "M. Ondoa",
+    "N. González",
+    "N. Törnqvist",
+    "Neto",
+    "O. Forson",
+    "P. Ciurria",
+    "P. Cutrone",
+    "P. Sarr",
+    "R. Kolo Muani",
+    "Riccardo Adrian Radu",
+    "S. Birindelli",
+    "S. Goglichidze",
+    "Stefano Turco",
+    "V. Antov",
+    "Y. Maye"
    ]
   }
  }
