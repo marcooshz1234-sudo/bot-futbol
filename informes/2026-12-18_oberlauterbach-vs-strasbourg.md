@@ -1,10 +1,10 @@
 # Oberlauterbach – Strasbourg
 **Coupe de France** · Round of 64 · 18/12/2026 20:45 (hora España) · Stade de la Meinau
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Actualizadas: 13/12 12:31_
+_Actualizadas: 14/12 14:56_
 
 - **1X2:** 1 **41.00**  ·  X **17.00**  ·  2 **1.04**
 - **Doble oportunidad:** 1X **13.00**  ·  12 **1.02**  ·  X2 **1.00**
@@ -23,6 +23,9 @@ _Actualizadas: 13/12 12:31_
     - 2,5: más **2.62** · menos **1.44**
     - 3,5: más **5.50** · menos **1.14**
     - 4,5: más **13.00** · menos **1.04**
+- **Córners más/menos:**
+    - 9: más **1.85** · menos **1.95**
+    - 9,5: más **2.10** · menos **1.67**
 - **1X2 descanso:** 1 **34.00**  ·  X **5.50**  ·  2 **1.14**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.06** · menos **10.00**
@@ -34,6 +37,7 @@ _Actualizadas: 13/12 12:31_
 - **To Score In Both Halves By Teams:** 1 **26.00**  ·  2 **1.22**
 - **Win Both Halves:** 2 **1.36**
 - **Results/Both Teams Score:** Home/Yes **51.00**  ·  Draw/Yes **19.00**  ·  Away/Yes **3.25**  ·  Home/No **51.00**  ·  Draw/No **29.00**  ·  Away/No **1.36**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
 
 ## Estadísticas de equipo
 | | Oberlauterbach (total) | Oberlauterbach en casa | Strasbourg (total) | Strasbourg fuera |

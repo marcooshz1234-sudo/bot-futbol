@@ -1,10 +1,50 @@
 # FC Lugano – St. Truiden
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · AIL Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 14:56_
+
+- **1X2:** 1 **2.10**  ·  X **3.60**  ·  2 **3.00**
+- **Doble oportunidad:** 1X **1.36**  ·  12 **1.28**  ·  X2 **1.70**
+- **Ambos marcan:** Sí **1.44**  ·  No **2.62**
+- **Goles más/menos:**
+    - 1,5: más **1.14** · menos **5.50**
+    - 2,5: más **1.53** · menos **2.40**
+    - 3,5: más **2.25** · menos **1.57**
+    - 4,5: más **4.00** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
+- **Goles del local:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **Goles del visitante:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
+- **1X2 descanso:** 1 **2.62**  ·  X **2.50**  ·  2 **3.40**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **3.50**  ·  No **1.28**
+- **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
+- **To Win Either Half:** 1 **1.57**  ·  2 **1.83**
+- **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **3.40**
+- **Win Both Halves:** 1 **6.50**  ·  2 **10.00**
+- **Results/Both Teams Score:** Home/Yes **3.60**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.75**  ·  Home/No **4.50**  ·  Draw/No **17.00**  ·  Away/No **7.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.73**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.25**
+- **Away Player Shots On Target Total:** Kota Takai **19.00**  ·  Jeremy Kandje Mbambi **12.00**  ·  Nathanael Mbuku **23.00**
+- **Anytime Goal Scorer:** Samed Bazdar **2.75**  ·  Joel Bichsel **9.50**  ·  Visar Musliu **13.00**  ·  Ezgjan Alioski **4.00**  ·  Ahmed Kendouci **5.50**  ·  Shogo Taniguchi **11.00**  ·  Kota Takai **9.50**  ·  Kaito Matsuzawa **4.50**  ·  Ryan Merlen **5.00**  ·  Damian Kelvin **9.50**  ·  Illyes Benachour **3.40**  ·  Jay-David Mbalanda **2.40**  ·  Albian Ajeti **2.30**  ·  Jeremy Kandje Mbambi **8.50**  ·  Beckham Castro **2.88**  ·  Joao Victor Carbone **9.50**  ·  Taiga Hata **6.50**  ·  Ryotaro Araki **3.50**  ·  Robert-Jan Vanwesemael **8.50**  ·  Alouis Diriken **7.00**  ·  Wolke Janssens **11.00**  ·  Abdoulage Sissako **7.00**  ·  Claudio Cassano **3.50**  ·  Joederik Pupe **8.50**  ·  Ilias Sebaoui **3.50**  ·  Oumar Diouf **2.75**  ·  Arbnor Muja **3.40**  ·  Dereck Moncada **2.88**  ·  Nathanael Mbuku **3.75**  ·  Elias Pihlstrom **3.50**  ·  Nelson Ishiwatari **3.75**  ·  Shion Shinkawa **3.40**  ·  Daniel Dos Santos **2.75**  ·  Renato Steffen **3.75**  ·  Yanis Cimignani **3.75**  ·  Uran Bislimi **5.00**  ·  Anto Grgic **5.50**  ·  Antonios Papadopoulos **9.50**  ·  Lars Lukas Mai **11.00**  ·  Martim Marques **8.50**  ·  Mattia Zanotti **9.50**  ·  Frederic Soelle **2.75**  ·  Nicolo Puddu **3.50**  ·  Jason Parente **4.00**  ·  Bekhruzdjon Karimov **7.00**  ·  Gjan Ajdin **7.50**  ·  Christian Raffa **3.20**  ·  Kevin Behrens **2.30**  ·  Hannes Delcroix **7.50**
 
 ## Estadísticas de equipo
 | | FC Lugano (total) | FC Lugano en casa | St. Truiden (total) | St. Truiden fuera |

@@ -1,10 +1,50 @@
 # Twente – Kairat Almaty
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · De Grolsch Veste
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 14:56_
+
+- **1X2:** 1 **1.17**  ·  X **7.00**  ·  2 **12.00**
+- **Doble oportunidad:** 1X **1.05**  ·  12 **1.10**  ·  X2 **5.00**
+- **Ambos marcan:** Sí **1.83**  ·  No **1.83**
+- **Goles más/menos:**
+    - 1,5: más **1.10** · menos **7.00**
+    - 2,5: más **1.36** · menos **3.10**
+    - 3,5: más **1.83** · menos **1.83**
+    - 4,5: más **3.00** · menos **1.36**
+    - 5,5: más **5.50** · menos **1.14**
+    - 6,5: más **10.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 1,5: más **1.22** · menos **4.00**
+    - 2,5: más **1.67** · menos **2.10**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **11.00** · menos **1.05**
+- **Goles del visitante:**
+    - 0,5: más **1.80** · menos **1.91**
+    - 1,5: más **5.00** · menos **1.17**
+- **1X2 descanso:** 1 **1.50**  ·  X **3.10**  ·  2 **10.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **1.10**  ·  2 **5.00**
+- **To Score In Both Halves By Teams:** 1 **1.62**  ·  2 **9.00**
+- **Win Both Halves:** 1 **2.20**  ·  2 **51.00**
+- **Results/Both Teams Score:** Home/Yes **2.50**  ·  Draw/Yes **8.50**  ·  Away/Yes **19.00**  ·  Home/No **2.00**  ·  Draw/No **26.00**  ·  Away/No **23.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **3.25**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **3.75**
+- **Away Player Shots On Target Total:** Edmilson de Paula **23.00**  ·  Younes Taha **11.00**  ·  Thomas Van den Belt **6.00**  ·  Aleksandr Martynovich **29.00**  ·  Ramiz Zerrouki **19.00**  ·  Olzhas Baybek **29.00**  ·  Damir Kasabulat **51.00**  ·  Luis Mata **81.00**  ·  Adilet Sadybekov **41.00**  ·  Guilherme Peixoto **23.00**  ·  Alexander Mrynskiy **41.00**  ·  Benjamin Nagel **23.00**  ·  Jorge Jorginho **29.00**  ·  Wout Weghorst **2.75**  ·  Daan Rots **12.00**  ·  Gijs Besselink **15.00**  ·  Bart van Rooij **11.00**  ·  Julien Mesbahi **9.50**  ·  Max Bruns **12.00**  ·  Daouda Weidmann **15.00**  ·  Kristian Hlynsson **19.00**  ·  Aske Adelgaard **34.00**  ·  Robin Propper **13.00**  ·  Sondre Orjasaeter **12.00**  ·  Naci Unuvar **13.00**  ·  Stav Lemkin **9.00**  ·  Krzysztof Kurowski **29.00**  ·  Erkin Tapalov **81.00**  ·  Lucas Vennegoor of Hesselink **3.75**  ·  Ruud Nijstad **11.00**
+- **Anytime Goal Scorer:** Edmilson de Paula **5.00**  ·  Younes Taha **2.25**  ·  Michal Rosiak **3.50**  ·  Thomas Van den Belt **3.00**  ·  Aleksandr Martynovich **23.00**  ·  Oiva Jukkola **7.50**  ·  Ramiz Zerrouki **4.00**  ·  Marko Pjaca **2.25**  ·  Jaakko Oksanen **12.00**  ·  Ramazan Bagdat **5.00**  ·  Olzhas Baybek **8.50**  ·  Ismail Bekbolat **5.50**  ·  Damir Kasabulat **19.00**  ·  Lev Kurgin **15.00**  ·  Luis Mata **15.00**  ·  Adilet Sadybekov **15.00**  ·  Aleksandr Shirobokov **12.00**  ·  Guilherme Peixoto **5.00**  ·  Alexander Mrynskiy **10.00**  ·  Azamat Tuyakbayev **6.50**  ·  Daniyar Tashpulatov **12.00**  ·  Benjamin Nagel **5.00**  ·  Jorge Jorginho **6.50**  ·  Wout Weghorst **1.73**  ·  Daan Rots **2.38**  ·  Gijs Besselink **4.50**  ·  Bart van Rooij **5.50**  ·  Julien Mesbahi **7.00**  ·  Max Bruns **6.50**  ·  Daouda Weidmann **3.00**  ·  Kristian Hlynsson **1.95**  ·  Aske Adelgaard **5.50**  ·  Robin Propper **7.00**  ·  Sondre Orjasaeter **2.50**  ·  Naci Unuvar **2.62**  ·  Bjorn Titulaer **6.50**  ·  Filip Thorvaldsen **1.95**  ·  Jordy Bawuah **4.50**  ·  Mansur Birkurmanov **5.00**  ·  Mukhamedali Abish **7.00**  ·  Nigel Groenewald **2.38**  ·  Stav Lemkin **6.50**  ·  Gustavo Mendonca **12.00**  ·  Marc Gual **5.50**  ·  Krzysztof Kurowski **6.50**  ·  Adlan Nurgaliev **15.00**  ·  Jip Meilink **5.00**  ·  Karim Makhametzhan **12.00**  ·  Lucas Africo **19.00**  ·  Erkin Tapalov **19.00**  ·  Lucas Vennegoor of Hesselink **2.38**  ·  Ruud Nijstad **8.50**
 
 ## Estadísticas de equipo
 | | Twente (total) | Twente en casa | Kairat Almaty (total) | Kairat Almaty fuera |

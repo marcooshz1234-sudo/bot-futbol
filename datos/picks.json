@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14 08:52",
+ "generado": "2026-12-14 14:59",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -7,6 +7,199 @@
   "ultimos_partidos": 10
  },
  "dias": {
+  "2026-12-14": {
+   "picks": [
+    {
+     "partido_id": 1557512,
+     "fecha": "2026-12-14T21:00",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Hull City",
+     "visitante": "Tottenham",
+     "mercado": "Shots.1x2",
+     "opcion": "Away",
+     "tipo": "tiros",
+     "texto": "Tottenham hace más tiros",
+     "cuota": 1.4,
+     "frecuencia": 0.75,
+     "ventaja": 0.036,
+     "detalle": "Hull City 7/10 · Tottenham 8/10",
+     "movimiento": 0.053,
+     "cuota_inicial": 1.33,
+     "arbitro": "Tony Harrington",
+     "arbitro_tarjetas": 4.3,
+     "posiciones": [
+      11,
+      12,
+      20
+     ],
+     "contexto": "total_igualado_medio",
+     "prob_aprendida": 0.485
+    }
+   ],
+   "mejores_por_partido": [
+    {
+     "partido_id": 1557512,
+     "fecha": "2026-12-14T21:00",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Hull City",
+     "visitante": "Tottenham",
+     "mercado": "Shots.1x2",
+     "opcion": "Away",
+     "tipo": "tiros",
+     "texto": "Tottenham hace más tiros",
+     "cuota": 1.4,
+     "frecuencia": 0.75,
+     "ventaja": 0.036,
+     "detalle": "Hull City 7/10 · Tottenham 8/10",
+     "movimiento": 0.053,
+     "cuota_inicial": 1.33,
+     "arbitro": "Tony Harrington",
+     "arbitro_tarjetas": 4.3,
+     "posiciones": [
+      11,
+      12,
+      20
+     ],
+     "contexto": "total_igualado_medio",
+     "prob_aprendida": 0.485
+    }
+   ],
+   "combis": {
+    "segura": null,
+    "cuota_3": null,
+    "loca": null,
+    "doble": null
+   },
+   "estilos": {
+    "tema": {
+     "picks": [
+      {
+       "partido_id": 1576561,
+       "fecha": "2026-12-14T19:45",
+       "competicion": "Segunda Liga",
+       "liga_id": 95,
+       "local": "Felgueiras 1932",
+       "visitante": "Torreense",
+       "mercado": "Total - Home",
+       "opcion": "Over 1.5",
+       "tipo": "goles",
+       "texto": "Felgueiras 1932 marca 2 o más",
+       "cuota": 2.5,
+       "frecuencia": 0.65,
+       "ventaja": 0.25,
+       "detalle": "Felgueiras 1932 6/10 · Torreense (en contra) 7/10",
+       "valor_mercado": 0.0,
+       "movimiento": 0.0,
+       "cuota_inicial": 2.5,
+       "arbitro": "Joao Pinheiro",
+       "arbitro_tarjetas": 4.5,
+       "prob_aprendida": 0.627
+      },
+      {
+       "partido_id": 1576559,
+       "fecha": "2026-12-14T21:45",
+       "competicion": "Segunda Liga",
+       "liga_id": 95,
+       "local": "Chaves",
+       "visitante": "FC Porto B",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Chaves–FC Porto B",
+       "cuota": 1.67,
+       "frecuencia": 0.65,
+       "ventaja": 0.051,
+       "detalle": "Chaves 7/10 · FC Porto B 6/10",
+       "valor_mercado": -0.023,
+       "arbitro": "Flavio Jesus",
+       "arbitro_tarjetas": 2.7,
+       "prob_aprendida": 0.603
+      }
+     ],
+     "cuota": 4.17,
+     "titulo": "⚽ LUNES DE GOLES",
+     "tema": "goles"
+    },
+    "atreve": {
+     "picks": [
+      {
+       "partido_id": 1576559,
+       "fecha": "2026-12-14T21:45",
+       "competicion": "Segunda Liga",
+       "liga_id": 95,
+       "local": "Chaves",
+       "visitante": "FC Porto B",
+       "mercado": "Total Corners (1st Half)",
+       "opcion": "Over 4",
+       "tipo": "corners",
+       "texto": "Más de 4 córners en la 1ª parte en Chaves–FC Porto B",
+       "cuota": 2.05,
+       "frecuencia": 0.769,
+       "ventaja": 0.281,
+       "detalle": "Chaves 5/7 · FC Porto B 5/6",
+       "valor_mercado": 0.273,
+       "arbitro": "Flavio Jesus",
+       "arbitro_tarjetas": 2.7,
+       "prob_aprendida": 0.618
+      },
+      {
+       "partido_id": 1576561,
+       "fecha": "2026-12-14T19:45",
+       "competicion": "Segunda Liga",
+       "liga_id": 95,
+       "local": "Felgueiras 1932",
+       "visitante": "Torreense",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Felgueiras 1932–Torreense",
+       "cuota": 1.73,
+       "frecuencia": 0.65,
+       "ventaja": 0.072,
+       "detalle": "Felgueiras 1932 6/10 · Torreense 7/10",
+       "valor_mercado": 0.0,
+       "movimiento": -0.039,
+       "cuota_inicial": 1.8,
+       "arbitro": "Joao Pinheiro",
+       "arbitro_tarjetas": 4.5,
+       "prob_aprendida": 0.592
+      },
+      {
+       "partido_id": 1570062,
+       "fecha": "2026-12-14T20:30",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Eldense",
+       "visitante": "FC Andorra",
+       "mercado": "Away Corners Over/Under",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "FC Andorra hace más de 4,5 córners",
+       "cuota": 1.91,
+       "frecuencia": 0.75,
+       "ventaja": 0.226,
+       "detalle": "Eldense (en contra) 5/8 · FC Andorra 7/8",
+       "valor_mercado": -0.04,
+       "movimiento": -0.09,
+       "cuota_inicial": 2.1,
+       "arbitro": "Jose Antonio Sanchez Villalobos",
+       "arbitro_tarjetas": 6.8,
+       "posiciones": [
+        15,
+        18,
+        22
+       ],
+       "contexto": "peor_igualado_abajo",
+       "prob_aprendida": 0.564
+      }
+     ],
+     "cuota": 6.77
+    }
+   },
+   "combis_partido": []
+  },
   "2026-12-16": {
    "picks": [
     {
@@ -90,7 +283,7 @@
        "frecuencia": 0.727,
        "ventaja": 0.187,
        "detalle": "Køge W 5/6 · SL Benfica W 3/5",
-       "valor_mercado": 0.005,
+       "valor_mercado": -0.011,
        "prob_aprendida": 0.616
       },
       {
@@ -113,6 +306,108 @@
       }
      ],
      "cuota": 7.04
+    }
+   },
+   "combis_partido": []
+  },
+  "2026-12-17": {
+   "picks": [
+    {
+     "partido_id": 1636427,
+     "fecha": "2026-12-17T21:00",
+     "competicion": "Conference",
+     "liga_id": 848,
+     "local": "Inter Club d'Escaldes",
+     "visitante": "Aarhus",
+     "mercado": "Total - Home",
+     "opcion": "Over 0.5",
+     "tipo": "goles",
+     "texto": "Inter Club d'Escaldes marca",
+     "cuota": 1.57,
+     "frecuencia": 0.75,
+     "ventaja": 0.113,
+     "detalle": "Inter Club d'Escaldes 8/10 · Aarhus (en contra) 7/10",
+     "valor_mercado": 0.013,
+     "prob_xg": 0.707,
+     "xg_esperado": 3.08,
+     "prob_aprendida": 0.649
+    }
+   ],
+   "mejores_por_partido": [
+    {
+     "partido_id": 1636427,
+     "fecha": "2026-12-17T21:00",
+     "competicion": "Conference",
+     "liga_id": 848,
+     "local": "Inter Club d'Escaldes",
+     "visitante": "Aarhus",
+     "mercado": "Total - Home",
+     "opcion": "Over 0.5",
+     "tipo": "goles",
+     "texto": "Inter Club d'Escaldes marca",
+     "cuota": 1.57,
+     "frecuencia": 0.75,
+     "ventaja": 0.113,
+     "detalle": "Inter Club d'Escaldes 8/10 · Aarhus (en contra) 7/10",
+     "valor_mercado": 0.013,
+     "prob_xg": 0.707,
+     "xg_esperado": 3.08,
+     "prob_aprendida": 0.649
+    }
+   ],
+   "combis": {
+    "segura": null,
+    "cuota_3": null,
+    "loca": null,
+    "doble": null
+   },
+   "estilos": {
+    "tema": {
+     "picks": [
+      {
+       "partido_id": 1636436,
+       "fecha": "2026-12-17T21:00",
+       "competicion": "Conference",
+       "liga_id": 848,
+       "local": "Kauno Žalgiris",
+       "visitante": "SC Freiburg",
+       "mercado": "Total - Home",
+       "opcion": "Over 0.5",
+       "tipo": "goles",
+       "texto": "Kauno Žalgiris marca",
+       "cuota": 1.91,
+       "frecuencia": 0.65,
+       "ventaja": 0.126,
+       "detalle": "Kauno Žalgiris 6/10 · SC Freiburg (en contra) 7/10",
+       "valor_mercado": -0.026,
+       "prob_xg": 0.661,
+       "xg_esperado": 3.11,
+       "prob_aprendida": 0.648
+      },
+      {
+       "partido_id": 1636427,
+       "fecha": "2026-12-17T21:00",
+       "competicion": "Conference",
+       "liga_id": 848,
+       "local": "Inter Club d'Escaldes",
+       "visitante": "Aarhus",
+       "mercado": "Total - Home",
+       "opcion": "Over 0.5",
+       "tipo": "goles",
+       "texto": "Inter Club d'Escaldes marca",
+       "cuota": 1.57,
+       "frecuencia": 0.75,
+       "ventaja": 0.113,
+       "detalle": "Inter Club d'Escaldes 8/10 · Aarhus (en contra) 7/10",
+       "valor_mercado": 0.013,
+       "prob_xg": 0.707,
+       "xg_esperado": 3.08,
+       "prob_aprendida": 0.649
+      }
+     ],
+     "cuota": 3.0,
+     "titulo": "🏠 JUEVES DE LOS DE CASA",
+     "tema": "casa"
     }
    },
    "combis_partido": []

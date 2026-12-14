@@ -1,10 +1,10 @@
 # Servette Chênois W – Paris FC W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Stade de la Fontenette
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 08:49_
+_Actualizadas: 14/12 14:55_
 
 - **1X2:** 1 **10.00**  ·  X **6.00**  ·  2 **1.20**
 - **Doble oportunidad:** 1X **3.75**  ·  12 **1.08**  ·  X2 **1.03**

@@ -1,10 +1,48 @@
 # CSKA Sofia – FC Thun
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · National Stadium Vasil Levski
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 14:56_
+
+- **1X2:** 1 **1.67**  ·  X **3.90**  ·  2 **4.33**
+- **Doble oportunidad:** 1X **1.20**  ·  12 **1.25**  ·  X2 **2.15**
+- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **Goles más/menos:**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.53** · menos **2.40**
+    - 3,5: más **2.25** · menos **1.57**
+    - 4,5: más **4.00** · menos **1.22**
+    - 5,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.00** · menos **1.17**
+- **Goles del local:**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Goles del visitante:**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **7.00** · menos **1.10**
+- **1X2 descanso:** 1 **2.20**  ·  X **2.50**  ·  2 **4.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **To Win Either Half:** 1 **1.36**  ·  2 **2.50**
+- **To Score In Both Halves By Teams:** 1 **2.38**  ·  2 **4.50**
+- **Win Both Halves:** 1 **4.50**  ·  2 **17.00**
+- **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **4.75**  ·  Away/Yes **7.00**  ·  Home/No **3.40**  ·  Draw/No **17.00**  ·  Away/No **10.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **3.10**
+- **Away Player Shots On Target Total:** Leo Pereira Augusto **23.00**  ·  Facundo Rodriguez **17.00**  ·  Angelo Martino **17.00**  ·  Jean-Philippe Gbamin **51.00**  ·  Tamimou Ouorou **126.00**
+- **Anytime Goal Scorer:** David Pastor **8.50**  ·  Leo Pereira Augusto **2.60**  ·  Facundo Rodriguez **7.00**  ·  Mattias Kait **7.50**  ·  Patrik Kristal **6.50**  ·  Max Ebong **6.50**  ·  Barry Cotter **7.00**  ·  Nicolas Burgy **11.00**  ·  Ioannis Pittas **1.95**  ·  Isaac Solet **4.50**  ·  Nico Maier **6.00**  ·  Riccardo Braschi **3.50**  ·  Bruno Jordao **6.00**  ·  Olivier Mambwa **17.00**  ·  Mohamed Brahimi **2.60**  ·  Angelo Martino **6.00**  ·  Jean-Philippe Gbamin **8.50**  ·  Leandro Godoy **1.80**  ·  Petko Panayotov **4.33**  ·  James Eto'o **6.50**  ·  Andrey Yordanov **5.00**  ·  Teodor Ivanov **9.50**  ·  Furkan Dursun **3.25**  ·  Noah Christoffersson **3.50**  ·  Tom Strannegard **8.50**  ·  Mats Seiler **13.00**  ·  Alex Tunchev **7.50**  ·  Joel Zwarts **2.20**  ·  Vasil Kaymakanov **2.20**  ·  Nils Reichmuth **5.00**  ·  Marc Gutbub **3.50**  ·  Jan Bamert **13.00**  ·  Dorian Derbaci **6.50**  ·  Nassim Zoukit **7.00**  ·  Justin Roth **11.00**  ·  Ashvin Balaruban **13.00**  ·  Adam Ilic **6.00**  ·  Fabio Fehr **8.50**  ·  Marco Burki **17.00**  ·  Lucien Dahler **13.00**  ·  Simon Lengen **3.50**  ·  Louis Passavant **13.00**  ·  Fabio Saiz **6.50**  ·  Dinis Almeida **8.50**  ·  Catalin Itu **3.50**  ·  Tamimou Ouorou **7.00**  ·  Stefano Sensi **4.50**  ·  Brighton Labeau **3.25**  ·  Georgi Chorbadzhiyski **3.50**
 
 ## Estadísticas de equipo
 | | CSKA Sofia (total) | CSKA Sofia en casa | FC Thun (total) | FC Thun fuera |

@@ -1,14 +1,14 @@
 # Felgueiras 1932 – Torreense
 **Segunda Liga** · Regular Season - 14 · 14/12/2026 19:45 (hora España) · Estadio Dr. Machado de Matos
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 02:59_
+_Actualizadas: 14/12 14:55_
 
-- **1X2:** 1 **2.62**  ·  X **3.20**  ·  2 **2.40**
-- **Doble oportunidad:** 1X **1.50**  ·  12 **1.33**  ·  X2 **1.40**
-- **Ambos marcan:** Sí **1.80**  ·  No **1.91**
+- **1X2:** 1 **2.50**  ·  X **3.10**  ·  2 **2.50**
+- **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.44**
+- **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
     - 0,5: más **1.06** · menos **10.00**
     - 1,5: más **1.30** · menos **3.40**
@@ -20,29 +20,29 @@ _Actualizadas: 14/12 02:59_
     - 1,5: más **3.00** · menos **1.36**
     - 2,5: más **8.00** · menos **1.08**
 - **Goles del local:**
-    - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **6.50** · menos **1.11**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
 - **Goles del visitante:**
     - 0,5: más **1.30** · menos **3.40**
-    - 1,5: más **2.38** · menos **1.53**
+    - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.00** · menos **1.12**
 - **Córners más/menos:**
     - 9: más **1.78** · menos **2.02**
     - 9,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **2.10**  ·  X **8.00**  ·  2 **1.95**
-- **1X2 descanso:** 1 **3.40**  ·  X **2.10**  ·  2 **3.10**
+- **1X2 descanso:** 1 **3.25**  ·  X **2.10**  ·  2 **3.25**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.20** · menos **1.62**
+    - 1,5: más **2.10** · menos **1.67**
     - 2,5: más **5.00** · menos **1.17**
     - 3,5: más **13.00** · menos **1.04**
 - **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
 - **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
-- **To Win Either Half:** 1 **1.83**  ·  2 **1.80**
-- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **3.75**
-- **Win Both Halves:** 1 **10.00**  ·  2 **9.00**
-- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.00**  ·  Home/No **4.50**  ·  Draw/No **10.00**  ·  Away/No **4.33**
+- **To Win Either Half:** 1 **1.83**  ·  2 **1.83**
+- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **4.00**
+- **Win Both Halves:** 1 **10.00**  ·  2 **10.00**
+- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **5.50**  ·  Home/No **4.50**  ·  Draw/No **10.00**  ·  Away/No **4.50**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.30**
 - **Home Corners Over/Under:**
     - 4,5: más **1.91** · menos **1.80**

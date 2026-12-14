@@ -1,12 +1,24 @@
 # Picks del Analista
 
-_Generado el 2026-12-14 08:52 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
+_Generado el 2026-12-14 14:59 (hora España). Cuotas de Bet365. Criterio: cuota ≥ 1.25, cumplido en ≥ 75% de los últimos 10 partidos de los dos equipos (≥ 70% en cada uno) y por encima de lo que dice la cuota. Jugadores: titulares fijos, ≥ 75% en sus últimos partidos._
+
+## Lunes 14/12
+
+| Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
+|---|---|---|---|---|---|
+| 21:00 | Tottenham hace más tiros | tiros | 1.40 | 75% | Hull City 7/10 · Tottenham 8/10 |
 
 ## Miércoles 16/12
 
 | Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
 |---|---|---|---|---|---|
 | 21:00 | Servette Chênois W marca | goles | 1.73 | 86% | Servette Chênois W 7/9 · Paris FC W (en contra) 5/5 |
+
+## Jueves 17/12
+
+| Hora | Pick | Tipo | Cuota | Se cumplió | Detalle |
+|---|---|---|---|---|---|
+| 21:00 | Inter Club d'Escaldes marca | goles | 1.57 | 75% | Inter Club d'Escaldes 8/10 · Aarhus (en contra) 7/10 |
 
 ## Viernes 18/12
 

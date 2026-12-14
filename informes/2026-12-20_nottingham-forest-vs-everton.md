@@ -1,7 +1,7 @@
 # Nottingham Forest – Everton
 **Premier League** · Regular Season - 16 · 20/12/2026 15:00 (hora España) · City Ground
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 21:01_

@@ -61558,7 +61558,7 @@
   "dia": "2026-12-14",
   "escalon": 4,
   "stake": 115.56,
-  "cuota": 1.73,
+  "cuota": 1.67,
   "picks": [
    {
     "partido_id": 1550231,
@@ -61570,7 +61570,7 @@
     "por_datos": true,
     "mercado": "Goals Over/Under",
     "opcion": "Over 2.5",
-    "cuota": 1.73,
+    "cuota": 1.67,
     "texto": "Más de 2,5 goles en Juventus–Monza",
     "tipo": "equipo",
     "detalle": "Juventus 8/10 · Monza 8/10",

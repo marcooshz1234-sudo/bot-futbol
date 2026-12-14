@@ -1,10 +1,48 @@
 # Ajax – Getafe
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Johan Cruijff Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 14:56_
+
+- **1X2:** 1 **1.55**  ·  X **4.20**  ·  2 **5.00**
+- **Doble oportunidad:** 1X **1.17**  ·  12 **1.22**  ·  X2 **2.38**
+- **Ambos marcan:** Sí **1.73**  ·  No **2.00**
+- **Goles más/menos:**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.67** · menos **2.15**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **10.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.62** · menos **2.20**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Goles del visitante:**
+    - 0,5: más **1.53** · menos **2.38**
+    - 1,5: más **3.50** · menos **1.28**
+    - 2,5: más **11.00** · menos **1.05**
+- **1X2 descanso:** 1 **2.05**  ·  X **2.40**  ·  2 **5.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **1.33**  ·  2 **2.75**
+- **To Score In Both Halves By Teams:** 1 **2.38**  ·  2 **6.00**
+- **Win Both Halves:** 1 **4.00**  ·  2 **21.00**
+- **Results/Both Teams Score:** Home/Yes **3.20**  ·  Draw/Yes **5.50**  ·  Away/Yes **9.00**  ·  Home/No **2.75**  ·  Draw/No **15.00**  ·  Away/No **10.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **2.62**
+- **Away Player Shots On Target Total:** Zaid Romero **21.00**  ·  Oscar Gloukh **26.00**  ·  Thilo Kehrer **15.00**  ·  Ivan Azon **11.00**  ·  Francho Serrano **21.00**  ·  Andres Garcia **34.00**  ·  Sebastian Boselli **26.00**  ·  Sofyan Amrabat **26.00**  ·  Jofre Torrents **29.00**  ·  Mancha Davinchi **51.00**  ·  Alejandro Monserrate **13.00**  ·  Jean Valou **34.00**  ·  Martin Satriano **10.00**  ·  Caio Henrique **67.00**  ·  Toluwalase Arokodare **5.00**  ·  Enes Unal **15.00**  ·  Moya Borja Mayoral **12.00**  ·  Davy Klaassen **15.00**  ·  Youri Baas **15.00**  ·  Anton Gaaei **41.00**  ·  Owen Wijndal **81.00**  ·  Dies Janse **13.00**  ·  Oliver Valaker Edvardsen **12.00**  ·  Mario Martin **26.00**  ·  Kiko Femenia **67.00**  ·  Marcos Leonardo **11.00**  ·  Ibrahima Danfakha **15.00**  ·  Ebrahima Drammeh **23.00**  ·  Nemanja Gudelj **26.00**  ·  Jorthy Mokio **15.00**  ·  Jesus Martinez **67.00**  ·  Johan Mojica **81.00**  ·  Dani Carvajal **51.00**  ·  Steven Berghuis **41.00**  ·  Daley Blind **67.00**  ·  Viktor Tsygankov **34.00**  ·  Mady Macalou **29.00**  ·  Bafode Gassama **23.00**  ·  Simon Adingra **29.00**  ·  Orel Mangala **81.00**  ·  Yves Bissouma **51.00**  ·  Abdelkabir Abqar **15.00**  ·  Saba Sazonov **19.00**  ·  Ramon Terrats **51.00**  ·  Lucas Rosa **67.00**  ·  Alberto Risco **51.00**  ·  Dakonam Djene **17.00**  ·  Julian Brandt **29.00**  ·  Diego Pugno **8.50**  ·  Aaron Bouwman **11.00**  ·  Rayane Bounida **29.00**
+- **Anytime Goal Scorer:** Zaid Romero **15.00**  ·  Oscar Gloukh **2.88**  ·  Thilo Kehrer **8.00**  ·  Ivan Azon **4.00**  ·  Francho Serrano **6.00**  ·  Andres Garcia **8.00**  ·  Sebastian Boselli **15.00**  ·  Sofyan Amrabat **5.50**  ·  Jofre Torrents **7.00**  ·  Mancha Davinchi **12.00**  ·  Alejandro Monserrate **3.60**  ·  Jean Valou **15.00**  ·  Martin Satriano **4.00**  ·  Caio Henrique **8.00**  ·  Toluwalase Arokodare **2.10**  ·  Enes Unal **3.75**  ·  Moya Borja Mayoral **3.10**  ·  Davy Klaassen **4.00**  ·  Youri Baas **7.50**  ·  Anton Gaaei **7.50**  ·  Owen Wijndal **7.50**  ·  Dies Janse **8.00**  ·  Oliver Valaker Edvardsen **3.10**  ·  Mario Martin **5.50**  ·  Kiko Femenia **15.00**  ·  Marcos Leonardo **2.30**  ·  Abdellah Ouazane **3.60**  ·  Mohamed Abdalla **3.40**  ·  Marcos Pachon **3.75**  ·  Ibrahima Danfakha **4.75**  ·  Ebrahima Drammeh **4.75**  ·  Nemanja Gudelj **10.00**  ·  Jorthy Mokio **5.50**  ·  Jesus Martinez **8.00**  ·  Johan Mojica **10.00**  ·  Dani Carvajal **17.00**  ·  Steven Berghuis **4.00**  ·  Daley Blind **12.00**  ·  Viktor Tsygankov **2.88**  ·  Mady Macalou **10.00**  ·  Bafode Gassama **15.00**  ·  Simon Adingra **3.40**  ·  Orel Mangala **10.00**  ·  Yves Bissouma **5.50**  ·  Abdelkabir Abqar **15.00**  ·  Saba Sazonov **15.00**  ·  Ramon Terrats **5.50**  ·  Lucas Rosa **7.50**  ·  Alberto Risco **6.00**  ·  Dakonam Djene **15.00**  ·  Julian Brandt **2.75**  ·  Diego Pugno **2.30**  ·  Aaron Bouwman **7.00**  ·  Rayane Bounida **3.10**
 
 ## Estadísticas de equipo
 | | Ajax (total) | Ajax en casa | Getafe (total) | Getafe fuera |

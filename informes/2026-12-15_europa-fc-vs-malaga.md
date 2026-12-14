@@ -1,10 +1,47 @@
 # Europa Fc – Malaga
 **Copa del Rey** · Round of 32 · 15/12/2026 19:00 (hora España) · Nou Sardenya Municipal Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 14:55_
+
+- **1X2:** 1 **3.60**  ·  X **3.50**  ·  2 **2.00**
+- **Doble oportunidad:** 1X **2.00**  ·  12 **1.25**  ·  X2 **1.18**
+- **Ambos marcan:** Sí **1.70**  ·  No **2.05**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.25** · menos **3.75**
+    - 2,5: más **1.80** · menos **2.00**
+    - 3,5: más **3.00** · menos **1.36**
+    - 4,5: más **5.50** · menos **1.14**
+    - 5,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
+- **Goles del local:**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **10.00** · menos **1.06**
+- **Goles del visitante:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **1X2 descanso:** 1 **4.50**  ·  X **2.30**  ·  2 **2.30**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **11.00** · menos **1.05**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **2.50**  ·  2 **1.44**
+- **To Score In Both Halves By Teams:** 1 **5.50**  ·  2 **2.62**
+- **Win Both Halves:** 1 **17.00**  ·  2 **5.00**
+- **Results/Both Teams Score:** Home/Yes **8.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **3.60**  ·  Home/No **8.00**  ·  Draw/No **12.00**  ·  Away/No **3.25**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **8.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.60**
 
 ## Estadísticas de equipo
 | | Europa Fc (total) | Europa Fc en casa | Malaga (total) | Malaga fuera |

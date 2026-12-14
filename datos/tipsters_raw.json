@@ -6814,7 +6814,7 @@
    "fecha": "2026-12-14T14:58",
    "texto": "",
    "foto": true,
-   "visto": "2026-12-14T14:59",
+   "visto": "2026-12-14T14:58",
    "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102370.jpg"
   }
  ],
@@ -16502,6 +16502,13 @@
  ],
  "STAKE REAL | JB APUESTAS": [
   {
+   "id": "-1001938149766/13387",
+   "fecha": "2026-12-07T14:22",
+   "texto": "Abro plaza en 30 minutos, solo 40 personas con esta oferta…",
+   "foto": false,
+   "visto": "2026-12-07T14:23"
+  },
+  {
    "id": "-1001938149766/13388",
    "fecha": "2026-12-07T15:00",
    "texto": "",
@@ -17973,7 +17980,7 @@
    "fecha": "2026-12-14T14:55",
    "texto": "",
    "foto": true,
-   "visto": "2026-12-14T14:59",
+   "visto": "2026-12-14T14:58",
    "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13591.jpg"
   },
   {
@@ -17981,15 +17988,7 @@
    "fecha": "2026-12-14T14:55",
    "texto": "¿Resultado del STAKAZO 10 NBA? ⤵️",
    "foto": false,
-   "visto": "2026-12-14T14:59"
-  },
-  {
-   "id": "-1001938149766/13592",
-   "fecha": "2026-12-14T14:59",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-14T14:59",
-   "foto_ruta": "datos/tipsters_fotos/STAKE_REAL_JB_APUESTAS_13592.jpg"
+   "visto": "2026-12-14T14:58"
   }
  ],
  "ENZO TIPSTER🇦🇷": [
@@ -24167,7 +24166,7 @@
    "fecha": "2026-12-14T14:53",
    "texto": "",
    "foto": true,
-   "visto": "2026-12-14T14:59",
+   "visto": "2026-12-14T14:58",
    "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197413.jpg"
   }
  ],

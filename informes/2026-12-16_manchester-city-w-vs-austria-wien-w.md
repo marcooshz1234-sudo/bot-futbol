@@ -1,10 +1,10 @@
 # Manchester City W – Austria Wien W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Academy Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 08:49_
+_Actualizadas: 14/12 14:55_
 
 - **1X2:** 1 **1.08**  ·  X **11.00**  ·  2 **21.00**
 - **Doble oportunidad:** 1X **1.00**  ·  12 **1.02**  ·  X2 **7.00**

@@ -1,10 +1,49 @@
 # Inter Club d'Escaldes – Aarhus
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Estadi de la FAF
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 14:56_
+
+- **1X2:** 1 **6.50**  ·  X **4.33**  ·  2 **1.44**
+- **Doble oportunidad:** 1X **2.62**  ·  12 **1.20**  ·  X2 **1.11**
+- **Ambos marcan:** Sí **1.73**  ·  No **2.00**
+- **Goles más/menos:**
+    - 1,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.57** · menos **2.35**
+    - 3,5: más **2.38** · menos **1.53**
+    - 4,5: más **4.33** · menos **1.20**
+    - 5,5: más **8.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del local:**
+    - 0,5: más **1.57** · menos **2.25**
+    - 1,5: más **3.75** · menos **1.25**
+    - 2,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.44** · menos **2.62**
+    - 2,5: más **2.38** · menos **1.53**
+    - 3,5: más **4.50** · menos **1.18**
+    - 4,5: más **11.00** · menos **1.05**
+- **1X2 descanso:** 1 **6.00**  ·  X **2.60**  ·  2 **1.91**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **3.25**  ·  2 **1.25**
+- **To Score In Both Halves By Teams:** 1 **6.50**  ·  2 **2.10**
+- **Win Both Halves:** 1 **26.00**  ·  2 **3.40**
+- **Results/Both Teams Score:** Home/Yes **11.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **2.88**  ·  Home/No **13.00**  ·  Draw/No **15.00**  ·  Away/No **2.62**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **3.00**
+- **Away Player Shots On Target Total:** Colin Rosler **13.00**  ·  Marc Jurado **151.00**  ·  Magnus Nordengen Knudsen **41.00**
+- **Anytime Goal Scorer:** Frederik Emmery **3.40**  ·  Oskar Haugstrup **4.50**  ·  Stefen Tchamche **2.00**  ·  Christian Storch **7.50**  ·  David Lopez **9.50**  ·  Juan Camara **5.00**  ·  Daniel Gretarsson **7.50**  ·  Mikael Anderson **4.33**  ·  Tobias Bech **2.00**  ·  Gift Links **3.10**  ·  Kristian Arnstad **2.20**  ·  Eric Kahl **6.50**  ·  Frederik Tingager **9.50**  ·  Luka Callo **7.50**  ·  Nicolai Poulsen **5.00**  ·  Jacob Andersen **11.00**  ·  Callum McCowatt **2.00**  ·  Kevin Yakob **3.00**  ·  Angel De La Torre **5.00**  ·  Alex Sanchez **17.00**  ·  Marc Rodriguez **13.00**  ·  Tomas Oli Kristjansson **3.00**  ·  Robin Lafarge **17.00**  ·  Zander Grantzau **7.50**  ·  Rasmus Carstensen **4.33**  ·  Jens Jonsson **6.50**  ·  Janni-Luca Serra **2.30**  ·  Sebastian Jorgensen **3.00**  ·  Colin Rosler **7.50**  ·  James Bogere **2.20**  ·  Markus Solbakken **6.50**  ·  Hamza Sengooba **7.50**  ·  Mouhammade Camara **7.50**  ·  Maurizio Pochettino **6.00**  ·  Marc Jurado **17.00**  ·  Antonio Otegui **9.50**  ·  Faysal Chouaib **3.60**  ·  Anwar Hernandez **17.00**  ·  Soule Sidibe **5.00**  ·  Lamine Diaby **9.50**  ·  Borja Arellano **3.60**  ·  Alex Aizbitarte Kaxe **3.10**  ·  Hermann Rafinha **4.00**  ·  Madueno Victor Alonso **5.00**  ·  Yerai Davila **5.00**  ·  Domingo Berlanga **6.00**  ·  Pablo Molina **8.50**  ·  Jaouad Erraji **17.00**  ·  Kleber Leite Filho **13.00**  ·  Marc Vargas **13.00**  ·  Alex Prelado **4.33**  ·  Torres Jilmar **11.00**  ·  Arnau Luque Martos **9.50**  ·  Adrian Gomes **13.00**  ·  Tobias Molgaard **7.50**  ·  Magnus Nordengen Knudsen **4.50**
 
 ## Estadísticas de equipo
 | | Inter Club d'Escaldes (total) | Inter Club d'Escaldes en casa | Aarhus (total) | Aarhus fuera |

@@ -1,10 +1,50 @@
 # Atalanta – Mjallby AIF
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · New Balance Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 14:56_
+
+- **1X2:** 1 **1.18**  ·  X **6.50**  ·  2 **13.00**
+- **Doble oportunidad:** 1X **1.04**  ·  12 **1.11**  ·  X2 **4.50**
+- **Ambos marcan:** Sí **1.83**  ·  No **1.83**
+- **Goles más/menos:**
+    - 1,5: más **1.11** · menos **6.50**
+    - 2,5: más **1.36** · menos **3.10**
+    - 3,5: más **1.91** · menos **1.80**
+    - 4,5: más **3.25** · menos **1.33**
+    - 5,5: más **5.50** · menos **1.14**
+    - 6,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
+- **Goles del local:**
+    - 1,5: más **1.22** · menos **4.00**
+    - 2,5: más **1.73** · menos **2.00**
+    - 3,5: más **2.75** · menos **1.40**
+    - 4,5: más **5.50** · menos **1.14**
+    - 5,5: más **11.00** · menos **1.05**
+- **Goles del visitante:**
+    - 0,5: más **1.80** · menos **1.91**
+    - 1,5: más **5.00** · menos **1.17**
+- **1X2 descanso:** 1 **1.53**  ·  X **3.10**  ·  2 **9.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **1.11**  ·  2 **5.00**
+- **To Score In Both Halves By Teams:** 1 **1.62**  ·  2 **9.00**
+- **Win Both Halves:** 1 **2.20**  ·  2 **51.00**
+- **Results/Both Teams Score:** Home/Yes **2.50**  ·  Draw/Yes **8.00**  ·  Away/Yes **19.00**  ·  Home/No **2.00**  ·  Draw/No **23.00**  ·  Away/No **23.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **3.25**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **3.60**
+- **Away Player Shots On Target Total:** Javison Idele **15.00**  ·  Giacomo Raspadori **9.00**  ·  Franck Kessie **26.00**  ·  Giorgio Scalvini **9.00**  ·  Jacopo Mirra **10.00**  ·  Matteo Plaia **10.00**  ·  Digne Pounga **26.00**  ·  Jonathan Rowe **13.00**  ·  Nicola Zalewski **21.00**  ·  Eljif Elmas **21.00**  ·  Gianluca Gaetano **29.00**  ·  Charles De Ketelaere **6.00**  ·  Davide Zappacosta **41.00**  ·  Lazar Samardzic **26.00**  ·  Mario Pasalic **15.00**  ·  Odilon Kossounou **15.00**  ·  Raoul Bellanova **17.00**  ·  Sead Kolasinac **23.00**  ·  Lorenzo Bernasconi **17.00**  ·  Ederson Silva **29.00**  ·  Kamaldeen Sulemana **19.00**  ·  Nikola Krstovic **5.00**  ·  Thomas Kristensen **11.00**  ·  Gianluca Scamacca **6.00**  ·  Relja Obric **8.50**
+- **Anytime Goal Scorer:** Ian Hoffmann **8.50**  ·  Aki Samuelsen **5.00**  ·  Olle Nilsson **6.50**  ·  Olle Lindberg **10.00**  ·  Javison Idele **3.75**  ·  Giacomo Raspadori **2.00**  ·  Martin Agnarsson **15.00**  ·  Franck Kessie **3.50**  ·  Ali Youssef **5.00**  ·  Max Nielsen **12.00**  ·  Mads Enggard **12.00**  ·  Jeppe Kjaer **5.00**  ·  Jacob Bergstrom **4.50**  ·  Tony Miettinen **19.00**  ·  Villiam Granath **7.00**  ·  Ludvig Tidstrand **7.00**  ·  Viktor Gustafsson **7.00**  ·  Isak Andersen **10.00**  ·  Timo Stavitski **10.00**  ·  Jesper Gustavsson **12.00**  ·  Tom Pettersson **19.00**  ·  Abdullah Iqbal **23.00**  ·  Axel Noren **15.00**  ·  Romeo Leandersson **12.00**  ·  Giorgio Scalvini **6.50**  ·  Ludvig Svanberg **19.00**  ·  Jacopo Mirra **6.50**  ·  Matteo Plaia **6.50**  ·  Teo Helge **10.00**  ·  Federico Steffanoni **4.00**  ·  Dani Hodzic **12.00**  ·  Philip Abrahamsson **7.00**  ·  Paul Colley **5.00**  ·  Digne Pounga **3.50**  ·  Edon Murseli **5.00**  ·  Jonathan Rowe **2.10**  ·  Nicola Zalewski **2.38**  ·  Eljif Elmas **2.75**  ·  Gianluca Gaetano **4.00**  ·  Charles De Ketelaere **2.25**  ·  Davide Zappacosta **5.00**  ·  Lazar Samardzic **2.75**  ·  Mario Pasalic **3.75**  ·  Odilon Kossounou **8.50**  ·  Raoul Bellanova **5.50**  ·  Sead Kolasinac **8.50**  ·  Lorenzo Bernasconi **6.50**  ·  Ederson Silva **3.75**  ·  Kamaldeen Sulemana **2.38**  ·  Nikola Krstovic **1.62**  ·  Thomas Kristensen **7.50**  ·  Gianluca Scamacca **1.67**  ·  Relja Obric **6.50**  ·  Mans Isaksson **10.00**
 
 ## Estadísticas de equipo
 | | Atalanta (total) | Atalanta en casa | Mjallby AIF (total) | Mjallby AIF fuera |

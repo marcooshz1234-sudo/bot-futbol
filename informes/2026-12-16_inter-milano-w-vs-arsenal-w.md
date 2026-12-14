@@ -1,58 +1,58 @@
 # Inter Milano W – Arsenal W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Stadio Ernesto Breda
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 02:59_
+_Actualizadas: 14/12 14:55_
 
-- **1X2:** 1 **5.75**  ·  X **4.75**  ·  2 **1.40**
-- **Doble oportunidad:** 1X **2.15**  ·  12 **1.12**  ·  X2 **1.17**
+- **1X2:** 1 **7.00**  ·  X **5.00**  ·  2 **1.40**
+- **Doble oportunidad:** 1X **2.75**  ·  12 **1.14**  ·  X2 **1.08**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
     - 1,5: más **1.14** · menos **5.00**
     - 2,5: más **1.50** · menos **2.50**
-    - 3,5: más **2.25** · menos **1.57**
+    - 3,5: más **2.20** · menos **1.62**
     - 4,5: más **3.75** · menos **1.25**
-    - 5,5: más **7.00** · menos **1.08**
+    - 5,5: más **6.50** · menos **1.10**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.22** · menos **4.00**
-    - 1,5: más **2.00** · menos **1.73**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.10** · menos **1.67**
     - 2,5: más **4.33** · menos **1.20**
-    - 3,5: más **8.50** · menos **1.05**
+    - 3,5: más **9.00** · menos **1.04**
 - **Goles del local:**
-    - 0,5: más **1.36** · menos **3.00**
-    - 1,5: más **2.75** · menos **1.40**
-    - 2,5: más **6.50** · menos **1.10**
+    - 0,5: más **1.53** · menos **2.38**
+    - 1,5: más **3.50** · menos **1.28**
+    - 2,5: más **8.50** · menos **1.05**
 - **Goles del visitante:**
-    - 0,5: más **1.10** · menos **6.50**
-    - 1,5: más **1.50** · menos **2.50**
-    - 2,5: más **2.50** · menos **1.50**
-    - 3,5: más **4.50** · menos **1.17**
-    - 4,5: más **8.50** · menos **1.05**
+    - 0,5: más **1.08** · menos **7.00**
+    - 1,5: más **1.44** · menos **2.62**
+    - 2,5: más **2.25** · menos **1.57**
+    - 3,5: más **4.33** · menos **1.20**
+    - 4,5: más **8.00** · menos **1.06**
 - **Córners más/menos:**
     - 9,5: más **1.85** · menos **1.95**
-- **Córners 1X2:** 1 **3.25**  ·  X **9.00**  ·  2 **1.44**
+- **Córners 1X2:** 1 **3.40**  ·  X **9.00**  ·  2 **1.40**
 - **1X2 descanso:** 1 **5.50**  ·  X **2.60**  ·  2 **1.83**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.14** · menos **5.50**
-    - 1,5: más **1.73** · menos **2.00**
-    - 2,5: más **3.25** · menos **1.33**
-    - 3,5: más **7.00** · menos **1.10**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
-- **To Win Either Half:** 1 **3.00**  ·  2 **1.25**
+- **To Win Either Half:** 1 **3.25**  ·  2 **1.25**
 - **To Score In Both Halves By Teams:** 1 **6.00**  ·  2 **2.00**
 - **Win Both Halves:** 1 **23.00**  ·  2 **3.40**
-- **Results/Both Teams Score:** Home/Yes **7.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **2.88**  ·  Home/No **10.00**  ·  Draw/No **21.00**  ·  Away/No **3.25**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **10.00**  ·  u/no 2.5 **3.10**
+- **Results/Both Teams Score:** Home/Yes **10.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **2.88**  ·  Home/No **13.00**  ·  Draw/No **17.00**  ·  Away/No **2.62**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **3.10**
 - **Home Corners Over/Under:**
     - 3,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**
     - 5,5: más **1.80** · menos **1.91**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.98**  ·  Menos de 4.5 **1.82**
-- **Anytime Goal Scorer:** Marie Detruyer **5.50**  ·  Alessia Russo **2.20**  ·  Stina Blackstenius **2.20**  ·  Caitlin Foord **3.40**  ·  Frida Maanum **3.00**  ·  Mariona Caldentey **3.00**  ·  Kim Little **3.75**  ·  Georgia Stanway **3.40**  ·  Kyra Cooney-Cross **6.00**  ·  Leah Williamson **9.00**  ·  Lotte Wubben-Moy **9.00**  ·  Steph Catley **9.00**  ·  Emily Fox **7.50**  ·  Michela Cambiaghi **3.25**  ·  Marija Milinkovic **5.50**  ·  Toni Payne **5.50**  ·  Chloe Kelly **3.00**  ·  Olivia Smith **2.62**  ·  Taylor Hinds **7.50**  ·  Elisa De Almeida **9.00**  ·  Karolina Vilhjalmsdottir **5.00**  ·  Geraldine Reuteler **3.40**  ·  Ona Batlle **7.50**  ·  Sheila Garcia **13.00**  ·  Samantha van Diemen **13.00**  ·  Elisa Polli **3.40**  ·  Selina Cerci **3.00**  ·  Lisa Baum **3.40**  ·  Haley Bugeja **3.25**  ·  Brittany Raphino **3.40**  ·  Benedetta Glionna **3.75**  ·  Olivia Schough **4.00**  ·  Masa Tomasevic **4.33**  ·  Clarisse Le Bihan **5.00**  ·  Lina Magull **6.00**  ·  Elisa Bartoli **11.00**  ·  Chiara Robustellini **13.00**  ·  Martina Bressan **13.00**  ·  Irene Santi **15.00**  ·  Ivana Andres **15.00**  ·  Rachele Giudici **6.50**  ·  Smilla Holmberg **6.00**  ·  Emma Kullberg **15.00**
-- **Player to Score or Assist:** Marie Detruyer **2.62**  ·  Alessia Russo **1.53**  ·  Stina Blackstenius **1.62**  ·  Caitlin Foord **2.05**  ·  Frida Maanum **1.95**  ·  Mariona Caldentey **1.73**  ·  Kim Little **2.05**  ·  Georgia Stanway **2.10**  ·  Kyra Cooney-Cross **2.60**  ·  Leah Williamson **5.00**  ·  Lotte Wubben-Moy **6.50**  ·  Steph Catley **5.00**  ·  Emily Fox **3.75**  ·  Michela Cambiaghi **2.50**  ·  Marija Milinkovic **4.50**  ·  Toni Payne **3.25**  ·  Chloe Kelly **1.73**  ·  Olivia Smith **1.80**  ·  Taylor Hinds **4.33**  ·  Elisa De Almeida **5.00**  ·  Karolina Vilhjalmsdottir **2.75**  ·  Geraldine Reuteler **1.91**  ·  Ona Batlle **3.60**  ·  Sheila Garcia **8.00**  ·  Samantha van Diemen **9.00**  ·  Elisa Polli **2.50**  ·  Selina Cerci **1.80**  ·  Lisa Baum **2.25**  ·  Haley Bugeja **2.50**  ·  Brittany Raphino **2.75**  ·  Benedetta Glionna **2.50**  ·  Olivia Schough **2.88**  ·  Masa Tomasevic **2.60**  ·  Clarisse Le Bihan **3.20**  ·  Lina Magull **3.60**  ·  Elisa Bartoli **7.50**  ·  Chiara Robustellini **7.00**  ·  Martina Bressan **8.50**  ·  Irene Santi **9.50**  ·  Ivana Andres **10.00**  ·  Rachele Giudici **4.00**  ·  Smilla Holmberg **3.75**  ·  Emma Kullberg **4.75**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.91**  ·  Menos de 4 **2.75**  ·  Más de 4.5 **1.95**  ·  Menos de 4.5 **1.85**
+- **Anytime Goal Scorer:** Marie Detruyer **7.00**  ·  Alessia Russo **2.10**  ·  Stina Blackstenius **2.10**  ·  Caitlin Foord **3.40**  ·  Frida Maanum **2.88**  ·  Mariona Caldentey **2.88**  ·  Kim Little **3.75**  ·  Georgia Stanway **3.40**  ·  Kyra Cooney-Cross **6.50**  ·  Leah Williamson **9.50**  ·  Lotte Wubben-Moy **9.50**  ·  Steph Catley **9.50**  ·  Emily Fox **7.50**  ·  Michela Cambiaghi **3.75**  ·  Marija Milinkovic **7.00**  ·  Toni Payne **7.00**  ·  Chloe Kelly **2.88**  ·  Olivia Smith **2.60**  ·  Taylor Hinds **7.50**  ·  Elisa De Almeida **9.50**  ·  Karolina Vilhjalmsdottir **5.50**  ·  Geraldine Reuteler **3.40**  ·  Ona Batlle **7.50**  ·  Sheila Garcia **17.00**  ·  Samantha van Diemen **17.00**  ·  Elisa Polli **4.00**  ·  Selina Cerci **2.88**  ·  Lisa Baum **3.40**  ·  Haley Bugeja **3.75**  ·  Brittany Raphino **4.00**  ·  Benedetta Glionna **4.00**  ·  Olivia Schough **4.33**  ·  Masa Tomasevic **5.00**  ·  Clarisse Le Bihan **5.50**  ·  Lina Magull **7.50**  ·  Elisa Bartoli **11.00**  ·  Chiara Robustellini **17.00**  ·  Martina Bressan **17.00**  ·  Irene Santi **17.00**  ·  Ivana Andres **17.00**  ·  Rachele Giudici **8.50**  ·  Smilla Holmberg **6.50**  ·  Emma Kullberg **17.00**
+- **Player to Score or Assist:** Marie Detruyer **3.20**  ·  Alessia Russo **1.53**  ·  Stina Blackstenius **1.57**  ·  Caitlin Foord **2.05**  ·  Frida Maanum **1.91**  ·  Mariona Caldentey **1.73**  ·  Kim Little **2.05**  ·  Georgia Stanway **2.10**  ·  Kyra Cooney-Cross **2.60**  ·  Leah Williamson **5.00**  ·  Lotte Wubben-Moy **6.50**  ·  Steph Catley **5.00**  ·  Emily Fox **3.75**  ·  Michela Cambiaghi **3.00**  ·  Marija Milinkovic **5.50**  ·  Toni Payne **4.00**  ·  Chloe Kelly **1.73**  ·  Olivia Smith **1.80**  ·  Taylor Hinds **4.33**  ·  Elisa De Almeida **5.00**  ·  Karolina Vilhjalmsdottir **3.20**  ·  Geraldine Reuteler **1.83**  ·  Ona Batlle **3.60**  ·  Sheila Garcia **10.00**  ·  Samantha van Diemen **11.00**  ·  Elisa Polli **3.00**  ·  Selina Cerci **1.73**  ·  Lisa Baum **2.25**  ·  Haley Bugeja **2.88**  ·  Brittany Raphino **2.75**  ·  Benedetta Glionna **2.88**  ·  Olivia Schough **3.20**  ·  Masa Tomasevic **3.00**  ·  Clarisse Le Bihan **3.60**  ·  Lina Magull **4.33**  ·  Elisa Bartoli **8.00**  ·  Chiara Robustellini **8.50**  ·  Martina Bressan **11.00**  ·  Irene Santi **10.00**  ·  Ivana Andres **11.00**  ·  Rachele Giudici **4.75**  ·  Smilla Holmberg **3.75**  ·  Emma Kullberg **5.50**
 
 ## Estadísticas de equipo
 | | Inter Milano W (total) | Inter Milano W en casa | Arsenal W (total) | Arsenal W fuera |

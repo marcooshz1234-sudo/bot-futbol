@@ -1,10 +1,47 @@
 # Universitatea Craiova – FC Copenhagen
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Stadionul Ion Oblemenco
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 14:56_
+
+- **1X2:** 1 **2.45**  ·  X **3.40**  ·  2 **2.70**
+- **Doble oportunidad:** 1X **1.44**  ·  12 **1.30**  ·  X2 **1.53**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.91**
+- **Goles más/menos:**
+    - 0,5: más **1.06** · menos **9.50**
+    - 1,5: más **1.33** · menos **3.25**
+    - 2,5: más **2.05** · menos **1.75**
+    - 3,5: más **3.50** · menos **1.28**
+    - 4,5: más **7.00** · menos **1.10**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **3.00** · menos **1.36**
+    - 2,5: más **8.00** · menos **1.08**
+- **Goles del local:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del visitante:**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **7.00** · menos **1.10**
+- **1X2 descanso:** 1 **3.20**  ·  X **2.10**  ·  2 **3.40**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
+- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
+- **To Win Either Half:** 1 **1.80**  ·  2 **1.91**
+- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **4.33**
+- **Win Both Halves:** 1 **9.00**  ·  2 **10.00**
+- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **5.50**  ·  Home/No **4.00**  ·  Draw/No **9.50**  ·  Away/No **4.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.25**
+- **Away Player Shots On Target Total:** Alex Kral **29.00**  ·  Mads Madsen **26.00**  ·  Mohamed Elyounoussi **13.00**  ·  Andreas Cornelius **9.50**  ·  Magnus Mattsson **21.00**  ·  Thomas Delaney **51.00**  ·  Rodrigo Huescas **51.00**  ·  Marcos Lopez **51.00**  ·  William Clem **26.00**  ·  Viktor Dadason **8.00**  ·  Maher Carrizo **21.00**  ·  Junnosuke Suzuki **21.00**  ·  Adrian Rus **21.00**  ·  Baptiste Roux **21.00**  ·  Birger Meling **51.00**  ·  Robert Silva **41.00**  ·  Gabriel Pereira dos Santos **19.00**
+- **Anytime Goal Scorer:** Alex Kral **8.50**  ·  Mads Madsen **6.00**  ·  Felix Beijmo **13.00**  ·  Mohamed Elyounoussi **3.10**  ·  Andreas Cornelius **3.25**  ·  Magnus Mattsson **4.50**  ·  Thomas Delaney **9.00**  ·  Rodrigo Huescas **10.00**  ·  Marcos Lopez **12.00**  ·  William Clem **8.50**  ·  Thapelo Maseko **6.00**  ·  David Matei **8.50**  ·  Tudor Baluta **9.00**  ·  Oleksandr Romanchuk **12.00**  ·  Nicusor Bancu **12.00**  ·  Ronaldo Webster **13.00**  ·  Steven Nsimba **3.10**  ·  Monday Etim **3.60**  ·  Alexandru Cicaldau **6.00**  ·  Heriberto Tavares **4.50**  ·  Viktor Dadason **4.33**  ·  Maher Carrizo **4.50**  ·  Junnosuke Suzuki **12.00**  ·  Asger Sorensen **12.00**  ·  Adrian Rus **13.00**  ·  Assad Al Hamlawi **3.10**  ·  Akos Markgraf **17.00**  ·  Alexandru Cretu **10.00**  ·  Geovanni Vianney **4.50**  ·  Baptiste Roux **12.00**  ·  Khung-hyun Lee **12.00**  ·  Henrik Haraldsen **17.00**  ·  Marvin Nasnas **5.50**  ·  Gunner Olsen **4.33**  ·  Joao Lameira **8.50**  ·  Samuel Teles **8.50**  ·  Carlos Mora **5.50**  ·  Stefan Baiaram **3.10**  ·  Vladimir Screciu **9.00**  ·  Luca Basceanu **4.50**  ·  Nikola Stevanovic **12.00**  ·  Birger Meling **12.00**  ·  Simon Elisor **3.10**  ·  Hunor Nemeth **9.00**  ·  Kenay Myrie **9.00**  ·  Robert Silva **5.50**  ·  Gabriel Pereira dos Santos **13.00**
 
 ## Estadísticas de equipo
 | | Universitatea Craiova (total) | Universitatea Craiova en casa | FC Copenhagen (total) | FC Copenhagen fuera |

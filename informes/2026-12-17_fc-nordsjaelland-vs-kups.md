@@ -1,10 +1,50 @@
 # FC Nordsjaelland – KuPS
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Right to Dream Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 14:56_
+
+- **1X2:** 1 **1.14**  ·  X **7.00**  ·  2 **17.00**
+- **Doble oportunidad:** 1X **1.02**  ·  12 **1.10**  ·  X2 **5.50**
+- **Ambos marcan:** Sí **2.10**  ·  No **1.67**
+- **Goles más/menos:**
+    - 1,5: más **1.11** · menos **6.50**
+    - 2,5: más **1.40** · menos **2.88**
+    - 3,5: más **1.91** · menos **1.80**
+    - 4,5: más **3.25** · menos **1.33**
+    - 5,5: más **6.00** · menos **1.12**
+    - 6,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 1,5: más **1.22** · menos **4.00**
+    - 2,5: más **1.67** · menos **2.10**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **10.00** · menos **1.06**
+- **Goles del visitante:**
+    - 0,5: más **2.00** · menos **1.73**
+    - 1,5: más **7.00** · menos **1.10**
+- **1X2 descanso:** 1 **1.44**  ·  X **3.20**  ·  2 **12.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.62** · menos **2.20**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **6.50** · menos **1.11**
+- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
+- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
+- **To Win Either Half:** 1 **1.08**  ·  2 **6.00**
+- **To Score In Both Halves By Teams:** 1 **1.62**  ·  2 **13.00**
+- **Win Both Halves:** 1 **2.00**  ·  2 **67.00**
+- **Results/Both Teams Score:** Home/Yes **2.75**  ·  Draw/Yes **9.00**  ·  Away/Yes **26.00**  ·  Home/No **1.80**  ·  Draw/No **21.00**  ·  Away/No **26.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **2.88**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **3.40**
+- **Away Player Shots On Target Total:** Victor Nelsson **9.00**  ·  Ayman Aiki **41.00**  ·  Alexander Lind **5.50**  ·  Julius Eskesen **51.00**  ·  Ola Solbakken **19.00**
+- **Anytime Goal Scorer:** Stephen Acquah **6.50**  ·  Markus Walker **2.75**  ·  Saikou Touray **15.00**  ·  Hjalte Rasmussen **2.40**  ·  Villum Berthelsen **2.00**  ·  Justin Janssen **3.50**  ·  Mark Christensen **3.50**  ·  Peter Ankersen **6.50**  ·  Noah Markmann **7.00**  ·  Victor Nelsson **6.50**  ·  Souleymane Alio **1.73**  ·  Prince Amoako **1.91**  ·  Malte Heyde **3.75**  ·  Clinton Antwi **19.00**  ·  Joslyn Luyeye-Lutumba **8.00**  ·  Petteri Pennanen **8.00**  ·  Saku Savolainen **12.00**  ·  Ibrahim Adel **1.91**  ·  Jaime Moreno **6.00**  ·  Arttu Heinonen **8.00**  ·  Taneli Hamalainen **23.00**  ·  Rasmus Tikkanen **19.00**  ·  Piotr Parzyszek **6.50**  ·  Arttu Lotjonen **23.00**  ·  Samuel Pasanen **12.00**  ·  Bob Armah **12.00**  ·  Villads Rutkjaer **4.00**  ·  Victor Gustafsen **4.00**  ·  Ayman Aiki **7.00**  ·  Alexander Lind **1.73**  ·  Julius Eskesen **8.50**  ·  Nicklas Rojkjaer **2.75**  ·  Gustav Engvall **4.75**  ·  Runar Norheim **3.10**  ·  Tobias Salquist **7.00**  ·  Calvin Kabuye **8.00**  ·  Mamadou Sadio **2.10**  ·  Akseli Puukko **10.00**  ·  Valentin Roman Gasc **8.50**  ·  Matej Tuka **4.00**  ·  Mouekinga Kone **1.73**  ·  Niilo Kujasalo **10.00**  ·  Brahima Magassa **23.00**  ·  William Faber **1.91**  ·  Kasim Adams **29.00**  ·  Saku Heiskanen **23.00**  ·  Tommi Jyry **12.00**  ·  Ola Solbakken **2.00**  ·  Ricardo Jorginho **10.00**  ·  Juho Lahteenmaki **3.10**
 
 ## Estadísticas de equipo
 | | FC Nordsjaelland (total) | FC Nordsjaelland en casa | KuPS (total) | KuPS fuera |

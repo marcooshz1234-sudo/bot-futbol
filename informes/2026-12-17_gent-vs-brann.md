@@ -1,10 +1,50 @@
 # Gent – Brann
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Planet Group Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 14:56_
+
+- **1X2:** 1 **1.62**  ·  X **4.33**  ·  2 **4.33**
+- **Doble oportunidad:** 1X **1.20**  ·  12 **1.20**  ·  X2 **2.25**
+- **Ambos marcan:** Sí **1.53**  ·  No **2.38**
+- **Goles más/menos:**
+    - 1,5: más **1.14** · menos **5.50**
+    - 2,5: más **1.48** · menos **2.60**
+    - 3,5: más **2.20** · menos **1.62**
+    - 4,5: más **3.75** · menos **1.25**
+    - 5,5: más **7.00** · menos **1.10**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
+- **Goles del local:**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.50** · menos **2.50**
+    - 2,5: más **2.62** · menos **1.44**
+    - 3,5: más **5.50** · menos **1.14**
+    - 4,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.36** · menos **3.00**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **7.00** · menos **1.10**
+- **1X2 descanso:** 1 **2.10**  ·  X **2.60**  ·  2 **4.75**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.14** · menos **5.50**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **7.00** · menos **1.10**
+- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
+- **To Win Either Half:** 1 **1.33**  ·  2 **2.50**
+- **To Score In Both Halves By Teams:** 1 **2.20**  ·  2 **4.33**
+- **Win Both Halves:** 1 **4.00**  ·  2 **17.00**
+- **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **5.00**  ·  Away/Yes **7.00**  ·  Home/No **3.40**  ·  Draw/No **21.00**  ·  Away/No **10.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **3.25**
+- **Away Player Shots On Target Total:** Saevar Magnusson **23.00**  ·  Christian Burgess **15.00**  ·  Bard Finne **13.00**  ·  Niklas Castro **17.00**  ·  Fredrik Knudsen **41.00**  ·  Noah Holm **8.50**  ·  Eggert Aron Gudmundsson **23.00**
+- **Anytime Goal Scorer:** Aime Omgba **3.00**  ·  Niklas Jensen Wassberg **7.50**  ·  Julian Laegreid **4.00**  ·  Laszlo Benes **4.33**  ·  Maksim Paskotsi **9.50**  ·  Saevar Magnusson **3.75**  ·  Kristall Ingason **3.40**  ·  Mohammed El Adfaoui **8.50**  ·  Mamadou Diallo **8.50**  ·  Mouhamed Ngom **8.50**  ·  Abdoul Ayinde **7.00**  ·  Michel Ange Balikwisha **2.50**  ·  Max Dean **1.95**  ·  Momodou Sonko **3.25**  ·  Tibe De Vlieger **4.00**  ·  Matisse Samoise **5.00**  ·  Mathias Delorge-Knieper **7.00**  ·  Tiago Araujo **5.50**  ·  Gilles De Meyer **8.50**  ·  Christian Burgess **11.00**  ·  Vetle Dragsnes **13.00**  ·  Bard Finne **3.40**  ·  Kristian Eriksen **3.40**  ·  Moctar Diop **2.25**  ·  Neraysho Kasanwirjo **9.50**  ·  Ibrahima Cisse **2.75**  ·  Niklas Castro **3.40**  ·  Joachim Soltvedt **5.00**  ·  Ulrik Mathisen **5.50**  ·  Fredrik Knudsen **13.00**  ·  Noah Holm **3.10**  ·  Leo Cornic **9.50**  ·  Matties Volckaert **5.50**  ·  Abdelkahar Kadri **3.40**  ·  El Hadji Seck **4.00**  ·  Josue Vergara **2.10**  ·  Abubakar Abdullahi **2.50**  ·  Brage Haugen **9.50**  ·  Sondre Vindenes **8.50**  ·  Andreas Wilhelmsen **13.00**  ·  Jonas Torsvik **9.50**  ·  Torjus Mellingen **9.50**  ·  Ali Sylla **2.25**  ·  Gyano Vanderdonck **3.40**  ·  Eggert Aron Gudmundsson **5.00**  ·  Siebe van der Heyden **8.50**  ·  Leonardo Da Silva Lopes **5.50**  ·  Kyrell Wilson **3.00**  ·  Bi Goore **2.25**
 
 ## Estadísticas de equipo
 | | Gent (total) | Gent en casa | Brann (total) | Brann fuera |

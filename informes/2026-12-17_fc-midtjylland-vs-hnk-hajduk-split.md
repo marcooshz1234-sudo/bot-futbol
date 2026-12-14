@@ -1,10 +1,50 @@
 # FC Midtjylland – HNK Hajduk Split
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · MCH Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 14:57._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 14:56_
+
+- **1X2:** 1 **1.60**  ·  X **3.75**  ·  2 **5.25**
+- **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.30**
+- **Ambos marcan:** Sí **1.73**  ·  No **2.00**
+- **Goles más/menos:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.67** · menos **2.15**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **5.00** · menos **1.17**
+    - 5,5: más **10.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.53** · menos **2.38**
+    - 2,5: más **2.62** · menos **1.44**
+    - 3,5: más **5.50** · menos **1.14**
+    - 4,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
+- **1X2 descanso:** 1 **2.10**  ·  X **2.40**  ·  2 **5.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **1.33**  ·  2 **2.75**
+- **To Score In Both Halves By Teams:** 1 **2.38**  ·  2 **5.50**
+- **Win Both Halves:** 1 **4.00**  ·  2 **21.00**
+- **Results/Both Teams Score:** Home/Yes **3.25**  ·  Draw/Yes **4.75**  ·  Away/Yes **9.00**  ·  Home/No **3.00**  ·  Draw/No **13.00**  ·  Away/No **10.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.75**
+- **Away Player Shots On Target Total:** Gue-Sung Cho **10.00**  ·  Edward Chilufya **17.00**  ·  Denil Castillo **41.00**  ·  Ousmane Diao **12.00**  ·  Pedro Bravo **34.00**  ·  Victor Bak Jensen **67.00**  ·  Mads Sorensen **17.00**  ·  David Martinez **34.00**  ·  Friday Etim **6.50**  ·  Alamara Djabi **21.00**  ·  Marin Soticek **21.00**  ·  Khalil Fayad **81.00**  ·  Kjell-Arik Watjen **34.00**  ·  Leander Dendoncker **34.00**  ·  Carlos Martin **26.00**  ·  Mikael Uhre **23.00**  ·  Julius Emefile **29.00**  ·  Mikel Gogorza **11.00**  ·  Rasmus Kristensen **29.00**  ·  Martin Erlic **15.00**  ·  Hyun-seok Hong **29.00**  ·  Philip Billing **34.00**  ·  Leite Dali **21.00**
+- **Anytime Goal Scorer:** Etnik Brruti **7.50**  ·  Gue-Sung Cho **2.50**  ·  Alberto del Moral **8.50**  ·  Adrion Pajaziti **8.50**  ·  Magnus Jensen **6.00**  ·  Mileta Rajovic **2.00**  ·  Edward Chilufya **2.62**  ·  Sofus Johannesen **4.50**  ·  Denil Castillo **4.50**  ·  Ousmane Diao **6.50**  ·  Pedro Bravo **7.00**  ·  Victor Bak Jensen **7.00**  ·  Mads Sorensen **7.50**  ·  David Martinez **2.75**  ·  Friday Etim **2.00**  ·  Alamara Djabi **4.50**  ·  Josip Basic **8.50**  ·  Marin Soticek **4.50**  ·  Ron Raci **17.00**  ·  Khalil Fayad **7.50**  ·  Mathieu Acapandie **17.00**  ·  Kjell-Arik Watjen **5.00**  ·  Leander Dendoncker **9.50**  ·  Carlos Martin **4.00**  ·  Alec Van Hoorenbeeck **17.00**  ·  Dennis Hadzikadunic **17.00**  ·  Mikael Uhre **2.50**  ·  Andreas Maxso **9.50**  ·  Julius Emefile **3.10**  ·  Dario Maresic **17.00**  ·  Marko Livaja **3.40**  ·  Dario Melnjak **7.50**  ·  Simun Hrgovic **13.00**  ·  Michele Sego **4.00**  ·  Luka Hodak **17.00**  ·  Roko Gabric **17.00**  ·  Roko Brajkovic **17.00**  ·  Marino Skelin **13.00**  ·  Adam Guram **5.00**  ·  Stanley Iheanacho **2.62**  ·  Beni Junior Dje **6.50**  ·  Andjelo Sutalo **6.00**  ·  Frederik Vestergaard **4.50**  ·  Marco Fossati **7.50**  ·  Joseph Okuaghare **6.00**  ·  Mikel Gogorza **2.62**  ·  Abdou Aziz Ndiaye **6.50**  ·  Rasmus Kristensen **7.00**  ·  Martin Erlic **9.50**  ·  Abdoulie Sanyang **4.50**  ·  Hyun-seok Hong **3.10**  ·  Philip Billing **4.50**  ·  Leite Dali **4.50**
 
 ## Estadísticas de equipo
 | | FC Midtjylland (total) | FC Midtjylland en casa | HNK Hajduk Split (total) | HNK Hajduk Split fuera |
