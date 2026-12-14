@@ -34697,12 +34697,12 @@
     ],
     "cuotas": [
       1.73,
-      1.91,
-      2.1,
+      1.95,
+      2.2,
       1.91,
       1.8,
       1.57,
-      1.8
+      1.91
     ],
     "solo_en": [
       "threads"
@@ -34713,7 +34713,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-14T11:30"
   },
   {
     "id": "2026-12-14-loca-th-1430-lista-corners",

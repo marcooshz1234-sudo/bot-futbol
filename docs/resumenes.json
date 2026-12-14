@@ -5741,14 +5741,14 @@
   },
   "2026-12-14": {
     "dia": "2026-12-14",
-    "total": 13,
+    "total": 14,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 13,
+      "pendiente": 14,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 13
+      "sin_resolver": 14
     },
     "combis": [
       {
@@ -5828,6 +5828,12 @@
         "titulo": "🤑💸 COMBI POR 82,90 🤑💸",
         "estado": "pendiente",
         "cuota": 82.9
+      },
+      {
+        "id": "2026-12-14-loca-th-1130-x50",
+        "titulo": "🤑💸 LA DE x26,88 🤑💸",
+        "estado": "pendiente",
+        "cuota": 26.88
       }
     ],
     "picks": {
@@ -5835,6 +5841,6 @@
       "rojo": 0,
       "total": 28
     },
-    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 107 🎰 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 LA DE x54,53 🧨 · 54,53 · pendiente\n⏳ 🤑 COMBI x428 🤑 · pendiente\n⏳ 💶 RETO: DE 1€ A 398€ 💶 · pendiente\n⏳ 💰🚀 LA CENTENARIA x43,94 💰🚀 · 43,94 · pendiente\n⏳ 🎰 LA DE x37,37 🎰 · 37,37 · pendiente\n⏳ 🤑💸 LA LOCURA DE x667 🤑💸 · pendiente\n⏳ 🧨 LA MILLONARIA x1.227 🧨 · 1,23 · pendiente\n⏳ 💰🚀 LA CENTENARIA x59,39 💰🚀 · 59,39 · pendiente\n⏳ 🧨 LA DE x27,99 🧨 · 27,99 · pendiente\n⏳ 💶 RETO: DE 1€ A 316€ 💶 · pendiente\n⏳ 🤑💸 COMBI POR 82,90 🤑💸 · 82,90 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 13 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 0 DE 0 EN VERDE 📊\n\n⏳ 🎰 COMBI POR 107 🎰 · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 LA DE x54,53 🧨 · 54,53 · pendiente\n⏳ 🤑 COMBI x428 🤑 · pendiente\n⏳ 💶 RETO: DE 1€ A 398€ 💶 · pendiente\n⏳ 💰🚀 LA CENTENARIA x43,94 💰🚀 · 43,94 · pendiente\n⏳ 🎰 LA DE x37,37 🎰 · 37,37 · pendiente\n⏳ 🤑💸 LA LOCURA DE x667 🤑💸 · pendiente\n⏳ 🧨 LA MILLONARIA x1.227 🧨 · 1,23 · pendiente\n⏳ 💰🚀 LA CENTENARIA x59,39 💰🚀 · 59,39 · pendiente\n⏳ 🧨 LA DE x27,99 🧨 · 27,99 · pendiente\n⏳ 💶 RETO: DE 1€ A 316€ 💶 · pendiente\n⏳ 🤑💸 COMBI POR 82,90 🤑💸 · 82,90 · pendiente\n⏳ 🤑💸 LA DE x26,88 🤑💸 · 26,88 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 14 sin resolver"
   }
 }
