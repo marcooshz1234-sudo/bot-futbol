@@ -34757,7 +34757,7 @@
     "cuotas": [
       2.38,
       2.2,
-      1.5,
+      1.44,
       1.82,
       2.2,
       2.25
@@ -34772,7 +34772,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-14T13:33"
+    "cuotas_revisadas": "2026-12-14T14:01"
   },
   {
     "id": "2026-12-14-loca-th-1530-x500",
@@ -34789,11 +34789,11 @@
     ],
     "cuotas": [
       2.38,
-      2.75,
+      3.0,
       3.1,
       1.95,
       1.8,
-      2.62,
+      2.5,
       2.2
     ],
     "solo_en": [
@@ -34805,7 +34805,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-14T14:01"
   },
   {
     "id": "2026-12-14-loca-th-1600-reto",
