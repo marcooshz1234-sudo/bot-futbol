@@ -35521,5 +35521,223 @@
     "solo_redes": true,
     "cuota_total": 5.4,
     "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-15-loca-th-noche-2100-x100",
+    "fecha": "2026-12-14T21:00",
+    "texto": "🤑 COMBI POR 84,23 🤑\n\n🇪🇸 EUROPA FC – MÁLAGA · 19:00\n✅ Málaga marca 2+\n\n🇮🇹 BOLOGNA – PALERMO · 21:00\n✅ Bologna +5,5 córners\n✅ Bologna marca 2+\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. CITY – BRADFORD · 21:00\n✅ Enzo Fernandez comete 1+ faltas\n✅ Enzo Fernandez marca\n\n🇪🇸 FC CARTAGENA – SEVILLA · 21:00\n✅ Sevilla marca en las dos partes\n\n🇪🇸 ZARAGOZA – BARCELONA · 21:00\n✅ Barcelona gana las dos partes\n\n💰 CUOTA 84,23 aprox. · 10€ → 842€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1654361|Total - Away|Over 1.5",
+      "1638207|Home Corners Over/Under|Over 5.5",
+      "1638207|Total - Home|Over 1.5",
+      "1647903|Player Fouls Committed|Enzo Fernandez - 1",
+      "1647903|Anytime Goal Scorer|Enzo Fernandez",
+      "1654364|To Score In Both Halves By Teams|Away",
+      "1654365|Win Both Halves|Away"
+    ],
+    "cuotas": [
+      1.8,
+      1.73,
+      1.67,
+      1.62,
+      3.4,
+      2.2,
+      1.83
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 84.23,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-15-loca-th-noche-2130-lista-gana",
+    "fecha": "2026-12-14T21:30",
+    "texto": "🧊 LOS FAVORITOS DE MAÑANA 🧊\n\n🇪🇸 ZAMORA – REAL BETIS · 19:00\n✅ Gana el Real Betis @1,42\n\n🇪🇸 FC CARTAGENA – SEVILLA · 21:00\n✅ Gana el Sevilla @1,44\n\n🇮🇹 BOLOGNA – PALERMO · 21:00\n✅ Gana el Bologna @1,53\n\n🇪🇸 ANTEQUERA – VILLARREAL · 21:00\n✅ Gana el Villarreal @1,42\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1654362|Match Winner|Away",
+      "1638207|Match Winner|Home",
+      "1654363|Match Winner|Away",
+      "1654364|Match Winner|Away"
+    ],
+    "cuotas": [
+      1.42,
+      1.53,
+      1.42,
+      1.44
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_porque": true,
+    "ganadores_img": {
+      "titulo": "LOS FAVORITOS DE MAÑANA",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/543.png",
+          "nombre": "Real Betis",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/500.png",
+          "nombre": "Bologna",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/533.png",
+          "nombre": "Villarreal",
+          "pick": "WIN",
+          "seleccion": false
+        },
+        {
+          "pais": "Spain",
+          "bandera": "🇪🇸",
+          "escudo_url": "https://media.api-sports.io/football/teams/536.png",
+          "nombre": "Sevilla",
+          "pick": "WIN",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
+  },
+  {
+    "id": "2026-12-15-loca-th-noche-2200-x50",
+    "fecha": "2026-12-14T22:00",
+    "texto": "🧨 COMBI x23,33 🧨\n\n🇪🇸 EUROPA FC – MÁLAGA · 19:00\n✅ Málaga marca 2+\n\n🇮🇹 BOLOGNA – PALERMO · 21:00\n✅ Gana el Bologna\n✅ Bologna marca 2+\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. CITY – BRADFORD · 21:00\n✅ Enzo Fernandez comete 1+ faltas\n\n🇪🇸 ANTEQUERA – VILLARREAL · 21:00\n✅ Villarreal marca 2+\n\n🇪🇸 FC CARTAGENA – SEVILLA · 21:00\n✅ Sevilla marca 2+\n\n🇪🇸 ZARAGOZA – BARCELONA · 21:00\n✅ Barcelona gana las dos partes\n\n💰 CUOTA 23,33 aprox. · 10€ → 233€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1654361|Total - Away|Over 1.5",
+      "1638207|Match Winner|Home",
+      "1638207|Total - Home|Over 1.5",
+      "1647903|Player Fouls Committed|Enzo Fernandez - 1",
+      "1654363|Total - Away|Over 1.5",
+      "1654364|Total - Away|Over 1.5",
+      "1654365|Win Both Halves|Away"
+    ],
+    "cuotas": [
+      1.8,
+      1.53,
+      1.67,
+      1.62,
+      1.5,
+      1.5,
+      1.83
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 23.33,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-15-loca-th-noche-2230-hora",
+    "fecha": "2026-12-14T22:30",
+    "texto": "⏰ TODO A LAS 21:00 ⏰\n\n🇪🇸 FC CARTAGENA – SEVILLA · 21:00\n✅ Sevilla marca 2+\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. CITY – BRADFORD · 21:00\n✅ Enzo Fernandez comete 1+ faltas\n\n🇮🇹 BOLOGNA – PALERMO · 21:00\n✅ Gana el Bologna\n\n🇪🇸 ZARAGOZA – BARCELONA · 21:00\n✅ Barcelona marca en las dos partes\n\n🇪🇸 ANTEQUERA – VILLARREAL · 21:00\n✅ Villarreal marca 2+\n\n💰 CUOTA 7,81 · 10€ → 78,10€\n\n⏳ Todo se decide a la vez 🔥",
+    "sel": [
+      "1638207|Match Winner|Home",
+      "1647903|Player Fouls Committed|Enzo Fernandez - 1",
+      "1654363|Total - Away|Over 1.5",
+      "1654364|Total - Away|Over 1.5",
+      "1654365|To Score In Both Halves By Teams|Away"
+    ],
+    "cuotas": [
+      1.53,
+      1.62,
+      1.5,
+      1.5,
+      1.4
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 7.81,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-15-loca-th-noche-2300-x100",
+    "fecha": "2026-12-14T23:00",
+    "texto": "💰🚀 COMBI POR 76,70 💰🚀\n\n🇪🇸 EUROPA FC – MÁLAGA · 19:00\n✅ Málaga marca 2+\n\n🇮🇹 BOLOGNA – PALERMO · 21:00\n✅ Bologna +5,5 córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. CITY – BRADFORD · 21:00\n✅ Enzo Fernandez marca\n\n🇪🇸 FC CARTAGENA – SEVILLA · 21:00\n✅ Sevilla marca en las dos partes\n✅ Sevilla gana las dos partes\n\n🇪🇸 ZARAGOZA – BARCELONA · 21:00\n✅ Barcelona gana las dos partes\n\n💰 CUOTA 76,70 aprox. · 10€ → 767€\n💚 ¡A POR EL VERDE! 💚",
+    "sel": [
+      "1654361|Total - Away|Over 1.5",
+      "1638207|Home Corners Over/Under|Over 5.5",
+      "1647903|Anytime Goal Scorer|Enzo Fernandez",
+      "1654364|To Score In Both Halves By Teams|Away",
+      "1654364|Win Both Halves|Away",
+      "1654365|Win Both Halves|Away"
+    ],
+    "cuotas": [
+      1.8,
+      1.73,
+      3.4,
+      2.2,
+      3.5,
+      1.83
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 76.7,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-15-loca-th-noche-2330-hora",
+    "fecha": "2026-12-14T23:30",
+    "texto": "⏰ TODO A LAS 21:00 ⏰\n\n🇪🇸 FC CARTAGENA – SEVILLA · 21:00\n✅ Sevilla marca 2+\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. CITY – BRADFORD · 21:00\n✅ Man. City marca en las dos partes\n\n🇮🇹 BOLOGNA – PALERMO · 21:00\n✅ Bologna +5,5 córners\n\n🇪🇸 ZARAGOZA – BARCELONA · 21:00\n✅ Barcelona marca en las dos partes\n\n💰 CUOTA 5,23 · 10€ → 52,30€\n\n⏳ Todo se decide a la vez 🔥",
+    "sel": [
+      "1638207|Home Corners Over/Under|Over 5.5",
+      "1647903|To Score In Both Halves By Teams|Home",
+      "1654364|Total - Away|Over 1.5",
+      "1654365|To Score In Both Halves By Teams|Away"
+    ],
+    "cuotas": [
+      1.73,
+      1.44,
+      1.5,
+      1.4
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 5.23,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
   }
 ]
