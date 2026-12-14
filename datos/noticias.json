@@ -67,14 +67,6 @@
    "fecha": "2026-12-12T23:04",
    "equipo": "Chaves",
    "tipos": []
-  },
-  {
-   "titulo": "Calleja pronostica un CD Eldense-FC Andorra vistoso",
-   "fuente": "Plaza Deportiva",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3RjclBBMTBLRGdjU2JaVVl6RFBnNUFIWFRsRzdKbEdaTU91TkxpNVdYWVR3OV84SmlycTJBQlRoY1RudTJabHctcFpUSGpaaFg1UzJiUmNUQzFybjRGN1ZjaFp4S056ajhISWJwel9kRk8teVVTLXcwZUhxM21NTW5OWUVobTZndnpqU1FORHVwbG1BWXE3SThhNVdvWVhjYjBFd1h6T242WVlyWlMxODVwT0w?oc=5",
-   "fecha": "2026-12-12T22:31",
-   "equipo": "Chaves",
-   "tipos": []
   }
  ],
  "1654364": [
@@ -159,6 +151,38 @@
    ]
   },
   {
+   "titulo": "El Cartagena avisa: \"Dicen que nunca se rinde, pero... torres más altas han caído\"",
+   "fuente": "MARCA",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTEFHZUhJMEU4YURhY0ViOTBqMmwzRUt6cnV3STU0SkJMbjcxdjdNODBfWmtGUnFnTzFHeVU2bUV3TWl3UnpKSmVWLWtyRTNIUHF0ZWFVTzIzNlg4VmY1dkE1c1g4N2lzV2VoSmQ1NzllV1cxQWtpZE5icV95MEkzY0c5OThDYzJ1SUhrS2hBN1VrUWwyLWpHU25GcmM3cDU2RURGMFJZZndKQ0t3N0HSAa4BQVVfeXFMUGgzWUlzdjNyV0JsN2Z3ZWI2QTlJWWdqbFNpQUpFRWdpa2tabFJBamNmVTBDbnVsSGVqWHpkaFYyZDBrSjRwbXFJcjdfbGNXckRoR0tfQmdGMnZuWFA1U2ZVZmw5TzMzbzRkODZhME1MQXI3UTZwTjJZckVGeC15M0VTb2xnWnhVWXp2TjUxT3VEam5QcWZNN0tDTU9GLUlKSjBOaUZkMGxUZlA3bjhB?oc=5",
+   "fecha": "2026-12-14T10:15",
+   "equipo": "FC Cartagena",
+   "tipos": []
+  },
+  {
+   "titulo": "El Sevilla FC conserva la quinta plaza, pero se estrecha la pelea por Europa",
+   "fuente": "dorsal16",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkMzTWxXU1Nnc2FjUWk0OGc5SHV4SUNaUkFJcUZ0VlJ6UUF1Mm5icnVOai1qUk9laGJZRkR3RHV1UWhoUF9EOW8wb1JhVmViLWhzOWc0SFAtMlExZTRTM3NpSnliOVNqRWdVMmhqNUdHa3RTZ08tNElfOHJoclV1SXpUaC1tOC1jaWdkZFJaZFYxb1VURWtuYmZCNA?oc=5",
+   "fecha": "2026-12-14T10:13",
+   "equipo": "Sevilla",
+   "tipos": []
+  },
+  {
+   "titulo": "Agenda deportiva de la semana: qué ver en televisión y los equipos de la Región",
+   "fuente": "La Opinión de Murcia",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRjRlenlQYzR4YmgtcS14MEo4OENzMW8zbTRPUExWa1RhZTBEQTBOOUFxd1czci1vS0oxYlpGMVpHdWVqWk1oSHgzQ3VYN2s5S3Q5bHhRQVpScXJlRTdLYmRBbDd2QnpkT2xWTE5kQlR1bkFSVmJ1S3Boc3RMT01hQVpuSmFUVTZXWXZvRzhxNE04Z1Rsa2pja2Y4dU5HQ1pXeDdTcnlrcjQwQdIBrwFBVV95cUxOM1hHeF9abzdhZVpVendpWFItNDNzRDlYTURid2FZaTBGZ3NoSFVNYmF3T1FTOHZYbE56WnlzRG1Ecm5RclN5LUViYlpSWXlpVkloMDRiLVN1cEcyRHNJYllERl9xT3lVSDF4QXY4VXQ1LU03Q1lua3MwNTlvMXFwRVJtRnFEaDJVZXJXR0ZQVUNCTExqSm1JSGswckg2NE9iSXpfOG5LV3NSN1MtbDlZ?oc=5",
+   "fecha": "2026-12-14T10:00",
+   "equipo": "FC Cartagena",
+   "tipos": []
+  },
+  {
+   "titulo": "Previa 1/16 Final | FC Cartagena - Sevilla FC",
+   "fuente": "EL SEVILLISTA",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTXdaRUh3djIwaEx0UGZXSXdMZnFvOG53YkRIZkFGcjFsdUFOZHBfOHA3c010TGNRVEdKVG1sV2JUYkVGdFV3YzNnWkJfNEw5VmM3bVNnd2lMejBydnI0dGpreEpqd3ViRDNXNlZLXzZncDk1ckQ0dFlua290RHhJTWl5QzVJaDFm?oc=5",
+   "fecha": "2026-12-14T09:54",
+   "equipo": "Sevilla",
+   "tipos": []
+  },
+  {
    "titulo": "Alejandro Arribas, el campeón del Sevilla FC que preside el Cartagena",
    "fuente": "dorsal16",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaWNhSURLUGJFUXB6RWozcDdNWUh5dzRPR2JHQXYwMVh6bGttb195SnBPTlBKV0RGZmtmaWdmbEhQRXNacWlSbmZQUjVPQXA5MDduLU9NMDFEemtrV09vOFBIMFR1SkI1dWRLNDlZbGQ1a1pXRkpYbVpnU1N1bTRfMTgtcG5qakxwMng5czUwVUU?oc=5",
@@ -199,14 +223,6 @@
    "tipos": []
   },
   {
-   "titulo": "Arribas: \"Creo que el Sevilla FC debería ganar, pero el fútbol es lo que tiene\"",
-   "fuente": "Diario de Sevilla",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaWdTYjUxV211X3NMZGVaS3U5cWpLQjdtN1lyNHJUS0YwUWxLYUlMOGwtMVdOSG8weUdwRk1RZTd3cXY0NFV0aFNfSXJIbVcwcmczT2VjSWZ3TE1lOTVKUVU0STY5NllGaVo5X19DLS1YZFZLTzdjazk1cXJBeG1PZHRZMkRCLWtGbWR3a0ZmVEJ3T1hi?oc=5",
-   "fecha": "2026-12-14T06:01",
-   "equipo": "FC Cartagena",
-   "tipos": []
-  },
-  {
    "titulo": "FC Cartagena: El puzle de Íñigo Velez entre la fiesta del Sevilla y la obligación de Teruel",
    "fuente": "La Opinión de Murcia",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3RUXzhvQTZTQTdRZFE4bmpkM3RPc0FqVWJfWm52cWU4NVBnR1JUOTBSRUJLRjNSZ2gtdzJ5SnNrNXJyZEJQNFUwRms4T3FBR3pIY3AwVmloWm5kdmw5UkhWNF9wR3U2UGhLQTBPUmFmVUY3QVZMYkJtQnc5dFFSRnVoTlFySGcyaTBHUHp3dWNKZE9ucV8tSnB4VzI5Wk3SAaQBQVVfeXFMT0NqUkpKM0pyVEtqVS1jRDVsNlRaT0MwdDBVbXN0UEZ5YW9Dbjg2OE9BcXV0YlotSjBTNHhGSTJOdEdWT3ZHaUMwb2loWjNmS3ZwSnlVb01RRkU0X2dfVlhvaV9wNEwyVEdiVEpKVGphYUVRbjlWQnExaG1yMnp2OHUtOHpWVGZFaWRpajBvUlpmWU83NnF4TFlhcDFqZ1UyUGNKa18?oc=5",
@@ -215,34 +231,18 @@
    "tipos": []
   },
   {
+   "titulo": "Arribas: \"Creo que el Sevilla FC debería ganar, pero el fútbol es lo que tiene\"",
+   "fuente": "Diario de Sevilla",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaWdTYjUxV211X3NMZGVaS3U5cWpLQjdtN1lyNHJUS0YwUWxLYUlMOGwtMVdOSG8weUdwRk1RZTd3cXY0NFV0aFNfSXJIbVcwcmczT2VjSWZ3TE1lOTVKUVU0STY5NllGaVo5X19DLS1YZFZLTzdjazk1cXJBeG1PZHRZMkRCLWtGbWR3a0ZmVEJ3T1hi?oc=5",
+   "fecha": "2026-12-14T06:01",
+   "equipo": "Sevilla",
+   "tipos": []
+  },
+  {
    "titulo": "LUIS GARCÍA: \"CUANDO NO ESTÁS TAN BIEN LO IMPORTANTE ES COMPETIR Y SUMAR\"",
    "fuente": "Sevilla FC",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTh2Y251OF9NRnJJOUh0Tnk3dDVrbWRLZHlLTDlHMEpFcHowVEFERmFSMlVOZk1ScjM4YmN0bXRWbENRMllqMVZvZGFTSEtqUDVRYUlrbEVuaTNqZUNkM0t0VWVUeFhPYWs3N0g4TUhCeDJOeXdCclVYRllLaGtHR3ZlVnFmVVJYTmRGZ21DRm1SYUpNMFAzNzEtUmFrSzRkTTIwR3pJdktDR0VV?oc=5",
    "fecha": "2026-12-14T03:42",
-   "equipo": "Sevilla",
-   "tipos": []
-  },
-  {
-   "titulo": "LA NARRACIÓN DE LA COPA DE LA REINA: FC BADALONA WOMEN-SEVILLA FC FEMENINO -- viernes 20.20h",
-   "fuente": "Sevilla FC",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ05rRjZlQkUtY3ZoeUtaUUdON1BQOGR1bXNpdUZPOGZOMXZTOHpBYVpneE9Mb01rdkZkaElJQklxSWNrZXZJTDd2UDFRckNwZEpfTjRES3hqZERvZHl5X1pvNmFWb1lsaXktazZJd3dXajlVbThiNHBENFJJT2g4QjkzUFZGTGxzaVpFVEJBXzhETG1yWk1YcTdNb2NrYXNvZlcxd0JLUGpCTFJKaUE?oc=5",
-   "fecha": "2026-12-14T03:10",
-   "equipo": "Sevilla",
-   "tipos": []
-  },
-  {
-   "titulo": "2-0: RCD ESPANYOL-SEVILLA FC FEMENINO",
-   "fuente": "Sevilla FC",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lKQ0xPZUU5UnFqT2tfVjBLbHZQQThqalRrQWJ2MlpiaWQ4czlUWDN6WFRIaW80X1ZuVGZCcldTTmR0eEVNSmdTOTI5WVZ4TndnOFV3TmxMNXR6WkxMaUxsTFVPODcteEdaWG5najFYNlRGMXE0Q2cwczEtdFBydXJzUVJ1aWIzUkhVS2dvUmZBOWhh?oc=5",
-   "fecha": "2026-12-14T02:26",
-   "equipo": "Sevilla",
-   "tipos": []
-  },
-  {
-   "titulo": "LUIS GARCÍA PLAZA: \"EL EQUIPO VA A COMPETIR A TOPE Y CON GANAS DE QUE SIGA LA BUENA RACHA\"",
-   "fuente": "Sevilla FC",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUHQ1UXFUMUpPeEZEMG1qZXdyUEZ5SlltYThya0hENGtUOFFzRTctcWNXN3FVRUpCaTNGc2FnQW14M2lueFU4R3c3OVNwUUZoVXc5bC1Oekdjb3M4djM3OF9tY3kzT2lwX3B2X0hYTEphSjVxa3ZZR2JRMkJGckVzbGN0TWViOUJhdnc5a2QyTDdrTTdIbzNKNlFQQ183YWpKUHNISnB5TzZDYThmelhmZV93?oc=5",
-   "fecha": "2026-12-14T01:42",
    "equipo": "Sevilla",
    "tipos": []
   },
@@ -275,14 +275,6 @@
    "fuente": "PrimerTiempo.CO",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWlpvV1kzb1lUanBhbEI1Rk1JM2tzclgyNXY0aDhfc1VNZFN4d3A3eERHMjFhRTg5eWVrYi02VkRqMXlLUmpPR09sSkdwTFotV3JvY1Y1U1VDdFZCdXpHclNZbDdsQjM2UTBrbnBBZUNiemVBYmgyd3JXRjhxeG04Nm1RMjB0LVBzTVlXNW91WTN5T0VaU2E2NHhqRjR3QQ?oc=5",
    "fecha": "2026-12-13T22:16",
-   "equipo": "FC Cartagena",
-   "tipos": []
-  },
-  {
-   "titulo": "Facundo Rodríguez en la órbita de Deportivo Cali y Tolima para 2027",
-   "fuente": "PrimerTiempo.CO",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQS1Bb3JqcGJabzZCTmpLRUt0NU5VcmV5OHJVTXRtX09LVkQyT0h2TjdOWlhzRUx3bTJZMHlxZlFuUlhHTVFzcTVWc2NKbVp6MG1FZGhLbm1Oc0l1SDdmdmI5eDJSaWhRc0ZKYm9UeUlPcUo5VlEzeDIxUHlHUm9LeEYyNWJJd2NGQUxxV1ZLWlFOVVN1eF9rSENSbEhQY2tF?oc=5",
-   "fecha": "2026-12-13T21:50",
    "equipo": "FC Cartagena",
    "tipos": []
   }
@@ -319,6 +311,38 @@
    ]
   },
   {
+   "titulo": "Juventus vs. Monza juegan hoy: todo lo que tenés que saber del partido",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcEhhcl85bVZra3ZISV9SSEd0X2ZaYkV6WHBZemlzX1Q2T3Bwd0k4aV8wV002NWxZT1VZeUFsbmNtRjd5Q1RleW4xSEFpSzhVQzdFQ0EtZWFXYnBiUGtMSXB4NWJjZmJtbWZwX29MbGVzc1pUbDdsTG5LamhMdjdUNUhwZVJERTFKREctcEg4X3BsZjdKbENnOWxvRERsdXRLQXFOMldKOWZmYVFmYWJqeTBxNU9JRDRVaC1KWWN0bEZGT2hL0gHKAUFVX3lxTE1GTlBvbUFBT2JvRTZBSGZuUlZ5Ml9wNHRydkFtQ0EtNGNZWFBfRGdvaUpMVFFFbkFTeENsXzQ1b0g1blVoY3p4dVVGYnp1eXRwYlZzZk1uYlJYa0w2X2ZwVWNaQS1qRzRsWkVRVjdhYlR1NEM3aUR3dm45UWYtSlBGVmM0VHhHeHhkbkR6N2lYM2VxZkRnSWYxZmpWODR5eGl3c1dFMHpXOWRwVTJQZ2VvY2VhQlRuekJqWFRyMTQzM2U2NkU4cGFaTUE?oc=5",
+   "fecha": "2026-12-14T10:34",
+   "equipo": "Monza",
+   "tipos": []
+  },
+  {
+   "titulo": "Prensa italiana: Chiellini podría quedar fuera de la reelección y Juventus arriesga su lugar en el consejo de la FIGC",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzajQ5Tktaa3M0dXRNUHFwMXUxdTV0Vmt2Tnp2aXBmc3FFOV9HaG4xZnJ3ckprZFlHSkRKcEJNY2UyOHF4Z0RlZW00X0JJX080aWQ2NUdSUQ?oc=5",
+   "fecha": "2026-12-14T10:10",
+   "equipo": "Juventus",
+   "tipos": []
+  },
+  {
+   "titulo": "Daniel Podence denuncia que Joao Félix le llamó \"enano de mierda\" y le lanza una advertencia: \"Nos vemos por ahí\"",
+   "fuente": "El Desmarque",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTWc0TENRcFhyRUlpck1ZUFV6Z1FRUGw4TkJzcC1mM2d5VmpMcW1KcnViTm1HRGo2Y0VMUnZYalczZWVtVjVMdDdZaXNOdjRuLS1uMmpCN2FKS2NoNGd4NzZISFB0Y3NxbFV0NFM5QTFxQmFwdHB5blhnVTgweC1wMDRiUFRhVV81a3pjcy1aeUtpcUdEdmtvOFl3RURrU0V0MzhuV2E0Tk9EYUJxY0gwUDJCSQ?oc=5",
+   "fecha": "2026-12-14T09:55",
+   "equipo": "Monza",
+   "tipos": []
+  },
+  {
+   "titulo": "Javier Aguirre ya tiene su equipo de \"cabrones\": le queda una asignatura pendiente y un último examen",
+   "fuente": "El Desmarque",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTU1QbUgzSDJmb2FWa3o1VlQxNTRSeFdNWmIxWWRwbTEwbWJZQ3FhNDRPSzNiSmhZOFdab2cwd1dPbGxualpTWEZsSkZMbnZlZU5KVkZxcFlkN1N2M2IxRTMxc1NYazFQSUY1N3BkQU1VTjZoS2FVVWdDajFXLUZZckFmeXZvb2h4NHpTSDJJYlQ3SGNkT1NPWUc5UENmUDFJRERnOGgxc3pLay1EUHBrNG4xYklpWFlEQVhsV3ZDWTk?oc=5",
+   "fecha": "2026-12-14T07:17",
+   "equipo": "Monza",
+   "tipos": []
+  },
+  {
    "titulo": "María Trisac llora por Vinicius y denuncia un trato diferente en el Real Madrid: \"Sé lo que es\"",
    "fuente": "El Desmarque",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNU1V5TlNsYzd3Y0d2Ni1kNWRPRG1jakpuYTN1V2ludWFZd2ZCWTE0NWlyZEp4NEtjeG9MelVVdGZ1VHZhRlcwVjktNDAydmdSWWF3Umt2bmlFem1idEI3a2xJTlR3c19PaU5nU2o5aFo5S2xzRlc1SmpZTUxPeWJDd2N3YmEzaDU4ckFmWVZpdWVSbHVsdlpIZlZ4bksxOFk4VlZMRTdYbDJIUlllY3FtTmlseF9tUFVsYWZVX0hxUkMwMU13R090Z01EV21tSG5xcnNOUTBvdXI0blBfclNaV3VuNlU?oc=5",
@@ -340,6 +364,14 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XTzNzOTNZUUlVbndjeXQ1c1BZb0NvYUs1NG9ZZ1p0dVJQMHpaT0tMc0ZoS0hoNjV6T1BNYVFUeUplY0dMZUhXTkVKay11YngyVS1Bd1pKa2VYRXFhaUV0Xw?oc=5",
    "fecha": "2026-12-14T01:03",
    "equipo": "Monza",
+   "tipos": []
+  },
+  {
+   "titulo": "La Lazio amplió su ventaja en la cima de la Serie A después de vencer a la Roma en el Derby della Capitale",
+   "fuente": "Récord",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNelF3djFOZVhHYWdQcDk2VnUxVFk5a2tleGhTckJWWEZQVlFXTTA3SnJYU2VxZVM5d3hhWjh0dlNqU29iMnM1RndWVTBYZ3BQTEN4S19ULVd0MGY2eGthazU1SmFPXzV2SWZoZlBTMnVraE5GMFltTlhkX0NfeUZ1Tk9tcnBGeVJIajUyMmpxU21RM3RmVXZYMWstcVZxeEMtYUdTNFNoeXUzbHMyZjFQX3JaSldEMlAyQjFRWnBaRkZSV2RhUzdOaXFiME4tT1JCRVNfb3M4dEFQRTJ2YlVVREdNR3JsVVdBbmU5ejZiOG5jSlBZUnp1dUI0U0EyenRkVmZJSHdVTQ?oc=5",
+   "fecha": "2026-12-14T00:57",
+   "equipo": "Juventus",
    "tipos": []
   },
   {
@@ -399,26 +431,10 @@
    "tipos": []
   },
   {
-   "titulo": "El gesto y el perdón de Hugo Duro tras su expulsión que emocionó a Javier Aguirre: \"Es un ser humano espectacular\"",
+   "titulo": "Rodri, la clave para Mati Prats entre el Barça y el Real Madrid: \"El fichaje que ha cambiado LALIGA\"",
    "fuente": "El Desmarque",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWWN4dnFwazhkSERNWWI1VHI1M0hIMXBCRVVydGRVNDRKU2xzRUFFY1h0NVZnNGxWWm5EeVNjR3hKNnBpemxmWEdqQm14bDNDc01sOXpZYVV1ZFZmVUd6NHBMNW1hcmQ1ZTZ5SHdlZkFHWnN3cy1YTG9iSWNPN0lMNmRNNkV4WXdKYk9qX0pIb2xJU3IyYzRrN0hCeTlzNkJFSDBwVUVyR2NBcG5yR01YbDdESmtZU1E?oc=5",
-   "fecha": "2026-12-13T16:28",
-   "equipo": "Monza",
-   "tipos": []
-  },
-  {
-   "titulo": "El uno por uno y notas del Valencia CF ante el Atlético: Un sobresaliente y varios notables en el Metropolitano",
-   "fuente": "El Desmarque",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQl9yN3pwaVNmdkRDaDNHWlFVakxGRzY1MnFvaXN3ODhXX01IVEllUEJzcFd5MThYeXBrcTFwZDl0dmlwRFpzMXpXMHBmb1NfVlg1dk1JbTRKaHJ1MHpvZVhEQkhiZk1ZU0YtYWNrSEY0VE1WSHFmQi1Oc18yOVkwQVVSRDR3OHRQY3NRajQ0M09mWkF4V3RhSFVZbW9LYjFwaE5qMTgtMFNCVFpLZmE5QXB4M2FJaXFfaU5WWkRGRjZKUjk5dUE?oc=5",
-   "fecha": "2026-12-13T15:58",
-   "equipo": "Monza",
-   "tipos": []
-  },
-  {
-   "titulo": "Serie A: Juventus se enfrentará ante Monza por la fecha 15",
-   "fuente": "RPP Noticias",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT09rSHljVV9ERnp5VWk2ZWItX1RJMVlaMzUyMmNGZG90QURSSXlpZFh3YXJUM2c1dTA4a1AwanRGMmZIS3p0Q09aNVZlSnllbDV0NmVMdWZnZWp0bTdjYXZ5SjYyZmNaRzQ0Tm1fV0p5bFhKRm44cVl6X0w2ZGc5eEF6cmpRYWJQNDBqN2pvNmk4M1h0UGo1SDloSkR5MFp6ZTRBWEZqcUpOYi1POGNFUWk0UE5SdmRo?oc=5",
-   "fecha": "2026-12-13T15:49",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU1EzZVFRMnk1VERORVNWaENpcWwzNE9MYjI0UFJpc28tblJJS0VIbjM1TDYwZGp2V192eTVKUUlKTUFxZngzbXBGVHRfWk9pWEhjc29JWms4cXRaWmlzQng5RXNCSndycEtuWUxCMTlsUUlFd0JQZDdVVnZMRXdtWlh2M1puSERISDBJWVBuaGhMenQ1bnRyU1p6cFNYdW51djNXcWxZWi1RbXdaOEVvQUowTDlmbDZ4VkV1UHNoNzNDVnJxcEh0TWJLa3g5aUxCOGJyNjVvejU?oc=5",
+   "fecha": "2026-12-13T17:59",
    "equipo": "Monza",
    "tipos": []
   },
@@ -428,14 +444,6 @@
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lUW5EblotUFoyUldQbjQwLXhNRk1LOFRvZTd5QVhKR2FoVXJVODVkSGJEVHp6YzM4Nm01cW9xMW4xY3NmNEZLQmdza2FKbzVNZ083X1p3?oc=5",
    "fecha": "2026-12-13T15:44",
    "equipo": "Juventus",
-   "tipos": []
-  },
-  {
-   "titulo": "Dos cobras y un imitador suelto: Sadiq le copia hasta las celebraciones de los goles a Danjuma",
-   "fuente": "El Desmarque",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUUc1Y1FWOGpvZERfTUVyMGEyRUdMQ1lEak05c0FMclgtd3FLdXAtUVNzU2kydlNBN1ljRWxlZ2l0MVltNzNJQzMxdVBVd0JxTUswbDk2blZSU0JDQkZjRy1FMlBJTVVFUnJxbTY2dmtsV29UMGU2cGVaRjRuMHRiSDJ3QUgwZGFpQ3FENk92VndRUm9WUnJZd0JDaEpnN01COF8tbThuRVZ1RWZEN1ROM0FiNzN3a1pzVU9sNFJKZw?oc=5",
-   "fecha": "2026-12-13T15:16",
-   "equipo": "Monza",
    "tipos": []
   },
   {
@@ -469,22 +477,6 @@
    "fecha": "2026-12-13T09:42",
    "equipo": "Juventus",
    "tipos": []
-  },
-  {
-   "titulo": "Juventus vs. Monza, por la Liga de Italia 2026: día, hora y cómo seguir online",
-   "fuente": "La Nación",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc19IUmtMYXlWNTZicEFnRDJGcUlHaTJfRXh5WnVzbWNTdFVUbW1hRTM1c1BlMURBUXRrUHRpd2ZseXBMUjFtelk4c1Vkb3h2REFzN0JPaXdxUmgyejZRMjZTQUpqYUFyMUpMMjZwNW9vdURTX2l0eVNZeFp3U09vaHFFUHhVakFCdDRWNGtSMktnZ2tydWtReTQ1eUF5YW5pZVY3UnBGbFcwekg0ZURkT3FwR0VZN2NCWVI1aXhFX1RqX0JMLXIzbzhFZw?oc=5",
-   "fecha": "2026-12-13T06:00",
-   "equipo": "Juventus",
-   "tipos": []
-  },
-  {
-   "titulo": "Alineaciones Juventus vs Monza | Serie A 2026/2027",
-   "fuente": "EL PAÍS",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU3o5MmlURUFVUG5GY3paZ2E0c29JOXZUcXFtd2xoTHc4d1piUS1WUG1FVDlLMEc2RXBzeW9LUmVTdmlUV2JXRFBIQmI2Nnd3OUN2eWwxSzJzSnlERmU0RnlJYmV1QkdQMTZDVC1XOUJTN2MtYzU1elRzend4UDUxMUNHX05RTjAydnBvZHh6bkdWaWY5SXhDMTRfMGpvYTNLTG1OaEVlaFV0UGFMTDFwdUdWMA?oc=5",
-   "fecha": "2026-12-13T05:58",
-   "equipo": "Juventus",
-   "tipos": []
   }
  ],
  "1550227": [
@@ -497,6 +489,14 @@
    "tipos": [
     "baja"
    ]
+  },
+  {
+   "titulo": "Daniel Podence denuncia que Joao Félix le llamó \"enano de mierda\" y le lanza una advertencia: \"Nos vemos por ahí\"",
+   "fuente": "El Desmarque",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTWc0TENRcFhyRUlpck1ZUFV6Z1FRUGw4TkJzcC1mM2d5VmpMcW1KcnViTm1HRGo2Y0VMUnZYalczZWVtVjVMdDdZaXNOdjRuLS1uMmpCN2FKS2NoNGd4NzZISFB0Y3NxbFV0NFM5QTFxQmFwdHB5blhnVTgweC1wMDRiUFRhVV81a3pjcy1aeUtpcUdEdmtvOFl3RURrU0V0MzhuV2E0Tk9EYUJxY0gwUDJCSQ?oc=5",
+   "fecha": "2026-12-14T09:55",
+   "equipo": "Atalanta",
+   "tipos": []
   },
   {
    "titulo": "La verdad sobre el interés del PSG en el fichaje de Julián Álvarez",
@@ -531,14 +531,6 @@
    "tipos": []
   },
   {
-   "titulo": "Genoa Women 2-1 Cesena: Hilaj y Cernoia dan el empate en la cima de la Serie B Femminile",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxeHpXR0lObGhuOF9sUTZCV0FNc01rZ0YwUFZfTFRJaFhnYmd3bUs0aHhWT3ZVTkdySHB2MDN5SjVxTlRpbzkxQW1iVGxsOGs?oc=5",
-   "fecha": "2026-12-14T04:37",
-   "equipo": "Genoa",
-   "tipos": []
-  },
-  {
    "titulo": "Alineaciones Atalanta vs Genoa, Serie A Jornada 15",
    "fuente": "BeSoccer ES",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MNnlZS2xjVU1FZDU5MGpXRlB0SElMeUQ2NlFuQ1FocnYwUkJFR3hSeVFFaXpIV3h0SUlPTktCX1J2NU5nYlQtdjZfNy1wZnF0SDFkYmwydDJLRGoycmFWdDdQOHZPYlVoVHlpeDFDTzI5RUxVVTVz?oc=5",
@@ -559,7 +551,7 @@
    "fuente": "El Desmarque",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXdPM1A3c3B0VUxNck1fdUtuYmJQb3JZTXNUUDd1SHc5RXgxNE5ScG12eDZ2UGtRZl9DeU5Pc2RkckhDYTF6T0tPTlpDTndvSlZLUy1KamM4RHhKMmRRU0s5QzhILVkzVE8takRFQlhtZ1huR0NIelZIYl9rUGcwX2NRYmVVMTMyS1dDQ1RUV1pVeWhmd0xxY2szdy1CQU53aUJHWnlmNDlfWU1icVl2YmNjTkVWX1NRMUtGRW9XcGQ?oc=5",
    "fecha": "2026-12-14T00:48",
-   "equipo": "Atalanta",
+   "equipo": "Genoa",
    "tipos": []
   },
   {
@@ -575,7 +567,7 @@
    "fuente": "El Desmarque",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGxkSnV4U09zXzJtajcycm1qb2VWZ1U4RkRaaURTX3hmblp2Tm13MnhoaWdReEhpZzZzQ2VMOHlHRElsYUJDeWtPZ2dLdXJpdnJES19jcG1lempZcm9TTUEyT3hlQmtJaUwtWlozNVNZOUdpVkhoNkxydjY3N0xrZGdKWjhFM2xQYWVDVjVvSXMxZEhLRFZNejJSZFBqbjlxNnZ2cHFrUFJaZDJBaW45QmczV09fUGpsLVpiT2xFSlQ0VnJxRnROdE93Y3YzMjhtLWFPSjlBWHBXblVOb0sw?oc=5",
    "fecha": "2026-12-13T22:54",
-   "equipo": "Atalanta",
+   "equipo": "Genoa",
    "tipos": []
   },
   {
@@ -639,7 +631,7 @@
    "fuente": "El Desmarque",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWWN4dnFwazhkSERNWWI1VHI1M0hIMXBCRVVydGRVNDRKU2xzRUFFY1h0NVZnNGxWWm5EeVNjR3hKNnBpemxmWEdqQm14bDNDc01sOXpZYVV1ZFZmVUd6NHBMNW1hcmQ1ZTZ5SHdlZkFHWnN3cy1YTG9iSWNPN0lMNmRNNkV4WXdKYk9qX0pIb2xJU3IyYzRrN0hCeTlzNkJFSDBwVUVyR2NBcG5yR01YbDdESmtZU1E?oc=5",
    "fecha": "2026-12-13T16:28",
-   "equipo": "Genoa",
+   "equipo": "Atalanta",
    "tipos": []
   },
   {
@@ -651,18 +643,18 @@
    "tipos": []
   },
   {
-   "titulo": "Dos cobras y un imitador suelto: Sadiq le copia hasta las celebraciones de los goles a Danjuma",
+   "titulo": "El uno por uno y las notas del Atlético de Madrid ante el Valencia con siete suspensos",
    "fuente": "El Desmarque",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUUc1Y1FWOGpvZERfTUVyMGEyRUdMQ1lEak05c0FMclgtd3FLdXAtUVNzU2kydlNBN1ljRWxlZ2l0MVltNzNJQzMxdVBVd0JxTUswbDk2blZSU0JDQkZjRy1FMlBJTVVFUnJxbTY2dmtsV29UMGU2cGVaRjRuMHRiSDJ3QUgwZGFpQ3FENk92VndRUm9WUnJZd0JDaEpnN01COF8tbThuRVZ1RWZEN1ROM0FiNzN3a1pzVU9sNFJKZw?oc=5",
-   "fecha": "2026-12-13T15:16",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd29Wck1TcTRjUGlodXpIZWI2ejFnRHpyYUJhS1pYTUtxUGs4ZndBcmk0RzZyZVAwc2VLd3BnUXJjeHlQYjJMNm1Ga3lNYUtMeFNWWjQ1ODdZRXFwOWVScjM0TTRvNlc0aWRrWmtQUS1aRzN6d0xrRnI1M3ItUXlKdlJwQ04zTURTMm0xOW1jRG1UdFJQWktyRVk4eHBBczljdkZnWG1QVzJDZXVKM2VQVXFReGZmenR4M2FVZ2o3R2ZrQXlxWVlGNDVTYTJwS0NaYkdlOFA2QnJ5TXBqbnhwWQ?oc=5",
+   "fecha": "2026-12-13T15:56",
    "equipo": "Genoa",
    "tipos": []
   },
   {
-   "titulo": "Morante, de nuevo sin oportunidad",
+   "titulo": "Dos cobras y un imitador suelto: Sadiq le copia hasta las celebraciones de los goles a Danjuma",
    "fuente": "El Desmarque",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa0FRV1dER0V5Tm5qNFdRb3hEdFZ6Zks2ZGI1cXQ0MXZwY2loVGhoUEtqRTBfbkw4NmdHX25ER1VQeUxZNU1IMkxDTVpkT1ZhLV9LaXZydTVJWTRMak5nRnFFV3VHYWExeFlLV1plWlJzTHZVSHd5Tk5IcHFvOXdIaXpxX3FjcWZ0WVZCTkxFT1dzS3pEdU1kUGExSFFuSDJLZEgxbnNrRWlVU21Na1U2QkNFZjRHWHR0TXctUDhyYlUzUWd6TkxLTzhvTHc?oc=5",
-   "fecha": "2026-12-13T13:42",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUUc1Y1FWOGpvZERfTUVyMGEyRUdMQ1lEak05c0FMclgtd3FLdXAtUVNzU2kydlNBN1ljRWxlZ2l0MVltNzNJQzMxdVBVd0JxTUswbDk2blZSU0JDQkZjRy1FMlBJTVVFUnJxbTY2dmtsV29UMGU2cGVaRjRuMHRiSDJ3QUgwZGFpQ3FENk92VndRUm9WUnJZd0JDaEpnN01COF8tbThuRVZ1RWZEN1ROM0FiNzN3a1pzVU9sNFJKZw?oc=5",
+   "fecha": "2026-12-13T15:16",
    "equipo": "Genoa",
    "tipos": []
   },
@@ -751,16 +743,6 @@
    ]
   },
   {
-   "titulo": "Ramón Terrats cae lesionado y enciende las alarmas en el Getafe | Analítica Fantasy",
-   "fuente": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sYnBBSVZyaG1ZVjA4ZEFBNFBvWHpmU2pWaVIxckhnTDVLb2pibWZDbEZQaVZ5VU5uNWRj?oc=5",
-   "fecha": "2026-12-13T18:59",
-   "equipo": "Celta Vigo",
-   "tipos": [
-    "baja"
-   ]
-  },
-  {
    "titulo": "Novedades con las lesiones de Lamine Yamal y Pedri en el Barcelona | Analítica Fantasy",
    "fuente": "Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBlbmktdE5tN1VvZUwzQm9hbTlFN1k0dWRSOWFyYlpIdDkxeUt6M2NKOXBNa2FQOURpY2E4?oc=5",
@@ -789,6 +771,22 @@
    "tipos": [
     "motivacion"
    ]
+  },
+  {
+   "titulo": "Espanyol vs. Celta juegan hoy: todo lo que tenés que saber del partido de La Liga",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNY0Z5Q2doMVkzc0Zwd1VvYU9kVTlBVjJKUzFHNDlkWG9kdnExTmZNczQwU2tHcVc4VXlRNTdrNDNfbFZ6Vi1zbnFKaFVvcDV2SzFYVUQ4M002eWowNlF4M0oza1BCX3dBd001QlRPNFYyWDQ2ejFBQlBaOEZUc1BYNUh5bGI3dFpValdCZjBZZWVhWm1WczR3VW9qWWVRc25WSzJrNnh1RFd1WmtfbWswMnNaVUZNUWhrRFk4YVVmVS13bHpHbVc4ak9oeHptTWRub3fSAdcBQVVfeXFMTTdPekVmWVJvUkVZd2hCbmNvTGh0UUN0RnAzaUdCa3g4Q3FJT2FuVnNzeXJFWUl1QTRhb2J4dDNLdEtiQ1U0RmJ2Uy10T1lrSzQ5aWw1LW1CQkdONm42WXB2YXdJLXk3a0ZFdGZrb2E5d3BGRlplOE1BRnp5SFZzOXc3eGh2NWN5NEtIVUd0c0pja0lWWFlORU8yNVUycnlMUWhJanBXa1dqSTZGOXY2NTV1NlVibkVvc3Y0cHAyNWNLb1ZWVDV5VmRoX083SW1vMC1oTGdaOWs?oc=5",
+   "fecha": "2026-12-14T10:38",
+   "equipo": "Espanyol",
+   "tipos": []
+  },
+  {
+   "titulo": "Diego Martínez tampoco quiere entrenar al Málaga",
+   "fuente": "Fichajes.net",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGd4bVpRWTR3ZWdVVWFsdC1mODBieU5TQ0E5YnhQQ01hWms5MGFqQWJKVjh5U2FwUVpHTFVkdmVoTEdDNE5aaVpKNXRYeDlZYWYtSS0zSVpaSFMwajNUTmtHYTc0ZU9rWW81bGNyaW1xN3owb1VQS2ZqVHpOenh1Z3pOdTVHV0xZVFRHQ3R3?oc=5",
+   "fecha": "2026-12-14T10:02",
+   "equipo": "Celta Vigo",
+   "tipos": []
   },
   {
    "titulo": "«Está completamente desnudo en el vestuario»: Mourinho bromea con Vinicius tras su golazo",
@@ -879,14 +877,6 @@
    "tipos": []
   },
   {
-   "titulo": "LaLiga Hypermotion (Segunda División) 2026/27: clasificación, partidos y resultados | All Football",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OeE9NVVZhc0NHQnpTTndaREhna042elJPXzFnaC1DY0NiQ05RVnVYckNMWXJmZ0NyUFRST0NqNWRaSzVLQzVpOTJTT2ktU3QteGJ5bGhmaFM?oc=5",
-   "fecha": "2026-12-13T23:16",
-   "equipo": "Celta Vigo",
-   "tipos": []
-  },
-  {
    "titulo": "El Espanyol de Eder Sarabia recibe a un Celta necesitado de reaccionar en LaLiga",
    "fuente": "VAVEL.com",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbGFtM2tlTkZmdWVCU1Z1UmpFWVg1Sk02Z29RNkVsaVNvbXhKZl9NWTA1a2JWNXV6RjZLZFNMekVkV2dWb05objZCb3gxZUVzcHJ3UnNJalNZNFVZUTQ5bkxqMVh3aXpsZVEyRVRTSFN0NnhnZEVVUTRmTWZuZTh6WmptNWhlYXNZUE9YRURFdFh3TmtUQ2FJY2JER095X2o3WEJGZUlFYzhrUHd3QTZWM0E3bWhrQkl1?oc=5",
@@ -899,14 +889,6 @@
    "fuente": "Visibilitas",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyQUt4eVJNQ1BJQm9WN0sweGdoNnhudFdTZEs0aVdYdWIxb29kVHJ3aEcyTkFPYWVxSEExVlFHcU5zVzluWV9obmtoOURNeHV0bzkwSWJBclVtcExBRFRYVFJrSUt4TVJHNGx0LTZQU1FvMy1NbS1oclZTQQ?oc=5",
    "fecha": "2026-12-13T22:01",
-   "equipo": "Espanyol",
-   "tipos": []
-  },
-  {
-   "titulo": "Arnau Cases consigue la medalla de plata en el Mundial Sub-17",
-   "fuente": "El 1900",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fbTB2THZaWTlKeG1zeFBTNHBMUmkwQ1haTXhvTkRna1RFOXlTYWRLN3NEUFl1eFk1Y0UydHU4S21kNHdzcDRhek9zRmJOOUw3NHVVekNVMF9NMWFLc2RDdHRPZFkwRzdHMXRiaURGd0FzaU9uWjAydw?oc=5",
-   "fecha": "2026-12-13T21:27",
    "equipo": "Espanyol",
    "tipos": []
   },
@@ -941,6 +923,14 @@
    "fecha": "2026-12-13T16:59",
    "equipo": "Celta Vigo",
    "tipos": []
+  },
+  {
+   "titulo": "Puntuaciones fantasy Atletico Madrid - Valencia · La Liga J16 | Analítica Fantasy",
+   "fuente": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE05aVRvbU9iM21OWVBMZnVIZmgySFdTSFVQRWpPLUNlTTB1TnZ4RmhOMVlBQm5tVXpJbV9R?oc=5",
+   "fecha": "2026-12-13T14:00",
+   "equipo": "Celta Vigo",
+   "tipos": []
   }
  ],
  "1647903": [
@@ -967,14 +957,6 @@
    "fuente": "MARCA",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdW53Q1V2b1NObGFUZFZhUXZKTWJXZXdDdEZpTFREbEd0RHdObnFabjUyVGxOOVBSUzduem9wZ2hKVC1RTEMyS092b0VzN1hTMzZkSU52eFV6TDlLc2pMSllNMlhxcjVlTVB3Nmw0WGhEZmktMGtycjdpWWp6UG5aQmp1M1FlZGZIWmJ2djFmREZ6dWo3Ui0yczExTkVFUld1dV9jUTdsTHREMmsxQkFfSjBqZkxSU0FpTkNmeWVZazZiejVES1RGVm1rc9IBywFBVV95cUxNRHJWaUQtN2h6c1FKa3NqQzVwbVZvVDdEQzJ5NWFHMENpeWowS29vTlJvbVJQdXdtU3M1VmV2WF9DenJmMTVhc19nNFNXcWxYUGFQclo4cU9WY04zUVRjWnpTbV9ycFFIb2NKcjZ1Sy1laGRXUVBXT3MwVmx2WmJfc093UzNHUGN5QWRFRmJsX0N0SWlzLTNFSnFwSHVINFVCc3RUd25TcFU5NDZrX3RtbXRmYWlTa250S0luakxBOUVEc282VTR6NjlnMA?oc=5",
    "fecha": "2026-12-14T09:13",
-   "equipo": "Manchester City",
-   "tipos": []
-  },
-  {
-   "titulo": "Athekame unleashes a powerful long-range strike in Choc des Olympiques",
-   "fuente": "OneFootball",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdGM4aUZkX0ZoS1dmbDMzSkRhWmg2RWc4V3Y2MF92ZHhuYzJMcUVENUNvb2ZEcTA2SXJndDJLdGJxWFZNOHk2U3F4dXdUMkV3NnZNRlN5b1EyRFNXeklqejdjanM1TlpiR05QSEh5UHlPaTVCU3U4RS13dTl6RVdHdUpaUmR4Y1JMNVlUcmg2N3o1WGx5b3J4YTVDNGtZWFhPVFQ5VGdEY3BtZllsa1lGSGV3?oc=5",
-   "fecha": "2026-12-14T08:30",
    "equipo": "Manchester City",
    "tipos": []
   },
@@ -1043,6 +1025,14 @@
    "tipos": []
   },
   {
+   "titulo": "El recurso del Manchester City contra su sentencia condenatoria se tramitará a partir de este lunes",
+   "fuente": "Noticias de Navarra",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOako2S01uT05ONlZHNTF1cEtKU3E1YzdzMkk0b3JnV1JmaTE2NlFkSWJzY2Zkdkh2OU5kSWdKVHRPTG1tSngybV8xeGpSRkRQVlpCTGlUZGlIblBHNGVBZnRtdElpZ2xHN1JxOVBZRG1jWUNxUl9JbHcwZTdMeExRWHplblFidzIyc1gxbVJqRzBzdkd2ekplRWMtUXdZX01DbWk4SG10bmgwd2RGbHJLVzViRjVoTXFhUm4xaWVUUUhiZjNZR3V30gHMAUFVX3lxTFAtUnJzb2NlWGpjTlk5NE0wWjd6d1gyanZhZHp4VmVrd2tSMjlxM0lNVlhfTXRsVDlGVUt0NHg3aWNTbHNsUkNCcEhncnU0eHNkZDNVaUU4c0taa21JcTBsVEg3NkxvM1c3Q0d0NlExRTQzOWhtSmlZUHFRMnJCc2ZITzVRWkxBLVBNNWV6ZjFYWXJXSFdhX2dJcGlXZWFWTlNIUVNmTUpKZ3ozcjR4Qld1T3FrY0Vydm5IbWtDSkFuZFNEMkNWemk5YnlBNA?oc=5",
+   "fecha": "2026-12-13T18:00",
+   "equipo": "Manchester City",
+   "tipos": []
+  },
+  {
    "titulo": "Manchester City vs Bradford City: estadísticas y datos del partido",
    "fuente": "BetMines",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb3lzQTVuV1Q5dUlfWUhNb0hTblJPS0gxZjF5UVhlQWVlSVVQVDlhLURaNXg0elpiOHJCMFZXcW03U0syMmdiMnhjSExEQVpHeXJFRFFVQ196ZzNYZ0Z0Vk1aZXhzNWt3cWJGYkliQUQ0WTlzR2hOWXJSNUxPSzNtMU5EMzM1Nm1FYjBB?oc=5",
@@ -1060,16 +1050,6 @@
   }
  ],
  "1638207": [
-  {
-   "titulo": "Probabilidades de Campeón y Descenso del Mundial 2026 | All Football",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pUF9TSzdJTXFHUjhNcjM1cHBseGZIWDhiSzhwZ1ZGQzZmWFlPTXBocGZ2WTEwc0JtQk95eElOb1djWDJnTGVTWVVySndNTVpYcEE?oc=5",
-   "fecha": "2026-12-12T22:23",
-   "equipo": "Bologna",
-   "tipos": [
-    "motivacion"
-   ]
-  },
   {
    "titulo": "Dos nuevos invitados a la despedida de Tevez",
    "fuente": "Diario El Día de La Plata",
@@ -1237,14 +1217,6 @@
    "fecha": "2026-12-12T22:46",
    "equipo": "Bologna",
    "tipos": []
-  },
-  {
-   "titulo": "Como venció por 2-1 a Bologna, por la Liga de Italia 2026",
-   "fuente": "La Nación",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmtUX3NXdzNfWEl2R0phZDM5TVA5QkR3TVNvazROM3dEdXJkWTYxMUNvTEtSeExPNmM2dGV1bEwwX0JwVWFsNFh1ZHVUdnVNQjBOeTF5SUJZRVpaMHNQdG5fZUZnR2o0dU5Sc2t2dFMwXzJESzBoOEtxc1FicXVzdzlOTjFPbW1RMUpBNkJHMlR6bjBMUU9yRDNtNm1XdmxTX0JlMGwwU3FXMGFtSUZ3dWJid0VEVlQyTXc?oc=5",
-   "fecha": "2026-12-12T22:39",
-   "equipo": "Bologna",
-   "tipos": []
   }
  ],
  "1557512": [
@@ -1287,6 +1259,30 @@
    "tipos": [
     "motivacion"
    ]
+  },
+  {
+   "titulo": "Hull City vs. Tottenham juegan hoy: todo lo que tenés que saber del partido de la Premier League",
+   "fuente": "DSports",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYUdHaXB4cW52OUlWU3Y5N1ZFVTZad2F3ZHhyLVh3QURfdDlxZUk2anBKeTJ2dmp6US1fNFhvd3VsS01KdXZiWUNYTTRtSWF1QS13NjBLek9qYWNDODZEeFVfOHdKTzQtMF92TGc5UFhZd2E2TkpMR0o4TXRfMTRiQmJaSTcwM3owZkdyOVBkSVh5ZVdjaFY2T0V2SUQ2TUNHTDRxV0pCYkg4WWNTYlpJR1h5eExiNzQtcndtckJmbi1LR3RZWThLZlZTbTFpYlNqTHRucm5nbVJIVzc0Xzg5MF9yN0lhd9IB6wFBVV95cUxQSENmZk0ybDQzbm9sVWd3UGdUbjBDMy1zaWtOZUlFejNMeWZCd1ZhSld5UGhjQ0NiaHRSbzhFckJ0dVBPQWEyc2FMWXlWdktpeE10VDhZTHp2RlVMTUVvX1NpbnZPd2s2LThTbWNaYjB2X2ZlZEY0bTZUWjMtclMzeTNwZVN1dm54S2hhQzFyOWlEMWJQcUZiaWtoQWgtMll1T0lGYlFzR29ua3hvOUtWNjVvMEZCTDdBRUpPdUwwaEc0d2pyUWdVYVVfUEpTUWV0djFud240SDJiT3FNeFN4U2FpR0RELXo0N0c0?oc=5",
+   "fecha": "2026-12-14T10:36",
+   "equipo": "Hull City",
+   "tipos": []
+  },
+  {
+   "titulo": "Daniel Podence denuncia que Joao Félix le llamó \"enano de mierda\" y le lanza una advertencia: \"Nos vemos por ahí\"",
+   "fuente": "El Desmarque",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTWc0TENRcFhyRUlpck1ZUFV6Z1FRUGw4TkJzcC1mM2d5VmpMcW1KcnViTm1HRGo2Y0VMUnZYalczZWVtVjVMdDdZaXNOdjRuLS1uMmpCN2FKS2NoNGd4NzZISFB0Y3NxbFV0NFM5QTFxQmFwdHB5blhnVTgweC1wMDRiUFRhVV81a3pjcy1aeUtpcUdEdmtvOFl3RURrU0V0MzhuV2E0Tk9EYUJxY0gwUDJCSQ?oc=5",
+   "fecha": "2026-12-14T09:55",
+   "equipo": "Hull City",
+   "tipos": []
+  },
+  {
+   "titulo": "Hull - Tottenham",
+   "fuente": "Flashscore.es",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN1FBeU01c2t3UENJWWpUd3VuNTNpaUsyUlJqUHlaZEE2S1NHWGJnSnd4RVlhVmxiZ0ZNVDhXOGtOYjBnMFVKcjdxR0FWeHZKczc4SlduQTlXV1JzWjNqVzlVNHR6ZkhtNDR3M29vRFZIUDVOdk45UmhhWlVidUVrT0hnRFcwU2NURlJBUzIzV1VmUFh6dkRYemVR?oc=5",
+   "fecha": "2026-12-14T08:58",
+   "equipo": "Tottenham",
+   "tipos": []
   },
   {
    "titulo": "Previa del partido: Hull City vs Tottenham, 3:00 AM, 15 de diciembre: Decididos a derribar la \"Fortaleza\".",
@@ -1345,14 +1341,6 @@
    "tipos": []
   },
   {
-   "titulo": "Yuri Berchiche elogia la reacción para empatar en Riazor: \"Ese es el ADN del Athletic\"",
-   "fuente": "El Desmarque",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaEFJREFSajhyc3ZpYnc1QVZFSnRUUHpxSmtjeGd3RnVqTGpaTk4tSG5lSF9vcEoyREd4X212UmZEYmw2OEtYTE9PYUpIenU1bjY2Q01mZm16eERVTnR4VGxfMDZtTHFmVDZVTzBoanh3UjhxMG1sRmgwRkY3RlBoR0FndGxVUHItWFR5ZWpKNkV0LW0teXBKdjdtSVBQdGFkZENYRmp2M0N6QkhGUW5ORzJxZw?oc=5",
-   "fecha": "2026-12-13T19:47",
-   "equipo": "Hull City",
-   "tipos": []
-  },
-  {
    "titulo": "La España sub 17 de Ebrima Tunkara pierde la gran final del Mundial ante Italia",
    "fuente": "El Desmarque",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQV90TkpVRWtqakVTR0h4dnJkZVU5OENpUlJJWUhmSElCLUR3LUJIdWNYRUptMmJOMVY1RUVHS1RaVE1DQkZ6dDNzTllSdGYyN1p0cmtzMmhfSFVzVjFwN3BqdUFWVTV2VnRCMTZXZ19yM2lqcTR2S1JtX092VWJQcGhzMWo3aVUwUkNXQXdFVFdRQ1ZvZ2ZXV3BCZDAwd0w4RDgyNUF5UnJya1NOTTdGRktR?oc=5",
@@ -1377,14 +1365,6 @@
    "tipos": []
   },
   {
-   "titulo": "Hull - Tottenham",
-   "fuente": "Flashscore.es",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1BnUXg2dVNseU5JTllLQ1BUc2NaOElIMXpXdll1eXhrMWFibXVQdEZOVkZXZVNkdE1zQjRvMHdLM21WazFiZk1JRXA3c0Q4cFIzLWxwTzZDNVVDLWFYa3djaGJIMGQwWDdveVlHb1NPQ2JCMlQyc1NQSGpCY0N4MFR0eHlHeGhNTXEtN0lBeU1BYzFYa3Zoel9ld0pxdmNnTGJZT3Z5bnhId2tL?oc=5",
-   "fecha": "2026-12-13T18:15",
-   "equipo": "Hull City",
-   "tipos": []
-  },
-  {
    "titulo": "Un campeón del mundo entra de lleno en los planes de Real Madrid y FC Barcelona",
    "fuente": "Fichajes.net",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbFRoRmtOSTBUS3RpQlM2NThTdW15eEw3MkxIUDYxSEI2bkZzOWNFMkpqRHNvdGhYT1NzcVl0LU1RZGtMUzJPYkRkdTF1MVZrLWh4X0NqQ01YQV9vYTJURTFyaWRva2FoUnFGSUxxZWFIZDhHYU1jVnZ3MFg3bWpJcjJzeVl4dVBJcjZja1NxVXhfdTFKY2kyUWExRGhmaTZUWURUUUNsQ04?oc=5",
@@ -1393,26 +1373,10 @@
    "tipos": []
   },
   {
-   "titulo": "Roberto De Zerbi: \"Si en enero no encontramos la opción adecuada en el mercado de fichajes, entonces no es Football Manager y no es PlayStation\"",
-   "fuente": "Tribuna.com",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMFJGRE9FTk9QTkNtbkVzcy1kbTVtRWllemNfY1QzNUxRZFM5Zy1LcmlnWkYzQU5JeHJ4RTljQjlUNHVfWldRWE96YmxNSnpJcWptcHhkaDVDWkpsdm53cks4OUZzZVU4NjNmQ3dMbTBESDBjdG1wVzFtNmdwMFZOUENFbWV1ZVhDNjF2OEI2QlJ6Z215MWJaWG5VWkNwSzlaeTZWOTNyNnhRMFZVNGtMczdmWTUwRWFsMEdzejR1NXBlYWhXU3JWcHVlczXSAcwBQVVfeXFMTTBSRkRPRU5PUE5DbW5Fc3MtZG01bUVpZXpjX2NUMzVMUWRTOWctS3JpZ1pGM0FOSXhyeEU5Y0I5VDR1X1pXUVhPemJsTUp6SXFqbXB4ZGg1Q1pKbHZud3JLODlGc2VVODYzZkN3TG0wREgwY3RtcFcxbTZncDBWTlBDRW1ldWVYQzYxdjhCNkJSemdteTFiWlhuVVpDcEs5Wnk2VjkzcjZ4UTBWVTRrTHM3Zlk1MEVhbDBHc3o0dTVwZWFoV1NyVnB1ZXM1?oc=5",
-   "fecha": "2026-12-13T12:15",
-   "equipo": "Tottenham",
-   "tipos": []
-  },
-  {
    "titulo": "\"Mourinho me ayudó a alcanzar el nivel de Messi y Cristiano Ronaldo\"",
    "fuente": "Mundo Deportivo",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbVZFWDRzbE82aUVrcmtvLTk2cDNGd21FaDVObUZUZmpaTUl4dlBIMWVIeVA2Y3BwTzNUdzhCVEtHZUlsWDRGYlJNbzdzVS1XTnp5NDlvYVhMUWhHRFh0djVzYzU3em9DYmxhc1RpX3dJQjZEQW9CM25HVUdubXpPWEdPU0JtM1M1UGRtdXVWekxSSlN2WU5Qa0NhdWpLNlFLN0t1NTB5b0tIUjBZQlJfTUt1elBuUVRYczI4Z0Jwc1QzMlg2Zjh1T2wyeUZiU3RFZkdBWjZHY9IB1wFBVV95cUxQbVZFWDRzbE82aUVrcmtvLTk2cDNGd21FaDVObUZUZmpaTUl4dlBIMWVIeVA2Y3BwTzNUdzhCVEtHZUlsWDRGYlJNbzdzVS1XTnp5NDlvYVhMUWhHRFh0djVzYzU3em9DYmxhc1RpX3dJQjZEQW9CM25HVUdubXpPWEdPU0JtM1M1UGRtdXVWekxSSlN2WU5Qa0NhdWpLNlFLN0t1NTB5b0tIUjBZQlJfTUt1elBuUVRYczI4Z0Jwc1QzMlg2Zjh1T2wyeUZiU3RFZkdBWjZHYw?oc=5",
    "fecha": "2026-12-13T10:31",
-   "equipo": "Tottenham",
-   "tipos": []
-  },
-  {
-   "titulo": "Pedro Porro: \"Me gustaría volver a España, ojalá algún día\"",
-   "fuente": "Diario en Positivo",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjIydy1FME1aVzEyN0xpaTI3TW1pWi1WdTc0SzBpbTVNbUFKLThxbExVbUgtQTBLY01GWXhMM2ZUSjJtOFd6bnNSVlk4VmJmMExsMXhieWhOdWs0Uy05a1F1Z2NKWmNIbXlsTi1jbGxYcDdwQk1YS0VUM25wUVdKUzFRR2VDQmhzZ0dZMGczTGY1TmFVZDZFV2Z5QVRWZ0tRWDJQbEU0OGpjZlh4OTl2T1lpeVBNdm430gG-AUFVX3lxTE5OSE1XY0c3TUhZaUVMTWJnaDRMV1VXMU9xd3c1VldqanZIT1hNclNEUkQ4OHVya19tWVNrU0Rabjk1VjI1dGRZczBxbm02OHdzVDNBTFgyU0t0Y1JLcVg1dDFSZ3VMTmFSQkFMNUE1dVFTakJ1a1A3LWIwOVN3d0V5RGdSeDQwV3I2ZUZraWJEbk04Z083dFpHWkh6VG9hUFJkTmJFQjBCUzZhTG11WTBjcVFQYnAwZ0p1X0pCdWc?oc=5",
-   "fecha": "2026-12-13T09:35",
    "equipo": "Tottenham",
    "tipos": []
   },
@@ -1447,6 +1411,14 @@
    "fecha": "2026-12-12T23:44",
    "equipo": "Tottenham",
    "tipos": []
+  },
+  {
+   "titulo": "Pedro Porro reitera su deseo de regresar a LaLiga pese a su contrato con el Tottenham",
+   "fuente": "Tribuna.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ0FGODBTdm5uREtMLXcyclhhcHV0eHpwY1lDWUlaQnE1U0xIU0pUamZsN0ExMDNPb2VxLWZMZG04cFpFVEdkam5XSEU1NTRJTV9Fc0pRTWZmM01lSjVYOThVTmpfc1RveFd3c3FFNGdUNnI5X0ZKQlJ2OWVBd0pqRTVPbHJJamhwdG1FYTZTRUhWQnUwLVlsLUcwSDZid3NXVmNmVGo3M0R0UnRUOUJlcjRUOEExYkdjOW9vWm9DMVM5bkJxeXpBZtIByAFBVV95cUxPZ0FGODBTdm5uREtMLXcyclhhcHV0eHpwY1lDWUlaQnE1U0xIU0pUamZsN0ExMDNPb2VxLWZMZG04cFpFVEdkam5XSEU1NTRJTV9Fc0pRTWZmM01lSjVYOThVTmpfc1RveFd3c3FFNGdUNnI5X0ZKQlJ2OWVBd0pqRTVPbHJJamhwdG1FYTZTRUhWQnUwLVlsLUcwSDZid3NXVmNmVGo3M0R0UnRUOUJlcjRUOEExYkdjOW9vWm9DMVM5bkJxeXpBZg?oc=5",
+   "fecha": "2026-12-12T22:51",
+   "equipo": "Tottenham",
+   "tipos": []
   }
  ],
  "1654362": [
@@ -1472,14 +1444,12 @@
    ]
   },
   {
-   "titulo": "Derrota del Recoletas Zamora ante el colista",
-   "fuente": "La Opinión de Zamora",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOERNTzhQNjlXUUpidEhOS3NucFVLYXh0NVV4ZklybDgwSER2cG02dVpNVEpOX1N1U1EyM0U3TW1faU9TNXpCSnRRVUVwWkJLRzVhekw3Y3AzUHo1YndsTVV0Nk15UERFZ3FwYXcyblE0dkt6ZnBwcHhOZVM5TzVUaWtuek5yOTZ3dDBwRGRZUlRMMlMyNWZjZzZpNGc2ak92MmfSAacBQVVfeXFMTUU0b2dxR0ExV3JuVTZQSjljZWRJY0xRTGQzQXd2ZzVTT0x1dnFUNnNDOFpjR00wN2ZYZHRfX0Qxd3dPNDlpanByQnlxOU4xQmhseVZLc2VzdmJJWnl0aEttclJyOE5GTjZpa3RjREkyWEdvNXpkREZlbWw5ZWhnU1B4d1VIX0hXSTlselJjU1o0TXZXOGlmeGNBYkJwbDd1Uks2Q0pTNzA?oc=5",
-   "fecha": "2026-12-12T22:10",
-   "equipo": "Zamora",
-   "tipos": [
-    "motivacion"
-   ]
+   "titulo": "El Real Betis y el camino hacia su segunda Copa del Rey ante Osasuna en 2005",
+   "fuente": "VAVEL.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUloyT0tuUEV1YVNSc2tCbWdENWlJUk9wcGtFOE5rVjhCMGhYUkpRMWVseVlQLVBkeG5acWpnU1Q5TExTYjhDZklWRVo2SFRXUXdDQUx6NEVuRmpjZmtxLXZTbkozTHJPaHNnUWtlNFRCd29OUW1fdnVDMXFvY29jQnZoVlM4dVRIa2pyU19ubWxMeFBKZFoxT2J6RlFwX1NMZVhJNldVQ21yeUl6?oc=5",
+   "fecha": "2026-12-14T10:35",
+   "equipo": "Real Betis",
+   "tipos": []
   },
   {
    "titulo": "Moeve Fútbol Zone 2x14: Barça y Real Madrid, ante el último esprint del año",
@@ -1490,18 +1460,18 @@
    "tipos": []
   },
   {
-   "titulo": "¿Cuánto cuesta ver al Betis, al Deportivo o al Real Madrid en Castilla y León?",
-   "fuente": "ZA49",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc0QteHFtN0pMUTVMTTZVU2Z0eGZ4SGVCODNBOUpNN1ZDdUtfTHhkTlh6dEJubXIyZ3JNZUZqaVpxbWdjcUIyb2hxdG1oUF9VdjdBRExzR0FMdG5yMEJDU1o5TGtTWnFzZkxKbzN2SkNuWEV5cUtQYjVFcWZod2FaeVByQm4xWGMzNUZyZWtKN0QzcmNjZHRUdjlnSjUyODhNekVSUkxB?oc=5",
-   "fecha": "2026-12-14T08:20",
+   "titulo": "Zamora 1 - 0 Real Valladolid (2/12): Resumen del partido",
+   "fuente": "365Scores",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRG9RcDJTamJqZDcwYllQcnUzWmFEVUR3MnpWdGdyWC1rZWFvYlV4OEZIN1B0ZDhXdjJMRmxnRUxMMzd4cjlKZUs4MnA0QUhsMlIxclZ4Mm1xaHRkTzVsdDdHaVRsZjlFWlltQVJ0V212XzNaTURobU5VWWVrSThrYmZ1Z3NrZDc3WUtGaEItSmlRU2RXeUpqYTFJVno?oc=5",
+   "fecha": "2026-12-14T08:38",
    "equipo": "Zamora",
    "tipos": []
   },
   {
-   "titulo": "Zamora 1 - 0 Real Valladolid (2/12): Resumen del partido",
-   "fuente": "365Scores",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRG9RcDJTamJqZDcwYllQcnUzWmFEVUR3MnpWdGdyWC1rZWFvYlV4OEZIN1B0ZDhXdjJMRmxnRUxMMzd4cjlKZUs4MnA0QUhsMlIxclZ4Mm1xaHRkTzVsdDdHaVRsZjlFWlltQVJ0V212XzNaTURobU5VWWVrSThrYmZ1Z3NrZDc3WUtGaEItSmlRU2RXeUpqYTFJVno?oc=5",
-   "fecha": "2026-12-14T07:35",
+   "titulo": "¿Cuánto cuesta ver al Betis, al Deportivo o al Real Madrid en Castilla y León?",
+   "fuente": "ZA49",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc0QteHFtN0pMUTVMTTZVU2Z0eGZ4SGVCODNBOUpNN1ZDdUtfTHhkTlh6dEJubXIyZ3JNZUZqaVpxbWdjcUIyb2hxdG1oUF9VdjdBRExzR0FMdG5yMEJDU1o5TGtTWnFzZkxKbzN2SkNuWEV5cUtQYjVFcWZod2FaeVByQm4xWGMzNUZyZWtKN0QzcmNjZHRUdjlnSjUyODhNekVSUkxB?oc=5",
+   "fecha": "2026-12-14T08:20",
    "equipo": "Zamora",
    "tipos": []
   },
@@ -1578,6 +1548,22 @@
    "tipos": []
   },
   {
+   "titulo": "El Betis pierde en La Cartuja lo que gana fuera: 8 de 12 puntos cedidos en casa",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBubzk4WXNKdWR1aXRPTVBlU21jRkh4TUZGRG1iUWpVMXhfclpwcWQ4OHpidkJtODBFbEVvdklhRVdPQkhuMDBjUmxVLTloSGM?oc=5",
+   "fecha": "2026-12-13T20:06",
+   "equipo": "Real Betis",
+   "tipos": []
+  },
+  {
+   "titulo": "Mapa de Directores técnicos de la Liga FUTVE 2027 está casi cerrado en los 14 equipos",
+   "fuente": "Balonazos",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaFpmMmJIMnZNeFlaZlZ0SDRkNnQ0Y3dqTUdsekFoRDJlTk1ldUVBOFp4U2d0MG1EYUZzenZRMW1BWkQtUHhtTE9iemx6YTh0UWJMa251d3g3ZHp2dHNaWlM3NGZqamFvbElnY0pyZlVIa1h4bXRKdm1OREJrYzhxdWJ0Y2x6ZUpCTlhQUjNsclBNbjY3aW5HdGhmVGZMdzVQRnZVbUx3SDJsbmgzcDFFZUV3?oc=5",
+   "fecha": "2026-12-13T19:59",
+   "equipo": "Zamora",
+   "tipos": []
+  },
+  {
    "titulo": "Italia se impone a una España a la que se le resiste el Mundial sub-17 (1-3)",
    "fuente": "La Opinión de Zamora",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMmJ5Z2NRSHlCakxBek5hNXNUN3g0cFE3NXVZYlJSNkIwNDVtcHhRT3FoSGU3QzdNXzFiYTFTR2RsNlFCYXl4eWU4dUVqR1U2WWlLWGw3d0VTNVVJNVdfanFlVktJcThveUh1bTQzY3RNaldGTmo3b3ZiaGtXOFF0dXFrUm13VzRaQjAtMmhQdkxGWjlZOVQ0UFhCZlFqUkFu0gGmAUFVX3lxTE9fdWZseUI5X1dDb0VqbVNzUS1EVXZEQ0pPb3lHaldFVGZGdnR2RFRNQnYxSkZvc2ZFTFhjSWJCVjA5ZjM4cGpLWUVySWxYUGdUaDdvdVp2SHlzWDZLRkFEMFhGOHBzbWVCUVBoRUM1ejFzMG9kTldhT0NGcWlMN1hEWl9qSHAwSGZ4TU45ZV9hQkNnRWphWTRKR3hLSEZIbVNVdlRRNHc?oc=5",
@@ -1610,6 +1596,14 @@
    "tipos": []
   },
   {
+   "titulo": "Real Betis - FC Barcelona | La Liga Jornada 9",
+   "fuente": "FC Barcelona",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaVdNOGNCZzgxNEwwVF8yNzhCUlVMaXU3QWNFYnpKYnB5dDlMWEJ2cUU5X2RFUVBEcUtQYmQ5N1EydmE3ZXFLT1BMWFd1QmhxN3liQ1FNd2FzWmVHeEo5NzRXYmkwRGRrb0VyTUhuU19RSFFCSmZlZHdrS2RidGtCcmZyOGVKRzR2ZkQ3bjV6Qlk?oc=5",
+   "fecha": "2026-12-13T14:07",
+   "equipo": "Real Betis",
+   "tipos": []
+  },
+  {
    "titulo": "Así fue el emotivo reencuentro entre Andrés Guardado, Sergio Canales y Álvaro Fidalgo",
    "fuente": "Récord",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXJwQ3AtZDRoUFlBWms2YUJuVWstRjkxOUVfdkFETlpNemlUV2tJcHJJQllpN2tKd1hNR29Oa0FiV2Q0U180TnBxeUxWeEN3cDZ3SnJRRWIyM2pXSU50THN5WmduNmtHbjVxaE9sdXVsZFl6ZlV5NDFGM0x5RUZwMXd3cVBxRnY5eGdCc0hBLWZsUllDLU9US09tcUFBZFU5SXUta0NMQ2pwbzlQMWpxQ2s0cVhUMHl0SDZZMTZ6b3hyd0pLdnMtTGRaUWNpb2toNVZzd1FB?oc=5",
@@ -1624,30 +1618,6 @@
    "fecha": "2026-12-13T02:30",
    "equipo": "Real Betis",
    "tipos": []
-  },
-  {
-   "titulo": "Betis rescata el empate ante Racing de Sergio Canales; Álvaro Fidalgo suma minutos en el cierre",
-   "fuente": "El Sol de México",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZnhlMkJpSTVfZmxRaDJ1TnhJem5LWHlvb1hYa2dobXBod3dLazBXODMwQ01yYkVocnNkdXlDQkVoT3M0TUczb2tRa1B5UkV5WUhtTXZGV3pRTS01bkFhSkI3alVCYkp3Y25FdEVOS3lJX083bDRJWElTZkcwYjlaanB0TEVBd0tjMTZCT19fYkEyOWthN2plcTdRT0dHeU9WM2owYnlGX2ZLM1FJZk8zVFBLS2RMNlhUOEZSN0haZnRtMDZDRWIyU29EY094VXpwU21NNk5jOS1Dd2o4X2c?oc=5",
-   "fecha": "2026-12-13T00:46",
-   "equipo": "Real Betis",
-   "tipos": []
-  },
-  {
-   "titulo": "Sergio Canales, en su reencuentro con el Betis, 'el partido más difícil de su carrera': \"Soy un bético más\"",
-   "fuente": "DAZN",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcERxa1BWMWdaai1DZ3ZoLUhPVWN5cnFUYlBaNmYxUlJTdkJseEFvbFhTcFlfNDNDV25rYlhTTnBiM3l0SF9zZkg3azBDMHdTVWVSRmNUTHpPOGQ1WmJ1T1BrYno1X2ZFMzFGdEN6WFJmNWJkdWlfZUxxUFJLTkJsbWlEUVhQZ01pRm1FSFdNZ0pBYW1PajZsNk1EZ05GWk1YZm94aUNOY3Y5OHZBVVE4Y3lNQnRidjZBX1JGODEyVUtjemZrQTBla3hYMXZRalNGcnk2ckZtZ2JfWkJNcU1B?oc=5",
-   "fecha": "2026-12-13T00:10",
-   "equipo": "Real Betis",
-   "tipos": []
-  },
-  {
-   "titulo": "Real Betis deja escapar puntos en La Liga y apenas empata con Racing",
-   "fuente": "RedGol",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQjg1QWdSMWJsZTlTeGZwdi1nYkdNRzFVdU96cGwzMVVzY2dpZEg1SjdSYm55V1pkelU2THo2NWJkR2dJT01EZTd3X3lUMzBtSjVqbmctWVAwZjM5WElvamtvamJNeUgyLUt5aUx0UjZqODZsazV5c0l3YVdGWTBDQ05Rb1lhT1d1c1k4VjA2QVNfMnc1T001d1lhbW9XYXNhYkHSAacBQVVfeXFMTkNGYi04Q2p2bzRXai1NTktVcGpuQVZRUUwzaFBDREttUXByTzN2ajBDN3hLTFlCUjNyTEl6TWE0bWxrR3lCNkVZVkc2ZmNXNFhOM3dZLVd6M0ZlMUZmM05tZHlnMVBhXzJoMmxsUWo4N3FZRG16R1o2cGtCM2czS2ptZmNvazZ0ZTg1dXFJVHk1NlVILVdEbTNtNl8wOUhpSEEzNkNfcWs?oc=5",
-   "fecha": "2026-12-12T23:56",
-   "equipo": "Real Betis",
-   "tipos": []
   }
  ],
  "1576561": [
@@ -1660,6 +1630,14 @@
    "tipos": [
     "baja"
    ]
+  },
+  {
+   "titulo": "Estadísticas Copa de la Liga Portugal Femenina 2026/27",
+   "fuente": "BeSoccer ES",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZTNBeTZDWUpYUHlCdXZyWjlCUTRaZG50XzdXb2JTREVCLU8tMTBTRGNHb3VScFhhUTQ1UmQ1bzBvam1WS1o4QzlGSGJ6OE82amRQV05fMmxBME9kUlRnSktCNnU3MzZ3NW5zaFpNTFNBdXduNkMxUTUySGM4YldhMw?oc=5",
+   "fecha": "2026-12-14T00:21",
+   "equipo": "Torreense",
+   "tipos": []
   },
   {
    "titulo": "R. Sociedad 3-2 Torreense: resultado y resumen | Europa League 2026/2027",
@@ -1740,21 +1718,13 @@
    "fecha": "2026-12-13T15:15",
    "equipo": "Torreense",
    "tipos": []
-  },
-  {
-   "titulo": "Alineaciones de Real Sociedad y Getafe por la LaLiga: formaciones probables",
-   "fuente": "Bolavip México",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeTRuZFlzbDdwY3BZZWhyNlFVUGNXMm10VWVfWE1VaEdaZkRwZ016NFhBajhZLTlCaDFQT2ptTjFjendBSTFYR3pibFRkVm5kdVI2alBfVHBlN2Y5VVctQ0g5eHRnNUhiS2VsTkJzb2p4SVpmaWVESDhxcDZxNTJVOGZpVTI0ZGRTZ0I3MlpzWDdSaWZ2X29fZUFETVJ0aFF4MnNoSEEwSEZhRWZYQkgxUExjSEh5UXlFZHphNi13b9IBvwFBVV95cUxQeTRuZFlzbDdwY3BZZWhyNlFVUGNXMm10VWVfWE1VaEdaZkRwZ016NFhBajhZLTlCaDFQT2ptTjFjendBSTFYR3pibFRkVm5kdVI2alBfVHBlN2Y5VVctQ0g5eHRnNUhiS2VsTkJzb2p4SVpmaWVESDhxcDZxNTJVOGZpVTI0ZGRTZ0I3MlpzWDdSaWZ2X29fZUFETVJ0aFF4MnNoSEEwSEZhRWZYQkgxUExjSEh5UXlFZHphNi13bw?oc=5",
-   "fecha": "2026-12-13T13:41",
-   "equipo": "Torreense",
-   "tipos": []
   }
  ],
  "1654365": [
   {
    "titulo": "Los meteorólogos coinciden: Barcelona, preparada para la lluvia a partir de este día",
    "fuente": "Mundo Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSUxhTGd4WWtRLWY2R2dKWjZxSTJ6Y0dWRWFJYTZHa1ZDUkJrUGp4c0plYy1IMnkxb2MtUnp2anRfb3B3aU5ialRiUzRRbGpQY0t5UndINjNwMy1la0tOaDVROTlBaFhMMFVZSWNIQ1ZOSmstZC10T0RkTUhHNFZpbkJ6YVFvd1oycVpmTXVscTVSRngtVHc0aElRX2pseEF0N0NPU01ieDNFdXNWdU5NVC1EdkZtY1RyYlpwSGx6TTBScUdxQ0lhNUVFVjQxaHEyR19wWlJhdjlnaFBHVEN1ZzlpelHSAeQBQVVfeXFMT0lMYUxneFlrUS1mNkdnSlo2cUkyemNHVkVhSWE2R2tWQ1JCa1BqeHNKZWMtSDJ5MW9jLVJ6dmp0X29wd2lOYmpUYlM0UWxqUGNLeVJ3SDYzcDMtZWtLTmg1UTk5QWhYTDBVWUljSENWTkprLWQtdE9EZE1IRzRWaW5CemFRb3daMnFaZk11bHE1UkZ4LVR3NGhJUV9qbHhBdDdDT1NNYngzRXVzVnVOTVQtRHZGbWNUcmJacEhsek0wUnFHcUNJYTVFRVY0MWhxMkdfcFpSYXY5Z2hQR1RDdWc5aXpR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQamY4U1hyYTdBT19TbFVMQmp5LXRFd0w5bG1WZlhrdVM3TVIyUkVJdGZGaUx3azI5aXVkSGktVXZ0TVJBSGlJSTVWbDJ5dlhVWHdUSjRocGZMU1VYVE5xTlVzYWVmUlZMSEd5amJ0QUJ4cndrSFdiUVlaM29mOWZpTm15dVZQU01PcjdDal9GZ1g1eER1Y3UycTRvTFhPeGFjTzRnQ3BpbnRLR2NZTWE2LXVobjNTbU5GQ2oxSmZ4WDlXeDZDVld2MmJMVFVlN01UVDVXVHl1TdIB5AFBVV95cUxPSUxhTGd4WWtRLWY2R2dKWjZxSTJ6Y0dWRWFJYTZHa1ZDUkJrUGp4c0plYy1IMnkxb2MtUnp2anRfb3B3aU5ialRiUzRRbGpQY0t5UndINjNwMy1la0tOaDVROTlBaFhMMFVZSWNIQ1ZOSmstZC10T0RkTUhHNFZpbkJ6YVFvd1oycVpmTXVscTVSRngtVHc0aElRX2pseEF0N0NPU01ieDNFdXNWdU5NVC1EdkZtY1RyYlpwSGx6TTBScUdxQ0lhNUVFVjQxaHEyR19wWlJhdjlnaFBHVEN1ZzlpelE?oc=5",
    "fecha": "2026-12-14T09:00",
    "equipo": "Barcelona",
    "tipos": [
@@ -1802,26 +1772,6 @@
    ]
   },
   {
-   "titulo": "El Zaragoza vence al Castilla y consolida su liderato",
-   "fuente": "BeritaJejaring.co.id",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LZTgtbE5IZTM3YWxjUWVRZkp2UkwzODZsSEJhdXdLWFgyVEhJSmxTRnZlRWR1WHE5QTU5bEp0QmF1MDI5RlBDMmk3eEFCQUtOWlJFVlBCSjZfYmtueEJHYkpaeVlJTGpFUFI0YWZIUG9XSkdNYUxhd3hPdmd5ZVU?oc=5",
-   "fecha": "2026-12-13T09:56",
-   "equipo": "Zaragoza",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
-   "titulo": "El Real Zaragoza asalta Valdebebas y refuerza su liderato",
-   "fuente": "VAVEL.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc0dCdHRjUkhNWGxKZWxGSVhJSUJDLWxibEJlYl9BeTNLY1I1bGFWX2hTOHFxcmpHVERKRzZCZjY3U3g5cHJjZmZLYkNaR1U3elhhMzZqTDdJVkpSRXdDRkNURXM5Yjd6SF9GMFg0QkJJTVBtRmNXblYtMWtVUEZaZzctMUpGV3RUVUhCM1BIZUw1aFhyMDRSa2FHamQ5TjBpNHYwUjNnelU5S3pYNUFGOG85ODJacmlaeXBBUUJOMmdhLXNmd0E?oc=5",
-   "fecha": "2026-12-13T00:35",
-   "equipo": "Zaragoza",
-   "tipos": [
-    "motivacion"
-   ]
-  },
-  {
    "titulo": "La crónica del Castilla-Real Zaragoza: una máquina insaciable hacia el ascenso",
    "fuente": "El Periódico de Aragón",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObk41Q0ItQWtKMjRrbjB6MDVoQWtaM0VBQTYyYThHb0dUVm0wQi1IYWwxdEU1SC1yeDNGbkkzWVNiQXBDY1AzaGhnUFlabVlScnBDcUR3anFmaWMxY1lkSkJhcjNQV2Z5UkVmOThob3hBeUhCZlZ0b3ZVN0N6bU9FMGJwN1pqZjZydkczbjBqWnh0dGtDRjZ1SkhRb1c1eUZSTGhLWTVvMFR3U05J0gGyAUFVX3lxTE00S1Q4QnBrVkdhRlV5N0J5SmJvalpzT1lEQjFxQzl5WW1RREZkanpJSVJjQ0ZpY0NMaVNWMXRfWER6bUVpa1g1LUVzRldjRnVXYW5maTE1Z1RHWjFmdkhZc0lsSVFxQzRZVnZwZ1FoRTJEUFZIWmxMZFdoUk9tUllvdk9HWm9hbjFxcmNMYXJpaThhazA5Ri1XSS1mX1N5WnJyRWtXQkt4THN5VXdrd2hySUE?oc=5",
@@ -1852,14 +1802,68 @@
    ]
   },
   {
-   "titulo": "Zaragoza vence al Castilla en Valdebebas y refuerza su liderato",
-   "fuente": "Dosya Haber",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHJ0S2hpdUxkQnNkZG13WVc2OHpUNXJFTmo1M0tRNUMzcFBRaktZb1pTX3ZiMW40OVJ4WVFFOXprNnJQMlY1MklrdEhUWUtiU29CN2VZaW45QUpfVHNyNGc3NWJDaFBsMzFfUUt4ODJWUEtDYnpGOWdseHAxQzVjTGtYai14R2JWYUc4Vmg2SHBVT0h1QWZmbkNYQWtEMThUU20tNVBzQUI1UQ?oc=5",
-   "fecha": "2026-12-12T22:37",
+   "titulo": "El Barça, imparable antes de medirse al Real Zaragoza: 0-6 contra el Málaga y líderes de Primera",
+   "fuente": "Sport Aragón",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdFVBWmpuMmRidk1IN1VocVBJQ0s2d2pCTUFTSmVSS1lGZi1DbnR2cTlKenVPVWFaOU9oSTVyaEJ3S2J5RWhZdC1saHpXN3Y5TXR5VUhsbE1CMkpHeThoM1lTbi1DQUxqb3ZPcVVfUUxuUm9qTUNVRHlySGR2NGF3WmpENnFlbTR4Q2FhVGU5aXA4c2EtNWYwYzY4QzlDZXBaSF9IX2VKOWV2MHJmQ1FYYXNmQjRlUlNObTJOenBETno0SmFaSUhIVU9NZnU3VVl1WkE?oc=5",
+   "fecha": "2026-12-14T10:41",
    "equipo": "Zaragoza",
-   "tipos": [
-    "motivacion"
-   ]
+   "tipos": []
+  },
+  {
+   "titulo": "Qué pasa si el Real Zaragoza gana al Barcelona: rival, fechas y dinero de los octavos de Copa",
+   "fuente": "Sport Aragón",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTU1JNFo5cUVDLVJVSDBpQjEzQ0tBSTBjTTRrVTFjWVIwc1NyODk5V1lkNEI4X3puOGpsYTA2N1I1Ti1WOVJ0TGpfM3ZieVhnTXpJRDZsOTlERExxUldNTjlzVXdSU0s4UmdzN25ETmVNN0hBRTk5S1hfM1I2UVVFbWljUTA5MEZxbzE2YXJpUE5Rd0xfZEpYSGp4Ty1tcENFbi1yOUpUSnlPUVRBMllvY0RtWkdPbWxkUmJ6Rzc2ZUJlNV9LSC12SWk0MmZqc29fMUFMcTVYSHhUTHJabU91TUtTbU1mZlU?oc=5",
+   "fecha": "2026-12-14T10:38",
+   "equipo": "Zaragoza",
+   "tipos": []
+  },
+  {
+   "titulo": "Rafael Louzán y Gianni Infantino vuelven a verse en Qatar",
+   "fuente": "Mundo Deportivo",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd1B2TkFINV9zMlIzeWxFSDNvblgxaGpuOWxEcmtJSy1zQnZaWlktQnJwY2g3Y0ZGaGxkcW1WcUxHNksxdERYLTY0NTJKTjlFUVNFSlNsNmFFUUdUZWV4TWV3YmNmdEc0TzV3a2NVQmU3RHN4MXczYVVObVhPa3pWZVZuTVNpSGJWLXIyT0hjM3p2NjFXMVVUUkpwcTBFMkJZWWp1eFRWN01tYXBTazZjeUtOb9IBwAFBVV95cUxQWXBySUE1Y3NwOHlkYkhpLXlUN0ZTNUhoOXNLRl85R1Y1T3BpRkVta1RzM2QySFBCSmVqakRJbXRMU2oxVHRZNEpKWUdZUl9uZWxOeWhoazBScjNZd01JVnRObWJ6UEdYVGRBVWFsNDgzMlU3LWpBUFNxdFpBQnFSLWw1akJzMWdsVndyUXByaE1KczduSHNWQ1VDOUNwTHJPTXpuSWI1Mkhqc0l5aXMxVVVyV0JWYU9XbV8wOXBOaWY?oc=5",
+   "fecha": "2026-12-14T10:13",
+   "equipo": "Barcelona",
+   "tipos": []
+  },
+  {
+   "titulo": "Muere Pasqual Maragall a los 85 años, el visionario que reinventó Barcelona gracias al sueño olímpico",
+   "fuente": "MARCA",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTHM5UHIxNjdVXzVEd3dBd2RSSklyY21jRlJubDBoakdBQmNyYmczZU93R291U2hQYmJ4WWdMb3A0VFRIbUs5N1YwQkx2QzkxNG16NmNDVm9WOWcwU0E4MDZMdTYyY2pSdjBzczdZd0ZhdzFCUHVreFhsejZkMUZVbkVqdlhKdkpGQkJEbDR4V3BUeVJ6T3EwSzJaa2RYZXF5LWkyZkhhZTU3VzJvMkx2YVFSX3hLY1JhcTB2dkZVQ1hlV2xWZjJTQ0NPMHdLSVJjRWI5SExIVFRBZ9IB2gFBVV95cUxNdk1YZWtSRE5jLWVreEc0ZUVveUlnZ3UtOURFb2tmQnJMcUtrTWpYczdUd1R3RzZYZWVsNUFOSS00Z1JrR0hSeUVvVzlYX2RjQTdOa25qWUJ2OFhUbmUzUVVJdmhMZ0JNMDdGT3I3UVZMbE82US03TFpJX3cycnRtM25zYWUzemxpcUNWUGptV3p3UHpObXljeDQ0ZmtYeG5Ga3NEVEU1eHRWd0hrX0dqT0lVWGpINzAtMVY0TElhaFJrS3gwZUdRa2dNVFJ3Q3JqYTFfODVDUEdjdw?oc=5",
+   "fecha": "2026-12-14T10:04",
+   "equipo": "Barcelona",
+   "tipos": []
+  },
+  {
+   "titulo": "Las raíces aragonesas del jugador del Barcelona Marc Bernal: \"Su abuelo era zaragocista y le hubiese encantado verle jugar este partido\"",
+   "fuente": "Heraldo de Aragón",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNXNzeDJVZmxGNjlYMXFtMGRPak9vNzh5aF91QllQNW5YUzlBQTN2WHRkTVhnbVBnOEJaVVZ5VC04MHVNMTFhY1gtSUFhNWJROTNROUJ2VzlDYkRIMDdwaXh6MkZjUll4UDZsWVF2d3dyNHZKNmp0M1JLc0RxNTNSbXJQN3FuVjBqVEMwWndfZDIweDlLaE9JQjZQTldxQnJSbU42bUI1N19zek9HRm9sZERURC1BUTdBTGN6ZEQtYU1Mc1pGcXd1SmRtNjZ0VGRVZ01PWk93?oc=5",
+   "fecha": "2026-12-14T10:03",
+   "equipo": "Barcelona",
+   "tipos": []
+  },
+  {
+   "titulo": "\"¿El Barcelona? Son un gran equipo, con un gran entrenador y jugadores\"",
+   "fuente": "Mundo Deportivo",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdlZsa3Jhc1U3UUY5czkwNjA4TWJzbUljWjNnTVBhLUZTOEpMZzZXeEllRV95RUcyS1RoZmRUNFVtejV6RzR1T0V2czc0TmJGTkl4T05Ta3AyekR5OElucElFZzFWZ3c5aDZ2U2p5Zk5HMDBhRlFpYzJuengzQm5Oclo0eWdwaUdaRXNmNnBHbGFCTkRjaWRtMkdOWmNnc0tVVkptZFhKWl9tUlRjbGhkYkZiNk85WS1YNDFaYjkyLUJGckR60gHSAUFVX3lxTE1aSVBBVmJqMExzN0c3U2RYNmhKVWFSV0F3RDFWV2hKUVJyTGZ6bC02WmVFNUEzOUtCMkhNNFIyVGpua1NnWXU4bDlnTmY4aWYxb05wbGZ5QURLWW1Hc2FOWmU5SnlEaXFaR3pkYzk5Qkw5YkpfTWFrNVdJeWVtNjRrdTBKYlJqY0otZFIzLVN5MV9reUROby1yUUtYaS1JM1U1cVA1cGpzZFFfNVZXNXozNm9raC1EMGFoSFk0UTVLQ2tadDYwYUJoZVBtNkI5NnZmUQ?oc=5",
+   "fecha": "2026-12-14T10:00",
+   "equipo": "Barcelona",
+   "tipos": []
+  },
+  {
+   "titulo": "Últimas entradas para el Real Zaragoza-Barça: hoy se abre la venta al público desde 170 euros",
+   "fuente": "Sport Aragón",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRDhPNTN5bVZqdV9fcVdzWWprUDVkcExURWdfUzdUbDNFVi1GTzNaeWcyNW5PdGE5MmtMNTNYaUR3UDlXWmlBR0NZczRWOEZIUEZHZGpNNy1qX2NMeEFyWjFia2lwU3FodjZLWVNFTmIwSWp4UFJtbjVjdG1kbjlBQVdIRkU2dFFBMWRVbXJJMzdYNkJCMW80NW9VbGNhTlVWdlByanB3ZGVRa2lhN2k0MTdXLXVKSXNGQnRGckVWRjdvUW00NF9IZ0xZRnNBVkxOS3p1T2RFdGg1c1RRd2JwSzh2OHZJZw?oc=5",
+   "fecha": "2026-12-14T09:58",
+   "equipo": "Zaragoza",
+   "tipos": []
+  },
+  {
+   "titulo": "Sigue la rueda de prensa de Hansi Flick, previa al duelo de Copa ante el Real Zaragoza, en streaming",
+   "fuente": "Mundo Deportivo",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQjJneXkxSmxpWHRNYURzbjBsUGJCWnVvbUVmbC1BSnhmRzUwM0RrbDF0M1VvZWxQY0tGRHJVaU92SXB4SWxmYkR3aEp3VkJ3bXpkdTF4a3hLd2tUM3Fva185NkZRbDg5U3poMEZkMlFKekgxTnpQdHFORHEzcGVoeTRlMmQ0N3JSdFctZjVhWlVOZzZuOGl6YTJXVVV1SGk0OEkyenJZaFc1RVI3S3BQVDQtR3lIUHVhRkczcWtLdlF3ODEzS1Q5N3Zqc2JfVnVQYXNGQjVjeUdtbnEtdjlWZEFn0gHvAUFVX3lxTE93SUVzeWgtQWlValBfbHdJMzhWQUQ4eU9XTkdDdEU1bjhfLU42eHRnSnBtU21jdkFvdHMxOWtfQmZtTER0WkZVTGp4UjgxYk5fOHoyclZFRFEtQmtDLW1wRHJCNUdnZDRoNjBnR1dlMTVlUWtrOFQxUHdtbFlFZXpDdVlGTGJTQTRHMS0wMDF3dVpBdGc5RmFzdHhKTG9IMnRZSktXZUdhRDhsQmN2dDE0V1I1amhiWDduMkNUeUFTcDhBdnpPMmtrRVJLdE1lZlNaMC04MWt6WlU3Slk4OGFlMkhRZmplc3JUQkNVZ0RB?oc=5",
+   "fecha": "2026-12-14T09:50",
+   "equipo": "Zaragoza",
+   "tipos": []
   },
   {
    "titulo": "El espejo del Guadalajara: 76 minutos de resistencia ante el Barça que el Real Zaragoza puede estudiar",
@@ -1894,9 +1898,9 @@
    "tipos": []
   },
   {
-   "titulo": "Sub11 C",
+   "titulo": "Sub12 C",
    "fuente": "FC Barcelona",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLXlYd2xBUl8yRmo1MHMydWdjX3Y1Mk8zWmp1V0lqZFJVSkNzbm9LV3VaU0lGdGJmR25WYXBWd3NHQnlSNEQ2cWlGZW1zdl81aFpBWFo0TU5KRkZfZ1ptaXM3MzhlbHdTcnhaUkJvUkxRZXNhay1wdmFLOWpKYjQ5WE8zOA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNUpmZTRVMUlNS1ZGaFFPaTdpekgwa0tCQzdDWUl3V09qTFJLY1NBYkEzSk9sWnlCZk5GRzRVZEdmc2lsY3FYcG5LeFA1WXZNMmZlZTN6aTkwc1lnQkxyOEJaaWpxWm5jOEJZWVdjQlU0ZHJQX1JCU1hqQ296aTVjdzB1VQ?oc=5",
    "fecha": "2026-12-14T09:17",
    "equipo": "Barcelona",
    "tipos": []
@@ -1918,50 +1922,10 @@
    "tipos": []
   },
   {
-   "titulo": "El Cartagena se convierte en el gran perseguidor del Real Zaragoza, que abre brecha con el resto",
-   "fuente": "Sport Aragón",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeDlLdzRUOUtMYlhEMFRDZThKWlNMaHdob3FUa25WQVFUbHBqNGc1amF1OGZtdVgzRE96MTdpdWNfdTJsOXNNVzV4OGJ5Z3BnY2NsZVZiVE93ZVFtVVRCcUFDWXJwOG43RUxaa3lMcFhQNktvaFRLdkxOYnF4NFJhdURFdjZ1bV96SllfNnl4S0RQTmZNVDBHZ1BTR19SWFQxa3djb2ZQTHBrQ0pyWUtHWVBZckh3TlA0WG9HVzFWOGc?oc=5",
-   "fecha": "2026-12-14T09:10",
-   "equipo": "Zaragoza",
-   "tipos": []
-  },
-  {
    "titulo": "Colocan al Barça tras los pasos del crack de Senegal Sub-17",
    "fuente": "Mundo Deportivo",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSTFQallzODVwVEd6MW8tS0ZkXzQzMnNKdXE3QWdkeHZ3ZE9ERXAwbUpvaUtib3R0QUdtQlJPTGpxcldGeng4R2xaZlgtSXJvLWQ3R0RRaEpFRU5JVEtFWFdHYkpfQ053RFpCZXVaVks3ZThYaF90bndOU0E3S1ZyTXducWlSTmpjdndpVVg1SXBGNzR6VDBmVC1qaVlXaFJPYVVnRzN5a0R0eTVoWUdWOTdBZW9GX2_SAcQBQVVfeXFMTjRLLUFfWjB4bzdNQnlzdzRWV3FYR1VTZGV2NEQwbWZ2VHJ4cEh5TTZjdllZUUNUYzIxRXJzTTl5LXlYTm9YdzkwazRYdDRJVmNlbVdDdXRIbUw2eC1GbHB4b0lOcjRNdUc5YmQtaFBYNkpreGwtbTdwRGF2S0Q4MDJFUmNxV3lnckVJUV8wTDlCWEl1SzRXS1NaMVRSZXFTbkVTNHFtdUtITTA2ZjB2QUxJemlfWDVGejlLaGZBQTJKa1NJbw?oc=5",
    "fecha": "2026-12-14T09:09",
-   "equipo": "Barcelona",
-   "tipos": []
-  },
-  {
-   "titulo": "Joan Laporta pone a Lamine Yamal como intocable: Barcelona rechazó una oferta millonaria",
-   "fuente": "https://fomoera.com/",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSTM4U2J0MWhhejE0VWdxS0FXSXRWakM0RUJTYWVQZ1ZIeGdBd2VoNlRiNFVmX3BPLWF6WlNweWFMbl9WenVZNVdJelZxTlNIRXJsUzM4S29HRHRkdjFIem94VGRDeVoyVUdLN1JJRnIxdk81T3dITy1mR3dyWXA2SVlieXlaWVduYUZpcExKTUZ5VGhVSlpUeGhmY3hVSzdBU1hZZXgzQlgyRlU1?oc=5",
-   "fecha": "2026-12-14T09:05",
-   "equipo": "Barcelona",
-   "tipos": []
-  },
-  {
-   "titulo": "Laporta revela el ofertón millonario del PSG por Lamine Yamal y el fracaso del \"plan Haaland\"",
-   "fuente": "La Razón",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONFVkNE5QTUNrVXBUS3d6alU3bFJjT2Zkbm5tWm1Wd0t6YXAwR2tuVlBXUml3SHdoZmNhcjZwVXlVSDcyTnlLaVRDdXVCYjZMRU00NjlCNy1mVFotb3gwY2FRS3g5X3ltNUJBS1ZkWGFkVkxQN1B3d1RBbERZNGpBRllfei03WTJRc2lvSURYME9TRDBYQm9DMGk3T2x5bTBndEh6c2VaazVNU21OWXltamVCVnIzTlpwbnU1NDRtNl96cmY3Q1HSAdoBQVVfeXFMUDJjZXhLdWdtb21pWFR0UzZOVjdGeEJIWGN6QU44SWlmSGdtVnBLMWlyVTBmTW42UW1zVlBZMUJmUlB3bUx5Q0hFbjVQdVBqY05tS1E0WW1vVVRXa3c1MFQyN3VjY1d5djNTM1lJdG82U2VRV3lrUTMxVmFCemZneHpyMU1weXZMN19CRzJDQ0lESDRTLUhsZE5ZZkF6Si15LVJlenlOWERQSHVvM25XQm92ZUFoQ1NqR016aHNLa0t5RXVfQXRkMkV3VXBKVVVudFJELVdiS1BGcUE?oc=5",
-   "fecha": "2026-12-14T08:55",
-   "equipo": "Barcelona",
-   "tipos": []
-  },
-  {
-   "titulo": "El palmarés del Golden Boy, con dominio del Barça",
-   "fuente": "Mundo Deportivo",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjJoWmk5eGxZendtZG94cHVET0tQSzVtMXczbnV3QVNDZWt1UGM4VDZ3RC03b1B3Tk1lQVdVYUtBZ2E5X292LUFteFYzU2tJRTRPSjRYeGx4T1hVbko2Ymh2WExSRGtFV1BKUFA5SkxDazNPYmlMRnNLTUFETHMzamJ3OHl0Z1U2MUlTbWU3V3gtOUlXVFg5VEJfZWFZM2VWMFNjZWZ2dldFLVRWekHSAbsBQVVfeXFMUE9lM3VSMVpwTW1xbFRscmlPLTdQZVl2VldrV0ZZMUQ4V3JhQU5ZN2pXbkYya1lBSmhwYmhaeWJIUGo1TFZxdFRFcFY0YUZrbmZvUEdvZXhCVHE2b1VadmFvTUJLWENFc2NUQm93cW10Z2FXeWlnV1pKQl9tWXpNOFVKWWxoT3F4ZTROTlN1Y1QxUHRfUU81d0luUWs0ejRoTjNhMU1FV1ZndFlwUHhCTm1NUWwxZEVsNVFSbw?oc=5",
-   "fecha": "2026-12-14T08:54",
-   "equipo": "Barcelona",
-   "tipos": []
-  },
-  {
-   "titulo": "Liga F 2026-2027: pichichi y máximo asistente tras la Jornada 14",
-   "fuente": "La Vanguardia",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUU85dDNjN3Zrekt1M0lNSXk2aDBINEVvSk5rdnNUbXZKbzQ0ZVlZSFhPZy1wYXN5SWV2ZEtvMDNjTTdUUWxDQlJ4ak1Ca2ZGZTBXaHZSelBLX00zSkZyS3ZMX3dxRE1DUlg4UWRCekZaZlhuNU5VZjl0VHFHdmlka3NpMEY3OWlOTVlma0k4SWhsZUZnNmxhYUYwcGVKVnl2cXZLcVYzSE4zYi1mTDBWdzJmelZCY3RZQkd0cVlHTGx0X0FLOFE2TElSYkVZZzZC0gHWAUFVX3lxTE0zRVRncEJzTlBSZ20yc1o3cGtxTDF3eUZobUczaWNxX2Jja2h3YkY1RWoyMV9SUDBuSWMwQU9lS2J6UmtDM1MxbUE1WGhHaFRuNjJ4N01XbzM2dEdWSXdnNjhOb1Nzc0ZIWU1KTk1kMUxEazNoNUNYVFdtVkFKRDF6VXFqRWljcFAtYWVmS3NLdDlNRWNScUxXVGVYYXNWUGpGMVBjaVh5TkVGdWdlX251ZmJhQUFBM0lNZ2h2ZVVDTXM1dUl1dE1VcXJTT3p6WnlBN01SZHc?oc=5",
-   "fecha": "2026-12-14T07:30",
    "equipo": "Barcelona",
    "tipos": []
   }
@@ -2004,27 +1968,19 @@
    "tipos": []
   },
   {
-   "titulo": "Nico Ibáñez hace historia y se convierte en el primer jugador en ser tres veces bicampeonato en el futbol mexicano",
+   "titulo": "Chivas encontró a su hombre gol: José Castillo marca por tercer partido consecutivo y empata la final ante Cruz Azul del Apertura 2026 de la Liga BBVA MX",
    "fuente": "TV Azteca",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQVpCVnB4aFdCcURXNTVwWHdJLXlxaVc3cGpfUGdHbFRYUExGS3Nha1NQR1VMLVQ5bGV0ZUtYcEpSY0JxVGNaWk1IdHd2Q0J6MlEzWEd3aGdIWTdQd21JWV9tUTNwTXkydWw2dmNZelo5LTZ1QjlEV3Bzdl9jWVhwNmtUTGN3YWR6LXAwMjExaWlkZGxla1diOXZ1T2wxOVpKV05PenBVSmYwWDNMajUtaktxczdKVEluNldQWGZrQUgxMkhGZ2IwN1VadGt6by1tNGcwcVVVaEoydEVvRW9VRTBsSVlFYWtFdkREeFhtY3FpczBqc3c?oc=5",
-   "fecha": "2026-12-14T06:38",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQWm5HZmQ0dUFNaXFzWnZieXNTUWZ1dE9GZXZSV2ZyZWF1cUpFVm85RHFnSHBNeUlkME1xUXdaNVMxazMtYlAySHdUNl9SRWRzVFhzeVdwRnhoaG9HLXZqbnp2eXZlelVmdzJSMy1iNFRGanJpdG93SGRNOXJGaEpaZW95VVFPWGkteGtXYXhFMDV5RHR3cFNySFd4MHpFU1NiV3BiUm1JVFdkSHpFQlQxSkM2SHJIZm16RmpkYlFyaVBYWnczZHdad3M1ZV95WjJSS01YNVdVdnI1akVUQ3EzWnQ5UFRCODUxd3JrODE4R01kWm9KTm55WE14bWZpT0NvdllER2hhY1BkZnZUSmRzdVJyVXBJMEQ3M29aQkFR?oc=5",
+   "fecha": "2026-12-14T04:43",
    "equipo": "SC Braga",
    "tipos": []
   },
   {
-   "titulo": "Cruz Azul gana el bicampeonato en penales y Chivas extiende su sequía a casi una década sin títulos de Liga",
-   "fuente": "TV Azteca",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWEVWNy1EQWVXU0Y3ZDRKZEdLUnB4dm9UV0pwM2FyQm8tb0gyRmxKU2wyN0VsZzVrV3dBclJZM3c0X3hHMzREVktNekoyVnF3clF1U0xLSTJyU0czSjA2SWZ1dGRUR0tSWjVZc0ctWmFOWmNCZGExbk9PXzN6WVVfV0dta09TUVNwbFJFN2dhRmNNZEMxZVFOS2hyTENmLUU0X09ZOUJkTVpWNWtBdGFnM21RVWtTWFdJTlhoVzRJbzZoNE14dFJiNWg3dGRJRnFzcko2eHFhc3J1alh0TUt1S2Vn?oc=5",
-   "fecha": "2026-12-14T06:17",
-   "equipo": "SC Braga",
-   "tipos": []
-  },
-  {
-   "titulo": "La final de vuelta entre Chivas y Cruz Azul marcará el adiós definitivo de un histórico del futbol mexicano tras el último juego del Apertura 2026",
-   "fuente": "TV Azteca",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQaUpRdzhMcFZvZ1FFcDBlU29EampkZjNlWWF0MDV1a19sU0FUa0JsNHd0LXVnYUUzS09TLWtZVXRuQ3RjQkFON19BYkxvSUM4Q1ZEc0ZZbVJLTy1MTGpBZW9GdGZuaGx4cTlEXzNRalZGdnBTVlczclVVd3hUN2pJY0ZxMmhKbkY1NUZDTlYzeTBpZnRSRUNpQ2lFeUZDRUcxWjlQSmowMUd1VF9LNWlHNklkbXoxV1dBT2FZMGcyZ1IxT0txTlZOekJ0c09vZEEySmR5N1BkSmtTU1Z4WHJFeUZrNU1femRRZkgzYy1MM3VPZFVib05oQ2ZqSUkwenpLWFl6cGdZS19aQU9zZnhNVkk4ZDN0aUZObGJvU0lSNA?oc=5",
-   "fecha": "2026-12-14T03:43",
-   "equipo": "SC Braga",
+   "titulo": "Diablito Echeverri sería comprado por un grande de Europa: cuánto dinero le llega a River",
+   "fuente": "Soy del Millo",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSGloSVhkcWNGZFhLNXY0UUo2Zi1iQWYyWHNQMVZjXzVjSHFkR19Ba0hLZk92QUZyTmlkQnBsdzRwQlhoOWxuRVdIeDIzSGFaVEtJMXdwTGR3ckljRDExSl8tbDdjckRfeTRiSVd4SHhSNVAxbmRjYXc1X0JLYWhpUFZqQTVpZ3lsUVpHQnI5alRQZ3ppdHRYUDhqRXVNNFZwOE5Ga1dpNk01ejBOa25FWU5nVnBVeEV0QUttTktLUTF4MGJFTy1VMg?oc=5",
+   "fecha": "2026-12-14T04:05",
+   "equipo": "Benfica",
    "tipos": []
   },
   {
@@ -2060,14 +2016,6 @@
    "tipos": []
   },
   {
-   "titulo": "Tras ABANDONAR a Chivas, Fernando Gago se corona CAMPEÓN a minutos de la final del Apertura 2026",
-   "fuente": "TV Azteca",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUEpZNVVHUlh6RTY4Z2RqTVBTZENLNkxsT2lmb2NNbWtTM0k2TEozUTcxSHBiQ0dyZ2JnY2JveUZqRlRGcW42VXBuWTktOE9YdlBZR28yRlJNaVJ0ZTRURGFXWVBCazRNZG1fSWQzSGNQSzF5R2xQTkd4NTdqR0JSVWt5T3luZ0pVbHdXMDVtSDJadHNmaElhQi1YT1k5Q3pxUVgyS21Ebll4WXJWYVp1NndpblNNZWdkV1phaHFfaW4yWnpOMzd3SG5ORVpRXzh5ZWVkM2d0UzJnMnhG?oc=5",
-   "fecha": "2026-12-14T02:13",
-   "equipo": "SC Braga",
-   "tipos": []
-  },
-  {
    "titulo": "Echeverri sería comprado por Benfica, ¿Cuánto dinero le ingresará a River?",
    "fuente": "El Crack Deportivo",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb18zTnJiSmIybWNDSENmN3FsMTZTRTBXeElySkRlRFVQOVVOVnNURkV6cGFxMm5UalBuMkpnbjFGOWFIYmVWcFhtcl9vbFVhbk1yTFpHNFZ5eHAxU3ZnLXVSb0xUNGw3aE54QUFlSEF2dnB4Z0JkR0pmZUpQb0hVRXd1ODFVQ1VwbzBpRFg2M2NPNVlzMHNjYVJwMzQzZllWNTEwbWkyalpBWURsTEZGZGxjZm84NktwX2lwWENrSDBjOGxMRm13?oc=5",
@@ -2080,14 +2028,6 @@
    "fuente": "EL PAÍS Uruguay",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWm16dWZyWEp0TDlOY0ZiT3VSLVBFWlRpdUdqaTk5QTRNME96MWszbWNoTUV4MEc3Y2Y4RWgwN0ZWcW1oZlZqRDZUeFRMNEFOM1cxeGNyQUFjd2lBV3hiQ0I4VktMSzRoM2VrbWNKRWxyRDRxNDZaVUJfd20tbDJVM1RIcktHeE9LM0xjbmhR?oc=5",
    "fecha": "2026-12-14T00:48",
-   "equipo": "SC Braga",
-   "tipos": []
-  },
-  {
-   "titulo": "Estadísticas Copa de la Liga Portugal Femenina 2026/27",
-   "fuente": "BeSoccer ES",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZTNBeTZDWUpYUHlCdXZyWjlCUTRaZG50XzdXb2JTREVCLU8tMTBTRGNHb3VScFhhUTQ1UmQ1bzBvam1WS1o4QzlGSGJ6OE82amRQV05fMmxBME9kUlRnSktCNnU3MzZ3NW5zaFpNTFNBdXduNkMxUTUySGM4YldhMw?oc=5",
-   "fecha": "2026-12-14T00:21",
    "equipo": "SC Braga",
    "tipos": []
   },
@@ -2116,11 +2056,11 @@
    "tipos": []
   },
   {
-   "titulo": "Benfica-Braga, lunes: el Benfica encadena cinco victorias seguidas",
-   "fuente": "Tu Futbolero",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS0s1eW5odDNPdFVXNm5Rd0JybVYzbVpQNVRvbTRoUGprUW9EZEpZcnk1azNOQm1YU3NmdFkzRUZzUFpEOTZ5RTF0dm8xMEVGRUZUenJQczhCNWlTeVhoYU9MSmFjN1IwSlZYTTlDWExER1pCSVlNUUJaRHFPTWh0QzFoU2dSaUVsVmlDYXNUa3c1ZGE1MkMyeFNjdklLRl9maFVXYXpCQUQ?oc=5",
-   "fecha": "2026-12-13T23:25",
-   "equipo": "Benfica",
+   "titulo": "Liga BBVA MX hace OFICIAL la Final del Clausura 2027: Estas son las fechas confirmadas para la Ida y la Vuelta",
+   "fuente": "TV Azteca",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUVoyT3NwQ0E4dWktaFJiNVZqSThzcjZ2MzRvUnZnWDZfbHV0MDgxb05EQVFWUGRMX0NOU1lhRlNoSkxza05YbU8wa2ZVb1Y1djQxX3hnTlh6YnZzSi1XUHJrVEtIaEhzUmtqaXJteXFGLXhxVlRONzg0Yno0SXg4bjBURE10VzZfb0tLbFVxNHpuUGFnZDBtUDNETzE3VF9SUkY5LTNqVFNsblBjX1hXSHA4c3RsUnc2V09GUWpWeVY3bTJLZUktTXptMEQwbGhlTWtrMmNIT2x4YUxKZVNTUjVnbFFiTmpIN0ExSHk4Zw?oc=5",
+   "fecha": "2026-12-13T23:45",
+   "equipo": "SC Braga",
    "tipos": []
   }
  ],
@@ -2146,10 +2086,10 @@
    ]
   },
   {
-   "titulo": "Piqué y Messi se ven las caras en Segunda: el Andorra asalta el campo del Eldense por su cuarta victoria seguida",
-   "fuente": "Qué.es",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93ejdlOHBFZGh6dmVndWFyQ1B2QzFuWDd6eEhtTm9aMldINjVoTUc2Q1p6MFo4Sl9Ra3pyU2JSbVFnQk9Ub3ZROUZYc0YweEVSZGFaTkNNVTNlMk9iRlVvNVVnbHFuQldJRGc?oc=5",
-   "fecha": "2026-12-14T09:05",
+   "titulo": "Daniel Podence denuncia que Joao Félix le llamó \"enano de mierda\" y le lanza una advertencia: \"Nos vemos por ahí\"",
+   "fuente": "El Desmarque",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTWc0TENRcFhyRUlpck1ZUFV6Z1FRUGw4TkJzcC1mM2d5VmpMcW1KcnViTm1HRGo2Y0VMUnZYalczZWVtVjVMdDdZaXNOdjRuLS1uMmpCN2FKS2NoNGd4NzZISFB0Y3NxbFV0NFM5QTFxQmFwdHB5blhnVTgweC1wMDRiUFRhVV81a3pjcy1aeUtpcUdEdmtvOFl3RURrU0V0MzhuV2E0Tk9EYUJxY0gwUDJCSQ?oc=5",
+   "fecha": "2026-12-14T09:55",
    "equipo": "Eldense",
    "tipos": []
   },
@@ -2157,7 +2097,15 @@
    "titulo": "CD Eldense 1 - 2 Tenerife (2/12): Resumen del partido",
    "fuente": "365Scores",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUld6NnFzMHhNOVFhWFBxNnNycXlDOW5uRXJoUFlMQU5BUXJYNkZjZ0lxOWs1UEFjQ3pmRE9lSFR3VFBKeHh3MVFQNFZzbktlQXQ5bEZ6WTh3cURUaHBrSy15NVRRMnNDTUR4Yldya1FGNU1Ta1BwWFpYS3RDdFlXWnEtcW9lTHJmelNzZl8zc1RXX19PMHNz?oc=5",
-   "fecha": "2026-12-14T08:19",
+   "fecha": "2026-12-14T09:18",
+   "equipo": "Eldense",
+   "tipos": []
+  },
+  {
+   "titulo": "Piqué y Messi se ven las caras en Segunda: el Andorra asalta el campo del Eldense por su cuarta victoria seguida",
+   "fuente": "Qué.es",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93ejdlOHBFZGh6dmVndWFyQ1B2QzFuWDd6eEhtTm9aMldINjVoTUc2Q1p6MFo4Sl9Ra3pyU2JSbVFnQk9Ub3ZROUZYc0YweEVSZGFaTkNNVTNlMk9iRlVvNVVnbHFuQldJRGc?oc=5",
+   "fecha": "2026-12-14T09:05",
    "equipo": "Eldense",
    "tipos": []
   },
@@ -2231,14 +2179,6 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUFU3Z3lYR0JTWmVyeEU3NWpOSG55b2hwcTFTeFBrbTFleFRzNmpSTm4tdVd1aGZES1cxcUpUdHkyWkRxVy1fVzNiR0cwdlhRUC0tRTFhM2tRc0FSLVFReU9kT3dkWmU1eG9qbDZQUFV6QUpHX1pqUDljYVRzbndnM1RiQlZobHUyOTJ1bUp6UG0?oc=5",
    "fecha": "2026-12-13T19:52",
    "equipo": "FC Andorra",
-   "tipos": []
-  },
-  {
-   "titulo": "A Elda, a dar un paso más",
-   "fuente": "FC Andorra",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEWFlfY0ZWelJLSmxQQk9QWjdxcWxVaHNQZzZtT0JPRXZ2Ym1VNFN3b1I2c01MakYtWl92NXVCZGIwdnFiTGJsTi15LVM5R1p3VG9FRWI0eWFHd20xSVRRa0RJODhPMVVZb2NqWTRjQQ?oc=5",
-   "fecha": "2026-12-13T19:35",
-   "equipo": "Eldense",
    "tipos": []
   },
   {
@@ -2344,6 +2284,14 @@
    ]
   },
   {
+   "titulo": "Resultados de La Academia",
+   "fuente": "Málaga CF",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mMnpldE5lVTd0ZzR1WVJ1Sk85SkR3Tk9RLU9val9WNWN4cGtlYjdQcTFuR01lV1Fva0doU0xrOWkzVUs5N0VRRVZlczBKUzFQdU1xNy1Qa0tDQVpZR2k4dkRVdjhzelJDLVVjd29UVFNrQVYwU3c?oc=5",
+   "fecha": "2026-12-14T10:01",
+   "equipo": "Malaga",
+   "tipos": []
+  },
+  {
    "titulo": "Frauen Bundesliga jornada 12: resultados y tabla provisional",
    "fuente": "Las Futbolistas",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObzVZSUN6X3pzaXhqWS0yMDhXSW1haXUybDRzNGM0eTZhVm1TbEx0cmJaNGpMX0JUM2JqM2NfVmdDNmVqUnRVYk9tN2RORkYxbWtXc1Y0NEtPektHX0g0SURFUnNfUTF3TmpCNzJtdzIxN0NaNlVBWk1MXzRFQUdRUzNGZmRaelh4YWtNamxVaW5HTkVWMHVkYWtNSWxmUQ?oc=5",
@@ -2352,10 +2300,26 @@
    "tipos": []
   },
   {
+   "titulo": "Estadísticas Liga Reserva Gibraltar 2025/26",
+   "fuente": "BeSoccer ES",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUVBaZHFtQUNiVWVfX1BfZmQ1QjU5akFYbnN2THFVNlpsZHJLb1AyWFZCeTJkQWdVeWlyRzJSenZKMEl0TDZwN0s0MllKSWpNX0ttckJmNnJaTjFrbU9pNHAtRm8xcU5XV2tXUUs1dVRyMmdQeFQzSE45OTRodjl4cmpqakhhTk0?oc=5",
+   "fecha": "2026-12-14T06:07",
+   "equipo": "Europa Fc",
+   "tipos": []
+  },
+  {
    "titulo": "Diego Martínez tampoco será el entrenador del Málaga CF",
    "fuente": "Radio Marca Málaga",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbVJwOTc0Z1BkM1ZQZzRlX1FQWk1HNjdOLXFrRnBOWmtmVENJbkpyZlZFTC1LX3FNSnFZeFJJZUIxcWFCZFRMVG5tOTRIOGJyUjZ0eUlfYmh5T2VIemhGdHJSNUU2RUFtQTA2QmJiZmtkWjV2dm42czVSZmhKc1lpNFhFMFRxaGNtZ09VTVVtaUtJZw?oc=5",
    "fecha": "2026-12-13T23:21",
+   "equipo": "Malaga",
+   "tipos": []
+  },
+  {
+   "titulo": "Gabriel Jesus marca cada 63.8 minutos y supera su cuota goleadora con Arsenal",
+   "fuente": "懂球帝",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NMkNnV0JiX2VQSDQ0ckloOHUzRXEyeDBrUVQ3ZWNWWFlMUlVmaGhGanRhM1RGMzByRVYwbTRrVXNUS29EX0tWUzU5SlQ1dXM?oc=5",
+   "fecha": "2026-12-13T20:06",
    "equipo": "Malaga",
    "tipos": []
   },
@@ -2414,22 +2378,6 @@
    "fecha": "2026-12-13T09:38",
    "equipo": "Malaga",
    "tipos": []
-  },
-  {
-   "titulo": "El Málaga entra en estado de felicidad",
-   "fuente": "Radio Marca Málaga",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZTjZnem5hQU5jYlZzeWMyR2tKZWJza0lkNnZ4TTBmbUhWZVFFZTJEZGRPbEh2X0RENi05ZlN4MUpXY24yVG5lNVhCMjNMYUZMVWN5TzZWUk54azZrN2hqNTNVLTFsbmd1ak45M0tBUVdnN1BTWF9mbGNNVQ?oc=5",
-   "fecha": "2026-12-13T09:10",
-   "equipo": "Malaga",
-   "tipos": []
-  },
-  {
-   "titulo": "Barcelona visita a Málaga con 15 triunfos en 16 jornadas de LaLiga",
-   "fuente": "懂球帝",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwY0NERVZzOW9keVNJVGVUMlpDOEQtVWR2cW9lRGw3Vjc0Zll6S2JteXZOZXVQQVpBeVdjelJaMGRpZ2U4TTd6aGJsdm1sSkk?oc=5",
-   "fecha": "2026-12-13T07:27",
-   "equipo": "Malaga",
-   "tipos": []
   }
  ],
  "1654363": [
@@ -2456,14 +2404,6 @@
    "fuente": "El Periódico Mediterráneo",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTU9DdjJ3b3dwWVlfamh1S2xybmpNNGlDcnhCMnltR1cybVBadVVqOW5qcHlyZWJSMHR6R0VnZXVsak9XdEFvQWRfUkM2REVMbzlzY2x6eEJCQlpfaEdnNE1HeTdPaGkzY05YTGtBaktScDdQNnBoOXNlbk82U0oydVk4LW45UTRzWTJjNno4aFpjR3dFY2MxX2ZMZXJZc3RiSUZjXzY2OUh0OUFHSjJtc2FCSk04Y082T1FSbFRPTQ?oc=5",
    "fecha": "2026-12-14T06:01",
-   "equipo": "Antequera",
-   "tipos": []
-  },
-  {
-   "titulo": "Antequera vs Villarreal: Copa del Rey stats & head-to-head",
-   "fuente": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jU0ZCNS1pdVc4bU01YmFvQndtcGpPblZLVkFzY1NKWVNXLXZIS1pJZDl5a08taWVlT1ZHNjJiWVBPc2JWN3JaZjV1dW1CTXRxdHRCN0d0R3V4bUtlTUJIMlhzbw?oc=5",
-   "fecha": "2026-12-14T05:39",
    "equipo": "Antequera",
    "tipos": []
   },
@@ -2496,6 +2436,14 @@
    "fuente": "SPORT",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRURPby1NUDlrU2p2cllhT2RaRnlKYVhUZC1kR0NVTUYtRFRvWk9hRzdKUUROWHQxX1NtM2tiYm9YY29XSHQ3U2xFVkFCOWpDT0xrSHREOTNEbllNVXMxOEV3TXhaaklsQXU5YV9DNjM5X0tCeXZ0TDJSazhWSkpHRTNJeUdXd9IBhgFBVV95cUxQSE03aWkydnFSOUFiOHllX2d4dThPd213RVRkRm5iZDY3S2JhWVVkQnB4UkFTM0loRXVRcVpQSVBPUk1FNGVjNVl1RzQ4b3d0MzVrTDBNV1RRbzJ5OF9vVXdOOW9nUUJHaEZ5bldvS0h6YkFUZ3pRV2ZlbjVYRzBPWXdfWGc0Zw?oc=5",
    "fecha": "2026-12-13T22:41",
+   "equipo": "Antequera",
+   "tipos": []
+  },
+  {
+   "titulo": "Tras el fin de semana deportivo (15)",
+   "fuente": "GuadalajaraDiario.es",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZkpFWVdzZ2ljWktxZWNSNmlhcl9uTzM2dlpXTC03aG1fS3lTR3k5ZXFMTVNYQi1PaGw5V085RDc5X2hfYmM4bnVkRUZmM05oVzNTZGZxcHNiVnI2RDMwN1B4SXY0WThMZWVEbnRhenJlZm9QTG9hMGtZU1R5cGFsQUFjdUFMX09Ub1JvMTIyd1U1VGVXbUJaUWt3aXJqc0VYc09BandiaTZHYWJxS3ZsZk1XSTdqOVA3QjFfLXJYNEhSSlJxOUhOSGNWNA?oc=5",
+   "fecha": "2026-12-13T22:24",
    "equipo": "Antequera",
    "tipos": []
   },
@@ -2644,14 +2592,6 @@
    "fuente": "BeSoccer ES",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSFpROVg5VlVWZmFra2VOTjJiVVpENWZmQi1ZUWN3NHVieDV1ZElITnFMR2VKcmd4TUpxLW9iNjFJcWZQbjVTY21KMy04Skdmd3QybFFHMmxuUHk0YW9jU1BsTFVURFh5TFk5TlJOMnQ0WFJWTGJUcnF6bmEyVjJOWENJYnBGd2c?oc=5",
    "fecha": "2026-12-13T17:41",
-   "equipo": "Vizela",
-   "tipos": []
-  },
-  {
-   "titulo": "Previa Benfica II vs Vizela, Segunda Liga Jornada 14",
-   "fuente": "BeSoccer ES",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81QklROWJCRmJOREdMSWVNdU15ZHFXdk5WUm00ODEtaXB2VWNScTJuWVhpR1lDN2plZjVGT1BZYi1uY0ViRXkyeDhhNXpIMUtHUl9TLTVmTnFEczU4RlF4QkdOdWctMnVZSVJv?oc=5",
-   "fecha": "2026-12-13T06:19",
    "equipo": "Vizela",
    "tipos": []
   }
