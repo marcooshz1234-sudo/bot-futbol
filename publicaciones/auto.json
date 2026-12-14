@@ -33144,7 +33144,7 @@
     ],
     "cuotas": [
       2.38,
-      1.95,
+      2.0,
       3.75,
       1.73,
       1.8,
@@ -33159,7 +33159,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": true
+    "enlace_telegram": true,
+    "cuotas_revisadas": "2026-12-14T09:01"
   },
   {
     "id": "2026-12-14-escalera",
