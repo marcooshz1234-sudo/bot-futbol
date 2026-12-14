@@ -85,21 +85,9 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [
-  {
-   "local": "Benfica",
-   "visitante": "SC Braga",
-   "inicio": "2026-12-14T21:15",
-   "texto": "Ambos marcan en Benfica–SC Braga",
-   "cuota": 1.75,
-   "justa": 1.78,
-   "ev": -0.018,
-   "fuente": "las otras casas",
-   "edad_h": 5.9
-  }
- ],
+ "top": [],
  "ultima": {
-  "hora": "2026-12-14T02:52",
+  "hora": "2026-12-14T03:21",
   "revisadas": 0,
   "mejor": null
  },
