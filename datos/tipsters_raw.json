@@ -1489,27 +1489,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47888",
-   "fecha": "2026-12-07T20:01",
-   "texto": "⏰… ¡En una hora comienza nuestra apuesta!",
-   "foto": false,
-   "visto": "2026-12-07T21:20"
-  },
-  {
-   "id": "-1001468963672/47890",
-   "fecha": "2026-12-07T22:55",
-   "texto": "✅",
-   "foto": false,
-   "visto": "2026-12-07T23:00"
-  },
-  {
-   "id": "-1001468963672/47889",
-   "fecha": "2026-12-07T22:55",
-   "texto": "✅",
-   "foto": false,
-   "visto": "2026-12-07T23:00"
-  },
-  {
    "id": "-1001468963672/47893",
    "fecha": "2026-12-07T23:16",
    "texto": "",
@@ -2982,6 +2961,28 @@
    "texto": "👨🏼‍💻 PROGRAMACIÓN DEL LUNES\n\n🔘 APUESTA GRATIS || 14:00h\n🔘 ÉLITE PÉREZ || 12ª EDICIÓN || 16:00h\n🔘 POSIBLES LIVES || A todas horas  \n\n⏰ En 🇨🇱🇦🇷🇧🇷 son 4 horas menos \n⏰ En 🇨🇴🇵🇪🇪🇨🇲🇽 son 6 horas menos",
    "foto": false,
    "visto": "2026-12-14T11:07"
+  },
+  {
+   "id": "-1001468963672/48102",
+   "fecha": "2026-12-14T13:59",
+   "texto": "🧠 STAKE 3 (Invertimos 3%)\n🎁 BONO DE 100€ GRATIS AQUI 🚀\n🔞Apuesta responsable",
+   "foto": false,
+   "visto": "2026-12-14T14:08"
+  },
+  {
+   "id": "-1001468963672/48101",
+   "fecha": "2026-12-14T13:59",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-14T14:08",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48101.jpg"
+  },
+  {
+   "id": "-1001468963672/48100",
+   "fecha": "2026-12-14T13:59",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-14T14:08"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
