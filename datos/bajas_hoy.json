@@ -28643,33 +28643,27 @@
    },
    {
     "equipo": 1579,
-    "jugador": "E. Akinsanmiro",
-    "tipo": "Missing Fixture",
-    "motivo": "Injury"
-   },
-   {
-    "equipo": 1579,
     "jugador": "S. Birindelli",
     "tipo": "Missing Fixture",
     "motivo": "Broken Ankle"
    },
    {
     "equipo": 1579,
-    "jugador": "C. Ngonge",
+    "jugador": "P. Ciurria",
     "tipo": "Missing Fixture",
     "motivo": "Injury"
    },
    {
     "equipo": 1579,
-    "jugador": "P. Ciurria",
-    "tipo": "Questionable",
-    "motivo": "Injury"
+    "jugador": "L. Lucchesi",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury"
    },
    {
     "equipo": 1579,
-    "jugador": "L. Lucchesi",
-    "tipo": "Questionable",
-    "motivo": "Knee Injury"
+    "jugador": "C. Ngonge",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury"
    }
   ],
   "1570487": [
@@ -28799,7 +28793,7 @@
   "1575564": [],
   "1576559": []
  },
- "ultima": "2026-12-14T09:02:02.211615+01:00",
+ "ultima": "2026-12-14T09:34:23.520363+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
