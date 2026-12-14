@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 12:22",
+ "actualizado": "2026-12-14 12:32",
  "redes": {
   "instagram": {
    "seguidores": 61,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4493,
-   "hoy": 6,
+   "seguidores": 4494,
+   "hoy": 7,
    "serie": [
     4460,
     4469,
@@ -24,7 +24,7 @@
     4478,
     4481,
     4487,
-    4493
+    4494
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5126,
- "total_hoy": 7,
+ "total": 5127,
+ "total_hoy": 8,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "12:30",
+  "hora": "13:00",
   "dia": "2026-12-14",
-  "titulo": "Combi x1.321"
+  "titulo": "Combi por 56,89"
  },
  "ayer": {
   "aciertos": 8,
@@ -384,7 +384,7 @@
   },
   "2026-12-14": {
    "instagram": 61,
-   "threads": 4493,
+   "threads": 4494,
    "facebook": 1,
    "telegram": 571
   }
