@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-14",
- "generado": "2026-12-14T02:47+01:00",
+ "generado": "2026-12-14T03:17+01:00",
  "rango": [
   "2026-12-14",
   "2026-12-17"
@@ -83,12 +83,12 @@
    "logo": "https://media.api-sports.io/football/teams/47.png",
    "patas": [
     {
-     "sel": "1557512|Player Fouls Committed|Jan Paul van Hecke - 1",
-     "texto": "Jan Paul van Hecke: comete 1+ falta",
-     "cuota": 1.53,
+     "sel": "1557512|Away Player Shots|Jan Paul van Hecke - 1",
+     "texto": "Jan Paul van Hecke: 1+ remate",
+     "cuota": 1.67,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 1,33 por 90' (1-2-1-2-0-2)",
-     "nota": 0.9060000000000001,
+     "dato": "cumple 5/6 siendo titular · 1,17 por 90' (2-1-1-2-1-0)",
+     "nota": 0.934,
      "equipo": "Tottenham",
      "lado": "V",
      "partido": "Hull City–Tottenham",
@@ -107,7 +107,7 @@
      "hora": "2026-12-14T21:00"
     }
    ],
-   "cuota": 2.14
+   "cuota": 2.34
   },
   {
    "equipo": "Juventus",
@@ -119,10 +119,10 @@
     {
      "sel": "1550231|Match Winner|Home",
      "texto": "Gana Juventus",
-     "cuota": 1.4,
+     "cuota": 1.38,
      "p": 0.86,
      "dato": "Juventus: VVVVV en sus últimos 5",
-     "nota": 0.942561734638155,
+     "nota": 0.9299584303167541,
      "partido": "Juventus–Monza",
      "hora": "2026-12-14T20:45"
     },
@@ -147,7 +147,7 @@
      "hora": "2026-12-14T20:45"
     }
    ],
-   "cuota": 3.02
+   "cuota": 2.98
   },
   {
    "equipo": "Monza",
@@ -182,6 +182,51 @@
     }
    ],
    "cuota": 2.34
+  },
+  {
+   "equipo": "Fiorentina",
+   "liga": "Coppa Italia",
+   "partido": "Napoli–Fiorentina",
+   "hora": "2026-12-16T21:00",
+   "logo": "https://media.api-sports.io/football/teams/502.png",
+   "patas": [
+    {
+     "sel": "1639883|Player Fouls Committed|Radu Dragusin - 1",
+     "texto": "Radu Dragusin: comete 1+ falta",
+     "cuota": 1.57,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 1,50 por 90' (2-1-1-2-1-2)",
+     "nota": 1.0568000000000002,
+     "equipo": "Fiorentina",
+     "lado": "V",
+     "partido": "Napoli–Fiorentina",
+     "hora": "2026-12-16T21:00"
+    },
+    {
+     "sel": "1639883|Away Player Shots|Mateo Pellegrino - 2",
+     "texto": "Mateo Pellegrino: 2+ remates",
+     "cuota": 1.4,
+     "p": 0.88,
+     "dato": "cumple 6/6 siendo titular · 3,87 por 90' (2-4-2-2-8-4)",
+     "nota": 0.976,
+     "equipo": "Fiorentina",
+     "lado": "V",
+     "partido": "Napoli–Fiorentina",
+     "hora": "2026-12-16T21:00"
+    },
+    {
+     "sel": "1639883|Away Player Shots Total|Over 11.5",
+     "texto": "Fiorentina: más de 11,5 remates",
+     "cuota": 1.8,
+     "p": 0.7,
+     "dato": "ha superado la línea en 6 de sus últimos 8 (7-26-15-22-17-7-27-21)",
+     "nota": 0.7699999999999999,
+     "lado": "V",
+     "partido": "Napoli–Fiorentina",
+     "hora": "2026-12-16T21:00"
+    }
+   ],
+   "cuota": 3.96
   }
  ],
  "destacadas": [],
