@@ -293,12 +293,17 @@
   "bucle-avisos-2026121403": "2026-12-14T03:10",
   "prensa-1550227-JÁlvarez": "2026-12-14T04:01",
   "prensa-1550231-JÁlvarez": "2026-12-14T04:01",
-  "bucle-avisos-2026121404": "2026-12-14T04:01"
+  "bucle-avisos-2026121404": "2026-12-14T04:01",
+  "bucle-avisos-2026121405": "2026-12-14T05:03"
  },
  "abiertos": [
   {
    "clave": "prohibido-2026-12-14-escalera",
    "t": "🚫 Lleva un mercado prohibido (Goals Over/Under|Over 2.5): 🪜 Reto escalera · Día 4/7"
+  },
+  {
+   "clave": "repe-2026-12-14-1550231|Away Corners Over/Under|Over 2.5",
+   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-lista-corners, loca-th-0100-lista-corners, estrella-1550231)"
   },
   {
    "clave": "repe-2026-12-14-1570487|Corners Over Under|Over 8.5",
@@ -309,19 +314,19 @@
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-lista-corners, loca-th-0100-lista-corners, combi-tres)"
   },
   {
-   "clave": "repe-2026-12-14-1550231|Away Corners Over/Under|Over 2.5",
-   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-lista-corners, loca-th-0100-lista-corners, estrella-1550231)"
-  },
-  {
-   "clave": "repe-2026-12-14-1570487|Home Player Shots|Roberto Fernandez - 3",
-   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2330-escudos, loca-th-0030-x100)"
-  },
-  {
    "clave": "repe-2026-12-14-1550231|Total - Away|Over 0.5",
    "t": "🔁 14/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-x50, loca-th-0030-x100, loca-th-0200-x50, estrella-1550231)"
   },
   {
+   "clave": "repe-2026-12-14-1550227|Away Player Shots|Johan Vasquez - 1",
+   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-0030-x100, estrella-1550227)"
+  },
+  {
    "clave": "repe-2026-12-14-1550231|Goals Over/Under - Second Half|Over 1.5",
+   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2300-x500, loca-th-0030-x100)"
+  },
+  {
+   "clave": "repe-2026-12-14-1570487|Both Teams Score|Yes",
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2300-x500, loca-th-0030-x100)"
   },
   {
@@ -329,12 +334,8 @@
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2230-tapados, loca-th-0030-x100)"
   },
   {
-   "clave": "repe-2026-12-14-1570487|Both Teams Score|Yes",
-   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2300-x500, loca-th-0030-x100)"
-  },
-  {
-   "clave": "repe-2026-12-14-1550227|Away Player Shots|Johan Vasquez - 1",
-   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-0030-x100, estrella-1550227)"
+   "clave": "repe-2026-12-14-1570487|Home Player Shots|Roberto Fernandez - 3",
+   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2330-escudos, loca-th-0030-x100)"
   },
   {
    "clave": "repe-2026-12-14-1557512|Double Chance|Home/Draw",
@@ -349,6 +350,10 @@
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-noche-2300-x500, loca-th-0200-x50, loca-th-0400-reto)"
   },
   {
+   "clave": "repe-2026-12-14-1550227|Match Winner|Away",
+   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-0400-reto, loca-th-0700-x500, loca-th-0800-x1000)"
+  },
+  {
    "clave": "repe-2026-12-14-1550231|To Score In Both Halves By Teams|Home",
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-0400-reto, loca-th-0600-x50, loca-th-0700-x500)"
   },
@@ -357,19 +362,15 @@
    "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-0400-reto, loca-th-0500-x100, loca-th-0700-x500)"
   },
   {
-   "clave": "repe-2026-12-14-1550227|Match Winner|Away",
-   "t": "🔁 14/12: el mismo pronóstico en 3 posts (loca-th-0400-reto, loca-th-0700-x500, loca-th-0800-x1000)"
-  },
-  {
    "clave": "prensa-1550227-0f9fca4d",
-   "t": "📰 Atalanta–Genoa: «Atalanta-Genoa, Serie A el lunes: el Atalanta llega con tres bajas» (Tu Futbolero) · tenemos 4 post(s) de este partido: loca-th-0500-x100, loca-th-0700-x500, loca-th-0800-x1000, estrella-1550227"
+   "t": "📰 Atalanta–Genoa: «Atalanta-Genoa, Serie A el lunes: el Atalanta llega con tres bajas» (Tu Futbolero) · tenemos 3 post(s) de este partido: loca-th-0700-x500, loca-th-0800-x1000, estrella-1550227"
   },
   {
    "clave": "regla-escudos-2026-12-14-estrella-1550231",
    "t": "📏 Regla (escudos): combi con escudos con córners o tarjetas (01/11: sin córners ni tarjetas): Away Corners Over/Under|Over 2.5 · «Hoy hay partidazo: Juventus 🆚 Monza 🇮🇹⭐» (20:10)"
   },
   {
-   "clave": "bucle-avisos-2026121404",
+   "clave": "bucle-avisos-2026121405",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora"
   },
   {
@@ -377,8 +378,13 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-14T04:52",
+ "revisado": "2026-12-14T05:03",
  "historial": [
+  {
+   "hora": "2026-12-14T05:03",
+   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
+   "k": "bucle-avisos-2026121405"
+  },
   {
    "hora": "2026-12-14T04:01",
    "t": "📰 Atalanta–Genoa: «La afición del Atlético de Madrid no perdona a Julián Álvarez tras su lesión: \"Traumatismo, estamos contigo\"» (El Desmarque) · tenemos 4 post(s) de este partido: loca-th-0500-x100, loca-th-0700-x500, loca-th-0800-x1000, estrella-1550227",
@@ -673,11 +679,6 @@
    "hora": "2026-12-13T12:09",
    "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
    "k": "bucle-avisos-2026121312"
-  },
-  {
-   "hora": "2026-12-13T11:07",
-   "t": "🔧 El paso «avisos» del bot ha fallado 9 veces en la última hora",
-   "k": "bucle-avisos-2026121311"
   }
  ]
 }
