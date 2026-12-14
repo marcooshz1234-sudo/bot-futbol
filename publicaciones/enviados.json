@@ -1355,7 +1355,9 @@
     "caducada": "no pasa el listón: sin datos para estimar la probabilidad"
   },
   "2026-12-14-pick-seguro-2": {
-    "caducada": "no pasa el listón: ya hay un pick de goles de ese partido"
+    "enviado": "2026-12-14T20:37",
+    "mensaje_id": 869,
+    "foto_tg": "publicaciones/media/2026-12-14-pick-seguro-2.tg.jpg"
   },
   "2026-12-15-pick-seguro": {
     "caducada": "no pasa el listón: probabilidad 78% < 78%"
