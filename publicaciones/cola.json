@@ -9652,5 +9652,69 @@
       1.73
     ],
     "nota": "14/12 12:20: no salió a las 11:00 por la regla vieja de «más de 2,5 prohibido en combis» (arreglado en bot.mercado_prohibido); sale ahora"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "foto": null,
+    "id": "2026-12-14-pick-claude-doble-atalanta-hull",
+    "fecha": "2026-12-14T16:30",
+    "pedida": true,
+    "prob_estimada": 0.78,
+    "sel": [
+      "1550227|Goals Over/Under First Half|Over 0.5",
+      "1557512|Goals Over/Under|Over 1.5"
+    ],
+    "cuotas": [
+      1.3,
+      1.28
+    ],
+    "texto": "Doble del día, dos que vemos muy claros 🍀\n\n🇮🇹 Atalanta – Genoa · 18:30 → Gol en la 1.ª parte @1,30\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Hull City – Tottenham · 21:00 → Más de 1,5 goles @1,28\n\n🍀 Cuota total @1,66\n\n🔎 Por qué:\n• El Atalanta en casa ha visto gol antes del descanso en 6 de sus últimos 8, y el Genoa fuera en 7 de 8.\n• El Hull en casa ha tenido 2 goles o más en 6 de 8, y el Tottenham fuera también en 6 de 8.\n\n🧠 Stake 3/10\n🔞 Juega con cabeza",
+    "nota": "14/12 12:20 Marcos: «mete las 3»"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "foto": null,
+    "id": "2026-12-14-pick-claude-juventus",
+    "fecha": "2026-12-14T17:30",
+    "prob_estimada": 0.78,
+    "sel": [
+      "1550231|Match Winner|Home"
+    ],
+    "cuotas": [
+      1.38
+    ],
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇮🇹 Juventus – Monza · 20:45\n\n🍀 Gana la Juventus @1,38\n\n🔎 Por qué:\n• La Juve ha ganado 6 de sus últimos 8 en casa (4-0 al Udinese, 4-0 al Venezia, 4-1 al Omonia).\n• El Monza ha perdido 6 de sus últimos 8 fuera y encaja 2,5 goles por partido lejos de casa.\n\n🧠 Stake 4/10\n🔞 Juega con cabeza",
+    "nota": "14/12 12:20 Marcos: «mete las 3» (la cuota bajó de 1,40 a 1,38)"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "foto": null,
+    "id": "2026-12-14-pick-claude-espanyol",
+    "fecha": "2026-12-14T19:00",
+    "prob_estimada": 0.7,
+    "menor_confianza": true,
+    "sel": [
+      "1570487|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "texto": "🟡 Pick de menor confianza\n\n🇪🇸 Espanyol – Celta · 21:00\n\n🍀 Espanyol o empate @1,40\n\n🔎 Por qué:\n• El Celta solo ha ganado 2 de sus últimos 8 fuera y llega con 1 punto de 15 y el viaje del jueves a Marsella en las piernas.\n• Le faltan Iago Aspas, Álvaro Núñez y Cáceres. Al Espanyol le falta Roberto, por eso va con menos confianza.\n\n🧠 Stake 2/10\n🔞 Juega con cabeza",
+    "nota": "14/12 12:20 Marcos: «mete las 3»"
   }
 ]
