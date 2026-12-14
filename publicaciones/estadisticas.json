@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 13:22",
+ "actualizado": "2026-12-14 13:33",
  "redes": {
   "instagram": {
    "seguidores": 61,
@@ -58,9 +58,9 @@
  "total_hoy": 9,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "13:30",
+  "hora": "14:00",
   "dia": "2026-12-14",
-  "titulo": "Vamos con la combi del lunes familia"
+  "titulo": "La locura de x397"
  },
  "ayer": {
   "aciertos": 8,
@@ -390,13 +390,13 @@
   }
  },
  "tipos_instagram": {
-  "Escalera (reel)": {
-   "posts": 3,
+  "Otros (reel)": {
+   "posts": 37,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
-  "Otros (reel)": {
-   "posts": 37,
+  "Escalera (reel)": {
+   "posts": 3,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
