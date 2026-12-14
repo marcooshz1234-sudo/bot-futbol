@@ -10762,5 +10762,42 @@
    "cuota_bet365": 1.83,
    "prob_cuota": 0.556
   }
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/48101",
+  "dia": "2026-12-14",
+  "hora": "21:00",
+  "local": "Espanyol",
+  "visitante": "Celta de Vigo",
+  "texto": "Crear apuesta: Más de 3 tarjetas + Más de 1.5 goles",
+  "mercado": "Crear apuesta",
+  "opcion": "Más de 3 tarjetas + Más de 1.5 goles",
+  "cuota": 1.66,
+  "stake": null,
+  "argumento": [
+   "Partido de LaLiga con tensión: ambos se juegan puntos y suele haber faltas tácticas, así que pasar de 3 amonestaciones es asequible",
+   "Dos equipos que llegan al área con frecuencia; con dos goles en total basta para la segunda pata"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/102384",
+  "dia": "2026-12-14",
+  "hora": "21:15",
+  "local": "Benfica",
+  "visitante": "Braga",
+  "texto": "Ambos equipos marcan: Sí",
+  "mercado": "Both Teams Score",
+  "opcion": "Yes",
+  "cuota": 1.61,
+  "stake": null,
+  "argumento": [
+   "El Benfica genera mucho en casa: ronda los 2,3 goles por partido",
+   "El Braga marca menos (en torno a uno por partido) pero suele encontrar su gol ante rivales que se abren",
+   "Duelo entre dos de los equipos de arriba de Portugal, con ritmo para que haya goles en las dos porterías"
+  ],
+  "argumento_propio": true
  }
 ]

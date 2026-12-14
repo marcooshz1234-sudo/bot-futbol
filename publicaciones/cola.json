@@ -9808,5 +9808,35 @@
       "threads": "ya-publicado",
       "instagram": "ya-publicado"
     }
+  },
+  {
+    "id": "2026-12-14-pick-tip-1",
+    "fecha": "2026-12-14T18:42",
+    "texto": "Otro pick que nos gusta mucho familia 🔥\n\n🍀 Crear apuesta: Más de 3 tarjetas + Más de 1,5 goles @1,66\n\n⚽ Espanyol – Celta de Vigo · hoy 21:00\n\n👨‍💻 Partido de LaLiga con tensión: ambos se juegan puntos y suele haber faltas tácticas, así que pasar de 3 amonestaciones es asequible\n👨‍💻 Dos equipos que llegan al área con frecuencia; con dos goles en total basta para la segunda pata",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-14-pick-tip-2",
+    "fecha": "2026-12-14T18:42",
+    "texto": "Os dejo otro pick que pinta muy bien 👀\n\n🍀 Ambos equipos marcan: Sí @1,61\n\n⚽ Benfica – Braga · hoy 21:15\n\n👨‍💻 El Benfica genera mucho en casa: ronda los 2,3 goles por partido\n👨‍💻 El Braga marca menos (en torno a uno por partido) pero suele encontrar su gol ante rivales que se abren\n👨‍💻 Duelo entre dos de los equipos de arriba de Portugal, con ritmo para que haya goles en las dos porterías",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
   }
 ]
