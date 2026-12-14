@@ -10684,5 +10684,24 @@
    5,
    0
   ]
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "telegram foto",
+  "dia": "2026-12-14",
+  "hora": "20:00",
+  "local": "FC Emmen",
+  "visitante": "Helmond Sport",
+  "texto": "Crear apuesta: Más de 0.5 goles 1ª mitad + Más de 2.5 goles",
+  "mercado": "Crear apuesta",
+  "opcion": "Más de 0.5 goles 1ª mitad + Más de 2.5 goles",
+  "cuota": 1.57,
+  "stake": null,
+  "argumento": [
+   "La Eerste Divisie es de las ligas europeas con más goles por partido, y los partidos con 3 o más tantos son lo habitual.",
+   "Las dos defensas conceden con facilidad, así que lo normal es que el marcador se mueva ya antes del descanso.",
+   "Juntar gol en la 1.ª parte con más de 2,5 tiene sentido: si hay tanto pronto, el partido suele abrirse."
+  ],
+  "argumento_propio": true
  }
 ]
