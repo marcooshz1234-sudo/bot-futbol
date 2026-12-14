@@ -1489,20 +1489,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47902",
-   "fecha": "2026-12-07T23:46",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-07T23:46"
-  },
-  {
-   "id": "-1001468963672/47903",
-   "fecha": "2026-12-08T10:02",
-   "texto": "☕️ ¡BUENOS DÍAS! #TEAMPEREZ \nMirar la dinámica actual del canal 👀\n\n✅ Bayern Múnich + Bilbao\n✅ Atlético Madrid - Más 8.5 Remates \n✅ Cuota @2.30.\n✅ Málaga + Sevilla \n✅ Ambos equipos recibirán tarjeta \n✅ +0 Tarjetas Barcelona + Menos 4.5 goles\n🔻 Real Madrid + 4.5 Remates a puerta\n✅ LIVE \n✅ Más 2 Córners \n\n¿Qué tenemos hoy? \n🇪🇺 CHAMPIONS LEAGUE🤞🏽",
-   "foto": false,
-   "visto": "2026-12-08T10:11"
-  },
-  {
    "id": "-1001468963672/47905",
    "fecha": "2026-12-08T10:04",
    "texto": "",
@@ -2982,6 +2968,21 @@
    "foto": true,
    "visto": "2026-12-14T16:22",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48109.jpg"
+  },
+  {
+   "id": "-1001468963672/48112",
+   "fecha": "2026-12-14T16:50",
+   "texto": "⏰¡ABRO PLAZAS EN 10 MIN.!⚠️\n\n🤯Me estáis hablando muchísima gente, Lo siento pero NO PUEDO RESERVAR NINGUNA PLAZA🙏🏼\n\n📲Tenéis que estar atentos para coger una plaza, SUERTE.🤞🏻",
+   "foto": false,
+   "visto": "2026-12-14T16:55"
+  },
+  {
+   "id": "-1001468963672/48111",
+   "fecha": "2026-12-14T16:50",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-14T16:55",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48111.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -5329,21 +5330,6 @@
  ],
  "TRADER FOOTBALL || FREE👨🏼‍💻": [
   {
-   "id": "-1001550157115/102175",
-   "fecha": "2026-12-11T13:32",
-   "texto": "👆🤯 AL PALOOOOO!! A SOLO UN GOL DE LLEVARNOS LA CUOTA @20! Ayer nos quedamos a solo un gol del Besiktas de ganar la cuota 20 premium señores… No sabes cómo me jodió eso, estaba muy bien tirada y de hecho de los 8 partidos, conseguimos ganar 7! Solo quería avisaros que hoy volvemos a la carga y pienso centrarme al máximo en la combinada premium de hoy! Vamos a por todas!!! ⚡️🚀",
-   "foto": false,
-   "visto": "2026-12-11T13:44"
-  },
-  {
-   "id": "-1001550157115/102177",
-   "fecha": "2026-12-11T14:22",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-11T14:28",
-   "foto_ruta": "datos/tipsters_fotos/TRADER_FOOTBALL_FREE__102177.jpg"
-  },
-  {
    "id": "-1001550157115/102178",
    "fecha": "2026-12-11T14:24",
    "texto": "",
@@ -6812,6 +6798,20 @@
    "texto": "👆 CUOTON PARA DOBLAR LO INVERTIDO! ⭐\n\nNo entiendo en absoluto en que estan pensando las casas de apuesta pero si hay algo claro aqui es que la rentabilidad es estratosferica y que estadisticamente no hay otra apuesta mejor en todo el mercado. Estais avisados, quedan pocas plazas. 📈\n\nULTIMAS PLAZAS DISPONIBLES AQUI: https://mypago.net/shop/grupoviptrader",
    "foto": false,
    "visto": "2026-12-14T16:22"
+  },
+  {
+   "id": "-1001550157115/102380",
+   "fecha": "2026-12-14T16:48",
+   "texto": "RESERVA TU PLAZA PREMIUM PARA ESTA TARDE AQUI: https://mypago.net/shop/grupoviptrader",
+   "foto": false,
+   "visto": "2026-12-14T16:55"
+  },
+  {
+   "id": "-1001550157115/102379",
+   "fecha": "2026-12-14T16:48",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-14T16:55"
   }
  ],
  "MisterBasquet 🏀": [
@@ -22684,13 +22684,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/197211",
-   "fecha": "2026-12-10T15:41",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-10T15:43"
-  },
-  {
    "id": "-1001233274610/197213",
    "fecha": "2026-12-10T15:44",
    "texto": "",
@@ -24169,6 +24162,14 @@
    "foto": true,
    "visto": "2026-12-14T15:11",
    "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197415.jpg"
+  },
+  {
+   "id": "-1001233274610/197417",
+   "fecha": "2026-12-14T16:49",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-14T16:55",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197417.jpg"
   }
  ],
  "Pick Maestro": [
