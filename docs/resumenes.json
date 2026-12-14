@@ -5448,11 +5448,11 @@
     "total": 46,
     "cuentas": {
       "verde": 9,
-      "rojo": 33,
+      "rojo": 34,
       "pendiente": 2,
-      "sin_datos": 2,
+      "sin_datos": 1,
       "no_jugo": 0,
-      "sin_resolver": 4
+      "sin_resolver": 3
     },
     "combis": [
       {
@@ -5728,7 +5728,7 @@
       {
         "id": "2026-12-14-loca-th-noche-2330-escudos",
         "titulo": "🔥 COMBI ESPANYOL – CELTA VIGO 🔥",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 5.55
       }
     ],
@@ -5737,18 +5737,18 @@
       "rojo": 51,
       "total": 125
     },
-    "texto": "📊 BALANCE DEL DOMINGO: 9 DE 42 EN VERDE 📊\n\n✅ ⚽ AMBOS MARCAN HOY ⚽\n❌ 🤺 EL DUELO DE TIROS 🤺 · 2,67\n❌ 🤑💸 COMBI x30,37 🤑💸 · 30,37\n❌ ⏰ TODO A LAS 15:00 ⏰ · 6,80\n✅ 🐶 LA DE LOS TAPADOS 🐶 · 8,06\n❌ 🤑💸 COMBI x93,64 🤑💸 · 93,64\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 51,87\n❌ 💶 RETO: DE 1€ A 618€ 💶\n❌ 🏆 DOMINGO | LALIGA - GANADORES ⚽\n❌ ⚡ COMBI BRIGHTON – EVERTON ⚡ · 4,72\n✅ 💥 COMBI SUNDERLAND – NOTTINGHAM FOREST 💥 · 4,11\n❌ 💥 COMBI LORIENT – LILLE 💥 · 3,77\n❌ 🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n✅ 🪜 Reto escalera · Día 3/7\n❌ 🏆 DOMINGO | PARTIDOS DE HOY - GANADORES ⚽\n❌ Hoy hay partidazo: Lazio 🆚 AS Roma 🇮🇹⭐\n✅ Bournemouth marca · 1,57\n✅ 🔥 COMBI FSV MAINZ 05 – SC FREIBURG 🔥 · 4,98\n❌ Con la alineación confirmada ✅ · 1,40\n❌ ⚡ COMBI RENNES – MONACO ⚡ · 7,83\n❌ Vamos con la combi del domingo familia 🔥\n✅ Cuota total · 1,70\n❌ 🔥 COMBI PARMA – FIORENTINA 🔥 · 4,83\n⏳ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs BAYERN MÜNCHEN 🎯 · 5,30 · pendiente\n❌ 🎰 COMBI POR 47,73 🎰 · 47,73\n❌ 🤑 COMBI x72,89 🤑 · 72,89\n❌ 🧨 LA LOCURA DE x67,45 🧨 · 67,45\n❌ 🎰 LA MILLONARIA x291 🎰\n❌ 🤑💸 LA CENTENARIA x40,06 🤑💸 · 40,06\n✅ Doble del día, dos que vemos muy claros 🍀 · 1,59\n❌ 🤑 LA DE x47,53 🤑 · 47,53\n❌ 🧨 COMBI x182 🧨\n✅ Pick para el partido de las 21:00 ⚪\n❌ 💶 RETO: DE 1€ A 1.725€ 💶 · 1,73\n❌ 🤑 COMBI x36,06 🤑 · 36,06\n❔ Hoy hay partidazo: Crystal Palace 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · faltan datos\n❌ 💰🚀 LA CENTENARIA x57,59 💰🚀 · 57,59\n❌ 🎰 LA LOCURA DE x142 🎰\n❌ 💰🚀 LA CENTENARIA x62,05 💰🚀 · 62,05\n⏳ 🎰 LA CENTENARIA x60,64 🎰 · 60,64 · pendiente\n❌ 🚩 CÓRNERS DE MAÑANA 🚩\n❌ 🤑 LA DE x43,05 🤑 · 43,05\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,46\n❌ 🤑 LA LOCURA DE x230 🤑\n❔ 🔥 COMBI ESPANYOL – CELTA VIGO 🔥 · 5,55 · faltan datos\n\n✅ 9 acertadas · ❌ 33 falladas · ⏳ 4 sin resolver"
+    "texto": "📊 BALANCE DEL DOMINGO: 9 DE 43 EN VERDE 📊\n\n✅ ⚽ AMBOS MARCAN HOY ⚽\n❌ 🤺 EL DUELO DE TIROS 🤺 · 2,67\n❌ 🤑💸 COMBI x30,37 🤑💸 · 30,37\n❌ ⏰ TODO A LAS 15:00 ⏰ · 6,80\n✅ 🐶 LA DE LOS TAPADOS 🐶 · 8,06\n❌ 🤑💸 COMBI x93,64 🤑💸 · 93,64\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚖️ LA COMBI DE LOS EMPATES ⚖️ · 51,87\n❌ 💶 RETO: DE 1€ A 618€ 💶\n❌ 🏆 DOMINGO | LALIGA - GANADORES ⚽\n❌ ⚡ COMBI BRIGHTON – EVERTON ⚡ · 4,72\n✅ 💥 COMBI SUNDERLAND – NOTTINGHAM FOREST 💥 · 4,11\n❌ 💥 COMBI LORIENT – LILLE 💥 · 3,77\n❌ 🏆 DOMINGO | PREMIER LEAGUE - GANADORES ⚽\n✅ 🪜 Reto escalera · Día 3/7\n❌ 🏆 DOMINGO | PARTIDOS DE HOY - GANADORES ⚽\n❌ Hoy hay partidazo: Lazio 🆚 AS Roma 🇮🇹⭐\n✅ Bournemouth marca · 1,57\n✅ 🔥 COMBI FSV MAINZ 05 – SC FREIBURG 🔥 · 4,98\n❌ Con la alineación confirmada ✅ · 1,40\n❌ ⚡ COMBI RENNES – MONACO ⚡ · 7,83\n❌ Vamos con la combi del domingo familia 🔥\n✅ Cuota total · 1,70\n❌ 🔥 COMBI PARMA – FIORENTINA 🔥 · 4,83\n⏳ 🎯 COMBI DE TIROS · 1899 HOFFENHEIM vs BAYERN MÜNCHEN 🎯 · 5,30 · pendiente\n❌ 🎰 COMBI POR 47,73 🎰 · 47,73\n❌ 🤑 COMBI x72,89 🤑 · 72,89\n❌ 🧨 LA LOCURA DE x67,45 🧨 · 67,45\n❌ 🎰 LA MILLONARIA x291 🎰\n❌ 🤑💸 LA CENTENARIA x40,06 🤑💸 · 40,06\n✅ Doble del día, dos que vemos muy claros 🍀 · 1,59\n❌ 🤑 LA DE x47,53 🤑 · 47,53\n❌ 🧨 COMBI x182 🧨\n✅ Pick para el partido de las 21:00 ⚪\n❌ 💶 RETO: DE 1€ A 1.725€ 💶 · 1,73\n❌ 🤑 COMBI x36,06 🤑 · 36,06\n❔ Hoy hay partidazo: Crystal Palace 🆚 Manchester United 🏴󠁧󠁢󠁥󠁮󠁧󠁿⭐ · faltan datos\n❌ 💰🚀 LA CENTENARIA x57,59 💰🚀 · 57,59\n❌ 🎰 LA LOCURA DE x142 🎰\n❌ 💰🚀 LA CENTENARIA x62,05 💰🚀 · 62,05\n⏳ 🎰 LA CENTENARIA x60,64 🎰 · 60,64 · pendiente\n❌ 🚩 CÓRNERS DE MAÑANA 🚩\n❌ 🤑 LA DE x43,05 🤑 · 43,05\n❌ 🕵️ LA DE LOS TAPADOS 🕵️ · 10,46\n❌ 🤑 LA LOCURA DE x230 🤑\n❌ 🔥 COMBI ESPANYOL – CELTA VIGO 🔥 · 5,55\n\n✅ 9 acertadas · ❌ 34 falladas · ⏳ 3 sin resolver"
   },
   "2026-12-14": {
     "dia": "2026-12-14",
     "total": 39,
     "cuentas": {
-      "verde": 2,
-      "rojo": 25,
+      "verde": 4,
+      "rojo": 26,
       "pendiente": 9,
-      "sin_datos": 3,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 12
+      "sin_resolver": 9
     },
     "combis": [
       {
@@ -5814,7 +5814,7 @@
       {
         "id": "2026-12-14-loca-th-0930-x50",
         "titulo": "🧨 LA DE x27,99 🧨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 27.99
       },
       {
@@ -5874,7 +5874,7 @@
       {
         "id": "2026-12-14-combi-tres",
         "titulo": "Vamos con la combi del lunes familia 🔥",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": null
       },
       {
@@ -5934,7 +5934,7 @@
       {
         "id": "2026-12-14-pick-seguro-2",
         "titulo": "Javier Rodriguez: 1+ falta",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": 1.4
       },
       {
@@ -5987,10 +5987,10 @@
       }
     ],
     "picks": {
-      "verde": 18,
-      "rojo": 12,
+      "verde": 22,
+      "rojo": 15,
       "total": 38
     },
-    "texto": "📊 BALANCE DEL LUNES: 2 DE 27 EN VERDE 📊\n\n❌ 🎰 COMBI POR 107 🎰\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 LA DE x54,53 🧨 · 54,53\n⏳ 🤑 COMBI x428 🤑 · pendiente\n❌ 💶 RETO: DE 1€ A 398€ 💶\n❌ 💰🚀 LA CENTENARIA x43,94 💰🚀 · 43,94\n⏳ 🎰 LA DE x37,37 🎰 · 37,37 · pendiente\n❌ 🤑💸 LA LOCURA DE x667 🤑💸\n❌ 🧨 LA MILLONARIA x1.227 🧨 · 1,23\n❌ 💰🚀 LA CENTENARIA x59,39 💰🚀 · 59,39\n❔ 🧨 LA DE x27,99 🧨 · 27,99 · faltan datos\n❌ 💶 RETO: DE 1€ A 316€ 💶\n❌ 🤑💸 COMBI POR 82,90 🤑💸 · 82,90\n❌ 🤑💸 LA DE x26,88 🤑💸 · 26,88\n❌ 🤑💸 LA LOCURA DE x1.154 🤑💸 · 1,15\n✅ 🪜 Reto escalera · Día 4/7\n⏳ Gol en la 1.ª parte de Eldense–FC Andorra · 1,40 · pendiente\n❌ 🤑💸 COMBI x1.321 🤑💸 · 1,32\n❌ 💰🚀 COMBI POR 56,89 💰🚀 · 56,89\n⏳ Hull City hace más de 3,5 córners · 1,73 · pendiente\n❔ Vamos con la combi del lunes familia 🔥 · faltan datos\n❌ 🧨 LA LOCURA DE x397 🧨\n❌ 🤑 COMBI x66,20 🤑 · 66,20\n❌ 🎰 LA LOCURA DE x199 🎰\n❌ 💶 RETO: DE 1€ A 801€ 💶\n✅ Doble del día, dos que vemos muy claros 🍀 · 1,66\n❌ 🎰 COMBI POR 67,22 🎰 · 67,22\n❌ 🎰 COMBI x38,36 🎰 · 38,36\n❌ 🤑💸 COMBI x580 🤑💸\n❌ Hoy hay partidazo: Atalanta 🆚 Genoa 🇮🇹⭐\n❔ Javier Rodriguez: 1+ falta · 1,40 · faltan datos\n❌ 🤑 COMBI x1.249 🤑 · 1,25\n❌ 💶 RETO: DE 1€ A 796€ 💶\n❌ 🧨 COMBI x116 🧨\n⏳ 🤑 COMBI POR 84,23 🤑 · 84,23 · pendiente\n⏳ 🧊 LOS FAVORITOS DE MAÑANA 🧊 · pendiente\n⏳ 🧨 COMBI x23,33 🧨 · 23,33 · pendiente\n⏳ ⏰ TODO A LAS 21:00 ⏰ · 7,81 · pendiente\n⏳ 💰🚀 COMBI POR 76,70 💰🚀 · 76,70 · pendiente\n\n✅ 2 acertadas · ❌ 25 falladas · ⏳ 12 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 4 DE 30 EN VERDE 📊\n\n❌ 🎰 COMBI POR 107 🎰\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 LA DE x54,53 🧨 · 54,53\n⏳ 🤑 COMBI x428 🤑 · pendiente\n❌ 💶 RETO: DE 1€ A 398€ 💶\n❌ 💰🚀 LA CENTENARIA x43,94 💰🚀 · 43,94\n⏳ 🎰 LA DE x37,37 🎰 · 37,37 · pendiente\n❌ 🤑💸 LA LOCURA DE x667 🤑💸\n❌ 🧨 LA MILLONARIA x1.227 🧨 · 1,23\n❌ 💰🚀 LA CENTENARIA x59,39 💰🚀 · 59,39\n❌ 🧨 LA DE x27,99 🧨 · 27,99\n❌ 💶 RETO: DE 1€ A 316€ 💶\n❌ 🤑💸 COMBI POR 82,90 🤑💸 · 82,90\n❌ 🤑💸 LA DE x26,88 🤑💸 · 26,88\n❌ 🤑💸 LA LOCURA DE x1.154 🤑💸 · 1,15\n✅ 🪜 Reto escalera · Día 4/7\n⏳ Gol en la 1.ª parte de Eldense–FC Andorra · 1,40 · pendiente\n❌ 🤑💸 COMBI x1.321 🤑💸 · 1,32\n❌ 💰🚀 COMBI POR 56,89 💰🚀 · 56,89\n⏳ Hull City hace más de 3,5 córners · 1,73 · pendiente\n✅ Vamos con la combi del lunes familia 🔥\n❌ 🧨 LA LOCURA DE x397 🧨\n❌ 🤑 COMBI x66,20 🤑 · 66,20\n❌ 🎰 LA LOCURA DE x199 🎰\n❌ 💶 RETO: DE 1€ A 801€ 💶\n✅ Doble del día, dos que vemos muy claros 🍀 · 1,66\n❌ 🎰 COMBI POR 67,22 🎰 · 67,22\n❌ 🎰 COMBI x38,36 🎰 · 38,36\n❌ 🤑💸 COMBI x580 🤑💸\n❌ Hoy hay partidazo: Atalanta 🆚 Genoa 🇮🇹⭐\n✅ Javier Rodriguez: 1+ falta · 1,40\n❌ 🤑 COMBI x1.249 🤑 · 1,25\n❌ 💶 RETO: DE 1€ A 796€ 💶\n❌ 🧨 COMBI x116 🧨\n⏳ 🤑 COMBI POR 84,23 🤑 · 84,23 · pendiente\n⏳ 🧊 LOS FAVORITOS DE MAÑANA 🧊 · pendiente\n⏳ 🧨 COMBI x23,33 🧨 · 23,33 · pendiente\n⏳ ⏰ TODO A LAS 21:00 ⏰ · 7,81 · pendiente\n⏳ 💰🚀 COMBI POR 76,70 💰🚀 · 76,70 · pendiente\n\n✅ 4 acertadas · ❌ 26 falladas · ⏳ 9 sin resolver"
   }
 }
