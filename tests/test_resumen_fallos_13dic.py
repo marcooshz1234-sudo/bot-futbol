@@ -16,3 +16,9 @@ class ResumenFallos(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CortoPrimeraParte(unittest.TestCase):
+    def test_no_se_queda_en_gol(self):   # 14/12: la foto del lunes ponía «GOL» y «GOL + MÁS DE 1,5 GOLES»
+        self.assertEqual(R._corto("Gol en la 1ª parte del Atalanta–Genoa", "x"), "Gol en la 1ª parte")
+        self.assertEqual(R._corto("Más de 1,5 goles en Hull City–Tottenham", "x"), "Más de 1,5 goles")

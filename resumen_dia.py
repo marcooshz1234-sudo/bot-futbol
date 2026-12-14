@@ -274,13 +274,11 @@ APUESTA = 10   # «10 € a cada pick → +44,20 €»
 def _corto(texto, partido=None):
     """Texto de una fila: sin « en Partido» (la fila ya lo lleva debajo) y «Más de 1,5 tarjetas» → «2+ tarjetas»."""
     # 13/12: solo se quita « en Partido» si lo que sigue es un partido («Madrid marca en las dos partes» se quedaba en «Madrid marca»)
-    t = texto
-    i = texto.rfind(" en ")
-    if i > 0 and re.search(r"[–-]", texto[i:]) and "+" not in texto[i:]:
-        t = texto[:i]
+    # 14/12: «Gol en la 1.ª parte del Atalanta–Genoa» se quedaba en «Gol»: solo se quita el último « en/del/de Partido»
+    t = re.sub(r"\s+(?:en(?:\s+el)?|del|de)\s+(?!la\s|las\s)((?:(?!\s(?:en|del|de)\s)[^+])*[–-][^+]*)$", "", texto)
     t = re.sub(r"[Mm]ás de (\d+),5 (córners|tarjetas|tiros|faltas|remates)",
                lambda m: f"{int(m.group(1)) + 1}+ {m.group(2)}", t)
-    return t
+    return bonito(t)   # 14/12: tildes también en la foto (Javier Rodríguez)
 
 
 def filas_resumen(rp):
