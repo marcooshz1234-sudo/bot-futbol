@@ -1,29 +1,29 @@
 {
- "actualizado": "2026-12-14 23:50",
+ "actualizado": "2026-12-15 00:01",
  "redes": {
   "instagram": {
    "seguidores": 61,
    "hoy": 0,
    "serie": [
     59,
-    59,
     60,
     60,
     60,
+    61,
     61,
     61
    ]
   },
   "threads": {
    "seguidores": 4500,
-   "hoy": 13,
+   "hoy": 0,
    "serie": [
-    4460,
     4469,
     4477,
     4478,
     4481,
     4487,
+    4500,
     4500
    ]
   },
@@ -42,29 +42,29 @@
   },
   "telegram": {
    "seguidores": 572,
-   "hoy": 2,
+   "hoy": 0,
    "serie": [
-    572,
     569,
     567,
     566,
     570,
     570,
+    572,
     572
    ]
   }
  },
  "total": 5134,
- "total_hoy": 15,
- "likes_hoy": 1,
+ "total_hoy": 0,
+ "likes_hoy": 0,
  "proximo": {
   "hora": "09:00",
   "dia": "2026-12-15",
   "titulo": "Martes | copa del rey - ganadores"
  },
  "ayer": {
-  "aciertos": 8,
-  "total": 14
+  "aciertos": 1,
+  "total": 1
  },
  "escalera": {
   "dia": 4,
@@ -383,6 +383,12 @@
    "telegram": 570
   },
   "2026-12-14": {
+   "instagram": 61,
+   "threads": 4500,
+   "facebook": 1,
+   "telegram": 572
+  },
+  "2026-12-15": {
    "instagram": 61,
    "threads": 4500,
    "facebook": 1,
