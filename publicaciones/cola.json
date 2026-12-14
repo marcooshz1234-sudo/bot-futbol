@@ -9637,5 +9637,20 @@
       "facebook": null,
       "instagram": "18383269978246073"
     }
+  },
+  {
+    "id": "2026-12-14-escalera",
+    "fecha": "2026-12-14T12:19",
+    "texto": "🪜 Reto escalera · Día 4/7\n📈 De las que hemos estudiado bien\n\n✅ Día 3 superado: 66,80€ → 115,56€\n\n🇮🇹 Más de 2,5 goles en Juventus–Monza\n\n📈 Cuota @1,73\n💶 115,56€ → 199,92€",
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "sel": [
+      "1550231|Goals Over/Under|Over 2.5"
+    ],
+    "cuotas": [
+      1.73
+    ],
+    "nota": "14/12 12:20: no salió a las 11:00 por la regla vieja de «más de 2,5 prohibido en combis» (arreglado en bot.mercado_prohibido); sale ahora"
   }
 ]

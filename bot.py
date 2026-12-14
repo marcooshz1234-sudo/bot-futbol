@@ -223,7 +223,10 @@ def mercado_prohibido(post):
     # mercados que solo valen para él (picks.solo_para_pick); el resto de prohibidos, no
     es_copia = post.get("origen") == "tipster" or "-tip-" in pid   # las copias de canales pueden con todo (12/11)
     # 13/12: la «doble» de Telegram (dos picks buenos de < 1,40, sistema del 11/12) cuenta como pick, no como combi
-    if "-pick-" in pid and (len(post.get("sel") or []) == 1 or "-doble-" in pid) and not es_copia:
+    # 14/12: la escalera es un pick suelto de Telegram más (sistema del 11/12): «más de 2,5» vale si pasa el listón
+    # (la de Juventus–Monza se quedó sin salir a las 11:00 por esta regla vieja de combis)
+    if ("-pick-" in pid and (len(post.get("sel") or []) == 1 or "-doble-" in pid)
+            or pid.endswith("-escalera") and len(post.get("sel") or []) == 1) and not es_copia:
         from picks import excluido, solo_para_pick
         for s in post.get("sel") or []:
             partes = str(s).split("|")

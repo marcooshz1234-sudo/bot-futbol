@@ -70,3 +70,10 @@ class PatasDoble(unittest.TestCase):
         tx = ("Doble del día 🍀\n\n🇩🇪 Mainz – Friburgo · 15:30 → Gol en la 1.ª parte @1,33\n"
               "🇫🇷 Rennes – Mónaco · 17:15 → Gol en la 1.ª parte @1,28\n\n🍀 Cuota total @1,70")
         self.assertEqual(T.patas(tx), ["Gol en la 1.ª parte", "Gol en la 1.ª parte"])
+
+
+class EscaleraMas25(unittest.TestCase):
+    def test_escalera_mas_25_no_es_combi(self):   # 14/12: la escalera de Juventus–Monza no salió por la regla de combis
+        import bot
+        self.assertIsNone(bot.mercado_prohibido({"id": "2026-12-14-escalera", "sel": ["1|Goals Over/Under|Over 2.5"]}))
+        self.assertIsNotNone(bot.mercado_prohibido({"id": "2026-12-14-escalera", "sel": ["1|Goals Over/Under|Under 2.5"]}))
