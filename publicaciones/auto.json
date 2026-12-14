@@ -33461,8 +33461,8 @@
     "cuotas": [
       2.75,
       3.1,
-      2.2,
-      3.25,
+      2.1,
+      3.2,
       2.5,
       2.2,
       4.0
@@ -33477,7 +33477,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-14T15:37"
+    "cuotas_revisadas": "2026-12-14T15:42"
   },
   {
     "id": "2026-12-14-loca-th-1630-x100",
@@ -33492,7 +33492,7 @@
     ],
     "cuotas": [
       4.0,
-      1.95,
+      2.0,
       1.8,
       2.5,
       2.2
@@ -33507,7 +33507,7 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false,
-    "cuotas_revisadas": "2026-12-14T15:37"
+    "cuotas_revisadas": "2026-12-14T15:42"
   },
   {
     "id": "2026-12-14-loca-th-1700-x50",
