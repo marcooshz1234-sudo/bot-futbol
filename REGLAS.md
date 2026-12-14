@@ -25,6 +25,7 @@
 | Siguen fuera | «menos de» (Under), ambos marcan NO, resto de mercados de 1.ª parte/descanso, tarjetas, paradas |
 | Jugador | solo con el once confirmado (~70 min antes); si no es titular, entra el siguiente de otro tipo |
 | Por partido | máx 2 picks y nunca dos de la misma familia; el mismo jugador, una sola cosa |
+| **Sin etiquetas (14/12)** | nunca «pick de menor confianza» ni nada que diga que es poco probable (Marcos: «tenemos que ser un canal de confianza»): el pick de relleno va con **stake 2/10** y ya |
 | **Jugador (13/12)** | **85 %** y **como mucho 1 al día** (Marcos: «arréglalo todo»; el finde: equipos 10/10, jugadores 1/4) |
 | **Tiro dudoso (13/12)** | un pick de tiros que la fuente deja a 1 de la línea con tiros bloqueados sin dueño NO es rojo: queda pendiente y avisa al privado para mirarlo (Quansah: tiro bloqueado que API-Football no apuntó) |
 | Texto | sin la línea del historial («28 de 51…») en ningún pick (13/12: también en los del bot) |

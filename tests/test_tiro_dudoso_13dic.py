@@ -77,3 +77,9 @@ class EscaleraMas25(unittest.TestCase):
         import bot
         self.assertIsNone(bot.mercado_prohibido({"id": "2026-12-14-escalera", "sel": ["1|Goals Over/Under|Over 2.5"]}))
         self.assertIsNotNone(bot.mercado_prohibido({"id": "2026-12-14-escalera", "sel": ["1|Goals Over/Under|Under 2.5"]}))
+
+
+class BorradoNoBloquea(unittest.TestCase):
+    def test_codigo(self):   # 14/12: un post borrado no impide volver a subir el mismo pick
+        src = open("combis_dia.py", encoding="utf-8").read()
+        self.assertIn('if p["id"] in fuera:', src)

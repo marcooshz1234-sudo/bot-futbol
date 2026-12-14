@@ -82,7 +82,9 @@ class MinimoDiario(unittest.TestCase):
         self.assertEqual(SP.plan_dia("2026-12-14", posts, n_manuales=4)["2026-12-14-pick-seguro-2"][0], "no")
 
     def test_etiqueta(self):
-        self.assertTrue(SP.con_etiqueta("Pick").startswith("🟡 Pick de menor confianza"))
+        # 14/12 (Marcos: «tenemos que ser un canal de confianza»): sin etiqueta, solo stake 2/10
+        self.assertNotIn("menor confianza", SP.con_etiqueta("Pick\n🧠 Stake 3/10"))
+        self.assertIn("Stake 2/10", SP.con_etiqueta("Pick\n🧠 Stake 3/10"))
         src = open(Path(__file__).resolve().parent.parent / "publicar_telegram.py", encoding="utf-8").read()
         self.assertIn("SP.plan_dia(", src)
         self.assertIn("SP.con_etiqueta(texto)", src)

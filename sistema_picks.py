@@ -13,6 +13,7 @@ La probabilidad del bot es la `fuerza` de picks_datos (el lado más flojo de los
 con pocos partidos), que es más estricta que la media ponderada de la orden.
 """
 import json
+import re
 from datetime import datetime
 from pathlib import Path
 
@@ -266,7 +267,12 @@ def plan_dia(dia, posts, ya_sels=(), n_manuales=0):
 
 
 def con_etiqueta(texto):
-    return texto if ETIQUETA in texto else f"{ETIQUETA}\n\n{texto}"
+    """14/12 (Marcos: «¿cómo vas a poner "pick de menor confianza"? Tenemos que ser un canal de confianza; pon como
+    mucho el stake»): ya no se escribe ninguna etiqueta. El pick de relleno sale con stake 2/10 y nada más."""
+    texto = texto.replace(f"{ETIQUETA}\n\n", "").replace(ETIQUETA, "")
+    if re.search(r"Stake \d+/10", texto):
+        return re.sub(r"Stake \d+/10", "Stake 2/10", texto)
+    return texto
 
 
 # 11/12 13:24 (Marcos: «si los picks son de cuota menos de 1,40, siempre junta 2. Pero también solo si los ves

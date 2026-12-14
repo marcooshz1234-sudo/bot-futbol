@@ -1284,6 +1284,8 @@ def ya_publicadas(dia, excluir=None, red=None):
         programado = p in cola and p["id"] not in fuera and not p.get("caducada")
         if p["id"] == excluir:   # 12/11 (comprobar_post): el propio post no cuenta contra sí mismo
             continue
+        if p["id"] in fuera:   # 14/12: un post borrado o cancelado ya no está en el canal (no bloquea volver a subirlo)
+            continue
         # 19/11 (Marcos: «las que no pueden chocar son las de la misma red social»): con «red», solo los posts de esa red
         if red and red not in set(p.get("solo_en") or (["threads", "instagram"] if p.get("solo_redes") else ["telegram", "threads", "instagram"])):
             continue
