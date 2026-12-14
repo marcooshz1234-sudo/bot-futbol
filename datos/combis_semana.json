@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-14",
- "generado": "2026-12-14T20:44+01:00",
+ "generado": "2026-12-14T21:15+01:00",
  "rango": [
   "2026-12-14",
   "2026-12-17"
@@ -341,17 +341,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
     },
     {
-     "sel": "1654361|Total - Away|Over 1.5",
-     "texto": "Malaga marca 2 o más",
-     "cuota": 1.8,
-     "p": 0.702,
-     "dato": "marca 0,9 por partido y el rival encaja 4,0",
-     "nota": 0.7743455404966263,
+     "sel": "1654361|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Europa Fc–Malaga)",
+     "cuota": 1.7,
+     "p": 0.667,
+     "dato": "marcan los dos en el 100% y el 40% de sus partidos",
+     "nota": 0.667,
      "partido": "Europa Fc–Malaga",
      "hora": "2026-12-15T19:00",
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/593.png",
-     "logo_v": "https://media.api-sports.io/football/teams/535.png"
+     "logo_v": "https://media.api-sports.io/football/teams/535.png",
+     "solo_todo": true
     },
     {
      "sel": "1654363|Total - Home|Over 0.5",
@@ -406,8 +407,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/522.png"
     }
    ],
-   "cuota": 23.1,
-   "prob": 0.273
+   "cuota": 21.81,
+   "prob": 0.259
   },
   {
    "clave": "todo-2026-12-15-3",
@@ -415,6 +416,19 @@
    "expl": "Una pata de cada partido del martes 15 (opción 3 de 3)",
    "liga": "Varias",
    "patas": [
+    {
+     "sel": "1654361|Total - Home|Over 0.5",
+     "texto": "Europa Fc marca",
+     "cuota": 1.44,
+     "p": 0.972,
+     "dato": "marca 4,0 por partido y el rival encaja 1,8",
+     "nota": 1.16068003075149,
+     "partido": "Europa Fc–Malaga",
+     "hora": "2026-12-15T19:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/593.png",
+     "logo_v": "https://media.api-sports.io/football/teams/535.png"
+    },
     {
      "sel": "1654362|Total - Home|Over 0.5",
      "texto": "Zamora marca",
@@ -427,20 +441,6 @@
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/9418.png",
      "logo_v": "https://media.api-sports.io/football/teams/543.png"
-    },
-    {
-     "sel": "1654361|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Europa Fc–Malaga)",
-     "cuota": 1.7,
-     "p": 0.667,
-     "dato": "marcan los dos en el 100% y el 40% de sus partidos",
-     "nota": 0.667,
-     "partido": "Europa Fc–Malaga",
-     "hora": "2026-12-15T19:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/593.png",
-     "logo_v": "https://media.api-sports.io/football/teams/535.png",
-     "solo_todo": true
     },
     {
      "sel": "1654363|Total - Home|Over 0.5",
@@ -495,8 +495,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
     }
    ],
-   "cuota": 18.33,
-   "prob": 0.223
+   "cuota": 15.52,
+   "prob": 0.326
   },
   {
    "clave": "todo-2026-12-17",
