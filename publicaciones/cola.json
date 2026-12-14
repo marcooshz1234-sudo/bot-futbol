@@ -9873,5 +9873,19 @@
     "cuota_total": 4.43,
     "cuota_calculada": true,
     "alineacion_ok": true
+  },
+  {
+    "id": "2026-12-14-verde-auto-2026-12-14-pick-seguro-3-r",
+    "fecha": "2026-12-14T21:01",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Gol en la 1.ª parte de Eldense–FC Andorra\n\n📈 Cuota @1,40",
+    "foto": "publicaciones/media/2026-12-14-verde-auto-2026-12-14-pick-seguro-3-r.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-14-pick-seguro-3-r",
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
