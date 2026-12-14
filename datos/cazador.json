@@ -85,9 +85,21 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [],
+ "top": [
+  {
+   "local": "Espanyol",
+   "visitante": "Celta Vigo",
+   "inicio": "2026-12-14T21:00",
+   "texto": "Ambos marcan en Espanyol–Celta Vigo",
+   "cuota": 1.91,
+   "justa": 1.93,
+   "ev": -0.009,
+   "fuente": "las otras casas",
+   "edad_h": 0.0
+  }
+ ],
  "ultima": {
-  "hora": "2026-12-14T08:57",
+  "hora": "2026-12-14T09:17",
   "revisadas": 0,
   "mejor": null
  },
