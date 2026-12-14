@@ -1,10 +1,10 @@
 # Oţelul – Petrolul Ploiesti
 **Liga I** · Regular Season - 19 · 14/12/2026 18:30 (hora España) · Stadionul Otelul
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
 
 ## Cuotas Bet365
-_Actualizadas: 13/12 20:58_
+_Actualizadas: 14/12 02:59_
 
 - **1X2:** 1 **2.05**  ·  X **3.30**  ·  2 **3.25**
 - **Doble oportunidad:** 1X **1.30**  ·  12 **1.30**  ·  X2 **1.67**
@@ -31,7 +31,7 @@ _Actualizadas: 13/12 20:58_
     - 2,5: más **8.00** · menos **1.08**
 - **Córners más/menos:**
     - 9: más **1.90** · menos **1.90**
-    - 9,5: más **2.10** · menos **1.67**
+    - 9,5: más **1.95** · menos **1.85**
 - **Córners 1X2:** 1 **1.80**  ·  X **8.00**  ·  2 **2.38**
 - **1X2 descanso:** 1 **2.75**  ·  X **2.20**  ·  2 **3.75**
 - **Goals Over/Under - Second Half:**
@@ -48,9 +48,10 @@ _Actualizadas: 13/12 20:58_
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **9.50**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.40**
 - **Home Corners Over/Under:**
     - 4,5: más **1.80** · menos **1.91**
+    - 5,5: más **2.20** · menos **1.62**
 - **Away Corners Over/Under:**
     - 4,5: más **2.20** · menos **1.62**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.20**  ·  Menos de 4 **2.38**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.00**  ·  Menos de 4 **2.60**  ·  Más de 4.5 **2.05**  ·  Menos de 4.5 **1.75**
 
 ## Estadísticas de equipo
 | | Oţelul (total) | Oţelul en casa | Petrolul Ploiesti (total) | Petrolul Ploiesti fuera |

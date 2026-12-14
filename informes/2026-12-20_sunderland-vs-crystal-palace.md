@@ -1,7 +1,7 @@
 # Sunderland – Crystal Palace
 **Premier League** · Regular Season - 16 · 20/12/2026 15:00 (hora España) · Stadium of Light
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 21:01_
@@ -50,53 +50,53 @@ _Actualizadas: 13/12 21:01_
 ## Estadísticas de equipo
 | | Sunderland (total) | Sunderland en casa | Crystal Palace (total) | Crystal Palace fuera |
 |---|---|---|---|---|
-| Partidos analizados | 23 | 12 | 22 | 12 |
-| Forma (últimos 5) | EDVDD | EDEVD | EEDDV | EEDDD |
-| Balance | 7V 6E 10D | 5V 3E 4D | 6V 5E 11D | 2V 4E 6D |
-| Goles a favor / partido | 0,91 | 0,83 | 1,59 | 1,33 |
-| Goles en contra / partido | 1,43 | 1,08 | 2,00 | 2,17 |
-| Goles a favor 1ª parte | 0,48 | 0,42 | 0,68 | 0,67 |
+| Partidos analizados | 23 | 12 | 23 | 12 |
+| Forma (últimos 5) | EDVDD | EDEVD | VEEDD | EEDDD |
+| Balance | 7V 6E 10D | 5V 3E 4D | 7V 5E 11D | 2V 4E 6D |
+| Goles a favor / partido | 0,91 | 0,83 | 1,61 | 1,33 |
+| Goles en contra / partido | 1,43 | 1,08 | 1,96 | 2,17 |
+| Goles a favor 1ª parte | 0,48 | 0,42 | 0,70 | 0,67 |
 | Goles a favor 2ª parte | 0,43 | 0,42 | 0,91 | 0,67 |
-| Goles en contra 1ª parte | 0,74 | 0,42 | 0,95 | 1,17 |
-| Goles en contra 2ª parte | 0,70 | 0,67 | 1,05 | 1,00 |
+| Goles en contra 1ª parte | 0,74 | 0,42 | 0,91 | 1,17 |
+| Goles en contra 2ª parte | 0,70 | 0,67 | 1,04 | 1,00 |
 | Más de 1,5 goles | 70% | 58% | 91% | 83% |
-| Más de 2,5 goles | 35% | 17% | 73% | 67% |
-| Más de 3,5 goles | 17% | 17% | 59% | 58% |
-| Ambos marcan | 43% | 25% | 64% | 58% |
-| Portería a cero | 30% | 42% | 18% | 17% |
-| Se queda sin marcar | 35% | 42% | 23% | 33% |
-| xG a favor | 1,60 | 1,84 | 1,37 | 1,08 |
-| xG en contra | 1,74 | 1,53 | 1,94 | 1,89 |
+| Más de 2,5 goles | 35% | 17% | 74% | 67% |
+| Más de 3,5 goles | 17% | 17% | 57% | 58% |
+| Ambos marcan | 43% | 25% | 65% | 58% |
+| Portería a cero | 30% | 42% | 17% | 17% |
+| Se queda sin marcar | 35% | 42% | 22% | 33% |
+| xG a favor | 1,60 | 1,84 | 1,40 | 1,08 |
+| xG en contra | 1,74 | 1,53 | 1,99 | 1,89 |
 | Tiros / partido | 12,7 | 12,8 | 10,5 | 8,4 |
 | Tiros a puerta / partido | 4,0 | 3,8 | 3,9 | 3,2 |
-| Tiros recibidos | 13,6 | 11,2 | 16,5 | 16,8 |
-| Tiros a puerta recibidos | 4,3 | 3,8 | 5,7 | 5,6 |
+| Tiros recibidos | 13,6 | 11,2 | 16,9 | 16,8 |
+| Tiros a puerta recibidos | 4,3 | 3,8 | 5,8 | 5,6 |
 | Posesión media % | 45 | 44 | 45 | 41 |
-| Córners a favor | 4,3 | 4,7 | 3,0 | 2,0 |
-| Córners en contra | 5,0 | 4,5 | 6,5 | 7,3 |
-| Córners a favor 1ª parte | 1,9 | 1,9 | 1,4 | 0,8 |
+| Córners a favor | 4,3 | 4,7 | 2,9 | 2,0 |
+| Córners en contra | 5,0 | 4,5 | 6,7 | 7,3 |
+| Córners a favor 1ª parte | 1,9 | 1,9 | 1,3 | 0,8 |
 | Córners a favor 2ª parte | 2,4 | 2,8 | 1,6 | 1,2 |
 | Córners totales del partido | 9,3 | 9,2 | 9,6 | 9,3 |
-| Córners totales 1ª parte | 4,3 | 4,0 | 3,8 | 3,5 |
-| Córners totales 2ª parte | 5,0 | 5,2 | 5,8 | 5,8 |
-| Más de 8,5 córners | 48% | 42% | 64% | 50% |
-| Más de 9,5 córners | 35% | 33% | 50% | 42% |
-| Más de 10,5 córners | 35% | 33% | 36% | 33% |
+| Córners totales 1ª parte | 4,3 | 4,0 | 3,7 | 3,5 |
+| Córners totales 2ª parte | 5,0 | 5,2 | 5,9 | 5,8 |
+| Más de 8,5 córners | 48% | 42% | 65% | 50% |
+| Más de 9,5 córners | 35% | 33% | 52% | 42% |
+| Más de 10,5 córners | 35% | 33% | 35% | 33% |
 | Faltas cometidas | 12,1 | 11,6 | 10,8 | 11,5 |
 | Faltas recibidas | 13,3 | 14,0 | 10,1 | 8,6 |
 | Amarillas propias | 1,9 | 2,1 | 1,9 | 2,0 |
 | Amarillas del rival | 1,8 | 2,3 | 1,8 | 1,1 |
-| Rojas / partido | 0,17 | 0,17 | 0,14 | 0,08 |
+| Rojas / partido | 0,17 | 0,17 | 0,13 | 0,08 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Sunderland | Recibe Sunderland | Tarjetas Sunderland | Goles Crystal Palace | Recibe Crystal Palace | Tarjetas Crystal Palace |
 |---|---|---|---|---|---|---|
-| 1-15' | 3 | 4 | 3 | 4 | 8 | 1 |
+| 1-15' | 3 | 4 | 3 | 4 | 8 | 2 |
 | 16-30' | 2 | 4 | 6 | 2 | 5 | 4 |
-| 31-45' | 6 | 9 | 10 | 9 | 8 | 8 |
-| 46-60' | 2 | 8 | 5 | 8 | 8 | 8 |
+| 31-45' | 6 | 9 | 10 | 10 | 8 | 8 |
+| 46-60' | 2 | 8 | 5 | 9 | 8 | 8 |
 | 61-75' | 6 | 2 | 9 | 4 | 3 | 11 |
-| 76-90' | 2 | 6 | 17 | 8 | 12 | 12 |
+| 76-90' | 2 | 6 | 17 | 8 | 13 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -149,33 +149,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Crystal Palace
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Premier League | Crystal Palace 2-1 Manchester United | casa | 0-10 | 9 (4) - 25 (8) | 2-1 |
 | 2026-12-10 | Europa League | Jagiellonia 2-2 Crystal Palace | fuera | 2-3 | 9 (3) - 9 (2) | 1-1 |
 | 2026-12-05 | Premier League | Aston Villa 3-3 Crystal Palace | fuera | 0-12 | 5 (4) - 22 (7) | 5-1 |
 | 2026-12-02 | Premier League | Chelsea 2-1 Crystal Palace | fuera | 1-12 | 9 (2) - 24 (10) | 4-1 |
 | 2026-11-29 | Premier League | Crystal Palace 2-3 Hull City | casa | 5-5 | 9 (4) - 11 (5) | 1-4 |
 | 2026-11-26 | Europa League | Crystal Palace 2-1 Real Sociedad | casa | 2-7 | 16 (4) - 19 (7) | 2-3 |
-| 2026-11-21 | Premier League | Coventry 3-2 Crystal Palace | fuera | 6-4 | 14 (5) - 11 (7) | 2-1 |
 
 ## Jugadores de Crystal Palace
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| C. Richards | D | 21 | 1816 | 1 | 0 | 10 | 0,5 | 4 | 0,2 | 13 | 2 | 0,1 | 3 | 0 |
-| D. Kamada | M | 22 | 1671 | 4 | 3 | 17 | 0,8 | 9 | 0,4 | 8 | 25 | 1,1 | 2 | 0 |
-| A. Wharton | M | 21 | 1664 | 1 | 3 | 10 | 0,5 | 4 | 0,2 | 17 | 23 | 1,1 | 3 | 1 |
+| C. Richards | D | 22 | 1906 | 1 | 0 | 10 | 0,5 | 4 | 0,2 | 13 | 2 | 0,1 | 3 | 0 |
+| D. Kamada | M | 23 | 1761 | 4 | 3 | 17 | 0,7 | 9 | 0,4 | 9 | 29 | 1,3 | 3 | 0 |
+| A. Wharton | M | 22 | 1754 | 1 | 3 | 10 | 0,5 | 4 | 0,2 | 18 | 24 | 1,1 | 3 | 1 |
+| Yeremy Pino | M | 21 | 1506 | 6 | 2 | 35 | 1,7 | 16 | 0,8 | 23 | 27 | 1,3 | 11 | 0 |
 | T. Mitchell | M | 19 | 1500 | 2 | 0 | 8 | 0,4 | 3 | 0,2 | 13 | 10 | 0,5 | 0 | 0 |
-| Yeremy Pino | M | 20 | 1420 | 6 | 2 | 33 | 1,6 | 15 | 0,8 | 23 | 26 | 1,3 | 10 | 0 |
-| J. Canvot | D | 16 | 1282 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 14 | 7 | 0,4 | 3 | 0 |
-| A. Disasi | D | 15 | 1203 | 0 | 1 | 5 | 0,3 | 0 | 0,0 | 13 | 3 | 0,2 | 1 | 1 |
-| A. Khalaili | M | 20 | 1201 | 1 | 1 | 11 | 0,6 | 2 | 0,1 | 16 | 4 | 0,2 | 4 | 0 |
-| D. Henderson | G | 13 | 1170 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,2 | 0 | 0 |
+| J. Canvot | D | 17 | 1372 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 15 | 7 | 0,4 | 3 | 0 |
+| A. Disasi | D | 16 | 1293 | 0 | 1 | 5 | 0,3 | 0 | 0,0 | 13 | 4 | 0,2 | 1 | 1 |
+| D. Henderson | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 3 | 0,2 | 0 | 0 |
+| A. Khalaili | D | 21 | 1219 | 1 | 1 | 11 | 0,5 | 2 | 0,1 | 18 | 4 | 0,2 | 4 | 0 |
 | Q. Timber | M | 16 | 1029 | 0 | 3 | 11 | 0,7 | 3 | 0,2 | 13 | 25 | 1,6 | 1 | 0 |
 | J. Strand Larsen | F | 18 | 1020 | 7 | 3 | 31 | 1,7 | 14 | 0,8 | 15 | 16 | 0,9 | 1 | 0 |
 | W. Benítez | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| D. McNeil | M | 19 | 800 | 1 | 1 | 14 | 0,7 | 4 | 0,2 | 9 | 8 | 0,4 | 0 | 0 |
-| Óscar Mingueza | D | 12 | 656 | 0 | 2 | 1 | 0,1 | 0 | 0,0 | 13 | 8 | 0,7 | 1 | 0 |
+| D. McNeil | F | 20 | 804 | 1 | 1 | 14 | 0,7 | 4 | 0,2 | 9 | 8 | 0,4 | 0 | 0 |
+| Óscar Mingueza | M | 13 | 728 | 0 | 2 | 2 | 0,2 | 0 | 0,0 | 14 | 8 | 0,6 | 1 | 0 |
+| J. Mateta | F | 11 | 660 | 7 | 1 | 23 | 2,1 | 14 | 1,3 | 7 | 8 | 0,7 | 0 | 1 |
 | E. Nketiah | M | 18 | 624 | 4 | 1 | 13 | 0,7 | 7 | 0,4 | 14 | 4 | 0,2 | 1 | 0 |
 | H. Ahanor | D | 8 | 596 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 10 | 1,2 | 1 | 0 |
-| J. Mateta | F | 10 | 570 | 5 | 1 | 18 | 1,8 | 11 | 1,1 | 6 | 7 | 0,7 | 0 | 1 |
-| J. Lerma | M | 12 | 519 | 1 | 0 | 7 | 0,6 | 3 | 0,2 | 10 | 5 | 0,4 | 4 | 0 |
-| D. Osorio | M | 14 | 403 | 0 | 1 | 8 | 0,6 | 3 | 0,2 | 10 | 10 | 0,7 | 1 | 0 |
-| W. Hughes | M | 9 | 394 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 5 | 5 | 0,6 | 0 | 0 |
+| J. Lerma | M | 13 | 532 | 1 | 0 | 7 | 0,5 | 3 | 0,2 | 10 | 5 | 0,4 | 4 | 0 |
+| D. Osorio | M | 15 | 480 | 0 | 3 | 8 | 0,5 | 3 | 0,2 | 11 | 12 | 0,8 | 1 | 0 |
+| B. Chilwell | M | 8 | 467 | 1 | 1 | 3 | 0,4 | 1 | 0,1 | 5 | 6 | 0,8 | 2 | 0 |

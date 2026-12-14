@@ -1,10 +1,60 @@
 # Køge W – SL Benfica W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Capelli Sport Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 02:59_
+
+- **1X2:** 1 **2.35**  ·  X **3.75**  ·  2 **2.50**
+- **Doble oportunidad:** 1X **1.50**  ·  12 **1.25**  ·  X2 **1.57**
+- **Ambos marcan:** Sí **1.33**  ·  No **3.25**
+- **Goles más/menos:**
+    - 1,5: más **1.10** · menos **6.50**
+    - 2,5: más **1.36** · menos **3.00**
+    - 3,5: más **1.83** · menos **1.83**
+    - 4,5: más **3.00** · menos **1.36**
+    - 5,5: más **4.50** · menos **1.17**
+    - 6,5: más **8.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.17** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **7.50** · menos **1.07**
+- **Goles del local:**
+    - 0,5: más **1.14** · menos **5.00**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **6.50** · menos **1.10**
+- **Goles del visitante:**
+    - 0,5: más **1.14** · menos **5.00**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **6.50** · menos **1.10**
+- **Córners más/menos:**
+    - 9,5: más **1.85** · menos **1.95**
+- **Córners 1X2:** 1 **2.50**  ·  X **8.00**  ·  2 **1.67**
+- **1X2 descanso:** 1 **2.62**  ·  X **2.62**  ·  2 **2.75**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.57** · menos **2.25**
+    - 2,5: más **2.62** · menos **1.44**
+    - 3,5: más **5.50** · menos **1.14**
+    - 4,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **2.75**  ·  No **1.40**
+- **Both Teams To Score - Second Half:** Sí **2.25**  ·  No **1.57**
+- **To Win Either Half:** 1 **1.62**  ·  2 **1.67**
+- **To Score In Both Halves By Teams:** 1 **2.50**  ·  2 **2.62**
+- **Win Both Halves:** 1 **7.00**  ·  2 **8.00**
+- **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **3.75**  ·  Home/No **6.50**  ·  Draw/No **26.00**  ·  Away/No **7.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.53**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **4.33**
+- **Home Corners Over/Under:**
+    - 4,5: más **2.10** · menos **1.67**
+- **Away Corners Over/Under:**
+    - 5,5: más **2.10** · menos **1.67**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.95**  ·  Menos de 4 **2.62**  ·  Más de 4.5 **2.00**  ·  Menos de 4.5 **1.80**
+- **Anytime Goal Scorer:** Anna Csiki **6.00**  ·  Kyra Carusa **2.50**  ·  Mille Gejl **3.10**  ·  Nadia Nadim **2.75**  ·  Tinkara Testen **8.50**  ·  Marit Bratberg Lund **5.00**  ·  Rikke Marie Madsen **2.75**  ·  Caroline Moller **3.00**  ·  Catherine Paulson **4.50**  ·  Chandra Davidson **2.50**  ·  Carolina Tristao **5.00**  ·  Clara Oliveira **4.00**  ·  Nicole Raysala **2.75**  ·  Paula Encinas **4.50**  ·  Froya Dorsin **2.50**  ·  Neide Guedes **4.00**  ·  Shao Ziqin **2.30**  ·  Ines Meninas **8.50**  ·  Diana Costa **2.50**  ·  Andrea Termansen **10.00**  ·  Augusta Callesen **8.50**  ·  Emelia Oskarsdottir **3.10**  ·  Emma Flick **10.00**  ·  Julia Gutowska **3.10**  ·  Laura Munk Hermann **5.50**  ·  Macy Schultz **10.00**  ·  Mai Wendicke **2.75**  ·  Maria Uhre **10.00**  ·  Mwanalima Jereko **3.10**  ·  Samantha Williams **2.75**  ·  Sarah Thygesen **2.60**  ·  Simone Boye **5.00**  ·  Sydney Jones **10.00**  ·  Yukina Sakabe **10.00**  ·  Zuzanna Witek **3.75**  ·  Flourish Sabastine **3.00**  ·  Janet Akekoromowei **3.40**  ·  Blessing Demehin **10.00**  ·  Ariana Schafer **6.00**  ·  Matilde Matos **6.00**  ·  Madalena Loucao **6.00**  ·  Mercy Chipasula **1.95**  ·  Wilma Boeck **3.75**  ·  Aemu Oyama **5.00**  ·  Ana Borges **6.00**  ·  Andreia Norton **5.50**  ·  Catarina Amado **7.50**  ·  Diana Gomes **8.50**  ·  Lucia Alves **3.40**
+- **Player to Score or Assist:** Anna Csiki **3.40**  ·  Kyra Carusa **1.83**  ·  Mille Gejl **2.20**  ·  Nadia Nadim **2.00**  ·  Tinkara Testen **5.00**  ·  Marit Bratberg Lund **3.20**  ·  Rikke Marie Madsen **1.95**  ·  Caroline Moller **2.05**  ·  Catherine Paulson **2.50**  ·  Chandra Davidson **1.91**  ·  Carolina Tristao **3.20**  ·  Clara Oliveira **2.50**  ·  Nicole Raysala **1.91**  ·  Paula Encinas **2.88**  ·  Froya Dorsin **1.83**  ·  Neide Guedes **2.60**  ·  Shao Ziqin **1.80**  ·  Ines Meninas **5.00**  ·  Diana Costa **1.83**  ·  Andrea Termansen **5.00**  ·  Augusta Callesen **3.75**  ·  Emelia Oskarsdottir **2.00**  ·  Emma Flick **3.40**  ·  Julia Gutowska **2.10**  ·  Laura Munk Hermann **2.75**  ·  Macy Schultz **3.40**  ·  Mai Wendicke **1.91**  ·  Maria Uhre **5.50**  ·  Mwanalima Jereko **2.20**  ·  Samantha Williams **1.91**  ·  Sarah Thygesen **1.91**  ·  Simone Boye **3.60**  ·  Sydney Jones **4.33**  ·  Yukina Sakabe **5.50**  ·  Zuzanna Witek **2.25**  ·  Flourish Sabastine **2.00**  ·  Blessing Demehin **6.00**  ·  Ariana Schafer **3.75**  ·  Matilde Matos **3.75**  ·  Madalena Loucao **3.75**  ·  Mercy Chipasula **1.57**  ·  Wilma Boeck **2.20**  ·  Aemu Oyama **2.60**  ·  Andreia Norton **2.88**  ·  Catarina Amado **3.75**  ·  Diana Gomes **5.50**  ·  Lucia Alves **2.20**
 
 ## Estadísticas de equipo
 | | Køge W (total) | Køge W en casa | SL Benfica W (total) | SL Benfica W fuera |

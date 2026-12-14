@@ -1,7 +1,7 @@
 # GO Ahead Eagles – Ajax
 **Eredivisie** · Regular Season - 17 · 20/12/2026 16:45 (hora España) · De Adelaarshorst
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 21:01_
@@ -54,38 +54,38 @@ _Actualizadas: 13/12 21:01_
 ## Estadísticas de equipo
 | | GO Ahead Eagles (total) | GO Ahead Eagles en casa | Ajax (total) | Ajax fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 27 | 13 |
-| Forma (últimos 5) | DVVDD | VVDVE | DVVEV | DEEVV |
-| Balance | 7V 5E 6D | 5V 2E 1D | 18V 6E 3D | 8V 3E 2D |
-| Goles a favor / partido | 1,94 | 2,50 | 2,96 | 2,92 |
-| Goles en contra / partido | 2,06 | 1,38 | 1,22 | 1,31 |
-| Goles a favor 1ª parte | 0,67 | 0,75 | 1,37 | 1,00 |
-| Goles a favor 2ª parte | 1,28 | 1,75 | 1,59 | 1,92 |
-| Goles en contra 1ª parte | 0,72 | 0,38 | 0,59 | 0,54 |
-| Goles en contra 2ª parte | 1,33 | 1,00 | 0,63 | 0,77 |
+| Partidos analizados | 18 | 8 | 28 | 13 |
+| Forma (últimos 5) | DVVDD | VVDVE | VDVVE | DEEVV |
+| Balance | 7V 5E 6D | 5V 2E 1D | 19V 6E 3D | 8V 3E 2D |
+| Goles a favor / partido | 1,94 | 2,50 | 2,93 | 2,92 |
+| Goles en contra / partido | 2,06 | 1,38 | 1,21 | 1,31 |
+| Goles a favor 1ª parte | 0,67 | 0,75 | 1,36 | 1,00 |
+| Goles a favor 2ª parte | 1,28 | 1,75 | 1,57 | 1,92 |
+| Goles en contra 1ª parte | 0,72 | 0,38 | 0,57 | 0,54 |
+| Goles en contra 2ª parte | 1,33 | 1,00 | 0,64 | 0,77 |
 | Más de 1,5 goles | 89% | 88% | 96% | 100% |
-| Más de 2,5 goles | 78% | 75% | 78% | 77% |
-| Más de 3,5 goles | 67% | 62% | 67% | 62% |
-| Ambos marcan | 61% | 75% | 70% | 77% |
-| Portería a cero | 17% | 12% | 26% | 15% |
+| Más de 2,5 goles | 78% | 75% | 79% | 77% |
+| Más de 3,5 goles | 67% | 62% | 64% | 62% |
+| Ambos marcan | 61% | 75% | 71% | 77% |
+| Portería a cero | 17% | 12% | 25% | 15% |
 | Se queda sin marcar | 22% | 12% | 4% | 8% |
-| xG a favor | 1,47 | 1,44 | 2,04 | 1,97 |
-| xG en contra | 1,67 | 1,28 | 1,33 | 1,57 |
-| Tiros / partido | 14,8 | 17,0 | 20,7 | 17,2 |
+| xG a favor | 1,47 | 1,44 | 2,06 | 1,97 |
+| xG en contra | 1,67 | 1,28 | 1,32 | 1,57 |
+| Tiros / partido | 14,8 | 17,0 | 20,8 | 17,2 |
 | Tiros a puerta / partido | 5,8 | 6,6 | 7,9 | 7,0 |
-| Tiros recibidos | 15,9 | 12,5 | 10,9 | 12,5 |
-| Tiros a puerta recibidos | 4,8 | 3,2 | 4,0 | 4,6 |
+| Tiros recibidos | 15,9 | 12,5 | 11,1 | 12,5 |
+| Tiros a puerta recibidos | 4,8 | 3,2 | 4,1 | 4,6 |
 | Posesión media % | 53 | 58 | 62 | 59 |
-| Córners a favor | 5,9 | 7,2 | 6,9 | 6,1 |
+| Córners a favor | 5,9 | 7,2 | 6,8 | 6,1 |
 | Córners en contra | 4,6 | 3,0 | 3,6 | 4,2 |
 | Córners a favor 1ª parte | 2,1 | 3,1 | 3,7 | 3,9 |
-| Córners a favor 2ª parte | 3,8 | 4,1 | 3,2 | 2,2 |
-| Córners totales del partido | 10,5 | 10,2 | 10,5 | 10,3 |
-| Córners totales 1ª parte | 3,8 | 4,2 | 5,1 | 5,7 |
+| Córners a favor 2ª parte | 3,8 | 4,1 | 3,1 | 2,2 |
+| Córners totales del partido | 10,5 | 10,2 | 10,4 | 10,3 |
+| Córners totales 1ª parte | 3,8 | 4,2 | 5,0 | 5,7 |
 | Córners totales 2ª parte | 6,8 | 6,0 | 5,4 | 4,6 |
-| Más de 8,5 córners | 71% | 62% | 81% | 85% |
-| Más de 9,5 córners | 59% | 50% | 59% | 62% |
-| Más de 10,5 córners | 59% | 50% | 52% | 54% |
+| Más de 8,5 córners | 71% | 62% | 79% | 85% |
+| Más de 9,5 córners | 59% | 50% | 57% | 62% |
+| Más de 10,5 córners | 59% | 50% | 50% | 54% |
 | Faltas cometidas | 8,0 | 8,9 | 9,8 | 11,4 |
 | Faltas recibidas | 9,8 | 11,5 | 11,0 | 11,4 |
 | Amarillas propias | 1,0 | 1,2 | 1,6 | 2,1 |
@@ -95,12 +95,12 @@ _Actualizadas: 13/12 21:01_
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles GO Ahead Eagles | Recibe GO Ahead Eagles | Tarjetas GO Ahead Eagles | Goles Ajax | Recibe Ajax | Tarjetas Ajax |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 5 | 0 | 12 | 2 | 2 |
+| 1-15' | 2 | 5 | 0 | 13 | 2 | 2 |
 | 16-30' | 4 | 2 | 1 | 7 | 6 | 5 |
-| 31-45' | 6 | 6 | 3 | 18 | 8 | 7 |
-| 46-60' | 5 | 6 | 3 | 15 | 5 | 3 |
-| 61-75' | 12 | 6 | 2 | 15 | 3 | 10 |
-| 76-90' | 6 | 12 | 8 | 13 | 10 | 16 |
+| 31-45' | 6 | 6 | 3 | 18 | 8 | 8 |
+| 46-60' | 5 | 6 | 3 | 15 | 6 | 3 |
+| 61-75' | 12 | 6 | 2 | 15 | 3 | 11 |
+| 76-90' | 6 | 12 | 8 | 14 | 10 | 17 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -152,32 +152,32 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Ajax
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Eredivisie | Ajax 2-1 Cambuur | casa | 3-4 | 21 (6) - 17 (7) | 2-1 |
 | 2026-12-10 | Conference League | St. Truiden 2-0 Ajax | fuera | 2-1 | 15 (4) - 15 (6) | 3-3 |
 | 2026-12-06 | Eredivisie | Ajax 4-0 Utrecht | casa | 11-3 | 26 (12) - 6 (3) | 1-0 |
 | 2026-12-03 | KNVB Beker | Ajax 5-2 Den Bosch | casa | 12-1 | 28 (11) - 9 (4) | 0-2 |
 | 2026-11-29 | Eredivisie | Feyenoord 1-1 Ajax | fuera | 2-8 | 10 (5) - 16 (4) | 1-0 |
 | 2026-11-26 | Conference League | Ajax 4-0 FC Thun | casa | 6-5 | 21 (9) - 11 (4) | 1-2 |
-| 2026-11-22 | Eredivisie | Ajax 3-0 ADO Den Haag | casa | 8-3 | 21 (10) - 4 (1) | 1-0 |
 
 ## Jugadores de Ajax
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Y. Baas | D | 22 | 1745 | 2 | 2 | 12 | 0,5 | 3 | 0,1 | 11 | 18 | 0,8 | 3 | 0 |
-| A. Bouwman | D | 20 | 1650 | 1 | 0 | 10 | 0,5 | 5 | 0,2 | 12 | 9 | 0,5 | 3 | 0 |
-| D. Klaassen | M | 25 | 1581 | 12 | 2 | 34 | 1,4 | 18 | 0,7 | 18 | 9 | 0,4 | 3 | 0 |
+| Y. Baas | D | 23 | 1835 | 2 | 2 | 13 | 0,6 | 3 | 0,1 | 12 | 18 | 0,8 | 4 | 0 |
+| A. Bouwman | D | 21 | 1740 | 1 | 0 | 10 | 0,5 | 5 | 0,2 | 12 | 9 | 0,4 | 3 | 0 |
+| D. Klaassen | M | 26 | 1669 | 12 | 2 | 35 | 1,3 | 18 | 0,7 | 20 | 9 | 0,3 | 3 | 0 |
+| O. Gloukh | F | 25 | 1541 | 6 | 11 | 42 | 1,7 | 25 | 1,0 | 5 | 20 | 0,8 | 3 | 0 |
+| J. Brandt | M | 24 | 1534 | 11 | 3 | 36 | 1,5 | 21 | 0,9 | 8 | 5 | 0,2 | 1 | 0 |
 | M. ter Stegen | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 1 | 0 |
-| J. Brandt | M | 23 | 1478 | 10 | 3 | 35 | 1,5 | 20 | 0,9 | 7 | 5 | 0,2 | 1 | 0 |
-| O. Gloukh | M | 24 | 1477 | 6 | 10 | 41 | 1,7 | 25 | 1,0 | 5 | 20 | 0,8 | 3 | 0 |
-| Lucas Rosa | D | 18 | 1424 | 0 | 3 | 7 | 0,4 | 2 | 0,1 | 24 | 19 | 1,1 | 5 | 0 |
+| Lucas Rosa | D | 19 | 1514 | 0 | 3 | 8 | 0,4 | 3 | 0,2 | 24 | 20 | 1,1 | 5 | 0 |
 | J. Mokio | M | 22 | 1418 | 4 | 2 | 30 | 1,4 | 11 | 0,5 | 27 | 8 | 0,4 | 4 | 0 |
-| T. Arokodare | F | 22 | 1312 | 17 | 4 | 70 | 3,2 | 33 | 1,5 | 21 | 19 | 0,9 | 1 | 0 |
+| T. Arokodare | F | 23 | 1402 | 17 | 4 | 76 | 3,3 | 36 | 1,6 | 21 | 21 | 0,9 | 1 | 0 |
 | O. Wijndal | D | 17 | 1214 | 2 | 2 | 9 | 0,5 | 5 | 0,3 | 15 | 11 | 0,6 | 1 | 0 |
-| S. Amrabat | M | 16 | 1053 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 16 | 15 | 0,9 | 1 | 0 |
-| A. Ouazane | M | 24 | 1029 | 3 | 6 | 43 | 1,8 | 19 | 0,8 | 11 | 28 | 1,2 | 5 | 0 |
+| S. Amrabat | M | 17 | 1143 | 0 | 0 | 3 | 0,2 | 1 | 0,1 | 19 | 17 | 1,0 | 1 | 0 |
+| A. Ouazane | M | 25 | 1055 | 3 | 6 | 44 | 1,8 | 19 | 0,8 | 11 | 33 | 1,3 | 5 | 0 |
 | S. Berghuis | F | 17 | 1012 | 4 | 7 | 36 | 2,1 | 20 | 1,2 | 7 | 10 | 0,6 | 1 | 0 |
-| M. Paes | G | 10 | 907 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| M. Paes | G | 11 | 997 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
+| A. Gaaei | D | 12 | 935 | 2 | 1 | 16 | 1,3 | 4 | 0,3 | 16 | 5 | 0,4 | 4 | 0 |
 | T. Kehrer | D | 11 | 901 | 1 | 2 | 6 | 0,5 | 4 | 0,4 | 6 | 13 | 1,2 | 1 | 0 |
-| A. Gaaei | D | 11 | 845 | 2 | 1 | 16 | 1,5 | 4 | 0,4 | 16 | 5 | 0,5 | 4 | 0 |
 | D. Janse | D | 13 | 806 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 10 | 17 | 1,3 | 1 | 0 |
 | Caio Henrique | D | 12 | 729 | 0 | 2 | 2 | 0,2 | 0 | 0,0 | 7 | 4 | 0,3 | 1 | 0 |
 | Marcos Leonardo | F | 19 | 697 | 4 | 1 | 25 | 1,3 | 11 | 0,6 | 7 | 14 | 0,7 | 1 | 0 |

@@ -1,7 +1,7 @@
 # Granad. Tenerife W – Deportivo Alavés W
-**Liga F** · Regular Season - 10 · 16/12/2026 20:00 (hora España)
+**Liga F** · Regular Season - 10 · 16/12/2026 20:00 (hora España) · Estadio Francisco Suarez
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

@@ -29,12 +29,12 @@
   },
   "INSIDER": {
    "n": 30,
-   "verdes": 21,
+   "verdes": 22,
    "rojos": 4,
    "nulos": 0,
-   "unidades": 1.71,
-   "resueltos_con_cuota": 17,
-   "prob_cuota": 12.859
+   "unidades": 2.21,
+   "resueltos_con_cuota": 18,
+   "prob_cuota": 13.526
   },
   "MERIDIANPICKS 🌐": {
    "n": 25,
@@ -468,12 +468,12 @@
   },
   "Total - Home Over 2.5": {
    "n": 2,
-   "verdes": 0,
+   "verdes": 1,
    "rojos": 1,
    "nulos": 0,
-   "unidades": -1.0,
-   "resueltos_con_cuota": 1,
-   "prob_cuota": 0.621
+   "unidades": -0.5,
+   "resueltos_con_cuota": 2,
+   "prob_cuota": 1.288
   },
   "Match Winner Draw": {
    "n": 2,
@@ -1534,12 +1534,12 @@
  "equipo": {
   "—": {
    "n": 259,
-   "verdes": 64,
+   "verdes": 65,
    "rojos": 29,
    "nulos": 0,
-   "unidades": 14.04,
-   "resueltos_con_cuota": 79,
-   "prob_cuota": 50.132
+   "unidades": 14.54,
+   "resueltos_con_cuota": 80,
+   "prob_cuota": 50.799
   },
   "Almeria": {
    "n": 9,
@@ -2243,21 +2243,21 @@
   },
   "goles": {
    "n": 98,
-   "verdes": 25,
+   "verdes": 26,
    "rojos": 14,
    "nulos": 0,
-   "unidades": -2.59,
-   "resueltos_con_cuota": 39,
-   "prob_cuota": 27.15
+   "unidades": -2.09,
+   "resueltos_con_cuota": 40,
+   "prob_cuota": 27.817
   },
   "casa/fuera": {
    "n": 90,
-   "verdes": 23,
+   "verdes": 24,
    "rojos": 13,
    "nulos": 0,
-   "unidades": -1.03,
-   "resueltos_con_cuota": 33,
-   "prob_cuota": 21.754
+   "unidades": -0.53,
+   "resueltos_con_cuota": 34,
+   "prob_cuota": 22.421
   },
   "racha": {
    "n": 36,
@@ -2288,12 +2288,12 @@
   },
   "clasificación": {
    "n": 23,
-   "verdes": 8,
+   "verdes": 9,
    "rojos": 7,
    "nulos": 0,
-   "unidades": -2.25,
-   "resueltos_con_cuota": 12,
-   "prob_cuota": 7.753
+   "unidades": -1.75,
+   "resueltos_con_cuota": 13,
+   "prob_cuota": 8.42
   },
   "categoría": {
    "n": 16,
@@ -2308,12 +2308,12 @@
  "cuota": {
   "1,50-1,80": {
    "n": 141,
-   "verdes": 50,
+   "verdes": 51,
    "rojos": 28,
    "nulos": 0,
-   "unidades": 1.81,
-   "resueltos_con_cuota": 78,
-   "prob_cuota": 49.174
+   "unidades": 2.31,
+   "resueltos_con_cuota": 79,
+   "prob_cuota": 49.841
   },
   ">2,20": {
    "n": 90,
@@ -2371,12 +2371,12 @@
   },
   "La Liga": {
    "n": 53,
-   "verdes": 18,
+   "verdes": 19,
    "rojos": 6,
    "nulos": 0,
-   "unidades": 13.42,
-   "resueltos_con_cuota": 22,
-   "prob_cuota": 12.867
+   "unidades": 13.92,
+   "resueltos_con_cuota": 23,
+   "prob_cuota": 13.534
   },
   "UEFA Champions League": {
    "n": 47,
@@ -2524,12 +2524,12 @@
   },
   "local": {
    "n": 105,
-   "verdes": 67,
+   "verdes": 68,
    "rojos": 29,
    "nulos": 0,
-   "unidades": 23.15,
-   "resueltos_con_cuota": 82,
-   "prob_cuota": 49.755
+   "unidades": 23.65,
+   "resueltos_con_cuota": 83,
+   "prob_cuota": 50.422
   },
   "visitante": {
    "n": 60,
@@ -2544,12 +2544,12 @@
  "por_que": {
   "—": {
    "n": 321,
-   "verdes": 102,
+   "verdes": 103,
    "rojos": 59,
    "nulos": 0,
-   "unidades": 24.55,
-   "resueltos_con_cuota": 142,
-   "prob_cuota": 83.489
+   "unidades": 25.05,
+   "resueltos_con_cuota": 143,
+   "prob_cuota": 84.156
   },
   "goles": {
    "n": 43,
@@ -2618,12 +2618,12 @@
  "valor_pinnacle": {
   "?": {
    "n": 383,
-   "verdes": 139,
+   "verdes": 140,
    "rojos": 66,
    "nulos": 0,
-   "unidades": 28.23,
-   "resueltos_con_cuota": 175,
-   "prob_cuota": 108.106
+   "unidades": 28.73,
+   "resueltos_con_cuota": 176,
+   "prob_cuota": 108.773
   },
   "sin valor": {
    "n": 10,

@@ -1,7 +1,7 @@
 # Bayern München – Werder Bremen
 **Bundesliga** · Regular Season - 14 · 18/12/2026 20:30 (hora España) · Allianz Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 05:40_
@@ -55,53 +55,53 @@ _Actualizadas: 13/12 05:40_
 ## Estadísticas de equipo
 | | Bayern München (total) | Bayern München en casa | Werder Bremen (total) | Werder Bremen fuera |
 |---|---|---|---|---|
-| Partidos analizados | 22 | 11 | 14 | 8 |
-| Forma (últimos 5) | DDVVE | DVVEE | DEVDV | DDDVE |
-| Balance | 12V 7E 3D | 7V 3E 1D | 6V 4E 4D | 2V 2E 4D |
-| Goles a favor / partido | 2,91 | 4,00 | 2,14 | 1,62 |
-| Goles en contra / partido | 1,27 | 1,27 | 1,64 | 1,88 |
-| Goles a favor 1ª parte | 1,14 | 1,55 | 0,43 | 0,50 |
-| Goles a favor 2ª parte | 1,77 | 2,45 | 1,71 | 1,12 |
-| Goles en contra 1ª parte | 0,55 | 0,64 | 0,86 | 1,00 |
-| Goles en contra 2ª parte | 0,73 | 0,64 | 0,79 | 0,88 |
+| Partidos analizados | 22 | 11 | 15 | 8 |
+| Forma (últimos 5) | DDVVE | DVVEE | DDEVD | DDDVE |
+| Balance | 12V 7E 3D | 7V 3E 1D | 6V 4E 5D | 2V 2E 4D |
+| Goles a favor / partido | 2,91 | 4,00 | 2,00 | 1,62 |
+| Goles en contra / partido | 1,27 | 1,27 | 1,73 | 1,88 |
+| Goles a favor 1ª parte | 1,14 | 1,55 | 0,40 | 0,50 |
+| Goles a favor 2ª parte | 1,77 | 2,45 | 1,60 | 1,12 |
+| Goles en contra 1ª parte | 0,55 | 0,64 | 0,87 | 1,00 |
+| Goles en contra 2ª parte | 0,73 | 0,64 | 0,87 | 0,88 |
 | Más de 1,5 goles | 86% | 91% | 93% | 88% |
-| Más de 2,5 goles | 77% | 82% | 79% | 75% |
-| Más de 3,5 goles | 64% | 82% | 64% | 50% |
-| Ambos marcan | 73% | 73% | 71% | 75% |
-| Portería a cero | 27% | 27% | 21% | 12% |
-| Se queda sin marcar | 9% | 0% | 7% | 12% |
-| xG a favor | 2,74 | 3,10 | 1,58 | 1,34 |
-| xG en contra | 1,22 | 1,08 | 1,69 | 1,83 |
-| Tiros / partido | 21,0 | 22,6 | 16,3 | 15,2 |
-| Tiros a puerta / partido | 8,1 | 9,9 | 6,5 | 5,4 |
-| Tiros recibidos | 10,1 | 9,8 | 15,5 | 15,9 |
+| Más de 2,5 goles | 77% | 82% | 80% | 75% |
+| Más de 3,5 goles | 64% | 82% | 60% | 50% |
+| Ambos marcan | 73% | 73% | 67% | 75% |
+| Portería a cero | 27% | 27% | 20% | 12% |
+| Se queda sin marcar | 9% | 0% | 13% | 12% |
+| xG a favor | 2,74 | 3,10 | 1,53 | 1,34 |
+| xG en contra | 1,22 | 1,08 | 1,73 | 1,83 |
+| Tiros / partido | 21,0 | 22,6 | 15,9 | 15,2 |
+| Tiros a puerta / partido | 8,1 | 9,9 | 6,3 | 5,4 |
+| Tiros recibidos | 10,1 | 9,8 | 15,7 | 15,9 |
 | Tiros a puerta recibidos | 3,7 | 3,9 | 4,6 | 5,1 |
-| Posesión media % | 64 | 61 | 49 | 47 |
-| Córners a favor | 7,3 | 7,2 | 4,5 | 4,8 |
-| Córners en contra | 3,1 | 2,4 | 5,6 | 6,4 |
+| Posesión media % | 64 | 61 | 48 | 47 |
+| Córners a favor | 7,3 | 7,2 | 4,4 | 4,8 |
+| Córners en contra | 3,1 | 2,4 | 5,7 | 6,4 |
 | Córners a favor 1ª parte | 3,4 | 3,2 | 1,3 | 1,4 |
-| Córners a favor 2ª parte | 3,9 | 4,0 | 3,2 | 3,4 |
+| Córners a favor 2ª parte | 3,9 | 4,0 | 3,1 | 3,4 |
 | Córners totales del partido | 10,4 | 9,5 | 10,1 | 11,1 |
 | Córners totales 1ª parte | 4,8 | 4,2 | 3,9 | 4,2 |
-| Córners totales 2ª parte | 5,5 | 5,4 | 6,2 | 6,9 |
-| Más de 8,5 córners | 55% | 55% | 71% | 75% |
-| Más de 9,5 córners | 50% | 45% | 57% | 75% |
-| Más de 10,5 córners | 50% | 45% | 57% | 75% |
-| Faltas cometidas | 8,6 | 8,9 | 10,4 | 9,8 |
-| Faltas recibidas | 8,1 | 7,4 | 10,5 | 10,1 |
-| Amarillas propias | 1,0 | 1,0 | 1,8 | 1,6 |
+| Córners totales 2ª parte | 5,5 | 5,4 | 6,1 | 6,9 |
+| Más de 8,5 córners | 55% | 55% | 73% | 75% |
+| Más de 9,5 córners | 50% | 45% | 53% | 75% |
+| Más de 10,5 córners | 50% | 45% | 53% | 75% |
+| Faltas cometidas | 8,6 | 8,9 | 10,3 | 9,8 |
+| Faltas recibidas | 8,1 | 7,4 | 10,3 | 10,1 |
+| Amarillas propias | 1,0 | 1,0 | 1,7 | 1,6 |
 | Amarillas del rival | 1,6 | 1,5 | 1,4 | 1,2 |
-| Rojas / partido | 0,09 | 0,00 | 0,00 | 0,00 |
+| Rojas / partido | 0,09 | 0,00 | 0,07 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Bayern München | Recibe Bayern München | Tarjetas Bayern München | Goles Werder Bremen | Recibe Werder Bremen | Tarjetas Werder Bremen |
 |---|---|---|---|---|---|---|
 | 1-15' | 8 | 5 | 1 | 3 | 3 | 2 |
-| 16-30' | 10 | 3 | 0 | 2 | 7 | 4 |
-| 31-45' | 7 | 4 | 3 | 1 | 2 | 5 |
-| 46-60' | 13 | 2 | 5 | 4 | 4 | 7 |
-| 61-75' | 13 | 6 | 8 | 9 | 2 | 2 |
-| 76-90' | 13 | 8 | 7 | 11 | 5 | 5 |
+| 16-30' | 10 | 3 | 0 | 2 | 8 | 4 |
+| 31-45' | 7 | 4 | 3 | 1 | 2 | 6 |
+| 46-60' | 13 | 2 | 5 | 4 | 5 | 7 |
+| 61-75' | 13 | 6 | 8 | 9 | 2 | 3 |
+| 76-90' | 13 | 8 | 7 | 11 | 6 | 6 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -153,33 +153,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Werder Bremen
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Bundesliga | Werder Bremen 0-3 Bayer Leverkusen | casa | 3-6 | 10 (3) - 18 (5) | 1-2 |
 | 2026-12-05 | Bundesliga | Eintracht Frankfurt 2-1 Werder Bremen | fuera | 1-13 | 12 (4) - 27 (4) | 3-1 |
 | 2026-11-27 | Bundesliga | Werder Bremen 3-3 Borussia Mönchengladbach | casa | 7-4 | 20 (8) - 20 (6) | 2-3 |
 | 2026-11-22 | Bundesliga | Werder Bremen 4-0 Hamburger SV | casa | 1-8 | 18 (7) - 17 (2) | 3-3 |
 | 2026-11-07 | Bundesliga | VfB Stuttgart 1-0 Werder Bremen | fuera | 4-4 | 23 (5) - 13 (5) | 3-0 |
 | 2026-10-31 | Bundesliga | Werder Bremen 2-0 1899 Hoffenheim | casa | 8-4 | 18 (4) - 16 (2) | 3-0 |
-| 2026-10-27 | DFB-Pokal | Borussia Dortmund 3-2 Werder Bremen | fuera | 3-4 | 12 (6) - 12 (4) | 2-2 |
 
 ## Jugadores de Werder Bremen
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M. Friedl | D | 14 | 1260 | 1 | 0 | 7 | 0,5 | 2 | 0,1 | 13 | 9 | 0,6 | 1 | 0 |
-| A. Pieper | D | 14 | 1178 | 0 | 0 | 6 | 0,4 | 2 | 0,1 | 4 | 5 | 0,4 | 3 | 0 |
-| K. Hein | G | 13 | 1170 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 6 | 0,5 | 0 | 0 |
-| L. Reis | M | 14 | 1150 | 3 | 1 | 16 | 1,1 | 7 | 0,5 | 16 | 9 | 0,6 | 2 | 0 |
-| N. Füllkrug | F | 14 | 1107 | 14 | 1 | 48 | 3,4 | 27 | 1,9 | 27 | 11 | 0,8 | 3 | 0 |
+| M. Friedl | D | 15 | 1334 | 1 | 0 | 7 | 0,5 | 2 | 0,1 | 14 | 11 | 0,7 | 1 | 1 |
+| A. Pieper | D | 15 | 1268 | 0 | 0 | 7 | 0,5 | 2 | 0,1 | 5 | 5 | 0,3 | 3 | 0 |
+| K. Hein | G | 14 | 1260 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 0 | 6 | 0,4 | 0 | 0 |
+| L. Reis | M | 15 | 1240 | 3 | 1 | 18 | 1,2 | 8 | 0,5 | 17 | 11 | 0,7 | 2 | 0 |
+| N. Füllkrug | F | 15 | 1197 | 14 | 1 | 51 | 3,4 | 29 | 1,9 | 29 | 11 | 0,7 | 3 | 0 |
+| Chuky San José | M | 15 | 1083 | 0 | 3 | 20 | 1,3 | 8 | 0,5 | 12 | 14 | 0,9 | 2 | 0 |
 | O. Deman | D | 13 | 1076 | 0 | 1 | 11 | 0,8 | 4 | 0,3 | 12 | 8 | 0,6 | 4 | 0 |
-| Y. Regeer | M | 12 | 1034 | 0 | 1 | 10 | 0,8 | 4 | 0,3 | 12 | 10 | 0,8 | 2 | 0 |
-| Chuky San José | M | 14 | 1001 | 0 | 3 | 19 | 1,4 | 8 | 0,6 | 10 | 12 | 0,9 | 2 | 0 |
-| Arthur | D | 11 | 932 | 0 | 0 | 3 | 0,3 | 2 | 0,2 | 5 | 10 | 0,9 | 3 | 0 |
-| M. Grüll | F | 12 | 903 | 2 | 7 | 22 | 1,8 | 7 | 0,6 | 14 | 20 | 1,7 | 2 | 0 |
-| E. Dinkçi | M | 13 | 864 | 4 | 1 | 19 | 1,5 | 6 | 0,5 | 2 | 7 | 0,5 | 0 | 0 |
-| Mick Schmetgens | D | 12 | 511 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 4 | 10 | 0,8 | 2 | 0 |
+| Y. Regeer | M | 13 | 1065 | 0 | 1 | 10 | 0,8 | 4 | 0,3 | 12 | 10 | 0,8 | 2 | 0 |
+| Arthur | D | 12 | 992 | 0 | 0 | 3 | 0,2 | 2 | 0,2 | 5 | 10 | 0,8 | 3 | 0 |
+| M. Grüll | M | 13 | 985 | 2 | 7 | 22 | 1,7 | 7 | 0,5 | 14 | 20 | 1,5 | 2 | 0 |
+| E. Dinkçi | M | 14 | 954 | 4 | 1 | 19 | 1,4 | 6 | 0,4 | 2 | 7 | 0,5 | 0 | 0 |
+| Mick Schmetgens | D | 13 | 601 | 1 | 0 | 3 | 0,2 | 1 | 0,1 | 4 | 10 | 0,8 | 2 | 0 |
+| S. Lynen | M | 8 | 296 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 6 | 4 | 0,5 | 1 | 0 |
 | M. Weiser | M | 9 | 273 | 1 | 0 | 10 | 1,1 | 6 | 0,7 | 5 | 6 | 0,7 | 0 | 0 |
-| J. Njinmah | M | 4 | 245 | 2 | 0 | 8 | 2,0 | 5 | 1,2 | 1 | 7 | 1,8 | 0 | 0 |
-| S. Lynen | M | 7 | 237 | 0 | 0 | 2 | 0,3 | 1 | 0,1 | 5 | 3 | 0,4 | 0 | 0 |
-| C. Itten | F | 11 | 208 | 0 | 0 | 9 | 0,8 | 3 | 0,3 | 5 | 3 | 0,3 | 0 | 0 |
+| J. Njinmah | F | 5 | 253 | 2 | 0 | 8 | 1,6 | 5 | 1,0 | 1 | 7 | 1,4 | 0 | 0 |
+| C. Itten | F | 12 | 238 | 0 | 0 | 10 | 0,8 | 3 | 0,2 | 6 | 4 | 0,3 | 0 | 0 |
 | Dariusz Stalmach | M | 9 | 188 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 5 | 2 | 0,2 | 1 | 0 |
 | P. Erevbenagie | F | 8 | 150 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 2 | 2 | 0,2 | 0 | 0 |
-| O. Wójcik | D | 5 | 116 | 0 | 1 | 3 | 0,6 | 1 | 0,2 | 1 | 0 | 0,0 | 0 | 0 |
+| O. Wójcik | D | 6 | 124 | 0 | 1 | 3 | 0,5 | 1 | 0,2 | 1 | 0 | 0,0 | 0 | 0 |
 | Alexander Schlager | G | 1 | 90 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |

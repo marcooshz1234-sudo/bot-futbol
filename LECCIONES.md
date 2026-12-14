@@ -1,5 +1,43 @@
 # Lecciones del bot
 
+## 2026-12-13
+
+```
+🧠 LECCIONES DEL 13/12
+Picks del bot: 8 ✅ · 6 ❌
+
+❌ Lo que falló en lo publicado:
+• AC Milan gana alguna de las dos partes → Marcador: 1–1
+• AC Milan marca 2 o más → 1 de 2 goles
+• Ambos marcan en Real Madrid–Osasuna → 1 de 2 equipos que marcan
+• Ante Budimir marca → 0 de 1 gol
+• Athletic Club marca 2 o más → 1 de 2 goles
+• Ayase Ueda: 3+ tiros → 2 de 3 tiros
+• Bruno Fernandes marca → 0 de 1 gol
+• Cesar Tarrega comete 1+ faltas → 0 de 1 falta
+• Coventry gana alguna de las dos partes → Marcador: 0–6
+• Coventry o empate → Marcador: 0–6
+• Empate en Brighton–Everton → Marcador: 2–1
+• Empate en Crystal Palace–Manchester United → Marcador: 2–1
+• Empate en Rennes–Monaco → Marcador: 4–2
+• Everton o empate → Marcador: 2–1
+• FSV Mainz 05 hace más tiros → Tiros: 11 – 13
+
+❌ Fallos de los picks del bot y por qué:
+• Osasuna marca — Osasuna no marcó lo esperado (5-0)
+• Tenerife hace más de 3,5 córners — no llegó a la línea (2-1)
+• Gana el Rapid — resultado 2-2
+• Gana el Norwich — resultado 2-2
+• Gana el Arzignano Valchiampo — resultado 1-2
+• Burgos marca — Burgos no marcó lo esperado (1-0)
+
+📐 Modelo: 519/837 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 69% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo mercado Total - Away|Over 0.5: 30/54 (-7 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-12
 
 ```

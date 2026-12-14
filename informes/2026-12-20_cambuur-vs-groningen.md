@@ -1,7 +1,7 @@
 # Cambuur – Groningen
 **Eredivisie** · Regular Season - 17 · 20/12/2026 14:30 (hora España) · Kooi Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 21:00_
@@ -59,53 +59,53 @@ _Actualizadas: 13/12 21:00_
 ## Estadísticas de equipo
 | | Cambuur (total) | Cambuur en casa | Groningen (total) | Groningen fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 8 | 17 | 7 |
-| Forma (últimos 5) | DVEVD | EDVEV | VEEDD | EDEVE |
-| Balance | 7V 4E 6D | 2V 2E 4D | 5V 5E 7D | 2V 3E 2D |
-| Goles a favor / partido | 2,06 | 2,00 | 2,24 | 2,43 |
+| Partidos analizados | 18 | 8 | 17 | 7 |
+| Forma (últimos 5) | DDVEV | EDVEV | VEEDD | EDEVE |
+| Balance | 7V 4E 7D | 2V 2E 4D | 5V 5E 7D | 2V 3E 2D |
+| Goles a favor / partido | 2,00 | 2,00 | 2,24 | 2,43 |
 | Goles en contra / partido | 2,00 | 2,75 | 2,35 | 2,14 |
-| Goles a favor 1ª parte | 0,94 | 1,00 | 1,29 | 1,57 |
-| Goles a favor 2ª parte | 1,12 | 1,00 | 0,94 | 0,86 |
+| Goles a favor 1ª parte | 0,89 | 1,00 | 1,29 | 1,57 |
+| Goles a favor 2ª parte | 1,11 | 1,00 | 0,94 | 0,86 |
 | Goles en contra 1ª parte | 0,94 | 1,62 | 1,06 | 0,71 |
 | Goles en contra 2ª parte | 1,06 | 1,12 | 1,29 | 1,43 |
 | Más de 1,5 goles | 94% | 100% | 100% | 100% |
-| Más de 2,5 goles | 82% | 100% | 76% | 71% |
-| Más de 3,5 goles | 65% | 88% | 65% | 71% |
-| Ambos marcan | 71% | 62% | 88% | 100% |
-| Portería a cero | 24% | 25% | 6% | 0% |
+| Más de 2,5 goles | 83% | 100% | 76% | 71% |
+| Más de 3,5 goles | 61% | 88% | 65% | 71% |
+| Ambos marcan | 72% | 62% | 88% | 100% |
+| Portería a cero | 22% | 25% | 6% | 0% |
 | Se queda sin marcar | 6% | 12% | 6% | 0% |
-| xG a favor | 1,46 | 1,39 | 1,89 | 1,84 |
-| xG en contra | 1,72 | 1,82 | 2,01 | 2,32 |
-| Tiros / partido | 13,2 | 12,5 | 16,2 | 11,6 |
-| Tiros a puerta / partido | 4,9 | 4,4 | 6,5 | 6,4 |
-| Tiros recibidos | 14,1 | 13,8 | 13,9 | 17,4 |
+| xG a favor | 1,44 | 1,39 | 1,89 | 1,84 |
+| xG en contra | 1,77 | 1,82 | 2,01 | 2,32 |
+| Tiros / partido | 13,5 | 12,5 | 16,2 | 11,6 |
+| Tiros a puerta / partido | 5,1 | 4,4 | 6,5 | 6,4 |
+| Tiros recibidos | 14,5 | 13,8 | 13,9 | 17,4 |
 | Tiros a puerta recibidos | 5,4 | 5,4 | 5,7 | 5,9 |
 | Posesión media % | 46 | 43 | 52 | 45 |
 | Córners a favor | 4,2 | 3,6 | 4,4 | 2,7 |
-| Córners en contra | 5,2 | 4,5 | 4,9 | 6,7 |
-| Córners a favor 1ª parte | 1,6 | 1,1 | 1,8 | 1,3 |
+| Córners en contra | 5,1 | 4,5 | 4,9 | 6,7 |
+| Córners a favor 1ª parte | 1,5 | 1,1 | 1,8 | 1,3 |
 | Córners a favor 2ª parte | 2,7 | 2,5 | 2,6 | 1,4 |
-| Córners totales del partido | 9,5 | 8,1 | 9,3 | 9,4 |
+| Córners totales del partido | 9,4 | 8,1 | 9,3 | 9,4 |
 | Córners totales 1ª parte | 3,8 | 2,8 | 4,0 | 4,3 |
-| Córners totales 2ª parte | 5,7 | 5,4 | 5,3 | 5,1 |
-| Más de 8,5 córners | 69% | 62% | 65% | 57% |
-| Más de 9,5 córners | 38% | 25% | 41% | 29% |
-| Más de 10,5 córners | 31% | 25% | 29% | 29% |
+| Córners totales 2ª parte | 5,6 | 5,4 | 5,3 | 5,1 |
+| Más de 8,5 córners | 65% | 62% | 65% | 57% |
+| Más de 9,5 córners | 35% | 25% | 41% | 29% |
+| Más de 10,5 córners | 29% | 25% | 29% | 29% |
 | Faltas cometidas | 12,0 | 10,8 | 10,7 | 11,9 |
-| Faltas recibidas | 14,2 | 13,9 | 11,5 | 10,3 |
+| Faltas recibidas | 13,9 | 13,9 | 11,5 | 10,3 |
 | Amarillas propias | 1,8 | 1,2 | 1,2 | 1,6 |
 | Amarillas del rival | 1,6 | 1,4 | 1,8 | 0,7 |
-| Rojas / partido | 0,06 | 0,12 | 0,12 | 0,29 |
+| Rojas / partido | 0,12 | 0,12 | 0,12 | 0,29 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Cambuur | Recibe Cambuur | Tarjetas Cambuur | Goles Groningen | Recibe Groningen | Tarjetas Groningen |
 |---|---|---|---|---|---|---|
-| 1-15' | 6 | 5 | 1 | 8 | 6 | 2 |
+| 1-15' | 6 | 6 | 1 | 8 | 6 | 2 |
 | 16-30' | 5 | 7 | 4 | 7 | 3 | 3 |
 | 31-45' | 5 | 4 | 4 | 7 | 9 | 4 |
-| 46-60' | 7 | 3 | 6 | 6 | 7 | 4 |
+| 46-60' | 8 | 3 | 6 | 6 | 7 | 4 |
 | 61-75' | 2 | 4 | 7 | 3 | 6 | 2 |
-| 76-90' | 10 | 11 | 13 | 7 | 9 | 9 |
+| 76-90' | 10 | 12 | 16 | 7 | 9 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -123,36 +123,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Cambuur
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Eredivisie | Ajax 2-1 Cambuur | fuera | 4-3 | 17 (7) - 21 (6) | 1-2 |
 | 2026-12-06 | Eredivisie | Heerenveen 2-1 Cambuur | fuera | 9-8 | 16 (4) - 19 (8) | 3-1 |
 | 2026-12-01 | KNVB Beker | Waalwijk 1-2 Cambuur | fuera | 6-3 | 13 (4) - 8 (2) | 2-1 |
 | 2026-11-28 | Eredivisie | Cambuur 2-2 Sparta Rotterdam | casa | 4-2 | 17 (3) - 14 (5) | 0-0 |
 | 2026-11-21 | Eredivisie | Utrecht 2-3 Cambuur | fuera | 3-3 | 16 (8) - 17 (10) | 3-2 |
 | 2026-11-08 | Eredivisie | Cambuur 2-5 PSV Eindhoven | casa | 1-1 | 10 (3) - 16 (7) | 3-2 |
-| 2026-10-31 | Eredivisie | Cambuur 4-0 GO Ahead Eagles | casa | 7-2 | 15 (7) - 10 (1) | 2-1 |
 
 ## Jugadores de Cambuur
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| I. Baouf | D | 16 | 1392 | 2 | 0 | 14 | 0,9 | 7 | 0,4 | 19 | 17 | 1,1 | 2 | 0 |
-| R. El Arguioui | M | 16 | 1384 | 9 | 4 | 42 | 2,6 | 19 | 1,2 | 21 | 14 | 0,9 | 3 | 0 |
+| I. Baouf | D | 17 | 1476 | 2 | 0 | 16 | 0,9 | 8 | 0,5 | 22 | 17 | 1,0 | 2 | 1 |
+| R. El Arguioui | M | 17 | 1474 | 9 | 4 | 48 | 2,8 | 22 | 1,3 | 21 | 15 | 0,9 | 3 | 0 |
+| T. Jansen | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,4 | 1 | 0 |
 | N. Souren | M | 16 | 1361 | 1 | 1 | 7 | 0,4 | 4 | 0,2 | 13 | 12 | 0,8 | 3 | 0 |
-| T. Jansen | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,4 | 1 | 0 |
+| M. Costarelli | D | 17 | 1252 | 2 | 3 | 12 | 0,7 | 5 | 0,3 | 14 | 16 | 0,9 | 2 | 0 |
 | I. Hamache | M | 16 | 1237 | 7 | 4 | 23 | 1,4 | 13 | 0,8 | 3 | 13 | 0,8 | 0 | 0 |
-| M. Costarelli | D | 16 | 1162 | 1 | 3 | 11 | 0,7 | 4 | 0,2 | 14 | 15 | 0,9 | 2 | 0 |
-| B. van Duijl | D | 13 | 1145 | 1 | 2 | 5 | 0,4 | 1 | 0,1 | 12 | 10 | 0,8 | 1 | 0 |
-| D. Bouah | D | 12 | 833 | 0 | 1 | 10 | 0,8 | 1 | 0,1 | 18 | 19 | 1,6 | 3 | 1 |
-| N. Binder | F | 13 | 823 | 6 | 2 | 16 | 1,2 | 7 | 0,5 | 11 | 13 | 1,0 | 1 | 0 |
-| M. Maertens | M | 12 | 773 | 0 | 1 | 13 | 1,1 | 4 | 0,3 | 27 | 34 | 2,8 | 4 | 0 |
-| J. Çeka | M | 10 | 706 | 2 | 2 | 16 | 1,6 | 6 | 0,6 | 9 | 16 | 1,6 | 2 | 0 |
-| S. Bouhoudane | F | 15 | 596 | 1 | 3 | 10 | 0,7 | 3 | 0,2 | 4 | 5 | 0,3 | 1 | 0 |
-| Iwan Henstra | F | 14 | 485 | 2 | 0 | 12 | 0,9 | 6 | 0,4 | 4 | 5 | 0,4 | 1 | 0 |
+| B. van Duijl | D | 14 | 1235 | 1 | 2 | 5 | 0,4 | 1 | 0,1 | 13 | 11 | 0,8 | 1 | 0 |
+| D. Bouah | D | 13 | 917 | 0 | 1 | 10 | 0,8 | 1 | 0,1 | 19 | 19 | 1,5 | 3 | 1 |
+| N. Binder | F | 14 | 903 | 6 | 2 | 17 | 1,2 | 8 | 0,6 | 11 | 13 | 0,9 | 1 | 0 |
+| M. Maertens | M | 13 | 863 | 0 | 1 | 14 | 1,1 | 4 | 0,3 | 28 | 37 | 2,8 | 4 | 0 |
+| J. Çeka | M | 11 | 796 | 2 | 2 | 17 | 1,5 | 6 | 0,5 | 9 | 17 | 1,5 | 2 | 0 |
+| S. Bouhoudane | F | 16 | 606 | 1 | 3 | 10 | 0,6 | 3 | 0,2 | 4 | 5 | 0,3 | 1 | 0 |
+| Iwan Henstra | M | 15 | 530 | 2 | 0 | 13 | 0,9 | 6 | 0,4 | 4 | 5 | 0,3 | 1 | 0 |
 | J. Amofa | D | 8 | 465 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 9 | 8 | 1,0 | 0 | 0 |
-| Fabian Kvam | F | 10 | 392 | 1 | 0 | 5 | 0,5 | 3 | 0,3 | 5 | 9 | 0,9 | 0 | 0 |
+| F. Kvam | F | 11 | 437 | 1 | 0 | 6 | 0,5 | 4 | 0,4 | 6 | 9 | 0,8 | 0 | 0 |
 | Lucas Jetten | D | 7 | 389 | 0 | 0 | 3 | 0,4 | 0 | 0,0 | 2 | 8 | 1,1 | 1 | 0 |
 | Rik Mulders | D | 8 | 271 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 7 | 0,9 | 1 | 0 |
 | S. Vink | F | 9 | 261 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 3 | 2 | 0,2 | 0 | 0 |
-| W. Kooistra | F | 6 | 197 | 0 | 1 | 1 | 0,2 | 1 | 0,2 | 5 | 2 | 0,3 | 1 | 0 |
-| Ethan Apkakou | M | 7 | 180 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 3 | 0 | 0,0 | 0 | 0 |
+| Ethan Apkakou | M | 8 | 205 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 4 | 1 | 0,1 | 0 | 0 |
+| W. Kooistra | F | 7 | 203 | 0 | 1 | 1 | 0,1 | 1 | 0,1 | 6 | 2 | 0,3 | 2 | 0 |
 
 ## Últimos partidos de Groningen
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

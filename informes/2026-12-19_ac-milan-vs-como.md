@@ -1,7 +1,7 @@
 # AC Milan – Como
 **Serie A** · Regular Season - 16 · 19/12/2026 18:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 05:40_
@@ -51,40 +51,40 @@ _Actualizadas: 13/12 05:40_
 ## Estadísticas de equipo
 | | AC Milan (total) | AC Milan en casa | Como (total) | Como fuera |
 |---|---|---|---|---|
-| Partidos analizados | 20 | 10 | 22 | 11 |
-| Forma (últimos 5) | VVVVV | VVVDV | VEDDV | EDDVV |
-| Balance | 13V 3E 4D | 7V 0E 3D | 14V 3E 5D | 5V 2E 4D |
-| Goles a favor / partido | 2,05 | 2,20 | 2,05 | 2,18 |
-| Goles en contra / partido | 1,15 | 1,20 | 0,95 | 1,36 |
-| Goles a favor 1ª parte | 0,95 | 1,30 | 0,82 | 1,00 |
+| Partidos analizados | 21 | 10 | 22 | 11 |
+| Forma (últimos 5) | EVVVV | VVVDV | VEDDV | EDDVV |
+| Balance | 13V 4E 4D | 7V 0E 3D | 14V 3E 5D | 5V 2E 4D |
+| Goles a favor / partido | 2,00 | 2,20 | 2,05 | 2,18 |
+| Goles en contra / partido | 1,14 | 1,20 | 0,95 | 1,36 |
+| Goles a favor 1ª parte | 0,90 | 1,30 | 0,82 | 1,00 |
 | Goles a favor 2ª parte | 1,10 | 0,90 | 1,23 | 1,18 |
-| Goles en contra 1ª parte | 0,45 | 0,40 | 0,55 | 1,00 |
-| Goles en contra 2ª parte | 0,70 | 0,80 | 0,41 | 0,36 |
+| Goles en contra 1ª parte | 0,43 | 0,40 | 0,55 | 1,00 |
+| Goles en contra 2ª parte | 0,71 | 0,80 | 0,41 | 0,36 |
 | Más de 1,5 goles | 90% | 90% | 82% | 91% |
-| Más de 2,5 goles | 60% | 60% | 50% | 55% |
-| Más de 3,5 goles | 35% | 40% | 32% | 45% |
-| Ambos marcan | 50% | 40% | 50% | 64% |
-| Portería a cero | 35% | 40% | 32% | 9% |
-| Se queda sin marcar | 15% | 20% | 27% | 36% |
-| xG a favor | 1,68 | 1,80 | 1,73 | 1,63 |
+| Más de 2,5 goles | 57% | 60% | 50% | 55% |
+| Más de 3,5 goles | 33% | 40% | 32% | 45% |
+| Ambos marcan | 52% | 40% | 50% | 64% |
+| Portería a cero | 33% | 40% | 32% | 9% |
+| Se queda sin marcar | 14% | 20% | 27% | 36% |
+| xG a favor | 1,64 | 1,80 | 1,73 | 1,63 |
 | xG en contra | 1,33 | 1,25 | 1,13 | 1,42 |
-| Tiros / partido | 12,3 | 12,9 | 16,8 | 16,7 |
-| Tiros a puerta / partido | 4,8 | 4,8 | 5,7 | 6,0 |
-| Tiros recibidos | 11,9 | 10,5 | 11,5 | 13,8 |
-| Tiros a puerta recibidos | 4,2 | 4,1 | 3,1 | 3,7 |
+| Tiros / partido | 12,4 | 12,9 | 16,8 | 16,7 |
+| Tiros a puerta / partido | 4,9 | 4,8 | 5,7 | 6,0 |
+| Tiros recibidos | 12,0 | 10,5 | 11,5 | 13,8 |
+| Tiros a puerta recibidos | 4,4 | 4,1 | 3,1 | 3,7 |
 | Posesión media % | 57 | 59 | 62 | 60 |
-| Córners a favor | 3,5 | 3,8 | 5,6 | 5,3 |
-| Córners en contra | 4,0 | 4,0 | 3,9 | 4,7 |
+| Córners a favor | 3,6 | 3,8 | 5,6 | 5,3 |
+| Córners en contra | 3,9 | 4,0 | 3,9 | 4,7 |
 | Córners a favor 1ª parte | 1,8 | 1,8 | 2,5 | 2,4 |
-| Córners a favor 2ª parte | 1,8 | 2,0 | 3,1 | 2,9 |
+| Córners a favor 2ª parte | 1,9 | 2,0 | 3,1 | 2,9 |
 | Córners totales del partido | 7,5 | 7,8 | 9,5 | 10,0 |
 | Córners totales 1ª parte | 3,5 | 3,7 | 4,0 | 4,0 |
 | Córners totales 2ª parte | 4,0 | 4,1 | 5,6 | 6,0 |
-| Más de 8,5 córners | 35% | 40% | 64% | 73% |
-| Más de 9,5 córners | 25% | 40% | 50% | 55% |
-| Más de 10,5 córners | 20% | 40% | 36% | 45% |
-| Faltas cometidas | 10,3 | 8,3 | 9,7 | 9,9 |
-| Faltas recibidas | 12,8 | 12,9 | 11,8 | 13,1 |
+| Más de 8,5 córners | 33% | 40% | 64% | 73% |
+| Más de 9,5 córners | 24% | 40% | 50% | 55% |
+| Más de 10,5 córners | 19% | 40% | 36% | 45% |
+| Faltas cometidas | 10,1 | 8,3 | 9,7 | 9,9 |
+| Faltas recibidas | 12,5 | 12,9 | 11,8 | 13,1 |
 | Amarillas propias | 1,6 | 0,8 | 1,2 | 1,1 |
 | Amarillas del rival | 1,9 | 2,2 | 2,0 | 2,0 |
 | Rojas / partido | 0,10 | 0,00 | 0,00 | 0,00 |
@@ -95,9 +95,9 @@ _Actualizadas: 13/12 05:40_
 | 1-15' | 10 | 3 | 1 | 3 | 2 | 3 |
 | 16-30' | 4 | 3 | 3 | 6 | 7 | 1 |
 | 31-45' | 5 | 3 | 7 | 9 | 3 | 5 |
-| 46-60' | 5 | 4 | 7 | 12 | 3 | 6 |
+| 46-60' | 6 | 5 | 7 | 12 | 3 | 6 |
 | 61-75' | 14 | 4 | 4 | 4 | 2 | 5 |
-| 76-90' | 3 | 6 | 12 | 11 | 4 | 7 |
+| 76-90' | 3 | 6 | 14 | 11 | 4 | 7 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -113,34 +113,34 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de AC Milan
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Serie A | Napoli 1-1 AC Milan | fuera | 5-3 | 13 (7) - 13 (8) | 2-1 |
 | 2026-12-10 | Europa League | AC Milan 3-0 Sunderland | casa | 2-4 | 14 (8) - 8 (4) | 0-1 |
 | 2026-12-06 | Serie A | AC Milan 1-0 Parma | casa | 11-0 | 19 (4) - 4 (0) | 0-2 |
 | 2026-11-30 | Serie A | Cagliari 0-1 AC Milan | fuera | 7-2 | 14 (4) - 13 (3) | 1-2 |
 | 2026-11-26 | Europa League | Olympiakos Piraeus 2-4 AC Milan | fuera | 1-6 | 12 (6) - 18 (5) | 2-3 |
 | 2026-11-22 | Serie A | AC Milan 5-1 Frosinone | casa | 2-9 | 12 (8) - 15 (3) | 1-4 |
-| 2026-11-08 | Serie A | Genoa 1-2 AC Milan | fuera | 0-3 | 6 (2) - 17 (5) | 4-2 |
 
 ## Jugadores de AC Milan
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| K. De Winter | D | 20 | 1743 | 0 | 0 | 6 | 0,3 | 0 | 0,0 | 26 | 13 | 0,7 | 5 | 0 |
-| M. Maignan | G | 19 | 1647 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,3 | 0 | 1 |
-| Gonçalo Ramos | M | 19 | 1532 | 5 | 2 | 38 | 2,0 | 15 | 0,8 | 30 | 23 | 1,2 | 1 | 0 |
-| Y. Musah | M | 19 | 1312 | 0 | 0 | 5 | 0,3 | 0 | 0,0 | 11 | 23 | 1,2 | 0 | 0 |
-| S. Pavlović | D | 16 | 1233 | 0 | 1 | 9 | 0,6 | 3 | 0,2 | 14 | 19 | 1,2 | 3 | 0 |
+| K. De Winter | D | 21 | 1833 | 0 | 0 | 6 | 0,3 | 0 | 0,0 | 26 | 13 | 0,6 | 5 | 0 |
+| M. Maignan | G | 20 | 1737 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 1 | 6 | 0,3 | 0 | 1 |
+| Gonçalo Ramos | F | 20 | 1622 | 5 | 2 | 40 | 2,0 | 15 | 0,8 | 31 | 25 | 1,2 | 2 | 0 |
+| Y. Musah | M | 20 | 1392 | 0 | 0 | 6 | 0,3 | 0 | 0,0 | 11 | 23 | 1,1 | 0 | 0 |
+| S. Pavlović | D | 17 | 1323 | 0 | 1 | 9 | 0,5 | 3 | 0,2 | 14 | 20 | 1,2 | 3 | 0 |
+| Mario Gila | D | 15 | 1224 | 1 | 0 | 2 | 0,1 | 2 | 0,1 | 14 | 15 | 1,0 | 2 | 0 |
 | A. Rabiot | M | 17 | 1217 | 6 | 7 | 18 | 1,1 | 9 | 0,5 | 18 | 21 | 1,2 | 2 | 0 |
-| Mario Gila | D | 14 | 1144 | 1 | 0 | 2 | 0,1 | 2 | 0,1 | 14 | 15 | 1,1 | 2 | 0 |
-| Diego Moreira | F | 15 | 1023 | 5 | 4 | 24 | 1,6 | 10 | 0,7 | 3 | 15 | 1,0 | 2 | 0 |
-| L. Modrić | M | 16 | 1005 | 0 | 2 | 4 | 0,2 | 1 | 0,1 | 4 | 8 | 0,5 | 1 | 0 |
-| C. Pulišić | M | 16 | 990 | 6 | 2 | 24 | 1,5 | 13 | 0,8 | 7 | 14 | 0,9 | 2 | 0 |
-| A. Jashari | M | 18 | 953 | 3 | 1 | 14 | 0,8 | 9 | 0,5 | 9 | 6 | 0,3 | 0 | 0 |
-| A. Cissè | M | 18 | 925 | 10 | 0 | 27 | 1,5 | 16 | 0,9 | 16 | 26 | 1,4 | 3 | 0 |
-| O. Hutchinson | M | 16 | 749 | 2 | 4 | 17 | 1,1 | 7 | 0,4 | 8 | 12 | 0,8 | 1 | 0 |
-| D. Bartesaghi | M | 13 | 731 | 0 | 1 | 4 | 0,3 | 1 | 0,1 | 7 | 3 | 0,2 | 0 | 0 |
-| S. Bocoum | D | 12 | 677 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 6 | 4 | 0,3 | 2 | 0 |
+| Diego Moreira | M | 16 | 1113 | 5 | 4 | 27 | 1,7 | 13 | 0,8 | 4 | 16 | 1,0 | 2 | 0 |
+| L. Modrić | M | 17 | 1095 | 0 | 2 | 6 | 0,4 | 2 | 0,1 | 5 | 8 | 0,5 | 2 | 0 |
+| C. Pulišić | M | 17 | 1080 | 7 | 2 | 27 | 1,6 | 15 | 0,9 | 8 | 14 | 0,8 | 2 | 0 |
+| A. Jashari | M | 19 | 963 | 3 | 1 | 14 | 0,7 | 9 | 0,5 | 9 | 6 | 0,3 | 0 | 0 |
+| A. Cissè | M | 19 | 949 | 10 | 0 | 27 | 1,4 | 16 | 0,8 | 16 | 27 | 1,4 | 3 | 0 |
+| O. Hutchinson | M | 17 | 815 | 2 | 4 | 17 | 1,0 | 7 | 0,4 | 8 | 14 | 0,8 | 1 | 0 |
+| D. Bartesaghi | D | 14 | 755 | 0 | 1 | 4 | 0,3 | 1 | 0,1 | 8 | 3 | 0,2 | 0 | 0 |
+| S. Bocoum | D | 13 | 687 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 7 | 4 | 0,3 | 2 | 0 |
 | Samuel Chukwueze | M | 8 | 614 | 0 | 2 | 7 | 0,9 | 4 | 0,5 | 0 | 2 | 0,2 | 0 | 0 |
 | P. Estupiñán | D | 13 | 511 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 9 | 1 | 0,1 | 2 | 0 |
-| F. Tomori | D | 8 | 413 | 0 | 1 | 3 | 0,4 | 0 | 0,0 | 5 | 4 | 0,5 | 1 | 0 |
+| F. Tomori | M | 9 | 479 | 0 | 1 | 4 | 0,4 | 1 | 0,1 | 5 | 5 | 0,6 | 1 | 0 |
 | R. Loftus-Cheek | M | 9 | 376 | 0 | 0 | 6 | 0,7 | 2 | 0,2 | 3 | 3 | 0,3 | 0 | 0 |
 | F. Terracciano | D | 9 | 302 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 2 | 3 | 0,3 | 0 | 1 |
 

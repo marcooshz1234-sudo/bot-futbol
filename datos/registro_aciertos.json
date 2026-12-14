@@ -18029,7 +18029,8 @@
   "movimiento": null,
   "ventaja": 0.244,
   "prob_aprendida": 0.576,
-  "acierto": null
+  "acierto": false,
+  "marcador": "5-0"
  },
  "1550232|Corners Over Under|Over 8.5": {
   "partido_id": 1550232,
@@ -18465,7 +18466,8 @@
   "movimiento": null,
   "ventaja": 0.195,
   "prob_aprendida": 0.553,
-  "acierto": null
+  "acierto": false,
+  "marcador": "2-1"
  },
  "1636237|Away Corners Over/Under|Over 2.5": {
   "partido_id": 1636237,
@@ -18924,7 +18926,8 @@
   "movimiento": 0.0,
   "ventaja": 0.112,
   "prob_aprendida": 0.655,
-  "acierto": null
+  "acierto": false,
+  "marcador": "2-2"
  },
  "1565330|Away Corners Over/Under|Over 3.5": {
   "partido_id": 1565330,
@@ -18946,7 +18949,8 @@
   "movimiento": null,
   "ventaja": 0.172,
   "prob_aprendida": 0.515,
-  "acierto": null
+  "acierto": true,
+  "marcador": "2-2"
  },
  "1550235|Shots.1x2|Away": {
   "partido_id": 1550235,
@@ -19284,7 +19288,7 @@
   "valor_mercado": -0.027,
   "movimiento": null,
   "ventaja": 0.135,
-  "prob_aprendida": 0.616,
+  "prob_aprendida": 0.601,
   "acierto": null
  },
  "1552261|To Win Either Half|Home": {
@@ -19298,15 +19302,15 @@
   "tipo": "resultado",
   "texto": "Cambuur gana alguna de las dos partes",
   "cuota": 1.8,
-  "frecuencia": 0.8,
+  "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
   "valor_mercado": 0.029,
   "movimiento": null,
-  "ventaja": 0.244,
-  "prob_aprendida": 0.628,
+  "ventaja": 0.194,
+  "prob_aprendida": 0.618,
   "acierto": null
  },
  "1552261|Double Chance|Home/Draw": {
@@ -19320,15 +19324,15 @@
   "tipo": "resultado",
   "texto": "Cambuur o empate",
   "cuota": 1.57,
-  "frecuencia": 0.8,
+  "frecuencia": 0.75,
   "jugador_id": null,
   "jugador": null,
   "campo": null,
   "n": null,
   "valor_mercado": 0.0,
   "movimiento": null,
-  "ventaja": 0.163,
-  "prob_aprendida": 0.646,
+  "ventaja": 0.113,
+  "prob_aprendida": 0.639,
   "acierto": null
  },
  "1570066|Total - Away|Over 0.5": {
@@ -19373,7 +19377,29 @@
   "valor_mercado": 0.0,
   "movimiento": null,
   "ventaja": 0.201,
-  "prob_aprendida": 0.634,
+  "prob_aprendida": 0.635,
+  "acierto": null
+ },
+ "1557517|Both Teams Score|Yes": {
+  "partido_id": 1557517,
+  "fecha": "2026-12-20T17:30",
+  "competicion": "Premier",
+  "local": "Arsenal",
+  "visitante": "Manchester United",
+  "mercado": "Both Teams Score",
+  "opcion": "Yes",
+  "tipo": "goles",
+  "texto": "Ambos marcan en Arsenal–Manchester United",
+  "cuota": 1.7,
+  "frecuencia": 0.75,
+  "jugador_id": null,
+  "jugador": null,
+  "campo": null,
+  "n": null,
+  "valor_mercado": 0.0,
+  "movimiento": null,
+  "ventaja": 0.162,
+  "prob_aprendida": 0.614,
   "acierto": null
  }
 }

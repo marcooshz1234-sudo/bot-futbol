@@ -169,12 +169,12 @@
    "nivel": 2,
    "liga": "Segunda División",
    "ultimos": [
+    "E",
     "V",
     "V",
     "D",
     "V",
-    "V",
-    "D"
+    "V"
    ]
   },
   "visitante": {
@@ -205,8 +205,8 @@
     "V",
     "V",
     "V",
-    "E",
     "V",
+    "E",
     "V"
    ]
   },
@@ -236,11 +236,11 @@
    "liga": "Segunda División RFEF - Group 2",
    "ultimos": [
     "E",
+    "E",
     "V",
     "E",
     "D",
-    "E",
-    "V"
+    "E"
    ]
   },
   "visitante": {
@@ -249,7 +249,7 @@
    "liga": "La Liga",
    "ultimos": [
     "V",
-    "D",
+    "V",
     "D",
     "D",
     "D",
@@ -281,12 +281,12 @@
    "nivel": 1,
    "liga": "La Liga",
    "ultimos": [
-    "V",
-    "V",
-    "D",
-    "D",
     "E",
-    "V"
+    "V",
+    "V",
+    "D",
+    "D",
+    "E"
    ]
   },
   "sede": "Estadio Municipal de Anduva",
@@ -314,12 +314,12 @@
    "nivel": 1,
    "liga": "La Liga",
    "ultimos": [
+    "D",
     "V",
     "V",
     "E",
     "V",
-    "E",
-    "D"
+    "E"
    ]
   },
   "sede": "Estadio Cerro del Espino",
@@ -347,12 +347,12 @@
    "nivel": 1,
    "liga": "La Liga",
    "ultimos": [
+    "E",
     "V",
     "V",
     "E",
     "V",
-    "V",
-    "D"
+    "V"
    ]
   },
   "sede": null,
@@ -367,12 +367,12 @@
    "nivel": 4,
    "liga": "Segunda División RFEF - Group 1",
    "ultimos": [
+    "D",
     "E",
     "V",
     "V",
     "E",
-    "E",
-    "D"
+    "E"
    ]
   },
   "visitante": {
@@ -381,15 +381,147 @@
    "liga": "La Liga",
    "ultimos": [
     "E",
+    "E",
     "D",
     "D",
-    "V",
     "V",
     "V"
    ]
   },
   "sede": "Estadio Municipal da Lomba",
   "estadio_local": "Estadio A Lomba",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 0
+ },
+ "1654374": {
+  "local": {
+   "nombre": "Cadiz",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "E",
+    "D",
+    "V",
+    "D",
+    "V",
+    "E"
+   ]
+  },
+  "visitante": {
+   "nombre": "Sporting Gijon",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "E",
+    "E",
+    "V",
+    "D",
+    "D",
+    "E"
+   ]
+  },
+  "sede": "JP Financial Estadio",
+  "estadio_local": "JP Financial Estadio",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 0
+ },
+ "1654369": {
+  "local": {
+   "nombre": "FC Andorra",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "V",
+    "V",
+    "V",
+    "D",
+    "D",
+    "D"
+   ]
+  },
+  "visitante": {
+   "nombre": "Tenerife",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "D",
+    "V",
+    "E",
+    "V",
+    "D",
+    "E"
+   ]
+  },
+  "sede": "Estadi de la FAF",
+  "estadio_local": "Estadi Nacional",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 1
+ },
+ "1654375": {
+  "local": {
+   "nombre": "Granada CF",
+   "nivel": 2,
+   "liga": "Segunda División",
+   "ultimos": [
+    "E",
+    "D",
+    "E",
+    "V",
+    "V",
+    "E"
+   ]
+  },
+  "visitante": {
+   "nombre": "Athletic Club",
+   "nivel": 1,
+   "liga": "La Liga",
+   "ultimos": [
+    "E",
+    "V",
+    "E",
+    "V",
+    "V",
+    "D"
+   ]
+  },
+  "sede": null,
+  "estadio_local": "Estadio Nuevo Los Cármenes",
+  "local_fuera_de_su_campo": false,
+  "en_campo_visitante": false,
+  "aplazamientos": 0
+ },
+ "1654376": {
+  "local": {
+   "nombre": "Real Ávila",
+   "nivel": 4,
+   "liga": "Segunda División RFEF - Group 5",
+   "ultimos": [
+    "E",
+    "V",
+    "V",
+    "D",
+    "V",
+    "D"
+   ]
+  },
+  "visitante": {
+   "nombre": "Real Madrid",
+   "nivel": 1,
+   "liga": "La Liga",
+   "ultimos": [
+    "V",
+    "V",
+    "E",
+    "V",
+    "D",
+    "V"
+   ]
+  },
+  "sede": null,
+  "estadio_local": "Estadio Municipal Adolfo Suárez",
   "local_fuera_de_su_campo": false,
   "en_campo_visitante": false,
   "aplazamientos": 0

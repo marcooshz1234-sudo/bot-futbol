@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13 21:04",
+ "generado": "2026-12-14 03:03",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -7,181 +7,6 @@
   "ultimos_partidos": 10
  },
  "dias": {
-  "2026-12-14": {
-   "picks": [
-    {
-     "partido_id": 1557512,
-     "fecha": "2026-12-14T21:00",
-     "competicion": "Premier",
-     "liga_id": 39,
-     "local": "Hull City",
-     "visitante": "Tottenham",
-     "mercado": "Shots.1x2",
-     "opcion": "Away",
-     "tipo": "tiros",
-     "texto": "Tottenham hace más tiros",
-     "cuota": 1.44,
-     "frecuencia": 0.75,
-     "ventaja": 0.056,
-     "detalle": "Hull City 7/10 · Tottenham 8/10",
-     "movimiento": 0.083,
-     "cuota_inicial": 1.33,
-     "arbitro": "Tony Harrington",
-     "arbitro_tarjetas": 4.3,
-     "posiciones": [
-      11,
-      12,
-      20
-     ],
-     "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.487
-    }
-   ],
-   "mejores_por_partido": [
-    {
-     "partido_id": 1557512,
-     "fecha": "2026-12-14T21:00",
-     "competicion": "Premier",
-     "liga_id": 39,
-     "local": "Hull City",
-     "visitante": "Tottenham",
-     "mercado": "Shots.1x2",
-     "opcion": "Away",
-     "tipo": "tiros",
-     "texto": "Tottenham hace más tiros",
-     "cuota": 1.44,
-     "frecuencia": 0.75,
-     "ventaja": 0.056,
-     "detalle": "Hull City 7/10 · Tottenham 8/10",
-     "movimiento": 0.083,
-     "cuota_inicial": 1.33,
-     "arbitro": "Tony Harrington",
-     "arbitro_tarjetas": 4.3,
-     "posiciones": [
-      11,
-      12,
-      20
-     ],
-     "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.487
-    }
-   ],
-   "combis": {
-    "segura": null,
-    "cuota_3": null,
-    "loca": null,
-    "doble": null
-   },
-   "estilos": {
-    "tema": {
-     "picks": [
-      {
-       "partido_id": 1576561,
-       "fecha": "2026-12-14T19:45",
-       "competicion": "Segunda Liga",
-       "liga_id": 95,
-       "local": "Felgueiras 1932",
-       "visitante": "Torreense",
-       "mercado": "Both Teams Score",
-       "opcion": "Yes",
-       "tipo": "goles",
-       "texto": "Ambos marcan en Felgueiras 1932–Torreense",
-       "cuota": 1.8,
-       "frecuencia": 0.65,
-       "ventaja": 0.094,
-       "detalle": "Felgueiras 1932 6/10 · Torreense 7/10",
-       "valor_mercado": 0.04,
-       "movimiento": 0.0,
-       "cuota_inicial": 1.8,
-       "arbitro": "Joao Pinheiro",
-       "arbitro_tarjetas": 4.5,
-       "prob_aprendida": 0.576
-      },
-      {
-       "partido_id": 1550231,
-       "fecha": "2026-12-14T20:45",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Juventus",
-       "visitante": "Monza",
-       "mercado": "Goals Over/Under - Second Half",
-       "opcion": "Over 1.5",
-       "tipo": "goles",
-       "texto": "Más de 1,5 goles en la 2ª parte del Juventus–Monza",
-       "cuota": 1.91,
-       "frecuencia": 0.65,
-       "ventaja": 0.126,
-       "detalle": "Juventus 7/10 · Monza 6/10",
-       "valor_mercado": -0.015,
-       "movimiento": 0.044,
-       "cuota_inicial": 1.83,
-       "arbitro": "Matteo Marchetti",
-       "arbitro_tarjetas": 2.2,
-       "posiciones": [
-        7,
-        14,
-        20
-       ],
-       "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.571
-      }
-     ],
-     "cuota": 3.44,
-     "titulo": "⚽ LUNES DE GOLES",
-     "tema": "goles"
-    },
-    "atreve": {
-     "picks": [
-      {
-       "partido_id": 1576559,
-       "fecha": "2026-12-14T21:45",
-       "competicion": "Segunda Liga",
-       "liga_id": 95,
-       "local": "Chaves",
-       "visitante": "FC Porto B",
-       "mercado": "Total Corners (1st Half)",
-       "opcion": "Over 4",
-       "tipo": "corners",
-       "texto": "Más de 4 córners en la 1ª parte en Chaves–FC Porto B",
-       "cuota": 2.05,
-       "frecuencia": 0.769,
-       "ventaja": 0.281,
-       "detalle": "Chaves 5/7 · FC Porto B 5/6",
-       "valor_mercado": 0.306,
-       "arbitro": "Flavio Jesus",
-       "arbitro_tarjetas": 2.7,
-       "prob_aprendida": 0.619
-      },
-      {
-       "partido_id": 1570062,
-       "fecha": "2026-12-14T20:30",
-       "competicion": "Segunda",
-       "liga_id": 141,
-       "local": "Eldense",
-       "visitante": "FC Andorra",
-       "mercado": "Away Corners Over/Under",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "FC Andorra hace más de 4,5 córners",
-       "cuota": 2.1,
-       "frecuencia": 0.75,
-       "ventaja": 0.274,
-       "detalle": "Eldense (en contra) 5/8 · FC Andorra 7/8",
-       "valor_mercado": 0.071,
-       "posiciones": [
-        15,
-        18,
-        22
-       ],
-       "contexto": "peor_igualado_abajo",
-       "prob_aprendida": 0.538
-      }
-     ],
-     "cuota": 4.3
-    }
-   },
-   "combis_partido": []
-  },
   "2026-12-20": {
    "picks": [
     {
@@ -196,9 +21,9 @@
      "tipo": "resultado",
      "texto": "Cambuur gana alguna de las dos partes",
      "cuota": 1.8,
-     "frecuencia": 0.8,
-     "ventaja": 0.244,
-     "detalle": "Cambuur 8/10 · Groningen 8/10",
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Cambuur 7/10 · Groningen 8/10",
      "valor_mercado": 0.029,
      "posiciones": [
       12,
@@ -206,31 +31,7 @@
       18
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.628
-    },
-    {
-     "partido_id": 1550242,
-     "fecha": "2026-12-20T18:00",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Genoa",
-     "visitante": "Udinese",
-     "mercado": "Match Winner",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Gana el Genoa",
-     "cuota": 2.15,
-     "frecuencia": 0.6,
-     "ventaja": 0.135,
-     "detalle": "Genoa 5/10 · Udinese 7/10",
-     "valor_mercado": -0.027,
-     "posiciones": [
-      11,
-      20,
-      20
-     ],
-     "contexto": "mejor_lejos_abajo",
-     "prob_aprendida": 0.616
+     "prob_aprendida": 0.618
     },
     {
      "partido_id": 1550239,
@@ -254,7 +55,31 @@
       20
      ],
      "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.634
+     "prob_aprendida": 0.635
+    },
+    {
+     "partido_id": 1550242,
+     "fecha": "2026-12-20T18:00",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Genoa",
+     "visitante": "Udinese",
+     "mercado": "Match Winner",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Gana el Genoa",
+     "cuota": 2.15,
+     "frecuencia": 0.6,
+     "ventaja": 0.135,
+     "detalle": "Genoa 5/10 · Udinese 7/10",
+     "valor_mercado": -0.027,
+     "posiciones": [
+      11,
+      20,
+      20
+     ],
+     "contexto": "mejor_lejos_abajo",
+     "prob_aprendida": 0.601
     },
     {
      "partido_id": 1552261,
@@ -268,9 +93,9 @@
      "tipo": "resultado",
      "texto": "Cambuur o empate",
      "cuota": 1.57,
-     "frecuencia": 0.8,
-     "ventaja": 0.163,
-     "detalle": "Cambuur 8/10 · Groningen 8/10",
+     "frecuencia": 0.75,
+     "ventaja": 0.113,
+     "detalle": "Cambuur 7/10 · Groningen 8/10",
      "valor_mercado": 0.0,
      "posiciones": [
       12,
@@ -278,7 +103,33 @@
       18
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.646
+     "prob_aprendida": 0.639
+    },
+    {
+     "partido_id": 1557517,
+     "fecha": "2026-12-20T17:30",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Arsenal",
+     "visitante": "Manchester United",
+     "mercado": "Both Teams Score",
+     "opcion": "Yes",
+     "tipo": "goles",
+     "texto": "Ambos marcan en Arsenal–Manchester United",
+     "cuota": 1.7,
+     "frecuencia": 0.75,
+     "ventaja": 0.162,
+     "detalle": "Arsenal 8/10 · Manchester United 7/10",
+     "valor_mercado": 0.0,
+     "prob_xg": 0.728,
+     "xg_esperado": 3.92,
+     "posiciones": [
+      1,
+      19,
+      20
+     ],
+     "contexto": "total_abismo_medio",
+     "prob_aprendida": 0.614
     }
    ],
    "mejores_por_partido": [
@@ -294,9 +145,9 @@
      "tipo": "resultado",
      "texto": "Cambuur gana alguna de las dos partes",
      "cuota": 1.8,
-     "frecuencia": 0.8,
-     "ventaja": 0.244,
-     "detalle": "Cambuur 8/10 · Groningen 8/10",
+     "frecuencia": 0.75,
+     "ventaja": 0.194,
+     "detalle": "Cambuur 7/10 · Groningen 8/10",
      "valor_mercado": 0.029,
      "posiciones": [
       12,
@@ -304,31 +155,7 @@
       18
      ],
      "contexto": "peor_lejos_medio",
-     "prob_aprendida": 0.628
-    },
-    {
-     "partido_id": 1550242,
-     "fecha": "2026-12-20T18:00",
-     "competicion": "Serie A",
-     "liga_id": 135,
-     "local": "Genoa",
-     "visitante": "Udinese",
-     "mercado": "Match Winner",
-     "opcion": "Home",
-     "tipo": "resultado",
-     "texto": "Gana el Genoa",
-     "cuota": 2.15,
-     "frecuencia": 0.6,
-     "ventaja": 0.135,
-     "detalle": "Genoa 5/10 · Udinese 7/10",
-     "valor_mercado": -0.027,
-     "posiciones": [
-      11,
-      20,
-      20
-     ],
-     "contexto": "mejor_lejos_abajo",
-     "prob_aprendida": 0.616
+     "prob_aprendida": 0.618
     },
     {
      "partido_id": 1550239,
@@ -352,7 +179,57 @@
       20
      ],
      "contexto": "peor_igualado_medio",
-     "prob_aprendida": 0.634
+     "prob_aprendida": 0.635
+    },
+    {
+     "partido_id": 1550242,
+     "fecha": "2026-12-20T18:00",
+     "competicion": "Serie A",
+     "liga_id": 135,
+     "local": "Genoa",
+     "visitante": "Udinese",
+     "mercado": "Match Winner",
+     "opcion": "Home",
+     "tipo": "resultado",
+     "texto": "Gana el Genoa",
+     "cuota": 2.15,
+     "frecuencia": 0.6,
+     "ventaja": 0.135,
+     "detalle": "Genoa 5/10 · Udinese 7/10",
+     "valor_mercado": -0.027,
+     "posiciones": [
+      11,
+      20,
+      20
+     ],
+     "contexto": "mejor_lejos_abajo",
+     "prob_aprendida": 0.601
+    },
+    {
+     "partido_id": 1557517,
+     "fecha": "2026-12-20T17:30",
+     "competicion": "Premier",
+     "liga_id": 39,
+     "local": "Arsenal",
+     "visitante": "Manchester United",
+     "mercado": "Both Teams Score",
+     "opcion": "Yes",
+     "tipo": "goles",
+     "texto": "Ambos marcan en Arsenal–Manchester United",
+     "cuota": 1.7,
+     "frecuencia": 0.75,
+     "ventaja": 0.162,
+     "detalle": "Arsenal 8/10 · Manchester United 7/10",
+     "valor_mercado": 0.0,
+     "prob_xg": 0.728,
+     "xg_esperado": 3.92,
+     "posiciones": [
+      1,
+      19,
+      20
+     ],
+     "contexto": "total_abismo_medio",
+     "prob_aprendida": 0.614
     }
    ],
    "combis": {
@@ -364,30 +241,6 @@
    "estilos": {
     "liga": {
      "picks": [
-      {
-       "partido_id": 1550242,
-       "fecha": "2026-12-20T18:00",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Genoa",
-       "visitante": "Udinese",
-       "mercado": "Match Winner",
-       "opcion": "Home",
-       "tipo": "resultado",
-       "texto": "Gana el Genoa",
-       "cuota": 2.15,
-       "frecuencia": 0.6,
-       "ventaja": 0.135,
-       "detalle": "Genoa 5/10 · Udinese 7/10",
-       "valor_mercado": -0.027,
-       "posiciones": [
-        11,
-        20,
-        20
-       ],
-       "contexto": "mejor_lejos_abajo",
-       "prob_aprendida": 0.616
-      },
       {
        "partido_id": 1550239,
        "fecha": "2026-12-20T20:45",
@@ -410,7 +263,31 @@
         20
        ],
        "contexto": "peor_igualado_medio",
-       "prob_aprendida": 0.634
+       "prob_aprendida": 0.635
+      },
+      {
+       "partido_id": 1550242,
+       "fecha": "2026-12-20T18:00",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Genoa",
+       "visitante": "Udinese",
+       "mercado": "Match Winner",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Gana el Genoa",
+       "cuota": 2.15,
+       "frecuencia": 0.6,
+       "ventaja": 0.135,
+       "detalle": "Genoa 5/10 · Udinese 7/10",
+       "valor_mercado": -0.027,
+       "posiciones": [
+        11,
+        20,
+        20
+       ],
+       "contexto": "mejor_lejos_abajo",
+       "prob_aprendida": 0.601
       },
       {
        "partido_id": 1550240,
@@ -436,7 +313,7 @@
         20
        ],
        "contexto": "total_lejos_medio",
-       "prob_aprendida": 0.59
+       "prob_aprendida": 0.592
       }
      ],
      "cuota": 6.1,
@@ -457,9 +334,9 @@
        "tipo": "resultado",
        "texto": "Cambuur gana alguna de las dos partes",
        "cuota": 1.8,
-       "frecuencia": 0.8,
-       "ventaja": 0.244,
-       "detalle": "Cambuur 8/10 · Groningen 8/10",
+       "frecuencia": 0.75,
+       "ventaja": 0.194,
+       "detalle": "Cambuur 7/10 · Groningen 8/10",
        "valor_mercado": 0.029,
        "posiciones": [
         12,
@@ -467,7 +344,7 @@
         18
        ],
        "contexto": "peor_lejos_medio",
-       "prob_aprendida": 0.628
+       "prob_aprendida": 0.618
       },
       {
        "partido_id": 1552266,
@@ -507,19 +384,19 @@
        "tipo": "goles",
        "texto": "Ambos marcan en Arsenal–Manchester United",
        "cuota": 1.7,
-       "frecuencia": 0.7,
-       "ventaja": 0.112,
-       "detalle": "Arsenal 8/10 · Manchester United 6/10",
+       "frecuencia": 0.75,
+       "ventaja": 0.162,
+       "detalle": "Arsenal 8/10 · Manchester United 7/10",
        "valor_mercado": 0.0,
-       "prob_xg": 0.726,
-       "xg_esperado": 3.9,
+       "prob_xg": 0.728,
+       "xg_esperado": 3.92,
        "posiciones": [
         1,
         19,
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.613
+       "prob_aprendida": 0.614
       }
      ],
      "cuota": 5.35

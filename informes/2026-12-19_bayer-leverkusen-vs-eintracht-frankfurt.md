@@ -1,7 +1,7 @@
 # Bayer Leverkusen – Eintracht Frankfurt
 **Bundesliga** · Regular Season - 14 · 19/12/2026 15:30 (hora España) · BayArena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 13/12 21:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 21:00_
@@ -54,53 +54,53 @@ _Actualizadas: 13/12 21:00_
 ## Estadísticas de equipo
 | | Bayer Leverkusen (total) | Bayer Leverkusen en casa | Eintracht Frankfurt (total) | Eintracht Frankfurt fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 11 | 16 | 9 |
-| Forma (últimos 5) | VVDVV | VVDVD | EVVEV | EEEVD |
-| Balance | 15V 1E 5D | 8V 0E 3D | 8V 5E 3D | 3V 4E 2D |
-| Goles a favor / partido | 2,67 | 2,91 | 2,56 | 2,89 |
-| Goles en contra / partido | 1,29 | 1,27 | 1,75 | 2,00 |
+| Partidos analizados | 22 | 11 | 16 | 9 |
+| Forma (últimos 5) | VVVDV | VVDVD | EVVEV | EEEVD |
+| Balance | 16V 1E 5D | 8V 0E 3D | 8V 5E 3D | 3V 4E 2D |
+| Goles a favor / partido | 2,68 | 2,91 | 2,56 | 2,89 |
+| Goles en contra / partido | 1,23 | 1,27 | 1,75 | 2,00 |
 | Goles a favor 1ª parte | 1,05 | 0,91 | 1,50 | 1,89 |
-| Goles a favor 2ª parte | 1,62 | 2,00 | 1,06 | 1,00 |
-| Goles en contra 1ª parte | 0,62 | 0,73 | 0,69 | 0,89 |
-| Goles en contra 2ª parte | 0,67 | 0,55 | 1,06 | 1,11 |
+| Goles a favor 2ª parte | 1,64 | 2,00 | 1,06 | 1,00 |
+| Goles en contra 1ª parte | 0,59 | 0,73 | 0,69 | 0,89 |
+| Goles en contra 2ª parte | 0,64 | 0,55 | 1,06 | 1,11 |
 | Más de 1,5 goles | 95% | 91% | 81% | 89% |
-| Más de 2,5 goles | 76% | 73% | 81% | 89% |
-| Más de 3,5 goles | 57% | 64% | 75% | 89% |
-| Ambos marcan | 48% | 45% | 69% | 67% |
-| Portería a cero | 43% | 45% | 19% | 11% |
-| Se queda sin marcar | 10% | 9% | 12% | 22% |
-| xG a favor | 2,48 | 2,56 | 1,93 | 1,61 |
-| xG en contra | 1,29 | 1,13 | 1,94 | 2,29 |
-| Tiros / partido | 19,8 | 19,7 | 16,4 | 15,0 |
-| Tiros a puerta / partido | 7,0 | 7,3 | 5,9 | 5,2 |
-| Tiros recibidos | 11,3 | 10,3 | 16,2 | 17,2 |
+| Más de 2,5 goles | 77% | 73% | 81% | 89% |
+| Más de 3,5 goles | 55% | 64% | 75% | 89% |
+| Ambos marcan | 45% | 45% | 69% | 67% |
+| Portería a cero | 45% | 45% | 19% | 11% |
+| Se queda sin marcar | 9% | 9% | 12% | 22% |
+| xG a favor | 2,47 | 2,56 | 1,93 | 1,61 |
+| xG en contra | 1,27 | 1,13 | 1,94 | 2,29 |
+| Tiros / partido | 19,7 | 19,7 | 16,4 | 15,0 |
+| Tiros a puerta / partido | 6,9 | 7,3 | 5,9 | 5,2 |
+| Tiros recibidos | 11,2 | 10,3 | 16,2 | 17,2 |
 | Tiros a puerta recibidos | 3,8 | 3,5 | 5,5 | 6,0 |
 | Posesión media % | 60 | 59 | 51 | 52 |
-| Córners a favor | 7,8 | 9,6 | 6,3 | 5,4 |
+| Córners a favor | 7,7 | 9,6 | 6,3 | 5,4 |
 | Córners en contra | 3,7 | 3,6 | 4,9 | 5,0 |
 | Córners a favor 1ª parte | 3,5 | 4,3 | 3,3 | 3,2 |
-| Córners a favor 2ª parte | 4,3 | 5,3 | 2,9 | 2,1 |
-| Córners totales del partido | 11,5 | 13,3 | 11,1 | 10,4 |
-| Córners totales 1ª parte | 5,6 | 6,1 | 5,7 | 5,4 |
+| Córners a favor 2ª parte | 4,2 | 5,3 | 2,9 | 2,1 |
+| Córners totales del partido | 11,4 | 13,3 | 11,1 | 10,4 |
+| Córners totales 1ª parte | 5,5 | 6,1 | 5,7 | 5,4 |
 | Córners totales 2ª parte | 5,8 | 6,9 | 5,4 | 5,0 |
-| Más de 8,5 córners | 57% | 73% | 73% | 62% |
-| Más de 9,5 córners | 52% | 73% | 60% | 38% |
-| Más de 10,5 córners | 52% | 73% | 53% | 38% |
-| Faltas cometidas | 11,2 | 11,1 | 11,2 | 11,0 |
-| Faltas recibidas | 10,5 | 9,7 | 11,3 | 11,4 |
+| Más de 8,5 córners | 59% | 73% | 73% | 62% |
+| Más de 9,5 córners | 50% | 73% | 60% | 38% |
+| Más de 10,5 córners | 50% | 73% | 53% | 38% |
+| Faltas cometidas | 11,1 | 11,1 | 11,2 | 11,0 |
+| Faltas recibidas | 10,4 | 9,7 | 11,3 | 11,4 |
 | Amarillas propias | 2,0 | 1,9 | 2,3 | 2,8 |
-| Amarillas del rival | 2,0 | 1,5 | 1,8 | 1,6 |
+| Amarillas del rival | 1,9 | 1,5 | 1,8 | 1,6 |
 | Rojas / partido | 0,05 | 0,09 | 0,07 | 0,12 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Bayer Leverkusen | Recibe Bayer Leverkusen | Tarjetas Bayer Leverkusen | Goles Eintracht Frankfurt | Recibe Eintracht Frankfurt | Tarjetas Eintracht Frankfurt |
 |---|---|---|---|---|---|---|
 | 1-15' | 7 | 7 | 3 | 9 | 5 | 5 |
-| 16-30' | 7 | 2 | 4 | 5 | 1 | 2 |
+| 16-30' | 8 | 2 | 5 | 5 | 1 | 2 |
 | 31-45' | 8 | 4 | 5 | 10 | 5 | 7 |
-| 46-60' | 10 | 4 | 9 | 3 | 6 | 3 |
+| 46-60' | 11 | 4 | 9 | 3 | 6 | 3 |
 | 61-75' | 7 | 2 | 7 | 7 | 3 | 7 |
-| 76-90' | 17 | 8 | 17 | 7 | 8 | 15 |
+| 76-90' | 18 | 8 | 18 | 7 | 8 | 15 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -118,36 +118,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Bayer Leverkusen
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Bundesliga | Werder Bremen 0-3 Bayer Leverkusen | fuera | 6-3 | 18 (5) - 10 (3) | 2-1 |
 | 2026-12-10 | Europa League | Bayer Leverkusen 4-0 Beşiktaş | casa | 12-5 | 22 (6) - 15 (6) | 2-1 |
 | 2026-12-05 | Bundesliga | Bayer Leverkusen 3-1 Borussia Mönchengladbach | casa | 14-2 | 27 (10) - 11 (5) | 1-1 |
 | 2026-12-02 | DFB-Pokal | Bayer Leverkusen 4-5 RB Leipzig | casa | 11-10 | 21 (4) - 18 (7) | 5-1 |
 | 2026-11-29 | Bundesliga | Borussia Dortmund 1-2 Bayer Leverkusen | fuera | 5-2 | 25 (7) - 13 (4) | 1-2 |
 | 2026-11-26 | Europa League | Dinamo Zagreb 0-2 Bayer Leverkusen | fuera | 6-6 | 9 (2) - 14 (3) | 1-3 |
-| 2026-11-21 | Bundesliga | Bayer Leverkusen 4-0 SC Paderborn 07 | casa | 8-3 | 20 (10) - 8 (1) | 2-0 |
 
 ## Jugadores de Bayer Leverkusen
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Aleix García | M | 21 | 1879 | 1 | 8 | 20 | 1,0 | 6 | 0,3 | 6 | 9 | 0,4 | 5 | 0 |
-| E. Tapsoba | D | 21 | 1760 | 2 | 1 | 15 | 0,7 | 5 | 0,2 | 11 | 7 | 0,3 | 2 | 0 |
-| Miguel Gutiérrez | D | 19 | 1610 | 1 | 4 | 14 | 0,7 | 5 | 0,3 | 21 | 14 | 0,7 | 4 | 0 |
-| M. Flekken | G | 17 | 1530 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| I. Maza | M | 19 | 1530 | 5 | 4 | 48 | 2,5 | 14 | 0,7 | 24 | 27 | 1,4 | 3 | 0 |
+| Aleix García | M | 22 | 1969 | 1 | 9 | 20 | 0,9 | 6 | 0,3 | 7 | 9 | 0,4 | 6 | 0 |
+| E. Tapsoba | D | 22 | 1850 | 2 | 1 | 16 | 0,7 | 5 | 0,2 | 11 | 9 | 0,4 | 2 | 0 |
+| Miguel Gutiérrez | D | 20 | 1700 | 1 | 4 | 14 | 0,7 | 5 | 0,2 | 22 | 14 | 0,7 | 4 | 0 |
+| M. Flekken | G | 18 | 1620 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| I. Maza | M | 20 | 1614 | 5 | 5 | 53 | 2,6 | 15 | 0,8 | 26 | 27 | 1,4 | 3 | 0 |
 | P. Schick | F | 21 | 1515 | 18 | 3 | 65 | 3,1 | 32 | 1,5 | 14 | 17 | 0,8 | 1 | 0 |
+| J. Quansah | D | 21 | 1503 | 5 | 1 | 26 | 1,2 | 8 | 0,4 | 17 | 13 | 0,6 | 4 | 0 |
 | F. Medina | D | 19 | 1490 | 2 | 0 | 10 | 0,5 | 6 | 0,3 | 21 | 10 | 0,5 | 5 | 1 |
-| J. Quansah | D | 20 | 1419 | 5 | 1 | 26 | 1,3 | 8 | 0,4 | 17 | 13 | 0,7 | 3 | 0 |
-| Afonso Moreira | M | 20 | 1352 | 3 | 4 | 42 | 2,1 | 21 | 1,1 | 15 | 29 | 1,4 | 2 | 0 |
-| E. Fernández | M | 20 | 1325 | 3 | 1 | 13 | 0,7 | 5 | 0,2 | 19 | 26 | 1,3 | 5 | 0 |
-| M. Tillman | M | 20 | 964 | 2 | 3 | 15 | 0,8 | 7 | 0,3 | 14 | 20 | 1,0 | 1 | 0 |
-| M. Diaby | M | 14 | 811 | 1 | 2 | 14 | 1,0 | 4 | 0,3 | 9 | 2 | 0,1 | 2 | 0 |
-| L. Badé | D | 12 | 797 | 0 | 0 | 6 | 0,5 | 0 | 0,0 | 17 | 1 | 0,1 | 3 | 0 |
-| N. Tella | M | 13 | 594 | 1 | 3 | 28 | 2,2 | 9 | 0,7 | 10 | 8 | 0,6 | 1 | 0 |
+| Afonso Moreira | M | 21 | 1441 | 4 | 4 | 44 | 2,1 | 22 | 1,0 | 16 | 31 | 1,5 | 2 | 0 |
+| E. Fernández | M | 21 | 1415 | 3 | 1 | 13 | 0,6 | 5 | 0,2 | 20 | 29 | 1,4 | 5 | 0 |
+| M. Tillman | M | 21 | 970 | 3 | 3 | 16 | 0,8 | 8 | 0,4 | 14 | 20 | 1,0 | 1 | 0 |
+| L. Badé | D | 13 | 887 | 0 | 0 | 6 | 0,5 | 0 | 0,0 | 17 | 1 | 0,1 | 3 | 0 |
+| M. Diaby | M | 15 | 877 | 1 | 3 | 15 | 1,0 | 4 | 0,3 | 9 | 2 | 0,1 | 2 | 0 |
+| N. Tella | F | 14 | 618 | 1 | 3 | 29 | 2,1 | 10 | 0,7 | 10 | 9 | 0,6 | 1 | 0 |
 | Lucas Vázquez | M | 11 | 587 | 2 | 0 | 6 | 0,5 | 3 | 0,3 | 9 | 12 | 1,1 | 1 | 0 |
 | R. Andrich | M | 12 | 520 | 1 | 0 | 8 | 0,7 | 4 | 0,3 | 13 | 4 | 0,3 | 1 | 0 |
+| Christian Kofane | F | 13 | 435 | 6 | 0 | 22 | 1,7 | 8 | 0,6 | 11 | 6 | 0,5 | 0 | 0 |
 | J. Hofmann | M | 14 | 397 | 3 | 1 | 11 | 0,8 | 7 | 0,5 | 2 | 2 | 0,1 | 1 | 0 |
 | J. Blaswich | G | 4 | 390 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,5 | 0 | 0 |
-| Christian Kofane | F | 12 | 345 | 5 | 0 | 20 | 1,7 | 7 | 0,6 | 9 | 5 | 0,4 | 0 | 0 |
-| G. Doué | D | 6 | 148 | 0 | 1 | 1 | 0,2 | 0 | 0,0 | 3 | 1 | 0,2 | 1 | 0 |
+| G. Doué | D | 7 | 154 | 0 | 1 | 1 | 0,1 | 0 | 0,0 | 3 | 1 | 0,1 | 1 | 0 |
 
 ## Últimos partidos de Eintracht Frankfurt
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

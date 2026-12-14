@@ -1,15 +1,15 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 833 · aciertos: 518 (62%) · beneficio a 1 € por pick: -71.95 €
+Picks ya jugados: 837 · aciertos: 519 (62%) · beneficio a 1 € por pick: -74.22 €
 
 ## Por tipo
 
 | Tipo | Aciertos | Picks | % | Beneficio (1 €) |
 |---|---|---|---|---|
-| corners | 41 | 64 | 64% | +3.43 € |
-| goles | 171 | 267 | 64% | -21.64 € |
 | jugador | 163 | 255 | 64% | -29.92 € |
-| resultado | 99 | 165 | 60% | -11.57 € |
+| goles | 171 | 268 | 64% | -22.64 € |
+| corners | 42 | 66 | 64% | +3.16 € |
+| resultado | 99 | 166 | 60% | -12.57 € |
 | tarjetas | 31 | 54 | 57% | -4.77 € |
 | tiros | 9 | 16 | 56% | -1.46 € |
 | fueras de juego | 3 | 9 | 33% | -4.32 € |
@@ -27,10 +27,10 @@ Picks ya jugados: 833 · aciertos: 518 (62%) · beneficio a 1 € por pick: -71.
 | Goals Over/Under · Over 1.5 | 33 | 42 | 79% |
 | To Win Either Half · Home | 14 | 18 | 78% |
 | Goals Over/Under · Over 2.5 | 15 | 20 | 75% |
-| Away Corners Over/Under · Over 3.5 | 11 | 15 | 73% |
 | Double Chance · Home/Draw | 16 | 22 | 73% |
 | Total - Home · Over 1.5 | 5 | 7 | 71% |
 | Double Chance · Home/Away | 17 | 24 | 71% |
+| Away Corners Over/Under · Over 3.5 | 12 | 17 | 71% |
 | Goals Over/Under - Second Half · Over 1.5 | 14 | 20 | 70% |
 | Goals Over/Under First Half · Over 0.5 | 31 | 45 | 69% |
 | Home Team Total Cards · Over 1.5 | 24 | 36 | 67% |
@@ -44,9 +44,9 @@ Picks ya jugados: 833 · aciertos: 518 (62%) · beneficio a 1 € por pick: -71.
 | Total - Home · Over 0.5 | 16 | 26 | 62% |
 | Shots.1x2 · Away | 6 | 10 | 60% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
-| Match Winner · Home | 20 | 35 | 57% |
 | Corners Over Under · Over 9.5 | 4 | 7 | 57% |
-| Total - Away · Over 0.5 | 30 | 53 | 57% |
+| Total - Away · Over 0.5 | 30 | 54 | 56% |
+| Match Winner · Home | 20 | 36 | 56% |
 | Match Winner · Away | 13 | 24 | 54% |
 | Away Team Total Cards · Over 1.5 | 4 | 8 | 50% |
 | Total - Away · Over 1.5 | 2 | 4 | 50% |
@@ -65,7 +65,7 @@ Picks ya jugados: 833 · aciertos: 518 (62%) · beneficio a 1 € por pick: -71.
 
 ## Últimos días
 
-### 2026-12-13 · 7/10
+### 2026-12-13 · 8/14
 - ✅ Amarante hace más de 3,5 córners · 1.73 (0-2)
 - ✅ Academica hace más de 3,5 córners · 1.73 (2-3)
 - ✅ Más de 8,5 córners en Lazio–AS Roma · 1.67 (2-1)
@@ -76,6 +76,10 @@ Picks ya jugados: 833 · aciertos: 518 (62%) · beneficio a 1 € por pick: -71.
 - ✅ Más de 9,5 córners en Casa Pia–Nacional · 1.73 (0-1)
 - ✅ Fiorentina hace más tiros · 1.28 (1-0)
 - ❌ Burgos marca · 1.80 (1-0)
+- ❌ Gana el Rapid · 1.70 (2-2)
+- ✅ Uta Arad hace más de 3,5 córners · 1.73 (2-2)
+- ❌ Osasuna marca · 1.80 (5-0)
+- ❌ Tenerife hace más de 3,5 córners · 1.62 (2-1)
 
 ### 2026-12-12 · 16/26
 - ✅ West Brom hace más de 4,5 córners · 1.67 (1-0)

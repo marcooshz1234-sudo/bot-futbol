@@ -10519,7 +10519,12 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.412
-  }
+  },
+  "estado": null,
+  "marcador": [
+   5,
+   0
+  ]
  },
  {
   "tipster": "INSIDER",
@@ -10542,7 +10547,12 @@
    "liga": "La Liga",
    "cuota_bet365": 1.5,
    "prob_cuota": 0.667
-  }
+  },
+  "estado": "verde",
+  "marcador": [
+   5,
+   0
+  ]
  },
  {
   "tipster": "𝐌𝐀𝐗 𝐀𝐍𝐀𝐋𝐈𝐒𝐓𝐀 ⚜️",
@@ -10668,6 +10678,11 @@
   "analisis": {
    "liga": "La Liga",
    "prob_cuota": 0.667
-  }
+  },
+  "estado": null,
+  "marcador": [
+   5,
+   0
+  ]
  }
 ]
