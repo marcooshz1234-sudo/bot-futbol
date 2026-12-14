@@ -33906,7 +33906,7 @@
     "cuotas": [
       1.8,
       1.73,
-      3.4,
+      2.62,
       2.0,
       3.4,
       1.62
@@ -33921,7 +33921,7 @@
     ],
     "sin_foto": true,
     "sin_porque": true,
-    "cuotas_revisadas": "2026-12-14T21:33"
+    "cuotas_revisadas": "2026-12-14T22:07"
   },
   {
     "id": "2026-12-15-loca-th-noche-2330-hora",
@@ -33936,8 +33936,8 @@
     "cuotas": [
       1.73,
       1.44,
-      1.5,
-      1.4
+      1.44,
+      1.36
     ],
     "origen": "threads_locas",
     "cuota_bet365": 5.23,
@@ -33948,7 +33948,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-14T22:07"
   },
   {
     "id": "2026-12-15-ganadores-copa",
