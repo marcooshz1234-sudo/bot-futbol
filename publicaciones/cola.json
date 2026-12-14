@@ -9908,7 +9908,14 @@
     "resultado": "verde",
     "verde_de": "2026-12-14-pick-seguro-2",
     "enviado": "2026-12-14T21:36",
-    "mensaje_id": 871
+    "mensaje_id": 871,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-14-verde-auto-26-12-14-pick-claude-doble-atalanta-hull",
@@ -9924,6 +9931,13 @@
       "telegram"
     ],
     "enviado": "2026-12-14T21:43",
-    "mensaje_id": 872
+    "mensaje_id": 872,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
