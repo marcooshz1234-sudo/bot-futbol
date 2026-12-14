@@ -10,7 +10,7 @@
    "prob_cuota": 0.311
   },
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 39,
+   "n": 41,
    "verdes": 19,
    "rojos": 6,
    "nulos": 0,
@@ -258,7 +258,7 @@
    "prob_cuota": 31.531
   },
   "Goals Over/Under Over 2.5": {
-   "n": 34,
+   "n": 35,
    "verdes": 18,
    "rojos": 10,
    "nulos": 0,
@@ -404,6 +404,13 @@
    "nulos": 0,
    "unidades": 0.0
   },
+  "Crear apuesta Más de 0.5 goles 1ª mitad + Más de 2.5 goles": {
+   "n": 3,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
   "Home Team Goals Over 0.5": {
    "n": 3,
    "verdes": 0,
@@ -492,13 +499,6 @@
    "unidades": 0.0
   },
   "Ganará cualquier mitad Espanyol": {
-   "n": 2,
-   "verdes": 0,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 0.0
-  },
-  "Crear apuesta Más de 0.5 goles 1ª mitad + Más de 2.5 goles": {
    "n": 2,
    "verdes": 0,
    "rojos": 0,
@@ -1533,7 +1533,7 @@
  },
  "equipo": {
   "—": {
-   "n": 259,
+   "n": 261,
    "verdes": 65,
    "rojos": 29,
    "nulos": 0,
@@ -2233,7 +2233,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 241,
+   "n": 242,
    "verdes": 106,
    "rojos": 46,
    "nulos": 0,
@@ -2242,7 +2242,7 @@
    "prob_cuota": 72.028
   },
   "goles": {
-   "n": 98,
+   "n": 99,
    "verdes": 26,
    "rojos": 14,
    "nulos": 0,
@@ -2307,7 +2307,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 141,
+   "n": 142,
    "verdes": 51,
    "rojos": 28,
    "nulos": 0,
@@ -2325,7 +2325,7 @@
    "prob_cuota": 7.868
   },
   "<1,50": {
-   "n": 70,
+   "n": 71,
    "verdes": 35,
    "rojos": 12,
    "nulos": 0,
@@ -2352,7 +2352,7 @@
  },
  "liga": {
   "?": {
-   "n": 75,
+   "n": 76,
    "verdes": 25,
    "rojos": 7,
    "nulos": 0,
@@ -2388,7 +2388,7 @@
    "prob_cuota": 15.066
   },
   "Copa del Rey": {
-   "n": 31,
+   "n": 32,
    "verdes": 16,
    "rojos": 9,
    "nulos": 0,
@@ -2514,7 +2514,7 @@
  },
  "lado": {
   "partido": {
-   "n": 235,
+   "n": 237,
    "verdes": 49,
    "rojos": 23,
    "nulos": 0,
@@ -2543,7 +2543,7 @@
  },
  "por_que": {
   "—": {
-   "n": 321,
+   "n": 323,
    "verdes": 103,
    "rojos": 59,
    "nulos": 0,
@@ -2617,7 +2617,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 383,
+   "n": 385,
    "verdes": 140,
    "rojos": 66,
    "nulos": 0,

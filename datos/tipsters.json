@@ -10703,5 +10703,24 @@
    "Juntar gol en la 1.ª parte con más de 2,5 tiene sentido: si hay tanto pronto, el partido suele abrirse."
   ],
   "argumento_propio": true
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "-1001550157115/102367",
+  "dia": "2026-12-15",
+  "local": "FC Cartagena",
+  "visitante": "Sevilla",
+  "partido_id": 1654364,
+  "texto": "Más de 2,5 goles en FC Cartagena–Sevilla",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": 1.33,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.752
+  }
  }
 ]
