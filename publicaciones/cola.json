@@ -9662,6 +9662,37 @@
     }
   },
   {
+    "id": "2026-12-14-pick-seguro-3-r",
+    "fecha": "2026-12-14T12:36",
+    "texto": "Os dejo el pick, familia 👇\n\n⚽ Eldense – FC Andorra · 20:30\n\n🍀 Gol en la 1.ª parte de Eldense–FC Andorra @1,40\n🧠 Stake 2/10\n\n🔞 Juega con cabeza",
+    "foto": "publicaciones/media/2026-12-14-pick-seguro-3.tg.jpg",
+    "origen": "claude",
+    "directo": true,
+    "sel": [
+      "1570062|Goals Over/Under First Half|Over 0.5"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "repuesto_de": "2026-12-14-pick-seguro-3",
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "forzar": true,
+    "pedida": true,
+    "nota": "14/12 12:35 Marcos lo borró por la etiqueta «pick de menor confianza»: «súbelo rápido, arréglalo». Sin etiqueta, stake 2/10",
+    "enviado": "2026-12-14T12:38",
+    "mensaje_id": 867,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
     "origen": "claude",
     "directo": true,
     "solo_en": [
@@ -9714,59 +9745,6 @@
     "texto": "Pick de hoy, con datos detrás 📊\n\n🇮🇹 Juventus – Monza · 20:45\n\n🍀 Gana la Juventus @1,38\n\n🔎 Por qué:\n• La Juve ha ganado 6 de sus últimos 8 en casa (4-0 al Udinese, 4-0 al Venezia, 4-1 al Omonia).\n• El Monza ha perdido 6 de sus últimos 8 fuera y encaja 2,5 goles por partido lejos de casa.\n\n🧠 Stake 4/10\n🔞 Juega con cabeza",
     "nota": "14/12 12:20 Marcos: «mete las 3» (la cuota bajó de 1,40 a 1,38)",
     "caducada": "mismo partido que 2026-12-14-escalera"
-  },
-  {
-    "origen": "claude",
-    "directo": true,
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "foto": null,
-    "id": "2026-12-14-pick-claude-espanyol",
-    "fecha": "2026-12-14T19:00",
-    "prob_estimada": 0.7,
-    "menor_confianza": true,
-    "sel": [
-      "1570487|Double Chance|Home/Draw"
-    ],
-    "cuotas": [
-      1.4
-    ],
-    "texto": "🟡 Pick de menor confianza\n\n🇪🇸 Espanyol – Celta · 21:00\n\n🍀 Espanyol o empate @1,40\n\n🔎 Por qué:\n• El Celta solo ha ganado 2 de sus últimos 8 fuera y llega con 1 punto de 15 y el viaje del jueves a Marsella en las piernas.\n• Le faltan Iago Aspas, Álvaro Núñez y Cáceres. Al Espanyol le falta Roberto, por eso va con menos confianza.\n\n🧠 Stake 2/10\n🔞 Juega con cabeza",
-    "nota": "14/12 12:20 Marcos: «mete las 3»",
-    "caducada": "cancelado"
-  },
-  {
-    "id": "2026-12-14-pick-seguro-3-r",
-    "fecha": "2026-12-14T12:36",
-    "texto": "Os dejo el pick, familia 👇\n\n⚽ Eldense – FC Andorra · 20:30\n\n🍀 Gol en la 1.ª parte de Eldense–FC Andorra @1,40\n🧠 Stake 2/10\n\n🔞 Juega con cabeza",
-    "foto": "publicaciones/media/2026-12-14-pick-seguro-3.tg.jpg",
-    "origen": "claude",
-    "directo": true,
-    "sel": [
-      "1570062|Goals Over/Under First Half|Over 0.5"
-    ],
-    "cuotas": [
-      1.4
-    ],
-    "repuesto_de": "2026-12-14-pick-seguro-3",
-    "solo_en": [
-      "telegram"
-    ],
-    "sin_instagram": true,
-    "forzar": true,
-    "pedida": true,
-    "nota": "14/12 12:35 Marcos lo borró por la etiqueta «pick de menor confianza»: «súbelo rápido, arréglalo». Sin etiqueta, stake 2/10",
-    "enviado": "2026-12-14T12:38",
-    "mensaje_id": 867,
-    "redes": {
-      "threads": null,
-      "instagram": null,
-      "instagram_reel": null,
-      "instagram_story": null,
-      "facebook": null
-    }
   },
   {
     "id": "2026-12-14-estrella-1550227",
@@ -9838,6 +9816,28 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "foto": null,
+    "id": "2026-12-14-pick-claude-espanyol",
+    "fecha": "2026-12-14T19:00",
+    "prob_estimada": 0.7,
+    "menor_confianza": true,
+    "sel": [
+      "1570487|Double Chance|Home/Draw"
+    ],
+    "cuotas": [
+      1.4
+    ],
+    "texto": "🟡 Pick de menor confianza\n\n🇪🇸 Espanyol – Celta · 21:00\n\n🍀 Espanyol o empate @1,40\n\n🔎 Por qué:\n• El Celta solo ha ganado 2 de sus últimos 8 fuera y llega con 1 punto de 15 y el viaje del jueves a Marsella en las piernas.\n• Le faltan Iago Aspas, Álvaro Núñez y Cáceres. Al Espanyol le falta Roberto, por eso va con menos confianza.\n\n🧠 Stake 2/10\n🔞 Juega con cabeza",
+    "nota": "14/12 12:20 Marcos: «mete las 3»",
+    "caducada": "cancelado"
   },
   {
     "id": "2026-12-14-estrella-1550231",
@@ -9969,7 +9969,17 @@
     "directo": true,
     "facebook": "foto",
     "resultado": "verde",
-    "verde_de": "2026-12-14-escalera"
+    "verde_de": "2026-12-14-escalera",
+    "enviado": "2026-12-14T22:58",
+    "mensaje_id": 873,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18086317064417457",
+      "threads_enlace": "18142178569650400"
+    }
   },
   {
     "id": "2026-12-14-balance-auto",
@@ -9988,7 +9998,16 @@
     "despues_de": [
       "2026-12-14-verde-auto-2026-12-14-escalera"
     ],
-    "nota": "14/12 22:55 Marcos: «súbelo ya en vez de luego» (pleno 4/4); espera al verde de la escalera"
+    "nota": "14/12 22:55 Marcos: «súbelo ya en vez de luego» (pleno 4/4); espera al verde de la escalera",
+    "enviado": "2026-12-14T22:58",
+    "mensaje_id": 874,
+    "redes": {
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null,
+      "threads": "18112158503366367"
+    }
   },
   {
     "id": "2026-12-14-balance-auto-r",
@@ -10004,6 +10023,8 @@
     ],
     "forzar": true,
     "repuesto_de": "2026-12-14-balance-auto",
-    "nota": "14/12 23:00: el primero salió 3 de 3 (faltaba la doble); Marcos lo borró. Este es el bueno, 4/4"
+    "nota": "14/12 23:00: el primero salió 3 de 3 (faltaba la doble); Marcos lo borró. Este es el bueno, 4/4",
+    "enviado": "2026-12-14T23:00",
+    "mensaje_id": 875
   }
 ]
