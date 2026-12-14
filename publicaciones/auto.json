@@ -34949,5 +34949,98 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-14-loca-th-1900-lista-corners",
+    "fecha": "2026-12-14T19:00",
+    "texto": "🚩 CÓRNERS DEL DÍA 🚩\n\n🇮🇹 JUVENTUS – MONZA · 20:45\n✅ Monza +2,5 córners @1,62\n\n🇪🇸 ESPANYOL – CELTA VIGO · 21:00\n✅ +8,5 córners @1,80\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – TOTTENHAM · 21:00\n✅ +9,5 córners @1,82\n\n👇 ¿Con cuál os quedáis? 👇",
+    "sel": [
+      "1550231|Away Corners Over/Under|Over 2.5",
+      "1557512|Corners Over Under|Over 9.5",
+      "1570487|Corners Over Under|Over 8.5"
+    ],
+    "cuotas": [
+      1.62,
+      1.82,
+      1.8
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-14-loca-th-1930-reto",
+    "fecha": "2026-12-14T19:30",
+    "texto": "💶 RETO: DE 1€ A 796€ 💶\n\n🇮🇹 JUVENTUS – MONZA · 20:45\n✅ Juventus marca en las dos partes\n✅ Gana el Juventus y ambos marcan\n✅ Monza más córners\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – TOTTENHAM · 21:00\n✅ Hull City gana una parte\n\n🇪🇸 ESPANYOL – CELTA VIGO · 21:00\n✅ Celta Vigo más córners\n✅ +1,5 goles en la 2ª parte\n✅ Espanyol marca en las dos partes\n\n💰 CUOTA 796 aprox. · 1€ → 796€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1550231|To Score In Both Halves By Teams|Home",
+      "1550231|Results/Both Teams Score|Home/Yes",
+      "1550231|Corners 1x2|Away",
+      "1557512|To Win Either Half|Home",
+      "1570487|Corners 1x2|Away",
+      "1570487|Goals Over/Under - Second Half|Over 1.5",
+      "1570487|To Score In Both Halves By Teams|Home"
+    ],
+    "cuotas": [
+      2.1,
+      3.2,
+      5.5,
+      2.62,
+      2.2,
+      2.25,
+      4.0
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 796.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-14-loca-th-2030-x500",
+    "fecha": "2026-12-14T20:30",
+    "texto": "🧨 COMBI x116 🧨\n\n🇮🇹 JUVENTUS – MONZA · 20:45\n✅ Ambos marcan\n✅ +1,5 goles en la 2ª parte\n✅ Gana el Juventus y ambos marcan\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 HULL CITY – TOTTENHAM · 21:00\n✅ Ambos marcan\n✅ +9,5 córners\n✅ Hull City gana una parte\n\n🇪🇸 ESPANYOL – CELTA VIGO · 21:00\n✅ Ambos marcan\n✅ Celta Vigo +4,5 córners\n\n💰 CUOTA 116 aprox. · 10€ → 1.156€\n🙋 ¿QUIÉN SE LA JUEGA CON NOSOTROS? 👇",
+    "sel": [
+      "1550231|Both Teams Score|Yes",
+      "1550231|Goals Over/Under - Second Half|Over 1.5",
+      "1550231|Results/Both Teams Score|Home/Yes",
+      "1557512|Both Teams Score|Yes",
+      "1557512|Corners Over Under|Over 9.5",
+      "1557512|To Win Either Half|Home",
+      "1570487|Both Teams Score|Yes",
+      "1570487|Away Corners Over/Under|Over 4.5"
+    ],
+    "cuotas": [
+      1.95,
+      1.91,
+      3.2,
+      1.8,
+      1.82,
+      2.62,
+      1.8,
+      2.2
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 116.0,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
