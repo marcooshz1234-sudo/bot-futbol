@@ -35669,9 +35669,9 @@
     "cuotas": [
       1.53,
       1.62,
-      1.5,
-      1.5,
-      1.4
+      1.44,
+      1.44,
+      1.36
     ],
     "origen": "threads_locas",
     "cuota_bet365": 7.81,
@@ -35682,7 +35682,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-14T21:04"
   },
   {
     "id": "2026-12-15-loca-th-noche-2300-x100",
