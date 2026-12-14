@@ -1,25 +1,5 @@
 {
  "avisados": [
-  "clave|2026-12-03-combi-multi|1651658|Match Winner|Away|Rubén García",
-  "clave|2026-12-03-combi-multi|1651676|Match Winner|Away|E. Ünal",
-  "clave|2026-12-03-combi-tres|1651658|Match Winner|Away|A. Budimir",
-  "clave|2026-12-03-combi-tres|1651658|Match Winner|Away|Rubén García",
-  "clave|2026-12-03-loca-th-0030-duelo|1557496|Away Player Shots|Joshua King - 2|Oscar Bobb",
-  "clave|2026-12-03-loca-th-noche-2130-duelo|1557496|Away Player Shots|Joshua King - 2|Oscar Bobb",
-  "clave|2026-12-03-loca-th-noche-2200-tiros|1557496|Away Player Shots|Joshua King - 2|Oscar Bobb",
-  "clave|2026-12-03-pick-seguro-5|1638134|Away Player Shots|Darryl Bakola - 1|A. Laurienté",
-  "clave|2026-12-03-pick-seguro-5|1638134|Away Player Shots|Darryl Bakola - 1|N. Matić",
-  "clave|2026-12-03-pick-seguro|1651676|Match Winner|Away|E. Ünal",
-  "clave|2026-12-04-escalera|1550218|Total - Home|Over 0.5|F. Bernardeschi",
-  "clave|2026-12-04-escalera|1550218|Total - Home|Over 0.5|Juan Miranda",
-  "clave|2026-12-04-estrella-1550218|1550218|Away Player Shots|Matias Soule - 2|D. Malen",
-  "clave|2026-12-04-estrella-1550218|1550218|Away Player Shots|Matias Soule - 2|M. Soulé",
-  "clave|2026-12-04-estrella-1550218|1550218|Home Player Shots|Jens Odgaard - 2|F. Bernardeschi",
-  "clave|2026-12-04-estrella-1550218|1550218|Home Player Shots|Jens Odgaard - 2|Juan Miranda",
-  "clave|2026-12-04-estrella-1550218|1550218|Shots.1x2|Away|D. Malen",
-  "clave|2026-12-04-estrella-1550218|1550218|Shots.1x2|Away|M. Soulé",
-  "clave|2026-12-04-estrella-1550218|1550218|Total - Home|Over 0.5|F. Bernardeschi",
-  "clave|2026-12-04-estrella-1550218|1550218|Total - Home|Over 0.5|Juan Miranda",
   "clave|2026-12-04-estrella-1552844|1552844|Away Player Shots|Warren Zaire Emery - 1|D. Doué",
   "clave|2026-12-04-estrella-1552844|1552844|Away Player Shots|Warren Zaire Emery - 1|Fabián Ruiz",
   "clave|2026-12-04-ganadores-resto|1550218|Match Winner|Away|D. Malen",
@@ -486,6 +466,26 @@
   "clave|2026-12-13-pick-claude-bournemouth|1557507|Total - Away|Over 0.5|A. Adli",
   "clave|2026-12-13-pick-claude-doble-marcan|1550234|Total - Away|Over 0.5|A. Jashari",
   "clave|2026-12-13-pick-claude-quansah|1575255|Away Player Shots|Jarell Quansah - 1|P. Schick",
+  "clave|2026-12-14-loca-th-0030-x100|1557512|To Win Either Half|Home|M. Belloumi",
+  "clave|2026-12-14-loca-th-0200-x50|1557512|Total - Home|Over 0.5|M. Belloumi",
+  "clave|2026-12-14-loca-th-0400-reto|1557512|To Win Either Half|Home|M. Belloumi",
+  "clave|2026-12-14-loca-th-0700-x500|1557512|Match Winner|Home|M. Belloumi",
+  "clave|2026-12-14-loca-th-0800-x1000|1557512|Match Winner|Home|M. Belloumi",
+  "clave|2026-12-14-loca-th-0900-x100|1557512|To Win Either Half|Home|M. Belloumi",
+  "clave|2026-12-14-loca-th-0930-x50|1557512|Total - Home|Over 0.5|M. Belloumi",
+  "clave|2026-12-14-loca-th-1000-reto|1557512|To Win Either Half|Home|M. Belloumi",
+  "clave|2026-12-14-loca-th-1130-x50|1557512|Total - Home|Over 0.5|M. Belloumi",
+  "clave|2026-12-14-loca-th-1200-x500|1557512|To Win Either Half|Home|M. Belloumi",
+  "clave|2026-12-14-loca-th-1230-x1000|1557512|Match Winner|Home|M. Belloumi",
+  "clave|2026-12-14-loca-th-1500-x50|1557512|Total - Home|Over 0.5|M. Belloumi",
+  "clave|2026-12-14-loca-th-1530-x500|1557512|To Win Either Half|Home|M. Belloumi",
+  "clave|2026-12-14-loca-th-1600-reto|1557512|To Win Either Half|Home|M. Belloumi",
+  "clave|2026-12-14-loca-th-1630-x100|1557512|To Win Either Half|Home|M. Belloumi",
+  "clave|2026-12-14-loca-th-1700-x50|1557512|Total - Home|Over 0.5|M. Belloumi",
+  "clave|2026-12-14-loca-th-1830-x1000|1557512|Match Winner|Home|M. Belloumi",
+  "clave|2026-12-14-loca-th-1930-reto|1557512|To Win Either Half|Home|M. Belloumi",
+  "clave|2026-12-14-loca-th-2030-x500|1557512|To Win Either Half|Home|M. Belloumi",
+  "clave|2026-12-14-loca-th-noche-2200-x50|1557512|Total - Home|Over 0.5|M. Belloumi",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -3665,16 +3665,292 @@
    }
   },
   "1570487": {
-   "hora": "2026-12-14T20:29:24.690414+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-14T20:41:51.736898+01:00",
+   "xi": [
+    "Ángel Fortuño",
+    "C. Riedel",
+    "V. Drkušić",
+    "Q. Hartman",
+    "Alejandro Santiago Vargas",
+    "Javier Hernandez",
+    "Edu Expósito",
+    "Bryan Zaragoza",
+    "Roger Hinojo",
+    "Roberto Fernández",
+    "Marcos Fernández",
+    "I. Radu",
+    "Javi Rodríguez",
+    "Yoel Lago",
+    "Marcos Alonso",
+    "Javi Rueda",
+    "Hugo Burcio",
+    "Aleix Febas",
+    "Javi Galán",
+    "Ferran Jutglà",
+    "Pablo Durán",
+    "Hugo Álvarez"
+   ],
+   "banquillo": [
+    "L. Cabrera",
+    "Rafel Bauzà",
+    "Jofre Carreras",
+    "M. Dmitrović",
+    "T. Dolan",
+    "Urko González",
+    "Gorosabel",
+    "Makar Kotovshchikov",
+    "Pol Lozano",
+    "Pere Milla",
+    "Unai Núñez",
+    "Javi Puado",
+    "A. Bayındır",
+    "Sergio Carreira",
+    "C. Driouech",
+    "J. El Abdellaoui",
+    "A. Faye",
+    "Hugo González",
+    "Borja Iglesias",
+    "I. Moriba",
+    "Miguel Román",
+    "C. Starfelt",
+    "W. Swedberg",
+    "Andrés Antañón"
+   ],
+   "equipos": {
+    "540": [
+     {
+      "n": "Ángel Fortuño",
+      "pos": "G"
+     },
+     {
+      "n": "C. Riedel",
+      "pos": "D"
+     },
+     {
+      "n": "V. Drkušić",
+      "pos": "D"
+     },
+     {
+      "n": "Q. Hartman",
+      "pos": "D"
+     },
+     {
+      "n": "Alejandro Santiago Vargas",
+      "pos": "M"
+     },
+     {
+      "n": "Javier Hernandez",
+      "pos": "M"
+     },
+     {
+      "n": "Edu Expósito",
+      "pos": "M"
+     },
+     {
+      "n": "Bryan Zaragoza",
+      "pos": "M"
+     },
+     {
+      "n": "Roger Hinojo",
+      "pos": "M"
+     },
+     {
+      "n": "Roberto Fernández",
+      "pos": "F"
+     },
+     {
+      "n": "Marcos Fernández",
+      "pos": "F"
+     }
+    ],
+    "538": [
+     {
+      "n": "I. Radu",
+      "pos": "G"
+     },
+     {
+      "n": "Javi Rodríguez",
+      "pos": "D"
+     },
+     {
+      "n": "Yoel Lago",
+      "pos": "D"
+     },
+     {
+      "n": "Marcos Alonso",
+      "pos": "D"
+     },
+     {
+      "n": "Javi Rueda",
+      "pos": "M"
+     },
+     {
+      "n": "Hugo Burcio",
+      "pos": "M"
+     },
+     {
+      "n": "Aleix Febas",
+      "pos": "M"
+     },
+     {
+      "n": "Javi Galán",
+      "pos": "M"
+     },
+     {
+      "n": "Ferran Jutglà",
+      "pos": "F"
+     },
+     {
+      "n": "Pablo Durán",
+      "pos": "F"
+     },
+     {
+      "n": "Hugo Álvarez",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1557512": {
-   "hora": "2026-12-14T20:29:24.690414+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-14T20:41:51.736898+01:00",
+   "xi": [
+    "K. Tzolakis",
+    "L. Coyle",
+    "S. Ajayi",
+    "J. Egan",
+    "N. Mendy",
+    "R. Giles",
+    "M. Crooks",
+    "L. Gourna-Douath",
+    "R. Slater",
+    "O. McBurnie",
+    "S. Thomas",
+    "A. Kinský",
+    "Pedro Porro",
+    "T. Adarabioyo",
+    "M. van de Ven",
+    "A. Robertson",
+    "A. Gray",
+    "R. Bentancur",
+    "M. Kudus",
+    "J. Maddison",
+    "L. Williams-Barnett",
+    "D. Solanke"
+   ],
+   "banquillo": [
+    "M. Cho",
+    "Ilyas  Ansah",
+    "B. Norton-Cuffy",
+    "J. Gelhardt",
+    "J. Hjertø-Dahl",
+    "M. Belloumi",
+    "L. Herrington",
+    "C. Hughes",
+    "J. Butland",
+    "M. Tel",
+    "Omar Marmoush",
+    "Luca Gunter",
+    "M. Senesi",
+    "D. Udogie",
+    "C. Gallagher",
+    "L. Bergvall",
+    "Mateus Fernandes",
+    "D. Kulusevski"
+   ],
+   "equipos": {
+    "64": [
+     {
+      "n": "K. Tzolakis",
+      "pos": "G"
+     },
+     {
+      "n": "L. Coyle",
+      "pos": "D"
+     },
+     {
+      "n": "S. Ajayi",
+      "pos": "D"
+     },
+     {
+      "n": "J. Egan",
+      "pos": "D"
+     },
+     {
+      "n": "N. Mendy",
+      "pos": "D"
+     },
+     {
+      "n": "R. Giles",
+      "pos": "D"
+     },
+     {
+      "n": "M. Crooks",
+      "pos": "M"
+     },
+     {
+      "n": "L. Gourna-Douath",
+      "pos": "M"
+     },
+     {
+      "n": "R. Slater",
+      "pos": "M"
+     },
+     {
+      "n": "O. McBurnie",
+      "pos": "F"
+     },
+     {
+      "n": "S. Thomas",
+      "pos": "F"
+     }
+    ],
+    "47": [
+     {
+      "n": "A. Kinský",
+      "pos": "G"
+     },
+     {
+      "n": "Pedro Porro",
+      "pos": "D"
+     },
+     {
+      "n": "T. Adarabioyo",
+      "pos": "D"
+     },
+     {
+      "n": "M. van de Ven",
+      "pos": "D"
+     },
+     {
+      "n": "A. Robertson",
+      "pos": "D"
+     },
+     {
+      "n": "A. Gray",
+      "pos": "M"
+     },
+     {
+      "n": "R. Bentancur",
+      "pos": "M"
+     },
+     {
+      "n": "M. Kudus",
+      "pos": "M"
+     },
+     {
+      "n": "J. Maddison",
+      "pos": "M"
+     },
+     {
+      "n": "L. Williams-Barnett",
+      "pos": "M"
+     },
+     {
+      "n": "D. Solanke",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
