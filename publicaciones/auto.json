@@ -33658,7 +33658,7 @@
     "cuotas": [
       1.62,
       1.82,
-      1.8
+      1.9
     ],
     "solo_en": [
       "threads"
@@ -33669,7 +33669,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-14T18:51"
   },
   {
     "id": "2026-12-14-loca-th-1930-reto",
