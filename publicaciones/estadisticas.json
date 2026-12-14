@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 20:03",
+ "actualizado": "2026-12-14 20:14",
  "redes": {
   "instagram": {
    "seguidores": 61,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 572,
-   "hoy": 2,
+   "seguidores": 571,
+   "hoy": 1,
    "serie": [
     572,
     569,
@@ -50,17 +50,17 @@
     566,
     570,
     570,
-    572
+    571
    ]
   }
  },
- "total": 5131,
- "total_hoy": 12,
+ "total": 5130,
+ "total_hoy": 11,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "20:10",
+  "hora": "20:30",
   "dia": "2026-12-14",
-  "titulo": "Hoy hay partidazo juventus monza"
+  "titulo": "Combi x116"
  },
  "ayer": {
   "aciertos": 8,
@@ -386,7 +386,7 @@
    "instagram": 61,
    "threads": 4497,
    "facebook": 1,
-   "telegram": 572
+   "telegram": 571
   }
  },
  "tipos_instagram": {
