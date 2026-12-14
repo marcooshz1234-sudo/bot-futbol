@@ -10,7 +10,7 @@
    "prob_cuota": 0.311
   },
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 41,
+   "n": 42,
    "verdes": 19,
    "rojos": 6,
    "nulos": 0,
@@ -19,7 +19,7 @@
    "prob_cuota": 16.058
   },
   "Tipster Pérez": {
-   "n": 32,
+   "n": 33,
    "verdes": 9,
    "rojos": 6,
    "nulos": 0,
@@ -245,6 +245,13 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "LOLITA BETS": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "mercado": {
@@ -276,7 +283,7 @@
    "prob_cuota": 11.213
   },
   "Double Chance Home/Draw": {
-   "n": 21,
+   "n": 22,
    "verdes": 17,
    "rojos": 4,
    "nulos": 0,
@@ -312,7 +319,7 @@
    "prob_cuota": 4.62
   },
   "Both Teams Score Yes": {
-   "n": 9,
+   "n": 10,
    "verdes": 6,
    "rojos": 1,
    "nulos": 0,
@@ -1529,11 +1536,18 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Crear apuesta Más de 3 tarjetas + Más de 1.5 goles": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "equipo": {
   "—": {
-   "n": 261,
+   "n": 263,
    "verdes": 65,
    "rojos": 29,
    "nulos": 0,
@@ -1630,6 +1644,15 @@
    "unidades": 2.25,
    "resueltos_con_cuota": 3,
    "prob_cuota": 1.719
+  },
+  "Espanyol": {
+   "n": 3,
+   "verdes": 1,
+   "rojos": 1,
+   "nulos": 0,
+   "unidades": -0.05,
+   "resueltos_con_cuota": 2,
+   "prob_cuota": 1.026
   },
   "Inter": {
    "n": 3,
@@ -1729,15 +1752,6 @@
    "unidades": 1.85,
    "resueltos_con_cuota": 2,
    "prob_cuota": 1.041
-  },
-  "Espanyol": {
-   "n": 2,
-   "verdes": 1,
-   "rojos": 1,
-   "nulos": 0,
-   "unidades": -0.05,
-   "resueltos_con_cuota": 2,
-   "prob_cuota": 1.026
   },
   "Mallorca": {
    "n": 2,
@@ -2240,7 +2254,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 244,
+   "n": 245,
    "verdes": 106,
    "rojos": 46,
    "nulos": 0,
@@ -2249,7 +2263,7 @@
    "prob_cuota": 72.028
   },
   "goles": {
-   "n": 99,
+   "n": 101,
    "verdes": 26,
    "rojos": 14,
    "nulos": 0,
@@ -2258,7 +2272,7 @@
    "prob_cuota": 27.817
   },
   "casa/fuera": {
-   "n": 90,
+   "n": 91,
    "verdes": 24,
    "rojos": 13,
    "nulos": 0,
@@ -2276,7 +2290,7 @@
    "prob_cuota": 9.002
   },
   "motivación": {
-   "n": 35,
+   "n": 36,
    "verdes": 15,
    "rojos": 6,
    "nulos": 0,
@@ -2314,7 +2328,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 143,
+   "n": 145,
    "verdes": 51,
    "rojos": 28,
    "nulos": 0,
@@ -2323,7 +2337,7 @@
    "prob_cuota": 49.841
   },
   ">2,20": {
-   "n": 90,
+   "n": 91,
    "verdes": 12,
    "rojos": 10,
    "nulos": 0,
@@ -2377,7 +2391,7 @@
    "prob_cuota": 28.296
   },
   "La Liga": {
-   "n": 53,
+   "n": 55,
    "verdes": 19,
    "rojos": 6,
    "nulos": 0,
@@ -2517,11 +2531,18 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Primeira Liga": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "lado": {
   "partido": {
-   "n": 237,
+   "n": 239,
    "verdes": 49,
    "rojos": 23,
    "nulos": 0,
@@ -2530,7 +2551,7 @@
    "prob_cuota": 38.963
   },
   "local": {
-   "n": 107,
+   "n": 108,
    "verdes": 68,
    "rojos": 29,
    "nulos": 0,
@@ -2550,7 +2571,7 @@
  },
  "por_que": {
   "—": {
-   "n": 325,
+   "n": 328,
    "verdes": 103,
    "rojos": 59,
    "nulos": 0,
@@ -2624,7 +2645,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 387,
+   "n": 389,
    "verdes": 140,
    "rojos": 66,
    "nulos": 0,
@@ -2633,7 +2654,7 @@
    "prob_cuota": 108.773
   },
   "sin valor": {
-   "n": 10,
+   "n": 11,
    "verdes": 7,
    "rojos": 3,
    "nulos": 0,

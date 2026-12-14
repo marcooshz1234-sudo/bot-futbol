@@ -10779,7 +10779,12 @@
    "Partido de LaLiga con tensión: ambos se juegan puntos y suele haber faltas tácticas, así que pasar de 3 amonestaciones es asequible",
    "Dos equipos que llegan al área con frecuencia; con dos goles en total basta para la segunda pata"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1570487,
+  "analisis": {
+   "liga": "La Liga",
+   "prob_cuota": 0.602
+  }
  },
  {
   "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
@@ -10798,6 +10803,34 @@
    "El Braga marca menos (en torno a uno por partido) pero suele encontrar su gol ante rivales que se abren",
    "Duelo entre dos de los equipos de arriba de Portugal, con ritmo para que haya goles en las dos porterías"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1575564,
+  "analisis": {
+   "liga": "Primeira Liga",
+   "cuota_bet365": 1.67,
+   "prob_cuota": 0.621,
+   "prob_pinnacle": 0.566,
+   "valor_pinnacle": -0.089
+  }
+ },
+ {
+  "tipster": "LOLITA BETS",
+  "fuente": "-1002851798450/4252",
+  "dia": "2026-12-14",
+  "local": "Espanyol",
+  "visitante": "Celta Vigo",
+  "partido_id": 1570487,
+  "texto": "Espanyol o empate",
+  "mercado": "Double Chance",
+  "opcion": "Home/Draw",
+  "cuota": 3.2,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "La Liga",
+   "cuota_bet365": 1.4,
+   "prob_cuota": 0.312
+  }
  }
 ]
