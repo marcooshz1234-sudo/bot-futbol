@@ -28655,14 +28655,14 @@
    },
    {
     "equipo": 1579,
-    "jugador": "P. Ciurria",
+    "jugador": "C. Ngonge",
     "tipo": "Missing Fixture",
     "motivo": "Injury"
    },
    {
     "equipo": 1579,
-    "jugador": "C. Ngonge",
-    "tipo": "Missing Fixture",
+    "jugador": "P. Ciurria",
+    "tipo": "Questionable",
     "motivo": "Injury"
    },
    {
@@ -28670,12 +28670,6 @@
     "jugador": "L. Lucchesi",
     "tipo": "Questionable",
     "motivo": "Knee Injury"
-   },
-   {
-    "equipo": 1579,
-    "jugador": "G. Varela",
-    "tipo": "Questionable",
-    "motivo": "Thigh Injury"
    }
   ],
   "1570487": [
@@ -28805,7 +28799,7 @@
   "1575564": [],
   "1576559": []
  },
- "ultima": "2026-12-14T00:52:06.623338+01:00",
+ "ultima": "2026-12-14T01:22:36.531404+01:00",
  "avisados": [
   "2026-11-20-loca-th-0400-x50|Maroan Sannadi",
   "2026-11-21-boleto-personal-th|Raphael Le Guen",
