@@ -1,10 +1,58 @@
 # Paris Saint Germain W – Juventus W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Parc des Princes
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 08:49_
+
+- **1X2:** 1 **1.70**  ·  X **3.80**  ·  2 **3.90**
+- **Doble oportunidad:** 1X **1.18**  ·  12 **1.18**  ·  X2 **1.95**
+- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
+- **Goles más/menos:**
+    - 1,5: más **1.17** · menos **4.50**
+    - 2,5: más **1.60** · menos **2.30**
+    - 3,5: más **2.50** · menos **1.50**
+    - 4,5: más **4.33** · menos **1.20**
+    - 5,5: más **7.50** · menos **1.07**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **4.50** · menos **1.17**
+    - 3,5: más **9.00** · menos **1.04**
+- **Goles del local:**
+    - 0,5: más **1.12** · menos **5.50**
+    - 1,5: más **1.62** · menos **2.20**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **6.00** · menos **1.11**
+- **Goles del visitante:**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **7.00** · menos **1.08**
+- **Córners más/menos:**
+    - 9: más **1.80** · menos **2.00**
+    - 9,5: más **2.00** · menos **1.73**
+- **Córners 1X2:** 1 **1.50**  ·  X **8.50**  ·  2 **3.00**
+- **1X2 descanso:** 1 **2.20**  ·  X **2.40**  ·  2 **4.33**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **9.00** · menos **1.07**
+- **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
+- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
+- **To Win Either Half:** 1 **1.40**  ·  2 **2.38**
+- **To Score In Both Halves By Teams:** 1 **2.50**  ·  2 **4.50**
+- **Win Both Halves:** 1 **4.50**  ·  2 **17.00**
+- **Results/Both Teams Score:** Home/Yes **3.25**  ·  Draw/Yes **4.75**  ·  Away/Yes **7.00**  ·  Home/No **3.40**  ·  Draw/No **15.00**  ·  Away/No **9.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **3.00**
+- **Home Corners Over/Under:**
+    - 5,5: más **2.00** · menos **1.73**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
+- **Anytime Goal Scorer:** Kysha Sylla **7.50**  ·  Vitoria Yaya **4.75**  ·  Romee Leuchter **1.95**  ·  Jackie Groenen **7.50**  ·  Paulina Dudek **10.00**  ·  Annamaria Serturini **4.75**  ·  Sakina Karchaoui **2.75**  ·  Thiniba Samoura **10.00**  ·  Alba Redondo **2.75**  ·  Naomie Feller **2.75**  ·  Olga Carmona **4.75**  ·  Griedge Mbock **6.00**  ·  Julia Bartel **9.00**  ·  Manaka Hayashi **9.00**  ·  Rasheedat Ajibade **2.60**  ·  Jennifer Echegini **2.75**  ·  Cristina Libran **9.00**  ·  Estela Carbonell **15.00**  ·  Merveille Kanjinga **1.95**  ·  Ornella Graziani **4.75**  ·  Anais Ebayilin **4.75**  ·  Tara Elimbi **4.75**  ·  Isabela Chagas **9.00**  ·  Jade Le Guilly **9.00**  ·  Noemie Fatier **10.00**  ·  Florianne Jourde **3.75**  ·  Emma Godo **6.00**  ·  Matilde Pavan **6.50**  ·  Lea Khelifi **4.75**  ·  Danique Noordman **6.50**  ·  Federica D'Auria **17.00**  ·  Emilie Osteras **6.00**  ·  Alyssa Charlier **5.50**  ·  Gabrielle Le Roux **5.50**  ·  Lea Laetitia Morissaint **1.95**  ·  Marie Lafontaine **2.88**  ·  Katia Imarazene **2.60**  ·  Giorgia Bianchi **4.00**  ·  Marzia Piermarini **15.00**  ·  Eva Schatzer **7.50**  ·  Martina Rosucci **9.00**  ·  Cecilia Salvai **17.00**  ·  Martina Lenzini **17.00**  ·  Ana Capeta **3.75**  ·  Tatiana Pinto **4.75**  ·  Remina Chiba **3.75**  ·  Amaiur Sarriegi **3.40**
+- **Player to Score or Assist:** Kysha Sylla **4.50**  ·  Vitoria Yaya **2.88**  ·  Romee Leuchter **1.57**  ·  Jackie Groenen **4.00**  ·  Paulina Dudek **4.50**  ·  Annamaria Serturini **2.88**  ·  Sakina Karchaoui **1.91**  ·  Thiniba Samoura **5.50**  ·  Alba Redondo **2.05**  ·  Naomie Feller **1.91**  ·  Olga Carmona **3.00**  ·  Griedge Mbock **4.00**  ·  Julia Bartel **4.33**  ·  Manaka Hayashi **4.75**  ·  Rasheedat Ajibade **1.91**  ·  Jennifer Echegini **1.95**  ·  Cristina Libran **4.75**  ·  Estela Carbonell **5.50**  ·  Merveille Kanjinga **1.40**  ·  Ornella Graziani **3.10**  ·  Anais Ebayilin **2.88**  ·  Tara Elimbi **2.75**  ·  Isabela Chagas **3.75**  ·  Jade Le Guilly **3.50**  ·  Noemie Fatier **5.50**  ·  Florianne Jourde **2.40**  ·  Emma Godo **3.60**  ·  Matilde Pavan **4.00**  ·  Lea Khelifi **3.10**  ·  Danique Noordman **3.50**  ·  Federica D'Auria **9.00**  ·  Emilie Osteras **3.40**  ·  Alyssa Charlier **2.62**  ·  Gabrielle Le Roux **3.00**  ·  Lea Laetitia Morissaint **1.53**  ·  Marie Lafontaine **2.05**  ·  Katia Imarazene **1.91**  ·  Giorgia Bianchi **2.75**  ·  Marzia Piermarini **7.50**  ·  Eva Schatzer **4.33**  ·  Martina Rosucci **6.50**  ·  Cecilia Salvai **9.50**  ·  Martina Lenzini **6.50**  ·  Ana Capeta **2.62**  ·  Tatiana Pinto **3.20**  ·  Remina Chiba **2.50**  ·  Amaiur Sarriegi **2.60**
 
 ## Estadísticas de equipo
 | | Paris Saint Germain W (total) | Paris Saint Germain W en casa | Juventus W (total) | Juventus W fuera |

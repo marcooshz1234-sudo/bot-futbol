@@ -1,7 +1,7 @@
 # FC Schalke 04 – Borussia Mönchengladbach
 **Bundesliga** · Regular Season - 14 · 20/12/2026 19:30 (hora España) · Veltins Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 21:01_

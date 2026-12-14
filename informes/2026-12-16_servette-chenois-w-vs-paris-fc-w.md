@@ -1,10 +1,59 @@
 # Servette Chênois W – Paris FC W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Stade de la Fontenette
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 08:49_
+
+- **1X2:** 1 **10.00**  ·  X **6.00**  ·  2 **1.20**
+- **Doble oportunidad:** 1X **3.75**  ·  12 **1.08**  ·  X2 **1.03**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.91**
+- **Goles más/menos:**
+    - 1,5: más **1.10** · menos **6.50**
+    - 2,5: más **1.36** · menos **3.00**
+    - 3,5: más **1.83** · menos **1.83**
+    - 4,5: más **3.00** · menos **1.36**
+    - 5,5: más **4.50** · menos **1.17**
+    - 6,5: más **8.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.17** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **7.50** · menos **1.07**
+- **Goles del local:**
+    - 0,5: más **1.73** · menos **2.00**
+    - 1,5: más **4.33** · menos **1.20**
+- **Goles del visitante:**
+    - 0,5: más **1.04** · menos **9.00**
+    - 1,5: más **1.22** · menos **4.00**
+    - 2,5: más **1.73** · menos **2.00**
+    - 3,5: más **2.75** · menos **1.40**
+    - 4,5: más **5.00** · menos **1.14**
+    - 5,5: más **8.50** · menos **1.05**
+- **Córners más/menos:**
+    - 9,5: más **1.78** · menos **2.02**
+- **Córners 1X2:** 1 **5.00**  ·  X **11.00**  ·  2 **1.22**
+- **1X2 descanso:** 1 **8.00**  ·  X **3.00**  ·  2 **1.53**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.62** · menos **2.20**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **4.33**  ·  2 **1.12**
+- **To Score In Both Halves By Teams:** 1 **8.00**  ·  2 **1.67**
+- **Win Both Halves:** 1 **41.00**  ·  2 **2.38**
+- **Results/Both Teams Score:** Home/Yes **17.00**  ·  Draw/Yes **7.50**  ·  Away/Yes **2.50**  ·  Home/No **21.00**  ·  Draw/No **23.00**  ·  Away/No **2.20**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **3.50**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **3.75**
+- **Home Corners Over/Under:**
+    - 2,5: más **1.62** · menos **2.20**
+- **Away Corners Over/Under:**
+    - 6,5: más **1.83** · menos **1.83**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.95**  ·  Más de 4.5 **1.82**  ·  Menos de 4.5 **1.98**
+- **Anytime Goal Scorer:** Maeline Mendy **1.67**  ·  Mariam Toloba **1.95**  ·  Klaudia Jedlinska **2.10**  ·  Kaja Korosec **3.75**  ·  Clara Mateo **1.57**  ·  Melween N'Dongala **5.50**  ·  Evelyne Viens **1.67**  ·  Laia Balleste **23.00**  ·  Manoly Baquerizo **2.75**  ·  Thea Greboval **5.00**  ·  Sheika Scott **2.75**  ·  Anaele Le Moguedec **2.75**  ·  Aurelie Reynders **1.83**  ·  Celina Hocine **5.00**  ·  Fiona Liaigre **6.00**  ·  Kenza Dufour **3.50**  ·  Oceane Picard **2.25**  ·  Sharlie Yerro **3.50**  ·  Hawa Sangare **1.67**  ·  Benedicte Simon **19.00**  ·  Hillary Diaz **4.50**  ·  Odelia Tae **3.50**  ·  Magdalena Sobal **3.75**  ·  Garance Nein **5.00**  ·  Mickaella Cardia **5.00**  ·  Gloria Marinelli **5.50**  ·  Natasha Andonova **6.00**  ·  Paula Serrano **7.50**  ·  Asun Martinez **8.50**  ·  Paola Hernandez **8.50**  ·  Stefanie de Alem **8.50**  ·  Camila Mingard **10.00**  ·  Elodie Nakkach **12.00**  ·  Laura Strik **10.00**  ·  Daina Bourma **19.00**  ·  Amanda Chaney **23.00**  ·  Emma Petzoldt **23.00**  ·  Noemie Carage **23.00**  ·  Amina Muratovic **26.00**  ·  Chiara Wallin **26.00**  ·  Lea Sergeant-Huet **26.00**  ·  Hajar Said **6.00**  ·  Saki Ishizaka **4.50**  ·  Ghoutia Karchouni **10.00**  ·  Kadidia Traore **1.83**  ·  Meriame Terchoun **5.50**  ·  Joana Marchao **12.00**  ·  Karla Torres **1.73**
+- **Player to Score or Assist:** Maeline Mendy **1.36**  ·  Mariam Toloba **1.50**  ·  Klaudia Jedlinska **1.62**  ·  Kaja Korosec **1.95**  ·  Clara Mateo **1.36**  ·  Melween N'Dongala **3.10**  ·  Evelyne Viens **1.30**  ·  Laia Balleste **15.00**  ·  Manoly Baquerizo **1.95**  ·  Thea Greboval **3.00**  ·  Sheika Scott **1.91**  ·  Anaele Le Moguedec **1.83**  ·  Aurelie Reynders **1.44**  ·  Celina Hocine **3.00**  ·  Fiona Liaigre **3.60**  ·  Kenza Dufour **2.38**  ·  Oceane Picard **1.62**  ·  Sharlie Yerro **2.10**  ·  Hawa Sangare **1.40**  ·  Benedicte Simon **8.00**  ·  Hillary Diaz **2.75**  ·  Odelia Tae **2.10**  ·  Magdalena Sobal **2.88**  ·  Garance Nein **3.50**  ·  Mickaella Cardia **3.50**  ·  Gloria Marinelli **3.50**  ·  Natasha Andonova **3.75**  ·  Paula Serrano **5.00**  ·  Asun Martinez **4.33**  ·  Paola Hernandez **5.50**  ·  Stefanie de Alem **5.00**  ·  Camila Mingard **5.50**  ·  Elodie Nakkach **9.50**  ·  Laura Strik **5.50**  ·  Daina Bourma **7.50**  ·  Amanda Chaney **15.00**  ·  Emma Petzoldt **10.00**  ·  Noemie Carage **15.00**  ·  Amina Muratovic **19.00**  ·  Chiara Wallin **8.00**  ·  Lea Sergeant-Huet **9.50**  ·  Hajar Said **3.00**  ·  Saki Ishizaka **2.50**  ·  Ghoutia Karchouni **4.75**  ·  Kadidia Traore **1.50**  ·  Meriame Terchoun **3.40**  ·  Joana Marchao **5.50**  ·  Karla Torres **1.40**
 
 ## Estadísticas de equipo
 | | Servette Chênois W (total) | Servette Chênois W en casa | Paris FC W (total) | Paris FC W fuera |

@@ -1,7 +1,7 @@
 # Burgos – Girona
 **Segunda División** · Regular Season - 19 · 19/12/2026 18:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
 
 ## Cuotas Bet365
 _Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._

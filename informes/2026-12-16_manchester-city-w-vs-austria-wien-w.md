@@ -1,10 +1,49 @@
 # Manchester City W – Austria Wien W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Academy Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 08:49_
+
+- **1X2:** 1 **1.08**  ·  X **11.00**  ·  2 **21.00**
+- **Doble oportunidad:** 1X **1.00**  ·  12 **1.02**  ·  X2 **7.00**
+- **Ambos marcan:** Sí **2.38**  ·  No **1.53**
+- **Goles más/menos:**
+    - 1,5: más **1.07** · menos **7.50**
+    - 2,5: más **1.28** · menos **3.50**
+    - 3,5: más **1.73** · menos **2.00**
+    - 4,5: más **2.62** · menos **1.44**
+    - 5,5: más **4.33** · menos **1.20**
+    - 6,5: más **7.00** · menos **1.08**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.14** · menos **5.00**
+    - 1,5: más **1.73** · menos **2.00**
+    - 2,5: más **3.40** · menos **1.30**
+    - 3,5: más **6.50** · menos **1.10**
+- **Córners más/menos:**
+    - 10,5: más **1.73** · menos **2.00**
+    - 11: más **2.00** · menos **1.80**
+- **Córners 1X2:** 1 **1.04**  ·  X **15.00**  ·  2 **13.00**
+- **1X2 descanso:** 1 **1.30**  ·  X **3.60**  ·  2 **15.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.53** · menos **2.38**
+    - 2,5: más **2.62** · menos **1.44**
+    - 3,5: más **5.50** · menos **1.14**
+    - 4,5: más **13.00** · menos **1.04**
+- **To Win Either Half:** 1 **1.05**  ·  2 **8.00**
+- **To Score In Both Halves By Teams:** 1 **1.44**  ·  2 **15.00**
+- **Win Both Halves:** 1 **1.73**  ·  2 **101.00**
+- **Results/Both Teams Score:** Home/Yes **2.75**  ·  Draw/Yes **13.00**  ·  Away/Yes **34.00**  ·  Home/No **1.62**  ·  Draw/No **29.00**  ·  Away/No **34.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.60**  ·  o/no 2.5 **2.25**  ·  u/yes 2.5 **23.00**  ·  u/no 2.5 **4.00**
+- **Home Corners Over/Under:**
+    - 8,5: más **1.83** · menos **1.83**
+- **Away Corners Over/Under:**
+    - 1,5: más **1.62** · menos **2.20**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **1.75**  ·  Menos de 5 **2.05**
+- **Anytime Goal Scorer:** Virginia Kirchberger **26.00**  ·  Katharina Schiechtl **26.00**  ·  Sam Coffey **3.50**  ·  Sacha Lewis **6.00**  ·  Beth Mead **2.00**  ·  Sydney Lohmann **4.33**  ·  Laura Wienroither **6.00**  ·  Niamh Charles **4.33**  ·  Grace Clinton **2.10**  ·  Khadija Shaw **1.36**  ·  Mary Fowler **2.00**  ·  Vivianne Miedema **1.91**  ·  Lauren Hemp **2.10**  ·  Aoba Fujino **2.75**  ·  Gracie Prior **6.50**  ·  Kerstin Casparij **4.33**  ·  Laura Blindkilde **4.75**  ·  Yui Hasegawa **3.50**  ·  Carlotta Wamser **4.33**  ·  Jade Rose **6.50**  ·  Risa Shimizu **6.50**  ·  Andrea Glibo **6.50**  ·  Almedina Sisic **8.00**  ·  Angela Pnishi **11.00**  ·  Anna Schorn **21.00**  ·  Antea Batarilo **11.00**  ·  Carina Wenninger **19.00**  ·  Elisa Pfattner **7.50**  ·  Emily Schafer **11.00**  ·  Lotta Cordes **19.00**  ·  Louise Schoffel **21.00**  ·  Modesta Uka **5.50**  ·  Tatjana Weiss **19.00**  ·  Yvonne Weilharter **21.00**  ·  Chiara Pucci **26.00**  ·  Lucia Orkic **26.00**  ·  Patricia Pfanner **8.00**  ·  Sandra Jakobsen **8.00**  ·  Valentina Potzl **19.00**  ·  Dominika Skorvankova **13.00**  ·  Nina Pichler **19.00**  ·  Aoibhe Brennan **4.33**  ·  Iman Beney **4.33**  ·  Mayzee Davies **6.00**  ·  Rebecca Knaak **4.75**  ·  Verena Hanshaw **13.00**
+- **Player to Score or Assist:** Virginia Kirchberger **12.00**  ·  Katharina Schiechtl **19.00**  ·  Sam Coffey **2.10**  ·  Sacha Lewis **3.40**  ·  Beth Mead **1.40**  ·  Sydney Lohmann **2.50**  ·  Laura Wienroither **3.10**  ·  Niamh Charles **2.50**  ·  Grace Clinton **1.50**  ·  Khadija Shaw **1.25**  ·  Mary Fowler **1.44**  ·  Vivianne Miedema **1.40**  ·  Lauren Hemp **1.40**  ·  Aoba Fujino **1.62**  ·  Gracie Prior **3.50**  ·  Kerstin Casparij **2.88**  ·  Laura Blindkilde **2.62**  ·  Yui Hasegawa **2.20**  ·  Carlotta Wamser **2.20**  ·  Jade Rose **3.50**  ·  Risa Shimizu **3.50**  ·  Andrea Glibo **4.50**  ·  Almedina Sisic **4.75**  ·  Angela Pnishi **7.50**  ·  Anna Schorn **11.00**  ·  Antea Batarilo **7.50**  ·  Carina Wenninger **15.00**  ·  Elisa Pfattner **4.50**  ·  Emily Schafer **7.00**  ·  Lotta Cordes **9.50**  ·  Louise Schoffel **10.00**  ·  Modesta Uka **4.00**  ·  Tatjana Weiss **11.00**  ·  Yvonne Weilharter **10.00**  ·  Chiara Pucci **19.00**  ·  Lucia Orkic **15.00**  ·  Patricia Pfanner **5.50**  ·  Sandra Jakobsen **5.50**  ·  Valentina Potzl **8.00**  ·  Dominika Skorvankova **8.50**  ·  Nina Pichler **9.50**  ·  Aoibhe Brennan **1.83**  ·  Iman Beney **2.40**  ·  Mayzee Davies **3.40**  ·  Rebecca Knaak **3.00**  ·  Verena Hanshaw **8.00**
 
 ## Estadísticas de equipo
 | | Manchester City W (total) | Manchester City W en casa | Austria Wien W (total) | Austria Wien W fuera |

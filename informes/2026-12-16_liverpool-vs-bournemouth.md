@@ -1,7 +1,7 @@
 # Liverpool – Bournemouth
 **Carabao Cup** · Quarter-finals · 16/12/2026 21:00 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
 
 ## Cuotas Bet365
 _Actualizadas: 14/12 03:00_

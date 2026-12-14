@@ -1,10 +1,64 @@
 # Lyon W – Häcken W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Parc Olympique Lyonnais
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 14/12 08:49_
+
+- **1X2:** 1 **1.03**  ·  X **17.00**  ·  2 **41.00**
+- **Ambos marcan:** Sí **2.50**  ·  No **1.50**
+- **Goles más/menos:**
+    - 2,5: más **1.10** · menos **6.50**
+    - 3,5: más **1.25** · menos **3.75**
+    - 4,5: más **1.62** · menos **2.20**
+    - 5,5: más **2.20** · menos **1.62**
+    - 6,5: más **3.40** · menos **1.30**
+    - 7,5: más **5.00** · menos **1.14**
+    - 8,5: más **8.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.07** · menos **7.50**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.10** · menos **1.67**
+    - 3,5: más **4.00** · menos **1.22**
+    - 4,5: más **7.50** · menos **1.07**
+- **Goles del local:**
+    - 1,5: más **1.04** · menos **9.00**
+    - 2,5: más **1.14** · menos **5.00**
+    - 3,5: más **1.40** · menos **2.75**
+    - 4,5: más **1.83** · menos **1.83**
+    - 5,5: más **2.75** · menos **1.40**
+    - 6,5: más **4.33** · menos **1.20**
+    - 7,5: más **7.00** · menos **1.08**
+- **Goles del visitante:**
+    - 0,5: más **2.38** · menos **1.53**
+    - 1,5: más **7.50** · menos **1.07**
+- **Córners más/menos:**
+    - 10,5: más **1.73** · menos **2.00**
+    - 11: más **1.98** · menos **1.82**
+- **Córners 1X2:** 1 **1.03**  ·  X **17.00**  ·  2 **13.00**
+- **1X2 descanso:** 1 **1.12**  ·  X **6.00**  ·  2 **23.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.25** · menos **3.75**
+    - 2,5: más **1.80** · menos **1.91**
+    - 3,5: más **3.00** · menos **1.36**
+    - 4,5: más **5.50** · menos **1.14**
+    - 5,5: más **13.00** · menos **1.04**
+- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
+- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
+- **To Win Either Half:** 1 **1.01**  ·  2 **15.00**
+- **To Score In Both Halves By Teams:** 1 **1.18**  ·  2 **17.00**
+- **Win Both Halves:** 1 **1.33**
+- **Results/Both Teams Score:** Home/Yes **2.50**  ·  Draw/Yes **19.00**  ·  Away/Yes **51.00**  ·  Home/No **1.53**  ·  Draw/No **34.00**  ·  Away/No **101.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **1.73**  ·  u/yes 2.5 **41.00**  ·  u/no 2.5 **8.00**
+- **Home Corners Over/Under:**
+    - 8,5: más **1.73** · menos **2.00**
+- **Away Corners Over/Under:**
+    - 1,5: más **1.73** · menos **2.00**
+- **Total Corners (1st Half):** Exactamente 5 **6.00**  ·  Más de 5 **2.00**  ·  Menos de 5 **2.40**  ·  Más de 5.5 **2.05**  ·  Menos de 5.5 **1.75**
+- **Anytime Goal Scorer:** Ada Hegerberg **1.33**  ·  Liana Joseph **1.57**  ·  Tabitha Chawinga **1.33**  ·  Melchie Dumornay **1.20**  ·  Vicki Becho **1.67**  ·  Julie Swierot **2.10**  ·  Wendie Renard **2.88**  ·  Damaris Egurrola **4.33**  ·  Wassa Sangare **4.33**  ·  Selma Bacha **3.40**  ·  Tarciane **3.40**  ·  Elma Junttila Nelhage **3.40**  ·  Johanna Fossdalsa **15.00**  ·  Ashley Lawrence **5.00**  ·  Marie-Antoinette Katoto **1.33**  ·  Salma Paralluelo **1.50**  ·  Ingrid Engen **5.00**  ·  Caroline Weir **1.44**  ·  Ines Benyahia **2.30**  ·  Thelma Palmadottir **7.50**  ·  Anna Anvegard **7.50**  ·  Maissa Fathallah **3.40**  ·  Ambre Ouazar **2.30**  ·  Jule Brand **1.95**  ·  Tabitha Tindell **5.50**  ·  Maja Bodin **7.50**  ·  Joy Ogochuckwu **8.50**  ·  Tuva Olvestad **8.50**  ·  Nathalie Staaf **15.00**  ·  Pernille Sanvig **15.00**  ·  Emma Ostlund **17.00**  ·  Aivi Luik **26.00**  ·  Alva Selerud **29.00**  ·  Ella McBride **29.00**  ·  Halimatu Ayinde **29.00**  ·  Tilde Karlsson **29.00**  ·  Faith Chinzimu **17.00**  ·  Laney Matriano **15.00**  ·  Stine Larsen **29.00**  ·  Lily Yohannes **2.30**  ·  Korbin Albert **2.10**  ·  Josefine Rybrink **41.00**
+- **Player to Score or Assist:** Ada Hegerberg **1.20**  ·  Liana Joseph **1.22**  ·  Tabitha Chawinga **1.12**  ·  Melchie Dumornay **1.06**  ·  Vicki Becho **1.22**  ·  Julie Swierot **1.67**  ·  Wendie Renard **2.25**  ·  Damaris Egurrola **2.20**  ·  Wassa Sangare **2.88**  ·  Selma Bacha **2.60**  ·  Tarciane **2.25**  ·  Elma Junttila Nelhage **2.10**  ·  Johanna Fossdalsa **7.00**  ·  Ashley Lawrence **2.50**  ·  Marie-Antoinette Katoto **1.12**  ·  Salma Paralluelo **1.17**  ·  Ingrid Engen **3.25**  ·  Caroline Weir **1.20**  ·  Ines Benyahia **1.33**  ·  Thelma Palmadottir **4.75**  ·  Anna Anvegard **4.75**  ·  Maissa Fathallah **2.60**  ·  Ambre Ouazar **1.57**  ·  Jule Brand **1.30**  ·  Tabitha Tindell **4.33**  ·  Maja Bodin **5.50**  ·  Joy Ogochuckwu **5.00**  ·  Tuva Olvestad **5.50**  ·  Nathalie Staaf **8.00**  ·  Pernille Sanvig **8.50**  ·  Emma Ostlund **10.00**  ·  Aivi Luik **17.00**  ·  Alva Selerud **13.00**  ·  Ella McBride **11.00**  ·  Halimatu Ayinde **12.00**  ·  Tilde Karlsson **15.00**  ·  Faith Chinzimu **12.00**  ·  Laney Matriano **7.00**  ·  Stine Larsen **15.00**  ·  Lily Yohannes **1.36**  ·  Korbin Albert **1.36**  ·  Josefine Rybrink **12.00**
 
 ## Estadísticas de equipo
 | | Lyon W (total) | Lyon W en casa | Häcken W (total) | Häcken W fuera |

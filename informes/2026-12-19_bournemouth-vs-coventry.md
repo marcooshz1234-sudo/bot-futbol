@@ -1,7 +1,7 @@
 # Bournemouth – Coventry
 **Premier League** · Regular Season - 16 · 19/12/2026 16:00 (hora España) · Vitality Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 03:01._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 08:50._
 
 ## Cuotas Bet365
 _Actualizadas: 13/12 21:00_
