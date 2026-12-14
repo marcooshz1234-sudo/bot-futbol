@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 22:59",
+ "actualizado": "2026-12-14 23:10",
  "redes": {
   "instagram": {
    "seguidores": 61,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 571,
-   "hoy": 1,
+   "seguidores": 572,
+   "hoy": 2,
    "serie": [
     572,
     569,
@@ -50,17 +50,17 @@
     566,
     570,
     570,
-    571
+    572
    ]
   }
  },
- "total": 5133,
- "total_hoy": 14,
+ "total": 5134,
+ "total_hoy": 15,
  "likes_hoy": 1,
  "proximo": {
-  "hora": "23:00",
+  "hora": "23:30",
   "dia": "2026-12-14",
-  "titulo": "Combi por 76,70"
+  "titulo": "Todo a las 2100"
  },
  "ayer": {
   "aciertos": 8,
@@ -386,7 +386,7 @@
    "instagram": 61,
    "threads": 4500,
    "facebook": 1,
-   "telegram": 571
+   "telegram": 572
   }
  },
  "tipos_instagram": {
