@@ -92,14 +92,25 @@
    "inicio": "2026-12-14T21:00",
    "texto": "Ambos marcan en Espanyol–Celta Vigo",
    "cuota": 1.91,
-   "justa": 1.92,
-   "ev": -0.007,
+   "justa": 1.93,
+   "ev": -0.009,
    "fuente": "las otras casas",
-   "edad_h": 0.4
+   "edad_h": 0.0
+  },
+  {
+   "local": "Benfica",
+   "visitante": "SC Braga",
+   "inicio": "2026-12-14T21:15",
+   "texto": "Benfica marca 2 o más",
+   "cuota": 1.4,
+   "justa": 1.42,
+   "ev": -0.013,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-14T13:54",
+  "hora": "2026-12-14T14:15",
   "revisadas": 0,
   "mejor": null
  },
