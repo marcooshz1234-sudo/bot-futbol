@@ -87,6 +87,39 @@
  },
  "top": [
   {
+   "local": "Zaragoza",
+   "visitante": "Barcelona",
+   "inicio": "2026-12-15T21:00",
+   "texto": "Barcelona marca 4 o más",
+   "cuota": 2.1,
+   "justa": 2.03,
+   "ev": 0.033,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Zaragoza",
+   "visitante": "Barcelona",
+   "inicio": "2026-12-15T21:00",
+   "texto": "Barcelona marca 3 o más",
+   "cuota": 1.44,
+   "justa": 1.43,
+   "ev": 0.009,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
+   "local": "Zaragoza",
+   "visitante": "Barcelona",
+   "inicio": "2026-12-15T21:00",
+   "texto": "Ambos marcan en Zaragoza–Barcelona",
+   "cuota": 1.91,
+   "justa": 1.9,
+   "ev": 0.006,
+   "fuente": "Pinnacle",
+   "edad_h": 0.0
+  },
+  {
    "local": "Zamora",
    "visitante": "Real Betis",
    "inicio": "2026-12-15T19:00",
@@ -95,11 +128,22 @@
    "justa": 1.9,
    "ev": 0.005,
    "fuente": "Pinnacle",
+   "edad_h": 0.4
+  },
+  {
+   "local": "Manchester City",
+   "visitante": "Bradford",
+   "inicio": "2026-12-15T21:00",
+   "texto": "Manchester City marca 4 o más",
+   "cuota": 2.2,
+   "justa": 2.23,
+   "ev": -0.013,
+   "fuente": "Pinnacle",
    "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-15T08:55",
+  "hora": "2026-12-15T09:16",
   "revisadas": 0,
   "mejor": null
  },
