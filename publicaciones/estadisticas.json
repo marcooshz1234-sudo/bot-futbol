@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 13:43",
+ "actualizado": "2026-12-15 13:54",
  "redes": {
   "instagram": {
    "seguidores": 62,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4510,
-   "hoy": 10,
+   "seguidores": 4511,
+   "hoy": 11,
    "serie": [
     4469,
     4477,
@@ -24,7 +24,7 @@
     4481,
     4487,
     4500,
-    4510
+    4511
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5148,
- "total_hoy": 14,
+ "total": 5149,
+ "total_hoy": 15,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "13:44",
+  "hora": "14:00",
   "dia": "2026-12-15",
-  "titulo": "Os dejo otro pick que pinta muy bien"
+  "titulo": "La de x18,29"
  },
  "ayer": {
   "aciertos": 3,
@@ -390,7 +390,7 @@
   },
   "2026-12-15": {
    "instagram": 62,
-   "threads": 4510,
+   "threads": 4511,
    "facebook": 1,
    "telegram": 575
   }
