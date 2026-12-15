@@ -36438,7 +36438,7 @@
     "cuotas": [
       2.75,
       2.5,
-      2.05,
+      2.1,
       1.91
     ],
     "origen": "threads_locas",
@@ -36489,6 +36489,6 @@
       ],
       "lema": null
     },
-    "cuotas_revisadas": "2026-12-15T22:05"
+    "cuotas_revisadas": "2026-12-15T22:39"
   }
 ]
