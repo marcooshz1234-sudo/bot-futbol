@@ -34168,7 +34168,7 @@
   {
     "id": "2026-12-15-pick-seguro-3",
     "fecha": "2026-12-15T12:30",
-    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇪🇸 Zaragoza – Barcelona · 21:00\n\n🍀 Más de 3,5 goles en Zaragoza–Barcelona @1,57\n\n👨‍💻 2 categorías de diferencia: el Barcelona juega en Primera y el Zaragoza en Primera Federación\n👨‍💻 Los partidos del Barcelona llevan 4,5 goles de media (últimos 8).\n👨‍💻 El Zaragoza llega lanzado: 5 victorias en sus últimos 6\n\n🔞 Juega con cabeza",
+    "texto": "Pick que nos gusta mucho para hoy 👀\n\n🇪🇸 Zaragoza – Barcelona · 21:00\n\n🍀 Más de 3,5 goles en Zaragoza–Barcelona @1,50\n\n👨‍💻 2 categorías de diferencia: el Barcelona juega en Primera y el Zaragoza en Primera Federación\n👨‍💻 Los partidos del Barcelona llevan 4,5 goles de media (últimos 8).\n👨‍💻 El Zaragoza llega lanzado: 5 victorias en sus últimos 6\n\n🔞 Juega con cabeza",
     "foto": null,
     "origen": "analista",
     "directo": true,
@@ -34176,8 +34176,9 @@
       "1654365|Goals Over/Under|Over 3.5"
     ],
     "cuotas": [
-      1.57
-    ]
+      1.5
+    ],
+    "cuotas_revisadas": "2026-12-15T11:01"
   },
   {
     "id": "2026-12-15-pick-seguro-4",
@@ -36074,7 +36075,7 @@
       1.44,
       1.4,
       1.4,
-      1.4
+      1.36
     ],
     "solo_en": [
       "threads"
@@ -36085,7 +36086,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-15T11:01"
   },
   {
     "id": "2026-12-15-loca-th-1300-lista-corners",
