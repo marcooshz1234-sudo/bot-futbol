@@ -10,6 +10,10 @@ Proyecto **@combilocas** de Marcos: bot de pronósticos de fútbol (Telegram, Th
 4. Si el Mac de Marcos está enlazado: su bóveda de Obsidian «Combilocas» (iCloud) → `00 Inicio/Pendientes.md` y la
    última nota de `05 Diario/`. Es una copia para él; la verdad está en este repo.
 
+## «¿Cómo vamos hoy en Telegram?» / resumen del día
+**Siempre** `python3 hoy_telegram.py` (o con la fecha) y contestar con lo que sale ahí, sin contar a mano: incluye las
+copias de tipsters, que son las que se olvidaban (15/12, Marcos: «siempre se te pasa una»).
+
 ## Cómo trabajar con Marcos (resumen; el detalle en REGLAS.md)
 - Español, corto, con tablas; a menudo escribe desde el móvil.
 - **Enseñar antes de subir**: nada nuevo se publica ni se cambia en el estilo sin que lo vea. Arreglos pequeños sí, con test.
