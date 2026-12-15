@@ -5909,14 +5909,14 @@
   },
   "2026-12-15": {
     "dia": "2026-12-15",
-    "total": 12,
+    "total": 14,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 12,
+      "pendiente": 14,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 12
+      "sin_resolver": 14
     },
     "combis": [
       {
@@ -5990,13 +5990,25 @@
         "titulo": "Malaga marca 2 o más",
         "estado": "pendiente",
         "cuota": 1.91
+      },
+      {
+        "id": "2026-12-15-pick-seguro-4",
+        "titulo": "Más de 2,5 goles en Antequera–Villarreal",
+        "estado": "pendiente",
+        "cuota": 1.5
+      },
+      {
+        "id": "2026-12-15-combi-tres",
+        "titulo": "Vamos con la combi del martes familia 🔥",
+        "estado": "pendiente",
+        "cuota": null
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 20
+      "total": 22
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x33,46 🤑 · 33,46 · pendiente\n⏳ 👑 LOS FAVORITOS DEL DÍA 👑 · pendiente\n⏳ 🕘 TODO A LAS 21:00 🕘 · 7,05 · pendiente\n⏳ 🏆 MARTES | COPA DEL REY - GANADORES ⚽ · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 COMBI x18,29 🧨 · 18,29 · pendiente\n⏳ Gana el Sevilla · 1,60 · pendiente\n⏳ ⏳ TODO A LAS 21:00 ⏳ · 3,95 · pendiente\n⏳ 🪜 Reto escalera · Día 5/7 · pendiente\n⏳ 🎰 LA DE x18,29 🎰 · 18,29 · pendiente\n⏳ Gana el Real Betis · 1,38 · pendiente\n⏳ Malaga marca 2 o más · 1,91 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 12 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x33,46 🤑 · 33,46 · pendiente\n⏳ 👑 LOS FAVORITOS DEL DÍA 👑 · pendiente\n⏳ 🕘 TODO A LAS 21:00 🕘 · 7,05 · pendiente\n⏳ 🏆 MARTES | COPA DEL REY - GANADORES ⚽ · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 COMBI x18,29 🧨 · 18,29 · pendiente\n⏳ Gana el Sevilla · 1,60 · pendiente\n⏳ ⏳ TODO A LAS 21:00 ⏳ · 3,95 · pendiente\n⏳ 🪜 Reto escalera · Día 5/7 · pendiente\n⏳ 🎰 LA DE x18,29 🎰 · 18,29 · pendiente\n⏳ Gana el Real Betis · 1,38 · pendiente\n⏳ Malaga marca 2 o más · 1,91 · pendiente\n⏳ Más de 2,5 goles en Antequera–Villarreal · 1,50 · pendiente\n⏳ Vamos con la combi del martes familia 🔥 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 14 sin resolver"
   }
 }
