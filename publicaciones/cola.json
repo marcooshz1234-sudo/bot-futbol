@@ -10053,5 +10053,45 @@
     "sin_instagram": true,
     "prob_estimada": 0.82,
     "nota": "15/12 08:51 Marcos: «sí» a cambiar la escalera (Betis + Villarreal en Copa → Barça +3,5)"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "foto": null,
+    "prob_estimada": 0.82,
+    "id": "2026-12-15-pick-claude-palermo",
+    "fecha": "2026-12-15T18:00",
+    "sel": [
+      "1638207|Total - Away|Over 0.5"
+    ],
+    "cuotas": [
+      1.62
+    ],
+    "nota": "15/12 10:08 Marcos: «vale, mete esos dos también y con esa explicación»",
+    "texto": "Pick de hoy, con datos detrás 📊\n\n🇮🇹 Bolonia – Palermo · 21:00 (Copa de Italia)\n\n🍀 Marca el Palermo @1,62\n\n🔎 Por qué:\n• El Palermo ha marcado en sus 8 últimos partidos fuera de casa.\n• El Bolonia ha encajado en 7 de sus 8 últimos en casa, y en Copa suele dar descanso a titulares.\n\n🧠 Stake 4/10\n🔞 Juega con cabeza"
+  },
+  {
+    "origen": "claude",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "foto": null,
+    "prob_estimada": 0.82,
+    "id": "2026-12-15-pick-claude-cartagena",
+    "fecha": "2026-12-15T18:15",
+    "sel": [
+      "1654364|Total - Home|Over 0.5"
+    ],
+    "cuotas": [
+      1.5
+    ],
+    "nota": "15/12 10:08 Marcos: «vale, mete esos dos también y con esa explicación»",
+    "texto": "Otro pick para la noche de Copa ⚽\n\n🇪🇸 FC Cartagena – Sevilla · 21:00 (Copa del Rey)\n\n🍀 Marca el Cartagena @1,50\n\n🔎 Por qué:\n• El Cartagena ha marcado en sus 8 últimos partidos en casa y no ha perdido ninguno (en la ronda anterior le metió 3 al Elche).\n• El Sevilla ha encajado en 5 de sus 8 últimos partidos fuera.\n\n🧠 Stake 4/10\n🔞 Juega con cabeza"
   }
 ]
