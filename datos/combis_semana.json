@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-15",
- "generado": "2026-12-15T17:25+01:00",
+ "generado": "2026-12-15T17:56+01:00",
  "rango": [
   "2026-12-15",
   "2026-12-18"
@@ -36,10 +36,10 @@
     {
      "sel": "1654367|Double Chance|Home/Draw",
      "texto": "Girona o empate",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "p": 0.734,
      "dato": "Girona: VVDVV en sus últimos 5",
-     "nota": 0.7965919069296332,
+     "nota": 0.7899074037707577,
      "partido": "Girona–Alaves",
      "hora": "2026-12-16T19:00",
      "logo_l": "https://media.api-sports.io/football/teams/547.png",
@@ -82,8 +82,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/544.png"
     }
    ],
-   "cuota": 12.74,
-   "media": 0.9752627867172875,
+   "cuota": 12.41,
+   "media": 0.9741487028574749,
    "dia": "2026-12-16"
   },
   {
@@ -102,30 +102,6 @@
      "hora": "2026-12-17T21:00",
      "logo_l": "https://media.api-sports.io/football/teams/632.png",
      "logo_v": "https://media.api-sports.io/football/teams/400.png"
-    },
-    {
-     "sel": "1636463|Total - Home|Over 0.5",
-     "texto": "Panathinaikos marca",
-     "cuota": 1.44,
-     "p": 0.872,
-     "dato": "marca 1,8 por partido y el rival encaja 0,9",
-     "nota": 0.987271731819942,
-     "partido": "Panathinaikos–Brighton",
-     "hora": "2026-12-17T21:00",
-     "logo_l": "https://media.api-sports.io/football/teams/617.png",
-     "logo_v": "https://media.api-sports.io/football/teams/51.png"
-    },
-    {
-     "sel": "1636380|Match Winner|Home",
-     "texto": "Gana Ajax",
-     "cuota": 1.44,
-     "p": 0.865,
-     "dato": "Ajax: VVVVV en sus últimos 5",
-     "nota": 0.9758849266291622,
-     "partido": "Ajax–Getafe",
-     "hora": "2026-12-17T21:00",
-     "logo_l": "https://media.api-sports.io/football/teams/194.png",
-     "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
      "sel": "1636400|Corners 1x2|Home",
@@ -164,20 +140,44 @@
      "logo_v": "https://media.api-sports.io/football/teams/254.png"
     },
     {
-     "sel": "1636398|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.6,
-     "p": 0.771,
-     "dato": "más de 2,5 goles en el 80% y el 100% de sus partidos",
-     "nota": 0.8672968606993672,
-     "partido": "FK Crvena Zvezda–Trabzonspor",
+     "sel": "1636463|Total - Home|Over 0.5",
+     "texto": "Panathinaikos marca",
+     "cuota": 1.4,
+     "p": 0.872,
+     "dato": "marca 1,8 por partido y el rival encaja 0,9",
+     "nota": 0.9618383395894775,
+     "partido": "Panathinaikos–Brighton",
      "hora": "2026-12-17T21:00",
-     "logo_l": "https://media.api-sports.io/football/teams/598.png",
-     "logo_v": "https://media.api-sports.io/football/teams/998.png"
+     "logo_l": "https://media.api-sports.io/football/teams/617.png",
+     "logo_v": "https://media.api-sports.io/football/teams/51.png"
+    },
+    {
+     "sel": "1636380|Match Winner|Home",
+     "texto": "Gana Ajax",
+     "cuota": 1.38,
+     "p": 0.865,
+     "dato": "Ajax: VVVVV en sus últimos 5",
+     "nota": 0.9379334453507465,
+     "partido": "Ajax–Getafe",
+     "hora": "2026-12-17T21:00",
+     "logo_l": "https://media.api-sports.io/football/teams/194.png",
+     "logo_v": "https://media.api-sports.io/football/teams/546.png"
+    },
+    {
+     "sel": "1636427|Total - Home|Over 0.5",
+     "texto": "Inter Club d'Escaldes marca",
+     "cuota": 1.5,
+     "p": 0.788,
+     "dato": "marca 1,2 por partido y el rival encaja 1,8",
+     "nota": 0.8797611098701239,
+     "partido": "Inter Club d'Escaldes–Aarhus",
+     "hora": "2026-12-17T21:00",
+     "logo_l": "https://media.api-sports.io/football/teams/3342.png",
+     "logo_v": "https://media.api-sports.io/football/teams/406.png"
     }
    ],
-   "cuota": 21.57,
-   "media": 0.9670754674139527,
+   "cuota": 18.84,
+   "media": 0.9598010925085064,
    "dia": "2026-12-17"
   }
  ],
@@ -192,34 +192,10 @@
     {
      "sel": "1636380|Match Winner|Home",
      "texto": "Gana Ajax",
-     "cuota": 1.44,
+     "cuota": 1.38,
      "p": 0.865,
      "dato": "Ajax: VVVVV en sus últimos 5",
-     "nota": 0.9758849266291622,
-     "partido": "Ajax–Getafe",
-     "hora": "2026-12-17T21:00"
-    },
-    {
-     "sel": "1636380|Home Player Shots|Steven Berghuis - 2",
-     "texto": "Steven Berghuis: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,87 por 90' (3-4-2-2-1-2)",
-     "nota": 0.84,
-     "equipo": "Ajax",
-     "lado": "L",
-     "partido": "Ajax–Getafe",
-     "hora": "2026-12-17T21:00"
-    },
-    {
-     "sel": "1636380|Home Player Shots|Davy Klaassen - 2",
-     "texto": "Davy Klaassen: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,61 por 90' (1-2-2-2-2-3)",
-     "nota": 0.84,
-     "equipo": "Ajax",
-     "lado": "L",
+     "nota": 0.9379334453507465,
      "partido": "Ajax–Getafe",
      "hora": "2026-12-17T21:00"
     },
@@ -232,19 +208,9 @@
      "nota": 0.7746260351902234,
      "partido": "Ajax–Getafe",
      "hora": "2026-12-17T21:00"
-    },
-    {
-     "sel": "1636380|Total - Home|Over 1.5",
-     "texto": "Ajax marca 2 o más",
-     "cuota": 1.5,
-     "p": 0.681,
-     "dato": "marca 2,9 por partido y el rival encaja 1,8",
-     "nota": 0.6908982865113403,
-     "partido": "Ajax–Getafe",
-     "hora": "2026-12-17T21:00"
     }
    ],
-   "cuota": 6.35
+   "cuota": 2.07
   },
   {
    "equipo": "Getafe",
@@ -256,10 +222,10 @@
     {
      "sel": "1636380|Away Player Shots|Martin Satriano - 2",
      "texto": "Martin Satriano: 2+ remates",
-     "cuota": 1.62,
+     "cuota": 1.67,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 2,46 por 90' (2-2-3-1-3-3)",
-     "nota": 0.9240000000000002,
+     "nota": 0.934,
      "equipo": "Getafe",
      "lado": "V",
      "partido": "Ajax–Getafe",
@@ -268,17 +234,17 @@
     {
      "sel": "1636380|Away Player Shots|Ivan Azon - 2",
      "texto": "Ivan Azon: 2+ remates",
-     "cuota": 1.62,
+     "cuota": 1.67,
      "p": 0.8,
      "dato": "cumple 5/6 siendo titular · 3,48 por 90' (1-2-4-2-6-3)",
-     "nota": 0.9240000000000002,
+     "nota": 0.934,
      "equipo": "Getafe",
      "lado": "V",
      "partido": "Ajax–Getafe",
      "hora": "2026-12-17T21:00"
     }
    ],
-   "cuota": 2.62
+   "cuota": 2.79
   },
   {
    "equipo": "FK Crvena Zvezda",
@@ -489,10 +455,10 @@
     {
      "sel": "1654361|Both Teams Score|Yes",
      "texto": "Ambos marcan (Europa Fc–Malaga)",
-     "cuota": 1.62,
-     "p": 0.681,
+     "cuota": 1.57,
+     "p": 0.69,
      "dato": "marcan los dos en el 100% y el 40% de sus partidos",
-     "nota": 0.681,
+     "nota": 0.69,
      "partido": "Europa Fc–Malaga",
      "hora": "2026-12-15T19:00",
      "liga": "Copa del Rey",
@@ -503,10 +469,10 @@
     {
      "sel": "1654365|Total - Home|Over 0.5",
      "texto": "Zaragoza marca",
-     "cuota": 1.8,
+     "cuota": 1.73,
      "p": 0.977,
      "dato": "marca 5,0 por partido y el rival encaja 1,2",
-     "nota": 1.2967731433156096,
+     "nota": 1.2765694275176902,
      "partido": "Zaragoza–Barcelona",
      "hora": "2026-12-15T21:00",
      "liga": "Copa del Rey",
@@ -516,10 +482,10 @@
     {
      "sel": "1654364|Total - Home|Over 0.5",
      "texto": "FC Cartagena marca",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "p": 0.968,
      "dato": "marca 4,0 por partido y el rival encaja 1,5",
-     "nota": 1.1940631214441308,
+     "nota": 1.1530220393622315,
      "partido": "FC Cartagena–Sevilla",
      "hora": "2026-12-15T21:00",
      "liga": "Copa del Rey",
@@ -553,8 +519,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/522.png"
     }
    ],
-   "cuota": 19.84,
-   "prob": 0.319
+   "cuota": 17.74,
+   "prob": 0.323
   },
   {
    "clave": "todo-2026-12-15-2",
@@ -578,29 +544,16 @@
     {
      "sel": "1654361|Both Teams Score|Yes",
      "texto": "Ambos marcan (Europa Fc–Malaga)",
-     "cuota": 1.62,
-     "p": 0.681,
+     "cuota": 1.57,
+     "p": 0.69,
      "dato": "marcan los dos en el 100% y el 40% de sus partidos",
-     "nota": 0.681,
+     "nota": 0.69,
      "partido": "Europa Fc–Malaga",
      "hora": "2026-12-15T19:00",
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/593.png",
      "logo_v": "https://media.api-sports.io/football/teams/535.png",
      "solo_todo": true
-    },
-    {
-     "sel": "1654365|Total - Home|Over 0.5",
-     "texto": "Zaragoza marca",
-     "cuota": 1.8,
-     "p": 0.977,
-     "dato": "marca 5,0 por partido y el rival encaja 1,2",
-     "nota": 1.2967731433156096,
-     "partido": "Zaragoza–Barcelona",
-     "hora": "2026-12-15T21:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/732.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
      "sel": "1654363|Total - Home|Over 0.5",
@@ -614,6 +567,19 @@
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/9742.png",
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
+    },
+    {
+     "sel": "1654365|Both Teams Score|Yes",
+     "texto": "Ambos marcan",
+     "cuota": 1.8,
+     "p": 0.831,
+     "dato": "marcan los dos en el 0% y el 73% de sus partidos",
+     "nota": 1.018909323534116,
+     "partido": "Zaragoza–Barcelona",
+     "hora": "2026-12-15T21:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/732.png",
+     "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
      "sel": "1654364|Goals Over/Under|Over 2.5",
@@ -642,8 +608,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/522.png"
     }
    ],
-   "cuota": 19.45,
-   "prob": 0.311
+   "cuota": 18.85,
+   "prob": 0.268
   },
   {
    "clave": "todo-2026-12-15-3",
@@ -667,10 +633,10 @@
     {
      "sel": "1654361|Both Teams Score|Yes",
      "texto": "Ambos marcan (Europa Fc–Malaga)",
-     "cuota": 1.62,
-     "p": 0.681,
+     "cuota": 1.57,
+     "p": 0.69,
      "dato": "marcan los dos en el 100% y el 40% de sus partidos",
-     "nota": 0.681,
+     "nota": 0.69,
      "partido": "Europa Fc–Malaga",
      "hora": "2026-12-15T19:00",
      "liga": "Copa del Rey",
@@ -681,10 +647,10 @@
     {
      "sel": "1654365|Total - Home|Over 0.5",
      "texto": "Zaragoza marca",
-     "cuota": 1.8,
+     "cuota": 1.73,
      "p": 0.977,
      "dato": "marca 5,0 por partido y el rival encaja 1,2",
-     "nota": 1.2967731433156096,
+     "nota": 1.2765694275176902,
      "partido": "Zaragoza–Barcelona",
      "hora": "2026-12-15T21:00",
      "liga": "Copa del Rey",
@@ -692,30 +658,30 @@
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
-     "sel": "1654363|Total - Home|Over 0.5",
-     "texto": "Antequera marca",
+     "sel": "1654364|Both Teams Score|Yes",
+     "texto": "Ambos marcan",
      "cuota": 1.62,
-     "p": 0.915,
-     "dato": "marca 2,0 por partido y el rival encaja 1,5",
-     "nota": 1.1318486451130045,
-     "partido": "Antequera–Villarreal",
-     "hora": "2026-12-15T21:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/9742.png",
-     "logo_v": "https://media.api-sports.io/football/teams/533.png"
-    },
-    {
-     "sel": "1654364|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.57,
-     "p": 0.806,
-     "dato": "más de 2,5 goles en el 100% y el 70% de sus partidos",
-     "nota": 0.9243740341215689,
+     "p": 0.788,
+     "dato": "marcan los dos en el 100% y el 70% de sus partidos",
+     "nota": 0.9024890993676692,
      "partido": "FC Cartagena–Sevilla",
      "hora": "2026-12-15T21:00",
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/5262.png",
      "logo_v": "https://media.api-sports.io/football/teams/536.png"
+    },
+    {
+     "sel": "1654363|Home Corners Over/Under|Over 3.5",
+     "texto": "Antequera: más de 3,5 córners",
+     "cuota": 1.73,
+     "p": 0.781,
+     "dato": "Antequera saca 4,0 córners y el rival concede 6,7",
+     "nota": 0.9100357900505956,
+     "partido": "Antequera–Villarreal",
+     "hora": "2026-12-15T21:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/9742.png",
+     "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
      "sel": "1638207|Total - Away|Over 0.5",
@@ -731,8 +697,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/522.png"
     }
    ],
-   "cuota": 19.45,
-   "prob": 0.311
+   "cuota": 19.96,
+   "prob": 0.263
   },
   {
    "clave": "todo-2026-12-16",
@@ -769,10 +735,10 @@
     {
      "sel": "1654367|Double Chance|Home/Draw",
      "texto": "Girona o empate",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "p": 0.734,
      "dato": "Girona: VVDVV en sus últimos 5",
-     "nota": 0.7965919069296332,
+     "nota": 0.7899074037707577,
      "partido": "Girona–Alaves",
      "hora": "2026-12-16T19:00",
      "liga": "Copa del Rey",
@@ -834,7 +800,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/544.png"
     }
    ],
-   "cuota": 20.0,
+   "cuota": 19.49,
    "prob": 0.314
   },
   {
@@ -912,12 +878,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/502.png"
     },
     {
-     "sel": "1654371|Total - Away|Over 1.5",
-     "texto": "Deportivo La Coruna marca 2 o más",
-     "cuota": 1.8,
+     "sel": "1654371|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.7,
      "p": 0.769,
-     "dato": "marca 1,6 por partido y el rival encaja 4,0",
-     "nota": 0.9009513478459262,
+     "dato": "más de 2,5 goles en el 100% y el 60% de sus partidos",
+     "nota": 0.8826788559145904,
      "partido": "Mirandes–Deportivo La Coruna",
      "hora": "2026-12-16T21:00",
      "liga": "Copa del Rey",
@@ -939,7 +905,7 @@
      "solo_todo": true
     }
    ],
-   "cuota": 27.87,
+   "cuota": 26.32,
    "prob": 0.123
   },
   {
@@ -964,10 +930,10 @@
     {
      "sel": "1654367|Double Chance|Home/Draw",
      "texto": "Girona o empate",
-     "cuota": 1.57,
+     "cuota": 1.53,
      "p": 0.734,
      "dato": "Girona: VVDVV en sus últimos 5",
-     "nota": 0.7965919069296332,
+     "nota": 0.7899074037707577,
      "partido": "Girona–Alaves",
      "hora": "2026-12-16T19:00",
      "liga": "Copa del Rey",
@@ -1014,12 +980,12 @@
      "logo_v": "https://media.api-sports.io/football/teams/727.png"
     },
     {
-     "sel": "1654371|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.7,
-     "p": 0.769,
-     "dato": "más de 2,5 goles en el 100% y el 60% de sus partidos",
-     "nota": 0.8826788559145904,
+     "sel": "1654371|Both Teams Score|Yes",
+     "texto": "Ambos marcan",
+     "cuota": 1.62,
+     "p": 0.8,
+     "dato": "marcan los dos en el 100% y el 70% de sus partidos",
+     "nota": 0.9248203694436395,
      "partido": "Mirandes–Deportivo La Coruna",
      "hora": "2026-12-16T21:00",
      "liga": "Copa del Rey",
@@ -1041,8 +1007,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/502.png"
     }
    ],
-   "cuota": 23.12,
-   "prob": 0.171
+   "cuota": 21.47,
+   "prob": 0.178
   },
   {
    "clave": "todo-2026-12-17",
@@ -1068,10 +1034,10 @@
     {
      "sel": "1636463|Total - Home|Over 0.5",
      "texto": "Panathinaikos marca",
-     "cuota": 1.44,
+     "cuota": 1.4,
      "p": 0.872,
      "dato": "marca 1,8 por partido y el rival encaja 0,9",
-     "nota": 0.987271731819942,
+     "nota": 0.9618383395894775,
      "partido": "Panathinaikos–Brighton",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1081,10 +1047,10 @@
     {
      "sel": "1636380|Match Winner|Home",
      "texto": "Gana Ajax",
-     "cuota": 1.44,
+     "cuota": 1.38,
      "p": 0.865,
      "dato": "Ajax: VVVVV en sus últimos 5",
-     "nota": 0.9758849266291622,
+     "nota": 0.9379334453507465,
      "partido": "Ajax–Getafe",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1122,10 +1088,10 @@
     {
      "sel": "1636427|Total - Home|Over 0.5",
      "texto": "Inter Club d'Escaldes marca",
-     "cuota": 1.44,
+     "cuota": 1.5,
      "p": 0.788,
      "dato": "marca 1,2 por partido y el rival encaja 1,8",
-     "nota": 0.8441080622723502,
+     "nota": 0.8797611098701239,
      "partido": "Inter Club d'Escaldes–Aarhus",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1135,10 +1101,10 @@
     {
      "sel": "1636398|Goals Over/Under|Over 2.5",
      "texto": "Más de 2,5 goles",
-     "cuota": 1.6,
+     "cuota": 1.62,
      "p": 0.771,
      "dato": "más de 2,5 goles en el 80% y el 100% de sus partidos",
-     "nota": 0.8672968606993672,
+     "nota": 0.8710040654810303,
      "partido": "FK Crvena Zvezda–Trabzonspor",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1148,10 +1114,10 @@
     {
      "sel": "1636450|Total - Away|Over 0.5",
      "texto": "HNK Hajduk Split marca",
-     "cuota": 1.5,
+     "cuota": 1.53,
      "p": 0.763,
      "dato": "marca 1,7 por partido y el rival encaja 2,2",
-     "nota": 0.8348787647794007,
+     "nota": 0.8403205827632242,
      "partido": "FC Midtjylland–HNK Hajduk Split",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1161,10 +1127,10 @@
     {
      "sel": "1636432|Match Winner|Home",
      "texto": "Gana FK Jablonec",
-     "cuota": 1.4,
+     "cuota": 1.42,
      "p": 0.737,
      "dato": "FK Jablonec: VEVVV en sus últimos 5",
-     "nota": 0.7326503197918948,
+     "nota": 0.7440188510847883,
      "partido": "FK Jablonec–FC Iberia 1999",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1238,7 +1204,7 @@
      "solo_todo": true
     }
    ],
-   "cuota": 351.26,
+   "cuota": 357.1,
    "prob": 0.02
   },
   {
@@ -1261,28 +1227,15 @@
     {
      "sel": "1636463|Total - Home|Over 0.5",
      "texto": "Panathinaikos marca",
-     "cuota": 1.44,
+     "cuota": 1.4,
      "p": 0.872,
      "dato": "marca 1,8 por partido y el rival encaja 0,9",
-     "nota": 0.987271731819942,
+     "nota": 0.9618383395894775,
      "partido": "Panathinaikos–Brighton",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/617.png",
      "logo_v": "https://media.api-sports.io/football/teams/51.png"
-    },
-    {
-     "sel": "1636380|Match Winner|Home",
-     "texto": "Gana Ajax",
-     "cuota": 1.44,
-     "p": 0.865,
-     "dato": "Ajax: VVVVV en sus últimos 5",
-     "nota": 0.9758849266291622,
-     "partido": "Ajax–Getafe",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/194.png",
-     "logo_v": "https://media.api-sports.io/football/teams/546.png"
     },
     {
      "sel": "1636461|Double Chance|Home/Draw",
@@ -1328,10 +1281,10 @@
     {
      "sel": "1636427|Total - Home|Over 0.5",
      "texto": "Inter Club d'Escaldes marca",
-     "cuota": 1.44,
+     "cuota": 1.5,
      "p": 0.788,
      "dato": "marca 1,2 por partido y el rival encaja 1,8",
-     "nota": 0.8441080622723502,
+     "nota": 0.8797611098701239,
      "partido": "Inter Club d'Escaldes–Aarhus",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1339,122 +1292,17 @@
      "logo_v": "https://media.api-sports.io/football/teams/406.png"
     },
     {
-     "sel": "1636398|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.6,
-     "p": 0.771,
-     "dato": "más de 2,5 goles en el 80% y el 100% de sus partidos",
-     "nota": 0.8672968606993672,
-     "partido": "FK Crvena Zvezda–Trabzonspor",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/598.png",
-     "logo_v": "https://media.api-sports.io/football/teams/998.png"
-    },
-    {
      "sel": "1636450|Total - Away|Over 0.5",
      "texto": "HNK Hajduk Split marca",
-     "cuota": 1.5,
+     "cuota": 1.53,
      "p": 0.763,
      "dato": "marca 1,7 por partido y el rival encaja 2,2",
-     "nota": 0.8348787647794007,
+     "nota": 0.8403205827632242,
      "partido": "FC Midtjylland–HNK Hajduk Split",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/397.png",
      "logo_v": "https://media.api-sports.io/football/teams/608.png"
-    }
-   ],
-   "cuota": 31.6,
-   "prob": 0.179,
-   "clave": "dia-2026-12-17-a",
-   "titulo": "📅 La del jueves · A",
-   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
-   "liga": "Varias"
-  },
-  {
-   "patas": [
-    {
-     "sel": "1636432|Match Winner|Home",
-     "texto": "Gana FK Jablonec",
-     "cuota": 1.4,
-     "p": 0.737,
-     "dato": "FK Jablonec: VEVVV en sus últimos 5",
-     "nota": 0.7326503197918948,
-     "partido": "FK Jablonec–FC Iberia 1999",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/1122.png",
-     "logo_v": "https://media.api-sports.io/football/teams/3502.png"
-    },
-    {
-     "sel": "1636387|To Win Either Half|Home",
-     "texto": "Borac Banja Luka gana alguna de las dos partes",
-     "cuota": 1.53,
-     "p": 0.692,
-     "dato": "Borac Banja Luka: DVVVV en sus últimos 5",
-     "nota": 0.7153306163790106,
-     "partido": "Borac Banja Luka–Riga",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/3364.png",
-     "logo_v": "https://media.api-sports.io/football/teams/10124.png"
-    },
-    {
-     "sel": "1636413|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Gent–Brann)",
-     "cuota": 1.57,
-     "p": 0.593,
-     "dato": "marcan los dos en el 40% y el 100% de sus partidos",
-     "nota": 0.593,
-     "partido": "Gent–Brann",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/631.png",
-     "logo_v": "https://media.api-sports.io/football/teams/319.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1636446|Both Teams Score|Yes",
-     "texto": "Ambos marcan (FC Lugano–St. Truiden)",
-     "cuota": 1.44,
-     "p": 0.558,
-     "dato": "marcan los dos en el 40% y el 33% de sus partidos",
-     "nota": 0.558,
-     "partido": "FC Lugano–St. Truiden",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/606.png",
-     "logo_v": "https://media.api-sports.io/football/teams/735.png",
-     "solo_todo": true
-    },
-    {
-     "sel": "1636380|Home Player Shots|Steven Berghuis - 2",
-     "texto": "Steven Berghuis: 2+ remates",
-     "cuota": 1.4,
-     "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,87 por 90' (3-4-2-2-1-2)",
-     "nota": 0.84,
-     "equipo": "Ajax",
-     "lado": "L",
-     "partido": "Ajax–Getafe",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/194.png",
-     "logo_v": "https://media.api-sports.io/football/teams/546.png"
-    },
-    {
-     "sel": "1636481|Goals Over/Under First Half|Over 0.5",
-     "texto": "Gol en la 1ª parte",
-     "cuota": 1.4,
-     "p": 0.791,
-     "dato": "1,6 goles de media en las primeras partes de los dos",
-     "nota": 0.8245503776054189,
-     "partido": "Universitatea Craiova–FC Copenhagen",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/632.png",
-     "logo_v": "https://media.api-sports.io/football/teams/400.png"
     },
     {
      "sel": "1636398|Double Chance|Home/Draw",
@@ -1470,38 +1318,37 @@
      "logo_v": "https://media.api-sports.io/football/teams/998.png"
     },
     {
-     "sel": "1636400|Goals Over/Under|Over 2.5",
-     "texto": "Más de 2,5 goles",
-     "cuota": 1.57,
-     "p": 0.685,
-     "dato": "más de 2,5 goles en el 67% y el 80% de sus partidos",
-     "nota": 0.7086359040446403,
-     "partido": "CSKA Sofia–FC Thun",
+     "sel": "1636432|Match Winner|Home",
+     "texto": "Gana FK Jablonec",
+     "cuota": 1.42,
+     "p": 0.737,
+     "dato": "FK Jablonec: VEVVV en sus últimos 5",
+     "nota": 0.7440188510847883,
+     "partido": "FK Jablonec–FC Iberia 1999",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/853.png",
-     "logo_v": "https://media.api-sports.io/football/teams/1012.png"
+     "logo_l": "https://media.api-sports.io/football/teams/1122.png",
+     "logo_v": "https://media.api-sports.io/football/teams/3502.png"
     },
     {
-     "sel": "1636461|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Pafos–Heart Of Midlothian)",
-     "cuota": 1.5,
-     "p": 0.618,
-     "dato": "marcan los dos en el 60% y el 60% de sus partidos",
-     "nota": 0.618,
-     "partido": "Pafos–Heart Of Midlothian",
+     "sel": "1636481|Goals Over/Under First Half|Over 0.5",
+     "texto": "Gol en la 1ª parte",
+     "cuota": 1.4,
+     "p": 0.791,
+     "dato": "1,6 goles de media en las primeras partes de los dos",
+     "nota": 0.8245503776054189,
+     "partido": "Universitatea Craiova–FC Copenhagen",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/3403.png",
-     "logo_v": "https://media.api-sports.io/football/teams/254.png",
-     "solo_todo": true
+     "logo_l": "https://media.api-sports.io/football/teams/632.png",
+     "logo_v": "https://media.api-sports.io/football/teams/400.png"
     }
    ],
-   "cuota": 31.29,
-   "prob": 0.034,
-   "clave": "dia-2026-12-17-b",
-   "titulo": "📅 La del jueves · B",
-   "expl": "@30-40 con patas de @1,40-1,60 (la A, otra distinta)",
+   "cuota": 39.44,
+   "prob": 0.119,
+   "clave": "dia-2026-12-17-a",
+   "titulo": "📅 La del jueves · A",
+   "expl": "@30-40 con patas de @1,40-1,60 (la B, otra distinta)",
    "liga": "Varias"
   },
   {
@@ -1531,6 +1378,18 @@
      "logo_v": "https://media.api-sports.io/football/teams/254.png"
     },
     {
+     "sel": "1636413|Both Teams Score|Yes",
+     "texto": "Ambos marcan (Gent–Brann)",
+     "cuota": 1.53,
+     "p": 0.601,
+     "dato": "marcan los dos en el 40% y el 100% de sus partidos",
+     "partido": "Gent–Brann",
+     "hora": "2026-12-17T21:00",
+     "liga": "Conference League",
+     "logo_l": "https://media.api-sports.io/football/teams/631.png",
+     "logo_v": "https://media.api-sports.io/football/teams/319.png"
+    },
+    {
      "sel": "1636400|Both Teams Score|Yes",
      "texto": "Ambos marcan (CSKA Sofia–FC Thun)",
      "cuota": 1.57,
@@ -1541,18 +1400,6 @@
      "liga": "Conference League",
      "logo_l": "https://media.api-sports.io/football/teams/853.png",
      "logo_v": "https://media.api-sports.io/football/teams/1012.png"
-    },
-    {
-     "sel": "1636413|Both Teams Score|Yes",
-     "texto": "Ambos marcan (Gent–Brann)",
-     "cuota": 1.57,
-     "p": 0.593,
-     "dato": "marcan los dos en el 40% y el 100% de sus partidos",
-     "partido": "Gent–Brann",
-     "hora": "2026-12-17T21:00",
-     "liga": "Conference League",
-     "logo_l": "https://media.api-sports.io/football/teams/631.png",
-     "logo_v": "https://media.api-sports.io/football/teams/319.png"
     },
     {
      "sel": "1636463|Both Teams Score|Yes",
@@ -1579,7 +1426,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/735.png"
     }
    ],
-   "cuota": 13.82,
+   "cuota": 13.46,
    "prob": 0.043,
    "clave": "tema-2026-12-17-btts",
    "titulo": "⚽⚽ Ambos marcan · jueves",
@@ -1619,14 +1466,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/2240.png"
     },
     {
-     "sel": "1636380|Home Player Shots|Steven Berghuis - 2",
-     "texto": "Steven Berghuis: 2+ remates",
-     "cuota": 1.4,
+     "sel": "1636380|Away Player Shots|Martin Satriano - 2",
+     "texto": "Martin Satriano: 2+ remates",
+     "cuota": 1.67,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,87 por 90' (3-4-2-2-1-2)",
-     "nota": 0.84,
-     "equipo": "Ajax",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 2,46 por 90' (2-2-3-1-3-3)",
+     "nota": 0.934,
+     "equipo": "Getafe",
+     "lado": "V",
      "partido": "Ajax–Getafe",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1649,10 +1496,10 @@
     {
      "sel": "1636427|Total - Home|Over 0.5",
      "texto": "Inter Club d'Escaldes marca",
-     "cuota": 1.44,
+     "cuota": 1.5,
      "p": 0.788,
      "dato": "marca 1,2 por partido y el rival encaja 1,8",
-     "nota": 0.8441080622723502,
+     "nota": 0.8797611098701239,
      "partido": "Inter Club d'Escaldes–Aarhus",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1662,10 +1509,10 @@
     {
      "sel": "1636450|Total - Away|Over 0.5",
      "texto": "HNK Hajduk Split marca",
-     "cuota": 1.5,
+     "cuota": 1.53,
      "p": 0.763,
      "dato": "marca 1,7 por partido y el rival encaja 2,2",
-     "nota": 0.8348787647794007,
+     "nota": 0.8403205827632242,
      "partido": "FC Midtjylland–HNK Hajduk Split",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1688,10 +1535,10 @@
     {
      "sel": "1636432|Match Winner|Home",
      "texto": "Gana FK Jablonec",
-     "cuota": 1.4,
+     "cuota": 1.42,
      "p": 0.737,
      "dato": "FK Jablonec: VEVVV en sus últimos 5",
-     "nota": 0.7326503197918948,
+     "nota": 0.7440188510847883,
      "partido": "FK Jablonec–FC Iberia 1999",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1740,10 +1587,10 @@
     {
      "sel": "1636413|Both Teams Score|Yes",
      "texto": "Ambos marcan (Gent–Brann)",
-     "cuota": 1.57,
-     "p": 0.593,
+     "cuota": 1.53,
+     "p": 0.601,
      "dato": "marcan los dos en el 40% y el 100% de sus partidos",
-     "nota": 0.593,
+     "nota": 0.601,
      "partido": "Gent–Brann",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1780,7 +1627,7 @@
      "solo_todo": true
     }
    ],
-   "cuota": 359.86,
+   "cuota": 450.82,
    "prob": 0.009
   },
   {
@@ -1792,10 +1639,10 @@
     {
      "sel": "1636463|Total - Home|Over 0.5",
      "texto": "Panathinaikos marca",
-     "cuota": 1.44,
+     "cuota": 1.4,
      "p": 0.872,
      "dato": "marca 1,8 por partido y el rival encaja 0,9",
-     "nota": 0.987271731819942,
+     "nota": 0.9618383395894775,
      "partido": "Panathinaikos–Brighton",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1829,14 +1676,14 @@
      "logo_v": "https://media.api-sports.io/football/teams/2240.png"
     },
     {
-     "sel": "1636380|Home Player Shots|Davy Klaassen - 2",
-     "texto": "Davy Klaassen: 2+ remates",
-     "cuota": 1.4,
+     "sel": "1636380|Away Player Shots|Ivan Azon - 2",
+     "texto": "Ivan Azon: 2+ remates",
+     "cuota": 1.67,
      "p": 0.8,
-     "dato": "cumple 5/6 siendo titular · 2,61 por 90' (1-2-2-2-2-3)",
-     "nota": 0.84,
-     "equipo": "Ajax",
-     "lado": "L",
+     "dato": "cumple 5/6 siendo titular · 3,48 por 90' (1-2-4-2-6-3)",
+     "nota": 0.934,
+     "equipo": "Getafe",
+     "lado": "V",
      "partido": "Ajax–Getafe",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1846,10 +1693,10 @@
     {
      "sel": "1636427|Total - Home|Over 0.5",
      "texto": "Inter Club d'Escaldes marca",
-     "cuota": 1.44,
+     "cuota": 1.5,
      "p": 0.788,
      "dato": "marca 1,2 por partido y el rival encaja 1,8",
-     "nota": 0.8441080622723502,
+     "nota": 0.8797611098701239,
      "partido": "Inter Club d'Escaldes–Aarhus",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1872,10 +1719,10 @@
     {
      "sel": "1636450|Total - Away|Over 0.5",
      "texto": "HNK Hajduk Split marca",
-     "cuota": 1.5,
+     "cuota": 1.53,
      "p": 0.763,
      "dato": "marca 1,7 por partido y el rival encaja 2,2",
-     "nota": 0.8348787647794007,
+     "nota": 0.8403205827632242,
      "partido": "FC Midtjylland–HNK Hajduk Split",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1885,10 +1732,10 @@
     {
      "sel": "1636432|Match Winner|Home",
      "texto": "Gana FK Jablonec",
-     "cuota": 1.4,
+     "cuota": 1.42,
      "p": 0.737,
      "dato": "FK Jablonec: VEVVV en sus últimos 5",
-     "nota": 0.7326503197918948,
+     "nota": 0.7440188510847883,
      "partido": "FK Jablonec–FC Iberia 1999",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1976,7 +1823,7 @@
      "solo_todo": true
     }
    ],
-   "cuota": 442.57,
+   "cuota": 553.13,
    "prob": 0.014
   }
  ],
