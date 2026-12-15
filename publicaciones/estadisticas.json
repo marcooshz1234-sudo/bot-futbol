@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 13:22",
+ "actualizado": "2026-12-15 13:33",
  "redes": {
   "instagram": {
    "seguidores": 62,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4507,
-   "hoy": 7,
+   "seguidores": 4508,
+   "hoy": 8,
    "serie": [
     4469,
     4477,
@@ -24,7 +24,7 @@
     4481,
     4487,
     4500,
-    4507
+    4508
    ]
   },
   "facebook": {
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 574,
-   "hoy": 2,
+   "seguidores": 575,
+   "hoy": 3,
    "serie": [
     569,
     567,
@@ -50,17 +50,17 @@
     570,
     570,
     572,
-    574
+    575
    ]
   }
  },
- "total": 5144,
- "total_hoy": 10,
+ "total": 5146,
+ "total_hoy": 12,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "13:30",
+  "hora": "14:00",
   "dia": "2026-12-15",
-  "titulo": "Vamos con la combi del martes familia"
+  "titulo": "La de x18,29"
  },
  "ayer": {
   "aciertos": 3,
@@ -390,14 +390,14 @@
   },
   "2026-12-15": {
    "instagram": 62,
-   "threads": 4507,
+   "threads": 4508,
    "facebook": 1,
-   "telegram": 574
+   "telegram": 575
   }
  },
  "tipos_instagram": {
   "Otros (reel)": {
-   "posts": 37,
+   "posts": 38,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   },
@@ -437,7 +437,7 @@
    "comentarios_media": 0.0
   },
   "Combi loca (reel)": {
-   "posts": 5,
+   "posts": 4,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   }
