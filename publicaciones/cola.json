@@ -10129,5 +10129,35 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-15-pick-tip-2",
+    "fecha": "2026-12-15T13:44",
+    "texto": "Os dejo otro pick que pinta muy bien 👀\n\n🍀 Más de 2,5 goles @1,50\n\n⚽ Leixões sub-23 – Santa Clara sub-23 · hoy 16:00\n\n👨‍💻 Liga sub-23: defensas jóvenes y partidos abiertos, con muchos goles de media\n👨‍💻 Cuota corta que indica que la casa también espera un partido con goles",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (no encuentra el partido en sus calendarios): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-15-combi-tip-1",
+    "fecha": "2026-12-15T13:44",
+    "texto": "Os dejo una combinada que pinta bien 👀\n🧠 Esta va con cabeza: analizada\n\n🍀 Crear apuesta: ambos marcan + Betis se clasifica @2,35\n🍀 Crear apuesta: ambos marcan + Villarreal se clasifica @2,15\n🍀 Crear apuesta: ambos marcan + Sevilla se clasifica @2,15\n🍀 Crear apuesta: ambos marcan + Barcelona se clasifica @2,10\n\n📈 Cuota @22,81",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [],
+    "cuotas": [],
+    "nota": "combinada copiada de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   }
 ]

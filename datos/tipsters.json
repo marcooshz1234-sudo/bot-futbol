@@ -10902,5 +10902,100 @@
    "cuota_bet365": 1.91,
    "prob_cuota": 0.649
   }
+ },
+ {
+  "tipster": "TRADER FOOTBALL || FREE👨🏼‍💻",
+  "fuente": "TRADER FOOTBALL || FREE👨🏼‍💻/102426",
+  "dia": "2026-12-15",
+  "hora": "16:00",
+  "local": "Leixões sub-23",
+  "visitante": "Santa Clara sub-23",
+  "texto": "Más de 2.5 goles",
+  "mercado": "Goals Over/Under",
+  "opcion": "Over 2.5",
+  "cuota": 1.5,
+  "stake": null,
+  "combinada": false,
+  "argumento": [
+   "Liga sub-23: defensas jóvenes y partidos abiertos, con muchos goles de media",
+   "Cuota corta que indica que la casa también espera un partido con goles"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "OC TIPSTER/5464",
+  "dia": "2026-12-15",
+  "hora": "19:00",
+  "local": "Zamora CF",
+  "visitante": "Real Betis",
+  "texto": "Crear apuesta: ambos marcan + Betis se clasifica",
+  "mercado": "Crear apuesta",
+  "opcion": "BTTS Sí + Betis clasifica",
+  "cuota": 2.35,
+  "stake": null,
+  "combinada": "OC5464",
+  "argumento": [
+   "Copa a partido único: el modesto en casa suele marcar al ir arriba",
+   "El Betis tiene mucha más plantilla para pasar la eliminatoria"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "OC TIPSTER/5464",
+  "dia": "2026-12-15",
+  "hora": "21:00",
+  "local": "Antequera",
+  "visitante": "Villarreal",
+  "texto": "Crear apuesta: ambos marcan + Villarreal se clasifica",
+  "mercado": "Crear apuesta",
+  "opcion": "BTTS Sí + Villarreal clasifica",
+  "cuota": 2.15,
+  "stake": null,
+  "combinada": "OC5464",
+  "argumento": [
+   "El Villarreal suele rotar en Copa y concede ocasiones ante rivales que se vuelcan",
+   "La diferencia de nivel debería bastar para pasar"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "OC TIPSTER/5464",
+  "dia": "2026-12-15",
+  "hora": "21:00",
+  "local": "FC Cartagena",
+  "visitante": "Sevilla",
+  "texto": "Crear apuesta: ambos marcan + Sevilla se clasifica",
+  "mercado": "Crear apuesta",
+  "opcion": "BTTS Sí + Sevilla clasifica",
+  "cuota": 2.15,
+  "stake": null,
+  "combinada": "OC5464",
+  "argumento": [
+   "Cartagena con su campo lleno puede marcar a un Sevilla con dudas atrás",
+   "El Sevilla parte como favorito claro para seguir en la Copa"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "OC TIPSTER",
+  "fuente": "OC TIPSTER/5464",
+  "dia": "2026-12-15",
+  "hora": "21:00",
+  "local": "Real Zaragoza",
+  "visitante": "Barcelona",
+  "texto": "Crear apuesta: ambos marcan + Barcelona se clasifica",
+  "mercado": "Crear apuesta",
+  "opcion": "BTTS Sí + Barcelona clasifica",
+  "cuota": 2.1,
+  "stake": null,
+  "combinada": "OC5464",
+  "argumento": [
+   "El Barça juega con la línea muy alta y suele encajar a la contra",
+   "Su pegada hace muy probable que pase de ronda"
+  ],
+  "argumento_propio": true
  }
 ]
