@@ -22694,21 +22694,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/197278",
-   "fecha": "2026-12-11T15:34",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-11T15:45",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197278.jpg"
-  },
-  {
-   "id": "-1001233274610/197279",
-   "fecha": "2026-12-11T15:35",
-   "texto": "☝️Algunos se acuerdan de lo que fue... 😅✅",
-   "foto": false,
-   "visto": "2026-12-11T15:45"
-  },
-  {
    "id": "-1001233274610/197280",
    "fecha": "2026-12-11T16:18",
    "texto": "",
@@ -24180,6 +24165,21 @@
    "foto": true,
    "visto": "2026-12-15T17:31",
    "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197481.jpg"
+  },
+  {
+   "id": "-1001233274610/197483",
+   "fecha": "2026-12-15T17:36",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-15T17:42",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197483.jpg"
+  },
+  {
+   "id": "-1001233274610/197484",
+   "fecha": "2026-12-15T17:37",
+   "texto": "VAMOS A VENDER LA MEJOR APUESTA 🏆\n\nLlevamos todo el dia con el Mundial, analizando absolutamente todo y preparando la mejor apuesta posible 😇\n\nVais a poder a precio LOW COST 💰",
+   "foto": false,
+   "visto": "2026-12-15T17:42"
   }
  ],
  "Pick Maestro": [
@@ -25092,13 +25092,6 @@
   }
  ],
  "ICARDI | PICKS": [
-  {
-   "id": "-1002192352571/5394",
-   "fecha": "2026-11-21T13:09",
-   "texto": "Voy con esto ahora",
-   "foto": true,
-   "visto": "2026-11-23T15:21"
-  },
   {
    "id": "-1002192352571/5403",
    "fecha": "2026-11-21T17:02",
@@ -26602,6 +26595,13 @@
    "texto": "Ultimas 20 plazas❗\n\n*todo a misma cuota",
    "foto": false,
    "visto": "2026-12-15T17:18"
+  },
+  {
+   "id": "-1002192352571/5609",
+   "fecha": "2026-12-15T17:33",
+   "texto": "Ultimas 10 plazas❗\n\n¿acertaremos el 5º VIP seguido?",
+   "foto": false,
+   "visto": "2026-12-15T17:42"
   }
  ],
  "Messi apuestas": [
