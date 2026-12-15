@@ -95,7 +95,7 @@
    "justa": 2.03,
    "ev": 0.033,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Zaragoza",
@@ -106,7 +106,7 @@
    "justa": 1.43,
    "ev": 0.009,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Zaragoza",
@@ -117,7 +117,7 @@
    "justa": 1.9,
    "ev": 0.006,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   },
   {
    "local": "Zamora",
@@ -139,11 +139,11 @@
    "justa": 2.23,
    "ev": -0.013,
    "fuente": "Pinnacle",
-   "edad_h": 0.4
+   "edad_h": 0.0
   }
  ],
  "ultima": {
-  "hora": "2026-12-15T09:38",
+  "hora": "2026-12-15T10:07",
   "revisadas": 0,
   "mejor": null
  },
