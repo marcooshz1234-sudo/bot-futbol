@@ -1490,22 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47963",
-   "fecha": "2026-12-09T13:09",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-09T13:09",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47963.jpg"
-  },
-  {
-   "id": "-1001468963672/47962",
-   "fecha": "2026-12-09T13:09",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-09T13:09",
-   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_47962.jpg"
-  },
-  {
    "id": "-1001468963672/47964",
    "fecha": "2026-12-09T13:10",
    "texto": "🇪🇺 ¡Prepárense para el día de hoy!",
@@ -2985,6 +2969,22 @@
    "texto": "✅¿QUÉ ES ÉLITE PÉREZ? ⚽️\n\n🔘 Son mis apuestas de máxima confianza, rentabilidad y exclusividad ⭐ (acceso limitado) \n\nHoy tenéis una promoción que nos encanta sacar, el día de hoy es perfecto para ganar dinero desde el sofá. 💥\n\n✔️ Apuesta de máxima confianza\n✔️ En todas la casas de apuestas\n✔️ Análisis al máximo detalle\n✔️ Cuoton 2.75 con un valor muy alto",
    "foto": false,
    "visto": "2026-12-15T15:15"
+  },
+  {
+   "id": "-1001468963672/48173",
+   "fecha": "2026-12-15T15:28",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-15T15:28",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48173.jpg"
+  },
+  {
+   "id": "-1001468963672/48172",
+   "fecha": "2026-12-15T15:28",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-15T15:28",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48172.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -22692,28 +22692,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/197268",
-   "fecha": "2026-12-11T14:30",
-   "texto": "",
-   "foto": false,
-   "visto": "2026-12-11T14:38"
-  },
-  {
-   "id": "-1001233274610/197267",
-   "fecha": "2026-12-11T14:30",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-11T14:38",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197267.jpg"
-  },
-  {
-   "id": "-1001233274610/197271",
-   "fecha": "2026-12-11T14:33",
-   "texto": "¡OTRO STAKAZO 10 GRATIS MODUS! 🏆\n\n🎯🌏 Dardos - Modus Super Series:\n\n💶 Mas de 1.5 180s en el partido",
-   "foto": false,
-   "visto": "2026-12-11T14:38"
-  },
-  {
    "id": "-1001233274610/197272",
    "fecha": "2026-12-11T14:50",
    "texto": "Los dos vienen REVENTANDO 180s, me encanta este Pick ☝️",
@@ -24177,6 +24155,29 @@
    "texto": "¡EL STAKAZO 10 ACERTADO! 💰✅\n\nGurney despertó en el 2do Set, ha metido los 3 180s y nos ha hecho ganar el Stakazo 😇✅\n\n❗️VAMOS VAMOS VAMOS❗️",
    "foto": false,
    "visto": "2026-12-15T15:15"
+  },
+  {
+   "id": "-1001233274610/197474",
+   "fecha": "2026-12-15T15:18",
+   "texto": "Atentos porque os hago el mayor regalo del Mundial 🎁",
+   "foto": false,
+   "visto": "2026-12-15T15:28"
+  },
+  {
+   "id": "-1001233274610/197475",
+   "fecha": "2026-12-15T15:25",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-15T15:28",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197475.jpg"
+  },
+  {
+   "id": "-1001233274610/197476",
+   "fecha": "2026-12-15T15:27",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-15T15:28",
+   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197476.jpg"
   }
  ],
  "Pick Maestro": [
