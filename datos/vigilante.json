@@ -1,9 +1,6 @@
 {
  "informe": "2026-12-14",
  "vistos": {
-  "prensa-1570489-LamineYamal": "2026-12-12T07:11",
-  "prensa-1570484-27a26558": "2026-12-12T07:11",
-  "prensa-1557516-e4555814": "2026-12-12T07:11",
   "repe-2026-12-12-1575249|Home Player Shots|Wael Mohya - 2": "2026-12-12T08:04",
   "repe-2026-12-12-1575254|Home Player Shots|Mikey Moore - 2": "2026-12-12T08:04",
   "repe-2026-12-12-1575254|Goals Over/Under - Second Half|Over 1.5": "2026-12-12T08:04",
@@ -244,6 +241,22 @@
  },
  "abiertos": [
   {
+   "clave": "repe-2026-12-15-1638207|Home Corners Over/Under|Over 5.5",
+   "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-noche-2330-hora)"
+  },
+  {
+   "clave": "repe-2026-12-15-1638207|Total - Home|Over 1.5",
+   "t": "🔁 15/12: el mismo pronóstico en 4 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-0030-x100, combi-loca)"
+  },
+  {
+   "clave": "repe-2026-12-15-1647903|Player Fouls Committed|Enzo Fernandez - 1",
+   "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2230-hora)"
+  },
+  {
+   "clave": "repe-2026-12-15-1647903|Anytime Goal Scorer|Enzo Fernandez",
+   "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0030-x100)"
+  },
+  {
    "clave": "repe-2026-12-15-1654361|Total - Away|Over 1.5",
    "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
   },
@@ -256,26 +269,6 @@
    "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
   },
   {
-   "clave": "repe-2026-12-15-1647903|Anytime Goal Scorer|Enzo Fernandez",
-   "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0030-x100)"
-  },
-  {
-   "clave": "repe-2026-12-15-1647903|Player Fouls Committed|Enzo Fernandez - 1",
-   "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2230-hora)"
-  },
-  {
-   "clave": "repe-2026-12-15-1638207|Home Corners Over/Under|Over 5.5",
-   "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-noche-2330-hora)"
-  },
-  {
-   "clave": "repe-2026-12-15-1638207|Total - Home|Over 1.5",
-   "t": "🔁 15/12: el mismo pronóstico en 4 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-0030-x100, combi-loca)"
-  },
-  {
-   "clave": "repe-2026-12-15-1654362|Match Winner|Away",
-   "t": "🔁 15/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-lista-gana, loca-th-0100-lista-gana, escalera, combi-tres)"
-  },
-  {
    "clave": "repe-2026-12-15-1638207|Match Winner|Home",
    "t": "🔁 15/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-lista-gana, loca-th-noche-2200-x50, loca-th-noche-2230-hora, combi-multi)"
   },
@@ -284,16 +277,20 @@
    "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-lista-gana, loca-th-0100-lista-gana, combi-loca)"
   },
   {
+   "clave": "repe-2026-12-15-1654362|Match Winner|Away",
+   "t": "🔁 15/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-lista-gana, loca-th-0100-lista-gana, escalera, combi-tres)"
+  },
+  {
    "clave": "repe-2026-12-15-1654363|Match Winner|Away",
    "t": "🔁 15/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-lista-gana, loca-th-0100-lista-gana, escalera, combi-multi)"
   },
   {
-   "clave": "repe-2026-12-15-1654364|Total - Away|Over 1.5",
-   "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2230-hora, loca-th-noche-2330-hora)"
-  },
-  {
    "clave": "repe-2026-12-15-1654363|Total - Away|Over 1.5",
    "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2230-hora, loca-th-0200-hora)"
+  },
+  {
+   "clave": "repe-2026-12-15-1654364|Total - Away|Over 1.5",
+   "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2200-x50, loca-th-noche-2230-hora, loca-th-noche-2330-hora)"
   },
   {
    "clave": "repe-2026-12-15-1654364|Win Both Halves|Away",
@@ -316,7 +313,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-15T07:11",
+ "revisado": "2026-12-15T07:21",
  "historial": [
   {
    "hora": "2026-12-15T07:02",
