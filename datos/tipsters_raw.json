@@ -12037,13 +12037,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16980",
-   "fecha": "2026-12-08T22:55",
-   "texto": "11/11 EDICIONES DICIEMBRE ✅\n\n23/24 EDICIONES NOVIEMBRE ✅ \n\n133/142 EN LAS ÚLTIMAS ✅",
-   "foto": false,
-   "visto": "2026-12-08T23:04"
-  },
-  {
    "id": "-1001393609245/16979",
    "fecha": "2026-12-08T22:55",
    "texto": "",
@@ -13519,6 +13512,14 @@
    "foto": true,
    "visto": "2026-12-15T02:03",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17181.jpg"
+  },
+  {
+   "id": "-1001393609245/17183",
+   "fecha": "2026-12-15T03:05",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-15T03:14",
+   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17183.jpg"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
