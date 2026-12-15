@@ -10271,5 +10271,19 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-15-verde-auto-2026-12-15-pick-claude-palermo",
+    "fecha": "2026-12-15T22:48",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Marca el Palermo\n\n📈 Cuota @1,62",
+    "foto": "publicaciones/media/2026-12-15-verde-auto-2026-12-15-pick-claude-palermo.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-15-pick-claude-palermo",
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
