@@ -10033,5 +10033,25 @@
       "instagram_story": null,
       "facebook": null
     }
+  },
+  {
+    "id": "2026-12-15-escalera",
+    "fecha": "2026-12-15T11:00",
+    "texto": "🪜 Reto escalera · Día 5/7\n🔎 Mirada a fondo: forma, bajas y cuotas\n\n✅ Día 4 superado: 115,56€ → 192,99€\n\n🇪🇸 Zaragoza – Barcelona · 21:00 (Copa del Rey)\n🔥 Más de 3,5 goles en el partido\n\n🔎 Por qué: el Barça ha tenido 4 goles o más en 7 de sus últimos 8 partidos fuera (0-6 en Málaga, 1-5 en Riazor, 2-5 en el Villamarín) y marca casi 4 por partido lejos de casa.\n\n📈 Cuota @1,57\n💶 192,99€ → 302,99€\n\n🔔 Activad las notificaciones 👀",
+    "sel": [
+      "1654365|Goals Over/Under|Over 3.5"
+    ],
+    "cuotas": [
+      1.57
+    ],
+    "foto": null,
+    "origen": "analista",
+    "directo": true,
+    "solo_en": [
+      "telegram"
+    ],
+    "sin_instagram": true,
+    "prob_estimada": 0.82,
+    "nota": "15/12 08:51 Marcos: «sí» a cambiar la escalera (Betis + Villarreal en Copa → Barça +3,5)"
   }
 ]
