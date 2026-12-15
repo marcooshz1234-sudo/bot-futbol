@@ -1490,13 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47945",
-   "fecha": "2026-12-08T23:45",
-   "texto": "🏀 ¡Semifinales NBA CUP! \nSe juega a un partido, quien pierda se va a su casa. Es raro ver tanta diferencia de puntos. \n\n¿Se puede dar diferencia de puntos? \nObvio son apuesta, entramos STAKE 3.",
-   "foto": false,
-   "visto": "2026-12-08T23:46"
-  },
-  {
    "id": "-1001468963672/47946",
    "fecha": "2026-12-09T03:20",
    "texto": "",
@@ -2985,6 +2978,14 @@
    "texto": "https://vm.tiktok.com/ZN9aFPeaS6Ao3-Q1NPj/\n\n¡ESTAMOS EN DIRECTO!",
    "foto": false,
    "visto": "2026-12-15T00:16"
+  },
+  {
+   "id": "-1001468963672/48154",
+   "fecha": "2026-12-15T10:25",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-15T10:25",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48154.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
