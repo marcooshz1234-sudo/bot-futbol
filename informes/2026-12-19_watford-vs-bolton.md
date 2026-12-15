@@ -1,10 +1,10 @@
 # Watford – Bolton
 **Championship** · Regular Season - 22 · 19/12/2026 13:30 (hora España) · Vicarage Road
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 21:46_
+_Actualizadas: 16/12 00:18_
 
 - **1X2:** 1 **2.40**  ·  X **3.30**  ·  2 **2.70**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.33**  ·  X2 **1.53**
@@ -18,8 +18,8 @@ _Actualizadas: 14/12 21:46_
     - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.33** · menos **3.25**
-    - 1,5: más **2.50** · menos **1.50**
-    - 2,5: más **6.00** · menos **1.12**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
 - **Goles del local:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.10** · menos **1.67**

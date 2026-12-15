@@ -1,7 +1,7 @@
 # Torreense – Feirense
 **Segunda Liga** · Regular Season - 15 · 20/12/2026 19:00 (hora España) · Estadio Manuel Marques
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
 _Actualizadas: 15/12 17:29_

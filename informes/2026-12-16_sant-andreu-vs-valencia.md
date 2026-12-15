@@ -1,10 +1,10 @@
 # Sant Andreu – Valencia
 **Copa del Rey** · Round of 32 · 16/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 17:28_
+_Actualizadas: 16/12 00:17_
 
 - **1X2:** 1 **3.80**  ·  X **3.60**  ·  2 **1.91**
 - **Doble oportunidad:** 1X **1.83**  ·  12 **1.28**  ·  X2 **1.25**
@@ -21,14 +21,14 @@ _Actualizadas: 15/12 17:28_
     - 1,5: más **2.62** · menos **1.44**
     - 2,5: más **7.00** · menos **1.10**
 - **Goles del local:**
-    - 0,5: más **1.40** · menos **2.75**
-    - 1,5: más **3.00** · menos **1.36**
-    - 2,5: más **8.00** · menos **1.08**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
 - **Goles del visitante:**
     - 0,5: más **1.18** · menos **4.50**
-    - 1,5: más **1.83** · menos **1.83**
-    - 2,5: más **3.75** · menos **1.25**
-    - 3,5: más **9.00** · menos **1.07**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **10.00** · menos **1.06**
 - **Córners más/menos:**
     - 8,5: más **1.80** · menos **2.00**
 - **Córners 1X2:** 1 **2.40**  ·  X **7.50**  ·  2 **1.80**
@@ -49,7 +49,7 @@ _Actualizadas: 15/12 17:28_
     - 3,5: más **1.67** · menos **2.10**
 - **Away Corners Over/Under:**
     - 4,5: más **1.83** · menos **1.83**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.30**  ·  Menos de 4 **2.25**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.92**  ·  Menos de 4 **1.88**
 
 ## Estadísticas de equipo
 | | Sant Andreu (total) | Sant Andreu en casa | Valencia (total) | Valencia fuera |

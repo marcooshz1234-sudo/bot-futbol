@@ -1,7 +1,7 @@
 # AC Milan – Como
 **Serie A** · Regular Season - 16 · 19/12/2026 18:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
 _Actualizadas: 15/12 11:03_

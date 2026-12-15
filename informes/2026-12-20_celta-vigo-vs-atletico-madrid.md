@@ -1,10 +1,10 @@
 # Celta Vigo – Atletico Madrid
 **LaLiga** · Regular Season - 17 · 20/12/2026 16:15 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 21:48_
+_Actualizadas: 16/12 00:19_
 
 - **1X2:** 1 **3.80**  ·  X **3.60**  ·  2 **1.90**
 - **Doble oportunidad:** 1X **1.91**  ·  12 **1.28**  ·  X2 **1.25**

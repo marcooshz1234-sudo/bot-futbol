@@ -1,7 +1,7 @@
 # Osasuna – Villarreal
 **LaLiga** · Regular Season - 17 · 19/12/2026 18:30 (hora España) · Estadio El Sadar
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
 _Actualizadas: 15/12 11:04_
@@ -59,53 +59,53 @@ _Actualizadas: 15/12 11:04_
 ## Estadísticas de equipo
 | | Osasuna (total) | Osasuna en casa | Villarreal (total) | Villarreal fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 24 | 13 |
-| Forma (últimos 5) | DVVEV | VVEVE | VVVVV | VVVDV |
-| Balance | 7V 4E 7D | 4V 3E 1D | 12V 3E 9D | 6V 2E 5D |
-| Goles a favor / partido | 1,39 | 1,00 | 1,92 | 2,00 |
-| Goles en contra / partido | 1,61 | 0,50 | 1,54 | 1,54 |
+| Partidos analizados | 18 | 8 | 25 | 14 |
+| Forma (últimos 5) | DVVEV | VVEVE | EVVVV | EVVVD |
+| Balance | 7V 4E 7D | 4V 3E 1D | 12V 4E 9D | 6V 3E 5D |
+| Goles a favor / partido | 1,39 | 1,00 | 1,88 | 1,93 |
+| Goles en contra / partido | 1,61 | 0,50 | 1,52 | 1,50 |
 | Goles a favor 1ª parte | 0,56 | 0,62 | 0,88 | 1,00 |
-| Goles a favor 2ª parte | 0,83 | 0,38 | 1,04 | 1,00 |
-| Goles en contra 1ª parte | 0,56 | 0,25 | 0,75 | 0,62 |
-| Goles en contra 2ª parte | 1,06 | 0,25 | 0,79 | 0,92 |
-| Más de 1,5 goles | 83% | 62% | 79% | 77% |
-| Más de 2,5 goles | 44% | 0% | 71% | 77% |
-| Más de 3,5 goles | 28% | 0% | 54% | 54% |
-| Ambos marcan | 39% | 25% | 62% | 69% |
-| Portería a cero | 39% | 62% | 21% | 15% |
-| Se queda sin marcar | 28% | 25% | 21% | 15% |
+| Goles a favor 2ª parte | 0,83 | 0,38 | 1,00 | 0,93 |
+| Goles en contra 1ª parte | 0,56 | 0,25 | 0,72 | 0,57 |
+| Goles en contra 2ª parte | 1,06 | 0,25 | 0,80 | 0,93 |
+| Más de 1,5 goles | 83% | 62% | 80% | 79% |
+| Más de 2,5 goles | 44% | 0% | 68% | 71% |
+| Más de 3,5 goles | 28% | 0% | 52% | 50% |
+| Ambos marcan | 39% | 25% | 64% | 71% |
+| Portería a cero | 39% | 62% | 20% | 14% |
+| Se queda sin marcar | 28% | 25% | 20% | 14% |
 | xG a favor | 1,36 | 1,43 | 1,84 | 1,50 |
 | xG en contra | 1,59 | 1,11 | 1,43 | 1,58 |
-| Tiros / partido | 11,6 | 12,8 | 15,4 | 12,4 |
-| Tiros a puerta / partido | 3,8 | 4,2 | 5,5 | 4,8 |
+| Tiros / partido | 11,6 | 12,8 | 15,6 | 13,0 |
+| Tiros a puerta / partido | 3,8 | 4,2 | 5,5 | 4,9 |
 | Tiros recibidos | 14,0 | 11,5 | 13,2 | 14,2 |
 | Tiros a puerta recibidos | 4,2 | 2,0 | 4,0 | 3,9 |
 | Posesión media % | 45 | 44 | 56 | 54 |
-| Córners a favor | 3,5 | 4,4 | 6,1 | 5,1 |
-| Córners en contra | 5,4 | 4,4 | 5,4 | 6,7 |
-| Córners a favor 1ª parte | 1,5 | 2,1 | 3,5 | 2,9 |
+| Córners a favor | 3,5 | 4,4 | 6,0 | 5,0 |
+| Córners en contra | 5,4 | 4,4 | 5,4 | 6,5 |
+| Córners a favor 1ª parte | 1,5 | 2,1 | 3,3 | 2,7 |
 | Córners a favor 2ª parte | 2,0 | 2,2 | 2,6 | 2,2 |
-| Córners totales del partido | 8,9 | 8,8 | 11,5 | 11,8 |
-| Córners totales 1ª parte | 4,2 | 4,4 | 6,2 | 6,0 |
+| Córners totales del partido | 8,9 | 8,8 | 11,4 | 11,5 |
+| Córners totales 1ª parte | 4,2 | 4,4 | 6,0 | 5,6 |
 | Córners totales 2ª parte | 4,7 | 4,4 | 5,3 | 5,8 |
-| Más de 8,5 córners | 53% | 50% | 78% | 83% |
-| Más de 9,5 córners | 53% | 50% | 74% | 75% |
-| Más de 10,5 córners | 35% | 38% | 61% | 67% |
-| Faltas cometidas | 14,9 | 15,9 | 11,9 | 12,7 |
-| Faltas recibidas | 11,4 | 13,1 | 12,2 | 13,5 |
-| Amarillas propias | 2,5 | 2,5 | 2,7 | 3,2 |
+| Más de 8,5 córners | 53% | 50% | 79% | 85% |
+| Más de 9,5 córners | 53% | 50% | 71% | 69% |
+| Más de 10,5 córners | 35% | 38% | 58% | 62% |
+| Faltas cometidas | 14,9 | 15,9 | 12,2 | 13,3 |
+| Faltas recibidas | 11,4 | 13,1 | 12,3 | 13,6 |
+| Amarillas propias | 2,5 | 2,5 | 2,7 | 3,1 |
 | Amarillas del rival | 1,5 | 1,9 | 2,2 | 2,6 |
-| Rojas / partido | 0,06 | 0,12 | 0,13 | 0,17 |
+| Rojas / partido | 0,06 | 0,12 | 0,12 | 0,15 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Osasuna | Recibe Osasuna | Tarjetas Osasuna | Goles Villarreal | Recibe Villarreal | Tarjetas Villarreal |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 3 | 2 | 7 | 5 | 5 |
-| 16-30' | 3 | 5 | 9 | 8 | 4 | 2 |
+| 16-30' | 3 | 5 | 9 | 9 | 4 | 2 |
 | 31-45' | 4 | 2 | 8 | 6 | 9 | 11 |
-| 46-60' | 9 | 5 | 5 | 6 | 4 | 10 |
-| 61-75' | 3 | 6 | 6 | 7 | 6 | 11 |
-| 76-90' | 3 | 8 | 16 | 12 | 9 | 27 |
+| 46-60' | 9 | 5 | 5 | 6 | 4 | 11 |
+| 61-75' | 3 | 6 | 6 | 7 | 7 | 11 |
+| 76-90' | 3 | 8 | 16 | 12 | 9 | 29 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -157,33 +157,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Villarreal
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | Copa del Rey | Antequera 1-1 Villarreal | fuera | 4-5 | 20 (6) - 14 (4) | 2-3 |
 | 2026-12-12 | LaLiga | Villarreal 2-0 Rayo Vallecano | casa | 9-5 | 23 (7) - 13 (2) | 2-2 |
 | 2026-12-08 | Champions League | Villarreal 4-2 Sabah FA | casa | 7-3 | 25 (10) - 14 (6) | 4-0 |
 | 2026-12-05 | LaLiga | Villarreal 3-1 Real Sociedad | casa | 8-6 | 19 (7) - 12 (2) | 1-1 |
 | 2026-12-02 | Copa del Rey | Sestao River 1-2 Villarreal | fuera | 8-3 | 12 (5) - 6 (2) | 6-4 |
 | 2026-11-29 | LaLiga | Celta Vigo 1-2 Villarreal | fuera | 2-3 | 5 (2) - 11 (3) | 6-1 |
-| 2026-11-25 | Champions League | Slavia Praha 0-1 Villarreal | fuera | 0-13 | 7 (5) - 13 (1) | 4-2 |
 
 ## Jugadores de Villarreal
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| P. Gueye | M | 21 | 1628 | 5 | 1 | 34 | 1,6 | 12 | 0,6 | 21 | 44 | 2,1 | 3 | 1 |
+| Pape Gueye | M | 22 | 1739 | 5 | 1 | 38 | 1,7 | 12 | 0,5 | 22 | 46 | 2,1 | 3 | 1 |
 | Renato Veiga | D | 18 | 1581 | 0 | 1 | 6 | 0,3 | 0 | 0,0 | 15 | 2 | 0,1 | 5 | 0 |
-| Santi Comesaña | M | 22 | 1375 | 0 | 1 | 3 | 0,1 | 3 | 0,1 | 33 | 13 | 0,6 | 5 | 0 |
+| Alexander Freeman | D | 23 | 1397 | 1 | 1 | 7 | 0,3 | 4 | 0,2 | 8 | 20 | 0,9 | 2 | 0 |
+| Santi Comesaña | M | 23 | 1388 | 0 | 1 | 3 | 0,1 | 3 | 0,1 | 33 | 13 | 0,6 | 5 | 0 |
 | S. Mouriño | D | 20 | 1346 | 2 | 0 | 9 | 0,5 | 6 | 0,3 | 29 | 13 | 0,7 | 7 | 0 |
-| Alberto Moleiro | F | 22 | 1290 | 2 | 7 | 26 | 1,2 | 9 | 0,4 | 12 | 6 | 0,3 | 3 | 0 |
-| A. Freeman | D | 22 | 1286 | 1 | 1 | 6 | 0,3 | 3 | 0,1 | 7 | 17 | 0,8 | 2 | 0 |
-| G. Mikautadze | F | 22 | 1266 | 9 | 3 | 44 | 2,0 | 26 | 1,2 | 7 | 22 | 1,0 | 2 | 0 |
+| Alberto Moleiro | M | 23 | 1336 | 2 | 7 | 26 | 1,1 | 9 | 0,4 | 13 | 6 | 0,3 | 3 | 0 |
+| Georges Mikautadze | F | 23 | 1299 | 9 | 3 | 45 | 2,0 | 27 | 1,2 | 8 | 23 | 1,0 | 2 | 0 |
 | P. Gulácsi | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | T. Buchanan | M | 19 | 1237 | 3 | 0 | 35 | 1,8 | 14 | 0,7 | 18 | 32 | 1,7 | 5 | 0 |
-| Carlos Romero | M | 17 | 1074 | 2 | 0 | 11 | 0,6 | 3 | 0,2 | 11 | 11 | 0,6 | 4 | 1 |
-| Sergi Cardona | D | 18 | 1046 | 1 | 1 | 7 | 0,4 | 3 | 0,2 | 24 | 18 | 1,0 | 7 | 0 |
-| Ayoze Pérez | F | 22 | 1009 | 6 | 6 | 23 | 1,0 | 14 | 0,6 | 16 | 22 | 1,0 | 3 | 0 |
-| Pau Navarro | D | 13 | 956 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 15 | 4 | 0,3 | 3 | 1 |
-| C. Macia | M | 16 | 848 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 13 | 8 | 0,5 | 2 | 0 |
-| N. Pépé | M | 14 | 847 | 3 | 2 | 22 | 1,6 | 12 | 0,9 | 2 | 13 | 0,9 | 1 | 0 |
-| Luíz Júnior | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
+| Carlos Romero | D | 18 | 1121 | 2 | 0 | 11 | 0,6 | 3 | 0,2 | 11 | 11 | 0,6 | 4 | 1 |
+| Sergi Cardona | D | 19 | 1110 | 1 | 1 | 7 | 0,4 | 3 | 0,2 | 25 | 21 | 1,1 | 8 | 0 |
+| Ayoze Pérez | F | 23 | 1087 | 6 | 6 | 25 | 1,1 | 15 | 0,7 | 19 | 24 | 1,0 | 3 | 0 |
+| Pau Navarro | D | 14 | 1061 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 17 | 4 | 0,3 | 4 | 1 |
+| Carlos Maciá | M | 17 | 946 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 16 | 8 | 0,5 | 2 | 0 |
+| Luiz Júnior | G | 10 | 921 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 1 | 0 |
+| Nicolas Pépé | F | 15 | 893 | 3 | 2 | 22 | 1,5 | 12 | 0,8 | 2 | 13 | 0,9 | 1 | 0 |
+| Gerard Moreno | F | 19 | 813 | 3 | 3 | 17 | 0,9 | 7 | 0,4 | 9 | 8 | 0,4 | 0 | 0 |
+| Logan Costa | D | 10 | 809 | 0 | 0 | 6 | 0,6 | 2 | 0,2 | 6 | 3 | 0,3 | 2 | 0 |
 | T. Oluwaseyi | F | 17 | 808 | 3 | 0 | 22 | 1,3 | 9 | 0,5 | 12 | 7 | 0,4 | 1 | 0 |
-| Logan Costa | D | 9 | 803 | 0 | 0 | 6 | 0,7 | 2 | 0,2 | 6 | 3 | 0,3 | 2 | 0 |
-| Gerard Moreno | F | 18 | 702 | 2 | 3 | 15 | 0,8 | 6 | 0,3 | 8 | 7 | 0,4 | 0 | 0 |
-| J. Foyth | D | 9 | 554 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 5 | 3 | 0,3 | 3 | 0 |
+| Juan Foyth | D | 10 | 665 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 11 | 4 | 0,4 | 3 | 0 |

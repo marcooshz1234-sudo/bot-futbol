@@ -1,7 +1,7 @@
 # Athletic Club – Real Betis
 **LaLiga** · Regular Season - 17 · 21/12/2026 21:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
 _Actualizadas: 15/12 04:37_
@@ -60,53 +60,53 @@ _Actualizadas: 15/12 04:37_
 ## Estadísticas de equipo
 | | Athletic Club (total) | Athletic Club en casa | Real Betis (total) | Real Betis fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 24 | 13 |
-| Forma (últimos 5) | EVEVV | EDVVE | EEVVD | VVVEV |
-| Balance | 8V 6E 4D | 3V 3E 2D | 15V 5E 4D | 8V 3E 2D |
-| Goles a favor / partido | 1,89 | 1,50 | 1,83 | 2,08 |
-| Goles en contra / partido | 1,00 | 0,88 | 1,33 | 1,54 |
-| Goles a favor 1ª parte | 0,89 | 0,50 | 0,67 | 0,77 |
-| Goles a favor 2ª parte | 1,00 | 1,00 | 1,17 | 1,31 |
-| Goles en contra 1ª parte | 0,44 | 0,25 | 0,46 | 0,62 |
-| Goles en contra 2ª parte | 0,56 | 0,62 | 0,88 | 0,92 |
-| Más de 1,5 goles | 83% | 75% | 67% | 85% |
-| Más de 2,5 goles | 44% | 50% | 46% | 54% |
-| Más de 3,5 goles | 33% | 25% | 33% | 38% |
-| Ambos marcan | 50% | 50% | 58% | 69% |
-| Portería a cero | 39% | 38% | 38% | 31% |
-| Se queda sin marcar | 22% | 25% | 12% | 8% |
+| Partidos analizados | 18 | 8 | 25 | 14 |
+| Forma (últimos 5) | EVEVV | EDVVE | VEEVV | VVVVE |
+| Balance | 8V 6E 4D | 3V 3E 2D | 16V 5E 4D | 9V 3E 2D |
+| Goles a favor / partido | 1,89 | 1,50 | 1,88 | 2,14 |
+| Goles en contra / partido | 1,00 | 0,88 | 1,28 | 1,43 |
+| Goles a favor 1ª parte | 0,89 | 0,50 | 0,68 | 0,79 |
+| Goles a favor 2ª parte | 1,00 | 1,00 | 1,20 | 1,36 |
+| Goles en contra 1ª parte | 0,44 | 0,25 | 0,44 | 0,57 |
+| Goles en contra 2ª parte | 0,56 | 0,62 | 0,84 | 0,86 |
+| Más de 1,5 goles | 83% | 75% | 68% | 86% |
+| Más de 2,5 goles | 44% | 50% | 48% | 57% |
+| Más de 3,5 goles | 33% | 25% | 32% | 36% |
+| Ambos marcan | 50% | 50% | 56% | 64% |
+| Portería a cero | 39% | 38% | 40% | 36% |
+| Se queda sin marcar | 22% | 25% | 12% | 7% |
 | xG a favor | 1,75 | 1,63 | 1,57 | 1,53 |
 | xG en contra | 1,13 | 0,68 | 1,63 | 1,77 |
-| Tiros / partido | 16,3 | 16,4 | 17,2 | 17,4 |
-| Tiros a puerta / partido | 5,1 | 4,9 | 6,1 | 6,2 |
-| Tiros recibidos | 10,4 | 7,9 | 13,7 | 14,9 |
-| Tiros a puerta recibidos | 3,5 | 2,8 | 4,7 | 4,8 |
+| Tiros / partido | 16,3 | 16,4 | 17,0 | 17,1 |
+| Tiros a puerta / partido | 5,1 | 4,9 | 6,1 | 6,1 |
+| Tiros recibidos | 10,4 | 7,9 | 13,8 | 15,0 |
+| Tiros a puerta recibidos | 3,5 | 2,8 | 4,6 | 4,7 |
 | Posesión media % | 57 | 57 | 53 | 55 |
-| Córners a favor | 6,2 | 6,1 | 5,5 | 5,2 |
-| Córners en contra | 4,2 | 3,9 | 4,8 | 5,5 |
-| Córners a favor 1ª parte | 3,1 | 2,6 | 2,7 | 2,4 |
-| Córners a favor 2ª parte | 3,1 | 3,5 | 2,5 | 2,2 |
-| Córners totales del partido | 10,4 | 10,0 | 10,3 | 10,7 |
-| Córners totales 1ª parte | 4,9 | 4,4 | 4,5 | 4,5 |
-| Córners totales 2ª parte | 5,4 | 5,6 | 5,5 | 5,6 |
-| Más de 8,5 córners | 67% | 62% | 67% | 69% |
-| Más de 9,5 córners | 67% | 62% | 54% | 62% |
-| Más de 10,5 córners | 50% | 62% | 46% | 46% |
-| Faltas cometidas | 12,8 | 13,6 | 10,4 | 10,2 |
-| Faltas recibidas | 12,1 | 12,0 | 12,9 | 12,2 |
+| Córners a favor | 6,2 | 6,1 | 5,5 | 5,1 |
+| Córners en contra | 4,2 | 3,9 | 5,0 | 5,7 |
+| Córners a favor 1ª parte | 3,1 | 2,6 | 2,8 | 2,6 |
+| Córners a favor 2ª parte | 3,1 | 3,5 | 2,4 | 2,1 |
+| Córners totales del partido | 10,4 | 10,0 | 10,4 | 10,9 |
+| Córners totales 1ª parte | 4,9 | 4,4 | 4,6 | 4,8 |
+| Córners totales 2ª parte | 5,4 | 5,6 | 5,5 | 5,5 |
+| Más de 8,5 córners | 67% | 62% | 68% | 71% |
+| Más de 9,5 córners | 67% | 62% | 56% | 64% |
+| Más de 10,5 córners | 50% | 62% | 48% | 50% |
+| Faltas cometidas | 12,8 | 13,6 | 10,4 | 10,4 |
+| Faltas recibidas | 12,1 | 12,0 | 13,0 | 12,4 |
 | Amarillas propias | 2,1 | 2,4 | 2,1 | 1,8 |
-| Amarillas del rival | 1,9 | 2,2 | 2,6 | 2,3 |
-| Rojas / partido | 0,11 | 0,12 | 0,08 | 0,08 |
+| Amarillas del rival | 1,9 | 2,2 | 2,5 | 2,2 |
+| Rojas / partido | 0,11 | 0,12 | 0,08 | 0,07 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Athletic Club | Recibe Athletic Club | Tarjetas Athletic Club | Goles Real Betis | Recibe Real Betis | Tarjetas Real Betis |
 |---|---|---|---|---|---|---|
 | 1-15' | 1 | 1 | 1 | 3 | 3 | 3 |
 | 16-30' | 5 | 4 | 3 | 1 | 4 | 4 |
-| 31-45' | 10 | 3 | 6 | 12 | 4 | 6 |
-| 46-60' | 3 | 5 | 7 | 11 | 7 | 5 |
-| 61-75' | 5 | 1 | 8 | 5 | 8 | 8 |
-| 76-90' | 10 | 3 | 15 | 12 | 6 | 26 |
+| 31-45' | 10 | 3 | 6 | 13 | 4 | 6 |
+| 46-60' | 3 | 5 | 7 | 11 | 7 | 7 |
+| 61-75' | 5 | 1 | 8 | 6 | 8 | 8 |
+| 76-90' | 10 | 3 | 15 | 13 | 6 | 26 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -158,33 +158,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Real Betis
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | Copa del Rey | Zamora 0-3 Real Betis | fuera | 5-8 | 13 (5) - 16 (3) | 2-1 |
 | 2026-12-12 | LaLiga | Real Betis 1-1 Racing Santander | casa | 7-2 | 23 (6) - 8 (4) | 0-1 |
 | 2026-12-09 | Champions League | Real Betis 0-0 Como | casa | 6-5 | 10 (0) - 14 (3) | 4-3 |
 | 2026-12-06 | LaLiga | Atletico Madrid 5-6 Real Betis | fuera | 3-8 | 13 (9) - 15 (7) | 2-0 |
 | 2026-12-01 | Copa del Rey | Extremadura 1924 1-3 Real Betis | fuera | 4-3 | 25 (7) - 13 (3) | 1-4 |
 | 2026-11-28 | LaLiga | Real Betis 0-1 Rayo Vallecano | casa | 9-2 | 14 (5) - 13 (4) | 4-2 |
-| 2026-11-24 | Champions League | Slovan Bratislava 0-2 Real Betis | fuera | 4-1 | 17 (6) - 10 (2) | 1-1 |
 
 ## Jugadores de Real Betis
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Álvaro Vallés | G | 22 | 1975 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| Fran García | D | 22 | 1674 | 0 | 2 | 7 | 0,3 | 2 | 0,1 | 9 | 23 | 1,0 | 1 | 0 |
 | Natan | D | 19 | 1596 | 1 | 0 | 7 | 0,4 | 2 | 0,1 | 8 | 8 | 0,4 | 4 | 0 |
-| Fran García | D | 21 | 1584 | 0 | 2 | 7 | 0,3 | 2 | 0,1 | 9 | 22 | 1,0 | 1 | 0 |
+| Héctor Bellerín | D | 19 | 1471 | 0 | 2 | 8 | 0,4 | 5 | 0,3 | 9 | 6 | 0,3 | 3 | 0 |
 | A. Ezzalzouli | M | 18 | 1467 | 6 | 1 | 42 | 2,3 | 18 | 1,0 | 15 | 32 | 1,8 | 3 | 0 |
-| Isco | M | 22 | 1413 | 6 | 4 | 35 | 1,6 | 23 | 1,0 | 20 | 37 | 1,7 | 2 | 0 |
-| Marc Roca | M | 19 | 1393 | 0 | 1 | 11 | 0,6 | 3 | 0,2 | 31 | 19 | 1,0 | 3 | 0 |
-| Héctor Bellerín | D | 18 | 1381 | 0 | 2 | 8 | 0,4 | 5 | 0,3 | 9 | 6 | 0,3 | 3 | 0 |
+| Isco | M | 23 | 1433 | 6 | 4 | 35 | 1,5 | 23 | 1,0 | 20 | 41 | 1,8 | 2 | 0 |
+| Marc Roca | M | 20 | 1400 | 0 | 1 | 11 | 0,6 | 3 | 0,1 | 31 | 19 | 0,9 | 3 | 0 |
 | Antony | M | 22 | 1376 | 1 | 2 | 44 | 2,0 | 21 | 1,0 | 13 | 23 | 1,0 | 0 | 0 |
 | Pablo Fornals | M | 20 | 1361 | 1 | 5 | 24 | 1,2 | 5 | 0,2 | 15 | 15 | 0,8 | 1 | 0 |
-| Marc Bartra | D | 16 | 1183 | 5 | 0 | 17 | 1,1 | 10 | 0,6 | 5 | 5 | 0,3 | 2 | 0 |
-| N. Deossa | M | 22 | 992 | 2 | 3 | 31 | 1,4 | 11 | 0,5 | 19 | 20 | 0,9 | 3 | 0 |
-| C. Hernández | F | 16 | 941 | 6 | 2 | 27 | 1,7 | 14 | 0,9 | 10 | 11 | 0,7 | 2 | 0 |
-| T. Parrott | F | 20 | 940 | 3 | 2 | 20 | 1,0 | 6 | 0,3 | 9 | 11 | 0,6 | 0 | 0 |
-| Diego Llorente | D | 11 | 926 | 0 | 0 | 4 | 0,4 | 1 | 0,1 | 8 | 6 | 0,5 | 3 | 0 |
-| Rodrigo Riquelme | M | 19 | 904 | 6 | 1 | 27 | 1,4 | 14 | 0,7 | 9 | 16 | 0,8 | 1 | 0 |
+| Marc Bartra | D | 17 | 1273 | 5 | 1 | 19 | 1,1 | 10 | 0,6 | 7 | 6 | 0,4 | 2 | 0 |
+| Nelson Deossa | M | 23 | 1082 | 2 | 3 | 33 | 1,4 | 12 | 0,5 | 22 | 21 | 0,9 | 3 | 0 |
+| Diego Llorente | D | 12 | 1016 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 10 | 6 | 0,5 | 4 | 0 |
+| Troy Parrott | F | 21 | 1000 | 3 | 2 | 21 | 1,0 | 7 | 0,3 | 10 | 13 | 0,6 | 0 | 0 |
+| Cucho Hernández | F | 17 | 971 | 6 | 3 | 28 | 1,6 | 14 | 0,8 | 11 | 11 | 0,6 | 2 | 0 |
+| Rodrigo Riquelme | M | 20 | 935 | 6 | 1 | 28 | 1,4 | 14 | 0,7 | 9 | 16 | 0,8 | 1 | 0 |
+| Facundo Bernal | M | 15 | 887 | 0 | 0 | 11 | 0,7 | 1 | 0,1 | 19 | 12 | 0,8 | 6 | 1 |
 | V. Gómez | D | 11 | 843 | 1 | 0 | 1 | 0,1 | 1 | 0,1 | 10 | 4 | 0,4 | 2 | 0 |
-| F. Bernal | M | 14 | 817 | 0 | 0 | 10 | 0,7 | 1 | 0,1 | 16 | 11 | 0,8 | 5 | 1 |
 | Ángel Ortiz | D | 13 | 714 | 0 | 1 | 6 | 0,5 | 3 | 0,2 | 10 | 4 | 0,3 | 3 | 0 |
 | Dani Ceballos | M | 15 | 603 | 0 | 2 | 1 | 0,1 | 0 | 0,0 | 7 | 20 | 1,3 | 2 | 0 |
 | Junior Firpo | D | 6 | 441 | 1 | 0 | 1 | 0,2 | 1 | 0,2 | 10 | 9 | 1,5 | 2 | 0 |

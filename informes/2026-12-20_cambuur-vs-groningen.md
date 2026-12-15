@@ -1,10 +1,10 @@
 # Cambuur – Groningen
 **Eredivisie** · Regular Season - 17 · 20/12/2026 14:30 (hora España) · Kooi Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 21:47_
+_Actualizadas: 16/12 00:18_
 
 - **1X2:** 1 **2.70**  ·  X **3.75**  ·  2 **2.30**
 - **Doble oportunidad:** 1X **1.57**  ·  12 **1.25**  ·  X2 **1.44**

@@ -1,10 +1,10 @@
 # Sevilla – Racing Santander
 **LaLiga** · Regular Season - 17 · 19/12/2026 14:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 21:47_
+_Actualizadas: 16/12 00:18_
 
 - **1X2:** 1 **1.50**  ·  X **4.20**  ·  2 **5.75**
 - **Doble oportunidad:** 1X **1.14**  ·  12 **1.22**  ·  X2 **2.50**
@@ -15,6 +15,7 @@ _Actualizadas: 14/12 21:47_
     - 3,5: más **2.20** · menos **1.67**
     - 4,5: más **4.00** · menos **1.25**
     - 5,5: más **7.00** · menos **1.10**
+    - 6,5: más **13.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.20** · menos **1.62**
@@ -61,53 +62,53 @@ _Actualizadas: 14/12 21:47_
 ## Estadísticas de equipo
 | | Sevilla (total) | Sevilla en casa | Racing Santander (total) | Racing Santander fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 18 | 10 |
-| Forma (últimos 5) | EVVVE | VEEVD | EDDVV | EDVVV |
-| Balance | 9V 5E 4D | 4V 2E 2D | 7V 3E 8D | 3V 1E 6D |
-| Goles a favor / partido | 2,17 | 1,75 | 1,56 | 1,30 |
-| Goles en contra / partido | 1,33 | 1,12 | 2,17 | 2,40 |
-| Goles a favor 1ª parte | 0,78 | 0,50 | 0,78 | 0,40 |
-| Goles a favor 2ª parte | 1,39 | 1,25 | 0,78 | 0,90 |
-| Goles en contra 1ª parte | 0,50 | 0,75 | 1,22 | 1,30 |
-| Goles en contra 2ª parte | 0,83 | 0,38 | 0,94 | 1,10 |
-| Más de 1,5 goles | 78% | 75% | 94% | 90% |
-| Más de 2,5 goles | 61% | 50% | 78% | 60% |
-| Más de 3,5 goles | 50% | 38% | 50% | 50% |
-| Ambos marcan | 67% | 62% | 72% | 60% |
-| Portería a cero | 33% | 38% | 6% | 10% |
+| Partidos analizados | 19 | 8 | 18 | 10 |
+| Forma (últimos 5) | EEVVV | VEEVD | EDDVV | EDVVV |
+| Balance | 9V 6E 4D | 4V 2E 2D | 7V 3E 8D | 3V 1E 6D |
+| Goles a favor / partido | 2,11 | 1,75 | 1,56 | 1,30 |
+| Goles en contra / partido | 1,32 | 1,12 | 2,17 | 2,40 |
+| Goles a favor 1ª parte | 0,79 | 0,50 | 0,78 | 0,40 |
+| Goles a favor 2ª parte | 1,32 | 1,25 | 0,78 | 0,90 |
+| Goles en contra 1ª parte | 0,47 | 0,75 | 1,22 | 1,30 |
+| Goles en contra 2ª parte | 0,84 | 0,38 | 0,94 | 1,10 |
+| Más de 1,5 goles | 79% | 75% | 94% | 90% |
+| Más de 2,5 goles | 58% | 50% | 78% | 60% |
+| Más de 3,5 goles | 47% | 38% | 50% | 50% |
+| Ambos marcan | 68% | 62% | 72% | 60% |
+| Portería a cero | 32% | 38% | 6% | 10% |
 | Se queda sin marcar | 11% | 12% | 22% | 30% |
 | xG a favor | 1,20 | 1,49 | 1,65 | 1,31 |
 | xG en contra | 1,22 | 1,10 | 2,21 | 2,72 |
-| Tiros / partido | 13,6 | 15,6 | 13,2 | 10,5 |
-| Tiros a puerta / partido | 5,4 | 5,1 | 5,2 | 4,4 |
-| Tiros recibidos | 11,7 | 9,9 | 17,9 | 19,1 |
-| Tiros a puerta recibidos | 4,2 | 2,9 | 6,1 | 6,6 |
-| Posesión media % | 45 | 48 | 49 | 49 |
-| Córners a favor | 3,7 | 4,5 | 4,9 | 3,6 |
+| Tiros / partido | 14,6 | 15,6 | 13,2 | 10,5 |
+| Tiros a puerta / partido | 5,8 | 5,1 | 5,2 | 4,4 |
+| Tiros recibidos | 12,0 | 9,9 | 17,9 | 19,1 |
+| Tiros a puerta recibidos | 4,3 | 2,9 | 6,1 | 6,6 |
+| Posesión media % | 46 | 48 | 49 | 49 |
+| Córners a favor | 3,9 | 4,5 | 4,9 | 3,6 |
 | Córners en contra | 3,4 | 3,1 | 8,2 | 8,4 |
-| Córners a favor 1ª parte | 1,4 | 1,2 | 2,2 | 1,5 |
-| Córners a favor 2ª parte | 2,3 | 3,2 | 2,8 | 2,1 |
-| Córners totales del partido | 7,1 | 7,6 | 13,1 | 12,0 |
+| Córners a favor 1ª parte | 1,3 | 1,2 | 2,2 | 1,5 |
+| Córners a favor 2ª parte | 2,4 | 3,2 | 2,8 | 2,1 |
+| Córners totales del partido | 7,3 | 7,6 | 13,1 | 12,0 |
 | Córners totales 1ª parte | 2,9 | 2,8 | 5,9 | 5,4 |
-| Córners totales 2ª parte | 4,2 | 4,9 | 7,2 | 6,6 |
-| Más de 8,5 córners | 41% | 62% | 94% | 88% |
-| Más de 9,5 córners | 18% | 25% | 81% | 62% |
-| Más de 10,5 córners | 12% | 12% | 69% | 62% |
-| Faltas cometidas | 15,1 | 15,0 | 11,6 | 10,4 |
-| Faltas recibidas | 13,0 | 13,6 | 13,2 | 13,2 |
+| Córners totales 2ª parte | 4,3 | 4,9 | 7,2 | 6,6 |
+| Más de 8,5 córners | 44% | 62% | 94% | 88% |
+| Más de 9,5 córners | 22% | 25% | 81% | 62% |
+| Más de 10,5 córners | 17% | 12% | 69% | 62% |
+| Faltas cometidas | 15,3 | 15,0 | 11,6 | 10,4 |
+| Faltas recibidas | 13,6 | 13,6 | 13,2 | 13,2 |
 | Amarillas propias | 2,9 | 2,1 | 2,2 | 2,5 |
-| Amarillas del rival | 2,2 | 2,5 | 2,2 | 2,1 |
-| Rojas / partido | 0,24 | 0,12 | 0,06 | 0,00 |
+| Amarillas del rival | 2,3 | 2,5 | 2,2 | 2,1 |
+| Rojas / partido | 0,22 | 0,12 | 0,06 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Sevilla | Recibe Sevilla | Tarjetas Sevilla | Goles Racing Santander | Recibe Racing Santander | Tarjetas Racing Santander |
 |---|---|---|---|---|---|---|
 | 1-15' | 6 | 3 | 2 | 4 | 4 | 3 |
-| 16-30' | 6 | 3 | 7 | 6 | 7 | 8 |
-| 31-45' | 2 | 3 | 7 | 4 | 11 | 9 |
+| 16-30' | 6 | 3 | 8 | 6 | 7 | 8 |
+| 31-45' | 3 | 3 | 7 | 4 | 11 | 9 |
 | 46-60' | 8 | 4 | 5 | 5 | 4 | 3 |
 | 61-75' | 4 | 5 | 9 | 5 | 5 | 9 |
-| 76-90' | 13 | 6 | 26 | 4 | 8 | 8 |
+| 76-90' | 13 | 7 | 28 | 4 | 8 | 8 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -123,36 +124,36 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Sevilla
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | Copa del Rey | FC Cartagena 1-1 Sevilla | fuera | 7-4 | 31 (12) - 17 (5) | 3-5 |
 | 2026-12-11 | LaLiga | Elche 0-0 Sevilla | fuera | 1-6 | 9 (3) - 14 (2) | 1-2 |
 | 2026-12-07 | LaLiga | Sevilla 6-1 Malaga | casa | 5-4 | 17 (9) - 9 (1) | 2-3 |
 | 2026-12-03 | Copa del Rey | Atlético Paso 1-8 Sevilla | fuera | 6-3 | 24 (14) - 6 (3) | 4-3 |
 | 2026-11-29 | LaLiga | Real Sociedad 2-4 Sevilla | fuera | 3-2 | 9 (7) - 20 (9) | 4-1 |
 | 2026-11-21 | LaLiga | Sevilla 1-1 Real Betis | casa | 7-2 | 25 (6) - 6 (3) | 5-4 |
-| 2026-11-06 | LaLiga | Sevilla 0-0 Alaves | casa | 5-4 | 13 (3) - 9 (2) | 1-3 |
 
 ## Jugadores de Sevilla
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Juan Iglesias | D | 17 | 1447 | 1 | 2 | 13 | 0,8 | 7 | 0,4 | 23 | 25 | 1,5 | 3 | 0 |
 | O. Vlachodimos | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 1 | 0 |
 | G. Suazo | D | 16 | 1437 | 1 | 0 | 8 | 0,5 | 4 | 0,2 | 26 | 21 | 1,3 | 4 | 0 |
-| Juan Iglesias | D | 16 | 1416 | 1 | 2 | 12 | 0,8 | 6 | 0,4 | 23 | 23 | 1,4 | 3 | 0 |
 | L. Agoumé | M | 16 | 1400 | 0 | 1 | 4 | 0,2 | 1 | 0,1 | 29 | 9 | 0,6 | 4 | 0 |
 | Kike Salas | D | 14 | 1258 | 2 | 1 | 14 | 1,0 | 6 | 0,4 | 18 | 15 | 1,1 | 3 | 1 |
-| Andrés Castrín | D | 15 | 1216 | 0 | 0 | 7 | 0,5 | 2 | 0,1 | 8 | 3 | 0,2 | 4 | 0 |
-| Y. Fofana | M | 13 | 1067 | 3 | 3 | 19 | 1,5 | 8 | 0,6 | 7 | 9 | 0,7 | 1 | 0 |
-| Félix Correia | M | 12 | 897 | 3 | 3 | 17 | 1,4 | 7 | 0,6 | 9 | 13 | 1,1 | 1 | 0 |
-| L. Stassin | F | 11 | 728 | 1 | 2 | 19 | 1,7 | 6 | 0,5 | 11 | 12 | 1,1 | 0 | 0 |
-| R. Ure | F | 15 | 709 | 4 | 3 | 17 | 1,1 | 7 | 0,5 | 18 | 20 | 1,3 | 2 | 0 |
-| C. Ejuke | F | 15 | 602 | 2 | 5 | 11 | 0,7 | 5 | 0,3 | 5 | 9 | 0,6 | 1 | 0 |
+| Andrés Castrin | D | 16 | 1240 | 0 | 0 | 8 | 0,5 | 2 | 0,1 | 8 | 3 | 0,2 | 4 | 0 |
+| Youssouf Fofana | M | 14 | 1115 | 3 | 3 | 21 | 1,5 | 10 | 0,7 | 7 | 9 | 0,6 | 1 | 0 |
+| Félix Correia | F | 13 | 972 | 3 | 3 | 20 | 1,5 | 8 | 0,6 | 10 | 15 | 1,2 | 1 | 0 |
+| Lucas Stassin | F | 12 | 784 | 1 | 2 | 21 | 1,8 | 8 | 0,7 | 11 | 12 | 1,0 | 0 | 0 |
+| Robbie Ure | F | 16 | 781 | 4 | 3 | 18 | 1,1 | 8 | 0,5 | 20 | 21 | 1,3 | 2 | 0 |
+| Chidera Ejuke | M | 16 | 722 | 2 | 5 | 15 | 0,9 | 5 | 0,3 | 7 | 13 | 0,8 | 1 | 0 |
+| Giorgi Kochorashvili | M | 13 | 621 | 0 | 1 | 8 | 0,6 | 2 | 0,2 | 9 | 11 | 0,8 | 2 | 0 |
 | Isaac | F | 15 | 582 | 6 | 3 | 18 | 1,2 | 8 | 0,5 | 17 | 11 | 0,7 | 7 | 1 |
-| G. Kochorashvili | M | 12 | 564 | 0 | 1 | 6 | 0,5 | 1 | 0,1 | 8 | 9 | 0,8 | 2 | 0 |
+| Jon Guridi | M | 12 | 579 | 1 | 0 | 6 | 0,5 | 5 | 0,4 | 12 | 4 | 0,3 | 3 | 0 |
 | Miguel Sierra | M | 8 | 564 | 2 | 0 | 9 | 1,1 | 5 | 0,6 | 8 | 14 | 1,8 | 2 | 0 |
-| Jon Guridi | M | 11 | 515 | 1 | 0 | 6 | 0,5 | 5 | 0,5 | 9 | 3 | 0,3 | 3 | 0 |
+| Arouna Sangante | D | 9 | 549 | 0 | 1 | 2 | 0,2 | 1 | 0,1 | 16 | 2 | 0,2 | 3 | 1 |
 | R. Vargas | M | 9 | 468 | 3 | 0 | 12 | 1,3 | 6 | 0,7 | 8 | 6 | 0,7 | 1 | 0 |
-| A. Sangante | D | 8 | 453 | 0 | 1 | 2 | 0,2 | 1 | 0,1 | 13 | 2 | 0,2 | 2 | 1 |
-| Peque Fernández | F | 9 | 348 | 3 | 1 | 7 | 0,8 | 6 | 0,7 | 12 | 14 | 1,6 | 2 | 0 |
-| Manu Bueno | M | 6 | 233 | 2 | 0 | 6 | 1,0 | 3 | 0,5 | 7 | 4 | 0,7 | 0 | 1 |
-| Julio Díaz | D | 7 | 202 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 2 | 4 | 0,6 | 1 | 0 |
+| Peque Fernández | M | 10 | 393 | 3 | 2 | 9 | 0,9 | 6 | 0,6 | 14 | 14 | 1,4 | 2 | 0 |
+| Manu Bueno | M | 7 | 353 | 3 | 0 | 11 | 1,6 | 6 | 0,9 | 9 | 9 | 1,3 | 1 | 1 |
+| Julio Díaz | D | 8 | 322 | 0 | 0 | 3 | 0,4 | 1 | 0,1 | 3 | 4 | 0,5 | 1 | 0 |
 
 ## Últimos partidos de Racing Santander
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |

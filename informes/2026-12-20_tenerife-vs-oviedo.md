@@ -1,7 +1,7 @@
 # Tenerife – Oviedo
 **Segunda División** · Regular Season - 19 · 20/12/2026 16:15 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
 _Actualizadas: 15/12 04:37_

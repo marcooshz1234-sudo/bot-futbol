@@ -1,7 +1,7 @@
 # Barcelona – Real Sociedad
 **LaLiga** · Regular Season - 17 · 19/12/2026 21:00 (hora España) · Camp Nou
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
 _Actualizadas: 15/12 11:04_
@@ -64,52 +64,52 @@ _Actualizadas: 15/12 11:04_
 ## Estadísticas de equipo
 | | Barcelona (total) | Barcelona en casa | Real Sociedad (total) | Real Sociedad fuera |
 |---|---|---|---|---|
-| Partidos analizados | 23 | 12 | 23 | 11 |
+| Partidos analizados | 24 | 12 | 23 | 11 |
 | Forma (últimos 5) | VVVVV | VVVVV | VVDDD | DDDDV |
-| Balance | 21V 0E 2D | 11V 0E 1D | 10V 3E 10D | 4V 1E 6D |
-| Goles a favor / partido | 3,83 | 3,58 | 1,78 | 2,18 |
-| Goles en contra / partido | 1,13 | 1,08 | 1,83 | 2,00 |
-| Goles a favor 1ª parte | 1,57 | 1,58 | 0,78 | 1,00 |
-| Goles a favor 2ª parte | 2,26 | 2,00 | 1,00 | 1,18 |
-| Goles en contra 1ª parte | 0,48 | 0,42 | 0,52 | 0,45 |
-| Goles en contra 2ª parte | 0,65 | 0,67 | 1,30 | 1,55 |
+| Balance | 22V 0E 2D | 11V 0E 1D | 10V 3E 10D | 4V 1E 6D |
+| Goles a favor / partido | 3,79 | 3,58 | 1,78 | 2,18 |
+| Goles en contra / partido | 1,08 | 1,08 | 1,83 | 2,00 |
+| Goles a favor 1ª parte | 1,62 | 1,58 | 0,78 | 1,00 |
+| Goles a favor 2ª parte | 2,17 | 2,00 | 1,00 | 1,18 |
+| Goles en contra 1ª parte | 0,46 | 0,42 | 0,52 | 0,45 |
+| Goles en contra 2ª parte | 0,62 | 0,67 | 1,30 | 1,55 |
 | Más de 1,5 goles | 100% | 100% | 87% | 91% |
 | Más de 2,5 goles | 96% | 92% | 74% | 82% |
-| Más de 3,5 goles | 70% | 50% | 48% | 64% |
-| Ambos marcan | 74% | 75% | 70% | 82% |
-| Portería a cero | 26% | 25% | 17% | 9% |
+| Más de 3,5 goles | 67% | 50% | 48% | 64% |
+| Ambos marcan | 71% | 75% | 70% | 82% |
+| Portería a cero | 29% | 25% | 17% | 9% |
 | Se queda sin marcar | 0% | 0% | 17% | 9% |
 | xG a favor | 3,09 | 2,94 | 1,60 | 1,68 |
 | xG en contra | 1,09 | 0,85 | 1,82 | 2,40 |
-| Tiros / partido | 20,4 | 21,0 | 15,4 | 15,6 |
-| Tiros a puerta / partido | 8,3 | 7,8 | 5,1 | 5,2 |
-| Tiros recibidos | 7,8 | 7,1 | 14,1 | 17,0 |
+| Tiros / partido | 20,0 | 21,0 | 15,4 | 15,6 |
+| Tiros a puerta / partido | 8,2 | 7,8 | 5,1 | 5,2 |
+| Tiros recibidos | 8,0 | 7,1 | 14,1 | 17,0 |
 | Tiros a puerta recibidos | 3,8 | 3,2 | 5,2 | 6,2 |
 | Posesión media % | 68 | 68 | 54 | 53 |
 | Córners a favor | 5,9 | 7,3 | 6,7 | 6,3 |
-| Córners en contra | 3,1 | 3,7 | 4,8 | 4,9 |
+| Córners en contra | 3,2 | 3,7 | 4,8 | 4,9 |
 | Córners a favor 1ª parte | 3,3 | 4,3 | 3,3 | 3,0 |
-| Córners a favor 2ª parte | 2,7 | 3,0 | 3,4 | 3,3 |
-| Córners totales del partido | 9,0 | 11,0 | 11,5 | 11,2 |
-| Córners totales 1ª parte | 4,9 | 6,3 | 5,5 | 5,4 |
+| Córners a favor 2ª parte | 2,6 | 3,0 | 3,4 | 3,3 |
+| Córners totales del partido | 9,1 | 11,0 | 11,5 | 11,2 |
+| Córners totales 1ª parte | 5,0 | 6,3 | 5,5 | 5,4 |
 | Córners totales 2ª parte | 4,1 | 4,7 | 6,0 | 5,8 |
-| Más de 8,5 córners | 48% | 75% | 83% | 82% |
-| Más de 9,5 córners | 43% | 67% | 70% | 55% |
-| Más de 10,5 córners | 35% | 58% | 65% | 55% |
-| Faltas cometidas | 10,7 | 11,5 | 11,9 | 10,0 |
+| Más de 8,5 córners | 50% | 75% | 83% | 82% |
+| Más de 9,5 córners | 46% | 67% | 70% | 55% |
+| Más de 10,5 córners | 38% | 58% | 65% | 55% |
+| Faltas cometidas | 10,8 | 11,5 | 11,9 | 10,0 |
 | Faltas recibidas | 11,9 | 12,2 | 10,7 | 9,2 |
-| Amarillas propias | 1,3 | 1,6 | 2,2 | 2,2 |
-| Amarillas del rival | 2,1 | 2,6 | 2,4 | 2,1 |
-| Rojas / partido | 0,04 | 0,08 | 0,17 | 0,27 |
+| Amarillas propias | 1,2 | 1,6 | 2,2 | 2,2 |
+| Amarillas del rival | 2,2 | 2,6 | 2,4 | 2,1 |
+| Rojas / partido | 0,08 | 0,08 | 0,17 | 0,27 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Barcelona | Recibe Barcelona | Tarjetas Barcelona | Goles Real Sociedad | Recibe Real Sociedad | Tarjetas Real Sociedad |
 |---|---|---|---|---|---|---|
-| 1-15' | 11 | 5 | 1 | 4 | 5 | 2 |
+| 1-15' | 13 | 5 | 1 | 4 | 5 | 2 |
 | 16-30' | 11 | 4 | 3 | 8 | 2 | 6 |
-| 31-45' | 14 | 2 | 6 | 6 | 5 | 8 |
+| 31-45' | 15 | 2 | 6 | 6 | 5 | 8 |
 | 46-60' | 17 | 2 | 7 | 6 | 6 | 10 |
-| 61-75' | 15 | 4 | 5 | 10 | 13 | 20 |
+| 61-75' | 15 | 4 | 7 | 10 | 13 | 20 |
 | 76-90' | 20 | 9 | 10 | 7 | 11 | 13 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
@@ -128,35 +128,35 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Barcelona
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | Copa del Rey | Zaragoza 0-3 Barcelona | fuera | 5-7 | 9 (6) - 14 (3) | 1-4 |
 | 2026-12-12 | LaLiga | Malaga 0-6 Barcelona | fuera | 5-2 | 21 (12) - 7 (2) | 0-4 |
 | 2026-12-08 | Champions League | Barcelona 2-1 Manchester City | casa | 5-4 | 16 (6) - 8 (6) | 0-2 |
 | 2026-12-05 | LaLiga | Barcelona 4-1 Celta Vigo | casa | 2-3 | 21 (6) - 8 (5) | 1-5 |
 | 2026-12-02 | LaLiga | Barcelona 2-1 Atletico Madrid | casa | 5-7 | 13 (7) - 10 (5) | 3-1 |
 | 2026-11-29 | LaLiga | Deportivo La Coruna 1-5 Barcelona | fuera | 8-4 | 23 (12) - 7 (5) | 2-1 |
-| 2026-11-25 | Champions League | Sabah FA 1-4 Barcelona | fuera | 6-4 | 25 (14) - 8 (3) | 0-1 |
 
 ## Jugadores de Barcelona
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Joan García | G | 22 | 1935 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,2 | 0 | 0 |
+| Joan García | G | 23 | 2025 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 5 | 0,2 | 0 | 0 |
+| Gerard Martín | D | 22 | 1603 | 1 | 1 | 4 | 0,2 | 2 | 0,1 | 19 | 15 | 0,7 | 2 | 0 |
 | Lamine Yamal | M | 19 | 1597 | 15 | 15 | 86 | 4,5 | 32 | 1,7 | 23 | 37 | 1,9 | 4 | 0 |
 | Pau Cubarsí Paredes | D | 18 | 1592 | 0 | 2 | 4 | 0,2 | 1 | 0,1 | 9 | 7 | 0,4 | 2 | 0 |
-| Gerard Martín | D | 21 | 1587 | 1 | 1 | 4 | 0,2 | 2 | 0,1 | 18 | 15 | 0,7 | 2 | 0 |
 | Raphinha | F | 21 | 1496 | 27 | 4 | 59 | 2,8 | 35 | 1,7 | 11 | 14 | 0,7 | 2 | 0 |
+| Anthony Gordon | F | 23 | 1462 | 6 | 5 | 50 | 2,2 | 29 | 1,3 | 19 | 16 | 0,7 | 1 | 0 |
 | Pedri | M | 21 | 1461 | 1 | 5 | 14 | 0,7 | 2 | 0,1 | 3 | 18 | 0,9 | 1 | 0 |
-| A. Gordon | F | 22 | 1417 | 6 | 5 | 48 | 2,2 | 28 | 1,3 | 19 | 16 | 0,7 | 1 | 0 |
-| Fermín | M | 20 | 1407 | 12 | 8 | 46 | 2,3 | 26 | 1,3 | 37 | 18 | 0,9 | 4 | 1 |
+| Fermín López | M | 21 | 1414 | 12 | 8 | 46 | 2,2 | 26 | 1,2 | 37 | 18 | 0,9 | 4 | 1 |
 | Rodri | M | 19 | 1265 | 1 | 1 | 8 | 0,4 | 3 | 0,2 | 14 | 12 | 0,6 | 1 | 0 |
-| Eric García | D | 16 | 1160 | 1 | 0 | 10 | 0,6 | 3 | 0,2 | 9 | 4 | 0,2 | 0 | 0 |
-| João Cancelo | D | 19 | 1081 | 2 | 5 | 16 | 0,8 | 6 | 0,3 | 17 | 8 | 0,4 | 4 | 0 |
-| K. Adeyemi | F | 22 | 1002 | 6 | 4 | 41 | 1,9 | 17 | 0,8 | 9 | 30 | 1,4 | 2 | 0 |
-| J. Koundé | D | 15 | 935 | 1 | 1 | 7 | 0,5 | 4 | 0,3 | 7 | 9 | 0,6 | 0 | 0 |
-| Dani Olmo | M | 19 | 917 | 2 | 6 | 27 | 1,4 | 13 | 0,7 | 7 | 27 | 1,4 | 2 | 0 |
-| Marc Bernal | M | 17 | 739 | 0 | 2 | 8 | 0,5 | 1 | 0,1 | 17 | 8 | 0,5 | 2 | 0 |
+| Eric García | D | 17 | 1250 | 1 | 0 | 11 | 0,6 | 3 | 0,2 | 10 | 5 | 0,3 | 0 | 0 |
+| João Cancelo | F | 20 | 1147 | 2 | 8 | 16 | 0,8 | 6 | 0,3 | 19 | 9 | 0,5 | 4 | 1 |
+| Karim Adeyemi | F | 23 | 1047 | 7 | 4 | 42 | 1,8 | 18 | 0,8 | 9 | 30 | 1,3 | 2 | 0 |
+| Jules Koundé | D | 16 | 1025 | 1 | 1 | 7 | 0,4 | 4 | 0,2 | 9 | 9 | 0,6 | 0 | 0 |
+| Dani Olmo | M | 20 | 962 | 2 | 6 | 28 | 1,4 | 14 | 0,7 | 7 | 31 | 1,6 | 2 | 0 |
+| Marc Bernal | M | 18 | 829 | 0 | 2 | 8 | 0,4 | 1 | 0,1 | 20 | 9 | 0,5 | 2 | 0 |
 | X. Espart | D | 9 | 724 | 2 | 2 | 7 | 0,8 | 3 | 0,3 | 15 | 6 | 0,7 | 1 | 0 |
+| Gabriel Jesus | F | 16 | 574 | 9 | 1 | 25 | 1,6 | 14 | 0,9 | 5 | 12 | 0,8 | 0 | 0 |
 | A. Christensen | D | 10 | 557 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 8 | 2 | 0,2 | 0 | 0 |
-| Gabriel Jesus | F | 15 | 484 | 7 | 1 | 22 | 1,5 | 11 | 0,7 | 2 | 9 | 0,6 | 0 | 0 |
-| Gavi | M | 16 | 433 | 1 | 0 | 4 | 0,2 | 4 | 0,2 | 11 | 6 | 0,4 | 0 | 0 |
+| Gavi | M | 17 | 507 | 1 | 0 | 4 | 0,2 | 4 | 0,2 | 12 | 6 | 0,4 | 0 | 0 |
 | F. de Jong | M | 7 | 382 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 4 | 3 | 0,4 | 0 | 0 |
 
 ## Últimos partidos de Real Sociedad

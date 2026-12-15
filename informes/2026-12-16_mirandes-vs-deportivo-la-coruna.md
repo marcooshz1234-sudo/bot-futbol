@@ -1,10 +1,10 @@
 # Mirandes – Deportivo La Coruna
 **Copa del Rey** · Round of 32 · 16/12/2026 21:00 (hora España) · Estadio Municipal de Anduva
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 17:28_
+_Actualizadas: 16/12 00:17_
 
 - **1X2:** 1 **3.50**  ·  X **3.60**  ·  2 **2.00**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.28**  ·  X2 **1.28**
@@ -15,7 +15,7 @@ _Actualizadas: 15/12 17:28_
     - 2,5: más **1.70** · menos **2.10**
     - 3,5: más **2.62** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
-    - 5,5: más **10.00** · menos **1.06**
+    - 5,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.30** · menos **3.40**
     - 1,5: más **2.50** · menos **1.50**

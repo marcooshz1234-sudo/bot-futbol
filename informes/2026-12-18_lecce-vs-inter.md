@@ -1,10 +1,10 @@
 # Lecce – Inter
 **Serie A** · Regular Season - 16 · 18/12/2026 20:45 (hora España) · Stadio Via del Mare
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 11:03_
+_Actualizadas: 16/12 00:18_
 
 - **1X2:** 1 **8.00**  ·  X **5.50**  ·  2 **1.30**
 - **Doble oportunidad:** 1X **3.40**  ·  12 **1.14**  ·  X2 **1.08**
@@ -113,7 +113,8 @@ _Actualizadas: 15/12 11:03_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Lecce:** M. Berisha (baja, Thigh Injury); O. Gandelman (baja, Back Injury); I. Ilic (baja, Thigh Injury); S. Pierotti (baja, Ankle Injury)
+**Inter:** C. Augusto (baja, Calf Injury); A. Bastoni (baja, Muscle Injury); Y. Bisseck (baja, Disciplinary Reasons); H. Calhanoglu (baja, Muscle Injury); P. Zielinski (baja, Foot Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-02-21 · Serie A: Lecce 0-2 Inter

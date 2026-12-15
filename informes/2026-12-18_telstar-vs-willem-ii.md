@@ -1,10 +1,10 @@
 # Telstar – Willem II
 **Eredivisie** · Regular Season - 17 · 18/12/2026 20:00 (hora España) · BUKO Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 11:03_
+_Actualizadas: 16/12 00:18_
 
 - **1X2:** 1 **1.67**  ·  X **3.90**  ·  2 **4.33**
 - **Doble oportunidad:** 1X **1.20**  ·  12 **1.25**  ·  X2 **2.15**
@@ -110,7 +110,8 @@ _Actualizadas: 15/12 11:03_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Telstar:** G. Caschili (duda, Inactive); E. Demircan (duda, Inactive); T. Owusu (duda, Inactive); J. Seedorf (duda, Inactive)
+**Willem II:** M. Delanghe (baja, Injury); J. Hoogma (baja, Knee Injury); A. Lachkar (baja, Groin Injury); T. Didillon Hodl (duda, Inactive); F. Stam (duda, Injury); U. van Aalst (duda, Inactive)
 
 ## Enfrentamientos directos recientes
 - 2025-06-01 · Eredivisie: Willem II 1-3 Telstar

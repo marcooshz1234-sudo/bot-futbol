@@ -1,10 +1,10 @@
 # Frosinone – Lazio
 **Serie A** · Regular Season - 16 · 18/12/2026 18:30 (hora España) · Stadio Benito Stirpe
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 11:03_
+_Actualizadas: 16/12 00:18_
 
 - **1X2:** 1 **2.90**  ·  X **3.90**  ·  2 **2.15**
 - **Doble oportunidad:** 1X **1.67**  ·  12 **1.25**  ·  X2 **1.40**
@@ -114,7 +114,8 @@ _Actualizadas: 15/12 11:03_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Frosinone:** D. Birligea (baja, Thigh Injury); I. Monterisi (baja, Yellow Cards)
+**Lazio:** A. Furlanetto (baja, Knee Injury); J. Sutalo (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-08-09 · Friendlies Clubs: Frosinone 1-2 Lazio

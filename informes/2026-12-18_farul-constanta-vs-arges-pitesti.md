@@ -1,10 +1,10 @@
 # Farul Constanta – Arges Pitesti
 **Liga I** · Regular Season - 20 · 18/12/2026 16:00 (hora España) · Central Stadium Hagi Academy
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 17:28_
+_Actualizadas: 16/12 00:18_
 
 - **1X2:** 1 **1.95**  ·  X **3.20**  ·  2 **3.40**
 - **Doble oportunidad:** 1X **1.28**  ·  12 **1.33**  ·  X2 **1.73**

@@ -1,10 +1,10 @@
 # Køge W – SL Benfica W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Capelli Sport Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 17:28_
+_Actualizadas: 16/12 00:17_
 
 - **1X2:** 1 **2.30**  ·  X **3.75**  ·  2 **2.70**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.25**  ·  X2 **1.57**
@@ -32,7 +32,7 @@ _Actualizadas: 15/12 17:28_
     - 2,5: más **4.00** · menos **1.22**
     - 3,5: más **8.00** · menos **1.06**
 - **Córners más/menos:**
-    - 9,5: más **1.85** · menos **1.95**
+    - 9,5: más **1.83** · menos **1.83**
 - **Córners 1X2:** 1 **2.50**  ·  X **8.00**  ·  2 **1.67**
 - **1X2 descanso:** 1 **2.62**  ·  X **2.50**  ·  2 **3.00**
 - **Goals Over/Under - Second Half:**

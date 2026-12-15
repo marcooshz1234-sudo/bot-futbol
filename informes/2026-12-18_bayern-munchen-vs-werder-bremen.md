@@ -1,10 +1,10 @@
 # Bayern München – Werder Bremen
 **Bundesliga** · Regular Season - 14 · 18/12/2026 20:30 (hora España) · Allianz Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 11:03_
+_Actualizadas: 16/12 00:18_
 
 - **1X2:** 1 **1.36**  ·  X **5.50**  ·  2 **6.50**
 - **Doble oportunidad:** 1X **1.11**  ·  12 **1.14**  ·  X2 **3.00**
@@ -116,7 +116,8 @@ _Actualizadas: 15/12 11:03_
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
 ## Bajas y dudas
-_Sin bajas comunicadas por ahora._
+**Bayern München:** H. Kane (baja, Ankle Injury); J. Kimmich (baja, Red Card); K. Laimer (baja, Ankle Injury); J. Musiala (baja, Muscle Injury); M. Neuer (baja, Foot Injury); M. Olise (baja, Foot Injury); I. Saibari (baja, Ankle Injury); J. Urbig (baja, Head Injury)
+**Werder Bremen:** F. Agu (baja, Calf Injury); S. Alvero (baja, Calf Injury); O. Deman (baja, Foot Injury); M. Friedl (baja, Red Card); S. Musah (baja, Muscle Injury); M. N'Diaye (baja, Groin Injury); Y. Regeer (baja, Concussion); J. Stage (baja, Muscle Injury); K. Topp (baja, Knee Injury - ACL); M. Weiser (baja, Muscle Injury)
 
 ## Enfrentamientos directos recientes
 - 2026-02-14 · Bundesliga: Werder Bremen 0-3 Bayern München

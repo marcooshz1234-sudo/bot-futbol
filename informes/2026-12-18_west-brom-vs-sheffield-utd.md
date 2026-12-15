@@ -1,10 +1,10 @@
 # West Brom – Sheffield Utd
 **Championship** · Regular Season - 22 · 18/12/2026 21:00 (hora España) · The Hawthorns
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 16/12 00:19._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 21:46_
+_Actualizadas: 16/12 00:18_
 
 - **1X2:** 1 **1.85**  ·  X **3.30**  ·  2 **4.10**
 - **Doble oportunidad:** 1X **1.22**  ·  12 **1.33**  ·  X2 **1.91**
@@ -29,7 +29,7 @@ _Actualizadas: 14/12 21:46_
     - 1,5: más **3.75** · menos **1.25**
     - 2,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
-    - 10,5: más **2.00** · menos **1.73**
+    - 10,5: más **2.02** · menos **1.78**
 - **Córners 1X2:** 1 **1.53**  ·  X **8.50**  ·  2 **2.88**
 - **1X2 descanso:** 1 **2.50**  ·  X **2.10**  ·  2 **4.50**
 - **Goals Over/Under - Second Half:**

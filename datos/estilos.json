@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15 17:30",
+ "generado": "2026-12-16 00:20",
  "estilos": {
   "datos-rachas": {
    "nota": 0.995,
@@ -50,8 +50,8 @@
    "verdes": 0
   },
   "combi-tres": {
-   "nota": 1.386,
-   "posts_threads": 28,
+   "nota": 1.374,
+   "posts_threads": 29,
    "resultados": 0,
    "verdes": 0
   },
@@ -572,8 +572,8 @@
    "verdes": 0
   },
   "loca-th-noche-2100-x100": {
-   "nota": 0.678,
-   "posts_threads": 21,
+   "nota": 0.674,
+   "posts_threads": 22,
    "resultados": 0,
    "verdes": 0
   },
@@ -662,8 +662,8 @@
    "verdes": 0
   },
   "loca-th-1730-lista-corners": {
-   "nota": 0.98,
-   "posts_threads": 2,
+   "nota": 0.956,
+   "posts_threads": 3,
    "resultados": 0,
    "verdes": 0
   },
@@ -1376,8 +1376,8 @@
    "verdes": 0
   },
   "loca-th-1200-x50": {
-   "nota": 1.022,
-   "posts_threads": 1,
+   "nota": 1.041,
+   "posts_threads": 2,
    "resultados": 0,
    "verdes": 0
   },
@@ -1466,8 +1466,8 @@
    "verdes": 0
   },
   "loca-th-1000-x50": {
-   "nota": 0.897,
-   "posts_threads": 2,
+   "nota": 0.908,
+   "posts_threads": 3,
    "resultados": 1,
    "verdes": 0
   },
@@ -1643,18 +1643,6 @@
    "nota": 0.939,
    "posts_threads": 1,
    "resultados": 0,
-   "verdes": 0
-  },
-  "picks-manana": {
-   "nota": 1.0,
-   "posts_threads": 0,
-   "resultados": 1,
-   "verdes": 0
-  },
-  "loca-th-0020-x100": {
-   "nota": 1.0,
-   "posts_threads": 0,
-   "resultados": 2,
    "verdes": 0
   },
   "ganadores-europa": {
@@ -1838,6 +1826,12 @@
    "verdes": 0
   },
   "loca-th-noche-2200-lista-ambos": {
+   "nota": 1.0,
+   "posts_threads": 0,
+   "resultados": 1,
+   "verdes": 0
+  },
+  "loca-th-0020-x100": {
    "nota": 1.0,
    "posts_threads": 0,
    "resultados": 1,
@@ -2096,6 +2090,54 @@
    "verdes": 0
   },
   "loca-th-noche-2130-lista-gana": {
+   "nota": 0.875,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "ganadores-copa": {
+   "nota": 1.32,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-0930-lista-corners": {
+   "nota": 0.958,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-1030-hora": {
+   "nota": 1.048,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-1300-lista-corners": {
+   "nota": 0.976,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-1500-hora": {
+   "nota": 1.167,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-1630-x50": {
+   "nota": 1.036,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-1900-hora": {
+   "nota": 1.007,
+   "posts_threads": 1,
+   "resultados": 0,
+   "verdes": 0
+  },
+  "loca-th-noche-2130-picks": {
    "nota": 0.875,
    "posts_threads": 1,
    "resultados": 0,
