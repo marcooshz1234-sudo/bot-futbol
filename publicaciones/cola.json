@@ -10114,7 +10114,14 @@
     "texto": "Otro pick para la noche de Copa ⚽\n\n🇪🇸 FC Cartagena – Sevilla · 21:00 (Copa del Rey)\n\n🍀 Marca el Cartagena @1,50\n\n🔎 Por qué:\n• El Cartagena ha marcado en sus 8 últimos partidos en casa y no ha perdido ninguno (en la ronda anterior le metió 3 al Elche).\n• El Sevilla ha encajado en 5 de sus 8 últimos partidos fuera.\n\n🧠 Stake 4/10\n🔞 Juega con cabeza",
     "foto_tg": "publicaciones/media/2026-12-15-pick-claude-cartagena.tg.jpg",
     "enviado": "2026-12-15T18:15",
-    "mensaje_id": 880
+    "mensaje_id": 880,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-15-pick-tip-1",
@@ -10191,6 +10198,33 @@
       1.5
     ],
     "texto": "Otro más para la Copa ⚽\n\n🇪🇸 FC Cartagena – Sevilla · 21:00\n\n🍀 El Cartagena saca más de 2 córners @1,50\n\n🔎 Por qué:\n• El Cartagena ha sacado 3 córners o más en sus 8 últimos partidos en casa (5 de media).\n• El Sevilla llega con rotaciones: su entrenador ya ha dicho que cambiará medio equipo.\n\n🧠 Stake 3/10\n🔞 Juega con cabeza",
-    "nota": "15/12 16:19 Marcos: «dale» (idea de Tipster Pérez: Cartagena más de 2,0 córners @1,50 + City). En bet365 es línea asiática 2,0: con 2 córners se devuelve · 16:25: el City (@1,11) no pasa el mínimo de 1,20 por pata → queda solo el de córners"
+    "nota": "15/12 16:19 Marcos: «dale» (idea de Tipster Pérez: Cartagena más de 2,0 córners @1,50 + City). En bet365 es línea asiática 2,0: con 2 córners se devuelve · 16:25: el City (@1,11) no pasa el mínimo de 1,20 por pata → queda solo el de córners",
+    "foto_tg": "publicaciones/media/2026-12-15-pick-claude-doble-cartagena-city.tg.jpg",
+    "enviado": "2026-12-15T18:31",
+    "mensaje_id": 881,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
+  },
+  {
+    "id": "2026-12-15-pick-tip-3",
+    "fecha": "2026-12-15T18:33",
+    "texto": "Vamos con otro pick, familia 👇\n\n🍀 Gana el Real Betis @1,38\n\n⚽ Zamora – Real Betis · hoy 19:00",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": false,
+    "sel": [
+      "1654362|Match Winner|Away"
+    ],
+    "cuotas": [
+      1.38
+    ],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)"
   }
 ]

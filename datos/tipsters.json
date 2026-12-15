@@ -11037,5 +11037,27 @@
    "cuota_bet365": 1.33,
    "prob_cuota": 0.087
   }
+ },
+ {
+  "tipster": "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾",
+  "fuente": "-1002685171001/11650",
+  "dia": "2026-12-15",
+  "local": "Zamora",
+  "visitante": "Real Betis",
+  "partido_id": 1654362,
+  "texto": "Gana el Real Betis",
+  "mercado": "Match Winner",
+  "opcion": "Away",
+  "cuota": 2.0,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.38,
+   "prob_cuota": 0.5,
+   "prob_pinnacle": 0.684,
+   "valor_pinnacle": 0.368
+  }
  }
 ]

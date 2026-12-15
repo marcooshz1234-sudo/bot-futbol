@@ -82,7 +82,7 @@
    "prob_cuota": 6.645
   },
   "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": {
-   "n": 18,
+   "n": 19,
    "verdes": 13,
    "rojos": 5,
    "nulos": 0,
@@ -276,7 +276,7 @@
    "prob_cuota": 15.894
   },
   "Match Winner Away": {
-   "n": 27,
+   "n": 28,
    "verdes": 14,
    "rojos": 11,
    "nulos": 0,
@@ -1612,6 +1612,15 @@
    "resueltos_con_cuota": 6,
    "prob_cuota": 3.808
   },
+  "Real Betis": {
+   "n": 7,
+   "verdes": 4,
+   "rojos": 2,
+   "nulos": 0,
+   "unidades": 1.36,
+   "resueltos_con_cuota": 4,
+   "prob_cuota": 2.518
+  },
   "Spain": {
    "n": 7,
    "verdes": 4,
@@ -1620,15 +1629,6 @@
    "unidades": 0.11,
    "resueltos_con_cuota": 4,
    "prob_cuota": 2.772
-  },
-  "Real Betis": {
-   "n": 6,
-   "verdes": 4,
-   "rojos": 2,
-   "nulos": 0,
-   "unidades": 1.36,
-   "resueltos_con_cuota": 4,
-   "prob_cuota": 2.518
   },
   "Villarreal": {
    "n": 6,
@@ -2286,7 +2286,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 248,
+   "n": 249,
    "verdes": 109,
    "rojos": 47,
    "nulos": 0,
@@ -2387,7 +2387,7 @@
    "prob_cuota": 37.413
   },
   "1,80-2,20": {
-   "n": 63,
+   "n": 64,
    "verdes": 32,
    "rojos": 13,
    "nulos": 0,
@@ -2441,7 +2441,7 @@
    "prob_cuota": 15.066
   },
   "Copa del Rey": {
-   "n": 38,
+   "n": 39,
    "verdes": 16,
    "rojos": 9,
    "nulos": 0,
@@ -2594,7 +2594,7 @@
    "prob_cuota": 51.852
   },
   "visitante": {
-   "n": 62,
+   "n": 63,
    "verdes": 35,
    "rojos": 19,
    "nulos": 0,
@@ -2605,7 +2605,7 @@
  },
  "por_que": {
   "—": {
-   "n": 336,
+   "n": 337,
    "verdes": 107,
    "rojos": 60,
    "nulos": 0,
@@ -2697,7 +2697,7 @@
    "prob_cuota": 7.013
   },
   "con valor": {
-   "n": 7,
+   "n": 8,
    "verdes": 5,
    "rojos": 2,
    "nulos": 0,
