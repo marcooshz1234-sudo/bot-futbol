@@ -36337,5 +36337,30 @@
     "fijo": true,
     "directo": true,
     "enlace_telegram": false
+  },
+  {
+    "id": "2026-12-15-loca-th-1930-hora",
+    "fecha": "2026-12-15T19:30",
+    "texto": "🕘 TODO A LAS 21:00 🕘\n\n🇪🇸 FC CARTAGENA – SEVILLA · 21:00\n✅ Sevilla más córners\n\n🇪🇸 ANTEQUERA – VILLARREAL · 21:00\n✅ Villarreal marca 2+\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 MAN. CITY – BRADFORD · 21:00\n✅ Man. City marca en las dos partes\n\n💰 CUOTA 2,82 · 10€ → 28,20€\n\n⏳ Todo se decide a la vez 🔥",
+    "sel": [
+      "1647903|To Score In Both Halves By Teams|Home",
+      "1654363|Total - Away|Over 1.5",
+      "1654364|Corners 1x2|Away"
+    ],
+    "cuotas": [
+      1.44,
+      1.4,
+      1.4
+    ],
+    "solo_en": [
+      "threads"
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 2.82,
+    "sin_foto": true,
+    "sin_porque": true,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false
   }
 ]
