@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16 00:08",
+ "actualizado": "2026-12-16 00:18",
  "redes": {
   "instagram": {
    "seguidores": 62,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4533,
-   "hoy": 1,
+   "seguidores": 4534,
+   "hoy": 2,
    "serie": [
     4477,
     4478,
@@ -24,7 +24,7 @@
     4487,
     4500,
     4532,
-    4533
+    4534
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5169,
- "total_hoy": 1,
+ "total": 5170,
+ "total_hoy": 2,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "09:00",
+  "hora": "00:20",
   "dia": "2026-12-16",
-  "titulo": "Miércoles | champions femenina - ganad"
+  "titulo": "La centenaria x25,91"
  },
  "ayer": null,
  "escalera": {
@@ -393,7 +393,7 @@
   },
   "2026-12-16": {
    "instagram": 62,
-   "threads": 4533,
+   "threads": 4534,
    "facebook": 1,
    "telegram": 573
   }
