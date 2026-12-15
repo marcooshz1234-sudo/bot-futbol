@@ -10287,5 +10287,19 @@
     ],
     "enviado": "2026-12-15T22:49",
     "mensaje_id": 885
+  },
+  {
+    "id": "2026-12-15-verde-auto-6-12-15-pick-claude-doble-cartagena-city",
+    "fecha": "2026-12-15T22:55",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ El Cartagena saca más de 2 córners\n\n📈 Cuota @1,50\n\nOtra más pa' la saca familia 😎",
+    "foto": "publicaciones/media/2026-12-15-verde-auto-6-12-15-pick-claude-doble-cartagena-city.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-15-pick-claude-doble-cartagena-city",
+    "solo_en": [
+      "telegram"
+    ]
   }
 ]
