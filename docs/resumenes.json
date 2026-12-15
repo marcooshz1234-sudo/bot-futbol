@@ -5909,14 +5909,14 @@
   },
   "2026-12-15": {
     "dia": "2026-12-15",
-    "total": 11,
+    "total": 12,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 11,
+      "pendiente": 12,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 11
+      "sin_resolver": 12
     },
     "combis": [
       {
@@ -5984,13 +5984,19 @@
         "titulo": "Gana el Real Betis",
         "estado": "pendiente",
         "cuota": 1.38
+      },
+      {
+        "id": "2026-12-15-pick-tip-1",
+        "titulo": "Malaga marca 2 o más",
+        "estado": "pendiente",
+        "cuota": 1.91
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 19
+      "total": 20
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x33,46 🤑 · 33,46 · pendiente\n⏳ 👑 LOS FAVORITOS DEL DÍA 👑 · pendiente\n⏳ 🕘 TODO A LAS 21:00 🕘 · 7,05 · pendiente\n⏳ 🏆 MARTES | COPA DEL REY - GANADORES ⚽ · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 COMBI x18,29 🧨 · 18,29 · pendiente\n⏳ Gana el Sevilla · 1,60 · pendiente\n⏳ ⏳ TODO A LAS 21:00 ⏳ · 3,95 · pendiente\n⏳ 🪜 Reto escalera · Día 5/7 · pendiente\n⏳ 🎰 LA DE x18,29 🎰 · 18,29 · pendiente\n⏳ Gana el Real Betis · 1,38 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 11 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x33,46 🤑 · 33,46 · pendiente\n⏳ 👑 LOS FAVORITOS DEL DÍA 👑 · pendiente\n⏳ 🕘 TODO A LAS 21:00 🕘 · 7,05 · pendiente\n⏳ 🏆 MARTES | COPA DEL REY - GANADORES ⚽ · pendiente\n⏳ 🚩 CÓRNERS DEL DÍA 🚩 · pendiente\n⏳ 🧨 COMBI x18,29 🧨 · 18,29 · pendiente\n⏳ Gana el Sevilla · 1,60 · pendiente\n⏳ ⏳ TODO A LAS 21:00 ⏳ · 3,95 · pendiente\n⏳ 🪜 Reto escalera · Día 5/7 · pendiente\n⏳ 🎰 LA DE x18,29 🎰 · 18,29 · pendiente\n⏳ Gana el Real Betis · 1,38 · pendiente\n⏳ Malaga marca 2 o más · 1,91 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 12 sin resolver"
   }
 }
