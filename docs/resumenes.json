@@ -5658,11 +5658,11 @@
     "total": 39,
     "cuentas": {
       "verde": 4,
-      "rojo": 30,
+      "rojo": 31,
       "pendiente": 4,
-      "sin_datos": 1,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 5
+      "sin_resolver": 4
     },
     "combis": [
       {
@@ -5878,7 +5878,7 @@
       {
         "id": "2026-12-15-loca-th-noche-2130-lista-gana",
         "titulo": "🧊 LOS FAVORITOS DE MAÑANA 🧊",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
@@ -5905,18 +5905,18 @@
       "rojo": 15,
       "total": 38
     },
-    "texto": "📊 BALANCE DEL LUNES: 4 DE 34 EN VERDE 📊\n\n❌ 🎰 COMBI POR 107 🎰\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 LA DE x54,53 🧨 · 54,53\n⏳ 🤑 COMBI x428 🤑 · pendiente\n❌ 💶 RETO: DE 1€ A 398€ 💶\n❌ 💰🚀 LA CENTENARIA x43,94 💰🚀 · 43,94\n⏳ 🎰 LA DE x37,37 🎰 · 37,37 · pendiente\n❌ 🤑💸 LA LOCURA DE x667 🤑💸\n❌ 🧨 LA MILLONARIA x1.227 🧨 · 1,23\n❌ 💰🚀 LA CENTENARIA x59,39 💰🚀 · 59,39\n❌ 🧨 LA DE x27,99 🧨 · 27,99\n❌ 💶 RETO: DE 1€ A 316€ 💶\n❌ 🤑💸 COMBI POR 82,90 🤑💸 · 82,90\n❌ 🤑💸 LA DE x26,88 🤑💸 · 26,88\n❌ 🤑💸 LA LOCURA DE x1.154 🤑💸 · 1,15\n✅ 🪜 Reto escalera · Día 4/7\n⏳ Gol en la 1.ª parte de Eldense–FC Andorra · 1,40 · pendiente\n❌ 🤑💸 COMBI x1.321 🤑💸 · 1,32\n❌ 💰🚀 COMBI POR 56,89 💰🚀 · 56,89\n⏳ Hull City hace más de 3,5 córners · 1,73 · pendiente\n✅ Vamos con la combi del lunes familia 🔥\n❌ 🧨 LA LOCURA DE x397 🧨\n❌ 🤑 COMBI x66,20 🤑 · 66,20\n❌ 🎰 LA LOCURA DE x199 🎰\n❌ 💶 RETO: DE 1€ A 801€ 💶\n✅ Doble del día, dos que vemos muy claros 🍀 · 1,66\n❌ 🎰 COMBI POR 67,22 🎰 · 67,22\n❌ 🎰 COMBI x38,36 🎰 · 38,36\n❌ 🤑💸 COMBI x580 🤑💸\n❌ Hoy hay partidazo: Atalanta 🆚 Genoa 🇮🇹⭐\n✅ Javier Rodriguez: 1+ falta · 1,40\n❌ 🤑 COMBI x1.249 🤑 · 1,25\n❌ 💶 RETO: DE 1€ A 796€ 💶\n❌ 🧨 COMBI x116 🧨\n❌ 🤑 COMBI POR 84,23 🤑 · 84,23\n❔ 🧊 LOS FAVORITOS DE MAÑANA 🧊 · faltan datos\n❌ 🧨 COMBI x23,33 🧨 · 23,33\n❌ ⏰ TODO A LAS 21:00 ⏰ · 7,81\n❌ 💰🚀 COMBI POR 76,70 💰🚀 · 76,70\n\n✅ 4 acertadas · ❌ 30 falladas · ⏳ 5 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 4 DE 35 EN VERDE 📊\n\n❌ 🎰 COMBI POR 107 🎰\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 LA DE x54,53 🧨 · 54,53\n⏳ 🤑 COMBI x428 🤑 · pendiente\n❌ 💶 RETO: DE 1€ A 398€ 💶\n❌ 💰🚀 LA CENTENARIA x43,94 💰🚀 · 43,94\n⏳ 🎰 LA DE x37,37 🎰 · 37,37 · pendiente\n❌ 🤑💸 LA LOCURA DE x667 🤑💸\n❌ 🧨 LA MILLONARIA x1.227 🧨 · 1,23\n❌ 💰🚀 LA CENTENARIA x59,39 💰🚀 · 59,39\n❌ 🧨 LA DE x27,99 🧨 · 27,99\n❌ 💶 RETO: DE 1€ A 316€ 💶\n❌ 🤑💸 COMBI POR 82,90 🤑💸 · 82,90\n❌ 🤑💸 LA DE x26,88 🤑💸 · 26,88\n❌ 🤑💸 LA LOCURA DE x1.154 🤑💸 · 1,15\n✅ 🪜 Reto escalera · Día 4/7\n⏳ Gol en la 1.ª parte de Eldense–FC Andorra · 1,40 · pendiente\n❌ 🤑💸 COMBI x1.321 🤑💸 · 1,32\n❌ 💰🚀 COMBI POR 56,89 💰🚀 · 56,89\n⏳ Hull City hace más de 3,5 córners · 1,73 · pendiente\n✅ Vamos con la combi del lunes familia 🔥\n❌ 🧨 LA LOCURA DE x397 🧨\n❌ 🤑 COMBI x66,20 🤑 · 66,20\n❌ 🎰 LA LOCURA DE x199 🎰\n❌ 💶 RETO: DE 1€ A 801€ 💶\n✅ Doble del día, dos que vemos muy claros 🍀 · 1,66\n❌ 🎰 COMBI POR 67,22 🎰 · 67,22\n❌ 🎰 COMBI x38,36 🎰 · 38,36\n❌ 🤑💸 COMBI x580 🤑💸\n❌ Hoy hay partidazo: Atalanta 🆚 Genoa 🇮🇹⭐\n✅ Javier Rodriguez: 1+ falta · 1,40\n❌ 🤑 COMBI x1.249 🤑 · 1,25\n❌ 💶 RETO: DE 1€ A 796€ 💶\n❌ 🧨 COMBI x116 🧨\n❌ 🤑 COMBI POR 84,23 🤑 · 84,23\n❌ 🧊 LOS FAVORITOS DE MAÑANA 🧊\n❌ 🧨 COMBI x23,33 🧨 · 23,33\n❌ ⏰ TODO A LAS 21:00 ⏰ · 7,81\n❌ 💰🚀 COMBI POR 76,70 💰🚀 · 76,70\n\n✅ 4 acertadas · ❌ 31 falladas · ⏳ 4 sin resolver"
   },
   "2026-12-15": {
     "dia": "2026-12-15",
     "total": 23,
     "cuentas": {
-      "verde": 2,
+      "verde": 3,
       "rojo": 11,
       "pendiente": 9,
-      "sin_datos": 1,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 10
+      "sin_resolver": 9
     },
     "combis": [
       {
@@ -6018,7 +6018,7 @@
       {
         "id": "2026-12-15-pick-claude-palermo",
         "titulo": "Marca el Palermo",
-        "estado": "sin_datos",
+        "estado": "verde",
         "cuota": 1.62
       },
       {
@@ -6059,10 +6059,10 @@
       }
     ],
     "picks": {
-      "verde": 6,
-      "rojo": 7,
+      "verde": 7,
+      "rojo": 8,
       "total": 24
     },
-    "texto": "📊 BALANCE DEL MARTES: 2 DE 13 EN VERDE 📊\n\n❌ 🤑 LA CENTENARIA x33,46 🤑 · 33,46\n⏳ 👑 LOS FAVORITOS DEL DÍA 👑 · pendiente\n⏳ 🕘 TODO A LAS 21:00 🕘 · 7,05 · pendiente\n❌ 🏆 MARTES | COPA DEL REY - GANADORES ⚽\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 COMBI x18,29 🧨 · 18,29\n⏳ Gana el Sevilla · 1,60 · pendiente\n❌ ⏳ TODO A LAS 21:00 ⏳ · 3,95\n❌ 🪜 Reto escalera · Día 5/7\n❌ 🎰 LA DE x18,29 🎰 · 18,29\n⏳ Gana el Real Betis · 1,38 · pendiente\n❌ Malaga marca 2 o más · 1,91\n⏳ Más de 2,5 goles en Antequera–Villarreal · 1,50 · pendiente\n❌ Vamos con la combi del martes familia 🔥\n❌ ⏰ TODO A LAS 21:00 ⏰ · 3,95\n❌ 🤑 COMBI x18,29 🤑 · 18,29\n❔ Marca el Palermo · 1,62 · faltan datos\n✅ Marca el Cartagena · 1,50\n✅ El Cartagena saca más de 2 córners · 1,50\n⏳ 🎰 LA CENTENARIA x28,87 🎰 · 28,87 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽ · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,31 · pendiente\n⏳ 🧨 LA DE x30,58 🧨 · 30,58 · pendiente\n\n✅ 2 acertadas · ❌ 11 falladas · ⏳ 10 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 3 DE 14 EN VERDE 📊\n\n❌ 🤑 LA CENTENARIA x33,46 🤑 · 33,46\n⏳ 👑 LOS FAVORITOS DEL DÍA 👑 · pendiente\n⏳ 🕘 TODO A LAS 21:00 🕘 · 7,05 · pendiente\n❌ 🏆 MARTES | COPA DEL REY - GANADORES ⚽\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 COMBI x18,29 🧨 · 18,29\n⏳ Gana el Sevilla · 1,60 · pendiente\n❌ ⏳ TODO A LAS 21:00 ⏳ · 3,95\n❌ 🪜 Reto escalera · Día 5/7\n❌ 🎰 LA DE x18,29 🎰 · 18,29\n⏳ Gana el Real Betis · 1,38 · pendiente\n❌ Malaga marca 2 o más · 1,91\n⏳ Más de 2,5 goles en Antequera–Villarreal · 1,50 · pendiente\n❌ Vamos con la combi del martes familia 🔥\n❌ ⏰ TODO A LAS 21:00 ⏰ · 3,95\n❌ 🤑 COMBI x18,29 🤑 · 18,29\n✅ Marca el Palermo · 1,62\n✅ Marca el Cartagena · 1,50\n✅ El Cartagena saca más de 2 córners · 1,50\n⏳ 🎰 LA CENTENARIA x28,87 🎰 · 28,87 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽ · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,31 · pendiente\n⏳ 🧨 LA DE x30,58 🧨 · 30,58 · pendiente\n\n✅ 3 acertadas · ❌ 11 falladas · ⏳ 9 sin resolver"
   }
 }
