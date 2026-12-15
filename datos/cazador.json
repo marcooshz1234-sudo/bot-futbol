@@ -85,43 +85,9 @@
    "post": "2026-12-09-cuotaza-1635610-6e1b50"
   }
  },
- "top": [
-  {
-   "local": "Europa Fc",
-   "visitante": "Malaga",
-   "inicio": "2026-12-15T19:00",
-   "texto": "Europa Fc marca",
-   "cuota": 1.44,
-   "justa": 1.41,
-   "ev": 0.024,
-   "fuente": "las otras casas",
-   "edad_h": 6.9
-  },
-  {
-   "local": "Zaragoza",
-   "visitante": "Barcelona",
-   "inicio": "2026-12-15T21:00",
-   "texto": "Ambos marcan en Zaragoza–Barcelona",
-   "cuota": 1.95,
-   "justa": 1.92,
-   "ev": 0.014,
-   "fuente": "las otras casas",
-   "edad_h": 6.9
-  },
-  {
-   "local": "Bologna",
-   "visitante": "Palermo",
-   "inicio": "2026-12-15T21:00",
-   "texto": "Ambos marcan en Bologna–Palermo",
-   "cuota": 1.95,
-   "justa": 1.99,
-   "ev": -0.02,
-   "fuente": "las otras casas",
-   "edad_h": 6.9
-  }
- ],
+ "top": [],
  "ultima": {
-  "hora": "2026-12-15T04:37",
+  "hora": "2026-12-15T04:57",
   "revisadas": 0,
   "mejor": null
  },
