@@ -1,18 +1,18 @@
 # FC Midtjylland – HNK Hajduk Split
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · MCH Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 21:46_
+_Actualizadas: 15/12 04:36_
 
-- **1X2:** 1 **1.60**  ·  X **3.75**  ·  2 **5.25**
-- **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.30**
+- **1X2:** 1 **1.62**  ·  X **3.75**  ·  2 **5.25**
+- **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.25**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.20** · menos **4.33**
-    - 2,5: más **1.67** · menos **2.15**
+    - 2,5: más **1.70** · menos **2.10**
     - 3,5: más **2.62** · menos **1.44**
     - 4,5: más **5.00** · menos **1.17**
     - 5,5: más **10.00** · menos **1.06**
@@ -21,30 +21,40 @@ _Actualizadas: 14/12 21:46_
     - 1,5: más **2.50** · menos **1.50**
     - 2,5: más **6.00** · menos **1.12**
 - **Goles del local:**
-    - 0,5: más **1.10** · menos **7.00**
-    - 1,5: más **1.53** · menos **2.38**
-    - 2,5: más **2.62** · menos **1.44**
-    - 3,5: más **5.50** · menos **1.14**
-    - 4,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.11** · menos **6.50**
+    - 1,5: más **1.62** · menos **2.20**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
 - **Goles del visitante:**
-    - 0,5: más **1.44** · menos **2.62**
-    - 1,5: más **3.25** · menos **1.33**
-    - 2,5: más **9.00** · menos **1.07**
-- **1X2 descanso:** 1 **2.10**  ·  X **2.40**  ·  2 **5.00**
+    - 0,5: más **1.50** · menos **2.50**
+    - 1,5: más **3.50** · menos **1.28**
+    - 2,5: más **11.00** · menos **1.05**
+- **Córners más/menos:**
+    - 9: más **1.85** · menos **1.95**
+    - 9,5: más **2.10** · menos **1.67**
+- **Córners 1X2:** 1 **1.44**  ·  X **8.50**  ·  2 **3.25**
+- **1X2 descanso:** 1 **2.10**  ·  X **2.40**  ·  2 **5.50**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
-    - 3,5: más **8.00** · menos **1.08**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **10.00** · menos **1.06**
 - **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
 - **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
 - **To Win Either Half:** 1 **1.33**  ·  2 **2.75**
-- **To Score In Both Halves By Teams:** 1 **2.38**  ·  2 **5.50**
+- **To Score In Both Halves By Teams:** 1 **2.38**  ·  2 **6.00**
 - **Win Both Halves:** 1 **4.00**  ·  2 **21.00**
-- **Results/Both Teams Score:** Home/Yes **3.25**  ·  Draw/Yes **4.75**  ·  Away/Yes **9.00**  ·  Home/No **3.00**  ·  Draw/No **13.00**  ·  Away/No **10.00**
+- **Results/Both Teams Score:** Home/Yes **3.25**  ·  Draw/Yes **4.75**  ·  Away/Yes **9.50**  ·  Home/No **2.75**  ·  Draw/No **13.00**  ·  Away/No **11.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.75**
-- **Away Player Shots On Target Total:** Gue-Sung Cho **10.00**  ·  Edward Chilufya **17.00**  ·  Denil Castillo **41.00**  ·  Ousmane Diao **12.00**  ·  Pedro Bravo **34.00**  ·  Victor Bak Jensen **67.00**  ·  Mads Sorensen **17.00**  ·  David Martinez **34.00**  ·  Friday Etim **6.50**  ·  Alamara Djabi **21.00**  ·  Marin Soticek **21.00**  ·  Khalil Fayad **81.00**  ·  Kjell-Arik Watjen **34.00**  ·  Leander Dendoncker **34.00**  ·  Carlos Martin **26.00**  ·  Mikael Uhre **23.00**  ·  Julius Emefile **29.00**  ·  Mikel Gogorza **11.00**  ·  Rasmus Kristensen **29.00**  ·  Martin Erlic **15.00**  ·  Hyun-seok Hong **29.00**  ·  Philip Billing **34.00**  ·  Leite Dali **21.00**
-- **Anytime Goal Scorer:** Etnik Brruti **7.50**  ·  Gue-Sung Cho **2.50**  ·  Alberto del Moral **8.50**  ·  Adrion Pajaziti **8.50**  ·  Magnus Jensen **6.00**  ·  Mileta Rajovic **2.00**  ·  Edward Chilufya **2.62**  ·  Sofus Johannesen **4.50**  ·  Denil Castillo **4.50**  ·  Ousmane Diao **6.50**  ·  Pedro Bravo **7.00**  ·  Victor Bak Jensen **7.00**  ·  Mads Sorensen **7.50**  ·  David Martinez **2.75**  ·  Friday Etim **2.00**  ·  Alamara Djabi **4.50**  ·  Josip Basic **8.50**  ·  Marin Soticek **4.50**  ·  Ron Raci **17.00**  ·  Khalil Fayad **7.50**  ·  Mathieu Acapandie **17.00**  ·  Kjell-Arik Watjen **5.00**  ·  Leander Dendoncker **9.50**  ·  Carlos Martin **4.00**  ·  Alec Van Hoorenbeeck **17.00**  ·  Dennis Hadzikadunic **17.00**  ·  Mikael Uhre **2.50**  ·  Andreas Maxso **9.50**  ·  Julius Emefile **3.10**  ·  Dario Maresic **17.00**  ·  Marko Livaja **3.40**  ·  Dario Melnjak **7.50**  ·  Simun Hrgovic **13.00**  ·  Michele Sego **4.00**  ·  Luka Hodak **17.00**  ·  Roko Gabric **17.00**  ·  Roko Brajkovic **17.00**  ·  Marino Skelin **13.00**  ·  Adam Guram **5.00**  ·  Stanley Iheanacho **2.62**  ·  Beni Junior Dje **6.50**  ·  Andjelo Sutalo **6.00**  ·  Frederik Vestergaard **4.50**  ·  Marco Fossati **7.50**  ·  Joseph Okuaghare **6.00**  ·  Mikel Gogorza **2.62**  ·  Abdou Aziz Ndiaye **6.50**  ·  Rasmus Kristensen **7.00**  ·  Martin Erlic **9.50**  ·  Abdoulie Sanyang **4.50**  ·  Hyun-seok Hong **3.10**  ·  Philip Billing **4.50**  ·  Leite Dali **4.50**
+- **Home Corners Over/Under:**
+    - 5,5: más **1.91** · menos **1.80**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.91** · menos **1.80**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
+- **Away Player Shots On Target Total:** Gue-Sung Cho **10.00**  ·  Edward Chilufya **17.00**  ·  Denil Castillo **41.00**  ·  Ousmane Diao **12.00**  ·  Pedro Bravo **34.00**  ·  Victor Bak Jensen **67.00**  ·  Mads Sorensen **17.00**  ·  David Martinez **34.00**  ·  Friday Etim **6.50**  ·  Alamara Djabi **21.00**  ·  Marin Soticek **26.00**  ·  Khalil Fayad **81.00**  ·  Kjell-Arik Watjen **34.00**  ·  Leander Dendoncker **34.00**  ·  Carlos Martin **26.00**  ·  Mikael Uhre **23.00**  ·  Julius Emefile **29.00**  ·  Mikel Gogorza **10.00**  ·  Rasmus Kristensen **29.00**  ·  Martin Erlic **15.00**  ·  Hyun-seok Hong **29.00**  ·  Philip Billing **34.00**  ·  Leite Dali **26.00**
+- **Home Player Shots:** Friday Etim - 1 **1.01**  ·  Edward Chilufya - 1 **1.04**  ·  Gue-Sung Cho - 1 **1.01**  ·  Mikael Uhre - 1 **1.04**  ·  Stanley Iheanacho - 1 **1.04**  ·  Mikel Gogorza - 1 **1.04**  ·  Julius Emefile - 1 **1.06**  ·  Philip Billing - 1 **1.17**  ·  Alamara Djabi - 1 **1.18**  ·  Denil Castillo - 1 **1.18**  ·  Sofus Johannesen - 1 **1.08**  ·  Ousmane Diao - 1 **1.33**  ·  Abdou Aziz Ndiaye - 1 **1.40**  ·  Beni Junior Dje - 1 **1.40**  ·  Pedro Bravo - 1 **1.53**  ·  Rasmus Kristensen - 1 **1.53**  ·  Victor Bak Jensen - 1 **1.53**  ·  Mads Sorensen - 1 **1.57**  ·  Martin Erlic - 1 **1.67**  ·  Friday Etim - 2 **1.11**  ·  Edward Chilufya - 2 **1.22**  ·  Gue-Sung Cho - 2 **1.11**  ·  Mikael Uhre - 2 **1.20**  ·  Stanley Iheanacho - 2 **1.22**  ·  Mikel Gogorza - 2 **1.22**  ·  Julius Emefile - 2 **1.33**  ·  Philip Billing - 2 **1.73**  ·  Alamara Djabi - 2 **1.80**  ·  Denil Castillo - 2 **1.80**  ·  Sofus Johannesen - 2 **1.40**  ·  Ousmane Diao - 2 **2.38**  ·  Abdou Aziz Ndiaye - 2 **2.62**  ·  Beni Junior Dje - 2 **2.62**  ·  Pedro Bravo - 2 **3.40**  ·  Rasmus Kristensen - 2 **3.40**  ·  Victor Bak Jensen - 2 **3.40**  ·  Mads Sorensen - 2 **3.50**  ·  Martin Erlic - 2 **4.00**  ·  Friday Etim - 3 **1.36**  ·  Edward Chilufya - 3 **1.67**  ·  Gue-Sung Cho - 3 **1.36**  ·  Mikael Uhre - 3 **1.62**  ·  Stanley Iheanacho - 3 **1.67**  ·  Mikel Gogorza - 3 **1.67**  ·  Julius Emefile - 3 **1.91**  ·  Philip Billing - 3 **3.00**  ·  Alamara Djabi - 3 **3.40**  ·  Denil Castillo - 3 **3.40**  ·  Sofus Johannesen - 3 **2.10**  ·  Ousmane Diao - 3 **5.50**  ·  Abdou Aziz Ndiaye - 3 **6.00**  ·  Beni Junior Dje - 3 **6.00**  ·  Pedro Bravo - 3 **9.00**  ·  Rasmus Kristensen - 3 **9.00**  ·  Victor Bak Jensen - 3 **9.00**  ·  Mads Sorensen - 3 **10.00**  ·  Martin Erlic - 3 **11.00**  ·  Friday Etim - 4 **1.83**  ·  Edward Chilufya - 4 **2.62**  ·  Gue-Sung Cho - 4 **1.83**  ·  Mikael Uhre - 4 **2.50**  ·  Stanley Iheanacho - 4 **2.62**  ·  Mikel Gogorza - 4 **2.62**  ·  Julius Emefile - 4 **3.25**  ·  Philip Billing - 4 **6.00**  ·  Alamara Djabi - 4 **7.00**  ·  Denil Castillo - 4 **7.00**  ·  Sofus Johannesen - 4 **3.75**  ·  Ousmane Diao - 4 **13.00**  ·  Abdou Aziz Ndiaye - 4 **15.00**  ·  Beni Junior Dje - 4 **15.00**  ·  Pedro Bravo - 4 **21.00**  ·  Rasmus Kristensen - 4 **21.00**  ·  Victor Bak Jensen - 4 **21.00**  ·  Mads Sorensen - 4 **21.00**  ·  Martin Erlic - 4 **21.00**  ·  Friday Etim - 5 **2.75**  ·  Edward Chilufya - 5 **4.50**  ·  Gue-Sung Cho - 5 **2.75**  ·  Mikael Uhre - 5 **4.00**  ·  Stanley Iheanacho - 5 **4.33**  ·  Mikel Gogorza - 5 **4.50**  ·  Julius Emefile - 5 **6.00**  ·  Philip Billing - 5 **13.00**  ·  Alamara Djabi - 5 **15.00**  ·  Denil Castillo - 5 **15.00**  ·  Sofus Johannesen - 5 **7.00**  ·  Friday Etim - 6 **4.50**  ·  Edward Chilufya - 6 **9.00**  ·  Gue-Sung Cho - 6 **4.50**  ·  Mikael Uhre - 6 **8.00**  ·  Stanley Iheanacho - 6 **8.00**  ·  Mikel Gogorza - 6 **9.00**  ·  Julius Emefile - 6 **11.00**  ·  Philip Billing - 6 **21.00**  ·  Sofus Johannesen - 6 **15.00**  ·  Friday Etim - 7 **9.00**  ·  Edward Chilufya - 7 **17.00**  ·  Gue-Sung Cho - 7 **9.00**  ·  Mikael Uhre - 7 **15.00**  ·  Stanley Iheanacho - 7 **17.00**  ·  Mikel Gogorza - 7 **17.00**  ·  Julius Emefile - 7 **21.00**  ·  Friday Etim - 8 **15.00**  ·  Gue-Sung Cho - 8 **15.00**  ·  Mikael Uhre - 8 **21.00**  ·  Friday Etim - 9 **21.00**  ·  Hyun-seok Hong - 1 **1.06**  ·  Hyun-seok Hong - 2 **1.33**  ·  Hyun-seok Hong - 3 **1.91**  ·  Hyun-seok Hong - 4 **3.25**  ·  Hyun-seok Hong - 5 **6.00**  ·  Hyun-seok Hong - 6 **11.00**  ·  Hyun-seok Hong - 7 **21.00**  ·  David Martinez - 1 **1.05**  ·  David Martinez - 2 **1.25**  ·  David Martinez - 3 **1.73**  ·  David Martinez - 4 **2.75**  ·  David Martinez - 5 **5.00**  ·  David Martinez - 6 **10.00**  ·  David Martinez - 7 **19.00**  ·  Magnus Jensen - 1 **1.18**  ·  Kjell-Arik Watjen - 1 **1.22**  ·  Magnus Jensen - 2 **1.80**  ·  Kjell-Arik Watjen - 2 **1.91**  ·  Magnus Jensen - 3 **3.40**  ·  Kjell-Arik Watjen - 3 **3.75**  ·  Magnus Jensen - 4 **7.00**  ·  Kjell-Arik Watjen - 4 **8.00**  ·  Magnus Jensen - 5 **15.00**  ·  Kjell-Arik Watjen - 5 **19.00**  ·  Frederik Vestergaard - 1 **1.18**  ·  Mileta Rajovic - 2 **1.05**  ·  Frederik Vestergaard - 2 **1.80**  ·  Mileta Rajovic - 3 **1.20**  ·  Frederik Vestergaard - 3 **3.25**  ·  Mileta Rajovic - 4 **1.50**  ·  Frederik Vestergaard - 4 **7.00**  ·  Mileta Rajovic - 5 **2.00**  ·  Frederik Vestergaard - 5 **15.00**  ·  Mileta Rajovic - 6 **3.00**  ·  Mileta Rajovic - 7 **5.00**  ·  Mileta Rajovic - 8 **9.00**  ·  Mileta Rajovic - 9 **15.00**  ·  Mileta Rajovic - 10 **21.00**  ·  Gue-Sung Cho - 9 **21.00**  ·  Joseph Okuaghare - 1 **1.25**  ·  Andreas Maxso - 1 **1.80**  ·  Joseph Okuaghare - 2 **2.10**  ·  Andreas Maxso - 2 **4.33**  ·  Joseph Okuaghare - 3 **4.33**  ·  Andreas Maxso - 3 **13.00**  ·  Joseph Okuaghare - 4 **10.00**  ·  Joseph Okuaghare - 5 **21.00**
+- **Away Player Shots:** Carlos Martin - 1 **1.08**  ·  Carlos Martin - 2 **1.40**  ·  Carlos Martin - 3 **2.20**  ·  Carlos Martin - 4 **3.75**  ·  Carlos Martin - 5 **8.00**  ·  Carlos Martin - 6 **15.00**  ·  Ron Raci - 1 **2.50**  ·  Ron Raci - 2 **9.00**  ·  Ron Raci - 3 **21.00**  ·  Marin Soticek - 1 **1.18**  ·  Michele Sego - 1 **1.11**  ·  Abdoulie Sanyang - 1 **1.25**  ·  Adam Guram - 1 **1.25**  ·  Simun Hrgovic - 1 **2.38**  ·  Andjelo Sutalo - 1 **1.40**  ·  Khalil Fayad - 1 **1.50**  ·  Etnik Brruti - 1 **1.57**  ·  Adrion Pajaziti - 1 **1.73**  ·  Alberto del Moral - 1 **1.73**  ·  Josip Basic - 1 **1.80**  ·  Marino Skelin - 1 **2.38**  ·  Alec Van Hoorenbeeck - 1 **2.50**  ·  Dario Maresic - 1 **2.50**  ·  Luka Hodak - 1 **2.50**  ·  Mathieu Acapandie - 1 **2.50**  ·  Roko Brajkovic - 1 **2.50**  ·  Roko Gabric - 1 **2.50**  ·  Dennis Hadzikadunic - 1 **2.62**  ·  Marin Soticek - 2 **1.80**  ·  Michele Sego - 2 **1.50**  ·  Abdoulie Sanyang - 2 **2.10**  ·  Adam Guram - 2 **2.10**  ·  Simun Hrgovic - 2 **8.00**  ·  Andjelo Sutalo - 2 **2.62**  ·  Khalil Fayad - 2 **3.25**  ·  Etnik Brruti - 2 **3.50**  ·  Adrion Pajaziti - 2 **4.33**  ·  Alberto del Moral - 2 **4.33**  ·  Josip Basic - 2 **4.33**  ·  Marino Skelin - 2 **8.00**  ·  Alec Van Hoorenbeeck - 2 **9.00**  ·  Dario Maresic - 2 **9.00**  ·  Luka Hodak - 2 **9.00**  ·  Mathieu Acapandie - 2 **9.00**  ·  Roko Brajkovic - 2 **9.00**  ·  Roko Gabric - 2 **9.00**  ·  Dennis Hadzikadunic - 2 **9.00**  ·  Marin Soticek - 3 **3.40**  ·  Michele Sego - 3 **2.50**  ·  Abdoulie Sanyang - 3 **4.33**  ·  Adam Guram - 3 **4.33**  ·  Simun Hrgovic - 3 **21.00**  ·  Andjelo Sutalo - 3 **6.00**  ·  Khalil Fayad - 3 **8.00**  ·  Etnik Brruti - 3 **10.00**  ·  Adrion Pajaziti - 3 **13.00**  ·  Alberto del Moral - 3 **13.00**  ·  Josip Basic - 3 **13.00**  ·  Marino Skelin - 3 **21.00**  ·  Alec Van Hoorenbeeck - 3 **21.00**  ·  Dario Maresic - 3 **21.00**  ·  Luka Hodak - 3 **21.00**  ·  Mathieu Acapandie - 3 **21.00**  ·  Roko Brajkovic - 3 **21.00**  ·  Roko Gabric - 3 **21.00**  ·  Dennis Hadzikadunic - 3 **21.00**  ·  Marin Soticek - 4 **7.00**  ·  Michele Sego - 4 **4.50**  ·  Abdoulie Sanyang - 4 **10.00**  ·  Adam Guram - 4 **10.00**  ·  Andjelo Sutalo - 4 **15.00**  ·  Khalil Fayad - 4 **21.00**  ·  Etnik Brruti - 4 **21.00**  ·  Marin Soticek - 5 **15.00**  ·  Michele Sego - 5 **10.00**  ·  Abdoulie Sanyang - 5 **21.00**  ·  Adam Guram - 5 **21.00**  ·  Michele Sego - 6 **19.00**  ·  Leite Dali - 1 **1.25**  ·  Leite Dali - 2 **2.10**  ·  Leite Dali - 3 **4.33**  ·  Leite Dali - 4 **10.00**  ·  Leite Dali - 5 **21.00**  ·  Leander Dendoncker - 2 **3.50**  ·  Marko Livaja - 1 **1.10**  ·  Dario Melnjak - 1 **1.57**  ·  Marco Fossati - 1 **1.57**  ·  Leander Dendoncker - 1 **1.57**  ·  Marko Livaja - 2 **1.44**  ·  Dario Melnjak - 2 **3.50**  ·  Marco Fossati - 2 **3.50**  ·  Marko Livaja - 3 **2.25**  ·  Dario Melnjak - 3 **10.00**  ·  Marco Fossati - 3 **10.00**  ·  Leander Dendoncker - 3 **10.00**  ·  Marko Livaja - 4 **4.00**  ·  Dario Melnjak - 4 **21.00**  ·  Marco Fossati - 4 **21.00**  ·  Leander Dendoncker - 4 **21.00**  ·  Marko Livaja - 5 **9.00**  ·  Marko Livaja - 6 **17.00**
+- **Anytime Goal Scorer:** Etnik Brruti **8.00**  ·  Gue-Sung Cho **2.60**  ·  Alberto del Moral **10.00**  ·  Adrion Pajaziti **10.00**  ·  Magnus Jensen **5.50**  ·  Mileta Rajovic **2.10**  ·  Edward Chilufya **2.75**  ·  Sofus Johannesen **4.75**  ·  Denil Castillo **4.75**  ·  Ousmane Diao **6.50**  ·  Pedro Bravo **7.50**  ·  Victor Bak Jensen **7.50**  ·  Mads Sorensen **8.00**  ·  David Martinez **2.88**  ·  Friday Etim **2.10**  ·  Alamara Djabi **4.75**  ·  Josip Basic **10.00**  ·  Marin Soticek **5.50**  ·  Ron Raci **17.00**  ·  Khalil Fayad **9.00**  ·  Mathieu Acapandie **17.00**  ·  Kjell-Arik Watjen **5.50**  ·  Leander Dendoncker **10.00**  ·  Carlos Martin **4.00**  ·  Alec Van Hoorenbeeck **17.00**  ·  Dennis Hadzikadunic **17.00**  ·  Mikael Uhre **2.60**  ·  Andreas Maxso **10.00**  ·  Julius Emefile **3.20**  ·  Dario Maresic **17.00**  ·  Marko Livaja **3.75**  ·  Dario Melnjak **8.00**  ·  Simun Hrgovic **15.00**  ·  Michele Sego **4.00**  ·  Luka Hodak **17.00**  ·  Roko Gabric **17.00**  ·  Roko Brajkovic **17.00**  ·  Marino Skelin **15.00**  ·  Adam Guram **5.50**  ·  Stanley Iheanacho **2.75**  ·  Beni Junior Dje **6.50**  ·  Andjelo Sutalo **6.50**  ·  Frederik Vestergaard **4.75**  ·  Marco Fossati **8.00**  ·  Joseph Okuaghare **5.50**  ·  Mikel Gogorza **2.75**  ·  Abdou Aziz Ndiaye **6.50**  ·  Rasmus Kristensen **7.50**  ·  Martin Erlic **10.00**  ·  Abdoulie Sanyang **5.50**  ·  Hyun-seok Hong **3.20**  ·  Philip Billing **4.75**  ·  Leite Dali **5.50**
 
 ## Estadísticas de equipo
 | | FC Midtjylland (total) | FC Midtjylland en casa | HNK Hajduk Split (total) | HNK Hajduk Split fuera |

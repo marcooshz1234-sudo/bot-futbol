@@ -1,7 +1,7 @@
 # Liverpool – Tottenham
 **Premier League** · Regular Season - 16 · 19/12/2026 18:30 (hora España) · Anfield
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
 
 ## Cuotas Bet365
 _Actualizadas: 14/12 08:49_
@@ -50,53 +50,53 @@ _Actualizadas: 14/12 08:49_
 ## Estadísticas de equipo
 | | Liverpool (total) | Liverpool en casa | Tottenham (total) | Tottenham fuera |
 |---|---|---|---|---|
-| Partidos analizados | 23 | 13 | 16 | 7 |
-| Forma (últimos 5) | EDDVE | EDVVD | EEVVD | VDVED |
-| Balance | 12V 6E 5D | 6V 4E 3D | 6V 5E 5D | 2V 2E 3D |
-| Goles a favor / partido | 1,87 | 1,62 | 1,38 | 0,86 |
-| Goles en contra / partido | 1,26 | 1,15 | 1,06 | 1,14 |
-| Goles a favor 1ª parte | 0,83 | 0,77 | 0,44 | 0,14 |
-| Goles a favor 2ª parte | 1,04 | 0,85 | 0,94 | 0,71 |
-| Goles en contra 1ª parte | 0,52 | 0,54 | 0,31 | 0,43 |
-| Goles en contra 2ª parte | 0,74 | 0,62 | 0,75 | 0,71 |
-| Más de 1,5 goles | 83% | 77% | 81% | 71% |
-| Más de 2,5 goles | 65% | 62% | 31% | 29% |
-| Más de 3,5 goles | 35% | 31% | 25% | 14% |
-| Ambos marcan | 57% | 54% | 44% | 29% |
-| Portería a cero | 30% | 31% | 38% | 43% |
-| Se queda sin marcar | 22% | 31% | 31% | 43% |
-| xG a favor | 1,96 | 2,01 | 1,44 | 1,07 |
-| xG en contra | 1,38 | 1,26 | 1,06 | 1,48 |
-| Tiros / partido | 17,5 | 17,1 | 15,3 | 11,6 |
-| Tiros a puerta / partido | 5,4 | 5,4 | 4,9 | 3,6 |
-| Tiros recibidos | 13,4 | 12,4 | 11,2 | 13,1 |
-| Tiros a puerta recibidos | 4,0 | 3,3 | 3,5 | 4,0 |
-| Posesión media % | 55 | 54 | 60 | 60 |
-| Córners a favor | 6,9 | 7,1 | 7,3 | 6,0 |
-| Córners en contra | 4,4 | 4,5 | 3,9 | 4,1 |
-| Córners a favor 1ª parte | 3,7 | 3,7 | 3,2 | 1,9 |
-| Córners a favor 2ª parte | 3,2 | 3,4 | 4,1 | 4,1 |
-| Córners totales del partido | 11,3 | 11,6 | 11,2 | 10,1 |
-| Córners totales 1ª parte | 5,9 | 5,4 | 5,0 | 3,4 |
-| Córners totales 2ª parte | 5,5 | 6,2 | 6,2 | 6,7 |
-| Más de 8,5 córners | 78% | 85% | 69% | 71% |
-| Más de 9,5 córners | 74% | 77% | 69% | 71% |
-| Más de 10,5 córners | 70% | 77% | 50% | 29% |
-| Faltas cometidas | 13,0 | 13,7 | 13,2 | 13,9 |
-| Faltas recibidas | 9,9 | 9,5 | 12,8 | 14,6 |
-| Amarillas propias | 2,0 | 1,9 | 1,8 | 2,3 |
-| Amarillas del rival | 2,0 | 1,8 | 1,9 | 2,3 |
-| Rojas / partido | 0,09 | 0,08 | 0,06 | 0,14 |
+| Partidos analizados | 23 | 13 | 17 | 8 |
+| Forma (últimos 5) | EDDVE | EDVVD | DEEVV | DVDVE |
+| Balance | 12V 6E 5D | 6V 4E 3D | 6V 5E 6D | 2V 2E 4D |
+| Goles a favor / partido | 1,87 | 1,62 | 1,29 | 0,75 |
+| Goles en contra / partido | 1,26 | 1,15 | 1,12 | 1,25 |
+| Goles a favor 1ª parte | 0,83 | 0,77 | 0,41 | 0,12 |
+| Goles a favor 2ª parte | 1,04 | 0,85 | 0,88 | 0,62 |
+| Goles en contra 1ª parte | 0,52 | 0,54 | 0,41 | 0,62 |
+| Goles en contra 2ª parte | 0,74 | 0,62 | 0,71 | 0,62 |
+| Más de 1,5 goles | 83% | 77% | 82% | 75% |
+| Más de 2,5 goles | 65% | 62% | 29% | 25% |
+| Más de 3,5 goles | 35% | 31% | 24% | 12% |
+| Ambos marcan | 57% | 54% | 41% | 25% |
+| Portería a cero | 30% | 31% | 35% | 38% |
+| Se queda sin marcar | 22% | 31% | 35% | 50% |
+| xG a favor | 1,96 | 2,01 | 1,46 | 1,15 |
+| xG en contra | 1,38 | 1,26 | 1,08 | 1,47 |
+| Tiros / partido | 17,5 | 17,1 | 15,6 | 12,8 |
+| Tiros a puerta / partido | 5,4 | 5,4 | 5,0 | 3,9 |
+| Tiros recibidos | 13,4 | 12,4 | 11,2 | 12,9 |
+| Tiros a puerta recibidos | 4,0 | 3,3 | 3,6 | 4,1 |
+| Posesión media % | 55 | 54 | 62 | 62 |
+| Córners a favor | 6,9 | 7,1 | 7,6 | 6,8 |
+| Córners en contra | 4,4 | 4,5 | 4,0 | 4,2 |
+| Córners a favor 1ª parte | 3,7 | 3,7 | 3,1 | 1,9 |
+| Córners a favor 2ª parte | 3,2 | 3,4 | 4,5 | 4,9 |
+| Córners totales del partido | 11,3 | 11,6 | 11,6 | 11,0 |
+| Córners totales 1ª parte | 5,9 | 5,4 | 4,9 | 3,5 |
+| Córners totales 2ª parte | 5,5 | 6,2 | 6,6 | 7,5 |
+| Más de 8,5 córners | 78% | 85% | 71% | 75% |
+| Más de 9,5 córners | 74% | 77% | 71% | 75% |
+| Más de 10,5 córners | 70% | 77% | 53% | 38% |
+| Faltas cometidas | 13,0 | 13,7 | 12,9 | 13,2 |
+| Faltas recibidas | 9,9 | 9,5 | 12,8 | 14,5 |
+| Amarillas propias | 2,0 | 1,9 | 1,8 | 2,4 |
+| Amarillas del rival | 2,0 | 1,8 | 2,1 | 2,5 |
+| Rojas / partido | 0,09 | 0,08 | 0,06 | 0,12 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Liverpool | Recibe Liverpool | Tarjetas Liverpool | Goles Tottenham | Recibe Tottenham | Tarjetas Tottenham |
 |---|---|---|---|---|---|---|
-| 1-15' | 7 | 2 | 4 | 2 | 1 | 5 |
-| 16-30' | 6 | 7 | 7 | 1 | 2 | 4 |
+| 1-15' | 7 | 2 | 4 | 2 | 2 | 5 |
+| 16-30' | 6 | 7 | 7 | 1 | 3 | 4 |
 | 31-45' | 7 | 3 | 5 | 4 | 2 | 7 |
-| 46-60' | 8 | 1 | 12 | 3 | 3 | 3 |
+| 46-60' | 8 | 1 | 12 | 3 | 3 | 4 |
 | 61-75' | 8 | 7 | 8 | 4 | 5 | 5 |
-| 76-90' | 8 | 9 | 14 | 8 | 4 | 7 |
+| 76-90' | 8 | 9 | 14 | 8 | 4 | 9 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -148,33 +148,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Tottenham
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | Premier League | Hull City 2-0 Tottenham | fuera | 12-5 | 21 (6) - 11 (5) | 3-4 |
 | 2026-12-06 | Premier League | Tottenham 1-1 Arsenal | casa | 3-3 | 13 (4) - 10 (4) | 2-1 |
 | 2026-12-03 | Premier League | Tottenham 1-1 Fulham | casa | 5-1 | 12 (1) - 9 (4) | 1-2 |
 | 2026-11-29 | Premier League | Sunderland 0-2 Tottenham | fuera | 6-1 | 10 (4) - 7 (1) | 2-2 |
 | 2026-11-21 | Premier League | Tottenham 2-0 Ipswich | casa | 8-6 | 18 (9) - 11 (3) | 4-1 |
 | 2026-11-07 | Premier League | Leeds 1-0 Tottenham | fuera | 4-6 | 7 (4) - 16 (4) | 3-2 |
-| 2026-10-31 | Premier League | Tottenham 2-0 Crystal Palace | casa | 19-0 | 34 (9) - 2 (1) | 1-1 |
 
 ## Jugadores de Tottenham
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| A. Kinský | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
+| A. Kinský | G | 16 | 1440 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 2 | 0,1 | 0 | 0 |
 | J. van Hecke | D | 15 | 1279 | 2 | 0 | 14 | 0,9 | 5 | 0,3 | 15 | 10 | 0,7 | 3 | 0 |
+| A. Gray | M | 16 | 1157 | 1 | 1 | 8 | 0,5 | 4 | 0,2 | 15 | 14 | 0,9 | 2 | 0 |
 | S. Tonali | M | 13 | 1147 | 0 | 1 | 14 | 1,1 | 3 | 0,2 | 14 | 10 | 0,8 | 2 | 0 |
-| A. Gray | M | 15 | 1077 | 1 | 1 | 8 | 0,5 | 4 | 0,3 | 15 | 13 | 0,9 | 2 | 0 |
-| M. van de Ven | D | 13 | 1032 | 0 | 0 | 5 | 0,4 | 0 | 0,0 | 7 | 15 | 1,2 | 4 | 0 |
-| Omar Marmoush | F | 14 | 931 | 1 | 1 | 23 | 1,6 | 7 | 0,5 | 18 | 21 | 1,5 | 1 | 0 |
-| M. Kudus | M | 14 | 913 | 1 | 3 | 18 | 1,3 | 4 | 0,3 | 12 | 20 | 1,4 | 1 | 0 |
-| A. Robertson | D | 14 | 908 | 0 | 4 | 5 | 0,4 | 3 | 0,2 | 4 | 2 | 0,1 | 0 | 0 |
+| M. van de Ven | D | 14 | 1122 | 0 | 0 | 6 | 0,4 | 1 | 0,1 | 7 | 16 | 1,1 | 4 | 0 |
+| M. Kudus | M | 15 | 1003 | 1 | 3 | 20 | 1,3 | 5 | 0,3 | 14 | 23 | 1,5 | 1 | 0 |
+| A. Robertson | D | 15 | 979 | 0 | 4 | 5 | 0,3 | 3 | 0,2 | 4 | 2 | 0,1 | 0 | 0 |
+| Omar Marmoush | F | 15 | 941 | 1 | 1 | 23 | 1,5 | 7 | 0,5 | 18 | 21 | 1,4 | 1 | 0 |
+| D. Solanke | F | 16 | 906 | 3 | 1 | 23 | 1,4 | 11 | 0,7 | 18 | 15 | 0,9 | 1 | 0 |
 | Mateus Fernandes | M | 15 | 835 | 0 | 2 | 12 | 0,8 | 3 | 0,2 | 21 | 7 | 0,5 | 3 | 0 |
-| D. Solanke | F | 15 | 816 | 3 | 1 | 21 | 1,4 | 9 | 0,6 | 16 | 12 | 0,8 | 1 | 0 |
-| R. Bentancur | M | 11 | 711 | 0 | 1 | 4 | 0,4 | 2 | 0,2 | 19 | 5 | 0,5 | 2 | 1 |
-| M. Tel | F | 10 | 645 | 1 | 0 | 14 | 1,4 | 5 | 0,5 | 9 | 9 | 0,9 | 0 | 0 |
-| Pedro Porro | D | 10 | 584 | 0 | 1 | 15 | 1,5 | 1 | 0,1 | 10 | 9 | 0,9 | 1 | 0 |
+| R. Bentancur | M | 12 | 801 | 0 | 1 | 4 | 0,3 | 2 | 0,2 | 21 | 6 | 0,5 | 3 | 1 |
+| Pedro Porro | D | 11 | 674 | 0 | 1 | 17 | 1,5 | 2 | 0,2 | 12 | 10 | 0,9 | 2 | 0 |
+| M. Tel | F | 11 | 663 | 1 | 0 | 17 | 1,5 | 5 | 0,5 | 9 | 9 | 0,8 | 0 | 0 |
 | C. Gallagher | M | 12 | 555 | 2 | 0 | 11 | 0,9 | 5 | 0,4 | 12 | 12 | 1,0 | 3 | 0 |
-| D. Udogie | D | 10 | 454 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 6 | 10 | 1,0 | 1 | 0 |
+| J. Maddison | M | 11 | 496 | 3 | 0 | 17 | 1,5 | 9 | 0,8 | 4 | 15 | 1,4 | 2 | 0 |
+| D. Udogie | D | 11 | 473 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 6 | 10 | 0,9 | 1 | 0 |
+| M. Senesi | D | 6 | 449 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 7 | 7 | 1,2 | 1 | 0 |
 | L. Bergvall | M | 9 | 423 | 1 | 0 | 6 | 0,7 | 3 | 0,3 | 7 | 2 | 0,2 | 1 | 0 |
-| J. Maddison | M | 10 | 416 | 3 | 0 | 15 | 1,5 | 9 | 0,9 | 4 | 13 | 1,3 | 2 | 0 |
-| M. Senesi | D | 5 | 404 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 6 | 6 | 1,2 | 0 | 0 |
 | Sávio | F | 7 | 390 | 1 | 1 | 6 | 0,9 | 4 | 0,6 | 6 | 6 | 0,9 | 0 | 0 |
-| L. Williams-Barnett | M | 7 | 283 | 1 | 0 | 7 | 1,0 | 4 | 0,6 | 2 | 6 | 0,9 | 1 | 0 |
+| L. Williams-Barnett | M | 8 | 355 | 1 | 0 | 8 | 1,0 | 5 | 0,6 | 2 | 7 | 0,9 | 1 | 0 |

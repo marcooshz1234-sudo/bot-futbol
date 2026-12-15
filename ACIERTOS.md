@@ -1,6 +1,6 @@
 # Aciertos de los picks del bot
 
-Picks ya jugados: 838 · aciertos: 520 (62%) · beneficio a 1 € por pick: -73.72 €
+Picks ya jugados: 840 · aciertos: 522 (62%) · beneficio a 1 € por pick: -72.82 €
 
 ## Por tipo
 
@@ -10,8 +10,8 @@ Picks ya jugados: 838 · aciertos: 520 (62%) · beneficio a 1 € por pick: -73.
 | goles | 171 | 268 | 64% | -22.64 € |
 | corners | 42 | 66 | 64% | +3.16 € |
 | resultado | 100 | 167 | 60% | -12.07 € |
-| tarjetas | 31 | 54 | 57% | -4.77 € |
-| tiros | 9 | 16 | 56% | -1.46 € |
+| tiros | 10 | 17 | 59% | -1.06 € |
+| tarjetas | 32 | 55 | 58% | -4.27 € |
 | fueras de juego | 3 | 9 | 33% | -4.32 € |
 | tiros a puerta | 1 | 3 | 33% | -1.70 € |
 
@@ -40,9 +40,9 @@ Picks ya jugados: 838 · aciertos: 520 (62%) · beneficio a 1 € por pick: -73.
 | Player Fouls Committed · Adrien Truffert - 1 | 2 | 3 | 67% |
 | Player Fouls Committed · Calvin Bassey - 1 | 2 | 3 | 67% |
 | Corners 1x2 · Away | 2 | 3 | 67% |
+| Shots.1x2 · Away | 7 | 11 | 64% |
 | Away Corners Over/Under · Over 4.5 | 5 | 8 | 62% |
 | Total - Home · Over 0.5 | 16 | 26 | 62% |
-| Shots.1x2 · Away | 6 | 10 | 60% |
 | Goals Over/Under - Second Half · Over 0.5 | 6 | 10 | 60% |
 | Corners Over Under · Over 9.5 | 4 | 7 | 57% |
 | Total - Away · Over 0.5 | 30 | 54 | 56% |
@@ -60,13 +60,15 @@ Picks ya jugados: 838 · aciertos: 520 (62%) · beneficio a 1 € por pick: -73.
 | Total Shots · Over 26.5 | 1 | 3 | 33% |
 | Offsides Total · Over 2.5 | 1 | 3 | 33% |
 | Player Fouls Committed · Koki Machida - 1 | 1 | 3 | 33% |
+| Home Team Total Cards · Over 0.5 | 2 | 7 | 29% |
 | Offsides Away Total · Over 0.5 | 1 | 4 | 25% |
-| Home Team Total Cards · Over 0.5 | 1 | 6 | 17% |
 
 ## Últimos días
 
-### 2026-12-14 · 1/1
+### 2026-12-14 · 3/3
 - ✅ Felgueiras 1932 o empate · 1.50 (1-1)
+- ✅ Juventus ve más de 0,5 tarjetas · 1.50 (1-2)
+- ✅ Tottenham hace más tiros · 1.40 (2-0)
 
 ### 2026-12-13 · 8/14
 - ✅ Amarante hace más de 3,5 córners · 1.73 (0-2)

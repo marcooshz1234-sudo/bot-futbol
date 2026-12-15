@@ -1,28 +1,56 @@
 # Girona – Alaves
 **Copa del Rey** · Round of 32 · 16/12/2026 19:00 (hora España) · Estadio Municipal de Montilivi
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 21:45_
+_Actualizadas: 15/12 04:36_
 
-- **1X2:** 1 **2.75**  ·  X **3.50**  ·  2 **2.40**
+- **1X2:** 1 **2.75**  ·  X **3.60**  ·  2 **2.38**
 - **Doble oportunidad:** 1X **1.53**  ·  12 **1.28**  ·  X2 **1.40**
-- **Ambos marcan:** Sí **1.75**  ·  No **2.00**
+- **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
-    - 0,5: más **1.06** · menos **10.00**
-    - 1,5: más **1.30** · menos **3.40**
-    - 2,5: más **1.95** · menos **1.85**
-    - 3,5: más **3.40** · menos **1.30**
-    - 4,5: más **7.00** · menos **1.10**
-- **1X2 descanso:** 1 **3.40**  ·  X **2.20**  ·  2 **3.10**
-- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
-- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
-- **To Win Either Half:** 1 **1.91**  ·  2 **1.73**
-- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **3.75**
-- **Win Both Halves:** 1 **10.00**  ·  2 **9.00**
-- **Results/Both Teams Score:** Home/Yes **5.50**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.00**  ·  Home/No **5.00**  ·  Draw/No **10.00**  ·  Away/No **4.33**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.30**
+    - 0,5: más **1.04** · menos **13.00**
+    - 1,5: más **1.25** · menos **3.75**
+    - 2,5: más **1.80** · menos **2.00**
+    - 3,5: más **3.00** · menos **1.36**
+    - 4,5: más **6.00** · menos **1.12**
+    - 5,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.62** · menos **1.44**
+    - 2,5: más **6.50** · menos **1.11**
+- **Goles del local:**
+    - 0,5: más **1.30** · menos **3.40**
+    - 1,5: más **2.38** · menos **1.53**
+    - 2,5: más **6.00** · menos **1.12**
+- **Goles del visitante:**
+    - 0,5: más **1.25** · menos **3.75**
+    - 1,5: más **2.20** · menos **1.62**
+    - 2,5: más **5.00** · menos **1.17**
+    - 3,5: más **13.00** · menos **1.04**
+- **Córners más/menos:**
+    - 9,5: más **2.00** · menos **1.80**
+- **Córners 1X2:** 1 **1.95**  ·  X **8.00**  ·  2 **2.10**
+- **1X2 descanso:** 1 **3.40**  ·  X **2.25**  ·  2 **3.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.00** · menos **1.73**
+    - 2,5: más **4.33** · menos **1.20**
+    - 3,5: más **11.00** · menos **1.05**
+- **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **1.83**  ·  2 **1.73**
+- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **3.40**
+- **Win Both Halves:** 1 **10.00**  ·  2 **8.00**
+- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **4.50**  ·  Home/No **5.00**  ·  Draw/No **12.00**  ·  Away/No **4.33**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.50**
+- **Home Corners Over/Under:**
+    - 4,5: más **1.83** · menos **1.83**
+- **Away Corners Over/Under:**
+    - 4,5: más **1.91** · menos **1.80**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.50**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
+- **Anytime Goal Scorer:** Lucas Boye **2.38**  ·  David Lopez **13.00**  ·  Ivan Morante **6.00**  ·  Alex Moreno **9.00**  ·  Yaser Asprilla **4.00**  ·  Ville Koski **13.00**  ·  Mariano Diaz **2.88**  ·  Vladyslav Vanat **2.75**  ·  Juan Arango **3.40**  ·  Oleksandr Pyshchur **2.88**  ·  Lancinet Kourouma **6.50**  ·  Youseff Enriquez **10.00**  ·  Selu Diallo **5.50**  ·  Gibert Jordana **9.00**  ·  Carlos Ballestero **9.00**  ·  Javier Sarasa **4.00**  ·  Mohammed Hamony **4.00**  ·  Nicolas Valentini **10.00**  ·  Miguel Rodriguez **3.50**  ·  Antonio Martinez **2.50**  ·  Castro Jonny Otto **12.00**  ·  Alejandro Frances **13.00**  ·  Pablo Ibanez **4.00**  ·  Carles Alena **6.00**  ·  Carles Perez **4.00**  ·  Denis Suarez **5.50**  ·  Javier Bonar **9.00**  ·  Xanet Olaiz **8.00**  ·  Izan Gonzalez **7.50**  ·  Guillem Badia **9.00**  ·  Holmes Zamorano **5.50**  ·  Mauro Furtado **7.50**  ·  Javier Gonzalez **4.33**  ·  Abdul Mumin **9.00**  ·  Alex Cantarell **4.75**  ·  Abel Ruiz **2.88**  ·  Bryan Gil **4.75**  ·  Jastin Garcia **3.60**  ·  Antonio Blanco **6.00**  ·  Hugo Novoa **6.50**  ·  Nahuel Tenaglia **6.50**  ·  Abde Rebbach **4.33**  ·  Ander Guevara **10.00**  ·  Cristhian Stuani **2.75**  ·  Donny Van de Beek **6.50**  ·  Cristian Portu **3.60**  ·  Carlos Protesoni **8.00**  ·  Beltran Fran **8.00**  ·  Mikel Rodriguez **4.00**  ·  Mateu Morey **10.00**  ·  Aitor Manas **2.50**  ·  Unai Hernandez **4.75**  ·  Angel Hidalgo Perez **4.33**
 
 ## Estadísticas de equipo
 | | Girona (total) | Girona en casa | Alaves (total) | Alaves fuera |

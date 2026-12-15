@@ -1,48 +1,57 @@
 # FK Jablonec – FC Iberia 1999
-**Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Stadion Strelnice
+**Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Stadion Střelnice
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 21:46_
+_Actualizadas: 15/12 04:37_
 
-- **1X2:** 1 **1.27**  ·  X **5.50**  ·  2 **8.50**
-- **Doble oportunidad:** 1X **1.08**  ·  12 **1.14**  ·  X2 **3.75**
-- **Ambos marcan:** Sí **2.00**  ·  No **1.73**
+- **1X2:** 1 **1.40**  ·  X **4.75**  ·  2 **6.25**
+- **Doble oportunidad:** 1X **1.12**  ·  12 **1.18**  ·  X2 **2.75**
+- **Ambos marcan:** Sí **1.83**  ·  No **1.83**
 - **Goles más/menos:**
-    - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.57** · menos **2.35**
-    - 3,5: más **2.38** · menos **1.53**
-    - 4,5: más **4.33** · menos **1.20**
-    - 5,5: más **9.00** · menos **1.07**
+    - 1,5: más **1.20** · menos **4.33**
+    - 2,5: más **1.65** · menos **2.20**
+    - 3,5: más **2.62** · menos **1.44**
+    - 4,5: más **4.50** · menos **1.18**
+    - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.25** · menos **1.57**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
-    - 0,5: más **1.07** · menos **9.00**
-    - 1,5: más **1.36** · menos **3.00**
-    - 2,5: más **2.10** · menos **1.67**
-    - 3,5: más **4.00** · menos **1.22**
-    - 4,5: más **9.00** · menos **1.07**
+    - 0,5: más **1.08** · menos **8.00**
+    - 1,5: más **1.44** · menos **2.62**
+    - 2,5: más **2.25** · menos **1.57**
+    - 3,5: más **4.33** · menos **1.20**
+    - 4,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**
-    - 0,5: más **1.83** · menos **1.83**
-    - 1,5: más **5.50** · menos **1.14**
-- **1X2 descanso:** 1 **1.67**  ·  X **2.75**  ·  2 **8.50**
+    - 0,5: más **1.67** · menos **2.10**
+    - 1,5: más **4.50** · menos **1.18**
+- **Córners más/menos:**
+    - 8,5: más **1.67** · menos **2.10**
+    - 9: más **1.95** · menos **1.85**
+- **Córners 1X2:** 1 **1.30**  ·  X **9.50**  ·  2 **4.33**
+- **1X2 descanso:** 1 **1.91**  ·  X **2.50**  ·  2 **6.50**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
-    - 3,5: más **9.00** · menos **1.07**
-- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
-- **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
-- **To Win Either Half:** 1 **1.17**  ·  2 **4.33**
-- **To Score In Both Halves By Teams:** 1 **1.91**  ·  2 **10.00**
-- **Win Both Halves:** 1 **2.62**  ·  2 **41.00**
-- **Results/Both Teams Score:** Home/Yes **3.00**  ·  Draw/Yes **7.50**  ·  Away/Yes **15.00**  ·  Home/No **2.00**  ·  Draw/No **17.00**  ·  Away/No **15.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **4.00**  ·  u/yes 2.5 **11.00**  ·  u/no 2.5 **2.75**
-- **Away Player Shots On Target Total:** Phillip Cancar **41.00**  ·  Martin Cedidla **7.50**  ·  Filip Zorvan **29.00**
-- **Anytime Goal Scorer:** Sebastian Figueredo **17.00**  ·  Vakho Bedoshvili **9.00**  ·  Zviad Natchkebia **7.00**  ·  David Nykrin **7.00**  ·  Vakhtang Tchanturishvili **3.10**  ·  Phillip Cancar **21.00**  ·  Evzen Maly **9.00**  ·  Lamin Jawo **2.05**  ·  Saidou Alioum **3.60**  ·  Dusan Pavlovic **7.00**  ·  Michal Kukucka **1.53**  ·  Nikoloz Dadiani **11.00**  ·  Nika Sikharulashvili **6.00**  ·  Giorgi Kutsia **11.00**  ·  Andria Bartishvili **7.00**  ·  Bakar Kardava **13.00**  ·  Giorgi Kobuladze **17.00**  ·  Lado Chikhradze **6.00**  ·  Amiran Dzagania **6.00**  ·  Giorgi Gogsadze **13.00**  ·  Adam Kubat **4.50**  ·  Stephen Ende **6.50**  ·  Daniel Kvartskhava **9.00**  ·  Ibrahim Alhassan **10.00**  ·  Eldar Kuliyev **11.00**  ·  Jemal-Giorgi Jinjolava **13.00**  ·  Alexander Amisulashvili **21.00**  ·  Jean-Marc Tiboue **17.00**  ·  Nikoloz Bochorishvili **21.00**  ·  Giorgi Chanturia **17.00**  ·  Dominik Holly **3.60**  ·  Jan Chramosta **2.20**  ·  Matej Polidar **4.00**  ·  Martin Cedidla **4.50**  ·  Daniel Soucek **7.00**  ·  Sebastian Nebyla **4.50**  ·  Jan Suchan **2.50**  ·  Nemanja Tekijaski **7.00**  ·  Jiri Slama **5.00**  ·  Filip Zorvan **4.50**  ·  Richard Sedlacek **4.50**  ·  Garang Kuol **2.50**  ·  Vahid Selimovic **21.00**  ·  Lucas Cafe **7.00**  ·  Antonin Rusek **1.83**  ·  Nelson Okeke **4.00**  ·  Giorgi Beridze **10.00**  ·  Filip Novak **6.50**
+    - 0,5: más **1.18** · menos **4.50**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
+    - 3,5: más **10.00** · menos **1.06**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
+- **To Win Either Half:** 1 **1.25**  ·  2 **3.40**
+- **To Score In Both Halves By Teams:** 1 **2.10**  ·  2 **8.00**
+- **Win Both Halves:** 1 **3.40**  ·  2 **29.00**
+- **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **6.50**  ·  Away/Yes **11.00**  ·  Home/No **2.38**  ·  Draw/No **15.00**  ·  Away/No **11.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.20**  ·  o/no 2.5 **5.00**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **2.62**
+- **Home Corners Over/Under:**
+    - 5,5: más **1.80** · menos **1.91**
+- **Away Corners Over/Under:**
+    - 2,5: más **1.62** · menos **2.20**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
+- **Away Player Shots On Target Total:** Phillip Cancar **34.00**  ·  Martin Cedidla **9.00**  ·  Filip Zorvan **29.00**
+- **Anytime Goal Scorer:** Sebastian Figueredo **15.00**  ·  Vakho Bedoshvili **7.50**  ·  Zviad Natchkebia **6.50**  ·  David Nykrin **8.00**  ·  Vakhtang Tchanturishvili **3.40**  ·  Phillip Cancar **17.00**  ·  Evzen Maly **9.00**  ·  Lamin Jawo **2.25**  ·  Saidou Alioum **4.00**  ·  Dusan Pavlovic **8.00**  ·  Michal Kukucka **1.62**  ·  Nikoloz Dadiani **10.00**  ·  Nika Sikharulashvili **4.75**  ·  Giorgi Kutsia **9.00**  ·  Andria Bartishvili **6.00**  ·  Bakar Kardava **12.00**  ·  Giorgi Kobuladze **15.00**  ·  Lado Chikhradze **4.75**  ·  Amiran Dzagania **4.75**  ·  Giorgi Gogsadze **12.00**  ·  Adam Kubat **4.75**  ·  Stephen Ende **5.50**  ·  Daniel Kvartskhava **7.50**  ·  Ibrahim Alhassan **8.00**  ·  Eldar Kuliyev **10.00**  ·  Jemal-Giorgi Jinjolava **12.00**  ·  Alexander Amisulashvili **17.00**  ·  Jean-Marc Tiboue **15.00**  ·  Nikoloz Bochorishvili **17.00**  ·  Giorgi Chanturia **15.00**  ·  Dominik Holly **4.00**  ·  Jan Chramosta **2.25**  ·  Matej Polidar **4.33**  ·  Martin Cedidla **5.50**  ·  Daniel Soucek **8.00**  ·  Sebastian Nebyla **5.50**  ·  Jan Suchan **2.75**  ·  Nemanja Tekijaski **8.00**  ·  Jiri Slama **6.00**  ·  Filip Zorvan **4.75**  ·  Richard Sedlacek **4.75**  ·  Garang Kuol **2.75**  ·  Vahid Selimovic **17.00**  ·  Lucas Cafe **6.00**  ·  Antonin Rusek **1.95**  ·  Nelson Okeke **4.33**  ·  Giorgi Beridze **8.00**  ·  Filip Novak **7.50**
 
 ## Estadísticas de equipo
 | | FK Jablonec (total) | FK Jablonec en casa | FC Iberia 1999 (total) | FC Iberia 1999 fuera |

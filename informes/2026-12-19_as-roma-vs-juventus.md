@@ -1,7 +1,7 @@
 # AS Roma – Juventus
 **Serie A** · Regular Season - 16 · 19/12/2026 20:45 (hora España) · Stadio Olimpico
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
 
 ## Cuotas Bet365
 _Actualizadas: 14/12 08:49_
@@ -60,40 +60,40 @@ _Actualizadas: 14/12 08:49_
 ## Estadísticas de equipo
 | | AS Roma (total) | AS Roma en casa | Juventus (total) | Juventus fuera |
 |---|---|---|---|---|
-| Partidos analizados | 21 | 10 | 21 | 10 |
-| Forma (últimos 5) | DEDVE | EVVVV | VVVDV | VDEVD |
-| Balance | 11V 6E 4D | 7V 2E 1D | 13V 4E 4D | 5V 2E 3D |
-| Goles a favor / partido | 2,52 | 2,80 | 2,14 | 1,70 |
-| Goles en contra / partido | 1,14 | 0,90 | 1,05 | 1,40 |
-| Goles a favor 1ª parte | 1,29 | 1,30 | 0,90 | 0,90 |
-| Goles a favor 2ª parte | 1,24 | 1,50 | 1,24 | 0,80 |
-| Goles en contra 1ª parte | 0,29 | 0,20 | 0,52 | 0,60 |
-| Goles en contra 2ª parte | 0,86 | 0,70 | 0,52 | 0,80 |
+| Partidos analizados | 21 | 10 | 22 | 10 |
+| Forma (últimos 5) | DEDVE | EVVVV | DVVVD | VDEVD |
+| Balance | 11V 6E 4D | 7V 2E 1D | 13V 4E 5D | 5V 2E 3D |
+| Goles a favor / partido | 2,52 | 2,80 | 2,09 | 1,70 |
+| Goles en contra / partido | 1,14 | 0,90 | 1,09 | 1,40 |
+| Goles a favor 1ª parte | 1,29 | 1,30 | 0,91 | 0,90 |
+| Goles a favor 2ª parte | 1,24 | 1,50 | 1,18 | 0,80 |
+| Goles en contra 1ª parte | 0,29 | 0,20 | 0,50 | 0,60 |
+| Goles en contra 2ª parte | 0,86 | 0,70 | 0,59 | 0,80 |
 | Más de 1,5 goles | 86% | 90% | 95% | 90% |
-| Más de 2,5 goles | 71% | 80% | 62% | 60% |
-| Más de 3,5 goles | 57% | 60% | 38% | 30% |
-| Ambos marcan | 52% | 40% | 48% | 60% |
-| Portería a cero | 43% | 60% | 38% | 20% |
+| Más de 2,5 goles | 71% | 80% | 64% | 60% |
+| Más de 3,5 goles | 57% | 60% | 36% | 30% |
+| Ambos marcan | 52% | 40% | 50% | 60% |
+| Portería a cero | 43% | 60% | 36% | 20% |
 | Se queda sin marcar | 14% | 10% | 14% | 20% |
 | xG a favor | 2,29 | 2,44 | 1,62 | 1,70 |
-| xG en contra | 1,43 | 1,14 | 0,94 | 1,13 |
-| Tiros / partido | 17,7 | 20,9 | 15,7 | 16,5 |
-| Tiros a puerta / partido | 6,0 | 7,2 | 5,7 | 5,8 |
-| Tiros recibidos | 12,0 | 11,0 | 11,4 | 13,1 |
+| xG en contra | 1,43 | 1,14 | 0,90 | 1,13 |
+| Tiros / partido | 17,7 | 20,9 | 15,5 | 16,5 |
+| Tiros a puerta / partido | 6,0 | 7,2 | 5,5 | 5,8 |
+| Tiros recibidos | 12,0 | 11,0 | 11,1 | 13,1 |
 | Tiros a puerta recibidos | 4,4 | 3,6 | 3,0 | 3,6 |
 | Posesión media % | 57 | 61 | 54 | 53 |
-| Córners a favor | 6,2 | 6,6 | 6,7 | 7,1 |
-| Córners en contra | 3,3 | 3,6 | 3,9 | 4,6 |
-| Córners a favor 1ª parte | 3,0 | 3,6 | 3,6 | 3,7 |
+| Córners a favor | 6,2 | 6,6 | 6,5 | 7,1 |
+| Córners en contra | 3,3 | 3,6 | 3,8 | 4,6 |
+| Córners a favor 1ª parte | 3,0 | 3,6 | 3,5 | 3,7 |
 | Córners a favor 2ª parte | 3,2 | 3,0 | 3,1 | 3,4 |
-| Córners totales del partido | 9,5 | 10,2 | 10,6 | 11,7 |
-| Córners totales 1ª parte | 4,3 | 4,7 | 5,2 | 5,4 |
-| Córners totales 2ª parte | 5,2 | 5,5 | 5,4 | 6,3 |
-| Más de 8,5 córners | 57% | 60% | 71% | 80% |
-| Más de 9,5 córners | 48% | 50% | 57% | 70% |
-| Más de 10,5 córners | 43% | 40% | 43% | 50% |
-| Faltas cometidas | 13,0 | 11,8 | 12,0 | 13,0 |
-| Faltas recibidas | 9,6 | 9,7 | 10,4 | 10,6 |
+| Córners totales del partido | 9,5 | 10,2 | 10,3 | 11,7 |
+| Córners totales 1ª parte | 4,3 | 4,7 | 5,0 | 5,4 |
+| Córners totales 2ª parte | 5,2 | 5,5 | 5,3 | 6,3 |
+| Más de 8,5 córners | 57% | 60% | 68% | 80% |
+| Más de 9,5 córners | 48% | 50% | 55% | 70% |
+| Más de 10,5 córners | 43% | 40% | 41% | 50% |
+| Faltas cometidas | 13,0 | 11,8 | 11,8 | 13,0 |
+| Faltas recibidas | 9,6 | 9,7 | 10,3 | 10,6 |
 | Amarillas propias | 2,1 | 1,6 | 1,2 | 1,4 |
 | Amarillas del rival | 1,8 | 2,0 | 1,6 | 1,4 |
 | Rojas / partido | 0,05 | 0,00 | 0,05 | 0,10 |
@@ -101,12 +101,12 @@ _Actualizadas: 14/12 08:49_
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles AS Roma | Recibe AS Roma | Tarjetas AS Roma | Goles Juventus | Recibe Juventus | Tarjetas Juventus |
 |---|---|---|---|---|---|---|
-| 1-15' | 7 | 2 | 2 | 5 | 4 | 3 |
+| 1-15' | 7 | 2 | 2 | 5 | 4 | 4 |
 | 16-30' | 10 | 2 | 3 | 6 | 4 | 7 |
-| 31-45' | 10 | 2 | 8 | 8 | 3 | 1 |
+| 31-45' | 10 | 2 | 8 | 9 | 3 | 1 |
 | 46-60' | 8 | 7 | 13 | 5 | 1 | 6 |
 | 61-75' | 7 | 2 | 10 | 9 | 4 | 4 |
-| 76-90' | 12 | 9 | 12 | 12 | 6 | 6 |
+| 76-90' | 12 | 9 | 12 | 12 | 8 | 6 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -158,33 +158,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Juventus
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | Serie A | Juventus 1-2 Monza | casa | 3-2 | 13 (3) - 5 (2) | 1-2 |
 | 2026-12-10 | Europa League | Hapoel Beer Sheva 1-5 Juventus | fuera | 4-6 | 24 (13) - 9 (1) | 0-1 |
 | 2026-12-06 | Serie A | Juventus 4-0 Udinese | casa | 10-0 | 16 (6) - 4 (0) | 0-2 |
 | 2026-12-03 | Coppa Italia | Juventus 2-1 Sassuolo | casa | 4-5 | 12 (5) - 16 (3) | 1-2 |
 | 2026-11-29 | Serie A | Como 3-0 Juventus | fuera | 3-11 | 6 (1) - 18 (8) | 0-2 |
 | 2026-11-26 | Europa League | Juventus 4-1 Omonia Nicosia | casa | 5-3 | 23 (9) - 13 (5) | 1-2 |
-| 2026-11-22 | Serie A | Juventus 4-0 Venezia | casa | 5-2 | 12 (8) - 13 (1) | 0-0 |
 
 ## Jugadores de Juventus
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| G. Vicario | G | 18 | 1619 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| P. Kalulu | D | 18 | 1566 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 13 | 7 | 0,4 | 0 | 0 |
-| Bremer | D | 19 | 1474 | 3 | 1 | 16 | 0,8 | 4 | 0,2 | 17 | 6 | 0,3 | 1 | 0 |
+| G. Vicario | G | 19 | 1709 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| P. Kalulu | D | 19 | 1631 | 0 | 0 | 5 | 0,3 | 1 | 0,1 | 13 | 7 | 0,4 | 0 | 0 |
+| Bremer | D | 20 | 1564 | 3 | 1 | 20 | 1,0 | 4 | 0,2 | 17 | 6 | 0,3 | 1 | 0 |
+| J. Lucumí | D | 19 | 1457 | 0 | 1 | 6 | 0,3 | 1 | 0,1 | 8 | 2 | 0,1 | 5 | 0 |
 | R. Kolo Muani | M | 20 | 1417 | 8 | 5 | 32 | 1,6 | 15 | 0,8 | 26 | 25 | 1,2 | 1 | 1 |
-| J. Lucumí | D | 18 | 1367 | 0 | 1 | 5 | 0,3 | 1 | 0,1 | 8 | 2 | 0,1 | 5 | 0 |
 | Douglas Luiz | M | 19 | 1341 | 2 | 2 | 22 | 1,2 | 9 | 0,5 | 24 | 20 | 1,1 | 3 | 0 |
-| W. McKennie | M | 16 | 1237 | 1 | 1 | 9 | 0,6 | 2 | 0,1 | 8 | 5 | 0,3 | 0 | 0 |
-| Z. Çelik | M | 16 | 1132 | 2 | 2 | 3 | 0,2 | 2 | 0,1 | 12 | 7 | 0,4 | 1 | 0 |
-| T. Koopmeiners | M | 19 | 1098 | 3 | 1 | 15 | 0,8 | 7 | 0,4 | 17 | 14 | 0,7 | 0 | 0 |
-| N. Woltemade | F | 17 | 967 | 6 | 3 | 31 | 1,8 | 12 | 0,7 | 16 | 25 | 1,5 | 0 | 0 |
+| W. McKennie | M | 17 | 1327 | 1 | 2 | 10 | 0,6 | 2 | 0,1 | 9 | 5 | 0,3 | 0 | 0 |
+| Z. Çelik | M | 17 | 1218 | 2 | 2 | 3 | 0,2 | 2 | 0,1 | 14 | 7 | 0,4 | 1 | 0 |
+| T. Koopmeiners | M | 20 | 1188 | 3 | 1 | 15 | 0,8 | 7 | 0,3 | 20 | 14 | 0,7 | 0 | 0 |
+| N. Woltemade | F | 18 | 1057 | 7 | 3 | 32 | 1,8 | 13 | 0,7 | 16 | 27 | 1,5 | 0 | 0 |
+| Kerim-Sam Alajbegović | M | 19 | 907 | 3 | 1 | 30 | 1,6 | 10 | 0,5 | 14 | 12 | 0,6 | 2 | 0 |
+| A. Cambiaso | M | 17 | 901 | 1 | 3 | 12 | 0,7 | 7 | 0,4 | 11 | 7 | 0,4 | 2 | 0 |
 | P. Sarr | M | 14 | 879 | 0 | 0 | 11 | 0,8 | 3 | 0,2 | 12 | 4 | 0,3 | 0 | 0 |
-| Kerim-Sam Alajbegović | M | 18 | 832 | 3 | 1 | 29 | 1,6 | 10 | 0,6 | 13 | 10 | 0,6 | 1 | 0 |
-| A. Cambiaso | M | 16 | 815 | 1 | 3 | 9 | 0,6 | 5 | 0,3 | 11 | 7 | 0,4 | 2 | 0 |
-| F. Gatti | D | 15 | 801 | 1 | 1 | 10 | 0,7 | 4 | 0,3 | 12 | 10 | 0,7 | 2 | 0 |
+| F. Gatti | D | 16 | 826 | 1 | 1 | 10 | 0,6 | 4 | 0,2 | 12 | 10 | 0,6 | 2 | 0 |
+| Francisco Conceição | M | 14 | 770 | 2 | 4 | 28 | 2,0 | 12 | 0,9 | 14 | 17 | 1,2 | 1 | 0 |
 | L. Kelly | D | 12 | 706 | 0 | 0 | 3 | 0,2 | 0 | 0,0 | 8 | 5 | 0,4 | 1 | 0 |
-| Francisco Conceição | F | 13 | 705 | 2 | 4 | 28 | 2,2 | 12 | 0,9 | 14 | 14 | 1,1 | 1 | 0 |
-| N. González | M | 11 | 555 | 3 | 0 | 16 | 1,5 | 6 | 0,5 | 11 | 15 | 1,4 | 0 | 0 |
-| J. Boga | F | 15 | 482 | 3 | 1 | 12 | 0,8 | 5 | 0,3 | 4 | 10 | 0,7 | 0 | 0 |
+| N. González | F | 12 | 580 | 3 | 0 | 16 | 1,3 | 6 | 0,5 | 11 | 15 | 1,2 | 0 | 0 |
+| J. Boga | F | 16 | 497 | 3 | 1 | 12 | 0,8 | 5 | 0,3 | 4 | 10 | 0,6 | 0 | 0 |
 | J. Cabal | D | 9 | 394 | 1 | 0 | 6 | 0,7 | 4 | 0,4 | 6 | 1 | 0,1 | 2 | 0 |
 | E. Zhegrova | F | 11 | 390 | 2 | 3 | 19 | 1,7 | 11 | 1,0 | 5 | 4 | 0,4 | 2 | 0 |

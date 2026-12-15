@@ -1,5 +1,36 @@
 # Lecciones del bot
 
+## 2026-12-14
+
+```
+🧠 LECCIONES DEL 14/12
+Picks del bot: 3 ✅ · 0 ❌
+
+❌ Lo que falló en lo publicado:
+• Ambos marcan en Hull City–Tottenham → 1 de 2 equipos que marcan
+• Celta Vigo hace más córners → Córners: 11 – 7
+• Charles De Ketelaere: 2+ tiros → 0 de 2 tiros
+• Espanyol marca en las dos partes → Marcador: 1–1
+• Gana el Genoa → Marcador: 3–0
+• Gana el Juventus y ambos marcan → Marcador: 1–2
+• Genoa gana alguna de las dos partes → Marcador: 3–0
+• Genoa hace más córners → Córners: 5 – 3
+• Genoa marca 2 o más → 0 de 2 goles
+• Genoa o empate → Marcador: 3–0
+• Juventus marca en las dos partes → Marcador: 1–2
+• Milutin Osmajic comete 1+ faltas → 0 de 1 falta
+• Monza hace más córners → Córners: 3 – 2
+• Monza hace más de 2,5 córners → 2 de 3 córners
+• Más de 1,5 goles en la 2ª parte del Espanyol–Celta Vigo → Marcador: 1–1
+
+📐 Modelo: 522/840 aciertos reales (62%) frente al 71% que prometían las estadísticas y el 69% de la cuota.
+Peso de la estadística frente a la cuota: 0.35 (antes 0.35)
+Ajustes nuevos:
+⬇️ castigo mercado Home Team Total Cards|Over 0.5: 2/7 (-8 pts)
+⬇️ castigo tipo tiros: 10/17 (-3 pts)
+Desde ahora los picks se ordenan con esta probabilidad aprendida y se quitan los que ya no superan a la cuota.
+```
+
 ## 2026-12-13
 
 ```

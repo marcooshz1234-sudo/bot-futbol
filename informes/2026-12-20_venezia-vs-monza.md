@@ -1,7 +1,7 @@
 # Venezia – Monza
 **Serie A** · Regular Season - 16 · 20/12/2026 15:00 (hora España) · Stadio Pierluigi Penzo
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
 
 ## Cuotas Bet365
 _Actualizadas: 14/12 21:48_
@@ -60,53 +60,53 @@ _Actualizadas: 14/12 21:48_
 ## Estadísticas de equipo
 | | Venezia (total) | Venezia en casa | Monza (total) | Monza fuera |
 |---|---|---|---|---|
-| Partidos analizados | 17 | 9 | 16 | 8 |
-| Forma (últimos 5) | EVEDV | VEVDV | VDVDD | DDDDD |
-| Balance | 4V 2E 11D | 4V 1E 4D | 6V 1E 9D | 1V 1E 6D |
-| Goles a favor / partido | 0,82 | 1,11 | 1,62 | 1,12 |
-| Goles en contra / partido | 1,76 | 1,56 | 1,81 | 2,50 |
-| Goles a favor 1ª parte | 0,24 | 0,22 | 0,75 | 0,62 |
-| Goles a favor 2ª parte | 0,59 | 0,89 | 0,88 | 0,50 |
-| Goles en contra 1ª parte | 0,76 | 0,56 | 0,94 | 1,38 |
-| Goles en contra 2ª parte | 1,00 | 1,00 | 0,88 | 1,12 |
-| Más de 1,5 goles | 71% | 78% | 88% | 88% |
-| Más de 2,5 goles | 47% | 44% | 75% | 75% |
-| Más de 3,5 goles | 29% | 22% | 50% | 62% |
-| Ambos marcan | 41% | 44% | 56% | 75% |
-| Portería a cero | 18% | 22% | 31% | 12% |
-| Se queda sin marcar | 53% | 44% | 12% | 12% |
-| xG a favor | 1,51 | 1,72 | 1,58 | 1,55 |
-| xG en contra | 1,77 | 1,88 | 1,53 | 1,63 |
-| Tiros / partido | 14,9 | 16,6 | 14,2 | 12,9 |
-| Tiros a puerta / partido | 4,3 | 5,7 | 5,4 | 5,4 |
-| Tiros recibidos | 15,1 | 15,0 | 13,8 | 13,2 |
-| Tiros a puerta recibidos | 5,8 | 5,2 | 5,2 | 4,8 |
-| Posesión media % | 51 | 52 | 44 | 44 |
-| Córners a favor | 4,4 | 4,6 | 4,1 | 4,5 |
-| Córners en contra | 5,3 | 5,1 | 4,4 | 4,9 |
-| Córners a favor 1ª parte | 2,0 | 2,3 | 1,9 | 1,6 |
-| Córners a favor 2ª parte | 2,4 | 2,2 | 2,2 | 2,9 |
-| Córners totales del partido | 9,6 | 9,7 | 8,6 | 9,4 |
-| Córners totales 1ª parte | 4,3 | 3,8 | 3,8 | 3,8 |
-| Córners totales 2ª parte | 5,4 | 5,9 | 4,8 | 5,6 |
-| Más de 8,5 córners | 71% | 78% | 50% | 50% |
-| Más de 9,5 córners | 47% | 44% | 31% | 38% |
-| Más de 10,5 córners | 35% | 33% | 19% | 25% |
-| Faltas cometidas | 10,2 | 10,3 | 11,6 | 11,9 |
-| Faltas recibidas | 10,2 | 8,3 | 10,9 | 11,6 |
-| Amarillas propias | 2,0 | 2,3 | 1,5 | 1,2 |
-| Amarillas del rival | 1,3 | 1,6 | 1,6 | 2,1 |
-| Rojas / partido | 0,00 | 0,00 | 0,06 | 0,12 |
+| Partidos analizados | 17 | 9 | 17 | 9 |
+| Forma (últimos 5) | EVEDV | VEVDV | VVDVD | VDDDD |
+| Balance | 4V 2E 11D | 4V 1E 4D | 7V 1E 9D | 2V 1E 6D |
+| Goles a favor / partido | 0,82 | 1,11 | 1,65 | 1,22 |
+| Goles en contra / partido | 1,76 | 1,56 | 1,76 | 2,33 |
+| Goles a favor 1ª parte | 0,24 | 0,22 | 0,71 | 0,56 |
+| Goles a favor 2ª parte | 0,59 | 0,89 | 0,94 | 0,67 |
+| Goles en contra 1ª parte | 0,76 | 0,56 | 0,94 | 1,33 |
+| Goles en contra 2ª parte | 1,00 | 1,00 | 0,82 | 1,00 |
+| Más de 1,5 goles | 71% | 78% | 88% | 89% |
+| Más de 2,5 goles | 47% | 44% | 76% | 78% |
+| Más de 3,5 goles | 29% | 22% | 47% | 56% |
+| Ambos marcan | 41% | 44% | 59% | 78% |
+| Portería a cero | 18% | 22% | 29% | 11% |
+| Se queda sin marcar | 53% | 44% | 12% | 11% |
+| xG a favor | 1,51 | 1,72 | 1,49 | 1,39 |
+| xG en contra | 1,77 | 1,88 | 1,53 | 1,62 |
+| Tiros / partido | 14,9 | 16,6 | 13,6 | 12,0 |
+| Tiros a puerta / partido | 4,3 | 5,7 | 5,2 | 5,0 |
+| Tiros recibidos | 15,1 | 15,0 | 13,7 | 13,2 |
+| Tiros a puerta recibidos | 5,8 | 5,2 | 5,1 | 4,6 |
+| Posesión media % | 51 | 52 | 44 | 45 |
+| Córners a favor | 4,4 | 4,6 | 4,0 | 4,2 |
+| Córners en contra | 5,3 | 5,1 | 4,4 | 4,7 |
+| Córners a favor 1ª parte | 2,0 | 2,3 | 1,8 | 1,4 |
+| Córners a favor 2ª parte | 2,4 | 2,2 | 2,2 | 2,8 |
+| Córners totales del partido | 9,6 | 9,7 | 8,4 | 8,9 |
+| Córners totales 1ª parte | 4,3 | 3,8 | 3,6 | 3,4 |
+| Córners totales 2ª parte | 5,4 | 5,9 | 4,7 | 5,4 |
+| Más de 8,5 córners | 71% | 78% | 47% | 44% |
+| Más de 9,5 córners | 47% | 44% | 29% | 33% |
+| Más de 10,5 córners | 35% | 33% | 18% | 22% |
+| Faltas cometidas | 10,2 | 10,3 | 11,5 | 11,6 |
+| Faltas recibidas | 10,2 | 8,3 | 10,6 | 11,1 |
+| Amarillas propias | 2,0 | 2,3 | 1,5 | 1,3 |
+| Amarillas del rival | 1,3 | 1,6 | 1,5 | 2,0 |
+| Rojas / partido | 0,00 | 0,00 | 0,06 | 0,11 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Venezia | Recibe Venezia | Tarjetas Venezia | Goles Monza | Recibe Monza | Tarjetas Monza |
 |---|---|---|---|---|---|---|
-| 1-15' | 1 | 3 | 1 | 1 | 6 | 4 |
+| 1-15' | 1 | 3 | 1 | 1 | 6 | 6 |
 | 16-30' | 2 | 6 | 5 | 4 | 3 | 2 |
-| 31-45' | 1 | 4 | 8 | 8 | 6 | 2 |
+| 31-45' | 1 | 4 | 8 | 8 | 7 | 3 |
 | 46-60' | 3 | 7 | 6 | 8 | 6 | 4 |
 | 61-75' | 4 | 4 | 5 | 3 | 5 | 5 |
-| 76-90' | 3 | 6 | 9 | 3 | 4 | 11 |
+| 76-90' | 3 | 6 | 9 | 5 | 4 | 11 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -158,33 +158,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Monza
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | Serie A | Juventus 1-2 Monza | fuera | 2-3 | 5 (2) - 13 (3) | 2-1 |
 | 2026-12-05 | Serie A | Monza 2-0 Como | casa | 1-5 | 11 (4) - 14 (3) | 1-0 |
 | 2026-11-29 | Serie A | AS Roma 4-0 Monza | fuera | 4-3 | 15 (3) - 19 (8) | 1-2 |
 | 2026-11-23 | Serie A | Monza 3-0 Fiorentina | casa | 3-7 | 13 (5) - 17 (8) | 0-1 |
 | 2026-11-08 | Serie A | Monza 0-1 Atalanta | casa | 7-2 | 22 (7) - 13 (7) | 4-2 |
 | 2026-10-31 | Serie A | Bologna 2-1 Monza | fuera | 2-5 | 6 (4) - 10 (5) | 3-4 |
-| 2026-10-28 | Serie A | Monza 1-4 Napoli | casa | 2-2 | 12 (5) - 16 (7) | 3-0 |
 
 ## Jugadores de Monza
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Ricardo Mangas | M | 16 | 1321 | 2 | 3 | 15 | 0,9 | 6 | 0,4 | 16 | 16 | 1,0 | 1 | 0 |
+| Ricardo Mangas | M | 17 | 1411 | 2 | 3 | 16 | 0,9 | 6 | 0,4 | 16 | 17 | 1,0 | 1 | 0 |
+| Gustavo Varela | F | 15 | 1289 | 14 | 1 | 42 | 2,8 | 23 | 1,5 | 8 | 12 | 0,8 | 1 | 0 |
+| E. Kouadio | D | 16 | 1269 | 1 | 0 | 5 | 0,3 | 4 | 0,2 | 17 | 2 | 0,1 | 4 | 0 |
 | S. Birindelli | M | 15 | 1202 | 0 | 2 | 17 | 1,1 | 8 | 0,5 | 12 | 14 | 0,9 | 2 | 0 |
-| Gustavo Varela | F | 14 | 1200 | 14 | 1 | 41 | 2,9 | 22 | 1,6 | 8 | 11 | 0,8 | 1 | 0 |
-| E. Kouadio | D | 15 | 1185 | 1 | 0 | 5 | 0,3 | 4 | 0,3 | 17 | 2 | 0,1 | 4 | 0 |
-| A. Carboni | D | 14 | 1000 | 0 | 0 | 5 | 0,4 | 2 | 0,1 | 15 | 3 | 0,2 | 3 | 0 |
+| A. Carboni | D | 15 | 1090 | 0 | 1 | 5 | 0,3 | 2 | 0,1 | 16 | 3 | 0,2 | 3 | 0 |
 | L. Lucchesi | D | 15 | 987 | 0 | 0 | 6 | 0,4 | 4 | 0,3 | 19 | 7 | 0,5 | 3 | 1 |
-| Jay Robinson | M | 13 | 865 | 3 | 1 | 18 | 1,4 | 9 | 0,7 | 12 | 18 | 1,4 | 0 | 0 |
-| E. Akinsanmiro | M | 11 | 792 | 0 | 1 | 3 | 0,3 | 0 | 0,0 | 9 | 14 | 1,3 | 0 | 0 |
-| D. Thiam | G | 8 | 720 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| M. Ondoa | M | 12 | 652 | 0 | 1 | 6 | 0,5 | 2 | 0,2 | 11 | 4 | 0,3 | 1 | 0 |
-| Dany Mota | M | 12 | 643 | 1 | 3 | 22 | 1,8 | 8 | 0,7 | 8 | 11 | 0,9 | 0 | 0 |
+| Jay Robinson | M | 14 | 928 | 3 | 1 | 18 | 1,3 | 9 | 0,6 | 13 | 19 | 1,4 | 1 | 0 |
+| D. Thiam | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| E. Akinsanmiro | M | 12 | 798 | 0 | 1 | 3 | 0,2 | 0 | 0,0 | 9 | 14 | 1,2 | 0 | 0 |
+| Dany Mota | M | 13 | 707 | 1 | 3 | 22 | 1,7 | 8 | 0,6 | 8 | 11 | 0,8 | 0 | 0 |
+| M. Ondoa | M | 13 | 653 | 0 | 1 | 6 | 0,5 | 2 | 0,2 | 11 | 4 | 0,3 | 1 | 0 |
 | N. Törnqvist | G | 7 | 630 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
-| S. Goglichidze | D | 9 | 615 | 1 | 0 | 3 | 0,3 | 1 | 0,1 | 8 | 9 | 1,0 | 1 | 0 |
-| L. Colombo | M | 7 | 538 | 0 | 0 | 6 | 0,9 | 1 | 0,1 | 9 | 4 | 0,6 | 3 | 0 |
+| L. Colombo | M | 8 | 622 | 0 | 0 | 6 | 0,8 | 1 | 0,1 | 10 | 5 | 0,6 | 3 | 0 |
+| S. Goglichidze | D | 10 | 621 | 1 | 0 | 3 | 0,3 | 1 | 0,1 | 8 | 9 | 0,9 | 1 | 0 |
 | M. Folorunsho | M | 8 | 477 | 0 | 0 | 5 | 0,6 | 0 | 0,0 | 6 | 13 | 1,6 | 3 | 0 |
 | A. Bakoune | D | 10 | 405 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 9 | 2 | 0,2 | 0 | 0 |
+| P. Cutrone | F | 11 | 369 | 0 | 2 | 14 | 1,3 | 6 | 0,5 | 5 | 5 | 0,5 | 0 | 0 |
 | A. Colpani | M | 9 | 360 | 1 | 0 | 12 | 1,3 | 7 | 0,8 | 3 | 5 | 0,6 | 1 | 0 |
+| M. Pessina | M | 4 | 355 | 0 | 1 | 3 | 0,8 | 1 | 0,2 | 3 | 2 | 0,5 | 0 | 0 |
 | M. Mout | M | 9 | 346 | 0 | 1 | 2 | 0,2 | 0 | 0,0 | 2 | 5 | 0,6 | 0 | 0 |
-| P. Cutrone | F | 10 | 342 | 0 | 2 | 14 | 1,4 | 6 | 0,6 | 5 | 5 | 0,5 | 0 | 0 |
-| M. Pessina | M | 3 | 265 | 0 | 1 | 2 | 0,7 | 1 | 0,3 | 1 | 1 | 0,3 | 0 | 0 |

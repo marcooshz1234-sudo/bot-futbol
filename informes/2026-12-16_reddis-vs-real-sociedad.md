@@ -1,33 +1,52 @@
 # Reddis – Real Sociedad
 **Copa del Rey** · Round of 32 · 16/12/2026 19:00 (hora España) · Estadi Municipal de Reus
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 21:45_
+_Actualizadas: 15/12 04:36_
 
-- **1X2:** 1 **7.00**  ·  X **7.00**  ·  2 **1.28**
+- **1X2:** 1 **8.00**  ·  X **6.00**  ·  2 **1.28**
 - **Doble oportunidad:** 1X **3.50**  ·  12 **1.10**  ·  X2 **1.10**
-- **Ambos marcan:** Sí **2.10**  ·  No **1.67**
+- **Ambos marcan:** Sí **1.91**  ·  No **1.91**
 - **Goles más/menos:**
-    - 1,5: más **1.17** · menos **5.00**
-    - 2,5: más **1.53** · menos **2.40**
-    - 3,5: más **2.38** · menos **1.53**
-    - 4,5: más **4.00** · menos **1.22**
-    - 5,5: más **8.00** · menos **1.08**
-- **1X2 descanso:** 1 **10.00**  ·  X **2.75**  ·  2 **1.62**
+    - 1,5: más **1.14** · menos **5.50**
+    - 2,5: más **1.44** · menos **2.70**
+    - 3,5: más **2.10** · menos **1.67**
+    - 4,5: más **3.50** · menos **1.28**
+    - 5,5: más **7.00** · menos **1.10**
+    - 6,5: más **13.00** · menos **1.04**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.22** · menos **4.00**
+    - 1,5: más **2.10** · menos **1.67**
+    - 2,5: más **4.50** · menos **1.18**
+    - 3,5: más **11.00** · menos **1.05**
+- **Goles del local:**
+    - 0,5: más **1.67** · menos **2.10**
+    - 1,5: más **4.33** · menos **1.20**
+- **Goles del visitante:**
+    - 0,5: más **1.06** · menos **10.00**
+    - 1,5: más **1.33** · menos **3.25**
+    - 2,5: más **1.91** · menos **1.80**
+    - 3,5: más **3.50** · menos **1.28**
+    - 4,5: más **7.00** · menos **1.10**
+- **Córners más/menos:**
+    - 9,5: más **1.73** · menos **2.00**
+    - 10: más **1.98** · menos **1.82**
+- **1X2 descanso:** 1 **8.00**  ·  X **2.88**  ·  2 **1.67**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
-    - 3,5: más **8.00** · menos **1.08**
-- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
-- **Both Teams To Score - Second Half:** Sí **4.00**  ·  No **1.22**
-- **To Win Either Half:** 1 **4.50**  ·  2 **1.14**
-- **To Score In Both Halves By Teams:** 1 **11.00**  ·  2 **1.83**
-- **Win Both Halves:** 1 **51.00**  ·  2 **2.50**
-- **Results/Both Teams Score:** Home/Yes **15.00**  ·  Draw/Yes **9.00**  ·  Away/Yes **3.00**  ·  Home/No **15.00**  ·  Draw/No **19.00**  ·  Away/No **1.91**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **3.60**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **2.75**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.67** · menos **2.10**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **7.00** · menos **1.10**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **4.00**  ·  2 **1.14**
+- **To Score In Both Halves By Teams:** 1 **8.00**  ·  2 **1.80**
+- **Win Both Halves:** 1 **34.00**  ·  2 **2.62**
+- **Results/Both Teams Score:** Home/Yes **12.00**  ·  Draw/Yes **8.50**  ·  Away/Yes **2.62**  ·  Home/No **15.00**  ·  Draw/No **23.00**  ·  Away/No **2.20**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.05**  ·  o/no 2.5 **4.00**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **3.10**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.60**  ·  Menos de 5 **1.95**
 
 ## Estadísticas de equipo
 | | Reddis (total) | Reddis en casa | Real Sociedad (total) | Real Sociedad fuera |

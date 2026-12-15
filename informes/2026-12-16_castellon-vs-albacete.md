@@ -1,27 +1,58 @@
 # Castellón – Albacete
 **Copa del Rey** · Round of 32 · 16/12/2026 19:00 (hora España) · Estadio Municipal de Castalia
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 21:45_
+_Actualizadas: 15/12 04:36_
 
-- **1X2:** 1 **1.53**  ·  X **4.33**  ·  2 **5.50**
-- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
+- **1X2:** 1 **1.53**  ·  X **4.50**  ·  2 **5.50**
+- **Doble oportunidad:** 1X **1.17**  ·  12 **1.18**  ·  X2 **2.38**
+- **Ambos marcan:** Sí **1.75**  ·  No **2.00**
 - **Goles más/menos:**
     - 1,5: más **1.20** · menos **4.33**
-    - 2,5: más **1.67** · menos **2.15**
+    - 2,5: más **1.65** · menos **2.20**
     - 3,5: más **2.62** · menos **1.44**
-    - 4,5: más **5.00** · menos **1.17**
+    - 4,5: más **4.50** · menos **1.18**
     - 5,5: más **10.00** · menos **1.06**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.38** · menos **1.53**
+    - 2,5: más **5.50** · menos **1.14**
+- **Goles del local:**
+    - 0,5: más **1.10** · menos **7.00**
+    - 1,5: más **1.50** · menos **2.50**
+    - 2,5: más **2.62** · menos **1.44**
+    - 3,5: más **5.00** · menos **1.17**
+    - 4,5: más **13.00** · menos **1.04**
+- **Goles del visitante:**
+    - 0,5: más **1.44** · menos **2.62**
+    - 1,5: más **3.25** · menos **1.33**
+    - 2,5: más **9.00** · menos **1.07**
+- **Córners más/menos:**
+    - 9,5: más **1.73** · menos **2.00**
+    - 10: más **2.00** · menos **1.80**
+- **Córners 1X2:** 1 **1.40**  ·  X **9.00**  ·  2 **3.40**
 - **1X2 descanso:** 1 **2.00**  ·  X **2.50**  ·  2 **5.50**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.17** · menos **5.00**
+    - 1,5: más **1.80** · menos **1.91**
+    - 2,5: más **3.50** · menos **1.28**
+    - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
-- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
 - **To Win Either Half:** 1 **1.30**  ·  2 **3.00**
 - **To Score In Both Halves By Teams:** 1 **2.25**  ·  2 **6.00**
-- **Win Both Halves:** 1 **3.75**  ·  2 **23.00**
-- **Results/Both Teams Score:** Home/Yes **3.20**  ·  Draw/Yes **5.50**  ·  Away/Yes **9.50**  ·  Home/No **2.62**  ·  Draw/No **15.00**  ·  Away/No **10.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **2.75**
+- **Win Both Halves:** 1 **3.75**  ·  2 **21.00**
+- **Results/Both Teams Score:** Home/Yes **3.10**  ·  Draw/Yes **5.50**  ·  Away/Yes **9.00**  ·  Home/No **2.75**  ·  Draw/No **15.00**  ·  Away/No **10.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **2.75**
+- **Home Corners Over/Under:**
+    - 5,5: más **1.73** · menos **2.00**
+    - 6,5: más **2.10** · menos **1.67**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.80** · menos **1.91**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.62**  ·  Menos de 5 **1.91**  ·  Más de 4.5 **1.88**  ·  Menos de 4.5 **1.92**
+- **Anytime Goal Scorer:** Agustin Albarracin **4.50**  ·  Axel Perez **2.10**  ·  Hamza Bellari **5.00**  ·  Iago Parente **9.50**  ·  Daniel Bernabeu **21.00**  ·  Raul Sanchez **2.30**  ·  Israel Suero **2.10**  ·  Alberto Jimenez **9.50**  ·  Jari Vlak **4.50**  ·  Mario Soberon **3.10**  ·  Jeremy Mellot **7.50**  ·  Marmol Lluis Lopez **17.00**  ·  Jose Corpas **5.00**  ·  Antonio Puertas **4.00**  ·  Sergio Ortuno **7.50**  ·  Fran Gamez **17.00**  ·  Higinio Marin **3.50**  ·  Agustin Medina **5.00**  ·  Antonio Pacheco **7.50**  ·  Javi Villar **8.50**  ·  Carlos Neva **13.00**  ·  Inigo Cordoba **3.20**  ·  Matias Orozco **5.00**  ·  Alvaro Martin **3.40**  ·  Pablo Santiago Lopez **2.75**  ·  Diego Barri **5.50**  ·  Michal Willmann **9.50**  ·  Victor Valverde **6.50**  ·  Tincho Conde **7.50**  ·  Antono Velilla **11.00**  ·  Miguel Ferrer **2.30**  ·  Diego Rodriguez **6.50**  ·  Ousmane Camara **1.91**  ·  Roberto Gonzalez **5.00**  ·  Federico Ceccherini **9.50**  ·  Alvaro Garcia **2.30**  ·  Adam Jakobsen **1.91**  ·  Vicente Vidal **11.00**  ·  Jesus Vallejo **21.00**  ·  El Haddadi Munir **3.75**  ·  Rodrigo Rego **3.75**  ·  Victor San Bartolome **5.00**  ·  Alex Rubio **3.50**  ·  Samuel Obeng **3.75**  ·  Juanjo Nieto **9.50**  ·  Fabio Garcia-Moreno **3.40**  ·  Antonio Gala **5.00**  ·  David Nzanza **2.00**  ·  Fran Castillo **3.75**  ·  Tomas Ingles **4.00**  ·  Oscar Albiol **2.10**  ·  Antonio Moreno **9.50**  ·  Scott Belem **5.00**  ·  Ilias Kostis **7.50**  ·  Hugo Martinez Capi **7.00**  ·  Lorenzo Aguado **13.00**  ·  Lucas Alcazar **7.50**  ·  Pepe Sanchez **21.00**  ·  Agustin Sienra **9.50**  ·  Joaquin Domingo **11.00**  ·  Javier Moreno **21.00**
 
 ## Estadísticas de equipo
 | | Castellón (total) | Castellón en casa | Albacete (total) | Albacete fuera |

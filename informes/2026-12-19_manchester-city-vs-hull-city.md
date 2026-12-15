@@ -1,7 +1,7 @@
 # Manchester City – Hull City
 **Premier League** · Regular Season - 16 · 19/12/2026 16:00 (hora España) · Etihad Stadium
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
 
 ## Cuotas Bet365
 _Actualizadas: 14/12 21:47_
@@ -53,51 +53,51 @@ _Actualizadas: 14/12 21:47_
 ## Estadísticas de equipo
 | | Manchester City (total) | Manchester City en casa | Hull City (total) | Hull City fuera |
 |---|---|---|---|---|
-| Partidos analizados | 23 | 13 | 16 | 9 |
-| Forma (últimos 5) | EDEVE | EVEED | VEVVD | VVDDD |
-| Balance | 12V 6E 5D | 7V 4E 2D | 5V 7E 4D | 3V 2E 4D |
-| Goles a favor / partido | 2,26 | 2,54 | 1,25 | 1,11 |
-| Goles en contra / partido | 1,43 | 1,54 | 1,00 | 1,11 |
-| Goles a favor 1ª parte | 0,74 | 1,00 | 0,56 | 0,56 |
-| Goles a favor 2ª parte | 1,52 | 1,54 | 0,69 | 0,56 |
-| Goles en contra 1ª parte | 0,70 | 0,85 | 0,44 | 0,56 |
-| Goles en contra 2ª parte | 0,74 | 0,69 | 0,56 | 0,56 |
-| Más de 1,5 goles | 87% | 85% | 69% | 56% |
-| Más de 2,5 goles | 70% | 69% | 31% | 33% |
-| Más de 3,5 goles | 52% | 62% | 25% | 22% |
-| Ambos marcan | 70% | 69% | 50% | 44% |
-| Portería a cero | 26% | 23% | 31% | 22% |
-| Se queda sin marcar | 4% | 8% | 25% | 33% |
-| xG a favor | 1,97 | 2,19 | 1,19 | 1,04 |
-| xG en contra | 1,26 | 1,40 | 1,39 | 1,17 |
+| Partidos analizados | 23 | 13 | 17 | 9 |
+| Forma (últimos 5) | EDEVE | EVEED | VVEVV | VVDDD |
+| Balance | 12V 6E 5D | 7V 4E 2D | 6V 7E 4D | 3V 2E 4D |
+| Goles a favor / partido | 2,26 | 2,54 | 1,29 | 1,11 |
+| Goles en contra / partido | 1,43 | 1,54 | 0,94 | 1,11 |
+| Goles a favor 1ª parte | 0,74 | 1,00 | 0,65 | 0,56 |
+| Goles a favor 2ª parte | 1,52 | 1,54 | 0,65 | 0,56 |
+| Goles en contra 1ª parte | 0,70 | 0,85 | 0,41 | 0,56 |
+| Goles en contra 2ª parte | 0,74 | 0,69 | 0,53 | 0,56 |
+| Más de 1,5 goles | 87% | 85% | 71% | 56% |
+| Más de 2,5 goles | 70% | 69% | 29% | 33% |
+| Más de 3,5 goles | 52% | 62% | 24% | 22% |
+| Ambos marcan | 70% | 69% | 47% | 44% |
+| Portería a cero | 26% | 23% | 35% | 22% |
+| Se queda sin marcar | 4% | 8% | 24% | 33% |
+| xG a favor | 1,97 | 2,19 | 1,20 | 1,04 |
+| xG en contra | 1,26 | 1,40 | 1,41 | 1,17 |
 | Tiros / partido | 15,1 | 16,2 | 10,8 | 10,7 |
-| Tiros a puerta / partido | 5,6 | 5,4 | 3,6 | 3,2 |
-| Tiros recibidos | 10,6 | 9,6 | 14,7 | 14,4 |
-| Tiros a puerta recibidos | 3,9 | 4,0 | 5,2 | 5,6 |
-| Posesión media % | 61 | 62 | 35 | 36 |
+| Tiros a puerta / partido | 5,6 | 5,4 | 3,7 | 3,2 |
+| Tiros recibidos | 10,6 | 9,6 | 15,1 | 14,4 |
+| Tiros a puerta recibidos | 3,9 | 4,0 | 5,3 | 5,6 |
+| Posesión media % | 61 | 62 | 34 | 36 |
 | Córners a favor | 6,0 | 6,6 | 4,7 | 4,7 |
-| Córners en contra | 4,2 | 3,9 | 5,9 | 7,0 |
-| Córners a favor 1ª parte | 3,0 | 3,3 | 2,8 | 2,4 |
-| Córners a favor 2ª parte | 3,0 | 3,3 | 1,9 | 2,2 |
-| Córners totales del partido | 10,2 | 10,5 | 10,6 | 11,7 |
-| Córners totales 1ª parte | 4,8 | 4,7 | 5,9 | 5,9 |
-| Córners totales 2ª parte | 5,4 | 5,8 | 4,6 | 5,8 |
-| Más de 8,5 córners | 78% | 85% | 69% | 78% |
-| Más de 9,5 córners | 65% | 77% | 62% | 78% |
-| Más de 10,5 córners | 43% | 46% | 50% | 67% |
-| Faltas cometidas | 10,6 | 8,8 | 10,9 | 10,9 |
+| Córners en contra | 4,2 | 3,9 | 6,2 | 7,0 |
+| Córners a favor 1ª parte | 3,0 | 3,3 | 2,7 | 2,4 |
+| Córners a favor 2ª parte | 3,0 | 3,3 | 2,0 | 2,2 |
+| Córners totales del partido | 10,2 | 10,5 | 10,9 | 11,7 |
+| Córners totales 1ª parte | 4,8 | 4,7 | 5,8 | 5,9 |
+| Córners totales 2ª parte | 5,4 | 5,8 | 5,1 | 5,8 |
+| Más de 8,5 córners | 78% | 85% | 71% | 78% |
+| Más de 9,5 córners | 65% | 77% | 65% | 78% |
+| Más de 10,5 córners | 43% | 46% | 53% | 67% |
+| Faltas cometidas | 10,6 | 8,8 | 11,1 | 10,9 |
 | Faltas recibidas | 13,8 | 12,2 | 9,2 | 8,8 |
 | Amarillas propias | 1,4 | 0,8 | 2,8 | 3,3 |
-| Amarillas del rival | 2,0 | 1,7 | 1,1 | 1,0 |
+| Amarillas del rival | 2,0 | 1,7 | 1,2 | 1,0 |
 | Rojas / partido | 0,04 | 0,00 | 0,00 | 0,00 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Manchester City | Recibe Manchester City | Tarjetas Manchester City | Goles Hull City | Recibe Hull City | Tarjetas Hull City |
 |---|---|---|---|---|---|---|
-| 1-15' | 2 | 6 | 0 | 0 | 3 | 3 |
-| 16-30' | 6 | 6 | 4 | 4 | 1 | 5 |
-| 31-45' | 9 | 4 | 6 | 5 | 3 | 8 |
-| 46-60' | 15 | 7 | 4 | 3 | 1 | 12 |
+| 1-15' | 2 | 6 | 0 | 1 | 3 | 4 |
+| 16-30' | 6 | 6 | 4 | 5 | 1 | 6 |
+| 31-45' | 9 | 4 | 6 | 5 | 3 | 9 |
+| 46-60' | 15 | 7 | 4 | 3 | 1 | 13 |
 | 61-75' | 9 | 4 | 3 | 4 | 6 | 9 |
 | 76-90' | 11 | 6 | 17 | 4 | 2 | 8 |
 
@@ -151,33 +151,33 @@ _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 ## Últimos partidos de Hull City
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | Premier League | Hull City 2-0 Tottenham | casa | 5-12 | 11 (5) - 21 (6) | 4-3 |
 | 2026-12-05 | Premier League | Bournemouth 0-2 Hull City | fuera | 2-13 | 6 (4) - 24 (8) | 2-1 |
 | 2026-12-02 | Premier League | Hull City 1-1 Nottingham Forest | casa | 8-2 | 17 (6) - 12 (4) | 3-1 |
 | 2026-11-29 | Premier League | Crystal Palace 2-3 Hull City | fuera | 5-5 | 11 (5) - 9 (4) | 4-1 |
 | 2026-11-22 | Premier League | Hull City 2-0 Brighton | casa | 3-4 | 11 (5) - 15 (8) | 2-2 |
 | 2026-11-07 | Premier League | Arsenal 1-0 Hull City | fuera | 4-7 | 7 (2) - 21 (10) | 5-0 |
-| 2026-10-31 | Premier League | Hull City 2-2 Ipswich | casa | 6-3 | 9 (3) - 15 (3) | 3-3 |
 
 ## Jugadores de Hull City
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| K. Tzolakis | G | 14 | 1260 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 9 | 0,6 | 1 | 0 |
-| R. Slater | M | 16 | 1253 | 1 | 2 | 12 | 0,8 | 4 | 0,2 | 15 | 9 | 0,6 | 2 | 0 |
-| S. Ajayi | D | 14 | 1213 | 1 | 0 | 9 | 0,6 | 3 | 0,2 | 6 | 4 | 0,3 | 2 | 0 |
-| O. McBurnie | F | 13 | 1152 | 6 | 3 | 14 | 1,1 | 9 | 0,7 | 15 | 26 | 2,0 | 4 | 0 |
-| J. Egan | D | 13 | 1068 | 0 | 0 | 8 | 0,6 | 1 | 0,1 | 8 | 5 | 0,4 | 3 | 0 |
-| L. Coyle | D | 14 | 1003 | 0 | 0 | 5 | 0,4 | 2 | 0,1 | 8 | 10 | 0,7 | 2 | 0 |
-| M. Belloumi | F | 14 | 979 | 4 | 3 | 28 | 2,0 | 9 | 0,6 | 13 | 12 | 0,9 | 1 | 0 |
-| N. Mendy | D | 12 | 928 | 1 | 0 | 9 | 0,8 | 4 | 0,3 | 14 | 3 | 0,2 | 4 | 0 |
-| R. Giles | D | 14 | 871 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 2 | 1 | 0,1 | 1 | 0 |
+| K. Tzolakis | G | 15 | 1350 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 9 | 0,6 | 1 | 0 |
+| R. Slater | M | 17 | 1343 | 1 | 2 | 14 | 0,8 | 5 | 0,3 | 15 | 11 | 0,6 | 2 | 0 |
+| S. Ajayi | D | 15 | 1303 | 1 | 0 | 9 | 0,6 | 3 | 0,2 | 7 | 4 | 0,3 | 2 | 0 |
+| O. McBurnie | F | 14 | 1208 | 7 | 3 | 17 | 1,2 | 10 | 0,7 | 15 | 26 | 1,9 | 5 | 0 |
+| J. Egan | D | 14 | 1158 | 0 | 0 | 8 | 0,6 | 1 | 0,1 | 9 | 5 | 0,4 | 4 | 0 |
+| L. Coyle | D | 15 | 1081 | 0 | 0 | 6 | 0,4 | 2 | 0,1 | 9 | 10 | 0,7 | 2 | 0 |
+| N. Mendy | D | 13 | 1018 | 1 | 0 | 9 | 0,7 | 4 | 0,3 | 18 | 3 | 0,2 | 4 | 0 |
+| M. Belloumi | F | 15 | 1001 | 4 | 3 | 30 | 2,0 | 11 | 0,7 | 13 | 12 | 0,8 | 1 | 0 |
+| R. Giles | D | 15 | 939 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 3 | 1 | 0,1 | 2 | 0 |
+| M. Crooks | M | 12 | 760 | 0 | 0 | 4 | 0,3 | 1 | 0,1 | 21 | 3 | 0,2 | 8 | 0 |
 | E. Stroud | D | 13 | 733 | 0 | 1 | 6 | 0,5 | 2 | 0,2 | 12 | 5 | 0,4 | 4 | 0 |
-| M. Crooks | M | 11 | 682 | 0 | 0 | 3 | 0,3 | 1 | 0,1 | 18 | 3 | 0,3 | 7 | 0 |
-| S. Thomas | M | 10 | 647 | 1 | 1 | 9 | 0,9 | 6 | 0,6 | 7 | 9 | 0,9 | 1 | 0 |
-| L. Herrington | D | 11 | 623 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 2 | 0,2 | 2 | 0 |
-| L. Gourna-Douath | M | 10 | 586 | 1 | 1 | 2 | 0,2 | 1 | 0,1 | 11 | 9 | 0,9 | 5 | 0 |
+| S. Thomas | F | 11 | 716 | 1 | 1 | 9 | 0,8 | 6 | 0,5 | 8 | 11 | 1,0 | 1 | 0 |
+| L. Gourna-Douath | M | 11 | 676 | 1 | 1 | 2 | 0,2 | 1 | 0,1 | 12 | 11 | 1,0 | 5 | 0 |
+| L. Herrington | D | 12 | 635 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 5 | 2 | 0,2 | 2 | 0 |
 | M. Cho | F | 12 | 412 | 1 | 0 | 11 | 0,9 | 4 | 0,3 | 4 | 5 | 0,4 | 0 | 0 |
 | T. Iroegbunam | M | 8 | 404 | 1 | 0 | 5 | 0,6 | 1 | 0,1 | 9 | 9 | 1,1 | 1 | 0 |
-| B. Norton-Cuffy | D | 10 | 350 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 7 | 4 | 0,4 | 3 | 0 |
-| J. Hjertø-Dahl | M | 5 | 205 | 0 | 0 | 3 | 0,6 | 1 | 0,2 | 1 | 2 | 0,4 | 0 | 0 |
+| B. Norton-Cuffy | D | 11 | 371 | 0 | 0 | 2 | 0,2 | 1 | 0,1 | 7 | 4 | 0,4 | 3 | 0 |
+| J. Hjertø-Dahl | M | 6 | 217 | 0 | 0 | 3 | 0,5 | 1 | 0,2 | 1 | 3 | 0,5 | 0 | 0 |
 | D. Phillips | G | 2 | 180 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 0 | 0,0 | 0 | 0 |
 | J. Gelhardt | F | 7 | 166 | 1 | 0 | 8 | 1,1 | 4 | 0,6 | 4 | 1 | 0,1 | 0 | 0 |

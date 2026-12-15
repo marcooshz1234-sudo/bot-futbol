@@ -1,7 +1,7 @@
 # Rio Ave – Benfica
 **Primeira Liga** · Regular Season - 15 · 20/12/2026 17:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
 
 ## Cuotas Bet365
 _Actualizadas: 14/12 21:48_
@@ -59,53 +59,53 @@ _Actualizadas: 14/12 21:48_
 ## Estadísticas de equipo
 | | Rio Ave (total) | Rio Ave en casa | Benfica (total) | Benfica fuera |
 |---|---|---|---|---|
-| Partidos analizados | 16 | 7 | 26 | 14 |
-| Forma (últimos 5) | VEEDD | EDDVE | VVVDV | VDVVV |
-| Balance | 4V 3E 9D | 1V 2E 4D | 21V 2E 3D | 10V 1E 3D |
+| Partidos analizados | 16 | 7 | 27 | 14 |
+| Forma (últimos 5) | VEEDD | EDDVE | VVVVD | VDVVV |
+| Balance | 4V 3E 9D | 1V 2E 4D | 22V 2E 3D | 10V 1E 3D |
 | Goles a favor / partido | 0,88 | 1,14 | 3,04 | 2,71 |
-| Goles en contra / partido | 1,75 | 2,57 | 0,96 | 1,14 |
+| Goles en contra / partido | 1,75 | 2,57 | 1,00 | 1,14 |
 | Goles a favor 1ª parte | 0,44 | 0,57 | 1,19 | 0,86 |
 | Goles a favor 2ª parte | 0,44 | 0,57 | 1,85 | 1,86 |
-| Goles en contra 1ª parte | 0,69 | 1,14 | 0,35 | 0,50 |
-| Goles en contra 2ª parte | 1,06 | 1,43 | 0,62 | 0,64 |
+| Goles en contra 1ª parte | 0,69 | 1,14 | 0,33 | 0,50 |
+| Goles en contra 2ª parte | 1,06 | 1,43 | 0,67 | 0,64 |
 | Más de 1,5 goles | 62% | 86% | 96% | 100% |
 | Más de 2,5 goles | 50% | 71% | 85% | 86% |
-| Más de 3,5 goles | 38% | 71% | 69% | 64% |
-| Ambos marcan | 31% | 43% | 62% | 57% |
-| Portería a cero | 19% | 0% | 35% | 36% |
+| Más de 3,5 goles | 38% | 71% | 70% | 64% |
+| Ambos marcan | 31% | 43% | 63% | 57% |
+| Portería a cero | 19% | 0% | 33% | 36% |
 | Se queda sin marcar | 56% | 57% | 4% | 7% |
-| xG a favor | 0,74 | 0,82 | 2,32 | 1,67 |
-| xG en contra | 1,69 | 1,77 | 0,84 | 0,93 |
-| Tiros / partido | 7,9 | 8,7 | 20,0 | 16,7 |
-| Tiros a puerta / partido | 3,3 | 3,4 | 7,3 | 5,9 |
-| Tiros recibidos | 15,1 | 14,1 | 8,9 | 10,4 |
+| xG a favor | 0,74 | 0,82 | 2,42 | 1,67 |
+| xG en contra | 1,69 | 1,77 | 0,82 | 0,93 |
+| Tiros / partido | 7,9 | 8,7 | 20,3 | 16,7 |
+| Tiros a puerta / partido | 3,3 | 3,4 | 7,4 | 5,9 |
+| Tiros recibidos | 15,1 | 14,1 | 9,0 | 10,4 |
 | Tiros a puerta recibidos | 5,0 | 5,0 | 3,4 | 3,9 |
 | Posesión media % | 49 | 50 | 62 | 61 |
 | Córners a favor | 3,3 | 3,4 | 7,0 | 5,6 |
-| Córners en contra | 5,9 | 5,1 | 2,8 | 3,1 |
-| Córners a favor 1ª parte | 1,6 | 1,4 | 3,9 | 2,8 |
-| Córners a favor 2ª parte | 1,6 | 2,0 | 3,1 | 2,8 |
-| Córners totales del partido | 9,2 | 8,6 | 9,8 | 8,6 |
-| Córners totales 1ª parte | 4,3 | 3,7 | 4,9 | 4,0 |
-| Córners totales 2ª parte | 4,9 | 4,9 | 4,9 | 4,6 |
-| Más de 8,5 córners | 64% | 43% | 65% | 50% |
-| Más de 9,5 córners | 43% | 29% | 54% | 43% |
-| Más de 10,5 córners | 36% | 29% | 50% | 36% |
+| Córners en contra | 5,9 | 5,1 | 2,9 | 3,1 |
+| Córners a favor 1ª parte | 1,6 | 1,4 | 3,8 | 2,8 |
+| Córners a favor 2ª parte | 1,6 | 2,0 | 3,3 | 2,8 |
+| Córners totales del partido | 9,2 | 8,6 | 9,9 | 8,6 |
+| Córners totales 1ª parte | 4,3 | 3,7 | 4,8 | 4,0 |
+| Córners totales 2ª parte | 4,9 | 4,9 | 5,1 | 4,6 |
+| Más de 8,5 córners | 64% | 43% | 67% | 50% |
+| Más de 9,5 córners | 43% | 29% | 56% | 43% |
+| Más de 10,5 córners | 36% | 29% | 52% | 36% |
 | Faltas cometidas | 11,9 | 12,1 | 11,3 | 11,4 |
-| Faltas recibidas | 14,0 | 15,3 | 13,8 | 14,4 |
-| Amarillas propias | 1,9 | 1,7 | 1,8 | 2,2 |
+| Faltas recibidas | 14,0 | 15,3 | 13,7 | 14,4 |
+| Amarillas propias | 1,9 | 1,7 | 1,9 | 2,2 |
 | Amarillas del rival | 1,6 | 1,0 | 2,4 | 2,6 |
-| Rojas / partido | 0,29 | 0,29 | 0,08 | 0,14 |
+| Rojas / partido | 0,29 | 0,29 | 0,07 | 0,14 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Rio Ave | Recibe Rio Ave | Tarjetas Rio Ave | Goles Benfica | Recibe Benfica | Tarjetas Benfica |
 |---|---|---|---|---|---|---|
 | 1-15' | 1 | 5 | 1 | 14 | 1 | 4 |
-| 16-30' | 2 | 3 | 1 | 9 | 1 | 5 |
-| 31-45' | 4 | 3 | 7 | 8 | 7 | 10 |
-| 46-60' | 2 | 6 | 9 | 18 | 7 | 9 |
-| 61-75' | 2 | 3 | 4 | 14 | 5 | 10 |
-| 76-90' | 3 | 8 | 17 | 16 | 4 | 16 |
+| 16-30' | 2 | 3 | 1 | 10 | 1 | 6 |
+| 31-45' | 4 | 3 | 7 | 8 | 7 | 11 |
+| 46-60' | 2 | 6 | 9 | 19 | 8 | 9 |
+| 61-75' | 2 | 3 | 4 | 14 | 6 | 10 |
+| 76-90' | 3 | 8 | 17 | 17 | 4 | 16 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -157,33 +157,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Benfica
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | Primeira Liga | Benfica 3-2 SC Braga | casa | 8-4 | 27 (10) - 12 (5) | 2-4 |
 | 2026-12-10 | Europa League | Benfica 6-1 OFI | casa | 3-1 | 25 (14) - 4 (2) | 1-1 |
 | 2026-12-05 | Primeira Liga | Nacional 0-4 Benfica | fuera | 4-2 | 16 (8) - 9 (3) | 3-4 |
 | 2026-11-30 | Primeira Liga | Benfica 4-0 Famalicao | casa | 9-3 | 24 (8) - 6 (1) | 0-2 |
 | 2026-11-26 | Europa League | Plzen 4-0 Benfica | fuera | 10-4 | 16 (2) - 15 (11) | 1-1 |
 | 2026-11-22 | Taça de Portugal | Torreense 1-3 Benfica | fuera | 6-1 | 24 (8) - 11 (3) | 2-6 |
-| 2026-11-08 | Primeira Liga | Estrela 2-3 Benfica | fuera | 10-1 | 15 (5) - 7 (2) | 0-2 |
 
 ## Jugadores de Benfica
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Tomás Araújo | D | 19 | 1625 | 0 | 2 | 10 | 0,5 | 2 | 0,1 | 18 | 3 | 0,2 | 6 | 0 |
-| G. Prestianni | M | 19 | 1399 | 11 | 7 | 56 | 2,9 | 24 | 1,3 | 5 | 40 | 2,1 | 2 | 0 |
-| S. Dahl | D | 17 | 1376 | 1 | 1 | 4 | 0,2 | 2 | 0,1 | 14 | 8 | 0,5 | 2 | 0 |
-| V. Pavlidis | F | 19 | 1347 | 19 | 4 | 51 | 2,7 | 28 | 1,5 | 17 | 18 | 0,9 | 2 | 0 |
-| João Palhinha | M | 18 | 1293 | 0 | 1 | 26 | 1,4 | 4 | 0,2 | 28 | 27 | 1,5 | 5 | 0 |
-| A. Bah | D | 15 | 1176 | 3 | 1 | 19 | 1,3 | 9 | 0,6 | 14 | 24 | 1,6 | 3 | 0 |
-| C. Lenglet | D | 14 | 1160 | 1 | 1 | 8 | 0,6 | 2 | 0,1 | 16 | 8 | 0,6 | 4 | 1 |
-| H. Sudakov | M | 18 | 1023 | 2 | 1 | 14 | 0,8 | 6 | 0,3 | 14 | 16 | 0,9 | 3 | 0 |
-| A. Schjelderup | M | 20 | 1011 | 2 | 6 | 23 | 1,1 | 10 | 0,5 | 9 | 21 | 1,1 | 1 | 0 |
+| G. Prestianni | M | 20 | 1496 | 11 | 7 | 62 | 3,1 | 26 | 1,3 | 6 | 41 | 2,0 | 3 | 0 |
+| S. Dahl | D | 18 | 1466 | 1 | 1 | 5 | 0,3 | 2 | 0,1 | 16 | 10 | 0,6 | 3 | 0 |
+| V. Pavlidis | F | 20 | 1437 | 19 | 4 | 55 | 2,8 | 30 | 1,5 | 19 | 20 | 1,0 | 2 | 0 |
+| João Palhinha | M | 19 | 1383 | 1 | 1 | 29 | 1,5 | 7 | 0,4 | 29 | 28 | 1,5 | 5 | 0 |
+| A. Bah | D | 16 | 1266 | 3 | 2 | 19 | 1,2 | 9 | 0,6 | 15 | 24 | 1,5 | 3 | 0 |
+| C. Lenglet | D | 15 | 1250 | 1 | 2 | 10 | 0,7 | 2 | 0,1 | 16 | 8 | 0,5 | 4 | 1 |
+| A. Schjelderup | M | 21 | 1084 | 3 | 6 | 24 | 1,1 | 11 | 0,5 | 9 | 22 | 1,0 | 1 | 0 |
+| H. Sudakov | M | 19 | 1037 | 2 | 1 | 14 | 0,7 | 6 | 0,3 | 14 | 17 | 0,9 | 3 | 0 |
 | Samuel Soares | G | 11 | 990 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| Rafa | M | 17 | 953 | 3 | 0 | 17 | 1,0 | 8 | 0,5 | 9 | 23 | 1,4 | 0 | 0 |
-| A. Trubin | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| A. Circati | D | 13 | 798 | 0 | 0 | 6 | 0,5 | 0 | 0,0 | 8 | 4 | 0,3 | 1 | 0 |
-| F. Aursnes | M | 13 | 765 | 3 | 1 | 8 | 0,6 | 4 | 0,3 | 12 | 4 | 0,3 | 1 | 0 |
-| C. Echeverri | M | 12 | 607 | 2 | 4 | 24 | 2,0 | 10 | 0,8 | 8 | 16 | 1,3 | 0 | 0 |
+| Rafa | M | 18 | 970 | 3 | 0 | 18 | 1,0 | 8 | 0,4 | 9 | 23 | 1,3 | 0 | 0 |
+| A. Trubin | G | 10 | 900 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| A. Circati | D | 14 | 888 | 0 | 0 | 7 | 0,5 | 1 | 0,1 | 9 | 4 | 0,3 | 1 | 0 |
+| F. Aursnes | M | 14 | 841 | 3 | 1 | 8 | 0,6 | 4 | 0,3 | 12 | 4 | 0,3 | 1 | 0 |
+| C. Echeverri | M | 13 | 680 | 3 | 4 | 26 | 2,0 | 11 | 0,8 | 9 | 19 | 1,5 | 0 | 0 |
 | L. Barreiro | M | 9 | 567 | 2 | 1 | 10 | 1,1 | 5 | 0,6 | 15 | 13 | 1,4 | 2 | 0 |
-| D. Lukebakio | F | 17 | 528 | 2 | 1 | 17 | 1,0 | 11 | 0,6 | 11 | 10 | 0,6 | 0 | 0 |
+| D. Lukebakio | F | 18 | 545 | 2 | 1 | 17 | 0,9 | 11 | 0,6 | 11 | 11 | 0,6 | 0 | 0 |
 | Daniel Banjaqui | D | 7 | 507 | 0 | 0 | 6 | 0,9 | 2 | 0,3 | 6 | 5 | 0,7 | 2 | 0 |
 | J. Durán | F | 16 | 439 | 4 | 0 | 22 | 1,4 | 7 | 0,4 | 8 | 13 | 0,8 | 3 | 1 |
 | S. El Karouani | D | 8 | 423 | 0 | 1 | 5 | 0,6 | 2 | 0,2 | 8 | 7 | 0,9 | 2 | 0 |

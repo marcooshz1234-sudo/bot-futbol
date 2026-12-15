@@ -1,7 +1,7 @@
 # Valencia – Espanyol
 **LaLiga** · Regular Season - 17 · 19/12/2026 16:15 (hora España) · Estadio de Mestalla
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
 
 ## Cuotas Bet365
 _Actualizadas: 14/12 21:47_
@@ -56,53 +56,53 @@ _Actualizadas: 14/12 21:47_
 ## Estadísticas de equipo
 | | Valencia (total) | Valencia en casa | Espanyol (total) | Espanyol fuera |
 |---|---|---|---|---|
-| Partidos analizados | 18 | 8 | 16 | 9 |
-| Forma (últimos 5) | EVVEV | EDDED | EEVEV | EVVDD |
-| Balance | 6V 5E 7D | 0V 3E 5D | 4V 5E 7D | 3V 2E 4D |
-| Goles a favor / partido | 1,28 | 0,50 | 1,19 | 1,44 |
-| Goles en contra / partido | 1,28 | 1,88 | 1,25 | 1,44 |
-| Goles a favor 1ª parte | 0,56 | 0,12 | 0,56 | 0,67 |
-| Goles a favor 2ª parte | 0,72 | 0,38 | 0,62 | 0,78 |
-| Goles en contra 1ª parte | 0,56 | 0,62 | 0,56 | 0,67 |
-| Goles en contra 2ª parte | 0,72 | 1,25 | 0,69 | 0,78 |
-| Más de 1,5 goles | 61% | 62% | 69% | 78% |
-| Más de 2,5 goles | 50% | 50% | 50% | 56% |
-| Más de 3,5 goles | 33% | 25% | 19% | 22% |
-| Ambos marcan | 33% | 38% | 56% | 67% |
-| Portería a cero | 44% | 25% | 38% | 33% |
-| Se queda sin marcar | 33% | 62% | 19% | 0% |
-| xG a favor | 1,03 | 0,93 | 1,01 | 0,95 |
+| Partidos analizados | 18 | 8 | 17 | 9 |
+| Forma (últimos 5) | EVVEV | EDDED | EEEVE | EVVDD |
+| Balance | 6V 5E 7D | 0V 3E 5D | 4V 6E 7D | 3V 2E 4D |
+| Goles a favor / partido | 1,28 | 0,50 | 1,18 | 1,44 |
+| Goles en contra / partido | 1,28 | 1,88 | 1,24 | 1,44 |
+| Goles a favor 1ª parte | 0,56 | 0,12 | 0,59 | 0,67 |
+| Goles a favor 2ª parte | 0,72 | 0,38 | 0,59 | 0,78 |
+| Goles en contra 1ª parte | 0,56 | 0,62 | 0,53 | 0,67 |
+| Goles en contra 2ª parte | 0,72 | 1,25 | 0,71 | 0,78 |
+| Más de 1,5 goles | 61% | 62% | 71% | 78% |
+| Más de 2,5 goles | 50% | 50% | 47% | 56% |
+| Más de 3,5 goles | 33% | 25% | 18% | 22% |
+| Ambos marcan | 33% | 38% | 59% | 67% |
+| Portería a cero | 44% | 25% | 35% | 33% |
+| Se queda sin marcar | 33% | 62% | 18% | 0% |
+| xG a favor | 1,03 | 0,93 | 1,11 | 0,95 |
 | xG en contra | 1,39 | 1,69 | 1,33 | 1,58 |
-| Tiros / partido | 9,2 | 11,4 | 11,9 | 10,9 |
-| Tiros a puerta / partido | 2,7 | 3,1 | 3,6 | 3,6 |
-| Tiros recibidos | 15,9 | 16,0 | 14,0 | 16,6 |
-| Tiros a puerta recibidos | 4,9 | 5,4 | 5,2 | 6,2 |
+| Tiros / partido | 9,2 | 11,4 | 12,4 | 10,9 |
+| Tiros a puerta / partido | 2,7 | 3,1 | 3,7 | 3,6 |
+| Tiros recibidos | 15,9 | 16,0 | 13,9 | 16,6 |
+| Tiros a puerta recibidos | 4,9 | 5,4 | 5,1 | 6,2 |
 | Posesión media % | 44 | 41 | 50 | 46 |
-| Córners a favor | 3,7 | 4,1 | 3,9 | 4,7 |
-| Córners en contra | 5,2 | 4,8 | 6,1 | 6,9 |
-| Córners a favor 1ª parte | 1,6 | 1,2 | 1,6 | 2,3 |
-| Córners a favor 2ª parte | 2,1 | 2,9 | 2,2 | 2,1 |
-| Córners totales del partido | 8,9 | 8,9 | 10,0 | 11,6 |
-| Córners totales 1ª parte | 4,2 | 4,0 | 4,4 | 5,6 |
-| Córners totales 2ª parte | 4,6 | 4,9 | 5,2 | 5,4 |
-| Más de 8,5 córners | 53% | 50% | 56% | 78% |
-| Más de 9,5 córners | 47% | 50% | 56% | 78% |
-| Más de 10,5 córners | 29% | 38% | 38% | 44% |
-| Faltas cometidas | 13,5 | 14,0 | 15,8 | 16,3 |
-| Faltas recibidas | 11,2 | 11,2 | 12,4 | 13,8 |
-| Amarillas propias | 2,1 | 2,5 | 2,9 | 3,0 |
-| Amarillas del rival | 2,3 | 2,6 | 2,9 | 3,1 |
+| Córners a favor | 3,7 | 4,1 | 4,3 | 4,7 |
+| Córners en contra | 5,2 | 4,8 | 6,2 | 6,9 |
+| Córners a favor 1ª parte | 1,6 | 1,2 | 1,8 | 2,3 |
+| Córners a favor 2ª parte | 2,1 | 2,9 | 2,4 | 2,1 |
+| Córners totales del partido | 8,9 | 8,9 | 10,5 | 11,6 |
+| Córners totales 1ª parte | 4,2 | 4,0 | 4,8 | 5,6 |
+| Córners totales 2ª parte | 4,6 | 4,9 | 5,4 | 5,4 |
+| Más de 8,5 córners | 53% | 50% | 59% | 78% |
+| Más de 9,5 córners | 47% | 50% | 59% | 78% |
+| Más de 10,5 córners | 29% | 38% | 41% | 44% |
+| Faltas cometidas | 13,5 | 14,0 | 15,9 | 16,3 |
+| Faltas recibidas | 11,2 | 11,2 | 12,5 | 13,8 |
+| Amarillas propias | 2,1 | 2,5 | 2,8 | 3,0 |
+| Amarillas del rival | 2,3 | 2,6 | 2,8 | 3,1 |
 | Rojas / partido | 0,18 | 0,25 | 0,12 | 0,22 |
 
 ## Goles y tarjetas por tramos de minutos
 | Tramo | Goles Valencia | Recibe Valencia | Tarjetas Valencia | Goles Espanyol | Recibe Espanyol | Tarjetas Espanyol |
 |---|---|---|---|---|---|---|
 | 1-15' | 3 | 2 | 4 | 4 | 4 | 3 |
-| 16-30' | 4 | 5 | 5 | 2 | 4 | 6 |
+| 16-30' | 4 | 5 | 5 | 3 | 4 | 6 |
 | 31-45' | 3 | 3 | 8 | 3 | 1 | 8 |
-| 46-60' | 3 | 3 | 6 | 2 | 0 | 3 |
+| 46-60' | 3 | 3 | 6 | 2 | 0 | 4 |
 | 61-75' | 7 | 3 | 7 | 3 | 2 | 7 |
-| 76-90' | 3 | 7 | 14 | 5 | 9 | 23 |
+| 76-90' | 3 | 7 | 14 | 5 | 10 | 23 |
 
 _Totales de la temporada (el tramo 76-90 incluye el descuento)._
 
@@ -154,33 +154,33 @@ _Sin bajas comunicadas por ahora._
 ## Últimos partidos de Espanyol
 | Fecha | Comp. | Partido | Res. | Córners | Tiros (a puerta) | Amarillas |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | LaLiga | Espanyol 1-1 Celta Vigo | casa | 11-7 | 21 (6) - 13 (4) | 1-2 |
 | 2026-12-04 | LaLiga | Alaves 2-2 Espanyol | fuera | 7-9 | 15 (4) - 19 (5) | 2-4 |
 | 2026-11-30 | LaLiga | Espanyol 0-0 Getafe | casa | 4-3 | 12 (3) - 11 (3) | 2-3 |
 | 2026-11-20 | LaLiga | Athletic Club 0-1 Espanyol | fuera | 2-9 | 6 (3) - 17 (6) | 1-3 |
 | 2026-11-07 | LaLiga | Espanyol 0-0 Deportivo La Coruna | casa | 9-5 | 11 (4) - 5 (1) | 4-4 |
 | 2026-10-30 | LaLiga | Villarreal 0-1 Espanyol | fuera | 3-7 | 5 (3) - 14 (4) | 3-3 |
-| 2026-10-27 | Copa del Rey | Sestao River 4-3 Espanyol | fuera | 12-7 | 16 (6) - 17 (9) | 4-2 |
 
 ## Jugadores de Espanyol
 | Jugador | Pos | PJ | Min | Goles | Asist | Tiros | Tiros/PJ | A puerta | A puerta/PJ | Faltas com. | Faltas rec. | Faltas rec./PJ | Amarillas | Rojas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Roberto Fernández | F | 16 | 1385 | 9 | 0 | 35 | 2,2 | 17 | 1,1 | 29 | 18 | 1,1 | 1 | 0 |
+| Roberto Fernández | F | 17 | 1475 | 9 | 1 | 37 | 2,2 | 18 | 1,1 | 29 | 22 | 1,3 | 1 | 0 |
 | O. El Hilali | D | 15 | 1365 | 0 | 1 | 0 | 0,0 | 0 | 0,0 | 28 | 12 | 0,8 | 3 | 2 |
-| Edu Expósito | M | 15 | 1122 | 1 | 0 | 14 | 0,9 | 3 | 0,2 | 10 | 14 | 0,9 | 4 | 0 |
-| L. Cabrera | D | 12 | 1110 | 1 | 0 | 11 | 0,9 | 4 | 0,3 | 16 | 5 | 0,4 | 3 | 0 |
-| Javier Hernandez | M | 16 | 1089 | 0 | 7 | 16 | 1,0 | 4 | 0,2 | 32 | 23 | 1,4 | 4 | 0 |
-| Roger Hinojo | M | 13 | 960 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 17 | 7 | 0,5 | 5 | 0 |
-| C. Riedel | D | 11 | 855 | 1 | 0 | 5 | 0,5 | 3 | 0,3 | 16 | 8 | 0,7 | 5 | 0 |
-| T. Dolan | M | 13 | 802 | 1 | 1 | 6 | 0,5 | 1 | 0,1 | 16 | 10 | 0,8 | 1 | 0 |
+| Edu Expósito | M | 16 | 1212 | 1 | 0 | 14 | 0,9 | 3 | 0,2 | 12 | 18 | 1,1 | 4 | 0 |
+| Javier Hernandez | M | 17 | 1172 | 1 | 7 | 18 | 1,1 | 5 | 0,3 | 35 | 24 | 1,4 | 5 | 0 |
+| L. Cabrera | D | 13 | 1117 | 1 | 0 | 11 | 0,8 | 4 | 0,3 | 16 | 6 | 0,5 | 3 | 0 |
+| Roger Hinojo | M | 14 | 1049 | 0 | 0 | 2 | 0,1 | 1 | 0,1 | 17 | 7 | 0,5 | 5 | 0 |
+| C. Riedel | D | 12 | 945 | 1 | 0 | 7 | 0,6 | 4 | 0,3 | 21 | 8 | 0,7 | 5 | 0 |
+| Ángel Fortuño | G | 9 | 810 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| T. Dolan | F | 14 | 809 | 1 | 1 | 6 | 0,4 | 1 | 0,1 | 17 | 10 | 0,7 | 1 | 0 |
+| Pol Lozano | M | 13 | 764 | 0 | 0 | 5 | 0,4 | 2 | 0,2 | 15 | 6 | 0,5 | 2 | 0 |
 | Marko Dmitrović | G | 8 | 750 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
-| Pol Lozano | M | 12 | 744 | 0 | 0 | 5 | 0,4 | 2 | 0,2 | 14 | 6 | 0,5 | 2 | 0 |
-| Ángel Fortuño | G | 8 | 720 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 0 | 1 | 0,1 | 0 | 0 |
+| Q. Hartman | D | 11 | 696 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 11 | 1 | 0,1 | 1 | 0 |
+| Bryan Zaragoza | M | 12 | 670 | 1 | 2 | 14 | 1,2 | 6 | 0,5 | 4 | 18 | 1,5 | 2 | 0 |
 | Álex Calatrava | M | 12 | 615 | 1 | 0 | 15 | 1,2 | 5 | 0,4 | 11 | 9 | 0,8 | 3 | 0 |
-| Q. Hartman | D | 10 | 606 | 0 | 0 | 1 | 0,1 | 0 | 0,0 | 7 | 0 | 0,0 | 1 | 0 |
-| Bryan Zaragoza | D | 11 | 587 | 1 | 2 | 10 | 0,9 | 5 | 0,5 | 4 | 18 | 1,6 | 2 | 0 |
+| V. Drkušić | D | 9 | 547 | 0 | 0 | 1 | 0,1 | 1 | 0,1 | 4 | 4 | 0,4 | 0 | 0 |
 | Urko González | M | 10 | 544 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 9 | 6 | 0,6 | 3 | 0 |
-| V. Drkušić | D | 8 | 457 | 0 | 0 | 0 | 0,0 | 0 | 0,0 | 4 | 4 | 0,5 | 0 | 0 |
+| Alejandro Santiago Vargas |  | 7 | 477 | 0 | 0 | 6 | 0,9 | 3 | 0,4 | 7 | 7 | 1,0 | 2 | 0 |
+| Marcos Fernández | F | 14 | 466 | 2 | 1 | 14 | 1,0 | 5 | 0,4 | 10 | 8 | 0,6 | 2 | 0 |
 | Unai Núñez | D | 8 | 455 | 0 | 0 | 2 | 0,2 | 0 | 0,0 | 3 | 4 | 0,5 | 1 | 0 |
-| Alejandro Santiago Vargas |  | 6 | 407 | 0 | 0 | 6 | 1,0 | 3 | 0,5 | 7 | 7 | 1,2 | 2 | 0 |
-| Marcos Fernández | F | 13 | 396 | 2 | 1 | 14 | 1,1 | 5 | 0,4 | 8 | 6 | 0,5 | 2 | 0 |
 | Rafel Bauzà | M | 9 | 370 | 0 | 1 | 5 | 0,6 | 0 | 0,0 | 9 | 15 | 1,7 | 2 | 0 |

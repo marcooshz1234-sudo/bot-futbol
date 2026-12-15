@@ -1,47 +1,58 @@
 # Universitatea Craiova – FC Copenhagen
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Stadionul Ion Oblemenco
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 21:46_
+_Actualizadas: 15/12 04:36_
 
-- **1X2:** 1 **2.45**  ·  X **3.40**  ·  2 **2.70**
+- **1X2:** 1 **2.40**  ·  X **3.40**  ·  2 **2.62**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.30**  ·  X2 **1.53**
 - **Ambos marcan:** Sí **1.80**  ·  No **1.91**
 - **Goles más/menos:**
-    - 0,5: más **1.06** · menos **9.50**
-    - 1,5: más **1.33** · menos **3.25**
-    - 2,5: más **2.05** · menos **1.75**
-    - 3,5: más **3.50** · menos **1.28**
+    - 0,5: más **1.05** · menos **11.00**
+    - 1,5: más **1.30** · menos **3.40**
+    - 2,5: más **1.95** · menos **1.85**
+    - 3,5: más **3.40** · menos **1.30**
     - 4,5: más **7.00** · menos **1.10**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.40** · menos **2.75**
-    - 1,5: más **3.00** · menos **1.36**
+    - 1,5: más **2.75** · menos **1.40**
     - 2,5: más **8.00** · menos **1.08**
 - **Goles del local:**
     - 0,5: más **1.28** · menos **3.50**
-    - 1,5: más **2.25** · menos **1.57**
+    - 1,5: más **2.38** · menos **1.53**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del visitante:**
-    - 0,5: más **1.36** · menos **3.00**
-    - 1,5: más **2.75** · menos **1.40**
-    - 2,5: más **7.00** · menos **1.10**
-- **1X2 descanso:** 1 **3.20**  ·  X **2.10**  ·  2 **3.40**
+    - 0,5: más **1.33** · menos **3.25**
+    - 1,5: más **2.50** · menos **1.50**
+    - 2,5: más **6.50** · menos **1.11**
+- **Córners más/menos:**
+    - 8,5: más **1.67** · menos **2.10**
+    - 9: más **1.92** · menos **1.88**
+- **Córners 1X2:** 1 **1.80**  ·  X **7.50**  ·  2 **2.38**
+- **1X2 descanso:** 1 **3.10**  ·  X **2.20**  ·  2 **3.40**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.25** · menos **3.75**
     - 1,5: más **2.20** · menos **1.62**
     - 2,5: más **5.00** · menos **1.17**
     - 3,5: más **13.00** · menos **1.04**
-- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
-- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
-- **To Win Either Half:** 1 **1.80**  ·  2 **1.91**
-- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **4.33**
+- **Both Teams Score - First Half:** Sí **4.50**  ·  No **1.18**
+- **Both Teams To Score - Second Half:** Sí **3.40**  ·  No **1.30**
+- **To Win Either Half:** 1 **1.80**  ·  2 **1.83**
+- **To Score In Both Halves By Teams:** 1 **3.75**  ·  2 **4.00**
 - **Win Both Halves:** 1 **9.00**  ·  2 **10.00**
-- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **5.50**  ·  Home/No **4.00**  ·  Draw/No **9.50**  ·  Away/No **4.50**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.30**  ·  o/no 2.5 **11.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.25**
-- **Away Player Shots On Target Total:** Alex Kral **29.00**  ·  Mads Madsen **26.00**  ·  Mohamed Elyounoussi **13.00**  ·  Andreas Cornelius **9.50**  ·  Magnus Mattsson **21.00**  ·  Thomas Delaney **51.00**  ·  Rodrigo Huescas **51.00**  ·  Marcos Lopez **51.00**  ·  William Clem **26.00**  ·  Viktor Dadason **8.00**  ·  Maher Carrizo **21.00**  ·  Junnosuke Suzuki **21.00**  ·  Adrian Rus **21.00**  ·  Baptiste Roux **21.00**  ·  Birger Meling **51.00**  ·  Robert Silva **41.00**  ·  Gabriel Pereira dos Santos **19.00**
-- **Anytime Goal Scorer:** Alex Kral **8.50**  ·  Mads Madsen **6.00**  ·  Felix Beijmo **13.00**  ·  Mohamed Elyounoussi **3.10**  ·  Andreas Cornelius **3.25**  ·  Magnus Mattsson **4.50**  ·  Thomas Delaney **9.00**  ·  Rodrigo Huescas **10.00**  ·  Marcos Lopez **12.00**  ·  William Clem **8.50**  ·  Thapelo Maseko **6.00**  ·  David Matei **8.50**  ·  Tudor Baluta **9.00**  ·  Oleksandr Romanchuk **12.00**  ·  Nicusor Bancu **12.00**  ·  Ronaldo Webster **13.00**  ·  Steven Nsimba **3.10**  ·  Monday Etim **3.60**  ·  Alexandru Cicaldau **6.00**  ·  Heriberto Tavares **4.50**  ·  Viktor Dadason **4.33**  ·  Maher Carrizo **4.50**  ·  Junnosuke Suzuki **12.00**  ·  Asger Sorensen **12.00**  ·  Adrian Rus **13.00**  ·  Assad Al Hamlawi **3.10**  ·  Akos Markgraf **17.00**  ·  Alexandru Cretu **10.00**  ·  Geovanni Vianney **4.50**  ·  Baptiste Roux **12.00**  ·  Khung-hyun Lee **12.00**  ·  Henrik Haraldsen **17.00**  ·  Marvin Nasnas **5.50**  ·  Gunner Olsen **4.33**  ·  Joao Lameira **8.50**  ·  Samuel Teles **8.50**  ·  Carlos Mora **5.50**  ·  Stefan Baiaram **3.10**  ·  Vladimir Screciu **9.00**  ·  Luca Basceanu **4.50**  ·  Nikola Stevanovic **12.00**  ·  Birger Meling **12.00**  ·  Simon Elisor **3.10**  ·  Hunor Nemeth **9.00**  ·  Kenay Myrie **9.00**  ·  Robert Silva **5.50**  ·  Gabriel Pereira dos Santos **13.00**
+- **Results/Both Teams Score:** Home/Yes **5.00**  ·  Draw/Yes **4.50**  ·  Away/Yes **5.50**  ·  Home/No **4.33**  ·  Draw/No **10.00**  ·  Away/No **4.50**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.25**  ·  o/no 2.5 **10.00**  ·  u/yes 2.5 **6.50**  ·  u/no 2.5 **2.30**
+- **Home Corners Over/Under:**
+    - 4,5: más **1.80** · menos **1.91**
+- **Away Corners Over/Under:**
+    - 3,5: más **1.62** · menos **2.20**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.82**  ·  Menos de 4 **1.98**
+- **Away Player Shots On Target Total:** Alex Kral **29.00**  ·  Mads Madsen **26.00**  ·  Mohamed Elyounoussi **13.00**  ·  Andreas Cornelius **9.50**  ·  Magnus Mattsson **21.00**  ·  Thomas Delaney **51.00**  ·  Rodrigo Huescas **41.00**  ·  Marcos Lopez **51.00**  ·  William Clem **26.00**  ·  Viktor Dadason **8.00**  ·  Maher Carrizo **21.00**  ·  Junnosuke Suzuki **21.00**  ·  Adrian Rus **21.00**  ·  Baptiste Roux **21.00**  ·  Birger Meling **51.00**  ·  Robert Silva **41.00**  ·  Gabriel Pereira dos Santos **19.00**
+- **Home Player Shots:** Alexandru Cicaldau - 1 **1.33**  ·  David Matei - 1 **1.57**  ·  Tudor Baluta - 1 **1.50**  ·  Vladimir Screciu - 1 **1.50**  ·  Nicusor Bancu - 1 **1.67**  ·  Alexandru Cicaldau - 2 **2.38**  ·  David Matei - 2 **3.50**  ·  Tudor Baluta - 2 **3.25**  ·  Vladimir Screciu - 2 **3.25**  ·  Nicusor Bancu - 2 **3.75**  ·  Alexandru Cicaldau - 3 **5.00**  ·  David Matei - 3 **10.00**  ·  Tudor Baluta - 3 **8.00**  ·  Vladimir Screciu - 3 **8.00**  ·  Nicusor Bancu - 3 **11.00**  ·  Alexandru Cicaldau - 4 **13.00**  ·  David Matei - 4 **21.00**  ·  Tudor Baluta - 4 **19.00**  ·  Oleksandr Romanchuk - 1 **1.67**  ·  Oleksandr Romanchuk - 2 **3.75**  ·  Oleksandr Romanchuk - 3 **11.00**  ·  Alexandru Cicaldau - 5 **21.00**  ·  Assad Al Hamlawi - 1 **1.02**  ·  Stefan Baiaram - 1 **1.02**  ·  Steven Nsimba - 1 **1.02**  ·  Simon Elisor - 1 **1.05**  ·  Monday Etim - 1 **1.04**  ·  Luca Basceanu - 1 **1.10**  ·  Heriberto Tavares - 1 **1.14**  ·  Carlos Mora - 1 **1.12**  ·  Samuel Teles - 1 **1.44**  ·  Alexandru Cretu - 1 **1.57**  ·  Baptiste Roux - 1 **1.62**  ·  Nikola Stevanovic - 1 **1.67**  ·  Adrian Rus - 1 **2.00**  ·  Ronaldo Webster - 1 **2.25**  ·  Assad Al Hamlawi - 2 **1.17**  ·  Stefan Baiaram - 2 **1.17**  ·  Steven Nsimba - 2 **1.17**  ·  Simon Elisor - 2 **1.28**  ·  Monday Etim - 2 **1.22**  ·  Luca Basceanu - 2 **1.44**  ·  Heriberto Tavares - 2 **1.67**  ·  Carlos Mora - 2 **1.62**  ·  Samuel Teles - 2 **2.75**  ·  Alexandru Cretu - 2 **3.50**  ·  Baptiste Roux - 2 **3.75**  ·  Nikola Stevanovic - 2 **3.75**  ·  Adrian Rus - 2 **6.00**  ·  Ronaldo Webster - 2 **7.00**  ·  Assad Al Hamlawi - 3 **1.50**  ·  Stefan Baiaram - 3 **1.50**  ·  Steven Nsimba - 3 **1.50**  ·  Simon Elisor - 3 **1.80**  ·  Monday Etim - 3 **1.67**  ·  Luca Basceanu - 3 **2.25**  ·  Heriberto Tavares - 3 **3.00**  ·  Carlos Mora - 3 **2.75**  ·  Samuel Teles - 3 **7.00**  ·  Alexandru Cretu - 3 **10.00**  ·  Baptiste Roux - 3 **10.00**  ·  Nikola Stevanovic - 3 **11.00**  ·  Adrian Rus - 3 **19.00**  ·  Ronaldo Webster - 3 **21.00**  ·  Assad Al Hamlawi - 4 **2.20**  ·  Stefan Baiaram - 4 **2.20**  ·  Steven Nsimba - 4 **2.20**  ·  Simon Elisor - 4 **2.75**  ·  Monday Etim - 4 **2.50**  ·  Luca Basceanu - 4 **4.00**  ·  Heriberto Tavares - 4 **6.00**  ·  Carlos Mora - 4 **5.50**  ·  Samuel Teles - 4 **17.00**  ·  Vladimir Screciu - 4 **21.00**  ·  Assad Al Hamlawi - 5 **3.50**  ·  Stefan Baiaram - 5 **3.50**  ·  Steven Nsimba - 5 **3.50**  ·  Simon Elisor - 5 **5.00**  ·  Monday Etim - 5 **4.33**  ·  Luca Basceanu - 5 **9.00**  ·  Heriberto Tavares - 5 **13.00**  ·  Carlos Mora - 5 **11.00**  ·  Assad Al Hamlawi - 6 **6.00**  ·  Stefan Baiaram - 6 **6.00**  ·  Steven Nsimba - 6 **6.00**  ·  Simon Elisor - 6 **10.00**  ·  Monday Etim - 6 **8.00**  ·  Assad Al Hamlawi - 7 **11.00**  ·  Stefan Baiaram - 7 **11.00**  ·  Steven Nsimba - 7 **11.00**  ·  Simon Elisor - 7 **19.00**  ·  Luca Basceanu - 6 **17.00**  ·  Nicusor Bancu - 4 **21.00**  ·  Joao Lameira - 1 **1.57**  ·  Joao Lameira - 2 **3.50**  ·  Joao Lameira - 3 **10.00**  ·  Alexandru Cretu - 4 **21.00**  ·  Joao Lameira - 4 **21.00**  ·  Heriberto Tavares - 6 **21.00**  ·  Monday Etim - 7 **15.00**  ·  Assad Al Hamlawi - 8 **21.00**  ·  Stefan Baiaram - 8 **21.00**  ·  Steven Nsimba - 8 **21.00**  ·  Baptiste Roux - 4 **21.00**  ·  Nikola Stevanovic - 4 **21.00**  ·  Oleksandr Romanchuk - 4 **21.00**  ·  Carlos Mora - 6 **21.00**
+- **Away Player Shots:** Andreas Cornelius - 1 **1.06**  ·  Magnus Mattsson - 1 **1.07**  ·  Viktor Dadason - 1 **1.06**  ·  Robert Silva - 1 **1.12**  ·  Gunner Olsen - 1 **1.11**  ·  Mads Madsen - 1 **1.18**  ·  Geovanni Vianney - 1 **1.14**  ·  Marvin Nasnas - 1 **1.20**  ·  Alex Kral - 1 **1.50**  ·  Gabriel Pereira dos Santos - 1 **1.73**  ·  Felix Beijmo - 1 **1.73**  ·  Hunor Nemeth - 1 **1.67**  ·  Kenay Myrie - 1 **1.67**  ·  Thomas Delaney - 1 **1.67**  ·  Junnosuke Suzuki - 1 **1.67**  ·  Rodrigo Huescas - 1 **1.80**  ·  William Clem - 1 **1.44**  ·  Khung-hyun Lee - 1 **1.83**  ·  Marcos Lopez - 1 **1.83**  ·  Birger Meling - 1 **1.83**  ·  Mohamed Elyounoussi - 2 **1.20**  ·  Andreas Cornelius - 2 **1.33**  ·  Magnus Mattsson - 2 **1.36**  ·  Viktor Dadason - 2 **1.33**  ·  Robert Silva - 2 **1.57**  ·  Gunner Olsen - 2 **1.50**  ·  Mads Madsen - 2 **1.83**  ·  Geovanni Vianney - 2 **1.67**  ·  Marvin Nasnas - 2 **1.83**  ·  Alex Kral - 2 **3.25**  ·  Gabriel Pereira dos Santos - 2 **4.33**  ·  Felix Beijmo - 2 **4.33**  ·  Hunor Nemeth - 2 **4.00**  ·  Kenay Myrie - 2 **4.00**  ·  Thomas Delaney - 2 **4.00**  ·  Junnosuke Suzuki - 2 **4.00**  ·  Rodrigo Huescas - 2 **4.33**  ·  William Clem - 2 **2.75**  ·  Khung-hyun Lee - 2 **5.00**  ·  Marcos Lopez - 2 **5.00**  ·  Birger Meling - 2 **5.00**  ·  Mohamed Elyounoussi - 3 **1.62**  ·  Andreas Cornelius - 3 **1.91**  ·  Magnus Mattsson - 3 **2.10**  ·  Viktor Dadason - 3 **1.91**  ·  Robert Silva - 3 **2.62**  ·  Gunner Olsen - 3 **2.50**  ·  Mads Madsen - 3 **3.40**  ·  Geovanni Vianney - 3 **3.00**  ·  Marvin Nasnas - 3 **3.50**  ·  Alex Kral - 3 **8.00**  ·  Gabriel Pereira dos Santos - 3 **13.00**  ·  Felix Beijmo - 3 **13.00**  ·  Hunor Nemeth - 3 **11.00**  ·  Kenay Myrie - 3 **11.00**  ·  Thomas Delaney - 3 **11.00**  ·  Junnosuke Suzuki - 3 **11.00**  ·  Rodrigo Huescas - 3 **13.00**  ·  William Clem - 3 **7.00**  ·  Khung-hyun Lee - 3 **15.00**  ·  Marcos Lopez - 3 **15.00**  ·  Birger Meling - 3 **15.00**  ·  Mohamed Elyounoussi - 4 **2.50**  ·  Andreas Cornelius - 4 **3.25**  ·  Magnus Mattsson - 4 **3.50**  ·  Viktor Dadason - 4 **3.40**  ·  Robert Silva - 4 **5.00**  ·  Gunner Olsen - 4 **4.50**  ·  Mads Madsen - 4 **7.00**  ·  Geovanni Vianney - 4 **6.00**  ·  Marvin Nasnas - 4 **8.00**  ·  Alex Kral - 4 **21.00**  ·  Kenay Myrie - 4 **21.00**  ·  William Clem - 4 **17.00**  ·  Mohamed Elyounoussi - 5 **4.33**  ·  Andreas Cornelius - 5 **6.00**  ·  Magnus Mattsson - 5 **7.00**  ·  Viktor Dadason - 5 **6.50**  ·  Robert Silva - 5 **11.00**  ·  Gunner Olsen - 5 **10.00**  ·  Mads Madsen - 5 **17.00**  ·  Geovanni Vianney - 5 **13.00**  ·  Marvin Nasnas - 5 **17.00**  ·  Mohamed Elyounoussi - 6 **8.00**  ·  Andreas Cornelius - 6 **11.00**  ·  Magnus Mattsson - 6 **15.00**  ·  Viktor Dadason - 6 **13.00**  ·  Robert Silva - 6 **21.00**  ·  Gunner Olsen - 6 **19.00**  ·  Geovanni Vianney - 6 **21.00**  ·  Mohamed Elyounoussi - 7 **15.00**  ·  Andreas Cornelius - 7 **21.00**  ·  Magnus Mattsson - 7 **21.00**  ·  Viktor Dadason - 7 **21.00**  ·  Mohamed Elyounoussi - 8 **21.00**  ·  Mohamed Elyounoussi - 1 **1.04**  ·  Maher Carrizo - 2 **1.25**  ·  Maher Carrizo - 3 **1.73**  ·  Maher Carrizo - 4 **2.75**  ·  Maher Carrizo - 5 **5.00**  ·  Maher Carrizo - 6 **10.00**  ·  Maher Carrizo - 7 **19.00**  ·  Maher Carrizo - 1 **1.05**  ·  Thapelo Maseko - 1 **1.33**  ·  Thapelo Maseko - 2 **2.38**  ·  Thapelo Maseko - 3 **5.50**  ·  Thapelo Maseko - 4 **13.00**  ·  Thapelo Maseko - 5 **21.00**  ·  Asger Sorensen - 1 **1.83**  ·  Asger Sorensen - 2 **5.00**  ·  Asger Sorensen - 3 **15.00**  ·  Akos Markgraf - 1 **2.38**  ·  Akos Markgraf - 2 **8.00**  ·  Akos Markgraf - 3 **21.00**  ·  Henrik Haraldsen - 1 **2.38**  ·  Henrik Haraldsen - 2 **8.00**  ·  Henrik Haraldsen - 3 **21.00**
+- **Anytime Goal Scorer:** Alex Kral **8.00**  ·  Mads Madsen **6.00**  ·  Felix Beijmo **13.00**  ·  Mohamed Elyounoussi **3.00**  ·  Andreas Cornelius **3.20**  ·  Magnus Mattsson **4.50**  ·  Thomas Delaney **9.00**  ·  Rodrigo Huescas **10.00**  ·  Marcos Lopez **11.00**  ·  William Clem **8.00**  ·  Thapelo Maseko **6.00**  ·  David Matei **8.00**  ·  Tudor Baluta **9.00**  ·  Oleksandr Romanchuk **11.00**  ·  Nicusor Bancu **11.00**  ·  Ronaldo Webster **13.00**  ·  Steven Nsimba **3.00**  ·  Monday Etim **3.40**  ·  Alexandru Cicaldau **6.00**  ·  Heriberto Tavares **4.50**  ·  Viktor Dadason **4.00**  ·  Maher Carrizo **4.50**  ·  Junnosuke Suzuki **11.00**  ·  Asger Sorensen **11.00**  ·  Adrian Rus **13.00**  ·  Assad Al Hamlawi **3.00**  ·  Akos Markgraf **15.00**  ·  Alexandru Cretu **10.00**  ·  Geovanni Vianney **4.50**  ·  Baptiste Roux **11.00**  ·  Khung-hyun Lee **11.00**  ·  Henrik Haraldsen **15.00**  ·  Marvin Nasnas **5.00**  ·  Gunner Olsen **4.00**  ·  Joao Lameira **8.00**  ·  Samuel Teles **8.00**  ·  Carlos Mora **5.00**  ·  Stefan Baiaram **3.00**  ·  Vladimir Screciu **9.00**  ·  Luca Basceanu **4.50**  ·  Nikola Stevanovic **11.00**  ·  Birger Meling **11.00**  ·  Simon Elisor **3.00**  ·  Hunor Nemeth **9.00**  ·  Kenay Myrie **9.00**  ·  Robert Silva **5.00**  ·  Gabriel Pereira dos Santos **13.00**
 
 ## Estadísticas de equipo
 | | Universitatea Craiova (total) | Universitatea Craiova en casa | FC Copenhagen (total) | FC Copenhagen fuera |

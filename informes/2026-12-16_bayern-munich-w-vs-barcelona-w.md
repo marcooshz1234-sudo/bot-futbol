@@ -1,61 +1,63 @@
 # Bayern Munich W – Barcelona W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Uhlsport Park
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 14/12 21:48._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 21:46_
+_Actualizadas: 15/12 04:36_
 
-- **1X2:** 1 **5.75**  ·  X **4.50**  ·  2 **1.50**
+- **1X2:** 1 **6.00**  ·  X **4.75**  ·  2 **1.45**
 - **Doble oportunidad:** 1X **2.50**  ·  12 **1.17**  ·  X2 **1.12**
-- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **Ambos marcan:** Sí **1.53**  ·  No **2.38**
 - **Goles más/menos:**
-    - 1,5: más **1.11** · menos **6.00**
-    - 2,5: más **1.40** · menos **2.75**
-    - 3,5: más **2.00** · menos **1.73**
-    - 4,5: más **3.40** · menos **1.30**
-    - 5,5: más **5.50** · menos **1.12**
-    - 6,5: más **9.00** · menos **1.04**
+    - 1,5: más **1.10** · menos **6.50**
+    - 2,5: más **1.36** · menos **3.00**
+    - 3,5: más **1.83** · menos **1.83**
+    - 4,5: más **3.00** · menos **1.36**
+    - 5,5: más **5.00** · menos **1.14**
+    - 6,5: más **8.50** · menos **1.05**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.22** · menos **4.00**
-    - 1,5: más **2.00** · menos **1.73**
-    - 2,5: más **4.33** · menos **1.20**
-    - 3,5: más **8.50** · menos **1.05**
+    - 0,5: más **1.20** · menos **4.33**
+    - 1,5: más **1.91** · menos **1.80**
+    - 2,5: más **4.00** · menos **1.22**
+    - 3,5: más **8.00** · menos **1.06**
 - **Goles del local:**
-    - 0,5: más **1.44** · menos **2.62**
-    - 1,5: más **3.25** · menos **1.33**
-    - 2,5: más **7.50** · menos **1.07**
+    - 0,5: más **1.40** · menos **2.75**
+    - 1,5: más **2.75** · menos **1.40**
+    - 2,5: más **7.00** · menos **1.08**
 - **Goles del visitante:**
     - 0,5: más **1.07** · menos **7.50**
-    - 1,5: más **1.40** · menos **2.75**
-    - 2,5: más **2.25** · menos **1.57**
-    - 3,5: más **4.33** · menos **1.20**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.20** · menos **1.62**
+    - 3,5: más **4.00** · menos **1.22**
     - 4,5: más **7.50** · menos **1.07**
 - **Córners más/menos:**
     - 8,5: más **1.67** · menos **2.10**
     - 9: más **1.90** · menos **1.90**
     - 9,5: más **2.10** · menos **1.67**
 - **Córners 1X2:** 1 **4.00**  ·  X **9.50**  ·  2 **1.30**
-- **1X2 descanso:** 1 **5.00**  ·  X **2.62**  ·  2 **1.91**
+- **1X2 descanso:** 1 **4.75**  ·  X **2.75**  ·  2 **1.91**
 - **Goals Over/Under - Second Half:**
-    - 0,5: más **1.14** · menos **5.50**
-    - 1,5: más **1.67** · menos **2.10**
-    - 2,5: más **3.25** · menos **1.33**
-    - 3,5: más **7.00** · menos **1.10**
-- **Both Teams Score - First Half:** Sí **3.50**  ·  No **1.28**
-- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.62** · menos **2.20**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **6.50** · menos **1.11**
+- **Both Teams Score - First Half:** Sí **3.25**  ·  No **1.33**
+- **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
 - **To Win Either Half:** 1 **2.75**  ·  2 **1.25**
-- **To Score In Both Halves By Teams:** 1 **5.00**  ·  2 **2.00**
-- **Win Both Halves:** 1 **21.00**  ·  2 **3.50**
-- **Results/Both Teams Score:** Home/Yes **9.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **2.75**  ·  Home/No **13.00**  ·  Draw/No **19.00**  ·  Away/No **3.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.83**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **3.50**
+- **To Score In Both Halves By Teams:** 1 **4.50**  ·  2 **1.83**
+- **Win Both Halves:** 1 **21.00**  ·  2 **3.40**
+- **Results/Both Teams Score:** Home/Yes **8.50**  ·  Draw/Yes **5.00**  ·  Away/Yes **2.60**  ·  Home/No **13.00**  ·  Draw/No **21.00**  ·  Away/No **3.25**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.73**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **3.75**
 - **Home Corners Over/Under:**
     - 2,5: más **1.62** · menos **2.20**
 - **Away Corners Over/Under:**
     - 5,5: más **1.80** · menos **1.91**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
-- **Anytime Goal Scorer:** Franziska Kett **13.00**  ·  Vanessa Gilles **13.00**  ·  Clara Serrajordi **6.00**  ·  Klara Buhl **4.75**  ·  Jovana Damnjanovic **3.40**  ·  Linda Dallmann **5.50**  ·  Alara Sehitler **8.00**  ·  Sarah Zadrazil **11.00**  ·  Giulia Gwinn **13.00**  ·  Glodis Perla Viggosdottir **21.00**  ·  Lena Oberdorf **9.00**  ·  Stine Ballisager **21.00**  ·  Caroline Hansen **2.75**  ·  Claudia Pina **2.20**  ·  Victoria Lopez **2.62**  ·  Ewa Pajor **1.83**  ·  Aitana Bonmati **2.30**  ·  Francisca Nazareth **4.75**  ·  Esmee Brugts **4.75**  ·  Marta Torrejon **7.00**  ·  Patri Guijarro **4.75**  ·  Martina Fernandez **11.00**  ·  Irene Paredes **11.00**  ·  Katharina Naschenweng **9.00**  ·  Aicha Camara **9.00**  ·  Sarah Mattner-Trembleau **4.00**  ·  Carla Julia Martinez **3.20**  ·  Edna Imade **2.75**  ·  Rosalia Dominguez **4.00**  ·  Lua Arufe Calo **3.10**  ·  Barbara Dunst **8.00**  ·  Bernadette Amani **8.00**  ·  Renee van Asten **9.00**  ·  Kassandra Potsi **4.75**  ·  Carolina Ferrera **4.00**  ·  Martina Gonzalez **7.00**  ·  Kautar Azraf **2.30**  ·  Nikoline Nielsen **2.30**  ·  Laia Cabetas **3.20**  ·  Jana Kappes **11.00**  ·  Noa Jimenez **6.00**  ·  Julia Torres **3.20**  ·  Sydney Schertenleib **5.50**  ·  Sophie Proost **8.00**  ·  Pernille Harder **4.00**  ·  Magdalena Eriksson **15.00**  ·  Nicoli Kerolin **3.10**  ·  Momoko Tanikawa **6.00**
-- **Player to Score or Assist:** Franziska Kett **6.50**  ·  Vanessa Gilles **8.50**  ·  Clara Serrajordi **4.50**  ·  Klara Buhl **2.62**  ·  Jovana Damnjanovic **2.62**  ·  Linda Dallmann **3.40**  ·  Alara Sehitler **6.00**  ·  Sarah Zadrazil **6.00**  ·  Giulia Gwinn **5.00**  ·  Glodis Perla Viggosdottir **13.00**  ·  Lena Oberdorf **5.00**  ·  Stine Ballisager **12.00**  ·  Caroline Hansen **1.73**  ·  Claudia Pina **1.62**  ·  Victoria Lopez **1.83**  ·  Ewa Pajor **1.36**  ·  Aitana Bonmati **1.67**  ·  Francisca Nazareth **2.62**  ·  Esmee Brugts **2.60**  ·  Marta Torrejon **4.33**  ·  Patri Guijarro **2.38**  ·  Martina Fernandez **5.50**  ·  Irene Paredes **6.50**  ·  Katharina Naschenweng **5.00**  ·  Aicha Camara **5.00**  ·  Sarah Mattner-Trembleau **2.60**  ·  Carla Julia Martinez **2.10**  ·  Edna Imade **2.38**  ·  Rosalia Dominguez **2.40**  ·  Lua Arufe Calo **2.10**  ·  Barbara Dunst **4.00**  ·  Bernadette Amani **6.00**  ·  Renee van Asten **6.00**  ·  Kassandra Potsi **2.88**  ·  Carolina Ferrera **2.75**  ·  Martina Gonzalez **3.75**  ·  Kautar Azraf **1.73**  ·  Nikoline Nielsen **1.80**  ·  Laia Cabetas **2.10**  ·  Jana Kappes **7.00**  ·  Noa Jimenez **4.50**  ·  Julia Torres **1.91**  ·  Sydney Schertenleib **3.00**  ·  Sophie Proost **3.75**  ·  Pernille Harder **2.62**  ·  Magdalena Eriksson **12.00**  ·  Nicoli Kerolin **2.10**  ·  Momoko Tanikawa **4.00**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.40**
+- **Home Player Shots:** Edna Imade - 1 **1.03**  ·  Jovana Damnjanovic - 1 **1.05**  ·  Sarah Mattner-Trembleau - 1 **1.05**  ·  Pernille Harder - 1 **1.10**  ·  Kassandra Potsi - 1 **1.11**  ·  Klara Buhl - 1 **1.14**  ·  Linda Dallmann - 1 **1.22**  ·  Momoko Tanikawa - 1 **1.22**  ·  Sophie Proost - 1 **1.30**  ·  Barbara Dunst - 1 **1.44**  ·  Bernadette Amani - 1 **1.44**  ·  Alara Sehitler - 1 **1.44**  ·  Lena Oberdorf - 1 **1.53**  ·  Katharina Naschenweng - 1 **1.67**  ·  Vanessa Gilles - 1 **1.53**  ·  Sarah Zadrazil - 1 **1.80**  ·  Franziska Kett - 1 **1.80**  ·  Giulia Gwinn - 1 **2.00**  ·  Magdalena Eriksson - 1 **2.38**  ·  Glodis Perla Viggosdottir - 1 **2.75**  ·  Stine Ballisager - 1 **2.75**  ·  Edna Imade - 2 **1.20**  ·  Jovana Damnjanovic - 2 **1.28**  ·  Sarah Mattner-Trembleau - 2 **1.25**  ·  Pernille Harder - 2 **1.44**  ·  Kassandra Potsi - 2 **1.53**  ·  Klara Buhl - 2 **1.62**  ·  Linda Dallmann - 2 **1.83**  ·  Momoko Tanikawa - 2 **1.83**  ·  Sophie Proost - 2 **2.25**  ·  Barbara Dunst - 2 **3.00**  ·  Bernadette Amani - 2 **3.00**  ·  Alara Sehitler - 2 **3.00**  ·  Lena Oberdorf - 2 **3.40**  ·  Katharina Naschenweng - 2 **3.75**  ·  Vanessa Gilles - 2 **3.25**  ·  Sarah Zadrazil - 2 **4.33**  ·  Franziska Kett - 2 **4.33**  ·  Giulia Gwinn - 2 **5.50**  ·  Magdalena Eriksson - 2 **8.00**  ·  Glodis Perla Viggosdottir - 2 **10.00**  ·  Stine Ballisager - 2 **10.00**  ·  Edna Imade - 3 **1.57**  ·  Jovana Damnjanovic - 3 **1.80**  ·  Sarah Mattner-Trembleau - 3 **1.73**  ·  Pernille Harder - 3 **2.25**  ·  Kassandra Potsi - 3 **2.50**  ·  Klara Buhl - 3 **2.75**  ·  Linda Dallmann - 3 **3.50**  ·  Momoko Tanikawa - 3 **3.50**  ·  Sophie Proost - 3 **5.00**  ·  Barbara Dunst - 3 **7.00**  ·  Bernadette Amani - 3 **7.00**  ·  Alara Sehitler - 3 **7.00**  ·  Lena Oberdorf - 3 **8.00**  ·  Katharina Naschenweng - 3 **10.00**  ·  Vanessa Gilles - 3 **8.00**  ·  Sarah Zadrazil - 3 **13.00**  ·  Franziska Kett - 3 **13.00**  ·  Giulia Gwinn - 3 **17.00**  ·  Magdalena Eriksson - 3 **21.00**  ·  Edna Imade - 4 **2.38**  ·  Jovana Damnjanovic - 4 **3.00**  ·  Sarah Mattner-Trembleau - 4 **2.75**  ·  Pernille Harder - 4 **4.00**  ·  Kassandra Potsi - 4 **4.50**  ·  Klara Buhl - 4 **5.50**  ·  Linda Dallmann - 4 **8.00**  ·  Momoko Tanikawa - 4 **8.00**  ·  Sophie Proost - 4 **11.00**  ·  Barbara Dunst - 4 **17.00**  ·  Bernadette Amani - 4 **17.00**  ·  Alara Sehitler - 4 **17.00**  ·  Lena Oberdorf - 4 **21.00**  ·  Katharina Naschenweng - 4 **21.00**  ·  Vanessa Gilles - 4 **19.00**  ·  Edna Imade - 5 **4.00**  ·  Jovana Damnjanovic - 5 **5.00**  ·  Sarah Mattner-Trembleau - 5 **5.00**  ·  Pernille Harder - 5 **8.00**  ·  Kassandra Potsi - 5 **10.00**  ·  Klara Buhl - 5 **11.00**  ·  Linda Dallmann - 5 **17.00**  ·  Momoko Tanikawa - 5 **17.00**  ·  Sophie Proost - 5 **21.00**  ·  Edna Imade - 6 **7.00**  ·  Jovana Damnjanovic - 6 **10.00**  ·  Sarah Mattner-Trembleau - 6 **9.00**  ·  Pernille Harder - 6 **17.00**  ·  Kassandra Potsi - 6 **19.00**  ·  Klara Buhl - 6 **21.00**  ·  Edna Imade - 7 **13.00**  ·  Jovana Damnjanovic - 7 **19.00**  ·  Sarah Mattner-Trembleau - 7 **17.00**  ·  Edna Imade - 8 **21.00**  ·  Jana Kappes - 1 **1.80**  ·  Jana Kappes - 2 **4.33**  ·  Jana Kappes - 3 **13.00**
+- **Away Player Shots:** Carla Julia Martinez - 1 **1.05**  ·  Lua Arufe Calo - 1 **1.05**  ·  Nicoli Kerolin - 1 **1.05**  ·  Francisca Nazareth - 1 **1.17**  ·  Patri Guijarro - 1 **1.17**  ·  Sydney Schertenleib - 1 **1.22**  ·  Clara Serrajordi - 1 **1.28**  ·  Esmee Brugts - 1 **1.14**  ·  Marta Torrejon - 1 **1.33**  ·  Renee van Asten - 1 **1.67**  ·  Aicha Camara - 1 **1.67**  ·  Irene Paredes - 1 **1.80**  ·  Martina Fernandez - 1 **1.80**  ·  Ewa Pajor - 2 **1.05**  ·  Victoria Lopez - 2 **1.11**  ·  Caroline Hansen - 2 **1.12**  ·  Aitana Bonmati - 2 **1.12**  ·  Carla Julia Martinez - 2 **1.28**  ·  Lua Arufe Calo - 2 **1.25**  ·  Nicoli Kerolin - 2 **1.25**  ·  Francisca Nazareth - 2 **1.73**  ·  Patri Guijarro - 2 **1.73**  ·  Sydney Schertenleib - 2 **1.83**  ·  Clara Serrajordi - 2 **2.10**  ·  Esmee Brugts - 2 **1.62**  ·  Marta Torrejon - 2 **2.38**  ·  Renee van Asten - 2 **3.75**  ·  Aicha Camara - 2 **3.75**  ·  Irene Paredes - 2 **4.33**  ·  Martina Fernandez - 2 **4.33**  ·  Claudia Pina - 3 **1.14**  ·  Ewa Pajor - 3 **1.18**  ·  Victoria Lopez - 3 **1.36**  ·  Caroline Hansen - 3 **1.36**  ·  Aitana Bonmati - 3 **1.40**  ·  Carla Julia Martinez - 3 **1.80**  ·  Lua Arufe Calo - 3 **1.73**  ·  Nicoli Kerolin - 3 **1.73**  ·  Francisca Nazareth - 3 **3.00**  ·  Patri Guijarro - 3 **3.00**  ·  Sydney Schertenleib - 3 **3.50**  ·  Clara Serrajordi - 3 **4.33**  ·  Esmee Brugts - 3 **2.75**  ·  Marta Torrejon - 3 **5.50**  ·  Renee van Asten - 3 **10.00**  ·  Aicha Camara - 3 **10.00**  ·  Irene Paredes - 3 **13.00**  ·  Martina Fernandez - 3 **13.00**  ·  Claudia Pina - 4 **1.36**  ·  Ewa Pajor - 4 **1.44**  ·  Victoria Lopez - 4 **1.83**  ·  Caroline Hansen - 4 **1.83**  ·  Aitana Bonmati - 4 **1.91**  ·  Carla Julia Martinez - 4 **2.75**  ·  Lua Arufe Calo - 4 **2.62**  ·  Nicoli Kerolin - 4 **2.75**  ·  Francisca Nazareth - 4 **6.00**  ·  Patri Guijarro - 4 **6.00**  ·  Sydney Schertenleib - 4 **8.00**  ·  Clara Serrajordi - 4 **10.00**  ·  Esmee Brugts - 4 **5.50**  ·  Marta Torrejon - 4 **13.00**  ·  Renee van Asten - 4 **21.00**  ·  Aicha Camara - 4 **21.00**  ·  Claudia Pina - 5 **1.80**  ·  Ewa Pajor - 5 **1.91**  ·  Victoria Lopez - 5 **2.75**  ·  Caroline Hansen - 5 **2.75**  ·  Aitana Bonmati - 5 **3.00**  ·  Carla Julia Martinez - 5 **5.00**  ·  Lua Arufe Calo - 5 **4.50**  ·  Nicoli Kerolin - 5 **5.00**  ·  Francisca Nazareth - 5 **13.00**  ·  Patri Guijarro - 5 **13.00**  ·  Sydney Schertenleib - 5 **17.00**  ·  Clara Serrajordi - 5 **21.00**  ·  Esmee Brugts - 5 **11.00**  ·  Marta Torrejon - 5 **21.00**  ·  Claudia Pina - 6 **2.62**  ·  Ewa Pajor - 6 **2.75**  ·  Victoria Lopez - 6 **4.50**  ·  Caroline Hansen - 6 **4.50**  ·  Aitana Bonmati - 6 **5.00**  ·  Carla Julia Martinez - 6 **10.00**  ·  Lua Arufe Calo - 6 **9.00**  ·  Nicoli Kerolin - 6 **9.00**  ·  Francisca Nazareth - 6 **21.00**  ·  Patri Guijarro - 6 **21.00**  ·  Esmee Brugts - 6 **21.00**  ·  Claudia Pina - 7 **3.75**  ·  Ewa Pajor - 7 **4.33**  ·  Victoria Lopez - 7 **8.00**  ·  Caroline Hansen - 7 **9.00**  ·  Aitana Bonmati - 7 **9.00**  ·  Carla Julia Martinez - 7 **19.00**  ·  Lua Arufe Calo - 7 **17.00**  ·  Nicoli Kerolin - 7 **17.00**  ·  Claudia Pina - 8 **6.50**  ·  Ewa Pajor - 8 **8.00**  ·  Victoria Lopez - 8 **15.00**  ·  Caroline Hansen - 8 **15.00**  ·  Aitana Bonmati - 8 **17.00**  ·  Lua Arufe Calo - 8 **21.00**  ·  Nicoli Kerolin - 8 **21.00**  ·  Claudia Pina - 9 **11.00**  ·  Ewa Pajor - 9 **13.00**  ·  Victoria Lopez - 9 **21.00**  ·  Caroline Hansen - 9 **21.00**  ·  Aitana Bonmati - 9 **21.00**  ·  Claudia Pina - 10 **19.00**  ·  Ewa Pajor - 10 **21.00**  ·  Victoria Lopez - 1 **1.01**  ·  Caroline Hansen - 1 **1.01**  ·  Aitana Bonmati - 1 **1.02**  ·  Claudia Pina - 2 **1.04**  ·  Laia Cabetas - 1 **1.05**  ·  Carolina Ferrera - 1 **1.11**  ·  Martina Gonzalez - 1 **1.44**  ·  Kautar Azraf - 2 **1.12**  ·  Nikoline Nielsen - 2 **1.12**  ·  Laia Cabetas - 2 **1.28**  ·  Carolina Ferrera - 2 **1.53**  ·  Martina Gonzalez - 2 **3.00**  ·  Kautar Azraf - 3 **1.40**  ·  Nikoline Nielsen - 3 **1.40**  ·  Laia Cabetas - 3 **1.80**  ·  Carolina Ferrera - 3 **2.50**  ·  Martina Gonzalez - 3 **7.00**  ·  Kautar Azraf - 4 **1.91**  ·  Nikoline Nielsen - 4 **1.91**  ·  Laia Cabetas - 4 **2.75**  ·  Carolina Ferrera - 4 **4.50**  ·  Martina Gonzalez - 4 **17.00**  ·  Kautar Azraf - 5 **3.00**  ·  Nikoline Nielsen - 5 **3.00**  ·  Laia Cabetas - 5 **5.00**  ·  Carolina Ferrera - 5 **10.00**  ·  Kautar Azraf - 6 **5.00**  ·  Nikoline Nielsen - 6 **5.00**  ·  Laia Cabetas - 6 **10.00**  ·  Carolina Ferrera - 6 **19.00**  ·  Kautar Azraf - 7 **9.00**  ·  Nikoline Nielsen - 7 **9.00**  ·  Laia Cabetas - 7 **19.00**  ·  Kautar Azraf - 8 **17.00**  ·  Nikoline Nielsen - 8 **17.00**  ·  Kautar Azraf - 9 **21.00**  ·  Nikoline Nielsen - 9 **21.00**  ·  Rosalia Dominguez - 1 **1.11**  ·  Noa Jimenez - 1 **1.25**  ·  Rosalia Dominguez - 2 **1.53**  ·  Noa Jimenez - 2 **2.10**  ·  Rosalia Dominguez - 3 **2.50**  ·  Noa Jimenez - 3 **4.33**  ·  Rosalia Dominguez - 4 **4.50**  ·  Noa Jimenez - 4 **10.00**  ·  Rosalia Dominguez - 5 **10.00**  ·  Noa Jimenez - 5 **21.00**  ·  Rosalia Dominguez - 6 **19.00**  ·  Kautar Azraf - 1 **1.02**  ·  Nikoline Nielsen - 1 **1.02**  ·  Julia Torres - 1 **1.05**  ·  Julia Torres - 2 **1.28**  ·  Julia Torres - 3 **1.80**  ·  Julia Torres - 4 **2.75**  ·  Julia Torres - 5 **5.00**  ·  Julia Torres - 6 **10.00**  ·  Julia Torres - 7 **19.00**
+- **Anytime Goal Scorer:** Franziska Kett **10.00**  ·  Vanessa Gilles **10.00**  ·  Clara Serrajordi **6.00**  ·  Klara Buhl **4.75**  ·  Jovana Damnjanovic **3.25**  ·  Linda Dallmann **5.50**  ·  Alara Sehitler **8.00**  ·  Sarah Zadrazil **10.00**  ·  Giulia Gwinn **12.00**  ·  Glodis Perla Viggosdottir **21.00**  ·  Lena Oberdorf **9.00**  ·  Stine Ballisager **21.00**  ·  Caroline Hansen **2.62**  ·  Claudia Pina **2.10**  ·  Victoria Lopez **2.50**  ·  Ewa Pajor **1.80**  ·  Aitana Bonmati **2.20**  ·  Francisca Nazareth **4.75**  ·  Esmee Brugts **4.75**  ·  Marta Torrejon **7.00**  ·  Patri Guijarro **4.75**  ·  Martina Fernandez **10.00**  ·  Irene Paredes **10.00**  ·  Katharina Naschenweng **9.00**  ·  Aicha Camara **9.00**  ·  Sarah Mattner-Trembleau **3.75**  ·  Carla Julia Martinez **3.10**  ·  Edna Imade **2.60**  ·  Rosalia Dominguez **4.00**  ·  Lua Arufe Calo **3.00**  ·  Barbara Dunst **8.00**  ·  Bernadette Amani **8.00**  ·  Renee van Asten **9.00**  ·  Kassandra Potsi **4.75**  ·  Carolina Ferrera **4.00**  ·  Martina Gonzalez **7.00**  ·  Kautar Azraf **2.30**  ·  Nikoline Nielsen **2.30**  ·  Laia Cabetas **3.10**  ·  Jana Kappes **10.00**  ·  Noa Jimenez **6.00**  ·  Julia Torres **3.10**  ·  Sydney Schertenleib **5.50**  ·  Sophie Proost **8.00**  ·  Pernille Harder **3.75**  ·  Magdalena Eriksson **15.00**  ·  Nicoli Kerolin **3.00**  ·  Momoko Tanikawa **6.00**
+- **Player to Score or Assist:** Franziska Kett **5.50**  ·  Vanessa Gilles **7.50**  ·  Clara Serrajordi **4.33**  ·  Klara Buhl **2.38**  ·  Jovana Damnjanovic **2.60**  ·  Linda Dallmann **3.20**  ·  Alara Sehitler **5.50**  ·  Sarah Zadrazil **5.50**  ·  Giulia Gwinn **4.75**  ·  Glodis Perla Viggosdottir **13.00**  ·  Lena Oberdorf **4.75**  ·  Stine Ballisager **12.00**  ·  Caroline Hansen **1.67**  ·  Claudia Pina **1.57**  ·  Victoria Lopez **1.80**  ·  Ewa Pajor **1.33**  ·  Aitana Bonmati **1.62**  ·  Francisca Nazareth **2.62**  ·  Esmee Brugts **2.50**  ·  Marta Torrejon **4.00**  ·  Patri Guijarro **2.30**  ·  Martina Fernandez **5.50**  ·  Irene Paredes **6.00**  ·  Katharina Naschenweng **5.00**  ·  Aicha Camara **5.00**  ·  Sarah Mattner-Trembleau **2.50**  ·  Carla Julia Martinez **2.10**  ·  Edna Imade **2.20**  ·  Rosalia Dominguez **2.50**  ·  Lua Arufe Calo **2.10**  ·  Barbara Dunst **3.75**  ·  Bernadette Amani **5.50**  ·  Renee van Asten **5.50**  ·  Kassandra Potsi **2.75**  ·  Carolina Ferrera **2.75**  ·  Martina Gonzalez **3.60**  ·  Kautar Azraf **1.73**  ·  Nikoline Nielsen **1.80**  ·  Laia Cabetas **2.10**  ·  Jana Kappes **6.50**  ·  Noa Jimenez **4.33**  ·  Julia Torres **1.83**  ·  Sydney Schertenleib **2.88**  ·  Sophie Proost **3.75**  ·  Pernille Harder **2.60**  ·  Magdalena Eriksson **11.00**  ·  Nicoli Kerolin **2.10**  ·  Momoko Tanikawa **3.75**
 
 ## Estadísticas de equipo
 | | Bayern Munich W (total) | Bayern Munich W en casa | Barcelona W (total) | Barcelona W fuera |
