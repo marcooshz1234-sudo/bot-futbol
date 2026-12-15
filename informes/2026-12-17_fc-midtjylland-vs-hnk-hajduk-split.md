@@ -1,20 +1,20 @@
 # FC Midtjylland – HNK Hajduk Split
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · MCH Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 11:03_
+_Actualizadas: 15/12 17:28_
 
-- **1X2:** 1 **1.62**  ·  X **3.80**  ·  2 **5.50**
-- **Doble oportunidad:** 1X **1.17**  ·  12 **1.25**  ·  X2 **2.25**
+- **1X2:** 1 **1.57**  ·  X **3.90**  ·  2 **5.75**
+- **Doble oportunidad:** 1X **1.14**  ·  12 **1.25**  ·  X2 **2.30**
 - **Ambos marcan:** Sí **1.73**  ·  No **2.00**
 - **Goles más/menos:**
     - 0,5: más **1.04** · menos **13.00**
     - 1,5: más **1.20** · menos **4.33**
-    - 2,5: más **1.70** · menos **2.10**
+    - 2,5: más **1.67** · menos **2.15**
     - 3,5: más **2.62** · menos **1.44**
-    - 4,5: más **5.00** · menos **1.17**
+    - 4,5: más **4.50** · menos **1.18**
     - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.30** · menos **3.40**
@@ -22,17 +22,17 @@ _Actualizadas: 15/12 11:03_
     - 2,5: más **6.00** · menos **1.12**
 - **Goles del local:**
     - 0,5: más **1.11** · menos **6.50**
-    - 1,5: más **1.62** · menos **2.20**
+    - 1,5: más **1.57** · menos **2.25**
     - 2,5: más **2.75** · menos **1.40**
     - 3,5: más **6.00** · menos **1.12**
 - **Goles del visitante:**
-    - 0,5: más **1.50** · menos **2.50**
+    - 0,5: más **1.53** · menos **2.38**
     - 1,5: más **3.50** · menos **1.28**
     - 2,5: más **11.00** · menos **1.05**
 - **Córners más/menos:**
     - 9: más **1.85** · menos **1.95**
     - 9,5: más **2.10** · menos **1.67**
-- **Córners 1X2:** 1 **1.44**  ·  X **8.50**  ·  2 **3.25**
+- **Córners 1X2:** 1 **1.44**  ·  X **8.50**  ·  2 **3.20**
 - **1X2 descanso:** 1 **2.10**  ·  X **2.40**  ·  2 **5.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.18** · menos **4.50**
@@ -44,7 +44,7 @@ _Actualizadas: 15/12 11:03_
 - **To Win Either Half:** 1 **1.33**  ·  2 **2.75**
 - **To Score In Both Halves By Teams:** 1 **2.38**  ·  2 **6.00**
 - **Win Both Halves:** 1 **4.00**  ·  2 **21.00**
-- **Results/Both Teams Score:** Home/Yes **3.25**  ·  Draw/Yes **4.75**  ·  Away/Yes **9.50**  ·  Home/No **2.75**  ·  Draw/No **13.00**  ·  Away/No **11.00**
+- **Results/Both Teams Score:** Home/Yes **3.20**  ·  Draw/Yes **5.00**  ·  Away/Yes **10.00**  ·  Home/No **2.75**  ·  Draw/No **13.00**  ·  Away/No **11.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.75**
 - **Home Corners Over/Under:**
     - 5,5: más **1.91** · menos **1.80**

@@ -10939,7 +10939,12 @@
    "Copa a partido único: el modesto en casa suele marcar al ir arriba",
    "El Betis tiene mucha más plantilla para pasar la eliminatoria"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1654362,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.426
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -10958,7 +10963,12 @@
    "El Villarreal suele rotar en Copa y concede ocasiones ante rivales que se vuelcan",
    "La diferencia de nivel debería bastar para pasar"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1654363,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.465
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -10977,7 +10987,12 @@
    "Cartagena con su campo lleno puede marcar a un Sevilla con dudas atrás",
    "El Sevilla parte como favorito claro para seguir en la Copa"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1654364,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.465
+  }
  },
  {
   "tipster": "OC TIPSTER",
@@ -10996,6 +11011,11 @@
    "El Barça juega con la línea muy alta y suele encajar a la contra",
    "Su pegada hace muy probable que pase de ronda"
   ],
-  "argumento_propio": true
+  "argumento_propio": true,
+  "partido_id": 1654365,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "prob_cuota": 0.476
+  }
  }
 ]

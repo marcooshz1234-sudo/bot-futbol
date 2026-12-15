@@ -1,10 +1,60 @@
 # PSV Eindhoven – Vitesse
 **KNVB Beker** · Round of 32 · 16/12/2026 21:00 (hora España) · Philips Stadion
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 15/12 17:28_
+
+- **1X2:** 1 **1.09**  ·  X **10.00**  ·  2 **21.00**
+- **Doble oportunidad:** 1X **1.01**  ·  12 **1.05**  ·  X2 **9.00**
+- **Ambos marcan:** Sí **2.10**  ·  No **1.67**
+- **Goles más/menos:**
+    - 1,5: más **1.05** · menos **11.00**
+    - 2,5: más **1.22** · menos **4.20**
+    - 3,5: más **1.53** · menos **2.38**
+    - 4,5: más **2.20** · menos **1.62**
+    - 5,5: más **3.50** · menos **1.28**
+    - 6,5: más **6.00** · menos **1.12**
+    - 7,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.62** · menos **2.20**
+    - 2,5: más **2.75** · menos **1.40**
+    - 3,5: más **6.00** · menos **1.12**
+- **Goles del local:**
+    - 1,5: más **1.10** · menos **7.00**
+    - 2,5: más **1.33** · menos **3.25**
+    - 3,5: más **1.80** · menos **1.91**
+    - 4,5: más **2.75** · menos **1.40**
+    - 5,5: más **5.00** · menos **1.17**
+    - 6,5: más **10.00** · menos **1.06**
+- **Goles del visitante:**
+    - 0,5: más **1.91** · menos **1.80**
+    - 1,5: más **6.50** · menos **1.11**
+- **Córners más/menos:**
+    - 10: más **1.82** · menos **1.98**
+    - 10,5: más **2.00** · menos **1.73**
+- **Córners 1X2:** 1 **1.08**  ·  X **13.00**  ·  2 **8.50**
+- **1X2 descanso:** 1 **1.30**  ·  X **4.00**  ·  2 **15.00**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.10** · menos **1.67**
+    - 3,5: más **3.75** · menos **1.25**
+    - 4,5: más **9.00** · menos **1.07**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
+- **Both Teams To Score - Second Half:** Sí **3.50**  ·  No **1.28**
+- **To Win Either Half:** 1 **1.04**  ·  2 **8.00**
+- **To Score In Both Halves By Teams:** 1 **1.33**  ·  2 **11.00**
+- **Win Both Halves:** 1 **1.62**  ·  2 **101.00**
+- **Results/Both Teams Score:** Home/Yes **2.30**  ·  Draw/Yes **12.00**  ·  Away/Yes **34.00**  ·  Home/No **1.80**  ·  Draw/No **34.00**  ·  Away/No **51.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.10**  ·  o/no 2.5 **2.30**  ·  u/yes 2.5 **23.00**  ·  u/no 2.5 **5.50**
+- **Home Corners Over/Under:**
+    - 7,5: más **1.83** · menos **1.83**
+- **Away Corners Over/Under:**
+    - 2,5: más **2.10** · menos **1.67**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.30**  ·  Menos de 5 **2.10**
 
 ## Estadísticas de equipo
 | | PSV Eindhoven (total) | PSV Eindhoven en casa | Vitesse (total) | Vitesse fuera |

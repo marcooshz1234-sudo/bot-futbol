@@ -1,20 +1,21 @@
 # Inter Milano W – Arsenal W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Stadio Ernesto Breda
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 11:02_
+_Actualizadas: 15/12 17:28_
 
-- **1X2:** 1 **5.75**  ·  X **5.00**  ·  2 **1.48**
+- **1X2:** 1 **5.50**  ·  X **5.00**  ·  2 **1.50**
 - **Doble oportunidad:** 1X **2.62**  ·  12 **1.14**  ·  X2 **1.12**
-- **Ambos marcan:** Sí **1.67**  ·  No **2.10**
+- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 1,5: más **1.14** · menos **5.00**
     - 2,5: más **1.50** · menos **2.50**
-    - 3,5: más **2.20** · menos **1.62**
+    - 3,5: más **2.10** · menos **1.67**
     - 4,5: más **3.75** · menos **1.25**
     - 5,5: más **6.50** · menos **1.10**
+    - 6,5: más **9.00** · menos **1.04**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.22** · menos **4.00**
     - 1,5: más **2.10** · menos **1.67**
@@ -41,10 +42,10 @@ _Actualizadas: 15/12 11:02_
     - 3,5: más **8.00** · menos **1.08**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
 - **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
-- **To Win Either Half:** 1 **3.00**  ·  2 **1.25**
+- **To Win Either Half:** 1 **2.75**  ·  2 **1.25**
 - **To Score In Both Halves By Teams:** 1 **5.50**  ·  2 **2.00**
-- **Win Both Halves:** 1 **23.00**  ·  2 **3.50**
-- **Results/Both Teams Score:** Home/Yes **9.00**  ·  Draw/Yes **5.50**  ·  Away/Yes **2.75**  ·  Home/No **11.00**  ·  Draw/No **19.00**  ·  Away/No **2.75**
+- **Win Both Halves:** 1 **21.00**  ·  2 **3.50**
+- **Results/Both Teams Score:** Home/Yes **8.50**  ·  Draw/Yes **5.50**  ·  Away/Yes **2.75**  ·  Home/No **11.00**  ·  Draw/No **19.00**  ·  Away/No **2.75**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **5.50**  ·  u/yes 2.5 **9.50**  ·  u/no 2.5 **3.20**
 - **Home Corners Over/Under:**
     - 3,5: más **1.83** · menos **1.83**

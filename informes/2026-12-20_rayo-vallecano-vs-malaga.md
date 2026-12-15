@@ -1,7 +1,7 @@
 # Rayo Vallecano – Malaga
 **LaLiga** · Regular Season - 17 · 20/12/2026 14:00 (hora España) · Campo de Futbol de Vallecas
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
 
 ## Cuotas Bet365
 _Actualizadas: 14/12 21:47_

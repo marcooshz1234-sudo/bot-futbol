@@ -1,10 +1,10 @@
 # Roma W – Real Madrid W
 **Champions Femenina** · League Stage - 6 · 16/12/2026 21:00 (hora España) · Stadio Tre Fontane
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 11:02_
+_Actualizadas: 15/12 17:27_
 
 - **1X2:** 1 **8.00**  ·  X **4.75**  ·  2 **1.36**
 - **Doble oportunidad:** 1X **3.00**  ·  12 **1.17**  ·  X2 **1.06**

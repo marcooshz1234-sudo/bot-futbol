@@ -10,7 +10,7 @@
    "prob_cuota": 0.311
   },
   "TRADER FOOTBALL || FREE👨🏼‍💻": {
-   "n": 42,
+   "n": 43,
    "verdes": 20,
    "rojos": 6,
    "nulos": 0,
@@ -36,6 +36,15 @@
    "resueltos_con_cuota": 18,
    "prob_cuota": 13.526
   },
+  "OC TIPSTER": {
+   "n": 27,
+   "verdes": 3,
+   "rojos": 4,
+   "nulos": 0,
+   "unidades": 4.85,
+   "resueltos_con_cuota": 7,
+   "prob_cuota": 3.138
+  },
   "MERIDIANPICKS 🌐": {
    "n": 25,
    "verdes": 13,
@@ -44,15 +53,6 @@
    "unidades": 1.81,
    "resueltos_con_cuota": 21,
    "prob_cuota": 10.21
-  },
-  "OC TIPSTER": {
-   "n": 23,
-   "verdes": 3,
-   "rojos": 4,
-   "nulos": 0,
-   "unidades": 4.85,
-   "resueltos_con_cuota": 7,
-   "prob_cuota": 3.138
   },
   "TipsAnalistas": {
    "n": 22,
@@ -267,7 +267,7 @@
    "prob_cuota": 32.649
   },
   "Goals Over/Under Over 2.5": {
-   "n": 35,
+   "n": 36,
    "verdes": 18,
    "rojos": 10,
    "nulos": 0,
@@ -1545,11 +1545,39 @@
    "rojos": 0,
    "nulos": 0,
    "unidades": 0.0
+  },
+  "Crear apuesta BTTS Sí + Betis clasifica": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta BTTS Sí + Villarreal clasifica": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta BTTS Sí + Sevilla clasifica": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
+  },
+  "Crear apuesta BTTS Sí + Barcelona clasifica": {
+   "n": 1,
+   "verdes": 0,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 0.0
   }
  },
  "equipo": {
   "—": {
-   "n": 265,
+   "n": 270,
    "verdes": 66,
    "rojos": 30,
    "nulos": 0,
@@ -2267,7 +2295,7 @@
    "prob_cuota": 73.745
   },
   "goles": {
-   "n": 101,
+   "n": 105,
    "verdes": 27,
    "rojos": 14,
    "nulos": 0,
@@ -2276,13 +2304,22 @@
    "prob_cuota": 28.438
   },
   "casa/fuera": {
-   "n": 91,
+   "n": 94,
    "verdes": 25,
    "rojos": 13,
    "nulos": 0,
    "unidades": 0.08,
    "resueltos_con_cuota": 35,
    "prob_cuota": 23.042
+  },
+  "motivación": {
+   "n": 39,
+   "verdes": 15,
+   "rojos": 6,
+   "nulos": 0,
+   "unidades": 3.7,
+   "resueltos_con_cuota": 20,
+   "prob_cuota": 12.936
   },
   "racha": {
    "n": 36,
@@ -2293,17 +2330,8 @@
    "resueltos_con_cuota": 15,
    "prob_cuota": 9.002
   },
-  "motivación": {
-   "n": 36,
-   "verdes": 15,
-   "rojos": 6,
-   "nulos": 0,
-   "unidades": 3.7,
-   "resueltos_con_cuota": 20,
-   "prob_cuota": 12.936
-  },
   "bajas": {
-   "n": 29,
+   "n": 30,
    "verdes": 5,
    "rojos": 7,
    "nulos": 0,
@@ -2332,7 +2360,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 146,
+   "n": 147,
    "verdes": 53,
    "rojos": 28,
    "nulos": 0,
@@ -2341,7 +2369,7 @@
    "prob_cuota": 51.024
   },
   ">2,20": {
-   "n": 92,
+   "n": 93,
    "verdes": 13,
    "rojos": 11,
    "nulos": 0,
@@ -2359,7 +2387,7 @@
    "prob_cuota": 37.413
   },
   "1,80-2,20": {
-   "n": 60,
+   "n": 63,
    "verdes": 32,
    "rojos": 13,
    "nulos": 0,
@@ -2377,7 +2405,7 @@
  },
  "liga": {
   "?": {
-   "n": 76,
+   "n": 77,
    "verdes": 25,
    "rojos": 7,
    "nulos": 0,
@@ -2413,7 +2441,7 @@
    "prob_cuota": 15.066
   },
   "Copa del Rey": {
-   "n": 33,
+   "n": 37,
    "verdes": 16,
    "rojos": 9,
    "nulos": 0,
@@ -2548,7 +2576,7 @@
  },
  "lado": {
   "partido": {
-   "n": 240,
+   "n": 245,
    "verdes": 50,
    "rojos": 24,
    "nulos": 0,
@@ -2577,7 +2605,7 @@
  },
  "por_que": {
   "—": {
-   "n": 330,
+   "n": 335,
    "verdes": 107,
    "rojos": 60,
    "nulos": 0,
@@ -2651,7 +2679,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 391,
+   "n": 396,
    "verdes": 143,
    "rojos": 67,
    "nulos": 0,

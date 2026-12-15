@@ -1,7 +1,7 @@
 # Bayern München – Werder Bremen
 **Bundesliga** · Regular Season - 14 · 18/12/2026 20:30 (hora España) · Allianz Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
 
 ## Cuotas Bet365
 _Actualizadas: 15/12 11:03_

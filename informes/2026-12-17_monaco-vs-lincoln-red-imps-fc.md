@@ -1,17 +1,17 @@
 # Monaco – Lincoln Red Imps FC
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Stade Louis II
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 11:03_
+_Actualizadas: 15/12 17:28_
 
 - **1X2:** 1 **1.03**  ·  X **17.00**  ·  2 **41.00**
 - **Doble oportunidad:** 1X **1.00**  ·  12 **1.02**  ·  X2 **15.00**
 - **Ambos marcan:** Sí **2.75**  ·  No **1.40**
 - **Goles más/menos:**
     - 1,5: más **1.04** · menos **13.00**
-    - 2,5: más **1.17** · menos **5.00**
+    - 2,5: más **1.18** · menos **4.50**
     - 3,5: más **1.44** · menos **2.62**
     - 4,5: más **2.00** · menos **1.73**
     - 5,5: más **3.25** · menos **1.33**

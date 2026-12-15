@@ -1,10 +1,10 @@
 # GVVV Veenendaal – Feyenoord
 **KNVB Beker** · Round of 32 · 16/12/2026 18:45 (hora España) · Sportpark Panhuis
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 11:02_
+_Actualizadas: 15/12 17:27_
 
 - **1X2:** 1 **19.00**  ·  X **8.00**  ·  2 **1.14**
 - **Doble oportunidad:** 1X **5.00**  ·  12 **1.08**  ·  X2 **1.04**

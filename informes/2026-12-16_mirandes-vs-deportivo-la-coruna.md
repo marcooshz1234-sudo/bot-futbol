@@ -1,10 +1,10 @@
 # Mirandes – Deportivo La Coruna
 **Copa del Rey** · Round of 32 · 16/12/2026 21:00 (hora España) · Estadio Municipal de Anduva
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 11:02_
+_Actualizadas: 15/12 17:28_
 
 - **1X2:** 1 **3.50**  ·  X **3.60**  ·  2 **2.00**
 - **Doble oportunidad:** 1X **1.80**  ·  12 **1.28**  ·  X2 **1.28**
@@ -23,17 +23,17 @@ _Actualizadas: 15/12 11:02_
 - **Goles del local:**
     - 0,5: más **1.33** · menos **3.25**
     - 1,5: más **2.62** · menos **1.44**
-    - 2,5: más **7.00** · menos **1.10**
+    - 2,5: más **6.50** · menos **1.11**
 - **Goles del visitante:**
     - 0,5: más **1.17** · menos **5.00**
-    - 1,5: más **1.80** · menos **1.91**
-    - 2,5: más **3.50** · menos **1.28**
+    - 1,5: más **1.83** · menos **1.83**
+    - 2,5: más **3.75** · menos **1.25**
     - 3,5: más **9.00** · menos **1.07**
 - **Córners más/menos:**
     - 10: más **1.82** · menos **1.98**
     - 10,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **2.40**  ·  X **8.50**  ·  2 **1.73**
-- **1X2 descanso:** 1 **4.00**  ·  X **2.38**  ·  2 **2.50**
+- **1X2 descanso:** 1 **3.75**  ·  X **2.38**  ·  2 **2.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.18** · menos **4.50**
     - 1,5: más **1.83** · menos **1.83**
@@ -41,11 +41,11 @@ _Actualizadas: 15/12 11:02_
     - 3,5: más **10.00** · menos **1.06**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
 - **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
-- **To Win Either Half:** 1 **2.20**  ·  2 **1.50**
-- **To Score In Both Halves By Teams:** 1 **4.33**  ·  2 **2.75**
-- **Win Both Halves:** 1 **13.00**  ·  2 **5.50**
-- **Results/Both Teams Score:** Home/Yes **6.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **3.60**  ·  Home/No **7.00**  ·  Draw/No **13.00**  ·  Away/No **3.75**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **8.50**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.88**
+- **To Win Either Half:** 1 **2.10**  ·  2 **1.53**
+- **To Score In Both Halves By Teams:** 1 **4.00**  ·  2 **2.75**
+- **Win Both Halves:** 1 **13.00**  ·  2 **6.00**
+- **Results/Both Teams Score:** Home/Yes **6.00**  ·  Draw/Yes **4.33**  ·  Away/Yes **3.75**  ·  Home/No **7.00**  ·  Draw/No **13.00**  ·  Away/No **3.75**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.00**  ·  u/no 2.5 **2.88**
 - **Home Corners Over/Under:**
     - 4,5: más **1.83** · menos **1.83**
 - **Away Corners Over/Under:**

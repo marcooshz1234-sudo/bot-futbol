@@ -1,13 +1,13 @@
 # SC Braga – Egnatia Rrogozhinë
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Estádio Municipal de Braga
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 11:03_
+_Actualizadas: 15/12 17:28_
 
 - **1X2:** 1 **1.22**  ·  X **6.50**  ·  2 **11.00**
-- **Doble oportunidad:** 1X **1.05**  ·  12 **1.12**  ·  X2 **4.33**
+- **Doble oportunidad:** 1X **1.05**  ·  12 **1.11**  ·  X2 **4.00**
 - **Ambos marcan:** Sí **2.10**  ·  No **1.67**
 - **Goles más/menos:**
     - 1,5: más **1.14** · menos **5.50**
@@ -17,12 +17,12 @@ _Actualizadas: 15/12 11:03_
     - 5,5: más **7.00** · menos **1.10**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.20** · menos **1.62**
+    - 1,5: más **2.10** · menos **1.67**
     - 2,5: más **5.00** · menos **1.17**
     - 3,5: más **13.00** · menos **1.04**
 - **Goles del local:**
     - 0,5: más **1.05** · menos **11.00**
-    - 1,5: más **1.30** · menos **3.40**
+    - 1,5: más **1.28** · menos **3.50**
     - 2,5: más **1.91** · menos **1.80**
     - 3,5: más **3.40** · menos **1.30**
     - 4,5: más **7.00** · menos **1.10**
@@ -39,20 +39,20 @@ _Actualizadas: 15/12 11:03_
     - 1,5: más **1.73** · menos **2.00**
     - 2,5: más **3.40** · menos **1.30**
     - 3,5: más **8.00** · menos **1.08**
-- **Both Teams Score - First Half:** Sí **5.50**  ·  No **1.14**
+- **Both Teams Score - First Half:** Sí **5.00**  ·  No **1.17**
 - **Both Teams To Score - Second Half:** Sí **3.75**  ·  No **1.25**
 - **To Win Either Half:** 1 **1.12**  ·  2 **5.00**
 - **To Score In Both Halves By Teams:** 1 **1.80**  ·  2 **11.00**
 - **Win Both Halves:** 1 **2.38**  ·  2 **51.00**
 - **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **8.00**  ·  Away/Yes **21.00**  ·  Home/No **1.91**  ·  Draw/No **19.00**  ·  Away/No **19.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **3.40**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **2.88**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.38**  ·  o/no 2.5 **3.50**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **3.00**
 - **Home Corners Over/Under:**
     - 5,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**
     - 3,5: más **2.00** · menos **1.73**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.78**  ·  Menos de 4 **2.02**
 - **Away Player Shots On Target Total:** Ruben Furtado **23.00**  ·  Denis Huseinbasic **23.00**  ·  Adrian Barisic **15.00**  ·  Mario Dorgeles **26.00**  ·  Joao Aragao **26.00**  ·  Diego Rodrigues **26.00**  ·  Gustaf Lagerbielke **11.00**  ·  Pau Victor **8.00**  ·  Gabriel Martinez **41.00**  ·  Tomas Marques **29.00**  ·  Adrian Bajrami **17.00**  ·  Luz Ricardo Horta **21.00**  ·  Fran Navarro **4.33**  ·  Felipe Joao Moutinho **34.00**  ·  Jean-Baptiste Gorby **41.00**  ·  Vitor Carvalho **17.00**  ·  Bright Arrey-Mbi **26.00**  ·  Victor Gomez **51.00**  ·  Teixeira Luisinho **12.00**  ·  Diogo Travassos **41.00**  ·  Demir Tiknaz **15.00**  ·  Jovan Milosevic **4.75**  ·  Flinto Costa **19.00**  ·  Diogo Lobo **41.00**  ·  Jonas Wind **7.00**  ·  Gabriel Silva Vieira **19.00**
-- **Anytime Goal Scorer:** Ruben Furtado **2.60**  ·  Deivid Hoxha **6.50**  ·  Denis Huseinbasic **2.60**  ·  Adrian Barisic **8.50**  ·  Mario Dorgeles **3.00**  ·  Numan Ajetovikj **21.00**  ·  Joao Aragao **3.00**  ·  Zamiq Aliyev **29.00**  ·  Diego Rodrigues **4.50**  ·  Gustaf Lagerbielke **7.00**  ·  Pau Victor **1.73**  ·  Ibrahim Diabate **13.00**  ·  Gabriel Martinez **2.40**  ·  Eneo Bitri **17.00**  ·  Tomas Marques **7.00**  ·  Adrian Bajrami **8.50**  ·  Luz Ricardo Horta **1.91**  ·  Fran Navarro **1.83**  ·  Felipe Joao Moutinho **3.75**  ·  Jean-Baptiste Gorby **4.50**  ·  Vitor Carvalho **5.50**  ·  Bright Arrey-Mbi **7.00**  ·  Victor Gomez **7.00**  ·  Teixeira Luisinho **2.60**  ·  Diogo Travassos **5.00**  ·  Demir Tiknaz **4.50**  ·  Alessandro Albanese **7.00**  ·  Sergio Barcia **5.50**  ·  Jovan Milosevic **2.00**  ·  Eljon Sota **21.00**  ·  Ildi Gruda **7.00**  ·  Altin Kryeziu **21.00**  ·  Karim Loukili **7.50**  ·  Geralb Smajli **23.00**  ·  Edison Ndreca **17.00**  ·  Albano Aleksi **21.00**  ·  Jurguens Montenegro **6.50**  ·  Daniel Adjessa **5.50**  ·  Alessandro Kacbufi **23.00**  ·  Andrey Yago **21.00**  ·  Guillem Jaime **21.00**  ·  Joao Trovisco **2.30**  ·  Reis Bakalli **11.00**  ·  Flinto Costa **2.00**  ·  Diogo Lobo **5.00**  ·  da Silva Fernando Medeiros **9.50**  ·  Jonas Wind **1.91**  ·  Ledio Beqja **17.00**  ·  Gabriel Silva Vieira **2.00**
+- **Anytime Goal Scorer:** Ruben Furtado **2.60**  ·  Deivid Hoxha **5.50**  ·  Denis Huseinbasic **2.60**  ·  Adrian Barisic **8.50**  ·  Mario Dorgeles **3.00**  ·  Numan Ajetovikj **21.00**  ·  Joao Aragao **3.00**  ·  Zamiq Aliyev **29.00**  ·  Diego Rodrigues **4.33**  ·  Gustaf Lagerbielke **7.00**  ·  Pau Victor **1.67**  ·  Ibrahim Diabate **13.00**  ·  Gabriel Martinez **2.40**  ·  Eneo Bitri **17.00**  ·  Tomas Marques **7.00**  ·  Adrian Bajrami **8.50**  ·  Luz Ricardo Horta **1.91**  ·  Fran Navarro **1.83**  ·  Felipe Joao Moutinho **3.75**  ·  Jean-Baptiste Gorby **4.33**  ·  Vitor Carvalho **5.50**  ·  Bright Arrey-Mbi **7.00**  ·  Victor Gomez **7.00**  ·  Teixeira Luisinho **2.60**  ·  Diogo Travassos **5.00**  ·  Demir Tiknaz **4.33**  ·  Alessandro Albanese **7.00**  ·  Sergio Barcia **5.50**  ·  Jovan Milosevic **2.00**  ·  Eljon Sota **21.00**  ·  Ildi Gruda **7.00**  ·  Altin Kryeziu **21.00**  ·  Karim Loukili **7.50**  ·  Geralb Smajli **23.00**  ·  Edison Ndreca **17.00**  ·  Albano Aleksi **21.00**  ·  Jurguens Montenegro **5.50**  ·  Daniel Adjessa **5.50**  ·  Alessandro Kacbufi **23.00**  ·  Andrey Yago **21.00**  ·  Guillem Jaime **21.00**  ·  Joao Trovisco **2.25**  ·  Reis Bakalli **11.00**  ·  Flinto Costa **2.00**  ·  Diogo Lobo **5.00**  ·  da Silva Fernando Medeiros **8.50**  ·  Jonas Wind **1.91**  ·  Ledio Beqja **17.00**  ·  Gabriel Silva Vieira **2.00**
 
 ## Estadísticas de equipo
 | | SC Braga (total) | SC Braga en casa | Egnatia Rrogozhinë (total) | Egnatia Rrogozhinë fuera |

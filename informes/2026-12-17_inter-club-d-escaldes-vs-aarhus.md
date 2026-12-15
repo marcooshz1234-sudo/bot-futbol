@@ -1,14 +1,14 @@
 # Inter Club d'Escaldes – Aarhus
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Estadi de la FAF
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 11:03_
+_Actualizadas: 15/12 17:28_
 
-- **1X2:** 1 **5.50**  ·  X **4.33**  ·  2 **1.53**
-- **Doble oportunidad:** 1X **2.38**  ·  12 **1.22**  ·  X2 **1.14**
-- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
+- **1X2:** 1 **5.25**  ·  X **4.20**  ·  2 **1.55**
+- **Doble oportunidad:** 1X **2.38**  ·  12 **1.22**  ·  X2 **1.17**
+- **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
     - 2,5: más **1.57** · menos **2.35**
@@ -16,11 +16,11 @@ _Actualizadas: 15/12 11:03_
     - 4,5: más **4.00** · menos **1.22**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.25** · menos **3.75**
+    - 0,5: más **1.28** · menos **3.50**
     - 1,5: más **2.25** · menos **1.57**
     - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
-    - 0,5: más **1.44** · menos **2.62**
+    - 0,5: más **1.50** · menos **2.50**
     - 1,5: más **3.40** · menos **1.30**
     - 2,5: más **10.00** · menos **1.06**
 - **Goles del visitante:**
@@ -44,7 +44,7 @@ _Actualizadas: 15/12 11:03_
 - **To Win Either Half:** 1 **2.75**  ·  2 **1.30**
 - **To Score In Both Halves By Teams:** 1 **5.50**  ·  2 **2.20**
 - **Win Both Halves:** 1 **21.00**  ·  2 **3.75**
-- **Results/Both Teams Score:** Home/Yes **9.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **2.88**  ·  Home/No **11.00**  ·  Draw/No **17.00**  ·  Away/No **3.00**
+- **Results/Both Teams Score:** Home/Yes **9.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **3.00**  ·  Home/No **11.00**  ·  Draw/No **17.00**  ·  Away/No **3.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **3.00**
 - **Home Corners Over/Under:**
     - 3,5: más **1.83** · menos **1.83**
@@ -52,7 +52,7 @@ _Actualizadas: 15/12 11:03_
     - 5,5: más **2.00** · menos **1.73**
 - **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.05**  ·  Menos de 4 **2.50**  ·  Más de 4.5 **2.08**  ·  Menos de 4.5 **1.72**
 - **Away Player Shots On Target Total:** Colin Rosler **13.00**  ·  Marc Jurado **151.00**  ·  Magnus Nordengen Knudsen **41.00**
-- **Anytime Goal Scorer:** Frederik Emmery **3.40**  ·  Oskar Haugstrup **5.00**  ·  Stefen Tchamche **2.00**  ·  Christian Storch **7.50**  ·  David Lopez **8.50**  ·  Juan Camara **4.50**  ·  Daniel Gretarsson **7.50**  ·  Mikael Anderson **4.50**  ·  Tobias Bech **2.00**  ·  Gift Links **3.25**  ·  Kristian Arnstad **2.30**  ·  Eric Kahl **6.50**  ·  Frederik Tingager **9.50**  ·  Luka Callo **7.50**  ·  Nicolai Poulsen **5.00**  ·  Jacob Andersen **11.00**  ·  Callum McCowatt **2.00**  ·  Kevin Yakob **2.88**  ·  Angel De La Torre **5.00**  ·  Alex Sanchez **13.00**  ·  Marc Rodriguez **11.00**  ·  Tomas Oli Kristjansson **2.88**  ·  Robin Lafarge **17.00**  ·  Zander Grantzau **7.50**  ·  Rasmus Carstensen **4.50**  ·  Jens Jonsson **6.50**  ·  Janni-Luca Serra **2.50**  ·  Sebastian Jorgensen **2.88**  ·  Colin Rosler **7.50**  ·  James Bogere **2.20**  ·  Markus Solbakken **6.50**  ·  Hamza Sengooba **7.50**  ·  Mouhammade Camara **7.50**  ·  Maurizio Pochettino **5.00**  ·  Marc Jurado **17.00**  ·  Antonio Otegui **9.50**  ·  Faysal Chouaib **3.25**  ·  Anwar Hernandez **13.00**  ·  Soule Sidibe **4.50**  ·  Lamine Diaby **8.50**  ·  Borja Arellano **3.25**  ·  Alex Aizbitarte Kaxe **2.88**  ·  Hermann Rafinha **3.60**  ·  Madueno Victor Alonso **4.50**  ·  Yerai Davila **4.50**  ·  Domingo Berlanga **5.00**  ·  Pablo Molina **7.50**  ·  Jaouad Erraji **13.00**  ·  Kleber Leite Filho **11.00**  ·  Marc Vargas **11.00**  ·  Alex Prelado **3.75**  ·  Torres Jilmar **11.00**  ·  Arnau Luque Martos **9.50**  ·  Adrian Gomes **11.00**  ·  Tobias Molgaard **7.50**  ·  Magnus Nordengen Knudsen **5.00**
+- **Anytime Goal Scorer:** Frederik Emmery **3.40**  ·  Oskar Haugstrup **5.00**  ·  Stefen Tchamche **2.00**  ·  Christian Storch **7.50**  ·  David Lopez **8.50**  ·  Juan Camara **4.50**  ·  Daniel Gretarsson **7.50**  ·  Mikael Anderson **4.50**  ·  Tobias Bech **2.00**  ·  Gift Links **3.25**  ·  Kristian Arnstad **2.30**  ·  Eric Kahl **6.50**  ·  Frederik Tingager **9.50**  ·  Luka Callo **7.50**  ·  Nicolai Poulsen **5.00**  ·  Jacob Andersen **11.00**  ·  Callum McCowatt **2.00**  ·  Kevin Yakob **3.00**  ·  Angel De La Torre **5.00**  ·  Alex Sanchez **13.00**  ·  Marc Rodriguez **13.00**  ·  Tomas Oli Kristjansson **3.00**  ·  Robin Lafarge **17.00**  ·  Zander Grantzau **7.50**  ·  Rasmus Carstensen **4.50**  ·  Jens Jonsson **6.50**  ·  Janni-Luca Serra **2.50**  ·  Sebastian Jorgensen **3.00**  ·  Colin Rosler **7.50**  ·  James Bogere **2.20**  ·  Markus Solbakken **6.50**  ·  Hamza Sengooba **7.50**  ·  Mouhammade Camara **7.50**  ·  Maurizio Pochettino **5.00**  ·  Marc Jurado **17.00**  ·  Antonio Otegui **9.50**  ·  Faysal Chouaib **3.25**  ·  Anwar Hernandez **13.00**  ·  Soule Sidibe **4.50**  ·  Lamine Diaby **8.50**  ·  Borja Arellano **3.25**  ·  Alex Aizbitarte Kaxe **3.00**  ·  Hermann Rafinha **3.60**  ·  Madueno Victor Alonso **4.50**  ·  Yerai Davila **4.50**  ·  Domingo Berlanga **5.00**  ·  Pablo Molina **7.50**  ·  Jaouad Erraji **13.00**  ·  Kleber Leite Filho **13.00**  ·  Marc Vargas **13.00**  ·  Alex Prelado **4.00**  ·  Torres Jilmar **11.00**  ·  Arnau Luque Martos **9.50**  ·  Adrian Gomes **13.00**  ·  Tobias Molgaard **7.50**  ·  Magnus Nordengen Knudsen **5.00**
 
 ## Estadísticas de equipo
 | | Inter Club d'Escaldes (total) | Inter Club d'Escaldes en casa | Aarhus (total) | Aarhus fuera |

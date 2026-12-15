@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15 11:07",
+ "generado": "2026-12-15 17:32",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -76,7 +76,7 @@
        "frecuencia": 0.7,
        "ventaja": 0.176,
        "detalle": "Napoli (en contra) 7/10 · Fiorentina 7/10",
-       "valor_mercado": 0.044,
+       "valor_mercado": 0.055,
        "movimiento": -0.132,
        "cuota_inicial": 2.2,
        "prob_aprendida": 0.542
@@ -96,8 +96,8 @@
        "frecuencia": 0.727,
        "ventaja": 0.187,
        "detalle": "Køge W 5/6 · SL Benfica W 3/5",
-       "valor_mercado": -0.011,
-       "prob_aprendida": 0.617
+       "valor_mercado": 0.022,
+       "prob_aprendida": 0.602
       },
       {
        "partido_id": 1638329,
@@ -190,7 +190,7 @@
        "frecuencia": 0.65,
        "ventaja": 0.126,
        "detalle": "Kauno Žalgiris 6/10 · SC Freiburg (en contra) 7/10",
-       "valor_mercado": -0.045,
+       "valor_mercado": -0.035,
        "prob_xg": 0.661,
        "xg_esperado": 3.11,
        "prob_aprendida": 0.649
@@ -237,7 +237,7 @@
        "frecuencia": 0.706,
        "ventaja": 0.182,
        "detalle": "Atalanta 7/10 · Mjallby AIF 5/7",
-       "valor_mercado": 0.384,
+       "valor_mercado": 0.326,
        "prob_aprendida": 0.612
       },
       {
@@ -269,15 +269,17 @@
        "opcion": "Draw/Away",
        "tipo": "resultado",
        "texto": "Brann o empate",
-       "cuota": 2.25,
+       "cuota": 2.2,
        "frecuencia": 0.7,
-       "ventaja": 0.256,
+       "ventaja": 0.245,
        "detalle": "Gent 6/10 · Brann 8/10",
-       "valor_mercado": 0.023,
-       "prob_aprendida": 0.496
+       "valor_mercado": 0.0,
+       "movimiento": -0.022,
+       "cuota_inicial": 2.25,
+       "prob_aprendida": 0.512
       }
      ],
-     "cuota": 7.43,
+     "cuota": 7.27,
      "titulo": "🟢 COMBI CONFERENCE",
      "liga": "Conference"
     }

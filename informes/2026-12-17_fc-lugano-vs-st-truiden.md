@@ -1,13 +1,13 @@
 # FC Lugano – St. Truiden
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · AIL Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 11:03_
+_Actualizadas: 15/12 17:28_
 
 - **1X2:** 1 **2.15**  ·  X **3.75**  ·  2 **3.10**
-- **Doble oportunidad:** 1X **1.36**  ·  12 **1.28**  ·  X2 **1.67**
+- **Doble oportunidad:** 1X **1.36**  ·  12 **1.25**  ·  X2 **1.67**
 - **Ambos marcan:** Sí **1.44**  ·  No **2.62**
 - **Goles más/menos:**
     - 1,5: más **1.14** · menos **5.50**
@@ -44,7 +44,7 @@ _Actualizadas: 15/12 11:03_
 - **To Win Either Half:** 1 **1.57**  ·  2 **1.83**
 - **To Score In Both Halves By Teams:** 1 **2.62**  ·  2 **3.40**
 - **Win Both Halves:** 1 **6.50**  ·  2 **10.00**
-- **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.75**  ·  Home/No **4.50**  ·  Draw/No **17.00**  ·  Away/No **7.00**
+- **Results/Both Teams Score:** Home/Yes **3.50**  ·  Draw/Yes **4.33**  ·  Away/Yes **4.75**  ·  Home/No **4.50**  ·  Draw/No **19.00**  ·  Away/No **7.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.73**  ·  o/no 2.5 **9.00**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **3.25**
 - **Home Corners Over/Under:**
     - 4,5: más **1.91** · menos **1.80**

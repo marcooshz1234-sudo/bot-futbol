@@ -1,14 +1,14 @@
 # Gent – Brann
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Planet Group Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 17:29._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 11:03_
+_Actualizadas: 15/12 17:28_
 
-- **1X2:** 1 **1.62**  ·  X **4.33**  ·  2 **4.75**
-- **Doble oportunidad:** 1X **1.18**  ·  12 **1.20**  ·  X2 **2.25**
-- **Ambos marcan:** Sí **1.57**  ·  No **2.25**
+- **1X2:** 1 **1.65**  ·  X **4.33**  ·  2 **4.50**
+- **Doble oportunidad:** 1X **1.18**  ·  12 **1.20**  ·  X2 **2.20**
+- **Ambos marcan:** Sí **1.53**  ·  No **2.38**
 - **Goles más/menos:**
     - 1,5: más **1.14** · menos **5.50**
     - 2,5: más **1.50** · menos **2.50**
@@ -34,19 +34,19 @@ _Actualizadas: 15/12 11:03_
     - 10: más **1.80** · menos **2.00**
     - 10,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **1.73**  ·  X **8.50**  ·  2 **2.40**
-- **1X2 descanso:** 1 **2.10**  ·  X **2.60**  ·  2 **4.75**
+- **1X2 descanso:** 1 **2.10**  ·  X **2.50**  ·  2 **4.50**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.14** · menos **5.50**
     - 1,5: más **1.73** · menos **2.00**
-    - 2,5: más **3.40** · menos **1.30**
-    - 3,5: más **8.00** · menos **1.08**
+    - 2,5: más **3.25** · menos **1.33**
+    - 3,5: más **7.00** · menos **1.10**
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
-- **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
+- **Both Teams To Score - Second Half:** Sí **2.62**  ·  No **1.44**
 - **To Win Either Half:** 1 **1.33**  ·  2 **2.50**
 - **To Score In Both Halves By Teams:** 1 **2.20**  ·  2 **4.33**
 - **Win Both Halves:** 1 **4.33**  ·  2 **17.00**
-- **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **5.00**  ·  Away/Yes **7.00**  ·  Home/No **3.40**  ·  Draw/No **19.00**  ·  Away/No **10.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **3.25**
+- **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **4.75**  ·  Away/Yes **7.00**  ·  Home/No **3.40**  ·  Draw/No **19.00**  ·  Away/No **10.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **7.00**  ·  u/yes 2.5 **8.50**  ·  u/no 2.5 **3.25**
 - **Home Corners Over/Under:**
     - 5,5: más **1.91** · menos **1.80**
 - **Away Corners Over/Under:**
