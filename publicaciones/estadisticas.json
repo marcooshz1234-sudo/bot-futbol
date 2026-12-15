@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 17:38",
+ "actualizado": "2026-12-15 17:49",
  "redes": {
   "instagram": {
    "seguidores": 62,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4516,
-   "hoy": 16,
+   "seguidores": 4517,
+   "hoy": 17,
    "serie": [
     4469,
     4477,
@@ -24,7 +24,7 @@
     4481,
     4487,
     4500,
-    4516
+    4517
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5153,
- "total_hoy": 19,
+ "total": 5154,
+ "total_hoy": 20,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "17:42",
+  "hora": "18:00",
   "dia": "2026-12-15",
-  "titulo": "Reto escalera · día 5/7"
+  "titulo": "Pick de hoy, con datos detrás"
  },
  "ayer": {
   "aciertos": 3,
@@ -390,7 +390,7 @@
   },
   "2026-12-15": {
    "instagram": 62,
-   "threads": 4516,
+   "threads": 4517,
    "facebook": 1,
    "telegram": 574
   }
