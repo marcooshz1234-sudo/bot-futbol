@@ -1,33 +1,5 @@
 {
  "avisados": [
-  "clave|2026-12-04-estrella-1552844|1552844|Away Player Shots|Warren Zaire Emery - 1|D. Doué",
-  "clave|2026-12-04-estrella-1552844|1552844|Away Player Shots|Warren Zaire Emery - 1|Fabián Ruiz",
-  "clave|2026-12-04-ganadores-resto|1550218|Match Winner|Away|D. Malen",
-  "clave|2026-12-04-ganadores-resto|1550218|Match Winner|Away|M. Soulé",
-  "clave|2026-12-04-ganadores-resto|1552844|Match Winner|Away|D. Doué",
-  "clave|2026-12-04-ganadores-resto|1552844|Match Winner|Away|Fabián Ruiz",
-  "clave|2026-12-04-ganadores-resto|1575239|Match Winner|Home|J. Kimmich",
-  "clave|2026-12-04-loca-th-0030-x100|1550218|Total - Home|Over 1.5|F. Bernardeschi",
-  "clave|2026-12-04-loca-th-0030-x100|1550218|Total - Home|Over 1.5|Juan Miranda",
-  "clave|2026-12-04-loca-th-0030-x100|1575239|Away Player Shots|Santiago Castaneda - 1|R. Obermair",
-  "clave|2026-12-04-loca-th-0200-reto|1550218|To Win Either Half|Home|F. Bernardeschi",
-  "clave|2026-12-04-loca-th-0200-reto|1550218|To Win Either Half|Home|Juan Miranda",
-  "clave|2026-12-04-loca-th-0200-reto|1575239|Total - Away|Over 1.5|R. Obermair",
-  "clave|2026-12-04-loca-th-0300-x50|1550218|Total - Home|Over 1.5|F. Bernardeschi",
-  "clave|2026-12-04-loca-th-0300-x50|1550218|Total - Home|Over 1.5|Juan Miranda",
-  "clave|2026-12-04-loca-th-0400-x500|1575239|Total - Away|Over 1.5|R. Obermair",
-  "clave|2026-12-04-loca-th-0500-x1000|1550218|Total - Home|Over 1.5|F. Bernardeschi",
-  "clave|2026-12-04-loca-th-0500-x1000|1550218|Total - Home|Over 1.5|Juan Miranda",
-  "clave|2026-12-04-loca-th-0600-x100|1575239|To Win Either Half|Away|R. Obermair",
-  "clave|2026-12-04-loca-th-0700-x500|1550218|Match Winner|Home|F. Bernardeschi",
-  "clave|2026-12-04-loca-th-0700-x500|1550218|Match Winner|Home|Juan Miranda",
-  "clave|2026-12-04-loca-th-noche-2100-x100|1550218|Home Player Shots|Jens Odgaard - 2|F. Bernardeschi",
-  "clave|2026-12-04-loca-th-noche-2100-x100|1550218|Home Player Shots|Jens Odgaard - 2|Juan Miranda",
-  "clave|2026-12-04-loca-th-noche-2100-x100|1552844|Anytime Goal Scorer|Senny Mayulu|D. Doué",
-  "clave|2026-12-04-loca-th-noche-2100-x100|1552844|Anytime Goal Scorer|Senny Mayulu|Fabián Ruiz",
-  "clave|2026-12-04-loca-th-noche-2100-x100|1575239|Away Player Shots|Laurin Curda - 1|R. Obermair",
-  "clave|2026-12-04-loca-th-noche-2100-x100|1575239|Total - Away|Over 0.5|R. Obermair",
-  "clave|2026-12-04-loca-th-noche-2100-x100|1575562|Total - Away|Over 0.5|Raphael Guzzo",
   "clave|2026-12-04-loca-th-noche-2130-duelo|1552844|Away Player Shots|Achraf Hakimi - 2|D. Doué",
   "clave|2026-12-04-loca-th-noche-2130-duelo|1552844|Away Player Shots|Achraf Hakimi - 2|Fabián Ruiz",
   "clave|2026-12-04-loca-th-noche-2200-x50|1550218|Home Player Shots|Jens Odgaard - 2|F. Bernardeschi",
@@ -486,6 +458,34 @@
   "clave|2026-12-14-loca-th-1930-reto|1557512|To Win Either Half|Home|M. Belloumi",
   "clave|2026-12-14-loca-th-2030-x500|1557512|To Win Either Half|Home|M. Belloumi",
   "clave|2026-12-14-loca-th-noche-2200-x50|1557512|Total - Home|Over 0.5|M. Belloumi",
+  "clave|2026-12-15-ganadores-copa|1654361|Match Winner|Away|Adrián Niño Heredia",
+  "clave|2026-12-15-ganadores-copa|1654361|Match Winner|Away|David Larrubia",
+  "clave|2026-12-15-ganadores-copa|1654362|Match Winner|Away|C. Hernández",
+  "clave|2026-12-15-ganadores-copa|1654362|Match Winner|Away|Isco",
+  "clave|2026-12-15-loca-th-0030-x100|1654361|To Win Either Half|Away|Adrián Niño Heredia",
+  "clave|2026-12-15-loca-th-0030-x100|1654361|To Win Either Half|Away|David Larrubia",
+  "clave|2026-12-15-loca-th-0100-lista-gana|1654362|Match Winner|Away|C. Hernández",
+  "clave|2026-12-15-loca-th-0100-lista-gana|1654362|Match Winner|Away|Isco",
+  "clave|2026-12-15-loca-th-1000-x50|1654361|To Win Either Half|Away|Adrián Niño Heredia",
+  "clave|2026-12-15-loca-th-1000-x50|1654361|To Win Either Half|Away|David Larrubia",
+  "clave|2026-12-15-loca-th-1200-x50|1654361|To Win Either Half|Away|Adrián Niño Heredia",
+  "clave|2026-12-15-loca-th-1200-x50|1654361|To Win Either Half|Away|David Larrubia",
+  "clave|2026-12-15-loca-th-1400-x50|1654361|To Win Either Half|Away|Adrián Niño Heredia",
+  "clave|2026-12-15-loca-th-1400-x50|1654361|To Win Either Half|Away|David Larrubia",
+  "clave|2026-12-15-loca-th-1630-x50|1654361|To Win Either Half|Away|Adrián Niño Heredia",
+  "clave|2026-12-15-loca-th-1630-x50|1654361|To Win Either Half|Away|David Larrubia",
+  "clave|2026-12-15-loca-th-noche-2100-x100|1654361|Total - Away|Over 1.5|Adrián Niño Heredia",
+  "clave|2026-12-15-loca-th-noche-2100-x100|1654361|Total - Away|Over 1.5|David Larrubia",
+  "clave|2026-12-15-loca-th-noche-2130-lista-gana|1654362|Match Winner|Away|C. Hernández",
+  "clave|2026-12-15-loca-th-noche-2130-lista-gana|1654362|Match Winner|Away|Isco",
+  "clave|2026-12-15-loca-th-noche-2200-x50|1654361|Total - Away|Over 1.5|Adrián Niño Heredia",
+  "clave|2026-12-15-loca-th-noche-2200-x50|1654361|Total - Away|Over 1.5|David Larrubia",
+  "clave|2026-12-15-loca-th-noche-2300-x100|1654361|Total - Away|Over 1.5|Adrián Niño Heredia",
+  "clave|2026-12-15-loca-th-noche-2300-x100|1654361|Total - Away|Over 1.5|David Larrubia",
+  "clave|2026-12-15-pick-tip-1|1654361|Total - Away|Over 1.5|Adrián Niño Heredia",
+  "clave|2026-12-15-pick-tip-1|1654361|Total - Away|Over 1.5|David Larrubia",
+  "clave|2026-12-15-pick-tip-3|1654362|Match Winner|Away|C. Hernández",
+  "clave|2026-12-15-pick-tip-3|1654362|Match Winner|Away|Isco",
   "mis|2026-11-01-athletic-real|1570433|Home Player Shots On Target Total|Robert Navarro - 1",
   "mis|2026-11-01-burgos-castellon|1569993|Away Player Shots|Alvaro Garcia - 3",
   "mis|2026-11-01-burgos-castellon|1569993|Home Player Shots|Jon Karrikaburu - 1",
@@ -1951,16 +1951,292 @@
    }
   },
   "1654361": {
-   "hora": "2026-12-15T18:24:22.589946+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-15T18:32:55.713462+01:00",
+   "xi": [
+    "Lucas Madrigal",
+    "Adrià Padillo",
+    "Marcel Sgró",
+    "Alex Cano",
+    "Arnau Campeny",
+    "Víctor Morales",
+    "Guillem Cardelus",
+    "Joan Mascaró",
+    "Teto Martín",
+    "Youssef Zayzoun",
+    "Khalid Noureddine",
+    "Carlos Lopez",
+    "Juan Fernández",
+    "Álex Pastor",
+    "Fernando Calero",
+    "Einar Galilea",
+    "Jose Salinas",
+    "Haitam Abaida",
+    "Izan Merino",
+    "Jens-Lys Cajuste",
+    "Adam Aznou",
+    "Eneko Jauregi"
+   ],
+   "banquillo": [
+    "Nil Ruiz",
+    "Enol Coto",
+    "Pedro Cancelo",
+    "Santi Pallarés Palau Ribes",
+    "Pablo Garcia Villalba",
+    "Edouard Le Moigne",
+    "Marc Anglès",
+    "Albert Tolosa Pérez",
+    "Joel Cadenas",
+    "Flavio Ribeiro",
+    "Adrián Expósito",
+    "Andrés Céspedes",
+    "Ángel Recio",
+    "Juan Berrocal",
+    "Óscar González",
+    "Ramón Enríquez",
+    "Rafa Rodríguez",
+    "Pablo Martínez",
+    "Joaquín Muñoz",
+    "Juan Cruz",
+    "Chupete",
+    "Adrián Niño"
+   ],
+   "equipos": {
+    "593": [
+     {
+      "n": "Lucas Madrigal",
+      "pos": "G"
+     },
+     {
+      "n": "Adrià Padillo",
+      "pos": "M"
+     },
+     {
+      "n": "Marcel Sgró",
+      "pos": "D"
+     },
+     {
+      "n": "Alex Cano",
+      "pos": "D"
+     },
+     {
+      "n": "Arnau Campeny",
+      "pos": "D"
+     },
+     {
+      "n": "Víctor Morales",
+      "pos": "M"
+     },
+     {
+      "n": "Guillem Cardelus",
+      "pos": "M"
+     },
+     {
+      "n": "Joan Mascaró",
+      "pos": "M"
+     },
+     {
+      "n": "Teto Martín",
+      "pos": "M"
+     },
+     {
+      "n": "Youssef Zayzoun",
+      "pos": "F"
+     },
+     {
+      "n": "Khalid Noureddine",
+      "pos": "F"
+     }
+    ],
+    "535": [
+     {
+      "n": "Carlos Lopez",
+      "pos": "G"
+     },
+     {
+      "n": "Juan Fernández",
+      "pos": "F"
+     },
+     {
+      "n": "Álex Pastor",
+      "pos": "D"
+     },
+     {
+      "n": "Fernando Calero",
+      "pos": "D"
+     },
+     {
+      "n": "Einar Galilea",
+      "pos": "D"
+     },
+     {
+      "n": "Jose Salinas",
+      "pos": "D"
+     },
+     {
+      "n": "Haitam Abaida",
+      "pos": "F"
+     },
+     {
+      "n": "Izan Merino",
+      "pos": "M"
+     },
+     {
+      "n": "Jens-Lys Cajuste",
+      "pos": "M"
+     },
+     {
+      "n": "Adam Aznou",
+      "pos": "D"
+     },
+     {
+      "n": "Eneko Jauregi",
+      "pos": "F"
+     }
+    ]
+   }
   },
   "1654362": {
-   "hora": "2026-12-15T18:24:22.589946+01:00",
-   "xi": [],
-   "banquillo": [],
-   "equipos": {}
+   "hora": "2026-12-15T18:32:55.713462+01:00",
+   "xi": [
+    "Fran Arbol",
+    "Aleix Gorjón",
+    "Unai Dufur",
+    "Luis Luengo",
+    "Guillem Rodríguez",
+    "Carlos Ramos",
+    "Juanje Rodríguez",
+    "Eudald Vergés",
+    "Fabián Urzain",
+    "Pau Mascaró",
+    "Izan Yurrieta",
+    "Manu González",
+    "Héctor Bellerín",
+    "Marc Bartra",
+    "Diego Llorente",
+    "Fran García",
+    "Facundo Bernal",
+    "Nelson Deossa",
+    "José Morante",
+    "Álvaro Fidalgo",
+    "Aitor Ruibal",
+    "Troy Parrott"
+   ],
+   "banquillo": [
+    "Iker Piedra",
+    "José Albert",
+    "Diego Moreno",
+    "Eric Gómez",
+    "José Campaña",
+    "Mauro Costa Bueso",
+    "Isaiah Navarro",
+    "Alex Hidalgo",
+    "Álvaro Alonso",
+    "Javier Carbonell",
+    "Álvaro Valles",
+    "Diego Conde",
+    "Natan",
+    "Angel Ortiz",
+    "Íker Losada",
+    "Marc Roca",
+    "Abdessamad Ezzalzouli",
+    "Rodrigo Riquelme",
+    "Isco",
+    "Cucho Hernández"
+   ],
+   "equipos": {
+    "9418": [
+     {
+      "n": "Fran Arbol",
+      "pos": "G"
+     },
+     {
+      "n": "Aleix Gorjón",
+      "pos": "D"
+     },
+     {
+      "n": "Unai Dufur",
+      "pos": "D"
+     },
+     {
+      "n": "Luis Luengo",
+      "pos": "D"
+     },
+     {
+      "n": "Guillem Rodríguez",
+      "pos": "M"
+     },
+     {
+      "n": "Carlos Ramos",
+      "pos": "M"
+     },
+     {
+      "n": "Juanje Rodríguez",
+      "pos": "M"
+     },
+     {
+      "n": "Eudald Vergés",
+      "pos": "M"
+     },
+     {
+      "n": "Fabián Urzain",
+      "pos": "F"
+     },
+     {
+      "n": "Pau Mascaró",
+      "pos": "F"
+     },
+     {
+      "n": "Izan Yurrieta",
+      "pos": "F"
+     }
+    ],
+    "543": [
+     {
+      "n": "Manu González",
+      "pos": "G"
+     },
+     {
+      "n": "Héctor Bellerín",
+      "pos": "D"
+     },
+     {
+      "n": "Marc Bartra",
+      "pos": "D"
+     },
+     {
+      "n": "Diego Llorente",
+      "pos": "D"
+     },
+     {
+      "n": "Fran García",
+      "pos": "D"
+     },
+     {
+      "n": "Facundo Bernal",
+      "pos": "M"
+     },
+     {
+      "n": "Nelson Deossa",
+      "pos": "M"
+     },
+     {
+      "n": "José Morante",
+      "pos": "M"
+     },
+     {
+      "n": "Álvaro Fidalgo",
+      "pos": "M"
+     },
+     {
+      "n": "Aitor Ruibal",
+      "pos": "M"
+     },
+     {
+      "n": "Troy Parrott",
+      "pos": "F"
+     }
+    ]
+   }
   }
  }
 }
