@@ -10228,7 +10228,14 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "foto_tg": "publicaciones/media/2026-12-15-pick-tip-3.tg.jpg",
     "enviado": "2026-12-15T18:33",
-    "mensaje_id": 882
+    "mensaje_id": 882,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-15-pick-tip-4",
