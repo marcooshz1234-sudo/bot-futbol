@@ -1,288 +1,4 @@
 {
-  "2026-11-16": {
-    "dia": "2026-11-16",
-    "total": 44,
-    "cuentas": {
-      "verde": 8,
-      "rojo": 32,
-      "pendiente": 4,
-      "sin_datos": 0,
-      "no_jugo": 0,
-      "sin_resolver": 4
-    },
-    "combis": [
-      {
-        "id": "2026-11-16-ganadores-nations",
-        "titulo": "🏆 NATIONS LEAGUE - GANADORES",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-loca-th-0300-x100",
-        "titulo": "💯 LA CENTENARIA x87,32 💯",
-        "estado": "pendiente",
-        "cuota": 87.32
-      },
-      {
-        "id": "2026-11-16-pick-tip-1",
-        "titulo": "Este nos encanta para hoy 🔥",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-loca-th-0400-x100",
-        "titulo": "🔥 COMBI POR 96,60 🔥",
-        "estado": "rojo",
-        "cuota": 96.6
-      },
-      {
-        "id": "2026-11-16-loca-th-0500-ganaambos",
-        "titulo": "⚽🏆 GANA Y AMBOS MARCAN 🏆⚽",
-        "estado": "rojo",
-        "cuota": 94.1
-      },
-      {
-        "id": "2026-11-16-loca-th-0600-lista-corners",
-        "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-loca-th-0700-duelo",
-        "titulo": "⚔️ EL DUELO DE TIROS ⚔️",
-        "estado": "rojo",
-        "cuota": 2.13
-      },
-      {
-        "id": "2026-11-16-loca-th-0800-x50",
-        "titulo": "🤑 COMBI x44,60 🤑",
-        "estado": "rojo",
-        "cuota": 44.6
-      },
-      {
-        "id": "2026-11-16-loca-th-1000-x500",
-        "titulo": "💎 COMBI x440 💎",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-pick-m1",
-        "titulo": "Pick del día 🍀",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-pick-tip-2",
-        "titulo": "Os dejo otro pick que pinta muy bien 👀",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-escalera",
-        "titulo": "🪜 Reto escalera · Día 1/7",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-loca-th-1130-lista-gana",
-        "titulo": "🏆 LOS FAVORITOS DEL DÍA 🏆",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-loca-th-1300-reto",
-        "titulo": "💶 RETO: DE 1€ A 721€ 💶",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-combi-m",
-        "titulo": "Vamos con la combi del lunes familia 🔥",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-pick-tip-4",
-        "titulo": "Otro para esta noche, de los que nos gustan mucho 🔥",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-loca-th-1400-tiros-b",
-        "titulo": "🎯 COMBI DE TIROS · ALEMANIA vs PAÍSES BAJOS 🎯",
-        "estado": "rojo",
-        "cuota": 5.95
-      },
-      {
-        "id": "2026-11-16-boleto-personal",
-        "titulo": "🎯 MI COMBINADA PERSONAL DE HOY 🔥",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-boleto-gana-ambos",
-        "titulo": "💶 DE 1€ A 176€ 💶",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-boleto-larga",
-        "titulo": "🔥 MI LARGA DE HOY · x53 🔥",
-        "estado": "rojo",
-        "cuota": 53.4
-      },
-      {
-        "id": "2026-11-16-boleto-propia-th",
-        "titulo": "🎯 MI COMBINADA DE HOY · x24,8 🔥",
-        "estado": "pendiente",
-        "cuota": 24.85
-      },
-      {
-        "id": "2026-11-16-boleto-aumento-th",
-        "titulo": "🚀 CON EL 30 % DE AUMENTO DE BET365 🚀",
-        "estado": "rojo",
-        "cuota": 9.75
-      },
-      {
-        "id": "2026-11-16-boleto-l1-th",
-        "titulo": "🔥 LARGA CON CABEZA · x31,9 🔥",
-        "estado": "rojo",
-        "cuota": 31.88
-      },
-      {
-        "id": "2026-11-16-loca-th-1530-x100",
-        "titulo": "🔥 COMBI POR 60,08 🔥",
-        "estado": "rojo",
-        "cuota": 13.36
-      },
-      {
-        "id": "2026-11-16-boleto-personal-th",
-        "titulo": "🎯 MI COMBINADA PERSONAL · x14 🔥",
-        "estado": "verde",
-        "cuota": 14.13
-      },
-      {
-        "id": "2026-11-16-boleto-b-th",
-        "titulo": "🎯 OTRA DE JUGADORES · x12,9 🔥",
-        "estado": "rojo",
-        "cuota": 12.87
-      },
-      {
-        "id": "2026-11-16-pick-tip-7",
-        "titulo": "Uno más para esta tarde 🔥",
-        "estado": "pendiente",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-combi-partido-m-1528990",
-        "titulo": "Os dejo la combi del Alemania – Países Bajos 🇩🇪🔥",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-boleto-c-th",
-        "titulo": "🎯 LA CORTITA · x5,4 🔥",
-        "estado": "rojo",
-        "cuota": 5.4
-      },
-      {
-        "id": "2026-11-16-loca-th-1630-escudos",
-        "titulo": "🔥 COMBI DEL ALBACETE – CELTA DE VIGO II 🔥",
-        "estado": "rojo",
-        "cuota": 7.32
-      },
-      {
-        "id": "2026-11-16-loca-th-1630-x1000-b",
-        "titulo": "🎰 LA MILLONARIA x1.268 🎰",
-        "estado": "rojo",
-        "cuota": 1.268
-      },
-      {
-        "id": "2026-11-16-loca-th-1700-escudos",
-        "titulo": "🔥 COMBI DEL GRECIA – SERBIA 🔥",
-        "estado": "rojo",
-        "cuota": 2.74
-      },
-      {
-        "id": "2026-11-16-loca-th-1730-escudos",
-        "titulo": "🔥 COMBI DEL SUIZA – ESCOCIA 🔥",
-        "estado": "rojo",
-        "cuota": 5.58
-      },
-      {
-        "id": "2026-11-16-pick-m2",
-        "titulo": "Pick que nos gusta mucho para hoy 👀",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-loca-th-1830-hora",
-        "titulo": "⏰ TODO A LAS 20:45 ⏰",
-        "estado": "rojo",
-        "cuota": 6.28
-      },
-      {
-        "id": "2026-11-16-loca-th-1900-x50",
-        "titulo": "🤑 COMBI x66,32 🤑",
-        "estado": "rojo",
-        "cuota": 66.32
-      },
-      {
-        "id": "2026-11-16-loca-th-1930-tapados",
-        "titulo": "🐶 LA DE LOS TAPADOS 🐶",
-        "estado": "rojo",
-        "cuota": 15.47
-      },
-      {
-        "id": "2026-11-17-loca-th-noche-2100-x100",
-        "titulo": "🔥 COMBI POR 93,48 🔥",
-        "estado": "rojo",
-        "cuota": 93.48
-      },
-      {
-        "id": "2026-11-17-loca-th-noche-2200-lista-ambos",
-        "titulo": "⚽ AMBOS MARCAN MAÑANA ⚽",
-        "estado": "verde",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-17-loca-th-noche-2300-x50",
-        "titulo": "🤑 COMBI x51,16 🤑",
-        "estado": "rojo",
-        "cuota": 51.16
-      },
-      {
-        "id": "2026-11-16-balance-auto",
-        "titulo": "📊 RESUMEN DEL LUNES 🍀",
-        "estado": "pendiente",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-16-pick-tip-10",
-        "titulo": "Vamos con otro pick, familia 👇",
-        "estado": "rojo",
-        "cuota": null
-      },
-      {
-        "id": "2026-11-17-loca-th-noche-2330-escudos",
-        "titulo": "🔥 COMBI DEL DINAMARCA – NORUEGA 🔥",
-        "estado": "rojo",
-        "cuota": 2.92
-      },
-      {
-        "id": "2026-11-16-pick-tip-3",
-        "titulo": "Para esta noche, una que nos gusta mucho 👀",
-        "estado": "verde",
-        "cuota": null
-      }
-    ],
-    "picks": {
-      "verde": 59,
-      "rojo": 67,
-      "total": 146
-    },
-    "texto": "📊 BALANCE DEL LUNES: 8 DE 40 EN VERDE 📊\n\n❌ 🏆 NATIONS LEAGUE - GANADORES\n⏳ 💯 LA CENTENARIA x87,32 💯 · 87,32 · pendiente\n✅ Este nos encanta para hoy 🔥\n❌ 🔥 COMBI POR 96,60 🔥 · 96,60\n❌ ⚽🏆 GANA Y AMBOS MARCAN 🏆⚽ · 94,10\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ ⚔️ EL DUELO DE TIROS ⚔️ · 2,13\n❌ 🤑 COMBI x44,60 🤑 · 44,60\n❌ 💎 COMBI x440 💎\n✅ Pick del día 🍀\n✅ Os dejo otro pick que pinta muy bien 👀\n❌ 🪜 Reto escalera · Día 1/7\n❌ 🏆 LOS FAVORITOS DEL DÍA 🏆\n❌ 💶 RETO: DE 1€ A 721€ 💶\n❌ Vamos con la combi del lunes familia 🔥\n✅ Otro para esta noche, de los que nos gustan mucho 🔥\n❌ 🎯 COMBI DE TIROS · ALEMANIA vs PAÍSES BAJOS 🎯 · 5,95\n✅ 🎯 MI COMBINADA PERSONAL DE HOY 🔥\n❌ 💶 DE 1€ A 176€ 💶\n❌ 🔥 MI LARGA DE HOY · x53 🔥 · 53,40\n⏳ 🎯 MI COMBINADA DE HOY · x24,8 🔥 · 24,85 · pendiente\n❌ 🚀 CON EL 30 % DE AUMENTO DE BET365 🚀 · 9,75\n❌ 🔥 LARGA CON CABEZA · x31,9 🔥 · 31,88\n❌ 🔥 COMBI POR 60,08 🔥 · 13,36\n✅ 🎯 MI COMBINADA PERSONAL · x14 🔥 · 14,13\n❌ 🎯 OTRA DE JUGADORES · x12,9 🔥 · 12,87\n⏳ Uno más para esta tarde 🔥 · pendiente\n❌ Os dejo la combi del Alemania – Países Bajos 🇩🇪🔥\n❌ 🎯 LA CORTITA · x5,4 🔥 · 5,40\n❌ 🔥 COMBI DEL ALBACETE – CELTA DE VIGO II 🔥 · 7,32\n❌ 🎰 LA MILLONARIA x1.268 🎰 · 1,27\n❌ 🔥 COMBI DEL GRECIA – SERBIA 🔥 · 2,74\n❌ 🔥 COMBI DEL SUIZA – ESCOCIA 🔥 · 5,58\n❌ Pick que nos gusta mucho para hoy 👀\n❌ ⏰ TODO A LAS 20:45 ⏰ · 6,28\n❌ 🤑 COMBI x66,32 🤑 · 66,32\n❌ 🐶 LA DE LOS TAPADOS 🐶 · 15,47\n❌ 🔥 COMBI POR 93,48 🔥 · 93,48\n✅ ⚽ AMBOS MARCAN MAÑANA ⚽\n❌ 🤑 COMBI x51,16 🤑 · 51,16\n⏳ 📊 RESUMEN DEL LUNES 🍀 · pendiente\n❌ Vamos con otro pick, familia 👇\n❌ 🔥 COMBI DEL DINAMARCA – NORUEGA 🔥 · 2,92\n✅ Para esta noche, una que nos gusta mucho 👀\n\n✅ 8 acertadas · ❌ 32 falladas · ⏳ 4 sin resolver"
-  },
   "2026-11-17": {
     "dia": "2026-11-17",
     "total": 33,
@@ -6070,5 +5786,31 @@
       "total": 24
     },
     "texto": "📊 BALANCE DEL MARTES: 3 DE 16 EN VERDE 📊\n\n❌ 🤑 LA CENTENARIA x33,46 🤑 · 33,46\n❌ 👑 LOS FAVORITOS DEL DÍA 👑\n❌ 🕘 TODO A LAS 21:00 🕘 · 7,05\n❌ 🏆 MARTES | COPA DEL REY - GANADORES ⚽\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 COMBI x18,29 🧨 · 18,29\n⏳ Gana el Sevilla · 1,60 · pendiente\n❌ ⏳ TODO A LAS 21:00 ⏳ · 3,95\n❌ 🪜 Reto escalera · Día 5/7\n❌ 🎰 LA DE x18,29 🎰 · 18,29\n⏳ Gana el Real Betis · 1,38 · pendiente\n❌ Malaga marca 2 o más · 1,91\n⏳ Más de 2,5 goles en Antequera–Villarreal · 1,50 · pendiente\n❌ Vamos con la combi del martes familia 🔥\n❌ ⏰ TODO A LAS 21:00 ⏰ · 3,95\n❌ 🤑 COMBI x18,29 🤑 · 18,29\n✅ Marca el Palermo · 1,62\n✅ Marca el Cartagena · 1,50\n✅ El Cartagena saca más de 2 córners · 1,50\n⏳ 🎰 LA CENTENARIA x28,87 🎰 · 28,87 · pendiente\n⏳ 🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽ · pendiente\n⏳ 🤺 EL DUELO DE TIROS 🤺 · 2,31 · pendiente\n⏳ 🧨 LA DE x30,58 🧨 · 30,58 · pendiente\n⏳ 🕵️ LA DE LOS TAPADOS 🕵️ · 22,57 · pendiente\n\n✅ 3 acertadas · ❌ 13 falladas · ⏳ 8 sin resolver"
+  },
+  "2026-12-16": {
+    "dia": "2026-12-16",
+    "total": 1,
+    "cuentas": {
+      "verde": 0,
+      "rojo": 0,
+      "pendiente": 1,
+      "sin_datos": 0,
+      "no_jugo": 0,
+      "sin_resolver": 1
+    },
+    "combis": [
+      {
+        "id": "2026-12-16-loca-th-0020-x100",
+        "titulo": "💰🚀 LA CENTENARIA x25,91 💰🚀",
+        "estado": "pendiente",
+        "cuota": 25.91
+      }
+    ],
+    "picks": {
+      "verde": 0,
+      "rojo": 0,
+      "total": 6
+    },
+    "texto": "📊 BALANCE DEL MIÉRCOLES: 0 DE 0 EN VERDE 📊\n\n⏳ 💰🚀 LA CENTENARIA x25,91 💰🚀 · 25,91 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 1 sin resolver"
   }
 }
