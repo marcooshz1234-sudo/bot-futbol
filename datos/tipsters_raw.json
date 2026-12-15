@@ -1490,13 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47983",
-   "fecha": "2026-12-09T22:27",
-   "texto": "✅",
-   "foto": false,
-   "visto": "2026-12-09T22:32"
-  },
-  {
    "id": "-1001468963672/47982",
    "fecha": "2026-12-09T22:27",
    "texto": "",
@@ -2986,6 +2979,14 @@
    "foto": true,
    "visto": "2026-12-15T21:10",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48192.jpg"
+  },
+  {
+   "id": "-1001468963672/48193",
+   "fecha": "2026-12-15T21:34",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-15T21:44",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48193.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -22697,14 +22698,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/197294",
-   "fecha": "2026-12-11T22:14",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-11T22:22",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197294.jpg"
-  },
-  {
    "id": "-1001233274610/197295",
    "fecha": "2026-12-11T22:29",
    "texto": "1️⃣ ¡EL SEGUNDO STAKAZO MUNDIAL DARDOS LOW COST! 🛍️\n\nEl mejor análisis del mundial cuesta solo 8.99€ y está en todas las casas de apuestas... 😌\n\nHA LLEGADO EL MOMENTO 🔥✅\n\nhttps://store.kunfupay.com/cobrich/8ZtioQmz",
@@ -24184,6 +24177,13 @@
    "foto": true,
    "visto": "2026-12-15T21:21",
    "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197495.jpg"
+  },
+  {
+   "id": "-1001233274610/197499",
+   "fecha": "2026-12-15T21:36",
+   "texto": "¡LA APUESTA MAS ESPERADA DEL DIA! 🏆\n\n🎯🌏 Dardos - Mundial de Dardos:\n\n💶 Jonny Clayton hace Mas 4.5 180s",
+   "foto": false,
+   "visto": "2026-12-15T21:44"
   }
  ],
  "Pick Maestro": [
@@ -25096,14 +25096,6 @@
   }
  ],
  "ICARDI | PICKS": [
-  {
-   "id": "-1002192352571/5405",
-   "fecha": "2026-11-21T17:44",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-11-23T15:21",
-   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5405.jpg"
-  },
   {
    "id": "-1002192352571/5404",
    "fecha": "2026-11-21T17:44",
@@ -26607,6 +26599,14 @@
    "foto": true,
    "visto": "2026-12-15T20:25",
    "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5610.jpg"
+  },
+  {
+   "id": "-1002192352571/5611",
+   "fecha": "2026-12-15T21:37",
+   "texto": "1 tiro a puerta del Bolonia, 1 gol de nuestro hombre\n\nCuota 1.61✅",
+   "foto": true,
+   "visto": "2026-12-15T21:44",
+   "foto_ruta": "datos/tipsters_fotos/ICARDI_PICKS_5611.jpg"
   }
  ],
  "Messi apuestas": [
