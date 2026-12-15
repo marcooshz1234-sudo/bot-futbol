@@ -1490,13 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47980",
-   "fecha": "2026-12-09T20:42",
-   "texto": "⏰… ¡en 15 minutos comienza nuestras apuesta!",
-   "foto": false,
-   "visto": "2026-12-09T20:52"
-  },
-  {
    "id": "-1001468963672/47981",
    "fecha": "2026-12-09T21:04",
    "texto": "✅ Real Madrid \nPendiente Dortmund",
@@ -2985,6 +2978,13 @@
    "foto": true,
    "visto": "2026-12-15T18:44",
    "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48190.jpg"
+  },
+  {
+   "id": "-1001468963672/48191",
+   "fecha": "2026-12-15T20:03",
+   "texto": "⏰… ¡En una hora comienza nuestra apuesta!",
+   "foto": false,
+   "visto": "2026-12-15T20:05"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -12044,14 +12044,6 @@
  ],
  "PABLO ANALISTA": [
   {
-   "id": "-1001393609245/16987",
-   "fecha": "2026-12-09T05:42",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-09T05:49",
-   "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_16987.jpg"
-  },
-  {
    "id": "-1001393609245/16986",
    "fecha": "2026-12-09T05:42",
    "texto": "✅",
@@ -13527,6 +13519,13 @@
    "foto": true,
    "visto": "2026-12-15T19:51",
    "foto_ruta": "datos/tipsters_fotos/PABLO_ANALISTA_17188.jpg"
+  },
+  {
+   "id": "-1001393609245/17190",
+   "fecha": "2026-12-15T19:52",
+   "texto": "",
+   "foto": false,
+   "visto": "2026-12-15T20:05"
   }
  ],
  "CREAR APUESTA CUOTA 101 MIA - SAC": [
