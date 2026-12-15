@@ -248,27 +248,15 @@
  },
  "abiertos": [
   {
-   "clave": "repe-2026-12-15-1647903|Anytime Goal Scorer|Enzo Fernandez",
-   "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0030-x100)"
-  },
-  {
-   "clave": "repe-2026-12-15-1654364|To Score In Both Halves By Teams|Away",
-   "t": "🔁 15/12: el mismo pronóstico en 7 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0030-x100, loca-th-1000-x50, loca-th-1200-x50, loca-th-1400-x50, loca-th-1630-x50)"
-  },
-  {
-   "clave": "repe-2026-12-15-1638207|Total - Home|Over 1.5",
-   "t": "🔁 15/12: el mismo pronóstico en 4 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-0030-x100, combi-loca)"
-  },
-  {
    "clave": "repe-2026-12-15-1647903|Player Fouls Committed|Enzo Fernandez - 1",
    "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2230-hora)"
   },
   {
-   "clave": "repe-2026-12-15-1654361|Total - Away|Over 1.5",
+   "clave": "repe-2026-12-15-1654365|Win Both Halves|Away",
    "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
   },
   {
-   "clave": "repe-2026-12-15-1654365|Win Both Halves|Away",
+   "clave": "repe-2026-12-15-1654361|Total - Away|Over 1.5",
    "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-noche-2300-x100)"
   },
   {
@@ -276,24 +264,36 @@
    "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-noche-2330-hora)"
   },
   {
-   "clave": "repe-2026-12-15-1654363|Match Winner|Away",
-   "t": "🔁 15/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-lista-gana, loca-th-0100-lista-gana, combi-tres, combi-multi)"
+   "clave": "repe-2026-12-15-1654364|To Score In Both Halves By Teams|Away",
+   "t": "🔁 15/12: el mismo pronóstico en 7 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0030-x100, loca-th-1000-x50, loca-th-1200-x50, loca-th-1400-x50, loca-th-1630-x50)"
   },
   {
-   "clave": "repe-2026-12-15-1654362|Match Winner|Away",
-   "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-lista-gana, loca-th-0100-lista-gana, combi-loca)"
+   "clave": "repe-2026-12-15-1647903|Anytime Goal Scorer|Enzo Fernandez",
+   "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2100-x100, loca-th-noche-2300-x100, loca-th-0030-x100)"
+  },
+  {
+   "clave": "repe-2026-12-15-1638207|Total - Home|Over 1.5",
+   "t": "🔁 15/12: el mismo pronóstico en 4 posts (loca-th-noche-2100-x100, loca-th-noche-2200-x50, loca-th-0030-x100, combi-loca)"
+  },
+  {
+   "clave": "repe-2026-12-15-1654363|Match Winner|Away",
+   "t": "🔁 15/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-lista-gana, loca-th-0100-lista-gana, combi-tres, combi-multi)"
   },
   {
    "clave": "repe-2026-12-15-1638207|Match Winner|Home",
    "t": "🔁 15/12: el mismo pronóstico en 4 posts (loca-th-noche-2130-lista-gana, loca-th-noche-2200-x50, loca-th-noche-2230-hora, combi-multi)"
   },
   {
-   "clave": "repe-2026-12-15-1654364|Total - Away|Over 1.5",
-   "t": "🔁 15/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-x50, loca-th-noche-2230-hora, loca-th-noche-2330-hora, combi-loca)"
+   "clave": "repe-2026-12-15-1654362|Match Winner|Away",
+   "t": "🔁 15/12: el mismo pronóstico en 3 posts (loca-th-noche-2130-lista-gana, loca-th-0100-lista-gana, combi-loca)"
   },
   {
    "clave": "repe-2026-12-15-1654363|Total - Away|Over 1.5",
-   "t": "🔁 15/12: el mismo pronóstico en 8 posts (loca-th-noche-2200-x50, loca-th-noche-2230-hora, loca-th-0200-hora, loca-th-1030-hora, loca-th-1230-hora, loca-th-1500-hora, loca-th-1700-hora, loca-th-1800-hora)"
+   "t": "🔁 15/12: el mismo pronóstico en 9 posts (loca-th-noche-2200-x50, loca-th-noche-2230-hora, loca-th-0200-hora, loca-th-1030-hora, loca-th-1230-hora, loca-th-1500-hora, loca-th-1700-hora, loca-th-1800-hora, loca-th-1900-hora)"
+  },
+  {
+   "clave": "repe-2026-12-15-1654364|Total - Away|Over 1.5",
+   "t": "🔁 15/12: el mismo pronóstico en 4 posts (loca-th-noche-2200-x50, loca-th-noche-2230-hora, loca-th-noche-2330-hora, combi-loca)"
   },
   {
    "clave": "repe-2026-12-15-1654365|To Score In Both Halves By Teams|Away",
@@ -305,7 +305,7 @@
   },
   {
    "clave": "repe-2026-12-15-1647903|To Score In Both Halves By Teams|Home",
-   "t": "🔁 15/12: el mismo pronóstico en 7 posts (loca-th-noche-2330-hora, loca-th-0200-hora, loca-th-1030-hora, loca-th-1230-hora, loca-th-1500-hora, loca-th-1700-hora, loca-th-1800-hora)"
+   "t": "🔁 15/12: el mismo pronóstico en 8 posts (loca-th-noche-2330-hora, loca-th-0200-hora, loca-th-1030-hora, loca-th-1230-hora, loca-th-1500-hora, loca-th-1700-hora, loca-th-1800-hora, loca-th-1900-hora)"
   },
   {
    "clave": "repe-2026-12-15-1654361|To Win Either Half|Away",
@@ -313,19 +313,19 @@
   },
   {
    "clave": "repe-2026-12-15-1654362|Away Corners Over/Under|Over 5.5",
-   "t": "🔁 15/12: el mismo pronóstico en 9 posts (loca-th-0930-lista-corners, loca-th-1000-x50, loca-th-1130-lista-corners, loca-th-1200-x50, loca-th-1300-lista-corners, loca-th-1400-x50, loca-th-1530-lista-corners, loca-th-1630-x50, loca-th-1730-lista-corners)"
-  },
-  {
-   "clave": "repe-2026-12-15-1654363|Corners 1x2|Away",
-   "t": "🔁 15/12: el mismo pronóstico en 5 posts (loca-th-0930-lista-corners, loca-th-1130-lista-corners, loca-th-1300-lista-corners, loca-th-1530-lista-corners, loca-th-1730-lista-corners)"
+   "t": "🔁 15/12: el mismo pronóstico en 10 posts (loca-th-0930-lista-corners, loca-th-1000-x50, loca-th-1130-lista-corners, loca-th-1200-x50, loca-th-1300-lista-corners, loca-th-1400-x50, loca-th-1530-lista-corners, loca-th-1630-x50, loca-th-1730-lista-corners, loca-th-1830-lista-corners)"
   },
   {
    "clave": "repe-2026-12-15-1654364|Corners 1x2|Away",
-   "t": "🔁 15/12: el mismo pronóstico en 10 posts (loca-th-0930-lista-corners, loca-th-1030-hora, loca-th-1130-lista-corners, loca-th-1230-hora, loca-th-1300-lista-corners, loca-th-1500-hora, loca-th-1530-lista-corners, loca-th-1700-hora, loca-th-1730-lista-corners, loca-th-1800-hora)"
+   "t": "🔁 15/12: el mismo pronóstico en 12 posts (loca-th-0930-lista-corners, loca-th-1030-hora, loca-th-1130-lista-corners, loca-th-1230-hora, loca-th-1300-lista-corners, loca-th-1500-hora, loca-th-1530-lista-corners, loca-th-1700-hora, loca-th-1730-lista-corners, loca-th-1800-hora, loca-th-1830-lista-corners, loca-th-1900-hora)"
+  },
+  {
+   "clave": "repe-2026-12-15-1654363|Corners 1x2|Away",
+   "t": "🔁 15/12: el mismo pronóstico en 6 posts (loca-th-0930-lista-corners, loca-th-1130-lista-corners, loca-th-1300-lista-corners, loca-th-1530-lista-corners, loca-th-1730-lista-corners, loca-th-1830-lista-corners)"
   },
   {
    "clave": "repe-2026-12-15-1654361|Away Corners Over/Under|Over 4.5",
-   "t": "🔁 15/12: el mismo pronóstico en 5 posts (loca-th-0930-lista-corners, loca-th-1130-lista-corners, loca-th-1300-lista-corners, loca-th-1530-lista-corners, loca-th-1730-lista-corners)"
+   "t": "🔁 15/12: el mismo pronóstico en 6 posts (loca-th-0930-lista-corners, loca-th-1130-lista-corners, loca-th-1300-lista-corners, loca-th-1530-lista-corners, loca-th-1730-lista-corners, loca-th-1830-lista-corners)"
   },
   {
    "clave": "repe-2026-12-15-1654363|Away Corners Over/Under|Over 5.5",
@@ -337,7 +337,7 @@
   },
   {
    "clave": "prensa-1654364-RobertoFernández",
-   "t": "📰 FC Cartagena–Sevilla: «Omar Fernández sufre una lesión a dos días de la final de vuelta con Santa Fe» (PrimerTiempo.CO) · tenemos 12 post(s) de este partido: pick-claude-cartagena, loca-th-1230-hora, loca-th-1300-lista-corners, loca-th-1400-x50, combi-multi, loca-th-1500-hora, loca-th-1530-lista-corners, combi-loca, loca-th-1630-x50, loca-th-1700-hora, loca-th-1730-lista-corners, loca-th-1800-hora"
+   "t": "📰 FC Cartagena–Sevilla: «Omar Fernández sufre una lesión a dos días de la final de vuelta con Santa Fe» (PrimerTiempo.CO) · tenemos 14 post(s) de este partido: pick-claude-cartagena, loca-th-1230-hora, loca-th-1300-lista-corners, loca-th-1400-x50, combi-multi, loca-th-1500-hora, loca-th-1530-lista-corners, combi-loca, loca-th-1630-x50, loca-th-1700-hora, loca-th-1730-lista-corners, loca-th-1800-hora, loca-th-1830-lista-corners, loca-th-1900-hora"
   },
   {
    "clave": "bucle-avisos-2026121512",
@@ -348,7 +348,7 @@
    "t": "🔑 Las claves de Threads e Instagram caducan el 21/12. Si no se renuevan, ese día dejan de salir los posts en redes. Dile a Claude «renovar claves» y te guía paso a paso (las pones tú en GitHub)"
   }
  ],
- "revisado": "2026-12-15T12:11",
+ "revisado": "2026-12-15T12:19",
  "historial": [
   {
    "hora": "2026-12-15T12:11",
