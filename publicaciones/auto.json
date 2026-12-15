@@ -34542,7 +34542,7 @@
       1.62,
       1.67,
       1.67,
-      2.1,
+      2.2,
       3.75
     ],
     "solo_en": [
@@ -34554,7 +34554,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-15T15:04"
   },
   {
     "id": "2026-12-15-loca-th-1700-hora",
