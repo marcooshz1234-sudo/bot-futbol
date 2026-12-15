@@ -5658,11 +5658,11 @@
     "total": 39,
     "cuentas": {
       "verde": 4,
-      "rojo": 26,
-      "pendiente": 5,
-      "sin_datos": 4,
+      "rojo": 29,
+      "pendiente": 6,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 9
+      "sin_resolver": 6
     },
     "combis": [
       {
@@ -5872,19 +5872,19 @@
       {
         "id": "2026-12-15-loca-th-noche-2100-x100",
         "titulo": "🤑 COMBI POR 84,23 🤑",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 84.23
       },
       {
         "id": "2026-12-15-loca-th-noche-2130-lista-gana",
         "titulo": "🧊 LOS FAVORITOS DE MAÑANA 🧊",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": null
       },
       {
         "id": "2026-12-15-loca-th-noche-2200-x50",
         "titulo": "🧨 COMBI x23,33 🧨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 23.33
       },
       {
@@ -5896,7 +5896,7 @@
       {
         "id": "2026-12-15-loca-th-noche-2300-x100",
         "titulo": "💰🚀 COMBI POR 76,70 💰🚀",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 76.7
       }
     ],
@@ -5905,30 +5905,30 @@
       "rojo": 15,
       "total": 38
     },
-    "texto": "📊 BALANCE DEL LUNES: 4 DE 30 EN VERDE 📊\n\n❌ 🎰 COMBI POR 107 🎰\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 LA DE x54,53 🧨 · 54,53\n⏳ 🤑 COMBI x428 🤑 · pendiente\n❌ 💶 RETO: DE 1€ A 398€ 💶\n❌ 💰🚀 LA CENTENARIA x43,94 💰🚀 · 43,94\n⏳ 🎰 LA DE x37,37 🎰 · 37,37 · pendiente\n❌ 🤑💸 LA LOCURA DE x667 🤑💸\n❌ 🧨 LA MILLONARIA x1.227 🧨 · 1,23\n❌ 💰🚀 LA CENTENARIA x59,39 💰🚀 · 59,39\n❌ 🧨 LA DE x27,99 🧨 · 27,99\n❌ 💶 RETO: DE 1€ A 316€ 💶\n❌ 🤑💸 COMBI POR 82,90 🤑💸 · 82,90\n❌ 🤑💸 LA DE x26,88 🤑💸 · 26,88\n❌ 🤑💸 LA LOCURA DE x1.154 🤑💸 · 1,15\n✅ 🪜 Reto escalera · Día 4/7\n⏳ Gol en la 1.ª parte de Eldense–FC Andorra · 1,40 · pendiente\n❌ 🤑💸 COMBI x1.321 🤑💸 · 1,32\n❌ 💰🚀 COMBI POR 56,89 💰🚀 · 56,89\n⏳ Hull City hace más de 3,5 córners · 1,73 · pendiente\n✅ Vamos con la combi del lunes familia 🔥\n❌ 🧨 LA LOCURA DE x397 🧨\n❌ 🤑 COMBI x66,20 🤑 · 66,20\n❌ 🎰 LA LOCURA DE x199 🎰\n❌ 💶 RETO: DE 1€ A 801€ 💶\n✅ Doble del día, dos que vemos muy claros 🍀 · 1,66\n❌ 🎰 COMBI POR 67,22 🎰 · 67,22\n❌ 🎰 COMBI x38,36 🎰 · 38,36\n❌ 🤑💸 COMBI x580 🤑💸\n❌ Hoy hay partidazo: Atalanta 🆚 Genoa 🇮🇹⭐\n✅ Javier Rodriguez: 1+ falta · 1,40\n❌ 🤑 COMBI x1.249 🤑 · 1,25\n❌ 💶 RETO: DE 1€ A 796€ 💶\n❌ 🧨 COMBI x116 🧨\n❔ 🤑 COMBI POR 84,23 🤑 · 84,23 · faltan datos\n❔ 🧊 LOS FAVORITOS DE MAÑANA 🧊 · faltan datos\n❔ 🧨 COMBI x23,33 🧨 · 23,33 · faltan datos\n⏳ ⏰ TODO A LAS 21:00 ⏰ · 7,81 · pendiente\n❔ 💰🚀 COMBI POR 76,70 💰🚀 · 76,70 · faltan datos\n\n✅ 4 acertadas · ❌ 26 falladas · ⏳ 9 sin resolver"
+    "texto": "📊 BALANCE DEL LUNES: 4 DE 33 EN VERDE 📊\n\n❌ 🎰 COMBI POR 107 🎰\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 LA DE x54,53 🧨 · 54,53\n⏳ 🤑 COMBI x428 🤑 · pendiente\n❌ 💶 RETO: DE 1€ A 398€ 💶\n❌ 💰🚀 LA CENTENARIA x43,94 💰🚀 · 43,94\n⏳ 🎰 LA DE x37,37 🎰 · 37,37 · pendiente\n❌ 🤑💸 LA LOCURA DE x667 🤑💸\n❌ 🧨 LA MILLONARIA x1.227 🧨 · 1,23\n❌ 💰🚀 LA CENTENARIA x59,39 💰🚀 · 59,39\n❌ 🧨 LA DE x27,99 🧨 · 27,99\n❌ 💶 RETO: DE 1€ A 316€ 💶\n❌ 🤑💸 COMBI POR 82,90 🤑💸 · 82,90\n❌ 🤑💸 LA DE x26,88 🤑💸 · 26,88\n❌ 🤑💸 LA LOCURA DE x1.154 🤑💸 · 1,15\n✅ 🪜 Reto escalera · Día 4/7\n⏳ Gol en la 1.ª parte de Eldense–FC Andorra · 1,40 · pendiente\n❌ 🤑💸 COMBI x1.321 🤑💸 · 1,32\n❌ 💰🚀 COMBI POR 56,89 💰🚀 · 56,89\n⏳ Hull City hace más de 3,5 córners · 1,73 · pendiente\n✅ Vamos con la combi del lunes familia 🔥\n❌ 🧨 LA LOCURA DE x397 🧨\n❌ 🤑 COMBI x66,20 🤑 · 66,20\n❌ 🎰 LA LOCURA DE x199 🎰\n❌ 💶 RETO: DE 1€ A 801€ 💶\n✅ Doble del día, dos que vemos muy claros 🍀 · 1,66\n❌ 🎰 COMBI POR 67,22 🎰 · 67,22\n❌ 🎰 COMBI x38,36 🎰 · 38,36\n❌ 🤑💸 COMBI x580 🤑💸\n❌ Hoy hay partidazo: Atalanta 🆚 Genoa 🇮🇹⭐\n✅ Javier Rodriguez: 1+ falta · 1,40\n❌ 🤑 COMBI x1.249 🤑 · 1,25\n❌ 💶 RETO: DE 1€ A 796€ 💶\n❌ 🧨 COMBI x116 🧨\n❌ 🤑 COMBI POR 84,23 🤑 · 84,23\n⏳ 🧊 LOS FAVORITOS DE MAÑANA 🧊 · pendiente\n❌ 🧨 COMBI x23,33 🧨 · 23,33\n⏳ ⏰ TODO A LAS 21:00 ⏰ · 7,81 · pendiente\n❌ 💰🚀 COMBI POR 76,70 💰🚀 · 76,70\n\n✅ 4 acertadas · ❌ 29 falladas · ⏳ 6 sin resolver"
   },
   "2026-12-15": {
     "dia": "2026-12-15",
     "total": 20,
     "cuentas": {
       "verde": 0,
-      "rojo": 0,
-      "pendiente": 12,
-      "sin_datos": 8,
+      "rojo": 7,
+      "pendiente": 13,
+      "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 20
+      "sin_resolver": 13
     },
     "combis": [
       {
         "id": "2026-12-15-loca-th-0030-x100",
         "titulo": "🤑 LA CENTENARIA x33,46 🤑",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 33.46
       },
       {
         "id": "2026-12-15-loca-th-0100-lista-gana",
         "titulo": "👑 LOS FAVORITOS DEL DÍA 👑",
-        "estado": "sin_datos",
+        "estado": "pendiente",
         "cuota": null
       },
       {
@@ -5940,19 +5940,19 @@
       {
         "id": "2026-12-15-ganadores-copa",
         "titulo": "🏆 MARTES | COPA DEL REY - GANADORES ⚽",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-15-loca-th-0930-lista-corners",
         "titulo": "🚩 CÓRNERS DEL DÍA 🚩",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": null
       },
       {
         "id": "2026-12-15-loca-th-1000-x50",
         "titulo": "🧨 COMBI x18,29 🧨",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 18.29
       },
       {
@@ -5976,7 +5976,7 @@
       {
         "id": "2026-12-15-loca-th-1200-x50",
         "titulo": "🎰 LA DE x18,29 🎰",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 18.29
       },
       {
@@ -5988,7 +5988,7 @@
       {
         "id": "2026-12-15-pick-tip-1",
         "titulo": "Malaga marca 2 o más",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 1.91
       },
       {
@@ -6012,7 +6012,7 @@
       {
         "id": "2026-12-15-loca-th-1630-x50",
         "titulo": "🤑 COMBI x18,29 🤑",
-        "estado": "sin_datos",
+        "estado": "rojo",
         "cuota": 18.29
       },
       {
@@ -6041,10 +6041,10 @@
       }
     ],
     "picks": {
-      "verde": 0,
-      "rojo": 0,
+      "verde": 2,
+      "rojo": 4,
       "total": 24
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n❔ 🤑 LA CENTENARIA x33,46 🤑 · 33,46 · faltan datos\n❔ 👑 LOS FAVORITOS DEL DÍA 👑 · faltan datos\n⏳ 🕘 TODO A LAS 21:00 🕘 · 7,05 · pendiente\n❔ 🏆 MARTES | COPA DEL REY - GANADORES ⚽ · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n❔ 🧨 COMBI x18,29 🧨 · 18,29 · faltan datos\n⏳ Gana el Sevilla · 1,60 · pendiente\n⏳ ⏳ TODO A LAS 21:00 ⏳ · 3,95 · pendiente\n⏳ 🪜 Reto escalera · Día 5/7 · pendiente\n❔ 🎰 LA DE x18,29 🎰 · 18,29 · faltan datos\n⏳ Gana el Real Betis · 1,38 · pendiente\n❔ Malaga marca 2 o más · 1,91 · faltan datos\n⏳ Más de 2,5 goles en Antequera–Villarreal · 1,50 · pendiente\n⏳ Vamos con la combi del martes familia 🔥 · pendiente\n⏳ ⏰ TODO A LAS 21:00 ⏰ · 3,95 · pendiente\n❔ 🤑 COMBI x18,29 🤑 · 18,29 · faltan datos\n⏳ Marca el Palermo · 1,62 · pendiente\n⏳ Marca el Cartagena · 1,50 · pendiente\n⏳ El Cartagena saca más de 2 córners · 1,50 · pendiente\n⏳ 🎰 LA CENTENARIA x28,87 🎰 · 28,87 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 20 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 7 EN VERDE 📊\n\n❌ 🤑 LA CENTENARIA x33,46 🤑 · 33,46\n⏳ 👑 LOS FAVORITOS DEL DÍA 👑 · pendiente\n⏳ 🕘 TODO A LAS 21:00 🕘 · 7,05 · pendiente\n❌ 🏆 MARTES | COPA DEL REY - GANADORES ⚽\n❌ 🚩 CÓRNERS DEL DÍA 🚩\n❌ 🧨 COMBI x18,29 🧨 · 18,29\n⏳ Gana el Sevilla · 1,60 · pendiente\n⏳ ⏳ TODO A LAS 21:00 ⏳ · 3,95 · pendiente\n⏳ 🪜 Reto escalera · Día 5/7 · pendiente\n❌ 🎰 LA DE x18,29 🎰 · 18,29\n⏳ Gana el Real Betis · 1,38 · pendiente\n❌ Malaga marca 2 o más · 1,91\n⏳ Más de 2,5 goles en Antequera–Villarreal · 1,50 · pendiente\n⏳ Vamos con la combi del martes familia 🔥 · pendiente\n⏳ ⏰ TODO A LAS 21:00 ⏰ · 3,95 · pendiente\n❌ 🤑 COMBI x18,29 🤑 · 18,29\n⏳ Marca el Palermo · 1,62 · pendiente\n⏳ Marca el Cartagena · 1,50 · pendiente\n⏳ El Cartagena saca más de 2 córners · 1,50 · pendiente\n⏳ 🎰 LA CENTENARIA x28,87 🎰 · 28,87 · pendiente\n\n✅ 0 acertadas · ❌ 7 falladas · ⏳ 13 sin resolver"
   }
 }

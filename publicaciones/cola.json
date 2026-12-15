@@ -10251,5 +10251,16 @@
     "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
     "requiere_ok": true,
     "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
+  },
+  {
+    "id": "2026-12-15-verde-auto-2026-12-15-pick-tip-3",
+    "fecha": "2026-12-15T21:10",
+    "texto": "PARA DENTRO SEÑORES ✅🤑\n\n✅ Gana el Real Betis\n\n📈 Cuota @1,38",
+    "foto": "publicaciones/media/2026-12-15-verde-auto-2026-12-15-pick-tip-3.tarjeta.jpg",
+    "origen": "bot",
+    "directo": true,
+    "facebook": "foto",
+    "resultado": "verde",
+    "verde_de": "2026-12-15-pick-tip-3"
   }
 ]

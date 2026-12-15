@@ -1490,13 +1490,6 @@
  ],
  "Tipster Pérez": [
   {
-   "id": "-1001468963672/47981",
-   "fecha": "2026-12-09T21:04",
-   "texto": "✅ Real Madrid \nPendiente Dortmund",
-   "foto": false,
-   "visto": "2026-12-09T21:13"
-  },
-  {
    "id": "-1001468963672/47983",
    "fecha": "2026-12-09T22:27",
    "texto": "✅",
@@ -2985,6 +2978,14 @@
    "texto": "⏰… ¡En una hora comienza nuestra apuesta!",
    "foto": false,
    "visto": "2026-12-15T20:05"
+  },
+  {
+   "id": "-1001468963672/48192",
+   "fecha": "2026-12-15T21:04",
+   "texto": "",
+   "foto": true,
+   "visto": "2026-12-15T21:10",
+   "foto_ruta": "datos/tipsters_fotos/Tipster_Pérez_48192.jpg"
   }
  ],
  "AllSportsPicks ⚽🏀🎾": [
@@ -22696,14 +22697,6 @@
  ],
  "ApuestasCobrich - Canal Gratuito": [
   {
-   "id": "-1001233274610/197290",
-   "fecha": "2026-12-11T18:25",
-   "texto": "",
-   "foto": true,
-   "visto": "2026-12-11T18:36",
-   "foto_ruta": "datos/tipsters_fotos/ApuestasCobrich_Canal_Gratuito_197290.jpg"
-  },
-  {
    "id": "-1001233274610/197289",
    "fecha": "2026-12-11T18:25",
    "texto": "",
@@ -24183,6 +24176,13 @@
    "texto": "",
    "foto": false,
    "visto": "2026-12-15T19:10"
+  },
+  {
+   "id": "-1001233274610/197494",
+   "fecha": "2026-12-15T21:08",
+   "texto": "✖️Ridículo de Cristo. Vamos con mas 🔥",
+   "foto": false,
+   "visto": "2026-12-15T21:10"
   }
  ],
  "Pick Maestro": [
@@ -28198,13 +28198,6 @@
  ],
  "CRIMINALPICKS🕵🏻‍♂️🏀⚽️🎾": [
   {
-   "id": "-1002685171001/11444",
-   "fecha": "2026-12-07T00:24",
-   "texto": "SEÑORES, LES VOY A DEJAR 2 PRONÓSTICOS MÁS, UNA COMBINADA Y ESTAMOS MAÑANA💪🏽⬇️",
-   "foto": false,
-   "visto": "2026-12-07T00:30"
-  },
-  {
    "id": "-1002685171001/11445",
    "fecha": "2026-12-07T00:38",
    "texto": "➡️ALEX CARUSO 2+TRIPLES\n\n📊CUOTA 2.22\n\n*🔞 JUEGO RESPONSABLE*",
@@ -29689,6 +29682,14 @@
    "foto": true,
    "visto": "2026-12-15T20:47",
    "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11653.jpg"
+  },
+  {
+   "id": "-1002685171001/11654",
+   "fecha": "2026-12-15T21:09",
+   "texto": "✅✅✅",
+   "foto": true,
+   "visto": "2026-12-15T21:10",
+   "foto_ruta": "datos/tipsters_fotos/CRIMINALPICKS__11654.jpg"
   }
  ],
  "LOLITA BETS": [
