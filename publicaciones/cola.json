@@ -10054,7 +10054,14 @@
     "prob_estimada": 0.82,
     "nota": "15/12 08:51 Marcos: «sí» a cambiar la escalera (Betis + Villarreal en Copa → Barça +3,5)",
     "enviado": "2026-12-15T11:00",
-    "mensaje_id": 877
+    "mensaje_id": 877,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "origen": "claude",
