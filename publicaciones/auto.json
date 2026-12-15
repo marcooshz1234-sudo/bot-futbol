@@ -36292,5 +36292,198 @@
     "solo_redes": true,
     "cuota_total": 5.06,
     "cuota_calculada": true
+  },
+  {
+    "id": "2026-12-16-loca-th-noche-2100-x100",
+    "fecha": "2026-12-15T21:00",
+    "texto": "🎰 LA CENTENARIA x28,87 🎰\n\n🆚 BAYERN – BARCELONA (FEM.) · 21:00\n✅ Bayern +2,5 córners\n\n🆚 KØGE (FEM.) – BENFICA · 21:00\n✅ +1,5 goles en la 2ª parte\n\n🆚 PARIS – JUVENTUS (FEM.) · 21:00\n✅ Ambos marcan\n\n🆚 SERVETTE – PARIS FC (FEM.) · 21:00\n✅ Servette marca\n✅ +1,5 goles en la 2ª parte\n\n🇮🇹 NAPOLI – FIORENTINA · 21:00\n✅ Ambos marcan\n\n🇳🇱 PSV EINDHOVEN – VITESSE · 21:00\n✅ PSV Eindhoven gana las dos partes\n\n💰 CUOTA 28,87 aprox. · 10€ → 289€\n🔥 ¡A POR ELLA, FAMILIA! 🔥",
+    "sel": [
+      "1638298|Home Corners Over/Under|Over 2.5",
+      "1638314|Goals Over/Under - Second Half|Over 1.5",
+      "1638329|Both Teams Score|Yes",
+      "1638336|Total - Home|Over 0.5",
+      "1638336|Goals Over/Under - Second Half|Over 1.5",
+      "1639883|Both Teams Score|Yes",
+      "1648198|Win Both Halves|Home"
+    ],
+    "cuotas": [
+      1.62,
+      1.67,
+      1.67,
+      1.62,
+      1.67,
+      1.67,
+      1.62
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 28.87,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-16-loca-th-noche-2130-picks",
+    "fecha": "2026-12-15T21:30",
+    "texto": "🔥 PICKS DE COMBILOCAS | MIÉRCOLES ⚽\n\n➡️ 🇳🇱 Feyenoord — MARCA EN LAS 2 PARTES\n➡️ ⭐ OH Leuven (fem.) — +1.5 córners\n➡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Wirtz — 2+ tiros\n➡️ ⭐ Servette (fem.) — MARCA\n➡️ 🇮🇹 McTominay — 3+ tiros\n➡️ ⭐ Inter (fem.) — MARCA\n➡️ 🇳🇱 PSV Eindhoven — GANA LAS 2 PARTES\n➡️ ⭐ Bayern (fem.) — +2.5 córners\n➡️ 🇪🇸 Atlético — MARCA EN LAS 2 PARTES\n➡️ ⭐ Juventus (fem.) — MARCA",
+    "sel": [
+      "1648194|To Score In Both Halves By Teams|Away",
+      "1638298|Home Corners Over/Under|Over 2.5",
+      "1638307|Total - Home|Over 0.5",
+      "1638316|Home Corners Over/Under|Over 1.5",
+      "1638329|Total - Away|Over 0.5",
+      "1638336|Total - Home|Over 0.5",
+      "1639883|Home Player Shots|Scott McTominay - 3",
+      "1647902|Home Player Shots|Florian Wirtz - 2",
+      "1648198|Win Both Halves|Home",
+      "1654370|To Score In Both Halves By Teams|Away"
+    ],
+    "cuotas": [
+      1.44,
+      1.62,
+      1.5,
+      1.62,
+      1.44,
+      1.62,
+      1.5,
+      1.4,
+      1.62,
+      1.53
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": null,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-16-loca-th-noche-2200-duelo",
+    "fecha": "2026-12-15T22:00",
+    "texto": "🤺 EL DUELO DE TIROS 🤺\n\n⭐ Liverpool vs Bournemouth · 21:00\n\n✅ 💨 Florian Wirtz: 2+ tiros (Liverpool)\n✅ 💨 Evanilson: 2+ tiros (Bournemouth)\n\n🎯 CUOTA 2,31 aprox. 💎 · 10€ → 23,10€\n\n👇 ¿Quién dispara más? 👇",
+    "sel": [
+      "1647902|Home Player Shots|Florian Wirtz - 2",
+      "1647902|Away Player Shots|Evanilson - 2"
+    ],
+    "cuotas": [
+      1.4,
+      1.62
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 2.31,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-16-loca-th-noche-2230-x50",
+    "fecha": "2026-12-15T22:30",
+    "texto": "🧨 LA DE x30,58 🧨\n\n🆚 ROMA (FEM.) – MADRID · 21:00\n➡️ +1,5 goles en la 2ª parte\n\n🆚 INTER – ARSENAL (FEM.) · 21:00\n➡️ Inter marca\n\n🆚 PARIS – JUVENTUS (FEM.) · 21:00\n➡️ +1,5 goles en la 2ª parte\n\n🆚 SERVETTE – PARIS FC (FEM.) · 21:00\n➡️ Ambos marcan\n➡️ Servette +2,5 córners\n\n🇳🇱 PSV EINDHOVEN – VITESSE · 21:00\n➡️ PSV Eindhoven gana las dos partes\n\n🇪🇸 AROSA – ATLÉTICO · 21:00\n➡️ Atlético marca en las dos partes\n\n💰 CUOTA 30,58 aprox. · 10€ → 306€\n👇 ¿Cuál quitaríais? 👇",
+    "sel": [
+      "1638290|Goals Over/Under - Second Half|Over 1.5",
+      "1638307|Total - Home|Over 0.5",
+      "1638329|Goals Over/Under - Second Half|Over 1.5",
+      "1638336|Both Teams Score|Yes",
+      "1638336|Home Corners Over/Under|Over 2.5",
+      "1648198|Win Both Halves|Home",
+      "1654370|To Score In Both Halves By Teams|Away"
+    ],
+    "cuotas": [
+      1.62,
+      1.5,
+      1.83,
+      1.73,
+      1.62,
+      1.62,
+      1.53
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 30.58,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": true,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_foto": true,
+    "sin_porque": true
+  },
+  {
+    "id": "2026-12-16-loca-th-noche-2330-tapados",
+    "fecha": "2026-12-15T23:30",
+    "texto": "🕵️ LA DE LOS TAPADOS 🕵️\n\nMañana vamos con los que nadie ve 👀\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVERPOOL – BOURNEMOUTH · 21:00\n✅ Bournemouth o empate @1,91\n\n🇮🇹 NAPOLI – FIORENTINA · 21:00\n✅ Fiorentina o empate @2,05\n\n🆚 PARIS – JUVENTUS (FEM.) · 21:00\n✅ Juventus (fem.) o empate @2,20\n\n🆚 INTER – ARSENAL (FEM.) · 21:00\n✅ Inter o empate @2,62\n\n💰 CUOTA 22,57 · 10€ → 226€\n\n🤫 Si sale esta, nos retiramos 🤫",
+    "sel": [
+      "1638307|Double Chance|Home/Draw",
+      "1638329|Double Chance|Draw/Away",
+      "1639883|Double Chance|Draw/Away",
+      "1647902|Double Chance|Draw/Away"
+    ],
+    "cuotas": [
+      2.62,
+      2.2,
+      2.05,
+      1.91
+    ],
+    "origen": "threads_locas",
+    "cuota_bet365": 22.57,
+    "fijo": true,
+    "directo": true,
+    "enlace_telegram": false,
+    "solo_en": [
+      "threads"
+    ],
+    "sin_porque": true,
+    "ganadores_img": {
+      "titulo": "LA DE LOS TAPADOS",
+      "liga": null,
+      "filas": [
+        {
+          "pais": "World",
+          "bandera": "⚽",
+          "escudo_url": "https://media.api-sports.io/football/teams/7533.png",
+          "nombre": "Inter Milano (fem.)",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "World",
+          "bandera": "⚽",
+          "escudo_url": "https://media.api-sports.io/football/teams/1886.png",
+          "nombre": "Juventus (fem.)",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "Italy",
+          "bandera": "🇮🇹",
+          "escudo_url": "https://media.api-sports.io/football/teams/502.png",
+          "nombre": "Fiorentina",
+          "pick": "O EMPATE",
+          "seleccion": false
+        },
+        {
+          "pais": "England",
+          "bandera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "escudo_url": "https://media.api-sports.io/football/teams/35.png",
+          "nombre": "Bournemouth",
+          "pick": "O EMPATE",
+          "seleccion": false
+        }
+      ],
+      "lema": null
+    }
   }
 ]
