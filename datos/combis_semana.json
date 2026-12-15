@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-15",
- "generado": "2026-12-15T11:15+01:00",
+ "generado": "2026-12-15T11:45+01:00",
  "rango": [
   "2026-12-15",
   "2026-12-18"
@@ -36,10 +36,10 @@
     {
      "sel": "1654367|Double Chance|Home/Draw",
      "texto": "Girona o empate",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "p": 0.734,
      "dato": "Girona: VVDVV en sus últimos 5",
-     "nota": 0.7899074037707577,
+     "nota": 0.7965919069296332,
      "partido": "Girona–Alaves",
      "hora": "2026-12-16T19:00",
      "logo_l": "https://media.api-sports.io/football/teams/547.png",
@@ -82,8 +82,8 @@
      "logo_v": "https://media.api-sports.io/football/teams/544.png"
     }
    ],
-   "cuota": 12.41,
-   "media": 0.9741487028574749,
+   "cuota": 12.74,
+   "media": 0.9752627867172875,
    "dia": "2026-12-16"
   },
   {
@@ -164,20 +164,20 @@
      "logo_v": "https://media.api-sports.io/football/teams/254.png"
     },
     {
-     "sel": "1636427|Total - Home|Over 0.5",
-     "texto": "Inter Club d'Escaldes marca",
-     "cuota": 1.5,
-     "p": 0.788,
-     "dato": "marca 1,2 por partido y el rival encaja 1,8",
-     "nota": 0.8797611098701239,
-     "partido": "Inter Club d'Escaldes–Aarhus",
+     "sel": "1636398|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.6,
+     "p": 0.771,
+     "dato": "más de 2,5 goles en el 80% y el 100% de sus partidos",
+     "nota": 0.8672968606993672,
+     "partido": "FK Crvena Zvezda–Trabzonspor",
      "hora": "2026-12-17T21:00",
-     "logo_l": "https://media.api-sports.io/football/teams/3342.png",
-     "logo_v": "https://media.api-sports.io/football/teams/406.png"
+     "logo_l": "https://media.api-sports.io/football/teams/598.png",
+     "logo_v": "https://media.api-sports.io/football/teams/998.png"
     }
    ],
-   "cuota": 20.22,
-   "media": 0.9688560744383465,
+   "cuota": 21.57,
+   "media": 0.9670754674139527,
    "dia": "2026-12-17"
   }
  ],
@@ -412,10 +412,10 @@
     {
      "sel": "1654363|Total - Home|Over 0.5",
      "texto": "Antequera marca",
-     "cuota": 1.57,
+     "cuota": 1.62,
      "p": 0.915,
      "dato": "marca 2,0 por partido y el rival encaja 1,5",
-     "nota": 1.118977807473322,
+     "nota": 1.1318486451130045,
      "partido": "Antequera–Villarreal",
      "hora": "2026-12-15T21:00"
     },
@@ -430,7 +430,7 @@
      "hora": "2026-12-15T21:00"
     }
    ],
-   "cuota": 2.72
+   "cuota": 2.8
   },
   {
    "equipo": "Fiorentina",
@@ -503,10 +503,10 @@
     {
      "sel": "1654365|Total - Home|Over 0.5",
      "texto": "Zaragoza marca",
-     "cuota": 1.73,
+     "cuota": 1.8,
      "p": 0.977,
      "dato": "marca 5,0 por partido y el rival encaja 1,2",
-     "nota": 1.2765694275176902,
+     "nota": 1.2967731433156096,
      "partido": "Zaragoza–Barcelona",
      "hora": "2026-12-15T21:00",
      "liga": "Copa del Rey",
@@ -542,10 +542,10 @@
     {
      "sel": "1638207|Total - Away|Over 0.5",
      "texto": "Palermo marca",
-     "cuota": 1.62,
+     "cuota": 1.57,
      "p": 0.738,
      "dato": "marca 0,0 por partido y el rival encaja 1,3",
-     "nota": 0.8111803993935335,
+     "nota": 0.8027386811698658,
      "partido": "Bologna–Palermo",
      "hora": "2026-12-15T21:00",
      "liga": "Coppa Italia",
@@ -553,7 +553,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/522.png"
     }
    ],
-   "cuota": 19.68,
+   "cuota": 19.84,
    "prob": 0.319
   },
   {
@@ -590,30 +590,30 @@
      "solo_todo": true
     },
     {
-     "sel": "1654363|Total - Home|Over 0.5",
-     "texto": "Antequera marca",
-     "cuota": 1.57,
-     "p": 0.915,
-     "dato": "marca 2,0 por partido y el rival encaja 1,5",
-     "nota": 1.118977807473322,
-     "partido": "Antequera–Villarreal",
-     "hora": "2026-12-15T21:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/9742.png",
-     "logo_v": "https://media.api-sports.io/football/teams/533.png"
-    },
-    {
-     "sel": "1654365|Both Teams Score|Yes",
-     "texto": "Ambos marcan",
+     "sel": "1654365|Total - Home|Over 0.5",
+     "texto": "Zaragoza marca",
      "cuota": 1.8,
-     "p": 0.831,
-     "dato": "marcan los dos en el 0% y el 73% de sus partidos",
-     "nota": 1.018909323534116,
+     "p": 0.977,
+     "dato": "marca 5,0 por partido y el rival encaja 1,2",
+     "nota": 1.2967731433156096,
      "partido": "Zaragoza–Barcelona",
      "hora": "2026-12-15T21:00",
      "liga": "Copa del Rey",
      "logo_l": "https://media.api-sports.io/football/teams/732.png",
      "logo_v": "https://media.api-sports.io/football/teams/529.png"
+    },
+    {
+     "sel": "1654363|Total - Home|Over 0.5",
+     "texto": "Antequera marca",
+     "cuota": 1.62,
+     "p": 0.915,
+     "dato": "marca 2,0 por partido y el rival encaja 1,5",
+     "nota": 1.1318486451130045,
+     "partido": "Antequera–Villarreal",
+     "hora": "2026-12-15T21:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/9742.png",
+     "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
      "sel": "1654364|Goals Over/Under|Over 2.5",
@@ -631,10 +631,10 @@
     {
      "sel": "1638207|Total - Away|Over 0.5",
      "texto": "Palermo marca",
-     "cuota": 1.62,
+     "cuota": 1.57,
      "p": 0.738,
      "dato": "marca 0,0 por partido y el rival encaja 1,3",
-     "nota": 0.8111803993935335,
+     "nota": 0.8027386811698658,
      "partido": "Bologna–Palermo",
      "hora": "2026-12-15T21:00",
      "liga": "Coppa Italia",
@@ -643,7 +643,7 @@
     }
    ],
    "cuota": 19.45,
-   "prob": 0.265
+   "prob": 0.311
   },
   {
    "clave": "todo-2026-12-15-3",
@@ -679,25 +679,25 @@
      "solo_todo": true
     },
     {
-     "sel": "1654364|Both Teams Score|Yes",
-     "texto": "Ambos marcan",
-     "cuota": 1.67,
-     "p": 0.788,
-     "dato": "marcan los dos en el 100% y el 70% de sus partidos",
-     "nota": 0.9121919874804822,
-     "partido": "FC Cartagena–Sevilla",
+     "sel": "1654365|Total - Home|Over 0.5",
+     "texto": "Zaragoza marca",
+     "cuota": 1.8,
+     "p": 0.977,
+     "dato": "marca 5,0 por partido y el rival encaja 1,2",
+     "nota": 1.2967731433156096,
+     "partido": "Zaragoza–Barcelona",
      "hora": "2026-12-15T21:00",
      "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/5262.png",
-     "logo_v": "https://media.api-sports.io/football/teams/536.png"
+     "logo_l": "https://media.api-sports.io/football/teams/732.png",
+     "logo_v": "https://media.api-sports.io/football/teams/529.png"
     },
     {
-     "sel": "1654363|Home Corners Over/Under|Over 3.5",
-     "texto": "Antequera: más de 3,5 córners",
-     "cuota": 1.73,
-     "p": 0.781,
-     "dato": "Antequera saca 4,0 córners y el rival concede 6,7",
-     "nota": 0.9100357900505956,
+     "sel": "1654363|Total - Home|Over 0.5",
+     "texto": "Antequera marca",
+     "cuota": 1.62,
+     "p": 0.915,
+     "dato": "marca 2,0 por partido y el rival encaja 1,5",
+     "nota": 1.1318486451130045,
      "partido": "Antequera–Villarreal",
      "hora": "2026-12-15T21:00",
      "liga": "Copa del Rey",
@@ -705,34 +705,34 @@
      "logo_v": "https://media.api-sports.io/football/teams/533.png"
     },
     {
+     "sel": "1654364|Goals Over/Under|Over 2.5",
+     "texto": "Más de 2,5 goles",
+     "cuota": 1.57,
+     "p": 0.806,
+     "dato": "más de 2,5 goles en el 100% y el 70% de sus partidos",
+     "nota": 0.9243740341215689,
+     "partido": "FC Cartagena–Sevilla",
+     "hora": "2026-12-15T21:00",
+     "liga": "Copa del Rey",
+     "logo_l": "https://media.api-sports.io/football/teams/5262.png",
+     "logo_v": "https://media.api-sports.io/football/teams/536.png"
+    },
+    {
      "sel": "1638207|Total - Away|Over 0.5",
      "texto": "Palermo marca",
-     "cuota": 1.62,
+     "cuota": 1.57,
      "p": 0.738,
      "dato": "marca 0,0 por partido y el rival encaja 1,3",
-     "nota": 0.8111803993935335,
+     "nota": 0.8027386811698658,
      "partido": "Bologna–Palermo",
      "hora": "2026-12-15T21:00",
      "liga": "Coppa Italia",
      "logo_l": "https://media.api-sports.io/football/teams/500.png",
      "logo_v": "https://media.api-sports.io/football/teams/522.png"
-    },
-    {
-     "sel": "1654365|Goals Over/Under - Second Half|Over 1.5",
-     "texto": "Más de 1,5 goles en la 2ª parte",
-     "cuota": 1.4,
-     "p": 0.732,
-     "dato": "2,6 goles de media en las segundas partes de los dos",
-     "nota": 0.7238017283710867,
-     "partido": "Zaragoza–Barcelona",
-     "hora": "2026-12-15T21:00",
-     "liga": "Copa del Rey",
-     "logo_l": "https://media.api-sports.io/football/teams/732.png",
-     "logo_v": "https://media.api-sports.io/football/teams/529.png"
     }
    ],
-   "cuota": 17.73,
-   "prob": 0.195
+   "cuota": 19.45,
+   "prob": 0.311
   },
   {
    "clave": "todo-2026-12-16",
@@ -769,10 +769,10 @@
     {
      "sel": "1654367|Double Chance|Home/Draw",
      "texto": "Girona o empate",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "p": 0.734,
      "dato": "Girona: VVDVV en sus últimos 5",
-     "nota": 0.7899074037707577,
+     "nota": 0.7965919069296332,
      "partido": "Girona–Alaves",
      "hora": "2026-12-16T19:00",
      "liga": "Copa del Rey",
@@ -834,7 +834,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/544.png"
     }
    ],
-   "cuota": 19.49,
+   "cuota": 20.0,
    "prob": 0.314
   },
   {
@@ -964,10 +964,10 @@
     {
      "sel": "1654367|Double Chance|Home/Draw",
      "texto": "Girona o empate",
-     "cuota": 1.53,
+     "cuota": 1.57,
      "p": 0.734,
      "dato": "Girona: VVDVV en sus últimos 5",
-     "nota": 0.7899074037707577,
+     "nota": 0.7965919069296332,
      "partido": "Girona–Alaves",
      "hora": "2026-12-16T19:00",
      "liga": "Copa del Rey",
@@ -1016,10 +1016,10 @@
     {
      "sel": "1654371|Goals Over/Under|Over 2.5",
      "texto": "Más de 2,5 goles",
-     "cuota": 1.67,
+     "cuota": 1.7,
      "p": 0.769,
      "dato": "más de 2,5 goles en el 100% y el 60% de sus partidos",
-     "nota": 0.8771436219477153,
+     "nota": 0.8826788559145904,
      "partido": "Mirandes–Deportivo La Coruna",
      "hora": "2026-12-16T21:00",
      "liga": "Copa del Rey",
@@ -1041,7 +1041,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/502.png"
     }
    ],
-   "cuota": 22.14,
+   "cuota": 23.12,
    "prob": 0.171
   },
   {
@@ -1122,10 +1122,10 @@
     {
      "sel": "1636427|Total - Home|Over 0.5",
      "texto": "Inter Club d'Escaldes marca",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "p": 0.788,
      "dato": "marca 1,2 por partido y el rival encaja 1,8",
-     "nota": 0.8797611098701239,
+     "nota": 0.8441080622723502,
      "partido": "Inter Club d'Escaldes–Aarhus",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1238,7 +1238,7 @@
      "solo_todo": true
     }
    ],
-   "cuota": 365.89,
+   "cuota": 351.26,
    "prob": 0.02
   },
   {
@@ -1328,10 +1328,10 @@
     {
      "sel": "1636427|Total - Home|Over 0.5",
      "texto": "Inter Club d'Escaldes marca",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "p": 0.788,
      "dato": "marca 1,2 por partido y el rival encaja 1,8",
-     "nota": 0.8797611098701239,
+     "nota": 0.8441080622723502,
      "partido": "Inter Club d'Escaldes–Aarhus",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1365,7 +1365,7 @@
      "logo_v": "https://media.api-sports.io/football/teams/608.png"
     }
    ],
-   "cuota": 32.92,
+   "cuota": 31.6,
    "prob": 0.179,
    "clave": "dia-2026-12-17-a",
    "titulo": "📅 La del jueves · A",
@@ -1649,10 +1649,10 @@
     {
      "sel": "1636427|Total - Home|Over 0.5",
      "texto": "Inter Club d'Escaldes marca",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "p": 0.788,
      "dato": "marca 1,2 por partido y el rival encaja 1,8",
-     "nota": 0.8797611098701239,
+     "nota": 0.8441080622723502,
      "partido": "Inter Club d'Escaldes–Aarhus",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1780,7 +1780,7 @@
      "solo_todo": true
     }
    ],
-   "cuota": 374.86,
+   "cuota": 359.86,
    "prob": 0.009
   },
   {
@@ -1846,10 +1846,10 @@
     {
      "sel": "1636427|Total - Home|Over 0.5",
      "texto": "Inter Club d'Escaldes marca",
-     "cuota": 1.5,
+     "cuota": 1.44,
      "p": 0.788,
      "dato": "marca 1,2 por partido y el rival encaja 1,8",
-     "nota": 0.8797611098701239,
+     "nota": 0.8441080622723502,
      "partido": "Inter Club d'Escaldes–Aarhus",
      "hora": "2026-12-17T21:00",
      "liga": "Conference League",
@@ -1976,7 +1976,7 @@
      "solo_todo": true
     }
    ],
-   "cuota": 461.01,
+   "cuota": 442.57,
    "prob": 0.014
   }
  ],
