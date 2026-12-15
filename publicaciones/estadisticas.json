@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 20:52",
+ "actualizado": "2026-12-15 21:03",
  "redes": {
   "instagram": {
    "seguidores": 62,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4528,
-   "hoy": 28,
+   "seguidores": 4529,
+   "hoy": 29,
    "serie": [
     4469,
     4477,
@@ -24,7 +24,7 @@
     4481,
     4487,
     4500,
-    4528
+    4529
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5163,
- "total_hoy": 29,
+ "total": 5164,
+ "total_hoy": 30,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "21:00",
+  "hora": "21:30",
   "dia": "2026-12-15",
-  "titulo": "La centenaria x28,87"
+  "titulo": "Picks de combilocas | miércoles"
  },
  "ayer": {
   "aciertos": 3,
@@ -390,7 +390,7 @@
   },
   "2026-12-15": {
    "instagram": 62,
-   "threads": 4528,
+   "threads": 4529,
    "facebook": 1,
    "telegram": 572
   }

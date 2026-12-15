@@ -36406,11 +36406,11 @@
     ],
     "cuotas": [
       1.62,
-      1.5,
+      1.53,
       1.83,
-      1.73,
+      1.67,
       1.62,
-      1.62,
+      1.57,
       1.53
     ],
     "origen": "threads_locas",
@@ -36422,7 +36422,8 @@
       "threads"
     ],
     "sin_foto": true,
-    "sin_porque": true
+    "sin_porque": true,
+    "cuotas_revisadas": "2026-12-15T21:03"
   },
   {
     "id": "2026-12-16-loca-th-noche-2330-tapados",

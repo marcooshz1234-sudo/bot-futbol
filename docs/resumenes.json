@@ -5909,14 +5909,14 @@
   },
   "2026-12-15": {
     "dia": "2026-12-15",
-    "total": 19,
+    "total": 20,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 11,
+      "pendiente": 12,
       "sin_datos": 8,
       "no_jugo": 0,
-      "sin_resolver": 19
+      "sin_resolver": 20
     },
     "combis": [
       {
@@ -6032,6 +6032,12 @@
         "titulo": "El Cartagena saca más de 2 córners",
         "estado": "pendiente",
         "cuota": 1.5
+      },
+      {
+        "id": "2026-12-16-loca-th-noche-2100-x100",
+        "titulo": "🎰 LA CENTENARIA x28,87 🎰",
+        "estado": "pendiente",
+        "cuota": 28.87
       }
     ],
     "picks": {
@@ -6039,6 +6045,6 @@
       "rojo": 0,
       "total": 24
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n❔ 🤑 LA CENTENARIA x33,46 🤑 · 33,46 · faltan datos\n❔ 👑 LOS FAVORITOS DEL DÍA 👑 · faltan datos\n⏳ 🕘 TODO A LAS 21:00 🕘 · 7,05 · pendiente\n❔ 🏆 MARTES | COPA DEL REY - GANADORES ⚽ · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n❔ 🧨 COMBI x18,29 🧨 · 18,29 · faltan datos\n⏳ Gana el Sevilla · 1,60 · pendiente\n⏳ ⏳ TODO A LAS 21:00 ⏳ · 3,95 · pendiente\n⏳ 🪜 Reto escalera · Día 5/7 · pendiente\n❔ 🎰 LA DE x18,29 🎰 · 18,29 · faltan datos\n⏳ Gana el Real Betis · 1,38 · pendiente\n❔ Malaga marca 2 o más · 1,91 · faltan datos\n⏳ Más de 2,5 goles en Antequera–Villarreal · 1,50 · pendiente\n⏳ Vamos con la combi del martes familia 🔥 · pendiente\n⏳ ⏰ TODO A LAS 21:00 ⏰ · 3,95 · pendiente\n❔ 🤑 COMBI x18,29 🤑 · 18,29 · faltan datos\n⏳ Marca el Palermo · 1,62 · pendiente\n⏳ Marca el Cartagena · 1,50 · pendiente\n⏳ El Cartagena saca más de 2 córners · 1,50 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 19 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n❔ 🤑 LA CENTENARIA x33,46 🤑 · 33,46 · faltan datos\n❔ 👑 LOS FAVORITOS DEL DÍA 👑 · faltan datos\n⏳ 🕘 TODO A LAS 21:00 🕘 · 7,05 · pendiente\n❔ 🏆 MARTES | COPA DEL REY - GANADORES ⚽ · faltan datos\n❔ 🚩 CÓRNERS DEL DÍA 🚩 · faltan datos\n❔ 🧨 COMBI x18,29 🧨 · 18,29 · faltan datos\n⏳ Gana el Sevilla · 1,60 · pendiente\n⏳ ⏳ TODO A LAS 21:00 ⏳ · 3,95 · pendiente\n⏳ 🪜 Reto escalera · Día 5/7 · pendiente\n❔ 🎰 LA DE x18,29 🎰 · 18,29 · faltan datos\n⏳ Gana el Real Betis · 1,38 · pendiente\n❔ Malaga marca 2 o más · 1,91 · faltan datos\n⏳ Más de 2,5 goles en Antequera–Villarreal · 1,50 · pendiente\n⏳ Vamos con la combi del martes familia 🔥 · pendiente\n⏳ ⏰ TODO A LAS 21:00 ⏰ · 3,95 · pendiente\n❔ 🤑 COMBI x18,29 🤑 · 18,29 · faltan datos\n⏳ Marca el Palermo · 1,62 · pendiente\n⏳ Marca el Cartagena · 1,50 · pendiente\n⏳ El Cartagena saca más de 2 córners · 1,50 · pendiente\n⏳ 🎰 LA CENTENARIA x28,87 🎰 · 28,87 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 20 sin resolver"
   }
 }
