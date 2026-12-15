@@ -5909,14 +5909,14 @@
   },
   "2026-12-15": {
     "dia": "2026-12-15",
-    "total": 2,
+    "total": 3,
     "cuentas": {
       "verde": 0,
       "rojo": 0,
-      "pendiente": 2,
+      "pendiente": 3,
       "sin_datos": 0,
       "no_jugo": 0,
-      "sin_resolver": 2
+      "sin_resolver": 3
     },
     "combis": [
       {
@@ -5930,13 +5930,19 @@
         "titulo": "👑 LOS FAVORITOS DEL DÍA 👑",
         "estado": "pendiente",
         "cuota": null
+      },
+      {
+        "id": "2026-12-15-loca-th-0200-hora",
+        "titulo": "🕘 TODO A LAS 21:00 🕘",
+        "estado": "pendiente",
+        "cuota": 7.05
       }
     ],
     "picks": {
       "verde": 0,
       "rojo": 0,
-      "total": 8
+      "total": 10
     },
-    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x33,46 🤑 · 33,46 · pendiente\n⏳ 👑 LOS FAVORITOS DEL DÍA 👑 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 2 sin resolver"
+    "texto": "📊 BALANCE DEL MARTES: 0 DE 0 EN VERDE 📊\n\n⏳ 🤑 LA CENTENARIA x33,46 🤑 · 33,46 · pendiente\n⏳ 👑 LOS FAVORITOS DEL DÍA 👑 · pendiente\n⏳ 🕘 TODO A LAS 21:00 🕘 · 7,05 · pendiente\n\n✅ 0 acertadas · ❌ 0 falladas · ⏳ 3 sin resolver"
   }
 }
