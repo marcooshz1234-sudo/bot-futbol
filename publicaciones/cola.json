@@ -10229,5 +10229,20 @@
     "foto_tg": "publicaciones/media/2026-12-15-pick-tip-3.tg.jpg",
     "enviado": "2026-12-15T18:33",
     "mensaje_id": 882
+  },
+  {
+    "id": "2026-12-15-pick-tip-4",
+    "fecha": "2026-12-15T18:42",
+    "texto": "Este nos encanta para hoy 🔥\n\n🍀 Crear apuesta: gana Barcelona + más de 3,5 goles + más de 0,5 goles 1ª parte @1,54\n\n⚽ Real Zaragoza – Barcelona · hoy 21:00\n\n👨‍💻 Diferencia de categoría enorme en Copa: el Barça debería imponerse con claridad\n👨‍💻 El Barça genera muchas ocasiones y suele marcar pronto ante rivales de menor nivel\n👨‍💻 El Zaragoza, líder en su liga, también llega con gol, así que el partido puede abrirse",
+    "foto": null,
+    "origen": "tipster",
+    "directo": true,
+    "forzar": true,
+    "tipster_bueno": true,
+    "sel": [],
+    "cuotas": [],
+    "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
+    "requiere_ok": true,
+    "aviso": "⚠️ El bot no puede seguir esta copia (es un «Crear apuesta» de varias condiciones): si sale, su verde y el resumen van a mano."
   }
 ]

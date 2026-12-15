@@ -11059,5 +11059,59 @@
    "prob_pinnacle": 0.684,
    "valor_pinnacle": 0.368
   }
+ },
+ {
+  "tipster": "INSIDER",
+  "fuente": "-1001299202120/45382",
+  "dia": "2026-12-15",
+  "hora": "21:00",
+  "local": "Real Zaragoza",
+  "visitante": "Barcelona",
+  "texto": "Crear apuesta: gana Barcelona + más de 3.5 goles + más de 0.5 goles 1ª parte",
+  "mercado": "Crear apuesta",
+  "opcion": "Barcelona gana + Over 3.5 + 1ª parte Over 0.5",
+  "cuota": 1.54,
+  "argumento": [
+   "Diferencia de categoría enorme en Copa: el Barça debería imponerse con claridad",
+   "El Barça genera muchas ocasiones y suele marcar pronto ante rivales de menor nivel",
+   "El Zaragoza, líder en su liga, también llega con gol, así que el partido puede abrirse"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/48159",
+  "dia": "2026-12-15",
+  "hora": "21:00",
+  "local": "FC Cartagena",
+  "visitante": "Sevilla",
+  "texto": "Doble: Cartagena más de 2 córners + Man City gana (cuota total 1.67)",
+  "mercado": "Corners Home",
+  "opcion": "Over 2.0",
+  "cuota": 1.5,
+  "combinada": "perez_48159",
+  "argumento": [
+   "El Cartagena, segundo de su grupo, jugará en casa con ambición y llegará a banda",
+   "El Sevilla viene con bajas y rotaciones, lo que puede dar campo al local"
+  ],
+  "argumento_propio": true
+ },
+ {
+  "tipster": "Tipster Pérez",
+  "fuente": "-1001468963672/48159",
+  "dia": "2026-12-15",
+  "hora": "21:00",
+  "local": "Manchester City",
+  "visitante": "Bradford",
+  "texto": "Doble: Cartagena más de 2 córners + Man City gana (cuota total 1.67)",
+  "mercado": "Match Winner",
+  "opcion": "Home",
+  "cuota": 1.11,
+  "combinada": "perez_48159",
+  "argumento": [
+   "Gran diferencia de nivel entre un equipo de élite y uno de categorías inferiores",
+   "El City en casa rara vez pincha en Copa aunque rote"
+  ],
+  "argumento_propio": true
  }
 ]
