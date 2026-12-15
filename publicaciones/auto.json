@@ -35987,7 +35987,7 @@
       1.44,
       1.4,
       1.4,
-      1.4
+      1.36
     ],
     "solo_en": [
       "threads"
@@ -35998,7 +35998,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-15T09:04"
   },
   {
     "id": "2026-12-15-loca-th-1130-lista-corners",

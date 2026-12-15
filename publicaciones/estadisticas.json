@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 08:54",
+ "actualizado": "2026-12-15 09:05",
  "redes": {
   "instagram": {
    "seguidores": 61,
@@ -41,8 +41,8 @@
    ]
   },
   "telegram": {
-   "seguidores": 572,
-   "hoy": 0,
+   "seguidores": 571,
+   "hoy": -1,
    "serie": [
     569,
     567,
@@ -50,17 +50,17 @@
     570,
     570,
     572,
-    572
+    571
    ]
   }
  },
- "total": 5136,
- "total_hoy": 2,
+ "total": 5135,
+ "total_hoy": 1,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "09:00",
+  "hora": "09:30",
   "dia": "2026-12-15",
-  "titulo": "Martes | copa del rey - ganadores"
+  "titulo": "Córners del día"
  },
  "ayer": {
   "aciertos": 3,
@@ -392,18 +392,18 @@
    "instagram": 61,
    "threads": 4502,
    "facebook": 1,
-   "telegram": 572
+   "telegram": 571
   }
  },
  "tipos_instagram": {
+  "Otros (reel)": {
+   "posts": 37,
+   "likes_media": 0.0,
+   "comentarios_media": 0.0
+  },
   "Combi de partido (reel)": {
    "posts": 7,
    "likes_media": 0.1,
-   "comentarios_media": 0.0
-  },
-  "Otros (reel)": {
-   "posts": 36,
-   "likes_media": 0.0,
    "comentarios_media": 0.0
   },
   "Escalera (reel)": {
@@ -437,7 +437,7 @@
    "comentarios_media": 0.0
   },
   "Combi loca (reel)": {
-   "posts": 6,
+   "posts": 5,
    "likes_media": 0.0,
    "comentarios_media": 0.0
   }
