@@ -36505,8 +36505,8 @@
     ],
     "cuotas": [
       1.73,
-      2.0,
-      1.67,
+      1.83,
+      1.73,
       1.83,
       1.67,
       1.83
@@ -36520,7 +36520,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-16T00:10"
   },
   {
     "id": "2026-12-16-loca-th-0040-picks",
@@ -36540,9 +36541,9 @@
     "cuotas": [
       1.44,
       1.62,
-      1.5,
+      1.53,
       1.62,
-      1.44,
+      1.53,
       1.62,
       1.5,
       1.4,
@@ -36557,7 +36558,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-16T00:10"
   },
   {
     "id": "2026-12-16-loca-th-0100-x50",
@@ -36575,8 +36577,8 @@
     ],
     "cuotas": [
       1.62,
-      1.67,
       1.73,
+      1.67,
       1.67,
       1.5,
       1.82,
@@ -36592,7 +36594,8 @@
     "sin_porque": true,
     "fijo": true,
     "directo": true,
-    "enlace_telegram": false
+    "enlace_telegram": false,
+    "cuotas_revisadas": "2026-12-16T00:10"
   },
   {
     "id": "2026-12-16-loca-th-0300-tapados",
