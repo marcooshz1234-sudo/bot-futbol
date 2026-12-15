@@ -10286,7 +10286,14 @@
       "telegram"
     ],
     "enviado": "2026-12-15T22:49",
-    "mensaje_id": 885
+    "mensaje_id": 885,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-15-verde-auto-6-12-15-pick-claude-doble-cartagena-city",
@@ -10302,7 +10309,14 @@
       "telegram"
     ],
     "enviado": "2026-12-15T22:56",
-    "mensaje_id": 886
+    "mensaje_id": 886,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-15-verde-auto-2026-12-15-pick-claude-cartagena",
@@ -10318,7 +10332,14 @@
       "telegram"
     ],
     "enviado": "2026-12-15T23:09",
-    "mensaje_id": 887
+    "mensaje_id": 887,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   },
   {
     "id": "2026-12-15-escalera-por-un-gol",
