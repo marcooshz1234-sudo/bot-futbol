@@ -36309,8 +36309,8 @@
     "cuotas": [
       1.62,
       1.67,
-      1.67,
-      1.62,
+      1.73,
+      1.53,
       1.67,
       1.67,
       1.57
@@ -36325,7 +36325,7 @@
     ],
     "sin_foto": true,
     "sin_porque": true,
-    "cuotas_revisadas": "2026-12-15T20:06"
+    "cuotas_revisadas": "2026-12-15T20:36"
   },
   {
     "id": "2026-12-16-loca-th-noche-2130-picks",
@@ -36346,10 +36346,10 @@
     "cuotas": [
       1.44,
       1.62,
+      1.53,
+      1.62,
       1.5,
-      1.62,
-      1.44,
-      1.62,
+      1.53,
       1.5,
       1.4,
       1.57,
@@ -36365,7 +36365,7 @@
     ],
     "sin_foto": true,
     "sin_porque": true,
-    "cuotas_revisadas": "2026-12-15T20:06"
+    "cuotas_revisadas": "2026-12-15T20:36"
   },
   {
     "id": "2026-12-16-loca-th-noche-2200-duelo",
