@@ -293,7 +293,26 @@ def post_suelto(pk, ini, ahora, n):
             "cuotas": [pk.get("cuota")] if pk.get("partido_id") and pk.get("cuota")
                       and not VARIAS.search(pk.get("texto") or "") else [],   # sin cuotas la app no lo corrige
             "nota": "copiado de un tipster (Marcos 11/11: sí o sí, sin su nombre)",
-            **sin_seguir(pk, con_argumentos=bool(args))}
+            **sin_seguir(pk, con_argumentos=bool(args)), **filtro_copia(pk)}
+
+
+def filtro_copia(pk):
+    """15/12 (Marcos: «sí» a que las copias pasen por el filtro, «como hoy la del Betis y la de los córners, que la hemos
+    hecho tú y yo… pero la del Málaga malísima»): una copia suelta solo sale sola si pasa la orden del 11/12 (listón,
+    cuota 1,40-1,80…). Si no, espera su «✅ Publicar» con el motivo; Claude las revisa con Marcos y saca las buenas."""
+    if not pk.get("partido_id") or VARIAS.search(pk.get("texto") or ""):
+        return {}   # eso ya lo para sin_seguir()
+    try:
+        import sistema_picks as SP
+        r = SP.evaluar_post({"sel": [f"{pk['partido_id']}|{pk.get('mercado')}|{pk.get('opcion')}"],
+                             "cuotas": [pk.get("cuota")]})
+    except Exception as e:
+        print("filtro_copia:", e)
+        return {}
+    if r.get("ok"):
+        return {}
+    return {"requiere_ok": True,
+            "aviso": f"🧐 Copia que NO pasa nuestro filtro ({r.get('motivo')}). Solo sale si le das a Publicar."}
 
 
 def sin_seguir(pk, con_argumentos=True):

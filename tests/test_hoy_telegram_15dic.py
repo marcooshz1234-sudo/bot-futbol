@@ -10,3 +10,11 @@ class HoyTelegram(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CopiasFiltro(unittest.TestCase):
+    def test_malaga_no_sale_sola(self):   # 15/12: el Málaga @1,91 salió solo y falló
+        import copiar_tipsters as C
+        r = C.filtro_copia({"partido_id": 1, "mercado": "Total - Away", "opcion": "Over 1.5", "cuota": 1.91, "texto": "x"})
+        self.assertTrue(r.get("requiere_ok"))
+        self.assertIn("NO pasa nuestro filtro", r["aviso"])

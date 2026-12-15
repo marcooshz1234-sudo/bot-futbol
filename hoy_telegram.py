@@ -56,6 +56,16 @@ def main():
     print(f"TELEGRAM {dia}: {len(filas)} picks · {v} verdes · {r} rojos · {len(filas) - v - r} sin cerrar")
     for pid, mid, hora, est, desc in filas:
         print(f"{ICONO.get(est, '⏳')} {hora} msg {mid} · {pid[11:]} · {desc}")
+    # 15/12: las copias de tipsters que no pasan el filtro esperan el «✅ Publicar» de Marcos: Claude se las enseña
+    cola = leer(R.COLA, []) or []
+    ctl = leer(R.RAIZ / "publicaciones" / "control.json", {}) or {}
+    esperan = [p for p in cola if p["id"][:10] == dia and p.get("origen") == "tipster" and p.get("requiere_ok")
+               and not p.get("mensaje_id") and not p.get("caducada") and p["id"] not in ctl.get("cancelados", [])]
+    if esperan:
+        print(f"\nCOPIAS ESPERANDO TU OK ({len(esperan)}):")
+        for p in esperan:
+            l = next((x for x in (p.get("texto") or "").splitlines() if "@" in x), "")
+            print(f"⏸️ {p['fecha'][11:16]} · {p['id'][11:]} · {l.strip()} · {p.get('aviso', '')[:80]}")
 
 
 if __name__ == "__main__":

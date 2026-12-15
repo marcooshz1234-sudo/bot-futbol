@@ -25,6 +25,7 @@
 | Siguen fuera | «menos de» (Under), ambos marcan NO, resto de mercados de 1.ª parte/descanso, tarjetas, paradas |
 | Jugador | solo con el once confirmado (~70 min antes); si no es titular, entra el siguiente de otro tipo |
 | Por partido | máx 2 picks y nunca dos de la misma familia; el mismo jugador, una sola cosa |
+| **Copias de tipsters (15/12)** | también pasan por el filtro: si no pasan (cuota fuera de 1,40-1,80, sin datos, % bajo), NO salen solas: esperan su «✅ Publicar» con el motivo. Claude las revisa con Marcos y saca las buenas, como el Betis y los córners del Cartagena del 15/12 (Marcos: «la del Málaga malísima»). (copiar_tipsters.filtro_copia; `hoy_telegram.py` las lista) |
 | **«¿Cómo vamos?» (15/12)** | Claude contesta SIEMPRE con `python3 hoy_telegram.py`: lista todo lo que salió en Telegram (también copias de tipsters), con su estado. Nunca a mano (Marcos: «siempre se te pasa una») |
 | **Resumen (14/12)** | no sale hasta que TODOS los picks de Telegram del día estén resueltos y su «x de y» cuadre (Marcos: «avísame si va a haber un error»; salió «3 de 3» con la doble en comprobando). Claude no lo monta a mano con algo en «comprobando» |
 | **Sin etiquetas (14/12)** | nunca «pick de menor confianza» ni nada que diga que es poco probable (Marcos: «tenemos que ser un canal de confianza»): el pick de relleno va con **stake 2/10** y ya |
