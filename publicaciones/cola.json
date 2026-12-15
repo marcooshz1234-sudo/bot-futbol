@@ -10263,6 +10263,13 @@
     "resultado": "verde",
     "verde_de": "2026-12-15-pick-tip-3",
     "enviado": "2026-12-15T21:11",
-    "mensaje_id": 884
+    "mensaje_id": 884,
+    "redes": {
+      "threads": null,
+      "instagram": null,
+      "instagram_reel": null,
+      "instagram_story": null,
+      "facebook": null
+    }
   }
 ]
