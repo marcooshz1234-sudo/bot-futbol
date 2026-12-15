@@ -10882,5 +10882,25 @@
    1,
    1
   ]
+ },
+ {
+  "tipster": "TipsPro🤙",
+  "fuente": "-1001262785423/10407",
+  "dia": "2026-12-15",
+  "local": "Europa Fc",
+  "visitante": "Malaga",
+  "partido_id": 1654361,
+  "texto": "Malaga marca 2 o más",
+  "mercado": "Total - Away",
+  "opcion": "Over 1.5",
+  "cuota": 1.54,
+  "stake": null,
+  "argumento": [],
+  "auto": true,
+  "analisis": {
+   "liga": "Copa del Rey",
+   "cuota_bet365": 1.91,
+   "prob_cuota": 0.649
+  }
  }
 ]

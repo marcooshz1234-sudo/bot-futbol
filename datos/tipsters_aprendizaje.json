@@ -73,7 +73,7 @@
    "prob_cuota": 2.453
   },
   "TipsPro🤙": {
-   "n": 19,
+   "n": 20,
    "verdes": 10,
    "rojos": 2,
    "nulos": 0,
@@ -336,6 +336,15 @@
    "nulos": 0,
    "unidades": 0.0
   },
+  "Total - Away Over 1.5": {
+   "n": 5,
+   "verdes": 4,
+   "rojos": 0,
+   "nulos": 0,
+   "unidades": 1.28,
+   "resueltos_con_cuota": 4,
+   "prob_cuota": 3.07
+  },
   "Goals Over/Under Under 3.5": {
    "n": 5,
    "verdes": 2,
@@ -344,15 +353,6 @@
    "unidades": 0.22,
    "resueltos_con_cuota": 1,
    "prob_cuota": 0.82
-  },
-  "Total - Away Over 1.5": {
-   "n": 4,
-   "verdes": 4,
-   "rojos": 0,
-   "nulos": 0,
-   "unidades": 1.28,
-   "resueltos_con_cuota": 4,
-   "prob_cuota": 3.07
   },
   "Total - Away Over 0.5": {
    "n": 4,
@@ -1549,7 +1549,7 @@
  },
  "equipo": {
   "—": {
-   "n": 264,
+   "n": 265,
    "verdes": 66,
    "rojos": 30,
    "nulos": 0,
@@ -2258,7 +2258,7 @@
  },
  "razon": {
   "sin razón": {
-   "n": 246,
+   "n": 247,
    "verdes": 109,
    "rojos": 47,
    "nulos": 0,
@@ -2332,7 +2332,7 @@
  },
  "cuota": {
   "1,50-1,80": {
-   "n": 145,
+   "n": 146,
    "verdes": 53,
    "rojos": 28,
    "nulos": 0,
@@ -2413,7 +2413,7 @@
    "prob_cuota": 15.066
   },
   "Copa del Rey": {
-   "n": 32,
+   "n": 33,
    "verdes": 16,
    "rojos": 9,
    "nulos": 0,
@@ -2566,7 +2566,7 @@
    "prob_cuota": 51.852
   },
   "visitante": {
-   "n": 60,
+   "n": 61,
    "verdes": 35,
    "rojos": 19,
    "nulos": 0,
@@ -2577,7 +2577,7 @@
  },
  "por_que": {
   "—": {
-   "n": 329,
+   "n": 330,
    "verdes": 107,
    "rojos": 60,
    "nulos": 0,
@@ -2651,7 +2651,7 @@
  },
  "valor_pinnacle": {
   "?": {
-   "n": 390,
+   "n": 391,
    "verdes": 143,
    "rojos": 67,
    "nulos": 0,

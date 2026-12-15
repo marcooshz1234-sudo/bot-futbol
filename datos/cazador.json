@@ -95,7 +95,7 @@
    "justa": 1.9,
    "ev": 0.005,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Zaragoza",
@@ -106,7 +106,7 @@
    "justa": 2.22,
    "ev": -0.011,
    "fuente": "las otras casas",
-   "edad_h": 0.0
+   "edad_h": 0.3
   },
   {
    "local": "Zamora",
@@ -117,11 +117,11 @@
    "justa": 1.46,
    "ev": -0.016,
    "fuente": "Pinnacle",
-   "edad_h": 0.0
+   "edad_h": 0.3
   }
  ],
  "ultima": {
-  "hora": "2026-12-15T12:39",
+  "hora": "2026-12-15T13:00",
   "revisadas": 0,
   "mejor": null
  },
