@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-15",
- "generado": "2026-12-15T20:29+01:00",
+ "generado": "2026-12-15T20:59+01:00",
  "rango": [
   "2026-12-15",
   "2026-12-18"
@@ -367,36 +367,6 @@
     }
    ],
    "cuota": 3.01
-  },
-  {
-   "equipo": "Antequera",
-   "liga": "Copa del Rey",
-   "partido": "Antequera–Villarreal",
-   "hora": "2026-12-15T21:00",
-   "logo": "https://media.api-sports.io/football/teams/9742.png",
-   "patas": [
-    {
-     "sel": "1654363|Total - Home|Over 0.5",
-     "texto": "Antequera marca",
-     "cuota": 1.62,
-     "p": 0.915,
-     "dato": "marca 2,0 por partido y el rival encaja 1,5",
-     "nota": 1.1318486451130045,
-     "partido": "Antequera–Villarreal",
-     "hora": "2026-12-15T21:00"
-    },
-    {
-     "sel": "1654363|Home Corners Over/Under|Over 3.5",
-     "texto": "Antequera: más de 3,5 córners",
-     "cuota": 1.73,
-     "p": 0.781,
-     "dato": "Antequera saca 4,0 córners y el rival concede 6,7",
-     "nota": 0.9100357900505956,
-     "partido": "Antequera–Villarreal",
-     "hora": "2026-12-15T21:00"
-    }
-   ],
-   "cuota": 2.8
   },
   {
    "equipo": "Fiorentina",
