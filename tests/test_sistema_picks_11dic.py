@@ -22,7 +22,7 @@ class SistemaPicks(unittest.TestCase):
         self.assertTrue(SP.evaluar("1|Player Fouls Committed|Patrizio Masini - 2", 1.67, 0.86)["ok"])   # 13/12: jugador ≥ 85 %
         self.assertFalse(SP.evaluar("1|Player Fouls Committed|Patrizio Masini - 2", 1.67, 0.83)["ok"])
         self.assertFalse(SP.evaluar("1|Goals Over/Under|Over 2.5", 1.80, 0.60)["ok"])
-        self.assertTrue(SP.evaluar("1|Goals Over/Under|Over 1.5", 1.36, 0.85)["ok"])     # +1,5 es normal
+        self.assertTrue(SP.evaluar("1|Goals Over/Under|Over 1.5", 1.45, 0.85)["ok"])     # +1,5 es normal (15/12: desde 1,40)
 
     def test_prohibidos(self):
         for s in ("1|Both Teams Score|No", "1|Total - Home|Under 1.5", "1|Cards Over/Under|Over 3.5",
@@ -114,7 +114,8 @@ class Dobles(unittest.TestCase):
     def test_junta_dos_buenos(self):
         posts = [self.p(1, 10, 1.36, 0.85, "12:00"), self.p(2, 20, 1.38, 0.84, "13:00"), self.p(3, 30, 1.60, 0.80, "14:00")]
         plan = SP.plan_dia("2026-12-14", posts)
-        self.assertEqual(plan["2026-12-14-pick-seguro-1"], ("doble", "2026-12-14-pick-seguro-2"))
+        # 15/12 (Marcos): ya no hay dobles; lo de menos de 1,40 no sale
+        self.assertEqual(plan["2026-12-14-pick-seguro-1"][0], "no")
         self.assertEqual(plan["2026-12-14-pick-seguro-2"][0], "no")
         self.assertEqual(plan["2026-12-14-pick-seguro-3"][0], "sale")
         t = SP.texto_doble(posts[0], posts[1])

@@ -20,7 +20,7 @@
 | Variedad | **como mucho 2 del mismo tipo** al día: resultado · goles · córners · faltas · tiros |
 | Listón equipo | 75 % y ventaja ≥ 5 puntos sobre 1/cuota |
 | Listón jugador (y +2,5 goles) | **78 %** (antes 82) y ventaja ≥ 8; castigo de muestra solo con < 6 partidos (−5) |
-| Cuota | 1,40-1,80 suelto; **1,25-1,40 solo en doble** de 2 buenos de partidos distintos |
+| Cuota | **1,40-1,90, sueltos. Sin dobles** (15/12, Marcos: «está haciendo ya muchas dobles… centrarnos en cuotas entre 1,40 y 1,80 o 90») |
 | Vuelven | **Ambos marcan SÍ** y **gol en la 1.ª parte (+0,5)** |
 | Siguen fuera | «menos de» (Under), ambos marcan NO, resto de mercados de 1.ª parte/descanso, tarjetas, paradas |
 | Jugador | solo con el once confirmado (~70 min antes); si no es titular, entra el siguiente de otro tipo |
