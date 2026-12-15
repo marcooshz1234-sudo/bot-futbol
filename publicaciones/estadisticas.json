@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 18:10",
+ "actualizado": "2026-12-15 18:19",
  "redes": {
   "instagram": {
    "seguidores": 62,
@@ -15,8 +15,8 @@
    ]
   },
   "threads": {
-   "seguidores": 4519,
-   "hoy": 19,
+   "seguidores": 4522,
+   "hoy": 22,
    "serie": [
     4469,
     4477,
@@ -24,7 +24,7 @@
     4481,
     4487,
     4500,
-    4519
+    4522
    ]
   },
   "facebook": {
@@ -54,13 +54,13 @@
    ]
   }
  },
- "total": 5155,
- "total_hoy": 21,
+ "total": 5158,
+ "total_hoy": 24,
  "likes_hoy": 0,
  "proximo": {
-  "hora": "18:15",
+  "hora": "18:30",
   "dia": "2026-12-15",
-  "titulo": "Otro pick para la noche de copa"
+  "titulo": "Otro más para la copa"
  },
  "ayer": {
   "aciertos": 3,
@@ -390,7 +390,7 @@
   },
   "2026-12-15": {
    "instagram": 62,
-   "threads": 4519,
+   "threads": 4522,
    "facebook": 1,
    "telegram": 573
   }
