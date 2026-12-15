@@ -29,7 +29,12 @@ class CopiasSinSeguir(unittest.TestCase):
 
     def test_con_partido_sale_y_se_sigue(self):
         ini = datetime(2026, 11, 19, 18, 45, tzinfo=M)
-        p = ct.post_suelto(pk(), ini, datetime(2026, 11, 19, 13, 30, tzinfo=M), 2)
+        orig = ct.filtro_copia
+        ct.filtro_copia = lambda pk_: {}   # 15/12: aquí se prueba el seguimiento; el filtro va en test_hoy_telegram_15dic
+        try:
+            p = ct.post_suelto(pk(), ini, datetime(2026, 11, 19, 13, 30, tzinfo=M), 2)
+        finally:
+            ct.filtro_copia = orig
         self.assertEqual(p["sel"], ["1638327|Goals Over/Under|Over 2.5"])
         self.assertNotIn("requiere_ok", p)
 
