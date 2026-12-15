@@ -1,54 +1,54 @@
 # Zaragoza – Barcelona
 **Copa del Rey** · Round of 32 · 15/12/2026 21:00 (hora España) · Ibercaja Estadio
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 04:36_
+_Actualizadas: 15/12 11:02_
 
-- **1X2:** 1 **19.00**  ·  X **10.00**  ·  2 **1.10**
-- **Doble oportunidad:** 1X **8.00**  ·  12 **1.06**  ·  X2 **1.01**
-- **Ambos marcan:** Sí **1.80**  ·  No **1.95**
+- **1X2:** 1 **17.00**  ·  X **10.00**  ·  2 **1.11**
+- **Doble oportunidad:** 1X **6.50**  ·  12 **1.06**  ·  X2 **1.02**
+- **Ambos marcan:** Sí **1.91**  ·  No **1.91**
 - **Goles más/menos:**
-    - 1,5: más **1.06** · menos **10.00**
-    - 2,5: más **1.22** · menos **4.20**
-    - 3,5: más **1.57** · menos **2.25**
-    - 4,5: más **2.25** · menos **1.57**
-    - 5,5: más **3.75** · menos **1.25**
-    - 6,5: más **6.50** · menos **1.11**
-    - 7,5: más **13.00** · menos **1.04**
+    - 1,5: más **1.05** · menos **11.00**
+    - 2,5: más **1.20** · menos **4.33**
+    - 3,5: más **1.53** · menos **2.38**
+    - 4,5: más **2.20** · menos **1.62**
+    - 5,5: más **3.50** · menos **1.28**
+    - 6,5: más **6.00** · menos **1.12**
+    - 7,5: más **11.00** · menos **1.05**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.14** · menos **5.50**
     - 1,5: más **1.67** · menos **2.10**
     - 2,5: más **3.25** · menos **1.33**
     - 3,5: más **7.00** · menos **1.10**
 - **Goles del local:**
-    - 0,5: más **1.73** · menos **2.00**
+    - 0,5: más **1.80** · menos **1.91**
     - 1,5: más **5.00** · menos **1.17**
 - **Goles del visitante:**
     - 1,5: más **1.12** · menos **6.00**
-    - 2,5: más **1.40** · menos **2.75**
-    - 3,5: más **2.00** · menos **1.73**
-    - 4,5: más **3.40** · menos **1.30**
+    - 2,5: más **1.44** · menos **2.62**
+    - 3,5: más **2.10** · menos **1.67**
+    - 4,5: más **3.50** · menos **1.28**
     - 5,5: más **6.50** · menos **1.11**
     - 6,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
-    - 10,5: más **2.00** · menos **1.80**
-- **Córners 1X2:** 1 **8.50**  ·  X **15.00**  ·  2 **1.08**
-- **1X2 descanso:** 1 **12.00**  ·  X **3.75**  ·  2 **1.40**
+    - 10,5: más **1.91** · menos **1.80**
+- **Córners 1X2:** 1 **8.50**  ·  X **13.00**  ·  2 **1.08**
+- **1X2 descanso:** 1 **12.00**  ·  X **3.75**  ·  2 **1.36**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.07** · menos **9.00**
-    - 1,5: más **1.40** · menos **2.75**
-    - 2,5: más **2.25** · menos **1.57**
-    - 3,5: más **4.33** · menos **1.20**
-    - 4,5: más **10.00** · menos **1.06**
+    - 1,5: más **1.36** · menos **3.00**
+    - 2,5: más **2.20** · menos **1.62**
+    - 3,5: más **4.00** · menos **1.22**
+    - 4,5: más **9.00** · menos **1.07**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
-- **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
-- **To Win Either Half:** 1 **7.00**  ·  2 **1.05**
-- **To Score In Both Halves By Teams:** 1 **11.00**  ·  2 **1.40**
-- **Win Both Halves:** 1 **101.00**  ·  2 **1.73**
-- **Results/Both Teams Score:** Home/Yes **26.00**  ·  Draw/Yes **9.50**  ·  Away/Yes **2.20**  ·  Home/No **34.00**  ·  Draw/No **34.00**  ·  Away/No **2.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **2.88**  ·  u/yes 2.5 **19.00**  ·  u/no 2.5 **5.00**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **6.00**  ·  2 **1.05**
+- **To Score In Both Halves By Teams:** 1 **9.00**  ·  2 **1.36**
+- **Win Both Halves:** 1 **67.00**  ·  2 **1.80**
+- **Results/Both Teams Score:** Home/Yes **23.00**  ·  Draw/Yes **10.00**  ·  Away/Yes **2.25**  ·  Home/No **29.00**  ·  Draw/No **34.00**  ·  Away/No **2.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **2.75**  ·  u/yes 2.5 **21.00**  ·  u/no 2.5 **5.50**
 - **Home Corners Over/Under:**
     - 2,5: más **2.00** · menos **1.73**
 - **Away Corners Over/Under:**

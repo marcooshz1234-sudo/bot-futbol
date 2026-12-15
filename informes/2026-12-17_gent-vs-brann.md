@@ -1,12 +1,12 @@
 # Gent – Brann
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Planet Group Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 04:36_
+_Actualizadas: 15/12 11:03_
 
-- **1X2:** 1 **1.62**  ·  X **4.33**  ·  2 **4.50**
+- **1X2:** 1 **1.62**  ·  X **4.33**  ·  2 **4.75**
 - **Doble oportunidad:** 1X **1.18**  ·  12 **1.20**  ·  X2 **2.25**
 - **Ambos marcan:** Sí **1.57**  ·  No **2.25**
 - **Goles más/menos:**
@@ -43,8 +43,8 @@ _Actualizadas: 15/12 04:36_
 - **Both Teams Score - First Half:** Sí **3.75**  ·  No **1.25**
 - **Both Teams To Score - Second Half:** Sí **2.75**  ·  No **1.40**
 - **To Win Either Half:** 1 **1.33**  ·  2 **2.50**
-- **To Score In Both Halves By Teams:** 1 **2.20**  ·  2 **4.50**
-- **Win Both Halves:** 1 **4.00**  ·  2 **17.00**
+- **To Score In Both Halves By Teams:** 1 **2.20**  ·  2 **4.33**
+- **Win Both Halves:** 1 **4.33**  ·  2 **17.00**
 - **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **5.00**  ·  Away/Yes **7.00**  ·  Home/No **3.40**  ·  Draw/No **19.00**  ·  Away/No **10.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **1.80**  ·  o/no 2.5 **6.50**  ·  u/yes 2.5 **9.00**  ·  u/no 2.5 **3.25**
 - **Home Corners Over/Under:**

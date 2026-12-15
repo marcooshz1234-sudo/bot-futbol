@@ -1,10 +1,10 @@
 # Borac Banja Luka – Riga
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Gradski stadion Banja Luka
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 04:37_
+_Actualizadas: 15/12 11:03_
 
 - **1X2:** 1 **2.00**  ·  X **3.75**  ·  2 **3.40**
 - **Doble oportunidad:** 1X **1.33**  ·  12 **1.28**  ·  X2 **1.80**
@@ -49,7 +49,7 @@ _Actualizadas: 15/12 04:37_
     - 4,5: más **1.80** · menos **1.91**
 - **Away Corners Over/Under:**
     - 4,5: más **2.10** · menos **1.67**
-- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **1.75**  ·  Menos de 4 **2.05**
+- **Total Corners (1st Half):** Exactamente 4 **5.00**  ·  Más de 4 **2.10**  ·  Menos de 4 **2.50**
 - **Anytime Goal Scorer:** Luka Juricic **2.00**  ·  Antonijs Cernomordijs **12.00**  ·  Raivis Jurkovskis **12.00**  ·  Maksims Tonisevs **12.00**  ·  Orlando Galo **4.00**  ·  Omar Sijaric **4.00**  ·  Brainimir Cipetic **6.00**  ·  Abdulrahman Taiwo **3.60**  ·  Ahmed Ankrah **12.00**  ·  Iago Siqueira **3.60**  ·  Meissa Diop **6.00**  ·  Karl Gameni Wassom **9.00**  ·  Baba Musah **13.00**  ·  Andres Salazar **8.00**  ·  Nikola Terzic **3.20**  ·  Coli Saco **12.00**  ·  Stefan Savic **3.20**  ·  Anderson Esiti **7.50**  ·  Sinisa Sanicanin **13.00**  ·  Pavle Djajic **2.88**  ·  David Vukovic **3.60**  ·  Sandi Ogrinec **3.60**  ·  Stojan Vranjes **4.00**  ·  Srdjan Grahovac **7.50**  ·  Jurich Carolina **10.00**  ·  Sebastian Herrera **6.50**  ·  Bart Meijers **10.00**  ·  Matej Deket **2.20**  ·  Nemanja Jaksic **10.00**  ·  Amar Milak **3.00**  ·  Karlo Peric **2.00**  ·  Abel Pascual **10.00**  ·  Amer Hiros **3.50**  ·  Junior Reginaldo **3.00**  ·  Moreira Pedrinho **5.50**  ·  Godinho Paulo **8.00**  ·  Raki Aouani **5.50**  ·  Martins Caio **3.50**  ·  Andujar Dani Romera **2.00**  ·  Petar Kunic **3.20**  ·  Ivan Kukavica **6.50**  ·  Erik Radan **8.00**  ·  Samuel Pedro **3.40**  ·  Ante Roguljic **4.75**  ·  Muhammed Badamosi **2.75**  ·  Salah Oulad M'Hand **4.33**  ·  Milos Jojic **4.00**  ·  Viktor Rogan **10.00**
 
 ## Estadísticas de equipo

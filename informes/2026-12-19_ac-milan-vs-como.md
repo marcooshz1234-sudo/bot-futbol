@@ -1,10 +1,10 @@
 # AC Milan – Como
 **Serie A** · Regular Season - 16 · 19/12/2026 18:00 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 08:49_
+_Actualizadas: 15/12 11:03_
 
 - **1X2:** 1 **2.50**  ·  X **3.50**  ·  2 **2.62**
 - **Doble oportunidad:** 1X **1.44**  ·  12 **1.28**  ·  X2 **1.50**
@@ -30,7 +30,7 @@ _Actualizadas: 14/12 08:49_
     - 1,5: más **2.20** · menos **1.62**
     - 2,5: más **5.00** · menos **1.17**
 - **Córners más/menos:**
-    - 8,5: más **2.02** · menos **1.78**
+    - 8,5: más **2.00** · menos **1.73**
 - **Córners 1X2:** 1 **2.10**  ·  X **7.50**  ·  2 **1.95**
 - **1X2 descanso:** 1 **3.10**  ·  X **2.30**  ·  2 **3.20**
 - **Goals Over/Under - Second Half:**

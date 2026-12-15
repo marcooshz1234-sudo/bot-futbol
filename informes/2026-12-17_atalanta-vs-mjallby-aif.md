@@ -1,10 +1,10 @@
 # Atalanta – Mjallby AIF
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · New Balance Arena
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 04:36_
+_Actualizadas: 15/12 11:03_
 
 - **1X2:** 1 **1.18**  ·  X **7.00**  ·  2 **13.00**
 - **Doble oportunidad:** 1X **1.04**  ·  12 **1.11**  ·  X2 **4.50**
@@ -20,7 +20,7 @@ _Actualizadas: 15/12 04:36_
     - 0,5: más **1.18** · menos **4.50**
     - 1,5: más **1.83** · menos **1.83**
     - 2,5: más **3.75** · menos **1.25**
-    - 3,5: más **9.00** · menos **1.07**
+    - 3,5: más **10.00** · menos **1.06**
 - **Goles del local:**
     - 1,5: más **1.20** · menos **4.33**
     - 2,5: más **1.67** · menos **2.10**
@@ -31,7 +31,7 @@ _Actualizadas: 15/12 04:36_
     - 0,5: más **1.73** · menos **2.00**
     - 1,5: más **4.50** · menos **1.18**
 - **Córners más/menos:**
-    - 9,5: más **1.83** · menos **1.83**
+    - 9,5: más **1.92** · menos **1.88**
 - **Córners 1X2:** 1 **1.22**  ·  X **10.00**  ·  2 **5.00**
 - **1X2 descanso:** 1 **1.53**  ·  X **3.20**  ·  2 **9.50**
 - **Goals Over/Under - Second Half:**
@@ -45,7 +45,7 @@ _Actualizadas: 15/12 04:36_
 - **To Win Either Half:** 1 **1.10**  ·  2 **5.00**
 - **To Score In Both Halves By Teams:** 1 **1.57**  ·  2 **8.00**
 - **Win Both Halves:** 1 **2.20**  ·  2 **51.00**
-- **Results/Both Teams Score:** Home/Yes **2.40**  ·  Draw/Yes **7.50**  ·  Away/Yes **19.00**  ·  Home/No **2.10**  ·  Draw/No **26.00**  ·  Away/No **23.00**
+- **Results/Both Teams Score:** Home/Yes **2.50**  ·  Draw/Yes **7.50**  ·  Away/Yes **17.00**  ·  Home/No **2.10**  ·  Draw/No **23.00**  ·  Away/No **23.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **3.40**  ·  u/yes 2.5 **15.00**  ·  u/no 2.5 **4.00**
 - **Home Corners Over/Under:**
     - 6,5: más **1.91** · menos **1.80**

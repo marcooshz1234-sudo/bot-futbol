@@ -1,10 +1,59 @@
 # Hoek – AZ Alkmaar
 **KNVB Beker** · Round of 32 · 16/12/2026 20:00 (hora España) · Sportpark Denoek
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
 
 ## Cuotas Bet365
-_Bet365 aún no ha publicado cuotas para este partido (suelen salir unos días antes)._
+_Actualizadas: 15/12 11:02_
+
+- **1X2:** 1 **15.00**  ·  X **9.00**  ·  2 **1.12**
+- **Doble oportunidad:** 1X **7.00**  ·  12 **1.06**  ·  X2 **1.02**
+- **Ambos marcan:** Sí **1.80**  ·  No **1.91**
+- **Goles más/menos:**
+    - 1,5: más **1.05** · menos **11.00**
+    - 2,5: más **1.20** · menos **4.33**
+    - 3,5: más **1.50** · menos **2.50**
+    - 4,5: más **2.10** · menos **1.67**
+    - 5,5: más **3.40** · menos **1.30**
+    - 6,5: más **6.00** · menos **1.12**
+    - 7,5: más **11.00** · menos **1.05**
+- **Goles 1ª parte más/menos:**
+    - 0,5: más **1.12** · menos **6.00**
+    - 1,5: más **1.62** · menos **2.20**
+    - 2,5: más **3.00** · menos **1.36**
+    - 3,5: más **6.50** · menos **1.11**
+- **Goles del local:**
+    - 0,5: más **1.73** · menos **2.00**
+    - 1,5: más **4.50** · menos **1.18**
+- **Goles del visitante:**
+    - 1,5: más **1.12** · menos **6.00**
+    - 2,5: más **1.40** · menos **2.75**
+    - 3,5: más **2.00** · menos **1.73**
+    - 4,5: más **3.25** · menos **1.33**
+    - 5,5: más **6.00** · menos **1.12**
+    - 6,5: más **11.00** · menos **1.05**
+- **Córners más/menos:**
+    - 10,5: más **1.98** · menos **1.82**
+- **Córners 1X2:** 1 **7.00**  ·  X **12.00**  ·  2 **1.12**
+- **1X2 descanso:** 1 **12.00**  ·  X **3.60**  ·  2 **1.40**
+- **Goals Over/Under - Second Half:**
+    - 0,5: más **1.07** · menos **9.00**
+    - 1,5: más **1.40** · menos **2.75**
+    - 2,5: más **2.20** · menos **1.62**
+    - 3,5: más **4.00** · menos **1.22**
+    - 4,5: más **9.00** · menos **1.07**
+- **Both Teams Score - First Half:** Sí **4.33**  ·  No **1.20**
+- **Both Teams To Score - Second Half:** Sí **3.25**  ·  No **1.33**
+- **To Win Either Half:** 1 **6.00**  ·  2 **1.06**
+- **To Score In Both Halves By Teams:** 1 **8.00**  ·  2 **1.40**
+- **Win Both Halves:** 1 **67.00**  ·  2 **1.83**
+- **Results/Both Teams Score:** Home/Yes **23.00**  ·  Draw/Yes **10.00**  ·  Away/Yes **2.20**  ·  Home/No **34.00**  ·  Draw/No **34.00**  ·  Away/No **2.10**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.91**  ·  o/no 2.5 **2.75**  ·  u/yes 2.5 **19.00**  ·  u/no 2.5 **5.50**
+- **Home Corners Over/Under:**
+    - 2,5: más **1.73** · menos **2.00**
+- **Away Corners Over/Under:**
+    - 7,5: más **2.00** · menos **1.73**
+- **Total Corners (1st Half):** Exactamente 5 **5.50**  ·  Más de 5 **2.25**  ·  Menos de 5 **2.20**
 
 ## Estadísticas de equipo
 | | Hoek (total) | Hoek en casa | AZ Alkmaar (total) | AZ Alkmaar fuera |

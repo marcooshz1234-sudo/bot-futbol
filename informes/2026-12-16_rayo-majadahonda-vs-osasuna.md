@@ -1,24 +1,24 @@
 # Rayo Majadahonda – Osasuna
 **Copa del Rey** · Round of 32 · 16/12/2026 21:00 (hora España) · Estadio Cerro del Espino
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 04:36_
+_Actualizadas: 15/12 11:02_
 
-- **1X2:** 1 **4.20**  ·  X **4.00**  ·  2 **1.75**
-- **Doble oportunidad:** 1X **2.00**  ·  12 **1.22**  ·  X2 **1.22**
+- **1X2:** 1 **3.90**  ·  X **3.80**  ·  2 **1.85**
+- **Doble oportunidad:** 1X **1.95**  ·  12 **1.22**  ·  X2 **1.22**
 - **Ambos marcan:** Sí **1.67**  ·  No **2.10**
 - **Goles más/menos:**
     - 1,5: más **1.20** · menos **4.33**
-    - 2,5: más **1.65** · menos **2.20**
+    - 2,5: más **1.67** · menos **2.15**
     - 3,5: más **2.62** · menos **1.44**
-    - 4,5: más **4.50** · menos **1.18**
+    - 4,5: más **5.00** · menos **1.17**
     - 5,5: más **10.00** · menos **1.06**
 - **Goles 1ª parte más/menos:**
     - 0,5: más **1.30** · menos **3.40**
     - 1,5: más **2.38** · menos **1.53**
-    - 2,5: más **5.50** · menos **1.14**
+    - 2,5: más **6.00** · menos **1.12**
 - **Goles del local:**
     - 0,5: más **1.40** · menos **2.75**
     - 1,5: más **2.75** · menos **1.40**
@@ -31,19 +31,19 @@ _Actualizadas: 15/12 04:36_
 - **Córners más/menos:**
     - 9,5: más **1.98** · menos **1.82**
 - **Córners 1X2:** 1 **2.38**  ·  X **8.00**  ·  2 **1.80**
-- **1X2 descanso:** 1 **4.50**  ·  X **2.40**  ·  2 **2.25**
+- **1X2 descanso:** 1 **4.33**  ·  X **2.38**  ·  2 **2.30**
 - **Goals Over/Under - Second Half:**
     - 0,5: más **1.18** · menos **4.50**
     - 1,5: más **1.83** · menos **1.83**
     - 2,5: más **3.75** · menos **1.25**
-    - 3,5: más **9.00** · menos **1.07**
+    - 3,5: más **10.00** · menos **1.06**
 - **Both Teams Score - First Half:** Sí **4.00**  ·  No **1.22**
 - **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
 - **To Win Either Half:** 1 **2.38**  ·  2 **1.40**
 - **To Score In Both Halves By Teams:** 1 **4.50**  ·  2 **2.50**
 - **Win Both Halves:** 1 **17.00**  ·  2 **5.00**
-- **Results/Both Teams Score:** Home/Yes **7.00**  ·  Draw/Yes **5.00**  ·  Away/Yes **3.40**  ·  Home/No **8.00**  ·  Draw/No **15.00**  ·  Away/No **3.40**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **2.75**
+- **Results/Both Teams Score:** Home/Yes **7.00**  ·  Draw/Yes **4.75**  ·  Away/Yes **3.40**  ·  Home/No **8.00**  ·  Draw/No **15.00**  ·  Away/No **3.40**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **7.50**  ·  u/yes 2.5 **7.50**  ·  u/no 2.5 **2.75**
 - **Home Corners Over/Under:**
     - 4,5: más **2.10** · menos **1.67**
 - **Away Corners Over/Under:**

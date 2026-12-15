@@ -1,10 +1,10 @@
 # Wrexham – QPR
 **Championship** · Regular Season - 22 · 19/12/2026 16:00 (hora España) · Racecourse Ground
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
 
 ## Cuotas Bet365
-_Actualizadas: 14/12 08:49_
+_Actualizadas: 15/12 11:03_
 
 - **1X2:** 1 **2.30**  ·  X **3.20**  ·  2 **2.90**
 - **Doble oportunidad:** 1X **1.40**  ·  12 **1.36**  ·  X2 **1.57**

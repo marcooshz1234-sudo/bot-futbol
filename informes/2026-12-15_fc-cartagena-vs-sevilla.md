@@ -1,25 +1,24 @@
 # FC Cartagena – Sevilla
 **Copa del Rey** · Round of 32 · 15/12/2026 21:00 (hora España) · Estadio Municipal Cartagonova
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 04:36_
+_Actualizadas: 15/12 11:02_
 
-- **1X2:** 1 **6.25**  ·  X **4.10**  ·  2 **1.53**
-- **Doble oportunidad:** 1X **2.38**  ·  12 **1.22**  ·  X2 **1.12**
-- **Ambos marcan:** Sí **1.67**  ·  No **2.10**
+- **1X2:** 1 **6.00**  ·  X **4.00**  ·  2 **1.55**
+- **Doble oportunidad:** 1X **2.30**  ·  12 **1.22**  ·  X2 **1.12**
+- **Ambos marcan:** Sí **1.62**  ·  No **2.20**
 - **Goles más/menos:**
     - 1,5: más **1.17** · menos **5.00**
     - 2,5: más **1.57** · menos **2.35**
-    - 3,5: más **2.38** · menos **1.53**
+    - 3,5: más **2.25** · menos **1.57**
     - 4,5: más **4.00** · menos **1.22**
     - 5,5: más **8.00** · menos **1.08**
 - **Goles 1ª parte más/menos:**
-    - 0,5: más **1.25** · menos **3.75**
-    - 1,5: más **2.20** · menos **1.62**
-    - 2,5: más **5.00** · menos **1.17**
-    - 3,5: más **13.00** · menos **1.04**
+    - 0,5: más **1.28** · menos **3.50**
+    - 1,5: más **2.25** · menos **1.57**
+    - 2,5: más **5.50** · menos **1.14**
 - **Goles del local:**
     - 0,5: más **1.50** · menos **2.50**
     - 1,5: más **3.40** · menos **1.30**
@@ -27,9 +26,9 @@ _Actualizadas: 15/12 04:36_
 - **Goles del visitante:**
     - 0,5: más **1.10** · menos **7.00**
     - 1,5: más **1.50** · menos **2.50**
-    - 2,5: más **2.50** · menos **1.50**
+    - 2,5: más **2.62** · menos **1.44**
     - 3,5: más **5.00** · menos **1.17**
-    - 4,5: más **11.00** · menos **1.05**
+    - 4,5: más **13.00** · menos **1.04**
 - **Córners más/menos:**
     - 8,5: más **1.67** · menos **2.10**
     - 9: más **1.92** · menos **1.88**
@@ -44,9 +43,9 @@ _Actualizadas: 15/12 04:36_
 - **Both Teams To Score - Second Half:** Sí **3.00**  ·  No **1.36**
 - **To Win Either Half:** 1 **3.00**  ·  2 **1.28**
 - **To Score In Both Halves By Teams:** 1 **5.50**  ·  2 **2.10**
-- **Win Both Halves:** 1 **23.00**  ·  2 **3.75**
+- **Win Both Halves:** 1 **21.00**  ·  2 **3.75**
 - **Results/Both Teams Score:** Home/Yes **9.50**  ·  Draw/Yes **4.75**  ·  Away/Yes **3.00**  ·  Home/No **13.00**  ·  Draw/No **15.00**  ·  Away/No **3.00**
-- **Total Goals/Both Teams To Score:** o/yes 2.5 **2.00**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **3.00**
+- **Total Goals/Both Teams To Score:** o/yes 2.5 **1.95**  ·  o/no 2.5 **6.00**  ·  u/yes 2.5 **8.00**  ·  u/no 2.5 **3.10**
 - **Home Corners Over/Under:**
     - 3,5: más **2.10** · menos **1.67**
 - **Away Corners Over/Under:**

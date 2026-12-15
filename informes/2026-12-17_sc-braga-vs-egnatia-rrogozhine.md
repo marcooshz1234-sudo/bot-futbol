@@ -1,13 +1,13 @@
 # SC Braga – Egnatia Rrogozhinë
 **Conference League** · League Stage - 6 · 17/12/2026 21:00 (hora España) · Estádio Municipal de Braga
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
 
 ## Cuotas Bet365
-_Actualizadas: 15/12 04:36_
+_Actualizadas: 15/12 11:03_
 
-- **1X2:** 1 **1.22**  ·  X **6.00**  ·  2 **11.00**
-- **Doble oportunidad:** 1X **1.05**  ·  12 **1.14**  ·  X2 **4.00**
+- **1X2:** 1 **1.22**  ·  X **6.50**  ·  2 **11.00**
+- **Doble oportunidad:** 1X **1.05**  ·  12 **1.12**  ·  X2 **4.33**
 - **Ambos marcan:** Sí **2.10**  ·  No **1.67**
 - **Goles más/menos:**
     - 1,5: más **1.14** · menos **5.50**
@@ -44,7 +44,7 @@ _Actualizadas: 15/12 04:36_
 - **To Win Either Half:** 1 **1.12**  ·  2 **5.00**
 - **To Score In Both Halves By Teams:** 1 **1.80**  ·  2 **11.00**
 - **Win Both Halves:** 1 **2.38**  ·  2 **51.00**
-- **Results/Both Teams Score:** Home/Yes **3.00**  ·  Draw/Yes **7.50**  ·  Away/Yes **21.00**  ·  Home/No **1.91**  ·  Draw/No **17.00**  ·  Away/No **19.00**
+- **Results/Both Teams Score:** Home/Yes **2.88**  ·  Draw/Yes **8.00**  ·  Away/Yes **21.00**  ·  Home/No **1.91**  ·  Draw/No **19.00**  ·  Away/No **19.00**
 - **Total Goals/Both Teams To Score:** o/yes 2.5 **2.40**  ·  o/no 2.5 **3.40**  ·  u/yes 2.5 **13.00**  ·  u/no 2.5 **2.88**
 - **Home Corners Over/Under:**
     - 5,5: más **2.00** · menos **1.73**

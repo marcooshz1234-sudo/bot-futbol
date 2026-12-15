@@ -1,7 +1,7 @@
 # Sporting Gijon – Leganes
 **Segunda División** · Regular Season - 19 · 20/12/2026 18:30 (hora España)
 
-_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 04:38._
+_Datos de esta temporada en todas las competiciones analizadas. Generado el 15/12 11:04._
 
 ## Cuotas Bet365
 _Actualizadas: 15/12 04:37_

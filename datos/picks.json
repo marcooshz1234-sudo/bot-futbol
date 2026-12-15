@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15 04:41",
+ "generado": "2026-12-15 11:07",
  "criterios": {
   "cuota_min": 1.25,
   "frecuencia_min": 0.75,
@@ -20,14 +20,14 @@
      "opcion": "Over 0.5",
      "tipo": "goles",
      "texto": "Servette Chênois W marca",
-     "cuota": 1.57,
+     "cuota": 1.62,
      "frecuencia": 0.857,
-     "ventaja": 0.22,
+     "ventaja": 0.24,
      "detalle": "Servette Chênois W 7/9 · Paris FC W (en contra) 5/5",
-     "valor_mercado": 0.0,
-     "movimiento": -0.092,
+     "valor_mercado": 0.032,
+     "movimiento": -0.064,
      "cuota_inicial": 1.73,
-     "prob_aprendida": 0.673
+     "prob_aprendida": 0.658
     }
    ],
    "mejores_por_partido": [
@@ -42,14 +42,14 @@
      "opcion": "Over 0.5",
      "tipo": "goles",
      "texto": "Servette Chênois W marca",
-     "cuota": 1.57,
+     "cuota": 1.62,
      "frecuencia": 0.857,
-     "ventaja": 0.22,
+     "ventaja": 0.24,
      "detalle": "Servette Chênois W 7/9 · Paris FC W (en contra) 5/5",
-     "valor_mercado": 0.0,
-     "movimiento": -0.092,
+     "valor_mercado": 0.032,
+     "movimiento": -0.064,
      "cuota_inicial": 1.73,
-     "prob_aprendida": 0.673
+     "prob_aprendida": 0.658
     }
    ],
    "combis": {
@@ -76,10 +76,10 @@
        "frecuencia": 0.7,
        "ventaja": 0.176,
        "detalle": "Napoli (en contra) 7/10 · Fiorentina 7/10",
-       "valor_mercado": 0.016,
+       "valor_mercado": 0.044,
        "movimiento": -0.132,
        "cuota_inicial": 2.2,
-       "prob_aprendida": 0.557
+       "prob_aprendida": 0.542
       },
       {
        "partido_id": 1638314,
@@ -357,18 +357,20 @@
        "opcion": "Over 4",
        "tipo": "corners",
        "texto": "Más de 4 córners en la 1ª parte en Lecce–Inter",
-       "cuota": 1.72,
+       "cuota": 2.1,
        "frecuencia": 0.7,
-       "ventaja": 0.119,
+       "ventaja": 0.224,
        "detalle": "Lecce 6/10 · Inter 8/10",
-       "valor_mercado": 0.0,
+       "valor_mercado": 0.221,
+       "movimiento": 0.221,
+       "cuota_inicial": 1.72,
        "posiciones": [
         15,
         2,
         20
        ],
        "contexto": "total_abismo_medio",
-       "prob_aprendida": 0.622
+       "prob_aprendida": 0.602
       },
       {
        "partido_id": 1550241,
@@ -421,7 +423,7 @@
        "prob_aprendida": 0.589
       }
      ],
-     "cuota": 5.6
+     "cuota": 6.84
     }
    },
    "combis_partido": []
@@ -453,30 +455,6 @@
      "prob_aprendida": 0.666
     },
     {
-     "partido_id": 1570499,
-     "fecha": "2026-12-19T18:30",
-     "competicion": "LaLiga",
-     "liga_id": 140,
-     "local": "Osasuna",
-     "visitante": "Villarreal",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 9.5",
-     "tipo": "corners",
-     "texto": "Más de 9,5 córners en Osasuna–Villarreal",
-     "cuota": 1.8,
-     "frecuencia": 0.842,
-     "ventaja": 0.287,
-     "detalle": "Osasuna 7/9 · Villarreal 9/10",
-     "valor_mercado": -0.027,
-     "posiciones": [
-      12,
-      8,
-      20
-     ],
-     "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.622
-    },
-    {
      "partido_id": 1575259,
      "fecha": "2026-12-19T15:30",
      "competicion": "Bundesliga",
@@ -528,6 +506,30 @@
      ],
      "contexto": "peor_abismo_medio",
      "prob_aprendida": 0.655
+    },
+    {
+     "partido_id": 1570077,
+     "fecha": "2026-12-19T18:30",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "Real Sociedad II",
+     "visitante": "Cordoba",
+     "mercado": "Match Winner",
+     "opcion": "Away",
+     "tipo": "resultado",
+     "texto": "Gana el Cordoba",
+     "cuota": 2.25,
+     "frecuencia": 0.65,
+     "ventaja": 0.206,
+     "detalle": "Real Sociedad II 6/10 · Cordoba 7/10",
+     "valor_mercado": 0.014,
+     "posiciones": [
+      20,
+      8,
+      22
+     ],
+     "contexto": "mejor_abismo_medio",
+     "prob_aprendida": 0.507
     }
    ],
    "mejores_por_partido": [
@@ -556,30 +558,6 @@
      "prob_aprendida": 0.666
     },
     {
-     "partido_id": 1570499,
-     "fecha": "2026-12-19T18:30",
-     "competicion": "LaLiga",
-     "liga_id": 140,
-     "local": "Osasuna",
-     "visitante": "Villarreal",
-     "mercado": "Corners Over Under",
-     "opcion": "Over 9.5",
-     "tipo": "corners",
-     "texto": "Más de 9,5 córners en Osasuna–Villarreal",
-     "cuota": 1.8,
-     "frecuencia": 0.842,
-     "ventaja": 0.287,
-     "detalle": "Osasuna 7/9 · Villarreal 9/10",
-     "valor_mercado": -0.027,
-     "posiciones": [
-      12,
-      8,
-      20
-     ],
-     "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.622
-    },
-    {
      "partido_id": 1575259,
      "fecha": "2026-12-19T15:30",
      "competicion": "Bundesliga",
@@ -631,6 +609,30 @@
      ],
      "contexto": "peor_abismo_medio",
      "prob_aprendida": 0.655
+    },
+    {
+     "partido_id": 1570077,
+     "fecha": "2026-12-19T18:30",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "Real Sociedad II",
+     "visitante": "Cordoba",
+     "mercado": "Match Winner",
+     "opcion": "Away",
+     "tipo": "resultado",
+     "texto": "Gana el Cordoba",
+     "cuota": 2.25,
+     "frecuencia": 0.65,
+     "ventaja": 0.206,
+     "detalle": "Real Sociedad II 6/10 · Cordoba 7/10",
+     "valor_mercado": 0.014,
+     "posiciones": [
+      20,
+      8,
+      22
+     ],
+     "contexto": "mejor_abismo_medio",
+     "prob_aprendida": 0.507
     }
    ],
    "combis": {
@@ -657,7 +659,7 @@
        "frecuencia": 0.75,
        "ventaja": 0.295,
        "detalle": "Barcelona (en contra) 6/10 · Real Sociedad 9/10",
-       "valor_mercado": 0.0,
+       "valor_mercado": -0.009,
        "posiciones": [
         1,
         6,
@@ -921,14 +923,14 @@
      "frecuencia": 0.8,
      "ventaja": 0.201,
      "detalle": "Atalanta 9/10 · Napoli 7/10",
-     "valor_mercado": 0.006,
+     "valor_mercado": 0.031,
      "posiciones": [
       9,
       10,
       20
      ],
      "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.641
+     "prob_aprendida": 0.626
     },
     {
      "partido_id": 1552261,
@@ -965,18 +967,20 @@
      "opcion": "Over 9.5",
      "tipo": "corners",
      "texto": "Más de 9,5 córners en Atalanta–Napoli",
-     "cuota": 1.78,
+     "cuota": 1.73,
      "frecuencia": 0.75,
-     "ventaja": 0.188,
+     "ventaja": 0.172,
      "detalle": "Atalanta 7/10 · Napoli 8/10",
-     "valor_mercado": 0.017,
+     "valor_mercado": -0.011,
+     "movimiento": -0.028,
+     "cuota_inicial": 1.78,
      "posiciones": [
       9,
       10,
       20
      ],
      "contexto": "total_igualado_medio",
-     "prob_aprendida": 0.611
+     "prob_aprendida": 0.612
     },
     {
      "partido_id": 1557517,
@@ -1007,6 +1011,35 @@
      "prob_aprendida": 0.598
     },
     {
+     "partido_id": 1575577,
+     "fecha": "2026-12-20T16:30",
+     "competicion": "Primeira Liga",
+     "liga_id": 94,
+     "local": "Nacional",
+     "visitante": "Moreirense",
+     "mercado": "Home Player Shots",
+     "opcion": "Miguel Baeza - 1",
+     "cuota": 1.25,
+     "frecuencia": 1.0,
+     "ventaja": 0.2,
+     "tipo": "jugador",
+     "jugador": "Miguel Baeza",
+     "equipo": "Nacional",
+     "jugador_id": 162212,
+     "campo": "tiros",
+     "n": 1,
+     "texto": "Miguel Baeza: 1+ tiros",
+     "detalle": "Miguel Baeza 10/10",
+     "temporada": "11/12",
+     "posiciones": [
+      11,
+      12,
+      18
+     ],
+     "contexto": "mejor_igualado_medio",
+     "prob_aprendida": 0.664
+    },
+    {
      "partido_id": 1570497,
      "fecha": "2026-12-20T21:00",
      "competicion": "LaLiga",
@@ -1034,6 +1067,32 @@
      ],
      "contexto": "mejor_lejos_medio",
      "prob_aprendida": 0.648
+    },
+    {
+     "partido_id": 1570071,
+     "fecha": "2026-12-20T18:30",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "FC Andorra",
+     "visitante": "Cadiz",
+     "mercado": "Both Teams Score",
+     "opcion": "Yes",
+     "tipo": "goles",
+     "texto": "Ambos marcan en FC Andorra–Cadiz",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "FC Andorra 7/10 · Cadiz 9/10",
+     "valor_mercado": -0.046,
+     "prob_xg": 0.556,
+     "xg_esperado": 2.74,
+     "posiciones": [
+      16,
+      21,
+      22
+     ],
+     "contexto": "total_lejos_abajo",
+     "prob_aprendida": 0.599
     },
     {
      "partido_id": 1550240,
@@ -1129,14 +1188,14 @@
      "frecuencia": 0.8,
      "ventaja": 0.201,
      "detalle": "Atalanta 9/10 · Napoli 7/10",
-     "valor_mercado": 0.006,
+     "valor_mercado": 0.031,
      "posiciones": [
       9,
       10,
       20
      ],
      "contexto": "mejor_igualado_medio",
-     "prob_aprendida": 0.641
+     "prob_aprendida": 0.626
     },
     {
      "partido_id": 1557517,
@@ -1167,6 +1226,35 @@
      "prob_aprendida": 0.598
     },
     {
+     "partido_id": 1575577,
+     "fecha": "2026-12-20T16:30",
+     "competicion": "Primeira Liga",
+     "liga_id": 94,
+     "local": "Nacional",
+     "visitante": "Moreirense",
+     "mercado": "Home Player Shots",
+     "opcion": "Miguel Baeza - 1",
+     "cuota": 1.25,
+     "frecuencia": 1.0,
+     "ventaja": 0.2,
+     "tipo": "jugador",
+     "jugador": "Miguel Baeza",
+     "equipo": "Nacional",
+     "jugador_id": 162212,
+     "campo": "tiros",
+     "n": 1,
+     "texto": "Miguel Baeza: 1+ tiros",
+     "detalle": "Miguel Baeza 10/10",
+     "temporada": "11/12",
+     "posiciones": [
+      11,
+      12,
+      18
+     ],
+     "contexto": "mejor_igualado_medio",
+     "prob_aprendida": 0.664
+    },
+    {
      "partido_id": 1570497,
      "fecha": "2026-12-20T21:00",
      "competicion": "LaLiga",
@@ -1194,6 +1282,32 @@
      ],
      "contexto": "mejor_lejos_medio",
      "prob_aprendida": 0.648
+    },
+    {
+     "partido_id": 1570071,
+     "fecha": "2026-12-20T18:30",
+     "competicion": "Segunda",
+     "liga_id": 141,
+     "local": "FC Andorra",
+     "visitante": "Cadiz",
+     "mercado": "Both Teams Score",
+     "opcion": "Yes",
+     "tipo": "goles",
+     "texto": "Ambos marcan en FC Andorra–Cadiz",
+     "cuota": 1.67,
+     "frecuencia": 0.8,
+     "ventaja": 0.201,
+     "detalle": "FC Andorra 7/10 · Cadiz 9/10",
+     "valor_mercado": -0.046,
+     "prob_xg": 0.556,
+     "xg_esperado": 2.74,
+     "posiciones": [
+      16,
+      21,
+      22
+     ],
+     "contexto": "total_lejos_abajo",
+     "prob_aprendida": 0.599
     },
     {
      "partido_id": 1550240,
@@ -1293,14 +1407,14 @@
        "frecuencia": 0.8,
        "ventaja": 0.201,
        "detalle": "Atalanta 9/10 · Napoli 7/10",
-       "valor_mercado": 0.006,
+       "valor_mercado": 0.031,
        "posiciones": [
         9,
         10,
         20
        ],
        "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.641
+       "prob_aprendida": 0.626
       },
       {
        "partido_id": 1557517,
@@ -1331,66 +1445,42 @@
        "prob_aprendida": 0.598
       },
       {
-       "partido_id": 1570497,
-       "fecha": "2026-12-20T21:00",
-       "competicion": "LaLiga",
-       "liga_id": 140,
-       "local": "Deportivo La Coruna",
-       "visitante": "Real Madrid",
-       "mercado": "Away Player Shots",
-       "opcion": "Jude Bellingham - 2",
-       "cuota": 1.3,
-       "frecuencia": 0.9,
-       "ventaja": 0.131,
+       "partido_id": 1575577,
+       "fecha": "2026-12-20T16:30",
+       "competicion": "Primeira Liga",
+       "liga_id": 94,
+       "local": "Nacional",
+       "visitante": "Moreirense",
+       "mercado": "Home Player Shots",
+       "opcion": "Miguel Baeza - 1",
+       "cuota": 1.25,
+       "frecuencia": 1.0,
+       "ventaja": 0.2,
        "tipo": "jugador",
-       "jugador": "Jude Bellingham",
-       "equipo": "Real Madrid",
-       "jugador_id": 129718,
+       "jugador": "Miguel Baeza",
+       "equipo": "Nacional",
+       "jugador_id": 162212,
        "campo": "tiros",
-       "n": 2,
-       "texto": "Jude Bellingham: 2+ tiros",
-       "detalle": "Jude Bellingham 9/10",
-       "temporada": "15/20",
+       "n": 1,
+       "texto": "Miguel Baeza: 1+ tiros",
+       "detalle": "Miguel Baeza 10/10",
+       "temporada": "11/12",
        "posiciones": [
         11,
-        2,
-        20
+        12,
+        18
        ],
-       "contexto": "mejor_lejos_medio",
-       "prob_aprendida": 0.648
+       "contexto": "mejor_igualado_medio",
+       "prob_aprendida": 0.664
       }
      ],
-     "cuota": 11.42
+     "cuota": 10.98
     },
     "doble": null
    },
    "estilos": {
-    "atreve": {
+    "liga": {
      "picks": [
-      {
-       "partido_id": 1550239,
-       "fecha": "2026-12-20T20:45",
-       "competicion": "Serie A",
-       "liga_id": 135,
-       "local": "Atalanta",
-       "visitante": "Napoli",
-       "mercado": "Home Corners Over/Under",
-       "opcion": "Over 4.5",
-       "tipo": "corners",
-       "texto": "Atalanta hace más de 4,5 córners",
-       "cuota": 1.83,
-       "frecuencia": 0.65,
-       "ventaja": 0.104,
-       "detalle": "Atalanta 6/10 · Napoli (en contra) 7/10",
-       "valor_mercado": 0.017,
-       "posiciones": [
-        9,
-        10,
-        20
-       ],
-       "contexto": "mejor_igualado_medio",
-       "prob_aprendida": 0.646
-      },
       {
        "partido_id": 1570069,
        "fecha": "2026-12-20T14:00",
@@ -1414,6 +1504,87 @@
        ],
        "contexto": "total_abismo_medio",
        "prob_aprendida": 0.604
+      },
+      {
+       "partido_id": 1570079,
+       "fecha": "2026-12-20T16:15",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Tenerife",
+       "visitante": "Oviedo",
+       "mercado": "To Win Either Half",
+       "opcion": "Home",
+       "tipo": "resultado",
+       "texto": "Tenerife gana alguna de las dos partes",
+       "cuota": 1.62,
+       "frecuencia": 0.7,
+       "ventaja": 0.083,
+       "detalle": "Tenerife 6/10 · Oviedo 8/10",
+       "valor_mercado": 0.0,
+       "posiciones": [
+        13,
+        11,
+        22
+       ],
+       "contexto": "peor_igualado_medio",
+       "prob_aprendida": 0.632
+      },
+      {
+       "partido_id": 1570071,
+       "fecha": "2026-12-20T18:30",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "FC Andorra",
+       "visitante": "Cadiz",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en FC Andorra–Cadiz",
+       "cuota": 1.67,
+       "frecuencia": 0.8,
+       "ventaja": 0.201,
+       "detalle": "FC Andorra 7/10 · Cadiz 9/10",
+       "valor_mercado": -0.046,
+       "prob_xg": 0.556,
+       "xg_esperado": 2.74,
+       "posiciones": [
+        16,
+        21,
+        22
+       ],
+       "contexto": "total_lejos_abajo",
+       "prob_aprendida": 0.599
+      }
+     ],
+     "cuota": 4.82,
+     "titulo": "🇪🇸 COMBI SEGUNDA",
+     "liga": "Segunda"
+    },
+    "atreve": {
+     "picks": [
+      {
+       "partido_id": 1550239,
+       "fecha": "2026-12-20T20:45",
+       "competicion": "Serie A",
+       "liga_id": 135,
+       "local": "Atalanta",
+       "visitante": "Napoli",
+       "mercado": "Home Corners Over/Under",
+       "opcion": "Over 4.5",
+       "tipo": "corners",
+       "texto": "Atalanta hace más de 4,5 córners",
+       "cuota": 1.83,
+       "frecuencia": 0.65,
+       "ventaja": 0.104,
+       "detalle": "Atalanta 6/10 · Napoli (en contra) 7/10",
+       "valor_mercado": 0.028,
+       "posiciones": [
+        9,
+        10,
+        20
+       ],
+       "contexto": "mejor_igualado_medio",
+       "prob_aprendida": 0.632
       },
       {
        "partido_id": 1552261,
@@ -1440,9 +1611,35 @@
        ],
        "contexto": "peor_lejos_medio",
        "prob_aprendida": 0.623
+      },
+      {
+       "partido_id": 1570079,
+       "fecha": "2026-12-20T16:15",
+       "competicion": "Segunda",
+       "liga_id": 141,
+       "local": "Tenerife",
+       "visitante": "Oviedo",
+       "mercado": "Both Teams Score",
+       "opcion": "Yes",
+       "tipo": "goles",
+       "texto": "Ambos marcan en Tenerife–Oviedo",
+       "cuota": 2.0,
+       "frecuencia": 0.7,
+       "ventaja": 0.2,
+       "detalle": "Tenerife 6/10 · Oviedo 8/10",
+       "valor_mercado": 0.036,
+       "prob_xg": 0.529,
+       "xg_esperado": 2.62,
+       "posiciones": [
+        13,
+        11,
+        22
+       ],
+       "contexto": "total_igualado_medio",
+       "prob_aprendida": 0.567
       }
      ],
-     "cuota": 5.96
+     "cuota": 6.7
     }
    },
    "combis_partido": []
